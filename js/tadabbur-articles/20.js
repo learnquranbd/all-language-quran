@@ -10363,6 +10363,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:125": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Turned-Away Man Speaks",
+          "bn": "মুখ ফেরানো মানুষটির নিজের কথা"
+        },
+        "p": [
+          {
+            "en": "Qala rabbi lima hashartani a'ma wa qad kuntu basira: he will say, my Lord, why have You gathered me blind, when I used to see? In 20:124 Allah spoke about this man: whoever turns away from My remembrance will have a narrow living, and will be gathered blind on the Day of Resurrection. Now the man himself speaks. The Muyassar identifies him by that very description, the one who turned away from the remembrance of Allah, so the two verses make a single scene.",
+            "bn": "কালা রাব্বি লিমা হাশারতানী আ'মা ওয়া কাদ কুনতু বাসীরা: সে বলবে, হে আমার রব, আমাকে অন্ধ করে ওঠালেন কেন? আমি তো দেখতে পেতাম। ২০:১২৪-এ আল্লাহ এই মানুষটির কথা বলেছিলেন: যে আমার স্মরণ থেকে মুখ ফেরায়, তার জীবন হবে সংকীর্ণ, আর কিয়ামতের দিন তাকে ওঠানো হবে অন্ধ করে। এবার মানুষটি নিজে মুখ খোলে। মুয়াসসার তাকে চিনিয়ে দেয় ঠিক ওই পরিচয়েই: আল্লাহর স্মরণ থেকে যে মুখ ফিরিয়েছিল। তাই দুই আয়াত মিলে একটাই দৃশ্য।"
+          },
+          {
+            "en": "The sentence is short. He calls on his Lord. He asks why. Then he sets what he is beside what he was: blind now, seeing before. What this blindness is, of the eye or of the argument, and what the narrow living means, the reflection on 20:124 sets out at length. The subject here is the man's own sentence: how he says it, what he is asking for, and what his question shows about him.",
+            "bn": "বাক্যটি ছোট। প্রথমে সে রবকে ডাকে। তারপর জিজ্ঞেস করে, কেন। তারপর আজকের অবস্থাকে রাখে আগের অবস্থার পাশে: এখন অন্ধ, আগে দেখতে পেত। এই অন্ধত্ব চোখের, নাকি যুক্তির, আর সংকীর্ণ জীবন মানে কী, তা ২০:১২৪-এর আলোচনায় বিস্তারিত আছে। এখানে আমাদের বিষয় মানুষটির নিজের কথাটুকু: সে কীভাবে বলছে, কী চাইছে, আর তার প্রশ্ন তার সম্পর্কে কী জানিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pleading, Pain and Weariness",
+          "bn": "মিনতি, কষ্ট আর অস্থিরতা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di is the commentator who listens for the tone. The man says this, he writes, in a manner of abasement, of pleading back and forth, of pain, and of weariness with the state he is in. He then finishes the question for him: what is it that has brought me to this dreadful state? On this reading nobody should hear a challenge in the verse. The voice is low. It belongs to someone who is suffering what he describes and wants it to end.",
+            "bn": "কথাটা কোন সুরে বলা, সেদিকে কান দিয়েছেন সা'দী। তিনি লেখেন, মানুষটি এ কথা বলে হীনতার সঙ্গে, বারবার মিনতি করে, কষ্ট নিয়ে, আর নিজের অবস্থায় অস্থির হয়ে। তারপর প্রশ্নটা তার হয়ে শেষ করে দেন: কী আমাকে এমন ভয়াবহ অবস্থায় এনে ফেলল? এভাবে পড়লে আয়াতে চ্যালেঞ্জের সুর শোনার সুযোগ থাকে না। গলাটা নিচু। যে কষ্টের কথা সে বলছে, সে নিজেই তার ভেতরে আছে, আর চায় তা শেষ হোক।"
+          },
+          {
+            "en": "His first word is rabbi, my Lord. In Ta-Ha that call is heard three other times. Moses (AS) asks for his breast to be opened in 20:25, and says in 20:84 that he hurried to his Lord to please Him. In 20:114 the Prophet ﷺ is told to say, my Lord, increase me in knowledge. Those three are spoken in this life. The fourth is spoken at the gathering, by a man who had turned away from the reminder. This pattern is our own observation from the surah's wording, not a comment taken from the commentaries.",
+            "bn": "তার প্রথম কথা রাব্বি, হে আমার রব। সূরা ত্ব-হায় এই ডাক আরও তিনবার শোনা যায়। ২০:২৫-এ মূসা (আঃ) চান তাঁর বুক খুলে দেওয়া হোক, আর ২০:৮৪-তে বলেন, রবকে খুশি করতে তিনি তাড়াতাড়ি চলে এসেছেন। ২০:১১৪-তে নবী ﷺ-কে বলতে বলা হয়, হে আমার রব, আমার জ্ঞান বাড়িয়ে দিন। এ তিনটি ডাক দুনিয়ার জীবনে। চতুর্থটি হাশরের মাঠে, এমন একজনের মুখে যে উপদেশ থেকে মুখ ফিরিয়ে ছিল। মিলটা সূরার শব্দ থেকে আমাদের নিজেদের দেখা, তাফসীর থেকে নেওয়া মন্তব্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Asks for the Charge",
+          "bn": "সে জানতে চায় অভিযোগটা কী"
+        },
+        "p": [
+          {
+            "en": "Lima means why, and two commentators hear something more exact in it. Al-Qurtubi paraphrases: for what sin have You punished me with blindness? At-Tabari puts two nouns into the question: for which sin, and for which crime, have You gathered me blind? Neither of them treats it as curiosity about how the thing came to be. The man takes his blindness as a penalty, and what he wants to hear is the charge that stands behind it.",
+            "bn": "লিমা মানে কেন। দুজন তাফসীরকার এর ভেতরে আরও নির্দিষ্ট একটা কথা শোনেন। কুরতুবী প্রশ্নটা খুলে বলেন এভাবে: কোন গুনাহের কারণে আমাকে অন্ধত্বের শাস্তি দিলেন? তাবারী প্রশ্নে দুটি শব্দ বসান: কোন গুনাহে, আর কোন অপরাধে আমাকে অন্ধ করে ওঠালেন? ঘটনাটা কীভাবে ঘটল, সেই কৌতূহল হিসেবে কেউই একে নেননি। মানুষটি অন্ধত্বকে শাস্তি বলেই ধরে নিয়েছে। সে শুনতে চায়, এর পেছনে অভিযোগটা কী।"
+          },
+          {
+            "en": "Look at what the question already grants. The verb is hashartani, You gathered me, said to Him whom he has just called my Lord. He does not call it an accident, and he blames nobody else. As-Sa'di's wording, what has brought me to this state, leaves the sin unspoken; al-Qurtubi and at-Tabari place the word sin in the man's own mouth. On their reading he knows that there is a Judge and that there is a sentence. What he cannot supply is the name of the deed.",
+            "bn": "প্রশ্নটা করতে গিয়েই সে কতটা মেনে নিচ্ছে, লক্ষ করুন। ক্রিয়াটি হাশারতানী, আপনি আমাকে উঠিয়েছেন। কথাটা সে বলছে তাঁকেই, যাঁকে একটু আগে ডেকেছে আমার রব বলে। একে সে দুর্ঘটনা বলে না, অন্য কাউকে দোষও দেয় না। সা'দীর ভাষায় প্রশ্নটা হলো, কী আমাকে এ অবস্থায় আনল; গুনাহ কথাটা সেখানে নেই। কুরতুবী ও তাবারী গুনাহ শব্দটা তার নিজের মুখেই বসান। তাঁদের ব্যাখ্যায় সে জানে বিচারক আছেন, রায়ও হয়েছে। শুধু কাজটার নাম সে বলতে পারছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Could He Ask This?",
+          "bn": "এ প্রশ্ন সে করল কীভাবে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then stops at a difficulty that none of the other commentaries read here raises. How could the man say this to his Lord while he was witnessing the greatness of His dominion? Did he not know, standing there, that Allah may do with him whatever He wills? Or is there some other way to take his words? The concern is real. A why addressed to Allah on that Day could sound like an objection, coming from a servant who has no footing for one.",
+            "bn": "এরপর তাবারী একটা জটিলতার সামনে থামেন, যা এখানে পড়া অন্য কোনো তাফসীর তোলেনি। রবের বিশাল ক্ষমতা সামনে প্রত্যক্ষ করতে করতে মানুষটি তাঁকে এ কথা বলল কীভাবে? ওই জায়গায় দাঁড়িয়েও কি সে জানত না যে আল্লাহ তার সঙ্গে যা ইচ্ছা করতে পারেন? নাকি তার কথার অন্য কোনো অর্থ আছে? ভাবনাটা অমূলক নয়। সেদিন আল্লাহকে কেন বলাটা আপত্তির মতো শোনাতে পারে, অথচ আপত্তি তোলার কোনো জায়গাই বান্দার নেই।"
+          },
+          {
+            "en": "His answer turns the objection into a request. The man, he says, is asking his Lord to make known to him the crime by which he came to deserve this, since he had been ignorant of it and had supposed that he had no crime that deserved it. So the question does not dispute what Allah has the right to do. It asks to be told. That fits well beside as-Sa'di's description of the tone: both commentators hear a man brought low who is asking, and neither hears a man arguing with his sentence.",
+            "bn": "তাঁর জবাবে আপত্তিটা হয়ে যায় আবেদন। তিনি বলেন, মানুষটি রবের কাছে জানতে চাইছে কোন অপরাধে সে এর যোগ্য হলো। কারণ সেটা তার জানা ছিল না, আর সে ভেবেছিল এমন শাস্তির যোগ্য কোনো অপরাধ তার নেই। তাই আল্লাহর অধিকার নিয়ে এ প্রশ্নে কোনো বিবাদ নেই, আছে শুধু জানতে চাওয়া। সা'দী যে সুরের কথা বলেছেন, তার সঙ্গে কথাটা ভালোই মেলে। দুজনেই শোনেন এক নত মানুষের জিজ্ঞাসা। রায়ের বিরুদ্ধে তর্ক কেউই শোনেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Beyond What Is Due",
+          "bn": "পাওনার বেশি শাস্তি নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes his paraphrase with a clause that is not in the verse itself, offered as part of the man's meaning: and You punish no one except with less than the punishment he deserves from You. Heard this way, the question carries an admission inside it. The man is certain that his Lord does not wrong anyone, and that certainty is what makes him ask. If the penalty is deserved, there must be a deed behind it, and he cannot find it.",
+            "bn": "তাবারী তাঁর ব্যাখ্যা শেষ করেন এমন এক বাক্য দিয়ে, যা আয়াতে নেই; তিনি তা আনেন মানুষটির কথার মর্ম হিসেবে: আর আপনি তো কাউকে তার পাওনা শাস্তির চেয়ে কম ছাড়া শাস্তি দেন না। এভাবে শুনলে প্রশ্নটার ভেতরেই একটা স্বীকারোক্তি পাওয়া যায়। রব কারও উপর জুলুম করেন না, এ ব্যাপারে সে নিশ্চিত, আর সেই নিশ্চয়তা থেকেই তার প্রশ্ন। শাস্তি যদি পাওনাই হয়, তবে পেছনে একটা কাজ থাকতেই হবে। সেই কাজটাই সে খুঁজে পাচ্ছে না।"
+          },
+          {
+            "en": "The Qur'an states the same ground in its own voice, in two verses that we bring here ourselves. In 10:44 Allah does not wrong people at all; it is people who wrong themselves. In 18:49, when the record is laid open and nothing small or great is missing from it, your Lord wrongs no one. And the man is not left without a reply. In 20:126 he is told what he did: Our signs came to you, and you forgot them. What that forgetting was, and how it is repaid, belongs to that verse.",
+            "bn": "একই ভিত্তির কথা কুরআন নিজের ভাষায়ও বলে; আয়াত দুটি এখানে আমরাই এনেছি। ১০:৪৪-এ আছে, আল্লাহ মানুষের উপর একটুও জুলুম করেন না, মানুষই নিজের উপর জুলুম করে। ১৮:৪৯-এ আমলনামা খুলে রাখা হয়, ছোট-বড় কিছুই তা থেকে বাদ পড়ে না, আর বলা হয়, আপনার রব কারও উপর জুলুম করেন না। মানুষটিকেও জবাব ছাড়া রাখা হয় না। ২০:১২৬-এ তাকে জানানো হয় সে কী করেছিল: আমার নিদর্শন তোমার কাছে এসেছিল, আর তুমি তা ভুলে গিয়েছিলে। সেই ভুলে যাওয়া কী, তার প্রতিফলই বা কেমন, সে আলোচনা ওই আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Though He Had No Sin",
+          "bn": "যেন তার কোনো গুনাহই নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds one short remark: and it is as though he thinks that he has no sin. He says it with a hedge, as though. At-Tabari says it flatly: he had been ignorant of his crime and had thought he had none that deserved this. Neither of them says that the man was innocent. They are describing what he believed about himself, and the verse before has already told the reader what he did. He turned away from the reminder of his Lord. The reader knows the charge; the man who lived it has to ask.",
+            "bn": "কুরতুবী ছোট একটা মন্তব্য যোগ করেন: আর যেন সে মনে করে, তার কোনো গুনাহ নেই। কথাটা তিনি বলেন 'যেন' দিয়ে, একটু সাবধানে। তাবারী বলেন সোজাসুজি: নিজের অপরাধ তার জানা ছিল না, সে ভেবেছিল এ শাস্তির যোগ্য কোনো অপরাধ তার নেই। মানুষটি নির্দোষ ছিল, এ কথা দুজনের কেউই বলেন না। তাঁরা বলছেন সে নিজেকে কী ভাবত। আর সে কী করেছিল, পাঠক তা আগের আয়াতেই জেনেছেন: রবের উপদেশ থেকে সে মুখ ফিরিয়েছিল। অভিযোগটা পাঠকের জানা। যে মানুষ সেই জীবন কাটিয়েছে, জিজ্ঞেস করতে হচ্ছে তাকেই।"
+          },
+          {
+            "en": "This may be the most sobering thing in the verse. A person can turn away for so long that the turning no longer looks to him like a deed at all. In 75:14 and 75:15 man is a witness against himself, even if he puts forward his excuses, and the reflection on 75:14 weighs who that witness is. The commentaries read here do not join the two passages, and we do not try to say at which moment of the Day each belongs. Side by side they leave a question for today: what do I know about myself that I have stopped saying?",
+            "bn": "আয়াতের সবচেয়ে ভয়ের কথা হয়তো এটাই। মানুষ এত দিন ধরে মুখ ফিরিয়ে থাকতে পারে যে মুখ ফেরানোটা তার কাছে আর কোনো কাজ বলেই মনে হয় না। ৭৫:১৪ ও ৭৫:১৫-তে আছে, মানুষ নিজেই নিজের বিরুদ্ধে সাক্ষী, সে যত অজুহাতই পেশ করুক। সেই সাক্ষী কে, ৭৫:১৪-এর আলোচনায় তা দেখা হয়েছে। এখানে পড়া তাফসীরগুলো দুই জায়গাকে মেলায়নি, আর সেদিনের কোন মুহূর্তে কোনটা ঘটবে, আমরাও তা বলতে যাচ্ছি না। পাশাপাশি রাখলে আজকের জন্য একটা প্রশ্ন থেকে যায়: নিজের সম্পর্কে কোন কথাটা আমি জানি, অথচ আর মুখে আনি না?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Kind of Seeing?",
+          "bn": "কেমন দেখা ছিল সেটা?"
+        },
+        "p": [
+          {
+            "en": "Wa qad kuntu basira: when I used to see. Ibn Kathir, the Muyassar and al-Qurtubi's first gloss all say when: in the world. On what kind of sight it was, al-Baghawi gives two answers: with the eye, or seeing by way of the argument. At-Tabari sets a report from Mujahid under each. Through Ibn Jurayj, Mujahid says: knowing my argument. Through Ibn Abi Najih, his words are only: in the world. The fuller wording of the eyesight view, I had sight by which I saw things, is at-Tabari's own heading over that report.",
+            "bn": "ওয়া কাদ কুনতু বাসীরা: আমি তো দেখতে পেতাম। ইবন কাসীর, মুয়াসসার আর কুরতুবীর প্রথম ব্যাখ্যা বলে দেয় সময়টা: দুনিয়ায়। কিন্তু দেখাটা কেমন ছিল? বাগাভী দুটি উত্তর দেন: চোখ দিয়ে দেখা, অথবা যুক্তি-প্রমাণের দিক থেকে দেখা। তাবারী দুই মতের নিচেই মুজাহিদের একটি করে বর্ণনা রাখেন। ইবন জুরাইজের সূত্রে মুজাহিদ বলেন: আমার যুক্তি আমার জানা ছিল। ইবন আবী নাজীহের সূত্রে তাঁর কথা শুধু এটুকু: দুনিয়ায়। চোখের দৃষ্টির মতটির পুরো ভাষা, আমার দৃষ্টি ছিল, যা দিয়ে আমি সবকিছু দেখতাম, সেই বর্ণনার উপরে তাবারীর নিজের দেওয়া শিরোনাম।"
+          },
+          {
+            "en": "Al-Qurtubi gives the argument reading from Ibn Abbas (RA) and Mujahid, and runs it through both halves of the sentence: why have You gathered me blind to my argument, when I used to know my argument? Then he passes on an objection from al-Qushayri, who calls this far-fetched, because a disbeliever had no argument in this world to begin with. Al-Qurtubi adds no reply and no verdict. Both are left standing.",
+            "bn": "যুক্তির ব্যাখ্যাটি কুরতুবী আনেন ইবন আব্বাস (রাঃ) ও মুজাহিদ থেকে, আর বাক্যের দুই অংশেই তা বসান: আমার যুক্তির ব্যাপারে আমাকে অন্ধ করে ওঠালেন কেন, আমি তো আমার যুক্তি জানতাম? তারপর তিনি কুশাইরীর একটা আপত্তি তুলে দেন। কুশাইরী বলেন, এ ব্যাখ্যা মেনে নেওয়া কঠিন, কারণ দুনিয়াতে কাফিরের কোনো যুক্তিই ছিল না। কুরতুবী এর জবাব দেন না, রায়ও দেন না। দুটোকেই তিনি পাশাপাশি থাকতে দেন।"
+          },
+          {
+            "en": "At-Tabari's own judgement is that the word should not be narrowed. Allah reported the man describing himself as seeing, and singled out no one meaning, so it stays as general as He left it. He renders the verse accordingly: my Lord, why have You gathered me blind to my argument and to the sight of things, when in the world I had sight of all of that? We set these positions side by side and choose none. On every one of them, he is speaking of something he once had.",
+            "bn": "তাবারীর নিজের মত হলো, শব্দটাকে সংকুচিত করা ঠিক নয়। আল্লাহ জানিয়েছেন মানুষটি নিজেকে দৃষ্টিমান বলেছে, কিন্তু কোনো একটা অর্থ আলাদা করে দেননি। তাই তিনি যেমন ব্যাপক রেখেছেন, তেমনই থাকবে। সেভাবেই তিনি আয়াতটি বুঝিয়ে দেন: হে আমার রব, আমাকে আমার যুক্তির ব্যাপারে আর সবকিছু দেখার ব্যাপারে অন্ধ করে ওঠালেন কেন, দুনিয়ায় তো এ সবকিছুতেই আমার দৃষ্টি ছিল? আমরা মতগুলো পাশাপাশি রাখলাম, কোনোটা বেছে নিলাম না। যে মতই ধরা হোক, সে এমন কিছুর কথা বলছে যা একদিন তার ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Far of Sight, Short of View",
+          "bn": "দৃষ্টি দূরে, নজর খাটো"
+        },
+        "p": [
+          {
+            "en": "One more early comment stands apart. Qatada says of this man: he was far of sight, short of view, blind to the truth. At-Tabari sets it last among the reports on eyesight, yet it reads less like a definition of the word than a remark about the person. His eyes carried a long way. His looking did not go far. And towards the truth he had no sight at all, though he tells his Lord that he used to see.",
+            "bn": "প্রথম যুগের আরেকটি মন্তব্য একটু আলাদা। এই মানুষটি সম্পর্কে কাতাদা বলেন: তার দৃষ্টি ছিল দূরের, নজর ছিল খাটো, আর হকের ব্যাপারে সে ছিল অন্ধ। চোখের দৃষ্টি নিয়ে যেসব বর্ণনা, তাবারী এটিকে রাখেন তার শেষে। তবু পড়লে মনে হয়, শব্দের সংজ্ঞা নয়, এ যেন মানুষটাকে নিয়েই একটা কথা। চোখ তার বহুদূর যেত, কিন্তু ভেবে দেখা বেশি দূর যেত না। আর হকের দিকে তার কোনো দৃষ্টিই ছিল না, যদিও রবকে সে বলছে, আমি তো দেখতাম।"
+          },
+          {
+            "en": "Elsewhere the Qur'an itself speaks of seeing and blindness in this way. In 6:104 insights have come from your Lord: whoever sees, it is for his own soul, and whoever is blind, it is against it. In 22:46 it is not the eyes that go blind but the hearts within the breasts. The reflection on 17:72 follows the same thought from this world into the next. We bring these verses here ourselves; the commentaries read here do not join them to this one. Beside them, the man's claim to have been seeing sounds incomplete. He had what is needed for sight, and insights had come.",
+            "bn": "দেখা আর অন্ধত্ব নিয়ে কুরআন অন্য জায়গাতেও এভাবে কথা বলে। ৬:১০৪-এ আছে, তোমাদের রবের কাছ থেকে চোখ খুলে দেওয়া প্রমাণ এসেছে: যে দেখে, সে নিজের ভালোর জন্যই দেখে, আর যে অন্ধ থাকে, ক্ষতি তার নিজেরই। ২২:৪৬-এ আছে, চোখ অন্ধ হয় না, অন্ধ হয় বুকের ভেতরের অন্তর। ১৭:৭২-এর আলোচনা একই কথাকে দুনিয়া থেকে আখিরাত পর্যন্ত নিয়ে যায়। আয়াতগুলো এখানে আমরাই এনেছি, এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে এগুলো মেলায়নি। এগুলোর পাশে রাখলে মানুষটির 'আমি দেখতাম' দাবিটা অসম্পূর্ণ শোনায়। দেখার জন্য যা লাগে তা তার ছিল, প্রমাণও এসেছিল।"
+          },
+          {
+            "en": "Ta-Ha holds a quiet echo as well. The prayer of Moses (AS) begins in 20:25 with qala rabbi, he said, my Lord, and closes in 20:35 with basira, said about Allah: You have always been Seeing of us. This verse begins with the same two words and ends on the same last word, but now a man says it about himself. This is our own observation; the commentaries read here do not mention it. The shared words mark a contrast, not a likeness between the two speakers. Moses trusts that his Lord sees him. This man speaks only of having once been able to see.",
+            "bn": "সূরা ত্ব-হার ভেতরে একটা নীরব প্রতিধ্বনিও আছে। মূসা (আঃ)-এর দোয়া ২০:২৫-এ শুরু হয় কালা রাব্বি দিয়ে, তিনি বললেন, হে আমার রব। আর ২০:৩৫-এ শেষ হয় বাসীরা শব্দে, যা বলা হয়েছে আল্লাহ সম্পর্কে: আপনি তো আমাদের সবসময়ই দেখছেন। এ আয়াতও শুরু হয় ওই দুই শব্দে, শেষও হয় ওই একই শব্দে, তবে এবার মানুষ কথাটা বলছে নিজের সম্পর্কে। এটা আমাদের নিজেদের দেখা, এখানে পড়া তাফসীরে এর উল্লেখ নেই। মিল শুধু শব্দে, দুই বক্তার মধ্যে নয়; শব্দের মিলটা বরং দুজনের তফাতই দেখায়। মূসা (আঃ) ভরসা করেন, রব তাঁকে দেখছেন। আর এই মানুষটি শুধু বলতে পারে, সে একদিন দেখতে পেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bring the Question Forward",
+          "bn": "প্রশ্নটা আজই করুন"
+        },
+        "p": [
+          {
+            "en": "Two things need saying plainly. This verse says nothing about people who are blind in this life. Their blindness is no sign of sin and no hint of how they will be raised, and nobody may use this scene to hurt them. And the verse describes what it describes, a man answering before his Lord for turning away; it licenses nothing against any living person or community, and it lets no one decide who that man will be. None of the commentaries read here attaches a hadith or an occasion of revelation to it, so none is given.",
+            "bn": "দুটি কথা সোজাসুজি বলা দরকার। দুনিয়ায় যাঁরা চোখে দেখেন না, এ আয়াত তাঁদের সম্পর্কে কিছুই বলে না। তাঁদের অন্ধত্ব কোনো গুনাহের চিহ্ন নয়, তাঁরা কীভাবে উঠবেন তার ইঙ্গিতও নয়। এ দৃশ্য টেনে এনে তাঁদের কষ্ট দেওয়ার অধিকার কারও নেই। আর আয়াতটি যা বলছে, তা-ই বলছে: মুখ ফেরানোর জন্য রবের সামনে একজন মানুষের জবাবদিহি। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই, আর সেই মানুষটি কে হবে, তা ঠিক করার অধিকারও কাউকে দেওয়া হয়নি। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস বা নাযিলের ঘটনা যুক্ত করেনি, তাই এখানেও তা দেওয়া হলো না।"
+          },
+          {
+            "en": "What the reader can do is move the question to an earlier day. My Lord, for which sin? is a terrible thing to ask when the record is closed, and a healing thing to ask tonight, while repentance is open. Ask it with the tone as-Sa'di heard, low and in need. Then help the answer along: take one reminder you have been passing by, a prayer you delay or a wrong you owe someone for, and turn your face towards it. The man in this verse could only look back on what he once had. Your chance is still open.",
+            "bn": "পাঠক একটা কাজ করতে পারেন: প্রশ্নটাকে আগের কোনো দিনে নিয়ে আসতে পারেন। হে আমার রব, কোন গুনাহের কারণে? আমলনামা বন্ধ হওয়ার পর এ প্রশ্ন ভয়ানক, কিন্তু আজ রাতে, তওবার দরজা খোলা থাকতে, এ প্রশ্নেই আছে আরোগ্য। সা'দী যে সুর শুনেছেন সেই সুরে চান, নত হয়ে, অভাবী হয়ে। তারপর জবাবটার দিকে নিজেও এক পা এগোন। যে উপদেশটা বারবার পাশ কাটিয়ে যাচ্ছেন, হয়তো দেরি করে ফেলা একটা নামাজ, হয়তো কারও পাওনা হক, তার দিকে মুখ ফেরান। এ আয়াতের মানুষটি শুধু পেছনে তাকিয়ে বলতে পেরেছিল, একদিন আমার ছিল। আপনার সুযোগ এখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "20:127": {
     "sections": [
       {

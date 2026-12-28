@@ -69123,6 +69123,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fear Allah and keep your words straight, trust Him to mend your deeds and forgive your sins, and look for success in obeying Him and His Messenger ﷺ.",
     "lessonBn": "আল্লাহকে ভয় করুন, কথা সোজা রাখুন। আমল শুধরে দেওয়া আর গুনাহ মাফ করার ব্যাপারে তাঁর উপর ভরসা রাখুন, আর সাফল্য খুঁজুন তাঁর ও তাঁর রাসূল ﷺ-এর আনুগত্যে।"
+  },
+  "20:125": {
+    "reflectionEn": "He used to turn away from the reminder; now he turns to ask. Gathered blind, he calls out: my Lord, why, when I used to see? There is pain in the question, and there is surprise too. He speaks like someone who cannot name what he did. The answer comes in the next verse, when nothing can be changed. That is what unsettles me. A person can pass one reminder after another with perfect eyesight and never notice what is being lost. This verse is not about people who live with blindness in this world. It is about a heart that was given every means to see. So let me ask his question tonight, while it can still help: my Lord, what have I stopped noticing?",
+    "reflectionBn": "একসময় সে উপদেশ থেকে মুখ ফিরিয়ে নিত, আজ সে-ই মুখ তুলে প্রশ্ন করছে। অন্ধ অবস্থায় হাজির হয়ে সে বলছে: হে আমার রব, কেন? আমি তো দেখতে পেতাম! প্রশ্নটায় কষ্ট আছে, আবার বিস্ময়ও আছে। কথা শুনে মনে হয়, কী করেছে তা সে নিজেই বলতে পারছে না। জবাব আসে পরের আয়াতে, যখন আর কিছুই বদলানোর নেই। এ জায়গাটাই আমাকে নাড়া দেয়। চোখের দৃষ্টি পুরো ঠিক রেখেও মানুষ একের পর এক উপদেশ পাশ কাটিয়ে যেতে পারে, আর টেরও পায় না কী হারিয়ে যাচ্ছে। দুনিয়ায় যাঁরা চোখে দেখেন না, এ আয়াত তাঁদের নিয়ে নয়। এ আয়াত সেই অন্তর নিয়ে, যাকে দেখার সব উপায়ই দেওয়া হয়েছিল। তাই তার প্রশ্নটা আমি আজ রাতেই করি, যখন তাতে এখনো লাভ আছে: হে আমার রব, কোন জিনিসটা আমার আর চোখেই পড়ে না?",
+    "pointsEn": [
+      "If I were asked today what I have been turning away from, could I name it, or would I say that nothing comes to mind?",
+      "What do my eyes see every day that my heart no longer takes any notice of?",
+      "When did I last say \"my Lord\" in a time of ease, and not only when something hurt?",
+      "Who could tell me kindly about a fault I do not see, and have I made it easy for them to speak?",
+      "Which reminder reached me this week that I can still answer before today ends?"
+    ],
+    "pointsBn": [
+      "আজ যদি আমাকে জিজ্ঞেস করা হয় আমি কোন জিনিস থেকে মুখ ফিরিয়ে আছি, আমি কি তার নাম বলতে পারব, নাকি বলব কিছুই মনে পড়ছে না?",
+      "আমার চোখ রোজ কী দেখে, যা আমার অন্তর আর খেয়ালই করে না?",
+      "শেষ কবে সুখের সময়ে \"হে আমার রব\" বলে ডেকেছি, শুধু কষ্টের সময়ে নয়?",
+      "আমার যে দোষ আমি দেখি না, কে তা আমাকে মমতা নিয়ে বলতে পারে? তার জন্য বলাটা কি আমি সহজ করে রেখেছি?",
+      "এ সপ্তাহে কোন উপদেশটা আমার কাছে পৌঁছেছে, যার ডাকে আজ দিন ফুরানোর আগেই সাড়া দেওয়া যায়?"
+    ],
+    "lessonEn": "Ask your Lord now to show you the fault you have stopped noticing, while the answer can still change you, and use the sight He gave you to see His signs.",
+    "lessonBn": "যে দোষ আর আপনার চোখে পড়ে না, তা দেখিয়ে দিতে রবের কাছে এখনই চান, যখন জবাব পেয়ে বদলানোর সময় আছে। আর তাঁর দেওয়া দৃষ্টি দিয়ে তাঁর নিদর্শনগুলো দেখুন।"
   }
 };
 
