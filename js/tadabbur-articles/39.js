@@ -5567,6 +5567,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:64": {
+    "sections": [
+      {
+        "h": {
+          "en": "Put First in the Question",
+          "bn": "প্রশ্নের শুরুতেই যে কথা"
+        },
+        "p": [
+          {
+            "en": "Qul a-fa-ghayra Allahi ta'murunni a'budu ayyuha al-jahilun: say, then is it other than Allah that you order me to worship, O ignorant ones? The verse is seven Arabic words, and it is a reply handed to the Prophet ﷺ. At-Tabari says whom it is for: the idolaters of his own people, who were calling to the worship of idols. Just before it, 39:63 said that the keys of the heavens and the earth belong to Allah. Straight after it, 39:65 tells what has been revealed about shirk.",
+            "bn": "কুল আফাগাইরাল্লাহি তা'মুরূন্নী আ'বুদু আইয়ুহাল জাহিলূন: বলুন, ওহে অজ্ঞরা, তোমরা কি তবে আমাকে আল্লাহ ছাড়া অন্যের ইবাদত করতে আদেশ করছ? আরবিতে সাতটি শব্দ, আর পুরোটাই নবী ﷺ-এর মুখে তুলে দেওয়া এক জবাব। জবাবটা কাদের জন্য, তাবারী তা বলে দেন: তাঁর নিজের কওমের মুশরিকরা, যারা মূর্তিপূজার দিকে ডাকছিল। ঠিক আগে ৩৯:৬৩ জানিয়েছে, আসমান ও যমীনের চাবি আল্লাহর। ঠিক পরে ৩৯:৬৫ শোনায়, শিরক সম্পর্কে কী ওহী এসেছে।"
+          },
+          {
+            "en": "The Arabic does not begin with the ordering or the worshipping. After say, it begins with ghayra Allah, other than Allah, so the listener hears the impossible part before he hears what is being asked. The Qur'an builds other questions in this way. 6:14 asks: is it other than Allah I should take as a protector? 6:114 asks it of a judge, and 6:164 of a lord. Those three speak of what the speaker might take or seek. Here the matter is worship itself, and it has become something that other people order.",
+            "bn": "আরবি বাক্যটা আদেশ দিয়ে শুরু হয়নি, ইবাদত দিয়েও নয়। 'বলুন' শব্দের পরেই এসেছে গাইরাল্লাহ, আল্লাহ ছাড়া অন্য কেউ। কী চাওয়া হচ্ছে তা শোনার আগেই শ্রোতার কানে পৌঁছে যায় অসম্ভব কথাটা। কুরআনে এমন গড়নের প্রশ্ন আরও আছে। ৬:১৪ জিজ্ঞেস করে, আল্লাহ ছাড়া অন্য কাউকে কি আমি অভিভাবক বানাব? ৬:১১৪ একই প্রশ্ন তোলে বিচারক নিয়ে, ৬:১৬৪ তোলে রব নিয়ে। ওই তিনটি প্রশ্নে কথা হচ্ছে বক্তা নিজে কাকে গ্রহণ করবেন বা খুঁজবেন তা নিয়ে। এখানে বিষয় খোদ ইবাদত, আর সেটাই অন্যেরা আদেশ করে বসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Invitation to Older Gods",
+          "bn": "পুরোনো উপাস্যদের দিকে ডাক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi places the verse at the time when they called the Prophet ﷺ to the worship of idols that they themselves followed, and said: it is the religion of your forefathers. Al-Baghawi has much the same setting from Muqatil: the disbelievers of Quraysh called him to the religion of his forefathers. The pull, on this telling, was family and memory. He was asked to come back to something, and the reason offered was who had held it before him, not whether it was true.",
+            "bn": "কুরতুবী আয়াতটিকে রাখেন সেই সময়ে, যখন তারা নবী ﷺ-কে নিজেদের মূর্তিপূজার দিকে ডাকছিল আর বলছিল, এ তো আপনার বাপদাদার দীন। মুকাতিলের সূত্রে বাগাভীর বর্ণনাও প্রায় এক: কুরাইশের কাফিররা তাঁকে তাঁর বাপদাদার দীনের দিকে ডেকেছিল। এ বর্ণনায় টানটা ছিল রক্তের আর স্মৃতির। তাঁকে ফিরে আসতে বলা হচ্ছিল। যুক্তি হিসেবে দেখানো হচ্ছিল আগে কারা তা মানত, কথাটা সত্য কি না সে প্রশ্ন কেউ তোলেনি।"
+          },
+          {
+            "en": "Ibn Kathir gives another account, which he says Ibn Abi Hatim and others relate from Ibn 'Abbas (RA): the idolaters, in their ignorance, called the Messenger of Allah ﷺ to worship their gods, and they would then worship his God with him; so this verse came down. Ibn Kathir passes no judgement on the report here, so it stands in this article as a report and no more. Offers of shared worship are told at length in the reflection on 109:1, and the reflection on 39:65 also looks back at this setting.",
+            "bn": "ইবন কাসীর আরেকটি বর্ণনা আনেন। তিনি জানান, ইবন আবী হাতিম ও অন্যেরা ইবন আব্বাস (রাঃ) থেকে তা বর্ণনা করেছেন: মুশরিকরা নিজেদের অজ্ঞতায় রাসূলুল্লাহ ﷺ-কে তাদের উপাস্যদের ইবাদত করতে ডেকেছিল, বিনিময়ে তারাও তাঁর সঙ্গে তাঁর ইলাহের ইবাদত করবে। তখন এ আয়াত নাযিল হয়। বর্ণনাটির মান নিয়ে ইবন কাসীর এখানে কিছু বলেননি। তাই এ লেখাতেও তা কেবল একটি বর্ণনা হিসেবেই রইল। ভাগাভাগি করে ইবাদতের প্রস্তাবগুলোর বিস্তারিত আছে ১০৯:১ আয়াতের আলোচনায়, আর ৩৯:৬৫ আয়াতের আলোচনাও এই প্রেক্ষাপটের দিকে ফিরে তাকায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Basra and Kufa on Ghayra",
+          "bn": "গাইরা নিয়ে বসরা ও কুফা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari stops over a question of grammar. Ghayra ends in a fatha, so which verb is acting on it? Some grammarians of Basra, he says, took the sentence as: is it other than Allah that I should worship, as you order me? The verb a'budu, I worship, governs ghayra, while ta'murunni, you order me, is treated as an aside with no grip on the words around it. The view is worded with care: as though that verb was meant to be set aside, and Allah knows best.",
+            "bn": "তাবারী এখানে ব্যাকরণের একটা প্রশ্নে থামেন। গাইরা শব্দের শেষে ফাতহা (যবর), তাহলে কোন ক্রিয়া এর উপর কাজ করছে? তিনি জানান, বসরার কিছু ব্যাকরণবিদ বাক্যটা এভাবে বুঝেছেন: তোমরা যেমন আদেশ করছ, আমি কি আল্লাহ ছাড়া অন্যের ইবাদত করব? অর্থাৎ গাইরার উপর কাজ করছে আ'বুদু, আমি ইবাদত করি। আর তা'মুরূন্নী, তোমরা আমাকে আদেশ করছ, মাঝখানে বলা একটা বাড়তি কথা, আশপাশের শব্দে তার কোনো প্রভাব নেই। মতটা বলা হয়েছে সাবধানে: যেন ক্রিয়াটিকে হিসাবের বাইরে রাখাই উদ্দেশ্য, আর আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Some grammarians of Kufa also had a'budu govern ghayra, but they reached it by another road. The particle an, to, can be put in or left out, they said, since it marks what is still to come: an Arab may say uridu an adriba or uridu adribu, and mean by both, I want to strike. With an gone, the verb can act on a word placed before it, as in Zaydan sawfa adribu, Zayd I shall strike. On this view nothing in the verse need be treated as an aside.",
+            "bn": "কুফার কিছু ব্যাকরণবিদের মতেও গাইরার উপর কাজ করছে আ'বুদু, তবে তাঁরা সেখানে পৌঁছান অন্য পথে। তাঁদের কথা, আন অব্যয়টি বসানোও যায়, বাদও দেওয়া যায়, কারণ তা সামনে ঘটবে এমন কাজের চিহ্ন। আরবরা উরীদু আন আদরিবা বলে, আবার উরীদু আদরিবুও বলে, দুটির অর্থই 'আমি মারতে চাই'। আন সরে গেলে ক্রিয়াটি তার আগে বসা শব্দের উপরও কাজ করতে পারে, যেমন যাইদান সাওফা আদরিবু, যাইদকে আমি মারব। এ মতে আয়াতের কোনো অংশকেই বাড়তি কথা ধরার দরকার পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Small An Left Out",
+          "bn": "বাদ পড়া ছোট্ট আন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi offers two ways to read the phrase. In the first, a'budu governs ghayra, and the sense is: do I worship other than Allah in what you order me? In the second, ta'murunni governs it, with a preposition dropped: do you order me to other than Allah, that I should worship it? There an unspoken an turns the verb into a noun, which stands in for ghayra, and he sums the sense up as: do you order me to the worship of other than Allah?",
+            "bn": "কুরতুবী বাক্যাংশটি পড়ার দুটি পথ দেখান। প্রথমটিতে গাইরার উপর কাজ করছে আ'বুদু, অর্থ দাঁড়ায়: তোমরা যা আদেশ করছ তাতে কি আমি আল্লাহ ছাড়া অন্যের ইবাদত করব? দ্বিতীয়টিতে কাজ করছে তা'মুরূন্নী, আর একটি হরফে জার উহ্য: তোমরা কি আমাকে আল্লাহ ছাড়া অন্যের আদেশ দিচ্ছ, যেন আমি তার ইবাদত করি? সেখানে না-বলা আন ক্রিয়াটিকে বিশেষ্য বানিয়ে দেয়, আর তা গাইরার জায়গা নেয়। সারকথা তিনি এভাবে বলেন: তোমরা কি আমাকে আল্লাহ ছাড়া অন্যের ইবাদতের আদেশ দিচ্ছ?"
+          },
+          {
+            "en": "He then cites al-Kisa'i on why the verb ends as it does. A'budu here means an a'buda, to worship; once an was dropped, the verb took its raised ending, the u. The full form can be heard earlier in this surah, at 39:11: umirtu an a'buda Allah, I have been commanded to worship Allah. The grammarians differ over which word governs which, and this article leaves that difference with them. On every analysis the question is refusing the same thing.",
+            "bn": "ক্রিয়ার শেষটা কেন এমন, সে বিষয়ে তিনি কিসাঈর কথা আনেন। এখানে আ'বুদু মানে আন আ'বুদা, ইবাদত করা। আন বাদ পড়ায় ক্রিয়ার শেষে পেশ এসেছে, উচ্চারণে উ। পুরো রূপটা এ সূরাতেই আগে শোনা গেছে, ৩৯:১১ আয়াতে: উমিরতু আন আ'বুদাল্লাহ, আমাকে আল্লাহর ইবাদত করতে আদেশ দেওয়া হয়েছে। কোন শব্দ কার উপর কাজ করছে, তা নিয়ে ব্যাকরণবিদদের মতভেদ আছে। এ লেখা সে মতভেদ তাঁদের কাছেই রেখে দেয়। যে বিশ্লেষণই ধরা হোক, প্রশ্নটা ফিরিয়ে দিচ্ছে একই জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ta'murunni in Three Forms",
+          "bn": "তা'মুরূন্নী পড়ার তিন রূপ"
+        },
+        "p": [
+          {
+            "en": "The word for you order me has come down in three forms, and al-Qurtubi lists them. Nafi' read it with a single light nun and a fatha on the ya, ta'muruniya. Ibn 'Amir read it with two light nuns, ta'murunani, which al-Qurtubi calls the original form. The rest read a single doubled nun, the two having merged into each other: ta'murunni, the form used in this article.",
+            "bn": "'তোমরা আমাকে আদেশ করছ' বোঝানো শব্দটি তিনটি রূপে পড়া হয়েছে, কুরতুবী সেগুলো সাজিয়ে দেন। নাফি' পড়েছেন হালকা এক নূন দিয়ে, শেষের ইয়া-তে ফাতহা (যবর) রেখে: তা'মুরূনিয়া। ইবন আমির পড়েছেন হালকা দুই নূন দিয়ে: তা'মুরূনানী। কুরতুবীর ভাষায় এটাই মূল রূপ। বাকিরা পড়েছেন তাশদীদওয়ালা এক নূনে, যেখানে দুটি নূন একে অন্যের সঙ্গে মিশে গেছে: তা'মুরূন্নী। এ লেখায় এই রূপটিই ব্যবহার করা হয়েছে।"
+          },
+          {
+            "en": "Al-Baghawi gives the same three by place instead of by reader. The people of Sham read two light nuns, on the original; the people of Madinah read a single light nun, dropping the other; everyone else read a single doubled nun, by merging. Neither commentator attaches a different meaning to any of the three. In each of them the Prophet ﷺ is saying the same thing to the same people: you order me.",
+            "bn": "বাগাভী একই তিনটি রূপ জানান কারির নামে নয়, এলাকার নামে। শামের লোকেরা পড়েছেন হালকা দুই নূন, মূল রূপ অনুযায়ী। মদীনার লোকেরা অন্য নূনটি ফেলে দিয়ে পড়েছেন হালকা এক নূন। বাকি সবাই দুটিকে মিলিয়ে পড়েছেন তাশদীদওয়ালা এক নূন। তিনটি রূপের কোনোটির জন্যই এ দুই তাফসীরকার আলাদা অর্থ দেননি। প্রতিটিতেই নবী ﷺ একই লোকদের একই কথা বলছেন: তোমরা আমাকে আদেশ করছ।"
+          },
+          {
+            "en": "Al-Qurtubi also explains the choices. Abu 'Ubayd and Abu Hatim preferred the doubled nun because the word was written with a single nun in the codex of 'Uthman (RA). As for Nafi', the nun he dropped was the second, al-Qurtubi says: the repetition and the heaviness come from that nun, while the first cannot go, since it is the sign that the verb is indicative. For more he points back to his discussion of a-tuhajjunni, do you argue with me, in 6:80.",
+            "bn": "কে কেন কোনটা বেছেছেন, কুরতুবী তারও ব্যাখ্যা দেন। আবু উবাইদ ও আবু হাতিমের পছন্দ তাশদীদওয়ালা নূন, কারণ উসমান (রাঃ)-এর মুসহাফে শব্দটি এক নূনেই লেখা। আর নাফি' যে নূনটি বাদ দিয়েছেন, কুরতুবীর মতে সেটি দ্বিতীয় নূন। পুনরাবৃত্তি আর ভারী ভাবটা ওই নূন থেকেই আসে। প্রথমটি ফেলা চলে না, কারণ তা ক্রিয়ার রফা' অবস্থার চিহ্ন। বিস্তারিত জানতে তিনি পাঠককে ফিরিয়ে নেন ৬:৮০ আয়াতের আ-তুহাজ্জূন্নী, তোমরা কি আমার সঙ্গে তর্ক করছ, শব্দটির আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Command He Carries",
+          "bn": "তিনি কার হুকুম বহন করেন"
+        },
+        "p": [
+          {
+            "en": "Behind the grammar stands a plain contrast. The people in this verse are giving an order: ta'murunni comes from amr, command. The surah has already used that root of him. In 39:11 he was told to say: I have been commanded to worship Allah, making the religion sincerely His. So two orders about worship meet in this surah, the command he received from his Lord and the demand made by his people. The question in 39:64 lets them be compared, and it leaves no doubt which of them has a claim on him.",
+            "bn": "ব্যাকরণের আড়ালে আছে সোজা একটা বৈপরীত্য। এ আয়াতের লোকেরা হুকুম দিচ্ছে, তা'মুরূন্নী এসেছে আমর থেকে, যার অর্থ আদেশ। এই ধাতু সূরাটি তাঁর বেলায় আগেই ব্যবহার করেছে। ৩৯:১১ আয়াতে তাঁকে বলতে বলা হয়েছিল: আমাকে আদেশ দেওয়া হয়েছে আল্লাহর ইবাদত করতে, দীনকে একনিষ্ঠভাবে তাঁরই জন্য রেখে। ইবাদত নিয়ে তাই এ সূরায় দুটি হুকুম মুখোমুখি হয়: রবের কাছ থেকে পাওয়া আদেশ, আর কওমের দাবি। ৩৯:৬৪ আয়াতের প্রশ্ন দুটিকে তুলনা করার সুযোগ দেয়, আর কোনটা মানা তাঁর উপর জরুরি তাতে কোনো সন্দেহ রাখে না।"
+          },
+          {
+            "en": "At-Tabari gives the reason in half a line: worship is not fit for anything besides Him. Al-Muyassar repeats it in almost the same words. The objection, then, is not to the tone of these people or to their standing. What they ask for cannot rightly be given to anything they might name. Better terms would not have helped, because the fault lies in the object of the worship and not in the way it was proposed.",
+            "bn": "কারণটা তাবারী আধখানা বাক্যেই বলে দেন: তিনি ছাড়া আর কোনো কিছুই ইবাদতের উপযুক্ত নয়। মুয়াসসারেও প্রায় একই শব্দে কথাটা আছে। আপত্তি তাহলে এ লোকদের গলার সুর নিয়ে নয়, তাদের সামাজিক অবস্থান নিয়েও নয়। তারা যা চাইছে, তা তাদের বলা কোনো কিছুকেই দেওয়া চলে না। প্রস্তাবের শর্ত আরও ভালো হলেও লাভ হতো না। গলদটা প্রস্তাবের ধরনে নয়, কার ইবাদত করতে বলা হচ্ছে সেখানেই।"
+          },
+          {
+            "en": "The surah also supplies the words that answer the question. In 39:14 he is told to say Allaha a'budu, Allah it is that I worship; in 39:66 the command is bal Allaha fa'bud, rather, worship Allah. In both, the Name stands in front of the verb, in the place where this verse had put other than Allah. As-Sa'di, on 39:66, reads the sequence: having told that the ignorant were ordering him to shirk, and how ugly that is, Allah commanded him to sincerity.",
+            "bn": "প্রশ্নটার জবাবও সূরা নিজেই জুগিয়ে দেয়। ৩৯:১৪ আয়াতে তাঁকে বলতে বলা হয়েছে আল্লাহা আ'বুদু, আমি আল্লাহরই ইবাদত করি। ৩৯:৬৬ আয়াতে আদেশ এসেছে বালিল্লাহা ফা'বুদ, বরং আল্লাহরই ইবাদত করুন। দুই জায়গাতেই আল্লাহর নাম ক্রিয়ার আগে, ঠিক যে জায়গায় এ আয়াত বসিয়েছিল 'আল্লাহ ছাড়া অন্য'। ৩৯:৬৬ আয়াতের আলোচনায় সা'দী ধারাটা এভাবে পড়েন: অজ্ঞরা তাঁকে শিরকের আদেশ দিচ্ছে আর তা কত জঘন্য, এ কথা জানানোর পর আল্লাহ তাঁকে ইখলাসের আদেশ দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Knowledge That Was Missing",
+          "bn": "যে কথা তাদের জানা ছিল না"
+        },
+        "p": [
+          {
+            "en": "The verse ends by naming the people it answers: ayyuha al-jahilun, O ignorant ones. Ignorant of what? At-Tabari supplies the object, and al-Muyassar says the same: ignorant of Allah. It is a precise charge. It says nothing about their skill in trade, in speech or in the affairs of their city. The surah itself grants that they knew something: ask them who created the heavens and the earth, says 39:38, and they will surely say, Allah.",
+            "bn": "যাদের জবাব দেওয়া হচ্ছে, আয়াত শেষ হয় তাদের সম্বোধন করে: আইয়ুহাল জাহিলূন, ওহে অজ্ঞরা। কোন বিষয়ে অজ্ঞ? তাবারী সেটা বলে দেন, মুয়াসসারেও একই কথা: আল্লাহ সম্পর্কে অজ্ঞ। অভিযোগটা মাপা। ব্যবসায়, কথার দক্ষতায় বা শহর চালানোর কাজে তারা কেমন ছিল, সে নিয়ে এখানে কিছু বলা হয়নি। তারা যে কিছুটা জানত, সূরা নিজেই তা মেনে নেয়। ৩৯:৩৮ বলছে, তাদের জিজ্ঞেস করুন আসমান ও যমীন কে সৃষ্টি করেছেন, তারা অবশ্যই বলবে, আল্লাহ।"
+          },
+          {
+            "en": "As-Sa'di works out what was missing. This order, he explains, came from your ignorance. Had you known that Allah, perfect in every respect and the giver of every blessing, is the rightful object of worship, and not something deficient in every respect that can neither benefit nor harm, you would not have ordered me to do this. Read this way, the title explains as well as rebukes: it tells why such a thing could be asked at all.",
+            "bn": "কোন জানাটা বাকি ছিল, সা'দী তা খুলে বলেন। তাঁর ব্যাখ্যায় কথাটা এই: এ আদেশ এসেছে তোমাদের অজ্ঞতা থেকে। তোমরা যদি জানতে যে ইবাদতের হকদার আল্লাহ, যিনি সব দিক থেকে পূর্ণ, সব নিয়ামতের দাতা, আর এমন কিছু নয় যা সব দিক থেকে অপূর্ণ, যা উপকারও করতে পারে না, ক্ষতিও না, তাহলে আমাকে এ আদেশ দিতে না। এভাবে পড়লে সম্বোধনটা শুধু ধমক থাকে না, ব্যাখ্যাও হয়ে ওঠে। এমন কথা মুখে আনা কীভাবে সম্ভব হলো, তা এতেই বোঝা যায়।"
+          },
+          {
+            "en": "Set beside the two verses before it, the point grows clearer. 39:62 says that Allah created all things and has charge of all things; 39:63 says that the keys of the heavens and the earth are His. Someone who has taken that in has no reason left to carry worship anywhere else. This is the article's own reading of the order of the verses, but it runs the same way as as-Sa'di's words: the demand fails at the point of knowing Him.",
+            "bn": "আগের দুটি আয়াতের পাশে রাখলে কথাটা আরও পরিষ্কার হয়। ৩৯:৬২ বলে, আল্লাহ সব কিছু সৃষ্টি করেছেন, সব কিছুর দায়িত্বও তাঁর। ৩৯:৬৩ বলে, আসমান ও যমীনের চাবি তাঁরই। এ কথা যার মনে বসে গেছে, ইবাদত নিয়ে অন্য কোথাও যাওয়ার কোনো কারণ তার আর থাকে না। আয়াতগুলোর ক্রম থেকে এ অর্থ এই লেখার নিজের পাঠ, তবে সা'দীর কথাও চলে একই দিকে: দাবিটা ভেঙে পড়ে ঠিক সেখানে, যেখানে আল্লাহকে চেনার প্রশ্ন আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Title Not Ours to Give",
+          "bn": "এ সম্বোধন আমাদের হাতে দেওয়া হয়নি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. O ignorant ones is an address the Prophet ﷺ was told to speak, to people who were pressing him to worship something besides Allah. The verse describes what the text describes, and it licenses nothing against any living person or community. It gives no reader the right to throw the word at a neighbour, a relative, a follower of another religion or a Muslim he disagrees with, and it is no excuse for contempt or harm.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। 'ওহে অজ্ঞরা' সম্বোধনটি নবী ﷺ-কে বলতে বলা হয়েছিল এমন লোকদের উদ্দেশে, যারা আল্লাহ ছাড়া অন্যের ইবাদতের জন্য তাঁকে চাপ দিচ্ছিল। আয়াত যা বর্ণনা করেছে, তা-ই বর্ণনা করেছে। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। প্রতিবেশী, আত্মীয়, অন্য ধর্মের মানুষ বা মতের অমিল আছে এমন কোনো মুসলিমের দিকে শব্দটা ছুড়ে দেওয়ার অধিকার কোনো পাঠককে দেওয়া হয়নি। কাউকে তুচ্ছ করার বা কারও ক্ষতি করার অজুহাতও এটা নয়।"
+          },
+          {
+            "en": "The Qur'an also tells believers how to behave when the ignorant are the ones speaking. In 25:63 the servants of the Most Merciful, when the ignorant address them, answer with words of peace; the reflection on 25:63 takes that up. None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse, so none is quoted. What the verse itself shows is a refusal that is complete and still takes the form of a question, which leaves the listener something to think about.",
+            "bn": "অজ্ঞরা যখন কথা বলতে আসে, তখন মুমিনের আচরণ কেমন হবে, কুরআন তা-ও শিখিয়েছে। ২৫:৬৩ আয়াতে রহমানের বান্দাদের যখন অজ্ঞরা সম্বোধন করে, তাঁরা জবাব দেন শান্তির কথায়। ২৫:৬৩ আয়াতের আলোচনায় তা বিস্তারিত আছে। এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি, তাই কোনো হাদীস উদ্ধৃত করা হলো না। আয়াতটি নিজে যা দেখায় তা হলো, অস্বীকার পুরোপুরি হয়েও প্রশ্নের রূপ নিতে পারে। তাতে শ্রোতার জন্য ভাবার কিছু থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pressure That Never Says Worship",
+          "bn": "যে চাপ ইবাদতের নাম নেয় না"
+        },
+        "p": [
+          {
+            "en": "Few readers will ever be told in so many words to worship something else. The pressure usually comes without the name. It may be a custom kept because the elders kept it, which is close to what al-Qurtubi describes, or a bargain in which each side gives up a little, which is close to the report in Ibn Kathir. The verse suggests a way to test either: take away the polite wording, put other than Allah at the front of the sentence, and hear how it sounds. It is a test for the reader's own heart, not a verdict on anyone else.",
+            "bn": "অন্য কিছুর ইবাদত করো, এমন কথা সরাসরি খুব কম পাঠককেই শুনতে হবে। চাপ সাধারণত আসে নাম না বলে। হতে পারে তা কোনো রেওয়াজ, যা মুরব্বিরা মানতেন বলেই মানা হচ্ছে। কুরতুবীর বর্ণনার সঙ্গে এর মিল আছে। হতে পারে তা কোনো আপস, যেখানে দুই পক্ষই একটু একটু ছাড় দেয়। ইবন কাসীরের আনা বর্ণনার সঙ্গে এর মিল আছে। দুটিকেই যাচাই করার পথ আয়াতটি দেখিয়ে দেয়: ভদ্র মোড়কটা সরান, বাক্যের শুরুতে 'আল্লাহ ছাড়া অন্য' কথাটা বসান, তারপর শুনুন কেমন লাগে। এ যাচাই নিজের অন্তরের জন্য, অন্য কারও উপর রায় দেওয়ার জন্য নয়।"
+          },
+          {
+            "en": "The verse also turns as-Sa'di's explanation towards the person reading. If that demand came from not knowing Allah, then knowing Him is what steadies a heart when the demand arrives. Learn His names, count what He has given, and notice how little anyone else can add or take away. Then ask: whose orders have I been obeying without ever asking what they want of me? And when the next order comes, will I know my answer before I have counted what it may cost?",
+            "bn": "সা'দীর ব্যাখ্যা শেষে ফিরে আসে পাঠকের নিজের দিকে। ওই দাবি যদি আল্লাহকে না চেনা থেকে এসে থাকে, তাহলে দাবির মুখে অন্তরকে স্থির রাখবে তাঁকে চেনাই। তাঁর নামগুলো শিখুন, তিনি কী কী দিয়েছেন গুনে দেখুন, আর খেয়াল করুন অন্য কেউ তাতে কত সামান্যই যোগ করতে বা কেড়ে নিতে পারে। তারপর নিজেকে জিজ্ঞেস করুন: কার হুকুম আমি মেনে চলছি, অথচ সে আমার কাছে কী চায় তা কখনো জানতে চাইনি? পরের হুকুমটা যখন আসবে, দাম কত পড়বে তা হিসাব করার আগেই কি আমার জবাব জানা থাকবে?"
+          }
+        ]
+      }
+    ]
+  },
   "39:65": {
     "sections": [
       {

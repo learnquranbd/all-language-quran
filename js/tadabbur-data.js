@@ -68683,6 +68683,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one but Allah can bring the Last Day, delay it or lift its hardship: leave its time with Him, and make Him the first you turn to, not the last.",
     "lessonBn": "শেষ দিন আনা, পেছানো বা তার কষ্ট সরানো আল্লাহ ছাড়া কারও সাধ্যে নেই। তার সময় তাঁর হাতেই ছেড়ে দিন, আর সবার শেষে নয়, সবার আগে তাঁর দিকেই ফিরুন।"
+  },
+  "39:64": {
+    "reflectionEn": "Some people wanted the Prophet ﷺ to worship what they worshipped. The answer he is given is a question, and it puts the impossible part first: other than Allah? Is that what you order me to worship? It calls them ignorant, because no one who knew who Allah is could ask for such a thing. That word was his to deliver, and it is not mine to throw at a neighbour. But I can stand where he stood. Orders reach me too, seldom spoken aloud: from a crowd, a family habit, a career, my own wish to be liked. Some of them ask for what belongs to Allah alone. Do I notice when that happens? And do I know Him well enough to refuse?",
+    "reflectionBn": "কিছু লোক চাইছিল, তারা যার ইবাদত করে নবী ﷺ-ও তারই ইবাদত করুন। তাঁকে যে জবাব শেখানো হলো, তা একটা প্রশ্ন। আর সবচেয়ে অসম্ভব কথাটাই তাতে সবার আগে: আল্লাহ ছাড়া অন্য কারও? তোমরা কি আমাকে তারই ইবাদত করতে বলছ? তাদের ডাকা হলো অজ্ঞ বলে। কারণ আল্লাহকে যে চেনে, সে এমন আবদার করতেই পারে না। এ শব্দ পৌঁছে দেওয়ার দায়িত্ব ছিল তাঁর, প্রতিবেশীর দিকে ছুড়ে মারার জন্য তা আমার হাতে দেওয়া হয়নি। তবে তিনি যেখানে দাঁড়িয়েছিলেন, আমি সেখানে দাঁড়াতে পারি। হুকুম আমার কাছেও আসে, মুখ ফুটে বলা হয় কমই। আসে ভিড়ের কাছ থেকে, পরিবারের অভ্যাস থেকে, চাকরি থেকে, সবার প্রিয় হওয়ার নিজের ইচ্ছা থেকে। তার কোনো কোনোটা এমন জিনিস চেয়ে বসে, যা শুধু আল্লাহর হক। তখন কি আমি টের পাই? আর না বলার মতো করে তাঁকে কি আমি চিনি?",
+    "pointsEn": [
+      "Which order in my life do I obey without ever having asked what it wants from me?",
+      "If I put the words other than Allah in front of what is being asked of me this week, how does it sound?",
+      "Is there a custom I keep only because my elders kept it, and have I ever checked it against what Allah has asked?",
+      "What do I know about Allah that would make refusing easier the next time I am pressed?",
+      "When someone presses me about my faith, can I answer firmly without reaching for an insult?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে এমন কোন হুকুম আছে যা আমি মেনেই চলেছি, অথচ সে আমার কাছে কী চায় তা কখনো জিজ্ঞেস করিনি?",
+      "এ সপ্তাহে আমার কাছে যা চাওয়া হচ্ছে, তার আগে 'আল্লাহ ছাড়া অন্য কারও জন্য' কথাটা বসালে শুনতে কেমন লাগে?",
+      "এমন কোনো রেওয়াজ কি আমি ধরে রেখেছি শুধু মুরব্বিরা মানতেন বলে? আল্লাহ যা চেয়েছেন, তার সঙ্গে কি কখনো মিলিয়ে দেখেছি?",
+      "আল্লাহ সম্পর্কে কোন কথাটা জানা থাকলে পরের বার চাপের মুখে না বলা আমার জন্য সহজ হবে?",
+      "দীন নিয়ে কেউ চাপ দিলে আমি কি কটু কথা না বলেও শক্ত জবাব দিতে পারি?"
+    ],
+    "lessonEn": "Come to know Allah so well that no custom, crowd or bargain can order your worship away from Him, and refuse such orders firmly, without contempt for anyone.",
+    "lessonBn": "আল্লাহকে এমনভাবে চিনুন যেন কোনো রেওয়াজ, ভিড় বা আপসের প্রস্তাব আপনার ইবাদত তাঁর কাছ থেকে সরিয়ে নিতে না পারে। এমন হুকুম শক্তভাবে ফিরিয়ে দিন, তবে কাউকে তুচ্ছ না করে।"
   }
 };
 
