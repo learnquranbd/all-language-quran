@@ -68185,6 +68185,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for the harvest He completed before loss teaches you its worth, and treat the one whose harvest failed as someone to help, never as someone to judge.",
     "lessonBn": "ক্ষতি এসে ফসলের দাম শেখানোর আগেই আল্লাহর শোকর করুন, কারণ তিনিই তা পূর্ণ করেছেন। আর যার ফসল মার খেয়েছে, তার বিচার করতে যাবেন না, তার পাশে দাঁড়ান।"
+  },
+  "60:5": {
+    "reflectionEn": "They have just told their own people that they are done with the idols. They stand exposed, and now they turn to Allah. I would have asked first for safety. They ask for something larger: do not make us a trial for those who disbelieve. Do not let what happens to us become someone's reason to think the truth is false. Then, in the same breath, they ask to be forgiven. The people held up as a model make no claim for themselves. They have stood firm, and they still ask to be forgiven. When I am hurt for doing right, do I look only at the one hurting me? Or do I also ask my Lord to cover what is wrong in me?",
+    "reflectionBn": "নিজেদের লোকদের তাঁরা এইমাত্র জানিয়ে দিয়েছেন, মূর্তির সঙ্গে তাঁদের আর কোনো সম্পর্ক নেই। মাথার উপর কোনো আড়াল নেই। এবার তাঁরা আল্লাহর দিকে ফিরলেন। আমি হলে সবার আগে নিরাপত্তা চাইতাম। তাঁরা চাইলেন আরও বড় কিছু: যারা কুফরি করে, আমাদেরকে তাদের জন্য ফিতনা বানিয়ো না। আমাদের উপর যা ঘটে, তা দেখে কেউ যেন সত্যকে মিথ্যা না ভাবে। তারপর একই নিঃশ্বাসে তাঁরা মাফ চাইলেন। যাঁদের আদর্শ হিসেবে তুলে ধরা হয়েছে, তাঁরা নিজেদের জন্য কোনো দাবি তোলেননি। দৃঢ় থেকেছেন, তবু মাফ চেয়েছেন। ভালো কাজ করতে গিয়ে আঘাত পেলে আমি কি শুধু আঘাতকারীর দিকেই তাকাই? নাকি আমার ভেতরের দোষগুলো ঢেকে দিতেও রবকে বলি?",
+    "pointsEn": [
+      "When I am in trouble, what do I ask Allah for first, and what do I forget to ask for?",
+      "Has anyone thought less of faith because of the way I carried a loss or a defeat?",
+      "Do I ever treat success as proof that I am right, or someone's hardship as proof that they are wrong?",
+      "After doing something brave or good, do I still ask forgiveness, or do I feel I have earned a rest from it?",
+      "Which fault of mine has Allah kept hidden, and have I thanked Him by leaving it?"
+    ],
+    "pointsBn": [
+      "বিপদে পড়লে আমি আল্লাহর কাছে সবার আগে কী চাই, আর কোনটা চাইতে ভুলে যাই?",
+      "কোনো ক্ষতি বা পরাজয় আমি যেভাবে সামলেছি, তা দেখে কারও চোখে কি ঈমানের মূল্য কমে গেছে?",
+      "সফল হলেই কি আমি ধরে নিই আমি ঠিক? কারও কষ্ট দেখলে কি ধরে নিই সে ভুল পথে আছে?",
+      "সাহসের বা ভালো কোনো কাজ করার পরও কি আমি মাফ চাই, নাকি ভাবি এবার আর না চাইলেও চলে?",
+      "আমার কোন দোষটা আল্লাহ আজও গোপন রেখেছেন? সেটা ছেড়ে দিয়ে কি আমি তাঁর শুকরিয়া আদায় করেছি?"
+    ],
+    "lessonEn": "Ask Allah that your hardship never becomes anyone's reason to doubt the truth, and ask Him in the same prayer to forgive you.",
+    "lessonBn": "আল্লাহর কাছে চান, আপনার কষ্ট যেন কারও সত্যকে সন্দেহ করার কারণ না হয়। আর একই দোয়ায় নিজের গুনাহের জন্য মাফ চান।"
   }
 };
 

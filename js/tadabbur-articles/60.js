@@ -467,6 +467,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "60:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "When Reliance Turns to Asking",
+          "bn": "ভরসার পর এবার চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Rabbana la taj'alna fitnatan li-lladhina kafaru wa-ghfir lana rabbana: our Lord, do not make us a trial for those who disbelieve, and forgive us, our Lord. At-Tabari introduces the words as a report of what Ibrahim (AS), the close friend of Allah, and those with him said. They carry straight on from the end of 60:4, where the same speakers say that they rely on Allah, that they have turned to Him and that the return is to Him. Who those companions were is discussed there. Here the declaring is over and the asking begins.",
+            "bn": "রাব্বানা লা তাজআলনা ফিতনাতাল লিল্লাযীনা কাফারূ ওয়াগফির লানা রাব্বানা: হে আমাদের রব, যারা কুফরি করে আমাদেরকে তাদের জন্য ফিতনা বানিয়ো না, আর আমাদের মাফ করো, হে আমাদের রব। তাবারী কথাগুলো আনেন আল্লাহর খলীল ইবরাহীম (আঃ) ও তাঁর সঙ্গীদের উক্তি হিসেবে। ৬০:৪ আয়াতের শেষ থেকেই কথা এগিয়ে চলে। সেখানে এই মানুষগুলোই বলেন, তাঁদের ভরসা আল্লাহর উপর, তাঁরা তাঁরই দিকে ফিরেছেন, আর ফিরে যাওয়াও তাঁরই কাছে। সঙ্গীরা কারা, সে আলোচনা ওই আয়াতে আছে। এখানে ঘোষণা শেষ, চাওয়া শুরু।"
+          },
+          {
+            "en": "The verse is thirteen words in Arabic. It makes two requests, one about the disbelievers and one about the speakers themselves, calls on the Lord twice, and closes on two of His names. Its place in the surah gives the first request its weight. In 60:2 the believers were told what their opponents would do if they gained the upper hand: stretch out hands and tongues with harm, and wish that they would disbelieve. Here a people facing opposition of their own put the matter before Allah. That link rests on the surah's order; the commentaries read here do not spell it out.",
+            "bn": "আরবিতে আয়াতটি তেরো শব্দের। এতে দুটি চাওয়া আছে। একটি কাফিরদের নিয়ে, অন্যটি যাঁরা দোয়া করছেন তাঁদের নিজেদের নিয়ে। রবকে ডাকা হয়েছে দুবার, আর শেষ হয়েছে তাঁর দুটি নামে। সূরায় আয়াতটির জায়গা দেখলে প্রথম চাওয়ার ওজন বোঝা যায়। ৬০:২ আয়াতে ঈমানদারদের জানানো হয়েছে, বিরোধীরা তাঁদের কাবু করতে পারলে কী করবে: ক্ষতি করতে হাত ও জিহ্বা বাড়াবে, আর চাইবে তাঁরাও কুফরি করুন। এখানে আরেক দল মানুষ নিজেদের বিরোধীদের সামনে দাঁড়িয়ে ব্যাপারটা আল্লাহর কাছে তুলে দেন। এই যোগসূত্র সূরার বিন্যাস থেকে নেওয়া। এখানে পড়া তাফসীরগুলো কথাটা খুলে বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Winning Mistaken for Truth",
+          "bn": "জয়কে সত্য ভেবে বসা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari glosses the first request in his own words: do not make us a fitna for those who denied Your oneness and worshipped others, by giving them power over us, so that they see themselves as on the truth and us as on falsehood. The trial here falls on the other side: the believers would suffer the defeat, but the people misled by it would be the ones who won. The reflection on 10:85 follows the same fear among the people of Musa (AS) under Pharaoh. Here at-Tabari names the opponents by their denial of Allah's oneness and their worship of others, the very matter of the break in 60:4.",
+            "bn": "প্রথম চাওয়াটি তাবারী নিজের ভাষায় খুলে বলেন: যারা তোমার একত্ব অস্বীকার করেছে আর অন্যের ইবাদত করেছে, তাদেরকে আমাদের উপর ক্ষমতা দিয়ে আমাদেরকে তাদের জন্য ফিতনা বানিয়ো না। তাহলে তারা দেখবে, তারা হকের উপর আর আমরা বাতিলের উপর। ফিতনাটা এখানে পড়ে অন্য পক্ষের উপর। হার হতো ঈমানদারদের, কিন্তু সেই হার দেখে বিভ্রান্ত হতো যারা জিতেছে তারা। ফিরআউনের অধীনে মূসা (আঃ)-এর লোকদের এই একই ভয়ের কথা আছে ১০:৮৫ আয়াতের ভাবনায়। এখানে তাবারী বিরোধীদের পরিচয় দেন আল্লাহর একত্ব অস্বীকার আর অন্যের ইবাদত দিয়ে। ৬০:৪ আয়াতে সম্পর্কচ্ছেদের কারণও ছিল ঠিক এটাই।"
+          },
+          {
+            "en": "Others say it more briefly. At-Tabari relays from Qatada: do not let them prevail over us, so that they are tempted by it, thinking that they prevailed over us only because of some truth they are on. Al-Baghawi quotes az-Zajjaj to the same effect. Al-Qurtubi puts this sense first: do not let our enemy prevail over us, so that they suppose they are on the truth and are tempted by that. Ibn Kathir, after quoting Qatada, notes that this is the view Ibn Jarir, that is at-Tabari, chose.",
+            "bn": "অন্যরা কথাটা বলেন আরও সংক্ষেপে। তাবারী কাতাদা থেকে আনেন: তাদেরকে আমাদের উপর জয়ী কোরো না, তাহলে তারা এতে ফিতনায় পড়বে। ভাববে, তারা কোনো হকের উপর আছে বলেই আমাদের উপর জয়ী হয়েছে। বাগাভী যাজ্জাজ থেকে একই মর্মের কথা আনেন। কুরতুবী এই অর্থটাই আগে রাখেন: আমাদের শত্রুকে আমাদের উপর জয়ী কোরো না, তাহলে তারা নিজেদের হকের উপর ভাববে আর তাতে ফিতনায় পড়বে। কাতাদার কথা এনে ইবন কাসীর জানান, ইবন জারীর, অর্থাৎ তাবারী, এ মতটিই বেছে নিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Trial Would It Be?",
+          "bn": "ফিতনায় পড়ত কারা?"
+        },
+        "p": [
+          {
+            "en": "A second reading turns the trial round. At-Tabari relays from Ibn 'Abbas (RA): la tusallithum 'alayna fa-yaftinuna, do not give them power over us, so that they put us to trial. Ibn Kathir cites it too, through 'Ali ibn Abi Talha. Now the people in danger are the believers. Al-Qurtubi records this sense second, under the words it is said, and adds to it: so that they put us to trial and torment us. Al-Muyassar names what would be at stake: so that they turn us away from our religion.",
+            "bn": "দ্বিতীয় একটি ব্যাখ্যায় ফিতনার দিকটা উল্টে যায়। তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন: লা তুসাল্লিতহুম আলাইনা ফাইয়াফতিনূনা, তাদেরকে আমাদের উপর ক্ষমতা দিয়ো না, তাহলে তারা আমাদের ফিতনায় ফেলবে। ইবন কাসীরও এটি আনেন, আলী ইবন আবী তালহার সূত্রে। এবার বিপদে আছেন ঈমানদাররা নিজেরাই। কুরতুবী এ অর্থ রাখেন দ্বিতীয় স্থানে, 'বলা হয়' কথাটি দিয়ে, আর একটু যোগ করেন: তারা আমাদের ফিতনায় ফেলবে ও শাস্তি দেবে। কী হারানোর ভয়, তা বলে দেয় মুয়াসসার: তারা আমাদেরকে দ্বীন থেকে সরিয়ে দেবে।"
+          },
+          {
+            "en": "At-Tabari sets this saying beside those of Mujahid and Qatada, under the remark that the people of interpretation said the like of what he had said, and he marks no dispute. Yet the verbs point two ways. In Qatada's words the disbelievers are tempted; in the words of Ibn 'Abbas (RA) they do the tempting. Al-Qurtubi lists the two apart. Al-Muyassar joins them with or. As-Sa'di joins them with also: they would put us to trial, and they would be put to trial themselves. None of these commentators rules either sense out.",
+            "bn": "তাবারী এ উক্তিটি রাখেন মুজাহিদ ও কাতাদার উক্তির পাশেই। শুরুতে বলে দেন, তিনি যা বলেছেন ব্যাখ্যাকারেরাও তেমনই বলেছেন। কোনো মতভেদের কথা তিনি তোলেন না। তবু ক্রিয়াগুলো দুই দিকে ইশারা করে। কাতাদার কথায় কাফিররা নিজেরা ফিতনায় পড়ে। ইবন আব্বাস (রাঃ)-এর কথায় তারা অন্যকে ফিতনায় ফেলে। কুরতুবী দুটিকে আলাদা করে লেখেন। মুয়াসসার জোড়েন 'অথবা' দিয়ে। সা'দী জোড়েন 'আরও' দিয়ে: তারা আমাদের ফিতনায় ফেলবে, আবার নিজেরাও ফিতনায় পড়বে। এই তাফসীরকারদের কেউ কোনো অর্থকে বাতিল করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A False Lesson From Pain",
+          "bn": "কষ্ট দেখে ভুল হিসাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, Ibn Kathir and al-Baghawi also bring Mujahid's explanation to this verse, and Ibn Kathir adds that ad-Dahhak said likewise. It is the saying about punishment at the enemy's hands or from Allah Himself, and the reflection on 10:85 sets it out. Al-Muyassar builds it into its own summary here, and in an order of its own: first Your punishing us, and only then the disbelievers being given power over us. A hardship with no enemy's hand in it stands at the head of the sentence.",
+            "bn": "তাবারী, ইবন কাসীর ও বাগাভী এ আয়াতে মুজাহিদের ব্যাখ্যাও আনেন। ইবন কাসীর জানান, দাহহাকও এমনই বলেছেন। কথাটি শত্রুর হাতে শাস্তি কিংবা খোদ আল্লাহর পক্ষ থেকে শাস্তি নিয়ে, আর তা খুলে বলা আছে ১০:৮৫ আয়াতের ভাবনায়। মুয়াসসার এখানে সেটিকে নিজের সারকথায় গেঁথে নেয়, নিজের মতো করে সাজিয়ে: আগে আসে তোমার শাস্তি দেওয়া, তারপর আমাদের উপর কাফিরদের ক্ষমতা পাওয়া। যে কষ্টে কোনো শত্রুর হাত নেই, বাক্যের শুরুতে জায়গা পায় সেটিই।"
+          },
+          {
+            "en": "Al-Muyassar then names where such a misreading of the believers' suffering leads: so they increase in disbelief. As-Sa'di ends in the same place, with an increase in disbelief and transgression. The believers ask not to be made evidence for it. The prayer of the people of Musa (AS) in 10:85 uses nearly the same words about a wrongdoing people. Set side by side, and this comparison is our own, the two prayers part in what comes next. There the following request is for rescue, by Allah's mercy, from the disbelieving people (10:86). Here it is for forgiveness.",
+            "bn": "ঈমানদারদের কষ্ট দেখে এমন ভুল হিসাব মানুষকে কোথায় নিয়ে যায়, মুয়াসসার তারপর তা বলে: ফলে তারা কুফরিতে আরও বাড়বে। সা'দীর কথাও সেখানেই গিয়ে থামে, কুফরি ও সীমালঙ্ঘন বেড়ে যাওয়ায়। ঈমানদাররা চান, তাঁদেরকে যেন এ হিসাবের প্রমাণ বানানো না হয়। ১০:৮৫ আয়াতে মূসা (আঃ)-এর লোকদের দোয়ায় যালিম সম্প্রদায়কে নিয়ে প্রায় একই শব্দ আছে। পাশাপাশি রাখলে দেখা যায়, দুটি দোয়া আলাদা হয় পরের চাওয়ায়। এ তুলনা আমাদের নিজেদের। সেখানে এরপর চাওয়া হয় আল্লাহর রহমতে কাফির সম্প্রদায় থেকে উদ্ধার (১০:৮৬)। এখানে চাওয়া হয় মাফ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking Inward for the Cause",
+          "bn": "কারণ খোঁজা নিজের ভেতরে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a phrase that none of the other commentaries read here has: bi-dhunubina, by our sins. Do not give them power over us because of our sins, he writes, so that they put us to trial and keep us from whatever matters of faith they are able to. The harm he pictures is not only to the body; it includes being barred from living the faith. And the cause he names is not the enemy's strength. The believers look for it in themselves, and so the next request, for forgiveness, follows closely on the first.",
+            "bn": "সা'দী এমন একটি কথা যোগ করেন, যা এখানে পড়া অন্য কোনো তাফসীরে নেই: বিযুনূবিনা, আমাদের গুনাহের কারণে। তিনি লেখেন, আমাদের গুনাহের কারণে তাদেরকে আমাদের উপর ক্ষমতা দিয়ো না। তাহলে তারা আমাদের ফিতনায় ফেলবে, আর ঈমানের যেসব কাজে বাধা দেওয়ার সাধ্য তাদের আছে তাতে বাধা দেবে। তিনি যে ক্ষতির ছবি আঁকেন তা শুধু শরীরের নয়। দ্বীন মেনে চলতে না পারাও তার মধ্যে আছে। কারণ হিসেবে তিনি শত্রুর শক্তির কথা বলেন না। ঈমানদাররা কারণ খোঁজেন নিজেদের ভেতরে। তাই পরের চাওয়া, মাগফিরাত, প্রথমটির গা ঘেঁষেই আসে।"
+          },
+          {
+            "en": "He draws the same link at 3:147, where believers who fought beside a prophet ask for forgiveness, for firm feet and for help against the disbelieving people. They knew, as-Sa'di writes there, that sins and excess are among the greatest causes of being left without help, and that giving them up is among the causes of victory. But this is something people say of themselves, in prayer. It gives nobody the right to tell a person under oppression that their own sins brought it on. In 60:1 the believers were driven out because they believed in Allah.",
+            "bn": "৩:১৪৭ আয়াতেও তিনি একই যোগসূত্র টানেন। সেখানে একজন নবীর পাশে লড়াই করা ঈমানদাররা চান মাগফিরাত, পায়ের দৃঢ়তা আর কাফির সম্প্রদায়ের বিরুদ্ধে সাহায্য। সা'দী সেখানে লেখেন, তাঁরা জানতেন গুনাহ আর বাড়াবাড়ি সাহায্য হারানোর সবচেয়ে বড় কারণগুলোর মধ্যে পড়ে, আর এসব ছেড়ে দেওয়া বিজয়ের একটি কারণ। তবে এ কথা মানুষ বলে নিজের সম্পর্কে, দোয়ার ভেতরে। যার উপর যুলুম হচ্ছে, তাকে গিয়ে 'এটা তোমারই গুনাহের ফল' বলার অধিকার এতে কেউ পায় না। ৬০:১ আয়াতে ঈমানদারদের বের করে দেওয়া হয়েছিল আল্লাহর প্রতি ঈমান আনার কারণেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covered, Then Pardoned",
+          "bn": "ঢেকে রাখা, তারপর মাফ"
+        },
+        "p": [
+          {
+            "en": "Wa-ghfir lana rabbana: and forgive us, our Lord. At-Tabari explains the request through covering: cover our sins over for us, by Your pardoning us for them, our Lord. Al-Muyassar says nearly the same. Ibn Kathir divides it in two: cover our sins from others besides You, and pardon them in what is between us and You. One half concerns people, who do not see. The other concerns Allah, who has seen. A fault can stay hidden from everyone and still be unpardoned, so on his reading the prayer asks for both.",
+            "bn": "ওয়াগফির লানা রাব্বানা: আর আমাদের মাফ করো, হে আমাদের রব। তাবারী এ চাওয়াকে বোঝান ঢেকে রাখা দিয়ে: হে আমাদের রব, আমাদের গুনাহ মাফ করে দিয়ে সেগুলো ঢেকে দাও। মুয়াসসারের কথাও প্রায় একই। ইবন কাসীর একে দুই ভাগ করেন: তুমি ছাড়া অন্য সবার কাছ থেকে আমাদের গুনাহ ঢেকে রাখো, আর আমাদের ও তোমার মাঝখানের হিসাবে তা মাফ করে দাও। এক ভাগ মানুষকে নিয়ে, যারা দেখেনি। আরেক ভাগ আল্লাহকে নিয়ে, যিনি দেখেছেন। কোনো দোষ সবার কাছে গোপন থেকেও মাফ না হওয়া থাকতে পারে। তাই তাঁর ব্যাখ্যায় দোয়াটি দুটোই চায়।"
+          },
+          {
+            "en": "As-Sa'di says what needs forgiving: the sins and bad deeds we have committed, and the commands in which we have fallen short. Things done and things left undone both count. The commentaries read here name no sin of Ibrahim (AS), and the request does not report any. What it shows is how the people of 60:4, held up as an excellent model, speak to their Lord. They have just stood apart from their own people's worship, and nothing in the prayer offers that stand as payment. They simply ask to be forgiven.",
+            "bn": "কী মাফ চাওয়া হচ্ছে, সা'দী তা বলেন: আমরা যেসব গুনাহ ও মন্দ কাজ করেছি, আর যেসব হুকুম পালনে কমতি করেছি। যা করা হয়েছে আর যা করা হয়নি, দুটোই এর মধ্যে আছে। এখানে পড়া কোনো তাফসীর ইবরাহীম (আঃ)-এর কোনো গুনাহের কথা বলেনি, আর এ চাওয়াও তেমন কোনো ঘটনার খবর নয়। এটি দেখায়, ৬০:৪ আয়াতে যাঁদের উত্তম আদর্শ বলা হয়েছে, তাঁরা রবের সঙ্গে কীভাবে কথা বলেন। এইমাত্র তাঁরা নিজেদের লোকদের উপাসনা থেকে আলাদা হয়ে দাঁড়িয়েছেন। দোয়ায় সেই কাজের কোনো দাম তাঁরা দাবি করেন না। শুধু মাফ চান।"
+          },
+          {
+            "en": "Two general narrations, which no commentary read here attaches to this verse, touch the same pair. In Sahih Muslim (2590), from Abu Hurayrah (RA), the servant whose fault Allah hides in this world is promised that cover on the Day of Resurrection too; the wording is in the reflection on 2:72. In Sahih al-Bukhari (2441), from Ibn 'Umar (RA), a believer hears that the sins screened for him in the world are forgiven him on that Day; the wording is in the reflection on 69:19. There the cover comes first and the pardon after it.",
+            "bn": "দুটি সাধারণ হাদীস এই জোড়াটিকেই ছুঁয়ে যায়, যদিও এখানে পড়া কোনো তাফসীর সেগুলোকে এ আয়াতের সঙ্গে জোড়েনি। সহীহ মুসলিমে (২৫৯০) আবূ হুরায়রা (রাঃ)-এর বর্ণনায় আছে, দুনিয়ায় আল্লাহ যে বান্দার দোষ গোপন রাখেন, কিয়ামতের দিনও তা গোপন রাখার আশ্বাস তার জন্য রয়েছে। এর ভাষ্য আছে ২:৭২ আয়াতের ভাবনায়। সহীহ বুখারীতে (২৪৪১) ইবন উমার (রাঃ)-এর বর্ণনায় একজন মু'মিন শোনেন, দুনিয়ায় তাঁর যে গুনাহগুলো আড়াল করা হয়েছিল, সেদিন সেগুলো মাফ করা হলো। এর ভাষ্য আছে ৬৯:১৯ আয়াতের ভাবনায়। সেখানে আগে আড়াল, পরে মাফ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Might as Warning and Shelter",
+          "bn": "একই নামে সতর্কতা ও আশ্রয়"
+        },
+        "p": [
+          {
+            "en": "Innaka anta l-'Azizu l-Hakim: indeed it is You who are the Mighty, the Wise. The commentators do not explain the first name in one way. At-Tabari says: severe in vengeance against whoever He takes vengeance on. Ibn Kathir explains it from the side of the one praying: whoever takes refuge with Him is not wronged. As-Sa'di says the One who overpowers everything, and al-Muyassar the One who is not overcome. The name is a warning in one gloss and a shelter in another, and people afraid of a stronger enemy have reason to hear both.",
+            "bn": "ইন্নাকা আনতাল আযীযুল হাকীম: নিশ্চয়ই তুমিই পরাক্রমশালী, প্রজ্ঞাময়। প্রথম নামটি তাফসীরকারেরা একভাবে ব্যাখ্যা করেন না। তাবারী বলেন, যার কাছ থেকে তিনি প্রতিশোধ নেন, তার উপর তাঁর প্রতিশোধ কঠিন। ইবন কাসীর দেখেন দোয়াকারীর দিক থেকে: যে তাঁর কাছে আশ্রয় নেয়, তার উপর যুলুম হয় না। সা'দী বলেন, যিনি সবকিছুর উপর প্রবল। মুয়াসসার বলেন, যাঁকে কেউ হারাতে পারে না। একই নাম এক ব্যাখ্যায় সতর্কবাণী, আরেক ব্যাখ্যায় আশ্রয়। যারা নিজেদের চেয়ে শক্তিশালী শত্রুর ভয়ে আছে, তাদের দুটোই শোনার কারণ আছে।"
+          },
+          {
+            "en": "On al-Hakim, at-Tabari says He is wise in managing His creation and in turning them to what is good for them. Ibn Kathir says: in Your words, Your acts, Your law and Your decree. As-Sa'di says He puts things in their places, and then turns both names into a plea: so by Your might and Your wisdom help us against our enemies, forgive us our sins and mend our faults. A reader might expect names of mercy after a request for pardon. The same two names follow a mention of forgiveness in 5:118, and the commentators' answers are given there.",
+            "bn": "আল-হাকীম নিয়ে তাবারী বলেন, সৃষ্টিকে পরিচালনায় আর তাদেরকে তাদের কল্যাণের দিকে ফেরানোয় তিনি প্রজ্ঞাময়। ইবন কাসীর বলেন, তোমার কথায়, কাজে, শরীয়তে ও তাকদীরে। সা'দী বলেন, তিনি প্রতিটি জিনিস তার নিজের জায়গায় রাখেন। এরপর দুটি নাম দিয়েই তিনি দোয়া সাজান: তোমার পরাক্রম ও প্রজ্ঞা দিয়ে শত্রুদের বিরুদ্ধে আমাদের সাহায্য করো, আমাদের গুনাহ মাফ করো, আমাদের দোষত্রুটি শুধরে দাও। মাফ চাওয়ার পর পাঠক হয়তো রহমতের কোনো নাম আশা করবেন। ৫:১১৮ আয়াতেও ক্ষমার কথার পর এই দুটি নামই এসেছে। তাফসীরকারদের জবাব সেখানে দেওয়া আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praying It Without Enmity",
+          "bn": "বিদ্বেষ ছাড়াই এই দোয়া"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a hadith to this verse or reports an occasion for its revelation. The verse relates a prayer of Ibrahim (AS) and those with him, among a people who worshipped idols. It describes what it describes, and licenses nothing against any living person or community. Its own words ask for protection and pardon; they do not call down harm on anyone. The surah goes on to hold out hope of affection in 60:7, and in 60:8 it leaves room for kindness and justice toward those who have not fought the believers over religion or driven them out.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও জানায়নি। আয়াতটি ইবরাহীম (আঃ) ও তাঁর সঙ্গীদের একটি দোয়ার কথা বলে, যাঁরা ছিলেন মূর্তিপূজারী এক জাতির মধ্যে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এর নিজের শব্দগুলো সুরক্ষা আর মাফ চায়, কারও উপর অনিষ্ট ডেকে আনে না। এরপর সূরাটি ৬০:৭ আয়াতে ভালোবাসার আশা জাগায়। ৬০:৮ আয়াতে জায়গা রাখে তাদের প্রতি সদাচরণ ও ইনসাফের, যারা দ্বীনের কারণে ঈমানদারদের সঙ্গে যুদ্ধ করেনি, তাদের ঘরছাড়াও করেনি।"
+          },
+          {
+            "en": "Anyone under strain can say this prayer. It asks that hardship not make the truth look false to those watching, and that pressure not pull the believer away from it. Then it turns to the person praying and asks for cover and pardon. It has something to say in good times as well. If defeat does not prove that people were wrong, then success does not prove that I am right. Two concerns stay side by side: what others may conclude about faith from my life, and what Allah knows of me that they do not.",
+            "bn": "চাপে থাকা যে কেউ এই দোয়া করতে পারেন। এতে চাওয়া হয়, কষ্ট দেখে দর্শকের চোখে সত্য যেন মিথ্যা হয়ে না যায়, আর চাপ যেন ঈমানদারকে সত্য থেকে সরিয়ে না নেয়। তারপর দোয়া ফেরে দোয়াকারীর নিজের দিকে, চায় আড়াল ও মাফ। সুখের দিনের জন্যও এতে কথা আছে। হেরে যাওয়া যদি কারও ভুল হওয়ার প্রমাণ না হয়, তবে সফল হওয়াও আমার ঠিক হওয়ার প্রমাণ নয়। দুটি চিন্তা পাশাপাশি থাকে: আমার জীবন দেখে মানুষ ঈমান সম্পর্কে কী ভাববে, আর আমার সম্পর্কে আল্লাহ এমন কী জানেন যা মানুষ জানে না।"
+          }
+        ]
+      }
+    ]
+  },
   "60:6": {
     "sections": [
       {
