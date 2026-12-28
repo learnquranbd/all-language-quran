@@ -6279,6 +6279,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:86": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words, Two Denials",
+          "bn": "দশ শব্দে দুটি 'না'"
+        },
+        "p": [
+          {
+            "en": "The scene of Adam and Iblis has just closed on Allah's oath in 38:84 and 38:85. Now the address turns, and a single word does the turning: qul, say. Three verses of this surah open with that command: 38:65, 38:67 and 38:86. The first two have the Prophet ﷺ call himself a warner and speak of great news. The third lets him speak about himself once more before the surah ends. What he is told to say is no claim to rank. He names two things he does not do.",
+            "bn": "আদম (আঃ) ও ইবলীসের দৃশ্য এইমাত্র শেষ হয়েছে, ৩৮:৮৪ ও ৩৮:৮৫ আয়াতে আল্লাহর কসম দিয়ে। এবার কথার মোড় ঘোরে, আর ঘোরায় একটিমাত্র শব্দ: কুল, বলুন। এ সূরার তিনটি আয়াত এই আদেশ দিয়ে শুরু: ৩৮:৬৫, ৩৮:৬৭ ও ৩৮:৮৬। প্রথম দুটিতে নবী ﷺ নিজেকে বলেন সতর্ককারী, আর জানান এক মহা সংবাদের কথা। তৃতীয়টিতে সূরা শেষ হওয়ার আগে তিনি আরেকবার নিজের কথা বলেন। যা বলতে বলা হলো, তাতে মর্যাদার কোনো দাবি নেই। তিনি শুধু জানিয়ে দেন, কোন দুটি কাজ তিনি করেন না।"
+          },
+          {
+            "en": "In Arabic the verse is ten words: qul ma as'alukum 'alayhi min ajrin wa-ma ana mina l-mutakallifin. Say: I ask you no wage for it, nor am I among the mutakallifin. Each half is a denial that begins with ma, not. The first half concerns what he wants from his hearers, and the answer is nothing. The second concerns where his words come from, and the answer is: not from himself. Anyone weighing a speaker asks those same two questions. What does he want from me? Is he making this up? The verse answers both.",
+            "bn": "আরবিতে আয়াতটিতে দশটি শব্দ: কুল মা আসআলুকুম আলাইহি মিন আজরিন ওয়া মা আনা মিনাল মুতাকাল্লিফীন। বলুন: এর জন্য আমি তোমাদের কাছে কোনো পারিশ্রমিক চাই না, আর আমি মুতাকাল্লিফদের কেউ নই। দুই ভাগেই অস্বীকার, দুটিরই শুরু মা, অর্থাৎ 'না' দিয়ে। প্রথম ভাগ বলে, শ্রোতাদের কাছে তিনি কী চান। উত্তর: কিছুই না। দ্বিতীয় ভাগ বলে, তাঁর কথাগুলো কোথা থেকে আসে। উত্তর: নিজের থেকে নয়। কারও কথা যাচাই করতে গেলে মানুষ এ দুটো প্রশ্নই করে। লোকটা আমার কাছে কী চায়? কথাটা কি সে বানিয়ে বলছে? আয়াতটি দুটিরই জবাব দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word It Covers",
+          "bn": "'এর জন্য' মানে কিসের জন্য"
+        },
+        "p": [
+          {
+            "en": "No wage for what? 'Alayhi, for it, has no noun beside it in the verse, so the commentators supply one. At-Tabari says: for this Reminder, the Qur'an that I have brought you from Allah. Al-Qurtubi's first answer is the conveying of the revelation, and he remarks that the pronoun stands for something not mentioned. Then he passes on a second view with the words it is said: it goes back to the deniers' question in 38:8, has the Reminder been sent down to him out of all of us? That second view comes close to at-Tabari's.",
+            "bn": "কিসের জন্য পারিশ্রমিক চান না? আলাইহি, অর্থাৎ 'এর জন্য', কথাটার পাশে আয়াতে কোনো বিশেষ্য নেই। তাফসীরকারেরা সেটি পূরণ করে দেন। তাবারী বলেন: এই যিকরের জন্য, অর্থাৎ যে কুরআন আমি আল্লাহর কাছ থেকে তোমাদের কাছে এনেছি। কুরতুবীর প্রথম উত্তর: ওহী পৌঁছে দেওয়ার জন্য। তিনি বলেন, সর্বনামটি এমন কিছুকে বোঝাচ্ছে যার নাম এখানে নেওয়া হয়নি। তারপর 'বলা হয়' বলে তিনি দ্বিতীয় একটি মত আনেন: এটি ফিরে যায় ৩৮:৮ আয়াতে অস্বীকারকারীদের প্রশ্নের দিকে, আমাদের সবাইকে রেখে তার উপরই কি যিকর নাযিল হলো? এই দ্বিতীয় মতটি তাবারীর কথার কাছাকাছি।"
+          },
+          {
+            "en": "The others name the work and not the text. Al-Baghawi: for conveying the message. Ibn Kathir: for this conveying and this sincere counsel. As-Sa'di: for my calling you. The Muyassar: for calling you and guiding you. So some hear the Book itself in the pronoun and others hear the labour of delivering it, and none of them argues against the rest. The difference is recorded here without a choice between them. On either reading the hearers owe nothing, neither for the words they were given nor for the effort of bringing those words to them.",
+            "bn": "বাকিরা কিতাবের নয়, কাজের নাম নেন। বাগাভী: রিসালাত পৌঁছে দেওয়ার জন্য। ইবন কাসীর: এই পৌঁছে দেওয়া আর এই নসীহতের জন্য। সা'দী: তোমাদের আমি যে ডাকছি তার জন্য। মুয়াসসার: তোমাদের দাওয়াত ও হিদায়াতের জন্য। অর্থাৎ কেউ সর্বনামটিতে শোনেন কিতাবের কথা, কেউ শোনেন তা পৌঁছানোর পরিশ্রমের কথা। কেউ কারও কথা খণ্ডন করেননি। পার্থক্যটা এখানে তুলে ধরা হলো, কোনো একটিকে বেছে নেওয়া হলো না। যেভাবেই পড়ুন, শ্রোতাদের কোনো দেনা নেই। যে কথা তারা পেল তার জন্যও না, সে কথা তাদের কাছে আনার কষ্টের জন্যও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing From This World's Goods",
+          "bn": "দুনিয়ার কোনো সম্পদই নয়"
+        },
+        "p": [
+          {
+            "en": "Ajr is a wage. Al-Qurtubi and al-Baghawi both explain it here as ju'l, a payment set for a task. At-Tabari uses two broader words, thawab and jaza', reward and recompense, so more than coins is ruled out. He also quotes Ibn Zayd, who words the Prophet's ﷺ meaning this way: I do not ask you a wage for the Qur'an, that you should give me something. Ibn Kathir adds where such a wage would have come from: 'arad al-hayat ad-dunya, the passing goods of the life of this world. Nothing his people own is being asked for.",
+            "bn": "আজর মানে পারিশ্রমিক। কুরতুবী ও বাগাভী দুজনেই এখানে এর ব্যাখ্যা দেন জু'ল শব্দে, কোনো কাজের জন্য ঠিক করা মজুরি। তাবারী আনেন আরও চওড়া দুটি শব্দ, সাওয়াব ও জাযা, পুরস্কার ও প্রতিদান। তাই শুধু টাকাপয়সা নয়, তার চেয়ে বেশি কিছু এতে নাকচ হয়ে যায়। তিনি ইবন যায়দের কথাও আনেন। ইবন যায়দ নবী ﷺ-এর কথার মর্ম বলেন এভাবে: কুরআনের জন্য আমি তোমাদের কাছে মজুরি চাই না যে তোমরা আমাকে কিছু দেবে। এমন মজুরি কোথা থেকে আসত, ইবন কাসীর তা যোগ করেন: আরাদুল হায়াতিদ দুনিয়া, দুনিয়ার জীবনের ক্ষণিকের সম্পদ। তাঁর কওমের মালিকানার কিছুই চাওয়া হচ্ছে না।"
+          },
+          {
+            "en": "Refusing their payment does not leave the work without an aim. Ibn Kathir completes the thought: by this I seek only the Face of Allah and the home of the Hereafter. Other messengers refuse a wage in similar words, and the reflections on 26:109 and 34:47 follow that theme, while the reflection on 12:104 shows how the refusal answers suspicion. What 38:86 adds is the clause joined to it. None of the commentaries read here draws from this verse a ruling on paying people who teach, so this page draws none either.",
+            "bn": "তাদের কাছ থেকে মজুরি না নেওয়ার মানে এ নয় যে কাজটির কোনো লক্ষ্য নেই। ইবন কাসীর কথাটা পূর্ণ করেন: এর মাধ্যমে আমি চাই কেবল আল্লাহর চেহারা আর আখিরাতের ঘর। অন্য রাসূলেরাও কাছাকাছি ভাষায় পারিশ্রমিক ফিরিয়ে দিয়েছেন। ২৬:১০৯ ও ৩৪:৪৭ আয়াতের লেখায় সে প্রসঙ্গ আছে, আর ১২:১০৪ আয়াতের লেখায় আছে, পারিশ্রমিক না চাওয়া কীভাবে সন্দেহের জবাব হয়ে যায়। ৩৮:৮৬ যা নতুন যোগ করে, তা হলো এর সঙ্গের বাক্যাংশটি। যাঁরা দ্বীন শেখান তাঁদের পারিশ্রমিক দেওয়া নিয়ে এখানে পড়া কোনো তাফসীর এ আয়াত থেকে বিধান বের করেনি। তাই এ লেখাতেও কোনো বিধান টানা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man He Says He Isn't",
+          "bn": "তিনি যেমন মানুষ নন"
+        },
+        "p": [
+          {
+            "en": "Mutakallifin is the word that marks this verse out. The commentators explain it by what such a person does. At-Tabari: someone who takes it on himself to conjecture and to fabricate. Al-Baghawi: those who make up the Qur'an from themselves; and he widens this into a rule, that whoever says a thing purely from himself has practised takalluf in it. Al-Qurtubi: I do not take on, nor guess at, what I was not commanded. As-Sa'di: I do not claim something that is not mine, nor follow what I have no knowledge of.",
+            "bn": "মুতাকাল্লিফীন শব্দটিই এ আয়াতকে আলাদা করে দেয়। এমন লোক কী করে, তা দিয়েই তাফসীরকারেরা শব্দটি বোঝান। তাবারী: যে নিজে থেকে আন্দাজে কথা গড়ে আর মিথ্যা রচনা করে। বাগাভী: যারা নিজের পক্ষ থেকে কুরআন বানিয়ে বলে। তারপর তিনি কথাটাকে সাধারণ নিয়মে নিয়ে যান: যে কেউ নিছক নিজের পক্ষ থেকে কিছু বলে, সে তাতে তাকাল্লুফ করল। কুরতুবী: আমাকে যার আদেশ দেওয়া হয়নি, তা আমি নিজের ঘাড়ে নিই না, আন্দাজেও বলি না। সা'দী: যা আমার নয় তা আমি দাবি করি না, আর যে বিষয়ে আমার ইলম নেই তার পেছনে চলি না।"
+          },
+          {
+            "en": "These glosses lean on different sides of one word: invention in at-Tabari and al-Baghawi, going past one's orders in al-Qurtubi, claiming without right or knowledge in as-Sa'di. Ma'arif al-Qur'an brings it nearest to daily life. It hears the Prophet ﷺ saying that he is not falsely pretending to have knowledge and wisdom, and concludes that pretension and feigned formality are blameworthy.",
+            "bn": "একই শব্দের আলাদা আলাদা দিকে এঁদের ঝোঁক। তাবারী ও বাগাভীর জোর বানিয়ে বলার উপর, কুরতুবীর জোর আদেশের সীমা ছাড়িয়ে যাওয়ার উপর, আর সা'দীর জোর হক বা ইলম ছাড়া দাবি করার উপর। মাআরিফুল কুরআন কথাটাকে রোজকার জীবনের সবচেয়ে কাছে আনে। সেখানে নবী ﷺ-এর কথার মানে: তিনি জ্ঞান ও প্রজ্ঞার মিথ্যা ভান করছেন না। সেখান থেকে সিদ্ধান্ত আসে, ভান আর লোক দেখানো কৃত্রিমতা নিন্দনীয়।"
+          },
+          {
+            "en": "The Qur'an uses the same root in seven other verses, each time as a verb for charging someone with a duty, and each time with a limit. Allah charges no soul beyond its capacity, says 2:286; 4:84 tells the Prophet ﷺ that he is charged only with himself. Only in 38:86 does the root name a kind of person. Read beside those verses, and this is an observation from the wording alone, the mutakallif shoulders a load that Allah never placed on him.",
+            "bn": "একই ধাতু কুরআনের আরও সাতটি আয়াতে এসেছে। প্রতিবারই ক্রিয়া হিসেবে, অর্থ কাউকে দায়িত্ব দেওয়া, আর প্রতিবারই সঙ্গে আছে একটা সীমা। ২:২৮৬ বলে, আল্লাহ কাউকে তার সাধ্যের বাইরে দায়িত্ব দেন না। ৪:৮৪ নবী ﷺ-কে বলে, আপনার উপর দায়িত্ব কেবল আপনার নিজের। শুধু ৩৮:৮৬ আয়াতেই ধাতুটি এক ধরনের মানুষের নাম হয়েছে। ওই আয়াতগুলোর পাশে রেখে পড়লে মনে হয়, মুতাকাল্লিফ সে-ই, যে এমন বোঝা কাঁধে তোলে যা আল্লাহ তার উপর রাখেননি। এটি কেবল শব্দের ব্যবহার থেকে করা পর্যবেক্ষণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reply Across the Surah",
+          "bn": "সূরার শুরুর কথার জবাব শেষে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari ties the verse to what the deniers had been saying. He begins by naming those addressed: the polytheists of your people, who say to you, has the Reminder been sent down to him out of all of us? Those are the words of 38:8. On the second half he explains that the Prophet ﷺ is no inventor, so that they might say: this is only a lie he has forged, or, this is only a fabrication. Those words match 25:4 and 38:7. In his reading, the end of the surah answers its beginning.",
+            "bn": "অস্বীকারকারীরা এতদিন যা বলছিল, তাবারী আয়াতটিকে তার সঙ্গে জুড়ে দেন। কাদের বলা হচ্ছে, শুরুতেই তিনি তা জানান: তোমার কওমের সেই মুশরিকরা, যারা তোমাকে বলে, আমাদের সবাইকে রেখে তার উপরই কি যিকর নাযিল হলো? এ হলো ৩৮:৮ আয়াতের কথা। দ্বিতীয় ভাগে তিনি বোঝান, নবী ﷺ এমন কেউ নন যিনি বানিয়ে বলেন, যাতে তারা বলতে পারে: এ তো তার রচিত মিথ্যা, কিংবা, এ তো মনগড়া কথা। কথাগুলো মেলে ২৫:৪ ও ৩৮:৭ আয়াতের সঙ্গে। তাঁর পাঠে সূরার শেষটা শুরুর জবাব দেয়।"
+          },
+          {
+            "en": "Placed side by side, the complaints and the denials meet. The question in 38:8 was about the man: why him? The charge in 38:7 was about the message: it is made up. The reply neither boasts nor insults. It says, I want nothing of yours, and I did not invent this. At-Tabari's words describe particular hearers in the Prophet's ﷺ own time. The verse answers what they said, and it licenses nothing against any living person or community. Nor does it appoint its reader to decide who is a pretender. None of the commentaries read here gives an occasion of revelation for it.",
+            "bn": "পাশাপাশি রাখলে অভিযোগ আর অস্বীকার মুখোমুখি দাঁড়ায়। ৩৮:৮ আয়াতের প্রশ্ন ছিল মানুষটিকে নিয়ে: সে কেন? ৩৮:৭ আয়াতের অভিযোগ ছিল বার্তাটি নিয়ে: এ বানানো। জবাবে বড়াই নেই, গালিও নেই। আছে শুধু এটুকু: তোমাদের কিছু আমি চাই না, আর এ আমি বানাইনি। তাবারীর কথায় আছে নবী ﷺ-এর নিজের সময়ের নির্দিষ্ট কিছু শ্রোতার বর্ণনা। আয়াতটি তাদের কথার জবাব দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আশপাশের কে ভান করছে, সেই রায় দেওয়ার ভারও এ আয়াত পাঠককে দেয় না। আয়াতটি কোন ঘটনায় নাযিল হয়েছে, এখানে পড়া কোনো তাফসীর তা বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adding Nothing, Dropping Nothing",
+          "bn": "বাড়ানোও নয়, কমানোও নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the second clause an exact shape. I do not add to what Allah sent me with, he has the Prophet ﷺ say, nor do I wish to add to it; what I was commanded I have delivered, neither adding to it nor taking anything from it. The other glosses guard mostly against invention. This one guards two edges together. A message can be changed by a line put in, and it can be changed as surely by a line left out because it is hard to say. The verse, read this way, denies both.",
+            "bn": "দ্বিতীয় অংশটিকে ইবন কাসীর একেবারে মাপা একটা রূপ দেন। তাঁর ভাষায় নবী ﷺ বলছেন: আল্লাহ আমাকে যা দিয়ে পাঠিয়েছেন তার উপর আমি কিছু বাড়াই না, বাড়াতে চাইও না। আমাকে যা আদেশ করা হয়েছে তা-ই পৌঁছে দিয়েছি, তাতে কিছু যোগ করি না, তা থেকে কিছু কমাইও না। অন্য ব্যাখ্যাগুলো মূলত পাহারা দেয় বানিয়ে বলার দিকটা। এ ব্যাখ্যা পাহারা দেয় দুই দিক একসঙ্গে। বাড়তি একটা লাইন ঢুকিয়ে দিলে বার্তা বদলে যায়। আবার বলা কঠিন বলে একটা লাইন বাদ দিলেও ঠিক ততটাই বদলায়। এভাবে পড়লে আয়াতটি দুটিকেই নাকচ করে।"
+          },
+          {
+            "en": "What stands where invention might have stood? The Muyassar and as-Sa'di answer alike: I follow what is revealed to me. The Prophet ﷺ gives nearly the same reply in 10:15, when he is asked for a different Qur'an or an altered one, and the reflection on 10:15 tells that exchange. In 38:86 no request is quoted; the clause simply describes him. The reflection on 5:67 takes up the other edge, that he held nothing back. On this reading a faithful carrier is known by how little of himself he has slipped into what he carries.",
+            "bn": "বানিয়ে বলার জায়গায় তাহলে কী আছে? মুয়াসসার ও সা'দীর উত্তর একই: আমার কাছে যা ওহী করা হয়, আমি তারই অনুসরণ করি। ১০:১৫ আয়াতে নবী ﷺ-এর কাছে অন্য কুরআন বা বদলানো কুরআন চাওয়া হলে তিনি প্রায় একই জবাব দেন। সেই কথোপকথন আছে ১০:১৫ আয়াতের লেখায়। ৩৮:৮৬ আয়াতে কারও কোনো দাবির উল্লেখ নেই, বাক্যটি শুধু তাঁর পরিচয় দেয়। অন্য দিকটি, অর্থাৎ তিনি যে কিছুই চেপে রাখেননি, আছে ৫:৬৭ আয়াতের লেখায়। এ ব্যাখ্যায় বিশ্বস্ত বাহককে চেনা যায় এক জিনিস দেখে: যা সে বয়ে আনছে, তাতে নিজের কিছু সে কত কম মিশিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Knowing, Said Aloud",
+          "bn": "মুখ ফুটে 'জানি না' বলা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi and Ibn Kathir bring a Companion's use of this verse. In Sahih al-Bukhari (4809) Masruq comes upon 'Abdullah bin Mas'ud, whose longer report opens: \"O people! If somebody knows something, he can say it, but if he does not know it, he should say, \"Allah knows better,' for it is a sign of having knowledge to say about something which one does not know, 'Allah knows better.' Allah said to His Prophet: 'Say (O Muhammad ! ) No wage do I ask of You for this (Qur'an) nor am I one of the pretenders (a person who pretends things which do not exist).'\"",
+            "bn": "এ আয়াত একজন সাহাবী কীভাবে কাজে লাগিয়েছেন, বাগাভী ও ইবন কাসীর দুজনেই তা আনেন। সহীহ বুখারীতে (৪৮০৯) বর্ণনাটি মাসরূকের। তিনি আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর কাছে গেলেন। তাঁর দীর্ঘ বর্ণনাটি শুরু হয় এভাবে: \"হে লোকসকল! যে কোনো কিছু জানে, সে তা বলুক। আর যে জানে না, সে বলুক: আল্লাহই ভালো জানেন। কারণ যা জানা নেই সে সম্পর্কে 'আল্লাহই ভালো জানেন' বলাও ইলমের অংশ। আল্লাহ তাঁর নবী ﷺ-কে বলেছেন: বলুন, এর জন্য আমি তোমাদের কাছে কোনো পারিশ্রমিক চাই না, আর আমি মুতাকাল্লিফদের কেউ নই।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Those words are only the opening. The report goes on to the famine of Quraysh and the smoke; the reflection on 44:10 tells that part, along with the talk that prompted it. What belongs here is the reasoning. Ibn Mas'ud (RA) takes a sentence the Prophet ﷺ was told to say about revelation and lets it govern anyone's answer to any question. In al-Qurtubi's version, also through Masruq, he uses the verse's own verb: whoever is asked about what he does not know should say I do not know, and should not practise takalluf, for his saying I do not know is knowledge.",
+            "bn": "এটুকু কেবল শুরুর অংশ। বর্ণনাটি এরপর চলে যায় কুরাইশের দুর্ভিক্ষ আর ধোঁয়ার প্রসঙ্গে। সেই অংশ, আর যে কথাবার্তা থেকে এর শুরু, দুটিই আছে ৪৪:১০ আয়াতের লেখায়। এখানে দেখার বিষয় তাঁর যুক্তি। ওহী সম্পর্কে নবী ﷺ-কে যে কথা বলতে বলা হয়েছিল, ইবন মাসউদ (রাঃ) তা দিয়ে যে কারও যেকোনো প্রশ্নের উত্তর দেওয়ার আদব ঠিক করে দেন। কুরতুবীর আনা বর্ণনাটিও মাসরূকের সূত্রে। সেখানে তিনি আয়াতের ক্রিয়াটিই ব্যবহার করেন: যাকে এমন কিছু জিজ্ঞেস করা হয় যা সে জানে না, সে বলুক আমি জানি না, তাকাল্লুফ না করুক। কারণ তার 'জানি না' বলাটাও ইলম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Do Not Tell Us, Cistern Owner",
+          "bn": "হাউজের মালিক, আমাদের বলো না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a story about asking. He cites it from the Muwatta', from Yahya ibn 'Abd ar-Rahman ibn Hatib. 'Umar ibn al-Khattab (RA) set out with a party of riders, 'Amr ibn al-'As (RA) among them, and they came to a cistern. 'Amr asked its owner whether wild beasts came there to drink. 'Umar told the owner not to inform them: we come to water where the beasts have been, he said in gist, and they come where we have been. Al-Qurtubi gives no grading, and for the rulings on water he points back to Surah al-Furqan.",
+            "bn": "কুরতুবী প্রশ্ন করা নিয়ে একটি ঘটনা যোগ করেন। তিনি এটি আনেন মুয়াত্তা থেকে, ইয়াহইয়া ইবন আবদুর রহমান ইবন হাতিবের বর্ণনায়। উমর ইবনুল খাত্তাব (রাঃ) একদল আরোহীর সঙ্গে বের হলেন, তাঁদের মধ্যে আমর ইবনুল আস (রাঃ)-ও ছিলেন। তাঁরা এক হাউজের কাছে পৌঁছালেন। আমর (রাঃ) মালিককে জিজ্ঞেস করলেন, এখানে কি হিংস্র জন্তু পানি খেতে আসে? উমর (রাঃ) মালিককে বললেন, আমাদের জানিও না। তাঁর কথার মর্ম: জন্তুরা যেখানে এসেছে আমরাও সেখানে পানি নিতে আসি, আর আমরা যেখানে এসেছি তারাও সেখানে আসে। কুরতুবী এর কোনো মান বলেননি। পানির বিধানের জন্য তিনি সূরা ফুরকানের আলোচনা দেখতে বলেন।"
+          },
+          {
+            "en": "Al-Qurtubi places the story under this verse, and so brings asking, as well as answering, into its lesson. His text blames no one. 'Umar (RA) seems only to spare the travellers a detail they had not been told to hunt for. He once called a question of his own takalluf, as the reflection on 80:31 tells. Al-Qurtubi also brings two reports raised to the Prophet ﷺ here, one on the signs of a person given to takalluf and one on a similar question at a watering place. He grades neither, so their content is left out.",
+            "bn": "কুরতুবী ঘটনাটি এ আয়াতের নিচে রাখেন, আর তাতে উত্তর দেওয়ার পাশাপাশি প্রশ্ন করার আদবও এর শিক্ষায় চলে আসে। তাঁর লেখায় কাউকে দোষ দেওয়া হয়নি। যে খুঁটিনাটি খুঁজে বের করতে মুসাফিরদের বলা হয়নি, উমর (রাঃ) শুধু তা থেকে তাঁদের রেহাই দেন বলেই মনে হয়। একবার নিজের এক প্রশ্নকেও তিনি তাকাল্লুফ বলেছিলেন, ৮০:৩১ আয়াতের লেখায় তা আছে। কুরতুবী এখানে নবী ﷺ-এর দিকে সম্পর্কিত আরও দুটি বর্ণনা আনেন। একটি তাকাল্লুফকারীর আলামত নিয়ে, অন্যটি পানির জায়গায় এমনই এক প্রশ্ন নিয়ে। কোনোটিরই মান তিনি বলেননি, তাই সেগুলোর কথা এখানে তোলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Did I Add Myself",
+          "bn": "আমি নিজে কী জুড়ে দিলাম"
+        },
+        "p": [
+          {
+            "en": "The verse describes the Prophet ﷺ, and nothing is revealed to us as it was to him. Yet Ibn Mas'ud (RA) shows that its second clause can be carried into our own speech. Someone asks what a verse means and we half remember. A message arrives with a saying in it and no source. A friend wants a ruling and is looking at us. Each time a confident sentence is easy to produce, and the honest one is short: I do not know, Allah knows best.",
+            "bn": "আয়াতটি নবী ﷺ-এর পরিচয়। তাঁর কাছে যেমন ওহী আসত, আমাদের কাছে তা আসে না। তবু ইবন মাসউদ (রাঃ) দেখিয়ে দেন, এর দ্বিতীয় অংশটি আমাদের কথাবার্তাতেও আনা যায়। কেউ একটা আয়াতের মানে জানতে চাইল, আমাদের আধেক মনে আছে। ফোনে একটা বার্তা এল, তাতে একটা বাণী আছে, সূত্র নেই। বন্ধু মাসআলা জানতে চেয়ে মুখের দিকে তাকিয়ে আছে। প্রতিবারই জোর গলায় কিছু একটা বলে ফেলা সহজ। আর সৎ উত্তরটা ছোট: আমি জানি না, আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "The first clause can be carried too. Not every wage is money; being thanked, being quoted and being thought learned can all become a kind of pay. The pull to add a little colour often comes from there, so the two halves of the verse support each other: a person who wants nothing from the listener has less reason to embroider. Before passing on a word about Allah's religion, two small checks are worth making. What am I hoping to get for this? And which part of it did I supply myself?",
+            "bn": "প্রথম অংশটিও সঙ্গে নেওয়া যায়। সব মজুরি টাকায় হয় না। লোকে ধন্যবাদ দিক, আমার কথা অন্যকে শোনাক, আমাকে আলেম ভাবুক, এগুলোও একরকম পাওনা হয়ে উঠতে পারে। কথায় একটু রং চড়ানোর টান অনেক সময় সেখান থেকেই আসে। তাই আয়াতের দুই অংশ একে অন্যকে ধরে রাখে: শ্রোতার কাছে যার কিছু চাওয়ার নেই, বাড়িয়ে বলার কারণও তার কম। আল্লাহর দ্বীনের কোনো কথা অন্যকে জানানোর আগে নিজেকে দুটো প্রশ্ন করা ভালো। এর বদলে আমি কী পাওয়ার আশা করছি? আর এর কোন অংশটা আমার নিজের জুড়ে দেওয়া?"
+          }
+        ]
+      }
+    ]
+  },
   "38:87": {
     "sections": [
       {

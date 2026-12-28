@@ -68005,6 +68005,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn away from what the crowd is chasing and look honestly at what you serve. Whatever has to be fed by you cannot be your Lord; worship the One who feeds you.",
     "lessonBn": "ভিড় যার পেছনে ছুটছে সেখান থেকে সরে আসুন, আর কার সেবা করছেন তা খোলা চোখে দেখুন। যাকে আপনারই খাওয়াতে হয়, সে আপনার রব হতে পারে না। ইবাদত করুন তাঁর, যিনি আপনাকে খাওয়ান।"
+  },
+  "38:86": {
+    "reflectionEn": "The surah is about to end, and the Prophet ﷺ is told to say two things about himself. I ask you no wage for this. And I am not one of those who pretend, who make things up or claim what was never given to them. He wanted nothing from his listeners, and he put nothing of his own into the message. Most of us carry smaller messages: a verse shared with a friend, an answer given to a child, advice offered at work. Two temptations come along with them. One is to want something back, if only admiration. The other is to fill a gap in what we know with a confident guess. Can I say 'I do not know' and be at peace with it?",
+    "reflectionBn": "সূরা শেষ হয়ে আসছে। নবী ﷺ-কে নিজের সম্পর্কে দুটি কথা বলতে বলা হলো। এর জন্য আমি তোমাদের কাছে কোনো পারিশ্রমিক চাই না। আর যারা ভান করে, বানিয়ে বলে, যা পায়নি তা দাবি করে, আমি তাদের কেউ নই। শ্রোতাদের কাছে তাঁর কিছু চাওয়ার ছিল না, আর বার্তার ভেতরে নিজের কিছু তিনি মেশাননি। আমরাও ছোট ছোট বার্তা বয়ে বেড়াই: বন্ধুকে শোনানো একটা আয়াত, সন্তানের প্রশ্নের উত্তর, কাজের জায়গায় দেওয়া পরামর্শ। সঙ্গে আসে দুটো টান। একটা হলো বদলে কিছু পাওয়ার ইচ্ছা, হোক তা শুধু প্রশংসা। অন্যটা হলো জানার ফাঁকটুকু জোরালো আন্দাজ দিয়ে ভরে দেওয়া। আমি কি 'জানি না' বলে মনে শান্তি রাখতে পারি?",
+    "pointsEn": [
+      "When did I last say 'I do not know' about a matter of religion, and how did it feel to say it?",
+      "What do I quietly hope to receive when I advise or teach someone: thanks, respect, a favour later?",
+      "Have I passed on a saying this month without knowing where it came from?",
+      "When I repeat what I have learned, what do I tend to add, and what do I tend to leave out?",
+      "Where in my life am I acting a part that Allah never asked me to play?"
+    ],
+    "pointsBn": [
+      "দ্বীনের কোনো বিষয়ে শেষ কবে 'আমি জানি না' বলেছি? বলতে কেমন লেগেছিল?",
+      "কাউকে উপদেশ দিলে বা কিছু শেখালে মনে মনে কী পাওয়ার আশা করি: ধন্যবাদ, সম্মান, নাকি পরে কোনো সুবিধা?",
+      "এ মাসে কি এমন কোনো বাণী অন্যকে পাঠিয়েছি, যার সূত্র আমার জানা নেই?",
+      "যা শিখেছি তা অন্যকে বলার সময় আমি সাধারণত কী জুড়ে দিই, আর কী বাদ দিয়ে যাই?",
+      "জীবনের কোথায় আমি এমন কিছু সেজে আছি, যা আল্লাহ আমার কাছে কখনো চাননি?"
+    ],
+    "lessonEn": "Pass on what you truly know without seeking a return, add nothing of your own to it, and where your knowledge ends, say that Allah knows best.",
+    "lessonBn": "যা সত্যিই জানেন তা প্রতিদানের আশা ছাড়া পৌঁছে দিন, নিজের থেকে কিছু জুড়বেন না, আর জানা যেখানে শেষ সেখানে বলুন, আল্লাহই ভালো জানেন।"
   }
 };
 
