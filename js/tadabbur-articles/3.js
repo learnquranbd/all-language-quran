@@ -9123,6 +9123,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:122": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Ranks and Badr",
+          "bn": "কাতার আর বদরের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Idh hammat ta'ifatani minkum an tafshala: when two parties among you were about to lose courage. The sentence does not stand alone. At-Tabari joins it to the end of 3:121: Allah was Hearing and Knowing at the very time two parties of you came close to faltering. Al-Qurtubi offers two places for it to attach, the posting of the believers or those same closing names. So the faltering was already heard and already known, in the morning described in the reflection on 3:121.",
+            "bn": "ইয হাম্মাত তাইফাতানি মিনকুম আন তাফশালা: যখন তোমাদের দুটি দল সাহস হারাতে বসেছিল। বাক্যটি একা দাঁড়িয়ে নেই। তাবারী একে জুড়ে দেন ৩:১২১ আয়াতের শেষ কথার সঙ্গে: তোমাদের দুটি দল যখন টলে যাচ্ছিল, ঠিক তখনই আল্লাহ সব শুনছিলেন, সব জানছিলেন। কুরতুবী বলেন, বাক্যটি যুক্ত হতে পারে মুমিনদের জায়গায় জায়গায় বসানোর কথার সঙ্গে, অথবা আয়াতশেষের ওই নাম দুটির সঙ্গে। তাই টলে যাওয়ার কথাটা যখন বলা হচ্ছে, আল্লাহ তা আগেই শুনেছেন, আগেই জেনেছেন। ঘটনাটা সেই সকালেরই, যার বিবরণ আছে ৩:১২১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse has twelve words in Arabic and moves in three steps. First, what two groups nearly did. Then who Allah was to them: wallahu waliyyuhuma. Then a line for everyone: and upon Allah let the believers rely. It never names the two groups; it says minkum, among you, and as-Sa'di writes plainly that they were from the believers. The next verse, 3:123, turns to Badr and to help given when they were weak. That help has its own reflection; this one stays with the moment before.",
+            "bn": "আরবিতে আয়াতটি বারোটি শব্দের, আর এগোয় তিনটি ধাপে। প্রথমে আসে দুটি দল কী করতে বসেছিল। তারপর আসে আল্লাহ তাঁদের কে ছিলেন: ওয়াল্লাহু ওয়ালিয়্যুহুমা। শেষে সবার জন্য একটি কথা: মুমিনরা যেন আল্লাহর উপরই ভরসা করে। দল দুটির নাম আয়াত কোথাও নেয় না। বলে মিনকুম, তোমাদেরই মধ্য থেকে। সা'দী পরিষ্কার লেখেন, তাঁরা ছিলেন মুমিনদেরই অন্তর্ভুক্ত। পরের আয়াত ৩:১২৩ চলে যায় বদরে, দুর্বল অবস্থায় পাওয়া সাহায্যের কথায়। সেই সাহায্যের আলোচনা আলাদা জায়গায় আছে। এখানে আমরা থাকছি তার আগের মুহূর্তটিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Clans of the Ansar",
+          "bn": "আনসারদের দুটি গোত্র"
+        },
+        "p": [
+          {
+            "en": "Who were they? Almost every voice gives the same two names. At-Tabari introduces them with it was mentioned to us, Banu Salimah and Banu Harithah, and carries the names from Mujahid, Qatadah, ar-Rabi', as-Suddi, 'Ikrimah, Ibn 'Abbas, Ibn Ishaq and Jabir. Al-Hasan, in the same list, says only that they were two parties of the Ansar. Al-Baghawi, al-Qurtubi, as-Sa'di, the Muyassar and Ma'arif al-Qur'an give these two clans, and Ibn Kathir adds that more than one of the early generations said so.",
+            "bn": "তাঁরা কারা ছিলেন? প্রায় সবাই একই দুটি নাম বলেন। তাবারী কথাটা শুরু করেন 'আমাদের কাছে উল্লেখ করা হয়েছে' বলে, তারপর নাম দেন বনু সালিমা ও বনু হারিসা। এই নাম তিনি বর্ণনা করেন মুজাহিদ, কাতাদা, রাবী', সুদ্দী, ইকরিমা, ইবন আব্বাস, ইবন ইসহাক ও জাবির থেকে। একই তালিকায় হাসান শুধু বলেন, তাঁরা ছিলেন আনসারদের দুটি দল। বাগাভী, কুরতুবী, সা'দী, মুয়াসসার ও মাআরিফুল কুরআন এই দুই গোত্রের কথাই বলেন। ইবন কাসীর যোগ করেন, সালাফদের একাধিকজন এমনটাই বলেছেন।"
+          },
+          {
+            "en": "'Ikrimah, al-Baghawi and al-Qurtubi place Banu Salimah in al-Khazraj and Banu Harithah in al-Aws. They were the two wings of the army, say Ibn Ishaq, al-Baghawi and al-Qurtubi. Al-Qurtubi also records another list, introduced with it was said and with no holder named: Banu al-Harith, Banu al-Khazraj and Banu an-Nabit, an-Nabit being 'Amr ibn Malik of al-Aws. The Qur'an itself names no clan; it tells us Who stood by them.",
+            "bn": "ইকরিমা, বাগাভী ও কুরতুবীর মতে বনু সালিমা ছিল খাযরাজের, আর বনু হারিসা আওসের। ইবন ইসহাক, বাগাভী ও কুরতুবী বলেন, তাঁরা ছিলেন বাহিনীর দুই ডানা। কুরতুবী আরেকটি তালিকাও আনেন, শুরু করেন 'বলা হয়েছে' দিয়ে, কার কথা তা জানান না: বনু হারিস, বনু খাযরাজ ও বনু নাবীত। নাবীত হলেন আওস গোত্রের আমর ইবন মালিক। কুরআন নিজে কোনো নাম দেয় না। শুধু জানায়, তাঁদের পাশে কে ছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Uhud, and Mujahid's Other Day",
+          "bn": "উহুদ, আর মুজাহিদের ভিন্ন মত"
+        },
+        "p": [
+          {
+            "en": "Which day was it? In at-Tabari's list Qatadah, ar-Rabi' and Ibn Zayd say outright that it was the day of Uhud, and as-Suddi tells it within the march to Uhud. Mujahid is reported differently. Banu Harithah, he says, were towards Uhud and Banu Salimah towards Sal', and that was the day of the Trench. So he gives the same two clans and another battle. Al-Baghawi and al-Qurtubi tell the event as part of Uhud.",
+            "bn": "দিনটা কোন দিন? তাবারীর তালিকায় কাতাদা, রাবী' ও ইবন যায়দ সোজাসুজি বলেন, উহুদের দিন। সুদ্দীও ঘটনাটা বলেন উহুদের পথে যাত্রার বিবরণের ভেতরে। মুজাহিদ থেকে এসেছে অন্য কথা। তিনি বলেন, বনু হারিসা ছিল উহুদের দিকে আর বনু সালিমা সাল'-এর দিকে, আর সেটা ছিল খন্দকের দিন। অর্থাৎ গোত্র দুটি একই, যুদ্ধ আলাদা। বাগাভী ও কুরতুবী ঘটনাটাকে উহুদের অংশ হিসেবেই বর্ণনা করেন।"
+          },
+          {
+            "en": "At-Tabari prefers Uhud. After Mujahid's report he says he has already shown that it was the day of Uhud, and need not repeat it. The argument he points back to is given in the reflection on 3:121. The preference is his; this reflection adds none of its own. On either day the words said of them are the same: Allah was their protector.",
+            "bn": "তাবারী উহুদকেই প্রাধান্য দেন। মুজাহিদের বর্ণনার পরপরই তিনি বলেন, দিনটি যে উহুদের, তা তিনি আগেই দেখিয়েছেন, আবার বলার দরকার নেই। যে যুক্তির দিকে তিনি ইঙ্গিত করেন, তা আছে ৩:১২১ আয়াতের আলোচনায়। প্রাধান্যটা তাবারীর, এ আলোচনা নিজে থেকে কিছু যোগ করছে না। দিন যেটাই হোক, তাঁদের নিয়ে বলা কথাটি একই: আল্লাহ ছিলেন তাঁদের অভিভাবক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Three Hundred Went Home",
+          "bn": "তিনশ জন যখন ফিরে গেল"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi tells what had happened just before. The Messenger of Allah ﷺ set out for Uhud with 1,000 men, or, it is said, 950. At a place called ash-Shawt, 'Abdullah ibn Ubayy broke away and went back with 300. That withdrawal, and the man who went after them, are treated in the reflection on 3:166 to 3:168. This verse looks elsewhere, at those who stayed.",
+            "bn": "ঠিক তার আগে কী ঘটেছিল, বাগাভী তা জানান। রাসূলুল্লাহ ﷺ উহুদের দিকে বের হন ১,০০০ জন নিয়ে, কেউ কেউ বলেন ৯৫০ জন। শাওত নামের এক জায়গায় পৌঁছে আবদুল্লাহ ইবন উবাই আলাদা হয়ে ৩০০ জন নিয়ে ফিরে যায়। এই ফিরে যাওয়া, আর তাদের পেছনে যিনি গিয়েছিলেন তাঁর কথা আছে ৩:১৬৬ থেকে ৩:১৬৮ আয়াতের আলোচনায়। এ আয়াতের চোখ অন্যদিকে, যারা থেকে গিয়েছিলেন তাঁদের দিকে।"
+          },
+          {
+            "en": "When so many turn back at once, those still walking feel it. Banu Salimah and Banu Harithah, al-Baghawi says, were about to leave too, but Allah held them and they did not leave. Al-Qurtubi gives the same timing: the inclination came after setting out, when Ibn Ubayy went back, and Allah guarded their hearts, so they did not return. Ma'arif al-Qur'an traces their fear to a lack of material strength.",
+            "bn": "একসঙ্গে এত মানুষ ফিরে গেলে যারা তখনো হাঁটছে, তাদের মনেও তার ধাক্কা লাগে। বাগাভী বলেন, বনু সালিমা ও বনু হারিসাও ফিরে যেতে বসেছিলেন, কিন্তু আল্লাহ তাঁদের রক্ষা করলেন, তাঁরা ফেরেননি। কুরতুবীও একই সময়ের কথা বলেন। ঝোঁকটা এসেছিল বের হওয়ার পর, ইবন উবাই যখন ফিরে গেল। আল্লাহ তাঁদের অন্তর হেফাজত করলেন, তাই তাঁরা ফিরে যাননি। মাআরিফুল কুরআন তাঁদের এই ভয়ের কারণ দেখে বস্তুগত শক্তির কমতিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Weakness, Not a Doubt",
+          "bn": "দুর্বলতা, সন্দেহ নয়"
+        },
+        "p": [
+          {
+            "en": "An tafshala: that they should lose courage. At-Tabari glosses it as growing weak and shrinking from meeting their enemy, and reports from Ibn 'Abbas that fashal is jubn, a failing of courage. What they had in mind, he says, was to leave when Ibn Ubayy left, out of that same failing, without any doubt in Islam and without hypocrisy. Ibn Ishaq agrees: it came from a weakness that struck them, not from doubt in their religion. Ma'arif al-Qur'an says the same, and hears in the words Allah was their protector a testimony to their perfect faith.",
+            "bn": "আন তাফশালা: সাহস হারিয়ে ফেলা। তাবারীর ব্যাখ্যায় এর মানে দুর্বল হয়ে পড়া, শত্রুর মুখোমুখি হতে পিছিয়ে যাওয়া। ইবন আব্বাস থেকে তিনি বর্ণনা করেন, ফাশাল মানে জুবন, অর্থাৎ সাহসের অভাব। তাবারী বলেন, তাঁদের ঝোঁক ছিল ইবন উবাই ফিরে যাওয়ার সময় ফিরে যাওয়ার দিকে, সাহসের সেই অভাব থেকেই। এর পেছনে ইসলাম নিয়ে কোনো সন্দেহ ছিল না, মুনাফিকিও ছিল না। ইবন ইসহাকও তা-ই বলেন: এটা এসেছিল হঠাৎ পেয়ে বসা দুর্বলতা থেকে, দ্বীন নিয়ে সন্দেহ থেকে নয়। মাআরিফুল কুরআনের কথাও একই। 'আল্লাহ ছিলেন তাদের অভিভাবক', এই কথাটিকে কিতাবটি দেখে তাঁদের পরিপূর্ণ ঈমানের সাক্ষ্য হিসেবে।"
+          },
+          {
+            "en": "How far had it gone? Al-Qurtubi relays several accounts. Some said they meant to hold back from setting out. Others said it was an inner whisper that crossed their minds; Allah made His Prophet ﷺ aware of it, and they grew in insight. On this account the faltering was not something they had made their own, so Allah guarded them, and they rose and went with the Prophet ﷺ. That is a view he relays about these men, not a rule about every thought.",
+            "bn": "ব্যাপারটা কতদূর গড়িয়েছিল? কুরতুবী একাধিক মত তুলে ধরেন। কেউ বলেছেন, তাঁরা বের হওয়া থেকেই বিরত থাকতে চেয়েছিলেন। কেউ বলেছেন, এ ছিল মনের কথা, ভেতরে একবার উঁকি দিয়েছিল। আল্লাহ তাঁর নবী ﷺ-কে তা জানিয়ে দেন, আর তাঁদের অন্তর্দৃষ্টি আরও বাড়ে। এ মতে ওই দুর্বলতা তাঁদের নিজেদের অর্জন করা কিছু ছিল না। তাই আল্লাহ তাঁদের রক্ষা করেন, আর তাঁরা উঠে নবী ﷺ-এর সঙ্গে চলেন। কুরতুবী কথাটা এনেছেন এই মানুষগুলোর ব্যাপারে, সব ভাবনার জন্য নিয়ম হিসেবে নয়।"
+          },
+          {
+            "en": "The same root returns in this passage. In 3:152, fashiltum, you lost courage, speaks of what did happen later at Uhud, and the same verse says that Allah has pardoned. In 3:155 the pardon is repeated for those who turned back. Here the two groups were held before the step was taken. Read side by side, these verses show two kinds of mercy: one that keeps a person from falling, and one that raises him after a fall. The reflections on 3:152 and 3:155 tell the second.",
+            "bn": "একই ধাতু এই আলোচনাধারায় আবার ফিরে আসে। ৩:১৫২ আয়াতে ফাশিলতুম, তোমরা সাহস হারালে, বলা হয়েছে উহুদে পরে যা সত্যিই ঘটেছিল তা নিয়ে। সেই আয়াতই আবার জানায়, আল্লাহ মাফ করে দিয়েছেন। ৩:১৫৫ আয়াতে যারা ফিরে গিয়েছিলেন তাঁদের জন্য মাফের কথা আরেকবার আসে। আর এখানে দুটি দলকে ধরে রাখা হয়েছে পা বাড়ানোর আগেই। পাশাপাশি পড়লে আয়াতগুলোতে দুই রকম রহমত চোখে পড়ে। এক রহমত মানুষকে পড়তে দেয় না, আরেক রহমত পড়ে যাওয়ার পর তুলে নেয়। দ্বিতীয়টির আলোচনা আছে ৩:১৫২ ও ৩:১৫৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Protector Meant Here",
+          "bn": "এখানে অভিভাবক মানে কী"
+        },
+        "p": [
+          {
+            "en": "Wallahu waliyyuhuma: and Allah was their protector. Ibn Ishaq, in at-Tabari, explains it as Him who drove away from them the faltering they were close to. He did this by His mercy and kindness, until they came safely out of their weakness and caught up with their Prophet ﷺ. Al-Baghawi says their helper and keeper; al-Qurtubi, the keeper of their hearts from carrying that inclination out. At-Tabari hears praise as well: Allah commended them for standing firm on the truth, and told them He is their protector and their helper against their enemies.",
+            "bn": "ওয়াল্লাহু ওয়ালিয়্যুহুমা: আর আল্লাহ ছিলেন তাদের অভিভাবক। তাবারীর বর্ণনায় ইবন ইসহাক এর ব্যাখ্যা করেন এভাবে: যে দুর্বলতার কাছে তাঁরা চলে গিয়েছিলেন, আল্লাহ তা তাঁদের থেকে সরিয়ে দিয়েছেন। কাজটা তিনি করেছেন নিজের রহমত ও দয়ায়। শেষে তাঁরা সেই দুর্বলতা থেকে নিরাপদে বেরিয়ে এসে তাঁদের নবী ﷺ-এর সঙ্গে গিয়ে মিললেন। বাগাভী বলেন, তাঁদের সাহায্যকারী ও হেফাজতকারী। কুরতুবী বলেন, ঝোঁকটা কাজে পরিণত করা থেকে তাঁদের অন্তরের হেফাজতকারী। তাবারী এতে প্রশংসাও শোনেন। সত্যের উপর অটল থাকার জন্য আল্লাহ তাঁদের প্রশংসা করেছেন, আর জানিয়েছেন, তিনিই তাঁদের অভিভাবক, শত্রুর বিরুদ্ধে তাঁদের সাহায্যকারী।"
+          },
+          {
+            "en": "As-Sa'di calls this His special protection: His gentleness with those close to Him, granting them what sets them right and keeping them from what would harm them. He links it to the faith they carried and cites 2:257, where Allah is the protector of those who believe and brings them out of darknesses into the light. He adds that their being made firm was a favour to the two groups and to all the other believers.",
+            "bn": "সা'দী একে বলেন আল্লাহর বিশেষ অভিভাবকত্ব। যাঁরা তাঁর কাছের, তাঁদের প্রতি তাঁর কোমলতা: যাতে তাঁদের কল্যাণ তার তাওফীক দেন, যাতে ক্ষতি তা থেকে বাঁচিয়ে রাখেন। তিনি একে জুড়ে দেন তাঁদের ঈমানের সঙ্গে, আর আনেন ২:২৫৭ আয়াত। সেখানে আল্লাহ মুমিনদের অভিভাবক, তিনি তাদের অন্ধকার থেকে আলোয় বের করে আনেন। সা'দী আরও বলেন, তাঁদের অটল রাখা ছিল দুই দলের জন্য নেয়ামত, বাকি সব মুমিনের জন্যও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glad That It Came Down",
+          "bn": "আয়াতটি নাযিল হওয়ায় খুশি"
+        },
+        "p": [
+          {
+            "en": "Jabir ibn 'Abdullah (RA) speaks as one of the two groups. His narration is in Sahih al-Bukhari (4051 and 4558) and Sahih Muslim (2505), and Ibn Kathir, al-Qurtubi and al-Baghawi bring it on this verse. He says the verse came down about his people, names the two clans, and says he would not wish it had never come down, because of the words Allah was their protector. The reflection on 3:121 gives the wording. These are his own words, not a saying of the Prophet ﷺ.",
+            "bn": "জাবির ইবন আবদুল্লাহ (রাঃ) কথা বলেন ওই দুই দলেরই একজন হিসেবে। তাঁর বর্ণনাটি আছে সহীহ বুখারীতে (৪০৫১ ও ৪৫৫৮) এবং সহীহ মুসলিমে (২৫০৫)। ইবন কাসীর, কুরতুবী ও বাগাভী এ আয়াতের আলোচনায় তা এনেছেন। তিনি বলেন, আয়াতটি তাঁর লোকদের নিয়েই নাযিল হয়েছে, আর গোত্র দুটির নামও নেন। তারপর জানান, আয়াতটি নাযিল না হোক, এমন তিনি চাইতেন না, কারণ এতে আছে আল্লাহ ছিলেন তাদের অভিভাবক। কথাটার পুরো ভাষ্য আছে ৩:১২১ আয়াতের আলোচনায়। এটি তাঁর নিজের কথা, নবী ﷺ-এর বাণী নয়।"
+          },
+          {
+            "en": "Two reports in at-Tabari go a step further. In one, through 'Abd ar-Razzaq, Jabir says they would not even wish that they had never come so close to faltering, because of those same words. In the other, Qatadah says it was mentioned to him that when the verse came down they said: it would not please us never to have been about to do what we were about to do, now that Allah has told us He is our protector. Ma'arif al-Qur'an relates that elders of the two clans used to say there was a complaint against them in the verse, and good news with it.",
+            "bn": "তাবারীর দুটি বর্ণনা আরও এক ধাপ এগিয়ে যায়। একটি আবদুর রাযযাকের সূত্রে। সেখানে জাবির বলেন, তাঁরা যে টলে যাওয়ার এত কাছে গিয়েছিলেন, সেটা না ঘটুক, এটুকুও তাঁরা চাইতেন না, ঠিক ওই কথাটির কারণেই। অন্যটিতে কাতাদা বলেন, তাঁর কাছে উল্লেখ করা হয়েছে, আয়াতটি নাযিল হলে তাঁরা বলেছিলেন: যা করতে বসেছিলাম তা কখনো করতে না বসলে আমরা খুশি হতাম না, কারণ আল্লাহ আমাদের জানিয়ে দিয়েছেন যে তিনি আমাদের অভিভাবক। মাআরিফুল কুরআন জানায়, দুই গোত্রের প্রবীণরা বলতেন, আয়াতে তাঁদের বিরুদ্ধে অনুযোগ আছে, আবার সঙ্গে সুসংবাদও আছে।"
+          },
+          {
+            "en": "That is gladness over a promise, not pride in a faltering. They heard their moment of weakness recited, and what they treasured was the clause that followed it. It also shows how to speak of them: the verse sets their honour beside their weakness, so whoever mentions the one should mention the other. These names are no charge against those Companions (RA) or their descendants, and the verse licenses nothing against any living person or community.",
+            "bn": "এ খুশি একটি প্রতিশ্রুতির জন্য, টলে যাওয়া নিয়ে গর্ব নয়। নিজেদের দুর্বলতার মুহূর্তের কথা তাঁরা তিলাওয়াত হতে শুনেছেন, আর বুকে আগলে রেখেছেন ঠিক তার পরের কথাটুকু। তাঁদের নিয়ে কীভাবে কথা বলতে হয়, সেটাও এখান থেকে শেখা যায়। আয়াত তাঁদের দুর্বলতার পাশেই রেখেছে তাঁদের সম্মান। তাই একটির কথা বললে অন্যটির কথাও বলা চাই। বর্ণনায় আসা নামগুলো ওই সাহাবীদের (রাঃ) বা তাঁদের বংশধরদের বিরুদ্ধে কোনো অভিযোগ নয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধেও এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reliance With Working Hands",
+          "bn": "হাতে কাজ, ভরসা আল্লাহর উপর"
+        },
+        "p": [
+          {
+            "en": "Wa 'ala Allahi fal-yatawakkali al-mu'minun: and upon Allah let the believers rely. Ibn Ishaq reads the close as an open invitation to anyone in the same state. Whoever among the believers has some weakness or frailty in him, he paraphrases, let him rely on Me and seek My help; I will help him in his affair and defend him, until I bring him through it and strengthen him in his intention. On this reading reliance is not kept for the strong. As-Sa'di adds that hardship is exactly where believers are driven to it.",
+            "bn": "ওয়া আলাল্লাহি ফালইয়াতাওয়াক্কালিল মু'মিনূন: আর মুমিনরা যেন আল্লাহর উপরই ভরসা করে। ইবন ইসহাক শেষ কথাটিকে পড়েন একই অবস্থায় পড়া যেকোনো মুমিনের জন্য খোলা ডাক হিসেবে। তাঁর ব্যাখ্যায় কথাটা দাঁড়ায় এমন: মুমিনদের মধ্যে যার ভেতরে দুর্বলতা বা ভেঙে পড়া আছে, সে আমার উপর ভরসা করুক, আমার কাছে সাহায্য চাক। আমি তার কাজে তাকে সাহায্য করব, তাকে রক্ষা করব, শেষে তাকে পার করে দেব আর তার নিয়তে শক্তি জোগাব। এভাবে পড়লে ভরসা কেবল শক্তিমানদের জন্য তুলে রাখা কিছু নয়। সা'দী যোগ করেন, কঠিন সময়েই মুমিনের ভরসা ছাড়া উপায় থাকে না।"
+          },
+          {
+            "en": "Does relying mean setting the means aside? Al-Qurtubi takes up the question here. Some said it does. Sahl ibn 'Abdullah replied that whoever says so has found fault with the Sunnah of the Messenger of Allah ﷺ. Another answer, given as the view of jurists in general, is that tawakkul is trust in Allah, certainty that His decree will pass, and following His Prophet ﷺ in working for needs that cannot be avoided. Others he cites add that the heart must not settle on those means.",
+            "bn": "ভরসা মানে কি উপায়-উপকরণ ছেড়ে দেওয়া? কুরতুবী প্রশ্নটা এখানেই তোলেন। একদল বলেছেন, হ্যাঁ। সাহল ইবন আবদুল্লাহ জবাবে বলেন, যে এমন বলে সে রাসূলুল্লাহ ﷺ-এর সুন্নাহর উপরই দোষ চাপায়। আরেকটি জবাব এসেছে সাধারণভাবে ফকীহদের মত হিসেবে। তাওয়াক্কুল মানে আল্লাহর উপর আস্থা রাখা, তাঁর ফয়সালা ঘটবেই বলে দৃঢ় বিশ্বাস রাখা, আর যা না হলে চলে না তার জন্য চেষ্টায় তাঁর নবী ﷺ-এর অনুসরণ করা। কুরতুবী আরও কয়েকজনের কথা আনেন: মন যেন ওই উপায়গুলোর উপর ভর করে না বসে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an points to the day itself: the Prophet ﷺ gathered what strength he could, planned and set his men in their places. The reflections on 3:159 and 3:160 carry counsel, resolve and reliance further. In 5:11 the same verb, hamma, and the same closing words meet again: a people were about to stretch out their hands against the believers, and Allah held those hands back. There the danger came from outside; here it rose from within.",
+            "bn": "মাআরিফুল কুরআন সেই দিনটির দিকেই তাকাতে বলে। নবী ﷺ সাধ্যমতো শক্তি জোগাড় করেছেন, পরিকল্পনা করেছেন, লোকদের জায়গায় জায়গায় বসিয়েছেন। পরামর্শ, সংকল্প আর ভরসার কথা আরও এগিয়েছে ৩:১৫৯ ও ৩:১৬০ আয়াতের আলোচনায়। ৫:১১ আয়াতে একই ক্রিয়া হাম্মা আর একই শেষ কথা আবার একসঙ্গে আসে: এক সম্প্রদায় মুমিনদের দিকে হাত বাড়াতে চেয়েছিল, আল্লাহ তাদের হাত থামিয়ে দেন। সেখানে বিপদ এসেছিল বাইরে থেকে, এখানে তা উঠেছিল ভেতর থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Whoever Nearly Turned Back",
+          "bn": "যে প্রায় ফিরেই যাচ্ছিল"
+        },
+        "p": [
+          {
+            "en": "Perhaps you came close to giving something up: a prayer, a course of study, the care of a sick parent, a repentance begun and almost left. Perhaps you are ashamed of how close it was. Companions of the Prophet ﷺ once came near an edge of their own, and Allah told of it without contempt, and placed His protection in the same sentence. That assurance was theirs. The call after it is for every believer, and it asks for no courage first.",
+            "bn": "হয়তো আপনি কিছু একটা ছেড়ে দেওয়ার একেবারে কাছে চলে গিয়েছিলেন। নামায, পড়াশোনা, অসুস্থ মা-বাবার সেবা, কিংবা শুরু করেও প্রায় ফেলে আসা কোনো তওবা। কতটা কাছে গিয়েছিলেন, ভেবে হয়তো লজ্জাও লাগে। নবী ﷺ-এর সাহাবীরাও একবার নিজেদের এমন এক কিনারার কাছে এসেছিলেন। আল্লাহ সে কথা বলেছেন কোনো তাচ্ছিল্য ছাড়া, আর একই বাক্যে রেখেছেন তাঁর অভিভাবকত্বের কথা। সেই আশ্বাস ছিল তাঁদের জন্য। কিন্তু তার পরের ডাকটি সব মুমিনের জন্য, আর সে ডাকে সাড়া দিতে আগে সাহসী হওয়ার শর্ত নেই।"
+          },
+          {
+            "en": "So a shaking heart can do two things together. It can ask, in its own words: O Allah, I am weak; keep me from what I was about to do, and carry me to the next step. And it can take the means at hand: tell someone it trusts, rest, look for skilled help, do only today's share. Later, 3:139 tells the wounded not to weaken and not to grieve.",
+            "bn": "তাই কেঁপে ওঠা মন দুটি কাজ একসঙ্গে করতে পারে। নিজের ভাষায় চাইতে পারে: হে আল্লাহ, আমি দুর্বল। যা করতে বসেছিলাম তা থেকে আমাকে বাঁচান, পরের পা পর্যন্ত আমাকে পৌঁছে দিন। আর হাতের কাছের উপায়গুলোও নিতে পারে। ভরসার কাউকে খুলে বলা, একটু বিশ্রাম নেওয়া, অভিজ্ঞ কারও সাহায্য খোঁজা, শুধু আজকের কাজটুকু করা। এই ধারারই পরের দিকে ৩:১৩৯ আহতদের বলে, দুর্বল হয়ো না, দুঃখ করো না।"
+          }
+        ]
+      }
+    ]
+  },
   "3:123-126": {
     "sections": [
       {

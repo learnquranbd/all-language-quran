@@ -71503,6 +71503,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You are not asked to know tomorrow: follow what Allah has already made clear, admit honestly what you do not know, and leave every person's outcome to Him with hope.",
     "lessonBn": "আগামীকাল জানার দায় আপনার নয়। আল্লাহ যা স্পষ্ট করে দিয়েছেন তা মেনে চলুন, যা জানেন না তা সৎভাবে স্বীকার করুন, আর প্রত্যেকের পরিণতি আশা নিয়ে আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "3:122": {
+    "reflectionEn": "Two groups of believers came close to losing heart. The verse does not hide it, and it does not give their names. It calls them two parties among you, and before the sentence is over it says that Allah was their protector. I know something of that moment: a duty half done, the way back still open, and the thought that nobody would blame me if I stopped here. The thought frightens me, because it shows how thin my courage is. But the verse does not end at the edge where they stood. It ends with a word for every believer: rely on Allah. So when my heart shakes, I can ask Him to hold it, and then take the next small step.",
+    "reflectionBn": "মুমিনদের দুটি দল সাহস হারানোর একেবারে কাছে চলে গিয়েছিল। আয়াত কথাটা লুকায় না, আবার তাঁদের নামও বলে দেয় না। শুধু বলে, তোমাদেরই দুটি দল। আর বাক্য শেষ হওয়ার আগেই জানিয়ে দেয়, আল্লাহ ছিলেন তাদের অভিভাবক। এমন মুহূর্ত আমারও কিছুটা চেনা। কাজ অর্ধেক হয়েছে, ফেরার পথ তখনো খোলা, আর মন বলছে, এখানে থামলে কেউ দোষ দেবে না। ভাবনাটা আমাকে ভয় পাইয়ে দেয়, কারণ বুঝতে পারি আমার সাহস কত অল্প। কিন্তু তাঁরা যেখানে টলে উঠেছিলেন, আয়াত সেখানে শেষ হয় না। শেষ হয় সব মুমিনের জন্য একটি কথায়: আল্লাহর উপর ভরসা করো। তাই মন কেঁপে উঠলে আমি তাঁকেই বলতে পারি মনটা ধরে রাখতে, তারপর পরের ছোট পা-টা ফেলতে পারি।",
+    "pointsEn": [
+      "What good thing am I closest to giving up on right now, and have I told Allah so in plain words?",
+      "When others around me walk away from a duty, how quickly does my own resolve start to loosen?",
+      "Can I look back on a time I nearly turned back and was held, and have I ever thanked Allah for it?",
+      "When I speak of someone's weak moment, do I also mention the good that Allah showed in them?",
+      "Which means within my reach have I left unused while saying that I trust in Allah?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে কোন ভালো কাজটা আমি প্রায় ছেড়েই দিচ্ছি? আল্লাহকে কি সোজা কথায় তা বলেছি?",
+      "চারপাশের মানুষ যখন কোনো দায়িত্ব ফেলে চলে যায়, আমার নিজের সংকল্প কত তাড়াতাড়ি ঢিলে হতে শুরু করে?",
+      "এমন কোনো সময় কি মনে পড়ে, যখন আমি প্রায় ফিরেই যাচ্ছিলাম, অথচ আমাকে ধরে রাখা হয়েছিল? সেজন্য কি কখনো আল্লাহর শোকর করেছি?",
+      "কারও দুর্বল মুহূর্তের কথা বলার সময় আল্লাহ তার মধ্যে যে ভালোটুকু প্রকাশ করেছেন, আমি কি সেটাও বলি?",
+      "মুখে বলছি আল্লাহর উপর ভরসা করি, অথচ হাতের কাছের কোন উপায়টা কাজে না লাগিয়ে ফেলে রেখেছি?"
+    ],
+    "lessonEn": "When your courage slips, do not take the slip for the end: ask Allah to hold your heart, use the means you have, and take the next step relying on Him.",
+    "lessonBn": "সাহস টলে গেলে সেটাকেই শেষ ভাববেন না। আল্লাহর কাছে চান তিনি যেন মনটা ধরে রাখেন, হাতে যা উপায় আছে কাজে লাগান, আর তাঁর উপর ভরসা করে পরের পা ফেলুন।"
   }
 };
 
