@@ -70503,6 +70503,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Hour is certain and its time is hidden, so do not wait for a date: put your effort today into what you would want to be repaid for.",
     "lessonBn": "কিয়ামত নিশ্চিত, কিন্তু তার সময় গোপন। তাই তারিখের অপেক্ষায় থাকবেন না। যে কাজের প্রতিদান পেতে চান, আজই তাতে চেষ্টা লাগান।"
+  },
+  "34:23": {
+    "reflectionEn": "When terror is lifted from their hearts, they ask: what has your Lord said? And the answer is brief: the truth. The verse begins with a hope many people lean on, that someone close to Allah will speak up for them, and it puts that hope where it belongs: no plea helps with Him except by His leave. Then it shows hearts so overcome that they can ask only after the fear has passed. He is the Most High, the Most Great, and His word is no small thing. I hear that word often, on a phone, in a prayer, between two errands. Do I let it reach me? And do I call it the truth now, while saying so can still change how I live?",
+    "reflectionBn": "অন্তর থেকে ভয় সরে গেলে তারা জিজ্ঞেস করে: তোমাদের রব কী বললেন? জবাব ছোট্ট: সত্য। আয়াতের শুরুতে আছে এমন এক আশা, যাতে অনেকেই ভর দেয়। আল্লাহর কাছের কেউ আমার হয়ে দুটো কথা বলে দেবে। আয়াত সেই আশাকে তার ঠিক জায়গায় রাখে: তাঁর অনুমতি ছাড়া তাঁর কাছে কোনো সুপারিশ কাজে আসে না। তারপর দেখায় এমন কিছু অন্তর, যারা এতটাই অভিভূত যে ভয় না কাটা পর্যন্ত প্রশ্নটুকুও করতে পারে না। তিনি সর্বোচ্চ, সবচেয়ে মহান, তাঁর কথা মামুলি কিছু নয়। সেই কথা আমি প্রায়ই শুনি, কখনো ফোনে, কখনো নামাজে, কখনো দুই কাজের ফাঁকে। আমি কি তাকে মনের ভেতর ঢুকতে দিই? আর আজই কি তাকে সত্য বলে মেনে নিই, যখন এই মেনে নেওয়া আমার জীবন বদলে দিতে পারে?",
+    "pointsEn": [
+      "When I hope someone will speak for me before Allah, do I remember to ask Allah Himself, whose leave decides it?",
+      "What happens in me when I hear the Qur'an recited, and when did it last make me stop what I was doing?",
+      "If those nearest to Allah are overcome by His word, what makes me so casual with it?",
+      "Which truth from my Lord do I already accept in my heart but keep putting off in my life?",
+      "When I pass on something Allah or His Messenger ﷺ said, am I careful to add nothing and leave nothing out?"
+    ],
+    "pointsBn": [
+      "কেউ আল্লাহর কাছে আমার হয়ে বলবে, এমন আশা করার সময় আমি কি খোদ আল্লাহর কাছে চাইতে মনে রাখি, যাঁর অনুমতিতেই সব ঠিক হয়?",
+      "কুরআন তিলাওয়াত শুনলে আমার ভেতরে কী হয়? শেষ কবে তা শুনে হাতের কাজ থামিয়ে দিয়েছি?",
+      "আল্লাহর সবচেয়ে কাছের যারা, তারাই যদি তাঁর কথায় অভিভূত হয়ে পড়ে, আমি কেন তা এত হালকাভাবে নিই?",
+      "রবের কোন সত্যটা আমি মনে মনে মেনে নিয়েছি, অথচ জীবনে আনতে কেবলই দেরি করছি?",
+      "আল্লাহ বা তাঁর রাসূল ﷺ-এর কোনো কথা অন্যকে শোনানোর সময় আমি কি খেয়াল রাখি, যেন কিছু বাড়িয়ে না বলি, কিছু বাদও না দিই?"
+    ],
+    "lessonEn": "No one's plea helps with Allah except by His leave, so place your hope with Him; hear His word with awe, and own it as the truth while owning it still helps.",
+    "lessonBn": "আল্লাহর অনুমতি ছাড়া কারও সুপারিশ কাজে আসে না, তাই আশা রাখুন তাঁরই কাছে। তাঁর কথা শুনুন সম্ভ্রম নিয়ে, আর তাকে সত্য বলে মেনে নিন সময় থাকতেই।"
   }
 };
 

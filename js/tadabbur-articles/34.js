@@ -2231,6 +2231,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Hope Still Standing",
+          "bn": "টিকে থাকা একটিমাত্র আশা"
+        },
+        "p": [
+          {
+            "en": "Wa la tanfa'u ash-shafa'atu 'indahu illa li-man adhina lah: intercession does not benefit with Him, except for one whom He permits. The verse before, 34:22, denied the claimed gods an atom's weight of ownership, any share, and any part as a helper. One hope was still standing: that they might at least put in a word. The reflection on 34:22 tells how the chain of denials closes. The subject here is the rule itself, and the scene of awe after it.",
+            "bn": "ওয়ালা তানফা'উশ শাফা'আতু ইনদাহূ ইল্লা লিমান আযিনা লাহ: তাঁর কাছে সুপারিশ কাজে আসে না, তবে যাকে তিনি অনুমতি দেন তার কথা আলাদা। আগের আয়াত ৩৪:২২ বলে দিয়েছে, যাদের উপাস্য বানানো হয়েছে তারা অণু পরিমাণ কিছুর মালিক নয়, শরীক নয়, সাহায্যকারীও নয়। তখনো একটা আশা টিকে ছিল: তারা অন্তত দুটো কথা তো বলে দিতে পারে। একের পর এক অস্বীকার কীভাবে পূর্ণ হলো, তা আছে ৩৪:২২ আয়াতের আলোচনায়। এখানকার বিষয় খোদ নিয়মটা, আর তার পরের সেই ভয়-জাগানো দৃশ্য।"
+          },
+          {
+            "en": "Al-Baghawi says the words were spoken to give the lie to people who said: these are our intercessors with Allah. At-Tabari turns the rule into a question put to them. Intercession benefits nobody with Allah except those for whom He gives leave, and He gives no friend of His leave to plead for those who disbelieve in Him. How then, he asks the idolaters, can you worship others besides Allah, claiming that they bring you nearer to Him and plead for you?",
+            "bn": "বাগাভী বলেন, কথাটা এসেছে তাদের মিথ্যা ধরিয়ে দিতে, যারা বলত: এরা আল্লাহর কাছে আমাদের সুপারিশকারী। তাবারী নিয়মটাকে তাদের সামনে প্রশ্ন বানিয়ে রাখেন। আল্লাহ যার জন্য অনুমতি দেন, সে ছাড়া কারও কাজে সুপারিশ আসে না। আর যারা তাঁকে অস্বীকার করে, তাদের জন্য সুপারিশের অনুমতি তিনি তাঁর কোনো প্রিয় বান্দাকেই দেন না। তাহলে, মুশরিকদের তিনি জিজ্ঞেস করেন, আল্লাহকে ছেড়ে অন্যের ইবাদত করো কী করে, আর দাবি করো যে তারা তোমাদের তাঁর কাছে পৌঁছে দেবে, তোমাদের হয়ে সুপারিশ করবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Given the Leave",
+          "bn": "অনুমতিটা আসলে কার"
+        },
+        "p": [
+          {
+            "en": "The phrase li-man adhina lah can point to two people: whoever pleads, or whoever is pleaded for. At-Tabari first says it is al-mashfu' lahu, the person interceded for; yet when he sums up the verse at the end, he words it as the person permitted to intercede. Al-Qurtubi says it may go back to the intercessors or to those they plead for. Al-Baghawi gives the leave to intercede first, then allows the other sense.",
+            "bn": "লিমান আযিনা লাহ কথাটা দুজনের দিকে যেতে পারে: যে সুপারিশ করে, কিংবা যার জন্য সুপারিশ করা হয়। তাবারী প্রথমে বলেন, এ হলো আল-মাশফূ' লাহু, যার জন্য সুপারিশ। অথচ শেষে আয়াতের সারকথা বলার সময় তাঁর ভাষায় সে হয়ে যায় সুপারিশের অনুমতি পাওয়া ব্যক্তি। কুরতুবী বলেন, কথাটা সুপারিশকারীদের দিকেও ফিরতে পারে, যাদের জন্য সুপারিশ তাদের দিকেও। বাগাভী আগে বলেন সুপারিশ করার অনুমতির কথা, তারপর অন্য অর্থটিরও সুযোগ রাখেন।"
+          },
+          {
+            "en": "The verb is recited in two accepted ways: adhina, He permitted, and udhina, permission was given. Al-Qurtubi and al-Baghawi name Abu 'Amr, Hamza and al-Kisa'i for the second. Al-Qurtubi adds that the permitter is Allah either way. Ibn Kathir gives the reason behind the rule: because of His greatness and majesty, nobody dares to intercede with Him about anything until He has given leave.",
+            "bn": "ক্রিয়াটি দুটি স্বীকৃত কিরাআতে পড়া হয়: আযিনা, তিনি অনুমতি দিয়েছেন, আর উযিনা, অনুমতি দেওয়া হয়েছে। দ্বিতীয়টির জন্য কুরতুবী ও বাগাভী আবু আমর, হামযা ও কিসাঈর নাম নেন। কুরতুবী যোগ করেন, দুই পাঠেই অনুমতিদাতা আল্লাহ। নিয়মটার পেছনের কারণ বলেন ইবন কাসীর: আল্লাহর মহত্ত্ব আর প্রতাপের সামনে কেউ কোনো বিষয়ে সুপারিশের সাহসই করে না, যতক্ষণ না তিনি অনুমতি দেন।"
+          },
+          {
+            "en": "He sets three verses beside it, 2:255, 53:26 and 21:28, each with its own reflection. Then he gives the highest example. The Prophet ﷺ, whom he calls the greatest intercessor with Allah, will fall in prostration when he stands to plead for all creation, and remain so for as long as Allah wills, until he is told to raise his head and intercede. The reflection on 39:44 has al-Bukhari's wording of such a report.",
+            "bn": "এর পাশে তিনি তিনটি আয়াত রাখেন: ২:২৫৫, ৫৩:২৬ ও ২১:২৮। প্রতিটির আলাদা আলোচনা আছে। তারপর আনেন সবচেয়ে বড় উদাহরণ। নবী ﷺ, যাঁকে তিনি বলেন আল্লাহর কাছে সবচেয়ে বড় সুপারিশকারী, সমস্ত সৃষ্টির জন্য সুপারিশে দাঁড়িয়ে সিজদায় পড়ে যাবেন। আল্লাহ যতক্ষণ চান ততক্ষণ সেভাবেই থাকবেন। তারপর তাঁকে বলা হবে মাথা তুলতে, সুপারিশ করতে। এমন এক বর্ণনা বুখারীর ভাষায় আছে ৩৯:৪৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb That Lifts Fear",
+          "bn": "যে ক্রিয়া ভয় সরায়"
+        },
+        "p": [
+          {
+            "en": "Hatta idha fuzzi'a 'an qulubihim: until, when terror is lifted from their hearts. The word is built on faza', fright, yet here it says that fright has gone. At-Tabari explains: until it is cleared from their hearts, and the terror is removed from them and leaves. He reports the gloss juliya, it was cleared, from Ibn 'Abbas (RA), and the same from Qatada. Al-Baghawi says the form means the taking away of fright.",
+            "bn": "হাত্তা ইযা ফুযযি'আ আন কুলূবিহিম: অবশেষে যখন তাদের অন্তর থেকে ভয় সরিয়ে নেওয়া হয়। শব্দটি গড়া ফাযা' থেকে, মানে আতঙ্ক। অথচ এখানে তা বলছে, আতঙ্ক কেটে গেছে। তাবারীর ব্যাখ্যা: যখন তাদের অন্তর থেকে তা দূর হয়, ভয়টা সরে যায়, চলে যায়। তিনি ইবন আব্বাস (রাঃ) থেকে জুলিয়া, অর্থাৎ দূর করা হলো, এই অর্থ আনেন, কাতাদা থেকেও তা-ই। বাগাভী বলেন, শব্দের এই গঠন মানে ভয় দূর করা।"
+          },
+          {
+            "en": "At-Tabari notes that the Arabs used the word in two opposite ways. The brave man to whom frightening matters are brought is called mufazza', and so is the coward who takes fright at everything. There is also a second accepted recitation, which al-Baghawi gives from Ibn 'Amir and Ya'qub: fazza'a, He lifted the terror. Al-Qurtubi says both mean the same, that the terror was removed. What the verse leaves unsaid is whose hearts these are, and there the commentators part.",
+            "bn": "তাবারী জানান, আরবরা শব্দটি দুই উল্টো অর্থে ব্যবহার করত। ভয়ের ব্যাপার ঘটলে লোকে যে সাহসী মানুষের কাছে ছুটে যায়, তাকে বলে মুফাযযা'। আবার যে ভীরু সবকিছুতেই ভয় পায়, তাকেও বলে মুফাযযা'। এখানে আরেকটি স্বীকৃত কিরাআতও আছে, বাগাভী যা আনেন ইবন আমির ও ইয়াকূব থেকে: ফাযযা'আ, তিনি ভয় সরিয়ে দিলেন। কুরতুবী বলেন, দুটোর অর্থ একই: ভয় সরিয়ে নেওয়া হলো। আয়াত যা খুলে বলেনি তা হলো, এ অন্তরগুলো কাদের। তাফসীরকারদের পথ আলাদা হয় এখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Heaven Hears the Command",
+          "bn": "আসমান যখন হুকুম শোনে"
+        },
+        "p": [
+          {
+            "en": "On the first view the hearts are the angels', and what overcomes them is hearing Allah speak the revelation. At-Tabari gives it from Ibn Mas'ud (RA) by way of ash-Sha'bi: when a matter arises with the Lord of the Throne, the angels below hear a sound like a chain dragged over smooth rock, and they swoon. When the terror has left their hearts they call to each other, what has your Lord said? And whoever wishes answers: the truth, and He is the Most High, the Most Great. Masruq's words are close to these, and at-Tabari cites Ibn 'Abbas (RA) for the angels too.",
+            "bn": "প্রথম মতে অন্তরগুলো ফেরেশতাদের, আর তাঁরা অভিভূত হন আল্লাহকে ওহী বলতে শুনে। তাবারী এটি আনেন শা'বীর সূত্রে ইবন মাসউদ (রাঃ) থেকে: আরশের মালিকের কাছে কোনো বিষয় ঘটলে নিচের ফেরেশতারা এমন শব্দ শোনেন, যেন মসৃণ পাথরের উপর দিয়ে শিকল টানা হচ্ছে, আর তাঁরা বেহুঁশ হয়ে পড়েন। অন্তর থেকে ভয় চলে গেলে তাঁরা একে অন্যকে ডেকে বলেন, তোমাদের রব কী বললেন? যিনি চান তিনি জবাব দেন: সত্য, আর তিনিই সর্বোচ্চ, সবচেয়ে মহান। মাসরূকের কথাও এর কাছাকাছি, আর ফেরেশতাদের পক্ষে তাবারী ইবন আব্বাস (রাঃ)-এর বর্ণনাও আনেন।"
+          },
+          {
+            "en": "The verse's own words stand in a hadith of the Prophet ﷺ about the angels. Al-Bukhari records it from Abu Hurayra (RA), once ending at these words (7481) and once, under this very verse, in a longer form (4800). In gist, when Allah decrees a matter in heaven the angels beat their wings in submission to His word, which sounds like a chain on rock; once fear leaves their hearts, the verse's question and answer follow. The reflection on 37:8 quotes the opening. The longer form goes on to the eavesdroppers, taken up at 15:18, 37:8 and 72:9; the last also gives Muslim's report of how the news passes down.",
+            "bn": "আয়াতের নিজের শব্দগুলোই এসেছে ফেরেশতাদের নিয়ে নবী ﷺ-এর এক হাদীসে। বুখারী এটি এনেছেন আবু হুরায়রা (রাঃ) থেকে, একবার এই শব্দগুলো পর্যন্ত (৭৪৮১), আরেকবার ঠিক এ আয়াতের তাফসীরে, দীর্ঘ রূপে (৪৮০০)। সারকথা, আল্লাহ আসমানে কোনো বিষয়ের ফয়সালা করলে ফেরেশতারা তাঁর কথার সামনে নত হয়ে ডানা ঝাপটান, আর সেই কথার আওয়াজ যেন পাথরের উপর শিকল টানার মতো। অন্তর থেকে ভয় কেটে গেলে আসে আয়াতের সেই প্রশ্ন আর জবাব। হাদীসের শুরুটা উদ্ধৃত আছে ৩৭:৮ আয়াতের আলোচনায়। দীর্ঘ রূপে এরপর আসে আড়ি পেতে কথা চুরি করা শয়তানদের প্রসঙ্গ, যার আলোচনা আছে ১৫:১৮, ৩৭:৮ ও ৭২:৯ আয়াতে। আসমান থেকে আসমানে খবর নামার যে বর্ণনা মুসলিম এনেছেন, তা-ও আছে ৭২:৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Has the Hour Come?",
+          "bn": "কিয়ামত কি এসে গেল"
+        },
+        "p": [
+          {
+            "en": "Others keep the angels but give the terror a different cause: they fear that the Hour has come. At-Tabari has this from Qatada. Allah reveals to Jibril, and the angels take fright in case it is something of the Hour; once their hearts are cleared and they know it is not, they ask what their Lord has said. He records a third cause from ad-Dahhak, citing Ibn Mas'ud (RA): when the angels who record deeds are sent down, a loud sound is heard, and those below think it is the Hour and fall in prostration.",
+            "bn": "কেউ কেউ ফেরেশতাদের কথাই বলেন, তবে ভয়ের কারণ বলেন অন্য: তাঁরা ভাবেন, কিয়ামত বুঝি এসে গেল। তাবারী এটি এনেছেন কাতাদা থেকে। আল্লাহ জিবরীলের কাছে ওহী পাঠান, আর ফেরেশতারা আতঙ্কিত হন, না জানি এটা কিয়ামতেরই কোনো ব্যাপার। অন্তর হালকা হলে, তা নয় জানতে পারলে, তাঁরা জিজ্ঞেস করেন, রব কী বললেন। তৃতীয় এক কারণ তিনি আনেন দাহহাক থেকে, যিনি ইবন মাসউদ (রাঃ)-এর বরাত দেন: মানুষের আমল লেখেন যে ফেরেশতারা, তাঁদের যখন নিচে পাঠানো হয় তখন প্রচণ্ড শব্দ শোনা যায়। নিচের ফেরেশতারা একে কিয়ামত ভেবে সিজদায় পড়ে যান।"
+          },
+          {
+            "en": "Al-Baghawi ties this fear to one moment, from Muqatil, al-Kalbi and as-Suddi. Between 'Isa (AS) and Muhammad ﷺ there was a long interval in which the angels heard no revelation. When he was sent and they heard it again, they thought the Hour had come, because among the people of the heavens his coming is one of its signs. Then Jibril came down past heaven after heaven, and they raised their heads and asked. Al-Qurtubi has a similar account from al-Kalbi and Ka'b. These are early commentators' words, not a hadith.",
+            "bn": "বাগাভী এই ভয়কে বাঁধেন একটা নির্দিষ্ট মুহূর্তের সঙ্গে, মুকাতিল, কালবী ও সুদ্দীর কথায়। ঈসা (আঃ) ও মুহাম্মাদ ﷺ-এর মাঝে ছিল দীর্ঘ এক বিরতি, যখন ফেরেশতারা কোনো ওহী শোনেননি। আল্লাহ মুহাম্মাদ ﷺ-কে পাঠালেন, তাঁরা আবার ওহী শুনলেন, আর ভাবলেন কিয়ামত এসে গেছে। কারণ আসমানবাসীদের কাছে তাঁর আগমন কিয়ামতের অন্যতম আলামত। তারপর জিবরীল একের পর এক আসমান পেরিয়ে নামলেন, তাঁরা মাথা তুলে প্রশ্ন করলেন। কুরতুবী কাছাকাছি বিবরণ আনেন কালবী ও কা'ব থেকে। এগুলো আগের যুগের তাফসীরকারদের কথা, হাদীস নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Hearts That Once Denied",
+          "bn": "নাকি যে অন্তর অস্বীকার করেছিল"
+        },
+        "p": [
+          {
+            "en": "On the second view the hearts are the idolaters'. At-Tabari has it from Ibn Zayd: Shaytan is lifted away from their hearts and leaves them, with their false hopes and what misled them. This, he says, is about the children of Adam, at death; they affirm the truth when affirming it no longer helps. Al-Baghawi gives al-Hasan and Ibn Zayd together: as death comes down on them the angels ask what their Lord had said in the world, so that the proof against them is complete, and they answer, the truth.",
+            "bn": "দ্বিতীয় মতে অন্তরগুলো মুশরিকদের। তাবারী এটি এনেছেন ইবন যায়েদ থেকে: শয়তান তাদের অন্তর থেকে সরে যায়, তাদের ছেড়ে চলে যায়। সঙ্গে যায় তাদের মিথ্যা আশা, আর যা কিছু তাদের পথ ভোলাত। তাঁর কথায়, এ হলো আদম-সন্তানদের ব্যাপার, মৃত্যুর সময়ের। তারা তখন সত্য স্বীকার করে, যখন স্বীকারে আর কোনো লাভ নেই। বাগাভী হাসান ও ইবন যায়েদের কথা একসঙ্গে আনেন: তাদের উপর মৃত্যু নেমে এলে ফেরেশতারা জিজ্ঞেস করেন, দুনিয়ায় তোমাদের রব কী বলেছিলেন? উদ্দেশ্য, তাদের বিরুদ্ধে প্রমাণ যেন পূর্ণ হয়। তারা বলে, সত্য।"
+          },
+          {
+            "en": "Others look to the Day itself. Mujahid said the cover is lifted from their hearts on the Day of Resurrection. At-Tabari quotes him only on the meaning of the verb, before the dispute over whose hearts; Ibn Kathir and al-Qurtubi list him with those who mean the idolaters. Ibn Kathir describes that view as covering both moments, the approach of death and the Day, when they wake from the heedlessness they lived in and their minds come back to them.",
+            "bn": "কেউ তাকান খোদ কিয়ামতের দিনের দিকে। মুজাহিদ বলেন, কিয়ামতের দিন তাদের অন্তর থেকে পর্দা সরিয়ে দেওয়া হবে। তাবারী তাঁর কথা আনেন শুধু ক্রিয়ার অর্থ বোঝাতে, অন্তর কাদের সেই মতভেদ শুরু হওয়ার আগে। আর ইবন কাসীর ও কুরতুবী তাঁকে রাখেন তাঁদের দলে, যাঁরা মুশরিকদের কথা বোঝেন। ইবন কাসীরের বিবরণে এ মত দুটি মুহূর্তকেই ধরে: মৃত্যু যখন কাছে, আর কিয়ামতের দিন, যখন তারা দুনিয়ার গাফলতি থেকে জেগে ওঠে আর হুঁশ ফিরে পায়।"
+          },
+          {
+            "en": "As-Sa'di puts this reading first. On the Day, when the terror leaves the idolaters and their minds return, they are asked about their state in the world and their denial, and they admit that what Allah said, and His messengers conveyed, is the truth. His ground is the wording: the idolaters are mentioned there, and a pronoun as a rule goes back to the nearest thing mentioned. He calls this meaning the more apparent, as the context shows, and then sets out the angels as a second possibility.",
+            "bn": "সা'দী এ ব্যাখ্যাটাই আগে রাখেন। কিয়ামতের দিন মুশরিকদের ভয় কেটে গেলে, হুঁশ ফিরলে, তাদের জিজ্ঞেস করা হবে দুনিয়ায় তাদের অবস্থা আর অস্বীকার নিয়ে। তখন তারা মেনে নেবে, আল্লাহ যা বলেছেন আর তাঁর রাসূলরা যা জানিয়েছেন, তা-ই সত্য। তাঁর ভিত্তি আয়াতের শব্দ: এখানে উল্লেখ আছে মুশরিকদেরই, আর সর্বনাম সাধারণত ফেরে সবচেয়ে কাছে যার উল্লেখ, তার দিকে। তিনি বলেন, এ অর্থ বেশি স্পষ্ট, আগের-পরের কথা এ দিকেই ইঙ্গিত করে। তারপর দ্বিতীয় সম্ভাবনা হিসেবে আনেন ফেরেশতাদের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Grounds, Side by Side",
+          "bn": "পাশাপাশি দুই যুক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states his own preference. The most fitting view, he says, is what ash-Sha'bi reported from Ibn Mas'ud (RA), that these are the angels. His ground is a report from the Prophet ﷺ which he himself holds to be sound and to support it. Ibn Kathir notes that choice and firmly agrees, citing the hadiths and early reports. The Muyassar gives the angels alone. As-Sa'di finds the idolaters the more apparent sense. So at-Tabari and Ibn Kathir lean on narration, as-Sa'di on the run of the words. Both are set down here with their holders, and no verdict is added.",
+            "bn": "তাবারী নিজের পছন্দ বলে দেন। তাঁর মতে সবচেয়ে সঠিক হলো শা'বী ইবন মাসউদ (রাঃ) থেকে যা এনেছেন, অর্থাৎ এরা ফেরেশতা। তাঁর ভিত্তি নবী ﷺ থেকে আসা এক বর্ণনা, যাকে তিনি নিজে সহীহ মনে করেন আর এ মতের সমর্থন বলে ধরেন। ইবন কাসীর এ পছন্দের কথা জানিয়ে জোর দিয়ে একমত হন, হাদীস ও আগের যুগের বর্ণনার ভিত্তিতে। মুয়াসসার শুধু ফেরেশতাদের কথাই বলে। সা'দীর কাছে মুশরিকদের অর্থটাই বেশি স্পষ্ট। তাবারী ও ইবন কাসীর তাহলে ভর দেন বর্ণনার উপর, সা'দী কথার ধারার উপর। এখানে দুটোই যাঁর যাঁর নামসহ রাখা হলো, কোনো রায় যোগ করা হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi gives a reading that ties the two halves of the verse together, and at-Tabari's closing paraphrase joins them in a similar way. Something is left unsaid, al-Qurtubi explains: whoever is given leave is terrified when it reaches him, in awe of Allah's word and in fear of falling short in it. When the terror passes, the prophets and angels who were permitted ask the angels above them, what has your Lord said? The truth, comes the answer: He has given you leave to intercede for the believers. This leave, he says, may be in this world or in the Hereafter.",
+            "bn": "কুরতুবী এমন এক ব্যাখ্যা দেন, যা আয়াতের দুই অংশকে জুড়ে দেয়। তাবারীর শেষের সারকথাও দুই অংশকে অনেকটা এভাবেই মেলায়। কুরতুবীর কথায়, এখানে কিছু কথা উহ্য আছে: যাকে অনুমতি দেওয়া হলো, অনুমতি পৌঁছানোমাত্র সে ভীত হয়ে পড়ে। আল্লাহর কথার সম্ভ্রমে, আর তা পালনে কোথাও ত্রুটি হয়ে যায় কি না সেই আশঙ্কায়। ভয় কাটলে অনুমতি পাওয়া নবী ও ফেরেশতারা উপরের ফেরেশতাদের জিজ্ঞেস করেন, তোমাদের রব কী বললেন? জবাব আসে, সত্য: তিনি তোমাদের মুমিনদের জন্য সুপারিশের অনুমতি দিয়েছেন। এই অনুমতি, তিনি বলেন, দুনিয়াতেও হতে পারে, আখিরাতেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Added, Nothing Left Out",
+          "bn": "বাড়ানো নেই, কমানোও নেই"
+        },
+        "p": [
+          {
+            "en": "Qalu al-haqq: they say, the truth. Ibn Kathir takes it that they report what He said with nothing added and nothing left out. As-Sa'di, on the angels' reading, allows two forms: a short answer, because they know He says only what is true, or repeating the words they heard, which are part of the truth. In at-Tabari's report from Ibn 'Abbas (RA), they knew that Allah says nothing but truth and fulfils what He promises. On the other reading the same word is a confession that comes too late.",
+            "bn": "কালুল হাক্ক: তারা বলে, সত্য। ইবন কাসীর বোঝেন, আল্লাহ যা বলেছেন তাঁরা তা-ই জানান, কিছু না বাড়িয়ে, কিছু না কমিয়ে। ফেরেশতাদের ব্যাখ্যায় সা'দী দুটি রূপের কথা বলেন। হতে পারে এ এক সংক্ষিপ্ত জবাব, কারণ তাঁরা জানেন তিনি সত্য ছাড়া কিছু বলেন না। আবার হতে পারে, শোনা কথাগুলোই তাঁরা হুবহু বলে দেন, আর সেটাও সত্যেরই অংশ। তাবারীর আনা ইবন আব্বাস (রাঃ)-এর বর্ণনায় তাঁরা জানতেন, আল্লাহ সত্য ছাড়া বলেন না, যে ওয়াদা দেন তা পূর্ণ করেন। অন্য ব্যাখ্যায় এই একই শব্দ দেরিতে আসা স্বীকারোক্তি।"
+          },
+          {
+            "en": "Wa huwa al-'Aliyyu al-Kabir: and He is the Most High, the Most Great. The Muyassar explains that He is high in His essence, His power and His rank, and greater than everything. As-Sa'di adds a sign of that highness: His judgement stands above all, and souls submit to it, even the souls of the proud. Al-Qurtubi draws the consequence: He may judge among His servants as He wills.",
+            "bn": "ওয়া হুয়াল আলিয়্যুল কাবীর: আর তিনিই সর্বোচ্চ, সবচেয়ে মহান। মুয়াসসারের ব্যাখ্যায় তিনি সত্তায় উঁচু, ক্ষমতায় উঁচু, মর্যাদায় উঁচু, আর সবকিছুর চেয়ে বড়। সা'দী সেই উচ্চতার একটা চিহ্ন যোগ করেন: তাঁর ফয়সালা সবার উপরে থাকে, সব প্রাণ তার সামনে নত হয়, অহংকারীদের প্রাণও। কুরতুবী এর ফল টানেন এভাবে: বান্দাদের মাঝে তিনি যা চান সেই ফয়সালাই দিতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Awe Teaches",
+          "bn": "এই সম্ভ্রম যা শেখায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws the lesson: the angels, chosen and raised as they are, cannot plead for anyone without leave, and when it comes they are overcome; how then would idols plead? As-Sa'di asks how anyone could turn from worshipping such a Lord alone, when those nearest to Him are brought so low on hearing Him speak. Ma'arif al-Qur'an adds that even once permitted, interceding is not easy for the angels, because of the awe in their hearts.",
+            "bn": "শিক্ষাটা কুরতুবী টেনে দেন: ফেরেশতারা বাছাই করা, উঁচু মর্যাদার। তবু অনুমতি না পেলে তাঁরা কারও জন্য সুপারিশ করতে পারেন না, আর অনুমতি এলে অভিভূত হয়ে পড়েন। তাহলে মূর্তি সুপারিশ করবে কী করে? সা'দীর প্রশ্ন, যাঁর কথা শুনে তাঁর সবচেয়ে কাছের বান্দারাও এতটা নত হয়ে যান, একমাত্র তাঁর ইবাদত থেকে কেউ মুখ ফেরায় কীভাবে? মাআরিফুল কুরআন যোগ করে, অনুমতি পাওয়ার পরও সুপারিশ ফেরেশতাদের জন্য সহজ নয়, কারণ তাঁদের অন্তরে আছে আল্লাহর ভয়।"
+          },
+          {
+            "en": "This must be said plainly. The verse answers the idolaters of its own time and describes what it describes. It licenses nothing against any living person or community, and it gives no one the right to announce who will or will not be interceded for. Intercession is not denied here; it is kept in Allah's hand. For the reader that is a reason to ask Him directly, to listen when His words are recited, and to say the truth while saying it still helps.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জবাব দেয় তার নিজের সময়ের মুশরিকদের, আর যা বর্ণনা করে তা-ই বর্ণনা করে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কার জন্য সুপারিশ হবে আর কার জন্য হবে না, তা ঘোষণা করার অধিকারও কাউকে দেয় না। সুপারিশকে এখানে অস্বীকার করা হয়নি, রাখা হয়েছে আল্লাহর হাতে। পাঠকের জন্য এর মানে, সরাসরি তাঁর কাছেই চাওয়া, তাঁর কথা তিলাওয়াত হলে মন দিয়ে শোনা, আর সত্যকে সত্য বলা, যতক্ষণ বলায় লাভ আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "34:24": {
     "sections": [
       {
