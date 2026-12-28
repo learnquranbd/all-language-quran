@@ -71543,6 +71543,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Finish what you began for Allah and keep the word you gave Him. Let your heart's road end with Him, whether or not your feet ever reach His House.",
     "lessonBn": "আল্লাহর জন্য যা শুরু করেছেন তা শেষ করুন, তাঁকে দেওয়া কথা রাখুন। পা তাঁর ঘরে পৌঁছাক বা না পৌঁছাক, মনের পথ যেন তাঁর কাছে গিয়েই শেষ হয়।"
+  },
+  "8:33": {
+    "reflectionEn": "They had just dared Allah to rain stones on them. The answer is quiet, and it explains why the sky stayed still: He would not punish them while the Messenger was among them, nor while they were asking forgiveness. Two shelters were named for the very town the dare had come from. The first belonged to that time. The second is a few words long, and it can be said tonight, by anyone, in any room. The verse speaks of certain people of Makkah. It gives me no key to anyone else's pain, and no right to call it a punishment. It gives me something to do: ask, name what I am sorry for, and begin to turn from it.",
+    "reflectionBn": "একটু আগেই তারা আল্লাহকে বলেছিল, এটা সত্য হলে আমাদের উপর আকাশ থেকে পাথর বর্ষণ করুন। জবাব এলো শান্ত গলায়। আকাশ কেন চুপ ছিল, সেটাই বলা হলো: রসূল তাদের মাঝে থাকতে আল্লাহ তাদের শাস্তি দেবেন না, আর তারা ক্ষমা চাইতে থাকলেও দেবেন না। যে শহর থেকে চ্যালেঞ্জটা এসেছিল, সেই শহরের জন্যই বলা হলো দুটি আশ্রয়ের কথা। প্রথমটি ছিল সেই সময়ের। দ্বিতীয়টি মাত্র কয়েকটি শব্দ, আজ রাতেই যে কেউ যেকোনো ঘরে বসে তা বলতে পারে। আয়াতটি মক্কার কিছু মানুষের কথা বলে। অন্যের কষ্টের ব্যাখ্যা এতে নেই, সে কষ্টকে শাস্তি বলার অধিকারও এ আয়াত আমাকে দেয় না। আমাকে দেয় একটা কাজ: ক্ষমা চাওয়া, কিসের জন্য অনুতপ্ত তা নাম ধরে বলা, আর সেখান থেকে ফিরতে শুরু করা।",
+    "pointsEn": [
+      "When did I last ask forgiveness for one thing by name, and not only for my sins in general?",
+      "What did I say in anger or pride this week that I could still be sorry for before tonight ends?",
+      "Have I taken a quiet stretch of life as proof that all is well between me and Allah?",
+      "Whose quiet prayers for forgiveness may be a mercy around me that I have never noticed?",
+      "Whom have I written off who may yet turn and ask, perhaps before I do?"
+    ],
+    "pointsBn": [
+      "শেষ কবে নির্দিষ্ট একটা গুনাহের নাম ধরে ক্ষমা চেয়েছি, শুধু 'আমার সব গুনাহ' বলে নয়?",
+      "এ সপ্তাহে রাগে বা অহংকারে এমন কী বলেছি, যার জন্য আজ রাত শেষ হওয়ার আগেই অনুতপ্ত হতে পারি?",
+      "জীবনটা শান্তিতে চলছে দেখে কি ধরে নিয়েছি, আল্লাহর সঙ্গে আমার সব ঠিক আছে?",
+      "কার নীরব ইস্তিগফার হয়তো আমার চারপাশে রহমত হয়ে আছে, অথচ আমি কখনো খেয়ালই করিনি?",
+      "কাকে আমি বাতিলের খাতায় ফেলে দিয়েছি, যে হয়তো আমারও আগে ফিরে এসে ক্ষমা চাইবে?"
+    ],
+    "lessonEn": "Keep asking Allah's forgiveness while the asking is open to you; it is a shelter for your own soul, never a measure for judging someone else's trouble.",
+    "lessonBn": "ক্ষমা চাওয়ার সুযোগ যতক্ষণ আছে, আল্লাহর কাছে চাইতে থাকুন। ইস্তিগফার নিজের জন্য আশ্রয়, অন্যের বিপদ মাপার দাঁড়িপাল্লা নয়।"
   }
 };
 

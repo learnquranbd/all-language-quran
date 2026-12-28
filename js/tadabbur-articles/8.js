@@ -3071,6 +3071,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Answer Without Stones",
+          "bn": "পাথর নয়, এলো জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa-ma kana Allahu li-yu'adhdhibahum wa-anta fihim: and Allah would not punish them while you are among them. Wa-ma kana Allahu mu'adhdhibahum wa-hum yastaghfirun: and Allah would not punish them while they seek forgiveness. The verse before, 8:32, holds a dare: if this is the truth, rain stones on us. This verse came down after it, as Anas (RA) reports in al-Bukhari (4648); the page on 8:32 gives his wording and the names reported for the speaker.",
+            "bn": "ওয়ামা কানাল্লাহু লিইউআযযিবাহুম ওয়া আনতা ফীহিম: তুমি তাদের মাঝে থাকতে আল্লাহ তাদের শাস্তি দেবেন না। ওয়ামা কানাল্লাহু মুআযযিবাহুম ওয়া হুম ইয়াসতাগফিরূন: তারা ক্ষমা চাইতে থাকলেও আল্লাহ তাদের শাস্তি দেবেন না। আগের আয়াত ৮:৩২-এ আছে একটা চ্যালেঞ্জ: এটাই যদি সত্য হয়, তবে আমাদের উপর পাথর বর্ষণ করো। বুখারীতে (৪৬৪৮) আনাস (রাঃ) বলেন, তার পরেই এ আয়াত নাযিল হয়। তাঁর পুরো বর্ণনা আছে ৮:৩২-এর পাতায়, বক্তা হিসেবে যাদের নাম পাওয়া যায় সেগুলোও।"
+          },
+          {
+            "en": "The reply does not argue over whether the message is true. It says why nothing has fallen. As-Sa'di is plain about what was at stake: had Allah hurried the punishment, it would not have left one of them remaining. But He turned it away from them because the Messenger ﷺ was in their midst. So the silence of the sky was no sign that the speakers had been right. On his reading it was a protection, and they were standing inside it while they spoke.",
+            "bn": "বার্তাটা সত্য কি না, জবাবে সে তর্ক নেই। আছে শুধু এটুকু: কেন কিছুই নেমে আসেনি। ঝুঁকিটা কত বড় ছিল, সা'দী তা সোজা ভাষায় বলেন। আল্লাহ শাস্তি ত্বরান্বিত করলে তাদের একজনও বাকি থাকত না। কিন্তু রসূল ﷺ তাদের মাঝে ছিলেন বলে তিনি সে শাস্তি সরিয়ে রেখেছিলেন। তাই আকাশ চুপ ছিল মানে এই নয় যে বক্তারা ঠিক বলেছিল। সা'দীর ব্যাখ্যায় সেটা ছিল নিরাপত্তা, আর সেই নিরাপত্তার ভেতরে দাঁড়িয়েই তারা কথাগুলো বলছিল।"
+          },
+          {
+            "en": "Whose sentence is it? Al-Baghawi opens with a disagreement. Muhammad ibn Ishaq held that the verse repeats what the idolaters themselves used to say: Allah does not punish us while we ask His forgiveness, nor does He punish a community while its prophet is with it. The answer to them is then 8:34, which asks what should keep punishment from them. Others held that this is a new statement, in which Allah tells of Himself. Among these others the readings part again, and much of that is over one small word: they.",
+            "bn": "কথাটা কার? বাগাভী শুরুই করেন এই মতভেদ দিয়ে। মুহাম্মাদ ইবন ইসহাকের মতে আয়াতটি মুশরিকদের নিজেদের কথাই তুলে ধরছে। তারা বলত, আমরা ক্ষমা চাইতে থাকলে আল্লাহ আমাদের শাস্তি দেন না, আর কোনো উম্মতের নবী সঙ্গে থাকতে তাদেরও শাস্তি দেন না। এ মতে তাদের জবাব আসে ৮:৩৪-এ, যেখানে প্রশ্ন করা হয়েছে, শাস্তি থেকে তাদের বাঁচাবে কোন জিনিস। অন্যদের মতে এটি নতুন কথা, আল্লাহ এখানে নিজের সম্পর্কে জানাচ্ছেন। এই দ্বিতীয় দলের ভেতরেও আবার নানা মত। তার অনেকটাই ছোট একটা শব্দ নিয়ে: 'তারা'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Long as He Lived There",
+          "bn": "যতদিন তিনি সেখানে ছিলেন"
+        },
+        "p": [
+          {
+            "en": "Wa-anta fihim, while you are among them. Mujahid glosses it as in their midst, and at-Tabari as residing among them. For this first clause the glosses agree on who they are. Abu Malik, ad-Dahhak and Ibn Zayd, all in at-Tabari, say the people of Makkah; the Muyassar says these idolaters. Ad-Dahhak words the meaning as an address to the town: I would not punish you while Muhammad is among you.",
+            "bn": "ওয়া আনতা ফীহিম, তুমি তাদের মাঝে থাকতে। মুজাহিদ এর অর্থ করেন 'তাদের মধ্যখানে', আর তাবারী বলেন 'তাদের মাঝে বসবাসরত'। এই প্রথম অংশে 'তারা' কারা, তা নিয়ে ব্যাখ্যাগুলো একমত। তাবারীর বর্ণনায় আবু মালিক, দাহহাক ও ইবন যায়দ তিনজনই বলেন, মক্কার লোকেরা। মুয়াসসার বলে, এই মুশরিকরা। দাহহাক কথাটাকে সাজান শহরবাসীকে ডেকে বলার মতো করে: মুহাম্মাদ তোমাদের মাঝে থাকতে আমি তোমাদের শাস্তি দেব না।"
+          },
+          {
+            "en": "The commentators see a wider custom here. Ibn 'Abbas (RA) said, as al-Qurtubi and al-Baghawi report, that Allah did not punish a town until its prophet and those who believed had left it for the place they were commanded to reach. Ma'arif al-Qur'an gives the examples of Hud, Salih and Lut (AS), whose towns were not struck while they were still in them. It also records a second understanding, held by others: that the protection lay in his being in the world, and not only in Makkah.",
+            "bn": "তাফসীরকারেরা এখানে আরও বড় একটা নিয়ম দেখেন। কুরতুবী ও বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, কোনো জনপদের নবী ও মুমিনরা সেখান থেকে বেরিয়ে নির্দেশিত জায়গায় না যাওয়া পর্যন্ত আল্লাহ সেই জনপদকে শাস্তি দেননি। মাআরিফুল কুরআন উদাহরণ দেয় হূদ, সালিহ ও লূত (আঃ)-এর। তাঁরা জনপদে থাকতে সেখানে আঘাত আসেনি। এ তাফসীর অন্যদের আরেকটি মতও জানায়: নিরাপত্তাটা ছিল তাঁর দুনিয়ায় থাকার মধ্যে, শুধু মক্কায় থাকার মধ্যে নয়।"
+          },
+          {
+            "en": "Some also hear two moments in the verse: the first clause in Makkah, while the Prophet ﷺ was there, and the second after he had left. Al-Baghawi has this order from ad-Dahhak and a group; the page on 8:34 has it from Ibn Abza, with what followed when the remaining believers had gone too. In Anas's report, by contrast, the words come down together after the dare. This page leaves the accounts side by side. The night he left is told on 8:30.",
+            "bn": "কেউ কেউ আয়াতটিতে দুটি আলাদা সময় দেখেন: প্রথম অংশ নবী ﷺ মক্কায় থাকতে, আর দ্বিতীয় অংশ তিনি চলে যাওয়ার পর। বাগাভী এই ক্রম আনেন দাহহাক ও আরও একদলের কাছ থেকে। ইবন আবযার কাছ থেকে একই ক্রম আছে ৮:৩৪-এর পাতায়, বাকি মুমিনরাও চলে যাওয়ার পর কী হয়েছিল সে কথাসহ। অন্যদিকে আনাস (রাঃ)-এর বর্ণনায় চ্যালেঞ্জের পর কথাগুলো একসঙ্গেই নাযিল হয়। এ পাতায় বর্ণনাগুলো পাশাপাশি থাকল। তাঁর মক্কা ছাড়ার রাতের কথা আছে ৮:৩০-এর পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Was Doing the Asking",
+          "bn": "ক্ষমা চাইছিল কারা"
+        },
+        "p": [
+          {
+            "en": "Wa-hum yastaghfirun, while they seek forgiveness. Here the commentators truly part. Some change the people meant: those asking are the believers still living in Makkah. At-Tabari has this from Ibn Abza, Abu Malik and ad-Dahhak, and from Ibn 'Abbas (RA) in two of his reports. On this reading a whole town was spared for the sake of some within it, the ones who had stayed behind when the Prophet ﷺ left and who went on asking forgiveness in its midst.",
+            "bn": "ওয়া হুম ইয়াসতাগফিরূন, আর তারা ক্ষমা চাইতে থাকলে। আসল মতভেদ এখানেই। একদলের মতে এ অংশে মানুষগুলো বদলে গেছে: ক্ষমা চাইছিলেন মক্কায় তখনো থেকে যাওয়া মুমিনরা। তাবারী এ মত আনেন ইবন আবযা, আবু মালিক ও দাহহাক থেকে, আর ইবন আব্বাস (রাঃ)-এর দুটি বর্ণনা থেকে। এ ব্যাখ্যায় গোটা শহর রেহাই পেয়েছিল তার ভেতরের কিছু মানুষের খাতিরে। নবী ﷺ চলে যাওয়ার পর তাঁরা সেখানে রয়ে গিয়েছিলেন, আর সেখানে বসেই ইস্তিগফার করে যাচ্ছিলেন।"
+          },
+          {
+            "en": "A second group keeps the same people in both clauses: the idolaters themselves were asking. In a report at-Tabari and Ibn Kathir carry from Ibn 'Abbas (RA), they used to circle the House and call out ghufranak, ghufranak, Your forgiveness, Your forgiveness. Yazid ibn Ruman and Muhammad ibn Qays tell of one evening: Quraysh had spoken their dare, and when evening came they regretted it and said, Your forgiveness, O Allah. As-Sa'di's account is similar: they knew how ugly their words were, feared they might come true, and asked.",
+            "bn": "দ্বিতীয় দলের মতে দুই অংশে একই মানুষের কথা: ক্ষমা চাইত মুশরিকরা নিজেরাই। তাবারী ও ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন। তারা কাবাঘর তাওয়াফ করত আর বলত, গুফরানাক, গুফরানাক, তোমার ক্ষমা চাই, তোমার ক্ষমা চাই। ইয়াযীদ ইবন রূমান ও মুহাম্মাদ ইবন কায়স বলেন এক সন্ধ্যার কথা। কুরাইশ চ্যালেঞ্জটা ছুড়ে দিয়েছিল, তারপর সন্ধ্যা নামতেই অনুতপ্ত হয়ে বলল, হে আল্লাহ, তোমার ক্ষমা চাই। সা'দীর ব্যাখ্যাও কাছাকাছি: কথাটা কত জঘন্য, তারা জানত। তা সত্যি ফলে যায় কি না, এই ভয়ে তারা ক্ষমা চাইত।"
+          },
+          {
+            "en": "How could such asking help people who had not believed? Al-Qurtubi answers in one sentence: asking forgiveness, even when it comes from the wicked, turns away some kinds of evil and harm. Ma'arif al-Qur'an marks the limit. Joined to shirk, it may bring no benefit in the Hereafter, yet it brought them this much in the present world, since Allah lets no one's deed go to waste. Both are explaining this one reading, and neither offers the asking as a substitute for faith.",
+            "bn": "যারা ঈমানই আনেনি, তাদের এমন চাওয়া কী কাজে আসতে পারে? কুরতুবী এক বাক্যে জবাব দেন: পাপাচারীর মুখ থেকে এলেও ইস্তিগফার কিছু অনিষ্ট আর ক্ষতি ঠেকিয়ে দেয়। এর সীমা কোথায়, তা বলে মাআরিফুল কুরআন। শিরকের সঙ্গে মিশে থাকলে আখিরাতে তা হয়তো উপকারে আসবে না, তবে দুনিয়ায় তারা এটুকু ফল পেয়েছে। কারণ আল্লাহ কারও আমল বৃথা যেতে দেন না। দুজনেই এই একটি মতের ব্যাখ্যা দিচ্ছেন। ইস্তিগফার ঈমানের বিকল্প, এমন কথা কেউই বলছেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If They Had Only Asked",
+          "bn": "যদি তারা একবার চাইত"
+        },
+        "p": [
+          {
+            "en": "A third group hears a condition. Qatada said that the people were not asking forgiveness, and that had they asked they would not have been punished. As-Suddi and Ibn Zayd say the same, and as-Suddi adds that if they had asked and owned their sins they would have been believers. Al-Baghawi also records a view that hears an invitation, as when a man says, I will not punish you while you obey me, meaning, obey me so that I do not.",
+            "bn": "তৃতীয় দল এখানে শোনেন একটা শর্ত। কাতাদা বলেন, লোকগুলো ক্ষমা চাইত না, চাইলে শাস্তি পেত না। সুদ্দী ও ইবন যায়দও তা-ই বলেন। সুদ্দী যোগ করেন, তারা ক্ষমা চাইলে আর গুনাহ স্বীকার করলে তো মুমিনই হয়ে যেত। বাগাভী আরেকটি মত আনেন, যাতে এটি একটি আহ্বান। কেউ যেমন কাউকে বলে, তুমি আমার কথা মানলে আমি তোমাকে শাস্তি দেব না। মানে, কথা মানো, যাতে শাস্তি দিতে না হয়।"
+          },
+          {
+            "en": "Others take the asking as the name of something larger. For 'Ikrima and Mujahid it means entering Islam. Another gloss is salah: at-Tabari has it from Ibn 'Abbas (RA) and from Mujahid, while ad-Dahhak joins two things, they believe and they pray. From Mujahid, al-Qurtubi and al-Baghawi give yet another reading: in their loins were some who would ask forgiveness, descendants not yet born.",
+            "bn": "অন্যরা মনে করেন, ক্ষমা চাওয়া বলতে এখানে আরও বড় কিছু বোঝানো হয়েছে। ইকরিমা ও মুজাহিদের কাছে এর মানে ইসলামে প্রবেশ। আরেক ব্যাখ্যায় এর মানে নামায। তাবারী এ কথা আনেন ইবন আব্বাস (রাঃ) ও মুজাহিদ থেকে। দাহহাক দুটি কথা একসঙ্গে বলেন: তারা ঈমান আনবে আর নামায পড়বে। মুজাহিদ থেকেই কুরতুবী ও বাগাভী আরও একটি ব্যাখ্যা আনেন: তাদের ঔরসে এমন মানুষ ছিল যারা একদিন ক্ষমা চাইবে, যাদের তখনো জন্মই হয়নি।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA), through 'Ali ibn Abi Talha, is also reported with a reading close to this: among them were some for whom Allah had already decreed entry into faith. Al-Baghawi's version gives examples: Abu Sufyan, Safwan ibn Umayya, 'Ikrima ibn Abi Jahl, Suhayl ibn 'Amr and Hakim ibn Hizam (RA). One remark here is this page's own: no one watching Quraysh on the day of the dare could have picked those names out.",
+            "bn": "আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে এর কাছাকাছি আরেকটি ব্যাখ্যা আছে: তাদের মধ্যে এমন কেউ কেউ ছিলেন, যাঁদের ঈমান আনার ফয়সালা আল্লাহ আগেই করে রেখেছিলেন। বাগাভীর বর্ণনায় কয়েকটি নামও আছে: আবু সুফিয়ান, সাফওয়ান ইবন উমাইয়া, ইকরিমা ইবন আবী জাহল, সুহাইল ইবন আমর ও হাকীম ইবন হিযাম (রাঃ)। একটি কথা এ পাতার নিজের: চ্যালেঞ্জের সেই দিনে কুরাইশের দিকে তাকিয়ে কেউ এ নামগুলো আলাদা করতে পারত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Reading at-Tabari Prefers",
+          "bn": "তাবারী কোন মতটি বেছে নেন"
+        },
+        "p": [
+          {
+            "en": "After setting out the views, at-Tabari says which he finds nearest to what is right. Allah would not punish them while Muhammad ﷺ was living among them, for He does not destroy a town with its prophet in it. Nor would He punish them if they were asking forgiveness for their sins and disbelief; but they were not asking, they were persisting. He offers an everyday parallel: I would not be good to you while you wrong me. It means, if you wronged me I would not; but you do not, and so I am.",
+            "bn": "সব মত তুলে ধরার পর তাবারী জানান, তাঁর কাছে কোনটি সঠিকের সবচেয়ে কাছে। মুহাম্মাদ ﷺ তাদের মাঝে থাকতে আল্লাহ তাদের শাস্তি দেবেন না, কারণ নবী ভেতরে থাকতে তিনি কোনো জনপদ ধ্বংস করেন না। আর নিজেদের গুনাহ ও কুফরের জন্য তারা ক্ষমা চাইলে তখনো তিনি শাস্তি দিতেন না। কিন্তু তারা ক্ষমা চাইছিল না, গোঁ ধরে ছিল। তিনি রোজকার কথা থেকে একটা উদাহরণ দেন: 'তুমি আমার সঙ্গে মন্দ আচরণ করবে আর আমি তোমার ভালো করব, এমন তো নয়।' মানে, তুমি মন্দ করলে আমি ভালো করতাম না। তুমি তা করো না, তাই আমি ভালো করি।"
+          },
+          {
+            "en": "His reasons come from the passage. The people of Makkah had asked for punishment to be hurried, so he takes the answer to concern them and this world, and points to Badr. He sees no ground for turning the second clause to the believers. That is his preference, reported here as his. Another view, from 'Ikrima and al-Hasan, that 8:34 repealed the clause, is told on that page. Al-Qurtubi and al-Baghawi list the readings without choosing, and this page takes no side.",
+            "bn": "তাঁর যুক্তি আসে আয়াতগুলোর ধারা থেকে। মক্কার লোকেরা শাস্তি তাড়াতাড়ি চেয়েছিল। তাই তাঁর মতে জবাবটা তাদেরই নিয়ে, আর এই দুনিয়া নিয়ে। প্রমাণ হিসেবে তিনি বদরের কথা বলেন। দ্বিতীয় অংশকে মুমিনদের দিকে ঘুরিয়ে দেওয়ার কোনো ভিত্তি তিনি দেখেন না। এ তাঁর পছন্দ, এখানে তাঁর নামেই বলা হলো। ইকরিমা ও হাসান থেকে আরেকটি মত আছে যে ৮:৩৪ এ অংশকে রহিত করেছে, সে কথা আছে ওই আয়াতের পাতায়। কুরতুবী ও বাগাভী মতগুলো পরপর সাজিয়ে দেন, কোনোটি বেছে নেন না। এ পাতাও কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Departed, One Remained",
+          "bn": "একটি চলে গেল, একটি রইল"
+        },
+        "p": [
+          {
+            "en": "Several early voices drew the verse together as two safeguards, amanan. The page on 8:32 has the count of Ibn 'Abbas (RA): the Prophet ﷺ, who went, and the asking of forgiveness, which stayed. At-Tabari and al-Baghawi have the same count from Abu Musa al-Ash'ari (RA), who told his listeners that the second is among them until the Day of Resurrection. Qatada passes on from some people of knowledge that Allah left it among you as a mercy: asking forgiveness, and repenting.",
+            "bn": "আগের যুগের কয়েকজন গোটা আয়াতকে এক কথায় ধরেছেন: 'আমানান', দুটি নিরাপত্তা। ইবন আব্বাস (রাঃ)-এর হিসাবটি আছে ৮:৩২-এর পাতায়: নবী ﷺ, যিনি চলে গেছেন, আর ইস্তিগফার, যা রয়ে গেছে। তাবারী ও বাগাভী একই হিসাব আনেন আবু মূসা আশআরী (রাঃ) থেকে। শ্রোতাদের তিনি বলেছিলেন, দ্বিতীয়টি কিয়ামত পর্যন্ত তাদের মাঝে থাকবে। কাতাদা কয়েকজন আলিমের কথা পৌঁছে দেন: আল্লাহ রহমত হিসেবে তোমাদের মাঝে এটি রেখে দিয়েছেন, ক্ষমা চাওয়া আর তওবা করা।"
+          },
+          {
+            "en": "A report on the same theme is also raised to the Prophet ﷺ himself. At-Tirmidhi records it (3082) from Abu Musa (RA), calls it gharib, and says that one of its narrators, Isma'il ibn Ibrahim ibn Muhajir, is held weak in hadith. For that reason it is only named here, and nothing is built on it. Above, the two safeguards stand as the words of Companions.",
+            "bn": "একই বিষয়ে একটি বর্ণনা স্বয়ং নবী ﷺ-এর কথা হিসেবেও এসেছে। তিরমিযী (৩০৮২) সেটি আনেন আবু মূসা (রাঃ) থেকে। তিনি একে গরীব বলেন, আর জানান যে এর এক বর্ণনাকারী ইসমাঈল ইবন ইবরাহীম ইবন মুহাজিরকে হাদীসে দুর্বল ধরা হয়। তাই এখানে শুধু উল্লেখটুকু থাকল, এর উপর কিছু দাঁড় করানো হলো না। উপরে দুই নিরাপত্তার কথা এসেছে সাহাবীদের কথা হিসেবে।"
+          },
+          {
+            "en": "Al-Qurtubi closes with a story al-Mada'ini told from a scholar he does not name. In the time of the Prophet ﷺ there was an Arab who wronged his own soul and had no scruples about it. After the Prophet ﷺ died he put on wool, left what he had been doing, and let his devotion be seen. Someone told him: had you done this while the Prophet ﷺ was alive, he would have been glad of you. He answered that he had had two safeguards; one had passed, and the other was left.",
+            "bn": "কুরতুবী শেষ করেন একটি কাহিনি দিয়ে, যা মাদাইনী নাম না বলা এক আলিমের কাছ থেকে শুনিয়েছেন। নবী ﷺ-এর যুগে এক আরব ছিল, নিজের উপর সে জুলুম করত, কোনো কিছুতেই বাধত না তার। নবী ﷺ-এর ইন্তেকালের পর সে পশমের কাপড় পরল, আগের পথ ছেড়ে দিল, দ্বীনদারি আর ইবাদতে মন দিল। একজন তাকে বলল, নবী ﷺ বেঁচে থাকতে এমন করলে তিনি তোমাকে নিয়ে কত খুশি হতেন! সে জবাব দিল, আমার দুটি নিরাপত্তা ছিল। একটি চলে গেছে, অন্যটি রয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Key to Others' Pain",
+          "bn": "অন্যের কষ্টের ব্যাখ্যা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of certain people of Makkah in the time of the Prophet ﷺ, and of what kept a punishment from them. It licenses nothing against any living person or community. Nor does it explain anyone's hardship now. No flood, illness, hunger or war can be read off this verse as a punishment, and no one may tell the grieving that they did not ask forgiveness enough.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের মক্কার কিছু মানুষের কথা বলে, আর বলে কোন জিনিস তাদের শাস্তি থেকে আড়াল করে রেখেছিল। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আজকের কারও কষ্টের ব্যাখ্যাও এতে নেই। কোনো বন্যা, রোগ, ক্ষুধা বা যুদ্ধকে এ আয়াত দেখিয়ে শাস্তি বলা যায় না। শোকে ভেঙে পড়া মানুষকে কেউ বলতে পারে না যে সে যথেষ্ট ক্ষমা চায়নি।"
+          },
+          {
+            "en": "The opposite mistake is as easy. In Ibn Ishaq's account Quraysh treated the two safeguards as a guarantee they could quote, and 8:34, which has its own page, is the reply. For a reader, an untroubled life is no certificate either, and a phrase on the tongue is not a shield to raise while wronging others. The verse gives hope to one who asks. It gives no one a boast.",
+            "bn": "উল্টো ভুলটাও সহজেই হয়। ইবন ইসহাকের বর্ণনায় কুরাইশ দুই নিরাপত্তাকে মুখে বলার মতো গ্যারান্টি বানিয়ে নিয়েছিল। তার জবাব ৮:৩৪, সে আয়াতের আলাদা পাতা আছে। পাঠকের বেলায়ও নির্ঝঞ্ঝাট জীবন কোনো সনদ নয়। অন্যের উপর জুলুম চলতে থাকলে মুখের একটা বাক্য ঢাল হয়ে দাঁড়ায় না। যে ক্ষমা চায়, আয়াতটি তাকে আশা দেয়। বড়াই করার সুযোগ কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Shelter Still Open Tonight",
+          "bn": "যে আশ্রয় আজ রাতেও খোলা"
+        },
+        "p": [
+          {
+            "en": "The second clause is still in reach. The same call is made in 11:3, by Hud (AS) in 11:52, and by Nuh (AS) in 71:10, with the gifts that follow in 71:12; those pages tell what the asking holds. A general narration, not attached to this verse, shows how often the Prophet ﷺ asked. Ibn Majah (3814) has it from Ibn 'Umar (RA), with no grading given there: in a single gathering they would count him asking his Lord, a hundred times, to forgive him and accept his repentance.",
+            "bn": "দ্বিতীয় অংশটি এখনো হাতের নাগালে। একই ডাক আছে ১১:৩ আয়াতে, ১১:৫২ আয়াতে হূদ (আঃ)-এর মুখে, আর ৭১:১০ আয়াতে নূহ (আঃ)-এর মুখে, যার পরের দানগুলোর কথা আছে ৭১:১২ আয়াতে। এই চাওয়ার ভেতরে কী কী আছে, সেই পাতাগুলো তা বলে। নবী ﷺ নিজে কত বেশি চাইতেন, তা দেখা যায় একটি সাধারণ বর্ণনায়, যা এ আয়াতের সঙ্গে যুক্ত নয়। ইবন মাজাহ (৩৮১৪) সেটি আনেন ইবন উমার (রাঃ) থেকে, সেখানে কোনো মান উল্লেখ নেই: তাঁরা গুনে দেখতেন, এক মজলিসেই তিনি একশ বার নিজের রবের কাছে ক্ষমা আর তওবা কবুলের দোয়া করতেন।"
+          },
+          {
+            "en": "The shelter in this clause is open to me today, whatever my day has been. When did I last ask forgiveness for one thing by name? Is there a word I said in the morning that I could be sorry for by evening? Is there anyone I have given up on who may yet be among those who ask? The words are few: astaghfirullah, I ask Allah's forgiveness. I can say them before I close this page.",
+            "bn": "আমার দিনটা যেমনই গিয়ে থাক, এ অংশের আশ্রয়টা আজও আমার জন্য খোলা। শেষ কবে একটা নির্দিষ্ট গুনাহের নাম ধরে ক্ষমা চেয়েছি? সকালে এমন কোনো কথা কি বলেছি, যার জন্য সন্ধ্যায় অনুতপ্ত হতে পারি? এমন কেউ কি আছে, যার আশা আমি ছেড়ে দিয়েছি, অথচ সে-ও একদিন ক্ষমা চাওয়াদের দলে থাকতে পারে? কথাটা খুব ছোট: আস্তাগফিরুল্লাহ, আমি আল্লাহর কাছে ক্ষমা চাই। এ পাতা বন্ধ করার আগেই আমি তা বলতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "8:34": {
     "sections": [
       {
