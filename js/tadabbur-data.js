@@ -67765,6 +67765,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "See Allah's quiet, easy power in the shade that shrinks each day, and use what He has spread before you while it is still there.",
     "lessonBn": "প্রতিদিন ছোট হয়ে আসা ছায়ায় আল্লাহর নীরব, অনায়াস কুদরত দেখুন। আর তিনি আপনার সামনে যা বিছিয়ে রেখেছেন, তা থাকতে থাকতেই কাজে লাগান।"
+  },
+  "52:47": {
+    "reflectionEn": "Three verses speak of people who had turned the message away. Two of them look ahead to a Day when no plot will help. This one says that something comes before that Day, and that most of them do not know. What they miss may be the danger itself, or what the hardship was asking of them: to turn back. The verse is about them, and I have no right to read anyone's illness or loss by it, not even my own. But it leaves me a question I can use. I have been frightened before, and I made promises while I was frightened. Then the trouble passed. Did anything in me change once it was safe, or did I go quietly back to where I was?",
+    "reflectionBn": "পরপর তিনটি আয়াতে সেই লোকদের কথা, যারা আল্লাহর বার্তা ফিরিয়ে দিয়েছিল। প্রথম দুটির চোখ সামনের এক দিনের দিকে, যেদিন কোনো চক্রান্তই কাজে আসবে না। আর এই আয়াত জানায়, সেদিনের আগেও কিছু আছে, কিন্তু তাদের অধিকাংশই তা জানে না। হয়তো বিপদটাই তারা টের পায় না। কিংবা বোঝে না, কষ্টটা তাদের কাছে কী চাইছিল: ফিরে আসা। আয়াতটি তাদের নিয়ে। এ দিয়ে কারও অসুখ বা ক্ষতির মানে করার অধিকার আমার নেই, নিজেরটারও না। তবে নিজেকে করার মতো একটা প্রশ্ন এখানে পাই। ভয় আমিও পেয়েছি, আর ভয়ের মধ্যে কত কথা দিয়েছি। তারপর বিপদ কেটে গেছে। নিরাপদ হওয়ার পর আমার ভেতরে কি কিছু বদলেছে, নাকি চুপচাপ আগের জায়গাতেই ফিরে গেছি?",
+    "pointsEn": [
+      "What did I promise Allah the last time I was afraid, and how much of it is still standing?",
+      "When a hard time ends, what is the first thing I go back to, and is it something I had meant to leave?",
+      "Which habit of mine continues mainly because I avoid asking where it leads?",
+      "Have I ever explained someone's illness or loss as a punishment, aloud or only in my mind, and what do I owe them now?",
+      "What one change could I make this week as thanks for a trouble that has already passed?"
+    ],
+    "pointsBn": [
+      "শেষবার ভয় পেয়ে আল্লাহকে কী কথা দিয়েছিলাম? তার কতটুকু আজও টিকে আছে?",
+      "কঠিন সময় কেটে গেলে সবার আগে আমি কিসে ফিরে যাই? সেটা কি এমন কিছু, যা ছেড়ে দেব ভেবেছিলাম?",
+      "আমার কোন অভ্যাসটা টিকে আছে শুধু এ জন্য যে, তার শেষ কোথায় সে প্রশ্ন আমি এড়িয়ে যাই?",
+      "কারও অসুখ বা ক্ষতিকে আমি কি কখনো শাস্তি বলে ধরে নিয়েছি, মুখে বা মনে মনে? এখন তার প্রতি আমার কী করণীয়?",
+      "যে বিপদ কেটে গেছে, তার শোকর হিসেবে এ সপ্তাহে নিজের মধ্যে কোন একটা জিনিস বদলাতে পারি?"
+    ],
+    "lessonEn": "When a hardship lifts, do not slip back to where you were; let the relief be the start of your return, and never call another person's suffering a punishment.",
+    "lessonBn": "কষ্ট কেটে গেলে আগের জায়গায় ফিরে যাবেন না। স্বস্তির সময়টাই হোক আল্লাহর দিকে ফেরার শুরু। আর অন্যের কষ্টকে কখনো শাস্তি বলবেন না।"
   }
 };
 

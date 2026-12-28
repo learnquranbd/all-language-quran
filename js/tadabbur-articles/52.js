@@ -3543,6 +3543,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:47": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Second Warning, Nearer",
+          "bn": "আরেকটি সতর্কবাণী, আরও কাছের"
+        },
+        "p": [
+          {
+            "en": "Wa-inna lil-ladhina zalamu 'adhaban duna dhalika wa-lakinna aktharahum la ya'lamun: and for those who have wronged there is a punishment before that, but most of them do not know. The two verses before this one look ahead to a single Day. In 52:45 the deniers are left until they meet it, and in 52:46 their plotting is of no use on it. Then 52:47 turns back from that Day to the time before it. As-Sa'di marks the step: having mentioned the punishment of the wrongdoers at the Resurrection, Allah tells us that they have a punishment short of that one.",
+            "bn": "ওয়া ইন্না লিল্লাযীনা যালামূ আযাবান দূনা যালিকা ওয়ালাকিন্না আকসারাহুম লা ইয়ালামূন: যারা যুলুম করেছে, তাদের জন্য এর আগেও আযাব আছে, কিন্তু তাদের অধিকাংশই জানে না। আগের দুই আয়াতের চোখ একটি দিনের দিকে। ৫২:৪৫ আয়াতে অস্বীকারকারীদের ছেড়ে দেওয়া হয় সেদিনের দেখা পাওয়া পর্যন্ত, আর ৫২:৪৬ আয়াত বলে, সেদিন তাদের চক্রান্ত কোনো কাজে আসবে না। ৫২:৪৭ সেই দিন থেকে ফিরে আসে তার আগের সময়ে। সা'দী ধাপটা ধরিয়ে দেন: কিয়ামতে যালিমদের আযাবের কথা বলার পর আল্লাহ জানালেন, তার আগেও তাদের জন্য আযাব আছে।"
+          },
+          {
+            "en": "The people meant are described by an act: alladhina zalamu, those who wronged. Al-Qurtubi explains the verb here as disbelieved, and at-Tabari's closing paraphrase likewise has those who disbelieved in Allah. At-Tabari also says that they wronged themselves by that disbelief, so the harm falls on the wrongdoer himself. When he comes to hunger among the possible punishments, he speaks of the disbelievers of Quraysh. On these readings the verse is not speaking of everyone who has ever done a wrong. It speaks of people who had rejected the message they were hearing.",
+            "bn": "কাদের কথা, তা বোঝানো হয়েছে তাদের কাজ দিয়ে: আল্লাযীনা যালামূ, যারা যুলুম করেছে। কুরতুবী এখানে শব্দটির অর্থ করেন, যারা কুফরি করেছে। তাবারীর শেষ ব্যাখ্যাতেও আছে, যারা আল্লাহর সঙ্গে কুফরি করেছে। তাবারী আরও বলেন, সেই কুফরি দিয়ে তারা নিজেদের উপরই যুলুম করেছে। ক্ষতিটা তাই যালিমের নিজেরই। সম্ভাব্য আযাবের মধ্যে ক্ষুধার প্রসঙ্গে এসে তিনি কুরাইশের কাফিরদের কথা বলেন। এই ব্যাখ্যাগুলো ধরলে, জীবনে কখনো কোনো অন্যায় করেছে এমন সবার কথা আয়াতটি বলছে না। বলছে তাদের কথা, যারা কানে শোনা বার্তাটাই ফিরিয়ে দিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before, Besides, or Lighter",
+          "bn": "আগে, আলাদা, নাকি হালকা"
+        },
+        "p": [
+          {
+            "en": "Much turns on the small word duna. Ibn Kathir explains it as before that, in the life of this world, and al-Baghawi likewise: a worldly punishment before that of the Hereafter. At-Tabari places it before the Day on which they are struck senseless, which he identifies as the Day of Resurrection. Al-Qurtubi first records, as something said, that it means before their death. The difference is small but real. Before death leaves only this life; before the Resurrection leaves room for what lies in between.",
+            "bn": "ছোট্ট শব্দ দূনা, অথচ অনেক কিছু এর উপর নির্ভর করে। ইবন কাসীরের ব্যাখ্যায় এর মানে তার আগে, দুনিয়ার জীবনেই। বাগাভীও তা-ই বলেন: আখিরাতের আযাবের আগে দুনিয়ার আযাব। তাবারীর মতে এ আযাব সেই দিনের আগে, যেদিন তারা বেহুঁশ হয়ে পড়বে, আর সে দিনটি কিয়ামত। কুরতুবী প্রথমে 'বলা হয়েছে' বলে আরেকটি অর্থ আনেন: তাদের মৃত্যুর আগে। তফাতটা ছোট, তবে আছে। মৃত্যুর আগে বললে শুধু এই জীবনটুকু থাকে। কিয়ামতের আগে বললে মৃত্যু আর পুনরুত্থানের মাঝের সময়টাও এসে যায়।"
+          },
+          {
+            "en": "Al-Qurtubi then adds two more senses. After listing the reports that explain the punishment as calamity, hunger, killing or the grave, he says that duna here means ghayr, other than: a punishment besides that one. It is also said, he writes, that the meaning is a punishment lighter than that of the Hereafter. So one word may mark time, difference or weight. These senses need not cancel one another, but each is reported as an explanation of its own.",
+            "bn": "কুরতুবী এর সঙ্গে আরও দুটি অর্থ যোগ করেন। আযাবটি বিপদ, ক্ষুধা, হত্যা না কবরের আযাব, এই বর্ণনাগুলো সাজানোর পর তিনি বলেন, এখানে দূনা মানে গাইর, অর্থাৎ ওটা ছাড়া অন্য এক আযাব। আবার এ-ও বলা হয়েছে, তিনি লেখেন, এর মানে আখিরাতের আযাবের চেয়ে হালকা আযাব। একটি শব্দ তাহলে সময় বোঝাতে পারে, ভিন্নতা বোঝাতে পারে, ওজনও বোঝাতে পারে। অর্থগুলো একে অন্যকে বাতিল করে না, তবে প্রতিটিই বর্ণিত হয়েছে আলাদা ব্যাখ্যা হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn 'Abbas Hears the Grave",
+          "bn": "ইবন আব্বাসের কাছে কবরের আযাব"
+        },
+        "p": [
+          {
+            "en": "What is this punishment? At-Tabari opens by saying that the interpreters differed, and the first answer he records is the punishment of the grave. He reports it from al-Bara' (RA), and from Ibn 'Abbas (RA) by several chains. In the first, Ibn 'Abbas explains the words as the punishment of the grave before the punishment of the Day of Resurrection. In two others, both through Qatada, he used to tell people that the punishment of the grave is found in the Book of Allah, and he pointed to this verse.",
+            "bn": "কী সেই আযাব? তাবারী শুরুতেই বলেন, এ নিয়ে ব্যাখ্যাকারদের মধ্যে মতভেদ আছে। প্রথম যে উত্তর তিনি আনেন, তা হলো কবরের আযাব। কথাটি তিনি বর্ণনা করেন বারা (রাঃ) থেকে, আর ইবন আব্বাস (রাঃ) থেকে একাধিক সনদে। এক সনদে ইবন আব্বাস (রাঃ) শব্দগুলোর ব্যাখ্যা করেন এভাবে: কিয়ামতের দিনের আযাবের আগে কবরের আযাব। আরও দুটি সনদ এসেছে কাতাদার মাধ্যমে। সেখানে তিনি মানুষকে বলতেন, কবরের আযাবের কথা আল্লাহর কিতাবেই আছে, আর প্রমাণ হিসেবে এই আয়াতটি দেখাতেন।"
+          },
+          {
+            "en": "Al-Baghawi also gives this answer from al-Bara' ibn 'Azib, and al-Qurtubi gives it from Ibn 'Abbas, al-Bara' and 'Ali (RA). These are explanations by Companions; none of the commentaries read here attaches to this verse a saying of the Prophet ﷺ about the grave. The verse itself does not use the word. The reflections on 40:46, 20:124, 14:27, 102:1 and 102:2 take the subject up, so no description of that state is added here.",
+            "bn": "বাগাভীও বারা ইবন আযিব (রাঃ) থেকে এই উত্তর এনেছেন। কুরতুবী এনেছেন ইবন আব্বাস, বারা ও আলী (রাঃ) থেকে। এগুলো সাহাবীদের ব্যাখ্যা। কবর নিয়ে নবী ﷺ-এর কোনো বাণী এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে জোড়েনি। আয়াতে কবর শব্দটিও নেই। এ প্রসঙ্গে অন্য আয়াতও পড়া হয়। ৪০:৪৬, ২০:১২৪, ১৪:২৭ আর ১০২:১ ও ১০২:২ আয়াতের আলোচনায় বিষয়টি এসেছে। তাই সেই অবস্থার কোনো বিবরণ এখানে যোগ করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hunger, Killing, or Loss",
+          "bn": "ক্ষুধা, হত্যা, নাকি হারানো"
+        },
+        "p": [
+          {
+            "en": "The other answers stay in this world. Mujahid says hunger, in at-Tabari's report, and al-Qurtubi gives his view as hunger and hardship for seven years. Al-Baghawi has nearly the same from ad-Dahhak: hunger and drought for seven years. Another answer is killing. Al-Qurtubi reports it from Ibn 'Abbas without naming an occasion, while al-Baghawi reports it from him as the killing on the day of Badr. So two explanations, killing and the grave, are carried from the same Companion.",
+            "bn": "বাকি উত্তরগুলো এই দুনিয়ারই। তাবারীর বর্ণনায় মুজাহিদ বলেন, ক্ষুধা। কুরতুবী তাঁর মত আনেন এভাবে: ৭ বছরের ক্ষুধা ও কষ্ট। বাগাভী প্রায় একই কথা এনেছেন দাহহাক থেকে: ৭ বছরের ক্ষুধা ও অনাবৃষ্টি। আরেকটি উত্তর হলো হত্যা। কুরতুবী এটি ইবন আব্বাস (রাঃ) থেকে আনেন, কোনো ঘটনার নাম না করে। বাগাভী তাঁর থেকেই আনেন বদরের দিনের হত্যা হিসেবে। একই সাহাবী থেকে তাহলে দুটি আলাদা ব্যাখ্যা এসেছে, হত্যা আর কবরের আযাব।"
+          },
+          {
+            "en": "Ibn Zayd's answer is the broadest of these. In at-Tabari it is the loss of wealth and children in this world. In al-Qurtubi it is the calamities of this world: pains, illnesses, trials, and the loss of wealth and children. Such things reach every household, believing or not, and a reader may well feel uneasy at finding them on this list. Ibn Zayd did not stop there. What he added, preserved by at-Tabari, is taken up further on, because without it his explanation is easy to misuse.",
+            "bn": "এগুলোর মধ্যে ইবন যায়দের উত্তরটাই সবচেয়ে বিস্তৃত। তাবারীর বর্ণনায় তা হলো দুনিয়াতে সম্পদ ও সন্তান হারানো। কুরতুবীর বর্ণনায় দুনিয়ার নানা বিপদ: ব্যথা, রোগ, পরীক্ষা, সম্পদ ও সন্তান হারানো। এসব তো মুমিন-অমুমিন সব ঘরেই আসে। এমন তালিকায় এগুলো দেখে পাঠকের মনে অস্বস্তি জাগতেই পারে। ইবন যায়দ অবশ্য এখানেই থামেননি। তিনি এর সঙ্গে আরও কিছু বলেছেন, তাবারী তা ধরে রেখেছেন। সে কথা একটু পরে আসছে, কারণ সেটুকু বাদ দিলে তাঁর ব্যাখ্যার ভুল ব্যবহার খুব সহজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Single Kind Is Named",
+          "bn": "কোনো একটির নাম বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Having set out the answers, at-Tabari does not pick one. What is right in his view is that Allah told of a punishment for them before the Day of Resurrection, and each thing named comes before that Day: the punishment of the grave, because it is in the barzakh, the state between death and rising; the hunger that struck the disbelievers of Quraysh; and the calamities that reach them in themselves, their wealth and their children. Allah did not single out one kind and leave another, he says, but spoke generally.",
+            "bn": "উত্তরগুলো সাজিয়ে তাবারী কোনো একটিকে বেছে নেন না। তাঁর মতে সঠিক কথা হলো, আল্লাহ তাদের জন্য কিয়ামতের আগের এক আযাবের কথা জানিয়েছেন, আর যা যা বলা হয়েছে সবই কিয়ামতের আগের। কবরের আযাব আগের, কারণ তা বারযাখে, মানে মৃত্যু আর পুনরুত্থানের মাঝের অবস্থায়। কুরাইশের কাফিরদের উপর আসা ক্ষুধাও আগের। তাদের জান, মাল ও সন্তানের উপর আসা বিপদও আগের। তিনি বলেন, আল্লাহ এক ধরনকে আলাদা করে আরেক ধরনকে বাদ দেননি, কথাটা বলেছেন ব্যাপকভাবে।"
+          },
+          {
+            "en": "Two others leave it open in the same way. As-Sa'di says the words take in the punishment of this world, by killing, captivity and being driven from home, and the punishment of the barzakh and the grave. The Muyassar lists killing, captivity and the punishment of the barzakh, and then adds: and other than that. Ibn Kathir's explanation speaks of this world alone. Al-Baghawi's own gloss does too, though he goes on to cite al-Bara' on the grave. How far the word reaches is a real difference, and it is left here as the sources leave it.",
+            "bn": "আরও দুটি তাফসীর একইভাবে দরজা খোলা রাখে। সা'দী বলেন, কথাটির মধ্যে দুনিয়ার আযাব আছে, যেমন হত্যা, বন্দিত্ব ও ঘরবাড়ি থেকে উচ্ছেদ, আবার বারযাখ ও কবরের আযাবও আছে। মুয়াসসার হত্যা, বন্দিত্ব ও বারযাখের আযাবের নাম করে শেষে জুড়ে দেয়: এবং এ ছাড়া আরও কিছু। ইবন কাসীরের ব্যাখ্যা কেবল দুনিয়ার কথা বলে। বাগাভীর নিজের কথাও তা-ই, যদিও পরে তিনি কবরের আযাব নিয়ে বারা (রাঃ)-এর মত আনেন। শব্দটির পরিধি কতদূর, তা নিয়ে মতভেদ সত্যিই আছে। সূত্রগুলো যেভাবে রেখেছে, এখানেও সেভাবেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Most of Them Miss",
+          "bn": "অধিকাংশ যা টের পায় না"
+        },
+        "p": [
+          {
+            "en": "Wa-lakinna aktharahum la ya'lamun, but most of them do not know. The verse does not say what it is that they do not know, and the commentators fill the space. At-Tabari: that they will taste that punishment. Al-Qurtubi and al-Baghawi: that the punishment is coming down on them. Al-Qurtubi adds another view, introduced with it is said: they do not know what they are heading towards. The first answers concern something that will happen to them; the last concerns a direction, the end of the road they are already on.",
+            "bn": "ওয়ালাকিন্না আকসারাহুম লা ইয়ালামূন: কিন্তু তাদের অধিকাংশই জানে না। কী জানে না, আয়াত তা বলেনি। তাফসীরকারেরা সেই জায়গাটা পূরণ করেন। তাবারী বলেন, তারা জানে না যে এ আযাব তাদের ভোগ করতে হবে। কুরতুবী ও বাগাভী বলেন, আযাব যে তাদের উপর নামছে, তা তারা জানে না। কুরতুবী 'বলা হয়েছে' বলে আরেকটি মত আনেন: তারা জানে না, তারা কোন পরিণতির দিকে যাচ্ছে। প্রথম উত্তরগুলো এমন কিছু নিয়ে, যা তাদের উপর ঘটবে। শেষেরটা গন্তব্য নিয়ে: যে পথে তারা হাঁটছে, তার শেষ কোথায়।"
+          },
+          {
+            "en": "As-Sa'di draws out what the ignorance does. Because of it, he says, they stayed on what brings the punishment and the severity of the penalty. On his reading, not knowing is no harmless gap; it is what keeps people in place. Someone who sees where a road leads may turn off it; someone who does not see has no reason to. Notice too that the verse says most, not all. None of the commentaries read here remarks on that word, but it stands in the text.",
+            "bn": "এই না জানার ফল কী, সা'দী তা দেখান। তিনি বলেন, এ কারণেই তারা এমন কাজে লেগে রইল, যা আযাব আর কঠিন শাস্তি ডেকে আনে। তাঁর ব্যাখ্যায় না জানাটা নিরীহ কোনো ঘাটতি নয়, এটাই মানুষকে এক জায়গায় আটকে রাখে। পথের শেষ যে দেখতে পায়, সে মোড় ঘুরতে পারে। যে দেখে না, তার ঘোরার কারণও থাকে না। আরেকটা জিনিস খেয়াল করার মতো: আয়াত বলছে অধিকাংশ, সবাই নয়। এখানে পড়া কোনো তাফসীর শব্দটি নিয়ে কিছু বলেনি, তবু শব্দটা আয়াতে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Trouble Lifts",
+          "bn": "কষ্টটা কী চাইছিল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the not knowing a different object, and it is the most searching of the explanations. Beside this verse he cites 32:21, where a nearer punishment is tasted before the greater, so that perhaps they will return. Then he explains: Allah punishes them in this world and tries them in it with calamities so that they may return and turn back, but they do not understand what is wanted of them. When what they were in is lifted from them, they go back to the worst of what they used to be upon.",
+            "bn": "ইবন কাসীরের কাছে না জানার বিষয়টাই অন্য, আর তাঁর ব্যাখ্যা মনকে সবচেয়ে বেশি নাড়া দেয়। এ আয়াতের পাশে তিনি ৩২:২১ আনেন। সেখানে বড় আযাবের আগে কাছের আযাব আস্বাদন করানোর কথা আছে, যাতে তারা ফিরে আসে। তারপর তিনি বলেন, আল্লাহ তাদের দুনিয়াতে শাস্তি দেন, বিপদ দিয়ে পরীক্ষা করেন, যাতে তারা ফিরে আসে ও তাঁর দিকে ঝোঁকে। কিন্তু তাদের কাছে কী চাওয়া হচ্ছে, তারা তা বোঝে না। যে কষ্টে ছিল তা সরে গেলে তারা ফিরে যায় নিজেদের আগের সবচেয়ে মন্দ অবস্থায়।"
+          },
+          {
+            "en": "On this reading the hardship carried a request, and the request went unread. They knew that they had suffered but not what the suffering asked for, so relief arrived as though nothing had been asked. The Qur'an ties hardship to such a hope elsewhere too: in 6:42 peoples are seized with distress so that they might humble themselves, and in 6:43 their hearts harden instead. The reflections on those two verses follow that thread, and that on 32:22 begins where 32:21 ends.",
+            "bn": "এভাবে পড়লে কষ্টটার ভেতরে একটা চাওয়া ছিল, আর সেই চাওয়া কেউ পড়ে দেখেনি। কষ্ট যে পেয়েছে, তা তারা জানত। কষ্টটা কী চাইছিল, সেটাই ধরতে পারেনি। তাই স্বস্তি এল, যেন কেউ কিছু চায়ইনি। কুরআন অন্য জায়গাতেও কষ্টের সঙ্গে এমন আশা জুড়েছে। ৬:৪২ আয়াতে বিভিন্ন জাতিকে দুঃখকষ্টে ধরা হয়, যাতে তারা বিনীত হয়। ৬:৪৩ আয়াতে উল্টো তাদের অন্তর শক্ত হয়ে যায়। ওই দুই আয়াতের আলোচনা সে সূত্র ধরে এগোয়। আর ৩২:২২ আয়াতের আলোচনা শুরু হয় ৩২:২১ যেখানে শেষ, সেখান থেকে।"
+          },
+          {
+            "en": "Ibn Kathir adds two narrations. The first he introduces only as coming in some hadiths, on a hypocrite's illness and recovery. A long report in Abu Dawud (3089) includes that topic; its chain names one narrator only as a man of Syria called Abu Manzur, and no grading from Abu Dawud comes with it. The second he calls a divine athar, on a servant who goes unpunished, and he gives no source for it. Both are noted for their topic alone. Neither may be turned on someone who is ill.",
+            "bn": "ইবন কাসীর এর সঙ্গে দুটি বর্ণনা আনেন। প্রথমটির পরিচয় দেন শুধু 'কোনো কোনো হাদীসে এসেছে' বলে, বিষয় মুনাফিকের অসুখ ও সেরে ওঠা। আবু দাউদের একটি দীর্ঘ বর্ণনায় (৩০৮৯) প্রসঙ্গটি আছে। তার সনদে একজন বর্ণনাকারীর পরিচয় কেবল এটুকু: সিরিয়ার এক লোক, যাকে আবু মানযূর বলা হয়। আবু দাউদের কোনো মান নির্ণয়ও এর সঙ্গে নেই। দ্বিতীয়টিকে তিনি বলেন ইলাহী আসার, বিষয় এমন বান্দা যার শাস্তি হচ্ছে না। এর কোনো সূত্র তিনি দেননি। দুটিরই শুধু বিষয়টুকু জানানো হলো। কোনো অসুস্থ মানুষের দিকে এগুলো তাক করা চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Blow, Two Meanings",
+          "bn": "আঘাত একই, অর্থ দুই রকম"
+        },
+        "p": [
+          {
+            "en": "Here Ibn Zayd's addition matters. Having explained the punishment as the loss of wealth and children, he says that for the believers these things are reward and recompense with Allah, and he sets their calamities apart from the calamities of these people, which Allah hastened for them in this world. He then recited the verse that begins, so let not their wealth or their children impress you, which is 9:55. Seen from outside, the event can be identical: an empty store, a child's grave. What it is with Allah is not identical.",
+            "bn": "ইবন যায়দের বাড়তি কথাটা এখানেই দরকার। আযাবের ব্যাখ্যায় সম্পদ ও সন্তান হারানোর কথা বলে তিনি যোগ করেন, মুমিনদের জন্য এগুলো আল্লাহর কাছে পুরস্কার ও সওয়াব। মুমিনদের বিপদকে তিনি আলাদা রাখেন এই লোকদের বিপদ থেকে, যা আল্লাহ তাদের জন্য দুনিয়াতেই এগিয়ে এনেছেন। তারপর তিনি সেই আয়াত পড়েন, যার শুরু: তাদের সম্পদ ও সন্তান যেন তোমাকে মুগ্ধ না করে। আয়াতটি ৯:৫৫। বাইরে থেকে দেখলে ঘটনা হুবহু এক হতে পারে: শূন্য ভাঁড়ার, সন্তানের কবর। কিন্তু আল্লাহর কাছে তার অর্থ এক নয়।"
+          },
+          {
+            "en": "A sound narration gives the believer the same hope, though it is general and no commentary read here attaches it to this verse. In al-Bukhari (5641) the Prophet ﷺ teaches that a Muslim's tiredness, illness, grief and hurt, down to the prick of a thorn, become a means by which Allah wipes away some of his sins. The reflection on 42:30 gives its wording. A believer who reads 52:47 from a sickbed should hear that narration beside it.",
+            "bn": "একটি সহীহ বর্ণনা মুমিনকে একই আশা দেয়। তবে তা সাধারণ, এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। বুখারীতে (৫৬৪১) নবী ﷺ শেখান, মুসলিমের ক্লান্তি, অসুখ, দুঃখ ও কষ্ট, এমনকি একটা কাঁটার খোঁচাও এমন উপায় হয়ে যায়, যা দিয়ে আল্লাহ তার কিছু গুনাহ মুছে দেন। এর পুরো পাঠ আছে ৪২:৩০ আয়াতের আলোচনায়। কোনো মুমিন যদি রোগশয্যায় শুয়ে ৫২:৪৭ পড়েন, তাঁর পাশে এই বর্ণনাটিও থাকা চাই।"
+          },
+          {
+            "en": "So this needs saying plainly. The verse describes what Allah told of those deniers, and it licenses nothing against any living person or community. Nobody may point to an illness, a loss, a famine, a war or a death, his own or another's, and declare it to be this punishment. The commentators were explaining a revealed verse about the people it describes; no revelation comes to us about a neighbour's hospital bed. Those who are hungry, bereaved or driven from their homes are owed help and kindness, not a theory of what they did.",
+            "bn": "কথাটা তাই সোজাসুজি বলা দরকার। আল্লাহ সেই অস্বীকারকারীদের সম্পর্কে যা জানিয়েছেন, আয়াতটি তারই বর্ণনা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। নিজের হোক বা অন্যের, কোনো অসুখ, ক্ষতি, দুর্ভিক্ষ, যুদ্ধ বা মৃত্যু দেখিয়ে কেউ বলতে পারে না, এটাই সেই আযাব। তাফসীরকারেরা ব্যাখ্যা করছিলেন নাযিল হওয়া একটি আয়াত, যাদের কথা তাতে আছে তাদের নিয়ে। প্রতিবেশীর হাসপাতালের বিছানা নিয়ে আমাদের কাছে কোনো ওহী আসে না। যে ক্ষুধার্ত, যে স্বজনহারা, যে ঘরছাড়া, তার পাওনা সাহায্য আর মমতা। সে কী করেছিল, সেই জল্পনা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Week After Relief",
+          "bn": "স্বস্তি ফেরার পরের দিনগুলো"
+        },
+        "p": [
+          {
+            "en": "What a reader can take is a question about himself, and Ibn Kathir has already framed it: what happens when the trouble lifts? In the middle of fear many of us make promises. The prayer will be on time, the debt will be repaid, the quarrel will be ended. Then the test result comes back clear, or the money arrives, and within a week the old habits are in their old places. I do not need to know why a hardship came in order to ask whether I have kept what I promised during it.",
+            "bn": "পাঠক এখান থেকে নিতে পারেন নিজেকে করার একটা প্রশ্ন, আর ইবন কাসীরের কথাতেই তা তৈরি হয়ে আছে: বিপদ কেটে গেলে কী হয়? ভয়ের মধ্যে আমরা অনেকেই কথা দিই। নামায সময়মতো পড়ব, ঋণ শোধ করব, ঝগড়াটা মিটিয়ে ফেলব। তারপর পরীক্ষার রিপোর্ট ভালো আসে, কিংবা টাকাটা হাতে আসে। এক সপ্তাহের মধ্যেই পুরোনো অভ্যাস যার যার জায়গায় ফিরে যায়। কষ্টটা কেন এসেছিল, তা আমার না জানলেও চলে। তখন যে কথা দিয়েছিলাম তা রেখেছি কি না, সে প্রশ্ন তবু নিজেকে করতে পারি।"
+          },
+          {
+            "en": "As-Sa'di's remark supplies the other half: not knowing keeps people where they are. The way out is to look more honestly at where a habit is taking me and at what I keep putting off. None of this has to wait for a calamity. The next verse, 52:48, turns to the Prophet ﷺ with a command to be patient and to glorify his Lord with praise. For the rest of us, asking Allah for safety, and thanking Him by changing something when it comes, is a return that is open today.",
+            "bn": "বাকি অর্ধেকটা আছে সা'দীর কথায়: না জানাটাই মানুষকে আটকে রাখে। বেরোনোর পথ হলো আরেকটু সৎ চোখে তাকানো। অভ্যাসটা আমাকে কোথায় নিয়ে যাচ্ছে, আর কোন কাজটা আমি বারবার পিছিয়ে দিচ্ছি? এর জন্য কোনো বিপদের অপেক্ষা করতে হয় না। পরের আয়াত ৫২:৪৮ নবী ﷺ-কে ধৈর্য ধরতে আর প্রশংসাসহ রবের তাসবীহ পড়তে বলে। আর আমরা আল্লাহর কাছে নিরাপত্তা চাইতে পারি। নিরাপত্তা এলে নিজের একটা কিছু বদলে তার শোকর করতে পারি। ফেরার এই পথ আজই খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "52:48": {
     "sections": [
       {
