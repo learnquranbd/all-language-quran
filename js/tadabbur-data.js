@@ -69463,6 +69463,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep asking Allah for good, and ask for more than this world; when trouble comes, do not decide the future for Him, but stay hopeful and go on asking.",
     "lessonBn": "আল্লাহর কাছে কল্যাণ চাইতে থাকুন, শুধু দুনিয়ার নয়, আখিরাতেরও। বিপদ এলে ভবিষ্যতের রায় নিজে দিয়ে বসবেন না, আশা রেখে চাইতেই থাকুন।"
+  },
+  "34:25": {
+    "reflectionEn": "Two groups stand facing each other, and one of them is told to say: you will not be asked about what we committed, and we will not be asked about what you do. The speaker keeps the harder word for his own side. That is courtesy, not confession. He is not walking away; the call to Allah is still on offer. He only clears the table. I know how often I have done the opposite. When a truth made me uncomfortable, I looked for a flaw in the person who said it. When someone I love refused it, I carried their choice as if it were my own sin. This sentence takes both away from me, and leaves one record on the table: mine.",
+    "reflectionBn": "দুই দল মুখোমুখি দাঁড়িয়ে। এক দলকে বলতে বলা হলো: আমরা যে অপরাধ করেছি তা নিয়ে তোমাদের জিজ্ঞেস করা হবে না, আর তোমরা যা করো তা নিয়ে আমাদের জিজ্ঞেস করা হবে না। কড়া শব্দটা বক্তা রাখলেন নিজের পক্ষের জন্য। এ হলো কথার সৌজন্য, দোষ স্বীকার নয়। মুখ ফিরিয়ে চলে যাওয়াও এ নয়। আল্লাহর দিকে ডাক তখনও খোলা। তিনি শুধু মাঝখান থেকে বাড়তি কথাগুলো সরিয়ে দিচ্ছেন। আমি যে কতবার এর উল্টোটা করেছি! কোনো সত্য অস্বস্তিতে ফেললে খুঁজেছি, যে বলছে তার খুঁত কোথায়। আবার প্রিয় কেউ সত্য থেকে মুখ ফেরালে তার সিদ্ধান্তের বোঝা এমনভাবে বয়েছি, যেন গুনাহটা আমারই। এই একটি বাক্য দুটো বোঝাই নামিয়ে দেয়। সামনে পড়ে থাকে একটাই হিসাব, আমার নিজের।",
+    "pointsEn": [
+      "Whose faults have I been using as my reason for not following something I know to be true?",
+      "When I advise someone, could they tell that I want their good, or does it sound as if I want to win?",
+      "Could I begin a hard conversation by admitting that my own side has faults too?",
+      "Whose choices am I carrying as if I will be asked about them, and what is actually mine to do for that person?",
+      "If only my own deeds were read out tonight, which one would I want to put right first?"
+    ],
+    "pointsBn": [
+      "কোনো একটা কথা সত্য জেনেও মানছি না, আর অজুহাত হিসেবে দেখাচ্ছি অন্যের দোষ। সেই অন্য মানুষটি কে?",
+      "কাউকে উপদেশ দিলে সে কি টের পায় যে আমি তার ভালো চাই, নাকি মনে হয় আমি শুধু জিততে চাই?",
+      "কঠিন কোনো আলাপ কি আমি এভাবে শুরু করতে পারি যে ভুল আমাদের দিকেও আছে?",
+      "কার সিদ্ধান্তের বোঝা আমি এমনভাবে বইছি, যেন জবাব আমাকেই দিতে হবে? সেই মানুষটির জন্য আসলে আমার করণীয় কতটুকু?",
+      "আজ রাতে যদি শুধু আমার আমলগুলোই পড়ে শোনানো হতো, কোনটা আমি সবার আগে শুধরে নিতে চাইতাম?"
+    ],
+    "lessonEn": "You will answer for your own deeds and not for anyone else's; so never let another person's faults keep you from the truth, and keep wishing good for those who refuse it.",
+    "lessonBn": "আপনাকে জবাব দিতে হবে নিজের আমলের, অন্যের নয়। তাই কারও দোষ যেন আপনাকে সত্য থেকে আটকে না রাখে, আর যে সত্য মানতে চায় না, তার জন্যও ভালো চাইতে থাকুন।"
   }
 };
 

@@ -2375,6 +2375,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Choice Was Put",
+          "bn": "বিকল্পটা সামনে রাখার পর"
+        },
+        "p": [
+          {
+            "en": "Qul la tus'aluna 'amma ajramna wa-la nus'alu 'amma ta'malun: say, you will not be asked about what we committed, and we will not be asked about what you do. The verse is nine Arabic words, and the Prophet ﷺ is told to say them to the people he was calling. Since 34:22 this is the fourth time the passage has given him the command qul, say. The verse before it ended on a choice: either we or you are upon guidance or in clear error. This one says what neither side will be asked about: the deeds of the other.",
+            "bn": "কুল লা তুসআলূনা আম্মা আজরামনা ওয়ালা নুসআলু আম্মা তা'মালূন: বলো, আমরা যে অপরাধ করেছি তা নিয়ে তোমাদের জিজ্ঞেস করা হবে না, আর তোমরা যা করো তা নিয়ে আমাদের জিজ্ঞেস করা হবে না। আরবিতে নয়টি শব্দ। নবী ﷺ যাদের ডাকছিলেন, তাদেরই এ কথা বলতে বলা হয়েছে। ৩৪:২২ থেকে ধরলে এ নিয়ে চারবার তাঁকে বলা হলো ‘কুল’, বলো। আগের আয়াত থেমেছিল একটি বিকল্পে: হয় আমরা, না হয় তোমরা হিদায়াতের উপর, অথবা স্পষ্ট গোমরাহিতে। এই আয়াত জানায়, কোনো পক্ষকেই অন্য পক্ষের কাজ নিয়ে জিজ্ঞেস করা হবে না।"
+          },
+          {
+            "en": "At-Tabari runs the two verses together. In his paraphrase the Prophet ﷺ is to say to these idolaters: one of our two parties is upon guidance and the other is in error; you will not be asked about any offence we committed, and we will not be asked about any deed you do. The reflection on 34:24 explains the fairness of putting it as 'one of our two parties'. Here the two parties, still not told which is which, are each handed their own account.",
+            "bn": "তাবারী দুই আয়াতকে এক নিঃশ্বাসে পড়েন। তাঁর ব্যাখ্যায় নবী ﷺ এই মুশরিকদের বলবেন: আমাদের দুই দলের একটি হিদায়াতের উপর, অন্যটি গোমরাহিতে। আমরা যে অপরাধ করেছি তা নিয়ে তোমাদের জিজ্ঞেস করা হবে না, আর তোমরা যে কাজ করো তা নিয়ে আমাদের জিজ্ঞেস করা হবে না। প্রথম কথাটি ওভাবে বলার মধ্যে যে ইনসাফ আছে, তার আলোচনা আছে ৩৪:২৪ আয়াতের প্রবন্ধে। এখানেও বলা হয়নি কোন দল কোনটি। শুধু যার যার হিসাব তার তার হাতে তুলে দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hard Word for Ourselves",
+          "bn": "নিজেদের বেলায় কড়া শব্দ"
+        },
+        "p": [
+          {
+            "en": "The verb used for the speakers' own side is ajramna, from the same root as jurm, an offence. The commentaries give it different weights. Al-Qurtubi's gloss is the plainest: iktasabna, what we have earned. Al-Muyassar has dhunubina, our sins. At-Tabari keeps the root and says whatever offence we committed. As-Sa'di writes our offending and our sins, and then adds two words: law adhnabna, if we had sinned. With that addition he reads the phrase as something supposed, and not as something confessed.",
+            "bn": "বক্তাদের নিজেদের পক্ষের জন্য যে ক্রিয়া এসেছে তা হলো আজরামনা। এর মূল আর ‘জুরম’ শব্দের মূল একই, জুরম মানে অপরাধ। তাফসীরগুলো শব্দটিকে সমান ওজনে নেয় না। কুরতুবীর অর্থ সবচেয়ে সাদামাটা: ইকতাসাবনা, আমরা যা অর্জন করেছি। মুয়াসসার বলে যুনূবিনা, আমাদের গুনাহ। তাবারী মূল শব্দটাই রাখেন: আমরা যে অপরাধ করেছি। সা'দী লেখেন আমাদের অপরাধ ও আমাদের গুনাহ, তারপর জুড়ে দেন দুটি শব্দ: লাও আযনাবনা, যদি আমরা গুনাহ করে থাকতাম। এই সংযোজনে তাঁর কাছে কথাটা দাঁড়ায় ধরে নেওয়া কথা, স্বীকারোক্তি নয়।"
+          },
+          {
+            "en": "None of the commentaries consulted here says that the Prophet ﷺ had done wrong. He is given these words by command, and they are courtesy in argument. As-Sa'di shows it here with his 'if', and by asking both sides to take the road of fairness. On 34:50, if I should err, I would only err against myself, he says outright that such a sentence comes down to the opponent's ground for the sake of argument; the reflection on that verse tells more. Reading 34:50 beside this verse is this article's own step; none of the commentaries consulted here does so.",
+            "bn": "এখানে দেখা কোনো তাফসীরই বলেনি যে নবী ﷺ কোনো অন্যায় করেছিলেন। শব্দগুলো তিনি বলছেন আল্লাহর আদেশে, আর এ হলো তর্কের সৌজন্য। সা'দী এখানে তা দেখান তাঁর ‘যদি’ দিয়ে, আর দুই পক্ষকেই ইনসাফের পথে চলতে বলে। ৩৪:৫০ আয়াতে আছে: আমি যদি পথ হারাই, তবে নিজের ক্ষতিতেই পথ হারাব। সেখানে তিনি সোজাসুজি বলেন, এমন কথা বলা হয় তর্কের খাতিরে প্রতিপক্ষের জায়গায় নেমে এসে। বাকি আলোচনা ওই আয়াতের প্রবন্ধে। ৩৪:৫০ আয়াতকে এ আয়াতের পাশে রেখে পড়া এই লেখার নিজের কাজ, এখানে দেখা কোনো তাফসীর তা করেনি।"
+          },
+          {
+            "en": "Two more observations are this article's own; none of the commentaries consulted here makes them on this verse. In 11:35 the words to be said are: if I have invented it, then upon me is my crime. Some take the speaker there to be Nuh (AS), others the Prophet ﷺ. That sentence too supposes a thing only to settle who would bear it. But there the harder root falls on the opponents as well, mimma tujrimun, of the crimes you commit. Here they hear only ma ta'malun, what you do, and the hard word is kept for the speakers' own side.",
+            "bn": "আরও দুটি কথা এই লেখার নিজের পর্যবেক্ষণ, এখানে দেখা কোনো তাফসীর এ আয়াতে তা বলেনি। ১১:৩৫ আয়াতে বলতে বলা হয়েছে: আমি যদি এটা বানিয়ে থাকি, তবে আমার অপরাধ আমারই উপর। কারও মতে সেখানে বক্তা নূহ (আঃ), কারও মতে নবী ﷺ। সে বাক্যেও একটা কথা ধরে নেওয়া হয়েছে শুধু এটুকু মীমাংসা করতে যে দায়টা কার হতো। তবে সেখানে কড়া শব্দটি প্রতিপক্ষের বেলাতেও এসেছে: মিম্মা তুজরিমূন, তোমরা যে অপরাধ করো তা থেকে। এখানে তারা শোনে শুধু মা তা'মালূন, তোমরা যা করো। কড়া শব্দটি থাকে বক্তাদের নিজেদের পক্ষের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sentence Runs Both Ways",
+          "bn": "কথাটা দুদিকেই খাটে"
+        },
+        "p": [
+          {
+            "en": "The verb of asking comes twice, once for them and once for us, and it is negated both times. The commentators keep the balance audible. At-Tabari puts in the pronouns the Arabic verbs already carry: you, antum, will not be asked about ours, and we, nahnu, will not be asked about yours. Al-Qurtubi adds a small word to the second half, aydan: nor are we, likewise, asked about what you do. The rule that protects the hearers also binds the speakers.",
+            "bn": "জিজ্ঞেস করার ক্রিয়াটি এসেছে দুবার, একবার তাদের জন্য, একবার আমাদের জন্য। দুবারই না-বোধক। এই সমতা তাফসীরকারদের কথাতেও শোনা যায়। আরবি ক্রিয়ার ভেতরে যে সর্বনাম লুকিয়ে আছে, তাবারী তা আলাদা করে বসিয়ে দেন: তোমাদের, আনতুম, জিজ্ঞেস করা হবে না আমাদেরটা নিয়ে, আর আমাদের, নাহনু, জিজ্ঞেস করা হবে না তোমাদেরটা নিয়ে। কুরতুবী দ্বিতীয় অর্ধেকে ছোট্ট একটা শব্দ যোগ করেন, আইদান: তেমনি আমাদেরও জিজ্ঞেস করা হবে না। যে নিয়ম শ্রোতাদের বাঁচায়, সেই নিয়মে বক্তারাও বাঁধা।"
+          },
+          {
+            "en": "Elsewhere one half is said alone. In 2:134 it is about a people long gone: you will not be asked about what they used to do. And 6:164 states the rule for everyone: no bearer of burdens bears the burden of another. The reflections on those two verses unfold each of them. What is particular to 34:25 is the setting. Two living parties stand in the middle of an argument, and the speaker puts his own side under the hard word first, as a thing supposed, before he comes to anything the others do.",
+            "bn": "অন্য জায়গায় শুধু একটি অর্ধেক এসেছে। ২:১৩৪ আয়াতে কথাটা বহু আগে গত হওয়া এক জাতিকে নিয়ে: তারা যা করত তা নিয়ে তোমাদের জিজ্ঞেস করা হবে না। আর ৬:১৬৪ সবার জন্য নিয়মটা বলে দেয়: কোনো ভারবাহী অন্যের ভার বইবে না। দুটি আয়াতের আলোচনাই নিজ নিজ প্রবন্ধে আছে। ৩৪:২৫ আয়াতের নিজস্বতা তার পরিবেশে। জীবিত দুটি পক্ষ তর্কের মাঝখানে দাঁড়িয়ে। আর যিনি কথা বলছেন, তিনি অন্যদের কাজের কথায় যাওয়ার আগে কড়া শব্দটা বসাচ্ছেন নিজের পক্ষের উপর, ধরে নেওয়া কথা হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parted Until You Answer",
+          "bn": "সাড়া দিলেই দূরত্ব শেষ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the meaning as at-tabarri minhum, declaring oneself free of them, and then spells it out: you are not of us and we are not of you. Rather, we call you to Allah, to His oneness and to worshipping Him alone. If you answer, you are of us and we are of you; and if you deny, then we are free of you and you are free of us. Al-Muyassar gives the same ground in one clause: because we are free of you and of your disbelief.",
+            "bn": "ইবন কাসীর অর্থটা দেন এভাবে: আত-তাবাররি মিনহুম, তাদের সঙ্গে সম্পর্ক নেই বলে ঘোষণা। তারপর খুলে বলেন: তোমরা আমাদের কেউ নও, আমরাও তোমাদের কেউ নই। বরং আমরা তোমাদের ডাকি আল্লাহর দিকে, তাঁর তাওহীদের দিকে, একমাত্র তাঁর ইবাদতের দিকে। সাড়া দিলে তোমরা আমাদের, আমরাও তোমাদের। আর মিথ্যা বললে আমরা তোমাদের থেকে মুক্ত, তোমরাও আমাদের থেকে মুক্ত। মুয়াসসার একই কারণ দেয় এক বাক্যে: কারণ আমরা তোমাদের থেকে এবং তোমাদের কুফর থেকে মুক্ত।"
+          },
+          {
+            "en": "In Ibn Kathir's paraphrase an invitation stands between the two statements of distance, and the distance depends on the reply to it. The line runs along one question, whether the call is answered, and whoever answers it has crossed that line at once. Whether such disowning falls on the person or on the deed is discussed under 26:216, where two commentators answer differently.",
+            "bn": "ইবন কাসীরের ব্যাখ্যায় দূরত্বের দুটি ঘোষণার মাঝে আছে একটি দাওয়াত, আর সেই দাওয়াতের জবাবের উপরই দূরত্বটা নির্ভর করছে। সীমারেখা একটাই প্রশ্নে: ডাকে সাড়া দেওয়া হলো কি না। যে সাড়া দেয়, সে তখনই রেখার এপারে। এমন সম্পর্কহীনতা মানুষটির সঙ্গে, নাকি তার কাজের সঙ্গে, সে আলোচনা আছে ২৬:২১৬ আয়াতের প্রবন্ধে। সেখানে দুজন তাফসীরকার দুই রকম উত্তর দেন।"
+          },
+          {
+            "en": "Ibn Kathir sets two passages beside the verse. One is 10:41: if they deny you, say, for me are my deeds and for you are your deeds; you are free of what I do, and I am free of what you do. The other is Surat al-Kafirun, which ends: for you is your religion, and for me is my religion. He does not compare their wording; the comparison is this article's own. The first speaks of being clear of deeds, and the second of two religions. This verse speaks of being questioned, and so it looks ahead to a Day.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে দুটি জায়গা রাখেন। একটি ১০:৪১: তারা তোমাকে মিথ্যাবাদী বললে বলো, আমার আমল আমার, তোমাদের আমল তোমাদের; আমি যা করি তা থেকে তোমরা মুক্ত, তোমরা যা করো তা থেকে আমি মুক্ত। অন্যটি সূরা কাফিরূন, যার শেষ কথা: তোমাদের দ্বীন তোমাদের, আমার দ্বীন আমার। তিনি তিনটির শব্দ মিলিয়ে দেখেননি, তুলনাটা এই লেখার নিজের। প্রথমটি বলে কাজ থেকে মুক্ত থাকার কথা, দ্বিতীয়টি দুই দ্বীনের কথা। আর এই আয়াত বলে জিজ্ঞাসাবাদের কথা, তাই এর চোখ সামনের এক দিনের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing to Lose by Your No",
+          "bn": "তোমাদের ‘না’-তে আমার ক্ষতি নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi hears goodwill in the second half. He puts the meaning in the speaker's own mouth: by what I call you to, I intend only good for you; it is not that any harm from your disbelief would reach me. He compares it to the last verse of al-Kafirun, and adds that Allah recompenses everyone. On his reading, 'we will not be asked about what you do' tells the hearers why the caller keeps calling. It is for their sake.",
+            "bn": "দ্বিতীয় অর্ধেকে কুরতুবী শুনতে পান কল্যাণকামনা। তিনি বক্তার নিজের মুখেই অর্থটা বসান: তোমাদের যেদিকে ডাকছি, তাতে আমি শুধু তোমাদের ভালোই চাই। তোমাদের কুফরের ক্ষতি আমার গায়ে লাগবে, ব্যাপারটা তা নয়। তিনি একে মেলান সূরা কাফিরূনের শেষ আয়াতের সঙ্গে। সেই সঙ্গে যোগ করেন, আল্লাহই সবাইকে প্রতিদান দেবেন। তাঁর এই পাঠে ‘তোমরা যা করো তা নিয়ে আমাদের জিজ্ঞেস করা হবে না’ কথাটা শ্রোতাদের জানিয়ে দেয়, আহ্বানকারী কেন ডেকেই চলেছেন। ডাকছেন তাদেরই জন্য।"
+          },
+          {
+            "en": "Think of how advice usually sounds. If my mistake will cost you something, I may suspect that you correct me to protect yourself. Someone who will never be charged for my choices, and who still comes back to speak to me, must have another reason. The surah clears away a like suspicion about money in 34:47, and the reflection on that verse takes it up.",
+            "bn": "উপদেশ সাধারণত আমাদের কানে কেমন লাগে, ভেবে দেখুন। আমার ভুলের মাশুল যদি আপনাকে দিতে হয়, তবে সন্দেহ হতেই পারে যে নিজেকে বাঁচাতেই আপনি আমাকে শুধরে দিচ্ছেন। কিন্তু আমার কাজের দায় যার ঘাড়ে কখনো পড়বে না, সে-ও যদি বারবার এসে কথা বলে, তবে কারণটা নিশ্চয়ই অন্য। টাকাপয়সা নিয়ে এ রকম একটা সন্দেহ সূরাটি দূর করে ৩৪:৪৭ আয়াতে। সে আলোচনা আছে ওই আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leave What We Did Aside",
+          "bn": "আমাদের কাজের কথা থাক"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws from the verse a way to hold an argument. Let the aim, ours and yours, he writes, be to seek the realities of things and to take the road of fairness. Leave aside what we used to do, and do not let it be a barrier that keeps you from following the truth. His paraphrase asks the hearers for very little: only not to put the believers' record in the place of the question.",
+            "bn": "সা'দী এ আয়াত থেকে তর্কের একটা আদব বের করে আনেন। তিনি লেখেন, আমাদের আর তোমাদের লক্ষ্য হোক আসল সত্যটা খোঁজা আর ইনসাফের পথে চলা। আমরা কী করতাম, সে কথা ছেড়ে দাও। তা যেন সত্য মানার পথে তোমাদের বাধা না হয়। শ্রোতাদের কাছে এ খুব ছোট একটা চাওয়া। শুধু এটুকু: আসল প্রশ্নের জায়গায় যেন মুমিনদের অতীত এনে বসানো না হয়।"
+          },
+          {
+            "en": "He then gives his reason. The judgements of this world run on what is outward, and in it the truth is to be followed and falsehood avoided. As for deeds, they have another abode, where the best of judges gives the ruling and the most just of the just decides between those who dispute. So two matters are kept apart. What is true can be weighed here, now, by anyone. What each person's deeds were worth belongs to a court that neither side in the argument sits on.",
+            "bn": "এরপর তিনি কারণটা বলেন। দুনিয়ার বিধান চলে বাইরে যা দেখা যায় তার উপর। এখানে করণীয় হলো সত্যকে মানা আর বাতিল থেকে দূরে থাকা। আর আমলের জন্য আছে অন্য এক ঘর। সেখানে ফয়সালা দেবেন সব বিচারকের শ্রেষ্ঠ বিচারক, আর বিবাদীদের মধ্যে মীমাংসা করবেন সবচেয়ে ন্যায়পরায়ণ সত্তা। দুটি বিষয় তাই আলাদা থাকল। সত্য কোনটি, তা এখানেই, এখনই, যে কেউ যাচাই করতে পারে। কার আমলের দাম কত, তার বিচার যে আদালতে, তর্কের কোনো পক্ষই সেখানে বিচারকের আসনে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truce, Then a Dispute",
+          "bn": "সন্ধির আয়াত, আর একটি মতভেদ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also describes what kind of verse this is: ayat muhadana wa mutaraka, a verse of truce and of leaving one another be. He says that it is abrogated by the sword. Then he records another statement, introduced only with 'it is said' and given no name: this came down before the verse of the sword. None of the other commentaries consulted here speaks of abrogation at this verse. On a similar clause in 42:15 al-Qurtubi himself records the opposite view as well, that the clause is not abrogated; the reflection on that verse sets out both sides. It is reported here with no ruling drawn from it.",
+            "bn": "এটি কোন ধরনের আয়াত, কুরতুবী তা-ও বলেন: আয়াতু মুহাদানা ওয়া মুতারাকা, সন্ধির আয়াত, একে অন্যকে নিজের অবস্থায় ছেড়ে দেওয়ার আয়াত। তাঁর কথায়, তরবারির বিধানে এটি রহিত হয়েছে। এরপর কারও নাম না দিয়ে শুধু ‘বলা হয়’ বলে আরেকটি কথা আনেন: এটি নাযিল হয়েছিল তরবারির আয়াতের আগে। এখানে দেখা অন্য কোনো তাফসীর এ আয়াতে রহিত হওয়ার কথা তোলেনি। ৪২:১৫ আয়াতের কাছাকাছি একটি অংশে কুরতুবী নিজেই উল্টো মতটিও লিখেছেন: সেটি রহিত নয়। দুই পক্ষের কথাই আছে ওই আয়াতের প্রবন্ধে। এখানে শুধু জানানো হলো, এ থেকে কোনো বিধান টানা হয়নি।"
+          },
+          {
+            "en": "One thing should be said plainly. The verse gives words to be spoken to the idolaters of the Prophet's ﷺ own time, and it licenses nothing against any living person or community. It is no permission to cut someone off, and no excuse to stop advising them. The surah itself does not stop calling after it. In 34:28 the Prophet ﷺ is sent to all mankind with good news and warning, and in 34:46 he is told to say: I only advise you of one thing. None of the commentaries consulted here attaches a hadith or an occasion to this verse.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এ আয়াতের কথাগুলো বলতে বলা হয়েছিল নবী ﷺ-এর নিজের সময়ের মুশরিকদের। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কাউকে ছেঁটে ফেলার ছাড়পত্র এ নয়, উপদেশ দেওয়া বন্ধ করার অজুহাতও নয়। এ আয়াতের পর সূরাটির ডাক থেমে যায়নি। ৩৪:২৮ আয়াতে নবী ﷺ সমগ্র মানুষের কাছে প্রেরিত, সুসংবাদ আর সতর্কবাণী নিয়ে। ৩৪:৪৬ আয়াতে তাঁকে বলতে বলা হয়েছে: আমি তোমাদের শুধু একটি উপদেশ দিচ্ছি। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের কোনো ঘটনা জুড়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Question That Remains",
+          "bn": "যে প্রশ্নটা থেকেই যায়"
+        },
+        "p": [
+          {
+            "en": "To say that you will not be asked about us is not to say that you will not be asked. Al-Qurtubi's remark that Allah recompenses everyone already closes that gap. So does 7:6, a link made here, and it does so for both sides at once: We will surely question those to whom a message was sent, and We will surely question the messengers. The next verse, 34:26, names the gathering at which the two sides will be judged.",
+            "bn": "আমাদের নিয়ে তোমাদের জিজ্ঞেস করা হবে না, এর মানে এই নয় যে তোমাদের জিজ্ঞেসই করা হবে না। কুরতুবী যে বলেন আল্লাহ সবাইকে প্রতিদান দেবেন, তাতেই এই ফাঁক বন্ধ হয়ে যায়। ৭:৬ আয়াতও তা বন্ধ করে, দুই পক্ষের জন্য একসঙ্গে (এই যোগসূত্র এ লেখার): যাদের কাছে রাসূল পাঠানো হয়েছিল তাদের আমি অবশ্যই জিজ্ঞেস করব, আর রাসূলদেরও অবশ্যই জিজ্ঞেস করব। পরের আয়াত ৩৪:২৬ জানায় সেই সমাবেশের কথা, যেখানে দুই পক্ষের ফয়সালা হবে।"
+          },
+          {
+            "en": "For a reader today the verse loosens two knots. One is the habit of keeping a file on religious people, so that their failings can stand between me and what I already know to be true. The other is the opposite burden, lying awake over a brother or a child as if their refusal would be written under my name. I owe them honest advice, given for their good and offered more than once. I do not owe an answer for what they do with it. For my own deeds, I do.",
+            "bn": "আজকের পাঠকের জন্য আয়াতটি দুটি গিঁট আলগা করে। একটা হলো ধার্মিক মানুষদের দোষের তালিকা জমিয়ে রাখার অভ্যাস, যাতে আমি যা সত্য বলে জানি তার সামনে ওই দোষগুলোকে দাঁড় করিয়ে দিতে পারি। অন্যটা এর উল্টো বোঝা। ভাই বা সন্তানের কথা ভেবে রাত জাগি, যেন তার মুখ ফিরিয়ে নেওয়াটা আমার নামেই লেখা হবে। তাদের কাছে আমার দায় হলো আন্তরিক উপদেশ, তাদেরই ভালোর জন্য, একবারে থেমে না গিয়ে। সে উপদেশ নিয়ে তারা কী করবে, তার জবাব আমাকে দিতে হবে না। আমার নিজের আমলের জবাব দিতে হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "34:27": {
     "sections": [
       {
