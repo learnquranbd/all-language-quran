@@ -22675,6 +22675,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:256": {
+    "sections": [
+      {
+        "h": {
+          "en": "Right After the Most High",
+          "bn": "সুউচ্চ সত্তার কথার ঠিক পরে"
+        },
+        "p": [
+          {
+            "en": "La ikraha fi d-din: there is no compulsion in the religion. The words come straight after the close of 2:255: and He is the Most High, the Most Great. At-Tabari sees a possible join between the two. The article al- in ad-din may simply mark which religion is meant, Islam. Or it may stand in place of a pronoun, so that the sense runs: He is the Most High, the Most Great; there is no compulsion in His religion. The second seems to him closer to the meaning.",
+            "bn": "লা ইকরাহা ফিদ্দীন: দ্বীনের ব্যাপারে কোনো জবরদস্তি নেই। কথাটা এসেছে ২:২৫৫ আয়াতের শেষ শব্দগুলোর ঠিক পরে: তিনি সুউচ্চ, সুমহান। দুই আয়াতের মধ্যে একটা জোড় থাকতে পারে বলে তাবারী মনে করেন। আদ-দীন শব্দের আলিফ-লাম হয়তো শুধু বুঝিয়ে দিচ্ছে কোন দ্বীনের কথা হচ্ছে, অর্থাৎ ইসলাম। অথবা তা বসেছে সর্বনামের জায়গায়। তখন অর্থ দাঁড়ায়: তিনি সুউচ্চ, সুমহান, তাঁর দ্বীনে কোনো জবরদস্তি নেই। এই দ্বিতীয় ব্যাখ্যাটিই তাঁর কাছে আয়াতের অর্থের বেশি কাছাকাছি মনে হয়।"
+          },
+          {
+            "en": "Is the sentence news, or an order? As-Sa'di introduces it as Allah informing us that there is no compulsion in the religion, since there is no need for any. Ibn Kathir words it as a prohibition: do not force anyone to enter the religion of Islam. Al-Qurtubi fixes the subject by the clause that follows, the right course has become distinct from the wrong. Ad-din here therefore means creed and religious community. Compulsion in oaths, sales or gifts, he says, is not the topic here.",
+            "bn": "বাক্যটা কি খবর, নাকি হুকুম? সা'দী শুরু করেন এভাবে: আল্লাহ জানাচ্ছেন যে দ্বীনে জবরদস্তি নেই, কারণ তার কোনো দরকারই নেই। ইবন কাসীর একে বলেন নিষেধের ভাষায়: কাউকে ইসলামে ঢুকতে বাধ্য কোরো না। কুরতুবী বিষয়টা ঠিক করেন পরের বাক্য দিয়ে, যেখানে বলা হয়েছে সঠিক পথ ভুল পথ থেকে পরিষ্কার হয়ে গেছে। তাই এখানে দ্বীন মানে আকীদা ও ধর্ম। কসম, বেচাকেনা বা দানে কাউকে বাধ্য করার আলোচনা, তাঁর মতে, এ আয়াতের বিষয় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Vow, a Child, a Departure",
+          "bn": "মানত, সন্তান আর বিদায়"
+        },
+        "p": [
+          {
+            "en": "Several commentaries give an occasion from Ibn 'Abbas (RA). Abu Dawud records it in his Sunan (2682) without a grading, adding only what miqlat means: a woman whose children do not survive. The published English reads: \"When the children of a woman (in pre-Islamic days) did not survive, she took a vow on herself that if her child survives, she would convert it a Jew. When Banu an-Nadir were expelled (from Arabia), there were some children of the Ansar (Helpers) among them. They said: We shall not leave our children. So Allah the Exalted revealed; \"Let there be no compulsion in religion. Truth stands out clear from error.\"\"",
+            "bn": "কয়েকটি তাফসীরে আয়াতটি নাযিল হওয়ার উপলক্ষ এসেছে ইবনে আব্বাস (রাঃ) থেকে। আবু দাউদ তাঁর সুনান গ্রন্থে (২৬৮২) এটি এনেছেন, কোনো মান উল্লেখ করেননি। শুধু মিকলাত শব্দের অর্থ বলেছেন: যে নারীর সন্তান বাঁচে না। বর্ণনাটি এই: \"(জাহিলি যুগে) কোনো নারীর সন্তান না বাঁচলে সে নিজের উপর মানত করত, সন্তান বেঁচে থাকলে তাকে ইহুদি বানাবে। বনু নাযীরকে যখন বের করে দেওয়া হলো, তখন তাদের মধ্যে আনসারদের কিছু সন্তানও ছিল। তাঁরা বললেন: আমরা আমাদের সন্তানদের ছেড়ে দেব না। তখন মহান আল্লাহ নাযিল করলেন: দ্বীনের ব্যাপারে কোনো জবরদস্তি নেই, সঠিক পথ ভুল পথ থেকে পরিষ্কার হয়ে গেছে।\""
+          },
+          {
+            "en": "The words in brackets are the translator's; the Arabic says only that the tribe was expelled. Other reports change the details. Mujahid, in at-Tabari, speaks of men of al-Aws who had been nursed among an-Nadir. A further report from Ibn 'Abbas tells of a Muslim father with two Christian sons who would accept no other faith. He asked the Prophet ﷺ whether he should force them, and this verse came down.",
+            "bn": "ইংরেজি অনুবাদে বন্ধনীর কথাগুলো অনুবাদকের। আরবিতে আছে শুধু এটুকু যে গোত্রটিকে বের করে দেওয়া হয়েছিল। অন্য বর্ণনায় খুঁটিনাটি বদলে যায়। তাবারীর কাছে মুজাহিদের বর্ণনায় আছে আওস গোত্রের কিছু লোকের কথা, যাঁরা নাযীরদের কাছে দুধ পান করে বড় হয়েছিলেন। ইবনে আব্বাস (রাঃ) থেকেই আরেকটি বর্ণনায় আছেন এক মুসলিম বাবা, যাঁর দুই ছেলে খ্রিস্টান। তারা অন্য কোনো ধর্ম মানতে রাজি নয়। তিনি নবী ﷺ-কে জিজ্ঞেস করলেন, আমি কি তাদের বাধ্য করব? তখন এ আয়াত নাযিল হয়।"
+          },
+          {
+            "en": "How did it end? In at-Tabari, Sa'id ibn Jubayr says that whoever wished to stay stayed, and whoever wished to leave left. At-Tabari and al-Baghawi also relay a saying of the Prophet ﷺ about these children, but neither grades it, so it is only mentioned here. These reports describe particular families at one moment. They license nothing against any living person or community, Jewish, Christian or any other.",
+            "bn": "শেষটা কী হলো? তাবারীর কাছে সাঈদ ইবনে জুবায়ের বলেন, যে থাকতে চাইল সে থেকে গেল, আর যে যেতে চাইল সে চলে গেল। এই সন্তানদের নিয়ে নবী ﷺ-এর একটি কথাও তাবারী ও বাগাভী এনেছেন। কিন্তু দুজনের কেউ তার মান বলেননি, তাই এখানে শুধু উল্লেখটুকু থাকল। বর্ণনাগুলো এক বিশেষ সময়ের কয়েকটি পরিবারের কথা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, সে ইহুদি হোক, খ্রিস্টান হোক বা অন্য কেউ, এগুলো কোনো কিছুরই অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far the Sentence Reaches",
+          "bn": "কথাটা কতদূর পর্যন্ত খাটে"
+        },
+        "p": [
+          {
+            "en": "On its scope the scholars genuinely differ, and al-Qurtubi counts six positions. One begins from the occasion: it came down about those Ansar. In at-Tabari, Sa'id ibn Jubayr is asked whether it was for them in particular, and replies, in particular. Al-Qurtubi gives this view from ash-Sha'bi and Mujahid as well, and quotes an-Nahhas ranking the account of Ibn 'Abbas first. Ibn Kathir reports the same occasion but calls the ruling general.",
+            "bn": "কথাটা কতদূর খাটে, তা নিয়ে আলেমদের সত্যিকারের মতভেদ আছে। কুরতুবী ছয়টি মত গুনে দেখান। একটি মত শুরু হয় উপলক্ষ থেকে: আয়াতটি নাযিল হয়েছে ঐ আনসারদের ব্যাপারে। তাবারীর কাছে আছে, সাঈদ ইবনে জুবায়েরকে জিজ্ঞেস করা হলো, শুধু তাঁদের জন্যই? তিনি বললেন, শুধু তাঁদের জন্যই। কুরতুবী এ মত শা'বী ও মুজাহিদ থেকেও আনেন, আর নাহহাসের কথা তুলে ধরেন, যিনি ইবনে আব্বাসের বর্ণনাকে সবার আগে রাখেন। ইবন কাসীর একই উপলক্ষ উল্লেখ করেন, তবে হুকুমটিকে বলেন সাধারণ।"
+          },
+          {
+            "en": "A second view: the verse concerns particular people, and nothing in it is abrogated. The People of the Book, once they pay the jizya, are left in their religion. At-Tabari reports this from Qatada and ad-Dahhak; al-Qurtubi adds al-Hasan and, listed here too, ash-Sha'bi; al-Baghawi adds 'Ata. Ibn Kathir gives it to a large group of scholars. At-Tabari's own preference is this view, taking in the Magians and everyone from whom the jizya may be taken. He does not reject the report about the Ansar. A verse may come down over one case, he says, and its ruling then cover whatever is of the same kind.",
+            "bn": "দ্বিতীয় মত: আয়াতটি বিশেষ কিছু মানুষের ব্যাপারে, আর এর কিছুই মানসুখ, মানে রহিত, হয়নি। আহলে কিতাব জিযিয়া দিলে তাদের নিজ ধর্মেই থাকতে দেওয়া হবে। তাবারী এ কথা আনেন কাতাদা ও যাহহাক থেকে, কুরতুবী যোগ করেন হাসানের নাম, আর শা'বীর নাম তিনি এখানেও রাখেন। বাগাভী যোগ করেন আতার নাম। ইবন কাসীর জানান, আলেমদের এক বড় দল এ মতে গেছেন। তাবারীর নিজের পছন্দও এ মত। তিনি এর ভেতরে মাজূসীদেরও আনেন, আর আনেন এমন সবাইকে, যাদের কাছ থেকে জিযিয়া নেওয়া চলে। আনসারদের বর্ণনাটি তিনি ফেলে দেন না। তাঁর কথা, আয়াত কোনো এক ঘটনায় নাযিল হতে পারে, তারপর একই ধরনের সব ক্ষেত্রেই তার হুকুম খাটে।"
+          },
+          {
+            "en": "A third view holds it abrogated by the later command to fight. In at-Tabari, Ibn Zayd says only that it is abrogated, and Zayd ibn Aslam's account is placed under this view. As-Suddi also holds it abrogated by the later command. Al-Qurtubi names Sulayman ibn Musa, adding that it is related from Ibn Mas'ud (RA) and many commentators. At-Tabari answers that one text abrogates another only where the two cannot stand together, and here they can. As-Sa'di says the verse does not touch the question of fighting at all; that is taken from other texts.",
+            "bn": "তৃতীয় মত: পরে যুদ্ধের হুকুম এসে আয়াতটিকে মানসুখ করেছে। তাবারীর কাছে ইবনে যায়েদ বলেন শুধু এটুকু যে আয়াতটি মানসুখ। যায়েদ ইবনে আসলামের বর্ণনাও তাবারী রাখেন এ মতের নিচে। সুদ্দীও মনে করেন, পরের হুকুমটি একে মানসুখ করেছে। কুরতুবী নাম নেন সুলায়মান ইবনে মূসার, আর জানান যে এটি ইবনে মাসউদ (রাঃ) ও বহু মুফাসসির থেকে বর্ণিত। তাবারী জবাব দেন, দুটি কথা একসঙ্গে টিকতে না পারলেই একটি অন্যটিকে মানসুখ করে, আর এখানে দুটিই টিকতে পারে। সা'দী বলেন, যুদ্ধের প্রশ্ন এ আয়াত তোলেইনি, তা নেওয়া হয় অন্য দলিল থেকে।"
+          },
+          {
+            "en": "Of al-Qurtubi's remaining positions, one, given without a name, reads the sentence as a caution about speech: do not say of a person who accepted Islam under the sword that he was coerced. Another concerns captives. That one, and the rulings each view carries for those it leaves outside the verse, belong to the books of law and are not set out here. This page names the views and their holders and prefers none, and naming them gives no one leave to force anybody. A ruling is a question for a scholar.",
+            "bn": "কুরতুবীর বাকি মতগুলোর একটি আসে কারও নাম ছাড়া। তাতে কথাটা মুখের ব্যাপারে সাবধানতা: যে তলোয়ারের নিচে ইসলাম গ্রহণ করেছে, তার সম্পর্কে বোলো না যে তাকে বাধ্য করা হয়েছে। আরেকটি মত যুদ্ধবন্দিদের নিয়ে। সেই আলোচনা, আর প্রতিটি মতে যারা আয়াতের বাইরে থাকে তাদের বিধান, ফিকহের কিতাবের বিষয়। এখানে তা আনা হয়নি। এ লেখা মতগুলো আর সেসব মতের মানুষদের নাম জানায়, কোনোটিকে এগিয়ে রাখে না। মতগুলোর উল্লেখ কাউকে জোর করার অনুমতিও দেয় না। কারও ফতোয়া দরকার হলে প্রশ্নটা আলেমের কাছে নিয়ে যাওয়াই উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reason Comes Next",
+          "bn": "কারণটা পরের বাক্যেই"
+        },
+        "p": [
+          {
+            "en": "Qad tabayyana r-rushdu mina l-ghayy: the right course has become distinct from the wrong. At-Tabari explains rushd as hitting upon what is true and right, and ghayy as passing beyond the truth and so going astray. Al-Baghawi puts it in two pairs: faith from disbelief, and truth from falsehood. Al-Qurtubi narrows ghayy a little. It is used of going astray in creed or opinion, not of every kind of straying.",
+            "bn": "কাদ তাবাইয়ানার রুশদু মিনাল গাই: সঠিক পথ ভুল পথ থেকে পরিষ্কার হয়ে গেছে। তাবারীর ব্যাখ্যায় রুশদ মানে সত্য ও সঠিক জায়গায় পৌঁছানো। আর গাই মানে সত্যকে ছাড়িয়ে গিয়ে পথ হারানো। বাগাভী কথাটা বলেন দুই জোড়ায়: কুফর থেকে ঈমান, বাতিল থেকে হক। কুরতুবী গাই শব্দটাকে একটু ছোট করে আনেন। আকীদা বা মতের ক্ষেত্রে পথ হারালে শব্দটি বলা হয়, সব রকম পথ হারানোর বেলায় নয়।"
+          },
+          {
+            "en": "As-Sa'di builds the link. People are compelled only to something whose signs are hidden, or something souls find hateful, and this religion is neither: its marks are plain to the mind. Someone forced into it, he adds, does not have sound faith. Ibn Kathir reasons alike: whoever Allah opens to it enters on clear evidence, and whoever has a sealed heart gains nothing by entering under force. Ma'arif al-Qur'an says faith belongs to the heart, while coercion reaches only the outside.",
+            "bn": "যোগসূত্রটা গড়েন সা'দী। মানুষকে বাধ্য করতে হয় এমন জিনিসে, যার আলামত লুকানো, অথবা যা মনের কাছে ভীষণ অপছন্দের। এ দ্বীন তার কোনোটিই নয়, এর নিশানা বিবেকের কাছে পরিষ্কার। তিনি আরও বলেন, যাকে বাধ্য করা হয় তার ঈমান সহীহ নয়। ইবন কাসীরের যুক্তিও কাছাকাছি: আল্লাহ যার অন্তর খুলে দেন, সে স্পষ্ট প্রমাণ দেখেই ঢোকে। আর যার অন্তরে মোহর পড়েছে, জোর করে ঢোকালে তার কোনো লাভ নেই। মাআরিফুল কুরআনের কথা, ঈমানের জায়গা অন্তর, আর জবরদস্তি পৌঁছায় শুধু বাইরেটায়।"
+          },
+          {
+            "en": "Two short reports show 'Umar (RA) reciting this verse, and the commentators who bring them give no grading. In al-Qurtubi, he invites an old Christian woman to Islam; she answers that death is near, and he calls Allah to witness and recites it. Al-Qurtubi cites this for the second view. In Ibn Kathir, a Christian slave of his named Asaq recalls refusing his invitation and hearing the same words. These are accounts of a Companion, not sayings of the Prophet ﷺ, and nothing on this page rests on them.",
+            "bn": "দুটি ছোট বর্ণনায় উমর (রাঃ)-কে এ আয়াত পড়তে দেখা যায়। যে মুফাসসিররা এনেছেন, তাঁরা এগুলোর মান বলেননি। কুরতুবীর কিতাবে তিনি এক বৃদ্ধা খ্রিস্টান নারীকে ইসলামের দিকে ডাকেন। বৃদ্ধা বলেন, তাঁর মৃত্যু কাছে। উমর আল্লাহকে সাক্ষী রেখে আয়াতটি পড়েন। কুরতুবী এটি আনেন দ্বিতীয় মতের দলিল হিসেবে। ইবন কাসীরের কিতাবে তাঁর এক খ্রিস্টান গোলাম আসাক বলেন, তিনি উমরের দাওয়াতে রাজি হতেন না, আর উমরের মুখে এই কথাই শুনতেন। এগুলো একজন সাহাবীর বিবরণ, নবী ﷺ-এর কথা নয়। এ লেখার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "At-Tabari ends his comment by saying where the matter goes next. If someone turns away from right guidance after it has become clear to him, his affair is with his Lord, who has charge of his punishment in the Hereafter. That leaves the believer a smaller task and a harder one: to be clear. The reflection on 10:99 takes up a neighbouring question put to the Prophet ﷺ himself: would he compel people until they believe?",
+            "bn": "এরপর ব্যাপারটা কার হাতে যায়, তাবারী তা বলে আলোচনা শেষ করেন। সঠিক পথ পরিষ্কার হওয়ার পরও কেউ মুখ ফেরালে তার ফয়সালা তার রবের কাছে, আখিরাতে তার শাস্তির ভারও তাঁরই। মুমিনের জন্য তাহলে থাকে একটা কাজ, আকারে ছোট কিন্তু কঠিন: সত্যকে পরিষ্কার করে তুলে ধরা। কাছাকাছি একটা প্রশ্ন ১০:৯৯ আয়াতে খোদ নবী ﷺ-কে করা হয়েছে: মানুষ ঈমান আনা পর্যন্ত আপনি কি তাদের বাধ্য করবেন? সে আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Taghut Means, Name by Name",
+          "bn": "তাগুত বলতে কে কী বুঝেছেন"
+        },
+        "p": [
+          {
+            "en": "Fa-man yakfur bi-t-taghut: whoever disbelieves in the taghut. At-Tabari derives the word from tagha, to pass a due measure and overstep the limit. Then he sets out three early answers. The first is Shaytan: so said 'Umar (RA), Mujahid, ash-Sha'bi, ad-Dahhak, Qatada and as-Suddi. Ibn Kathir calls this meaning very strong, because it takes in every evil the people of the Jahiliyyah were upon: worshipping idols, seeking judgement from them and asking them for victory.",
+            "bn": "ফামান ইয়াকফুর বিত তাগুত: যে তাগুতকে অস্বীকার করে। তাবারীর মতে শব্দটি এসেছে তাগা থেকে, মানে নিজের মাপ ছাড়িয়ে সীমা পেরিয়ে যাওয়া। তারপর তিনি আগের যুগের তিনটি উত্তর সাজিয়ে দেন। প্রথম উত্তর শয়তান। এ কথা বলেছেন উমর (রাঃ), মুজাহিদ, শা'বী, যাহহাক, কাতাদা ও সুদ্দী। ইবন কাসীর এ অর্থকে খুব জোরালো বলেন। কারণ জাহিলি যুগের মানুষ যত মন্দে ডুবে ছিল, সবই এর ভেতরে পড়ে: মূর্তিপূজা, মূর্তির কাছে বিচার চাওয়া, মূর্তির কাছে সাহায্য চাওয়া।"
+          },
+          {
+            "en": "The second answer is the magician, from Abu al-'Aliya, though at-Tabari notes that his narrators differ and another chain has him say soothsayer. The third is the soothsayer: Sa'id ibn Jubayr, and Ibn Jurayj, who speaks of soothsayers on whom devils descend. Al-Baghawi, after naming Shaytan, passes on two broader views without names: everything worshipped besides Allah, and everything that leads a human being to transgress. Al-Muyassar and as-Sa'di also speak of all that is worshipped besides Him, and as-Sa'di adds obedience to Shaytan.",
+            "bn": "দ্বিতীয় উত্তর জাদুকর, আবুল আলিয়া থেকে। তবে তাবারী জানান, তাঁর বর্ণনাকারীদের মধ্যে অমিল আছে, আরেক সনদে তিনি বলেছেন গণক। তৃতীয় উত্তর গণক: সাঈদ ইবনে জুবায়ের এ কথা বলেন, আর ইবনে জুরাইজ বলেন এমন গণকদের কথা, যাদের উপর শয়তান নামে। বাগাভী আগে শয়তানের কথা বলে নাম ছাড়া আরও দুটি চওড়া মত আনেন: আল্লাহ ছাড়া যা কিছুর ইবাদত হয়, আর যা কিছু মানুষকে সীমালঙ্ঘনে নিয়ে যায়। মুয়াসসার ও সা'দীও আল্লাহ ছাড়া অন্য সব উপাস্যের কথা বলেন, সা'দী যোগ করেন শয়তানের আনুগত্য।"
+          },
+          {
+            "en": "At-Tabari's own choice gathers these in. Taghut is anything that oversteps against Allah and is worshipped besides Him, whether it forces its worshipper or he obeys it willingly, be it a human being, a devil, an idol or anything else. The verse names no one. It gives nobody leave to pin the word on a living person or community and act against them.",
+            "bn": "তাবারীর নিজের বাছাইয়ে সব কটিই এসে যায়। যা কিছু আল্লাহর সামনে সীমা ছাড়ায় আর তাঁকে ছেড়ে যার ইবাদত করা হয়, তা-ই তাগুত। সে নিজের জোরে ইবাদত আদায় করুক, বা মানুষ স্বেচ্ছায় তাকে মানুক। হোক সে মানুষ, শয়তান, মূর্তি বা অন্য কিছু। আয়াত কারও নাম নেয়নি। কোনো জীবিত মানুষ বা সম্প্রদায়ের গায়ে শব্দটা সেঁটে তাদের বিরুদ্ধে কিছু করার অনুমতিও দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Loop That Will Not Snap",
+          "bn": "যে হাতল ভাঙার নয়"
+        },
+        "p": [
+          {
+            "en": "Whoever does both has taken hold of al-'urwa al-wuthqa, the firmest handhold. At-Tabari reads it as a likeness for faith: a thing with a handle is held by its handle, and this one is among the firmest there are. Mujahid says the handhold is faith; as-Suddi, Islam; Sa'id ibn Jubayr and ad-Dahhak, la ilaha illa Allah. Ibn Kathir adds two more, one of them the Qur'an, from Anas ibn Malik (RA). All of these are correct, he says, and none cancels another.",
+            "bn": "যে দুটোই করে, সে ধরেছে আল-উরওয়াতুল উসকা, সবচেয়ে মজবুত হাতল। তাবারীর মতে এটি ঈমানের উপমা। হাতলওয়ালা জিনিস মানুষ হাতল দিয়েই ধরে, আর এ হাতল সবচেয়ে মজবুতগুলোর একটি। মুজাহিদ বলেন হাতলটি ঈমান, সুদ্দী বলেন ইসলাম, সাঈদ ইবনে জুবায়ের ও যাহহাক বলেন লা ইলাহা ইল্লাল্লাহ। ইবন কাসীর আরও দুটি কথা আনেন, তার একটি কুরআন, আনাস ইবনে মালিক (রাঃ) থেকে। তাঁর মতে সবগুলোই সঠিক, একটি আরেকটিকে বাতিল করে না।"
+          },
+          {
+            "en": "Ibn Kathir also brings a dream of 'Abdullah ibn Salam (RA), found in al-Bukhari's Sahih (7014). He saw a garden, a pillar in it and a handhold at the top. He could not climb until a servant came and lifted up his clothes; he woke still gripping it. The Prophet ﷺ said: \"The garden symbolizes the garden of Islam, and the handhold is the firm Islamic handhold which indicates that you will be adhering firmly to Islam until you die.\" The Arabic there calls the handhold 'urwat al-wuthqa, almost this verse's own phrase, and the pillar the pillar of Islam.",
+            "bn": "ইবন কাসীর এখানে আবদুল্লাহ ইবনে সালাম (রাঃ)-এর একটি স্বপ্নও আনেন, যা বুখারীর সহীহ গ্রন্থে আছে (৭০১৪)। তিনি দেখলেন এক বাগান, তার মাঝে একটি খুঁটি, খুঁটির মাথায় একটি হাতল। তিনি উঠতে পারছিলেন না। এক খাদেম এসে তাঁর কাপড় তুলে ধরলে তিনি উঠলেন। ঘুম ভাঙল হাতলটি ধরা অবস্থায়। নবী ﷺ বললেন: \"বাগানটি ইসলামের বাগান, আর হাতলটি ইসলামের মজবুত হাতল। এর মানে, মৃত্যু পর্যন্ত আপনি ইসলামকে শক্ত করে ধরে থাকবেন।\" আরবি পাঠে হাতলটির নাম উরওয়াতুল উসকা, প্রায় এ আয়াতেরই শব্দ। আর খুঁটিটিকে বলা হয়েছে ইসলামের খুঁটি।"
+          },
+          {
+            "en": "La nfisama laha: it has no breaking. Al-Qurtubi distinguishes fasm, a crack that does not part the thing, from qasm, a break that does; this handhold does not suffer even the lesser one. Mu'adh ibn Jabal (RA), in Ibn Kathir, says it is not cut off short of entering the Garden. Mujahid explains it through 13:11, that Allah does not change a people's state until they change what is in themselves. Ma'arif al-Qur'an adds a warning: the rope will not break, but letting go is another matter.",
+            "bn": "লানফিসামা লাহা: এর কোনো ভাঙন নেই। কুরতুবী দুটি শব্দ আলাদা করেন। ফাসম হলো এমন ফাটল, যাতে জিনিসটা দুই টুকরো হয় না। কাসম হলো ভেঙে আলাদা হয়ে যাওয়া। এ হাতলে হালকা ফাটলটুকুও ধরে না। ইবন কাসীরের কিতাবে মুআয ইবনে জাবাল (রাঃ) বলেন, জান্নাতে ঢোকার আগে এ হাতল ছিঁড়বে না। মুজাহিদ একে বোঝান ১৩:১১ আয়াত দিয়ে: কোনো জাতি নিজেদের ভেতরটা না বদলালে আল্লাহ তাদের অবস্থা বদলান না। মাআরিফুল কুরআন সোজা একটা সাবধানতা জুড়ে দেয়: রশি ছিঁড়বে না, তবে কেউ নিজে ছেড়ে দিলে সে আলাদা কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard on the Tongue, Known Within",
+          "bn": "মুখের কথা শোনেন, অন্তরও জানেন"
+        },
+        "p": [
+          {
+            "en": "Why close with Hearing and Knowing? Al-Qurtubi answers that rejecting the taghut and believing in Allah are things the tongue says and the heart holds, so Hearing suits the speech and Knowing the conviction. At-Tabari explains the two names the same way. Al-Baghawi reports another view that returns to the opening line: Allah hears your calling them to Islam and knows your eagerness that they believe. On that reading neither the caller's words nor his longing are lost.",
+            "bn": "আয়াতের শেষে সর্বশ্রোতা আর সর্বজ্ঞ কেন? কুরতুবীর উত্তর: তাগুতকে অস্বীকার আর আল্লাহর উপর ঈমান মুখে বলার আর অন্তরে ধরে রাখার বিষয়। তাই শোনার গুণ মানায় মুখের কথার সঙ্গে, জানার গুণ বিশ্বাসের সঙ্গে। তাবারীও নাম দুটি এভাবেই বোঝান। বাগাভী আরেকটি মত আনেন, যা আয়াতের প্রথম কথায় ফিরে যায়: আপনি যে তাদের ইসলামের দিকে ডাকেন, আল্লাহ তা শোনেন। তাদের ঈমানের জন্য আপনার ব্যাকুলতাও তিনি জানেন। এ অর্থে যিনি ডাকেন, তাঁর কথাও হারায় না, আকুলতাও না।"
+          },
+          {
+            "en": "At-Tabari tells of Abu ad-Darda' (RA) visiting a sick neighbour whose speech was failing as he died. Those with him said he was trying to say, I believe in Allah and I reject the taghut; he had kept repeating it until his tongue gave out. Abu ad-Darda' told them their companion had succeeded, and recited this verse. At-Tabari gives the report no grading, and it stands here only as his. The verse's own close is enough: Allah hears what is said, and knows what is held within.",
+            "bn": "তাবারী একটি ঘটনা বলেন। আবুদ দারদা (রাঃ) গেলেন এক অসুস্থ প্রতিবেশীকে দেখতে। তাঁর তখন শেষ সময়, কথা জড়িয়ে আসছে। কাছের লোকেরা জানালেন, তিনি বলতে চাইছেন: আমি আল্লাহর উপর ঈমান এনেছি, তাগুতকে অস্বীকার করেছি। জিভ অচল হওয়া পর্যন্ত তিনি বারবার এ কথাই বলেছেন। আবুদ দারদা বললেন, তোমাদের সঙ্গী সফল হয়েছেন। তারপর তিনি এ আয়াত পড়লেন। তাবারী বর্ণনাটির কোনো মান বলেননি, এখানেও তা শুধু তাঁর আনা বর্ণনা হিসেবেই থাকল। আয়াতের শেষ কথাটিই যথেষ্ট: মুখে যা বলা হয় আল্লাহ শোনেন, ভেতরে যা থাকে তা-ও জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:257": {
     "sections": [
       {

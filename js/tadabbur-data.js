@@ -69943,6 +69943,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bow when Allah commands, even before you see the reason, and be glad when He honours someone else, for pride begins with refusing to do either.",
     "lessonBn": "কারণ চোখে না পড়লেও আল্লাহর হুকুমে মাথা নত করুন, আর তিনি অন্য কাউকে সম্মান দিলে খুশি হোন। এ দুটোর যেকোনোটিতে না বলা থেকেই অহংকারের শুরু।"
+  },
+  "2:256": {
+    "reflectionEn": "Faith is the one thing I cannot put into another person. I can push someone into a posture; I cannot push a heart. The verse gives its reason in the next breath: the right way has become clear from the wrong. What is clear needs to be shown, not shoved. Then it turns from other people to me. Have I let go of whatever claims the place that belongs to Allah, and have I taken hold of Him? There is a handhold here that will not break. The weak point is only ever my grip. And the One who hears what I say also knows what I am holding on to when nobody is looking.",
+    "reflectionBn": "ঈমান এমন জিনিস, যা আমি অন্যের ভেতরে ঢুকিয়ে দিতে পারি না। কাউকে চাপ দিয়ে দাঁড় করানো যায়, বসানো যায়। কিন্তু অন্তরকে ঠেলে নেওয়া যায় না। কারণটা আয়াত পরের নিঃশ্বাসেই বলে দেয়: সঠিক পথ ভুল পথ থেকে পরিষ্কার হয়ে গেছে। যা পরিষ্কার, তা দেখিয়ে দিতে হয়, ধাক্কা দিয়ে গেলাতে হয় না। তারপর কথাটা অন্যদের ছেড়ে আমার দিকে ফেরে। আল্লাহর জায়গা যা কিছু দখল করতে চায়, তা কি আমি ছেড়েছি? আল্লাহকে কি আঁকড়ে ধরেছি? এখানে এমন এক হাতল আছে, যা ভাঙবে না। দুর্বলতা থাকলে আছে শুধু আমার মুঠোয়। আর যিনি আমার মুখের কথা শোনেন, তিনি এটাও জানেন, কেউ না দেখলে আমি আসলে কী ধরে থাকি।",
+    "pointsEn": [
+      "Whom am I trying to push towards Allah with pressure, shame or anger, and what would it take to make the truth clear to them instead?",
+      "What has a claim on my obedience that no one but Allah should have?",
+      "Have I ever done something for Allah only because people insisted, and where was my heart while I did it?",
+      "When life shakes me, what do I reach for first, and has it ever broken in my hand?",
+      "Does what my tongue says about my faith match what Allah knows is in my heart?"
+    ],
+    "pointsBn": [
+      "কাকে আমি চাপ, লজ্জা বা রাগ দিয়ে আল্লাহর দিকে ঠেলছি? তার বদলে সত্যটা তার কাছে পরিষ্কার করে তুলতে আমার কী করা দরকার?",
+      "আমার আনুগত্যের উপর এমন কীসের দাবি বসে আছে, যে দাবি আল্লাহ ছাড়া আর কারও থাকার কথা নয়?",
+      "শুধু মানুষের জোরাজুরিতে কি কখনো আল্লাহর জন্য কোনো কাজ করেছি? তখন আমার মন কোথায় ছিল?",
+      "জীবন নাড়া দিলে আমি সবার আগে কীসের দিকে হাত বাড়াই? সেটা কি কখনো আমার হাতেই ভেঙে গেছে?",
+      "নিজের ঈমান নিয়ে মুখে যা বলি, আল্লাহ আমার অন্তরে যা আছে বলে জানেন, দুটো কি মেলে?"
+    ],
+    "lessonEn": "Invite with clarity, never with force; and for yourself, let go of every false claim on your heart and keep renewing your grip on Allah's handhold.",
+    "lessonBn": "জোর করে নয়, সত্যকে পরিষ্কার করে দেখিয়ে ডাকুন। আর নিজের বেলায় অন্তরের উপর সব মিথ্যা দাবি ছেড়ে দিন, আল্লাহর দেওয়া হাতল ধরার মুঠো বারবার শক্ত করুন।"
   }
 };
 
