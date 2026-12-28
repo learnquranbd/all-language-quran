@@ -68065,6 +68065,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep well away from whatever would take the worship that is due to Allah, turn wholly back to Him, and receive His good news as something He wanted you to hear.",
     "lessonBn": "আল্লাহর পাওনা ইবাদতে যা ভাগ বসাতে চায়, তা থেকে দূরে থাকুন, পুরো মন নিয়ে তাঁর দিকে ফিরুন, আর তাঁর সুসংবাদ গ্রহণ করুন এই জেনে যে তিনি চেয়েছেন আপনি তা শুনুন।"
+  },
+  "41:43": {
+    "reflectionEn": "Someone brings the truth and is called names for it. Allah does not hide this from him or tell him it will not hurt. He tells him that nothing is being said to him that was not said to the messengers before him. The insult is old, and so is the road he is walking. Then the verse turns to the Lord of them all, who forgives and whose punishment is painful. The person who spoke cruelly still has time to come back, and so do I. When my faith is mocked, can I bear it quietly, as better people did? And when I am only being corrected, can I tell the difference, and listen?",
+    "reflectionBn": "কেউ সত্য নিয়ে আসেন, আর তার জন্য তাঁকে গালমন্দ শুনতে হয়। আল্লাহ তাঁর কাছে এটা লুকান না, কষ্ট হবে না এমন কথাও বলেন না। তিনি বলেন, আপনাকে এমন কিছু বলা হচ্ছে না, যা আগের রাসূলদের বলা হয়নি। অপমানটা পুরোনো, যে পথে তিনি হাঁটছেন সেটাও পুরোনো। এরপর আয়াত ফেরে সবার রবের দিকে। তিনি ক্ষমা করেন, আবার তাঁর শাস্তিও যন্ত্রণাদায়ক। যে কটু কথা বলেছে, তার ফিরে আসার সময় এখনো আছে। আমারও আছে। আমার ঈমান নিয়ে কেউ উপহাস করলে আমি কি চুপচাপ সইতে পারি, যেমন আমার চেয়ে ভালো মানুষেরা সয়েছেন? আর কেউ যখন শুধু আমার ভুল ধরিয়ে দেয়, আমি কি তফাতটা বুঝি, মন দিয়ে শুনি?",
+    "pointsEn": [
+      "Which remark about my faith still stings, and does it feel different when I remember who heard such words before me?",
+      "When someone criticises me, how do I check whether they are mocking the truth or pointing out a real fault of mine?",
+      "Is there someone who once hurt me with words whose repentance I could honestly hope for today?",
+      "Have I ever repeated a worn-out objection or joke about someone's faith without stopping to think about it?",
+      "What do I need to turn back from now, while forgiveness is still being offered?"
+    ],
+    "pointsBn": [
+      "আমার ঈমান নিয়ে বলা কোন কথাটা এখনো বেঁধে? আমার আগে কারা এমন কথা শুনেছেন, তা মনে করলে কি কষ্টটা অন্যরকম লাগে?",
+      "কেউ আমার সমালোচনা করলে কীভাবে যাচাই করি, সে সত্যকে উপহাস করছে, নাকি আমার আসল কোনো দোষ ধরিয়ে দিচ্ছে?",
+      "কথা দিয়ে আমাকে কষ্ট দিয়েছিল, এমন কেউ কি আছে, যার তওবার আশা আমি আজ মন থেকে করতে পারি?",
+      "কারও দ্বীনদারি নিয়ে বহু পুরোনো কোনো আপত্তি বা ঠাট্টা আমি কি কখনো না ভেবেই আওড়েছি?",
+      "ক্ষমার দরজা এখনো খোলা। এখনই কোন জিনিস থেকে আমার ফিরে আসা দরকার?"
+    ],
+    "lessonEn": "When you are mocked for the truth, remember that the messengers heard the same and were patient; and keep turning to your Lord, who forgives those who come back.",
+    "lessonBn": "সত্যের জন্য উপহাস শুনলে মনে রাখুন, রাসূলেরাও একই কথা শুনেছেন আর সবর করেছেন। আর বারবার ফিরে যান আপনার রবের দিকে, যারা ফিরে আসে তিনি তাদের ক্ষমা করেন।"
   }
 };
 

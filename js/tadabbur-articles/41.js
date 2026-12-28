@@ -3839,6 +3839,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Book to Its Bearer",
+          "bn": "কিতাব থেকে কিতাবের বাহকের দিকে"
+        },
+        "p": [
+          {
+            "en": "Ma yuqalu laka illa ma qad qila li-r-rusuli min qablik: nothing is said to you except what was already said to the messengers before you. The two verses before it spoke of people who disbelieved in the Reminder when it came to them, and of the Book itself, mighty and closed to falsehood. Now the surah turns from the Book to the man who recites it. The reflection on 41:42 follows that Book; here the subject is the person who has to stand and hear it refused.",
+            "bn": "মা ইউকালু লাকা ইল্লা মা কাদ কীলা লিররুসুলি মিন কাবলিক: আপনাকে শুধু তা-ই বলা হচ্ছে, যা আপনার আগের রাসূলদেরও বলা হয়েছিল। এর আগের দুই আয়াতে ছিল সেই লোকদের কথা, যারা উপদেশবাণী আসার পর তা অস্বীকার করেছে। আর ছিল খোদ কিতাবের কথা, যা পরাক্রমশালী, মিথ্যা যার কাছে ঘেঁষতে পারে না। এবার সূরা কিতাব থেকে ফিরে তাকায় তাঁর দিকে, যিনি তা তিলাওয়াত করে শোনান। কিতাবের আলোচনা আছে ৪১:৪২ আয়াতের তাদাব্বুরে। এখানে কথা সেই মানুষটিকে নিয়ে, যাঁকে সামনে দাঁড়িয়ে প্রত্যাখ্যান শুনতে হয়।"
+          },
+          {
+            "en": "The verse has seventeen words and two sentences. The first looks back along the line of messengers; the second names what belongs to your Lord. Between them something is left open. The verb yuqalu, is said, does not tell us who is speaking or what they say. That is where the commentators do their work. Most of those read here give one answer, the talk of the deniers. Al-Qurtubi gives that answer first and then records others, and the verse sounds different under each of them.",
+            "bn": "আয়াতটিতে সতেরোটি শব্দ, দুটি বাক্য। প্রথম বাক্য পেছন ফিরে রাসূলদের দীর্ঘ সারির দিকে তাকায়। দ্বিতীয়টি জানায় আপনার রবের কাছে কী আছে। মাঝখানে একটা কথা খোলা থেকে যায়। ইউকালু মানে বলা হয়, কিন্তু কে বলছে আর কী বলছে, শব্দটি তা জানায় না। তাফসীরকারদের কাজ শুরু হয় ঠিক এখানে। যাঁদের তাফসীর এখানে পড়া হয়েছে, তাঁদের বেশির ভাগের উত্তর একটাই: অস্বীকারকারীদের কথাবার্তা। কুরতুবী আগে এই উত্তরটিই দেন, তারপর আরও কয়েকটি মত তুলে ধরেন। একেক মতে আয়াতটি একেক রকম শোনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Old Words in New Mouths",
+          "bn": "নতুন মুখে পুরোনো কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari supplies the missing speaker. Allah is saying to His Prophet Muhammad ﷺ: these idolaters, who deny what you have brought them from your Lord, say to you only what the nations before them said to the messengers who came before you. Al-Muyassar puts it in nearly the same words. Al-Qurtubi names the content as hurt and denial, and says what the sentence is for: Allah is consoling His Prophet and comforting him. On this reading the verse does not argue with the deniers. It speaks past them, to him.",
+            "bn": "কথাটা কার, তাবারী তা খুলে বলেন। আল্লাহ তাঁর নবী মুহাম্মদ ﷺ-কে বলছেন: আপনি রবের কাছ থেকে যা এনেছেন, এই মুশরিকরা তা অস্বীকার করছে। তারা আপনাকে নতুন কিছু বলছে না। তাদের আগের জাতিগুলো আগের রাসূলদের যা বলেছিল, এরাও তা-ই বলছে। মুয়াসসারের ভাষাও প্রায় একই। কুরতুবী বলেন, কথাগুলো ছিল কষ্ট দেওয়া আর মিথ্যাবাদী বলা। বাক্যটির উদ্দেশ্যও তিনি জানান: আল্লাহ তাঁর নবীকে সান্ত্বনা দিচ্ছেন, তাঁর মন হালকা করছেন। এই অর্থে আয়াতটি অস্বীকারকারীদের সঙ্গে তর্কে নামে না। তাদের পাশ কাটিয়ে সরাসরি তাঁর সঙ্গে কথা বলে।"
+          },
+          {
+            "en": "Two early voices stand behind this. At-Tabari carries Qatadah saying that Allah consoles His Prophet ﷺ here, as you hear, and explaining the verse by another, 51:52: no messenger came to those before them but they said, a sorcerer or a madman. He carries as-Suddi too: they say only what the idolaters said to the messengers before you. Al-Baghawi picks one word out of that old stock. The prophets before you were called sorcerer, as you are called sorcerer, and they were denied as you have been denied.",
+            "bn": "এই ব্যাখ্যার পেছনে আছে প্রথম যুগের দুজনের কথা। তাবারী কাতাদার বক্তব্য আনেন: তোমরা যেমন শুনছ, আল্লাহ এখানে তাঁর নবী ﷺ-কে সান্ত্বনা দিচ্ছেন। কাতাদা আয়াতটি বোঝান আরেকটি আয়াত দিয়ে, ৫১:৫২: তাদের আগের লোকদের কাছে যে রাসূলই এসেছেন, তারা বলেছে, জাদুকর কিংবা পাগল। সুদ্দীর কথাও তাবারী আনেন: আপনার আগের রাসূলদের মুশরিকরা যা বলেছিল, এরা কেবল তা-ই বলে। পুরোনো সেই ভাণ্ডার থেকে বাগাভী একটি শব্দ তুলে আনেন। আগের নবীদেরও জাদুকর বলা হয়েছিল, যেমন আপনাকে বলা হয়। তাঁদেরও মিথ্যাবাদী বলা হয়েছিল, যেমন আপনাকে বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Objections Match",
+          "bn": "আপত্তিগুলো এত মেলে কেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di asks how close the likeness runs. What is said to you, he explains, is of the same kind as what was said to them, and perhaps they even spoke the very same words. Then he gives examples. All the nations that denied their messengers were astonished at being called to worship Allah alone with no partner, and they pushed the call back by every means they could. They said, you are only humans like us. And they demanded signs of their messengers which the messengers were under no obligation to bring.",
+            "bn": "মিলটা কতখানি, সা'দী সেটা খতিয়ে দেখেন। তিনি বলেন, আপনাকে যা বলা হচ্ছে তা আগের রাসূলদের বলা কথারই জাতের। এমনও হতে পারে যে তারা হুবহু একই কথা বলেছে। এরপর তিনি উদাহরণ দেন। যেসব জাতি রাসূলদের অস্বীকার করেছে, শরিক ছাড়া এক আল্লাহর ইবাদতের ডাক শুনে তারা সবাই অবাক হয়েছে, আর সাধ্যমতো সব পথে সেই ডাক ফিরিয়ে দিয়েছে। তারা বলেছে, তোমরা তো আমাদের মতোই মানুষ। রাসূলদের কাছে তারা এমন সব নিদর্শনও দাবি করেছে, যা এনে দেওয়া রাসূলদের দায়িত্ব ছিল না।"
+          },
+          {
+            "en": "The words he quotes stand in 36:15, spoken by the people of a town to those sent to them, and 14:10 has nearly the same line. As-Sa'di then gives his reason for the match: since their hearts were alike in disbelief, their sayings were alike. He does not suggest that one generation taught the next. The likeness lies further in than speech. The reflection on 51:52 takes up that question at length. What 41:43 adds is the direction of the sentence, for here the old words are recalled for the sake of the one who has to hear them.",
+            "bn": "যে কথাটি তিনি উদ্ধৃত করেন, তা আছে ৩৬:১৫ আয়াতে। এক জনপদের লোকেরা তাদের কাছে পাঠানো রাসূলদের এ কথা বলেছিল। ১৪:১০ আয়াতেও প্রায় একই বাক্য আছে। এত মিল কেন, সা'দী তার কারণও বলেন: কুফরে তাদের অন্তর একরকম ছিল, তাই তাদের কথাও হয়েছে একরকম। এক প্রজন্ম আরেক প্রজন্মকে শিখিয়ে দিয়েছে, এমন কথা তিনি বলেন না। মিলটা মুখের কথার চেয়ে গভীরে। ৫১:৫২ আয়াতের তাদাব্বুরে এ প্রশ্নের লম্বা আলোচনা আছে। ৪১:৪৩ যোগ করে কথার অভিমুখ। পুরোনো কথাগুলো এখানে মনে করানো হচ্ছে তাঁরই জন্য, যাঁকে এসব শুনতে হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command Nobody Had to Spell",
+          "bn": "না বলা এক নির্দেশ"
+        },
+        "p": [
+          {
+            "en": "The first sentence contains no command. It reports a fact and stops. Yet four of the commentaries read here hear an instruction inside it. At-Tabari: so be patient over the hurt that has reached you from them. Al-Muyassar: be patient over what befalls you on the path of calling to Allah. As-Sa'di: the messengers were patient when they were hurt and denied, so be patient as those before you were. In Ibn Kathir's wording the two halves balance: as they bore their people's harm, bear the harm of yours.",
+            "bn": "প্রথম বাক্যটিতে কোনো আদেশ নেই। একটা সত্য জানিয়েই বাক্যটি থেমে যায়। তবু এখানে পড়া চারটি তাফসীর এর ভেতর একটা নির্দেশ শুনতে পায়। তাবারী বলেন, তাদের কাছ থেকে যে কষ্ট আপনি পেয়েছেন, তাতে সবর করুন। মুয়াসসার বলে, আল্লাহর দিকে ডাকার পথে যা সইতে হয়, তাতে সবর করুন। সা'দী বলেন, রাসূলেরা কষ্ট আর অস্বীকারের মুখে সবর করেছেন, আপনিও আগের সেই রাসূলদের মতো সবর করুন। ইবন কাসীরের ভাষায় দুই দিক সমান হয়ে দাঁড়ায়: তাঁরা নিজ কওমের দেওয়া কষ্ট সয়েছেন, আপনিও আপনার কওমের দেওয়া কষ্ট সয়ে যান।"
+          },
+          {
+            "en": "At-Tabari words his advice in the Qur'an's own language. As the messengers of firm resolve were patient, he writes, which echoes 46:35, and he joins to it a phrase from 68:48; each verse has its own reflection. This tells us what kind of comfort is meant. The hurt is not denied, and no date is given for its end. He is told whose road he is on. The reflection on 7:82 recalls a moment in Sahih al-Bukhari (3) when Waraqa told the Prophet ﷺ, at the very start, that whoever brought such a message had met hostility.",
+            "bn": "তাবারী পরামর্শটা দেন কুরআনেরই ভাষায়। দৃঢ়সংকল্প রাসূলেরা যেমন সবর করেছেন, তিনি লেখেন, আর তাতে ৪৬:৩৫ আয়াতের সুর বাজে। এর সঙ্গে তিনি ৬৮:৪৮ আয়াতের একটি অংশও জুড়ে দেন। দুটি আয়াতেরই আলাদা তাদাব্বুর আছে। সান্ত্বনাটা কেমন, এখান থেকে তা বোঝা যায়। কষ্টকে অস্বীকার করা হয়নি, কবে শেষ হবে তা-ও বলা হয়নি। শুধু জানানো হয়েছে, তিনি কাদের পথে আছেন। ৭:৮২ আয়াতের তাদাব্বুরে সহীহ বুখারীর (৩) একটি মুহূর্তের কথা আছে। একেবারে শুরুতেই ওয়ারাকা নবী ﷺ-কে জানিয়েছিলেন, এমন বার্তা যিনিই এনেছেন, তাঁকে শত্রুতার মুখে পড়তে হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What If Revelation Is Meant?",
+          "bn": "যদি ওহীর কথাই বোঝায়?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then records a second view, introduced only with it is said. On this view the thing said to the Prophet ﷺ is not an insult at all. It is the command to worship Allah sincerely, and the sense becomes: nothing is said to you about devotion to Allah alone except what was revealed to those before you. The unnamed speaker is no longer the crowd. What comes down to him is what came down to them, for the revealed laws, he adds, do not differ in what concerns tawhid.",
+            "bn": "কুরতুবী এরপর দ্বিতীয় একটি মত আনেন, শুধু 'বলা হয়েছে' কথাটি দিয়ে। এই মতে নবী ﷺ-কে যা বলা হচ্ছে তা মোটেই গালি নয়। তা হলো ইখলাসের সঙ্গে আল্লাহর ইবাদত করার নির্দেশ। অর্থ দাঁড়ায়: একমাত্র আল্লাহর ইবাদতের ব্যাপারে আপনাকে তা-ই বলা হচ্ছে, যা আপনার আগের রাসূলদের কাছে ওহী করা হয়েছিল। তখন আড়ালের বক্তা আর জনতা থাকে না। তাঁদের কাছে যা নেমেছিল, তাঁর কাছেও তা-ই নামছে। কুরতুবী যোগ করেন, তাওহীদের বিষয়ে শরীয়তগুলোর মধ্যে কোনো ভিন্নতা নেই।"
+          },
+          {
+            "en": "He supports it with 39:65: it was revealed to you and to those before you that if you associate others with Allah, your deeds will surely come to nothing. Then he draws the consequence. You have called them only to what all the prophets call to, so there is no sense in their objecting to you. Here too there is comfort, though it comes from another side. On the first view he shares the messengers' treatment; on this view he shares their message, and an objection to him is an objection to them all.",
+            "bn": "এর সমর্থনে তিনি ৩৯:৬৫ আয়াত আনেন: আপনার কাছে আর আপনার আগের যাঁরা, তাঁদের কাছে ওহী করা হয়েছে যে, আপনি শিরক করলে আপনার আমল অবশ্যই নষ্ট হয়ে যাবে। তারপর তিনি এর ফল টানেন। সব নবী যেদিকে ডাকেন, আপনি তাদের কেবল সেদিকেই ডেকেছেন। তাই আপনার উপর তাদের আপত্তির কোনো মানে হয় না। সান্ত্বনা এখানেও আছে, তবে তা আসে অন্য দিক থেকে। প্রথম মতে রাসূলদের সঙ্গে তাঁর মিল পাওয়া আচরণে। এই মতে মিল বয়ে আনা বার্তায়। তখন তাঁর উপর আপত্তি মানে তাঁদের প্রত্যেকের উপরই আপত্তি।"
+          },
+          {
+            "en": "Where does each view come from? Ibn Kathir reports the first from Qatadah, as-Suddi and others, says it is the choice of at-Tabari, and observes that neither at-Tabari nor Ibn Abi Hatim relates any other. That is a remark about what those two collectors recorded, not a verdict on the view al-Qurtubi adds. Al-Qurtubi puts the same view first but does not reject the second. So the two are left here as they stand in the books: the first reported from named early voices, the second recorded without a name attached.",
+            "bn": "কোন মত কোথা থেকে এসেছে? ইবন কাসীর প্রথম মতটি বর্ণনা করেন কাতাদা, সুদ্দী ও আরও কয়েকজনের কাছ থেকে। তিনি বলেন, তাবারী এটিই বেছে নিয়েছেন। তিনি আরও লক্ষ করেন, তাবারী কিংবা ইবন আবী হাতিম কেউই এ ছাড়া অন্য কোনো মত বর্ণনা করেননি। কথাটি ওই দুই সংকলকের সংগ্রহ নিয়ে, কুরতুবীর আনা অন্য মতটি নিয়ে কোনো রায় নয়। কুরতুবীও এ মতটি আগে রাখেন, তবে দ্বিতীয়টি নাকচ করেন না। তাই বইয়ে যেভাবে আছে, এখানেও দুটি মত সেভাবেই রইল: প্রথমটি এসেছে প্রথম যুগের কয়েকজনের নামে, দ্বিতীয়টি এসেছে কারও নাম ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked, Joined, or Begun Afresh",
+          "bn": "প্রশ্ন, জোড়া, নাকি নতুন শুরু"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi has a third possibility for the opening word. Ma may be a question: what is said to you, except what was said to the messengers before you? The meaning lands close to the plain statement, but the tone shifts. A statement informs him. A question invites him to look for himself, to go through what he has been told and find one item that no messenger ever heard before him. Al-Qurtubi gives this in a single line and names no one for it; the remark about tone is a reader's, not his.",
+            "bn": "প্রথম শব্দটি নিয়ে কুরতুবী তৃতীয় একটি সম্ভাবনার কথাও বলেন। মা এখানে প্রশ্ন হতে পারে: আপনার আগের রাসূলদের যা বলা হয়েছে, তা ছাড়া আর কী-ই বা বলা হচ্ছে আপনাকে? অর্থ সাধারণ বাক্যের কাছাকাছিই থাকে, বদলায় সুর। সাধারণ বাক্য তাঁকে খবর দেয়। প্রশ্ন তাঁকে নিজে দেখতে ডাকে: যা যা শুনেছেন, একে একে মনে করুন, এমন একটা কথাও কি আছে যা আগে কোনো রাসূল শোনেননি? কুরতুবী মতটি এক লাইনে বলেন, কারও নাম দেন না। আর সুর নিয়ে কথাটি পাঠকের, তাঁর নয়।"
+          },
+          {
+            "en": "He also asks how the second sentence is tied to the first. Some make inna rabbaka, indeed your Lord, a fresh beginning, with what precedes it already complete. Others join it to ma yuqalu laka. Then the second sentence is itself the thing said: what you are told is that your Lord is a possessor of forgiveness and of painful punishment. Al-Qurtubi explains the result in a few words: you were commanded only to warn and to give good news. On that view the verse hands him the outline of his whole task.",
+            "bn": "দ্বিতীয় বাক্য প্রথমটির সঙ্গে কীভাবে জুড়েছে, সে কথাও তিনি তোলেন। এক মতে ইন্না রাব্বাকা, নিশ্চয়ই আপনার রব, এখান থেকে নতুন কথা শুরু, আগের কথা আগেই পূর্ণ হয়ে গেছে। আরেক মতে এটি মা ইউকালু লাকা কথাটির সঙ্গে জোড়া। তখন দ্বিতীয় বাক্যটিই হয় সেই কথা, যা তাঁকে বলা হচ্ছে: আপনার রব ক্ষমার মালিক, আবার যন্ত্রণাদায়ক শাস্তিরও মালিক। কুরতুবী অল্প কথায় ফলটা বুঝিয়ে দেন: আপনাকে শুধু সতর্ক করতে আর সুসংবাদ দিতে আদেশ করা হয়েছে। এই মতে আয়াতটি তাঁর পুরো দায়িত্বের ছকটাই হাতে তুলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiveness Before the Penalty",
+          "bn": "শাস্তির আগে ক্ষমার কথা"
+        },
+        "p": [
+          {
+            "en": "Inna rabbaka la-dhu maghfiratin wa-dhu 'iqabin alim: indeed your Lord is a possessor of forgiveness and a possessor of painful penalty. Dhu, possessor of, is said twice, once for each. At-Tabari says who meets which. Forgiveness is for the sins of those who turn back to Him from their sins, by His pardoning them. The painful penalty is for whoever persists in his disbelief and his sins and dies persisting, before repenting of it. In his account the dividing line is not what a person once said to a messenger. It is whether he turned back in time.",
+            "bn": "ইন্না রাব্বাকা লাযূ মাগফিরাতিন ওয়া যূ ইকাবিন আলীম: নিশ্চয়ই আপনার রব ক্ষমার মালিক, আর যন্ত্রণাদায়ক শাস্তিরও মালিক। যূ, অর্থাৎ অধিকারী, কথাটি দুবার এসেছে, দুটির জন্য আলাদা করে। কার ভাগে কোনটি, তাবারী তা বলেন। যারা গুনাহ ছেড়ে তাঁর দিকে ফিরে আসে, তিনি তাদের গুনাহ মাফ করে দেন, ক্ষমা তাদের জন্য। আর যে কুফর ও গুনাহে অটল থাকে এবং তওবা না করে সেই অবস্থাতেই মারা যায়, যন্ত্রণাদায়ক শাস্তি তার জন্য। তাঁর ব্যাখ্যায় সীমারেখাটা এই নয় যে, কেউ একদিন রাসূলকে কী বলেছিল। সীমারেখা হলো, সে সময় থাকতে ফিরে এসেছিল কি না।"
+          },
+          {
+            "en": "Al-Baghawi, Ibn Kathir and al-Muyassar likewise give the forgiveness to those who repent; al-Baghawi adds, and believed in you. Al-Qurtubi divides it by company: forgiveness for you and your companions, painful punishment for your enemies. As-Sa'di hears an open door in it. After the call to patience, he says, Allah calls those people to repentance and to the means of forgiveness, and warns them against continuing in error. The forgiveness is immense, wiping out every sin for whoever gives it up and repents. On his reading the deniers themselves are being invited.",
+            "bn": "বাগাভী, ইবন কাসীর ও মুয়াসসারও ক্ষমাকে রাখেন তওবাকারীদের জন্য। বাগাভী যোগ করেন, আর যে আপনার উপর ঈমান এনেছে। কুরতুবী ভাগ করেন পক্ষ ধরে: ক্ষমা আপনার ও আপনার সঙ্গীদের জন্য, যন্ত্রণাদায়ক শাস্তি আপনার শত্রুদের জন্য। সা'দী এখানে একটা খোলা দরজা দেখতে পান। তিনি বলেন, সবরের কথার পর আল্লাহ ওই লোকদের তওবার দিকে, মাগফিরাতের উপায়গুলোর দিকে ডাকছেন, আর ভুল পথে চলতে থাকার ব্যাপারে সতর্ক করছেন। সেই ক্ষমা বিশাল। যে গুনাহ ছেড়ে তওবা করে, তার সব গুনাহ তা মুছে দেয়। তাঁর ব্যাখ্যায় ডাকটা অস্বীকারকারীদেরও জন্য।"
+          },
+          {
+            "en": "One report needs a careful word. Ibn Kathir relays from Ibn Abi Hatim, through Sa'id ibn al-Musayyab, a saying raised to the Prophet ﷺ when this verse came down, on the subject of Allah's pardon and His warning. Ibn Kathir gives it no grading here, so it is only mentioned, and nothing is built on it. No other commentary read here attaches a hadith to the verse. For the pairing of hope and fear, the reflections on 15:49 and 13:6 gather what the commentators and the sound collections offer.",
+            "bn": "একটি বর্ণনার ব্যাপারে সতর্ক থাকা দরকার। ইবন কাসীর ইবন আবী হাতিম থেকে, সাঈদ ইবনুল মুসাইয়াবের সূত্রে, এই আয়াত নাযিলের সময়কার একটি কথা আনেন, যা নবী ﷺ-এর দিকে সম্পর্কিত। বিষয় আল্লাহর ক্ষমা ও তাঁর সতর্কবাণী। ইবন কাসীর এখানে এর মান জানাননি। তাই শুধু উল্লেখ করা হলো, এর উপর কোনো কথা দাঁড় করানো হলো না। এখানে পড়া অন্য কোনো তাফসীর আয়াতটির সঙ্গে হাদীস যুক্ত করেনি। আশা আর ভয়কে পাশাপাশি রাখার বিষয়ে তাফসীরকারদের কথা ও সহীহ সংকলনের বর্ণনা আছে ১৫:৪৯ ও ১৩:৬ আয়াতের তাদাব্বুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Comfort That Cannot Be Borrowed",
+          "bn": "যে সান্ত্বনা ধার করা যায় না"
+        },
+        "p": [
+          {
+            "en": "Some limits should be stated plainly. The verse describes what was said to the messengers and how Allah answered for His Prophet ﷺ. It licenses nothing against any living person or community, and it marks nobody today as an heir of those who denied. Nor can a teacher, a writer or a leader pick it up as a shield. The man consoled here was carrying revelation. When I am criticised, the critic may simply be right, and the honest first step is to check.",
+            "bn": "কিছু সীমা সোজাসুজি বলে রাখা দরকার। রাসূলদের কী বলা হয়েছিল আর আল্লাহ তাঁর নবী ﷺ-কে কী জবাব দিয়েছেন, আয়াতটি তার বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। আজকের কাউকে সেই অস্বীকারকারীদের উত্তরসূরি বলেও চিহ্নিত করে না। কোনো শিক্ষক, লেখক বা নেতাও একে ঢাল বানাতে পারেন না। এখানে যাঁকে সান্ত্বনা দেওয়া হচ্ছে, তিনি ওহী বহন করছিলেন। আমার সমালোচনা হলে সমালোচকের কথা ঠিকও হতে পারে। সৎ মানুষের প্রথম কাজ তাই নিজেকে যাচাই করা।"
+          },
+          {
+            "en": "What remains for the rest of us is still a great deal. Someone who is mocked for praying, or for refusing a dishonest gain, can remember that better people heard worse and stayed gentle and steady. They need not find a clever reply before the day ends. The commentators turn this memory into one instruction, patience, and the verse then moves straight on to forgiveness. It does not pause over how the insult should be paid back. That order is worth learning by heart before the next hard conversation.",
+            "bn": "তবু আমাদের জন্য যা থাকে, তা কম নয়। নামাজ পড়ে বলে কাউকে নিয়ে হাসাহাসি হয়, অসৎ লাভ ফিরিয়ে দেয় বলে কাউকে খোঁটা শুনতে হয়। সে মনে করতে পারে, তার চেয়ে অনেক ভালো মানুষেরা আরও কঠিন কথা শুনেছেন, তবু কোমল আর স্থির থেকেছেন। দিন ফুরানোর আগেই মোক্ষম জবাব খুঁজে বের করতে হবে, এমন নয়। তাফসীরকারেরা এই স্মৃতি থেকে একটিই নির্দেশ বের করেন, সবর। আয়াতটিও এরপর সোজা চলে যায় ক্ষমার কথায়। অপমান কীভাবে ফিরিয়ে দিতে হবে, সে কথায় থামে না। পরের কঠিন আলাপের আগে এই ক্রমটা মনে গেঁথে নেওয়ার মতো।"
+          },
+          {
+            "en": "The second sentence also asks something of the one who has been hurt. The same Lord who consoles him holds forgiveness open to whoever turns back, and on as-Sa'di's reading that includes the people who spoke the insult. So the believer who takes comfort from the first half has to make room for the second: to hope that the person who mocked him will repent, and to remember that he stands in need of the same forgiveness himself. Your Lord, the verse says, and it is to Him that both of them will return.",
+            "bn": "যিনি কষ্ট পেয়েছেন, দ্বিতীয় বাক্যটি তাঁর কাছেও কিছু চায়। যে রব তাঁকে সান্ত্বনা দেন, সেই রবই ফিরে আসা প্রতিটি মানুষের জন্য ক্ষমার দরজা খোলা রাখেন। সা'দীর ব্যাখ্যায় অপমান যারা করেছে, তারাও এর বাইরে নয়। তাই প্রথম অংশ থেকে যে মুমিন সান্ত্বনা নেয়, দ্বিতীয় অংশের জন্যও তাকে মনে জায়গা রাখতে হয়। যে তাকে উপহাস করেছে, সে তওবা করুক, এই আশা তাকে রাখতে হয়। মনে রাখতে হয়, একই ক্ষমা তার নিজেরও দরকার। আয়াত বলে, আপনার রব। দুজনকেই শেষে তাঁর কাছেই ফিরতে হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "41:44": {
     "sections": [
       {
