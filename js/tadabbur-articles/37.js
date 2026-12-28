@@ -4863,6 +4863,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:67": {
+    "sections": [
+      {
+        "h": {
+          "en": "Then the Drink Arrives",
+          "bn": "তারপর আসে পানীয়"
+        },
+        "p": [
+          {
+            "en": "Thumma inna lahum 'alayha la-shawban min hamim: then indeed, on top of it they will have a mixture of scalding water. The previous verse, 37:66, left them eating from the tree of zaqqum and filling their bellies with it. Now comes the other half of a meal. As-Sa'di marks the turn in a few words: then He mentioned their drink. After bitter food a person reaches for water, and a listener might expect the water to bring the ease that the food withheld. The verse answers that expectation with two words, shawb and hamim.",
+            "bn": "ছুম্মা ইন্না লাহুম আলাইহা লাশাওবাম মিন হামীম: তারপর এর উপর তাদের জন্য থাকবে ফুটন্ত পানির মিশ্রণ। আগের আয়াত ৩৭:৬৬ তাদের রেখে এসেছে যাক্কুম গাছ থেকে খাওয়া আর পেট ভরার দৃশ্যে। এবার আসছে খাবারের বাকি অর্ধেক। সাদী অল্প কথায় মোড়টা ধরিয়ে দেন: এরপর আল্লাহ তাদের পানীয়ের কথা বললেন। তেতো খাবারের পর মানুষ পানির দিকে হাত বাড়ায়। শ্রোতা ভাবতেই পারে, খাবার যে আরাম দেয়নি, পানি হয়তো তা দেবে। আয়াতটি সেই আশার জবাব দেয় দুটি শব্দে, শাওব আর হামীম।"
+          },
+          {
+            "en": "The small phrase 'alayha, on it, ties the drink to the food. Al-Qurtubi explains it as after eating from the tree. As-Sa'di says: right behind this food. At-Tabari keeps the plain sense of on: they have this mixture on top of what they eat from this tree, the tree of zaqqum. The Muyassar, which explains 37:64 to 37:68 together, says that after eating from it they will be drinking. In each of these glosses the drink belongs to the meal, and nothing is placed between them.",
+            "bn": "আলাইহা, অর্থাৎ এর উপর, ছোট্ট এই কথাটাই পানীয়কে খাবারের সঙ্গে বেঁধে দেয়। কুরতুবী এর অর্থ করেন, গাছটি থেকে খাওয়ার পর। সাদী বলেন, এই খাবারের পরপরই। তাবারী 'উপর' অর্থটাই ধরে রাখেন: এই গাছ, অর্থাৎ যাক্কুম গাছ থেকে তারা যা খায়, তার উপর তাদের জন্য থাকবে এই মিশ্রণ। মুয়াসসার ৩৭:৬৪ থেকে ৩৭:৬৮ পর্যন্ত এক সঙ্গে ব্যাখ্যা করে বলে, গাছটি থেকে খাওয়ার পর তারা পান করবে। প্রতিটি ব্যাখ্যাতেই পানীয়টা খাবারেরই অংশ, দুয়ের মাঝখানে আর কিছু রাখা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb From Ordinary Meals",
+          "bn": "রোজকার খাবারের একটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Shawb means mixing. At-Tabari takes it from the everyday speech of the Arabs: shaba fulanun ta'amahu, so-and-so mixed his food, with shawb and shiyab as its nouns. Al-Qurtubi cites al-Farra' for nearly the same usage, said of a man's food and his drink when he blends them with something else, and there the nouns are shawb and shiyaba. Al-Qurtubi also says the word has two forms, as faqr does, and that the one with fathah, the form in this verse, is the better known. The verse, his passage goes on, tells us that things will be mixed for them.",
+            "bn": "শাওব মানে মেশানো। তাবারী শব্দটি নেন আরবদের রোজকার কথা থেকে: শাবা ফুলানুন তাআমাহু, অমুক তার খাবার মিশিয়েছে। এর বিশেষ্য হিসেবে তিনি দেন শাওব ও শিয়াব। কুরতুবী প্রায় একই ব্যবহার আনেন ফাররার কাছ থেকে। কেউ নিজের খাবার বা পানীয়ের সঙ্গে অন্য কিছু মেশালে এ কথা বলা হয়, আর সেখানে বিশেষ্য দুটি শাওব ও শিয়াবা। কুরতুবী আরও বলেন, ফাকর শব্দের মতো এ শব্দেরও দুটি রূপ আছে। যেটিতে ফাতহা, অর্থাৎ এ আয়াতের রূপটি, সেটিই বেশি পরিচিত। তাঁর আলোচনায় এরপর আসে, আয়াতটি জানাচ্ছে যে তাদের জন্য মেশানো হবে।"
+          },
+          {
+            "en": "The early voices at-Tabari lists explain it with neighbouring words. In a report from Ibn 'Abbas (RA) it is mazj, a blending. Qatada says mizaj, a mixture of hamim. As-Suddi says that shawb is khalt, mixing, and that this is mazj. Al-Baghawi joins two of these, khalt and mizaj. On the word itself, then, there is no quarrel. It is also a rare word: shawb stands in this verse and nowhere else in the Qur'an. A term people used of their own dishes is heard once in the whole Book, and it is heard here.",
+            "bn": "তাবারী আগের যুগের যাঁদের কথা আনেন, তাঁরা শব্দটি বোঝান কাছাকাছি অর্থের শব্দ দিয়ে। ইবন আব্বাস (রাঃ) থেকে এক বর্ণনায় আসে মাযজ, অর্থাৎ মেশানো। কাতাদা বলেন মিযাজ, হামীমের মিশ্রণ। সুদ্দী বলেন, শাওব হলো খালত, মানে মেশানো, আর সেটাই মাযজ। বাগাভী এর দুটি পাশাপাশি রাখেন, খালত ও মিযাজ। শব্দটির অর্থ নিয়ে তাই কোনো বিরোধ নেই। শব্দটি বিরলও বটে: শাওব আছে শুধু এই আয়াতে, কুরআনের আর কোথাও নেই। মানুষ নিজেদের খাবারের বেলায় যে শব্দ বলত, গোটা কিতাবে তা শোনা যায় একবার, আর তা এখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Heat Stops Rising",
+          "bn": "তাপ যেখানে আর বাড়ে না"
+        },
+        "p": [
+          {
+            "en": "Hamim is the one ingredient the verse names. At-Tabari explains it as al-ma' al-mahmum, water that has been heated, warmed until its heat reached its end. He adds a remark on its form: the word was originally on the passive pattern, maf'ul, and was turned to the pattern fa'il. The name therefore speaks of something done to the water. Someone has brought it to this state. As-Sa'di likewise says hot water that has reached its limit, and al-Baghawi says hot water, severe in its heat. All three point the same way, to heat at its most extreme.",
+            "bn": "আয়াতটি মিশ্রণের একটি উপাদানেরই নাম নেয়: হামীম। তাবারী এর ব্যাখ্যা দেন আল-মাউল মাহমূম, অর্থাৎ উত্তপ্ত করা পানি, যা গরম করতে করতে তাপের শেষ সীমায় পৌঁছেছে। শব্দের গড়ন নিয়েও তিনি একটি কথা যোগ করেন: মূলে এটি ছিল মাফউল ছাঁচের, পরে ফাঈল ছাঁচে এসেছে। তার মানে নামটি এমন কিছুর কথা বলে, যা পানির উপর করা হয়েছে। কেউ একে এই অবস্থায় এনেছে। সাদীও বলেন, গরম পানি, যা শেষ সীমায় পৌঁছেছে। বাগাভী বলেন, প্রচণ্ড তাপের গরম পানি। তিনজনের কথাই যায় একই দিকে, চরম উত্তাপের দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the plainest definition of all, hot water, and then says why it is this and not something else: li-yakuna ashna', so that it may be more hideous. That short clause explains the place of the word in the scene. Water is what a burning throat asks for. Had the verse named some unknown liquid, the listener would have been left guessing. It names water, the thing everyone trusts to cool and to rinse, and gives it the opposite quality. The horror lies in how familiar the drink is and how far it has been turned from its use.",
+            "bn": "সবচেয়ে সাদামাটা সংজ্ঞাটি কুরতুবীর: গরম পানি। তারপর তিনি বলেন কেন অন্য কিছু নয়, ঠিক এটাই: লিয়াকূনা আশনা, যাতে তা আরও ভয়াবহ হয়। এই ছোট্ট কথাটুকুই দৃশ্যের ভেতরে শব্দটির জায়গা বুঝিয়ে দেয়। জ্বলতে থাকা গলা তো পানিই চায়। আয়াতে যদি অচেনা কোনো তরলের নাম থাকত, শ্রোতা কেবল আন্দাজ করত। কিন্তু এখানে নাম এসেছে পানির, ঠান্ডা করা আর ধুয়ে দেওয়ার জন্য সবাই যার উপর ভরসা করে। আর তাকে দেওয়া হয়েছে ঠিক উল্টো গুণ। পানীয়টা কত চেনা, অথচ নিজের কাজ থেকে কত দূরে সরে গেছে, ভয়টা সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Stirred Into It",
+          "bn": "কী মেশানো হলো তাতে"
+        },
+        "p": [
+          {
+            "en": "A mixture needs two things, and the verse names one. What is the other? The commentaries differ. Al-Baghawi finds it in the meal. When they have eaten the zaqqum, he says, they are told: drink the hamim on top of it. The hamim then mixes with the zaqqum in their bellies and becomes a shawb for them. On this account nothing is stirred in a cup beforehand. The blending happens inside the eaters, in the very bellies that 37:66 has just described as full.",
+            "bn": "মিশ্রণ হতে হলে দুটি জিনিস লাগে, আর আয়াতে নাম আছে একটির। অন্যটি কী? এখানে তাফসীরগুলোর কথা এক নয়। বাগাভী সেটি খুঁজে পান খাবারের মধ্যেই। তিনি বলেন, তারা যখন যাক্কুম খেয়ে ফেলে, তাদের বলা হয়: এর উপর হামীম পান করো। তখন পেটের ভেতরে হামীম গিয়ে যাক্কুমের সঙ্গে মেশে, আর সেটাই তাদের জন্য শাওব হয়ে যায়। এই ব্যাখ্যায় আগে থেকে কোনো পেয়ালায় কিছু মেশানো হয় না। মেশার কাজটা ঘটে খাদকদের ভেতরেই, সেই পেটে, যা ভরে গেছে বলে ৩৭:৬৬ এইমাত্র জানিয়েছে।"
+          },
+          {
+            "en": "Others look for it in the drink before it is swallowed. In at-Tabari, Ibn Zayd says it is a hamim mixed for them with ghassaq that their eyes discharge, and with pus, from the matter and blood that come out of their bodies. Al-Qurtubi gives as-Suddi's view in nearly the same terms. Ibn Kathir reports it from someone other than Ibn 'Abbas (RA), whom he does not name: the hamim is blended for them with pus and ghassaq. What ghassaq means is itself debated, and the reflection on 38:57 sets that debate out.",
+            "bn": "অন্যরা সেটি খোঁজেন পানীয়ের মধ্যেই, গলা দিয়ে নামার আগে। তাবারীর বর্ণনায় ইবন যায়দ বলেন, এ এমন হামীম, যার সঙ্গে তাদের জন্য মেশানো হয় তাদের চোখ থেকে ঝরা গাসসাক, আর তাদের শরীর থেকে বের হওয়া রক্ত-পুঁজের ক্লেদ। কুরতুবী প্রায় একই ভাষায় সুদ্দীর মত আনেন। ইবন কাসীর কথাটি আনেন ইবন আব্বাস (রাঃ) ছাড়া অন্য কারও কাছ থেকে, তাঁর নাম তিনি বলেন না: তাদের জন্য হামীমের সঙ্গে পুঁজ ও গাসসাক মেশানো হয়। গাসসাক শব্দের অর্থ নিয়েও মতভেদ আছে, আর ৩৮:৫৭ আয়াতের আলোচনায় তা খুলে বলা হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a further view under the words it was said. The zaqqum is blended for them with the hamim, to join for them the bitterness of the one and the heat of the other, making their punishment harsher and their affliction new. This stands close to al-Baghawi's account, since both mix the food with the water. The difference is one of angle: al-Baghawi describes what takes place in the belly, while this view speaks of the purpose behind it. None of the commentaries read here rules between these answers, and this page leaves them side by side.",
+            "bn": "কুরতুবী 'বলা হয়েছে' কথাটি দিয়ে আরও একটি মত যোগ করেন। তাদের জন্য যাক্কুমকে হামীমের সঙ্গে মেশানো হয়, যাতে একটির তিক্ততা আর অন্যটির উত্তাপ একসঙ্গে জড়ো হয়। এতে তাদের শাস্তি আরও কঠোর হয়, দুর্ভোগ আবার নতুন হয়ে ওঠে। মতটি বাগাভীর ব্যাখ্যার কাছাকাছি, কারণ দুটিতেই খাবার মেশে পানির সঙ্গে। তফাত শুধু দেখার জায়গায়। বাগাভী বলেন পেটের ভেতরে কী ঘটে, আর এ মতটি বলে এর পেছনের উদ্দেশ্যের কথা। এখানে পড়া কোনো তাফসীরই এসব মতের মধ্যে ফয়সালা দেয়নি, তাই এ আলোচনাতেও সেগুলো পাশাপাশি রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn 'Abbas Reported Twice",
+          "bn": "ইবন আব্বাস থেকে দুই বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas (RA) appears twice on this verse, in at-Tabari and in Ibn Kathir alike. In one report he explains a word: a blending. In the other he describes a scene: shurb al-hamim 'ala z-zaqqum, the drinking of hamim on top of zaqqum. At-Tabari gives the two by separate chains, one after the other, and makes no remark on the difference. Ibn Kathir puts the scene first and then introduces the word with the phrase, and he said in a report from him.",
+            "bn": "এই আয়াতে ইবন আব্বাস (রাঃ)-এর কথা এসেছে দুবার, তাবারীতেও, ইবন কাসীরেও। এক বর্ণনায় তিনি শব্দের অর্থ বলেন: মেশানো। আরেক বর্ণনায় তিনি একটি দৃশ্যের কথা বলেন: শুরবুল হামীম আলায যাক্কুম, যাক্কুমের উপর হামীম পান করা। তাবারী দুটি বর্ণনা আনেন আলাদা সনদে, একটির পর আরেকটি, আর তফাতটা নিয়ে কোনো মন্তব্য করেন না। ইবন কাসীর আগে রাখেন দৃশ্যটি, তারপর 'তাঁর থেকে এক বর্ণনায় তিনি বলেছেন' বলে আনেন শব্দের অর্থটি।"
+          },
+          {
+            "en": "The two need not compete, for they answer different questions: what shawb means, and how the mixture comes about. Set together they sit easily with al-Baghawi's picture, food below and water above, though that is our observation and none of the commentators says it. As-Suddi's name needs similar care. At-Tabari has from him only the meaning of the word, while al-Qurtubi has from him the mixing with discharge. A reader who opens one book alone would come away with half of what is reported from him.",
+            "bn": "দুটির মধ্যে বিরোধ থাকতেই হবে, এমন নয়। এরা আলাদা দুটি প্রশ্নের জবাব দেয়: শাওব মানে কী, আর মিশ্রণটা হয় কীভাবে। পাশাপাশি রাখলে এরা বাগাভীর আঁকা ছবির সঙ্গে সহজেই মেলে, নিচে খাবার আর উপরে পানি। তবে এটা আমাদের পর্যবেক্ষণ, তাফসীরকারদের কেউ এ কথা বলেননি। সুদ্দীর নামের বেলাতেও একই সাবধানতা দরকার। তাবারী তাঁর কাছ থেকে আনেন কেবল শব্দের অর্থ, আর কুরতুবী আনেন দেহের ক্লেদ মেশানোর কথা। যে শুধু একটি বই খুলবে, সে তাঁর থেকে বর্ণিত কথার অর্ধেকটাই জানবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Qur'an Fills the Silence",
+          "bn": "নীরবতা ভরে দেয় কুরআন নিজেই"
+        },
+        "p": [
+          {
+            "en": "The verse names the drink and does not say what it does. For that, two commentators turn to other verses. As-Sa'di quotes 18:29 first: if they cry for relief, they will be relieved with water like al-muhl, which scorches the faces. Then he quotes 47:15: they are given hamim to drink, and it cuts their bowels. Al-Qurtubi quotes 47:15 here as well. In the order as-Sa'di gives them, the harm begins at the face, as the drink comes near, and ends deep inside, once it has been swallowed.",
+            "bn": "আয়াতটি পানীয়ের নাম বলে, কিন্তু সেটা কী করে তা বলে না। সেজন্য দুজন তাফসীরকার যান অন্য আয়াতের কাছে। সাদী প্রথমে আনেন ১৮:২৯: তারা পানি চেয়ে ফরিয়াদ করলে তাদের দেওয়া হবে মুহলের মতো পানি, যা মুখ ঝলসে দেয়। তারপর আনেন ৪৭:১৫: তাদের হামীম পান করানো হবে, আর তা তাদের নাড়িভুঁড়ি ছিন্নভিন্ন করে দেবে। কুরতুবীও এখানে ৪৭:১৫ আনেন। সাদী যে ক্রমে আয়াত দুটি সাজান, তাতে ক্ষতির শুরু মুখে, পানীয় কাছে আসতেই, আর শেষ একেবারে ভেতরে, গিলে ফেলার পর।"
+          },
+          {
+            "en": "Both verses have reflections of their own, where al-muhl and the rivers of the Garden are explained. What matters here is the method. Faced with a brief line about the unseen, these two commentators let the Qur'an speak for the Qur'an. A third verse stands closer still in wording: 56:54, after a meal of zaqqum, has them drinking on top of it from the hamim. There the drinkers are addressed to their faces; here they are spoken about. Only the verse in this surah uses the word for a mixture.",
+            "bn": "দুটি আয়াতেরই নিজস্ব আলোচনা আছে, মুহল কী আর জান্নাতের নহরগুলো কেমন, তা সেখানে বলা হয়েছে। এখানে দেখার বিষয় হলো পদ্ধতিটা। গায়েবের বিষয়ে ছোট একটি বাক্য সামনে এলে এই দুই তাফসীরকার কুরআনের কথা বোঝান কুরআন দিয়েই। শব্দের দিক থেকে আরও কাছের একটি আয়াত ৫৬:৫৪। সেখানেও যাক্কুম খাওয়ার পর তার উপর হামীম পান করার কথা। সেখানে পানকারীদের সরাসরি সম্বোধন করা হয়েছে, আর এখানে বলা হচ্ছে তাদের সম্পর্কে। তবে মিশ্রণ শব্দটি আছে শুধু এই সূরার আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hunger First, Then Thirst",
+          "bn": "আগে ক্ষুধা, পরে তৃষ্ণা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir relays from Ibn Abi Hatim a longer account in the words of Sa'id ibn Jubayr. When the people of the Fire grow hungry they call for relief from the tree of zaqqum, and they eat from it. Then thirst is poured over them, they call for relief again, and they are given water like al-muhl, which he explains as that whose heat has reached its end. The account goes on to describe what this does to them. It keeps the order of these verses, the food and then the drink, and gives each its cause.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিমের সূত্রে সাঈদ ইবন জুবাইরের কথায় একটি লম্বা বর্ণনা আনেন। জাহান্নামের লোকেরা ক্ষুধার্ত হলে যাক্কুম গাছের কাছে সাহায্য চায়, আর তা থেকে খায়। তারপর তাদের উপর তৃষ্ণা ঢেলে দেওয়া হয়। তারা আবার সাহায্য চায়, আর তাদের দেওয়া হয় মুহলের মতো পানি। তিনি এর ব্যাখ্যা দেন: যার তাপ শেষ সীমায় পৌঁছেছে। এতে তাদের কী দশা হয়, বর্ণনাটি এরপর সে কথায় যায়। এই আয়াতগুলোর ক্রমটাই এতে আছে, আগে খাবার, পরে পানীয়। সঙ্গে আছে দুটিরই কারণ।"
+          },
+          {
+            "en": "These are Sa'id's words, and they are not raised to the Prophet ﷺ. Ibn Kathir does relay, also from Ibn Abi Hatim, a narration that Abu Umama al-Bahili (RA) raises to the Prophet ﷺ on the drink brought to the people of the Fire. He gives no grading for it here, so it is named without being quoted, and nothing in this reading rests on it. None of the commentaries read here attaches to this verse a hadith that its collector graded sound, and none reports an occasion for its revelation.",
+            "bn": "এগুলো সাঈদের নিজের কথা, নবী ﷺ পর্যন্ত পৌঁছানো কোনো বর্ণনা নয়। ইবন কাসীর অবশ্য ইবন আবী হাতিমের সূত্রেই আরেকটি বর্ণনা আনেন, যা আবু উমামা আল-বাহিলী (রাঃ) নবী ﷺ থেকে বর্ণনা করেন। তার বিষয় জাহান্নামের লোকদের কাছে আনা পানীয়। এখানে তিনি এর কোনো মান জানাননি। তাই এখানে শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না, আর এ আলোচনার কিছুই এর উপর দাঁড়িয়ে নেই। এখানে পড়া কোনো তাফসীর এই আয়াতের সঙ্গে এমন হাদীস জুড়ে দেয়নি, যাকে তার সংকলক সহীহ বলেছেন। নাযিলের কোনো উপলক্ষও কেউ জানাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mizaj in the Other Cup",
+          "bn": "অন্য পেয়ালার মিযাজ"
+        },
+        "p": [
+          {
+            "en": "Qatada's gloss for the mixture was mizaj. The Qur'an itself uses that word three times, and each time for a drink of the Garden: a cup mixed with kafur in 76:5, a cup mixed with ginger in 76:17, and a sealed drink whose mixture is from Tasnim in 83:27. None of the commentaries read here draws the comparison, so it is offered as an observation from the wording alone. In both abodes a drink is blended. There the addition is part of the gift. Here, on every reading given above, it is part of the pain.",
+            "bn": "মিশ্রণ বোঝাতে কাতাদা বলেছিলেন মিযাজ। কুরআন নিজে এই শব্দ ব্যবহার করেছে তিনবার, আর তিনবারই জান্নাতের পানীয়ের বেলায়: ৭৬:৫ আয়াতে কাফুর মেশানো পেয়ালা, ৭৬:১৭ আয়াতে আদা মেশানো পেয়ালা, আর ৮৩:২৭ আয়াতে মোহর করা পানীয়, যার মিশ্রণ তাসনীম থেকে। এখানে পড়া কোনো তাফসীর এই তুলনা টানেনি, তাই একে শুধু শব্দ দেখে করা একটি পর্যবেক্ষণ হিসেবেই নেওয়া ভালো। দুই ঠিকানাতেই পানীয়ে কিছু মেশানো হয়। সেখানে যা মেশে, তা উপহারেরই অংশ। আর এখানে, উপরের সব ব্যাখ্যাতেই, তা কষ্টের অংশ।"
+          },
+          {
+            "en": "The surah has prepared this contrast. In 37:45 to 37:47 a cup from a flowing spring passes among the sincere, white, delicious to those who drink, with no harm in it. Then 37:62 asks which is the better welcome, that or the tree of zaqqum. With 37:67 the second table is fully laid, a food and a drink to go with it. The Muyassar describes that drink in three words of its own: mixed, foul and hot. Whoever has listened from the cup to this mixture has been shown both answers to the question.",
+            "bn": "সূরাটি এই বৈপরীত্যের জমি আগেই তৈরি করে রেখেছে। ৩৭:৪৫ থেকে ৩৭:৪৭ আয়াতে একনিষ্ঠ বান্দাদের মধ্যে ঘুরছে বহমান ঝরনার পেয়ালা, সাদা, পানকারীদের জন্য সুস্বাদু, যাতে কোনো ক্ষতি নেই। তারপর ৩৭:৬২ জিজ্ঞেস করে, আপ্যায়ন হিসেবে কোনটা ভালো, এটা নাকি যাক্কুম গাছ? ৩৭:৬৭ আয়াতে এসে দ্বিতীয় দস্তরখানটি পুরো সাজানো হলো, খাবার আর তার সঙ্গের পানীয়। মুয়াসসার পানীয়টির বর্ণনা দেয় তিনটি শব্দে: মেশানো, কদর্য, গরম। সেই পেয়ালা থেকে এই মিশ্রণ পর্যন্ত যে শুনেছে, প্রশ্নের দুটি জবাবই সে দেখে ফেলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard While Water Still Cools",
+          "bn": "পানি যখন এখনো শীতল"
+        },
+        "p": [
+          {
+            "en": "Who are they? At-Tabari says these idolaters, and 37:63 called them the wrongdoers. The verse describes what the text describes, a recompense in the Hereafter for those it speaks of, and it licenses nothing against any living person or community. No one may point to a neighbour, a rival or a whole people and say that this drink is theirs. Allah alone knows how any life will end. The disagreements above teach the same modesty: the commentaries read here leave even the exact mixture open.",
+            "bn": "তারা কারা? তাবারী বলেন, এই মুশরিকরা। আর ৩৭:৬৩ তাদের বলেছে জালিম। আয়াতটি তা-ই বর্ণনা করে যা এর শব্দে আছে, অর্থাৎ যাদের কথা এখানে বলা হচ্ছে, আখিরাতে তাদের প্রতিফল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী, প্রতিপক্ষ বা গোটা কোনো জাতির দিকে আঙুল তুলে কেউ বলতে পারে না, এ পানীয় ওদের। কার জীবন কীভাবে শেষ হবে, তা জানেন শুধু আল্লাহ। উপরের মতভেদগুলোও একই বিনয় শেখায়: মিশ্রণটি ঠিক কী, সেটুকুও এখানে পড়া তাফসীরগুলো খোলা রেখেছে।"
+          },
+          {
+            "en": "What remains for the reader is the shape of the scene. Hunger is answered with a food that hurts, and the thirst that follows is answered with a drink that hurts more. That is a picture worth carrying into ordinary days, when a wrong is so easily covered with another and the new wrong is called relief. The verse is heard now, while water still cools and repentance is still open. A few verses earlier, 37:61 gave the practical answer to all of this: for the like of this let the workers work.",
+            "bn": "পাঠকের জন্য থেকে যায় দৃশ্যটির গড়ন। ক্ষুধার জবাবে আসে এমন খাবার, যা কষ্ট দেয়। তারপরের তৃষ্ণার জবাবে আসে এমন পানীয়, যা আরও বেশি কষ্ট দেয়। ছবিটা রোজকার জীবনেও মনে রাখার মতো। সেখানে এক গুনাহ কত সহজে আরেকটা দিয়ে ঢাকা হয়, আর নতুন গুনাহটাকেই বলা হয় স্বস্তি। আয়াতটি শোনা যাচ্ছে এখন, যখন পানি এখনো শীতল করে, তওবার দরজাও এখনো খোলা। কয়েক আয়াত আগে ৩৭:৬১ এ সবকিছুর কাজের জবাবটা দিয়ে রেখেছে: এমন সাফল্যের জন্যই আমলকারীরা আমল করুক।"
+          }
+        ]
+      }
+    ]
+  },
   "37:68": {
     "sections": [
       {

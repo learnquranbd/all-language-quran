@@ -67965,6 +67965,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being asked in disbelief whether you really believe is no reason to believe less. Answer calmly, let your deeds say yes, and never use a question to shame someone out of faith.",
     "lessonBn": "কেউ অবিশ্বাসের সুরে জানতে চাইল আপনি সত্যিই মানেন কি না, তাতে ঈমান কমার কিছু নেই। শান্তভাবে জবাব দিন, আপনার আমলই হ্যাঁ বলুক। আর প্রশ্নের খোঁচায় কাউকে ঈমান নিয়ে লজ্জায় ফেলবেন না।"
+  },
+  "37:67": {
+    "reflectionEn": "They have eaten from the tree until their bellies are full, and now comes the drink. Anyone who has swallowed something bitter knows the instinct: reach for water and wash it down. Here the water comes, and it is scalding, a mixture that joins one pain to another. The thing that should have brought relief is part of the punishment. This verse describes the wrongdoers of the Hereafter, and it is not mine to hand to anyone living. What it gives me is a warning while my own cup is still in my hand. When something wrong leaves me empty, where do I reach? Do I turn back to Allah, or do I pour another wrong on top of the first and call it relief?",
+    "reflectionBn": "গাছটা থেকে খেয়ে তাদের পেট ভরে গেছে, এবার আসছে পানীয়। তেতো কিছু গিলে ফেললে মানুষ কী করে, সবাই জানে: পানির দিকে হাত বাড়ায়, গলাটা ধুয়ে নিতে চায়। এখানেও পানি আসে, কিন্তু তা ফুটন্ত। এমন এক মিশ্রণ, যা এক কষ্টের সঙ্গে আরেক কষ্ট জুড়ে দেয়। যা স্বস্তি আনার কথা ছিল, সেটাই শাস্তির অংশ। আয়াতটি আখিরাতের জালিমদের কথা বলছে, জীবিত কারও গায়ে এটা সেঁটে দেওয়ার অধিকার আমার নেই। আমার জন্য এখানে আছে একটা সতর্কবাণী, আর তা এসেছে এমন সময়ে যখন নিজের পেয়ালা এখনো আমার হাতে। কোনো গুনাহ যখন ভেতরটা ফাঁকা করে দেয়, আমি কোন দিকে হাত বাড়াই? আল্লাহর দিকে ফিরি, নাকি প্রথম ভুলের উপর আরেকটা ভুল ঢেলে তাকেই স্বস্তি বলি?",
+    "pointsEn": [
+      "What do I reach for when I feel empty after a wrong, and does it heal me or add to the harm?",
+      "Is there one mistake I have been covering with another, instead of stopping and repenting?",
+      "When I read about the drink of the Fire, do I think of myself first, or of someone else?",
+      "The same surah offers a cup that carries no harm. What did I do today that leads towards it?",
+      "Which relief in my life only makes me thirstier, and what would it take to put it down?"
+    ],
+    "pointsBn": [
+      "কোনো গুনাহের পর ভেতরটা ফাঁকা লাগলে আমি কিসের দিকে হাত বাড়াই? তাতে কি ক্ষত সারে, নাকি আরও বাড়ে?",
+      "এমন কোনো ভুল কি আছে, যা থামিয়ে তওবা করার বদলে আমি আরেকটা ভুল দিয়ে ঢেকে চলেছি?",
+      "জাহান্নামের পানীয়ের কথা পড়লে আমার মনে প্রথমে নিজের কথা আসে, নাকি অন্য কারও কথা?",
+      "এই সূরাই এমন এক পেয়ালার কথা বলে, যাতে কোনো ক্ষতি নেই। আজ আমি এমন কী করেছি, যা সেদিকে নিয়ে যায়?",
+      "আমার জীবনের কোন স্বস্তিটা আসলে তৃষ্ণাই বাড়ায়? সেটা নামিয়ে রাখতে আমার কী লাগবে?"
+    ],
+    "lessonEn": "Do not pour one wrong on top of another and call it relief. Turn back to Allah while turning is still open to you, and work for the cup that carries no harm.",
+    "lessonBn": "এক গুনাহের উপর আরেক গুনাহ ঢেলে তাকে স্বস্তি ভাববেন না। ফেরার সুযোগ থাকতেই আল্লাহর দিকে ফিরুন, আর সেই পেয়ালার জন্য আমল করুন, যাতে কোনো ক্ষতি নেই।"
   }
 };
 
