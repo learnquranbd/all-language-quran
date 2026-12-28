@@ -7195,6 +7195,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:75": {
+    "sections": [
+      {
+        "h": {
+          "en": "Guided First, Then Shown",
+          "bn": "আগে হিদায়াত, তারপর দেখানো"
+        },
+        "p": [
+          {
+            "en": "Wa-kadhalika nuri Ibrahima: and thus We show Ibrahim. The verse opens by leaning on something before it, and the commentators say what thus refers to. At-Tabari fills it in: just as We showed him insight into his religion, and the truth in his opposing the error his people were in, so We show him the dominion of the heavens and the earth. Al-Baghawi says nearly the same. Al-Muyassar writes: as We guided Ibrahim (AS) to the truth in the matter of worship. For as-Sa'di it is: when We enabled him to hold to tawhid and to call to it.",
+            "bn": "ওয়া কাযালিকা নুরী ইবরাহীমা: আর এভাবেই আমি ইবরাহীমকে দেখাই। আয়াতের শুরুটা আগের কোনো কথার ওপর ভর দিয়ে আছে। 'এভাবেই' বলতে তাহলে কী বোঝানো হলো? তাবারী জায়গাটা পূরণ করেন এভাবে: যেমন আমি তাঁকে তাঁর দ্বীনের গভীর বুঝ দেখিয়েছি, আর জাতির গোমরাহির বিরোধিতা করে তিনি যে হকের ওপর ছিলেন তা দেখিয়েছি, তেমনি তাঁকে দেখাই আসমান ও জমিনের রাজত্ব। বাগাভীর কথাও প্রায় একই। মুয়াসসার লেখে: যেভাবে আমি ইবরাহীম (আঃ)-কে ইবাদতের ব্যাপারে হকের পথ দেখিয়েছি। আর সা'দীর ভাষায়: যখন আমি তাঁকে তাওহীদ ধরে রাখার আর সেদিকে ডাকার তাওফীক দিলাম।"
+          },
+          {
+            "en": "On each of these readings the guidance is already there when the showing is told. Ibrahim (AS) has just spoken to his father about the idols in 6:74, which has its own reflection. Here Allah says what He gave him. Ma'arif al-Qur'an calls the verse an introduction, placed before the exchange over the star, the moon and the sun; for that, see the reflections on 6:76 and 6:79. The verb nuri is present in form, We show, and al-Qurtubi explains that it means We showed.",
+            "bn": "এই প্রতিটি ব্যাখ্যায় দেখানোর কথা আসার আগেই হিদায়াত হাজির। একটু আগে, ৬:৭৪ আয়াতে, ইবরাহীম (আঃ) পিতার সঙ্গে মূর্তি নিয়ে কথা বলেছেন। সে আয়াতের আলাদা আলোচনা আছে। এখানে আল্লাহ জানাচ্ছেন, তিনি তাঁকে কী দিয়েছিলেন। মাআরিফুল কুরআন আয়াতটিকে বলে ভূমিকা, যার পরেই আসে তারা, চাঁদ আর সূর্য নিয়ে কথাবার্তা। সেই অংশের জন্য ৬:৭৬ ও ৬:৭৯ আয়াতের আলোচনা দেখুন। নুরী ক্রিয়াটি দেখতে বর্তমান কালের, আমি দেখাই। কুরতুবী বুঝিয়ে দেন, এর অর্থ আমি দেখিয়েছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Stronger Word for Kingship",
+          "bn": "রাজত্বের চেয়েও জোরালো শব্দ"
+        },
+        "p": [
+          {
+            "en": "Malakut as-samawati wa-l-ard is what he was shown. At-Tabari glosses malakut as mulk, dominion or kingship. The ending is added, he says, as it is in jabarut, from jabr, and he cites a phrase heard from the Arabs: his is the malakut of Yemen and Iraq, meaning that the rule of those lands is his.",
+            "bn": "তাঁকে যা দেখানো হলো, তার নাম মালাকূতুস সামাওয়াতি ওয়াল আরদ। তাবারী মালাকূতের অর্থ করেন মুলক, মানে রাজত্ব। তিনি বলেন, শব্দের শেষের অংশটা বাড়তি যোগ হয়েছে, যেমন জাবর থেকে জাবারূত। তারপর আরবদের মুখে শোনা একটা কথা আনেন: ইয়েমেন আর ইরাকের মালাকূত তার, মানে ওই দেশগুলোর শাসন তার হাতে।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi also read it as mulk, and both say what the added ending does: it makes the word stronger. Al-Qurtubi lists raghabut, rahabut and jabarut beside it. In at-Tabari, 'Ikrima was asked about the verse and said that it is mulk, except that in the speech of the Nabataeans it is malakuta. Al-Muyassar opens the word into two things that the heavens and the earth contain, a mighty dominion and a dazzling power. The reflections on 23:88 and 36:82 follow the word in those verses.",
+            "bn": "কুরতুবী আর বাগাভীও একে মুলক অর্থেই পড়েন। বাড়তি অংশটা কী কাজ করে, দুজনেই তা বলেন: শব্দের অর্থে জোর আনে। কুরতুবী এর পাশে রাখেন রাগাবূত, রাহাবূত আর জাবারূত। তাবারীর বর্ণনায় ইকরিমাকে আয়াতটি নিয়ে জিজ্ঞেস করা হলে তিনি বলেন, এটা মুলক, তবে নাবাতীদের ভাষায় শব্দটা মালাকূতা। মুয়াসসার শব্দটাকে খুলে দুটো জিনিস দেখায়, যা আসমান ও জমিনের মধ্যে আছে: বিশাল রাজত্ব আর চোখধাঁধানো কুদরত। ২৩:৮৮ ও ৩৬:৮২ আয়াতের আলোচনায় শব্দটি সেখানকার প্রসঙ্গে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Creation, Dominion, Signs, or Lights",
+          "bn": "সৃষ্টি, রাজত্ব, নিদর্শন, নাকি আলো"
+        },
+        "p": [
+          {
+            "en": "Knowing the word did not settle what was shown. At-Tabari records four answers from the early commentators. The first is the creation of the heavens and the earth. He brings it from Ibn 'Abbas (RA) by two chains and from Qatada. The second is dominion itself, the plain sense of the word, and for this at-Tabari cites 'Ikrima. It is the sense he himself has already given the word.",
+            "bn": "শব্দের অর্থ জানা গেল, কিন্তু দেখানো হলো কী, সে প্রশ্ন রয়ে গেল। তাবারী আগের যুগের তাফসীরকারদের চারটি জবাব লিখে রাখেন। প্রথম জবাব: আসমান ও জমিনের সৃষ্টি। এ কথা তিনি আনেন ইবন আব্বাস (রাঃ) থেকে দুটি সনদে, আর কাতাদা থেকে। দ্বিতীয় জবাব: খোদ রাজত্ব, শব্দটির সোজা অর্থ যা। এর পক্ষে তাবারী ইকরিমার কথা আনেন, আর জানান যে তিনি নিজেও আগে এই অর্থই করেছেন।"
+          },
+          {
+            "en": "The third answer is signs. At-Tabari brings it from Mujahid by more than one chain: the ayat of the heavens and the earth. Al-Baghawi gives this view to both Mujahid and Sa'id ibn Jubayr. The fourth names the lights that Allah goes on to say He showed him. Ad-Dahhak says the sun, the moon and the stars. A report from Ibn 'Abbas (RA) says the same, and one from Mujahid names the sun and the moon.",
+            "bn": "তৃতীয় জবাব: নিদর্শন। তাবারী মুজাহিদ থেকে একাধিক সনদে আনেন, এর মানে আসমান ও জমিনের আয়াত, মানে নিদর্শনগুলো। বাগাভী এই মত দেন মুজাহিদ আর সাঈদ ইবন জুবাইর, দুজনের নামেই। চতুর্থ জবাবে আসে আকাশের সেই আলোগুলো, যা দেখানোর কথা আল্লাহ এরপরই বলেছেন। দাহহাক বলেন: সূর্য, চাঁদ আর তারা। ইবন আব্বাস (রাঃ) থেকে এক বর্ণনায় একই কথা আছে। মুজাহিদের এক বর্ণনায় আছে সূর্য আর চাঁদের নাম।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, divides the sight between above and below. The malakut of the heavens was the sun, the moon and the stars; the malakut of the earth was the mountains, the trees and the seas. A fuller report from him adds clouds, rivers and every kind of beast. Al-Qurtubi relays much the same from ad-Dahhak, ending with: and the like, from which he drew evidence. Ibn 'Abbas, Mujahid and Qatada each stand under two of the four answers. To us that suggests the answers lie closer together than a numbered list makes them look.",
+            "bn": "তাবারীর বর্ণনায় কাতাদা দৃশ্যটা উপর আর নিচে ভাগ করেন। আসমানের মালাকূত হলো সূর্য, চাঁদ আর তারা। জমিনের মালাকূত হলো পাহাড়, গাছপালা আর সমুদ্র। তাঁর আরেকটু লম্বা বর্ণনায় যোগ হয় মেঘ, নদী আর সব রকমের জীবজন্তু। কুরতুবী দাহহাক থেকে প্রায় একই কথা আনেন, যার শেষে আছে: এমন আরও যা কিছু থেকে তিনি দলিল নিয়েছিলেন। খেয়াল করুন, ইবন আব্বাস, মুজাহিদ আর কাতাদা, তিনজনের প্রত্যেকের নাম আছে চারটির মধ্যে দুটি জবাবের নিচে। আমাদের মনে হয়, গুনে গুনে সাজালে জবাবগুলোকে যত দূরের লাগে, আসলে তারা তার চেয়ে কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Weighs the Four",
+          "bn": "চার মতের মধ্যে তাবারীর পছন্দ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then states his own preference. The answer closest to being right, he says, is that Allah showed Ibrahim the mulk of the heavens and the earth, and that is what He created in them: the sun, the moon, the stars, the trees, the beasts and the rest of His mighty authority over them. And He made plain to him the inward and the outward side of matters. His ground is where he began, the meaning of malakut in the speech of the Arabs.",
+            "bn": "এরপর তাবারী নিজের পছন্দ জানান। তাঁর মতে সবচেয়ে সঠিক কথা হলো, আল্লাহ ইবরাহীমকে দেখিয়েছিলেন আসমান ও জমিনের মুলক। আর সেই মুলক হলো এ দুইয়ের মধ্যে তিনি যা সৃষ্টি করেছেন: সূর্য, চাঁদ, তারা, গাছপালা, জীবজন্তু, আর সেখানে তাঁর বিশাল কর্তৃত্বের আরও যা কিছু আছে। সেই সঙ্গে সব বিষয়ের ভেতর আর বাহির তিনি তাঁর কাছে পরিষ্কার করে দিয়েছিলেন। তাবারীর ভিত্তি সেটাই, যেখান থেকে তিনি শুরু করেছিলেন: আরবদের ভাষায় মালাকূতের অর্থ।"
+          },
+          {
+            "en": "His answer is wide enough to hold most of the others: dominion is its name, creation is its content, and the sun, the moon and the stars head its list. That summary is ours, not his. Ibn Kathir's own explanation looks at the same sight from the side of evidence. Allah makes clear to him, as he looks at the creation of the heavens and the earth, how they point to the oneness of Allah in His dominion and His creation, and that there is no god and no Lord besides Him.",
+            "bn": "তাঁর জবাবটা এত চওড়া যে বাকিগুলোর বেশির ভাগই এর ভেতরে ধরে যায়। এর নাম রাজত্ব, ভেতরের জিনিস সৃষ্টি, আর তালিকার শুরুতেই সূর্য, চাঁদ, তারা। এই সারকথাটা আমাদের, তাঁর নয়। ইবন কাসীরের নিজের ব্যাখ্যা একই দৃশ্যকে দেখে দলিলের দিক থেকে। আসমান ও জমিনের সৃষ্টির দিকে ইবরাহীম যখন তাকান, আল্লাহ তখন তাঁর কাছে পরিষ্কার করে দেন, এ দুটো কীভাবে রাজত্ব আর সৃষ্টিতে আল্লাহর একত্বের দিকে ইশারা করে। তিনি ছাড়া কোনো ইলাহ নেই, কোনো রবও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Verse Leaves Untold",
+          "bn": "আয়াত যা খুলে বলেনি"
+        },
+        "p": [
+          {
+            "en": "Under the word signs, at-Tabari also places a further group of early reports, and other commentators carry versions of them. They are not used here, and their content is left out. The verse itself says who showed, who was shown, what he was shown and why. It does not say how, and a reader can stop where it stops. The stories of a hidden birth and childhood, which al-Qurtubi adds, are dealt with in the reflection on 6:76. None of the commentaries read here reports an occasion of revelation for this verse.",
+            "bn": "নিদর্শনের মতটির নিচে তাবারী আগের যুগের আরও কিছু বর্ণনা রাখেন। অন্য তাফসীরকারেরাও সেগুলোর কোনো না কোনো রূপ আনেন। এখানে সেগুলো কাজে লাগানো হয়নি, ভেতরের কথাও বলা হলো না। কে দেখালেন, কাকে দেখালেন, কী দেখালেন আর কেন দেখালেন, আয়াত নিজেই তা বলে দেয়। কীভাবে দেখালেন, তা বলে না। আয়াত যেখানে থামে, পাঠকও সেখানে থামতে পারেন। কুরতুবী এরপর লুকিয়ে জন্ম আর শৈশবের যে কাহিনি আনেন, তা নিয়ে কথা হয়েছে ৬:৭৬ আয়াতের আলোচনায়। এ আয়াত কোন ঘটনার পর নাযিল হলো, এখানে পড়া কোনো তাফসীরই তেমন কিছু জানায় না।"
+          },
+          {
+            "en": "Did he see it with his eyes? Commenting on one of those reports, Ibn Kathir leaves two possibilities open. The veil may have been lifted from his sight, so that he saw it plainly. Or it may have been lifted from his insight, so that he witnessed it with his heart, was sure of it and knew it, with the brilliant wisdom and decisive proofs it holds. As-Sa'di speaks only of the second: so that he might see, with his insight, the conclusive evidence and shining proofs that the heavens and the earth contain.",
+            "bn": "তিনি কি চোখ দিয়েই দেখেছিলেন? ওই বর্ণনাগুলোর একটির আলোচনায় ইবন কাসীর দুটি সম্ভাবনা খোলা রাখেন। হতে পারে তাঁর চোখের পর্দা সরিয়ে দেওয়া হয়েছিল, ফলে তিনি সরাসরি দেখেছেন। আবার হতে পারে পর্দা সরেছিল অন্তরের দৃষ্টি থেকে। তখন তিনি হৃদয় দিয়ে তা দেখেছেন, নিশ্চিত হয়েছেন, চিনেছেন, আর জেনেছেন এর ভেতরের উজ্জ্বল হিকমত আর অকাট্য দলিলগুলো। সা'দী আয়াতটি ব্যাখ্যা করেন কেবল দ্বিতীয় অর্থে: যাতে তিনি অন্তর্দৃষ্টি দিয়ে দেখেন, আসমান ও জমিনে কত অকাট্য দলিল আর উজ্জ্বল প্রমাণ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The And Before So That",
+          "bn": "'যাতে'র আগে একটি 'আর'"
+        },
+        "p": [
+          {
+            "en": "Wa-li-yakuna mina l-muqinin: and so that he would be among the certain. The and is a small puzzle, because so that needs something to belong to. Ibn Kathir reports two views without naming who held them. In the first, the waw is extra, and the sense is: We show Ibrahim the dominion of the heavens and the earth so that he would be among the certain. He compares 6:55, where the words so that the way of the criminals may become clear also come after an and.",
+            "bn": "ওয়া লিয়াকূনা মিনাল মূকিনীন: আর যাতে তিনি দৃঢ় বিশ্বাসীদের একজন হন। এখানে 'আর' শব্দটা একটু ভাবায়, কারণ 'যাতে' কথাটা কোনো কিছুর সঙ্গে জুড়তে হয়। ইবন কাসীর দুটি মত আনেন, কারা বলেছেন তা না জানিয়ে। প্রথম মতে ওয়াও হরফটি বাড়তি। অর্থ দাঁড়ায়: আমি ইবরাহীমকে আসমান ও জমিনের রাজত্ব দেখাই, যাতে তিনি দৃঢ় বিশ্বাসীদের একজন হন। তুলনা হিসেবে তিনি আনেন ৬:৫৫ আয়াত। সেখানেও 'যাতে অপরাধীদের পথ স্পষ্ট হয়ে যায়' কথাটার আগে একটা 'আর' আছে।"
+          },
+          {
+            "en": "In the second, the waw does its usual work: We show him that, so that he would be one who knows and is certain. Al-Baghawi joins the clause to the meaning of what came before: We show him the dominion so that he may draw evidence from it, and so that he would be among the certain. Al-Qurtubi supplies words after it: and so that he would be among the certain, We showed him that. However the sentence is built, it ends in the same place. The showing had a purpose, and the purpose was certainty.",
+            "bn": "দ্বিতীয় মতে ওয়াও তার নিজের কাজই করছে: আমি তাঁকে তা দেখাই, যাতে তিনি জ্ঞানী ও দৃঢ় বিশ্বাসী হন। বাগাভী বাক্যাংশটিকে জোড়েন আগের কথার অর্থের সঙ্গে: আমি তাঁকে রাজত্ব দেখাই, যাতে তিনি তা থেকে দলিল নেন, আর যাতে দৃঢ় বিশ্বাসীদের একজন হন। কুরতুবী পরে কয়েকটি উহ্য শব্দ বসান: আর যাতে তিনি দৃঢ় বিশ্বাসীদের একজন হন, সেজন্যই আমি তাঁকে তা দেখিয়েছি। বাক্য যেভাবেই সাজানো হোক, পৌঁছায় একই জায়গায়। দেখানোর একটা উদ্দেশ্য ছিল, আর সেই উদ্দেশ্য ইয়াকীন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certainty Has an Object",
+          "bn": "ইয়াকীন কোন বিষয়ে"
+        },
+        "p": [
+          {
+            "en": "Certain of what? At-Tabari answers: so that he would hold to the oneness of Allah, and know the truth of what Allah had guided him to and given him sight of. That is the knowledge that He is one, and of the error his people were in when they worshipped idols and took them as gods besides Him. Certainty here has an object, and the object is tawhid. Al-Muyassar describes him as one of those firmly rooted in faith.",
+            "bn": "কোন বিষয়ে এই ইয়াকীন? তাবারীর জবাব: যাতে তিনি আল্লাহর একত্ব আঁকড়ে থাকেন, আর আল্লাহ তাঁকে যে পথ দেখিয়েছেন, যে বুঝ দিয়েছেন, তার সত্যতা জানেন। অর্থাৎ জানেন যে আল্লাহ এক, আর তাঁকে ছেড়ে মূর্তির ইবাদত করে, মূর্তিকে ইলাহ বানিয়ে তাঁর জাতি যে গোমরাহিতে ছিল তা-ও জানেন। এখানে ইয়াকীন নির্দিষ্ট একটা বিষয়ে, আর সেই বিষয় তাওহীদ। মুয়াসসারের ভাষায়, তিনি যেন ঈমানে মজবুত শিকড় গাড়া মানুষদের একজন হন।"
+          },
+          {
+            "en": "As-Sa'di explains how it grows: certainty, and complete knowledge of what is sought, come to him in proportion to the evidence that stands. Ma'arif al-Qur'an ties the same two things together. Ibrahim (AS) was made to see created things in a way that would lay their reality open, so that he might become firm in his belief. On both accounts certainty has a cause. It is given, since it is Allah who shows. And it comes through looking, since there is something there to see.",
+            "bn": "ইয়াকীন কীভাবে বাড়ে, সা'দী তা বলে দেন। যে পরিমাণ দলিল সামনে দাঁড়ায়, সেই পরিমাণেই আসে দৃঢ় বিশ্বাস আর কাঙ্ক্ষিত বিষয়ের পূর্ণ জ্ঞান। মাআরিফুল কুরআনও এ দুটোকে একসঙ্গে বাঁধে। ইবরাহীম (আঃ)-কে সৃষ্ট জিনিসগুলো এমনভাবে দেখানো হয়েছিল, যাতে সেগুলোর আসল রূপ খুলে যায় আর তাঁর বিশ্বাস মজবুত হয়। দুজনের কথাতেই ইয়াকীনের পেছনে কারণ আছে। এ ইয়াকীন দান, কারণ দেখান আল্লাহ। আবার তা আসে তাকানোর পথ ধরে, কারণ সামনে দেখার মতো কিছু আছে।"
+          },
+          {
+            "en": "All of this begins from guidance. The commentators place insight and tawhid before the showing, and at-Tabari, as given above, makes its purpose a firm hold on that same tawhid. So the certainty in this verse, as we read it, is a believer's certainty raised higher. Two other reflections stand close by: 21:51, on the sound judgement Allah had given him before, and 2:260, on his request to see.",
+            "bn": "এসবের শুরু হিদায়াত থেকে। তাফসীরকারেরা দেখানোর আগে রাখেন অন্তর্দৃষ্টি আর তাওহীদ। আর তাবারীর যে কথা উপরে এসেছে, তাতে দেখানোর উদ্দেশ্যই হলো সেই তাওহীদ আঁকড়ে থাকা। তাই আমরা যেভাবে বুঝি, এ আয়াতের ইয়াকীন একজন মুমিনেরই ইয়াকীন, যা আরও উঁচুতে উঠেছে। কাছাকাছি আরও দুটি আলোচনা আছে: আল্লাহ তাঁকে আগেই যে সঠিক বুঝ দিয়েছিলেন তা নিয়ে ২১:৫১, আর তাঁর দেখতে চাওয়া নিয়ে ২:২৬০।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Others Were Told to Look",
+          "bn": "তাকাতে বলা হয়েছে অন্যদেরও"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets three verses beside ours, and in each of them other people are pointed to the sky and the earth. Say, look at what is in the heavens and the earth (10:101). Have they not looked into the malakut of the heavens and the earth (7:185)? Have they not seen what is before them and behind them of the heaven and the earth (34:9)? The second uses the very word of our verse. What Ibrahim (AS) was shown, others are asked why they have not looked into.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে তিনটি আয়াত রাখেন। তিনটিতেই অন্য মানুষদের আসমান ও জমিনের দিকে তাকাতে বলা হয়েছে। বলো, দেখো আসমান ও জমিনে কী আছে (১০:১০১)। তারা কি আসমান ও জমিনের মালাকূতের দিকে তাকায়নি (৭:১৮৫)? তারা কি দেখেনি তাদের সামনে আর পেছনে আসমান ও জমিনের কী আছে (৩৪:৯)? দ্বিতীয়টিতে হুবহু আমাদের আয়াতের শব্দটাই এসেছে। ইবরাহীম (আঃ)-কে যা দেখানো হয়েছিল, অন্যদের জিজ্ঞেস করা হচ্ছে, সেদিকে তারা তাকায়নি কেন।"
+          },
+          {
+            "en": "A difference remains. Here Allah says We show, and He says it of a prophet; the verse promises no one else the same sight. But the sun, the moon, the trees and the beasts in at-Tabari's list are still in front of everyone, and 34:9 ends by finding in them a sign for every servant who turns back to Allah. One thing needs saying plainly. When the commentators speak of his people's error, they describe the idol worship of that story. It licenses nothing against any living person or community.",
+            "bn": "তবু একটা পার্থক্য থেকে যায়। এখানে আল্লাহ বলছেন আমি দেখাই, আর বলছেন একজন নবীর ব্যাপারে। একই দেখা আর কেউ পাবে, এমন প্রতিশ্রুতি আয়াতে নেই। কিন্তু তাবারীর তালিকার সূর্য, চাঁদ, গাছপালা আর জীবজন্তু আজও সবার সামনে। ৩৪:৯ আয়াতের শেষে আছে, আল্লাহর দিকে ফিরে আসা প্রত্যেক বান্দার জন্য এতে নিদর্শন আছে। একটা কথা সোজাসুজি বলা দরকার। তাফসীরকারেরা যখন তাঁর জাতির গোমরাহির কথা বলেন, তখন সেই কাহিনির মূর্তিপূজার কথাই বলেন। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          },
+          {
+            "en": "So the verse leaves something to do. Choose one thing this week that you usually walk past: the moon over the roof, a tree on your road, an animal at rest. Give it a few unhurried minutes. Ask whose it is, who keeps it, and what it tells you about Him. Then ask Allah for the thing Ibrahim (AS) was shown all this for, a faith that has settled and holds.",
+            "bn": "আয়াতটি তাই করার মতো একটা কাজও দিয়ে যায়। এ সপ্তাহে এমন কিছু বেছে নিন, যার পাশ দিয়ে রোজ চলে যান: ছাদের ওপরের চাঁদ, পথের ধারের কোনো গাছ, শুয়ে থাকা কোনো প্রাণী। তাড়াহুড়া না করে কয়েক মিনিট তাকিয়ে থাকুন। ভাবুন, এটা কার, কে একে টিকিয়ে রাখেন, আর এ তাঁর সম্পর্কে আপনাকে কী জানায়। তারপর আল্লাহর কাছে সেই জিনিস চান, যার জন্য ইবরাহীম (আঃ)-কে এত কিছু দেখানো হয়েছিল: এমন ঈমান, যা থিতু হয়েছে আর টলে না।"
+          }
+        ]
+      }
+    ]
+  },
   "6:76": {
     "sections": [
       {

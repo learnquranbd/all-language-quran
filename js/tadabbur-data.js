@@ -70363,6 +70363,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Enjoy what Allah has given you with thanks and use it for good, so that when He asks about it, your answer is already there.",
     "lessonBn": "আল্লাহ যা দিয়েছেন, শুকরিয়ার সঙ্গে ভোগ করুন আর ভালো কাজে লাগান, যেন তিনি জিজ্ঞেস করার আগেই আপনার জবাব তৈরি থাকে।"
+  },
+  "6:75": {
+    "reflectionEn": "I see the same sky every night and mostly do not look. Here Allah says He showed Ibrahim the dominion of the heavens and the earth, and He gives the reason: so that he would be among the certain. The guidance came first. The showing came after it, and the showing was meant to settle something deep in him. I notice what I usually do instead. I wait to feel sure before I pay attention, and then I wonder why my faith stays thin. Perhaps certainty is fed by looking, by asking of the moon, the trees and the sea whose they are and who keeps them. What have I walked past today that was pointing to my Lord?",
+    "reflectionBn": "প্রতি রাতে সেই একই আকাশ, অথচ আমি প্রায়ই তাকাই না। এখানে আল্লাহ বলছেন, তিনি ইবরাহীমকে আসমান ও জমিনের রাজত্ব দেখিয়েছিলেন। কারণটাও বলে দিচ্ছেন: যাতে তিনি দৃঢ় বিশ্বাসীদের একজন হন। আগে এসেছিল হিদায়াত। তারপর এল দেখানো, আর সেই দেখানো তাঁর অন্তরের গভীরে কিছু একটা থিতু করার জন্য। আমি সাধারণত কী করি, সেটা এবার চোখে পড়ে। আগে মন নিশ্চিত হোক, তারপর মন দেব, এই ভেবে বসে থাকি। শেষে অবাক হই, আমার ঈমান এত দুর্বল কেন। হয়তো ইয়াকীন বেড়ে ওঠে তাকানো থেকে। চাঁদ, গাছ আর সমুদ্র দেখে ভাবা থেকে: এগুলো কার, কে এদের টিকিয়ে রাখেন? আজ আমি এমন কিসের পাশ দিয়ে চলে গেছি, যা আমার রবের দিকেই ইশারা করছিল?",
+    "pointsEn": [
+      "When did I last look at the sky for no other reason than to think about the One who owns it?",
+      "Which part of my faith do I say with my tongue but have not yet settled in my heart?",
+      "What do I treat as mine, in my home or my work, that really belongs to His dominion?",
+      "Do I wait to feel certain before I obey, or do I act on the guidance I already have?",
+      "What ordinary thing could I look at each day this week until it reminds me of Allah?"
+    ],
+    "pointsBn": [
+      "শুধু মালিকের কথা ভাবার জন্য, আর কোনো কারণ ছাড়াই, শেষ কবে আমি আকাশের দিকে তাকিয়েছি?",
+      "ঈমানের কোন কথাটা আমি মুখে বলি, কিন্তু অন্তরে এখনো থিতু হয়নি?",
+      "ঘরে বা কাজে কোন জিনিসটাকে আমি নিজের ভাবি, অথচ তা আসলে তাঁরই রাজত্বের অংশ?",
+      "আমি কি মানার আগে মন নিশ্চিত হওয়ার অপেক্ষায় থাকি, নাকি যতটুকু হিদায়াত পেয়েছি তার ওপরই আমল শুরু করি?",
+      "এ সপ্তাহে রোজকার কোন সাধারণ জিনিসের দিকে আমি প্রতিদিন তাকাতে পারি, যতক্ষণ না তা আমাকে আল্লাহর কথা মনে করিয়ে দেয়?"
+    ],
+    "lessonEn": "Look at the heavens and the earth as Allah's own dominion, starting from the guidance you already have, and ask Him to let that looking grow into certainty.",
+    "lessonBn": "যতটুকু হিদায়াত পেয়েছেন, সেখান থেকেই শুরু করুন। আসমান ও জমিনকে দেখুন আল্লাহর রাজত্ব হিসেবে, আর তাঁর কাছে চান, এই দেখা যেন ইয়াকীনে পৌঁছায়।"
   }
 };
 
