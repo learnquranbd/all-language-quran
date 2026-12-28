@@ -67725,6 +67725,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask the One whose strength never fails for what you need, keep working, accept help without shame, and share what reaches you with whoever is hungry or in debt.",
     "lessonBn": "যাঁর শক্তি কখনো ফুরায় না, প্রয়োজনের কথা তাঁর কাছেই বলুন। কাজ চালিয়ে যান, সাহায্য নিতে লজ্জা পাবেন না, আর যা হাতে আসে তা থেকে ক্ষুধার্ত ও ঋণগ্রস্তকে ভাগ দিন।"
+  },
+  "53:22": {
+    "reflectionEn": "A question had just been put to people who kept for themselves what pleased them and gave their Lord what they disliked. The answer takes four words: that, then, is an unjust division. The wrong lies in the claim itself, for Allah has no child, neither son nor daughter, and in the hands that did the sharing. Nothing here is said against daughters; the dislike belonged to those who spoke. The rare word at the end carries the sense of a due cut short and held back. I do not make their claim, but I share things out every day: time, money, praise, patience. Some of my arrangements feel natural only because nobody has named them. If one were named tonight, would the word be fair?",
+    "reflectionBn": "একটু আগেই প্রশ্ন করা হয়েছিল এমন লোকদের, যারা নিজেদের পছন্দেরটা রেখেছে নিজেদের জন্য, আর যা অপছন্দ করত তা দিয়েছে রবের নামে। জবাব আসে চার শব্দে: তাহলে তো এটা অন্যায় ভাগাভাগি। অন্যায়টা প্রথমত দাবিতেই, কারণ আল্লাহর কোনো সন্তান নেই, ছেলেও নয়, মেয়েও নয়। আর অন্যায় সেই হাতের, যে হাত ভাগ করেছে। মেয়েদের বিরুদ্ধে এখানে কিছুই বলা হয়নি। অপছন্দটা ছিল যারা কথাটা বলত তাদের। শেষের বিরল শব্দটিতে আছে কারও হক কমিয়ে দেওয়া আর আটকে রাখার অর্থ। তাদের মতো দাবি আমি করি না। কিন্তু ভাগ তো আমি রোজই করি: সময়, টাকা, প্রশংসা, ধৈর্য। আমার কিছু ভাগ স্বাভাবিক লাগে শুধু এ কারণে যে কেউ কখনো সেগুলোর নাম বলে দেয়নি। আজ রাতে তার একটির নাম বলা হলে শব্দটা কি ন্যায্য হতো?",
+    "pointsEn": [
+      "Which sharing-out in my hands, of time, money or attention, have I never stopped to call fair or unfair?",
+      "Whose due am I holding back at the moment, and what would it take to hand it over this week?",
+      "If I have both sons and daughters, or brothers and sisters, or students, who gets less from me, and is there any reason beyond my own liking?",
+      "Do I say things about Allah that I have never checked against what He says of Himself?",
+      "When someone tells me I have been unfair, do I look at the shares, or only defend the hand that made them?"
+    ],
+    "pointsBn": [
+      "সময়, টাকা বা মনোযোগের কোন ভাগটা আমার হাতে, যেটাকে ন্যায্য না অন্যায় বলব তা কখনো থেমে ভেবে দেখিনি?",
+      "এই মুহূর্তে কার হক আমি আটকে রেখেছি? এ সপ্তাহেই তা বুঝিয়ে দিতে আমার কী করতে হবে?",
+      "আমার ছেলেমেয়ে, ভাইবোন বা ছাত্রছাত্রীদের মধ্যে কে আমার কাছ থেকে কম পায়? নিজের পছন্দ ছাড়া তার আর কোনো কারণ আছে কি?",
+      "আল্লাহ সম্পর্কে এমন কথা কি আমি বলি, যা তিনি নিজের ব্যাপারে যা বলেছেন তার সঙ্গে কখনো মিলিয়ে দেখিনি?",
+      "কেউ যখন বলে আমি অন্যায় করেছি, তখন কি আমি ভাগগুলোর দিকে তাকাই, নাকি যে হাত ভাগ করেছে শুধু তার পক্ষ নিই?"
+    ],
+    "lessonEn": "Say of Allah only what He says of Himself, and look honestly at every share you hand out: where someone's due has been cut short, give it back.",
+    "lessonBn": "আল্লাহ সম্পর্কে কেবল তা-ই বলুন যা তিনি নিজের ব্যাপারে বলেছেন। আর নিজের হাতের প্রতিটি ভাগ সৎভাবে দেখুন: কারও হক কম পড়ে থাকলে তা ফিরিয়ে দিন।"
   }
 };
 

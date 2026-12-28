@@ -2099,6 +2099,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Verdict on Their Question",
+          "bn": "প্রশ্নের পরেই রায়"
+        },
+        "p": [
+          {
+            "en": "Tilka idhan qismatun diza: that, then, is an unjust division. It is four words in Arabic, and they close what 53:21 opened. There the speakers were asked whether the male was for them and the female for Him; here their arrangement is given its name. Tilka, that, points back. Al-Qurtubi fills it in with two words, hadhihi al-qisma, this division. Idhan, then, ties the verdict to the question: if this is how you have shared things out, this is what your sharing is.",
+            "bn": "তিলকা ইযান কিসমাতুন দীযা: তাহলে তো এটা অন্যায় ভাগাভাগি। আরবিতে মাত্র চারটি শব্দ, আর ৫৩:২১ যে কথা শুরু করেছিল, এগুলো তা শেষ করে। সেখানে প্রশ্ন ছিল, পুত্র কি তোমাদের আর কন্যা কি তাঁর? এখানে তাদের সেই বন্দোবস্তের নাম বলে দেওয়া হলো। তিলকা, অর্থাৎ ওটা, পেছনের কথার দিকে আঙুল তোলে। কুরতুবী দুটি শব্দে তা খুলে দেন: হাযিহিল কিসমাহ, এই ভাগাভাগি। আর ইযান, অর্থাৎ তাহলে, রায়কে প্রশ্নের সঙ্গে বেঁধে দেয়: তোমরা যদি এভাবেই ভাগ করে থাকো, তবে তোমাদের ভাগের নাম এই।"
+          },
+          {
+            "en": "Al-Baghawi says Allah spoke these words munkiran 'alayhim, in disapproval of them. At-Tabari does not wait for a new heading: he first explains this verse in the same breath as the one before it, so that question and answer are heard as one address. Who the daughters in the claim were, and how the speakers' own liking became the measure, is told in the reflection on 53:21 and is not repeated here. What follows stays with the answer, and above all with its last word.",
+            "bn": "বাগাভী বলেন, আল্লাহ কথাটি বলেছেন মুনকিরান আলাইহিম, তাদের প্রতি অসন্তোষ জানিয়ে। তাবারী আলাদা শিরোনামের অপেক্ষা করেন না। আগের আয়াতের ব্যাখ্যার সঙ্গে এক টানেই তিনি প্রথমে এ আয়াতটি বুঝিয়ে দেন, ফলে প্রশ্ন আর জবাব একই সম্বোধন হিসেবে কানে আসে। ঐ দাবিতে কন্যা বলতে কাদের বোঝানো হতো, আর বক্তাদের নিজেদের পছন্দ কীভাবে মাপকাঠি হয়ে গেল, সে কথা ৫৩:২১-এর আলোচনায় আছে। এখানে তা আর বলা হচ্ছে না। এ লেখা থাকবে জবাবটির সঙ্গে, সবচেয়ে বেশি তার শেষ শব্দটির সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Belief Described as Sharing Out",
+          "bn": "বিশ্বাসকে বলা হলো ভাগাভাগি"
+        },
+        "p": [
+          {
+            "en": "The noun comes before the judgement: qisma, a division, a sharing out. What these people held was a belief about the unseen, yet the verse speaks of it as something they did, like portions set out by a hand. At-Tabari makes the owners plain by adding a pronoun, qismatukum hadhihi, this division of yours. The Muyassar keeps the verse's order and simply replaces the hard word: tilka idhan qismatun ja'ira. On both glosses the thing judged is the act of dividing.",
+            "bn": "রায়ের আগে আসে বিশেষ্যটি: কিসমাহ, মানে ভাগ, বণ্টন। এই লোকেরা যা ধরে রেখেছিল, তা ছিল অদৃশ্য জগৎ নিয়ে একটি বিশ্বাস। অথচ আয়াত তার কথা বলে তাদের করা একটা কাজ হিসেবে, যেন কেউ নিজের হাতে ভাগ সাজিয়ে রেখেছে। ভাগটা কাদের, তাবারী একটি সর্বনাম জুড়ে তা পরিষ্কার করেন: কিসমাতুকুম হাযিহি, তোমাদের এই ভাগ। মুয়াসসার আয়াতের বিন্যাস ঠিক রেখে শুধু কঠিন শব্দটি বদলে দেয়: তিলকা ইযান কিসমাতুন জাইরাহ। দুই ব্যাখ্যাতেই যার বিচার হচ্ছে, তা হলো ভাগ করার কাজটা।"
+          },
+          {
+            "en": "That matters for how the verse is heard. Diza describes the qisma; it does not describe a son or a daughter. Al-Baghawi, giving the view of Ibn 'Abbas (RA) and Qatada, puts the reason in a short clause: haythu ja'altum li-rabbikum ma takrahuna li-anfusikum, since you assigned to your Lord what you dislike for yourselves. The dislike is theirs, and the injustice is in what they did with it. Nobody else's view of sons and daughters enters the sentence.",
+            "bn": "আয়াতটি কীভাবে শুনব, তার জন্য কথাটা জরুরি। দীযা শব্দটি কিসমাহ বা ভাগের বর্ণনা। এটি ছেলের বর্ণনা নয়, মেয়েরও নয়। ইবন আব্বাস (রাঃ) ও কাতাদার মত হিসেবে বাগাভী কারণটা ছোট একটি বাক্যাংশে বলেন: হাইসু জাআলতুম লি-রাব্বিকুম মা তাকরাহূনা লি-আনফুসিকুম, কারণ যা তোমরা নিজেদের জন্য অপছন্দ করো তা-ই তোমরা রবের জন্য ঠিক করেছ। অপছন্দটা তাদের। আর সেই অপছন্দ নিয়ে তারা যা করেছে, অন্যায়টা সেখানেই। ছেলে আর মেয়ে নিয়ে অন্য কারও ধারণা এ বাক্যে ঢোকেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Crooked, Unjust, Cut Short",
+          "bn": "বাঁকা, অন্যায়, কম করা"
+        },
+        "p": [
+          {
+            "en": "What exactly does diza mean? At-Tabari gathers the early answers and says first how to take them: the people of interpretation said much what he has said, wa in ikhtalafat alfazuhum, even though their wordings differ. Mujahid said 'awja', crooked, and al-Baghawi gives the same word from Mujahid and Muqatil. Qatada said ja'ira, unjust. From Ibn 'Abbas (RA), by way of 'Ikrima, at-Tabari relays a fuller phrase: an unjust division, la haqqa fiha, with no right in it.",
+            "bn": "দীযা শব্দের মানে ঠিক কী? তাবারী প্রথম যুগের উত্তরগুলো এক জায়গায় আনেন, তবে আগে বলে দেন সেগুলো কীভাবে নিতে হবে। তিনি নিজে যা বলেছেন, তাফসীরবিদেরা মোটামুটি তা-ই বলেছেন, ওয়া ইনিখতালাফাত আলফাযুহুম, যদিও তাঁদের শব্দ আলাদা। মুজাহিদ বলেছেন আওজা, বাঁকা। বাগাভীও মুজাহিদ আর মুকাতিল থেকে একই শব্দ আনেন। কাতাদা বলেছেন জাইরাহ, অন্যায়। ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে তাবারী আরেকটু পূর্ণ কথা বর্ণনা করেন: অন্যায় ভাগ, লা হাক্কা ফীহা, যার মধ্যে কোনো হক নেই।"
+          },
+          {
+            "en": "Sufyan said manqusa, made short, with something taken off it. Ibn Zayd said mukhalifa, going against, and added that this is what diza means in the speech of the Arabs. Al-Baghawi brings one more from al-Hasan: ghayr mu'tadila, out of balance. So five pictures stand side by side: a line that bends, a ruling without justice, a portion cut down, a thing set contrary, a weight that will not sit even. The commentaries place them next to one another and strike none of them out.",
+            "bn": "সুফিয়ান বলেছেন মানকূসাহ, কম করা, যা থেকে কিছু কেটে রাখা হয়েছে। ইবন যায়েদ বলেছেন মুখালিফাহ, উল্টো পথে চলা। তিনি যোগ করেন, আরবদের ভাষায় দীযার মানে এটাই। বাগাভী হাসান থেকে আরও একটি আনেন: গাইরু মু'তাদিলাহ, ভারসাম্যহীন। তাহলে পাঁচটি ছবি পাশাপাশি দাঁড়াল। একটা রেখা যা বেঁকে গেছে, একটা ফয়সালা যাতে ইনসাফ নেই, একটা ভাগ যা কেটে ছোট করা, একটা জিনিস যা উল্টো করে বসানো, আর একটা ওজন যা সমান হয় না। তাফসীরগুলো এদের পাশাপাশি রাখে, কোনোটিকে কেটে দেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi's own gloss reads almost like a summary of them, though he names none of these men here. The division is ja'ira 'an al-'adl, kharija 'an as-sawab, ma'ila 'an al-haqq: straying from justice, outside what is correct, leaning away from the truth. Each phrase carries the same small word, 'an, away from. Something straight was there first, and the division departed from it. The glosses differ over how to picture that departure, not over whether there was one.",
+            "bn": "কুরতুবীর নিজের ব্যাখ্যা পড়লে মনে হয় এগুলোরই সারকথা, যদিও এখানে তিনি এঁদের কারও নাম নেন না। ভাগটি জাইরাহ আনিল আদল, খারিজাহ আনিস সাওয়াব, মাইলাহ আনিল হাক্ক: ইনসাফ থেকে সরে যাওয়া, সঠিক পথের বাইরে, হক থেকে হেলে পড়া। তিনটি কথাতেই আছে ছোট্ট একটি শব্দ, আন, মানে কোনো কিছু থেকে দূরে। সোজা একটা কিছু আগেই ছিল, ভাগটা তা থেকে সরে গেছে। সরে যাওয়ার ছবিটা কেমন, ব্যাখ্যাগুলোর পার্থক্য সেখানে। সরে যে গেছে, তা নিয়ে কোনো পার্থক্য নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb for Docking Someone's Due",
+          "bn": "কারও হক কেটে রাখার ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Behind the adjective stands a verb. At-Tabari says the Arabs would say diztuhu haqqahu, or duztuhu, when you had cut a man's right short and held it back from him: naqastahu haqqahu wa mana'tahu. In al-Qurtubi, daza fi al-hukm is to be unjust in a judgement, and al-Akhfash explains daza haqqahu as reducing someone's right and giving him less than it. Al-Kisa'i, quoted there too, gathers the senses together: to wrong, to overstep, to give short and to take away from.",
+            "bn": "বিশেষণটির পেছনে আছে একটি ক্রিয়া। তাবারী বলেন, কারও হক কমিয়ে দিলে আর তা আটকে রাখলে আরবরা বলত দিযতুহু হাক্কাহু, কিংবা দুযতুহু। অর্থ তিনি এভাবে দেন: নাকাসতাহু হাক্কাহু ওয়া মানা'তাহু। কুরতুবীর আলোচনায় দাযা ফিল হুকম মানে ফয়সালায় অন্যায় করা। আর আখফাশ দাযা হাক্কাহু কথাটির ব্যাখ্যা দেন এভাবে: কারও হক কমানো, পাওনার চেয়ে কম দেওয়া। সেখানেই উদ্ধৃত কিসাঈ অর্থগুলো একসঙ্গে জড়ো করেন: জুলুম করা, সীমা ছাড়ানো, কম দেওয়া আর কেটে নেওয়া।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says it in plain English: to act unjustly, or to defraud someone of a right or due. So the word fits a judge who leans, and it fits a hand that pays less than it owes. Nothing those speakers said could take anything away from Allah. The short measure was in their words about Him. They left out what is true of Him before any talk of shares begins, that He has no child at all, and then divided as though He had.",
+            "bn": "মাআরিফুল কুরআনের ইংরেজি ভাষ্যও সোজা কথায় তা-ই বলে: অন্যায় আচরণ করা, কিংবা কাউকে তার হক বা পাওনা থেকে ঠকানো। তাই শব্দটা পক্ষপাতী বিচারকের বেলায় খাটে, আবার যে হাত পাওনার চেয়ে কম দেয় তার বেলায়ও খাটে। ঐ লোকদের কোনো কথাই আল্লাহর কিছু কমাতে পারেনি। কম পড়েছিল তাঁর সম্পর্কে বলা তাদের কথায়। ভাগের প্রসঙ্গ ওঠার আগেই যা সত্য, অর্থাৎ তাঁর কোনো সন্তানই নেই, সেটাই তারা বাদ দিয়েছিল। তারপর এমনভাবে ভাগ করেছে, যেন তাঁর সন্তান আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why It Opens With an I",
+          "bn": "শব্দের শুরুতে ই-কার কেন"
+        },
+        "p": [
+          {
+            "en": "The shape of the word drew the grammarians' attention, because it looks like a noun and does an adjective's work. Al-Baghawi and al-Qurtubi say Arabic has no descriptive word on the pattern fi'la; that pattern is for nouns, and one of their examples is ash-Shi'ra, the star this same surah names in 53:49. So diza is taken as fu'la, like hubla, pregnant, with its opening u changed to i to protect the letter ya. At-Tabari likens it to bid, the plural for white, which was changed in the same way.",
+            "bn": "শব্দটির গড়ন ব্যাকরণবিদদের নজর কেড়েছে। দেখতে এটি বিশেষ্যের মতো, অথচ কাজ করে বিশেষণের। বাগাভী ও কুরতুবী বলেন, আরবিতে ফি'লা ছাঁচে কোনো গুণবাচক শব্দ নেই, ছাঁচটি বিশেষ্যের। তাঁদের একটি উদাহরণ শি'রা, যে তারার নাম এই সূরাতেই আছে, ৫৩:৪৯ আয়াতে। তাই দীযাকে ধরা হয় ফু'লা ছাঁচের শব্দ, যেমন হুবলা, মানে গর্ভবতী। শুরুর উ-কারটি বদলে ই-কার হয়েছে, যাতে ইয়া হরফটি টিকে থাকে। তাবারী এর তুলনা দেন বীদ শব্দের সঙ্গে, যা সাদা অর্থের বহুবচন। সেটিও একইভাবে বদলেছে।"
+          },
+          {
+            "en": "There is a difference in recitation too. Al-Baghawi reports that Ibn Kathir, the reciter and not the later commentator, read it with a hamza, di'za, and the others without. Al-Qurtubi records one explanation that the form with hamza is a verbal noun like dhikra, so that the phrase means qisma dhat zulm, a division with wrong in it, and another that the two are simply two dialects with one meaning. The verdict is the same in either recitation.",
+            "bn": "তিলাওয়াতেও একটি পার্থক্য আছে। বাগাভী জানান, ইবন কাসীর শব্দটি হামযা দিয়ে পড়েছেন, দি'যা। ইনি কারী ইবন কাসীর, পরের যুগের তাফসীরকার নন। অন্যরা পড়েছেন হামযা ছাড়া। কুরতুবী একটি ব্যাখ্যা উল্লেখ করেন যে হামযাওয়ালা রূপটি যিকরার মতো একটি ক্রিয়ামূল, ফলে কথাটার মানে দাঁড়ায় কিসমাতুন যাতু যুলম, জুলুমভরা ভাগ। আরেকটি মত হলো, দুটি একই অর্থের দুই আঞ্চলিক রূপ মাত্র। যেভাবেই পড়া হোক, রায় একই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wrong Already Between Two Creatures",
+          "bn": "দুই সৃষ্টির মধ্যেও যা অন্যায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir weighs the division by bringing it down to the human level. In his Arabic he says that if you had shared out like this with a creature like yourselves, it would have been diza, unjust and void. How then do you divide with your Lord in a way that between two creatures would be jawran wa safahan, injustice and folly? The last word adds to the charge: such a sharing is foolish as well as unfair. The reflection on 53:21 follows this argument further.",
+            "bn": "ইবন কাসীর ভাগটাকে মানুষের স্তরে নামিয়ে এনে ওজন করেন। তাঁর আরবি পাঠে আছে, তোমরা যদি নিজেদের মতোই কোনো সৃষ্টির সঙ্গে এভাবে ভাগ করতে, তবু তা হতো দীযা, অন্যায় ও বাতিল। তাহলে রবের সঙ্গে এমন ভাগ করো কী করে, যা দুই সৃষ্টির মধ্যে হলেও হতো জাওরান ওয়া সাফাহান, অন্যায় ও নির্বুদ্ধিতা? শেষ শব্দটি অভিযোগে নতুন কিছু যোগ করে: এমন ভাগ শুধু অন্যায় নয়, বোকামিও। ৫৩:২১-এর আলোচনায় এ যুক্তি আরও এগিয়েছে।"
+          },
+          {
+            "en": "As-Sa'di's line is short. The division is zalima ja'ira, wrongful and unjust, and it entails tafdil al-'abd al-makhluq 'ala al-khaliq, preferring the created servant over the Creator. His wording moves the eye from the two shares to the two parties. Here are servants who were made, there is their Maker, and in the sharing the servants had put themselves first. Judged by their own measure of what was desirable, they had placed themselves ahead of their Lord.",
+            "bn": "সা'দীর কথাটি ছোট। ভাগটি যালিমাহ জাইরাহ, জুলুম ও অন্যায়, আর এর ফল দাঁড়ায় তাফদীলুল আবদিল মাখলূক আলাল খালিক, সৃষ্ট বান্দাকে স্রষ্টার উপরে স্থান দেওয়া। তাঁর কথায় চোখ সরে আসে দুই ভাগ থেকে দুই পক্ষের দিকে। এক পাশে বান্দা, যাদের সৃষ্টি করা হয়েছে। অন্য পাশে তিনি, যিনি তাদের সৃষ্টি করেছেন। আর ভাগের সময় বান্দারা নিজেদেরই আগে রেখেছে। কোনটা চাওয়ার মতো, তাদের নিজেদের সেই মাপেই তারা নিজেদের বসিয়েছিল রবের আগে।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, says what they had done: they made daughters for Allah, made the angels those daughters, and worshipped them. Then he recites. From 43:16 and 43:17: or has He taken daughters from what He creates and favoured you with sons? From 16:57: and they assign daughters to Allah. And from the verse that comes next here, 53:23: they are nothing but names you have named. He hears these passages as one subject, and the last of them leaves the claim with no ground to stand on.",
+            "bn": "তারা কী করেছিল, তাবারীর বর্ণনায় ইবন যায়েদ তা বলেন: তারা আল্লাহর জন্য কন্যা ঠিক করেছে, ফেরেশতাদের বানিয়েছে সেই কন্যা, তারপর তাদের ইবাদত করেছে। এরপর তিনি তিলাওয়াত করেন। ৪৩:১৬ ও ৪৩:১৭ থেকে: তিনি কি নিজের সৃষ্টি থেকে কন্যা নিয়েছেন, আর তোমাদের জন্য বেছে দিয়েছেন পুত্র? ১৬:৫৭ থেকে: আর তারা আল্লাহর জন্য কন্যা ঠিক করে। আর এখানকার ঠিক পরের আয়াত ৫৩:২৩ থেকে: এগুলো কেবল কিছু নাম, যা তোমরা রেখেছ। আয়াতগুলোকে তিনি একই প্রসঙ্গ হিসেবে শোনেন। শেষেরটির পর দাবিটার পায়ের নিচে আর মাটি থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Child, Son or Daughter",
+          "bn": "সন্তানই নেই, ছেলেও না মেয়েও না"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse condemns something said about Allah, who has no child, neither son nor daughter: He neither begets nor was He begotten (112:3). It is no word on the worth of girls. Had the same people claimed sons for Him, the claim would have been just as false. The verse describes the idolaters of that time and what they said. It licenses nothing against any living person or community, and it gives no one leave to slight a daughter, a sister or a mother.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নিন্দা করে আল্লাহ সম্পর্কে বলা একটি কথার। তাঁর কোনো সন্তান নেই, ছেলেও নয়, মেয়েও নয়: তিনি কাউকে জন্ম দেননি, তাঁকেও জন্ম দেওয়া হয়নি (১১২:৩)। মেয়েদের মর্যাদা নিয়ে এটি কোনো মন্তব্য নয়। ঐ লোকেরা তাঁর জন্য পুত্র দাবি করলেও দাবিটা সমান মিথ্যা হতো। আয়াতটি সেই সময়ের মুশরিকদের আর তাদের কথার বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। মেয়ে, বোন বা মাকে ছোট করার অনুমতিও কাউকে দেয় না।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, and none gives an occasion for its revelation. Two general narrations in Sahih Muslim, not attached to this verse, show how the Prophet ﷺ spoke of daughters. One promises nearness to him on the Day of Resurrection to whoever provides for two girls until they are grown (2631). The other promises protection from the Fire to whoever is given charge of daughters and treats them well (2629). Their wording is in the reflections on 16:58 and 16:59.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদিস জোড়েনি, কোনোটি শানে নুযূলও দেয়নি। তবে সহীহ মুসলিমের দুটি সাধারণ হাদিস দেখায়, নবী ﷺ মেয়েদের কথা কীভাবে বলতেন। হাদিস দুটি এ আয়াতের সঙ্গে যুক্ত নয়। একটিতে আছে, যে দুটি মেয়েকে বড় হওয়া পর্যন্ত ভরণপোষণ করে, কিয়ামতের দিন সে তাঁর কাছাকাছি থাকবে (২৬৩১)। অন্যটিতে আছে, মেয়েদের দায়িত্ব যার উপর আসে আর সে তাদের সঙ্গে ভালো ব্যবহার করে, সে জাহান্নাম থেকে আড়াল পাবে (২৬২৯)। হাদিস দুটির পুরো কথা আছে ১৬:৫৮ ও ১৬:৫৯-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fair Shares Under One Roof",
+          "bn": "এক ছাদের নিচে ন্যায্য ভাগ"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection, not a ruling drawn from the verse. If the word can mean a due cut short, a home is one of the first places to look for it. Whose schooling is paid for without argument, whose illness is taken seriously, whose opinion is asked, whose mistakes are forgiven? The shares Allah has fixed are His to fix; these are the ones left in our hands. When a son and a daughter get different answers only because of a parent's liking, someone's due is being held back.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের ভাবনা, আয়াত থেকে টানা কোনো বিধান নয়। শব্দটির মানে যদি হয় কারও হক কমিয়ে দেওয়া, তবে তা খোঁজার প্রথম জায়গাগুলোর একটি নিজের ঘর। কার পড়ার খরচ বিনা তর্কে দেওয়া হয়? কার অসুখ গুরুত্ব পায়, কার মতামত চাওয়া হয়, কার ভুল মাফ হয়? আল্লাহ যে অংশ ঠিক করে দিয়েছেন, তা ঠিক করার মালিক তিনিই। এগুলো হলো সেই ভাগ, যা আমাদের হাতে ছাড়া আছে। শুধু মা-বাবার পছন্দের কারণে ছেলে আর মেয়ে যখন আলাদা উত্তর পায়, তখন কারও হক আটকে থাকছে।"
+          },
+          {
+            "en": "The verse also shows a way of checking. It took an arrangement its makers were content with and called it by its real name. Many unfair arrangements last because nobody names them; they are simply how things have always been. So take one sharing-out that is in your hands, of money, work, time or praise, and ask what the person who receives less would call it. If the honest word is crooked, short or out of balance, put it straight this week, while it is still yours to put straight.",
+            "bn": "যাচাই করার একটা উপায়ও আয়াতটি দেখিয়ে দেয়। যে বন্দোবস্ত নিয়ে তার নির্মাতারা দিব্যি খুশি ছিল, আয়াত তাকে তার আসল নামে ডেকেছে। বহু অন্যায় ভাগ টিকে থাকে, কারণ কেউ তার নাম বলে না। সবাই ধরে নেয়, এমনই তো হয়ে আসছে। তাই আপনার হাতে থাকা একটা ভাগ বেছে নিন, টাকা, কাজ, সময় বা প্রশংসার। তারপর ভাবুন, যে কম পায় সে এটাকে কী বলত। সৎ উত্তর যদি হয় বাঁকা, কম বা ভারসাম্যহীন, তবে এ সপ্তাহেই তা সোজা করুন, যতদিন সোজা করার সুযোগ আপনার হাতে আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "53:23": {
     "sections": [
       {
