@@ -70123,6 +70123,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Night of Decree is peace to its last moment before dawn; come to it even if you come late, and leave it as someone others are safe with.",
     "lessonBn": "কদরের রাত ভোরের আগের শেষ মুহূর্ত পর্যন্ত শান্তি। দেরি হলেও সে রাতে হাজির হোন, আর বেরিয়ে আসুন এমন মানুষ হয়ে, যার কাছে অন্যরা নিরাপদ।"
+  },
+  "35:32": {
+    "reflectionEn": "An inheritance comes to you before you have done anything for it. That is the word this verse chooses for the Book: We made them heirs to it, those We chose. Then it looks at what the heirs do with what they hold. Some wrong themselves. Some keep to the middle. Some run ahead in good deeds, and even they do so only by Allah's leave. Readers have long differed over how the first of these will end, and the verse names nobody, so this is no list for sorting other people. It is a question for each heir alone. The Book has already reached my hands. What have I let slip, what do I keep up, and what good have I been putting off?",
+    "reflectionBn": "উত্তরাধিকার হাতে আসে কিছু করার আগেই। কিতাবের বেলায় আয়াতটি ঠিক এই শব্দই বেছে নেয়: যাদের আমি বেছে নিয়েছি, তাদের আমি এর ওয়ারিস করেছি। তারপর দেখায়, হাতে পেয়ে ওয়ারিসরা কী করে। কেউ নিজের উপর জুলুম করে। কেউ মাঝামাঝি পথে থাকে। কেউ নেক কাজে সবার আগে ছোটে, তা-ও কেবল আল্লাহর অনুমতিতে। প্রথম দলের শেষ পরিণতি কী, তা নিয়ে আলেমদের মতভেদ বহু পুরোনো। আর আয়াত কারও নাম নেয়নি। তাই অন্য মানুষকে ভাগ করার তালিকা এটা নয়। প্রশ্নটা প্রত্যেক ওয়ারিসের একার কাছে। কিতাব তো আমার হাতে পৌঁছেই গেছে। আমি এর কতটুকু হাতছাড়া করেছি, কতটুকু ধরে রেখেছি, আর কোন নেক কাজটা আজও ফেলে রেখেছি?",
+    "pointsEn": [
+      "If the Qur'an came to me as an inheritance, what have I actually done with my share of it this month?",
+      "Where am I wronging myself in a way that nobody else can see?",
+      "Have I settled in the middle because it is enough, or because it is comfortable?",
+      "Which good deed could I be early for this week, instead of only on time?",
+      "When some good comes easily to me, do I thank Allah for the leave, or admire myself for the speed?"
+    ],
+    "pointsBn": [
+      "কুরআন যদি উত্তরাধিকার হয়ে আমার কাছে এসে থাকে, এ মাসে নিজের অংশটুকু নিয়ে আমি আসলে কী করেছি?",
+      "কোথায় আমি নিজের উপর এমনভাবে জুলুম করছি, যা আর কেউ দেখতে পায় না?",
+      "আমি কি মাঝামাঝিতে থেমে আছি এটুকুই যথেষ্ট বলে, নাকি এখানে আরাম বলে?",
+      "এ সপ্তাহে কোন নেক কাজে শুধু সময়মতো নয়, সময়ের আগেই হাজির হতে পারি?",
+      "কোনো নেক কাজ সহজে হয়ে গেলে আমি কি আল্লাহর দেওয়া তাওফিকের শুকরিয়া করি, নাকি নিজের গতিতে নিজেই মুগ্ধ হই?"
+    ],
+    "lessonEn": "The Book reached you as an inheritance, not a wage. Look honestly at what you do with your share, take a step ahead in good, and thank Allah for the leave to take it.",
+    "lessonBn": "কিতাব আপনার হাতে এসেছে উত্তরাধিকার হয়ে, মজুরি হয়ে নয়। নিজের অংশ নিয়ে কী করছেন, সৎভাবে দেখুন। নেক কাজে এক ধাপ এগোন, আর সেই তাওফিকের জন্য আল্লাহর শুকরিয়া করুন।"
   }
 };
 

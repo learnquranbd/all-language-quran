@@ -2075,6 +2075,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "35:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "Handed On Like an Estate",
+          "bn": "মিরাসের মতো হাতে আসা"
+        },
+        "p": [
+          {
+            "en": "Thumma awrathna l-kitaba: then We made heirs to the Book. The verse before, 35:31, has called what was revealed to the Prophet ﷺ the truth, confirming what came before it. This verse says who receives it next. Ma'arif al-Qur'an joins thumma, then, to the words We revealed there: the Book came first to him, and after that to those who were chosen. That order, it says, may be of rank or of time.",
+            "bn": "সুম্মা আওরাসনাল কিতাবা: তারপর আমি কিতাবের ওয়ারিস করলাম। আগের আয়াত ৩৫:৩১ জানিয়েছে, নবী ﷺ-এর কাছে যা ওহি করা হয়েছে তা-ই সত্য, আর তা আগেরগুলোর সত্যায়ন করে। এ আয়াত বলছে, এরপর তা কাদের হাতে গেল। মাআরিফুল কুরআন সুম্মা অর্থাৎ 'তারপর' শব্দটিকে সেখানকার 'আমি ওহি করেছি' কথার সঙ্গে জোড়ে। কিতাব আগে এসেছে তাঁর কাছে, তারপর বাছাই করা বান্দাদের কাছে। এই আগে-পরে মর্যাদার হতে পারে, সময়েরও হতে পারে।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi explain awrathna simply as We gave, and al-Baghawi traces that to Mujahid: inheritance is a giving. Ma'arif dwells on the picture. An heir receives his share without having done anything to acquire it, and so, it says, the wealth of the Qur'an came to these servants as a gift. The reflection on 40:53 follows the same verb with the Children of Israel.",
+            "bn": "বাগাভী ও কুরতুবী আওরাসনার সোজা অর্থ করেন: আমি দিয়েছি। বাগাভী কথাটা মুজাহিদ পর্যন্ত নিয়ে যান, কারণ মিরাস মানেই দান। মাআরিফুল কুরআন থামে ছবিটার কাছে। ওয়ারিস তার অংশ পায় সেটা অর্জনের জন্য কিছু না করেই। কুরআনের সম্পদও তেমনি এই বান্দাদের কাছে এসেছে উপহার হয়ে। ৪০:৫৩ আয়াতের আলোচনায় এই ক্রিয়াই আছে বনী ইসরাঈলের বেলায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Book They Inherited",
+          "bn": "কোন কিতাবের ওয়ারিস তারা"
+        },
+        "p": [
+          {
+            "en": "Which Book? Al-Baghawi answers that it is the Book named in the verse before, the Qur'an, and al-Muyassar says the same. Ibn Kathir describes the heirs as those who uphold the mighty Book that confirms the Books before it. Al-Qurtubi takes the word to mean the Book's meanings, its knowledge, rulings and beliefs. The Qur'an, he says, holds the meanings of the earlier Books, so giving it to the community of Muhammad ﷺ was like making them heirs to the Book of the nations before.",
+            "bn": "কোন কিতাব? বাগাভীর উত্তর, আগের আয়াতে যে কিতাবের কথা এসেছে সেটাই, অর্থাৎ কুরআন। মুয়াসসারও তা-ই বলে। ইবন কাসীরের ভাষায় ওয়ারিস তারা, যারা মহান সেই কিতাবকে ধরে রাখে, যা আগের কিতাবগুলোর সত্যায়ন করে। কুরতুবীর কাছে কিতাব মানে কিতাবের অর্থ, তার ইলম, বিধান আর আকীদা। তিনি বলেন, আগে নাযিল হওয়া কিতাবগুলোর অর্থ কুরআনের ভেতরে আছে। তাই আল্লাহ যখন মুহাম্মাদ ﷺ-এর উম্মতকে কুরআন দিলেন, তখন যেন আগের জাতিগুলোর কাছে থাকা কিতাবেরও ওয়ারিস বানালেন।"
+          },
+          {
+            "en": "At-Tabari records two early answers. One is the Books sent down before the Qur'an, for which he cites Ibn 'Abbas: they were made heirs to every Book Allah sent down. The other, from Qatada, is the testimony that there is no god but Allah. He prefers the first, then raises an objection: this community recites only its own Book, so how can it be heir to the others? What they inherited, he answers, is faith in the Book: they believe in every earlier Book, and each of those told people to follow the Qur'an when it came. Inheritance, he adds, is something passing from one people to another.",
+            "bn": "তাবারী প্রথম যুগের দুটি উত্তর তুলে ধরেন। একটি হলো কুরআনের আগে নাযিল হওয়া কিতাবগুলো। এর পক্ষে তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: আল্লাহ যত কিতাব নাযিল করেছেন, তাদের সবগুলোর ওয়ারিস করা হয়েছে। অন্যটি কাতাদা থেকে, লা ইলাহা ইল্লাল্লাহ-র সাক্ষ্য। তিনি প্রথমটিকে এগিয়ে রাখেন, আবার আপত্তিটাও নিজেই তোলেন। এই উম্মত তো নিজের কিতাব ছাড়া আর কিছু তিলাওয়াত করে না, তাহলে অন্যগুলোর ওয়ারিস হয় কীভাবে? তাঁর জবাব, মিরাস হয়ে এসেছে কিতাবের উপর ঈমান। আগে নাযিল হওয়া প্রতিটি কিতাব তারা বিশ্বাস করে, আর সেসব কিতাবের প্রতিটিই কুরআন এলে তা মানতে বলেছিল। তিনি যোগ করেন, মিরাস মানে একটি জাতির হাত থেকে আরেক জাতির হাতে যাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Selected, as Prophets Were",
+          "bn": "বাছাইয়ের সেই একই শব্দ"
+        },
+        "p": [
+          {
+            "en": "Alladhina stafayna min 'ibadina: those We chose from Our servants. Al-Qurtubi derives the verb from safw, which is being clear of every trace of cloudiness. Who are they? Several of these commentaries relay from Ibn 'Abbas that they are the community of Muhammad ﷺ, and Ibn Kathir, as-Sa'di and al-Muyassar say so too, while at-Tabari's own words are the believers of his community. Al-Qurtubi also records, without naming who held it, the view that the chosen are the prophets, among whom the Book passed from hand to hand.",
+            "bn": "আল্লাযীনাস তাফাইনা মিন ইবাদিনা: আমার বান্দাদের মধ্যে যাদের আমি বেছে নিয়েছি। কুরতুবী ক্রিয়াটিকে নেন সাফও থেকে, মানে ঘোলাটে ভাবের সব ছোঁয়া থেকে মুক্ত থাকা। তারা কারা? ইবন আব্বাস (রাঃ) থেকে এখানকার কয়েকটি তাফসীরে এসেছে, তারা মুহাম্মাদ ﷺ-এর উম্মত। ইবন কাসীর, সা'দী ও মুয়াসসারও তা-ই বলেন। তাবারীর নিজের কথায় তারা এই উম্মতের মুমিনরা। কুরতুবী আরেকটি মতও আনেন, কার মত তা না বলে: বাছাই করা বান্দা হলেন নবীগণ, যাঁদের মধ্যে কিতাব হাতবদল হয়ে এসেছে।"
+          },
+          {
+            "en": "Ma'arif notices that this verb is used of angels and prophets in 22:75 and 3:33, and reads it here as a great honour, though of a lower degree. For most commentators, it says, the chosen are this community, its scholars directly and others through them. Ibn Kathir too calls the scholars the most fortunate in this blessing, and brings in Abu ad-Darda's hadith that they are the heirs of the prophets, who left knowledge and not coins. Abu Dawud records it (3641). It does not mention this verse; its wording, with at-Tirmidhi's caution about its chain, is in the reflection on 27:15.",
+            "bn": "মাআরিফুল কুরআন খেয়াল করে, কুরআনে এই একই ক্রিয়া এসেছে ফেরেশতা ও নবীদের বেলায়, ২২:৭৫ ও ৩:৩৩ আয়াতে। তাই এখানে একে সে বড় সম্মান হিসেবে পড়ে, তবে স্তর তাঁদের চেয়ে নিচে। তার কথায়, অধিকাংশ তাফসীরকারের কাছে বাছাই করা বান্দা হলো এই উম্মত: আলিমরা সরাসরি, বাকিরা তাঁদের মাধ্যমে। ইবন কাসীরও বলেন, এ নিয়ামতে আলিমরাই সবচেয়ে ভাগ্যবান। তিনি আবুদ দারদা (রাঃ)-এর সেই হাদীসটি আনেন যে আলিমরা নবীদের ওয়ারিস, আর নবীদের রেখে যাওয়া সম্পদ ইলম, মুদ্রা নয়। আবু দাউদ এটি বর্ণনা করেছেন (৩৬৪১)। হাদীসটিতে এ আয়াতের উল্লেখ নেই। এর পুরো ভাষ্য আর সনদ নিয়ে তিরমিযীর সতর্কতা আছে ২৭:১৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Behind, Between and Ahead",
+          "bn": "পেছনে, মাঝে আর সামনে"
+        },
+        "p": [
+          {
+            "en": "Then the heirs are sorted. Zalimun li-nafsihi, he who wrongs himself: Ibn Kathir explains him as careless about some obligations and guilty of some forbidden things. Muqtasid, he who keeps to the middle, fulfils what is required and leaves what is forbidden, yet at times drops what is recommended and does what is disliked. Sabiqun bi-l-khayrat, he who is foremost in good deeds, does the required and the recommended, and leaves the forbidden, the disliked and even some of what is allowed. As-Sa'di draws much the same lines, and specifies that the first man's sins are short of disbelief.",
+            "bn": "এবার ওয়ারিসদের ভাগ। যালিমুল লিনাফসিহি, যে নিজের উপর জুলুম করে: ইবন কাসীরের ব্যাখ্যায় সে কিছু ওয়াজিব কাজে অবহেলা করে, কিছু হারামও করে ফেলে। মুকতাসিদ, যে মাঝামাঝি থাকে: সে ওয়াজিব আদায় করে, হারাম ছাড়ে, তবে কখনো কিছু মুস্তাহাব বাদ দেয় আর কিছু মাকরূহ করে বসে। সাবিকুম বিল খাইরাত, যে নেক কাজে অগ্রগামী: সে ওয়াজিব-মুস্তাহাব দুটোই করে, আর ছাড়ে হারাম, মাকরূহ, এমনকি কিছু মুবাহও। সা'দীর আঁকা রেখাও প্রায় এমনই। তিনি স্পষ্ট করে দেন, প্রথম জনের গুনাহ কুফরের নিচের স্তরের।"
+          },
+          {
+            "en": "At-Tabari measures them by effort. The first wrongs himself by committing sins. The second does not go to the utmost in obeying his Lord, so his work stays moderate. The third stands out, having passed even those who strive. Al-Qurtubi relays from Muhammad ibn Yazid that the middle man gives this world its due and the next world its due. The reflection on 31:32 weighs whether the same word, muqtasid, can also be a reproach.",
+            "bn": "তাবারী মাপেন চেষ্টা দিয়ে। প্রথমজন গুনাহ করে নিজের উপর জুলুম করে। দ্বিতীয়জন রবের আনুগত্যে চূড়ান্ত চেষ্টায় যায় না, তাই তার আমল থাকে মাঝারি। তৃতীয়জন সবার চোখে পড়ে, পরিশ্রমীদেরও সে ছাড়িয়ে গেছে। মাঝের জন সম্পর্কে কুরতুবী মুহাম্মাদ ইবন ইয়াযীদের কথা আনেন: সে দুনিয়াকে দেয় দুনিয়ার হক, আখিরাতকে আখিরাতের হক। মুকতাসিদ শব্দটি আবার এসেছে ৩১:৩২ আয়াতে। মাঝামাঝি থাকা তিরস্কারও হতে পারে কি না, সে বিচার আছে সেখানকার আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di then shows what the first man still holds. To inherit the Book, he says, is to inherit its knowledge and its practice, to study its words and draw out its meanings. Each of the three has a portion of that inheritance, even the man who wrongs himself, because the root of faith he carries, with what he has of its knowledge and its deeds, is itself part of what he was given. Their ranks differ, yet he counts every kind among the chosen heirs.",
+            "bn": "এরপর সা'দী দেখান, প্রথমজনের হাতেও কী রয়ে গেছে। তাঁর মতে কিতাবের ওয়ারিস হওয়া মানে তার ইলম ও আমলের ওয়ারিস হওয়া, তার শব্দ অধ্যয়ন করা, তার অর্থ বের করে আনা। তিনজনের প্রত্যেকেরই এই মিরাসে ভাগ আছে, নিজের উপর যে জুলুম করে তারও। কারণ তার ভেতরে ঈমানের যে মূলটুকু আছে, ঈমানের যে ইলম ও আমল আছে, সেটাও এই মিরাসেরই অংশ। তাদের মর্যাদা আলাদা। তবু সা'দী তিন দলকেই এই কিতাবের বাছাই করা ওয়ারিসদের মধ্যে গোনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Do All of Them Enter?",
+          "bn": "তিন দলই কি ঢুকবে?"
+        },
+        "p": [
+          {
+            "en": "Here the commentators part, as the early generations did. Al-Qurtubi opens by calling the verse difficult: it says We chose, then finds among the chosen a man who wrongs himself. On the first reading all three kinds reach Paradise. At-Tabari relays it from Ibn 'Abbas, for whom the first is forgiven, the second has an easy reckoning and the third enters without any, and from Ka'b, Abu Ishaq as-Sabi'i and Muhammad ibn al-Hanafiyya. Al-Qurtubi names 'Umar, 'Uthman, Abu ad-Darda', Ibn Mas'ud, 'Uqba ibn 'Amr and 'A'isha, takes the first as a man of minor sins, and calls this view the soundest, if Allah wills.",
+            "bn": "এখানে এসে তাফসীরকারদের পথ আলাদা হয়, যেমন আলাদা হয়েছিল প্রথম যুগের মানুষদেরও। কুরতুবী শুরুতেই আয়াতটিকে কঠিন বলেন: আল্লাহ বললেন 'আমি বেছে নিয়েছি', তারপর বাছাই করাদের মধ্যেই পাওয়া গেল নিজের উপর জুলুমকারীকে। প্রথম মতে তিনটি দলই জান্নাতে পৌঁছাবে। তাবারী এটি আনেন ইবন আব্বাস (রাঃ) থেকে। তাঁর কথায় প্রথমজন মাফ পাবে, দ্বিতীয়জনের হিসাব হবে সহজ, তৃতীয়জন ঢুকবে বিনা হিসাবে। একই মত আসে কা'ব, আবু ইসহাক সাবীঈ ও মুহাম্মাদ ইবনুল হানাফিয়্যা থেকে। কুরতুবী নাম নেন উমর, উসমান, আবুদ দারদা, ইবন মাসউদ, উকবা ইবন আমর ও আয়িশা (রাঃ)-এর। তিনি প্রথমজনকে ধরেন সগীরা গুনাহ করা মানুষ হিসেবে, আর ইনশাআল্লাহ বলে এ মতকেই সবচেয়ে সঠিক বলেন।"
+          },
+          {
+            "en": "On the second reading two kinds are saved and the first is not. At-Tabari relays it from 'Abdullah and 'Ikrima. Al-Hasan and Qatada took the first to be the hypocrite, as did Zayd ibn Aslam in Ibn Kathir, and Mujahid placed him with the companions of the left. Al-Qurtubi adds ad-Dahhak and al-Farra' to this side. Another report from Ibn 'Abbas, in al-Qurtubi and Ibn Kathir, says the disbeliever. On this view, Ibn Kathir notes, he is not one of the chosen heirs. Several of them matched the verse with the three groups of al-Waqi'ah (56:8 and 56:10). The they of 35:33, al-Qurtubi explains, are then the middling and foremost.",
+            "bn": "দ্বিতীয় মতে দুটি দল মুক্তি পায়, প্রথমটি পায় না। তাবারী এটি আনেন আবদুল্লাহ (রাঃ) ও ইকরিমা থেকে। হাসান ও কাতাদার কাছে প্রথমজন মুনাফিক, ইবন কাসীরে যায়দ ইবন আসলামেরও একই কথা, আর মুজাহিদ তাকে বলেন বাম দিকের দলের লোক। কুরতুবী এ পক্ষে যোগ করেন দাহহাক ও ফাররার নাম। ইবন আব্বাস (রাঃ) থেকে আরেকটি বর্ণনা আছে কুরতুবী ও ইবন কাসীরে, সেখানে সে কাফির। ইবন কাসীর জানান, এ মতে সে বাছাই করা ওয়ারিসদের একজনই নয়। তাঁদের কয়েকজন আয়াতটিকে মিলিয়েছেন সূরা ওয়াকিআর তিনটি দলের সঙ্গে (৫৬:৮ ও ৫৬:১০)। কুরতুবী বুঝিয়ে দেন, এ মত ধরলে ৩৫:৩৩ আয়াতের জান্নাতে যারা ঢুকবে, তারা কেবল মাঝামাঝি আর অগ্রগামী দল।"
+          },
+          {
+            "en": "Al-Qurtubi relays a third from an-Nahhas, held by a group given to reasoning. The first has committed major sins, the second has not earned Paradise by an excess of good deeds over bad, and the promise in 35:33 is for the foremost alone, since a pronoun best refers to what stands nearest it. Al-Baghawi says the well-known view, held by most people of knowledge, is that all three are believers. Ibn Kathir calls it correct that the first belongs to this community. None of the three is chosen here.",
+            "bn": "কুরতুবী নাহহাস থেকে তৃতীয় একটি মতও আনেন, যা যুক্তি দিয়ে বিচার করা একদল আলেমের। তাঁদের কাছে প্রথমজন কবীরা গুনাহ করেছে। দ্বিতীয়জনের নেকি গুনাহকে এতটা ছাড়ায়নি যে তা দিয়ে সে জান্নাতের হকদার হবে। আর ৩৫:৩৩ আয়াতের ওয়াদা কেবল অগ্রগামীদের, কারণ সর্বনাম সবচেয়ে কাছের শব্দের দিকে ফেরাই বেশি মানানসই। বাগাভী বলেন, প্রসিদ্ধ মত হলো তিনটি দলই মুমিন, আর অধিকাংশ আলেম এ মতেই আছেন। ইবন কাসীরের কাছে সঠিক কথা, প্রথমজন এই উম্মতেরই লোক। তিনটির কোনোটিই এখানে বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Looks One Verse Ahead",
+          "bn": "তাবারীর দলিল পরের আয়াতে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then gives his own preference. In his view the meaning fits a person of sins that fall short of hypocrisy and idolatry better than it fits a hypocrite or a disbeliever. His evidence is what follows: straight after the three, Allah says, gardens of 'adn, which they will enter, and so includes all three kinds in the entering. If someone says that they means only the middling and the foremost, at-Tabari asks what proof he has, from a report or from reason.",
+            "bn": "এরপর তাবারী নিজের পছন্দের মতটি বলেন। তাঁর কাছে আয়াতের অর্থ মুনাফিক বা কাফিরের চেয়ে সেই মানুষের সঙ্গেই বেশি মেলে, যার গুনাহ নিফাক ও শিরকের নিচের স্তরের। তাঁর দলিল পরের কথাটুকু। তিন দলের ঠিক পরেই আল্লাহ বলেন, আদনের জান্নাত, তারা তাতে প্রবেশ করবে। এভাবে তিনটি দলকেই তিনি প্রবেশের ভেতরে রাখেন। কেউ যদি বলে 'তারা' মানে কেবল মাঝামাঝি আর অগ্রগামী দল, তাবারী জানতে চান তার প্রমাণ কী, কোনো বর্ণনা নাকি কোনো যুক্তি।"
+          },
+          {
+            "en": "Then he takes up a harder objection: if nobody among the three enters the Fire, what warning is left for the people of faith? The verse, he replies, does not say that they will not enter the Fire. It says that they will enter the gardens. It is possible, he says, that he who wronged himself enters them after Allah has punished him for his sins, by the Fire or by whatever punishment He wills. So his reading gives hope for the end of the road, and nobody an assurance about what may come before it.",
+            "bn": "এরপর তিনি আরও কঠিন এক আপত্তি ধরেন। তিনটি দলের কেউই যদি আগুনে না যায়, তাহলে ঈমানদারদের জন্য সতর্কবাণী আর কী রইল? তাঁর জবাব, তারা আগুনে ঢুকবে না, এ কথা আয়াতে নেই। আছে শুধু এটুকু যে তারা জান্নাতে ঢুকবে। তিনি বলেন, এমনও হতে পারে যে নিজের উপর যে জুলুম করেছে, আল্লাহ আগে তাকে তার গুনাহের শাস্তি দেবেন, আগুন দিয়ে বা অন্য যে শাস্তি তিনি চান তা দিয়ে, তারপর সে জান্নাতে যাবে। তাবারীর এ পাঠ তাই পথের শেষ নিয়ে আশা দেয়, কিন্তু তার আগে কী আসতে পারে, সে ব্যাপারে কাউকে নিশ্চিন্ত করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Named, Not Leaned On",
+          "bn": "বর্ণনাগুলো কতটুকু ভার নেয়"
+        },
+        "p": [
+          {
+            "en": "Several reports ascribed to the Prophet ﷺ speak of these three kinds. When his argument from the Book is done, at-Tabari brings two of them, saying himself that the chains of such reports are open to question. At-Tirmidhi records one, from Abu Sa'id al-Khudri (3225), grades it hasan gharib and says he knows it only by this route, which runs through two unnamed men. Others are relayed from Abu ad-Darda', 'Umar, Usama ibn Zayd and 'Awf ibn Malik, and the commentaries name no compiler who graded them. All are mentioned here without their content, and nothing is built on them.",
+            "bn": "এই তিনটি দল নিয়ে নবী ﷺ-এর নামে কয়েকটি বর্ণনা আছে। কিতাব থেকে নিজের দলিল শেষ করে তাবারী এর দুটি আনেন, আর নিজেই বলেন যে এমন বর্ণনাগুলোর সনদ নিয়ে কথা আছে। এর একটি, আবু সাঈদ খুদরী (রাঃ)-এর বর্ণনা, তিরমিযীও এনেছেন (৩২২৫)। তিনি একে হাসান গারীব বলেন, আর জানান এই একটি সূত্র ছাড়া তিনি এটি জানেন না। সূত্রটিতে দুজন বর্ণনাকারীর নাম নেই। অন্যগুলো এসেছে আবুদ দারদা, উমর, উসামা ইবন যায়দ ও আওফ ইবন মালিক (রাঃ) থেকে, আর সেগুলোর মান বলে দিয়েছেন এমন কোনো সংকলকের নাম তাফসীরগুলো নেয় না। সবগুলোই এখানে বিষয়বস্তু ছাড়া শুধু উল্লেখ করা হলো, আর এগুলোর উপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "In al-Baghawi and Ibn Kathir, 'Uqba ibn Suhban asks 'A'isha about this verse and gets her own answer. All of them are in Paradise, she says: the foremost were those who passed away in the time of the Prophet ﷺ, the middling were his Companions who followed in that track until they joined them, and the man who wronged himself was like her and her listeners. Ibn Kathir explains this as humility, for she is among the greatest of the foremost.",
+            "bn": "বাগাভী ও ইবন কাসীরে আছে, উকবা ইবন সুহবান আয়িশা (রাঃ)-কে এ আয়াত নিয়ে জিজ্ঞেস করেন, আর তিনি নিজের জবাব দেন। তিনি বলেন, তারা সবাই জান্নাতে। অগ্রগামী তারা, যারা নবী ﷺ-এর যুগেই চলে গেছেন। মাঝামাঝি তাঁর সেই সাহাবিরা, যারা ওই পথ ধরে চলে শেষে তাঁদের সঙ্গে মিলেছেন। আর নিজের উপর জুলুমকারী? সে তাঁর নিজের মতো, আর তাঁর শ্রোতাদের মতো। ইবন কাসীর বলেন, এ ছিল তাঁর বিনয়, কারণ তিনি অগ্রগামীদের মধ্যেও সবচেয়ে বড়দের একজন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By Leave, Then the Favour",
+          "bn": "অনুমতি, তারপর মহা অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "Only the third kind carries the words bi-idhni llah, by Allah's leave. As-Sa'di says they belong to the foremost, so that he is not deceived by his own work: he got ahead only through Allah's enabling and help, and his proper business is to give thanks for it. At-Tabari explains the leave as Allah's granting him success in it, and al-Baghawi as Allah's command and will.",
+            "bn": "আল্লাহর অনুমতিতে, বিইযনিল্লাহ, কথাটা এসেছে কেবল তৃতীয় দলের সঙ্গে। সা'দী বলেন, কথাটা অগ্রগামীর দিকেই ফেরে, যাতে সে নিজের আমল দেখে ধোঁকায় না পড়ে। সে এগিয়েছে শুধু আল্লাহর তাওফিক আর সাহায্যে, তাই তার আসল কাজ এর শুকরিয়া আদায় করা। তাবারীর ব্যাখ্যায় এই অনুমতি মানে আল্লাহর দেওয়া তাওফিক, আর বাগাভীর ব্যাখ্যায় আল্লাহর আদেশ ও ইচ্ছা।"
+          },
+          {
+            "en": "Dhalika huwa l-fadlu l-kabir: that is the great favour. What is that? For al-Baghawi, al-Qurtubi and as-Sa'di it is the giving of the Book, beside which, as-Sa'di says, every other blessing is as nothing. Al-Muyassar joins the giving of the Book to the choosing of this community. Al-Qurtubi also relays, without a name, that it is the choosing, made with knowledge of their faults. At-Tabari differs: the great favour is that the foremost outran the others by Allah's leave, and was raised by it above the middling and the man who wronged himself.",
+            "bn": "যালিকা হুওয়াল ফাদলুল কাবীর: এটাই মহা অনুগ্রহ। কোনটা? বাগাভী, কুরতুবী ও সা'দীর কাছে তা কিতাব দেওয়া। সা'দী বলেন, এর পাশে বাকি সব নিয়ামত যেন কিছুই না। মুয়াসসার কিতাব দেওয়ার সঙ্গে জোড়ে এই উম্মতকে বেছে নেওয়াও। কার মত তা না বলে কুরতুবী আরেকটি কথা আনেন: এটা সেই বাছাই, যা হয়েছে তাদের দোষত্রুটি জেনেই। তাবারীর মত আলাদা। তাঁর কাছে মহা অনুগ্রহ হলো, অগ্রগামী জন আল্লাহর অনুমতিতে অন্যদের ছাড়িয়ে গেছে, আর এর মাধ্যমেই সে মাঝামাঝি জন ও নিজের উপর জুলুমকারীর উপরে উঠেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Last Comes First",
+          "bn": "পেছনের জন কেন আগে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gathers answers to why he who wrongs himself is named first. Some say that order implies no honour, as 59:20 names the people of the Fire before the people of Paradise. Others say he comes first so that he does not despair of Allah's mercy, and the foremost last so that he does not admire his own work. Al-Baghawi quotes Abu Bakr al-Warraq, who sees stages in a servant's life: disobedience and heedlessness, then repentance, then nearness.",
+            "bn": "নিজের উপর জুলুমকারীর নাম আগে কেন? কুরতুবী কয়েকটি জবাব জড়ো করেন। কেউ বলেন, আগে নাম আসা মানেই সম্মান নয়, যেমন ৫৯:২০ আয়াতে জাহান্নামিদের কথা জান্নাতিদের আগে এসেছে। কেউ বলেন, সে আগে এসেছে যাতে আল্লাহর রহমত থেকে নিরাশ না হয়, আর অগ্রগামী শেষে এসেছে যাতে নিজের আমলে মুগ্ধ না হয়। বাগাভী আবু বকর ওয়াররাকের কথা আনেন, যিনি এতে দেখেন বান্দার জীবনের ধাপ: নাফরমানি ও গাফলত, তারপর তওবা, তারপর নৈকট্য।"
+          },
+          {
+            "en": "The verse names three kinds and no person. None of the readings above, the severe ones included, licenses a verdict on any living Muslim or on any group, and who belongs where is Allah's to know. What it leaves with its reader is an inheritance already in hand and a plain question: where could I go ahead, if He gives leave? The words of praise spoken on arrival are heard in 35:34.",
+            "bn": "আয়াতটি তিনটি দলের নাম নেয়, কোনো ব্যক্তির নয়। উপরের কোনো মতই, কঠিন মতগুলোও, জীবিত কোনো মুসলিম বা কোনো দলের ব্যাপারে রায় দেওয়ার অনুমতি দেয় না। কে কোন দলের, তা আল্লাহই জানেন। পাঠকের হাতে আয়াত রেখে যায় এমন এক মিরাস, যা এরই মধ্যে তার কাছে পৌঁছে গেছে, আর একটি সোজা প্রশ্ন: তিনি অনুমতি দিলে আমি কোথায় এগিয়ে যেতে পারি? পৌঁছানোর পর যে প্রশংসা মুখে আসবে, তা শোনা যায় ৩৫:৩৪ আয়াতে।"
+          }
+        ]
+      }
+    ]
+  },
   "35:33": {
     "sections": [
       {
