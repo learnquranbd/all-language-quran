@@ -9772,8 +9772,8 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "ইবন কাসীর অংশটির সোজা ব্যাখ্যা দেন: সেদিন আল্লাহর অনুমতি ছাড়া কেউ কথা বলবে না। পাশে তিনি দুটি আয়াত রাখেন। ৭৮:৩৮ বলে, তারা কথা বলবে না, তবে পরম দয়ালু যাকে অনুমতি দেবেন আর যে সঠিক কথা বলবে, সে ছাড়া। ২০:১০৮ বলে, পরম দয়ালুর সামনে সব কণ্ঠ নিচু হয়ে যাবে, মৃদু শব্দ ছাড়া আর কিছুই আপনি শুনবেন না। সা'দী পরিধি আরও বাড়ান: নবীরা আর সম্মানিত ফেরেশতারাও তাঁর অনুমতি ছাড়া সুপারিশ করবেন না।"
           },
           {
-            "en": "Ibn Kathir then cites, from the two Sahihs, a line of the long hadith of intercession. Al-Bukhari's wording (806), from Abu Hurayrah (RA), places it where the bridge is laid across Hell: no one will speak that Day except the messengers, and the speech of the messengers that Day will be, O Allah, keep safe, keep safe. Those given leave to speak use it to ask for safety. The hadith is long and concerns the whole Day; Ibn Kathir brings this one line of it here.",
-            "bn": "এরপর ইবন কাসীর দুই সহীহ গ্রন্থ থেকে শাফাআতের দীর্ঘ হাদীসের একটি বাক্য আনেন। বুখারীর (৮০৬) বর্ণনায়, আবু হুরায়রা (রাঃ) থেকে, কথাটি এসেছে জাহান্নামের উপর পুল স্থাপনের প্রসঙ্গে: সেদিন রাসূলগণ ছাড়া কেউ কথা বলবে না, আর সেদিন রাসূলদের কথা হবে: হে আল্লাহ, নিরাপদ রাখো, নিরাপদ রাখো। যাঁরা কথা বলার অনুমতি পাবেন, তাঁরাও সে অনুমতি খরচ করবেন নিরাপত্তা চেয়ে। হাদীসটি দীর্ঘ, পুরো দিনের বিবরণ তাতে। ইবন কাসীর এখানে শুধু এই বাক্যটি এনেছেন।"
+            "en": "Ibn Kathir then cites, from the two Sahihs, a line of the long hadith of intercession. Al-Bukhari (806) records the hadith from Abu Hurayrah (RA), and the line comes where the bridge is laid across Hell. In gist, only the messengers speak then, and what they say is a plea to Allah for safety. The line itself is quoted in the reflection on 78:38. Those given leave to speak use it to ask for safety. The hadith is long and concerns the whole Day; Ibn Kathir brings this one line of it here.",
+            "bn": "এরপর ইবন কাসীর দুই সহীহ গ্রন্থ থেকে শাফাআতের দীর্ঘ হাদীসের একটি বাক্য আনেন। বুখারী (৮০৬) হাদীসটি আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, আর বাক্যটি এসেছে জাহান্নামের উপর পুল স্থাপনের প্রসঙ্গে। সারকথা এই: তখন কথা বলবেন কেবল রাসূলগণ, আর তাঁদের কথা হবে আল্লাহর কাছে নিরাপত্তার আকুতি। বাক্যটি উদ্ধৃত আছে ৭৮:৩৮ আয়াতের আলোচনায়। যাঁরা কথা বলার অনুমতি পাবেন, তাঁরাও সে অনুমতি খরচ করবেন নিরাপত্তা চেয়ে। হাদীসটি দীর্ঘ, পুরো দিনের বিবরণ তাতে। ইবন কাসীর এখানে শুধু এই বাক্যটি এনেছেন।"
           },
           {
             "en": "What exactly is withheld? Al-Qurtubi records three answers. One reads an implied word, on it: no soul speaks on that Day except with the good speech that is permitted, because they are compelled to leave off what is ugly. Another says no one speaks with an argument or an intercession except by His leave. A third says there is a time in the standing during which they are barred from speech, except by His leave. The third already points at the difficulty the next section takes up.",
@@ -9816,15 +9816,15 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "দুটি শব্দের অর্থ দুই দিক থেকে বলা হয়েছে। কুরতুবী বলেন, শাকিয়্য সে, যার নামে দুর্ভাগ্য লেখা হয়েছে, আর সাঈদ সে, যার নামে সৌভাগ্য লেখা হয়েছে। প্রমাণ হিসেবে তিনি কবি লাবীদের একটি পঙক্তি আনেন: তাদের কেউ সৌভাগ্যবান, নিজের ভাগ বুঝে নেয়, আর কেউ হতভাগা, যৎসামান্য জীবিকাতেই তুষ্ট। বাগাভীর ভাষায়: একজন, যার জন্য দুর্ভাগ্য আগেই নির্ধারিত হয়ে গেছে, আর একজন, যার জন্য সৌভাগ্য আগেই নির্ধারিত হয়ে গেছে।"
           },
           {
-            "en": "The other side describes the two by what they did and what they meet. Al-Muyassar: wretched, deserving the punishment; happy, favoured with bliss. As-Sa'di: the wretched are those who disbelieved in Allah, belied His messengers and disobeyed His command, and the happy are the believers who are mindful of Him. The first pair of glosses looks at what was written; the second at deeds and where they end. The two reports in the next sections are where the question between them was actually asked.",
-            "bn": "অন্য দিকটি দুই দলকে চেনায় তাদের কাজ আর পরিণাম দিয়ে। মুয়াসসার বলে: হতভাগা মানে যে শাস্তির উপযুক্ত, আর সৌভাগ্যবান মানে যাকে অনুগ্রহ করে নিয়ামত দেওয়া হয়েছে। সা'দী বলেন: হতভাগা তারা, যারা আল্লাহকে অস্বীকার করেছে, তাঁর রাসূলদের মিথ্যা বলেছে আর তাঁর হুকুম অমান্য করেছে। আর সৌভাগ্যবান হলো মুত্তাকী মুমিনরা। প্রথম দুটি ব্যাখ্যার চোখ লেখা তাকদীরের দিকে, পরের দুটির চোখ আমল আর তার পরিণতির দিকে। এ দুইয়ের মাঝের প্রশ্নটি সত্যিই একদিন করা হয়েছিল, তা আছে পরের দুই অংশের বর্ণনায়।"
+            "en": "The other side describes the two by what they did and what they meet. Al-Muyassar: wretched, deserving the punishment; happy, favoured with bliss. As-Sa'di: the wretched are those who disbelieved in Allah, belied His messengers and disobeyed His command, and the happy are the believers who are mindful of Him. The first pair of glosses looks at what was written; the second at deeds and where they end. The question that lies between them was once put to the Prophet ﷺ at a funeral, in a report taken up further on.",
+            "bn": "অন্য দিকটি দুই দলকে চেনায় তাদের কাজ আর পরিণাম দিয়ে। মুয়াসসার বলে: হতভাগা মানে যে শাস্তির উপযুক্ত, আর সৌভাগ্যবান মানে যাকে অনুগ্রহ করে নিয়ামত দেওয়া হয়েছে। সা'দী বলেন: হতভাগা তারা, যারা আল্লাহকে অস্বীকার করেছে, তাঁর রাসূলদের মিথ্যা বলেছে আর তাঁর হুকুম অমান্য করেছে। আর সৌভাগ্যবান হলো মুত্তাকী মুমিনরা। প্রথম দুটি ব্যাখ্যার চোখ লেখা তাকদীরের দিকে, পরের দুটির চোখ আমল আর তার পরিণতির দিকে। এ দুইয়ের মাঝের প্রশ্নটি একবার এক জানাযায় নবী ﷺ-কেই করা হয়েছিল। সে বর্ণনা আসছে সামনে।"
           }
         ]
       },
       {
         "h": {
-          "en": "A Question as It Came Down",
-          "bn": "আয়াত নামতেই এক প্রশ্ন"
+          "en": "What Is Written and What We Do",
+          "bn": "যা লেখা আছে, যা আমরা করি"
         },
         "p": [
           {
@@ -9864,8 +9864,8 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "The verse names two outcomes and no person. It licenses no one to call any living person, family or community wretched on its strength, and no one to call himself safe. Both reports keep what is written with Allah and hand the listener only the deed. The commentators consulted describe the wretched by unbelief and disobedience and the happy by faith and mindfulness. Read that way, the two words are a measure for the reader's own deeds, not a label to fix on another person.",
-            "bn": "আয়াতটি দুটি পরিণামের নাম বলে, কোনো মানুষের নাম বলে না। এর জোরে কোনো জীবিত মানুষ, পরিবার বা সম্প্রদায়কে হতভাগা বলার অনুমতি কেউ পায় না। নিজেকে নিরাপদ ঘোষণা করার অনুমতিও কেউ পায় না। দুই বর্ণনাতেই যা লেখা আছে তা আল্লাহর কাছে, শ্রোতার হাতে দেওয়া হয়েছে শুধু আমল। যেসব তাফসীর দেখা হয়েছে, সেগুলো হতভাগাদের চেনায় কুফর আর নাফরমানি দিয়ে, সৌভাগ্যবানদের চেনায় ঈমান আর তাকওয়া দিয়ে। এভাবে পড়লে শব্দ দুটি নিজের আমল মাপার মানদণ্ড, অন্য কারও গায়ে সেঁটে দেওয়ার তকমা নয়।"
+            "en": "The verse names two outcomes and no person. It licenses no one to call any living person, family or community wretched on its strength, and no one to call himself safe. The report from the funeral leaves what is written with Allah and hands the listener only the deed. Among the commentaries read here, as-Sa'di describes the wretched by unbelief and disobedience and the happy by faith and mindfulness. Read that way, the two words are a measure for the reader's own deeds, not a label to fix on another person.",
+            "bn": "আয়াতটি দুটি পরিণামের নাম বলে, কোনো মানুষের নাম বলে না। এর জোরে কোনো জীবিত মানুষ, পরিবার বা সম্প্রদায়কে হতভাগা বলার অনুমতি কেউ পায় না। নিজেকে নিরাপদ ঘোষণা করার অনুমতিও কেউ পায় না। জানাযার সেই বর্ণনায় যা লেখা আছে তা আল্লাহর কাছেই থাকে, শ্রোতার হাতে দেওয়া হয় শুধু আমল। এখানে পড়া তাফসীরগুলোর মধ্যে সা'দী হতভাগাদের চেনান কুফর আর নাফরমানি দিয়ে, সৌভাগ্যবানদের চেনান ঈমান আর তাকওয়া দিয়ে। এভাবে পড়লে শব্দ দুটি নিজের আমল মাপার মানদণ্ড, অন্য কারও গায়ে সেঁটে দেওয়ার তকমা নয়।"
           },
           {
             "en": "The first half carries its own lesson. Here speech is free: a person can argue, excuse and embellish at will. There, every soul waits for leave, and even the messengers ask only for safety. One habit follows. Before a sharp reply, a clever excuse or a word said only to win, ask whether you would want leave to say it on that Day. And when the thought that everything is written makes the next prayer feel pointless, answer it with the word given at the funeral: act.",
@@ -9880,8 +9880,8 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "The verse is not a supplication, and no source consulted attaches a du'a to it; what follows is composed from its words and is not a transmitted du'a. O Allah, on the Day no soul speaks except by Your leave, give us leave to speak the truth, and make us among the happy. Ease us to the deeds of the people of happiness while there is still time. Questions to carry away: which of my words today would I want repeated there? Have I ever used what is written as a reason to stop? Whose end have I presumed to know?",
-            "bn": "আয়াতটি কোনো দোয়া নয়, আর দেখা কোনো উৎস এর সঙ্গে দোয়া যুক্ত করেনি। নিচের কথাগুলো এর শব্দ থেকে সাজানো, বর্ণিত দোয়া নয়। হে আল্লাহ, যেদিন তোমার অনুমতি ছাড়া কেউ কথা বলবে না, সেদিন আমাদের সত্য বলার অনুমতি দিও, আর আমাদের সৌভাগ্যবানদের দলে রেখো। সময় থাকতেই আমাদের জন্য সৌভাগ্যবানদের আমল সহজ করে দাও। সঙ্গে নেওয়ার কিছু প্রশ্ন: আজকের কোন কথাগুলো আমি সেখানে আবার শুনতে চাইব? লেখা আছে বলে কখনো কি আমল থামিয়ে দিয়েছি? কার পরিণাম আমি জেনে ফেলেছি বলে ধরে নিয়েছি?"
+            "en": "The verse is not a supplication, and none of the commentaries read here attaches a du'a to it; what follows is composed from its words and is not a transmitted du'a. O Allah, on the Day no soul speaks except by Your leave, give us leave to speak the truth, and make us among the happy. Ease us to the deeds of the people of happiness while there is still time. Questions to carry away: which of my words today would I want repeated there? Have I ever used what is written as a reason to stop? Whose end have I presumed to know?",
+            "bn": "আয়াতটি কোনো দোয়া নয়, আর এখানে পড়া তাফসীরগুলোর কোনোটিই এর সঙ্গে দোয়া যুক্ত করেনি। নিচের কথাগুলো এর শব্দ থেকে সাজানো, বর্ণিত দোয়া নয়। হে আল্লাহ, যেদিন তোমার অনুমতি ছাড়া কেউ কথা বলবে না, সেদিন আমাদের সত্য বলার অনুমতি দিও, আর আমাদের সৌভাগ্যবানদের দলে রেখো। সময় থাকতেই আমাদের জন্য সৌভাগ্যবানদের আমল সহজ করে দাও। সঙ্গে নেওয়ার কিছু প্রশ্ন: আজকের কোন কথাগুলো আমি সেখানে আবার শুনতে চাইব? লেখা আছে বলে কখনো কি আমল থামিয়ে দিয়েছি? কার পরিণাম আমি জেনে ফেলেছি বলে ধরে নিয়েছি?"
           }
         ]
       }
