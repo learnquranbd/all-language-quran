@@ -2523,6 +2523,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Questions, Eight Words",
+          "bn": "আট শব্দে দুই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Am ta'muruhum ahlamuhum bi-hadha, am hum qawmun taghun: or do their minds command them to this, or are they a people who overstep? The verse is eight Arabic words long and holds two questions, each opening with am, or. They belong to the run that begins at 52:30, where the deniers are quoted calling the Prophet ﷺ a poet whose end they would wait for. 52:31 gave him his reply. Now the talk leaves their words and asks where the words came from.",
+            "bn": "আম তা'মুরুহুম আহলামুহুম বিহাযা, আম হুম কাওমুন তাগূন: নাকি তাদের বুদ্ধি তাদের এ কথার হুকুম দেয়, নাকি তারা এক সীমালঙ্ঘনকারী দল? আরবিতে আয়াতটিতে শব্দ আছে আটটি। তার ভেতরে দুটি প্রশ্ন, দুটিরই শুরু 'আম' দিয়ে, মানে নাকি। প্রশ্নের এই সারি শুরু হয়েছে ৫২:৩০ থেকে। সেখানে অস্বীকারকারীদের কথা তুলে ধরা হয়েছে: তিনি একজন কবি, তাঁর শেষ দেখার জন্য তারা অপেক্ষায় আছে। ৫২:৩১ নবী ﷺ-কে জবাব শিখিয়ে দিয়েছে। এবার আলোচনা তাদের কথা ছেড়ে জানতে চায়, কথাগুলো এল কোথা থেকে।"
+          },
+          {
+            "en": "52:29 has already said that he is neither a soothsayer nor a madman, and 52:33 will ask whether they say he made it up. Those verses weigh what was said. This verse weighs the speakers. It names two possible sources for their talk, minds that gave the order or a habit of crossing limits, and most of the commentators consulted here say outright which was at work. Where they differ is over two small words, this and or.",
+            "bn": "৫২:২৯ আগেই বলে দিয়েছে, তিনি গণকও নন, পাগলও নন। আর ৫২:৩৩ জিজ্ঞেস করবে, তারা কি বলে তিনি এটা বানিয়েছেন? ওই আয়াতগুলো কথাকে ওজন করে, এ আয়াত ওজন করে বক্তাদের। তাদের কথার দুটি সম্ভাব্য উৎস এখানে বলা হয়েছে: হয় বুদ্ধি হুকুম দিয়েছে, নয়তো সীমা পেরোনোর অভ্যাস। কোনটা আসলে কাজ করছিল, এখানে দেখা তাফসীরকারদের বেশির ভাগই তা সরাসরি বলে দেন। তাঁদের পার্থক্য ছোট দুটি শব্দ নিয়ে: 'এ কথা' আর 'নাকি'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tribe Known for Good Sense",
+          "bn": "বুদ্ধির জন্য যাদের সুনাম"
+        },
+        "p": [
+          {
+            "en": "Why ask about minds at all? Al-Baghawi gives the background in one sentence. The great men of Quraysh, 'uzama' Quraysh, used to be described as people of ahlam and 'uqul, good sense and reason. So Allah disparaged their minds, he says, when these did not let them tell truth from falsehood. The question takes hold of the very thing they were admired for. It would have little edge if it were put to people nobody thought clever.",
+            "bn": "বুদ্ধির কথা উঠল কেন? বাগাভী একটি বাক্যে পেছনের কথাটা বলে দেন। কুরাইশের বড় বড় লোকদের, উযামাউ কুরাইশ, আহলাম আর উকূলের অধিকারী বলা হতো, মানে বিবেচনা আর বুদ্ধির লোক। কিন্তু সেই বুদ্ধি যখন তাদের সত্য আর মিথ্যা আলাদা করে চেনাতে পারল না, আল্লাহ তখন তাদের বুদ্ধিকেই তুচ্ছ করে দেখালেন। যে গুণের জন্য লোকে তাদের বাহবা দিত, প্রশ্নটা ঠিক সেখানেই হাত দেয়। যাদের কেউ বুদ্ধিমান ভাবে না, তাদের এ প্রশ্ন করলে তাতে তেমন ধার থাকত না।"
+          },
+          {
+            "en": "At-Tabari carries a similar remark, with its chain, from Ibn Zayd. In the days before Islam they were counted as people of good sense, ahl al-ahlam, so Allah asked: do their minds command them to this, to worship idols that are dumb and deaf and to leave the worship of Allah? Then he draws a line between two uses of a mind. Their good sense was for their worldly life, he says, and their reason was not at work in their religion, so it did not benefit them.",
+            "bn": "তাবারী সনদসহ ইবন যায়দ থেকে কাছাকাছি একটি কথা আনেন। জাহিলি যুগে তাদের আহলুল আহলাম, অর্থাৎ বিবেচক লোক বলে গণ্য করা হতো। তাই আল্লাহ জিজ্ঞেস করলেন, বোবা আর বধির মূর্তির পূজা করতে, আল্লাহর ইবাদত ছেড়ে দিতে কি তাদের বুদ্ধিই তাদের হুকুম দেয়? এরপর তিনি বুদ্ধির দুটি ব্যবহারের মাঝখানে একটা দাগ টেনে দেন। তাদের বিবেচনা ছিল দুনিয়ার জন্য, দ্বীনের ব্যাপারে তাদের বুদ্ধি কাজে লাগেনি। তাই সে বুদ্ধি তাদের কোনো উপকারও করেনি।"
+          },
+          {
+            "en": "Al-Qurtubi adds a short exchange, for which he gives no chain and no source. 'Amr ibn al-'As (RA) was asked: how is it that your people did not believe, when Allah has described them as having reason? He answered that those were minds Allah had schemed against. Al-Qurtubi explains the phrase at once: He did not accompany them with tawfiq, His help towards what is right. On this telling a good mind is a gift that still needs another gift beside it.",
+            "bn": "কুরতুবী ছোট একটি কথোপকথন যোগ করেন। এর কোনো সনদ বা উৎস তিনি দেননি। আমর ইবনুল আস (রাঃ)-কে জিজ্ঞেস করা হয়েছিল, আপনার কওমের কী হলো যে তারা ঈমান আনল না, অথচ আল্লাহ তাদের বুদ্ধিমান বলে বর্ণনা করেছেন? তিনি জবাব দেন, ওগুলো এমন বুদ্ধি, আল্লাহ যেগুলোর বিরুদ্ধে কৌশল করেছেন। কুরতুবী সঙ্গে সঙ্গে কথাটা বুঝিয়ে দেন: আল্লাহ সেই বুদ্ধির সঙ্গে তাওফীক দেননি, মানে সঠিক পথে চলার সাহায্য দেননি। এ বর্ণনা ধরলে ভালো বুদ্ধি একটা নিয়ামত, তবে তার পাশে আরেকটা নিয়ামতও লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Minds and Dreams",
+          "bn": "আহলাম: বুদ্ধি, আবার স্বপ্নও"
+        },
+        "p": [
+          {
+            "en": "The word for minds here is ahlam. Ibn Kathir, al-Qurtubi and al-Baghawi gloss it with 'uqul, powers of reason, and at-Tabari sets the two words side by side, ahlamuhum wa-'uquluhum. The same form appears in two other verses with another sense. In 12:44 and in 21:5 it stands in the phrase adghathu ahlam, a jumble of dreams, and in 21:5 that is a label the deniers threw at the revelation. The commentators consulted here do not link these verses; the echo is simply there in the words.",
+            "bn": "এখানে বুদ্ধির জন্য যে শব্দটি এসেছে, তা আহলাম। ইবন কাসীর, কুরতুবী আর বাগাভী এর অর্থ করেন উকূল, বোধবুদ্ধি। তাবারী দুটি শব্দ পাশাপাশি বসান: আহলামুহুম ওয়া উকূলুহুম। শব্দটির এই রূপ আরও দুটি আয়াতে আছে, তবে অন্য অর্থে। ১২:৪৪ আর ২১:৫ আয়াতে কথাটা আদগাসু আহলাম, এলোমেলো স্বপ্ন। ২১:৫ আয়াতে সেটা ছিল ওহীর গায়ে অস্বীকারকারীদের সেঁটে দেওয়া একটা নাম। এখানে দেখা তাফসীরগুলো আয়াতগুলোকে একসঙ্গে জোড়েনি। শব্দের প্রতিধ্বনিটা কেবল পাঠের মধ্যেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word This Covers",
+          "bn": "'এ কথা' বলতে কোন কথা"
+        },
+        "p": [
+          {
+            "en": "Bi-hadha, to this. The verse does not say what this is, and the commentators fill it in from different sides. At-Tabari ties it to the charge quoted in 52:30: do their minds command these polytheists to say of Muhammad ﷺ that he is a poet, and that what he brought is poetry? Al-Qurtubi is broader, bi-l-kadhib 'alayka, to lying about you. As-Sa'di takes in both the denial and the talk: this denial of you, and the things they said, did these come from their minds?",
+            "bn": "বিহাযা, এ কথার। 'এ কথা' বলতে কী, আয়াত তা খুলে বলেনি। তাফসীরকারেরা একেকজন একেক দিক থেকে সেটা পূরণ করেন। তাবারী একে জোড়েন ৫২:৩০ আয়াতের অপবাদের সঙ্গে: মুহাম্মাদ ﷺ একজন কবি, আর তিনি যা এনেছেন তা কবিতা, এ কথা বলতে কি এই মুশরিকদের বুদ্ধিই তাদের হুকুম দেয়? কুরতুবীর অর্থ আরেকটু চওড়া: বিল কাযিবি আলাইকা, তোমার নামে মিথ্যা বলা। সা'দী অস্বীকার আর কথাবার্তা দুটোই ধরেন: তোমাকে এই অস্বীকার করা, আর যা যা তারা বলেছে, এসব কি তাদের বুদ্ধি থেকে বেরিয়েছে?"
+          },
+          {
+            "en": "Ibn Kathir adds something the others do not attach to this word. For him this is the false things they say about you, which they know within themselves to be lies. On his reading the mind was not missing. It knew, and it was overruled. Ibn Zayd, quoted above, points elsewhere: for him this is the worship of deaf and dumb idols in place of Allah.",
+            "bn": "ইবন কাসীর এমন একটা কথা যোগ করেন, যা এই শব্দের সঙ্গে অন্যরা জোড়েননি। তাঁর কাছে 'এ কথা' মানে তোমার সম্পর্কে তাদের সেই বাতিল কথাগুলো, যেগুলো মিথ্যা বলে তারা মনে মনে জানে। তাঁর পাঠে বুদ্ধি অনুপস্থিত ছিল না। বুদ্ধি জানত, কিন্তু তার কথা টেকেনি। উপরে যে ইবন যায়দের কথা এসেছে, তিনি দেখান অন্য দিকে: আল্লাহকে ছেড়ে বধির আর বোবা মূর্তির পূজা।"
+          },
+          {
+            "en": "The sources do not set these readings up as rivals. At-Tabari gives his own and then brings Ibn Zayd's words as an example of others who, he says, spoke in much the same way. What joins them is the verb. Ta'muruhum, command them, treats the mind as something that gives orders. The question is then simple to put and hard to answer: what kind of mind, looking at this man and at what he recited, would have issued such an order?",
+            "bn": "তাফসীরে এ পাঠগুলোকে একটাকে আরেকটার প্রতিপক্ষ বানানো হয়নি। তাবারী আগে নিজের ব্যাখ্যা দেন, তারপর ইবন যায়দের কথা আনেন এই বলে যে অন্যরাও প্রায় এমনই বলেছেন। সবগুলোকে এক সুতোয় গাঁথে ক্রিয়াটি। তা'মুরুহুম, তাদের হুকুম দেয়। এখানে বুদ্ধি যেন এমন কেউ, যে আদেশ করে। তখন প্রশ্নটা করা সহজ, জবাব দেওয়া কঠিন: এই মানুষটিকে দেখে, তাঁর তিলাওয়াত শুনে কোন ধরনের বুদ্ধি এমন হুকুম দিতে পারে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Labels That Cancel Each Other",
+          "bn": "যে তকমাগুলো পরস্পরকে কাটে"
+        },
+        "p": [
+          {
+            "en": "The Muyassar presses the question with an argument. It calls what they said al-qawl al-mutanaqid, a self-contradicting statement, and gives the reason: the traits of soothsaying, poetry and madness cannot come together at one time. Put the charges of 52:29 and 52:30 in a row and the point is plain. A poem is shaped with care, while a madman, in the Muyassar's own gloss on 52:29, does not understand what he says. No sound mind would order all three labels for one man.",
+            "bn": "মুয়াসসার প্রশ্নটাকে আরও চেপে ধরে একটা যুক্তি দিয়ে। তাদের কথাকে সে বলে আল কাওলুল মুতানাকিদ, যে কথা নিজেই নিজেকে কাটে। কারণটাও জানায়: গণকগিরি, কবিত্ব আর পাগলামি, এ গুণগুলো একই সময়ে এক জায়গায় জমা হতে পারে না। ৫২:২৯ আর ৫২:৩০ আয়াতের অপবাদগুলো পাশাপাশি রাখলেই তা চোখে পড়ে। কবিতা গড়তে হয় যত্ন করে। আর ৫২:২৯ আয়াতে মুয়াসসারেরই ব্যাখ্যায় পাগল সে, যে নিজের কথা নিজেই বোঝে না। কোনো সুস্থ বুদ্ধি একজন মানুষের জন্য এই তিনটি তকমার হুকুম দেবে না।"
+          },
+          {
+            "en": "The Qur'an elsewhere quotes them joining two of these in one breath. In 37:36 they ask whether they should leave their gods for a mad poet, sha'irin majnun. No commentary consulted for our verse cites it; it is added here because it shows the mixture in their own words. The reflection on 21:5 follows the same drift through another list: dreams, invention, poetry.",
+            "bn": "কুরআন অন্য জায়গায় দেখায়, তারা এর দুটি তকমা একই নিঃশ্বাসে জুড়ে দিচ্ছে। ৩৭:৩৬ আয়াতে তারা বলে, এক পাগল কবির জন্য, শাইরিন মাজনূন, আমরা কি আমাদের উপাস্যদের ছেড়ে দেব? আমাদের আয়াতের জন্য দেখা কোনো তাফসীরে এর উল্লেখ নেই। এখানে আনা হলো, কারণ মিশেলটা তাদের নিজেদের মুখেই ধরা পড়ে। ২১:৫ আয়াতের আলোচনায় এই এলোমেলো ভাবটাই দেখানো আছে আরেকটা তালিকা ধরে: স্বপ্ন, বানানো কথা, কবিতা।"
+          },
+          {
+            "en": "As-Sa'di turns the charge round. What wretched minds, he says: minds that made the most complete of creation in reason out to be a madman, and the truest truth out to be a lie. Even the mad, he adds, would be held clear of minds like these. His scorn is for able people who misjudged out of wrongdoing and excess. It is no comment on anyone living with an illness of the mind, and nobody should borrow it for that.",
+            "bn": "সা'দী অপবাদটাকেই উল্টো দিকে ঘুরিয়ে দেন। তিনি বলেন, কী নিকৃষ্ট সেই বুদ্ধি! সৃষ্টির মধ্যে যাঁর বুদ্ধি সবচেয়ে পূর্ণ, তাঁকে তা বানাল পাগল। আর সবচেয়ে সত্য কথাকে বানাল মিথ্যা। তিনি আরও বলেন, এমন বুদ্ধির দায় থেকে পাগলদেরও মুক্ত রাখা হয়। তাঁর এই তিরস্কার সেই সক্ষম লোকদের জন্য, যারা জুলুম আর সীমালঙ্ঘনের টানে ভুল রায় দিয়েছে। মানসিক অসুস্থতা নিয়ে যাঁরা বেঁচে আছেন, এটা তাঁদের নিয়ে কোনো মন্তব্য নয়। সে কাজে এ কথা ধার করাও কারও উচিত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or, or Rather?",
+          "bn": "নাকি, না বরং?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records the view that am here carries the sense of bal: no, rather. Most of the commentators hear that turn in the second half. At-Tabari paraphrases: their minds do not command them to that; rather, they are a people who overstep. He supports it from Mujahid through two chains, and Mujahid's whole comment is the change of one word: bal hum qawmun taghun. Al-Baghawi and the Muyassar put bal here as well, and Ibn Kathir has wa-lakin, but they are.",
+            "bn": "কুরতুবী একটি মত লিখে রাখেন, এখানে আম এসেছে বাল অর্থে, মানে না, বরং। বেশির ভাগ তাফসীরকার আয়াতের দ্বিতীয় অংশে এই মোড়টাই শোনেন। তাবারীর ভাষায়: তাদের বুদ্ধি তাদের এ হুকুম দেয় না, বরং তারা এক সীমালঙ্ঘনকারী দল। এর পক্ষে তিনি মুজাহিদের কথা আনেন দুটি সনদে। মুজাহিদের পুরো মন্তব্য হলো একটি শব্দের বদল: বাল হুম কাওমুন তাগূন। বাগাভী আর মুয়াসসারও এখানে বাল বসান। ইবন কাসীর লেখেন ওয়ালাকিন, কিন্তু তারা।"
+          },
+          {
+            "en": "Another view moves the turn to the first half. At-Tabari reports that a scholar of Arabic speech from Basra took am ta'muruhum as bal ta'muruhum: rather, their minds do command them. Heard that way, the words are a statement and not a question. The Muyassar joins both, opening with bal and keeping the question: rather, do the minds of these deniers command them to this?",
+            "bn": "আরেকটি মত মোড়টাকে নিয়ে যায় প্রথম অংশে। তাবারী জানান, বসরার একজন আরবি ভাষাবিদ আম তা'মুরুহুম কথাটাকে ধরতেন বাল তা'মুরুহুম: বরং তাদের বুদ্ধিই তাদের হুকুম দেয়। এভাবে শুনলে কথাটা আর প্রশ্ন থাকে না, বিবৃতি হয়ে যায়। মুয়াসসার দুটোকে মিলিয়ে দেয়। শুরু করে বাল দিয়ে, আবার প্রশ্নটাও রাখে: বরং এই অস্বীকারকারীদের বুদ্ধি কি তাদের এ কথার হুকুম দেয়?"
+          },
+          {
+            "en": "Al-Qurtubi keeps both possibilities. First he leaves the or in place: or did they overstep without reason, bi-ghayri 'uqul? Then, with it was said, he gives the other: rather, they disbelieved out of excess, even though the truth had become clear to them. As-Sa'di holds the question open to the end and then answers it. Or was it their wrongdoing and excess that carried them to this? Wa-huwa al-waqi', he says: that is what happened.",
+            "bn": "কুরতুবী দুটি সম্ভাবনাই রেখে দেন। প্রথমে 'নাকি' অর্থটা বহাল রাখেন: নাকি তারা কোনো বুদ্ধি ছাড়াই, বিগাইরি উকূল, সীমা ছাড়িয়েছে? তারপর 'বলা হয়েছে' বলে অন্যটা দেন: বরং সত্য তাদের সামনে স্পষ্ট হওয়ার পরও তারা সীমালঙ্ঘনের বশে কুফরি করেছে। সা'দী প্রশ্নটা শেষ পর্যন্ত খোলা রাখেন, তারপর নিজেই জবাব দেন। নাকি তাদের জুলুম আর সীমালঙ্ঘনই তাদের এদিকে ঠেলেছে? ওয়া হুয়াল ওয়াকি', তিনি বলেন: আসলে এটাই ঘটেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Excess Has No Stopping Point",
+          "bn": "সীমা ছাড়ালে থামার জায়গা নেই"
+        },
+        "p": [
+          {
+            "en": "Taghun, those who overstep, comes from the same root as tughyan, excess. At-Tabari describes it by what was crossed: they overstepped against their Lord, going beyond what He had permitted and the faith He had commanded, into disbelief in Him. Ibn Kathir calls them astray and stubborn, dullal mu'anidun, and adds the sentence that ties the two halves of the verse together: this is what carries them to what they have said about you.",
+            "bn": "তাগূন মানে যারা সীমা ছাড়ায়। শব্দটি তুগইয়ান, অর্থাৎ সীমালঙ্ঘনের একই ধাতু থেকে এসেছে। কোন সীমা ছাড়ানো হলো, তাবারী তা দিয়েই একে বোঝান: তারা তাদের রবের বিরুদ্ধে সীমা ছাড়িয়েছে। তিনি যেটুকুর অনুমতি দিয়েছিলেন আর যে ঈমানের আদেশ দিয়েছিলেন, তা পেরিয়ে তারা তাঁকে অস্বীকার করায় গিয়ে পৌঁছেছে। ইবন কাসীর তাদের বলেন দুল্লাল মুআনিদূন, পথহারা ও জেদি। তারপর এমন একটা বাক্য যোগ করেন, যা আয়াতের দুই অংশকে বেঁধে দেয়: এটাই তাদের দিয়ে তোমার সম্পর্কে ওসব কথা বলায়।"
+          },
+          {
+            "en": "As-Sa'di explains why such a state can produce any sentence at all. Tughyan, he writes, has no limit at which it stops, so no word or deed should seem strange from one who has passed the bound. That also explains how the labels could contradict each other. Reason would have had to choose between them; excess does not need to. The same closing words, qawmun taghun, stand in one other verse, 51:53, and the reflection there follows them through the earlier nations.",
+            "bn": "এ অবস্থা থেকে যে কোনো কথাই বেরোতে পারে কেন, সা'দী তা বুঝিয়ে দেন। তিনি লেখেন, তুগইয়ানের এমন কোনো সীমা নেই, যেখানে গিয়ে সে থামবে। তাই যে সীমা পেরিয়ে গেছে, তার কোনো কথা বা কাজেই অবাক হওয়ার কিছু নেই। তকমাগুলো পরস্পরকে কাটে কীভাবে, তাও এতে বোঝা যায়। বুদ্ধি হলে তাকে একটা বেছে নিতে হতো। সীমালঙ্ঘনের সেই দায় নেই। আয়াতের শেষের এই দুটি শব্দ, কাওমুন তাগূন, এভাবে আছে আর একটি আয়াতে, ৫১:৫৩। সেখানকার আলোচনায় আগের জাতিগুলোর সূত্রে কথাটা ধরা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Test of Anyone's Intelligence",
+          "bn": "কারও মেধা মাপার আয়াত নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of particular people, these polytheists in at-Tabari's words and the great men of Quraysh in al-Baghawi's, and of what they said about the Prophet ﷺ. It licenses nothing against any living person or community. It does not say that people outside our faith are unintelligent; by these accounts, the men it describes were known for good sense. Nor is it a line to throw at a relative or a fellow believer, as though disagreeing with us proved a lack of reason.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নির্দিষ্ট কিছু লোকের কথা বলে, তাবারীর ভাষায় এই মুশরিকরা, বাগাভীর ভাষায় কুরাইশের বড় বড় লোক। আর বলে নবী ﷺ সম্পর্কে তারা কী বলেছিল, সে কথা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আমাদের দ্বীনের বাইরের মানুষ বুদ্ধিহীন, এমন কথাও আয়াতে নেই। এসব বর্ণনা অনুযায়ী, যাদের কথা এখানে বলা হয়েছে, বিবেচক বলেই তো তাদের সুনাম ছিল। আবার কোনো আত্মীয় বা মুমিন ভাইয়ের দিকে ছুড়ে মারার বাক্যও এটা নয়, যেন আমাদের সঙ্গে একমত না হওয়াটাই বুদ্ধি না থাকার প্রমাণ।"
+          },
+          {
+            "en": "On the hadith side, al-Qurtubi relays a report about reason raised to the Prophet ﷺ, in two wordings, the second from Ibn 'Umar (RA), and says that at-Tirmidhi al-Hakim recorded it with his chain. He gives no grading, so it is only mentioned here and nothing is built on it. None of the other commentaries consulted attaches a narration to this verse, and none names an occasion for its coming down. It is read here from its own words and its place in the surah.",
+            "bn": "হাদিসের দিক থেকে কুরতুবী বুদ্ধির প্রসঙ্গে নবী ﷺ-এর নামে একটি বর্ণনা আনেন, দুই রকম শব্দে। দ্বিতীয়টি ইবন উমর (রাঃ) থেকে। তিনি জানান, তিরমিযী আল হাকীম নিজের সনদে এটি বর্ণনা করেছেন। বর্ণনাটির মান কী, কুরতুবী তা বলেননি। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কোনো কথা দাঁড় করানো হয়নি। এখানে দেখা অন্য কোনো তাফসীর এ আয়াতের সঙ্গে কোনো বর্ণনা জোড়েনি, নাজিল হওয়ার কোনো উপলক্ষও বলেনি। আয়াতটি তাই পড়া হয়েছে তার নিজের শব্দ আর সূরায় তার জায়গা ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Gives the Orders?",
+          "bn": "হুকুমটা কে দেয়?"
+        },
+        "p": [
+          {
+            "en": "Taken inward, the verse is a useful question to carry. When I refuse something I can usually produce reasons, and they may be well made. The verse asks what stands behind them: did my mind command this, or did something else decide and leave the mind to find the words? Ibn Kathir's gloss suggests one test. If part of me knows that what I am saying is untrue, my reason is not the one speaking. The Muyassar suggests another. If my reasons cancel each other out, perhaps none of them was the real one.",
+            "bn": "আয়াতটিকে নিজের দিকে ফেরালে সঙ্গে রাখার মতো একটা প্রশ্ন পাওয়া যায়। কোনো কিছু ফিরিয়ে দিলে আমি সাধারণত কারণও দেখাতে পারি, সেগুলো শুনতে বেশ ভালোও লাগে। আয়াত জানতে চায়, তার পেছনে কে? হুকুমটা কি আমার বুদ্ধির, নাকি সিদ্ধান্ত নিয়েছে অন্য কিছু, আর বুদ্ধির ভাগে পড়েছে শুধু কথা খোঁজার কাজ? ইবন কাসীরের ব্যাখ্যা থেকে একটা পরীক্ষা পাওয়া যায়। যা বলছি তা সত্যি নয়, মনের একটা অংশ যদি এটা জানে, তবে কথাটা আমার বুদ্ধি বলছে না। মুয়াসসার থেকে পাওয়া যায় আরেকটা। আমার কারণগুলো যদি একটা আরেকটাকে কেটে দেয়, তবে হয়তো কোনোটাই আসল কারণ ছিল না।"
+          },
+          {
+            "en": "Ibn Zayd's remark reaches anyone who is trusted for good judgement. A person can plan a budget, run an office and read people well, and never bring the same care to the question of what they worship and why. Good sense is needed there most of all, so sit with a page of the Qur'an as carefully as with a contract. Then ask for what those minds went without, in al-Qurtubi's explanation: tawfiq, Allah's help towards what is right.",
+            "bn": "বিচারবুদ্ধির জন্য মানুষ যাঁর উপর ভরসা করে, ইবন যায়দের কথাটা তাঁর গায়েও এসে লাগে। একজন মানুষ সংসারের হিসাব কষতে পারেন, অফিস চালাতে পারেন, লোক চিনতেও পারেন। কিন্তু কার ইবাদত করছেন, কেন করছেন, সে প্রশ্নে হয়তো কখনো ততটা মন দেননি। অথচ বিবেচনা সবচেয়ে বেশি দরকার সেখানেই। একটা চুক্তিপত্র যতটা মন দিয়ে পড়েন, কুরআনের একটা পাতা নিয়েও ততটা মন দিয়ে বসুন। তারপর সেই জিনিসটা চান, কুরতুবীর ব্যাখ্যায় যা ওই বুদ্ধিগুলোর সঙ্গে ছিল না: তাওফীক, সঠিক পথে চলার জন্য আল্লাহর সাহায্য।"
+          }
+        ]
+      }
+    ]
+  },
   "52:33-34": {
     "sections": [
       {

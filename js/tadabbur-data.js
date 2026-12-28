@@ -68603,6 +68603,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your worth is a gift Allah placed in clay, not something the clay earned: honour it in yourself and in everyone, and when His command comes, obey without delay.",
     "lessonBn": "আপনার মর্যাদা মাটির অর্জন নয়, মাটিতে রাখা আল্লাহর দান। নিজের মধ্যে ও সবার মধ্যে একে সম্মান করুন, আর তাঁর হুকুম এলে দেরি না করে মেনে নিন।"
+  },
+  "52:32": {
+    "reflectionEn": "The leaders of Makkah were known for their good sense. Yet of one man they said soothsayer, poet and madman, as though all three could live in the same person. So the verse asks a quiet question about them. Is it their minds that order them to say this, or are they people who will not stop at any line? It does not call them slow, and that is what makes it uncomfortable. A sharp mind can run a trade and a household and still be handed a conclusion and told to defend it. Pride decides; the mind is sent to find the words. When I push something true away, who gave the command: what I understood, or what I did not want to give up?",
+    "reflectionBn": "মক্কার নেতাদের সুনাম ছিল বুদ্ধি-বিবেচনার জন্য। অথচ একজন মানুষকে তারা একসঙ্গে গণক, কবি আর পাগল বলে বসল, যেন তিনটাই একজনের মধ্যে থাকতে পারে। আয়াতটি তাই তাদের নিয়ে শান্ত গলায় একটা প্রশ্ন তোলে। এ কথা বলতে কি তাদের বুদ্ধিই তাদের হুকুম দিচ্ছে, নাকি তারা এমন লোক, যারা কোনো সীমাতেই থামে না? আয়াত তাদের বোকা বলেনি, আর অস্বস্তিটা সেখানেই। ধারালো বুদ্ধি ব্যবসা চালাতে পারে, সংসার সামলাতে পারে। তারপরও তার হাতে একটা তৈরি সিদ্ধান্ত ধরিয়ে দিয়ে বলা যায়, এবার এর পক্ষে কথা সাজাও। সিদ্ধান্ত নেয় অহংকার, বুদ্ধিকে পাঠানো হয় শুধু কথা খুঁজতে। আমি যখন কোনো সত্যকে দূরে ঠেলি, হুকুমটা তখন কে দেয়? আমি যা বুঝেছি সেটা, নাকি যা ছাড়তে মন চায়নি সেটা?",
+    "pointsEn": [
+      "What did I last refuse with very good arguments, and what was I protecting while I made them?",
+      "Have I ever given two reasons for the same refusal that could not both be true?",
+      "Where am I trusted for my judgement, and do I bring the same care to what Allah asks of me?",
+      "Have I repeated something about a person that part of me already knew was unfair?",
+      "Which line did I once plan never to cross, and how did I come to be on the other side of it?"
+    ],
+    "pointsBn": [
+      "শেষ কোন জিনিসটা আমি খুব ভালো ভালো যুক্তি দিয়ে ফিরিয়ে দিয়েছি? যুক্তি সাজানোর সময় আসলে কী আগলে রাখছিলাম?",
+      "একই জিনিস না মানার জন্য আমি কি কখনো এমন দুটি কারণ দেখিয়েছি, যে দুটি একসঙ্গে সত্যি হতে পারে না?",
+      "কোন কোন কাজে মানুষ আমার বিচারবুদ্ধির উপর ভরসা করে? আল্লাহ আমার কাছে যা চান, সেখানে কি আমি ততটাই যত্ন নিয়ে ভাবি?",
+      "কারও সম্পর্কে আমি কি এমন কথা ছড়িয়েছি, যা অন্যায্য বলে মনের একটা কোণ আগেই জানত?",
+      "কোন সীমাটা কখনো পার হব না বলে ঠিক করেছিলাম? আজ আমি তার ওপারে এলাম কীভাবে?"
+    ],
+    "lessonEn": "Before you defend a refusal, ask who gave the order, your reason or your pride; a mind trusted in worldly matters can still be put to work for the wrong master.",
+    "lessonBn": "কোনো সত্য ফিরিয়ে দেওয়ার পক্ষে যুক্তি সাজানোর আগে দেখুন, হুকুমটা কার: বিবেকের, নাকি অহংকারের। দুনিয়ার কাজে যে বুদ্ধির সুনাম আছে, সেও ভুল মনিবের হয়ে খাটতে পারে।"
   }
 };
 
