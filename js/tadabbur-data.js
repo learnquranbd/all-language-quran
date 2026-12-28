@@ -67905,6 +67905,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Check whom you follow while you can still turn back, and when you have gone wrong, begin with your own part and ask forgiveness instead of asking for someone else's punishment.",
     "lessonBn": "ফেরার সময় থাকতেই দেখে নিন কার পেছনে চলছেন। আর ভুল হয়ে গেলে অন্যের শাস্তি না চেয়ে নিজের দায়টুকু আগে বলুন, মাফ চান।"
+  },
+  "36:37": {
+    "reflectionEn": "Nobody has to travel to see this sign. Every evening the light is drawn off the rooftops and the fields, and the people under it are simply in the dark. They did not walk into it. They did not agree to it. A brightness they had used all day, without once thinking of it as given, was taken back, and no one could hold on to its edge. The verse asks me to notice that moment instead of only switching on a lamp. What else have I treated as mine because it stays so long: my sight, my strength, the people at my table? The One who takes the light away also brings it back. Tonight, before I reach for the switch, can I stand still and say so?",
+    "reflectionBn": "এ নিদর্শন দেখতে কাউকে দূরে যেতে হয় না। রোজ সন্ধ্যায় ছাদ আর মাঠের উপর থেকে আলো সরে যায়, নিচের মানুষগুলো দেখে তারা অন্ধকারে। তারা হেঁটে অন্ধকারে ঢোকেনি, কেউ তাদের মতও নেয়নি। সারা দিন যে আলোয় কাজ চলেছে, সেটা যে কারও দেওয়া, একবারও মনে হয়নি। সেই আলো ফিরিয়ে নেওয়া হলো, কেউ তার কিনারাটুকুও ধরে রাখতে পারল না। আয়াতটি চায় আমি শুধু বাতি না জ্বালিয়ে মুহূর্তটা খেয়াল করি। অনেক দিন সঙ্গে আছে বলে আর কী কী আমি নিজের ধরে নিয়েছি: চোখের আলো, গায়ের জোর, খাবার টেবিলের মানুষগুলো? আলো যিনি সরিয়ে নেন, ফিরিয়েও আনেন তিনিই। আজ রাতে সুইচে হাত দেওয়ার আগে একটু থেমে আমি কি সে কথা স্বীকার করতে পারি?",
+    "pointsEn": [
+      "When did I last watch the daylight go, from start to finish, without a screen in my hand?",
+      "Which gift have I had for so long that I no longer think of it as given?",
+      "If that gift were drawn away this evening, what would I wish I had said or done while it was here?",
+      "What do I usually do in the first minutes of darkness, and is Allah remembered anywhere in them?",
+      "When something bright has left my life, do I still believe that the One who removed it is able to bring a morning?"
+    ],
+    "pointsBn": [
+      "হাতে মোবাইল না রেখে শুরু থেকে শেষ পর্যন্ত দিনের আলো মিলিয়ে যাওয়া আমি শেষ কবে দেখেছি?",
+      "কোন নিয়ামত এত দিন ধরে আমার কাছে আছে যে সেটা যে কারও দেওয়া, তা আর মনেই পড়ে না?",
+      "আজ সন্ধ্যায় সেই নিয়ামত সরিয়ে নেওয়া হলে, থাকতে থাকতে কোন কথাটা বলিনি বা কোন কাজটা করিনি বলে আফসোস হবে?",
+      "অন্ধকার নামার প্রথম কয়েক মিনিট আমার কীভাবে কাটে? তার কোথাও কি আল্লাহর স্মরণ আছে?",
+      "জীবন থেকে উজ্জ্বল কিছু চলে গেলে আমি কি তখনও বিশ্বাস রাখি, যিনি তা সরিয়েছেন তিনি ভোরও আনতে পারেন?"
+    ],
+    "lessonEn": "Daylight is lent to you, never owned. When it is drawn away each evening, remember the One who takes it and brings it back, and thank Him for both.",
+    "lessonBn": "দিনের আলো আপনার কাছে আমানত, আপনার সম্পত্তি নয়। রোজ সন্ধ্যায় তা সরে গেলে তাঁকে স্মরণ করুন, যিনি আলো নেন আবার ফিরিয়েও দেন, আর দুটোর জন্যই তাঁর শোকর করুন।"
   }
 };
 

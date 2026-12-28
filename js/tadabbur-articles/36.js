@@ -2487,6 +2487,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:37": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sign Comes to You",
+          "bn": "যে নিদর্শন নিজেই আসে"
+        },
+        "p": [
+          {
+            "en": "Wa-ayatun lahum, and a sign for them. The phrase opened 36:33, on the dead earth brought to life, and it will open 36:41, on the laden ship. Between the ground and the sea it introduces the night: al-laylu naslakhu minhu an-nahar, the night, We strip the day from it, fa-idha hum muzlimun, and at once they are in darkness. The verse has nine words in Arabic. Its evidence does not have to be dug up or sailed to. It comes to the listener, evening after evening.",
+            "bn": "ওয়া আয়াতুল লাহুম: আর তাদের জন্য এক নিদর্শন। এ কথাতেই শুরু হয়েছিল ৩৬:৩৩, যেখানে মৃত জমিন প্রাণ পায়। এ কথাতেই শুরু হবে ৩৬:৪১, যেখানে আসে বোঝাই নৌকা। জমিন আর সাগরের মাঝখানে এবার এল রাত। আল-লাইলু নাসলাখু মিনহুন নাহার: রাত, তার উপর থেকে আমি দিনকে খুলে নিই। ফাইযা হুম মুযলিমূন: অমনি তারা অন্ধকারে। আরবিতে আয়াতটিতে শব্দ ৯টি। এ প্রমাণ মাটি খুঁড়ে বের করতে হয় না, এর জন্য সাগরও পাড়ি দিতে হয় না। সন্ধ্যার পর সন্ধ্যা সে নিজেই শ্রোতার কাছে আসে।"
+          },
+          {
+            "en": "What does it prove? At-Tabari says it is a further proof for them of Allah's power to do everything He wills. Al-Qurtubi calls it a mark that points to Allah's oneness, His power, and the necessity of His being God. The Muyassar names His oneness and the perfection of His power. As-Sa'di lists three things: that Allah's will takes effect, that His power is perfect, and that He gives life to the dead after their death. The last item on his list is worth keeping in mind, because the verse itself mentions only evening.",
+            "bn": "এ নিদর্শন কী প্রমাণ করে? তাবারী বলেন, আল্লাহ যা চান তার সবই করার ক্ষমতা যে তাঁর আছে, এ তাদের জন্য তার আরও এক দলিল। কুরতুবী বলেন, এ এমন আলামত যা আল্লাহর একত্ব, তাঁর ক্ষমতা আর তাঁর ইলাহ হওয়ার অপরিহার্যতা দেখিয়ে দেয়। মুয়াসসার বলে আল্লাহর একত্ব আর তাঁর ক্ষমতার পূর্ণতার কথা। সা'দী তিনটি বিষয় গোনেন: আল্লাহর ইচ্ছা কার্যকর হয়, তাঁর ক্ষমতা পূর্ণ, আর মৃত্যুর পর তিনি মৃতদের জীবিত করেন। তালিকার শেষ কথাটি মনে রাখার মতো, কারণ আয়াতে সরাসরি আছে কেবল সন্ধ্যা নামার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for Skinning",
+          "bn": "চামড়া ছাড়ানোর শব্দ"
+        },
+        "p": [
+          {
+            "en": "The verb is naslakhu, from salkh. Ma'arif al-Qur'an gives its literal sense as skinning: when the skin is taken off an animal, or the cover off a thing, what lies inside becomes plain. Al-Qurtubi explains salkh with two nouns, kasht and naz', peeling away and pulling off, and says it then comes to be used for bringing something out. Al-Baghawi glosses the verb here with the same two roots. The reflection on 9:5 meets this root in the passing of the sacred months; here it is used of the sky.",
+            "bn": "ক্রিয়াটি নাসলাখু, এসেছে সালখ থেকে। মাআরিফুল কুরআন এর আক্ষরিক অর্থ বলে চামড়া ছাড়ানো। পশুর চামড়া বা কোনো জিনিসের ঢাকনা সরালে ভেতরের জিনিসটা স্পষ্ট হয়ে ওঠে। কুরতুবী সালখের অর্থ করেন দুটি শব্দে: কাশত ও নায', অর্থাৎ ছাড়িয়ে ফেলা ও টেনে খোলা। পরে শব্দটি বের করে আনার অর্থেও চলে, এ কথাও তিনি জানান। বাগাভী এখানকার ক্রিয়াটি বোঝান ওই দুই ধাতু দিয়েই। হারাম মাসগুলো পার হয়ে যাওয়ার কথায় এ ধাতু এসেছে ৯:৫ আয়াতে, সেখানকার আলোচনায় তা আছে। এখানে শব্দটি এসেছে আকাশের বেলায়।"
+          },
+          {
+            "en": "Al-Qurtubi also names the device. The going of the light and the coming of the dark, he says, have been likened to stripping a thing and the stripped thing coming into view, so this is isti'ara, a metaphor. The label is useful. No one is being told that the day is a hide or that the night has a body. The listener is given one movement to hold in mind, a cover drawn off and what it covered left showing, and then sent outside to see how well it fits.",
+            "bn": "অলংকারটির নামও কুরতুবী বলে দেন। তাঁর কথায়, আলো চলে যাওয়া আর অন্ধকার আসাকে তুলনা করা হয়েছে কোনো কিছুর খোলস ছাড়ানো আর ভেতরের জিনিসটা বেরিয়ে আসার সঙ্গে। তাই এ হলো ইসতিআরা, অর্থাৎ রূপক। নামটা জানা থাকলে সুবিধা হয়। দিন যে সত্যিই চামড়া, কিংবা রাতের যে শরীর আছে, এমন কথা কেউ বলছে না। শ্রোতার মনে গেঁথে দেওয়া হচ্ছে একটি দৃশ্য: ঢাকনা সরে গেল, নিচে যা ছিল তা দেখা দিল। এবার বাইরে গিয়ে সে নিজেই মিলিয়ে দেখুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken Off, Then Left Behind",
+          "bn": "খুলে নেওয়া, ছেড়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "A small word needs care. The verse says minhu, literally from it. At-Tabari states that minhu in this place means 'anhu, off it, as though the words were: We strip the day off it, so We bring the darkness and take the day away. Al-Qurtubi records the same reading as something said, and words it as stripping the brightness of day off the night. As-Sa'di speaks of brightness too: We remove the immense light that had covered the earth. What goes, in these explanations, is the light that lay over everything.",
+            "bn": "ছোট একটি শব্দে একটু থামতে হয়। আয়াতে আছে মিনহু, আক্ষরিক অর্থে 'তা থেকে'। তাবারী বলেন, এখানে মিনহু মানে আনহু, অর্থাৎ 'তার উপর থেকে'। যেন বলা হলো: আমি রাতের উপর থেকে দিনকে খুলে নিই, অন্ধকার আনি আর দিনকে নিয়ে যাই। কুরতুবীও এ অর্থ উল্লেখ করেন 'বলা হয়েছে' বলে, তাঁর ভাষায় রাতের উপর থেকে খোলা হয় দিনের আলো। সা'দীও আলোর কথাই বলেন: যে বিরাট আলো পৃথিবী ঢেকে রেখেছিল, আমি তা সরিয়ে দিই। এসব ব্যাখ্যায় যা চলে যায়, তা হলো সবকিছুর উপর বিছিয়ে থাকা আলো।"
+          },
+          {
+            "en": "To show how complete the parting is, at-Tabari turns to 7:175, where a man was given Allah's signs, fa-insalakha minha, and he slipped out of them. At-Tabari explains: he came out of them and left them, and the parting of night and day is like that. The root appears in three verses of the Qur'an: that one, 9:5 and this. At-Tabari borrows the word's sense and nothing of the man's story, which has its own reflection. The night has done no wrong. The likeness lies in one thing having wholly left another.",
+            "bn": "আলাদা হওয়াটা কত পুরোপুরি, তা বোঝাতে তাবারী যান ৭:১৭৫ আয়াতে। সেখানে এক লোককে আল্লাহর আয়াত দেওয়া হয়েছিল, ফানসালাখা মিনহা, আর সে তা থেকে খুলে বেরিয়ে গেল। তাবারীর ব্যাখ্যা: সে সেগুলো থেকে বেরিয়ে গেল আর সেগুলো ছেড়ে দিল, রাত ও দিনের আলাদা হওয়াও তেমনি। কুরআনে এ ধাতু এসেছে তিনটি আয়াতে: ওই আয়াতে, ৯:৫ আয়াতে আর এখানে। তাবারী নেন কেবল শব্দের অর্থটুকু, লোকটির কাহিনি নয়; সে কাহিনির আলোচনা আছে নিজের জায়গায়। রাত তো কোনো দোষ করেনি। মিল শুধু এখানে যে, একটি জিনিস আরেকটিকে পুরোপুরি ছেড়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada Hears Another Verse",
+          "bn": "কাতাদা শোনেন আরেক আয়াত"
+        },
+        "p": [
+          {
+            "en": "One early voice reads the verse differently. At-Tabari relays, by his chain through Bishr, Yazid and Sa'id, that Qatada said of these words: He makes the night enter the day, and He makes the day enter the night. Ibn Kathir reports this as a claim that our verse is like 22:61, where the same words are said of Allah. Read Qatada's way, the sign would be a slow trade between them, hours passing from one account into the other as the year turns. The reflections on 22:61 and 31:29 follow that sign in detail.",
+            "bn": "প্রথম যুগের একজন আয়াতটি পড়েন অন্যভাবে। বিশর, ইয়াযীদ ও সাঈদ হয়ে আসা নিজের সনদে তাবারী জানান, এ আয়াত সম্পর্কে কাতাদা বলেছেন: তিনি রাতকে দিনের মধ্যে ঢোকান, আর দিনকে ঢোকান রাতের মধ্যে। ইবন কাসীর জানান, কাতাদার দাবি হলো আয়াতটি ২২:৬১ আয়াতের মতো, যেখানে আল্লাহ সম্পর্কে এ কথাগুলোই বলা হয়েছে। কাতাদার মতো পড়লে নিদর্শনটি হবে রাত-দিনের ধীর লেনদেন, বছর ঘোরার সঙ্গে সঙ্গে একজনের সময় গিয়ে জমা হয় অন্যজনের ভাগে। ২২:৬১ ও ৩১:২৯ আয়াতের আলোচনায় সে নিদর্শনের কথা বিস্তারিত আছে।"
+          },
+          {
+            "en": "At-Tabari finds this far from the meaning of stripping, and he argues the point. Making the night enter the day is only an increase: what one loses in hours is added to the hours of the other. Stripping is nothing of that kind, because the day is stripped from the whole of the night, and the night likewise from the whole of the day. But the whole of the night is never put into the whole of the day, nor the whole day into the whole night. One verb describes a share changing hands; the other describes a complete removal.",
+            "bn": "তাবারীর কাছে এ কথা খুলে নেওয়ার অর্থ থেকে দূরে, আর কেন দূরে তা তিনি যুক্তি দিয়ে দেখান। রাতকে দিনের মধ্যে ঢোকানো মানে শুধু বাড়ানো: একজনের যত ঘণ্টা কমে, অন্যজনের তত ঘণ্টা বাড়ে। খুলে নেওয়া মোটেই তেমন নয়। কারণ দিনকে খুলে নেওয়া হয় গোটা রাতের উপর থেকে, তেমনি রাতকেও খোলা হয় গোটা দিনের উপর থেকে। অথচ গোটা রাত কখনো গোটা দিনের মধ্যে ঢোকানো হয় না, গোটা দিনও ঢোকানো হয় না গোটা রাতের মধ্যে। এক ক্রিয়ায় খানিকটা ভাগ হাতবদল হয়, আরেক ক্রিয়ায় পুরোটাই সরে যায়।"
+          },
+          {
+            "en": "Ibn Kathir had already given his own explanation, that the day is cut away from the night so that it goes and the night comes, and he calls this the apparent sense of the verse. He then reports Qatada's view, reports that Ibn Jarir at-Tabari judged it weak here, and says that what Ibn Jarir said is right. Qatada's reading still stands on the page under his name. Both sides are describing something Allah truly does; they differ over which of the two these nine words are about.",
+            "bn": "ইবন কাসীর এর আগেই নিজের ব্যাখ্যা দিয়েছেন: রাত থেকে দিনকে কেটে আলাদা করা হয়, ফলে দিন যায় আর রাত আসে। একেই তিনি বলেন আয়াতের প্রকাশ্য অর্থ। তারপর তিনি কাতাদার মত আনেন, জানান যে ইবন জারীর তাবারী এখানে সে মতকে দুর্বল বলেছেন, আর বলেন ইবন জারীরের কথাই ঠিক। তবু কাতাদার ব্যাখ্যা তাঁর নামেই বইয়ের পাতায় রয়ে গেছে। দুই পক্ষ যা বলছে, আল্লাহ তার দুটোই সত্যিই করেন। মতভেদ শুধু এ নিয়ে যে, এই ৯টি শব্দ তার কোনটির কথা বলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Light Was Lying On",
+          "bn": "আলোর নিচে কী ছিল"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi adds a reason. We take the day away and bring the night, he explains, because darkness is the original state and the day comes in upon it; when the sun sets, the day is stripped from the night and the darkness appears. Ma'arif al-Qur'an reasons in the same direction: darkness is the real element, light is passing, and at a fixed time the light spread over the world is removed from on top. What remains is called night. On this reading nothing dark is poured over us at dusk. Something bright is lifted.",
+            "bn": "বাগাভী একটি কারণ যোগ করেন। তাঁর ব্যাখ্যায়, আমি দিনকে নিয়ে যাই আর রাতকে আনি, কারণ অন্ধকারই আদি অবস্থা, দিন এসে তার উপর পড়ে। সূর্য ডুবলে রাতের উপর থেকে দিনকে খুলে নেওয়া হয়, তখন অন্ধকার বেরিয়ে আসে। মাআরিফুল কুরআনের যুক্তিও একই দিকে যায়: অন্ধকারই মূল, আলো ক্ষণিকের। পৃথিবীর উপর বিছানো আলো নির্ধারিত সময়ে উপর থেকে সরিয়ে নেওয়া হয়, যা পড়ে থাকে তাকেই বলে রাত। এভাবে পড়লে সন্ধ্যায় আমাদের উপর কালো কিছু ঢেলে দেওয়া হয় না। বরং উজ্জ্বল কিছু তুলে নেওয়া হয়।"
+          },
+          {
+            "en": "Other explanations dwell on the exchange and leave the question of a base alone. As-Sa'di says that We replace the light with darkness and set it in the light's place. Ibn Kathir describes the pair taking turns, this one coming as that one goes, and quotes 7:54. At-Tabari, as seen above, has the stripping run both ways. The Qur'an itself turns the picture round elsewhere: in 25:47 it is the night that is made a garment, and in 39:5 each is wrapped over the other. An image is given for what it shows, and each of these shows something true.",
+            "bn": "অন্য ব্যাখ্যাগুলো জোর দেয় অদলবদলের উপর, কোনটি মূল সে প্রশ্ন তোলে না। সা'দীর কথায়, আমি আলোর বদলে অন্ধকার দিই, আলোর জায়গায় তাকে বসাই। ইবন কাসীর দেখান দুজনের পালাবদল, এ আসে তো ও যায়, আর উদ্ধৃত করেন ৭:৫৪। আর তাবারীর কথায় তো খুলে নেওয়া চলে দুই দিকেই, উপরে তা দেখা গেছে। কুরআন নিজেও অন্য জায়গায় ছবিটা ঘুরিয়ে দেয়। ২৫:৪৭ আয়াতে রাতকেই বানানো হয়েছে পোশাক, ৩৯:৫ আয়াতে একে জড়ানো হয় অন্যের উপর। উপমা দেওয়া হয় কিছু একটা দেখানোর জন্য, আর এর প্রতিটিই সত্য কিছু দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The People, Not the Sky",
+          "bn": "আকাশ নয়, মানুষ"
+        },
+        "p": [
+          {
+            "en": "The closing word describes people. Muzlimun, al-Qurtubi explains, means entering into the dark. Arabic says azlamna, we have entered the darkness of night, as it says azharna, we have entered the time of noon, and it has similar verbs for morning, forenoon and evening. Al-Baghawi gives the same sense, and at-Tabari says they have come to be in darkness through the night's arrival. The reflection on 15:73 meets a sister form, for people overtaken at sunrise. The sky is stripped, and the verse ends by looking at those who stand beneath it.",
+            "bn": "শেষ শব্দটি মানুষের অবস্থা বলে। কুরতুবী বোঝান, মুযলিমূন মানে যারা অন্ধকারে ঢুকছে। আরবিতে বলা হয় আযলামনা, আমরা রাতের অন্ধকারে ঢুকলাম। যেমন বলা হয় আযহারনা, আমরা দুপুরের সময়ে ঢুকলাম। সকাল, পূর্বাহ্ন আর সন্ধ্যার জন্যও এমন ক্রিয়া আছে। বাগাভীও একই অর্থ দেন। তাবারী বলেন, রাত আসার ফলে তারা অন্ধকারে এসে পড়েছে। ১৫:৭৩ আয়াতের আলোচনায় এর কাছাকাছি একটি শব্দ আছে, সূর্যোদয়ের মুহূর্তে পাকড়াও হওয়া মানুষদের নিয়ে। খোলা হলো আকাশের আলো, অথচ আয়াত শেষ হলো নিচে দাঁড়ানো মানুষগুলোর দিকে তাকিয়ে।"
+          },
+          {
+            "en": "Nothing is asked of them first. Ma'arif renders the ending as suddenly in darkness, and al-Qurtubi explains that daylight is mingled through the air and makes it bright, so when it leaves, the air goes dark. The Muyassar says simply that the people are then in the dark. This is the evening everyone shares, believer and denier alike. The verse describes a nightfall; it passes no sentence on anyone by it, and it licenses nothing against any living person or community. What it offers those who doubt is evidence.",
+            "bn": "এর আগে তাদের কাছে কিছুই চাওয়া হয় না। মাআরিফ আয়াতের শেষটুকু অনুবাদ করে 'হঠাৎ তারা অন্ধকারে' বলে। কুরতুবী বোঝান, দিনের আলো বাতাসে মিশে তাকে উজ্জ্বল করে, আলো বেরিয়ে গেলে বাতাস আঁধার হয়ে যায়। মুয়াসসার সোজা কথায় বলে, তখন মানুষ অন্ধকারে। এ সন্ধ্যা সবার, যে ঈমান এনেছে তারও, যে অস্বীকার করে তারও। আয়াতটি রাত নামার বর্ণনা দেয়। এ দিয়ে কারও বিরুদ্ধে রায় দেয় না, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। সন্দেহে থাকা মানুষের সামনে সে রাখে প্রমাণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Night From This Side",
+          "bn": "রাত আসে এদিক থেকে"
+        },
+        "p": [
+          {
+            "en": "Beside these last words Ibn Kathir sets a narration, without naming its collector. It is in Sahih al-Bukhari (1954), where 'Umar ibn al-Khattab (RA) reports that Allah's Messenger ﷺ said: \"When night falls from this side and the day vanishes from this side and the sun sets, then the fasting person should break his fast.\" Sahih Muslim (1100) has it from 'Umar (RA) as well, in a slightly shorter form. Neither the narration nor Ibn Kathir says that it was spoken to explain this verse. He places it here because it describes the same moment.",
+            "bn": "শেষ কথাগুলোর পাশে ইবন কাসীর একটি হাদীস রাখেন, কার সংকলন থেকে তা বলেন না। হাদীসটি আছে সহীহ বুখারীতে (১৯৫৪)। উমর ইবনুল খাত্তাব (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"যখন রাত এদিক থেকে এগিয়ে আসে, দিন এদিক থেকে চলে যায় আর সূর্য ডুবে যায়, তখন রোজাদার ইফতার করবে।\" (আমাদের অনুবাদ) সহীহ মুসলিমেও (১১০০) উমর (রাঃ) থেকে এটি আছে, একটু ছোট আকারে। এ আয়াতের ব্যাখ্যায় কথাটি বলা হয়েছিল, এমন দাবি হাদীসে নেই, ইবন কাসীরও করেন না। তিনি একে এখানে আনেন, কারণ এতে একই মুহূর্তের বর্ণনা আছে।"
+          },
+          {
+            "en": "Muslim (1101) also carries a scene, again not tied to the verse. 'Abdullah ibn Abi Awfa (RA) tells of a journey on which, once the sun had set, the Prophet ﷺ told a man to dismount and mix them a barley drink. The man answered that there was still daylight. He mixed it all the same, and the Prophet ﷺ drank, then pointed towards the east as the side from which the night is seen coming. Brightness was still in the air, yet the day was over, and an act of worship turned on noticing it.",
+            "bn": "সহীহ মুসলিমে (১১০১) একটি দৃশ্যও আছে, সেটিও এ আয়াতের সঙ্গে জোড়া নয়। আবদুল্লাহ ইবন আবী আওফা (রাঃ) এক সফরের কথা বলেন। সূর্য ডোবার পর নবী ﷺ একজনকে বাহন থেকে নেমে সবার জন্য যবের ছাতু গুলে দিতে বললেন। লোকটি বলল, এখনো তো দিনের আলো আছে। তবু সে ছাতু গুলে দিল। নবী ﷺ পান করলেন, তারপর পুবের দিকে ইশারা করে দেখালেন, রাতকে আসতে দেখা যায় ওদিক থেকে। আকাশে তখনও আলোর রেশ, অথচ দিন শেষ। আর সেটুকু খেয়াল করার উপরই দাঁড়িয়ে ছিল একটি ইবাদত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whoever Removes Can Restore",
+          "bn": "যিনি সরান, তিনিই ফেরান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not leave the listener in the dark. In the same way, he goes on, We remove this darkness that had covered and enclosed them; the sun rises, the regions are lit, and people spread out for their living and their needs. Earlier he had named the raising of the dead among the things this sign points to. He does not join the two. The step between them is our own inference, made with the dead earth of 36:33 in view: if what was wholly taken is wholly returned each morning before our eyes, then giving life back to the dead is not beyond Him who returns it.",
+            "bn": "সা'দী শ্রোতাকে অন্ধকারে ফেলে রাখেন না। তিনি বলে চলেন, তেমনি এই অন্ধকার, যা তাদের ঢেকে ঘিরে ফেলেছিল, তাও আমি সরিয়ে দিই। তখন সূর্য ওঠে, চারদিক আলো হয়, মানুষ ছড়িয়ে পড়ে রুজি আর প্রয়োজনের খোঁজে। এ নিদর্শন যা যা দেখায়, তার মধ্যে মৃতদের জীবিত করার কথা তিনি আগেই বলেছেন। দুই কথাকে তিনি নিজে জুড়ে দেন না। মাঝের ধাপটি আমাদের নিজেদের অনুমান, ৩৬:৩৩ আয়াতের মৃত জমিনের কথা মনে রেখে: যা পুরোপুরি নিয়ে নেওয়া হলো, তা-ই যদি রোজ সকালে আমাদের চোখের সামনে পুরোপুরি ফিরে আসে, তবে যিনি তা ফেরান, মৃতকে জীবন ফিরিয়ে দেওয়া তাঁর সাধ্যের বাইরে নয়।"
+          },
+          {
+            "en": "Surah al-Qasas presses the same point as a question. If Allah made the night unbroken until the Day of Resurrection, which god besides Him could bring you light (28:71)? And if He made the day unbroken, who could bring you a night to rest in (28:72)? Then 28:73 calls the arrangement a mercy: night for rest, day for seeking His bounty, so that you may be grateful. Read beside those verses, the stripping of the day is a kindness as well as a proof. A light that never lifted would leave no one a place to lie down.",
+            "bn": "সূরা কাসাস একই কথা তোলে প্রশ্নের আকারে। আল্লাহ যদি কিয়ামতের দিন পর্যন্ত রাতকে একটানা করে দিতেন, তিনি ছাড়া কোন ইলাহ তোমাদের আলো এনে দিত (২৮:৭১)? আর যদি দিনকে একটানা করে দিতেন, কে এনে দিত বিশ্রামের রাত (২৮:৭২)? এরপর ২৮:৭৩ এ ব্যবস্থাকে বলে রহমত: রাত বিশ্রামের জন্য, দিন তাঁর অনুগ্রহ খোঁজার জন্য, যাতে তোমরা শোকর করো। আয়াতগুলো পাশাপাশি রাখলে দেখা যায়, দিনের আলো খুলে নেওয়া যেমন প্রমাণ, তেমনি দয়াও। যে আলো কখনো সরে না, তার নিচে কেউ দুদণ্ড শোয়ার জায়গা পেত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Minutes at Dusk",
+          "bn": "সন্ধ্যার দশটি মিনিট"
+        },
+        "p": [
+          {
+            "en": "So the verse can be practised. Choose one evening this week, stand where some sky is visible, and watch the light go without filling the time. Lamps have made it easy to miss the hour entirely; a room is lit before the window is dark, and the sign passes unread. Notice that nobody consulted you, that nothing you own could have kept the brightness a moment longer, and that you had used it all day without remark. Gratitude often begins there, with a thing seen leaving.",
+            "bn": "আয়াতটি তাই আমলেও আনা যায়। এ সপ্তাহে একটি সন্ধ্যা বেছে নিন। একটু আকাশ দেখা যায় এমন জায়গায় দাঁড়ান, অন্য কিছু না করে আলো চলে যাওয়া দেখুন। বাতির যুগে এ সময়টা চোখ এড়িয়ে যাওয়া সহজ। জানালা অন্ধকার হওয়ার আগেই ঘরে আলো জ্বলে, নিদর্শনটি না-পড়াই থেকে যায়। খেয়াল করুন, কেউ আপনার মত নেয়নি। আপনার কোনো সম্পদ এ আলোকে আর এক মুহূর্তও ধরে রাখতে পারত না। অথচ সারা দিন তা কাজে লাগিয়েছেন, একবার বলেনওনি। শোকর অনেক সময় এখান থেকেই শুরু হয়, কোনো কিছুকে চলে যেতে দেখে।"
+          },
+          {
+            "en": "There are words for the moment too. Sahih Muslim (2723) reports from 'Abdullah ibn Mas'ud (RA) that when evening came the Prophet ﷺ would supplicate, opening with amsayna, we have entered the evening, one of the verbs al-Qurtubi lists beside this verse. The supplication is a general one, not attached to 36:37. It declares that dominion and praise are Allah's, asks Him for the good of the night, and seeks refuge from its evil. To learn it is to have something to say as the day is drawn away.",
+            "bn": "এ মুহূর্তের জন্য কথাও আছে। সহীহ মুসলিমে (২৭২৩) আবদুল্লাহ ইবন মাসঊদ (রাঃ) থেকে বর্ণিত, সন্ধ্যা হলে নবী ﷺ একটি দোয়া পড়তেন। তার শুরু আমসাইনা দিয়ে, অর্থাৎ আমরা সন্ধ্যায় ঢুকলাম। এ আয়াতের পাশে কুরতুবী যে ক্রিয়াগুলো গোনেন, এটি তারই একটি। দোয়াটি সাধারণ, ৩৬:৩৭ আয়াতের সঙ্গে জোড়া নয়। তাতে ঘোষণা করা হয় রাজত্ব আর প্রশংসা আল্লাহরই, রাতের কল্যাণ চাওয়া হয়, তার অনিষ্ট থেকে আশ্রয় চাওয়া হয়। দোয়াটি শিখে নিলে দিনের আলো সরে যাওয়ার সময় মুখে বলার মতো কিছু থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "36:38": {
     "sections": [
       {
