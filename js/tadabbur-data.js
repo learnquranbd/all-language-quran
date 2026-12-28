@@ -70343,6 +70343,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not put repentance off to a tomorrow you do not own: remember Allah now, ask the only One who forgives, and let the sin go.",
     "lessonBn": "যে আগামীকাল আপনার হাতে নেই, তওবা তার জন্য তুলে রাখবেন না। এখনই আল্লাহকে স্মরণ করুন, একমাত্র যিনি মাফ করেন তাঁর কাছে চান, আর গুনাহটা ছেড়ে দিন।"
+  },
+  "102:8": {
+    "reflectionEn": "This surah began with people kept busy by the wish for more. It ends by asking about what was already in their hands: the glass of cold water, the night of safe sleep, the eyes that read this line. The question is not hidden from us. It is told to us now, while there is still time to prepare an answer, and that telling is a kindness too. A gift is not spoiled because its Giver will ask about it. It becomes a chance to turn towards Him. So I can drink, and know who sent the water. I can rest, and say alhamdulillah. When He asks what I did with His delight, may something in my ordinary days already be the answer.",
+    "reflectionBn": "এ সূরা শুরু হয়েছিল এমন মানুষদের কথা দিয়ে, যাদের আরও পাওয়ার নেশা ব্যস্ত রেখেছে। শেষ হচ্ছে তাদের হাতে যা আগে থেকেই ছিল, তার প্রশ্ন দিয়ে: এক গ্লাস ঠান্ডা পানি, নিরাপদ এক রাতের ঘুম, এই লাইনটা পড়ছে যে চোখ। প্রশ্নটা আমাদের কাছে গোপন রাখা হয়নি। আগেভাগেই জানিয়ে দেওয়া হয়েছে, জবাব গুছিয়ে নেওয়ার সময় থাকতেই। এই জানিয়ে দেওয়াও এক দয়া। দাতা জিজ্ঞেস করবেন বলে নিয়ামত বিস্বাদ হয়ে যায় না, বরং তাঁর দিকে ফেরার সুযোগ হয়ে ওঠে। তাই আমি পানি খেতে পারি আর মনে রাখতে পারি, কে পাঠিয়েছেন। বিশ্রাম নিতে পারি আর বলতে পারি, আলহামদুলিল্লাহ। তিনি যেদিন জানতে চাইবেন তাঁর নিয়ামত দিয়ে কী করেছি, সেদিন আমার সাধারণ দিনগুলোর ভেতরেই যেন জবাবটা তৈরি থাকে।",
+    "pointsEn": [
+      "Which delight did I enjoy today without once remembering who gave it?",
+      "If I were asked tonight about my health and my free time, what could I honestly say I did with them?",
+      "What have I been given that I stopped noticing because I was busy wanting the next thing?",
+      "Which of my gifts, my sight, my hearing, my home or my money, could I use this week in a way I would be glad to be asked about?",
+      "When I am glad at a table with people I love, how can I bring thanks into that moment?"
+    ],
+    "pointsBn": [
+      "আজ কোন নিয়ামতটা ভোগ করলাম, অথচ কে দিয়েছেন তা একবারও মনে পড়ল না?",
+      "আজ রাতেই যদি আমার সুস্থতা আর অবসর নিয়ে প্রশ্ন করা হয়, সৎভাবে কী বলতে পারব?",
+      "পরের জিনিসটা চাইতে চাইতে, আগেই পাওয়া কোন জিনিসটা আমার চোখে পড়া বন্ধ হয়ে গেছে?",
+      "আমার দৃষ্টি, শ্রবণ, ঘর বা টাকা, এর কোনটা এ সপ্তাহে এমন কাজে লাগাতে পারি, যা নিয়ে প্রশ্ন হলে আমি খুশিই হব?",
+      "প্রিয় মানুষদের সঙ্গে খেতে বসে যখন মন ভরে যায়, সেই মুহূর্তে শুকরিয়াকে কীভাবে জায়গা দেব?"
+    ],
+    "lessonEn": "Enjoy what Allah has given you with thanks and use it for good, so that when He asks about it, your answer is already there.",
+    "lessonBn": "আল্লাহ যা দিয়েছেন, শুকরিয়ার সঙ্গে ভোগ করুন আর ভালো কাজে লাগান, যেন তিনি জিজ্ঞেস করার আগেই আপনার জবাব তৈরি থাকে।"
   }
 };
 

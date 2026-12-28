@@ -442,5 +442,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "102:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Question That Ends the Surah",
+          "bn": "সূরার শেষ কথা একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Thumma la-tus'alunna yawma'idhin 'an an-na'im: then you will surely be asked, that Day, about the delight. In Arabic the verse is five words, and the surah ends on them. It opened, in 102:1, with people kept busy by the wish for more. It closes by asking about what was already in their hands. The verse does not say who will ask. At-Tabari names Him: Allah, Mighty and Majestic, will surely ask you about the delight you were in during this world. The questions at-Tabari then lists are set out in the reflection on 102:6.",
+            "bn": "সুম্মা লাতুসআলুন্না ইয়াওমাইযিন আনিন নাঈম: তারপর সেদিন নিয়ামত সম্পর্কে তোমাদের অবশ্যই জিজ্ঞেস করা হবে। আরবিতে আয়াতটি পাঁচ শব্দের, আর এখানেই সূরার শেষ। ১০২:১ আয়াতে সূরাটি শুরু হয়েছিল এমন মানুষদের দিয়ে, যাদের আরও পাওয়ার নেশা ব্যস্ত রেখেছে। শেষ হচ্ছে তাদের হাতে আগে থেকেই যা ছিল, তার প্রশ্ন দিয়ে। কে জিজ্ঞেস করবেন, আয়াতে তা বলা নেই। তাবারী তাঁর নাম বলে দেন: দুনিয়ায় তোমরা যে নিয়ামতের মধ্যে ছিলে, মহান আল্লাহ তোমাদের তা নিয়ে অবশ্যই জিজ্ঞেস করবেন। এরপর তাবারী যে প্রশ্নগুলো গুনিয়ে দেন, সেগুলো ১০২:৬ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Ibn Kathir says what the asking is after: thanks for what Allah favoured you with, health, security, provision and more. As-Sa'di describes two ways of having held the delight. One person thanked for it, gave Allah His right in it and did not use it to help him disobey. To such people, he says, Allah will give a delight higher and better than the first. The other was deceived by it and never gave thanks; there as-Sa'di recalls 46:20, which has its own reflection. So the question has a good answer, and the good answer leads to more delight.",
+            "bn": "প্রশ্নটা আসলে কী নিয়ে, ইবন কাসীর তা বলে দেন: আল্লাহ যে সুস্থতা, নিরাপত্তা, রিযিক আর অন্য সব নিয়ামত দিয়েছেন, তার শুকরিয়া নিয়ে। সা'দী দেখান, নিয়ামত হাতে রাখার দুটি ধরন আছে। একজন শুকরিয়া আদায় করেছে, এতে আল্লাহর হক দিয়েছে, নাফরমানির কাজে একে লাগায়নি। সা'দী বলেন, এমন মানুষকে আল্লাহ আগের চেয়ে উঁচু ও উত্তম নিয়ামত দেবেন। অন্যজন নিয়ামত পেয়ে ধোঁকায় পড়েছে, শুকরিয়া আদায় করেনি। এখানে সা'দী ৪৬:২০ আয়াত মনে করিয়ে দেন, যার আলাদা আলোচনা আছে। তাহলে এ প্রশ্নের ভালো জবাবও আছে, আর সেই জবাব নিয়ে যায় আরও নিয়ামতের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safe, Well, Hearing and Seeing",
+          "bn": "নিরাপদ দেহ, সজাগ কান, খোলা চোখ"
+        },
+        "p": [
+          {
+            "en": "What is the delight? At-Tabari says the interpreters differed, and he groups their answers. Security and health: this he reports from Ibn Mas'ud (RA), Mujahid and ash-Sha'bi, and from Sufyan. Hearing, sight and health of the body: from Ibn 'Abbas (RA) and al-Hasan. Ibn 'Abbas adds that Allah will ask the servants what they used these for, though He knows that better than they do, and he joins it to 17:36, where hearing, sight and the heart are all asked about. A third answer, from Abu Ja'far, is a single word: al-'afiya, wellbeing.",
+            "bn": "নাঈম বা নিয়ামত বলতে কী? তাবারী বলেন, এ নিয়ে তাফসীরকারদের মত আলাদা, আর তিনি মতগুলো ভাগে ভাগে সাজান। প্রথম ভাগ, নিরাপত্তা আর সুস্থতা। এ কথা তিনি আনেন ইবন মাসউদ (রাঃ), মুজাহিদ, শা'বী ও সুফিয়ান থেকে। দ্বিতীয় ভাগ, শোনা, দেখা আর দেহের সুস্থতা। এটি ইবন আব্বাস (রাঃ) ও হাসানের কথা। ইবন আব্বাস আরও বলেন, এগুলো কোন কাজে লাগিয়েছে, আল্লাহ বান্দাদের তা জিজ্ঞেস করবেন, যদিও তিনি তাদের চেয়ে ভালো জানেন। এর সঙ্গে তিনি মেলান ১৭:৩৬ আয়াত, যেখানে কান, চোখ আর অন্তর সবকিছু নিয়েই প্রশ্নের কথা আছে। তৃতীয় জবাব আবু জাফরের, মাত্র এক শব্দে: আফিয়াত, অর্থাৎ ভালো থাকা।"
+          },
+          {
+            "en": "Al-Baghawi adds two names: 'Ikrima said health and free time, and Sa'id ibn Jubayr said health, free time and wealth. Beside these the commentators set the Prophet's ﷺ hadith on two blessings, health and free time, which al-Bukhari records (6412); its words are quoted in the reflection on 30:43. Ibn Kathir explains the loss it speaks of: people fall short in thanking for these two, and whoever does not do what is due for them has lost out.",
+            "bn": "বাগাভী আরও দুজনের নাম যোগ করেন। ইকরিমা বলেছেন, সুস্থতা আর অবসর। সাঈদ ইবন জুবাইর বলেছেন, সুস্থতা, অবসর আর সম্পদ। এর পাশে তাফসীরকারেরা রাখেন সুস্থতা আর অবসর, এই দুই নিয়ামত নিয়ে নবী ﷺ-এর হাদীস, যা বুখারী (৬৪১২) বর্ণনা করেছেন। এর পুরো কথা ৩০:৪৩ আয়াতের আলোচনায় আছে। সেখানে যে লোকসানের কথা, ইবন কাসীর তা বুঝিয়ে দেন: মানুষ এ দুটির শুকরিয়ায় কমতি করে, আর যে এর হক আদায় করে না, সে-ই ঠকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cup of Honey, Named",
+          "bn": "মধুর পেয়ালা হাতে একটি কথা"
+        },
+        "p": [
+          {
+            "en": "Another group in at-Tabari pointed to food and drink. Bukayr ibn 'Atiq saw Sa'id ibn Jubayr being brought a drink of honey. He drank it and said: \"This is the delight you will be asked about\" (our translation). Abu Umama (RA) said wheat bread and sweet water. In Ibn Kathir, al-Hasan speaks of lunch and supper, and Abu Qilaba of honey and ghee eaten with pure bread. Al-Qurtubi names Jabir ibn 'Abdullah (RA) for the pleasures of food and drink.",
+            "bn": "তাবারীর আরেক দল আঙুল তোলেন খাবার আর পানীয়ের দিকে। বুকাইর ইবন আতীক দেখেছিলেন, সাঈদ ইবন জুবাইরের কাছে মধুর শরবত আনা হলো। তিনি তা পান করে বললেন: \"এ-ই সেই নিয়ামত, যা নিয়ে তোমাদের জিজ্ঞেস করা হবে\" (আমাদের অনুবাদ)। আবু উমামা (রাঃ) বলেছেন গমের রুটি আর মিঠা পানির কথা। ইবন কাসীরের বর্ণনায় হাসান বলেন দুপুর আর রাতের খাবারের কথা, আর আবু কিলাবা বলেন খাঁটি রুটির সঙ্গে মধু ও ঘি খাওয়ার কথা। পানাহারের স্বাদ, এ মতের জন্য কুরতুবী নাম নেন জাবির ইবন আবদুল্লাহ (রাঃ)-এর।"
+          },
+          {
+            "en": "Abu Ma'mar 'Abdullah ibn Sakhbara spoke of a whole city. At-Tabari reports his words through Mujahid: \"No one in Kufa wakes except in delight. The humblest of them in living eats wheat bread, drinks the water of the Euphrates and takes shelter in the shade, and that is part of the delight\" (our translation). Makhul, in al-Qurtubi, draws the circle wider: full bellies, cool drink, the shade of homes, a well-balanced build and the sweetness of sleep. Much of that list can pass through one ordinary day without being noticed, and noticing it is where thanks begins.",
+            "bn": "আবু মা'মার আবদুল্লাহ ইবন সাখবারা বলেছিলেন গোটা এক শহরের কথা। মুজাহিদের সূত্রে তাবারী তাঁর কথা আনেন: \"কুফায় যে-ই সকালে ওঠে, নিয়ামতের মধ্যেই ওঠে। তাদের মধ্যে সবচেয়ে সাদামাটা যার জীবন, সেও গমের রুটি খায়, ফুরাতের পানি পান করে, ছায়ায় আশ্রয় নেয়। আর এ তো নিয়ামতেরই অংশ\" (আমাদের অনুবাদ)। কুরতুবীর বর্ণনায় মাকহূল পরিধিটা আরও বড় করেন: ভরা পেট, ঠান্ডা পানীয়, ঘরের ছায়া, সুঠাম গড়ন আর ঘুমের আরাম। এ তালিকার অনেক কিছুই সাধারণ একটা দিনে নজরের আড়ালে পার হয়ে যায়। নজরে পড়া থেকেই শুকরিয়ার শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Table After Hunger",
+          "bn": "ক্ষুধার পরের দস্তরখান"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings Muslim's report (2038) from Abu Hurayra (RA): hunger had brought Abu Bakr and 'Umar (RA) out of their houses, and the Prophet ﷺ too. An Ansari, back from fetching fresh water, praised Allah that no one had more honourable guests that day, then served them dates and a sheep. And \"after they had eaten of it and of the bunch and drank, and when they had taken their fill and had been fully satisfied with the drink, Allah's Messenger (ﷺ) said to Abu Bakr and Umar: By Him in Whose Hand is my life, you will certainly be questioned about this bounty on the Day of judgment.\"",
+            "bn": "কুরতুবী আনেন সহীহ মুসলিমের (২০৩৮) একটি হাদীস, বর্ণনাকারী আবু হুরায়রা (রাঃ)। ক্ষুধা আবু বকর ও উমার (রাঃ)-কে ঘর থেকে বের করে এনেছিল, নবী ﷺ-কেও। এক আনসারী মিঠা পানি আনতে গিয়েছিলেন। ফিরে তাঁদের দেখে তিনি আল্লাহর প্রশংসা করলেন: আজ তাঁর চেয়ে সম্মানিত মেহমান আর কারও নেই। তারপর খেজুর আর একটি ভেড়া দিয়ে আপ্যায়ন করলেন। এরপর হাদীসে আছে: \"তাঁরা সেই ভেড়া আর সেই খেজুরের ছড়া থেকে খেলেন ও পান করলেন। যখন তাঁরা পেট ভরে খেলেন আর তৃপ্তি ভরে পান করলেন, রাসূলুল্লাহ ﷺ আবু বকর ও উমারকে বললেন: যাঁর হাতে আমার প্রাণ, তাঁর কসম, কিয়ামতের দিন এই নিয়ামত সম্পর্কে তোমাদের অবশ্যই জিজ্ঞেস করা হবে\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Muslim's report leaves the host unnamed. Al-Qurtubi says he was Malik ibn at-Tayyihan, known as Abu al-Haytham. At-Tirmidhi has a longer telling that names him (2369), which he grades hasan sahih gharib, so it is only mentioned here. An-Nasa'i (3639) records, within a longer narration and without a grading, that Jabir (RA) brought fresh dates and water, and that after eating and drinking the Prophet ﷺ called this part of the delight people will be asked about. Both times the reminder comes after the food has been enjoyed.",
+            "bn": "মুসলিমের বর্ণনায় মেজবানের নাম নেই। কুরতুবী বলেন, তিনি মালিক ইবন তাইয়িহান, লোকে তাঁকে চিনত আবুল হাইসাম নামে। তিরমিযীর একটি দীর্ঘ বর্ণনায় (২৩৬৯) তাঁর নাম আছে। তিরমিযী সেটিকে হাসান সহীহ গরীব বলেছেন, তাই এখানে শুধু উল্লেখ করা হলো। নাসাঈ (৩৬৩৯) একটি লম্বা বর্ণনার ভেতরে, কোনো মান না বলে, জানান: জাবির (রাঃ) তাজা খেজুর আর পানি এনেছিলেন। খাওয়া আর পান করার পর নবী ﷺ একে সেই নিয়ামতের অংশ বললেন, যা নিয়ে মানুষকে জিজ্ঞেস করা হবে। দুবারই কথাটা মনে করিয়ে দেওয়া হলো তৃপ্তি করে খাওয়ার পর।"
+          },
+          {
+            "en": "Some Companions wondered what delight they had at all. In a report at-Tirmidhi grades hasan (3356), az-Zubayr (RA) asks this when they had only dates and water; it is quoted in the reflection on 102:6. In the next report (3357), from Abu Hurayra (RA), the people add that the enemy is present and their swords are on their shoulders. At-Tirmidhi holds the first route to be more correct. In both, the Prophet ﷺ answers that it will come. The commentaries read here do not explain that answer further.",
+            "bn": "কোনো কোনো সাহাবী ভেবে পাননি, তাঁদের কাছে নিয়ামত বলতে আছেটা কী। তিরমিযীর একটি বর্ণনায় (৩৩৫৬), যাকে তিনি হাসান বলেছেন, যুবাইর (রাঃ) এ প্রশ্ন করেন, যখন তাঁদের সম্বল শুধু খেজুর আর পানি। এর কথাগুলো ১০২:৬ আয়াতের আলোচনায় আছে। পরের বর্ণনায় (৩৩৫৭), আবু হুরায়রা (রাঃ) থেকে, লোকেরা যোগ করেন যে শত্রু সামনে, আর তলোয়ার তাঁদের কাঁধে। তিরমিযীর কাছে প্রথম সূত্রটি বেশি সঠিক। দুই বর্ণনাতেই নবী ﷺ জবাব দেন যে তা সামনে আসবে। এখানে পড়া তাফসীরগুলো এ জবাবের আর কোনো ব্যাখ্যা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gifts That Are Not Eaten",
+          "bn": "যে নিয়ামত থালায় থাকে না"
+        },
+        "p": [
+          {
+            "en": "Some answers leave the table behind. Muhammad ibn Ka'b said the delight is what Allah favoured us with through Muhammad ﷺ, and al-Qurtubi's text sets 3:164 beside it. Al-Hasan and al-Mufaddal said it is the lightening of the laws and the easing of the Qur'an, with 22:78 and 54:17; al-Baghawi gives this from al-Husayn ibn al-Fadl. Abu al-'Aliya said Islam and the sunan. Al-Qurtubi's verdict is measured: all of these are blessings, and the servant will be asked whether he gave thanks for them or denied them, but the earlier views are more apparent, and Allah knows best.",
+            "bn": "কিছু জবাব দস্তরখান ছাড়িয়ে যায়। মুহাম্মাদ ইবন কা'ব বলেন, নাঈম হলো মুহাম্মাদ ﷺ-কে দিয়ে আল্লাহ আমাদের যে অনুগ্রহ করেছেন। কুরতুবীর লেখায় এর পাশে আছে ৩:১৬৪ আয়াত। হাসান ও মুফাদ্দাল বলেন, এ হলো শরীয়তের বিধান হালকা করা আর কুরআনকে সহজ করা, সঙ্গে ২২:৭৮ ও ৫৪:১৭ আয়াত। বাগাভী এ মত আনেন হুসাইন ইবন ফাদল থেকে। আবুল আলিয়া বলেন, ইসলাম আর সুন্নাহসমূহ। কুরতুবীর রায় মাপা: এ সবই নিয়ামত, আর বান্দাকে জিজ্ঞেস করা হবে সে এর শুকরিয়া আদায় করেছে নাকি অস্বীকার করেছে। তবে আগের মতগুলো বেশি স্পষ্ট, আর আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Al-Qurtubi also gives Malik's view: health of the body and goodness of spirit. Ibn Kathir brings a hadith close to it, which Ibn Majah records (2141) without a grading. The Prophet ﷺ came to a gathering in good cheer, and when the talk turned to wealth he said that there is no harm in it for someone who has taqwa, that for such a person health is better, and that good cheer is among the blessings. It does not mention this verse. A glad heart, then, is itself a gift: something to thank Allah for, and nothing to feel guilty about.",
+            "bn": "কুরতুবী ইমাম মালিকের মতও আনেন: দেহের সুস্থতা আর মনের প্রফুল্লতা। এর কাছাকাছি একটি হাদীস আনেন ইবন কাসীর, যা ইবন মাজাহ (২১৪১) কোনো মান না বলে বর্ণনা করেছেন। নবী ﷺ এক মজলিসে এলেন হাসিখুশি মনে। কথা সচ্ছলতার দিকে গড়ালে তিনি বললেন, যার তাকওয়া আছে, তার জন্য এতে দোষ নেই। তার জন্য সুস্থতা এর চেয়ে ভালো, আর মনের প্রফুল্লতাও নিয়ামতের মধ্যে পড়ে। হাদীসটিতে এ আয়াতের উল্লেখ নেই। তাহলে খুশি মনটাও এক দান। এর জন্য আল্লাহর শুকরিয়া করতে হয়, অপরাধবোধে ভুগতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shelter, Cloth and a Crust",
+          "bn": "একটু ছায়া, কাপড়, রুটির টুকরা"
+        },
+        "p": [
+          {
+            "en": "Is anything left out of the question? At-Tabari reports al-Hasan and Qatada saying that the son of Adam is not asked about three things, while everything beyond them carries asking and reckoning, except as Allah wills: a garment to cover his nakedness, a piece of bread to strengthen his back, and a house to shade him. Sufyan ibn 'Uyayna, in al-Qurtubi, says the same of plain food that stops hunger and plain cloth that covers nakedness. His proof is Adam (AS) in the Garden, promised in 20:118 and 20:119 that he would not go hungry or bare, or suffer thirst or the sun's heat. Abu Nasr al-Qushayri speaks similarly.",
+            "bn": "প্রশ্নের বাইরে কি কিছু থাকে? তাবারী হাসান ও কাতাদার কথা আনেন: তিনটি জিনিস নিয়ে আদম সন্তানকে জিজ্ঞেস করা হবে না, এর বাইরে সবকিছুতে প্রশ্ন আর হিসাব আছে, আল্লাহ যা চান তা ছাড়া। জিনিস তিনটি হলো লজ্জা ঢাকার কাপড়, পিঠ সোজা রাখার মতো রুটির টুকরা, আর ছায়া দেওয়ার মতো ঘর। কুরতুবীর বর্ণনায় সুফিয়ান ইবন উয়াইনা ক্ষুধা মেটানোর সাদামাটা খাবার আর লজ্জা ঢাকার সাদামাটা কাপড় নিয়ে একই কথা বলেন। তাঁর দলীল জান্নাতে আদম (আঃ), যাঁকে ২০:১১৮ ও ২০:১১৯ আয়াতে কথা দেওয়া হয়েছিল, সেখানে ক্ষুধা, বিবস্ত্রতা, পিপাসা বা রোদের কষ্ট থাকবে না। আবু নাসর কুশাইরীও এমন কথাই বলেন।"
+          },
+          {
+            "en": "Al-Qurtubi traces this view to a hadith at-Tirmidhi records (2341) from 'Uthman (RA) and grades hasan sahih. It lists what the son of Adam has a right to: a house to live in, a garment to cover his nakedness, and bread and water. It does not mention 102:8; the link is al-Qurtubi's. The commentators also carry a report through Abu 'Asib on what is exempt, which was not confirmed here and is only named. On the other side stands Abu Umama (RA), who counts wheat bread and sweet water among the things asked about.",
+            "bn": "কুরতুবীর মতে এ কথার উৎস একটি হাদীস, যা তিরমিযী (২৩৪১) উসমান (রাঃ) থেকে এনেছেন আর হাসান সহীহ বলেছেন। আদম সন্তানের কীসে হক আছে, হাদীসটি তা গুনিয়ে দেয়: থাকার একটি ঘর, লজ্জা ঢাকার কাপড়, আর রুটি ও পানি। এতে ১০২:৮ আয়াতের উল্লেখ নেই, যোগসূত্রটা কুরতুবীর। কোন কোন জিনিস প্রশ্নের বাইরে, তা নিয়ে আবু আসীবের সূত্রে একটি বর্ণনাও তাফসীরকারেরা আনেন। তা এখানে যাচাই করা যায়নি, তাই শুধু উল্লেখ করা হলো। অন্যদিকে আছেন আবু উমামা (রাঃ), যিনি গমের রুটি আর মিঠা পানিকেও প্রশ্নের ভেতরে ধরেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, No Kind Singled Out",
+          "bn": "এক শব্দ, আলাদা কোনো ভাগ নেই"
+        },
+        "p": [
+          {
+            "en": "After the reports comes at-Tabari's own preference. The right view, he says, is that Allah has told us He will ask these people about the delight, and did not single out one kind of it rather than another. He made the statement general, so He will ask them, as He said, about all of the delight, and not about some of it without the rest. Mujahid's words are just as wide: every pleasure of this world. Ibn Kathir calls that the most comprehensive of the sayings, and the Muyassar too writes: all kinds of delight.",
+            "bn": "বর্ণনাগুলোর শেষে তাবারী জানান নিজের পছন্দের মত। তাঁর কথায় সঠিক হলো এই: আল্লাহ জানিয়েছেন যে তিনি এই লোকদের নিয়ামত নিয়ে জিজ্ঞেস করবেন, কিন্তু কোনো একটি ধরনকে অন্যগুলো থেকে আলাদা করেননি। কথাটা তিনি ব্যাপক রেখেছেন। তাই তিনি যেমন বলেছেন, তেমনই সব নিয়ামত নিয়ে জিজ্ঞেস করবেন, কিছু বাদ দিয়ে কিছু নিয়ে নয়। মুজাহিদের কথাও এমনই ব্যাপক: দুনিয়ার প্রতিটি স্বাদ। ইবন কাসীর একে সবচেয়ে ব্যাপক মত বলেন। মুয়াসসারও লেখে: সব ধরনের নিয়ামত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an spells Mujahid's words out: food, clothes, house, wife, children, authority and honour. It adds that the ear, the eye and the heart hold millions of blessings, and that a person will be asked how they used them at every moment of life. At-Tabari's wording, all of the delight, leaves none of the earlier answers outside the question: the honey in Sa'id's cup, the safety Ibn Mas'ud named, the hearing and sight Ibn 'Abbas named. That is his own preference.",
+            "bn": "মাআরিফুল কুরআন মুজাহিদের কথাটা খুলে লেখে: খাবার, পোশাক, ঘর, স্ত্রী, সন্তান, ক্ষমতা আর সম্মান। আরও বলে, কান, চোখ আর অন্তরের ভেতরে আছে লাখো নিয়ামত, আর জীবনের প্রতিটি মুহূর্তে মানুষ এগুলো কীভাবে কাজে লাগিয়েছে, তা জিজ্ঞেস করা হবে। তাবারীর কথা হলো 'সব নিয়ামত'। তাতে আগের কোনো জবাবই প্রশ্নের বাইরে থাকে না: সাঈদের পেয়ালার মধু, ইবন মাসউদের বলা নিরাপত্তা, ইবন আব্বাসের বলা শোনা আর দেখা। এ তাঁর নিজের পছন্দের মত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rebuke for One, Honour for Another",
+          "bn": "কারও জন্য ধমক, কারও জন্য সম্মান"
+        },
+        "p": [
+          {
+            "en": "Is everyone asked? Al-Baghawi opens with Muqatil: the verse means the disbelievers of Makkah, who lived in comfort and will be asked about the thanks they did not give, having worshipped other than the Lord of that delight. He says this is al-Hasan's view, and al-Qurtubi quotes al-Hasan saying that only the people of the Fire are asked about it. A report about Abu Bakr (RA) is relayed for this side by al-Qushayri; it was not confirmed here, so it is only named. Others make it general: Qatada says Allah will ask everyone who was given a blessing, and Ma'arif says all of you.",
+            "bn": "সবাইকেই কি জিজ্ঞেস করা হবে? বাগাভী শুরু করেন মুকাতিলের কথা দিয়ে: এখানে উদ্দেশ্য মক্কার কাফিররা। তারা আরামে ছিল, অথচ নিয়ামতের রবকে ছেড়ে অন্যের ইবাদত করেছে। যে শুকরিয়া তারা আদায় করেনি, তা নিয়েই তাদের জিজ্ঞেস করা হবে। বাগাভী বলেন, হাসানের মতও এটাই। কুরতুবীও হাসানের কথা আনেন যে এ প্রশ্ন শুধু জাহান্নামীদের জন্য। এ মতের পক্ষে কুশাইরী আবু বকর (রাঃ)-কে নিয়ে একটি বর্ণনা আনেন। তা এখানে যাচাই করা যায়নি, তাই শুধু উল্লেখ করা হলো। অন্যদের কাছে কথাটা সবার জন্য। কাতাদা বলেন, যাকেই নিয়ামত দেওয়া হয়েছে, আল্লাহ তাকেই জিজ্ঞেস করবেন। মাআরিফ বলে, তোমাদের সবাইকে।"
+          },
+          {
+            "en": "Al-Mawardi, in al-Qurtubi, says the question covers believer and disbeliever, but it does not sound the same to both. For the believer it is good news, that the delight of this world and the next will be joined for him; for the disbeliever, a rebuke. Al-Qushayri reconciles the reports the same way: all are asked, and the believer's question is an honour, because he gave thanks. Al-Qurtubi calls this good, since the wording is general. The verse licenses nothing against any living person or community, and no one can say how another's question will go.",
+            "bn": "কুরতুবীর বর্ণনায় মাওয়ার্দী বলেন, প্রশ্নটা মুমিন আর কাফির দুজনের জন্যই, তবে দুজনের কানে তা একরকম শোনায় না। মুমিনের জন্য এ সুসংবাদ: দুনিয়া আর আখিরাতের নিয়ামত তার জন্য এক করে দেওয়া হবে। কাফিরের জন্য এ ধমক। কুশাইরীও বর্ণনাগুলো এভাবেই মেলান: সবাইকে জিজ্ঞেস করা হবে, আর মুমিনের প্রশ্নটা সম্মানের, কারণ সে শুকরিয়া আদায় করেছে। কুরতুবী একে সুন্দর মত বলেন, কারণ আয়াতের শব্দ ব্যাপক। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কার প্রশ্ন কেমন হবে, তা অন্য কেউ বলতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Worth Preparing",
+          "bn": "জবাবটা আজই গুছিয়ে রাখা"
+        },
+        "p": [
+          {
+            "en": "In 14:34 the favours of Allah are too many to count; here they are asked about. No one, then, can come with a finished list, and the reflection on 14:34 takes up what thanks can look like when the counting fails. What these commentaries ask for is nearer: thanks, Allah's right given, and the gift not turned against Him. The surah that began with the chase for more, in 102:1 and 102:2, ends by pointing back at the cup already poured. Drink it, name who gave it, and let one good use of it be today's answer.",
+            "bn": "১৪:৩৪ আয়াতে আল্লাহর নিয়ামত গুনে শেষ করা যায় না, আর এখানে সেই নিয়ামত নিয়েই প্রশ্ন। তাহলে পুরো তালিকা হাতে নিয়ে কেউ হাজির হতে পারবে না। গোনা যেখানে হার মানে, সেখানে শুকরিয়া কেমন হতে পারে, ১৪:৩৪ আয়াতের আলোচনায় তা আছে। এ তাফসীরগুলো যা চায়, তা আরও কাছের: শুকরিয়া, আল্লাহর হক আদায়, আর তাঁর দান দিয়ে তাঁর নাফরমানি না করা। সূরাটি ১০২:১ ও ১০২:২ আয়াতে শুরু হয়েছিল বেশি পাওয়ার দৌড় দিয়ে। শেষে ফিরিয়ে আনে সেই পেয়ালার কাছে, যা আগেই ভরা। পান করুন, কে দিয়েছেন তাঁর নাম নিন, আর এর একটা ভালো ব্যবহারই হোক আজকের জবাব।"
+          }
+        ]
+      }
+    ]
   }
 });
