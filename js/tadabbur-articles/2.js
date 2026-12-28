@@ -25227,6 +25227,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:285": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Surah Sums Up Its People",
+          "bn": "এক সূরার শেষে মানুষের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Amana ar-rasulu bima unzila ilayhi min rabbihi wal-mu'minun: the Messenger has believed in what was sent down to him from his Lord, and so have the believers. Only one verse follows. Al-Qurtubi gives az-Zajjaj's account of why this one stands here. The surah has set out prayer and zakah, hajj, menstruation and divorce, the stories of the prophets and the ruling on riba. Then 2:284 declares Allah's greatness, and this verse reports that the Prophet ﷺ and the believers held all of it to be true.",
+            "bn": "আমানার রাসূলু বিমা উনযিলা ইলাইহি মির রব্বিহী ওয়াল মু'মিনূন: রাসূল তাঁর রবের পক্ষ থেকে যা তাঁর কাছে নাযিল হয়েছে তাতে ঈমান এনেছেন, মুমিনরাও। এরপর সূরায় বাকি থাকে আর একটিমাত্র আয়াত। আয়াতটি এখানে কেন, সে বিষয়ে কুরতুবী যাজ্জাজের কথা আনেন। এই সূরায় এসেছে সালাত ও যাকাত, হজ, হায়েয ও তালাকের বিধান, নবীদের কাহিনি আর সুদের হুকুম। তারপর ২:২৮৪ আল্লাহর মহিমা ঘোষণা করে। আর এই আয়াত জানায়, নবী ﷺ ও মুমিনরা এর সবটুকুকেই সত্য বলে মেনেছেন।"
+          },
+          {
+            "en": "As-Sa'di finds a link inside the surah. Earlier the believers were commanded: say, we believe in Allah and in what was sent down to us (2:136). Here Allah reports that the Messenger ﷺ and those with him did believe in these foundations. A command has become a description. The fear that came just before, when the Companions were taught to say we hear and we obey, is told in the reflection on 2:284, and the easing that followed belongs to 2:286. This reflection stays with the faith itself and the answer it gave.",
+            "bn": "সা'দী সূরার ভেতরেই একটি যোগসূত্র খুঁজে পান। আগে মুমিনদের হুকুম দেওয়া হয়েছিল: বলো, আমরা ঈমান এনেছি আল্লাহর উপর আর যা আমাদের কাছে নাযিল হয়েছে তার উপর (২:১৩৬)। এখানে আল্লাহ জানাচ্ছেন, রাসূল ﷺ ও তাঁর সঙ্গীরা এসব মূল বিষয়ে সত্যিই ঈমান এনেছেন। যা ছিল হুকুম, তা এখন তাঁদের পরিচয়। এর ঠিক আগে সাহাবীরা ভয় পেয়েছিলেন, তখন তাঁদের শেখানো হয়েছিল 'আমরা শুনলাম ও মানলাম'। সে ঘটনা আছে ২:২৮৪ আয়াতের আলোচনায়, আর পরের সহজ করে দেওয়ার কথা ২:২৮৬ আয়াতে। এই আলোচনা থাকবে ঈমান আর তার জবাবটুকু নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Messenger Himself Believed",
+          "bn": "রাসূল নিজেও ঈমান আনলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains amana as two things together: the Messenger ﷺ held it true and acknowledged it. What he held true was all that the revealed Book contains: lawful and unlawful, promise and threat, command and prohibition, and its other meanings. Al-Muyassar adds that it was his due to be certain of it. A short remark of the Prophet ﷺ on this verse is relayed by at-Tabari from Qatadah, who says only that it was mentioned to them, so it is noted here and not quoted.",
+            "bn": "তাবারীর ব্যাখ্যায় আমানা শব্দে দুটি কথা একসঙ্গে আছে: রাসূল ﷺ সত্য বলে মেনেছেন এবং স্বীকার করেছেন। কী মেনেছেন? নাযিল হওয়া কিতাবে যা কিছু আছে তার সব: হালাল ও হারাম, সুসংবাদ ও সতর্কবাণী, আদেশ ও নিষেধ, আর তার বাকি সব অর্থ। মুয়াসসার যোগ করে, এতে দৃঢ় বিশ্বাস রাখা তাঁর জন্য যথার্থই ছিল। আয়াতটি নিয়ে নবী ﷺ-এর একটি ছোট মন্তব্যও তাবারী কাতাদার সূত্রে এনেছেন। কাতাদা শুধু এটুকু বলেন যে কথাটি তাঁদের কাছে উল্লেখ করা হয়েছে। তাই এখানে তার উল্লেখ রইল, উদ্ধৃতি নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notices that the verse calls him the Messenger instead of using his name, and so makes his honour plain. It notices the order too. His faith is described first and the faith of the other believers after it, though all share in faith as such. From this it draws a difference of degree: his knowledge rests on seeing and hearing, while others believe without seeing. As-Sa'di also says that he surpassed the believers, and all the messengers, in upholding faith and its duties.",
+            "bn": "মাআরিফুল কুরআন খেয়াল করিয়ে দেয়, আয়াতটি তাঁর নাম নেয়নি, তাঁকে ডেকেছে রাসূল বলে। এতেই তাঁর মর্যাদা স্পষ্ট হয়ে যায়। কথার ক্রমও লক্ষ করার মতো। আগে এসেছে তাঁর ঈমানের কথা, তারপর অন্য মুমিনদের, যদিও ঈমানের সম্পদে সবাই শরিক। এ থেকে মাআরিফুল কুরআন স্তরের তফাত বোঝে: তাঁর জ্ঞান দেখা ও শোনার উপর দাঁড়ানো, আর অন্যরা ঈমান আনে না দেখে। সা'দীও বলেন, ঈমান ও তার হক আদায়ে তিনি মুমিনদের ছাড়িয়ে গেছেন, এমনকি সব রাসূলকেও।"
+          },
+          {
+            "en": "Yet one sentence holds them together. As-Sa'di calls it a great honour for the believers that they are joined to the Messenger ﷺ and that a single report is given of them all. He draws a second point from it: the Prophet ﷺ shares with his community in being addressed by the law, and he carried it out completely. The one who brought the message was also one of those it spoke to.",
+            "bn": "তবু একই বাক্য তাঁদের এক জায়গায় ধরে রাখে। সা'দীর মতে মুমিনদের জন্য এটা বিরাট সম্মান যে রাসূল ﷺ-এর সঙ্গে তাঁদের জুড়ে দেওয়া হয়েছে, আর সবার সম্পর্কে দেওয়া হয়েছে একটিই খবর। এখান থেকে তিনি আরেকটি কথা বের করেন। শরীয়তের সম্বোধন যেমন উম্মতের দিকে, তেমনি নবী ﷺ-এর দিকেও, আর তিনি তা পূর্ণভাবে পালন করেছেন। যিনি বার্তা এনেছেন, বার্তাটি তাঁকেও উদ্দেশ করে বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb for Each Believer",
+          "bn": "প্রত্যেক মুমিনের আলাদা ঈমান"
+        },
+        "p": [
+          {
+            "en": "Kullun amana billahi wa mala'ikatihi wa kutubihi wa rusulih: each has believed in Allah, His angels, His books and His messengers. A whole group has just been named, but the verb is singular. Al-Baghawi explains that it means every single one of them, and that is why the verb was made singular. A community is being praised, and its faith is counted person by person. He does not spell out what follows from that, but it is hard to miss: nobody believes on another's behalf.",
+            "bn": "কুল্লুন আমানা বিল্লাহি ওয়া মালাইকাতিহী ওয়া কুতুবিহী ওয়া রুসুলিহ: প্রত্যেকে ঈমান এনেছে আল্লাহর উপর, তাঁর ফেরেশতাদের, তাঁর কিতাবসমূহের ও তাঁর রাসূলদের উপর। এইমাত্র গোটা এক দলের কথা হলো, অথচ ক্রিয়াটি একবচন। বাগাভী বুঝিয়ে দেন, এর অর্থ তাঁদের প্রতিটি মানুষ, তাই ক্রিয়াটি একবচনে এসেছে। প্রশংসা হচ্ছে একটি জামাতের, কিন্তু ঈমান গোনা হচ্ছে একজন একজন করে। এর ফল কী দাঁড়ায়, তিনি তা খুলে বলেননি। তবে কথাটা চোখ এড়ানোর নয়: একজনের হয়ে আরেকজন ঈমান আনে না।"
+          },
+          {
+            "en": "Al-Muyassar spells out the four: Allah as Lord and God, with the attributes of majesty and perfection; the noble angels that are His; the books He sent down; the messengers He sent to His creation. A narration that none of these commentaries attaches to the verse keeps the same order. In Sahih Muslim (8), 'Umar ibn al-Khattab (RA) reports that Jibril (AS), not yet recognised by those present, asked the Prophet ﷺ about faith.",
+            "bn": "মুয়াসসার চারটি বিষয় খুলে বলে: রব ও ইলাহ হিসেবে আল্লাহ, যাঁর আছে মহিমা ও পূর্ণতার সব গুণ; আল্লাহর সম্মানিত ফেরেশতারা; তাঁর নাযিল করা কিতাব; সৃষ্টির কাছে তাঁর পাঠানো রাসূল। একটি হাদীসেও ঠিক এই ক্রম পাওয়া যায়, যদিও এসব তাফসীরের কোনোটি তা এই আয়াতের সঙ্গে জোড়েনি। সহীহ মুসলিমে (৮) উমর ইবনুল খাত্তাব (রাঃ) বর্ণনা করেন, জিবরীল (আঃ) এসে নবী ﷺ-কে ঈমান সম্পর্কে জিজ্ঞেস করলেন। উপস্থিত কেউ তখনো তাঁকে চিনতে পারেননি।"
+          },
+          {
+            "en": "He replied: \"That you affirm your faith in Allah, in His angels, in His Books, in His Apostles, in the Day of Judgment, and you affirm your faith in the Divine Decree about good and evil.\" The first four are the four of this verse, one after another. The fifth is not in the verse's list, but the believers acknowledge it in their own words before the verse ends: to You is the destination.",
+            "bn": "তিনি জবাব দিলেন: \"তুমি ঈমান আনবে আল্লাহর উপর, তাঁর ফেরেশতাদের উপর, তাঁর কিতাবসমূহের উপর, তাঁর রাসূলদের উপর ও শেষ দিনের উপর, আর ঈমান আনবে তাকদীরের ভালো ও মন্দের উপর।\" (আমাদের অনুবাদ) প্রথম চারটি এই আয়াতেরই চারটি, একটির পর একটি। পঞ্চমটি আয়াতের তালিকায় নেই। কিন্তু আয়াত শেষ হওয়ার আগে মুমিনরা নিজেদের মুখেই তা স্বীকার করে: আর আপনার দিকেই ফিরে যাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Books, or His Book",
+          "bn": "কিতাবসমূহ, না কিতাব"
+        },
+        "p": [
+          {
+            "en": "One word in the list has two established readings. Most readers have wa kutubihi, and His books. Al-Qurtubi and al-Baghawi name Hamza and al-Kisa'i for wa kitabihi, and His book. At-Tabari explains the difference: the plural means all the books Allah sent down to His prophets and messengers, and the singular means the Qur'an, sent down to His Prophet Muhammad ﷺ.",
+            "bn": "তালিকার একটি শব্দের দুটি প্রতিষ্ঠিত কিরাআত আছে। বেশির ভাগ কারী পড়েন ওয়া কুতুবিহী, তাঁর কিতাবসমূহ। ওয়া কিতাবিহী, তাঁর কিতাব, এই পাঠের জন্য কুরতুবী ও বাগাভী হামযা ও কিসাঈর নাম নেন। তাবারী অর্থের তফাতটা বুঝিয়ে দেন। বহুবচনে বোঝায় আল্লাহ তাঁর নবী-রাসূলদের উপর যত কিতাব নাযিল করেছেন তার সব। একবচনে বোঝায় কুরআন, যা তিনি নাযিল করেছেন তাঁর নবী মুহাম্মাদ ﷺ-এর উপর।"
+          },
+          {
+            "en": "The two need not pull apart. Al-Baghawi records another view of the singular, that it is plural in meaning, as in 2:213, where Allah sent the prophets and sent down with them the Book. Al-Qurtubi says that if the word names the whole kind, the two readings come out equal. At-Tabari reports that Ibn 'Abbas read the singular and said: the Book is more than the books. He accepts this as a known way of speaking, but prefers the plural, since the words around it, angels and messengers, are plural.",
+            "bn": "দুই পাঠকে আলাদা পথে যেতেই হবে, এমন নয়। বাগাভী একবচনের আরেকটি ব্যাখ্যা জানান: শব্দ একবচন হলেও অর্থ বহুবচন, যেমন ২:২১৩ আয়াতে আল্লাহ নবীদের পাঠালেন আর তাঁদের সঙ্গে নাযিল করলেন কিতাব। কুরতুবী বলেন, শব্দটি যদি গোটা শ্রেণির নাম হয়, তবে দুই কিরাআত সমান হয়ে যায়। তাবারী জানান, ইবন আব্বাস (রাঃ) একবচনে পড়তেন আর বলতেন: কিতাবসমূহের চেয়ে কিতাব বেশি। তাবারী মানেন, এভাবে বলার চল আছে। তবু তাঁর পছন্দ বহুবচন, কারণ আশপাশের শব্দ ফেরেশতা ও রাসূলও বহুবচন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From They to We",
+          "bn": "তাদের কথা থেকে আমাদের কথায়"
+        },
+        "p": [
+          {
+            "en": "So far the verse has spoken about people. Suddenly they are speaking: la nufarriqu bayna ahadin min rusulih, we make no distinction between any of His messengers. At-Tabari says that they say has been left out, because the sentence already points to it. He compares 13:23 and 13:24, where the angels enter from every gate and the next words are simply peace be upon you. Al-Qurtubi adds 3:191, where people reflecting on creation are all at once heard saying: our Lord, You did not create this in vain.",
+            "bn": "এতক্ষণ আয়াতটি মানুষের কথা বলছিল। হঠাৎ তারা নিজেরাই কথা বলে ওঠে: লা নুফাররিকু বাইনা আহাদিম মির রুসুলিহ, আমরা তাঁর রাসূলদের কারও মধ্যে পার্থক্য করি না। তাবারী বলেন, এখানে 'তারা বলে' কথাটি উহ্য, কারণ বাক্য নিজেই সেদিকে ইশারা করে। তিনি তুলনা দেন ১৩:২৩ ও ১৩:২৪ আয়াতের সঙ্গে। সেখানে ফেরেশতারা প্রতিটি দরজা দিয়ে ঢোকেন, আর পরের কথাই হলো তোমাদের উপর সালাম। কুরতুবী যোগ করেন ৩:১৯১। সৃষ্টি নিয়ে ভাবতে থাকা মানুষের মুখে সেখানে হঠাৎ শোনা যায়: হে আমাদের রব, আপনি এসব অনর্থক সৃষ্টি করেননি।"
+          },
+          {
+            "en": "Ya'qub reads the verb in the third person, la yufarriqu. Al-Baghawi takes that in two ways: it speaks of the Messenger ﷺ, or it means that none of them makes a distinction. At-Tabari prefers we, which he describes as the reading carried by wide transmission. And who says the next line, we hear and we obey? At-Tabari answers, all of the believers; al-Muyassar, the Messenger and the believers. Ma'arif al-Qur'an hears in it what the Companions had said when the Prophet ﷺ directed them.",
+            "bn": "ইয়াকুবের কিরাআতে 'আমরা করি না' নেই, আছে লা ইউফাররিকু, 'সে পার্থক্য করে না'। বাগাভী এর দুটি অর্থ দেন: কথাটি রাসূল ﷺ সম্পর্কে, অথবা তাঁদের কেউই পার্থক্য করেন না। তাবারীর পছন্দ 'আমরা' পাঠ, যাকে তিনি ব্যাপক সূত্রে বর্ণিত বলেন। তাহলে পরের কথাটি কার, আমরা শুনলাম ও মানলাম? তাবারীর জবাব, সব মুমিনের। মুয়াসসারের জবাব, রাসূল ও মুমিনদের। আর মাআরিফুল কুরআন এতে শোনে সাহাবীদের সেই কথা, যা তাঁরা নবী ﷺ-এর নির্দেশে বলেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Messenger Set Aside",
+          "bn": "একজন রাসূলও বাদ নয়"
+        },
+        "p": [
+          {
+            "en": "The Arabic says bayna ahadin, between one, where a listener might expect a plural. Al-Baghawi and al-Qurtubi answer that ahad covers one and many alike, and both cite 69:47, where a plural word describes it. Al-Muyassar gives the sense: we do not believe in some of them and deny others, but believe in them all. At-Tabari says what that belief affirms: that what they brought was from Allah, and that they called people to Allah and to obeying Him.",
+            "bn": "আরবিতে আছে বাইনা আহাদিন, 'একজনের মধ্যে', যেখানে শ্রোতা হয়তো বহুবচন আশা করত। বাগাভী ও কুরতুবীর জবাব, আহাদ শব্দটি একজনকেও বোঝায়, অনেককেও। দুজনেই প্রমাণ দেন ৬৯:৪৭ আয়াত থেকে, যেখানে এর বর্ণনায় এসেছে বহুবচন শব্দ। মুয়াসসার অর্থটা বলে দেয়: আমরা তাঁদের কাউকে মানি আর কাউকে অস্বীকার করি, এমন নয়; আমরা সবার উপরই ঈমান আনি। এই ঈমান কী স্বীকার করে, তাবারী তা জানান: রাসূলরা যা এনেছেন তা আল্লাহর কাছ থেকে, আর তাঁরা ডেকেছেন আল্লাহর দিকে ও তাঁর আনুগত্যের দিকে।"
+          },
+          {
+            "en": "Ibn Kathir describes the messengers as the believers see them: all truthful, righteous, rightly guided and guiding to the ways of good, even though some, by Allah's permission, replaced the law of others, until the law of Muhammad ﷺ, the last of the prophets, replaced them all. So a difference in law is no ground for rejecting whoever brought it. The clause does not deny a difference in rank either; 2:253 speaks of that, and its own reflection takes it up.",
+            "bn": "মুমিনের চোখে রাসূলরা কেমন, ইবন কাসীর তার ছবি দেন। তাঁরা সবাই সত্যবাদী, নেককার, সঠিক পথের পথিক, আর কল্যাণের পথ দেখান। অথচ আল্লাহর অনুমতিতে তাঁদের কারও শরীয়ত অন্যের শরীয়তকে রহিত করেছে, শেষে শেষ নবী মুহাম্মাদ ﷺ-এর শরীয়ত সবগুলোকে রহিত করেছে। তাই শরীয়ত আলাদা বলে কোনো রাসূলকে অস্বীকার করার যুক্তি থাকে না। মর্যাদার তফাতও এই বাক্য অস্বীকার করে না। সে কথা আছে ২:২৫৩ আয়াতে, আর সেখানকার আলোচনাতেই তা ধরা হয়েছে।"
+          },
+          {
+            "en": "The commentators set this against people who accepted some messengers and denied others. At-Tabari carries Ibn Zayd's sketch of such talk, which he ascribes to the Children of Israel: so-and-so is a prophet, so-and-so is not; in this one we believe, in that one we do not. The verse praises a faith; it licenses nothing against any Jew, Christian or other person living today. Its use is as a test of one's own belief. The opposite wish, to take some and leave some, is described in 4:150.",
+            "bn": "তাফসীরকারেরা এর বিপরীতে রাখেন তাদের, যারা কিছু রাসূলকে মেনেছে, কিছু রাসূলকে অস্বীকার করেছে। তাবারী ইবন যায়দের মুখে সে রকম কথার নমুনা আনেন, যা তিনি বনী ইসরাঈলের বলে উল্লেখ করেন: অমুক নবী, অমুক নবী নয়; অমুককে মানি, অমুককে মানি না। আয়াতটি একটি ঈমানের প্রশংসা করে। আজকের কোনো ইহুদি, খ্রিস্টান বা অন্য কারও বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। এর কাজ নিজের ঈমান যাচাই করা। এর উল্টো ইচ্ছা, কিছু মানা আর কিছু ছাড়া, তার বর্ণনা আছে ৪:১৫০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard, and Then Done",
+          "bn": "শোনা, তারপর করে দেখানো"
+        },
+        "p": [
+          {
+            "en": "Wa qalu sami'na wa ata'na: and they said, we hear and we obey. At-Tabari fills in both verbs: we heard our Lord's word, His command and His prohibition, and we obeyed Him in the duties He laid on us, and submitted. Ibn Kathir sees more steps: we heard Your word, our Lord, understood it, upheld it and acted by what it requires. As-Sa'di calls it a commitment that covers all the Prophet ﷺ brought, from the Book and the Sunnah.",
+            "bn": "ওয়া কালূ সামি'না ওয়া আতা'না: আর তারা বলল, আমরা শুনলাম ও মানলাম। দুটি ক্রিয়াই তাবারী খুলে দেন। আমরা শুনেছি আমাদের রবের কথা, তাঁর আদেশ ও নিষেধ। আর তিনি যেসব ফরজ আমাদের উপর দিয়েছেন তাতে তাঁর আনুগত্য করেছি, নিজেদের সঁপে দিয়েছি। ইবন কাসীর এতে আরও কয়েকটি ধাপ দেখেন: হে আমাদের রব, আমরা আপনার কথা শুনেছি, বুঝেছি, তার হক আদায়ে দাঁড়িয়েছি, তার দাবি অনুযায়ী আমল করেছি। সা'দীর কাছে এ এক অঙ্গীকার। নবী ﷺ কিতাব ও সুন্নাহর যা কিছু এনেছেন, তার সবই এর আওতায়।"
+          },
+          {
+            "en": "What sort of hearing is this? Al-Qurtubi gives two explanations. Either something is left unsaid, and the sense is that we heard as people who accept. Or hearing here itself means accepting, as in the words sami'a Allahu liman hamidah, and then nothing is missing. Either way, he says, the statement implies praise for whoever makes it.",
+            "bn": "এ কেমন শোনা? কুরতুবী দুটি ব্যাখ্যা দেন। হয় এখানে একটি কথা উহ্য আছে, অর্থ হলো: আমরা শুনেছি কবুল করার শোনা। নয়তো শোনা মানেই এখানে কবুল করা, যেমন বলা হয় সামিআল্লাহু লিমান হামিদাহ; তখন আর কিছু উহ্য ধরতে হয় না। যেভাবেই নেওয়া হোক, তিনি বলেন, এ কথা যে বলে তার প্রশংসাই এতে ফুটে ওঠে।"
+          },
+          {
+            "en": "Al-Qurtubi sets this answer beside its opposite, which the Children of Israel gave: we hear and we disobey. The surah quotes those words in 2:93, and the scene is told there. He compares the two answers by what they led to. Praise, and relief from hardship over passing thoughts, he calls the fruit of obedience; blame and added hardship, the fruit of disobedience. What the comparison sets before a reader is two answers, and no charge against any community alive now.",
+            "bn": "কুরতুবী এই জবাবের পাশে রাখেন এর উল্টোটি, যা বনী ইসরাঈল দিয়েছিল: আমরা শুনলাম ও অমান্য করলাম। সূরায় সে কথা এসেছে ২:৯৩ আয়াতে, ঘটনাটিও আছে সেখানকার আলোচনায়। দুই জবাবের তুলনা তিনি করেন ফল দিয়ে। প্রশংসা পাওয়া, আর মনে উঁকি দেওয়া ভাবনার কষ্ট উঠে যাওয়া, এ হলো আনুগত্যের ফল। নিন্দা আর বাড়তি কষ্ট হলো অবাধ্যতার ফল। এই তুলনা পাঠকের সামনে রাখে দুটি জবাব, আজকের কোনো সম্প্রদায়ের বিরুদ্ধে কোনো অভিযোগ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiveness After Obedience",
+          "bn": "মেনে নেওয়ার পরও মাগফিরাত"
+        },
+        "p": [
+          {
+            "en": "Ghufranaka rabbana: Your forgiveness, our Lord. There is a noun here and no verb. At-Tabari says the noun stands in place of a request, forgive us, just as people say shukran lillah and mean, thank Allah. Az-Zajjaj, in al-Qurtubi, supplies forgive as well; others supply we seek, or we ask. At-Tabari defines what is asked for: that Allah cover a person's sins, not expose him by them in this world or the next, and pardon him their punishment.",
+            "bn": "গুফরানাকা রব্বানা: আপনার মাগফিরাত চাই, হে আমাদের রব। আরবিতে এখানে আছে শুধু একটি বিশেষ্য, কোনো ক্রিয়া নেই। তাবারী বলেন, বিশেষ্যটি এসেছে আবেদনের জায়গায়, অর্থাৎ আমাদের মাফ করুন। লোকে যেমন বলে শুকরান লিল্লাহ, আর বোঝায় আল্লাহর শোকর করো। কুরতুবীর উদ্ধৃতিতে যাজ্জাজও ধরেন 'মাফ করুন'। অন্যরা ধরেন 'আমরা চাই' বা 'আমরা প্রার্থনা করি'। কী চাওয়া হচ্ছে, তাবারী তাও বলে দেন: আল্লাহ যেন গুনাহ ঢেকে রাখেন, দুনিয়া ও আখিরাতে তা দিয়ে অপদস্থ না করেন, আর শাস্তি মাফ করে দেন।"
+          },
+          {
+            "en": "Why ask this straight after saying we obey? As-Sa'di finds the plea inside the commitment: they are begging Allah to help them carry it out, and to forgive the duties they fall short in and the forbidden things they commit. Then comes wa ilayka al-masir, and to You is the destination. Al-Qurtubi calls it an acknowledgement of resurrection and of standing before Allah. At-Tabari ties it to the request: to You is our return, so forgive us our sins.",
+            "bn": "এইমাত্র তারা বলল, আমরা মানলাম। তাহলে সঙ্গে সঙ্গে মাফ চাওয়া কেন? সা'দী এই মিনতি খুঁজে পান অঙ্গীকারের ভেতরেই। তারা আল্লাহর কাছে কাকুতি করছে, তিনি যেন তা পালনে সাহায্য করেন, আর ফরজে যে ঘাটতি থাকে ও যে হারাম তারা করে ফেলে তা মাফ করেন। তারপর আসে ওয়া ইলাইকাল মাসীর, আর আপনার দিকেই ফিরে যাওয়া। কুরতুবীর মতে এ হলো পুনরুত্থান আর আল্লাহর সামনে দাঁড়ানোর স্বীকৃতি। তাবারী একে আবেদনের সঙ্গে জুড়ে দেন: আপনার কাছেই আমাদের ফেরা, তাই আমাদের গুনাহ মাফ করুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given by Night, Recited by Night",
+          "bn": "রাতে পাওয়া, রাতে পড়া"
+        },
+        "p": [
+          {
+            "en": "When was this verse given? Al-Qurtubi relays from al-Hasan, Mujahid and ad-Dahhak that it belongs to the account of the Mi'raj. Others disagree, he says, because that night was in Makkah and the whole surah is Madinan. The long story he tells with the first view has no chain there, so it is only mentioned. Sahih Muslim (173) counts the closing verses of al-Baqarah among three gifts of the Night Journey; its wording is with 53:14. The difference is left as it stands.",
+            "bn": "আয়াতটি কখন দেওয়া হলো? হাসান, মুজাহিদ ও দাহহাক থেকে কুরতুবী আনেন যে এটি মিরাজের ঘটনার অংশ। তিনি জানান, অন্যরা তা মানেন না, কারণ মিরাজের রাত ছিল মক্কায় আর এই গোটা সূরা মাদানী। প্রথম মতের সঙ্গে তিনি যে লম্বা কাহিনি বলেন, সেখানে তার কোনো সনদ নেই। তাই এখানে শুধু তার উল্লেখ রইল। সহীহ মুসলিমের (১৭৩) এক বর্ণনায় বাকারার শেষ আয়াতগুলো রাতের সফরের তিনটি উপহারের একটি। তার কথাগুলো আছে ৫৩:১৪ আয়াতের আলোচনায়। মতভেদটি মতভেদ হিসেবেই রইল।"
+          },
+          {
+            "en": "One hadith on the merit of the two closing verses is in al-Bukhari (5009), that they suffice whoever recites them at night; it is quoted with 2:286. As-Sa'di explains suffice as: against all evils, because of the great meanings they hold. So recite this verse tonight, a clause at a time. Which messenger do I claim to believe in and know almost nothing about? Which command have I heard this week and not yet obeyed? Then ask, and mean it: Your forgiveness, our Lord.",
+            "bn": "শেষ দুই আয়াতের ফজিলত নিয়ে একটি হাদীস আছে বুখারীতে (৫০০৯)। যে রাতে এ দুটি পড়ে, তার জন্য এ দুটিই যথেষ্ট। তার উদ্ধৃতি আছে ২:২৮৬ আয়াতের আলোচনায়। সা'দীর ব্যাখ্যায় যথেষ্ট মানে সব অনিষ্ট থেকে, কারণ আয়াত দুটির অর্থ বড় মহৎ। তাই আজ রাতে এই আয়াতটি পড়ুন একটু একটু করে। কোন রাসূলকে মানি বলে দাবি করি, অথচ তাঁর সম্পর্কে প্রায় কিছুই জানি না? এ সপ্তাহে কোন হুকুম শুনেছি, কিন্তু এখনো মানিনি? তারপর মন থেকে চান: আপনার মাগফিরাত চাই, হে আমাদের রব।"
+          }
+        ]
+      }
+    ]
+  },
   "2:286": {
     "sections": [
       {

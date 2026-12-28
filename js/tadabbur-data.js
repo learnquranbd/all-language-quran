@@ -69843,6 +69843,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep faith with whatever is placed in your hands, however small, and return today what is not yours, before it has to be carried openly on the Day of Resurrection.",
     "lessonBn": "হাতে যা আমানত আছে, যত ছোটই হোক, তার হক রক্ষা করুন। আর যা আপনার নয় তা আজই ফিরিয়ে দিন, কিয়ামতের দিন সবার সামনে বয়ে আনার আগেই।"
+  },
+  "2:285": {
+    "reflectionEn": "A long surah of commands is almost over, and it pauses to describe the people who received them. The Messenger ﷺ believed in what came to him from his Lord, and the believers believed with him: in Allah, His angels, His books and His messengers. Then their own voice breaks in. We make no distinction between any of them. We hear, and we obey. What they say next is easy to pass over. They do not ask for praise or list what they have done. They ask for forgiveness, and they remember where the road ends. Obedience did not make them feel finished; it sent them back to their Lord. When I tell Allah that I obey, what do I say after it?",
+    "reflectionBn": "হুকুমে ভরা দীর্ঘ একটি সূরা প্রায় শেষ। ঠিক এখানে এসে সূরাটি থামে, আর যারা সেই হুকুম পেয়েছিল তাদের কথা বলে। রাসূল ﷺ তাঁর রবের কাছ থেকে যা এসেছে তাতে ঈমান এনেছেন। তাঁর সঙ্গে মুমিনরাও ঈমান এনেছে আল্লাহর উপর, তাঁর ফেরেশতা, কিতাব ও রাসূলদের উপর। তারপর হঠাৎ শোনা যায় তাদের নিজেদের গলা। আমরা তাঁদের কারও মধ্যে পার্থক্য করি না। আমরা শুনলাম, আমরা মানলাম। এর পরের কথাটা সহজেই চোখ এড়িয়ে যায়। তারা প্রশংসা চায় না, কী কী করেছে তার তালিকাও দেয় না। তারা মাফ চায়, আর মনে রাখে পথের শেষ কোথায়। আনুগত্য করে তাদের মনে হয়নি যে কাজ শেষ; আনুগত্যই তাদের রবের কাছে ফিরিয়ে এনেছে। আমি যখন আল্লাহকে বলি আমি মানলাম, তারপর কী বলি?",
+    "pointsEn": [
+      "Which part of what Allah sent down do I accept in words but avoid in practice?",
+      "Is there a messenger I say I believe in, yet whose story I have never taken the time to learn?",
+      "When a command reaches me, what usually comes between my hearing it and my obeying it?",
+      "After I do something good, do I feel finished, or do I still ask for forgiveness?",
+      "If I remembered today that my return is to Him, which one decision would I make differently?"
+    ],
+    "pointsBn": [
+      "আল্লাহ যা নাযিল করেছেন, তার কোন অংশ আমি মুখে মানি কিন্তু কাজে এড়িয়ে চলি?",
+      "এমন কোনো রাসূল কি আছেন, যাঁর উপর ঈমান আছে বলি, অথচ তাঁর কাহিনি জানার সময় কখনো করিনি?",
+      "কোনো হুকুম কানে আসার পর তা মানতে গিয়ে সাধারণত কোন জিনিসটা মাঝখানে এসে দাঁড়ায়?",
+      "ভালো কোনো কাজ করার পর কি মনে হয় কাজ শেষ, নাকি তখনো মাফ চাই?",
+      "আজ যদি মনে রাখি যে আমার ফেরা তাঁরই কাছে, তাহলে কোন সিদ্ধান্তটা অন্যভাবে নিতাম?"
+    ],
+    "lessonEn": "Believe in every messenger Allah sent, answer His word with obedience, and finish your obedience by asking for His forgiveness.",
+    "lessonBn": "আল্লাহর পাঠানো প্রত্যেক রাসূলের উপর ঈমান রাখুন, তাঁর কথার জবাব দিন মেনে নিয়ে, আর সেই আনুগত্যের শেষে তাঁর কাছে মাফ চান।"
   }
 };
 
