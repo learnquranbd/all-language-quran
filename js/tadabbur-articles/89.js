@@ -163,6 +163,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "89:3-4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Oaths in Five Words",
+          "bn": "পাঁচ শব্দে তিন শপথ"
+        },
+        "p": [
+          {
+            "en": "Wash-shaf'i wal-watr, wal-layli idha yasr: and by the even and the odd, and by the night when it travels. The first of these verses has two Arabic words and the second has three, and between them they hold three oaths. Al-Qurtubi calls the night the fifth oath, after the dawn, the ten nights, the even and the odd. The dawn and the ten nights belong to the reflection on 89:1; here we stay with the last three.",
+            "bn": "ওয়াশ শাফয়ি ওয়াল ওয়াতর, ওয়াল লাইলি ইযা ইয়াসর: জোড় ও বেজোড়ের শপথ, আর রাতের শপথ, যখন তা পথ চলে। প্রথম আয়াতে দুটি আরবি শব্দ, দ্বিতীয়টিতে তিনটি। এটুকুর ভেতরেই তিনটি শপথ। কুরতুবী রাতকে বলেন পঞ্চম শপথ। তার আগে গেছে ঊষা, দশটি রাত, জোড় আর বেজোড়। ঊষা ও দশ রাতের কথা আছে ৮৯:১ আয়াতের আলোচনায়। এখানে থাকছে শেষের তিনটি।"
+          },
+          {
+            "en": "None of the three comes with an explanation. Ma'arif al-Qur'an says so directly about the first two: the Qur'an has not specified what the even and the odd refer to, and so the commentators gave them different interpretations. The reflection on 89:1 tells the best-known answers in brief. Here we look at what it leaves out, as a selection from a long list. Each reading keeps the name it was reported under, and none is put forward here as the right one.",
+            "bn": "তিনটির একটিরও ব্যাখ্যা সঙ্গে দেওয়া নেই। প্রথম দুটি নিয়ে মাআরিফুল কুরআন কথাটা সোজাসুজি বলে: জোড় আর বেজোড় কী, কুরআন তা ঠিক করে দেয়নি, তাই তাফসীরকারেরা নানা ব্যাখ্যা দিয়েছেন। সবচেয়ে পরিচিত উত্তরগুলো সংক্ষেপে আছে ৮৯:১ আয়াতের আলোচনায়। সেখানে যা বলা হয়নি, লম্বা তালিকা থেকে তার কয়েকটি এখানে বেছে নেওয়া হলো। যে মত যাঁর নামে বর্ণিত, তাঁর নামেই থাকছে। কোনোটিকেই এখানে একমাত্র সঠিক বলে দাঁড় করানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On the Pilgrim's Calendar",
+          "bn": "হজযাত্রীর দিনপঞ্জিতে"
+        },
+        "p": [
+          {
+            "en": "A first family of readings finds the even and the odd in the days of Hajj. The reflection on 89:1 gives the one reported from Ibn 'Abbas (RA) and 'Ikrimah, with 'Arafah as the odd and the Day of Sacrifice as the even. At-Tabari reports the same from ad-Dahhak, who also gave a reason for the oath: Allah swore by these days for the merit He knows them to have above others. Al-Qurtubi adds that an-Nahhas chose this reading.",
+            "bn": "প্রথম একগুচ্ছ মত জোড় ও বেজোড়কে খুঁজে পায় হজের দিনগুলোতে। ইবন আব্বাস (রাঃ) ও ইকরিমা থেকে বর্ণিত মতটি আছে ৮৯:১ আয়াতের আলোচনায়: আরাফার দিন বেজোড়, কুরবানির দিন জোড়। তাবারী দাহহাক থেকেও একই কথা আনেন। শপথ কেন, দাহহাক সে কারণও বলেন। অন্য দিনের তুলনায় এ দিনগুলোর যে ফজিলত, আল্লাহ তা জানেন, তাই এগুলোর শপথ করেছেন। কুরতুবী যোগ করেন, নাহহাস এ মতটিই বেছে নিয়েছেন।"
+          },
+          {
+            "en": "A second reading moves a few days on, to Mina. The reflection on 89:1 notes that Ibn az-Zubayr (RA) drew it from 2:203; in the report Ibn Kathir relays, he was addressing the people when a man stood up and asked. Another report there has him name the middle of the days of tashriq as the even and the last of them as the odd. In al-Qurtubi his even is the eleventh and the twelfth, and his odd the thirteenth. Ibn Zayd, in at-Tabari, cites 2:203 as well: two days after the Day of Sacrifice, then the day of the last departure.",
+            "bn": "দ্বিতীয় মতটি আরও কয়েক দিন এগিয়ে মিনায় গিয়ে থামে। ইবনুয যুবাইর (রাঃ) মতটি নিয়েছেন ২:২০৩ আয়াত থেকে, সে কথা আছে ৮৯:১ আয়াতের আলোচনায়। ইবন কাসীরের আনা বর্ণনায় দেখা যায়, তিনি তখন মানুষের সামনে ভাষণ দিচ্ছিলেন, আর একজন দাঁড়িয়ে প্রশ্নটি করেছিল। সেখানকার আরেক বর্ণনায় তিনি বলেন, তাশরীকের দিনগুলোর মাঝেরটি জোড়, আর শেষেরটি বেজোড়। কুরতুবীর বর্ণনায় তাঁর জোড় হলো এগারো ও বারো তারিখ, বেজোড় তেরো তারিখ। তাবারীর বর্ণনায় ইবন যায়দও ২:২০৩ আয়াতই আনেন: কুরবানির পরের দুই দিন, তারপর শেষ বিদায়ের দিন।"
+          },
+          {
+            "en": "Two reports through Jabir (RA), both raised to the Prophet ﷺ, also touch these days. The reflection on 89:1 takes up the first, relayed by way of Ahmad and an-Nasa'i, and gives Ibn Kathir's reservation about it. The second is at-Tabari's, and Ibn Kathir points out that its wording is at odds with the first. No grading by a collector comes with either in the commentaries read here, so they are mentioned for their topic only.",
+            "bn": "এই দিনগুলো নিয়ে জাবির (রাঃ)-এর সূত্রে দুটি বর্ণনাও আছে, দুটিই নবী ﷺ পর্যন্ত পৌঁছানো। প্রথমটি আসে আহমাদ ও নাসাঈর পথে। সেটির কথা, আর তা নিয়ে ইবন কাসীরের আপত্তি, আছে ৮৯:১ আয়াতের আলোচনায়। দ্বিতীয়টি তাবারীর। ইবন কাসীর ধরিয়ে দেন, এর কথা প্রথমটির সঙ্গে মেলে না। এখানে পড়া তাফসীরগুলোতে কোনোটির সঙ্গেই সংকলকের নিজের দেওয়া মান উল্লেখ নেই। তাই শুধু বিষয়টুকুর উল্লেখ রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rak'ahs, Even and Odd",
+          "bn": "জোড় রাকাত, বেজোড় রাকাত"
+        },
+        "p": [
+          {
+            "en": "A third reading looks at worship that comes round every day. 'Imran ibn Husayn (RA), in at-Tabari, said it is the obligatory prayer, which holds both even and odd. Ar-Rabi' ibn Anas, also in at-Tabari, found both inside Maghrib alone, its two rak'ahs the even and its third the odd. Al-Baghawi has a report from Ibn 'Abbas (RA) that names the morning prayer as the even and Maghrib as the odd. Ibn Kathir's account of Abu al-'Aliyah, ar-Rabi' and others calls Maghrib the witr of the daytime, and counts as odd the witr prayer that ends the night's tahajjud.",
+            "bn": "তৃতীয় মতটি তাকায় রোজকার ইবাদতের দিকে। তাবারীর বর্ণনায় ইমরান ইবন হুসাইন (রাঃ) বলেছেন, এর অর্থ ফরজ নামাজ, যার মধ্যে জোড়ও আছে, বেজোড়ও আছে। তাবারীর বর্ণনাতেই রাবী ইবন আনাস দুটোই পেয়েছেন এক মাগরিবের ভেতরে। তার দুই রাকাত জোড়, আর তৃতীয় রাকাত বেজোড়। বাগাভী ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন, যেখানে ভোরের নামাজ জোড় আর মাগরিব বেজোড়। আবুল আলিয়া, রাবী ও আরও কয়েকজনের মত ইবন কাসীর যেভাবে তুলে ধরেন, তাতে মাগরিব হলো দিনের বিতর। রাতের তাহাজ্জুদের শেষে যে বিতর নামাজ, সেটিও সেখানে বেজোড়ের মধ্যে পড়ে।"
+          },
+          {
+            "en": "A narration raised to the Prophet ﷺ through 'Imran takes up the same question. At-Tirmidhi records it (no. 3342) and grades it gharib, saying he knows it only from Qatadah's narration; its chain includes a man of Basra who is not named. For that reason it is mentioned here and not quoted, and nothing rests on it. The reflection on 89:1 gives Ibn Kathir's judgement on whose words they are.",
+            "bn": "একই প্রশ্ন নিয়ে ইমরান (রাঃ)-এর সূত্রে একটি বর্ণনা নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। তিরমিযী এটি এনেছেন (নং ৩৩৪২) এবং একে গরীব বলেছেন। তাঁর কথায়, কাতাদার বর্ণনা ছাড়া অন্য কোনো পথে এটি তাঁর জানা নেই। এর সনদে বসরার একজন মানুষ আছেন, যাঁর নাম বলা হয়নি। তাই এখানে শুধু উল্লেখ রইল, উদ্ধৃতি নয়, আর এর উপর কিছু দাঁড় করানোও হলো না। কথাটি আসলে কার, সে ব্যাপারে ইবন কাসীরের বিচার আছে ৮৯:১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "One narration shows even and odd meeting in the night prayer, though it does not mention this verse. Muslim records (no. 749) from Ibn 'Umar (RA) that a person asked the Messenger of Allah ﷺ about it, and he said: \"Prayer during the night should consist of pairs of rak'ahs, but if one of you fears morning is near, he should pray one rak'ah which will make his prayer an odd number for him.\" No commentary read here attaches it to these oaths; it stands beside them as a general narration.",
+            "bn": "রাতের নামাজে জোড় আর বেজোড় কীভাবে এসে মেলে, একটি হাদিসে তা দেখা যায়, যদিও সেখানে এ আয়াতের উল্লেখ নেই। মুসলিম (নং ৭৪৯) ইবন উমর (রাঃ) থেকে বর্ণনা করেন, এক ব্যক্তি রাসূলুল্লাহ ﷺ-কে রাতের নামাজের কথা জিজ্ঞেস করলে তিনি বললেন, \"রাতের নামাজ দুই রাকাত দুই রাকাত করে। তবে তোমাদের কেউ যদি ভোর হয়ে যাওয়ার আশঙ্কা করে, সে এক রাকাত পড়ে নেবে। এ রাকাত তার নামাজকে বেজোড় করে দেবে।\" এখানে পড়া কোনো তাফসীর এটিকে এই শপথগুলোর সঙ্গে জোড়েনি। এটি পাশে রাখা একটি সাধারণ বর্ণনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Has No Pair",
+          "bn": "যাঁর কোনো জোড়া নেই"
+        },
+        "p": [
+          {
+            "en": "A fourth reading leaves the calendar behind and takes in everything. The even is creation, and the odd is Allah. Al-Baghawi reports this from Abu Sa'id al-Khudri (RA) and 'Atiyyah al-'Awfi, with a verse beside it: and We created you in pairs (78:8). Abu Salih, in at-Tabari, said that Allah created every thing in pairs, and that Allah is odd, One, the Everlasting Refuge. For the same view al-Qurtubi names Muhammad ibn Sirin, Masruq and Qatadah.",
+            "bn": "চতুর্থ মতটি দিনপঞ্জি ছেড়ে সবকিছুকে নিজের ভেতরে টেনে নেয়। জোড় হলো সৃষ্টি, আর বেজোড় আল্লাহ। বাগাভী এটি বর্ণনা করেন আবু সাঈদ খুদরী (রাঃ) ও আতিয়্যা আল-আওফী থেকে, আর পাশে রাখেন এই আয়াত: আমি তোমাদের সৃষ্টি করেছি জোড়ায় জোড়ায় (৭৮:৮)। তাবারীর বর্ণনায় আবু সালিহ বলেছেন, আল্লাহ প্রতিটি জিনিস জোড়ায় সৃষ্টি করেছেন, আর তিনি নিজে বেজোড়, এক, অমুখাপেক্ষী। একই মতের জন্য কুরতুবী নাম নেন মুহাম্মাদ ইবন সীরীন, মাসরুক ও কাতাদার।"
+          },
+          {
+            "en": "Al-Qurtubi lists the pairs these early voices had in mind: disbelief and faith, misery and happiness, guidance and error, light and darkness, heat and cold, summer and winter. For the odd he cites the opening of Surah al-Ikhlas, 112:1 and 112:2. Ma'arif al-Qur'an draws the contrast in one line: as against all these pairs, Allah is the only One, the odd that has no pair. Everything on that list comes with a counterpart; He has none.",
+            "bn": "কোন কোন জোড়ার কথা তাঁদের মনে ছিল, কুরতুবী তার তালিকা দেন: কুফর ও ঈমান, দুর্ভাগ্য ও সৌভাগ্য, হেদায়েত ও গোমরাহি, আলো ও আঁধার, গরম ও ঠান্ডা, গ্রীষ্ম ও শীত। আর বেজোড়ের জন্য আনেন সূরা ইখলাসের শুরু, ১১২:১ ও ১১২:২। মাআরিফুল কুরআন তফাতটা এক কথায় বলে দেয়: এত জোড়ার বিপরীতে আল্লাহই একমাত্র একক সত্তা, যাঁর কোনো জোড়া নেই। তালিকার প্রতিটি জিনিসের একটি জুড়ি আছে, তাঁর কোনো জুড়ি নেই।"
+          },
+          {
+            "en": "Abu Bakr al-Warraq, quoted by al-Baghawi and al-Qurtubi, looked at the pairs inside a person. The even is the way created qualities come with their opposites: honour and humiliation, power and weakness, knowledge and ignorance. The odd is the way Allah's attributes stand alone: might without humiliation, power without weakness, knowledge without ignorance, life without death. On this reading the even is something each of us can feel from within. The reflection on 89:1 quotes the narration that Allah is witr and loves the witr.",
+            "bn": "আবু বকর আল-ওয়াররাকের কথা বাগাভী ও কুরতুবী দুজনেই এনেছেন। তিনি তাকিয়েছেন মানুষের ভেতরের জোড়াগুলোর দিকে। সৃষ্টির গুণ আসে তার উল্টোটাকে সঙ্গে নিয়ে: সম্মান ও অপমান, ক্ষমতা ও অক্ষমতা, জ্ঞান ও অজ্ঞতা। এটাই জোড়। আর আল্লাহর গুণ একা, তার কোনো উল্টো পিঠ নেই: অপমানহীন সম্মান, অক্ষমতাহীন ক্ষমতা, অজ্ঞতাহীন জ্ঞান, মৃত্যুহীন জীবন। এটাই বেজোড়। এভাবে পড়লে জোড়ের মানে আমরা প্রত্যেকে নিজের ভেতরেই টের পাই। আল্লাহ বেজোড় এবং বেজোড়কে ভালোবাসেন, এই হাদিসটি উদ্ধৃত আছে ৮৯:১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Authorities With Several Answers",
+          "bn": "একই নামে একাধিক উত্তর"
+        },
+        "p": [
+          {
+            "en": "It would be neat if each authority held a single view, but the record is not so neat. Ibn 'Abbas (RA) is reported with several: the two days of Hajj, the two prayers, and the saying that Allah is the odd and you are the even. At-Tabari has ad-Dahhak on 'Arafah and the Sacrifice, while al-Qurtubi has him say that the even is the ten days of Dhul-Hijjah and the odd the three days of Mina. Al-Qurtubi gives 'Ata' the same view; the reflection on 89:1 has a different report from him.",
+            "bn": "প্রত্যেকের একটি করেই মত থাকলে ব্যাপারটা গোছানো হতো, কিন্তু বর্ণনাগুলো অত গোছানো নয়। ইবন আব্বাস (রাঃ)-এর নামেই আছে কয়েকটি: হজের দুই দিন, দুই নামাজ, আর এই কথা যে আল্লাহ বেজোড়, তোমরা জোড়। তাবারীর কাছে দাহহাকের মত আরাফা ও কুরবানির দিন। অথচ কুরতুবীর কাছে তাঁরই কথা, জোড় হলো জিলহজের দশটি দিন, আর বেজোড় মিনার তিনটি দিন। কুরতুবী আতার নামেও এই একই মত দেন। আতার ভিন্ন একটি বর্ণনা আছে ৮৯:১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Muqatil ibn Hayyan offers yet another view, in al-Baghawi and al-Qurtubi: the even is the days and nights, and the odd is the day that has no night after it, the Day of Resurrection. Ibn Kathir ends his own list by noting that at-Tabari did not commit himself to any of these sayings. At-Tabari's reason for leaving the oath wide is in the reflection on 89:1.",
+            "bn": "বাগাভী ও কুরতুবী মুকাতিল ইবন হাইয়ানের আরেকটি মত আনেন। জোড় হলো দিন ও রাত, আর বেজোড় সেই দিন যার পরে আর কোনো রাত নেই, অর্থাৎ কিয়ামতের দিন। ইবন কাসীর নিজের তালিকা শেষ করেন এ কথা জানিয়ে যে তাবারী এসব মতের কোনোটিকেই চূড়ান্ত বলেননি। শপথটিকে তাবারী কেন খোলা রাখেন, সে যুক্তি আছে ৮৯:১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Traveller Is the Night",
+          "bn": "পথিক যখন রাত নিজেই"
+        },
+        "p": [
+          {
+            "en": "Then comes the night, idha yasr. Ma'arif al-Qur'an takes the verb from sara, to walk or travel by night. How does a night travel? Most commentators, al-Qurtubi says, took it to mean that it moves on and goes, and al-Baghawi compares 74:33, the night when it departs. Most of those who write on the Qur'an's meanings, al-Qutabi and al-Akhfash among them, said the night is travelled in, as Arabs speak of a sleeping night and a fasting day. Al-Qurtubi compares 34:33, the plotting of night and day.",
+            "bn": "এরপর আসে রাত, ইযা ইয়াসর। মাআরিফুল কুরআন ক্রিয়াটিকে নেয় সারা থেকে, যার অর্থ রাতে হাঁটা বা সফর করা। কিন্তু রাত নিজে পথ চলে কীভাবে? কুরতুবী বলেন, বেশির ভাগ তাফসীরকারের কাছে এর মানে রাত এগিয়ে চলে আর বিদায় নেয়। বাগাভী এর সঙ্গে মেলান ৭৪:৩৩ আয়াতকে, যেখানে রাতের ফিরে যাওয়ার কথা আছে। কুরআনের শব্দার্থ নিয়ে যাঁরা লেখেন, তাঁদের বেশির ভাগের মতে রাতের ভেতরে পথ চলা হয়। কুতাবী ও আখফাশ এই দলে। আরবরা যেমন বলে ঘুমন্ত রাত, রোজাদার দিন। কুরতুবী তুলনা দেন ৩৪:৩৩ আয়াতের, যেখানে আছে রাত ও দিনের চক্রান্তের কথা।"
+          },
+          {
+            "en": "Whether it is going or coming is disputed too, and the reflection on 89:1 sets out both sides. So is the question of which night. 'Ikrimah's answer, the night of Muzdalifah, is given there; al-Qurtubi reports it from al-Kalbi, Mujahid and Muhammad ibn Ka'b as well, with the reason that people gather on that night to obey Allah. A view with no name attached says Laylat al-Qadr, because mercy travels through it and reward is increased in it. Al-Baghawi reports from Qatadah that every night is meant.",
+            "bn": "রাত যাচ্ছে নাকি আসছে, তা নিয়েও মতভেদ আছে। দুই পক্ষের কথা ৮৯:১ আয়াতের আলোচনায় সাজানো। কোন রাত, সে প্রশ্নেও মত এক নয়। ইকরিমার উত্তর মুযদালিফার রাত, সে কথাও ওখানে আছে। কুরতুবী একই মত আনেন কালবী, মুজাহিদ ও মুহাম্মাদ ইবন কা'ব থেকেও। কারণটাও বলেন: সে রাতে মানুষ আল্লাহর আনুগত্যে একত্র হয়। আরেকটি মত লাইলাতুল কদরের পক্ষে, তবে তাতে কারও নাম নেই। কারণ হিসেবে বলা হয়, সে রাতে রহমত বয়ে চলে আর সওয়াব বাড়ে। বাগাভী কাতাদা থেকে আনেন, প্রতিটি রাতই উদ্দেশ্য।"
+          },
+          {
+            "en": "Al-Qurtubi notices a step from the particular to the general: having sworn by ten nights, Allah now swears by night as such. He prefers that wide sense, and the reflection on 89:1 records it beside as-Sa'di's words on the rest and mercy the night brings. Read this way, the oath covers even the ordinary hours in which a tired person is at last allowed to stop.",
+            "bn": "কুরতুবীর চোখে পড়ে বিশেষ থেকে সাধারণের দিকে এক পা এগোনো। দশটি রাতের শপথের পর আল্লাহ এবার শপথ করেন সাধারণভাবে রাতেরই। এই ব্যাপক অর্থটিই তাঁর পছন্দ। সে কথা আছে ৮৯:১ আয়াতের আলোচনায়, রাতের বিশ্রাম ও রহমত নিয়ে সা'দীর কথার পাশেই। এভাবে পড়লে দিনশেষে ক্লান্ত মানুষ যে সাধারণ সময়টুকুতে অবশেষে একটু থামতে পারে, শপথ তারও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Reciters Voice the Oaths",
+          "bn": "কারিদের মুখে এই শপথ"
+        },
+        "p": [
+          {
+            "en": "The word for odd in 89:3 is recited in two ways. Al-Baghawi says Hamzah and al-Kisa'i read it with a kasrah on the waw, al-witr, and the others with a fathah, al-watr; al-Qurtubi adds Khalaf to those who read the kasrah. He calls them two dialect forms with one meaning. At-Tabari's verdict is that both are widespread and well-known recitations in the great cities, and two famous forms among the Arabs, so whichever of them a reciter uses, he is right.",
+            "bn": "৮৯:৩ আয়াতে বেজোড় বোঝানোর শব্দটি পড়া হয় দুইভাবে। বাগাভী বলেন, হামযা ও কিসাঈ ওয়াও হরফে যের দিয়ে পড়েন, আল-উইতর। বাকিরা পড়েন যবর দিয়ে, আল-ওয়াতর। যের দিয়ে যাঁরা পড়েন, কুরতুবী তাঁদের সঙ্গে খালাফের নামও যোগ করেন। তাঁর কথায় এ দুটি একই অর্থের দুই আঞ্চলিক রূপ। তাবারীর রায়, দুটি কিরাতই বড় শহরগুলোর কারিদের মধ্যে সুপরিচিত ও বহুল প্রচলিত, আর আরবদের কাছে দুটি রূপই বিখ্যাত। তাই কারি যেটিই পড়ুন, ঠিক পড়েন।"
+          },
+          {
+            "en": "The verb of 89:4 would in full be yasri, with a long ending, but it is written without its last letter, ya. In al-Qurtubi's account, Ya'qub and Ibn Kathir (the reciter, not the commentator) keep the ya whether they stop or read on. Nafi' and Abu 'Amr keep it when reading on and drop it when stopping. The reciters of Syria and Kufa drop it in both. Al-Kisa'i once read with it when continuing, then went back to dropping it, because the word ends a verse.",
+            "bn": "৮৯:৪ আয়াতের ক্রিয়াটির পুরো রূপ ইয়াসরী, শেষে লম্বা ঈ-ধ্বনি। কিন্তু শেষের ইয়া হরফটি এখানে লেখা হয়নি। কুরতুবীর বিবরণে ইয়াকুব ও ইবন কাসীর থামলেও ইয়া পড়েন, না থামলেও পড়েন। এই ইবন কাসীর কিরাতের ইমাম, তাফসীরকার নন। নাফি ও আবু আমর মিলিয়ে পড়ার সময় ইয়া রাখেন, থামলে ছেড়ে দেন। সিরিয়া ও কুফার কারিরা দুই অবস্থাতেই ছেড়ে দেন। কিসাঈ একসময় মিলিয়ে পড়ার সময় ইয়া রাখতেন। পরে ছেড়ে দেওয়ার দিকেই ফেরেন, কারণ শব্দটি আয়াতের শেষে।"
+          },
+          {
+            "en": "Why drop it? The reflection on 89:1 gives at-Tabari's reason, the matching of the verse endings, and al-Qurtubi has the same from al-Khalil. Al-Farra' said the Arabs may drop a ya and let the kasrah before it suffice. Al-Baghawi gives the case for keeping it: the ya is part of the verb itself, and a verb does not lose it at a stop. Both ways are recited, and each has its argument.",
+            "bn": "হরফটা বাদ পড়ে কেন? তাবারীর দেওয়া কারণ, আয়াতগুলোর শেষ যেন মেলে, আছে ৮৯:১ আয়াতের আলোচনায়। কুরতুবী খলীল থেকেও একই কথা আনেন। ফাররা বলেন, আরবরা কখনো ইয়া ফেলে দিয়ে আগের যেরটুকুকেই যথেষ্ট মনে করে। রেখে দেওয়ার পক্ষের যুক্তি দেন বাগাভী: ইয়া ক্রিয়াটির নিজের হরফ, আর থামলেও ক্রিয়া থেকে তা বাদ যায় না। দুভাবেই তিলাওয়াত হয়, দুটির পক্ষেই যুক্তি আছে।"
+          },
+          {
+            "en": "Al-Qurtubi also tells how a man named al-Mu'arrij put the question to al-Akhfash, who refused to answer until he had slept at the door of his house for a year. He did so, and then heard the reason: the night does not travel, it is travelled in. A verb turned aside from its own direction, he said, is given less than its full ending. On his account the missing letter has to do with meaning, not only with sound.",
+            "bn": "কুরতুবী একটি ঘটনাও শোনান। মুআররিজ নামের একজন প্রশ্নটি করেছিলেন আখফাশকে। আখফাশ বললেন, এক বছর তাঁর বাড়ির দরজায় রাত না কাটালে তিনি জবাব দেবেন না। মুআররিজ তা-ই করলেন, তারপর কারণটা শুনলেন: রাত নিজে পথ চলে না, রাতের ভেতরে পথ চলা হয়। আখফাশের কথায়, ক্রিয়াটিকে তার নিজের দিক থেকে ঘুরিয়ে দেওয়া হয়েছে, আর এভাবে ঘোরানো ক্রিয়া তার পুরো শেষটুকু পায় না। তাঁর হিসাবে হারানো হরফটির সম্পর্ক শুধু ধ্বনির সঙ্গে নয়, অর্থের সঙ্গেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sworn By for Their Wonder",
+          "bn": "বিস্ময়ের কারণেই যার শপথ"
+        },
+        "p": [
+          {
+            "en": "Why would Allah swear by things He made? At this verse al-Qurtubi sorts such oaths into three. Allah may swear by His names and attributes, because of His knowledge; by His acts, because of His power, as in 92:3; and by the things He has made, because of the wonders of His making, as in 91:1, 91:5 and 86:1. He says this beside the view that the even and the odd are creation itself. The rule for our own oaths is in the reflection on 37:3.",
+            "bn": "আল্লাহ নিজের সৃষ্টির শপথ করেন কেন? এ আয়াতের আলোচনায় কুরতুবী আল্লাহর শপথকে তিনটি ভাগে সাজান। তিনি শপথ করেন তাঁর নাম ও গুণের, তাঁর জ্ঞানের কারণে। শপথ করেন তাঁর কাজের, তাঁর ক্ষমতার কারণে, যেমন ৯২:৩ আয়াতে। আর শপথ করেন নিজের গড়া জিনিসের, সেই গড়ার বিস্ময়ের কারণে, যেমন ৯১:১, ৯১:৫ ও ৮৬:১ আয়াতে। জোড় ও বেজোড় মানে খোদ সৃষ্টি, এই মতের পাশেই তিনি কথাটি বলেন। আমাদের নিজেদের শপথের নিয়ম আছে ৩৭:৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The rest is this article's own reflection, not a commentator's. Read together, the two verses could describe any evening. Things come to us in twos, ease and strain, meeting and parting, and the night carries both away without asking which we preferred. The next verse, 89:5, asks whether there is an oath in this for a person of sense. One modest way to answer is to stand up while the night is still moving, pray in twos, and close with the witr.",
+            "bn": "বাকি কথাটুকু কোনো তাফসীরকারের নয়, এই লেখার নিজের ভাবনা। আয়াত দুটি একসঙ্গে পড়লে মনে হয়, যেকোনো সন্ধ্যার কথাই বলা হচ্ছে। আমাদের কাছে সব আসে জোড়ায়: স্বস্তি ও চাপ, দেখা ও বিদায়। কোনটা আমাদের পছন্দ ছিল, রাত তা জিজ্ঞেস করে না, দুটোকেই নিয়ে চলে যায়। পরের আয়াত ৮৯:৫ জানতে চায়, বোধসম্পন্ন মানুষের জন্য এতে কি শপথ আছে? সাদাসিধে একটি জবাব হতে পারে এমন: রাত ফুরানোর আগেই উঠে দাঁড়ানো, দুই রাকাত করে নামাজ পড়া, আর শেষে বিতর পড়া।"
+          }
+        ]
+      }
+    ]
+  },
   "89:6-7": {
     "sections": [
       {

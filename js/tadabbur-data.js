@@ -69603,6 +69603,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "People's verdict on a truthful person fades; the good name and the peace Allah gives remain. Live for His verdict, and stand close to those who carry the truth.",
     "lessonBn": "সত্যবাদী মানুষকে নিয়ে লোকের রায় মুছে যায়, থেকে যায় আল্লাহর দেওয়া সুনাম আর শান্তি। তাঁর রায়ের জন্যই বাঁচুন, আর যারা সত্য বহন করে তাদের পাশে থাকুন।"
+  },
+  "89:3-4": {
+    "reflectionEn": "Three oaths in five Arabic words: the even, the odd, and the night as it travels. Nobody is told which even or which odd is meant, and the early readers looked in many places: days of Hajj, daily prayers, everything created in pairs and the One who has no pair. Perhaps that is why the words stay with me. I live among pairs. I am strong and then tired, sure and then lost, glad and then low, and each half gives way to the other. Even the night does not stay; it is always on its way somewhere. When everything around me comes in twos and passes, do I lean on the things that pass, or on the One who has no equal and does not pass?",
+    "reflectionBn": "পাঁচটি আরবি শব্দে তিনটি শপথ: জোড়, বেজোড়, আর পথ চলা রাত। কোন জোড়, কোন বেজোড়, তা কাউকে বলে দেওয়া হয়নি। প্রথম যুগের মানুষেরা তাই নানা জায়গায় খুঁজেছেন: হজের দিনে, রোজকার নামাজে, জোড়ায় জোড়ায় গড়া সৃষ্টিতে, আর সেই একজনের মধ্যে যাঁর কোনো জোড়া নেই। হয়তো এ কারণেই শব্দগুলো মনে লেগে থাকে। আমার বসবাস জোড়ার ভেতরেই। এই শক্তি, এই ক্লান্তি। এই ভরসা, এই দিশাহারা ভাব। এই আনন্দ, এই মনখারাপ। একটা এলে আরেকটা সরে যায়। রাতও বসে থাকে না, সে সব সময় কোথাও না কোথাও চলেছে। চারপাশের সবকিছু যখন জোড়ায় আসে আর চলে যায়, আমি কি ভর দিই সেই চলে যাওয়া জিনিসের উপর, নাকি তাঁর উপর, যাঁর সমকক্ষ কেউ নেই, যিনি কখনো ফুরান না?",
+    "pointsEn": [
+      "Which pair am I living in just now, ease or strain, strength or weakness, and do I remember that it will turn?",
+      "What am I leaning on as though it were permanent, when it has already begun to pass?",
+      "How did I spend last night while it was travelling, and would I be content to be asked about it?",
+      "When a verse leaves something unnamed, can I stay with its breadth, or do I rush to close the question?",
+      "Could I end one night this week with a short, quiet prayer that closes with the witr?"
+    ],
+    "pointsBn": [
+      "স্বস্তি নাকি চাপ, শক্তি নাকি দুর্বলতা, এই মুহূর্তে আমি জোড়ার কোন দিকটায় আছি? এটাও যে পাল্টাবে, তা কি মনে রাখি?",
+      "কোন জিনিসে আমি এমন ভর দিয়ে আছি যেন তা চিরদিনের, অথচ তা এখনই ফুরাতে শুরু করেছে?",
+      "গত রাতটা যখন বয়ে যাচ্ছিল, আমি তা কীভাবে কাটিয়েছি? সে রাতের কথা জিজ্ঞেস করা হলে কি আমি স্বস্তি পাব?",
+      "কোনো আয়াত যখন কিছু খুলে বলে না, আমি কি তার বিস্তারটুকু নিয়ে থাকতে পারি, নাকি তাড়াহুড়ো করে প্রশ্নটা বন্ধ করে দিই?",
+      "এ সপ্তাহে একটা রাত কি নিরিবিলি ছোট্ট একটু নামাজ দিয়ে শেষ করতে পারি, যার শেষে থাকবে বিতর?"
+    ],
+    "lessonEn": "Everything around you comes in pairs and passes, like the night on its way. Use the hours while they move, and rest your heart on the One who has no pair.",
+    "lessonBn": "চারপাশের সবকিছু জোড়ায় আসে, আর পথ চলা রাতের মতো পার হয়ে যায়। সময় বয়ে যাওয়ার আগেই তাকে কাজে লাগান, আর অন্তরের ভর রাখুন তাঁর উপর, যাঁর কোনো জোড়া নেই।"
   }
 };
 
