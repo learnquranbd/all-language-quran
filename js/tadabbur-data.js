@@ -69083,6 +69083,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what you already know of Allah make you quicker to accept what He says next. When His words are recited, answer with belief, and then with a deed.",
     "lessonBn": "আল্লাহ সম্পর্কে যা জানেন, তা যেন তাঁর পরের কথাটি মানতে আপনাকে আরও এগিয়ে দেয়। তাঁর বাণী পড়া হলে জবাব দিন ঈমান দিয়ে, তারপর আমল দিয়ে।"
+  },
+  "30:43": {
+    "reflectionEn": "I put off what matters by telling myself there will be another day. This verse says there will be, and that it cannot be sent back. Before it arrives I am asked for one thing: to set my face toward the upright religion, and to do it now. A face can only point one way. When mine is turned to approval, or to worry, or to tomorrow, everything else in me follows it. On that Day people will split apart, and no one can rejoin what has split. But today is still whole. I can still turn, still begin, still mend. Which way am I facing at this hour, and what am I waiting for before I turn?",
+    "reflectionBn": "জরুরি কাজ আমি ফেলে রাখি এই ভেবে যে, আরেকটা দিন তো আসবেই। এ আয়াতও বলে দিন আসবে, তবে সেই দিনকে ফেরানো যাবে না। সে দিন আসার আগে আমার কাছে একটাই চাওয়া: সোজা দ্বীনের দিকে মুখ স্থির করা, আর তা এখনই। মুখ একসঙ্গে একদিকেই ফেরানো যায়। আমার মুখ যখন মানুষের বাহবা, দুশ্চিন্তা কিংবা আগামীকালের দিকে, তখন আমার বাকি সবকিছুও সেদিকেই চলে। সেদিন মানুষ ভাগ হয়ে যাবে, আর সেই ভাগ কেউ জোড়া লাগাতে পারবে না। কিন্তু আজকের দিনটা এখনো হাতে আছে। এখনো ফেরা যায়, শুরু করা যায়, ভুল শুধরে নেওয়া যায়। এই মুহূর্তে আমার মুখ কোন দিকে? আর ফেরার আগে আমি কিসের অপেক্ষায় আছি?",
+    "pointsEn": [
+      "If someone watched only my day and not my words, which direction would they say my face is set?",
+      "Which act of obedience have I been promising to begin when life becomes quieter?",
+      "What can my present health, time or youth still do that a later year may not allow?",
+      "Is there someone whose refusal I grieve over so much that I have neglected my own path?",
+      "Does my heart turn when my face turns in prayer, or does only my body arrive?"
+    ],
+    "pointsBn": [
+      "কেউ যদি আমার কথা না শুনে শুধু আমার সারাটা দিন দেখত, সে কী বলত: আমার মুখ কোন দিকে ফেরানো?",
+      "কোন নেক আমলটা আমি ‘জীবন একটু শান্ত হলে শুরু করব’ বলে ফেলে রেখেছি?",
+      "আমার এখনকার স্বাস্থ্য, সময় বা যৌবন দিয়ে এমন কী করা যায়, যা পরের কোনো বছরে হয়তো আর পারব না?",
+      "এমন কেউ কি আছে, যার মুখ ফিরিয়ে নেওয়ার দুঃখে আমি নিজের পথটাই অবহেলা করছি?",
+      "নামাজে যখন মুখ ফেরাই, অন্তরও কি ফেরে, নাকি শুধু শরীরটাই হাজির হয়?"
+    ],
+    "lessonEn": "Set your heart, face and effort toward Allah's upright religion today, while beginning is still possible, because the Day that ends all beginnings cannot be turned back.",
+    "lessonBn": "শুরু করার সুযোগ থাকতে আজই অন্তর, মুখ আর চেষ্টা আল্লাহর সোজা দ্বীনের দিকে ফেরান। যে দিন সব শুরুর সুযোগ শেষ করে দেবে, তাকে ফেরানো যাবে না।"
   }
 };
 

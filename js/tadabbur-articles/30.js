@@ -3735,6 +3735,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Same Order, a New Reason",
+          "bn": "একই হুকুম, নতুন কারণ"
+        },
+        "p": [
+          {
+            "en": "Fa-aqim wajhaka li-d-dini al-qayyim: so set your face toward the upright religion. The sentence begins with fa, so, and what stands before it is a journey. In 30:41 disorder has appeared on land and sea because of what people's hands have earned. In 30:42 the Prophet ﷺ is told to say: travel through the earth and look at how those before you ended; most of them associated others with Allah. After the look at other people's endings comes an order about the hearer's own direction, given while an ending has not yet come.",
+            "bn": "ফাআকিম ওয়াজহাকা লিদ্দীনিল কায়্যিম: অতএব সোজা দ্বীনের দিকে তোমার মুখ স্থির করো। বাক্যের শুরুতে ‘ফা’, অর্থাৎ অতএব। এর ঠিক আগে আছে এক সফরের কথা। ৩০:৪১ আয়াতে মানুষের হাতের কামাইয়ের কারণে স্থলে ও জলে বিপর্যয় দেখা দিয়েছে। ৩০:৪২ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে: জমিনে ঘুরে দেখো, আগের লোকদের শেষটা কেমন হয়েছিল। তাদের বেশির ভাগই ছিল মুশরিক। অন্যদের পরিণতি দেখানোর পর এবার এল নিজের দিক ঠিক করার হুকুম, নিজের শেষটা তখনো আসেনি।"
+          },
+          {
+            "en": "The surah has given this order before. In 30:30 it said fa-aqim wajhaka li-d-dini hanifan, and what followed was the nature on which Allah made people. The reflection on 30:30 tells that story. Here the opening words return and the reason beside them is different: min qabli an ya'tiya yawmun, before there comes a Day. This is an observation from the two wordings, not a point the commentaries read here make: the first order rests on how a person was made, and the second on what a person is heading for.",
+            "bn": "সূরাটি এই হুকুম আগেও একবার দিয়েছে। ৩০:৩০ আয়াতে ছিল ফাআকিম ওয়াজহাকা লিদ্দীনি হানীফা, আর তার পরে এসেছিল সেই স্বভাবের কথা, যার উপর আল্লাহ মানুষকে গড়েছেন। সে আলোচনা আছে ৩০:৩০ আয়াতের তাদাব্বুরে। এখানে শুরুর কথাগুলো ফিরে এসেছে, কিন্তু পাশের কারণটি আলাদা: মিন কাবলি আঁই ইয়া'তিয়া ইয়াওমুন, এক দিন আসার আগেই। এটি দুই আয়াতের শব্দ মিলিয়ে দেখা একটি কথা, এখানে পড়া তাফসীরগুলোর বক্তব্য নয়। প্রথম হুকুমের ভিত্তি মানুষ কীভাবে তৈরি, দ্বিতীয়টির ভিত্তি মানুষ কোথায় যাচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heart First, Then Face",
+          "bn": "আগে অন্তর, তারপর মুখ"
+        },
+        "p": [
+          {
+            "en": "What does it mean to set a face? At-Tabari answers with the word itself, turned over several times: fa-wajjih wajhaka, so direct your face, O Muhammad, toward the direction to which your Lord has directed you, to obedience to your Lord. The person does not choose the direction; it has already been given. What is asked of him is to turn. Al-Qurtubi quotes az-Zajjaj, who moves from the face to the will behind it: set your purpose, and make following the upright religion the way you face.",
+            "bn": "মুখ স্থির করা মানে কী? তাবারী জবাব দেন মুখ ফেরানোর শব্দটিকেই ঘুরিয়ে ফিরিয়ে ব্যবহার করে: হে মুহাম্মদ, তোমার রব তোমাকে যে দিকে ফিরিয়েছেন, সেদিকেই তোমার মুখ ফেরাও, তোমার রবের আনুগত্যের দিকে। দিকটা মানুষ নিজে বেছে নেয় না, তা আগেই ঠিক করে দেওয়া। তার কাজ শুধু ফেরা। কুরতুবী যাজ্জাজের কথা আনেন, যিনি মুখ থেকে চলে যান তার পেছনের ইচ্ছার কাছে: তোমার উদ্দেশ্য স্থির করো, আর সোজা দ্বীনের অনুসরণকেই তোমার চলার দিক বানাও।"
+          },
+          {
+            "en": "As-Sa'di spreads the command over the whole person, and he begins on the inside: come forward with your heart, turn with your face, and strive with your body to establish the religion. A face can be turned while the heart stays where it was, and his order of words leaves no room for that. The same phrase stands in 10:105, and there al-Qurtubi reports two short glosses on your face: Ibn 'Abbas (RA) said it means your work, and it is also said to mean your self. At-Tabari, on that verse, also says: set yourself upon the religion of Islam.",
+            "bn": "সা'দী হুকুমটিকে গোটা মানুষের উপর ছড়িয়ে দেন, আর শুরু করেন ভেতর থেকে: অন্তর নিয়ে এগিয়ে এসো, মুখ ফেরাও, আর দ্বীন কায়েম করতে শরীর দিয়ে চেষ্টা করো। অন্তর আগের জায়গায় রেখেও মুখ ফেরানো যায়, কিন্তু তাঁর কথার ধারায় সেই সুযোগ নেই। একই কথা আছে ১০:১০৫ আয়াতে। সেখানে কুরতুবী ‘তোমার মুখ’ কথাটির দুটি ছোট ব্যাখ্যা আনেন: ইবন আব্বাস (রাঃ) বলেছেন, এর মানে তোমার আমল; আবার বলা হয়েছে, এর মানে তোমার নিজেকে। ওই আয়াতে তাবারীও বলেন: নিজেকে ইসলামের দ্বীনের উপর স্থির করো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Another Reading: Do Not Grieve",
+          "bn": "আরেক ব্যাখ্যা: দুঃখ কোরো না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then records a second reading, introduced only by it is said, with no name attached. On this reading the meaning is: make the truth plain, go to the full length in leaving no excuse, be occupied with what you are engaged in, and do not grieve over them. Here the face that is set is the face of a messenger at his task. He is told to finish delivering the message, and not to let the refusal of others pull his gaze away from it. Al-Qurtubi leaves this beside az-Zajjaj's reading and does not choose between them.",
+            "bn": "কুরতুবী এরপর আরেকটি ব্যাখ্যা আনেন। শুরুতে শুধু ‘বলা হয়েছে’, কারও নাম নেই। এ ব্যাখ্যায় অর্থ দাঁড়ায়: সত্যকে স্পষ্ট করে দাও, কারও কোনো অজুহাত যেন বাকি না থাকে সে চেষ্টা পুরোপুরি করো, নিজের কাজে ব্যস্ত থাকো, আর তাদের জন্য দুঃখ কোরো না। এখানে স্থির মুখটি দায়িত্বে নিয়োজিত এক রাসূলের মুখ। তাঁকে বলা হচ্ছে, বার্তা পৌঁছানোর কাজ শেষ করো, অন্যদের প্রত্যাখ্যান যেন তোমার দৃষ্টি সরিয়ে না দেয়। কুরতুবী যাজ্জাজের ব্যাখ্যার পাশেই এটি রেখে দেন, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "Whom does the verse address? At-Tabari writes O Muhammad into his paraphrase, and the Muyassar writes O Messenger. Ibn Kathir, in contrast, opens by saying that Allah is commanding His servants. The Arabic is singular, your face, so the first hearer is plain, and Ibn Kathir's wording shows how far the order travels from him. The second reading travels too. Anyone who has watched a child or a friend turn away from the truth knows how grief can take up the strength that a person's own obedience needed.",
+            "bn": "আয়াতটি কাকে বলা হচ্ছে? তাবারী তাঁর ব্যাখ্যায় লেখেন ‘হে মুহাম্মদ’, মুয়াসসার লেখে ‘হে রাসূল’। ইবন কাসীর কিন্তু শুরু করেন এই বলে যে, আল্লাহ তাঁর বান্দাদের হুকুম দিচ্ছেন। আরবিতে কথাটি একবচনে, ‘তোমার মুখ’, তাই প্রথম শ্রোতা কে তা পরিষ্কার। আর ইবন কাসীরের কথা দেখায়, সেখান থেকে হুকুমটি কত দূর পৌঁছায়। দ্বিতীয় ব্যাখ্যাটিও আমাদের কাছে পৌঁছায়। নিজের সন্তান বা বন্ধুকে সত্য থেকে মুখ ফেরাতে যিনি দেখেছেন, তিনি জানেন, নিজের ইবাদতের জন্য যে শক্তি দরকার ছিল, দুঃখ তা কীভাবে শুষে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Bend in It",
+          "bn": "যে দ্বীনে বাঁক নেই"
+        },
+        "p": [
+          {
+            "en": "The religion is described by one word, al-qayyim. At-Tabari explains it as the straight way, al-millah al-mustaqimah, in which there is no crookedness away from the truth. Al-Baghawi gives the same sense in a single word, the straight, and adds that it is the religion of Islam. At-Tabari also brings Qatada, through a chain, saying simply: Islam. The Muyassar says the same. On this word the commentaries read here do not differ, and the picture they share is a road that never leaves the truth it set out for.",
+            "bn": "দ্বীনের পরিচয় এসেছে এক শব্দে, আল-কায়্যিম। তাবারী এর ব্যাখ্যা করেন সোজা মিল্লাত বলে, যার মধ্যে সত্য থেকে সরে যাওয়ার কোনো বাঁক নেই। বাগাভী এক শব্দে একই কথা বলেন, সোজা, আর যোগ করেন যে এটি ইসলামের দ্বীন। তাবারী সনদসহ কাতাদার কথাও আনেন, যিনি শুধু বলেন: ইসলাম। মুয়াসসারও তা-ই বলে। এ শব্দে এখানে পড়া তাফসীরগুলোর মধ্যে কোনো মতভেদ নেই। সবার আঁকা ছবিটা এক: এমন এক পথ, যা সত্যের দিক থেকে কোথাও সরে যায় না।"
+          },
+          {
+            "en": "A straight road still has to be walked, and two of the commentaries say how. The Muyassar describes a face set toward the religion as one that carries out its commands, keeps away from what it forbids, and holds fast to it. As-Sa'di asks for the same with seriousness and effort, and adds a pair of words: perform its duties, az-zahirah wa-l-batinah, the outward and the inward. The outward can be seen by others. The inward is known to no one but Allah, and he lists it as a duty all the same.",
+            "bn": "সোজা পথেও হাঁটতে হয়। কীভাবে, তা বলে দেয় দুটি তাফসীর। মুয়াসসারের ভাষায়, দ্বীনের দিকে মুখ স্থির করা মানে তার হুকুম পালন করা, নিষেধ থেকে দূরে থাকা, আর তাকে শক্ত করে ধরে রাখা। সা'দীও একই কথা বলেন, পূর্ণ মনোযোগ আর চেষ্টার সঙ্গে। তারপর একটি জোড়া শব্দ যোগ করেন: দ্বীনের দায়িত্বগুলো পালন করো, যাহিরা ও বাতিনা, বাইরের আর ভেতরের। বাইরেরটা মানুষ দেখতে পায়। ভেতরেরটা আল্লাহ ছাড়া কেউ জানে না, তবু তিনি সেটিকেও দায়িত্বের তালিকায় রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Racing Your Own Youth",
+          "bn": "নিজের যৌবনের সঙ্গে দৌড়"
+        },
+        "p": [
+          {
+            "en": "Min qabli, before, gives the order its urgency. Ibn Kathir hears it so strongly that he uses the word hastening twice in one line: Allah commands His servants to hasten to uprightness in obeying Him, and to hasten to good deeds. As-Sa'di turns the word on the reader's own life: race your time, your life and your youth. The three narrow as he goes. Time belongs to everyone, a life belongs to one person, and youth is only a part of that life, often spent before its owner has counted it.",
+            "bn": "মিন কাবলি, অর্থাৎ আগেই। হুকুমের তাড়াটা এই শব্দে। ইবন কাসীর তা এত জোরে শোনেন যে, এক বাক্যেই দুবার দ্রুত এগিয়ে যাওয়ার কথা বলেন: আল্লাহ তাঁর বান্দাদের হুকুম দিচ্ছেন তাঁর আনুগত্যে সোজা থাকার দিকে দ্রুত এগোতে, আর নেক কাজের দিকে দ্রুত এগোতে। সা'দী কথাটা পাঠকের নিজের জীবনের উপর এনে ফেলেন: তোমার সময়, তোমার জীবন আর তোমার যৌবন ফুরোনোর আগেই কাজে নামো। তিনটি ধাপে ধাপে ছোট হয়ে আসে। সময় সবার, জীবন একজনের, আর যৌবন সেই জীবনের একটা অংশ মাত্র। হিসাব করার আগেই তা প্রায়ই খরচ হয়ে যায়।"
+          },
+          {
+            "en": "The words before a Day comes from Allah that cannot be turned back stand in 42:47 as well, after the order to respond to your Lord. As-Sa'di draws a general lesson there: verses like this one censure al-amal, counting on more time, and they command a person to seize the chance in every deed that comes his way, fa-inna li-t-ta'khiri afat, for delay has its harms. He names no particular sin. What he warns against is quieter, the habit of leaving a good deed for a later that has not been promised.",
+            "bn": "যে দিন ফেরানো যাবে না, আল্লাহর পক্ষ থেকে সেই দিন আসার আগেই: এ কথাগুলো ৪২:৪৭ আয়াতেও আছে, রবের ডাকে সাড়া দেওয়ার হুকুমের পরে। সেখানে সা'দী একটি সাধারণ শিক্ষা টানেন। এ ধরনের আয়াত ‘আমাল’, অর্থাৎ আরও সময় পাওয়ার ভরসায় বসে থাকার নিন্দা করে, আর সামনে আসা প্রতিটি আমলের সুযোগ লুফে নিতে বলে, ফাইন্না লিত-তা'খীরি আফাত, কারণ দেরি করার বিপদ আছে। তিনি নির্দিষ্ট কোনো গুনাহের নাম নেন না। তাঁর সতর্কতা আরও নীরব এক অভ্যাস নিয়ে: নেক কাজ এমন এক ‘পরে’-র জন্য তুলে রাখা, যার কোনো ওয়াদা নেই।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration, not tied to it, speaks to the same loss. In Sahih al-Bukhari (6412), Ibn 'Abbas (RA) narrates that the Prophet ﷺ said: \"There are two blessings that many people are deceived into losing: health and free time.\" Both are the kind of thing as-Sa'di tells the reader to race. They are held today, they feel as if they will stay, and a face can be set toward the religion while they last.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। তবে একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, একই ক্ষতির কথা বলে। সহীহ বুখারীতে (৬৪১২) ইবন আব্বাস (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"দুটি নেয়ামত এমন, যার ব্যাপারে বহু মানুষ ঠকে যায়: সুস্থতা আর অবসর।\" (আমাদের অনুবাদ) সা'দী যে জিনিসগুলো ফুরোনোর আগে কাজে নামতে বলেন, এ দুটি সেই জাতের। আজ হাতে আছে, মনে হয় থেকেই যাবে। যতক্ষণ আছে, ততক্ষণ দ্বীনের দিকে মুখ স্থির করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Day None Sends Back",
+          "bn": "যে দিন ফেরত যায় না"
+        },
+        "p": [
+          {
+            "en": "La maradda lahu mina Allah: there is no turning it back, from Allah. The commentators explain the closing words from different sides. At-Tabari looks at the decree: it is a day among the days of Allah whose coming nothing can turn back, because Allah has decreed that it come, so it is coming without doubt. Al-Qurtubi looks at the One who could avert it: Allah will not turn it back from them, and if He does not, no one else is in a position to push it away. Al-Baghawi looks at everyone else: no one is able to turn it back from Allah.",
+            "bn": "লা মারাদ্দা লাহু মিনাল্লাহ: আল্লাহর পক্ষ থেকে তাকে ফেরানোর কিছু নেই। শেষ কথাটুকু তাফসীরকারেরা ভিন্ন ভিন্ন দিক থেকে বোঝান। তাবারী তাকান ফয়সালার দিকে: এটি আল্লাহর দিনগুলোর একটি দিন, এর আসা কিছুতেই ফেরানো যাবে না, কারণ আল্লাহ এর আসার ফয়সালা করে দিয়েছেন, তাই তা আসবেই। কুরতুবী তাকান তাঁর দিকে, যিনি চাইলে তা সরাতে পারতেন: আল্লাহ তাদের থেকে সে দিন ফেরাবেন না, আর তিনি না ফেরালে ঠেকানোর সাধ্য আর কারও নেই। বাগাভী তাকান বাকি সবার দিকে: আল্লাহর কাছ থেকে তা ফিরিয়ে দেওয়ার ক্ষমতা কারও নেই।"
+          },
+          {
+            "en": "These are three angles on one closed door. Al-Qurtubi and al-Baghawi both say that the Day meant is the Day of Resurrection. As-Sa'di asks what the closing means for someone who had meant to begin. When that Day comes, he says, those who work are given no delay in which to start work again; the deeds are finished, and nothing is left but the recompense of those who did them. So the sentence tells a person that the Day is certain, and also that the time for work has an end.",
+            "bn": "একই বন্ধ দরজাকে তিনটি দিক থেকে দেখা। কুরতুবী ও বাগাভী দুজনেই বলেন, দিনটি হলো কিয়ামতের দিন। সা'দী প্রশ্নটা তোলেন তার জন্য, যে শুরু করবে বলে ভেবে রেখেছিল। তিনি বলেন, সে দিন এসে গেলে আমলকারীদের নতুন করে আমল শুরু করার কোনো অবকাশ দেওয়া হবে না। আমলের পালা শেষ, বাকি থাকবে শুধু আমলকারীদের প্রতিদান। তাই বাক্যটি দুটি কথা জানায়: দিনটি নিশ্চিত, আর কাজ করার সময়েরও একটা শেষ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sheep, Friends and a Headache",
+          "bn": "ভেড়ার পাল, বন্ধু আর মাথাব্যথা"
+        },
+        "p": [
+          {
+            "en": "The verse ends on one verb: yawma'idhin yassadda'un, on that Day they will split apart. Al-Qurtubi notes that its full form is yatasadda'un. At-Tabari reports from Ibn 'Abbas (RA) the plain meaning, they will separate, and he explains it himself from how the Arabs speak: sada'tu al-ghanama sad'atayn, I split the sheep into two, said when a person divides a flock into two parts. It is a picture from open ground. What was one moving crowd a moment ago is now two, with space between them.",
+            "bn": "আয়াত শেষ হয় একটি ক্রিয়ায়: ইয়াওমাইযিইঁ ইয়াসসাদ্দাঊন, সেদিন তারা ভাগ হয়ে যাবে। কুরতুবী জানান, শব্দটির মূল রূপ ইয়াতাসাদ্দাঊন। তাবারী ইবন আব্বাস (রাঃ) থেকে সোজা অর্থটা আনেন, তারা আলাদা হয়ে যাবে। আর নিজে আরবদের মুখের কথা দিয়ে বোঝান: সাদা'তুল গানামা সাদ'আতাইন, আমি ভেড়ার পালকে দুই ভাগ করেছি। কেউ পালকে দুই দলে ভাগ করলে এ কথা বলে। ছবিটা খোলা মাঠের। একটু আগেও যা ছিল একটাই চলমান পাল, এখন তা দুটো, মাঝখানে ফাঁকা জায়গা।"
+          },
+          {
+            "en": "Al-Qurtubi brings two other pictures. The first is a line of poetry about companionship: we were for an age of time like the two drinking companions of Jadhimah, until it was said, they will never be split apart. The poet uses this same verb for the parting that people thought would never come. The second is an ache. People say tasadda'a al-qawm when a group scatters, and from this, he says, the word suda', headache, is derived, because it splits the parts of the head.",
+            "bn": "কুরতুবী আনেন আরও দুটি ছবি। প্রথমটি বন্ধুত্ব নিয়ে কবিতার একটি পঙ্‌ক্তি: দীর্ঘ এক কাল আমরা ছিলাম জাযীমার দুই পানসঙ্গীর মতো, শেষে লোকে বলল, এরা কখনো আলাদা হবে না। যে বিচ্ছেদ কখনো আসবে না বলে সবাই ভাবত, কবি তার জন্য এই ক্রিয়াটিই ব্যবহার করেছেন। দ্বিতীয় ছবিটি ব্যথার। কোনো দল ছড়িয়ে পড়লে আরবরা বলে তাসাদ্দাআল কাওম। কুরতুবী বলেন, সুদা' বা মাথাব্যথা শব্দটিও এখান থেকেই এসেছে, কারণ তা মাথার অংশগুলোকে যেন আলাদা করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Flocks, Many Ranks",
+          "bn": "দুই দল, নানা স্তর"
+        },
+        "p": [
+          {
+            "en": "Into how many parts do they split? At-Tabari says two, and gives the words of 42:7: a party in the Garden and a party in the Blaze. He reports the same from Qatada, and from Ibn Zayd that they part to the Garden and to the Fire. Al-Baghawi and Ibn Kathir also say two, and al-Qurtubi sets the verse beside 30:14, where the verb is yatafarraqun. What the early voices said about the finality of that parting is told in the reflection on 30:14.",
+            "bn": "কয় ভাগে ভাগ হবে তারা? তাবারী বলেন দুই ভাগে, আর ৪২:৭ আয়াতের কথাগুলো আনেন: এক দল জান্নাতে, আরেক দল জ্বলন্ত আগুনে। কাতাদা থেকেও তিনি একই কথা বর্ণনা করেন, আর ইবন যায়দ থেকে আনেন যে, তারা আলাদা হয়ে যাবে জান্নাতের দিকে আর জাহান্নামের দিকে। বাগাভী ও ইবন কাসীরও দুই দলের কথাই বলেন। কুরতুবী আয়াতটিকে রাখেন ৩০:১৪ আয়াতের পাশে, যেখানে ক্রিয়াটি ইয়াতাফাররাকূন। সেই বিচ্ছেদ কতটা চূড়ান্ত, তা নিয়ে প্রথম যুগের কথাগুলো আছে ৩০:১৪ আয়াতের তাদাব্বুরে।"
+          },
+          {
+            "en": "Two others describe the scene with different words. As-Sa'di says people disperse from that Day and come away ashtatan mutafawitin, in scattered groups of differing degrees, to be shown their deeds; the Muyassar says nearly the same. Their language is that of 99:6. Neither of them disputes the two parties. Their words add that people will not all come away alike. On 99:6 Ibn Kathir relays Ibn Jurayj using this very verb, yatasadda'una ashtatan, they split apart in scattered groups, so the verb of this verse and the word of 99:6 had already met in one early sentence.",
+            "bn": "আরও দুটি তাফসীর দৃশ্যটি আঁকে অন্য শব্দে। সা'দী বলেন, মানুষ সেদিন ছড়িয়ে পড়বে আর ফিরবে আশতাতান মুতাফাউইতীন হয়ে, নানা স্তরের আলাদা আলাদা দলে, যেন তাদের আমল দেখানো হয়। মুয়াসসারও প্রায় একই কথা বলে। তাঁদের ভাষাটা ৯৯:৬ আয়াতের। দুই দলের কথা তাঁরা কেউ অস্বীকার করেন না। তাঁদের কথা শুধু যোগ করে যে, সবাই সেদিন একই অবস্থায় ফিরবে না। ৯৯:৬ আয়াতে ইবন কাসীর ইবন জুরাইজের যে কথা আনেন, তাতেও এই ক্রিয়াটিই আছে: ইয়াতাসাদ্দাঊনা আশতাতা, তারা আলাদা আলাদা দলে ভাগ হয়ে যাবে। এ আয়াতের ক্রিয়া আর ৯৯:৬ আয়াতের শব্দ তাই আগেই এক বাক্যে মিলেছিল।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what will happen to people on a Day that Allah brings, and it licenses nothing against any living person or community. It gives no one the task of splitting the flock now, and it names nobody for either side. The order in the verse has a single object: wajhaka, your own face. The next verse, 30:44, goes on to what each person brings to that Day, and there too the deeds are a person's own.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে, আল্লাহ যে দিন আনবেন, সেদিন মানুষের কী হবে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। এখনই পাল ভাগ করার দায়িত্ব সে কাউকে দেয়নি, কোনো দলের জন্য কারও নামও বলেনি। আয়াতের হুকুম একটি জিনিস নিয়েই: ওয়াজহাকা, তোমার নিজের মুখ। পরের আয়াত ৩০:৪৪ বলে, কে কী নিয়ে সেদিন হাজির হবে। সেখানেও প্রত্যেকের আমল তার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While You Can Still Turn",
+          "bn": "যতক্ষণ ফেরা যায়"
+        },
+        "p": [
+          {
+            "en": "Two kinds of turning meet in this verse. The Day cannot be turned back, and a face still can be turned. That is where a reader stands on any ordinary morning, with as-Sa'di's three things in hand: some time, a life, perhaps some youth. Setting the face may begin with something small, a prayer given the heart as well as the body, a duty nobody sees, a right returned this week instead of next. None of it waits for a quieter season, because the verse has already said what the waiting is racing against.",
+            "bn": "এ আয়াতে দুই রকম ফেরানো পাশাপাশি আছে। সেই দিনকে ফেরানো যায় না, কিন্তু মুখ এখনো ফেরানো যায়। যেকোনো সাধারণ সকালে একজন পাঠক ঠিক এখানেই দাঁড়িয়ে, হাতে সা'দীর বলা তিনটি জিনিস: কিছু সময়, একটা জীবন, হয়তো কিছুটা যৌবন। মুখ স্থির করা শুরু হতে পারে ছোট কিছু দিয়ে। এক ওয়াক্ত নামাজ, যাতে শরীরের সঙ্গে অন্তরও হাজির। একটা দায়িত্ব, যা কেউ দেখে না। কারও একটা পাওনা, যা আগামী সপ্তাহে নয়, এ সপ্তাহেই ফেরত গেল। এর কোনোটাই নিরিবিলি সময়ের অপেক্ষায় থাকে না। অপেক্ষা করতে করতে কী এসে পড়বে, আয়াত তা আগেই বলে দিয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "30:44": {
     "sections": [
       {
