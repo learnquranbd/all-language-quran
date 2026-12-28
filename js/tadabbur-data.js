@@ -67865,6 +67865,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When fear turns you away from where Allah wants you, do not stay away. Turn round, come back, and trust His word over what your eyes are telling you.",
     "lessonBn": "আল্লাহ যেখানে আপনাকে চান, ভয় সেখান থেকে সরিয়ে দিলে দূরে থেকে যাবেন না। ঘুরে দাঁড়ান, ফিরে আসুন। চোখ যা দেখাচ্ছে তার চেয়ে তাঁর কথায় বেশি ভরসা রাখুন।"
+  },
+  "30:10": {
+    "reflectionEn": "The verse before showed me people who ploughed and built, and then lost it all. This one names where they arrived: the worst of ends, bound up with denying Allah's signs and laughing at them. Some read that end as the Fire. Others read it as the denial itself, the place their wrongdoing had been carrying them. Both readings unsettle me. I tend to count my wrongs one at a time, as if each stayed where I left it. But a wrong I settle into can start changing what I am able to hear. The verse I once lowered my head to becomes a verse I avoid, then one I joke about. While I can still feel its weight, I want to turn back.",
+    "reflectionBn": "আগের আয়াতে দেখলাম এমন মানুষদের, যারা জমি চষেছে, দালান তুলেছে, তারপর সব হারিয়েছে। এ আয়াত বলে দেয় তারা শেষে কোথায় গিয়ে পৌঁছাল: সবচেয়ে মন্দ পরিণামে। আর সেই পরিণামের সঙ্গে জড়িয়ে আছে আল্লাহর নিদর্শনকে মিথ্যা বলা, তা নিয়ে হাসাহাসি করা। কেউ বলেন, সেই পরিণাম আগুন। কেউ বলেন, পরিণাম ওই অস্বীকারটাই, গুনাহ তাদের টেনে নিয়ে গেছে সেখানেই। দুটো কথাই আমাকে অস্থির করে। নিজের গুনাহ আমি গুনি একটা একটা করে, যেন যেটা যেখানে ফেলে এসেছি সেটা সেখানেই পড়ে আছে। অথচ যে গুনাহে আমি থিতু হয়ে যাই, তা আমার শোনার ক্ষমতাটাই বদলে দিতে পারে। যে আয়াতের সামনে একদিন মাথা নুয়ে আসত, তাকে এড়িয়ে চলি, পরে তা নিয়ে ঠাট্টাও করি। আয়াতের ভার যতদিন টের পাই, ততদিনের মধ্যেই ফিরে আসতে চাই।",
+    "pointsEn": [
+      "Which wrong have I repeated so often that I no longer notice myself doing it?",
+      "Is there a verse I have started avoiding because it speaks too directly to something I do not want to leave?",
+      "When did I last laugh at, or let pass, a joke about something Allah has said?",
+      "If my habits of this year keep carrying me the way they are going, where will I be standing in ten years?",
+      "What is the first small step back that I could take today, before it gets harder?"
+    ],
+    "pointsBn": [
+      "কোন গুনাহটা এতবার করেছি যে করার সময় এখন আর টেরই পাই না?",
+      "এমন কোনো আয়াত কি আছে যাকে আমি এড়িয়ে চলতে শুরু করেছি, কারণ যা ছাড়তে চাই না, আয়াতটি ঠিক সেটার কথাই বলে?",
+      "আল্লাহর কোনো কথা নিয়ে করা ঠাট্টায় শেষ কবে হেসেছি, বা চুপ করে থেকে তা চলতে দিয়েছি?",
+      "এ বছরের অভ্যাসগুলো আমাকে যেদিকে নিচ্ছে সেদিকেই নিতে থাকলে দশ বছর পর আমি কোথায় দাঁড়িয়ে থাকব?",
+      "ফেরার পথে ছোট্ট কোন পদক্ষেপটা আজই নেওয়া যায়, কাজটা আরও কঠিন হয়ে ওঠার আগে?"
+    ],
+    "lessonEn": "A wrong you settle into does not stay still; it can carry you toward denying and mocking what you once honoured, so turn back while the signs of Allah still move you.",
+    "lessonBn": "যে গুনাহে আপনি থিতু হয়ে যান তা এক জায়গায় বসে থাকে না। একদিন যাকে সম্মান করতেন, তাকেই অস্বীকার ও ঠাট্টা করার দিকে তা টেনে নিতে পারে। তাই আল্লাহর নিদর্শন যতদিন মনকে নাড়া দেয়, ততদিনের মধ্যেই ফিরে আসুন।"
   }
 };
 

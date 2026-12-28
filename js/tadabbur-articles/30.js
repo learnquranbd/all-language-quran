@@ -755,6 +755,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "What Became of the Builders",
+          "bn": "সেই নির্মাতাদের কী হলো"
+        },
+        "p": [
+          {
+            "en": "Thumma kana 'aqibata lladhina asa'u s-su'a: then the end of those who did evil was the worst. The sentence carries on from the verse before. In 30:9 the listener was told to travel and see the 'aqiba, the end, of earlier peoples who ploughed the earth, built on it and received messengers with clear proofs. That verse described their strength and said that Allah did not wrong them, but it left the end itself without a name. This verse takes up the same word, 'aqiba, and names it.",
+            "bn": "সুম্মা কানা আকিবাতাল্লাযীনা আসাউস সূআ: তারপর যারা মন্দ করেছিল, তাদের পরিণাম হলো সবচেয়ে মন্দ। কথাটা আগের আয়াতেরই জের। ৩০:৯ আয়াতে শ্রোতাকে বলা হয়েছিল পৃথিবীতে ঘুরে আগের জাতিগুলোর আকিবা, অর্থাৎ শেষ পরিণতি, দেখে আসতে। তারা জমি চষেছিল, দালান তুলেছিল, স্পষ্ট প্রমাণ নিয়ে রাসূলও এসেছিলেন তাদের কাছে। আয়াতটি তাদের শক্তির কথা বলেছে, বলেছে আল্লাহ তাদের উপর জুলুম করেননি। কিন্তু পরিণতিটা কী, তার নাম নেয়নি। এ আয়াত সেই আকিবা শব্দটিই আবার তুলে আনে, আর এবার নামটা বলে দেয়।"
+          },
+          {
+            "en": "At-Tabari joins the two verses in his paraphrase. Then, he says, the last of the affair of those among them who disbelieved, the ones who turned over the earth and built on it, whose messengers came to them with clear proofs and who called those messengers liars, was as-su'a; by that they did evil in what they did. So the evil he has in view here is first of all what they did with the proof once it reached them. The reflection on 30:9 covers their building and their ruins; here the subject is where it all led.",
+            "bn": "তাবারী তাঁর ভাষ্যে দুই আয়াতকে এক সুতোয় গাঁথেন। তিনি বলেন, এরা সেই লোকেরাই, যারা জমি উল্টেছিল, আবাদ করেছিল, যাদের কাছে রাসূলগণ স্পষ্ট প্রমাণ নিয়ে এসেছিলেন। তাদের মধ্যে যারা কুফরি করল আর রাসূলদের মিথ্যাবাদী বলল, তারা এ কাজ দিয়েই মন্দ করল, আর তাদের ব্যাপারটার শেষ হলো আস-সূআ। অর্থাৎ তাঁর চোখে এখানকার মন্দ কাজটা সবার আগে এই: প্রমাণ হাতে পেয়ে তারা তার সঙ্গে কী আচরণ করল। তাদের দালানকোঠা আর ধ্বংসাবশেষের কথা ৩০:৯ আয়াতের আলোচনায় আছে। এখানে কথা শুধু এটুকু নিয়ে: সবকিছু শেষে কোথায় গিয়ে ঠেকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Used Only Once",
+          "bn": "যে শব্দ এসেছে একবারই"
+        },
+        "p": [
+          {
+            "en": "The word for that end is as-su'a, and this is the only verse of the Qur'an where it appears. Al-Qurtubi explains how it is built. It is the fu'la form from su', evil, the feminine of al-aswa', and it means what is ugliest, just as al-husna is the feminine of al-ahsan, the best. The word therefore ranks as well as describes. The verse does not stop at saying that their end was bad. It says that what they came to was the worst.",
+            "bn": "সেই পরিণামের নাম আস-সূআ। গোটা কুরআনে শব্দটি এসেছে শুধু এই আয়াতেই। কুরতুবী এর গড়ন বুঝিয়ে দেন। সূ, অর্থাৎ মন্দ, থেকে এটি ফু'লা ছাঁচের শব্দ, আল-আসওয়া শব্দের স্ত্রীবাচক রূপ, অর্থ সবচেয়ে কদর্য। ঠিক যেমন আল-হুসনা হলো আল-আহসান, অর্থাৎ সবচেয়ে উত্তম, শব্দের স্ত্রীবাচক রূপ। শব্দটি তাই শুধু বর্ণনা দেয় না, মাত্রাও জানিয়ে দেয়। তাদের পরিণাম খারাপ ছিল, আয়াত এটুকু বলে থামে না। বলে, তারা যেখানে পৌঁছাল তা সবচেয়ে খারাপ।"
+          },
+          {
+            "en": "Its opposite is far better known. Al-husna, the best, is what 10:26 promises to those who did good, and 53:31 sets two kinds of people side by side: those who did evil, repaid for what they did, and those who did good, repaid with the best. Here the evildoers meet a noun cut to the same pattern. Al-Qurtubi writes that as-su'a is a name of Jahannam as al-husna is a name of the Garden, and al-Baghawi records the same as something that has been said. The reflections on 10:26 and 53:31 follow the brighter word.",
+            "bn": "এর বিপরীত শব্দটি অনেক বেশি চেনা। যারা ভালো করেছে, ১০:২৬ আয়াতে তাদের জন্য আল-হুসনার ওয়াদা আছে, যা সবচেয়ে উত্তম। আর ৫৩:৩১ আয়াত দুই রকম মানুষকে পাশাপাশি দাঁড় করায়: যারা মন্দ করেছে তারা পাবে নিজেদের কাজের প্রতিফল, আর যারা ভালো করেছে তারা পাবে আল-হুসনা। এখানে মন্দকারীদের সামনে এল একই ছাঁচের আরেকটি শব্দ। কুরতুবী লেখেন, আল-হুসনা যেমন জান্নাতের নাম, আস-সূআ তেমনি জাহান্নামের নাম। বাগাভীও কথাটা এনেছেন, তবে 'বলা হয়' বলে। উজ্জ্বল শব্দটির আলোচনা আছে ১০:২৬ ও ৫৩:৩১ আয়াতের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fire, Said the Early Voices",
+          "bn": "প্রথম যুগের কথায় তা আগুন"
+        },
+        "p": [
+          {
+            "en": "What is this worst end? The first answer makes it a punishment. At-Tabari spreads it over two abodes: in this world, ruin and destruction; in the Hereafter, the Fire, which they do not leave. He then gives two early voices. From Ibn 'Abbas (RA): those who disbelieved, their recompense is the punishment. From Qatada: those who associated partners with Allah have as-su'a, that is, the Fire. Al-Qurtubi also reports the Fire from Ibn 'Abbas (RA), and he explains asa'u, they did evil, as they associated partners.",
+            "bn": "সবচেয়ে মন্দ এই পরিণামটা কী? প্রথম উত্তর: শাস্তি। তাবারী তা দেখান দুই জগতে। দুনিয়ায় সর্বনাশ আর ধ্বংস, আখিরাতে আগুন, যেখান থেকে তারা বের হবে না। এরপর তিনি প্রথম যুগের দুজনের কথা আনেন। ইবন আব্বাস (রাঃ) বলেন, যারা কুফরি করেছে, তাদের প্রতিফল আযাব। কাতাদা বলেন, যারা শিরক করেছে তাদের জন্য আস-সূআ, অর্থাৎ আগুন। কুরতুবীও ইবন আব্বাস (রাঃ) থেকে আগুনের কথাই আনেন। আর আসাউ, 'তারা মন্দ করেছে', কথাটির অর্থ তিনি করেন: তারা শিরক করেছে।"
+          },
+          {
+            "en": "On this reading the words that follow give the reason. An kadhdhabu is taken as li-an kadhdhabu, because they denied; al-Qurtubi credits that to al-Kisa'i, and al-Baghawi gives it as well. At-Tabari says it in full: the worst was theirs because in the world they had denied the signs of Allah. Al-Muyassar follows the same line. The end of the people of evil, the tyrants and the disbelievers, was the worst and ugliest of ends, because they denied Allah and mocked His signs. The order is simple: first the denial, then the end it earned.",
+            "bn": "এ পাঠে আয়াতের পরের কথাগুলো কারণ জানায়। আন কায্যাবূ মানে লিআন কায্যাবূ, 'কারণ তারা মিথ্যা বলেছিল'। কুরতুবী ব্যাখ্যাটি আনেন কিসাঈর নামে, বাগাভীও এটি দেন। তাবারী পুরোটা খুলে বলেন: সবচেয়ে মন্দ পরিণাম তাদের হলো, কারণ দুনিয়ায় তারা আল্লাহর নিদর্শনকে মিথ্যা বলেছিল। মুয়াসসার একই পথে হাঁটে। সীমালঙ্ঘনকারী ও কাফির এই মন্দ লোকদের পরিণাম হলো সবচেয়ে খারাপ ও কদর্য, কারণ তারা আল্লাহকে অস্বীকার করেছে আর তাঁর আয়াত নিয়ে উপহাস করেছে। ক্রমটা সোজা: আগে অস্বীকার, তারপর তার পাওনা পরিণাম।"
+          },
+          {
+            "en": "Ibn Kathir credits this construction to at-Tabari, who carried it from Ibn 'Abbas (RA) and Qatada, and he adds that Ibn Abi Hatim relates it from both of them and from ad-Dahhak ibn Muzahim. Then he gives his own leaning: wa-huwa z-zahir, wa-llahu a'lam, it is the apparent meaning, and Allah knows best. That is a preference, worded with reserve by someone who has just set another reading in front of the reader and has not thrown it away. The other reading deserves a hearing too, because it changes what a reader would be afraid of.",
+            "bn": "ইবন কাসীর জানান, বাক্যের এই বিন্যাস তাবারীর, যা তিনি এনেছেন ইবন আব্বাস (রাঃ) ও কাতাদা থেকে। ইবন আবী হাতিমও এটি বর্ণনা করেছেন ওই দুজন থেকে, সঙ্গে দাহহাক ইবন মুযাহিম থেকেও। এরপর ইবন কাসীর নিজের ঝোঁক জানান: ওয়া হুওয়ায যাহির, ওয়াল্লাহু আ'লাম, এটাই বাহ্যত স্পষ্ট অর্থ, আর আল্লাহই ভালো জানেন। তিনি একটিকে এগিয়ে রাখলেন, তবে সংযত ভাষায়। কারণ একটু আগেই তিনি পাঠকের সামনে আরেকটি পাঠ রেখেছেন, আর সেটিকে ফেলে দেননি। সেই পাঠও মন দিয়ে শোনা দরকার। কোন জিনিসকে ভয় করতে হবে, পাঠকের কাছে তা সেখানে বদলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Denial Was the End",
+          "bn": "নাকি অস্বীকারটাই পরিণাম"
+        },
+        "p": [
+          {
+            "en": "The second reading moves the end closer. In it as-su'a is what they did: they did the worst of evil. The end they came to is then the thing named next, that they denied the signs of Allah. Ibn Kathir opens his comment with this reading. Al-Qurtubi allows it too: then denial was the end of those who did evil. Al-Baghawi records a view close to it, in which as-su'a is explained by the words after it, and he spells out the sense: those evil deeds carried them to the point of denying.",
+            "bn": "দ্বিতীয় পাঠ পরিণামকে অনেক কাছে নিয়ে আসে। এ পাঠে আস-সূআ হলো তাদের করা কাজ: তারা জঘন্যতম মন্দ করেছিল। তাহলে তাদের পরিণাম কী? ঠিক পরেই যা বলা হলো, সেটাই: তারা আল্লাহর নিদর্শনকে মিথ্যা বলল। ইবন কাসীর তাঁর আলোচনা শুরুই করেন এ পাঠ দিয়ে। কুরতুবীও এর সুযোগ রাখেন: যারা মন্দ করেছিল, অস্বীকারই হলো তাদের পরিণাম। বাগাভী এর কাছাকাছি একটি মত আনেন, যেখানে আস-সূআর ব্যাখ্যা হলো তার পরের কথাগুলো। অর্থটাও তিনি খুলে বলেন: ওই মন্দ কাজগুলোই তাদের অস্বীকার পর্যন্ত টেনে নিয়ে গেছে।"
+          },
+          {
+            "en": "Ibn Kathir sets three verses beside it. In 6:110 Allah turns their hearts and their eyes away, as they did not believe in it the first time, and leaves them wandering blindly in their transgression. In 61:5, when they swerved, Allah made their hearts swerve. In 5:49, if they turn away, then know that Allah wills to strike them for some of their sins. In each one a person's turning away is answered, and in the first two the answer falls on the heart itself. The reflection on 5:49 takes up the last of the three.",
+            "bn": "এর পাশে ইবন কাসীর তিনটি আয়াত রাখেন। ৬:১১০ আয়াতে আল্লাহ তাদের অন্তর ও দৃষ্টি ঘুরিয়ে দেন, যেহেতু প্রথমবার তারা এতে ঈমান আনেনি, আর অবাধ্যতার ভেতর তাদের ছেড়ে দেন দিশাহারা ঘুরতে। ৬১:৫ আয়াতে তারা যখন বেঁকে গেল, আল্লাহ তাদের অন্তর বাঁকা করে দিলেন। ৫:৪৯ আয়াতে আছে, তারা মুখ ফিরিয়ে নিলে জেনে রাখুন, আল্লাহ তাদের কিছু গুনাহের কারণে তাদের বিপদে ফেলতে চান। প্রতিটি আয়াতেই মুখ ফেরানোর একটা জবাব আছে। প্রথম দুটিতে সেই জবাব এসে পড়ে খোদ অন্তরের উপর। শেষ আয়াতটির কথা আছে ৫:৪৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Evil Opening Another",
+          "bn": "এক মন্দ থেকে আরেক মন্দ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's note is short, and it holds both ends of the matter. He glosses as-su'a as the evil, hideous condition, and says that this became something that called them, da'iyan lahum, to deny the signs of Allah and mock them. This, he writes, is a punishment for their evil and their sins. Then he goes a step further: that mockery and denial become in their turn a cause of the greatest of punishments.",
+            "bn": "সা'দীর কথা অল্প, কিন্তু বিষয়টার দুই মাথাই তাতে ধরা আছে। আস-সূআর অর্থ তিনি করেন মন্দ, কদর্য অবস্থা। তিনি বলেন, এই অবস্থাই তাদের ডেকে নিয়ে গেল, দাইয়ান লাহুম, আল্লাহর নিদর্শনকে মিথ্যা বলার দিকে, তা নিয়ে উপহাস করার দিকে। তাঁর কথায়, এ হলো তাদের মন্দ আচরণ আর গুনাহের শাস্তি। এরপর তিনি আরেক ধাপ এগোন: সেই উপহাস আর অস্বীকার আবার হয়ে দাঁড়ায় সবচেয়ে বড় শাস্তির কারণ।"
+          },
+          {
+            "en": "Read slowly, that is a chain of three links. People do evil. The state they have settled into calls them to treat the truth as a lie and a joke. That denial then brings on the worst of punishments. The middle link is both a penalty for what came before it and a cause of what comes after it. Seen this way, the two readings of the verse need not shut each other out, since one looks at the last link and the other at the middle one. That joining is this article's own, drawn from as-Sa'di's words; he does not mention the disagreement himself.",
+            "bn": "ধীরে পড়লে এটা একটা শিকল, তাতে তিনটি কড়া। মানুষ মন্দ কাজ করে। যে অবস্থায় সে থিতু হয়, সেই অবস্থাই তাকে ডাকে সত্যকে মিথ্যা আর তামাশা বানাতে। তারপর সেই অস্বীকার ডেকে আনে সবচেয়ে কঠিন শাস্তি। মাঝের কড়াটা একই সঙ্গে আগের কাজের সাজা, আবার পরেরটার কারণ। এভাবে দেখলে আয়াতের দুই পাঠের একটি অন্যটিকে বাতিল করবেই, এমন নয়। একটির চোখ শেষ কড়ায়, অন্যটির চোখ মাঝেরটায়। দুই পাঠকে এভাবে মেলানোটা এই লেখার নিজের, সা'দীর কথা ধরে করা। তিনি নিজে মতভেদের কথাটা তোলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Swerve Was Theirs",
+          "bn": "আগে বেঁকেছিল তারাই"
+        },
+        "p": [
+          {
+            "en": "If denial can itself be a punishment, a fair question follows: were they pushed into it? The verse before has already answered. Allah would never have wronged them, but they were wronging themselves (30:9). As-Sa'di, commenting on 61:5, one of the verses Ibn Kathir cites, says how. They turned from the truth by their own intent, and Allah made their hearts swerve as a penalty for the swerving they had chosen for themselves and been content with. They are the ones, he says, who closed the door of guidance on themselves after they had come to know it.",
+            "bn": "অস্বীকার যদি নিজেই শাস্তি হতে পারে, তাহলে একটা ন্যায্য প্রশ্ন ওঠে: তাদের কি ঠেলে দেওয়া হয়েছিল? উত্তর আগের আয়াতেই আছে। আল্লাহ তাদের উপর জুলুম করার নন, তারাই নিজেদের উপর জুলুম করছিল (৩০:৯)। ইবন কাসীরের আনা আয়াতগুলোর একটি ৬১:৫। তার ব্যাখ্যায় সা'দী দেখান কথাটা কীভাবে খাটে। তারা নিজের ইচ্ছায় সত্য থেকে সরে গিয়েছিল। যে বাঁকা পথ তারা নিজেরা বেছে নিয়েছিল আর তাতেই খুশি ছিল, তারই সাজা হিসেবে আল্লাহ তাদের অন্তর বাঁকা করে দিলেন। তিনি বলেন, হেদায়েতকে চেনার পর তারাই নিজেদের উপর তার দরজা বন্ধ করেছিল।"
+          },
+          {
+            "en": "On 6:110 as-Sa'di speaks of a door and a road. The door was opened for them and they did not go in; the road was made clear to them and they did not take it; so if they were afterwards denied the help to believe, that suited their condition. He counts it as part of Allah's justice and wisdom. In both comments the order never changes: the call comes first, then the refusal, then the turning of the heart. And of the people in 61:5 he says that they had no aim of being guided. He is not describing someone who seeks the way and is refused it.",
+            "bn": "৬:১১০ আয়াতের ব্যাখ্যায় সা'দী বলেন এক দরজা আর এক পথের কথা। তাদের জন্য দরজা খোলা হয়েছিল, তারা ঢোকেনি। পথ স্পষ্ট করে দেওয়া হয়েছিল, তারা সে পথে চলেনি। এরপর যদি ঈমানের তাওফীক থেকে তারা বঞ্চিত হয়, সেটা তাদের অবস্থার সঙ্গেই মানানসই। তিনি একে আল্লাহর ইনসাফ ও হিকমতের অংশ বলেন। দুই ব্যাখ্যাতেই ক্রমটা এক: আগে ডাক, তারপর ফিরিয়ে দেওয়া, তারপর অন্তর ঘুরে যাওয়া। আর ৬১:৫ আয়াতের লোকদের সম্পর্কে তিনি বলেন, হেদায়েত পাওয়ার কোনো ইচ্ছাই তাদের ছিল না। যে মানুষ পথ খোঁজে অথচ তাকে ফিরিয়ে দেওয়া হয়, তিনি তেমন কারও কথা বলছেন না।"
+          },
+          {
+            "en": "The surah returns to this near its close. In 30:58 the disbelievers meet a sign by telling those who bring it that they are only people of falsehood, and 30:59 follows: thus does Allah seal the hearts of those who do not know. At-Tabari explains that such people do not know the reality of the lessons and clear signs brought to them, and so grasp no proof from Allah. As-Sa'di says of these hearts that they see truth as falsehood and falsehood as truth. A sign laughed at for long enough may stop looking like a sign at all.",
+            "bn": "সূরার শেষ দিকে কথাটা আবার ফিরে আসে। ৩০:৫৮ আয়াতে কোনো নিদর্শন এলে কাফিররা তা যাঁরা আনেন তাঁদেরই বলে বসে, তোমরা তো শুধু বাতিলপন্থী। এরপর ৩০:৫৯ আয়াত: এভাবেই আল্লাহ তাদের অন্তরে মোহর মেরে দেন যারা জানে না। তাবারী বলেন, তাদের কাছে যে উপদেশ আর স্পষ্ট নিদর্শন আসে, তার আসল রূপ তারা জানে না। তাই আল্লাহর কোনো দলিলই তারা বোঝে না। এমন অন্তর সম্পর্কে সা'দী বলেন, তা সত্যকে দেখে মিথ্যা, আর মিথ্যাকে দেখে সত্য। নিদর্শন নিয়ে দীর্ঘদিন হাসতে থাকলে একসময় তাকে হয়তো আর নিদর্শন বলে চেনাই যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Signs They Laughed At",
+          "bn": "কোন নিদর্শন নিয়ে তারা হাসত"
+        },
+        "p": [
+          {
+            "en": "Bi-ayati llah, the signs of Allah: the commentators fill the phrase differently. At-Tabari says that what they used to ridicule was the proofs of Allah, and that these are His prophets and His messengers. Al-Muyassar has the signs He sent down to His messengers. Al-Qurtubi lists three more answers. Al-Kalbi said Muhammad ﷺ and the Qur'an. Muqatil said the punishment, that it would come down on them. Ad-Dahhak said the miracles of Muhammad ﷺ. He places the three in a row and ranks none of them.",
+            "bn": "বিআয়াতিল্লাহ, আল্লাহর নিদর্শন: কথাটার ভেতরে কী আছে, তাফসীরকারেরা তা নানাভাবে বলেন। তাবারীর মতে, তারা উপহাস করত আল্লাহর প্রমাণগুলো নিয়ে, আর সেই প্রমাণ হলেন তাঁর নবী ও রাসূলগণ। মুয়াসসার বলে, রাসূলদের উপর আল্লাহ যে আয়াত নাযিল করেছেন, সেগুলো। কুরতুবী আরও তিনটি উত্তর আনেন। কালবী বলেন, মুহাম্মাদ ﷺ ও কুরআন। মুকাতিল বলেন, তাদের উপর আযাব নেমে আসার কথাটা। দাহহাক বলেন, মুহাম্মাদ ﷺ-এর মুজিযা। কুরতুবী তিনটিকে পরপর রাখেন, কোনোটিকে এগিয়ে দেন না।"
+          },
+          {
+            "en": "Two verbs close the verse, and their shapes differ. Kadhdhabu, they denied, states the act. Kanu biha yastahzi'un, they used to mock them, describes something they kept doing. Mockery also does a job for the denier that plain denial does not: it spares him from answering. The proof is not examined and found weak. It is made funny, and the talk moves on. These remarks are this article's own, resting on the wording of the verse; the commentaries read here do not make them.",
+            "bn": "আয়াত শেষ হয় দুটি ক্রিয়া দিয়ে, আর দুটির গড়ন এক নয়। কায্যাবূ, তারা মিথ্যা বলল, কাজটা জানিয়ে দেয়। কানূ বিহা ইয়াস্তাহযিউন, তারা তা নিয়ে উপহাস করত, বলে এমন কিছুর কথা যা তারা করেই যেত। উপহাস অস্বীকারকারীকে বাড়তি একটা সুবিধাও দেয়: জবাব দেওয়ার দায় থেকে বাঁচিয়ে দেয়। প্রমাণ যাচাই করে দুর্বল পাওয়া গেছে, এমন নয়। তাকে হাসির জিনিস বানানো হলো, আর কথা অন্যদিকে চলে গেল। এ মন্তব্যগুলো এই লেখার নিজের, আয়াতের শব্দ থেকে নেওয়া; এখানে পড়া তাফসীরগুলোতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Back at the First Step",
+          "bn": "প্রথম ধাপেই ফিরে আসা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse or reports an occasion for its revelation. One thing needs saying plainly. The verse describes what the text describes: people who received clear proofs, denied them and mocked them, and the end they came to. It licenses nothing against any living person or community. It does not let a reader look at someone's sin and announce where it will end, or look at someone's doubt and decide which sin caused it. An honest question is not mockery, and how a living person's story ends is known to Allah.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়ে না, নাযিল হওয়ার কোনো ঘটনাও জানায় না। একটা কথা সোজাসুজি বলা দরকার। আয়াতটি তাদেরই বর্ণনা দেয়, যাদের কাছে স্পষ্ট প্রমাণ এসেছিল, যারা তা অস্বীকার করেছিল, উপহাস করেছিল, আর বর্ণনা দেয় তাদের পরিণামের। কোনো জীবিত ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কারও গুনাহ দেখে তার শেষ কোথায়, সে ঘোষণা দেওয়ার অধিকারও দেয় না। কারও সংশয় দেখে কোন গুনাহ থেকে তা এল, সে রায় দেওয়ারও নয়। সৎ প্রশ্ন উপহাস নয়। জীবিত মানুষের শেষটা কেমন হবে, তা আল্লাহই জানেন।"
+          },
+          {
+            "en": "Turned toward oneself, the verse is a warning about direction. On the second reading a wrong is not only an entry to be counted; it is also going somewhere. The surah keeps the way back in view: people are made to taste some of what they have done, la'allahum yarji'un, so that they may return (30:41). And 4:110 promises that whoever does evil or wrongs himself, then seeks Allah's forgiveness, will find Allah forgiving and merciful. The word for evil there, su', shares its root with as-su'a. The reflection on 83:14 tells how a heart is covered over, and how it is polished again.",
+            "bn": "নিজের দিকে ফেরালে আয়াতটি সতর্ক করে দেয়, আমি কোন দিকে চলেছি। দ্বিতীয় পাঠে গুনাহ শুধু খাতায় লেখা একটা হিসাব নয়, তার একটা গন্তব্যও আছে। ফেরার পথটাও সূরা চোখের সামনে রাখে। মানুষকে তার কাজের কিছুটা স্বাদ দেওয়া হয়, লাআল্লাহুম ইয়ারজিঊন, যাতে তারা ফিরে আসে (৩০:৪১)। আর ৪:১১০ আয়াতের ওয়াদা: যে মন্দ কাজ করে বা নিজের উপর জুলুম করে, তারপর আল্লাহর কাছে মাফ চায়, সে আল্লাহকে পাবে ক্ষমাশীল ও দয়ালু। সেখানে মন্দ বোঝাতে এসেছে সূ শব্দটি, আস-সূআ যে মূল থেকে, সে-ও সেখান থেকেই। অন্তর কীভাবে ঢেকে যায় আর কীভাবে আবার ঝকঝকে হয়, সে কথা আছে ৮৩:১৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So there are two things to watch. One is the deed itself, to be left while leaving it is still easy. The other is the tone in which I speak of what Allah has said: the joke that passes in company, the smile at a command I have not managed to keep. Someone who falls short and still lowers his head before the verse has kept hold of something precious. The next verse tells where every road leads: Allah begins creation, then He repeats it, then to Him you will be returned (30:11).",
+            "bn": "তাই খেয়াল রাখার জিনিস দুটি। একটি হলো গুনাহটা নিজে, ছাড়া যতদিন সহজ আছে ততদিনের মধ্যেই তা ছেড়ে দেওয়া। অন্যটি আল্লাহর কথা নিয়ে আমার কথা বলার সুর: আড্ডায় চলে যাওয়া সেই ঠাট্টা, কিংবা যে হুকুম মানতে পারিনি তা শুনে ঠোঁটের কোণের সেই হাসি। যে মানুষ ত্রুটি করে, তবু আয়াতের সামনে মাথা নিচু রাখে, সে দামি একটা জিনিস ধরে রেখেছে। সব পথ শেষে কোথায় যায়, পরের আয়াত তা জানিয়ে দেয়: আল্লাহ সৃষ্টির সূচনা করেন, তারপর তা আবার করবেন, তারপর তাঁরই কাছে তোমাদের ফিরিয়ে নেওয়া হবে (৩০:১১)।"
+          }
+        ]
+      }
+    ]
+  },
   "30:12": {
     "sections": [
       {
