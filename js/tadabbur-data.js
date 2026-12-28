@@ -69263,6 +69263,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Beginning and returning both belong to Allah, so nothing is over merely because it has passed; put right today what you would not want to meet again before Him.",
     "lessonBn": "শুরু করা আর ফিরিয়ে আনা দুটোই আল্লাহর হাতে, তাই সময় পেরোলেই কিছু চুকে যায় না। যা নিয়ে তাঁর সামনে আবার দাঁড়াতে চান না, তা আজই শুধরে নিন।"
+  },
+  "36:70": {
+    "reflectionEn": "A warning is sent to everyone, but it helps only the one who is alive to it. This verse says the Qur'an came to warn whoever is alive, and it was recited to people who were all breathing. So the life it asks about is another kind: a heart that takes in what it is told, thinks it over, and lets it change something. I can recite well and still have been elsewhere the whole time. I cannot read anyone else's heart, and I am not asked to. I am asked about mine. When a verse warned me last, did anything move? And if nothing did, will I turn to the One who revives the dead earth with rain and ask Him to revive me?",
+    "reflectionBn": "সতর্কবাণী আসে সবার কাছে, কিন্তু কাজে লাগে শুধু তার, যার ভেতরটা জেগে আছে। এ আয়াত বলছে, কুরআন এসেছে জীবিতকে সতর্ক করতে। অথচ যাদের সামনে তা পড়া হচ্ছিল, তারা সবাই তো শ্বাস নিচ্ছিল। তাহলে এখানে অন্য এক জীবনের কথা হচ্ছে: এমন অন্তর, যা শোনা কথা ভেতরে নেয়, তা নিয়ে ভাবে, আর তাতে নিজের কিছু একটা বদলাতে দেয়। আমি সুন্দর করে তিলাওয়াত করতে পারি, অথচ পুরো সময়টা মন পড়ে থাকতে পারে অন্য কোথাও। অন্যের অন্তরের খবর আমি জানি না, জানার দায়িত্বও আমাকে দেওয়া হয়নি। আমাকে ভাবতে হবে নিজেরটা নিয়ে। শেষবার যখন কোনো আয়াত আমাকে সতর্ক করল, ভেতরে কি কিছু নড়েছিল? যদি না নড়ে থাকে, তবে যিনি বৃষ্টি দিয়ে মৃত জমিনকে জীবিত করেন, আমি কি তাঁর কাছেই চাইব, তিনি যেন আমার অন্তরকেও জীবিত করেন?",
+    "pointsEn": [
+      "Which verse last made me stop, and what did I do differently because of it?",
+      "When I recite or listen, what usually carries my attention away, and what could I put aside beforehand?",
+      "Is there a warning in the Qur'an that I always apply to other people and never to myself?",
+      "What has grown in my knowledge or my deeds this year that I can trace back to the Qur'an?",
+      "Whom have I quietly given up on, though only Allah knows what may still wake in them?"
+    ],
+    "pointsBn": [
+      "শেষ কোন আয়াতটি আমাকে থামিয়ে দিয়েছিল? তার কারণে আমি কোন কাজটা অন্যভাবে করেছি?",
+      "তিলাওয়াত করার বা শোনার সময় সাধারণত কোন জিনিস আমার মন সরিয়ে নেয়? আগে থেকে কী সরিয়ে রাখতে পারি?",
+      "কুরআনের এমন কোনো সতর্কবাণী কি আছে, যা আমি সবসময় অন্যদের বেলায় খাটাই, নিজের বেলায় কখনো নয়?",
+      "এ বছর আমার জ্ঞানে বা আমলে এমন কী বেড়েছে, যার শুরুটা কুরআন থেকে?",
+      "কার ব্যাপারে আমি মনে মনে আশা ছেড়ে দিয়েছি, অথচ তার ভেতরে এখনো কী জেগে উঠতে পারে, তা কেবল আল্লাহই জানেন?"
+    ],
+    "lessonEn": "The Qur'an warns everyone, but its warning takes hold in a living heart. Ask Allah to keep yours alive, and let each verse you hear change something.",
+    "lessonBn": "কুরআন সবাইকে সতর্ক করে, কিন্তু সেই সতর্কবাণী শিকড় গাড়ে জীবিত অন্তরে। আল্লাহর কাছে চান, তিনি যেন আপনার অন্তরকে জীবিত রাখেন, আর প্রতিটি আয়াত শুনে নিজের কিছু একটা বদলান।"
   }
 };
 

@@ -5155,6 +5155,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:70": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Reminder Is For",
+          "bn": "উপদেশ এল কোন উদ্দেশ্যে"
+        },
+        "p": [
+          {
+            "en": "Li-yundhira man kana hayyan wa-yahiqqa al-qawlu 'ala al-kafirin: to warn whoever is alive, and so that the word falls due upon the disbelievers. Eight Arabic words finish a sentence that 36:69 began. That verse says the revelation is nothing but a reminder and a clear Qur'an; this one says what it is for. The Muyassar explains both verses in a single breath: a Qur'an plain in pointing out truth and falsehood, sent to warn the one whose heart is alive and whose insight is lit.",
+            "bn": "লিয়ুনযিরা মান কানা হাইয়্যান ওয়া ইয়াহিক্কাল কাওলু আলাল কাফিরীন: যে জীবিত তাকে সতর্ক করার জন্য, আর কাফিরদের উপর যাতে বাণী অবধারিত হয়। আরবি আটটি শব্দ, আর তাতে শেষ হয় ৩৬:৬৯ আয়াতে শুরু হওয়া একটি বাক্য। আগের আয়াত জানিয়েছে, এ ওহী এক উপদেশ ও স্পষ্ট কুরআন ছাড়া কিছু নয়। এ আয়াত জানায়, তা কীসের জন্য। মুয়াসসার দুটোকে এক নিঃশ্বাসে ব্যাখ্যা করে: এ কুরআন হক ও বাতিলকে স্পষ্ট দেখিয়ে দেয়, যাতে সতর্ক হয় সেই মানুষ, যার অন্তর জীবিত আর অন্তর্দৃষ্টি আলোকিত।"
+          },
+          {
+            "en": "The surah has used these words before. In 36:6 the Prophet ﷺ is sent to warn a people whose fathers were not warned, and in 36:7 the word has already come due, haqqa al-qawl, upon most of them. The same two verbs, warning and falling due, now stand side by side in a single verse. Between the two passages the surah has told of a town and its messengers, of signs in earth and sky, and of the Day itself. Then it names its purpose again.",
+            "bn": "শব্দগুলো এ সূরায় আগেও এসেছে। ৩৬:৬ আয়াতে নবী ﷺ-কে পাঠানো হয় এমন এক কওমকে সতর্ক করতে, যাদের বাপ-দাদাদের সতর্ক করা হয়নি। আর ৩৬:৭ আয়াতে তাদের অধিকাংশের উপর বাণী অবধারিত হয়ে গেছে, হাক্কাল কাওল। সতর্ক করা আর অবধারিত হওয়া, সেই দুটি ক্রিয়াই এবার পাশাপাশি এসেছে একটি আয়াতে। মাঝখানে সূরাটি শুনিয়েছে এক জনপদ ও তার রসূলদের কথা, আসমান-জমিনের নিদর্শনের কথা, কিয়ামতের দিনের কথা। তারপর নিজের উদ্দেশ্যটা আবার মনে করিয়ে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Warn, or It Warns",
+          "bn": "আপনি সতর্ক করেন, নাকি কুরআন"
+        },
+        "p": [
+          {
+            "en": "Who does the warning? The reciters differ by one letter. Al-Qurtubi says Nafi' and Ibn 'Amir read it with ta', li-tundhira, so that you may warn, addressing the Prophet ﷺ, while the rest read it with ya'. Al-Baghawi names the readers with ta' as the people of Madinah and Sham, and Ya'qub, and spells out the sense: so that you may warn, O Muhammad. The Arabic text printed here has the ya'. The same pair of readings at 46:12 is described in the reflection on that verse.",
+            "bn": "সতর্ক করছেন কে? কারীদের পাঠে তফাত একটি অক্ষরের। কুরতুবী বলেন, নাফে' ও ইবন আমির পড়েন তা দিয়ে, লিতুনযিরা, যাতে আপনি সতর্ক করেন, সম্বোধন নবী ﷺ-এর প্রতি। বাকিরা পড়েন ইয়া দিয়ে। বাগাভীর হিসাবে তা দিয়ে পড়েন মদিনা ও শামের লোকেরা, আর ইয়াকুব। অর্থটাও তিনি খুলে বলেন: হে মুহাম্মাদ, যাতে আপনি সতর্ক করেন। এখানে ছাপা আরবি পাঠে আছে ইয়া। ৪৬:১২ আয়াতেও এ দুটি পাঠ আছে, সেখানকার আলোচনায় তার বিবরণ দেওয়া হয়েছে।"
+          },
+          {
+            "en": "With the ya', the verb still needs a subject, and al-Qurtubi allows three: so that Allah may warn, or Muhammad ﷺ, or the Qur'an. Al-Baghawi and Ibn Kathir take it as the Qur'an. At-Tabari keeps to the Messenger ﷺ: Muhammad is only a reminder to you, so that he may warn those of you, O people, whose hearts are alive. None of them argues against the others here. In 6:19 the warner and his means already stand together: this Qur'an was revealed to me that I may warn you by it.",
+            "bn": "ইয়া দিয়ে পড়লেও প্রশ্ন থাকে, ক্রিয়াটি কার। কুরতুবী তিনটি সম্ভাবনা দেন: যাতে আল্লাহ সতর্ক করেন, অথবা মুহাম্মাদ ﷺ, অথবা কুরআন। বাগাভী ও ইবন কাসীর ধরেন কুরআন। তাবারী থাকেন রসূল ﷺ-এর সঙ্গে: মুহাম্মাদ তো তোমাদের জন্য কেবল এক উপদেশ, যাতে হে মানুষ, তোমাদের মধ্যে যার অন্তর জীবিত তাকে তিনি সতর্ক করেন। এখানে কেউ কারও মত খণ্ডন করেন না। ৬:১৯ আয়াতে সতর্ককারী আর তাঁর মাধ্যম একসঙ্গেই আছে: এ কুরআন আমার কাছে ওহী করা হয়েছে, যাতে এর মাধ্যমে আমি তোমাদের সতর্ক করি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent to All, Useful to Some",
+          "bn": "সবার জন্য, তবু সবার কাজে নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir begins with the widest sense of whoever is alive. This clear Qur'an, he says, is to warn every living person on the face of the earth. He supports it with two verses: that I may warn you by it, and whomever it reaches (6:19), and whoever among the factions disbelieves in it, the Fire is his promised place (11:17). On this reading, to be alive is simply to be living. Nobody who breathes stands outside the address, whatever the state of his heart.",
+            "bn": "যে জীবিত, কথাটির সবচেয়ে প্রশস্ত অর্থ দিয়ে শুরু করেন ইবন কাসীর। তাঁর কথায়, এ স্পষ্ট কুরআন জমিনের বুকে প্রতিটি জীবিত মানুষকে সতর্ক করার জন্য। সমর্থনে তিনি দুটি আয়াত আনেন: যাতে এর মাধ্যমে আমি তোমাদের সতর্ক করি, আর যার কাছে তা পৌঁছে তাকেও (৬:১৯)। আর দলগুলোর মধ্যে যে একে অস্বীকার করে, আগুনই তার প্রতিশ্রুত ঠিকানা (১১:১৭)। এ পাঠে জীবিত মানে সোজাসুজি বেঁচে থাকা মানুষ। যে শ্বাস নিচ্ছে, তার অন্তরের অবস্থা যা-ই হোক, এ ডাকের বাইরে সে নেই।"
+          },
+          {
+            "en": "Then he narrows it, and the narrowing falls on the benefit. Only a person whose heart is alive and whose insight is lit, he says, profits from the warning. The surah drew this distinction near its beginning. On 36:11, you only warn whoever follows the reminder, at-Tabari explains: your warning only benefits, O Muhammad, whoever believes in the Qur'an and follows the rulings of Allah in it. The message goes to everyone; the benefit goes to those who take it up. The reflection on 36:11 and 36:12 follows that limit through as-Sa'di's words.",
+            "bn": "তারপর তিনি পরিধিটা ছোট করেন, তবে ছোট হয় উপকারের পরিধি। তিনি বলেন, এ সতর্কবাণী থেকে উপকার পায় কেবল সে, যার অন্তর জীবিত আর অন্তর্দৃষ্টি আলোকিত। সূরার শুরুর দিকেই এ পার্থক্য টানা হয়েছিল। ৩৬:১১ আয়াতে আছে, আপনি তো কেবল তাকেই সতর্ক করেন, যে উপদেশ মেনে চলে। তাবারী সেখানে ব্যাখ্যা করেন: হে মুহাম্মাদ, আপনার সতর্ক করা কেবল তারই উপকারে আসে, যে কুরআনে ঈমান আনে আর তাতে আল্লাহর যেসব বিধান আছে তা মেনে চলে। বাণী যায় সবার কাছে, উপকার পায় তারা, যারা তা গ্রহণ করে। এই সীমারেখার কথা সা'দীর ভাষায় আছে ৩৬:১১ ও ৩৬:১২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Heart That Takes Things In",
+          "bn": "যে অন্তর কথা ধরে রাখে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari describes the living person of this verse by what he does with words. He is alive of heart: he reasons about what is said to him and understands what is made clear to him. The opposite, in at-Tabari's phrase, is a person dead of heart and dull. The description pictures a listener in whom a sentence arrives and is dealt with, as against one who is reached by the sound and stays as he was.",
+            "bn": "এ আয়াতের জীবিত মানুষটিকে তাবারী চেনান একটা কাজ দিয়ে: শোনা কথা নিয়ে সে কী করে। তার অন্তর জীবিত। তাকে যা বলা হয় সে তা বিবেক দিয়ে বোঝে, যা স্পষ্ট করে দেওয়া হয় তা উপলব্ধি করে। এর উল্টো দিকে, তাবারীর ভাষায়, এমন মানুষ যার অন্তর মৃত, বোধ ভোঁতা। এ বর্ণনায় আছে এমন এক শ্রোতার ছবি, যার ভেতরে একটি বাক্য পৌঁছে কাজ শুরু করে। আর অন্যজনের কানে আওয়াজ যায়, কিন্তু সে যেমন ছিল তেমনই থাকে।"
+          },
+          {
+            "en": "For this at-Tabari cites Qatada, whose gloss is a pair: hayy al-qalb, hayy al-basar, alive of heart, alive of sight. Ibn Kathir quotes the same pair, and al-Qurtubi gives its first half. As-Sa'di adds a word of his own, wa'iy: the heart is alive and retains what it is given. Put together, these glosses describe a person who sees what is shown, understands what is said, and still has it afterwards. The reflection on 50:37 follows the same living heart through another verse.",
+            "bn": "এর সমর্থনে তাবারী আনেন কাতাদার কথা। তাঁর ব্যাখ্যা একজোড়া শব্দবন্ধ: হাইয়ুল কালব, হাইয়ুল বাসার, অন্তরে জীবিত, দৃষ্টিতে জীবিত। ইবন কাসীরও জোড়াটি উদ্ধৃত করেন, আর কুরতুবী দেন এর প্রথম অংশ। সা'দী নিজের একটি শব্দ যোগ করেন, ওয়াঈ: সে অন্তর জীবিত, আর যা পায় তা ধরে রাখে। সব মিলিয়ে এমন এক মানুষের ছবি দাঁড়ায়, যে দেখালে দেখে, বললে বোঝে, আর পরেও তা মনে রাখে। ৫০:৩৭ আয়াতের আলোচনায় এই জীবিত অন্তরের কথাই এসেছে আরেক আয়াতের সূত্রে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sound Mind, or Believing Heart",
+          "bn": "সুস্থ বিবেক, নাকি মু'মিন অন্তর"
+        },
+        "p": [
+          {
+            "en": "Ad-Dahhak explains the word differently: whoever is 'aqil, possessed of reason. At-Tabari, Ibn Kathir and al-Qurtubi all carry his gloss next to Qatada's. At-Tabari does not set them against each other. He gives his own explanation, a heart that reasons and understands, says that the people of interpretation spoke in similar terms, and then lists ad-Dahhak and Qatada as his witnesses. In his hands reason and the living heart come very close to being the same thing.",
+            "bn": "দাহহাক শব্দটির ব্যাখ্যা দেন অন্যভাবে: যে আকিল, অর্থাৎ যার বিবেক-বুদ্ধি আছে। তাবারী, ইবন কাসীর ও কুরতুবী তিনজনই কাতাদার কথার পাশে তাঁর এ কথাটি রেখেছেন। তাবারী দুটোকে মুখোমুখি দাঁড় করান না। তিনি আগে নিজের ব্যাখ্যা দেন, এমন অন্তর যা বিবেক দিয়ে বোঝে। তারপর বলেন, তাফসীরের আলিমরাও এমন কথাই বলেছেন, আর সাক্ষী হিসেবে আনেন দাহহাক ও কাতাদাকে। তাঁর আলোচনায় বিবেক আর জীবিত অন্তর প্রায় একই জিনিস হয়ে ওঠে।"
+          },
+          {
+            "en": "Others name faith itself. Al-Baghawi says whoever is alive means a believer, alive of heart, and gives his reason: the disbeliever is like the dead in that he does not ponder or reflect. Al-Qurtubi records, with the words it has been said, a further view tied to the reading with ta': so that you may warn whoever was a believer in Allah's knowledge. That places the life before the warning, known to Allah before the listener has answered.",
+            "bn": "অন্যরা সরাসরি ঈমানের কথা বলেন। বাগাভীর মতে, যে জীবিত মানে মু'মিন, যার অন্তর জীবিত। কারণটাও তিনি দেন: কাফির মৃতের মতো, কেননা সে গভীরভাবে ভাবে না, চিন্তা করে না। কুরতুবী 'বলা হয়েছে' বলে আরও একটি মত আনেন, যা তা দিয়ে পড়ার সঙ্গে যুক্ত: যাতে আপনি তাকে সতর্ক করেন, যে আল্লাহর জ্ঞানে মু'মিন ছিল। এ মতে জীবনটা সতর্কবাণীর আগেই আছে। শ্রোতা সাড়া দেওয়ার আগেই আল্লাহ তা জানেন।"
+          },
+          {
+            "en": "The views part over where the life is found: in the mind that weighs a warning, in the faith that accepts it, or in what Allah already knows of a person. None of the commentaries read here argues against another's view, and this reflection prefers none. In al-Baghawi's reason, the likeness to the dead turns on pondering. The Qur'an uses life and death as a likeness for people elsewhere too, and the reflections on 6:122 and 35:20 take that up.",
+            "bn": "মতগুলো আলাদা হয় এই প্রশ্নে যে, জীবনটা কোথায়। যে বিবেক সতর্কবাণী যাচাই করে সেখানে, যে ঈমান তা কবুল করে সেখানে, নাকি একজন মানুষ সম্পর্কে আল্লাহ আগে থেকেই যা জানেন সেখানে? এখানে পড়া তাফসীরগুলোর কোনোটিই অন্যের মত খণ্ডন করে না, এ আলোচনাও কোনোটিকে প্রাধান্য দেয় না। বাগাভীর দেওয়া কারণে মৃতের সঙ্গে তুলনাটি দাঁড়িয়ে আছে চিন্তা-ভাবনার উপর। মানুষের বেলায় জীবন-মৃত্যুর উপমা কুরআনে অন্যত্রও আছে। ৬:১২২ ও ৩৫:২০ আয়াতের আলোচনায় তা এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Rain Finds",
+          "bn": "বৃষ্টি যে মাটি পায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the living heart a picture. The Qur'an, he writes, is to such a heart what rain is to good, fertile land. The person who has it is the one who thrives on this Qur'an, and who keeps increasing in knowledge from it and in action. He draws only the good land here. The likeness of the two lands, and what the same rain does in each, is followed at length in the reflection on 7:58.",
+            "bn": "জীবিত অন্তরের একটি ছবি আঁকেন সা'দী। তিনি লেখেন, এমন অন্তরের কাছে কুরআন তেমনই, উর্বর ভালো জমির কাছে বৃষ্টি যেমন। এ অন্তর যার, সে-ই এই কুরআন পেয়ে বেড়ে ওঠে, আর তা থেকে তার জ্ঞান ও আমল বাড়তেই থাকে। এখানে তিনি কেবল ভালো জমির ছবিই আঁকেন। দুই জমির উপমা, আর একই বৃষ্টি কোথায় কী করে, তা নিয়ে বিস্তারিত কথা আছে ৭:৫৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The picture also offers a way to look at oneself. As-Sa'di names two things that grow, knowledge and action, and he names them together. A person may gather much about the Qur'an while nothing he does has altered, or may act with energy and never learn why. Neither is the growth he describes. Rain also returns, and a heart that took in little yesterday can be brought under the same recitation today.",
+            "bn": "নিজের দিকে তাকানোর একটা উপায়ও ছবিটি দেয়। সা'দী বেড়ে ওঠার দুটি জিনিসের নাম নেন, জ্ঞান আর আমল, এবং নেন একসঙ্গে। কেউ কুরআন সম্পর্কে অনেক কিছু জানতে পারে, অথচ তার কাজে কোনো বদল নেই। আবার কেউ খুব উদ্যমে কাজ করে, কিন্তু কেন করছে তা কখনো শেখেনি। সা'দী যে বেড়ে ওঠার কথা বলেন, এ দুটোর কোনোটিই তা নয়। বৃষ্টি আবার ফিরেও আসে। যে অন্তর গতকাল অল্পই নিয়েছে, তাকে আজ আবার সেই তিলাওয়াতের সামনে আনা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When No Excuse Is Left",
+          "bn": "যখন আর অজুহাত থাকে না"
+        },
+        "p": [
+          {
+            "en": "Wa-yahiqqa al-qawl: and the word falls due. At-Tabari takes the word as the punishment: it becomes due upon the people who disbelieve in Allah, refuse to follow, and turn aside from what was brought to them from Allah. He then gives Qatada's short addition, bi-a'malihim, by their deeds. Al-Baghawi says the argument for punishment becomes binding upon them. In these glosses the sentence is earned: it rests on a refusal and on what people did.",
+            "bn": "ওয়া ইয়াহিক্কাল কাওল: আর বাণী অবধারিত হয়। তাবারীর মতে এখানে বাণী মানে শাস্তি। তা অবধারিত হয় তাদের উপর, যারা আল্লাহকে অস্বীকার করে, অনুসরণ থেকে মুখ ফেরায়, আর আল্লাহর কাছ থেকে তাদের কাছে যা আনা হয়েছে তা এড়িয়ে যায়। এরপর তিনি কাতাদার ছোট্ট সংযোজনটি দেন, বিআ'মালিহিম, তাদের আমলের কারণে। বাগাভী বলেন, তাদের উপর শাস্তির হুজ্জত সাব্যস্ত হয়। এসব ব্যাখ্যায় ফয়সালাটি অকারণে আসে না। তার পেছনে আছে প্রত্যাখ্যান, আছে মানুষের নিজের কাজ।"
+          },
+          {
+            "en": "Al-Qurtubi puts the weight on the proof: through the Qur'an, the argument becomes binding on those who disbelieve. As-Sa'di spells this out. Allah's proof has been established against them by it, their arguing has been cut off, and not the least excuse or doubt is left for them to put forward. The Muyassar joins both glosses in a single line: the punishment falls due because, through the Qur'an, Allah's conclusive proof stood against them.",
+            "bn": "কুরতুবী জোর দেন হুজ্জতের উপর: কুরআনের মাধ্যমে কাফিরদের উপর হুজ্জত কায়েম হয়ে যায়। সা'দী কথাটা খুলে বলেন। কুরআন দিয়ে তাদের বিরুদ্ধে আল্লাহর প্রমাণ দাঁড়িয়ে গেছে, তাদের তর্ক থেমে গেছে, পেশ করার মতো সামান্যতম অজুহাত বা সংশয়ও আর বাকি নেই। মুয়াসসার দুটি ব্যাখ্যাকে এক বাক্যে মেলায়: শাস্তি অবধারিত হয়, কারণ কুরআনের মাধ্যমে তাদের বিরুদ্ধে আল্লাহর চূড়ান্ত প্রমাণ কায়েম হয়ে গেছে।"
+          },
+          {
+            "en": "Ibn Kathir reads both halves of the verse together and needs few words: it is a mercy for the believer and a proof against the disbeliever. One Book does both. The verse does not balance alive with dead, as a listener might expect. It says alive, and then it says disbelievers. Al-Baghawi's comparison supplies the missing half, while the verse itself names what the second group did with the warning.",
+            "bn": "ইবন কাসীর আয়াতের দুটি অংশ একসঙ্গে পড়েন, আর অল্প কথায় সারেন: এ কুরআন মু'মিনের জন্য রহমত, কাফিরের বিরুদ্ধে প্রমাণ। একই কিতাব দুটো কাজই করে। শ্রোতা হয়তো আশা করবেন, জীবিতের বিপরীতে মৃত শব্দটি আসবে। আয়াত তা বলেনি। বলেছে জীবিত, তারপর বলেছে কাফির। না-বলা অংশটুকু পূরণ করে বাগাভীর তুলনা। আর আয়াত নিজে বলে দেয়, দ্বিতীয় দলটি সতর্কবাণী নিয়ে কী করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verdict We Cannot Give",
+          "bn": "যে রায় আমাদের হাতে নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes how a warning is received, and what follows for those who refuse it. It licenses nothing against any living person or community. Dead of heart is a phrase the commentators use to explain a likeness; it is no name for a neighbour, a relative or a people, and no one can see into another's chest to use it. On 36:12, We give life to the dead, Ibn Kathir first names the Day of Resurrection, then finds a hint that Allah revives the heart of whom He wills among disbelievers whose hearts had died through misguidance, and guides them to the truth.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে, সতর্কবাণী কীভাবে গ্রহণ করা হয়, আর যারা তা ফিরিয়ে দেয় তাদের পরিণতি কী। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। মৃত অন্তর কথাটি মুফাসসিরেরা ব্যবহার করেছেন একটি উপমা বোঝাতে। এটা কোনো প্রতিবেশী, আত্মীয় বা জাতির নাম নয়। অন্যের বুকের ভেতর দেখে এ কথা বলার সাধ্যও কারও নেই। ৩৬:১২ আয়াতে আছে, আমরাই মৃতকে জীবিত করি। ইবন কাসীর প্রথমে বলেন, এটি কিয়ামতের দিনের কথা। তারপর এতে একটি ইশারাও পান: যেসব কাফিরের অন্তর গোমরাহিতে মরে গিয়েছিল, তাদের মধ্যে যাকে চান আল্লাহ তার অন্তর জীবিত করেন, তারপর তাকে সত্যের পথ দেখান।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith or an occasion of revelation to this verse, so none is quoted. What it leaves is a question to ask of oneself while the Qur'an is being recited. Did I reason about what was said to me? Do I still have it an hour later? Has anything grown from it, in what I know or in what I do? A person who finds the answers thin has still noticed, and can ask Him who gives life to the dead.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা শানে নুযূল যুক্ত করেনি, তাই কোনো হাদীস উদ্ধৃত করা হলো না। আয়াতটি রেখে যায় কিছু প্রশ্ন, কুরআন তিলাওয়াতের সময় যা নিজেকেই করতে হয়। আমাকে যা বলা হলো, তা নিয়ে কি ভেবেছি? এক ঘণ্টা পরেও কি তা মনে আছে? আমার জানায় বা আমার কাজে তা থেকে কি কিছু গজিয়েছে? উত্তরগুলো যার কাছে দুর্বল মনে হয়, সে অন্তত ব্যাপারটা টের পেয়েছে। মৃতকে যিনি জীবন দেন, তাঁর কাছে সে চাইতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "36:71": {
     "sections": [
       {
