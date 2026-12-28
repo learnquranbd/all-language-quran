@@ -71463,6 +71463,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not measure guidance by whether you like it; when a true word cuts across what you want, bend the wish and not the word.",
     "lessonBn": "ভালো লাগা দিয়ে হেদায়েত মাপবেন না। সত্য কথা যখন আপনার চাওয়ার উল্টো দিকে যায়, তখন কথাটা না বাঁকিয়ে চাওয়াটাকে বাঁকান।"
+  },
+  "2:204": {
+    "reflectionEn": "Some words are so well put that you lean in to hear more. The man in this verse has that gift, and he adds a seal to it: he calls Allah to witness what is in his heart. Then the verse turns the page over. He is the fiercest of opponents. Allah told us this about him because Allah knew that heart; I have been given no window into anyone else's. The one heart I can check is mine. I have said \"Allah knows\" to end a discussion, to win back trust, to sound sincere. He did know, each time. Were my words and my heart saying the same thing? And when I argue, am I looking for what is true, or only for a way to win?",
+    "reflectionBn": "কিছু কথা এত সুন্দর করে বলা হয় যে আরও শুনতে ইচ্ছে করে। এ আয়াতের লোকটির সেই গুণ আছে। তার উপর সে একটা সিলমোহরও লাগায়: মনে যা আছে, তার পক্ষে আল্লাহকে সাক্ষী মানে। এরপর আয়াত পাতাটা উল্টে দেয়। ঝগড়ায় তার চেয়ে কঠিন কেউ নেই। আল্লাহ সেই অন্তর জানতেন, তাই তার কথা আমাদের জানিয়েছেন। অন্য কারও অন্তরে তাকানোর কোনো জানালা আমাকে দেওয়া হয়নি। যাচাই করার মতো অন্তর আমার হাতে একটাই, আমার নিজেরটা। আলোচনা থামাতে, ভরসা ফিরে পেতে, নিজেকে আন্তরিক দেখাতে আমিও বলেছি, 'আল্লাহ জানেন'। প্রতিবারই তিনি সত্যিই জানতেন। আমার মুখ আর মন কি তখন একই কথা বলছিল? আর তর্কে নামলে আমি কি সত্যটা খুঁজি, নাকি শুধু জেতার রাস্তা?",
+    "pointsEn": [
+      "When did I last say \"Allah knows\" or swear by Him, and was the whole of what I said true?",
+      "In my latest argument, was there a moment I saw the other person was right and kept going anyway?",
+      "Whose good opinion do I work for with words that my actions have not caught up with?",
+      "Do I decide what is in other people's hearts from the way they talk, though no one has told me?",
+      "What would change at home if I aimed to be easy to disagree with?"
+    ],
+    "pointsBn": [
+      "শেষ কবে 'আল্লাহ জানেন' বলেছি বা তাঁর নামে কসম করেছি? যা বলেছিলাম, তার পুরোটা কি সত্য ছিল?",
+      "সর্বশেষ তর্কে এমন কোনো মুহূর্ত কি এসেছিল, যখন বুঝেছি অন্যজনই ঠিক, তবু থামিনি?",
+      "কার চোখে ভালো থাকার জন্য আমি এমন কথা বলে যাই, আমার কাজ যার ধারেকাছেও পৌঁছায়নি?",
+      "মানুষের কথার ধরন দেখেই কি আমি ঠিক করে ফেলি তার অন্তরে কী আছে, অথচ সে খবর কেউ আমাকে দেয়নি?",
+      "আমার সঙ্গে দ্বিমত করা যদি সহজ হতো, তাহলে আমার ঘরে কী কী বদলে যেত?"
+    ],
+    "lessonEn": "Before you call Allah to witness your sincerity, make sure your heart agrees with your tongue, and argue only for what you truly believe is right.",
+    "lessonBn": "নিজের আন্তরিকতার পক্ষে আল্লাহকে সাক্ষী মানার আগে দেখে নিন মুখ আর মন এক আছে কি না। আর তর্ক করুন শুধু সেটুকুর জন্য, যা আপনি মন থেকে সত্য বলে জানেন।"
   }
 };
 

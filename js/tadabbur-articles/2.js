@@ -20095,6 +20095,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:204": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Two Prayers, Another Voice",
+          "bn": "দুই দোয়ার পর আরেক কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "The rites of hajj have ended. In 2:200 some people ask only for this world, and in 2:201 others ask for good in both worlds. Then comes wa mina an-nas: and among the people there is someone else. Al-Qurtubi explains the order: after those whose ambition stops at this world, and the believers who asked for the good of both abodes, Allah mentions the hypocrites, because they showed faith and hid disbelief.",
+            "bn": "হজের আমল শেষ হয়েছে। ২:২০০ আয়াতে কিছু মানুষ শুধু দুনিয়া চায়, আর ২:২০১ আয়াতে অন্যরা চায় দুই জগতেরই কল্যাণ। এরপর আসে ওয়া মিনান নাস: মানুষের মধ্যে আরও একজন আছে। এই ক্রমের কারণ কুরতুবী বুঝিয়ে দেন। যাদের চাওয়া দুনিয়াতেই থেমে যায় আর যে মুমিনেরা দুই জাহানের কল্যাণ চেয়েছেন, তাদের পরে আল্লাহ মুনাফিকদের কথা আনেন, কারণ তারা ঈমান দেখিয়েছে আর কুফর লুকিয়েছে।"
+          },
+          {
+            "en": "As-Sa'di finds another thread. Allah had just commanded much remembrance of Him, which is all goodness and benefit, so He next tells of someone who speaks with his tongue while his deeds contradict what he says. Speech, as-Sa'di concludes, either raises a person or lowers him. The verse draws this man in three strokes: words that please, a claim about his heart, and a quarrel. What he does once he leaves is told at 2:205, and how he takes advice at 2:206. In 2:207 the Qur'an sets a very different person beside him.",
+            "bn": "সা'দী আরেকটি সুতো ধরেন। একটু আগেই আল্লাহ তাঁকে বেশি বেশি স্মরণ করতে বলেছেন, যে স্মরণের পুরোটাই কল্যাণ আর উপকার। তাই এবার তিনি এমন একজনের কথা জানান, যে মুখে বলে, কিন্তু তার কাজ সে কথার উল্টো চলে। সা'দীর সিদ্ধান্ত: কথা মানুষকে হয় উপরে তোলে, নয় নিচে নামায়। আয়াতটি তিনটি টানে লোকটিকে আঁকে: মন ভোলানো কথা, নিজের অন্তর নিয়ে দাবি, আর ঝগড়া। বেরিয়ে গিয়ে সে কী করে, তা আছে ২:২০৫ আয়াতের আলোচনায়। উপদেশ সে কীভাবে নেয়, তা ২:২০৬ আয়াতে। আর ২:২০৭ আয়াতে কুরআন তার পাশে দাঁড় করায় একেবারে অন্য রকম এক মানুষকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words That Win a Listener",
+          "bn": "শ্রোতার মন জেতা কথা"
+        },
+        "p": [
+          {
+            "en": "Man yu'jibuka qawluhu: one whose speech pleases you. Al-Baghawi explains that you find it good and it grows great in your heart. He notes a point of usage too: the Arabs say a'jabani of a thing they approve, and 'ajibtu min of one they dislike or object to. At-Tabari and al-Muyassar hear the Prophet ﷺ being addressed, and at-Tabari adds that what pleases is the outward side of the man's words. As-Sa'di speaks of any hearer: the talk delights, and you suppose he is saying something of benefit.",
+            "bn": "মাইয়ু'জিবুকা কাওলুহু: যার কথা আপনাকে মুগ্ধ করে। বাগাভীর ব্যাখ্যায়, কথাটা আপনার ভালো লাগে আর আপনার মনে বড় হয়ে ওঠে। ভাষার একটা দিকও তিনি ধরিয়ে দেন: পছন্দের জিনিস নিয়ে আরবেরা বলে আ'জাবানী, আর অপছন্দ বা আপত্তির জিনিস নিয়ে বলে আজিবতু মিন। তাবারী ও মুয়াসসারের মতে এখানে নবী ﷺ-কে সম্বোধন করা হয়েছে। তাবারী যোগ করেন, যা মুগ্ধ করে তা লোকটির কথার বাইরের দিক। সা'দী বলেন যেকোনো শ্রোতার কথা: শুনতে দারুণ লাগে, আর আপনি ধরে নেন সে উপকারী কিছুই বলছে।"
+          },
+          {
+            "en": "The next words, fi al-hayati ad-dunya, in the life of this world, are taken in two ways. Al-Muyassar reads them as his aim: with his eloquent speech he wants some share of this world and not the Hereafter. Mujahid, in at-Tabari, reads them as the setting: this is what the man shows openly in this world. On the first, the phrase says what the fine words are for. On the second, it says where they are heard. The commentaries read here do not argue the point, and it stays open.",
+            "bn": "এর পরের শব্দ ফিল হায়াতিদ দুনিয়া, দুনিয়ার জীবনে। এর দুই রকম অর্থ ধরা হয়েছে। মুয়াসসারের কাছে এটা তার উদ্দেশ্য: চমৎকার কথা দিয়ে সে দুনিয়ার কিছু ভাগ চায়, আখিরাত চায় না। তাবারীতে মুজাহিদের কাছে এটা তার প্রকাশের জায়গা: দুনিয়ায় সে প্রকাশ্যে যা দেখায়, সেটাই। প্রথম অর্থে শব্দগুলো বলে সুন্দর কথার মতলব কী। দ্বিতীয় অর্থে বলে সেই কথা শোনা যায় কোথায়। এখানে পড়া তাফসীরগুলো এ নিয়ে তর্কে যায়নি, প্রশ্নটা খোলাই রইল।"
+          },
+          {
+            "en": "Speaking well is not itself the fault here, as this page reads it; the reflection on 63:4 meets the same point. The verse moves on to the claim about the heart and to the quarrelling. A teacher who makes a hard lesson clear, or a daughter who finds the right words for a grieving mother, has done nothing this verse complains of. A gift for words is a trust. The question is what stands behind it.",
+            "bn": "সুন্দর করে কথা বলাটাই এখানে দোষ নয়। এটুকু এ লেখার নিজের পর্যবেক্ষণ, আর ৬৩:৪ আয়াতের আলোচনাতেও একই কথা আসে। আয়াত এগিয়ে যায় অন্তর নিয়ে দাবি আর ঝগড়ার দিকে। যে শিক্ষক কঠিন পড়া সহজ করে বোঝান, কিংবা যে মেয়ে শোকার্ত মাকে ঠিক কথাটা বলে সান্ত্বনা দেয়, এ আয়াতে তাদের নিয়ে কোনো অভিযোগ নেই। কথা বলার গুণ একটা আমানত। প্রশ্ন হলো, তার পেছনে কী আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah Named as Guarantor",
+          "bn": "জামিন মানা হলো আল্লাহকে"
+        },
+        "p": [
+          {
+            "en": "Wa yushhidu Allaha 'ala ma fi qalbihi: and he calls Allah to witness what is in his heart. At-Tabari reads it so: he asks Allah to witness that his words agree with his belief and that he is a believer, and he is lying. Ibn Zayd, in at-Tabari, describes a man who would come to the Prophet ﷺ, testify that he had brought the truth from Allah, and then say that Allah surely knew his heart held the same as his tongue had spoken. Ibn Zayd then recited 63:1, where such a testimony is answered.",
+            "bn": "ওয়া ইউশহিদুল্লাহা আলা মা ফী কালবিহী: মনে যা আছে তার উপর সে আল্লাহকে সাক্ষী মানে। তাবারী এভাবে পড়েন: সে আল্লাহকে সাক্ষী রেখে বলে যে তার কথা আর বিশ্বাস এক, সে মুমিন, অথচ সে মিথ্যা বলছে। তাবারীতে ইবন যায়দ এমন এক লোকের কথা বলেন, যে নবী ﷺ-এর কাছে এসে সাক্ষ্য দিত যে তিনি আল্লাহর কাছ থেকে সত্য নিয়ে এসেছেন। তারপর বলত, আল্লাহ অবশ্যই জানেন, আমার মুখ যা বলেছে আমার মনেও ঠিক তা-ই। এরপর ইবন যায়দ ৬৩:১ আয়াত পড়েন, যেখানে এমন সাক্ষ্যের জবাব আছে।"
+          },
+          {
+            "en": "Others supply the words he used. As-Suddi has him say that Allah knows he is truthful and wants Islam. Al-Baghawi has: by Allah, I believe in you and I love you. Mujahid moves the oath into the argument itself: in the dispute he calls Allah to witness that he wants only the truth. Al-Muyassar calls such swearing the height of boldness towards Allah. As-Sa'di explains how the lie shows. The man's deeds contradict his words, and had he been truthful, word and deed would have agreed.",
+            "bn": "সে ঠিক কী বলত, অন্যরা তা জানান। সুদ্দীর বর্ণনায় সে বলে, আল্লাহ জানেন আমি সত্যবাদী, আমি ইসলাম চাই। বাগাভীর বর্ণনায়: আল্লাহর কসম, আমি আপনার উপর ঈমান রাখি, আপনাকে ভালোবাসি। মুজাহিদ কসমটাকে নিয়ে যান খোদ তর্কের ভেতরে: ঝগড়ার মধ্যে সে আল্লাহকে সাক্ষী মেনে বলে, সে শুধু সত্যটাই চায়। এমন কসমকে মুয়াসসার বলে আল্লাহর সামনে চরম দুঃসাহস। মিথ্যাটা ধরা পড়ে কীভাবে, সা'দী তা বুঝিয়ে দেন। লোকটির কাজ তার কথার উল্টো। সে সত্যবাদী হলে কথা আর কাজ মিলে যেত।"
+          },
+          {
+            "en": "Ibn Kathir records two senses. On the first, the man shows people Islam while he confronts Allah with the disbelief and hypocrisy in his heart. He sets 4:108 beside it, about hiding from people but not from Allah, and traces this sense to Ibn 'Abbas (RA) through Ibn Ishaq. On the second, he swears to people that his heart matches his tongue. Ibn Kathir calls this sense correct as well, gives it from Ibn Zayd, and says that at-Tabari chose it. Al-Qurtubi explains where the blame lies: the man bound himself to fine words, and then his inside proved otherwise. He had chosen his own witness, and that witness knew.",
+            "bn": "ইবন কাসীর দুটি অর্থ লিখেছেন। প্রথম অর্থে লোকটি মানুষকে ইসলাম দেখায়, আর মনের কুফর ও মুনাফিকি নিয়ে আল্লাহর মোকাবিলায় দাঁড়ায়। এর পাশে তিনি ৪:১০৮ আয়াত রাখেন, যেখানে কিছু লোক মানুষের কাছ থেকে লুকায়, কিন্তু আল্লাহর কাছ থেকে লুকায় না। এ অর্থ তিনি ইবন ইসহাকের সূত্রে ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছান। দ্বিতীয় অর্থে সে মানুষের সামনে কসম করে বলে, তার মন আর মুখ এক। এ অর্থকেও ইবন কাসীর সঠিক বলেন, ইবন যায়দের বরাতে আনেন, আর জানান যে তাবারী এটিই বেছে নিয়েছেন। নিন্দাটা কোথায়, কুরতুবী তা বুঝিয়ে দেন: লোকটি নিজেকে সুন্দর কথায় বেঁধে ফেলেছিল, তারপর ভেতরটা বেরোল অন্য রকম। সাক্ষী সে নিজেই বেছেছিল, আর সেই সাক্ষী সবই জানতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man, a Group, or Anyone",
+          "bn": "একজন, একদল, নাকি যে কেউ"
+        },
+        "p": [
+          {
+            "en": "Whom did the verse come down about? At-Tabari sets out three answers. The first names one man, al-Akhnas ibn Shariq. At-Tabari and Ibn Kathir give it from as-Suddi, al-Qurtubi from as-Suddi and other commentators he does not name, and al-Baghawi from al-Kalbi, Muqatil and 'Ata'. The story and its varying details are told at 2:205, along with his words that Allah knew he was truthful. About the man himself this page adds no judgement of its own.",
+            "bn": "আয়াতটি কার ব্যাপারে নাজিল হয়েছিল? তাবারী তিনটি জবাব সাজিয়ে দেন। প্রথম জবাবে একজনের নাম আছে, আখনাস ইবন শারীক। তাবারী ও ইবন কাসীর এটি আনেন সুদ্দী থেকে। কুরতুবী আনেন সুদ্দী আর নাম না বলা অন্য তাফসীরকারদের থেকে। বাগাভী আনেন কালবী, মুকাতিল ও আতা থেকে। ঘটনাটা আর তার নানা রকম খুঁটিনাটি আছে ২:২০৫ আয়াতের আলোচনায়। আল্লাহ জানেন সে সত্যবাদী, তার এই কথাটিও সেখানে আছে। মানুষটি সম্পর্কে এ লেখা নিজের কোনো রায় যোগ করে না।"
+          },
+          {
+            "en": "The second answer is a group, from Ibn 'Abbas (RA) through Ibn Ishaq. When the party of Khubayb (RA) was killed at ar-Raji', between Makkah and Madinah, some of the hypocrites said: alas for these slain men, they neither stayed in their homes nor delivered their companion's message. On this report the passage answers that talk, and 2:207 honours the very men they had pitied and faulted. At-Tabari's chain leaves it open whether Sa'id ibn Jubayr or 'Ikrimah passed the report on from Ibn 'Abbas (RA). Al-Qurtubi and Ibn Kathir relate it too.",
+            "bn": "দ্বিতীয় জবাব একটি দল। ইবন ইসহাকের সূত্রে এটি এসেছে ইবন আব্বাস (রাঃ) থেকে। মক্কা ও মদিনার মাঝখানে রাজী নামের জায়গায় খুবাইব (রাঃ)-এর দলটি শহীদ হলে কিছু মুনাফিক বলল: আহা, এই নিহত লোকগুলো! না তারা নিজেদের ঘরে বসে থাকল, না তাদের সঙ্গীর বার্তা পৌঁছে দিতে পারল। এ বর্ণনা অনুযায়ী আয়াতগুলো সেই কথার জবাব, আর যাঁদের নিয়ে তারা আফসোস করছিল আর খুঁত ধরছিল, ২:২০৭ আয়াত সম্মান দেয় তাঁদেরই। ইবন আব্বাস (রাঃ) থেকে কথাটি সাঈদ ইবন জুবাইর পৌঁছেছেন, নাকি ইকরিমা, তাবারীর সনদে তা অনির্দিষ্ট। কুরতুবী ও ইবন কাসীরও বর্ণনাটি আনেন।"
+          },
+          {
+            "en": "The third answer ties the verse to no one. In at-Tabari, Qatadah says it means the hypocrite, ar-Rabi' ibn Anas a servant fair in speech and bad in deed, and 'Ata' someone who says what is not in his heart. Al-Qurtubi gives from Qatadah, Mujahid and others: everyone who conceals disbelief, hypocrisy, lying or harm and shows the opposite. At-Tabari lists al-Qurazi here too; his words are at 2:205. Ibn Kathir calls the general view correct. At-Tabari states no preference between the three, and this page takes no position.",
+            "bn": "তৃতীয় জবাব আয়াতটিকে নির্দিষ্ট কারও সঙ্গে বাঁধে না। তাবারীতে কাতাদা বলেন, এ হলো মুনাফিক। রাবী ইবন আনাস বলেন, এমন এক বান্দা যার কথা সুন্দর, কাজ খারাপ। আতা বলেন, যে মুখে এমন কথা বলে যা তার মনে নেই। কুরতুবী কাতাদা, মুজাহিদ ও অন্যদের থেকে আনেন: কুফর, মুনাফিকি, মিথ্যা বা ক্ষতির ইচ্ছা লুকিয়ে যে কেউ উল্টোটা দেখায়, সে-ই। তাবারী এখানে কুরাযীর নামও আনেন, তাঁর কথাটি আছে ২:২০৫ আয়াতের আলোচনায়। ইবন কাসীর এই ব্যাপক মতকেই সঠিক বলেন। তাবারী তিনটির মধ্যে কোনটি তাঁর পছন্দ, তা বলেননি। এ লেখাও কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Winning From Either Side",
+          "bn": "যেদিক ধরে সেদিকেই জেতে"
+        },
+        "p": [
+          {
+            "en": "Wa huwa aladd al-khisam. At-Tabari defines al-aladd as a man severe in dispute. Al-Qurtubi derives it from the two sides of the neck, and al-Baghawi has this from az-Zajjaj: whichever side of a quarrel he takes, he wins. Ibn Kathir starts from crookedness and cites 19:97. Al-khisam is the act of disputing, a view cited from al-Khalil and Abu 'Ubaydah, or, for az-Zajjaj, the plural of adversary. As-Sa'di describes meeting such a man: stubbornness, difficulty and partisanship, while believers make ease their mount and yielding to the truth their task.",
+            "bn": "ওয়া হুয়া আলাদ্দুল খিসাম। তাবারীর সংজ্ঞায় আলাদ্দ মানে ঝগড়ায় কঠোর লোক। কুরতুবী শব্দটি আনেন ঘাড়ের দুই পাশ থেকে, বাগাভীও যাজ্জাজের বরাতে তা-ই বলেন: ঝগড়ার যে পাশই সে ধরে, জিতে যায়। ইবন কাসীর শুরু করেন বক্রতার অর্থ থেকে, আর ১৯:৯৭ আয়াত আনেন। খলীল ও আবু উবাইদার বরাতে খিসাম মানে ঝগড়া করা। যাজ্জাজের মতে তা প্রতিপক্ষ শব্দের বহুবচন। এমন লোকের মুখোমুখি হলে কী মেলে, সা'দী তা বলেন: জেদ, কাঠিন্য আর পক্ষপাত। অথচ মুমিনেরা সহজতাকে করেন তাঁদের বাহন, আর সত্য মেনে নেওয়াকে তাঁদের কাজ।"
+          },
+          {
+            "en": "At-Tabari sorts the early glosses into three. For Ibn 'Abbas (RA) the man is given to argument when he speaks with you and answers you back; for Qatadah he argues by falsehood, learned in tongue and ignorant in deed, speaking wisdom and doing wrong. For Mujahid he is unjust and does not keep straight, and for as-Suddi he is crooked in dispute. For al-Hasan he is false in what he says. At-Tabari finds the first two close in meaning, since crookedness in a dispute is part of such arguing, and allows that the third may come to the same.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলো তাবারী তিনটি ভাগে সাজান। ইবন আব্বাস (রাঃ)-এর কাছে সে তর্কপ্রিয়, আপনার সঙ্গে কথা বলতে আর পাল্টা জবাব দিতে গেলেই তর্ক। কাতাদার কাছে সে বাতিল দিয়ে তর্ক করে, মুখে জ্ঞানী আর কাজে মূর্খ, হিকমতের কথা বলে আর গুনাহ করে। মুজাহিদের কাছে সে জালিম, সোজা থাকে না। সুদ্দীর কাছে সে ঝগড়ায় বাঁকা। আর হাসানের কাছে সে কথায় মিথ্যাবাদী। প্রথম দুই অর্থকে তাবারী কাছাকাছি মনে করেন, কারণ ঝগড়ায় বক্রতাও এমন তর্কেরই অংশ। তৃতীয়টিও একই জায়গায় পৌঁছাতে পারে বলে তিনি মানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hadith on the Quarrelsome",
+          "bn": "ঝগড়াটে মানুষ নিয়ে হাদীস"
+        },
+        "p": [
+          {
+            "en": "A sound hadith uses the verse's own word. In Sahih al-Bukhari 4523, 'A'ishah (RA) narrates from the Prophet ﷺ: \"The most hated man in the Sight of Allah is the one who is the most quarrelsome.\" The Arabic says al-aladd al-khasim. Ibn Kathir and al-Baghawi bring it under this verse from al-Bukhari, and al-Qurtubi from Sahih Muslim, where it is number 2668. At-Tirmidhi records it as well (2976). None of them presents it as the occasion of the verse; it speaks generally.",
+            "bn": "আয়াতের নিজের শব্দটিই আছে একটি সহীহ হাদীসে। সহীহ বুখারী ৪৫২৩ নম্বরে আয়েশা (রাঃ) নবী ﷺ থেকে বর্ণনা করেন: \"আল্লাহর কাছে সবচেয়ে ঘৃণিত মানুষ সে, যে সবচেয়ে বেশি ঝগড়াটে।\" আরবিতে আছে আল-আলাদ্দুল খাসিম। ইবন কাসীর ও বাগাভী এ আয়াতের আলোচনায় হাদীসটি আনেন বুখারী থেকে। কুরতুবী আনেন সহীহ মুসলিম থেকে, সেখানে এর নম্বর ২৬৬৮। তিরমিযীও এটি বর্ণনা করেছেন (২৯৭৬)। কেউই একে আয়াত নাজিলের কারণ হিসেবে দেখান না। হাদীসটির কথা সাধারণ।"
+          },
+          {
+            "en": "Does this forbid every argument? Al-Qurtubi takes a condition from the verse: arguing is not permitted unless its outside and its inside are the same. The man here fails that test, for his speech has polish while what lies beneath it is false. So the measure is honesty, not silence. Wicked conduct in a quarrel also appears among the traits of hypocrisy; that narration is set out at 63:1 and 2:205.",
+            "bn": "তাহলে কি সব তর্কই নিষেধ? কুরতুবী এ আয়াত থেকে একটি শর্ত বের করেন: তর্ক জায়েয নয়, যদি না তার বাইরের দিক আর ভেতরের দিক এক হয়। এ লোকটি সেই পরীক্ষায় ফেল করে, কারণ তার কথায় চাকচিক্য আছে, আর তার তলায় আছে বাতিল। মাপকাঠি তাই সততা, চুপ থাকা নয়। ঝগড়ায় নেমে সীমা ছাড়ানো মুনাফিকির স্বভাবগুলোর মধ্যেও আছে। সেই হাদীসের আলোচনা ৬৩:১ ও ২:২০৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Heart Only Allah Reads",
+          "bn": "যে অন্তর শুধু আল্লাহ পড়েন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi relays from scholars that the verse teaches caution, and that a judge should look into the inner state of witnesses, not only what they show. Two hadiths seem to say otherwise; Ibn al-'Arabi answers that they belonged to Islam's early days, before corruption spread. Al-Qurtubi himself calls it correct to act on what is apparent until something else becomes clear. His proof is 'Umar (RA) in Sahih al-Bukhari (2641): revelation has ceased, people are taken by the deeds they show, and Allah reckons their secrets. The wording is at 9:101.",
+            "bn": "কুরতুবী আলেমদের থেকে আনেন, আয়াতটি সাবধান হতে শেখায়, আর বিচারকের উচিত সাক্ষীদের বাইরের রূপ দেখেই না থেমে ভেতরের অবস্থাও খুঁজে দেখা। দুটি হাদীস এর উল্টো মনে হয়। ইবনুল আরাবীর জবাব: সেগুলো ইসলামের প্রথম যুগের কথা, ফাসাদ ছড়ানোর আগের। কুরতুবী নিজে সঠিক বলেন এ মতকে যে, ভিন্ন কিছু স্পষ্ট না হওয়া পর্যন্ত যা প্রকাশ্য তার উপরই চলতে হবে। তাঁর দলিল সহীহ বুখারীতে (২৬৪১) উমর (রাঃ)-এর কথা: ওহী বন্ধ হয়ে গেছে, মানুষকে ধরা হয় তার প্রকাশ্য কাজ দিয়ে, আর গোপনের হিসাব নেন আল্লাহ। পুরো কথাটি আছে ৯:১০১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes people whose inside Allah knew and disclosed. It licenses nothing against any living person or community, and nobody may read a living person's heart by it. That someone speaks beautifully, swears by Allah or argues hard proves nothing about their faith. No profession, office or style of speaking is accused here. A person who was wronged may have no witness but Allah, and may say so in complete truth; they deserve a fair hearing. To brand another a hypocrite with this verse is to claim a knowledge that belongs to Allah.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন মানুষের বর্ণনা, যাদের ভেতরের খবর আল্লাহ জানতেন আর জানিয়ে দিয়েছেন। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। এ দিয়ে কোনো জীবিত মানুষের অন্তর পড়ার অধিকার কারও নেই। কেউ সুন্দর কথা বলে, আল্লাহর নামে কসম করে বা জোর দিয়ে তর্ক করে, এতে তার ঈমান সম্পর্কে কিছুই প্রমাণ হয় না। কোনো পেশা, পদ বা কথা বলার ধরনকে এখানে দোষী করা হয়নি। যার উপর অন্যায় হয়েছে, আল্লাহ ছাড়া তার হয়তো কোনো সাক্ষী নেই, আর সে কথা সে পুরো সত্য মনেই বলতে পারে। তার কথা ইনসাফের সঙ্গে শোনা তার হক। এ আয়াত দিয়ে কাউকে মুনাফিক বলা মানে এমন জ্ঞানের দাবি করা, যা শুধু আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Say Allah Knows",
+          "bn": "'আল্লাহ জানেন' বলার আগে"
+        },
+        "p": [
+          {
+            "en": "What remains is the reader's own tongue. Allah knows I meant no harm. Allah is my witness that I tried. Such sentences come quickly, to a spouse or to a doubting customer. He does know, and that is the reason to pause: I am asking Him to look at the very place I may not have checked. If the claim is true, it can be said quietly. If it is only partly true, the honest part is enough.",
+            "bn": "বাকি থাকে পাঠকের নিজের জিহ্বা। আল্লাহ জানেন, আমি খারাপ কিছু চাইনি। আল্লাহ সাক্ষী, আমি চেষ্টা করেছি। এমন কথা চট করে মুখে চলে আসে, স্বামী বা স্ত্রীর সামনে, কিংবা সন্দেহ করা ক্রেতার সামনে। তিনি সত্যিই জানেন, আর থামার কারণ সেটাই। তাঁকে আমি তাকাতে বলছি ঠিক সেই জায়গায়, যা হয়তো আমি নিজেই যাচাই করিনি। দাবিটা সত্য হলে শান্ত গলায় বললেই চলে। আর আংশিক সত্য হলে সত্য অংশটুকু বলাই যথেষ্ট।"
+          },
+          {
+            "en": "Arguments can be checked the same way. Can I state the other person's view so that they would accept it as theirs? When they are right, do I say so, or do I change sides and keep winning? Here is a plain prayer of this page's own, not a narration: O Allah, You see my heart whether I call You to witness or not. Make it better than what I say about it, and let me accept the truth even from someone I am arguing with.",
+            "bn": "তর্কও একইভাবে যাচাই করা যায়। অন্যজনের মতটা কি আমি এমনভাবে বলতে পারি যে সে মেনে নেবে, হ্যাঁ, এটাই আমার কথা? সে ঠিক হলে কি তা স্বীকার করি, নাকি পাশ বদলে জিততেই থাকি? এ লেখার নিজের একটি সাদামাটা দোয়া, কোনো বর্ণনা নয়: হে আল্লাহ, আমি আপনাকে সাক্ষী মানি বা না মানি, আপনি আমার অন্তর দেখেন। অন্তর নিয়ে আমি যা বলি, অন্তরকে তার চেয়ে ভালো করে দিন। যার সঙ্গে তর্ক করছি, সত্য তার মুখ থেকে এলেও আমাকে তা মেনে নেওয়ার তাওফিক দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:205": {
     "sections": [
       {
