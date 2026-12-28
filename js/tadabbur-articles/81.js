@@ -2027,6 +2027,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "81:24-25": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Pronoun, Two Subjects",
+          "bn": "এক সর্বনাম, দুই উদ্দেশ্য"
+        },
+        "p": [
+          {
+            "en": "Wa-ma huwa 'ala al-ghaybi bi-danin: and he is not one who withholds the unseen. Wa-ma huwa bi-qawli shaytanin rajim: and it is not the word of an outcast devil. Each verse has five words in Arabic, and both open with the same denial, wa-ma huwa, which can mean he is not or it is not. The pronoun is the same, but it does not point to the same thing. Al-Baghawi spells this out in each place: in 81:24 it means Muhammad ﷺ, and in 81:25 it means the Qur'an.",
+            "bn": "ওয়ামা হুওয়া আলাল গাইবি বিদানীন: আর তিনি গায়েবের বিষয়ে কৃপণ নন। ওয়ামা হুওয়া বিকাওলি শাইতানির রাজীম: আর এটি কোনো বিতাড়িত শয়তানের কথা নয়। আরবিতে দুটি আয়াতেই পাঁচটি করে শব্দ। দুটিরই শুরু একই অস্বীকৃতি দিয়ে, ওয়ামা হুওয়া। এর মানে হতে পারে 'তিনি নন', আবার 'এটি নয়'। সর্বনাম একই, কিন্তু দুই জায়গায় তা একই দিকে ইশারা করে না। বাগাভী দুই জায়গাতেই তা খুলে বলেন: ৮১:২৪ আয়াতে উদ্দেশ্য মুহাম্মাদ ﷺ, আর ৮১:২৫ আয়াতে কুরআন।"
+          },
+          {
+            "en": "So the pair settles two matters that belong together. Is the man who brings this speech open and honest with it? And is the speech itself from the source he names? The first verse speaks for the one who carried it, the second for what he carried. The reflection on 81:22 shows how the charges are answered one verse at a time, and the reflection on 81:26 takes up the question that follows. This page stays with these two denials, and most of the discussion turns on a single letter in the first.",
+            "bn": "জোড়াটি তাই এমন দুটি বিষয় মিটিয়ে দেয়, যা একসঙ্গেই চলে। যে মানুষটি এ বাণী আনছেন, তিনি কি তা নিয়ে অকপট ও সৎ? আর বাণীটি কি সত্যিই সেই উৎস থেকে, যার কথা তিনি বলছেন? প্রথম আয়াত কথা বলে বাহকের পক্ষে, দ্বিতীয়টি তাঁর বয়ে আনা বাণীর পক্ষে। অভিযোগগুলোর জবাব কীভাবে এক এক আয়াতে আসে, তা আছে ৮১:২২ আয়াতের আলোচনায়। এর পরের প্রশ্নটি নিয়ে কথা আছে ৮১:২৬ আয়াতের আলোচনায়। এ পাতা থাকছে এই দুই অস্বীকৃতি নিয়ে। আর আলোচনার বড় অংশ ঘুরছে প্রথম আয়াতের একটিমাত্র হরফ ঘিরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Letter Read Two Ways",
+          "bn": "এক হরফের দুই পাঠ"
+        },
+        "p": [
+          {
+            "en": "The last word of 81:24 is recited in two ways. With the letter dad it is danin, which al-Baghawi and al-Qurtubi both explain as miserly: he does not hoard what he was given. With the letter za' it is zanin, from zinna, which both explain as suspicion: he is not a man to be suspected over it. At-Tabari states the two senses in the same way. The first reading clears the Prophet ﷺ of keeping back what Allah taught him, and the second clears him of suspicion in the news he reports from Allah.",
+            "bn": "৮১:২৪ আয়াতের শেষ শব্দটি দুভাবে পড়া হয়। দাদ (ض) হরফে পড়লে শব্দটি দানীন। বাগাভী ও কুরতুবী দুজনেই এর অর্থ করেন কৃপণ: তাঁকে যা দেওয়া হয়েছে, তিনি তা আগলে রাখেন না। যোয়া (ظ) হরফে পড়লে শব্দটি যানীন, এসেছে যিন্না থেকে। দুজনেই এর অর্থ করেন সন্দেহ: এ নিয়ে তাঁকে সন্দেহ করা চলে না। তাবারীও অর্থ দুটি এভাবেই বলেন। প্রথম পাঠ জানায়, আল্লাহ যা শিখিয়েছেন নবী ﷺ তা আটকে রাখেননি। দ্বিতীয় পাঠ জানায়, আল্লাহর পক্ষ থেকে তিনি যে খবর দেন, তা নিয়ে তাঁকে সন্দেহ করার কিছু নেই।"
+          },
+          {
+            "en": "Both readings have old names behind them. At-Tabari says that most reciters of Madinah and Kufa read dad, and that some in Makkah, Basra and Kufa read za'. Al-Qurtubi names three for za', Ibn Kathir, Abu 'Amr and al-Kisa'i, and says the rest read dad; this Ibn Kathir is the reciter, not the later commentator. Among the early voices in at-Tabari, Mujahid and Qatada explain the word as withholding, while Ibn 'Abbas (RA), Sa'id ibn Jubayr and ad-Dahhak explain it as suspicion. From Ibrahim he has a report on each side.",
+            "bn": "দুই পাঠের পেছনেই আছে পুরোনো দিনের মানুষদের নাম। তাবারী বলেন, মদীনা ও কুফার অধিকাংশ কারী পড়েন দাদ দিয়ে। আর মক্কা, বসরা ও কুফার কেউ কেউ পড়েন যোয়া দিয়ে। কুরতুবী যোয়া দিয়ে পড়ার পক্ষে তিনজনের নাম নেন: ইবন কাসীর, আবু আমর ও কিসাঈ। বাকিরা পড়েন দাদ দিয়ে। এই ইবন কাসীর কারী, পরের যুগের তাফসীরকার নন। তাবারীর বর্ণনায় মুজাহিদ ও কাতাদা শব্দটির অর্থ করেন আটকে রাখা। ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর ও দাহহাক অর্থ করেন সন্দেহ। ইবরাহীম থেকে দুই দিকেই একটি করে বর্ণনা আছে।"
+          },
+          {
+            "en": "Zirr shows how calmly the two could be held together. In our reading, he says in a report at-Tabari gives, it is suspected, and whoever reads danin is saying miserly. He gives the other reading its meaning and does not quarrel with it. A third sense is also recorded for zanin. At-Tabari has it from some of the scholars of Arabic: he is not too weak for the unseen, but bears it and is equal to it. Al-Qurtubi names al-Farra' and al-Mubarrad as relating the sense of weak.",
+            "bn": "দুই পাঠকে কত শান্তভাবে পাশাপাশি রাখা যায়, তা দেখান যির। তাবারীর এক বর্ণনায় তিনি বলেন, আমাদের পাঠে শব্দটির অর্থ সন্দেহভাজন, আর যে দানীন পড়ে সে বলছে কৃপণ। অন্য পাঠের অর্থ তিনি জানিয়ে দেন, তা নিয়ে ঝগড়া করেন না। যানীন শব্দের তৃতীয় এক অর্থও পাওয়া যায়। তাবারী তা আনেন আরবি ভাষার কোনো কোনো পণ্ডিতের কথা হিসেবে: গায়েবের ভার বইতে তিনি দুর্বল নন, বরং তা বহন করেন, সে সামর্থ্য তাঁর আছে। কুরতুবী জানান, 'দুর্বল' অর্থটি উল্লেখ করেছেন ফাররা ও মুবাররাদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arguments From Ink and Speech",
+          "bn": "লিপির যুক্তি, ভাষার যুক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari prefers dad, and his reason is the written page. The sounder reading, he says, is that on which the script of the Muslims' mushafs agrees, even where their recitation of it differs, and in all of them the word is written with dad. From that he draws the meaning. Muhammad ﷺ is not miserly with the revelation Allah taught him, so as to keep from teaching it to you, O people. Rather, he is eager for you to believe in it and to learn it.",
+            "bn": "তাবারীর পছন্দ দাদ, আর তাঁর যুক্তি লেখা পাতা। তিনি বলেন, সেই পাঠই বেশি সঠিক, যার উপর মুসলিমদের মুসহাফের লিপি একমত, যদিও পড়ার সময় তাঁদের মধ্যে ভিন্নতা আছে। আর সব মুসহাফেই শব্দটি লেখা দাদ দিয়ে। এখান থেকেই তিনি অর্থে পৌঁছান। আল্লাহ মুহাম্মাদ ﷺ-কে যে ওহি শিখিয়েছেন, হে মানুষ, তা তোমাদের শেখাতে তিনি কৃপণতা করেন না। বরং তোমরা এতে ঈমান আনো আর তা শেখো, এর জন্য তিনি আগ্রহী।"
+          },
+          {
+            "en": "Abu 'Ubayd, as al-Qurtubi relays him, chose za' for two reasons. The first comes from what happened: the deniers had not charged the Prophet ﷺ with miserliness, they had charged him with lying, so a denial of suspicion meets the charge that was actually made. The second comes from usage. The Arabs mostly say that someone is not bi such a thing, and do not say that he is not 'ala it; what they do say is, you are not suspected 'ala this. The verse has 'ala, and to his ear that belongs with suspicion.",
+            "bn": "কুরতুবীর বর্ণনায় আবু উবাইদ বেছে নেন যোয়া, দুটি কারণে। প্রথম কারণ আসে ঘটনা থেকে। অস্বীকারকারীরা নবী ﷺ-এর বিরুদ্ধে কৃপণতার অভিযোগ তোলেনি, তুলেছিল মিথ্যা বলার অভিযোগ। তাই যে অভিযোগ সত্যিই তোলা হয়েছিল, তার জবাব মেলে সন্দেহ নাকচ করায়। দ্বিতীয় কারণ আসে ভাষার ব্যবহার থেকে। আরবরা বেশির ভাগ সময় বলে, অমুক এ জিনিসে নয়, 'বি' দিয়ে। 'আলা' দিয়ে সেভাবে বলে না। তবে তারা বলে, এ বিষয়ে তুমি সন্দেহভাজন নও, আর সেখানে আসে 'আলা'। আয়াতেও আছে 'আলা'। তাঁর কানে তাই শব্দটি সন্দেহের অর্থের সঙ্গেই মানায়।"
+          },
+          {
+            "en": "Ibn Kathir reports at-Tabari's choice and then adds his own line: both readings are mutawatir, handed down by a great many routes, and the meaning is sound. He also cites Sufyan ibn 'Uyayna, for whom the two words come to the same thing: he is not a liar, and he is not a wrongdoer. As-Sa'di's comment lets the two meet. He first explains that the Prophet ﷺ is not suspected of adding, taking away or hiding a part, and then says that he was not stingy with any of it. This page takes no side.",
+            "bn": "ইবন কাসীর তাবারীর পছন্দের কথা জানিয়ে নিজের একটি কথা যোগ করেন: দুটি পাঠই মুতাওয়াতির, অর্থাৎ বহু সূত্রে চলে আসা, আর অর্থও সঠিক। তিনি সুফিয়ান ইবন উয়াইনার কথাও আনেন। তাঁর কাছে শব্দ দুটির মর্ম একই: তিনি মিথ্যাবাদী নন, পাপাচারীও নন। সা'দীর ব্যাখ্যায় দুই অর্থ এসে মেলে। আগে তিনি বলেন, নবী ﷺ কিছু বাড়াবেন, কমাবেন বা কোনো অংশ লুকাবেন, এমন সন্দেহ তাঁকে নিয়ে চলে না। তারপর বলেন, এর কিছুতেই তিনি কার্পণ্য করেননি। এ পাতা কোনো পক্ষ নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Unseen Means Here",
+          "bn": "এখানে গায়েব মানে কী"
+        },
+        "p": [
+          {
+            "en": "Al-ghayb, the unseen, can sound like a claim to know everything hidden. The commentators define it more closely. In at-Tabari's reports, Zirr and Ibn Zayd both say that the ghayb here is the Qur'an. Qatada explains why: this Qur'an was unseen, and Allah gave it to Muhammad ﷺ, who gave it out freely, taught it and called people to it. Al-Qurtubi says it is the Qur'an and the news of heaven. Al-Baghawi lists the revelation, the news of heaven, and the reports and stories he was shown that had been hidden from him.",
+            "bn": "গায়েব শব্দটা শুনে মনে হতে পারে, লুকানো সবকিছু জানার দাবি করা হচ্ছে। তাফসীরকারেরা এর সীমা টেনে দেন। তাবারীর বর্ণনায় যির ও ইবন যাইদ দুজনেই বলেন, এখানে গায়েব মানে কুরআন। কারণটা বলেন কাতাদা: এই কুরআন গায়েব ছিল, আল্লাহ তা মুহাম্মাদ ﷺ-কে দিলেন। তিনি তা অকাতরে বিলিয়েছেন, শিখিয়েছেন, এর দিকে ডেকেছেন। কুরতুবী বলেন, গায়েব মানে কুরআন ও আসমানের খবর। বাগাভীর তালিকায় আছে ওহি, আসমানের খবর, আর সেসব সংবাদ ও কাহিনি যা তাঁর অজানা ছিল, পরে তাঁকে জানানো হয়েছে।"
+          },
+          {
+            "en": "That last phrase matters. These things had been hidden from the Prophet ﷺ too, until he was told of them. Qatada says Allah gave him the Qur'an, and al-Baghawi says the knowledge of the unseen comes to him. The verse, then, is about what he did with something he received. That he is meant here is stated by 'Amir in at-Tabari and by most of the commentaries read here. Al-Qurtubi adds, under the words it is said, that the description belongs to Jibril (AS), who brought the revelation to him.",
+            "bn": "শেষ কথাটি খেয়াল করার মতো। এসব বিষয় নবী ﷺ-এর কাছেও অজানা ছিল, যতক্ষণ না তাঁকে জানানো হলো। কাতাদা বলেন, আল্লাহই তাঁকে কুরআন দিয়েছেন। বাগাভী বলেন, গায়েবের জ্ঞান তাঁর কাছে আসে। আয়াতটি তাহলে বলছে, পাওয়া জিনিস নিয়ে তিনি কী করেছেন। উদ্দেশ্য যে তিনিই, তাবারীর বর্ণনায় তা বলেন আমির, আর এখানে দেখা বেশির ভাগ তাফসীরও তা-ই বলে। কুরতুবী 'বলা হয়' কথাটি দিয়ে আরেকটি মত যোগ করেন: বর্ণনাটি জিবরীল (আঃ)-এর, যিনি তাঁর কাছে ওহি নিয়ে আসতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Trustee to Trustee",
+          "bn": "এক আমানতদার থেকে আরেকজন"
+        },
+        "p": [
+          {
+            "en": "The fullest picture is Ibn Zayd's, in at-Tabari. Allah sent the Qur'an with the trustworthy Spirit, Jibril (AS), to the Messenger of Allah ﷺ. Jibril delivered to Muhammad ﷺ what Allah had entrusted to him. Muhammad ﷺ delivered to the servants what Allah and Jibril had entrusted to him. Ibn Zayd then closes with three denials that cover the whole line: none of them withheld, or concealed, or made anything up by guesswork. His verb for withheld, danna, is the verb from which danin comes.",
+            "bn": "সবচেয়ে পূর্ণ ছবিটি ইবন যাইদের, তাবারীর বর্ণনায়। আল্লাহ বিশ্বস্ত রূহ জিবরীল (আঃ)-কে দিয়ে কুরআন পাঠালেন রাসূলুল্লাহ ﷺ-এর কাছে। আল্লাহ জিবরীলের কাছে যা আমানত রেখেছিলেন, তিনি তা মুহাম্মাদ ﷺ-কে পৌঁছে দিলেন। আল্লাহ ও জিবরীল মুহাম্মাদ ﷺ-এর কাছে যা আমানত রাখলেন, তিনি তা বান্দাদের পৌঁছে দিলেন। শেষে ইবন যাইদ পুরো ধারাটি নিয়ে তিনটি কথা অস্বীকার করেন: তাঁদের কেউ কৃপণতা করেননি, কেউ লুকাননি, কেউ আন্দাজে কিছু বানাননি। কৃপণতার জন্য তাঁর ক্রিয়াটি দান্না, আয়াতের দানীন শব্দটি এখান থেকেই।"
+          },
+          {
+            "en": "Those are three different ways for a message to go wrong. Ibn Zayd is explaining the reading with dad, yet his last denial reaches the ground the other reading covers. As-Sa'di's list is close to his: no adding, no taking away, no hiding of a part. He calls the Prophet ﷺ the trusted one of the people of heaven and the people of the earth, who conveyed his Lord's messages clearly.",
+            "bn": "একটি বার্তা নষ্ট হওয়ার এ তিনটি আলাদা পথ। ইবন যাইদ ব্যাখ্যা করছেন দাদ দিয়ে পড়া পাঠটি, অথচ তাঁর শেষ কথাটি অন্য পাঠের অর্থকেও ছুঁয়ে যায়। সা'দীর তালিকাও এর কাছাকাছি: কিছু বাড়ানো নয়, কমানো নয়, কোনো অংশ লুকানো নয়। নবী ﷺ-কে তিনি বলেন আসমানবাসী ও জমিনবাসীর আমানতদার, যিনি তাঁর রবের বাণী স্পষ্ট করে পৌঁছে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Fee, No Favourites",
+          "bn": "পারিশ্রমিক নয়, পক্ষপাতও নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi explains danin through a contrast. The knowledge of the unseen comes to the Prophet ﷺ, and he is not miserly with it towards you; he teaches you and tells you of it. He does not hide it as a soothsayer hides what he has until he is paid his fee. The reflections on 26:222 and 51:10 say more about soothsayers. Here the comparison shows only what the Prophet ﷺ did not do.",
+            "bn": "দানীন শব্দটি বাগাভী বোঝান এক বৈপরীত্য দিয়ে। নবী ﷺ-এর কাছে গায়েবের জ্ঞান আসে, আর তিনি তোমাদের বেলায় তা নিয়ে কৃপণতা করেন না। তিনি তোমাদের শেখান, তোমাদের জানান। গণক যেমন পারিশ্রমিক হাতে না পাওয়া পর্যন্ত নিজের কথা লুকিয়ে রাখে, তিনি তেমন লুকান না। গণকদের নিয়ে আরও কথা আছে ২৬:২২২ ও ৫১:১০ আয়াতের আলোচনায়। এখানে তুলনাটি শুধু দেখায়, নবী ﷺ কোন কাজটি করেননি।"
+          },
+          {
+            "en": "As-Sa'di counts the people who might have been passed over. The Prophet ﷺ was not stingy with any of it towards rich or poor, leader or led, man or woman, townsman or desert dweller. Then he points to the result. Allah sent him among an unlettered people without learning, and he did not die before they had become scholars devoted to their Lord, reaching the furthest point in drawing out fine meanings. They are the teachers, he says, and the most that others can hope for is to be among their students.",
+            "bn": "কারা বাদ পড়ে যেতে পারত, সা'দী তাদের এক এক করে গোনেন। নবী ﷺ এর কিছু নিয়েই কার্পণ্য করেননি, ধনী বা গরিব, নেতা বা অনুসারী, পুরুষ বা নারী, শহরবাসী বা মরুবাসী, কারও বেলাতেই নয়। তারপর তিনি ফল দেখান। আল্লাহ তাঁকে পাঠিয়েছিলেন এক নিরক্ষর জাতির মধ্যে, যাদের কাছে ইলম ছিল না। তাঁর ইন্তিকালের আগেই তারা হয়ে উঠল আল্লাহওয়ালা আলেম, সূক্ষ্ম অর্থ বের করে আনায় সবার সেরা। সা'দী বলেন, তাঁরাই শিক্ষক। অন্যরা বড়জোর তাঁদের ছাত্র হওয়ার আশা করতে পারে।"
+          },
+          {
+            "en": "Al-Qurtubi quotes a line of poetry for danin that shows the word's other face. The poet says he is generous with hidden talk, but with your secret he is miserly towards anyone who asks him for it. Holding back can be a virtue, then, when what is held is another person's confidence. The revelation was not given to be kept in that way. In a report al-Qurtubi gives from Mujahid, the Prophet ﷺ does not withhold from you what he knows, but teaches all creation the speech of Allah and His rulings.",
+            "bn": "দানীন শব্দের জন্য কুরতুবী কবিতার একটি পঙ্‌ক্তি আনেন, যাতে শব্দটির অন্য এক চেহারা ধরা পড়ে। কবি বলেন, গোপন আলাপে তিনি উদার, কিন্তু কেউ তোমার গোপন কথা জানতে চাইলে তিনি কৃপণ। তার মানে, যা আটকে রাখা হচ্ছে তা যদি কারও বিশ্বাস করে বলা কথা হয়, তবে আটকে রাখাও গুণ। ওহি সেভাবে নিজের কাছে রাখার জন্য দেওয়া হয়নি। মুজাহিদ থেকে কুরতুবীর আনা বর্ণনায় আছে, নবী ﷺ যা জানেন তা তোমাদের কাছ থেকে আটকে রাখেন না, বরং সমস্ত সৃষ্টিকে শেখান আল্লাহর কালাম ও তাঁর বিধান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Source It Rules Out",
+          "bn": "যে উৎস বাতিল হয়ে গেল"
+        },
+        "p": [
+          {
+            "en": "With 81:25 the surah turns from the man to the words. As-Sa'di explains the step. Allah had shown the majesty of His Book by mentioning the two noble messengers through whose hands it reached people, and had praised them both. Then He cleared the Book of every flaw and shortcoming that might be held against its truthfulness. At-Tabari sets the denial beside its opposite in a single sentence: this Qur'an is not the word of a cursed, driven-off devil, but the speech of Allah and His revelation.",
+            "bn": "৮১:২৫ আয়াতে এসে সূরাটি মানুষটি থেকে ফেরে বাণীর দিকে। এই ধাপটি বুঝিয়ে দেন সা'দী। যে দুই সম্মানিত রাসূলের হাত ধরে কিতাবটি মানুষের কাছে পৌঁছেছে, আল্লাহ তাঁদের কথা বলে কিতাবের মহিমা দেখিয়েছেন, তাঁদের প্রশংসাও করেছেন। এরপর তিনি জানিয়ে দিলেন, এর সত্যতায় দাগ ফেলতে পারে এমন সব ত্রুটি ও ঘাটতি থেকে কিতাবটি মুক্ত। তাবারী অস্বীকৃতির পাশেই তার বিপরীত কথাটি রাখেন, এক বাক্যে: এই কুরআন কোনো অভিশপ্ত, বিতাড়িত শয়তানের কথা নয়, বরং আল্লাহর কালাম ও তাঁর ওহি।"
+          },
+          {
+            "en": "The glosses on rajim lie close together. At-Tabari has cursed and driven off, al-Qurtubi pelted and cursed, and the Muyassar driven from Allah's mercy. As-Sa'di describes one who is at the furthest distance from Allah and from nearness to Him. Read that beside 81:20, where the messenger who brought the Qur'an is secure in rank with the Owner of the Throne. The passage has named the carrier already, and this verse shuts out his opposite.",
+            "bn": "রাজীম শব্দের ব্যাখ্যাগুলো কাছাকাছি। তাবারী বলেন অভিশপ্ত ও বিতাড়িত, কুরতুবী বলেন যাকে ছুড়ে মারা হয়েছে, অভিশপ্ত। মুয়াসসার বলে আল্লাহর রহমত থেকে বিতাড়িত। সা'দী বলেন এমন একজনের কথা, যে আল্লাহ ও তাঁর নৈকট্য থেকে সবচেয়ে দূরে। এবার একে ৮১:২০ আয়াতের পাশে রেখে পড়ুন। যে রাসূল কুরআন এনেছেন, আরশের মালিকের কাছে তিনি মর্যাদায় সুপ্রতিষ্ঠিত। বাহকের পরিচয় আগেই দেওয়া হয়েছে, এ আয়াত তাঁর বিপরীতজনের পথ বন্ধ করে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir gives three reasons in a line: a devil is not able to carry the Qur'an, does not want it, and it is not fitting for him. He then cites 26:210 to 26:212, and the reflections on 26:210 and 26:212 follow that argument in full. Whose claim is being answered? Al-Qurtubi and al-Baghawi both name Quraysh. Al-Baghawi has it through al-Kalbi: the Qur'an is neither poetry nor soothsaying, as Quraysh had said. The reflection on 69:41 follows the passage in al-Haqqa where the poet is denied by name.",
+            "bn": "ইবন কাসীর এক কথায় তিনটি কারণ দেন: শয়তান কুরআন বহন করতে পারে না, তা চায়ও না, আর তার জন্য তা মানায়ও না। এরপর তিনি আনেন ২৬:২১০ থেকে ২৬:২১২। সেই যুক্তি পুরোপুরি আছে ২৬:২১০ ও ২৬:২১২ আয়াতের আলোচনায়। জবাবটা দেওয়া হচ্ছে কার দাবির? কুরতুবী ও বাগাভী দুজনেই কুরাইশের নাম নেন। বাগাভী তা আনেন কালবীর কথা হিসেবে: কুরআন কবিতা নয়, গণকের কথাও নয়, যেমনটা কুরাইশ বলেছিল। সূরা হাক্কার যে অংশে কবির কথা নাম ধরে অস্বীকার করা হয়েছে, তা আছে ৬৯:৪১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Open-Handed and Honest",
+          "bn": "খোলা হাত, সৎ মুখ"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to these two verses, so none is quoted. The suspicion in the za' reading, and the devil in the second verse, belong to what his deniers said; the Qur'an raises them only to reject them. The verses describe what they describe, and they license nothing against any living person or community. They give no one a warrant to call another person's words a devil's speech. They clear a messenger and a Book, and stop there.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ দুই আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদিস জোড়েনি, তাই কোনো হাদিস উদ্ধৃত করা হলো না। যোয়া দিয়ে পড়া পাঠের সন্দেহ আর দ্বিতীয় আয়াতের শয়তান, দুটোই এসেছে তাঁর অস্বীকারকারীদের কথা থেকে। কুরআন সেগুলো তোলে কেবল নাকচ করার জন্য। আয়াত দুটি যা বর্ণনা করে, তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। অন্যের কথাকে শয়তানের কথা বলে দেওয়ার ছাড়পত্রও এতে নেই। এক রাসূল ও এক কিতাবকে নির্দোষ প্রমাণ করে আয়াত দুটি সেখানেই থামে।"
+          },
+          {
+            "en": "Nobody now stands where the Prophet ﷺ stood. Yet the two readings together give a fair measure to anyone who knows something useful: am I holding back what would help, and can people rely on what I pass on? As-Sa'di's pairs make it practical. Do I explain a thing as patiently to someone who can do nothing for me as to someone whose good opinion I want? Al-Baghawi's soothsayer warns against hiding what we know until it pays; teachers' wages are not discussed there, or here. And 81:25 comforts whoever receives: these words are, in at-Tabari's phrase, the speech of Allah and His revelation.",
+            "bn": "নবী ﷺ যেখানে দাঁড়িয়েছিলেন, আজ সেখানে কেউ দাঁড়িয়ে নেই। তবু কাজের কিছু যে জানে, দুই পাঠ মিলে তার হাতে মাপকাঠি তুলে দেয়: যা অন্যের কাজে লাগত তা কি আমি আটকে রাখছি? আর আমার বলা কথায় কি মানুষ ভরসা করতে পারে? সা'দীর জোড়াগুলো প্রশ্নটিকে হাতের কাছে এনে দেয়। যে মানুষ আমার কোনো উপকারে আসবে না, তাকে কি আমি ততটাই ধৈর্য নিয়ে বোঝাই, যতটা বোঝাই যার প্রশংসা চাই তাকে? বাগাভীর গণক সতর্ক করে, লাভ না আসা পর্যন্ত জানা কথা লুকিয়ে রাখা ঠিক নয়। শিক্ষকের বেতনের আলোচনা সেখানে নেই, এখানেও নেই। আর যে গ্রহণ করে, ৮১:২৫ তাকে সান্ত্বনা দেয়: তাবারীর ভাষায় এ বাণী আল্লাহর কালাম ও তাঁর ওহি।"
+          }
+        ]
+      }
+    ]
+  },
   "81:26": {
     "sections": [
       {

@@ -69623,6 +69623,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everything around you comes in pairs and passes, like the night on its way. Use the hours while they move, and rest your heart on the One who has no pair.",
     "lessonBn": "চারপাশের সবকিছু জোড়ায় আসে, আর পথ চলা রাতের মতো পার হয়ে যায়। সময় বয়ে যাওয়ার আগেই তাকে কাজে লাগান, আর অন্তরের ভর রাখুন তাঁর উপর, যাঁর কোনো জোড়া নেই।"
+  },
+  "81:24-25": {
+    "reflectionEn": "Some people know something good and keep it to themselves. They hint, they wait to be asked, they enjoy being the one who knows. Others share freely, but you cannot be sure how much they have added. These two verses describe a messenger with neither fault. What he was given of the unseen, he gave: he did not hold it back, and he was not to be suspected over it. The words he carried did not come from a devil driven far from mercy. The Qur'an I open today reached me through hands that kept nothing for themselves. That leaves me two questions. Do I receive it like something given in full? And when I know a thing that would help someone, am I open-handed with it, and honest?",
+    "reflectionBn": "কেউ কেউ ভালো কিছু জানলে নিজের কাছে রেখে দেয়। একটু ইশারা দেয়, কেউ জিজ্ঞেস করবে বলে অপেক্ষা করে, একা জানার স্বাদটুকু উপভোগ করে। আবার কেউ খোলা মনে সবই বলে, কিন্তু তাতে নিজের কতটা মিশিয়েছে, বোঝা যায় না। এ দুই আয়াত এমন এক রাসূলের কথা বলে, যাঁর মধ্যে এর কোনো দোষই নেই। গায়েবের যা তাঁকে দেওয়া হয়েছে, তিনি তা দিয়ে দিয়েছেন। আটকে রাখেননি, আর এ নিয়ে তাঁকে সন্দেহ করারও কিছু নেই। যে কথা তিনি বয়ে এনেছেন, তা রহমত থেকে বিতাড়িত কোনো শয়তানের কথা নয়। আজ যে কুরআন আমি খুলি, তা এমন হাত ঘুরে এসেছে যে হাত নিজের জন্য কিছুই লুকিয়ে রাখেনি। তাই আমার সামনে দুটি প্রশ্ন। পুরোটা দিয়ে দেওয়া এক উপহারের মতো করে কি আমি একে গ্রহণ করি? আর কারও কাজে লাগবে এমন কিছু জানলে আমি কি তা খোলা হাতে দিই, সততার সঙ্গে দিই?",
+    "pointsEn": [
+      "What useful thing do I know that I have been keeping to myself, and what am I waiting for before I share it?",
+      "When I pass on something I heard, do I add to it or trim it so that it sounds better?",
+      "Do I explain things as patiently to someone who can do nothing for me as to someone I want to impress?",
+      "If the whole message was handed over with nothing held back, which part of it have I still not opened?",
+      "Is there something entrusted to me in confidence that I should be guarding better than I do?"
+    ],
+    "pointsBn": [
+      "কাজের কোন কথাটা আমি জানি অথচ নিজের কাছে রেখে দিয়েছি? বলার আগে আর কিসের অপেক্ষা করছি?",
+      "শোনা কথা অন্যকে বলার সময় আমি কি তা আরও জমকালো করতে কিছু বাড়াই বা ছেঁটে দিই?",
+      "যে মানুষ আমার কোনো উপকারে আসবে না, তাকে কি আমি ততটাই ধৈর্য নিয়ে বোঝাই, যতটা বোঝাই যার চোখে বড় হতে চাই তাকে?",
+      "পুরো বাণীই যখন কিছু না লুকিয়ে পৌঁছে দেওয়া হয়েছে, তার কোন অংশটা আমি এখনো খুলেই দেখিনি?",
+      "কেউ বিশ্বাস করে আমাকে যে গোপন কথা বলেছে, তা কি আমি যতটা আগলে রাখা উচিত ততটা রাখছি?"
+    ],
+    "lessonEn": "The Qur'an reached you through a messenger who held nothing back and could be trusted with all of it. Receive it fully, and share what you know openly and honestly.",
+    "lessonBn": "কুরআন আপনার কাছে এসেছে এমন এক রাসূলের হাত ধরে, যিনি কিছুই আটকে রাখেননি, আর যাঁর উপর পুরোটার ভরসা করা যায়। একে পুরোপুরি গ্রহণ করুন, আর নিজে যা জানেন তা খোলা মনে, সততার সঙ্গে অন্যকে জানান।"
   }
 };
 
