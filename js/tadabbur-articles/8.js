@@ -3955,6 +3955,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Valley Told as a Map",
+          "bn": "মানচিত্রের মতো আঁকা উপত্যকা"
+        },
+        "p": [
+          {
+            "en": "Idh antum bi-l-'udwati d-dunya: when you were on the nearer side. The verse opens in the middle of a thought, and the commentators ask what its when hangs on. At-Tabari ties it to 8:41: be certain that the spoils are divided as your Lord has explained, if you have believed in Allah and in what He sent down to His servant on the day of Badr, when you were on the nearer side. Al-Qurtubi offers two answers: We sent it down when you were in this state, or, remember when you were.",
+            "bn": "ইয আনতুম বিল উদওয়াতিদ দুনইয়া: যখন তোমরা ছিলে কাছের কিনারায়। আয়াতটি শুরু হয় যেন কথার মাঝখান থেকে। তাফসীরকারেরা তাই খোঁজেন, এই 'যখন' কিসের সঙ্গে জোড়া। তাবারী একে জোড়েন ৮:৪১ আয়াতের সঙ্গে: নিশ্চিত জেনো, গনিমতের বণ্টন তেমনই যেমন তোমাদের রব বলে দিয়েছেন, যদি তোমরা ঈমান এনে থাকো আল্লাহর উপর আর বদরের দিন তিনি তাঁর বান্দার উপর যা নাযিল করেছেন তার উপর, যখন তোমরা ছিলে কাছের কিনারায়। কুরতুবী দুটি উত্তর দেন। এক, তোমরা যখন এই অবস্থায় ছিলে তখন আমি তা নাযিল করেছি। দুই, স্মরণ করো, যখন তোমরা ছিলে।"
+          },
+          {
+            "en": "How the spoils were shared belongs to the reflection on 8:41. This verse goes back to the hour before there were any. It places three groups on the ground in turn, you, they and the riders, and then says that nobody had arranged it. Ma'arif al-Qur'an compares the opening to a map of the field; the rest of the verse explains why anyone was on it.",
+            "bn": "গনিমত কীভাবে ভাগ হলো, তা ৮:৪১ আয়াতের আলোচনার বিষয়। এ আয়াত ফিরে যায় তারও আগের মুহূর্তে, যখন গনিমত বলে কিছু ছিল না। একে একে তিনটি দলকে সে মাটির উপর বসিয়ে দেয়, তোমরা, তারা আর আরোহীরা, তারপর জানায় যে কেউ তা ঠিক করে রাখেনি। মাআরিফুল কুরআন শুরুর অংশটিকে তুলনা করে ময়দানের মানচিত্রের সঙ্গে। সেই মানচিত্রে কেউ আদৌ কেন ছিল, আয়াতের বাকি অংশ সেটাই বোঝায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near Bank, Far Bank",
+          "bn": "কাছের কিনারা, দূরের কিনারা"
+        },
+        "p": [
+          {
+            "en": "'Udwa, says al-Qurtubi, is the side of a valley; at-Tabari and al-Baghawi call it the edge. Dunya means nearer and quswa farther. Nearer to what? The commentaries read here agree: to Madinah. The believers were camped on the edge closer to it, and the army of Quraysh on the edge away from it, towards Makkah. Dunya is also the Qur'an's word for this world, and Ma'arif al-Qur'an gives the reason: it is closer to us than the Hereafter.",
+            "bn": "কুরতুবী বলেন, উদওয়া মানে উপত্যকার পাশ। তাবারী ও বাগাভী বলেন কিনারা। দুনইয়া মানে বেশি কাছের, কুসওয়া মানে বেশি দূরের। কিসের কাছে? এখানে পড়া তাফসীরগুলো একমত: মদীনার। মুমিনরা শিবির ফেলেছিলেন মদীনার কাছের কিনারায়। কুরাইশের বাহিনী ছিল মদীনা থেকে দূরের কিনারায়, মক্কার দিকে। এই জগৎকেও কুরআন দুনইয়া বলে। মাআরিফুল কুরআন কারণটা জানায়: আখিরাতের তুলনায় এ জগৎ আমাদের বেশি কাছের।"
+          },
+          {
+            "en": "The word is recited in two ways. At-Tabari reports that the readers of Madinah and Kufa generally say 'udwa, while some of the Makkans and Basrans say 'idwa. These are two well-known forms with one meaning, he says, and whichever a person recites, he is right. As-Sa'di looks past both banks to what held them: a single valley, he writes, had brought you together.",
+            "bn": "শব্দটি দুভাবে পড়া হয়। তাবারী জানান, মদীনা ও কুফার কারীরা সাধারণত পড়েন উদওয়া, আর মক্কা ও বসরার কেউ কেউ পড়েন ইদওয়া। তাঁর কথায়, দুটোই সুপরিচিত রূপ, অর্থ একই। যে যেভাবেই পড়ুক, ঠিক পড়েছে। সা'দীর চোখ দুই কিনারা পেরিয়ে যায় সেই জায়গায়, যা দুটোকেই ধরে রেখেছে। তিনি লেখেন, একটিমাত্র উপত্যকা তোমাদের এক জায়গায় এনেছিল।"
+          },
+          {
+            "en": "Two of the commentaries say more about the ground. Qatada, in at-Tabari, places the Prophet ﷺ at the top of the valley and the idolaters at its bottom. Ma'arif al-Qur'an describes the believers' side as sandy and without water, and the other as smooth with water close by; it names no source. The verse itself says only near and far. The sand, and the rain that fell on it, are taken up at 8:11.",
+            "bn": "জায়গাটা কেমন ছিল, তা নিয়ে দুটি তাফসীরে আরও কিছু কথা আছে। তাবারীতে কাতাদা বলেন, নবী ﷺ ছিলেন উপত্যকার উপরের দিকে, আর মুশরিকরা নিচের দিকে। মাআরিফুল কুরআনের বিবরণে মুমিনদের দিকটা ছিল বালুময়, সেখানে পানি নেই। অন্য দিকটা সমতল, পানিও কাছেই। এ বিবরণের কোনো সূত্র সেখানে দেওয়া নেই। আয়াত নিজে বলে শুধু কাছে আর দূরে। সেই বালু আর তার উপর নামা বৃষ্টির কথা আছে ৮:১১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Riders Down Towards the Sea",
+          "bn": "সাগরের দিকে নামা আরোহীরা"
+        },
+        "p": [
+          {
+            "en": "Wa-r-rakbu asfala minkum: and the riders were lower than you. Al-Qurtubi reports from Ibn as-Sikkit and most scholars of the language that rakb is said only of people riding camels. The commentaries take them to be Abu Sufyan and those with him, bringing the trade caravan, and place them down towards the coast. As-Sa'di describes the caravan in a few words: what you had set out to seek, while Allah willed something else.",
+            "bn": "ওয়ার রাকবু আসফালা মিনকুম: আর আরোহীরা ছিল তোমাদের চেয়ে নিচে। কুরতুবী ইবনুস সিক্কীত ও বেশির ভাগ ভাষাবিদ থেকে জানান, রাকব বলা হয় শুধু উটের আরোহীদের। তাফসীরগুলোর মতে এরা আবূ সুফইয়ান ও তাঁর সঙ্গীরা, যাঁরা বাণিজ্য কাফেলা নিয়ে আসছিলেন। তাঁদের অবস্থান ছিল নিচে, সাগরতীরের দিকে। সা'দী কাফেলার পরিচয় দেন অল্প কথায়: যার খোঁজে তোমরা বেরিয়েছিলে, অথচ আল্লাহ চেয়েছিলেন অন্য কিছু।"
+          },
+          {
+            "en": "Al-Qurtubi records another view, without a name: these were the camels carrying their baggage, kept where they had no fear for them, and the verse is counting that among Allah's favours. Al-Baghawi and Ma'arif al-Qur'an put the riders three miles off, a figure of their own; the verse gives a direction, lower than you, and no measure.",
+            "bn": "কুরতুবী নাম না করে আরেকটি মতও আনেন: এগুলো ছিল তাদের মালপত্র বহনের উট, এমন জায়গায় রাখা যেখানে সেগুলো নিয়ে ভয় ছিল না। আয়াত তখন এটিকেও আল্লাহর নিয়ামতের মধ্যে গুনছে। বাগাভী ও মাআরিফুল কুরআন আরোহীদের দূরত্ব বলে ৩ মাইল, হিসাবটা তাঁদের নিজেদের। আয়াত শুধু দিক বলে, তোমাদের চেয়ে নিচে। মাপ বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had You Fixed a Time",
+          "bn": "সময় যদি ঠিক করা থাকত"
+        },
+        "p": [
+          {
+            "en": "Wa law tawa'adtum la-khtalaftum fi l-mi'ad: had you made an appointment with each other, you would have failed to keep it. Why? At-Tabari and al-Baghawi answer: because they were many and you were few. Al-Qurtubi spells it out: had you known their number, you would have held back. Ibn Kathir brings the thought, through Ibn Ishaq, from 'Abbad ibn 'Abdullah ibn az-Zubayr: had it been by agreement, and had you then heard how many they were and how few you were, you would not have met them.",
+            "bn": "ওয়া লাও তাওয়াআদতুম লাখতালাফতুম ফিল মীআদ: তোমরা যদি পরস্পর সময় ঠিক করতে, সে কথা তোমরা রাখতে পারতে না। কেন? তাবারী ও বাগাভীর উত্তর: তারা ছিল অনেক, তোমরা অল্প। কুরতুবী খুলে বলেন, তাদের সংখ্যা জানলে তোমরা পিছিয়ে থাকতে। ইবন কাসীর কথাটি আনেন ইবন ইসহাকের সূত্রে আব্বাদ ইবন আবদুল্লাহ ইবনুয যুবাইর থেকে: দেখা হওয়াটা যদি দুই পক্ষের কথা মতো হতো, তারপর তোমাদের কানে আসত তারা কত বেশি আর তোমরা কত কম, তাহলে তোমরা তাদের মুখোমুখি হতে না।"
+          },
+          {
+            "en": "As-Sa'di does not mention numbers. Two parties in that state, he says, were bound to come early or late, or choose another place to stop, or meet with something else that would turn them from their appointment. Ma'arif al-Qur'an thinks either side might have stayed away: the believers because they were few, the others because awe of the believers had been put into their hearts. Fear, then, or the ordinary mishap that spoils any plan. The verse names neither, and it does not blame.",
+            "bn": "সা'দী সংখ্যার কথা তোলেন না। তিনি বলেন, ওই অবস্থায় দুই দলের কেউ না কেউ আগে আসত বা দেরি করত, থামার জন্য অন্য জায়গা বেছে নিত, অথবা এমন কিছু ঘটত যা তাদের ঠিক করা সাক্ষাৎ থেকে সরিয়ে দিত। মাআরিফুল কুরআনের মতে যেকোনো পক্ষই না আসতে পারত। মুমিনরা সংখ্যায় কম বলে, আর অন্যরা তাদের মনে মুমিনদের ভয় ঢেলে দেওয়া হয়েছিল বলে। তাহলে কারণ হয় ভয়, নয়তো সেই সাধারণ বিঘ্ন, যা যেকোনো পরিকল্পনা নষ্ট করে। আয়াত কোনোটার নাম নেয় না, কাউকে দোষও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ka'b, Who Was Not There",
+          "bn": "কা'ব, যিনি সেখানে ছিলেন না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and Ibn Kathir both set beside this clause the words of Ka'b ibn Malik (RA). In Sahih al-Bukhari (3951) he says: \"I did not stay behind from the Messenger of Allah ﷺ in any expedition he made except the expedition of Tabuk, though I did stay behind from the expedition of Badr, and no one who stayed behind from it was reproached. The Messenger of Allah ﷺ went out only seeking the caravan of Quraysh, until Allah brought them and their enemy together without an appointment.\" (our translation)",
+            "bn": "এই অংশের পাশে তাবারী ও ইবন কাসীর দুজনেই আনেন কা'ব ইবন মালিক (রাঃ)-এর কথা। সহীহ বুখারীতে (৩৯৫১) তিনি বলেন: \"আল্লাহর রাসূল ﷺ যত যুদ্ধে গেছেন, তার কোনোটিতেই আমি তাঁর থেকে পেছনে পড়ে থাকিনি, তাবূকের যুদ্ধ ছাড়া। তবে বদরের যুদ্ধেও আমি পেছনে ছিলাম, আর সেখানে যারা যায়নি তাদের কাউকে তিরস্কার করা হয়নি। আল্লাহর রাসূল ﷺ বেরিয়েছিলেন শুধু কুরাইশের কাফেলার খোঁজে, শেষে আল্লাহ তাঁদের ও তাঁদের শত্রুদের এক জায়গায় আনলেন, আগে থেকে কোনো সময় ঠিক করা ছাড়াই।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "His last word in the Arabic is the verse's own, mi'ad, an appointment. Al-Bukhari includes the report in his Sahih without a separate grading. Ka'b says the same near the start of his long account of Tabuk, in al-Bukhari (4418) and Muslim (2769), which the reflections on 9:118 and 9:119 follow. He brings Badr in to explain why no one was reproached for missing it: they had gone out for a caravan.",
+            "bn": "আরবিতে তাঁর শেষ শব্দটি আয়াতেরই শব্দ, মীআদ, মানে ঠিক করা সময়। বুখারী বর্ণনাটি তাঁর সহীহ গ্রন্থে রেখেছেন, আলাদা কোনো মান বলেননি। তাবূক নিয়ে কা'বের দীর্ঘ বর্ণনার শুরুর দিকেও একই কথা আছে, বুখারী (৪৪১৮) ও মুসলিমে (২৭৬৯)। ৯:১১৮ ও ৯:১১৯ আয়াতের আলোচনায় সেই কাহিনি আছে। বদরের কথা তিনি তোলেন এটুকু বোঝাতে যে না যাওয়ার জন্য কেন কেউ তিরস্কৃত হয়নি: তাঁরা তো বেরিয়েছিলেন একটি কাফেলার জন্য।"
+          },
+          {
+            "en": "Two reports in at-Tabari describe the same unawareness. 'Umayr ibn Ishaq says that Abu Sufyan was coming with the riders and Abu Jahl went out to protect him, and the two sides met at Badr, neither aware of the other, until the water carriers met. Mujahid says much the same. Other accounts differ: in one given at 8:7, news of the Makkan march reached the Prophet ﷺ on the road. None of them describes an agreement to meet.",
+            "bn": "তাবারীর দুটি বর্ণনায় একই না-জানার ছবি। উমাইর ইবন ইসহাক বলেন, আবূ সুফইয়ান আরোহীদের নিয়ে আসছিলেন, আবূ জাহল বেরিয়েছিল তাঁকে রক্ষা করতে। দুই পক্ষ বদরে এসে মিলল, কেউ কারও খবর জানত না, যতক্ষণ না পানি আনার লোকেরা মুখোমুখি হলো। মুজাহিদের কথাও প্রায় একই। অন্য বর্ণনা আলাদা। ৮:৭ আয়াতের আলোচনায় এমন একটি আছে, যেখানে মক্কার বাহিনী বেরোনোর খবর নবী ﷺ পথেই পেয়েছিলেন। তবে আগে থেকে দেখা করার কথা হয়েছিল, এমন বিবরণ এগুলোর কোনোটিতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Matter Already Settled",
+          "bn": "আগেই স্থির হয়ে থাকা কাজ"
+        },
+        "p": [
+          {
+            "en": "Wa lakin li-yaqdiya Llahu amran kana maf'ula: but it was so that Allah might accomplish a matter that was to be done. The commentators supply what is left unsaid: He gathered you, without an appointment, for this. The matter, for at-Tabari, was Allah's help for the believers and the end of His enemies at Badr by killing and capture; for al-Qurtubi, help for the believers and making the religion manifest. As-Sa'di explains maf'ul as decreed from eternity and bound to happen.",
+            "bn": "ওয়া লাকিল লিইয়াকদিয়াল্লাহু আমরান কানা মাফঊলা: কিন্তু তা হলো, যাতে আল্লাহ এমন এক কাজ পূর্ণ করেন যা হওয়ারই ছিল। বাক্যে যা উহ্য, তাফসীরকারেরা তা বসিয়ে দেন: তিনি তোমাদের একত্র করলেন, আগে থেকে সময় ঠিক করা ছাড়াই, এরই জন্য। কাজটি কী? তাবারীর মতে মুমিনদের প্রতি আল্লাহর সাহায্য, আর বদরে নিহত ও বন্দী হয়ে তাঁর শত্রুদের পতন। কুরতুবীর মতে মুমিনদের সাহায্য আর দ্বীনকে প্রকাশ্য করা। সা'দী মাফঊল শব্দের ব্যাখ্যা দেন: অনাদিকাল থেকে নির্ধারিত, যা না ঘটে পারে না।"
+          },
+          {
+            "en": "Ibn Ishaq, in at-Tabari, adds how it was done: through no council of yours, and by Allah's gentleness, bi-lutfih. The same words, a matter that was to be done, come again in 8:44. Ma'arif al-Qur'an draws a wider thought from it: what looks to us like an accident is, with the Creator, part of an order that we seldom see whole.",
+            "bn": "কাজটা কীভাবে হলো, তাবারীতে ইবন ইসহাক তা যোগ করেন: তোমাদের কোনো পরামর্শ থেকে নয়, আল্লাহর সূক্ষ্ম দয়ায়, বিলুতফিহ। 'যে কাজ হওয়ারই ছিল', এই কথাটি আবার আসে ৮:৪৪ আয়াতে। মাআরিফুল কুরআন এখান থেকে আরও বড় একটি ভাবনায় যায়: আমাদের চোখে যা আকস্মিক, স্রষ্টার কাছে তা এক সুশৃঙ্খল ব্যবস্থার অংশ। তবে সেই ব্যবস্থার পুরোটা আমরা কমই দেখি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Perishing and Living Mean",
+          "bn": "ধ্বংস হওয়া, বেঁচে থাকা"
+        },
+        "p": [
+          {
+            "en": "Li-yahlika man halaka 'an bayyina: so that whoever perished might perish upon clear evidence, and whoever lived might live upon clear evidence. Bayyina, says al-Qurtubi, is the establishing of argument and proof. At-Tabari takes perishing and living as they sound: whoever died was to die after a proof from Allah had been established to him and had cut off his excuse, and after a lesson he had seen with his own eyes; whoever lived was to live with that proof made plain to him.",
+            "bn": "লিইয়াহলিকা মান হালাকা আম বাইয়িনাহ: যাতে যে ধ্বংস হলো সে স্পষ্ট প্রমাণের উপর ধ্বংস হয়, আর যে বেঁচে রইল সে স্পষ্ট প্রমাণের উপর বেঁচে থাকে। কুরতুবী বলেন, বাইয়িনাহ মানে যুক্তি ও প্রমাণ প্রতিষ্ঠা করা। তাবারী ধ্বংস আর বাঁচাকে সোজা অর্থেই নেন। যে মারা গেল, সে মারা যাবে তার সামনে আল্লাহর প্রমাণ প্রতিষ্ঠিত হয়ে অজুহাত কেটে যাওয়ার পর, নিজের চোখে শিক্ষা দেখে নেওয়ার পর। যে বেঁচে রইল, সে বাঁচবে সেই প্রমাণ নিজের কাছে পরিষ্কার হওয়া অবস্থায়।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi begin with the same sense, and al-Baghawi recalls 17:15: Allah does not punish until He has sent a messenger. Ibn Ishaq reads otherwise: whoever disbelieves should disbelieve after the proof, and whoever believes should believe upon the like of it. Perishing is then disbelief, as al-Baghawi sums it up, and living is faith. From Qatada he adds a third wording: that whoever strays should stray upon evidence, and whoever is guided be guided upon evidence.",
+            "bn": "কুরতুবী ও বাগাভীও এই অর্থ দিয়েই শুরু করেন। বাগাভী স্মরণ করান ১৭:১৫ আয়াত: রাসূল না পাঠিয়ে আল্লাহ শাস্তি দেন না। ইবন ইসহাক পড়েন অন্যভাবে: যে কুফর করবে সে প্রমাণ দেখার পরই করুক, আর যে ঈমান আনবে সে-ও তেমন প্রমাণের উপরই আনুক। বাগাভী এর সারকথা বলেন: তখন ধ্বংস মানে কুফর, আর জীবন মানে ঈমান। কাতাদার কাছ থেকে তিনি তৃতীয় একটি ভাষ্যও আনেন: যে পথ হারায় সে প্রমাণ সামনে রেখেই হারাক, যে পথ পায় সে-ও প্রমাণের উপরই পাক।"
+          },
+          {
+            "en": "At-Tabari sets Ibn Ishaq's words after his own and adds no sentence weighing the two. Ibn Kathir calls Ibn Ishaq's a good explanation, says that faith is the life of hearts, and quotes 6:122, on a person who was dead and whom Allah brought to life. Ma'arif al-Qur'an also reads a death and life of the spirit, and points to 8:24. Both readings are left standing here.",
+            "bn": "তাবারী নিজের কথার পরে ইবন ইসহাকের কথা রাখেন, কিন্তু দুটির মধ্যে তুলনা করে কোনো বাক্য যোগ করেন না। ইবন কাসীর ইবন ইসহাকের কথাকে বলেন ভালো ব্যাখ্যা। তাঁর ভাষায় ঈমান হলো অন্তরের জীবন, আর তিনি উদ্ধৃত করেন ৬:১২২, যেখানে এক মৃত মানুষকে আল্লাহ জীবন দেন। মাআরিফুল কুরআনও আত্মার মৃত্যু ও জীবনের কথা বলে, আর দেখায় ৮:২৪ আয়াত। দুটি পাঠই এখানে খোলা থাকল।"
+          },
+          {
+            "en": "As-Sa'di describes what the evidence does to each. The stubborn person chooses disbelief knowing that it is false, and has no excuse left before Allah; the believer grows in insight and certainty. The clause tells what Allah made plain at Badr. It does not let a reader announce, about any person dead or living, what evidence reached them.",
+            "bn": "প্রমাণ কার উপর কী কাজ করে, সা'দী তা বলেন। একগুঁয়ে মানুষ কুফরকে মিথ্যা জেনেও বেছে নেয়, তাই আল্লাহর সামনে তার আর অজুহাত থাকে না। মুমিনের বাড়ে অন্তর্দৃষ্টি আর ইয়াকীন। বদরে আল্লাহ কী পরিষ্কার করে দিয়েছিলেন, এ অংশ সেটাই জানায়। মৃত বা জীবিত কোনো মানুষের কাছে কোন প্রমাণ পৌঁছেছিল, তা ঘোষণা করার সুযোগ পাঠককে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearing Both Sides of the Valley",
+          "bn": "উপত্যকার দুই পাশই শোনেন তিনি"
+        },
+        "p": [
+          {
+            "en": "The verse closes on two names: Allah is Hearing, Knowing. The Muyassar says He hears what both parties said and knows their intentions and deeds. Al-Baghawi hears the believers in it: Hearing of your prayer, Knowing of your intentions. As-Sa'di widens it to every voice, in every language and every need. At-Tabari joins it to the dream of 8:43, then turns to everyone: fear your Lord in what you say and in what your hearts hold.",
+            "bn": "আয়াত শেষ হয় দুটি নামে: আল্লাহ সব শোনেন, সব জানেন। মুয়াসসার বলে, দুই পক্ষ যা বলেছে তিনি তা শোনেন, তাদের নিয়ত ও আমল জানেন। বাগাভী এতে মুমিনদের কথা শোনেন: তিনি শোনেন তোমাদের দুআ, জানেন তোমাদের নিয়ত। সা'দী একে ছড়িয়ে দেন প্রতিটি কণ্ঠে, যত ভাষা আছে, যত রকম প্রয়োজন আছে সব নিয়ে। তাবারী একে জোড়েন ৮:৪৩ আয়াতের স্বপ্নের সঙ্গে, তারপর সবার দিকে ফিরে বলেন: মুখে যা বলো আর অন্তরে যা রাখো, দুটোতেই তোমাদের রবকে ভয় করো।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes one meeting of two armies in the time of the Prophet ﷺ, and what Allah accomplished there. It licenses nothing against any living person or community, and no one may borrow its words to call a quarrel of their own a matter Allah has destined. What is left to a reader is to look honestly at the evidence already in hand.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগে দুই বাহিনীর একটি সাক্ষাতের বর্ণনা দেয়, আর বলে সেখানে আল্লাহ কী পূর্ণ করেছিলেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এর ভাষা ধার করে কেউ নিজের বিবাদকে আল্লাহর নির্ধারিত ব্যাপার বলতেও পারে না। পাঠকের জন্য থাকে একটি কাজ, হাতে আসা প্রমাণের দিকে সৎভাবে তাকানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Your Own Plan Breaks",
+          "bn": "আপনার নিজের পরিকল্পনা ভেঙে গেলে"
+        },
+        "p": [
+          {
+            "en": "Much of life is built on appointments, and some of them fail: a visa refused, a wedding put off, a job given to someone else. The verse does not promise that every broken plan hides something better, and nothing here claims to know why yours fell through. We know what Allah accomplished at Badr because He told us. About our own losses He has not, and a friend who explains them with confidence is guessing.",
+            "bn": "জীবনের অনেকটাই দাঁড়িয়ে থাকে ঠিক করা সময়ের উপর, আর তার কিছু ভেঙে যায়। ভিসা নামঞ্জুর হয়, বিয়ে পিছিয়ে যায়, চাকরিটা পেয়ে যায় অন্য কেউ। প্রতিটি ভাঙা পরিকল্পনার আড়ালে আরও ভালো কিছু আছে, আয়াত এমন কথা দেয় না। আপনারটা কেন ভাঙল, এ আলোচনাও তা জানার দাবি করে না। বদরে আল্লাহ কী পূর্ণ করেছিলেন আমরা জানি, কারণ তিনি বলেছেন। আমাদের নিজেদের ক্ষতির বেলায় তিনি তা বলেননি। যে বন্ধু জোর দিয়ে কারণ বুঝিয়ে দেয়, সে আন্দাজ করছে।"
+          },
+          {
+            "en": "What the verse does show is a day that no one present had planned, and Allah was not absent from it. The reflection on 8:7 looks at what the believers had wished for, and that on 8:9 at what they did next: they asked. That is open to anyone. When a plan breaks, tell Him what you had hoped for, and ask Him for what you need now.",
+            "bn": "আয়াত যা দেখায় তা হলো এমন এক দিন, যার পরিকল্পনা উপস্থিত কেউ করেনি, অথচ আল্লাহ সেখানে অনুপস্থিত ছিলেন না। মুমিনরা কী চেয়েছিলেন, তা আছে ৮:৭ আয়াতের আলোচনায়। এরপর কী করলেন, তা আছে ৮:৯ আয়াতের আলোচনায়: তাঁরা চাইলেন। এ দরজা সবার জন্য খোলা। পরিকল্পনা ভেঙে গেলে তাঁকে বলুন কী আশা করেছিলেন, আর এখন যা দরকার তা চান।"
+          },
+          {
+            "en": "So make plans and keep your appointments; nothing here praises carelessness. Only hold the plan as a plan. Which arrangement have I been treating as though it could not fail? When something fell through, did I invent a reason Allah never gave me, or blame someone too soon? And here, where I never meant to be, what is already clear enough to act on before tonight?",
+            "bn": "তাই পরিকল্পনা করুন, কথা দিলে সময় রাখুন। অসাবধানতার প্রশংসা এখানে নেই। শুধু পরিকল্পনাকে পরিকল্পনা হিসেবেই ধরুন। কোন আয়োজনটাকে আমি এমনভাবে দেখছি যেন তা ভাঙতেই পারে না? কিছু ভেস্তে গেলে আমি কি এমন কারণ বানিয়েছি যা আল্লাহ আমাকে জানাননি, অথবা তাড়াহুড়ো করে কাউকে দোষ দিয়েছি? আর আজ যেখানে দাঁড়িয়ে আছি, যেখানে আসার কথা কখনো ভাবিনি, সেখানে কোন কথাটা এতটাই পরিষ্কার যে রাত নামার আগেই তা ধরে কাজ করা যায়?"
+          }
+        ]
+      }
+    ]
+  },
   "8:43": {
     "sections": [
       {

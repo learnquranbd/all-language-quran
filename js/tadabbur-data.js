@@ -71603,6 +71603,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What is withheld from its due comes back to the one who withheld it; settle what you owe while the Day is still ahead, and send something on for yourself.",
     "lessonBn": "পাওনা আটকে রাখলে তা ফিরে আসে যে আটকে রেখেছে তার কাছেই। সেই দিন আসার আগেই দেনা মিটিয়ে দিন, আর নিজের জন্য কিছু আগে পাঠিয়ে রাখুন।"
+  },
+  "8:42": {
+    "reflectionEn": "Two camps on two banks of one valley, and a caravan passing below. No one had arranged to meet there. The verse tells the believers that if they had fixed a time with the other side, it would not have been kept; yet the meeting came, because Allah was bringing about something already decided. He also tells them why: so that whoever perished and whoever lived would do so with clear evidence before them. That is His account of one day. He has not given me such an account of my own broken plans, and I should not invent one. When what I arranged falls apart, can I say honestly that I do not know why, and still ask Him what to do next?",
+    "reflectionBn": "এক উপত্যকার দুই কিনারায় দুই শিবির, আর নিচ দিয়ে চলেছে এক কাফেলা। সেখানে দেখা হবে, এমন কথা কারও সঙ্গে কারও হয়নি। আয়াতটি মুমিনদের বলছে, তোমরা যদি ওদের সঙ্গে আগে থেকে সময় ঠিক করতে, সে কথা রাখা হতো না। তবু দেখা হলো, কারণ আল্লাহ এমন এক কাজ পূর্ণ করছিলেন যা আগেই স্থির হয়ে ছিল। কেন, তা-ও তিনি জানিয়ে দিলেন: যে ধ্বংস হলো আর যে বেঁচে রইল, দুজনের সামনেই যেন স্পষ্ট প্রমাণ থাকে। এ হলো একটি দিনের কথা, আল্লাহর নিজের জানানো। আমার ভেঙে যাওয়া পরিকল্পনার এমন কোনো ব্যাখ্যা তিনি আমাকে দেননি, আমারও তা বানিয়ে নেওয়া উচিত নয়। সাজানো কিছু যখন ভেঙে পড়ে, আমি কি সৎভাবে বলতে পারি যে কারণটা জানি না, আর তারপরও তাঁর কাছে জানতে চাইতে পারি এখন কী করব?",
+    "pointsEn": [
+      "Which plan of mine have I been treating as though it could not fail?",
+      "When something I arranged fell through, did I look for someone to blame before I turned to Allah?",
+      "Have I ever told a grieving person why their loss happened, when I could not have known?",
+      "Where am I standing now that I never planned to be, and what is already clear to me here?",
+      "What truth have I seen plainly enough that I no longer have an excuse for putting it off?"
+    ],
+    "pointsBn": [
+      "আমার কোন পরিকল্পনাকে আমি এমনভাবে ধরে আছি, যেন তা ভেস্তে যেতেই পারে না?",
+      "সাজানো কিছু যখন ভেঙে গেছে, আল্লাহর দিকে ফেরার আগে আমি কি দোষ দেওয়ার লোক খুঁজেছি?",
+      "শোকে থাকা কাউকে আমি কি কখনো বলে দিয়েছি তার ক্ষতিটা কেন হলো, অথচ তা আমার জানার কথাই নয়?",
+      "আজ আমি এমন কোন জায়গায় দাঁড়িয়ে আছি, যেখানে আসার কথা ভাবিনি? এখানে কোন কথাটা আমার কাছে এরই মধ্যে পরিষ্কার?",
+      "কোন সত্যটা আমি এত স্পষ্ট দেখেছি যে তা আর ফেলে রাখার অজুহাত আমার নেই?"
+    ],
+    "lessonEn": "Make your plan, and when it falls through, do not invent a reason Allah has not told you; bring Him what you need, and act on what is already clear.",
+    "lessonBn": "পরিকল্পনা করুন। তা ভেস্তে গেলে এমন কারণ বানাবেন না যা আল্লাহ আপনাকে জানাননি। যা দরকার তাঁর কাছে চান, আর যেটুকু পরিষ্কার সেটুকু ধরে কাজ করুন।"
   }
 };
 
