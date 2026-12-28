@@ -70803,6 +70803,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Want justice and nothing beyond it, leave punishment to the court, and where you can pardon, ask gently, pay well and let the matter stay closed.",
     "lessonBn": "ইনসাফ চান, তার বেশি কিছু নয়। শাস্তির ভার আদালতের হাতে ছেড়ে দিন। আর যেখানে মাফ করা যায়, সেখানে নরমভাবে চান, সুন্দরভাবে শোধ করুন, মিটে যাওয়া ব্যাপার আর খুলবেন না।"
+  },
+  "9:108": {
+    "reflectionEn": "One line closes a door, and the rest of the verse opens a better one. Do not stand there, ever; there is a mosque more worthy of you, founded on taqwa from its first day. Before anything else, it is praised for what was put underneath it. Then the verse turns to the people inside, and it does not say that they are pure. It says they love to be pure, and that Allah loves them for it. I think of where I pray, and of what I carry into it: water on my limbs, a clean shirt, and perhaps an old wrong I have never washed off. What I love, I make time for. Do I love being clean before Allah, or do I only get it done?",
+    "reflectionBn": "একটি কথায় এক দরজা বন্ধ হলো, আর বাকি আয়াত জুড়ে খুলে গেল তার চেয়ে ভালো আরেকটি। ওখানে কখনো দাঁড়াবেন না। আপনার দাঁড়ানোর বেশি হকদার এমন এক মাসজিদ, যার ভিত্তি প্রথম দিন থেকেই তাকওয়ার উপর। সবার আগে তার প্রশংসা এল নিচে যা বসানো হয়েছে তার জন্য। তারপর আয়াত ফিরল ভেতরের মানুষদের দিকে। বলল না যে তারা পবিত্র। বলল, তারা পবিত্র হতে ভালোবাসে, আর এমন মানুষকে আল্লাহ ভালোবাসেন। আমি ভাবি, যেখানে নামায পড়ি সেখানে কী নিয়ে ঢুকি। অঙ্গে ওযুর পানি, গায়ে পরিষ্কার জামা, আর হয়তো পুরোনো কোনো অন্যায়, যা আজও ধুয়ে ফেলা হয়নি। যা ভালোবাসি তার জন্য সময় ঠিকই বের করি। আল্লাহর সামনে পরিচ্ছন্ন হওয়াকে আমি কি ভালোবাসি, নাকি কোনোমতে সেরে ফেলি?",
+    "pointsEn": [
+      "What was my own first day like in something I now do for Allah, and what was I hoping for when I began it?",
+      "Which place or habit do I need to leave for good, and what better place could I go to instead?",
+      "Do I make wudu as someone who loves being clean, or as someone in a hurry to be finished?",
+      "Which old wrong do I keep carrying into prayer, and what would it take to wash it off this week?",
+      "When I disagree with someone over a question of knowledge, can I still see the good in what they love?"
+    ],
+    "pointsBn": [
+      "আল্লাহর জন্য আজ যে কাজটা করি, তার প্রথম দিনটা কেমন ছিল? শুরু করার সময় মনে কী আশা ছিল?",
+      "কোন জায়গা বা অভ্যাস আমার চিরতরে ছেড়ে আসা দরকার, আর তার বদলে ভালো কোথায় গিয়ে দাঁড়াতে পারি?",
+      "আমি কি ওযু করি পরিচ্ছন্নতা ভালোবাসে এমন মানুষের মতো, নাকি তাড়াতাড়ি শেষ করতে চায় এমন মানুষের মতো?",
+      "কোন পুরোনো অন্যায় বারবার সঙ্গে নিয়ে নামাযে দাঁড়াই, আর এ সপ্তাহেই তা ধুয়ে ফেলতে কী করতে হবে?",
+      "জ্ঞানের কোনো প্রশ্নে কারও সঙ্গে মত না মিললেও, সে যা ভালোবাসে তার ভেতরের কল্যাণটুকু কি আমি দেখতে পাই?"
+    ],
+    "lessonEn": "Lay your deeds on taqwa from the first day, and love being clean before Allah, in body and in heart, because He loves those who purify themselves.",
+    "lessonBn": "প্রথম দিন থেকেই আমলের ভিত্তি রাখুন তাকওয়ার উপর, আর দেহে ও অন্তরে আল্লাহর সামনে পরিচ্ছন্ন থাকতে ভালোবাসুন। কারণ যারা নিজেদের পবিত্র রাখে, আল্লাহ তাদের ভালোবাসেন।"
   }
 };
 

@@ -10315,6 +10315,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:108": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Refusal, Then a Better Place",
+          "bn": "আগে বারণ, পরে উত্তম ঠিকানা"
+        },
+        "p": [
+          {
+            "en": "La taqum fihi abadan: do not stand in it, ever. The pronoun looks back to 9:107, to the building put up for harm, disbelief and division; its story is told in the reflection on that verse and is not repeated here. Standing here means prayer: do not pray in it, says Ibn 'Abbas in al-Baghawi. Al-Qurtubi notes that Arabic often calls prayer standing. Ibn Kathir adds that in this prohibition the community follows the Prophet ﷺ.",
+            "bn": "লা তাকুম ফীহি আবাদা: আপনি সেখানে কখনো দাঁড়াবেন না। 'সেখানে' বলতে ৯:১০৭ আয়াতের সেই ঘর, যা গড়া হয়েছিল ক্ষতি, কুফর আর বিভেদের জন্য। তার কাহিনি ওই আয়াতের আলোচনায় বলা আছে, এখানে আর তোলা হলো না। দাঁড়ানো মানে এখানে নামায। বাগাভীর উদ্ধৃতিতে ইবন আব্বাস (রাঃ) বলেন, সেখানে নামায পড়বেন না। কুরতুবী মনে করিয়ে দেন, আরবিতে নামাযকে প্রায়ই দাঁড়ানো বলা হয়। ইবন কাসীর যোগ করেন, এ নিষেধে উম্মতও নবী ﷺ-এর অনুসারী।"
+          },
+          {
+            "en": "Al-Qurtubi stops at the word abadan. By itself it names a time with no set limit and would not cover every moment; joined to a negative, it does. With ever added, he says, it is as if the words were: not at any time, and not at any moment. As-Sa'di hears care inside the ban. He explains it as: Allah makes you free of any need of that place, and you are not driven to it.",
+            "bn": "কুরতুবী থামেন আবাদা শব্দে। একা থাকলে শব্দটি এমন সময় বোঝায় যার বাঁধা সীমা নেই, তবে তা প্রতিটি মুহূর্তকে ঘিরে ফেলে না। নিষেধের সঙ্গে জুড়লে ঘিরে ফেলে। তাঁর কথায়, 'কখনো' যোগ হওয়ায় অর্থ যেন দাঁড়াল: কোনো সময়েই নয়, কোনো মুহূর্তেই নয়। এই বারণের ভেতরে সা'দী যত্নের সুর শোনেন। তাঁর ব্যাখ্যা: আল্লাহ আপনাকে ওই জায়গার মুখাপেক্ষী রাখেননি, আপনি সেখানে যেতে নিরুপায় নন।"
+          },
+          {
+            "en": "The command never to stand in it belongs to one building in Madinah and to its story, and revelation itself uncovered that building's purpose. The verse licenses nothing against any mosque, congregation or community today, and no one now has a revelation about what lies in other people's hearts. Notice also how little room the ban takes: four Arabic words, while the other nineteen describe a better place and the people inside it.",
+            "bn": "সেখানে কখনো না দাঁড়ানোর আদেশটি মদীনার একটিমাত্র ঘরের আর তার নিজের ঘটনার, আর সে ঘরের উদ্দেশ্য ওহি নিজেই প্রকাশ করে দিয়েছিল। আজকের কোনো মাসজিদ, জামাআত বা জনগোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। অন্যের অন্তরে কী আছে, সে বিষয়ে আজ কারও কাছে কোনো ওহিও আসে না। আরও লক্ষ করার মতো, বারণটি কত অল্প জায়গা নিয়েছে: চারটি আরবি শব্দ, আর বাকি উনিশটি শব্দে এক উত্তম জায়গা আর তার ভেতরের মানুষদের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taqwa as the Lowest Stone",
+          "bn": "সবচেয়ে নিচের পাথর তাকওয়া"
+        },
+        "p": [
+          {
+            "en": "La-masjidun ussisa 'ala at-taqwa: a mosque founded on taqwa. Allah swore here, says at-Tabari, and he explains: its foundation and root were begun on fear of Allah and obedience to Him. For Ibn Kathir, taqwa here is obedience to Allah and His Messenger, together with gathering the believers' word and giving Islam and its people a refuge. As-Sa'di puts it as sincerity of religion to Allah and keeping up His remembrance and rites. Al-Qurtubi defines it as the qualities by which punishment is warded off.",
+            "bn": "লামাসজিদুন উসসিসা আলাত তাকওয়া: তাকওয়ার উপর যে মাসজিদের ভিত্তি। তাবারী বলেন, আল্লাহ এখানে কসম করেছেন। তাঁর ব্যাখ্যা: এর ভিত্তি ও মূল শুরু হয়েছে আল্লাহর ভয় আর তাঁর আনুগত্যের উপর। ইবন কাসীরের কাছে এখানে তাকওয়া মানে আল্লাহ ও তাঁর রাসূলের আনুগত্য, সেই সঙ্গে মুমিনদের এক কথায় জড়ো করা এবং ইসলাম ও তার মানুষদের আশ্রয় দেওয়া। সা'দী বলেন, দ্বীনকে আল্লাহর জন্য খাঁটি করা, তাঁর জিকির আর দ্বীনের নিদর্শনগুলো কায়েম রাখা। কুরতুবীর সংজ্ঞায়, যেসব গুণ দিয়ে শাস্তি থেকে বাঁচা যায়।"
+          },
+          {
+            "en": "Ahaqqu an taquma fihi: more worthy that you stand in it, which at-Tabari glosses as more fitting for you to stand there in prayer. Al-Qurtubi asks how any comparison is possible when the mosque of harm had no right at all. They shared it, he answers, only in what people believed: its builders, or anyone who thought prayer there allowed because it was a mosque. That belief was false before Allah, while belief in the mosque of taqwa was true inside and out. He compares 25:24.",
+            "bn": "আহাক্কু আন তাকূমা ফীহি: আপনার দাঁড়ানোর বেশি হকদার। তাবারী বোঝান, সেখানে নামাযে দাঁড়ানোই আপনার জন্য বেশি উপযুক্ত। কুরতুবী প্রশ্ন তোলেন, তুলনা হলো কীভাবে? ক্ষতির মাসজিদটির তো কোনো হকই ছিল না। তাঁর জবাব: মিলটা ছিল কেবল মানুষের ধারণায়। হয় তার নির্মাতাদের ধারণায়, নয়তো এমন কারও, যে ভেবেছিল মাসজিদ যখন, নামায চলবে। সেই ধারণা আল্লাহর কাছে বাতিল, আর তাকওয়ার মাসজিদ নিয়ে ধারণা ভেতরে-বাইরে সত্য। তিনি ২৫:২৪ আয়াতের সঙ্গে মিলিয়ে দেখান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted From Its First Day",
+          "bn": "যার হিসাব প্রথম দিন থেকে"
+        },
+        "p": [
+          {
+            "en": "Min awwali yawmin: from the first day. For at-Tabari this is when its building was begun; for al-Baghawi, the first day it was built and its base laid. Al-Qurtubi reports a grammarians' puzzle: min usually goes with place, and mundhu with time. Some therefore read min as mundhu, and some supply a hidden word, from the founding. Ibn 'Atiyya would rather supply nothing, since first already carries the sense of beginning.",
+            "bn": "মিন আউওয়ালি ইয়াওম: প্রথম দিন থেকে। তাবারীর কাছে এ হলো যেদিন নির্মাণ শুরু হয়েছিল। বাগাভীর কাছে যেদিন প্রথম তা গড়া হলো, ভিত্তি রাখা হলো। কুরতুবী ব্যাকরণবিদদের এক জটের কথা আনেন: মিন সাধারণত বসে স্থানের সঙ্গে, মুনযু বসে সময়ের সঙ্গে। তাই কেউ মিনকে মুনযু অর্থে পড়েন, কেউ একটি উহ্য শব্দ ধরেন, 'ভিত্তি রাখা থেকে'। ইবন আতিয়্যার কাছে উহ্য কিছু না ধরাই ভালো, কারণ 'প্রথম' শব্দেই শুরুর অর্থ আছে।"
+          },
+          {
+            "en": "Al-Bukhari preserves a scene close to these words (3906), in 'Urwa ibn az-Zubayr's long telling of the Hijra. The Prophet ﷺ stayed some nights among Banu 'Amr ibn 'Awf, the mosque that was founded on taqwa was founded, and he prayed in it. Then he rode on until his camel knelt at the place of his own mosque in Madinah. As-Sa'di says of Quba' that Islam showed itself there, and that its mosque was old in this devotion and deeply rooted in it.",
+            "bn": "এ কথার খুব কাছের এক দৃশ্য আছে বুখারীতে (৩৯০৬), উরওয়া ইবন যুবাইরের মুখে হিজরতের দীর্ঘ বর্ণনায়। নবী ﷺ বনু আমর ইবন আওফের মধ্যে কয়েক রাত থাকলেন, তাকওয়ার উপর প্রতিষ্ঠিত মাসজিদটির ভিত্তি রাখা হলো, আর তিনি সেখানে নামায পড়লেন। তারপর সওয়ার হয়ে চললেন, যতক্ষণ না তাঁর উটনী মদীনায় তাঁর নিজের মাসজিদের জায়গায় এসে বসে পড়ল। কুবা সম্পর্কে সা'দী বলেন, সেখানে ইসলাম প্রকাশ পেয়েছিল, আর তার মাসজিদ এই ইবাদতে পুরোনো ও গভীরে শিকড় গাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Answer Quba'",
+          "bn": "যাঁদের জবাব কুবা"
+        },
+        "p": [
+          {
+            "en": "Which mosque does the verse mean? Some answer Quba', and at-Tabari, al-Baghawi, al-Qurtubi and Ibn Kathir all trace this answer to Ibn 'Abbas. At-Tabari also has 'Atiyya, Ibn Burayda and Ibn Zayd, and 'Urwa naming Banu 'Amr ibn 'Awf as the people among whom it was built. Al-Baghawi lists 'Urwa, Sa'id ibn Jubayr and Qatada, and al-Qurtubi ad-Dahhak and al-Hasan. Ibn Kathir's list, which draws on al-Baghawi's, has ash-Sha'bi too. As-Sa'di and the Muyassar name Quba' in their own explanation, and Ibn Kathir and Ma'arif al-Qur'an say the context points there.",
+            "bn": "আয়াতে কোন মাসজিদের কথা? কেউ কেউ বলেন কুবা। তাবারী, বাগাভী, কুরতুবী ও ইবন কাসীর চারজনই এ জবাব আনেন ইবন আব্বাস (রাঃ) থেকে। তাবারীর কাছে আরও আছেন আতিয়্যা, ইবন বুরাইদা ও ইবন যাইদ। আর উরওয়া সেখানে বলেন, যাদের মাঝে তা গড়া হয়েছিল তারা বনু আমর ইবন আওফ। বাগাভীর তালিকায় আছেন উরওয়া, সাঈদ ইবন জুবাইর ও কাতাদা, কুরতুবীর তালিকায় দাহহাক ও হাসান। ইবন কাসীরের তালিকা বাগাভী থেকেও নেয়, আর তাতে শা'বীও আছেন। সা'দী ও মুয়াসসার নিজেদের ব্যাখ্যাতেই কুবার নাম নেন। ইবন কাসীর ও মাআরিফুল কুরআন বলেন, আগে-পরের কথা সেদিকেই ইশারা করে।"
+          },
+          {
+            "en": "Al-Qurtubi sets out the reasoning. Those who hold this view rest on the phrase from the first day, for the mosque of Quba' was built before the Prophet's own mosque. He calls it the view that suits the account better, and his ground is the word fihi, in it: the men who love purity are inside this same mosque, and he cites ash-Sha'bi that they are the people of the mosque of Quba'.",
+            "bn": "যুক্তিগুলো তুলে ধরেন কুরতুবী। এ মতের মানুষেরা ভর দেন 'প্রথম দিন থেকে' কথাটির উপর, কারণ কুবার মাসজিদ নবী ﷺ-এর নিজের মাসজিদের আগেই গড়া হয়েছিল। তাঁর কথায়, ঘটনার সঙ্গে এ মতই বেশি মানায়। তাঁর ভিত্তি ফীহি শব্দটি, অর্থাৎ 'তার ভেতরে': পবিত্রতা ভালোবাসা মানুষগুলো এই একই মাসজিদের ভেতরে। আর তিনি শা'বীর কথা আনেন যে, এঁরা কুবার মাসজিদেরই মানুষ।"
+          },
+          {
+            "en": "A sound report shows what Quba' was to the Prophet ﷺ. Al-Bukhari (1193) records it from Ibn 'Umar, and al-Baghawi and Ibn Kathir recall this habit under the verse, though the report itself does not mention it: \"The Prophet (ﷺ) used to go to the Mosque of Quba every Saturday (sometimes) walking and (sometimes) riding.\" The narrator adds that Ibn 'Umar used to do the same. Muslim's version (1399) says that he prayed two rak'as there.",
+            "bn": "কুবা নবী ﷺ-এর কাছে কী ছিল, একটি সহীহ বর্ণনায় তা ধরা আছে। বুখারী (১১৯৩) তা এনেছেন ইবন উমর (রাঃ) থেকে। বাগাভী ও ইবন কাসীর এ আয়াতের নিচে সেই অভ্যাসের কথা মনে করান, যদিও বর্ণনাটিতে আয়াতের উল্লেখ নেই: \"নবী ﷺ প্রতি শনিবার কুবার মাসজিদে আসতেন, কখনো হেঁটে, কখনো সওয়ার হয়ে।\" বর্ণনাকারী যোগ করেন, ইবন উমরও তা-ই করতেন। মুসলিমের বর্ণনায় (১৩৯৯) আছে, তিনি সেখানে দুই রাকআত নামায পড়তেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Answer Madinah",
+          "bn": "যাঁদের জবাব মদীনা"
+        },
+        "p": [
+          {
+            "en": "Others answer the mosque of the Prophet ﷺ in Madinah. At-Tabari reports this from Ibn 'Umar, Zayd ibn Thabit, Abu Sa'id al-Khudri and Sa'id ibn al-Musayyib. Al-Baghawi lists the first three, and Ibn Kathir has 'Umar ibn al-Khattab, his son, Zayd and Ibn al-Musayyib. In al-Qurtubi's printed text Ibn 'Umar and Ibn al-Musayyib are named beside the case for Quba', so each list is given here as its own book has it. In at-Tabari's report Ibn 'Umar, who kept that Saturday visit, is asked directly, Madinah or Quba', and he answers Madinah.",
+            "bn": "অন্যদের জবাব মদীনায় নবী ﷺ-এর মাসজিদ। তাবারী এ মত আনেন ইবন উমর, যায়দ ইবন সাবিত ও আবূ সাঈদ খুদরী (রাঃ) এবং সাঈদ ইবনুল মুসাইয়িব থেকে। বাগাভীর তালিকায় আছেন প্রথম তিনজন। ইবন কাসীরের তালিকায় উমর ইবনুল খাত্তাব, তাঁর ছেলে, যায়দ (রাঃ) ও ইবনুল মুসাইয়িব। কুরতুবীর ছাপা পাঠে ইবন উমর ও ইবনুল মুসাইয়িবের নাম এসেছে কুবার যুক্তির পাশে, তাই প্রতিটি তালিকা এখানে যার যার কিতাব ধরেই দেওয়া হলো। শনিবারের সেই সফর ধরে রাখা ইবন উমরকে তাবারীর বর্ণনায় সরাসরি জিজ্ঞেস করা হয়, মদীনা নাকি কুবা? তিনি বলেন মদীনা।"
+          },
+          {
+            "en": "Their evidence is a hadith. In Muslim (1398) Abu Sa'id puts the question to the Prophet ﷺ himself, and the answer points to the mosque of Madinah; its wording is quoted in the reflection on 9:107. At-Tabari, having listed both sides, gives his own preference: the view he holds nearer to what is right is the mosque of the Messenger ﷺ, because the report about it from the Messenger of Allah ﷺ is sound.",
+            "bn": "তাঁদের দলিল একটি হাদীস। মুসলিমের বর্ণনায় (১৩৯৮) আবূ সাঈদ (রাঃ) প্রশ্নটি করেন স্বয়ং নবী ﷺ-কে, আর জবাবে মদীনার মাসজিদই দেখানো হয়। সেই কথাগুলো ৯:১০৭ আয়াতের আলোচনায় উদ্ধৃত আছে। দুই পক্ষের কথা তুলে ধরে তাবারী নিজের পছন্দ জানান: তাঁর কাছে সঠিকের বেশি কাছাকাছি মতটি হলো রাসূল ﷺ-এর মাসজিদ, কারণ এ বিষয়ে রাসূলুল্লাহ ﷺ থেকে আসা খবরটি সহীহ।"
+          },
+          {
+            "en": "Al-Qurtubi feels the pull of both. Having said that Quba' fits the account better, he ends by saying that in Abu Sa'id's hadith the Prophet ﷺ stated outright that it is his own mosque, so no opinion stands beside it. He also shows how the grammar follows each answer. Whoever takes the mosque to be the Prophet's reads in it are men as speaking of that mosque too, and whoever takes it to be Quba' refers the pronoun to Quba'.",
+            "bn": "কুরতুবী দুই দিকেরই টান অনুভব করেন। ঘটনার সঙ্গে কুবাই বেশি মানায় বলার পরও তিনি শেষ করেন এই কথায়: আবূ সাঈদের হাদীসে নবী ﷺ স্পষ্ট বলে দিয়েছেন যে সেটি তাঁর নিজের মাসজিদ, কাজেই এর পাশে আর কোনো মত দাঁড়ায় না। প্রতিটি জবাবের সঙ্গে ব্যাকরণ কীভাবে চলে, তা-ও তিনি দেখান। যিনি একে নবী ﷺ-এর মাসজিদ ধরেন, তাঁর কাছে 'তার ভেতরে এমন মানুষ আছে' কথাটিও সেই মাসজিদের। আর যিনি কুবা ধরেন, তিনি সর্বনামটি ফেরান কুবার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Much Good in That One",
+          "bn": "সেটিতেও অনেক কল্যাণ"
+        },
+        "p": [
+          {
+            "en": "One narration holds both mosques in a single reply. At-Tirmidhi (323) records it from Abu Sa'id al-Khudri and grades it hasan sahih: \"A man from Banu Khudra and a man from Banu 'Amr ibn 'Awf disputed over the mosque that was founded on taqwa. The Khudri said: It is the mosque of the Messenger of Allah ﷺ. The other said: It is the mosque of Quba'. So they came to the Messenger of Allah ﷺ about that, and he said: It is this one, meaning his mosque, and in that there is much good\" (our translation).",
+            "bn": "একটি বর্ণনায় এক জবাবেই দুই মাসজিদের কথা আছে। তিরমিযী (৩২৩) তা এনেছেন আবূ সাঈদ খুদরী (রাঃ) থেকে, আর বলেছেন হাসান সহীহ: \"বনু খুদরার একজন আর বনু আমর ইবন আওফের একজন তাকওয়ার উপর প্রতিষ্ঠিত মাসজিদ নিয়ে তর্ক করল। খুদরী বলল, সেটি রাসূলুল্লাহ ﷺ-এর মাসজিদ। অন্যজন বলল, সেটি কুবার মাসজিদ। তারা এ বিষয়ে রাসূলুল্লাহ ﷺ-এর কাছে এল। তিনি বললেন, সেটি এই মাসজিদ, অর্থাৎ তাঁর মাসজিদ, আর ওটিতে আছে অনেক কল্যাণ\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "In a parallel version that Ibn Kathir relays, a note explains the last words: meaning the mosque of Quba'. Ibn Kathir himself reads the passage as speaking of Quba', and says there is no contradiction between the verse and the hadith about the Prophet's own mosque: if Quba' was founded on taqwa from its first day, the mosque of the Messenger of Allah ﷺ is so all the more. The Muyassar closes with the same thought, and Ma'arif al-Qur'an includes both mosques in the sense of the verse. This reflection chooses neither answer. The two sides differ over an address, and the praise is shared.",
+            "bn": "ইবন কাসীর একই ঘটনার আরেকটি বর্ণনা আনেন, সেখানে শেষ কথাটির ব্যাখ্যা দেওয়া আছে: অর্থাৎ কুবার মাসজিদ। ইবন কাসীর নিজে এ অংশকে কুবার প্রসঙ্গে পড়েন। তাঁর কথায়, আয়াত আর নবী ﷺ-এর নিজের মাসজিদ নিয়ে হাদীসটির মধ্যে কোনো বিরোধ নেই। কুবা যদি প্রথম দিন থেকেই তাকওয়ার উপর প্রতিষ্ঠিত হয়, তবে রাসূলুল্লাহ ﷺ-এর মাসজিদ তো আরও বেশি করে তা-ই। মুয়াসসারও শেষ করে একই কথায়, আর মাআরিফুল কুরআন দুই মাসজিদকেই আয়াতের অর্থের ভেতরে রাখে। এ লেখা কোনো জবাবকে বেছে নিচ্ছে না। দুই পক্ষের মতভেদ ঠিকানা নিয়ে, প্রশংসাটুকু দুই পক্ষেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water, and What Water Cannot Reach",
+          "bn": "পানি, আর পানি যেখানে পৌঁছায় না"
+        },
+        "p": [
+          {
+            "en": "Fihi rijalun yuhibbuna an yatatahharu: in it are men who love to purify themselves. Purify from what? At-Tabari takes it as their use of water for personal cleanliness, and among those he reports it from are ash-Sha'bi, 'Ata' and Ibn Zayd, who speak of people of Quba'. Al-Baghawi words it more widely: from minor and major ritual impurity and from filth.",
+            "bn": "ফীহি রিজালুই ইউহিব্বূনা আই ইয়াতাতাহহারূ: তার ভেতরে এমন মানুষ আছে, যারা পবিত্র হতে ভালোবাসে। কী থেকে পবিত্র? তাবারীর কাছে এ হলো ব্যক্তিগত পরিচ্ছন্নতায় তাদের পানি ব্যবহার। যাঁদের থেকে তিনি এ কথা আনেন তাঁদের মধ্যে আছেন শা'বী, আতা ও ইবন যাইদ, আর তাঁরা কুবার মানুষদের কথাই বলেন। বাগাভীর কথা আরও প্রশস্ত: ছোট ও বড় অপবিত্রতা থেকে এবং নাপাকি থেকে।"
+          },
+          {
+            "en": "Some hadith touch this clause. One from Abu Hurayra stands in Abu Dawud (44) and Ibn Majah (357) without a grading, and in at-Tirmidhi (3100), who calls it gharib, so it is only named. Ibn Majah (355) has another from Abu Ayyub, Jabir and Anas, also ungraded. There the Messenger of Allah ﷺ asks the Ansar about the purity Allah praised, and they name ablution for prayer, the bath when it is due, and cleaning with water.",
+            "bn": "কয়েকটি হাদীস এ কথাটির বিষয়ে আছে। আবূ হুরায়রা (রাঃ) থেকে একটি এনেছেন আবু দাউদ (৪৪) ও ইবন মাজাহ (৩৫৭), কোনো মান উল্লেখ না করে। তিরমিযীও (৩১০০) তা এনেছেন, আর একে গরীব বলেছেন, তাই এখানে শুধু উল্লেখ করা হলো। ইবন মাজাহতে (৩৫৫) আবূ আইয়ূব, জাবির ও আনাস (রাঃ) থেকে আরেকটি বর্ণনা আছে, সেটিরও মান বলা নেই। সেখানে রাসূলুল্লাহ ﷺ আনসারদের জিজ্ঞেস করেন, আল্লাহ যে পবিত্রতার প্রশংসা করেছেন তা কী। তাঁরা বলেন নামাযের জন্য ওযু, দরকার হলে গোসল, আর পানি দিয়ে পরিচ্ছন্ন হওয়া।"
+          },
+          {
+            "en": "Others look further in. In Ibn Kathir, Abu al-'Aliya says that purifying with water is good indeed, but these are people purified from sins, and al-A'mash speaks of repentance from sin and purification from shirk. As-Sa'di keeps both together: from sins, and from dirt, filth and ritual impurity. The Muyassar says they clean themselves with water just as they clean themselves by scruple and by asking forgiveness. Ma'arif al-Qur'an likewise counts sins and bad morals along with physical impurity.",
+            "bn": "অন্যরা তাকান আরও ভেতরে। ইবন কাসীরের উদ্ধৃতিতে আবুল আলিয়া বলেন, পানি দিয়ে পবিত্র হওয়া নিশ্চয়ই ভালো, কিন্তু এরা গুনাহ থেকে পবিত্র মানুষ। আ'মাশ বলেন গুনাহ থেকে তওবা আর শিরক থেকে পবিত্রতার কথা। সা'দী দুটিকেই একসঙ্গে রাখেন: গুনাহ থেকে, আবার ময়লা, নাপাকি ও অপবিত্রতা থেকেও। মুয়াসসার বলে, তারা পানি দিয়ে যেমন পবিত্র হয়, তেমনি পবিত্র হয় সতর্ক জীবন আর ইস্তিগফার দিয়ে। মাআরিফুল কুরআনও বাহ্যিক নাপাকির সঙ্গে গুনাহ ও মন্দ স্বভাবকে গোনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loved for What They Love",
+          "bn": "যা ভালোবাসে, তাতেই ভালোবাসা পায়"
+        },
+        "p": [
+          {
+            "en": "The verse does not say these men are pure. It says they love to be. As-Sa'di builds on that verb: whoever loves a thing is bound to strive for it, so they must have been eager to be clean of sins, dirt and impurity alike. Then love is answered with love: wa-llahu yuhibbu al-muttahhirin, and Allah loves those who purify themselves. At-Tabari records that the word is al-mutatahhirin with its ta' folded into the next letter. The fuller form stands in 2:222, beside those who keep turning back to Him.",
+            "bn": "আয়াতটি বলে না যে এই মানুষেরা পবিত্র। বলে, তারা পবিত্র হতে ভালোবাসে। সা'দী এই ক্রিয়াটি ধরেই এগোন: যে যা ভালোবাসে, তার জন্য সে চেষ্টা করবেই। কাজেই গুনাহ, ময়লা আর অপবিত্রতা, সবকিছু থেকে পরিচ্ছন্ন হতে তারা নিশ্চয়ই আগ্রহী ছিল। এরপর ভালোবাসার জবাব এল ভালোবাসায়: ওয়াল্লাহু ইউহিব্বুল মুত্তাহহিরীন, আর যারা নিজেদের পবিত্র রাখে আল্লাহ তাদের ভালোবাসেন। তাবারী জানান, শব্দটি আসলে আল-মুতাতাহহিরীন, তার তা হরফটি পরের হরফে মিশে গেছে। পূর্ণ রূপটি আছে ২:২২২ আয়াতে, বারবার তওবা করে ফেরা মানুষদের পাশে।"
+          },
+          {
+            "en": "Al-Qurtubi calls cleanliness a matter of human decency and a duty of the religion, and he brings here a saying of 'A'isha, which at-Tirmidhi (19) grades hasan sahih. She asked women to pass on to their husbands the habit of cleaning with water, because she was too shy to tell the men herself, and she gave the practice of the Messenger of Allah ﷺ as the reason. Her shyness shaped only the way she said it.",
+            "bn": "কুরতুবী পরিচ্ছন্নতাকে বলেন মানুষের ভদ্রতার অংশ এবং দ্বীনের দায়িত্ব। এখানে তিনি আয়েশা (রাঃ)-এর একটি কথা আনেন, তিরমিযী (১৯) যাকে হাসান সহীহ বলেছেন। তিনি নারীদের বলেছিলেন, পানি দিয়ে পরিচ্ছন্ন হওয়ার অভ্যাসটি তারা যেন স্বামীদের কাছে পৌঁছে দেয়, কারণ পুরুষদের নিজে বলতে তাঁর লজ্জা হতো। আর কারণ হিসেবে জানিয়েছিলেন রাসূলুল্লাহ ﷺ-এর আমলের কথা। লজ্জা শুধু ঠিক করে দিল কথাটা কীভাবে বলবেন।"
+          },
+          {
+            "en": "Ibn Kathir draws from the verse an encouragement to pray beside righteous people who complete their ablution and keep clear of filth. Ma'arif al-Qur'an adds that a mosque's merit rests on the sincerity with which it was made. The same thread runs on in 9:18, on who maintains Allah's mosques, in 24:36, on houses raised for His name, and in 9:109, on two foundations. For me it begins with the next prayer: an unhurried wudu, and one old sin put down with repentance.",
+            "bn": "ইবন কাসীর এ আয়াত থেকে উৎসাহ নেন এমন নেককার মানুষের পাশে নামায পড়ার, যাঁরা পূর্ণভাবে ওযু করেন আর নাপাকি থেকে দূরে থাকেন। মাআরিফুল কুরআন যোগ করে, মাসজিদের মর্যাদা নির্ভর করে কতটা ইখলাস দিয়ে তা গড়া হয়েছে তার উপর। একই সুতা এগিয়ে গেছে ৯:১৮ আয়াতে, আল্লাহর মাসজিদ কারা আবাদ রাখে, ২৪:৩৬ আয়াতে, তাঁর নামের জন্য উঁচু করা ঘর, আর ৯:১০৯ আয়াতে, দুই ভিত্তির তুলনা। আমার জন্য এর শুরু সামনের নামাযেই: তাড়াহুড়া ছাড়া ওযু, আর তওবা করে নামিয়ে রাখা একটি পুরোনো গুনাহ।"
+          }
+        ]
+      }
+    ]
+  },
   "9:109": {
     "sections": [
       {
