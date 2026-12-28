@@ -755,6 +755,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Whatever the Matter May Be",
+          "bn": "বিষয় যা-ই হোক"
+        },
+        "p": [
+          {
+            "en": "Wa ma ikhtalaftum fihi min shay'in fa-hukmuhu ila Allah: and whatever thing you differ over, its ruling belongs to Allah. The verse before, 42:9, said that Allah is the Protector, that He gives life to the dead, and that He has power over all things. Now the same Lord is named as the one to whom every dispute goes. The verse has two parts. The first tells people where a disagreement is settled. The second is a declaration of trust, spoken by someone who has accepted that answer.",
+            "bn": "ওয়া মাখতালাফতুম ফীহি মিন শাইইন ফাহুকমুহূ ইলাল্লাহ: তোমরা যে বিষয়েই মতভেদ করো, তার ফয়সালা আল্লাহর কাছে। ঠিক আগের আয়াত ৪২:৯ বলেছে, আল্লাহই অভিভাবক, তিনি মৃতকে জীবন দেন, সবকিছুর উপর তাঁর ক্ষমতা। এবার জানা গেল, প্রতিটি বিরোধও সেই রবের কাছেই যায়। আয়াতের দুটি অংশ। প্রথম অংশ মানুষকে জানায়, মতভেদের মীমাংসা কোথায়। দ্বিতীয় অংশ ভরসার ঘোষণা, আর তা এমন একজনের মুখে, যিনি এই জবাব মেনে নিয়েছেন।"
+          },
+          {
+            "en": "How much does whatever cover? Ibn Kathir puts no fence around it: whatever matters you differ over, he writes, and this is general, in all things. At-Tabari also leaves it open. He addresses the words to people at large, ayyuha n-nas, and explains the differing as something over which you dispute among yourselves. He names no subject, no party and no particular quarrel. On this reading a listener cannot set the verse aside as belonging to someone else's argument. If people can differ over it, the verse has already spoken about it.",
+            "bn": "'যে বিষয়েই' কথাটা কত দূর যায়? ইবন কাসীর কোনো সীমানা টানেন না। তিনি লেখেন, যে ব্যাপারেই তোমরা মতভেদ করো, আর এ কথা সব বিষয়ে সাধারণ। তাবারীও দরজা খোলা রাখেন। তাঁর ব্যাখ্যায় সম্বোধন সব মানুষের প্রতি, আইয়ুহান নাস, আর মতভেদ মানে যা নিয়ে তোমরা নিজেদের মধ্যে বিবাদ করো। কোনো বিষয়, কোনো পক্ষ বা বিশেষ কোনো ঝগড়ার নাম তিনি নেন না। এভাবে পড়লে শ্রোতা আয়াতটাকে অন্যের তর্কের ব্যাপার বলে সরিয়ে রাখতে পারে না। যা নিয়ে মানুষের মতভেদ হতে পারে, তা নিয়ে আয়াতের কথা আগেই বলা হয়ে গেছে।"
+          },
+          {
+            "en": "Other commentators draw the circle closer. Al-Baghawi explains the thing differed over as something from the matter of religion. Al-Muyassar, also addressing people in general, says the affairs of your religion. As-Sa'di speaks of the roots of your religion and its branches, and adds a condition: whatever you have not agreed upon. So the texts differ in width. The first two leave the word open to everything, and these three tie it to religion. This article keeps both, and in the texts read here none of these commentators argues against the other.",
+            "bn": "অন্য তাফসীরকারেরা বৃত্তটা ছোট করে আনেন। বাগাভীর ব্যাখ্যায় মতভেদের বিষয়টি দ্বীনের ব্যাপার। মুয়াসসারও মানুষকে সাধারণভাবে সম্বোধন করে, তবে বলে তোমাদের দ্বীনের বিষয়াদি। সা'দী বলেন দ্বীনের মূল ও শাখার কথা, সঙ্গে জুড়ে দেন এক শর্ত: যেসব বিষয়ে তোমরা একমত হওনি। কাজেই পরিধি নিয়ে ব্যাখ্যাগুলো এক নয়। প্রথম দুজন শব্দটিকে সবকিছুর জন্য খোলা রাখেন, এই তিনটি তাফসীর একে দ্বীনের সঙ্গে বাঁধে। এখানে দুটোই রাখা হলো। যে লেখাগুলো পড়া হয়েছে, তাতে কেউ কারও মত খণ্ডনও করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Allah, Not to You",
+          "bn": "ফয়সালা আল্লাহর, তোমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi hears a different conversation. For him the sentence relates what the Messenger of Allah ﷺ says to the believers, and the differing is with people outside their faith: whatever the disbelievers, from the People of the Book and the idolaters, oppose you in concerning religion, say to them that its ruling belongs to Allah, not to you. The closing words, la ilaykum, not to you, come from his explanation, and they carry his point. In an argument about religion, the other side does not hold the right to decide.",
+            "bn": "কুরতুবী এখানে অন্য এক কথোপকথন শোনেন। তাঁর মতে বাক্যটি মুমিনদের উদ্দেশে রাসূলুল্লাহ ﷺ-এর কথার বিবরণ, আর মতভেদটা ঈমানের বাইরের লোকদের সঙ্গে। আহলে কিতাব ও মুশরিকদের মধ্যে যারা কাফির, দ্বীনের যে ব্যাপারেই তারা তোমাদের বিরোধিতা করুক, তাদের বলো: এর ফয়সালা আল্লাহর কাছে, তোমাদের কাছে নয়। শেষের কথাটুকু, লা ইলাইকুম, তাঁর নিজের ব্যাখ্যা থেকে আসা, আর তাঁর আসল বক্তব্য সেখানেই। দ্বীন নিয়ে বিতর্কে রায় দেওয়ার অধিকার অপর পক্ষের হাতে নেই।"
+          },
+          {
+            "en": "He then says what that ruling is. Allah has ruled, he writes, that the religion is Islam and nothing else, and the matters of the revealed laws are received only from what Allah has made clear. So in his reading the sentence is no shrug, as if to say that nobody can know. It points to an answer already given. The believers are told what to reply, and the reply names Allah as judge. It does not name them.",
+            "bn": "ফয়সালাটা কী, তাও তিনি বলে দেন। তিনি লেখেন, আল্লাহ রায় দিয়েছেন যে দ্বীন হলো ইসলাম, অন্য কিছু নয়। আর শরীয়তের বিধিবিধান নিতে হয় কেবল আল্লাহর বর্ণনা থেকেই। কাজেই তাঁর ব্যাখ্যায় বাক্যটা 'কে জানে' বলে কাঁধ ঝাঁকানো নয়। এ কথা আগে থেকেই দেওয়া এক জবাবের দিকে নিয়ে যায়। মুমিনদের শেখানো হলো কী উত্তর দিতে হবে, আর সেই উত্তরে বিচারক হিসেবে আছে আল্লাহর নাম। তাদের নিজেদের নাম নেই।"
+          },
+          {
+            "en": "Who, then, is the you of this verse? In at-Tabari and al-Muyassar it is people at large. As-Sa'di goes on to speak of what the community agrees upon, so his you are people who share one faith and still differ inside it. In al-Qurtubi it is the believers, facing those who reject what they hold. These are different settings, and they are left side by side here. What they share is a direction: in each, the ruling is moved out of the disputants' hands and given to Allah.",
+            "bn": "তাহলে আয়াতের 'তোমরা' কারা? তাবারী ও মুয়াসসারে সব মানুষ। সা'দী এরপর উম্মতের একমত হওয়ার কথা তোলেন, তাই তাঁর 'তোমরা' হলো একই ঈমানের মানুষ, যাদের ভেতরেও মতভেদ থেকে যায়। কুরতুবীতে তারা মুমিন, সামনে এমন লোক যারা তাদের বিশ্বাস মানে না। প্রেক্ষাপটগুলো আলাদা, এখানে সেগুলো পাশাপাশিই রাখা হলো। মিল আছে দিকটাতে। প্রতিটি ব্যাখ্যায় ফয়সালা বিবাদীদের হাত থেকে সরে গিয়ে আল্লাহর কাছে পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Back to Book and Sunnah",
+          "bn": "কিতাব ও সুন্নাহর কাছে ফেরা"
+        },
+        "p": [
+          {
+            "en": "How does Allah rule in what people differ over? At-Tabari's answer is short: it is Allah who judges between you and gives the deciding judgement in it. He supports this from Mujahid, whose comment reached him through two chains with slightly different wording. The wording is either so He judges in it, or so Allah judges in it. At-Tabari records both and says which transmitter had which. The difference is a pronoun in place of a name, and the meaning stands the same either way.",
+            "bn": "মানুষের মতভেদে আল্লাহ ফয়সালা দেন কীভাবে? তাবারীর জবাব ছোট: আল্লাহই তোমাদের মধ্যে বিচার করেন, আর এ বিষয়ে চূড়ান্ত রায় দেন। এর সমর্থনে তিনি মুজাহিদের কথা আনেন। কথাটি তাঁর কাছে পৌঁছেছে দুই সূত্রে, শব্দে সামান্য তফাত নিয়ে। এক সূত্রে আছে: তিনিই এতে ফয়সালা দেন। অন্যটিতে: আল্লাহই এতে ফয়সালা দেন। কোন বর্ণনাকারী কোনটি বলেছেন, তাবারী তাও লিখে রাখেন। তফাত শুধু নামের জায়গায় সর্বনাম, অর্থ দুদিকেই এক।"
+          },
+          {
+            "en": "Ibn Kathir says by what means. Allah is the judge in it by His Book and the Sunnah of His Prophet ﷺ, and he compares the verse to 4:59: if you dispute over anything, refer it to Allah and the Messenger. Al-Muyassar says the ruling goes back to Allah, in His Book and the Sunnah of His Messenger ﷺ. As-Sa'di names the same two and draws the line firmly: what the two of them rule is the truth, and whatever goes against that is false.",
+            "bn": "কিসের মাধ্যমে, তা বলেন ইবন কাসীর। আল্লাহ এতে বিচারক তাঁর কিতাব ও তাঁর নবী ﷺ-এর সুন্নাহ দিয়ে। আয়াতটিকে তিনি ৪:৫৯-এর সঙ্গে মেলান: কোনো বিষয়ে তোমাদের বিবাদ হলে তা আল্লাহ ও রাসূলের দিকে ফিরিয়ে দাও। মুয়াসসার বলে, ফয়সালা ফিরে যায় আল্লাহর কাছে, তাঁর কিতাবে ও তাঁর রাসূল ﷺ-এর সুন্নাহতে। সা'দীও এই দুটির নাম নেন, আর রেখাটা টানেন শক্ত করে: এ দুটি যে ফয়সালা দেয় তা-ই হক, যা এর বিপরীত তা বাতিল।"
+          },
+          {
+            "en": "As-Sa'di also infers from the wording that the community's agreement is a decisive proof, since only what is differed over is sent back; the reflection on 4:115 tells how scholars have discussed that question. For a person in the middle of a dispute, the verse gives something to do. The question is no longer who is winning, but what has been revealed about this. Both sides stand before the same two sources, and either may find that the mistake was theirs. That last step is this article's own reflection.",
+            "bn": "ফেরাতে বলা হয়েছে শুধু মতভেদের বিষয়, আয়াতের এই শব্দ থেকে সা'দী এও বোঝেন যে উম্মতের ঐকমত্য অকাট্য দলিল; এ প্রশ্নে আলিমদের আলোচনা আছে ৪:১১৫ আয়াতের চিন্তায়। বিবাদের মাঝখানে দাঁড়ানো মানুষকে আয়াত একটা কাজ দেয়। কে জিতছে, প্রশ্নটা আর সেখানে থাকে না। প্রশ্ন হয়, এ বিষয়ে কী নাযিল হয়েছে। দুই পক্ষই একই দুই উৎসের সামনে দাঁড়ায়, আর ভুলটা যে নিজেরই, তা যে কেউ আবিষ্কার করতে পারে। শেষের কথাটুকু এই লেখার নিজস্ব ভাবনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verdict That Ends Doubt",
+          "bn": "যে রায়ে সন্দেহ থাকে না"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi looks further ahead. Its ruling belongs to Allah means, in his words, that He decides it and judges it on the Day of Resurrection, with the separation that removes doubt. A dispute here can be answered and still leave people unconvinced; the judgement he describes leaves nothing of that kind behind. He reads the next words in the same light: that is Allah, who judges between those who differ, and He is my Lord, on whom I have relied and to whom I turn back.",
+            "bn": "বাগাভীর চোখ আরও সামনে। তাঁর ভাষায়, ফয়সালা আল্লাহর কাছে মানে তিনি কিয়ামতের দিন এর মীমাংসা করবেন, রায় দেবেন এমন চূড়ান্তভাবে যা সন্দেহ দূর করে দেয়। দুনিয়ায় বিরোধের জবাব মিললেও মানুষের মনে খটকা থেকে যেতে পারে। তিনি যে বিচারের কথা বলছেন, তাতে তেমন কিছুই আর বাকি থাকে না। পরের কথাগুলোও তিনি এই আলোতেই পড়েন: মতভেদকারীদের মধ্যে যিনি বিচার করেন সেই আল্লাহই আমার রব, তাঁর উপরই ভরসা করেছি, তাঁর দিকেই ফিরি।"
+          },
+          {
+            "en": "22:69 says openly what al-Baghawi says here: Allah will judge between you on the Day of Resurrection over what you used to differ in. The link is this article's. So one explanation tells a person where to look now, in the Book and the Sunnah, and the other tells when every case is finally closed. The commentators read here do not weigh one against the other, and no choice is made. A listener can take something from each: go to what Allah has revealed while there is time, and be patient with what stays unsettled between people.",
+            "bn": "বাগাভী এখানে যা বলেন, ২২:৬৯ তা খোলাখুলি বলে: তোমরা যা নিয়ে মতভেদ করতে, কিয়ামতের দিন আল্লাহ সে বিষয়ে তোমাদের মধ্যে ফয়সালা করবেন। এই যোগসূত্র এ লেখার নিজের। তাহলে এক ব্যাখ্যা জানায় এখন কোথায় তাকাতে হবে, কিতাব ও সুন্নাহতে। আরেকটি জানায় সব মামলা শেষ পর্যন্ত কবে মিটবে। এখানে পড়া তাফসীরগুলো একটিকে অন্যটির বিপরীতে ওজন করেনি, এখানেও কোনোটা বেছে নেওয়া হলো না। শ্রোতা দুটো থেকেই কিছু নিতে পারেন। সময় থাকতে আল্লাহর নাযিল করা কথার কাছে যান, আর মানুষের মধ্যে যা অমীমাংসিত থেকে যায় তাতে সবর করুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lord, and Therefore Judge",
+          "bn": "যিনি রব, তিনিই বিচারক"
+        },
+        "p": [
+          {
+            "en": "Why should the ruling be His? As-Sa'di finds the reason in the very next words, that is Allah, my Lord. Just as He is the Lord, the Creator, the Provider, the Manager of all affairs, he writes, so He is the judge between His servants, by His law, in all their affairs. Ibn Kathir's gloss is brief: the judge in everything. Whoever says that Allah made him and feeds him has, on as-Sa'di's reasoning, already said something about who decides for him.",
+            "bn": "ফয়সালা তাঁরই হবে কেন? সা'দী কারণ খুঁজে পান ঠিক পরের কথায়: তিনিই আল্লাহ, আমার রব। তিনি লেখেন, আল্লাহ যেমন রব, স্রষ্টা, রিযিকদাতা, সব কাজের পরিচালক, তেমনি বান্দাদের সব ব্যাপারে নিজের শরীয়ত দিয়ে তিনিই তাদের বিচারক। ইবন কাসীরের ব্যাখ্যা সংক্ষিপ্ত: সবকিছুতে বিচারক। যে বলে আল্লাহ তাকে বানিয়েছেন, আল্লাহই তাকে খাওয়ান, সা'দীর যুক্তিতে তার হয়ে ফয়সালা কে করবেন, সে কথাও সে বলে ফেলেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the reason as sovereignty, which belongs to Allah only, and cites 6:57: the decision belongs to none but Allah. It then asks how this fits the verses that command obedience to the Messenger ﷺ and to those in authority, and sees no conflict. An order that came by revelation, or rests on clear texts of the Qur'an and Sunnah, is plainly Allah's, it says; what qualified scholars infer from those texts is also His, in a way. It counts the fatwa an ordinary person follows as part of the religious law. That is its explanation, reported as its own; no ruling is added here.",
+            "bn": "মাআরিফুল কুরআন কারণ হিসেবে বলে সার্বভৌমত্বের কথা, যা কেবল আল্লাহর। সঙ্গে আনে ৬:৫৭: ফয়সালা আল্লাহ ছাড়া কারও নয়। তারপর প্রশ্ন ওঠে, রাসূল ﷺ ও কর্তৃত্বশীলদের মানার আদেশ যেসব আয়াতে, সেগুলোর সঙ্গে এর মিল কোথায়? তাফসীরটি কোনো বিরোধ দেখে না। তাদের কথায়, যে আদেশ ওহীর মাধ্যমে এসেছে, কিংবা কুরআন ও সুন্নাহর স্পষ্ট বক্তব্যের উপর দাঁড়িয়ে আছে, তা যে আল্লাহর আদেশ তা পরিষ্কার। যোগ্য আলিমরা সেই বক্তব্য থেকে যা বের করেন, তাও এক অর্থে তাঁরই আদেশ। সাধারণ মানুষ যে ফতোয়া মেনে চলে, সেটাকেও শরীয়তের অংশ ধরে। ব্যাখ্যাটি তাদের, তাদের নামেই বলা হলো। এখানে কোনো বিধান যোগ করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Unspoken 'Say'",
+          "bn": "উহ্য একটি 'বলুন'"
+        },
+        "p": [
+          {
+            "en": "Dhalikumu Allahu rabbi: that is Allah, my Lord. A moment ago the verse was speaking to people about their differing; now a single voice says my. Whose is it? At-Tabari takes the words as something the Prophet ﷺ is told to say to those who associate others with Allah. Al-Qurtubi says that something is left unspoken here, and he fills it in: say to them, O Muhammad. The word say does not stand in the verse. Both commentators supply it, and both place the sentence on his tongue.",
+            "bn": "যালিকুমুল্লাহু রব্বী: তিনিই আল্লাহ, আমার রব। একটু আগেও আয়াত মানুষের সঙ্গে তাদের মতভেদ নিয়ে কথা বলছিল। হঠাৎ একজনের কণ্ঠে শোনা গেল 'আমার'। কণ্ঠটা কার? তাবারীর মতে, যারা আল্লাহর সঙ্গে শরীক করে তাদের এ কথা বলতে নবী ﷺ-কে আদেশ দেওয়া হয়েছে। কুরতুবী বলেন, এখানে একটা কথা উহ্য আছে, আর তিনি তা পূরণ করেন এভাবে: হে মুহাম্মাদ, তাদের বলুন। আয়াতে 'বলুন' শব্দটি নেই। দুই তাফসীরকারই তা যোগ করে বুঝেছেন, আর দুজনেই বাক্যটি রেখেছেন তাঁর মুখে।"
+          },
+          {
+            "en": "That points back to what has just been said of Him. At-Tabari: He whose attributes these are is my Lord, not the gods you call upon besides Him, which have no power over anything. Al-Qurtubi: Allah, who gives life to the dead and judges between those who differ, He is my Lord. So he gathers 42:9 and the opening of this verse into a single description. Al-Muyassar widens the last word: my Lord and your Lord. The sentence then runs on into 42:11, where the reflection on that verse takes it up.",
+            "bn": "'তিনিই' বলতে বোঝানো হচ্ছে তাঁকে, যাঁর পরিচয় এইমাত্র দেওয়া হলো। তাবারী বলেন, এসব গুণ যাঁর, তিনিই আমার রব; তোমরা তাঁকে ছেড়ে যে উপাস্যদের ডাকো তারা নয়, তাদের কোনো কিছুর ক্ষমতা নেই। কুরতুবী বলেন, যে আল্লাহ মৃতকে জীবন দেন আর মতভেদকারীদের মধ্যে বিচার করেন, তিনিই আমার রব। এভাবে ৪২:৯ আর এই আয়াতের শুরুটা তিনি এক পরিচয়ে গেঁথে দেন। মুয়াসসার শেষ শব্দটিকে আরও বড় করে: আমার রব ও তোমাদের রব। বাক্যটি এরপর গড়িয়ে যায় ৪২:১১ আয়াতে, সেখানকার চিন্তায় তার আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Relied On, Returned To",
+          "bn": "ভরসা তাঁর উপর, ফেরাও তাঁর দিকে"
+        },
+        "p": [
+          {
+            "en": "'Alayhi tawakkaltu: upon Him I have relied. At-Tabari spreads the phrase over a whole life: on Him I have relied in my affairs, to Him I have handed over my means, and in Him I have put my confidence. Al-Qurtubi gives a single word for it, I have depended. As-Sa'di places the reliance in the heart and says what it is for: to bring what benefits and to keep off what harms, while being sure that Allah will help with it. Al-Muyassar adds the limit, on Him alone.",
+            "bn": "আলাইহি তাওয়াক্কালতু: তাঁর উপরই ভরসা করেছি। তাবারী কথাটা গোটা জীবনের উপর ছড়িয়ে দেন: আমার সব কাজে তাঁর উপর ভরসা করেছি, আমার উপায়-উপকরণ তাঁর হাতে সঁপে দিয়েছি, আস্থা রেখেছি তাঁরই উপর। কুরতুবী এক শব্দে বলেন, নির্ভর করেছি। সা'দীর কাছে এই ভরসার জায়গা অন্তর। কিসের জন্য, তাও তিনি বলেন: যা উপকারী তা পেতে, যা ক্ষতিকর তা ঠেকাতে, আর আল্লাহ এতে সাহায্য করবেন এই আস্থা নিয়ে। মুয়াসসার সীমাটা টেনে দেয়: একমাত্র তাঁরই উপর।"
+          },
+          {
+            "en": "Wa ilayhi unib: and to Him I turn back. Al-Qurtubi explains it as I return, and Ibn Kathir as I return in all matters. At-Tabari hears two things in it: I return to Him in my affairs, and I repent of my sins. As-Sa'di describes the whole person turning, with heart and body, towards Him and towards obeying and worshipping Him. Heard after a dispute, at-Tabari's second meaning is worth keeping. Someone may be right about the question and still have words to repent of.",
+            "bn": "ওয়া ইলাইহি উনীব: আর তাঁর দিকেই ফিরি। কুরতুবীর ব্যাখ্যা, আমি ফিরে যাই। ইবন কাসীরের ব্যাখ্যা, সব ব্যাপারে ফিরে যাই। তাবারী এতে দুটি কথা শোনেন: আমার সব কাজে তাঁর কাছে ফিরি, আর আমার গুনাহ থেকে তওবা করি। সা'দী আঁকেন পুরো মানুষটার ফেরার ছবি, অন্তর ও শরীর দুটো নিয়েই, আল্লাহর দিকে, তাঁর আনুগত্য ও ইবাদতের দিকে। বিবাদের পরে শুনলে তাবারীর দ্বিতীয় অর্থটা মনে রাখার মতো। আসল প্রশ্নে কেউ সঠিক হতে পারে, তবু তার মুখের কিছু কথার জন্য তওবা বাকি থাকতে পারে।"
+          },
+          {
+            "en": "As-Sa'di calls these two foundations and says that Allah often mentions them in His Book. Through both together a servant becomes complete, and by missing both, or either, that completeness is lost. He cites 1:5, You alone we worship and You alone we ask for help, and the words worship Him and rely on Him, which stand in 11:123. Shu'ayb (AS) closes his answer to his people with the same two phrases in 11:88, and the reflection on that verse tells how they were understood there.",
+            "bn": "সা'দী এ দুটিকে বলেন দুই মূলভিত্তি, আল্লাহ তাঁর কিতাবে যেগুলোর কথা বারবার বলেন। দুটো একসঙ্গে থাকলে বান্দা পূর্ণতা পায়। দুটোই হারালে, কিংবা একটি হারালেও, সেই পূর্ণতা হাতছাড়া হয়। তিনি আনেন ১:৫, আমরা কেবল আপনারই ইবাদত করি, কেবল আপনারই সাহায্য চাই। আরও আনেন 'তাঁর ইবাদত করো, তাঁর উপর ভরসা করো', যা আছে ১১:১২৩ আয়াতে। শুআইব (আঃ) নিজের জাতিকে দেওয়া জবাব শেষ করেছিলেন ঠিক এই দুই কথায়, ১১:৮৮ আয়াতে। সেখানে এর অর্থ কীভাবে বোঝা হয়েছে, তা ওই আয়াতের চিন্তায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Licence to Brand Opponents",
+          "bn": "প্রতিপক্ষকে দাগানোর অনুমতি নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse sends a dispute to Allah; it does not hand His authority to whoever quotes it first. It gives no one leave to brand an opponent, or to call a personal opinion the ruling of Allah. Where the commentators speak of idolaters and of those who opposed the believers, they describe the people that call was addressed to, and the verse licenses nothing against any living person or community. To say its ruling belongs to Allah is to step down from the bench, and that includes me.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত বিরোধকে আল্লাহর কাছে পাঠায়। যে আগে আয়াতটা শোনাতে পারল, আল্লাহর কর্তৃত্ব তার হাতে তুলে দেয় না। প্রতিপক্ষের গায়ে তকমা সেঁটে দেওয়ার, কিংবা নিজের মতকে আল্লাহর ফয়সালা বলে চালানোর অনুমতি এখানে কারও নেই। তাফসীরকারেরা যেখানে মুশরিকদের কথা বা মুমিনদের বিরোধীদের কথা বলেন, সেখানে তাঁরা সেই আহ্বান যাদের প্রতি ছিল তাদের বর্ণনা দেন। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। ফয়সালা আল্লাহর, এ কথা বলা মানে বিচারকের আসন থেকে নেমে আসা, আর সেই নামার দলে আমিও আছি।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse or reports an occasion for its revelation, so none is given. Its own order is lesson enough: first the dispute, then the ruling, then trust and return. When the next disagreement comes, ask what Allah and His Messenger ﷺ have said about it, and ask someone who knows if you do not. Say what you have learnt, gently. Then leave the rest with Him, on whom you rely, and turn back to Him yourself.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে হাদীস জুড়ে দেয়নি, নাযিলের কোনো বিশেষ উপলক্ষও জানায়নি। তাই এখানেও তা দেওয়া হলো না। আয়াতের নিজের বিন্যাসই যথেষ্ট শিক্ষা: আগে বিরোধ, তারপর ফয়সালা, তারপর ভরসা ও ফেরা। সামনে আবার যখন মতভেদ হবে, খোঁজ নিন আল্লাহ ও তাঁর রাসূল ﷺ এ বিষয়ে কী বলেছেন। নিজে না জানলে যিনি জানেন তাঁকে জিজ্ঞেস করুন। যা জানলেন, নরম গলায় বলুন। বাকিটা ছেড়ে দিন তাঁর হাতে, যাঁর উপর আপনার ভরসা, আর নিজেও তাঁর দিকেই ফিরুন।"
+          }
+        ]
+      }
+    ]
+  },
   "42:11": {
     "sections": [
       {

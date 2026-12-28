@@ -69163,6 +69163,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live so that your truth can bear being asked about: deliver what you were trusted with, keep your word to Allah, and let your heart stand behind your tongue.",
     "lessonBn": "এমনভাবে বাঁচুন, যেন আপনার সত্যবাদিতা জিজ্ঞাসার মুখে টিকে যায়: আমানত পৌঁছে দিন, আল্লাহকে দেওয়া কথা রাখুন, আর মুখের কথার পেছনে অন্তরকেও রাখুন।"
+  },
+  "42:10": {
+    "reflectionEn": "Some disagreements follow us home. We replay them, sharpen our lines, and quietly appoint ourselves the judge. This verse takes that seat away from all of us. Whatever you differ over, it says, its ruling belongs to Allah. Not to the louder voice, not to the longer memory, not to whoever had the last word. Then, instead of another argument, it teaches a declaration: that is Allah, my Lord; on Him I have relied, and to Him I turn back. Whoever says this still cares about the truth, looks for it where Allah has placed it, and can bear to be corrected. When I next disagree with someone, will I be seeking His ruling, or only my own victory?",
+    "reflectionBn": "কিছু তর্ক আমাদের পিছু পিছু ঘরে ঢোকে। মনে মনে সেগুলো আবার চালাই, নিজের কথাগুলো আরও ধারালো করি, আর চুপচাপ নিজেকেই বিচারকের আসনে বসিয়ে দিই। এই আয়াত আমাদের সবাইকে সেই আসন থেকে নামিয়ে দেয়। যা নিয়েই তোমাদের মতভেদ হোক, তার ফয়সালা আল্লাহর। যার গলা চড়া তার নয়, যার সব মনে থাকে তার নয়, শেষ কথাটা যে বলেছে তারও নয়। এরপর আয়াত নতুন কোনো যুক্তি শেখায় না, শেখায় এক ঘোষণা: তিনিই আল্লাহ, আমার রব; তাঁর উপরই ভরসা করেছি, তাঁর দিকেই ফিরি। এ কথা যে বলে, সত্যের প্রতি তার টান কমে না। আল্লাহ সত্যকে যেখানে রেখেছেন সে সেখানেই খোঁজে, আর নিজের ভুল ধরা পড়লে তা মেনে নিতে পারে। এরপর যখন কারও সঙ্গে আমার মতভেদ হবে, আমি কি আল্লাহর ফয়সালা খুঁজব, নাকি শুধু নিজের জিত?",
+    "pointsEn": [
+      "Which disagreement am I still arguing in my head, and have I ever honestly asked what Allah has revealed about it?",
+      "When I say this is what Islam says, how often do I mean this is what I think?",
+      "If the ruling went against me, would I accept it as quickly as I expect the other person to?",
+      "Which unsettled matter between me and someone else can I leave with Allah today, without giving up on what is right?",
+      "What would change in my tone if I remembered that both of us are standing before the same Judge?"
+    ],
+    "pointsBn": [
+      "কোন মতভেদটা নিয়ে আমি এখনো মনে মনে তর্ক করে যাচ্ছি? এ বিষয়ে আল্লাহ কী নাযিল করেছেন, তা কি কখনো সৎভাবে জানতে চেয়েছি?",
+      "'ইসলাম এটাই বলে' কথাটা যখন বলি, কতবার আসলে বোঝাই 'আমার মত এটাই'?",
+      "ফয়সালা যদি আমার বিপক্ষে যায়, আমি কি তত তাড়াতাড়ি মেনে নেব, যত তাড়াতাড়ি অন্যের কাছে আশা করি?",
+      "কারও সঙ্গে আমার কোন অমীমাংসিত বিষয়টা আজ আল্লাহর হাতে ছেড়ে দিতে পারি, ন্যায়ের দাবি না ছেড়েই?",
+      "আমরা দুজনেই একই বিচারকের সামনে দাঁড়িয়ে আছি, এ কথা মনে থাকলে আমার কথার সুর কতটা বদলাত?"
+    ],
+    "lessonEn": "Take your disagreements back to what Allah has ruled, never pass off your own opinion as His verdict, and rely on Him and return to Him while you seek the truth.",
+    "lessonBn": "মতভেদ হলে আল্লাহর ফয়সালার কাছে ফিরে যান, নিজের মতকে কখনো তাঁর রায় বলে চালাবেন না, আর সত্য খুঁজতে খুঁজতে তাঁর উপরই ভরসা রাখুন, তাঁর দিকেই ফিরুন।"
   }
 };
 
