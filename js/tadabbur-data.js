@@ -69663,6 +69663,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give your calling and your worship to Allah alone while you still can, because whatever is called on besides Him will be missing at the hour it is needed most.",
     "lessonBn": "সময় থাকতেই আপনার ডাক আর ইবাদত শুধু আল্লাহর জন্য রাখুন। তাঁকে ছেড়ে যাকেই ডাকা হোক, সবচেয়ে দরকারের মুহূর্তে তাকে পাওয়া যাবে না।"
+  },
+  "68:20-21": {
+    "reflectionEn": "By morning the garden is finished. One word tells what became of it, and that word has been heard as a night with no light in it, as black ash, as a field after the reapers have gone. Its owners know nothing of this. They wake and call to one another: it is time. Nothing in the call tells them that what they are rising for is no longer there. Many of my mornings begin the same way, with a list in my head and no idea what the night has changed. Let me still plan, and still wake others for good work, but with 'if Allah wills' on my tongue. And when the lost garden is someone else's, let me bring help and not a verdict.",
+    "reflectionBn": "সকাল হতে হতে বাগানটা শেষ। তার কী হাল হয়েছে, আয়াত তা জানায় একটিমাত্র শব্দে। সেই শব্দে কেউ শুনেছেন আলোহীন রাত, কেউ কালো ছাই, কেউ ফসল কেটে নেওয়া শূন্য মাঠ। মালিকেরা এর কিছুই জানে না। ঘুম ভাঙতেই তারা একে অপরকে ডাকছে: সময় হয়ে গেছে। যার জন্য এই ওঠা, তা যে আর নেই, ডাকের মধ্যে তার কোনো আভাস নেই। আমার অনেক সকালও এভাবেই শুরু হয়। মাথায় কাজের তালিকা, অথচ রাত কী বদলে দিয়ে গেছে তার খবর নেই। পরিকল্পনা আমি করব, ভালো কাজের জন্য অন্যকেও জাগাব, তবে মুখে থাকবে ‘ইনশাআল্লাহ’। আর হারানো বাগানটা যদি অন্য কারও হয়, আমি যেন রায় নয়, সাহায্য নিয়ে তার কাছে যাই।",
+    "pointsEn": [
+      "What am I counting on today that I have not actually checked is still there?",
+      "When I wake others for a plan of mine, is it a plan I would be glad for Allah to see from start to finish?",
+      "Which of my plans for this week have I made without once saying, or meaning, 'if Allah wills'?",
+      "If one thing I rely on were gone by tomorrow morning, what would I still have to stand on?",
+      "When I hear of someone's loss, is my first thought how to help, or why it happened to them?"
+    ],
+    "pointsBn": [
+      "আজ আমি কোন জিনিসের উপর ভরসা করে আছি, অথচ তা এখনো আছে কি না খোঁজ নিয়ে দেখিনি?",
+      "নিজের কোনো পরিকল্পনার জন্য যখন অন্যকে জাগাই, সেটা কি এমন কাজ, যার শুরু থেকে শেষ আল্লাহ দেখছেন ভেবে আমি খুশি থাকতে পারি?",
+      "এ সপ্তাহের কোন পরিকল্পনায় আমি একবারও মন থেকে ‘ইনশাআল্লাহ’ বলিনি?",
+      "যার উপর আমি নির্ভর করি, এমন কিছু যদি কাল সকালে না থাকে, আমার দাঁড়ানোর মতো আর কী বাকি থাকবে?",
+      "কারও ক্ষতির খবর শুনলে আমার মনে আগে কী আসে, কীভাবে পাশে দাঁড়াব, নাকি কেন তার এমন হলো?"
+    ],
+    "lessonEn": "Make your plans and call others to good work, but remember that you have not seen what the night has changed; leave the morning with Allah, and never read another's loss as a verdict.",
+    "lessonBn": "পরিকল্পনা করুন, ভালো কাজে অন্যকেও ডাকুন, তবে মনে রাখুন রাত কী বদলে দিয়েছে তা আপনি দেখেননি। সকালটা আল্লাহর হাতে ছেড়ে দিন, আর অন্যের ক্ষতিকে কখনো রায় হিসেবে পড়বেন না।"
   }
 };
 

@@ -1643,6 +1643,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "68:20-21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words, Then Two More",
+          "bn": "দুই শব্দ, তারপর আরও দুই"
+        },
+        "p": [
+          {
+            "en": "Fa-asbahat kas-sarim: so by morning it was like as-sarim. Fa-tanadaw musbihin: so they called to one another as morning came. Each verse is two Arabic words, and each opens with fa, so. The first finishes what 68:19 began, when something from your Lord went round the garden while its owners slept. The second turns to the owners as they wake. Everything in 68:20 hangs on a single word of comparison, and the commentators do not agree on what that word means.",
+            "bn": "ফাআসবাহাত কাসসারীম: ফলে সকাল হতে হতে তা হয়ে গেল আস-সারীমের মতো। ফাতানাদাও মুসবিহীন: তারপর সকাল হতেই তারা একে অপরকে ডাকল। দুটি আয়াতেই আছে দুটি করে আরবি শব্দ, আর দুটিই শুরু হয়েছে ‘ফা’ দিয়ে, অর্থাৎ ফলে বা তারপর। ৬৮:১৯ আয়াতে মালিকেরা ঘুমিয়ে থাকতেই আপনার রবের পক্ষ থেকে কিছু একটা বাগান ঘিরে ঘুরে গিয়েছিল। প্রথম আয়াতটি সেই কথা শেষ করে। দ্বিতীয়টি ফেরে সদ্য জেগে ওঠা মালিকদের দিকে। ৬৮:২০ আয়াতের সবটুকু ঝুলে আছে তুলনার একটি শব্দের উপর, আর সেই শব্দের অর্থ নিয়ে তাফসীরকারেরা একমত নন।"
+          },
+          {
+            "en": "Read together, the verses place two things in one morning. The garden's verb is asbahat, it became, from the same root as musbihin, at morning, the word used of the owners; the reflection on 18:42 gives al-Qurtubi's remark on that verb. The garden meets the day in one state and its owners in another, and neither verse says that they have seen it. That waits until 68:26. The pairing is our own observation from the wording.",
+            "bn": "আয়াত দুটি একসঙ্গে পড়লে একই সকালে দুটি দৃশ্য পাশাপাশি দাঁড়ায়। বাগানের বেলায় ক্রিয়াটি আসবাহাত, হয়ে গেল। মালিকদের বেলায় শব্দটি মুসবিহীন, সকালবেলায়। দুটি শব্দের মূল এক। এই ক্রিয়া নিয়ে কুরতুবীর মন্তব্য আছে ১৮:৪২ আয়াতের আলোচনায়। বাগান দিনের মুখ দেখল এক অবস্থায়, আর মালিকেরা আরেক অবস্থায়। তারা যে বাগানটা দেখেছে, এমন কথা দুই আয়াতের কোনোটিতেই নেই। সে কথা আসবে ৬৮:২৬ আয়াতে। শব্দ দুটিকে এভাবে মিলিয়ে দেখা আমাদের নিজেদের পর্যবেক্ষণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Black as an Unlifted Night",
+          "bn": "না-কাটা রাতের মতো কালো"
+        },
+        "p": [
+          {
+            "en": "The reading that comes up most often in the commentaries read here is night. Al-Qurtubi gives it from Ibn Abbas (RA), al-Farra' and others: like the dark night, meaning that the garden burnt and became like the black night. Ibn Kathir's Arabic relays it from Ibn Abbas (RA) too. As-Sa'di gives it as his only gloss and al-Baghawi as his first, in both cases without naming a source, and the Muyassar, which treats 68:19 and 68:20 together, says the garden was left burnt and black like the dark night.",
+            "bn": "এখানে পড়া তাফসীরগুলোতে যে অর্থটি সবচেয়ে বেশি আসে, তা হলো রাত। কুরতুবী এটি আনেন ইবন আব্বাস (রাঃ), ফাররা ও অন্যদের থেকে: অন্ধকার রাতের মতো, অর্থাৎ বাগান পুড়ে কালো রাতের মতো হয়ে গেল। ইবন কাসীরের আরবি তাফসীরেও অর্থটি ইবন আব্বাস (রাঃ) থেকে এসেছে। সা'দী এই একটি ব্যাখ্যাই দেন, আর বাগাভী এটি দেন সবার আগে। দুজনের কেউই এখানে কারও নাম নেন না। মুয়াসসার ৬৮:১৯ ও ৬৮:২০ একসঙ্গে ব্যাখ্যা করে বলে, বাগানটি পুড়ে অন্ধকার রাতের মতো কালো হয়ে রইল।"
+          },
+          {
+            "en": "At-Tabari reports some who said the word means the black night, and some who said that the garden became burnt, as black as a night of unbroken darkness. He carries a report in which Ibn Abbas (RA) says simply that as-sarim is the night. He then quotes verse from Abu 'Amr ibn al-'Ala'. In the first, a woman comes early with her reproaches while as-sarim has not yet lifted. In the second a pitch-dark night drags on, and whenever the speaker says it has cleared, clouds run in from every side.",
+            "bn": "তাবারী জানান, কেউ বলেছেন শব্দটির অর্থ কালো রাত। আর কেউ বলেছেন, বাগানটি পুড়ে নিশ্ছিদ্র অন্ধকার রাতের মতো কালো হয়ে গেল। তাঁর আনা এক বর্ণনায় ইবন আব্বাস (রাঃ) সোজা কথায় বলেন, আস-সারীম মানে রাত। এরপর তিনি আবু আমর ইবনুল আলা থেকে কয়েক চরণ কবিতা তোলেন। এক জায়গায় এক নারী ভোর না হতেই তিরস্কার নিয়ে হাজির, অথচ ‘সারীম’ তখনো কাটেনি। আরেক জায়গায় ঘুটঘুটে কালো রাত ফুরাতেই চায় না। কবি যতবার বলেন এবার পরিষ্কার হলো, ততবার চারদিক থেকে মেঘ ছুটে আসে।"
+          },
+          {
+            "en": "As-Sa'di adds what the darkness stood for: the trees and the fruit were gone. That keeps the comparison from being about colour alone. At night the eye loses the differences that make a garden, leaf from branch and ripe from unripe. This garden, on his reading, had lost them in fact. The thought about the eye is ours; the loss is his.",
+            "bn": "এই অন্ধকারের মানে কী, সা'দী তা যোগ করেন: গাছপালা আর ফল সব শেষ হয়ে গিয়েছিল। ফলে তুলনাটা আর শুধু রঙের থাকে না। বাগানকে বাগান বলে চেনায় যেসব তফাত, ডাল থেকে পাতার, কাঁচা থেকে পাকার, রাতে চোখ সেগুলো হারিয়ে ফেলে। সা'দীর ব্যাখ্যায় এ বাগান সেগুলো সত্যি সত্যিই হারিয়েছিল। চোখের কথাটা আমাদের নিজেদের ভাবনা, আর সব শেষ হয়ে যাওয়ার কথাটা তাঁর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ash, or a Place Name",
+          "bn": "ছাই, নাকি জায়গার নাম"
+        },
+        "p": [
+          {
+            "en": "A second gloss is also carried from Ibn Abbas (RA), by both al-Qurtubi and al-Baghawi: like black ash. The ground given for it is dialect, since as-sarim is black ash in the speech of Khuzayma. Its colour is close to the first, but the thing seen is different. Night is a darkness over what may still be there, while ash is what remains of something that is not. That contrast is ours. Neither commentator says which of the two glosses is to be preferred, and no choice is made here.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে আরেকটি অর্থও এসেছে, কুরতুবী ও বাগাভী দুজনেই তা আনেন: কালো ছাইয়ের মতো। এর ভিত্তি আঞ্চলিক ভাষা, খুযাইমা গোত্রের ভাষায় আস-সারীম মানে কালো ছাই। রঙের দিক থেকে অর্থটি প্রথমটির কাছাকাছি, কিন্তু চোখের সামনের জিনিসটা আলাদা। রাতের অন্ধকারে ঢাকা জিনিস হয়তো তখনো আছে। আর ছাই পড়ে থাকে সেই জিনিসের, যা আর নেই। এই তুলনাটুকু আমাদের নিজেদের। দুটি অর্থের কোনটি বেশি গ্রহণযোগ্য, দুই তাফসীরকারের কেউ তা বলেননি, এখানেও কোনোটি বেছে নেওয়া হলো না।"
+          },
+          {
+            "en": "At-Tabari also records others who took the word as a name: the garden became like a land called as-Sarim, known by that name. Under this he places a report from Sa'id ibn Jubayr, who says it is a land in Yemen called Darwan, six miles from San'a'. The report as he gives it has the name Darwan, not as-Sarim, and he adds nothing to explain the link. Where the garden itself was said to lie is told in the reflections on 68:17 and 68:26.",
+            "bn": "তাবারী আরেক দলের কথাও লিখেছেন, যাঁরা শব্দটিকে নাম ধরেছেন: বাগানটি হয়ে গেল আস-সারীম নামের এক ভূমির মতো, যা ওই নামেই পরিচিত। এর নিচে তিনি সাঈদ ইবন জুবাইরের একটি বর্ণনা রাখেন। সাঈদ বলেন, এটি ইয়েমেনের এক ভূমি, নাম দারওয়ান, সানআ থেকে ৬ মাইল দূরে। তাবারীর দেওয়া বর্ণনায় নামটি দারওয়ান, আস-সারীম নয়। দুটির যোগ কোথায়, তা তিনি খুলে বলেননি। বাগানটি কোথায় ছিল বলে বর্ণনায় এসেছে, তা আছে ৬৮:১৭ ও ৬৮:২৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Field Already Reaped",
+          "bn": "ফসল কাটা শেষ যে মাঠে"
+        },
+        "p": [
+          {
+            "en": "Other scholars hear the root itself in the word, and the root means cutting. Ibn Kathir's Arabic reports from ath-Thawri and as-Suddi: like the crop when it has been reaped, that is, dry and broken stalks. Al-Qurtubi gives ath-Thawri the same reading and draws out the form: as-sarim here is al-masrum, a thing whose contents have been cut away. Ma'arif al-Qur'an puts this sense first, saying the fire burnt the field and stripped it bare, and then allows the other, burnt up and black like night.",
+            "bn": "অন্য আলিমেরা শব্দটির ভেতরে শোনেন তার মূল অর্থ, আর সেই অর্থ হলো কাটা। ইবন কাসীরের আরবি তাফসীরে সাওরী ও সুদ্দীর কথা এসেছে: কেটে নেওয়া ফসলের মতো, অর্থাৎ শুকনো ভাঙা খড়কুটো। কুরতুবীও সাওরীর এই অর্থ আনেন এবং শব্দের গড়নটা খুলে দেন: এখানে আস-সারীম মানে আল-মাসরূম, যার ভেতরের সবকিছু কেটে নেওয়া হয়েছে। মাআরিফুল কুরআন এই অর্থকেই আগে রাখে: আগুন ক্ষেতটা পুড়িয়ে একেবারে ন্যাড়া করে দিল। তারপর অন্য অর্থটিকেও জায়গা দেয়, পুড়ে রাতের মতো কালো।"
+          },
+          {
+            "en": "Al-Hasan's words, in al-Qurtubi and al-Baghawi, move from the stalks to what they were worth: its good was cut away from it. Al-Baghawi's version adds that there was nothing in it. The garden looks like a field after its harvest, and its owners have not harvested. The Qur'an has a similar picture in 10:24, where land whose people were sure of it is made hasid, reaped, by night or by day. The parallel is our own observation: no commentator read here on 68:20 joins the two verses. The word hasid is taken up in the reflection on 10:24.",
+            "bn": "কুরতুবী ও বাগাভীর আনা হাসানের কথাটি খড়কুটো ছাড়িয়ে তার মূল্যের দিকে যায়: বাগানের কল্যাণ তা থেকে কেটে নেওয়া হয়েছে। বাগাভীর বর্ণনায় বাড়তি আছে, ফলে তাতে আর কিছুই নেই। বাগানটা দেখতে ফসল তোলার পরের মাঠের মতো, অথচ মালিকেরা ফসল তোলেইনি। ১০:২৪ আয়াতে কাছাকাছি এক ছবি আছে। সেখানে যে জমি নিয়ে মানুষ নিশ্চিত ছিল, রাতে বা দিনে তা হাসীদ, অর্থাৎ কাটা ফসল হয়ে যায়। এই মিলটা আমাদের নিজেদের পর্যবেক্ষণ। ৬৮:২০ আয়াতে এখানে পড়া কোনো তাফসীরকার আয়াত দুটিকে মেলাননি। হাসীদ শব্দটি নিয়ে কথা আছে ১০:২৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sand, Daybreak and Day",
+          "bn": "বালু, ভোর আর দিন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi keeps three more readings, each under a name. Al-Mu'arrij: like a stretch of sand that has parted from the main body of the sand, and such sand grows nothing of any use. Al-Akhfash: like the dawn when it has parted from the night, a gloss al-Baghawi reports as well. Al-Mubarrad: like the day, so that there is nothing in it. The last two are startling beside black night, but al-Mubarrad's few words show where his likeness lies: in being empty, not in being bright. For al-Akhfash no reason is given beyond the parting itself. Al-Qurtubi calls none of them wrong.",
+            "bn": "কুরতুবী আরও তিনটি অর্থ রেখেছেন, প্রতিটি একজনের নামে। মুআররিজ বলেন, বালুর এমন এক ফালির মতো, যা মূল বালুরাশি থেকে আলাদা হয়ে গেছে, আর এমন বালুতে কাজে লাগার মতো কিছু জন্মায় না। আখফাশ বলেন, রাত থেকে আলাদা হয়ে আসা ভোরের মতো। বাগাভীও এই অর্থটি আনেন। মুবাররাদ বলেন, দিনের মতো, ফলে তাতে কিছুই নেই। কালো রাতের পাশে শেষ দুটি চমকে দেয়। তবে মুবাররাদের ছোট্ট কথাটিই দেখিয়ে দেয় মিলটা কোথায়: শূন্যতায়, উজ্জ্বলতায় নয়। আখফাশের বেলায় আলাদা হয়ে যাওয়াটুকু ছাড়া আর কোনো কারণ বলা নেই। কুরতুবী এর কোনোটিকেই ভুল বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Night and Day Share",
+          "bn": "রাত আর দিনের মিল যেখানে"
+        },
+        "p": [
+          {
+            "en": "How can one word serve for night, dawn and day? Al-Qurtubi quotes Shamir: as-sarim is the night and as-sarim is the day, because each parts from the other. Al-Baghawi reasons in the same way. At root, he says, sarim is masrum, cut, just as qatil is maqtul, slain, and everything that has been cut is sarim; the dawn has the name because night and dawn each part from the other. Night, dawn and day meet, then, in the idea of something severed.",
+            "bn": "একটি শব্দ রাত, ভোর আর দিন, সবকিছু বোঝায় কীভাবে? কুরতুবী শামিরের কথা তোলেন: আস-সারীম রাত, আবার আস-সারীম দিনও, কারণ এরা একে অন্যের থেকে আলাদা হয়ে যায়। বাগাভীর যুক্তিও একই। তিনি বলেন, সারীমের মূলে আছে মাসরূম, অর্থাৎ যা কাটা হয়েছে। ঠিক যেমন কাতীল মানে মাকতূল, যাকে হত্যা করা হয়েছে। যা কিছু কাটা হয়েছে, তা-ই সারীম। ভোরের এই নাম, কারণ রাত আর ভোর একে অন্যের থেকে আলাদা হয়ে যায়। রাত, ভোর আর দিন তাহলে এসে মেলে বিচ্ছিন্ন হওয়ার ধারণায়।"
+          },
+          {
+            "en": "Al-Qurtubi also relays, with the words it is said, that night is called sarim because its darkness cuts people off from going about their business. The word would then name what cuts, not what is cut. He adds al-Qushayri's objection: the day is called sarim too, and it cuts no one off from any business. The exchange is about why night bears the name, not about whether this verse means night.",
+            "bn": "‘বলা হয়’ কথাটি দিয়ে কুরতুবী আরেকটি মতও আনেন: রাতকে সারীম বলা হয়, কারণ তার অন্ধকার মানুষকে কাজকর্ম থেকে বিচ্ছিন্ন করে দেয়। সে হিসেবে শব্দটি যা কাটা হয়েছে তার নাম নয়, যা কাটে তার নাম। এরপর তিনি কুশাইরীর আপত্তি তুলে দেন: দিনকেও তো সারীম বলা হয়, অথচ দিন কাউকে কাজ থেকে বিচ্ছিন্ন করে না। আলোচনাটা রাতের এই নাম কেন, তা নিয়ে। এ আয়াতে রাত বোঝানো হয়েছে কি না, তা নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Own Verb Comes Back",
+          "bn": "তাদের নিজেদের ক্রিয়াই ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "The root s-r-m occurs three times in the Qur'an, each time in a different form, and all three are in this story. In 68:17 it is a verb, la-yasrimunnaha: the owners swear that they will cut the fruit. In 68:22 it is an active participle, sarimin: if you would cut, they call out. Between the oath and the call stands the noun as-sarim in 68:20, and what it describes was done before any of them lifted a hand. The count and the placing are our own observation, and they do not settle which gloss is right.",
+            "bn": "স-র-ম মূলটি কুরআনে এসেছে তিনবার, তিনবার তিন রূপে, আর তিনটিই এই কাহিনিতে। ৬৮:১৭ আয়াতে তা ক্রিয়া, লাইয়াসরিমুন্নাহা: মালিকেরা কসম খায়, তারা ফল কাটবেই। ৬৮:২২ আয়াতে তা কর্তাবাচক বিশেষ্য, সারিমীন: তারা ডাক দেয়, যদি তোমরা কাটতে চাও। কসম আর ডাকের মাঝখানে দাঁড়িয়ে আছে ৬৮:২০ আয়াতের বিশেষ্য আস-সারীম। শব্দটি যে অবস্থার কথা বলে, তা ঘটে গেছে তাদের কেউ হাত তোলার আগেই। এই গণনা আর শব্দের এই অবস্থান আমাদের নিজেদের পর্যবেক্ষণ। কোন অর্থটি ঠিক, তার ফয়সালাও এতে হয় না।"
+          },
+          {
+            "en": "The echo, still our own hearing of it, carries on several readings. If the word means a reaped field, the garden has been harvested, though not by those who swore to do so. If it means night, a word from the root of their promise now names the darkness lying on it. If it means that the good was cut away, then the men who meant to cut the poor off from the fruit, as 68:24 will tell, have been cut off from it themselves.",
+            "bn": "এই প্রতিধ্বনিও আমাদের নিজেদের শোনা, আর তা কয়েকটি অর্থেই শোনা যায়। শব্দটির মানে যদি হয় কাটা ফসলের মাঠ, তাহলে বাগানের ফসল তোলা হয়ে গেছে, তবে যারা কসম খেয়েছিল তাদের হাতে নয়। মানে যদি হয় রাত, তাহলে তাদের প্রতিজ্ঞার মূল থেকে আসা শব্দই এখন বাগানের উপর নেমে আসা অন্ধকারের নাম। আর মানে যদি হয় কল্যাণ কেটে নেওয়া, তাহলে যারা মিসকীনদের ফল থেকে বঞ্চিত করতে চেয়েছিল, যেমনটা ৬৮:২৪ আয়াতে আসবে, তারা নিজেরাই তা থেকে বঞ্চিত হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Voices in the Early Light",
+          "bn": "ভোরের আলোয় ডাকাডাকি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains that these people, the owners of the garden, called each other after they had come into morning. Al-Baghawi says the same, and al-Qurtubi needs only a few words: they call to each other. Ibn Kathir's Arabic adds the errand, to go to the cutting. Ma'arif al-Qur'an pictures them waking each other in the early morning, so that they could set out early if they wanted to harvest.",
+            "bn": "তাবারী বলেন, এই লোকেরা, অর্থাৎ বাগানের মালিকেরা, সকাল হওয়ার পর একে অপরকে ডাকল। বাগাভীও তা-ই বলেন। কুরতুবী সারেন অল্প কথায়: তারা একে অপরকে ডাকছে। ইবন কাসীরের আরবি তাফসীরে ডাকার উদ্দেশ্যটাও আছে, ফল কাটতে যাওয়া। মাআরিফুল কুরআনের ছবিতে তারা ভোরবেলা একে অপরকে জাগাচ্ছে, যাতে ফসল তুলতে চাইলে সকাল সকাল বেরিয়ে পড়া যায়।"
+          },
+          {
+            "en": "As-Sa'di ties the two verses together by their sense. On 68:20 he says that all this had happened while they were unaware of the calamity. He then opens 68:21 with wa li-hadha, and for this reason: not knowing, they called to each other when morning came, and he runs straight on into the words of 68:22, go early to your crop. The Muyassar also explains 68:21 and 68:22 together. Nothing in 68:21 blames the call itself, but it is a call to a harvest that is no longer there.",
+            "bn": "অর্থের দিক থেকে আয়াত দুটিকে গেঁথে দেন সা'দী। ৬৮:২০ আয়াতে তিনি বলেন, এত কিছু ঘটে গেল, অথচ এই বিপদের কোনো টেরই তারা পেল না। তারপর ৬৮:২১ শুরু করেন ‘ওয়া লিহাযা’ দিয়ে, আর এ কারণেই। জানত না বলেই সকাল হতে তারা একে অপরকে ডাকল। সেখান থেকে তিনি সোজা চলে যান ৬৮:২২ আয়াতের কথায়, সকাল সকাল তোমাদের ক্ষেতে চলো। মুয়াসসারও ৬৮:২১ ও ৬৮:২২ একসঙ্গে ব্যাখ্যা করে। ৬৮:২১ আয়াতে ডাকাডাকিকে দোষ দেওয়া হয়নি। তবে যে ফসলের জন্য এই ডাক, তা আর নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling Others to an Unseen Day",
+          "bn": "অদেখা দিনের দিকে ডাক"
+        },
+        "p": [
+          {
+            "en": "One narration is attached to these verses. Ibn Kathir relays from Ibn Abi Hatim a report from Ibn Mas'ud (RA), raised to the Prophet ﷺ, on sin and provision, which ends with a recitation of 68:19 and 68:20. It is given there without a grading, so its wording is not quoted and nothing is built on it here. The other commentaries read here attach no narration from the Prophet ﷺ to 68:20 or 68:21.",
+            "bn": "এ আয়াত দুটির সঙ্গে একটি বর্ণনা যুক্ত আছে। ইবন কাসীর ইবন আবী হাতিম থেকে ইবন মাসউদ (রাঃ)-এর একটি বর্ণনা আনেন, যা নবী ﷺ-এর কথা হিসেবে বর্ণিত। বিষয় গুনাহ ও রিযিক, আর শেষে আছে ৬৮:১৯ ও ৬৮:২০ তিলাওয়াতের কথা। বর্ণনাটির মান কী, সেখানে বলা নেই। তাই এর কথাগুলো এখানে তোলা হলো না, এর উপর কিছু দাঁড় করানোও হলো না। এখানে পড়া অন্য তাফসীরগুলো ৬৮:২০ বা ৬৮:২১ আয়াতের সঙ্গে নবী ﷺ-এর কোনো বর্ণনা যুক্ত করেনি।"
+          },
+          {
+            "en": "One thing needs saying plainly. These verses describe one garden and its owners, in a story that 68:17 sets before its first hearers as a comparison, and they license nothing against any living person or community. No loss and no illness of a living person may be read as a punishment on the strength of them, not a burnt field, a flooded shop or a lost job. Nobody may take the word as-sarim and lay it on a neighbour's loss.",
+            "bn": "একটি কথা সোজাসুজি বলা দরকার। আয়াত দুটি একটি বাগান আর তার মালিকদের কথা বলে, এমন এক কাহিনিতে, যা ৬৮:১৭ আয়াত প্রথম শ্রোতাদের সামনে তুলনা হিসেবে রেখেছে। জীবিত কোনো ব্যক্তি বা জনগোষ্ঠীর বিরুদ্ধে এতে কোনো কিছুর অনুমতি নেই। এ আয়াত দুটির জোরে জীবিত কারও কোনো ক্ষতি বা অসুস্থতাকে শাস্তি বলে ধরা যাবে না, তা ক্ষেত পোড়া হোক, দোকান ডোবা হোক বা চাকরি যাওয়া। আস-সারীম শব্দটি তুলে নিয়ে প্রতিবেশীর ক্ষতির গায়ে সেঁটে দেওয়ার অধিকার কারও নেই।"
+          },
+          {
+            "en": "What stays with the reader is the gap between the two verses. The owners are planning for something already gone, and they sound no different from people whose garden is safe. We too wake and call others to a day we have not seen. We can go on calling, but with 'if Allah wills', the words missing from their oath in 68:18, and we can ask whether the work we are waking people for is work we would want Allah to find us at.",
+            "bn": "পাঠকের মনে থেকে যায় দুই আয়াতের মাঝখানের ফাঁকটুকু। যা আর নেই, মালিকেরা তা নিয়েই পরিকল্পনা করছে। যাদের বাগান নিরাপদ, তাদের গলার সঙ্গে এদের গলার কোনো তফাত নেই। আমরাও রোজ ঘুম থেকে উঠে অন্যকে এমন এক দিনের দিকে ডাকি, যা আমরা দেখিনি। তাই বলে ডাকা থামাতে হবে না। বরং বলতে হবে ‘ইনশাআল্লাহ’, ৬৮:১৮ আয়াতে তাদের কসমে যে কথাটি ছিল না। আর নিজেকে জিজ্ঞেস করতে হবে, যে কাজের জন্য মানুষকে জাগাচ্ছি, আল্লাহ আমাদের সেই কাজে দেখুন, তা কি আমরা চাই?"
+          }
+        ]
+      }
+    ]
+  },
   "68:24": {
     "sections": [
       {
