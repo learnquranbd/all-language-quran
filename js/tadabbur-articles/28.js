@@ -299,6 +299,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "While Pharaoh Stood High",
+          "bn": "ফেরাউন যখন ক্ষমতার চূড়ায়"
+        },
+        "p": [
+          {
+            "en": "Wa-nuridu: and We want. The verse before this one is full of what Pharaoh did: he exalted himself, he split the people, he killed their sons. Now the one who acts changes. At-Tabari reads the two verses as a single statement. Pharaoh exalted himself in the land and made its people, of the Children of Israel, into factions, holding a group of them weak, and We want to show favour to those of the Children of Israel whom he had made weak. In that paraphrase two wills stand side by side, one crushing and one giving.",
+            "bn": "ওয়া নুরীদু: আর আমি চাই। আগের আয়াত জুড়ে ছিল ফেরাউনের কাজ। সে উদ্ধত হয়েছে, মানুষকে ভাগ করেছে, তাদের ছেলেদের হত্যা করেছে। এবার কাজ আল্লাহর। তাবারী দুই আয়াতকে মিলিয়ে এক কথায় পড়েন। ফেরাউন দেশে উদ্ধত হয়েছিল, সেখানকার বনী ইসরাইলকে দলে দলে ভাগ করে তাদের এক দলকে দুর্বল করে রেখেছিল। আর আমি চাই বনী ইসরাইলের সেই মানুষদের অনুগ্রহ করতে, যাদের সে দুর্বল করে রেখেছিল। এ ব্যাখ্যায় দুটি ইচ্ছা পাশাপাশি দাঁড়িয়ে আছে। একটি পিষে মারে, অন্যটি দান করে।"
+          },
+          {
+            "en": "Al-Qurtubi adds a short remark: this is an account of something past. The words say We want, and a listener may hear a decision being made now, but the promise had been carried out long before the Qur'an recited it. Ibn Kathir reaches the same point by way of other verses that record it as done, and the reflection on 28:6 names them. So the verse is heard from two places. Inside the story nothing has changed yet, and the mother of 28:7 has not been spoken to. For the one who recites, it is history.",
+            "bn": "কুরতুবী ছোট্ট একটা কথা জুড়ে দেন: এ হলো অতীতের এক ঘটনার বর্ণনা। 'আমি চাই' শুনলে মনে হতে পারে সিদ্ধান্তটা এখনই নেওয়া হচ্ছে। অথচ কুরআনে এ কথা আসার বহু আগেই প্রতিশ্রুতি পূর্ণ হয়ে গেছে। ইবন কাসীর একই কথায় পৌঁছান অন্য কিছু আয়াত দিয়ে, যেখানে কাজটা হয়ে যাওয়ার খবর আছে। ২৮:৬ আয়াতের আলোচনায় সেগুলোর নাম আছে। আয়াতটি তাই দুই জায়গা থেকে শোনা যায়। কাহিনির ভেতরে এখনো কিছুই বদলায়নি, ২৮:৭ আয়াতের মায়ের কাছে তখনো কোনো কথা পৌঁছায়নি। আর যে তিলাওয়াত করছে, তার কাছে এ ইতিহাস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Favour That Lifts Weight",
+          "bn": "যে অনুগ্রহ বোঝা নামায়"
+        },
+        "p": [
+          {
+            "en": "An namunna: to show favour. Al-Qurtubi glosses it with two verbs, We bestow and We bless, and al-Muyassar with the first of them. As-Sa'di asks what such a favour would look like for people in this condition, and he answers with three acts of Allah: removing from them the things that kept them weak, destroying those who stood against them, and forsaking those who opposed them. In his reading the favour does not begin with something placed in the hand. It begins with something taken off the back.",
+            "bn": "আন নামুন্না: অনুগ্রহ করতে। কুরতুবী এর অর্থ বোঝান দুটি ক্রিয়া দিয়ে, আমি দান করব আর নিয়ামত দেব। মুয়াসসার নেয় প্রথমটি। এ অবস্থার মানুষের জন্য অনুগ্রহ দেখতে কেমন, সা'দী তা খুলে বলেন আল্লাহর তিনটি কাজ দিয়ে। যেসব জিনিস তাদের দুর্বল করে রেখেছিল তা সরিয়ে দেওয়া, যারা তাদের বিরুদ্ধে দাঁড়িয়েছিল তাদের ধ্বংস করা, আর যারা তাদের সঙ্গে শত্রুতা করেছিল তাদের সাহায্যহীন ছেড়ে দেওয়া। তাঁর ব্যাখ্যায় অনুগ্রহের শুরু হাতে কিছু তুলে দেওয়া দিয়ে নয়। শুরু হয় পিঠ থেকে কিছু নামিয়ে নেওয়া দিয়ে।"
+          },
+          {
+            "en": "Alladhina ustud'ifu: those who were made weak. Qatada, in at-Tabari's report, says who they are: the Children of Israel. Al-Baghawi says the same. At-Tabari and al-Muyassar also name the one who did it, Pharaoh. So the weakness is not described as their nature or as a verdict on their worth. Someone had done it to them, and the reflection on 28:4 sets out how. What the verse calls them here comes from the harm they suffered. What it promises them are two other names, and the rest of the verse gives those names.",
+            "bn": "আল্লাযীনাস তুদ'ইফূ: যাদের দুর্বল করে রাখা হয়েছিল। তারা কারা, তাবারীর বর্ণনায় কাতাদা তা বলে দেন: বনী ইসরাইল। বাগাভীর কথাও তাই। কাজটা কে করেছিল, তাবারী ও মুয়াসসার সে নামও বলেন: ফেরাউন। দুর্বলতা তাই তাদের স্বভাব ছিল না, তাদের মূল্য নিয়ে কোনো রায়ও ছিল না। কেউ একজন তাদের এ দশা করেছিল। কীভাবে করেছিল, ২৮:৪ আয়াতের আলোচনায় তা আছে। এখানে তাদের যে পরিচয়, তা এসেছে তাদের সওয়া জুলুম থেকে। আর যা দেওয়ার কথা হচ্ছে, তা অন্য দুটি পরিচয়। আয়াতের বাকি অংশে সে দুটিই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Early Readings of Imams",
+          "bn": "'ইমাম' শব্দের তিন প্রাচীন ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Wa-naj'alahum a'imma: and make them imams, leaders. Al-Qurtubi sets out three early readings. Ibn 'Abbas (RA) said: leaders in good. Mujahid said: callers to good. Qatada said: governors and kings. The first two picture people to whom others look for what is right. The third pictures people who rule. Al-Baghawi carries the same three. He opens with leaders in good whom others follow, without giving a name for it, and then brings Qatada's reading and Mujahid's under their names.",
+            "bn": "ওয়া নাজ'আলাহুম আইম্মাহ: আর তাদের ইমাম বানাতে, অর্থাৎ নেতা। কুরতুবী এখানে তিনটি প্রাচীন ব্যাখ্যা আনেন। ইবন আব্বাস (রাঃ) বলেছেন, ভালো কাজের নেতা। মুজাহিদ বলেছেন, ভালোর দিকে আহ্বানকারী। কাতাদা বলেছেন, শাসক ও রাজা। প্রথম দুটিতে এমন মানুষের ছবি, সঠিক পথ চিনতে অন্যরা যাদের দিকে তাকায়। তৃতীয়টিতে শাসনক্ষমতার ছবি। বাগাভীর কাছেও এই তিনটিই আছে। তিনি শুরু করেন ভালো কাজের নেতা দিয়ে, অন্যরা যাদের অনুসরণ করে, তবে কথাটা কার তা বলেন না। তারপর কাতাদা ও মুজাহিদের মত আনেন নাম ধরে।"
+          },
+          {
+            "en": "The commentators lean in different directions. At-Tabari glosses the word as governors and kings, and the one early voice he brings for it is Qatada, in the wording those who hold authority. Al-Muyassar goes the other way and joins two of the readings: leaders in good and callers to it. As-Sa'di writes simply, in religion. Al-Qurtubi, after listing the three, adds a line of his own: this is more general, for a king is an imam who is followed and taken as a model. The difference is left standing here, as the books leave it.",
+            "bn": "তাফসীরকারদের ঝোঁক একেকজনের একেক দিকে। তাবারী শব্দটির অর্থ করেন শাসক ও রাজা। এর পক্ষে তিনি আগের যুগের একজনের কথাই আনেন, তিনি কাতাদা, আর সেখানে শব্দটা হলো কর্তৃত্বের অধিকারী। মুয়াসসার যায় অন্য দিকে, দুটি মত এক করে বলে: ভালো কাজের নেতা ও সে দিকে আহ্বানকারী। সা'দী শুধু লেখেন, দ্বীনের ব্যাপারে। তিনটি মত তুলে ধরে কুরতুবী নিজের একটা কথা যোগ করেন: এটি আরও ব্যাপক, কারণ রাজাও ইমাম, তাকে অনুসরণ করা হয়, আদর্শ ধরা হয়। কিতাবগুলো মতভেদটা যেমন রেখেছে, এখানেও তেমনই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kings Who Own Themselves",
+          "bn": "যে রাজা নিজেই নিজের মালিক"
+        },
+        "p": [
+          {
+            "en": "Qatada's reading comes with a proof text. Al-Qurtubi and al-Baghawi both point to 5:20, where Musa (AS) tells his people to remember Allah's favour, that He placed prophets among them and made them kings. So what did kings mean there? Al-Qurtubi's own gloss on 5:20 sits very close to our verse: you own your affair and no one overpowers you in it, after you had been owned by Pharaoh and subdued. They were kings, he says, in this respect. As-Sa'di, also on 5:20, explains it in a similar way: the enemy's enslavement was gone, so they held their own affair and could establish their religion.",
+            "bn": "কাতাদার ব্যাখ্যার সঙ্গে একটা দলিলও আছে। কুরতুবী ও বাগাভী দুজনেই দেখান ৫:২০ আয়াত। সেখানে মূসা (আঃ) তাঁর জাতিকে আল্লাহর নিয়ামত মনে করতে বলেন: তিনি তাদের মধ্যে নবী পাঠিয়েছেন আর তাদের রাজা বানিয়েছেন। সেখানে রাজা মানে কী? ৫:২০ আয়াতে কুরতুবীর নিজের ব্যাখ্যা আমাদের আয়াতের খুব কাছের: তোমরা নিজেদের ব্যাপারের মালিক, কেউ তাতে তোমাদের উপর জোর খাটায় না, অথচ আগে তোমরা ছিলে ফেরাউনের মালিকানায়, পরাভূত। তাঁর কথায়, এ দিক থেকেই তারা রাজা। ৫:২০ আয়াতে সা'দীর ব্যাখ্যাও কাছাকাছি: শত্রুর গোলামি ঘুচে গেছে, তাই নিজেদের ব্যাপার নিজেদের হাতে, দ্বীন কায়েম করার সামর্থ্যও আছে।"
+          },
+          {
+            "en": "As-Suddi puts it most simply, in the report at-Tabari gives on 5:20: each man of you owns himself, his family and his property. That is not the only reading there. At-Tabari also reports, from several early authorities, that a man who had a house, a wife and a servant was counted a king. But as-Suddi's line shows how far the word can reach without a crown. People who had belonged to Pharaoh now belonged to no other man. The two commentators bring 5:20 to our verse; carrying as-Suddi's sense along with it is our own step.",
+            "bn": "সবচেয়ে সহজ করে বলেন সুদ্দী, ৫:২০ আয়াতে তাবারীর আনা বর্ণনায়: তোমাদের প্রত্যেকে নিজের, নিজের পরিবারের আর নিজের সম্পদের মালিক। সেখানে এটাই একমাত্র ব্যাখ্যা নয়। আগের যুগের কয়েকজনের কাছ থেকে তাবারী এ কথাও আনেন যে যার ঘর, স্ত্রী ও খাদেম থাকত, তাকে রাজা ধরা হতো। তবে সুদ্দীর কথায় বোঝা যায়, মুকুট ছাড়াও শব্দটা কত দূর যেতে পারে। যারা ছিল ফেরাউনের সম্পত্তি, তারা এখন আর কোনো মানুষের সম্পত্তি নয়। ৫:২০ আয়াতকে এখানে এনেছেন ওই দুই তাফসীরকার। তার সঙ্গে সুদ্দীর অর্থটাও টেনে আনা আমাদের নিজেদের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leading Needs Firm Ground",
+          "bn": "নেতৃত্বের জন্য চাই শক্ত মাটি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di, who takes the leadership to be in religion, attaches a condition to it. This does not come about, he says, while people are being held weak; there has to be establishment in the land and full ability. On his account the clauses of the verse depend on one another. The weight comes off first, and then a people can lead, even in matters of faith. The establishing he mentions is the opening of the next verse, and the reflection on 28:6 takes it up. He says this about the people of this verse, and it is reported here as his reading of their case.",
+            "bn": "সা'দীর মতে এ নেতৃত্ব দ্বীনের ব্যাপারে, আর তিনি এর সঙ্গে একটা শর্ত জুড়ে দেন। মানুষকে দুর্বল করে রাখা অবস্থায় এটা হয় না, তিনি বলেন। চাই দেশে প্রতিষ্ঠা, চাই পূর্ণ সামর্থ্য। তাঁর ব্যাখ্যায় আয়াতের অংশগুলো একটা আরেকটার উপর ভর দিয়ে আছে। আগে বোঝা নামে, তারপর একটা জাতি নেতৃত্ব দিতে পারে, এমনকি দ্বীনের ক্ষেত্রেও। যে প্রতিষ্ঠার কথা তিনি তুললেন, তা দিয়েই পরের আয়াতের শুরু, আর ২৮:৬ আয়াতের আলোচনায় তা আছে। কথাটা তিনি বলেছেন এ আয়াতের মানুষদের নিয়ে, এখানেও তা তাদের বেলায় তাঁর ব্যাখ্যা হিসেবেই আনা হলো।"
+          },
+          {
+            "en": "Another verse looks at the same word from the inside. 32:24 says that Allah made from among them leaders who guide by His command, when they were patient and were certain of His signs. Al-Baghawi reads the patience there as patience in their religion and under the affliction from their enemy in Egypt. At-Tabari notes on that verse that an imam is one who is followed, in good or in evil, and that good is what is meant there. The surah we are reading has the other kind too, in 28:41, leaders who call to the Fire; the reflection on 28:41 and 28:42 sets the two side by side.",
+            "bn": "আরেকটি আয়াত একই শব্দকে দেখায় ভেতর থেকে। ৩২:২৪ বলছে, আল্লাহ তাদের মধ্য থেকে এমন নেতা বানিয়েছিলেন যারা তাঁর নির্দেশে পথ দেখাত, যখন তারা ধৈর্য ধরেছিল আর তাঁর নিদর্শনে নিশ্চিত বিশ্বাস রেখেছিল। বাগাভীর মতে সেখানে ধৈর্য মানে নিজেদের দ্বীনে অটল থাকা, আর মিসরে শত্রুর দেওয়া কষ্টে সবর করা। তাবারী সেখানে বলেন, ইমাম সে-ই যাকে অনুসরণ করা হয়, ভালোতে হোক বা মন্দে, আর ওই আয়াতে উদ্দেশ্য ভালো। আমাদের এ সূরায় অন্য ধরনের নেতাও আছে, ২৮:৪১ আয়াতে, যারা আগুনের দিকে ডাকে। দুই ধরনকে পাশাপাশি রাখা হয়েছে ২৮:৪১ ও ২৮:৪২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Heirs Received",
+          "bn": "উত্তরাধিকারীরা কী পেল"
+        },
+        "p": [
+          {
+            "en": "Wa-naj'alahumu l-warithin: and make them the inheritors. Of what? At-Tabari says they are heirs of Pharaoh's household, inheriting the land once these have perished, and he brings the same from Qatada. Al-Qurtubi speaks of rule: they inherit Pharaoh's kingdom and live in the homes of his people. Al-Baghawi speaks of property: what Pharaoh and his people owned, with the Children of Israel following them in their dwellings. As-Sa'di says they are heirs of the land, and adds that theirs is the good outcome in this world before the next.",
+            "bn": "ওয়া নাজ'আলাহুমুল ওয়ারিসীন: আর তাদের উত্তরাধিকারী বানাতে। কিসের উত্তরাধিকারী? তাবারী বলেন, ফেরাউনের লোকজনের। তারা ধ্বংস হওয়ার পর এরা দেশের উত্তরাধিকার পাবে। কাতাদার কাছ থেকেও তিনি একই কথা আনেন। কুরতুবী বলেন রাজত্বের কথা: তারা ফেরাউনের রাজ্যের উত্তরাধিকারী হবে, তার লোকদের ঘরে বাস করবে। বাগাভী বলেন সম্পদের কথা: ফেরাউন ও তার জাতির মালিকানায় যা ছিল, আর তাদের পরে তাদের বাড়িঘরে থাকবে বনী ইসরাইল। সা'দীর মতে তারা জমিনের উত্তরাধিকারী, আর আখিরাতের আগে দুনিয়াতেই শুভ পরিণাম তাদের।"
+          },
+          {
+            "en": "Did they return to Egypt to receive it? The commentators take that up at 26:59. Al-Baghawi says there that Allah brought them back to Egypt after the drowning and gave them the wealth and the homes. Al-Qurtubi, on the same verse, reports the return from al-Hasan and others. He also records a second view, that the inheritance was the ornaments they had borrowed from Pharaoh's household by Allah's command, and comments that both came to them. At-Tabari, on 7:137, takes the inherited land to be ash-Sham. That question of the map is laid out in the reflections on 7:137 and 17:104.",
+            "bn": "সে উত্তরাধিকার নিতে তারা কি মিসরে ফিরেছিল? তাফসীরকারেরা এ কথা তোলেন ২৬:৫৯ আয়াতে। বাগাভী সেখানে বলেন, ফেরাউনের লোকেরা ডুবে যাওয়ার পর আল্লাহ তাদের মিসরে ফিরিয়ে আনেন, ধনসম্পদ আর বাড়িঘর তাদের দেন। একই আয়াতে হাসান ও অন্যদের কাছ থেকে কুরতুবীও এ ফেরার কথা আনেন। আরেকটা মতও তিনি লেখেন: উত্তরাধিকার মানে আল্লাহর আদেশে ফেরাউনের লোকজনের কাছ থেকে ধার নেওয়া গয়না। তারপর মন্তব্য করেন, দুটোই তারা পেয়েছিল। ৭:১৩৭ আয়াতে তাবারীর মতে সে দেশ হলো শাম। কোন দেশ, সে কথা আছে ৭:১৩৭ ও ১৭:১০৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Why call it inheritance at all? Al-Qurtubi gives a reason on 44:28, where another people inherit what Pharaoh's side left behind. Allah gave the Children of Israel possession of Egypt after they had been enslaved in it, and they became its heirs because it reached them the way an inheritance reaches someone. An heir receives what others built and had to leave. Our verse keeps to that picture in its verbs as well. We want, We make, We make: at every step Allah gives, and the people receive.",
+            "bn": "একে উত্তরাধিকার বলা কেন? কুরতুবী তার কারণ বলেন ৪৪:২৮ আয়াতে, যেখানে ফেরাউনদের ফেলে যাওয়া জিনিস পায় অন্য এক জাতি। যে মিসরে বনী ইসরাইল গোলাম হয়ে ছিল, আল্লাহ তাদের সেই মিসরের মালিক বানালেন। তারা তার উত্তরাধিকারী হলো, কারণ মিরাস যেভাবে মানুষের হাতে আসে, এ দেশও তাদের হাতে এসেছে সেভাবেই। উত্তরাধিকারী পায় অন্যের গড়া জিনিস, যা তাকে ছেড়ে যেতে হয়েছে। আমাদের আয়াতের ক্রিয়াগুলোতেও সেই ছবি। আমি চাই, আমি বানাব, আমি বানাব: প্রতি ধাপে দেন আল্লাহ, আর মানুষ শুধু গ্রহণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Good Word, Given and Kept",
+          "bn": "কথা দেওয়া, কথা রাখা"
+        },
+        "p": [
+          {
+            "en": "7:137 says that the good word of your Lord was fulfilled for the Children of Israel because they were patient. Al-Qurtubi closes his note on our verse by saying that this is what 7:137 means, and on 7:137 he says the word is this very verse. Al-Baghawi there explains the word as Allah's promise to them of help and of establishment in the land, and he too quotes 28:5. So this verse gives the promise and 7:137 reports it kept. The patience is named there, at the end. Here, at the beginning, only what Allah wants is named.",
+            "bn": "৭:১৩৭ বলছে, বনী ইসরাইলের জন্য আপনার রবের উত্তম বাণী পূর্ণ হলো, কারণ তারা ধৈর্য ধরেছিল। আমাদের আয়াতের আলোচনা কুরতুবী শেষ করেন এ কথা বলে যে ৭:১৩৭ আয়াতের অর্থ এটাই। আবার ৭:১৩৭ আয়াতে তিনি বলেন, সেই বাণী হলো এই আয়াত। বাগাভী সেখানে বাণীটির ব্যাখ্যা দেন আল্লাহর ওয়াদা বলে, তাদের সাহায্য করার আর দেশে প্রতিষ্ঠিত করার ওয়াদা। তিনিও ২৮:৫ উদ্ধৃত করেন। এ আয়াতে তাই কথা দেওয়া, ৭:১৩৭ আয়াতে কথা রাখার খবর। ধৈর্যের কথা আছে সেখানে, শেষে। এখানে, শুরুতে, আছে শুধু আল্লাহ কী চান।"
+          },
+          {
+            "en": "Pharaoh had a plan of his own. Ma'arif al-Qur'an, which takes 28:5 and 28:6 together, says the stress here is that his plan was no match for what Allah had decreed, and that it proved completely ineffective. What Ibn Kathir says about this is in the reflection on 28:6, and how the plan turned back on Pharaoh is in the one on 28:8. None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, and none reports an occasion of revelation for it. Its meaning is carried by its place in the story.",
+            "bn": "ফেরাউনের নিজেরও একটা পরিকল্পনা ছিল। মাআরিফুল কুরআন ২৮:৫ ও ২৮:৬ একসঙ্গে ব্যাখ্যা করে। সেখানে জোর দেওয়া হয়েছে এ কথায় যে তার পরিকল্পনা আল্লাহর ফয়সালার সমকক্ষ ছিল না, তা পুরোপুরি ব্যর্থ হয়েছিল। এ নিয়ে ইবন কাসীরের কথা আছে ২৮:৬ আয়াতের আলোচনায়, আর কীভাবে তা উল্টে ফেরাউনের উপরেই পড়ল তা আছে ২৮:৮ আয়াতের আলোচনায়। এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো বিশেষ ঘটনাও বলেনি। কাহিনির ভেতরে আয়াতটির জায়গাই তার অর্থ ধরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Promise This Was",
+          "bn": "এ প্রতিশ্রুতি কাদের ছিল"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of the people of Musa (AS), under a named ruler, in an age that has passed; al-Qurtubi's remark that it is an account of something past belongs here as well. It describes what it describes and licenses nothing against any living person or community. It is not a title deed for anyone today, and it does not foretell the fortunes of any present-day state, party or people. No one may write his own group into it as the promised heirs, or write another group in as Pharaoh's household.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে মূসা (আঃ)-এর জাতির কথা, নাম জানা এক শাসকের অধীনে, এমন এক যুগে যা পেরিয়ে গেছে। কুরতুবী যে একে অতীতের বর্ণনা বলেছেন, সে কথা এখানেও খাটে। আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে, আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। এ আজকের কারও জমির দলিল নয়, এখনকার কোনো রাষ্ট্র, দল বা জাতির ভাগ্যের ভবিষ্যদ্বাণীও নয়। নিজের দলকে প্রতিশ্রুত উত্তরাধিকারী আর অন্য দলকে ফেরাউনের লোক বানিয়ে এ আয়াতে বসানোর অধিকার কারও নেই।"
+          },
+          {
+            "en": "What a reader may carry away is smaller and safer. A people were being worked and killed by the man who ruled them, and Allah was already willing good for them. That tells us about Allah. It gives no timetable, for the verse does not say how long they had to wait, and it does not promise every wronged person the same ending in this world. Someone who is wronged can hold on to who Allah is, keep to patience and prayer, seek a remedy by lawful means, and leave the shape and the hour of relief to Him.",
+            "bn": "পাঠক এখান থেকে যা নিয়ে যেতে পারেন তা আরও ছোট, আরও নিরাপদ। শাসক এক জাতিকে খাটিয়ে মারছে, হত্যা করছে, আর আল্লাহ তখনই তাদের ভালো চাইছেন। এতে আমরা আল্লাহকে চিনি। কবে কী হবে তার কোনো হিসাব এখানে নেই। তাদের কত দিন অপেক্ষা করতে হয়েছিল, আয়াতটি তা বলে না। প্রত্যেক মজলুমের দুনিয়ায় একই পরিণতি হবে, এমন ওয়াদাও দেয় না। যার উপর জুলুম হচ্ছে, সে আল্লাহর পরিচয় আঁকড়ে থাকতে পারে, সবর ও দোয়ায় লেগে থাকতে পারে, বৈধ পথে প্রতিকার চাইতে পারে। আর স্বস্তি কখন কোন চেহারায় আসবে, তা ছেড়ে দিতে পারে তাঁর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Weight Comes Off",
+          "bn": "বোঝা নেমে যাওয়ার পর"
+        },
+        "p": [
+          {
+            "en": "The verse does not stop at rescue. After the favour come two tasks, to lead and to inherit. Read with Ibn 'Abbas (RA) and Mujahid, the first task is to go ahead in good and to call to it. Read with Qatada, it is to govern, and al-Qurtubi's note reminds us that whoever governs is also copied. Either way, people whom Pharaoh had held down would now be watched and followed. Relief, in this verse, opens onto responsibility.",
+            "bn": "আয়াতটি উদ্ধারেই থেমে যায় না। অনুগ্রহের পরে আসে দুটি দায়িত্ব: নেতৃত্ব দেওয়া আর উত্তরাধিকার বহন করা। ইবন আব্বাস (রাঃ) ও মুজাহিদের সঙ্গে পড়লে প্রথম দায়িত্বটা হলো ভালো কাজে সামনে থাকা, সে দিকে ডাকা। কাতাদার সঙ্গে পড়লে তা শাসন করা, আর কুরতুবীর কথাটা তখন মনে করিয়ে দেয়, যে শাসন করে তাকে দেখে মানুষ শেখেও। যেভাবেই পড়ুন, ফেরাউন যাদের চেপে রেখেছিল, মানুষ এবার তাদের দিকে তাকাবে, তাদের পিছু চলবে। এ আয়াতে স্বস্তির দরজা খোলে দায়িত্বের দিকে।"
+          },
+          {
+            "en": "Most of us will never hold a kingdom, but almost everyone comes out from under something: a harsh employer, a debt, an illness, a house where no one listened. Then someone smaller is standing in front of us, a new worker, a younger sibling, a child. Do I hand on what was done to me, or do I become someone from whom good can be learned? After any relief it is worth asking Allah for that, and asking Him not to let us forget who lifted the weight.",
+            "bn": "রাজত্ব আমাদের বেশির ভাগের কপালে নেই। তবে কোনো না কোনো চাপের নিচ থেকে প্রায় সবাই একদিন বেরিয়ে আসে: কঠোর মালিক, ঋণ, অসুখ, এমন ঘর যেখানে কেউ কথা শুনত না। তারপর দেখি আমাদের সামনে দাঁড়িয়ে আছে আরও ছোট কেউ। নতুন কর্মচারী, ছোট ভাই বা বোন, একটা শিশু। আমার সঙ্গে যা করা হয়েছিল তা-ই কি তার হাতে তুলে দেব? নাকি এমন মানুষ হব, যার কাছ থেকে ভালোটা শেখা যায়? প্রতিটি স্বস্তির পর আল্লাহর কাছে সেটুকু চাওয়া উচিত। আর চাওয়া উচিত, বোঝাটা কে নামিয়েছেন তা যেন ভুলে না যাই।"
+          }
+        ]
+      }
+    ]
+  },
   "28:6": {
     "sections": [
       {

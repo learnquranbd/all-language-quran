@@ -68503,6 +68503,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah answers to no one, and His wisdom leaves nothing out of place; bring Him your ache as a prayer, and spend your effort on the answers you yourself will have to give.",
     "lessonBn": "আল্লাহ কারও কাছে জবাবদিহি করেন না, আর তাঁর প্রজ্ঞায় কিছুই বেঠিক জায়গায় থাকে না। মনের ব্যথা দোয়া করে তাঁর কাছে নিয়ে যান, আর নিজের পরিশ্রম দিন সেই জবাবগুলোর পেছনে, যা আপনাকেই দিতে হবে।"
+  },
+  "28:5": {
+    "reflectionEn": "Pharaoh has filled the whole land with himself, and the people he crushed look finished. Then Allah says what He wants. He wants to favour those who were made weak, to make them leaders, to make them heirs. On the ground nothing has moved yet. This was His promise to the people of Musa (AS), long ago, and He kept it. The verse does not tell me when my own hardship will lift. It tells me whose will counts while it lasts. And it asks something more of me. They were not only to be rescued; they were to become people whom others follow. When a weight comes off my back, what do I become for those who are still carrying theirs?",
+    "reflectionBn": "গোটা দেশ জুড়ে শুধু ফেরাউন আর ফেরাউন। যাদের সে পিষে ফেলেছে, দেখে মনে হয় তারা শেষ। ঠিক তখনই আল্লাহ জানান তিনি কী চান। যাদের দুর্বল করে রাখা হয়েছে, তিনি তাদের অনুগ্রহ করতে চান, তাদের নেতা বানাতে চান, উত্তরাধিকারী বানাতে চান। বাইরে তখনো কিছুই বদলায়নি। এ ছিল বহু আগে মূসা (আঃ)-এর জাতিকে দেওয়া তাঁর প্রতিশ্রুতি, আর তিনি তা রেখেছেন। আমার নিজের কষ্ট কবে কাটবে, আয়াতটি তা বলে না। বলে, কষ্টের দিনগুলোতেও কার ইচ্ছা আসল। আমার কাছে তার আরও একটা দাবি আছে। তাদের শুধু উদ্ধার করার কথা হয়নি, এমন মানুষ বানানোর কথা হয়েছে যাদের দেখে অন্যরা পথ চলে। আমার পিঠ থেকে যখন বোঝা নামে, তখনো যারা বোঝা টানছে তাদের জন্য আমি কী হয়ে উঠি?",
+    "pointsEn": [
+      "When I feel pressed down, whose will do I treat as the final word: the person above me, or Allah?",
+      "Which relief has Allah already given me that I now speak of as if I had managed it alone?",
+      "Whom have I come to see only as weak, forgetting that someone made them so and that Allah may want good for them?",
+      "Since my last hardship ended, have I become gentler with people still in theirs, or have I passed the harshness on?",
+      "If someone copied the way I treat those under me, what would they learn?"
+    ],
+    "pointsBn": [
+      "নিজেকে যখন চাপা পড়া মনে হয়, তখন কার ইচ্ছাকে শেষ কথা ভাবি: আমার উপরে যে বসে আছে তার, নাকি আল্লাহর?",
+      "আল্লাহর দেওয়া কোন স্বস্তির কথা আমি আজ এমনভাবে বলি, যেন একাই সব সামলে নিয়েছিলাম?",
+      "কাকে আমি শুধু দুর্বল বলেই চিনি, আর ভুলে যাই যে কেউ তাকে দুর্বল করে রেখেছে, অথচ আল্লাহ হয়তো তার ভালো চান?",
+      "আমার শেষ কষ্টটা কেটে যাওয়ার পর যারা এখনো কষ্টে আছে তাদের প্রতি কি নরম হয়েছি, নাকি সেই কঠোরতাই অন্যের দিকে ঠেলে দিয়েছি?",
+      "আমার অধীন মানুষদের সঙ্গে আমি যেমন ব্যবহার করি, কেউ তা দেখে শিখলে কী শিখবে?"
+    ],
+    "lessonEn": "Those whom people make weak, Allah can raise. Hope in Him with patience while you are pressed down, and when relief comes, be someone others can follow in good.",
+    "lessonBn": "মানুষ যাকে দুর্বল করে রাখে, আল্লাহ তাকে উঁচু করতে পারেন। চাপের দিনে ধৈর্য ধরে তাঁর উপর আশা রাখুন, আর স্বস্তি এলে এমন মানুষ হোন, যাকে দেখে অন্যরা ভালো কাজে এগোয়।"
   }
 };
 
