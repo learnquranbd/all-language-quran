@@ -69243,6 +69243,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Remember that you did not know until Allah taught you; let that keep you thankful for what you know and gentle with whoever is still learning.",
     "lessonBn": "মনে রাখুন, আল্লাহ শেখানোর আগে আপনি জানতেন না। এ কথাটা আপনাকে নিজের জ্ঞানের জন্য শোকরগুজার রাখুক, আর যে এখনো শিখছে তার প্রতি কোমল রাখুক।"
+  },
+  "85:13": {
+    "reflectionEn": "Four Arabic words: indeed He, it is He, who begins and who repeats. The verse does not say what. Some hear the creation: the One who made me once will give me life again. Some hear the punishment of those who reject Him: begun here, repeated there. I do not have to settle it to be moved by it. On either hearing, the beginning and the return are both His. I live as if a thing ends when I stop thinking about it: a day, a hurt I caused, a promise I let drop. This verse tells me of a Lord for whom an ending is not the last word. What have I filed away as finished that I will meet again before Him?",
+    "reflectionBn": "মাত্র চারটি আরবি শব্দ: নিশ্চয়ই তিনি, তিনিই শুরু করেন, আবার ফিরিয়ে আনেন। কী শুরু করেন, আয়াত তা বলে না। কেউ এখানে শোনেন সৃষ্টির কথা: যিনি আমাকে একবার বানিয়েছেন, তিনিই আবার জীবন দেবেন। কেউ শোনেন তাঁকে অস্বীকারকারীদের শাস্তির কথা: এখানে শুরু, ওখানে আবার। এর মীমাংসা না করেও আয়াতটি আমার মনে নাড়া দিতে পারে। যেভাবেই শুনি, শুরু আর ফেরানো দুটোই তাঁর। অথচ আমি এমনভাবে চলি, যেন ভুলে গেলেই সব চুকে যায়: একটা দিন, কাউকে দেওয়া কষ্ট, না-রাখা কথা। আয়াতটি আমাকে এমন এক রবের কথা শোনায়, যাঁর কাছে কোনো কিছু ফুরিয়ে গেলেই শেষ হয়ে যায় না। কোন জিনিসটা আমি চুকে গেছে বলে তুলে রেখেছি, অথচ তাঁর সামনে তার সঙ্গে আবার দেখা হবে?",
+    "pointsEn": [
+      "What have I treated as over simply because I stopped thinking about it?",
+      "If I am to be given life a second time, what would I want this first life to have been spent on?",
+      "Is there a harm I began and never set right, and who is still living with it?",
+      "When a loss feels final, do I let the promise of a return reach me, or do I keep it for other people's grief?",
+      "When disaster strikes others, is my first thought to help them or to explain them?"
+    ],
+    "pointsBn": [
+      "কোন ব্যাপারটা আমি শুধু ভুলে গেছি বলেই শেষ হয়ে গেছে ধরে নিয়েছি?",
+      "আমাকে যদি দ্বিতীয়বার জীবন দেওয়া হয়, তবে এই প্রথম জীবনটা কিসে খরচ হয়েছে দেখতে চাইব?",
+      "এমন কোনো ক্ষতি কি আছে, যা আমি শুরু করেছি কিন্তু আর শুধরাইনি? কে আজও তার ভার বইছে?",
+      "কোনো হারানো যখন চিরদিনের মনে হয়, ফিরে পাওয়ার কথাটা কি নিজের মনে ঢুকতে দিই, নাকি তা শুধু অন্যের শোকে সান্ত্বনা দিতে তুলে রাখি?",
+      "অন্যের উপর বিপদ এলে আমার প্রথম চিন্তা কি তাদের পাশে দাঁড়ানো, নাকি কেন এমন হলো তার ব্যাখ্যা দেওয়া?"
+    ],
+    "lessonEn": "Beginning and returning both belong to Allah, so nothing is over merely because it has passed; put right today what you would not want to meet again before Him.",
+    "lessonBn": "শুরু করা আর ফিরিয়ে আনা দুটোই আল্লাহর হাতে, তাই সময় পেরোলেই কিছু চুকে যায় না। যা নিয়ে তাঁর সামনে আবার দাঁড়াতে চান না, তা আজই শুধরে নিন।"
   }
 };
 

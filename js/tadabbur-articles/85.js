@@ -895,6 +895,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "85:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Verbs, No Object",
+          "bn": "দুটি ক্রিয়া, কর্ম অনুক্ত"
+        },
+        "p": [
+          {
+            "en": "Innahu huwa yubdi'u wa-yu'id: indeed He, it is He who begins and repeats. The verse is four Arabic words. Two of them point to Him: the pronoun joined to inna, indeed, and then huwa, He, standing by itself. The other two are verbs, joined by wa, and. Nothing else is said. The verse does not name what He begins, and it does not name what He repeats. The listener is told who acts and what He does, and is left to ask what the two verbs are about.",
+            "bn": "ইন্নাহু হুওয়া ইউবদিউ ওয়া ইউঈদ: নিশ্চয়ই তিনি, তিনিই শুরু করেন এবং ফিরিয়ে আনেন। আরবিতে চারটি শব্দ। দুটি তাঁর দিকে ইশারা করে: ইন্না, মানে নিশ্চয়ই, তার সঙ্গে জোড়া সর্বনাম, আর তারপর আলাদা করে হুওয়া, তিনি। বাকি দুটি ক্রিয়া, মাঝখানে ওয়া, অর্থাৎ আর। এর বাইরে কিছু বলা নেই। কী শুরু করেন, আয়াত তার নাম নেয় না। কী ফিরিয়ে আনেন, তা-ও না। শ্রোতা জানতে পারে কে করেন আর কী করেন। ক্রিয়া দুটি কিসের কথা বলছে, সে প্রশ্ন তার মনে থেকে যায়।"
+          },
+          {
+            "en": "The words just before it are 85:12: inna batsha rabbika la-shadid, indeed the seizing of your Lord is severe. The words just after it, in 85:14, name Him the Forgiving, the Loving. How this short run of verses moves from one to the next is told in the reflection on 85:14 and is not repeated here. What matters for this verse is its place between a threat and a pardon, because the commentators supply the missing object in two ways, and at-Tabari argues his choice from those very neighbours.",
+            "bn": "ঠিক আগের আয়াত ৮৫:১২: ইন্না বাতশা রাব্বিকা লাশাদীদ, নিশ্চয়ই তোমার রবের পাকড়াও বড় কঠিন। ঠিক পরের আয়াত ৮৫:১৪ তাঁকে ডাকে ক্ষমাশীল, প্রেমময় নামে। এই ছোট আয়াতগুলো কীভাবে একটা থেকে আরেকটায় এগোয়, সে কথা ৮৫:১৪ আয়াতের আলোচনায় আছে, এখানে আর বলা হচ্ছে না। এ আয়াতের জন্য জরুরি হলো তার জায়গাটা: একদিকে হুঁশিয়ারি, অন্যদিকে ক্ষমা। কারণ না-বলা কথাটা তাফসীরকারেরা পূরণ করেন দুইভাবে, আর তাবারী নিজের পছন্দের পক্ষে দলিল টানেন আশপাশের এই আয়াতগুলো থেকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Creation, Begun and Returned",
+          "bn": "সৃষ্টির শুরু, সৃষ্টির ফেরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by saying that the people of interpretation differed over the meaning. The first group, as he sets out their view, supplies the creation. Allah brings His creation into being at the start, then causes them to die, then returns them alive after their death, ka-hay'atihim qabla mamatihim, in the form they had before they died. So between the verse's two verbs this reading places an event that the verse does not mention, which is death.",
+            "bn": "তাবারী শুরুতেই জানান, আয়াতের অর্থ নিয়ে তাফসীরের আলেমদের মধ্যে মতভেদ আছে। প্রথম দলের মত তিনি এভাবে তুলে ধরেন: এখানে সৃষ্টির কথা বলা হয়েছে। আল্লাহ তাঁর সৃষ্টিকে প্রথমে অস্তিত্বে আনেন, তারপর তাদের মৃত্যু দেন, তারপর মৃত্যুর পর আবার জীবিত করে ফিরিয়ে আনেন, কাহাইআতিহিম কাবলা মামাতিহিম, মরার আগে তারা যেমন ছিল ঠিক তেমন করে। অর্থাৎ আয়াতের দুই ক্রিয়ার মাঝখানে এই ব্যাখ্যা এমন এক ঘটনা বসায়, যার নাম আয়াতে নেই: মৃত্যু।"
+          },
+          {
+            "en": "He names two early voices for it. Ad-Dahhak supplies a single word, al-khalq, the creation. Ibn Zayd adds the times: He begins the creation when He creates it, and He returns it on the Day of Resurrection. Al-Qurtubi gives this as the view of most scholars: He creates them at the start, then returns them at the raising. Al-Baghawi writes that He creates them first in this world, then returns them alive after death. The Muyassar, Ibn Kathir and as-Sa'di also take the verse to be about the creation.",
+            "bn": "এ মতের পক্ষে তিনি প্রথম যুগের দুজনের নাম নেন। দাহহাক জুড়ে দেন একটিমাত্র শব্দ, আল-খালক, সৃষ্টি। ইবন যায়দ সময়ও বলে দেন: সৃষ্টি করার সময় তিনি সৃষ্টির সূচনা করেন, আর কিয়ামতের দিন তা ফিরিয়ে আনবেন। কুরতুবীর ভাষ্যে এটাই অধিকাংশ আলেমের মত: তিনি তাদের প্রথমে সৃষ্টি করেন, তারপর পুনরুত্থানের সময় ফিরিয়ে আনেন। বাগাভী লেখেন, তিনি প্রথমে দুনিয়ায় তাদের সৃষ্টি করেন, তারপর মৃত্যুর পরে জীবিত করে ফেরান। মুয়াসসার, ইবন কাসীর ও সা'দীও আয়াতটিকে সৃষ্টির কথা বলেই ধরেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Punishment, Here and There",
+          "bn": "শাস্তি, এখানে আর ওখানে"
+        },
+        "p": [
+          {
+            "en": "The second group supplies the punishment. At-Tabari reports it with a chain from Ibn Abbas (RA), in words nearly as short as the verse: yubdi'u al-'adhaba wa-yu'iduh, He begins the punishment and repeats it. That report names no people and no time. Al-Qurtubi also gives the view from Ibn Abbas (RA), without a chain, in a fuller form: He begins for them the punishment of the burning in this world, then repeats it upon them in the Hereafter. He adds that this is the choice of at-Tabari.",
+            "bn": "দ্বিতীয় দল বলেন, এখানে শাস্তির কথা। তাবারী সনদসহ ইবন আব্বাস (রাঃ) থেকে মতটি আনেন, প্রায় আয়াতের মতোই ছোট কথায়: ইউবদিউল আযাবা ওয়া ইউঈদুহ, তিনি শাস্তি শুরু করেন এবং আবার তা দেন। কারা পাবে, কখন পাবে, এ বর্ণনায় তা নেই। কুরতুবীও ইবন আব্বাস (রাঃ)-এর নামে মতটি দেন, সনদ ছাড়া, তবে আরও খোলাসা করে: দুনিয়ায় তিনি তাদের জন্য দহনের শাস্তি শুরু করেন, তারপর আখিরাতে আবার তা তাদের উপর ফিরিয়ে আনেন। সঙ্গে জানান, তাবারী এ মতটিই বেছে নিয়েছেন।"
+          },
+          {
+            "en": "The two forms agree on the object, and the longer form fills in what the shorter leaves open: when it begins, and when it is repeated. At-Tabari, putting the view in his own words, says that Allah begins the punishment for the people who disbelieve in Him and repeats it, and he ties this at once to 85:10. So in his hands the verse still looks back to those who persecuted believing men and women and did not repent.",
+            "bn": "শাস্তির ব্যাপারে দুই বর্ণনা একমত। ছোটটি যা খোলা রাখে, বড়টি তা পূরণ করে: কখন শুরু, আর কখন আবার। তাবারী নিজের ভাষায় মতটি বলতে গিয়ে লেখেন, যারা আল্লাহকে অস্বীকার করে তাদের জন্য তিনি শাস্তি শুরু করেন এবং আবার তা দেন। সঙ্গে সঙ্গেই তিনি কথাটা জুড়ে দেন ৮৫:১০ আয়াতের সঙ্গে। তাঁর ব্যাখ্যায় তাই আয়াতটি এখনো তাদের দিকেই ফিরে তাকায়, যারা মুমিন নারী-পুরুষের উপর নির্যাতন করেছে আর তওবা করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Argues From the Neighbours",
+          "bn": "আশপাশের আয়াত থেকে তাবারীর যুক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the two views side by side. He calls the view from Ibn Abbas (RA) the more correct in his judgement and the closer to the apparent sense of the revealed text, and he gives his grounds. The first is 85:10 with its two punishments, that of Hell and that of the burning. He reads the second as falling in this world. So the surah, as he hears it, has already spoken of a punishment here and a punishment there, and 85:13 puts that into two verbs: He began it for them in this world, and He repeats it for them in the Hereafter.",
+            "bn": "তাবারী মত দুটিকে শুধু পাশাপাশি রেখে দেন না। তাঁর বিচারে ইবন আব্বাস (রাঃ)-এর মতটিই বেশি সঠিক, কুরআনের প্রকাশ্য অর্থেরও বেশি কাছাকাছি। কারণগুলোও তিনি বলেন। প্রথম কারণ ৮৫:১০ আয়াত, যেখানে দুটি শাস্তির কথা আছে: জাহান্নামের শাস্তি আর দহনের শাস্তি। দ্বিতীয়টিকে তিনি দুনিয়ার শাস্তি বলে পড়েন। তাঁর কানে তাই সূরাটি আগেই এক শাস্তির কথা বলেছে এখানে, আরেক শাস্তির কথা ওখানে। ৮৫:১৩ আয়াত সেটাই বলছে দুটি ক্রিয়ায়: দুনিয়ায় তাদের জন্য তা শুরু করেছেন, আখিরাতে আবার তা দেবেন।"
+          },
+          {
+            "en": "The second ground is the verse just before. Allah placed these words straight after saying that His seizing is severe. At-Tabari reasons that a sentence in that position is better taken as explaining the severity already mentioned than as explaining something of which no mention has been made. The seizing has just been named; the creation, in his view, has not. On his account, then, the severity of 85:12 is given a content by 85:13: it is a punishment that comes, and then comes again.",
+            "bn": "দ্বিতীয় কারণ ঠিক আগের আয়াত। আল্লাহর পাকড়াও কঠিন, এ কথা বলার পরপরই আল্লাহ এই বাক্যটি এনেছেন। তাবারীর যুক্তি হলো, এমন জায়গায় বসা বাক্যকে সদ্য বলা সেই কঠোরতার ব্যাখ্যা ধরাই বেশি মানায়। যার কোনো উল্লেখই হয়নি, তার ব্যাখ্যা ধরা ততটা মানায় না। পাকড়াওয়ের কথা এইমাত্র এসেছে, আর সৃষ্টির কথা তাঁর মতে আসেনি। তাঁর হিসাবে তাই ৮৫:১২ আয়াতের কঠোরতা কেমন, ৮৫:১৩ তা খুলে বলে: সে শাস্তি একবার আসে, তারপর আবার আসে।"
+          },
+          {
+            "en": "The third ground is the verse just after. At-Tabari says that wa-huwa al-Ghafur al-Wadud, and He is the Forgiving, the Loving, supports his reading further, since it shows that what stands before it is a report of His punishment and the severity of His penalty. He does not spell the step out. Our own guess, not his words, is that pardon is named because punishment has just been spoken of. All three grounds are of one kind: they come from the verses around 85:13, and none rests on what the two verbs mean by themselves.",
+            "bn": "তৃতীয় কারণ ঠিক পরের আয়াত। তাবারী বলেন, ওয়া হুওয়াল গাফূরুল ওয়াদূদ, আর তিনিই ক্ষমাশীল, প্রেমময়, এ কথাটি তাঁর ব্যাখ্যাকে আরও মজবুত করে। কারণ এতে বোঝা যায়, এর আগে যা বলা হয়েছে তা আল্লাহর আযাব আর কঠিন সাজার খবর। কীভাবে বোঝা যায়, তিনি তা ভেঙে বলেন না। আমাদের নিজের অনুমান, তাঁর কথা নয়: এইমাত্র শাস্তির কথা হলো বলেই এখানে ক্ষমার নাম আসে। তিনটি কারণই এক জাতের। সবগুলো এসেছে ৮৫:১৩ আয়াতের আশপাশ থেকে, ক্রিয়া দুটির নিজস্ব অর্থ থেকে একটিও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With None to Resist",
+          "bn": "যে শক্তির সামনে বাধা নেই"
+        },
+        "p": [
+          {
+            "en": "Those who supply the creation can also connect the verse with the seizing, by another road. Ibn Kathir explains: min quwwatihi wa-qudratihi at-tammah, it is from His complete strength and power that He begins the creation and returns it as He began it, with none to hinder and none to resist. On 85:12 he had just called Him the possessor of power, for whom whatever He wills comes to be in the blink of an eye or nearer. The abridged English joins the two comments with the word thus.",
+            "bn": "যাঁরা সৃষ্টির কথা ধরেন, তাঁরাও আয়াতটিকে পাকড়াওয়ের সঙ্গে মেলাতে পারেন, তবে অন্য পথে। ইবন কাসীর বলেন, মিন কুওয়াতিহি ওয়া কুদরাতিহিত তাম্মাহ: তাঁর পূর্ণ শক্তি ও ক্ষমতার বলেই তিনি সৃষ্টির সূচনা করেন, আর যেমন শুরু করেছিলেন তেমনি তা ফিরিয়ে আনেন। ঠেকানোর কেউ নেই, বাধা দেওয়ারও কেউ নেই। এর ঠিক আগে ৮৫:১২ আয়াতে তিনি আল্লাহকে বলেছেন মহাশক্তিধর, যিনি যা চান তা চোখের পলকে বা তারও আগে হয়ে যায়। সংক্ষিপ্ত ইংরেজি সংস্করণ দুই মন্তব্যকে জুড়ে দেয় thus শব্দ দিয়ে, মানে তাই।"
+          },
+          {
+            "en": "Read this way, 85:13 does not describe the severe seizing; it shows whose seizing it is. He who made people when they were not there, and will raise them when they are gone, does not have a grip that can be slipped. That last step is our own reflection on Ibn Kathir's order, not a sentence of his. He does not answer at-Tabari's argument here. Al-Qurtubi, who reports both views, says only which has most of the scholars and which at-Tabari chose. The difference is left standing in this article too.",
+            "bn": "এভাবে পড়লে ৮৫:১৩ সেই কঠিন পাকড়াওয়ের বর্ণনা নয়, পাকড়াওটা কার তার পরিচয়। মানুষ যখন ছিল না তখন যিনি তাদের বানিয়েছেন, আর যখন থাকবে না তখন যিনি আবার ওঠাবেন, তাঁর পাকড়াও থেকে ফসকে যাওয়ার উপায় নেই। শেষ কথাটুকু ইবন কাসীরের সাজানো ধারা দেখে আমাদের নিজের ভাবনা, তাঁর বাক্য নয়। তাবারীর যুক্তির জবাব তিনি এখানে দেন না। কুরতুবী দুটি মতই তুলে ধরেন, আর শুধু জানান কোনটি অধিকাংশ আলেমের আর কোনটি তাবারীর পছন্দ। এ আলোচনাতেও মতভেদটি যেমন আছে তেমনই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Partner in Either Act",
+          "bn": "দুই কাজেই তিনি একা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's comment is a single line: huwa al-munfarid bi-ibda' al-khalq wa-i'adatih, fa-la musharika lahu fi dhalik. He alone begins the creation and returns it, and no one shares in that with Him. Ibn Kathir says that nobody can prevent the act; as-Sa'di says that nobody takes part in it. The first remark is about opposition, the second about partnership. As-Sa'di does not say which word of the verse he has in mind. Our own observation is that its words for He, given twice before any verb, point the same way.",
+            "bn": "সা'দীর মন্তব্য মাত্র এক লাইনের: হুওয়াল মুনফারিদু বিইবদাইল খালকি ওয়া ইআদাতিহ, ফালা মুশারিকা লাহু ফী যালিক। সৃষ্টির সূচনা আর তা ফিরিয়ে আনা, দুটোই তিনি একা করেন, এতে তাঁর কোনো শরিক নেই। ইবন কাসীর বলেন, এ কাজ ঠেকানোর কেউ নেই। সা'দী বলেন, এ কাজে অংশ নেওয়ারও কেউ নেই। প্রথম কথাটি বিরোধিতা নিয়ে, দ্বিতীয়টি শরিকানা নিয়ে। আয়াতের কোন শব্দ থেকে কথাটা নিয়েছেন, সা'দী তা বলেননি। আমাদের নিজের পর্যবেক্ষণ হলো, কোনো ক্রিয়া আসার আগেই আয়াতে দুবার তাঁর কথা এসেছে, আর তা একই দিকে ইশারা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Wonder 'Ikrimah Reports",
+          "bn": "ইকরিমার বর্ণনায় কাফিরদের বিস্ময়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi places another report between the two views. 'Ikrimah said: the disbelievers wondered at Allah's giving life to the dead. Al-Qurtubi adds nothing to it, and does not say that this verse came down because of it. Set where it is, it suits the creation reading, since it shows people who found the second of the two verbs hard to accept. The reflection on 30:27 also meets a report of this wonder, and tells how the first making answers it; that argument is left there.",
+            "bn": "দুই মতের মাঝখানে কুরতুবী আরেকটি বর্ণনা রাখেন। ইকরিমা বলেন, আল্লাহ যে মৃতদের জীবন দেন, তাতে কাফিররা অবাক হয়েছিল। কুরতুবী এর সঙ্গে কিছু যোগ করেন না, এ কারণে আয়াতটি নাযিল হয়েছে এমনও বলেন না। যে জায়গায় কথাটি বসেছে, তাতে তা সৃষ্টির ব্যাখ্যার সঙ্গেই মেলে, কারণ দুই ক্রিয়ার দ্বিতীয়টি মেনে নিতেই এদের কষ্ট হচ্ছিল। এই বিস্ময়ের বর্ণনা ৩০:২৭ আয়াতের আলোচনাতেও আছে। প্রথমবারের সৃষ্টি কীভাবে তার জবাব হয়, সে যুক্তি সেখানেই থাকল।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, and none names an occasion for its revelation. So whoever is asked what 85:13 means can answer honestly in two parts. Most scholars, by al-Qurtubi's account, say the creation, first made and then raised. Ibn Abbas (RA), as reported, and at-Tabari after him say the punishment, first in this world and then in the next.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদিস জুড়ে দেয়নি, নাযিল হওয়ার কোনো উপলক্ষও বলেনি। তাই কেউ ৮৫:১৩ আয়াতের অর্থ জানতে চাইলে সৎ উত্তরটা দুই ভাগে দিতে হয়। কুরতুবীর ভাষ্যে অধিকাংশ আলেম বলেন সৃষ্টির কথা: প্রথমে বানানো, পরে আবার ওঠানো। আর বর্ণনা অনুযায়ী ইবন আব্বাস (রাঃ), এবং তাঁর পথে তাবারী, বলেন শাস্তির কথা: প্রথমে দুনিয়ায়, পরে আখিরাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning Not Ours to Aim",
+          "bn": "যে হুঁশিয়ারি আমাদের হাতে নয়"
+        },
+        "p": [
+          {
+            "en": "The second reading needs a fence around it. At-Tabari ties the punishment to 85:10, where the Qur'an itself names the deed: tormenting believers and not repenting. On 85:12 he hears a warning to the Prophet's ﷺ own people, that what befell the people of the ditch could befall them. That warning is Allah's to give. When a fire, a flood or an illness strikes a person or a town today, this verse gives no one the right to call it the punishment begun.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটির চারপাশে একটা সীমারেখা দরকার। তাবারী শাস্তির কথাটা বাঁধেন ৮৫:১০ আয়াতের সঙ্গে, আর সেখানে অপরাধের নাম কুরআন নিজেই নিয়েছে: মুমিনদের উপর নির্যাতন, তারপর তওবা না করা। ৮৫:১২ আয়াতে তিনি শোনেন নবী ﷺ-এর নিজের কওমের প্রতি হুঁশিয়ারি: গর্তওয়ালাদের যা হয়েছিল, তাদেরও তা হতে পারে। এ হুঁশিয়ারি দেওয়ার মালিক আল্লাহ। আজ কোনো মানুষ বা শহরের উপর আগুন, বন্যা বা অসুখ নেমে এলে তাকে সেই শাস্তির শুরু বলার অধিকার এ আয়াত কাউকে দেয় না।"
+          },
+          {
+            "en": "The verse describes what Allah does, and it licenses nothing against any living person or community. People caught in a disaster are owed help, not a verdict. The condition in 85:10, then did not repent, is also something no onlooker can settle for another: who has turned back, and with what heart, is known to Allah. And the words that follow at once are the Forgiving, the Loving. Whoever quotes 85:13 against others while leaving out its neighbour has not let the surah finish its sentence.",
+            "bn": "আয়াতটি বলে আল্লাহ কী করেন। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এতে নেই। দুর্যোগে পড়া মানুষের পাওনা সাহায্য, রায় নয়। ৮৫:১০ আয়াতের শর্তটাও, তারপর তারা তওবা করেনি, বাইরে থেকে দেখে অন্যের বেলায় বলে দেওয়ার মতো কিছু নয়। কে ফিরে এসেছে, কেমন মন নিয়ে এসেছে, তা আল্লাহই জানেন। আর ঠিক পরের কথাগুলোই হলো ক্ষমাশীল, প্রেমময়। যে অন্যের বিরুদ্ধে ৮৫:১৩ শোনায় অথচ পাশের আয়াতটি বাদ দেয়, সে সূরাকে তার কথা শেষ করতে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Lies Between the Verbs",
+          "bn": "দুই ক্রিয়ার মাঝখানে যা আছে"
+        },
+        "p": [
+          {
+            "en": "For a reader the two readings ask different things. If the verse speaks of the creation, it speaks of the reader too: begun without being asked, and to be returned. The life now being lived is the first of two, and He who gave this will also give the second. A person grieving at a graveside can hold on to the second verb. So can someone who feels that the best years were wasted, for a return is still ahead, and it can be prepared for.",
+            "bn": "পাঠকের কাছে দুই ব্যাখ্যার চাওয়া দুই রকম। আয়াতটি যদি সৃষ্টির কথা বলে, তবে পাঠকের কথাও বলে: না চাইতেই যার শুরু হয়েছে, আর যাকে আবার ফিরিয়ে আনা হবে। এখন যে জীবন চলছে তা দুই জীবনের প্রথমটি। এটি যিনি দিয়েছেন, পরেরটিও তিনিই দেবেন। কবরের পাশে দাঁড়িয়ে যে কাঁদছে, সে দ্বিতীয় ক্রিয়াটি আঁকড়ে ধরতে পারে। যার মনে হয় জীবনের সেরা বছরগুলো নষ্ট হয়ে গেছে, সে-ও পারে। কারণ ফেরা এখনো সামনে, আর তার জন্য তৈরি হওয়ার সুযোগ আছে।"
+          },
+          {
+            "en": "If the verse speaks of the punishment, it asks what harm has been begun and left without repentance. A wrong can be over for the person who did it and not over before Allah. On either reading, the beginning is His and the return is His. What is left in a servant's hands lies between the two verbs: this day, the people met in it, the apology still owed. The next verse opens with pardon, and the reflection on 85:14 tells whom that pardon reaches.",
+            "bn": "আর আয়াতটি যদি শাস্তির কথা বলে, তবে প্রশ্ন হলো, কোন ক্ষতি শুরু করে তওবা ছাড়াই ফেলে রাখা হয়েছে? যে অন্যায় করেছে তার কাছে ব্যাপারটা চুকে যেতে পারে, অথচ আল্লাহর কাছে চুকে যায়নি। যে ব্যাখ্যাই ধরি, শুরু তাঁর, ফেরানোও তাঁর। বান্দার হাতে থাকে দুই ক্রিয়ার মাঝখানের সময়টুকু: আজকের দিন, আজ যাদের সঙ্গে দেখা, যে মাফ চাওয়া এখনো বাকি। পরের আয়াত শুরু হয় ক্ষমা দিয়ে। সে ক্ষমা কার কাছে পৌঁছায়, তা আছে ৮৫:১৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      }
+    ]
+  },
   "85:14": {
     "sections": [
       {
