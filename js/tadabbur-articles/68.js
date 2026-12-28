@@ -3095,6 +3095,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "68:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "So, After the Scene",
+          "bn": "দৃশ্যের পর ‘কাজেই’"
+        },
+        "p": [
+          {
+            "en": "Fa-dharni wa man yukadhdhibu bi-hadha l-hadith, sanastadrijuhum min haythu la ya'lamun: so leave Me with whoever denies this discourse; We will draw them on from where they do not know. The verse has ten Arabic words. The two before it, 68:42 and 68:43, showed people called to prostration on the Day and unable to answer. With one small fa, so, the surah steps out of that scene and speaks to the Prophet ﷺ about people still walking around Makkah.",
+            "bn": "ফাযারনী ওয়া মাইঁ ইউকাযযিবু বিহাযাল হাদীস, সানাসতাদরিজুহুম মিন হাইসু লা ইয়ালামূন: কাজেই এ বাণীকে যে অস্বীকার করে তাকে আমার হাতে ছেড়ে দিন, আমি তাদের ধাপে ধাপে এমন দিক থেকে টেনে নেব যা তারা জানে না। আরবিতে আয়াতটি দশটি শব্দের। আগের দুই আয়াত ৬৮:৪২ ও ৬৮:৪৩-এ ছিল সেদিনের দৃশ্য, মানুষকে সিজদায় ডাকা হচ্ছে আর তারা পারছে না। ছোট্ট একটি ‘ফা’, মানে কাজেই, সূরাকে সেই দৃশ্য থেকে বের করে আনে। কথা এবার নবী ﷺ-এর সঙ্গে, মক্কায় তখনো চলাফেরা করা মানুষদের নিয়ে।"
+          },
+          {
+            "en": "The verse falls into two halves. The first is a request made of the Prophet ﷺ: leave Me with him. The second says what will happen once he has stepped aside. Early in the surah he was told not to obey the deniers (68:8). Here he is told whose concern they are. The voice moves as well, and this is our own observation: leave Me, then We will draw them on, then in 68:45, I will give them time. The singular stands on both sides of the plural.",
+            "bn": "আয়াতটির দুই ভাগ। প্রথম ভাগে নবী ﷺ-কে বলা হচ্ছে, তাকে আমার হাতে ছেড়ে দিন। দ্বিতীয় ভাগ জানায়, তিনি সরে দাঁড়ালে কী ঘটবে। সূরার শুরুর দিকে তাঁকে বলা হয়েছিল অস্বীকারকারীদের কথা না মানতে (৬৮:৮)। এখানে বলা হচ্ছে, তাদের ব্যাপারটা আসলে কার হাতে। বক্তার সর্বনামও বদলায়, এটুকু আমাদের নিজেদের লক্ষ করা: প্রথমে ‘আমাকে ছেড়ে দিন’, তারপর বহুবচনে ‘আমরা টেনে নেব’, আবার ৬৮:৪৫-এ একবচনে ‘আমি সময় দেব’। বহুবচনের দুই পাশেই একবচন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Threat in Everyday Speech",
+          "bn": "রোজকার ভাষায় এক হুমকি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the first half from ordinary speech. The meaning, he says, is: entrust to Me, O Muhammad, the affair of these people who deny the Qur'an. It is like a man who is threatening someone and says to a third person, leave me and him, leave me alone with him, meaning that he intends to bring him harm. So nobody was physically holding anything back. The phrase tells the listener that the speaker has taken the matter up himself.",
+            "bn": "প্রথম ভাগটা তাবারী বোঝান মানুষের রোজকার কথা দিয়ে। তাঁর মতে অর্থ হলো: হে মুহাম্মাদ, কুরআন অস্বীকারকারী এই লোকদের ব্যাপার আমার উপর ছেড়ে দিন। কেউ যখন কাউকে হুমকি দেয়, তখন তৃতীয় একজনকে বলে, আমাকে আর ওকে ছেড়ে দাও, ওকে আমার হাতে দাও। মানে, সে ওই লোকের অনিষ্ট করতে চায়। কেউ যে সত্যি সত্যি কাউকে আটকে রেখেছিল, তা নয়। এমন কথায় শ্রোতা বোঝে, বক্তা ব্যাপারটা নিজের হাতে তুলে নিয়েছেন।"
+          },
+          {
+            "en": "The grammar carries the same picture. At-Tabari puts man, whoever, in the accusative and compares an Arab saying: if you were left with your opinion, you would not succeed, which means, if I had handed you over to your opinion. Al-Qurtubi allows two parsings: whoever is an object of accompaniment, leave Me together with him, or it is joined to the pronoun Me. Ibn Kathir hears the tone: this is a severe threat. Leave Me and him to each other, he paraphrases, for I know best how to draw him on.",
+            "bn": "ব্যাকরণও একই ছবি আঁকে। তাবারী ‘মান’ (যে) শব্দটিকে মানসূব ধরেন আর আরবদের একটি কথার সঙ্গে মেলান: তোমাকে তোমার মতের সঙ্গে ছেড়ে দিলে তুমি সফল হতে না। অর্থাৎ, তোমাকে যদি তোমার মতের হাতেই সঁপে দিতাম। কুরতুবী দুটি বিশ্লেষণের সুযোগ রাখেন। হয় ‘মান’ এখানে সঙ্গ বোঝায়, তার সঙ্গে আমাকে ছেড়ে দিন, নয়তো তা ‘আমাকে’ সর্বনামের সঙ্গে যুক্ত। ইবন কাসীর শোনেন কথার সুর: এটি কঠিন হুমকি। তাঁর ব্যাখ্যায়, আমাকে আর তাকে ছেড়ে দিন, তাকে কীভাবে ধাপে ধাপে টানতে হয় তা আমিই ভালো জানি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Weight Off His Heart",
+          "bn": "যে ভার নামিয়ে রাখতে বলা হলো"
+        },
+        "p": [
+          {
+            "en": "What is a threat towards one side is relief for the other. Al-Baghawi quotes the grammarian az-Zajjaj on what the words ask of the Prophet ﷺ: do not occupy your heart with them. Al-Qurtubi calls the sentence a tasliyah, a consolation for him, meaning: I will repay them and take retribution from them. As-Sa'di adds a word about time: their recompense is upon Me, so do not seek to hasten it for them. Ma'arif al-Qur'an takes leave Me as an idiom that means, rely on Allah.",
+            "bn": "এক পক্ষের জন্য যা হুমকি, অন্য পক্ষের জন্য তা-ই স্বস্তি। কথাটা নবী ﷺ-এর কাছে কী চায়, বাগাভী তা জানান ব্যাকরণবিদ যাজ্জাজের ভাষায়: ওদের নিয়ে আপনার মনকে ব্যস্ত রাখবেন না। কুরতুবী বাক্যটিকে বলেন তাসলিয়া, নবী ﷺ-এর জন্য সান্ত্বনা। মানে, আমিই তাদের প্রতিফল দেব, আমিই তাদের থেকে প্রতিশোধ নেব। সা'দী সময়ের কথাটা যোগ করেন: তাদের প্রতিদান আমার জিম্মায়, তাই তাদের জন্য তাড়াহুড়া করবেন না। মাআরিফুল কুরআনের মতে ‘আমাকে ছেড়ে দিন’ একটি বাগধারা, যার অর্থ আল্লাহর উপর ভরসা রাখুন।"
+          },
+          {
+            "en": "A verse this article adds shows how heavy that load could be. In 18:6 the Prophet ﷺ is told that perhaps he would destroy himself with grief over them, if they do not believe in this discourse. The closing words there, bi-hadha l-hadith, are the very words of our verse. There they name what he grieved over; here they name what is lifted from him. He goes on reciting and calling. What he is asked to set down is the settling of accounts with those who refuse.",
+            "bn": "সেই ভার কতটা ছিল, তা বোঝাতে এ লেখা আরেকটি আয়াত পাশে রাখছে। ১৮:৬ আয়াতে নবী ﷺ-কে বলা হয়, তারা এ বাণীতে ঈমান না আনলে তাদের পেছনে দুঃখ করতে করতে আপনি হয়তো নিজেকেই শেষ করে দেবেন। সেখানকার ‘বিহাযাল হাদীস’ আর আমাদের আয়াতের শব্দ হুবহু এক। ওখানে শব্দটি জানায় তাঁর দুঃখ কী নিয়ে, এখানে জানায় কোন বোঝা তাঁর কাঁধ থেকে নামানো হলো। তিলাওয়াত আর দাওয়াত চলতেই থাকবে। নামিয়ে রাখতে বলা হচ্ছে শুধু অস্বীকারকারীদের সঙ্গে হিসাব চুকানোর ভার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "This Discourse, or That Day",
+          "bn": "এই বাণী, নাকি সেই দিন"
+        },
+        "p": [
+          {
+            "en": "What exactly is being denied? Al-hadith is something spoken, a discourse. Al-Qurtubi gives as-Suddi's answer first, the Qur'an, and then a second under it is said: the Day of Resurrection. At-Tabari, al-Baghawi, Ibn Kathir, as-Sa'di and al-Muyassar all explain it as the Qur'an and mention nothing else. Al-Qurtubi names no one for the second view and does not argue against it. Both are kept here as he left them, one with a name and wide company, one without.",
+            "bn": "অস্বীকারটা ঠিক কিসের? হাদীস মানে বলা কথা, বাণী। কুরতুবী প্রথমে দেন সুদ্দীর উত্তর, কুরআন। তারপর ‘বলা হয়’ বলে আনেন দ্বিতীয় মত, কিয়ামতের দিন। তাবারী, বাগাভী, ইবন কাসীর, সা'দী আর মুয়াসসার সবাই এর অর্থ করেন কুরআন, অন্য কিছুর কথা তোলেন না। দ্বিতীয় মতটি কার, কুরতুবী তা বলেননি, আবার খণ্ডনও করেননি। তিনি যেভাবে রেখেছেন, এখানেও মত দুটি সেভাবেই থাকল। একটির সঙ্গে নাম আছে, সঙ্গীও অনেক। অন্যটির সঙ্গে কারও নাম নেই।"
+          },
+          {
+            "en": "The surah around the verse has room for each, and what follows is our own reading of the setting. On the first, 68:15 has already let us hear a denier call Allah's verses tales of the former peoples, and 68:52 will end the surah by calling it a reminder to the worlds. On the second, the lines just before are about that very Day. The reflection on 53:59 looks more closely at the Qur'an calling itself hadith.",
+            "bn": "আশপাশের আয়াতে দুটি মতেরই জায়গা আছে। এ অংশটুকু প্রসঙ্গ দেখে আমাদের নিজেদের পাঠ। প্রথম মতের দিকে তাকালে, ৬৮:১৫ আয়াতে আমরা আগেই শুনেছি একজন অস্বীকারকারী আল্লাহর আয়াতকে বলছে আগের লোকদের কাহিনি। আর ৬৮:৫২ সূরাটি শেষ করবে একে বিশ্ববাসীর জন্য উপদেশ বলে। দ্বিতীয় মতের দিকে তাকালে, ঠিক আগের আয়াতগুলো তো সেই দিনেরই কথা। কুরআন নিজেকে হাদীস বলছে, এ বিষয়ে আরও কথা আছে ৫৩:৫৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Notice also how the grammar counts people. Whoever denies is singular: one person, facing one discourse. Then the sentence turns plural, We will draw them on. Ibn Kathir keeps the singular in his paraphrase of the threat, Me and him, as though each case were known on its own. Denial is done one heart at a time, and the verse describes it as an act, he denies, before it says anything about a group. No tribe, city or family is named in its ten words.",
+            "bn": "আয়াতে মানুষ গোনার ধরনটাও খেয়াল করার মতো। ‘যে অস্বীকার করে’ একবচন: একজন মানুষ, সামনে একটি বাণী। তারপর বাক্য চলে যায় বহুবচনে, ‘তাদের টেনে নেব’। হুমকির ব্যাখ্যায় ইবন কাসীর একবচনই রাখেন, আমি আর সে, যেন প্রত্যেকের ব্যাপার আলাদা করে জানা। অস্বীকার ঘটে একেকটি অন্তরে। আয়াত আগে কাজটার কথা বলে, সে অস্বীকার করে, তারপর আসে দলের কথা। দশটি শব্দের কোথাও কোনো গোত্র, শহর বা পরিবারের নাম নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Slowly Led, How Taken?",
+          "bn": "ধীরে টানা, ধরা কীভাবে"
+        },
+        "p": [
+          {
+            "en": "The second half rests on the verb sanastadrijuhum. The reflection on 7:182, where the same clause appears, opens up its root; here al-Qurtubi adds some notes of his own. Istidraj, he says, is to leave off hurrying. Its origin is moving from one state to another, like going by degrees, and a daraja is one station after another. People also say that one man did this to another when he drew out what he had, a little at a time.",
+            "bn": "দ্বিতীয় ভাগ দাঁড়িয়ে আছে সানাসতাদরিজুহুম ক্রিয়ার উপর। একই বাক্য আছে ৭:১৮২ আয়াতে, শব্দটির মূল নিয়ে কথা সেখানকার আলোচনায় হয়েছে। এখানে কুরতুবী আরও কিছু যোগ করেন। তাঁর মতে ইসতিদরাজ মানে তাড়াহুড়া না করা। এর গোড়ার অর্থ এক অবস্থা থেকে আরেক অবস্থায় যাওয়া, যেমন ধাপে ধাপে চলা। আর দারাজা হলো একটির পর একটি স্তর। একজন যখন আরেকজনের কাছে যা আছে তা অল্প অল্প করে বের করে আনে, তখনও আরবরা এ শব্দ বলে।"
+          },
+          {
+            "en": "On what the clause means, the glosses differ in weight. Al-Qurtubi begins: We will take them while they are heedless and do not know. Al-Baghawi says simply, We will take them with the punishment. At-Tabari has, We will plan against them from where they do not know, and al-Qurtubi relays from Ibn 'Abbas (RA) a close neighbour of that, using the verb of makr. How the commentators understand such words when Allah says them of Himself is set out in the reflection on 7:98.",
+            "bn": "বাক্যটির অর্থ বলতে গিয়ে একেকজন একেক জায়গায় জোর দেন। কুরতুবী শুরু করেন এভাবে: তারা যখন গাফেল, কিছুই জানে না, তখন আমি তাদের ধরব। বাগাভী সোজা বলেন, আমি তাদের আযাব দিয়ে ধরব। তাবারীর ভাষায়, তারা জানে না এমন দিক থেকে আমি তাদের বিরুদ্ধে কৌশল করব। ইবন আব্বাস (রাঃ) থেকে কুরতুবী এর কাছাকাছি একটি কথা আনেন, সেখানে ক্রিয়াটি ‘মকর’ থেকে। আল্লাহ নিজের ব্যাপারে এমন শব্দ বললে তাফসীরকারেরা কী বোঝেন, তা আছে ৭:৯৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "One difference should stay open. At-Tabari ends his account with a sudden seizure: then He takes them all at once, while they are unaware. Al-Qurtubi records, under it is said, the opposite picture: that We take them little by little and do not come upon them suddenly. In the first the approach is slow and the end is abrupt; in the second the taking itself is slow. Neither commentator mentions the other view here, and the verse's own closing words, from where they do not know, are true of both.",
+            "bn": "একটি মতভেদ খোলাই থাকা উচিত। তাবারীর বর্ণনা শেষ হয় আচমকা ধরায়: তারপর তিনি তাদের হঠাৎ ধরে ফেলেন, তারা টেরও পায় না। কুরতুবী ‘বলা হয়’ বলে উল্টো ছবিটা আনেন: আমি তাদের অল্প অল্প করে ধরি, হঠাৎ চড়াও হই না। প্রথম ছবিতে এগোনোটা ধীর, শেষটা আকস্মিক। দ্বিতীয় ছবিতে ধরাটাই ধীর। দুজনের কেউই এখানে অন্য মতটির কথা তোলেননি। আর আয়াতের শেষ কথা, যেদিক থেকে তারা জানে না, দুই ছবিতেই খাটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Honour That Was Not One",
+          "bn": "যে সম্মান সম্মান ছিল না"
+        },
+        "p": [
+          {
+            "en": "Why do they not know? Because what reaches them looks good. At-Tabari says Allah lets them enjoy the goods of this world until they suppose it was given for some good they have with Him, and so they go on in their excess. Al-Muyassar lists wealth, children and blessings, and says they do not sense that these are a cause of their ruin. Ibn Kathir puts it in a pair of opposites: they believe it is an honour from Allah, while in truth it is a humiliation.",
+            "bn": "তারা জানে না কেন? কারণ যা আসে, দেখতে তা ভালো। তাবারী বলেন, আল্লাহ তাদের দুনিয়ার সামগ্রী ভোগ করতে দেন। শেষে তারা ধরে নেয়, আল্লাহর কাছে তাদের কোনো কল্যাণ আছে বলেই এসব পেয়েছে, আর সীমালঙ্ঘনে আরও এগিয়ে যায়। মুয়াসসার গুনে দেখান সম্পদ, সন্তান আর নিয়ামত। এগুলোই যে তাদের ধ্বংসের কারণ, তা তারা টের পায় না। ইবন কাসীর কথাটা বলেন দুটি বিপরীত শব্দে: তারা ভাবে এ আল্লাহর দেওয়া সম্মান, অথচ আসলে তা অপমান।"
+          },
+          {
+            "en": "Ibn Kathir then lets two passages explain this one: 23:55 and 23:56, where people take wealth and sons for good things rushed to them, and 6:44, where the doors of everything open to those who forgot the reminder. The first pair has its own reflections, so they are only named here. This surah has its own example too, and the link is ours: the man of 68:14 and 68:15 had wealth and sons, and what he said on hearing the verses was, tales.",
+            "bn": "এরপর ইবন কাসীর এ আয়াত বোঝান কুরআনেরই দুটি জায়গা দিয়ে। একটি ২৩:৫৫ ও ২৩:৫৬, সেখানে মানুষ সম্পদ আর সন্তানকে ভাবে তাদের দিকে ছুটে আসা কল্যাণ। অন্যটি ৬:৪৪, সেখানে উপদেশ ভুলে যাওয়া লোকদের সামনে সবকিছুর দরজা খুলে যায়। প্রথম দুই আয়াতের আলাদা আলোচনা আছে, তাই এখানে শুধু নামটুকু থাকল। এ সূরার ভেতরেও নমুনা আছে, যোগসূত্রটা আমাদের: ৬৮:১৪ ও ৬৮:১৫ আয়াতের লোকটির সম্পদ ছিল, সন্তান ছিল, আর আয়াত শুনে সে বলেছিল, এসব কাহিনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindness, Praise and Cover",
+          "bn": "অনুগ্রহ, প্রশংসা আর পর্দা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gathers three early voices on how the drawing-on feels from inside. Sufyan ath-Thawri says blessings are poured on them and they are made to forget thanks, a saying the reflection on 7:182 dwells on. Abu Rawq says that whenever they commit a new sin, a new blessing is given to them, and they are made to forget to ask forgiveness. Set the two side by side and they name two silences. Something good arrived and nobody said thank you; something wrong was done and nobody said forgive me.",
+            "bn": "এই টান ভেতর থেকে কেমন লাগে, তা নিয়ে কুরতুবী আগের যুগের তিনজনের কথা একত্র করেন। সুফিয়ান সাওরী বলেন, তাদের উপর নিয়ামত ঢেলে দেওয়া হয় আর শোকর ভুলিয়ে দেওয়া হয়। ৭:১৮২ আয়াতের আলোচনায় এ কথা নিয়ে আরও আছে। আবু রাওক বলেন, তারা যতবার নতুন গুনাহ করে, ততবার নতুন নিয়ামত পায়, আর ইস্তিগফার ভুলিয়ে দেওয়া হয়। কথা দুটি পাশাপাশি রাখলে দুটি নীরবতা ধরা পড়ে। ভালো কিছু এল, কেউ শোকর করল না। মন্দ কিছু হলো, কেউ মাফ চাইল না।"
+          },
+          {
+            "en": "The third voice is al-Hasan, and he does not mention wealth at all: \"How many a person is drawn on by being treated kindly, how many a person is put to the test by being praised, and how many a person is deceived by being covered\" (our translation). Kindness, praise and cover are all things we ask for. People can lack money and still have all three. His words are general and name no one, which lets a believer hear them about himself.",
+            "bn": "তৃতীয়জন হাসান। তাঁর কথায় সম্পদের নামই নেই: \"কত মানুষকে অনুগ্রহ করে ধাপে ধাপে টেনে নেওয়া হয়, কত মানুষ প্রশংসা পেয়ে পরীক্ষায় পড়ে, আর কত মানুষ দোষ ঢাকা থাকায় ধোঁকা খায়\" (আমাদের অনুবাদ)। অনুগ্রহ, প্রশংসা আর দোষ ঢাকা থাকা, তিনটিই আমরা চাই। টাকাপয়সা না থাকলেও এ তিনটি মানুষের থাকতে পারে। কথাটা তিনি সাধারণভাবে বলেছেন, কারও নাম নেননি। তাই একজন মুমিন এটা নিজের ব্যাপারেই শুনতে পারেন।"
+          },
+          {
+            "en": "The last of the three is the easiest to miss. A fault that stayed hidden can be read in two ways: as a mercy that leaves room to put it right, or as a sign that it did not matter. The covering is the same in both, and what differs is what the person does next. The remedy lies in the words Abu Rawq and ath-Thawri say were forgotten, asking forgiveness and giving thanks, and both are still within reach of anyone who remembers them.",
+            "bn": "তিনটির মধ্যে শেষেরটাই সবচেয়ে সহজে চোখ এড়ায়। যে দোষ গোপন থেকে গেছে, তাকে দুভাবে পড়া যায়। হয় তা রহমত, শুধরে নেওয়ার সুযোগ। নয়তো মনে হয়, ওটা তেমন কিছু ছিল না। পর্দা দুই বেলাতেই এক, তফাত হয় মানুষটি এরপর কী করে তাতে। আবু রাওক আর সাওরী যে দুটি জিনিস ভুলে যাওয়ার কথা বলেন, প্রতিকারও সেখানেই: ইস্তিগফার আর শোকর। যার মনে পড়ে, তার জন্য দুটিই এখনো হাতের নাগালে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Badr, or No Date Given",
+          "bn": "বদর, নাকি তারিখহীন"
+        },
+        "p": [
+          {
+            "en": "Did this come to pass at a known time? Al-Baghawi and al-Qurtubi both say so in the same few words: and they were punished on the day of Badr. At-Tabari, Ibn Kathir, as-Sa'di and al-Muyassar give no event for this verse and leave the threat undated. None of the commentaries read here reports an occasion on which it was revealed. So Badr stands as two commentators' account of how the warning was carried out, and not as a story of why the verse came down.",
+            "bn": "এটা কি জানা কোনো সময়ে ঘটেছিল? বাগাভী আর কুরতুবী দুজনেই একই অল্প কথায় বলেন, হ্যাঁ: তারপর বদরের দিন তাদের আযাব দেওয়া হলো। তাবারী, ইবন কাসীর, সা'দী আর মুয়াসসার এ আয়াতে কোনো ঘটনার নাম নেন না, হুমকিটা তারিখ ছাড়াই থাকে। আয়াতটি কোন উপলক্ষে নাযিল হলো, এখানে পড়া কোনো তাফসীরে তার বর্ণনা নেই। তাই বদরের কথাটা দুজন তাফসীরকারের মতে সতর্কবাণী কীভাবে ফলল তার বিবরণ। আয়াত কেন নাযিল হলো, সে কাহিনি নয়।"
+          },
+          {
+            "en": "No commentary read here attaches a sound hadith to this verse itself. Ibn Kathir, on the next verse, cites the Prophet's ﷺ words about the respite an oppressor is given before he is seized; al-Bukhari records them (4686), and the reflection on 22:44 has the wording. Al-Qurtubi also relays a report about a man of the Children of Israel who wondered why he went unpunished. He gives it no chain, collector or grading, so it is only mentioned here and nothing is built on it.",
+            "bn": "এখানে পড়া কোনো তাফসীর খোদ এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। পরের আয়াতে ইবন কাসীর নবী ﷺ-এর একটি কথা আনেন, যালিমকে ধরার আগে যে অবকাশ দেওয়া হয় তা নিয়ে। বুখারী সেটি বর্ণনা করেছেন (৪৬৮৬), পুরো কথাটি আছে ২২:৪৪ আয়াতের আলোচনায়। কুরতুবী আরেকটি বর্ণনা আনেন বনী ইসরাঈলের এক লোকের, যে ভাবছিল তার শাস্তি হচ্ছে না কেন। তিনি এর সনদ, সংকলক বা মান কিছুই দেননি। তাই এখানে শুধু উল্লেখ থাকল, এর উপর কোনো কথা দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His to Settle, Not Ours",
+          "bn": "ফয়সালা তাঁর, আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what Allah says He will do with those who deny this discourse, and it licenses nothing against any living person or community. It hands no one a tool for reading a neighbour's comfort as a trap or a neighbour's trouble as a sentence. Its first word to the Prophet ﷺ was leave. If he was told to leave the deniers of his own day with Allah, a later reader has no claim to take their case back.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ বাণী যারা অস্বীকার করে, আল্লাহ তাদের সঙ্গে কী করবেন বলেছেন, আয়াত সেটুকুই জানায়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। প্রতিবেশীর সুখকে ফাঁদ কিংবা প্রতিবেশীর কষ্টকে শাস্তি বলে পড়ার হাতিয়ারও এ আয়াত কাউকে দেয় না। নবী ﷺ-এর প্রতি এর প্রথম কথাই ছিল, ছেড়ে দিন। নিজের যুগের অস্বীকারকারীদের যদি তাঁকেই আল্লাহর হাতে ছেড়ে দিতে বলা হয়, পরের যুগের পাঠক সে মামলা ফিরিয়ে নেওয়ার কে?"
+          },
+          {
+            "en": "Two things are left for that reader. When someone mocks what you hold true, say what you have to say, and then let az-Zajjaj's advice do its work: do not let them fill your heart. And when life is going well, ask al-Hasan's questions of yourself. Who has been kind to me, who has praised me, what has been kept covered for me, and have I answered with thanks and with asking forgiveness? The surah's own next instruction to the Prophet ﷺ, in 68:48, is patience.",
+            "bn": "সেই পাঠকের জন্য থাকে দুটি কাজ। আপনি যা সত্য মানেন তা নিয়ে কেউ বিদ্রূপ করলে, যা বলার বলুন। তারপর যাজ্জাজের কথাটা মনে রাখুন, ওদের দিয়ে মন ভরে রাখবেন না। আর জীবন যখন ভালো চলছে, হাসানের কথাগুলো প্রশ্ন বানিয়ে নিজেকে করুন। কে আমার উপর অনুগ্রহ করেছে, কে প্রশংসা করেছে, আমার কোন দোষ ঢাকা আছে? জবাবে আমি কি শোকর করেছি, ইস্তিগফার করেছি? সূরায় নবী ﷺ-এর জন্য এর পরের নির্দেশ আসে ৬৮:৪৮ আয়াতে, আর তা হলো সবর।"
+          }
+        ]
+      }
+    ]
+  },
   "68:48": {
     "sections": [
       {

@@ -68205,6 +68205,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah that your hardship never becomes anyone's reason to doubt the truth, and ask Him in the same prayer to forgive you.",
     "lessonBn": "আল্লাহর কাছে চান, আপনার কষ্ট যেন কারও সত্যকে সন্দেহ করার কারণ না হয়। আর একই দোয়ায় নিজের গুনাহের জন্য মাফ চান।"
+  },
+  "68:44": {
+    "reflectionEn": "Leave Me with him. The words are spoken to someone who has been mocked for what he recites, and they lift a weight from him: this is no longer yours to settle. Then the verse turns to the one who denies, and says he will be drawn on from where he does not know. No crash is described and no alarm. That makes me stop. I tend to look for warnings in what goes wrong, and seldom in what goes smoothly. So the verse leaves me with two tasks. When people turn away from the truth, I can do my part and leave the outcome with Allah. And when my own days are easy, I can ask whether I am still giving thanks, and still asking to be forgiven.",
+    "reflectionBn": "তাকে আমার হাতে ছেড়ে দিন। কথাটা বলা হচ্ছে এমন একজনকে, যিনি আয়াত শুনিয়ে বিদ্রূপ সয়েছেন। কথাটা তাঁর কাঁধ থেকে ভার নামিয়ে দেয়: এর ফয়সালা আর আপনার কাজ নয়। তারপর আয়াত ফেরে অস্বীকারকারীর দিকে। তাকে ধাপে ধাপে টেনে নেওয়া হবে এমন দিক থেকে, যা সে জানে না। কোনো ধস নেই, কোনো বিপদঘণ্টা নেই। এখানেই আমি থমকে যাই। কিছু খারাপ হলে আমি সতর্ক হই, সব মসৃণ চললে খুব কমই হই। আয়াতটি তাই আমার হাতে দুটি কাজ দেয়। মানুষ সত্য থেকে মুখ ফেরালে আমি আমার অংশটুকু করব, ফলটা ছেড়ে দেব আল্লাহর উপর। আর নিজের দিন যখন সহজ, তখন দেখব আমি এখনো শোকর করছি কি না, এখনো মাফ চাইছি কি না।",
+    "pointsEn": [
+      "Whose rejection or mockery am I still carrying in my heart, long after I have said what I needed to say?",
+      "What has been going so smoothly for me lately that I have stopped looking at it honestly?",
+      "Which came more easily to me this week: enjoying what I was given, or thanking Allah for it?",
+      "Is there a fault of mine that stayed hidden, and did I treat that as a chance to put it right or as permission to go on?",
+      "When I see someone else doing well, do I wish them good, or do I start guessing what Allah means by it?"
+    ],
+    "pointsBn": [
+      "যা বলার ছিল তা তো কবেই বলেছি, তবু কার অবহেলা বা বিদ্রূপ আমি এখনো মনে বয়ে বেড়াচ্ছি?",
+      "ইদানীং আমার কোন ব্যাপারটা এত মসৃণ চলছে যে সেটার দিকে সৎ চোখে তাকানোই ছেড়ে দিয়েছি?",
+      "এ সপ্তাহে কোনটা আমার জন্য বেশি সহজ ছিল: যা পেয়েছি তা ভোগ করা, নাকি তার জন্য আল্লাহর শোকর করা?",
+      "আমার কোনো দোষ কি গোপন থেকে গেছে? সেটাকে আমি কি শুধরানোর সুযোগ ভেবেছি, নাকি চালিয়ে যাওয়ার অনুমতি?",
+      "অন্য কাউকে ভালো থাকতে দেখলে আমি কি তার মঙ্গল চাই, নাকি আল্লাহ এর দ্বারা কী বোঝাচ্ছেন তা আন্দাজ করতে বসি?"
+    ],
+    "lessonEn": "Leave those who reject the truth to Allah and free your heart of them; when your own life runs smoothly, keep giving thanks and asking forgiveness.",
+    "lessonBn": "যারা সত্য অস্বীকার করে তাদের আল্লাহর হাতে ছেড়ে দিন, মনকে ভারমুক্ত রাখুন। আর নিজের জীবন যখন মসৃণ চলে, তখন শোকর আর ইস্তিগফার জারি রাখুন।"
   }
 };
 
