@@ -159,6 +159,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Before the Scenes",
+          "bn": "দৃশ্য শুরুর আগে তিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Laysa li-waq'atiha kadhibah: there is, for its occurrence, no kadhibah. The verse has three words in Arabic. The first denies. The second, waq'ah, is a happening or a falling, built from the same root as the Waqi'ah of 56:1, and its pronoun points back to that Day; al-Baghawi explains it simply as its coming. The third belongs to the family of kadhib, a lie. What exactly it says is the question on which the commentaries read here spend nearly all their words.",
+            "bn": "লাইসা লিওয়াক'আতিহা কাযিবাহ: তার সংঘটনে কোনো কাযিবাহ নেই। আরবিতে শব্দ তিনটি। প্রথমটি না-বাচক। দ্বিতীয়টি ওয়াক'আহ, অর্থাৎ ঘটা বা এসে পড়া। ৫৬:১ আয়াতের ওয়াকিআহ যে ধাতুর, এটিও সেই ধাতুর, আর এর সর্বনামটি ফিরে যায় ওই দিনের দিকেই। বাগাভী সহজ করে বলেন, এর মানে তার আসা। তৃতীয় শব্দটি কাযিব, মানে মিথ্যা, এই পরিবারের। শব্দটি এখানে ঠিক কী বলছে, এখানে পড়া তাফসীরগুলোর প্রায় সব কথা সেই প্রশ্ন ঘিরেই।"
+          },
+          {
+            "en": "Its place matters too. 56:1 opens with a when and leaves the listener waiting. What the Day does to people comes in 56:3, and what happens to the earth and the mountains begins at 56:4. Between the name and the scenes stands this one short line, and it describes nothing. It only says how firm the event is. A listener who goes on to hear of shaken ground and scattered mountains has already been told how to hear it: as something that will happen.",
+            "bn": "আয়াতটি কোথায় বসেছে, তা-ও দেখার মতো। ৫৬:১ শুরু হয় 'যখন' দিয়ে, শ্রোতা অপেক্ষায় থাকেন। দিনটি মানুষের কী করবে, সে কথা আসে ৫৬:৩ আয়াতে। জমিন আর পাহাড়ের কী হবে, তা শুরু হয় ৫৬:৪ থেকে। নাম আর দৃশ্যের মাঝখানে দাঁড়িয়ে আছে এই একটি ছোট্ট বাক্য, আর এতে কোনো দৃশ্য নেই। ঘটনাটি কতটা পাকা, শুধু সেটুকুই বলা। এরপর যিনি কাঁপা জমিন আর উড়ে যাওয়া পাহাড়ের কথা শুনবেন, তিনি আগেই জেনে গেছেন কীভাবে শুনতে হবে: এ ঘটবেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Doer's Shape, an Act's Meaning",
+          "bn": "গড়ন কর্তার, অর্থ কাজের"
+        },
+        "p": [
+          {
+            "en": "Kadhibah looks like a word for someone who lies. Most of the commentators read it here as the name of the act instead. At-Tabari says that in this place it is a verbal noun, like 'aqibah, an outcome, and 'afiyah, well-being, and Ibn Kathir quotes him for it. Ma'arif al-Qur'an gives the same two examples. Al-Baghawi calls it a noun like 'afiyah and nazilah, a calamity that comes down. Read so, the verse speaks of no liar. It says that lying, or denying, has no place here.",
+            "bn": "কাযিবাহ দেখতে এমন এক শব্দ, যার মানে হওয়ার কথা মিথ্যা বলে এমন কেউ। কিন্তু বেশির ভাগ তাফসীরকার এখানে একে পড়েন কাজটির নাম হিসেবে। তাবারী বলেন, এ জায়গায় এটি মাসদার, যেমন আকিবাহ (পরিণাম) ও আফিয়াহ (সুস্থতা)। ইবন কাসীর তাঁর এ কথা উদ্ধৃত করেন, মাআরিফুল কুরআনও একই দুটি উদাহরণ দেয়। বাগাভী একে আফিয়াহ আর নাযিলাহ, অর্থাৎ নেমে আসা বিপদ, এ ধরনের বিশেষ্য বলেন। এভাবে পড়লে আয়াত কোনো মিথ্যাবাদীর কথা বলছে না। বলছে, মিথ্যা বা অস্বীকারের কোনো জায়গা এখানে নেই।"
+          },
+          {
+            "en": "Al-Qurtubi explains how this can be. The Arabs, he says, may put the form of the doer, or of the thing done to, in the place of the verbal noun. His Qur'anic example, which al-Baghawi gives too, is 88:11, where no laghiyah is heard in the Garden, meaning no laghw, no idle talk. He credits the reading to al-Kisa'i: no lie will be heard about it. Then he turns to everyday speech. People say 'a'idhan billah and mean ma'adh Allah, refuge in Allah; they say qum qa'iman and mean qum qiyaman, stand up. The reflection on 88:8 says more about laghiyah.",
+            "bn": "এমন কী করে হয়, কুরতুবী তা বুঝিয়ে দেন। তিনি বলেন, আরবরা কখনো কর্তার বা কর্মের রূপকে মাসদারের জায়গায় বসায়। কুরআন থেকে তাঁর উদাহরণ ৮৮:১১, বাগাভীও এটিই আনেন। সেখানে জান্নাতে কোনো লাগিয়াহ শোনা যাবে না, মানে কোনো লাগউ, অর্থাৎ বেহুদা কথা, নেই। এই পাঠ তিনি কিসাঈর নামে আনেন: এর ব্যাপারে কোনো মিথ্যা শোনা যাবে না। এরপর তিনি আসেন মানুষের মুখের ভাষায়। লোকে বলে আইযান বিল্লাহ, বোঝায় মাআযাল্লাহ, আল্লাহর আশ্রয়। বলে কুম কাইমান, বোঝায় কুম কিয়ামান, উঠে দাঁড়াও। লাগিয়াহ নিয়ে আরও কথা আছে ৮৮:৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If a Noun Was Left Out",
+          "bn": "যদি একটি বিশেষ্য উহ্য থাকে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then records a second analysis, introduced with it is said. Kadhibah may be a describing word after all, with the thing it describes left unspoken: its occurrence has no lying state, or no lying soul. He gives the sense himself: everyone who tells of its occurrence is truthful. The grammar has moved, since the word now describes someone or something, but the event stands just as firm. The reflection on 53:58 meets the same two explanations over another word with this ending, kashifah.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' বলে দ্বিতীয় একটি বিশ্লেষণ আনেন। কাযিবাহ হয়তো বিশেষণই, শুধু যাকে সে বিশেষিত করে সেটি উহ্য: এর সংঘটনে কোনো মিথ্যা অবস্থা নেই, কিংবা কোনো মিথ্যাবাদী প্রাণ নেই। মানেটা তিনি নিজেই বলে দেন: এর ঘটার খবর যে-ই দেয়, সে সত্যবাদী। ব্যাকরণ এখানে সরে গেছে, কারণ শব্দটি এখন কারও বা কিছুর বর্ণনা। কিন্তু ঘটনাটি ঠিক আগের মতোই পাকা। একই গড়নের আরেক শব্দ কাশিফাহ নিয়ে এ দুই ব্যাখ্যাই আছে ৫৩:৫৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "That gloss turns the listener's eye from the event to those who bring the news of it. A messenger who warns of the Day, and anyone who repeats that warning after him, is saying something that will not embarrass him later. People who foretell things usually have to wait and see whether they were right. Here the verse settles it beforehand. This is a reader's inference from al-Qurtubi's sentence, not a point he spells out.",
+            "bn": "এই ব্যাখ্যা শ্রোতার চোখ ঘটনা থেকে সরিয়ে আনে তাঁদের দিকে, যাঁরা এর খবর দেন। যে রাসূল দিনটি নিয়ে সতর্ক করেন, আর তাঁর পরে যে মানুষ সেই সতর্কবাণী আবার শোনায়, তাঁদের কাউকে পরে লজ্জায় পড়তে হবে না। আগাম কথা বললে মানুষকে সাধারণত অপেক্ষা করে দেখতে হয় কথাটা ফলল কি না। এখানে আয়াত আগেই তার মীমাংসা করে দিয়েছে। কুরতুবী এ কথা খুলে বলেননি, এটি তাঁর বাক্য থেকে পাঠকের বোঝা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News Without a False Note",
+          "bn": "যে খবরে মিথ্যার ছোঁয়া নেই"
+        },
+        "p": [
+          {
+            "en": "What, then, is being denied? One answer is falsehood in the news. Al-Baghawi glosses kadhibah as a lie and sums the verse up in a few words: it will occur sidqan wa haqqan, truly and really. Ma'arif al-Qur'an says that the news of this event cannot be false news. Al-Qurtubi closes his note with one more view, again under it is said: its rising is in earnest, with no jest in it. On this side of the reading the verse vouches for a report. What has been said about the Day is true.",
+            "bn": "তাহলে নাকচ করা হচ্ছে কী? একটি উত্তর: খবরের ভেতরের মিথ্যা। বাগাভী কাযিবাহ-র অর্থ করেন মিথ্যা, আর আয়াতের সারকথা বলেন অল্প কথায়: তা ঘটবে সিদকান ওয়া হাক্কান, সত্যি সত্যি, বাস্তবে। মাআরিফুল কুরআন বলে, এ ঘটনার খবর মিথ্যা খবর হতে পারে না। কুরতুবী তাঁর আলোচনা শেষ করেন আরেকটি মত দিয়ে, এটিও 'বলা হয়' বলে: এ দিনের কায়েম হওয়া গুরুতর ব্যাপার, এতে কোনো ঠাট্টা নেই। এ দিক থেকে আয়াতটি একটি খবরের জামিন। দিনটি নিয়ে যা বলা হয়েছে, তা সত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada's Word, No Exception",
+          "bn": "কাতাদার কথা: কোনো ছাড় নেই"
+        },
+        "p": [
+          {
+            "en": "Another answer looks past the news to the event itself. At-Tabari's own gloss has three parts: for the Occurrence there is no denying, no being turned back, and no mathnawiyyah, no exception. He supports it from Qatada by two routes. In one, Qatada says it has no exception, no return and no going back. In the other, his whole explanation is a single word: exception. Ibn Kathir quotes Qatada to the same effect, and gives Muhammad ibn Ka'b's comment on the meaning of kadhibah: it must come to be.",
+            "bn": "আরেকটি উত্তর খবর ছাড়িয়ে তাকায় ঘটনার দিকেই। তাবারীর নিজের ব্যাখ্যায় তিনটি কথা: এ ঘটনায় অস্বীকার নেই, ফিরিয়ে দেওয়া নেই, আর নেই মাসনাবিয়্যাহ, অর্থাৎ কোনো ব্যতিক্রম বা ছাড়। এর পক্ষে তিনি কাতাদার কথা আনেন দুই সূত্রে। একটিতে কাতাদা বলেন, এর কোনো ছাড় নেই, ফেরা নেই, পিছু হটা নেই। অন্যটিতে তাঁর পুরো ব্যাখ্যা একটিই শব্দ: ছাড়। ইবন কাসীরও কাতাদার এ কথা আনেন, সঙ্গে কাযিবাহ-র অর্থ নিয়ে মুহাম্মাদ ইবন কা'বের মন্তব্য: তা হতেই হবে।"
+          },
+          {
+            "en": "Al-Qurtubi gives this meaning in the words of az-Zajjaj, nothing turns it back, and says that al-Hasan and Qatada held something similar. Ibn Kathir opens with it: once Allah wills the event, nothing diverts it and nothing averts it. The first two passages he brings in support, 42:47, then 70:1 and 70:2, are set out in the reflection on 53:58. What Qatada's word adds is a thought about small print. People make agreements and leave themselves a way out. This appointment carries no such clause.",
+            "bn": "এই অর্থই কুরতুবী আনেন যাজ্জাজের কথায়: কোনো কিছু একে ফেরাতে পারে না। তিনি বলেন, হাসান ও কাতাদার কথাও এর কাছাকাছি। ইবন কাসীর শুরুই করেন এখান থেকে: আল্লাহ একবার চাইলে এ ঘটনাকে ঘোরানোর কিছু নেই, ঠেকানোরও কিছু নেই। এর পক্ষে তাঁর আনা প্রথম দুই উদ্ধৃতি, ৪২:৪৭ আর ৭০:১ ও ৭০:২, আছে ৫৩:৫৮ আয়াতের আলোচনায়। কাতাদার শব্দটি বাড়তি একটি কথা ভাবায়। মানুষ চুক্তি করে, আবার বেরিয়ে আসার একটা ফাঁকও রেখে দেয়। এই ওয়াদায় তেমন কোনো ফাঁক নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Third Verse Ibn Kathir Brings",
+          "bn": "ইবন কাসীরের আনা তৃতীয় আয়াত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's third verse is 6:73: on the Day He says Be, and it is, His word is the truth, and His is the dominion on the Day the Horn is blown. He adds no comment here on why he chose it. Its fit can be seen from what others say when they explain that verse. Al-Baghawi glosses His word is the truth as the truth that comes to pass without fail, as-sidq al-waqi' la mahalah, and says it means that what He has promised is true and will be.",
+            "bn": "ইবন কাসীরের তৃতীয় আয়াতটি ৬:৭৩: যেদিন তিনি বলবেন 'হও', আর তা হয়ে যাবে। তাঁর কথাই সত্য, আর শিঙায় ফুঁ দেওয়ার দিন রাজত্ব তাঁরই। কেন আয়াতটি বেছে নিলেন, এখানে তিনি তা বলেন না। তবে সেই আয়াতের ব্যাখ্যায় অন্যরা যা বলেছেন, তাতে মিলটা ধরা পড়ে। 'তাঁর কথাই সত্য', এর অর্থ বাগাভী করেন আস-সিদকুল ওয়াকি' লা মাহালাহ, সেই সত্য যা না ঘটে পারে না। তিনি বলেন, মানে হলো আল্লাহ যা ওয়াদা করেছেন তা সত্য, তা হবেই।"
+          },
+          {
+            "en": "Al-waqi' in that phrase comes from the same root as waq'ah here. A reader may see in it both sides of 56:2: news with no lie in it, and an event with no way round it. As-Sa'di, on the same words of 6:73, even uses Qatada's term. It is a word, he says, in which there is no doubt and no mathnawiyyah, and Allah says nothing in vain. The reflection on 6:73 stays longer with the command Be.",
+            "bn": "ওই কথার ওয়াকি' আর এ আয়াতের ওয়াক'আহ একই ধাতুর শব্দ। পাঠক তাতে ৫৬:২ আয়াতের দুই দিকই দেখতে পারেন: এমন খবর যাতে মিথ্যা নেই, আর এমন ঘটনা যাকে এড়ানোর পথ নেই। ৬:৭৩ আয়াতের ওই একই কথায় সা'দী কাতাদার শব্দটিই ব্যবহার করেন। তিনি বলেন, এ এমন কথা যাতে সন্দেহ নেই, মাসনাবিয়্যাহও নেই, আর আল্লাহ অনর্থক কিছু বলেন না। 'হও' আদেশটি নিয়ে বিস্তারিত আছে ৬:৭৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Left to Deny?",
+          "bn": "অস্বীকার করার কে থাকবে?"
+        },
+        "p": [
+          {
+            "en": "A third answer looks at people. Ath-Thawri, in al-Qurtubi's note, says that its occurrence has no one who denies it, and al-Muyassar says the same of its rising. Ma'arif al-Qur'an records it as the view of some authorities, who take kadhibah in the sense of denial: no one can deny that it will come to pass. Al-Kisa'i has a second saying here, and it is a little different. There is no denying it, he says, meaning that no one ought to deny it.",
+            "bn": "তৃতীয় উত্তরটি তাকায় মানুষের দিকে। কুরতুবীর আলোচনায় সাওরী বলেন, এর সংঘটনকে অস্বীকার করার কেউ নেই। মুয়াসসারও দিনটির কায়েম হওয়া নিয়ে একই কথা বলে। মাআরিফুল কুরআন এটিকে আনে কারও কারও মত হিসেবে, যাঁরা কাযিবাহ-কে অস্বীকার অর্থে নেন: এ যে ঘটবে, তা কেউ অস্বীকার করতে পারে না। কিসাঈর দ্বিতীয় একটি কথাও এখানে আছে, আর তা একটু আলাদা। তিনি বলেন, একে অস্বীকার করা নেই, মানে কারও একে অস্বীকার করা উচিত নয়।"
+          },
+          {
+            "en": "The surah itself shows why the difference matters. It quotes people who asked whether dust and bones could be raised (56:47), and it addresses those who deny (56:51). So denial does happen now. One way to hold the sayings together, offered here as a reader's thought, is that ath-Thawri's fits the hour when the event is in front of everyone, while al-Kisa'i's speaks to the time before it, when denial is possible and still wrong. Al-Qurtubi himself sets the two side by side without explaining how they relate.",
+            "bn": "এই তফাত কেন জরুরি, সূরাটি নিজেই তা দেখায়। মাটি আর হাড় হয়ে যাওয়ার পর আবার ওঠানো হবে কি না, এ প্রশ্ন যারা করেছিল তাদের কথা আছে ৫৬:৪৭ আয়াতে। যারা অস্বীকার করে, ৫৬:৫১ তাদের সরাসরি ডাকে। তার মানে অস্বীকার এখন ঘটে। কথা দুটিকে একসঙ্গে ধরার একটা উপায় আছে, পাঠকের ভাবনা হিসেবেই বলা: সাওরীর কথা মানায় সেই সময়ে, যখন ঘটনাটি সবার চোখের সামনে। আর কিসাঈর কথা তার আগের সময় নিয়ে, যখন অস্বীকার করা যায়, তবু তা ভুল। কুরতুবী নিজে কথা দুটি পাশাপাশি রেখেছেন, সম্পর্কটা খুলে বলেননি।"
+          },
+          {
+            "en": "None of this hands anyone a weapon. The verse describes the Day and the emptiness of denying it. It licenses nothing against any living person or community, and it does not tell us how anyone around us will end. Someone who doubts today is still on this side of the event, where a mind can change and a question can be answered with patience. The surah answers its own questioners with things they can look at: what they emit, what they sow, the water they drink and the fire they light (56:58 to 56:73).",
+            "bn": "এর কোনোটিই কারও হাতে অস্ত্র তুলে দেয় না। আয়াতটি বলে সেই দিনের কথা, আর তাকে অস্বীকার করা কতটা ফাঁপা সে কথা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আমাদের আশপাশের কার শেষ কেমন হবে, তা-ও এ আয়াত জানায় না। আজ যে সন্দেহে আছে, সে এখনো ঘটনার এপারে। এখানে মন বদলায়, ধৈর্য ধরে প্রশ্নের জবাবও দেওয়া যায়। সূরাটি নিজেই প্রশ্নকারীদের জবাব দেয় চোখে দেখা জিনিস দিয়ে: তাদের বীর্য, তাদের বোনা ফসল, পান করার পানি আর জ্বালানো আগুন (৫৬:৫৮ থেকে ৫৬:৭৩)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Witnesses in One Line",
+          "bn": "এক বাক্যে তিন সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di leaves the grammar alone and gives reasons. There is no doubt about it, he writes, because the proofs of reason and of revelation reinforce each other over it, and the wisdom of Allah points to it. He does not list those proofs here, but notes of his on other verses can be set beside them. For reason there is 36:79: He who produced them the first time will give them life. As-Sa'di says there that merely picturing this brings certain knowledge: whoever made them once is able to do it again.",
+            "bn": "সা'দী ব্যাকরণে যান না, কারণ দেখান। তিনি লেখেন, এতে কোনো সন্দেহ নেই। কারণ যুক্তির দলিল আর ওহীর দলিল এ বিষয়ে একে অন্যকে জোরদার করে, আর আল্লাহর হিকমতও এর দিকেই ইশারা করে। দলিলগুলো তিনি এখানে গুনে দেখান না। তবে অন্য আয়াতে তাঁর কিছু কথা এর পাশে রাখা যায়। যুক্তির দিকে আছে ৩৬:৭৯: যিনি প্রথমবার সৃষ্টি করেছেন তিনিই প্রাণ দেবেন। সা'দী সেখানে বলেন, কথাটা শুধু মনে আনলেই নিশ্চিত জ্ঞান আসে: যিনি একবার বানিয়েছেন, তিনি আবারও পারেন।"
+          },
+          {
+            "en": "For revelation, 22:7 says that the Hour is coming, no doubt in it. For wisdom, 23:115 asks whether people supposed they were created in vain and would not be returned. What as-Sa'di writes there is told in the reflections on 22:7 and 23:115. Setting these three verses beside his three grounds is our doing, not his. So is the next step: reason answers those who ask whether the Day could happen, revelation those who ask whether it will, and wisdom those who ask why it should. It may help a reader find which question is really their own.",
+            "bn": "ওহীর দিকে আছে ২২:৭: কিয়ামত আসছে, এতে সন্দেহ নেই। হিকমতের দিকে ২৩:১১৫, যেখানে প্রশ্ন আসে: মানুষ কি ভেবেছিল তাদের অনর্থক সৃষ্টি করা হয়েছে, আর তাদের ফিরিয়ে আনা হবে না? সেখানে সা'দী যা লেখেন, তা আছে ২২:৭ ও ২৩:১১৫ আয়াতের আলোচনায়। তাঁর তিনটি ভিত্তির পাশে এই তিনটি আয়াত বসানো আমাদের কাজ, তাঁর নয়। পরের কথাটাও আমাদের। যে জানতে চায় দিনটি কি সম্ভব, তাকে জবাব দেয় যুক্তি। যে জানতে চায় তা কি সত্যিই ঘটবে, তাকে জবাব দেয় ওহী। আর যে জানতে চায় এর দরকার কী, তাকে জবাব দেয় হিকমত। নিজের আসল প্রশ্ন কোনটি, তা চিনতে এটি কাজে লাগতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keeping One Promise Apart",
+          "bn": "একটি ওয়াদা আলাদা রাখা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith or an occasion of revelation to this verse. A general narration does use its root. In Sahih al-Bukhari (4974) the Prophet ﷺ relays from Allah that when the son of Adam says he will not be brought back as he was first made, that is a denial of Him. The reflection on 30:27 has the wording. The verse also gives no date. Certain does not mean that its time is ours to know, a point the reflection on 53:58 takes up.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের ঘটনা যুক্ত করে না। তবে একটি সাধারণ বর্ণনায় একই ধাতুর শব্দ আছে। সহীহ বুখারীতে (৪৯৭৪) নবী ﷺ আল্লাহর কথা জানান: আদমসন্তান যখন বলে, প্রথমবারের মতো তাকে আর ফিরিয়ে আনা হবে না, তখন সে আল্লাহকেই অস্বীকার করে। পুরো কথাটি আছে ৩০:২৭ আয়াতের আলোচনায়। আয়াতটি কোনো তারিখও দেয় না। নিশ্চিত মানে এই নয় যে দিনক্ষণ আমাদের জানার কথা। ৫৩:৫৮ আয়াতের আলোচনায় এ কথা আছে।"
+          },
+          {
+            "en": "Daily life teaches us to discount what we are told. Deliveries come late, meetings are moved, and people who meant well cannot keep their word. We learn to nod and wait. The danger is in hearing Allah's promise with the same half-belief. One small practice may help: when a plan falls through this week, let it be a reminder of the one appointment that will not. Then do something for that appointment the same day: a few verses read slowly with their meaning, a gift nobody else will know about, a visit to someone who is ill.",
+            "bn": "রোজকার জীবন আমাদের শেখায়, যা শুনি তার খানিকটা বাদ দিয়ে ধরতে। জিনিস আসে দেরিতে, বৈঠক পিছিয়ে যায়, ভালো মনের মানুষও কথা রাখতে পারে না। আমরা মাথা নাড়ি আর অপেক্ষা করি। ভয় হলো, আল্লাহর ওয়াদাও না আবার ওই আধা-বিশ্বাস নিয়ে শুনি। ছোট একটা অভ্যাস কাজে লাগতে পারে। এ সপ্তাহে কোনো পরিকল্পনা ভেস্তে গেলে মনে করুন সেই একটি সাক্ষাতের কথা, যা ভেস্তে যাবে না। তারপর সেদিনই তার জন্য কিছু করুন: অর্থ বুঝে ধীরে পড়া কয়েকটি আয়াত, কাউকে না জানিয়ে কিছু দান, কিংবা অসুস্থ কারও খোঁজ নিতে যাওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "56:4": {
     "sections": [
       {

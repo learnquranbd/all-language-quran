@@ -69343,6 +69343,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah has sent down what parts truth from falsehood. Bring your blurred matters to it, stand on the right side of the line yourself, and leave the sorting of other people to Him.",
     "lessonBn": "হক ও বাতিলকে যা আলাদা করে, আল্লাহ তা নাযিল করেছেন। নিজের ঘোলাটে বিষয়গুলো তার সামনে আনুন, নিজে রেখার সঠিক পাশে দাঁড়ান, আর অন্য মানুষকে বাছাই করার ভার আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "56:2": {
+    "reflectionEn": "The surah has only just named the Occurrence, and before it says what that Day will do, it stops for three words about its coming: there is nothing false in it. The line has been understood in more than one way. The news of it is true; nothing will turn it back; no one will be left to deny it. Each way leaves me facing the same Day. I have grown used to promises that slip: plans cancelled, dates moved, words people could not keep. Perhaps that habit has spread to what Allah has said, so that I agree with it and then plan as if it might not happen. This verse asks me to keep one promise apart from all the others, and to live towards it.",
+    "reflectionBn": "সূরাটি সবে সেই ঘটনার নাম নিয়েছে। দিনটি কী করবে, তা বলার আগেই তিনটি শব্দে জানিয়ে দেয় তার আসার কথা: এতে মিথ্যা কিছু নেই। কথাটি একাধিকভাবে বোঝা হয়েছে। এর খবর সত্য। একে ফেরানোর কিছু নেই। একে অস্বীকার করার কেউ থাকবে না। যেভাবেই বুঝি, আমাকে দাঁড়াতে হয় সেই একই দিনের সামনে। কথা নড়ে যাওয়া আমার গা-সওয়া হয়ে গেছে: পরিকল্পনা বাতিল হয়, তারিখ পেছায়, মানুষ কথা রাখতে পারে না। হয়তো সেই অভ্যাস আল্লাহর কথার বেলায়ও ঢুকে পড়েছে। মুখে মানি, অথচ দিন সাজাই এমনভাবে যেন তা না-ও ঘটতে পারে। আয়াতটি চায়, একটি ওয়াদাকে আমি বাকি সব ওয়াদা থেকে আলাদা রাখি, আর সেদিকে মুখ করেই বাঁচি।",
+    "pointsEn": [
+      "Which of Allah's promises do I agree with in words but leave out when I make my plans?",
+      "If nothing can postpone that Day, what am I still postponing before it?",
+      "When someone tells me they doubt the Hereafter, do I answer with patience or with scorn?",
+      "Is my own hardest question whether the Day can happen, whether it will, or why it should?",
+      "The One I will stand before never fails in His word; how careful am I that people can trust mine?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন ওয়াদা আমি মুখে মানি, অথচ পরিকল্পনা করার সময় হিসাবে রাখি না?",
+      "সেই দিনকে যদি কিছুই পেছাতে না পারে, তাহলে তার আগে আমি এখনো কোন কাজটা পিছিয়ে রাখছি?",
+      "কেউ আখিরাত নিয়ে সন্দেহের কথা বললে আমি কি ধৈর্য ধরে জবাব দিই, নাকি তাচ্ছিল্য করি?",
+      "আমার নিজের কঠিন প্রশ্ন কোনটি: দিনটি কি সম্ভব, তা কি সত্যিই ঘটবে, নাকি তার দরকার কী?",
+      "যাঁর কথা কখনো ব্যর্থ হয় না, তাঁর সামনে আমাকে দাঁড়াতে হবে। মানুষ যেন আমার কথায় ভরসা করতে পারে, সে ব্যাপারে আমি কতটা যত্নবান?"
+    ],
+    "lessonEn": "Nothing false surrounds the coming of that Day, so stop treating it as one more promise that may slip, and do something today that only makes sense if it is true.",
+    "lessonBn": "সেই দিনের আসায় মিথ্যার কিছু নেই। তাই একে আর দশটা নড়বড়ে কথার মতো ধরবেন না। আজ এমন একটি কাজ করুন, যার মানে হয় কেবল দিনটি সত্য বলেই।"
   }
 };
 
