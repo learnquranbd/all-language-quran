@@ -70243,6 +70243,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call on Allah in the calm, for help and for forgiveness, and do not save your most honest words for an hour when they can no longer change your direction.",
     "lessonBn": "শান্ত সময়েই আল্লাহকে ডাকুন, সাহায্যের জন্য, মাফের জন্যও। সবচেয়ে খাঁটি কথাগুলো এমন সময়ের জন্য তুলে রাখবেন না, যখন তা আর আপনার পথ বদলাতে পারবে না।"
+  },
+  "3:153": {
+    "reflectionEn": "Imagine being called by the one you love most, and not turning round. That is the scene here: people hurrying away, no one looking at anyone, and behind them the Messenger ﷺ, still in his place, still calling. The verse does not hide it, and it does not say who. It stands between two announcements of pardon, one just before it and one soon after. Then comes grief upon grief, and with it a reason: so that they would not stay mourning what slipped away or what struck them. Some losses shrink when we learn what was not lost. When fear sets me running, whose voice is behind me? And when sorrows arrive together, what is Allah teaching me to put down?",
+    "reflectionBn": "ভাবুন, সবচেয়ে প্রিয় মানুষটি পেছন থেকে ডাকছেন, অথচ আপনি ফিরে তাকাচ্ছেন না। এ আয়াতের দৃশ্যটা এমনই। মানুষ ছুটে চলে যাচ্ছে, কেউ কারও দিকে তাকাচ্ছে না। পেছনে রাসূল ﷺ তখনো নিজের জায়গায়, তখনো ডাকছেন। আয়াত ঘটনাটা আড়াল করে না, আবার কারও নামও বলে না। এর ঠিক আগে ক্ষমার এক ঘোষণা, একটু পরে আরেক ঘোষণা, মাঝখানে এই দৃশ্য। তারপর আসে দুঃখের উপর দুঃখ, সঙ্গে তার কারণও: যা হাতছাড়া হয়েছে আর যা আঘাত করেছে, তার শোকে যেন তাঁরা পড়ে না থাকেন। কী হারায়নি, সেটা জানলে কিছু ক্ষতি ছোট হয়ে আসে। ভয় যখন আমাকে দৌড় করায়, পেছনে কার ডাক থাকে? আর দুঃখগুলো যখন একসঙ্গে আসে, আল্লাহ আমাকে কোন বোঝাটা নামিয়ে রাখতে শেখাচ্ছেন?",
+    "pointsEn": [
+      "What am I hurrying away from this week, and who have I stopped noticing on the way?",
+      "Which teaching of the Messenger ﷺ have I been hearing from behind me without turning round?",
+      "Is there a loss I keep mourning that would look smaller beside what Allah has let me keep?",
+      "When several sorrows come at once, do I let them push me towards Allah or further from Him?",
+      "Do I speak of other people's worst hour the way this verse does, without giving names?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমি কী থেকে ছুটে পালাচ্ছি? আর সেই পথে কার দিকে তাকানো বন্ধ করে দিয়েছি?",
+      "রাসূল ﷺ-এর কোন শিক্ষা আমি পেছন থেকে শুনেই যাচ্ছি, অথচ ফিরে তাকাচ্ছি না?",
+      "এমন কোনো ক্ষতি কি আছে যার শোক ছাড়তে পারছি না, অথচ আল্লাহ যা রেখে দিয়েছেন তার পাশে সেটা ছোট?",
+      "একসঙ্গে অনেক দুঃখ এলে সেগুলো কি আমাকে আল্লাহর দিকে ঠেলে দেয়, নাকি তাঁর থেকে দূরে সরায়?",
+      "অন্যের সবচেয়ে খারাপ মুহূর্তের কথা কি আমি এ আয়াতের মতো বলি, নাম না নিয়ে?"
+    ],
+    "lessonEn": "When fear sets you running, turn back to what the Messenger ﷺ called you to, and do not let sorrow over what slipped away become the place where you live.",
+    "lessonBn": "ভয় যখন আপনাকে দৌড় করায়, রাসূল ﷺ যেদিকে ডেকেছেন সেদিকে ফিরে আসুন। যা হাতছাড়া হয়েছে, তার শোককে নিজের ঠিকানা বানাবেন না।"
   }
 };
 

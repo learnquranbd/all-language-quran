@@ -11543,6 +11543,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:153": {
+    "sections": [
+      {
+        "h": {
+          "en": "Opening Inside the Pardon",
+          "bn": "ক্ষমার ভেতর থেকেই শুরু"
+        },
+        "p": [
+          {
+            "en": "Idh tus'iduna: when you were hurrying away. The verse begins in the middle of a sentence, so the commentators ask which earlier words its 'when' belongs to. At-Tabari reads it with the pardon in 3:152: Allah has pardoned you, believers, in that He did not destroy you all, when you were fleeing and turning aside for no one. Al-Qurtubi and al-Baghawi join it to the same words, wa-laqad 'afa 'ankum. Ibn Kathir joins it to the clause a little earlier: He turned you away from them, when you were making off.",
+            "bn": "ইয তুসইদূনা: যখন তোমরা ছুটে চলে যাচ্ছিলে। আয়াত শুরু হয় বাক্যের মাঝখান থেকে। তাই তাফসীরকারেরা খোঁজেন, এই 'যখন' আগের কোন কথার সঙ্গে জুড়বে। তাবারী একে জোড়েন ৩:১৫২ আয়াতের ক্ষমার সঙ্গে: হে মুমিনেরা, আল্লাহ তোমাদের মাফ করেছেন, তোমাদের সবাইকে ধ্বংস করে দেননি, যখন তোমরা পালাচ্ছিলে আর কারও দিকে ফিরছিলে না। কুরতুবী ও বাগাভীও একে জোড়েন ওই একই কথার সঙ্গে, ওয়া লাকাদ আফা আনকুম। ইবন কাসীর জোড়েন তার একটু আগের অংশের সঙ্গে: তিনি তোমাদের ওদের দিক থেকে ফিরিয়ে দিলেন, যখন তোমরা চলে যাচ্ছিলে।"
+          },
+          {
+            "en": "On the first joining, the reader reaches this scene only by way of forgiveness. The pardon is announced, then the flight is described, and 3:155 announces the pardon again. The verse gives no names, and this reflection names no one as having fled. How the day turned, with the archers and the spoils, is told at 3:152. Who was meant by those who turned back, and whether every retreat was a sin, is taken up at 3:155. What belongs here is the scene, the voice in it, the grief, and the reason given for the grief.",
+            "bn": "প্রথম ব্যাখ্যাটি ধরলে এ দৃশ্যে পাঠক পৌঁছান ক্ষমার দরজা দিয়েই। আগে ক্ষমার ঘোষণা, তারপর ছুটে যাওয়ার বর্ণনা, তারপর ৩:১৫৫ আয়াতে আবার ক্ষমার ঘোষণা। আয়াত কারও নাম বলে না, কে ছুটে গিয়েছিলেন, এখানেও সে নাম নেওয়া হবে না। তীরন্দাজ আর গনীমতের ঘটনায় দিনটা কীভাবে ঘুরে গেল, তা আছে ৩:১৫২ আয়াতের আলোচনায়। পিছু ফেরা মানুষ বলতে কাদের বোঝানো হয়েছে, সব পিছু হটা গুনাহ ছিল কি না, তা আছে ৩:১৫৫ আয়াতের আলোচনায়। এখানকার বিষয় দৃশ্যটা, তার ভেতরের ডাক, দুঃখ, আর সেই দুঃখের বলে দেওয়া কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Along the Valley, Up the Slope",
+          "bn": "উপত্যকা ধরে, নাকি পাহাড় বেয়ে"
+        },
+        "p": [
+          {
+            "en": "Did they run or did they climb? Al-Qurtubi and al-Baghawi pass on a distinction from Abu Hatim: as'adtu is said when you go straight ahead, and sa'idtu when you go up a mountain or something like it. So is'ad is travel over level ground, and su'ud is rising on mountains and rooftops. Qatada, in at-Tabari's report, accordingly says they made off along the valley in flight, and al-Qurtubi gives the same from ar-Rabi' as well.",
+            "bn": "তাঁরা কি দৌড়েছিলেন, নাকি পাহাড়ে উঠেছিলেন? কুরতুবী ও বাগাভী আবু হাতিমের একটি পার্থক্য তুলে ধরেন। সোজা সামনের দিকে চলে গেলে বলা হয় আসআদতু, আর পাহাড় বা তেমন কিছুতে উঠলে বলা হয় সাঈদতু। তাই ইসআদ মানে সমতল ধরে চলা, আর সুঊদ মানে পাহাড় বা ছাদে ওঠা। তাবারীর আনা বর্ণনায় কাতাদা সে অনুযায়ীই বলেন, তাঁরা উপত্যকা ধরে পালাচ্ছিলেন। কুরতুবী একই কথা রাবী' থেকেও আনেন।"
+          },
+          {
+            "en": "Others saw the mountain. At-Tabari reports from Ibn 'Abbas (RA) that they went up Uhud in flight, and from as-Suddi that some went up the mountain to the rock and stood on it. Mujahid too speaks of climbing, and Ibn Kathir and the Muyassar explain the verse this way. At-Tabari himself prefers the valley. The recitation the reciters agree on is tus'iduna, he argues, and that agreement is clear proof for those who said they made off through the valley.",
+            "bn": "অন্যরা দেখেছেন পাহাড়। তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন, তাঁরা পালাতে গিয়ে উহুদে উঠেছিলেন। সুদ্দী থেকে আনেন, কেউ কেউ পাহাড়ের উপরে পাথরটার কাছে গিয়ে তার উপর দাঁড়ালেন। মুজাহিদও পাহাড়ে ওঠার কথা বলেন। ইবন কাসীর ও মুয়াসসারের ব্যাখ্যাও এটাই। তাবারীর নিজের পছন্দ উপত্যকা। তাঁর যুক্তি, কারীরা একমত হয়ে পড়েছেন তুসইদূনা। যাঁরা উপত্যকা ধরে চলে যাওয়ার কথা বলেছেন, এই ঐকমত্যই তাঁদের পক্ষে স্পষ্ট দলীল।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi find room for both in the event itself: among those who withdrew that day, some went along the ground and some went up. Al-Qurtubi adds that the climb may have followed the run through the valley. From al-Mubarrad they bring another sense, that as'ada means to go far on one's way, and from al-Mufaddal the view that all these forms mean one and the same thing.",
+            "bn": "কুরতুবী ও বাগাভী মূল ঘটনার ভেতরেই দুটোর জায়গা দেখেন। সেদিন যাঁরা সরে গিয়েছিলেন, তাঁদের কেউ সমতল ধরে গেছেন, কেউ উপরে উঠেছেন। কুরতুবী যোগ করেন, উপত্যকা ধরে দৌড়ানোর পরেও পাহাড়ে ওঠা হয়ে থাকতে পারে। মুবাররাদ থেকে তাঁরা আরেকটি অর্থ আনেন: আসআদা মানে চলতে চলতে অনেক দূরে চলে যাওয়া। আর মুফাদ্দালের মতে এই সব রূপের অর্থ একটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Turn of the Neck",
+          "bn": "ঘাড় ফেরানোরও ফুরসত নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-la talwuna 'ala ahad: and you were not turning aside for anyone. Al-Qurtubi draws a picture out of the verb: whoever pauses for a thing bends his neck towards it, or the rein of his mount. He, at-Tabari and al-Baghawi explain that none of them was looking round at another. Al-Kalbi, in al-Qurtubi's report, takes 'anyone' to mean Muhammad ﷺ. Ibn Kathir and the Muyassar name what had seized them: shock, fear and terror.",
+            "bn": "ওয়া লা তালঊনা আলা আহাদ: আর তোমরা কারও দিকে ফিরছিলে না। ক্রিয়াটির ভেতর থেকে কুরতুবী একটা ছবি বের করেন। কেউ কোনো কিছুর জন্য থামলে তার দিকে ঘাড় বাঁকায়, নয়তো বাহনের লাগাম ঘোরায়। তিনি, তাবারী ও বাগাভী বলেন, তাঁদের কেউ তখন অন্যের দিকে ফিরে তাকাচ্ছিলেন না। কুরতুবীর আনা বর্ণনায় কালবী 'কারও' বলতে বোঝেন মুহাম্মাদ ﷺ-কে। কী তাঁদের পেয়ে বসেছিল, ইবন কাসীর ও মুয়াসসার তা বলে দেন: হতভম্ব দশা, ভয় আর আতঙ্ক।"
+          },
+          {
+            "en": "Wa-r-rasulu yad'ukum fi ukhrakum: while the Messenger was calling you in your rear. At-Tabari says he was calling to them from behind. As-Sa'di looks at where that put him: on the side next to the enemy. Those running were not the most exposed; he was. The Muyassar says he stood firm on the field. Ibn Kathir explains what he was calling them to: leave off fleeing, come back, return to the fight.",
+            "bn": "ওয়ার রাসূলু ইয়াদঊকুম ফী উখরাকুম: আর রাসূল তোমাদের পেছন থেকে ডাকছিলেন। তাবারী বলেন, তিনি তাঁদের পেছন দিক থেকে ডাক দিচ্ছিলেন। সেই জায়গাটা কোথায়, সা'দী তা খেয়াল করেন: শত্রুর দিকটাতেই। যাঁরা ছুটছিলেন, সবচেয়ে বেশি বিপদের মুখে তাঁরা ছিলেন না, ছিলেন তিনি। মুয়াসসার বলে, তিনি ময়দানে অটল ছিলেন। ইবন কাসীরের ব্যাখ্যায় সেই ডাক ছিল পালানো ছেড়ে ফিরে আসার, আবার লড়াইয়ে নামার ডাক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Reached Them of the Call",
+          "bn": "ডাকটা কতটুকু কানে পৌঁছাল"
+        },
+        "p": [
+          {
+            "en": "The verse does not quote his words. At-Tabari relays a wording through reports from Ibn 'Abbas (RA), Qatada and as-Suddi, and al-Baghawi and al-Qurtubi give other forms. None of these commentaries grades them, so they are mentioned here and not quoted. As-Sa'di hears a reproach in the scene: the fleeing was blameworthy, and leaving the Messenger's ﷺ call unanswered was more so. Yet 3:152 and 3:155 both answer it with Allah's pardon. The Muyassar describes people who, in that moment, were neither hearing nor looking.",
+            "bn": "তিনি কী বলে ডাকছিলেন, আয়াত তা উদ্ধৃত করে না। তাবারী ইবন আব্বাস (রাঃ), কাতাদা ও সুদ্দীর বর্ণনায় ডাকের একটি ভাষ্য আনেন, বাগাভী ও কুরতুবী আনেন অন্য রূপ। এসব তাফসীরে কোনোটির মান বলা নেই, তাই এখানে শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না। দৃশ্যটিতে সা'দী তিরস্কার শোনেন: পালানোটা দোষের, আর রাসূল ﷺ-এর ডাকে সাড়া না দেওয়া তার চেয়েও বেশি। তবে ৩:১৫২ ও ৩:১৫৫ দুটি আয়াতই এর জবাব দেয় আল্লাহর ক্ষমা দিয়ে। মুয়াসসারের বর্ণনায় সেই মুহূর্তে তাঁরা শুনছিলেনও না, তাকাচ্ছিলেনও না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, drawing on Ruh al-Ma'ani, says his own call could not be heard, and that they gathered again when Ka'b ibn Malik (RA) called out. It adds a thought from Bayan al-Qur'an: news of his death had caused the confusion, so his voice, if it reached them at all, may not have been recognised, while Ka'b's cry said that he was alive. In Ibn Ishaq's account, which at-Tabari relays, Ka'b had known him by his eyes, shining beneath the helmet.",
+            "bn": "রূহুল মাআনীর সূত্রে মাআরিফুল কুরআন বলে, তাঁর নিজের ডাক তাঁরা শুনতে পাননি, পরে কা'ব ইবন মালিক (রাঃ) ডাক দিলে সবাই আবার জড়ো হন। বায়ানুল কুরআন থেকে আরেকটি কথাও সেখানে আছে। বিভ্রান্তির মূলে ছিল তাঁর মৃত্যুর খবর। তাই তাঁর কণ্ঠ কানে পৌঁছালেও হয়তো চেনা যায়নি। কা'বের ডাকে ছিল তাঁর বেঁচে থাকার খবর। তাবারীর আনা ইবন ইসহাকের বর্ণনায় কা'ব তাঁকে চিনেছিলেন চোখ দেখে, শিরস্ত্রাণের নিচে তা জ্বলজ্বল করছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Few Who Were Beside Him",
+          "bn": "পাশে থাকা অল্প কয়েকজন"
+        },
+        "p": [
+          {
+            "en": "One sound narration is tied to this very clause. In Sahih al-Bukhari (4561), al-Bara' ibn 'Azib (RA) says: 'The Prophet ﷺ put 'Abdullah ibn Jubayr over the foot soldiers on the day of Uhud, and they came back routed. That was when the Messenger was calling them in their rear, and none remained with the Prophet ﷺ except twelve men' (our translation). The commander himself had held to the order he was given, as the reflection on 3:152 tells.",
+            "bn": "একটি সহীহ বর্ণনা সরাসরি এ কথাটির সঙ্গেই যুক্ত। সহীহ বুখারীতে (৪৫৬১) বারা ইবন আযিব (রাঃ) বলেন: 'উহুদের দিন নবী ﷺ পদাতিকদের দায়িত্ব দিলেন আবদুল্লাহ ইবন জুবাইরকে, আর তাঁরা পর্যুদস্ত হয়ে ফিরে এলেন। রাসূল যখন তাঁদের পেছন থেকে ডাকছিলেন, এ সেই সময়ের কথা। আর নবী ﷺ-এর সঙ্গে ১২ জন মানুষ ছাড়া কেউ রইলেন না' (আমাদের অনুবাদ)। সেনাপতি নিজে কিন্তু পাওয়া হুকুমেই অটল ছিলেন, ৩:১৫২ আয়াতের আলোচনায় সে কথা আছে।"
+          },
+          {
+            "en": "Other reports count differently. In Sahih Muslim (1789) Anas (RA) says the Prophet ﷺ was left that day with seven of the Ansar and two of Quraysh, and that as the enemy pressed in, the seven went forward one after another and were killed. Al-Bukhari (4060) carries from Abu 'Uthman that on one of those days none stayed with the Prophet ﷺ but Talhah and Sa'd (RA). Ibn Kathir gathers such reports under this verse without choosing between the numbers. However they are counted, some did stay, and it cost them dearly.",
+            "bn": "অন্য বর্ণনায় সংখ্যাটা আলাদা। সহীহ মুসলিমে (১৭৮৯) আনাস (রাঃ) বলেন, সেদিন নবী ﷺ-এর সঙ্গে ছিলেন আনসারদের সাতজন আর কুরাইশের দুজন। শত্রু চেপে এলে ওই সাতজন একজন একজন করে এগিয়ে গিয়ে শহীদ হন। বুখারী (৪০৬০) আবু উসমান থেকে আনেন, সেই দিনগুলোর কোনো এক দিনে তালহা ও সা'দ (রাঃ) ছাড়া নবী ﷺ-এর সঙ্গে কেউ ছিলেন না। ইবন কাসীর এ আয়াতের নিচে এমন বর্ণনাগুলো জড়ো করেন, কোনো সংখ্যা বেছে নেন না। গণনা যেটাই হোক, কেউ কেউ থেকে গিয়েছিলেন, আর তার জন্য চড়া দাম দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reward Word for Pain",
+          "bn": "কষ্টের জন্য সওয়াবের শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-athabakum: so He repaid you. The verb shares its root with thawab, the common word for reward. At-Tabari explains that whatever is given in return for a deed, good or bad, as an honour or a penalty, can carry that name, and he cites a poet who feared that a man's gift to him would be black fetters. Al-Baghawi says the word belongs at root to good deeds, and grief was put where the reward they had hoped for would have stood, just as 'good news' is used of punishment, the phrase found in 3:21.",
+            "bn": "ফা আসাবাকুম: ফলে তিনি তোমাদের প্রতিদান দিলেন। শব্দটি সওয়াবের সঙ্গে একই মূল থেকে আসা। তাবারী বোঝান, ভালো হোক বা মন্দ, কাজের বদলে যা-ই দেওয়া হয়, সম্মান হোক বা শাস্তি, তাকে এ নামে ডাকা চলে। তিনি এক কবির কথা আনেন, যাঁর ভয় ছিল অমুকের উপহার হবে কালো বেড়ি। বাগাভী বলেন, শব্দটি মূলত নেক কাজের বেলায় চলে। যে সওয়াবের আশা তাঁরা করছিলেন, তার জায়গায় এখানে বসেছে দুঃখ। ৩:২১ আয়াতে যেমন শাস্তির বেলায় 'সুসংবাদ' কথাটি এসেছে।"
+          },
+          {
+            "en": "Then the small word bi, in ghamman bi-ghammin. At-Tabari reads it as grief upon grief, meaning one grief following another, and compares 20:71, where 'in' the trunks of palm trees means 'on' them. Al-Qurtubi and al-Baghawi also pass on a reading in which bi gives the cause: they had grieved the Prophet ﷺ by going against his order, and grief was the return for it. Al-Qurtubi has one more, from al-Hasan: grief on the day of Uhud, for the grief of the idolaters on the day of Badr.",
+            "bn": "এরপর গাম্মান বিগাম্মিন কথাটির ছোট্ট 'বি'। তাবারী পড়েন দুঃখের উপর দুঃখ, মানে এক দুঃখের পিছু পিছু আরেক দুঃখ। তিনি তুলনা দেন ২০:৭১ আয়াতের সঙ্গে, যেখানে খেজুর গাছের কাণ্ডের 'মধ্যে' বলতে বোঝায় কাণ্ডের 'উপরে'। কুরতুবী ও বাগাভী আরেকটি ব্যাখ্যাও আনেন, যাতে 'বি' বোঝায় কারণ: নবী ﷺ-এর হুকুমের বাইরে গিয়ে তাঁরা তাঁকে দুঃখ দিয়েছিলেন, তার বদলেই এল দুঃখ। কুরতুবী হাসান থেকেও একটি মত আনেন: বদরের দিন মুশরিকরা যে দুঃখ পেয়েছিল, উহুদের দিনের দুঃখ তার বদলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Grief Came First",
+          "bn": "কোন দুঃখ আগে, কোনটা পরে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out who held what, and three answers stand out. Qatada in one report, and Mujahid in one of his, put first the cry that the Prophet ﷺ had been killed, then the killing and wounds that befell them. Qatada in another report, and ar-Rabi', reverse it: first the wounds and the killing, then the news about the Prophet ﷺ. As-Suddi has first the victory and spoils they had missed, then Abu Sufyan, at the time leading the enemy, looking down on them. Other views, as-Sa'di's three griefs among them, arrange much the same losses in other ways.",
+            "bn": "কে কোন মত দিয়েছেন, তাবারী তা সাজিয়ে দেন। তার মধ্যে তিনটি উত্তর বিশেষ করে চোখে পড়ে। কাতাদার একটি বর্ণনায়, আর মুজাহিদেরও একটি বর্ণনায় আগে এল নবী ﷺ নিহত হওয়ার চিৎকার, তারপর তাঁদের উপর নেমে আসা মৃত্যু আর জখম। কাতাদার অন্য বর্ণনায় এবং রাবী'র কথায় উল্টোটা: আগে জখম ও মৃত্যু, তারপর নবী ﷺ-কে নিয়ে সেই খবর। সুদ্দী বলেন: আগে হাতছাড়া হওয়া বিজয় আর গনীমত, তারপর উপর থেকে আবু সুফিয়ানের দেখা দেওয়া, তখন তিনি শত্রুদলের নেতা। বাকি মতগুলো, যেমন সা'দীর তিন দুঃখ, মোটামুটি এই ক্ষতিগুলোকেই অন্যভাবে সাজায়।"
+          },
+          {
+            "en": "The word itself holds a picture. Ghamm in the language, says al-Qurtubi, is a covering: the verb is used when you cover a thing over, a day or a night is described by the same root when it is dark, and so is the new moon when it cannot be seen. Whichever grief is counted first, then, the verse speaks of sorrow that closes over people until they can hardly see past it. The cry about the Prophet ﷺ, and what it did to hearts, is told at 3:144.",
+            "bn": "শব্দটির ভেতরেই একটা ছবি আছে। কুরতুবী বলেন, আরবি ভাষায় গাম্ম মানে ঢেকে দেওয়া। কোনো জিনিস ঢেকে দিলে এই ক্রিয়াটি বলা হয়। দিন বা রাত অন্ধকার হলে একই মূলের শব্দ আসে, নতুন চাঁদ দেখা না গেলেও তা-ই। তাই যে দুঃখকেই আগে ধরা হোক, আয়াত এমন শোকের কথা বলছে, যা মানুষকে ঢেকে ফেলে, তার ওপারে কিছু দেখা কঠিন হয়ে যায়। নবী ﷺ-কে নিয়ে সেই চিৎকার আর মানুষের মনে তার ধাক্কার কথা আছে ৩:১৪৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Argues From the Ending",
+          "bn": "আয়াতের শেষ থেকে তাবারীর যুক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does choose. For him the first grief is both losses together: the spoils, triumph and help they were denied, and the killing and wounds they suffered. The second is their belief that their Prophet ﷺ had been killed, along with the enemy bearing down on them after they had broken. His proof is the end of the clause, which says they were repaid in this way so that they would not grieve over what escaped them, nor over what struck them.",
+            "bn": "তাবারী নিজে একটি মত বেছে নেন। তাঁর কাছে প্রথম দুঃখ হলো দুই ক্ষতি একসঙ্গে: যে গনীমত, জয় আর সাহায্য তাঁরা পেলেন না, এবং যে মৃত্যু ও জখম তাঁদের উপর এল। দ্বিতীয় দুঃখ হলো তাঁদের এই ধারণা যে নবী ﷺ নিহত হয়েছেন, সেই সঙ্গে ছত্রভঙ্গ হওয়ার পর শত্রুর চেপে আসা। তাঁর দলীল কথাটির শেষ অংশ। সেখানে বলা হয়েছে, এমন প্রতিদান এজন্য, যেন যা হাতছাড়া হয়েছে আর যা আঘাত করেছে, তার জন্য তাঁরা দুঃখ না করেন।"
+          },
+          {
+            "en": "What escapes a person, he reasons, is something he had hoped to gain from others, here victory or spoils. What strikes him falls on his own body or on his brothers. Those two make up the first grief. The grief sent so that they would not mourn them must therefore be something else. Ibn Kathir quotes this preference at the close of his own list. The argument is at-Tabari's; the other views remain with those who held them, and no side is taken here.",
+            "bn": "তিনি বোঝান, মানুষের হাতছাড়া হয় সেটাই, যা সে অন্যের কাছ থেকে পাওয়ার আশা করেছিল। এখানে তা বিজয় অথবা গনীমত। আর আঘাত নামে তার নিজের শরীরে, নয়তো তার ভাইদের উপর। এ দুটি মিলেই প্রথম দুঃখ। এ দুটোর শোক যেন না থাকে, সেজন্য যে দুঃখ পাঠানো হলো, সেটা তাহলে অন্য কিছু হতেই হবে। ইবন কাসীর নিজের তালিকার শেষে এই পছন্দের কথা উদ্ধৃত করেন। যুক্তিটি তাবারীর। বাকি মতগুলো যাঁর যাঁর নামেই থাকল, এখানে কোনো পক্ষ নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So That Sorrow Would Loosen",
+          "bn": "শোকের বাঁধন যেন আলগা হয়"
+        },
+        "p": [
+          {
+            "en": "Li-kayla tahzanu: so that you would not grieve. How can more grief leave less of it? Qatada and ar-Rabi' answer that the last grief made them forget the wounds, the dead and the spoils they had hoped for. Ibn Ishaq and as-Sa'di go a step further: once they knew the Messenger ﷺ was alive, what had escaped them and what had struck them became light. As-Sa'di sees in this the kindness of Allah, who made these blows together turn out well for His believing servants.",
+            "bn": "লিকাইলা তাহযানূ: যেন তোমরা দুঃখ না করো। আরও দুঃখ এলে দুঃখ কমে কীভাবে? কাতাদা ও রাবী' বলেন, শেষের দুঃখটা জখম, মৃত্যু আর আশার গনীমত, সব ভুলিয়ে দিয়েছিল। ইবন ইসহাক ও সা'দী আরেক ধাপ এগোন। রাসূল ﷺ বেঁচে আছেন জানার পর যা হাতছাড়া হয়েছিল আর যা আঘাত করেছিল, দুটোই হালকা হয়ে গেল। সা'দী এখানে আল্লাহর মেহেরবানি দেখেন। এতগুলো আঘাতকে একসঙ্গে তিনি তাঁর মুমিন বান্দাদের জন্য কল্যাণ বানিয়ে দিলেন।"
+          },
+          {
+            "en": "The clause can be joined elsewhere. Al-Qurtubi prefers to link it to the pardon in 3:152: He has pardoned you, so that you would not grieve. Al-Mufaddal takes the 'not' as added, as in 7:12 and 57:29, so that they would grieve, as a penalty. At-Tabari also calls what befell them a penalty; Ma'arif al-Qur'an, reading the passage together, calls it a test and no punishment. A near-identical phrase, about not sorrowing over what escaped you, is opened at 57:23, and the calm that followed this grief at 3:154.",
+            "bn": "কথাটি অন্যভাবেও জোড়া যায়। কুরতুবীর পছন্দ ৩:১৫২ আয়াতের ক্ষমার সঙ্গে জোড়া: তিনি তোমাদের মাফ করেছেন, যেন তোমরা দুঃখ না করো। মুফাদ্দালের মতে 'না' শব্দটি এখানে বাড়তি, যেমন ৭:১২ ও ৫৭:২৯ আয়াতে। তখন অর্থ হয়, শাস্তি হিসেবে তাঁরা যেন দুঃখ পান। তাঁদের উপর যা এসেছিল, তাবারীও তাকে শাস্তি বলেন। পুরো অংশ একসঙ্গে পড়ে মাআরিফুল কুরআন বলে, এটা ছিল পরীক্ষা, শাস্তি নয়। হাতছাড়া জিনিসের জন্য আফসোস না করার কাছাকাছি এক বাক্যের আলোচনা আছে ৫৭:২৩ আয়াতে। আর এই দুঃখের পরে নামা প্রশান্তির কথা আছে ৩:১৫৪ আয়াতে।"
+          },
+          {
+            "en": "The verse closes: and Allah is fully aware of what you do. At-Tabari applies this to the whole scene, the running, the call left behind and the sorrow, all of it counted until He repays the one who did well and the one who did ill, or pardons him. For those who turned back that day, 3:155 announces pardon. So the verse licenses no reproach against any Companion, and no charge against any living person. It leaves each reader a smaller task: when fear narrows the eyes, turn the neck, and listen for the Messenger ﷺ.",
+            "bn": "আয়াতের শেষ কথা: তোমরা যা করো, আল্লাহ তার পুরো খবর রাখেন। তাবারী একে গোটা দৃশ্যের সঙ্গে মেলান: ছুটে যাওয়া, পেছনে ফেলে আসা ডাক, শোক, সবকিছুর হিসাব রাখা আছে। শেষে তিনি ভালো কাজের ও মন্দ কাজের প্রতিদান দেবেন, নয়তো মাফ করবেন। সেদিন যাঁরা পিছু ফিরেছিলেন, তাঁদের জন্য ৩:১৫৫ ক্ষমার ঘোষণা দেয়। তাই এ আয়াত কোনো সাহাবীকে দোষ দেওয়ার অনুমতি দেয় না, জীবিত কারও বিরুদ্ধে অভিযোগ তোলারও না। প্রত্যেক পাঠকের জন্য রেখে যায় ছোট একটা কাজ: ভয়ে চোখ যখন সরু হয়ে আসে, ঘাড়টা ফেরান, রাসূল ﷺ-এর ডাক কান পেতে শুনুন।"
+          }
+        ]
+      }
+    ]
+  },
   "3:154": {
     "sections": [
       {
