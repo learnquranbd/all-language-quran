@@ -4435,6 +4435,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:54": {
+    "sections": [
+      {
+        "h": {
+          "en": "My People, He Calls Them",
+          "bn": "তবু ডাকলেন: আমার কওম"
+        },
+        "p": [
+          {
+            "en": "Wa-idh qala Musa li-qawmihi: and when Musa (AS) said to his people. In 2:51 the calf is taken, in 2:52 Allah pardons, in 2:53 the Book is given. Now the prophet speaks to the people who had done it. Ibn Kathir opens by saying what the verse is: the description of Allah's turning to the Children of Israel after their worship of the calf. Al-Muyassar files it under gifts: remember Our favour upon you, when Musa said this to his people. The verse also holds a hard command. It was for that people alone, in that story, and for us taking one's own life is forbidden (4:29).",
+            "bn": "ওয়া ইয কালা মূসা লিকাওমিহী: আর যখন মূসা (আঃ) তাঁর কওমকে বললেন। ২:৫১ আয়াতে বাছুরকে উপাস্য বানানোর কথা, ২:৫২ আয়াতে আল্লাহর ক্ষমা, ২:৫৩ আয়াতে কিতাব দেওয়ার কথা। এবার শোনা যায় নবীর নিজের কণ্ঠ, যারা কাজটি করেছিল তাদেরই উদ্দেশে। আয়াতটি কী নিয়ে, ইবন কাসীর শুরুতেই তা বলে দেন: বাছুরপূজার পর আল্লাহ কীভাবে বনী ইসরাঈলের তওবা কবুল করলেন, তার বর্ণনা। মুয়াসসার একে রাখে নেয়ামতের তালিকায়: তোমাদের উপর আমার নেয়ামতের কথা মনে করো, যখন মূসা তার কওমকে এ কথা বলেছিল। আয়াতে একটি কঠিন আদেশও আছে। তা ছিল কেবল সেই কওমের জন্য, সেই কাহিনিতে। আমাদের জন্য নিজের প্রাণ নেওয়া হারাম (৪:২৯)।"
+          },
+          {
+            "en": "He begins with ya qawmi, O my people. He had come back to them angry and grieved (20:86), and the wrong he is about to name is the gravest there is, yet he still calls them his own. Al-Qurtubi says that qawm here means those who worshipped the calf, and that Musa (AS) spoke to them by Allah's command. The story of the calf itself is told in the reflections on 7:148, 7:150, 20:88 and 20:94.",
+            "bn": "তিনি শুরু করেন ইয়া কাওমি বলে: হে আমার কওম। তিনি ফিরেছিলেন রাগ আর দুঃখ নিয়ে (২০:৮৬)। যে অন্যায়ের নাম এখন নেবেন, তার চেয়ে বড় অন্যায় আর নেই। তবু তারা তাঁর কাছে 'আমার কওম'। কুরতুবী বলেন, এখানে কওম বলতে বাছুরের পূজারিরা, আর মূসা (আঃ) তাদের এ কথা বলেছিলেন আল্লাহর আদেশে। বাছুরের কাহিনিটা আছে ৭:১৪৮, ৭:১৫০, ২০:৮৮ ও ২০:৯৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "When did he say it? Al-Hasan al-Basri, in Ibn Kathir, places the words at the moment 7:149 describes, when they saw that they had gone astray and said: if our Lord does not have mercy on us and forgive us, we will surely be among the losers. On this reading the call to repent came to people who were already sorry.",
+            "bn": "কথাটা তিনি কখন বললেন? ইবন কাসীরের বর্ণনায় হাসান বসরী একে বসান ৭:১৪৯ আয়াতের মুহূর্তে। তারা দেখল যে পথ হারিয়েছে, আর বলল: আমাদের রব যদি আমাদের উপর রহম না করেন, ক্ষমা না করেন, তবে আমরা অবশ্যই ক্ষতিগ্রস্তদের দলে পড়ব। এ পাঠে তওবার ডাক পৌঁছেছিল এমন মানুষের কাছে, যারা আগে থেকেই লজ্জিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Wrong Had Hurt",
+          "bn": "ক্ষতিটা হলো কার"
+        },
+        "p": [
+          {
+            "en": "Innakum zalamtum anfusakum bi-ttikhadhikumu l-'ijl: you have wronged yourselves by your taking of the calf. At-Tabari explains that they did to themselves what they had no right to do, and so made Allah's punishment due upon them. Then he makes it general: everyone who does a deed that earns Allah's punishment is a wrongdoer to himself. Al-Baghawi puts it simply: you harmed yourselves.",
+            "bn": "ইন্নাকুম যালামতুম আনফুসাকুম বিত্তিখাযিকুমুল ইজল: বাছুরকে গ্রহণ করে তোমরা নিজেদের উপরই জুলুম করেছ। তাবারীর ব্যাখ্যায়, নিজেদের সঙ্গে তারা এমন কিছু করেছিল যা করার হক তাদের ছিল না, আর তাতে আল্লাহর শাস্তি নিজেদের উপর টেনে এনেছিল। এরপর তিনি কথাটাকে সবার জন্য খুলে দেন: যে-ই এমন কাজ করে যাতে আল্লাহর শাস্তি পাওনা হয়, সে নিজের উপর জুলুম করে। বাগাভী বলেন সহজ করে: তোমরা নিজেদের ক্ষতি করেছ।"
+          },
+          {
+            "en": "Al-Qurtubi hears everyday speech in the phrase: to anyone whose act comes back on him as harm, people say, you have only done ill to yourself. The root of zulm, he adds, is putting a thing where it does not belong. Worship belongs to Allah, and they had laid it before a calf. A little further on, 2:57 says of the same people that they did not wrong Allah; it was themselves they were wronging.",
+            "bn": "কুরতুবী এতে শোনেন রোজকার কথার সুর। কারও কাজের ক্ষতি যখন তার নিজের উপর ফিরে আসে, লোকে বলে: তুমি তো নিজেরই মন্দ করলে। তিনি আরও বলেন, জুলুমের মূল অর্থ কোনো জিনিসকে ভুল জায়গায় রাখা। ইবাদত আল্লাহর হক, আর তারা তা নিয়ে রেখেছিল এক বাছুরের সামনে। একটু পরে ২:৫৭ আয়াত একই মানুষদের সম্পর্কে বলে, তারা আল্লাহর উপর জুলুম করেনি, জুলুম করছিল নিজেদেরই উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turn to Your Bari'",
+          "bn": "তোমাদের বারী যিনি"
+        },
+        "p": [
+          {
+            "en": "Fa-tubu ila bari'ikum: so turn to your Bari'. Abu al-'Aliya, Sa'id ibn Jubayr and ar-Rabi' ibn Anas all explain it as your Creator. Al-Qurtubi says there is still a difference between al-Bari' and al-Khaliq: al-Bari' originates and brings into being, while al-Khaliq measures out and moves a thing from state to state. The root, he says, is a thing coming apart from something else. Creatures were parted from non-existence into existence.",
+            "bn": "ফাতূবূ ইলা বারিইকুম: অতএব তোমাদের বারীর দিকে ফিরে এসো। আবুল আলিয়া, সাঈদ ইবন জুবাইর ও রাবী ইবন আনাস, তিনজনই এর অর্থ করেন: তোমাদের স্রষ্টা। তবু কুরতুবী আল-বারী আর আল-খালিকের মধ্যে একটা তফাত দেখান। আল-বারী নতুন করে অস্তিত্বে আনেন। আল-খালিক পরিমাপ ঠিক করেন, আর এক অবস্থা থেকে আরেক অবস্থায় নেন। তাঁর মতে শব্দটির মূলে আছে এক জিনিস থেকে আরেক জিনিসের আলাদা হওয়া। সৃষ্টি অনস্তিত্ব থেকে আলাদা হয়ে অস্তিত্বে এসেছে।"
+          },
+          {
+            "en": "The name stands twice in this verse, each time as your Bari'. Elsewhere in the Qur'an it comes only in 59:24, among the names gathered there. Why here? Ibn Kathir says it draws attention to how great their crime was: turn to Him who created you, when you have worshipped another beside Him. They had left their Maker for a thing that was itself made. So a single word carries both the rebuke and the way home: He whom they left is He to whom they are called back.",
+            "bn": "এই এক আয়াতে নামটি এসেছে দুবার, দুবারই 'তোমাদের বারী' হয়ে। কুরআনের আর এক জায়গাতেই নামটি আছে, ৫৯:২৪ আয়াতের নামগুলোর মধ্যে। এখানে এ নাম কেন? ইবন কাসীর বলেন, তাদের অপরাধ কত বড়, নামটি সেদিকে নজর ফেরায়: যিনি তোমাদের সৃষ্টি করেছেন তাঁর দিকে ফেরো, অথচ তাঁর সঙ্গে তোমরা অন্যের ইবাদত করেছ। স্রষ্টাকে ছেড়ে তারা ধরেছিল এমন কিছু, যা নিজেই বানানো। তাই এক শব্দেই আছে তিরস্কার, আবার ঘরে ফেরার পথও। যাঁকে তারা ছেড়ে গিয়েছিল, ডাকটা তাঁরই দিকে।"
+          },
+          {
+            "en": "And what is it to turn? At-Tabari recalls the sense he has already given to tawba: coming back from what Allah dislikes to the obedience that pleases Him. Here he glosses the command as return to obeying your Creator, and to what makes Him pleased with you. Al-Baghawi says simply: return. So the first thing Musa (AS) asks for is a direction.",
+            "bn": "আর ফেরা মানে কী? তাবারী মনে করিয়ে দেন তওবার সেই অর্থ, যা তিনি আগেই দিয়েছেন: আল্লাহ যা অপছন্দ করেন তা থেকে সেই আনুগত্যে ফেরা, যাতে তিনি খুশি। এখানে আদেশটির অর্থ তিনি করেন: তোমাদের স্রষ্টার আনুগত্যে ফিরে এসো, ফিরে এসো তাতে, যা তাঁকে তোমাদের উপর সন্তুষ্ট করে। বাগাভী শুধু বলেন: ফিরে এসো। মূসা (আঃ) তাই প্রথমে চান মুখ ফেরানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command That Was Theirs Alone",
+          "bn": "আদেশটি ছিল কেবল তাদের"
+        },
+        "p": [
+          {
+            "en": "Fa-qtulu anfusakum: and kill yourselves. This has to be said plainly, before anything else. It was a command to that people alone, in that story, given by Allah through a prophet who stood among them. It is not addressed to anyone who reads it today. For us, taking one's own life is forbidden (4:29 and 4:30). Nor did it mean what the bare words may suggest. As-Sa'di and al-Muyassar both explain it as some of them killing others, and al-Qurtubi reports agreement that no worshipper of the calf was ordered to kill himself by his own hand.",
+            "bn": "ফাকতুলূ আনফুসাকুম: আর নিজেদের হত্যা করো। সবার আগে একটা কথা সোজাসুজি বলা দরকার। এ আদেশ ছিল কেবল সেই কওমের জন্য, সেই কাহিনিতে। আল্লাহ তা দিয়েছিলেন তাদের মাঝে উপস্থিত একজন নবীর মুখে। আজ যিনি আয়াতটি পড়ছেন, আদেশটি তাঁর জন্য নয়। আমাদের জন্য নিজের প্রাণ নেওয়া হারাম (৪:২৯ ও ৪:৩০)। খালি শব্দ শুনে যা মনে হতে পারে, অর্থ তা-ও নয়। সা'দী ও মুয়াসসার দুজনেই একে বোঝান তাদের একজনের হাতে আরেকজনের হত্যা বলে। কুরতুবী ঐকমত্যের কথা জানান: বাছুরপূজারিদের কাউকে নিজের হাতে নিজেকে হত্যা করতে বলা হয়নি।"
+          },
+          {
+            "en": "The commentators differ over who was to carry it out. Al-Baghawi reads it as a charge on the innocent among them against the guilty, and so does Ma'arif al-Qur'an. Az-Zuhri and Qatada, in at-Tabari, speak of the people among themselves. Al-Qurtubi also relays a reading in which kill is a figure, meaning humble your souls with obedience and hold them back from desires; he says the sound view is that it was real here. The early reports add details and figures. The verse gives none, and this reflection leaves them aside.",
+            "bn": "আদেশটি কারা পালন করবে, তা নিয়ে তাফসীরকারদের মত আলাদা। বাগাভীর পাঠে তাদের নিরপরাধরা অপরাধীদের উপর তা কার্যকর করবে, মাআরিফুল কুরআনও তা-ই বলে। তাবারীর বর্ণনায় যুহরী ও কাতাদা বলেন, তা ছিল কওমের লোকদের নিজেদের মধ্যে। কুরতুবী এমন একটি পাঠও আনেন যেখানে হত্যা কথাটা রূপক: আনুগত্য দিয়ে নফসকে নত করো, কামনা থেকে তাকে আটকে রাখো। তবে তাঁর মতে সঠিক কথা, এখানে আসল অর্থই উদ্দেশ্য। পুরোনো বর্ণনাগুলোতে আরও বিবরণ আর সংখ্যা আছে। আয়াতে সেসব নেই, এ আলোচনাতেও তা আনা হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi keeps that command apart from what is asked of us. He quotes Sufyan ibn 'Uyayna: repentance is a blessing from Allah, which He bestowed on this community and not on the others, and the repentance of the Children of Israel was the killing. That marks a difference in what was asked. It is a reason to thank Allah, not to think less of any people. What is asked of a Muslim who has sinned is regret, leaving the sin and resolving not to go back to it, as the reflection on 7:153 sets out.",
+            "bn": "ওই আদেশ আর আমাদের কাছে যা চাওয়া হয়, কুরতুবী এ দুটিকে আলাদা রাখেন। তিনি সুফিয়ান ইবন উয়াইনার কথা উদ্ধৃত করেন: তওবা আল্লাহর এক নেয়ামত, যা তিনি এই উম্মতকে দিয়েছেন, অন্য উম্মতদের নয়, আর বনী ইসরাঈলের তওবা ছিল সেই হত্যা। কার কাছে কী চাওয়া হয়েছিল, পার্থক্যটা সেখানে। এতে আল্লাহর শোকর করার কারণ আছে, কোনো জাতিকে ছোট ভাবার কারণ নেই। গুনাহ হয়ে গেলে একজন মুসলিমের কাছে চাওয়া হয় অনুতাপ, গুনাহ ছেড়ে দেওয়া, আর তাতে না ফেরার সংকল্প। ৭:১৫৩ আয়াতের আলোচনায় তা খুলে বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Pattern for Anyone",
+          "bn": "এ কারও জন্য নমুনা নয়"
+        },
+        "p": [
+          {
+            "en": "So no one may take this verse as a pattern. It does not permit a person to hurt himself over a sin, and it does not permit him to hurt someone else over theirs. Taking your own life is forbidden. In 4:29 Allah says to those who believe: do not kill yourselves; indeed, Allah is ever Merciful to you. The commentators hear in it a ban on killing each other and a ban on self-killing, and 4:30 follows with a warning, as the reflection on 4:29 and 4:30 shows. That prohibition is what speaks to us.",
+            "bn": "তাই এ আয়াতকে কেউ নমুনা বানাতে পারে না। গুনাহর কারণে নিজেকে আঘাত করার অনুমতি এতে নেই। অন্যের গুনাহর কারণে তাকে আঘাত করার অনুমতিও নেই। নিজের প্রাণ নেওয়া হারাম। ৪:২৯ আয়াতে আল্লাহ ঈমানদারদের বলেন: তোমরা নিজেদের হত্যা করো না, নিশ্চয়ই আল্লাহ তোমাদের প্রতি পরম দয়ালু। তাফসীরকারেরা এতে একে অপরকে হত্যার নিষেধ শোনেন, নিজের প্রাণ নেওয়ার নিষেধও শোনেন। এর পরেই ৪:৩০ আয়াতে আসে সতর্কবাণী। ৪:২৯ ও ৪:৩০ আয়াতের আলোচনায় তা আছে। আমাদের উদ্দেশে যে কথা, তা ওই নিষেধ।"
+          },
+          {
+            "en": "If guilt is weighing on you, please hear this gently. Allah is not asking for your pain, and nothing in this verse asks you to hurt yourself. He asks you to turn back to Him, and you can do that now, just as you are. If thoughts of harming yourself or of ending your life are with you, please do not stay alone with them. Tell someone you trust today, and reach a doctor, a counsellor or the crisis service where you live. Asking for help is no failure of faith.",
+            "bn": "অপরাধবোধ যদি আপনার মনে ভার হয়ে থাকে, দয়া করে কথাটা শান্ত মনে শুনুন। আল্লাহ আপনার কষ্ট চাইছেন না, আর এ আয়াতের কোথাও আপনাকে নিজের ক্ষতি করতে বলা হয়নি। তিনি চান আপনি তাঁর দিকে ফিরে আসুন, আর তা আপনি এখনই পারেন, যেমন আছেন তেমন অবস্থাতেই। নিজের ক্ষতি করার বা জীবন শেষ করে দেওয়ার চিন্তা মনে এলে দয়া করে তা নিয়ে একা থাকবেন না। আজই বিশ্বস্ত কাউকে বলুন। ডাক্তার, কাউন্সেলর বা আপনার এলাকার সংকটকালীন সহায়তা সেবার সঙ্গে যোগাযোগ করুন। সাহায্য চাওয়া ঈমানের দুর্বলতা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better, by Their Maker's Measure",
+          "bn": "স্রষ্টার মাপে যা ভালো"
+        },
+        "p": [
+          {
+            "en": "Dhalikum khayrun lakum 'inda bari'ikum: that is better for you with your Bari'. These words too were said to that people, about their own command. They tell no reader today that being hurt, or dying, could be better. At-Tabari explains what was better for them: their repenting in the way they were commanded, and their obeying their Lord. For us, obeying Him includes guarding the life He gave.",
+            "bn": "যালিকুম খাইরুল লাকুম ইনদা বারিইকুম: তোমাদের বারীর কাছে এটাই তোমাদের জন্য ভালো। এ কথাও বলা হয়েছিল সেই কওমকেই, তাদের নিজেদের আদেশ নিয়ে। আঘাত পাওয়া বা মরে যাওয়া ভালো হতে পারে, আজকের কোনো পাঠককে আয়াতটি এমন কিছু বলে না। তাদের জন্য কোনটা ভালো ছিল, তাবারী তা বুঝিয়ে দেন: যেভাবে আদেশ এসেছিল সেভাবে তওবা করা, আর রবের কথা মানা। আমাদের বেলায় তাঁর কথা মানার মধ্যেই আছে তাঁর দেওয়া জীবনকে আগলে রাখা।"
+          },
+          {
+            "en": "Notice whose measure it is. The name returns: better with your Bari', who brought you into being and knows what you are. This gives no reader a rule for choosing hardships and calling them good. What is better with Allah is known from what Allah has said, and to those who believe He has said that He wants to lighten your load, for the human being was created weak (4:28), and then, in the very next verse, do not kill yourselves.",
+            "bn": "মাপটা কার, খেয়াল করুন। নামটি আবার ফিরে আসে: তোমাদের বারীর কাছে ভালো। তিনিই আপনাকে অস্তিত্বে এনেছেন, আপনি কেমন তা তিনিই জানেন। তাই নিজে নিজে কোনো কষ্ট বেছে নিয়ে তাকে ভালো বলার নিয়ম এখান থেকে কেউ পায় না। আল্লাহর কাছে কী ভালো, তা জানা যায় আল্লাহর কথা থেকেই। ঈমানদারদের তিনি বলেছেন, তিনি তোমাদের বোঝা হালকা করতে চান, আর মানুষকে সৃষ্টি করা হয়েছে দুর্বল করে (৪:২৮)। ঠিক পরের আয়াতেই বলেছেন: নিজেদের হত্যা করো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then He Turned to You",
+          "bn": "তারপর তিনি ফিরলেন তোমাদের দিকে"
+        },
+        "p": [
+          {
+            "en": "Fa-taba 'alaykum: then He turned to you. This is the heart of the verse. At-Tabari notices a step left unsaid: turn to your Bari'; and so you turned, and He turned to you. The middle words are dropped, he says, because what remains points clearly to them. Al-Qurtubi and al-Baghawi supply a similar phrase. What the people did is left to be understood; what Allah did is said aloud.",
+            "bn": "ফাতাবা আলাইকুম: তারপর তিনি তোমাদের তওবা কবুল করলেন। আয়াতের প্রাণ এখানেই। তাবারী দেখান, মাঝের একটা ধাপ মুখে বলা হয়নি। পুরো কথাটা এই: তোমাদের বারীর দিকে ফেরো; তোমরা ফিরলে, আর তিনিও তোমাদের তওবা কবুল করলেন। 'তোমরা ফিরলে' কথাটা বাদ গেছে, কারণ বাকি কথা থেকেই তা পরিষ্কার বোঝা যায়। কুরতুবী ও বাগাভীও কাছাকাছি কথা জুড়ে দেন। মানুষ কী করল, তা বুঝে নিতে হয়। আল্লাহ কী করলেন, তা বলা হয় স্পষ্ট করে।"
+          },
+          {
+            "en": "The verb is the one Musa (AS) had just used: tubu, turn; fa-taba, and He turned. The servant turns by leaving the wrong. At-Tabari describes how the Lord turns: He came back to you with what you love, pardon for your sins and for the enormity of what you had done. Al-Muyassar counts it as Allah's favour that He accepted their repentance. A wrong this great did not close the way.",
+            "bn": "ক্রিয়াটা সেই একই, যা মূসা (আঃ) এইমাত্র বলেছেন: তূবূ, তোমরা ফেরো; ফাতাবা, আর তিনিও ফিরলেন। বান্দা ফেরে অন্যায় ছেড়ে। রব কীভাবে ফেরেন, তাবারী তা বলেন: তোমরা যা ভালোবাসো তিনি তা নিয়েই তোমাদের দিকে ফিরলেন, অর্থাৎ গুনাহর ক্ষমা, আর যে ভয়ানক কাজ করেছিলে তারও ক্ষমা। মুয়াসসারের ভাষায়, তাদের তওবা কবুল করা ছিল আল্লাহর অনুগ্রহ। এত বড় অন্যায়ও ফেরার পথ বন্ধ করতে পারেনি।"
+          },
+          {
+            "en": "Who is the you? Al-Qurtubi takes it as those of them who remained. Early reports in at-Tabari, from Ibn 'Abbas (RA) and Abu al-'Aliya, say the acceptance covered all of them. Either way, the pardon was real, and the Qur'an repeats it: after the calf, and We pardoned that, in 4:153. How this turning stands to the pardon of 2:52 is taken up in the reflection on that verse.",
+            "bn": "'তোমাদের' বলতে কারা? কুরতুবীর মতে, তাদের মধ্যে যারা বেঁচে ছিল। তাবারীর আনা পুরোনো বর্ণনায় ইবন আব্বাস (রাঃ) ও আবুল আলিয়া বলেন, এই কবুল ছিল তাদের সবার জন্য। যেভাবেই পড়া হোক, ক্ষমা ছিল সত্যিকারের। কুরআন তা আবার বলে ৪:১৫৩ আয়াতে, বাছুরের কথার পরেই: আর আমি তা ক্ষমা করে দিলাম। ২:৫২ আয়াতের ক্ষমার সঙ্গে এর সম্পর্ক কী, তা দেখা হয়েছে সেই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ending Adam's Story Has",
+          "bn": "আদমের কাহিনিরও এই শেষ"
+        },
+        "p": [
+          {
+            "en": "Innahu huwa t-tawwabu r-rahim: indeed He, He is at-Tawwab, ar-Rahim. At-Tabari reads the first name as He who comes back, to whoever turns to Him in obedience, with the pardon that person loves, and the second as He who returns to him with a mercy that saves from punishment. Al-Muyassar opens it widest: at-Tawwab to whoever repents among His servants.",
+            "bn": "ইন্নাহূ হুয়াত তাওয়াবুর রাহীম: নিশ্চয়ই তিনিই তাওয়াব, রাহীম। তাবারী প্রথম নামটি পড়েন এভাবে: যে আনুগত্য নিয়ে তাঁর দিকে ফেরে, তিনি তার প্রিয় জিনিস, অর্থাৎ ক্ষমা নিয়ে তার দিকে ফেরেন। দ্বিতীয়টি: তিনি তার কাছে আসেন এমন রহমত নিয়ে, যা শাস্তি থেকে বাঁচায়। দরজাটা সবচেয়ে চওড়া করে মুয়াসসার: তাঁর বান্দাদের মধ্যে যে-ই তওবা করে, তার জন্য তিনি তাওয়াব।"
+          },
+          {
+            "en": "These are, word for word, the closing words of 2:37, where Adam (AS) received words from his Lord and He turned to him. The surah used them at the start of the human story, and uses them again here, after the calf. The plea Adam and his wife made in 7:23, our Lord, we have wronged ourselves, also matches the wrong that Musa (AS) names here. The reflection on 2:37 tells that return.",
+            "bn": "হুবহু এই কথাগুলো দিয়েই শেষ হয়েছে ২:৩৭ আয়াত, যেখানে আদম (আঃ) তাঁর রবের কাছ থেকে কিছু কথা পেলেন, আর তিনি তাঁর তওবা কবুল করলেন। সূরাটি কথাগুলো বলেছিল মানুষের কাহিনির শুরুতে। আবার বলছে এখানে, বাছুরের ঘটনার পরে। ৭:২৩ আয়াতে আদম ও তাঁর স্ত্রীর দোয়া ছিল: হে আমাদের রব, আমরা নিজেদের উপর জুলুম করেছি। মূসা (আঃ) এখানে যে অন্যায়ের নাম নেন, তার ভাষাও তা-ই। সেই ফেরার কথা আছে ২:৩৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The commentaries read here attach to this verse no saying of the Prophet ﷺ about how long that door stays open. A general narration, not tied to this verse, does speak of it: in Sahih Muslim (2703), from Abu Hurayra (RA), whoever repents before the sun rises from the west is turned to by Allah. The reflection on 7:5 gives its wording. It sets a limit of time, and names no sin as too large.",
+            "bn": "এই দরজা কতদিন খোলা থাকবে, সে বিষয়ে নবী ﷺ-এর কোনো হাদীস এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে জোড়েনি। এ আয়াতের সঙ্গে যুক্ত নয় এমন একটি সাধারণ হাদীসে কথাটা আছে। সহীহ মুসলিমে (২৭০৩) আবু হুরাইরা (রাঃ)-এর বর্ণনা: পশ্চিম দিক থেকে সূর্য ওঠার আগে যে তওবা করে, আল্লাহ তার তওবা কবুল করেন। এর পুরো কথাটা আছে ৭:৫ আয়াতের আলোচনায়। হাদীসটি সময়ের একটা সীমা বলে, কিন্তু কোনো গুনাহকে ক্ষমার চেয়ে বড় বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bringing My Own Wrong Back",
+          "bn": "নিজের ভুল নিয়ে ফেরা"
+        },
+        "p": [
+          {
+            "en": "This too needs saying plainly. The verse speaks of a people of the past, in the time of Musa (AS), and describes what the text describes. It licenses nothing against any living person or community, Jews today included. No one may use it to threaten or shame a neighbour, or to call another people's suffering their atonement. Whoever quotes the wrong and stops there has cut the verse short, because its last word about them is that Allah turned to them.",
+            "bn": "এ কথাটাও সোজাসুজি বলা দরকার। আয়াতটি বলছে মূসা (আঃ)-এর যুগের, অতীতের এক কওমের কথা, আর বর্ণনা করছে কেবল ততটুকু, যতটুকু আয়াতে আছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, আজকের ইহুদিদের বিরুদ্ধেও, এ আয়াত কোনো কিছুর অনুমতি দেয় না। এর দোহাই দিয়ে প্রতিবেশীকে ভয় দেখানো বা ছোট করা যায় না, কোনো জাতির কষ্টকে তাদের প্রায়শ্চিত্তও বলা যায় না। যে শুধু অন্যায়টুকু বলে থেমে যায়, সে আয়াতকে মাঝপথে কেটে ফেলে। তাদের সম্পর্কে এর শেষ কথা, আল্লাহ তাদের তওবা কবুল করেছেন।"
+          },
+          {
+            "en": "Name the wrong as it is, without a softer name. See that it hurt me first. Remember who made me, and turn to Him: leave the thing today, and give back whatever I owe someone. Then say, in words of our own and not a narrated prayer: O Allah, my Maker, I have wronged myself; turn to me, for You are at-Tawwab, ar-Rahim. And then believe the ending of the verse as firmly as its beginning.",
+            "bn": "অন্যায়কে তার আসল নামেই ডাকা, নরম কোনো নামে নয়। দেখা যে সবার আগে তা আমারই ক্ষতি করেছে। মনে করা কে আমাকে বানিয়েছেন, আর তাঁর দিকে ফেরা: কাজটা আজই ছাড়া, কারও পাওনা থাকলে ফিরিয়ে দেওয়া। তারপর নিজের ভাষায় বলা, এটি বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, আমার স্রষ্টা, আমি নিজের উপর জুলুম করেছি। আমার তওবা কবুল করুন, আপনিই তো তাওয়াব, রাহীম। এরপর আয়াতের শুরুটা যেমন বিশ্বাস করি, শেষটাও তেমনি দৃঢ়ভাবে বিশ্বাস করা।"
+          }
+        ]
+      }
+    ]
+  },
   "2:55-56": {
     "sections": [
       {

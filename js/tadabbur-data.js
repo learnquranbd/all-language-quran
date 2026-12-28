@@ -70523,6 +70523,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one's plea helps with Allah except by His leave, so place your hope with Him; hear His word with awe, and own it as the truth while owning it still helps.",
     "lessonBn": "আল্লাহর অনুমতি ছাড়া কারও সুপারিশ কাজে আসে না, তাই আশা রাখুন তাঁরই কাছে। তাঁর কথা শুনুন সম্ভ্রম নিয়ে, আর তাকে সত্য বলে মেনে নিন সময় থাকতেই।"
+  },
+  "2:54": {
+    "reflectionEn": "They had worshipped a calf, and their prophet still calls them my people. He does not soften it: you have wronged yourselves. Then he turns them round, to the One who made them. The hard command that came next belonged to them alone, in that story. It was never given to me, and Allah has forbidden me to take my own life. What does reach me is the shape of the return: the wrong called by its name, the heart brought back to its Maker, and then a few quiet words, He turned to you. After the gravest wrong there is, that is how the verse ends. What have I been keeping from Him, as if it were too large for that ending?",
+    "reflectionBn": "তারা বাছুরের পূজা করেছিল। তবু তাদের নবী ডাকলেন, হে আমার কওম। কথাটা তিনি নরম করলেন না: তোমরা নিজেদের উপর জুলুম করেছ। তারপর তাদের মুখ ঘুরিয়ে দিলেন তাঁর দিকে, যিনি তাদের বানিয়েছেন। এরপর যে কঠিন আদেশ এলো, তা ছিল কেবল তাদের, সেই কাহিনির ভেতরে। আমাকে তা দেওয়া হয়নি। নিজের প্রাণ নেওয়া আল্লাহ আমার জন্য হারাম করেছেন। আমার কাছে যা পৌঁছায় তা হলো ফিরে আসার ধরন: অন্যায়কে তার নামে ডাকা, মনকে স্রষ্টার কাছে ফিরিয়ে আনা, আর তারপর শান্ত কয়েকটি শব্দ, তিনি তোমাদের তওবা কবুল করলেন। সবচেয়ে বড় অন্যায়ের পরেও আয়াত শেষ হয় এভাবে। কোন ভুলটা আমি তাঁর কাছ থেকে লুকিয়ে রাখছি, যেন সেটা এই ক্ষমার চেয়েও বড়?",
+    "pointsEn": [
+      "Which wrong of mine do I still call by a softer name, and what is its real one?",
+      "Where have I told myself that a sin hurt no one, when it was hurting me?",
+      "What made thing has been getting the attention that belongs to the One who made me?",
+      "When an old sin comes back to mind, can I turn to Allah with it, trust that He accepts, and be gentle with myself?",
+      "When someone near me has done wrong, can I name it honestly and still speak to them as my own?"
+    ],
+    "pointsBn": [
+      "আমার কোন অন্যায়কে আমি এখনো নরম নামে ডাকি? তার আসল নাম কী?",
+      "কোন গুনাহ নিয়ে নিজেকে বলেছি, এতে তো কারও ক্ষতি হয়নি, অথচ ক্ষতি হচ্ছিল আমারই?",
+      "যে মনোযোগ আমার স্রষ্টার পাওনা, তা কোন বানানো জিনিস নিয়ে নিচ্ছে?",
+      "পুরোনো কোনো গুনাহ মনে পড়লে আমি কি তা নিয়ে আল্লাহর দিকে ফিরতে পারি, ভরসা রাখতে পারি যে তিনি কবুল করেন, আর নিজের প্রতি কোমল হতে পারি?",
+      "কাছের কেউ ভুল করলে আমি কি তা সৎভাবে বলতে পারি, আবার তাকে আপন ভেবেই কথা বলতে পারি?"
+    ],
+    "lessonEn": "Name your wrong honestly, turn back to the One who made you, and trust that He accepts; He asks for your return, never for harm to yourself.",
+    "lessonBn": "নিজের অন্যায়কে সৎভাবে তার নামে ডাকুন, যিনি আপনাকে বানিয়েছেন তাঁর দিকে ফিরুন, আর ভরসা রাখুন তিনি কবুল করেন। তিনি চান আপনার ফিরে আসা, নিজের ক্ষতি কখনো নয়।"
   }
 };
 
