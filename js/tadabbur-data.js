@@ -69543,6 +69543,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Book came as a mercy no one had asked for. Thank Allah for it, trust what it asks of you, and never lend your strength to its denial.",
     "lessonBn": "এ কিতাব এসেছে না চাইতেই পাওয়া রহমত হয়ে। তার জন্য আল্লাহর শোকর করুন, সে যা চায় তাতে ভরসা রাখুন, আর তাকে অস্বীকার করার কাজে কখনো নিজের শক্তি ধার দেবেন না।"
+  },
+  "18:73": {
+    "reflectionEn": "He spoke up because people were in danger, and now he is reminded of a promise. Musa does not argue that he never agreed. He says: do not take me to task for what I forgot, and do not make my road with you hard. One sentence holds both an admission and a request. The next thing we hear is that the two of them walk on. I know both places in this scene. Some days I am the one who forgot, and I would rather explain than admit it. Other days I hold someone's exact words in my hand, ready to read them back. Can I say, I forgot, and leave it plain? And when someone says it to me, can I let that be enough and keep walking?",
+    "reflectionBn": "মানুষকে বিপদে দেখে তিনি মুখ খুলেছিলেন, আর এখন তাঁকে মনে করিয়ে দেওয়া হচ্ছে একটা ওয়াদার কথা। মূসা (আঃ) তর্ক করেন না যে তিনি কথা দেননি। বলেন, যা ভুলে গেছি তার জন্য আমাকে পাকড়াও করবেন না, আপনার সঙ্গে আমার পথটা কঠিন করে তুলবেন না। এক বাক্যেই স্বীকারোক্তি আর অনুরোধ। এর পরেই শুনি, দুজন আবার চলতে শুরু করেছেন। এ দৃশ্যের দুটি জায়গাই আমার চেনা। কোনোদিন আমিই ভুলে যাই, অথচ স্বীকার করার চেয়ে ব্যাখ্যা দিতেই বেশি ভালো লাগে। কোনোদিন আবার অন্যের দেওয়া কথা হুবহু মনে রাখি, সুযোগ পেলেই শুনিয়ে দেব বলে। আমি কি সোজাসুজি বলতে পারি, ভুলে গেছি? আর কেউ আমাকে তা বললে, আমি কি সেটুকুই যথেষ্ট ধরে নিয়ে তার সঙ্গে এগিয়ে যেতে পারি?",
+    "pointsEn": [
+      "Which promise have I let slip, and have I said so to the person I made it to?",
+      "When I am reminded of my own words, do I admit it first, or start with my reasons?",
+      "Do I say I forgot only when it is true, or also when I simply did not care enough?",
+      "Whose first mistake am I still making them pay for, long after they asked me to let it go?",
+      "Is there someone learning from me whose road I could make easier this week?"
+    ],
+    "pointsBn": [
+      "কোন ওয়াদাটা আমার মন থেকে সরে গেছে? যাকে কথা দিয়েছিলাম, তাকে কি তা জানিয়েছি?",
+      "নিজের বলা কথা কেউ মনে করিয়ে দিলে আমি কি আগে স্বীকার করি, নাকি শুরু করি কারণ দেখানো দিয়ে?",
+      "'ভুলে গেছি' কথাটা কি আমি শুধু সত্যি হলেই বলি, নাকি গা করিনি, তখনও বলি?",
+      "কার প্রথম ভুলের দাম আমি আজও আদায় করে চলেছি, অথচ সে অনেক আগেই মাফ চেয়েছে?",
+      "আমার কাছে কেউ কি কিছু শিখছে, এ সপ্তাহে যার পথটা আমি একটু সহজ করে দিতে পারি?"
+    ],
+    "lessonEn": "When you forget a promise, admit it plainly and ask for patience; and when someone admits a first slip to you, make their way easy and go on together.",
+    "lessonBn": "ওয়াদা ভুলে গেলে সোজাসুজি স্বীকার করে একটু ধৈর্য চান। আর কেউ তার প্রথম ভুল আপনার কাছে স্বীকার করলে তার পথ সহজ করে দিন, একসঙ্গে এগিয়ে যান।"
   }
 };
 

@@ -7199,6 +7199,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:73": {
+    "sections": [
+      {
+        "h": {
+          "en": "Called Back to the Terms",
+          "bn": "শর্তের কথা মনে করিয়ে দিলে"
+        },
+        "p": [
+          {
+            "en": "Qala la tu'akhidhni bima nasitu wa-la turhiqni min amri 'usra: he said, do not take me to task for what I forgot, and do not load hardship on me in my affair. In the Arabic it is ten words. They answer 18:72, where al-Khidr says only, did I not say that you would never be able to have patience with me? Al-Muyassar words that reply as a reminder of what he had told him from the very start. The ship itself, and what Musa (AS) feared for its people, belong to the reflection on 18:71.",
+            "bn": "কালা লা তুআখিযনী বিমা নাসীতু ওয়ালা তুরহিকনী মিন আমরী উসরা: তিনি বললেন, আমি যা ভুলে গেছি তার জন্য আমাকে পাকড়াও করবেন না, আর আমার ব্যাপারে আমার উপর কঠিন কিছু চাপাবেন না। আরবিতে দশটি শব্দ। এ হলো ১৮:৭২ আয়াতের জবাব। সেখানে খিযির শুধু বলেছিলেন, আমি কি বলিনি, আমার সঙ্গে আপনি কিছুতেই ধৈর্য রাখতে পারবেন না? মুয়াসসারের ভাষায় সেটা ছিল একেবারে শুরুতে বলা কথাটাই মনে করিয়ে দেওয়া। নৌকার ঘটনা আর আরোহীদের জন্য মূসা (আঃ)-এর আশঙ্কার কথা আছে ১৮:৭১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The answer is made of two requests, each opening with la, do not. The first looks back, to words already spoken on the ship. The second looks ahead, to the road still to come. Al-Muyassar sets one word over both: mu'tadhiran, Musa said this offering his excuse. He does not repeat the charge he has just made, nor press for the reason behind the act; he speaks only of his own side.",
+            "bn": "জবাবে দুটি অনুরোধ, দুটিই শুরু 'লা' দিয়ে: করবেন না। প্রথমটি পেছনে তাকায়, নৌকায় বলে ফেলা কথার দিকে। দ্বিতীয়টি তাকায় সামনে, যে পথ দুজনের এখনো একসঙ্গে চলা বাকি। দুটির উপরে মুয়াসসার একটাই শব্দ বসায়: মু'তাযিরান, মূসা কথাটা বলেছেন ওজর জানিয়ে। একটু আগে যে অভিযোগ তুলেছিলেন, তা আর তোলেন না। কাজটার কারণ জানতেও চাপ দেন না। বলেন কেবল নিজের দিকের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Shared With a Prayer",
+          "bn": "যে ক্রিয়া দোয়াতেও আছে"
+        },
+        "p": [
+          {
+            "en": "La tu'akhidhni: do not hold me to it, do not take me to task. The Qur'an uses this verb elsewhere too, and the comparison here is this article's own. Earlier in the surah it is said of Allah: if He were to take them to task for what they earned, He would hasten the punishment for them (18:58). And in 2:286 the believers are taught to ask Him, la tu'akhidhna in nasina aw akhta'na, do not take us to task if we forget or err.",
+            "bn": "লা তুআখিযনী: এ নিয়ে আমাকে ধরবেন না, পাকড়াও করবেন না। কুরআনে ক্রিয়াটি অন্য জায়গাতেও আছে, আর এখানকার তুলনাটা এই আলোচনার নিজের। এ সূরাতেই একটু আগে কথাটা এসেছে আল্লাহ সম্পর্কে: তারা যা কামাই করেছে তার জন্য তিনি যদি তাদের পাকড়াও করতেন, তবে তাদের আযাব তাড়াতাড়ি এনে দিতেন (১৮:৫৮)। আর ২:২৮৬ আয়াতে মুমিনদের শেখানো হয়েছে তাঁর কাছে চাইতে: লা তুআখিযনা ইন নাসীনা আও আখতা'না, আমরা ভুলে গেলে বা ভুল করলে আমাদের পাকড়াও করবেন না।"
+          },
+          {
+            "en": "Musa's (AS) words and that prayer share the same two parts, the taking to task and the forgetting. One is said to a companion on a journey, the other to the Lord of all. The two kinds of forgetting that at-Tabari tells apart are set out under 2:286. Al-Muyassar paraphrases the request here as, do not take me to task for forgetting your condition upon me. Musa does not say that nothing was agreed. In asking not to be held to it, he grants that it was there.",
+            "bn": "মূসা (আঃ)-এর কথা আর সেই দোয়ায় একই দুটি জিনিস আছে: পাকড়াও করা আর ভুলে যাওয়া। একটি বলা হয়েছে সফরের সঙ্গীকে, অন্যটি সবার রবকে। ভুলে যাওয়ার যে দুই রকম তাবারী আলাদা করেন, তা আছে ২:২৮৬ আয়াতের আলোচনায়। এখানকার অনুরোধটা মুয়াসসার খুলে বলে এভাবে: আমার উপর আপনার যে শর্ত ছিল, তা ভুলে যাওয়ার জন্য আমাকে পাকড়াও করবেন না। কোনো কথা হয়নি, এমন দাবি মূসা করেন না। শর্তটা ধরে পাকড়াও না করার অনুরোধ করেই তিনি মেনে নেন যে শর্ত ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Ways to Hear Forgot",
+          "bn": "'ভুলে গেছি' কথার তিন পাঠ"
+        },
+        "p": [
+          {
+            "en": "What had he forgotten, and had he forgotten at all? The commentators differ. Al-Qurtubi opens by saying that there are two views of the meaning. The first is related from Ibn 'Abbas (RA): this belongs to ma'arid al-kalam, indirect speech. Al-Baghawi carries it a little more fully, again from Ibn 'Abbas: he had not forgotten, but it is a case of ma'arid al-kalam, so it is as if he had forgotten something else.",
+            "bn": "তিনি কী ভুলেছিলেন? আদৌ কি ভুলেছিলেন? এখানে তাফসীরকারদের মত আলাদা। কুরতুবী শুরুতেই জানান, কথাটার অর্থ নিয়ে মত দুটি। প্রথমটি ইবন আব্বাস (রাঃ) থেকে বর্ণিত: এটি মাআরীদুল কালাম, অর্থাৎ ইঙ্গিতে বলা কথা। বাগাভী ইবন আব্বাস থেকেই কথাটা আরেকটু খুলে আনেন: তিনি ভোলেননি, তবে এটি মাআরীদুল কালামের অন্তর্ভুক্ত। তাই ব্যাপারটা যেন এমন যে তিনি অন্য কিছু ভুলেছিলেন।"
+          },
+          {
+            "en": "The term needs care. It names a way of speaking in which the words are true, while the hearer may understand by them something the speaker has not actually said. The reflection on 37:88 explains it and keeps it apart from falsehood. On this view, bima nasitu, for what I forgot, is true as it stands, because Musa (AS) does not name what he forgot. Nothing in the report calls his words untrue.",
+            "bn": "শব্দটা সাবধানে বোঝা দরকার। এ এমন এক কথার ধরন, যেখানে কথাটা সত্য, তবে শ্রোতা তা থেকে এমন কিছু বুঝে নিতে পারেন যা বক্তা আসলে বলেননি। ৩৭:৮৮ আয়াতের আলোচনায় এর ব্যাখ্যা আছে, মিথ্যা থেকে একে আলাদাও করা হয়েছে সেখানে। এই মতে 'বিমা নাসীতু', আমি যা ভুলে গেছি, কথাটা যেমন আছে তেমনই সত্য। কারণ কী ভুলেছেন, মূসা (আঃ) তার নাম নেননি। বর্ণনাটির কোথাও তাঁর কথাকে অসত্য বলা হয়নি।"
+          },
+          {
+            "en": "The second answer turns on the word itself. Al-Baghawi gives it under it is said: for what I left of your covenant, since nisyan is leaving. At-Tabari has this same gloss from Ibn 'Abbas (RA), through Ibn Ishaq, so Ibn 'Abbas is quoted for both of these answers. The reflection on 9:67 shows the word used in that sense. The third answer is the plainest: he forgot, and so he gave his excuse. This is al-Qurtubi's second view, and al-Muyassar and as-Sa'di read the verse in the same way.",
+            "bn": "দ্বিতীয় জবাব দাঁড়ায় শব্দটার অর্থের উপর। বাগাভী তা আনেন 'বলা হয়' বলে: আপনার অঙ্গীকারের যেটুকু আমি ছেড়ে দিয়েছি, কারণ নিসইয়ান মানে ছেড়ে দেওয়া। তাবারী ইবন ইসহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকেই এই ব্যাখ্যা আনেন। ফলে এ পর্যন্ত দুটি জবাবেই ইবন আব্বাসের নাম আছে। শব্দটি এই অর্থে কীভাবে আসে, তা দেখা যায় ৯:৬৭ আয়াতের আলোচনায়। তৃতীয় জবাব সবচেয়ে সোজা: তিনি ভুলে গিয়েছিলেন, তাই ওজর জানিয়েছেন। এটি কুরতুবীর দ্বিতীয় মত, মুয়াসসার আর সা'দীও আয়াতটি এভাবেই পড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Settles It for at-Tabari",
+          "bn": "তাবারী যে দলিলে থামেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports the gloss of leaving, then says that the correct view is another. Musa (AS), he writes, asked his companion not to take him to task for a question in which he had forgotten his covenant: his asking about the manner of what al-Khidr did and its cause. He did not mean a question asked while he remembered the covenant. On this reading, what had slipped from him was the promise that stood in the way of asking.",
+            "bn": "তাবারী ছেড়ে দেওয়ার ব্যাখ্যাটি আনেন, তারপর বলেন, সঠিক মত অন্যটি। তাঁর কথায়, মূসা (আঃ) সঙ্গীকে অনুরোধ করেছিলেন এমন এক প্রশ্নের জন্য পাকড়াও না করতে, যা করার সময় অঙ্গীকারের কথা তাঁর মনে ছিল না। প্রশ্নটা ছিল খিযিরের কাজের ধরন আর তার কারণ নিয়ে। অঙ্গীকার মনে রেখে করা কোনো প্রশ্নের কথা তিনি বোঝাননি। এই পাঠে তাঁর মন থেকে সরে গিয়েছিল সেই ওয়াদা, যা প্রশ্নটাকে আটকে রাখত।"
+          },
+          {
+            "en": "His ground is a report. He gives it with his chain, from Ibn 'Abbas, from Ubayy ibn Ka'b (RA), from the Messenger of Allah ﷺ, about these very words: the first, from Musa, was forgetfulness. Ibn Kathir ties the same saying to this verse. The long narration in Sahih al-Bukhari that holds it is taken up under 18:71 and 18:74. So for at-Tabari the Prophet's ﷺ own account decides what forgot means here. Al-Qurtubi sets out his two views and names no preference.",
+            "bn": "তাঁর ভিত্তি একটি হাদীস। নিজের সনদে তিনি তা আনেন ইবন আব্বাস থেকে, তিনি উবাই ইবন কাব (রাঃ) থেকে, তিনি আল্লাহর রাসূল ﷺ থেকে, ঠিক এই কথাগুলো প্রসঙ্গে: প্রথমটি মূসার দিক থেকে ছিল ভুলে যাওয়া। ইবন কাসীরও এই বাণীকে এ আয়াতের সঙ্গে জুড়ে দেন। সহীহ বুখারীর যে দীর্ঘ বর্ণনায় কথাটা আছে, তার আলোচনা ১৮:৭১ ও ১৮:৭৪ আয়াতে। তাই তাবারীর কাছে এখানে 'ভুলে গেছি' কথার অর্থ ঠিক করে দেয় নবী ﷺ-এর নিজের বর্ণনা। কুরতুবী তাঁর দুই মত রেখে দেন, কোনটি তাঁর পছন্দ তা বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Occasions, Three Words",
+          "bn": "তিনবারের জন্য তিনটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi brings a longer wording, which Ubayy ibn Ka'b (RA) gives from the Prophet ﷺ, and names no collection. Nearly the same line stands in Sahih al-Bukhari (2728), where the long report of this journey is shortened: it opens with words of the Prophet ﷺ, then says only that the report was told. One clause of it comes between the words of 18:72 and those of this verse: \"The first was forgetfulness, the middle one a condition, and the third deliberate\" (our translation). The entry does not say afresh whose words these are; al-Baghawi gives them as the Prophet's ﷺ. Al-Bukhari's fuller narration (4726) has the line too.",
+            "bn": "বাগাভী আরেকটু লম্বা একটি ভাষ্য আনেন, যা উবাই ইবন কাব (রাঃ) নবী ﷺ থেকে বর্ণনা করেন। তবে তা কোন কিতাবে আছে, বলেন না। প্রায় একই বাক্য আছে সহীহ বুখারীতে (২৭২৮)। এ সফরের দীর্ঘ হাদীসটি সেখানে সংক্ষেপে আনা: শুরুতে নবী ﷺ-এর কথা, তারপর শুধু এটুকু যে হাদীসটি বর্ণনা করা হলো। তার একটি অংশ আসে ১৮:৭২ আয়াতের কথা আর এ আয়াতের কথার মাঝখানে: \"প্রথমটি ছিল ভুলে যাওয়া, মাঝেরটি শর্ত, আর তৃতীয়টি ইচ্ছাকৃত\" (আমাদের অনুবাদ)। কথাটা কার, সেখানে তা নতুন করে বলা নেই। বাগাভী একে নবী ﷺ-এর কথা হিসেবেই আনেন। বুখারীর আরও বিস্তারিত বর্ণনাতেও (৪৭২৬) বাক্যটি আছে।"
+          },
+          {
+            "en": "The published English of that report lays out the links. Forgetting goes with the words of this verse. The condition is Musa's (AS) undertaking that, if he asked again, al-Khidr would be free to leave him. The third asking, done with intent, is what brought that condition into force. The occasions are matched with 18:73, with the boy of 18:74 and with the wall of 18:77, and the terms themselves are discussed under 18:76. Of the three occasions, only the asking behind this verse is called forgetfulness.",
+            "bn": "এই বর্ণনার প্রকাশিত ইংরেজি অনুবাদ যোগসূত্রগুলো দেখিয়ে দেয়। ভুলে যাওয়া যায় এ আয়াতের কথার সঙ্গে। শর্ত হলো মূসা (আঃ)-এর দেওয়া কথা: আবার প্রশ্ন করলে খিযির তাঁকে ছেড়ে যেতে পারবেন। তৃতীয়বারের প্রশ্ন ছিল ইচ্ছা করে, আর তাতেই শর্তটা কার্যকর হয়। তিনবারকে সেখানে মেলানো হয়েছে ১৮:৭৩ আয়াত, ১৮:৭৪ আয়াতের বালক আর ১৮:৭৭ আয়াতের দেয়ালের সঙ্গে। শর্তের কথাগুলো নিয়ে আলোচনা আছে ১৮:৭৬ আয়াতে। তিনবারের মধ্যে কেবল এ আয়াতের পেছনের প্রশ্নটিকেই বলা হয়েছে ভুলে যাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Do Not Cover Me With Hardship",
+          "bn": "কষ্ট দিয়ে আমাকে ঢেকে দেবেন না"
+        },
+        "p": [
+          {
+            "en": "Wa-la turhiqni min amri 'usra. At-Tabari explains the verb by another, la tughshini: do not cover me over with hardship in my affair. Then he gives the sense: do not make my affair with you, and my keeping company with you, narrow for me. Al-Baghawi begins with the same gloss and adds a second under it is said: do not burden me with hardship, as in the expression arhaqtuhu 'usra, I laid hardship on him. Ibn Kathir uses a pair of verbs: do not be narrow with me, and do not be severe with me.",
+            "bn": "ওয়ালা তুরহিকনী মিন আমরী উসরা। তাবারী ক্রিয়াটি বোঝান আরেকটি ক্রিয়া দিয়ে, লা তুগশিনী: আমার ব্যাপারে কষ্ট দিয়ে আমাকে ঢেকে দেবেন না। তারপর অর্থটা বলেন: আপনার সঙ্গে আমার ব্যাপারটা, আপনার সঙ্গে আমার পথচলা, আমার জন্য সংকীর্ণ করে তুলবেন না। বাগাভীও এই ব্যাখ্যা দিয়েই শুরু করেন, তারপর 'বলা হয়' বলে আরেকটি যোগ করেন: আমার উপর কষ্টের বোঝা চাপাবেন না। যেমন আরবিতে বলা হয় আরহাকতুহূ উসরা, আমি তার উপর কষ্ট চাপিয়েছি। ইবন কাসীর আনেন দুটি ক্রিয়া: আমার উপর সংকীর্ণতা করবেন না, কড়াকড়িও করবেন না।"
+          },
+          {
+            "en": "Which affair does he mean? For at-Tabari it is the companionship; for al-Muyassar it is the learning, do not burden me with hardship in my learning from you. Both suit the man who had asked in 18:66 to follow so that he might be taught. The root of turhiqni comes once more in this surah, in 18:80: we feared that he would burden them, yurhiqahuma, with transgression and disbelief. No commentary read here on this verse joins the two, so the echo is this article's own observation.",
+            "bn": "কোন ব্যাপারের কথা বলছেন তিনি? তাবারীর কাছে তা সঙ্গে থাকা। মুয়াসসারের কাছে তা শেখা: আপনার কাছ থেকে আমার শেখার পথে আমাকে কষ্টে ফেলবেন না। ১৮:৬৬ আয়াতে যিনি শেখার জন্যই সঙ্গে চলতে চেয়েছিলেন, তাঁর মুখে দুটিই মানায়। তুরহিকনী শব্দের ধাতু এ সূরায় আর একবার আসে, ১৮:৮০ আয়াতে: আমরা আশঙ্কা করলাম, সে বিদ্রোহ আর কুফর দিয়ে তাঁদের উপর বোঝা চাপাবে, ইউরহিকাহুমা। এ আয়াতে এখানে পড়া কোনো তাফসীর দুটিকে মেলায় না। তাই মিলটা এই আলোচনার নিজের পর্যবেক্ষণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Admission and Excuse Together",
+          "bn": "স্বীকারও করলেন, ওজরও দিলেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the verse into plain speech: do not make the matter hard for me, and be lenient with me, for that happened by way of forgetting, so do not take me to task the first time. Then he remarks on how it is built. Musa (AS) joined iqrar, acknowledging the thing, with 'udhr, the excuse for it.",
+            "bn": "সা'দী আয়াতটিকে সহজ কথায় নামিয়ে আনেন: ব্যাপারটা আমার জন্য কঠিন করবেন না, আমাকে ছাড় দিন। ওটা ঘটেছে ভুলে যাওয়ার কারণে, তাই প্রথমবারেই আমাকে পাকড়াও করবেন না। এরপর তিনি কথাটার গড়ন নিয়ে বলেন। মূসা (আঃ) একসঙ্গে মিলিয়েছেন ইকরার আর ওজর, অর্থাৎ বিষয়টা স্বীকার করা আর তার কারণ জানানো।"
+          },
+          {
+            "en": "As-Sa'di hears something more in the plea: it is not fitting for you, Khidr, to be severe with your companion. Then he gives the outcome: fa-samaha 'anhu al-Khidr, so al-Khidr let it pass. The Qur'an itself reports no spoken reply. Its next word is fa-ntalaqa, so the two of them set out (18:74), and al-Muyassar opens that verse by saying that al-Khidr accepted his excuse.",
+            "bn": "এই অনুরোধে সা'দী আরও একটা কথা শোনেন: হে খিযির, সঙ্গীর উপর কঠোর হওয়া আপনার জন্য মানানসই নয়। তারপর ফলটা জানান: ফাসামাহা আনহুল খাদির, তাই খিযির তাঁকে ছাড় দিলেন। কুরআন নিজে মুখের কোনো জবাবের কথা বলে না। পরের শব্দটাই হলো ফানতালাকা, তারপর দুজন চলতে লাগলেন (১৮:৭৪)। মুয়াসসার সেই আয়াতের ব্যাখ্যা শুরু করে এ কথা দিয়ে যে খিযির তাঁর ওজর মেনে নিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Lapse of Memory Carries",
+          "bn": "স্মৃতি ফসকালে দায় কতটুকু"
+        },
+        "p": [
+          {
+            "en": "On the view that Musa (AS) truly forgot, al-Qurtubi draws a principle. There is evidence in this, he says, that forgetting does not call for being taken to task, and that it does not come under what a person is charged with. Then he adds a short remark: had he forgotten the second time, he would have offered that excuse. He did not, and as-Sa'di's contrast between the two occasions is told under 18:74.",
+            "bn": "মূসা (আঃ) সত্যিই ভুলে গিয়েছিলেন, এই মত ধরে কুরতুবী একটি মূলনীতি বের করেন। তিনি বলেন, এতে প্রমাণ আছে যে ভুলে যাওয়া পাকড়াওয়ের কারণ হয় না, আর মানুষের উপর যে দায়িত্ব চাপানো হয়, ভুলে যাওয়া তার মধ্যে পড়ে না। এরপর ছোট্ট একটি কথা যোগ করেন: দ্বিতীয়বারও যদি ভুলে যেতেন, তবে সেই ওজরই দিতেন। তিনি তা দেননি। দুইবারের এই পার্থক্য নিয়ে সা'দীর কথা আছে ১৮:৭৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi goes on to extend this to rulings as well, in a single brief clause, noting that the matter has come up before. His words under 2:286, given in the reflection there, are fuller. No one differs that the sin is lifted; the difference is over the rulings that follow. Some dues stand by agreement, some things fall away by agreement, and some are disputed, and he leaves the detail to the books of law. This reflection draws no ruling from either place. Nor does the verse offer I forgot as a cover for not caring. Musa (AS) asked for leniency; he did not claim it as his due.",
+            "bn": "কুরতুবী ছোট একটি বাক্যাংশে কথাটাকে বিধান পর্যন্তও নিয়ে যান, আর জানান যে বিষয়টি আগে এসেছে। ২:২৮৬ আয়াতে তাঁর কথা আরও বিস্তারিত, সেখানকার আলোচনায় তা আছে। গুনাহ উঠে যাওয়া নিয়ে কারও দ্বিমত নেই, মতভেদ তার পরের বিধান নিয়ে। কিছু পাওনা সবার মতেই বহাল থাকে, কিছু বিষয় সবার মতেই উঠে যায়, আর কিছু নিয়ে মতভেদ আছে। খুঁটিনাটি তিনি ফিকহের কিতাবের জন্য রেখে দেন। এই আলোচনা দুই জায়গার কোনোটি থেকেই কোনো বিধান বের করছে না। গা না করার আড়াল হিসেবেও আয়াতটি 'ভুলে গেছি' কথাটা হাতে তুলে দেয় না। মূসা (আঃ) ছাড় চেয়েছেন, পাওনা বলে দাবি করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ease for the Road Ahead",
+          "bn": "সামনের পথটুকু সহজ হোক"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi ends with the opposite of hardship: treat me with ease, and do not treat me with hardship. Al-Muyassar has, treat me with ease and gentleness. The ease they name, yusr, is a word the surah itself brings later, and the reflection on 18:88 sets the two phrases side by side. Musa (AS) does not ask to be released from the condition of 18:70, or for easier terms. He asks that what he says he forgot should not make the rest of the road narrow.",
+            "bn": "বাগাভী শেষ করেন কষ্টের উল্টো কথাটা দিয়ে: আমার সঙ্গে সহজ আচরণ করুন, কঠিন আচরণ করবেন না। মুয়াসসারে আছে, আমার সঙ্গে সহজ ও কোমল আচরণ করুন। যে সহজতার কথা তাঁরা বলেন, সেই ইউসর শব্দটি এ সূরাতেই পরে আসে। ১৮:৮৮ আয়াতের আলোচনায় দুটি কথা পাশাপাশি রাখা আছে। ১৮:৭০ আয়াতের শর্ত থেকে মূসা (আঃ) মুক্তি চান না, শর্ত হালকা করতেও বলেন না। শুধু চান, যা ভুলে গেছেন বলে তিনি জানালেন, তার জন্য বাকি পথটা যেন সংকীর্ণ না হয়ে যায়।"
+          },
+          {
+            "en": "Most of us will stand on both sides of this verse. Some days we have promised and forgotten. Then the way is short: say so to the person concerned, and ask for patience without arguing that nothing was promised. On other days we hold the exact words someone else agreed to. Al-Khidr had those words, and had just repeated them. Once the excuse was given, he went on with his companion. A teacher, a parent or a friend can meet a first lapse of memory in the same way: a reminder, and then the road again.",
+            "bn": "আমাদের বেশির ভাগ মানুষ কোনো না কোনো দিন এ আয়াতের দুই পাশেই দাঁড়াব। কখনো আমিই কথা দিয়ে ভুলে যাব। তখন পথটা ছোট: যাকে কথা দিয়েছিলাম তাকে বলা যে ভুলে গেছি, আর কোনো কথা দিইনি বলে তর্ক না করে একটু ধৈর্য চাওয়া। কখনো আবার অন্যজনের দেওয়া কথাটা হুবহু আমার মনে থাকবে। খিযিরেরও তা মনে ছিল, একটু আগে তা শুনিয়েও দিয়েছিলেন। ওজর শোনার পর তিনি সঙ্গীকে নিয়ে এগিয়ে গেলেন। শিক্ষক, মা-বাবা বা বন্ধু প্রথমবারের ভুলে যাওয়াকে এভাবেই নিতে পারেন: একবার মনে করিয়ে দেওয়া, তারপর আবার পথচলা।"
+          }
+        ]
+      }
+    ]
+  },
   "18:74": {
     "sections": [
       {
