@@ -71283,6 +71283,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When news stirs your hope or your fear, hold it, take it to someone able to know the truth of it, and pass on only what is sound and does good.",
     "lessonBn": "কোনো খবর আশা বা ভয় জাগালে আগে তা নিজের কাছে রাখুন, সত্যটা যিনি জানতে পারেন তাঁর কাছে নিয়ে যান, আর ছড়ান শুধু সেটুকু যা সঠিক ও উপকারী।"
+  },
+  "4:9": {
+    "reflectionEn": "Picture a sickbed with a few people around it, or an orphan in the care of a relative. In both rooms someone speaks, someone decides, and a child who is never asked will live with the result. The verse turns to the grown and the well. It asks them to imagine their own children, small, left behind, depending on the decency of others, and to feel that fear for a moment. Then it says: be mindful of Allah, and speak a word that is right. The fear I carry for my own is not scolded here. It becomes a measure. Whatever I would beg others to do for my children, I already know how to do for theirs. Am I doing it?",
+    "reflectionBn": "একটা রোগীর বিছানা কল্পনা করুন, পাশে কয়েকজন মানুষ। কিংবা কোনো আত্মীয়ের ঘরে বড় হওয়া এক এতিম শিশু। দুই ঘরেই কেউ কথা বলে, কেউ সিদ্ধান্ত নেয়, আর যে শিশুকে কেউ কিছু জিজ্ঞেস করে না, তার জীবন চলে সেই ফল নিয়ে। আয়াতটি ফেরে সুস্থ আর বড় মানুষগুলোর দিকে। বলে, নিজের সন্তানদের কথা ভাবুন: তারা ছোট, আপনি নেই, অন্যের ভালোমানুষির উপর তাদের দিন চলছে। সেই ভয়টা একটু অনুভব করুন। তারপর আল্লাহকে ভয় করুন, আর সঠিক কথাটা বলুন। নিজের সন্তানের জন্য আমার যে ভয়, তার জন্য এখানে বকুনি নেই। ভয়টাই হয়ে যায় মাপকাঠি। আমার সন্তানের জন্য অন্যের কাছে যা মিনতি করে চাইতাম, তাদের সন্তানের জন্য তা কীভাবে করতে হয়, আমি তো জানিই। করছি কি?",
+    "pointsEn": [
+      "Whose child is living with the results of something I said or decided, and have I ever looked at it from their side?",
+      "If my own children had to depend on someone exactly like me, would I be at ease?",
+      "When I sit with someone who is ill, do my words bring them calm, or do I press them with what I want?",
+      "Have I ever dressed up my own interest as good advice to someone who was too weak to argue?",
+      "What am I afraid of for the people I love, and can that fear make me gentler to someone else's family this week?"
+    ],
+    "pointsBn": [
+      "আমার কোনো কথা বা সিদ্ধান্তের ফল কার সন্তান বয়ে বেড়াচ্ছে? তার জায়গা থেকে কি কখনো ব্যাপারটা দেখেছি?",
+      "আমার সন্তানদের যদি ঠিক আমার মতো কারও উপর নির্ভর করতে হতো, আমি কি নিশ্চিন্ত থাকতাম?",
+      "অসুস্থ কারও পাশে বসলে আমার কথায় কি সে শান্তি পায়, নাকি নিজের চাওয়াটা তার উপর চাপিয়ে দিই?",
+      "তর্ক করার শক্তি নেই এমন কাউকে কি কখনো নিজের স্বার্থের কথাই ভালো পরামর্শ সাজিয়ে শুনিয়েছি?",
+      "প্রিয় মানুষদের জন্য আমার ভয়টা কী নিয়ে? সেই ভয় কি এ সপ্তাহে অন্য কোনো পরিবারের প্রতি আমাকে আরও কোমল করতে পারে?"
+    ],
+    "lessonEn": "Treat other people's children as you would beg others to treat yours if you were gone: be mindful of Allah, and say only what is right and fair.",
+    "lessonBn": "আপনি না থাকলে নিজের সন্তানের সঙ্গে মানুষের যেমন আচরণ চাইতেন, অন্যের সন্তানের সঙ্গে তেমনই করুন। আল্লাহকে ভয় করুন, আর ন্যায্য ও সঠিক কথাই বলুন।"
   }
 };
 

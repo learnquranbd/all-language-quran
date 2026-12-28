@@ -955,6 +955,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Fear Carried to Another's Child",
+          "bn": "অন্যের সন্তানের জন্য সেই ভয়"
+        },
+        "p": [
+          {
+            "en": "Wal-yakhsha alladhina law taraku min khalfihim dhurriyyatan di'afan khafu 'alayhim: and let those fear who, had they left weak offspring behind them, would have been afraid for them. Then fal-yattaqu Allaha wal-yaqulu qawlan sadida: so let them be mindful of Allah and speak a sound word. In fifteen Arabic words three things are asked: a fear, a mindfulness, and a way of speaking. The verse begins with something every parent already knows, and asks for it to be carried to somebody else's child.",
+            "bn": "ওয়ালইয়াখশাল্লাযীনা লাও তারাকূ মিন খালফিহিম যুররিয়্যাতান দিআফান খাফূ আলাইহিম: তারা যেন ভয় করে, যারা নিজেদের পেছনে দুর্বল সন্তান রেখে গেলে তাদের জন্য চিন্তিত হতো। তারপর ফালইয়াত্তাকুল্লাহা ওয়ালইয়াকূলূ কাওলান সাদীদা: তারা যেন আল্লাহকে ভয় করে আর সঠিক কথা বলে। পনেরোটি আরবি শব্দে চাওয়া হয়েছে তিনটি জিনিস: ভয়, তাকওয়া আর কথা বলার একটা ধরন। শুরুটা এমন এক অনুভূতি দিয়ে, যা সব মা-বাবার চেনা। আয়াত শুধু বলে, সেই অনুভূতিটা অন্যের সন্তানের কাছেও নিয়ে যান।"
+          },
+          {
+            "en": "Al-Qurtubi notes that the verse does not say what they should fear; the object is left out because the rest of the sentence points to it. The commentators then name what a parent would dread. For al-Baghawi it is poverty, and the weak offspring are young children. For the Muyassar it is that they be wronged and neglected. At-Tabari speaks of want falling on children too weak to see to their own needs.",
+            "bn": "কুরতুবী খেয়াল করিয়ে দেন, কী নিয়ে ভয় করতে হবে আয়াতে তা বলা নেই। বাক্যের বাকি অংশই সেটা বুঝিয়ে দেয়, তাই কথাটা উহ্য। মা-বাবার আশঙ্কা কী হতে পারে, তাফসীরকারেরা তা খুলে বলেন। বাগাভীর মতে তা দারিদ্র্য, আর দুর্বল সন্তান মানে ছোট ছেলেমেয়ে। মুয়াসসার বলে, ভয়টা এই যে তাদের উপর জুলুম হবে, তারা অযত্নে হারিয়ে যাবে। তাবারীর কথায় আছে অভাবের আশঙ্কা, এমন শিশুদের উপর যারা দুর্বল, নিজের প্রয়োজন মেটানোর সামর্থ্য যাদের নেই।"
+          },
+          {
+            "en": "Just before this verse, 4:8 speaks of those who attend a division and own no share in it. Just after it, 4:10 warns those who consume orphans' wealth unjustly. Between them it stands, addressed to people it describes but does not name. So the commentators ask who they are, and some look back for the answer while others look ahead.",
+            "bn": "এই আয়াতের ঠিক আগে ৪:৮ আয়াতে আছে তাদের কথা, যারা মিরাস বণ্টনের সময় উপস্থিত অথচ কোনো অংশ পায় না। ঠিক পরে ৪:১০ আয়াতে সতর্ক করা হয়েছে তাদের, যারা অন্যায়ভাবে এতিমের সম্পদ খায়। মাঝখানে এটি। যাদের সে ডাকে, তাদের অবস্থার কথা বলে, পরিচয় বলে না। তাই তাফসীরকারেরা জানতে চান, এরা কারা। জবাব খুঁজতে কেউ তাকান আগের আয়াতে, কেউ পরেরটিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Around the Sickbed",
+          "bn": "রোগীর বিছানা ঘিরে যারা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's first group of reports sets the verse in the room of a dying person. Ibn 'Abbas, through 'Ali ibn Abi Talha, says: a man is near death, and someone hears him make a bequest that harms his heirs. Allah commands the hearer to be mindful of Him, to guide the man to what is right, and to look out for his heirs as he would want his own looked after, if he feared they would be lost.",
+            "bn": "তাবারী প্রথমে যে বর্ণনাগুলো আনেন, সেগুলোর দৃশ্য মৃত্যুপথযাত্রী এক মানুষের ঘর। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন: এক লোকের মৃত্যু কাছে এসেছে, আর কেউ শুনতে পেল সে এমন অসিয়ত করছে যাতে তার ওয়ারিশদের ক্ষতি হয়। যে শুনল, আল্লাহ তাকে আদেশ দেন আল্লাহকে ভয় করতে, লোকটিকে সঠিক পথ দেখাতে, আর তার ওয়ারিশদের কথা ভাবতে। নিজের ওয়ারিশদের বেলায় সর্বনাশের ভয় থাকলে সে যেমনটা চাইত, ঠিক তেমন করে।"
+          },
+          {
+            "en": "In other reports the harm comes from the visitors themselves. As-Suddi gives their speech: bequeath all your wealth and send it ahead for yourself, for Allah will provide for your family. As-Suddi answers that each of them would fear ruin for his own family if he died and left them small, weak and with nothing; let him fear the same for the family of his Muslim brother, and say the sound word to him.",
+            "bn": "অন্য কিছু বর্ণনায় ক্ষতিটা আসে দেখতে আসা মানুষদের কাছ থেকেই। তাদের কথাগুলো সুদ্দী তুলে ধরেন: আপনার সব সম্পদ অসিয়ত করে দিন, নিজের জন্য আগে পাঠিয়ে দিন, আপনার পরিবারকে আল্লাহই রিযিক দেবেন। সুদ্দীর জবাব: তাদের প্রত্যেকেই তো নিজের পরিবারের সর্বনাশের ভয় করত, যদি মরে গিয়ে তাদের ছোট, দুর্বল আর নিঃস্ব অবস্থায় রেখে যেত। মুসলিম ভাইয়ের পরিবারের জন্যও সে যেন সেই ভয়টাই করে, আর তাকে সঠিক কথাটা বলে।"
+          },
+          {
+            "en": "Al-Qurtubi counts Ibn 'Abbas, Qatada, as-Suddi, Sa'id ibn Jubayr, ad-Dahhak and Mujahid on this side, and at-Tabari has a report from each. Al-Baghawi and Ibn Kathir put it first too. In Qatada's report, whoever attends a dying person should urge him to justice and kindness and hold him back from unfairness in his bequest, and should fear for that man's family what he would fear for his own if death came to him.",
+            "bn": "কুরতুবী এই মতের পক্ষে গোনেন ইবন আব্বাস (রাঃ), কাতাদা, সুদ্দী, সাঈদ ইবন জুবাইর, দাহহাক ও মুজাহিদকে। তাবারীর কাছে এঁদের প্রত্যেকের বর্ণনা আছে। বাগাভী ও ইবন কাসীরও এটাকেই আগে রাখেন। কাতাদার বর্ণনায়, মৃত্যুপথযাত্রীর কাছে যে থাকে, সে তাকে ইনসাফ ও সদাচরণের কথা বলবে, অসিয়তে অবিচার করা থেকে ফেরাবে। আর মৃত্যু যদি তার নিজের কাছে আসত, তখন নিজের পরিবারের জন্য যে ভয় হতো, ওই মানুষটির পরিবারের জন্যও সেই ভয় করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Room, Opposite Advice",
+          "bn": "একই ঘর, উল্টো পরামর্শ"
+        },
+        "p": [
+          {
+            "en": "Habib tells, in at-Tabari, how he and al-Hakam ibn 'Utayba asked Sa'id ibn Jubayr about this verse and then took the same question to Miqsam. On hearing Sa'id's answer, Miqsam disagreed. The verse is about a dying man, he said, whose visitors tell him: be mindful of Allah and hold on to your wealth, for nobody has more right to it than your children. Had he been a relative of theirs, they would have loved him to leave them something.",
+            "bn": "তাবারীর বর্ণনায় হাবীব বলেন, তিনি আর হাকাম ইবন উতাইবা এই আয়াত নিয়ে সাঈদ ইবন জুবাইরকে জিজ্ঞেস করেছিলেন। তারপর একই প্রশ্ন নিয়ে গেলেন মিকসামের কাছে। সাঈদের জবাব শুনে মিকসাম একমত হলেন না। তিনি বললেন, আয়াতটি সেই মৃত্যুপথযাত্রীকে নিয়ে, যাকে উপস্থিত লোকেরা বলে: আল্লাহকে ভয় করুন, সম্পদ হাতে রাখুন, আপনার সন্তানদের চেয়ে এর বড় হকদার কেউ নেই। অথচ সে যদি তাদের আত্মীয় হতো, তারাই চাইত সে তাদের জন্য কিছু অসিয়ত করে যাক।"
+          },
+          {
+            "en": "Hadrami is reported on the same side. The person at the bedside should urge the man to make the bequest to those it is due to, as he would want for his own offspring in their position; and even if he is himself the heir, that should not stop him from advising what is right. Al-Qurtubi, giving both names, says the ones harmed by the visitors' advice here are relatives and others deserving of a bequest, so the sound word is owed to the poor and the orphans.",
+            "bn": "হাদরামী থেকেও এই পক্ষের কথাই বর্ণিত। বিছানার পাশে যে আছে, সে যেন ওই ব্যক্তিকে বলে, অসিয়ত যাদের প্রাপ্য তাদের জন্য তা করতে, যেমনটা নিজের সন্তানরা ওই অবস্থায় থাকলে সে চাইত। সে নিজে ওয়ারিশ হলেও তা যেন তাকে হক কথা বলা থেকে না আটকায়। কুরতুবী দুজনেরই নাম নেন। তিনি বলেন, এখানে ওই পরামর্শে ক্ষতি হয় আত্মীয়দের আর অসিয়ত পাওয়ার যোগ্য অন্যদের। তাই সঠিক কথাটা বলতে হবে মিসকীন ও এতিমদের পক্ষে।"
+          },
+          {
+            "en": "So the first reading stops the visitor who says give it all, and the second stops the visitor who says give nothing. Al-Qurtubi relays Ibn 'Atiyya: neither saying fits everyone, for some leave heirs who are secure and others leave heirs who are weak, and what must be watched is the weakness. Al-Qurtubi calls this distinction sound and cites the Prophet's ﷺ words to Sa'd ibn Abi Waqqas (RA) about leaving heirs provided for. Al-Bukhari (2742) does not tie them to this verse; the reflection on 4:12 tells them. How any of this applies to an actual will is a question for a qualified scholar, not for this page.",
+            "bn": "তাহলে প্রথম ব্যাখ্যা থামায় তাকে, যে বলে সব দিয়ে দিন। দ্বিতীয়টি থামায় তাকে, যে বলে কিছুই দেবেন না। কুরতুবী ইবন আতিয়্যার কথা আনেন: কোনো কথাই সবার বেলায় খাটে না। কারও ওয়ারিশ সচ্ছল, কারও ওয়ারিশ দুর্বল, আর খেয়াল রাখতে হবে দুর্বলতার দিকেই। কুরতুবী এই পার্থক্যকে সঠিক বলেন। এর পক্ষে তিনি সা'দ ইবন আবী ওয়াক্কাস (রাঃ)-কে বলা নবী ﷺ-এর কথা আনেন, ওয়ারিশদের সচ্ছল রেখে যাওয়া নিয়ে। বুখারী (২৭৪২) একে এ আয়াতের সঙ্গে জোড়েননি। হাদীসটির কথা আছে ৪:১২ আয়াতের আলোচনায়। বাস্তব কোনো অসিয়তে এসব কীভাবে খাটবে, সে প্রশ্ন যোগ্য আলেমের কাছে নিতে হবে, এ লেখার কাছে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Those Raising an Orphan",
+          "bn": "নাকি এতিম যাদের দায়িত্বে"
+        },
+        "p": [
+          {
+            "en": "Another reading leaves the sickroom and goes to the years after it. At-Tabari reports from Ibn 'Abbas, by a different chain, which Ibn Kathir names as al-'Awfi's: a man dies leaving small, weak children, fearing want and neglect for them, and fearing that whoever takes charge will not treat them well. So whoever has such children in his own charge should be good to them, and not consume their wealth wastefully and in haste before they grow up. Those last words come from 4:6.",
+            "bn": "আরেক ব্যাখ্যা রোগীর ঘর ছেড়ে চলে যায় তার পরের বছরগুলোতে। তাবারী ভিন্ন এক সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, ইবন কাসীর যাকে আওফীর সূত্র বলেন। এক লোক ছোট, দুর্বল সন্তান রেখে মারা যায়। তাদের অভাব আর অযত্নের ভয় তার মনে, ভয় এটাও যে দায়িত্ব যার হাতে যাবে সে তাদের সঙ্গে ভালো আচরণ করবে না। তাই এমন শিশুর ভার যার হাতে আছে, সে যেন তাদের সঙ্গে সদাচরণ করে, আর তারা বড় হয়ে যাবে এই ভয়ে অপচয় করে তাড়াহুড়ায় তাদের সম্পদ না খায়। শেষ কথাগুলো ৪:৬ আয়াতের।"
+          },
+          {
+            "en": "Al-Baghawi has it from al-Kalbi, as an address to those in charge of orphans: do for the orphan in your care what you would want done for your own offspring after you. Ibn Kathir calls this a good view and finds support for it in the threat that comes next, in 4:10. The Muyassar explains the whole verse this way: let them be mindful of Allah over the orphans and others under their hand, guarding their wealth, raising them well and keeping harm away from them.",
+            "bn": "বাগাভী কথাটা আনেন কালবী থেকে, এতিমের অভিভাবকদের প্রতি সম্বোধন হিসেবে: আপনার পরে নিজের সন্তানের জন্য যা চাইতেন, দায়িত্বে থাকা এতিমের জন্য তা-ই করুন। ইবন কাসীর একে ভালো মত বলেন। তাঁর কাছে এর সমর্থন আছে ঠিক পরেই, ৪:১০ আয়াতের হুঁশিয়ারিতে। মুয়াসসার গোটা আয়াতের অর্থ এভাবেই করে: হাতের নিচে থাকা এতিম ও অন্যদের ব্যাপারে তারা যেন আল্লাহকে ভয় করে, তাদের সম্পদ হেফাজত করে, সুন্দরভাবে মানুষ করে, আর কষ্ট তাদের থেকে দূরে রাখে।"
+          },
+          {
+            "en": "As-Sa'di sets down both readings, each with the words 'it is said', and does not choose. In his second, the people addressed look after those who cannot manage alone: the very young, the weak, and people whose minds are unwell. They should treat them, in religious and worldly matters alike, as they would want their own weak children treated, without humiliating them. Ibn 'Abbas, then, is reported on the side of the bedside and on the side of the guardian.",
+            "bn": "সা'দী দুটো ব্যাখ্যাই রাখেন, দুটোরই আগে লেখেন 'বলা হয়', কোনোটা বেছে নেন না। তাঁর দ্বিতীয় ব্যাখ্যায় সম্বোধন তাদের প্রতি, যারা এমন মানুষের দেখাশোনা করে যারা একা নিজের কাজ সামলাতে পারে না: একেবারে ছোট শিশু, দুর্বল মানুষ, আর মানসিকভাবে অসুস্থ মানুষ। দ্বীন ও দুনিয়ার ব্যাপারে নিজের দুর্বল সন্তানের সঙ্গে যেমন আচরণ চাইত, তাদের সঙ্গে তেমনই করবে, অপমান করবে না। তাহলে ইবন আব্বাস (রাঃ)-এর নাম বর্ণিত আছে রোগীর বিছানার পক্ষেও, অভিভাবকের পক্ষেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading It With What Precedes",
+          "bn": "আগের আয়াতের সঙ্গে মিলিয়ে পড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states his own preference. The people addressed are those who would have kept their wealth for their children, fearing want for them. When such people attend a person who is making a bequest to relatives, orphans and the poor, let them urge him to be just, and let them tell him what Allah has permitted him in a bequest and what He has chosen for the believers who make bequests.",
+            "bn": "তাবারী নিজের পছন্দ খুলে বলেন। সম্বোধন তাদের প্রতি, যারা সন্তানের অভাবের ভয়ে নিজেদের সম্পদ সন্তানের জন্যই রেখে দিত। এমন মানুষ যখন কারও কাছে থাকে, আর সে আত্মীয়, এতিম ও মিসকীনদের জন্য অসিয়ত করছে, তখন তারা যেন তাকে ইনসাফের কথা বলে। তাকে যেন জানিয়ে দেয়, অসিয়তে আল্লাহ তার জন্য কী বৈধ করেছেন, আর অসিয়তকারী মুমিনদের জন্য কী পছন্দ করেছেন।"
+          },
+          {
+            "en": "His reason is the verse before. He had read 4:8 as speaking of a bequest, a reading set out with its critics in the reflection on 4:8. If that verse is about bequests, he argues, then this one, coming straight after it, is Allah teaching His servants how to behave in the same matter, and it belongs with what it resembles. Ma'arif al-Qur'an takes a wider road: the verse addresses Muslims in general, and its general sense covers both the harmful will and the guardian's trust. The views stand here side by side, without a choice.",
+            "bn": "তাঁর যুক্তি আগের আয়াতটি। ৪:৮ আয়াতকে তিনি অসিয়তের কথা হিসেবে পড়েছেন। সেই মত আর তার উপর আপত্তি, দুটোই ৪:৮ আয়াতের আলোচনায় আছে। তাঁর কথা, ওই আয়াত যদি অসিয়ত নিয়ে হয়, তবে ঠিক পরের এই আয়াতে আল্লাহ সেই একই ব্যাপারে বান্দাদের আদব শেখাচ্ছেন। যার সঙ্গে মিল, তার সঙ্গে জুড়ে পড়াই ভালো। মাআরিফুল কুরআন আরও চওড়া পথ নেয়: সম্বোধন সাধারণভাবে সব মুসলিমের প্রতি, আর ক্ষতিকর অসিয়ত ও অভিভাবকের আমানত দুটোই এর ব্যাপক অর্থের ভেতরে। মতগুলো এখানে পাশাপাশি রাখা হলো, কোনোটা বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Talk in the Army Camp",
+          "bn": "সেনাশিবিরের এক আলাপ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records that a group took everyone to be meant: the verse asks for mindfulness over orphans and other people's children even when they are not in one's care. He illustrates it with a story. At-Tabari has it too, under a separate reading: that Allah will take care of the offspring such people leave behind. In the army of Maslama ibn 'Abd al-Malik at Constantinople, some men were talking about the terrors of the end of time. One of them grew so distressed that he told Ibn ad-Daylami he wished he would never have a child.",
+            "bn": "কুরতুবী আরেক দলের মত আনেন: উদ্দেশ্য সব মানুষ। এতিম আর অন্যের সন্তান নিজের দায়িত্বে না থাকলেও তাদের ব্যাপারে আল্লাহকে ভয় করতে হবে। এর উদাহরণ হিসেবে তিনি একটি ঘটনা বলেন। তাবারীও তা এনেছেন, তবে আলাদা এক ব্যাখ্যার অধীনে: এমন মানুষ যে সন্তানদের রেখে যায়, তাদের ভার আল্লাহই নেবেন। কনস্টান্টিনোপলে মাসলামা ইবন আবদুল মালিকের বাহিনীতে কয়েকজন শেষ যামানার ভয়াবহতা নিয়ে কথা বলছিলেন। শুনতে শুনতে একজনের মন এত ভার হয়ে গেল যে তিনি ইবনুদ দায়লামীকে বললেন, তাঁর ইচ্ছে, তাঁর যেন কখনো কোনো সন্তানই না হয়।"
+          },
+          {
+            "en": "In at-Tabari's telling, Ibn ad-Daylami put a hand on his shoulder and called him nephew. Do not wish that, he said; every soul Allah has decreed will come. Then he offered him something by which Allah would save him, and would guard any children he left behind, and recited this verse. This is Ibn ad-Daylami's counsel, not a hadith, and it gives a frightened man something to do with his fear. No parent whose child has suffered should hear in it a charge of having feared Allah too little.",
+            "bn": "তাবারীর বর্ণনায় ইবনুদ দায়লামী তাঁর কাঁধে হাত রেখে তাঁকে ভাতিজা বলে ডাকলেন। বললেন, এমনটা চেয়ো না, যে প্রাণের আসা আল্লাহ লিখে রেখেছেন সে আসবেই। তারপর তাঁকে এমন এক জিনিসের কথা বললেন, যা দিয়ে আল্লাহ তাঁকে বাঁচাবেন, আর সন্তান রেখে গেলে তাদেরও হেফাজত করবেন। এরপর এই আয়াত তিলাওয়াত করলেন। এটা ইবনুদ দায়লামীর উপদেশ, হাদীস নয়। ভয় পাওয়া এক মানুষকে তিনি ভয়টা কাজে লাগানোর পথ দেখালেন। যে মা-বাবার সন্তান কষ্ট পেয়েছে, তাঁরা যেন এ কথায় এমন অভিযোগ না শোনেন যে তাঁদের তাকওয়ায় কমতি ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sound Word, Spoken Low",
+          "bn": "নরম গলায় সঠিক কথা"
+        },
+        "p": [
+          {
+            "en": "What is qawlan sadida? At-Tabari and al-Baghawi: speech that is just and correct. At-Tabari quotes Ibn Zayd, whose speaker has two people in view at once: he mentions the poor person and benefits him, and he does no harm to the orphan who inherits, because that child is small and cannot defend himself. Look out for him, Ibn Zayd says, as you would for your own children if they were small.",
+            "bn": "কাওলান সাদীদা কী? তাবারী ও বাগাভী বলেন, যে কথা ন্যায্য ও সঠিক। তাবারী ইবন যায়দের কথা আনেন, যাঁর বর্ণনায় বক্তার চোখ একসঙ্গে দুজনের দিকে। সে মিসকীনের কথা মনে করিয়ে দেয়, তার উপকার করে। আবার যে এতিম ওয়ারিশ, তার কোনো ক্ষতি করে না, কারণ শিশুটি ছোট, নিজেকে রক্ষা করতে পারে না। ইবন যায়দ বলেন, তোমার সন্তানরা ছোট থাকলে তাদের দিকে যেমন খেয়াল রাখতে, তার দিকেও তেমনই রাখো।"
+          },
+          {
+            "en": "Al-Qurtubi gathers three settings. In one, those present tell the sick person to settle the rights he owes and to remember his kin without harming his small heirs. In another, la ilaha illa Allah is said near the dying, softly, without ordering it, so that he hears it and takes it up; the hadith on this, Muslim 916, is quoted in the reflection on 37:35. In the third, the word is for the orphan, who must not be scolded or belittled. Each time, somebody weak is listening.",
+            "bn": "কুরতুবী তিনটি পরিস্থিতির কথা আনেন। একটিতে উপস্থিত লোকেরা রোগীকে বলে, তিনি যেন তাঁর উপর থাকা পাওনা মিটিয়ে দেন, আর ছোট ওয়ারিশদের ক্ষতি না করে আত্মীয়দের মনে রাখেন। আরেকটিতে মৃত্যুপথযাত্রীর কাছে আস্তে করে লা ইলাহা ইল্লাল্লাহ বলা হয়, আদেশ না দিয়ে, যাতে তিনি শুনে নিজেই বলেন। এ বিষয়ের হাদীস, মুসলিম ৯১৬, উদ্ধৃত আছে ৩৭:৩৫ আয়াতের আলোচনায়। তৃতীয়টিতে কথাটা এতিমের জন্য, যাকে ধমকানো বা তুচ্ছ করা চলবে না। তিন জায়গাতেই শুনছে দুর্বল কেউ।"
+          },
+          {
+            "en": "As-Sa'di describes it as speech that agrees with fairness and with what is recognised as good. The phrase returns in 33:70, where believers at large are told to be mindful of Allah and speak a sound word, and the reflection on 33:70 follows its image of an arrow sent straight. There the command is general. Here it is given beside a child who may never learn what was said about him.",
+            "bn": "সা'দীর মতে তা এমন কথা, যা ইনসাফ আর সুপরিচিত ভালোর সঙ্গে মেলে। শব্দ দুটি আবার আসে ৩৩:৭০ আয়াতে। সেখানে সব মুমিনকে বলা হয়েছে আল্লাহকে ভয় করতে আর সঠিক কথা বলতে। সোজা ছোড়া তীরের যে উপমা, তার কথা আছে ৩৩:৭০ আয়াতের আলোচনায়। সেখানে আদেশটা সাধারণ। এখানে তা এমন এক শিশুর পাশে, যে হয়তো কোনোদিন জানবেই না তার ব্যাপারে কী বলা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Are the One Ill",
+          "bn": "অসুস্থ মানুষটি যদি আপনি হন"
+        },
+        "p": [
+          {
+            "en": "If you are the one who is ill, or lie awake over your children, notice whom the verse corrects. It speaks to the people around the weak, and it never calls your fear a fault; it takes that fear as the measure of how others should act. Ibn 'Atiyya, in al-Qurtubi, says that a person who means to leave something for weak heirs is rewarded for it as for giving to the poor. For your own will or wealth, ask someone qualified, and let someone you trust sit with you.",
+            "bn": "অসুস্থ মানুষটি যদি আপনি হন, কিংবা সন্তানদের চিন্তায় যদি রাতে ঘুম না আসে, তবে দেখুন আয়াত কাকে শুধরে দিচ্ছে। কথা বলা হচ্ছে দুর্বলের আশপাশের মানুষদের সঙ্গে। আপনার ভয়কে কোথাও দোষ বলা হয়নি, বরং অন্যরা কেমন আচরণ করবে তার মাপকাঠি করা হয়েছে সেই ভয়কেই। কুরতুবীর উদ্ধৃতিতে ইবন আতিয়্যা বলেন, দুর্বল ওয়ারিশদের জন্য কিছু রেখে যাওয়ার নিয়ত যে করে, সে মিসকীনদের দেওয়ার মতোই সওয়াব পায়। নিজের অসিয়ত বা সম্পদের ব্যাপারে যোগ্য কারও কাছে জিজ্ঞেস করুন, আর ভরসার একজন মানুষকে পাশে বসতে দিন।"
+          },
+          {
+            "en": "The verse licenses no one to press a sick person for a decision, and it brands no guardian and no family as unjust. It asks each reader for something nearer. Speak of an absent child as you would want yours spoken of. When you hold what belongs to a child, handle it as you would beg another to handle your own child's.",
+            "bn": "সিদ্ধান্তের জন্য কোনো রোগীকে চাপ দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না। কোনো অভিভাবক বা পরিবারের গায়ে জালিমের ছাপও মারে না। প্রত্যেক পাঠকের কাছে তার চাওয়া আরও কাছের। যে শিশু সামনে নেই, তার কথা সেভাবে বলুন, যেভাবে নিজের সন্তানের কথা বলা হোক চাইতেন। তার কিছু আপনার হাতে থাকলে সেভাবে সামলান, যেভাবে নিজের সন্তানের জিনিস সামলাতে অন্যকে মিনতি করতেন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:10": {
     "sections": [
       {
