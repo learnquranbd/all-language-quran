@@ -71843,6 +71843,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nothing you do is too small or too hidden for Allah to bring out: leave the secret wrong, keep up the secret good, and teach this to children with tenderness.",
     "lessonBn": "আপনার কোনো কাজই এত ছোট বা এত গোপন নয় যে আল্লাহ তা বের করে আনবেন না। তাই গোপন অন্যায় ছাড়ুন, গোপন ভালো কাজ চালিয়ে যান, আর শিশুদের কথাটা শেখান মমতা দিয়ে।"
+  },
+  "2:262": {
+    "reflectionEn": "I gave, and the giving was over in a moment. What comes after it lasts much longer. This verse praises people who spend in Allah's way and then leave the gift alone. They do not bring it up. They do not let it turn into a complaint, a sigh or a story told to others. Their reward is with their Lord, so they have nothing to collect from the person they helped. Then comes a double peace: no fear upon them, and no grief. I think of someone I once helped. Does my name bring them ease, or do they brace themselves when I walk in? The gift left my hand long ago. Have I let it leave my tongue, and my heart?",
+    "reflectionBn": "দিয়েছিলাম, আর দেওয়াটা শেষ হয়ে গিয়েছিল এক মুহূর্তেই। কিন্তু তার পরের সময়টা অনেক লম্বা। এ আয়াত প্রশংসা করে তাঁদের, যাঁরা আল্লাহর পথে খরচ করেন, তারপর সে দানকে আর টেনে আনেন না। কথায় কথায় মনে করিয়ে দেন না। সেটাকে অভিযোগ, দীর্ঘশ্বাস বা অন্যকে শোনানোর গল্প হতে দেন না। তাঁদের প্রতিদান তাঁদের রবের কাছে, তাই যাকে সাহায্য করেছেন তার কাছ থেকে আদায় করার কিছু নেই। এরপর আসে দুই দিকের শান্তি: তাঁদের ভয় নেই, দুঃখও নেই। একসময় যাকে সাহায্য করেছিলাম, তার কথা মনে পড়ে। আমার নাম শুনলে সে কি স্বস্তি পায়, নাকি আমি ঘরে ঢুকলেই নিজেকে গুটিয়ে নেয়? দানটা হাত ছেড়ে গেছে কবেই। মুখ থেকে, মন থেকে কি ছেড়েছি?",
+    "pointsEn": [
+      "Which gift of mine do I still bring up, even as a joke, and who has to hear it?",
+      "When someone I helped disagrees with me, does the help I gave come into my mind, or into my voice?",
+      "Have I told others about a person's need in a way that person would not have wanted?",
+      "Is there a kindness I keep counting in my heart that I could hand over to Allah today?",
+      "If someone's reminders have hurt me, can I bring that hurt to Allah and resolve never to pass it on?"
+    ],
+    "pointsBn": [
+      "কোন সাহায্যের কথা আমি এখনো তুলি, হোক তা ঠাট্টার ছলে? আর কাকে সেটা শুনতে হয়?",
+      "যাকে সাহায্য করেছি সে যখন আমার সঙ্গে একমত হয় না, তখন সেই সাহায্যের কথা কি আমার মনে আসে, গলার স্বরে ফুটে ওঠে?",
+      "কারও অভাবের কথা কি আমি অন্যদের এমনভাবে বলেছি, যা সে জানলে কষ্ট পেত?",
+      "মনে মনে এখনো হিসাব রাখছি, এমন কোন উপকারটা আজই আল্লাহর হাতে ছেড়ে দিতে পারি?",
+      "কারও খোঁটায় যদি আমি কষ্ট পেয়ে থাকি, সে কষ্ট কি আল্লাহর কাছে তুলে ধরতে পারি, আর ঠিক করতে পারি যে অন্য কাউকে এ কষ্ট আমি দেব না?"
+    ],
+    "lessonEn": "Give for Allah, then leave the gift alone: do not count it out to the one who took it, and let your reward rest with your Lord.",
+    "lessonBn": "আল্লাহর জন্য দিন, তারপর দানটার কথা আর তুলবেন না। যে নিয়েছে তাকে গুনে শোনাবেন না, প্রতিদান রবের কাছেই থাকতে দিন।"
   }
 };
 

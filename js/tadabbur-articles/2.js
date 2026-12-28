@@ -27079,6 +27079,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:262": {
+    "sections": [
+      {
+        "h": {
+          "en": "Same Opening, One Added Condition",
+          "bn": "শুরু একই, শর্তটা নতুন"
+        },
+        "p": [
+          {
+            "en": "Alladhina yunfiquna amwalahum fi sabili llah: those who spend their wealth in the way of Allah. The verse opens on the same people, in the same words, as 2:261, where their giving was a grain that comes up in hundreds. Al-Qurtubi explains the step from there. The verse before spoke of such spending in general; this one makes clear that its reward belongs to the person who lets neither mann nor adha follow the gift, because those two cancel the reward of charity.",
+            "bn": "আল্লাযীনা ইউনফিকূনা আমওয়ালাহুম ফী সাবীলিল্লাহ: যারা আল্লাহর পথে নিজেদের সম্পদ খরচ করে। ২:২৬১ আয়াতেও ঠিক এই মানুষদের কথাই ছিল, ঠিক এই শব্দগুলোতেই। সেখানে তাদের দান ছিল একটি দানা, যা থেকে শত শত দানা ফলে। সেখান থেকে আলোচনা কীভাবে এগোল, কুরতুবী তা বুঝিয়ে দেন। আগের আয়াতে আল্লাহর পথে খরচের কথা এসেছিল সাধারণভাবে। এ আয়াত পরিষ্কার করে দেয়, সেই সওয়াব তারই, যে দানের পেছনে মান্ন বা আযা কোনোটাই জুড়ে দেয় না। কারণ এ দুটি দানের সওয়াব বাতিল করে দেয়।"
+          },
+          {
+            "en": "The condition reaches past the moment of giving. Thumma la yutbi'una ma anfaqu: then they do not follow up what they spent. The gift has already left the hand, and the verse sets no date after which a reminder becomes harmless. That is our own observation on the wording, not a commentator's. Ma'arif al-Qur'an calls these two negative conditions for charity to be accepted. What a broken condition does to a gift is shown at 2:264, and what to offer instead at 2:263.",
+            "bn": "শর্তটা দেওয়ার মুহূর্তেই শেষ হয় না। সুম্মা লা ইউতবি'ঊনা মা আনফাকূ: তারপর তারা যা খরচ করেছে, তার পেছনে কিছু জুড়ে দেয় না। দান তখন হাত ছেড়ে চলে গেছে। কতদিন পর খোঁটা দিলে আর দোষ নেই, আয়াত এমন কোনো তারিখও দেয়নি। শব্দ দেখে এ কথাটা আমাদের নিজেদের মনে হয়েছে, কোনো মুফাসসিরের কথা নয়। মাআরিফুল কুরআন বলে, দান কবুল হওয়ার জন্য এ দুটি না-বাচক শর্ত। শর্ত ভাঙলে দানের কী হয়, তা আছে ২:২৬৪ আয়াতে। তার বদলে কী দেওয়া যায়, তা ২:২৬৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Went, Those Who Stayed",
+          "bn": "যারা বেরোল, যারা রয়ে গেল"
+        },
+        "p": [
+          {
+            "en": "Who are these givers? At-Tabari's own reading is people who help those striving in the way of Allah, by spending on them, on their mounts and on whatever else they need. Al-Muyassar widens it to jihad and the various kinds of good. Al-Baghawi and as-Sa'di say, more broadly still, in obedience to Allah. Whose way is meant is laid out at 2:261, with the names on each side. An occasion is reported too, about what 'Uthman gave, and in one report 'Abd ar-Rahman ibn 'Awf as well (RA); the commentaries read here give it no grading, so only its topic is named.",
+            "bn": "এই দাতারা কারা? তাবারীর নিজের ব্যাখ্যা: যারা আল্লাহর পথে সংগ্রামরত মানুষদের সাহায্য করে, তাদের জন্য, তাদের বাহনের জন্য আর তাদের অন্যান্য প্রয়োজনে খরচ করে। মুয়াসসার অর্থটা বাড়িয়ে নেয়: জিহাদ আর নানা রকম ভালো কাজ। বাগাভী আর সা'দী বলেন আরও ব্যাপকভাবে, আল্লাহর আনুগত্যে। কোন পথের কথা বলা হচ্ছে, তা ২:২৬১ আয়াতের আলোচনায় দুই পক্ষের নামসহ এসেছে। নাযিলের একটি উপলক্ষও বর্ণিত হয়েছে, উসমানের দান নিয়ে, এক বর্ণনায় আবদুর রহমান ইবন আওফেরও (রাঃ)। এখানে পড়া তাফসীরগুলো এর কোনো মান বলেনি, তাই শুধু বিষয়টুকু বলা হলো।"
+          },
+          {
+            "en": "Ibn Zayd heard two groups in the two verses. In at-Tabari's report he says that 2:261 is about those who go out themselves, and Allah laid no condition on them, small or large; this verse is about those who stay and spend, and the condition falls on them. At-Tabari lists this under his own reading without objection. Al-Qurtubi relays it too, then quotes Ibn 'Atiyya: the view is open to question, for its arbitrariness is plain. We leave both standing. What the commentators say of fighting belongs to their own setting; nothing here licenses anything against any living person or community.",
+            "bn": "ইবন যায়দ দুই আয়াতে দুই দলের কথা শুনেছেন। তাবারীর বর্ণনায় তিনি বলেন, ২:২৬১ আয়াত তাদের নিয়ে, যারা নিজেরাই বেরিয়ে পড়ে। আল্লাহ তাদের উপর ছোট-বড় কোনো শর্ত দেননি। আর এ আয়াত তাদের নিয়ে, যারা বেরোয় না কিন্তু খরচ করে। শর্ত দেওয়া হয়েছে তাদের উপর। তাবারী কথাটা রেখেছেন নিজের ব্যাখ্যার পক্ষের বর্ণনাগুলোর মধ্যে, আপত্তি করেননি। কুরতুবীও কথাটা আনেন, তারপর ইবন আতিয়্যার মন্তব্য তুলে দেন: এ মতে আপত্তির জায়গা আছে, কারণ এটা যে জোর করে বসানো তা স্পষ্ট। আমরা দুটোই যেমন আছে তেমন রাখলাম। যুদ্ধের যে কথা মুফাসসিরেরা বলেন, তা তাঁদের নিজেদের প্রেক্ষাপটের। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এখানে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Favour Counted Out Loud",
+          "bn": "উপকার গুনে গুনে শোনানো"
+        },
+        "p": [
+          {
+            "en": "What is mann? At-Tabari: the giver lets those he helped see that he has done them a kindness, and he makes it plain with his tongue or by something he does. Al-Baghawi supplies the sentence: I gave you such and such. The giver counts his favours over the man, and so he clouds them for him. Al-Qurtubi calls it mentioning a favour in order to count it up and to reproach with it, as in: I was good to you, I put you back on your feet.",
+            "bn": "মান্ন কী? তাবারী বলেন, যাদের দিয়েছে, দাতা তাদের বুঝিয়ে দেয় যে সে তাদের উপকার করেছে। কথাটা সে প্রকাশ করে মুখে, কিংবা কোনো কাজে। বাগাভী বাক্যটাই শুনিয়ে দেন: তোমাকে এই দিয়েছি, ওই দিয়েছি। দাতা নিজের অনুগ্রহগুলো একে একে গোনে, আর তাতে সেগুলো ঘোলাটে হয়ে যায়। কুরতুবীর সংজ্ঞায় মান্ন হলো গুনে শোনানো আর খোঁটা দেওয়ার জন্য অনুগ্রহের কথা তোলা। যেমন: আমি তোমার ভালো করেছি, তোমাকে আবার দাঁড় করিয়েছি।"
+          },
+          {
+            "en": "Some went further. Al-Qurtubi relays, without names, that mann is talking about the gift until the talk reaches the one who took it and hurts him. On that view it can be done behind a person's back. As-Sa'di carries it inward: with the heart or with the tongue, the giver lists his kindness and wants something in return for it. Sufyan, in al-Baghawi, explains mann and adha together by one complaint: I gave to you, and gave, and you were not thankful.",
+            "bn": "কেউ কেউ আরও এগিয়েছেন। কুরতুবী নাম না নিয়ে একটি মত আনেন: মান্ন হলো দানের কথা বলে বেড়ানো, যতক্ষণ না তা গ্রহীতার কানে পৌঁছায় আর তাকে কষ্ট দেয়। এ মতে মানুষটির আড়ালেও মান্ন হতে পারে। সা'দী কথাটা নিয়ে যান ভেতরে: অন্তরে হোক বা মুখে, দাতা নিজের উপকারগুলো একে একে গোনে আর তার বিনিময় চায়। বাগাভীর বর্ণনায় সুফিয়ান মান্ন আর আযা দুটোকেই বোঝান এক অভিযোগ দিয়ে: তোমাকে দিয়েছি, আরও দিয়েছি, অথচ তুমি শোকর করোনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hurt, the Wider Word",
+          "bn": "আযা, আরও বড় শব্দ"
+        },
+        "p": [
+          {
+            "en": "Adha is any hurt. At-Tabari describes it as complaint: the giver grumbles about those he helped because of what he gave them, saying they failed in their duty in the struggle, and other wounding words. Al-Baghawi hears a taunt: how long will you keep asking, how much will you trouble me? He adds, under it is said, that it can be mentioning the gift in front of someone the receiver would not want to know of it. Al-Qurtubi names insult and complaint, and passes on the scholars' examples: how you pester, and may Allah rid us of you.",
+            "bn": "আযা মানে কষ্ট, যেকোনো রকমের। তাবারীর বর্ণনায় তা অভিযোগ: যাদের দিয়েছে, সেই দানের কথা ধরেই দাতা তাদের নামে নালিশ করে, বলে তারা সংগ্রামে নিজেদের দায়িত্ব পালন করেনি, কিংবা এমন আরও কথা যা মনে আঘাত দেয়। বাগাভী এতে শোনেন কটু কথা: আর কতকাল চাইবে, আমাকে আর কত জ্বালাবে? 'বলা হয়' বলে তিনি যোগ করেন, গ্রহীতা যাকে জানাতে চায় না, তার সামনে দানের কথা তোলাও আযা। কুরতুবী বলেন গালমন্দ আর নালিশের কথা, আর আলেমদের দেওয়া উদাহরণ আনেন: কী নাছোড়বান্দা তুমি! আল্লাহ তোমার হাত থেকে আমাদের বাঁচান!"
+          },
+          {
+            "en": "How do the two words stand to each other? Al-Qurtubi says adha is the wider one and mann is a part of it, named separately because it happens so often. At-Tabari explains each on its own and does not say that one contains the other. Ibn Kathir's gloss on adha is broad: doing anything unwelcome to people one was good to, which wipes out the earlier kindness. Ma'arif looks from the receiver's side: do not treat him as someone disgraced, and do nothing that insults or pains him. We set these down without choosing.",
+            "bn": "শব্দ দুটির মধ্যে সম্পর্ক কী? কুরতুবী বলেন, আযা বেশি ব্যাপক, মান্ন তারই একটা অংশ। তবু মান্নের নাম আলাদা করে নেওয়া হয়েছে, কারণ এটা খুব বেশি ঘটে। তাবারী দুটোকে আলাদা আলাদা বোঝান। একটা আরেকটার ভেতরে পড়ে, এমন কথা তিনি বলেন না। আযার ব্যাপক এক অর্থ দেন ইবন কাসীর: যার উপকার করা হয়েছে, তার সঙ্গে অপছন্দনীয় কিছু করা, যা আগের উপকারটাকে মুছে দেয়। মাআরিফুল কুরআন তাকায় গ্রহীতার দিক থেকে: তাকে অপমানিত মানুষ ভাববেন না, আর তাকে ছোট করে বা কষ্ট দেয় এমন কিছু করবেন না। আমরা কোনোটা বেছে না নিয়ে সব কটাই রাখলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Never Gives Freely",
+          "bn": "খোঁটা ছাড়া যে দেয় না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi counts mann among the major sins and rests this on a hadith in Muslim (106), from Abu Dharr (RA), about three to whom Allah will not speak on the Day of Resurrection. It is told at 2:264. He also notes a wording found in some of Muslim's routes, which says who the mannan is. In brief: someone who gives nothing at all unless a reminder comes with it.",
+            "bn": "কুরতুবী মান্নকে কবীরা গুনাহের মধ্যে গোনেন, আর এর ভিত্তি রাখেন মুসলিমের একটি হাদীসে (১০৬), যা আবু যার (রাঃ) থেকে বর্ণিত। তাতে এমন তিনজনের কথা আছে, যাদের সঙ্গে আল্লাহ কিয়ামতের দিন কথা বলবেন না। হাদীসটি বলা হয়েছে ২:২৬৪ আয়াতের আলোচনায়। মুসলিমের কোনো কোনো সূত্রের একটি ভাষ্যের কথাও কুরতুবী আনেন, যেখানে বলা আছে মান্নান কে। সংক্ষেপে: যে খোঁটা না জুড়ে কাউকে কিছুই দেয় না।"
+          },
+          {
+            "en": "We hear in that description a settled habit, and a warning each giver can turn on himself; it is not a name to pin on somebody else. Nor is anyone shut out of repentance. A person who remembers an old reminder with shame can still ask forgiveness of Allah, and ask pardon of whoever was hurt.",
+            "bn": "এ বর্ণনায় আমরা শুনি পাকা হয়ে যাওয়া এক অভ্যাসের কথা। প্রত্যেক দাতা এ সতর্কবার্তা নিজের দিকে ফেরাতে পারে, অন্যের গায়ে সেঁটে দেওয়ার নাম এটা নয়। কারও জন্য তওবার দরজাও বন্ধ নয়। পুরনো কোনো খোঁটার কথা মনে করে যে লজ্জা পায়, সে এখনো আল্লাহর কাছে মাফ চাইতে পারে, যাকে কষ্ট দিয়েছিল তার কাছেও।"
+          },
+          {
+            "en": "Yet the Qur'an speaks of Allah's own mann, as in 49:17. Al-Baghawi explains the difference. Allah forbade His servants to hold a kindness over each other, and kept this as a description of Himself, because from servants it is shaming and clouding, while from Allah it is bounty and a reminder. When He recalls His gifts to us, we are not made small by it. We are shown where they came from.",
+            "bn": "অথচ কুরআনে আল্লাহর নিজের মান্নের কথা আছে, যেমন ৪৯:১৭ আয়াতে। পার্থক্যটা বাগাভী বুঝিয়ে দেন। আল্লাহ বান্দাদের জন্য উপকারের খোঁটা দেওয়া নিষেধ করেছেন, আর এটিকে রেখেছেন নিজের গুণ হিসেবে। কারণ বান্দার দিক থেকে এলে তা লজ্জা দেওয়া আর ঘোলা করা, আর আল্লাহর দিক থেকে এলে তা অনুগ্রহ আর স্মরণ করানো। তিনি যখন আমাদের নিজের দানের কথা মনে করান, আমরা তাতে ছোট হই না। কোথা থেকে সব এসেছে, শুধু সেটাই দেখতে পাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Claim on the Receiver",
+          "bn": "গ্রহীতার কাছে কোনো পাওনা নেই"
+        },
+        "p": [
+          {
+            "en": "Why does the reward depend on this? At-Tabari reasons it out. Spending in the way of Allah means spending that seeks His Face and what is with Him. If so, the giver has no ground for mann. He holds no favour over the receiver for which he could reproach him if it is not returned; his repayment is due from Allah, not from the person he spent on. Whoever sends a reminder, we might say, is sending a bill to the wrong address.",
+            "bn": "প্রতিদান কেন এর উপর নির্ভর করে? তাবারী যুক্তি দিয়ে বোঝান। আল্লাহর পথে খরচ মানে সেই খরচ, যাতে তাঁর সন্তুষ্টি আর তাঁর কাছে যা আছে তা চাওয়া হয়। তা-ই যদি হয়, তবে খোঁটা দেওয়ার কোনো ভিত্তিই দাতার থাকে না। গ্রহীতার উপর তার এমন কোনো অনুগ্রহ নেই, যা ফেরত না পেলে সে কথা শোনাতে পারে। তার প্রতিদান দেবেন আল্লাহ, যাকে সে দিয়েছে সে নয়। আমাদের ভাষায় বললে, খোঁটা মানে ভুল ঠিকানায় পাঠানো বিল।"
+          },
+          {
+            "en": "Al-Qurtubi finds the root of the trouble earlier, in what the giver was hoping for. He should want nothing from the person he helps. Whoever spends expecting a return of any kind from the receiver has not sought Allah's Face, and when that expectation fails, he reminds and hurts. Al-Qurtubi cites 76:9 and 74:6 here; both are set beside charity at 2:264. From al-Mawardi he adds that giving which asks no repayment or thanks, and is free of reminding and of spreading the news, is nobler for the giver and pleasanter for the receiver.",
+            "bn": "কুরতুবী সমস্যার গোড়া খুঁজে পান আরও আগে, দাতা কী আশা করছিল সেখানে। যাকে সে সাহায্য করছে, তার কাছে কিছুই চাওয়ার কথা নয়। গ্রহীতার কাছ থেকে কোনো রকম বিনিময়ের আশায় যে খরচ করে, সে আল্লাহর সন্তুষ্টি চায়নি। সে আশা পূরণ না হলে সে খোঁটা দেয়, কষ্ট দেয়। কুরতুবী এখানে ৭৬:৯ আর ৭৪:৬ আয়াত আনেন। দানের প্রসঙ্গে দুটির কথাই আছে ২:২৬৪ আয়াতের আলোচনায়। মাওয়ার্দী থেকে তিনি যোগ করেন: যে দান বিনিময় বা শোকর চায় না, যাতে খোঁটা নেই, প্রচারও নেই, তা দাতার জন্য বেশি সম্মানের, গ্রহীতার জন্য বেশি স্বস্তির।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Person Who Was Helped",
+          "bn": "যাকে সাহায্য করা হয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi has Ibn Zayd recalling his father, Zayd ibn Aslam: if you have given a man something and see that your greeting weighs on him, hold your greeting back. At-Tabari has a similar saying, and then a woman who asked Zayd for a man who truly goes out in Allah's way, since the others, she said, only go out to eat fruit. She had a quiver and arrows to give. His answer was sharp: may Allah give you no blessing in them, for you hurt those men before you gave them anything.",
+            "bn": "বাগাভীর বর্ণনায় ইবন যায়দ তাঁর পিতা যায়দ ইবন আসলামের কথা মনে করেন: কাউকে কিছু দেওয়ার পর যদি দেখো তোমার সালাম তার কাছে ভারী লাগছে, তবে সালাম দেওয়া থেকে বিরত থাকো। তাবারীও কাছাকাছি একটি কথা আনেন। তারপর আনেন এক মহিলার কথা, যিনি যায়দের কাছে এমন একজনের খোঁজ চাইলেন, যে সত্যিই আল্লাহর পথে বেরোয়। তাঁর কথায়, বাকিরা তো বেরোয় শুধু ফল খেতে। দেওয়ার জন্য তাঁর কাছে ছিল একটা তূণ আর কিছু তির। যায়দের জবাব ছিল কড়া: আল্লাহ যেন এতে আপনাকে বরকত না দেন, দেওয়ার আগেই তো আপনি তাদের কষ্ট দিয়ে ফেলেছেন।"
+          },
+          {
+            "en": "What follows is our own reflection, not a commentator's. To be reminded of a gift is to be made to take it all over again, in front of whoever is listening. The meal was eaten long ago, the fee was paid, and now it is back on the table. A person may laugh along and go home smaller. If this has happened to you, the verse has not overlooked it. It names your hurt, and it praises those who would never have caused it. Needing help was no fault in you.",
+            "bn": "এর পরের কথাগুলো আমাদের নিজেদের ভাবনা, কোনো মুফাসসিরের নয়। দানের কথা মনে করিয়ে দেওয়া মানে মানুষটিকে সেটা আরেকবার নিতে বাধ্য করা, যারা শুনছে তাদের সবার সামনে। খাবারটা কবেই খাওয়া হয়ে গেছে, ফি-ও দেওয়া হয়ে গেছে, অথচ আজ আবার তা সবার সামনে হাজির। মানুষটি হয়তো সবার সঙ্গে হাসে, তারপর ছোট হয়ে বাড়ি ফেরে। আপনার সঙ্গে এমন হয়ে থাকলে জানবেন, আয়াত তা এড়িয়ে যায়নি। আপনার কষ্টের নাম নিয়েছে, আর প্রশংসা করেছে তাদের, যারা কখনো এ কষ্ট দিত না। সাহায্যের দরকার হওয়াটা আপনার কোনো দোষ ছিল না।"
+          },
+          {
+            "en": "A giver's quiet, then, and these words too are ours. When the gift comes up in talk, let the talk move on. When the person does well, be glad and leave your part unsaid. When he disagrees with you, answer his point and nothing else. And when the heart begins its private count, the mann as-Sa'di found there, hand the count to Allah. Such quiet is not coldness. It keeps the greeting warm and watches, as Zayd advised, for the moment when even a greeting is heavy.",
+            "bn": "তাহলে দাতার নীরবতা কেমন? এ কথাগুলোও আমাদের নিজেদের। আলাপে দানের প্রসঙ্গ উঠলে আলাপটাকে এগিয়ে যেতে দিন। মানুষটির ভালো হলে খুশি হোন, নিজের অবদানটুকু না-বলা থাক। সে আপনার সঙ্গে একমত না হলে শুধু তার কথাটার জবাব দিন, আর কিছু নয়। আর মন যখন চুপিচুপি হিসাব কষতে শুরু করে, সা'দী যে মান্নকে অন্তরেও দেখেছেন, তখন হিসাবটা আল্লাহর হাতে ছেড়ে দিন। এ নীরবতা শীতলতা নয়। এতে সালামের উষ্ণতা থাকে। আর যায়দ যেমন শিখিয়েছেন, তেমন চোখও থাকে, কখন একটা সালামও কারও কাছে ভারী হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Road Ahead, the Life Left",
+          "bn": "সামনের পথ, ফেলে আসা জীবন"
+        },
+        "p": [
+          {
+            "en": "Lahum ajruhum 'inda rabbihim: they have their reward with their Lord. Ibn Kathir: it is upon Allah, not upon anyone else. Al-Qurtubi: the reward is the Garden. Then, no fear upon them, nor will they grieve. At-Tabari places the fear at their coming to Allah and leaving this world, and in the terrors of the Resurrection, and the grief over what they left behind. Ibn Kathir names what is left: children, and the life and splendour of this world, which they do not regret, having reached something better.",
+            "bn": "লাহুম আজরুহুম ইনদা রব্বিহিম: তাদের প্রতিদান তাদের রবের কাছে। ইবন কাসীর বলেন, তা আল্লাহর জিম্মায়, আর কারও নয়। কুরতুবী বলেন, এই প্রতিদান হলো জান্নাত। তারপর: তাদের কোনো ভয় নেই, তারা দুঃখও পাবে না। তাবারীর ব্যাখ্যায় ভয়ের জায়গা হলো দুনিয়া ছেড়ে আল্লাহর কাছে পৌঁছানোর সময়, আর কিয়ামতের বিভীষিকা। দুঃখ হলো পেছনে ফেলে আসা জিনিস নিয়ে। কী ফেলে আসা, ইবন কাসীর তা বলেন: সন্তান, আর দুনিয়ার জীবন ও তার চাকচিক্য। এসবের জন্য তারা আফসোস করে না, কারণ তারা পৌঁছে গেছে এর চেয়ে ভালো কিছুতে।"
+          },
+          {
+            "en": "Al-Qurtubi divides by time: they are spared fear after death for what is coming, and sorrow over the worldly life behind them, since they rejoice in their Hereafter. As-Sa'di sums it up: good came to them and harm was kept from them, because their deed was done purely for Allah and was free of whatever spoils it. One link is ours. These people did not keep turning back to their gift, and they are promised that nothing behind them will make them grieve. O Allah, let what we give stay with You. (That du'a is composed here, not narrated.)",
+            "bn": "কুরতুবী সময় ধরে ভাগ করেন: মৃত্যুর পরে সামনে যা আসছে তার ভয়, আর দুনিয়ার যে জীবন পার হয়ে গেছে তার দুঃখ। দুটোর কোনোটাই তাদের নেই, কারণ আখিরাত পেয়ে তারা আনন্দিত। সা'দী সারকথাটা বলেন: তারা কল্যাণ পেল, অকল্যাণ তাদের থেকে দূরে সরল, কারণ তাদের কাজ ছিল শুধু আল্লাহর জন্য, আর যা কিছু কাজকে নষ্ট করে তা থেকে মুক্ত। একটা মিল আমাদের নিজেদের চোখে পড়ে। এরা নিজেদের দানের দিকে বারবার ফিরে তাকায়নি, আর এদেরই ওয়াদা দেওয়া হলো, পেছনের কিছুই এদের দুঃখ দেবে না। হে আল্লাহ, আমরা যা দিই তা আপনার কাছেই থাকুক। (দু'আটি এ লেখার জন্য রচিত, কোনো বর্ণনা থেকে নেওয়া নয়।)"
+          }
+        ]
+      }
+    ]
+  },
   "2:263": {
     "sections": [
       {
