@@ -8051,6 +8051,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:87": {
+    "sections": [
+      {
+        "h": {
+          "en": "Gifts First, Then a Question",
+          "bn": "আগে দান, তারপর প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad atayna Musa al-kitab: and We certainly gave Musa the Book. Every commentary read here takes the Book to be the Torah. As-Sa'di hears the opening as Allah reminding the Children of Israel of His favour: He sent them Musa (AS), to whom He spoke, gave him the Torah, and let messengers follow who judged by it. Ma'arif al-Qur'an says He provided them with all the means of guidance. So the verse begins with what was given.",
+            "bn": "ওয়া লাকাদ আতাইনা মূসাল কিতাব: আর নিশ্চয়ই আমি মূসাকে কিতাব দিয়েছি। এখানে পড়া প্রতিটি তাফসীরেই এই কিতাব মানে তাওরাত। সা'দী শুরুটাকে শোনেন অনুগ্রহ মনে করিয়ে দেওয়া হিসেবে। আল্লাহ বনী ইসরাঈলের কাছে পাঠালেন মূসা (আঃ)-কে, যাঁর সঙ্গে তিনি কথা বলেছেন। তাঁকে দিলেন তাওরাত, আর তাঁর পরে আনলেন এমন রাসূলদের, যাঁরা সেই তাওরাত দিয়েই ফয়সালা করতেন। মাআরিফুল কুরআনের ভাষায়, হেদায়েতের সব উপায়ই তিনি তাদের দিয়েছিলেন। তাই আয়াতের শুরুতেই আছে কী দেওয়া হয়েছিল, সেই কথা।"
+          },
+          {
+            "en": "Count the verbs and the design shows. Four belong to Allah: We gave, We sent in succession, We gave, We strengthened. Then comes a question, and the verbs that answer Him belong to the people addressed: you grew arrogant, you denied, you kill. The surah has just read out a covenant and its breaking, from 2:83 to 2:86. In 2:88 the same people answer with a claim about their hearts. This verse, between them, sets the giving beside the receiving.",
+            "bn": "ক্রিয়াগুলো গুনলে বাক্যের গড়ন ধরা পড়ে। চারটি আল্লাহর: আমি দিয়েছি, একের পর এক পাঠিয়েছি, দিয়েছি, শক্তি জুগিয়েছি। তারপর আসে প্রশ্ন, আর সাড়ার ক্রিয়াগুলো তাদের, যাদের বলা হচ্ছে: তোমরা অহংকার করলে, অস্বীকার করলে, হত্যা কর। এর ঠিক আগে, ২:৮৩ থেকে ২:৮৬ আয়াতে, সূরা এক অঙ্গীকার আর তা ভাঙার কথা শুনিয়েছে। ২:৮৮ আয়াতে একই লোকেরা জবাব দেয় নিজেদের অন্তর নিয়ে এক দাবি তুলে। মাঝখানের এই আয়াত দেওয়া আর নেওয়াকে পাশাপাশি রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Nape of the Neck",
+          "bn": "ঘাড়ের পেছন থেকে আসা শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-qaffayna min ba'dihi bi-r-rusul: and after him We sent the messengers, one behind another. The verb comes from qafa, the back of the neck. At-Tabari explains it with a picture: one man follows another when he walks in his track from behind. Al-Qurtubi adds that the rhyme of a poem is called qafiyah because it follows the rest of the words. Ibn Kathir sets beside it 23:44, where messengers come in succession.",
+            "bn": "ওয়া কাফফাইনা মিম বা'দিহী বির-রুসুল: আর তাঁর পরে একের পর এক রাসূল পাঠিয়েছি। ক্রিয়াটি এসেছে 'কাফা' থেকে, মানে ঘাড়ের পেছন দিক। তাবারী একটা ছবি দিয়ে বোঝান: একজন আরেকজনের পেছনে, তার পায়ের চিহ্ন ধরে হাঁটছে। কুরতুবী বলেন, কবিতার মিলকেও এ কারণেই 'কাফিয়া' বলে, কারণ তা বাকি কথার পেছনে পেছনে আসে। ইবন কাসীর এর পাশে রাখেন ২৩:৪৪, যেখানে রাসূলেরা আসেন ধারাবাহিকভাবে।"
+          },
+          {
+            "en": "What did they follow? At-Tabari answers: one path and one law. Every prophet sent after Musa, up to the time of 'Isa son of Maryam (AS), was sent to tell the Children of Israel to uphold the Torah, act on it and call to what is in it. Al-Qurtubi says the same, and Ibn Kathir supports it with 5:44, where prophets judge by the Torah. They were calling people to a Book already in their hands. The reflection on 57:27 meets the same verb where it is used of 'Isa (AS).",
+            "bn": "তাঁরা কিসের পেছনে চলতেন? তাবারীর উত্তর: এক পথ, এক শরীয়ত। মূসা (আঃ)-এর পর থেকে মারইয়ামের পুত্র ঈসা (আঃ)-এর সময় পর্যন্ত যত নবী এসেছেন, সবাই বনী ইসরাঈলকে বলতে এসেছেন তাওরাত কায়েম করতে, তার উপর আমল করতে, তার দিকে ডাকতে। কুরতুবীও তাই বলেন। ইবন কাসীর সমর্থনে আনেন ৫:৪৪, যেখানে নবীরা তাওরাত দিয়ে ফয়সালা করেন। তাঁরা ডাকছিলেন এমন এক কিতাবের দিকে, যা আগে থেকেই তাদের হাতে ছিল। ঈসা (আঃ)-এর বেলায় এই একই ক্রিয়া এসেছে ৫৭:২৭ আয়াতে, সেখানকার লেখায় তার আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Son of Maryam, and Helped",
+          "bn": "মারইয়ামের পুত্র, আল্লাহর সাহায্য যাঁর সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Of all the messengers after Musa, one is named here: 'Isa, son of Maryam (AS). He is given al-bayyinat, the clear proofs, which the reflections on 3:49 and 5:110 recount; al-Baghawi adds, under the words it is said, that the Injil is meant. At-Tabari says what they were for: arguments and evidence of his prophethood, which made clear his standing with Allah and showed that he spoke the truth.",
+            "bn": "মূসা (আঃ)-এর পরের রাসূলদের মধ্যে এখানে নাম এসেছে একজনের: মারইয়ামের পুত্র ঈসা (আঃ)। তাঁকে দেওয়া হয়েছে আল-বায়্যিনাত, সুস্পষ্ট প্রমাণ, যার বিবরণ আছে ৩:৪৯ ও ৫:১১০ আয়াতের লেখায়। বাগাভী 'বলা হয়' বলে যোগ করেন, উদ্দেশ্য ইনজীল। এগুলো কিসের জন্য, তা বলেন তাবারী: তাঁর নবুওয়াতের দলিল ও প্রমাণ, যা আল্লাহর কাছে তাঁর মর্যাদা স্পষ্ট করে আর দেখিয়ে দেয় যে তিনি সত্য বলছেন।"
+          },
+          {
+            "en": "Ibn Kathir explains why proofs were given. 'Isa (AS) came last among the prophets of the Children of Israel, and in some rulings he differed from the Torah, as his own words in 3:50 say: to make lawful for you some of what was forbidden to you. Then wa-ayyadnahu: and We strengthened him. At-Tabari glosses it as We gave him strength and helped him, and reports ad-Dahhak's shorter gloss, We aided him.",
+            "bn": "প্রমাণ কেন দেওয়া হলো, ইবন কাসীর তা বুঝিয়ে দেন। ঈসা (আঃ) ছিলেন বনী ইসরাঈলের শেষ নবী, আর কিছু বিধানে তিনি এনেছিলেন তাওরাত থেকে আলাদা কিছু। ৩:৫০ আয়াতে তাঁর নিজের কথাই আছে: তোমাদের উপর যা হারাম ছিল তার কিছু হালাল করতে এসেছি। তারপর ওয়া আয়্যাদনাহু: আর আমি তাঁকে শক্তি জুগিয়েছি। তাবারীর ব্যাখ্যা, আমি তাঁকে শক্তিশালী করেছি, সহায়তা দিয়েছি। দাহহাকের কথাও তিনি আনেন, আরও সংক্ষেপে: তাঁকে সাহায্য করেছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Spirit: Views and Their Holders",
+          "bn": "রূহ নিয়ে নানা মত, কোনটি কার"
+        },
+        "p": [
+          {
+            "en": "Bi-ruh al-qudus: with the Pure Spirit, or the Holy Spirit in many translations. What is meant? Most commentators, as-Sa'di says, hold that it is Jibril (AS). At-Tabari reports this from Qatadah, as-Suddi, ad-Dahhak and ar-Rabi', and al-Baghawi names the first three; al-Qurtubi gives it from Ibn 'Abbas (RA) and Qatadah. Ibn Kathir puts Ibn Mas'ud (RA) first, and among those who followed him he counts Muhammad ibn Ka'b al-Qurazi, Isma'il ibn Abi Khalid and 'Atiyyah al-'Awfi. Al-Muyassar and Ma'arif al-Qur'an give this meaning and no other.",
+            "bn": "বিরূহিল কুদুস: পবিত্র রূহ দিয়ে, অনেক অনুবাদে পবিত্র আত্মা। এতে কী বোঝানো হয়েছে? সা'দী বলেন, বেশির ভাগ মুফাসসিরের মতে ইনি জিবরীল (আঃ)। তাবারী এ মত বর্ণনা করেন কাতাদা, সুদ্দী, দাহহাক ও রাবী' থেকে, আর বাগাভী নাম নেন প্রথম তিনজনের। কুরতুবী আনেন ইবন আব্বাস (রাঃ) ও কাতাদা থেকে। ইবন কাসীর সবার আগে রাখেন ইবন মাসউদ (রাঃ)-কে। তাঁর সঙ্গে যাঁরা একমত, তাঁদের মধ্যে গোনেন মুহাম্মাদ ইবন কা'ব আল-কুরাযী, ইসমাঈল ইবন আবু খালিদ ও আতিয়্যা আল-আওফীকে। মুয়াসসার ও মাআরিফুল কুরআন এই একটি অর্থই দেয়, অন্য কোনোটি নয়।"
+          },
+          {
+            "en": "A second view is Ibn Zayd's, in at-Tabari: Allah supported 'Isa (AS) with the Injil as a spirit, just as He made the Qur'an a spirit, and he cites 42:52. A third takes the Spirit to be the Name by which 'Isa (AS) used to bring the dead to life. At-Tabari has it from Ibn 'Abbas through ad-Dahhak. Al-Qurtubi adds Sa'id ibn Jubayr and 'Ubayd ibn 'Umayr to its holders, and explains it as the greatest Name of Allah.",
+            "bn": "দ্বিতীয় মতটি ইবন যায়দের, তাবারী তা এনেছেন: আল্লাহ ঈসা (আঃ)-কে সাহায্য করেছেন ইনজীল দিয়ে, যা এক রূহ, যেমন কুরআনকেও তিনি রূহ করেছেন। তাঁর দলিল ৪২:৫২। তৃতীয় মতে এই রূহ হলো সেই নাম, যা দিয়ে ঈসা (আঃ) মৃতকে জীবিত করতেন। তাবারী এটি পেয়েছেন দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে। কুরতুবী এ মতের সঙ্গে সাঈদ ইবন জুবাইর ও উবাইদ ইবন উমাইরের নামও যোগ করেন, আর ব্যাখ্যা করেন: এ হলো আল্লাহর সবচেয়ে মহান নাম।"
+          },
+          {
+            "en": "Al-Baghawi opens with a fourth, from ar-Rabi' and others: the spirit breathed into 'Isa (AS), with al-Qudus meaning Allah, who joined it to Himself as an honour, as in the House of Allah. As-Sa'di mentions a fifth under it is said: the faith by which Allah supports His servants. Ibn Kathir also records from Ibn Abi Najih that the Spirit is a guard over the angels. Two names appear twice. Ibn 'Abbas is reported for Jibril and for the Name, ar-Rabi' for Jibril and for the breathed spirit.",
+            "bn": "বাগাভী শুরু করেন চতুর্থ এক মত দিয়ে, রাবী' ও অন্যদের থেকে: এ সেই রূহ, যা ঈসা (আঃ)-এর মধ্যে ফুঁকে দেওয়া হয়েছিল। আর আল-কুদুস মানে আল্লাহ, যিনি সম্মান দিতে তাকে নিজের সঙ্গে সম্পৃক্ত করেছেন, যেমন বলা হয় আল্লাহর ঘর। সা'দী 'বলা হয়' বলে পঞ্চম একটি মত আনেন: সেই ঈমান, যা দিয়ে আল্লাহ বান্দাদের সাহায্য করেন। ইবন কাসীর ইবন আবি নাজীহ থেকেও লেখেন, রূহ হলো ফেরেশতাদের উপর প্রহরী। দুজনের নাম এসেছে দুই জায়গায়। ইবন আব্বাস (রাঃ) থেকে বর্ণনা আছে জিবরীলের পক্ষেও, নামের পক্ষেও। রাবী' থেকে আছে জিবরীলের পক্ষেও, ফুঁকে দেওয়া রূহের পক্ষেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why at-Tabari Settles on Jibril",
+          "bn": "তাবারী কেন জিবরীলের মতটি নেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari states his preference: the view nearest to correctness is that the Spirit here is Jibril (AS). His proof is 5:110, where Allah reminds 'Isa (AS) of separate favours: I supported you with the Pure Spirit, and then, I taught you the Book, wisdom, the Torah and the Injil. If the Spirit were the Injil, the second would only repeat the first, and Allah is above addressing His servants with what brings them no benefit. He still grants that all Allah's books are a spirit from Him, because dead hearts live by them.",
+            "bn": "তাবারী নিজের পছন্দ জানিয়ে দেন: সঠিক হওয়ার সবচেয়ে কাছাকাছি মত হলো, এখানে রূহ মানে জিবরীল (আঃ)। তাঁর দলিল ৫:১১০। সেখানে আল্লাহ ঈসা (আঃ)-কে আলাদা আলাদা অনুগ্রহ মনে করিয়ে দেন: পবিত্র রূহ দিয়ে তোমাকে সাহায্য করেছি, তারপর, তোমাকে শিখিয়েছি কিতাব, হিকমত, তাওরাত ও ইনজীল। রূহ মানে যদি ইনজীল হতো, তবে দ্বিতীয় কথাটা প্রথমটারই পুনরাবৃত্তি হয়ে যেত। আর যে কথায় বান্দার কোনো উপকার নেই, আল্লাহ তা বলা থেকে অনেক ঊর্ধ্বে। তবু তাবারী মানেন, আল্লাহর সব কিতাবই তাঁর কাছ থেকে আসা রূহ, কারণ মৃত অন্তর তা দিয়ে বেঁচে ওঠে।"
+          },
+          {
+            "en": "Al-Qurtubi calls the view of Jibril the more apparent. Ibn Kathir supports it with 26:193, where the Trustworthy Spirit brings the revelation down, and with the Prophet's ﷺ supplication that Allah support the poet Hassan ibn Thabit (RA) with the Holy Spirit. Al-Bukhari records it (3212); the reflection on 26:227 gives its wording. In the next hadith there (3213), al-Bara' (RA) relates that the Prophet ﷺ told Hassan to answer them with satire, and that Jibril was with him. Neither narration speaks about 'Isa (AS) or this verse. The other views keep their own holders, and this reflection takes no side. In all of them, Allah strengthened 'Isa (AS).",
+            "bn": "কুরতুবীর কাছে জিবরীলের মতটিই বেশি স্পষ্ট। ইবন কাসীর এর পক্ষে আনেন ২৬:১৯৩, যেখানে বিশ্বস্ত রূহ ওহি নিয়ে নামেন। আরও আনেন কবি হাসসান ইবন সাবিত (রাঃ)-এর জন্য নবী ﷺ-এর দোয়া, আল্লাহ যেন তাঁকে পবিত্র রূহ দিয়ে সাহায্য করেন। বুখারী এটি বর্ণনা করেছেন (৩২১২), কথাগুলো আছে ২৬:২২৭ আয়াতের লেখায়। সেখানকার পরের হাদীসে (৩২১৩) বারা (রাঃ) জানান, নবী ﷺ হাসসানকে ব্যঙ্গ কবিতায় তাদের জবাব দিতে বলেছিলেন, আর বলেছিলেন জিবরীল তাঁর সঙ্গে আছেন। দুটি হাদীসের কোনোটিই ঈসা (আঃ) বা এই আয়াত নিয়ে নয়। অন্য মতগুলোও থাকে নিজ নিজ প্রবক্তার নামে, আর এ লেখা কোনো পক্ষ নেয় না। সব মতেই আল্লাহ ঈসা (আঃ)-কে শক্তি জুগিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Purity, Blessing, or His Name",
+          "bn": "কুদুস: পবিত্রতা, বরকত, না তাঁরই নাম"
+        },
+        "p": [
+          {
+            "en": "The second word has its own range. At-Tabari reads qudus as purity, and Ibn Kathir has the same from Ibn 'Abbas through al-'Awfi. As-Suddi says it means blessing. Others take it as Allah Himself: Ibn Kathir names ar-Rabi' ibn Anas and Ka'b, al-Qurtubi names Mujahid, and at-Tabari has Ibn Zayd, who recited 59:23, where Allah is named al-Quddus, and said that qudus and quddus are one. Al-Hasan, in al-Qurtubi and al-Baghawi, puts the two halves together: al-Qudus is Allah, and His Spirit is Jibril.",
+            "bn": "দ্বিতীয় শব্দটি নিয়েও একাধিক মত আছে। তাবারী কুদুস মানে নেন পবিত্রতা। আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে ইবন কাসীরও তাই আনেন। সুদ্দী বলেন, এর অর্থ বরকত। অন্যরা বলেন, এ তো স্বয়ং আল্লাহ: ইবন কাসীর নাম নেন রাবী' ইবন আনাস ও কা'বের, কুরতুবী মুজাহিদের। তাবারী আনেন ইবন যায়দের কথা। তিনি ৫৯:২৩ পড়েন, যেখানে আল্লাহর নাম আল-কুদ্দূস, আর বলেন কুদুস ও কুদ্দূস একই। কুরতুবী ও বাগাভীর উদ্ধৃতিতে হাসান দুই অংশ মিলিয়ে দেন: আল-কুদুস হলেন আল্লাহ, আর তাঁর রূহ জিবরীল।"
+          },
+          {
+            "en": "Why call an angel a spirit? At-Tabari answers that Allah brought him into being as a spirit from Him, without a father begetting him, and al-Qurtubi gives the same from an-Nahhas; both add that 'Isa (AS) is called a spirit for that reason. Al-Baghawi records another answer, under it is said: it is for his subtle nature and for his place in bringing revelation, which is the cause of life for hearts. The rest of the verse shows that revelation being turned away.",
+            "bn": "একজন ফেরেশতাকে রূহ বলা কেন? তাবারীর উত্তর, আল্লাহ তাঁকে নিজের কাছ থেকে রূহ হিসেবে অস্তিত্ব দিয়েছেন, কোনো পিতার জন্মদান ছাড়া। কুরতুবী একই কথা আনেন নাহহাস থেকে। দুজনেই যোগ করেন, ঈসা (আঃ)-কেও এ কারণেই রূহ বলা হয়। বাগাভী 'বলা হয়' বলে আরেকটি উত্তর লেখেন: তাঁর সূক্ষ্ম প্রকৃতির জন্য, আর ওহি আনায় তাঁর অবস্থানের জন্য, যে ওহি অন্তরের জীবনের কারণ। আয়াতের বাকি অংশে দেখা যায়, সেই ওহিকেই ফিরিয়ে দেওয়া হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weighed Against What They Wanted",
+          "bn": "নিজের চাওয়া দিয়ে মাপা"
+        },
+        "p": [
+          {
+            "en": "A-fa-kullama ja'akum rasulun bi-ma la tahwa anfusukum: is it that whenever a messenger came to you with what your souls did not desire? At-Tabari says the words are shaped as a question that presses for an admission, while their sense is a statement. Kullama, whenever, makes it a pattern. Al-Qurtubi explains la tahwa as what does not suit the souls or agree with them. The verse does not say the message was unclear. What it says is that they did not want it.",
+            "bn": "আফাকুল্লামা জাআকুম রাসূলুম বিমা লা তাহওয়া আনফুসুকুম: তবে কি যখনই কোনো রাসূল তোমাদের কাছে এমন কিছু এনেছেন, যা তোমাদের মন চায়নি? তাবারী বলেন, কথাটা সাজানো প্রশ্নের মতো করে, যাতে স্বীকার করানো যায়, কিন্তু এর অর্থ একটা খবর। কুল্লামা, 'যখনই', বুঝিয়ে দেয় এ বারবারের স্বভাব। লা তাহওয়া মানে কুরতুবীর ভাষায়, যা মনের সঙ্গে মেলে না, মনে ধরে না। বার্তা অস্পষ্ট ছিল, আয়াত এমন কথা বলে না। বলে, তারা তা চায়নি।"
+          },
+          {
+            "en": "Hawa, al-Qurtubi says, is at root a leaning towards something. It is mostly used only where there is no truth and no good in the thing, and he counts this verse among such uses, though it can also be used of what is right. So, as we read it, having wishes is not itself the charge here; making them the judge is. The reflection on 45:23 looks at how desire got its name.",
+            "bn": "কুরতুবী বলেন, হাওয়া শব্দের গোড়ার অর্থ কোনো কিছুর দিকে ঝুঁকে পড়া। বেশির ভাগ সময় শব্দটা আসে এমন জায়গায়, যেখানে সত্যও নেই, ভালোও নেই। এই আয়াতকেও তিনি সেখানেই রাখেন, যদিও সঠিক জিনিসের বেলায়ও শব্দটা চলে। তাই আমাদের পাঠে, মনে ইচ্ছা থাকাটা এখানে অভিযোগ নয়, ইচ্ছাকে বিচারক বানানোটাই অভিযোগ। হাওয়া নামটা কোথা থেকে এল, সে আলোচনা আছে ৪৫:২৩ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Istakbartum: you grew arrogant. Al-Qurtubi fills it out: too proud to answer him, out of contempt for the messengers and thinking it far-fetched that they were sent. Al-Muyassar puts it as setting themselves above the messenger, when he brought revelation from Allah that did not agree with their desires. As-Sa'di gives the whole in a line: you set desire ahead of guidance and preferred this world to the Hereafter.",
+            "bn": "ইস্তাকবারতুম: তোমরা অহংকার করলে। কুরতুবী কথাটা খুলে বলেন: রাসূলের ডাকে সাড়া দিতে তাদের অহংকারে বেধেছিল, কারণ রাসূলদের তারা তুচ্ছ ভাবত, আর তাঁদের পাঠানো হয়েছে, এ কথা তাদের কাছে অসম্ভব ঠেকত। মুয়াসসারের ভাষায়, রাসূল যখন আল্লাহর কাছ থেকে এমন ওহি আনলেন যা তাদের চাওয়ার সঙ্গে মেলে না, তারা নিজেদের তাঁর উপরে তুলে ধরল। সা'দী পুরোটা বলেন এক বাক্যে: তোমরা হেদায়েতের আগে রেখেছ নিজের চাওয়াকে, আখিরাতের চেয়ে বেছে নিয়েছ দুনিয়াকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Address and Its Limits",
+          "bn": "সম্বোধন কাদের, সীমা কোথায়"
+        },
+        "p": [
+          {
+            "en": "Fa-fariqan kadhdhabtum wa-fariqan taqtulun: so some you denied, and some you kill. Both groups are groups of messengers. That prophets were killed is said in one clause, and this reflection adds nothing to it; the one on 2:91 takes up that question and the tense of the verb. 5:70 tells the same thing in the third person, and 2:253 names the same gifts to 'Isa (AS) again.",
+            "bn": "ফাফারীকান কাযযাবতুম ওয়া ফারীকান তাকতুলূন: একদলকে তোমরা অস্বীকার করলে, আরেক দলকে হত্যা কর। দুটি দলই রাসূলদের। নবীদের হত্যার কথা আয়াতে এসেছে একটিমাত্র বাক্যাংশে, এ লেখাও তাতে কিছু যোগ করে না। ২:৯১ আয়াতের লেখায় সেই প্রশ্ন আর ক্রিয়ার কাল নিয়ে আলোচনা আছে। ৫:৭০ একই কথা বলে 'তোমরা' না বলে 'তারা' বলে। আর ২:২৫৩ আবার আনে ঈসা (আঃ)-কে দেওয়া এই একই দান।"
+          },
+          {
+            "en": "A boundary belongs here. At-Tabari, with a report from Mujahid, says the address is to the Jews of the Children of Israel. The verse was spoken to people of that time, about how messengers had been met. It describes that and licenses nothing against any living person or community. No Jew or Christian today is charged by it, and none may be insulted or harmed in its name. The Qur'an itself says of the People of the Book, in 3:113, that they are not all alike.",
+            "bn": "এখানে একটা সীমা টানা দরকার। মুজাহিদের একটি বর্ণনাসহ তাবারী বলেন, কথাটা বলা হচ্ছে বনী ইসরাঈলের ইহুদিদের। আয়াতটি সেই সময়ের মানুষদের উদ্দেশে বলা, রাসূলদের সঙ্গে কেমন আচরণ হয়েছিল তা নিয়ে। সেটুকুই তার বর্ণনা, আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না। আজকের কোনো ইহুদি বা খ্রিস্টান এর আসামি নয়। এর নাম করে কাউকে অপমান বা আঘাত করাও চলে না। আহলে কিতাব সম্পর্কে কুরআন নিজেই ৩:১১৩ আয়াতে বলে, তারা সবাই সমান নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guidance I Did Not Want",
+          "bn": "যে হেদায়েত আমার মনে ধরেনি"
+        },
+        "p": [
+          {
+            "en": "From here the words are ours, not the commentators'. What remains is a pattern, and I can meet it in myself. A rule about money, an apology owed to a relative, a limit on a habit: these are easy to understand and hard to want. In the verse, pride and denial come after the displeasure. So when an objection comes to me very quickly, it is worth asking which arrived first, the argument or the dislike.",
+            "bn": "এখান থেকে কথাগুলো আমাদের, মুফাসসিরদের নয়। বাকি থাকে একটা স্বভাব, আর তার দেখা আমি নিজের ভেতরেও পেতে পারি। টাকাপয়সার কোনো বিধান, আত্মীয়ের কাছে বাকি থাকা এক ক্ষমা চাওয়া, কোনো অভ্যাসের লাগাম: এসব বোঝা সহজ, চাওয়া কঠিন। আয়াতে আগে আসে অপছন্দ, অহংকার আর অস্বীকার আসে তার পরে। তাই আপত্তি যখন খুব তাড়াতাড়ি মাথায় আসে, নিজেকে জিজ্ঞেস করা ভালো: কোনটা আগে এসেছিল, যুক্তি না অপছন্দ?"
+          },
+          {
+            "en": "Finding a command hard is not the same as arrogance; arrogance begins when the dislike is allowed to decide. Say honestly, I do not like this, instead of, this cannot be right. Check the text and its meaning with someone who knows. If it stands, do the smallest part of it today, before the feeling catches up. And stop searching for a voice that will only tell me what I already prefer.",
+            "bn": "কোনো হুকুম কঠিন লাগা আর অহংকার এক জিনিস নয়। অহংকার শুরু হয় তখন, যখন সিদ্ধান্তটা অপছন্দের হাতে ছেড়ে দিই। 'এ তো ঠিক হতে পারে না' না বলে সৎভাবে বলি, 'এটা আমার ভালো লাগছে না'। জানেন এমন কারও কাছে কথাটা ও তার অর্থ যাচাই করে নিই। কথাটা টিকে গেলে তার সবচেয়ে ছোট অংশটুকু আজই করি, মন সায় দেওয়ার অপেক্ষায় না থেকে। আর এমন কণ্ঠ খোঁজা বন্ধ করি, যে শুধু আমার পছন্দের কথাই বলবে।"
+          },
+          {
+            "en": "There is mercy in the verse too. Messengers were refused, and messengers kept being sent, each behind the last. A supplication drawn from its words may close the reading, composed here and not narrated: O Allah, You gave the Book and the proofs, and You strengthen whom You will. Strengthen my heart to accept what You have sent. Make my wishes follow Your guidance, and do not let me grow proud before a truth I did not want to hear.",
+            "bn": "আয়াতে রহমতের দিকও আছে। রাসূলদের ফিরিয়ে দেওয়া হয়েছে, তবু রাসূল আসা থামেনি, একজনের পেছনে আরেকজন এসেছেন। আয়াতের কথা থেকেই একটা দোয়া দিয়ে শেষ করা যায়। দোয়াটি এখানেই লেখা, কোনো বর্ণনা থেকে নেওয়া নয়: হে আল্লাহ, আপনি কিতাব দিয়েছেন, প্রমাণ দিয়েছেন, যাকে চান শক্তি জোগান। আপনি যা পাঠিয়েছেন তা মেনে নেওয়ার শক্তি আমার অন্তরে দিন। আমার চাওয়াকে আপনার হেদায়েতের অনুগামী করুন। আর যে সত্য শুনতে চাইনি, তার সামনে আমাকে অহংকারী হতে দেবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "2:88": {
     "sections": [
       {

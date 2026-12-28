@@ -71443,6 +71443,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look for your worth with Allah, who owns all honour, and never raise yourself by making another person feel that they do not belong.",
     "lessonBn": "নিজের মূল্য খুঁজুন আল্লাহর কাছে, সব সম্মানের মালিক তিনিই। আর কাউকে 'এখানে তোমার জায়গা নেই' বুঝিয়ে নিজেকে বড় করবেন না।"
+  },
+  "2:87": {
+    "reflectionEn": "A Book was given, then messenger after messenger, then clear proofs and strength from Allah. After all that giving comes one question: is it that whenever a messenger brought you what your souls did not want, you grew proud? The verse does not say the message was unclear. It says it was unwanted. It speaks to people of its own time and gives me no one living to accuse. What it gives me is a mirror. When a verse, or a true word from someone near me, cuts across what I want, something in me rises against it before I have understood it. Am I weighing the words, or only how much I like them? If guidance only ever agreed with me, what would it change?",
+    "reflectionBn": "কিতাব দেওয়া হলো, তারপর একের পর এক রাসূল, তারপর সুস্পষ্ট প্রমাণ আর আল্লাহর দেওয়া শক্তি। এত কিছু দেওয়ার পর আসে একটা প্রশ্ন: তবে কি যখনই কোনো রাসূল এমন কিছু এনেছেন যা তোমাদের মন চায়নি, তোমরা অহংকার করেছ? বার্তা অস্পষ্ট ছিল, আয়াত এমন কথা বলে না। বলে, তা কেউ চায়নি। কথাটা সেই সময়ের মানুষদের বলা, আজকের কাউকে দোষারোপ করার সুযোগ এতে নেই। এ বরং আমার সামনে একটা আয়না। কোনো আয়াত, কিংবা কাছের কারও সত্য কথা যখন আমার ইচ্ছার উল্টো দিকে যায়, বোঝার আগেই ভেতরে কিছু একটা রুখে দাঁড়ায়। আমি কি তখন কথাটা ওজন করি, নাকি শুধু আমার ভালো লাগাটা? হেদায়েত যদি সব সময় আমার সঙ্গেই একমত হতো, তবে তা আমার কী বদলাত?",
+    "pointsEn": [
+      "Which teaching have I understood for years and still not wanted?",
+      "When I last argued against a piece of advice, which came first, my reason or my dislike?",
+      "Do I look down on a true word because of who brought it to me?",
+      "What help has Allah already given me that I forget when something is asked of me?",
+      "What is the smallest part of an unwanted duty that I could do today?"
+    ],
+    "pointsBn": [
+      "কোন শিক্ষাটা আমি বহু বছর ধরে বুঝি, অথচ আজও মন থেকে চাইনি?",
+      "শেষবার যখন কোনো উপদেশের বিপক্ষে তর্ক করেছি, কোনটা আগে এসেছিল: যুক্তি, না অপছন্দ?",
+      "কথাটা কে বলল তা দেখে আমি কি সত্য কথাকেও ছোট করে দেখি?",
+      "আমার কাছে কিছু চাওয়া হলে আল্লাহর কোন সাহায্যের কথা আমি ভুলে যাই, যা তিনি আগেই দিয়ে রেখেছেন?",
+      "মন চায় না এমন কোন দায়িত্বের সবচেয়ে ছোট অংশটা আমি আজই করতে পারি?"
+    ],
+    "lessonEn": "Do not measure guidance by whether you like it; when a true word cuts across what you want, bend the wish and not the word.",
+    "lessonBn": "ভালো লাগা দিয়ে হেদায়েত মাপবেন না। সত্য কথা যখন আপনার চাওয়ার উল্টো দিকে যায়, তখন কথাটা না বাঁকিয়ে চাওয়াটাকে বাঁকান।"
   }
 };
 
