@@ -68663,6 +68663,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Tell the one you envied that Allah gave them what they have, and tell the one you wronged that the fault was yours, without reaching for an excuse.",
     "lessonBn": "যাকে হিংসা করেছেন তাকে বলুন, তার যা আছে তা আল্লাহরই দেওয়া। আর যার উপর অন্যায় করেছেন তাকে বলুন, দোষ আপনারই ছিল, কোনো অজুহাত না টেনে।"
+  },
+  "53:58": {
+    "reflectionEn": "One word in this verse can face two ways. To uncover is to bring a hidden thing into the open, and it is also to lift off something that has come down on people. The Hour is hidden, and no one but Allah will bring it out. The Hour will cover everyone, and no one but Allah will lift it. Either way the sentence empties every hand except one. I often live as though there were other hands: a person I count on, money set aside, a delay I expect. None of them can shift that Day or take its weight off me. So why do I run to them first, and turn to Allah only after they have failed?",
+    "reflectionBn": "এ আয়াতের একটি শব্দ দুই দিকে মুখ করে আছে। কাশফ মানে আড়ালে থাকা জিনিস সামনে আনা, আবার মানুষের উপর নেমে আসা কিছু সরিয়ে দেওয়াও। কিয়ামত আড়ালে আছে, আল্লাহ ছাড়া কেউ তাকে সামনে আনবে না। কিয়ামত সবাইকে ঢেকে ফেলবে, আল্লাহ ছাড়া কেউ তা সরাবে না। যেভাবেই পড়ি, এক হাত ছাড়া আর সব হাত খালি হয়ে যায়। অথচ আমি প্রায়ই এমনভাবে চলি, যেন আরও কারও হাতে কিছু আছে: ভরসার কোনো মানুষ, জমানো টাকা, আরও কিছুদিন সময় পাব এমন আশা। এদের কেউ সেই দিনকে নড়াতে পারবে না, তার ভারও আমার উপর থেকে নামাতে পারবে না। তাহলে আমি আগে তাদের কাছেই ছুটি কেন, আর সবাই ব্যর্থ হলে তবেই কেন আল্লাহর দিকে ফিরি?",
+    "pointsEn": [
+      "When something heavy comes down on me, whose name do I call first, and what does that say about where I think relief is kept?",
+      "Which person, plan or sum of money have I been treating as though it could shield me from everything?",
+      "Can I leave the time of the Hour with Allah and still prepare for it today?",
+      "What am I putting off because I assume the Day can wait for me?",
+      "Which worry of mine could I hand to Allah in prayer tonight, before I take it to anyone else?"
+    ],
+    "pointsBn": [
+      "ভারী কিছু যখন আমার উপর নেমে আসে, আমি প্রথমে কার নাম ধরে ডাকি? তাতে কী বোঝা যায়, স্বস্তি কার হাতে আছে বলে আমি ভাবি?",
+      "কোন মানুষ, কোন পরিকল্পনা বা কত টাকাকে আমি এমন ভেবে বসে আছি, যেন তা আমাকে সবকিছু থেকে বাঁচাবে?",
+      "কিয়ামতের সময়টা আল্লাহর হাতে ছেড়ে দিয়েও কি আমি আজই তার প্রস্তুতি নিতে পারি?",
+      "সেই দিন আমার জন্য অপেক্ষা করবে, এমনটা ধরে নিয়ে আমি কোন কাজ ফেলে রাখছি?",
+      "আমার কোন দুশ্চিন্তাটা আজ রাতে অন্য কারও কাছে নেওয়ার আগে দোয়ায় আল্লাহর কাছে তুলে দিতে পারি?"
+    ],
+    "lessonEn": "No one but Allah can bring the Last Day, delay it or lift its hardship: leave its time with Him, and make Him the first you turn to, not the last.",
+    "lessonBn": "শেষ দিন আনা, পেছানো বা তার কষ্ট সরানো আল্লাহ ছাড়া কারও সাধ্যে নেই। তার সময় তাঁর হাতেই ছেড়ে দিন, আর সবার শেষে নয়, সবার আগে তাঁর দিকেই ফিরুন।"
   }
 };
 

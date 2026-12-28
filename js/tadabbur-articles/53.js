@@ -5215,6 +5215,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Word Facing Two Ways",
+          "bn": "এক শব্দ, দুই দিকে মুখ"
+        },
+        "p": [
+          {
+            "en": "Laysa laha min duni llahi kashifah: of it, besides Allah, there is no remover. The sentence has six words in Arabic and leans on the one before it. At-Tabari fills in the pronoun: it is the Azifah that has drawn near, the Hour that has come close. What that name means, and in what sense the Day is near, belong to the reflection on 53:57. This verse says something else about the same Day. It tells us in whose hand the Day lies, and that it lies in no other.",
+            "bn": "লাইসা লাহা মিন দূনিল্লাহি কাশিফা: আল্লাহ ছাড়া তা সরানোর কেউ নেই। আরবিতে বাক্যটি ছয়টি শব্দের, আর সে ভর দিয়ে আছে আগের বাক্যের উপর। 'তা' বলতে কী, তাবারী খুলে বলেন: যে আযিফা কাছে এসে গেছে, অর্থাৎ যে কিয়ামত ঘনিয়ে এসেছে। নামটির অর্থ কী আর সেই দিন কোন হিসাবে কাছে, সে আলোচনা ৫৩:৫৭ আয়াতের। এ আয়াত সেই একই দিন সম্পর্কে অন্য কথা জানায়। দিনটি কার হাতে, আর তিনি ছাড়া আর কারও হাতে যে নেই, সেটাই এখানে বলা হচ্ছে।"
+          },
+          {
+            "en": "Everything turns on the last word, kashifah, from kashf, uncovering. A thing can be uncovered in two ways. Something hidden can be brought into view, or something that has come down over people can be lifted off them. The commentators read the word in both directions. Each gives the verse a complete meaning, so the two are set out here one after the other and neither is declared the winner.",
+            "bn": "সবকিছু দাঁড়িয়ে আছে শেষ শব্দটির উপর: কাশিফা। এসেছে কাশফ থেকে, যার অর্থ আবরণ সরানো। আবরণ সরে দুইভাবে। আড়ালে থাকা কিছু চোখের সামনে আসে, অথবা মানুষের উপর নেমে আসা কিছু তাদের উপর থেকে উঠে যায়। তাফসীরকারেরা শব্দটি দুই দিকেই পড়েছেন, আর দুই পাঠেই আয়াতের অর্থ পূর্ণ হয়। তাই এখানে একটির পর একটি তুলে ধরা হলো। কোনোটিকে জয়ী ঘোষণা করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Out by Him Alone",
+          "bn": "সামনে আনবেন কেবল তিনিই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the first direction. The Hour, he says, will not be uncovered, and so take place, except by Allah's bringing it about and uncovering it, and none of His creation can do so. On this reading the Hour is like something kept behind a cover, and no creature can draw the cover back. Nor is the uncovering only a matter of news. In at-Tabari's sentence the Hour is uncovered and it stands: the disclosure and the event come together, and both are Allah's doing.",
+            "bn": "তাবারী প্রথম দিকটি ধরেন। তিনি বলেন, কিয়ামতের আবরণ সরবে না, তা ঘটবেও না, যতক্ষণ না আল্লাহ নিজে তা ঘটান ও তার আবরণ সরান। তাঁর সৃষ্টির আর কেউ তা পারবে না। এই পাঠে কিয়ামত যেন পর্দার আড়ালে রাখা কিছু, আর কোনো সৃষ্টির সাধ্য নেই সেই পর্দা টেনে সরায়। আবরণ সরা মানে এখানে শুধু খবর জানা নয়। তাবারীর বাক্যে কিয়ামতের আবরণ সরে, আর তা কায়েম হয়। প্রকাশ আর ঘটনা একসঙ্গে আসে, আর দুটোই আল্লাহর কাজ।"
+          },
+          {
+            "en": "Al-Baghawi opens the same way. He glosses kashifah with two words, muzhirah and muqimah, whoever makes it appear and whoever makes it stand, and supports them with 7:187: none will reveal it at its time but He. When he comes to that verse itself, he explains its verb by kashf, the root used here: none uncovers it and none makes it appear. So each verse helps to explain the other. There the words answer people who had asked for a date; here they follow the news that the Day is close.",
+            "bn": "বাগাভীও শুরু করেন এভাবেই। কাশিফার ব্যাখ্যায় তিনি দুটি শব্দ দেন, মুযহিরা ও মুকীমা: যে তাকে প্রকাশ করে, আর যে তাকে কায়েম করে। সমর্থনে আনেন ৭:১৮৭: তার সময়ে তিনি ছাড়া কেউ তা প্রকাশ করবে না। আবার সেই আয়াতের তাফসীরে গিয়ে তিনি সেখানকার ক্রিয়াটি বোঝান এই কাশফ দিয়েই: কেউ তার আবরণ সরায় না, কেউ তা প্রকাশ করে না। এভাবে এক আয়াত অন্যটিকে বুঝতে সাহায্য করে। সেখানে কথাটি ছিল তারিখ জানতে চাওয়া মানুষদের জবাব। এখানে তা এসেছে দিনটি কাছে, এই খবরের ঠিক পরে।"
+          },
+          {
+            "en": "Al-Qurtubi records this meaning too, among several: none uncovers it and none brings it to light but Allah. Read this way, the verse also guards the announcement before it from a misunderstanding. The Day is not said to arrive by itself, or to be set off by any creature. The Day will come out when He brings it out, and until then no one's fear or impatience moves it at all.",
+            "bn": "কুরতুবীও কয়েকটি মতের মধ্যে এই অর্থটি উল্লেখ করেন: আল্লাহ ছাড়া কেউ তার আবরণ সরায় না, কেউ তা প্রকাশ করে না। এভাবে পড়লে আয়াতটি আগের ঘোষণাকে একটি ভুল বোঝা থেকেও বাঁচায়। দিনটি আপনা-আপনি চলে আসবে, কিংবা কোনো সৃষ্টি তাকে শুরু করে দেবে, এমন কথা বলা হয়নি। তিনি যখন সামনে আনবেন, দিনটি তখনই আসবে। তার আগে কারও ভয় বা অস্থিরতা তাকে একটুও নড়াতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody to Turn It Back",
+          "bn": "ফিরিয়ে দেওয়ার কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "The other direction is lifting. Al-Baghawi reports it second and gives it names: 'Ata', Qatada and ad-Dahhak. It means that the Hour has no one to turn it back: when its terrors and hardships cover creation, no one will lift them or turn them away from people. Al-Qurtubi connects this with another name of the Day. It has been called al-Ghashiyah, the Covering, and if it is a covering, then turning it back is an uncovering. That name has its own reflection at 88:1.",
+            "bn": "অন্য দিকটি হলো সরিয়ে দেওয়া। বাগাভী এটি আনেন দ্বিতীয় মত হিসেবে, নামসহ: আতা, কাতাদা ও দাহহাক। অর্থ, কিয়ামতকে ফিরিয়ে দেওয়ার কেউ নেই। তার বিভীষিকা ও কষ্ট যখন সৃষ্টিকে ঢেকে ফেলবে, কেউ তা উঠিয়ে নেবে না, মানুষের উপর থেকে ফিরিয়েও দেবে না। কুরতুবী একে মেলান সেই দিনের আরেক নামের সঙ্গে। কিয়ামতকে গাশিয়া বলা হয়েছে, অর্থাৎ যা ঢেকে ফেলে। যা ঢেকে ফেলে, তাকে ফেরানো মানেই আবরণ সরানো। নামটির আলোচনা আছে ৮৮:১ আয়াতে।"
+          },
+          {
+            "en": "Ibn Kathir is brief: no one besides Allah will avert it then, and no one but He has knowledge of it. Al-Muyassar and Ma'arif al-Qur'an say much the same, and the reflection on 53:57 has already set out their words. All three can be heard as speaking of the Hour's coming, which no creature can stop. The view al-Baghawi reports speaks of what comes with it, terrors and hardships that no one will take away from people.",
+            "bn": "ইবন কাসীর সংক্ষেপে বলেন: তখন আল্লাহ ছাড়া কেউ তা ঠেকাবে না, আর তিনি ছাড়া কেউ তার খবরও রাখে না। মুয়াসসার ও মাআরিফুল কুরআনও প্রায় একই কথা বলে। তাদের কথাগুলো ৫৩:৫৭ আয়াতের আলোচনায় আগেই এসেছে। তিনটি কথাকেই কিয়ামতের আসা নিয়ে বলা ধরা যায়, যা কোনো সৃষ্টি থামাতে পারে না। আর বাগাভী যে মত এনেছেন, তার কথা কিয়ামতের সঙ্গে আসা বিভীষিকা ও কষ্ট নিয়ে, যা মানুষের উপর থেকে কেউ সরিয়ে দেবে না।"
+          },
+          {
+            "en": "As-Sa'di's note is a single clause: when the Resurrection comes, and the promised punishment comes to them. He does not explain the word kashifah. He only places the sentence, and he places it after the arrival. Taken together, then, the commentators cover three moments with these six words. Before the Day, no one knows its time but Allah. When it is due, no one brings it but Allah. Once it has come, no one lifts it but Allah.",
+            "bn": "সা'দীর কথা মাত্র এক বাক্যাংশ: যখন কিয়ামত আসবে, আর তাদের কাছে আসবে প্রতিশ্রুত শাস্তি। কাশিফা শব্দটির ব্যাখ্যা তিনি দেন না। শুধু বলে দেন কথাটি কখনকার, আর তা কিয়ামত এসে যাওয়ার পরের। সব মিলিয়ে তাফসীরকারেরা এই ছয়টি শব্দে তিনটি মুহূর্ত দেখতে পান। দিনটির আগে তার সময় আল্লাহ ছাড়া কেউ জানে না। সময় হলে আল্লাহ ছাড়া কেউ তা আনে না। এসে গেলে আল্লাহ ছাড়া কেউ তা সরায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Moved Up Nor Put Off",
+          "bn": "এগোবেও না, পেছাবেও না"
+        },
+        "p": [
+          {
+            "en": "The explanation al-Qurtubi puts first, before any 'it is said', is different again: there is no one, besides Allah, who can delay it or bring it forward. This one is about time. The question is no longer who can reveal the Day or who can remove it, but who can shift it, and the answer is the same. 34:30 says as much to those who asked when the promise would come: theirs is the appointment of a Day they cannot put back by an hour, nor bring forward. That verse has its own reflection.",
+            "bn": "কুরতুবী যে ব্যাখ্যাটি সবার আগে দেন, কোনো 'বলা হয়' ছাড়াই, সেটি আবার আলাদা: আল্লাহ ছাড়া এমন কেউ নেই যে তাকে পেছাতে বা এগিয়ে আনতে পারে। এখানে কথা সময় নিয়ে। কে দিনটি প্রকাশ করবে বা কে সরাবে, প্রশ্ন তা নয়। প্রশ্ন হলো কে তাকে নড়াতে পারে, আর উত্তর একই। প্রতিশ্রুতি কবে আসবে, এ কথা যারা জিজ্ঞেস করেছিল, ৩৪:৩০ তাদের একই কথা বলে: তাদের জন্য আছে এক নির্ধারিত দিন, যা তারা এক মুহূর্তও পেছাতে পারবে না, এগিয়েও আনতে পারবে না। সেই আয়াতের আলোচনা আলাদা।"
+          },
+          {
+            "en": "Under 56:2, a verse built much like this one, Ibn Kathir gathers others that share the thought. When Allah wills the Event to be, he says, nothing diverts it and no one averts it. He cites 42:47, which calls people to respond to their Lord before a Day comes from Allah that has no turning back, and 70:1 and 70:2, on a punishment with none to avert it. He brings these there, not under 53:58.",
+            "bn": "৫৬:২ আয়াতের গড়ন অনেকটা এ আয়াতের মতোই। সেখানে ইবন কাসীর একই ভাবের আরও কয়েকটি আয়াত একত্র করেন। তিনি বলেন, আল্লাহ যখন সেই ঘটনা ঘটাতে চাইবেন, তখন কিছুই তাকে অন্য দিকে ঘোরাবে না, কেউ তা ঠেকাবে না। তিনি আনেন ৪২:৪৭, যেখানে মানুষকে ডাকা হয়েছে রবের ডাকে সাড়া দিতে, আল্লাহর পক্ষ থেকে এমন দিন আসার আগে যাকে ফেরানো যাবে না। আরও আনেন ৭০:১ ও ৭০:২, এমন শাস্তির কথা যা ঠেকানোর কেউ নেই। আয়াতগুলো তিনি সেখানে এনেছেন, ৫৩:৫৮ আয়াতের নিচে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Kashifah Is Feminine",
+          "bn": "কাশিফার শেষে স্ত্রীবাচক চিহ্ন কেন"
+        },
+        "p": [
+          {
+            "en": "Several of the commentaries pause over the ending: why kashifah, with a feminine ending, and not kashif? At-Tabari answers that it carries the sense of inkishaf, an uncovering. The verse then says that for the Hour there is no uncovering besides Allah's. He shows the pattern elsewhere: in 69:8, do you see of them any baqiyah, where the word means remaining; in 56:2, in the word kadhibah; and in the everyday word 'aqibah. Al-Qurtubi and al-Baghawi record this explanation too, and both add 'afiyah, well-being, as an example.",
+            "bn": "কয়েকটি তাফসীর শব্দটির শেষে এসে থামে: কাশিফ নয়, স্ত্রীবাচক চিহ্নসহ কাশিফা কেন? তাবারীর উত্তর, শব্দটি এখানে ইনকিশাফ অর্থে, মানে আবরণ সরা। তখন আয়াতের কথা দাঁড়ায়: আল্লাহ ছাড়া আর কারও মাধ্যমে কিয়ামতের আবরণ সরা বলে কিছু নেই। তিনি একই গড়ন অন্য জায়গাতেও দেখান। ৬৯:৮ আয়াতে আছে, তুমি কি তাদের কোনো বাকিয়া দেখতে পাও? সেখানে শব্দটির অর্থ টিকে থাকা। ৫৬:২ আয়াতে আছে কাযিবা শব্দটি। আর আছে রোজকার শব্দ আকিবা। কুরতুবী ও বাগাভীও এ ব্যাখ্যা উল্লেখ করেন, আর দুজনেই উদাহরণ হিসেবে যোগ করেন আফিয়া, অর্থাৎ সুস্থতা ও নিরাপত্তা।"
+          },
+          {
+            "en": "Two other answers keep it as a describing word. It may describe a feminine noun left unspoken: a soul that uncovers, say both al-Qurtubi and al-Baghawi, and al-Qurtubi adds a group or a state. Or it may simply mean kashif, someone who uncovers, with the ending added for emphasis, as al-Qurtubi says Arabic does in rawiyah and dahiyah. The answers differ in grammar and meet in result. Whether what is missing is an uncovering, a soul, a group or anyone at all, there is none besides Allah.",
+            "bn": "আরও দুটি উত্তরে শব্দটি গুণবাচকই থাকে। হতে পারে, তা এমন এক স্ত্রীবাচক শব্দের গুণ, যা মুখে বলা হয়নি: আবরণ সরানোর মতো কোনো প্রাণ। এ কথা কুরতুবী ও বাগাভী দুজনেই বলেন, আর কুরতুবী যোগ করেন কোনো দল বা কোনো অবস্থা। আবার হতে পারে, অর্থ কাশিফই, যে আবরণ সরায়, আর শেষের চিহ্নটি এসেছে জোর বোঝাতে। কুরতুবী বলেন, রাবিয়া ও দাহিয়া শব্দেও আরবি এমন করে। ব্যাকরণে উত্তরগুলো আলাদা, ফলাফলে এক। যা নেই বলা হচ্ছে তা আবরণ সরা হোক, কোনো প্রাণ হোক, কোনো দল হোক বা যে কেউ হোক, আল্লাহ ছাড়া তেমন কেউ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hidden From Angel and Prophet",
+          "bn": "ফেরেশতা ও নবীর কাছেও অজানা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari attaches a reason to his reading. No one but Allah uncovers the Hour, because He has not made it known to any angel brought near, nor to any prophet sent. Under 7:187 Ibn Kathir relays nearly the same words from as-Suddi. The point is about what belongs to Allah, and it takes nothing from those He honoured. The reflection on 7:187 says more about this.",
+            "bn": "তাবারী তাঁর পাঠের সঙ্গে একটি কারণ জুড়ে দেন। আল্লাহ ছাড়া কেউ কিয়ামতের আবরণ সরায় না, কারণ তিনি এর খবর কোনো নৈকট্যপ্রাপ্ত ফেরেশতাকে জানাননি, কোনো প্রেরিত নবীকেও না। ৭:১৮৭ আয়াতের তাফসীরে ইবন কাসীর সুদ্দী থেকে প্রায় একই কথা আনেন। কথাটি আল্লাহর একক অধিকার নিয়ে। তিনি যাঁদের সম্মান দিয়েছেন, তাঁদের মর্যাদা এতে কমে না। ৭:১৮৭ আয়াতের আলোচনায় এ নিয়ে আরও কথা আছে।"
+          },
+          {
+            "en": "The reason also suits the place where the verse stands. Two verses earlier, 53:56 spoke of a warner like the warners of old. The warning is that the Day is near, and at once the text adds that the Day is in no hand but Allah's. A warner is sent to warn, not to hold the date. A claim to have worked out its year finds no support in this verse.",
+            "bn": "আয়াতটি যেখানে আছে, কারণটি সেখানেও মানায়। দুই আয়াত আগে ৫৩:৫৬ বলেছিল আগের সতর্ককারীদের মতো এক সতর্ককারীর কথা। সতর্কবার্তা হলো, দিনটি কাছে। তার পরপরই কুরআন জানিয়ে দেয়, দিনটি আল্লাহ ছাড়া কারও হাতে নেই। সতর্ককারী আসেন সতর্ক করতে, তারিখ হাতে নিয়ে নয়। কোন বছরে কিয়ামত হবে তা হিসাব করে বের করার দাবি এ আয়াতে কোনো সমর্থন পায় না।"
+          },
+          {
+            "en": "As for narrations, none of the commentaries read here gives an occasion for this verse or attaches a sound hadith to its wording. Ibn Kathir's Arabic entry on it does carry the hadith of the warner who ran unclothed, but he brings it to explain the warner, and it is told in the reflection on 53:56. He also relays from Imam Ahmad reports about sins that people think small and about the nearness of the Hour. They do not explain the word kashifah, and they are only mentioned here.",
+            "bn": "বর্ণনার কথায় আসি। এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াত নাযিলের কোনো বিশেষ উপলক্ষ জানায় না, এর শব্দের ব্যাখ্যায় কোনো সহীহ হাদীসও আনে না। ইবন কাসীরের আরবি তাফসীরে এ আয়াতের নিচে বস্ত্রহীন অবস্থায় ছুটে আসা সতর্ককারীর হাদীসটি আছে। তবে তিনি সেটি এনেছেন সতর্ককারী শব্দটি বোঝাতে, আর তা বলা হয়েছে ৫৩:৫৬ আয়াতের আলোচনায়। ইমাম আহমাদ থেকেও তিনি কিছু বর্ণনা আনেন, মানুষ যেসব গুনাহকে ছোট ভাবে তা নিয়ে, আর কিয়ামতের নৈকট্য নিয়ে। সেগুলো কাশিফা শব্দের ব্যাখ্যা নয়, তাই এখানে শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Word at a Sickbed",
+          "bn": "রোগীর শিয়রে একই শব্দ"
+        },
+        "p": [
+          {
+            "en": "The Qur'an uses this word for nearer troubles as well. 6:17 says that if Allah touches you with harm, fa-la kashifa lahu illa Huwa, there is no remover of it but He. At-Tabari explains the harm as hardship and narrowness in this life; al-Qurtubi names poverty and illness, and says none lifts it or turns it away but Allah. In 39:38 the Prophet ﷺ is told to ask about those called upon besides Allah: could they remove a harm He willed? At-Tabari says the answer is left out because the listener already knows it.",
+            "bn": "আরও কাছের বিপদের বেলায়ও কুরআন এই শব্দটি ব্যবহার করে। ৬:১৭ বলে, আল্লাহ যদি তোমাকে কোনো কষ্ট দেন, ফালা কাশিফা লাহু ইল্লা হুওয়া, তিনি ছাড়া তা সরানোর কেউ নেই। তাবারীর ব্যাখ্যায় সেই কষ্ট হলো দুনিয়ার জীবনের কঠিন অবস্থা ও অভাব। কুরতুবী নাম নেন দারিদ্র্য ও অসুখের, আর বলেন আল্লাহ ছাড়া কেউ তা তুলে নেয় না, ফিরিয়েও দেয় না। ৩৯:৩৮ আয়াতে নবী ﷺ-কে বলা হয়েছে জিজ্ঞেস করতে: আল্লাহ ছাড়া যাদের ডাকা হয়, আল্লাহ কোনো কষ্ট দিতে চাইলে তারা কি তা সরাতে পারবে? তাবারী বলেন, উত্তরটি বলা হয়নি, কারণ শ্রোতা তা জানেই।"
+          },
+          {
+            "en": "The same phrase is found in a prayer for the sick. This is a general narration, which none of these commentaries attaches to 53:58. Al-Bukhari records from 'A'isha (RA) that Allah's Messenger ﷺ used to treat with a ruqya, saying: \"O the Lord of the people! Remove the trouble The cure is in Your Hands, and there is none except You who can remove it (the disease).\" (Sahih al-Bukhari 5744). The words in brackets are the translator's. In Arabic the last clause is la kashifa lahu illa Anta.",
+            "bn": "রোগীর জন্য এক দোয়াতেও একই কথা পাওয়া যায়। এটি একটি সাধারণ বর্ণনা, এই তাফসীরগুলোর কোনোটি একে ৫৩:৫৮ আয়াতের সঙ্গে যুক্ত করেনি। বুখারী আয়েশা (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ রুকইয়া করতেন এই বলে: \"কষ্ট মুছে দিন, হে মানুষের রব! আরোগ্য আপনারই হাতে। আপনি ছাড়া তা সরানোর কেউ নেই।\" (আমাদের অনুবাদ) (সহীহ বুখারী ৫৭৪৪)। আরবিতে শেষ বাক্যটি হলো লা কাশিফা লাহু ইল্লা আনতা।"
+          },
+          {
+            "en": "Set side by side, a sickbed and the Last Day come under one sentence. Whoever says these words over a fever is rehearsing, in a small matter, what 53:58 says about the greatest one. Nothing in the prayer tells the sick to refuse treatment. It says where the cure is held, and a person can say it with the medicine already in hand. What it changes is where the heart leans while the hand does its work.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, রোগীর বিছানা আর শেষ দিন একই কথার অধীনে। জ্বরের সময় যে এই শব্দগুলো বলে, সে ছোট এক ব্যাপারে সেই কথাটিরই চর্চা করছে, যা ৫৩:৫৮ বলে সবচেয়ে বড় ব্যাপারটি নিয়ে। দোয়াটির কোথাও রোগীকে চিকিৎসা ছেড়ে দিতে বলা হয়নি। আরোগ্য কার হাতে, শুধু সেটাই বলা হয়েছে। ওষুধ হাতে নিয়েও এ দোয়া পড়া যায়। হাত যখন তার কাজ করে, মন তখন কার উপর ভর দেয়, বদলটা সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Door the Sentence Leaves",
+          "bn": "বাক্যটি যে দরজা খোলা রাখে"
+        },
+        "p": [
+          {
+            "en": "One of the views al-Qurtubi records says who is being ruled out. When the Resurrection takes place, none of their gods will uncover it, and none will rescue them but Allah. The surah has already named what the idolaters of its time worshipped, in 53:19 and 53:20. On this view the verse describes how powerless every such object of worship will be on that Day. It licenses nothing against any living person or community, and it does not tell us which of the people around us will be saved or lost.",
+            "bn": "কুরতুবীর উল্লেখ করা একটি মত বলে দেয়, এখানে কাদের কথা নাকচ হচ্ছে। কিয়ামত যখন কায়েম হবে, তাদের উপাস্যদের কেউ তা সরাবে না, আর আল্লাহ ছাড়া কেউ তাদের উদ্ধার করবে না। সেকালের মূর্তিপূজারিরা কাদের পূজা করত, সূরাটি আগেই ৫৩:১৯ ও ৫৩:২০ আয়াতে তাদের নাম নিয়েছে। এই মতে আয়াতটি বলছে, সেই দিন এমন সব উপাস্য কতটা অক্ষম হবে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আমাদের চারপাশের কে মুক্তি পাবে আর কে পাবে না, তাও জানায় না।"
+          },
+          {
+            "en": "Yet the sentence is not a flat no. Min duni llah, besides Allah, stands in the middle of it, and the view just quoted keeps it in sight: none will rescue them but Allah. Had the verse said only that there is no remover, it would have closed every door. As it stands, it closes all but one. The One who alone can bring that Day is also the One to ask for safety in it. 27:62 speaks of Him lifting harm from the desperate who call on Him, and it has its own reflection.",
+            "bn": "তবু বাক্যটি নিরেট 'না' নয়। মাঝখানে আছে মিন দূনিল্লাহ, আল্লাহ ছাড়া। একটু আগে যে মতটি এল, তাতেও কথাটি রয়ে গেছে: আল্লাহ ছাড়া কেউ তাদের উদ্ধার করবে না। আয়াত যদি শুধু বলত সরানোর কেউ নেই, তাহলে সব দরজাই বন্ধ হয়ে যেত। এখন একটি ছাড়া সব বন্ধ। যিনি একাই সেই দিন আনতে পারেন, সেই দিনের নিরাপত্তাও চাইতে হবে তাঁরই কাছে। নিরুপায় মানুষ ডাকলে তিনি যে কষ্ট সরিয়ে দেন, সে কথা আছে ২৭:৬২ আয়াতে, আর তার আলোচনা আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom I Call First",
+          "bn": "আমি আগে কাকে ডাকি"
+        },
+        "p": [
+          {
+            "en": "What can a reader do with a Day that no creature can disclose, delay or lift? As-Sa'di, on 34:30, gives the practical half: beware of that Day, and make ready for it. The other half is trust, and it can be tested on small things. When a worry comes down on me, whom do I call first? The verse does not ask me to despise people's help. It asks me not to mistake the helper for Him who lifts the trouble. If I can say la kashifa lahu illa Anta in an ordinary illness and mean it, I am learning to say it for the Day itself.",
+            "bn": "যে দিন কোনো সৃষ্টি প্রকাশ করতে, পেছাতে বা সরাতে পারে না, তাকে নিয়ে পাঠক কী করবেন? কাজের দিকটি ৩৪:৩০ আয়াতে সা'দী বলে দেন: সেই দিন থেকে সাবধান হও, তার জন্য প্রস্তুতি নাও। বাকি দিকটি ভরসার, আর তা ছোট ছোট ব্যাপারেই পরখ করা যায়। দুশ্চিন্তা নেমে এলে আমি আগে কাকে ডাকি? আয়াতটি মানুষের সাহায্যকে তুচ্ছ করতে বলে না। শুধু বলে, যে সাহায্য করে তাকে যেন আমি কষ্ট সরানোর মালিক ভেবে না বসি। সাধারণ অসুখে যদি মন থেকে বলতে পারি লা কাশিফা লাহু ইল্লা আনতা, তাহলে সেই দিনটির জন্যও কথাটি বলতে শিখছি।"
+          }
+        ]
+      }
+    ]
+  },
   "53:59": {
     "sections": [
       {
