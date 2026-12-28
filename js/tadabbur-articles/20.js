@@ -1215,6 +1215,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Hour, Announced at Tuwa",
+          "bn": "তুওয়ায় কিয়ামতের ঘোষণা"
+        },
+        "p": [
+          {
+            "en": "Inna s-sa'ata atiyatun akadu ukhfiha li-tujza kullu nafsin bima tas'a: the Hour is coming, I almost keep it hidden, so that every soul is repaid for what it strives for. Musa (AS) hears these ten Arabic words beside the fire. The command to worship Allah and establish the prayer has just been given, and 20:14 has its own reflection. The warning that comes next, about those who would turn him away from the Hour, is told at 20:16.",
+            "bn": "ইন্নাস সাআতা আতিয়াতুন আকাদু উখফীহা লিতুজযা কুল্লু নাফসিম বিমা তাসআ: কিয়ামত আসছেই, আমি তা প্রায় গোপনই রাখি, যেন প্রত্যেকে নিজের চেষ্টার প্রতিদান পায়। আরবিতে দশটি শব্দ, মূসা (আঃ) তা শুনছেন আগুনের পাশে দাঁড়িয়ে। একটু আগেই এসেছে আল্লাহর ইবাদত ও নামায কায়েমের হুকুম। তার আলোচনা ২০:১৪ আয়াতের পাতায়। এরপর আসবে এক সতর্কবাণী, কিয়ামত থেকে যারা তাঁকে ফেরাতে চাইবে তাদের নিয়ে। সে আলোচনা ২০:১৬ আয়াতে।"
+          },
+          {
+            "en": "At-Tabari says which Hour this is: when Allah raises all creatures from their graves to stand at the Resurrection. Ibn Kathir explains atiyah, coming, as something that will stand without fail and must come to be, and as-Sa'di and the Muyassar likewise say that it has to happen. About the event, then, the verse leaves no doubt. The difficulty lies in the two words that follow, akadu ukhfiha.",
+            "bn": "এ কোন সময়ের কথা? তাবারী বলেন, যে সময়ে আল্লাহ সব সৃষ্টিকে কবর থেকে তুলবেন কিয়ামতের ময়দানে দাঁড়ানোর জন্য। 'আতিয়াহ', অর্থাৎ আসছে, শব্দটি ইবন কাসীর বোঝান এভাবে: তা কায়েম হবেই, না হয়ে উপায় নেই। সা'দী আর মুয়াসসারের কথাও তা-ই, এ ঘটবেই। ঘটনাটা নিয়ে তাই আয়াতে কোনো সংশয় নেই। কঠিন জায়গাটা পরের দুটি শব্দে, 'আকাদু উখফীহা'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Phrase They Found Difficult",
+          "bn": "যে কথাটুকু তাঁদের ভাবিয়েছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens by calling this a mushkil verse, hard to settle in meaning. He reports how the linguists explain the verb behind akadu: I came near to doing a thing, and did not do it. Ukhfiha is usually understood as I hide it. What, then, does it mean for Allah to say that He almost hides the Hour, when He has announced its coming and told no one its time? The commentators give several answers. This page sets them out with the people who held them, and does not choose between them.",
+            "bn": "কুরতুবী শুরুতেই আয়াতটিকে বলেন 'মুশকিল', মানে যার অর্থ ঠিক করা সহজ নয়। 'আকাদু' যে ক্রিয়া থেকে, তার ব্যাখ্যা তিনি ভাষাবিদদের কাছ থেকে আনেন: কাজটার কাছাকাছি গিয়েছি, কিন্তু করিনি। আর 'উখফীহা' বলতে সাধারণত বোঝায়, আমি তা গোপন করি। কিয়ামত যে আসছে তা আল্লাহ জানিয়ে দিয়েছেন, কবে আসবে তা কাউকে জানাননি। তাহলে তিনি তা 'প্রায় গোপন রাখেন', এ কথার মানে কী? তাফসীরকারেরা কয়েকটি জবাব দিয়েছেন। কোন জবাব কার, এখানে সেটাই তুলে ধরা হলো। কোনোটিকে বেছে নেওয়া হয়নি।"
+          },
+          {
+            "en": "At-Tabari says that all the reciters of the cities of Islam read ukhfiha with the vowel u at its start, and every view below is given as an explanation of that recitation. The plainest of them al-Qurtubi records without a name: I almost hide it means I come near to doing so. Such wording, he says, leaves open whether the thing was done; that Allah did hide the Hour is known from other evidence.",
+            "bn": "তাবারী বলেন, মুসলিম জনপদগুলোর সব কারী 'উখফীহা' শব্দটি শুরুতে পেশ দিয়ে পড়েন। নিচের প্রতিটি মত এই পাঠেরই ব্যাখ্যা হিসেবে দেওয়া। সবচেয়ে সোজা মতটি কুরতুবী কারও নাম না নিয়ে উল্লেখ করেন: 'প্রায় গোপন রাখি' মানে গোপন রাখার কাছাকাছি যাই। তিনি ধরিয়ে দেন, শুধু এটুকু কথা থেকে বোঝা যায় না কাজটা শেষ পর্যন্ত হয়েছে কি না। আল্লাহ যে কিয়ামতের সময় সত্যিই গোপন রেখেছেন, এ মতে তা জানা যায় অন্য দলিল থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Almost, Even From Myself",
+          "bn": "যেন নিজের কাছ থেকেও আড়াল"
+        },
+        "p": [
+          {
+            "en": "The best-known view reads: I almost hide it even from Myself. This is an Arab way of saying that a thing is kept as secret as can be; nothing is hidden from Allah. At-Tabari reports the view with chains from Ibn 'Abbas (RA), Sa'id ibn Jubayr, Mujahid and Abu Salih, and says that most of the people of knowledge explained the verse this way. Ibn Kathir adds the name of Yahya ibn Rafi'. Al-Baghawi too ascribes it to most commentators, and the Muyassar and as-Sa'di adopt it.",
+            "bn": "সবচেয়ে পরিচিত মতে অর্থ দাঁড়ায়: আমি তা যেন নিজের কাছ থেকেও গোপন রাখি। এ হলো আরবদের কথার একটা ধরন, যাতে বোঝায় বিষয়টা একেবারে কঠোরভাবে গোপন রাখা হয়েছে। আল্লাহর কাছে কিছুই গোপন নয়। তাবারী সনদসহ এ ব্যাখ্যা এনেছেন ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর, মুজাহিদ ও আবু সালিহ থেকে। তাঁর ভাষায়, অধিকাংশ আলেমের ব্যাখ্যা এটাই। ইবন কাসীর আরেকটি নাম যোগ করেন, ইয়াহইয়া ইবন রাফি। বাগাভীও একে অধিকাংশ তাফসীরকারের মত বলেন। মুয়াসসার ও সা'দী এ অর্থই নিয়েছেন।"
+          },
+          {
+            "en": "Those who explain this view also guard it from a wrong meaning. Al-Baghawi writes that when Arabs kept a matter strictly secret they would say, I hid your secret from myself, meaning that they hid it as completely as they could. Nothing, he adds, is hidden from Allah. At-Tabari raises the objection himself: how could anyone hide from himself what he knows? His answer is that the Qur'an speaks to the Arabs in the way they spoke. Al-Qurtubi gives the same explanation from Qutrub and others.",
+            "bn": "এ কথার যেন ভুল অর্থ না হয়, ব্যাখ্যাকারেরা নিজেরাই তা দেখেছেন। বাগাভী লেখেন, আরবরা কোনো বিষয় খুব কড়াভাবে গোপন রাখলে বলত: তোমার গোপন কথা আমি নিজের কাছ থেকেও লুকিয়েছি। মানে, যতটা পারা যায় ততটাই গোপন রেখেছি। তিনি যোগ করেন, আল্লাহর কাছে কিছুই গোপন নয়। তাবারী আপত্তিটা নিজেই তোলেন: যা নিজের জানা, তা কেউ নিজের কাছ থেকে লুকাবে কীভাবে? তাঁর জবাব, কুরআন আরবদের সঙ্গে কথা বলেছে তাদেরই কথার ধরনে। কুতরুব ও অন্যদের কাছ থেকে কুরতুবীও এ ব্যাখ্যা আনেন।"
+          },
+          {
+            "en": "This view is at-Tabari's own preference, and he gives his reasons. It came down from the Companions and Successors, whose widely reported views he does not allow himself to leave. In Arabic, ikhfa' is known to mean covering. And Allah's words, he holds, are to be taken in the sense most usual among those they addressed. Not everyone agreed. Al-Qurtubi quotes az-Zamakhshari's objection that nothing in the sentence points to the missing words from Myself, and that an omission with nothing pointing to it is to be set aside.",
+            "bn": "তাবারীর নিজের পছন্দও এ মতটিই, আর কারণগুলো তিনি বলে দেন। সাহাবী ও তাবেয়ীদের কাছ থেকে এ ব্যাখ্যাই এসেছে, আর তাঁদের থেকে যা ব্যাপকভাবে বর্ণিত, তার বাইরে যাওয়া তিনি নিজের জন্য বৈধ মনে করেন না। আরবিতে 'ইখফা' শব্দের পরিচিত অর্থ ঢেকে রাখা। আর আল্লাহর কালাম নিতে হবে সেই অর্থে, যা শ্রোতাদের কাছে সবচেয়ে প্রচলিত। তবে সবাই একমত হননি। কুরতুবী যামাখশারীর আপত্তি উদ্ধৃত করেন: 'নিজের কাছ থেকে' কথাটা যে এখানে উহ্য, বাক্যে তার কোনো ইঙ্গিত নেই, আর ইঙ্গিত ছাড়া উহ্য ধরা কথা গ্রহণযোগ্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wish, Emphasis, or a Pause",
+          "bn": "ইচ্ছা, জোর, নাকি একটু থামা"
+        },
+        "p": [
+          {
+            "en": "Another view takes akadu as I wish: the Hour is coming, and I wish to hide it. Al-Baghawi gives this from al-Akhfash. At-Tabari reports it from some who argued from the language, without naming them. Al-Qurtubi mentions it under the words it is said. Ma'arif al-Qur'an explains the phrase in similar words: Allah wishes to keep what concerns that Day hidden from all created things, prophets and angels included.",
+            "bn": "আরেক মতে 'আকাদু' মানে আমি চাই: কিয়ামত আসছে, আর আমি তা গোপন রাখতে চাই। বাগাভী এ ব্যাখ্যা আনেন আখফাশের কাছ থেকে। তাবারী আনেন এমন কয়েকজনের কথা হিসেবে, যাঁরা ভাষার ব্যবহার থেকে যুক্তি দিয়েছেন। তাঁদের নাম বলেননি। কুরতুবী মতটি আনেন 'বলা হয়' বলে। মাআরিফুল কুরআনের কথাও কাছাকাছি: আল্লাহ সেই দিনের বিষয়টি সব সৃষ্টির কাছ থেকে গোপন রাখতে চান, নবী ও ফেরেশতারাও এর মধ্যে আছেন।"
+          },
+          {
+            "en": "A further view takes akadu as a word added for emphasis, so that the sense is simply: the Hour is coming, I hide it. Al-Baghawi mentions this first, naming no one. Al-Qurtubi relays it through Abu Hatim from al-Akhfash, so the two commentators hand down different explanations from the same linguist. He also cites a report from Sa'id ibn Jubayr, He has hidden it, and says that it rests on this view.",
+            "bn": "আবার কেউ বলেন, 'আকাদু' এসেছে কথায় জোর দিতে। তখন অর্থ সোজা: কিয়ামত আসছে, আমি তা গোপন রাখি। বাগাভী এ মতটিই সবার আগে আনেন, কারও নাম ছাড়া। কুরতুবী আনেন আবু হাতিমের সূত্রে আখফাশ থেকে। অর্থাৎ একই ভাষাবিদের নামে দুই তাফসীরে দুই রকম ব্যাখ্যা এসেছে। সাঈদ ইবন জুবাইরের একটি বর্ণনাও কুরতুবী উল্লেখ করেন, 'তিনি তা গোপন রেখেছেন', আর বলেন, কথাটা এ মতের উপরই দাঁড়ায়।"
+          },
+          {
+            "en": "Others hear a pause. The sentence stops at akadu with something left unsaid: the Hour is coming, I almost bring it. Then a new one begins: I hide it, so that every soul is repaid. At-Tabari reports this from people he does not name. Al-Qurtubi gives it from Abu Bakr al-Anbari and says that an-Nahhas chose it. Both commentators also record, again without a name, a milder way to hear from Myself: from My side, meaning that the hiding is Allah's doing and no one else's.",
+            "bn": "কেউ কেউ মাঝখানে একটু থামেন। 'আকাদু' পর্যন্ত এসে বাক্য শেষ, কিছু কথা উহ্য: কিয়ামত আসছে, আমি তা প্রায় এনেই ফেলি। তারপর নতুন বাক্য: আমি তা গোপন রাখি, যেন প্রত্যেকে প্রতিদান পায়। তাবারী এ মত আনেন কয়েকজনের কাছ থেকে, নাম না বলে। কুরতুবী আনেন আবু বকর আনবারীর কাছ থেকে, আর জানান, নাহহাস এটিই বেছে নিয়েছেন। 'নিজের কাছ থেকে' কথাটার একটা সহজ অর্থও দুই তাফসীরকার নাম ছাড়া উল্লেখ করেন: আমার দিক থেকে। মানে গোপন রাখার কাজটা আল্লাহরই, অন্য কারও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Brought Out Into View",
+          "bn": "নাকি প্রকাশ করার কথা"
+        },
+        "p": [
+          {
+            "en": "The last view turns the verb round: I almost bring it out into view. At-Tabari gives it from others, unnamed, who said that the Arabs sometimes use the verbs of hiding for showing. Al-Qurtubi ascribes it to some linguists, who count akhfa among the words with two opposite senses, and names Abu 'Ubayda, who relied on a line of verse. An-Nahhas, he adds, saw 'Ali ibn Sulayman turn to this view when the phrase seemed difficult to him. Abu 'Ali reached a similar sense by another road: I take away its covering, and what loses its cover appears.",
+            "bn": "শেষ মতটি ক্রিয়ার অর্থ উল্টে দেয়: আমি তা প্রায় প্রকাশই করে দিই। তাবারী এ মত আনেন নাম না নিয়ে, কয়েকজনের কথা হিসেবে। তাঁরা বলেন, আরবরা গোপন করার শব্দ কখনো প্রকাশ করার অর্থেও বলে। কুরতুবী একে বলেন কিছু ভাষাবিদের মত। তাঁদের হিসাবে 'আখফা' সেসব শব্দের একটি, যার দুই বিপরীত অর্থ আছে। তিনি আবু উবাইদার নাম নেন, যাঁর দলিল কবিতার এক পঙ্‌ক্তি। নাহহাসের বরাতে তিনি আরও জানান, কথাটা কঠিন ঠেকায় আলী ইবন সুলাইমানও এ মতের দিকে গিয়েছিলেন। আবু আলী কাছাকাছি অর্থে পৌঁছান অন্য পথে: আমি তার ঢাকনা সরিয়ে দিই, আর ঢাকনা সরলে জিনিসটা দেখা যায়।"
+          },
+          {
+            "en": "Two answers are recorded. At-Tabari says that the line of poetry had also reached him, from al-Farra', with a different vowel, which he judges more correct and which takes away the proof. An-Nahhas, in al-Qurtubi, grants that the verb has been reported in the sense of showing, but says this is not well known and is not the meaning here. At-Tabari himself judges the wish, the pause and this view alike to be mistaken, because they take Allah's words away from their usual sense.",
+            "bn": "এ মতের দুটি জবাব পাওয়া যায়। তাবারী বলেন, কবিতার পঙ্‌ক্তিটি ফাররার সূত্রে তাঁর কাছে ভিন্ন স্বরচিহ্নেও পৌঁছেছে। তাঁর বিচারে সেটাই বেশি সঠিক, আর তাতে দলিলটি আর টেকে না। কুরতুবীর উদ্ধৃতিতে নাহহাস মানেন যে ক্রিয়াটি প্রকাশ করার অর্থে বর্ণিত হয়েছে, তবে বলেন, এ অর্থ তেমন পরিচিত নয়, আর এখানে সে অর্থ নয়। তাবারীর নিজের বিচারে 'চাই' অর্থ, মাঝখানে থামা আর এই মত, তিনটিই ভুল, কারণ এতে আল্লাহর কালাম তার প্রচলিত অর্থ থেকে সরে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Told, Even to Musa",
+          "bn": "মূসাকেও সময়টা বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "However the phrase is read, none of these commentators finds a time in it. Ibn 'Abbas (RA), through 'Ali ibn Abi Talha, explains: I let no one know of it but Me. Another report from him, in at-Tabari, says: it will come to you only suddenly. Qatada and as-Sa'di say here what the reflection on 7:187 tells more fully, that no angel brought near and no prophet sent knows it. Ibn Kathir sets 27:65 beside the verse: none in the heavens or the earth knows the unseen but Allah.",
+            "bn": "কথাটা যেভাবেই পড়া হোক, এই তাফসীরকারদের কেউ এতে কোনো সময় খুঁজে পাননি। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা: আমি ছাড়া আর কাউকে তা জানতে দিই না। তাবারীতে তাঁর আরেক বর্ণনা: তা তোমাদের কাছে আসবে হঠাৎ করেই। কাতাদা ও সা'দী এখানে যা বলেন, ৭:১৮৭ আয়াতের আলোচনায় তা আরও খুলে বলা আছে: নৈকট্যপ্রাপ্ত ফেরেশতা বা প্রেরিত নবী, কেউই তা জানেন না। ইবন কাসীর পাশে রাখেন ২৭:৬৫: আসমান ও জমিনে আল্লাহ ছাড়া কেউ গায়েব জানে না।"
+          },
+          {
+            "en": "Think of who is listening. Musa (AS) is a prophet, and his Lord is speaking to him directly. In this verse he is told that the Hour is coming and what it is for, and he is not told when. This page, too, offers no date, no estimate and no list of signs. The question of when has its own reflections at 7:187, 31:34 and 79:43.",
+            "bn": "শ্রোতা কে, সেটা একবার ভাবুন। মূসা (আঃ) একজন নবী, আর তাঁর রব তাঁর সঙ্গে সরাসরি কথা বলছেন। এ আয়াতে তিনি জানলেন কিয়ামত আসছে, জানলেন কেন আসছে, কিন্তু কবে, তা তাঁকে বলা হলো না। এ পাতাতেও তাই কোনো তারিখ নেই, কোনো অনুমান নেই, আলামতের কোনো তালিকাও নেই। 'কবে' প্রশ্নটির আলোচনা আছে ৭:১৮৭, ৩১:৩৪ ও ৭৯:৪৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Not Knowing Is For",
+          "bn": "না জানার মধ্যে যে উপকার"
+        },
+        "p": [
+          {
+            "en": "Why keep the time back? Al-Baghawi answers that hiding it is meant to bring awe and fear: when people do not know when the Hour will stand, they are on guard against it at every moment. Al-Qurtubi names the same benefit. He also passes on a fuller reason with the view an-Nahhas chose. Allah has hidden the Hour that is the Resurrection, and also the hour in which a person dies, so that he goes on working while the matter is unclear to him and does not put off repentance.",
+            "bn": "সময়টা গোপন রাখা হলো কেন? বাগাভী বলেন, উদ্দেশ্য মনে ভয় ও গুরুত্ব জাগানো। কিয়ামত কখন কায়েম হবে জানা না থাকলে মানুষ সব সময়ই সতর্ক থাকে। কুরতুবীও এ উপকারের কথাই বলেন। নাহহাসের বেছে নেওয়া মতের সঙ্গে তিনি আরও খোলাসা একটা কারণ আনেন। আল্লাহ দুটি সময়ই গোপন রেখেছেন, কিয়ামতের সময় আর মানুষের নিজের মৃত্যুর সময়। বিষয়টা অস্পষ্ট থাকে বলে সে আমল করে যায়, তওবা পিছিয়ে দেয় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says something close to this. If the closing words are tied to I almost hide it, then the time of death and of that Day is kept back so that people carry on with their efforts, and do not slacken in the belief that both are still far away. It hears a further hint in akadu itself. The coming of the Day was disclosed only to move people to good deeds; otherwise even this would have been concealed.",
+            "bn": "মাআরিফুল কুরআনের কথা এর কাছাকাছি। শেষের কথাগুলোকে যদি 'প্রায় গোপন রাখি'-র সঙ্গে জোড়া হয়, তাহলে মৃত্যু আর সেই দিনের সময় না জানানোর উদ্দেশ্য হলো, মানুষ যেন চেষ্টা চালিয়ে যায়। দুটোই এখনো অনেক দূরে, এ কথা ভেবে যেন ঢিলে না দেয়। 'আকাদু' শব্দেও এ তাফসীর একটা সূক্ষ্ম ইশারা দেখে। কিয়ামত যে আসবে, সেটা জানানো হয়েছে কেবল মানুষকে নেক আমলে উদ্বুদ্ধ করতে, নইলে এটুকুও গোপন থাকত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Soul, for Its Striving",
+          "bn": "যার যেমন চেষ্টা, তার তেমন প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "Li-tujza gives a purpose, but the purpose of what? At-Tabari joins it to the coming: the Hour is coming so that every soul may be repaid. As-Sa'di agrees, calling this the wisdom in its coming, and the Hour the door to the abode of recompense. Al-Qurtubi says that on the view with the pause the words attach to I hide it. He also mentions, without names, that they go with coming, or that they go back to establish the prayer in 20:14.",
+            "bn": "'লিতুজযা', যেন প্রতিদান দেওয়া হয়। এ উদ্দেশ্য কোন কাজের? তাবারী একে জোড়েন আসার সঙ্গে: কিয়ামত আসছে, যেন প্রত্যেকে প্রতিদান পায়। সা'দীও একমত। তাঁর ভাষায় কিয়ামত আসার হিকমত এটাই, আর কিয়ামত হলো প্রতিদানের ঘরে ঢোকার দরজা। কুরতুবী বলেন, মাঝখানে থেমে পড়ার মতটি নিলে কথাটা জোড়ে 'আমি গোপন রাখি'-র সঙ্গে। নাম ছাড়া আরও দুটি মত তিনি আনেন: এটি 'আসছে'-র সঙ্গে যুক্ত, কিংবা ২০:১৪ আয়াতের নামায কায়েমের হুকুমের সঙ্গে।"
+          },
+          {
+            "en": "What is repaid? At-Tabari explains: every soul that its Lord tested with worship in this world is repaid for what it does of good and evil, obedience and disobedience. Ibn Kathir cites 99:7 and 99:8, where an atom's weight of good or of evil is seen, and 52:16, you are repaid only for what you used to do. As-Sa'di cites 53:31, where those who did evil are repaid for what they did, and those who did good with the best.",
+            "bn": "কীসের প্রতিদান? তাবারী বলেন, দুনিয়ায় রব যাকে ইবাদতের পরীক্ষায় ফেলেছেন, এমন প্রত্যেকে তার আমলের প্রতিদান পাবে, ভালো হোক বা মন্দ, আনুগত্য হোক বা নাফরমানি। ইবন কাসীর আনেন ৯৯:৭ ও ৯৯:৮, যেখানে অণু পরিমাণ ভালো বা মন্দও দেখা যাবে। আর আনেন ৫২:১৬: তোমরা যা করতে, কেবল তারই প্রতিদান পাচ্ছ। সা'দী আনেন ৫৩:৩১: যারা মন্দ করেছে তারা তাদের কাজের ফল পাবে, আর যারা ভালো করেছে তারা পাবে সর্বোত্তম প্রতিদান।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains why such a time is needed. This world is not the place of repayment. People do not receive here what their deeds deserve, and even when some reward does come it is a token, not the full return. There must be a time when everyone receives what is due. One remark of this page's own: the verse speaks of what a soul strives for. It does not mention what the soul managed to finish, or what other people noticed. Striving has its own reflection, on 53:39 to 53:42.",
+            "bn": "এমন একটা সময় কেন দরকার, মাআরিফুল কুরআন তা বুঝিয়ে বলে। এ দুনিয়া প্রতিদানের জায়গা নয়। মানুষ এখানে তার আমলের পাওনা পায় না। কিছু যদি পায়ও, সেটা নমুনামাত্র, পুরোটা নয়। তাই এমন এক সময় আসতেই হবে, যখন প্রত্যেকে নিজের প্রাপ্য বুঝে পাবে। এ পাতার নিজের একটা কথা এখানে যোগ করা যায়। আয়াতে আছে মানুষের চেষ্টার কথা। কতটা সে শেষ করতে পেরেছিল, কিংবা লোকে কতটা দেখেছিল, সে কথা নেই। চেষ্টা নিয়ে আলাদা আলোচনা আছে ৫৩:৩৯ থেকে ৫৩:৪২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Announced Before the Errand",
+          "bn": "কাজে পাঠানোর আগেই যে খবর"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here explains this verse by a hadith; al-Qurtubi cites one only as an example of a way of speaking. Nor does the verse hand anyone the accounts of other people. It says that every soul will be repaid, and the repaying is Allah's. It licenses no verdict on any living person or community, and no prediction about when the Hour will come.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই হাদিস দিয়ে এ আয়াতের ব্যাখ্যা করেনি। কুরতুবী একটি হাদিস আনেন, তবে তা শুধু কথা বলার একটা ধরন বোঝাতে। অন্যের হিসাবের খাতাও এ আয়াত কারও হাতে তুলে দেয় না। আয়াত বলছে, প্রত্যেকেই প্রতিদান পাবে, আর প্রতিদান দেওয়ার কাজ আল্লাহর। জীবিত কোনো মানুষ বা সম্প্রদায় সম্পর্কে রায় দেওয়ার অনুমতি এতে নেই। কিয়ামত কবে, তা নিয়ে ভবিষ্যদ্বাণী করারও নেই।"
+          },
+          {
+            "en": "Musa (AS) heard these words before he was sent to Pharaoh in 20:24; why the foundation came before the errand is told at 20:14. Our tasks are smaller, but we have been told the same: the day is certain, and its time is not ours to know. The effort is ours to make. Which good work that nobody has thanked you for could you carry on with, knowing it will be repaid?",
+            "bn": "মূসা (আঃ) এ কথাগুলো শুনলেন ফেরাউনের কাছে পাঠানোর আগে, যে হুকুম আসে ২০:২৪ আয়াতে। কাজের আগে ভিত কেন, সে আলোচনা ২০:১৪ আয়াতের পাতায়। আমাদের কাজ অনেক ছোট, কিন্তু জানা কথাগুলো একই। দিনটা নিশ্চিত, সময়টা আমাদের জানার নয়, চেষ্টাটা আমাদের। কোন ভালো কাজের জন্য কেউ আপনাকে ধন্যবাদ দেয়নি, অথচ প্রতিদান আছে জেনে আপনি তা চালিয়ে যেতে পারেন?"
+          }
+        ]
+      }
+    ]
+  },
   "20:16": {
     "sections": [
       {

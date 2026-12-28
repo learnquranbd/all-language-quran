@@ -70483,6 +70483,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "After the prayer, the surah turns to the hand: pay what is due, and lend the small thing that would come back to you whole.",
     "lessonBn": "নামাযের কথার পর সূরাটি ফেরে হাতের দিকে। যা হক তা আদায় করুন, আর যে ছোট জিনিস অক্ষতই ফিরে আসবে, তা ধার দিন।"
+  },
+  "20:15": {
+    "reflectionEn": "Beside the fire at Tuwa, Musa (peace be upon him) is told that the Hour is coming. He is told what it is for: every soul will be repaid for what it strives for. He is not told when. A prophet, spoken to directly by his Lord, is left with the same gap in his knowledge that I have. I may have wanted that gap filled, as if a date would make me ready. More likely it would make me wait. What I do have is enough to work with. The day is certain, its time is hidden, and striving counts, even the part nobody saw. So the useful question is about today. If the end of my own life is hidden too, what am I still putting off?",
+    "reflectionBn": "তুওয়ায় আগুনের পাশে মূসা (আঃ)-কে জানানো হলো, কিয়ামত আসছে। কেন আসছে, তাও বলা হলো: প্রত্যেকে যেন নিজের চেষ্টার প্রতিদান পায়। শুধু কবে, সেটা বলা হলো না। রব যাঁর সঙ্গে সরাসরি কথা বলছেন, সেই নবীরও এ কথাটা অজানা রয়ে গেল, যেমন আমার অজানা। হয়তো কখনো ভেবেছি, তারিখটা জানলে তৈরি হয়ে যেতাম। আসলে জানলে সম্ভবত বসে বসে অপেক্ষাই করতাম। যতটুকু জানি, কাজ শুরু করতে ততটুকুই যথেষ্ট। দিনটা নিশ্চিত, সময়টা গোপন, আর চেষ্টার হিসাব থাকে, কেউ না দেখলেও। তাই কাজের প্রশ্নটা আজকের দিন নিয়ে। আমার নিজের জীবনের শেষটাও তো আমার অজানা। তাহলে এখনো কোন কাজটা ফেলে রেখেছি?",
+    "pointsEn": [
+      "What am I putting off because I quietly assume there is plenty of time left?",
+      "If I knew the exact date of my death, would I change today, or only plan to change later?",
+      "Which effort of mine has gone unnoticed, and does it help me to know that Allah repays it?",
+      "Am I at ease saying I do not know about what Allah has kept hidden, or do I go looking for someone who claims to know?",
+      "Looking at this past week, what was I really striving for?"
+    ],
+    "pointsBn": [
+      "হাতে অনেক সময় আছে, মনে মনে এটা ধরে নিয়ে আমি কোন কাজটা পিছিয়ে দিচ্ছি?",
+      "মৃত্যুর তারিখটা জানা থাকলে আমি কি আজই বদলাতাম, নাকি পরে বদলানোর পরিকল্পনা করতাম?",
+      "আমার কোন পরিশ্রমটা কারও চোখে পড়েনি? আল্লাহ তার প্রতিদান দেবেন, এ কথা জেনে কি মনটা হালকা হয়?",
+      "আল্লাহ যা গোপন রেখেছেন, সে বিষয়ে 'জানি না' বলতে কি আমার অস্বস্তি হয়? নাকি জানার দাবি করে এমন কাউকে খুঁজতে বেরোই?",
+      "গত এক সপ্তাহের দিকে তাকালে, আমার দৌড়ঝাঁপটা আসলে কীসের জন্য ছিল?"
+    ],
+    "lessonEn": "The Hour is certain and its time is hidden, so do not wait for a date: put your effort today into what you would want to be repaid for.",
+    "lessonBn": "কিয়ামত নিশ্চিত, কিন্তু তার সময় গোপন। তাই তারিখের অপেক্ষায় থাকবেন না। যে কাজের প্রতিদান পেতে চান, আজই তাতে চেষ্টা লাগান।"
   }
 };
 
