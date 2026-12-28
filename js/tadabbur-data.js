@@ -71923,6 +71923,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be patient, true, obedient and giving, and when you have done your best, still ask Allah to forgive you, before dawn if you can and at any hour if you cannot.",
     "lessonBn": "ধৈর্য ধরুন, সত্যে থাকুন, মেনে চলুন, দান করুন। সাধ্যমতো সব করার পরেও আল্লাহর কাছে ক্ষমা চান, পারলে শেষ রাতে, না পারলে যেকোনো সময়ে।"
+  },
+  "2:21": {
+    "reflectionEn": "For twenty verses the surah has been describing people: those who believe, those who refuse, those who pretend. Then it turns and speaks to all of them at once, and to me: O mankind, worship your Lord. The first thing asked for is not knowledge, or a clean past. It is worship, and the reason comes in the same breath: He created you, and everyone before you. My grandparents, their grandparents, the names nobody remembers now, all came from Him. I did nothing to earn being here. So on a day when I feel far from prayer, this call still includes me. I do not have to arrive good. I worship so that I may become mindful, and I can start from where I am standing.",
+    "reflectionBn": "বিশ আয়াত ধরে সূরাটি মানুষের কথা বলে এসেছে। কেউ মানে, কেউ অস্বীকার করে, কেউ মানার ভান করে। এবার সে ফিরে দাঁড়িয়ে সবাইকে একসঙ্গে ডাকে, আমাকেও: হে মানুষ, তোমাদের রবের ইবাদত করো। প্রথমেই জ্ঞান চাওয়া হয়নি, নিখুঁত অতীতও চাওয়া হয়নি। চাওয়া হয়েছে ইবাদত, আর কারণটা বলা হয়েছে এক নিঃশ্বাসে: তিনি তোমাদের সৃষ্টি করেছেন, তোমাদের আগের সবাইকেও। আমার দাদা-দাদি, তাঁদের দাদা-দাদি, যাদের নাম আজ কারও মনে নেই, সবাই তাঁরই সৃষ্টি। এই দুনিয়ায় আসার জন্য আমি তো কিছুই করিনি। তাই যেদিন নামাজ থেকে নিজেকে দূরের মনে হয়, সেদিনও এ ডাক আমাকে বাদ দেয় না। আগে ভালো হয়ে তারপর আসতে হবে, এমন কথা এখানে নেই। ইবাদত করতে করতেই মন সজাগ হয়, আর শুরু করা যায় যেখানে আছি সেখান থেকেই।",
+    "pointsEn": [
+      "If this call were read out to me by name today, what would be the first thing I would do in answer?",
+      "When did I last think about the fact that I was made, and did not make myself?",
+      "Which people before me, in my own family, do I remember as created by Allah and returned to Him?",
+      "Do I wait to feel worthy before I pray, and how long have I been waiting?",
+      "What has worship made me more careful about, and where has it not yet reached?"
+    ],
+    "pointsBn": [
+      "আজ যদি নাম ধরে আমাকে এই ডাক শোনানো হতো, জবাবে আমি সবার আগে কী করতাম?",
+      "আমি নিজেকে বানাইনি, আমাকে বানানো হয়েছে। এ কথা শেষ কবে মন দিয়ে ভেবেছি?",
+      "আমার পরিবারে যাঁরা আমার আগে ছিলেন, কার কথা মনে করে ভাবি যে আল্লাহই তাঁকে সৃষ্টি করেছেন, আবার তাঁর কাছেই ফিরিয়ে নিয়েছেন?",
+      "নিজেকে যোগ্য মনে হলে তবেই নামাজে দাঁড়াব, এই ভেবে কি বসে আছি? কতদিন হলো?",
+      "ইবাদত আমাকে কোন ব্যাপারে সাবধান করেছে, আর কোথায় এখনো তার ছোঁয়া লাগেনি?"
+    ],
+    "lessonEn": "When worship feels far away, begin again from the plainest reason: Allah made you, and all those before you. Take one small step today, and let worship itself make you mindful.",
+    "lessonBn": "ইবাদত দূরের মনে হলে সবচেয়ে সোজা কারণটা দিয়ে আবার শুরু করুন: আল্লাহ আপনাকে সৃষ্টি করেছেন, আপনার আগের সবাইকেও। আজ ছোট একটা পা ফেলুন। ইবাদতই আপনাকে সজাগ করে তুলবে।"
   }
 };
 

@@ -2011,6 +2011,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Speech Turns to Everyone",
+          "bn": "এবার কথা সবার সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "For twenty verses al-Baqarah has talked about people. Ma'arif al-Qur'an sums them up as three groups: those who accept the guidance and act on it, those who oppose it openly, and those who keep their disbelief hidden. The last were left standing in the dark in 2:20. Then the surah turns and speaks directly: ya ayyuha n-nas, O mankind. The three groups, Ma'arif says, are now addressed together.",
+            "bn": "বিশ আয়াত ধরে সূরা বাকারা মানুষের কথা বলেছে। মাআরিফুল কুরআন তাদের তিনটি দলে গুছিয়ে দেখায়। একদল হেদায়েত মেনে নিয়ে আমল করে, একদল খোলাখুলি বিরোধিতা করে, আর একদল ভেতরের অবিশ্বাস লুকিয়ে রাখে। শেষ দলটিকে ২:২০ আয়াত অন্ধকারে দাঁড় করিয়ে রেখেছিল। এরপর সূরাটি ঘুরে সরাসরি ডাকে: ইয়া আইয়ুহান্নাস, হে মানুষ। মাআরিফ বলে, তিন দলকেই এবার একসঙ্গে সম্বোধন করা হচ্ছে।"
+          },
+          {
+            "en": "A count of our own, not found in the commentaries read here, shows where the call stands. The words ya ayyuha n-nas occur in twenty verses, and in the order of the mushaf this is the first. Only two verbs of command come before it: guide us in 1:6, which is the servant's plea, and believe in 2:13, which is quoted speech. So the first thing Allah directly tells people to do, reading from the front of the Book, is to worship. That is its place on the page, not the order of revelation.",
+            "bn": "ডাকটা কোথায় দাঁড়িয়ে আছে, তা বোঝাতে আমাদের নিজেদের করা একটা হিসাব দিই। এখানে পড়া কোনো তাফসীরে এটা নেই। ইয়া আইয়ুহান্নাস কথাটি এসেছে বিশটি আয়াতে, আর মুসহাফের ক্রমে এটিই প্রথম। এর আগে আদেশের ক্রিয়া আছে মাত্র দুটি। ১:৬ আয়াতে 'আমাদের পথ দেখান', সেটা বান্দার আরজি। ২:১৩ আয়াতে 'ঈমান আনো', সেটা উদ্ধৃত কথা। তাই কিতাবের শুরু থেকে পড়লে আল্লাহ মানুষকে সরাসরি প্রথম যে কাজের হুকুম দেন, তা ইবাদত। এ হলো পাতার ক্রম, নাযিলের ক্রম নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Counts as Mankind Here?",
+          "bn": "এই ডাকে কারা আছেন?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the command to reach the two groups described earlier, those who will not believe whether they are warned or not and those who only claimed to believe, and with them the rest of Allah's accountable creation. He carries a report from Ibn Abbas (RA) that the words are for both groups together, the disbelievers and the hypocrites, and says Ibn Abbas used to explain the verse much as he does. His own wording is the wider of the pair.",
+            "bn": "তাবারীর মতে হুকুমটি আগে বলা দুই দলের জন্য। একদলকে সতর্ক করা না করা সমান, তারা ঈমান আনবে না। অন্যদল শুধু মুখে ঈমানের দাবিদার। তাদের সঙ্গে আছে আল্লাহর বাকি সব সৃষ্টি, যাদের উপর শরীয়তের দায়িত্ব আছে। ইবন আব্বাস (রাঃ) থেকে তিনি বর্ণনা আনেন যে কথাটি দুই দলেরই উদ্দেশে, কাফির ও মুনাফিক। তিনি বলেন, ইবন আব্বাস আয়াতটির ব্যাখ্যা প্রায় তাঁর মতোই করতেন। তবে তাবারীর নিজের কথাটা আরও চওড়া।"
+          },
+          {
+            "en": "Al-Qurtubi sets out two views without naming who held them. In one, the people meant are the disbelievers who had not worshipped Him, and the support offered is 2:23, if you are in doubt. In the other, the words are general: the believers are told to keep on worshipping, the disbelievers to begin. Of this second view he says, this is good. As-Sa'di calls it a general command to all people, and al-Muyassar a call from Allah to all humankind. Al-Baghawi's text also calls it general here, except that young children and the insane are not included.",
+            "bn": "কুরতুবী দুটি মত আনেন, কার মত তা বলেন না। একটি মতে উদ্দেশ্য সেই কাফিররা, যারা তাঁর ইবাদত করেনি। এর দলিল হিসেবে দেখানো হয় ২:২৩ আয়াতের 'যদি তোমরা সন্দেহে থাকো'। অন্য মতে কথাটা সবার জন্য: মু'মিনদের বলা হচ্ছে ইবাদত চালিয়ে যেতে, কাফিরদের বলা হচ্ছে শুরু করতে। এই দ্বিতীয় মতটি সম্পর্কে কুরতুবী বলেন, এটা সুন্দর। সাদী একে বলেন সব মানুষের জন্য সাধারণ হুকুম, মুয়াসসার বলে গোটা মানবজাতির প্রতি আল্লাহর ডাক। বাগাভীর লেখাতেও কথাটা এখানে সাধারণ, শুধু ছোট শিশু আর যাদের বোধ নেই তারা এর বাইরে।"
+          },
+          {
+            "en": "An older saying sorts the call by place. Alqama and Mujahid held that every verse opening with O mankind came down in Makkah, and al-Baghawi carries from Ibn Abbas (RA) that these words address its people. Al-Qurtubi answers the first saying from the Qur'an: this surah and an-Nisa are both Madinan, and both contain O mankind. In 4:1 the same call reminds its listeners that they come from one soul; here, that they have one Maker.",
+            "bn": "পুরোনো একটি কথা ডাকটিকে জায়গা দিয়ে ভাগ করে। আলকামা ও মুজাহিদের মতে, যে আয়াতই 'হে মানুষ' দিয়ে শুরু, তা মক্কায় নাযিল। বাগাভীও ইবন আব্বাস (রাঃ) থেকে আনেন যে এ শব্দে মক্কাবাসীদের সম্বোধন করা হয়। প্রথম কথাটির জবাব কুরতুবী দেন কুরআন থেকেই: এই সূরা আর সূরা নিসা দুটিই মাদানী, অথচ দুটিতেই 'হে মানুষ' আছে। ৪:১ আয়াতে এই একই ডাক শ্রোতাকে মনে করায়, তোমরা এক প্রাণ থেকে এসেছ। এখানে মনে করায়, তোমাদের স্রষ্টা একজন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Command Asks",
+          "bn": "হুকুমটা কী চায়"
+        },
+        "p": [
+          {
+            "en": "U'budu is one word, and a wide one. Ibn Abbas (RA) glossed it as declare your Lord to be one; at-Tabari takes him to mean giving obedience and worship to your Lord alone, apart from the rest of His creation. His own definition of 'ibadah is submitting to Allah in obedience and humbling oneself before Him. Al-Qurtubi says worship here stands for affirming His oneness and holding to the laws of His religion. As-Sa'di gathers three things into it: doing what Allah commands, avoiding what He forbids, and believing what He tells.",
+            "bn": "উ'বুদূ একটিমাত্র শব্দ, কিন্তু অনেক চওড়া। ইবন আব্বাস (রাঃ) এর অর্থ করেছেন, তোমাদের রবকে এক বলে মানো। তাবারীর মতে তিনি বোঝাতে চেয়েছেন: আনুগত্য আর ইবাদত শুধু রবের জন্য রাখো, তাঁর সৃষ্টির আর কারও জন্য নয়। তাবারীর নিজের সংজ্ঞায় ইবাদত মানে আনুগত্যে আল্লাহর সামনে নত হওয়া, নিজেকে ছোট করা। কুরতুবীর মতে এখানে ইবাদত মানে তাঁর একত্ব মেনে নেওয়া আর তাঁর দ্বীনের বিধান ধরে রাখা। সাদী এর ভেতরে তিনটি জিনিস রাখেন: আল্লাহর হুকুম পালন, তাঁর নিষেধ থেকে দূরে থাকা, আর তাঁর দেওয়া খবর সত্য বলে মানা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, drawing on Ruh al-Bayan, lets the one sentence land differently on each listener. It asks the disbelievers to leave the worship of created things and turn to the Creator, the hypocrites to be sincere, the Muslims who sin to change their ways and try to obey fully, and the God-fearing to stay steady and make a greater effort. The same verb stands in 1:5, in the servant's own mouth: You alone we worship.",
+            "bn": "মাআরিফুল কুরআন রূহুল বায়ানের সূত্রে দেখায়, একই বাক্য একেক শ্রোতার কাছে একেকভাবে পৌঁছায়। কাফিরকে বলে, সৃষ্টির পূজা ছেড়ে স্রষ্টার দিকে ফেরো। মুনাফিককে বলে, খাঁটি হও। যে মুসলিম গুনাহ করে, তাকে বলে, পথ বদলাও, পুরোপুরি মানার চেষ্টা করো। আর যে আল্লাহকে ভয় করে চলে, তাকে বলে, অটল থাকো, আরও চেষ্টা করো। একই ক্রিয়া ১:৫ আয়াতেও আছে, বান্দার নিজের মুখে: আমরা শুধু আপনারই ইবাদত করি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reason Inside the Command",
+          "bn": "হুকুমের ভেতরেই কারণ"
+        },
+        "p": [
+          {
+            "en": "The verse does not say worship and stop. It says your Lord, and then who created you. At-Tabari draws the argument out: He who created you and your forefathers, and who has power to harm and benefit you, has more right to be obeyed than anything that can do neither. Ma'arif al-Qur'an finds the argument already folded into the name Rabb, He who raises a human being by stages from a drop of water to a healthy, thinking person.",
+            "bn": "আয়াতটি শুধু 'ইবাদত করো' বলে থেমে যায় না। বলে 'তোমাদের রবের', তারপর 'যিনি তোমাদের সৃষ্টি করেছেন'। তাবারী যুক্তিটা খুলে দেন: যিনি তোমাদের আর তোমাদের বাপ-দাদাদের সৃষ্টি করেছেন, যিনি তোমাদের ক্ষতি-উপকার দুটোরই ক্ষমতা রাখেন, যে এর কোনোটাই পারে না, তার চেয়ে আনুগত্যের হক তাঁরই বেশি। মাআরিফুল কুরআন বলে, 'রব' নামটার ভেতরেই এই যুক্তি ভাঁজ করা আছে। রব তিনিই, যিনি এক ফোঁটা পানি থেকে ধাপে ধাপে মানুষকে সুস্থ ও বুদ্ধিমান করে তোলেন।"
+          },
+          {
+            "en": "Why creation, out of all His attributes? Al-Qurtubi answers that the Arabs already admitted that Allah had created them, so He named the thing they granted as an argument against them and a rebuke; another view he records is that it was to remind them of His favour. Al-Baghawi defines khalq as originating a thing with no earlier model. Ibn Kathir begins there too: it is Allah who favoured His servants by bringing them out of nothing into being.",
+            "bn": "এত গুণ থাকতে সৃষ্টির কথাই কেন? কুরতুবীর জবাব, আরবরা আগে থেকেই মানত যে আল্লাহ তাদের সৃষ্টি করেছেন। তাই তাদের মেনে নেওয়া কথাটাকেই তিনি তাদের বিরুদ্ধে দলিল আর তিরস্কার হিসেবে আনলেন। আরেকটি মতও তিনি আনেন: এতে তাদের উপর আল্লাহর নেয়ামত মনে করিয়ে দেওয়া হচ্ছে। বাগাভীর সংজ্ঞায় খালক মানে আগের কোনো নমুনা ছাড়াই কিছু বানানো। ইবন কাসীরের আলোচনাও এখান থেকেই শুরু। বান্দাদের নেয়ামত দিয়েছেন আল্লাহই, তিনিই তাদের অস্তিত্বহীনতা থেকে অস্তিত্বে এনেছেন।"
+          },
+          {
+            "en": "As-Sa'di ties this to 51:56, where jinn and humankind are created only to worship Him: here, he says, Allah commands people to do what He created them for. That purpose has its own page at 51:55. The spread earth, the sky and the rain come next, in 2:22. Before any of them, this verse points the listener to his own existence, which he did not arrange.",
+            "bn": "সাদী একে জোড়েন ৫১:৫৬ আয়াতের সঙ্গে, যেখানে জিন ও মানুষকে শুধু তাঁর ইবাদতের জন্য সৃষ্টি করার কথা আছে। তিনি বলেন, যে জন্য আল্লাহ মানুষকে সৃষ্টি করেছেন, এখানে সেটারই হুকুম দিচ্ছেন। সেই উদ্দেশ্যের আলোচনা আছে ৫১:৫৫ আয়াতের পাতায়। বিছানো জমিন, আকাশ আর বৃষ্টি আসছে পরের আয়াতে, ২:২২-তে। তারও আগে এ আয়াত শ্রোতাকে তাকাতে বলে তার নিজের অস্তিত্বের দিকে, যার ব্যবস্থা সে নিজে করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Were Here First",
+          "bn": "যারা আমাদের আগে এসেছিল"
+        },
+        "p": [
+          {
+            "en": "Then the sentence reaches back: and those before you. Al-Qurtubi raises the obvious question. Once people grant that they were created, they grant it of others, so why say it? His answer is that the words alert and remind, so that the admonition goes deeper. Listeners are to know that He who created those before them and made them die will make them die too; to think about what became of them; and to know that they will be tested as others were.",
+            "bn": "এরপর বাক্যটি পেছনে হাত বাড়ায়: আর তোমাদের আগে যারা ছিল। কুরতুবী সহজ প্রশ্নটা তোলেন। মানুষ যখন মেনেই নিয়েছে যে তাদের সৃষ্টি করা হয়েছে, তখন অন্যদের বেলাতেও তো তা মানা হয়ে গেল। তাহলে আলাদা করে বলা কেন? তাঁর জবাব, কথাটা সজাগ করার জন্য, মনে করানোর জন্য, যাতে উপদেশ আরও গভীরে পৌঁছায়। শ্রোতা যেন জানে, আগের লোকদের যিনি সৃষ্টি করেছেন ও মৃত্যু দিয়েছেন, তাকেও তিনিই মৃত্যু দেবেন। যেন ভাবে, তাদের কী হলো। যেন জানে, তাদের মতো তাকেও পরীক্ষায় ফেলা হবে।"
+          },
+          {
+            "en": "At-Tabari glosses the phrase as fathers and grandfathers. They too were made, as their children were. Ma'arif al-Qur'an notices what is left unsaid. The verse mentions those before you and is silent about those after you, and Ma'arif takes this as a hint that no new community will follow that of the last Prophet ﷺ, since no prophet comes after him. A close parallel, in the words of Shu'ayb (AS), is read at 26:184.",
+            "bn": "তাবারীর কাছে এ কথার মানে বাপ-দাদারা। সন্তানদের মতো তাঁরাও সৃষ্টি। মাআরিফুল কুরআনের চোখ পড়ে যা বলা হয়নি তার দিকে। আয়াতে আছে 'তোমাদের আগে যারা', 'তোমাদের পরে যারা' কথাটা নেই। মাআরিফ এতে ইশারা দেখে যে শেষ নবী ﷺ-এর উম্মতের পর আর কোনো নতুন উম্মত আসবে না, কারণ তাঁর পরে আর কোনো নবী নেই। এর খুব কাছাকাছি একটি কথা বলেছিলেন শুআইব (আঃ)। তার আলোচনা আছে ২৬:১৮৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Perhaps That Holds No Doubt",
+          "bn": "যে 'হয়তো'-তে সন্দেহ নেই"
+        },
+        "p": [
+          {
+            "en": "La'allakum tattaqun. In ordinary speech la'alla can sound like perhaps, and at-Tabari lets someone object: did Allah not know what would become of them if they worshipped and obeyed Him, that He should tell them perhaps you will be mindful? The meaning is not what you imagined, he replies. It is: worship your Lord who created you, so that you may be mindful of Him by obeying Him and worshipping Him alone. On his reading, the word states a purpose.",
+            "bn": "লাআল্লাকুম তাত্তাকূন। সাধারণ কথায় লাআল্লা শুনতে 'হয়তো'-র মতো লাগে। তাবারী তাই এক আপত্তিকারীকে কথা বলতে দেন: তারা ইবাদত আর আনুগত্য করলে কী দাঁড়াবে, আল্লাহ কি তা জানতেন না যে তাদের বললেন, হয়তো তোমরা মুত্তাকী হবে? জবাবে তিনি বলেন, তুমি যা ভেবেছ অর্থ তা নয়। অর্থ হলো: যে রব তোমাদের সৃষ্টি করেছেন তাঁর ইবাদত করো, যাতে তাঁকে মেনে আর শুধু তাঁরই ইবাদত করে তোমরা তাঁর তাকওয়া অর্জন করো। তাঁর পাঠে শব্দটি উদ্দেশ্য জানায়।"
+          },
+          {
+            "en": "He supports it with lines of verse whose poet he does not name: you told us, stop the wars, la'allana nakuffu, so that we may stop, and you gave us every kind of pledge. Had la'alla meant doubt there, he says, they would not have given every pledge. Al-Qurtubi brings the same lines for this reading, and gives it to Qutrub and at-Tabari.",
+            "bn": "এর সমর্থনে তিনি কয়েক ছত্র কবিতা আনেন, কবির নাম বলেন না: তোমরা আমাদের বললে, যুদ্ধ থামাও, লাআল্লানা নাকুফফু, যাতে আমরাও থামি, আর আমাদের সব রকম অঙ্গীকার দিলে। তাবারী বলেন, এখানে লাআল্লা যদি সন্দেহ বোঝাত, তাহলে তারা সব রকম অঙ্গীকার দিত না। এই পাঠের জন্য কুরতুবীও একই ছত্র আনেন, আর মতটি দেন কুতরুব ও তাবারীর নামে।"
+          },
+          {
+            "en": "Al-Qurtubi sets two other readings beside it. Sibawayh and leading scholars of the language keep the sense of hope but place it on the human side: do this, hoping to be mindful. Abu al-Ma'ali chose this. The other, given without a name, is: do this, putting yourselves in the way of mindfulness. Al-Baghawi reports Sibawayh saying that la'alla and 'asa are words of hope, and that from Allah they are certain. The reflection on 2:52 meets these readings again.",
+            "bn": "কুরতুবী এর পাশে আরও দুটি পাঠ রাখেন। সীবাওয়াইহ আর ভাষার বড় আলেমরা আশার অর্থটা রাখেন, তবে আশাটা মানুষের দিকে: এ কাজ করো তাকওয়ার আশা নিয়ে। আবুল মাআলী এটি বেছে নিয়েছেন। অন্যটি তিনি কারও নাম ছাড়াই আনেন: এ কাজ করো, নিজেকে তাকওয়ার পথে এনে দাঁড় করাও। বাগাভী সীবাওয়াইহর কথা আনেন যে লাআল্লা আর আসা আশার শব্দ, আর আল্লাহর পক্ষ থেকে এলে তা নিশ্চিত। পাঠগুলো আবার এসেছে ২:৫২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Something Between You and Harm",
+          "bn": "বিপদ আর আপনার মাঝে আড়াল"
+        },
+        "p": [
+          {
+            "en": "What does being mindful bring, then? At-Tabari: you guard against His displeasure and anger coming down on you, and become one of the God-fearing with whom their Lord is pleased. Mujahid: so that you obey. Al-Baghawi: so that you are saved from the punishment. As-Sa'di allows two meanings: by worshipping Allah alone you are shielded from His displeasure and punishment, or you become people marked by taqwa. Both are right, he says, and each brings the other with it.",
+            "bn": "তাকওয়ায় তাহলে কী মেলে? তাবারী বলেন, এতে তোমরা তাঁর অসন্তোষ আর গযব নেমে আসা থেকে বাঁচো, আর সেই মুত্তাকীদের একজন হও যাদের উপর তাদের রব সন্তুষ্ট। মুজাহিদ বলেন, যাতে তোমরা আনুগত্য করো। বাগাভী বলেন, যাতে তোমরা আযাব থেকে রক্ষা পাও। সাদী দুটি অর্থেরই জায়গা রাখেন। এক আল্লাহর ইবাদত করলে তাঁর অসন্তোষ ও আযাব থেকে আড়াল মেলে, অথবা মানুষ তাকওয়ার গুণে গুণী হয়ে ওঠে। তিনি বলেন, দুটিই ঠিক, একটি এলে অন্যটিও আসে।"
+          },
+          {
+            "en": "Al-Qurtubi shows the picture inside the word: by accepting what Allah commands, you put a wiqayah, a protection, between yourselves and the Fire. He takes it from an Arab turn of phrase. A man was said to guard himself from another with his due when he met him with it, as if paying what he owed were his shield against being asked for it. Al-Baghawi records a view with the same image: hope to reach taqwa, by coming under a cover and protection from Allah's punishment.",
+            "bn": "শব্দটির ভেতরের ছবিটা কুরতুবী দেখান: আল্লাহর হুকুম মেনে নিয়ে তোমরা নিজেদের আর আগুনের মাঝে উইকায়াহ, একটা আড়াল, দাঁড় করাও। ছবিটা তিনি নেন আরবদের একটি বাগধারা থেকে। কেউ পাওনাদারের সামনে তার হক নিয়ে হাজির হলে বলা হতো, সে হক দিয়ে নিজেকে বাঁচিয়েছে। যেন পাওনা চুকিয়ে দেওয়াটাই তাগাদার সামনে তার ঢাল। বাগাভীও একই ছবির একটি মত আনেন: তাকওয়ার আশা রাখো, এভাবে যে আল্লাহর আযাব থেকে তোমরা এক আড়াল ও সুরক্ষার ভেতরে চলে আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Mu'adh Was Told First",
+          "bn": "মুআযকে প্রথমে যা বলা হয়েছিল"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here give no occasion for this verse. Two of the hadith Ibn Kathir brings to it are told elsewhere: Ibn Mas'ud's (RA) on the gravest sin at 2:22, and the one on Allah's right over His servants at 4:36. The one quoted next is a general narration, which none of these commentaries ties to the verse. It puts worship first in the same way.",
+            "bn": "এ আয়াত নাযিলের কোনো উপলক্ষ এখানে পড়া তাফসীরগুলোতে নেই। ইবন কাসীর এখানে যেসব হাদীস আনেন, তার দুটি অন্য জায়গায় বলা আছে। সবচেয়ে বড় গুনাহ নিয়ে ইবন মাসউদ (রাঃ)-এর বর্ণনা ২:২২ আয়াতের আলোচনায়, আর বান্দার উপর আল্লাহর হক নিয়ে বর্ণনাটি ৪:৩৬ আয়াতের আলোচনায়। এরপর যেটি উদ্ধৃত হলো, সেটি একটি সাধারণ বর্ণনা, এসব তাফসীরের কোনোটি তাকে এ আয়াতের সঙ্গে জোড়েনি। তাতেও ইবাদত এভাবেই সবার আগে আসে।"
+          },
+          {
+            "en": "In al-Bukhari (1458), from Ibn Abbas (RA), the Prophet ﷺ told Mu'adh (RA), whom he was sending to Yemen: \"You are going to a people of the Scripture, so let the first thing you call them to be the worship of Allah.\" (our translation) That is how his words open. The rest follows in order: once they know Allah, the five prayers; then zakat, given back to their poor, with a warning to keep off the best of their wealth.",
+            "bn": "বুখারী (১৪৫৮) ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, মুআয (রাঃ)-কে ইয়েমেনে পাঠানোর সময় নবী ﷺ বলেছিলেন: \"তুমি যাচ্ছ এক কিতাবী সম্প্রদায়ের কাছে। তাই তাদের প্রথম যে জিনিসের দিকে ডাকবে, তা যেন হয় আল্লাহর ইবাদত।\" (আমাদের অনুবাদ) এটা তাঁর কথার শুরু। বাকিটা আসে ধাপে ধাপে: তারা আল্লাহকে চিনলে পাঁচ ওয়াক্ত নামায, তারপর যাকাত, যা তাদের গরিবদেরই ফিরিয়ে দেওয়া হবে। সঙ্গে সাবধান করা হয়, তাদের সেরা সম্পদে যেন হাত না পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Worship Feels Far Off",
+          "bn": "ইবাদত যখন দূরের মনে হয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. However widely the call is read, it licenses nothing against any living person or community, and it gives nobody the task of deciding which group a neighbour belongs to. If anything it points the other way. After all that was said from 2:6 to 2:20, what comes next is an invitation, and at-Tabari counts the very people just described among those it reaches.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। ডাকটি যত মানুষের জন্যই ধরা হোক, আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী কোন দলে পড়ে, তা ঠিক করার দায়িত্বও কাউকে দেয় না। বরং উল্টো দিকটাই দেখায়। ২:৬ থেকে ২:২০ পর্যন্ত এত কথার পর যা আসে, তা দাওয়াত। আর তাবারী তো সদ্য বর্ণিত সেই মানুষগুলোকেও এ ডাকের মধ্যে গোনেন।"
+          },
+          {
+            "en": "Perhaps you have not prayed for months, and the word worship makes you look away. The call does not open with O worshippers. It opens with O mankind, and says your Lord before you have done anything. Ma'arif al-Qur'an hears in it a word for the Muslim who has slipped: change your ways, and try. Trying can begin with one prayer today, before the One who made you.",
+            "bn": "হয়তো মাসের পর মাস আপনার নামায পড়া হয়নি, ইবাদত শব্দটা শুনলেই চোখ নামিয়ে নেন। ডাকটা কিন্তু 'হে ইবাদতকারীরা' বলে শুরু হয়নি। শুরু হয়েছে 'হে মানুষ' বলে। আপনি কিছু করার আগেই বলা হয়েছে 'তোমাদের রব'। যে মুসলিম পিছলে গেছে, মাআরিফুল কুরআন এখানে তার জন্যও কথা শোনে: পথ বদলাও, চেষ্টা করো। সেই চেষ্টা শুরু হতে পারে আজকের একটি নামায দিয়ে, যিনি আপনাকে বানিয়েছেন তাঁর সামনে।"
+          },
+          {
+            "en": "You can use the reason given even on a bad evening. It is not that you have been good, or that you feel close. It is that He created you, and that stays true when nothing else seems to. The invitation goes on in 2:22 and the verses after it. What this verse leaves with me is the first step, and the Lord it is taken towards.",
+            "bn": "যে কারণটা দেওয়া হয়েছে, মন খারাপের সন্ধ্যাতেও তা কাজে লাগে। আপনি ভালো ছিলেন বলে নয়, নিজেকে তাঁর কাছের মনে হয় বলেও নয়। কারণ শুধু এই যে তিনি আপনাকে সৃষ্টি করেছেন। আর কিছু টিকছে না মনে হলেও এ কথা টিকে থাকে। দাওয়াত চলতে থাকে ২:২২ আয়াতে, তার পরের আয়াতগুলোতেও। আমার জন্য এ আয়াত রেখে যায় শুধু প্রথম পা-টুকু, আর যে রবের দিকে সে পা ফেলা, তাঁকে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:22": {
     "sections": [
       {
