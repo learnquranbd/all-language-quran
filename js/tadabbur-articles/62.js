@@ -1112,7 +1112,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "Wa-btaghu min fadli Allah: and seek from the bounty of Allah. Most of the fetched commentators take fadl here as provision. Al-Qurtubi glosses it as min rizqihi, from His provision; al-Baghawi says it means provision; the Muyassar has seek Allah's provision through your own effort; and as-Sa'di's earnings and trade point the same way. On this reading the verse sends the worshipper back to an ordinary working afternoon, and calls the wage at its end a gift from Allah.",
+            "en": "Wa-btaghu min fadli Allah: and seek from the bounty of Allah. Most of the commentators read here take fadl here as provision. Al-Qurtubi glosses it as min rizqihi, from His provision; al-Baghawi says it means provision; the Muyassar has seek Allah's provision through your own effort; and as-Sa'di's earnings and trade point the same way. On this reading the verse sends the worshipper back to an ordinary working afternoon, and calls the wage at its end a gift from Allah.",
             "bn": "ওয়াবতাগু মিন ফাদলিল্লাহ: আর আল্লাহর অনুগ্রহ খোঁজো। যেসব তাফসীর দেখা হয়েছে, তার বেশিরভাগ এখানে ফাদল মানে রিযিক ধরেছে। কুরতুবী বলেন মিন রিযকিহি, তাঁর রিযিক থেকে। বাগাভী বলেন, এর মানে রিযিক। মুয়াসসারের ভাষায়: নিজের চেষ্টায় আল্লাহর রিযিক খোঁজো। সা'দীর রোজগার আর ব্যবসার কথাও একই দিকে যায়। এই পাঠে আয়াত নামাযিকে ফেরত পাঠায় সাধারণ এক কাজের বিকেলে, আর দিন শেষের মজুরিকে বলে আল্লাহর দান।"
           },
           {
@@ -1140,8 +1140,8 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "কুরতুবীও আরবিতে একই দোয়া আনেন, আর মাআরিফুল কুরআন ইবন কাসীর থেকে তা উদ্ধৃত করে। দোয়ার গড়নটা খেয়াল করার মতো। ইরাক প্রথমে আনুগত্যের তিনটি কাজের কথা বলেন, তিনটিই এই আয়াতগুলো থেকে নেওয়া: ডাকে সাড়া দেওয়া, ফরয নামায আদায় আর আদেশমতো বেরিয়ে পড়া। এরপরেই তিনি রিযিক চান, আর চান ফাদল হিসেবে, যা আয়াতেরই শব্দ। তাঁর দোয়া শেষ হয় সেই কথায়, যা দিয়ে ৬২:১১ আয়াতে সূরা শেষ হয়: তুমিই শ্রেষ্ঠ রিযিকদাতা।"
           },
           {
-            "en": "Ibn Kathir also relays, from some of the early generations without naming anyone, a saying about blessing on those who trade after the Friday prayer, and Ma'arif repeats it. With no name attached to it, it is mentioned here and not relied on. No sound hadith attached to this verse appears in the tafsir fetched for it.",
-            "bn": "ইবন কাসীর আগের যুগের কারও কারও থেকে, কারও নাম না বলে, জুমুআর নামাযের পর ব্যবসায় বরকত নিয়ে একটি কথা আনেন, মাআরিফুল কুরআনও তা উদ্ধৃত করে। কথাটির সঙ্গে কারও নাম নেই, তাই এখানে শুধু উল্লেখ থাকল, এর উপর ভর করা হলো না। এ আয়াতের জন্য সংগ্রহ করা তাফসীরে আয়াতটির সঙ্গে যুক্ত কোনো সহীহ হাদীস পাওয়া যায়নি।"
+            "en": "Ibn Kathir also relays, from some of the early generations without naming anyone, a saying about blessing on those who trade after the Friday prayer, and Ma'arif repeats it. With no name attached to it, it is mentioned here and not relied on. No sound hadith attached to this verse appears in the commentaries read here.",
+            "bn": "ইবন কাসীর আগের যুগের কারও কারও থেকে, কারও নাম না বলে, জুমুআর নামাযের পর ব্যবসায় বরকত নিয়ে একটি কথা আনেন, মাআরিফুল কুরআনও তা উদ্ধৃত করে। কথাটির সঙ্গে কারও নাম নেই, তাই এখানে শুধু উল্লেখ থাকল, এর উপর ভর করা হলো না। এখানে দেখা তাফসীরগুলোতে এ আয়াতের সঙ্গে যুক্ত কোনো সহীহ হাদীস পাওয়া যায়নি।"
           },
           {
             "en": "A general narration, not attached to this verse, honours the same honest earning. Al-Bukhari (2072) records from al-Miqdam (RA) that the Prophet ﷺ ranked no food above what a person earns by the work of his own hands, and named the prophet Dawud (AS) as one who ate from such work. Its wording is quoted in the reflection on 34:10. The worshipper who leaves the mosque for a workshop or a stall, seeking what as-Sa'di calls earnings and trade, has not left the good behind.",

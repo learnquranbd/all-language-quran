@@ -3372,7 +3372,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "No commentary fetched for this verse attaches a hadith to it, so none is quoted here. The narration Ibn Kathir cites in this passage, about the certainty coming to Uthman ibn Maz'un, belongs to 74:47 and its sense of certainty as death, and it is treated in the article on 74:46. What the commentators give for this verse is the question itself, its verb and its manner.",
+            "en": "No commentary read here attaches a hadith to this verse, so none is quoted here. The narration Ibn Kathir cites in this passage, about the certainty coming to Uthman ibn Maz'un, belongs to 74:47 and its sense of certainty as death, and it is treated in the article on 74:46. What the commentators give for this verse is the question itself, its verb and its manner.",
             "bn": "এই আয়াতের জন্য যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি, তাই এখানে কোনো হাদীস উদ্ধৃত হলো না। এই অংশে ইবন কাসীর উসমান ইবন মাযঊন (রাঃ)-এর কাছে নিশ্চিত বিষয়টি আসার যে বর্ণনা আনেন, তা ৭৪:৪৭-এর সঙ্গে সম্পর্কিত, যেখানে নিশ্চিত বিষয় মানে মৃত্যু। সেটার আলোচনা আছে ৭৪:৪৬-এর লেখায়। এই আয়াতের জন্য তাফসীরকারেরা দিয়েছেন প্রশ্নটাই, তার ক্রিয়াপদ আর প্রশ্নের ধরন।"
           },
           {
@@ -3500,8 +3500,8 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "To support death as the meaning of al-yaqin, Ibn Kathir cites a word of the Prophet ﷺ about 'Uthman ibn Maz'un. Sahih al-Bukhari (1243) gives it from Umm al-'Ala', an Ansari woman. 'Uthman lodged with her family and fell fatally ill. When he had died and been washed and shrouded, she said: May Allah be merciful to you, O Abu as-Sa'ib; I testify that Allah has honoured you. The Prophet ﷺ asked her how she knew that Allah had honoured him.",
-            "bn": "ইয়াকীন মানে যে মৃত্যু, এর সমর্থনে ইবন কাসীর উসমান ইবন মাযঊন (রাঃ) সম্পর্কে নবী ﷺ-এর একটি কথা আনেন। সহীহ বুখারী (১২৪৩) ঘটনাটি বর্ণনা করে আনসারী নারী উম্মুল আলা (রাঃ)-এর সূত্রে। উসমান (রাঃ) তাঁদের পরিবারে থাকতেন, সেখানেই কঠিন অসুখে পড়ে মারা যান। গোসল ও কাফন শেষ হলে উম্মুল আলা বললেন: হে আবুস সায়িব, আল্লাহ আপনার উপর রহম করুন। আমি সাক্ষ্য দিচ্ছি, আল্লাহ আপনাকে সম্মানিত করেছেন। নবী ﷺ জিজ্ঞেস করলেন, তুমি কীভাবে জানলে যে আল্লাহ তাকে সম্মানিত করেছেন?"
+            "en": "To support death as the meaning of al-yaqin, Ibn Kathir cites a word of the Prophet ﷺ about 'Uthman ibn Maz'un. Sahih al-Bukhari (1243) gives it from Umm al-'Ala', an Ansari woman. 'Uthman lodged with her family and fell fatally ill. When he had died and been washed and shrouded, she prayed for Allah's mercy on him, calling him Abu as-Sa'ib, and testified that Allah had honoured him. The Prophet ﷺ asked her how she knew that.",
+            "bn": "ইয়াকীন মানে যে মৃত্যু, এর সমর্থনে ইবন কাসীর উসমান ইবন মাযঊন (রাঃ) সম্পর্কে নবী ﷺ-এর একটি কথা আনেন। সহীহ বুখারী (১২৪৩) ঘটনাটি বর্ণনা করে আনসারী নারী উম্মুল আলা (রাঃ)-এর সূত্রে। উসমান (রাঃ) তাঁদের পরিবারে থাকতেন, সেখানেই কঠিন অসুখে পড়ে মারা যান। গোসল ও কাফন শেষ হলে উম্মুল আলা (রাঃ) তাঁকে আবুস সায়িব নামে ডেকে তাঁর জন্য আল্লাহর রহমত চাইলেন, আর সাক্ষ্য দিলেন যে আল্লাহ তাঁকে সম্মানিত করেছেন। নবী ﷺ জানতে চাইলেন, তিনি তা কীভাবে জানলেন।"
           },
           {
             "en": "The Prophet ﷺ then said that death had come to 'Uthman, that he hoped for good for him, and that even as Allah's Messenger he did not know what would be done. Umm al-'Ala' said she never again vouched for anyone's purity. The reflection on 15:99 quotes the whole exchange. For death had come to him the Arabic has ja'ahu al-yaqin, the word of 74:47. The narration explains a word in the next verse. It is not attached to 74:46, and no commentary read here for this verse attaches a hadith to it.",
