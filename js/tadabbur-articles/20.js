@@ -5023,6 +5023,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:61": {
+    "sections": [
+      {
+        "h": {
+          "en": "Spoken Before Anything Is Thrown",
+          "bn": "কিছু ছোড়ার আগেই যে কথা"
+        },
+        "p": [
+          {
+            "en": "Qala lahum Musa waylakum la taftaru 'ala Allahi kadhiban fa-yushitakum bi-'adhab, wa-qad khaba mani-ftara: Musa (AS) said to them, woe to you, do not invent a lie against Allah, or He will wipe you out with a punishment, and whoever invents a lie has failed. Pharaoh has gathered his plan and come (20:60). Nobody has thrown anything; the talk of who will throw comes only in 20:65. Into that gap Musa speaks. The verse runs to fifteen Arabic words, and none of them is about winning the contest.",
+            "bn": "কালা লাহুম মূসা ওয়াইলাকুম লা তাফতারূ আলাল্লাহি কাযিবান ফাইউসহিতাকুম বিআযাব, ওয়া কাদ খাবা মানিফতারা: মূসা (আঃ) তাদের বললেন, তোমাদের সর্বনাশ হোক, আল্লাহর নামে মিথ্যা বানিয়ো না, বানালে তিনি শাস্তি দিয়ে তোমাদের নিশ্চিহ্ন করে দেবেন। আর যে মিথ্যা বানায়, সে ব্যর্থ। ফেরাউন তার সব ফন্দি জড়ো করে হাজির হয়েছে (২০:৬০)। তখনো কেউ কিছু ছোড়েনি। কে আগে ছুড়বে, সে কথা উঠবে ২০:৬৫ আয়াতে। মাঝখানের এই ফাঁকটুকুতে মূসা কথা বলেন। আরবিতে আয়াতটি পনেরো শব্দের, আর তার একটি শব্দও প্রতিযোগিতা জেতা নিয়ে নয়।"
+          },
+          {
+            "en": "Who are 'they'? At-Tabari says Musa (AS) spoke to the sorcerers when Pharaoh brought them. Al-Baghawi agrees, the sorcerers whom Pharaoh had gathered, and so does the Muyassar. Al-Qurtubi draws a wider circle: he said it to Pharaoh and the sorcerers. The verse itself has only a pronoun. On the first view the warning is for the people about to act. On the second it also takes in the king who sent for them. The commentators do not argue the point, and neither view is preferred here.",
+            "bn": "'তাদের' বলতে কারা? তাবারী বলেন, ফেরাউন যখন যাদুকরদের নিয়ে এল, মূসা (আঃ) কথাটা বললেন তাদেরই। বাগাভীও একমত: ফেরাউন যে যাদুকরদের জড়ো করেছিল, তারাই। মুয়াসসারেরও একই কথা। কুরতুবী বৃত্তটা বড় করেন: কথাটা বলা হয়েছিল ফেরাউন আর যাদুকর, দুই পক্ষকেই। আয়াতে আছে কেবল সর্বনাম। প্রথম মতে সতর্কবাণী তাদের জন্য, যারা কাজটা করতে যাচ্ছে। দ্বিতীয় মতে যে রাজা তাদের ডেকে এনেছে, সে-ও এর আওতায় পড়ে। তাফসীরকারেরা এ নিয়ে তর্কে যাননি, এখানেও কোনোটিকে এগিয়ে রাখা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is Woe a Curse Here?",
+          "bn": "সর্বনাশ হোক: অভিশাপ, না উপদেশ?"
+        },
+        "p": [
+          {
+            "en": "Waylakum comes first, and the commentators hear it in different tones. Al-Qurtubi calls it a supplication against them, that woe befall them. He then passes on two ways of parsing it from Abu Ishaq az-Zajjaj. The word may be in the accusative with the sense, may Allah fasten woe upon them. Or it may be a call, as when people cry out to woe itself in 36:52: O woe to us, who has raised us up from our sleeping place?",
+            "bn": "প্রথমেই আসে ওয়াইলাকুম, আর তাফসীরকারেরা শব্দটি শোনেন ভিন্ন ভিন্ন সুরে। কুরতুবী বলেন, এ তাদের বিরুদ্ধে দোয়া, তাদের উপর যেন দুর্ভোগ নেমে আসে। এরপর তিনি আবু ইসহাক যাজ্জাজ থেকে শব্দটির গঠনের দুটি ব্যাখ্যা আনেন। এক, শব্দটি কর্মপদের রূপে এসেছে, অর্থ দাঁড়ায়: আল্লাহ তাদের উপর দুর্ভোগ চাপিয়ে দিন। দুই, এটি একটি ডাক, যেমন ৩৬:৫২ আয়াতে মানুষ দুর্ভোগকেই ডেকে ওঠে: হায় আমাদের দুর্ভোগ! আমাদের ঘুমের জায়গা থেকে কে আমাদের উঠাল?"
+          },
+          {
+            "en": "Others describe the speech as a whole, and they describe it as counsel. The Muyassar says Musa (AS) spoke ya'izuhum, admonishing them, and opens the paraphrase with ihdharu, beware. As-Sa'di uses the same verb, wa'azahum, he admonished them, and adds that he established the proof against them. Ma'arif al-Qur'an calls it friendly advice, given to warn the magicians of divine punishment, and its English version turns waylakum into 'Pity on you'.",
+            "bn": "অন্যরা গোটা কথাটাকে দেখেন উপদেশ হিসেবে। মুয়াসসার বলে, মূসা (আঃ) কথাটা বলেছিলেন ইয়াইযুহুম, অর্থাৎ তাদের নসিহত করতে গিয়ে, আর ব্যাখ্যাটা শুরু করে ইহযারু দিয়ে: সাবধান হও। সা'দীও একই ক্রিয়া আনেন, ওয়াআযাহুম, তিনি তাদের নসিহত করলেন। সঙ্গে যোগ করেন, তিনি তাদের সামনে দলিল কায়েম করলেন। মাআরিফুল কুরআন একে বলে বন্ধুসুলভ উপদেশ, যাতে যাদুকরেরা আল্লাহর শাস্তি সম্পর্কে সাবধান হয়। এর ইংরেজি সংস্করণে ওয়াইলাকুমের জায়গায় এসেছে করুণার সুর, তোমাদের জন্য আফসোস।"
+          },
+          {
+            "en": "The two descriptions need not collide. One explains what the word means, the other what the speech was for; setting them side by side like this is done here, not by the commentators. A hard word can open a warning that is meant to spare someone. In 46:17 parents use it to their own child, calling on him to believe, and the reflection on 28:80 follows it in the mouths of people of knowledge. Here, too, what comes straight after woe is something the listeners can stop doing.",
+            "bn": "দুটি বর্ণনার মধ্যে সংঘাত থাকতেই হবে, এমন নয়। একটি বলে শব্দটির অর্থ কী, অন্যটি বলে কথাটার উদ্দেশ্য কী। এভাবে পাশাপাশি বসানোটা এই লেখার, তাফসীরকারদের নয়। কাউকে বাঁচানোর জন্য যে সতর্কবাণী, তার শুরুটাও কড়া শব্দে হতে পারে। ৪৬:১৭ আয়াতে মা-বাবা নিজের সন্তানকেই শব্দটা বলেন, তাকে ঈমানের দিকে ডাকতে গিয়ে। জ্ঞানীদের মুখে শব্দটি কেমন শোনায়, তা আছে ২৮:৮০ আয়াতের আলোচনায়। এখানেও সর্বনাশের কথার ঠিক পরেই আসে এমন এক কাজ, যা শ্রোতারা চাইলেই ছেড়ে দিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Was the Lie?",
+          "bn": "মিথ্যাটা ছিল কোথায়?"
+        },
+        "p": [
+          {
+            "en": "La taftaru 'ala Allahi kadhiban. At-Tabari explains the verb with two others: do not fabricate a lie against Allah, and do not utter it falsely against Him. That settles the word but leaves a question about the scene. The sorcerers had come with ropes and staffs, not with a statement of belief. In what way would their work that day be a lie against Allah?",
+            "bn": "লা তাফতারূ আলাল্লাহি কাযিবা। তাবারী ক্রিয়াটি বোঝান আরও দুটি ক্রিয়া দিয়ে: আল্লাহর নামে মিথ্যা গড়ো না, আর তাঁর নামে মিথ্যা কথা বলো না। শব্দের অর্থ তাতে মেটে, কিন্তু দৃশ্যটা নিয়ে একটা প্রশ্ন থেকে যায়। যাদুকরেরা এসেছিল রশি আর লাঠি নিয়ে, কোনো আকীদার ঘোষণা নিয়ে নয়। তাহলে সেদিনের কাজটা আল্লাহর নামে মিথ্যা হয় কীভাবে?"
+          },
+          {
+            "en": "Ibn Kathir looks at the show itself. Do not, he explains, make people imagine through your works that you are bringing into being things that have no reality, as though they were created when they are not; you would then have lied against Allah. On this reading the lie needs no spoken sentence. A rope made to look alive already says something untrue about what has been created. The surah soon shows such an appearance: in 20:66 the ropes and staffs seemed, by their magic, to be moving.",
+            "bn": "ইবন কাসীরের নজর খোদ প্রদর্শনীটার দিকে। তাঁর ব্যাখ্যা: তোমাদের কারসাজি দিয়ে মানুষকে এমন ধারণা দিয়ো না যে তোমরা কিছু সৃষ্টি করছ, অথচ সেসবের কোনো বাস্তবতা নেই। যা সৃষ্ট নয়, তাকে সৃষ্ট বলে দেখালে তোমরা আল্লাহর নামেই মিথ্যা বললে। এই পাঠে মিথ্যার জন্য মুখের কথা লাগে না। রশিকে জ্যান্ত দেখানো মানেই সৃষ্টি নিয়ে একটা অসত্য কথা বলে ফেলা। একটু পরেই সূরাটি তেমন দৃশ্য দেখায়: ২০:৬৬ আয়াতে যাদুর কারণে রশি আর লাঠিগুলোকে চলন্ত মনে হলো।"
+          },
+          {
+            "en": "Al-Qurtubi names three things: do not fabricate lies against Him, do not associate partners with Him, and do not say of the miracles that they are magic. The last already has a voice in the surah, since in 20:57 Pharaoh speaks to Musa (AS) of 'your magic'. As-Sa'di looks at what the craft was serving: do not use your magic to support the falsehood you are upon, contending with the truth and inventing a lie against Allah.",
+            "bn": "কুরতুবী তিনটি জিনিসের কথা বলেন: তাঁর নামে মিথ্যা গড়ো না, তাঁর সঙ্গে শরিক কোরো না, আর মুজিযাকে যাদু বোলো না। শেষ কথাটা এ সূরায় আগেই একজনের মুখে শোনা গেছে: ২০:৫৭ আয়াতে ফেরাউন মূসা (আঃ)-কে বলেছিল 'তোমার যাদু'। সা'দী দেখেন বিদ্যাটা কার কাজে লাগছে: তোমরা যে বাতিলের উপর আছ, যাদু দিয়ে তাকে সাহায্য কোরো না, সত্যের সঙ্গে পাল্লা দিয়ো না, আল্লাহর নামে মিথ্যা বানিয়ো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Down to the Last Hair",
+          "bn": "শেষ চুলটি পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Fa-yushitakum bi-'adhab: or He will wipe you out with a punishment. At-Tabari's own gloss is that He will uproot you with a destruction and make an end of you. The reports he lists stand close together. Ibn Abbas (RA) and as-Suddi say, He will destroy you. Qatada says, He will uproot you, and a second chain from him adds, and so destroy you. Al-Baghawi has 'destroy' from Muqatil and al-Kalbi. Ibn Zayd presses hardest: a destruction with no remnant, for what is wiped out in this way has nothing left of it. Ibn Kathir reads it the same way.",
+            "bn": "ফাইউসহিতাকুম বিআযাব: তাহলে তিনি শাস্তি দিয়ে তোমাদের নিশ্চিহ্ন করে দেবেন। তাবারীর নিজের ব্যাখ্যা, ধ্বংস দিয়ে তিনি তোমাদের সমূলে উপড়ে ফেলবেন, শেষ করে দেবেন। তিনি যে বর্ণনাগুলো আনেন, সেগুলো কাছাকাছি। ইবন আব্বাস (রাঃ) ও সুদ্দী বলেন, তিনি তোমাদের ধ্বংস করবেন। কাতাদা বলেন, তোমাদের উপড়ে ফেলবেন। তাঁর থেকে দ্বিতীয় একটি সূত্রে বাড়তি আছে: আর এভাবে ধ্বংস করবেন। বাগাভী মুকাতিল ও কালবী থেকে আনেন 'ধ্বংস'। সবচেয়ে বেশি জোর দেন ইবন যায়েদ: এমন ধ্বংস, যাতে কিছুই বাকি থাকে না, কারণ এভাবে যা মুছে ফেলা হয় তার আর অবশিষ্ট থাকে না। ইবন কাসীরও এভাবেই পড়েন।"
+          },
+          {
+            "en": "Al-Qurtubi gives the picture beneath the verb: its origin is istiqsa' ash-sha'r, taking off hair to the very last of it. At-Tabari shows the verb used of wealth, when time has destroyed what a man owned. Both quote a line of the poet al-Farazdaq, in which a biting time leaves nothing of wealth except what is mushat or mujallaf, and the first of those is a participle of this very verb. The related noun suht, unlawful gain, is taken up in the reflection on 5:62.",
+            "bn": "ক্রিয়াটির তলায় যে ছবি, কুরতুবী তা দেখান: মূলে এর অর্থ ইস্তিকসাউশ শা'র, শেষটুকু পর্যন্ত চুল তুলে ফেলা। তাবারী দেখান, সম্পদের বেলায়ও ক্রিয়াটি চলে, যখন সময়ের আঘাতে কারও সহায়-সম্পত্তি শেষ হয়ে যায়। দুজনেই কবি ফারাযদাকের একটি পঙ্‌ক্তি আনেন। সেখানে দুঃসময়ের কামড়ে সম্পদের কিছুই থাকে না, থাকে শুধু যা মুসহাত কিংবা মুজাল্লাফ। প্রথম শব্দটি এই ক্রিয়া থেকেই গড়া। একই পরিবারের বিশেষ্য সুহত, মানে হারাম উপার্জন, তার আলোচনা আছে ৫:৬২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Vowellings, Both Correct",
+          "bn": "দুই উচ্চারণ, দুটিই সঠিক"
+        },
+        "p": [
+          {
+            "en": "The verb is recited in two ways. Al-Baghawi names the readers: Hamza, al-Kisa'i and Hafs read fa-yushitakum, with a damma on the ya and a kasra on the ha, while the rest read fa-yashatakum, with a fatha on both. At-Tabari sorts them by region. The general body of readers in Madina and Basra, with some in Kufa, took the fatha, and the general body of Kufan readers took the damma. The first form comes from ashata and the second from sahata.",
+            "bn": "ক্রিয়াটি পড়া হয় দুইভাবে। বাগাভী কারীদের নাম বলেন: হামযা, কিসাঈ ও হাফস পড়েন ফাইউসহিতাকুম, ইয়া-তে পেশ আর হা-তে যের দিয়ে। বাকিরা পড়েন ফাইয়াসহাতাকুম, দুই হরফেই যবর দিয়ে। তাবারী ভাগ করেন এলাকা ধরে। মদীনা ও বসরার কারীরা সাধারণভাবে, আর কুফার কেউ কেউ, পড়েছেন যবর দিয়ে। কুফার কারীরা সাধারণভাবে পড়েছেন পেশ দিয়ে। প্রথম রূপটি এসেছে আসহাতা থেকে, দ্বিতীয়টি সাহাতা থেকে।"
+          },
+          {
+            "en": "No difference of meaning hangs on this. Al-Qurtubi says the two verbs carry a single sense. At-Tabari calls them two well-known readings and two recognised dialects with the same meaning, so whoever recites either is right. He still has a favourite and says why: the fatha pleases him more, because it is the speech of the people of al-'Aliya and the more eloquent, while the damma belongs to Najd. That liking is his own; both readings stand, and none is preferred here.",
+            "bn": "এতে অর্থের কোনো হেরফের হয় না। কুরতুবী বলেন, দুটি ক্রিয়ার অর্থ একই। তাবারী বলেন, দুটিই সুপরিচিত কিরাআত, দুটিই চেনা আঞ্চলিক রূপ, অর্থও এক। তাই যে যেটাই পড়ুক, সে ঠিক পড়েছে। তবু তাঁর নিজের একটা পছন্দ আছে, কারণটাও তিনি জানান। যবরের পাঠ তাঁর বেশি ভালো লাগে, কারণ এটি আলিয়া অঞ্চলের মানুষের ভাষা এবং বেশি প্রাঞ্জল, আর পেশের রূপটি নজদের। পছন্দটা তাঁর নিজের। দুটি পাঠই বহাল, এখানে কোনোটিকে এগিয়ে রাখা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Punishment Waits on a Choice",
+          "bn": "শাস্তি ঝুলে আছে সিদ্ধান্তের উপর"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi notes that yushitakum stands in the subjunctive as the answer to a prohibition. In plain terms: do not do this, or that will follow. The form ties the punishment to the lie. Musa (AS) is not announcing a verdict already passed on the people in front of him; he is telling them what one road leads to while they still stand at its start. That conclusion is drawn here from the grammar he records.",
+            "bn": "কুরতুবী জানান, ইউসহিতাকুম ক্রিয়াটির শেষে যবর এসেছে নিষেধের জবাব হিসেবে। সোজা কথায়: এটা কোরো না, করলে ওটা ঘটবে। এই গড়ন শাস্তিকে বেঁধে দেয় মিথ্যার সঙ্গে। মূসা (আঃ) সামনের মানুষগুলোকে শোনাচ্ছেন না যে তাদের রায় হয়ে গেছে। তিনি বলছেন একটা পথ কোথায় গিয়ে ঠেকে, আর তারা তখনো সেই পথের শুরুতেই দাঁড়িয়ে। সিদ্ধান্তটা এখানে টানা হলো তাঁর দেওয়া ব্যাকরণের কথাটুকু থেকে।"
+          },
+          {
+            "en": "Whose punishment is it? Al-Qurtubi, as-Sa'di and the Muyassar all add the same words after bi-'adhab: min 'indihi, from Him. Musa (AS) does not threaten the sorcerers with anything of his own, not his staff, not his people, not revenge for what they came to do. He says where the lie would leave them with Allah, and stops. In 20:44 he and Harun (AS) had been told to speak gently to Pharaoh; here the words are stern, yet they still leave the outcome in Allah's hands.",
+            "bn": "শাস্তিটা কার? কুরতুবী, সা'দী আর মুয়াসসার, সবাই বিআযাব শব্দের পরে একই কথা জুড়ে দেন: মিন ইনদিহি, তাঁর পক্ষ থেকে। মূসা (আঃ) যাদুকরদের নিজের কোনো কিছুর ভয় দেখান না। লাঠির ভয় নয়, নিজের কওমের ভয় নয়, তারা যা করতে এসেছে তার প্রতিশোধের ভয়ও নয়। মিথ্যাটা আল্লাহর সামনে তাদের কোথায় দাঁড় করাবে, সেটুকু বলেই তিনি থামেন। ২০:৪৪ আয়াতে তাঁকে আর হারূন (আঃ)-কে বলা হয়েছিল ফেরাউনের সঙ্গে নরম ভাষায় কথা বলতে। এখানে ভাষা কঠিন, তবু পরিণতি তিনি আল্লাহর হাতেই রেখে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither the Prize nor Safety",
+          "bn": "পুরস্কারও নয়, নিরাপত্তাও নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-qad khaba mani-ftara. At-Tabari explains: whoever fabricates a lie and speaks it does not gain, by that lie, the thing he sought and hoped to reach through it. The failure is measured against the liar's own aim. Al-Qurtubi says he has lost and perished, and then that he has missed mercy and reward, whoever claims about Allah what He gave no permission for. The reflection on 91:10 stays longer with khaba itself.",
+            "bn": "ওয়া কাদ খাবা মানিফতারা। তাবারীর ব্যাখ্যা: যে মিথ্যা গড়ে আর তা বলে বেড়ায়, সেই মিথ্যা দিয়ে সে যা চেয়েছিল, যা পাওয়ার আশা করেছিল, তা সে পায় না। ব্যর্থতার মাপ এখানে মিথ্যাবাদীর নিজের লক্ষ্য দিয়েই। কুরতুবী বলেন, সে ক্ষতিগ্রস্ত হলো, ধ্বংস হলো। এরপর বলেন, আল্লাহ যার অনুমতি দেননি, তাঁর নামে তা যে দাবি করে, সে রহমত আর সওয়াব দুটোই হারায়। খাবা শব্দটি নিয়ে আরও কথা আছে ৯১:১০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di fills in what these particular people were hoping for. Your effort and your invention will come to nothing, he paraphrases, so you will not reach the victory and the standing with Pharaoh and his nobles that you seek, nor will you be safe from Allah's punishment. The hope he describes can be heard in another surah: in 26:41 they ask Pharaoh about a reward, and in 26:42 he promises to bring them near. As-Sa'di counts a double loss, the prize and the safety.",
+            "bn": "ঠিক এই মানুষগুলো কী আশা করছিল, সা'দী তা খুলে বলেন। তাঁর ভাষ্যে: তোমাদের চেষ্টা আর বানানো কথা বৃথা যাবে। যে বিজয় চাও, ফেরাউন আর তার অমাত্যদের কাছে যে মর্যাদা চাও, তা পাবে না, আল্লাহর শাস্তি থেকেও বাঁচবে না। এই আশার কথা শোনা যায় আরেক সূরায়। ২৬:৪১ আয়াতে তারা ফেরাউনকে পুরস্কারের কথা জিজ্ঞেস করে, আর ২৬:৪২ আয়াতে সে তাদের কাছের লোক বানানোর কথা দেয়। সা'দীর হিসাবে ক্ষতি তাই দুই দিকেই, পুরস্কারও গেল, নিরাপত্তাও গেল।"
+          },
+          {
+            "en": "Look at the person of the verbs. Woe to you, do not invent, He will wipe you out: all of that is said to the people standing there. Then the sentence turns to man, whoever, and repeats the verb it began with, iftara. The closing words name no sorcerer. They state a rule, and 10:69 states it again: those who invent falsehood about Allah will not succeed. This observation, and the link to 10:69, are made here, not by the commentators. How the boast in 20:64 answers the phrase is told there.",
+            "bn": "এবার দেখুন, কথাগুলো কাকে বলা। তোমাদের সর্বনাশ হোক, মিথ্যা বানিয়ো না, তিনি তোমাদের নিশ্চিহ্ন করবেন: এর সবটাই সামনে দাঁড়ানো মানুষগুলোকে বলা। তারপর বাক্যটি ঘুরে যায় 'মান'-এর দিকে, মানে যে-ই হোক, আর শুরুর ক্রিয়াটাই আবার আনে, ইফতারা। শেষ কথাটায় কোনো যাদুকরের নাম নেই। ওটা একটা নিয়ম, আর ১০:৬৯ আয়াতেও নিয়মটি আছে: যারা আল্লাহর নামে মিথ্যা বানায়, তারা সফল হবে না। এ পর্যবেক্ষণ আর ১০:৬৯ আয়াতের সঙ্গে যোগটা এই লেখার, তাফসীরকারদের নয়। ২০:৬৪ আয়াতের বড়াইটা এ কথার কী জবাব দেয়, তা ওই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to Them, Not About Others",
+          "bn": "বলা হয়েছিল তাদের, অন্য কাউকে নয়"
+        },
+        "p": [
+          {
+            "en": "What the warning stirred up is the subject of 20:62, and as-Sa'di's account of how deeply it struck is told at 20:73. Ma'arif al-Qur'an adds a remark on why it could: the plain words of prophets penetrate even the most unruly minds. None of the commentaries read here attaches a hadith to this verse or gives an occasion for its revelation, so none is offered.",
+            "bn": "সতর্কবাণীটা কী নাড়া দিল, তা ২০:৬২ আয়াতের বিষয়। কথাটা কত গভীরে লেগেছিল, সে বিষয়ে সা'দীর বিবরণ আছে ২০:৭৩ আয়াতের আলোচনায়। কেন লাগতে পারল, তা নিয়ে মাআরিফুল কুরআন একটা কথা যোগ করে: নবীদের সাদামাটা কথা সবচেয়ে অবাধ্য মনেও ঢুকে যায়। এখানে যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস আনে না, নাযিলের কোনো উপলক্ষও বলে না। তাই এখানেও তেমন কিছু দেওয়া হলো না।"
+          },
+          {
+            "en": "One thing needs saying plainly. The verse records what Musa (AS) said to particular people on a particular day. It describes what the text describes and licenses nothing against any living person or community. It gives no one grounds to accuse a neighbour of magic or of lying against Allah, to call down ruin on an opponent, or to treat any nation as the heirs of that crowd. The punishment it speaks of is Allah's alone. And in 20:70 the sorcerers who had been warned fall down in prostration and believe.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। মূসা (আঃ) নির্দিষ্ট এক দিনে নির্দিষ্ট কিছু মানুষকে যা বলেছিলেন, আয়াতটি তা-ই তুলে ধরে। আয়াতে যা আছে, তা কেবল সেটুকুরই বর্ণনা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। প্রতিবেশীকে যাদুর অপবাদ দেওয়া, তাকে আল্লাহর নামে মিথ্যাবাদী বলা, প্রতিপক্ষের সর্বনাশ ডাকা কিংবা কোনো জাতিকে সেই ভিড়ের উত্তরসূরি ভাবা, এর কোনোটারই ভিত্তি এ আয়াত নয়। যে শাস্তির কথা এখানে আছে, তা একা আল্লাহর হাতে। আর যে যাদুকরদের সতর্ক করা হয়েছিল, ২০:৭০ আয়াতে তারাই সিজদায় লুটিয়ে পড়ে ঈমান আনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Borrowing His Name",
+          "bn": "তাঁর নাম ধার করা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's closing phrase carries the verse well beyond Egypt: whoever claims about Allah what He gave no permission for. In 16:116 people are told not to let their tongues declare, this is lawful and this is unlawful, inventing falsehood about Allah. In 7:33 the list of what my Lord has forbidden ends with saying about Allah what you do not know. The link from those two verses to 20:61 is made here, not by the commentators.",
+            "bn": "কুরতুবীর শেষ কথাটা আয়াতকে মিসরের সীমানা পার করিয়ে দেয়: আল্লাহ যার অনুমতি দেননি, তাঁর নামে তা যে দাবি করে। ১৬:১১৬ আয়াতে মানুষকে নিষেধ করা হয়েছে, আল্লাহর নামে মিথ্যা বানিয়ে জিহ্বা যেন বলে না বসে, এটা হালাল আর এটা হারাম। ৭:৩৩ আয়াতে আমার রব যা যা হারাম করেছেন তার তালিকা শেষ হয় এই দিয়ে: আল্লাহ সম্পর্কে এমন কথা বলা, যা তোমরা জানো না। ওই দুই আয়াতের সঙ্গে ২০:৬১ আয়াতের যোগটা এই লেখার, তাফসীরকারদের নয়।"
+          },
+          {
+            "en": "In ordinary life it can be small. Someone tells a grieving family that Allah is punishing them. Someone passes on a ruling because it wins the argument, without asking where it came from. Someone presents a private hunch as what Allah has decided for another person's marriage or work. Each borrows His name for something He has not said. The remedy is small too: say I do not know, check before sharing, and call my opinion my opinion.",
+            "bn": "রোজকার জীবনে ব্যাপারটা ছোট চেহারায় আসে। শোকে ভেঙে পড়া পরিবারকে কেউ বলে বসে, আল্লাহ তোমাদের শাস্তি দিচ্ছেন। তর্কে জেতা যায় বলে কেউ একটা ফতোয়া ছড়িয়ে দেয়, কোথা থেকে এল সে খোঁজ নেয় না। কেউ নিজের মনের ধারণাকে চালিয়ে দেয় অন্যের বিয়ে বা চাকরির ব্যাপারে আল্লাহর ফয়সালা বলে। প্রতিবারই তাঁর নাম ধার করা হলো এমন কিছুর জন্য, যা তিনি বলেননি। প্রতিকারও ছোট: জানি না বলতে শেখা, ছড়ানোর আগে যাচাই করা, আর নিজের মতকে নিজের মত বলা।"
+          },
+          {
+            "en": "Then there is the speaker's own example. These people had been brought to defeat Musa (AS), and what he tells them in this verse concerns their danger, not his. Most of us, facing an opponent about to make a serious mistake, are tempted to stay quiet and let it happen. The verse suggests a different use for the last quiet moment before a contest: say plainly what the wrong will cost the person doing it, while it can still be put down.",
+            "bn": "আর আছে যিনি বলছেন, তাঁর দৃষ্টান্ত। এই মানুষগুলোকে আনা হয়েছিল মূসা (আঃ)-কে হারাতে। অথচ এ আয়াতে তিনি তাদের যা বলেন, তা তাদেরই বিপদ নিয়ে, নিজের বিপদ নিয়ে নয়। প্রতিপক্ষ বড় কোনো ভুল করতে যাচ্ছে দেখলে আমাদের অনেকেরই ইচ্ছা হয় চুপ থাকতে, যা হওয়ার হোক। প্রতিযোগিতার আগের শেষ নীরব মুহূর্তটা আয়াতটি অন্য কাজে লাগাতে শেখায়। অন্যায়টা যে করছে, তাকে সোজাসুজি বলা যায় এর দাম তাকেই কত দিতে হবে, যখন তা ছেড়ে দেওয়ার সময় এখনো আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "20:62": {
     "sections": [
       {

@@ -69683,6 +69683,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Make your plans and call others to good work, but remember that you have not seen what the night has changed; leave the morning with Allah, and never read another's loss as a verdict.",
     "lessonBn": "পরিকল্পনা করুন, ভালো কাজে অন্যকেও ডাকুন, তবে মনে রাখুন রাত কী বদলে দিয়েছে তা আপনি দেখেননি। সকালটা আল্লাহর হাতে ছেড়ে দিন, আর অন্যের ক্ষতিকে কখনো রায় হিসেবে পড়বেন না।"
+  },
+  "20:61": {
+    "reflectionEn": "A crowd has gathered, the ropes are ready, and the man they have come to defeat speaks first. He does not boast and he does not bargain. He tells them they are in danger: do not make up a lie against Allah, or it will end you, and whoever makes one up has already lost. Nothing has been thrown yet. There is still time to put the ropes down. I hear two questions in it. Do I ever lean on Allah's name to win something, saying He wants this or He is angry at that, when I do not know? And when someone against me is heading for harm, do I warn them while they can still stop, or wait quietly for them to fall?",
+    "reflectionBn": "ভিড় জমে গেছে, রশিগুলো তৈরি। আর যাঁকে হারাতে সবাই এসেছে, আগে কথা বলছেন তিনিই। কোনো বড়াই নেই, কোনো দরকষাকষিও নেই। তিনি জানিয়ে দেন, বিপদটা তাদেরই: আল্লাহর নামে মিথ্যা বানিয়ো না, বানালে তা তোমাদের শেষ করে দেবে, আর যে বানায় সে তো হেরেই গেছে। এখনো কিছু ছোড়া হয়নি। রশি নামিয়ে রাখার সময় তখনো আছে। এর ভেতরে আমি দুটি প্রশ্ন শুনি। কিছু একটা জিততে গিয়ে আমি কি কখনো আল্লাহর নামের উপর ভর করি? না জেনেই কি বলে ফেলি, তিনি এটা চান, ওটাতে তিনি নারাজ? আর আমার বিপক্ষের কেউ যখন ক্ষতির দিকে এগোয়, থামার সময় থাকতে আমি কি তাকে সাবধান করি, নাকি চুপচাপ তার পড়ে যাওয়ার অপেক্ষায় থাকি?",
+    "pointsEn": [
+      "When did I last say that Allah wants something, or is angry about something, without knowing it?",
+      "What have I passed on as religion because it suited my side, before checking whether it was true?",
+      "Is there anything in how I present myself that is made to look more real than it is?",
+      "Who is about to harm themselves by a wrong, and have I told them plainly while they can still stop?",
+      "When someone gives me a hard warning, do I look at what it says, or only at who is saying it?"
+    ],
+    "pointsBn": [
+      "না জেনেই শেষ কবে বলেছি, আল্লাহ এটা চান কিংবা ওটাতে তিনি নারাজ?",
+      "কোন কথাটা সত্য কি না যাচাই না করেই দ্বীনের কথা বলে ছড়িয়ে দিয়েছি, শুধু আমার পক্ষে যায় বলে?",
+      "নিজেকে আমি যেভাবে মানুষের সামনে তুলে ধরি, তাতে কি এমন কিছু আছে যা আসলের চেয়ে বেশি আসল দেখানোর জন্য সাজানো?",
+      "অন্যায় করে কে নিজেরই ক্ষতি করতে যাচ্ছে? থামার সময় থাকতে আমি কি তাকে সোজাসুজি বলেছি?",
+      "কেউ আমাকে কড়া ভাষায় সাবধান করলে আমি কি দেখি সে কী বলছে, নাকি শুধু দেখি কে বলছে?"
+    ],
+    "lessonEn": "Never put Allah's name to what He has not said, however much it would win you, and when others are about to, warn them while they can still stop.",
+    "lessonBn": "যত লাভই হোক, আল্লাহ যা বলেননি তা কখনো তাঁর নামে চালাবেন না। আর কেউ তা করতে গেলে থামার সময় থাকতেই তাকে সাবধান করুন।"
   }
 };
 
