@@ -68125,6 +68125,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer what is said to you, not the person who says it; and when people give you a hurtful name, remember that Allah calls the one they mocked His servant.",
     "lessonBn": "কেউ কিছু বললে মানুষটাকে নয়, তার কথাটা বিচার করুন। আর লোকে কষ্টের নামে ডাকলে মনে রাখুন, যাঁকে তারা বিদ্রূপ করেছিল, আল্লাহ তাঁকে বলেছেন নিজের বান্দা।"
+  },
+  "56:34": {
+    "reflectionEn": "The Qur'an has been listing what waits for the people of the right: trees, shade, running water, fruit that never ends. The last item is something to lie down on, and all it says is that it is raised. After a life of standing, carrying, waiting and getting up again, they are given a place to rest, and it is a place of honour. Most of us end the day tired, and not every bed is soft, nor every sleep peaceful. This verse does not blame anyone for wanting comfort. It tells us where comfort is complete. So I can thank Allah for the bed I have tonight, remember those who have none, and ask whether today's tiredness was spent on something that leads to that rest.",
+    "reflectionBn": "ডান দিকের লোকদের জন্য কী অপেক্ষা করছে, কুরআন একে একে তা বলে যাচ্ছে: গাছ, ছায়া, বয়ে চলা পানি, অফুরন্ত ফল। তালিকার শেষে আসে গা এলিয়ে দেওয়ার বিছানা। আর তার সম্পর্কে শুধু এটুকুই বলা হয় যে তা উঁচু। সারা জীবন দাঁড়িয়ে থাকা, বোঝা টানা, অপেক্ষা করা আর বারবার উঠে দাঁড়ানোর পর তাঁরা পাবেন বিশ্রামের জায়গা, আর সে জায়গা সম্মানের। আমাদের বেশিরভাগের দিন শেষ হয় ক্লান্তিতে। সবার বিছানা নরম নয়, সবার ঘুমও শান্তির নয়। আরাম চাওয়ার জন্য এ আয়াত কাউকে দোষ দেয় না। শুধু বলে দেয়, আরাম পূর্ণ হয় কোথায়। তাই আজ রাতে যে বিছানা পেয়েছি তার জন্য আল্লাহর শুকরিয়া আদায় করি, যাদের বিছানা নেই তাদের কথা মনে করি, আর নিজেকে জিজ্ঞেস করি: আজকের ক্লান্তি কি এমন কোনো কাজে গেল, যা ওই বিশ্রামের দিকে নিয়ে যায়?",
+    "pointsEn": [
+      "What made me tired today, and would I be glad to find it in my record?",
+      "When did I last thank Allah for a bed, a roof and a night's sleep, before asking Him for more?",
+      "Who near me has nowhere decent to sleep, and what could I do about it this week?",
+      "Do I look for my worth in how high I sit among people, or in what Allah may raise me to?",
+      "If my rest here is short or broken, does the promise of complete rest change how I carry it?"
+    ],
+    "pointsBn": [
+      "আজ কোন কাজে আমি ক্লান্ত হলাম? আমলনামায় সেটা দেখলে কি আমার ভালো লাগবে?",
+      "আল্লাহর কাছে আরও কিছু চাওয়ার আগে, একটা বিছানা, একটা ছাদ আর এক রাতের ঘুমের জন্য শেষ কবে শুকরিয়া আদায় করেছি?",
+      "আমার আশেপাশে কার ঘুমানোর মতো একটা ভালো জায়গা নেই? এ সপ্তাহে তার জন্য আমি কী করতে পারি?",
+      "নিজের দাম আমি কোথায় খুঁজি: মানুষের মাঝে কত উঁচুতে বসলাম তাতে, নাকি আল্লাহ আমাকে কোথায় তুলতে পারেন তাতে?",
+      "এখানে আমার বিশ্রাম যদি কম হয় বা বারবার ভেঙে যায়, পূর্ণ বিশ্রামের ওয়াদা কি তা সয়ে নেওয়ার ধরনটা বদলে দেয়?"
+    ],
+    "lessonEn": "Complete rest is promised to the people of the right; be thankful for the bed you have tonight, and spend your strength on what leads to that rest.",
+    "lessonBn": "পূর্ণ বিশ্রামের ওয়াদা ডান দিকের লোকদের জন্য। আজ রাতের বিছানাটুকুর জন্য শুকরিয়া আদায় করুন, আর নিজের শক্তি খরচ করুন এমন কাজে, যা ওই বিশ্রামের দিকে নিয়ে যায়।"
   }
 };
 

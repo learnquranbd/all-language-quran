@@ -2835,6 +2835,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Gift on the List",
+          "bn": "তালিকার শেষ উপহার"
+        },
+        "p": [
+          {
+            "en": "Wa-furushin marfu'a: and furnishings raised high. Two Arabic words, joined by \"and\" to everything before them. The question of 56:27, what are the people of the right, has been answered since 56:28 with trees, shade, water and fruit. This is the last thing named before 56:35 turns to those whom Allah has brought into being. At-Tabari fills in what the short phrase leaves unsaid: and for them in it are raised furush. A list that began under the branches ends with a place to lie down.",
+            "bn": "ওয়া ফুরুশিন মারফূআহ: আর উঁচু করা বিছানা। আরবিতে মাত্র দুটি শব্দ, 'আর' দিয়ে আগের সবকিছুর সঙ্গে জোড়া। ডান দিকের লোকেরা কেমন, ৫৬:২৭ আয়াতের এ প্রশ্নের জবাব চলছে ৫৬:২৮ থেকে: গাছ, ছায়া, পানি, ফল। এরপর ৫৬:৩৫ আয়াতে কথা ঘুরে যায় তাদের দিকে, আল্লাহ যাদের সৃষ্টি করেছেন। তার আগে শেষ যে জিনিসের নাম আসে, তা এই বিছানা। ছোট বাক্যটি যা মুখে বলেনি, তাবারী তা পূরণ করে দেন: আর সেখানে তাদের জন্য আছে উঁচু ফুরুশ। যে তালিকা শুরু হয়েছিল গাছের ডালের নিচে, তা শেষ হলো গা এলিয়ে দেওয়ার জায়গায় এসে।"
+          },
+          {
+            "en": "Furush is the plural of firash. Ma'arif al-Qur'an gives its meanings as bed, couch and mattress, and al-Qurtubi and al-Baghawi note the same plural where the word comes at 55:54. The second word, marfu'a, Ma'arif explains as upraised or elevated. Neither word says how high, above what, or raised by whom. Those gaps are where the commentators work. Some look at what lies beneath the bedding and some at how it is piled. One report speaks of its height. And some ask whether furush means bedding here at all.",
+            "bn": "ফুরুশ হলো ফিরাশ শব্দের বহুবচন। মাআরিফুল কুরআন এর অর্থ দেয় বিছানা, পালঙ্ক ও তোশক। ৫৫:৫৪ আয়াতে শব্দটি এলে কুরতুবী ও বাগাভীও একই বহুবচনের কথা বলেন। দ্বিতীয় শব্দ মারফূআহ, মাআরিফের ব্যাখ্যায় যা উঁচু করা বা উপরে তোলা। কত উঁচু, কিসের উপরে, কে উঁচু করল, শব্দ দুটির কোনোটিই তা বলে না। তাফসীরকারেরা কাজ করেন ঠিক এই ফাঁকগুলোতে। কেউ দেখেন বিছানার নিচে কী আছে, কেউ দেখেন বিছানা কীভাবে সাজানো। একটি বর্ণনা আসে তার উচ্চতা নিয়ে। আবার কেউ জিজ্ঞেস করেন, এখানে ফুরুশ মানে আদৌ বিছানা কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Bedding Rests Upon",
+          "bn": "বিছানা কিসের উপর পাতা"
+        },
+        "p": [
+          {
+            "en": "The first answer is the simplest. Al-Baghawi opens with a short saying he gives from 'Ali (RA), without a chain: raised furush, upon the couches. The Muyassar, which explains 56:27 to 56:34 in one run, ends on the same note: furush raised upon the couches. On this reading the word tells us where the bedding lies. It is not spread on the ground; it has been lifted onto a frame. Being raised is a matter of position here, before it is a matter of distance.",
+            "bn": "প্রথম জবাবটাই সবচেয়ে সহজ। বাগাভী শুরু করেন আলী (রাঃ)-এর একটি ছোট উক্তি দিয়ে, কোনো সনদ ছাড়া: উঁচু ফুরুশ, অর্থাৎ পালঙ্কের উপর। মুয়াসসার ৫৬:২৭ থেকে ৫৬:৩৪ পর্যন্ত এক টানে ব্যাখ্যা করে, আর শেষ করে একই কথায়: পালঙ্কের উপর তোলা ফুরুশ। এ ব্যাখ্যায় শব্দটি বলে দেয় বিছানা কোথায় পাতা। মাটিতে বিছানো নয়, কাঠামোর উপর তুলে রাখা। এখানে উঁচু হওয়া মানে আগে জায়গার কথা, তারপর দূরত্বের কথা।"
+          },
+          {
+            "en": "As-Sa'di agrees about the place and says more. The furush, he writes, are raised above the couches to a great height, and they are of silk, gold, pearls and what no one knows but Allah. He gives no figure for the height and no source for the materials. His last phrase matters as much as the list before it, because it admits that the description runs out. The Qur'an speaks of furush in the Garden from another side at 55:54, by their linings, and the reflection on that verse follows what the commentators say there.",
+            "bn": "জায়গার ব্যাপারে সা'দী একমত, তবে তিনি আরও কিছু বলেন। তাঁর কথায়, ফুরুশগুলো পালঙ্কের উপর অনেক উঁচু করে তোলা, আর সেগুলো রেশম, সোনা, মুক্তা এবং এমন সব জিনিসের, যা আল্লাহ ছাড়া কেউ জানে না। উচ্চতার কোনো সংখ্যা তিনি দেন না, উপকরণগুলোর কোনো সূত্রও দেন না। তালিকার মতোই জরুরি তাঁর শেষ কথাটি, কারণ তাতে মেনে নেওয়া হয় যে বর্ণনা এক জায়গায় এসে ফুরিয়ে যায়। জান্নাতের ফুরুশের কথা কুরআন আরেক দিক থেকে বলে ৫৫:৫৪ আয়াতে, তার ভেতরের আস্তর দিয়ে। তাফসীরকারেরা সেখানে কী বলেন, তা আছে ওই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tall Like a Raised Building",
+          "bn": "উঁচু দালানের মতো উঁচু"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the word from the bedding itself. The furush are tall, he says, one above another, and he compares them with an ordinary expression: as one says, a raised building. The comparison is helpful. A building is not called raised because it was set on top of something else. It is raised because one course was laid on another until it stood high. In the same way, on his reading, the height belongs to the bedding, layer upon layer, and not to what is underneath it.",
+            "bn": "তাবারী শব্দটির ব্যাখ্যা খোঁজেন বিছানার নিজের মধ্যেই। তাঁর কথায়, ফুরুশগুলো লম্বা হয়ে উঠেছে, একটির উপর আরেকটি। তুলনা দেন মানুষের মুখের একটি চেনা কথা দিয়ে: যেমন বলা হয়, উঁচু দালান। তুলনাটা কাজে লাগে। দালানকে উঁচু বলা হয় অন্য কিছুর উপর বসানো আছে বলে নয়। এক স্তরের উপর আরেক স্তর গাঁথতে গাঁথতে তা উঁচু হয়ে দাঁড়ায়, তাই। তাঁর ব্যাখ্যায় বিছানার ব্যাপারটাও তেমন। উচ্চতাটা বিছানার নিজের, পরতের উপর পরত, নিচে যা আছে তার নয়।"
+          },
+          {
+            "en": "Al-Baghawi reports the same from a group of the commentators, whom he does not name: one above another, so they are raised and high. He places it straight after the saying from 'Ali and does not choose between them. The two could both be true, since layered bedding can also lie on a couch, yet they explain the word differently. Ibn Kathir's own gloss stays out of the question. He uses three words, 'aliya, wati'a, na'ima: high, comfortable to lie on, and soft. Height, in his line, comes together with ease.",
+            "bn": "বাগাভী একদল তাফসীরকারের কাছ থেকে একই কথা আনেন, তবে তাঁদের নাম বলেন না: একটির উপর আরেকটি, তাই তা উঁচু ও উন্নত। আলীর উক্তির ঠিক পরেই তিনি কথাটি রাখেন, দুটির মধ্যে কোনোটি বেছে নেন না। দুটিই একসঙ্গে সত্য হতে পারে, কারণ পরতে পরতে সাজানো বিছানা পালঙ্কের উপরও থাকতে পারে। তবু শব্দটির ব্যাখ্যা দুটিতে দুই রকম। ইবন কাসীর নিজের ব্যাখ্যায় এ প্রশ্নে যান না। তিনি তিনটি শব্দ বলেন, আলিয়া, ওয়াতীআ, নাইমা: উঁচু, শুতে আরামের, আর নরম। তাঁর কথায় উচ্চতা আসে আরামকে সঙ্গে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Reasons Offered Together",
+          "bn": "একসঙ্গে তিনটি কারণ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an gathers the possibilities into a numbered list. The couches may be called raised because the place itself is high; or because the mattresses are not on the ground but on thrones or beds; or because they are themselves thick, and of high quality. The second is the reading al-Baghawi gives from 'Ali, and the third stands near at-Tabari's layers. The first is different: the bedding is high because the place that holds it is high. Ma'arif presents these as several possible reasons and does not settle on one.",
+            "bn": "মাআরিফুল কুরআন সম্ভাবনাগুলো একে একে সাজিয়ে দেয়। পালঙ্ককে উঁচু বলা হতে পারে, কারণ জায়গাটাই উঁচু। অথবা তোশকগুলো মাটিতে নয়, সিংহাসন বা খাটের উপর পাতা, তাই। অথবা সেগুলো নিজেরাই পুরু আর উন্নত মানের, তাই। দ্বিতীয়টি সেই ব্যাখ্যা, যা বাগাভী আলীর কাছ থেকে আনেন। তৃতীয়টি তাবারীর পরতে পরতে সাজানোর কাছাকাছি। প্রথমটি আলাদা: বিছানা উঁচু, কারণ যে জায়গায় তা পাতা সেটাই উঁচু। মাআরিফ এগুলোকে কয়েকটি সম্ভাব্য কারণ হিসেবে রাখে, কোনো একটিতে স্থির হয় না।"
+          },
+          {
+            "en": "The same word returns at 88:13, where it describes surur, couches, and not what is spread on them. As-Sa'di joins two of these reasons there: the seats are high in themselves, and high through the soft furnishings laid over them. The reflection on 88:13 takes up that verse in full. So the Qur'an uses marfu'a for the frame in one surah and for the bedding in this one. Earlier in al-Waqi'ah the couches of the foremost are named at 56:15, and there the word for them is mawduna, which at-Tabari explains as woven, and not marfu'a.",
+            "bn": "একই শব্দ ফিরে আসে ৮৮:১৩ আয়াতে। সেখানে তা সুরুর, অর্থাৎ পালঙ্কের বর্ণনা, পালঙ্কের উপর যা পাতা থাকে তার নয়। সা'দী সেখানে দুটি কারণ একসঙ্গে জোড়েন: আসনগুলো নিজেরাই উঁচু, আবার উপরে বিছানো নরম ফুরুশের কারণেও উঁচু। আয়াতটির পুরো আলোচনা আছে ৮৮:১৩ আয়াতের পাতায়। তাহলে কুরআন মারফূআহ শব্দটি এক সূরায় বলে পালঙ্কের জন্য, আর এ সূরায় বলে বিছানার জন্য। আল-ওয়াকিয়াতেই এর আগে, ৫৬:১৫ আয়াতে, অগ্রগামীদের পালঙ্কের কথা এসেছে। সেখানে তার বর্ণনায় শব্দটি মাওদূনা, মারফূআহ নয়। তাবারী মাওদূনার অর্থ বলেন বোনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report About the Height",
+          "bn": "উচ্চতা নিয়ে একটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "One narration speaks about these two words directly. At-Tirmidhi records it in two places of his Jami' (2540 and 3294), from Abu Sa'id al-Khudri (RA), and its subject is how high the furush are. In the first place at-Tirmidhi calls it gharib and in the second hasan gharib, and in both he says he knows it only through Rishdin ibn Sa'd. Since the collector himself marks it that way, this page names the report and its subject, leaves its measure unrepeated, and builds nothing on it.",
+            "bn": "এ দুটি শব্দ নিয়ে সরাসরি একটি বর্ণনা আছে। তিরমিযী তাঁর জামে গ্রন্থের দুই জায়গায় (২৫৪০ ও ৩২৯৪) আবু সাঈদ খুদরী (রাঃ) থেকে তা এনেছেন। বিষয় হলো, ফুরুশ কত উঁচু। প্রথম জায়গায় তিরমিযী একে গরীব বলেছেন, দ্বিতীয় জায়গায় হাসান গরীব। দুই জায়গাতেই বলেছেন, রিশদীন ইবন সা'দের সূত্র ছাড়া তিনি এটি জানেন না। সংকলক নিজেই যখন এভাবে চিহ্নিত করেছেন, তখন এ লেখায় শুধু বর্ণনাটির নাম ও বিষয় বলা হলো। মাপটা এখানে তুলে ধরা হলো না, এর উপর কোনো কথাও দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "The commentators who carry it do so in different ways. Al-Qurtubi quotes at-Tirmidhi's word gharib and Ibn Kathir quotes hasan gharib, which matches the two places in the Jami'. At-Tabari brings it through Rishdin and then by a second route, through Ibn Wahb. Al-Baghawi's chain names Abu Hurayra (RA) beside Abu Sa'id. At-Tirmidhi also records how some people of knowledge understood the report: the height is that of the ranks of the Garden, and the furush lie within those ranks. That explanation is theirs, and he passes it on without naming them.",
+            "bn": "যে তাফসীরকারেরা বর্ণনাটি এনেছেন, তাঁরা এনেছেন ভিন্ন ভিন্নভাবে। কুরতুবী তিরমিযীর 'গরীব' কথাটি উদ্ধৃত করেন, ইবন কাসীর উদ্ধৃত করেন 'হাসান গরীব'। জামে গ্রন্থের দুই জায়গার সঙ্গে তা মিলে যায়। তাবারী এটি আনেন রিশদীনের সূত্রে, তারপর ইবন ওয়াহবের মাধ্যমে আরেক সূত্রে। বাগাভীর সনদে আবু সাঈদের পাশে আছে আবু হুরায়রা (রাঃ)-এর নাম। কিছু আলেম বর্ণনাটি কীভাবে বুঝেছেন, তিরমিযী তাও লিখে রেখেছেন: উচ্চতাটা জান্নাতের স্তরগুলোর, আর ফুরুশ আছে সেসব স্তরের মধ্যে। ব্যাখ্যাটি তাঁদেরই। তিরমিযী তাঁদের নাম না বলেই তা পৌঁছে দিয়েছেন।"
+          },
+          {
+            "en": "That Paradise has ranks set far apart is established elsewhere, in a narration of Sahih al-Bukhari (2790) whose wording is given in the reflection on 23:11. It is a general narration, and none of the commentaries read here attaches it to this verse. Ibn Kathir adds a saying of al-Hasan, taken from Ibn Abi Hatim, which counts the height of a man's bed there in years of travel. It is reported as al-Hasan's own word, not as the Prophet's ﷺ, and it is only noted here.",
+            "bn": "জান্নাতে যে অনেক দূরে দূরে সাজানো স্তর আছে, তা অন্য জায়গায় প্রমাণিত, সহীহ বুখারীর একটি বর্ণনায় (২৭৯০)। তার ভাষ্য আছে ২৩:১১ আয়াতের আলোচনায়। সেটি একটি সাধারণ বর্ণনা। এখানে পড়া কোনো তাফসীর তাকে এ আয়াতের সঙ্গে জোড়ে না। ইবন কাসীর ইবন আবী হাতিম থেকে হাসানের একটি উক্তিও আনেন, যাতে সেখানকার একজন মানুষের বিছানার উচ্চতা গোনা হয় সফরের বছর দিয়ে। কথাটি বর্ণিত হয়েছে হাসানের নিজের কথা হিসেবে, নবী ﷺ-এর কথা হিসেবে নয়। এখানে তা শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Furush as a Word for Wives",
+          "bn": "ফুরুশ যখন স্ত্রীদের নাম"
+        },
+        "p": [
+          {
+            "en": "Another reading leaves the bedding behind. Al-Qurtubi records, with the words \"it is said\", that furush here is a figure for the women of the Garden, and that the sense is women high in worth, in their beauty and their perfection. Al-Baghawi reports it in the same way, and explains that the Arabs call a woman firash and libas, bed and garment, by metaphor. Raised, on this reading, means lifted above the women of this world in beauty and merit. Both men place it after the plain reading, and neither calls it the stronger.",
+            "bn": "আরেকটি ব্যাখ্যা বিছানার কথা থেকে সরে আসে। কুরতুবী 'বলা হয়' কথাটি দিয়ে লেখেন, এখানে ফুরুশ বলে রূপক অর্থে জান্নাতের নারীদের বোঝানো হয়েছে। তখন অর্থ দাঁড়ায়, সৌন্দর্যে ও পূর্ণতায় উঁচু মর্যাদার নারী। বাগাভীও একইভাবে কথাটি আনেন। তিনি বুঝিয়ে বলেন, আরবরা রূপক হিসেবে নারীকে ফিরাশ ও লিবাস বলে, মানে বিছানা ও পোশাক। এ ব্যাখ্যায় উঁচু মানে রূপে ও গুণে দুনিয়ার নারীদের চেয়ে উপরে তোলা। দুজনেই একে রাখেন সোজা অর্থটির পরে, আর কেউই একে বেশি শক্তিশালী বলেন না।"
+          },
+          {
+            "en": "The metaphor is one of closeness. At 2:187, where husbands and wives are called a garment for each other, al-Qurtubi relays from Abu 'Ubayd and others that a wife is called a man's garment, his firash and his wrap. He adds a line from ar-Rabi' that looks both ways: they are a firash for you, and you are a cover for them. Ma'arif al-Qur'an recalls a saying of the Prophet ﷺ about lineage in which firash stands for the wife, and says that marfu'a would then mean high-ranking. The figure carries honour, and should be spoken of with honour.",
+            "bn": "রূপকটি আসলে কাছাকাছি থাকার। ২:১৮৭ আয়াতে স্বামী-স্ত্রীকে একে অন্যের পোশাক বলা হয়েছে। সেখানে কুরতুবী আবু উবাইদ ও অন্যদের কাছ থেকে আনেন যে স্ত্রীকে বলা হয় স্বামীর পোশাক, তার ফিরাশ, তার চাদর। রবী'র একটি কথাও তিনি যোগ করেন, যা দুদিকেই তাকায়: তারা তোমাদের জন্য ফিরাশ, আর তোমরা তাদের জন্য আবরণ। মাআরিফুল কুরআন বংশপরিচয় নিয়ে নবী ﷺ-এর একটি কথা মনে করিয়ে দেয়, যেখানে ফিরাশ মানে স্ত্রী। আর বলে, তখন মারফূআহ মানে হবে উঁচু মর্যাদার। এ রূপক সম্মান বহন করে, তাই এর কথা বলতেও হবে সম্মানের সঙ্গে।"
+          },
+          {
+            "en": "Its support comes from what follows. 56:35 says \"We have produced them\", a \"them\" for women whom the verses just before have not named, and both al-Qurtubi and Ma'arif look ahead to that description as evidence for the figure. If furush means bedding, the \"them\" has to be explained in another way, and the reflection on 56:35 sets out how that is done. At-Tabari, Ibn Kathir, as-Sa'di and the Muyassar explain the present verse as bedding and do not raise the figure here. Both readings are left standing on this page.",
+            "bn": "এর সমর্থন আসে পরের কথা থেকে। ৫৬:৩৫ আয়াত বলে, 'আমি তাদের সৃষ্টি করেছি'। এই 'তাদের' বলতে নারীদের বোঝানো হয়েছে, অথচ ঠিক আগের আয়াতগুলোতে তাঁদের নাম আসেনি। কুরতুবী ও মাআরিফ দুজনেই সামনের সেই বর্ণনাকে রূপকটির প্রমাণ হিসেবে দেখেন। ফুরুশ মানে যদি বিছানা হয়, তাহলে 'তাদের' কথাটির ব্যাখ্যা দিতে হয় অন্যভাবে। কীভাবে, তা আছে ৫৬:৩৫ আয়াতের আলোচনায়। তাবারী, ইবন কাসীর, সা'দী ও মুয়াসসার এ আয়াতে বিছানার কথাই বলেন, রূপকটির প্রসঙ্গ তোলেন না। এ লেখায় দুটি ব্যাখ্যাই যার যার জায়গায় রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised in Place or in Rank",
+          "bn": "জায়গায় উঁচু, নাকি মর্যাদায়"
+        },
+        "p": [
+          {
+            "en": "Put side by side, the readings of marfu'a fall into two groups. The couches underneath, the layers, the lofty site: these are all height in place. When furush is taken as a figure, the height becomes a matter of standing. Al-Qurtubi then speaks of women high in worth, al-Baghawi of a raising in beauty and merit, and Ma'arif al-Qur'an of high rank. Sorting them this way is this page's own step. Yet the language has room for both: al-Qurtubi says at 56:3 that the Arabs use lowering and raising for place and for standing alike.",
+            "bn": "পাশাপাশি রাখলে মারফূআহ শব্দের ব্যাখ্যাগুলো দুই ভাগে পড়ে। নিচে পালঙ্ক থাকা, পরতের উপর পরত, কিংবা জায়গাটাই উঁচু হওয়া: এ সবই স্থানের উচ্চতা। ফুরুশকে রূপক ধরলে উচ্চতাটা হয়ে যায় মর্যাদার। তখন কুরতুবী বলেন উঁচু কদরের নারীদের কথা, বাগাভী বলেন রূপে ও গুণে উপরে তোলার কথা, আর মাআরিফুল কুরআন বলে উঁচু মর্যাদার কথা। এভাবে ভাগ করাটা এ লেখার নিজের। তবে ভাষায় দুটিরই জায়গা আছে। ৫৬:৩ আয়াতে কুরতুবী বলেন, আরবরা নামানো ও তোলার কথা জায়গার বেলায়ও বলে, মর্যাদার বেলায়ও বলে।"
+          },
+          {
+            "en": "At 56:3 it is the Event itself that is khafida rafi'a, lowering and raising: al-Baghawi says it lowers some people to the Fire and raises others to the Garden, and al-Qurtubi says that the One who truly lowers and raises is Allah alone. None of the commentaries read here connects 56:3 with this verse; the link is this page's own. Read that way, a raised bed is a small sign of a larger raising: people whom the Event lifted are given a resting place that is lifted too. It is a description of a promise. It does not tell us who among the living is high or low with Allah.",
+            "bn": "৫৬:৩ আয়াতে সেই ঘটনাটিই খাফিদাতুর রাফিআহ, যা নামিয়ে দেয় আর তুলে ধরে। বাগাভী বলেন, তা কিছু মানুষকে জাহান্নামে নামায়, আর অন্যদের জান্নাতে তোলে। কুরতুবী বলেন, সত্যিকার অর্থে যিনি নামান ও তোলেন, তিনি একমাত্র আল্লাহ। এখানে পড়া কোনো তাফসীর ৫৬:৩ আয়াতকে এ আয়াতের সঙ্গে জোড়ে না, যোগসূত্রটি এ লেখার নিজের। এভাবে পড়লে উঁচু বিছানা হয়ে ওঠে আরও বড় এক উত্থানের ছোট চিহ্ন। ঘটনাটি যাদের তুলেছে, তাদের বিশ্রামের জায়গাটাও তোলা। এটি একটি ওয়াদার বর্ণনা। জীবিত মানুষদের মধ্যে আল্লাহর কাছে কে উঁচু আর কে নিচু, আয়াতটি তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mattress of Leather and Fibre",
+          "bn": "চামড়া আর আঁশের তোশক"
+        },
+        "p": [
+          {
+            "en": "The word firash also names the bed of the one who brought us this promise. In Sahih al-Bukhari (6456), 'A'isha (RA) describes it in one sentence: \"The bed mattress of the Prophet (ﷺ) was made of a leather case stuffed with palm fibres.\" The Arabic for the mattress there is firash, the singular of the word in this verse. It is a general narration about how he lived, and no commentary read here attaches it to 56:34. It is placed here for the word they share, and for the distance between the two beds.",
+            "bn": "এই ওয়াদা যিনি পৌঁছে দিয়েছেন, তাঁর নিজের বিছানার নামেও আছে ফিরাশ শব্দটি। সহীহ বুখারীতে (৬৪৫৬) আয়িশা (রাঃ) এক বাক্যে তার বর্ণনা দেন: \"নবী ﷺ-এর বিছানার তোশক ছিল চামড়ার খোলের, ভেতরে খেজুর গাছের আঁশ ভরা।\" (আমাদের অনুবাদ) সেখানে তোশকের আরবি শব্দটি ফিরাশ, এ আয়াতের শব্দটিরই একবচন। এটি তাঁর জীবনযাপন নিয়ে একটি সাধারণ বর্ণনা। এখানে পড়া কোনো তাফসীর একে ৫৬:৩৪ আয়াতের সঙ্গে জোড়ে না। এখানে তা আনা হলো দুই জায়গার একই শব্দের জন্য, আর দুই বিছানার মাঝের দূরত্বটুকুর জন্য।"
+          },
+          {
+            "en": "Neither bed cancels the other. The Qur'an promises comfort in plain terms, and the Prophet ﷺ who recited that promise lay down on leather and fibre. A person can hope for a great deal and be content with a little. The verse gives no ruling against a good bed, and no reason to look down on anyone who sleeps on the floor. It places the finest rest where money does not reach it, among the people of the right, and the way into their company is still open tonight.",
+            "bn": "এক বিছানা অন্য বিছানাকে বাতিল করে না। কুরআন সোজা ভাষায় আরামের ওয়াদা দেয়, আর সে ওয়াদা যিনি তিলাওয়াত করতেন, সেই নবী ﷺ শুতেন চামড়া আর আঁশের উপর। মানুষ অনেক কিছুর আশা রেখেও অল্পে সন্তুষ্ট থাকতে পারে। আয়াতটি ভালো বিছানার বিরুদ্ধে কোনো বিধান দেয় না, যে মেঝেতে ঘুমায় তাকে ছোট করে দেখার কোনো কারণও দেয় না। সবচেয়ে ভালো বিশ্রামকে সে রাখে এমন জায়গায়, টাকা যেখানে পৌঁছায় না: ডান দিকের লোকদের মাঝে। আর তাদের দলে ঢোকার পথ আজ রাতেও খোলা।"
+          },
+          {
+            "en": "That makes bedtime a good moment for this verse. Whatever we lie down on, we can thank Allah for it, and think of someone who has less. Then we can look back over the day's tiredness and ask what it was for. Tiredness from honest work, from caring for a parent or a child, from standing in prayer, is not lost with Him. The verse asks for no special act. It simply lets a tired person know that rest, raised high and made soft, is part of what Allah has promised.",
+            "bn": "তাই ঘুমাতে যাওয়ার সময়টা এ আয়াতের জন্য বেশ মানানসই। যে বিছানাতেই শুই, তার জন্য আল্লাহর শুকরিয়া আদায় করা যায়, আর যার এর চেয়েও কম আছে তার কথা ভাবা যায়। তারপর সারা দিনের ক্লান্তির দিকে ফিরে তাকিয়ে জিজ্ঞেস করা যায়, এটা কিসের জন্য ছিল? হালাল রোজগারের ক্লান্তি, মা-বাবা বা সন্তানের যত্নের ক্লান্তি, নামাজে দাঁড়িয়ে থাকার ক্লান্তি তাঁর কাছে হারিয়ে যায় না। আয়াতটি বিশেষ কোনো কাজ দাবি করে না। ক্লান্ত মানুষকে শুধু জানিয়ে দেয়, উঁচু আর নরম বিশ্রামও আল্লাহর ওয়াদার অংশ।"
+          }
+        ]
+      }
+    ]
+  },
   "56:35": {
     "sections": [
       {
