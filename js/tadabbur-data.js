@@ -70403,6 +70403,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stay with the remembrance of Allah until it is finished; the trade can wait, because what is with Him is better and He is the best of providers.",
     "lessonBn": "আল্লাহর জিকির শেষ হওয়া পর্যন্ত থেকে যান। ব্যবসা একটু অপেক্ষা করতে পারে, কারণ তাঁর কাছে যা আছে তা-ই উত্তম, আর তিনিই সবচেয়ে উত্তম রিযিকদাতা।"
+  },
+  "2:189": {
+    "reflectionEn": "People looked up at a moon that would not stay the same and asked about it. The answer they were given was about their own lives: it tells you when things are due, and when to set out for the House of Allah. Then the verse walks down from the sky to a back wall. Some people had made it a sign of devotion to climb into their own homes and leave the door unused. It was hard, it looked pious, and Allah had never asked for it. Righteousness, He says, is the one who fears Him. So I look at my own effort. What have I made difficult for myself and then called worship? And which door, plain and open, have I been walking past?",
+    "reflectionBn": "আকাশের চাঁদ এক রকম থাকে না। মানুষ তা দেখে প্রশ্ন করল। উত্তর এল তাদের নিজেদের জীবন নিয়ে: কোন কাজের সময় কখন হলো, আল্লাহর ঘরের দিকে কখন রওনা দিতে হবে, চাঁদ তা জানিয়ে দেয়। এরপর আয়াত আকাশ থেকে নেমে আসে এক বাড়ির পেছনের দেয়ালে। কিছু মানুষ দরজা ফেলে দেয়াল টপকে নিজের ঘরে ঢোকাকে ইবাদত বানিয়ে নিয়েছিল। কাজটা কষ্টের, দেখতেও পরহেজগারির মতো, অথচ আল্লাহ তা কখনো চাননি। তিনি বলছেন, নেকি তো তার, যে তাঁকে ভয় করে। তাই নিজের পরিশ্রমের দিকে তাকাই। কোন কাজ আমি নিজেই কঠিন করে তার নাম দিয়েছি ইবাদত? আর কোন খোলা দরজার পাশ দিয়ে রোজ হেঁটে চলে যাচ্ছি?",
+    "pointsEn": [
+      "When a new month begins, do I notice what has fallen due: a debt, a wage, a promise, a fast?",
+      "Is there something hard I do for Allah that He never asked of me, while something He did ask is left waiting?",
+      "Have I ever looked down on someone for taking an ease that Allah left open?",
+      "When I ask a question, am I ready for an answer that turns me towards what I should do?",
+      "Which matter in my life am I trying to enter over the wall, when its door is honesty, advice or a simple apology?"
+    ],
+    "pointsBn": [
+      "নতুন মাস এলে কি খেয়াল করি, কোন জিনিসের সময় হয়ে গেছে: কারও পাওনা, কারও মজুরি, কোনো ওয়াদা, কোনো রোযা?",
+      "আল্লাহর জন্য এমন কোনো কষ্ট কি করছি যা তিনি চাননি, অথচ যা চেয়েছেন তা পড়ে আছে?",
+      "আল্লাহ যে সহজ পথ খোলা রেখেছেন, কেউ তা নিলে আমি কি কখনো তাকে ছোট চোখে দেখেছি?",
+      "প্রশ্ন করার সময় আমি কি এমন উত্তরের জন্য তৈরি থাকি, যা আমাকে আমার করণীয়ের দিকে ফিরিয়ে দেয়?",
+      "জীবনের কোন ব্যাপারে আমি দেয়াল টপকে ঢুকতে চাইছি, যেখানে দরজাটা হলো সততা, পরামর্শ বা সোজাসুজি ক্ষমা চাওয়া?"
+    ],
+    "lessonEn": "Let each new moon remind you of what is due, and seek Allah by the door He opened, with taqwa, not by hardships you invented for yourself.",
+    "lessonBn": "প্রতিটি নতুন চাঁদ আপনাকে মনে করিয়ে দিক কোন দায়িত্বের সময় হলো। আর আল্লাহকে খুঁজুন তাঁর খুলে দেওয়া দরজা দিয়ে, তাকওয়া নিয়ে, নিজের বানানো কষ্ট দিয়ে নয়।"
   }
 };
 

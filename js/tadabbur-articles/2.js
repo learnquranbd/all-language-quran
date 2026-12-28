@@ -16739,6 +16739,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:189": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question Looks Up",
+          "bn": "প্রশ্ন উঠল আকাশ দেখে"
+        },
+        "p": [
+          {
+            "en": "Yas'alunaka 'ani l-ahilla: they ask you about the crescents. The surah has been speaking of the fast and of wealth eaten unjustly. This is the first verse of al-Baqarah to carry the word yas'alunaka, they ask you; it returns in 2:215, 2:217, 2:219, 2:220 and 2:222. The answer is brief: say, they are appointed times for people and for the Hajj. Then, without a pause, the verse is talking about houses, back walls and doors.",
+            "bn": "ইয়াসআলূনাকা আনিল আহিল্লাহ: তারা আপনাকে নতুন চাঁদ নিয়ে জিজ্ঞেস করে। সূরায় এতক্ষণ রোযার কথা চলছিল, তারপর অন্যায়ভাবে সম্পদ খাওয়ার কথা। সূরা বাকারায় ইয়াসআলূনাকা, অর্থাৎ 'তারা আপনাকে জিজ্ঞেস করে', এই আয়াতেই প্রথম এল। পরে আবার আসে ২:২১৫, ২:২১৭, ২:২১৯, ২:২২০ ও ২:২২২ আয়াতে। উত্তরটা ছোট: বলুন, এগুলো মানুষের জন্য ও হজের জন্য সময়ের নির্দেশক। এরপর একটুও না থেমে আয়াত চলে যায় ঘর, পেছনের দেয়াল আর দরজার কথায়।"
+          },
+          {
+            "en": "Who asked? The reports differ. At-Tabari has Qatada and ar-Rabi' say only that they asked the Prophet ﷺ why the crescents were made. Al-Baghawi names two men of the Ansar, Mu'adh ibn Jabal and Tha'laba ibn Ghanam (RA), who asked why the crescent appears thin, fills with light, then thins again. In al-Qurtubi, Mu'adh passes on what some people kept asking them; another view there is that some Muslims asked it. The commentaries read here do not grade these accounts, and the verse names nobody.",
+            "bn": "কে জিজ্ঞেস করেছিল? বর্ণনাগুলো এক নয়। তাবারীতে কাতাদা ও রাবী শুধু বলেন, লোকেরা নবী ﷺ-কে জিজ্ঞেস করেছিল, নতুন চাঁদ কেন বানানো হলো। বাগাভী দুজন আনসারীর নাম দেন, মুআয ইবন জাবাল ও সা'লাবা ইবন গানাম (রাঃ)। তাঁদের প্রশ্ন ছিল, চাঁদ কেন সরু হয়ে ওঠে, আলোয় ভরে যায়, তারপর আবার সরু হয়? কুরতুবীর বর্ণনায় মুআয (রাঃ) এমন এক প্রশ্ন পৌঁছে দিচ্ছেন, যা কিছু লোক তাঁদের বারবার করত। সেখানে আরেক মতে প্রশ্নটা ছিল কিছু মুসলিমের। এখানে দেখা তাফসীরগুলো এসব বর্ণনার মান বলেনি, আর আয়াত কারও নাম নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Why, Hearing What For",
+          "bn": "প্রশ্ন 'কেন', উত্তর 'কী কাজে'"
+        },
+        "p": [
+          {
+            "en": "At-Tabari unfolds the question. They asked about the crescents' growing and shrinking, their fullness and their hiding, and about what sets the moon apart from the sun, which stays the same and neither grows nor shrinks. The reply, in his paraphrase, is that your Lord made this difference so that the crescents would be appointed times for you. As-Sa'di leaves the question open: they may have asked about the benefit and wisdom of the crescents, or about what the crescents are in themselves.",
+            "bn": "তাবারী প্রশ্নটা খুলে দেখান। লোকেরা জানতে চেয়েছিল চাঁদের বাড়া-কমা, পূর্ণ হওয়া আর লুকিয়ে যাওয়া নিয়ে। সূর্য তো সব সময় এক রকম, বাড়েও না কমেও না, তাহলে চাঁদ আলাদা কেন? তাঁর ভাষায় উত্তরটা এই: তোমাদের রব এ পার্থক্য রেখেছেন, যাতে নতুন চাঁদ তোমাদের জন্য সময়ের নির্দেশক হয়। সা'দী প্রশ্নটা খোলা রাখেন। হয়তো তারা চাঁদের উপকার ও হিকমত জানতে চেয়েছিল, হয়তো জানতে চেয়েছিল চাঁদ জিনিসটা আসলে কী।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an weighs both. If they asked about the wisdom, question and answer match. If they asked about the cause, the answer moves them from the cause to the benefit, since the benefit is what their dealings and worship need. Al-Qurtubi likewise calls the reply a clearing up of the wisdom in the moon's growth and decline. Nothing in the verse's words forbids studying the sky. The moon's measured stations are told in 10:5, a verse that ends with people who know, and the reflection there follows them. Here the listener is handed a use.",
+            "bn": "মাআরিফুল কুরআন দুটো সম্ভাবনাই ওজন করে। প্রশ্ন যদি হিকমত নিয়ে হয়, তবে প্রশ্ন আর উত্তর মিলে যায়। আর প্রশ্ন যদি কারণ নিয়ে হয়, তবে উত্তর তাদের কারণ থেকে উপকারের দিকে ফিরিয়ে দেয়, কেননা লেনদেন আর ইবাদতে উপকারটাই কাজে লাগে। কুরতুবীও বলেন, এ উত্তর চাঁদের বাড়া-কমার হিকমত স্পষ্ট করে দেয়। তাই বলে আয়াতের কোনো শব্দ আকাশ নিয়ে জ্ঞানচর্চা নিষেধ করে না। চাঁদের মাপা মনযিলের কথা আছে ১০:৫ আয়াতে, যার শেষে আছে জ্ঞানী মানুষদের কথা। সেখানকার আলোচনায় তা বিস্তারিত এসেছে। এখানে শ্রোতার হাতে তুলে দেওয়া হলো চাঁদের কাজটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named for Raised Voices",
+          "bn": "উঁচু গলার ডাক থেকে নাম"
+        },
+        "p": [
+          {
+            "en": "Ahilla is the plural of hilal, and al-Baghawi hears a sound in the name. People raise their voices in remembrance of Allah when they see it, he says, and he sets beside it two uses of the same root: the newborn who cries out at birth, and pilgrims who lift their voices with the talbiya. Al-Qurtubi relays a close explanation from Abu al-'Abbas, that people call out the news of it. He also lists how long the moon keeps this name: two nights, or three, or until its light overwhelms the sky, on the seventh.",
+            "bn": "আহিল্লাহ হলো হিলাল শব্দের বহুবচন। বাগাভী এ নামের ভেতরে একটা আওয়াজ শোনেন। নতুন চাঁদ দেখলে মানুষ উঁচু গলায় আল্লাহর জিকির করে, তাই এ নাম। একই ধাতুর আরও দুটি ব্যবহার তিনি পাশে রাখেন: জন্মের সময় শিশুর চিৎকার, আর হাজীদের উঁচু গলায় তালবিয়া পড়া। কুরতুবী আবুল আব্বাস থেকে কাছাকাছি কথা আনেন, মানুষ গলা তুলে চাঁদ ওঠার খবর দেয়। কত দিন পর্যন্ত চাঁদকে হিলাল বলা হয়, সে মতগুলোও তিনি গোনেন: দুই রাত, কিংবা তিনটি রাত, কিংবা যতক্ষণ না তার আলো আকাশ ছেয়ে ফেলে, আর তা সপ্তম রাতে।"
+          },
+          {
+            "en": "There is one moon, so why say crescents? Al-Qurtubi answers that each month's crescent is counted apart from the next month's, and that by crescents the verse means their months. Mawaqit is the plural of miqat, which he explains as the time of a thing or, on another view, the end of its time. Both senses suit a crescent, which opens one month by closing another. He adds a practical remark: to keep count of crescents is easier than to keep count of days.",
+            "bn": "চাঁদ তো একটাই, তাহলে বহুবচন কেন? কুরতুবীর জবাব, এক মাসের হিলালকে আরেক মাসের হিলাল থেকে আলাদা ধরা হয়, আর এখানে হিলাল বলে মাসগুলোই বোঝানো হয়েছে। মাওয়াকীত হলো মীকাতের বহুবচন। তিনি এর অর্থ করেন কোনো কিছুর সময়, আর অন্য এক মতে সময়ের শেষ সীমা। নতুন চাঁদে দুটো অর্থই খাটে, কারণ এক মাস শেষ করেই সে আরেক মাস শুরু করে। কুরতুবী একটা কাজের কথাও যোগ করেন: দিন গুনে রাখার চেয়ে নতুন চাঁদ গুনে রাখা সহজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Debts, Leases and Fasts",
+          "bn": "দেনা, ইজারা আর রোযা"
+        },
+        "p": [
+          {
+            "en": "Times for what? At-Tabari's list comes straight from daily life: when your debts fall due, when the term of someone you hired runs out, when a woman's waiting period ends, when you begin and end your fast. Al-Qurtubi adds the length of pregnancy, and as-Sa'di adds zakat and expiations. Worship and livelihood are read off the same moon. The fast has its own verse: 2:185 names Ramadan and calls whoever is present in the month to fast it, as the reflection there tells.",
+            "bn": "কিসের সময়? তাবারীর তালিকা উঠে এসেছে রোজকার জীবন থেকে: দেনা শোধের দিন কবে, যাকে কাজে রেখেছেন তার মেয়াদ কবে ফুরায়, নারীর ইদ্দত কবে শেষ, রোযা কবে শুরু আর কবে শেষ। কুরতুবী যোগ করেন গর্ভকালের হিসাব, সা'দী যোগ করেন যাকাত ও কাফফারা। ইবাদত আর রুজি, দুটোরই সময় জানা যায় একই চাঁদ থেকে। রোযার জন্য আলাদা আয়াত আছে। ২:১৮৫ রমযানের নাম নেয় আর বলে, যে এ মাস পাবে সে যেন রোযা রাখে। সেই ডাকের কথা আছে সেখানকার আলোচনায়।"
+          },
+          {
+            "en": "Li-n-nas: for people. At-Tabari reads it widely, for you and for others among the children of Adam, in their livelihoods. As-Sa'di finds mercy in it, a reckoning known to everyone, young and old, learned and unlearned. Ibn Kathir also brings narrations here about starting and ending the fast by the crescent; al-Bukhari's wording is given in the reflection on 77:23. How a month is declared when people disagree about it is a question for the scholars of fiqh, and this article takes no side in it.",
+            "bn": "লিন্নাস: মানুষের জন্য। তাবারী কথাটা বড় করে ধরেন: তোমাদের জন্য, আর আদমসন্তানদের মধ্যে অন্যদের জন্যও, তাদের জীবিকার কাজে। সা'দী এতে আল্লাহর রহমত দেখেন। এ এমন হিসাব যা ছোট-বড়, আলেম-সাধারণ সবাই বোঝে। নতুন চাঁদ অনুযায়ী রোযা শুরু ও শেষ করার কিছু বর্ণনাও ইবন কাসীর এখানে আনেন। এ বিষয়ে বুখারীর শব্দগুলো আছে ৭৭:২৩ আয়াতের আলোচনায়। মাসের শুরু নিয়ে মতভেদ হলে কীভাবে ঠিক হবে, সে প্রশ্ন ফিকহের আলেমদের। এ লেখা তাতে কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Hajj Is Named Too",
+          "bn": "হজের নাম আলাদা কেন"
+        },
+        "p": [
+          {
+            "en": "Hajj already belongs among the times people need, yet the verse says it separately: wa-l-hajj. Al-Qurtubi explains that Hajj depends on knowing its time and may not be postponed from it. The Arabs used to make their Hajj by a count of their own and swap the months about, and Allah cancelled what they said and did. The reflection on 9:36 tells of the sacred months and that postponing. As-Sa'di gives a simpler reason: Hajj falls in known months and takes up a good deal of time.",
+            "bn": "মানুষের দরকারি সময়ের মধ্যে হজ তো আছেই, তবু আয়াত আলাদা করে বলে: ওয়াল হাজ্জ। কুরতুবীর ব্যাখ্যা, হজের জন্য তার সময় জানা জরুরি, আর সে সময় থেকে হজ পেছানো চলে না। আরবরা নিজেদের গোনা হিসাবে হজ করত আর মাস অদলবদল করত। আল্লাহ তাদের সেই কথা ও কাজ বাতিল করে দেন। পবিত্র মাস আর মাস পেছানোর কথা আছে ৯:৩৬ আয়াতের আলোচনায়। সা'দীর কারণটা আরও সোজা: হজ হয় জানা কয়েকটি মাসে, আর তাতে অনেকটা সময় লাগে।"
+          },
+          {
+            "en": "Jurists drew on this clause as well. Al-Qurtubi reports that Malik and Abu Hanifa argued from it that ihram for Hajj is valid in any month, since all the crescents are made its times. Ash-Shafi'i disagreed, citing 2:197, the Hajj is months well known. Al-Qurtubi defends the first view; the reflection on 2:197 sets out both. Then al-Qurtubi says why houses come next. The question about crescents and the matter of entering houses from the back arose at the same time, and the verse came down about the two together.",
+            "bn": "ফকীহরাও এ অংশ থেকে দলিল নিয়েছেন। কুরতুবী জানান, মালিক ও আবু হানীফার যুক্তি ছিল, সব নতুন চাঁদকেই হজের সময় বলা হয়েছে, তাই যেকোনো মাসে হজের ইহরাম শুদ্ধ। শাফিঈ একমত হননি। তাঁর দলিল ২:১৯৭, হজ হয় জানা কয়েকটি মাসে। কুরতুবী প্রথম মতের পক্ষে যুক্তি দেন, আর ২:১৯৭ আয়াতের আলোচনায় দুই মতই আছে। এরপর ঘরের কথা কেন এল, কুরতুবী তা-ও বলেন। নতুন চাঁদের প্রশ্ন আর পেছন দিয়ে ঘরে ঢোকার ব্যাপারটা একই সময়ে সামনে আসে, তাই দুটো নিয়ে একসঙ্গেই আয়াত নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Over the Wall in Ihram",
+          "bn": "ইহরামে দেয়াল টপকানো"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi describes the custom. Before Islam and in its early days, a man in ihram for Hajj or 'umrah would not enter a garden, a house or a home by its door. Those who lived in houses cut a hole in the back wall or climbed a ladder; those who lived in tents went in and out from behind. This lasted until ihram ended, and they counted it as birr, righteousness. Az-Zuhri, in at-Tabari, gives the thinking behind it: they wanted nothing to come between them and the sky, not even the roof over a doorway.",
+            "bn": "রীতিটার বর্ণনা দেন বাগাভী। ইসলামের আগে, আর ইসলামের শুরুর দিকেও, কেউ হজ বা উমরার ইহরাম বাঁধলে দরজা দিয়ে কোনো বাগান, বাড়ি বা ঘরে ঢুকত না। যারা ঘরবাড়িতে থাকত তারা পেছনের দেয়ালে ফুটো করত, নয়তো মই বেয়ে উঠত। যারা তাঁবুতে থাকত তারা ঢুকত-বেরোত তাঁবুর পেছন দিয়ে। ইহরাম শেষ হওয়া পর্যন্ত এভাবেই চলত, আর একে তারা ভাবত বির, মানে নেকি। এর পেছনের ভাবনাটা তাবারীতে যুহরী বলেন: নিজেদের আর আকাশের মাঝে তারা কোনো আড়াল চাইত না, দরজার উপরের ছাদটুকুও না।"
+          },
+          {
+            "en": "Al-Bukhari (1803) records, in the published English: Narrated Abu 'Is-haq: I heard Al-Bara' saying, \"The above Verse was revealed regarding us, for the Ansar on returning from Hajj never entered their houses through the proper doors but from behind. One of the Ansar came and entered through the door and he was taunted for it. Therefore, the following was revealed: -- \"It is not righteousness That you enter the houses from the back, But the righteous man is He who fears Allah, Obeys His order and keeps away from What He has forbidden So, enter houses through the proper doors.\"",
+            "bn": "বুখারী (১৮০৩) বর্ণনা করেন, আবু ইসহাক বলেন, আমি বারা (রাঃ)-কে বলতে শুনেছি: \"এ আয়াত আমাদের ব্যাপারেই নেমেছে। আনসাররা হজ করে ফিরে এলে নিজেদের ঘরের দরজা দিয়ে ঢুকতেন না, ঢুকতেন পেছন দিয়ে। একবার একজন আনসারী এসে তাঁর দরজা দিয়েই ঢুকলেন। এ জন্য তাঁকে যেন লজ্জা দেওয়া হলো। তখন নাযিল হলো: পেছন দিয়ে ঘরে ঢোকায় কোনো নেকি নেই, বরং নেকি তার, যে তাকওয়া অবলম্বন করে। আর তোমরা ঘরে ঢোকো তার দরজা দিয়ে।\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Custom Was It?",
+          "bn": "রীতিটা ছিল কাদের?"
+        },
+        "p": [
+          {
+            "en": "The reports do not agree on the people or the moment. Muslim (3026) has the same account from al-Bara' (RA), about the Ansar returning from Hajj. Another report from him, in al-Bukhari (4512), does not name the Ansar and places the custom in the time before Islam, when people entered ihram. The texts also differ over the Hums, Quraysh and several other tribes named for their strictness. Al-Baghawi and al-Qurtubi exempt them from the custom, while as-Suddi, in at-Tabari, says that those who kept it were the ones called Hums.",
+            "bn": "কারা করত আর কখন করত, তা নিয়ে বর্ণনাগুলো একমত নয়। মুসলিমে (৩০২৬) বারা (রাঃ) থেকে একই কথা আছে, হজ থেকে ফেরা আনসারদের নিয়ে। বুখারীতে (৪৫১২) তাঁরই আরেক বর্ণনায় আনসারদের নাম নেই। সেখানে রীতিটা জাহেলি যুগের, ইহরাম বাঁধার সময়কার। হুমসদের নিয়েও কথা দুই রকম। তারা কুরাইশ ও আরও কয়েকটি গোত্র, ধর্মে কড়াকড়ির জন্যই এ নাম। বাগাভী ও কুরতুবীর মতে তারা ছিল এ রীতির বাইরে, আর তাবারীতে সুদ্দী বলেন, যারা এ রীতি মানত তাদেরই হুমস বলা হতো।"
+          },
+          {
+            "en": "Others attach the clause to different habits. In Ibn Kathir, al-Hasan speaks of travellers who set out, changed their minds and would not come back in by the door; Muhammad ibn Ka'b of a man in i'tikaf; 'Ata' of the people of Yathrib returning from their festival. Al-Qurtubi judges the reading about pilgrims the soundest, because of al-Bara's explicit report. As the Muyassar puts it, those who did this supposed it brought them near to Allah. The verse corrects a habit; it licenses no contempt for them, or for any living person or community.",
+            "bn": "কেউ কেউ কথাটা অন্য অভ্যাসের সঙ্গে মেলান। ইবন কাসীরে হাসান বসরী বলেন এমন মুসাফিরদের কথা, যারা বেরিয়ে পড়ে মত বদলাত, তারপর আর দরজা দিয়ে ফিরত না। মুহাম্মাদ ইবন কা'ব বলেন ইতিকাফকারীর কথা, আর আতা বলেন উৎসব থেকে ফেরা ইয়াসরিববাসীর কথা। কুরতুবীর মতে হাজীদের নিয়ে ব্যাখ্যাটাই সবচেয়ে সহীহ, কারণ বারা (রাঃ)-এর বর্ণনা স্পষ্ট। মুয়াসসারের ভাষায়, যারা এমন করত তারা ভাবত, এতে আল্লাহর নৈকট্য মেলে। আয়াত একটা অভ্যাস শুধরে দেয়। তাদের বা আজকের কোনো মানুষ বা সম্প্রদায়কে তুচ্ছ করার অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Righteousness Is Whoever Fears Him",
+          "bn": "নেকি তার, যে তাঁকে ভয় করে"
+        },
+        "p": [
+          {
+            "en": "Wa lakinna l-birra mani ttaqa: but birr is whoever has taqwa. The sentence is built like 2:177, where birr is whoever believes, and Ma'arif al-Qur'an says the theme of righteousness begun there is still running here. The long list given there is unfolded in the reflection on 2:177. Al-Baghawi fills out the phrase as the birr of whoever has taqwa. At-Tabari describes that person: he fears Allah, stays away from what He has forbidden, and obeys Him by carrying out the duties He commanded.",
+            "bn": "ওয়া লাকিন্নাল বিররা মানিত্তাকা: বরং বির হলো সে, যে তাকওয়া অবলম্বন করে। বাক্যটা ২:১৭৭ আয়াতের মতো, যেখানে বির হলো সে, যে ঈমান আনে। মাআরিফুল কুরআন বলে, নেকির যে আলোচনা সেখানে শুরু, এখানেও তা-ই চলছে। সেই লম্বা তালিকা খুলে দেখানো আছে ২:১৭৭ আয়াতের আলোচনায়। বাগাভী বাক্যটা পুরো করেন এভাবে: বির হলো মুত্তাকীর বির। তাবারী সেই মানুষের ছবি আঁকেন: সে আল্লাহকে ভয় করে, তাঁর হারাম থেকে দূরে থাকে, আর তাঁর দেওয়া ফরয আদায় করে তাঁর আনুগত্য করে।"
+          },
+          {
+            "en": "Then: enter houses by their doors. At-Tabari does not make the door itself an act of worship. Enter from wherever you wish, he says, by the doors or otherwise, as long as you do not believe the doors forbidden to you, for Allah did not forbid them. As-Sa'di sees kindness in the command, since the door is easier, and ease is one of the principles of the Shari'ah. Ma'arif al-Qur'an names the double mistake: something permitted had been turned into a sin, and something unnecessary into a duty.",
+            "bn": "এরপর হুকুম: ঘরে ঢোকো তার দরজা দিয়ে। তাবারী দরজা দিয়ে ঢোকাকেই আলাদা ইবাদত বানান না। তিনি বলেন, দরজা দিয়ে হোক বা অন্য দিক দিয়ে, যেদিক দিয়ে ইচ্ছা ঢোকো, শুধু দরজাকে হারাম মনে কোরো না, কারণ আল্লাহ তা হারাম করেননি। সা'দী এ হুকুমে মমতা দেখেন। দরজা দিয়ে ঢোকা সহজ, আর সহজ করা শরীয়তের একটা মূলনীতি। মাআরিফুল কুরআন ভুলের দুটো দিকই ধরিয়ে দেয়: জায়েয কাজকে গুনাহ বানানো হয়েছিল, আর অদরকারি কাজকে বানানো হয়েছিল জরুরি।"
+          },
+          {
+            "en": "Al-Qurtubi draws the rule: what Allah has not laid down as a way of drawing near to Him does not become so because someone uses it that way. The example given there is the man who vowed to stand in the sun without speaking, a report al-Bukhari records (6704); its wording is in the reflection on 19:26. The rule is first a question to put to your own devotions. It is no label to pin on a neighbour.",
+            "bn": "কুরতুবী এখান থেকে নিয়মটা টানেন: আল্লাহ যাকে তাঁর নৈকট্যের পথ বানাননি, কেউ তা দিয়ে নৈকট্য চাইলেই তা নৈকট্যের পথ হয়ে যায় না। সেখানে উদাহরণ দেওয়া হয়েছে সেই ব্যক্তির, যিনি রোদে দাঁড়িয়ে থাকার আর কথা না বলার মানত করেছিলেন। ঘটনাটি বুখারীতে আছে (৬৭০৪), আর তার শব্দগুলো আছে ১৯:২৬ আয়াতের আলোচনায়। নিয়মটা আগে নিজের ইবাদতের কাছে করার প্রশ্ন। পাশের মানুষের গায়ে সেঁটে দেওয়ার তকমা এটা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Matter Has Its Door",
+          "bn": "সব কাজেরই দরজা আছে"
+        },
+        "p": [
+          {
+            "en": "Some hear a wider picture in the doors. In al-Qurtubi, Abu 'Ubayda takes the clause as a figure of speech: it is not righteousness to ask the ignorant, so fear Allah and ask those who know, as one says, I came to this matter by its door. Al-Qurtubi himself holds that real houses are meant, yet he also relays, without naming anyone, that they serve as an example of coming to things the way Allah has called us to. As-Sa'di applies it: whoever calls others to good should consider their state and be gentle, and teacher and student should take the nearest, easiest road.",
+            "bn": "দরজার কথায় কেউ কেউ আরও বড় একটা ছবি দেখেন। কুরতুবীতে আবু উবায়দা একে উপমা ধরেন: অজ্ঞদের কাছে জিজ্ঞেস করায় নেকি নেই, আল্লাহকে ভয় করো আর যারা জানে তাদের জিজ্ঞেস করো। আরবিতে যেমন বলা হয়, আমি কাজটায় তার দরজা দিয়ে এসেছি। কুরতুবীর নিজের মত, এখানে সত্যিকার ঘরই বোঝানো হয়েছে। তবে কারও নাম না করে তিনি এ কথাও আনেন যে, আল্লাহ যে পথে ডেকেছেন সে পথেই সব কাজে আসতে হবে, ঘরের কথা তারই নমুনা। সা'দী একে কাজে লাগান: যে ভালো কাজের দিকে ডাকে, সে মানুষের অবস্থা বুঝে নরম হয়ে ডাকবে। শিক্ষক ও ছাত্র নেবে সবচেয়ে কাছের, সবচেয়ে সহজ পথ।"
+          },
+          {
+            "en": "The verse closes: and fear Allah, that you may succeed. Ibn Kathir explains it as doing what He commanded and leaving what He forbade, with the success coming tomorrow, when you stand before Him. As-Sa'di describes that success as gaining what is sought and being saved from what is feared. So when the next crescent appears, look at what has fallen due, a debt, a wage or a fast. And before adding a hardship to your worship, ask whether Allah asked for it. The door may already be open.",
+            "bn": "আয়াত শেষ হয় এই বলে: আর আল্লাহকে ভয় করো, যাতে তোমরা সফল হও। ইবন কাসীরের ব্যাখ্যায় তা হলো, তিনি যা হুকুম করেছেন তা করা আর যা নিষেধ করেছেন তা ছাড়া। সফলতা মিলবে কাল, যখন তাঁর সামনে দাঁড়াবেন। সা'দীর ভাষায় সফলতা মানে যা চাওয়া হয় তা পাওয়া, আর যা ভয় করা হয় তা থেকে বাঁচা। তাই সামনের নতুন চাঁদ উঠলে দেখুন কিসের সময় হলো: কোনো দেনা, কারও মজুরি, কোনো রোযা। আর ইবাদতে নিজে থেকে কষ্ট যোগ করার আগে ভাবুন, আল্লাহ কি এটা চেয়েছেন? দরজা হয়তো খোলাই আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:190-193": {
     "sections": [
       {
