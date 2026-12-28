@@ -69523,6 +69523,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bring Allah your prayer as it really is, the words and what lies beneath them, because He already knows both and nothing about you is hidden from Him.",
     "lessonBn": "আপনার দোয়া যেমন, তেমনভাবেই আল্লাহর কাছে নিয়ে যান, মুখের কথা আর মনের কথা দুটোই। তিনি দুটোই জানেন, আপনার কিছুই তাঁর কাছে গোপন নয়।"
+  },
+  "28:86": {
+    "reflectionEn": "This verse speaks of a gift that no one had asked for. The Prophet ﷺ was not waiting for a Book and had not put himself forward for one. Then it came, and the verse gives a single reason: a mercy from your Lord. At once it asks something of the one who received it: so do not be a helper to those who deny Him. Thanks here is not left as a feeling. It has to show in what I refuse. The Book has reached me too, and I did nothing to bring it down. Do I open it as a mercy, even on the page that asks something hard of me? And when I am pressed to speak against it, do I remember who gave it?",
+    "reflectionBn": "এ আয়াত এমন এক উপহারের কথা বলে, যা কেউ চেয়ে নেয়নি। নবী ﷺ কোনো কিতাবের অপেক্ষায় ছিলেন না, তার জন্য নিজেকে এগিয়েও দেননি। তারপর কিতাব এল, আর আয়াত তার কারণ বলল একটাই: তোমার রবের রহমত। সঙ্গে সঙ্গেই যিনি তা পেলেন তাঁর কাছে একটা দাবিও এল: কাজেই যারা তাঁকে অস্বীকার করে, তাদের সাহায্যকারী হয়ো না। শোকর এখানে শুধু মনের অনুভূতি হয়ে থাকে না। আমি কিসে না বলি, তাতেও তা ফুটে উঠতে হয়। এ কিতাব আমার কাছেও পৌঁছেছে, অথচ একে নামিয়ে আনতে আমি কিছুই করিনি। যে পাতা আমার কাছে কঠিন কিছু চায়, সেটাও কি রহমত ভেবে খুলি? আর যখন এর বিরুদ্ধে কথা বলার চাপ আসে, তখন কি মনে থাকে এ কার দেওয়া?",
+    "pointsEn": [
+      "How did the Qur'an first reach me, and have I ever thanked Allah for that particular road?",
+      "Which command do I obey while quietly feeling that something else would have been better for me?",
+      "Where am I lending my voice, my skill or my silence to something that works against what Allah sent down?",
+      "What good thing in my life came without my planning it, and what has it asked of me since?",
+      "When people press me to loosen my hold on the Book, can I refuse them and still be kind to them?"
+    ],
+    "pointsBn": [
+      "কুরআন প্রথম কীভাবে আমার কাছে পৌঁছেছিল? সেই পথটুকুর জন্য কি কখনো আল্লাহর শোকর করেছি?",
+      "কোন হুকুমটা আমি মানি ঠিকই, অথচ মনে মনে ভাবি অন্য কিছু হলে আমার জন্য ভালো হতো?",
+      "আল্লাহ যা নাযিল করেছেন তার বিপরীতে যায়, এমন কোন কাজে আমার কথা, দক্ষতা বা নীরবতা কাজে লাগছে?",
+      "জীবনের কোন ভালো জিনিসটা আমার কোনো পরিকল্পনা ছাড়াই এসেছে? আসার পর থেকে তা আমার কাছে কী চাইছে?",
+      "কিতাবের উপর আমার মুঠি আলগা করতে মানুষ যখন চাপ দেয়, তখন কি তাদের না বলেও তাদের সঙ্গে ভালো ব্যবহার রাখতে পারি?"
+    ],
+    "lessonEn": "The Book came as a mercy no one had asked for. Thank Allah for it, trust what it asks of you, and never lend your strength to its denial.",
+    "lessonBn": "এ কিতাব এসেছে না চাইতেই পাওয়া রহমত হয়ে। তার জন্য আল্লাহর শোকর করুন, সে যা চায় তাতে ভরসা রাখুন, আর তাকে অস্বীকার করার কাজে কখনো নিজের শক্তি ধার দেবেন না।"
   }
 };
 

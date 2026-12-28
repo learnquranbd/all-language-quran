@@ -7799,6 +7799,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:86": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Book He Never Awaited",
+          "bn": "যে কিতাবের অপেক্ষা ছিল না"
+        },
+        "p": [
+          {
+            "en": "Wa ma kunta tarju an yulqa ilayka l-kitab: and you were not hoping that the Book would be conveyed to you. 28:85 looked ahead and promised the Prophet ﷺ a return, as the reflection on it sets out. This verse, still speaking to him, looks back to the time before any of it had come. Ibn Kathir gives the reason: Allah is reminding His Prophet of His immense favour to him, and to the servants, in sending him to them.",
+            "bn": "ওয়া মা কুনতা তারজূ আন ইউলকা ইলাইকাল কিতাব: তোমার কাছে কিতাব পৌঁছানো হবে, এ আশা তুমি করছিলে না। ২৮:৮৫ সামনের দিকে তাকিয়ে নবী ﷺ-কে ফিরিয়ে নেওয়ার কথা দিয়েছিল, সে আলোচনা ওই আয়াতের তাদাব্বুরে আছে। এ আয়াতও তাঁকেই বলা, তবে দৃষ্টি এবার পেছনে, যখন এর কিছুই আসেনি। কারণটা ইবন কাসীর বলে দেন: আল্লাহ তাঁর নবীকে মনে করিয়ে দিচ্ছেন তাঁর উপর নিজের বিরাট নিয়ামতের কথা, আর তাঁকে পাঠিয়ে বান্দাদের উপর যে নিয়ামত করেছেন তার কথা।"
+          },
+          {
+            "en": "What does tarju say about him? The commentators word it differently. Ibn Kathir: before the revelation came down to you, you did not suppose that it would come down to you. Al-Qurtubi: you did not know that We would send you to creation and send the Qur'an down to you. The Muyassar stays closest to hope: you were not looking forward to the Qur'an being sent down to you. All three describe what was in his mind before the Book came.",
+            "bn": "তারজূ শব্দটি তাঁর সম্পর্কে কী বলছে? তাফসীরকারেরা একেকজন একেকভাবে বলেন। ইবন কাসীর: ওহি নাযিলের আগে তুমি ধারণাও করোনি যে তোমার উপর ওহি নাযিল হবে। কুরতুবী: তুমি জানতে না যে আমি তোমাকে সৃষ্টির কাছে পাঠাব আর তোমার উপর কুরআন নাযিল করব। আশার অর্থের সবচেয়ে কাছে থাকে মুয়াসসার: তোমার উপর কুরআন নাযিল হবে, এ আশায় তুমি ছিলে না। কিতাব আসার আগে তাঁর মনে কী ছিল, তিনটি কথাই তা নিয়ে।"
+          },
+          {
+            "en": "As-Sa'di describes instead what he was doing. You were not seeking the descent of this Book upon you, he writes, nor prepared for it, nor putting yourself forward for it. None of these commentators argues against another's wording, and they can be read together: he had neither foreseen the Book nor pursued it. That takes nothing away from him; it says whose gift the Book was. What he knew of scripture and faith before revelation is a separate question, set out in the reflection on 42:52.",
+            "bn": "সা'দী বলেন তিনি কী করছিলেন, সেই দিক থেকে। তাঁর কথায়, এ কিতাব তোমার উপর নামুক, তুমি সে খোঁজে ছিলে না, তার জন্য প্রস্তুতও ছিলে না, নিজেকে এগিয়েও দাওনি। এঁদের কেউ অন্যের ব্যাখ্যার বিরুদ্ধে যুক্তি দেন না, তাই কথাগুলো একসঙ্গেই পড়া যায়: কিতাব আসবে তা তিনি আগে ভাবেননি, তার পেছনে ছোটেনওনি। এতে তাঁর মর্যাদা একটুও কমে না, শুধু বোঝা যায় কিতাব কার দান। ওহির আগে কিতাব ও ঈমান সম্পর্কে তিনি কী জানতেন, সে আলাদা প্রশ্ন, তার আলোচনা ৪২:৫২ আয়াতের তাদাব্বুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News From Before and After",
+          "bn": "আগের খবর, পরের খবর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari fills the clause with what came inside the Book. You were not hoping, Muhammad, he writes, that this Qur'an would be sent down to you, so that you would know the news of those before you, and of what would happen after you and had not yet been, things you did not witness and will not witness, and would then recite that to your people, Quraysh.",
+            "bn": "কিতাবের ভেতরে যা এসেছে, তাবারী তা দিয়েই কথাটা ভরে তোলেন। তিনি লেখেন, হে মুহাম্মাদ, তুমি আশা করছিলে না যে এ কুরআন তোমার উপর নাযিল হবে, আর তুমি জানবে তোমার আগের লোকদের খবর, জানবে তোমার পরে যা ঘটবে, যা তখনো ঘটেনি, যা তুমি দেখোনি এবং দেখবেও না, তারপর তা তিলাওয়াত করে শোনাবে তোমার কওম কুরাইশকে।"
+          },
+          {
+            "en": "That gloss sits well in this surah, which has just told him such news. Four times earlier it says wa ma kunta, and you were not: twice in 28:44, once in 28:45 and once in 28:46. Those four say he was not there when it happened; the fifth, here, says what he was not hoping for. Setting the five side by side is our own observation, not the commentators'. What the earlier four prove about the source of his knowledge is told in the reflections on 28:44 and 28:46.",
+            "bn": "এ সূরার সঙ্গে ব্যাখ্যাটি ভালো মেলে, কারণ সূরাটি তাঁকে এইমাত্র এমন খবরই শুনিয়েছে। এর আগে চারবার এসেছে ওয়া মা কুনতা, আর তুমি ছিলে না: ২৮:৪৪ আয়াতে দুবার, ২৮:৪৫ আয়াতে একবার, ২৮:৪৬ আয়াতে একবার। ওই চারটি বলে, ঘটনার সময় তিনি সেখানে ছিলেন না। এখানে পঞ্চমটি বলে তিনি কিসের আশায় ছিলেন না। পাঁচটিকে পাশাপাশি রাখা আমাদের নিজেদের লক্ষ করা, তাফসীরকারদের কথা নয়। তাঁর জ্ঞানের উৎস সম্পর্কে আগের চারটি কী প্রমাণ করে, তা আছে ২৮:৪৪ ও ২৮:৪৬ আয়াতের তাদাব্বুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "But Your Lord Had Mercy",
+          "bn": "কিন্তু তোমার রব দয়া করলেন"
+        },
+        "p": [
+          {
+            "en": "Then comes illa rahmatan min rabbika. Read quickly, except as a mercy might sound as though mercy was all he had been hoping for. The commentators do not take it so. At-Tabari calls it istithna' munqati', a disconnected exception. Al-Kisa'i, in al-Qurtubi, says the same and gives the sense of illa here as lakin, but. Al-Farra', in al-Baghawi, spells the sentence out: but your Lord had mercy on you and gave you the Qur'an. The Muyassar turns on the same small word, lakin. So the verse stops after the words about hope and starts afresh, and the only reason it gives for the Book is mercy.",
+            "bn": "এরপর আসে ইল্লা রাহমাতাম মির রাব্বিক। তাড়াহুড়ায় পড়লে 'রহমত ছাড়া' শুনে মনে হতে পারে, তিনি বুঝি শুধু রহমতেরই আশায় ছিলেন। তাফসীরকারেরা কথাটা এভাবে নেন না। তাবারী একে বলেন ইসতিসনা মুনকাতি, অর্থাৎ আগের কথা থেকে বিচ্ছিন্ন ব্যতিক্রম। কুরতুবীর উদ্ধৃতিতে কিসাঈও তা-ই বলেন, আর জানান এখানে ইল্লা এসেছে লাকিন, মানে 'কিন্তু' অর্থে। বাগাভীর উদ্ধৃতিতে ফাররা পুরো বাক্যটাই খুলে দেন: কিন্তু তোমার রব তোমার উপর দয়া করলেন, তাই তোমাকে কুরআন দিলেন। মুয়াসসারও মোড় নেয় ওই ছোট্ট লাকিন শব্দেই। তাই আশার কথাটুকু বলে আয়াত একবার থামে, তারপর নতুন করে শুরু হয়, আর কিতাব আসার কারণ হিসেবে বলে শুধু রহমতের কথাই।"
+          },
+          {
+            "en": "At-Tabari also passes on another way of hearing the verse, introduced only by qila, it is said. On this view its words belong, in sense, inside 28:85: He who laid the Qur'an on you and sent it down to you, when before that you were not hoping that it would be sent down to you and that you would be a prophet, will surely bring you back to a place of return. He names no one for this and does not argue for it. His own explanation, given first, takes the verse where it stands.",
+            "bn": "আয়াতটি শোনার আরেকটি ধরনও তাবারী জানান, শুধু কীলা, অর্থাৎ 'বলা হয়েছে' বলে। এ মতে কথাগুলো লেখায় পরে এলেও অর্থে এদের জায়গা আগে, ২৮:৮৫ আয়াতের ভেতরে: যিনি তোমার উপর কুরআনের দায়িত্ব দিয়েছেন ও তা নাযিল করেছেন, অথচ তা তোমার উপর নাযিল হবে আর তুমি নবী হবে, এর আগে এ আশা তুমি করছিলে না, তিনি অবশ্যই তোমাকে ফেরার ঠিকানায় ফিরিয়ে নেবেন। মতটি কার, তিনি বলেননি, এর পক্ষে যুক্তিও দেননি। তাঁর নিজের ব্যাখ্যা এসেছে আগে, আর তাতে আয়াত নিজের জায়গাতেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Through Him to Others",
+          "bn": "তাঁর মাধ্যমে সবার রহমত"
+        },
+        "p": [
+          {
+            "en": "Who receives this mercy? The verse speaks to one man, and at-Tabari, al-Farra' and the Muyassar stay with him: He had mercy on you. Ibn Kathir widens the circle. The revelation came down to you, he says, out of Allah's mercy to you, and to the servants because of you. As-Sa'di also writes to you and to the servants, and then speaks of what the servants were given: by this Book Allah had mercy on the worlds, taught them what they had not known, purified them, and taught them the Book and wisdom, though before that they had been in clear error.",
+            "bn": "এ রহমত কে পেল? আয়াত কথা বলছে একজনের সঙ্গে। তাবারী, ফাররা ও মুয়াসসার তাঁর কথাতেই থাকেন: তিনি তোমার উপর দয়া করেছেন। ইবন কাসীর বৃত্তটা বড় করেন। তাঁর কথায়, ওহি নাযিল হয়েছে তোমার উপর আল্লাহর রহমতে, আর তোমার কারণে বান্দাদের উপরও তাঁর রহমতে। সা'দীও লেখেন, তোমার উপর ও বান্দাদের উপর। তারপর বান্দারা কী পেল তা বলেন: এ কিতাব দিয়ে আল্লাহ বিশ্ববাসীর উপর দয়া করেছেন, তারা যা জানত না তা শিখিয়েছেন, তাদের পবিত্র করেছেন, শিখিয়েছেন কিতাব ও হিকমত, যদিও এর আগে তারা ছিল স্পষ্ট গোমরাহিতে।"
+          },
+          {
+            "en": "The same three words, rahmatan min rabbika, stand in other verses too, and two of those also speak of what was revealed to him. In 28:46 they explain how he came to tell of the call at the Mount, where he had not been. In 17:87 they follow illa, as they do here, after 17:86 has said that Allah could take away what He had revealed. Placing these verses together is our own comparison, not the commentators'. Read so, they say that the giving of the Book is mercy, and that its not being withdrawn is mercy too.",
+            "bn": "ঠিক এই তিনটি শব্দ, রাহমাতাম মির রাব্বিক, অন্য আয়াতেও আছে। এখানে তার দুটির কথা বলি, দুটিতেই আছে তাঁর কাছে আসা ওহির কথা। ২৮:৪৬ আয়াতে তা বোঝায়, তূরের পাশে না থেকেও সেখানকার ডাকের কথা তিনি কীভাবে শোনালেন। ১৭:৮৭ আয়াতে তা এখানকার মতোই ইল্লার পরে এসেছে। তার আগে ১৭:৮৬ বলেছে, আল্লাহ চাইলে যা ওহি করেছেন তা তুলে নিতে পারেন। আয়াতগুলো পাশাপাশি রাখা আমাদের নিজেদের তুলনা, তাফসীরকারদের কথা নয়। এভাবে পড়লে বোঝা যায়, কিতাব দেওয়া রহমত, আর তা তুলে না নেওয়াও রহমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Whole Is Mercy",
+          "bn": "পুরোটাই যদি রহমত হয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a conclusion that the other commentaries read here do not. Once you know that it was sent down to you as a mercy from Him, he reasons, you know that everything it commands and everything it forbids is a mercy and a favour from Allah. So let there be no unease in your chest about any of it, and do not think that what goes against it is sounder or more useful. His word for unease, haraj, in the chest, is also the word of 7:2, and the reflection there follows it closely.",
+            "bn": "সা'দী এখান থেকে এমন এক সিদ্ধান্তে পৌঁছান, যা এখানে পড়া অন্য তাফসীরগুলোতে নেই। তাঁর যুক্তি এ রকম: যখন জানলে এ কিতাব তোমার উপর নাযিল হয়েছে তাঁর রহমত হিসেবে, তখন এ-ও জানলে যে এর প্রতিটি আদেশ আর প্রতিটি নিষেধ আল্লাহর রহমত ও অনুগ্রহ। কাজেই এর কোনো কিছু নিয়ে তোমার বুকে যেন সংকোচ না থাকে, আর এমনও ভেবো না যে এর উল্টোটাই বেশি ভালো, বেশি উপকারী। বুকের এই সংকোচের জন্য তাঁর শব্দ হারাজ। ৭:২ আয়াতেও শব্দটি এসেছে, সেখানকার তাদাব্বুরে এর বিস্তারিত আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise, Then a Refusal",
+          "bn": "আগে শোকর, তারপর না"
+        },
+        "p": [
+          {
+            "en": "Fa-la takunanna zahiran li-l-kafirin: so do not be a helper to the disbelievers. At-Tabari puts thanks in front of the command: so praise your Lord for the mercy He has favoured you with, in sending this Book down to you, and do not be a help to anyone who disbelieved in your Lord. The Muyassar does likewise: so thank Allah for His favours, and do not be a help to the people of shirk and error. Ibn Kathir joins the halves as reason and result: since He has granted you this immense favour, do not be a helper to them.",
+            "bn": "ফালা তাকূনান্না যাহীরাল লিল কাফিরীন: কাজেই তুমি কাফিরদের সাহায্যকারী হয়ো না। তাবারী হুকুমের আগে শোকরকে বসান: তোমার উপর এ কিতাব নাযিল করে তোমার রব যে দয়া করেছেন, সেই নিয়ামতের জন্য তাঁর প্রশংসা করো, আর যে তোমার রবকে অস্বীকার করেছে তার সহায় হয়ো না। মুয়াসসারও তা-ই করে: আল্লাহর নিয়ামতের শোকর করো, আর শিরক ও গোমরাহির লোকদের সহায় হয়ো না। ইবন কাসীর দুই অংশকে জোড়েন কারণ আর ফল হিসেবে: তিনি যখন তোমাকে এত বড় নিয়ামত দিলেন, তখন তাদের সাহায্যকারী হয়ো না।"
+          },
+          {
+            "en": "The commentators explain zahir with ordinary words. Ibn Kathir, as-Sa'di and al-Baghawi say mu'in, a helper; at-Tabari, the Muyassar and al-Qurtubi say 'awn, a help. The word's one earlier place in this surah is 28:17, where Musa (AS) says what he will never be, and the reflection there pairs that verse with this one. The reflection on 25:55 shows Ibn Zayd reciting this verse to explain the word.",
+            "bn": "যাহীর শব্দটি তাফসীরকারেরা বোঝান সাদামাটা শব্দে। ইবন কাসীর, সা'দী ও বাগাভী বলেন মুঈন, সাহায্যকারী। তাবারী, মুয়াসসার ও কুরতুবী বলেন আওন, সহায়। এ সূরায় শব্দটি এর আগে আছে একটিই জায়গায়, ২৮:১৭ আয়াতে। সেখানে মূসা (আঃ) বলেন তিনি কখনো কী হবেন না। ওই আয়াতের তাদাব্বুরে দুটি আয়াত পাশাপাশি রাখা হয়েছে। আর ২৫:৫৫ আয়াতের তাদাব্বুরে আছে, ইবন যায়দ শব্দটি বোঝাতে এ আয়াতই তিলাওয়াত করেন।"
+          },
+          {
+            "en": "Help in what? Here several of them add what the short command leaves unsaid. At-Tabari: in his disbelief. Al-Baghawi: in their religion. As-Sa'di: in whatever is a branch of their disbelief; and he counts it as one way of backing them that something in the Book be called contrary to wisdom, benefit and advantage. He is speaking of a verdict passed against the revelation. He says nothing here about a person who asks in order to understand, and he names no one. All three glosses speak of help given to the denial itself.",
+            "bn": "কিসে সাহায্য? ছোট হুকুমটি যা খুলে বলেনি, কয়েকজন তা এখানে যোগ করেন। তাবারী: তার কুফরে। বাগাভী: তাদের ধর্মে। সা'দী: তাদের কুফরের যেকোনো শাখায়। তাঁর মতে, এ কিতাবের কোনো কিছুকে হিকমত, কল্যাণ ও উপকারের বিপরীত বলাও তাদের পক্ষে দাঁড়ানোর একটা ধরন। তিনি বলছেন ওহির বিরুদ্ধে রায় দিয়ে বসার কথা। বোঝার জন্য যে প্রশ্ন করে, তার সম্পর্কে তিনি এখানে কিছু বলেননি, কারও নামও নেননি। তিনটি ব্যাখ্যাই বলছে সেই সাহায্যের কথা, যা খোদ অস্বীকারের কাজে লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When He Was Called Back",
+          "bn": "যখন তাঁকে ফিরে ডাকা হলো"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi gives a setting from Muqatil: this was when the Prophet ﷺ was called to the religion of his forefathers, so Allah mentioned His favours and forbade him to back them in what they were upon. It has no chain here and stands only as Muqatil's report; the reflection on 39:13 tells of the same call. None of the commentaries read here attaches a hadith to this verse.",
+            "bn": "বাগাভী মুকাতিলের সূত্রে একটি প্রেক্ষাপট জানান: নবী ﷺ-কে যখন বাপ-দাদার ধর্মের দিকে ডাকা হয়েছিল, এ তখনকার কথা। তাই আল্লাহ নিজের নিয়ামতের কথা বললেন, আর তারা যার উপর আছে তাতে তাদের সাহায্য করতে নিষেধ করলেন। এখানে এর কোনো সনদ নেই, এ শুধু মুকাতিলের বর্ণনা হিসেবেই রইল। একই ডাকের কথা আছে ৩৯:১৩ আয়াতের তাদাব্বুরে। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি।"
+          },
+          {
+            "en": "On that telling the pressure came from other people. The prohibition says nothing against him ﷺ: he was not inclined to help them in it, and none of these commentators suggests that he was. The next verse, 28:87, keeps the same direction: let them not turn you away from the verses of Allah after they have been sent down to you.",
+            "bn": "এ বর্ণনায় চাপটা এসেছে অন্যদের দিক থেকে। নিষেধটি তাঁর ﷺ বিরুদ্ধে কিছু বলে না। এ কাজে তাদের সাহায্য করার কোনো ঝোঁক তাঁর ছিল না, আর এই তাফসীরকারদের কেউ তেমন ইঙ্গিতও দেননি। পরের আয়াত ২৮:৮৭ একই দিকে চলে: আল্লাহর আয়াত তোমার উপর নাযিল হওয়ার পর তারা যেন তোমাকে তা থেকে ফিরিয়ে না দেয়।"
+          },
+          {
+            "en": "Who are the disbelievers meant here? At-Tabari says whoever disbelieved in your Lord, the Muyassar the people of shirk and error, and Muqatil's report has in view those who called him to the religion of his forefathers. Ibn Kathir completes the command with its opposite: but part from them, break with them and oppose them. His abridged English, on 28:85 just before, names the people the Prophet ﷺ was answering: those among his own people who opposed and disbelieved him, the idolaters and those who followed them in their disbelief.",
+            "bn": "এখানে কাফির বলতে কারা? তাবারী বলেন, যে তোমার রবকে অস্বীকার করেছে। মুয়াসসার বলে শিরক ও গোমরাহির লোকেরা। আর মুকাতিলের বর্ণনায় আছে তাদের কথা, যারা তাঁকে বাপ-দাদার ধর্মের দিকে ডেকেছিল। ইবন কাসীর হুকুমটি পূর্ণ করেন তার বিপরীত দিয়ে: বরং তাদের থেকে আলাদা হও, তাদের সঙ্গে সম্পর্ক ছাড়ো, তাদের বিরোধিতা করো। এর ঠিক আগে, ২৮:৮৫ আয়াতের আলোচনায়, তাঁর সংক্ষিপ্ত ইংরেজি সংস্করণ জানায় নবী ﷺ কাদের জবাব দিচ্ছিলেন: তাঁর নিজের কওমের যারা তাঁর বিরোধিতা করত ও তাঁকে অস্বীকার করত, সেই মুশরিকরা আর কুফরে যারা তাদের পেছনে চলত।"
+          },
+          {
+            "en": "The verse describes what it describes and licenses nothing against any living person or community, no insult, no harm, no unfairness to a neighbour. We draw no ruling from it on relations with those who are not Muslim. Beside this we set 60:8, and the pairing is our own, not the commentators': it says that Allah does not forbid kindness and justice towards those who have not fought the believers over religion or driven them from their homes. How that verse has been read is set out in the reflection on it.",
+            "bn": "আয়াত যা বর্ণনা করে তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে সে কিছুরই অনুমতি দেয় না: অপমান নয়, ক্ষতি নয়, প্রতিবেশীর প্রতি অবিচারও নয়। যাঁরা মুসলিম নন, তাঁদের সঙ্গে সম্পর্কের কোনো বিধান আমরা এখান থেকে টানছি না। এর পাশে আমরা রাখছি ৬০:৮, আর এই মিলিয়ে পড়া আমাদের নিজেদের, তাফসীরকারদের কথা নয়। সে আয়াত বলে, দীনের কারণে যারা মুমিনদের সঙ্গে লড়েনি, তাদের ঘর থেকে বের করে দেয়নি, তাদের সঙ্গে সদাচার ও ন্যায়বিচার করতে আল্লাহ নিষেধ করেন না। আয়াতটি কীভাবে পড়া হয়েছে, তা আছে তারই তাদাব্বুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "It Reached Us Unasked",
+          "bn": "না চাইতেই আমাদের হাতে"
+        },
+        "p": [
+          {
+            "en": "The verse is addressed to the Prophet ﷺ, and the prophethood he was given is his alone. Still, anyone who has the Qur'an in hand can follow its order: remember how the Book came, then decide what you will stand behind. Many of us did not go looking for it. It was on a shelf at home, or someone recited it beside us before we could read. As-Sa'di's three phrases can be turned gently inward. Was I seeking it? Was I ready for it? Did I put myself forward? An honest answer leaves a good deal of room for thanks.",
+            "bn": "আয়াতটি নবী ﷺ-কে বলা, আর যে নবুওয়াত তাঁকে দেওয়া হয়েছে তা একান্ত তাঁরই। তবু যাঁর হাতে কুরআন আছে, তিনি এর ক্রমটা মেনে চলতে পারেন: আগে মনে করুন কিতাব কীভাবে এল, তারপর ঠিক করুন আপনি কিসের পক্ষে দাঁড়াবেন। আমাদের অনেকেই একে খুঁজতে বেরোইনি। ঘরের তাকেই ছিল, কিংবা আমরা পড়তে শেখার আগেই কেউ আমাদের পাশে তিলাওয়াত করেছেন। সা'দীর তিনটি কথা আস্তে করে নিজের দিকে ফেরানো যায়। আমি কি খুঁজছিলাম? প্রস্তুত ছিলাম? নিজে এগিয়ে গিয়েছিলাম? সৎ উত্তরে শোকরের জায়গা থাকে অনেকখানি।"
+          },
+          {
+            "en": "The second half reaches into small moments. A laugh when a verse is mocked, a silence bought by the wish to be liked, a remark that this part surely no longer makes sense: each adds a little weight to the wrong side. It can be held back without a quarrel, and with good manners towards everyone in the room. Begin where at-Tabari does, with praise for the Book; it is hard to thank someone for a gift and then lend a hand against it.",
+            "bn": "আয়াতের দ্বিতীয় অংশ ছোট ছোট মুহূর্তেও পৌঁছায়। কোনো আয়াত নিয়ে ঠাট্টা হলে তাতে হেসে ফেলা, সবার প্রিয় থাকার লোভে চুপ করে যাওয়া, কিংবা বলে বসা যে এ অংশটা এখন আর চলে না: প্রতিটিই ভুল পাল্লায় একটু ওজন বাড়ায়। এ থেকে সরে থাকতে ঝগড়া লাগে না, উপস্থিত সবার সঙ্গে ভদ্রতা রেখেই তা পারা যায়। শুরু করুন তাবারী যেখানে করেছেন, কিতাবের জন্য রবের প্রশংসা দিয়ে। উপহারের জন্য কাউকে ধন্যবাদ দিয়ে তারপর সেই উপহারের বিরুদ্ধেই হাত লাগানো কঠিন।"
+          }
+        ]
+      }
+    ]
+  },
   "28:88": {
     "sections": [
       {
