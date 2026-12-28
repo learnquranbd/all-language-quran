@@ -71243,6 +71243,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Step away from company that pulls you from Allah's remembrance while one step is still enough; a day comes when even the width of the sky is wished for in vain.",
     "lessonBn": "যে সঙ্গ আল্লাহর স্মরণ থেকে টেনে সরায়, এক কদমই যথেষ্ট থাকতে তার কাছ থেকে সরে আসুন। একদিন আকাশজোড়া দূরত্ব চেয়েও লাভ হবে না।"
+  },
+  "48:26": {
+    "reflectionEn": "Two things reached human hearts on the same day, at the same place. One side filled theirs with pride, the old hot kind that would sooner turn pilgrims away than look weak. The other side had every reason to be angry; they had been stopped short of the House. Allah sent His calm down on His Messenger and on them, and held them to the word of taqwa. The pride was something people put in themselves. The calm was given. I know that first heat. It comes when I am corrected, when the first apology ought to be mine, when I start to wonder what everyone will say. What am I putting into my heart at that moment, and have I asked for what only Allah sends?",
+    "reflectionBn": "একই দিনে, একই জায়গায় মানুষের অন্তরে দুটি জিনিস ঢুকেছিল। এক পক্ষ নিজেদের অন্তর ভরে ফেলেছিল জিদে। সেই পুরোনো গরম জিদ, যা দুর্বল দেখানোর চেয়ে উমরাহ করতে আসা মানুষকে ফিরিয়ে দেওয়াই ভালো মনে করে। অন্য পক্ষের রেগে যাওয়ার সব কারণই ছিল। আল্লাহর ঘরে পৌঁছানোর আগেই তাদের থামিয়ে দেওয়া হয়েছে। আল্লাহ তাঁর রাসূলের উপর আর তাদের উপর নিজের প্রশান্তি নাযিল করলেন, আর তাদের তাকওয়ার কালিমায় অটল রাখলেন। জিদটা মানুষ নিজেই নিজের ভেতরে ঢুকিয়েছিল, প্রশান্তিটা ছিল দান। ওই প্রথম উত্তাপটা আমার চেনা। কেউ ভুল ধরিয়ে দিলে আসে, আগে মাফ চাওয়ার পালা যখন আমার তখন আসে, লোকে কী বলবে ভাবতে শুরু করলে আসে। সেই মুহূর্তে আমি নিজের অন্তরে কী ঢোকাচ্ছি? আর যা শুধু আল্লাহই পাঠান, তা কি তাঁর কাছে চেয়েছি?",
+    "pointsEn": [
+      "In my last quarrel, was I defending what was true, or how I would look if I gave way?",
+      "Whose opinion do I hear in my head when I refuse to say sorry?",
+      "When have I been treated unfairly and still felt calm enough not to answer in kind? Did I thank Allah for that calm?",
+      "Is there a small matter of wording or status I could let go today without giving up anything true?",
+      "If la ilaha illa Allah is a word I am held to, what should it change in the way I argue?"
+    ],
+    "pointsBn": [
+      "শেষ ঝগড়াটায় আমি কি সত্যের পক্ষে দাঁড়িয়েছিলাম, নাকি নরম হলে আমাকে কেমন দেখাবে সেই চিন্তায় ছিলাম?",
+      "মাফ চাইতে যখন মন সায় দেয় না, তখন আমার মাথায় কার কথা ঘোরে?",
+      "কবে আমার সঙ্গে অন্যায় হয়েছে, তবু একইভাবে জবাব না দেওয়ার মতো শান্ত থাকতে পেরেছি? সেই শান্তির জন্য কি আল্লাহর শোকর করেছি?",
+      "শব্দ বা মর্যাদার এমন কোনো ছোট বিষয় কি আছে, যা আজ ছেড়ে দিলে সত্যের কিছুই ছাড়া হয় না?",
+      "লা ইলাহা ইল্লাল্লাহ যদি এমন কালিমা হয় যা আমাকে আঁকড়ে থাকতে হবে, তাহলে আমার তর্ক করার ধরনে তা কী বদলাবে?"
+    ],
+    "lessonEn": "Pride is something we put into our own hearts, while calm is sent down by Allah; when a quarrel heats up, ask Him for the calm and hold to the word of taqwa.",
+    "lessonBn": "জিদ আমরা নিজেরাই নিজেদের অন্তরে ঢোকাই, আর প্রশান্তি নাযিল করেন আল্লাহ। ঝগড়া গরম হয়ে উঠলে তাঁর কাছে সেই প্রশান্তি চান, আর তাকওয়ার কালিমা আঁকড়ে থাকুন।"
   }
 };
 

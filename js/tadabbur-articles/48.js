@@ -2123,6 +2123,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "48:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "Guarding the Nose",
+          "bn": "নাক বাঁচানোর জিদ"
+        },
+        "p": [
+          {
+            "en": "Idh ja'ala alladhina kafaru fi qulubihimu l-hamiyya: when those who disbelieved put hamiyya into their hearts. The sentence leans on what came before it. At-Tabari ties idh, when, to the end of 48:25: We would have punished those of them who disbelieved with a painful punishment, when they put this pride in their hearts. Al-Qurtubi gives that link first and then another, an unspoken verb, remember, so that the verse opens a scene of its own. Either way it looks back to the truce at al-Hudaybiya.",
+            "bn": "ইয জাআলাল্লাযীনা কাফারূ ফী কুলূবিহিমুল হামিয়্যাহ: কাফিররা যখন তাদের অন্তরে হামিয়্যা ঢুকিয়ে নিল। বাক্যটি আগের কথার উপর ভর করে আছে। তাবারী 'ইয' বা 'যখন' শব্দটিকে জোড়েন ৪৮:২৫ আয়াতের শেষের সঙ্গে: তাদের মধ্যে যারা কুফরি করেছে তাদের আমি যন্ত্রণাদায়ক শাস্তি দিতাম, যখন তারা অন্তরে এই জিদ ঢুকিয়েছিল। কুরতুবী আগে এই সম্পর্কটাই দেন, তারপর আরেকটি: এখানে 'স্মরণ করো' ক্রিয়াটি উহ্য, ফলে আয়াতটি নিজেই নতুন এক দৃশ্য খুলে ধরে। যেভাবেই পড়া হোক, দৃষ্টি যায় হুদাইবিয়ার সন্ধির দিকে।"
+          },
+          {
+            "en": "What is hamiyya? At-Tabari derives it from an expression, hama fulanun anfahu, a man guarded his nose, and brings a line of the poet al-Mutalammis, who says his people's honour is his own honour, as a head guards its nose. Al-Qurtubi defines the word as anafa, disdain: you have hamiyya about a thing when you scorn it, and a sense of shame and disdain enters you at the thought of doing it. Al-Baghawi says a man of hamiyya is one who has both anger and disdain.",
+            "bn": "হামিয়্যা কী? তাবারী শব্দটি আনেন একটি আরবি বাকভঙ্গি থেকে: হামা ফুলানুন আনফাহু, অমুক তার নাক আগলে রেখেছে। সঙ্গে আনেন কবি মুতালাম্মিসের একটি পঙ্‌ক্তি। কবি বলছেন, গোত্রের মান তাঁর নিজেরই মান, মাথা যেমন নিজের নাক আগলে রাখে। কুরতুবীর কাছে শব্দটির অর্থ আনাফা, অর্থাৎ নাক সিঁটকানো: কোনো কাজকে আপনি তুচ্ছ মনে করেন, আর তা করার কথা ভাবলেই মনে লজ্জা আর অনীহা ঢোকে। বাগাভী বলেন, যার মধ্যে রাগ আর এই অনীহা দুটোই আছে, সে-ই হামিয়্যাওয়ালা লোক।"
+          },
+          {
+            "en": "Notice who does what. The verse does not say that pride came over them; it says they put it into their own hearts. At-Tabari's paraphrase keeps it so: when Suhayl ibn 'Amr put hamiyya in his heart. Then a second verb answers the first, fa-anzala Allahu sakinatahu, so Allah sent down His calm. The first was placed in hearts by the people who carried it; the second came down from Allah. This contrast is our own reading of the two verbs; no commentator read here draws it.",
+            "bn": "কে কী করছে, খেয়াল করুন। আয়াত বলছে না যে জিদ তাদের পেয়ে বসেছিল। বলছে, তারাই সেটা নিজেদের অন্তরে ঢুকিয়েছিল। তাবারীর ব্যাখ্যাতেও কথাটা এভাবেই থাকে: যখন সুহাইল ইবন আমর নিজের অন্তরে হামিয়্যা ঢোকালেন। তারপর প্রথম ক্রিয়ার জবাবে আসে দ্বিতীয়টি, ফা-আনযালাল্লাহু সাকীনাতাহু: তখন আল্লাহ তাঁর প্রশান্তি নাযিল করলেন। প্রথমটা মানুষ নিজেই নিজের ভেতরে রেখেছে, দ্বিতীয়টা নেমেছে আল্লাহর কাছ থেকে। এই তুলনা দুটি ক্রিয়া দেখে আমাদের নিজেদের পাঠ। এখানে পড়া কোনো তাফসীরকার তা টানেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Temper With an Old Name",
+          "bn": "পুরোনো নামের এক মেজাজ"
+        },
+        "p": [
+          {
+            "en": "The pride is named twice, and the second time it is given an owner: hamiyyat al-jahiliyya, the hamiyya of the age of ignorance. At-Tabari explains why. Everything they did there came from the ways of the people of disbelief, and none of it was a thing Allah had permitted them, nor any of His messengers. Read that way, ignorance here is less a lack of facts than a code of honour no revelation ever taught.",
+            "bn": "আয়াতে জিদের নাম এসেছে দুবার, আর দ্বিতীয়বার তার পরিচয়ও দেওয়া হয়েছে: হামিয়্যাতাল জাহিলিয়্যাহ, জাহিলিয়াতের জিদ। কারণটা তাবারী বলেন। সেখানে তারা যা করেছিল, তার সবই কাফিরদের স্বভাব থেকে আসা। এর কোনোটির অনুমতি আল্লাহ তাদের দেননি, তাঁর কোনো রাসূলও দেননি। এভাবে পড়লে জাহিলিয়াত এখানে তথ্যের অভাব ততটা নয়, যতটা মান-ইজ্জতের এমন এক নিয়ম যা কোনো ওহী কখনো শেখায়নি।"
+          },
+          {
+            "en": "The Qur'an uses the word jahiliyya in four verses, each time tied to something people do. In 3:154 it is a way of thinking about Allah, in 5:50 a judgement people seek, in 33:33 a display, and here a hot pride. The noun hamiyya appears in no verse but this one. Al-Qurtubi also relays a reading from Ibn Bahr that ties it to worship: their hamiyya was partisanship for the gods they served besides Allah, and disdain at worshipping any other.",
+            "bn": "কুরআনে জাহিলিয়াত শব্দটি এসেছে চারটি আয়াতে, প্রতিবারই মানুষের কোনো না কোনো আচরণের সঙ্গে জুড়ে। ৩:১৫৪ আয়াতে তা আল্লাহ সম্পর্কে এক ধারণা, ৫:৫০ আয়াতে এক বিচার যা মানুষ চায়, ৩৩:৩৩ আয়াতে নিজেকে প্রদর্শন, আর এখানে গরম জিদ। হামিয়্যা শব্দটি এই আয়াত ছাড়া আর কোথাও নেই। কুরতুবী ইবন বাহরের একটি মতও আনেন, যা জিদটাকে ইবাদতের সঙ্গে মেলায়: আল্লাহকে ছেড়ে যেসব উপাস্যের পূজা তারা করত, তাদের পক্ষে গোঁড়ামি, আর তাদের বাদ দিয়ে অন্য কারও ইবাদত করতে নাক সিঁটকানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Pride Would Not Write",
+          "bn": "জিদ যা লিখতে দেয়নি"
+        },
+        "p": [
+          {
+            "en": "What was the pride at al-Hudaybiya? Az-Zuhri, in at-Tabari, says they would not affirm bismillah ar-Rahman ar-Rahim, and they came between the Muslims and the House. Al-Qurtubi relays from him a further refusal, to affirm that the Prophet ﷺ was a messenger. The long report of the treaty in Sahih al-Bukhari (2731) ends by naming the same three. At-Tabari and al-Qurtubi name Suhayl ibn 'Amr as the man who objected to both phrases in the document. That exchange is told at 13:36.",
+            "bn": "হুদাইবিয়ায় জিদটা ঠিক কী ছিল? তাবারীতে যুহরী বলেন, তারা বিসমিল্লাহির রাহমানির রাহীম মানতে রাজি হয়নি, আর মুসলিমদের ও বাইতুল্লাহর মাঝে বাধা হয়ে দাঁড়িয়েছিল। কুরতুবী তাঁর থেকে আরেকটি অস্বীকৃতির কথাও আনেন: নবী ﷺ যে রাসূল, তা মেনে নেওয়া। সহীহ বুখারীতে সন্ধির দীর্ঘ বর্ণনাটি (২৭৩১) শেষ হয় এই তিনটির কথা বলেই। দলিলের ওই দুটি কথায় আপত্তি তুলেছিলেন সুহাইল ইবন আমর, তাবারী ও কুরতুবী দুজনেই তাঁর নাম বলেন। শব্দ নিয়ে সেই কথাবার্তা ১৩:৩৬ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Under the wording lay a fear of talk. As-Sa'di says they disdained to let the Messenger of Allah ﷺ and the believers in that year, lest people say: they entered Makka overpowering Quraysh. In al-Bukhari's report (2731) Suhayl says it himself: \"By Allah, we will not (allow you this year) so as not to give chance to the 'Arabs to say that we have yielded to you, but we will allow you next year.\" The visit itself he grants in the same breath. What he cannot bear is how it would sound.",
+            "bn": "শব্দের আপত্তির তলায় ছিল লোকে কী বলবে সেই ভয়। সা'দী বলেন, সেই বছর রাসূলুল্লাহ ﷺ ও মুমিনদের ঢুকতে দিতে তাদের মানে লাগছিল, পাছে লোকে বলে: তারা কুরাইশকে দাবিয়ে মক্কায় ঢুকেছে। বুখারীর বর্ণনায় (২৭৩১) সুহাইল নিজেই কথাটা বলেন: \"আল্লাহর কসম, (এ বছর) আমরা তা হতে দেব না, যাতে আরবরা বলার সুযোগ না পায় যে আমরা তোমাদের কাছে নতি স্বীকার করেছি। তবে আগামী বছর তোমাদের অনুমতি দেব।\" একই নিঃশ্বাসে তিনি কিন্তু বাইতুল্লাহয় আসতে দিতে রাজি। তাঁর সহ্য হচ্ছে না কথাটা শুনতে কেমন লাগবে, সেটা।"
+          },
+          {
+            "en": "Al-Baghawi relays another layer from Muqatil; al-Qurtubi gives nearly the same words unnamed. The people of Makka said: they have killed our sons and our brothers, and now they come in upon us in spite of us; by al-Lat and al-'Uzza, they shall not enter it. This, says Muqatil, is the hamiyya of the jahiliyya that entered their hearts. There is real grief in that sentence, beside an oath by idols.",
+            "bn": "বাগাভী মুকাতিল থেকে আরেকটি স্তর তুলে আনেন, কুরতুবী প্রায় একই কথা দেন কারও নাম না বলে। মক্কার লোকেরা বলেছিল: এরা আমাদের ছেলেদের আর ভাইদের মেরেছে, এখন আবার আমাদের অমতেই আমাদের এখানে ঢুকবে! লাত ও উযযার কসম, এরা এখানে ঢুকতে পারবে না। মুকাতিলের মতে এটাই সেই জাহিলিয়াতের জিদ, যা তাদের অন্তরে ঢুকেছিল। কথাটার ভেতরে সত্যিকারের শোক আছে, পাশে আছে মূর্তির নামে কসমও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answer Came Down",
+          "bn": "জবাব নামল উপর থেকে"
+        },
+        "p": [
+          {
+            "en": "Fa-anzala Allahu sakinatahu 'ala rasulihi wa-'ala l-mu'minin: so Allah sent down His calm upon His Messenger and upon the believers. At-Tabari says it was patience, tranquillity and dignity, sent when the other side burned with that pride, barred them from the House and refused to write the two phrases. Al-Qurtubi adds, under it is said, that Allah made them firm in contentment and acceptance. What sakina means is set out at 48:4; nearly the same sentence, about Hunayn, is at 9:26.",
+            "bn": "ফা-আনযালাল্লাহু সাকীনাতাহু আলা রাসূলিহী ওয়া আলাল মু'মিনীন: তখন আল্লাহ তাঁর রাসূলের উপর ও মুমিনদের উপর নিজের প্রশান্তি নাযিল করলেন। তাবারী বলেন, তা ছিল সবর, মনের স্থিরতা আর গাম্ভীর্য। নেমেছিল তখনই, যখন অপর পক্ষ সেই জিদে জ্বলছিল, তাদের বাইতুল্লাহয় যেতে বাধা দিচ্ছিল, আর ওই দুটি কথা লিখতে দিচ্ছিল না। কুরতুবী 'বলা হয়' বলে আরও আনেন, আল্লাহ তাদের সন্তুষ্টি আর মেনে নেওয়ার উপর অটল রেখেছিলেন। সাকীনার অর্থ খুলে বলা আছে ৪৮:৪ আয়াতের আলোচনায়। হুনাইনের প্রসঙ্গে প্রায় একই বাক্য আছে ৯:২৬ আয়াতে।"
+          },
+          {
+            "en": "What did the calm hold back? Al-Baghawi says the pride that entered the others did not enter them, or they would have disobeyed Allah by fighting. As-Sa'di says anger did not drive them to meet the idolaters with the like of what they had met. They bore Allah's judgement patiently and kept to the conditions that honoured what Allah has made sacred, whatever those were, and paid no heed to talk or blame. Quraysh were ruled by what the Arabs would say. The believers were set free of it.",
+            "bn": "প্রশান্তি তাদের কী থেকে ফিরিয়ে রেখেছিল? বাগাভী বলেন, অপর পক্ষের ভেতরে যে জিদ ঢুকেছিল তা তাদের ভেতরে ঢোকেনি। ঢুকলে তারা লড়াইয়ে নেমে আল্লাহর নাফরমানি করে বসত। সা'দী বলেন, মুশরিকরা তাদের সঙ্গে যা করেছিল, রাগের বশে তারা তার পাল্টা জবাব দেয়নি। আল্লাহর ফয়সালায় তারা সবর করেছে। আল্লাহ যা সম্মানিত করেছেন তার মর্যাদা যেসব শর্তে রক্ষা পায়, সেগুলো যেমনই হোক তারা মেনে নিয়েছে। লোকের কথা বা নিন্দার পরোয়া করেনি। কুরাইশ চলছিল আরবরা কী বলবে সেই হিসাবে। মুমিনরা সেই হিসাব থেকেই মুক্তি পেয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Word Is This?",
+          "bn": "কোন সেই কালিমা?"
+        },
+        "p": [
+          {
+            "en": "Wa-alzamahum kalimata t-taqwa: and He bound them to the word of taqwa. At-Tabari puts his own preference first: the saying la ilaha illa Allah, by which they guard themselves from the Fire and its painful punishment. For that saying alone he lists 'Ali and Ibn 'Abbas (RA), who calls it the head of taqwa, then 'Amr ibn Maymun, Mujahid, Qatada, Ibn Zayd, ad-Dahhak and 'Ikrima. Al-Qurtubi's list for it adds Ibn 'Umar (RA), Salama ibn Kuhayl, 'Ubayd ibn 'Umayr, Talha ibn Musarrif, ar-Rabi' and as-Suddi. Al-Baghawi says most commentators hold it.",
+            "bn": "ওয়া আলযামাহুম কালিমাতাত তাকওয়া: আর তিনি তাদের তাকওয়ার কালিমায় অটল রাখলেন। তাবারী শুরুতেই নিজের পছন্দের মতটা দেন: লা ইলাহা ইল্লাল্লাহ বলা, যা দিয়ে তারা আগুন আর যন্ত্রণাদায়ক শাস্তি থেকে নিজেদের বাঁচায়। শুধু এই কথাটির পক্ষে তিনি আনেন আলী (রাঃ) ও ইবন আব্বাস (রাঃ)-এর নাম, যিনি একে বলেন তাকওয়ার মাথা। তারপর আমর ইবন মাইমুন, মুজাহিদ, কাতাদা, ইবন যায়দ, দাহহাক ও ইকরিমা। কুরতুবীর তালিকায় আরও আছেন ইবন উমর (রাঃ), সালামা ইবন কুহাইল, উবাইদ ইবন উমাইর, তালহা ইবন মুসাররিফ, রাবী ও সুদ্দী। বাগাভী বলেন, অধিকাংশ তাফসীরকারের মত এটাই।"
+          },
+          {
+            "en": "Others give the same saying with more joined to it. There is no god but Allah, and Allah is greatest: so 'Ali, in other lines of at-Tabari, and Ibn 'Umar, in al-Qurtubi, al-Baghawi and Ibn Kathir. In at-Tabari, Ibn 'Umar hears people saying it near Mina and answers: that is it. 'Ata' al-Khurasani adds Muhammad is the Messenger of Allah. 'Ata' ibn Abi Rabah adds alone, without partner, His is the dominion and His the praise, and He has power over all things; al-Qurtubi gives Mujahid this form too. In Ibn Kathir, al-Miswar stops at without partner, and Sa'id ibn Jubayr joins striving in Allah's way.",
+            "bn": "অন্যেরা একই কথার সঙ্গে আরও কিছু জুড়ে দেন। লা ইলাহা ইল্লাল্লাহ, ওয়াল্লাহু আকবার: তাবারীর অন্য কয়েকটি বর্ণনায় এটি আলী (রাঃ)-এর কথা, আর কুরতুবী, বাগাভী ও ইবন কাসীরে ইবন উমর (রাঃ)-এরও। তাবারীতে ইবন উমর (রাঃ) মিনার কাছে লোকদের এটি বলতে শুনে বলেন: এটাই সেটা। আতা খুরাসানী জোড়েন মুহাম্মাদুর রাসূলুল্লাহ। আতা ইবন আবি রাবাহ জোড়েন: তিনি একা, তাঁর কোনো শরিক নেই, রাজত্ব তাঁরই, প্রশংসাও তাঁরই, আর তিনি সবকিছুর উপর ক্ষমতাবান। কুরতুবী মুজাহিদের নামেও এই রূপটি দেন। ইবন কাসীরে মিসওয়ার থামেন 'তাঁর কোনো শরিক নেই' পর্যন্ত, আর সাঈদ ইবন জুবাইর কথাটির সঙ্গে জোড়েন আল্লাহর পথে জিহাদ।"
+          },
+          {
+            "en": "Two answers stand apart. Mujahid, in at-Tabari, also says ikhlas, sincerity, or the word of sincerity. Az-Zuhri says bismillah ar-Rahman ar-Rahim, and al-Qurtubi explains the tie: the idolaters would not affirm this word, so Allah singled out the believers for it. At-Tirmidhi records a report on this phrase raised to the Prophet ﷺ (3265) and grades it gharib, so it is only mentioned here and nothing rests on it. The views stand side by side, each with its holders; no side is taken here.",
+            "bn": "দুটি উত্তর একটু আলাদা। তাবারীতে মুজাহিদ আরও বলেন, এটি ইখলাস, বা ইখলাসের কালিমা। যুহরী বলেন বিসমিল্লাহির রাহমানির রাহীম। কুরতুবী সম্পর্কটা বুঝিয়ে দেন: মুশরিকরা এই কালিমা মানতে চায়নি, তাই আল্লাহ বিশেষ করে মুমিনদের তা দিয়েছেন। এই বাক্যাংশ নিয়ে নবী ﷺ-এর নামে একটি বর্ণনা তিরমিযী এনেছেন (৩২৬৫), আর নিজেই তাকে গরীব বলেছেন। তাই এখানে শুধু তার উল্লেখ রইল, তার উপর কিছুই দাঁড় করানো হয়নি। মতগুলো যার যার প্রবক্তার নামসহ পাশাপাশি রাখা হলো, এ লেখা কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bound to It, Worthy of It",
+          "bn": "কালিমায় বাঁধা, তার যোগ্যও"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not stop at saying the word. It is la ilaha illa Allah and its rights, he says: Allah bound them to carry it out, and they held to it and carried it out. A report in at-Tabari and Ibn Kathir adds that the idolaters were too proud for this word on the day of al-Hudaybiya; the reflection on 37:35 follows that thread. Those added lines, Ibn Kathir says, appear to be az-Zuhri's own words, worked into the report.",
+            "bn": "সা'দী শুধু মুখে বলায় থামেন না। তাঁর কথায় এটি লা ইলাহা ইল্লাল্লাহ আর তার হকগুলো। আল্লাহ তাদের উপর তা পালন করা আবশ্যক করেছেন, আর তারা তা আঁকড়ে ধরে পালনও করেছে। তাবারী ও ইবন কাসীরের একটি বর্ণনায় বাড়তি আছে যে হুদাইবিয়ার দিন মুশরিকরা অহংকারে এই কালিমা থেকে মুখ ফিরিয়েছিল। সে সূত্রটি ধরা আছে ৩৭:৩৫ আয়াতের আলোচনায়। ইবন কাসীরের ধারণা, বাড়তি এই কথাগুলো যুহরীর নিজের বলেই মনে হয়, যা বর্ণনার সঙ্গে মিশে গেছে।"
+          },
+          {
+            "en": "Wa-kanu ahaqqa biha wa-ahlaha: and they were more entitled to it, and its people. More than whom? At-Tabari says than the idolaters; al-Qurtubi and al-Baghawi say than the disbelievers of Makka, because Allah chose them for His religion and the company of His Prophet ﷺ. Qatada, in at-Tabari, says the Muslims were the more entitled to tawhid and the testimony, and were its people. As-Sa'di looks inward: they were fit for it because of the good Allah knew in their hearts.",
+            "bn": "ওয়া কানূ আহাক্কা বিহা ওয়া আহলাহা: আর তারাই ছিল এর বেশি হকদার, এর উপযুক্ত লোক। কাদের চেয়ে বেশি? তাবারী বলেন, মুশরিকদের চেয়ে। কুরতুবী ও বাগাভী বলেন, মক্কার কাফিরদের চেয়ে, কারণ আল্লাহ তাঁর দীন ও তাঁর নবী ﷺ-এর সাহচর্যের জন্য এদেরই বেছে নিয়েছেন। তাবারীতে কাতাদা বলেন, তাওহীদ ও শাহাদাতের বেশি হকদার ছিল মুসলিমরা, তারাই তার উপযুক্ত। সা'দী তাকান ভেতরের দিকে: তাদের অন্তরে যে কল্যাণ আল্লাহ জানতেন, তার কারণেই তারা এর যোগ্য ছিল।"
+          },
+          {
+            "en": "That leads into the close: and Allah is ever, of all things, Knowing. Ibn Kathir says He knows who deserves good and who deserves evil. At-Tabari turns back to 48:25: because Allah knew of the believing men and women in Makka whom the army did not know, He gave no leave to enter on that journey. A verse that began with what people put into their hearts ends with Him who sees into them. Nobody in it claims to be worthy; Allah says it of them.",
+            "bn": "এখান থেকেই আসে শেষ কথা: আল্লাহ সবকিছু জানেন। ইবন কাসীর বলেন, কে কল্যাণের যোগ্য আর কে অকল্যাণের, তা তিনি জানেন। তাবারী ফিরে যান ৪৮:২৫ আয়াতে: মক্কার যে মুমিন নারী-পুরুষদের কথা বাহিনী জানত না, আল্লাহ জানতেন, তাই সেই সফরে তিনি ঢোকার অনুমতি দেননি। মানুষ নিজের অন্তরে কী ঢোকায়, তা দিয়ে আয়াতের শুরু। শেষ হয় তাঁকে দিয়ে, যিনি সেই অন্তর দেখেন। এখানে কেউ নিজেকে যোগ্য বলে দাবি করছে না। তাদের সম্পর্কে কথাটা বলছেন আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Quarrel Is Mine",
+          "bn": "ঝগড়াটা যখন আমার নিজের"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings a hadith on anger to this verse. A general narration, not attached to it, is in Sahih al-Bukhari (6116): \"Narrated Abu Huraira: A man said to the Prophet (ﷺ), \"Advise me! \"The Prophet (ﷺ) said, \"Do not become angry.\" The man asked (the same) again and again, and the Prophet (ﷺ) said in each case, \"Do not become angry.\"\" The words to say when rage rises are in the reflection on 7:200.",
+            "bn": "এখানে পড়া কোনো তাফসীর রাগ নিয়ে কোনো হাদীস এই আয়াতের সঙ্গে আনে না। আয়াতের সঙ্গে যুক্ত নয় এমন একটি সাধারণ বর্ণনা আছে সহীহ বুখারীতে (৬১১৬): \"আবু হুরায়রা (রাঃ) থেকে বর্ণিত: এক লোক নবী ﷺ-কে বলল, 'আমাকে উপদেশ দিন!' নবী ﷺ বললেন, 'রাগ কোরো না।' লোকটি বারবার একই কথা চাইল, আর নবী ﷺ প্রতিবারই বললেন, 'রাগ কোরো না।'\" রাগ মাথায় চড়লে কী বলতে হয়, তা আছে ৭:২০০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The old temper can return among believers too. Another report not tied to this verse, from Jabir (RA) in al-Bukhari (4905), tells how a man of the Emigrants kicked a man of the Ansar on a campaign, and each cried out for his own people. The Prophet ﷺ asked what this call of the jahiliyya was, and told them to leave it. The later part of the report is taken up at 63:7. Emigrant and Ansar were honoured names. A quarrel had turned them into two camps.",
+            "bn": "সেই পুরোনো মেজাজ মুমিনদের মাঝেও ফিরে আসতে পারে। এই আয়াতের সঙ্গে যুক্ত নয় এমন আরেকটি বর্ণনা জাবির (রাঃ) থেকে বুখারীতে আছে (৪৯০৫)। এক অভিযানে একজন মুহাজির একজন আনসারীকে লাথি মারেন, আর দুজনেই নিজের নিজের লোকদের ডাকতে থাকেন। নবী ﷺ জানতে চাইলেন, জাহিলিয়াতের এই ডাক কেন, আর বললেন তা ছেড়ে দিতে। বর্ণনার পরের অংশ আছে ৬৩:৭ আয়াতের আলোচনায়। মুহাজির আর আনসার, দুটিই ছিল সম্মানের নাম। একটা ঝগড়া সেগুলোকে দুটি শিবির বানিয়ে ফেলেছিল।"
+          },
+          {
+            "en": "My own quarrels are smaller. A brother is right about the money, a colleague is owed an apology, and I know it before they finish speaking. What stops me is seldom the facts. It is what the others in the room will say. This is not about staying silent under harm. It is about the heat that guards my nose and calls it principle. So I ask Allah for the calm only He sends, and let the word I am bound to weigh more than my name.",
+            "bn": "আমার নিজের ঝগড়াগুলো অনেক ছোট। টাকার হিসাবে ভাইয়ের কথাই ঠিক, কোনো সহকর্মীর কাছে আমার মাফ চাওয়া বাকি, আর তাদের কথা শেষ হওয়ার আগেই আমি তা জানি। আমাকে আটকায় যা, তা কদাচিৎ আসল ঘটনা। আটকায় ঘরের বাকিরা কী বলবে, সেই চিন্তা। অন্যায় সয়ে চুপ থাকার কথা এখানে বলা হচ্ছে না। কথা হচ্ছে সেই উত্তাপ নিয়ে, যা আমার নাক বাঁচায় আর তার নাম দেয় নীতি। তাই যে প্রশান্তি শুধু আল্লাহই পাঠান, তাঁর কাছেই তা চাই। আর যে কালিমা আঁকড়ে থাকার কথা, তার ওজন যেন আমার নামের চেয়ে বেশি হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jahiliyya Is Not a Nickname",
+          "bn": "অন্যকে দাগানোর নাম নয়"
+        },
+        "p": [
+          {
+            "en": "The verse describes what its text describes: those who disbelieved at al-Hudaybiya, and the pride they put into their own hearts that year. It licenses nothing against any living person or community, and jahiliyya is not a label for a people, a family or the other side of an argument. It was not even the last word on the men of that day. As-Sa'di's list of chiefs whom Allah later guided to Islam, given at 3:128, includes Suhayl ibn 'Amr.",
+            "bn": "আয়াত তা-ই বর্ণনা করে, যা তার কথায় আছে: হুদাইবিয়ায় যারা কুফরি করেছিল, আর সে বছর যে জিদ তারা নিজেদের অন্তরে ঢুকিয়েছিল। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো জাতি, কোনো পরিবার বা তর্কের অপর পক্ষের গায়ে সেঁটে দেওয়ার নাম জাহিলিয়াত নয়। সেদিনের মানুষগুলোর বেলাতেও এটাই শেষ কথা ছিল না। যে নেতাদের আল্লাহ পরে ইসলামের পথ দেখিয়েছেন, সা'দীর দেওয়া তাদের তালিকা আছে ৩:১২৮ আয়াতের আলোচনায়, আর সুহাইল ইবন আমর তাদের একজন।"
+          }
+        ]
+      }
+    ]
+  },
   "48:27": {
     "sections": [
       {
