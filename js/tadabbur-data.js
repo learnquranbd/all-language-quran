@@ -69743,6 +69743,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your God is One, and He swore to it for your sake. Let your love, fear, hope and obedience all go to the One you already say you worship.",
     "lessonBn": "আপনার ইলাহ একজনই, আর আপনার ভালোর জন্যই তিনি এ কথায় শপথ করেছেন। মুখে যাঁর ইবাদতের কথা বলেন, আপনার ভালোবাসা, ভয়, আশা ও আনুগত্যও শুধু তাঁরই হোক।"
+  },
+  "50:25": {
+    "reflectionEn": "This verse goes on describing the man condemned in the verse before it, and it does so through how he lived. He held back good that was in his hands. He went past the limit with other people. And he was in doubt about the very things that might have stopped him. I read it slowly, because it was not revealed for me to pin on someone I dislike. It asks what is resting with me that another person is waiting for: money, a hand, a word of thanks. It asks where I overstep when nobody stops me. It asks what I leave unsettled in my heart, and in the hearts of those who watch me. While I am alive, what I withheld can still be given.",
+    "reflectionBn": "আগের আয়াতে যে মানুষটির শাস্তির হুকুম হলো, এ আয়াত তারই বর্ণনা চালিয়ে যায়, আর তা করে তার জীবনযাপন দেখিয়ে। হাতে যে কল্যাণ ছিল, তা সে আটকে রেখেছিল। মানুষের সঙ্গে সে সীমা ছাড়িয়ে গিয়েছিল। আর যে বিষয়গুলো তাকে থামাতে পারত, ঠিক সেগুলো নিয়েই সে সন্দেহে ছিল। আয়াতটি আমি ধীরে পড়ি, কারণ অপছন্দের কারও গায়ে সেঁটে দেওয়ার জন্য এটি নাজিল হয়নি। এ আয়াত জিজ্ঞেস করে, আমার কাছে এমন কী পড়ে আছে যার জন্য আরেকজন অপেক্ষা করছে: টাকা, একটু সাহায্য, একটা কৃতজ্ঞতার কথা? কেউ বাধা না দিলে আমি কোথায় সীমা ছাড়াই? নিজের মনে, আর যারা আমাকে দেখে তাদের মনে, আমি কোন খটকা রেখে দিচ্ছি? যতদিন বেঁচে আছি, যা আটকে রেখেছি তা এখনো দিয়ে দেওয়া যায়।",
+    "pointsEn": [
+      "What is with me right now that rightfully belongs to someone else, and what am I waiting for before I hand it over?",
+      "Apart from money, what good do I keep back most easily: my time, my strength, or a kind word?",
+      "With whom do I let my tongue go further than it should, because I know they will not answer back?",
+      "Do I spend freely on what I want while telling someone I owe that this month is difficult?",
+      "Is there a question about my faith that I have left alone for years, when I could take it to someone who knows?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমার কাছে এমন কী আছে যা আসলে অন্যের হক? তা ফিরিয়ে দিতে আমি কীসের অপেক্ষা করছি?",
+      "টাকা ছাড়া আর কোন ভালো জিনিসটা আমি সবচেয়ে সহজে আটকে রাখি: সময়, গায়ের শক্তি, নাকি একটা ভালো কথা?",
+      "কার সামনে আমার মুখ সীমা ছাড়িয়ে যায়, কারণ জানি সে পাল্টা কিছু বলবে না?",
+      "পাওনাদারকে কি বলি এ মাসে টানাটানি চলছে, অথচ নিজের শখের পেছনে হাত খুলে খরচ করি?",
+      "ঈমান নিয়ে এমন কোনো প্রশ্ন কি বছরের পর বছর ফেলে রেখেছি, যা জানাশোনা কারও কাছে নিয়ে যাওয়া যেত?"
+    ],
+    "lessonEn": "Hand over the good that others are waiting for, keep your tongue and your hand within their limits, and take your doubts to where they can be answered, while there is still time.",
+    "lessonBn": "অন্যেরা আপনার কাছে যে কল্যাণের অপেক্ষায় আছে তা পৌঁছে দিন, মুখ ও হাতকে সীমার ভেতরে রাখুন, আর মনের সন্দেহ নিয়ে যান এমন কারও কাছে যিনি উত্তর দিতে পারেন; সময় এখনো আছে।"
   }
 };
 

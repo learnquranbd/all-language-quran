@@ -2415,6 +2415,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Description Still Running",
+          "bn": "বর্ণনা তখনো চলছে"
+        },
+        "p": [
+          {
+            "en": "Manna'in lil-khayri mu'tadin murib: a withholder of good, a transgressor, a doubter. The verse is four Arabic words long and carries no verb. It leans on the verse before it, where the command is given to throw into Hell every obstinate disbeliever, and it goes on describing that same man. The Muyassar, whose comment covers 50:24 to 50:26 together, reads it in this way: one speech from Allah, adding one trait to another until the command is repeated. Who receives the command is discussed in the reflection on 50:24.",
+            "bn": "মান্নাইল লিল খাইরি মু'তাদিম মুরীব: কল্যাণ আটকে রাখে, সীমা ছাড়ায়, সন্দেহে থাকে। আয়াতটিতে শব্দ মাত্র চারটি, আর এতে কোনো ক্রিয়াপদ নেই। এটি দাঁড়িয়ে আছে আগের আয়াতের উপর। সেখানে প্রত্যেক একগুঁয়ে কাফিরকে জাহান্নামে ছুড়ে ফেলার হুকুম এসেছে, আর এ আয়াত সেই একই মানুষের বর্ণনা চালিয়ে যায়। মুয়াসসারের ব্যাখ্যা ৫০:২৪ থেকে ৫০:২৬ আয়াত একসঙ্গে ধরে, আর সেখানেও এভাবেই পড়া হয়েছে: আল্লাহর একটানা কথা, একটির পর একটি স্বভাব যোগ হচ্ছে, শেষে হুকুমটি আবার আসছে। হুকুমটি কাকে দেওয়া হলো, সে আলোচনা ৫০:২৪ আয়াতের লেখায় আছে।"
+          },
+          {
+            "en": "What this verse adds is how the man lived: what he did with the good he had, how he treated others, and what he was unsure of. The same opening words, manna'in lil-khayri mu'tadin, come again in 68:12, where the last word is athim, sinful, in the place that murib holds here. So it is the ending that sets this verse apart. That comparison is ours, drawn from the wording of the two verses.",
+            "bn": "এ আয়াত যা যোগ করে, তা হলো মানুষটি কীভাবে জীবন কাটিয়েছে: হাতের কল্যাণ নিয়ে সে কী করেছে, অন্যদের সঙ্গে কেমন আচরণ করেছে, আর কোন বিষয়ে তার মন স্থির ছিল না। শুরুর এই কথাগুলোই, মান্নাইল লিল খাইরি মু'তাদিন, আবার এসেছে ৬৮:১২ আয়াতে। তবে এখানে যেখানে মুরীব, সেখানে শেষ শব্দটি আসীম, অর্থাৎ গুনাহগার। তাই শেষ শব্দটিই এ আয়াতকে আলাদা করে। এই তুলনা আমাদের নিজেদের, দুটি আয়াতের শব্দ পাশাপাশি রেখে করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Duty or Every Due",
+          "bn": "একটি ফরজ, নাকি সব পাওনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens with Qatada, who said that the good in this place is the obligatory zakah. He passes the saying on with its chain and then gives his own judgement. What is right, in his view, is that it means every due owed to Allah, or to a human being, in the man's wealth, and he adds that the good in this place is wealth. Zakah is itself a due on wealth, so the two part only over whether the phrase names one duty or all of them.",
+            "bn": "তাবারী শুরু করেন কাতাদার কথা দিয়ে। কাতাদা বলেছেন, এখানে কল্যাণ মানে ফরজ জাকাত। তাবারী কথাটি সনদসহ বর্ণনা করেন, তারপর নিজের মত দেন। তাঁর মতে সঠিক কথা হলো, মানুষটির সম্পদে আল্লাহর বা কোনো মানুষের যত হক পাওনা আছে, সবই এর মধ্যে পড়ে। তিনি আরও বলেন, এখানে কল্যাণ মানে সম্পদ। জাকাত নিজেও সম্পদের উপর একটি হক, তাই দুটি মতের তফাত শুধু এখানে: কথাটি একটি ফরজ বোঝায়, নাকি সব কটি পাওনা।"
+          },
+          {
+            "en": "His argument comes from the general wording. Allah, he writes, said of the man that he withholds good, and did not single out one part of it over another. So the words cover every good that can be withheld from the one who seeks it. That seeker, talibuhu, is worth noticing: a due has someone at the other end of it. The reflection on 100:8 looks at khayr as a word for wealth; here the question is who was left waiting.",
+            "bn": "তাঁর যুক্তি আয়াতের সাধারণ শব্দ থেকে। তিনি লেখেন, আল্লাহ বলেছেন মানুষটি কল্যাণ আটকে রাখে, কোনো একটি অংশকে আলাদা করে দেখাননি। কাজেই যে কল্যাণ চাওয়ার মানুষের কাছ থেকে আটকে রাখা যায়, তার সবই এ কথার ভেতরে। এই চাওয়ার মানুষটি, তালিবুহু, খেয়াল করার মতো: প্রতিটি পাওনার ওপাশে একজন কেউ থাকে। খাইর শব্দটি সম্পদ অর্থে কীভাবে আসে, তা ১০০:৮ আয়াতের লেখায় আছে। এখানে প্রশ্ন হলো, কাকে অপেক্ষায় রাখা হয়েছিল।"
+          },
+          {
+            "en": "Others give both answers together. Al-Qurtubi writes that it means the obligatory zakah and every binding due. Al-Baghawi says it is for the obligatory zakah and every due that became binding in his wealth. The Muyassar does not mention zakah by name: the man keeps back the payment of the dues he owes in his wealth. So these texts run from one duty to every duty, and all of them speak of something owed.",
+            "bn": "অন্যেরা দুটি উত্তরই একসঙ্গে দেন। কুরতুবী লেখেন, এর মানে ফরজ জাকাত এবং প্রতিটি ওয়াজিব হক। বাগাভী বলেন, ফরজ জাকাত এবং তার সম্পদে যত হক ওয়াজিব হয়েছে সবই। মুয়াসসার জাকাতের নাম নেয় না, শুধু বলে, সম্পদে যেসব হক তার দেওয়ার কথা, তা সে দেয় না। তাহলে এই ব্যাখ্যাগুলো একটি ফরজ থেকে সব পাওনা পর্যন্ত ছড়ানো, আর সবখানেই কথাটা পাওনা জিনিস নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than Money Kept Back",
+          "bn": "শুধু টাকা আটকে রাখা নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir draws the circle wider. The man does not discharge the dues upon him, and there is in him no kindness, no keeping of ties and no charity: la birra fihi wa-la silata wa-la sadaqah. The first clause is about obligation. The rest is about the ordinary good that passes between people, to relatives and to those in need. The unpaid due is still there, but it now belongs to a larger picture.",
+            "bn": "ইবন কাসীর বৃত্তটা আরও বড় করেন। মানুষটি তার উপর থাকা হকগুলো আদায় করে না, আর তার মধ্যে নেই কোনো সদাচার, নেই আত্মীয়তার সম্পর্ক রক্ষা, নেই কোনো সদকা: লা বিররা ফীহি ওয়ালা সিলাতা ওয়ালা সাদাকাহ। প্রথম কথাটি ফরজ দায়িত্ব নিয়ে। বাকিটা সেই সাধারণ ভালোটুকু নিয়ে, যা এক মানুষ থেকে আরেক মানুষের কাছে যায়, আত্মীয়ের কাছে, অভাবীর কাছে। না-দেওয়া পাওনা তো আছেই, তবে ছবিটা এখন আরও বড়।"
+          },
+          {
+            "en": "As-Sa'di does not begin with money. The man withholds the good that is with him, and the greatest of it is faith in Allah, His Books and His messengers. After that he says the man holds back the benefit of his wealth and of his body. Tanwir al-Miqbas, the commentary attributed to Ibn 'Abbas, reads the good as Islam, which the man kept from his sons and grandchildren, his brother's children, his family and his kin; it does not name him. These answers stand beside the earlier ones, and this reflection does not choose between them.",
+            "bn": "সা'দী টাকা দিয়ে শুরু করেন না। মানুষটি তার কাছে থাকা কল্যাণ আটকে রাখে, আর সেই কল্যাণের সবচেয়ে বড়টি হলো আল্লাহ, তাঁর কিতাব ও তাঁর রাসূলদের প্রতি ঈমান। এরপর তিনি বলেন, সে নিজের সম্পদ ও শরীরের উপকারও আটকে রাখে। ইবন আব্বাসের নামে প্রচলিত তাফসীর তানভীরুল মিকবাসে কল্যাণ মানে ইসলাম: মানুষটি তা থেকে আটকে রেখেছিল নিজের ছেলেদের ও নাতি-নাতনিদের, ভাইয়ের সন্তানদের, পরিবার ও আত্মীয়দের। সেখানে তার নাম বলা হয়নি। এই উত্তরগুলো আগেরগুলোর পাশেই থাকে, এ লেখা কোনোটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With the Tongue, With the Hand",
+          "bn": "মুখ দিয়ে, আবার হাত দিয়ে"
+        },
+        "p": [
+          {
+            "en": "Mu'tad is someone who oversteps, and at-Tabari says against whom and with what. The man transgresses against people: with his tongue, through foulness and indecency in speech, and with his hand, through assault and violence, unjustly. The tongue is named first, and the insult is counted as an overstepping in the same sentence as the blow. Both of them fall on other people.",
+            "bn": "মু'তাদ মানে যে সীমা ছাড়ায়। কার উপর আর কী দিয়ে, তা তাবারী খুলে বলেন। মানুষটি অন্যদের উপর সীমা ছাড়ায়: মুখ দিয়ে, নোংরা ও অশ্লীল কথায়, আর হাত দিয়ে, অন্যায়ভাবে চড়াও হয়ে ও জোর খাটিয়ে। মুখের কথা আগে এসেছে, আর গালি ও আঘাত দুটোকেই এক বাক্যে সীমা ছাড়ানো বলা হয়েছে। দুটোই গিয়ে পড়ে অন্য মানুষের উপর।"
+          },
+          {
+            "en": "As support he quotes Qatada: a transgressor in his speech, his conduct and his affairs. Ibn Kathir reports the same words from Qatada, and al-Qurtubi gives them without a name and adds one word, zalim, a wrongdoer. Al-Baghawi also says wrongdoer and then ties it to belief: one who does not affirm the oneness of Allah. As-Sa'di and the Muyassar name two directions, against the servants of Allah and against His limits.",
+            "bn": "সমর্থনে তিনি কাতাদার কথা আনেন: সে সীমা ছাড়ায় কথায়, চালচলনে ও কাজকর্মে। ইবন কাসীরও কাতাদার নামে একই কথা বর্ণনা করেন। কুরতুবী নাম ছাড়াই কথাটি আনেন, সঙ্গে একটি শব্দ যোগ করেন: জালিম। বাগাভীও জালিম বলেন, তারপর সেটিকে বিশ্বাসের সঙ্গে জুড়ে দেন: যে আল্লাহর একত্ব স্বীকার করে না। সা'দী ও মুয়াসসার দুটি দিকের কথা বলেন, আল্লাহর বান্দাদের উপর আর তাঁর সীমারেখার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Closed Hand That Overspends",
+          "bn": "আটকানো হাতেই বাড়াবাড়ি খরচ"
+        },
+        "p": [
+          {
+            "en": "Before he quotes Qatada, Ibn Kathir takes the word somewhere else. The man is a transgressor, he says, in what he spends and disburses: he goes past the limit in it. This is a different overstepping from at-Tabari's. There it falls on other people, through words and force. Here it lies in the man's own handling of what he has, and nobody else is mentioned. Both readings are on the page, one in Ibn Kathir's own voice and one in Qatada's, and he does not say that one cancels the other.",
+            "bn": "কাতাদার কথা আনার আগে ইবন কাসীর শব্দটিকে অন্য দিকে নিয়ে যান। তিনি বলেন, মানুষটি সীমা ছাড়ায় তার খরচে, টাকা কোথায় কীভাবে ঢালে তাতে। তাবারী যে সীমা ছাড়ানোর কথা বলেন, এটি তার থেকে আলাদা। সেখানে তা গিয়ে পড়ে অন্য মানুষের উপর, কথায় ও জোরে। এখানে তা মানুষটির নিজের সম্পদ নাড়াচাড়ার ভেতরে, অন্য কারও উল্লেখ নেই। দুটি ব্যাখ্যাই তাঁর লেখায় আছে, একটি তাঁর নিজের কথায়, আরেকটি কাতাদার কথায়। একটি অন্যটিকে বাতিল করে, এমন কিছু তিনি বলেন না।"
+          },
+          {
+            "en": "Set beside his reading of the first phrase, this makes a striking picture, though joining the two is our observation and not his. The same man does not pay what he owes, and goes past the limit in what he spends. Holding back and overspending look like opposites, yet they fit in one person when the only question he asks is what he wants.",
+            "bn": "প্রথম কথাটির ব্যাখ্যার পাশে এটি রাখলে একটা চোখে পড়ার মতো ছবি দাঁড়ায়। তবে দুটিকে জোড়া দেওয়াটা আমাদের পর্যবেক্ষণ, তাঁর নয়। একই মানুষ পাওনা মেটায় না, আবার খরচ করে সীমা ছাড়িয়ে। আটকে রাখা আর বাড়তি খরচ দেখতে উল্টো, কিন্তু একই মানুষের মধ্যে দুটোই এঁটে যায়, যখন তার একমাত্র প্রশ্ন হয় সে নিজে কী চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Was Unsure Of",
+          "bn": "কী নিয়ে তার সন্দেহ ছিল"
+        },
+        "p": [
+          {
+            "en": "On murib the commentators share one gloss, shakk, one who doubts, and then name different things that he doubts. At-Tabari: the oneness of Allah, and His power over whatever He wills. Al-Qurtubi: tawhid, a reading he attributes to al-Hasan and Qatada, and al-Baghawi too writes that he doubts tawhid. As-Sa'di and the Muyassar name something else, the promise of Allah and His threat. In at-Tabari's own report from Qatada the explanation is a single word, doubting, with nothing said about what is doubted; the object comes from al-Qurtubi's relay.",
+            "bn": "মুরীব শব্দে তাফসীরকারদের মূল অর্থ একটাই: শাক্ক, অর্থাৎ যে সন্দেহ করে। তবে কী নিয়ে সন্দেহ, সেখানে তাঁরা আলাদা আলাদা জিনিসের কথা বলেন। তাবারী বলেন, আল্লাহর একত্ব নিয়ে, আর তিনি যা চান তা করার ক্ষমতা নিয়ে। কুরতুবী বলেন তাওহীদ নিয়ে, আর কথাটি তিনি আল-হাসান ও কাতাদার বলে উল্লেখ করেন। বাগাভীও লেখেন, তাওহীদ নিয়ে সন্দেহ। সা'দী ও মুয়াসসার বলেন অন্য কথা: আল্লাহর ওয়াদা ও তাঁর সতর্কবাণী নিয়ে। তাবারী নিজে কাতাদা থেকে যা বর্ণনা করেন, তাতে আছে একটিমাত্র শব্দ, সন্দেহকারী। কী নিয়ে সন্দেহ, তা সেখানে নেই। সেটুকু আসে কুরতুবীর বর্ণনা থেকে।"
+          },
+          {
+            "en": "Both answers fit the surah around them, though the link is ours. In 50:3 the deniers ask whether they will return once they have died and become dust, and that is a doubt about power. In 50:28 Allah says that He had already sent them the warning, al-wa'id, the same word as-Sa'di and the Muyassar use for the threat this man doubts. A person unsure of either has less to hold him back from keeping what is owed or going past the limit.",
+            "bn": "দুটি উত্তরই আশপাশের আয়াতের সঙ্গে মেলে, তবে যোগসূত্রটা আমাদের টানা। ৫০:৩ আয়াতে অস্বীকারকারীরা জিজ্ঞেস করে, মরে মাটি হয়ে গেলেও কি তারা আবার ফিরবে? এ সন্দেহ আল্লাহর ক্ষমতা নিয়ে। আর ৫০:২৮ আয়াতে আল্লাহ বলেন, তিনি আগেই তাদের সতর্কবাণী, আল-ওয়াঈদ, পাঠিয়েছিলেন। এই মানুষটি যে সতর্কবাণীতে সন্দেহ করে, তার জন্য সা'দী ও মুয়াসসার এই একই শব্দ ব্যবহার করেন। যে এর কোনো একটি নিয়ে সন্দেহে থাকে, পাওনা আটকে রাখতে বা সীমা ছাড়াতে তার বাধা কমে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Doubt Reaches Other People",
+          "bn": "সন্দেহ যখন অন্যের মনে ছড়ায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives murib two sides. The man is doubting in his own affair, and he is murib to whoever looks into his affair. The English abridgement, in a passage that covers 50:23 to 50:29, renders this: he doubts and raises doubts in those who scrutinize his behavior. Al-Qurtubi records the usage behind the second side: it is said araba ar-rajul, and the man is murib, when he brings something that causes suspicion. Al-Baghawi stays with the first side and explains the word as someone who has entered into doubt.",
+            "bn": "ইবন কাসীর মুরীব শব্দের দুটি দিক দেখান। মানুষটি নিজের ব্যাপারে সন্দেহে আছে, আবার যে তার ব্যাপারটি খতিয়ে দেখে, তার মনেও সে সন্দেহ জাগায়। ইংরেজি সংক্ষেপটি ৫০:২৩ থেকে ৫০:২৯ আয়াত একসঙ্গে আলোচনা করে, আর সেখানেও এই দুই দিকই আছে: সে সন্দেহ করে, আর যারা তার আচরণ খুঁটিয়ে দেখে তাদের মনে সন্দেহ তোলে। দ্বিতীয় দিকটির পেছনের ব্যবহার কুরতুবী লিখে রাখেন: আরাবার রাজুলু বলা হয়, আর লোকটিকে মুরীব বলা হয়, যখন সে সন্দেহ জাগানোর মতো কিছু করে। বাগাভী থাকেন প্রথম দিকটিতেই। তাঁর ব্যাখ্যায় শব্দটির মানে, যে সন্দেহের ভেতরে ঢুকে পড়েছে।"
+          },
+          {
+            "en": "Elsewhere in the Qur'an the word describes a doubt and not a doubter. It comes with shakk, doubt, in 11:62, 11:110, 14:9, 34:54, 41:45 and 42:14, and the reflections on 11:62 and 34:54 explain what it adds there. Here no shakk stands before it, and the word is said of a person. That is our observation from the wording of the verses, and it sits well beside Ibn Kathir's second side.",
+            "bn": "কুরআনের অন্য জায়গায় শব্দটি সন্দেহের বিশেষণ, সন্দেহকারীর নয়। ১১:৬২, ১১:১১০, ১৪:৯, ৩৪:৫৪, ৪১:৪৫ ও ৪২:১৪ আয়াতে এটি এসেছে শাক্ক, অর্থাৎ সন্দেহ শব্দের সঙ্গে। সেখানে শব্দটি কী যোগ করে, তা ১১:৬২ ও ৩৪:৫৪ আয়াতের লেখায় আছে। এখানে আগে কোনো শাক্ক নেই, শব্দটি বলা হয়েছে একজন মানুষকে নিয়ে। আয়াতগুলোর শব্দ দেখে এ পর্যবেক্ষণ আমাদের নিজেদের, আর ইবন কাসীরের দ্বিতীয় দিকটির পাশে এটি ভালোই মানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Portrait, No Living Name",
+          "bn": "একটাই ছবি, জীবিত কারও নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends by saying who this is: he is the idolater, and the words of 50:26 point to it, the one who set up another god with Allah. As-Sa'di gathers the whole figure into a sentence: no faith and no good-doing, but disbelief and aggression, doubt and suspicion, miserliness, and taking gods besides the Most Merciful. The traits belong to one portrait. In the comments on this verse read here, no individual is named, no occasion of revelation is given, and no hadith is attached to it.",
+            "bn": "কুরতুবী শেষে বলে দেন মানুষটি কে: সে মুশরিক, আর ৫০:২৬ আয়াতের কথাই তা দেখিয়ে দেয়, যে আল্লাহর সঙ্গে অন্য ইলাহ বানিয়েছিল। সা'দী গোটা মানুষটিকে এক বাক্যে তুলে ধরেন: না আছে ঈমান, না আছে ইহসান। আছে কুফর ও সীমালঙ্ঘন, সন্দেহ ও সংশয়, কৃপণতা, আর রহমানকে ছেড়ে অন্য ইলাহ ধরা। স্বভাবগুলো মিলে একটাই ছবি। এ আয়াতের যে ব্যাখ্যাগুলো এখানে পড়া হয়েছে, তাতে কোনো ব্যক্তির নাম নেই, নাজিল হওয়ার কোনো উপলক্ষ নেই, আর আয়াতটির সঙ্গে কোনো হাদীসও জোড়া হয়নি।"
+          },
+          {
+            "en": "The verse describes a type of man at a judgement that belongs to Allah alone, and it licenses nothing against any living person or community. It gives nobody the right to pin these words on a relative, a neighbour or a rival, and this reflection draws from it no ruling about a person who has not paid zakah. Nor does it speak against someone who is troubled by a question of faith and is looking for the answer. The man in this passage is an obstinate denier, and his doubt is named together with that.",
+            "bn": "আয়াতটি এক ধরনের মানুষের বর্ণনা দেয়, এমন এক বিচারে যা শুধু আল্লাহর হাতে। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আত্মীয়, প্রতিবেশী বা প্রতিপক্ষের গায়ে এই শব্দগুলো সেঁটে দেওয়ার অধিকারও কারও নেই। যে জাকাত দেয়নি, তার ব্যাপারে কোনো বিধানও এ লেখা এখান থেকে বের করছে না। ঈমানের কোনো প্রশ্ন নিয়ে যিনি কষ্টে আছেন আর উত্তর খুঁজছেন, আয়াতটি তাঁর বিরুদ্ধেও কথা বলে না। এখানকার মানুষটি একগুঁয়ে অস্বীকারকারী, আর তার সন্দেহের কথা এসেছে সেই অস্বীকারের সঙ্গেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Asking Is Over",
+          "bn": "চাওয়ার সময় ফুরানোর আগে"
+        },
+        "p": [
+          {
+            "en": "Turned inward, the first phrase asks what is with me that someone else is waiting for. At-Tabari's every due makes the question concrete. The examples are ours: zakah that has fallen due, a worker's wage, a loan the lender is too shy to mention, a share of inheritance nobody has divided. As-Sa'di's mention of the body adds what never shows in a bank balance, such as an hour with a sick parent or a hand with a heavy load.",
+            "bn": "নিজের দিকে ফেরালে প্রথম কথাটি জিজ্ঞেস করে, আমার কাছে এমন কী আছে যার জন্য আরেকজন অপেক্ষায়? তাবারীর 'প্রতিটি হক' কথাটি প্রশ্নটাকে হাতের কাছে নিয়ে আসে। উদাহরণগুলো আমাদের: যে জাকাত ফরজ হয়ে গেছে, শ্রমিকের মজুরি, যে ধারের কথা পাওনাদার লজ্জায় তুলতে পারছে না, মিরাসের যে ভাগ আজও বাঁটোয়ারা হয়নি। সা'দী শরীরের কথাও বলেন, আর তাতে যোগ হয় এমন কিছু যা ব্যাংকের হিসাবে ধরা পড়ে না: অসুস্থ মা-বাবার পাশে একটি ঘণ্টা, ভারী বোঝায় একটু হাত লাগানো।"
+          },
+          {
+            "en": "The second word asks where I overstep: in what I say when I am angry, in how I treat someone who cannot answer back, in what I spend on myself. The third asks what I have left unsettled in my own heart, and what my conduct teaches others to doubt. The man in this passage is already at his judgement. The reader is not there yet. The due can still be paid, the harsh word taken back, and the question carried to someone who can help.",
+            "bn": "দ্বিতীয় শব্দটি জিজ্ঞেস করে, আমি কোথায় সীমা ছাড়াই: রাগের মাথায় বলা কথায়, যে পাল্টা জবাব দিতে পারে না তার সঙ্গে ব্যবহারে, নাকি নিজের পেছনে খরচে? তৃতীয়টি জিজ্ঞেস করে, নিজের মনে কোন প্রশ্ন ঝুলিয়ে রেখেছি, আর আমার আচরণ দেখে অন্যেরা কী নিয়ে সন্দেহ করতে শিখছে? এ আয়াতের মানুষটি বিচারের সামনে পৌঁছে গেছে। পাঠক এখনো সেখানে পৌঁছাননি। পাওনা এখনো শোধ করা যায়, কড়া কথা ফিরিয়ে নেওয়া যায়, আর প্রশ্নটা নিয়ে যাওয়া যায় এমন কারও কাছে যিনি সাহায্য করতে পারেন।"
+          }
+        ]
+      }
+    ]
+  },
   "50:27": {
     "sections": [
       {
