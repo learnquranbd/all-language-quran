@@ -931,6 +931,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words, One Verdict",
+          "bn": "দুই শব্দের এক রায়"
+        },
+        "p": [
+          {
+            "en": "Qutila al-kharrasun: cursed are the kharrasun. The verse is two Arabic words, a verb and the people it falls on, and it says nothing more about them. No crime is listed beside the name, because the name already tells the crime. Ma'arif al-Qur'an renders the line as death upon those who make conjectures, and explains a kharras as someone who estimates, or who says things by conjecture. It adds that calling them great liars would not be out of place.",
+            "bn": "কুতিলাল খাররাসূন: খাররাসূনদের উপর লানত। আয়াতে আরবি শব্দ মাত্র দুটি। একটি ক্রিয়া, আর যাদের উপর তা গিয়ে পড়ে তাদের নাম। এর বাইরে তাদের সম্পর্কে আর কিছু বলা হয়নি। নামের পাশে অপরাধের তালিকা নেই, কারণ নামটাই অপরাধ বলে দেয়। মাআরিফুল কুরআন বাক্যটির অর্থ করে: যারা আন্দাজে কথা বলে তাদের মরণ হোক। আর খাররাস কে, তা-ও বুঝিয়ে দেয়: যে আন্দাজে পরিমাণ ঠিক করে, কিংবা অনুমানের উপর কথা বলে। সঙ্গে যোগ করে, তাদের মহামিথ্যুক বললেও বেমানান হয় না।"
+          },
+          {
+            "en": "The verse stands in a run of short sentences. Just before it, 51:8 says that the listeners are in speech that differs, and 51:9 says who is turned away. Just after it, 51:11 describes these same people as sunk in a flood, heedless, and 51:12 gives the question they ask. The articles on 51:9 and 51:12 follow those threads. This article stays with the two words: what kind of sentence qutila makes, whom the commentators took the kharrasun to be, and what khars does to a person's speech.",
+            "bn": "আয়াতটি দাঁড়িয়ে আছে পরপর কয়েকটি ছোট বাক্যের মাঝখানে। ঠিক আগে ৫১:৮ জানায়, শ্রোতারা পড়ে আছে নানা রকম কথার মধ্যে। ৫১:৯ জানায়, ফিরিয়ে নেওয়া হয় কাকে। ঠিক পরে ৫১:১১ এই লোকদেরই ছবি আঁকে: তারা গভীর পানিতে ডুবে আছে, বেখবর। আর ৫১:১২ শোনায় তাদের প্রশ্ন। ৫১:৯ ও ৫১:১২ আয়াতের আলোচনা সেসব প্রবন্ধেই আছে। এখানে কথা শুধু এই দুটি শব্দ নিয়ে। কুতিলা কেমন বাক্য গড়ে? খাররাসূন বলতে তাফসীরকারেরা কাদের বুঝেছেন? আর খারস মানুষের কথাবার্তার কী দশা করে?"
+          },
+          {
+            "en": "Al-Muyassar reads 51:10 and 51:11 as a single sentence: cursed are the liars who suppose what is not true, who are in a deep water of disbelief and misguidance, heedless and persisting. Lying and supposing are already joined in that paraphrase, and they stay joined in much of what follows. The falsehood meant need not come from someone who knows the truth and hides it. It can also come from someone who does not know, and speaks as if he did.",
+            "bn": "মুয়াসসার ৫১:১০ আর ৫১:১১ মিলিয়ে এক বাক্যে পড়ে: লানত সেই মিথ্যুকদের উপর, যারা অসত্য ধারণা করে, যারা কুফর ও গোমরাহির গভীর পানিতে পড়ে আছে, বেখবর, আর তাতেই মেতে আছে। মিথ্যা বলা আর ধারণা করা, এ ব্যাখ্যায় দুটো আগে থেকেই জোড়া। সামনের আলোচনাতেও অনেক জায়গায় জোড়াই থাকবে। মিথ্যা যে শুধু সে-ই বলে যে সত্য জেনে লুকায়, তা নয়। যে জানে না, অথচ জানার ভান করে বলে, তার মুখ থেকেও মিথ্যা বেরোয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Curse, Not a Casualty",
+          "bn": "লানত, মৃত্যুর খবর নয়"
+        },
+        "p": [
+          {
+            "en": "Qutila is literally he was killed, but none of the commentaries read here takes it as news of a death. At-Tabari begins with lu'ina, cursed, and so do al-Baghawi and al-Muyassar; al-Qurtubi quotes al-Farra' for the same meaning. As-Sa'di names the doer: qatala Allahu, may Allah destroy those who lied about Him. Mujahid, in at-Tabari and in Ibn Kathir, sets the verse beside 80:17, where qutila al-insan opens a sentence about man's disbelief.",
+            "bn": "কুতিলা শব্দের আক্ষরিক অর্থ, তাকে হত্যা করা হলো। কিন্তু এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই একে কারও মৃত্যুর খবর হিসেবে নেয়নি। তাবারী শুরু করেন লু'ইনা দিয়ে, মানে লানত পড়ল। বাগাভী আর মুয়াসসারও তা-ই করে। কুরতুবী একই অর্থ আনেন ফাররার কথা থেকে। সা'দী কর্তার নামটাও বলে দেন: কাতালাল্লাহু, যারা আল্লাহর নামে মিথ্যা বলেছে, আল্লাহ তাদের ধ্বংস করুন। তাবারী ও ইবন কাসীরের বর্ণনায় মুজাহিদ আয়াতটিকে ৮০:১৭ আয়াতের পাশে রাখেন। সেখানে কুতিলাল ইনসান দিয়ে শুরু হয় মানুষের কুফরের কথা।"
+          },
+          {
+            "en": "Why should a word for killing carry the sense of a curse? The reason al-Qurtubi gives, alongside al-Farra's gloss, is that this is a supplication against them, since whoever Allah has cursed is in the position of someone slain and lost. Ibn al-Anbari, quoted next, hears a sentence that was taught: we were taught the supplication against them, that is, say qutila al-kharrasun. The articles on 74:19 and 80:17 meet the same verb. In 74:19 it falls on one man; here it falls on people known only by a habit of speech.",
+            "bn": "হত্যার শব্দে লানতের অর্থ আসে কীভাবে? ফাররার ব্যাখ্যার সঙ্গে কুরতুবীর লেখায় কারণটা আছে: এ হলো তাদের বিরুদ্ধে দোয়া। কেননা আল্লাহ যাকে লানত করেছেন, সে নিহত আর ধ্বংস হয়ে যাওয়া মানুষেরই মতো। এরপর আসে ইবনুল আম্বারীর কথা। তিনি এখানে শেখানো একটি বাক্য শোনেন: তাদের বিরুদ্ধে দোয়াটা আমাদের শেখানো হয়েছে, অর্থাৎ তোমরা বলো, কুতিলাল খাররাসূন। ৭৪:১৯ আর ৮০:১৭ আয়াতের প্রবন্ধেও এই ক্রিয়ার দেখা মেলে। ৭৪:১৯ আয়াতে তা পড়েছে একজন মানুষের উপর। এখানে পড়েছে এমন লোকদের উপর, যাদের পরিচয় শুধু তাদের কথা বলার অভ্যাস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Doubters or Soothsayers",
+          "bn": "সংশয়ী, নাকি গণক"
+        },
+        "p": [
+          {
+            "en": "Who were they? At-Tabari says that the interpreters differed, and he sorts them into two groups. The first holds that the doubters are meant, al-murtabun. He relays this from Ibn 'Abbas (RA): cursed are the doubters. Ibn Kathir has the same report, through 'Ali ibn Abi Talha, and adds that Mu'adh (RA) used to say in his sermons, the doubters have perished. On this reading the fault begins in the heart, with someone who will not settle on what the surah has just called true and certain.",
+            "bn": "কারা ছিল তারা? তাবারী বলেন, ব্যাখ্যাকারীদের মধ্যে এ নিয়ে মতভেদ আছে। তিনি তাঁদের দুটি দলে সাজান। প্রথম দলের মতে এখানে সংশয়ীদের কথা বলা হয়েছে, আল-মুরতাবূন। ইবন আব্বাস (রাঃ) থেকে তিনি বর্ণনা করেন: সংশয়ীদের উপর লানত। ইবন কাসীরও আলী ইবন আবি তালহার সূত্রে একই বর্ণনা আনেন। সঙ্গে যোগ করেন, মুআয (রাঃ) তাঁর খুতবায় বলতেন: সংশয়ীরা ধ্বংস হয়েছে। এ ব্যাখ্যায় দোষের শুরু অন্তরে। সূরা এইমাত্র যাকে সত্য ও নিশ্চিত বলল, মানুষটা তাতে মন স্থির করতে চায় না।"
+          },
+          {
+            "en": "The second group is the one at-Tabari joins. His own gloss is al-mutakahhinun, those who play the soothsayer, who make up lies and falsehood out of supposition. For it he relays, again from Ibn 'Abbas (RA) but through another chain, a single word: al-kahana, the soothsayers. Under the same heading he places Mujahid, Qatada and Ibn Zayd, though their wording is not the same as his. So the line he draws runs between doubt on one side and invention on the other, and he stands with invention.",
+            "bn": "দ্বিতীয় দলের সঙ্গে আছেন তাবারী নিজে। তাঁর নিজের ব্যাখ্যা আল-মুতাকাহহিনূন, মানে যারা গণক সেজে বসে, ধারণার উপর ভর করে মিথ্যা আর বাতিল কথা বানায়। এর পক্ষে তিনি আবারও ইবন আব্বাস (রাঃ)-এর কথা আনেন, তবে অন্য সনদে। কথাটা এক শব্দের: আল-কাহানা, গণকেরা। একই শিরোনামের নিচে তিনি মুজাহিদ, কাতাদা আর ইবন যায়দকেও রাখেন, যদিও তাঁদের ভাষা হুবহু তাঁর মতো নয়। তাঁর টানা রেখার একদিকে তাই সংশয়, আরেকদিকে মনগড়া কথা। তিনি দাঁড়ান মনগড়া কথার দিকে।"
+          },
+          {
+            "en": "Al-Qurtubi's text brings the two closer together. After Ibn 'Abbas (RA) he writes: the doubters, ya'ni al-kahana, meaning the soothsayers. At-Tabari has the two words from Ibn 'Abbas as separate reports; joining them in one line is al-Qurtubi's wording, and he does not explain the step from one to the other. Al-Baghawi, for his part, gives soothsayers as the word of Mujahid. These are left here as the commentators left them, readings of one verse with names behind them, and this article does not choose between them.",
+            "bn": "কুরতুবীর লেখায় দুটি মত কাছাকাছি চলে আসে। ইবন আব্বাস (রাঃ)-এর নাম নিয়ে তিনি লেখেন: সংশয়ীরা, ইয়া'নী আল-কাহানা, অর্থাৎ গণকেরা। তাবারীতে ইবন আব্বাস (রাঃ)-এর এ দুটি কথা আলাদা দুই বর্ণনায় আছে। এক লাইনে জোড়া দেওয়া ভাষাটা কুরতুবীর। একটা থেকে আরেকটায় কীভাবে গেলেন, তা তিনি খুলে বলেন না। এদিকে বাগাভী গণক কথাটা আনেন মুজাহিদের নামে। তাফসীরকারেরা মতগুলো যেভাবে রেখে গেছেন, এখানেও সেভাবেই রইল: একটি আয়াতের কয়েকটি ব্যাখ্যা, প্রতিটির পেছনে কারও না কারও নাম। এ প্রবন্ধ তার কোনোটিকে বেছে নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mujahid's Name, More Than Once",
+          "bn": "মুজাহিদের নামে একাধিক কথা"
+        },
+        "p": [
+          {
+            "en": "The names do not divide as neatly as the readings do. Mujahid alone stands behind several. At-Tabari relays from him that they are those who make up lies, and then, through the same narrators, that they are those who say, we will not be raised, and have no certainty. Ibn Kathir puts both together under Mujahid's name. Al-Baghawi has him say that they are the soothsayers. None of these commentators calls the reports a contradiction.",
+            "bn": "ব্যাখ্যাগুলো যত সহজে ভাগ করা যায়, নামগুলো তত সহজে যায় না। শুধু মুজাহিদের নামেই একাধিক কথা আছে। তাবারী তাঁর থেকে বর্ণনা করেন, এরা হলো যারা মিথ্যা বানায়। তারপর একই বর্ণনাকারীদের সূত্রে আনেন, এরা হলো যারা বলে আমাদের আর ওঠানো হবে না, আর যাদের একীন নেই। ইবন কাসীর মুজাহিদের নামে দুটো কথাই একসঙ্গে রাখেন। বাগাভীর বর্ণনায় মুজাহিদ বলেন, এরা গণক। এসব বর্ণনাকে এই তাফসীরকারদের কেউ পরস্পরবিরোধী বলেননি।"
+          },
+          {
+            "en": "Al-Hasan, in al-Qurtubi, says that they are the ones who say, we are not going to be raised. His answer speaks directly to the opening of the surah, where 51:5 and 51:6 affirm that the promise is true and the recompense will occur. Qatada's answer names no topic at all. In at-Tabari it is ahl az-zunun, the people of suppositions; in Ibn Kathir, the people of delusion and suppositions. One names what these people denied, the other names how they came to say anything.",
+            "bn": "কুরতুবীর বর্ণনায় হাসান বলেন, এরা তারাই যারা বলে, আমাদের আবার ওঠানো হবে না। তাঁর কথাটা সোজা গিয়ে মেলে সূরার শুরুর সঙ্গে। সেখানে ৫১:৫ ও ৫১:৬ নিশ্চিত করে জানায়, ওয়াদা সত্য, আর প্রতিদান আসবেই। কাতাদার উত্তরে কোনো বিষয়ের নাম নেই। তাবারীতে তাঁর কথা আহলুয যুনূন, ধারণার উপর চলা লোক। ইবন কাসীরে আছে, ধোঁকা আর ধারণার লোক। একটি উত্তর বলে তারা কী অস্বীকার করত, অন্যটি বলে তাদের কথা আসত কোথা থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Labels for One Messenger",
+          "bn": "এক রাসূল, নানা অপবাদ"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd, in at-Tabari, points the word at a single target. They are the people who used to make up lies about the Messenger of Allah ﷺ. One party called him a sorcerer, another a poet, another a soothsayer, and another said legends of the ancients that he had had written down, the words of 25:5. Al-Farra', in al-Qurtubi, describes them in much the same way: liars who make up what they do not know, and so call Muhammad ﷺ mad, a liar, a sorcerer, a poet.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ শব্দটাকে একটিমাত্র নিশানার দিকে ঘোরান। এরা সেই লোক, যারা আল্লাহর রাসূল ﷺ-এর নামে মিথ্যা বানাত। একদল বলত তিনি জাদুকর, একদল বলত কবি, একদল বলত গণক। আরেক দল বলত, এসব আগের কালের কাহিনি, তিনি লিখিয়ে নিয়েছেন। এ শেষ কথাটা ২৫:৫ আয়াতের। কুরতুবীর উদ্ধৃতিতে ফাররাও প্রায় একই ছবি দেন: এরা মিথ্যুক, যা জানে না তা-ই বানিয়ে বলে। তাই মুহাম্মদ ﷺ-কে তারা পাগল, মিথ্যাবাদী, জাদুকর, কবি বলে।"
+          },
+          {
+            "en": "A further report puts them on the roads. Al-Qurtubi gives it from Ibn 'Abbas (RA), and al-Baghawi without a name: these are the dividers, who shared out the approaches to Makkah among themselves, and shared out what to say about the Prophet ﷺ, to turn people away from faith. That scene and those labels belong to the article on 15:91, so they are not retold here. Ma'arif al-Qur'an keeps to the general point: stubborn deniers who said discordant things about the Messenger ﷺ without reason or evidence.",
+            "bn": "আরেকটি বর্ণনা তাদের দেখায় পথের ধারে। কুরতুবী এটি আনেন ইবন আব্বাস (রাঃ)-এর নামে, বাগাভী আনেন কারও নাম না দিয়ে। এরা হলো ভাগকারীরা। মক্কায় ঢোকার পথগুলো তারা নিজেদের মধ্যে ভাগ করে নিয়েছিল, আর ভাগ করে নিয়েছিল নবী ﷺ সম্পর্কে কে কী বলবে। উদ্দেশ্য ছিল মানুষকে ঈমান থেকে ফেরানো। সেই ঘটনা আর সেই অপবাদগুলোর কথা আছে ১৫:৯১ আয়াতের প্রবন্ধে, তাই এখানে আর বলা হলো না। মাআরিফুল কুরআন সাধারণ কথাটুকুতেই থাকে: একগুঁয়ে অস্বীকারকারী, যারা কোনো যুক্তি বা প্রমাণ ছাড়াই রাসূল ﷺ সম্পর্কে এলোমেলো কথা বলত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Estimator Under the Palm",
+          "bn": "খেজুরতলার আন্দাজকারী"
+        },
+        "p": [
+          {
+            "en": "The word also has an innocent life. Al-Qurtubi says that khars is lying and a kharras is a liar, but khars is also estimating what the fresh dates on a palm will come to once dried, and the one who does that is a kharras as well. The word is shared, he says, between the two. He attaches no blame to that estimate. The article on 6:116 has the palm too, with the root's sense of cutting.",
+            "bn": "শব্দটার নির্দোষ একটা জীবনও আছে। কুরতুবী বলেন, খারস মানে মিথ্যা বলা, আর খাররাস মানে মিথ্যুক। আবার গাছের তাজা খেজুর শুকালে কতটা দাঁড়াবে, তা আন্দাজ করাও খারস। যে এ আন্দাজ করে, সে-ও খাররাস। তাঁর কথায়, শব্দটা দুই অর্থেই চলে। এ আন্দাজের গায়ে তিনি কোনো দোষ লাগান না। ৬:১১৬ আয়াতের প্রবন্ধেও খেজুরগাছের কথা আছে, সঙ্গে ধাতুটির 'কাটা' অর্থ।"
+          },
+          {
+            "en": "He then lists other words from that root. One is a name for an inlet, because the water breaks away towards it. Another word is used for the bead of an earring when it hangs single, because it is cut off from its sisters. That second image suits a guess about the unseen, though the comparison is ours. Such a guess hangs alone. It may be polished and repeated with great confidence, but nothing hangs beside it that it could be checked against.",
+            "bn": "এরপর তিনি একই ধাতুর আরও কিছু শব্দ শোনান। একটি শব্দ খাঁড়ির নাম, কারণ পানি আলাদা হয়ে সেদিকে চলে যায়। কানের দুলে পুঁতি একা থাকলে তার জন্যও এ ধাতুর একটি শব্দ আছে, কারণ সে তার সঙ্গীদের থেকে কাটা পড়েছে। গায়েব নিয়ে আন্দাজের সঙ্গে এই দ্বিতীয় ছবিটা বেশ মেলে, তবে তুলনাটা আমাদের। এমন আন্দাজও একা ঝুলে থাকে। তাকে ঘষেমেজে চকচকে করা যায়, জোর গলায় বারবার বলাও যায়। কিন্তু মিলিয়ে দেখার মতো কিছু তার পাশে থাকে না।"
+          },
+          {
+            "en": "Elsewhere the Qur'an uses the verb: yakhrusun, they only guess, closes 6:116, 10:66 and 43:20, and each of those verses has its own article. There khars is something people do. Here it is what they are called. The commentators trace the plural to different singulars, al-Qurtubi to kharis and Ma'arif al-Qur'an to kharras, but either way an act has turned into a name.",
+            "bn": "কুরআনের অন্য জায়গায় আছে ক্রিয়াটি। ইয়াখরুসূন, তারা শুধু আন্দাজ করে, এ কথায় শেষ হয় ৬:১১৬, ১০:৬৬ আর ৪৩:২০। প্রতিটি আয়াতেরই আলাদা প্রবন্ধ আছে। সেখানে খারস মানুষের একটা কাজ। এখানে সেটাই তাদের নাম। বহুবচনটির একবচন কী, তা নিয়ে তাফসীরকারদের কথা আলাদা। কুরতুবী বলেন খারিস, মাআরিফুল কুরআন বলে খাররাস। যেভাবেই ধরা হোক, একটা কাজ এখানে নাম হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Guess Sounds Like Knowledge",
+          "bn": "আন্দাজ যখন জ্ঞানের মতো শোনায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di names no party and no trade. He describes what they did: they lied about Allah, they denied His signs, they plunged into falsehood to defeat the truth with it, and they say about Allah what they do not know. The last item reaches furthest. A person need not be a soothsayer or an opponent to come near it. It begins wherever someone speaks for Allah, about His will or His judgement, on nothing firmer than an impression.",
+            "bn": "সা'দী কোনো দলের নাম করেন না, কোনো পেশারও না। তিনি বলেন তারা কী করেছে। তারা আল্লাহর নামে মিথ্যা বলেছে, তাঁর নিদর্শন অস্বীকার করেছে, সত্যকে হারিয়ে দিতে বাতিল কথায় মেতেছে, আর আল্লাহ সম্পর্কে এমন কথা বলে যা তারা জানে না। শেষ কথাটার নাগাল সবচেয়ে দূর পর্যন্ত। এর কাছাকাছি যেতে গণক হতে হয় না, বিরোধীও হতে হয় না। আল্লাহ কী চান, তাঁর ফয়সালা কী, এ নিয়ে কেউ যখন শুধু নিজের মনে হওয়ার ভরসায় মুখ খোলে, শুরুটা সেখানেই।"
+          },
+          {
+            "en": "Al-Qurtubi widens the word in another direction. Into khars, he says, comes the talk of the astrologers and of everyone who lays claim to intuition and guesswork. The difference from the man under the palm is easy to see, though we draw it ourselves. His figure is offered as an estimate, about dates he can look at, and the harvest will correct it. The other guess is about what nobody present can see, and it is handed over as news.",
+            "bn": "কুরতুবী শব্দটাকে ছড়িয়ে দেন আরেক দিকে। তিনি বলেন, জ্যোতিষীদের কথা খারসের মধ্যে পড়ে। যারা আঁচ আর অনুমানের দাবি নিয়ে বসে, তাদের সবার কথাও পড়ে। খেজুরতলার মানুষটির সঙ্গে এদের তফাত সহজেই চোখে পড়ে, যদিও তফাতটা আমরাই টানছি। সে তার হিসাবটা আন্দাজ বলেই দেয়। খেজুরগুলো তার চোখের সামনে, আর ফসল তোলার দিন ভুলটা ধরা পড়ে যাবে। অন্য আন্দাজটা এমন কিছু নিয়ে, যা উপস্থিত কেউ দেখতে পায় না। অথচ সেটা হাতে তুলে দেওয়া হয় খবর বলে।"
+          },
+          {
+            "en": "In 17:36 the Qur'an forbids pursuing what we have no knowledge of, and says that the hearing, the sight and the heart will all be questioned. That rule brings this verse home. A confident word on why a calamity struck a family, a ruling given because it sounds right, a forwarded message on what a verse secretly predicts: each can feel harmless, and each may be a guess dressed as knowledge. The remedy is often a short sentence: I do not know.",
+            "bn": "১৭:৩৬ আয়াতে কুরআন সেই জিনিসের পেছনে ছুটতে মানা করে, যার জ্ঞান আমাদের নেই। আর জানায়, কান, চোখ ও অন্তর, সবকিছুকেই জবাব দিতে হবে। সে কথা এ আয়াতকে আমাদের ঘর পর্যন্ত নিয়ে আসে। কোনো পরিবারে বিপদ কেন এল, তা নিয়ে জোর গলায় মন্তব্য। শুনতে ঠিক লাগছে বলে মাসআলা দিয়ে দেওয়া। কোনো আয়াতে নাকি গোপন ভবিষ্যদ্বাণী আছে, এমন বার্তা পাঠিয়ে দেওয়া। প্রতিটাই নিরীহ মনে হতে পারে, আবার প্রতিটাই হতে পারে জ্ঞানের পোশাক পরা আন্দাজ। ওষুধটা অনেক সময় ছোট্ট এক বাক্য: আমি জানি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Verse Leaves Alone",
+          "bn": "এ আয়াত যাকে ধরছে না"
+        },
+        "p": [
+          {
+            "en": "Because one of the readings says doubters, this needs care. A person troubled by a question, who carries it to someone able to answer, is not doing khars. Such a person admits to not knowing, and that admission is what the guesser lacks. The distinction is ours, but it fits the people the commentators describe, who denied, invented and turned others away. If a question about the raising or the reckoning weighs on you, ask it, and keep asking until you find an answer.",
+            "bn": "একটি ব্যাখ্যায় যেহেতু সংশয়ীদের কথা এসেছে, এখানে একটু সাবধান হওয়া দরকার। কারও মনে প্রশ্ন জেগেছে, সে অস্থির হয়ে তা নিয়ে গেছে এমন কারও কাছে যিনি জবাব দিতে পারেন। এ কাজ খারস নয়। সে তো মেনেই নিচ্ছে যে সে জানে না, আর আন্দাজকারীর মধ্যে ঠিক এই স্বীকারটুকুই থাকে না। পার্থক্যটা আমরা টানছি। তবে তাফসীরকারেরা যাদের কথা বলেন, তারা অস্বীকার করত, মিথ্যা বানাত, অন্যদের ফিরিয়ে দিত। তাদের ছবির সঙ্গে কথাটা মেলে। পুনরুত্থান বা হিসাব নিয়ে কোনো প্রশ্ন যদি আপনার মনে ভার হয়ে থাকে, জিজ্ঞেস করুন। উত্তর না পাওয়া পর্যন্ত জিজ্ঞেস করতে থাকুন।"
+          },
+          {
+            "en": "Nor is the verse a weapon. It describes a kind of people in the Prophet's ﷺ time, by what they said and did, and it licenses nothing against any living person or community. No reader may take it up to curse a neighbour, a rival or a whole people, or to decide who among the living is a kharras. As for hadith, none of the commentaries read here attaches a saying of the Prophet ﷺ to this verse, so this article quotes none.",
+            "bn": "আয়াতটি কোনো অস্ত্রও নয়। নবী ﷺ-এর যুগের এক ধরনের মানুষের বর্ণনা এখানে, তাদের কথা আর কাজ দিয়ে। আজকের জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না। প্রতিবেশী, প্রতিপক্ষ বা গোটা কোনো জনগোষ্ঠীকে লানত করতে কোনো পাঠক একে হাতে তুলে নিতে পারেন না। জীবিতদের মধ্যে কে খাররাস, সে রায় দেওয়ার অধিকারও কারও নেই। হাদিসের কথা বললে, এখানে দেখা কোনো তাফসীরই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো বাণী জুড়ে দেয়নি। তাই এ প্রবন্ধেও কোনো হাদিস উদ্ধৃত হলো না।"
+          },
+          {
+            "en": "What remains is a question for one's own tongue. Before I say that Allah wants this, or that someone's suffering means that, I can ask what the sentence stands on: a verse, a sound report, the explained reasoning of someone who has studied, or only my feeling that it must be so. If it is only the feeling, I can keep quiet, or say openly that I am guessing. The man under the palm does that much.",
+            "bn": "শেষে থাকে নিজের জিহ্বার জন্য একটা প্রশ্ন। আল্লাহ এটাই চান, কিংবা অমুকের কষ্টের মানে এই, এমন কথা বলার আগে আমি জিজ্ঞেস করতে পারি, কথাটা দাঁড়িয়ে আছে কিসের উপর? কোনো আয়াত? সহীহ কোনো বর্ণনা? পড়াশোনা করা কারও বুঝিয়ে বলা যুক্তি? নাকি শুধু আমার মনে হওয়া যে এমনই হবে? যদি শুধু মনে হওয়াই হয়, তাহলে চুপ থাকতে পারি, নয়তো খোলাখুলি বলতে পারি যে আন্দাজে বলছি। খেজুরতলার মানুষটি তো এটুকু করে।"
+          }
+        ]
+      }
+    ]
+  },
   "51:12": {
     "sections": [
       {

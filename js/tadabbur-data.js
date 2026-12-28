@@ -67785,6 +67785,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a hardship lifts, do not slip back to where you were; let the relief be the start of your return, and never call another person's suffering a punishment.",
     "lessonBn": "কষ্ট কেটে গেলে আগের জায়গায় ফিরে যাবেন না। স্বস্তির সময়টাই হোক আল্লাহর দিকে ফেরার শুরু। আর অন্যের কষ্টকে কখনো শাস্তি বলবেন না।"
+  },
+  "51:10": {
+    "reflectionEn": "Two words, and a whole way of talking is condemned. The people named here did not know, and they spoke as if they did. They guessed about the Messenger ﷺ, about the Book, about the Day when all will be raised, and they passed their guesses on as fact. I would like to think this has nothing to do with me. Then I remember how easily I explain why Allah let something happen to someone, or repeat a religious claim I never checked. The verse gives me no name to pin on anyone else. It asks what my own sentences stand on. An honest question is no shame, and neither is saying that I do not know. The danger is the guess that dresses itself as knowledge.",
+    "reflectionBn": "মাত্র দুটি শব্দ, আর তাতেই কথা বলার গোটা একটা ধরন ধিক্কার পেয়ে গেল। এখানে যাদের কথা, তারা জানত না, অথচ বলত জানার ভান করে। রাসূল ﷺ সম্পর্কে, কিতাব সম্পর্কে, সবাইকে আবার ওঠানোর দিন সম্পর্কে তারা আন্দাজ করত, তারপর সেই আন্দাজই সত্য বলে চালিয়ে দিত। ভাবতে ভালো লাগে, এর সঙ্গে আমার কোনো সম্পর্ক নেই। তারপর মনে পড়ে, কারও জীবনে আল্লাহ কেন এমনটা হতে দিলেন, তার ব্যাখ্যা আমি কত সহজে দিয়ে ফেলি। যাচাই না করা দ্বীনি কথাও কত সহজে অন্যকে শোনাই। অন্য কারও গায়ে সেঁটে দেওয়ার মতো কোনো নাম এ আয়াত আমাকে দেয় না। জানতে চায়, আমার নিজের কথাগুলো দাঁড়িয়ে আছে কিসের উপর। সৎ প্রশ্নে লজ্জা নেই, 'আমি জানি না' বলাতেও নেই। ভয় সেই আন্দাজকে, যা জ্ঞানের পোশাক পরে আসে।",
+    "pointsEn": [
+      "What have I said about Allah or His religion this month that I could not trace back to anything I had actually learned?",
+      "When someone suffers, do I explain why it happened, or do I admit that I do not know and stay beside them?",
+      "Which claim do I keep repeating mainly because I have heard it often?",
+      "Do I carry my real doubts to someone who can answer them, or let them harden into opinions?",
+      "How does it feel to say \"I do not know\" in front of people, and what does that feeling tell me?"
+    ],
+    "pointsBn": [
+      "এ মাসে আল্লাহ বা তাঁর দ্বীন সম্পর্কে এমন কী বলেছি, যা আসলে কোথাও শিখেছি বলে দেখাতে পারব না?",
+      "কেউ কষ্টে পড়লে আমি কি তার কারণ বোঝাতে বসি, নাকি মেনে নিই যে জানি না, আর তার পাশে থাকি?",
+      "কোন কথাটা আমি বারবার বলি প্রধানত এই কারণে যে অনেকবার শুনেছি?",
+      "মনের সত্যিকারের সংশয়গুলো কি এমন কারও কাছে নিয়ে যাই যিনি জবাব দিতে পারেন, নাকি সেগুলোকে জমে মতামত হয়ে যেতে দিই?",
+      "মানুষের সামনে 'আমি জানি না' বলতে আমার কেমন লাগে? সেই অনুভূতি আমাকে কী বলে দেয়?"
+    ],
+    "lessonEn": "Before you speak about Allah, His Messenger ﷺ or the unseen, check what your words stand on, and say \"I do not know\" sooner than pass on a guess as knowledge.",
+    "lessonBn": "আল্লাহ, তাঁর রাসূল ﷺ বা গায়েব নিয়ে কথা বলার আগে দেখে নিন কথাটা কিসের উপর দাঁড়িয়ে, আর আন্দাজকে জ্ঞান বলে চালানোর চেয়ে 'আমি জানি না' বলুন।"
   }
 };
 
