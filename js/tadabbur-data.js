@@ -71763,6 +71763,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah is calling you to the Home of Peace, and the call is still open. Ask Him for the straight path, and answer with something you do today.",
     "lessonBn": "আল্লাহ আপনাকে শান্তির ঘরের দিকে ডাকছেন, আর সে ডাক এখনো খোলা। তাঁর কাছে সরল পথ চান, আর আজকের একটা কাজ দিয়ে সাড়া দিন।"
+  },
+  "17:36": {
+    "reflectionEn": "How much of what I say do I actually know? I say I saw it, when I saw a few seconds of it. I say I heard it, when I heard someone else's version. This verse stops me before the sentence leaves my mouth: do not follow what you have no knowledge of. Then it names three gifts I use all day without thinking, my hearing, my sight and my heart, and says that each will be asked about. The heart is on the list as well, so the story I quietly build about someone counts too. This is no stick for calling others liars. It is a question for me. When the guess is only a guess, can I say so, and leave the rest unsaid?",
+    "reflectionBn": "যা বলি, তার কতটুকু আমি সত্যিই জানি? বলি 'দেখেছি', অথচ দেখেছি কয়েক সেকেন্ড মাত্র। বলি 'শুনেছি', অথচ শুনেছি অন্য কারও মুখের বর্ণনা। কথাটা মুখ থেকে বেরোনোর আগেই এ আয়াত আমাকে থামায়: যে বিষয়ে তোমার জ্ঞান নেই, তার পিছু নিয়ো না। তারপর এমন তিনটি নেয়ামতের নাম নেয়, যা সারাদিন না ভেবেই ব্যবহার করি: কান, চোখ আর অন্তর। বলে, এর প্রতিটি নিয়ে জিজ্ঞাসা হবে। তালিকায় অন্তরও আছে, তাই কাউকে নিয়ে মনে মনে যে গল্প বানাই, সেটাও হিসাবের বাইরে নয়। অন্যকে মিথ্যাবাদী বলার লাঠি এ আয়াত নয়। এ প্রশ্ন আমার নিজের জন্য। অনুমান যখন শুধুই অনুমান, তখন কি আমি সেটা স্বীকার করে বাকিটা না বলে থাকতে পারি?",
+    "pointsEn": [
+      "What did I repeat this week that I had only heard from someone else, and did I say so?",
+      "About whom have I settled a story in my heart without ever asking them?",
+      "When did I last say 'I do not know' out loud, and what made it hard?",
+      "If my ears and eyes were asked about today alone, what would they have to tell?",
+      "Which clip, screenshot or message am I about to pass on without knowing where it began?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে এমন কোন কথা আমি আবার বলেছি, যা শুধু অন্যের মুখে শোনা? কথাটা যে শোনা কথা, তা কি বলেছিলাম?",
+      "কার সম্পর্কে মনে মনে একটা গল্প পাকা করে ফেলেছি, অথচ তাকে কখনো জিজ্ঞেসই করিনি?",
+      "শেষ কবে মুখ ফুটে বলেছি 'আমি জানি না'? বলতে কষ্ট হয়েছিল কেন?",
+      "শুধু আজকের দিনটা নিয়েই যদি আমার কান আর চোখকে জিজ্ঞেস করা হতো, তারা কী বলত?",
+      "কোন ক্লিপ, স্ক্রিনশট বা মেসেজ আমি এখনই পাঠাতে যাচ্ছি, অথচ জানি না সেটা কোথা থেকে এসেছে?"
+    ],
+    "lessonEn": "Say only what you know, call a guess a guess, and look after your hearing, your sight and your heart as gifts you will be asked about.",
+    "lessonBn": "যা জানেন শুধু তা-ই বলুন, অনুমানকে অনুমান বলুন, আর কান, চোখ ও অন্তরের যত্ন নিন এমন নেয়ামত হিসেবে, যা নিয়ে আপনাকে জিজ্ঞাসা করা হবে।"
   }
 };
 

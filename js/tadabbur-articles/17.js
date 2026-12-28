@@ -3567,6 +3567,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Ban and Its Reason",
+          "bn": "এক নিষেধ, এক কারণ"
+        },
+        "p": [
+          {
+            "en": "Wa-la taqfu ma laysa laka bihi 'ilm, inna s-sam'a wa-l-basara wa-l-fu'ada kullu ula'ika kana 'anhu mas'ula: and do not follow what you have no knowledge of; the hearing, the sight and the heart, each of these will be asked about. The first half forbids something, and the second, opening with inna, gives it its weight.",
+            "bn": "ওয়ালা তাকফু মা লাইসা লাকা বিহী ইলম, ইন্নাস সামআ ওয়াল বাসারা ওয়াল ফুআদা কুল্লু উলাইকা কানা আনহু মাসঊলা: যে বিষয়ে তোমার জ্ঞান নেই, তার পিছু নিয়ো না; কান, চোখ আর অন্তর, এর প্রতিটি সম্পর্কে জিজ্ঞাসা হবে। প্রথম অংশে নিষেধ। দ্বিতীয় অংশ শুরু হয়েছে 'ইন্না' দিয়ে, আর সেটাই নিষেধটিকে ওজন দেয়।"
+          },
+          {
+            "en": "Al-Muyassar hears the command as spoken to every human being: do not follow what you do not know, but make sure and verify. As-Sa'di takes it just as widely. Be certain, he says, in everything you say and do, and do not suppose that it simply passes, neither for you nor against you. Others can inspect a scale. Whether I really know what I am saying is, to our eyes, something only I can check.",
+            "bn": "মুয়াসসারে আদেশটি প্রত্যেক মানুষের উদ্দেশে: যা জানো না তার পিছু নিয়ো না, বরং নিশ্চিত হও, যাচাই করো। সা'দীও কথাটাকে এমনই ব্যাপক অর্থে নেন। তিনি বলেন, যা কিছু বলো আর করো, সবকিছুতে নিশ্চিত হয়ে নাও; ভেবো না যে তা এমনিই চলে যায়, তোমার পক্ষেও না, বিপক্ষেও না। দাঁড়িপাল্লা অন্যরাও পরখ করে দেখতে পারে। কিন্তু যা বলছি তা সত্যিই জানি কি না, আমাদের চোখে সেটা যাচাই করতে পারি কেবল আমি নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Do Not Say, Do Not Accuse",
+          "bn": "বলো না, অপবাদ দিয়ো না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reports that the interpreters differed over these words, and he sets out two groups. For the first the meaning is: do not say what you have no knowledge of. He gives this from Ibn 'Abbas (RA) and from Qatada, whose examples come further down. In the same group he places the answer of Ibn al-Hanafiyya, who said only: false witness.",
+            "bn": "তাবারী জানান, এ কথাগুলোর ব্যাখ্যায় মুফাসসিরদের মতভেদ হয়েছে, আর তিনি দুটি দলের কথা সাজিয়ে দেন। প্রথম দলের কাছে অর্থ হলো: যা জানো না, তা বলো না। তিনি এটি আনেন ইবন আব্বাস (রাঃ) ও কাতাদা থেকে; কাতাদার উদাহরণগুলো একটু পরে আসছে। একই দলে তিনি রাখেন ইবনুল হানাফিয়্যার উত্তর, যিনি শুধু বলেছেন: মিথ্যা সাক্ষ্য।"
+          },
+          {
+            "en": "For the second group it means: do not accuse. Another report from Ibn 'Abbas, which Ibn Kathir gives as al-'Awfi's, says: do not accuse anyone of what you have no knowledge of. At-Tabari and al-Baghawi have this view from Mujahid too. In al-Qurtubi, Mujahid's verb is a little different: do not speak ill of anyone without knowledge. So Ibn 'Abbas stands in both groups, through two separate reports.",
+            "bn": "দ্বিতীয় দলের কাছে অর্থ হলো: অপবাদ দিয়ো না। ইবন আব্বাস থেকে আরেকটি বর্ণনা আছে, ইবন কাসীর যেটিকে আওফীর বর্ণনা বলে উল্লেখ করেন: যে বিষয়ে তোমার জ্ঞান নেই, তা দিয়ে কাউকে অভিযুক্ত কোরো না। তাবারী আর বাগাভী এ মত মুজাহিদ থেকেও আনেন। কুরতুবীতে মুজাহিদের ক্রিয়াটি একটু আলাদা: না জেনে কারও নিন্দা কোরো না। ইবন আব্বাস তাই দুই দলেই আছেন, দুটি পৃথক বর্ণনার মাধ্যমে।"
+          },
+          {
+            "en": "At-Tabari then says the two are close in meaning, since speaking without knowledge takes in false witness, charging people falsely, and claiming to have heard or seen what was never heard or seen. His own preference is: do not say about people what you have no knowledge of, so that you accuse them falsely and testify against them untruly. His reason is usage, for this is how the Arabs mostly used the word. Al-Qurtubi too, after listing the views, calls them all close. No side is taken here.",
+            "bn": "এরপর তাবারী বলেন, দুটি অর্থ কাছাকাছি। কারণ না জেনে কথা বলার ভেতরেই পড়ে মিথ্যা সাক্ষ্য, মানুষকে মিথ্যা অপবাদ দেওয়া, আর যা শোনা বা দেখা হয়নি তা শোনা বা দেখার দাবি। তাঁর নিজের পছন্দের মত হলো: মানুষ সম্পর্কে এমন কথা বলো না যা তুমি জানো না, তাহলে তাদের মিথ্যা অপবাদ দেবে আর তাদের বিরুদ্ধে অসত্য সাক্ষ্য দেবে। কারণ হিসেবে তিনি ভাষার ব্যবহার দেখান: আরবরা শব্দটি বেশির ভাগ সময় এ অর্থেই ব্যবহার করত। কুরতুবীও মতগুলো গুনে শেষে বলেন, সবগুলোই কাছাকাছি। এখানে কোনো পক্ষ নেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking Behind a Track",
+          "bn": "পায়ের ছাপ ধরে চলা"
+        },
+        "p": [
+          {
+            "en": "A third explanation starts from the picture inside the verb. Al-Baghawi says that in the language it means following a track. He quotes al-Qutaybi, who derives it from al-qafa, the back of the neck, as though a person walks behind matters, following them and trying to make them out. For al-Qutaybi the command is: do not follow it by conjecture and guesswork. Al-Baghawi himself concludes that the real meaning is: do not speak by conjecture and guesswork. Al-Qurtubi opens his own comment in a similar way: do not follow what you do not know and what does not concern you.",
+            "bn": "তৃতীয় ব্যাখ্যা শুরু হয় ক্রিয়াটির ভেতরের ছবি থেকে। বাগাভী বলেন, ভাষায় এর অর্থ চিহ্ন ধরে চলা। তিনি কুতাইবীর কথা আনেন, যাঁর মতে শব্দটি এসেছে 'কাফা' থেকে, অর্থাৎ ঘাড়ের পেছন দিক; মানুষ যেন বিষয়গুলোর পেছন পেছন হাঁটে, সেগুলো চিনে নিতে চায়। কুতাইবীর কাছে আদেশটি হলো: আন্দাজ আর অনুমানে এর পিছু নিয়ো না। বাগাভী নিজে শেষে বলেন, আসল অর্থ হলো: আন্দাজ আর অনুমানে কথা বোলো না। কুরতুবী নিজের আলোচনা শুরু করেন কাছাকাছি কথায়: যা জানো না আর যা তোমার বিষয় নয়, তার পিছু নিয়ো না।"
+          },
+          {
+            "en": "At-Tabari knew of this and leaned elsewhere. He mentions, without names, some in Basra who took the verb as following what you do not know, and some in Kufa who traced it to the following of a track. For him the root is slander and false charge. Al-Qurtubi names that root as well, yet he also lists words of following beside it: the rhyme of a poem is called qafiya, he says, because it follows the line.",
+            "bn": "তাবারী এ মত জানতেন, তবে তাঁর ঝোঁক অন্য দিকে। নাম না নিয়ে তিনি বসরার কারও কারও কথা বলেন, যাঁদের কাছে ক্রিয়াটির অর্থ অজানা বিষয়ের পিছু নেওয়া। কুফার কারও কারও কথাও বলেন, যাঁরা শব্দটির মূল খুঁজে পান পায়ের ছাপ ধরে চলায়। তাঁর নিজের কাছে মূল অর্থ অপবাদ ও মিথ্যা অভিযোগ। কুরতুবীও মূল হিসেবে সেটির কথা বলেন, তবে পাশে পিছু নেওয়ার অর্থের কিছু শব্দও আনেন: কবিতার অন্ত্যমিলকে 'কাফিয়া' বলে, কারণ তা চরণের পেছনে পেছনে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "I Saw, I Heard, I Knew",
+          "bn": "দেখেছি, শুনেছি, জেনেছি"
+        },
+        "p": [
+          {
+            "en": "Qatada's version can be tried on any ordinary day. Do not say I saw when you did not see, he said, or I heard when you did not hear, or I knew when you did not know; and in another of at-Tabari's reports from him, Allah will ask you about all of that. To our eyes his verbs answer to the hearing, the sight and the heart that the verse goes on to name. And every example begins with I.",
+            "bn": "কাতাদার ব্যাখ্যাটি যেকোনো সাধারণ দিনে নিজের উপর খাটিয়ে দেখা যায়। তিনি বলেন, না দেখে বলো না 'দেখেছি', না শুনে বলো না 'শুনেছি', না জেনে বলো না 'জেনেছি'। তাবারীতে তাঁর আরেকটি বর্ণনায় আছে, আল্লাহ তোমাকে এর সবকিছু নিয়েই জিজ্ঞাসা করবেন। আমাদের চোখে, তাঁর ক্রিয়াগুলো মিলে যায় আয়াতে এরপর আসা কান, চোখ আর অন্তরের সঙ্গে। আর তাঁর প্রতিটি উদাহরণের বক্তা 'আমি'।"
+          },
+          {
+            "en": "Ibn Kathir sets several general sayings beside the verse, and he does not say that any of them was spoken about it. One is in Sunan Abu Dawud (4972). Abu Dawud gives no grading there, so only the gist is told: the Prophet ﷺ spoke ill of the phrase they claimed, likening it to a bad mount. Another concerns claiming to have seen what one never saw. With it Ibn Kathir cites the warning about an invented dream, which is told at 12:36.",
+            "bn": "ইবন কাসীর আয়াতটির পাশে কয়েকটি সাধারণ হাদিস রাখেন; কোনোটি এ আয়াত সম্পর্কে বলা, এমন কথা তিনি বলেন না। একটি আছে সুনান আবু দাউদে (৪৯৭২)। আবু দাউদ সেখানে কোনো মান উল্লেখ করেননি, তাই এখানে শুধু সারকথা: 'লোকে দাবি করে' কথাটিকে নবী ﷺ মন্দ বলেছেন, তুলনা দিয়েছেন খারাপ বাহনের সঙ্গে। আরেকটি হাদিস না দেখে দেখার দাবি নিয়ে। তার সঙ্গে ইবন কাসীর বানানো স্বপ্ন নিয়ে সতর্কবাণীটিও আনেন, যার কথা আছে ১২:৩৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Sure Is Sure Enough?",
+          "bn": "কতটা নিশ্চিত হলে চলে?"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sums up the early explanations: Allah has forbidden speaking without knowledge, on the strength of a suspicion that is only illusion and imagination. He cites 49:12 for it, along with the hadith on suspicion; both are read in the reflection on that verse. 24:15 describes people doing the very thing forbidden here, saying with their mouths what they had no knowledge of.",
+            "bn": "ইবন কাসীর আগের যুগের ব্যাখ্যাগুলোর সার টানেন এভাবে: আল্লাহ না জেনে কথা বলতে নিষেধ করেছেন, এমন ধারণার উপর ভর করে কথা বলতে, যা কেবল ভ্রম আর কল্পনা। এর জন্য তিনি ৪৯:১২ আয়াত আনেন, সঙ্গে ধারণা নিয়ে হাদিসটিও; দুটিই পড়া যাবে ওই আয়াতের আলোচনায়। এখানে যা নিষেধ, ২৪:১৫ আয়াতে মানুষকে ঠিক সেটাই করতে দেখা যায়: তারা মুখে এমন কথা বলছিল, যা তারা জানত না।"
+          },
+          {
+            "en": "Does this mean no one may act until every doubt is gone? Ma'arif al-Qur'an says that certainty has degrees. The foundations of faith need the highest, which leaves no room for the slightest doubt. In the practical rules that branch out from them, strong likelihood is enough. How much certainty a particular matter needs is a question for scholars, and nothing here is a ruling on evidence or courts. What the verse does ask is that a guess should not pass for knowledge.",
+            "bn": "তবে কি সব সন্দেহ দূর না হওয়া পর্যন্ত কেউ কিছুই করতে পারবে না? মাআরিফুল কুরআন বলে, নিশ্চয়তার স্তর আছে। ঈমানের মূল বিষয়গুলোতে চাই সর্বোচ্চ স্তর, যেখানে সামান্য সন্দেহেরও জায়গা নেই। সেগুলো থেকে বের হওয়া শাখাগত আমলের বিধানে প্রবল সম্ভাবনাই যথেষ্ট। কোন বিষয়ে কতটা নিশ্চয়তা লাগবে, সে প্রশ্ন আলেমদের; এখানে সাক্ষ্যপ্রমাণ বা আদালত নিয়ে কোনো ফতোয়া দেওয়া হচ্ছে না। আয়াতটি যা চায় তা হলো, অনুমান যেন জ্ঞান বলে চালানো না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Person or the Limbs",
+          "bn": "প্রশ্ন মানুষকে, নাকি অঙ্গকে"
+        },
+        "p": [
+          {
+            "en": "Who, then, is asked? At-Tabari says that Allah will ask these organs about what their owner said, that he had heard or seen or known, and at that his limbs will testify against him with the truth. Al-Qurtubi's first explanation is close: each of them is asked about what it earned. He calls this the stronger argument, because the person is contradicted by his own limbs, and that is the utmost disgrace. He cites 36:65 and 41:20; in the second, hearing and sight are themselves among the witnesses. Ma'arif al-Qur'an too has the ear, the eye and the heart asked.",
+            "bn": "তাহলে জিজ্ঞাসা করা হবে কাকে? তাবারী বলেন, আল্লাহ এই অঙ্গগুলোকেই জিজ্ঞাসা করবেন তাদের মালিকের কথা নিয়ে, সে যে বলেছিল শুনেছে, দেখেছে বা জেনেছে। তখন তার অঙ্গগুলো তার বিরুদ্ধে সত্য সাক্ষ্য দেবে। কুরতুবীর প্রথম ব্যাখ্যা এর কাছাকাছি: প্রতিটিকে জিজ্ঞাসা করা হবে সে কী অর্জন করেছে। তাঁর মতে প্রমাণ হিসেবে এ অর্থই বেশি জোরালো। কারণ মানুষকে তখন মিথ্যা প্রমাণ করে তার নিজেরই অঙ্গ, আর সেটাই লাঞ্ছনার শেষ সীমা। তিনি ৩৬:৬৫ আর ৪১:২০ আয়াত আনেন; দ্বিতীয়টিতে সাক্ষীদের মধ্যে কান আর চোখ নিজেরাই আছে। মাআরিফুল কুরআনেও জিজ্ঞাসা করা হয় কান, চোখ আর অন্তরকেই।"
+          },
+          {
+            "en": "Others have the person asked. Al-Muyassar says the human being answers for how he used his hearing, sight and heart: reward for good, punishment for evil. As-Sa'di speaks likewise of a servant who knows he will be asked. Al-Qurtubi relays this view with the words it is said, and compares the hadith of the shepherd, told at 66:6: a person is a shepherd over his own limbs. Al-Baghawi reports both views and names no holder for either. Ibn Kathir holds them together: the servant will be asked about these faculties, and they will be asked about him and what he did with them. No choice is made here.",
+            "bn": "অন্যদের মতে জিজ্ঞাসা করা হবে মানুষকে। মুয়াসসার বলে, কান, চোখ আর অন্তর কীভাবে ব্যবহার করেছে, তার জবাব মানুষই দেবে: ভালো কাজে সওয়াব, মন্দ কাজে শাস্তি। সা'দীও এমন বান্দার কথা বলেন যে জানে তাকে জিজ্ঞাসা করা হবে। কুরতুবী এ মত আনেন 'বলা হয়' কথাটি দিয়ে, আর তুলনা দেন রাখালের হাদিসের সঙ্গে, যা আছে ৬৬:৬ আয়াতের আলোচনায়: মানুষ তার নিজের অঙ্গপ্রত্যঙ্গের রাখাল। বাগাভী দুটি মতই আনেন, কোনোটির সঙ্গে কারও নাম দেন না। ইবন কাসীর দুটিকে একসঙ্গে ধরেন: বান্দাকে এগুলো নিয়ে জিজ্ঞাসা করা হবে, আর এগুলোকেও জিজ্ঞাসা করা হবে বান্দাকে নিয়ে, এগুলো দিয়ে সে কী করেছে তা নিয়ে। এখানে কোনোটিকে বেছে নেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why It Says Ula'ika",
+          "bn": "উলাইকা শব্দটি কেন"
+        },
+        "p": [
+          {
+            "en": "The three are pointed to as ula'ika, those, where tilka might have been expected. Al-Qurtubi explains that they are senses that perceive, and that the verse makes them answerable, which is the state of beings with reason, so it speaks of them in that way. He sets beside it Sibawayh's remark on 12:4, where Yusuf (AS) says of the stars, I saw them, with the pronoun for reasoning beings, because he describes them as prostrating.",
+            "bn": "কান, চোখ আর অন্তর, এই তিনটির দিকে ইশারা করা হয়েছে 'উলাইকা' বলে, যেখানে 'তিলকা' আসবে বলে মনে হতে পারত। কুরতুবী বুঝিয়ে বলেন, এগুলো এমন ইন্দ্রিয় যা উপলব্ধি করে, আর আয়াতটি এগুলোকে জবাবদিহির জায়গায় দাঁড় করিয়েছে, যা বিবেকসম্পন্ন কারও অবস্থা। তাই এগুলোর কথা সেভাবেই বলা হয়েছে। পাশে তিনি রাখেন ১২:৪ আয়াত নিয়ে সীবাওয়াইহের মন্তব্য। সেখানে ইউসুফ (আঃ) তারাদের সম্পর্কে 'তাদের দেখেছি' বলেন বিবেকসম্পন্নদের সর্বনামে, কারণ তিনি তাদের সিজদারত বলে বর্ণনা করেন।"
+          },
+          {
+            "en": "At-Tabari sees ordinary Arabic instead. Ula'ika, he says, serves a small plural, masculine or feminine, and tilka a large one, and he quotes a poet who says ula'ika of days. Ibn Kathir uses the same line to show that ula'ika may stand where tilka would. Al-Qurtubi relays from az-Zajjaj that the Arabs use it for beings that reason and for things that do not, but says the line is transmitted with peoples, not days. For al-Baghawi the word means all these limbs; if it is the person who is asked, it refers back to their owners.",
+            "bn": "তাবারী এখানে দেখেন আরবির স্বাভাবিক ব্যবহার। তিনি বলেন, 'উলাইকা' আসে অল্পসংখ্যক বহুবচনে, পুরুষবাচক হোক বা স্ত্রীবাচক, আর 'তিলকা' আসে বেশিসংখ্যকে। তিনি এক কবির চরণ আনেন, যিনি দিনগুলোকে 'উলাইকা' বলেছেন। ইবন কাসীর একই চরণ দিয়ে দেখান, 'তিলকা'র জায়গায় 'উলাইকা' বসতে পারে। কুরতুবী যাজ্জাজ থেকে আনেন যে আরবরা বিবেকসম্পন্ন আর বিবেকহীন, দুইয়ের জন্যই শব্দটি ব্যবহার করে; তবে তিনি বলেন, চরণটির বর্ণনায় আছে 'লোকেরা', 'দিনগুলো' নয়। বাগাভীর কাছে শব্দটির অর্থ এই সব অঙ্গ; আর জিজ্ঞাসা যদি মানুষকে করা হয়, তবে শব্দটি ফেরে অঙ্গগুলোর মালিকদের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Made Ready",
+          "bn": "জবাব তৈরি রাখা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an puts the question to each in turn. The ear will be asked what it listened to all its life, the eye what it looked at, and the heart what it kept turning over and what it believed. Among its examples are listening to someone being spoken ill of behind his back, and nursing a baseless charge against another in the heart. Al-Qurtubi says the heart is asked about what it thought over and held as belief. How a stray thought differs from a settled resolve is discussed at 2:284.",
+            "bn": "মাআরিফুল কুরআন প্রশ্নটি একে একে প্রত্যেকের সামনে রাখে। কানকে জিজ্ঞাসা করা হবে সারাজীবন কী শুনেছে, চোখকে কী দেখেছে, আর অন্তরকে কী নিয়ে ভেবে চলেছে, কী বিশ্বাস করেছে। উদাহরণের মধ্যে আছে আড়ালে কারও নিন্দা শোনা, আর অন্তরে কারও বিরুদ্ধে ভিত্তিহীন অভিযোগ পুষে রাখা। কুরতুবী বলেন, অন্তরকে জিজ্ঞাসা করা হবে সে যা ভেবেছে আর যা বিশ্বাস হিসেবে ধরে রেখেছে তা নিয়ে। হঠাৎ আসা ভাবনা আর পাকা সংকল্পের তফাত নিয়ে আলোচনা আছে ২:২৮৪ আয়াতে।"
+          },
+          {
+            "en": "Why these three? Ma'arif first recalls 102:8, where people are asked about the blessings they were given, and says the ear, the eye and the heart are more important among them. Then, with a perhaps, it adds that through them Allah gave human beings awareness, so that a person could first examine a thought that crosses the heart, act on it if it proves sound and leave it if it proves false. Whoever follows what he does not know, without using them, is ungrateful for the gift.",
+            "bn": "এ তিনটির নামই কেন? মাআরিফ প্রথমে মনে করিয়ে দেয় ১০২:৮ আয়াতের কথা, যেখানে মানুষকে তার পাওয়া নেয়ামত নিয়ে জিজ্ঞাসা করা হয়; আর বলে, সেসব নেয়ামতের মধ্যে কান, চোখ আর অন্তর বেশি গুরুত্বপূর্ণ। এরপর 'সম্ভবত' জুড়ে আরেকটি কারণ বলে। এগুলোর মাধ্যমেই আল্লাহ মানুষকে বোধ দিয়েছেন, যাতে মনে কোনো ভাবনা এলে সে আগে তা যাচাই করে, ঠিক হলে কাজে লাগায়, ভুল হলে ছেড়ে দেয়। এগুলো কাজে না লাগিয়ে যে অজানা জিনিসের পিছু নেয়, সে এ নেয়ামতের অকৃতজ্ঞ।"
+          },
+          {
+            "en": "As-Sa'di turns to preparation. The servant is answerable for what he said and did, and for how he used the limbs that Allah created for His worship. Whoever knows this, he says, ought to get an answer ready for the question. And that comes only by using them in servitude to Allah, with the religion made sincere for Him, and by holding them back from what He dislikes.",
+            "bn": "সা'দী যান প্রস্তুতির কথায়। বান্দা যা বলেছে আর করেছে তার জবাব তাকে দিতে হবে; জবাব দিতে হবে সেই অঙ্গগুলোর ব্যবহার নিয়েও, যা আল্লাহ তাঁর ইবাদতের জন্য সৃষ্টি করেছেন। তিনি বলেন, এ কথা যে জানে, তার উচিত প্রশ্নের জবাব তৈরি রাখা। আর তা কেবল তখনই হয়, যখন সে অঙ্গগুলোকে আল্লাহর বন্দেগিতে লাগায়, দ্বীনকে তাঁর জন্য খাঁটি রাখে, আর আল্লাহ যা অপছন্দ করেন তা থেকে সেগুলোকে ফিরিয়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Could I Say I Know?",
+          "bn": "আমি কি সত্যিই জানি?"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection, not a commentator's. Much of what I claim to know reached me through a screen: a clip without its beginning, a picture without its source. I heard it, but not from the one it is about. I watched it, but I did not see what came before. Then I forward it, and now I am one of its sources. How to check a report is the subject of 49:6. The question here comes earlier: can I honestly say, I know this?",
+            "bn": "এখান থেকে কথাগুলো আমাদের নিজেদের ভাবনা, কোনো মুফাসসিরের নয়। যা জানি বলে দাবি করি, তার অনেকটাই এসেছে পর্দা থেকে: শুরু-কাটা একটা ক্লিপ, উৎসহীন একটা ছবি। শুনেছি বটে, কিন্তু যার কথা, তার মুখে নয়। দেখেছি বটে, কিন্তু আগে কী ঘটেছিল দেখিনি। তারপর সেটা পাঠিয়ে দিই, আর তখন আমিও তার এক উৎস। খবর কীভাবে যাচাই করতে হয়, সে আলোচনা ৪৯:৬ আয়াতে। এখানকার প্রশ্ন তারও আগের: আমি কি সৎভাবে বলতে পারি, 'আমি এটা জানি'?"
+          },
+          {
+            "en": "The next thought is ours as well. The heart makes its own reports. A friend does not answer, and I decide I know why. Nobody hears it, yet the verse names the heart beside the ear and the eye. Three small habits may help: to say I was told when I was told, to say I think when I only think, and to say I do not know without being ashamed of it.",
+            "bn": "এর পরের ভাবনাটিও আমাদের নিজেদের। অন্তরও নিজের মতো খবর বানায়। বন্ধু উত্তর দেয় না, আর আমি ধরে নিই কেন দেয়নি তা জানি। সে কথা কেউ শোনে না, তবু আয়াতটি কান আর চোখের পাশে অন্তরের নামও নেয়। তিনটি ছোট অভ্যাস কাজে লাগতে পারে: শোনা কথা হলে বলা 'আমাকে বলা হয়েছে', শুধু মনে হলে বলা 'আমার মনে হয়', আর লজ্জা না পেয়ে বলা 'আমি জানি না'।"
+          },
+          {
+            "en": "One thing needs saying plainly. The verse lays a duty on whoever hears it, and it licenses nothing against any living person or community. It is no tool for calling others liars, and no reason to wave away someone who says they were wronged. Its question is for me: on the Day when my hearing, my sight and my heart are asked about, how much of what I said will turn out to be something I knew?",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। যে-ই এ আয়াত শোনে, দায়িত্বটা তার নিজের উপর; জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। অন্যকে মিথ্যাবাদী বলার হাতিয়ার এটি নয়। কেউ যদি বলে তার উপর অন্যায় হয়েছে, তাকে উড়িয়ে দেওয়ার যুক্তিও এটি নয়। প্রশ্নটা আমার জন্য: যেদিন আমার কান, চোখ আর অন্তর নিয়ে জিজ্ঞাসা হবে, সেদিন আমার বলা কথার কতটুকু সত্যিই জানা কথা বলে প্রমাণিত হবে?"
+          }
+        ]
+      }
+    ]
+  },
   "17:37": {
     "sections": [
       {
