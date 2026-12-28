@@ -1206,5 +1206,161 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "62:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "How the Surah Closes",
+          "bn": "সূরার শেষ দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Wa idha ra'aw tijaratan aw lahwan infaddu ilayha wa tarakuka qa'iman: and when they saw a trade or an amusement, they broke away to it and left you standing. In 62:9 the believers were told to leave selling at the Friday call, and in 62:10 they were allowed back to it once the prayer had ended. The surah's last verse shows a Friday on which the pull of the market came while the Prophet ﷺ was still on his feet.",
+            "bn": "ওয়া ইযা রাআও তিজারাতান আও লাহওয়ানিনফাদ্দূ ইলাইহা ওয়া তারাকূকা কাইমা: আর যখন তারা কোনো ব্যবসা বা আমোদ দেখল, সেদিকে ছুটে গেল, আর আপনাকে রেখে গেল দাঁড়ানো অবস্থায়। ৬২:৯ আয়াতে মুমিনদের বলা হয়েছিল জুমুআর ডাক শুনলে বেচাকেনা ছেড়ে দিতে। ৬২:১০ আয়াতে নামায শেষে আবার সেখানে ফেরার অনুমতি এল। সূরার শেষ আয়াত দেখায় এমন এক জুমুআ, যেদিন বাজারের টান এসে পড়েছিল নবী ﷺ দাঁড়িয়ে থাকতেই।"
+          },
+          {
+            "en": "The verse says only 'they'. At-Tabari opens his comment with 'when the believers saw', and al-Muyassar has 'some of the Muslims'. No name is given in the verse, and none is given here. The first half reports what happened; the second is an answer the Prophet ﷺ is told to give, beginning with 'Say', and that answer is about Allah and what is with Him. The remedy has the last word.",
+            "bn": "আয়াতে শুধু আছে 'তারা'। তাবারী তাঁর ব্যাখ্যা শুরু করেন 'মুমিনরা যখন দেখল' বলে। মুয়াসসারের ভাষায়, 'মুসলমানদের কেউ কেউ'। আয়াত কারও নাম নেয়নি, এ লেখাতেও কারও নাম নেওয়া হচ্ছে না। প্রথম অর্ধেকে আছে ঘটনার বিবরণ। বাকি অর্ধেক এক জবাব, যা নবী ﷺ-কে দিতে বলা হয়েছে 'বলুন' শব্দ দিয়ে, আর সে জবাবের বিষয় আল্লাহ ও তাঁর কাছে যা আছে। শেষ কথাটা প্রতিকারের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jabir Tells of That Friday",
+          "bn": "জাবিরের মুখে সেই জুমুআ"
+        },
+        "p": [
+          {
+            "en": "The occasion of this verse is firmly reported, by a man who was there. Sahih Muslim (863) carries it through several routes, and al-Qurtubi quotes the first: 'Jabir b. Abdullah reported that the Apostle (ﷺ) was delivering the sermon on Friday in a standing posture when a caravan from Syria arrived. The people flocked towards it till no one was left (with the Holy Prophet) but twelve persons, and it was on this occasion that this verse in regard to Jumu'a was revealed.\" And when they see merchandise or sport. they break away to it and leave thee standing.\"'",
+            "bn": "এ আয়াত নাযিলের উপলক্ষ মজবুত সূত্রে বর্ণিত, আর বর্ণনা করেছেন এমন একজন, যিনি নিজে সেখানে ছিলেন। সহীহ মুসলিমে (৮৬৩) এটি এসেছে কয়েকটি সনদে, প্রথমটি কুরতুবী উদ্ধৃত করেন: \"জাবির ইবন আবদুল্লাহ (রাঃ) থেকে বর্ণিত, নবী ﷺ জুমুআর দিন দাঁড়িয়ে খুতবা দিচ্ছিলেন। এমন সময় শাম থেকে একটি কাফেলা এল। লোকেরা সেদিকে চলে গেল, শেষে ১২ জন পুরুষ ছাড়া আর কেউ রইল না। তখন জুমুআ বিষয়ের এ আয়াত নাযিল হল: আর যখন তারা কোনো ব্যবসা বা আমোদ দেখল, সেদিকে ছুটে গেল, আর আপনাকে রেখে গেল দাঁড়ানো অবস্থায়।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Al-Bukhari has the same report from Jabir (RA) in several places, 936 and 4899 among them: a caravan came, the people went out to it, twelve remained, and the verse was sent down. The moment is worded differently. In some of his entries they were praying with the Prophet ﷺ, in one they were simply with him on a Friday, while the first route in Muslim says he was giving the sermon. Ibn Kathir, as-Sa'di and al-Muyassar all explain the verse by the sermon.",
+            "bn": "বুখারীতেও জাবির (রাঃ)-এর এই বর্ণনা আছে কয়েক জায়গায়, তার মধ্যে ৯৩৬ ও ৪৮৯৯ নম্বরে। মূল কথা একটাই: কাফেলা এল, লোকেরা বেরিয়ে সেদিকে গেলেন, রইলেন ১২ জন, আর আয়াতটি নাযিল হল। মুহূর্তটার বর্ণনায় শব্দের পার্থক্য আছে। বুখারীর কয়েকটি বর্ণনায় তাঁরা নবী ﷺ-এর সঙ্গে নামায পড়ছিলেন, একটিতে শুধু আছে যে জুমুআর দিন তাঁরা তাঁর সঙ্গে ছিলেন। আর মুসলিমের প্রথম সনদে তিনি খুতবা দিচ্ছিলেন। ইবন কাসীর, সা'দী ও মুয়াসসার সবাই আয়াতটি বোঝান খুতবার কথা দিয়ে।"
+          },
+          {
+            "en": "Who stayed? Under the same number in Muslim, Jabir (RA) says in one route that he was one of the twelve, and another route names Abu Bakr and 'Umar (RA) among them. Twelve is the figure in the two Sahihs; the commentaries also relay other counts, from eight to forty. The routes quoted here name some of those who stayed. They name nobody who left.",
+            "bn": "কারা থেকে গিয়েছিলেন? মুসলিমে একই নম্বরের এক সনদে জাবির (রাঃ) বলেন, সেই ১২ জনের একজন ছিলেন তিনি নিজে। আরেক সনদে তাঁদের মধ্যে আবু বকর ও উমর (রাঃ)-এর নাম আছে। দুই সহীহ গ্রন্থের সংখ্যা ১২। তাফসীরগুলোতে ৮ থেকে ৪০ পর্যন্ত অন্য সংখ্যাও বর্ণিত আছে। এখানে আনা সনদগুলোতে থেকে যাওয়া কয়েকজনের নাম আছে। যাঁরা উঠে গিয়েছিলেন, তাঁদের কারও নাম নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hungry Season in Madinah",
+          "bn": "মদীনায় তখন অভাবের দিন"
+        },
+        "p": [
+          {
+            "en": "The commentaries give reasons for the haste. Al-Hasan, in at-Tabari, says the people of Madinah had been struck by hunger and high prices when the caravan came, and they heard of it during the sermon. Abu Malik says they were afraid that others would reach it before them. Al-Qurtubi relays from al-Kalbi and others that it brought all that people needed, wheat and flour included, in a time of famine. Several reports say that the goods came with Dihyah ibn Khalifah (RA), and Muqatil adds that this was before he accepted Islam.",
+            "bn": "এই তাড়ার কারণ তাফসীরগুলো খুলে বলে। তাবারীতে হাসান বলেন, মদীনার মানুষ তখন ক্ষুধা আর চড়া দামে কষ্ট পাচ্ছিল। এমন সময় কাফেলা এল, আর খুতবার মধ্যেই তাঁরা সে খবর শুনলেন। আবু মালিক বলেন, তাঁদের ভয় ছিল, অন্যরা আগে পৌঁছে যাবে। কালবী ও অন্যদের থেকে কুরতুবী আনেন, দুর্ভিক্ষের সেই সময়ে কাফেলায় ছিল মানুষের দরকারি সবকিছু, গম আর আটাও। কয়েকটি বর্ণনায় আছে, পণ্য এনেছিলেন দিহইয়া ইবন খলীফা (রাঃ)। মুকাতিল যোগ করেন, এটা তাঁর ইসলাম গ্রহণের আগের কথা।"
+          },
+          {
+            "en": "A second reason concerns what they knew. Ibn Kathir and al-Qurtubi bring, from Abu Dawud's Marasil, an account by Muqatil ibn Hayyan: in those days the Friday prayer came before the sermon, as on the two 'Ids, so the prayer was already over. In al-Qurtubi's text they supposed that there was nothing wrong in leaving the sermon, and the sermon was afterwards placed before the prayer. Ma'arif al-Qur'an repeats this and sets beside it the scarcity and the fear of missing essential goods.",
+            "bn": "আরেকটি কারণ তাঁদের জানা নিয়ে। আবু দাউদের মারাসীল থেকে ইবন কাসীর ও কুরতুবী আনেন মুকাতিল ইবন হাইয়ানের কথা: সেই সময় জুমুআর নামায হত খুতবার আগে, দুই ঈদের মতো। তাই নামায ততক্ষণে শেষ হয়ে গিয়েছিল। কুরতুবীর পাঠে আছে, তাঁরা ভেবেছিলেন খুতবা ছেড়ে যাওয়ায় দোষের কিছু নেই। পরে খুতবাকে নামাযের আগে আনা হয়। মাআরিফুল কুরআন এ কথা উল্লেখ করে, আর তার পাশে রাখে অভাবের কথা, জরুরি জিনিস হাতছাড়া হওয়ার ভয়ের কথা।"
+          },
+          {
+            "en": "Both relay that second account without grading it themselves. Ibn Kathir introduces it with 'it has been said', and al-Qurtubi quotes as-Suhayli's remark on it: although it has not been transmitted by an established route, thinking well of the Prophet's Companions calls for it to be true. Al-Qurtubi himself says that, given their merit, it would have been fitting for them not to leave. So he keeps two things together, the excuse made for them and the high standard they were held to.",
+            "bn": "এই দ্বিতীয় বিবরণটি দুজনেই এনেছেন, নিজেরা এর মান বলেননি। ইবন কাসীর এটি আনেন 'বলা হয়েছে' বলে। কুরতুবী এ নিয়ে সুহাইলীর মন্তব্য উদ্ধৃত করেন: প্রতিষ্ঠিত কোনো সূত্রে এটি না এলেও, নবী ﷺ-এর সাহাবীদের প্রতি সুধারণার দাবি হল কথাটি সত্য হওয়া। কুরতুবী নিজে বলেন, তাঁদের যে মর্যাদা, তাতে না যাওয়াটাই তাঁদের মানাত। অর্থাৎ তিনি দুটি কথাই ধরে রাখেন: তাঁদের পক্ষের ওজর, আর তাঁদের কাছ থেকে প্রত্যাশার উঁচু মান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Amusement Was It?",
+          "bn": "আমোদটা কী ছিল"
+        },
+        "p": [
+          {
+            "en": "Tijarah, trade, is the plainer word. At-Tabari takes it as a trading caravan and relays that its load was oil from Syria. Mujahid speaks more broadly, of men who used to get up to their watering camels and to journeys, seeking trade. Lahw, amusement, comes from the same root as the verb in 63:9, where the believers are told not to let wealth and children divert them. What kind of lahw is meant here is disputed, and at-Tabari says so in as many words.",
+            "bn": "তিজারাহ, অর্থাৎ ব্যবসা, তুলনায় সহজ শব্দ। তাবারী একে ধরেন বাণিজ্য কাফেলা হিসেবে, আর বর্ণনা আনেন যে তাতে ছিল শামের তেল। মুজাহিদের কথা আরও বিস্তৃত: কিছু মানুষ ব্যবসার খোঁজে উঠে যেতেন পানি টানা উটের কাছে, সফরের দিকে। লাহও, অর্থাৎ আমোদ, এসেছে সেই একই ধাতু থেকে, যা আছে ৬৩:৯ আয়াতের ক্রিয়ায়। সেখানে মুমিনদের বলা হয়েছে, সম্পদ আর সন্তান যেন তাদের ভুলিয়ে না রাখে। এখানে কোন ধরনের লাহও বোঝানো হয়েছে, তা নিয়ে মতভেদ আছে, আর তাবারী কথাটা সোজাসুজি বলেন।"
+          },
+          {
+            "en": "Some said drums and pipes: at-Tabari relays from Jabir (RA) that girls being married would pass by with them. Mujahid said the drum. At-Tabari prefers the report from Jabir, because he had lived among those people and seen their affairs. Al-Baghawi, after Muqatil's account, takes it as the drum beaten to announce the caravan. Al-Qurtubi also carries the view that watching the caravan go by was itself the amusement, blameless at another time, but weighty here because it meant turning from the Prophet ﷺ.",
+            "bn": "কেউ বলেছেন ঢোল আর বাঁশি। তাবারী জাবির (রাঃ) থেকে বর্ণনা করেন, মেয়েদের বিয়ে হলে তারা এসব বাজিয়ে পাশ দিয়ে যেত। মুজাহিদ বলেছেন ঢোল। তাবারীর পছন্দ জাবিরের বর্ণনা, কারণ তিনি সেই মানুষদের মধ্যে ছিলেন, তাঁদের অবস্থা নিজে দেখেছেন। মুকাতিলের বিবরণ এনে বাগাভী একে ধরেন কাফেলার আগমন জানানোর ঢোল। কুরতুবী আরেকটি মত আনেন: কাফেলা যেতে দেখাটাই ছিল আমোদ। অন্য সময়ে তাতে গুনাহ ছিল না, কিন্তু এখানে তা গুরুতর, কারণ এতে নবী ﷺ-এর দিক থেকে মুখ ফেরানো হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Things, One Pronoun",
+          "bn": "দুটো জিনিস, একটি সর্বনাম"
+        },
+        "p": [
+          {
+            "en": "Two things are seen, a trade or an amusement, yet they break away ilayha, to it: one pronoun, feminine like the word tijarah. Al-Baghawi and al-Qurtubi give the same reason: it returns to the trade because the trade is the more important of the two. At-Tabari's paraphrase goes the same way: they hurried to the trade. Al-Qurtubi adds another explanation under 'it is said'. The sentence is shortened: when they saw a trade they broke away to it, or an amusement, to that, and the second half was left out because the first points to it.",
+            "bn": "দেখা হল দুটি জিনিস, ব্যবসা অথবা আমোদ। অথচ তারা ছুটে গেল ইলাইহা, 'সেটির দিকে'। সর্বনাম একটাই, আর তা তিজারাহ শব্দের মতোই স্ত্রীলিঙ্গ। বাগাভী ও কুরতুবী একই কারণ দেখান: সর্বনামটি ফিরেছে ব্যবসার দিকে, কারণ দুটোর মধ্যে সেটাই বেশি গুরুত্বের। তাবারীর ব্যাখ্যাও সেদিকে যায়: তারা দ্রুত গেল ব্যবসার দিকে। কুরতুবী 'বলা হয়' বলে আরেকটি ব্যাখ্যা দেন। বাক্যটি সংক্ষেপ করা হয়েছে: ব্যবসা দেখলে তারা সেদিকে ছুটল, আমোদ দেখলে সেদিকে। প্রথম অংশ থেকেই বোঝা যায় বলে দ্বিতীয় অংশ আর বলা হয়নি।"
+          },
+          {
+            "en": "The verb is infaddu; at-Tabari glosses it as hurried, al-Muyassar as dispersed. What follows is our own observation, not from the commentaries read here: the same verb stands in 63:7, where scattering the people around the Prophet ﷺ is what the hypocrites want, and in 3:159, where Allah tells him that, had he been harsh, they would have scattered from around him. That verse goes straight on: so pardon them, and ask forgiveness for them.",
+            "bn": "ক্রিয়াটি ইনফাদ্দূ। তাবারীর ব্যাখ্যায় এর মানে তারা দ্রুত গেল, মুয়াসসারের ব্যাখ্যায় তারা ছড়িয়ে পড়ল। এরপরের কথাটি আমাদের নিজেদের পর্যবেক্ষণ, এখানে পড়া তাফসীরগুলো থেকে নেওয়া নয়। একই ক্রিয়া আছে ৬৩:৭ আয়াতে, যেখানে নবী ﷺ-এর চারপাশের মানুষদের সরিয়ে দিতে চায় মুনাফিকরা। আছে ৩:১৫৯ আয়াতেও, যেখানে আল্লাহ তাঁকে বলেন, আপনি কঠোর হলে তারা আপনার চারপাশ থেকে সরে যেত। সে আয়াতে ঠিক তার পরেই আসে: তাই তাদের মাফ করে দিন, তাদের জন্য ক্ষমা চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You, Still on the Minbar",
+          "bn": "মিম্বারে তখনো আপনি"
+        },
+        "p": [
+          {
+            "en": "Wa tarakuka qa'iman: and they left you standing. Ibn Kathir explains, on the minbar, giving the sermon, and names Abu al-'Aliyah, al-Hasan, Zayd ibn Aslam and Qatadah for it. In al-Baghawi, 'Abdullah ibn 'Umar (RA) is asked whether the Prophet ﷺ gave the sermon standing or sitting, and answers by pointing to these words. Ibn Kathir adds Jabir ibn Samurah's report, which Muslim (862) records: there were two sermons with a sitting between them, and in them the Prophet ﷺ recited the Qur'an and reminded the people.",
+            "bn": "ওয়া তারাকূকা কাইমা: আর তারা আপনাকে রেখে গেল দাঁড়ানো অবস্থায়। ইবন কাসীর বোঝান, মিম্বারে, খুতবা দেওয়া অবস্থায়। এ ব্যাখ্যার জন্য তিনি আবুল আলিয়া, হাসান, যায়দ ইবন আসলাম ও কাতাদার নাম নেন। বাগাভীতে আছে, আবদুল্লাহ ইবন উমর (রাঃ)-কে জিজ্ঞেস করা হল, নবী ﷺ খুতবা দিতেন দাঁড়িয়ে নাকি বসে। তিনি জবাবে এ শব্দগুলোই দেখিয়ে দেন। ইবন কাসীর জাবির ইবন সামুরা (রাঃ)-এর বর্ণনাও আনেন, যা মুসলিমে (৮৬২) আছে: খুতবা ছিল দুটি, মাঝখানে বসা। তাতে নবী ﷺ কুরআন পড়তেন আর মানুষকে উপদেশ দিতেন।"
+          },
+          {
+            "en": "Jurists take up rulings on the Friday sermon at this verse and differ over several of them; those belong to the books of law. What any reader can notice is the change of address. The verse has been speaking about 'them', and here it speaks to him. It does not say that they left the mosque, or left the sermon. It says they left you, while you stood reciting the words of Allah to them.",
+            "bn": "জুমুআর খুতবার নানা বিধান নিয়ে ফকীহরা এ আয়াতের কাছে আলোচনা করেন, কয়েকটিতে তাঁদের মতভেদও আছে। সে আলোচনার জায়গা ফিকহের কিতাব। তবে সম্বোধনের বদলটা যেকোনো পাঠকের চোখে পড়ে। আয়াত এতক্ষণ বলছিল 'তাদের' কথা, এখানে এসে সরাসরি তাঁর সঙ্গে কথা বলে। বলে না যে তারা মসজিদ ছেড়ে গেল, বা খুতবা ছেড়ে গেল। বলে, আপনাকে রেখে গেল, যিনি দাঁড়িয়ে তাদের আল্লাহর কালাম শোনাচ্ছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Than Both of Them",
+          "bn": "দুটোর চেয়েই উত্তম"
+        },
+        "p": [
+          {
+            "en": "Qul ma 'inda-llahi khayr: say, what is with Allah is better. The answer does not call trade bad; 62:10 had just sent the worshippers out to seek Allah's bounty. It compares. At-Tabari takes 'what is with Allah' as the reward for whoever sat listening to the Prophet's sermon and admonition until he finished. Al-Baghawi has the reward for the prayer and for staying firm with the Prophet ﷺ. Ibn Kathir places it in the Hereafter. Ma'arif al-Qur'an agrees, and thinks it not far-fetched that those who set business aside for prayer and sermon find blessing in their provision here too.",
+            "bn": "কুল মা ইনদাল্লাহি খাইর: বলুন, আল্লাহর কাছে যা আছে তা-ই উত্তম। এ জবাব ব্যবসাকে মন্দ বলে না। ৬২:১০ আয়াত তো একটু আগেই নামাযিদের আল্লাহর অনুগ্রহ খুঁজতে পাঠিয়েছে। এখানে আছে তুলনা। তাবারীর মতে 'আল্লাহর কাছে যা আছে' মানে তার সওয়াব, যে নবী ﷺ-এর খুতবা ও উপদেশ শেষ হওয়া পর্যন্ত বসে শুনেছে। বাগাভী বলেন, নামাযের আর নবী ﷺ-এর সঙ্গে অটল থাকার সওয়াব। ইবন কাসীর একে রাখেন আখিরাতে। মাআরিফুল কুরআন একমত, আর মনে করে, নামায ও খুতবার জন্য যারা কাজকারবার সরিয়ে রাখে, দুনিয়ার রিযিকেও তাদের বরকত পাওয়া অসম্ভব কিছু নয়।"
+          },
+          {
+            "en": "Al-Qurtubi sets out two readings. By the first, the reward of your prayer is better than the pleasure of your amusement and the profit of your trade. By the second, the provision Allah has allotted you is better than what you gained from your amusement and your trade. So reward is weighed against gain, or provision against provision. As-Sa'di touches both sides: such gains are few and troubled, and they cost the good of the Hereafter, while patience in obeying Allah does not make anyone miss his provision.",
+            "bn": "কুরতুবী দুটি অর্থ সামনে রাখেন। প্রথমটিতে, তোমাদের নামাযের সওয়াব তোমাদের আমোদের স্বাদ আর ব্যবসার লাভের চেয়ে উত্তম। দ্বিতীয়টিতে, আল্লাহ তোমাদের জন্য যে রিযিক ভাগ করে রেখেছেন, তা আমোদ আর ব্যবসা থেকে পাওয়া জিনিসের চেয়ে উত্তম। অর্থাৎ হয় সওয়াবকে মাপা হচ্ছে লাভের সঙ্গে, নয়তো রিযিককে রিযিকের সঙ্গে। সা'দীর কথা দুদিকই ছুঁয়ে যায়: এমন লাভ সামান্য, তাতে অশান্তি মেশানো, আর তার দামে হাতছাড়া হয় আখিরাতের কল্যাণ। অথচ আল্লাহর আনুগত্যে ধৈর্য ধরলে কারও রিযিক ছুটে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provision Sought in Its Time",
+          "bn": "সময়মতো রিযিক খোঁজা"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu khayru-r-raziqin: and Allah is the best of providers. If hunger drew people out, this line speaks to hunger. At-Tabari hears an invitation in it: turn to Him in seeking your provision, and ask Him to widen His bounty for you. Al-Baghawi gives the ground: He is the One who brings provisions into being, so ask Him. Al-Muyassar adds that obeying Him is itself the help to seek in reaching what is with Him. Ibn Kathir reads it of whoever relies on Him and seeks provision in its time.",
+            "bn": "ওয়াল্লাহু খাইরুর রাযিকীন: আর আল্লাহ সবচেয়ে উত্তম রিযিকদাতা। ক্ষুধাই যদি মানুষকে টেনে নিয়ে থাকে, তবে শেষ বাক্যটি কথা বলে সেই ক্ষুধার সঙ্গেই। তাবারী এতে একটা আহ্বান শোনেন: রিযিকের খোঁজে তাঁর দিকেই ফেরো, তাঁর কাছেই চাও যেন তিনি অনুগ্রহ বাড়িয়ে দেন। বাগাভী কারণটা বলেন: রিযিক অস্তিত্বে আনেন তিনিই, তাই তাঁর কাছেই চাও। মুয়াসসার যোগ করে, তাঁর কাছে যা আছে তা পেতে সাহায্য নিতে হয় তাঁরই আনুগত্যের। ইবন কাসীর কথাটি বোঝেন তার জন্য, যে তাঁর উপর ভরসা করে আর সময়মতো রিযিক খোঁজে।"
+          },
+          {
+            "en": "'In its time' could stand over the surah's closing verses together. 62:9 closes the market at the call, 62:10 opens it after the prayer, and 62:11 shows how hard the wait between them can be. The reflection on 62:10 gives the prayer 'Irak ibn Malik used to say at the mosque door, which ends on these same words. As-Sa'di closes the thought by recalling that whoever is mindful of Allah is provided for from where he does not expect, the promise made in 65:2 and 65:3.",
+            "bn": "'সময়মতো' কথাটা সূরার শেষ আয়াতগুলোর উপরেই লিখে রাখা যায়। ৬২:৯ আয়াত ডাকের সময় বাজার বন্ধ করে, ৬২:১০ আয়াত নামাযের পর তা খুলে দেয়, আর ৬২:১১ আয়াত দেখায় মাঝের অপেক্ষাটুকু কত কঠিন হতে পারে। মসজিদের দরজায় দাঁড়িয়ে ইরাক ইবন মালিক যে দোয়া করতেন, তা আছে ৬২:১০ আয়াতের আলোচনায়, আর তার শেষেও আছে এই একই কথা। সা'দী মনে করিয়ে দেন, যে আল্লাহকে ভয় করে চলে, তিনি তাকে এমন জায়গা থেকে রিযিক দেন যা সে ভাবতেও পারে না। এ ওয়াদা আছে ৬৫:২ ও ৬৫:৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Corrected, and Still Honoured",
+          "bn": "সংশোধন, তবু সম্মান অটুট"
+        },
+        "p": [
+          {
+            "en": "The people corrected here are also honoured in the Qur'an: in 9:100 Allah is pleased with the first forerunners of the Emigrants and the Helpers. This verse describes one incident, and it licenses nobody to belittle the Companions (RA), to guess at who left, or to sneer at a worshipper who slips out early today. At-Tabari, al-Baghawi and Ibn Kathir also relay a warning, raised to the Prophet ﷺ, about what would have followed had everyone gone. None of them grades it, so it is only mentioned here.",
+            "bn": "এ আয়াত যাঁদের সংশোধন করছে, কুরআন তাঁদের সম্মানও দিয়েছে। ৯:১০০ আয়াতে আল্লাহ মুহাজির ও আনসারদের প্রথম অগ্রগামীদের উপর সন্তুষ্ট। এ আয়াতে আছে একটি ঘটনার বিবরণ। সাহাবীদের (রাঃ) ছোট করার, কে উঠে গিয়েছিলেন তা আন্দাজ করার, কিংবা আজ কোনো নামাযি আগে বেরিয়ে গেলে তাকে নিয়ে বিদ্রূপ করার কোনো অনুমতি এতে নেই। সবাই চলে গেলে কী হত, সে বিষয়ে নবী ﷺ-এর নামে একটি সতর্কবাণীও তাবারী, বাগাভী ও ইবন কাসীর আনেন। তাঁরা কেউ এর মান বলেননি, তাই এখানে শুধু উল্লেখটুকু থাকল।"
+          },
+          {
+            "en": "As-Sa'di turns the verse on oneself. When someone has given himself to worship and the soul begins to pull towards amusement, trade and desire, he should remind it of the good that is with Allah. That can be practised in any Friday row, when the phone lights up or a customer is waiting. The need may be real, and the verse does not mock it. It names the One who provides. 24:37 praises men whom neither trade nor sale distracts; staying seated until the sermon ends is one small way to stand near them.",
+            "bn": "সা'দী আয়াতটিকে ফিরিয়ে দেন নিজের দিকে। বান্দা যখন ইবাদতে মন দিয়েছে, আর নফস টানছে আমোদ, ব্যবসা আর কামনার দিকে, তখন নফসকে মনে করিয়ে দেওয়া দরকার আল্লাহর কাছে কী কল্যাণ আছে। জুমুআর যেকোনো কাতারে এর চর্চা করা যায়, যখন ফোনের পর্দা জ্বলে ওঠে কিংবা ক্রেতা অপেক্ষা করে। প্রয়োজনটা সত্যি হতে পারে, আয়াত তা নিয়ে উপহাস করে না। শুধু বলে দেয়, রিযিক কে দেন। ২৪:৩৭ আয়াতে সেই মানুষদের প্রশংসা আছে, ব্যবসা বা বেচাকেনা যাঁদের ভোলাতে পারে না। খুতবা শেষ হওয়া পর্যন্ত বসে থাকা তাঁদের কাছাকাছি দাঁড়ানোর ছোট একটা উপায়।"
+          }
+        ]
+      }
+    ]
   }
 });

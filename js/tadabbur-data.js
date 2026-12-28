@@ -70383,6 +70383,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look at the heavens and the earth as Allah's own dominion, starting from the guidance you already have, and ask Him to let that looking grow into certainty.",
     "lessonBn": "যতটুকু হিদায়াত পেয়েছেন, সেখান থেকেই শুরু করুন। আসমান ও জমিনকে দেখুন আল্লাহর রাজত্ব হিসেবে, আর তাঁর কাছে চান, এই দেখা যেন ইয়াকীনে পৌঁছায়।"
+  },
+  "62:11": {
+    "reflectionEn": "A sermon is being given, and something louder passes outside: goods to buy, or something to watch. The verse says people broke away to it and left the Prophet ﷺ standing. Then it gives one calm answer: what is with Allah is better than amusement and better than trade, and Allah is the best of providers. It names no one, so I have no one to look down on. I know the pull myself. My phone lights up, a customer is waiting, and my heart has left long before my feet. The verse does not call earning wrong. It asks what I believe about where my provision comes from. If He is the One who provides, can I stay until the words are finished?",
+    "reflectionBn": "খুতবা চলছে, আর বাইরে দিয়ে যাচ্ছে আরও জোরালো কিছু: কেনার মতো পণ্য, কিংবা দেখার মতো কোনো আয়োজন। আয়াত বলছে, লোকেরা সেদিকে ছুটে গেল, আর নবী ﷺ-কে রেখে গেল দাঁড়ানো অবস্থায়। তারপর আসে শান্ত এক জবাব: আল্লাহর কাছে যা আছে তা আমোদের চেয়ে ভালো, ব্যবসার চেয়েও ভালো, আর আল্লাহই সবচেয়ে উত্তম রিযিকদাতা। আয়াত কারও নাম নেয়নি, তাই কাউকে ছোট করে দেখার সুযোগ আমার নেই। এই টান তো আমি নিজেও চিনি। ফোনের পর্দা জ্বলে ওঠে, ক্রেতা অপেক্ষা করে, আর পা ওঠার অনেক আগেই মন বেরিয়ে যায়। আয়াত রোজগারকে মন্দ বলেনি। জানতে চেয়েছে, আমার রিযিক কোথা থেকে আসে বলে আমি বিশ্বাস করি। রিযিক যদি তিনিই দেন, কথা শেষ হওয়া পর্যন্ত আমি কি বসে থাকতে পারি?",
+    "pointsEn": [
+      "When I sit for the Friday sermon, what usually pulls my mind out of the mosque before it ends?",
+      "Which do I reach for first when I am worried about money: my own hurry, or the One who provides?",
+      "Is there a gathering of remembrance I keep leaving early, and what do I tell myself as I go?",
+      "When I hear of a good person's slip, do I look for an excuse for them, or for a story to repeat?",
+      "What would it look like this week to seek my provision in its proper time, and let the time of worship stay whole?"
+    ],
+    "pointsBn": [
+      "জুমুআর খুতবায় বসলে শেষ হওয়ার আগেই কোন জিনিসটা সাধারণত আমার মনকে মসজিদ থেকে টেনে বের করে?",
+      "টাকাপয়সার দুশ্চিন্তায় আগে কোনটার দিকে হাত বাড়াই: নিজের তাড়াহুড়া, নাকি যিনি রিযিক দেন তাঁর দিকে?",
+      "জিকিরের এমন কোনো মজলিস কি আছে, যেখান থেকে আমি বারবার আগেভাগে উঠে আসি? উঠে আসার সময় নিজেকে কী বোঝাই?",
+      "ভালো কোনো মানুষের ভুলের কথা শুনলে আমি কি তাঁর জন্য একটা ওজর খুঁজি, নাকি বলে বেড়ানোর মতো একটা গল্প?",
+      "রিযিক খোঁজার কাজটা ঠিক সময়ে করা, আর ইবাদতের সময়টুকু অটুট রাখা: এ সপ্তাহে আমার জীবনে তা কেমন দেখাবে?"
+    ],
+    "lessonEn": "Stay with the remembrance of Allah until it is finished; the trade can wait, because what is with Him is better and He is the best of providers.",
+    "lessonBn": "আল্লাহর জিকির শেষ হওয়া পর্যন্ত থেকে যান। ব্যবসা একটু অপেক্ষা করতে পারে, কারণ তাঁর কাছে যা আছে তা-ই উত্তম, আর তিনিই সবচেয়ে উত্তম রিযিকদাতা।"
   }
 };
 
