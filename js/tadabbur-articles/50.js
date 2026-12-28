@@ -2855,6 +2855,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Question Put to Hell",
+          "bn": "জাহান্নামকে করা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Yawma naqulu li-jahannama hali mtala'ti wa-taqulu hal min mazid: on the Day We say to Hell, are you filled? and it says, is there any more? In Arabic it is nine words, with a question on each side. Just before it, a hearing has ended, with the quarrel closed in 50:28 and 50:29. Just after it, in 50:31, Paradise is brought near. Between the two, Allah speaks to the place itself, and it answers. Al-Qurtubi and al-Baghawi report that Nafi' and Abu Bakr recite yaqulu, He says, for naqulu; either way the speaker is Allah.",
+            "bn": "ইয়াওমা নাকূলু লি-জাহান্নামা হালিমতালা'তি ওয়া তাকূলু হাল মিন মাযীদ: সেদিন আমি জাহান্নামকে বলব, তুমি কি ভরে গেছ? সে বলবে, আরও কি আছে? আরবিতে নয়টি শব্দ, দুই পাশে দুটি প্রশ্ন। ঠিক আগেই এক বিচারসভা শেষ হয়েছে, ৫০:২৮ ও ৫০:২৯ আয়াতে ঝগড়ার ইতি টানা হয়েছে। ঠিক পরে ৫০:৩১ আয়াতে জান্নাত কাছে আনা হয়। এই দুইয়ের মাঝখানে আল্লাহ কথা বলেন খোদ জায়গাটির সঙ্গে, আর সে জবাব দেয়। কুরতুবী ও বাগাভী জানান, নাফি' ও আবু বকর নাকূলুর জায়গায় পড়েন ইয়াকূলু, তিনি বলবেন। দুই পাঠেই বক্তা আল্লাহ।"
+          },
+          {
+            "en": "The sentence opens with a time, and the commentators ask what that time belongs to. At-Tabari joins it to the words just before: I am not unjust to the servants, on the Day We say to Hell, are you filled? Al-Qurtubi joins it to the other half of 50:29, the word is not changed with Me on that Day, and also records that a verb may be understood: warn them of the Day. The Muyassar supplies one as well: mention to your people, O Messenger, the Day.",
+            "bn": "বাক্যের শুরুতেই একটা সময়ের কথা। সময়টা কিসের সঙ্গে জুড়বে, তাফসীরকারেরা সে প্রশ্ন তোলেন। তাবারী একে জোড়েন ঠিক আগের কথার সঙ্গে: আমি বান্দাদের প্রতি যুলমকারী নই, সেই দিনে, যেদিন জাহান্নামকে বলব, তুমি কি ভরে গেছ? কুরতুবী জোড়েন ৫০:২৯ আয়াতের অন্য অংশের সঙ্গে: সেদিন আমার কাছে কথা বদলাবে না। তিনি এ কথাও আনেন যে এখানে একটা ক্রিয়া উহ্য থাকতে পারে: তাদের সতর্ক করুন সেই দিনের ব্যাপারে। মুয়াসসারও একটা ক্রিয়া বসায়: হে রাসূল, আপনার জাতিকে সেই দিনের কথা বলুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question That Keeps a Promise",
+          "bn": "ওয়াদা পূরণের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "What is the question for? Al-Qurtubi answers in four parts: it confirms what Allah had reported, it makes His promise good, it rebukes His enemies, and it alerts all His servants. Al-Baghawi gives the first two. At-Tabari puts the reason in a clause: because of the promise already made to Hell, that He would fill it with jinn and people all together. Ibn Kathir opens his comment the same way. So the question looks back to a word already given.",
+            "bn": "প্রশ্নটা কিসের জন্য? কুরতুবীর উত্তরে চারটি অংশ। আল্লাহ যে খবর দিয়েছিলেন, প্রশ্নটা তা সত্য প্রমাণ করে। তাঁর ওয়াদা বাস্তব করে। তাঁর শত্রুদের তিরস্কার করে। আর তাঁর সব বান্দাকে সজাগ করে। বাগাভী বলেন প্রথম দুটি। তাবারী কারণটা বলেন এক কথায়: জাহান্নামকে আগেই ওয়াদা দেওয়া হয়েছিল যে জিন ও মানুষ সবাইকে দিয়ে তা ভরা হবে। ইবন কাসীরও আলোচনা শুরু করেন একইভাবে। প্রশ্নটা তাই ফিরে তাকায় আগে দেওয়া এক কথার দিকে।"
+          },
+          {
+            "en": "As-Sa'di quotes the promise itself here: la-amla'anna jahannama mina l-jinnati wa-n-nasi ajma'in, I will surely fill Hell with jinn and people all together. Those words stand in 32:13, and they also close 11:119. In 38:85 the same promise is spoken to Iblis: with you, and with those of them who follow you. Does all together mean every jinn and every human? The reflection on 32:13 gives at-Tabari's gloss, the people of sins and disbelief among them, and the reflection on 38:85 follows the word follow.",
+            "bn": "সা'দী এখানে ওয়াদার শব্দগুলোই তুলে আনেন: লাআমলাআন্না জাহান্নামা মিনাল জিন্নাতি ওয়ান্নাসি আজমাঈন, আমি অবশ্যই জাহান্নাম ভরব জিন ও মানুষ সবাইকে দিয়ে। কথাটা আছে ৩২:১৩ আয়াতে, আবার ১১:১১৯ আয়াতও শেষ হয় এই শব্দে। ৩৮:৮৫ আয়াতে একই ওয়াদা শোনানো হয় ইবলীসকে: তোমাকে দিয়ে, আর তাদের মধ্যে যারা তোমার পিছু নেবে তাদের দিয়ে। সবাই মানে কি প্রতিটি জিন, প্রতিটি মানুষ? ৩২:১৩ আয়াতের আলোচনায় তাবারীর ব্যাখ্যা আছে: তাদের মধ্যে যারা গুনাহ ও কুফরের লোক। আর ৩৮:৮৫ আয়াতের আলোচনা এগোয় পিছু নেওয়া কথাটা ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking to Be Given More",
+          "bn": "আরও চাওয়ার পাঠ"
+        },
+        "p": [
+          {
+            "en": "Is hal min mazid a request? One reading says it is: give me more. At-Tabari sets it out as the second of two views, and under it he places a report from Anas, in which Hell says these words three times, and one from Ibn Zayd. Al-Baghawi gives the reading to Ibn 'Abbas, in the narration of Abu Salih, and names no one else for it. As-Sa'di explains the verse this way too. Hell, he says, goes on seeking an increase of the guilty and the disobedient, out of anger for its Lord and rage at the disbelievers.",
+            "bn": "হাল মিন মাযীদ কি চাওয়ার কথা? এক পাঠ বলে, হ্যাঁ: আমাকে আরও দাও। তাবারী দুই মতের মধ্যে এটিকে রাখেন দ্বিতীয় স্থানে। এর নিচে তিনি আনেন আনাসের একটি বর্ণনা, যেখানে জাহান্নাম কথাটা বলে তিনবার, আর ইবন যায়দের একটি বর্ণনা। বাগাভী এই পাঠ দেন আবু সালিহের বর্ণনায় ইবন আব্বাসের নামে, আর কারও নাম করেন না। সা'দীও আয়াতটি এভাবেই বোঝান। তাঁর কথায়, জাহান্নাম অপরাধী ও নাফরমানদের আরও চাইতেই থাকে, নিজের রবের জন্য রাগে আর কাফিরদের উপর ক্ষোভে।"
+          },
+          {
+            "en": "This is at-Tabari's own choice. Of the two sayings, he writes, the one closer to what is right is that it means seeking an increase: is there anything I can be given more of? His reason is the sound report from the Prophet ﷺ, and above all the phrase in it, la tazalu, it does not cease. That phrase, he argues, shows saying following upon saying, so the words are a request and not a denial. Ibn Kathir calls this the apparent sense from the flow of the verse, says the hadiths point to it, and notes that at-Tabari chose it.",
+            "bn": "তাবারীর নিজের পছন্দ এটিই। তিনি লেখেন, দুই মতের মধ্যে সঠিক হওয়ার বেশি কাছাকাছি হলো বাড়তি চাওয়ার অর্থ: এমন কিছু কি আছে, যা আমাকে আরও দেওয়া যায়? তাঁর দলিল নবী ﷺ থেকে আসা সহীহ বর্ণনা, বিশেষ করে তার এই কথাটি: লা তাযালু, সে থামে না। তাঁর যুক্তি, এতে বোঝা যায় একটা কথার পর আরেকটা কথা চলছে, কাজেই এটা চাওয়া, না বলা নয়। ইবন কাসীর বলেন, আয়াতের ধারা থেকে এই অর্থই স্পষ্ট, হাদিসগুলোও এদিকেই ইশারা করে। তিনি জানান, তাবারী এটিই বেছে নিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Place Left in Me",
+          "bn": "আর কোনো জায়গা নেই"
+        },
+        "p": [
+          {
+            "en": "The other reading hears a no. At-Tabari puts it first: some said the meaning is ma min mazid, there is no more, spoken when Hell is so full that its parts press against each other. He brings it from Ibn 'Abbas by two chains, and from Mujahid, whose version is a short exchange. Allah had promised to fill it, and He says: have I not kept My promise to you? It answers: is there any way in? Al-Baghawi calls it a question of denial, meaning I am full and no spot in me is unfilled, and gives it to 'Ata', Mujahid and Muqatil ibn Sulayman.",
+            "bn": "অন্য পাঠ এখানে শোনে একটা না। তাবারী এটিকে রাখেন প্রথমে: কেউ কেউ বলেছেন, এর অর্থ মা মিন মাযীদ, আর বাড়ার কিছু নেই। কথাটা বলা হয় তখন, যখন জাহান্নাম এত ভরা যে তার এক অংশ আরেক অংশে চেপে বসেছে। তিনি এটি আনেন ইবন আব্বাস থেকে দুই সনদে, আর মুজাহিদ থেকে। মুজাহিদের বর্ণনা ছোট্ট এক কথোপকথন। আল্লাহ ওয়াদা করেছিলেন তাকে ভরবেন, তাই বলেন: আমি কি তোমাকে দেওয়া কথা রাখিনি? সে জবাব দেয়: ঢোকার কোনো পথ কি আছে? বাগাভী একে বলেন অস্বীকারের প্রশ্ন, মানে আমি ভরে গেছি, আমার কোনো জায়গা খালি নেই। তিনি এটি দেন আতা, মুজাহিদ ও মুকাতিল ইবন সুলায়মানের নামে।"
+          },
+          {
+            "en": "Ibn Kathir lists for this side Ibn 'Abbas through 'Ikrima, 'Ikrima in his own name, and Mujahid: is there any place in me for more, is there a single way in, I am full. Al-Qurtubi also mentions this sense first, nothing is left in me for any increase, and then allows the other as possible, is there more, so that I may grow? He explains how one phrase can bear both: there is a kind of denial inside a question. Between the two senses he states no preference.",
+            "bn": "এ পক্ষে ইবন কাসীর নাম করেন ইকরিমার সূত্রে ইবন আব্বাসের, ইকরিমার নিজের, আর মুজাহিদের: আমার ভেতরে কি আর কিছু রাখার জায়গা আছে? একটা ঢোকার পথও কি আছে? আমি তো ভরে গেছি। কুরতুবীও আগে এই অর্থই বলেন, বাড়তি কিছুর জন্য আমার ভেতরে জায়গা বাকি নেই। তারপর অন্য অর্থটাকেও সম্ভব বলেন: আরও কি আছে, যাতে আমি বাড়ি? একই কথায় দুই অর্থ কীভাবে আঁটে, তা-ও তিনি বোঝান: প্রশ্নের ভেতরে এক ধরনের না লুকিয়ে থাকে। দুই অর্থের কোনটি তাঁর পছন্দ, তা তিনি বলেন না।"
+          },
+          {
+            "en": "Some names stand on both sides: al-Baghawi gives Ibn 'Abbas to the request, and Ibn Kathir counts Ibn Zayd with those who hear that Hell is full. The readings also place the question at different moments. If Hell is asking for more, al-Baghawi says, then are you filled is said before all its people have entered. If it is saying there is no room, Ibn Kathir explains, the question comes at the end, once it has drawn in on itself. The Muyassar's paraphrase holds both moments in turn: is there any increase of jinn and humans, and then, enough, I am full, there is no more room in me.",
+            "bn": "কিছু নাম দুই দিকেই আছে: বাগাভী চাওয়ার পাঠটি দেন ইবন আব্বাসের নামে, আর ইবন কাসীর ইবন যায়দকে রাখেন তাঁদের সঙ্গে, যাঁদের মতে জাহান্নাম বলছে সে ভরে গেছে। দুই পাঠে প্রশ্নের মুহূর্তটাও আলাদা। বাগাভী বলেন, জাহান্নাম যদি আরও চায়, তবে তুমি কি ভরে গেছ কথাটা বলা হয় তার সব বাসিন্দা ঢোকার আগে। আর সে যদি বলে জায়গা নেই, তবে ইবন কাসীরের ব্যাখ্যায় প্রশ্নটা আসে শেষে, যখন সে নিজের ভেতরে গুটিয়ে গেছে। মুয়াসসারের ব্যাখ্যায় দুই মুহূর্তই আসে পরপর: জিন ও মানুষের মধ্যে বাড়তি কেউ কি আছে? তারপর: যথেষ্ট, আমি ভরে গেছি, আমার ভেতরে আর জায়গা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speech, or a Likeness of Speech",
+          "bn": "সত্যিই কথা, নাকি উপমা"
+        },
+        "p": [
+          {
+            "en": "Does Hell really speak? Among the commentaries read here, al-Qurtubi alone raises this on the verse. He records a saying that nothing is uttered: the words come by way of a likeness, and Hell's visible state is as good as speech, just as a poet has a filled basin say, enough for me, gently now, you have filled my belly. He adds that this is the explanation of Mujahid and others: is there any way into me, I am full. The other saying holds that Allah makes the Fire speak until it says this, as the limbs will be made to speak.",
+            "bn": "জাহান্নাম কি সত্যিই কথা বলবে? এখানে যে তাফসীরগুলো পড়া হয়েছে, তার মধ্যে এ আয়াতে প্রশ্নটা তোলেন শুধু কুরতুবী। তাঁর আনা এক মতে, মুখে উচ্চারিত কোনো কথা নেই। কথাটা এসেছে উপমা হিসেবে, জাহান্নামের চোখে দেখা অবস্থাই যেন তার কথা। যেমন এক কবি ভরা হাউজের মুখে কথা বসিয়েছেন: আমার যথেষ্ট হয়েছে, ধীরে, তুমি আমার পেট ভরে দিয়েছ। তিনি যোগ করেন, এটি মুজাহিদ ও অন্যদের ব্যাখ্যা: আমার ভেতরে কি কোনো পথ আছে, আমি তো ভরে গেছি। অন্য মতে, আল্লাহ আগুনকে বাকশক্তি দেবেন, আর সে এ কথা বলবে, যেমন অঙ্গপ্রত্যঙ্গকে কথা বলানো হবে।"
+          },
+          {
+            "en": "He judges the second the sounder, and points back to what he wrote on Surat al-Furqan. There, on 25:12, where the Fire sees people from a distant place and they hear its fury, he likewise judges it sounder that it is the Fire itself that sees them, not its keepers. The speaking of the limbs belongs to other verses, and the reflections on 24:24 and 36:65 follow it. The other commentaries simply report that Allah asks and Hell answers.",
+            "bn": "তাঁর বিচারে দ্বিতীয় মতটিই বেশি সঠিক। এ জন্য তিনি সূরা ফুরকানে নিজের আলোচনার দিকে ফিরে তাকাতে বলেন। সেখানে ২৫:১২ আয়াতে আগুন দূর থেকে মানুষকে দেখে, আর তারা তার ক্রোধের আওয়াজ শোনে। সেখানেও তাঁর বিচারে বেশি সঠিক হলো, যে দেখে সে খোদ আগুন, তার প্রহরীরা নয়। অঙ্গপ্রত্যঙ্গের কথা বলার প্রসঙ্গ অন্য আয়াতের, ২৪:২৪ ও ৩৬:৬৫ আয়াতের আলোচনায় তা আছে। অন্য তাফসীরগুলো শুধু জানায়, আল্লাহ জিজ্ঞেস করেন আর জাহান্নাম জবাব দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrated as It Came",
+          "bn": "যেভাবে এসেছে সেভাবেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir cites what al-Bukhari recorded in explaining this very verse. Sahih al-Bukhari 4848, from Anas (RA), that the Prophet ﷺ said: \"The people will be thrown into the (Hell) Fire and it will say: \"Are there any more (to come)?' (50.30) till Allah puts His Foot over it and it will say, 'Qati! Qati! (Enough Enough!)'\" The brackets belong to the published English. The report stands in al-Bukhari's Sahih.",
+            "bn": "এ আয়াতের ব্যাখ্যায় বুখারী যা এনেছেন, ইবন কাসীর তা উদ্ধৃত করেন। সহীহ বুখারী ৪৮৪৮, আনাস (রাঃ) থেকে, নবী ﷺ বলেছেন: \"মানুষকে (জাহান্নামের) আগুনে ফেলা হবে, আর সে বলবে: আরও কি (আসার) আছে? (৫০.৩০) যতক্ষণ না আল্লাহ তার উপর তাঁর কদম রাখেন, আর সে বলবে: কাতি! কাতি! (যথেষ্ট, যথেষ্ট!)\" (আমাদের অনুবাদ)। বন্ধনীর কথাগুলো প্রকাশিত ইংরেজি অনুবাদের। বর্ণনাটি আছে বুখারীর সহীহ গ্রন্থে।"
+          },
+          {
+            "en": "At-Tirmidhi's own remark on such narrations comes after a long hadith (2557) that he grades hasan sahih. Many reports like it have come from the Prophet ﷺ, he writes, and among the things they mention is the Foot. The way of the people of knowledge among the imams, such as Sufyan ath-Thawri, Malik ibn Anas, Ibn al-Mubarak, Ibn 'Uyayna, Waki' and others, is that they narrated these things and then said: \"These hadiths are narrated, and we believe in them, and it is not said: how?\" (our translation).",
+            "bn": "এ ধরনের বর্ণনা নিয়ে তিরমিযীর নিজের মন্তব্য আছে এক লম্বা হাদিসের (২৫৫৭) পরে, যাকে তিনি বলেন হাসান সহীহ। তিনি লেখেন, নবী ﷺ থেকে এ রকম অনেক বর্ণনা এসেছে, আর সেগুলোতে যা যা উল্লেখ আছে, তার মধ্যে কদমও আছে। সুফিয়ান সাওরী, মালিক ইবন আনাস, ইবনুল মুবারক, ইবন উয়ায়না, ওয়াকী' ও তাঁদের মতো অন্য আলেম ইমামদের পথ হলো, তাঁরা এসব বর্ণনা করেছেন, তারপর বলেছেন: \"এ হাদিসগুলো বর্ণনা করা হয়, আমরা এগুলোতে ঈমান রাখি, আর বলা হয় না: কেমন করে?\" (আমাদের অনুবাদ)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Filled, With No One Wronged",
+          "bn": "ভরবে, অথচ কারও উপর যুলম নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari tied this Day to I am not unjust to the servants, and a narration Ibn Kathir brings here carries the same thought. In Sahih al-Bukhari 4850, from Abu Hurayra (RA), Paradise and the Fire argue, each is told that it will have its fill, and the telling adds that Allah wrongs no one He has created. Part of its wording is quoted in the reflection on 50:31. So the filling of Hell is spoken of together with justice, in the surah and in the hadith alike.",
+            "bn": "তাবারী এই দিনকে জুড়েছিলেন আমি বান্দাদের প্রতি যুলমকারী নই কথাটির সঙ্গে। ইবন কাসীর এখানে যে বর্ণনা আনেন, তাতেও একই ভাব। সহীহ বুখারী ৪৮৫০, আবু হুরায়রা (রাঃ) থেকে। সেখানে জান্নাত ও জাহান্নাম তর্ক করে, দুজনকেই জানানো হয় যে তারা ভরবে, আর বর্ণনায় আছে, আল্লাহ তাঁর সৃষ্টির কারও উপর যুলম করেন না। এর কিছু অংশ উদ্ধৃত আছে ৫০:৩১ আয়াতের আলোচনায়। জাহান্নাম ভরার কথা তাই ইনসাফের কথার সঙ্গেই আসে, সূরাতেও, হাদিসেও।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a question and an answer between Allah and Hell on the Day of Resurrection. It licenses nothing against any living person or community. It names no one for whom the Fire is waiting. As-Sa'di's words, the guilty and the disobedient, describe what people did, and give no reader a list. Who among the living will be there is known to Allah alone. To tell a neighbour that Hell is asking for him is to claim a knowledge this verse never put in our hands.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতে যা আছে, আয়াত শুধু তা-ই বর্ণনা করে: কিয়ামতের দিন আল্লাহ ও জাহান্নামের মধ্যে একটি প্রশ্ন ও একটি জবাব। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আগুন কার অপেক্ষায় আছে, তার কোনো নাম এতে নেই। সা'দীর কথা, অপরাধী ও নাফরমান, মানুষের কাজের বর্ণনা, পাঠকের হাতে তুলে দেওয়া কোনো তালিকা নয়। জীবিতদের মধ্যে কে সেখানে থাকবে, তা জানেন শুধু আল্লাহ। প্রতিবেশীকে যদি বলি, জাহান্নাম তোমাকেই চাইছে, তবে এমন জ্ঞানের দাবি করি, যা এ আয়াত আমাদের হাতে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Kinds of More",
+          "bn": "দুই রকমের আরও"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says at the outset why the scene is told: Allah says this to put fear into His servants. The question goes to Hell, but it is told so that we hear it. Take either reading, and the answer leaves no comfort in numbers. If Hell asks for more, the crowd ahead of me has not used up its room. If it says there is no room, the time for turning back has passed. Fear that comes this early is a kindness, because something can still be done with it.",
+            "bn": "দৃশ্যটা কেন শোনানো হলো, সা'দী তা শুরুতেই বলে দেন: আল্লাহ এ কথা বলছেন তাঁর বান্দাদের ভয় দেখাতে। প্রশ্ন করা হচ্ছে জাহান্নামকে, কিন্তু শোনার কথা আমাদের। যে পাঠই ধরুন, ভিড়ের মধ্যে গা ঢাকা দেওয়ার সান্ত্বনা এতে নেই। জাহান্নাম যদি আরও চায়, তবে আমার আগের ভিড় তার জায়গা শেষ করে ফেলেনি। আর যদি বলে জায়গা নেই, তবে ফিরে আসার সময়ও পেরিয়ে গেছে। এত আগে যে ভয় আসে, তা এক রকম দয়া। এ ভয় নিয়ে এখনো কিছু করা যায়।"
+          },
+          {
+            "en": "The surah does not leave the listener with fear alone. The next five verses, 50:31 to 50:35, turn to the mindful. Paradise is brought near to them. It is promised to everyone who keeps returning to Allah and keeps faith with Him, who feared the Most Merciful unseen and came with a heart turned to Him. They are told to enter it in peace, and there they have whatever they wish. The reflections on 50:31, 50:33 and 50:34 follow these verses. So the question put to Hell and the welcome into Paradise stand side by side, and we hear both while we can still turn back.",
+            "bn": "সূরাটি শ্রোতাকে শুধু ভয়ের মধ্যে রেখে দেয় না। পরের পাঁচ আয়াত, ৫০:৩১ থেকে ৫০:৩৫, মুত্তাকীদের কথায় যায়। জান্নাত তাদের কাছে আনা হয়। সেই জান্নাতের ওয়াদা এমন প্রত্যেকের জন্য, যে বারবার আল্লাহর দিকে ফেরে আর তাঁর সঙ্গে করা অঙ্গীকার রক্ষা করে, যে না দেখেই দয়াময়কে ভয় করেছে আর তাঁর দিকে ফেরা অন্তর নিয়ে হাজির হয়েছে। তাদের বলা হয় শান্তির সঙ্গে প্রবেশ করতে, আর সেখানে তারা যা চাইবে তা-ই পাবে। ৫০:৩১, ৫০:৩৩ ও ৫০:৩৪ আয়াতের আলোচনায় এসব কথা আছে। জাহান্নামকে করা প্রশ্ন আর জান্নাতে ডেকে নেওয়া তাই পাশাপাশি আছে, আর দুটোই আমরা শুনছি ফিরে আসার সময় থাকতে।"
+          },
+          {
+            "en": "The passage on Paradise also ends on the word that ended Hell's answer. In 50:35 Allah says, and with Us is more, mazid. The reflection on 50:31 hears that echo between Hell's question and Allah's gift. For a reader the two leave something to weigh: what do I keep wanting more of, and towards which of the two is it carrying me? The Qur'an gives words to ask with as well. In 25:65 the servants of the Most Merciful say: Our Lord, turn away from us the punishment of Hell. No commentary read here ties that supplication to this verse; it stands here as close in subject.",
+            "bn": "জান্নাতের কথাও শেষ হয় সেই শব্দে, যে শব্দে জাহান্নামের কথা শেষ হয়েছিল। ৫০:৩৫ আয়াতে আল্লাহ বলেন, আর আমার কাছে আছে আরও, মাযীদ। জাহান্নামের প্রশ্ন আর আল্লাহর দানের মাঝে এই মিল নিয়ে কথা আছে ৫০:৩১ আয়াতের আলোচনায়। দুটো মিলে পাঠকের জন্য ভাবার একটা বিষয় রেখে যায়। আমি বারবার কিসের আরও চাই? সেই চাওয়া আমাকে দুইয়ের কোনটির দিকে নিয়ে যাচ্ছে? আল্লাহর কাছে চাওয়ার ভাষাও কুরআন দিয়েছে। ২৫:৬৫ আয়াতে দয়াময়ের বান্দারা বলে: হে আমাদের রব, আমাদের থেকে জাহান্নামের শাস্তি সরিয়ে দিন। এখানে পড়া কোনো তাফসীর এ দোয়াকে এই আয়াতের সঙ্গে জোড়েনি। বিষয়ে কাছাকাছি বলেই এটি এখানে রাখা হলো।"
+          }
+        ]
+      }
+    ]
+  },
   "50:31": {
     "sections": [
       {

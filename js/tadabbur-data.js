@@ -70623,6 +70623,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer Allah's call to His House with whatever road is open to you, and if none is open yet, keep the longing alive and ease the way for someone who can go.",
     "lessonBn": "আল্লাহর ঘরের ডাকে সাড়া দিন, যে পথটুকু খোলা আছে সে পথেই। এখনো কোনো পথ খোলা না থাকলে মনের টানটা বাঁচিয়ে রাখুন, আর যে যেতে পারছে তার যাত্রা সহজ করে দিন।"
+  },
+  "50:30": {
+    "reflectionEn": "On that Day a question is put to Hell itself: are you filled? And it answers with a question: is there any more? Some hear a demand in those words, others hear that there is no room left. Either way, the promise made long ago has come true, and no one has been wronged. I am hearing this now, while I can still turn back. That is why it is told to me. I cannot hide in a crowd and tell myself that one more wrong will not be noticed. Nor may I point at anyone and say the Fire is waiting for him; that knowledge is with Allah. What I can do is look at what I keep wanting more of, and ask where it is taking me.",
+    "reflectionBn": "সেদিন প্রশ্ন করা হবে খোদ জাহান্নামকে: তুমি কি ভরে গেছ? সে জবাব দেবে আরেক প্রশ্নে: আরও কি আছে? কেউ এতে শোনেন আরও চাওয়া, কেউ শোনেন আর জায়গা নেই। যেভাবেই শুনি, বহু আগের দেওয়া কথা সেদিন সত্য হবে, আর কারও উপর যুলম হবে না। আমি কথাটা শুনছি আজ, যখন ফিরে আসার সুযোগ এখনো আছে। এজন্যই তো আমাকে শোনানো। ভিড়ের মধ্যে লুকিয়ে নিজেকে বলতে পারি না, আর একটা গুনাহ কারও চোখে পড়বে না। কারও দিকে আঙুল তুলে বলতেও পারি না, আগুন তার অপেক্ষায় আছে। সে জ্ঞান আল্লাহর কাছে। আমি যা পারি তা হলো নিজের দিকে তাকানো। কিসের আরও চাই আমি বারবার, আর তা আমাকে কোথায় নিয়ে যাচ্ছে?",
+    "pointsEn": [
+      "What do I keep asking for more of, and do I like where it is leading me?",
+      "Do I tell myself that my wrongs are lost among everyone else's?",
+      "When I hear about the Fire, is my first thought about myself or about someone I dislike?",
+      "Which warning have I heard many times and not yet acted on?",
+      "If fear of that Day is a kindness while I can still change, what will I change this week?"
+    ],
+    "pointsBn": [
+      "আমি বারবার কিসের আরও চাই? তা আমাকে যেদিকে নিয়ে যাচ্ছে, সে জায়গাটা কি আমার পছন্দ?",
+      "আমি কি নিজেকে বোঝাই, এত মানুষের গুনাহর ভিড়ে আমারটা হারিয়ে যাবে?",
+      "জাহান্নামের কথা শুনলে প্রথমে কি নিজের কথা মনে আসে, নাকি অপছন্দের কোনো মানুষের কথা?",
+      "কোন সতর্কবাণী বহুবার শুনেছি, অথচ আজও তা মেনে কিছু করিনি?",
+      "বদলানোর সময় থাকতে সেই দিনের ভয় যদি দয়া হয়, তবে এ সপ্তাহে আমি কী বদলাব?"
+    ],
+    "lessonEn": "Let the fear of that Day reach you while it can still change you; watch what you keep wanting more of, and never point the Fire at anyone else.",
+    "lessonBn": "সেই দিনের ভয় মনে জায়গা দিন এখনই, যখন তা আপনাকে বদলাতে পারে। কিসের আরও চাইছেন, সেদিকে নজর রাখুন, আর জাহান্নামের কথা কখনো অন্যের দিকে ছুড়বেন না।"
   }
 };
 
