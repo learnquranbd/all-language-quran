@@ -27527,6 +27527,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:283": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Travellers and No Scribe",
+          "bn": "দুজন মুসাফির, লেখক নেই"
+        },
+        "p": [
+          {
+            "en": "Wa in kuntum 'ala safarin wa lam tajidu katiban: and if you are on a journey and find no scribe. The long verse just before it, 2:282, told people to write a debt down. This verse, 32 words by our count, asks what happens when that cannot be done. At-Tabari hears it spoken to both sides of a debt: you are travelling where no one can write for you, so take pledges from those who owe you, and hold them, to be sure of your wealth.",
+            "bn": "ওয়া ইন কুনতুম আলা সাফারিন ওয়া লাম তাজিদূ কাতিবান: আর যদি তোমরা সফরে থাকো এবং কোনো লেখক না পাও। এর আগের দীর্ঘ আয়াত ২:২৮২ ঋণ লিখে রাখতে বলেছে। আমাদের গণনায় ৩২ শব্দের এই আয়াত বলে, লেখার উপায় না থাকলে কী হবে। তাবারী কথাটা শোনেন ঋণের দুই পক্ষের উদ্দেশে: তোমরা এমন সফরে আছ যেখানে লিখে দেওয়ার কেউ নেই। তাই যারা তোমাদের কাছে ঋণী, তাদের কাছ থেকে বন্ধক নাও, নিজের হাতে রাখো, যাতে সম্পদের ব্যাপারে নিশ্চিন্ত থাকতে পারো।"
+          },
+          {
+            "en": "Ibn Kathir passes on from Ibn 'Abbas (RA) a wider case: a scribe may be found, but no paper, inkwell or pen. Al-Qurtubi goes further. The journey is named because it was the most common obstacle, and by its meaning every obstacle comes in, for even at home there are times when no scribe can be had, such as busy hours, or night. The verse then makes three moves, and this reading follows them: a pledge held, a person trusted, a testimony not hidden.",
+            "bn": "ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে আরও একটা অবস্থার কথা আনেন: লেখক হয়তো আছে, কিন্তু কাগজ, দোয়াত বা কলম নেই। কুরতুবী পরিধিটা আরও বাড়ান। সফরের নাম এসেছে কারণ বাধাগুলোর মধ্যে সেটাই ছিল সবচেয়ে সাধারণ। অর্থের দিক থেকে সব বাধাই এর ভেতরে পড়ে। বাড়িতে থেকেও তো এমন সময় আসে যখন লেখক মেলে না, যেমন মানুষের ব্যস্ততার সময় বা রাতে। এরপর আয়াত তিনটি ধাপে এগোয়, আমরাও সেভাবেই পড়ব: হাতে রাখা বন্ধক, বিশ্বাস করা মানুষ, আর গোপন না করা সাক্ষ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Something Left in Safekeeping",
+          "bn": "জামানত হিসেবে রাখা জিনিস"
+        },
+        "p": [
+          {
+            "en": "Fa-rihanun maqbudah: then pledges taken in hand. Rihan is the plural of rahn, as at-Tabari explains. Al-Qurtubi gives the scholars' definition: a thing held as security for a right, so that the right can be met from its price, or from the price of its benefits, if it cannot be had from the debtor. As-Sa'di says it stays with the creditor until his right reaches him, and that Allah made it a substitute for writing.",
+            "bn": "ফারিহানুম মাকবূদাহ: তবে হস্তগত বন্ধক। তাবারী জানান, রিহান হলো রাহন শব্দের বহুবচন। কুরতুবী আলেমদের দেওয়া সংজ্ঞাটি আনেন: কোনো হকের জামানত হিসেবে একটা জিনিস আটকে রাখা, যাতে ঋণীর কাছ থেকে হক আদায় করা না গেলে ওই জিনিসের দাম থেকে, কিংবা তার উপকারের দাম থেকে তা আদায় হয়। সা'দী বলেন, নিজের হক হাতে না আসা পর্যন্ত জিনিসটা পাওনাদারের কাছেই থাকে, আর আল্লাহ একে লেখার বিকল্প বানিয়েছেন।"
+          },
+          {
+            "en": "Holding is not owning. Ma'arif al-Qur'an says the holder may keep the pledge until the debt is cleared, but may not benefit from it; whatever it yields belongs to its owner. Al-Qurtubi shows that this was debated. Ash-Shafi'i gave the benefit and the upkeep to the owner. Ahmad and Ishaq allowed the holder to milk or ride a pledged animal, to the measure of what he spends on it.",
+            "bn": "হাতে রাখা মানে মালিক হয়ে যাওয়া নয়। মাআরিফুল কুরআন বলে, ঋণ শোধ হওয়া পর্যন্ত বন্ধক রাখা যাবে, কিন্তু তা থেকে ফায়দা নেওয়া যাবে না। তা থেকে যা আসে, সবই আসল মালিকের। কুরতুবী দেখান, এ নিয়ে মতভেদ আছে। শাফিঈ উপকার আর খরচ দুটোই দিয়েছেন মালিকের ভাগে। আহমাদ ও ইসহাক বন্ধকি পশুর দুধ দোয়ানো বা তাতে চড়ার অনুমতি দিয়েছেন, তবে পশুটির পেছনে যতটুকু খরচ হয় ততটুকুই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At Home as Well as Away?",
+          "bn": "শুধু সফরে, না ঘরেও?"
+        },
+        "p": [
+          {
+            "en": "Is a pledge only for a journey? Mujahid said so, in at-Tabari's report: there is no pledge except in travel. Al-Baghawi adds a condition to his view, that no scribe is there. Ad-Dahhak called the pledge a concession for the traveller who finds no scribe; if he finds a scribe, he may not take a pledge. Al-Qurtubi names the jurist Dawud with these two, and says a ban on it at home is reported from no one else.",
+            "bn": "বন্ধক কি শুধু সফরের জন্য? তাবারীর বর্ণনায় মুজাহিদের কথা তা-ই: সফর ছাড়া বন্ধক নেই। বাগাভী তাঁর মতের সঙ্গে আরেকটা শর্ত জানান, সেখানে লেখকও থাকবে না। দাহহাক একে বলেছেন সেই মুসাফিরের জন্য ছাড়, যে লেখক পায় না। লেখক পেলে তার বন্ধক নেওয়ার সুযোগ নেই। কুরতুবী এ দুজনের সঙ্গে ফকীহ দাউদের নাম নেন, আর বলেন, ঘরে থাকা অবস্থায় বন্ধক নিষেধ করার কথা আর কারও থেকে বর্ণিত হয়নি।"
+          },
+          {
+            "en": "The others read the journey as an example. Most scholars, al-Qurtubi says, found the pledge in travel in the Qur'an's own text and the pledge at home in the Sunnah. He agrees, and adds that the wording looks like a condition, but the usual case is meant. Al-Baghawi reports the same from those who differed with Mujahid. As-Sa'di reasons from the purpose: a pledge is for security, so it is allowed at home and away, and travel is named because the need is likely there.",
+            "bn": "অন্যরা সফরকে দেখেছেন উদাহরণ হিসেবে। কুরতুবী বলেন, অধিকাংশ আলেমের মতে সফরের বন্ধক কুরআনের স্পষ্ট কথায় আছে, আর ঘরের বন্ধক আছে সুন্নাহয়। তিনিও একমত। তাঁর কথায়, বাক্যটা শর্তের মতো শোনালেও উদ্দেশ্য হলো সাধারণত যা ঘটে তা বলা। মুজাহিদের সঙ্গে যাঁরা একমত নন, তাঁদের থেকে বাগাভীও একই কথা আনেন। সা'দী যুক্তি দেন উদ্দেশ্য থেকে: বন্ধক নেওয়া হয় নিশ্চয়তার জন্য, তাই ঘরে ও সফরে দুই জায়গাতেই তা জায়েয। সফরের নাম এসেছে, কারণ প্রয়োজনটা সেখানেই বেশি দেখা দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Armour for a Family's Barley",
+          "bn": "পরিবারের যব, বন্ধকে বর্ম"
+        },
+        "p": [
+          {
+            "en": "Their evidence is something the Prophet ﷺ did. 'A'isha (RA) relates that he bought food on credit, for a set term, and left an iron coat of armour with the seller as a pledge. It is in the Sahih of al-Bukhari (2068) and of Muslim (1603). In another narration (Bukhari 2916) it was still pledged, for barley, when he died; the reflection on 4:161 quotes that wording. At-Tirmidhi has a similar report from Ibn 'Abbas (RA) (1214), where the food is for his family; he grades it hasan sahih. None of these mentions this verse; the commentators bring the event here.",
+            "bn": "তাঁদের দলিল নবী ﷺ-এর একটি কাজ। আয়েশা (রাঃ) জানান, তিনি নির্দিষ্ট মেয়াদে বাকিতে খাবার কিনেছিলেন, আর বিক্রেতার কাছে বন্ধক রেখেছিলেন লোহার একটি বর্ম। বর্ণনাটি আছে সহীহ বুখারী (২০৬৮) ও সহীহ মুসলিমে (১৬০৩)। বুখারীর আরেক বর্ণনায় (২৯১৬) আছে, তাঁর ইন্তেকালের সময়ও যবের বিনিময়ে তা বন্ধক ছিল। সেই বর্ণনার কথাগুলো ৪:১৬১ আয়াতের আলোচনায় আছে। তিরমিযী ইবন আব্বাস (রাঃ) থেকে কাছাকাছি একটি বর্ণনা আনেন (১২১৪), যেখানে খাবারটা ছিল তাঁর পরিবারের জন্য। তিনি একে হাসান সহীহ বলেছেন। কোনোটিতেই এ আয়াতের উল্লেখ নেই, তাফসীরকারেরা ঘটনাটি এখানে আনেন।"
+          },
+          {
+            "en": "At-Tabari builds his own view on it. A man may give a pledge for what he owes and take a pledge for what he is owed, on a journey and at home. The Prophet ﷺ, he argues, was in his own city, where a scribe and a witness were never out of reach. But for at-Tabari the pledge does not replace the page. If the two can reach a scribe and a witness, they must still write, and have both the money and the pledge witnessed.",
+            "bn": "তাবারীর নিজের মত দাঁড়িয়ে আছে এর উপর। মানুষ নিজের ঋণের জন্য বন্ধক দিতে পারে, নিজের পাওনার জন্য বন্ধক নিতেও পারে, সফরে হোক বা ঘরে। তাঁর যুক্তি, নবী ﷺ তখন নিজের শহরে, সেখানে লেখক বা সাক্ষী কোনো সময়ই দুর্লভ ছিল না। তবে তাবারীর কাছে বন্ধক কাগজের জায়গা নেয় না। লেখক ও সাক্ষী পাওয়ার উপায় থাকলে দুই পক্ষকে লিখতেই হবে, আর টাকা ও বন্ধক দুটোরই সাক্ষী রাখতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Must It Change Hands?",
+          "bn": "হাতে তুলে দেওয়া কি জরুরি?"
+        },
+        "p": [
+          {
+            "en": "Maqbudah, taken in hand, opened a second discussion. Ibn Kathir records that the word was used as proof that a pledge does not become binding until it is handed over, the view of ash-Shafi'i and the majority. Others took from it that the pledge must be in the lender's own hand; he names a narration from Ahmad, and a group. Al-Baghawi states as agreed that a pledge is complete only when taken: if it was not delivered, the debtor is not forced to deliver it.",
+            "bn": "মাকবূদাহ, অর্থাৎ হস্তগত, শব্দটি থেকে আরেক আলোচনার শুরু। ইবন কাসীর জানান, এ শব্দ থেকে দলিল নেওয়া হয়েছে যে হাতে তুলে না দেওয়া পর্যন্ত বন্ধক বাধ্যতামূলক হয় না। এটি শাফিঈ ও অধিকাংশের মত। অন্যরা বুঝেছেন, বন্ধক থাকতে হবে খোদ পাওনাদারের হাতে। এ মতে তিনি আহমাদের একটি বর্ণনা আর একদল আলেমের কথা বলেন। বাগাভী একে সবার একমত কথা হিসেবে আনেন যে হাতে না এলে বন্ধক পূর্ণ হয় না। ঋণী তা না দিলে তাকে দিতে বাধ্য করা হবে না।"
+          },
+          {
+            "en": "Al-Qurtubi reports otherwise from the Malikis. For them the agreement itself binds, taking possession completes its benefit, and the debtor is made to hand the pledge over, since 5:1 says to fulfil contracts. Could a third person hold it? Malik, his companions and most scholars said a trusted person's holding counts. Ibn Abi Layla, Qatada, al-Hakam and 'Ata' said it does not. As-Sa'di keeps to the purpose: a pledge not taken gives no security.",
+            "bn": "কুরতুবী মালিকীদের থেকে অন্য কথা আনেন। তাঁদের কাছে চুক্তিটাই বাধ্যতামূলক, আর হাতে আসায় তার উপকার পূর্ণ হয়। তাই ঋণীকে বন্ধক তুলে দিতে বাধ্য করা হবে। কারণ ৫:১ চুক্তি পূর্ণ করতে বলেছে। তৃতীয় কেউ কি তা রাখতে পারেন? মালিক, তাঁর সঙ্গীরা ও অধিকাংশ আলেম বলেছেন, বিশ্বস্ত কারও হাতে থাকলেও চলবে। ইবন আবী লায়লা, কাতাদা, হাকাম ও আতা বলেছেন, চলবে না। সা'দী তাকান উদ্দেশ্যের দিকে: যে বন্ধক হাতে আসেনি, তাতে নিশ্চয়তা মেলে না।"
+          },
+          {
+            "en": "This article reports these views, takes no side and gives no ruling. Loans, mortgages and pledges today also fall under the law of each country, and small differences in wording matter. Whoever is about to sign such a contract, or is in a dispute over it, should take it to someone qualified, and not settle it from an article.",
+            "bn": "এ লেখা মতগুলো শুধু তুলে ধরছে, কোনো পক্ষ নিচ্ছে না, ফতোয়াও দিচ্ছে না। আজকের ঋণ, মর্টগেজ ও বন্ধকের উপর প্রতিটি দেশের আইনও খাটে, আর শব্দের সামান্য হেরফেরে অনেক কিছু বদলে যায়। এমন চুক্তিতে সই করার আগে, কিংবা তা নিয়ে বিরোধ বাধলে, যোগ্য কারও কাছে যান। কোনো প্রবন্ধ পড়ে তার ফয়সালা করবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Trust Replaces the Page",
+          "bn": "কাগজের জায়গায় যখন ভরসা"
+        },
+        "p": [
+          {
+            "en": "Fa-in amina ba'dukum ba'dan: but if one of you trusts another, and so, says at-Tabari, takes no pledge. Does this lift the command of 2:282 to write? At-Tabari reports that Abu Sa'id al-Khudri (RA), ash-Sha'bi and Ibn Zayd said it does; on 2:282 Ibn Kathir also lists al-Hasan, ar-Rabi' ibn Anas and Ibn Jurayj. Al-Qurtubi, there too, has ar-Rabi' say that Allah made the duty lighter, and most scholars call writing a recommendation; Ibn 'Atiyya sees no abrogation. At-Tabari's own judgement is that writing stays a duty, and trust alone was allowed only where no document or scribe can be had. His argument is given at 2:282.",
+            "bn": "ফাইন আমিনা বা'দুকুম বা'দান: আর যদি তোমাদের একজন অন্যজনকে বিশ্বাস করে। তাবারী বলেন, সেই বিশ্বাসেই সে বন্ধক নেয় না। তাহলে ২:২৮২ আয়াতে লেখার যে আদেশ, তা কি রহিত? তাবারীর বর্ণনায় আবূ সাঈদ খুদরী (রাঃ), শা'বী ও ইবন যায়দ তা-ই বলেছেন। ২:২৮২ আয়াতের আলোচনায় ইবন কাসীর আরও নাম নেন হাসান, রাবী ইবন আনাস ও ইবন জুরাইজের। সেখানেই কুরতুবী জানান, রাবীর কথায় আল্লাহ আদেশটি হালকা করে দিয়েছেন। অধিকাংশ আলেম লেখাকে মুস্তাহাব বলেছেন, আর ইবন আতিয়্যা এখানে রহিত হওয়ার কিছু দেখেন না। তাবারীর নিজের মত হলো, লেখা ফরযই থাকে। শুধু বিশ্বাসে ছেড়ে দেওয়ার অনুমতি সেখানেই, যেখানে দলিল বা লেখক পাওয়ার উপায় নেই। তাঁর যুক্তি আছে ২:২৮২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ad-Dahhak had said that at home, with a scribe to be found, a man may neither take a pledge nor simply trust. At-Tabari splits that sentence. On trust he agrees, even for two people on a journey, if a scribe can be reached. On the pledge he says the view has no meaning, because the report of the armour is sound. The disagreement is left here as it stands.",
+            "bn": "দাহহাক বলেছিলেন, ঘরে থাকা অবস্থায় লেখক পাওয়া গেলে বন্ধক নেওয়াও যাবে না, শুধু বিশ্বাসে ছেড়ে দেওয়াও যাবে না। তাবারী কথাটাকে দুই ভাগ করেন। বিশ্বাসের অংশে তিনি একমত, এমনকি দুজন সফরে থাকলেও, যদি লেখক পাওয়ার উপায় থাকে। বন্ধকের অংশ নিয়ে বলেন, এ কথার কোনো অর্থ হয় না, কারণ বর্মের বর্ণনাটি সহীহ সূত্রে এসেছে। মতভেদটা যেমন আছে, এখানে তেমনই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Debt Is Called a Trust",
+          "bn": "ঋণের নাম যখন আমানত"
+        },
+        "p": [
+          {
+            "en": "Falyu'addi alladhi'tumina amanatahu: let him who was trusted deliver his trust. Amanah here, al-Qurtubi notes, names what the debtor owes, and the command is binding, since all agree that debts must be paid. Then wa-l-yattaqi Allaha rabbahu, let him fear Allah, his Lord, words 2:282 also spoke to the debtor. At-Tabari spells out what he must not do: deny the debt, put the lender off, or try to make away with it. As-Sa'di adds that he should repay the lender's good opinion with good. How wide the word trust runs is told at 4:58.",
+            "bn": "ফালইউআদ্দিল্লাযি'তুমিনা আমানাতাহু: যাকে বিশ্বাস করা হয়েছে, সে যেন তার আমানত আদায় করে। কুরতুবী খেয়াল করেন, আমানত বলতে এখানে ঋণীর কাঁধের পাওনাটাই বোঝানো হয়েছে। আদেশটি বাধ্যতামূলক, কারণ ঋণ শোধ করা যে ওয়াজিব, তাতে সবাই একমত। তারপর ওয়ালইয়াত্তাকিল্লাহা রাব্বাহু, সে যেন তার রব আল্লাহকে ভয় করে। ঋণীকে ঠিক এই কথাই বলেছে ২:২৮২। কী কী করা চলবে না, তাবারী তা বলে দেন: ঋণ অস্বীকার করা, টালবাহানা করা, কিংবা তা নিয়ে সরে পড়ার চেষ্টা। সা'দী যোগ করেন, পাওনাদারের সুধারণার জবাব সে যেন ভালো আচরণ দিয়ে দেয়। আমানত শব্দের পরিধি কত বড়, তা আছে ৪:৫৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Beside the words on fearing Allah, Ibn Kathir sets a hadith from Samurah (RA). In at-Tirmidhi (1266), who grades it hasan sahih and discusses it under borrowed things, the Prophet ﷺ said: \"Upon the hand is what it took, until it is returned.\" Al-Qurtubi brings another, from Abu Hurayrah (RA), in Sahih al-Bukhari (2387): \"Whoever takes the money of the people with the intention of repaying it, Allah will repay it on his behalf, and whoever takes it in order to spoil it, then Allah will spoil him.\" Neither is reported as the occasion of this verse.",
+            "bn": "আল্লাহকে ভয় করার কথাটির পাশে ইবন কাসীর সামুরা (রাঃ)-এর একটি হাদীস রাখেন। তিরমিযীতে (১২৬৬) নবী ﷺ বলেছেন: \"হাত যা নিয়েছে, তা ফিরিয়ে না দেওয়া পর্যন্ত তার দায় হাতের উপরই থাকে।\" তিরমিযী একে হাসান সহীহ বলেছেন, আর আলোচনা করেছেন ধার নেওয়া জিনিসের প্রসঙ্গে। কুরতুবী আনেন আরেকটি, আবূ হুরায়রা (রাঃ) থেকে, সহীহ বুখারীতে (২৩৮৭): \"যে ব্যক্তি শোধ করার নিয়তে মানুষের সম্পদ নেয়, আল্লাহ তার পক্ষ থেকে তা শোধ করে দেন। আর যে তা নষ্ট করার নিয়তে নেয়, আল্লাহ তাকে ধ্বংস করে দেন।\" কোনোটিই এ আয়াত নাযিলের কারণ হিসেবে বর্ণিত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Name the Heart?",
+          "bn": "অন্তরের নাম কেন এল?"
+        },
+        "p": [
+          {
+            "en": "Wa la taktumu ash-shahadah: do not hide testimony. At-Tabari says the speech turns to the witnesses: do not hide what you saw when the person you witnessed for needs it before a judge. Whoever hides it, fa-innahu athimun qalbuhu, his heart is sinful. Why the heart, when it was the tongue that kept silent? Ma'arif al-Qur'an answers that someone might think the sin was only the tongue's; but it was in the heart that he first decided, so the heart's sin comes first.",
+            "bn": "ওয়ালা তাকতুমুশ শাহাদাহ: সাক্ষ্য গোপন করো না। তাবারী বলেন, এবার কথা সাক্ষীদের সঙ্গে। যার জন্য সাক্ষী হয়েছ, বিচারকের সামনে তার যখন দরকার পড়ে, তখন যা দেখেছ তা লুকিয়ো না। যে লুকায়, ফাইন্নাহু আসিমুন কালবুহু, তার অন্তর গুনাহগার। চুপ তো ছিল জিহ্বা, তাহলে অন্তরের নাম কেন? মাআরিফুল কুরআনের জবাব: কেউ ভাবতে পারত, গুনাহটা কেবল জিহ্বার। অথচ সিদ্ধান্তটা সে আগে নিয়েছে অন্তরে। তাই অন্তরের গুনাহই আসে আগে।"
+          },
+          {
+            "en": "Al-Qurtubi gives two reasons. Concealing is an act of the heart; and the heart is the piece of flesh by whose soundness the whole body is sound, in the hadith quoted at 2:7, so a part is named and the whole person meant. He also quotes al-Kiya: the man resolved not to testify, then his tongue left it undone, so the sin belongs to both, and this figure of speech makes the threat stronger than plain words would.",
+            "bn": "কুরতুবী দুটি কারণ বলেন। গোপন করা অন্তরেরই কাজ। আর অন্তর সেই গোশতের টুকরা, যা ঠিক থাকলে গোটা শরীর ঠিক থাকে। হাদীসটির কথাগুলো আছে ২:৭ আয়াতের আলোচনায়। তাই এক অংশের নাম নিয়ে পুরো মানুষটাকেই বোঝানো হয়েছে। তিনি আল-কিয়ার কথাও আনেন: লোকটি আগে মনে ঠিক করেছে সাক্ষ্য দেবে না, তারপর জিহ্বাও তা দেয়নি, তাই গুনাহ দুটোরই। আর এই রূপক সোজা কথার চেয়েও সতর্কবাণীকে জোরালো করে তোলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Silence Costs Someone Else",
+          "bn": "চুপ থাকার দাম দেয় অন্যজন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di shows who pays for the silence. A right rests on testimony and is not established without it, so when it is withheld, its owner loses it. Ibn 'Abbas (RA), in at-Tabari, counts hiding testimony among the gravest of the major sins. He also said: if someone asks you about a testimony you hold, tell him, and do not say, I will tell it before the ruler; perhaps he will reconsider.",
+            "bn": "চুপ থাকার দাম কে দেয়, সা'দী তা দেখিয়ে দেন। হক দাঁড়িয়ে থাকে সাক্ষ্যের উপর, সাক্ষ্য ছাড়া তা প্রমাণ হয় না। তাই সাক্ষ্য লুকালে হকদার তার হক হারায়। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) সাক্ষ্য গোপন করাকে সবচেয়ে বড় কবীরা গুনাহগুলোর মধ্যে ধরেন। তিনি আরও বলেছেন: তোমার কাছে সাক্ষ্য থাকলে আর কেউ তা জানতে চাইলে তাকে বলে দাও। বোলো না, শাসকের সামনে গিয়ে বলব। হয়তো সে নিজের অবস্থান নিয়ে আবার ভাববে।"
+          },
+          {
+            "en": "Al-Qurtubi sets limits. The ban applies where the witness fears a right will be lost, and once two have testified and the judge is satisfied, the duty falls from the rest. Ar-Rabi' said no one may hide a testimony, even against himself or his parents, as 4:135 commands. 5:8 asks the same honesty towards people one dislikes, and 2:140 speaks of hiding a testimony held from Allah.",
+            "bn": "কুরতুবী সীমাটা বলে দেন। নিষেধ খাটে সেখানে, যেখানে সাক্ষীর ভয় হয় যে কারও হক নষ্ট হবে। আর দুজন সাক্ষ্য দিলে এবং বিচারক তাতে সন্তুষ্ট হলে বাকিদের উপর থেকে দায় নেমে যায়। রাবী বলেছেন, নিজের বা মা-বাবার বিরুদ্ধে গেলেও সাক্ষ্য গোপন করা কারও জন্য হালাল নয়। ৪:১৩৫ সেই আদেশই দেয়। যাদের আমরা অপছন্দ করি, তাদের বেলায়ও একই সততা চায় ৫:৮। আর ২:১৪০ বলে আল্লাহর কাছ থেকে পাওয়া সাক্ষ্য গোপন করার কথা।"
+          },
+          {
+            "en": "This needs saying plainly. The verse warns whoever knows; it gives nobody the right to judge another person's heart, and it licenses nothing against any living person. Someone who is silent out of fear, or who was harmed, may need safety and help first, and this verse is not a weapon to be used against them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যে জানে, আয়াত তাকে সতর্ক করে। অন্যের অন্তর বিচার করার অধিকার কাউকে দেয় না, জীবিত কোনো মানুষের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। যে ভয়ে চুপ আছে, কিংবা যার নিজের উপরই জুলুম হয়েছে, তার হয়তো আগে দরকার নিরাপত্তা ও সাহায্য। এ আয়াত তার বিরুদ্ধে ব্যবহার করার জন্য নয়।"
+          },
+          {
+            "en": "Wa-llahu bima ta'maluna 'alim: and Allah knows what you do. At-Tabari takes these last words to cover giving testimony and hiding it when it is needed, and everything else people do in secret or in the open. Allah keeps count of it all, he says, to repay each with good or ill as they deserve. 2:284 carries the thought on to what the heart hides. So what am I keeping that someone is waiting for: money, or a true word?",
+            "bn": "ওয়াল্লাহু বিমা তা'মালূনা আলীম: আর তোমরা যা করো, আল্লাহ তা জানেন। তাবারীর কাছে শেষের এ কথায় সাক্ষ্য দেওয়া যেমন পড়ে, তেমনি পড়ে দরকারের সময় তা লুকানো, আর মানুষের গোপন ও প্রকাশ্য বাকি সব কাজও। তিনি বলেন, আল্লাহ সবকিছুর হিসাব রাখেন, যাতে যার যা প্রাপ্য, ভালো বা মন্দ, তাকে সেই প্রতিদান দেন। অন্তর যা লুকায়, কথাটাকে সে পর্যন্ত নিয়ে যায় ২:২৮৪। তাহলে কারও অপেক্ষার কোন জিনিসটা আমি আটকে রেখেছি: টাকা, নাকি একটা সত্য কথা?"
+          }
+        ]
+      }
+    ]
+  },
   "2:284": {
     "sections": [
       {

@@ -70883,6 +70883,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Enjoy the good things Allah provides and thank Him for them in words, because thanklessness takes nothing from Him and only leaves you poorer.",
     "lessonBn": "আল্লাহর দেওয়া ভালো জিনিস উপভোগ করুন আর মুখে তাঁর শোকর করুন, কারণ নাশোকরি তাঁর কিছুই কমায় না, শুধু আপনাকেই গরিব করে।"
+  },
+  "2:283": {
+    "reflectionEn": "Two people stand on a road with money between them and no one to write it down. Allah does not leave them with nothing. Something can be handed over and held until the debt is paid. Or, if one trusts the other, the debt becomes a trust, and the one who carries it is told to fear his Lord. Then the verse turns to a third person, the one who saw it all, and tells him not to hide what he knows. If he does, it is his heart that is called sinful. I have been each of them at some time: the one who was owed, the one who was trusted, the one who knew. Which of them am I today, and what am I still holding back?",
+    "reflectionBn": "পথে দুজন মানুষ দাঁড়িয়ে, মাঝখানে টাকার হিসাব, অথচ লিখে দেওয়ার কেউ নেই। আল্লাহ তাদের খালি হাতে ছাড়েননি। ঋণ শোধ না হওয়া পর্যন্ত কোনো জিনিস হাতে তুলে দিয়ে রাখা যায়। আর একজন যদি অন্যজনকে বিশ্বাস করে, ঋণটাই তখন আমানত হয়ে যায়। যার কাঁধে সে আমানত, তাকে বলা হয় নিজের রবকে ভয় করতে। তারপর আয়াত ফেরে তৃতীয় একজনের দিকে, যে সব দেখেছে। তাকে বলে, যা জানো তা লুকিয়ো না। লুকালে গুনাহগার বলা হয় তার অন্তরকেই। কোনো না কোনো সময় আমি এই তিনজনের প্রত্যেকেই ছিলাম: যার পাওনা ছিল, যাকে বিশ্বাস করা হয়েছিল, আর যে জানত। আজ আমি এদের কোন জন? এখনো কী আটকে রেখেছি?",
+    "pointsEn": [
+      "What do I owe that was never written down, and does the other person still have to wonder whether I remember it?",
+      "When someone trusted me without asking for any security, did I repay that trust, or lean on it to delay?",
+      "If I hold something that belongs to another person, am I treating it as theirs or slowly as mine?",
+      "Is there something true I have kept to myself while someone lost what was due to them?",
+      "When I decide to stay silent, what is happening in my heart before my tongue does anything at all?"
+    ],
+    "pointsBn": [
+      "আমার এমন কোন ঋণ আছে যা কোথাও লেখা নেই? সামনের মানুষটাকে কি এখনো ভাবতে হচ্ছে, কথাটা আমার মনে আছে কি না?",
+      "কেউ যখন কোনো জামানত না চেয়ে আমাকে বিশ্বাস করেছে, আমি কি সেই বিশ্বাসের মান রেখেছি, নাকি তার সুযোগ নিয়ে দেরি করেছি?",
+      "অন্য কারও জিনিস আমার কাছে থাকলে আমি কি সেটাকে তারই মনে করি, নাকি আস্তে আস্তে নিজের ভাবতে শুরু করি?",
+      "এমন কোনো সত্য কি আমি নিজের মধ্যে চেপে রেখেছি, যার কারণে কেউ তার পাওনা হারিয়েছে?",
+      "চুপ থাকব বলে যখন ঠিক করি, জিহ্বা কিছু করার আগেই আমার অন্তরে কী ঘটে?"
+    ],
+    "lessonEn": "Return what you were trusted with even when nothing was written down, and speak the truth you hold when someone's right depends on it.",
+    "lessonBn": "কোথাও লেখা না থাকলেও যে আমানত আপনার কাছে আছে তা ফিরিয়ে দিন, আর কারও হক আপনার জানা সত্যের উপর নির্ভর করলে সেই সত্য বলে দিন।"
   }
 };
 
