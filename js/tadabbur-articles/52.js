@@ -595,6 +595,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Oath's Answer, Second Half",
+          "bn": "শপথের জবাবের বাকি অর্ধেক"
+        },
+        "p": [
+          {
+            "en": "Ma lahu min dafi': there is nothing that can push it back. The verse is four Arabic words, and the \"it\" inside them is the punishment named just before it. Six oaths open the surah, from the Mount to the sea, and 52:7 begins their answer: the punishment of your Lord will surely fall. Ma'arif al-Qur'an, explaining 52:7 and 52:8 together, calls them the fact for which the oath is sworn. The oaths are treated from 52:1 onwards, and the Day of that punishment under 52:9. This page stays with the four words between them.",
+            "bn": "মা লাহূ মিন দাফি': একে ঠেকানোর কেউ নেই। আয়াতটি আরবিতে চার শব্দের। 'একে' বলতে সেই আযাব, আগের আয়াতে যার কথা এসেছে। তূর পাহাড় থেকে সমুদ্র পর্যন্ত ছয়টি শপথ দিয়ে সূরার শুরু। জবাব শুরু হয় ৫২:৭ আয়াতে: তোমার রবের আযাব আসবেই। মাআরিফুল কুরআন ৫২:৭ ও ৫২:৮ একসঙ্গে ব্যাখ্যা করে বলে, শপথ করা হয়েছে এ কথাটি জানাতেই। শপথগুলোর আলোচনা আছে ৫২:১ থেকে পরের আয়াতগুলোতে, আর সে আযাবের দিনটির কথা ৫২:৯ আয়াতে। এ লেখা থাকবে মাঝখানের এই চারটি শব্দ নিয়ে।"
+          },
+          {
+            "en": "At-Tabari opens the short sentence out. That punishment, which falls on the disbelievers, has no repeller to push it away from them and so rescue them from it when it falls. His wording supplies two things the four words leave unsaid: what a repeller would be for, which is rescue, and the moment in question, which is the falling itself. 52:7 says that something will happen. This verse removes the thought that usually follows such news, that someone, somewhere, will surely step in and stop it.",
+            "bn": "ছোট বাক্যটি তাবারী খুলে বলেন। কাফিরদের উপর যে আযাব আসবে, তা তাদের থেকে সরিয়ে দিয়ে তাদের উদ্ধার করবে, এমন কোনো ঠেকানোর লোক নেই, যখন তা এসে পড়বে। এই চারটি শব্দ যা মুখে বলেনি, এমন দুটি কথা তাঁর ব্যাখ্যায় আছে। ঠেকানোর লোক থাকলে তার কাজ কী হতো? উদ্ধার করা। আর কোন সময়ের কথা হচ্ছে? ঠিক এসে পড়ার সময়ের। ৫২:৭ জানায়, একটা কিছু ঘটবে। এমন খবর শুনলে সাধারণত মনে হয়, কেউ না কেউ এসে নিশ্চয়ই থামিয়ে দেবে। এ আয়াত সেই ভাবনাটাই সরিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Outmatched nor Outrun",
+          "bn": "জোরেও নয়, পালিয়েও নয়"
+        },
+        "p": [
+          {
+            "en": "Who is a dafi'? Al-Baghawi answers with one word: mani', someone who prevents. Al-Muyassar uses the same word, saying that the punishment has no preventer to prevent it at the time it falls. As-Sa'di keeps both: there is no dafi' to push it back, and no mani' to prevent it. He does not explain how the two differ. A reader may hear in them one who drives back what is already coming and one who stands in its way, but that is our hearing of the pair and not his.",
+            "bn": "দাফি' কে? বাগাভী এক শব্দে জবাব দেন: মানি', যে বাধা দেয়। মুয়াসসারও একই শব্দ নেয়: আযাব এসে পড়ার সময় তাকে বাধা দেওয়ার কোনো বাধাদানকারী নেই। সা'দী রাখেন দুটি শব্দই। ঠেলে সরানোর মতো দাফি' নেই, আটকে রাখার মতো মানি'ও নেই। দুটির তফাত কোথায়, তিনি তা বলেন না। পাঠকের কানে হয়তো দুটি ছবি আসে: একজন ধেয়ে আসা জিনিসকে ঠেলে ফেরায়, আরেকজন তার পথ আগলে দাঁড়ায়। তবে এভাবে শোনাটা আমাদের, সা'দীর কথা নয়।"
+          },
+          {
+            "en": "As-Sa'di also says why. There is none to repel it, he writes, because nothing that contends with the power of Allah can overcome it, and no one who flees can escape it. That shuts two hopes at once. A person in danger usually thinks of being stronger than what is coming, or of being somewhere else when it arrives. Then he hands the reader on: the verses that follow, he says, describe the Day on which the punishment falls.",
+            "bn": "কেন কেউ নেই, সে কথাও বলেন সা'দীই। তিনি লেখেন, আল্লাহর কুদরতের সঙ্গে লড়ে কেউ জিততে পারে না, আর পালিয়ে কেউ তার নাগালের বাইরে যেতে পারে না। দুটি আশা এতে একসঙ্গে বন্ধ হয়ে যায়। বিপদে পড়লে মানুষ সাধারণত দুভাবে ভাবে। হয় যা আসছে তার চেয়ে শক্তিশালী হতে হবে, নয়তো তা আসার সময় অন্য কোথাও থাকতে হবে। তারপর তিনি পাঠককে সামনে এগিয়ে দেন: আযাব যেদিন আসবে, পরের আয়াতগুলোতে সেই দিনের বর্ণনা।"
+          },
+          {
+            "en": "The Qur'an says nearly the same thing in 70:2, laysa lahu dafi', it has no repeller, again about a punishment that is to fall. Al-Baghawi glosses the word there as he does here, mani'. As-Sa'di, however, divides the denial by time: there is no one to push it back before it descends, or to lift it after it has descended. So on that verse he closes the hour before as well as the hour after. Who had asked for that punishment, and in what spirit, is told in the reflection on 70:1.",
+            "bn": "কুরআন প্রায় একই কথা বলে ৭০:২ আয়াতে: লাইসা লাহূ দাফি', তার কোনো ঠেকানোর লোক নেই। সেখানেও কথা হচ্ছে এমন এক আযাব নিয়ে, যা আসবেই। বাগাভী সেখানেও শব্দটির একই অর্থ দেন, মানি'। সা'দী কিন্তু সেখানে না-টাকে সময় দিয়ে ভাগ করেন: নামার আগে তা ঠেকানোর কেউ নেই, নামার পরে তা তুলে নেওয়ারও কেউ নেই। অর্থাৎ ওই আয়াতে তিনি আগের সময় আর পরের সময় দুটিই বন্ধ করে দেন। সেই আযাব কে চেয়েছিল, কোন মনোভাব নিয়ে চেয়েছিল, তা আছে ৭০:১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hour, the Will, the Power",
+          "bn": "সময়, ইচ্ছা আর কুদরত"
+        },
+        "p": [
+          {
+            "en": "The commentators do not all fix this \"nothing\" to the same point. At-Tabari says idha waqa'a, when it falls, and al-Muyassar likewise says at the time of its falling. Ibn Kathir words it by Allah's will: there is no repeller to push it away from them when Allah wills that for them. As-Sa'di, as we saw, rests it on Allah's power and names no moment here. None of them argues against another. They look at the hour, at the decision behind it, and at the might that carries it out.",
+            "bn": "এই 'কেউ নেই' কথাটা তাফসীরকারেরা সবাই একই জায়গায় বসান না। তাবারী বলেন ইযা ওয়াকাআ, যখন তা এসে পড়বে। মুয়াসসারও বলে, এসে পড়ার সময়ে। ইবন কাসীর কথাটি বলেন আল্লাহর ইচ্ছা দিয়ে: আল্লাহ যখন তাদের জন্য তা চাইবেন, তখন তাদের থেকে তা সরানোর কেউ নেই। সা'দী, একটু আগেই দেখেছি, কথাটা দাঁড় করান আল্লাহর কুদরতের উপর, এখানে কোনো সময়ের নাম নেন না। কেউ কারও বিরুদ্ধে তর্ক করছেন না। তাঁরা তাকান সময়টার দিকে, তার পেছনের সিদ্ধান্তের দিকে, আর সেই ক্ষমতার দিকে, যা সিদ্ধান্তকে বাস্তবে আনে।"
+          },
+          {
+            "en": "What the verse does not say also matters. It says that nobody can repel the punishment; it does not say that nobody can be forgiven before it comes. On 52:7 at-Tabari carries Qatada's words that this is the Day of Resurrection, and that Day has not come. The reflection on 10:98 tells of a people who believed and from whom the punishment of disgrace was removed. Notice who removes it in that verse: We removed it from them. No outsider pushed it back. Allah lifted it Himself.",
+            "bn": "আয়াতটি কী বলছে না, সেটাও দেখার মতো। বলছে, আযাব ঠেকানোর কেউ নেই। বলছে না যে তা আসার আগে কারও মাফ পাওয়ার উপায় নেই। ৫২:৭ আয়াতে তাবারী কাতাদার কথা আনেন: এ হলো কিয়ামতের দিনের কথা। সেই দিন এখনো আসেনি। ১০:৯৮ আয়াতের আলোচনায় এমন এক জাতির কথা আছে, যারা ঈমান এনেছিল আর যাদের উপর থেকে অপমানের আযাব সরিয়ে নেওয়া হয়েছিল। সরালেন কে, সেটা খেয়াল করুন। ওই আয়াতে আল্লাহ বলেন, আমি তাদের থেকে তা সরিয়ে দিলাম। বাইরের কেউ এসে ঠেকায়নি। তুলে নিয়েছেন আল্লাহ নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Does Repel",
+          "bn": "যিনি সত্যিই ঠেকান"
+        },
+        "p": [
+          {
+            "en": "The root of dafi', d-f-', comes ten times in the Qur'an. In 2:251 and 22:40 it is Allah's pushing back of some people by means of others. In 23:96 and 41:34 it is a command: repel with what is better. In 3:167 people are told to fight or at least defend, and 4:6 uses it twice for handing orphans their property. In 22:38 Allah defends those who believe. The noun dafi', a repeller, stands only here and in 70:2, and both times it is there to be denied.",
+            "bn": "দাফি' শব্দের ধাতু দ-ফ-আ কুরআনে এসেছে ১০ বার। ২:২৫১ ও ২২:৪০ আয়াতে তা আল্লাহর কাজ, এক দল মানুষকে দিয়ে আরেক দলকে প্রতিহত করা। ২৩:৯৬ ও ৪১:৩৪ আয়াতে তা একটি আদেশ: যা উত্তম, তা দিয়ে প্রতিহত করো। ৩:১৬৭ আয়াতে মানুষকে বলা হয় লড়াই করতে, অন্তত প্রতিরোধ করতে। ৪:৬ আয়াতে শব্দটি দুবার এসেছে এতিমদের হাতে তাদের সম্পদ তুলে দেওয়ার অর্থে। ২২:৩৮ আয়াতে আল্লাহ মুমিনদের রক্ষা করেন। আর দাফি', অর্থাৎ যে ঠেকায়, এই রূপটি আছে কেবল এখানে আর ৭০:২ আয়াতে। দুই জায়গাতেই বলা হচ্ছে, এমন কেউ নেই।"
+          },
+          {
+            "en": "On 22:38 as-Sa'di calls the verse a promise and good news: Allah repels every evil from those who believe, because of their faith. His list is wide. It holds the evil of the disbelievers and the whispering of Shaytan, and then the evils of their own selves and their own bad deeds. Each believer, he adds, has a share of this defence in the measure of his faith. Set beside 52:8 (the pairing is ours), the two verses point the same way. The One whose punishment nobody can repel is the One who repels harm from those who believe. Shelter from His punishment is found with Him.",
+            "bn": "২২:৩৮ আয়াতকে সা'দী বলেন ওয়াদা আর সুসংবাদ: ঈমানের কারণেই আল্লাহ মুমিনদের থেকে সব অনিষ্ট দূর করেন। তাঁর তালিকাটা লম্বা। তাতে আছে কাফিরদের অনিষ্ট, শয়তানের কুমন্ত্রণা, তারপর নিজেদের নফসের অনিষ্ট আর নিজেদের মন্দ আমল। তিনি আরও বলেন, এই সুরক্ষায় প্রত্যেক মুমিনের ভাগ তার ঈমানের মাপে। আয়াতটিকে ৫২:৮ আয়াতের পাশে রাখলে, আর এই পাশাপাশি রাখাটা আমাদের, দুটি একই দিকে ইশারা করে। যাঁর আযাব কেউ ঠেকাতে পারে না, মুমিনদের থেকে অনিষ্ট ঠেকান তিনিই। তাঁর আযাব থেকে আশ্রয় মেলে তাঁরই কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Umar's Visitors Never Knew",
+          "bn": "উমরের অসুখের কারণ কেউ জানেনি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings two reports under this verse, both about 'Umar ibn al-Khattab (RA). The first is from Ibn Abi ad-Dunya, through a chain that ends at Ja'far ibn Zayd al-'Abdi. 'Umar was going round Madina by night when he passed the house of a Muslim man who stood in prayer, and he stopped to listen. The man recited at-Tur as far as these two verses. 'Umar said: by the Lord of the Ka'ba, a true oath. He got down from his donkey and leaned against a wall for a long while.",
+            "bn": "এ আয়াতে ইবন কাসীর দুটি বর্ণনা আনেন, দুটিই উমর ইবনুল খাত্তাব (রাঃ)-কে নিয়ে। প্রথমটি ইবন আবিদ দুনিয়ার, যার সনদ গিয়ে থামে জাফর ইবন যায়দ আল-আবদীর কাছে। এক রাতে উমর (রাঃ) মদিনায় টহল দিচ্ছিলেন। এক মুসলিমের ঘরের পাশ দিয়ে যাওয়ার সময় দেখেন, লোকটি দাঁড়িয়ে নামায পড়ছেন। তিনি থেমে শুনতে লাগলেন। লোকটি সূরা তূর পড়তে পড়তে এই দুই আয়াতে পৌঁছলেন। উমর (রাঃ) বললেন: কাবার রবের কসম, এ এক সত্য শপথ। তিনি গাধা থেকে নেমে দেয়ালে হেলান দিয়ে অনেকক্ষণ রইলেন।"
+          },
+          {
+            "en": "Then he went home, and for a month people came to visit him without knowing what his illness was. The second report is from Abu 'Ubayd's book on the virtues of the Qur'an, through Hisham ibn Hassan from al-Hasan. It is brief. 'Umar recited these two verses and was so overcome by them that people came to visit him, as the sick are visited, for twenty days. Here there is no night round and no stranger's house. He is the reciter, and the length is different.",
+            "bn": "তারপর তিনি ঘরে ফিরলেন। এক মাস ধরে লোকেরা তাঁকে দেখতে এল, অথচ কেউ জানত না তাঁর অসুখটা কী। দ্বিতীয় বর্ণনাটি আবূ উবাইদের, কুরআনের ফযীলত নিয়ে লেখা বই থেকে, হিশাম ইবন হাসসানের সূত্রে হাসান থেকে। সেটি ছোট। উমর (রাঃ) এই দুই আয়াত পড়লেন, আর তা তাঁকে এত গভীরভাবে নাড়া দিল যে বিশ দিন ধরে লোকে তাঁকে দেখতে এল, যেমন অসুস্থ মানুষকে দেখতে আসে। এখানে রাতের টহল নেই, অচেনা কারও ঘরও নেই। এখানে তিনি শ্রোতা নন, নিজেই তিলাওয়াতকারী। দিনের হিসাবও আলাদা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing Ibn Kathir, tells it as one event: 'Umar recites, sighs and is ill for about twenty days, and the visitors do not know the cause. That last detail belongs to the first report. Ibn Kathir grades neither, so both stay here as reports about a Companion, a month in one and twenty days in the other. At-Tabari says this punishment falls on the disbelievers. In neither report does 'Umar say that the words are therefore about other people.",
+            "bn": "মাআরিফুল কুরআন ইবন কাসীরের বরাতে একে একটিই ঘটনা হিসেবে বলে: উমর (রাঃ) আয়াত পড়েন, দীর্ঘশ্বাস ফেলেন, প্রায় বিশ দিন অসুস্থ থাকেন, আর যারা দেখতে আসে তারা কারণ জানে না। শেষ কথাটুকু আসলে প্রথম বর্ণনার। ইবন কাসীর কোনোটিরই মান বলেননি। তাই এখানে দুটিই থাকল একজন সাহাবীকে নিয়ে বর্ণনা হিসেবে, একটিতে এক মাস, অন্যটিতে বিশ দিন। তাবারী বলেন, এ আযাব আসবে কাফিরদের উপর। কিন্তু দুই বর্ণনার কোথাও উমর (রাঃ) বলেননি, তাহলে কথাগুলো অন্যদের নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Verse Reached Jubayr?",
+          "bn": "জুবাইরকে নাড়া দিল কোন আয়াত?"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi and al-Qurtubi both bring another listener here, Jubayr ibn Mut'im (RA). He came to Madina about the prisoners of Badr and found the Prophet ﷺ leading the Maghrib prayer; al-Baghawi adds that his voice carried out of the mosque. When the recitation reached these two verses, Jubayr says, it was as if his heart had been split. He accepted Islam out of fear that the punishment would come down, and did not think he would rise from his place before it fell on him. Neither commentator names a collection or gives a grading.",
+            "bn": "বাগাভী ও কুরতুবী দুজনেই এখানে আরেকজন শ্রোতার কথা আনেন, জুবাইর ইবন মুতইম (রাঃ)। তিনি বদরের বন্দীদের ব্যাপারে মদিনায় এসে দেখেন, নবী ﷺ মাগরিবের নামায পড়াচ্ছেন। বাগাভীর বর্ণনায় বাড়তি আছে, তাঁর আওয়াজ মসজিদের বাইরেও আসছিল। জুবাইর বলেন, তিলাওয়াত এই দুই আয়াতে পৌঁছলে তাঁর অন্তর যেন ফেটে গেল। আযাব নেমে আসার ভয়ে তিনি ইসলাম গ্রহণ করলেন। তাঁর মনে হচ্ছিল, জায়গা থেকে ওঠার আগেই আযাব তাঁর উপর এসে পড়বে। দুই তাফসীরকারের কেউই কোনো হাদীসগ্রন্থের নাম বা বর্ণনার মান বলেন না।"
+          },
+          {
+            "en": "Another narration places the moment later in the surah. In al-Bukhari (4854), quoted whole in the reflection on 52:36, Jubayr's heart is shaken at the questions of 52:35 to 52:37, and these two verses are not mentioned. The time of his Islam differs too: Ibn Kathir's note, given in the reflection on 52:35, places it later. The two accounts do not agree on the verse or on how soon he believed, and they are not blended into a single story here.",
+            "bn": "আরেক বর্ণনায় মুহূর্তটি আসে সূরার আরও পরে। বুখারীর (৪৮৫৪) সেই বর্ণনা ৫২:৩৬ আয়াতের আলোচনায় পুরোটা আছে। সেখানে জুবাইরের অন্তর কেঁপে ওঠে ৫২:৩৫ থেকে ৫২:৩৭ আয়াতের প্রশ্নগুলোতে, এই দুই আয়াতের কোনো উল্লেখ নেই। তাঁর ইসলাম গ্রহণের সময়ও মেলে না। ইবন কাসীরের কথা অনুযায়ী তা আরও পরের ঘটনা, সে কথা আছে ৫২:৩৫ আয়াতের আলোচনায়। কোন আয়াত, আর কত তাড়াতাড়ি ঈমান, দুই বিবরণ এ দুটি বিষয়ে একমত নয়। তাই এখানে দুটিকে মিলিয়ে এক কাহিনি বানানো হলো না।"
+          },
+          {
+            "en": "A shorter narration in Sahih al-Bukhari (4023) gives Jubayr's own summary: \"I heard the Prophet (ﷺ) reciting Surat-at-Tur in Maghrib prayer, and that was at a time when belief was first planted in my heart.\" It names the surah and no verse, so it does not settle the question. What the accounts share is enough to think about. A man heard this surah at sunset, in a prayer that was not yet his own, and it reached his heart.",
+            "bn": "সহীহ বুখারীর ছোট একটি বর্ণনায় (৪০২৩) জুবাইর নিজেই অল্প কথায় বলেন: \"আমি নবী ﷺ-কে মাগরিবের নামাযে সূরা তূর পড়তে শুনেছি, আর সেটাই ছিল সেই সময়, যখন আমার অন্তরে প্রথম ঈমান গেঁথে যায়।\" এতে সূরার নাম আছে, কোনো আয়াতের নাম নেই। কাজেই প্রশ্নটির মীমাংসা এতে হয় না। তবে বিবরণগুলো যেখানে মেলে, ভাবার জন্য তা-ই যথেষ্ট। একজন মানুষ সূর্য ডোবার সময় এমন এক নামাযে এ সূরা শুনলেন, যে নামায তখনো তাঁর নিজের হয়নি। আর তা তাঁর অন্তরে গিয়ে পৌঁছল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tears in al-Hasan's Company",
+          "bn": "হাসানের মজলিসে কান্না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a scene around al-Hasan. Hisham ibn Hassan says that he went with Malik ibn Dinar to visit him, and a man there was reciting at-Tur. When he reached these two verses al-Hasan wept and his companions wept, and Malik began to shake until he fainted. Al-Qurtubi gives no grading for it. None of the commentaries read here attaches to this verse a saying of the Prophet ﷺ that explains it. What they pass on instead is a line of listeners: 'Umar, Jubayr, al-Hasan, Malik.",
+            "bn": "কুরতুবী হাসানকে ঘিরে একটি দৃশ্যও আনেন। হিশাম ইবন হাসসান বলেন, তিনি মালিক ইবন দীনারের সঙ্গে তাঁর কাছে গেলেন। সেখানে একজন সূরা তূর পড়ছিলেন। তিনি এই দুই আয়াতে পৌঁছলে হাসান কাঁদলেন, তাঁর সঙ্গীরাও কাঁদলেন, আর মালিক কাঁপতে কাঁপতে বেহুঁশ হয়ে গেলেন। কুরতুবী এর কোনো মান বলেন না। এখানে পড়া কোনো তাফসীরই নবী ﷺ-এর এমন কোনো কথা আনে না, যা এ আয়াতের ব্যাখ্যা দেয়। তার বদলে আছে একের পর এক শ্রোতার খবর: উমর, জুবাইর, হাসান, মালিক।"
+          },
+          {
+            "en": "These reports describe what happened to some people. No commentary read here tells anyone to fall ill or to faint, and none blames a listener whose eyes stay dry. Fear of Allah is meant to move a person towards Him. If such verses leave you with a dread that does not lift, do not carry it alone: speak to someone you trust, and keep reading. The surah does not stop here. By 52:17 it has reached the Garden, and the reflection there speaks of holding fear and hope together.",
+            "bn": "এসব বর্ণনা জানায়, কারও কারও বেলায় কী ঘটেছিল। এখানে পড়া কোনো তাফসীর কাউকে অসুস্থ হতে বা বেহুঁশ হতে বলে না। যে শ্রোতার চোখ শুকনো থাকে, তাকে দোষও দেয় না। আল্লাহর ভয়ের কাজ হলো মানুষকে তাঁর দিকে এগিয়ে দেওয়া। এমন আয়াত পড়ে যদি মনে এমন আতঙ্ক চেপে বসে যা আর সরে না, তবে একা বয়ে বেড়াবেন না। বিশ্বাস করেন এমন কাউকে বলুন, আর পড়া চালিয়ে যান। সূরা এখানে থেমে নেই। ৫২:১৭ আয়াতে পৌঁছে তা জান্নাতের কথা বলে, আর সেখানকার আলোচনায় আছে ভয় আর আশা একসঙ্গে ধরে রাখার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Setting Down the Other Shields",
+          "bn": "অন্য সব ঢাল নামিয়ে রাখা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. At-Tabari says that this punishment falls on the disbelievers, and al-Qurtubi, on 52:7, says on the idolaters. The verse describes what the text describes, and it licenses nothing against any living person or community. No reader may name the people it will fall on, call someone's disaster by its name, or throw these words at an opponent in a quarrel. The listeners in the reports did none of that. In each report it is the hearer himself who is shaken.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাবারী বলেন, এ আযাব আসবে কাফিরদের উপর। ৫২:৭ আয়াতে কুরতুবী বলেন, মুশরিকদের উপর। আয়াত যা বর্ণনা করে, ঠিক ততটুকুই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এতে কোনো কিছুর অনুমতি নেই। কার উপর তা আসবে, কোনো পাঠক তার নাম বলে দিতে পারেন না। কারও বিপদকে এ আযাব বলে দাগিয়ে দিতে পারেন না, ঝগড়ার সময় প্রতিপক্ষের দিকে এ কথাগুলো ছুড়েও মারতে পারেন না। বর্ণনার শ্রোতারা এর কোনোটাই করেননি। প্রতিটি বর্ণনায় কেঁপে ওঠেন শ্রোতা নিজেই।"
+          },
+          {
+            "en": "Most of us keep a few private repellers. Money will smooth it over. People will vouch for me. Enough time has passed that nobody remembers. With other people these sometimes work, and a shield that has worked before is easy to trust again. This verse tells us where they stop. So choose one wrong you have been protecting with something, and today put the protection down: return the money, make the apology, or ask Allah's forgiveness for it by name.",
+            "bn": "আমাদের অনেকেরই গোপন কিছু ঢাল থাকে। টাকা দিয়ে মিটিয়ে ফেলব। চেনা মানুষেরা আমার হয়ে কথা বলবে। এত দিন হয়ে গেছে, কারও আর মনে নেই। মানুষের সামনে এগুলো কখনো কখনো কাজে দেয়। আর যে ঢাল আগে কাজ দিয়েছে, তার উপর আবার ভরসা করা সহজ। এ ঢালের দৌড় কোথায় শেষ, আয়াতটি তা জানিয়ে দেয়। তাই এমন একটি অন্যায় বেছে নিন, যাকে এত দিন কিছু একটা দিয়ে আড়াল করে রেখেছেন। আজ আড়ালটা সরান। টাকাটা ফেরত দিন, মাফ চেয়ে নিন, অথবা গুনাহটির নাম ধরে আল্লাহর কাছে ইস্তিগফার করুন।"
+          },
+          {
+            "en": "A prayer in our own words, not a transmitted du'a: O Allah, no one can hold back what You send, so I ask no one but You to keep it from me. Forgive me before that Day, and let my fear of You bring me nearer to You. Then two questions to take away. When I last heard a warning from the Qur'an, for whom did I think it was meant? And if every shield I count on were taken from my hands tonight, would I know how to turn to Him with nothing?",
+            "bn": "নিজেদের ভাষায় একটি দোয়া, বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, আপনি যা পাঠান তা ঠেকানোর কেউ নেই, তাই তা থেকে বাঁচার আবেদন আপনি ছাড়া আর কারও কাছে করি না। সেই দিনের আগেই আমাকে মাফ করে দিন, আর আপনার ভয় যেন আমাকে আপনারই কাছে টেনে নেয়। তারপর সঙ্গে নেওয়ার মতো দুটি প্রশ্ন। কুরআনের কোনো সতর্কবাণী শেষ যেদিন শুনেছি, কার জন্য বলা বলে ভেবেছিলাম? আর যেসব ঢালের ভরসায় আছি, আজ রাতে সব যদি হাত থেকে নিয়ে নেওয়া হয়, খালি হাতে তাঁর দিকে কীভাবে ফিরতে হয়, আমি কি তা জানি?"
+          }
+        ]
+      }
+    ]
+  },
   "52:9": {
     "sections": [
       {

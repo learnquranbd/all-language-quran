@@ -11715,8 +11715,8 @@ Object.assign(TADABBUR_ARTICLES, {
       },
       {
         "h": {
-          "en": "Ubayy's Account in at-Tirmidhi",
-          "bn": "তিরমিযীতে উবাই (রাঃ)-এর বর্ণনা"
+          "en": "Other Reports, and When the Verses Came Down",
+          "bn": "অন্য বর্ণনা, আর আয়াত নাযিলের সময়"
         },
         "p": [
           {

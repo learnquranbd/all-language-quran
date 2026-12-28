@@ -69183,6 +69183,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take your disagreements back to what Allah has ruled, never pass off your own opinion as His verdict, and rely on Him and return to Him while you seek the truth.",
     "lessonBn": "মতভেদ হলে আল্লাহর ফয়সালার কাছে ফিরে যান, নিজের মতকে কখনো তাঁর রায় বলে চালাবেন না, আর সত্য খুঁজতে খুঁজতে তাঁর উপরই ভরসা রাখুন, তাঁর দিকেই ফিরুন।"
+  },
+  "52:8": {
+    "reflectionEn": "Most of what frightens me comes with something I can hold up against it: a lock for the door, a doctor for the fever, a friend who knows whom to call. I have learnt to ask, before anything else, who can stop this. Four Arabic words close that question for one thing: when the punishment of my Lord falls, nothing can push it back. No strength is a match for His, and no road runs out of His reach. No one can stand between me and Him, so the verse sends me to Him. And it has not fallen on me as I read this. I can still turn back, still return what I took, still ask. What I cannot do is wait for someone else to hold it off.",
+    "reflectionBn": "যা কিছুকে ভয় পাই, তার বেশিরভাগের সামনে ধরার মতো কিছু না কিছু আমার হাতে থাকে। দরজার জন্য তালা, জ্বরের জন্য ডাক্তার, বিপদে ফোন করার মতো চেনা মানুষ। তাই সবার আগে জিজ্ঞেস করতে শিখেছি, এটা ঠেকাবে কে? আরবি চারটি শব্দ একটা জিনিসের বেলায় সে প্রশ্ন বন্ধ করে দেয়: আমার রবের আযাব যখন এসে পড়বে, তাকে ঠেকানোর কেউ নেই। তাঁর শক্তির সঙ্গে পেরে ওঠার মতো শক্তি নেই, তাঁর নাগালের বাইরে যাওয়ার রাস্তাও নেই। আমার আর তাঁর মাঝখানে দাঁড়ানোর কেউ নেই বলেই আয়াতটি আমাকে তাঁর কাছেই পাঠায়। এই মুহূর্তে, পড়তে পড়তে, সে আযাব আমার উপর আসেনি। এখনো ফিরতে পারি, যা নিয়েছি তা ফেরত দিতে পারি, মাফ চাইতে পারি। শুধু একটা কাজ চলে না: অন্য কেউ এসে ঠেকিয়ে দেবে, এই আশায় বসে থাকা।",
+    "pointsEn": [
+      "What do I quietly count on to protect me from the results of my own wrongs: money, reputation, people I know, or time?",
+      "When I hear a verse of warning, whose face comes to my mind first, someone else's or my own?",
+      "If nothing can hold this punishment back once it falls, what is still in my hands today, before it falls?",
+      "Which wrong of mine am I waiting for someone else to smooth over?",
+      "When fear of Allah touches me, does it bring me closer to Him, or do I only wait for the feeling to pass?"
+    ],
+    "pointsBn": [
+      "নিজের অন্যায়ের ফল থেকে কে আমাকে বাঁচাবে বলে মনে মনে ধরে রেখেছি: টাকা, সুনাম, চেনাজানা মানুষ, নাকি সময়?",
+      "সতর্কবাণীর কোনো আয়াত শুনলে প্রথমে কার মুখ মনে ভাসে, অন্য কারও, নাকি আমার নিজের?",
+      "এসে পড়ার পর এ আযাব যদি কেউ ঠেকাতে না পারে, তাহলে আসার আগে, আজ, আমার হাতে কী কী আছে?",
+      "আমার কোন অন্যায়টা অন্য কেউ এসে মিটিয়ে দেবে বলে অপেক্ষায় আছি?",
+      "আল্লাহর ভয় মনে এলে আমি কি তাঁর দিকে এগোই, নাকি শুধু অপেক্ষা করি কখন ভয়টা কেটে যাবে?"
+    ],
+    "lessonEn": "Nothing can push back Allah's punishment once it falls, so do not lean on any other shield: turn to Him now, while turning back is still open to you.",
+    "lessonBn": "আল্লাহর আযাব এসে পড়লে তা ঠেকানোর কেউ নেই, তাই অন্য কোনো ঢালের ভরসায় না থেকে এখনই তাঁর দিকে ফিরুন, ফেরার পথ খোলা থাকতেই।"
   }
 };
 
