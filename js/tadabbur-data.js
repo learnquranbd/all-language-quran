@@ -67985,6 +67985,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not pour one wrong on top of another and call it relief. Turn back to Allah while turning is still open to you, and work for the cup that carries no harm.",
     "lessonBn": "এক গুনাহের উপর আরেক গুনাহ ঢেলে তাকে স্বস্তি ভাববেন না। ফেরার সুযোগ থাকতেই আল্লাহর দিকে ফিরুন, আর সেই পেয়ালার জন্য আমল করুন, যাতে কোনো ক্ষতি নেই।"
+  },
+  "37:91": {
+    "reflectionEn": "The town has emptied and the noise has moved away to the feast. One man does not follow it. He turns the other way, towards the place his people had left behind, and stands before their gods with food laid out in front of them. Will you not eat? It is a small, ordinary question, the kind asked at any table. The plate stays full. He knows his Lord as the One who feeds him, and these figures cannot take a crumb. The verse makes me look at my own turnings. When everyone leaves and no one is watching, which way do I go? And what have I been carrying offerings to, year after year, that has never fed me even once?",
+    "reflectionBn": "জনপদ ফাঁকা। কোলাহল সরে গেছে উৎসবের দিকে। একজন মানুষ সে পথে যাননি। তিনি ঘুরলেন উল্টো দিকে, লোকেরা যে জায়গা পেছনে ফেলে গেছে সেদিকে। দাঁড়ালেন তাদের উপাস্যদের সামনে, আর তাদের সামনে খাবার সাজানো। আপনারা খান না কেন? ছোট্ট, সাধারণ একটা প্রশ্ন, যেকোনো খাবারের আসরে যা শোনা যায়। থালা ভরাই থেকে যায়। তিনি তাঁর রবকে চেনেন, যিনি তাঁকে খাওয়ান। আর এই মূর্তিগুলো একটা দানাও মুখে তুলতে পারে না। আয়াতটি আমাকে নিজের ঘোরাফেরার দিকে তাকাতে বলে। সবাই চলে গেলে, কেউ না দেখলে আমি কোন দিকে যাই? আর বছরের পর বছর কিসের সামনে নজরানা দিয়ে চলেছি, যা আমাকে একটি বারও খাওয়ায়নি?",
+    "pointsEn": [
+      "When the crowd goes one way and I am left alone, what do I turn towards first?",
+      "Is there a gathering or habit I need to turn away from before I can turn to what Allah wants of me?",
+      "What do I keep giving my time, money or worry to that has never given anything back?",
+      "When I sit down to eat, do I remember who is feeding me?",
+      "Can I do a right thing quietly, without needing anyone to know that I did it?"
+    ],
+    "pointsBn": [
+      "ভিড় যখন এক দিকে চলে যায় আর আমি একা থাকি, সবার আগে আমি কিসের দিকে ঘুরি?",
+      "আল্লাহ আমার কাছে যা চান, সেদিকে ফেরার আগে কোন আসর বা কোন অভ্যাস থেকে আমার সরে আসা দরকার?",
+      "কিসের পেছনে আমি সময়, টাকা আর দুশ্চিন্তা ঢেলে যাচ্ছি, যা কোনো দিন কিছুই ফেরত দেয়নি?",
+      "খেতে বসে কি আমার মনে পড়ে, কে আমাকে খাওয়াচ্ছেন?",
+      "আমি কি চুপচাপ একটা ভালো কাজ করতে পারি, কাউকে না জানিয়েই?"
+    ],
+    "lessonEn": "Turn away from what the crowd is chasing and look honestly at what you serve. Whatever has to be fed by you cannot be your Lord; worship the One who feeds you.",
+    "lessonBn": "ভিড় যার পেছনে ছুটছে সেখান থেকে সরে আসুন, আর কার সেবা করছেন তা খোলা চোখে দেখুন। যাকে আপনারই খাওয়াতে হয়, সে আপনার রব হতে পারে না। ইবাদত করুন তাঁর, যিনি আপনাকে খাওয়ান।"
   }
 };
 

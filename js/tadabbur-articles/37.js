@@ -6615,6 +6615,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:91": {
+    "sections": [
+      {
+        "h": {
+          "en": "Footsteps Toward the Idols",
+          "bn": "মূর্তিগুলোর দিকে পা"
+        },
+        "p": [
+          {
+            "en": "The people have gone. The verse before this one shows their backs (37:90); this one shows what the man they left behind did next. Fa-ragha ila alihatihim, fa-qala a-la ta'kulun: then he turned to their gods and said, will you not eat? The verse is six Arabic words and holds two acts, a movement and a sentence. Each begins with fa, then, so nothing slows the scene: they leave, he turns, he speaks. His second question, about speech, is 37:92, and the blow comes in 37:93.",
+            "bn": "লোকেরা চলে গেছে। আগের আয়াতে দেখা যায় তাদের পিঠ (৩৭:৯০)। যাঁকে তারা পেছনে ফেলে গেল, তিনি এরপর কী করলেন, এ আয়াত তা দেখায়। ফারাগা ইলা আলিহাতিহিম, ফাকালা আলা তা'কুলূন: তারপর তিনি তাদের উপাস্যদের দিকে ঘুরলেন আর বললেন, আপনারা খান না কেন? আরবিতে ছয়টি শব্দ, কাজ দুটি: একটা চলা, একটা কথা। দুটিরই শুরুতে ফা, অর্থাৎ তারপর। তাই দৃশ্যটা কোথাও থামে না। তারা যায়, তিনি ঘোরেন, তিনি বলেন। কথা বলা নিয়ে তাঁর দ্বিতীয় প্রশ্ন ৩৭:৯২ আয়াতে, আর আঘাত আসে ৩৭:৯৩ আয়াতে।"
+          },
+          {
+            "en": "Notice the small pronoun in alihatihim, their gods. The title belongs to the people who used it, and the verse hands it back to them. Al-Muyassar, retelling the line, does not use the word gods at all: he turned to asnam qawmihi, the idols of his people. A few verses earlier Ibrahim (AS) had asked whether it was a falsehood they wanted, gods other than Allah (37:86). Now he questions the figures themselves.",
+            "bn": "আলিহাতিহিম শব্দের ছোট্ট সর্বনামটা খেয়াল করুন: তাদের উপাস্য। নামটা যারা দিয়েছিল, আয়াত সেটা তাদের হাতেই ফিরিয়ে দেয়। মুয়াসসার এ অংশ বোঝাতে গিয়ে উপাস্য শব্দটাই রাখে না। সেখানে আছে আসনামি কাওমিহি, নিজ জাতির মূর্তিগুলো। কয়েক আয়াত আগে ইবরাহীম (আঃ) জিজ্ঞেস করেছিলেন, তারা কি মিথ্যাই চায়, আল্লাহকে বাদ দিয়ে অন্য উপাস্য (৩৭:৮৬)? এবার প্রশ্নটা তিনি করছেন খোদ মূর্তিগুলোকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Glosses, One Movement",
+          "bn": "পাঁচ ব্যাখ্যা, একই চলা"
+        },
+        "p": [
+          {
+            "en": "What kind of going is ragha? Al-Qurtubi collects five short answers. As-Suddi said: he went to them. Abu Malik said: he came to them. Qatada said: he inclined towards them. Al-Kalbi said: he advanced on them. And under the words it was said comes a fifth, 'adala, he turned aside. Al-Qurtubi does not choose among them. He closes the list with a brief remark, wa-l-ma'na mutaqarib, the meaning is close, and moves on to the word itself.",
+            "bn": "রাগা কেমন যাওয়া? কুরতুবী পাঁচটি ছোট জবাব জড়ো করেন। সুদ্দী বলেছেন, তিনি ওদের কাছে গেলেন। আবু মালিক বলেছেন, তিনি ওদের কাছে এলেন। কাতাদা বলেছেন, তিনি ওদের দিকে ঝুঁকলেন। কালবী বলেছেন, তিনি ওদের দিকে এগিয়ে গেলেন। আর 'বলা হয়' দিয়ে আসে পঞ্চমটি, আদালা, তিনি মোড় নিলেন। কুরতুবী এর মধ্যে কোনোটা বেছে নেন না। ছোট্ট একটা মন্তব্যে তালিকা শেষ করেন, ওয়াল মা'না মুতাকারিব, অর্থ কাছাকাছি। তারপর যান মূল শব্দটির আলোচনায়।"
+          },
+          {
+            "en": "There he gives the verb its forms, ragha, yarughu, rawghan and rawaghanan, used when someone inclines, and then a picture: tariq ra'igh, a road that leans. The verb has a bend in it. That is why the word that returns most often in these commentaries is mala, he inclined. At-Tabari uses it, Qatada uses it, al-Muyassar opens with it, and al-Baghawi doubles it, mala ilayha maylatan.",
+            "bn": "সেখানে তিনি ক্রিয়াটির রূপগুলো দেন: রাগা, ইয়ারূগু, রাওগান, রাওয়াগানান। কেউ ঝুঁকলে বা বাঁক নিলে এ শব্দ চলে। তারপর একটা ছবি: তারীকুন রাইগ, বেঁকে যাওয়া পথ। শব্দটার ভেতরেই একটা বাঁক আছে। এ কারণেই এই তাফসীরগুলোতে যে শব্দ সবচেয়ে বেশি ফিরে আসে তা হলো মালা, তিনি ঝুঁকলেন। তাবারী এটি বলেন, কাতাদা বলেন, মুয়াসসার এটি দিয়েই শুরু করে, আর বাগাভী শব্দটাকে দুবার আনেন, মালা ইলাইহা মাইলাতান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning From, Turning To",
+          "bn": "কোথা থেকে, কোন দিকে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari asks where that bend began. His first gloss is the common one: he inclined to their gods after they had gone out from him and turned their backs. Then he adds a view of his own and marks it as his own, wa-ara, and I think. The root of the word, he says, is the Arab saying ragha fulan 'an fulan, so-and-so veered away from so-and-so. On that reading the verse means that he veered away from his people, and from going out with them, to their gods.",
+            "bn": "সেই বাঁকের শুরু কোথায়, প্রশ্নটা তোলেন তাবারী। তাঁর প্রথম ব্যাখ্যা প্রচলিতটাই: লোকেরা তাঁকে ছেড়ে পিঠ ফিরিয়ে চলে যাওয়ার পর তিনি তাদের উপাস্যদের দিকে ঝুঁকলেন। এরপর তিনি নিজের একটি মত যোগ করেন, আর সেটা যে তাঁর নিজের তা বলেও দেন: ওয়া আরা, আমার মনে হয়। তাঁর মতে শব্দটির মূল আরবদের এই কথায়: রাগা ফুলানুন আন ফুলান, অমুক অমুকের কাছ থেকে সরে গেল। সে হিসেবে আয়াতের অর্থ দাঁড়ায়, তিনি নিজ জাতি থেকে, তাদের সঙ্গে বেরোনো থেকে সরে তাদের উপাস্যদের দিকে গেলেন।"
+          },
+          {
+            "en": "He supports this with a line of verse he ascribes to 'Adi ibn Zayd, in which ar-rawagh is of no use, and explains the word there as al-hiyad, veering off. As for the people of interpretation, he writes, they explained it as he inclined, and he cites Qatada and as-Suddi through his chains. Qatada's report has both words, he inclined and dhahaba, he went; as-Suddi's has only the second.",
+            "bn": "এর পক্ষে তিনি আদী ইবন যায়দের নামে একটি কবিতার চরণ আনেন, যেখানে বলা হয়েছে রাওয়াগ কোনো কাজে আসে না। সেখানে শব্দটির অর্থ তিনি করেন আল হিয়াদ, পাশ কাটিয়ে সরে যাওয়া। তারপর তিনি লেখেন, তাফসীরের আলেমরা এর অর্থ করেছেন 'তিনি ঝুঁকলেন'। নিজের সনদে তিনি কাতাদা ও সুদ্দীর কথা আনেন। কাতাদার বর্ণনায় দুটি শব্দই আছে, 'তিনি ঝুঁকলেন' আর যাহাবা, 'তিনি গেলেন'। সুদ্দীর বর্ণনায় আছে শুধু দ্বিতীয়টি।"
+          },
+          {
+            "en": "Both explanations bring him to the same place. But at-Tabari's lets the verse be heard as an answer to the one before it. In 37:90 the people turn away from Ibrahim (AS). Here, on his reading, Ibrahim (AS) turns away from them and their outing. Two departures cross: a town walks towards its feast, and one man walks towards what the town has left unattended. The pairing is only this page's observation from the two verses side by side; at-Tabari himself speaks of the verb and does not draw it.",
+            "bn": "দুই ব্যাখ্যাই তাঁকে একই জায়গায় পৌঁছে দেয়। তবে তাবারীর ব্যাখ্যায় আয়াতটিকে আগের আয়াতের জবাব হিসেবেও শোনা যায়। ৩৭:৯০ আয়াতে লোকেরা ইবরাহীম (আঃ)-এর কাছ থেকে মুখ ফিরিয়ে নেয়। এখানে, তাবারীর ব্যাখ্যায়, ইবরাহীম (আঃ) মুখ ফেরান তাদের থেকে আর তাদের উৎসবযাত্রা থেকে। দুটি প্রস্থান পাশ কাটিয়ে যায়। গোটা জনপদ চলেছে উৎসবের দিকে, আর একজন চলেছেন সেদিকে, যা তারা অরক্ষিত ফেলে গেছে। এই মিলটা কেবল দুই আয়াত পাশাপাশি রেখে এ লেখার নিজের পর্যবেক্ষণ। তাবারী নিজে বলেন ক্রিয়াটির কথা, মিলটা তিনি টানেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did He Go Unseen?",
+          "bn": "তিনি কি আড়ালে গিয়েছিলেন?"
+        },
+        "p": [
+          {
+            "en": "Does the verb also say that he went in secret? Several commentators hear that in it. Al-Baghawi says he inclined to them fi khufya, in secrecy, and holds that the word needs it; the reflection on 37:92 gives his rule. Ibn Kathir has him go after they had left, fi sur'a wa-khtifa', with speed and concealment. As-Sa'di writes that he hurried to them 'ala wajh al-khufya wa-l-murawagha, in a hidden, sidelong way. Al-Muyassar keeps only the speed, musri'an, hastening, and says nothing of hiding.",
+            "bn": "ক্রিয়াটি কি এ-ও বলে যে তিনি গোপনে গিয়েছিলেন? কয়েকজন তাফসীরকার শব্দটিতে তা শুনতে পান। বাগাভী বলেন, তিনি ওদের দিকে ঝুঁকেছিলেন ফী খুফইয়াহ, গোপনে। তাঁর মতে শব্দটির জন্য গোপনীয়তা দরকার; সে নিয়মটা ৩৭:৯২ আয়াতের আলোচনায় আছে। ইবন কাসীর বলেন, লোকেরা বেরিয়ে যাওয়ার পর তিনি গেলেন ফী সুরআতিন ওয়াখতিফা, দ্রুত আর আড়ালে। সা'দী লেখেন, তিনি দ্রুত ওদের কাছে গেলেন আলা ওয়াজহিল খুফইয়াতি ওয়াল মুরাওয়াগাহ, লুকিয়ে, পাশ কাটিয়ে। মুয়াসসার রাখে শুধু গতিটুকু, মুসরিআন, দ্রুত। লুকানোর কথা সেখানে নেই।"
+          },
+          {
+            "en": "At-Tabari records the rule under another verse. On the same verb in 51:26 he reports that al-Farra' used to say it is not spoken until the one who moves is hiding his going or his coming; if a man returning concealed his return, ragha would suit him well. Yet at-Tabari's own gloss there is that he turned aside to his household and went back, and here, on 37:91, he mentions no secrecy at all. Neither do the words he transmits from Qatada and as-Suddi.",
+            "bn": "এই নিয়ম তাবারীও উল্লেখ করেন, তবে অন্য আয়াতে। ৫১:২৬ আয়াতে একই ক্রিয়ার আলোচনায় তিনি জানান, ফাররা বলতেন, যে যাচ্ছে সে নিজের যাওয়া বা আসা লুকিয়ে না রাখলে এ শব্দ বলা হয় না। কেউ ফেরার সময় ফেরাটা গোপন রাখলে তার বেলায় রাগা মানিয়ে যায়। অথচ সেখানে তাবারীর নিজের ব্যাখ্যা হলো, তিনি মোড় নিয়ে পরিবারের কাছে ফিরে গেলেন। আর এখানে, ৩৭:৯১ আয়াতে, তিনি গোপনীয়তার কথা একেবারেই বলেন না। কাতাদা ও সুদ্দী থেকে তিনি যা বর্ণনা করেন, তাতেও এর উল্লেখ নেই।"
+          },
+          {
+            "en": "So the difference stands. Some say simply that he turned and went; others, that he went unseen. The commentaries read here do not argue it out, and none of them says from whom his going was hidden once the town had emptied. As-Sa'di does name the moment. On 37:90 he writes, fa-lamma wajada l-fursa, so when he found the opportunity, and his next words are these, that he hurried to them.",
+            "bn": "মতভেদটা তাই থেকেই যায়। কারও মতে তিনি শুধু মোড় নিয়ে গেলেন, কারও মতে গেলেন সবার চোখের আড়ালে। এখানে পড়া তাফসীরগুলো এ নিয়ে তর্কে যায় না। জনপদ ফাঁকা হওয়ার পর তাঁর যাওয়াটা কার চোখের আড়ালে ছিল, তা-ও কেউ বলেন না। তবে সা'দী মুহূর্তটা ধরিয়ে দেন। ৩৭:৯০ আয়াতে তিনি লেখেন, ফালাম্মা ওয়াজাদাল ফুরসাহ, তাই যখন তিনি সুযোগ পেলেন। আর তার ঠিক পরেই আসে এই কথা, তিনি দ্রুত ওদের কাছে গেলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Used Only of Ibrahim",
+          "bn": "যে ক্রিয়া শুধু ইবরাহীমের"
+        },
+        "p": [
+          {
+            "en": "The root of ragha appears three times in the Qur'an, and each time the one who moves is Ibrahim (AS). It is here; it is in 37:93, fa-ragha 'alayhim, then he turned upon them, striking; and it is in 51:26, fa-ragha ila ahlihi, then he turned to his household and came with a fat calf. Between this verse and 37:93 only the preposition changes, from ila, to, to 'ala, upon. He first goes to the idols and speaks. The question comes before the blow, and the four words of 37:92 stand between them.",
+            "bn": "রাগা-র মূল ধাতু কুরআনে এসেছে তিনবার, আর তিনবারই যিনি যাচ্ছেন তিনি ইবরাহীম (আঃ)। একবার এখানে। একবার ৩৭:৯৩ আয়াতে, ফারাগা আলাইহিম, তারপর তিনি ঘুরে ওদের উপর আঘাত হানলেন। আরেকবার ৫১:২৬ আয়াতে, ফারাগা ইলা আহলিহি, তারপর তিনি পরিবারের কাছে গেলেন আর নিয়ে এলেন একটা মোটাতাজা বাছুর। এ আয়াত আর ৩৭:৯৩-এর মধ্যে বদলায় শুধু অব্যয়টা: ইলা, দিকে, হয়ে যায় আলা, উপরে। প্রথমে তিনি মূর্তিদের কাছে যান, কথা বলেন। আঘাতের আগে আসে প্রশ্ন, আর মাঝখানে থাকে ৩৭:৯২ আয়াতের চারটি শব্দ।"
+          },
+          {
+            "en": "The third place is a home. Ibn Kathir explains the verb there almost as he does here: insalla khufyatan fi sur'a, he slipped away secretly and in haste. Al-Qurtubi relays the reason under it is said: Ibrahim (AS) went to his house like one hiding from his guests, so that they would not notice the food he meant to prepare for them. One quiet turn served living guests. The other brought him before figures that could not notice anything.",
+            "bn": "তৃতীয় জায়গাটা একটা বাড়ি। সেখানে ইবন কাসীর ক্রিয়াটির যে অর্থ করেন, তা এখানকার অর্থের প্রায় হুবহু: ইনসাল্লা খুফইয়াতান ফী সুরআহ, তিনি চুপিসারে দ্রুত সরে গেলেন। কুরতুবী 'বলা হয়' দিয়ে কারণটা জানান। ইবরাহীম (আঃ) ঘরে গিয়েছিলেন মেহমানদের কাছ থেকে নিজেকে আড়াল করার মতো করে, যাতে তাদের জন্য কী খাবার বানাতে চান তারা তা টের না পায়। এক নীরব মোড় ছিল জীবন্ত মেহমানের সেবায়। আরেক মোড় তাঁকে এনে দাঁড় করাল এমন কিছুর সামনে, যারা কিছুই টের পায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Question, Two Tables",
+          "bn": "এক প্রশ্ন, দুই আসর"
+        },
+        "p": [
+          {
+            "en": "The likeness goes further than the verb, and the comparison drawn here is this page's own. In 51:27 he sets the calf near his guests and says a-la ta'kulun, will you not eat? Those are the same words he says here, and these two verses are the only places in the Qur'an where the phrase stands. At-Tabari fills the silence before it in much the same way in both. There, he brought the food near and they held back from eating it, so he spoke; here, he brought the food near to the idols and did not see them eat, so he spoke.",
+            "bn": "মিলটা শুধু ক্রিয়ায় থামে না। এখানকার তুলনাটা এ লেখার নিজের। ৫১:২৭ আয়াতে তিনি বাছুরটা মেহমানদের কাছে এগিয়ে দেন আর বলেন, আলা তা'কুলূন, আপনারা খান না কেন? এখানেও তাঁর মুখে ঠিক এই শব্দগুলোই। গোটা কুরআনে কথাটা আছে কেবল এই দুই আয়াতে। কথাটার আগের নীরবতা তাবারী দুই জায়গায় প্রায় একইভাবে ভরে দেন। সেখানে তিনি খাবার এগিয়ে দিলেন, তারা খাওয়া থেকে বিরত রইল, তাই তিনি বললেন। এখানে তিনি মূর্তিদের কাছে খাবার এগিয়ে দিলেন, দেখলেন ওরা খায় না, তাই বললেন।"
+          },
+          {
+            "en": "That Ibrahim (AS) himself brought the food is at-Tabari's reading here; others say the people or the custodians had set it out, and the reflection on 37:92 lays those accounts side by side. What separates the two tables is the voice. With the guests Ibn Kathir hears talattuf, gentleness, a fine way of offering. Before the idols al-Baghawi hears istihza', mockery, and as-Sa'di has him speak mutahakkiman, in derision. The same words are a courtesy to one who can accept them and a disproof of the godhood of one who cannot.",
+            "bn": "ইবরাহীম (আঃ) নিজেই খাবার এগিয়ে দিয়েছিলেন, এখানে এটি তাবারীর ব্যাখ্যা। অন্যরা বলেন, লোকেরা বা সেবায়েতরা তা সাজিয়ে রেখেছিল। ৩৭:৯২ আয়াতের আলোচনায় এসব মত পাশাপাশি আছে। দুই আসরকে আলাদা করে কথার সুর। মেহমানদের বেলায় ইবন কাসীর শোনেন তালাত্তুফ, কোমলতা, আপ্যায়নের সুন্দর ভঙ্গি। মূর্তির সামনে বাগাভী শোনেন ইসতিহযা, বিদ্রূপ। সা'দীর কথায় তিনি বলেছিলেন মুতাহাক্কিমান, উপহাস করে। যে গ্রহণ করতে পারে তার কাছে কথাটা আদব। যে পারে না, তার বেলায় একই কথা তার উপাস্য হওয়ার দাবিকে মিথ্যা প্রমাণ করে।"
+          },
+          {
+            "en": "Neither meal is eaten, and what happens next could hardly be more different. When the guests did not eat, Ibrahim (AS) felt a fear of them, and they answered him at once: do not fear, and they gave him good news of a son (51:28). When the idols did not eat, he put a second question to them, and still nothing came back. The comparison rests on the wording of the two passages; none of the commentaries read here draws it. But the Qur'an has put one man's question in both rooms, and only one room replies.",
+            "bn": "কোনো আসরেই খাবার মুখে ওঠে না, কিন্তু এরপর যা ঘটে তাতে আকাশপাতাল তফাত। মেহমানেরা না খেলে ইবরাহীম (আঃ) তাদের ব্যাপারে ভয় অনুভব করেন, আর তারা সঙ্গে সঙ্গেই বলে, ভয় করবেন না। তারপর দেয় এক পুত্রের সুসংবাদ (৫১:২৮)। মূর্তিরা না খেলে তিনি ওদের দ্বিতীয় একটি প্রশ্ন করেন, তবু কোনো সাড়া আসে না। তুলনাটার ভিত্তি দুই জায়গার শব্দ। এখানে পড়া কোনো তাফসীর তুলনাটা করে না। তবে কুরআন একই মানুষের একই প্রশ্ন দুই ঘরে রেখেছে, আর জবাব আসে কেবল একটি ঘর থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Feeds Him",
+          "bn": "যিনি তাঁকে খাওয়ান"
+        },
+        "p": [
+          {
+            "en": "Why begin with eating? In another surah Ibrahim (AS) describes his own Lord to his people in just these terms: wa-lladhi huwa yut'imuni wa-yasqin, and He who feeds me and gives me drink (26:79). At-Tabari explains: who nourishes me with food and drink and grants me my provisions. Al-Qurtubi pauses over the added huwa, He, and says it is there to point out that no one else feeds or gives drink. The man who says this of his Lord stands here before gods whose food has to be carried to them.",
+            "bn": "শুরুটা খাওয়ার কথা দিয়ে কেন? অন্য এক সূরায় ইবরাহীম (আঃ) নিজ জাতির কাছে তাঁর রবের পরিচয় দেন ঠিক এভাবেই: ওয়াল্লাযী হুয়া ইউতইমুনী ওয়া ইয়াসকীন, যিনি আমাকে খাওয়ান ও পান করান (২৬:৭৯)। তাবারী ব্যাখ্যা করেন, যিনি খাবার ও পানীয় দিয়ে আমাকে পুষ্ট করেন, আমাকে রিযিক দেন। বাড়তি হুয়া, তিনিই, শব্দটির সামনে কুরতুবী একটু থামেন। তাঁর মতে এটি জানিয়ে দেয়, তিনি ছাড়া আর কেউ খাওয়ায় না, পান করায় না। নিজের রব সম্পর্কে যিনি এ কথা বলেন, তিনি এখানে এমন উপাস্যদের সামনে, যাদের খাবার অন্যকে বয়ে এনে দিতে হয়।"
+          },
+          {
+            "en": "In that hall the giving ran the wrong way. Ibn Kathir says the people had laid the food before the idols as an offering, for a blessing to come upon it, and the account he quotes from as-Suddi has them planning to eat it themselves when they came home. If so, their own plan already answered the question. They expected to find the plates as full as they had left them. Will you not eat only says aloud what their arrangements had quietly taken for granted: nobody was counting on the gods to be hungry.",
+            "bn": "সেই ঘরে দেওয়া-নেওয়াটা চলছিল উল্টো পথে। ইবন কাসীর বলেন, লোকেরা মূর্তির সামনে খাবার রেখেছিল নজরানা হিসেবে, যাতে তাতে বরকত আসে। আর সুদ্দী থেকে তিনি যে বর্ণনা আনেন, তাতে তারা ঠিক করে রেখেছিল ফিরে এসে নিজেরাই তা খাবে। তা-ই যদি হয়, তবে প্রশ্নের জবাব তাদের পরিকল্পনাতেই ছিল। থালা যেমন ভরা রেখে গেছে, তেমনই ভরা পাবে বলে তারা ধরে নিয়েছিল। আপনারা খান না কেন, এ প্রশ্ন সেই না-বলা কথাটাই মুখে আনে: উপাস্যদের খিদে পাবে, এমন হিসাব কেউই করেনি।"
+          },
+          {
+            "en": "One caution belongs here. Not eating is no fault in itself, for the Qur'an says of Allah, wa-huwa yut'imu wa-la yut'am, He feeds and is not fed (6:14). Ibn Kathir explains it as His providing for His creation without any need of them, and as-Sa'di says the same, then asks how it could be fitting to take as protector any but the Creator, the Provider, the One free of need. Allah is not fed because He needs nothing. The idols do not eat because they can do nothing, and they feed no one.",
+            "bn": "এখানে একটা কথা মনে রাখা দরকার। না খাওয়াটা নিজে কোনো ত্রুটি নয়। আল্লাহ সম্পর্কে কুরআন বলে, ওয়া হুয়া ইউতইমু ওয়ালা ইউতআম, তিনি খাওয়ান, তাঁকে খাওয়ানো হয় না (৬:১৪)। ইবন কাসীর এর অর্থ করেন, সৃষ্টির প্রতি কোনো প্রয়োজন ছাড়াই তিনি তাদের রিযিক দেন। সা'দীও তা-ই বলেন, তারপর প্রশ্ন করেন, যিনি স্রষ্টা, রিযিকদাতা, অভাবমুক্ত, তাঁকে ছাড়া আর কাউকে অভিভাবক মানা কীভাবে সাজে? আল্লাহকে খাওয়ানো হয় না, কারণ তাঁর কিছুরই প্রয়োজন নেই। মূর্তিরা খায় না, কারণ ওদের কিছুই করার সাধ্য নেই, আর ওরা কাউকে খাওয়ায়ও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Addressed to Figures, Not Worshippers",
+          "bn": "কথাটা মূর্তিকে, মানুষকে নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse, and none reports an occasion for its revelation. Its limits need stating plainly. The verse describes what a prophet did in the temple of one ancient people. It licenses nothing against any living person or community, and it gives no one leave to enter, mock or harm another people's place of worship. The derision here was spoken to carved figures while the worshippers were away. When they came back, he reasoned with them (37:95).",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয় না, নাযিল হওয়ার কোনো বিশেষ উপলক্ষও জানায় না। এর সীমাটা সোজাসুজি বলা দরকার। এক প্রাচীন জাতির মন্দিরে একজন নবী কী করেছিলেন, আয়াতটি তার বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। অন্যদের উপাসনালয়ে ঢোকা, তা নিয়ে ঠাট্টা করা বা তার ক্ষতি করার ছাড়পত্রও কাউকে দেয় না। উপহাসটা ছিল খোদাই করা মূর্তির প্রতি, পূজারিরা তখন দূরে। তারা ফিরে এলে তিনি তাদের সঙ্গে যুক্তি দিয়ে কথা বলেন (৩৭:৯৫)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Crowd Has Gone",
+          "bn": "ভিড় সরে যাওয়ার পর"
+        },
+        "p": [
+          {
+            "en": "The verb leaves the reader with a question about direction. Every person bends towards something once the crowd has gone and the hours are their own. At-Tabari's reading adds that a turn has two ends: to reach the task in front of him, Ibrahim (AS) first let an outing go by. Often that is the harder half. A prayer, an apology, an hour with the Qur'an may be waiting only for us to stay behind from something that everyone else is attending.",
+            "bn": "ক্রিয়াটি পাঠকের কাছে দিক নিয়ে একটা প্রশ্ন রেখে যায়। ভিড় সরে গেলে, সময়টা নিজের হাতে এলে প্রতিটি মানুষই কোনো না কোনো দিকে ঝোঁকে। তাবারীর ব্যাখ্যা মনে করিয়ে দেয়, প্রতিটি মোড়ের দুটি প্রান্ত থাকে। সামনের কাজে পৌঁছাতে ইবরাহীম (আঃ) আগে একটা উৎসবযাত্রা ছেড়ে দিয়েছিলেন। অনেক সময় এই অংশটাই বেশি কঠিন। একটা নামাজ, একটা ক্ষমা চাওয়া, কুরআনের সঙ্গে একটা ঘণ্টা হয়তো শুধু এটুকুর অপেক্ষায় আছে যে, সবাই যেখানে যাচ্ছে আমরা সেখানে না গিয়ে থেকে যাব।"
+          },
+          {
+            "en": "And the question he asked can be carried home. Most of us lay no food before statues, yet we can spend years supplying something with time, money and worry in the hope that it will bless what we give. It is fair to stand before it and ask what it has ever done with all that. Then sit down to an ordinary meal and remember the other sentence, He who feeds me and gives me drink. One of these two deserves our service, and it is the One who has been feeding us all along.",
+            "bn": "তাঁর করা প্রশ্নটা ঘরেও নিয়ে যাওয়া যায়। আমাদের বেশির ভাগ মানুষ মূর্তির সামনে খাবার রাখি না। তবু বছরের পর বছর আমরা কোনো কিছুর পেছনে সময়, টাকা আর দুশ্চিন্তা ঢালতে পারি এই আশায় যে সে তাতে বরকত দেবে। তার সামনে দাঁড়িয়ে জিজ্ঞেস করা যায়, এত কিছু নিয়ে সে করেছে কী? তারপর সাধারণ এক বেলার খাবারে বসে মনে করুন অন্য বাক্যটা: যিনি আমাকে খাওয়ান ও পান করান। এ দুইয়ের মধ্যে আমাদের ইবাদতের হকদার একজনই, তিনি, যিনি এতদিন ধরে আমাদের খাইয়ে আসছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "37:92": {
     "sections": [
       {
