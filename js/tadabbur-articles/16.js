@@ -9485,7 +9485,7 @@ Object.assign(TADABBUR_ARTICLES, {
           },
           {
             "en": "\"While Gabriel was sitting with the Apostle (ﷺ) he heard a creaking sound above him. He lifted his head and said: This is a gate opened in heaven today which had never been opened before. Then when an angel descended through it, he said: This is an angel who came down to the earth who had never come down before. He greeted and said: Rejoice in two lights given to you which have not been given to any prophet before you: Fatihat al-Kitab and the concluding verses of Surah al-Baqara. You will never recite a letter from them for which you will not be given (a reward).\"",
-            "bn": "জিবরীল (আঃ) নবী ﷺ-এর কাছে বসে ছিলেন। এমন সময় উপর থেকে একটা শব্দ শুনলেন। মাথা তুলে বললেন: আসমানের এই দরজা আজ খোলা হলো, আজকের আগে কখনো খোলা হয়নি। সেখান দিয়ে একজন ফেরেশতা নামলেন। জিবরীল বললেন: এই ফেরেশতা আজ প্রথম পৃথিবীতে নামলেন, এর আগে কখনো নামেননি। ফেরেশতা সালাম দিয়ে বললেন: দুটি নূরের সুসংবাদ নিন, যা আপনার আগে কোনো নবীকে দেওয়া হয়নি: ফাতিহাতুল কিতাব আর সূরা বাকারার শেষ আয়াতগুলো। এর যে হরফই আপনি পড়বেন, তার প্রতিদান আপনাকে দেওয়া হবে।"
+            "bn": "\"জিবরীল (আঃ) নবী ﷺ-এর কাছে বসে ছিলেন। এমন সময় উপর থেকে একটা শব্দ শুনলেন। মাথা তুলে বললেন: আসমানের এই দরজা আজ খোলা হলো, আজকের আগে কখনো খোলা হয়নি। সেখান দিয়ে একজন ফেরেশতা নামলেন। জিবরীল বললেন: এই ফেরেশতা আজ প্রথম পৃথিবীতে নামলেন, এর আগে কখনো নামেননি। ফেরেশতা সালাম দিয়ে বললেন: দুটি নূরের সুসংবাদ নিন, যা আপনার আগে কোনো নবীকে দেওয়া হয়নি: ফাতিহাতুল কিতাব আর সূরা বাকারার শেষ আয়াতগুলো। এর যে হরফই আপনি পড়বেন, (তার প্রতিদান) আপনাকে দেওয়া হবে।\" (আমাদের অনুবাদ)"
           }
         ]
       },
