@@ -6983,6 +6983,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:79": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Dislike and the Whisper",
+          "bn": "অপছন্দ আর কানাকানির মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Am abramu amran fa-inna mubrimun: or have they settled some affair? Then We too are settling. The verse is five Arabic words long, and it stands between neighbours that have their own reflections. 43:78 says that the truth was brought and most of them disliked it. 43:80 asks whether they suppose that their secrets go unheard. Before it stands a dislike, after it the private talk of people who feel safe. This verse asks about the decision in the middle: what did the dislike harden into?",
+            "bn": "আম আবরামূ আমরান ফা-ইন্না মুবরিমূন: নাকি তারা কোনো বিষয় পাকা করে ফেলেছে? তাহলে আমিও পাকা করছি। আরবিতে আয়াতটি মাত্র পাঁচ শব্দের। এর আগের ও পরের আয়াত নিয়ে আলাদা আলোচনা আছে। ৪৩:৭৮ বলছে, সত্য আনা হয়েছিল, কিন্তু তাদের বেশির ভাগ তা অপছন্দ করেছে। ৪৩:৮০ জিজ্ঞেস করছে, তারা কি ভাবে তাদের গোপন কথা কেউ শোনে না? এক পাশে অপছন্দ, অন্য পাশে নিজেদের নিরাপদ ভাবা মানুষের কানাকানি। মাঝখানে দাঁড়িয়ে এ আয়াত জানতে চায় সিদ্ধান্তের কথা: সেই অপছন্দ জমাট বেঁধে শেষে কী হলো?"
+          },
+          {
+            "en": "The two halves of the sentence are not built alike. Their half has a verb and an object: they settled an affair. The reply, fa-inna mubrimun, takes up the same root and stops there. It says that We are settling and does not say what. Much of what the commentators write goes into those two gaps: what the affair was, and what is being settled in return. The root itself, b-r-m, appears in the Qur'an only in this verse, once for them and once for the One who answers them.",
+            "bn": "বাক্যের দুই অংশ একই ছাঁচে গড়া নয়। তাদের অংশে ক্রিয়া আছে, কর্মও আছে: তারা একটা বিষয় পাকা করেছে। জবাবের অংশ ফা-ইন্না মুবরিমূন একই ধাতু তুলে নিয়ে সেখানেই থেমে যায়। বলে, আমিও পাকা করছি, কিন্তু কী পাকা করছেন তা বলে না। তাফসীরকারদের অনেক কথাই এই দুই ফাঁকা জায়গা নিয়ে: তাদের বিষয়টা কী ছিল, আর জবাবে কী পাকা করা হচ্ছে। ব-র-ম ধাতুটি গোটা কুরআনে শুধু এ আয়াতেই এসেছে, দুই অংশে একবার করে। একবার তাদের জন্য, আরেকবার যিনি জবাব দিচ্ছেন তাঁর জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Am Is Joined To",
+          "bn": "'আম' শব্দটি কোথায় গিয়ে জোড়ে"
+        },
+        "p": [
+          {
+            "en": "The first word, am, usually translated or, is explained by al-Qurtubi in three ways. First he says that it carries the sense of bal, rather. On this reading the verse is not offering a second option beside something already said. The speech moves on to a new question: rather, have they settled an affair? Al-Muyassar opens his paraphrase in the same way, with bal, and keeps the question after it: have these associators made firm an affair by which they plot against the truth We brought them?",
+            "bn": "প্রথম শব্দ আম, সাধারণত যার অনুবাদ হয় 'নাকি'। কুরতুবী এর তিনটি ব্যাখ্যা আনেন। প্রথমে বলেন, এখানে আম এসেছে 'বাল' অর্থে, মানে 'বরং'। তাহলে আয়াতটি আগের কোনো কথার পাশে দ্বিতীয় বিকল্প রাখছে না। কথা এগিয়ে যাচ্ছে নতুন এক প্রশ্নে: বরং তারা কি কোনো বিষয় পাকা করে ফেলেছে? মুয়াসসারও 'বাল' দিয়েই শুরু করে, তারপর প্রশ্নটা ধরে রাখে: এই মুশরিকরা কি এমন কোনো বিষয় মজবুত করেছে, যা দিয়ে আমার আনা সত্যের বিরুদ্ধে চক্রান্ত করবে?"
+          },
+          {
+            "en": "The second explanation, which he introduces with it is said, reaches a long way back. On it the verse is joined to the words of 43:45: have We made, besides the Most Merciful, deities to be worshipped? More than thirty verses lie between the two. Al-Qurtubi reports the link and does not unfold it. Set side by side, in our own reading, the questions do speak to each other: the first asks whether Allah ever appointed such gods, the second whether these people have fixed on something by themselves.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটি তিনি আনেন 'বলা হয়েছে' বলে, আর সেটি অনেক পেছনে গিয়ে জোড়ে। এ মতে আয়াতটি ৪৩:৪৫ আয়াতের কথার সঙ্গে যুক্ত: দয়াময় ছাড়া আমি কি এমন উপাস্য ঠিক করেছি, যাদের ইবাদত করা হবে? মাঝখানে ত্রিশটিরও বেশি আয়াত। কুরতুবী সংযোগটা জানিয়ে দেন, খুলে বলেন না। তবে পাশাপাশি রাখলে দুই প্রশ্ন একে অন্যের সঙ্গে কথা বলে। এটুকু আমাদের নিজেদের পাঠ: প্রথমটি জানতে চায়, আল্লাহ কি কখনো এমন উপাস্য ঠিক করেছেন? দ্বিতীয়টি জানতে চায়, এরা কি নিজেরাই কিছু একটা ঠিক করে নিয়েছে?"
+          },
+          {
+            "en": "The third, also given with it is said, supplies words the verse leaves unspoken. We brought you the truth and you did not listen; or did they listen and then turn away, because within themselves they had settled an affair by which they felt safe from punishment? Here the settling is inward. It needs no meeting, only a mind made up beforehand. Al-Qurtubi argues for none of the three, though only the first is stated without it is said.",
+            "bn": "তৃতীয় ব্যাখ্যাটিও আসে 'বলা হয়েছে' বলে। আয়াত যে কথা মুখে বলেনি, এটি তা জুড়ে দেয়: আমি তোমাদের কাছে সত্য এনেছি, তোমরা শোনোনি। নাকি তারা শুনেছে, তারপর মুখ ফিরিয়েছে, কারণ মনে মনে তারা এমন এক বিষয় পাকা করে রেখেছিল যার ভরসায় নিজেদের শাস্তি থেকে নিরাপদ ভাবত? এখানে পাকা করার কাজটা ভেতরের। এর জন্য কোনো বৈঠক লাগে না, আগে থেকে ঠিক করে রাখা একটা মনই যথেষ্ট। কুরতুবী তিনটির কোনোটির পক্ষে যুক্তি দেন না, তবে শুধু প্রথমটিই 'বলা হয়েছে' ছাড়া সরাসরি বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Second Twist of a Rope",
+          "bn": "দড়ির দ্বিতীয় পাক"
+        },
+        "p": [
+          {
+            "en": "Abramu comes from ibram, and al-Qurtubi explains it with one word: ihkam, making a thing firm. Then he goes to the rope-maker. Abrama is said of the man twisting a rope when he makes the twist tight, and this, he says, is the second twist; the first is called sahil. He supports the pair with a fragment of poetry, min sahilin wa mubrami: of the once-twisted and the tightly twisted (our translation). The two words name two stages of the same rope, and the verse takes its verb from the later one.",
+            "bn": "আবরামূ এসেছে ইবরাম থেকে। কুরতুবী এক শব্দে এর অর্থ দেন: ইহকাম, মানে কোনো কিছু মজবুত করা। তারপর তিনি চলে যান দড়ির কারিগরের কাছে। দড়ি পাকাতে গিয়ে কারিগর যখন পাকটা শক্ত করে, তখন বলা হয় আবরামা। তাঁর কথায় এটাই দ্বিতীয় পাক, আর প্রথম পাকের নাম সাহীল। জোড়াটির পক্ষে তিনি কবিতার একটি টুকরো আনেন, মিন সাহীলিন ওয়া মুবরামি: একবার পাকানো আর শক্ত করে পাকানো দড়ির (আমাদের অনুবাদ)। দুটি শব্দ একই দড়ির দুই ধাপের নাম, আর আয়াতের ক্রিয়াটি এসেছে পরের ধাপ থেকে।"
+          },
+          {
+            "en": "The picture suits the question. A strand twisted once can still slip; twisted again, hard, it is meant to bear weight. So the verse does not ask whether they had a passing thought or voiced a wish. It asks whether they went back over the thing and pulled it tight. That use of the image is ours, drawn from al-Qurtubi's definition. The rope explains the word as people use it, and it is no description of Allah. When the same root is said of Him, the commentators explain it by what He brings about.",
+            "bn": "ছবিটা প্রশ্নের সঙ্গে মানিয়ে যায়। একবার পাকানো সুতো তবু ফসকে যেতে পারে। আবার কষে পাক দিলে তা ভার বইবার জন্য তৈরি হয়। তাই আয়াত জানতে চাইছে না, তাদের মনে কোনো ভাবনা এসেছিল কি না, বা তারা মুখে কোনো ইচ্ছা জানিয়েছিল কি না। জানতে চাইছে, তারা কি বিষয়টায় ফিরে এসে সেটাকে কষে বেঁধেছে? ছবিটার এই প্রয়োগ আমাদের, কুরতুবীর সংজ্ঞা থেকে নেওয়া। দড়ি দিয়ে বোঝানো হয় মানুষের ভাষায় শব্দটির মানে, আল্লাহর বর্ণনা এটি নয়। একই ধাতু যখন তাঁর বেলায় আসে, তাফসীরকারেরা তা বোঝান তিনি যা ঘটান তা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Firm, Agreed, or Decided",
+          "bn": "মজবুত করা, একমত হওয়া, নাকি ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "On the verb itself the reported glosses differ a little. Ibn Zayd, in at-Tabari, says: or have they made an affair firm? Then We are making Our affair firm. At-Tabari's own wording takes the same path, and so does al-Baghawi's. Qatada, in at-Tabari, chooses another verb, ajma'u: or have they resolved together on an affair? Then We are resolved. Mujahid's report there opens with the same word, mujmi'un. Al-Kalbi, in al-Qurtubi, goes to deciding: or have they decided an affair? Then We are deciding punishment for them.",
+            "bn": "ক্রিয়াটির যেসব অর্থ বর্ণিত হয়েছে, সেগুলোর মধ্যে সামান্য ফারাক আছে। তাবারীতে ইবন যায়দ বলেন: নাকি তারা কোনো বিষয় মজবুত করেছে? তাহলে আমিও আমার বিষয় মজবুত করছি। তাবারীর নিজের ভাষাও এই পথেই চলে, বাগাভীরও তা-ই। তাবারীতে কাতাদা বেছে নেন অন্য ক্রিয়া, আজমাঊ: নাকি তারা কোনো বিষয়ে একজোট হয়ে সংকল্প করেছে? তাহলে আমিও সংকল্প করছি। সেখানে মুজাহিদের বর্ণনাও শুরু হয় একই শব্দে, মুজমিঊন। কুরতুবীতে কালবী যান ফয়সালার দিকে: নাকি তারা কোনো বিষয়ের ফয়সালা করেছে? তাহলে আমিও তাদের উপর শাস্তির ফয়সালা করছি।"
+          },
+          {
+            "en": "The three glosses lie close together, and none of the commentators sets them up as rivals. Each one catches a side of a plan becoming fixed: people agree on it, they decide it, they make it hard to undo. None of them describes a careless remark or a moment of anger. The word points to something finished, at least in the eyes of those who finished it, and the reply that follows shows that it was not finished at all.",
+            "bn": "তিনটি ব্যাখ্যা একে অন্যের খুব কাছাকাছি, কোনো তাফসীরকার এগুলোকে পরস্পরের প্রতিপক্ষ বানাননি। একটা পরিকল্পনা যেভাবে পাকা হয়, প্রতিটি তার একেকটা দিক ধরে: লোকে তাতে একমত হয়, ফয়সালা করে, তারপর এমন শক্ত করে যে খোলা কঠিন। কোনোটিতেই অসাবধানে বলা কথা বা রাগের মুহূর্তের কথা নেই। শব্দটি বোঝায় এমন কিছু যা শেষ হয়ে গেছে, অন্তত যারা শেষ করেছে তাদের চোখে। আর পরের জবাবটুকু দেখিয়ে দেয়, আসলে কিছুই শেষ হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Knot Was Tied Against",
+          "bn": "কিসের বিরুদ্ধে এই গিঁট"
+        },
+        "p": [
+          {
+            "en": "What was the affair? The verse says only amran and leaves it open. At-Tabari fills it with the truth: these associators of Quraysh made firm an affair by which they plot against the truth We brought them. Al-Muyassar says nearly the same. Al-Baghawi fills it with a person: an affair in plotting against the Messenger of Allah ﷺ. As-Sa'di holds both. They plotted, he says, against the truth and against the one who brought it, to refute it with falsehood they had coated over, decorated and embellished.",
+            "bn": "বিষয়টা কী ছিল? আয়াত শুধু বলে আমরান, একটা কিছু, আর জায়গাটা খোলা রেখে দেয়। তাবারী সেখানে বসান সত্যকে: কুরাইশের এই মুশরিকরা এমন এক বিষয় মজবুত করেছে, যা দিয়ে আমার আনা সত্যের বিরুদ্ধে চক্রান্ত করে। মুয়াসসারের কথাও প্রায় একই। বাগাভী বসান একজন মানুষকে: রাসূলুল্লাহ ﷺ-এর বিরুদ্ধে চক্রান্তের বিষয়। সা'দী দুটোই ধরে রাখেন। তিনি বলেন, তারা চক্রান্ত করেছে সত্যের বিরুদ্ধে, আর যিনি সত্য এনেছেন তাঁর বিরুদ্ধেও। প্রলেপ দেওয়া, সাজানো-গোছানো বাতিল দিয়ে তারা সত্যকে হটিয়ে দিতে চেয়েছিল।"
+          },
+          {
+            "en": "Qatada, as al-Qurtubi relays him, does not mention a plot at all: or have they agreed on denial? Then We are resolved on requital through the Resurrection. On this reading the affair is a shared refusal, which is quieter than a scheme. Al-Qurtubi sets it after the reading he gives from Ibn Zayd and Mujahid, for whom it is a plot, and does not choose. The difference is worth keeping. People can stand against the truth by planning harm, and they can also do it simply by agreeing among themselves not to accept it.",
+            "bn": "কুরতুবী কাতাদার যে কথা আনেন, তাতে চক্রান্তের উল্লেখই নেই: নাকি তারা অস্বীকারের উপর একমত হয়েছে? তাহলে আমিও পুনরুত্থানের মাধ্যমে প্রতিদান দেওয়ার সংকল্প করছি। এ পাঠে বিষয়টা হলো সবাই মিলে না মানা, যা চক্রান্তের চেয়ে নীরব। এর আগে কুরতুবী ইবন যায়দ ও মুজাহিদের মত দিয়েছেন, তাঁদের কাছে এটি চক্রান্ত। দুটোর মধ্যে তিনি বাছাই করেন না। ফারাকটা ধরে রাখার মতো। মানুষ ক্ষতির ছক কষে সত্যের বিরুদ্ধে দাঁড়াতে পারে। আবার 'আমরা এটা মানব না', নিজেদের মধ্যে শুধু এটুকু ঠিক করেও দাঁড়াতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muqatil Names a Meeting",
+          "bn": "মুকাতিল এক বৈঠকের কথা বলেন"
+        },
+        "p": [
+          {
+            "en": "One report ties the verse to a particular gathering. Muqatil, quoted by al-Qurtubi, says that it came down about their planning a plot against the Prophet ﷺ in Dar an-Nadwa, when their affair had come to rest on what Abu Jahl advised. He adds that Allah killed all of them at Badr. His word for what came to rest is amr, the same word the verse uses, amran; the match is our observation, and he does not point to it. What was proposed at that meeting is told in the reflection on 8:30 and is not repeated here.",
+            "bn": "একটি বর্ণনা আয়াতটিকে নির্দিষ্ট এক বৈঠকের সঙ্গে জুড়ে দেয়। কুরতুবীর উদ্ধৃতিতে মুকাতিল বলেন, দারুন নাদওয়ায় নবী ﷺ-এর বিরুদ্ধে তারা যে চক্রান্ত আঁটছিল, আয়াতটি নাযিল হয়েছে তা নিয়ে, যখন আবু জাহলের পরামর্শে এসে তাদের বিষয়টা স্থির হয়। তিনি আরও বলেন, আল্লাহ বদরে তাদের সবাইকে হত্যা করেন। যা স্থির হলো, তার জন্য মুকাতিলের শব্দটি আমর, আয়াতের আমরানও সেই একই শব্দ। মিলটা আমাদের চোখে পড়া, তিনি নিজে তা দেখাননি। ওই বৈঠকে কী প্রস্তাব উঠেছিল, তা বলা আছে ৮:৩০ আয়াতের আলোচনায়, এখানে আর বলা হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi gives this with no chain and no grading, and the other commentaries read here do not mention it under this verse. So it is passed on as Muqatil's word, not as an established occasion. The reflection on 52:42 weighs whether a verse like this means that meeting or every such scheme. None of the commentaries attaches a hadith of the Prophet ﷺ to 43:79, so none is offered. The verse itself names no place, no person and no battle.",
+            "bn": "কুরতুবী এ কথার কোনো সনদ দেননি, মানও বলেননি। এখানে পড়া অন্য তাফসীরগুলো এ আয়াতের অধীনে এর উল্লেখ করে না। তাই এটি মুকাতিলের কথা হিসেবেই জানানো হলো, প্রমাণিত শানে নুযূল হিসেবে নয়। এমন আয়াতে ওই বৈঠকই উদ্দেশ্য, নাকি এ ধরনের সব চক্রান্ত, সে কথা এসেছে ৫২:৪২ আয়াতের আলোচনায়। কোনো তাফসীর ৪৩:৭৯ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি, তাই এখানেও কোনো হাদীস আনা হলো না। আয়াত নিজে কোনো জায়গা, ব্যক্তি বা যুদ্ধের নাম নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer, Not an Opening Move",
+          "bn": "এটি জবাব, প্রথম চাল নয়"
+        },
+        "p": [
+          {
+            "en": "How are such words said of Allah? The commentators answer by order and by result. Mujahid, in at-Tabari, puts it as a condition: in kadu sharran kidna mithlahu, if they plot evil, We plot the like of it. Al-Baghawi carries almost the same sentence, and just before it he gives the sense directly: We are making firm an affair in requiting them. Their evil comes first, and what follows is its repayment. Allah's planning here is requital for a wrong, and it is not to be likened to the treachery it answers.",
+            "bn": "আল্লাহর বেলায় এমন কথা কীভাবে বলা হয়? তাফসীরকারেরা জবাব দেন দুভাবে: কোনটা আগে আর কোনটা পরে তা দেখিয়ে, আর ফল কী তা দেখিয়ে। তাবারীতে মুজাহিদ কথাটা বলেন শর্ত দিয়ে: ইন কাদূ শাররান কিদনা মিসলাহু, তারা মন্দ চক্রান্ত করলে আমিও তার অনুরূপ কৌশল করি। বাগাভীও প্রায় একই বাক্য আনেন, আর ঠিক তার আগে সোজাসুজি অর্থটা দেন: তাদের প্রতিদান দেওয়ার বিষয় আমি মজবুত করছি। আগে আসে তাদের মন্দ, পরে আসে তার বদলা। আল্লাহর কৌশল এখানে অন্যায়ের প্রতিফল। যে বিশ্বাসঘাতকতার এটি জবাব, তার সঙ্গে এর কোনো তুলনা চলে না।"
+          },
+          {
+            "en": "Others fill the reply's missing object in the same spirit. At-Tabari: We are making firm for them the punishment that will disgrace and humble them. Al-Muyassar: We are arranging for them the punishment that repays them. Ibn Kathir compares Mujahid's words with 27:50, where they planned a plan and We planned a plan, and then explains: the idolaters kept devising tricks to push back the truth with falsehood, so Allah planned against them and turned the harm of it back upon them. That verse has its own reflection, as do 8:30 and 86:15, where Allah's planning is discussed further.",
+            "bn": "জবাবে যে কর্মটি উহ্য, অন্যেরাও তা পূরণ করেন একই ভাবে। তাবারী: আমি তাদের জন্য সেই শাস্তি মজবুত করছি যা তাদের লাঞ্ছিত ও অপদস্থ করবে। মুয়াসসার: আমি তাদের জন্য সেই শাস্তির ব্যবস্থা করছি যা তাদের কাজের প্রতিফল। ইবন কাসীর মুজাহিদের কথা মিলিয়ে দেখেন ২৭:৫০ আয়াতের সঙ্গে, যেখানে তারা এক চক্রান্ত করেছিল আর আল্লাহও এক কৌশল করেছিলেন। তারপর বুঝিয়ে বলেন: মুশরিকরা বাতিল দিয়ে সত্যকে হটাতে নানা ফন্দি আঁটত, তাই আল্লাহ তাদের বিরুদ্ধে কৌশল করলেন আর তার কুফল তাদের দিকেই ফিরিয়ে দিলেন। ওই আয়াতের আলাদা আলোচনা আছে, ৮:৩০ ও ৮৬:১৫ আয়াতেরও। আল্লাহর কৌশলের কথা সেখানে আরও এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Arrangement Higher Than Theirs",
+          "bn": "তাদের চেয়ে উঁচু এক ব্যবস্থা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di takes the reply in a direction the others do not. For him it means: We are making an affair firm, and arranging an arrangement that rises above theirs, undoes it and cancels it. His word for undoing comes from n-q-d, the root 16:92 uses of the woman who undid her spinning after it was strong; at-Tabari explains that strength there as ibram, the word behind our verse. As-Sa'di does not cite 16:92; the link is ours, and it is a link of words only. There the undoing is blamed, an image for breaking a pledge. Here what comes undone is a scheme against the truth.",
+            "bn": "সা'দী জবাবটিকে এমন এক দিকে নিয়ে যান, যেদিকে অন্যেরা যাননি। তাঁর কাছে এর অর্থ: আমি একটি বিষয় মজবুত করছি, এমন এক ব্যবস্থা করছি যা তাদের ব্যবস্থার উপরে ওঠে, তা খুলে ফেলে আর বাতিল করে দেয়। খুলে ফেলার জন্য তাঁর শব্দটি ন-ক-দ ধাতুর। ১৬:৯২ আয়াতে এ ধাতু এসেছে সেই নারীর কথায়, যে মজবুত করে কাটা সুতো পরে খুলে ফেলেছিল। সেখানে ওই মজবুতির ব্যাখ্যায় তাবারী বলেন ইবরাম, আমাদের আয়াতের ক্রিয়াটিও এ শব্দ থেকেই। সা'দী ১৬:৯২ আনেননি। সংযোগটা আমাদের, আর তা শুধু শব্দের। সেখানে খুলে ফেলাটা নিন্দার, অঙ্গীকার ভাঙার উপমা। এখানে যা খুলে যায়, তা সত্যের বিরুদ্ধে আঁটা চক্রান্ত।"
+          },
+          {
+            "en": "Then he says what the arrangement is: the causes and proofs that Allah has brought about to establish the truth and to bring falsehood to nothing. He closes with words from 21:18: rather, We dash the truth upon falsehood, and it destroys it. On this reading the reply is more than a punishment in store. It is also how the truth keeps its footing: a proof that holds, a means that opens, a decorated falsehood that breaks when the truth meets it.",
+            "bn": "তারপর তিনি বলেন সেই ব্যবস্থাটা কী: সত্যকে প্রতিষ্ঠিত করতে আর বাতিলকে মুছে দিতে আল্লাহ যেসব উপায় ও দলিলের ব্যবস্থা করেছেন। শেষে তিনি আনেন ২১:১৮ আয়াতের কথা: বরং আমি সত্যকে ছুড়ে মারি বাতিলের উপর, আর তা বাতিলকে চুরমার করে দেয়। এ পাঠে জবাবটি শুধু জমিয়ে রাখা শাস্তি নয়। সত্য কীভাবে পায়ের নিচে মাটি পায়, সে কথাও এতে আছে: একটা দলিল টিকে যায়, একটা পথ খুলে যায়, সাজানো বাতিল সত্যের মুখোমুখি হয়ে ভেঙে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Knots Are Mine to Loosen",
+          "bn": "কোন গিঁট আমাকেই খুলতে হবে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. At-Tabari names those meant as the associators of Quraysh, and the verse describes what they settled on against the truth. It licenses nothing against any living person or community. It is no evidence that a neighbour, a rival or a people is plotting, and it gives no one leave to meet a suspected plot with a plot of his own and call it Allah's planning. Requital in this verse belongs to Him. What other people have settled in private is not ours to guess from it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাবারী বলেছেন, এখানে উদ্দেশ্য কুরাইশের মুশরিকরা। সত্যের বিরুদ্ধে তারা যা পাকা করেছিল, আয়াতে তারই বর্ণনা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো প্রতিবেশী, প্রতিদ্বন্দ্বী বা জনগোষ্ঠী চক্রান্ত করছে, এ আয়াত তার প্রমাণ নয়। সন্দেহের বশে পাল্টা চক্রান্ত করে তার নাম আল্লাহর কৌশল দেওয়ার অধিকারও কারও নেই। এ আয়াতে প্রতিফল দেওয়ার কাজ আল্লাহর। অন্যেরা গোপনে কী ঠিক করেছে, তা এ আয়াত থেকে অনুমান করা আমাদের কাজ নয়।"
+          },
+          {
+            "en": "For someone who is being wronged, the verse brings a kind of calm. Others may meet, agree and decide about me, and to them the matter looks closed. It is closed only on their side. The verse does not say that their decision is harmless, or that it will fail by tomorrow. It says that they are not alone in deciding. So I can take the honest steps open to me, ask for help, tell the truth, and leave the repayment to Him who answers.",
+            "bn": "যার উপর অন্যায় হচ্ছে, তার জন্য এ আয়াতে এক ধরনের স্বস্তি আছে। অন্যেরা বসতে পারে, একমত হতে পারে, আমাকে নিয়ে সিদ্ধান্ত নিতে পারে। তাদের চোখে ব্যাপারটা চুকে গেছে। কিন্তু চুকেছে শুধু তাদের দিক থেকে। আয়াত বলছে না যে তাদের সিদ্ধান্তে কোনো ক্ষতি নেই, বা কালকের মধ্যেই তা ভেস্তে যাবে। বলছে, সিদ্ধান্ত শুধু তারাই নিচ্ছে না। তাই যে সৎ পথগুলো খোলা আছে সেগুলো আমি ধরতে পারি, সাহায্য চাইতে পারি, সত্য বলতে পারি, আর বদলার ভার ছেড়ে দিতে পারি তাঁর হাতে, যিনি জবাব দেন।"
+          },
+          {
+            "en": "For the one who has done the tying, it is a mirror. Take the third reading in al-Qurtubi: they listened and turned away, because inside themselves the matter was already settled. That can happen in a family talk or a lesson, with no enemy in sight. I listen, I nod, and I leave with the answer I brought. What had I made firm before I heard a word? A knot I tied is one I can still loosen, and it is easier today than after I have hung my pride on it.",
+            "bn": "আর গিঁট যে নিজে বেঁধেছে, তার জন্য এ আয়াত আয়না। কুরতুবীর তৃতীয় ব্যাখ্যাটাই ধরুন: তারা শুনেছে, তারপর মুখ ফিরিয়েছে, কারণ মনের ভেতরে ব্যাপারটা আগেই পাকা ছিল। পারিবারিক আলাপে বা কোনো দারসেও এমন হতে পারে, আশপাশে কোনো শত্রু ছাড়াই। আমি শুনি, মাথা নাড়ি, তারপর যে উত্তর সঙ্গে এনেছিলাম সেটা নিয়েই ফিরে যাই। একটা কথা শোনার আগেই আমি কী পাকা করে রেখেছিলাম? যে গিঁট আমি বেঁধেছি, তা এখনো আমি খুলতে পারি। আজ খোলা সহজ, পরে তাতে নিজের অহংকার ঝুলিয়ে দিলে কঠিন হয়ে যাবে।"
+          }
+        ]
+      }
+    ]
+  },
   "43:80": {
     "sections": [
       {

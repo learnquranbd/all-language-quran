@@ -68783,6 +68783,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live as someone who expects to be asked: let belief in the Recompense show in today's dealings, and never take Allah's patience for permission.",
     "lessonBn": "এমনভাবে চলুন যেন জবাব দিতে হবে। প্রতিদানে বিশ্বাস আজকের লেনদেন আর আচরণেই ফুটে উঠুক, আর আল্লাহর ধৈর্যকে কখনো অনুমতি ভাববেন না।"
+  },
+  "43:79": {
+    "reflectionEn": "They thought the matter was closed. They had disliked the truth, agreed among themselves what to do about it, and pulled the knot tight. Then five words reach them: have they settled some affair? We too are settling. What was decided against the truth was never the last decision. I know the feeling of a settled mind. I have asked for advice with my answer already tied, and called it thinking things over. I have also lain awake over what others had decided about me, as though their decision ended the story. This verse loosens both knots. It asks what I fixed in my heart before I listened, and it tells me whose settling stands when every other one comes undone.",
+    "reflectionBn": "তারা ভেবেছিল ব্যাপারটা চুকে গেছে। সত্য তাদের ভালো লাগেনি, কী করা হবে তা নিজেরা মিলে ঠিক করেছে, তারপর গিঁটটা কষে বেঁধেছে। তখন তাদের কানে আসে পাঁচটি শব্দ: তারা কি কোনো বিষয় পাকা করে ফেলেছে? আমিও পাকা করছি। সত্যের বিরুদ্ধে যে সিদ্ধান্ত, তা কখনোই শেষ সিদ্ধান্ত ছিল না। আগেই ঠিক করে রাখা মন কেমন হয়, আমি জানি। উত্তর মনে মনে বেঁধে রেখে পরামর্শ চেয়েছি, আর তার নাম দিয়েছি ভেবে দেখা। আবার আমাকে নিয়ে অন্যেরা কী ঠিক করেছে, সেই চিন্তায় রাত জেগেছি, যেন তাদের কথাতেই সব শেষ। এ আয়াত দুটো গিঁটই আলগা করে। জিজ্ঞেস করে, শোনার আগেই মনে কী পাকা করে রেখেছিলাম। আর জানিয়ে দেয়, সবার বাঁধন খুলে গেলেও কার ফয়সালা টিকে থাকে।",
+    "pointsEn": [
+      "What have I already decided in my heart, so that no good advice about it can reach me any more?",
+      "When the people around me agree on something, do I ask whether it is true, or only whether we all agree?",
+      "Whose decision about me am I treating as final, as if Allah had no say in it?",
+      "Is there a plan of mine that depends on someone not finding out, and what would it take to drop it today?",
+      "When I am treated unfairly, can I do what is right and leave the repayment to Allah?"
+    ],
+    "pointsBn": [
+      "কোন বিষয়টা মনে মনে এমনভাবে ঠিক করে ফেলেছি যে তা নিয়ে কোনো ভালো পরামর্শ আর আমার কাছে পৌঁছায় না?",
+      "আশপাশের সবাই যখন কোনো কথায় একমত হয়, আমি কি জানতে চাই কথাটা সত্য কি না, নাকি শুধু দেখি সবাই একমত কি না?",
+      "আমাকে নিয়ে কার সিদ্ধান্তকে আমি শেষ কথা ধরে নিয়েছি, যেন এতে আল্লাহর কিছু বলার নেই?",
+      "আমার কি এমন কোনো পরিকল্পনা আছে, যা টিকে আছে শুধু কেউ একজন জানে না বলে? আজই সেটা ছেড়ে দিতে কী লাগবে?",
+      "আমার সঙ্গে অন্যায় হলে আমি কি ঠিক কাজটা করে বদলার ভার আল্লাহর উপর ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "No plan fixed against the truth is the final word: loosen what you have wrongly settled in your own heart, and trust Allah with what others have settled against you.",
+    "lessonBn": "সত্যের বিরুদ্ধে পাকা করা কোনো পরিকল্পনাই শেষ কথা নয়। নিজের মনে ভুল করে যা পাকা করেছেন তা আলগা করুন, আর অন্যেরা আপনার বিরুদ্ধে যা ঠিক করেছে তা আল্লাহর উপর ছেড়ে দিন।"
   }
 };
 
