@@ -315,6 +315,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "92:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Verbs Left Open",
+          "bn": "কী দিল, আয়াত বলেনি"
+        },
+        "p": [
+          {
+            "en": "Fa-amma man a'ta wa-ttaqa: as for him who gives and guards himself. 92:4 has just said that human strivings are diverse, and here the sorting begins. As-Sa'di introduces the verse by saying that Allah set out those who work and described their deeds. The first person to appear is known by deeds alone. He is given no name, no rank and no stated fortune. We hear that he gave and that he was mindful, and the sentence runs on through 92:6 until its promise arrives in 92:7.",
+            "bn": "ফা-আম্মা মান আ'তা ওয়াত্তাকা: অতএব যে দান করে আর নিজেকে বাঁচিয়ে চলে। ৯২:৪ আয়াত এইমাত্র বলেছে, মানুষের চেষ্টা নানামুখী। বাছাই শুরু হলো এখান থেকে। সা'দী আয়াতটির ভূমিকায় বলেন, আল্লাহ আমলকারীদের কথা খুলে বলেছেন আর তাদের আমলের বর্ণনা দিয়েছেন। প্রথম যে মানুষটি সামনে আসে, তাকে চেনা যায় শুধু কাজ দিয়ে। তার নাম নেই, পদমর্যাদার কথা নেই, কত সম্পদ তারও উল্লেখ নেই। জানা গেল সে দিয়েছে, আর তাকওয়া অবলম্বন করেছে। বাক্যটি ৯২:৬ পেরিয়ে চলতে থাকে, প্রতিশ্রুতি আসে ৯২:৭ আয়াতে গিয়ে।"
+          },
+          {
+            "en": "Both verbs leave something unsaid. A'ta does not tell us what he gave, how much, or to whom. Ittaqa does not tell us what he was guarding against. The commentators fill both gaps, and they do not all fill them with the same words. For the gift, some name wealth, some a due owed to Allah, one worship of every kind, one a truthful heart. For the guarding, some name his Lord and some the things his Lord forbade. This article takes the verbs one at a time; the man who withholds has his own at 92:8.",
+            "bn": "দুটি ক্রিয়াই কিছু কথা না বলে রেখে দেয়। আ'তা জানায় না সে কী দিল, কতটা দিল, কাকে দিল। ইত্তাকা জানায় না সে কী থেকে বাঁচল। তাফসীরকারেরা দুটো ফাঁকই পূরণ করেন, তবে সবাই একই কথা দিয়ে নয়। দানের বেলায় কেউ বলেন সম্পদ, কেউ আল্লাহর পাওনা হক, একজন বলেন সব ধরনের ইবাদত, একজন বলেন সত্যনিষ্ঠ অন্তর। বেঁচে চলার বেলায় কেউ বলেন তার রবকে, কেউ বলেন রবের নিষেধ করা বিষয়গুলো। এ লেখা ক্রিয়া দুটিকে একে একে ধরবে। যে কৃপণতা করে, তার কথা আছে ৯২:৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Had, or the Surplus",
+          "bn": "হাতে যা ছিল, নাকি উদ্বৃত্ত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own gloss speaks to its hearers directly. Whoever among you, O people, gave in the way of Allah, he says, and gave to those Allah commanded him to give to, from his wealth and from what Allah had granted him of His bounty. The sentence answers several questions together. It names the cause, the way of Allah. It says who receives, those Allah pointed him to. And it says where the gift came from: the man's own wealth, which is described in the same breath as something granted to him.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা সরাসরি শ্রোতাদের সঙ্গে কথা বলে। হে মানুষ, তোমাদের মধ্যে যে আল্লাহর পথে দিল, আর আল্লাহ যাদের দিতে আদেশ করেছেন তাদের দিল, নিজের সম্পদ থেকে, আল্লাহ নিজ অনুগ্রহে তাকে যা দান করেছেন তা থেকে। এক বাক্যেই কয়েকটি প্রশ্নের জবাব মেলে। কোন উদ্দেশ্যে? আল্লাহর পথে। কে পাবে? আল্লাহ যাদের দেখিয়ে দিয়েছেন। কোথা থেকে এল? লোকটির নিজের সম্পদ থেকে, আর একই নিঃশ্বাসে তাবারী সেই সম্পদকে বলেন তাকে দেওয়া দান।"
+          },
+          {
+            "en": "He then brings the reports. Two of them reach Ibn 'Abbas through 'Ikrimah, and they differ by a word. In one the man gave ma 'indahu, what he had. In the other he gave min al-fadl, from the surplus. Al-Qurtubi, citing no chain, relays a third wording from Ibn 'Abbas, a single verb: badhala, he gave freely. The first can be heard as the whole of what was in his hand, the second as what remained over. At-Tabari sets both under one heading, says the people of interpretation spoke in line with his gloss, and does not weigh one against the other.",
+            "bn": "এরপর তিনি বর্ণনাগুলো আনেন। দুটি বর্ণনা ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছায়, আর দুটির তফাত এক শব্দের। একটিতে লোকটি দিয়েছে মা ইনদাহু, তার কাছে যা ছিল। অন্যটিতে দিয়েছে মিনাল ফাদল, উদ্বৃত্ত থেকে। কুরতুবী সনদ উল্লেখ না করে ইবন আব্বাস (রাঃ) থেকে তৃতীয় একটি ভাষ্য আনেন, একটিমাত্র ক্রিয়া: বাযালা, সে অকাতরে দিয়েছে। প্রথমটি শুনলে মনে হতে পারে হাতে যা ছিল তার সবটা, দ্বিতীয়টি শুনলে যা বাড়তি ছিল সেটুকু। তাবারী দুটোকে এক শিরোনামে রাখেন, বলেন তাফসীরবিদেরা তাঁর ব্যাখ্যার মতোই বলেছেন, আর কোনোটিকে অন্যটির উপরে তোলেন না।"
+          },
+          {
+            "en": "Qatada hears an obligation. In at-Tabari he says the man gave haqq Allah, Allah's due; al-Qurtubi has the same saying with a few more words, Allah's due that was upon him. Ibn Kathir, in the Arabic, stands close to this: he gave what he was commanded to give out. Al-Baghawi says his wealth, in the way of Allah, and al-Muyassar says he spent of his wealth, and neither mentions a due. So in some of these glosses the first gift is a debt being paid, and in others it is simply wealth let go for Allah's sake.",
+            "bn": "কাতাদা এখানে শোনেন ফরজের কথা। তাবারীর বর্ণনায় তিনি বলেন, লোকটি দিয়েছে হাক্কাল্লাহ, আল্লাহর হক। কুরতুবীর কাছে একই উক্তিতে আরও কটি শব্দ আছে: আল্লাহর যে হক তার উপর ছিল। আরবি ভাষ্যে ইবন কাসীর এর কাছাকাছি থাকেন: তাকে যা বের করে দিতে আদেশ করা হয়েছিল, সে তা দিয়েছে। বাগাভী বলেন, আল্লাহর পথে নিজের সম্পদ। মুয়াসসার বলে, সে নিজের সম্পদ থেকে ব্যয় করেছে। এ দুজায়গায় পাওনার কথা নেই। তাই কোনো ব্যাখ্যায় প্রথম দানটা আসলে দেনা শোধ, আর কোনোটায় আল্লাহর জন্য ছেড়ে দেওয়া সম্পদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Gift Is Not Money",
+          "bn": "দান মানেই টাকা নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di opens the verb much further. The man gave what he was commanded, he says, and he sorts that into three kinds. There is worship done with wealth: zakat, expiations, maintenance, charity, spending on good causes. There is worship done with the body, such as prayer and fasting. And there is worship made of both together, such as hajj and 'umrah. On this reading a'ta is not only about a purse. Someone with little to spend can still be a giver in this verse, through the prayer he stands for and the fast he keeps.",
+            "bn": "সা'দী ক্রিয়াটির অর্থ অনেক দূর পর্যন্ত খুলে দেন। তিনি বলেন, লোকটিকে যা আদেশ করা হয়েছিল সে তা দিয়েছে। সেই আদেশকে তিনি তিনটি ভাগে সাজান। এক, সম্পদের ইবাদত: জাকাত, কাফফারা, ভরণপোষণ, সদকা, ভালো কাজে খরচ। দুই, শরীরের ইবাদত, যেমন নামাজ ও রোজা। তিন, দুটো মিলিয়ে যে ইবাদত, যেমন হজ ও ওমরাহ। এভাবে পড়লে আ'তা শুধু টাকার থলির কথা নয়। যার খরচ করার মতো সামান্যই আছে, সেও এ আয়াতের দাতা হতে পারে, তার আদায় করা নামাজে আর তার রাখা রোজায়।"
+          },
+          {
+            "en": "Al-Qurtubi's note on the verse ends with a gloss that moves the gift inward. Al-Hasan, he reports, says the man gave truthfulness from his heart. Wealth is not mentioned in it at all. Al-Hasan is not shown arguing against those who speak of money, and al-Qurtubi does not answer him. The line just before it is Qatada's, about Allah's due. One saying names something owed, the other a quality of the heart, and no word is added to say which is preferred. The difference about what the verb covers is real, and it is left here as it was found.",
+            "bn": "আয়াতটি নিয়ে কুরতুবীর আলোচনা শেষ হয় এমন এক ব্যাখ্যায়, যা দানকে ভেতরের দিকে নিয়ে যায়। তাঁর বর্ণনায় হাসান বলেন, লোকটি দিয়েছে তার অন্তরের সত্যনিষ্ঠা। সেখানে সম্পদের কোনো উল্লেখই নেই। যাঁরা সম্পদের কথা বলেন, হাসানকে তাঁদের বিরুদ্ধে তর্ক করতে দেখা যায় না, কুরতুবীও তাঁর কথার জবাব দেন না। ঠিক আগের কথাটি কাতাদার, আল্লাহর হক নিয়ে। একটি উক্তি বলে পাওনার কথা, অন্যটি অন্তরের একটি গুণের কথা। কোনটি বেশি পছন্দের, সে বিষয়ে একটি শব্দও যোগ করা হয়নি। ক্রিয়াটির অর্থ কতদূর যায়, তা নিয়ে তফাতটা সত্যিকার। এখানে তা যেমন ছিল তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hand That Receives",
+          "bn": "যে হাতে দান পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "One reading asks a different question: not what he gave, but to whom. Al-Qurtubi relays it from the people of tafsir without naming anyone. He gave to al-mu'sirin, those in hardship. The word belongs to the family of 'usr, hardship, the same family as al-'usra in 92:10, while the promise in 92:7 is made of ease. A reader may notice how the two sit together, though al-Qurtubi does not draw the link himself: someone relieves people in difficulty, and two verses later he is the one being eased.",
+            "bn": "একটি পাঠ অন্য প্রশ্ন তোলে। কী দিল নয়, কাকে দিল। কুরতুবী কারও নাম না করে তাফসীরবিদদের কথা হিসেবে এটি আনেন: সে দিয়েছে আল-মু'সিরীনদের, যারা অভাবে-কষ্টে আছে। শব্দটি উসর বা কষ্টের পরিবারের, ৯২:১০ আয়াতের আল-উসরাও একই পরিবারের। অথচ ৯২:৭ আয়াতের প্রতিশ্রুতি সহজের। কুরতুবী নিজে যোগসূত্রটা টানেন না, তবে পাঠকের চোখে মিলটা পড়তে পারে। কেউ কষ্টে থাকা মানুষের ভার হালকা করল, আর দুই আয়াত পরে তার নিজের জন্যই পথ সহজ করা হচ্ছে।"
+          },
+          {
+            "en": "Al-Qurtubi begins his note with a name. He relays from Ibn Mas'ud that the verse means Abu Bakr, and adds that most of the commentators said so. The report told alongside it, about the slaves Abu Bakr freed, is set out in the reflection on 92:7 and is not repeated here; al-Qurtubi gives no grading for either. The wording of the verse stays general. It says man, whoever, and at-Tabari glosses it as whoever among you, O people. The name shows one man who was seen in these words. It does not close them to anyone else.",
+            "bn": "কুরতুবীর আলোচনা শুরু হয় একটি নাম দিয়ে। তিনি ইবন মাসউদ (রাঃ) থেকে আনেন, আয়াতটিতে আবু বকর (রাঃ)-কে বোঝানো হয়েছে, আর যোগ করেন, বেশিরভাগ তাফসীরকার এ কথাই বলেছেন। এর সঙ্গে আবু বকর (রাঃ)-এর মুক্ত করা দাসদের যে বর্ণনা আসে, তা আছে ৯২:৭ আয়াতের আলোচনায়, এখানে আর বলা হলো না। কুরতুবী দুটির কোনোটিরই মান উল্লেখ করেননি। আয়াতের শব্দ সাধারণই থাকে। বলা হয়েছে মান, যে-ই হোক, আর তাবারী ব্যাখ্যা করেন: হে মানুষ, তোমাদের মধ্যে যে। নামটি দেখায়, এ কথাগুলোর মধ্যে একজন মানুষকে দেখা গিয়েছিল। তাতে অন্য কারও জন্য দরজা বন্ধ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Lord, or What He Forbade",
+          "bn": "রবকে ভয়, নাকি হারাম থেকে বাঁচা"
+        },
+        "p": [
+          {
+            "en": "The second verb is ittaqa, and here too the answers divide. Both of the reports from Ibn 'Abbas in at-Tabari complete it the same way: he was mindful of his Lord. Al-Baghawi gives the same object, his Lord. Qatada completes it differently: the things Allah made forbidden, which He told people to keep away from. Al-Qurtubi relays almost those very words from Ibn 'Abbas, so his name stands beside both answers, depending on who is relaying him. As-Sa'di agrees with the second: what he was forbidden, prohibited things and sins of every kind.",
+            "bn": "দ্বিতীয় ক্রিয়াটি ইত্তাকা, আর এখানেও জবাব দুই দিকে যায়। তাবারীতে ইবন আব্বাস (রাঃ)-এর দুটি বর্ণনাই একইভাবে কথাটা পূর্ণ করে: সে তার রবকে ভয় করেছে। বাগাভীও বলেন, তার রবকে। কাতাদা পূর্ণ করেন অন্যভাবে: আল্লাহর হারাম করা বিষয়গুলো, যা থেকে তিনি নিষেধ করেছেন। কুরতুবী প্রায় হুবহু এ কথাই আনেন ইবন আব্বাস (রাঃ) থেকে। ফলে কে বর্ণনা করছেন তার ভিত্তিতে তাঁর নাম দুই জবাবের পাশেই পাওয়া যায়। সা'দী দ্বিতীয়টির সঙ্গে আছেন: যা তাকে নিষেধ করা হয়েছে, সব রকমের হারাম কাজ ও গুনাহ।"
+          },
+          {
+            "en": "At-Tabari's own sentence holds both together: he was mindful of Allah, and he kept clear of what Allah had forbidden. The first half names whom he has in mind, the second names what he leaves alone because of Him. Ibn Kathir words it by its reach, that he was mindful of Allah in his affairs. Ma'arif al-Qur'an is close to that: such people fear Allah and avoid violating His injunctions in every aspect of life. In these glosses the guarding is not tied to money. It follows the man into everything else he does.",
+            "bn": "তাবারীর নিজের বাক্য দুটোকে একসঙ্গে ধরে রাখে: সে আল্লাহকে ভয় করেছে, আর তাঁর হারাম করা বিষয় থেকে দূরে থেকেছে। এক অংশ বলে তার মনে কে আছেন, অন্য অংশ বলে তাঁর কারণে সে কী ছেড়ে দেয়। ইবন কাসীর কথাটা বলেন পরিধি দিয়ে: নিজের সব বিষয়ে সে আল্লাহকে ভয় করেছে। মাআরিফুল কুরআনও এর কাছাকাছি: এমন মানুষ আল্লাহকে ভয় করে আর জীবনের প্রতিটি ক্ষেত্রে তাঁর বিধান লঙ্ঘন এড়িয়ে চলে। এসব ব্যাখ্যায় বেঁচে চলাটা টাকাপয়সার সঙ্গে বাঁধা নয়। মানুষটি আর যা কিছু করে, সবখানেই তা তার সঙ্গে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mindful Inside the Giving",
+          "bn": "দানের ভেতরেও আল্লাহর ভয়"
+        },
+        "p": [
+          {
+            "en": "Al-Muyassar turns the verb back toward the gift. He spent of his wealth, it says, and feared Allah in that, fi dhalika. With those words the guarding is no longer a second item on a list. It describes how the first was done. Where Ibn Kathir sees mindfulness across a man's affairs, al-Muyassar sees it inside the act of spending. The difference is a matter of scope, and the verse's short wording leaves room for both. On the narrower reading, giving alone does not finish the description; the giver has to be mindful of Allah while his hand is open.",
+            "bn": "মুয়াসসার ক্রিয়াটিকে আবার দানের দিকে ফিরিয়ে আনে। সেখানে আছে, সে নিজের সম্পদ থেকে ব্যয় করেছে আর তাতে আল্লাহকে ভয় করেছে, ফী যালিকা। এই কথাটুকুতে বেঁচে চলা আর তালিকার আলাদা দ্বিতীয় বিষয় থাকে না। প্রথম কাজটা কীভাবে হলো, তা-ই বলে দেয়। ইবন কাসীর যেখানে মানুষের সব বিষয়ে আল্লাহভীতি দেখেন, মুয়াসসার দেখে খরচ করার কাজটার ভেতরে। তফাতটা পরিধির, আর আয়াতের ছোট বাক্যে দুটোরই জায়গা আছে। সংকীর্ণ পাঠে শুধু দান করলেই বর্ণনা পূর্ণ হয় না। হাত যখন খোলা, তখনও দাতার মনে আল্লাহর ভয় থাকতে হয়।"
+          },
+          {
+            "en": "A general narration brings the same two ideas together. It was not said about this verse, and none of the commentaries read here cites it at this point. Al-Bukhari (1417) records it from 'Adi ibn Hatim, and its wording is in the reflection on 99:7. The gist is that people should shield themselves from the Fire, even by charity as small as half a date. The command in its Arabic is ittaqu, from the same verb as ittaqa here; that link is this article's own remark, not a commentator's. In the verse a man gives and guards himself; in the narration the small gift is itself a way of guarding.",
+            "bn": "একটি সাধারণ হাদিসে এই দুটি ভাব একসঙ্গে আসে। হাদিসটি এ আয়াত নিয়ে বলা নয়, আর এখানে পড়া কোনো তাফসীর এ জায়গায় তা আনেনি। বুখারী (১৪১৭) এটি আদী ইবন হাতিম (রাঃ) থেকে বর্ণনা করেন, এর ভাষ্য আছে ৯৯:৭ আয়াতের আলোচনায়। মূল কথা হলো, মানুষ যেন জাহান্নাম থেকে নিজেকে বাঁচায়, আধখানা খেজুরের মতো ছোট সদকা দিয়ে হলেও। আরবিতে আদেশটি ইত্তাকু, এখানকার ইত্তাকা যে ক্রিয়া, সেটিও তা-ই। এই মিলটি এ লেখার নিজের লক্ষ করা, কোনো তাফসীরকারের কথা নয়। আয়াতে মানুষটি দান করে আর নিজেকে বাঁচায়। হাদিসে ছোট্ট দানটাই নিজেকে বাঁচানোর উপায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Deeds Named Before Belief",
+          "bn": "ঈমানের আগে দুটি কাজ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an counts three qualities in the successful group: they give in the cause of Allah, they fear Allah, and they believe in the best word, which is 92:6. Then it raises a question about the order. Faith is the essence of all actions and comes first in rank, so why is it mentioned last? Its answer is marked with the word probably. The theme here is exertion, efforts and actions, while faith belongs to the heart and is not generally counted among the things people call work.",
+            "bn": "মাআরিফুল কুরআন সফল দলের তিনটি গুণ গোনে: তারা আল্লাহর পথে দান করে, আল্লাহকে ভয় করে, আর উত্তম বাণীতে বিশ্বাস রাখে, যা আছে ৯২:৬ আয়াতে। তারপর ক্রম নিয়ে একটি প্রশ্ন তোলে। ঈমান সব আমলের প্রাণ, মর্যাদায় তার স্থান সবার আগে। তাহলে তার কথা শেষে এল কেন? জবাবটা দেওয়া হয়েছে 'সম্ভবত' শব্দটি রেখে। এখানকার প্রসঙ্গ পরিশ্রম, চেষ্টা আর কাজ। ঈমান অন্তরের বিষয়, মানুষ সাধারণত একে খাটুনির মধ্যে গোনে না।"
+          },
+          {
+            "en": "That answer fits the place where the verse stands, straight after a sentence about striving. It also guards against a wrong turn. To be named first is not to rank first, and Ma'arif says so in plain terms. Nor does 92:5 finish the description by itself: the sentence carries on into 92:6, and only then does the promise come. Al-Muyassar explains the three verses in one unbroken sentence, the spending, the fear of Allah and the belief together. What the best means, and what the easing is, belong to the reflections on 92:4 and 92:7.",
+            "bn": "আয়াতটি যেখানে আছে, জবাবটা সেখানে মানায়। ঠিক আগের বাক্যটিই তো ছিল চেষ্টা নিয়ে। এতে একটা ভুল পথও বন্ধ হয়। আগে নাম আসা মানে মর্যাদায় আগে থাকা নয়, মাআরিফ তা স্পষ্ট করেই বলে। ৯২:৫ একা বর্ণনাটা শেষও করে না। বাক্য গড়িয়ে যায় ৯২:৬ আয়াতে, প্রতিশ্রুতি আসে তারও পরে। মুয়াসসার তিনটি আয়াতের ব্যাখ্যা দেয় একটানা এক বাক্যে: ব্যয়, আল্লাহর ভয় আর বিশ্বাস, সব একসঙ্গে। উত্তম বলতে কী বোঝায় আর সহজ করে দেওয়াটা কী, সে কথা আছে ৯২:৪ ও ৯২:৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Angels Ask Each Morning",
+          "bn": "প্রতি ভোরে ফেরেশতারা যা চান"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets a hadith from Sahih Muslim in his note on this verse. It is from Abu Hurayra, and Muslim records it as number 1010: each morning two angels come down, one asking Allah to replace what the giver spends, the other asking for loss for the one who withholds. The full wording is in the reflection on 34:39, and in Muslim's text it does not mention this verse. Al-Qurtubi brings it just after a gloss on 92:6 from Ibn 'Abbas, that the man believed Allah would replace what he gave. Gloss and prayer share one word, khalaf, a replacement.",
+            "bn": "এ আয়াতের আলোচনায় কুরতুবী সহীহ মুসলিমের একটি হাদিস আনেন। বর্ণনাকারী আবু হুরাইরা (রাঃ), মুসলিমে এর নম্বর ১০১০। প্রতি ভোরে দুজন ফেরেশতা নামেন। একজন আল্লাহর কাছে চান, দাতা যা খরচ করে তার বদলা যেন সে পায়। অন্যজন চান, যে আটকে রাখে তার যেন ক্ষতি হয়। পুরো ভাষ্য আছে ৩৪:৩৯ আয়াতের আলোচনায়, আর মুসলিমের বর্ণনায় এ আয়াতের উল্লেখ নেই। কুরতুবী হাদিসটি আনেন ৯২:৬ নিয়ে ইবন আব্বাস (রাঃ)-এর একটি ব্যাখ্যার ঠিক পরে: লোকটি বিশ্বাস করেছিল, সে যা দিল আল্লাহ তার বদলা দেবেন। ব্যাখ্যা আর দোয়া, দুটোতেই একটি শব্দ: খালাফ, অর্থাৎ বদলা।"
+          },
+          {
+            "en": "He then adds a second report on a similar subject, from Abu ad-Darda', which links the sending down of these verses to it. He names no collection for it and gives no grading, so it is only mentioned here, and nothing in this article rests on it. The hadith in Muslim needs no such link to be useful beside the verse. The one who gives and the one who withholds stand opposite each other in both, and in the hadith that contrast returns with every morning.",
+            "bn": "এরপর তিনি কাছাকাছি বিষয়ে আবুদ দারদা (রাঃ) থেকে দ্বিতীয় একটি বর্ণনা যোগ করেন, যা এ আয়াতগুলো নাজিল হওয়াকে তার সঙ্গে জুড়ে দেয়। তিনি এর কোনো সংকলনের নাম দেননি, মানও জানাননি। তাই এখানে শুধু উল্লেখটুকু থাকল, এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই। মুসলিমের হাদিসটি আয়াতের পাশে রেখে পড়তে এমন যোগসূত্র লাগে না। দাতা আর যে আটকে রাখে, দুজন সেখানেও মুখোমুখি, এখানেও। আর হাদিসে সেই বৈপরীত্য ফিরে আসে প্রতিটি ভোরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Open Hand, Watchful Heart",
+          "bn": "খোলা হাত, সজাগ মন"
+        },
+        "p": [
+          {
+            "en": "The readings can be carried home as a short list. From Qatada: is there a due of Allah's on me that is still unpaid? From the report about the surplus: what is left over this month, and where is it going? From as-Sa'di: which worship of the body have I been holding back? From al-Hasan: was there truth in my heart when I gave? From al-Muyassar: did I fear Allah in the giving itself? Nobody needs to settle which reading is best before acting on the one that stings.",
+            "bn": "পাঠগুলো ছোট একটা তালিকা করে ঘরে নিয়ে যাওয়া যায়। কাতাদার কথা থেকে: আমার উপর আল্লাহর কোনো হক কি এখনো বাকি? উদ্বৃত্তের বর্ণনা থেকে: এ মাসে কী বাড়তি থাকল, আর তা যাচ্ছে কোথায়? সা'দীর কথা থেকে: শরীরের কোন ইবাদত আমি আটকে রেখেছি? হাসানের কথা থেকে: যখন দিলাম, অন্তরে কি সত্য ছিল? মুয়াসসার থেকে: দেওয়ার সময়টাতেও কি আল্লাহকে ভয় করেছি? কোন পাঠ সবচেয়ে ভালো, তার মীমাংসা আগে করতে হবে না। যেটা মনে বিঁধে, সেটা দিয়েই শুরু করা যায়।"
+          },
+          {
+            "en": "One limit belongs with the list. The verse describes a giver; it does not appoint anyone to measure other people's giving. How much a neighbour gave, whether they gave at all, and what was in their heart are not questions these four words hand to us, and they license no verdict on any living person or community. Someone who seems to give nothing may be giving in a way that nobody sees. The two verbs are most useful turned on oneself, together: the hand, and then what guards it.",
+            "bn": "তালিকার সঙ্গে একটা সীমার কথাও থাকা দরকার। আয়াতটি একজন দাতার বর্ণনা দেয়, অন্যের দান মাপার দায়িত্ব কাউকে দেয় না। প্রতিবেশী কতটা দিল, আদৌ দিল কি না, তার অন্তরে কী ছিল, এই চারটি শব্দ সেসব প্রশ্ন আমাদের হাতে তুলে দেয়নি। কোনো জীবিত মানুষ বা সম্প্রদায়ের ব্যাপারে রায় দেওয়ার অনুমতিও এতে নেই। যাকে দেখে মনে হয় কিছুই দেয় না, সে হয়তো এমনভাবে দিচ্ছে যা কারও চোখে পড়ে না। ক্রিয়া দুটি সবচেয়ে কাজে লাগে একসঙ্গে নিজের দিকে ফেরালে: আগে হাত, তারপর যা সেই হাতকে সামলে রাখে।"
+          }
+        ]
+      }
+    ]
+  },
   "92:7": {
     "sections": [
       {

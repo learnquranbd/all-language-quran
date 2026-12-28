@@ -68803,6 +68803,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No plan fixed against the truth is the final word: loosen what you have wrongly settled in your own heart, and trust Allah with what others have settled against you.",
     "lessonBn": "সত্যের বিরুদ্ধে পাকা করা কোনো পরিকল্পনাই শেষ কথা নয়। নিজের মনে ভুল করে যা পাকা করেছেন তা আলগা করুন, আর অন্যেরা আপনার বিরুদ্ধে যা ঠিক করেছে তা আল্লাহর উপর ছেড়ে দিন।"
+  },
+  "92:5": {
+    "reflectionEn": "The verse is four words long, and it keeps something back. It says that he gave, but not what, how much, or to whom. It says that he guarded himself, but not from what. That silence leaves the door wide. The gift may be money that was owed, money beyond it, a prayer, an honest heart. The guarding may be a sin left alone, or a gift kept clean of anything Allah dislikes. And the two stand side by side: an open hand beside a watchful heart. I like to pick the one that comes easily to me and call it enough. Some of us give and are careless; some are careful and give nothing. Which half of these four words have I been leaving out?",
+    "reflectionBn": "আয়াতটি চার শব্দের, তবু একটা কথা সে না বলে রেখে দিয়েছে। লোকটি দিয়েছে, এটুকু জানা গেল। কী দিল, কতটা দিল, কাকে দিল, তা বলা হলো না। সে নিজেকে বাঁচিয়ে চলেছে, কিন্তু কী থেকে, সেটাও বলা হলো না। এই নীরবতাই দরজাটা বড় করে খুলে রাখে। দান হতে পারে পাওনা টাকা, পাওনার বাইরের টাকা, একটা নামাজ, একটা সৎ মন। বেঁচে চলা হতে পারে কোনো গুনাহ ছেড়ে দেওয়া, কিংবা আল্লাহ অপছন্দ করেন এমন সবকিছু থেকে দানটাকে পরিষ্কার রাখা। দুটো আছে পাশাপাশি: খোলা হাত আর সজাগ মন। যেটা আমার কাছে সহজ, সেটা বেছে নিয়ে আমি ভাবি, এতেই হবে। কেউ দিই, কিন্তু সাবধান থাকি না। কেউ সাবধান থাকি, কিন্তু কিছু দিই না। এই চার শব্দের কোন অর্ধেকটা আমি বাদ দিয়ে চলছি?",
+    "pointsEn": [
+      "Which comes more easily to me, giving or holding back from what is wrong, and what would it take to begin on the other one?",
+      "Is there something I already owe, to Allah or to a person, that I have been treating as a favour I might do one day?",
+      "What could I give this week that is not money: time, effort, worship, an honest word?",
+      "When I last gave, was I as careful about how I gave as about how much?",
+      "Who near me is in hardship and has not said so aloud?"
+    ],
+    "pointsBn": [
+      "কোনটা আমার কাছে সহজ, দান করা নাকি অন্যায় থেকে দূরে থাকা? অন্যটা শুরু করতে আমার কী লাগবে?",
+      "আল্লাহর কাছে বা কোনো মানুষের কাছে আমার এমন কোনো দেনা কি আছে, যেটাকে আমি একদিন করব বলে রাখা অনুগ্রহ ভেবে বসে আছি?",
+      "এ সপ্তাহে টাকা ছাড়া আর কী দিতে পারি: সময়, শ্রম, ইবাদত, একটা সৎ কথা?",
+      "শেষবার যখন দান করেছি, কতটা দিলাম তা নিয়ে যেমন ভেবেছি, কীভাবে দিলাম তা নিয়েও কি তেমন ভেবেছি?",
+      "আমার কাছের কে কষ্টে আছে, অথচ মুখ ফুটে বলেনি?"
+    ],
+    "lessonEn": "Give from what Allah has given you, and guard yourself from what He forbids; let neither one become your excuse for leaving out the other.",
+    "lessonBn": "আল্লাহ যা দিয়েছেন তা থেকে দিন, আর তিনি যা নিষেধ করেছেন তা থেকে নিজেকে বাঁচান। একটিকে অজুহাত বানিয়ে অন্যটি ছেড়ে দেবেন না।"
   }
 };
 
