@@ -71863,6 +71863,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give for Allah, then leave the gift alone: do not count it out to the one who took it, and let your reward rest with your Lord.",
     "lessonBn": "আল্লাহর জন্য দিন, তারপর দানটার কথা আর তুলবেন না। যে নিয়েছে তাকে গুনে শোনাবেন না, প্রতিদান রবের কাছেই থাকতে দিন।"
+  },
+  "3:138": {
+    "reflectionEn": "You have just been told to look back at how others ended. Before any comfort comes, the verse says what you are holding: something made plain for people, and for the mindful a guidance and an admonition. It is offered in the open. Nobody is asked for a rank before hearing it. But being told a thing and being moved by it are not the same, and the space between them is where I live most days. I have understood many verses that I never let steer me. I have been warned gently, called it beautiful, and carried on. So today I read it as one being spoken to. What has been made plain to me? Which way does it point? What is it asking me to stop?",
+    "reflectionBn": "একটু আগেই বলা হলো, পেছনে তাকিয়ে দেখো অন্যদের শেষটা কেমন হয়েছিল। সান্ত্বনার কথা আসার আগে আয়াতটি একবার থামে। বলে দেয়, আপনার হাতে কী তুলে দেওয়া হলো: মানুষের জন্য খুলে বলা কথা, আর মুত্তাকীদের জন্য পথের দিশা ও উপদেশ। কথাটা সবার সামনেই বলা। শোনার আগে কারও মর্যাদা জিজ্ঞেস করা হয় না। তবে শোনা আর সেই কথায় নড়ে ওঠা এক জিনিস নয়। আমার বেশির ভাগ দিন কাটে এ দুইয়ের মাঝখানে। কত আয়াত বুঝেছি, কিন্তু সেগুলোকে আমার পথ ঠিক করতে দিইনি। নরম সুরে সাবধান করা হয়েছে, আমি বলেছি কী সুন্দর নসিহত, তারপর আগের মতোই চলেছি। আজ তাই পড়ি এমনভাবে, যেন কথাটা আমাকেই বলা হচ্ছে। আমার কাছে কী স্পষ্ট করা হলো? তা কোন দিকে যেতে বলছে? কী থামাতে বলছে?",
+    "pointsEn": [
+      "Which verse have I understood for years without letting it change a single habit?",
+      "When I am hurting, do I want only to be comforted, or am I also willing to be shown something?",
+      "What is one thing the Qur'an has made plain to me that I keep treating as unclear?",
+      "The last time I was gently warned, did I stop, or did I only admire the way it was said?",
+      "Is there someone I have quietly decided is beyond guidance, and who gave me that decision to make?"
+    ],
+    "pointsBn": [
+      "কোন আয়াত আমি বহু বছর ধরে বুঝি, অথচ তা আমার একটা অভ্যাসও বদলাতে পারেনি?",
+      "কষ্টের সময় আমি কি শুধু সান্ত্বনাই চাই, নাকি আমাকে কিছু দেখিয়ে দেওয়া হলে তা দেখতেও রাজি থাকি?",
+      "কুরআন আমার কাছে কোন কথাটা স্পষ্ট করে দিয়েছে, যেটাকে আমি এখনো অস্পষ্ট বলে পাশ কাটাই?",
+      "শেষবার যখন কেউ নরম করে সাবধান করেছিল, আমি কি থেমেছিলাম, নাকি শুধু বলার ধরনটার প্রশংসা করেছিলাম?",
+      "এমন কেউ কি আছে, যার হিদায়াত আর হবে না বলে আমি মনে মনে রায় দিয়ে ফেলেছি? সে রায় দেওয়ার ভার আমাকে কে দিল?"
+    ],
+    "lessonEn": "Read the Qur'an as one being spoken to: take what it makes plain, turn the way it points, and stop where it warns you.",
+    "lessonBn": "কুরআন পড়ুন এমনভাবে, যেন কথাটা আপনাকেই বলা হচ্ছে: যা সে স্পষ্ট করে তা গ্রহণ করুন, যে দিকে দেখায় সে দিকে ফিরুন, আর যেখানে সাবধান করে সেখানে থামুন।"
   }
 };
 

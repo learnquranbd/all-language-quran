@@ -10491,6 +10491,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:138": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words Before the Comfort",
+          "bn": "সান্ত্বনার আগে ছয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Hadha bayanun lin-nasi wa hudan wa maw'izatun lil-muttaqin: this is a clear statement for people, and guidance and admonition for the mindful. In Arabic the verse is six words, and it holds no command at all. The verse before it, 3:137, sends the believers out to look at how earlier deniers ended; the verse after it, 3:139, tells them not to weaken and not to grieve. Between the two stands this one sentence, saying what has just been put into their hands.",
+            "bn": "হাযা বায়ানুন লিন-নাসি ওয়া হুদান ওয়া মাওইযাতুন লিল-মুত্তাকীন: এ হলো মানুষের জন্য স্পষ্ট বর্ণনা, আর মুত্তাকীদের জন্য হিদায়াত ও উপদেশ। আরবিতে আয়াতটিতে শব্দ ছয়টি, আর এতে কোনো আদেশ নেই। আগের আয়াত ৩:১৩৭ মুমিনদের পাঠায় আগের মিথ্যা প্রতিপন্নকারীদের পরিণাম দেখতে। পরের আয়াত ৩:১৩৯ তাদের বলে, দুর্বল হয়ো না, দুঃখ কোরো না। এ দুইয়ের মাঝখানে দাঁড়িয়ে আছে এই একটি বাক্য। তাদের হাতে এইমাত্র কী তুলে দেওয়া হলো, বাক্যটি সেটাই বলে।"
+          },
+          {
+            "en": "What belongs to 3:138 itself is a pointing word and three nouns. The first noun, bayan, is given to an-nas, people at large. The other two, huda and maw'iza, stand together before al-muttaqin, those who are mindful of Allah. The commentators take up three things in so short a line: what this points to, how the three nouns differ, and why the circle draws in from people to the mindful.",
+            "bn": "৩:১৩৮ আয়াতের নিজের সম্পদ একটি ইশারার শব্দ আর তিনটি বিশেষ্য। প্রথমটি বায়ান, তা দেওয়া হয়েছে আন-নাস বা সব মানুষকে। বাকি দুটি, হুদা আর মাওইযা, পাশাপাশি এসেছে মুত্তাকীদের জন্য, যারা আল্লাহকে মনে রেখে চলে। এত ছোট বাক্যে মুফাসসিররা তিনটি বিষয় নিয়ে কথা বলেন: 'এ' বলে কোন দিকে ইশারা, তিনটি শব্দের পার্থক্য কোথায়, আর বৃত্তটা সব মানুষ থেকে মুত্তাকীদের দিকে ছোট হয়ে এল কেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pointing Word, Two Answers",
+          "bn": "একটি ইশারা, দুটি উত্তর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens by saying that the commentators differed over what hadha, this, points to. The first answer is the Qur'an. He records it from al-Hasan, who says simply: this Qur'an, and from Qatadah, who says Allah made this Qur'an a clear statement for people in general. He lists reports from ar-Rabi' and Ibn Jurayj under the same heading, though the one word he gives from each of them, specially, speaks of the recipients. Al-Baghawi, Ibn Kathir and the Muyassar also read the word as the Qur'an.",
+            "bn": "তাবারী শুরুতেই বলেন, হাযা অর্থাৎ 'এ' বলে কী বোঝানো হয়েছে, তা নিয়ে মুফাসসিরদের মধ্যে মতভেদ আছে। প্রথম উত্তর: কুরআন। তিনি এটি বর্ণনা করেন হাসান থেকে, যিনি শুধু বলেন, এই কুরআন। আর কাতাদা থেকে, যিনি বলেন, আল্লাহ এই কুরআনকে সাধারণভাবে সব মানুষের জন্য স্পষ্ট বর্ণনা বানিয়েছেন। একই শিরোনামের নিচে তিনি রাবী' ও ইবন জুরাইজের বর্ণনাও রাখেন। তবে তাঁদের প্রত্যেকের কাছ থেকে যে একটিমাত্র শব্দ তিনি আনেন, 'বিশেষভাবে', তা প্রাপকদের নিয়ে। বাগাভী, ইবন কাসীর ও মুয়াসসারও শব্দটির অর্থ করেন কুরআন।"
+          },
+          {
+            "en": "The second answer is the verse just before: ways have passed before you, so travel the earth and look. At-Tabari records it from Ibn Ishaq, and gives the sense of this view as: this that I have made known to you, company of the Companions, is a clear statement for people. Al-Qurtubi gives the first answer from al-Hasan and others, then brings the second with only the words it is said, naming no one for it.",
+            "bn": "দ্বিতীয় উত্তর: ঠিক আগের আয়াত, যেখানে বলা হয়েছে তোমাদের আগে অনেক রীতি গত হয়েছে, তাই জমিনে ঘুরে দেখো। তাবারী এটি বর্ণনা করেন ইবন ইসহাক থেকে, আর এ মতের ভাব বলেন এভাবে: হে সাহাবীদের দল, এই যা আমি তোমাদের জানালাম, তা মানুষের জন্য স্পষ্ট বর্ণনা। কুরতুবী প্রথম উত্তরটি আনেন হাসান ও অন্যদের নামে। দ্বিতীয়টি আনেন শুধু 'বলা হয়েছে' বলে, কারও নাম নেন না।"
+          },
+          {
+            "en": "As-Sa'di holds both. He first says the pointing is to what Allah brought upon the deniers. Then he allows that it may be to the mighty Qur'an, and he closes: both meanings are true. Ibn Ashur also leaves two doors open: either what has just been said, or something present in the mind when the verse is recited, which is the Qur'an. Both answers stand here beside their holders, and this page prefers neither.",
+            "bn": "সা'দী দুটোই ধরে রাখেন। প্রথমে বলেন, ইশারাটি আল্লাহ মিথ্যা প্রতিপন্নকারীদের উপর যা নামিয়েছিলেন সেদিকে। তারপর বলেন, মহান কুরআনের দিকেও হতে পারে। শেষ কথা তাঁর: দুটি অর্থই সত্য। ইবন আশূরও দুটি পথ খোলা রাখেন: হয় এইমাত্র বলা কথাগুলো, নয়তো আয়াতটি তিলাওয়াতের সময় মনের ভেতর যা হাজির থাকে, অর্থাৎ কুরআন। দুটি উত্তরই এখানে রাখা হলো, যাঁরা দিয়েছেন তাঁদের নামসহ। এ লেখা কোনোটিকে এগিয়ে রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Present to the Ear",
+          "bn": "কানের কাছে যা হাজির"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does choose, and he says why. The view nearer to being right, for him, is that this points to what came before the verse. His reason lies in how the word works. Hadha points to something present, either seen or heard, and here it is something heard, from the verses that have gone before.",
+            "bn": "তাবারী কিন্তু একটি মত বেছে নেন, কারণও বলেন। তাঁর কাছে বেশি সঠিক হলো, 'এ' বলে আয়াতের আগের কথাগুলোর দিকে ইশারা করা হয়েছে। যুক্তিটা শব্দের ব্যবহার থেকে নেওয়া। হাযা ইশারা করে হাজির কোনো কিছুর দিকে, হয় তা চোখে দেখা যায়, নয়তো কানে শোনা যায়। এখানে তা কানে শোনা জিনিস, আগের আয়াতগুলো থেকে।"
+          },
+          {
+            "en": "What he takes the word to cover is wider than a single verse. He describes it as Allah's reminding the believers, His making known to them His limits, and His urging them to hold to obedience and to be patient in striving against His enemies and theirs. Ar-Razi too takes this as what has gone before: Allah's command and prohibition, His promise and His threat, and the clear proofs and signs He mentioned.",
+            "bn": "শব্দটির আওতা তাঁর কাছে একটিমাত্র আয়াতের চেয়ে বড়। তাঁর বর্ণনায় এর মধ্যে আছে মুমিনদের প্রতি আল্লাহর স্মরণ করিয়ে দেওয়া, তাঁর সীমারেখা জানিয়ে দেওয়া, আর আনুগত্যে লেগে থাকতে এবং আল্লাহর ও তাদের শত্রুদের বিরুদ্ধে জিহাদে সবর করতে উৎসাহ দেওয়া। রাযীর কাছেও 'এ' মানে আগে যা গেছে: আল্লাহর আদেশ ও নিষেধ, তাঁর ওয়াদা ও হুঁশিয়ারি, আর যেসব স্পষ্ট প্রমাণ ও নিদর্শনের কথা তিনি বলেছেন।"
+          },
+          {
+            "en": "Az-Zamakhshari offers two ways, both inside the passage. In the first, the verse lays open how badly denial ends, by urging the deniers to look at those who denied before them. In the second, 3:137 may be a parenthesis, and this points back to what was set out about the mindful, those who repent and those who persist in sin. That second way reaches past 3:137 to the lines read at 3:135 and 3:136.",
+            "bn": "যামাখশারী দুটি পথ দেখান, দুটিই এই অংশের ভেতরে। প্রথমটিতে আয়াতটি খুলে দেখায় মিথ্যা প্রতিপন্ন করার পরিণাম কত খারাপ, আর তা করে মিথ্যা প্রতিপন্নকারীদের তাদের আগের লোকদের দিকে তাকাতে উৎসাহ দিয়ে। দ্বিতীয়টিতে ৩:১৩৭ মাঝখানে বলা একটি কথা হতে পারে, আর 'এ' ফিরে যায় মুত্তাকী, তওবাকারী ও গুনাহে অটল লোকদের সম্পর্কে যা বলা হয়েছে সেদিকে। এই দ্বিতীয় পথ ৩:১৩৭ পেরিয়ে পৌঁছায় সেই কথাগুলোতে, যা ৩:১৩৫ ও ৩:১৩৬ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bayan, a Matter Laid Open",
+          "bn": "বায়ান: খুলে বলা কথা"
+        },
+        "p": [
+          {
+            "en": "The word bayan stands in three verses of the Qur'an: here, in 55:4, where Allah teaches the human being bayan, and in 75:19, where the bayan of the Qur'an is said to rest with Him. At-Tabari glosses it here with two words, sharh and tafsir, an opening out and an explaining. He supports this from Ibn Ishaq: this is an explanation for people, if they accept it. Ash-Sha'bi answers from the listener's need. It is a clear statement, he says, out of blindness.",
+            "bn": "বায়ান শব্দটি কুরআনের তিনটি আয়াতে আছে: এখানে, ৫৫:৪ আয়াতে, যেখানে আল্লাহ মানুষকে বায়ান শেখান, আর ৭৫:১৯ আয়াতে, যেখানে কুরআনের বায়ানের দায়িত্ব আল্লাহ নিজের উপর রাখেন। এখানে তাবারী অর্থ করেন দুটি শব্দে, শারহ ও তাফসীর, অর্থাৎ খুলে বলা আর বুঝিয়ে বলা। সমর্থনে আনেন ইবন ইসহাকের কথা: এ হলো মানুষের জন্য ব্যাখ্যা, যদি তারা তা গ্রহণ করে। শা'বী উত্তর দেন শ্রোতার প্রয়োজনের দিক থেকে। তাঁর কথায় এ স্পষ্ট বর্ণনা অন্ধত্ব থেকে বের করে আনে।"
+          },
+          {
+            "en": "Others say what it is that becomes plain. For as-Sa'di it is an evident indication that shows people the truth apart from falsehood. Ibn Kathir says the Qur'an makes matters clear as they really are, and tells how the earlier nations fared with their enemies. Ibn Ashur defines bayan as clarifying, and uncovering the realities of what takes place.",
+            "bn": "কী স্পষ্ট হয়, অন্যেরা তা বলেন। সা'দীর কাছে এ এমন এক প্রকাশ্য দলিল, যা মানুষকে বাতিল থেকে হক আলাদা করে দেখায়। ইবন কাসীর বলেন, কুরআন বিষয়গুলোকে তাদের আসল চেহারায় স্পষ্ট করে, আর জানায় আগের জাতিগুলোর সঙ্গে তাদের শত্রুদের কী ঘটেছিল। ইবন আশূরের সংজ্ঞায় বায়ান হলো স্পষ্ট করা, আর যা ঘটে তার আসল রূপ উন্মোচন করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shown the Road, Held Back",
+          "bn": "পথ দেখানো, পা ফেরানো"
+        },
+        "p": [
+          {
+            "en": "Huda comes next. At-Tabari explains it as pointing to the way of truth and the path of the religion. Ash-Sha'bi and al-Baghawi both say: out of misguidance. Ibn Ashur calls it directing people to where their good lies, now and in time to come, and Ibn Kathir places it within: guidance for your hearts. How one Book is called guidance for the mindful in 2:2 and for mankind in 2:185 is told in the reflection on 2:2.",
+            "bn": "এরপর হুদা। তাবারীর ব্যাখ্যায় এ হলো হকের পথ ও দ্বীনের রাস্তা দেখিয়ে দেওয়া। শা'বী ও বাগাভী দুজনেই বলেন: গোমরাহি থেকে। ইবন আশূরের ভাষায় এ হলো মানুষকে তার কল্যাণের দিকে পথ দেখানো, এখনকার জন্যও, সামনের জন্যও। আর ইবন কাসীর একে রাখেন ভেতরে: তোমাদের অন্তরের জন্য হিদায়াত। একই কিতাবকে ২:২ আয়াতে মুত্তাকীদের আর ২:১৮৫ আয়াতে সব মানুষের হিদায়াত বলা হলো কেন, সে কথা আছে ২:২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Maw'iza divides them a little. At-Tabari reads it as a reminding of what is right and sound, and ash-Sha'bi says: out of ignorance. The Muyassar speaks of a reminder at which the hearts of the mindful are humbled. Ibn Kathir's word is sharper, zajir, something that restrains, and Ibn Ashur says warning and putting in fear. The fuller study of the word is in the reflection on 10:57.",
+            "bn": "মাওইযা নিয়ে তাঁদের কথায় কিছুটা ফারাক আছে। তাবারী পড়েন সঠিক ও সোজা পথের কথা মনে করিয়ে দেওয়া হিসেবে। শা'বী বলেন: অজ্ঞতা থেকে। মুয়াসসার বলে এমন স্মরণের কথা, যাতে মুত্তাকীদের অন্তর বিনীত হয়। ইবন কাসীরের শব্দটা আরও কড়া, যাজির, যা মানুষকে ঠেকিয়ে রাখে। ইবন আশূর বলেন সাবধান করা ও ভয় দেখানো। শব্দটি নিয়ে বিস্তারিত কথা আছে ১০:৫৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Kind With Two Inside",
+          "bn": "এক শ্রেণি, ভেতরে দুই ভাগ"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi insists that the three nouns cannot be one thing said three times, since joining words with and requires that they differ. In his first way of telling them apart, bayan is the indication that removes a confusion after it has arisen, and it is general. Guidance is a statement of the right road, so that it is walked instead of the road of error. Admonition is speech that restrains from what should not be done in religion. So bayan is the genus, with two kinds beneath it.",
+            "bn": "রাযীর জোর কথা, তিনটি শব্দ একই জিনিসের তিনবার বলা হতে পারে না। 'আর' দিয়ে জোড়া দিলে জিনিসগুলো আলাদা হতে হয়। পার্থক্যের প্রথম ব্যাখ্যায় তিনি বলেন, বায়ান হলো সেই দলিল, যা সংশয় দেখা দেওয়ার পর তা দূর করে, আর তা ব্যাপক। হিদায়াত হলো সঠিক পথের বর্ণনা, যাতে ভুল পথ ছেড়ে সেই পথে চলা হয়। মাওইযা হলো সেই কথা, যা দ্বীনের পথে অনুচিত কাজ থেকে ঠেকিয়ে রাখে। তাই বায়ান হলো মূল শ্রেণি, বাকি দুটি তার ভেতরের দুই ভাগ।"
+          },
+          {
+            "en": "His second way turns on the result. Bayan is the indication itself; huda is the indication on condition that it actually brings someone to be guided. A signpost is not the same as a traveller who has turned by it. The picture is ours; the distinction is his, and for it he refers back to his discussion of 2:2.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটি ফলাফল ধরে। বায়ান হলো দলিল নিজে, আর হুদা হলো সেই দলিল, তবে শর্ত হলো তা সত্যিই কাউকে হিদায়াতে পৌঁছে দেবে। রাস্তার ফলক আর ফলক দেখে মোড় নেওয়া পথিক এক কথা নয়। উপমাটি আমাদের, কিন্তু পার্থক্যটি তাঁর, আর এর জন্য তিনি পাঠককে ফেরত পাঠান ২:২ আয়াতে নিজের আলোচনার দিকে।"
+          },
+          {
+            "en": "Ibn Ashur tries the three nouns on 3:137, if that is what this points to. It is a statement of what they had overlooked: victory and a good end do not always go together, nor defeat and a bad one. It is guidance, so that they draw results from their causes, the true cause of success being soundness and uprightness. It is admonition, so that they beware of corruption and are not deceived as 'Ad were, who said: who is mightier than us in strength? (41:15)",
+            "bn": "'এ' যদি ৩:১৩৭ আয়াতের দিকে ইশারা হয়, তবে তিনটি শব্দ তাতে কীভাবে বসে, ইবন আশূর তা দেখান। এ বায়ান, কারণ তারা একটি কথা খেয়াল করেনি: জয় মানেই ভালো পরিণাম নয়, পরাজয় মানেই মন্দ পরিণাম নয়। এ হিদায়াত, যাতে তারা কারণ থেকে ফল খুঁজে নিতে শেখে, আর সাফল্যের আসল কারণ হলো সততা ও সরল পথে অটল থাকা। এ মাওইযা, যাতে তারা ফাসাদ থেকে সাবধান থাকে, আর আদের মতো ধোঁকায় না পড়ে, যারা বলেছিল: শক্তিতে আমাদের চেয়ে প্রবল কে? (৪১:১৫)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to All, Taken by Some",
+          "bn": "বলা সবাইকে, নিল কেউ কেউ"
+        },
+        "p": [
+          {
+            "en": "Qatadah says Allah made it a statement for people in general, and guidance and admonition for the mindful in particular. Al-Baghawi says the same in fewer words. The Muyassar and as-Sa'di give the reason: the mindful are the ones who benefit. The signs guide them to the right way, as-Sa'di says, and hold them back from the road of error, while for the rest it stays a statement by which Allah's proof stands.",
+            "bn": "কাতাদা বলেন, আল্লাহ একে সাধারণভাবে সব মানুষের জন্য স্পষ্ট বর্ণনা, আর বিশেষভাবে মুত্তাকীদের জন্য হিদায়াত ও উপদেশ বানিয়েছেন। বাগাভী আরও কম শব্দে একই কথা বলেন। কারণটা বলে মুয়াসসার, বলেন সা'দীও: উপকার নেয় মুত্তাকীরাই। সা'দীর কথায়, আয়াতগুলো তাদের সঠিক পথ দেখায় আর ভুল পথ থেকে ফেরায়। বাকিদের জন্য তা বর্ণনাই থাকে, যার মাধ্যমে আল্লাহর প্রমাণ দাঁড়িয়ে যায়।"
+          },
+          {
+            "en": "Ibn Ishaq, in at-Tabari's record, describes the mindful as those who obeyed Me and knew My command. Az-Zamakhshari hears something still said to the other side: while it is a statement and a notice to the deniers, it is added firmness and admonition for those believers who were mindful. On his reading, then, the deniers too are still being spoken to; the sentence has not turned away from them.",
+            "bn": "মুত্তাকী কারা, তাবারীর বর্ণনায় ইবন ইসহাক বলেন: যারা আমার আনুগত্য করেছে আর আমার আদেশ চিনেছে। যামাখশারী এতে অন্য পক্ষের জন্যও কথা শুনতে পান: মিথ্যা প্রতিপন্নকারীদের জন্য এ যেমন বর্ণনা ও সতর্কবার্তা, তেমনি মুত্তাকী মুমিনদের জন্য বাড়তি দৃঢ়তা ও উপদেশ। তাঁর পাঠে তাই মিথ্যা প্রতিপন্নকারীদের সঙ্গেও কথা বলা থামেনি, বাক্যটি তাদের দিক থেকে মুখ ফেরায়নি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse names who takes the benefit; it does not name anyone who may not come. It licenses nothing against any living person or community, and no reader can use it to rule that another is past guidance, or that he himself is. The word mindful is not closed to those who have fallen, either. At-Tabari counts among the mindful of 3:133 the people of 3:135, who did wrong, remembered Allah and asked His forgiveness.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। উপকার কারা নেয়, আয়াতটি তাদের নাম বলে। কে আসতে পারবে না, এমন কারও নাম বলে না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এর জোরে কেউ রায় দিতে পারে না যে অমুকের আর হিদায়াত হবে না, কিংবা তার নিজের হবে না। মুত্তাকী শব্দটিও পড়ে যাওয়া মানুষের জন্য বন্ধ নয়। ৩:১৩৫ আয়াতে যারা অন্যায় করে ফেলে আল্লাহকে স্মরণ করেছে আর মাগফিরাত চেয়েছে, তাবারী তাদের ৩:১৩৩ আয়াতের মুত্তাকীদের মধ্যেই গোনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Admonitions, Two Narrations",
+          "bn": "চার জায়গায় উপদেশ, দুটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The phrase maw'iza for the mindful comes in four verses: here, in 2:66 after a punishment made into a lesson, in 5:46 of the Gospel given to 'Isa (AS), and in 24:34. In 5:46 it is paired with guidance, as here, and at-Tabari explains it there as restraining them from what Allah dislikes towards what He loves.",
+            "bn": "'মুত্তাকীদের জন্য মাওইযা' কথাটি এসেছে চারটি আয়াতে: এখানে, ২:৬৬ আয়াতে এক শাস্তিকে শিক্ষা বানানোর পর, ৫:৪৬ আয়াতে ঈসা (আঃ)-কে দেওয়া ইনজীল সম্পর্কে, আর ২৪:৩৪ আয়াতে। ৫:৪৬ আয়াতে এখানকার মতোই তা হিদায়াতের সঙ্গে জোড়া। তাবারী সেখানে ব্যাখ্যা করেন: আল্লাহ যা অপছন্দ করেন তা থেকে ফিরিয়ে তিনি যা ভালোবাসেন সেদিকে নেওয়া।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse. Two general narrations, both placed by al-Bukhari in his Sahih, stand near its words. In number 79, Abu Musa relates how the Prophet ﷺ likened guidance and knowledge to one rain on different kinds of ground; the wording is in the reflection on 13:17. In number 68, Ibn Mas'ud uses this verse's own word: the Prophet ﷺ spaced out his maw'iza so that they would not grow weary. That wording is at 16:125.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়ে না। দুটি সাধারণ বর্ণনা এর শব্দগুলোর কাছাকাছি। দুটিই বুখারী তাঁর সহীহ গ্রন্থে রেখেছেন। ৭৯ নম্বরে আবু মূসা বর্ণনা করেন, নবী ﷺ হিদায়াত ও ইলমের তুলনা দিয়েছেন নানা রকম জমিনে পড়া একই বৃষ্টির সঙ্গে। এর পুরো ভাষ্য আছে ১৩:১৭ আয়াতের আলোচনায়। ৬৮ নম্বরে ইবন মাসউদ এ আয়াতেরই শব্দ ব্যবহার করেন: নবী ﷺ বিরতি দিয়ে দিয়ে মাওইযা করতেন, যাতে তাঁরা ক্লান্ত না হন। সেই ভাষ্য আছে ১৬:১২৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As If Said to Me",
+          "bn": "যেন আমাকেই বলা"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reading, not the commentators'. The verse does not say that this is a statement about people. It says for people, and then for the mindful, and each time someone stands at the receiving end. So a reader can take the three nouns as three questions. What has been made plain to me here? Which way does it turn me? What is it holding me back from?",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের পাঠ, মুফাসসিরদের নয়। আয়াতটি বলে না যে এ হলো মানুষ সম্পর্কে বর্ণনা। বলে মানুষের জন্য, তারপর মুত্তাকীদের জন্য। প্রতিবারই কেউ একজন আছে, যার হাতে তা পৌঁছায়। তাই তিনটি শব্দকে পাঠক তিনটি প্রশ্ন হিসেবে নিতে পারেন। এখানে আমার কাছে কী স্পষ্ট করা হলো? তা আমাকে কোন দিকে ফেরাচ্ছে? আমাকে কী থেকে আটকাচ্ছে?"
+          },
+          {
+            "en": "Ibn Ashur says the sentence takes in those who were present and the generations who come after them. On his words, today's reader is not overhearing someone else's lesson. The order of the verses may teach something too, and this again is only our observation: the wounded were shown something before they were told not to grieve. Someone in a hard season could try it: before asking to feel better, ask what has been made plain, and take one step the way it points.",
+            "bn": "ইবন আশূর বলেন, বাক্যটি তখনকার উপস্থিত শ্রোতাদের যেমন ধরে, তেমনি ধরে তাদের পরে আসা প্রজন্মগুলোকেও। তাঁর কথা মানলে আজকের পাঠক অন্যের পাঠ আড়াল থেকে শুনছেন না। আয়াতগুলোর ক্রমেও হয়তো একটি শিক্ষা আছে, আর এটিও শুধু আমাদের লক্ষ করা কথা: আহতদের দুঃখ করতে মানা করার আগে তাদের কিছু দেখানো হয়েছে। কঠিন সময়ে কেউ এই ক্রমটা নিজের জীবনে চেষ্টা করতে পারেন। মন ভালো করার উপায় খোঁজার আগে ভাবুন, কী স্পষ্ট করা হলো, আর তা যে দিকে দেখায় সে দিকে এক পা এগোন।"
+          }
+        ]
+      }
+    ]
+  },
   "3:139": {
     "sections": [
       {
