@@ -68105,6 +68105,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the life you have already been given convince you of the Day you will be gathered for, and begin getting ready for it now.",
     "lessonBn": "যে জীবন আপনি পেয়েই গেছেন, তা দেখেই একত্র হওয়ার সেই দিনটিকে সত্য বলে মেনে নিন, আর তার প্রস্তুতি এখনই শুরু করুন।"
+  },
+  "54:9": {
+    "reflectionEn": "One man, two names. His people called him a madman. His Lord, in the same verse, calls him Our servant, and says it first. The verse gives no sign that they answered what he had told them. They said something about him instead, and he was driven back. It is an old and easy way to deal with a truth we do not want: rename the one who carries it. I know it from both sides. I have been waved away with a label, and I have reached for one when I had no reply. When the next hard word comes to me, will I weigh the word, or only its speaker? And whose name for me am I living by?",
+    "reflectionBn": "একজন মানুষ, দুটি পরিচয়। তাঁর কওম তাঁকে বলল পাগল। একই আয়াতে তাঁর রব তাঁকে বলছেন আমার বান্দা, আর বলছেন তাদের কথা আসার আগেই। তিনি তাদের যা বলেছিলেন, তারা তার জবাব দিয়েছে এমন কোনো ইঙ্গিত আয়াতে নেই। জবাবের বদলে তারা তাঁকে নিয়ে একটা কথা বলে দিল, আর তাঁকে ধমকে তাড়ানো হল। যে সত্য আমরা চাই না, তাকে সামলানোর এ এক পুরোনো আর সহজ উপায়: যে তা বয়ে আনে, তার একটা নাম দিয়ে দাও। দুই দিক থেকেই ব্যাপারটা আমার চেনা। তকমা দিয়ে আমাকে উড়িয়ে দেওয়া হয়েছে, আবার জবাব খুঁজে না পেয়ে আমিও তকমা হাতে তুলে নিয়েছি। এরপর যখন কোনো কঠিন কথা আমার কাছে আসবে, আমি কি কথাটা ওজন করব, নাকি শুধু মানুষটাকে? আর আমি বেঁচে আছি কার দেওয়া পরিচয় নিয়ে?",
+    "pointsEn": [
+      "Whose advice have I dismissed lately by describing the person instead of answering the point?",
+      "Which reminder did I refuse before I had even heard it through?",
+      "What label have others given me that I still carry, and does it matter more to me than being called a servant of Allah?",
+      "When I am mocked for something true, is my first speech to those who mock, or to my Lord?",
+      "Have I ever repeated a label about someone without knowing what they had actually said?"
+    ],
+    "pointsBn": [
+      "ইদানীং কার পরামর্শ আমি উড়িয়ে দিয়েছি, কথার জবাব না দিয়ে মানুষটাকে নিয়ে মন্তব্য করে?",
+      "কোন উপদেশটা আমি পুরোটা শোনার আগেই ফিরিয়ে দিয়েছি?",
+      "অন্যের দেওয়া কোন তকমা আমি এখনো বয়ে বেড়াচ্ছি? আল্লাহর বান্দা পরিচয়ের চেয়ে সেটা কি আমার কাছে বড় হয়ে গেছে?",
+      "সত্য কোনো কিছুর জন্য বিদ্রূপ শুনলে আমার প্রথম কথাটা কি বিদ্রূপকারীদের সঙ্গে হয়, নাকি আমার রবের সঙ্গে?",
+      "কেউ আসলে কী বলেছে তা না জেনেই কি আমি কখনো তার গায়ে লাগানো তকমা মুখে মুখে ছড়িয়েছি?"
+    ],
+    "lessonEn": "Answer what is said to you, not the person who says it; and when people give you a hurtful name, remember that Allah calls the one they mocked His servant.",
+    "lessonBn": "কেউ কিছু বললে মানুষটাকে নয়, তার কথাটা বিচার করুন। আর লোকে কষ্টের নামে ডাকলে মনে রাখুন, যাঁকে তারা বিদ্রূপ করেছিল, আল্লাহ তাঁকে বলেছেন নিজের বান্দা।"
   }
 };
 

@@ -751,6 +751,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "The First of the Old Cases",
+          "bn": "পুরোনো ঘটনাগুলোর প্রথমটি"
+        },
+        "p": [
+          {
+            "en": "Kadhdhabat qablahum qawmu Nuhin fa-kadhdhabu 'abdana wa-qalu majnunun wa-zdujir: before them the people of Nuh denied; they denied Our servant and said, a madman, and he was driven back. Nine Arabic words, and the scene has changed. Up to 54:8 the surah was speaking of those who called a sign passing magic, and of the Day they will find hard. Now it turns to the first of the past peoples it tells of, the people of Nuh (AS).",
+            "bn": "কাযযাবাত কাবলাহুম কাওমু নূহিন ফাকাযযাবূ আবদানা ওয়া কালূ মাজনূনুন ওয়াযদুজির: তাদের আগে নূহের কওমও অস্বীকার করেছিল। তারা আমার বান্দাকে অস্বীকার করল, বলল পাগল, আর তাঁকে ধমকে তাড়ানো হল। আরবিতে নয়টি শব্দ, আর এতেই দৃশ্য বদলে যায়। ৫৪:৮ পর্যন্ত কথা চলছিল তাদের নিয়ে, যারা নিদর্শন দেখে বলেছিল চলমান জাদু, আর সেই দিন নিয়ে, যা তাদের কাছে কঠিন ঠেকবে। এবার সূরা ফেরে অতীতের জাতিগুলোর দিকে। সবার আগে আসে নূহ (আঃ)-এর কওম।"
+          },
+          {
+            "en": "At-Tabari hears a threat in that turn. He calls the verse a wa'id from Allah, a warning of punishment to the idolaters of Makkah and to all the others to whom Muhammad ﷺ was sent, over their denial of him. Unless they turn back, he writes, Allah will bring on them what He brought on the nations whose stories this surah tells, and He will save His Prophet and those who believe in him, as He saved the messengers before him and their followers. What threatens the deniers is, in the same breath, a promise to the believers.",
+            "bn": "এই মোড় ঘোরার মধ্যে তাবারী হুঁশিয়ারি শুনতে পান। তিনি আয়াতটিকে বলেন আল্লাহর পক্ষ থেকে ওয়াঈদ, অর্থাৎ শাস্তির সতর্কবাণী। এর লক্ষ্য মক্কার মুশরিকরা, আর মুহাম্মদ ﷺ-কে যাদের কাছে পাঠানো হয়েছে তাদের বাকি সবাই, কারণ তারা তাঁকে অস্বীকার করছিল। তাবারী লেখেন, তারা ফিরে না এলে এই সূরায় বর্ণিত জাতিগুলোর উপর যা নেমেছিল, তাদের উপরও আল্লাহ তা-ই নামাবেন। আর নবী ও তাঁর উপর ঈমান আনা মানুষদের তিনি বাঁচাবেন, যেমন আগের রাসূল ও তাঁদের অনুসারীদের বাঁচিয়েছিলেন। অস্বীকারকারীদের জন্য যা হুমকি, মুমিনদের জন্য সেটাই প্রতিশ্রুতি।"
+          },
+          {
+            "en": "Al-Qurtubi hears comfort. Allah mentions a number of the events of past nations, he says, to put the Prophet ﷺ at ease and to console him: ta'nisan and ta'ziyatan are his words. As-Sa'di stands nearer to at-Tabari. Having described those who denied His Messenger, on whom the signs had no effect, Allah warned them and made them fear the punishments of earlier deniers. These need not be rival readings. The word them in before them means the Prophet's own people, as al-Qurtubi says. They are listening to this story, and so is he.",
+            "bn": "কুরতুবী শোনেন সান্ত্বনা। তিনি বলেন, আল্লাহ অতীতের জাতিগুলোর বেশ কিছু ঘটনা এনেছেন নবী ﷺ-এর মন হালকা করতে আর তাঁকে সান্ত্বনা দিতে। তাঁর নিজের শব্দ দুটি হল তা'নীস ও তা'যিয়া। সা'দী তাবারীর কাছাকাছি। রাসূলকে যারা অস্বীকার করেছে, নিদর্শন যাদের কোনো কাজে আসে না, তাদের অবস্থা বলার পর আল্লাহ তাদের সতর্ক করলেন, আগের অস্বীকারকারীদের শাস্তির কথা বলে ভয় দেখালেন। দুই পাঠকে পরস্পরের প্রতিপক্ষ ভাবার দরকার নেই। কুরতুবীর কথামতো, 'তাদের আগে' বলতে নবীর নিজের কওমের আগে। এ কাহিনি তারাও শুনছে, তিনিও শুনছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denied, So They Denied",
+          "bn": "অস্বীকারের পরে আবার অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "The verse says its verb twice: kadhdhabat, the people of Nuh denied, and then fa-kadhdhabu, so they denied Our servant. Al-Qurtubi passes on a question from az-Zamakhshari: what does the second add after the first? The first answer is about repetition. They denied him with one denial on the heels of another; whenever a generation of deniers passed away, another generation of deniers followed it. On this reading the second verb is time going by, with the same refusal taken up again by those who came next.",
+            "bn": "আয়াতে একই ক্রিয়া এসেছে দুবার। প্রথমে কাযযাবাত, নূহের কওম অস্বীকার করল। তারপর ফাকাযযাবূ, তারা আমার বান্দাকে অস্বীকার করল। কুরতুবী এখানে যামাখশারীর একটি প্রশ্ন তুলে আনেন: প্রথমবারের পর দ্বিতীয়বার বলায় নতুন কী পাওয়া গেল? প্রথম উত্তর পুনরাবৃত্তি নিয়ে। তারা তাঁকে অস্বীকার করেছে একবারের পিঠে আরেকবার। অস্বীকারকারীদের এক প্রজন্ম চলে গেলে তার জায়গা নিয়েছে অস্বীকারকারী আরেক প্রজন্ম। এভাবে পড়লে দ্বিতীয় ক্রিয়াটি যেন সময়ের বয়ে চলা, যেখানে পরের লোকেরা একই প্রত্যাখ্যান আবার হাতে তুলে নেয়।"
+          },
+          {
+            "en": "The second answer is about cause. The people of Nuh denied the messengers, so they denied Our servant: since they rejected messengers and refused prophethood from the root, they denied Nuh, because he was one of the messengers. The small fa, so, then carries a reason. On this reading they did not weigh one man and find him wanting; the refusal was older than the meeting. The wording of 26:105 sits easily beside it, though al-Qurtubi does not cite it here: the people of Nuh denied the messengers, in the plural.",
+            "bn": "দ্বিতীয় উত্তর কারণ নিয়ে। নূহের কওম রাসূলদেরই অস্বীকার করত, তাই আমার বান্দাকেও অস্বীকার করল। তারা রাসূলদের মানত না, নবুয়তকেই গোড়া থেকে প্রত্যাখ্যান করত। নূহ যেহেতু রাসূলদের একজন, তাঁকেও তারা মানল না। ছোট্ট ফা হরফটি তখন কারণ বয়ে আনে। এভাবে পড়লে বোঝা যায়, তারা একজন মানুষকে যাচাই করে অযোগ্য পায়নি। তাঁর সঙ্গে দেখা হওয়ার আগে থেকেই প্রত্যাখ্যানটা তৈরি ছিল। ২৬:১০৫ আয়াতের ভাষা এর সঙ্গে সহজেই মেলে, যদিও কুরতুবী এখানে সেটি আনেন না: নূহের কওম রাসূলদের অস্বীকার করেছিল, বহুবচনে।"
+          },
+          {
+            "en": "Others hear the second clause as telling how the denial was done. Ibn Kathir explains it as sarrahu lahu bi-t-takdhib: they declared their denial to him openly, and accused him of madness. At-Tabari ties it to a moment: they denied Our servant Nuh when We sent him to them, just as Quraysh denied you when you brought them the truth from Us. Al-Qurtubi, for his part, reports the two answers side by side and does not choose between them, and this reflection leaves them as he does.",
+            "bn": "অন্যরা দ্বিতীয় বাক্যাংশে শোনেন অস্বীকারটা কীভাবে হয়েছিল তার বিবরণ। ইবন কাসীরের ব্যাখ্যা, সাররাহূ লাহূ বিত-তাকযীব: তারা তাঁর মুখের উপর খোলাখুলি অস্বীকার জানিয়ে দিল, আর তাঁকে পাগল বলে অপবাদ দিল। তাবারী একে বাঁধেন একটি মুহূর্তের সঙ্গে: আমি যখন আমার বান্দা নূহকে তাদের কাছে পাঠালাম, তখন তারা তাঁকে অস্বীকার করল, ঠিক যেমন আপনি আমার কাছ থেকে সত্য নিয়ে এলে কুরাইশ আপনাকে অস্বীকার করেছে। কুরতুবী উত্তর দুটি পাশাপাশি রেখে দেন, কোনোটি বেছে নেন না। এই আলোচনাও তা-ই করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Our Servant, Their Madman",
+          "bn": "আমার বান্দা, তাদের চোখে পাগল"
+        },
+        "p": [
+          {
+            "en": "One man is given two names in this verse. Allah calls him 'abdana, Our servant. His people call him majnun, a madman. The commentators identify the servant in a word, Nuh, and move on, so what follows is our own observation and not theirs. The people are introduced through his name, qawmu Nuh, the people of Nuh; yet when he himself enters the sentence, the name gives way to a relation. What he is to Allah stands in the text before what they called him.",
+            "bn": "এক আয়াতে একই মানুষের দুটি পরিচয়। আল্লাহ তাঁকে বলছেন আবদানা, আমার বান্দা। তাঁর কওম বলছে মাজনূন, পাগল। বান্দাটি যে নূহ, তাফসীরকারেরা এক কথায় তা জানিয়ে এগিয়ে যান। তাই এরপরের কথাটুকু আমাদের নিজেদের পর্যবেক্ষণ, তাঁদের নয়। কওমের পরিচয় দেওয়া হয়েছে তাঁর নাম দিয়ে, কাওমু নূহ, নূহের কওম। অথচ তিনি নিজে যখন বাক্যে এলেন, তখন নামের জায়গায় এল সম্পর্ক। লোকে তাঁকে কী বলেছে, তার আগেই আয়াতে লেখা হয়ে গেছে আল্লাহর কাছে তিনি কে।"
+          },
+          {
+            "en": "The Qur'an uses the same word of him elsewhere. In 17:3 he was a grateful servant. In 37:81 he was one of Our believing servants. In 66:10 he and Lut (AS) are two of Our righteous servants. In al-Bukhari (3340), from Abu Hurayra (RA), people seeking intercession on the Day of Resurrection remind Nuh that Allah gave him the name of a thankful servant. None of the commentaries read here attaches that narration to this verse; the reflection on 11:25 carries its words.",
+            "bn": "কুরআন তাঁর বেলায় এই শব্দ আরও ব্যবহার করেছে। ১৭:৩ আয়াতে তিনি কৃতজ্ঞ বান্দা। ৩৭:৮১ আয়াতে তিনি আমার মুমিন বান্দাদের একজন। ৬৬:১০ আয়াতে তিনি ও লূত (আঃ) আমার নেক বান্দাদের মধ্যে দুজন। বুখারীতে (৩৩৪০) আবু হুরায়রা (রাঃ)-এর বর্ণনায় আছে, কিয়ামতের দিন সুপারিশ খুঁজতে আসা মানুষ নূহকে মনে করিয়ে দেবে যে আল্লাহ তাঁর নাম দিয়েছেন কৃতজ্ঞ বান্দা। এখানে পড়া কোনো তাফসীর বর্ণনাটিকে এ আয়াতের সঙ্গে যুক্ত করেনি। তার ভাষ্য আছে ১১:২৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Took Reason to Be",
+          "bn": "যুক্তি বলতে তারা যা বুঝত"
+        },
+        "p": [
+          {
+            "en": "Why madness, of all charges? As-Sa'di answers from inside their own thinking. They claimed that the shirk they and their fathers followed was what reason pointed to, and that what Nuh (AS) brought was ignorance and error, such as comes only from madmen. He sets the charge in its story. Nuh, whom he calls the first messenger Allah sent to a people who worshipped idols, called them to worship Allah alone. They refused, and told each other, in the words of 71:23, never to leave their gods, naming five of them.",
+            "bn": "এত অপবাদ থাকতে পাগল কেন? সা'দী উত্তর খোঁজেন তাদের নিজেদের চিন্তার ভেতরে। তাদের দাবি ছিল, তারা আর তাদের বাপ-দাদারা যে শিরক করে আসছে, বুদ্ধি সেদিকেই পথ দেখায়। আর নূহ (আঃ) যা এনেছেন তা মূর্খতা ও ভ্রান্তি, পাগল ছাড়া কারও মুখ থেকে এমন কথা বেরোয় না। সা'দী অপবাদটিকে কাহিনির ভেতরে বসিয়ে দেখান। মূর্তিপূজারি কোনো জাতির কাছে আল্লাহর পাঠানো প্রথম রাসূল বলে তিনি নূহের পরিচয় দেন। নূহ তাদের ডাকলেন এক আল্লাহর ইবাদতে। তারা মানল না। ৭১:২৩ আয়াতের ভাষায় একে অন্যকে বলল উপাস্যদের কখনো না ছাড়তে, আর পাঁচটির নামও বলল।"
+          },
+          {
+            "en": "As-Sa'di's verdict is that they lied in this and turned settled truths upside down. What Nuh brought was the firm truth that guides sound minds; the ignorance and error were theirs. On 23:25, where the same people call Nuh a man with madness in him, he notices something more. Just before it, in 23:24, they had accused him of wanting to rise above them. That charge, he argues, grants him a mind clever enough to plot against them. How, he asks, can it be fitted together with the claim that he is mad?",
+            "bn": "সা'দীর রায়, এ দাবিতে তারা মিথ্যা বলেছে, প্রতিষ্ঠিত সত্যকে উল্টে দিয়েছে। নূহ যা এনেছিলেন সেটাই অটল সত্য, সুস্থ বুদ্ধিকে যা পথ দেখায়। মূর্খতা আর ভ্রান্তি ছিল তাদের দিকেই। ২৩:২৫ আয়াতে এই লোকেরাই নূহকে বলে এমন মানুষ, যাকে পাগলামিতে পেয়েছে। সেখানে সা'দী আরেকটি জিনিস লক্ষ করেন। ঠিক আগে, ২৩:২৪ আয়াতে তারা অভিযোগ করেছিল, তিনি তাদের উপরে উঠতে চান। সা'দীর যুক্তি, এ অভিযোগ মানলে ধরে নিতে হয় তাদের বিরুদ্ধে কৌশল আঁটার মতো বুদ্ধি তাঁর আছে। তাহলে তিনি পাগল, এই দাবির সঙ্গে সেটা মেলে কীভাবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rebuked by Slur or by Threat",
+          "bn": "ধমকটা অপবাদে, নাকি হুমকিতে"
+        },
+        "p": [
+          {
+            "en": "The verse ends on wa-zdujir, and at-Tabari says the interpreters differed over how Nuh was rebuked. The first view is Mujahid's, and at-Tabari brings it by several chains: ustutira jununan, he was carried off by madness (our translation). At-Tabari introduces the view with a useful line: their rebuke of him was that they said this. On that account the insult was itself the blow. They pushed him back by what they called him.",
+            "bn": "আয়াত শেষ হয় ওয়াযদুজির শব্দে। তাবারী বলেন, নূহকে কীভাবে ধমকানো হয়েছিল তা নিয়ে ব্যাখ্যাকারদের মধ্যে মতভেদ আছে। প্রথম মত মুজাহিদের, তাবারী তা এনেছেন কয়েকটি সনদে: উসতুতীরা জুনূনান, পাগলামি তাঁকে উড়িয়ে নিয়েছে (আমাদের অনুবাদ)। মতটির শুরুতে তাবারী একটি কাজের কথা বলে দেন: তাঁকে তাদের ধমকানোটা ছিল এ কথা বলাই। এ হিসাবে অপবাদটাই ছিল আঘাত। যে নামে তারা তাঁকে ডাকল, তা দিয়েই তাঁকে ঠেলে সরাতে চাইল।"
+          },
+          {
+            "en": "The second view is Ibn Zayd's. They accused him, rebuked him and threatened that he would be among al-marjumin if he did not comply; and he recited 26:116, where Nuh's people say it. At-Tabari's own heading for this view is that their rebuke was a threat of abuse, and of being pelted with ugly speech. Whether al-marjumin means stones, death or insults is disputed, and the reflection on 26:117 sets out who said what. For this verse the point is narrower: on Ibn Zayd's view a threat was added to the slur.",
+            "bn": "দ্বিতীয় মত ইবন যায়দের। তারা তাঁকে অপবাদ দিল, ধমকাল, আর হুমকি দিল যে কথা না শুনলে তিনি মারজূমীনের একজন হবেন। এরপর ইবন যায়দ ২৬:১১৬ আয়াত পড়লেন, যেখানে নূহের কওম এ কথাই বলে। মতটির শিরোনামে তাবারী লেখেন, তাদের ধমক ছিল গালির হুমকি, কুৎসিত কথা ছুড়ে মারার হুমকি। মারজূমীন মানে পাথর, মৃত্যু না গালি, তা নিয়ে মতভেদ আছে। কে কী বলেছেন, ২৬:১১৭ আয়াতের আলোচনায় তা সাজানো আছে। এ আয়াতের জন্য কথাটা আরও ছোট: ইবন যায়দের মতে অপবাদের সঙ্গে হুমকিও যোগ হয়েছিল।"
+          },
+          {
+            "en": "Ibn Kathir gives both and says of Ibn Zayd's view that it is well directed and good. Al-Baghawi puts the rebuke first, by abuse and threat, to turn Nuh from his call and his words, and then adds Mujahid's gloss. The Muyassar and Ma'arif al-Qur'an explain the word only as rebuke and threat, and as-Sa'di says his people rebuked him and were harsh with him when he called them to Allah. At-Tabari records the two views and, in this passage, does not say which he prefers.",
+            "bn": "ইবন কাসীর দুটি মতই আনেন, আর ইবন যায়দের মত সম্পর্কে বলেন, এটি সঙ্গত ও সুন্দর। বাগাভী আগে রাখেন ধমকের অর্থ: গালি ও হুমকি দিয়ে নূহকে তাঁর দাওয়াত ও কথা থেকে ফেরানোর চেষ্টা। তারপর যোগ করেন মুজাহিদের ব্যাখ্যা। মুয়াসসার ও মাআরিফুল কুরআন শব্দটিকে শুধু ধমক ও হুমকি অর্থেই ব্যাখ্যা করে। সা'দী বলেন, তিনি আল্লাহর দিকে ডাকলে তাঁর কওম তাঁকে ধমকাত, রূঢ় আচরণ করত। তাবারী মত দুটি লিপিবদ্ধ করেন, তবে কোনটি তাঁর পছন্দ, এ জায়গায় তা বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Without Its Doers",
+          "bn": "কর্তার নাম নেই যে ক্রিয়ায়"
+        },
+        "p": [
+          {
+            "en": "The word shares its root with muzdajar in 54:4, and the reflection there explains its letters. Al-Qurtubi looks at its voice. The verb is passive: he was driven back, and by whom is left unsaid. He first explains what Nuh was being driven from: he was rebuked away from his claim to prophethood, with insults and the threat of killing. Then he reports a view, introduced only by it has been said, that the passive form was used because the word falls at the end of a verse. The sound of the ending, on that view, is what called for this form.",
+            "bn": "৫৪:৪ আয়াতের মুযদাজার আর এই শব্দের ধাতু একই, হরফের ব্যাখ্যা আছে সেখানকার আলোচনায়। কুরতুবীর নজর ক্রিয়ার রূপে। ক্রিয়াটি কর্মবাচ্যের: তাঁকে ধমকে তাড়ানো হল, কিন্তু কে তাড়াল তা বলা নেই। নূহকে কী থেকে সরানোর চেষ্টা হচ্ছিল, কুরতুবী আগে সেটা বলেন: গালি আর হত্যার হুমকি দিয়ে তাঁকে নবুয়তের দাবি থেকে ফেরানোর চেষ্টা। এরপর তিনি একটি মত আনেন, শুধু 'বলা হয়' কথাটি দিয়ে। শব্দটি আয়াতের শেষে পড়েছে বলেই নাকি কর্মবাচ্য ব্যবহার হয়েছে। এ মতে আয়াতের শেষের ধ্বনিই এই রূপটি চেয়েছে।"
+          },
+          {
+            "en": "That much can be heard. The verses around it close on 'asir, izdujir, fa-ntasir and munhamir, and every verse of this surah ends on the letter ra. Whatever the reason for the form, it does something to a listener, and this is our remark and not al-Qurtubi's. The men who drove him back go unnamed at the very point where they do it, and the sentence comes to rest on the one who bore it. The next voice we hear, in 54:10, is his.",
+            "bn": "ধ্বনির এই মিল কানেই ধরা পড়ে। আশপাশের আয়াতগুলো থামে আসির, উযদুজির, ফানতাসির আর মুনহামির শব্দে। গোটা সূরার প্রতিটি আয়াতই শেষ হয়েছে রা হরফে। কারণ যা-ই হোক, এই রূপ শ্রোতার মনে একটা ছাপ ফেলে। কথাটা আমাদের, কুরতুবীর নয়। যারা তাঁকে তাড়াল, ঠিক তাড়ানোর জায়গাতেই তাদের উল্লেখ নেই। বাক্য এসে থামে তাঁর উপর, যিনি তা সয়েছেন। এরপর ৫৪:১০ আয়াতে যে কণ্ঠ শোনা যায়, সেটি তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far the Harm Went",
+          "bn": "কষ্ট কত দূর গড়িয়েছিল"
+        },
+        "p": [
+          {
+            "en": "The verse gives no details of the harm, and the commentaries mostly speak in general terms. As-Sa'di says it was not enough for them to disbelieve in him and deny him; they went on to do him whatever harm they could, and he adds that all the enemies of the messengers were like this with their prophets. Ma'arif al-Qur'an relays, from Mujahid through 'Abd ibn Humayd, a report of bodily assault, and gives it no grading. A similar report is described, with due caution, in the reflection on 11:36. Nothing is built on it here.",
+            "bn": "কষ্টের খুঁটিনাটি আয়াতে নেই, তাফসীরগুলোও বেশির ভাগ সাধারণভাবেই বলে। সা'দী বলেন, ঈমান না আনা আর অস্বীকার করাই তাদের জন্য যথেষ্ট হয়নি, সাধ্যে যতটা কুলায় ততটা কষ্টও তারা তাঁকে দিয়েছে। তিনি যোগ করেন, রাসূলদের সব শত্রুই তাদের নবীদের সঙ্গে এমন করেছে। মাআরিফুল কুরআন আবদ ইবন হুমায়দের সূত্রে মুজাহিদ থেকে শারীরিক আক্রমণের একটি বর্ণনা আনে, কিন্তু তার মান জানায় না। কাছাকাছি একটি বর্ণনার কথা সতর্কতার সঙ্গে বলা আছে ১১:৩৬ আয়াতের আলোচনায়। এখানে তার উপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse, and none gives an occasion for its revelation. One narration may stand beside it as a general principle, not as its explanation. In al-Bukhari (3477), 'Abdullah (RA) recalls the Prophet ﷺ telling of a prophet whose people struck him until he bled, and who asked Allah to forgive them. The narration does not name that prophet, so it should not be retold as Nuh's story. Its wording is in the reflection on 36:26.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো বাণী যুক্ত করেনি, নাযিলের কোনো উপলক্ষও জানায়নি। একটি বর্ণনা পাশে রাখা যায় সাধারণ মূলনীতি হিসেবে, আয়াতের ব্যাখ্যা হিসেবে নয়। বুখারীতে (৩৪৭৭) আবদুল্লাহ (রাঃ) স্মরণ করেন, নবী ﷺ এমন এক নবীর কথা বলছিলেন যাঁকে তাঁর কওম মেরে রক্তাক্ত করেছিল, আর তিনি আল্লাহর কাছে তাদের জন্য ক্ষমা চেয়েছিলেন। সেই নবীর নাম বর্ণনায় নেই। তাই একে নূহের কাহিনি বলে চালানো ঠিক হবে না। পুরো ভাষ্য আছে ৩৬:২৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Label Replaces an Answer",
+          "bn": "জবাবের বদলে যখন তকমা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what one past people did to their prophet, and it licenses nothing against any living person or community. No group today is the people of Nuh, and being contradicted does not put any of us in a prophet's place. Nor is the verse a comment on illness of the mind. Majnun here is a false charge thrown at a prophet to push him back. A person who lives with such an illness is owed care, and has no share in this insult.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। অতীতের এক জাতি তাদের নবীর সঙ্গে কী করেছিল, আয়াত তার বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আজকের কোনো গোষ্ঠী নূহের কওম নয়, আর কেউ আমাদের কথার বিরোধিতা করলেই আমরা নবীর আসনে বসে যাই না। মানসিক অসুস্থতা নিয়েও আয়াতটি কোনো মন্তব্য করছে না। মাজনূন এখানে মিথ্যা অপবাদ, একজন নবীকে হটিয়ে দিতে ছুড়ে মারা। এমন অসুস্থতা নিয়ে যিনি বেঁচে আছেন, তাঁর প্রাপ্য যত্ন। এই অপমানের সঙ্গে তাঁর কোনো সম্পর্ক নেই।"
+          },
+          {
+            "en": "Most of us can find ourselves on the wrong side of this verse in small ways. When a truth is unwelcome, it is quicker to say something about the speaker than to answer what was said: he is bitter, she is strange, they are extreme. The verse shows a road that runs from denial to a label, and from the label to pressure. The second of the two answers al-Qurtubi passes on leaves a question to put to oneself. Did I refuse this because I weighed it, or had I refused it before anyone spoke?",
+            "bn": "ছোটখাটো ব্যাপারে আমরা অনেকেই এ আয়াতের ভুল পাশে নিজেকে খুঁজে পাব। কোনো সত্য শুনতে ভালো না লাগলে কথার জবাব দেওয়ার চেয়ে মানুষটাকে নিয়ে কিছু বলে দেওয়া সহজ: লোকটা তিক্ত, মেয়েটা অদ্ভুত, ওরা বাড়াবাড়ি করে। আয়াতে দেখা যায় সেই রাস্তা, যা অস্বীকার থেকে যায় তকমায়, আর তকমা থেকে চাপে। কুরতুবীর আনা দুই উত্তরের দ্বিতীয়টি নিজেকে করার মতো একটা প্রশ্ন রেখে যায়। আমি কি কথাটা যাচাই করে ফিরিয়ে দিয়েছি, নাকি কেউ মুখ খোলার আগেই ফিরিয়ে দিয়ে বসে ছিলাম?"
+          },
+          {
+            "en": "For anyone who has been given a label for saying something true, the verse holds a quieter word. It does not promise that the labels will stop. It keeps his people's word for Nuh only as a quotation, something they said, while 'abdana is what Allah Himself says of him. Al-Qurtubi told us that these stories were told to console the Prophet ﷺ, and the consolation is partly here: people may choose what they call a servant of Allah, but they do not decide whose servant he is.",
+            "bn": "সত্য বলার জন্য যাঁর গায়ে তকমা লেগেছে, তাঁর জন্য আয়াতে আছে একটি শান্ত কথা। তকমা দেওয়া থেমে যাবে, এমন প্রতিশ্রুতি এখানে নেই। নূহ সম্পর্কে তাঁর কওমের শব্দটা আয়াতে আছে কেবল উদ্ধৃতি হিসেবে, তাদের বলা একটা কথা। কিন্তু আবদানা হল তাঁর সম্পর্কে স্বয়ং আল্লাহর কথা। কুরতুবী জানিয়েছেন, এসব কাহিনি এসেছে নবী ﷺ-কে সান্ত্বনা দিতে। সেই সান্ত্বনার একটা অংশ এখানেই। আল্লাহর বান্দাকে মানুষ যা খুশি ডাকতে পারে, কিন্তু তিনি কার বান্দা, তা ঠিক করার ক্ষমতা তাদের নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "54:11": {
     "sections": [
       {
