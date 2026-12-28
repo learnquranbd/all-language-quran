@@ -9863,6 +9863,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:135": {
+    "sections": [
+      {
+        "h": {
+          "en": "Joined to Them by Mercy",
+          "bn": "রহমতে যাদের জায়গা হলো"
+        },
+        "p": [
+          {
+            "en": "The garden of 3:133 was made ready for the muttaqin, and 3:134 showed them giving, holding back anger and pardoning people. The list goes on: wa-lladhina idha fa'alu fahishatan, and those who, when they commit a shameful deed. Few would expect it here. Yet at-Tabari says that all these descriptions, the last included, belong to the muttaqin for whom the garden was prepared.",
+            "bn": "৩:১৩৩ আয়াতের জান্নাত তৈরি হয়েছে মুত্তাকীদের জন্য। ৩:১৩৪ দেখিয়েছে, তারা দান করে, রাগ চেপে রাখে, মানুষকে মাফ করে। তালিকা সেখানেই থামে না: ওয়াল্লাযীনা ইযা ফাআলূ ফাহিশাহ, আর যারা কোনো অশ্লীল কাজ করে ফেললে। এমন কথা এখানে কম লোকই আশা করবে। তবু তাবারী বলেন, এই সব বর্ণনাই মুত্তাকীদের, এটিও। জান্নাত তৈরি রাখা হয়েছে তাদেরই জন্য।"
+          },
+          {
+            "en": "Is this a second group, or the same people again? Al-Qurtubi hears a second class, below the first, whom Allah joined to them by His mercy and favour; these, he says, are at-tawwabun, the ones who keep turning back. Al-Hasan al-Basri, in at-Tabari, held that both descriptions belong to one man, as the reflection on 3:136 tells. The giving and the pardon are told at 3:133 and 3:134.",
+            "bn": "এরা কি আলাদা একটি দল, নাকি আগের মানুষগুলোই? কুরতুবীর চোখে এরা দ্বিতীয় এক শ্রেণি, প্রথমটির নিচে। আল্লাহ নিজের রহমত আর অনুগ্রহে এদের প্রথম দলের সঙ্গে জুড়ে দিয়েছেন। তাঁর ভাষায় এরাই তাওয়াবূন, যারা বারবার ফিরে আসে। তাবারীর বর্ণনায় হাসান বসরী বলেন, দুটি বর্ণনাই একজন মানুষের। তাঁর কথাটা আছে ৩:১৩৬ আয়াতের তাদাব্বুরে। দান আর মাফ করার কথা আছে ৩:১৩৩ ও ৩:১৩৪ আয়াতের তাদাব্বুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Wrongs, Many Dividing Lines",
+          "bn": "দুই অন্যায়, নানা ভাগরেখা"
+        },
+        "p": [
+          {
+            "en": "The verse names two things with aw, or, between them. At-Tabari explains fahishah as an ugly act that passes beyond what Allah has permitted. Wronging oneself, for him, is doing to the self what should not have been done to it: a disobedience that earns it punishment. Mujahid counted these as two sins. Ibrahim would not separate them: the wrong is part of the indecency, he said, and the indecency part of the wrong.",
+            "bn": "আয়াতে দুটি জিনিসের নাম, মাঝে আও, অর্থাৎ অথবা। তাবারীর ব্যাখ্যায় ফাহিশা হলো এমন কুৎসিত কাজ, যা আল্লাহর দেওয়া অনুমতির সীমা পেরিয়ে যায়। আর নিজের উপর যুলম মানে নিজের সঙ্গে এমন কিছু করা, যা করা উচিত ছিল না: এমন নাফরমানি, যাতে আল্লাহর শাস্তি পাওনা হয়ে যায়। মুজাহিদ এ দুটিকে দুটি গুনাহ হিসেবে গুনেছেন। তাবারীর বর্ণনায় ইবরাহীম কিন্তু দুটিকে আলাদা করেননি। তাঁর কথা, যুলম অশ্লীলতারই অংশ, আর অশ্লীলতা যুলমেরই অংশ।"
+          },
+          {
+            "en": "Others draw the line by weight, and not all in the same place. Jabir and as-Suddi took the fahishah here as zina. Al-Baghawi then explains the self-wrong as what falls short of that, such as a kiss, an embrace, a look or a touch. Muqatil and al-Kalbi, whom he quotes next, put those lesser acts under fahishah itself and left self-wrong for disobedience in general. He also records, without a name, a view that fahishah is a wrong in deed and self-wrong a wrong in word.",
+            "bn": "অন্যরা ভাগ করেন গুনাহর ওজন দেখে, তবে সবাই এক জায়গায় দাগ টানেন না। জাবির ও সুদ্দী এখানে ফাহিশা বলতে বুঝেছেন যিনা। বাগাভী এরপর নিজের উপর যুলমের ব্যাখ্যা দেন যিনার চেয়ে কম কিছু দিয়ে, যেমন চুমু, আলিঙ্গন, দৃষ্টি বা স্পর্শ। তারপর তিনি আনেন মুকাতিল ও কালবীর কথা। তাঁরা ওই ছোট কাজগুলোকেই রেখেছেন ফাহিশার ভেতরে, আর নিজের উপর যুলম বলতে ধরেছেন সাধারণভাবে নাফরমানি। নাম ছাড়া আরেকটি মতও তিনি জানান: ফাহিশা হলো কাজের অন্যায়, আর নিজের উপর যুলম কথার অন্যায়।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar read the pair simply as grave sins and what is below them. Al-Qurtubi says the word fahishah can be used of every disobedience, though it came to be used mostly for zina; he also records a view that or here means and, with what is below the major sins being meant. On any of these readings, the heavy sin and the light one are met with the same remembering and the same asking.",
+            "bn": "সা'দী ও মুয়াসসার সোজা অর্থ নেন: বড় গুনাহ, আর তার চেয়ে ছোট যা কিছু। কুরতুবী বলেন, ফাহিশা শব্দটা যেকোনো নাফরমানির বেলায় চলে, যদিও বেশি ব্যবহার হতে হতে তা যিনার জন্যই যেন নির্দিষ্ট হয়ে গেছে। তিনি আরেকটি মতও জানান: এখানে অথবা মানে এবং, আর উদ্দেশ্য কবীরার চেয়ে ছোট গুনাহ। যে মতই ধরা হোক, গুনাহ ভারী হোক বা হালকা, পথ একটাই: আল্লাহকে স্মরণ, তারপর ক্ষমা চাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remorse Behind the Reports",
+          "bn": "বর্ণনাগুলোর পেছনে অনুতাপ"
+        },
+        "p": [
+          {
+            "en": "The commentators carry several reports about when the verse came down. Al-Qurtubi gives one from Ibn 'Abbas in 'Ata's narration, and al-Baghawi gives it as 'Ata's own. Al-Baghawi gives another from Muqatil and al-Kalbi, which al-Qurtubi introduces only with it has been said. Each tells of a man who did a wrong, was struck by remorse, and whose case reached the Prophet ﷺ. Neither commentator grades these reports, and the details are not needed here. What is worth keeping is the remorse.",
+            "bn": "আয়াতটি কখন নাযিল হলো, তা নিয়ে তাফসীরকারেরা কয়েকটি বর্ণনা আনেন। একটি কুরতুবী এনেছেন আতার সূত্রে ইবন আব্বাস (রাঃ) থেকে, বাগাভী এনেছেন আতার নিজের কথা হিসেবে। আরেকটি বাগাভী এনেছেন মুকাতিল ও কালবী থেকে, যেটি কুরতুবী আনেন শুধু ‘বলা হয়েছে’ বলে। দুটিতেই এমন একজন মানুষের কথা, যিনি একটা অন্যায় করে ফেলে গভীর অনুতাপে ভেঙে পড়েন, আর বিষয়টা নবী ﷺ পর্যন্ত পৌঁছায়। খুঁটিনাটি এখানে দরকার নেই, আর দুই তাফসীরকারের কেউই বর্ণনাগুলোর মান বলেননি। মনে রাখার মতো হলো সেই অনুতাপ।"
+          },
+          {
+            "en": "A third report, which both give from Ibn Mas'ud, is of another kind and recalls the Children of Israel; the reflection on 3:136 tells it. We rank none of these reports. Al-Qurtubi says a verse may come down for a particular cause and then take in all who do the like, and he prefers the general reading. The verse describes a fall and a return. It licenses nothing against any person or community, and no digging into anyone's past.",
+            "bn": "তৃতীয় বর্ণনাটি অন্য রকম, দুই তাফসীরেই এসেছে ইবন মাসউদ (রাঃ) থেকে। সেখানে আসে বনী ইসরাঈলের কথা, যা আছে ৩:১৩৬ আয়াতের তাদাব্বুরে। বর্ণনাগুলোর কোনোটাকে আমরা আগে-পরে সাজালাম না। কুরতুবী বলেন, আয়াত বিশেষ কোনো কারণে নাযিল হয়েও একই কাজ করা সবাইকে শামিল করতে পারে, আর ব্যাপক অর্থটাই তাঁর পছন্দ। আয়াতটি বর্ণনা করে পড়ে যাওয়া আর ফিরে আসা। কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ থেকে কোনো অনুমতি মেলে না, কারও অতীত ঘাঁটারও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Memory Comes Before the Asking",
+          "bn": "চাওয়ার আগে মনে পড়া"
+        },
+        "p": [
+          {
+            "en": "Between the sin and the asking stands one act: dhakaru Allah, they remembered Allah. At-Tabari reads it as remembering Allah's threat over what they had done; Ibn Ishaq, in his report, as remembering that Allah had forbidden it. In al-Qurtubi, ad-Dahhak names the greatest presentation before Allah, while al-Kalbi and Muqatil say they thought within themselves that Allah would ask them about it. Al-Baghawi relays from Muqatil ibn Hayyan that it is remembrance with the tongue at the time of sins. Al-Qurtubi's own gloss joins fear of His punishment with shame before Him.",
+            "bn": "গুনাহ আর ক্ষমা চাওয়ার মাঝখানে একটি কাজ: যাকারুল্লাহ, তারা আল্লাহকে স্মরণ করল। তাবারীর মতে, নিজেদের কাজের উপর আল্লাহর যে হুঁশিয়ারি, তা তাদের মনে পড়ল। তাঁর বর্ণনায় ইবন ইসহাক বলেন, মনে পড়ল যে আল্লাহ এটা নিষেধ করেছেন। কুরতুবীর বর্ণনায় দাহহাক বলেন সেই মহা উপস্থিতির কথা, যেদিন সবাইকে আল্লাহর সামনে হাজির করা হবে। সেখানেই কালবী ও মুকাতিলের মতে, তারা মনে মনে ভাবল, আল্লাহ তাদের এ নিয়ে জিজ্ঞেস করবেন। বাগাভীতে মুকাতিল ইবন হাইয়ানের বর্ণনায় এ হলো গুনাহর সময় জিহ্বার যিকির। কুরতুবীর নিজের ব্যাখ্যায় দুটি অনুভূতি মিশে আছে: তাঁর শাস্তির ভয়, আর তাঁর সামনে লজ্জা।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar add the other half. They remembered what Allah threatened the disobedient with, and they remembered His promise too. So the memory that turns a person round carries warning and hope together. Ma'arif al-Qur'an draws a practical point: falling into sin comes from neglect in remembering Allah, so whoever has sinned should turn to Him at once and begin to remember Him as He should be remembered. The way back starts where the way was lost.",
+            "bn": "সা'দী ও মুয়াসসার বাকি অর্ধেকটা যোগ করেন। নাফরমানদের জন্য আল্লাহর হুঁশিয়ারি যেমন তাদের মনে পড়ল, তেমনি মনে পড়ল তাঁর ওয়াদাও। যে স্মরণ মানুষকে ফিরিয়ে আনে, তাতে ভয় আর আশা দুটোই থাকে। মাআরিফুল কুরআন এখান থেকে কাজের কথাটা বের করে: মানুষ গুনাহে জড়ায় আল্লাহর স্মরণে গাফিল হলে। তাই গুনাহ হয়ে গেলে তখনই আল্লাহর দিকে ফিরতে হবে, আর তাঁকে স্মরণ করতে হবে যেমন করা উচিত। পথ যেখানে হারিয়েছিল, ফেরাও শুরু হয় ঠিক সেখান থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Tongue Asks Alone",
+          "bn": "শুধু জিহ্বা যখন চায়"
+        },
+        "p": [
+          {
+            "en": "Fa-staghfaru li-dhunubihim: and they asked forgiveness for their sins. On the wording al-Qurtubi is generous: every supplication with this meaning, or this wording, is istighfar. On the heart he is strict. The asking that is wanted, he relays from the scholars, unties the knot of persistence and is settled within; it is not the tongue's utterance alone. When the tongue asks and the heart still holds on to the sin, that asking itself calls for another asking.",
+            "bn": "ফাসতাগফারূ লিযুনূবিহিম: তারপর তারা নিজেদের গুনাহর জন্য ক্ষমা চাইল। শব্দের ব্যাপারে কুরতুবী উদার। যে দোয়ায় এই অর্থ আছে বা এই শব্দ আছে, তা-ই ইস্তিগফার। তবে অন্তরের ব্যাপারে তিনি কড়া। আলিমদের কথা তিনি জানান: যে ইস্তিগফার চাওয়া হয়েছে, তা গুনাহ আঁকড়ে থাকার গিঁট খুলে দেয়, আর তার অর্থ অন্তরে গেঁথে যায়। শুধু মুখে উচ্চারণ করলেই তা হয় না। জিহ্বা মাফ চাইছে, অথচ অন্তর গুনাহ ধরে রেখেছে, এমন চাওয়ার জন্যও আলাদা করে মাফ চাইতে হয়।"
+          },
+          {
+            "en": "This calls for truer asking, not silence. As-Sa'di shows what that looks like: they hurried to it, begging pardon for their sins and cover for their faults, while leaving them and regretting them. It comes, al-Qurtubi relays, from long reflection on the Book of Allah, on what it tells of the Garden and warns of the Fire, until fear and hope both grow strong and a person calls on Allah out of longing and awe.",
+            "bn": "এর দাবি আরও খাঁটি করে চাওয়া, চুপ করে যাওয়া নয়। খাঁটি চাওয়া কেমন, সা'দী তা দেখান: তারা দেরি না করে ছুটে আসে, গুনাহর মাফ আর দোষের আড়াল চায়, সঙ্গে সঙ্গে গুনাহটা ছাড়েও, তার জন্য অনুতপ্তও হয়। কুরতুবী জানান, এমন চাওয়া আসে আল্লাহর কিতাব নিয়ে লম্বা সময় ভাবলে। জান্নাতের যে কথা সেখানে আছে, আগুনের যে হুঁশিয়ারি আছে, তা ভাবতে ভাবতে ভয় আর আশা দুটোই জোরালো হয়। তখন মানুষ আগ্রহ আর ভয় নিয়ে আল্লাহকে ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One Else to Ask",
+          "bn": "চাওয়ার আর কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "In the middle of describing them the verse stops to ask: wa-man yaghfiru adh-dhunuba illa Allah, and who forgives sins except Allah? At-Tabari points out that the grammar already holds the answer. The name Allah is in the nominative after except, which would normally need a negative before it, and no negative is there. It stands because of what the question means: no one forgives sins except Allah.",
+            "bn": "তাদের বর্ণনার মাঝখানে আয়াতটি থেমে প্রশ্ন করে: ওয়া মাইঁ ইয়াগফিরুয যুনূবা ইল্লাল্লাহ, আল্লাহ ছাড়া গুনাহ মাফ করবে কে? তাবারী ধরিয়ে দেন, উত্তরটা আরবি ব্যাকরণেই আছে। ইল্লা শব্দের পরে আল্লাহ নামটি এসেছে পেশ দিয়ে। সাধারণত এর জন্য আগে একটা ‘না’ থাকতে হয়, অথচ এখানে তা নেই। তবু ঠিক আছে, কারণ প্রশ্নটার মানেই হলো: আল্লাহ ছাড়া কেউ গুনাহ মাফ করে না।"
+          },
+          {
+            "en": "Ibn Ishaq hears the question inside the people described: they recognised that none forgives sins but He. Al-Muyassar says they were certain of it. A prayer the Prophet ﷺ taught Abu Bakr (RA) for use in his salah, recorded by al-Bukhari (834), is not attached to this verse, yet it brings two of the verse's thoughts together. The servant says that he has wronged himself greatly, and that none forgives sins but Allah. The reflection on 33:68 gives its wording.",
+            "bn": "ইবন ইসহাক প্রশ্নটাকে শোনেন ওই মানুষগুলোর মনের ভেতরে: তারা জেনে নিয়েছে, তিনি ছাড়া গুনাহ মাফ করার কেউ নেই। মুয়াসসারের ভাষায়, এ ব্যাপারে তারা নিশ্চিত। নামাজে পড়ার জন্য নবী ﷺ আবু বকর (রাঃ)-কে একটি দোয়া শিখিয়েছিলেন, বুখারী তা সংকলন করেছেন (৮৩৪)। দোয়াটি এ আয়াতের সঙ্গে জোড়া নয়, তবু আয়াতের দুটি ভাব সেখানে একসঙ্গে আছে। বান্দা বলে, সে নিজের উপর অনেক যুলম করেছে, আর আল্লাহ ছাড়া কেউ গুনাহ মাফ করে না। পুরো দোয়াটা আছে ৩৩:৬৮ আয়াতের তাদাব্বুরে।"
+          },
+          {
+            "en": "Al-Qurtubi brings here a narration recorded by Muslim (2749). \"Abu Huraira reported Allah's Messenger (ﷺ) having said: By Him in Whose Hand is my life, if you were not to commit sin, Allah would sweep you out of existence and He would replace (you by) those people who would commit sin and seek forgiveness from Allah, and He would have pardoned them.\" Al-Qurtubi ties it to two of Allah's names, al-Ghaffar and at-Tawwab. It does not make sin light: the people it speaks of ask forgiveness, and this verse adds that they do not persist.",
+            "bn": "কুরতুবী এখানে একটি হাদীস আনেন, যা মুসলিম তাঁর সহীহ গ্রন্থে (২৭৪৯) সংকলন করেছেন। \"আবু হুরাইরা (রাঃ) থেকে বর্ণিত, রাসূলুল্লাহ ﷺ বলেছেন: যাঁর হাতে আমার প্রাণ, তাঁর কসম! তোমরা যদি গুনাহ না করতে, তাহলে আল্লাহ তোমাদের সরিয়ে দিতেন, আর এমন এক সম্প্রদায়কে আনতেন যারা গুনাহ করে আল্লাহর কাছে ক্ষমা চাইত, আর তিনি তাদের ক্ষমা করতেন।\" (আমাদের অনুবাদ) কুরতুবী একে আল্লাহর দুটি নামের সঙ্গে জোড়েন: আল-গাফফার ও আত-তাওয়াব। এ হাদীস গুনাহকে হালকা করে না। এখানে যাদের কথা, তারা ক্ষমা চায়। আর এ আয়াত যোগ করে, তারা গুনাহ আঁকড়ে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "I Will Repent Tomorrow",
+          "bn": "তওবা করব আগামীকাল"
+        },
+        "p": [
+          {
+            "en": "Then comes the deciding clause: wa-lam yusirru 'ala ma fa'alu, and they did not persist in what they did. Al-Baghawi gives the root sense of israr as staying fixed on a thing. Al-Qurtubi calls it the heart's resolve upon a matter without leaving off, and links the word to the tying up of coins. Qatadah warned that those who perished were the ones who went straight ahead, held back by no fear of Allah and repenting of nothing, until death found them so. At-Tabari's weighing of the older views is told under 3:136.",
+            "bn": "এরপর আসল কথাটা: ওয়া লাম ইউসিররূ আলা মা ফাআলূ, আর তারা যা করেছে তা আঁকড়ে থাকেনি। বাগাভী বলেন, ইসরারের মূল অর্থ কোনো কিছুর উপর অটল থাকা। কুরতুবীর ভাষায় এ হলো কোনো কাজের উপর অন্তরের সংকল্প, আর তা না ছাড়া। মুদ্রা গিঁট দিয়ে বেঁধে রাখার আরবি শব্দটিকেও তিনি এর সঙ্গে জোড়েন। কাতাদা সাবধান করেন: ধ্বংস হয়েছে তারাই, যারা সোজা সামনে এগিয়ে গেছে। আল্লাহর ভয় তাদের থামায়নি, কোনো গুনাহ থেকে তারা তওবাও করেনি, আর সে অবস্থাতেই মৃত্যু এসে গেছে। পুরোনো মতগুলো তাবারী কীভাবে যাচাই করেছেন, তা আছে ৩:১৩৬ আয়াতের তাদাব্বুরে।"
+          },
+          {
+            "en": "Sahl ibn 'Abdullah found persistence in something softer. It is putting off, he said, which is to say: I will repent tomorrow. How can he repent tomorrow, when he does not own it? Others said persistence is intending not to repent at all, so that whoever intends a sincere repentance has already left it. Al-Qurtubi records both and judges Sahl's saying better. On that reading, a person who means well but keeps moving the date is inside the warning. The reflection on 4:17 takes up repenting soon, and 4:18 names the hour when it is too late.",
+            "bn": "সাহল ইবন আবদুল্লাহ ইসরার খুঁজে পেয়েছেন আরও নরম চেহারায়। তাঁর মতে ইসরার হলো গড়িমসি, আর গড়িমসি মানে এ কথা বলা: কাল তওবা করব। কাল তো তার হাতে নেই, তাহলে কাল সে তওবা করবে কীভাবে? অন্যরা বলেছেন, ইসরার মানে তওবা না করার নিয়ত রাখা। তাই খাঁটি তওবার নিয়ত করলেই মানুষ ইসরার থেকে বেরিয়ে আসে। কুরতুবী দুটি মতই আনেন, আর সাহলের কথাকে বলেন বেশি ভালো। সে অর্থে, যার ইচ্ছা ভালো অথচ তারিখ শুধু পেছায়, সেও এ সতর্কবাণীর ভেতরে। দেরি না করে তওবার কথা আছে ৪:১৭ আয়াতের তাদাব্বুরে, আর কখন দেরি হয়ে যায় তা বলে ৪:১৮।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is It They Know?",
+          "bn": "কী জানে তারা?"
+        },
+        "p": [
+          {
+            "en": "The verse closes with wa-hum ya'lamun, while they know, and leaves open what is known. As-Suddi: that they have sinned. Ibn Ishaq, in at-Tabari: that Allah had forbidden them to worship any but Him. At-Tabari has them know that Allah had already forbidden these sins and threatened punishment for them. From Ibn 'Abbas, al-Hasan, Muqatil and al-Kalbi, al-Baghawi relays that they know it is disobedience; al-Qurtubi relays from the same four that they know persisting does harm and leaving it is better than going on.",
+            "bn": "আয়াত শেষ হয় ওয়া হুম ইয়ালামূন দিয়ে: অথচ তারা জানে। কী জানে, তা খুলে বলা নেই। সুদ্দী বলেন, জানে যে তারা গুনাহ করেছে। তাবারীর বর্ণনায় ইবন ইসহাক বলেন, জানে যে আল্লাহ ছাড়া আর কারও ইবাদত তাদের জন্য হারাম। তাবারীর নিজের ব্যাখ্যায় তারা জানে, আল্লাহ আগেই এসব গুনাহ নিষেধ করেছেন, আর এর জন্য শাস্তির হুঁশিয়ারি দিয়েছেন। ইবন আব্বাস (রাঃ), হাসান, মুকাতিল ও কালবীর নামে বাগাভী জানান, তারা জানে কাজটা নাফরমানি। কুরতুবী ওই চারজনের নামেই জানান অন্য কথা: তারা জানে, ইসরারে ক্ষতি, আর চালিয়ে যাওয়ার চেয়ে ছেড়ে দেওয়াই ভালো।"
+          },
+          {
+            "en": "Other readings turn this knowledge towards hope. In Ibn Kathir, Mujahid and 'Abdullah ibn 'Ubayd ibn 'Umayr say they know that Allah turns to whoever repents. In al-Baghawi, ad-Dahhak says they know that forgiving sins is in Allah's hands, and an unnamed view adds that no pardon is too great for Him, however many the sins. Ibn Kathir sets 9:104 and 4:110 beside these words. The first knowledge takes away the excuse. The second takes away the despair.",
+            "bn": "আরও কিছু ব্যাখ্যা এই জানাকে আশার দিকে ফেরায়। ইবন কাসীরের বর্ণনায় মুজাহিদ ও আবদুল্লাহ ইবন উবাইদ ইবন উমাইর বলেন, তারা জানে, যে তওবা করে আল্লাহ তার তওবা কবুল করেন। বাগাভীর বর্ণনায় দাহহাক বলেন, তারা জানে, গুনাহ মাফ করা আল্লাহরই হাতে। নাম ছাড়া আরেকটি মত সেখানে আছে: গুনাহ যত বেশিই হোক, মাফ করা তাঁর কাছে বড় কিছু নয়। ইবন কাসীর এ কথার পাশে রাখেন ৯:১০৪ ও ৪:১১০। প্রথম জানাটা অজুহাত কেড়ে নেয়। দ্বিতীয়টা কেড়ে নেয় হতাশা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Same Sin Returns",
+          "bn": "একই গুনাহ আবার হলে"
+        },
+        "p": [
+          {
+            "en": "What of someone who repents, means it, and falls again? If the sin recurred, Ibn Kathir says, they repented of it. He and al-Qurtubi bring the narration, recorded by Muslim (2758), of the servant who sins and asks, then sins and asks again; al-Bukhari's version is told under 3:136. The first repentance stays sound, al-Qurtubi concludes, and the new sin needs a new repentance. Returning to the sin is uglier than beginning it, for it breaks a repentance; returning to repentance is finer than beginning it, for it adds steady pleading at the door of the Generous.",
+            "bn": "কেউ তওবা করল, মন থেকেই করল, তারপর আবার পড়ে গেল। তার কী হবে? ইবন কাসীরের উত্তর: গুনাহ আবার হলে তারা আবার তওবা করেছে। তিনি ও কুরতুবী সেই বান্দার হাদীস আনেন, যে গুনাহ করে মাফ চায়, আবার গুনাহ করে আবার মাফ চায়। মুসলিম তা সংকলন করেছেন (২৭৫৮), আর বুখারীর বর্ণনাটির কথা আছে ৩:১৩৬ আয়াতের তাদাব্বুরে। কুরতুবীর সিদ্ধান্ত: প্রথম তওবা ঠিকই থাকে, নতুন গুনাহর জন্য লাগে নতুন তওবা। গুনাহে ফেরা প্রথমবারের চেয়েও কুৎসিত, কারণ তাতে তওবা ভাঙে। আর তওবায় ফেরা প্রথমবারের চেয়েও সুন্দর, কারণ তাতে যোগ হয় পরম দাতার দরজায় লেগে থেকে চাওয়া।"
+          },
+          {
+            "en": "In Muslim's wording the servant is at last told to do as he likes, for he has been forgiven. This is no permission to sin: each time he had come back knowing that his Lord forgives sins and also takes to account. On one view al-Qurtubi gives, the command carries honour; the servant is forgiven what is past and, if Allah wills, guarded in what is to come. Several commentators cite here a separate report through Abu Bakr (RA) on persistence; at-Tirmidhi (3559) calls it gharib and says its chain is not strong, so nothing is built on it.",
+            "bn": "মুসলিমের বর্ণনার শেষে বান্দাকে বলা হয়, সে যা চায় করুক, তাকে মাফ করা হয়েছে। এটা গুনাহর অনুমতি নয়। প্রতিবার সে ফিরে এসেছে এ কথা জেনে যে, তার রব গুনাহ মাফ করেন, আবার গুনাহর জন্য ধরেনও। কুরতুবীর আনা এক মতে এ আদেশের অর্থ সম্মান দেওয়া। বান্দার আগের গুনাহ মাফ হয়েছে, আর আল্লাহ চাইলে সামনের দিনেও সে নিরাপদ থাকবে। ইসরার নিয়ে আবু বকর (রাঃ)-এর সূত্রে আলাদা একটি বর্ণনা কয়েকজন তাফসীরকার এখানে আনেন। তিরমিযী (৩৫৫৯) একে গরীব বলেছেন, আর বলেছেন এর সনদ শক্তিশালী নয়। তাই এর উপর এখানে কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi adds: what is owed to people must reach them. A sin long forgotten need not be hunted down by name; when it is remembered, it is repented of. For a heart that fears it has gone too far, 39:53 is the next verse to read. Which sin have I been keeping for tomorrow? Whose right is still in my hands? And when did I last ask, and mean it?",
+            "bn": "কুরতুবী যোগ করেন, মানুষের পাওনা তাদের কাছে পৌঁছাতেই হবে। আর বহু আগে ভুলে যাওয়া গুনাহ নাম ধরে খুঁজে বের করতে হয় না, মনে পড়লে তখন তওবা করতে হয়। যে মন ভাবছে সে অনেক দূরে চলে গেছে, তার পরের পাঠ ৩৯:৫৩। কোন গুনাহটা আমি আগামীকালের জন্য তুলে রেখেছি? কার হক এখনো আমার হাতে? আর শেষ কবে মন থেকে মাফ চেয়েছি?"
+          }
+        ]
+      }
+    ]
+  },
   "3:136": {
     "sections": [
       {

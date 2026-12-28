@@ -70323,6 +70323,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "One sound will strike down everyone except whom Allah wills, and another will raise them: leave to Him what He has not told us, and prepare today for that standing.",
     "lessonBn": "এক আওয়াজে আল্লাহ যাকে চান সে ছাড়া সবাই লুটিয়ে পড়বে, আরেক আওয়াজে উঠে দাঁড়াবে: তিনি যা জানাননি তা তাঁর উপর ছেড়ে দিন, আর সেই দাঁড়ানোর প্রস্তুতি আজই নিন।"
+  },
+  "3:135": {
+    "reflectionEn": "Some sins shout and some only whisper, and this verse has room for both: the shameful deed, and the quieter wrong a person does to himself. It does not pretend that good people never fall. It shows what they do next. They remember Allah, they ask Him to forgive, and they do not settle down beside the sin as if it were home. In the middle comes a question that needs no answer: who forgives sins except Allah? So there is no one else to run to, and no reason to wait. Sin stays serious, because it is He who was disobeyed. Hope stays open, because it is He who forgives. What am I still telling myself I will leave tomorrow?",
+    "reflectionBn": "কিছু গুনাহ চোখে পড়ার মতো, কিছু গুনাহ নিঃশব্দ। এ আয়াতে দুটোরই জায়গা আছে: অশ্লীল কাজ, আর নিজের উপর নীরবে করা যুলম। ভালো মানুষ কখনো পড়ে না, আয়াতটি এমন কথা বলে না। দেখায়, পড়ার পর তারা কী করে। তারা আল্লাহকে মনে করে, তাঁর কাছে মাফ চায়, আর গুনাহর পাশে ঘর বেঁধে বসে যায় না। মাঝখানে আসে এমন এক প্রশ্ন, যার উত্তর লাগে না: আল্লাহ ছাড়া গুনাহ মাফ করবে কে? তাই ছুটে যাওয়ার আর কোনো জায়গা নেই, দেরি করারও কারণ নেই। গুনাহ হালকা কিছু নয়, কারণ নাফরমানি হয়েছে তাঁরই। আশাও ফুরায় না, কারণ মাফ করেন তিনিই। কোন জিনিসটা ‘কাল ছেড়ে দেব’ বলে আজও নিজেকে বোঝাচ্ছি?",
+    "pointsEn": [
+      "In the first minutes after a sin, what do I usually remember: what people would say, or Allah?",
+      "Which wrong have I been calling small only because no one else saw it or was hurt by it?",
+      "What have I promised to leave soon, and what would it take to begin today?",
+      "When I say astaghfirullah, is my heart letting go of something, or is only my tongue moving?",
+      "When I fall into the same thing again, do I ask again, or do I quietly stop asking?"
+    ],
+    "pointsBn": [
+      "গুনাহর পর প্রথম কয়েক মিনিটে আমার কী মনে পড়ে: লোকে কী বলবে, নাকি আল্লাহর কথা?",
+      "কোন অন্যায়টাকে আমি ছোট বলে আসছি শুধু এ কারণে যে কেউ দেখেনি, বা কারও ক্ষতি হয়নি?",
+      "কোন জিনিসটা শিগগিরই ছেড়ে দেব বলে কথা দিয়ে রেখেছি? আজই শুরু করতে কী লাগবে?",
+      "আস্তাগফিরুল্লাহ বলার সময় অন্তর কি কিছু ছেড়ে দিচ্ছে, নাকি শুধু জিহ্বাটাই নড়ছে?",
+      "একই গুনাহে আবার পড়লে আমি কি আবার মাফ চাই, নাকি চুপচাপ চাওয়াটাই ছেড়ে দিই?"
+    ],
+    "lessonEn": "Do not put repentance off to a tomorrow you do not own: remember Allah now, ask the only One who forgives, and let the sin go.",
+    "lessonBn": "যে আগামীকাল আপনার হাতে নেই, তওবা তার জন্য তুলে রাখবেন না। এখনই আল্লাহকে স্মরণ করুন, একমাত্র যিনি মাফ করেন তাঁর কাছে চান, আর গুনাহটা ছেড়ে দিন।"
   }
 };
 
