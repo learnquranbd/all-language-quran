@@ -17043,6 +17043,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:195": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Battlefield and the Pilgrimage",
+          "bn": "যুদ্ধের বিধান আর হজের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Fourteen words in Arabic hold three instructions and a reason. Spend in the way of Allah. Do not throw yourselves, with your own hands, into destruction. Do good; Allah loves those who do good. The verses before it, 2:190 to 2:194, set limits on fighting those who fought the first believers, and 2:194 ends with taqwa. The verse after it, 2:196, opens the rites of hajj. In between, the address turns to money, and then to what people do to themselves.",
+            "bn": "আরবিতে চৌদ্দটি শব্দ। তার মধ্যে তিনটি নির্দেশ আর একটি কারণ। আল্লাহর পথে খরচ করো। নিজের হাতে নিজেদের ধ্বংসে ফেলো না। ভালো কাজ করো, যারা ভালো কাজ করে আল্লাহ তাদের ভালোবাসেন। এর আগের আয়াতগুলো, ২:১৯০ থেকে ২:১৯৪, প্রথম যুগের মুমিনদের সঙ্গে যারা লড়েছিল, তাদের বিরুদ্ধে লড়াইয়ের সীমা বেঁধে দেয়, আর ২:১৯৪ শেষ হয় তাকওয়ার কথায়। পরের আয়াত ২:১৯৬ থেকে শুরু হজের বিধান। মাঝখানে কথা ঘুরে যায় টাকাপয়সার দিকে, তারপর মানুষ নিজের সঙ্গে কী করে সেদিকে।"
+          },
+          {
+            "en": "Which spending is meant? Al-Baghawi says jihad is intended: every good is in the way of Allah, but the phrase left unqualified points there. Al-Qurtubi agrees about this verse and adds that the wording still reaches all of Allah's ways. As-Sa'di begins wide, with every road of good, charity to the poor, to a relative, to those you must support, and calls spending on jihad the greatest and first of them. The reflection on 2:261 weighs the same phrase.",
+            "bn": "কোন খরচের কথা? বাগাভী বলেন, উদ্দেশ্য জিহাদ। সব ভালো কাজই আল্লাহর পথে, তবে কথাটি শর্ত ছাড়া এলে সেদিকেই যায়। এ আয়াতের বেলায় কুরতুবীও একমত, সঙ্গে যোগ করেন যে শব্দগুলো আল্লাহর সব পথকেই ধরে। সা'দী শুরু করেন চওড়া করে, কল্যাণের সব রাস্তা দিয়ে: মিসকীনকে, আত্মীয়কে, যাদের ভরণপোষণ আপনার দায়িত্ব তাদেরকে দেওয়া। জিহাদে খরচকে তিনি বলেন এর মধ্যে সবচেয়ে বড় ও সবার আগে। একই কথা আবার ওজন করা হয়েছে ২:২৬১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Hands Are Doing",
+          "bn": "হাত এখানে কী করছে"
+        },
+        "p": [
+          {
+            "en": "Wa la tulqu bi-aydikum ila t-tahlukah: do not throw with your hands into destruction. At-Tabari calls it a figure of speech. The Arabs say of someone who surrenders to a thing that he gave with his hands. So the sense, he says, is: do not surrender to destruction and hand it your reins, or you will perish. Al-Qurtubi records the picture behind it. A man who gives up in a fight throws down his weapon with his own hands, and so does everyone who gives up, whatever the task.",
+            "bn": "ওয়া লা তুলকূ বিআইদীকুম ইলাত তাহলুকাহ: নিজের হাতে ধ্বংসের মধ্যে ফেলো না। তাবারীর মতে এটি উপমা। কেউ কোনো কিছুর কাছে নিজেকে সঁপে দিলে আরবরা বলে, সে হাত দিয়ে দিয়েছে। তাই তাঁর কাছে অর্থ দাঁড়ায়: ধ্বংসের কাছে আত্মসমর্পণ কোরো না, তার হাতে নিজের লাগাম তুলে দিয়ো না, দিলে তোমরাই শেষ হবে। এর পেছনের ছবিটি পাওয়া যায় কুরতুবীর কাছে। লড়াইয়ে যে হাল ছেড়ে দেয়, সে নিজের হাতেই অস্ত্র ফেলে দেয়। যেকোনো কাজে হাল ছাড়া মানুষও তা-ই করে।"
+          },
+          {
+            "en": "The grammar was discussed too. Some said the ba in bi-aydikum is extra, and that hands stand for the whole person; al-Mubarrad explained it so, as in what your hands have earned (42:30). Others kept it in place: do not throw yourselves, by your own hands. Al-Baghawi passes on a further distinction, introduced only with 'it is said': tahlukah is the ruin a person could have guarded against, and halak the ruin nobody can.",
+            "bn": "ব্যাকরণ নিয়েও আলোচনা হয়েছে। কেউ বলেছেন, বিআইদীকুম শব্দের বা হরফটি অতিরিক্ত, আর হাত বলতে গোটা মানুষটাই বোঝানো হয়েছে। মুবাররাদ এভাবেই ব্যাখ্যা করেন, যেমন এসেছে 'তোমাদের হাত যা কামাই করেছে' কথায় (৪২:৩০)। অন্যরা হরফটিকে জায়গায় রেখেই পড়েন: নিজের হাতে নিজেদের ফেলো না। বাগাভী আরেকটি পার্থক্য জানান, শুধু 'বলা হয়' বলে: তাহলুকাহ সেই ধ্বংস, যা থেকে মানুষ বাঁচতে পারত, আর হালাক সেই ধ্বংস, যা এড়ানোর উপায় নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Purse Held Shut",
+          "bn": "মুঠো বন্ধ করে রাখা"
+        },
+        "p": [
+          {
+            "en": "What is the destruction? The first answer is the closed purse. Al-Bukhari records it in his Sahih (4516) from Hudhayfah (RA), in the published English: \"The Verse:-- \"And spend (of your wealth) in the Cause of Allah and do not throw yourselves in destruction,\" (2.195) was revealed concerning spending in Allah's Cause (i.e. Jihad).\" The Arabic is shorter: it came down about spending. Al-Qurtubi gives this view to Ibn 'Abbas, 'Ikrimah, 'Ata', Mujahid and most people, and notes that al-Bukhari mentions no other.",
+            "bn": "ধ্বংসটা তাহলে কী? প্রথম উত্তর: বন্ধ মুঠো। বুখারী তাঁর সহীহ গ্রন্থে (৪৫১৬) হুযাইফা (রাঃ)-এর কথা আনেন, প্রকাশিত ইংরেজি অনুবাদে যা এমন: \"'আর আল্লাহর পথে (তোমাদের সম্পদ) খরচ করো এবং নিজেদের ধ্বংসে ফেলো না' (২.১৯৫) আয়াতটি নাযিল হয়েছে আল্লাহর পথে (অর্থাৎ জিহাদে) খরচের ব্যাপারে।\" (আমাদের অনুবাদ) আরবিতে কথাটি আরও ছোট: এটি খরচের ব্যাপারে নাযিল হয়েছে। কুরতুবী এ মত দেন ইবন আব্বাস, ইকরিমা, আতা, মুজাহিদ ও বেশির ভাগ মানুষের নামে। তিনি এটাও খেয়াল করিয়ে দেন যে বুখারী অন্য কোনো মতের কথা আনেননি।"
+          },
+          {
+            "en": "The reports name the thought that shuts a hand. Mujahid: fear of poverty keeps you from spending where it is due. 'Ikrimah: when spending was commanded, some said, we will spend, our wealth will go, and nothing will be left to us. 'Amir tells of the Ansar, who had been giving until some of their provision was held back; they began to think ill and stopped. Their destruction, he says, was that bad thought and that holding back. At-Tabari carries all three.",
+            "bn": "কোন ভাবনায় হাত বন্ধ হয়, বর্ণনাগুলো তা-ও বলে দেয়। মুজাহিদ: অভাবের ভয় তোমাদের হকের জায়গায় খরচ করতে দেয় না। ইকরিমা: খরচের আদেশ এলে কেউ কেউ বলল, খরচ করলে তো আমাদের সম্পদ চলে যাবে, কিছুই থাকবে না। আমির বলেন আনসারদের কথা। তাঁরা দান করে আসছিলেন, পরে তাঁদের রিযিকে কিছুটা টান পড়ল। তখন মনে খারাপ ধারণা এল, আর তাঁরা হাত গুটিয়ে নিলেন। আমিরের কথায়, সেই খারাপ ধারণা আর সেই হাত গুটানোই ছিল ধ্বংস। তিনটি বর্ণনাই আছে তাবারীর কাছে।"
+          },
+          {
+            "en": "Nor does a small purse excuse anyone from the question. Ibn 'Abbas (RA), in at-Tabari, says to spend even if all you have is an arrow or an arrowhead, and that nobody should say, I can find nothing. As-Suddi says: even a camel's tether. 'Ata' puts it most simply: spend, whether it is little or much.",
+            "bn": "হাতে অল্প আছে বলে প্রশ্নটা থেকে কেউ ছাড়া পায় না। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, একটি তীর বা তীরের একটি ফলা ছাড়া কিছু না থাকলেও খরচ করো, আর কেউ যেন না বলে, আমি কিছুই পাচ্ছি না। সুদ্দী বলেন, উট বাঁধার একটি দড়ি হলেও। আতা বলেন সবচেয়ে সহজ করে: কম হোক বা বেশি, খরচ করো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Setting Out With Nothing Packed",
+          "bn": "খালি হাতে পথে নামা"
+        },
+        "p": [
+          {
+            "en": "A second reading keeps the subject of spending but turns it to the traveller. Zayd ibn Aslam, in Ibn Kathir, says men used to go out on the expeditions the Messenger of Allah ﷺ sent, carrying no money for the road. Some were cut off on the way; others had to live off people. So Allah told them to spend from what He had provided. The destruction, he says, is that men perish of hunger, of thirst, or of walking.",
+            "bn": "দ্বিতীয় মতটিও খরচ নিয়েই, তবে এবার কথা মুসাফিরের। ইবন কাসীরের বর্ণনায় যায়েদ ইবন আসলাম বলেন, আল্লাহর রাসূল ﷺ যেসব অভিযান পাঠাতেন, কিছু লোক তাতে পথের খরচ ছাড়াই বেরিয়ে পড়ত। কেউ মাঝপথে আটকে যেত, কাউকে চলতে হতো অন্যের উপর ভর করে। তাই আল্লাহ তাদের আদেশ দিলেন, তিনি যা দিয়েছেন তা থেকে খরচ করতে। তাঁর কথায়, ধ্বংস হলো মানুষের ক্ষুধায়, পিপাসায় বা হাঁটতে হাঁটতে মারা যাওয়া।"
+          },
+          {
+            "en": "At-Tabari gives a like view from Ibn Zayd: if you have nothing to spend, do not set out without provision or strength. The pilgrim's version of this lesson is told with 2:197. Ma'arif al-Qur'an adds an opinion from the other side, without naming who held it: destruction is giving so much that the rights of one's family suffer. So the verse has been heard to correct the closed hand, the unprepared traveller, and the giver who forgets the people at home.",
+            "bn": "কাছাকাছি একটি মত তাবারী আনেন ইবন যায়েদ থেকে: খরচ করার মতো কিছু না থাকলে পাথেয় আর শক্তি ছাড়া বেরিয়ে পোড়ো না। হজের সফরে এই শিক্ষা কীভাবে এসেছে, তা আছে ২:১৯৭ আয়াতের আলোচনায়। মাআরিফুল কুরআন উল্টো দিকের একটি মতও যোগ করে, কার মত তা না জানিয়ে: এত বেশি দিয়ে ফেলা যে পরিবারের হক নষ্ট হয়, সেটাই ধ্বংস। তাহলে আয়াতটি শুধরে দেয় বন্ধ মুঠোকে, প্রস্তুতি ছাড়া বেরোনো মুসাফিরকে, আর সেই দাতাকেও, যে ঘরের মানুষের কথা ভুলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Comfort Calls You Home",
+          "bn": "আরাম যখন ঘরে ডাকে"
+        },
+        "p": [
+          {
+            "en": "A third reading is tied to Abu Ayyub al-Ansari (RA), who linked the verse to his own people, the Ansar: destruction is settling down among one's property and leaving the struggle in Allah's way. At-Tabari and al-Baghawi both set it out as a view of its own. At-Tirmidhi records his report (2972) and grades it hasan sahih gharib; Abu Dawud records it (2512) and gives no grading. It is only mentioned here, not quoted.",
+            "bn": "তৃতীয় মতটি আবু আইয়ুব আনসারী (রাঃ)-এর নামের সঙ্গে জড়িয়ে আছে। আয়াতটিকে তিনি মেলান নিজের লোকদের সঙ্গে, আনসারদের সঙ্গে: নিজের সম্পত্তি নিয়ে থিতু হয়ে যাওয়া আর আল্লাহর পথের সংগ্রাম ছেড়ে দেওয়াই ধ্বংস। তাবারী ও বাগাভী দুজনই একে আলাদা একটি মত হিসেবে আনেন। তিরমিযী তাঁর বর্ণনাটি এনেছেন (২৯৭২) এবং মান বলেছেন হাসান সহীহ গরীব। আবু দাউদও এনেছেন (২৫১২), কোনো মান জানাননি। এখানে বর্ণনাটির শুধু উল্লেখ করা হলো, উদ্ধৃতি দেওয়া হলো না।"
+          },
+          {
+            "en": "The names are not neatly sorted. Al-Qurtubi says the like of Abu Ayyub's view is reported from Hudhayfah, al-Hasan, Qatadah, Mujahid and ad-Dahhak, yet at-Tabari's reports from these same men speak of spending. Al-Muyassar joins the two: ruin comes by leaving jihad and by not spending on it. As-Sa'di explains why they sit so close, since jihad, he says, stands only on the leg of spending, and spending is to it like the soul.",
+            "bn": "নামগুলো পরিষ্কার দুই ভাগে পড়ে না। কুরতুবী বলেন, আবু আইয়ুবের মতের মতো কথা হুযাইফা, হাসান, কাতাদা, মুজাহিদ ও দাহহাক থেকেও এসেছে। অথচ তাবারীর কাছে এই একই মানুষদের বর্ণনা খরচ নিয়ে। মুয়াসসার দুটোকে এক করে দেয়: ধ্বংস আসে জিহাদ ছেড়ে দিলে, আর তাতে খরচ না করলে। দুটো এত কাছাকাছি কেন, সা'দী তা বুঝিয়ে দেন। তাঁর ভাষায়, জিহাদ দাঁড়িয়ে থাকে কেবল খরচের পায়ে ভর করে, খরচ তার কাছে রুহের মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sinner Who Lets Go",
+          "bn": "গুনাহের পর হাল ছেড়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "A fourth reading leaves the road and the battlefield and enters the heart. Al-Bara' ibn 'Azib (RA), in at-Tabari, says: it is the man who falls into sins and throws himself into destruction, saying, there is no repentance for me. 'Abidah as-Salmani says the same in several reports through Ibn Sirin, and in one of them he needs a single word, al-qunut, despair. Ibn Kathir relays the like from an-Nu'man ibn Bashir (RA), through Ibn Marduwayh, with no grading.",
+            "bn": "চতুর্থ মতটি রাস্তা আর যুদ্ধের ময়দান ছেড়ে মানুষের মনে ঢোকে। তাবারীর বর্ণনায় বারা ইবন আযিব (রাঃ) বলেন, এ হলো সেই মানুষ, যে গুনাহে পড়ে, তারপর 'আমার কোনো তওবা নেই' বলে নিজেকে ধ্বংসে ফেলে দেয়। আবীদা সালমানীও ইবন সীরীনের সূত্রে আসা কয়েকটি বর্ণনায় একই কথা বলেন। তার এক বর্ণনায় তাঁর একটি শব্দই যথেষ্ট হয়েছে: কুনূত, অর্থাৎ নিরাশা। নু'মান ইবন বাশীর (রাঃ) থেকেও ইবন কাসীর এমন কথা আনেন, ইবন মারদুওয়াইহের সূত্রে, মান না জানিয়ে।"
+          },
+          {
+            "en": "Abu Qilabah, in al-Baghawi, follows the man a step further. He says, I am ruined, there is no repentance for me; he despairs of Allah's mercy, and then he sinks deep into sin. The image of the hands fits here well: the sin was a fall, but giving up is a throw. Al-Bara' himself is also reported, in at-Tabari, as saying the verse is about spending, so both readings carry his name.",
+            "bn": "বাগাভীর বর্ণনায় আবু কিলাবা মানুষটিকে আরেক ধাপ অনুসরণ করেন। সে বলে, আমি তো শেষ, আমার কোনো তওবা নেই। আল্লাহর রহমত থেকে সে নিরাশ হয়, তারপর গুনাহে ডুবে যায়। হাতের ছবিটা এখানে বেশ মানায়। গুনাহ ছিল পড়ে যাওয়া, আর হাল ছাড়া মানে নিজেকে ছুড়ে ফেলা। তাবারীর আরেক বর্ণনায় এই বারা (রাঃ)-ই বলেছেন, আয়াতটি খরচ নিয়ে। দুটি মতই তাই তাঁর নামে আছে।"
+          },
+          {
+            "en": "At-Tabari ties this reading to the words of Ya'qub (AS), do not despair of relief from Allah (12:87). For anyone who hears their own voice in it, the reflection on 39:53 stays longer with the promise that Allah forgives all sins. This verse adds one thing to that promise. It treats giving up on repentance as something a person's own hands do, and hands that have let go can still be raised to ask.",
+            "bn": "তাবারী এ মতকে জুড়ে দেন ইয়াকুব (আঃ)-এর কথার সঙ্গে: আল্লাহর দেওয়া স্বস্তি থেকে নিরাশ হয়ো না (১২:৮৭)। যিনি এতে নিজের মনের কথা শুনতে পান, তাঁর জন্য ৩৯:৫৩ আয়াতের আলোচনায় আছে সেই ওয়াদার কথা, আল্লাহ সব গুনাহ মাফ করেন। এ আয়াত তার সঙ্গে একটি কথা যোগ করে। তওবার আশা ছেড়ে দেওয়াকে সে দেখায় মানুষের নিজের হাতের কাজ হিসেবে। আর যে হাত ছেড়ে দিয়েছে, সে হাত আবার চাইতেও উঠতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Meanings, One Preferred",
+          "bn": "অনেক অর্থ, এগিয়ে একটি"
+        },
+        "p": [
+          {
+            "en": "After laying the readings side by side, at-Tabari gives his own judgement in two steps. First, the words can carry all these meanings, and Allah singled out none of them. So the one who withholds what he owes, the one who despairs over a past sin, and the one who abandons a struggle when it is a duty on him have each thrown themselves. The ruin he means is Allah's punishment, a gloss he carries from Ibn 'Abbas (RA).",
+            "bn": "মতগুলো পাশাপাশি রাখার পর তাবারী নিজের রায় দেন দুই ধাপে। প্রথমত, শব্দগুলো এই সব অর্থই ধারণ করতে পারে, আর আল্লাহ এর কোনো একটিকে আলাদা করে দেননি। তাই যে নিজের উপর পাওনা খরচ আটকে রাখে, যে আগের গুনাহের কারণে নিরাশ হয়, আর যে ফরজ অবস্থায় সংগ্রাম ছেড়ে দেয়, তারা প্রত্যেকেই নিজেকে ফেলে দিয়েছে। ধ্বংস বলতে তিনি বোঝেন আল্লাহর আযাব। এই অর্থ তিনি আনেন ইবন আব্বাস (রাঃ) থেকে।"
+          },
+          {
+            "en": "Second, even so, he holds one meaning the most likely: spend, believers, in the way of Allah, and do not leave off spending, or you will perish by earning His punishment. Others keep the range open. Ma'arif al-Qur'an cites al-Jassas, for whom all these rulings can be drawn from the verse. As-Sa'di traces everything to two roots: leaving what one was commanded, when that leads to ruin of body or soul, and doing what leads to it.",
+            "bn": "দ্বিতীয়ত, তারপরও একটি অর্থকে তিনি সবচেয়ে জোরালো মনে করেন: মুমিনেরা, আল্লাহর পথে খরচ করো, খরচ করা ছেড়ে দিয়ো না, দিলে তাঁর আযাবের হকদার হয়ে ধ্বংস হবে। অন্যরা অর্থের পরিধি খোলা রাখেন। মাআরিফুল কুরআন জাসসাসের কথা আনে, যাঁর মতে এই সব বিধানই আয়াতটি থেকে বের করা যায়। সা'দী সবকিছুকে ফেরান দুটি মূলে: যা করতে বলা হয়েছে তা ছেড়ে দেওয়া, যখন তাতে শরীর বা রুহের ধ্বংস আসে, আর এমন কাজ করা, যা সেই ধ্বংসে পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Life Not Yours to Waste",
+          "bn": "জীবন নষ্ট করার জিনিস নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's second root reaches ordinary days. Among his examples are a frightening journey, a place of wild beasts or snakes, and going in beneath something unsafe. It is easy to extend the list to our own time: driving when half asleep, leaving faulty wiring for another month, ignoring a doctor out of pride. A body is given into our care, and looking after it belongs to obeying this verse.",
+            "bn": "সা'দীর দ্বিতীয় মূলটি রোজকার জীবনে এসে পৌঁছায়। তাঁর উদাহরণের মধ্যে আছে ভয়ের সফর, হিংস্র জন্তু বা সাপের জায়গা, আর বিপদ আছে এমন কিছুর নিচে ঢোকা। তালিকাটা আজকের দিনে টেনে আনা সহজ: ঘুমচোখে গাড়ি চালানো, খারাপ বৈদ্যুতিক তার আরও এক মাস ফেলে রাখা, জেদ করে ডাক্তারের কথা না শোনা। শরীরটা আমাদের যত্নে দেওয়া হয়েছে, তার দেখাশোনা করাও এ আয়াত মানার অংশ।"
+          },
+          {
+            "en": "This must be said plainly. These verses speak of the first believers and of people who were fighting them. This verse licenses nothing against any living person or community, and it is no slogan for any conflict today. Nobody may use it to send another person towards death, or to put their own life at risk. Nor is it a stick for shaming the poor over what they cannot give.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াতগুলো বলছে প্রথম যুগের মুমিনদের কথা, আর যারা তাঁদের সঙ্গে লড়ছিল তাদের কথা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, আজকের কোনো সংঘাতের স্লোগানও এটি নয়। এর নাম নিয়ে কেউ অন্যকে মৃত্যুর দিকে পাঠাতে পারে না, নিজের জীবনকেও ঝুঁকিতে ফেলতে পারে না। গরিব মানুষ যা দিতে পারে না, তা নিয়ে তাকে লজ্জা দেওয়ার লাঠিও এটি নয়।"
+          },
+          {
+            "en": "And a word for anyone who is finding it hard to go on. Your life is a trust from Allah, and His mercy is still open to you, however heavy today feels. You do not have to carry this alone. Please speak today to someone you trust, or to a doctor. Asking for help is one way of guarding what you were given. The reflection on 4:29 and 4:30 says more, gently.",
+            "bn": "আর যাঁর জন্য দিনগুলো পার করা কঠিন হয়ে উঠেছে, তাঁকে একটি কথা। আপনার জীবন আল্লাহর দেওয়া আমানত। আজকের দিনটা যত ভারীই লাগুক, তাঁর রহমত আপনার জন্য এখনো খোলা। এ ভার একা বইতে হবে না। দয়া করে আজই বিশ্বস্ত কারও সঙ্গে কথা বলুন, কিংবা কোনো ডাক্তারের সঙ্গে। সাহায্য চাওয়াও এই আমানত রক্ষার একটি পথ। ৪:২৯ ও ৪:৩০ আয়াতের আলোচনায় এ নিয়ে আরও কিছু কথা আছে, নরম করে বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then Do It Beautifully",
+          "bn": "তারপর কাজটা সুন্দর করে করুন"
+        },
+        "p": [
+          {
+            "en": "Wa ahsinu: and do good. At-Tabari takes it broadly: do well in the duties Allah has laid on you, in avoiding what He forbade, in spending, and in the strong coming back to help the weak and needy. The early reports he brings each hold a corner. A Companion left unnamed in the report says it is performing the obligations. 'Ikrimah says: think well of Allah. Ibn Zayd says: turn back with help to whoever has nothing in hand.",
+            "bn": "ওয়া আহসিনূ: আর ভালো কাজ করো। তাবারী একে চওড়া করেই নেন: আল্লাহ যা ফরজ করেছেন তা সুন্দর করে আদায় করো, যা নিষেধ করেছেন তা ছাড়ো, তাঁর পথে খরচ করো, আর তোমাদের সবলেরা দুর্বল ও অভাবীর দিকে ফিরে আসুক। তিনি আগের যুগের যেসব বর্ণনা আনেন, তার প্রতিটি এর একেকটি কোণ ধরে আছে। এক সাহাবী, বর্ণনায় যাঁর নাম নেই, বলেন এর মানে ফরজ আদায় করা। ইকরিমা বলেন, আল্লাহর প্রতি ভালো ধারণা রাখো। ইবন যায়েদ বলেন, যার হাতে কিছু নেই, তার কাছে সাহায্য নিয়ে ফিরে যাও।"
+          },
+          {
+            "en": "Ibn Kathir calls ihsan the highest of the stations of obedience. As-Sa'di notices that the command names no limit, so every kind of good enters it: money, a word put in for someone, teaching, easing a hardship, visiting the sick, following a funeral, showing a lost person the way, doing a job for someone who cannot do it well. He adds ihsan in worship, with the Prophet's ﷺ own definition of it; that wording is given with 16:90.",
+            "bn": "ইবন কাসীরের কাছে ইহসান আনুগত্যের সবচেয়ে উঁচু ধাপ। সা'দী খেয়াল করেন, আদেশটির কোনো সীমা বলা হয়নি, তাই সব রকম ভালো কাজ এর মধ্যে ঢোকে: টাকা দেওয়া, কারও জন্য সুপারিশ করা, শেখানো, কষ্ট হালকা করা, অসুস্থকে দেখতে যাওয়া, জানাযায় শরিক হওয়া, পথহারাকে পথ দেখানো, যে কাজটা ভালো পারে না তার হয়ে করে দেওয়া। সঙ্গে তিনি যোগ করেন ইবাদতের ইহসান, যার সংজ্ঞা নবী ﷺ নিজেই দিয়েছেন। সেই কথাগুলো আছে ১৬:৯০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse began with an open hand and ends with love: Allah loves those who do good. Between them stands the warning, and it now reads less like a threat than like a hand catching your wrist. So choose one thing this week. Give what you have been putting off, or return to Allah over the sin you had stopped mentioning to Him, or repair the unsafe thing at home. Then do it with care, for the love promised here is for doing it well.",
+            "bn": "আয়াতের শুরু খোলা হাত দিয়ে, শেষ ভালোবাসায়: যারা ভালো কাজ করে, আল্লাহ তাদের ভালোবাসেন। মাঝখানে সেই সতর্কতা। এখন আর তা ধমকের মতো শোনায় না, মনে হয় কেউ যেন কবজি ধরে আপনাকে আটকাচ্ছে। তাই এ সপ্তাহে একটা কাজ বেছে নিন। যে দানটা পিছিয়ে দিচ্ছিলেন, দিয়ে দিন। কিংবা যে গুনাহের কথা আল্লাহকে বলা ছেড়ে দিয়েছিলেন, তা নিয়ে তাঁর কাছে ফিরুন। কিংবা ঘরের বিপজ্জনক জিনিসটা সারিয়ে ফেলুন। তারপর কাজটা করুন যত্ন করে, কারণ এখানে ভালোবাসার ওয়াদা তাদের জন্য, যারা কাজটা সুন্দর করে করে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:196": {
     "sections": [
       {

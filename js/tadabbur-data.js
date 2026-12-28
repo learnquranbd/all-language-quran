@@ -70183,6 +70183,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "East and west are Allah's, so no place puts you out of His reach: turn where He commands, and remember Him wherever you happen to be.",
     "lessonBn": "পূর্ব ও পশ্চিম আল্লাহর, তাই কোনো জায়গাই আপনাকে তাঁর নাগালের বাইরে নেয় না। তিনি যেদিকে ফিরতে বলেন সেদিকে ফিরুন, আর যেখানেই থাকুন তাঁকে স্মরণ করুন।"
+  },
+  "2:195": {
+    "reflectionEn": "I know how to close my hand. I call it being careful: not now, not this month, someone richer will do it. This verse looks at that closed hand and says something I did not expect. It may be my own hand that is pushing me towards ruin. Then I think of the other ways I let go of myself. I sinned, and decided there was no point in turning back. I set out unprepared and called it trust. I took a foolish risk with a body I did not make. Each time nobody threw me; I did it. So the verse gives my hands better work: open them, stop harming myself with them, and do good, because Allah loves those who do good.",
+    "reflectionBn": "হাত গুটিয়ে রাখতে আমি ভালোই জানি। নাম দিই সাবধানতা: এখন না, এ মাসে না, আমার চেয়ে ধনী কেউ দেবে। এ আয়াত সেই বন্ধ মুঠোর দিকে তাকিয়ে এমন কথা বলে, যা আমি ভাবিনি। হয়তো আমার নিজের হাতই আমাকে ধ্বংসের দিকে ঠেলছে। তখন মনে পড়ে, আরও কতভাবে আমি নিজেকে ছেড়ে দিয়েছি। গুনাহ করে ধরে নিয়েছি, ফিরে আর লাভ নেই। প্রস্তুতি ছাড়া বেরিয়ে তাকে বলেছি ভরসা। যে শরীর আমি বানাইনি, তা নিয়ে বোকার মতো ঝুঁকি নিয়েছি। কোনোবারই কেউ আমাকে ছুড়ে ফেলেনি, কাজটা আমিই করেছি। আয়াতটি তাই আমার হাতকে ভালো কাজ দেয়: হাত খোলো, এ হাতে নিজের ক্ষতি কোরো না, আর ভালো কাজ করো। যারা ভালো কাজ করে, আল্লাহ তাদের ভালোবাসেন।",
+    "pointsEn": [
+      "What good have I been putting off giving to, and what am I really afraid will happen if I give?",
+      "Is there a sin I have stopped repenting from because I decided it was too late for me?",
+      "Where am I calling poor preparation trust in Allah?",
+      "What risk am I taking with my health or safety that I would never let someone I love take?",
+      "Who near me has nothing in hand this week, and what can I do for them well, not just quickly?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজে দেওয়াটা আমি পিছিয়ে দিচ্ছি? দিলে কী হবে বলে আসলে আমার ভয়?",
+      "এমন কোনো গুনাহ কি আছে, যা থেকে তওবা করা ছেড়ে দিয়েছি এই ভেবে যে আমার আর সময় নেই?",
+      "কোথায় আমি প্রস্তুতির অভাবকে আল্লাহর উপর ভরসা বলে চালাচ্ছি?",
+      "নিজের স্বাস্থ্য বা নিরাপত্তা নিয়ে এমন কোন ঝুঁকি নিচ্ছি, যা আমার প্রিয় কাউকে কখনো নিতে দিতাম না?",
+      "আমার কাছের কার হাত এ সপ্তাহে একেবারে খালি? তার জন্য শুধু তাড়াহুড়ো করে নয়, সুন্দর করে কী করতে পারি?"
+    ],
+    "lessonEn": "Give while you can, never give up on Allah's mercy or on your own safety, and whatever good you do, do it well, because Allah loves those who do good.",
+    "lessonBn": "সামর্থ্য থাকতে খরচ করুন, আল্লাহর রহমতের আশা আর নিজের নিরাপত্তা কোনোটাই ছেড়ে দেবেন না, আর যে ভালো কাজই করুন সুন্দর করে করুন। যারা ভালো কাজ করে, আল্লাহ তাদের ভালোবাসেন।"
   }
 };
 
