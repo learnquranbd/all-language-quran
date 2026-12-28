@@ -68145,6 +68145,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Complete rest is promised to the people of the right; be thankful for the bed you have tonight, and spend your strength on what leads to that rest.",
     "lessonBn": "পূর্ণ বিশ্রামের ওয়াদা ডান দিকের লোকদের জন্য। আজ রাতের বিছানাটুকুর জন্য শুকরিয়া আদায় করুন, আর নিজের শক্তি খরচ করুন এমন কাজে, যা ওই বিশ্রামের দিকে নিয়ে যায়।"
+  },
+  "56:64": {
+    "reflectionEn": "The question gives me two choices: is it you who make it grow, or are We the Grower? I know the answer, and still I live as if it were open. I sow a little effort, and when something green comes up I call it mine. But I was asleep while the seed broke apart in the dark. I did not teach it which way was up. I could not have told anyone whether it would live. After my hands leave the soil, I neither know nor control what happens there. And the seed had to decay before it rose, just as I will. So let me not walk past the question. Let me answer it, quietly and truthfully: no, my Lord, it is You.",
+    "reflectionBn": "প্রশ্নটা আমাকে দুটো পথ দেয়: তোমরাই কি তা উৎপন্ন কর, না আমিই উৎপন্নকারী? উত্তর আমার জানা। তবু এমনভাবে চলি, যেন ব্যাপারটা এখনো মীমাংসা হয়নি। একটু চেষ্টা বুনে দিই, আর সবুজ কিছু উঠলেই বলি, এটা আমার। অথচ অন্ধকারে বীজটা যখন ভেঙে যাচ্ছিল, আমি তখন ঘুমিয়ে। কোন দিকটা উপর, আমি তাকে শেখাইনি। সে বাঁচবে কি না, তাও কাউকে বলতে পারতাম না। মাটি থেকে হাত তুলে নেওয়ার পর সেখানে কী ঘটে, আমি জানিও না, আমার হাতেও থাকে না। আর ওঠার আগে বীজটাকে পচতে হয়েছে, যেমন একদিন আমাকেও হবে। তাই প্রশ্নটার পাশ কাটিয়ে যেন চলে না যাই। যেন আস্তে করে, সত্যি করে জবাব দিই: না, আমার রব, আপনিই।",
+    "pointsEn": [
+      "When I last said I did this, which part of it was beyond anything I could have done?",
+      "Do I answer the questions Allah asks in the Qur'an, or do I read past them to reach the end of the page?",
+      "What am I anxious about now that has already left my hands and lies where only Allah works?",
+      "If I had to describe a recent success without the word my, what would I say?",
+      "What have I written off as lost and rotten, and what does a buried seed teach me about that?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন বলেছি 'এটা আমি করেছি', তার কোন অংশটুকু আমার সাধ্যের একেবারে বাইরে ছিল?",
+      "কুরআনে আল্লাহ যে প্রশ্নগুলো করেন, আমি কি তার জবাব দিই, নাকি পাতা শেষ করার তাড়ায় পেরিয়ে যাই?",
+      "এখন কোন বিষয় নিয়ে দুশ্চিন্তায় আছি, যা আমার হাত ছেড়ে এমন জায়গায় চলে গেছে যেখানে কাজ করেন শুধু আল্লাহ?",
+      "সাম্প্রতিক কোনো সাফল্যের কথা যদি 'আমার' শব্দটা বাদ দিয়ে বলতে হয়, কীভাবে বলব?",
+      "কোন জিনিসকে আমি নষ্ট আর শেষ বলে ধরে নিয়েছি? মাটিতে পোঁতা একটা বীজ সে ব্যাপারে আমাকে কী শেখায়?"
+    ],
+    "lessonEn": "When Allah asks who makes the crop grow, answer Him: You do. Work your part, hold your successes as His gifts, and trust Him with what is hidden from you.",
+    "lessonBn": "ফসল কে গজান, আল্লাহর এ প্রশ্নের জবাব দিন: আপনিই। নিজের অংশটুকু করুন, সাফল্যকে তাঁর দান হিসেবে ধরুন, আর যা আপনার চোখের আড়ালে, তা নিয়ে তাঁর উপর ভরসা রাখুন।"
   }
 };
 

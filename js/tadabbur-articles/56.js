@@ -5351,6 +5351,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:64": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Parties, One Crop",
+          "bn": "দুই পক্ষ, একই ফসল"
+        },
+        "p": [
+          {
+            "en": "A-antum tazra'unahu am nahnu az-zari'un: is it you who make it grow, or are We the Grower? The verse is five words in Arabic, and two parties stand in it. You is followed by a verb, tazra'unahu; We is followed by a noun, az-zari'un, the growers. The -hu that closes the verb, it, reaches back to 56:63 and the tilling the listener was told to consider. That verse names a work and stops. This one asks who finishes it.",
+            "bn": "আ-আনতুম তাযরাউনাহু আম নাহনুয যারিঊন: তোমরাই কি তা উৎপন্ন কর, না আমিই উৎপন্নকারী? আরবিতে পাঁচটি শব্দ, আর তার ভেতরে মুখোমুখি দুই পক্ষ। 'তোমরা'র পরে এসেছে একটি ক্রিয়া, তাযরাউনাহু। 'আমি'র পরে এসেছে একটি বিশেষ্য, আয-যারিঊন, উৎপন্নকারী। ক্রিয়ার শেষের 'হু', অর্থাৎ 'তা', ফিরে যায় ৫৬:৬৩ আয়াতের সেই চাষের দিকে, যা নিয়ে শ্রোতাকে ভাবতে বলা হয়েছিল। ওই আয়াত একটা কাজের নাম নিয়ে থেমে যায়। এ আয়াত জিজ্ঞেস করে, কাজটা শেষ করেন কে।"
+          },
+          {
+            "en": "The reflection on 56:63 has already told what the tilling includes and why al-Qurtubi ascribes it to people and the growing to Allah. The page on 56:69 follows the question of you or We through the whole passage, and the page on 56:65 stands in the field that could have become debris. What remains for this page is the verse's own word: what it means to turn something into zar', what a person may call his own part in it, and what a listener does with a question like this.",
+            "bn": "চাষের মধ্যে কী কী পড়ে, আর কুরতুবী কেন চাষকে মানুষের কাজ আর ফসল গজানোকে আল্লাহর কাজ বলেন, তা ৫৬:৬৩ আয়াতের আলোচনায় এসে গেছে। 'তোমরা, না আমি' প্রশ্নটা গোটা অংশে কীভাবে ঘুরে আসে, তা আছে ৫৬:৬৯ আয়াতের আলোচনায়। আর যে মাঠ খড়কুটো হয়ে যেতে পারত, তার কথা ৫৬:৬৫ আয়াতের আলোচনায়। এই পাতার জন্য থাকে আয়াতের নিজের শব্দটি। কোনো কিছুকে যার' বানানো মানে কী? নিজের অংশটুকুকে মানুষ কী বলবে? আর এমন প্রশ্ন শুনে শ্রোতা কী করবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sprouted, or Made a Crop",
+          "bn": "অঙ্কুর গজানো, নাকি ফসল বানানো"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss the verb from two sides. Al-Baghawi needs one word for each half: tazra'unahu is tunbitunahu, you make it sprout, and az-zari'un is al-munbitun, those who make it sprout. Ibn Kathir uses the same verb and adds the place, in the earth. On this side the eye is on a beginning: the hidden moment when a seed opens under the soil and something pushes upward out of it.",
+            "bn": "ক্রিয়াটির ব্যাখ্যা তাফসীরকারেরা দেন দুই দিক থেকে। বাগাভী আয়াতের দুই অংশের জন্য একটি করে শব্দ খরচ করেন। তাযরাউনাহু মানে তুমবিতূনাহু, তোমরা তা গজাও। আয-যারিঊন মানে আল-মুমবিতূন, যাঁরা গজান। ইবন কাসীরও একই ক্রিয়া ব্যবহার করেন, শুধু জায়গাটা জুড়ে দেন: মাটিতে। এদিক থেকে দেখলে চোখ থাকে শুরুটার উপর। মাটির নিচে, চোখের আড়ালে একটা বীজ খুলে যায়, আর তা থেকে কিছু একটা উপরের দিকে ঠেলে ওঠে।"
+          },
+          {
+            "en": "At-Tabari looks at the other end: a-antum tusayyirunahu zar'an, am nahnu naj'aluhu kadhalik, is it you who turn it into a crop, or do We make it so? Al-Qurtubi says the same in brief, taj'alunahu zar'an, you make it a crop. Here one thing becomes another. What left the sower's hand was seed; what stands in the field is zar'. The two glosses do not compete, since sprouting is where the change starts and the crop is where it arrives.",
+            "bn": "তাবারী তাকান অন্য প্রান্তে: আ-আনতুম তুসাইয়িরূনাহু যারআন, আম নাহনু নাজআলুহু কাযালিক। তোমরাই কি তাকে ফসলে পরিণত কর, নাকি আমি তাকে তেমন বানাই? কুরতুবী একই কথা সংক্ষেপে বলেন: তাজআলূনাহু যারআন, তোমরা তাকে ফসল বানাও। এখানে এক জিনিস বদলে আরেক জিনিস হচ্ছে। চাষির হাত থেকে পড়েছিল বীজ, আর মাঠে দাঁড়িয়ে আছে যার', ফসল। দুই ব্যাখ্যার মধ্যে কোনো টানাটানি নেই। বদলের শুরু অঙ্কুরে, আর তা গিয়ে পৌঁছায় ফসলে।"
+          },
+          {
+            "en": "The verse ends on its question. At-Tabari's paraphrase leaves it a question too. Ibn Kathir and al-Muyassar go further and write the reply it was built to draw, and both begin it with bal, no, rather: it is We who settle it in its place and make it sprout in the earth. The page on 56:63 looked at those two works. What matters here is the small word in front of them.",
+            "bn": "আয়াত শেষ হয় প্রশ্নেই। তাবারীর ব্যাখ্যাতেও তা প্রশ্ন হয়েই থাকে। ইবন কাসীর ও মুয়াসসার আরও এগিয়ে জবাবটাও লিখে দেন, যে জবাব বের করে আনার জন্যই প্রশ্নটি গড়া। দুজনেই শুরু করেন 'বাল' দিয়ে, মানে 'না, বরং': বরং আমিই তাকে তার জায়গায় স্থির রাখি আর মাটিতে গজাই। ওই দুই কাজের কথা ৫৬:৬৩ আয়াতের আলোচনায় আছে। এখানে দেখার বিষয় সামনের ছোট্ট শব্দটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Question Becomes Three",
+          "bn": "এক প্রশ্ন ভেঙে তিন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not ask the question once. He asks it three times. Is it you who brought it out of the earth as a plant? Is it you who made it grow, nammaytumuhu? Is it you who brought out its ears and its fruit, until it became grain for the harvest and ripe fruit, habban hasidan wa thamaran nadijan? One short verb in the verse has opened into a whole season, from the first green to the day of reaping.",
+            "bn": "সা'দী প্রশ্নটা একবার করে থামেন না, করেন তিনবার। মাটি থেকে চারা হিসেবে তা কি তোমরাই বের করে এনেছ? তোমরাই কি তাকে বাড়িয়ে তুলেছ, নাম্মাইতুমূহু? তোমরাই কি তার শিষ আর ফল বের করেছ, যতক্ষণ না তা হয়েছে কাটার উপযুক্ত দানা আর পাকা ফল, হাব্বান হাসীদান ওয়া সামারান নাদীজান? আয়াতের ছোট্ট একটি ক্রিয়া খুলে গিয়ে হয়ে উঠেছে গোটা একটা মৌসুম, প্রথম সবুজ থেকে ফসল কাটার দিন পর্যন্ত।"
+          },
+          {
+            "en": "The order matters. A grower might grant that the sprouting was not his, and still feel that everything after it was. As-Sa'di puts the growth to him as a separate question, and then the ripening as another. His fourth question carries the answer: or is it Allah, who alone did that, infarada bi-dhalika wahdah, and bestowed it on you as a favour? No stage is left over for anyone else to claim, and the last word is about a gift.",
+            "bn": "ক্রমটা খেয়াল করার মতো। চাষি হয়তো মেনে নেবে যে অঙ্কুর গজানো তার হাতে ছিল না, তবু মনে মনে ভাববে, এর পরের সবটুকু তো আমারই। তাই সা'দী বেড়ে ওঠার প্রশ্নটা আলাদা করে তোলেন, তারপর পাকার প্রশ্নটাও। চতুর্থ প্রশ্নের ভেতরেই জবাব: নাকি আল্লাহ, যিনি একাই তা করেছেন, ইনফারাদা বিযালিকা ওয়াহদাহ, আর তোমাদের উপর অনুগ্রহ করে তা দিয়েছেন? কোনো ধাপই পড়ে থাকে না যা অন্য কেউ দাবি করতে পারে। আর শেষ কথাটা একটা দানের কথা।"
+          },
+          {
+            "en": "Then he measures the human share. The most you do, ghayatu ma taf'alun, is till the earth, split it and cast the seed in. After that, he says, you have no knowledge of what will come of it and no power over more than that. He names two limits, one of knowing and one of doing. And even the tilth, he adds, lies open to dangers, were it not that Allah guards it and leaves it to you as provision for a time.",
+            "bn": "এরপর তিনি মানুষের ভাগটুকু মেপে দেন। তোমরা বড়জোর যা কর, গায়াতু মা তাফআলূন, তা হলো মাটি চাষ করা, মাটি চেরা আর তাতে বীজ ফেলা। এর পরে কী হবে, সে জ্ঞান তোমাদের নেই, আর এর বেশি কিছু করার ক্ষমতাও নেই। সীমা দুটি: একটা জানার, একটা করার। তিনি আরও বলেন, সেই চাষও নানা বিপদের মুখে খোলা পড়ে থাকে। আল্লাহ তা রক্ষা করেন আর কিছুকালের জীবিকা হিসেবে তোমাদের জন্য টিকিয়ে রাখেন, তাই তা টেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reciter Who Answered Back",
+          "bn": "যিনি তিলাওয়াতে জবাব দিতেন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment with a habit. It is reported, he says, of Hujr al-Madari that when he recited is it you who make it grow, or are We the Grower, and verses like it, he would say: \"Bal anta ya rabb\", \"No, rather You, my Lord\" (our translation). Ibn Kathir gives no chain for it here, and he does not say whether this was inside the prayer or outside it. It is told as one reciter's practice, and no ruling is drawn from it.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন একটি অভ্যাসের কথা দিয়ে। তিনি বলেন, হুজর আল-মাদারী সম্পর্কে বর্ণিত আছে, 'তোমরাই কি তা উৎপন্ন কর, না আমিই উৎপন্নকারী' এবং এ ধরনের আয়াত পড়লে তিনি বলতেন: \"বাল আনতা ইয়া রাব্ব\", \"না, বরং আপনিই, হে আমার রব\" (আমাদের অনুবাদ)। ইবন কাসীর এখানে এর কোনো সনদ দেননি। এটা নামাযের ভেতরে ছিল না বাইরে, তাও বলেননি। একজন তিলাওয়াতকারীর অভ্যাস হিসেবেই কথাটা এসেছে, এ থেকে কোনো বিধান টানা হচ্ছে না।"
+          },
+          {
+            "en": "Set his words beside the paraphrases above. They answer in the voice of the One asking: rather, We. Hujr keeps the same bal and changes the pronoun: rather, You. The question has found someone who takes it as put to him, and who replies to the One who put it. The report also says verses like it, so the habit was not about crops alone. It was a way of reading in which a question from Allah is not passed over in silence.",
+            "bn": "উপরের ব্যাখ্যাগুলোর পাশে তাঁর কথাটা রাখুন। সেখানে জবাব আসে প্রশ্নকর্তার নিজের কণ্ঠে: বরং আমিই। হুজর 'বাল' শব্দটা রেখে দেন, বদলে দেন শুধু সর্বনাম: বরং আপনিই। প্রশ্নটা এমন একজনকে পেয়েছে, যিনি ধরে নেন প্রশ্ন তাঁকেই করা হয়েছে, আর জবাব দেন সেই সত্তাকে, যিনি প্রশ্ন করেছেন। বর্ণনায় 'এ ধরনের আয়াত' কথাটাও আছে, তাই অভ্যাসটা শুধু ফসলের আয়াতে আটকে ছিল না। এ ছিল পড়ার এমন এক ধরন, যেখানে আল্লাহর প্রশ্ন চুপচাপ পেরিয়ে যাওয়া হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What May a Sower Call It?",
+          "bn": "চাষি নিজের কাজকে কী বলবে?"
+        },
+        "p": [
+          {
+            "en": "If Allah is the Grower, what should a sower call his own work? The commentators took up that question here. At-Tabari and Ibn Kathir carry a report on the topic raised to the Prophet ﷺ, and neither grades it. Ibn Kathir adds, through Ibn Abi Hatim, a saying on the same topic from Abu 'Abd ar-Rahman, which is not raised to the Prophet ﷺ. The page on 56:63 explains why the report is only mentioned. The same care is kept with both here: their wording is not given, and nothing is built on them.",
+            "bn": "আল্লাহই যদি উৎপন্নকারী হন, তাহলে যে বীজ বোনে সে নিজের কাজকে কী বলবে? তাফসীরকারেরা এ আয়াতে প্রশ্নটা তুলেছেন। এ বিষয়ে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা তাবারী ও ইবন কাসীর এনেছেন, তবে কেউই তার মান বলেননি। ইবন কাসীর ইবন আবী হাতিমের সূত্রে একই বিষয়ে আবু আবদির রহমানের একটি কথাও আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো নয়। বর্ণনাটির কেন শুধু উল্লেখ করা হয়, তা ৫৬:৬৩ আয়াতের আলোচনায় আছে। এখানে দুটির বেলাতেই একই সাবধানতা রাখা হলো: ভাষা তুলে দেওয়া হচ্ছে না, তার উপর কিছু দাঁড় করানোও হচ্ছে না।"
+          },
+          {
+            "en": "How far would such advice about wording bind? Al-Qurtubi's answer is measured: nahyu irshad wa adab, la nahyu hazr wa ijab, a prohibition of guidance and manners, not one that forbids and obliges. His parallel is the Prophet's ﷺ teaching on what to call those in one's service, which is in Muslim (2249), is general, and is quoted in the reflection on 12:42. As he places them, both belong to courtesy in speech, not to a list of sins.",
+            "bn": "শব্দ বেছে নেওয়ার এমন পরামর্শ কতটা বাধ্যতামূলক? কুরতুবীর জবাব মাপা: নাহয়ু ইরশাদ ওয়া আদাব, লা নাহয়ু হাযর ওয়া ঈজাব। এ নিষেধ পথ দেখানো আর আদব শেখানোর জন্য, হারাম বা ওয়াজিব করার জন্য নয়। নজির হিসেবে তিনি আনেন নবী ﷺ-এর সেই শিক্ষা, অধীনস্থদের কী বলে ডাকতে হবে। হাদীসটি সহীহ মুসলিমে আছে (২২৪৯), সাধারণ বর্ণনা, আর ১২:৪২ আয়াতের আলোচনায় তা উদ্ধৃত হয়েছে। তাঁর বিবেচনায় দুটিই কথা বলার আদবের একটা বিষয়, গুনাহের তালিকা নয়।"
+          },
+          {
+            "en": "Al-Qurtubi also leaves room in the language. A man may be called zarra', a grower, as he is called a tiller, because he does what ends in a crop, and zar' may be used loosely for sowing itself. His phrasing borrows from 48:29, where a crop delights az-zurra', the sowers. In 12:47 Yusuf (AS) says tazra'una, you will sow, for seven years. By this page's own check, the root appears as a verb only there and here: once said of people, once asked of them.",
+            "bn": "ভাষার দিক থেকেও কুরতুবী জায়গা ছেড়ে রাখেন। কাউকে যেমন হাররাস, চাষি, বলা হয়, তেমনি যাররা', ফসল উৎপাদকও বলা যায়, কারণ তার কাজই শেষে ফসলে গিয়ে দাঁড়ায়। আর ঢিলেঢালা অর্থে বীজ বোনাকেও যার' বলা হয়। তাঁর বাক্যে ৪৮:২৯ আয়াতের শব্দ মিশে আছে, যেখানে ফসল মুগ্ধ করে আয-যুররা'কে, অর্থাৎ চাষিদের। ১২:৪৭ আয়াতে ইউসুফ (আঃ) বলেন তাযরাউনা, তোমরা চাষ করবে, সাতটি বছর ধরে। এই পাতার নিজস্ব যাচাইয়ে ধাতুটি ক্রিয়া হিসেবে এসেছে শুধু ওখানে আর এখানে। একবার মানুষের কাজ হিসেবে বলা, আরেকবার মানুষকে করা প্রশ্ন।"
+          },
+          {
+            "en": "A general narration in al-Bukhari (2320), whose wording is given under 2:267, uses the same verb of a Muslim who sows, and counts as charity whatever is eaten from it. So the verb is used of people in sound speech too. Some scholars, al-Qurtubi notes, went to great lengths over phrasing: one should not say, I tilled and so I gained, but, Allah helped me and I tilled, and He gave me from His favour what I gained. The verse is less concerned with the farmer's vocabulary than with what he means by it.",
+            "bn": "বুখারীর একটি সাধারণ হাদীসে (২৩২০), যার ভাষ্য ২:২৬৭ আয়াতের আলোচনায় আছে, একই ক্রিয়া এসেছে বীজ বোনা মুসলিমের জন্য। তার ফসল থেকে যা খাওয়া হয়, তা সদকা গণ্য হয়। সহীহ হাদীসের ভাষাতেও ক্রিয়াটি তাই মানুষের বেলায় এসেছে। কুরতুবী জানান, কোনো কোনো আলেম শব্দ বাছাইয়ে অনেক দূর গেছেন। তাঁদের মতে 'আমি চাষ করেছি, তাই পেয়েছি' বলা উচিত নয়; বলতে হবে, আল্লাহ আমাকে সাহায্য করেছেন বলে চাষ করেছি, আর যা পেয়েছি তিনি নিজ অনুগ্রহে দিয়েছেন। চাষি কোন শব্দ বলে, আয়াতের আসল প্রশ্ন সেটা নয়। প্রশ্ন হলো, শব্দটা দিয়ে সে কী বোঝায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Over Scattered Seed",
+          "bn": "ছড়ানো বীজের উপর দোয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi opens this verse with advice for the sower. Whoever casts seed into the earth, he says, is recommended to seek refuge with Allah, recite have you considered what you till, and then say: bal Allahu az-zari' wa al-munbit wa al-muballigh, no, Allah is the Grower, the One who makes it sprout and brings it to its end. A prayer for the Prophet ﷺ follows, then requests: its fruit, safety from its harm, thankfulness, remembrance of His gifts, and blessing in it.",
+            "bn": "এ আয়াতের আলোচনা কুরতুবী শুরু করেন চাষির জন্য একটি পরামর্শ দিয়ে। তিনি বলেন, যে মাটিতে বীজ ফেলে, তার জন্য মুস্তাহাব হলো আল্লাহর আশ্রয় চেয়ে 'তোমরা যা চাষ কর তা কি ভেবে দেখেছ' পড়া, তারপর বলা: বালিল্লাহুয যারিউ ওয়াল মুমবিতু ওয়াল মুবাল্লিগ। না, বরং আল্লাহই উৎপন্নকারী, তিনিই গজান, তিনিই শেষ পর্যন্ত পৌঁছে দেন। এরপর নবী ﷺ-এর উপর দরূদ, তারপর কয়েকটি চাওয়া: এর ফল, এর ক্ষতি থেকে নিরাপত্তা, শোকর, তাঁর নেয়ামতের স্মরণ, আর এতে বরকত।"
+          },
+          {
+            "en": "He names no source for these words and cites no hadith, so they stand here as a scholar's supplication, not as a sunnah. He adds that it is said they protect the crop from worms, locusts and other blights, that he heard this from someone trustworthy, and that it was tried and found so. That is his report. The verse itself promises no such thing, and the next one says plainly what could happen to any field. The words are a sower's thanks and request, not a guarantee.",
+            "bn": "কথাগুলোর কোনো উৎস তিনি বলেননি, কোনো হাদীসও আনেননি। তাই এখানে এগুলো একজন আলেমের দোয়া হিসেবেই থাকছে, সুন্নত হিসেবে নয়। তিনি আরও বলেন, কথিত আছে, এ দোয়া ফসলকে পোকা, পঙ্গপাল আর অন্যান্য বালাই থেকে বাঁচায়; নির্ভরযোগ্য একজনের কাছে তিনি তা শুনেছেন, আর পরখ করে তেমনই পাওয়া গেছে। এ তাঁর দেওয়া তথ্য। আয়াত নিজে এমন কোনো ওয়াদা করে না, আর যেকোনো মাঠের কী হতে পারে, পরের আয়াত তা সোজাসুজি বলে দেয়। কথাগুলো চাষির শোকর আর প্রার্থনা, কোনো গ্যারান্টি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Seed That Fell Apart",
+          "bn": "যে বীজ পচে মিশে গিয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends with al-Mawardi, who finds two matters in the verse. The first is imtinan, a reminder of favour: Allah made their crop grow until they lived by it, hatta 'ashu bihi, so that they would thank Him. The verb he chooses is about staying alive. He is not speaking of a good year or a surplus. The thanks he has in mind is owed for the plain fact of having been fed.",
+            "bn": "কুরতুবী শেষ করেন মাওয়ারদীর কথা দিয়ে, যিনি এ আয়াতে দুটি বিষয় দেখেন। প্রথমটি ইমতিনান, অনুগ্রহ মনে করিয়ে দেওয়া: আল্লাহ তাদের ফসল গজিয়েছেন, আর তা খেয়ে তারা বেঁচে থেকেছে, হাত্তা আশূ বিহ, যাতে তারা তাঁর শোকর করে। তাঁর বেছে নেওয়া ক্রিয়াটা বেঁচে থাকার। ভালো ফলনের বছর বা গোলার বাড়তি ধানের কথা তিনি বলছেন না। যে শোকরের কথা তাঁর মনে, তা পাওনা হয় শুধু এটুকুর জন্য যে মুখে খাবার জুটেছে।"
+          },
+          {
+            "en": "The second is burhan, a proof that calls for reflection, and to make it he follows the seed underground. It falls apart, talashi badhrihi. It passes into rot and turns to soil, al-'afan wa at-tatrib. Out of that it becomes a green crop, and then He makes it strong and firm, many times over what it was. On 56:63 al-Qurtubi argued from the ear that comes out of the grain. Al-Mawardi begins earlier, with the grain's own ruin.",
+            "bn": "দ্বিতীয়টি বুরহান, এমন প্রমাণ যা ভাবতে বাধ্য করে। সেটা দেখাতে তিনি বীজের পিছু পিছু মাটির নিচে নামেন। বীজটা ভেঙে মিলিয়ে যায়, তালাশী বাযরিহ। পচে গিয়ে মাটির সঙ্গে মিশে যায়, আল-আফান ওয়াত তাতরীব। তারপর সেখান থেকেই হয়ে ওঠে সবুজ ফসল, আর আল্লাহ তাকে করে দেন মজবুত ও শক্ত, আগের চেয়ে বহুগুণ বেশি। ৫৬:৬৩ আয়াতে কুরতুবীর যুক্তি শুরু হয়েছিল দানা থেকে বের হওয়া শিষ দিয়ে। মাওয়ারদী শুরু করেন তারও আগে, দানাটার নিজের ধ্বংস থেকে।"
+          },
+          {
+            "en": "So the likeness to a grave is not left vague. What was buried really did decay, and what came up was greater than what went in. Then comes his conclusion: He who did this finds the restoring of those He caused to die lighter still, and is more able to do it. His wording sits close to 30:27, which says of the second creation that it is easier for Him. In this proof, he ends, is enough for people of sound nature.",
+            "bn": "তাই কবরের সঙ্গে মিলটা ঝাপসা থাকে না। যা পোঁতা হয়েছিল, তা সত্যিই পচেছিল। আর যা উঠে এসেছে, তা পুঁতে রাখা জিনিসটার চেয়ে বড়। এরপর তাঁর সিদ্ধান্ত: যিনি এটা করেছেন, যাদের তিনি মৃত্যু দিয়েছেন তাদের ফিরিয়ে আনা তাঁর কাছে আরও হালকা, আর তাতে তিনি আরও বেশি সক্ষম। কথাটা ৩০:২৭ আয়াতের খুব কাছাকাছি, যেখানে দ্বিতীয়বার সৃষ্টি সম্পর্কে বলা হয়েছে, তা তাঁর জন্য আরও সহজ। তিনি শেষ করেন এই বলে যে, সুস্থ স্বভাবের মানুষের জন্য এই প্রমাণই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Charge Against the Farmer",
+          "bn": "চাষির বিরুদ্ধে অভিযোগ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The question humbles a claim, not a craft. It names no farmer, people or land, and it licenses nothing against any living person or community. Nobody is to be called ungrateful, or worse, for saying my crop or I grew this, when al-Qurtubi himself treats the wording as a matter of manners. Nor does the verse tell a neighbour what a thin harvest says about the one who sowed it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। প্রশ্নটা একটা দাবিকে নত করে, কোনো পেশাকে নয়। এখানে কোনো চাষি, জাতি বা এলাকার নাম নেই, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। কেউ 'আমার ফসল' বা 'এটা আমি ফলিয়েছি' বললে তাকে অকৃতজ্ঞ বা তার চেয়ে খারাপ কিছু বলা চলে না, যখন কুরতুবী নিজেই শব্দের ব্যাপারটাকে আদবের বিষয় বলেছেন। কারও ফলন কম হলে তা দিয়ে তার সম্পর্কে কী বোঝা যায়, আয়াত প্রতিবেশীকে তাও শেখায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering From Your Own Field",
+          "bn": "নিজের মাঠ থেকে জবাব"
+        },
+        "p": [
+          {
+            "en": "Many who read this verse will never sow a field, yet most have put something into the ground and waited: a child taught, a trade begun, a word of advice given. As-Sa'di's two limits fit there as well. You do your part, and then what comes of it passes beyond what you know and what you can do. When it goes well, the verse's question is worth asking before the praise settles: was it you who made it grow?",
+            "bn": "এ আয়াতের অনেক পাঠক কোনোদিন জমিতে বীজ বুনবেন না। তবু প্রায় সবাই কিছু না কিছু পুঁতে রেখে অপেক্ষা করেছেন। হয়তো সন্তানকে কিছু শিখিয়েছেন, একটা ব্যবসা শুরু করেছেন, কাউকে একটা ভালো পরামর্শ দিয়েছেন। সা'দীর বলা দুই সীমা সেখানেও খাটে। আপনি আপনার অংশটা করেন, তারপর ফল কী হবে তা আপনার জানা আর সাধ্যের বাইরে চলে যায়। কাজটা যখন ভালো হয়, প্রশংসা মনে গেঁথে বসার আগেই আয়াতের প্রশ্নটা নিজেকে করা ভালো: এটা কি আপনিই ফলিয়েছেন?"
+          },
+          {
+            "en": "Hujr's reply is short enough to carry anywhere: rather You, my Lord. It can be meant over a plate of rice, or on hearing that some effort has borne fruit. And when an effort seems to have vanished into the soil with nothing to show, al-Mawardi's seed is worth remembering. Its falling apart was not the end of it. That is no promise that every sowing will come up. It is a reason to leave the hidden part with Him who works there.",
+            "bn": "হুজরের জবাবটা এত ছোট যে সবখানে সঙ্গে রাখা যায়: বরং আপনিই, হে আমার রব। এক থালা ভাত সামনে নিয়ে কথাটা মন থেকে বলা যায়। কোনো চেষ্টায় ফল এসেছে শুনেও বলা যায়। আর যখন মনে হয় সব খাটুনি মাটিতে মিলিয়ে গেছে, দেখানোর মতো কিছুই নেই, তখন মাওয়ারদীর সেই বীজের কথা মনে করা যায়। ভেঙে মিলিয়ে যাওয়াটাই তার শেষ ছিল না। প্রতিটি বীজ গজাবেই, এমন ওয়াদা এতে নেই। তবে চোখের আড়ালের অংশটুকুতে কাজ করেন তিনিই, তাই সেটুকু তাঁর হাতে ছেড়ে দেওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "56:65": {
     "sections": [
       {
