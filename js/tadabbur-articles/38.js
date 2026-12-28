@@ -3167,6 +3167,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Request and an Action",
+          "bn": "একটি চাওয়া, একটি কাজ"
+        },
+        "p": [
+          {
+            "en": "Rudduha 'alayya, fa-tafiqa mas-han bi-s-suqi wa-l-a'naq: return them to me, and he set about mas-h of the legs and the necks. The verse has six Arabic words, and the first two are Sulayman (AS) speaking. Nothing marks the start of his speech, because 38:32 was already his own sentence and these words carry on from it. Then fa-tafiqa, and he began, hands the telling back to the Qur'an.",
+            "bn": "রুদ্দূহা আলাইয়্যা, ফাতাফিকা মাসহাম বিসসূকি ওয়ালআ'নাক: ওগুলো আমার কাছে ফিরিয়ে আনো, এরপর তিনি পা আর গলায় মাসহ করতে লাগলেন। আয়াতে ছয়টি আরবি শব্দ, প্রথম দুটি সুলাইমান (আঃ)-এর মুখের কথা। কথা যে তাঁর, তা আলাদা করে বলা হয়নি, কারণ ৩৮:৩২ আয়াতেও তিনিই বলছিলেন, আর এ বাক্য তারই জের। তারপর ফাতাফিকা, 'আর তিনি শুরু করলেন', এখান থেকে বর্ণনা আবার কুরআনের।"
+          },
+          {
+            "en": "What came before is told in the reflection on 38:32: the horses shown late in the day, the word he chose for his love of them, and the differing accounts of what passed behind the veil and of a prayer, missed or not. Those are the commentators' reports; the verses themselves name no prayer. Two questions remain here. What was to be returned, and what does mas-h mean?",
+            "bn": "আগের ঘটনা ৩৮:৩২ আয়াতের আলোচনায় বলা আছে: দিনের শেষভাগে ঘোড়া দেখানো, সেগুলোর প্রতি ভালোবাসার জন্য তাঁর বেছে নেওয়া শব্দ, পর্দার আড়ালে কী চলে গিয়েছিল আর নামাজ ছুটেছিল কি না তা নিয়ে নানা বর্ণনা। এগুলো তাফসীরকারদের আনা বর্ণনা, আয়াত নিজে কোনো নামাজের নাম নেয়নি। এখানে বাকি থাকে দুটি প্রশ্ন। কী ফিরিয়ে আনতে বলা হলো? আর মাসহ মানে কী?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was to Come Back",
+          "bn": "কী ফিরিয়ে আনতে বললেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari answers the first question in Sulayman's (AS) voice: return to me the horses that were shown to me and kept me from the prayer, bring them round to me again. He adds as-Suddi's one-word gloss, the horses. Al-Baghawi says the same and supplies the step the verse leaves out: so they returned them. Al-Muyassar has the horses that were shown before. Al-Qurtubi, after setting out another view, says in his own words that the pronoun in rudduha belongs to the horses.",
+            "bn": "প্রথম প্রশ্নের জবাব তাবারী দেন সুলাইমান (আঃ)-এর ভাষাতেই: যে ঘোড়াগুলো আমাকে দেখানো হয়েছিল আর আমাকে নামাজ থেকে ব্যস্ত রেখেছিল, সেগুলো আমার কাছে ফিরিয়ে আনো, আবার ঘুরিয়ে আনো। সঙ্গে আনেন সুদ্দীর এক শব্দের ব্যাখ্যা: ঘোড়া। বাগাভীও তা-ই বলেন, আর আয়াতে যে ধাপটি উহ্য তা জুড়ে দেন: তখন তারা সেগুলো ফিরিয়ে আনল। মুয়াসসারের ভাষায়, আগে যে ঘোড়াগুলো দেখানো হয়েছিল। কুরতুবী আরেকটি মত তুলে ধরার পর নিজের কথায় বলেন, রুদ্দূহা-র সর্বনামটি ঘোড়ার জন্য।"
+          },
+          {
+            "en": "That other view takes the pronoun to mean the sun. Al-Baghawi and al-Qurtubi carry it as something told of 'Ali (RA): that Sulayman (AS), by Allah's command, was speaking to the angels in charge of the sun, and they returned it so that he prayed 'Asr in its time. For those who read it so, al-Qurtubi remarks, this was one of his miracles. Ma'arif al-Qur'an relays its rejection by al-Alusi, noted at 38:32, and is careful to add that the ground is lack of proof, not any limit on Allah's power.",
+            "bn": "সেই অন্য মতে সর্বনামটি সূর্যের জন্য। বাগাভী ও কুরতুবী এটি আনেন আলী (রাঃ)-এর নামে বলা একটি কথা হিসেবে: সুলাইমান (আঃ) আল্লাহর আদেশে কথাটা বলেছিলেন সূর্যের দায়িত্বে থাকা ফেরেশতাদের। তাঁরা সূর্য ফিরিয়ে আনলেন, আর তিনি আসর পড়লেন তার সময়েই। কুরতুবী মন্তব্য করেন, যাঁরা এভাবে পড়েন তাঁদের কাছে এটি তাঁর একটি মুজিযা। আলূসী কাহিনিটি নাকচ করেছেন, সে কথা ৩৮:৩২ আয়াতের আলোচনায় আছে। মাআরিফুল কুরআন তা জানিয়ে সতর্ক করে দেয়, কারণটা প্রমাণের অভাব, আল্লাহর ক্ষমতার কোনো সীমা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Shared With the Garden",
+          "bn": "যে ক্রিয়া জান্নাতের ঘটনাতেও আছে"
+        },
+        "p": [
+          {
+            "en": "Tafiqa opens an action and stays with it. At-Tabari glosses it as ja'ala, he set about; al-Qurtubi as aqbala, he turned to it; al-Muyassar as shara'a, he began. Al-Baghawi cites Abu 'Ubayda, who likened it to ma zala, he kept on doing. The Qur'an uses this verb in only two other places, 7:22 and 20:121, both of Adam (AS) and his wife when they began to cover themselves with leaves of the Garden.",
+            "bn": "তাফিকা একটি কাজের শুরু বোঝায়, আর সেই কাজেই লেগে থাকা। তাবারী এর অর্থ করেন জাআলা, তিনি করতে লাগলেন। কুরতুবী বলেন আকবালা, তিনি সেদিকে মন দিলেন। মুয়াসসার বলে শারাআ, তিনি শুরু করলেন। বাগাভী আবূ উবায়দার কথা আনেন, যিনি একে তুলনা করেন মা যালা-র সঙ্গে, তিনি করেই চললেন। কুরআনে এ ক্রিয়া আর মাত্র দুই জায়গায় আছে, ৭:২২ ও ২০:১২১ আয়াতে। দুটিই আদম (আঃ) ও তাঁর স্ত্রীর কথা, যখন তাঁরা জান্নাতের পাতা দিয়ে নিজেদের ঢাকতে শুরু করলেন।"
+          },
+          {
+            "en": "The next word, mas-h, carries the disagreement. Its everyday sense is wiping, passing the hand over something; in 5:6 believers are told with this verb to wipe their heads in wudu, and in 4:43 their faces and hands with clean earth. At-Tabari first restates it plainly: he set about passing over the suq, the plural of saq, a leg, and the necks. Then he records that the people of interpretation differed, one side appealing to an idiom in which masaha is used of a blow. One word, and two very different scenes.",
+            "bn": "মতভেদটা পরের শব্দে, মাসহ। এর রোজকার অর্থ মোছা, কোনো কিছুর উপর হাত বুলিয়ে যাওয়া। ৫:৬ আয়াতে এ ক্রিয়া দিয়েই মুমিনদের ওযুতে মাথা মাসহ করতে বলা হয়েছে, আর ৪:৪৩ আয়াতে পবিত্র মাটি দিয়ে মুখ ও হাত মাসহ করতে। তাবারী প্রথমে কথাটা সোজাভাবে বলেন: তিনি সূক, অর্থাৎ সাক বা পায়ের বহুবচন, আর গলায় মাসহ করতে লাগলেন। তারপর তিনি জানান, এর অর্থ নিয়ে তাফসীরের আলেমরা একমত হননি। এক পক্ষের দলিল আরবি একটি বাগধারা, যেখানে মাসাহা বলে আঘাত বোঝানো হয়। শব্দ একটি, অথচ দৃশ্য দুটি একেবারে আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hand Passed in Affection",
+          "bn": "মমতায় বুলানো হাত"
+        },
+        "p": [
+          {
+            "en": "The first reading reaches at-Tabari through 'Ali ibn Abi Talha from Ibn 'Abbas (RA): he began to stroke the horses' manes and hocks, out of love for them. Al-Qurtubi and al-Baghawi name two more who held it, az-Zuhri and Ibn Kaysan: he was passing his hand over their legs and necks and clearing the dust from them, out of love for them, to which al-Baghawi adds tenderness. On this reading the verse shows a king tending his own horses by hand.",
+            "bn": "প্রথম পাঠটি তাবারীর কাছে পৌঁছেছে আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে: তিনি ঘোড়াগুলোর কেশরে আর পায়ের গোছে হাত বুলাতে লাগলেন, সেগুলোর প্রতি ভালোবাসায়। কুরতুবী ও বাগাভী এ মতের আরও দুজনের নাম নেন, যুহরী ও ইবন কায়সান। তাঁদের কথায়, তিনি ঘোড়ার পায়ে আর গলায় হাত বুলিয়ে ধুলো ঝেড়ে দিচ্ছিলেন, ভালোবেসে। বাগাভী সঙ্গে মমতার কথাও যোগ করেন। এ পাঠে আয়াতটি দেখায়, একজন বাদশাহ নিজের হাতে নিজের ঘোড়ার যত্ন নিচ্ছেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives this reading a purpose. Sulayman (AS) did it to honour the horses, and to let it be seen that it is not unbecoming for a man of high standing to do such a thing with his own. Further on he words the view again: he passed his hand over their necks and legs in honour of them and said, you are in the path of Allah. This, al-Qurtubi comments, is islah, putting things right.",
+            "bn": "কুরতুবী এ পাঠের একটি উদ্দেশ্যও বলেন। সুলাইমান (আঃ) তা করেছিলেন ঘোড়াগুলোকে সম্মান দিতে, আর এটা দেখাতে যে নিজের ঘোড়ার সঙ্গে এমন কাজ করা উঁচু মর্যাদার মানুষের জন্য বেমানান নয়। পরে মতটি তিনি আবার বলেন এভাবে: সম্মান করে তিনি ঘোড়াগুলোর গলায় আর পায়ে হাত বুলিয়ে দিলেন আর বললেন, তোমরা আল্লাহর পথে। কুরতুবীর মন্তব্য, এ হলো ইসলাহ, অর্থাৎ ঠিকঠাক করে তোলা।"
+          },
+          {
+            "en": "None of the commentaries read here brings a saying of the Prophet ﷺ that explains this verse. Beside the stroking, al-Qurtubi recalls two narrations about horses. In one, in Abu Dawud (Hadith 2553) from Abu Wahb al-Jushami (RA), the Prophet ﷺ tells people to tie their horses and to stroke their forelocks and hindquarters, with the verb behind mas-h; no grading is given with it. The other, in Malik's Muwatta (Book 21, Hadith 47), is about the Prophet ﷺ and his own horse. It names no Companion and is only mentioned here. Neither decides between the readings. More about horses is at 8:60.",
+            "bn": "এ আয়াতের ব্যাখ্যায় নবী ﷺ-এর কোনো বাণী এখানে পড়া তাফসীরগুলোর কোনোটিতে নেই। তবে হাত বুলানোর মতের পাশে কুরতুবী ঘোড়া নিয়ে দুটি বর্ণনা মনে করিয়ে দেন। একটি আবূ দাঊদে (হাদীস ২৫৫৩), আবূ ওয়াহব জুশামী (রাঃ) থেকে। তাতে নবী ﷺ ঘোড়া বেঁধে রাখতে আর সেগুলোর কপালের চুলে ও পেছনে হাত বুলাতে বলেন, মাসহ-এর একই ক্রিয়া দিয়ে। এর সঙ্গে কোনো মান বলা নেই। অন্যটি মালিকের মুওয়াত্তায় (কিতাব ২১, হাদীস ৪৭), নবী ﷺ ও তাঁর নিজের ঘোড়া নিয়ে। তাতে কোনো সাহাবীর নাম নেই, এখানে শুধু উল্লেখ করা হলো। কোন পাঠ ঠিক, তা এ দুটির কোনোটি ঠিক করে দেয় না। ঘোড়া নিয়ে আরও কথা আছে ৮:৬০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given Up for His Lord",
+          "bn": "রবের জন্য ছেড়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The second reading is that the horses were put to death and so given up for Allah. At-Tabari relays it from al-Hasan, Qatada and as-Suddi; al-Qurtubi adds al-Kalbi and Muqatil. Al-Baghawi lists Ibn 'Abbas (RA), al-Hasan, Qatada, Muqatil and most of the commentators, and calls this the well-known reading and the stroking weak. As-Sa'di gives only this sense. Al-Muyassar's note here says simply that he began to pass over their legs and necks, while its note on 38:32 takes the second reading.",
+            "bn": "দ্বিতীয় পাঠ হলো, ঘোড়াগুলোর প্রাণ নেওয়া হয়েছিল, এভাবেই তিনি সেগুলো আল্লাহর জন্য ছেড়ে দিয়েছিলেন। তাবারী এটি বর্ণনা করেন হাসান, কাতাদা ও সুদ্দী থেকে। কুরতুবী যোগ করেন কালবী ও মুকাতিলের নাম। বাগাভীর তালিকায় আছেন ইবন আব্বাস (রাঃ), হাসান, কাতাদা, মুকাতিল ও বেশির ভাগ তাফসীরকার। তিনি একেই প্রসিদ্ধ মত বলেন, আর হাত বুলানোর মতকে বলেন দুর্বল। সা'দী শুধু এ অর্থটিই দেন। মুয়াসসার এ আয়াতের টীকায় শুধু বলে, তিনি পা আর গলায় মাসহ করতে শুরু করলেন। তবে তার ৩৮:৩২ আয়াতের টীকায় দ্বিতীয় পাঠটিই আছে।"
+          },
+          {
+            "en": "Those who hold it are careful about what it says of him. It was permitted to him, al-Baghawi writes, because a prophet of Allah would not go ahead with something forbidden. He also carries the saying of some that it was a slaughter lawful in his law, with the meat given in charity. Al-Qurtubi relays through al-Qushayri that it was no punishment of the horses: it was himself he was holding to account, so that they would not occupy him from prayer again.",
+            "bn": "যাঁরা এ মত রাখেন, তাঁরা তাঁর সম্পর্কে কী বলা হচ্ছে তা নিয়ে সতর্ক। বাগাভী লেখেন, কাজটি তাঁর জন্য জায়েয ছিল, কারণ আল্লাহর নবী কোনো হারাম কাজে এগোতেন না। কারও কারও এ কথাও তিনি আনেন যে, তাঁর শরীয়তে তা ছিল হালাল জবাই, আর গোশত সদকা করে দেওয়া হয়েছিল। কুরতুবী কুশাইরীর সূত্রে জানান, এটা ঘোড়াগুলোর শাস্তি ছিল না। তিনি হিসাব নিচ্ছিলেন নিজের, যেন এগুলো আর কখনো তাঁকে নামাজ থেকে ব্যস্ত না রাখে।"
+          },
+          {
+            "en": "A third view is that he marked the horses and dedicated them to Allah's path. Al-Baghawi gives it as the saying of some people; al-Qurtubi notes that it was judged weak, since the legs are no place for a mark. The names, too, do not sort neatly. Ibn 'Abbas (RA) stands with the stroking in at-Tabari and with the second reading in al-Baghawi. Al-Qurtubi gives al-Hasan the second reading, then in a later line sets him, Qatada and Ibn 'Abbas beside the stroking. Whoever quotes a name here should also say whose book it comes from.",
+            "bn": "তৃতীয় একটি মত হলো, তিনি ঘোড়াগুলোতে চিহ্ন দিয়ে সেগুলো আল্লাহর পথে ওয়াকফ করে দিয়েছিলেন। বাগাভী একে কিছু লোকের কথা হিসেবে আনেন। কুরতুবী জানান, মতটিকে দুর্বল বলা হয়েছে, কারণ পা চিহ্ন দেওয়ার জায়গা নয়। কার কোন মত, সেটাও সহজে ভাগ করা যায় না। ইবন আব্বাস (রাঃ) তাবারীর কিতাবে হাত বুলানোর পক্ষে, আর বাগাভীর কিতাবে দ্বিতীয় পাঠের পক্ষে। কুরতুবী হাসানকে প্রথমে দ্বিতীয় পাঠে রাখেন, পরে এক লাইনে তাঁকে, কাতাদাকে ও ইবন আব্বাসকে রাখেন হাত বুলানোর পাশে। তাই এখানে কারও নাম নিলে কোন কিতাব থেকে নেওয়া, সেটাও বলা উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari's Reason, Ibn Kathir's Reply",
+          "bn": "তাবারীর যুক্তি, ইবন কাসীরের জবাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari makes a choice. The saying he has given from Ibn 'Abbas (RA), he writes, is closer to the meaning of the verse. His reason rests on who Sulayman (AS) was: the prophet of Allah would not, if Allah wills, have made an animal suffer, or destroyed some of his own wealth, for no cause except that looking at the horses had occupied him from his prayer. And the horses, he adds, bore no blame for his being occupied with looking at them.",
+            "bn": "তাবারী একটি মত বেছে নেন। তিনি লেখেন, ইবন আব্বাস (রাঃ) থেকে যে কথাটি তিনি এনেছেন, আয়াতের অর্থের সঙ্গে সেটাই বেশি মেলে। তাঁর যুক্তি দাঁড়ায় সুলাইমান (আঃ) কে ছিলেন তার উপর। আল্লাহর নবী, ইনশাআল্লাহ, এমন ছিলেন না যে কোনো প্রাণীকে কষ্ট দেবেন বা নিজের সম্পদ নষ্ট করবেন, শুধু এ কারণে যে ঘোড়া দেখতে গিয়ে নামাজ থেকে ব্যস্ত হয়ে পড়েছিলেন। তাবারী আরও বলেন, তিনি যে দেখায় ব্যস্ত হয়েছিলেন, তাতে ঘোড়াগুলোর কোনো দোষ ছিল না।"
+          },
+          {
+            "en": "Ibn Kathir reports this choice and then says fihi nazar, it needs another look. Such an act may have been allowed in their law, he writes, above all if it was anger for the sake of Allah, because he had been occupied with the horses until the time of the prayer had gone. Al-Qurtubi also allows that it may have been lawful in Sulayman's (AS) law and not in ours. He sets the two readings side by side, and finds nothing on either of them for which a prophet could be blamed.",
+            "bn": "ইবন কাসীর এ পছন্দের কথা জানিয়ে বলেন ফীহি নাযার, এতে আরও ভেবে দেখার আছে। তিনি লেখেন, এমন কাজ হয়তো তাঁদের শরীয়তে জায়েয ছিল। বিশেষ করে তা যদি আল্লাহর জন্য রাগ হয়ে থাকে, কারণ ঘোড়া নিয়ে ব্যস্ত থাকতে থাকতে নামাজের সময় চলে গিয়েছিল। কুরতুবীও বলেন, হতে পারে সুলাইমান (আঃ)-এর শরীয়তে তা জায়েয ছিল, আমাদের শরীয়তে নয়। তিনি দুটি পাঠ পাশাপাশি রাখেন, আর কোনোটিতেই একজন নবীকে দোষ দেওয়ার মতো কিছু পান না।"
+          },
+          {
+            "en": "Both sides, then, are guarding his honour. At-Tabari turns from the second reading because he will not have needless harm told of a prophet; those who keep it insist that the act was lawful and done for Allah. Al-Qurtubi states the shared ground: it is not permissible to ascribe to a protected prophet that he did corruption. The difference is over what a word means, and it is left here where the scholars left it.",
+            "bn": "দুই পক্ষই তাহলে তাঁর মর্যাদা আগলে রাখছে। তাবারী দ্বিতীয় পাঠ থেকে সরে আসেন, কারণ একজন নবী সম্পর্কে অকারণ কষ্ট দেওয়ার কথা তিনি মানতে রাজি নন। যাঁরা সেই পাঠ রাখেন, তাঁরা জোর দিয়ে বলেন, কাজটি ছিল জায়েয এবং আল্লাহর জন্য। দুই পক্ষের মিলের জায়গাটা কুরতুবী বলে দেন: একজন মাসূম নবী ফাসাদ করেছেন, এমন কথা তাঁর নামে বলা জায়েয নয়। মতভেদ একটি শব্দের অর্থ নিয়ে, আর আলেমরা তা যেখানে রেখেছেন, এখানেও সেখানেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then the Wind Was Given",
+          "bn": "তারপর দেওয়া হলো বাতাস"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir adds a remark of his own. When Sulayman (AS) let the horses go for Allah's sake, he says, Allah gave him something better in their place: the wind of 38:36 that ran gently by his command, swifter and better than horses. The remark builds on the second reading. Yet at-Tabari, who had chosen the stroking, also says at 38:36 that the wind was given in place of the horses that had occupied him.",
+            "bn": "ইবন কাসীর নিজের একটি মন্তব্য যোগ করেন। সুলাইমান (আঃ) যখন আল্লাহর জন্য ঘোড়াগুলো ছেড়ে দিলেন, আল্লাহ তার বদলে দিলেন আরও ভালো কিছু: ৩৮:৩৬ আয়াতের সেই বাতাস, যা তাঁর আদেশে কোমলভাবে বইত, ঘোড়ার চেয়ে দ্রুত আর ভালো। মন্তব্যটি দাঁড়িয়ে আছে দ্বিতীয় পাঠের উপর। তবে তাবারী হাত বুলানোর মত বেছে নিয়েও ৩৮:৩৬ আয়াতের ব্যাখ্যায় বলেন, যে ঘোড়াগুলো তাঁকে ব্যস্ত রেখেছিল, বাতাস দেওয়া হয়েছিল সেগুলোর জায়গায়।"
+          },
+          {
+            "en": "The Qur'an does not state that link itself. Between the horses and the wind stand the trial of 38:34 and the prayer of 38:35, and each has its own reflection. Ibn Kathir also brings a narration from Ahmad about leaving a thing out of fear of Allah. He gives no grading with it, so it is only mentioned here. The rule that whoever leaves something for Allah is given better is drawn by as-Sa'di from another prophet's story, and it is told at 19:49.",
+            "bn": "এ সম্পর্কের কথা কুরআন নিজে বলেনি। ঘোড়া আর বাতাসের মাঝখানে আছে ৩৮:৩৪ আয়াতের পরীক্ষা আর ৩৮:৩৫ আয়াতের দোয়া, দুটিরই আলাদা আলোচনা আছে। আল্লাহর ভয়ে কোনো কিছু ছেড়ে দেওয়া নিয়ে ইবন কাসীর আহমাদ থেকে একটি বর্ণনাও আনেন। সঙ্গে তিনি এর কোনো মান বলেননি, তাই এখানে শুধু উল্লেখ করা হলো। আল্লাহর জন্য কেউ কিছু ছাড়লে তিনি তার চেয়ে ভালো কিছু দেন, এ নিয়মটি সা'দী বের করেন আরেক নবীর কাহিনি থেকে। সে কথা আছে ১৯:৪৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Things Kept in Service",
+          "bn": "ভালো জিনিস থাকুক জিকিরের সেবায়"
+        },
+        "p": [
+          {
+            "en": "On the first reading he takes the good thing back with a caring hand; on the second he lets it go. On neither does it rule him, the prophet whose prayer in 27:19 was to be held to thanks. As-Sa'di explains awwab, the praise of 38:30, as returning to Allah in all his states and putting what pleases Him ahead of everything. Readers can hold that beside what they love: a shop, a car, a craft, a team. The question is whether it helps us remember Allah or keeps asking for the hour that belongs to Him.",
+            "bn": "প্রথম পাঠে তিনি ভালো জিনিসটিকে মমতার হাতে আবার কাছে টেনে নেন, দ্বিতীয় পাঠে ছেড়ে দেন। কোনোটিতেই জিনিসটি তাঁর উপর কর্তৃত্ব করে না। এই নবীই ২৭:১৯ আয়াতে দোয়া করেছিলেন, আল্লাহ যেন তাঁকে শোকরে ধরে রাখেন। ৩৮:৩০ আয়াতের প্রশংসা আওওয়াব শব্দের ব্যাখ্যায় সা'দী বলেন, যিনি সব অবস্থায় আল্লাহর দিকে ফেরেন আর তাঁর সন্তুষ্টিকে সবকিছুর আগে রাখেন। নিজের প্রিয় জিনিসগুলোর পাশে কথাটা রেখে দেখা যায়: দোকান, গাড়ি, হাতের কাজ, নিজের দল। প্রশ্ন হলো, জিনিসটি কি আল্লাহকে মনে রাখতে সাহায্য করে, নাকি তাঁর জন্য রাখা সময়টুকু বারবার চেয়ে বসে?"
+          },
+          {
+            "en": "None of this licenses harming an animal or ruining property to prove devotion. Al-Qurtubi answers people who argued from this verse for tearing their own garments: the argument is unsound, and spoiling a good garment for no sound purpose is not allowed. The limits Ma'arif al-Qur'an sets on any penalty a person puts on the self are given at 38:32. A phone left in another room at prayer time stays within them; smashing it does not.",
+            "bn": "ইবাদতের আগ্রহ দেখাতে গিয়ে প্রাণীকে কষ্ট দেওয়া বা সম্পদ নষ্ট করার কোনো অনুমতি এখানে নেই। কিছু লোক এ আয়াত থেকে নিজের কাপড় ছেঁড়ার পক্ষে যুক্তি টেনেছিল। কুরতুবীর জবাব, যুক্তিটা ভুল, আর সঠিক কোনো উদ্দেশ্য ছাড়া ভালো কাপড় নষ্ট করা জায়েয নয়। মানুষ নিজের উপর কোনো শাস্তি বসাতে চাইলে মাআরিফুল কুরআন তার যে সীমা টেনেছে, তা আছে ৩৮:৩২ আয়াতের আলোচনায়। নামাজের সময় ফোনটা অন্য ঘরে রেখে আসা সেই সীমার মধ্যে পড়ে, ফোন ভেঙে ফেলা পড়ে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notices one more thing: Sulayman (AS) had a host of people under him, and still he inspected the horses in person. From this it draws a duty for anyone in charge, to keep an eye on what is entrusted to them and not to rest once it has been handed to deputies. What we are given to look after, a classroom, an ageing parent, an animal in the yard, deserves our own eyes on it, and our own hands.",
+            "bn": "মাআরিফুল কুরআন আরেকটি বিষয় লক্ষ করে: সুলাইমান (আঃ)-এর অধীনে বহু লোক ছিল, তবু ঘোড়াগুলো তিনি দেখেছেন নিজে। এখান থেকে সেখানে দায়িত্বে থাকা প্রত্যেকের একটি কর্তব্য টানা হয়: নিজের আমানতের খোঁজ রাখা, সহকারীর হাতে তুলে দিয়েই নিশ্চিন্ত হয়ে না বসা। আমাদের দায়িত্বে যা আছে, ক্লাসঘর, বৃদ্ধ মা-বাবা কিংবা উঠানের কোনো প্রাণী, তার দিকে আমাদের নিজের চোখ থাকা দরকার, নিজের হাতও।"
+          }
+        ]
+      }
+    ]
+  },
   "38:34": {
     "sections": [
       {

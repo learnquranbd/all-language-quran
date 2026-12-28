@@ -71103,6 +71103,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your worship for Allah alone, turn back to Him while you live from whatever you have done, and leave the verdict on every other soul to Him.",
     "lessonBn": "ইবাদত শুধু আল্লাহর জন্য রাখুন, যা-ই করে থাকুন বেঁচে থাকতে তাঁর কাছে ফিরে আসুন, আর অন্য সবার ফয়সালা তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "38:33": {
+    "reflectionEn": "The horses have already gone past when he asks for them again: return them to me. Then he goes to them himself. The verse gives six words and no more, and those who explained them did not agree on what his hands did. One hears a man stroking legs and necks he loves. Another hears him giving up something dear, for Allah. Either way, the good thing is brought back so that it can be put in its proper place. I have such things too: work I enjoy, a machine I look after, a plan I keep returning to. They are gifts, and caring for them can be worship. But who is holding whom? What would I find if I called mine back today and looked?",
+    "reflectionBn": "ঘোড়াগুলো সামনে দিয়ে চলে গেছে। তখন তিনি আবার সেগুলো চাইলেন: ওগুলো আমার কাছে ফিরিয়ে আনো। তারপর নিজেই এগিয়ে গেলেন সেগুলোর কাছে। আয়াতে মাত্র ছয়টি শব্দ, এর বেশি কিছু নেই। তাঁর হাত তখন কী করছিল, তা নিয়ে ব্যাখ্যাকারীরা একমত হননি। কেউ দেখেন, প্রিয় ঘোড়ার পায়ে আর গলায় একজন মানুষ হাত বুলিয়ে দিচ্ছেন। কেউ দেখেন, আল্লাহর জন্য তিনি প্রিয় জিনিস ছেড়ে দিচ্ছেন। যেভাবেই দেখি, ভালো জিনিসটিকে ফিরিয়ে আনা হলো তার ঠিক জায়গায় রাখার জন্য। আমারও এমন জিনিস আছে: পছন্দের কাজ, যত্নে রাখা কোনো যন্ত্র, বারবার মনে ঘোরা কোনো পরিকল্পনা। এগুলো নিয়ামত, এগুলোর যত্নও ইবাদত হতে পারে। কিন্তু কে কাকে ধরে রেখেছে? আজ আমার জিনিসগুলো ফিরিয়ে এনে তাকালে কী দেখব?",
+    "pointsEn": [
+      "Which good thing in my life would I call back today, just to see whether it still serves my remembrance of Allah?",
+      "Do I look after what is in my charge with my own hands, or only give orders about it?",
+      "When an animal depends on me, does it meet a gentle hand, even on the days I am tired or annoyed?",
+      "Is there something lawful I could set aside for a while because it keeps taking the hour of my prayer?",
+      "When two careful readers differ over a verse, can I hold both views without thinking less of a prophet or of either scholar?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন ভালো জিনিসটিকে আজ ফিরিয়ে এনে দেখা দরকার, সেটা এখনো আল্লাহর জিকিরের কাজে লাগছে কি না?",
+      "আমার দায়িত্বে যা আছে, আমি কি নিজের হাতে তার যত্ন নিই, নাকি শুধু হুকুম দিয়ে যাই?",
+      "কোনো প্রাণী যখন আমার উপর নির্ভর করে, ক্লান্তি বা বিরক্তির দিনেও সে কি আমার কাছে কোমল হাত পায়?",
+      "হালাল এমন কিছু কি আছে, যা বারবার আমার নামাজের সময় নিয়ে নেয় বলে কিছুদিনের জন্য সরিয়ে রাখতে পারি?",
+      "কোনো আয়াত নিয়ে দুজন যত্নশীল পাঠকের মত আলাদা হলে, কোনো নবী বা কোনো আলেমকে ছোট না ভেবে আমি কি দুটি মতই মনে রাখতে পারি?"
+    ],
+    "lessonEn": "Care well for the good things Allah gives you, and keep them serving His remembrance; when one begins to take its place, call it back and set it right.",
+    "lessonBn": "আল্লাহ যে ভালো জিনিস দিয়েছেন তার যত্ন নিন, আর তাকে তাঁর জিকিরের কাজে লাগিয়ে রাখুন। কোনোটি জিকিরের জায়গা নিতে শুরু করলে তাকে ফিরিয়ে এনে ঠিক জায়গায় রাখুন।"
   }
 };
 
