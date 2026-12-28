@@ -68085,6 +68085,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are mocked for the truth, remember that the messengers heard the same and were patient; and keep turning to your Lord, who forgives those who come back.",
     "lessonBn": "সত্যের জন্য উপহাস শুনলে মনে রাখুন, রাসূলেরাও একই কথা শুনেছেন আর সবর করেছেন। আর বারবার ফিরে যান আপনার রবের দিকে, যারা ফিরে আসে তিনি তাদের ক্ষমা করেন।"
+  },
+  "45:26": {
+    "reflectionEn": "They wanted a proof they could see: bring our fathers back, if you are telling the truth. The answer brings no one back. It points to the people asking. Allah gives you life, then causes you to die, then gathers you for a Day with no doubt in it. The first of these has already happened to me. I did not begin my own life, and I cannot say when it will end. Why then does the third step feel so distant? I too set conditions before I trust: when this is solved, when I have seen that. And I say I believe in the Day while little in my week is getting ready for it. What would change tomorrow if this knowledge truly reached my heart?",
+    "reflectionBn": "তারা চোখে দেখার মতো প্রমাণ চেয়েছিল: সত্যি বলে থাকলে আমাদের বাপদাদাদের ফিরিয়ে আনো। জবাবে কাউকে ফিরিয়ে আনা হয়নি। আঙুল তোলা হয়েছে যারা প্রশ্ন করছে তাদেরই দিকে। আল্লাহই তোমাদের জীবন দেন, তারপর মৃত্যু দেন, তারপর একত্র করবেন এমন এক দিনের জন্য, যাতে কোনো সন্দেহ নেই। এর প্রথমটা তো আমার জীবনে ঘটেই গেছে। নিজের জীবন আমি নিজে শুরু করিনি, কবে শেষ হবে তাও জানি না। তাহলে তৃতীয় ধাপটা এত দূরের মনে হয় কেন? ভরসা করার আগে আমিও শর্ত দিই: আগে এটার সমাধান হোক, আগে ওটা দেখি। মুখে বলি আখিরাতে বিশ্বাস করি, অথচ আমার সপ্তাহের কাজে তার প্রস্তুতি সামান্যই। এই জ্ঞান সত্যিই আমার অন্তরে পৌঁছালে আগামীকালটা কতটা বদলে যেত?",
+    "pointsEn": [
+      "What condition am I waiting to see met before I fully trust what Allah has already told me?",
+      "When did I last look at my own life as something given to me, and not something I simply have?",
+      "If someone watched my week, what would they see in it that is meant for the Day I will be gathered?",
+      "Do I treat the Hereafter as far off because it is uncertain to me, or only because I avoid thinking about it?",
+      "When someone asks me an honest question about life after death, do I answer with patience and reasons, or with irritation?"
+    ],
+    "pointsBn": [
+      "আল্লাহ যা জানিয়ে দিয়েছেন, তাতে পুরোপুরি ভরসা করার আগে আমি কোন শর্ত পূরণ হওয়ার অপেক্ষায় আছি?",
+      "নিজের জীবনটাকে আল্লাহর দেওয়া দান হিসেবে শেষ কবে দেখেছি? নাকি ধরেই নিয়েছি এটা আমার নিজের জিনিস?",
+      "কেউ যদি আমার একটা সপ্তাহ দেখত, একত্র হওয়ার সেই দিনের জন্য করা কোন কাজটা তার চোখে পড়ত?",
+      "আখিরাতকে কি দূরের মনে হয় সন্দেহ আছে বলে, নাকি শুধু ভাবনাটা এড়িয়ে চলি বলে?",
+      "মৃত্যুর পরের জীবন নিয়ে কেউ আন্তরিকভাবে প্রশ্ন করলে আমি কি ধৈর্য ধরে যুক্তি দিয়ে বোঝাই, নাকি বিরক্ত হই?"
+    ],
+    "lessonEn": "Let the life you have already been given convince you of the Day you will be gathered for, and begin getting ready for it now.",
+    "lessonBn": "যে জীবন আপনি পেয়েই গেছেন, তা দেখেই একত্র হওয়ার সেই দিনটিকে সত্য বলে মেনে নিন, আর তার প্রস্তুতি এখনই শুরু করুন।"
   }
 };
 

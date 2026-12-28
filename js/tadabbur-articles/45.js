@@ -2423,6 +2423,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "45:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Reply to a Dare",
+          "bn": "চ্যালেঞ্জের জবাব"
+        },
+        "p": [
+          {
+            "en": "Quli Allahu yuhyikum thumma yumitukum thumma yajma'ukum ila yawmi al-qiyamati la rayba fihi: say, Allah gives you life, then causes you to die, then gathers you to the Day of Resurrection, about which there is no doubt. The verse ends: but most people do not know. Its eighteen Arabic words answer a challenge quoted in 45:25, where clear verses are recited and the listeners have one reply: bring our fathers, if you are truthful. At-Tabari identifies the audience here by that challenge: the idolaters who deny the raising and who said those words to the Prophet ﷺ.",
+            "bn": "কুলিল্লাহু ইউহয়ীকুম সুম্মা ইউমীতুকুম সুম্মা ইয়াজমাউকুম ইলা ইয়াওমিল কিয়ামাতি লা রাইবা ফীহ: বলুন, আল্লাহই তোমাদের জীবন দেন, তারপর মৃত্যু দেন, তারপর তোমাদের একত্র করবেন কিয়ামতের দিনের দিকে, যাতে কোনো সন্দেহ নেই। আয়াতের শেষ কথা: কিন্তু অধিকাংশ মানুষ জানে না। আরবিতে আঠারোটি শব্দ। এগুলো ৪৫:২৫ আয়াতে বলা এক চ্যালেঞ্জের জবাব। সেখানে স্পষ্ট আয়াত পড়ে শোনানো হয়, আর শ্রোতাদের মুখে একটাই কথা: সত্যবাদী হলে আমাদের বাপদাদাদের নিয়ে এসো। তাবারী সেই চ্যালেঞ্জ দিয়েই এখানকার শ্রোতাদের চিনিয়ে দেন। তারা পুনরুত্থান অস্বীকারকারী মুশরিক, নবী ﷺ-কে তারাই কথাটা বলেছিল।"
+          },
+          {
+            "en": "On 45:25 the commentators fill in the demand. In at-Tabari's paraphrase they say: bring us our fathers who have perished, alive, and raise them for us, so that we may accept what you say about our being raised. As-Sa'di weighs the motive. They made the truthfulness of Allah's messengers depend on bringing their fathers, he says, and they were lying in what they said, for their aim was to push the messengers' call away, not to make the truth clear.",
+            "bn": "দাবিটা কী ছিল, ৪৫:২৫ আয়াতের আলোচনায় তাফসীরকারেরা তা খুলে বলেন। তাবারীর ভাষায় তারা বলছে: আমাদের যে বাপদাদারা মারা গেছে তাদের জীবিত করে এনে দাও, আমাদের সামনে তুলে দাঁড় করাও। তাহলে আমাদের আবার ওঠানো হবে বলে তুমি যা বলছ, তা মেনে নেব। সা'দী তাকান উদ্দেশ্যের দিকে। তিনি বলেন, আল্লাহর রাসূলদের সত্যবাদিতাকে তারা বাপদাদাদের ফিরিয়ে আনার শর্তে বেঁধে দিয়েছিল। এ কথায় তারা মিথ্যাবাদী ছিল। সত্য স্পষ্ট করা তাদের লক্ষ্য ছিল না, লক্ষ্য ছিল রাসূলদের দাওয়াত ঠেকানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Call It an Argument",
+          "bn": "একে যুক্তি বলা কেন"
+        },
+        "p": [
+          {
+            "en": "Verse 45:25 calls the demand their hujja, their argument. Al-Qurtubi takes up that word while commenting on 45:26, quoting az-Zamakhshari, who raises the question himself: why is it called an argument when it is nothing of the kind? He offers three answers. They presented it the way a person with a case presents his proof, so it was given that name in mockery. Or it was an argument in their own reckoning. Or the phrase works like a line of poetry in which the greeting people exchange is a painful blow.",
+            "bn": "৪৫:২৫ আয়াতে তাদের দাবিটাকে বলা হয়েছে 'হুজ্জাত', মানে যুক্তি। কুরতুবী শব্দটি নিয়ে কথা বলেন ৪৫:২৬ আয়াতের আলোচনায়, যামাখশারীর উদ্ধৃতি দিয়ে। প্রশ্নটা যামাখশারী নিজেই তোলেন: এটা তো কোনো যুক্তি নয়, তবু একে যুক্তি বলা হলো কেন? তিনি তিনটি উত্তর দেন। প্রথমত, মানুষ যেভাবে প্রমাণ পেশ করে, তারা কথাটা সেভাবেই পেশ করেছিল। তাই বিদ্রূপ করে একে এই নাম দেওয়া হয়েছে। অথবা তাদের নিজেদের হিসাবে এটা যুক্তিই ছিল। অথবা কথাটা কবিতার সেই পঙ্‌ক্তির মতো, যেখানে মানুষের পরস্পরের সালাম হলো যন্ত্রণাদায়ক আঘাত।"
+          },
+          {
+            "en": "On the third answer, the sense is that their argument was nothing except what is no argument. Az-Zamakhshari then states what the wording is meant to convey: that they have no argument at all. A reader can see why. A demand can sound final and still prove nothing. That the fathers are not standing there alive shows only that they have not been brought back yet. It leaves untouched the question the recited verses had raised, whether He who made those fathers is able to raise them.",
+            "bn": "তৃতীয় উত্তরে অর্থ দাঁড়ায়: যা যুক্তিই নয়, তা ছাড়া তাদের আর কোনো যুক্তি ছিল না। এরপর যামাখশারী বলে দেন কথাটার আসল উদ্দেশ্য কী: তাদের হাতে আদৌ কোনো যুক্তি নেই। কেন নেই, পাঠক তা নিজেই ধরতে পারেন। কোনো দাবি শুনতে চূড়ান্ত মনে হতে পারে, অথচ তাতে কিছুই প্রমাণ হয় না। বাপদাদারা জীবিত হয়ে সামনে দাঁড়িয়ে নেই, এতে শুধু এটুকু বোঝা যায় যে তাদের এখনো ফেরানো হয়নি। যে প্রশ্ন আয়াতগুলো তুলেছিল, তা যেমন ছিল তেমনই থাকে: যিনি তাদের বানিয়েছেন, তিনি কি তাদের আবার ওঠাতে পারেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Life Already Witnessed",
+          "bn": "যে জীবন চোখের সামনে"
+        },
+        "p": [
+          {
+            "en": "The reply opens with what the listeners already have. Ibn Kathir explains yuhyikum, He gives you life, this way: as you witness, He brings you out of non-existence into existence. He sets 2:28 beside it: how can you disbelieve in Allah, when you were dead and He gave you life, then He causes you to die, then He gives you life? Whoever is able to begin, he argues, is able to repeat, all the more so. And he quotes 30:27: it is He who begins creation, then repeats it, and that is easier for Him.",
+            "bn": "জবাব শুরু হয় এমন জিনিস দিয়ে, যা শ্রোতাদের হাতেই আছে। 'ইউহয়ীকুম', তিনি তোমাদের জীবন দেন, কথাটা ইবন কাসীর এভাবে বোঝান: তোমরা তো দেখতেই পাচ্ছ, তিনি তোমাদের অনস্তিত্ব থেকে অস্তিত্বে আনেন। পাশে তিনি রাখেন ২:২৮ আয়াত: তোমরা আল্লাহকে অস্বীকার করো কীভাবে? তোমরা ছিলে মৃত, তিনি তোমাদের জীবন দিলেন, তারপর মৃত্যু দেবেন, তারপর আবার জীবন দেবেন। তাঁর যুক্তি হলো, যিনি শুরু করতে পারেন, তিনি আবারও করতে পারেন, বরং আরও বেশি করেই পারেন। এরপর তিনি আনেন ৩০:২৭: তিনিই সৃষ্টির সূচনা করেন, তারপর তা আবার করেন, আর এটা তাঁর জন্য আরও সহজ।"
+          },
+          {
+            "en": "Al-Qurtubi fixes the starting point in the body: He gives you life, he writes, means after you were lifeless drops. At-Tabari looks instead at how long life lasts. Allah keeps you alive in this world for as long as He wills to keep you alive, then causes you to die in it when He wills. The Muyassar follows the same line. So one verb is read from two sides, as a beginning given to what had no life, and as a span whose length is not ours to set.",
+            "bn": "কুরতুবী শুরুটা দেখান মানুষের শরীরে। তিনি লেখেন, তোমাদের জীবন দেন মানে তোমরা প্রাণহীন শুক্রবিন্দু ছিলে, তারপর জীবন দিয়েছেন। তাবারীর নজর জীবনের মেয়াদের দিকে। আল্লাহ যতদিন চান ততদিন দুনিয়ায় তোমাদের বাঁচিয়ে রাখেন, তারপর যখন চান এখানেই তোমাদের মৃত্যু দেন। মুয়াসসারও এই পথেই হাঁটে। একই ক্রিয়াকে তাই দুই দিক থেকে পড়া হলো। একদিকে তা প্রাণহীন জিনিসকে দেওয়া এক সূচনা। অন্যদিকে তা এমন এক মেয়াদ, যার দৈর্ঘ্য ঠিক করা আমাদের হাতে নেই।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse or reports an occasion for it. Ibn Kathir's reasoning does have a companion in a general narration, one not tied to this verse. Al-Bukhari (4974) records divine words, relayed by the Prophet ﷺ, that count denial of the second creation as a lie told against Allah, since the first was no easier for Him. The reflection on 30:27 gives the wording, and it also takes up what easier can mean when nothing is hard for Allah.",
+            "bn": "এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়ে না, নাযিলের কোনো প্রেক্ষাপটও বলে না। তবে ইবন কাসীরের যুক্তির কাছাকাছি কথা আছে একটি সাধারণ বর্ণনায়, যা এ আয়াতের সঙ্গে যুক্ত নয়। বুখারী (৪৯৭৪) নবী ﷺ-এর মাধ্যমে আল্লাহর কথা বর্ণনা করেছেন। সেখানে দ্বিতীয়বার সৃষ্টিকে অস্বীকার করা আল্লাহর নামে মিথ্যা বলার মধ্যে গণ্য, কারণ প্রথমবার সৃষ্টি তাঁর জন্য বেশি সহজ ছিল না। হাদীসটির ভাষ্য আছে ৩০:২৭ আয়াতের আলোচনায়। আল্লাহর জন্য যখন কিছুই কঠিন নয়, তখন 'আরও সহজ' মানে কী, সে কথাও সেখানে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From What They Already Grant",
+          "bn": "যেটুকু তারা মানে, সেখান থেকে"
+        },
+        "p": [
+          {
+            "en": "How does this answer the demand? Nobody's father is produced. Az-Zamakhshari, as al-Qurtubi quotes him, asks exactly this and answers in steps. They denied the raising, called the messengers liars, and thought their own words a silencing blow. So they were held to something they themselves admit: that it is Allah who gives them life and then causes them to die. Joined to it is something they would have to admit if they were fair and listened to the caller to truth: that He will gather them on the Day of Resurrection.",
+            "bn": "এতে দাবির জবাব হলো কীভাবে? কারও বাবাকে তো এনে দেখানো হলো না। কুরতুবীর উদ্ধৃতিতে যামাখশারী ঠিক এ প্রশ্নটাই তোলেন, আর জবাব দেন ধাপে ধাপে। তারা পুনরুত্থান অস্বীকার করেছে, রাসূলদের মিথ্যাবাদী বলেছে, আর ভেবেছে তাদের কথায় প্রতিপক্ষের মুখ বন্ধ হয়ে যাবে। তাই তাদের ধরা হলো তাদেরই মেনে নেওয়া কথা দিয়ে: আল্লাহই তাদের জীবন দেন, তারপর মৃত্যু দেন। এর সঙ্গে জুড়ে দেওয়া হলো আরেকটি কথা। তারা ইনসাফ করলে আর সত্যের আহ্বানে কান দিলে সেটাও মানতে বাধ্য হতো: কিয়ামতের দিনে তিনি তাদের একত্র করবেন।"
+          },
+          {
+            "en": "Then comes the last step. Whoever is able to do that is able to bring their fathers, and it would be the easiest of things for Him. The demand is met by something larger than itself. They asked for some of the dead, and the verse speaks of a gathering that takes in the askers too. If the fathers do not appear on the day they are called for, no lack of power explains it.",
+            "bn": "এরপর শেষ ধাপ। যিনি এটা করতে পারেন, তিনি তাদের বাপদাদাদেরও আনতে পারেন, আর তা তাঁর জন্য সবচেয়ে সহজ কাজ। দাবির জবাব এলো দাবির চেয়েও বড় কিছু দিয়ে। তারা চেয়েছিল কয়েকজন মৃত মানুষকে। আয়াত জানাচ্ছে এমন এক সমাবেশের কথা, যেখানে দাবিদারেরা নিজেরাও থাকবে। যেদিন ডাকা হলো সেদিন বাপদাদারা হাজির না হলে তার কারণ ক্ষমতার অভাব নয়।"
+          },
+          {
+            "en": "A reader may pause here, for 45:24 has just quoted people who say that nothing destroys them except time. How then do they admit that Allah gives death? The commentaries on 45:26 do not raise the question. On the earlier verse, though, al-Qurtubi says the idolaters were of several kinds, and some affirmed a Maker while denying the raising; the reflection on 45:24 sets this out. The reasoning al-Qurtubi quotes from az-Zamakhshari seems to fit such people most directly. That is this article's own inference, not a statement of either.",
+            "bn": "পাঠক এখানে একটু থামতে পারেন। একটু আগেই তো ৪৫:২৪ আয়াতে এমন লোকের কথা এসেছে, যারা বলে কাল ছাড়া আর কিছু আমাদের ধ্বংস করে না। তাহলে আল্লাহ মৃত্যু দেন, এ কথা তারা মানে কীভাবে? ৪৫:২৬ আয়াতের তাফসীরগুলো এ প্রশ্ন তোলে না। তবে আগের আয়াতে কুরতুবী বলেছেন, মুশরিকেরা কয়েক রকমের ছিল। কেউ কেউ স্রষ্টাকে মানত, কিন্তু পুনরুত্থান মানত না। ৪৫:২৪ আয়াতের আলোচনায় তা বলা আছে। কুরতুবী যামাখশারীর যে যুক্তি উদ্ধৃত করেছেন, তা সম্ভবত এদের সঙ্গেই সবচেয়ে সোজাসুজি মেলে। এটা এই লেখার নিজের অনুমান, তাঁদের কারও কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gathered For a Fixed Day",
+          "bn": "ঠিক করা দিনের জন্য সমাবেশ"
+        },
+        "p": [
+          {
+            "en": "Thumma yajma'ukum ila yawmi al-qiyama: then He gathers you to the Day of Resurrection. Ibn Kathir finds the direct answer here. He gathers you only for the Day of Resurrection, he writes; He does not return you in this world, for you to say, bring our fathers if you are truthful. What was recited to them, as at-Tabari explains on 45:25, was that Allah will raise His creation after their death and gather them before Him on the Day of Resurrection for reward and punishment.",
+            "bn": "সুম্মা ইয়াজমাউকুম ইলা ইয়াওমিল কিয়ামাহ: তারপর তিনি তোমাদের একত্র করবেন কিয়ামতের দিনের দিকে। ইবন কাসীর সরাসরি জবাবটা এখানেই পান। তিনি লেখেন, আল্লাহ তোমাদের একত্র করবেন কেবল কিয়ামতের দিনের জন্য। দুনিয়ায় তিনি তোমাদের ফিরিয়ে আনেন না যে তোমরা বলবে, সত্যবাদী হলে আমাদের বাপদাদাদের নিয়ে এসো। তাদের আসলে কী শোনানো হয়েছিল, ৪৫:২৫ আয়াতে তাবারী তা বলে দেন: আল্লাহ তাঁর সৃষ্টিকে মৃত্যুর পর আবার ওঠাবেন, আর পুরস্কার ও শাস্তির জন্য কিয়ামতের দিনে নিজের কাছে একত্র করবেন।"
+          },
+          {
+            "en": "Ibn Kathir lines up three more passages. In 64:9 He gathers you for the Day of Gathering. In 77:12 and 77:13 the question is asked, for what day has it been deferred, and the answer comes, for the Day of Sorting. In 11:104 Allah says, We delay it only for a counted term. He adds no comment of his own to them here. Read together, they speak of a delay whose end is already settled, and what is put off to an appointed day has not been cancelled.",
+            "bn": "ইবন কাসীর আরও তিনটি জায়গার কথা পাশাপাশি রাখেন। ৬৪:৯ আয়াতে তিনি তোমাদের একত্র করবেন সমাবেশের দিনের জন্য। ৭৭:১২ ও ৭৭:১৩ আয়াতে প্রশ্ন আসে, কোন দিনের জন্য তা পিছিয়ে রাখা হয়েছে? জবাব আসে, ফয়সালার দিনের জন্য। ১১:১০৪ আয়াতে আল্লাহ বলেন, আমি তা পিছিয়ে রাখি কেবল গোনা এক মেয়াদের জন্য। এখানে তিনি এগুলোর সঙ্গে নিজের কোনো মন্তব্য যোগ করেন না। একসঙ্গে পড়লে বোঝা যায়, এ দেরির শেষ কোথায় তা আগেই ঠিক করা আছে। আর যা নির্দিষ্ট দিনের জন্য তুলে রাখা হয়, তা বাতিল হয়ে যায় না।"
+          },
+          {
+            "en": "A small word carries this sense. The verse says ila, to, where an English reader might expect on. At-Tabari explains it with li, for: He gathers you for the Day of Resurrection. Ibn Kathir's paraphrase uses the same li, and 64:9 itself has li-yawmi al-jam', for the Day of Gathering. Read this way, the Day is more than the date on which people happen to be assembled. It is what the assembling is for.",
+            "bn": "ছোট্ট একটা শব্দ এই অর্থ বহন করছে। আয়াতে আছে 'ইলা', মানে দিকে। তাবারী একে বোঝান 'লি' দিয়ে, মানে জন্য: তিনি তোমাদের একত্র করবেন কিয়ামতের দিনের জন্য। ইবন কাসীরও নিজের ব্যাখ্যায় একই 'লি' ব্যবহার করেন। আর ৬৪:৯ আয়াতেই আছে 'লিইয়াওমিল জাম', সমাবেশের দিনের জন্য। এভাবে পড়লে দিনটি শুধু একটা তারিখ থাকে না, যেদিন মানুষ ঘটনাক্রমে জড়ো হবে। সবাইকে জড়ো করাই হবে ওই দিনটির জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First and Last, Small and Great",
+          "bn": "আগের-পরের, ছোট-বড় সবাই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says who is gathered: all of you, the first of you and the last of you, the small and the great. Then he spells out something the verse leaves to be understood: He gathers you all alive for the Day of Resurrection. A comparison with 2:28 shows why that helps. There the step after death is He gives you life. Here the step after death is He gathers you, and the return to life is contained in it.",
+            "bn": "কাদের একত্র করা হবে, তাবারী তা বলে দেন: তোমাদের সবাইকে, তোমাদের প্রথম জনকে ও শেষ জনকে, ছোটকে ও বড়কে। এরপর তিনি এমন একটা কথা খুলে বলেন, যা আয়াতে উহ্য আছে: তিনি তোমাদের সবাইকে জীবিত অবস্থায় কিয়ামতের দিনের জন্য একত্র করবেন। ২:২৮ আয়াতের সঙ্গে মেলালে কথাটার দরকার বোঝা যায়। সেখানে মৃত্যুর পরের ধাপ হলো তিনি আবার জীবন দেবেন। এখানে মৃত্যুর পরের ধাপ হলো তিনি একত্র করবেন, আর জীবন ফিরে পাওয়ার কথাটা তার ভেতরেই আছে।"
+          },
+          {
+            "en": "The fathers belong to that gathering too. In 45:25 they were named as a test for someone else to pass, and the answer puts both generations into the same assembly, the askers beside those they asked for. The commentators do not say it in those words, yet it follows from at-Tabari's first and last. The reply also turns the conversation round. They had asked about their fathers. Three times the answer says you: He gives you life, He causes you to die, He gathers you.",
+            "bn": "সেই সমাবেশে বাপদাদারাও থাকবে। ৪৫:২৫ আয়াতে তাদের কথা তোলা হয়েছিল অন্যকে পরীক্ষায় ফেলার জন্য। জবাবে দুই প্রজন্মকেই একই সমাবেশে রাখা হলো। যারা চেয়েছিল তারাও সেখানে, যাদের চেয়েছিল তারাও। তাফসীরকারেরা ঠিক এই ভাষায় বলেননি, তবে তাবারীর 'প্রথম ও শেষ' থেকে কথাটা বেরিয়ে আসে। জবাবটা আলাপের মুখও ঘুরিয়ে দেয়। তারা জিজ্ঞেস করেছিল বাপদাদাদের নিয়ে। জবাবে তিনবার বলা হলো 'তোমাদের': তোমাদের জীবন দেন, তোমাদের মৃত্যু দেন, তোমাদের একত্র করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Knowledge Is Missing",
+          "bn": "কোন জ্ঞানটা নেই"
+        },
+        "p": [
+          {
+            "en": "La rayba fihi: there is no doubt in it. At-Tabari turns the statement into counsel: so do not doubt it, for the matter is as I have described to you. Then the verse says that most people do not know. In 45:24 the deniers were told that they have no knowledge of this, and here the lack is named again. The Day is certain in itself, and what is lacking lies with those who hear of it. How many people fail to know it takes nothing away from its coming.",
+            "bn": "লা রাইবা ফীহ: এতে কোনো সন্দেহ নেই। তাবারী কথাটাকে উপদেশে রূপ দেন: তাই এ নিয়ে সন্দেহ কোরো না, ব্যাপারটা তেমনই, যেমন আমি তোমাদের বলেছি। এরপরই আয়াত বলে, অধিকাংশ মানুষ জানে না। ৪৫:২৪ আয়াতে অস্বীকারকারীদের বলা হয়েছিল, এ ব্যাপারে তাদের কোনো জ্ঞান নেই। এখানে সেই ঘাটতির কথাই আবার এলো। দিনটি নিজে নিশ্চিত। ঘাটতি আছে তাদের মধ্যে, যারা এর কথা শোনে। কত মানুষ তা জানে না, তাতে দিনটির আসা একটুও আটকায় না।"
+          },
+          {
+            "en": "What is it that they do not know? The commentators answer differently. At-Tabari: most people, meaning those who deny the raising, do not know the reality of it, nor that Allah will give them life after their death. Al-Qurtubi: they do not know that Allah brings them back as He began them. The Muyassar: they do not know Allah's power to cause them to die and then to raise them. One names the event, one the likeness between the first making and the second, one the power behind both.",
+            "bn": "তারা ঠিক কী জানে না? তাফসীরকারদের উত্তর আলাদা। তাবারী বলেন, অধিকাংশ মানুষ মানে যারা পুনরুত্থান অস্বীকার করে। তারা এর আসল সত্যটা জানে না, আর মৃত্যুর পর আল্লাহ যে তাদের জীবিত করবেন তাও জানে না। কুরতুবী বলেন, তারা জানে না যে আল্লাহ তাদের যেভাবে শুরু করেছিলেন সেভাবেই ফিরিয়ে আনবেন। মুয়াসসার বলে, তাদের মৃত্যু দেওয়া আর তারপর আবার ওঠানোর যে ক্ষমতা আল্লাহর আছে, তারা তা জানে না। একজন বলেন ঘটনাটির কথা, একজন প্রথম ও দ্বিতীয় সৃষ্টির মিলের কথা, আরেকটি তাফসীর এ দুয়ের পেছনের ক্ষমতার কথা।"
+          },
+          {
+            "en": "Ibn Kathir follows the not knowing to its result. For this reason, he writes, they deny the return and think it far-fetched that bodies should rise. He then quotes 70:6 and 70:7: they see it as far away, and We see it as near. His explanation sets two groups apart. They consider its happening remote, while the believers consider it easy and near.",
+            "bn": "এই না-জানার ফল কী, ইবন কাসীর তা দেখান। তিনি লেখেন, এ কারণেই তারা আখিরাতে ফিরে যাওয়া অস্বীকার করে, আর মৃত শরীর আবার উঠে দাঁড়াবে, এটাকে সুদূরপরাহত মনে করে। এরপর তিনি আনেন ৭০:৬ ও ৭০:৭ আয়াত: তারা একে দেখে দূরে, আর আমি একে দেখি কাছে। তাঁর ব্যাখ্যায় দুই দলের দেখা আলাদা। অস্বীকারকারীরা ভাবে, এটা ঘটা সুদূরের ব্যাপার। মুমিনেরা একে দেখে সহজ আর কাছের।"
+          },
+          {
+            "en": "At-Tabari's note also keeps the phrase from being turned on people at large, since he ties it to those who deny the raising. The verse describes that denial and the lack of knowledge beneath it, and it licenses nothing against any living person or community. A neighbour who doubts the Hereafter is still owed honesty and kindness. Someone who asks how the dead could rise can be answered as this verse answers, with reasons.",
+            "bn": "তাবারীর কথাটা আরেকটা কাজ করে। তিনি একে বেঁধে দেন পুনরুত্থান অস্বীকারকারীদের সঙ্গে, তাই কথাটা যার-তার উপর চাপানোর সুযোগ থাকে না। আয়াতটি সেই অস্বীকার আর তার পেছনের না-জানার বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আখিরাত নিয়ে সন্দেহে থাকা প্রতিবেশীও আমাদের সততা আর ভালো ব্যবহারের হকদার। মৃতরা কীভাবে উঠবে, কেউ এ প্রশ্ন করলে এ আয়াতের মতোই যুক্তি দিয়ে জবাব দেওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Knowing Becomes Preparing",
+          "bn": "জানা যখন প্রস্তুতি হয়ে ওঠে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's comment on this verse is a single sentence. Had knowledge of the Last Day reached their hearts, he says, they would have done deeds for it and made ready for it. He is speaking of those who do not know, and a reader can hardly keep the sentence at a distance. The knowledge he describes is the kind that arrives in the heart, and he recognises it by what it produces: work done for that Day, and readiness.",
+            "bn": "এ আয়াতে সা'দীর মন্তব্য মাত্র এক বাক্যের। তিনি বলেন, আখিরাতের জ্ঞান যদি তাদের অন্তরে পৌঁছাত, তাহলে তারা এর জন্য আমল করত, এর জন্য প্রস্তুত হতো। তিনি বলছেন তাদের কথা, যারা জানে না। তবু পাঠকের পক্ষে বাক্যটাকে নিজের থেকে দূরে রাখা কঠিন। তিনি যে জ্ঞানের কথা বলছেন, তা অন্তরে পৌঁছায়। আর সে জ্ঞান চেনা যায় তার ফল দেখে: সেই দিনের জন্য আমল, আর প্রস্তুতি।"
+          },
+          {
+            "en": "That gives a believer something to check. I can affirm the Day with my tongue and still spend the week as though nothing were coming. The verse suggests where to begin: with the life I already hold, which I did not start and whose length I do not set. The One who gave it is the One who gathers. A debt settled, a wrong put right, a prayer given its due time, a du'a for parents who have died: each is a small way of getting ready for a Day about which there is no doubt.",
+            "bn": "এতে একজন মুমিনের নিজেকে যাচাই করার সুযোগ আছে। আমি মুখে সেই দিনের কথা মানতে পারি, আবার সপ্তাহটা এমনভাবে কাটাতে পারি যেন সামনে কিছুই নেই। কোথা থেকে শুরু করব, আয়াতটি তা ধরিয়ে দেয়: যে জীবন এখন আমার হাতে, সেখান থেকে। এ জীবন আমি শুরু করিনি, এর মেয়াদও আমি ঠিক করি না। যিনি তা দিয়েছেন, তিনিই একত্র করবেন। একটা ঋণ শোধ করা, কারও উপর করা অন্যায় শুধরে নেওয়া, সময়মতো নামাজ পড়া, মৃত বাবা-মায়ের জন্য দোয়া করা: যে দিনে কোনো সন্দেহ নেই, এর প্রতিটিই তার জন্য ছোট ছোট প্রস্তুতি।"
+          }
+        ]
+      }
+    ]
+  },
   "45:27": {
     "sections": [
       {
