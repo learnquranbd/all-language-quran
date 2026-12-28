@@ -9647,6 +9647,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:115": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Barred Mosques",
+          "bn": "বাধা পাওয়া মসজিদের পর"
+        },
+        "p": [
+          {
+            "en": "Wa lillahi l-mashriqu wa l-maghrib: and to Allah belong the east and the west. The verse has twelve words in Arabic, and it comes straight after 2:114, which asks who is more unjust than those who keep Allah's name from being mentioned in His mosques and work for their ruin. At-Tabari raises the question of sequence himself: what has this verse to do with the previous verse? It is joined to it, he answers. Wherever you turn your faces, remember Him; that someone laid waste the mosque of Bayt al-Maqdis does not prevent you from remembering Allah wherever you are on His earth.",
+            "bn": "ওয়া লিল্লাহিল মাশরিকু ওয়াল মাগরিব: আর পূর্ব ও পশ্চিম আল্লাহরই। আরবিতে আয়াতটিতে বারোটি শব্দ। এটি এসেছে ঠিক ২:১১৪ আয়াতের পরে, যেখানে প্রশ্ন করা হয়েছে, আল্লাহর মসজিদে তাঁর নাম নিতে যারা বাধা দেয় আর সেগুলো উজাড় করতে চায়, তাদের চেয়ে বড় যালেম কে? দুই আয়াতের যোগসূত্রের প্রশ্নটা তাবারী নিজেই তোলেন: আগের আয়াতের সঙ্গে এর সম্পর্ক কী? তাঁর জবাব, এটি আগেরটির সঙ্গেই জোড়া। যেদিকেই মুখ ফেরাও, তাঁকে স্মরণ করো। বায়তুল মাকদিসের মসজিদ যে-ই উজাড় করে থাকুক, আল্লাহর জমিনের যেখানেই থাকো, তাঁর স্মরণে তা বাধা হতে পারে না।"
+          },
+          {
+            "en": "Al-Qurtubi relays the same link as one view among many: the lands of Allah are wide enough for you, believers, so let no one's ruining of His mosques keep you from turning toward the qiblah of Allah wherever you are on His earth. He also relays that the verse came down when the Prophet ﷺ was turned back from the House in the year of al-Hudaybiyyah and the Muslims were grieved by it. Ibn Kathir hears comfort for the Messenger ﷺ and the Companions who had been driven out of Makkah and parted from their mosque. Who the barrers were is discussed in the reflection on 2:113 and 2:114.",
+            "bn": "কুরতুবী এই যোগসূত্রের কথা এনেছেন অনেক মতের একটি হিসেবে: হে মুমিনগণ, আল্লাহর জমিন তোমাদের জন্য যথেষ্ট প্রশস্ত। তাই কেউ তাঁর মসজিদ উজাড় করলেও তাঁর জমিনের যেখানেই থাকো, আল্লাহর কিবলার দিকে মুখ ফেরানো থেকে তা যেন তোমাদের আটকে না রাখে। তিনি আরেকটি কথাও উল্লেখ করেন: হুদাইবিয়ার বছর নবী ﷺ-কে যখন বাইতুল্লাহ থেকে ফিরিয়ে দেওয়া হয় আর মুসলিমরা তাতে কষ্ট পান, আয়াতটি তখন নাযিল হয়। ইবন কাসীরও এতে সান্ত্বনা দেখেন, রাসূল ﷺ ও সেই সাহাবীদের জন্য যাঁদের মক্কা থেকে বের করে দেওয়া হয়েছিল, নিজেদের মসজিদ থেকে যাঁরা আলাদা হয়ে গিয়েছিলেন। বাধা দেওয়া লোকেরা কারা ছিল, সে আলোচনা আছে ২:১১৩ ও ২:১১৪ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Horizons, One Owner",
+          "bn": "দুই দিগন্ত, মালিক একজন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the ownership first: both are His in dominion and creation, as one says that a house belongs to so-and-so. Then he lets a questioner speak: did Allah have only one east and one west? The meaning, he replies, is the east from which the sun rises every day and the west in which it sets every day, since it rises each day from a spot it will not return to until the following year.",
+            "bn": "তাবারী প্রথমে মালিকানার কথাটা বুঝিয়ে দেন: রাজত্ব ও সৃষ্টি দুই দিক থেকেই এ দুটি তাঁর, যেমন বলা হয় এই বাড়িটি অমুকের। এরপর তিনি এক প্রশ্নকর্তাকে কথা বলতে দেন: আল্লাহর কি তাহলে একটাই পূর্ব আর একটাই পশ্চিম? জবাবে তিনি বলেন, উদ্দেশ্য সেই পূর্ব যেখান থেকে সূর্য প্রতিদিন ওঠে, আর সেই পশ্চিম যেখানে প্রতিদিন ডোবে। কারণ সূর্য একেক দিন একেক জায়গা থেকে ওঠে, পরের বছরের আগে সে জায়গায় আর ফেরে না।"
+          },
+          {
+            "en": "The questioner presses on: all creation is His, so why single these out? At-Tabari reports the early views, which the next sections follow, and then gives his own answer. Speaking of the east and the west is a way of speaking of those who live between them. Allah tells His believing servants that He owns the two and all the creation between them, and that all are therefore bound to obey Him in what He commands and forbids, including turning toward the direction they have been turned to.",
+            "bn": "প্রশ্নকর্তা থামেন না: সব সৃষ্টিই তো তাঁর, তাহলে আলাদা করে এ দুটির কথা কেন? তাবারী আগে পূর্ববর্তীদের মতগুলো আনেন, সেগুলো পরের অংশে আসছে। তারপর নিজের জবাব দেন। পূর্ব ও পশ্চিমের কথা বলে আসলে এ দুইয়ের মাঝে যারা আছে তাদের কথাই বলা হয়েছে। আল্লাহ তাঁর মুমিন বান্দাদের জানাচ্ছেন, এ দুটি আর এর মাঝের সব সৃষ্টির মালিক তিনি। তাই তাঁর আদেশ-নিষেধ মেনে চলা সবার কর্তব্য, আর যে দিকে তাদের ফেরানো হয়েছে সেদিকে ফেরাও এর মধ্যে পড়ে।"
+          },
+          {
+            "en": "Others explain the pair in their own way. Al-Qurtubi says the two are named and ascribed to Him as an honour, as with the House of Allah and the she-camel of Allah, and because the occasion of the verse called for it. As-Sa'di says they are the place of mighty signs, where the lights rise and set, and that whoever owns these owns every direction. The same sentence returns in 2:142 as a reply to objectors, and is discussed there.",
+            "bn": "অন্যরা এই জোড়া শব্দ বুঝিয়েছেন নিজেদের মতো করে। কুরতুবী বলেন, সম্মান দেখাতেই এ দুটির নাম নিয়ে আল্লাহর সঙ্গে সম্পর্কিত করা হয়েছে, যেমন আল্লাহর ঘর, আল্লাহর উটনী। তাছাড়া আয়াত নাযিলের উপলক্ষও এটাই চেয়েছিল। সা'দী বলেন, এ দুটি বড় বড় নিদর্শনের জায়গা, আলো এখানেই ওঠে আর এখানেই ডোবে। যিনি এ দুটির মালিক, তিনি সব দিকেরই মালিক। একই বাক্য ২:১৪২ আয়াতে আবার আসে, আপত্তিকারীদের বলার জবাব হয়ে, আর সেখানকার লেখায় তার আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Change, or After It",
+          "bn": "কিবলা বদলের আগে, না পরে"
+        },
+        "p": [
+          {
+            "en": "On what the verse came down about, the commentators keep several views, and this reflection takes no side among them. The first in at-Tabari's order: the Prophet ﷺ faced Bayt al-Maqdis for a time and was then turned to the Ka'bah, the Jews of Madinah objected, and the reply was that the easts and the wests are all Allah's, and He turns the faces of His servants as He wills. At-Tabari gives this from Ibn 'Abbas (RA), through 'Ali ibn Abi Talhah, and from as-Suddi. Al-Baghawi has the objection from Abu l-'Aliyah, and from 'Ikrimah only that the verse came down about the change of qiblah.",
+            "bn": "আয়াতটি কী নিয়ে নাযিল হয়েছে, এ নিয়ে তাফসীরকারেরা কয়েকটি মত রেখেছেন, আর এই লেখা তার কোনোটির পক্ষ নিচ্ছে না। তাবারীর ক্রমে প্রথম মতটি এই: নবী ﷺ কিছুকাল বায়তুল মাকদিসের দিকে ফিরে নামাজ পড়েন, পরে তাঁকে কাবার দিকে ফেরানো হয়। মদীনার ইহুদিরা তখন আপত্তি তোলে। জবাব আসে, সব পূর্ব ও সব পশ্চিম আল্লাহর, তিনি যেভাবে চান তাঁর বান্দাদের মুখ ফেরান। তাবারী এ মত এনেছেন আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর সুদ্দী থেকে। বাগাভী আপত্তির কথাটি এনেছেন আবুল আলিয়া থেকে, আর ইকরিমা থেকে শুধু এটুকু যে আয়াতটি কিবলা বদলের ব্যাপারে নাযিল হয়েছে।"
+          },
+          {
+            "en": "The second view places the verse earlier. Before facing the Sacred Mosque was made obligatory, it taught the Prophet ﷺ and his Companions that they could turn in prayer toward whichever parts of the east and west they wished; that was later replaced. At-Tabari gives this from Qatadah by three routes, and sets a report from Ibn Zayd beside it, though al-Qurtubi relays Ibn Zayd on the side of the objection.",
+            "bn": "দ্বিতীয় মতে আয়াতটি আরও আগের। মসজিদুল হারামের দিকে ফেরা ফরজ হওয়ার আগে নবী ﷺ ও সাহাবীদের এতে জানানো হয়েছিল, নামাজে তাঁরা পূর্ব-পশ্চিমের যেদিকে চান ফিরতে পারেন। পরে তার জায়গায় অন্য হুকুম আসে। তাবারী এ মত কাতাদা থেকে তিনটি সূত্রে এনেছেন, আর তার পাশে রেখেছেন ইবন যায়দের একটি বর্ণনা। কুরতুবী অবশ্য ইবন যায়দের কথা এনেছেন আপত্তির জবাবের মতটিতে।"
+          },
+          {
+            "en": "The change itself is told in the reflections on 2:142, 2:143, 2:148, 2:149 and 2:150. One thing needs saying plainly. When these reports speak of Jews who objected, or when at-Tabari names Christians as those who had barred a mosque, they describe particular people at a particular time, as the commentators understood it. The verse licenses nothing against any living person or community, and nothing against anyone's place of worship. Its own twelve words name no group at all.",
+            "bn": "কিবলা বদলের ঘটনা বলা আছে ২:১৪২, ২:১৪৩, ২:১৪৮, ২:১৪৯ ও ২:১৫০ আয়াতের লেখাগুলোতে। তবে একটা কথা সোজাসুজি বলা দরকার। এসব বর্ণনায় যখন আপত্তি তোলা ইহুদিদের কথা আসে, কিংবা তাবারী যখন মসজিদে বাধা দেওয়া লোক হিসেবে খ্রিষ্টানদের নাম নেন, তখন কথাটা তাফসীরকারদের বুঝ অনুযায়ী নির্দিষ্ট এক সময়ের নির্দিষ্ট কিছু মানুষের। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, কিংবা কারও উপাসনালয়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আয়াতের নিজের বারোটি শব্দে কোনো দলের নামই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mount, a Night, a King",
+          "bn": "সওয়ারি, অন্ধকার রাত, এক বাদশাহ"
+        },
+        "p": [
+          {
+            "en": "The third view is that it concerns voluntary prayer on a mount while travelling and, in at-Tabari's wording, fighting and severe fear as well. Its holder is Ibn 'Umar (RA), and here there is a confirmed hadith. An-Nasa'i (491) has it from him through Sa'id ibn Jubayr, without a grading: \"The Messenger of Allah (ﷺ) used to pray while on his animal when he was coming back from Makkah to Madinah. Concerning this, the verse was revealed: So wherever you turn (yourselves or your faces) there is the Face of Allah.\" Muslim has it too (700; see the reflection on 2:149), and at-Tirmidhi grades his version (2958) hasan sahih.",
+            "bn": "তৃতীয় মতে আয়াতটি সফরে সওয়ারির পিঠে নফল নামাজ নিয়ে। তাবারীর ভাষায় যুদ্ধ ও তীব্র ভয়ের অবস্থাও এর মধ্যে আছে। এ মত ইবন উমর (রাঃ)-এর, আর এখানে একটি নিশ্চিত হাদীস আছে। নাসাঈ (৪৯১) সাঈদ ইবন জুবাইরের সূত্রে তাঁর থেকে এটি এনেছেন, কোনো মান উল্লেখ করেননি: \"মক্কা থেকে মদীনায় ফেরার পথে রাসূলুল্লাহ ﷺ তাঁর বাহনের পিঠে নামাজ পড়তেন। এ বিষয়েই নাযিল হয়েছে: তোমরা যেদিকেই মুখ ফেরাও, সেদিকেই আল্লাহর চেহারা।\" মুসলিমও বর্ণনাটি এনেছেন (৭০০; ২:১৪৯ আয়াতের লেখা দেখুন)। তিরমিযী নিজের বর্ণনাটিকে (২৯৫৮) হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "The fourth view: it came down about people from whom the qiblah was hidden, who prayed facing different ways. At-Tabari sets under it a report from 'Amir ibn Rabi'ah, and an-Nakha'i, who recited this verse to a man who had missed the qiblah under a clouded sky. At-Tirmidhi records 'Amir's report twice. At 345 he says its chain is not strong, at 2957 he calls it gharib, and in both places he says its narrator Ash'ath as-Samman is weakened in hadith. It is only mentioned here. Al-Baghawi gives a similar occasion from Ibn 'Abbas (RA), without grading.",
+            "bn": "চতুর্থ মতে আয়াতটি এমন লোকদের নিয়ে, যাদের কাছে কিবলা অস্পষ্ট হয়ে গিয়েছিল। কোন দিকে কিবলা তা না জেনে তারা একেকজন একেক দিকে ফিরে নামাজ পড়েছিল। তাবারী এ মতের নিচে রাখেন আমির ইবন রাবীআর একটি বর্ণনা, আর নাখাঈর কথা। মেঘলা আকাশের নিচে কিবলার দিক ঠিক রাখতে না পারা এক ব্যক্তিকে তিনি এই আয়াত শুনিয়েছিলেন। তিরমিযী আমিরের বর্ণনাটি দুই জায়গায় এনেছেন। ৩৪৫ নম্বরে বলেছেন এর সনদ শক্ত নয়, ২৯৫৭ নম্বরে বলেছেন গরীব, আর দুই জায়গাতেই বলেছেন এর বর্ণনাকারী আশআস আস-সাম্মানকে হাদীসে দুর্বল ধরা হয়। তাই এখানে এর শুধু উল্লেখই থাকল। বাগাভী ইবন আব্বাস (রাঃ) থেকে কাছাকাছি একটি উপলক্ষ আনেন, মান উল্লেখ ছাড়াই।"
+          },
+          {
+            "en": "The fifth concerns the Negus of Abyssinia. On this view the Companions disputed about him because he had died before praying toward the qiblah, and this verse came down in answer. At-Tabari gives it from Qatadah without grading, so it too is only mentioned. The funeral prayer for him, told in the reflection on 5:82 and 5:83, is confirmed separately in a general hadith that says nothing of this verse. Al-Bukhari (3877) has from Jabir (RA) that when he died the Prophet ﷺ said: \"Today a pious man has died. So get up and offer the funeral prayer for your brother Ashama.\"",
+            "bn": "পঞ্চম মতটি হাবশার বাদশাহ নাজাশীকে নিয়ে। এ মত অনুযায়ী তাঁর ব্যাপারে সাহাবীদের মধ্যে কথা উঠেছিল, কারণ তিনি কিবলার দিকে ফিরে নামাজ পড়ার আগেই মারা যান। তার জবাবে এ আয়াত নাযিল হয়। তাবারী এটি এনেছেন কাতাদা থেকে, মান উল্লেখ করেননি, তাই এটিরও শুধু উল্লেখ থাকল। তাঁর জানাযার কথা অবশ্য আলাদাভাবে নিশ্চিত, যা বলা আছে ৫:৮২ ও ৫:৮৩ আয়াতের লেখায়। তবে সে হাদীস সাধারণ, তাতে এ আয়াতের কথা নেই। বুখারী (৩৮৭৭) জাবির (রাঃ) থেকে আনেন, নাজাশী মারা গেলে নবী ﷺ বলেন: \"আজ একজন নেককার মানুষ মারা গেছেন। তোমরা ওঠো, তোমাদের ভাই আসহামার জানাযার নামাজ পড়ো।\""
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Abrogating Nor Abrogated",
+          "bn": "রহিতকারীও নয়, রহিতও নয়"
+        },
+        "p": [
+          {
+            "en": "Qatadah held the verse abrogated. At-Tabari will call it neither abrogating nor abrogated. Its wording is general, he says, while something particular is meant, and it can bear three senses. Wherever you turn on your journeys in voluntary prayer, and when fighting an enemy, as Ibn 'Umar (RA) and an-Nakha'i held. Wherever on Allah's earth you are, there is a qiblah you can face, the Ka'bah, as Mujahid and ad-Dahhak held. Or wherever you turn your faces in supplication, He answers you.",
+            "bn": "কাতাদার মতে আয়াতটি রহিত। তাবারী একে রহিতকারীও বলেন না, রহিতও বলেন না। তিনি বলেন, এর শব্দ সাধারণ, কিন্তু উদ্দেশ্য বিশেষ কিছু, আর এতে তিনটি অর্থের সুযোগ আছে। এক, সফরে নফল নামাজে আর শত্রুর সঙ্গে লড়াইয়ের সময় তোমরা যেদিকেই ফেরো, যেমন বলেছেন ইবন উমর (রাঃ) ও নাখাঈ। দুই, আল্লাহর জমিনের যেখানেই থাকো, সেখান থেকে মুখ ফেরানোর মতো একটি কিবলা তোমাদের আছে, আর তা কাবা, যেমন বলেছেন মুজাহিদ ও দাহহাক। তিন, দোয়ায় যেদিকেই মুখ ফেরাও, তিনি তোমাদের ডাকে সাড়া দেন।"
+          },
+          {
+            "en": "Since it can bear all of these, he argues, no one may claim it abrogates or is abrogated without a proof that must be accepted, and none stands. He adds that no established report from the Messenger of Allah ﷺ says it came down as the order to leave Bayt al-Maqdis for the Ka'bah. Al-Qurtubi sets the sides next to each other: abrogated, from Ibn 'Abbas (RA) and Qatadah; still in force, from Mujahid and ad-Dahhak. He counts ten views in all. What abrogation means is explained in the reflection on 2:106.",
+            "bn": "তাঁর যুক্তি, যেহেতু এতে এতগুলো অর্থের সুযোগ আছে, তাই মানতেই হয় এমন প্রমাণ ছাড়া কেউ একে রহিতকারী বা রহিত বলতে পারে না। আর তেমন প্রমাণ নেই। বায়তুল মাকদিস ছেড়ে কাবার দিকে ফেরার হুকুম হিসেবে এটি নাযিল হয়েছে, এমন কোনো সাব্যস্ত বর্ণনাও রাসূলুল্লাহ ﷺ থেকে নেই, এ কথাও তিনি যোগ করেন। কুরতুবী দুই পক্ষকে পাশাপাশি রাখেন: রহিত, ইবন আব্বাস (রাঃ) ও কাতাদা থেকে; এখনো বহাল, মুজাহিদ ও দাহহাক থেকে। সব মিলিয়ে তিনি দশটি মত গোনেন। রহিত হওয়া বলতে কী বোঝায়, তা বলা আছে ২:১০৬ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wajh, in Their Own Words",
+          "bn": "ওয়াজহ, তাঁদের নিজেদের ভাষায়"
+        },
+        "p": [
+          {
+            "en": "Fa-thamma wajhu Llah: there is the Face of Allah. What follows relays each commentator and adds nothing. At-Tabari, explaining the verb turn, writes that what you face is the Face of Allah in the sense of the qiblah of Allah. Among the readings he then lists, without choosing between them there, are these: the qiblah of Allah, from Mujahid; that by turning to Him you attain the pleasure of Allah, who has the noble Face; and that the One who has the Face is meant, whose holders said that the Face of Allah is an attribute of His.",
+            "bn": "ফা-ছাম্মা ওয়াজহুল্লাহ: সেদিকেই আল্লাহর চেহারা। এখানে প্রত্যেক তাফসীরকারের কথা শুধু তুলে ধরা হচ্ছে, নিজেদের কিছু যোগ করা হচ্ছে না। মুখ ফেরানোর ক্রিয়াটি বোঝাতে গিয়ে তাবারী লেখেন, তোমরা যেদিকে ফেরো তা আল্লাহর চেহারা, অর্থাৎ আল্লাহর কিবলা। এরপর তিনি যেসব ব্যাখ্যা সাজান, সেখানে কোনোটিকে বেছে নেন না। তার মধ্যে আছে: আল্লাহর কিবলা, মুজাহিদ থেকে; তাঁর দিকে ফিরে তোমরা পাবে আল্লাহর সন্তুষ্টি, যাঁর আছে সম্মানিত চেহারা; আর, এখানে উদ্দেশ্য তিনি, যাঁর চেহারা আছে। এই শেষ মতের প্রবক্তারা বলেছেন, আল্লাহর চেহারা তাঁর একটি সিফাত।"
+          },
+          {
+            "en": "Al-Qurtubi says people differed over the Face ascribed to Allah in the Qur'an and the Sunnah. He relays that some refer it to existence and take the word as a figure of speech, that Ibn 'Abbas (RA) said the Face is an expression for Him, and that some imams called it an attribute established by revelation. The dispute he records between these views is not weighed here. Then come further glosses: the direction we were turned to, which is the qiblah; the aim; and Allah's pleasure and reward, as in 76:9.",
+            "bn": "কুরতুবী বলেন, কুরআন ও সুন্নাহয় আল্লাহর সঙ্গে সম্পর্কিত চেহারা কথাটির ব্যাখ্যায় মানুষের মতভেদ আছে। তিনি জানান, কেউ কেউ একে অস্তিত্বের দিকে ফেরান আর শব্দটিকে রূপক ধরেন; ইবন আব্বাস (রাঃ) বলেছেন, চেহারা বলে তাঁকেই বোঝানো হয়েছে; আর কোনো কোনো ইমাম একে ওহী দিয়ে সাব্যস্ত একটি সিফাত বলেছেন। এসব মতের মধ্যে যে বিতর্ক তিনি তুলে ধরেন, এখানে তার বিচার করা হচ্ছে না। এরপর আসে আরও কিছু অর্থ: যে দিকে আমাদের ফেরানো হয়েছে, অর্থাৎ কিবলা; উদ্দেশ্য; আর আল্লাহর সন্তুষ্টি ও সওয়াব, যেমন ৭৬:৯ আয়াতে।"
+          },
+          {
+            "en": "Al-Baghawi begins with the mercy of Allah, then gives the qiblah of Allah, from al-Hasan, Mujahid, Qatadah and Muqatil ibn Hayyan. As-Sa'di says the verse affirms a Face for Allah in the way that befits Him, a Face that no faces resemble; on his words, then, Allah is not likened to His creation. Al-Muyassar says you are seeking His Face and have not left His dominion and obedience. Ma'arif al-Qur'an counsels against probing needlessly into such statements, whose reality is beyond human reach. The reflection on 55:26 and 55:27 shows what the commentators say of the Face there.",
+            "bn": "বাগাভী শুরু করেন আল্লাহর রহমত দিয়ে, তারপর আনেন আল্লাহর কিবলা অর্থটি, হাসান, মুজাহিদ, কাতাদা ও মুকাতিল ইবন হাইয়ান থেকে। সা'দী বলেন, আয়াতটি আল্লাহর জন্য চেহারা সাব্যস্ত করে, যেভাবে তাঁর শানে মানায় সেভাবে, আর কোনো চেহারা তার সদৃশ নয়। তাঁর কথা অনুযায়ী তাই আল্লাহকে তাঁর সৃষ্টির সঙ্গে তুলনা করা যায় না। মুয়াসসার বলে, তোমরা তাঁর চেহারাই চাইছ, তাঁর রাজত্ব ও আনুগত্যের বাইরে যাওনি। মাআরিফুল কুরআনের পরামর্শ, এ ধরনের কথার গভীরে অকারণ খোঁড়াখুঁড়ি না করা, কারণ এর হাকিকত মানুষের নাগালের বাইরে। ৫৫:২৬ ও ৫৫:২৭ আয়াতের লেখায় আছে, সেখানকার চেহারা কথাটি নিয়ে তাফসীরকারেরা কী বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Vast in Giving, Aware of Intentions",
+          "bn": "দানে প্রশস্ত, নিয়তের খবর রাখেন"
+        },
+        "p": [
+          {
+            "en": "Inna Llaha wasi'un 'alim. At-Tabari takes wasi' to mean that His sufficiency, favour, generosity and management reach all His creation, and 'alim as knowing their deeds, none hidden from Him. Al-Qurtubi's senses include that He makes room for His servants in their religion and does not charge them with what is beyond them, and, from al-Farra', that His giving takes in everything, with 7:156 as proof. Al-Baghawi turns the second name to the heart: He knows their intentions wherever they pray and call. As-Sa'di joins the two: out of His vastness and knowledge He made the matter wide for you and accepted what you were commanded.",
+            "bn": "ইন্নাল্লাহা ওয়াসিউন আলীম। তাবারীর ব্যাখ্যায় ওয়াসি মানে তাঁর প্রয়োজন মেটানো, অনুগ্রহ, দান ও পরিচালনা তাঁর সব সৃষ্টির কাছে পৌঁছায়। আর আলীম মানে তিনি তাদের কাজের খবর রাখেন, কিছুই তাঁর কাছে গোপন নয়। কুরতুবীর আনা অর্থগুলোর একটি হলো, দ্বীনের ব্যাপারে তিনি বান্দাদের জন্য প্রশস্ততা রাখেন, সাধ্যের বাইরের বোঝা চাপান না। আরেকটি ফাররা থেকে: তাঁর দান সবকিছুকে ঘিরে আছে, প্রমাণ ৭:১৫৬। বাগাভী দ্বিতীয় নামটিকে নিয়ে যান অন্তরের দিকে: তারা যেখানেই নামাজ পড়ুক, যেখানেই দোয়া করুক, তাদের নিয়ত তিনি জানেন। সা'দী দুটিকে মেলান: নিজের প্রশস্ততা ও জ্ঞান থেকেই তিনি বিষয়টি তোমাদের জন্য সহজ করেছেন, আর আদেশমতো করা কাজ তোমাদের থেকে কবুল করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Which Way to Call",
+          "bn": "কোন দিকে ফিরে ডাকব"
+        },
+        "p": [
+          {
+            "en": "One reading leaves formal prayer and speaks of supplication. Mujahid said that when 40:60 came down, call upon Me and I will answer you, they asked: toward where? Then this verse came. At-Tabari carries it in support of his third sense; al-Qurtubi adds the name of Ibn Jubayr, and al-Baghawi that of al-Hasan. None of them grades it.",
+            "bn": "একটি মত নামাজ ছেড়ে দোয়ার কথা বলে। মুজাহিদ বলেন, যখন ৪০:৬০ নাযিল হলো, আমাকে ডাকো, আমি তোমাদের ডাকে সাড়া দেব, তখন তারা জিজ্ঞেস করল: কোন দিকে? তারপর এই আয়াত এল। তাবারী এটি আনেন তাঁর তৃতীয় অর্থের সমর্থনে। কুরতুবী এর সঙ্গে ইবন জুবাইরের নাম যোগ করেন, বাগাভী যোগ করেন হাসানের নাম। তাঁদের কেউ এর মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "None of this makes the qiblah a small matter. As-Sa'di ties the turning to Allah's command, and Ma'arif al-Qur'an says that one fixed direction gathers a person's attention and gives a congregation a joint purpose. 2:177 keeps the balance: righteousness is not that you turn your faces toward the east or the west. So the hospital bed, the new city and the house where no one else prays all lie within what He owns. Before I say that I cannot worship here, I can ask what He has asked of me here, and begin.",
+            "bn": "এসব কথায় কিবলার গুরুত্ব একটুও কমে না। সা'দী মুখ ফেরানোকে আল্লাহর আদেশের সঙ্গে বেঁধে দেন। মাআরিফুল কুরআন বলে, একটি নির্দিষ্ট দিক মানুষের মনোযোগ গুছিয়ে আনে, আর জামাতকে দেয় এক লক্ষ্যের অনুভূতি। ভারসাম্যটা ধরে রাখে ২:১৭৭: পূর্ব বা পশ্চিমে মুখ ফেরানোই নেকি নয়। তাই হাসপাতালের বিছানা, নতুন শহর, কিংবা এমন ঘর যেখানে আর কেউ নামাজ পড়ে না, সবই তাঁর মালিকানার ভেতরে। এখানে ইবাদত সম্ভব নয় বলার আগে আমি জিজ্ঞেস করতে পারি, এখানে তিনি আমার কাছে কী চেয়েছেন, আর সেটুকু দিয়ে শুরু করতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "2:116-117": {
     "sections": [
       {

@@ -70163,6 +70163,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Seek the honour that Allah gives: ask Him to purify you, worship Him where no one sees, and never use one person's honour to belittle another.",
     "lessonBn": "যে সম্মান আল্লাহ দেন, তা-ই চান: তাঁর কাছে পবিত্রতা চান, লোকচক্ষুর আড়ালে তাঁর ইবাদত করুন, আর একজনের মর্যাদা দেখিয়ে আরেকজনকে ছোট করবেন না।"
+  },
+  "2:115": {
+    "reflectionEn": "You are somewhere unfamiliar, and for a moment you do not know which way to stand. The verse begins before you do: the east is His, the west is His, and so is everything between them. No door that people close can shut you off from Him, and no place is too far out for Him to know what you meant. This does not make direction unimportant. Turn where He has told you to turn, and do it because He said so. But do not wait for the right room, the right city or a quieter year before you remember Him. He is vast in what He gives, and He knows the heart that is trying. Where am I standing today, and have I called on Him from here?",
+    "reflectionBn": "অচেনা এক জায়গায় এসেছেন, কোন দিকে ফিরে দাঁড়াবেন তা এক মুহূর্তের জন্য বুঝতে পারছেন না। আয়াতটি শুরু হয় তারও আগে থেকে: পূর্ব তাঁর, পশ্চিম তাঁর, দুইয়ের মাঝে যা কিছু আছে সবই তাঁর। মানুষ যে দরজাই বন্ধ করুক, তাঁর কাছ থেকে আপনাকে আলাদা করতে পারে না। এমন দূরের জায়গাও নেই যেখানে আপনার নিয়ত তাঁর অজানা থাকে। তাই বলে দিকের গুরুত্ব কমে না। তিনি যেদিকে ফিরতে বলেছেন সেদিকেই ফিরুন, আর ফিরুন তিনি বলেছেন বলেই। কিন্তু তাঁকে স্মরণ করার জন্য মনের মতো ঘর, মনের মতো শহর কিংবা একটা নিরিবিলি বছরের অপেক্ষায় বসে থাকবেন না। তাঁর দান বিশাল, আর যে অন্তর চেষ্টা করছে তাকে তিনি চেনেন। আজ আমি কোথায় দাঁড়িয়ে আছি, আর এখান থেকে কি তাঁকে ডেকেছি?",
+    "pointsEn": [
+      "Which place have I quietly decided is no place for remembering Allah, and what would it take to remember Him there today?",
+      "When I face the qiblah, do I think of the One who told me to turn, or has the turning become only a habit?",
+      "Has a closed door, a move or an illness become my reason for leaving worship I could still offer?",
+      "If only Allah knows what I meant by a deed, is that enough for me?",
+      "Whom do I know who is far from home or unable to get out, and how can I help them pray with ease?"
+    ],
+    "pointsBn": [
+      "কোন জায়গাটাকে আমি মনে মনে ধরে নিয়েছি যে এখানে আল্লাহর জিকির চলে না? আজ সেখানেই তাঁকে স্মরণ করতে আমার কী লাগবে?",
+      "কিবলার দিকে ফেরার সময় যিনি ফিরতে বলেছেন তাঁর কথা কি মনে থাকে, নাকি ফেরাটা শুধু অভ্যাস হয়ে গেছে?",
+      "বন্ধ দরজা, জায়গা বদল বা অসুস্থতাকে অজুহাত করে আমি কি এমন ইবাদত ছেড়ে দিয়েছি, যা এখনো করতে পারতাম?",
+      "কোনো আমলে আমার নিয়ত কী ছিল তা যদি শুধু আল্লাহই জানেন, সেটুকু কি আমার জন্য যথেষ্ট?",
+      "আমার চেনা কে ঘর থেকে দূরে আছেন বা বাইরে বেরোতে পারেন না? তাঁর নামাজ সহজ করতে আমি কী করতে পারি?"
+    ],
+    "lessonEn": "East and west are Allah's, so no place puts you out of His reach: turn where He commands, and remember Him wherever you happen to be.",
+    "lessonBn": "পূর্ব ও পশ্চিম আল্লাহর, তাই কোনো জায়গাই আপনাকে তাঁর নাগালের বাইরে নেয় না। তিনি যেদিকে ফিরতে বলেন সেদিকে ফিরুন, আর যেখানেই থাকুন তাঁকে স্মরণ করুন।"
   }
 };
 
