@@ -71123,6 +71123,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Care well for the good things Allah gives you, and keep them serving His remembrance; when one begins to take its place, call it back and set it right.",
     "lessonBn": "আল্লাহ যে ভালো জিনিস দিয়েছেন তার যত্ন নিন, আর তাকে তাঁর জিকিরের কাজে লাগিয়ে রাখুন। কোনোটি জিকিরের জায়গা নিতে শুরু করলে তাকে ফিরিয়ে এনে ঠিক জায়গায় রাখুন।"
+  },
+  "4:59": {
+    "reflectionEn": "Two things happen in every house, office and community: someone has to be listened to, and sooner or later people disagree. This verse speaks to both. I am told to obey Allah, to obey His Messenger ﷺ, and to listen to those who carry responsibility among us, as long as they do not ask me to sin. My mood does not decide it; a fair request stays fair when I dislike it. Then, when we differ, neither the louder voice nor the higher chair settles the matter. We carry it back to Allah and His Messenger ﷺ, and both of us stand there as people who may turn out to be wrong. Am I looking for the answer, or only for my own victory?",
+    "reflectionBn": "ঘরে, অফিসে, সমাজে দুটি ব্যাপার ঘটেই: কারও না কারও কথা মানতে হয়, আর কোনো একদিন মতের অমিল হয়। এ আয়াত দুটি নিয়েই কথা বলে। আমাকে বলা হচ্ছে আল্লাহকে মানতে, তাঁর রাসূল ﷺ-কে মানতে, আর আমাদের মধ্যে যাঁদের কাঁধে দায়িত্ব তাঁদের কথা শুনতে, যতক্ষণ তাঁরা গুনাহের কিছু না চান। এখানে আমার মেজাজ দেখে কিছু ঠিক হয় না। ন্যায্য কথা আমার অপছন্দ হলেও ন্যায্যই থাকে। তারপর যখন মতভেদ হয়, গলার জোর বা চেয়ারের উচ্চতা তার মীমাংসা করে না। বিষয়টা আমরা ফিরিয়ে নিই আল্লাহ ও তাঁর রাসূল ﷺ-এর কাছে। সেখানে দুজনেই দাঁড়াই এমন মানুষ হয়ে, যার ভুল ধরা পড়তে পারে। আমি কি উত্তরটা খুঁজছি, নাকি শুধু নিজের জিত?",
+    "pointsEn": [
+      "Which fair request have I been putting off only because I do not like the person who made it?",
+      "Have I ever done something I knew was wrong and told myself I was only following instructions?",
+      "In my last disagreement, did I ask what Allah and His Messenger ﷺ have said about it, or only who agreed with me?",
+      "When I am the one in charge, do I let people bring me back to what is right?",
+      "Which old quarrel could end this week if I were willing to be the one who was mistaken?"
+    ],
+    "pointsBn": [
+      "কোন ন্যায্য অনুরোধ আমি ফেলে রেখেছি শুধু এই কারণে যে, যিনি বলেছেন তাঁকে আমার পছন্দ নয়?",
+      "ভুল জেনেও কি কখনো কোনো কাজ করেছি, আর নিজেকে বুঝিয়েছি যে আমি তো শুধু হুকুম পালন করছি?",
+      "শেষ মতভেদের সময় আমি কি জানতে চেয়েছি এ নিয়ে আল্লাহ ও তাঁর রাসূল ﷺ কী বলেছেন, নাকি শুধু খুঁজেছি কে আমার পক্ষে?",
+      "দায়িত্ব যখন আমার হাতে, তখন কেউ আমাকে সঠিক কথায় ফিরিয়ে আনতে চাইলে আমি কি সেই সুযোগ দিই?",
+      "ভুলটা আমার ছিল, এটুকু মেনে নিতে রাজি হলে কোন পুরোনো ঝগড়া এ সপ্তাহেই মিটে যেতে পারে?"
+    ],
+    "lessonEn": "Listen to those responsible for you in all that is right, obey no one in a sin, and when you disagree, take the matter back to Allah and His Messenger ﷺ.",
+    "lessonBn": "যাঁদের উপর আপনার দায়িত্ব, সঠিক কাজে তাঁদের কথা শুনুন, গুনাহের কাজে কাউকে মানবেন না, আর মতভেদ হলে বিষয়টি আল্লাহ ও তাঁর রাসূল ﷺ-এর কাছে ফিরিয়ে নিন।"
   }
 };
 

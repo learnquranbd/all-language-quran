@@ -5431,6 +5431,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Ruled Are Spoken To",
+          "bn": "এবার কথা শাসিতদের সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha lladhina amanu: O you who have believed. The verse before this one, 4:58, ordered that trusts be returned and that judgement between people be just. Al-Qurtubi hears a sequence: there Allah spoke first to those who govern, here He turns to those who are governed. They are to obey Allah, which he explains as carrying out His commands and keeping away from what He forbids; then His Messenger ﷺ, in what he commanded and forbade; then the commanders, on the view of the majority.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা আমানূ: হে যারা ঈমান এনেছ। ঠিক আগের আয়াত ৪:৫৮ হুকুম দিয়েছে আমানত ফিরিয়ে দিতে আর মানুষের মাঝে ইনসাফের সঙ্গে বিচার করতে। কুরতুবী এ দুই আয়াতের মধ্যে একটা ক্রম দেখেন। সেখানে আল্লাহ আগে কথা বলেছেন শাসকদের সঙ্গে, এখানে বলছেন শাসিতদের সঙ্গে। তারা প্রথমে মানবে আল্লাহকে; কুরতুবীর ব্যাখ্যায় এর মানে তাঁর হুকুম পালন করা আর তাঁর নিষেধ থেকে দূরে থাকা। তারপর মানবে তাঁর রাসূল ﷺ-কে, তিনি যা আদেশ করেছেন ও যা নিষেধ করেছেন তাতে। তারপর আমিরদের, অধিকাংশ আলিমের মত অনুযায়ী।"
+          },
+          {
+            "en": "The verse then looks ahead to the day when people will not agree, and tells them where to take the matter. So it sets a duty and a limit side by side. Plainly, then: nothing in this reflection speaks for or against any living government, party, scholar or group. What the verse asks, it asks of me.",
+            "bn": "এরপর আয়াত তাকায় সেই দিনের দিকে, যেদিন মানুষ একমত হবে না, আর বলে দেয় বিষয়টা তখন কোথায় নিয়ে যেতে হবে। দায়িত্ব আর তার সীমা এখানে পাশাপাশি রাখা। শুরুতেই সোজাসুজি বলে রাখা দরকার, এ লেখার কোনো কথা আজকের কোনো সরকার, দল, আলিম বা গোষ্ঠীর পক্ষে নয়, বিপক্ষেও নয়। আয়াত যা চায়, তা চায় আমার কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obey, and Again Obey",
+          "bn": "'মানো' কথাটি দুবার কেন"
+        },
+        "p": [
+          {
+            "en": "Ati'u llaha wa ati'u r-rasula wa uli l-amri minkum. The verb obey is spoken for Allah and spoken again for the Messenger ﷺ, but it is not spoken a third time for those in authority. As-Sa'di offers a reason, and he says perhaps. The Messenger ﷺ commands only what is obedience to Allah, so whoever obeys him has obeyed Allah, as 4:80 also says. Those in authority are different: the command to obey them carries a condition, that what they order is not a sin.",
+            "bn": "আতীউল্লাহা ওয়া আতীউর রাসূলা ওয়া উলিল আমরি মিনকুম। 'মানো' ক্রিয়াটি এসেছে আল্লাহর জন্য, আবার এসেছে রাসূল ﷺ-এর জন্য। কিন্তু কর্তৃত্ব যাঁদের হাতে, তাঁদের বেলায় তৃতীয়বার আর আসেনি। সা'দী এর একটা কারণ বলেন, তবে সঙ্গে রাখেন 'হয়তো' কথাটি। রাসূল ﷺ যা আদেশ করেন তা আল্লাহরই আনুগত্য, তাই যে তাঁকে মানে সে আল্লাহকেই মানে। ৪:৮০ আয়াতও এ কথাই বলে। কর্তৃত্বশীলদের ব্যাপারটা আলাদা। তাঁদের মানার হুকুমের সঙ্গে শর্ত আছে: যা করতে বলছেন তা যেন গুনাহ না হয়।"
+          },
+          {
+            "en": "What does obeying the Messenger ﷺ mean once he is no longer among people? At-Tabari reports two answers. 'Ata' said it is following his Sunnah, or, in another wording, the Book and the Sunnah. Ibn Zayd said: if he is alive. At-Tabari holds that the command covers both, obeying him in his lifetime and following his Sunnah after his death, because Allah made the order general and tied it to no single time. The hadith that whoever obeys him has obeyed Allah, which at-Tabari brings here, is quoted in the reflection on 4:64.",
+            "bn": "রাসূল ﷺ যখন আর মানুষের মাঝে নেই, তখন তাঁকে মানার অর্থ কী? তাবারী দুটি উত্তর বর্ণনা করেন। আতা বলেছেন, এর মানে তাঁর সুন্নাহ অনুসরণ; আরেক বর্ণনায় কিতাব ও সুন্নাহ অনুসরণ। ইবন যায়দ বলেছেন: যদি তিনি জীবিত থাকেন। তাবারীর মতে হুকুমটি দুই সময়কেই ধরে। তাঁর জীবদ্দশায় তাঁকে মানা, আর তাঁর ওফাতের পর তাঁর সুন্নাহ মেনে চলা। কারণ আল্লাহ আদেশটি দিয়েছেন সাধারণভাবে, কোনো এক সময়ের সঙ্গে বেঁধে দেননি। যে তাঁকে মানল সে আল্লাহকে মানল, এ মর্মের হাদীসটি তাবারী এখানে এনেছেন। হাদীসটি উদ্ধৃত আছে ৪:৬৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Commanders, Scholars, or All",
+          "bn": "আমির, আলিম, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "Who, then, are ulu l-amr, those who hold authority? At-Tabari opens with the disagreement. Some said: the commanders. He reports it from Abu Hurayrah (RA), and al-Baghawi has it from him as the commanders and governors. Maymun ibn Mihran said they were the men of the expeditions in the time of the Prophet ﷺ, and Ibn Zayd relays from his father: the rulers, as-salatin. Al-Qurtubi calls obedience to the commanders the view of the majority, and names Abu Hurayrah and Ibn 'Abbas (RA) for it.",
+            "bn": "তাহলে উলুল আমর, অর্থাৎ কর্তৃত্ব যাঁদের হাতে, তাঁরা কারা? তাবারী মতভেদ দিয়েই শুরু করেন। একদল বলেন: আমিরগণ। এ মত তিনি বর্ণনা করেন আবু হুরায়রা (রাঃ) থেকে। বাগাভীর কিতাবে আবু হুরায়রা (রাঃ)-এর কথাটি এসেছে এভাবে: আমির ও শাসকগণ। মায়মূন ইবন মিহরান বলেছেন, তাঁরা নবী ﷺ-এর যুগের অভিযানের লোকজন। ইবন যায়দ তাঁর বাবার কথা জানান: সালাতীন, মানে শাসকেরা। আমিরদের মানার কথাকে কুরতুবী বলেন অধিকাংশের মত, আর এ মতে নাম নেন আবু হুরায়রা ও ইবন আব্বাস (রাঃ)-এর।"
+          },
+          {
+            "en": "Others said: the people of knowledge. Al-Baghawi names Ibn 'Abbas and Jabir (RA), then al-Hasan, ad-Dahhak and Mujahid. At-Tabari has it from Mujahid, 'Ata', al-Hasan and Abu l-'Aliyah, and from Ibn 'Abbas through 'Ali ibn Abi Talhah: the people of understanding and religion. So Ibn 'Abbas is named on both sides. Al-Qurtubi adds that Malik chose this view. Abu l-'Aliyah's proof is 4:83, where a matter taken back to the Messenger and to those in authority would be known by those who can draw out its meaning.",
+            "bn": "অন্যদল বলেন: আলিমগণ। বাগাভী এ মতে নাম নেন ইবন আব্বাস ও জাবির (রাঃ)-এর, তারপর হাসান, দাহহাক ও মুজাহিদের। তাবারী এটি বর্ণনা করেন মুজাহিদ, আতা, হাসান ও আবুল আলিয়া থেকে। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকেও আনেন: দ্বীনের জ্ঞান ও দ্বীনদারির মানুষ। কাজেই ইবন আব্বাসের নাম আছে দুই দিকেই। কুরতুবী যোগ করেন, ইমাম মালিক এ মতটিই বেছে নিয়েছেন। আবুল আলিয়ার দলিল ৪:৮৩ আয়াত। সেখানে আছে, বিষয়টি রাসূল ও কর্তৃত্বশীলদের কাছে নিয়ে গেলে তাঁদের মধ্যে যাঁরা ভেতরের অর্থ বের করতে পারেন, তাঁরা তা জানতেন।"
+          },
+          {
+            "en": "Narrower answers were given too. Mujahid is also reported as saying the Companions of Muhammad ﷺ, and 'Ikrimah as saying Abu Bakr and 'Umar (RA). In al-Baghawi, 'Ata' says the Emigrants, the Helpers and those who followed them in doing good. Ibn Kaysan said: people of reason and judgement who manage the affairs of others. Al-Qurtubi calls the reading about the Companions specific, and 'Ikrimah's more so. Ibn Kaysan's meaning is sound, he says, but the apparent wording does not allow it.",
+            "bn": "আরও সীমিত উত্তরও আছে। মুজাহিদ থেকে এ-ও বর্ণিত যে তাঁরা মুহাম্মাদ ﷺ-এর সাহাবিগণ। ইকরিমা থেকে বর্ণিত, তাঁরা আবু বকর ও উমর (রাঃ)। বাগাভীর কিতাবে আতা বলেন, মুহাজিরগণ, আনসারগণ আর যাঁরা সুন্দরভাবে তাঁদের অনুসরণ করেছেন। ইবন কায়সান বলেছেন, তাঁরা বুদ্ধি-বিবেচনার সেই মানুষ যাঁরা অন্যদের কাজকর্ম সামলান। সাহাবিদের মতটিকে কুরতুবী বলেন বিশেষ অর্থ, আর ইকরিমার মতটিকে আরও বিশেষ। ইবন কায়সানের কথার অর্থ তাঁর কাছে সঠিক, তবে আয়াতের বাহ্যিক শব্দ তা মেনে নেয় না।"
+          },
+          {
+            "en": "At-Tabari prefers the commanders and those who govern, because sound reports from the Messenger of Allah ﷺ order obedience to them in what is obedience and a benefit to the Muslims. He adds that it is still a duty to accept from anyone who tells us to leave disobedience and calls us to obey Allah. Al-Qurtubi calls the first and second views the soundest. To Ibn Kathir the verse apparently covers all of them, commanders and scholars, and as-Sa'di counts commanders, rulers and those who give fatwas. No side is taken here.",
+            "bn": "তাবারী প্রাধান্য দেন আমির ও শাসকদের মতটিকে। কারণ যে কাজে আনুগত্য আছে আর মুসলিমদের কল্যাণ আছে, তাতে তাঁদের মানার আদেশ রাসূলুল্লাহ ﷺ থেকে সহীহ বর্ণনায় এসেছে। তিনি এ-ও বলেন, যে কেউ গুনাহ ছাড়তে বলে আর আল্লাহর আনুগত্যের দিকে ডাকে, তার কথা গ্রহণ করাও ফরয। কুরতুবীর কাছে প্রথম ও দ্বিতীয় মত দুটিই সবচেয়ে সঠিক। ইবন কাসীরের কাছে বাহ্যত আয়াতটি সবাইকে ধরে, আমির ও আলিম দুই দলকেই। সা'দী গণনা করেন আমির, শাসক ও মুফতিদের। এ লেখা কোনো পক্ষ নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man Sent With a Detachment",
+          "bn": "অভিযানে পাঠানো সেই মানুষটি"
+        },
+        "p": [
+          {
+            "en": "Was there an occasion? Al-Bukhari (4584) records from Ibn 'Abbas (RA) that the verse was revealed about 'Abdullah ibn Hudhafah ibn Qays ibn 'Adi (RA), when the Prophet ﷺ sent him out with a detachment. The report is short: it does not say what happened on the way. Al-Qurtubi brings it in support of the reading about commanders. As-Suddi gives another setting, an expedition under Khalid ibn al-Walid (RA). Ibn Kathir notes that Ibn Abi Hatim has that report as mursal, with no Companion named in the chain, so it is only mentioned here.",
+            "bn": "আয়াতটির কি কোনো উপলক্ষ ছিল? বুখারী (৪৫৮৪) ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, আয়াতটি নাযিল হয় আবদুল্লাহ ইবন হুযাফা ইবন কায়স ইবন আদী (রাঃ)-এর ব্যাপারে, যখন নবী ﷺ তাঁকে একটি সেনাদলের সঙ্গে পাঠান। বর্ণনাটি ছোট। পথে কী ঘটেছিল, তা এতে নেই। কুরতুবী এটি আনেন আমিরদের মতটির পক্ষে। সুদ্দী আরেকটি প্রেক্ষাপট বলেন: খালিদ ইবনুল ওয়ালীদ (রাঃ)-এর নেতৃত্বে এক অভিযান। ইবন কাসীর জানান, ইবন আবী হাতিম সেই বর্ণনাটি এনেছেন মুরসাল হিসেবে, অর্থাৎ সনদে কোনো সাহাবির নাম নেই। তাই এখানে শুধু উল্লেখটুকু রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Mood Nor Sin Decides",
+          "bn": "অপছন্দ অজুহাত নয়, হুকুমও নয়"
+        },
+        "p": [
+          {
+            "en": "How far does this obedience reach? Al-Baghawi brings a hadith here through al-Bukhari, from 'Abdullah (RA), whom Ibn Kathir names as Ibn 'Umar. In al-Bukhari (7144) the Prophet ﷺ said: \"A Muslim has to listen to and obey (the order of his ruler) whether he likes it or not, as long as his orders involve not one in disobedience (to Allah), but if an act of disobedience (to Allah) is imposed one should not listen to it or obey it.\" At-Tirmidhi (1707) has it in slightly different words and grades it hasan sahih.",
+            "bn": "এ আনুগত্য কত দূর যায়? বাগাভী এখানে বুখারীর সূত্রে একটি হাদীস আনেন আবদুল্লাহ (রাঃ) থেকে। ইবন কাসীর তাঁর নাম বলেন আবদুল্লাহ ইবন উমর। বুখারীতে (৭১৪৪) আছে, নবী ﷺ বলেছেন: \"মুসলিম ব্যক্তির কর্তব্য শোনা ও মানা, তার পছন্দের বিষয়ে এবং অপছন্দের বিষয়ে, যতক্ষণ তাকে গুনাহের আদেশ দেওয়া না হয়। গুনাহের আদেশ দেওয়া হলে শোনাও নেই, মানাও নেই।\" (আমাদের অনুবাদ) তিরমিযী (১৭০৭) এটি সামান্য ভিন্ন শব্দে এনেছেন, আর একে বলেছেন হাসান সহীহ।"
+          },
+          {
+            "en": "The Arabic falls into two halves, and each closes an excuse. Hearing and obeying are due in what a person likes and in what he dislikes, so my dislike of an order does not cancel it. When the order is to sin, there is no hearing and no obeying, so the order does not excuse my sin. The hadith told in the reflection on 7:122, al-Bukhari 7257, shows the second half: obedience belongs to what is good.",
+            "bn": "হাদীসটির আরবি দুই ভাগে, আর প্রতিটি ভাগ একটা করে অজুহাত বন্ধ করে। শোনা ও মানা জরুরি পছন্দের বিষয়ে, অপছন্দের বিষয়েও। তাই আমার ভালো না লাগলেই আদেশ বাতিল হয়ে যায় না। আর আদেশটা গুনাহের হলে শোনাও নেই, মানাও নেই। তাই হুকুম ছিল বলে আমার গুনাহ মাফ হয়ে যায় না। ৭:১২২ আয়াতের আলোচনায় বলা হাদীসটি, বুখারী ৭২৫৭, দ্বিতীয় ভাগটি দেখায়: আনুগত্য কেবল ভালো কাজে।"
+          },
+          {
+            "en": "The commentators read this limit in the verse itself. Ibn Kathir explains its words as obeying them in what they command of obedience to Allah, not in disobeying Him. As-Sa'di says people's religion and worldly life do not stay upright without obedience to those in charge, given for Allah's sake, but on condition that they do not order a sin. How this applies to a particular case is a question for people of knowledge; no ruling is given here.",
+            "bn": "তাফসীরকারেরা এ সীমা আয়াতের ভেতরেই পড়েন। ইবন কাসীরের ব্যাখ্যা: আল্লাহর আনুগত্যের যে কাজে তাঁরা আদেশ দেন তাতে তাঁদের মানো, আল্লাহর নাফরমানিতে নয়। সা'দী বলেন, দায়িত্বশীলদের না মানলে মানুষের দ্বীন ও দুনিয়া কোনোটাই ঠিক থাকে না। এই মানা হবে আল্লাহর জন্য, তবে শর্ত হলো তাঁরা গুনাহের আদেশ দেবেন না। নির্দিষ্ট কোনো ঘটনায় এ কথা কীভাবে খাটবে, তা আলিমদের কাছে জানার বিষয়। এ লেখা কোনো ঘটনার ফয়সালা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pulling From Both Ends",
+          "bn": "দুই দিক থেকে টানাটানি"
+        },
+        "p": [
+          {
+            "en": "Fa-in tanaza'tum fi shay'in: and if you disagree over anything. Al-Qurtubi and al-Baghawi both take the verb back to naz', pulling. For al-Qurtubi it is as if each pulls away the other's argument; al-Baghawi pictures two sides tugging and holding each other back. The words are still addressed to those who have believed, and they tell them what to do with a disagreement.",
+            "bn": "ফাইন তানাযা'তুম ফী শাইইন: আর যদি কোনো বিষয়ে তোমাদের মতভেদ হয়। কুরতুবী ও বাগাভী দুজনেই ক্রিয়াটির মূল দেখান নায' শব্দে, যার অর্থ টানা। কুরতুবীর কথায়, যেন প্রত্যেকে অন্যের যুক্তি টেনে সরিয়ে দিচ্ছে। বাগাভীর ছবিতে দুই পক্ষ টানাটানি করছে, একে অন্যকে আটকাচ্ছে। কথাটা কিন্তু তখনো বলা হচ্ছে ঈমানদারদেরই, আর মতভেদ হলে তারা কী করবে, সেটাই বলে দেওয়া হচ্ছে।"
+          },
+          {
+            "en": "How wide is anything? At-Tabari, al-Qurtubi and al-Baghawi explain it as something in the matter of your religion. Ibn Kathir and as-Sa'di say the roots of the religion and its branches. And who are the two sides? At-Tabari answers: you among yourselves, or you and those in charge of your affairs. Mujahid, in one report, says: if the scholars dispute. On at-Tabari's explanation, then, those who are obeyed in the first half of the verse can be a party in the second, sent back to the same place as everyone else.",
+            "bn": "'কোনো বিষয়' কত দূর পর্যন্ত? তাবারী, কুরতুবী ও বাগাভীর ব্যাখ্যায়, তোমাদের দ্বীনের কোনো ব্যাপার। ইবন কাসীর ও সা'দী বলেন, দ্বীনের মূল ও শাখা দুটোই। আর দুই পক্ষ কারা? তাবারীর উত্তর: তোমরা নিজেরা নিজেদের মধ্যে, কিংবা তোমরা আর তোমাদের দায়িত্বশীলেরা। মুজাহিদ এক বর্ণনায় বলেন, যদি আলিমদের মধ্যে মতভেদ হয়। তাহলে তাবারীর ব্যাখ্যায় আয়াতের প্রথম ভাগে যাঁদের মানতে বলা হলো, দ্বিতীয় ভাগে তাঁরাও হতে পারেন এক পক্ষ। তখন তাঁদেরও ফিরতে হয় সেই একই জায়গায়, যেখানে বাকি সবাই ফেরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carrying the Question Back",
+          "bn": "প্রশ্নটা ফিরিয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-rudduhu ila llahi wa r-rasul: refer it to Allah and the Messenger. Mujahid and Qatadah explain: to the Book of Allah and the Sunnah of His Messenger ﷺ. Maymun ibn Mihran says to the Book, and to the Messenger ﷺ while he lived, then to the Sunnah once Allah had taken him. At-Tabari lays this out in steps. Seek the ruling in the Book of Allah and follow what you find. If you find no way to it there, seek it from the Messenger ﷺ if he is alive, and from his Sunnah if he has died.",
+            "bn": "ফারুদ্দূহু ইলাল্লাহি ওয়ার রাসূল: তা ফিরিয়ে দাও আল্লাহ ও রাসূলের দিকে। মুজাহিদ ও কাতাদার ব্যাখ্যা: আল্লাহর কিতাব ও তাঁর রাসূল ﷺ-এর সুন্নাহর দিকে। মায়মূন ইবন মিহরান বলেন, ফেরানো হবে কিতাবের দিকে, আর রাসূল ﷺ জীবিত থাকলে তাঁর দিকে। আল্লাহ তাঁকে তুলে নেওয়ার পর ফেরানো হবে সুন্নাহর দিকে। তাবারী এটি ধাপে ধাপে সাজান। আল্লাহর কিতাবে বিধানটি খোঁজো, যা পাও তা মেনে চলো। সেখানে জানার পথ না পেলে রাসূল ﷺ জীবিত থাকলে তাঁর কাছে জানতে চাও, আর তাঁর ওফাত হয়ে গেলে তাঁর সুন্নাহতে খোঁজো।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi mention another reading, without naming who held it: to refer a matter back is to say, Allah and His Messenger know best. Al-Qurtubi judges the first explanation sounder. If the second were right, he argues, the effort of scholars to work out rulings and draw them from the texts would come to nothing. He keeps that sentence for what Allah has kept to His own knowledge and shown to none of His creation. There, he says, the answer is: Allah knows best.",
+            "bn": "কুরতুবী ও বাগাভী আরেকটি ব্যাখ্যার কথাও তোলেন, কার মত তা না বলে: ফিরিয়ে দেওয়া মানে এ কথা বলা যে আল্লাহ ও তাঁর রাসূলই ভালো জানেন। কুরতুবীর কাছে প্রথম ব্যাখ্যাই বেশি সঠিক। তাঁর যুক্তি, দ্বিতীয়টি ঠিক হলে বিধান খুঁজে বের করতে আলিমদের যে ইজতিহাদ, আর কিতাব ও সুন্নাহ থেকে অর্থ বের করার যে চেষ্টা, তার আর কোনো মানে থাকত না। তবে যে জ্ঞান আল্লাহ শুধু নিজের কাছে রেখেছেন, সৃষ্টির কাউকে জানাননি, সেখানে তিনি কথাটি রাখেন। সেখানেই বলতে হয়: আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "And when no text speaks to the matter directly? Al-Baghawi says referring it to the Book and the Sunnah is obligatory if it is found in them; if not, the way is ijtihad, a scholar's effort to reach the ruling. Ma'arif al-Qur'an says the words cover both turning to a stated ruling and reasoning by analogy from one. As-Sa'di counts the ways the two sources speak: openly, in general terms, by a hint, or through a meaning by which similar cases are measured. The reflections on 42:10 and 4:65 follow the same road.",
+            "bn": "কোনো বিষয়ে সরাসরি কিছু না পাওয়া গেলে? বাগাভী বলেন, কিতাব ও সুন্নাহতে পাওয়া গেলে সেদিকে ফেরানো ওয়াজিব। না পাওয়া গেলে পথ হলো ইজতিহাদ, অর্থাৎ বিধানে পৌঁছাতে আলিমের চেষ্টা। মাআরিফুল কুরআনের কথায়, শব্দগুলো দুটোকেই ধরে: স্পষ্ট বিধানের কাছে ফেরা, আর তা থেকে কিয়াস করা। এ দুই উৎস কত ভাবে কথা বলে, সা'দী তা গোনেন: খোলাখুলি, সাধারণ শব্দে, ইশারায়, কিংবা এমন অর্থ দিয়ে যার সঙ্গে মিলিয়ে একই রকম বিষয় বিচার করা যায়। ৪২:১০ ও ৪:৬৫ আয়াতের আলোচনাও এ পথেই হাঁটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Matter Comes To",
+          "bn": "শেষে যা দাঁড়ায়"
+        },
+        "p": [
+          {
+            "en": "In kuntum tu'minuna bi-llahi wa l-yawmi l-akhir: if you believe in Allah and the Last Day. At-Tabari explains: do this if you affirm Allah and the return, where reward and punishment are. The words are a mirror for whoever hears them. This reflection draws from them no verdict on anyone else's faith, and they are not used here against any living person or community.",
+            "bn": "ইন কুনতুম তু'মিনূনা বিল্লাহি ওয়াল ইয়াওমিল আখির: যদি তোমরা আল্লাহ ও শেষ দিনে ঈমান রাখো। তাবারীর ব্যাখ্যা: আল্লাহকে সত্য বলে মানলে, আর যে প্রত্যাবর্তনে সওয়াব ও শাস্তি আছে তা মানলে, এ কাজটি করো। যে শোনে, কথাটা তার নিজের জন্যই আয়না। এ লেখা এখান থেকে অন্য কারও ঈমান নিয়ে কোনো রায় টানে না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধেও কথাটি এখানে ব্যবহার করা হয়নি।"
+          },
+          {
+            "en": "Dhalika khayrun wa ahsanu ta'wila: that is best, and best in result. Better with Allah when you return to Him, at-Tabari says, and sounder in this life, because it calls you to affection and to leaving dispute and division. Ta'wil he takes from a verb meaning to return: a more beautiful outcome. As-Suddi says outcome, Mujahid a good recompense, Qatadah a better reward. Al-Qurtubi also allows: better than your own ta'wil, your own explaining. The same words close 17:35, on honest measure.",
+            "bn": "যালিকা খাইরুন ওয়া আহসানু তা'বীলা: এটাই উত্তম, আর পরিণামে সবচেয়ে সুন্দর। তাবারী বলেন, আল্লাহর কাছে ফেরার দিন এটি তোমাদের জন্য ভালো, দুনিয়াতেও বেশি উপকারী। কারণ এ কাজ তোমাদের ডাকে মিল-মহব্বতের দিকে, বিবাদ আর বিভেদ ছাড়ার দিকে। তা'বীল শব্দটি তিনি নেন ফিরে আসা অর্থের ক্রিয়া থেকে: আরও সুন্দর পরিণতি। সুদ্দী বলেন পরিণাম, মুজাহিদ বলেন উত্তম প্রতিদান, কাতাদা বলেন আরও ভালো সওয়াব। কুরতুবী আরেকটি অর্থেরও সুযোগ রাখেন: তোমাদের নিজেদের তা'বীল, মানে নিজেদের ব্যাখ্যার চেয়ে ভালো। একই শব্দে শেষ হয়েছে ১৭:৩৫ আয়াত, সঠিক মাপের প্রসঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Next Disagreement",
+          "bn": "পরের মতভেদের আগে"
+        },
+        "p": [
+          {
+            "en": "An inheritance, a wedding custom, a message in the family group: most of my disputes are of this size. The verse gives them an order. Name what we differ over. Ask what the Book and the Sunnah say, through someone who knows, since al-Qurtubi notes that only scholars know how that referring is done. Then accept it, even from the other side. This closing prayer is composed from the verse, not transmitted: O Allah, make us obedient to You and Your Messenger ﷺ, let us obey no one in a sin, and when we differ, bring us back to what You revealed.",
+            "bn": "মিরাসের ভাগ, বিয়ের কোনো রীতি, পরিবারের গ্রুপে আসা একটা মেসেজ: আমার বেশির ভাগ বিবাদ এই মাপেরই। আয়াত সেগুলোকে একটা ধারায় সাজায়। আগে ঠিক করি, মতভেদটা আসলে কী নিয়ে। তারপর জেনে নিই কিতাব ও সুন্নাহ কী বলে, এমন কারও কাছে যিনি জানেন। কুরতুবী মনে করিয়ে দেন, কীভাবে সেদিকে ফেরাতে হয় তা আলিমরাই জানেন। তারপর মেনে নিই, কথাটা অন্য পক্ষের হলেও। শেষের এই দোয়া আয়াতের কথা দিয়ে সাজানো, বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, আমাদের আপনার ও আপনার রাসূল ﷺ-এর অনুগত করুন। গুনাহের কাজে যেন কাউকে না মানি। আর মতভেদ হলে আপনি যা নাযিল করেছেন তার কাছে আমাদের ফিরিয়ে আনুন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:60-63": {
     "sections": [
       {
