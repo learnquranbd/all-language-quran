@@ -69383,6 +69383,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When fear or guilt rises, run towards Allah and not away from Him: leave one wrong, put an obedience in its place, and set out before you feel ready.",
     "lessonBn": "ভয় বা অপরাধবোধ জাগলে আল্লাহ থেকে দূরে নয়, তাঁর দিকেই দৌড়ান: একটা গুনাহ ছাড়ুন, তার জায়গায় একটা নেক আমল রাখুন, আর নিজেকে প্রস্তুত মনে হওয়ার আগেই রওনা দিন।"
+  },
+  "14:28": {
+    "reflectionEn": "Something precious was put into their hands, and they gave it back for something worthless. A messenger came to them from among their own people, calling them to every good, and they answered him with denial. That is the first half of the verse. The second half is heavier: they did not fall alone. People trusted them, walked behind them, and were settled in a house of ruin. I like to think my choices are my own affair. This verse asks who is standing behind me. My children copy how I speak of Allah. A friend takes courage, or an excuse, from what I do. What have I been given that I am quietly trading away, and who is making that trade with me without knowing its price?",
+    "reflectionBn": "অমূল্য কিছু তাদের হাতে তুলে দেওয়া হয়েছিল। তারা সেটা দিয়ে তার বদলে নিল এমন জিনিস, যার কোনো দাম নেই। নিজেদের মধ্য থেকেই একজন রাসূল এলেন, সব কল্যাণের দিকে ডাকলেন, আর তারা জবাব দিল অস্বীকার দিয়ে। এ হলো আয়াতের প্রথম অর্ধেক। পরের অর্ধেক আরও ভারী: তারা একা ডোবেনি। মানুষ তাদের বিশ্বাস করেছিল, তাদের পেছনে হেঁটেছিল, আর গিয়ে উঠেছিল ধ্বংসের ঘরে। ভাবতে ভালো লাগে, আমার সিদ্ধান্ত আমার নিজের ব্যাপার। এ আয়াত জানতে চায়, আমার পেছনে কে দাঁড়িয়ে আছে। আল্লাহর কথা আমি কীভাবে বলি, সন্তানেরা তা দেখে শেখে। আমার কাজ দেখে কোনো বন্ধু সাহস পায়, আবার কেউ পায় অজুহাত। আমাকে দেওয়া কোন নিয়ামত আমি চুপচাপ হাতছাড়া করছি? আর দাম না জেনেই কে আমার সঙ্গে সেই লেনদেনে নেমে পড়েছে?",
+    "pointsEn": [
+      "Which favour of Allah have I been treating as something ordinary, or as something I could do without?",
+      "When guidance reached me through someone I know well, did I weigh what was said, or only who was saying it?",
+      "Who watches me closely enough to follow me, and where would they arrive if they did?",
+      "Have I ever talked someone into a thing I would not want to answer for before Allah?",
+      "What would it look like this week to answer one favour with thanks instead of neglect?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন অনুগ্রহকে আমি মামুলি ধরে নিয়েছি, কিংবা ভেবেছি ওটা না হলেও চলে?",
+      "চেনা কারও মুখে যখন হিদায়াতের কথা শুনেছি, তখন কথাটা ওজন করেছি, নাকি শুধু দেখেছি কে বলছে?",
+      "কে আমাকে এত কাছ থেকে দেখে যে আমার পথেই হাঁটতে পারে? হাঁটলে সে কোথায় গিয়ে পৌঁছাবে?",
+      "আমি কি কখনো কাউকে এমন কিছুতে রাজি করিয়েছি, যার জবাব আল্লাহর সামনে দিতে চাইব না?",
+      "এ সপ্তাহে অন্তত একটা নিয়ামতের জবাব অবহেলায় না দিয়ে শুকরিয়ায় দিতে চাইলে আমি কী করব?"
+    ],
+    "lessonEn": "Receive Allah's guidance as the favour it is and answer it with thanks, and remember that those who follow you will arrive where you lead them.",
+    "lessonBn": "আল্লাহর হিদায়াতকে নিয়ামত বলেই গ্রহণ করুন, শুকরিয়া দিয়ে তার জবাব দিন। আর মনে রাখুন, যারা আপনার পেছনে হাঁটে, তারা সেখানেই পৌঁছাবে যেখানে আপনি তাদের নিয়ে যান।"
   }
 };
 

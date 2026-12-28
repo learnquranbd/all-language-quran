@@ -2695,6 +2695,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Word to Its Refusers",
+          "bn": "কালিমার পর যারা ফিরিয়ে দিল"
+        },
+        "p": [
+          {
+            "en": "A lam tara ila lladhina baddalu ni'mata llahi kufran: have you not considered those who exchanged the favour of Allah for disbelief? The surah has just shown a good word rooted like a tree, and believers held firm by it in 14:27. Now it turns the listener's eyes to people who were offered that good and gave it up. The same opening, a lam tara, came in 14:24, but there it asked how Allah sets forth a likeness. Here it points at people and at what they did.",
+            "bn": "আলাম তারা ইলাল্লাযীনা বাদ্দালূ নিমাতাল্লাহি কুফরা: আপনি কি তাদের কথা ভেবে দেখেননি, যারা আল্লাহর অনুগ্রহ বদলে কুফর নিয়েছে? সূরাটি এইমাত্র দেখিয়েছে গাছের মতো শিকড় গাড়া উত্তম কালিমা, আর ১৪:২৭ আয়াতে সেই কালিমায় অবিচল রাখা মুমিনদের। এবার শ্রোতার চোখ ফেরানো হয় এমন লোকদের দিকে, যাদের সামনে সেই কল্যাণ রাখা হয়েছিল, আর তারা তা ছেড়ে দিয়েছে। ১৪:২৪ আয়াতের শুরুতেও আলাম তারা ছিল। সেখানে প্রশ্ন ছিল আল্লাহ কীভাবে দৃষ্টান্ত দেন। এখানে আঙুল উঠেছে মানুষের দিকে, তাদের কাজের দিকে।"
+          },
+          {
+            "en": "Who is being asked? Ibn Kathir opens with al-Bukhari's gloss: a lam tara means do you not know, as in 14:24 and 2:243. At-Tabari hears the Prophet ﷺ addressed: have you not looked, O Muhammad? The Muyassar says the words are to any listener, and that everyone is meant. So the seeing asked for is a seeing of the mind, and it is open to a reader who never met these people. The reflection on 14:1 notes that some scholars counted the passage beginning here as Madinan within a Makkan surah.",
+            "bn": "প্রশ্নটা কাকে? ইবন কাসীর শুরু করেন বুখারীর ব্যাখ্যা দিয়ে: আলাম তারা মানে তুমি কি জানো না, যেমন ১৪:২৪ ও ২:২৪৩ আয়াতে। তাবারীর মতে সম্বোধন নবী ﷺ-কে: হে মুহাম্মাদ, আপনি কি তাকিয়ে দেখেননি? মুয়াসসার বলে, কথাটা যেকোনো শ্রোতাকে বলা, উদ্দেশ্য সবাই। তাই এ দেখা মনের দেখা। যে পাঠক এই লোকদের কোনো দিন দেখেননি, তাঁর জন্যও তা খোলা। ১৪:১ আয়াতের আলোচনায় আছে, সূরাটি মক্কী হলেও এখান থেকে শুরু হওয়া অংশটিকে কোনো কোনো আলেম মাদানী গণ্য করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bad Trade, Named",
+          "bn": "লোকসানের এক বদল"
+        },
+        "p": [
+          {
+            "en": "The verb is baddalu, they changed one thing for another. At-Tabari explains it as ghayyaru: they altered what Allah had favoured them with and made it into disbelief in Him. Al-Baghawi uses the same word. Al-Qurtubi puts it as a substitution: in place of Allah's favour to them they set disbelief, when they called Muhammad ﷺ a liar. The Muyassar names what ought to have stood there: they took disbelief in exchange for thanking Allah for His favour.",
+            "bn": "ক্রিয়াটি বাদ্দালূ, তারা এক জিনিস বদলে আরেক জিনিস নিল। তাবারী এর অর্থ করেন গায়্যারূ: আল্লাহ তাদের যে অনুগ্রহ দিয়েছিলেন, তারা তা পাল্টে ফেলল, তাকে বানিয়ে ফেলল তাঁর প্রতি কুফর। বাগাভীও একই শব্দ আনেন। কুরতুবীর কথায় ছবিটা অদলবদলের: মুহাম্মাদ ﷺ-কে মিথ্যাবাদী বলে তারা আল্লাহর অনুগ্রহের জায়গায় কুফর বসাল। সে জায়গায় কী থাকার কথা ছিল, মুয়াসসার তা বলে দেয়: আল্লাহর নিয়ামতের শুকরিয়ার বদলে তারা নিল কুফর।"
+          },
+          {
+            "en": "These explanations lean different ways. In the first the gift itself is turned into its opposite; in the last the gift remains and the thanks are missing. The word kufr has room for both, since 14:7 sets it directly against giving thanks. Ma'arif al-Qur'an, commenting on 14:28 and 14:29 together, joins the two: Allah's gifts called for recognition, gratitude and obedience, and these people chose ingratitude and disobedience. The Qur'an uses the same verb in 2:211, warning whoever changes the favour of Allah after it has come to him.",
+            "bn": "ব্যাখ্যাগুলোর ঝোঁক এক দিকে নয়। প্রথমটিতে খোদ নিয়ামতটাই উল্টে যায়। শেষটিতে নিয়ামত থাকে, থাকে না শুকরিয়া। কুফর শব্দে দুটোরই জায়গা আছে, কারণ ১৪:৭ আয়াতে শব্দটি এসেছে সরাসরি শুকরিয়ার বিপরীতে। মাআরিফুল কুরআন ১৪:২৮ ও ১৪:২৯ একসঙ্গে আলোচনা করতে গিয়ে দুই অর্থকে মেলায়: আল্লাহর দানের দাবি ছিল তাঁকে চেনা, শুকরিয়া আর আনুগত্য, আর এরা বেছে নিল অকৃতজ্ঞতা ও অবাধ্যতা। একই ক্রিয়া আছে ২:২১১ আয়াতে। সেখানে সতর্ক করা হয়েছে তাকে, যে আল্লাহর অনুগ্রহ এসে যাওয়ার পর তা বদলে ফেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Favour Was a Person",
+          "bn": "অনুগ্রহটি ছিলেন একজন মানুষ"
+        },
+        "p": [
+          {
+            "en": "Which favour? Sahih al-Bukhari (3977) carries an answer from 'Amr, who passes on Ibn 'Abbas's (RA) comment on this verse by way of 'Ata'. 'Amr says: \"They are Quraysh, and Muhammad ﷺ is the favour of Allah\" (our translation). This is a narrator's explanation, not a saying of the Prophet ﷺ. At-Tabari says the same at length: Allah favoured Quraysh with him, brought him out from among them, and sent him to them as a messenger, a mercy to them and a favour, and they disbelieved in him and called him a liar.",
+            "bn": "কোন অনুগ্রহ? সহীহ বুখারীতে (৩৯৭৭) এর একটি জবাব আছে আমরের মুখে। এ আয়াত নিয়ে ইবন আব্বাস (রাঃ)-এর কথা তিনি আতার সূত্রে বর্ণনা করেন। আমর বলেন: \"তারা কুরাইশ, আর মুহাম্মাদ ﷺ হলেন আল্লাহর অনুগ্রহ\" (আমাদের অনুবাদ)। এটি একজন বর্ণনাকারীর ব্যাখ্যা, নবী ﷺ-এর বাণী নয়। তাবারী একই কথা খুলে বলেন: আল্লাহ তাঁকে দিয়ে কুরাইশের উপর অনুগ্রহ করলেন, তাদের মধ্য থেকেই তাঁকে বের করে আনলেন, তাদের কাছে রাসূল করে পাঠালেন, তাদের জন্য রহমত ও নিয়ামত হিসেবে। আর তারা তাঁকে অস্বীকার করল, মিথ্যাবাদী বলল।"
+          },
+          {
+            "en": "As-Sa'di says what this favour carried. The Messenger ﷺ was calling them to reach the good things of this world and the next, and to be saved from the evils of both. They exchanged that by rejecting it, disbelieving in it and turning away from it. Al-Qurtubi adds a detail that sharpens the loss: Allah had sent him from them and among them. He was no stranger to those who refused him. The reflection on 16:112 tells how the sending of the Messenger ﷺ was counted the greatest of Allah's gifts to a town.",
+            "bn": "এ অনুগ্রহের ভেতরে কী ছিল, সা'দী তা বলেন। রাসূল ﷺ তাদের ডাকছিলেন দুনিয়া ও আখিরাতের কল্যাণ পেতে, আর দুই জগতের অকল্যাণ থেকে বাঁচতে। তারা তা বদলে ফেলল প্রত্যাখ্যান করে, অস্বীকার করে, মুখ ফিরিয়ে নিয়ে। কুরতুবীর একটি কথায় ক্ষতিটা আরও স্পষ্ট হয়: আল্লাহ তাঁকে পাঠিয়েছিলেন তাদেরই মধ্য থেকে, তাদেরই মাঝে। যারা তাঁকে ফিরিয়ে দিল, তাদের কাছে তিনি অচেনা কেউ ছিলেন না। এক জনপদের উপর আল্লাহর সবচেয়ে বড় দান হিসেবে রাসূল ﷺ-এর আগমনকে কীভাবে গণ্য করা হয়েছে, তা আছে ১৬:১১২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Other answers sit beside this one. In a report Ibn Kathir takes from Ibn Abi Hatim, 'Ali (RA) says that the favour which came to them was faith. The Muyassar counts two gifts, safety in the Haram and the sending of the Prophet ﷺ among them. Ma'arif al-Qur'an allows the widest sense: food, drink, land and home on one side, and on the other prophets, scriptures and the signs placed in creation. The narrower answers fit inside the wider one, so a reader need not choose between them to hear the charge.",
+            "bn": "এর পাশে আরও উত্তর আছে। ইবন আবী হাতিম থেকে ইবন কাসীরের আনা এক বর্ণনায় আলী (রাঃ) বলেন, তাদের কাছে যে অনুগ্রহ এসেছিল, তা হলো ঈমান। মুয়াসসার গোনে দুটি দান: হারামের নিরাপত্তা, আর তাদের মাঝে নবী ﷺ-এর আগমন। মাআরিফুল কুরআন সবচেয়ে চওড়া অর্থের সুযোগ রাখে। এক দিকে খাদ্য, পানীয়, জমি আর ঘর। অন্য দিকে নবীগণ, আসমানী কিতাব আর সৃষ্টিজুড়ে ছড়ানো নিদর্শন। ছোট উত্তরগুলো বড়টির ভেতরেই ধরে যায়। তাই অভিযোগটা বুঝতে পাঠককে কোনো একটা বেছে নিতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sworn: The Disbelievers of Quraysh",
+          "bn": "কসম করে বলা এক পরিচয়"
+        },
+        "p": [
+          {
+            "en": "On who these people were, Ibn 'Abbas (RA) answers with an oath in the same entry of al-Bukhari (3977): \"They are, by Allah, the disbelievers of Quraysh\" (our translation). A shorter form, naming the disbelievers of Makkah, is told in the reflection on 14:30. In one of at-Tabari's versions the words are simply, by Allah, the people of Makkah, and Sufyan, who transmits it, adds: he means the disbelievers among them. The addition matters. A city is not being condemned, only those in it who refused.",
+            "bn": "এরা কারা, সে প্রশ্নে বুখারীর একই বর্ণনায় (৩৯৭৭) ইবন আব্বাস (রাঃ) কসম করে জবাব দেন: \"আল্লাহর কসম, তারা কুরাইশের কাফিররা\" (আমাদের অনুবাদ)। মক্কার কাফিরদের কথা বলা সংক্ষিপ্ত রূপটি আছে ১৪:৩০ আয়াতের আলোচনায়। তাবারীর এক বর্ণনায় কথাটা শুধু এটুকু: আল্লাহর কসম, মক্কাবাসীরা। বর্ণনাকারী সুফিয়ান সেখানে যোগ করেন, উদ্দেশ্য তাদের মধ্যকার কাফিররা। এই যোগটুকু জরুরি। গোটা একটা শহরের নিন্দা এখানে হচ্ছে না, হচ্ছে শুধু তাদের, যারা সেখানে থেকে ফিরিয়ে দিয়েছিল।"
+          },
+          {
+            "en": "'Ali (RA) was asked the same thing by a man named Ibn al-Kawwa'. In the report of Abu t-Tufayl he answers: the disbelievers of Quraysh on the day of Badr. At-Tabari gathers similar answers from the generations after. Mujahid says the disbelievers of Quraysh; Sa'id ibn Jubayr and ad-Dahhak say those of them who were killed at Badr; Qatada says it was related to them that these were the people of Makkah whom Allah brought to their end that day. All of these, the oath included, are the words of Companions and those after them, not of the Prophet ﷺ.",
+            "bn": "আলী (রাঃ)-কে একই প্রশ্ন করেছিলেন ইবনুল কাওয়া নামে এক ব্যক্তি। আবুত তুফাইলের বর্ণনায় তাঁর জবাব: বদরের দিনের কুরাইশ কাফিররা। পরের প্রজন্মগুলোর কাছ থেকেও তাবারী এমন জবাব জড়ো করেন। মুজাহিদ বলেন কুরাইশের কাফিররা। সাঈদ ইবন জুবাইর ও দাহহাক বলেন, তাদের মধ্যে যারা বদরে নিহত হয়েছিল। কাতাদা বলেন, তাঁদের কাছে বর্ণনা করা হতো যে এরা মক্কার সেই লোকেরা, আল্লাহ যাদের সেদিন শেষ করে দিয়েছিলেন। কসম করে বলা কথাটিসহ এর সবই সাহাবী ও তাঁদের পরবর্তীদের কথা, নবী ﷺ-এর বাণী নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Names, One Wider Sense",
+          "bn": "ভিন্ন নাম, আরও চওড়া অর্থ"
+        },
+        "p": [
+          {
+            "en": "The reports do not all agree. By another route from the same Abu t-Tufayl, at-Tabari and Ibn Kathir both have 'Ali (RA) answer: the hypocrites of Quraysh. A different line of transmission, through al-'Awfi, has Ibn 'Abbas (RA) speak instead of a group of Arabs who went over to the Romans, and al-Qurtubi gives that view from Ibn 'Abbas and Qatada. Ibn Kathir sets the two reports from Ibn 'Abbas side by side and holds to the first, the disbelievers of Makkah, as the view well known from him.",
+            "bn": "সব বর্ণনা এক কথা বলে না। সেই আবুত তুফাইল থেকেই আরেক সূত্রে তাবারী ও ইবন কাসীর দুজনেই আলী (রাঃ)-এর এই জবাব আনেন: কুরাইশের মুনাফিকরা। আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে এসেছে আরেক কথা। সেখানে বলা হয়েছে একদল আরবের কথা, যারা রোমকদের দলে চলে গিয়েছিল। কুরতুবী এ মত আনেন ইবন আব্বাস ও কাতাদার নামে। ইবন কাসীর ইবন আব্বাসের দুটি বর্ণনা পাশাপাশি রাখেন, আর প্রথমটিই ধরে থাকেন, অর্থাৎ মক্কার কাফিররা। তাঁর কাছে ইবন আব্বাস থেকে এটিই সুপরিচিত।"
+          },
+          {
+            "en": "Then the sense widens. Al-Qurtubi reports from al-Hasan that the verse is general and takes in all the idolaters. Ibn Kathir, having preferred the report about Makkah, says the meaning still covers all who disbelieve, and gives his reason: Allah sent Muhammad ﷺ as a mercy to the worlds and a favour to mankind. Whoever accepts that favour and gives thanks for it enters the Garden, and whoever rejects it and is ungrateful for it enters the Fire. The first hearers lived in a single city; the favour was never meant for that city alone.",
+            "bn": "এরপর অর্থ আরও ছড়ায়। কুরতুবী হাসান থেকে বর্ণনা করেন, আয়াতটি ব্যাপক, সব মুশরিক এর মধ্যে পড়ে। ইবন কাসীর মক্কার বর্ণনাটিকে এগিয়ে রেখেও বলেন, অর্থ সব কাফিরকেই ঘিরে নেয়। কারণটাও বলেন: আল্লাহ মুহাম্মাদ ﷺ-কে পাঠিয়েছেন জগৎসমূহের জন্য রহমত আর মানুষের জন্য নিয়ামত করে। যে সেই নিয়ামত গ্রহণ করে তার শুকরিয়া আদায় করে, সে জান্নাতে যাবে। যে তা ফিরিয়ে দেয় আর তার না-শুকরি করে, সে যাবে জাহান্নামে। প্রথম শ্রোতারা ছিল এক শহরের মানুষ, কিন্তু অনুগ্রহটা কখনোই শুধু সেই শহরের জন্য ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Did Not Fall Alone",
+          "bn": "তারা একা ডোবেনি"
+        },
+        "p": [
+          {
+            "en": "Wa-ahallu qawmahum: and they settled their people. At-Tabari and al-Qurtubi both explain the verb as anzalu, they brought them down to lodge. One group acts and another is moved. Al-Qurtubi quotes Ibn 'Abbas (RA) that the first are the leaders of the idolaters on the day of Badr, and at-Tabari has the same from Qatada and Abu Malik. The second, their people, are those of them who obeyed, in ad-Dahhak's words; al-Baghawi says those who followed them in their disbelief.",
+            "bn": "ওয়া আহাল্লূ কাওমাহুম: আর তারা নিজেদের লোকদের নিয়ে তুলল। তাবারী ও কুরতুবী দুজনেই ক্রিয়াটির অর্থ করেন আনযালূ, তারা ওদের নামিয়ে এনে সেখানে থাকতে দিল। এক দল কাজটা করে, আরেক দলকে নিয়ে যাওয়া হয়। কুরতুবী ইবন আব্বাস (রাঃ)-এর কথা আনেন যে প্রথম দলটি বদরের দিনের মুশরিক নেতারা। কাতাদা ও আবু মালিক থেকে তাবারীও একই কথা আনেন। দ্বিতীয় দল, অর্থাৎ তাদের লোকেরা, দাহহাকের কথায় যারা তাদের মেনে চলেছিল। বাগাভী বলেন, যারা কুফরে তাদের পিছু নিয়েছিল।"
+          },
+          {
+            "en": "As-Sa'di dwells on this half of the verse. Having refused the favour themselves, they barred others from it, until they brought their people to ruin by being the cause of their straying. They became a disaster for their own people, he writes, from the very side where benefit was expected of them. His example is Badr: they made marching out look attractive, to fight Allah and His Messenger, and what happened there happened, and many of their own chiefs were killed in that battle.",
+            "bn": "আয়াতের এই অর্ধেকে সা'দী একটু থামেন। তারা নিজেরা অনুগ্রহ ফিরিয়ে দিয়ে অন্যদেরও আটকেছে। তাদের কারণেই লোকেরা পথ হারিয়েছে, আর এভাবেই তারা নিজেদের লোকদের ধ্বংসে পৌঁছে দিয়েছে। তিনি লেখেন, যেদিক থেকে উপকারের আশা ছিল, ঠিক সেদিক থেকেই তারা নিজেদের কাওমের জন্য বিপদ হয়ে দাঁড়াল। তাঁর উদাহরণ বদর। আল্লাহ ও তাঁর রাসূলের বিরুদ্ধে লড়তে বেরোনোকে তারা লোকদের চোখে সুন্দর করে তুলেছিল। তারপর যা ঘটার ঘটল, আর তাদের নিজেদের বহু সরদার সেই যুদ্ধে মারা পড়ল।"
+          },
+          {
+            "en": "Does this clear the followers? The verse speaks of what the leaders did and does not say that their people had no part in it. A few verses earlier the surah let the followers speak for themselves: in 14:21 they plead that they only followed, and it wins them nothing, and in 14:22 Satan tells those who answered him to blame themselves. So the surah holds both ends. Whoever leads is charged with where he led, and whoever follows is still asked why he went.",
+            "bn": "তাহলে কি অনুসারীরা দায়মুক্ত? আয়াতটি নেতাদের কাজের কথা বলে, কিন্তু এ কথা বলে না যে তাদের লোকদের কোনো ভূমিকাই ছিল না। কয়েক আয়াত আগে সূরাটি অনুসারীদের নিজেদের মুখেই কথা বলতে দিয়েছে। ১৪:২১ আয়াতে তাদের অজুহাত, আমরা তো কেবল অনুসরণ করেছি, আর তাতে কোনো লাভ হয় না। ১৪:২২ আয়াতে শয়তান তার ডাকে সাড়া দেওয়া লোকদের বলে নিজেদেরই দোষ দিতে। সূরাটি তাই দুই দিকই ধরে রাখে। যে পথ দেখায়, কোথায় নিয়ে গেল সে দায় তার। যে পিছু নেয়, কেন গেল সে প্রশ্ন তাকেও করা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A House Named Bawar",
+          "bn": "যে ঘরের নাম বাওয়ার"
+        },
+        "p": [
+          {
+            "en": "Dar al-bawar: the home of ruin. Ibn 'Abbas (RA), in at-Tabari, explains bawar as halak, perishing. At-Tabari gives the verb: a thing is said to have gone bur when it perishes and comes to nothing. Ibn Kathir passes on al-Bukhari's note tying it to qawman bura, a ruined people, a phrase found in 25:18 and 48:12. The pictures behind the root, goods no one buys and land left unsown, are told in the reflection on 25:17 and 25:18. Here the word is joined to dar, a house, a place where people live.",
+            "bn": "দারুল বাওয়ার: ধ্বংসের ঘর। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বাওয়ারের অর্থ করেন হালাক, ধ্বংস হয়ে যাওয়া। তাবারী ক্রিয়াটিও বুঝিয়ে দেন: কোনো জিনিস ধ্বংস হয়ে নিষ্ফল হয়ে গেলে তার বেলায় এ শব্দ বলা হয়। ইবন কাসীর বুখারীর একটি কথা আনেন, যেখানে শব্দটিকে মেলানো হয়েছে কাওমান বূরা, ধ্বংসপ্রাপ্ত জাতি, এই কথাটির সঙ্গে। তা আছে ২৫:১৮ ও ৪৮:১২ আয়াতে। শব্দটির পেছনের ছবি, ক্রেতাহীন পণ্য আর অনাবাদি জমি, পাওয়া যাবে ২৫:১৭ ও ২৫:১৮ আয়াতের আলোচনায়। এখানে শব্দটি জুড়েছে দার-এর সঙ্গে। দার মানে ঘর, মানুষ যেখানে বাস করে।"
+          },
+          {
+            "en": "Which house is it? Ibn Zayd says the Fire, and argues from the text: Allah has made it clear and told you, by saying next, Hell, in which they will burn. At-Tabari likewise reads 14:29 as the explanation of the phrase, and Qatada calls it their home in the Hereafter. As-Sa'di agrees. But al-Qurtubi records another view from 'Ali (RA) and Mujahid: it is the day of Badr. Al-Baghawi, bringing the report of 'Amr through al-Bukhari, also has it as the day of Badr.",
+            "bn": "কোন ঘর সেটি? ইবন যায়দ বলেন জাহান্নামের আগুন। তাঁর যুক্তি আয়াত থেকেই: আল্লাহ নিজেই তা স্পষ্ট করে জানিয়ে দিয়েছেন, কারণ পরেই বলেছেন, জাহান্নাম, যাতে তারা দগ্ধ হবে। তাবারীও ১৪:২৯ আয়াতকে এ কথার ব্যাখ্যা হিসেবে পড়েন। কাতাদা বলেন, এটি আখিরাতে তাদের ঘর। সা'দীও একমত। তবে কুরতুবী আলী (রাঃ) ও মুজাহিদ থেকে আরেকটি মত আনেন: এটি বদরের দিন। বুখারীর সূত্রে আমরের বর্ণনাটি আনতে গিয়ে বাগাভীর পাঠেও আছে বদরের দিন।"
+          },
+          {
+            "en": "In Sahih al-Bukhari itself (3977) the wording has both: the Fire, on the day of Badr. The Muyassar joins them into a single road: the leaders caused their followers to be brought out to Badr, they were killed, and their end became the home of ruin, which is Hell. On that telling the battlefield is where the journey turned and the Fire is where it stopped. The next verse closes on al-qarar, the place of settling, the very thing the uprooted tree of 14:26 was said to lack.",
+            "bn": "খোদ সহীহ বুখারীর পাঠে (৩৯৭৭) দুটোই আছে: আগুন, বদরের দিন। মুয়াসসার দুটোকে এক পথের দুই মাথা হিসেবে মেলায়। নেতাদের কারণে অনুসারীদের বদরে নিয়ে যাওয়া হলো, সেখানে তারা নিহত হলো, আর তাদের শেষ ঠিকানা হলো ধ্বংসের ঘর, অর্থাৎ জাহান্নাম। এই বর্ণনায় যুদ্ধের ময়দান সেই জায়গা যেখানে পথ মোড় নেয়, আর আগুন সেই জায়গা যেখানে পথ থামে। পরের আয়াত শেষ হয় আল-কারার শব্দে, অর্থাৎ থিতু হওয়ার জায়গা। ১৪:২৬ আয়াতের উপড়ে ফেলা গাছের ঠিক এটাই ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What We Do With the Gift",
+          "bn": "নিয়ামত হাতে নিয়ে আমরা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people who were given the favour of Allah, put disbelief in its place and took others down with them. It licenses nothing against any living person, tribe, city or community, and it is not a label to fix on a leader we dislike. The commentaries read here attach no saying of the Prophet ﷺ to it; what they carry are the explanations of Companions and later scholars. Who stands under these words today is known to Allah, not to us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: কিছু লোক আল্লাহর অনুগ্রহ পেয়েছিল, তার জায়গায় কুফর বসিয়েছিল, আর অন্যদেরও সঙ্গে নিয়ে ডুবেছিল। কোনো জীবিত ব্যক্তি, গোত্র, শহর বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। অপছন্দের কোনো নেতার গায়ে সেঁটে দেওয়ার তকমাও এটি নয়। এখানে পড়া তাফসীরগুলো আয়াতটির সঙ্গে নবী ﷺ-এর কোনো বাণী যুক্ত করেনি। সেখানে আছে সাহাবী ও পরের আলেমদের ব্যাখ্যা। আজ কে এ কথার আওতায় পড়ে, তা আল্লাহ জানেন, আমরা জানি না।"
+          },
+          {
+            "en": "What it leaves with a reader is a question about exchange. If Muhammad ﷺ is the favour, then his teaching is still in our hands, and Ibn Kathir names the two things owed to it: to accept it and to give thanks for it. Neglect is quieter than denial and is not the same thing, yet it too leaves a gift unused. Ma'arif al-Qur'an ends its comment by saying that to reject the oneness of Allah is to turn what was a blessing into a punishment.",
+            "bn": "পাঠকের জন্য আয়াতটি রেখে যায় বদলের এক প্রশ্ন। মুহাম্মাদ ﷺ-ই যদি সেই অনুগ্রহ হন, তবে তাঁর শিক্ষা তো আজও আমাদের হাতে। ইবন কাসীর এর দুটি পাওনার কথা বলেন: তা গ্রহণ করা, আর তার শুকরিয়া আদায় করা। অবহেলা অস্বীকারের মতো সরব নয়, দুটো এক জিনিসও নয়। তবু অবহেলাতেও নিয়ামত পড়ে থাকে, কাজে লাগে না। মাআরিফুল কুরআন আলোচনা শেষ করে এ কথা বলে: তাওহীদ প্রত্যাখ্যান করা মানে যা ছিল নিয়ামত, তাকে শাস্তিতে বদলে ফেলা।"
+          },
+          {
+            "en": "The second question is about the people behind us. As-Sa'di's phrase, from the very side where benefit was expected, could be said of a parent, a teacher, an elder brother or a friend whose word is trusted. Nobody in those places has to intend harm in order to do it; it is enough to make a wrong road look fair. The same trust can carry people the other way, when the one they watch is seen to receive Allah's guidance gladly and to thank Him for it aloud.",
+            "bn": "দ্বিতীয় প্রশ্নটা আমাদের পেছনের মানুষদের নিয়ে। যেদিক থেকে উপকারের আশা ছিল, ঠিক সেদিক থেকেই: সা'দীর এ কথা খাটতে পারে মা-বাবা, শিক্ষক, বড় ভাই কিংবা এমন বন্ধুর বেলায়, যার কথায় মানুষ ভরসা করে। ক্ষতি করতে হলে ক্ষতির ইচ্ছা থাকা লাগে না। ভুল পথটাকে সুন্দর করে দেখালেই যথেষ্ট। সেই একই ভরসা মানুষকে উল্টো দিকেও নিয়ে যেতে পারে। তারা যাকে দেখে শেখে, তাকে যদি দেখে খুশি মনে আল্লাহর হিদায়াত নিতে, আর মুখ ফুটে তাঁর শুকরিয়া আদায় করতে।"
+          }
+        ]
+      }
+    ]
+  },
   "14:30": {
     "sections": [
       {
