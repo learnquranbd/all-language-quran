@@ -71003,6 +71003,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give the warning with kindness and leave the outcome to Allah, and never say of any living person that they will never believe, because only He knows how a life ends.",
     "lessonBn": "দরদ দিয়ে সতর্ক করুন, ফলটা আল্লাহর হাতে ছেড়ে দিন। আর জীবিত কারও ব্যাপারে কখনো বলবেন না যে সে কোনোদিন ঈমান আনবে না; কার জীবন কীভাবে শেষ হবে, তা শুধু তিনিই জানেন।"
+  },
+  "85:9": {
+    "reflectionEn": "Someone was hurt behind a closed door. There is no photograph, only their own word, and perhaps nobody believes it. This verse says two things to that room. The heavens and the earth belong to Allah, so the one who did the harm is owned as surely as the one who suffered it. Allah is Witness over everything, so it was known as it happened. The verse does not say when it will be settled, and it hands no one the job of taking revenge. It turns to me too. What do I do when I am sure nobody is looking? Do I treat the weaker person in the room as though our Owner were present? Nothing I hide is hidden from Him, and nothing I endured is lost.",
+    "reflectionBn": "বন্ধ দরজার ওপাশে কেউ কষ্ট পেয়েছে। কোনো ছবি নেই, পাশে দাঁড়ানো কেউ নেই। আছে শুধু তার নিজের মুখের কথা, আর সেটাও হয়তো কেউ বিশ্বাস করছে না। সেই ঘরের জন্য এ আয়াতের কথা দুটি। আসমান ও যমীন আল্লাহর। তাই যে কষ্ট পেয়েছে সে যেমন তাঁর, যে কষ্ট দিয়েছে সেও তেমনি তাঁরই মালিকানায়। আর আল্লাহ সব কিছুর সাক্ষী, কাজেই ঘটার মুহূর্তেই তিনি জেনেছেন। ফয়সালা কবে হবে, আয়াত তা বলে না। প্রতিশোধ নেওয়ার ভারও কারও হাতে তুলে দেয় না। আয়াত আমার দিকেও ফেরে। কেউ দেখছে না জেনে আমি কী করি? ঘরের দুর্বল মানুষটির সঙ্গে কি এমন আচরণ করি, যেন আমাদের মালিক সামনেই আছেন? আমার লুকানো কিছুই তাঁর কাছে লুকানো নয়, আর আমার সয়ে যাওয়া কোনো কষ্টও হারিয়ে যায়নি।",
+    "pointsEn": [
+      "What have I suffered that no one else saw, and does it ease me to know that Allah was Witness to it?",
+      "Is there something I do only because I am sure nobody will find out?",
+      "Over whom do I have power at home or at work, and do I remember that we both belong to the same Owner?",
+      "When someone tells me of a wrong that has no other witness, do I listen with care or brush it aside?",
+      "Can I leave the final repayment to Allah without calling the harm small?"
+    ],
+    "pointsBn": [
+      "আমার এমন কোন কষ্ট আছে যা আর কেউ দেখেনি? আল্লাহ তার সাক্ষী ছিলেন, এ কথা জেনে কি মন কিছুটা হালকা হয়?",
+      "কেউ জানতে পারবে না, শুধু এই ভরসায় আমি কি কোনো কাজ করে যাচ্ছি?",
+      "ঘরে বা কাজের জায়গায় কার উপর আমার ক্ষমতা চলে? আমার কি মনে থাকে, আমরা দুজন একই মালিকের?",
+      "কেউ যখন এমন জুলুমের কথা বলে যার আর কোনো সাক্ষী নেই, আমি কি মন দিয়ে শুনি, নাকি উড়িয়ে দিই?",
+      "কষ্টটাকে ছোট না করেও শেষ প্রতিফলের ভার কি আমি আল্লাহর উপর ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "Everything belongs to Allah and He is Witness to all of it: take comfort when no one saw your hurt, and take care when no one sees what you do.",
+    "lessonBn": "সব কিছু আল্লাহর, আর সব কিছুর সাক্ষী তিনি। আপনার কষ্ট কেউ না দেখলে এতে সান্ত্বনা নিন, আর আপনার কাজ কেউ না দেখলে সাবধান হোন।"
   }
 };
 

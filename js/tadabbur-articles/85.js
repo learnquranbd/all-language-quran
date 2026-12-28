@@ -611,6 +611,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "85:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Picking Up in Mid-Sentence",
+          "bn": "আগের আয়াত থেকে চলে আসা বাক্য"
+        },
+        "p": [
+          {
+            "en": "Alladhi lahu mulku as-samawati wa-l-ard, wa-llahu 'ala kulli shay'in shahid: to whom belongs the dominion of the heavens and the earth, and Allah is Witness over everything. The verse has ten Arabic words, five in each half. The first of them, alladhi, the One who, cannot stand alone. It leans back on 85:8, where the only thing held against the believers was their faith in Allah, the Mighty, the Praiseworthy. This verse goes on to say more about the One they believed in.",
+            "bn": "আল্লাযী লাহু মুলকুস সামাওয়াতি ওয়াল আরদ, ওয়াল্লাহু আলা কুল্লি শাইইন শাহীদ: আসমান ও যমীনের রাজত্ব যাঁর, আর আল্লাহ সব কিছুর সাক্ষী। আয়াতে দশটি আরবি শব্দ, দুই ভাগে পাঁচটি করে। প্রথম শব্দ আল্লাযী, মানে 'যিনি'। শব্দটা একা দাঁড়াতে পারে না, ভর দেয় ৮৫:৮ আয়াতের উপর। সেখানে মুমিনদের বিরুদ্ধে আপত্তি ছিল একটাই: তাঁরা ঈমান এনেছিলেন মহাপরাক্রান্ত, প্রশংসিত আল্লাহর উপর। যাঁর উপর সেই ঈমান, এ আয়াত তাঁর পরিচয় আরও খুলে বলে।"
+          },
+          {
+            "en": "What happened to the believers of the trench is told in the reflection on 85:4, and the charge against them, with the two names that end it, is read under 85:8. Neither is repeated here. This verse adds two statements of its own. The first says whose the whole creation is; the second says what escapes Him in it, which is nothing. For someone who has been wronged where no one was looking, both statements matter.",
+            "bn": "গর্তের পাশের মুমিনদের কথা ৮৫:৪ আয়াতের আলোচনায় আছে। তাঁদের বিরুদ্ধে অভিযোগ আর সেই আয়াতের শেষের দুটি নামের ব্যাখ্যা আছে ৮৫:৮ আয়াতের আলোচনায়। এখানে তার কোনোটিই আবার বলা হচ্ছে না। এ আয়াতের নিজের কথা দুটি। প্রথমটি বলে, গোটা সৃষ্টি কার। দ্বিতীয়টি বলে, সেই সৃষ্টির কতটুকু তাঁর অগোচরে থাকে: কিছুই না। যার উপর জুলুম হয়েছে এমন জায়গায় যেখানে কেউ দেখছিল না, তার কাছে দুটি কথাই দামি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owned Alike, High and Low",
+          "bn": "রাজা-প্রজা সবাই মালিকানাধীন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains mulk as sultan, authority: His is the authority over the seven heavens and the earths and whatever is in them. Al-Qurtubi guards the same words from the other side: He has no partner and no equal. Ibn Kathir calls the clause part of the completeness of the description begun in 85:8, that He is the Owner of all the heavens and the earth, of what is in them and of what is between them. How the commentators define the word mulk itself is set out in the reflection on 57:2.",
+            "bn": "তাবারী মুলক শব্দের ব্যাখ্যা দেন সুলতান, অর্থাৎ কর্তৃত্ব দিয়ে: সাতটি আসমান, সব যমীন আর এগুলোর ভেতরে যা আছে, সবার উপর কর্তৃত্ব তাঁর। কুরতুবী একই কথার অন্য দিকটা ধরেন: তাঁর কোনো শরিক নেই, কোনো সমকক্ষও নেই। ইবন কাসীরের মতে, ৮৫:৮ আয়াতে যে বর্ণনা শুরু হয়েছিল, এ অংশ তারই পূর্ণতা: সব আসমান, যমীন, এগুলোর ভেতরে আর মাঝখানে যা আছে, সব কিছুর মালিক তিনি। মুলক শব্দটির সংজ্ঞা তাফসীরকারেরা কীভাবে দেন, তা আছে ৫৭:২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di brings the ownership down to people. The heavens and the earth are His as creation and as servants, and He deals with them as an owner deals with what he owns. Then he puts a question about the persecutors: did they not know that all of them are owned by Allah, and that no one has authority over another without the Owner's leave? The point strips the powerful of any standing of their own. It does not excuse them, because he goes straight on to say that Allah will repay them for what they did.",
+            "bn": "সা'দী এই মালিকানাকে মানুষের জীবনে নামিয়ে আনেন। আসমান ও যমীন আল্লাহর, সৃষ্টি হিসেবেও, বান্দা হিসেবেও। মালিক নিজের জিনিস যেভাবে চালায়, তিনি তাদের সেভাবেই চালান। তারপর নির্যাতনকারীদের নিয়ে তাঁর প্রশ্ন: তারা কি জানত না যে তারা সবাই আল্লাহর মালিকানায়, আর মালিকের অনুমতি ছাড়া কারও উপর কারও কোনো কর্তৃত্ব নেই? ক্ষমতাবানের নিজের বলে কিছু থাকে না এ কথায়। তবে তাদের দায়ও এতে মাফ হয় না। কারণ তিনি সঙ্গে সঙ্গেই বলেন, আল্লাহ তাদের কাজের প্রতিফল দেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Dominion Is Named Third",
+          "bn": "রাজত্বের কথা কেন তৃতীয়তে"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi reads 85:8 and 85:9 as one list of the attributes for which God deserves to be believed in and worshipped, and he looks at their order. Al-'Aziz, the Able who is not overcome, points to complete power. Al-Hamid, the Praiseworthy, points to complete knowledge, because one who does not know how things will end cannot do deeds that are truly praiseworthy. The third, to whom belongs the dominion, points to complete sovereignty: He owns the heavens and the earth and maintains them, and had He willed He could have brought both to an end.",
+            "bn": "রাযী ৮৫:৮ ও ৮৫:৯ আয়াতকে একটাই তালিকা হিসেবে পড়েন। এগুলো সেই সব গুণ, যার কারণে ঈমান আর ইবাদত আল্লাহর প্রাপ্য। এরপর তিনি নজর দেন গুণগুলোর ক্রমে। আল-আযীয এমন ক্ষমতাবান, যাঁকে কেউ হারাতে পারে না। এতে পূর্ণ ক্ষমতার ইশারা। আল-হামীদ, প্রশংসিত। এতে পূর্ণ জ্ঞানের ইশারা, কারণ কাজের পরিণাম যার জানা নেই, সত্যিকার প্রশংসার কাজ সে করতে পারে না। তৃতীয়টি, আসমান ও যমীনের রাজত্ব যাঁর। এতে পূর্ণ রাজত্বের ইশারা: তিনি এ দুটির মালিক ও রক্ষক, চাইলে দুটিকেই শেষ করে দিতে পারতেন।"
+          },
+          {
+            "en": "Dominion comes last, he says, because complete sovereignty is reached only where power and knowledge are already complete. Human rule shows the gap. A ruler may have the strength to act and not know what was done in his name, or may know it and be unable to stop it. From the full list ar-Razi draws his conclusion as a question: if He who is described like this deserves faith, and no other deserves it at all, how could those people have judged such faith to be a sin?",
+            "bn": "রাজত্বের কথা শেষে এসেছে কেন? রাযীর উত্তর: ক্ষমতা আর জ্ঞান আগে পূর্ণ না হলে রাজত্ব পূর্ণ হয় না। মানুষের শাসনে এই ফাঁকটা চোখে পড়ে। কোনো শাসকের হয়তো শক্তি আছে, কিন্তু তাঁর নামে কী করা হলো তা তিনি জানেন না। কেউ আবার জানেন, অথচ ঠেকাতে পারেন না। পুরো তালিকা থেকে রাযী সিদ্ধান্ত টানেন প্রশ্নের ভঙ্গিতে: এমন গুণ যাঁর, ঈমান তো তাঁরই প্রাপ্য, অন্য কারও একেবারেই নয়। তাহলে ওই লোকেরা এমন ঈমানকে গুনাহ বলে রায় দিল কীভাবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grounds for the Faith They Held",
+          "bn": "সেই ঈমানের পেছনের যুক্তি"
+        },
+        "p": [
+          {
+            "en": "Other commentators also hear the clause as a reason for faith. Az-Zamakhshari says the attributes are mentioned because by them He deserves to be believed in and worshipped: since the dominion is His, everyone in the heavens and the earth owes Him worship and humility. What the persecutors resented was therefore the truth, and only someone sunk in error resents it. Al-Khazin needs a single line: to whom belongs the dominion, so it is He who deserves worship. Abu as-Su'ud adds that the clause reinforces the two names before it and points to what the believers' faith rested on.",
+            "bn": "অন্য তাফসীরকারেরাও এ অংশে ঈমানের কারণ খুঁজে পান। যামাখশারী বলেন, গুণগুলোর উল্লেখ এ জন্য যে এগুলোর কারণেই ঈমান ও ইবাদত তাঁর প্রাপ্য। রাজত্ব যখন তাঁর, তখন আসমান ও যমীনের প্রত্যেকের কাছে তাঁর হক হলো ইবাদত আর বিনয়। কাজেই নির্যাতনকারীরা যা নিয়ে আপত্তি তুলেছিল, সেটাই ছিল সত্য। ভ্রান্তিতে ডুবে থাকা মানুষ ছাড়া কেউ তাতে আপত্তি করে না। খাযিন এক লাইনেই সেরে দেন: রাজত্ব যাঁর, ইবাদতের হকদার তিনিই। আবুস সউদ যোগ করেন, এ অংশ আগের দুটি নামকে আরও জোরালো করে, আর মুমিনদের ঈমান কিসের উপর দাঁড়িয়ে ছিল সেদিকে ইশারা করে।"
+          },
+          {
+            "en": "Ibn 'Ashur says the three descriptions are attached to Allah's name to settle further that the believers' faith was something to praise, a point the reflection on 85:8 gives from as-Sa'di. His own reasons follow. They believed in a Lord whose attributes call for worship: He helps those who are His and rewards them, and He owns them. Whatever is beside Him is weak, can neither harm nor benefit, and owns nothing of them. Heard this way, he says, the verse makes the persecutors' resentment look stranger still.",
+            "bn": "ইবন আশূর বলেন, আল্লাহর নামের সঙ্গে তিনটি বর্ণনা জুড়ে দেওয়ায় একটা কথা আরও পাকা হয়: মুমিনদের ঈমান প্রশংসা পাওয়ার মতো বিষয়। সা'দীর এই একই কথা আছে ৮৫:৮ আয়াতের আলোচনায়। এরপর ইবন আশূরের নিজের যুক্তি। তাঁরা এমন রবের উপর ঈমান এনেছিলেন, যাঁর গুণই ইবাদতের দাবি রাখে। তিনি আপন বান্দাদের সাহায্য করেন, পুরস্কার দেন, আর তিনিই তাঁদের মালিক। তিনি ছাড়া আর যা কিছু, সব দুর্বল। তারা ক্ষতিও করতে পারে না, উপকারও না, মুমিনদের কোনো কিছুর মালিকও নয়। তাঁর মতে, এভাবে শুনলে নির্যাতনকারীদের আপত্তিটা আরও অবাক করা ঠেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing, Hearing, Seeing, Testifying",
+          "bn": "জানা, শোনা, দেখা, সাক্ষ্য দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The verse ends on the Name shahid, and each commentator opens it a little differently. At-Tabari keeps the sense of a witness to deeds: Allah is witness to what the people of the trench did to the believers, to their other deeds, and to the deeds of all His creation. Al-Baghawi's brief note ties everything here to their deeds. Al-Qurtubi says it means knowing: He knows the works of His creation, and nothing hidden is hidden from Him. Ibn Kathir says nothing in all the heavens and the earth is absent from Him.",
+            "bn": "আয়াত শেষ হয় শাহীদ নামে, আর প্রত্যেক তাফসীরকার নামটি খোলেন একটু আলাদাভাবে। তাবারী ধরেন কাজের সাক্ষী অর্থটা: গর্তওয়ালারা মুমিনদের সঙ্গে যা করেছে আল্লাহ তার সাক্ষী, তাদের অন্য সব কাজের সাক্ষী, গোটা সৃষ্টির সব কাজেরও সাক্ষী। বাগাভীর ছোট্ট মন্তব্যে এখানকার 'সব কিছু' মানে তাদের কাজকর্ম। কুরতুবীর কাছে এর অর্থ যিনি জানেন: সৃষ্টির সব আমল তিনি জানেন, গোপন কিছুই তাঁর কাছে গোপন নয়। ইবন কাসীর বলেন, সব আসমান ও যমীনের কোনো কিছুই তাঁর আড়ালে থাকে না।"
+          },
+          {
+            "en": "As-Sa'di unfolds the Name in three words: 'ilman wa sam'an wa basaran, in knowledge, in hearing and in sight. So the glosses give a witness to deeds, a knower, a hearer and a seer. They add to one another, and none of these writers sets his word against another's. The same closing words, witness over everything, also end 58:6, and the reflection there gathers what is said of them in that place, including that He forgets nothing.",
+            "bn": "সা'দী নামটি মেলে ধরেন তিনটি শব্দে: ইলমান ওয়া সাম'আন ওয়া বাসারান, অর্থাৎ জ্ঞানে, শোনায় আর দেখায়। সব মিলিয়ে পাওয়া গেল কাজের সাক্ষী, যিনি জানেন, যিনি শোনেন, যিনি দেখেন। একটি অর্থ আরেকটির সঙ্গে যোগ হয়। এঁদের কেউ নিজের শব্দকে অন্যের শব্দের বিরুদ্ধে দাঁড় করান না। 'সব কিছুর সাক্ষী', এই একই কথায় শেষ হয় ৫৮:৬ আয়াতও। সেখানে তাফসীরকারেরা কী বলেছেন, তা সেই আয়াতের আলোচনায় আছে। তার মধ্যে এ কথাও আছে যে তিনি কিছুই ভোলেন না।"
+          },
+          {
+            "en": "The surah has already sworn by a witness and what is witnessed, in 85:3. Among many opinions on that oath, one says the witness is Allah Himself. At-Tabari, al-Baghawi, al-Qurtubi and Ibn Kathir all report it from Ibn 'Abbas. Al-Baghawi, al-Qurtubi and Ibn Kathir report it from Sa'id ibn Jubayr too, with the words of 4:79, Allah suffices as Witness; al-Qurtubi adds 6:19. It remains one view. Ibn Kathir also passes on that most hold the witness there to be Friday, and the witnessed the day of 'Arafah.",
+            "bn": "এই সূরা এর আগেই ৮৫:৩ আয়াতে সাক্ষী আর যার সাক্ষ্য দেওয়া হয় তার শপথ করেছে। সেই শপথ নিয়ে অনেক মত আছে। একটি মতে, সাক্ষী আল্লাহ নিজেই। তাবারী, বাগাভী, কুরতুবী ও ইবন কাসীর চারজনই মতটি ইবন আব্বাস (রাঃ) থেকে আনেন। বাগাভী, কুরতুবী ও ইবন কাসীর এটি সাঈদ ইবন জুবাইর থেকেও আনেন, সঙ্গে ৪:৭৯ আয়াতের কথা: সাক্ষী হিসেবে আল্লাহই যথেষ্ট। কুরতুবী যোগ করেন ৬:১৯। তবে এটি একটি মত মাত্র। ইবন কাসীরের তাফসীরে এ কথাও আছে যে অধিকাংশের মতে সেখানে সাক্ষী হলো জুমার দিন, আর যার সাক্ষ্য দেওয়া হয় তা আরাফার দিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Warning Alone, or Promise Too",
+          "bn": "শুধু হুঁশিয়ারি, নাকি প্রতিশ্রুতিও"
+        },
+        "p": [
+          {
+            "en": "What is the last clause doing here? Az-Zamakhshari answers in a few words: it is a threat to them, meaning that He knew what they did and will repay them for it. Abu Hayyan and an-Nasafi say the same. On this reading the clause faces one side only, the side of those who did the harm. At-Tabari uses neither word, threat or promise. He speaks of what the people of the trench did and of the deeds of all creation, and ends by saying that Allah will give them their recompense.",
+            "bn": "শেষ বাক্যটি এখানে কী কাজ করছে? যামাখশারীর উত্তর অল্প কথায়: এটি তাদের জন্য হুঁশিয়ারি। মানে, তারা যা করেছে তিনি তা জানেন, আর তার প্রতিফল তিনি দেবেন। আবু হাইয়ান ও নাসাফীও একই কথা বলেন। এভাবে পড়লে বাক্যটির মুখ এক দিকেই, যারা ক্ষতি করেছে তাদের দিকে। তাবারী হুঁশিয়ারি বা প্রতিশ্রুতি, কোনো শব্দই আনেন না। তিনি বলেন গর্তওয়ালাদের কাজের কথা, গোটা সৃষ্টির কাজের কথাও, আর শেষ করেন এই বলে যে আল্লাহ তাদের প্রতিফল দেবেন।"
+          },
+          {
+            "en": "Others hear two things at once. Ar-Razi calls it a great promise to those who obey and a severe threat to those who do wrong, and al-Khazin pairs promise and threat in the same way. Abu as-Su'ud gives the reasoning: His knowledge covers all things, the deeds of both parties among them, so it calls for each to be paid in full. Al-Alusi repeats that argument and adds a remark on wording. The clause closes the passage and should be able to stand by itself, so it uses the name Allah where a pronoun would have served.",
+            "bn": "অন্যরা একসঙ্গে দুটি কথা শোনেন। রাযীর ভাষায় এটি অনুগতদের জন্য বিরাট প্রতিশ্রুতি, আর অপরাধীদের জন্য কঠিন হুঁশিয়ারি। খাযিনও একইভাবে প্রতিশ্রুতি আর হুঁশিয়ারি পাশাপাশি রাখেন। যুক্তিটা দেন আবুস সউদ: আল্লাহর জ্ঞান সব কিছু ঘিরে আছে, দুই পক্ষের কাজও তার মধ্যে। তাই সেই জ্ঞানের দাবি, দুই পক্ষই পুরো পাওনা পাবে। আলূসী যুক্তিটি আবার আনেন, সঙ্গে শব্দ নিয়ে একটি কথা যোগ করেন। বাক্যটি প্রসঙ্গের সমাপ্তি, তার নিজের পায়ে দাঁড়ানো চাই। তাই সর্বনামের বদলে এখানে এসেছে আল্লাহর নাম।"
+          },
+          {
+            "en": "Ibn 'Ashur also takes it as a closing sentence with both sides in it, a threat for those who made the trench and a promise for those who were tormented for Allah's sake. He then carries it to the first Muslims: a threat for others like those persecutors, in Makkah and elsewhere, who set out to harm the believers, and a promise for the Muslims who were tormented, such as Bilal, 'Ammar, Suhayb and Sumayya. The two readings differ over how far the clause reaches. Neither doubts that everything was seen.",
+            "bn": "ইবন আশূরও একে সমাপ্তি বাক্য ধরেন, যার ভেতরে দুই দিকই আছে: গর্ত যারা বানিয়েছিল তাদের জন্য হুঁশিয়ারি, আর আল্লাহর পথে যাঁরা নির্যাতিত হয়েছিলেন তাঁদের জন্য প্রতিশ্রুতি। এরপর তিনি কথাটা নিয়ে যান প্রথম যুগের মুসলিমদের কাছে। মক্কায় ও অন্যখানে ওই নির্যাতনকারীদের মতো যারা মুমিনদের কষ্ট দিতে নেমেছিল, তাদের জন্য হুঁশিয়ারি। আর নির্যাতিত মুসলিমদের জন্য প্রতিশ্রুতি, যেমন বিলাল, আম্মার, সুহাইব ও সুমাইয়া। দুই পাঠের তফাত শুধু বাক্যটি কত দূর পৌঁছায় তা নিয়ে। সবই যে দেখা হয়েছে, তাতে কারও সন্দেহ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given Time, Never Overlooked",
+          "bn": "সময় দেওয়া মানে ভুলে যাওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "If He sees, why was it not stopped? Ar-Razi's comment on the two verses speaks to that. The name al-'Aziz, he says, points out that had Allah willed, He would have held those tyrants back. The name al-Hamid points out that what counts with Him in deeds is how they end. So though He gave time, He did not neglect. The believers' reward will reach them, and so will the punishment of those who hurt them. That, ar-Razi says, is why the passage then says Allah is Witness over everything.",
+            "bn": "তিনি যদি দেখেনই, তাহলে থামালেন না কেন? দুই আয়াত নিয়ে রাযীর কথায় এর জবাব মেলে। তাঁর মতে আল-আযীয নামে ইশারা আছে, আল্লাহ চাইলে ওই জালিমদের ঠেকিয়ে দিতেন। আর আল-হামীদ নামে ইশারা আছে, আল্লাহর কাছে কাজের বিচার হয় তার পরিণাম দিয়ে। তাই তিনি সময় দিয়েছেন ঠিকই, কিন্তু অবহেলা করেননি। মুমিনদের পুরস্কার তাঁদের কাছে পৌঁছাবে, আর যারা তাঁদের কষ্ট দিয়েছে তাদের শাস্তিও তাদের কাছে পৌঁছাবে। রাযী বলেন, এ কারণেই এরপর এসেছে: আল্লাহ সব কিছুর সাক্ষী।"
+          },
+          {
+            "en": "As-Sa'di puts his questions about the wrongdoers. Did they not fear that the Mighty, the Able would seize them? Or was it hidden from them that Allah encompasses their deeds and will repay them? His own answer is that the wrongdoer is in ignorance, blind to the straight path. Even so, the passage does not close the door on them. The next verse, 85:10, sets its punishment on those who then did not repent, and the reflection there takes up that condition.",
+            "bn": "সা'দীর প্রশ্ন জালিমদের নিয়ে। মহাপরাক্রান্ত, সর্বশক্তিমান তাদের পাকড়াও করবেন, এ ভয় কি তাদের হয়নি? নাকি তাদের জানা ছিল না যে আল্লাহ তাদের সব কাজ ঘিরে আছেন আর তার প্রতিফল দেবেন? উত্তরটা তিনি নিজেই দেন: জালিম অজ্ঞতায় ডুবে আছে, সোজা পথ তার চোখে পড়ে না। তবু তাদের জন্য দরজা এখানে বন্ধ হয় না। পরের আয়াত ৮৫:১০ শাস্তির কথা বলে তাদের জন্য, যারা এরপর তওবা করেনি। সেই শর্তের আলোচনা ওই আয়াতের লেখায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When No One Else Saw",
+          "bn": "যখন আর কেউ দেখেনি"
+        },
+        "p": [
+          {
+            "en": "Much harm is done where there is no one to see it, and the person harmed may carry a second hurt: no one can confirm what happened. This verse gives them a Witness who knew it as it happened, and to whom the doer also belongs. It does not call the hurt small, does not ask them to keep silent, and does not name the day it will be settled. It says only that nothing about it is lost.",
+            "bn": "অনেক জুলুম হয় এমন জায়গায়, যেখানে দেখার কেউ নেই। যার উপর হয়, সে তখন বয়ে বেড়ায় দ্বিতীয় আরেকটা কষ্ট: কী ঘটেছে, তা বলে দেওয়ার মতো কেউ নেই। এ আয়াত তাকে এমন এক সাক্ষীর কথা জানায়, যিনি ঘটার মুহূর্তেই সব জেনেছেন, আর যে জুলুম করেছে সেও যাঁর মালিকানায়। আয়াত তার কষ্টকে ছোট করে না, তাকে চুপ থাকতেও বলে না। কোন দিন ফয়সালা হবে, সে কথাও বলে না। শুধু জানিয়ে দেয়, এর কিছুই হারিয়ে যায়নি।"
+          },
+          {
+            "en": "The same words turn towards anyone doing wrong. A closed door, a deleted message or a frightened victim keeps nothing from Him. It is best to ask that of oneself first. None of the commentaries read here attaches a hadith to the words of this verse. A general one, not tied to it, fits the thought. Al-Bukhari (2291) records from Abu Hurayrah (RA) that a borrower, asked for witnesses, answered that Allah is enough as a witness, and later went to great trouble to return the money. The reflection on 2:282 tells the story.",
+            "bn": "একই কথার মুখ ঘোরে যে জুলুম করছে তার দিকেও। বন্ধ দরজা, মুছে ফেলা মেসেজ, ভয় পাওয়া মানুষের নীরবতা, এর কোনোটাই তাঁর কাছ থেকে কিছু আড়াল করতে পারে না। প্রশ্নটা আগে নিজেকে করাই ভালো। এখানে দেখা কোনো তাফসীর এ আয়াতের কথাগুলোর সঙ্গে হাদীস জোড়ে না। তবে একটি সাধারণ হাদীস এ ভাবনার সঙ্গে মেলে, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। বুখারী (২২৯১) আবু হুরায়রা (রাঃ) থেকে এনেছেন: এক ঋণগ্রহীতার কাছে সাক্ষী চাওয়া হলে তিনি বলেন, সাক্ষী হিসেবে আল্লাহই যথেষ্ট। পরে টাকা ফেরত দিতে তিনি অনেক কষ্ট করেন। ঘটনাটি আছে ২:২৮২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "One limit has to be stated. The commentators speak here of a group condemned in this passage, and the verse describes what its text describes. It licenses nothing against any living person or community. It hands no one the right to give their opponents the name of the people of the trench, or to take repayment into their own hands: wherever the comments above speak of repayment, the One who repays is Allah. What is left to the reader is their own conduct, and trust in the One who saw.",
+            "bn": "একটা সীমা স্পষ্ট করে বলা দরকার। তাফসীরকারেরা এখানে বলছেন এই অংশে নিন্দিত একটি দলের কথা, আর আয়াত তা-ই বর্ণনা করে যা তার ভাষায় আছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। নিজের প্রতিপক্ষকে গর্তওয়ালা নাম দেওয়ার অধিকার কাউকে দেয় না, প্রতিফল নিজের হাতে তুলে নেওয়ার অধিকারও না। উপরের ব্যাখ্যাগুলোতে যেখানেই প্রতিফলের কথা আছে, প্রতিফল দেন আল্লাহ। পাঠকের ভাগে থাকে নিজের আচরণ, আর যিনি দেখেছেন তাঁর উপর ভরসা।"
+          }
+        ]
+      }
+    ]
+  },
   "85:10": {
     "sections": [
       {
