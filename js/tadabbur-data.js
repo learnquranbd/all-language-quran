@@ -69443,6 +69443,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep your worship and your deepest thanks for Allah alone; whatever else the heart leans on as a god can neither help you nor harm you.",
     "lessonBn": "ইবাদত আর অন্তরের গভীরতম কৃতজ্ঞতা শুধু আল্লাহর জন্য রাখুন; মন আর যাকেই ইলাহ বানিয়ে ভর দিক, সে না পারে উপকার করতে, না পারে ক্ষতি করতে।"
+  },
+  "41:49": {
+    "reflectionEn": "He never gets tired of asking. More health, more money, a little more ease: he can go over that list every night and never yawn. Then trouble touches him, in the very place he had been asking about, and something in him gives way. Nothing good will ever reach me now, he decides, as if someone had shown him tomorrow. The asking was not his mistake. His hope was tied to the gift more than to the Giver, so it broke when the gift was held back. I look at my own list tonight. What is on it that sickness and loss could not touch? And when a hard day comes, will I still expect good from my Lord?",
+    "reflectionBn": "চাইতে তার কখনো ক্লান্তি আসে না। আরেকটু সুস্থতা, আরেকটু টাকা, আরেকটু আরাম। এ তালিকা সে প্রতি রাতে আওড়াতে পারে, হাই ওঠে না। তারপর একদিন বিপদ তাকে ছোঁয়, ঠিক সেই জায়গায়, যা নিয়ে সে এত চাইত। ভেতরে কী যেন ভেঙে পড়ে। সে ধরে নেয়, আমার আর ভালো কিছু হবে না, যেন আগামীকালটা কেউ তাকে দেখিয়ে দিয়েছে। চাওয়াটা তার ভুল ছিল না। তার আশা বাঁধা ছিল দাতার চেয়ে দানের সঙ্গে বেশি, তাই দান আটকে যেতেই আশাও ছিঁড়ে গেল। আজ রাতে আমি নিজের তালিকাটা দেখি। সেখানে এমন কী আছে, যা রোগ বা অভাব ছুঁতে পারে না? আর কঠিন দিন এলে আমি কি তখনও রবের কাছে ভালো কিছুর আশা রাখব?",
+    "pointsEn": [
+      "If I wrote down everything I asked Allah for this week, how much of it would still matter to me after I die?",
+      "Which wish have I repeated so often that getting it once would not be enough for me?",
+      "When something I prayed for went the other way, what did I tell myself about the future, and how did I know?",
+      "What do I grow tired of sooner: praising Allah, or asking Him for more?",
+      "Is there a request I stopped making because the answer seemed late, and could I make it again tonight?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আল্লাহর কাছে যা যা চেয়েছি তা লিখে ফেললে, মৃত্যুর পর তার কতটুকু আমার কাজে লাগবে?",
+      "কোন চাওয়াটা এত বার করেছি যে একবার পেলেও আমার মন ভরবে না?",
+      "যা চেয়েছিলাম তার উল্টোটা যখন হলো, ভবিষ্যৎ নিয়ে নিজেকে কী বলেছিলাম? আর তা জানলামই বা কী করে?",
+      "কোনটাতে আমি আগে ক্লান্ত হই: আল্লাহর প্রশংসায়, নাকি তাঁর কাছে আরও চাওয়ায়?",
+      "জবাব আসতে দেরি দেখে কোনো দু'আ কি আমি ছেড়ে দিয়েছি? আজ রাতে কি সেটা আবার করতে পারি?"
+    ],
+    "lessonEn": "Keep asking Allah for good, and ask for more than this world; when trouble comes, do not decide the future for Him, but stay hopeful and go on asking.",
+    "lessonBn": "আল্লাহর কাছে কল্যাণ চাইতে থাকুন, শুধু দুনিয়ার নয়, আখিরাতেরও। বিপদ এলে ভবিষ্যতের রায় নিজে দিয়ে বসবেন না, আশা রেখে চাইতেই থাকুন।"
   }
 };
 

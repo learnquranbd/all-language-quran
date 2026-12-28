@@ -4419,6 +4419,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "Back Among the Living",
+          "bn": "আবার চেনা জীবনে"
+        },
+        "p": [
+          {
+            "en": "The previous two verses end on the Last Day. In 41:47 people are asked where the partners they set up have gone; in 41:48 those they used to call on are lost to them, and they know that there is no escape. Then 41:49 is back in ordinary life: la yas'amu al-insanu min du'a'i al-khayr, wa in massahu ash-sharru fa-ya'usun qanut. Man does not tire of praying for good, and if evil touches him, he is despairing, without hope.",
+            "bn": "আগের দুটি আয়াত শেষ হয়েছে কিয়ামতের দিনের দৃশ্যে। ৪১:৪৭ আয়াতে প্রশ্ন আসে, বানানো শরীকেরা কোথায়? ৪১:৪৮ আয়াতে দেখা যায়, যাদের তারা ডাকত তারা হারিয়ে গেছে, আর তারা বুঝে গেছে পালানোর জায়গা নেই। এরপর ৪১:৪৯ আয়াত ফিরে আসে রোজকার জীবনে: লা ইয়াসআমুল ইনসানু মিন দু'আইল খাইর, ওয়া ইম মাসসাহুশ শাররু ফাইয়াউসুন কানূত। কল্যাণ চেয়ে দু'আ করতে মানুষ ক্লান্ত হয় না, আর মন্দ তাকে ছুঁলে সে হতাশ, আশাহারা।"
+          },
+          {
+            "en": "The verse has 11 Arabic words and two halves: what he does while he hopes for more, and what becomes of him when trouble arrives. The portrait continues in 41:50 and 41:51, each with its own reflection, and the reflection on 17:83 takes up how one man can both despair and pray at length. The commentaries read here attach no hadith to 41:49, and none of them tells of an occasion on which it came down.",
+            "bn": "আয়াতে আরবি শব্দ ১১টি, ভাগ দুটি। আরও পাওয়ার আশা যতক্ষণ আছে, ততক্ষণ সে কী করে; আর বিপদ এলে তার কী দশা হয়। ছবিটা এগিয়ে যায় ৪১:৫০ আর ৪১:৫১ আয়াতে, দুটিরই আলাদা আলোচনা আছে। একই মানুষ কীভাবে হতাশও হয়, আবার লম্বা দু'আও করে, সে কথা আছে ১৭:৮৩ আয়াতের আলোচনায়। এখানে পড়া তাফসীরগুলো ৪১:৪৯ আয়াতের সঙ্গে কোনো হাদীস আনেনি। আয়াতটি কোন ঘটনায় নাযিল হয়েছে, এমন কোনো বিবরণও সেগুলোতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Never Wearies Of",
+          "bn": "যে কাজে তার ক্লান্তি নেই"
+        },
+        "p": [
+          {
+            "en": "La yas'amu means he does not grow weary. Ibn Zayd, quoted by at-Tabari, gives the everyday synonym la yamallu, and the other commentators read here use the same word. As-Sa'di adds: always. The root s-'-m occurs in three verses of the Qur'an. In 2:282 people who deal in debts are told not to weary of writing them down. In 41:38 those who are near your Lord glorify Him by night and by day, and they do not weary. The third is this verse.",
+            "bn": "লা ইয়াসআমু মানে সে ক্লান্ত হয় না, বিরক্ত হয় না। তাবারী ইবন যায়েদের কথা এনেছেন, তিনি সহজ প্রতিশব্দ দিয়েছেন: লা ইয়ামাল্লু। এখানে পড়া অন্য তাফসীরকারেরাও এ শব্দ দিয়েই অর্থ করেছেন। সা'দী যোগ করেন: সবসময়। স-আ-ম ধাতুটি কুরআনে এসেছে তিনটি আয়াতে। ২:২৮২ আয়াতে ঋণের লেনদেনকারীদের বলা হয়েছে, ঋণ লিখে রাখতে যেন ক্লান্তি না আসে। ৪১:৩৮ আয়াতে আপনার রবের কাছে যারা আছে, তারা রাতদিন তাঁর তাসবীহ পড়ে, ক্লান্ত হয় না। তৃতীয়টি এই আয়াত।"
+          },
+          {
+            "en": "None of the commentaries read here sets 41:38 beside this verse, so what follows is a reader's observation. The verb is the same and so is the denial, but what never grows stale is different. There it is praising Allah; here it is asking Him for more. A person can learn something by noticing where his own stamina goes. Praise may feel long after a few minutes, while the list of things we want is never too long to repeat.",
+            "bn": "এখানে পড়া কোনো তাফসীর ৪১:৩৮ আয়াতকে এ আয়াতের পাশে রাখেনি, তাই পরের কথাটুকু একজন পাঠকের পর্যবেক্ষণ। ক্রিয়া এক, 'না'-ও এক, কিন্তু যে জিনিস পুরোনো হয় না তা আলাদা। ওখানে আল্লাহর প্রশংসা, এখানে তাঁর কাছে আরও চাওয়া। নিজের দম কোথায় ফুরায় আর কোথায় ফুরায় না, সেদিকে তাকালে মানুষ নিজেকে কিছুটা চিনতে পারে। কয়েক মিনিটের তাসবীহ হয়তো লম্বা লাগে, অথচ চাওয়ার তালিকা বারবার আওড়াতে আমাদের কষ্ট হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good, as He Counts It",
+          "bn": "তার হিসাবে কল্যাণ"
+        },
+        "p": [
+          {
+            "en": "Du'a' al-khayr is, word for word, the prayer of good. At-Tabari explains it as the man's praying for good and asking his Lord for it, and al-Baghawi says he keeps on asking his Lord for good. Ibn Kathir and al-Muyassar also say that it is his Lord he calls on. The man of this verse is not someone who never prays. He knows whom to ask, and he goes back again and again.",
+            "bn": "দু'আউল খাইর, শব্দে শব্দে ধরলে, কল্যাণের দু'আ। তাবারী বুঝিয়ে বলেন, এর মানে কল্যাণ চেয়ে তার দু'আ, রবের কাছে তার চাওয়া। বাগাভী বলেন, সে তার রবের কাছে কল্যাণ চাইতেই থাকে। ইবন কাসীর আর মুয়াসসারও বলেন, সে ডাকে তার রবকেই। এ আয়াতের মানুষটি এমন কেউ নয় যে কখনো দু'আ করে না। কার কাছে চাইতে হয় সে জানে, বারবার সেখানেই ফিরে যায়।"
+          },
+          {
+            "en": "What does he ask for? At-Tabari says that good in this place means wealth and bodily health. Ibn Kathir names the same pair and adds, and other than that. Al-Baghawi has wealth, riches and health. Al-Qurtubi's list adds power and standing. As-Sa'di has riches, wealth, children and other worldly aims; al-Muyassar says simply worldly good. Everything they name belongs to this life. None of them names guidance or forgiveness among the things the man keeps asking for.",
+            "bn": "সে চায় কী? তাবারী বলেন, এ জায়গায় কল্যাণ মানে সম্পদ আর শরীরের সুস্থতা। ইবন কাসীর এ জোড়াটিই বলেন, সঙ্গে জুড়ে দেন 'এবং আরও কিছু'। বাগাভী বলেন সম্পদ, সচ্ছলতা আর সুস্থতা। কুরতুবীর তালিকায় বাড়তি আছে ক্ষমতা আর মর্যাদা। সা'দী বলেন সচ্ছলতা, সম্পদ, সন্তান আর দুনিয়ার অন্যান্য চাওয়া। মুয়াসসার সোজা বলেন, দুনিয়াবি কল্যাণ। যা কিছুর নাম এসেছে সবই এ জীবনের। মানুষটি যা চেয়েই চলে, তার মধ্যে হিদায়াত বা মাগফিরাতের নাম এখানে কোনো তাফসীরকার নেননি।"
+          },
+          {
+            "en": "As-Sa'di follows the wish to where it leads. The man keeps working for these things and is not content with a little of them or with a lot; whatever he gains of this world, he is still seeking more. That does not make it wrong to ask Allah for health or a living. The prayer in 2:201 asks for good in this world and good in the Hereafter together. That comparison is this article's own.",
+            "bn": "এই চাওয়া কোথায় গিয়ে ঠেকে, সা'দী তা দেখান। এসবের জন্য সে খেটেই চলে, অল্পেও তার মন ভরে না, অনেকেও না। দুনিয়ার যা-ই হাতে আসুক, সে আরও খোঁজে। তাই বলে আল্লাহর কাছে সুস্থতা বা রুজি চাওয়া দোষের নয়। ২:২০১ আয়াতের দু'আয় দুনিয়ার কল্যাণ আর আখিরাতের কল্যাণ একসঙ্গেই চাওয়া হয়েছে। এ তুলনাটা এ লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Habit Is This?",
+          "bn": "এ অভ্যাস কার?"
+        },
+        "p": [
+          {
+            "en": "Who is al-insan, man? At-Tabari reads it as the one who disbelieves in Allah and cites as-Suddi, with his chain, for the same view. Al-Baghawi agrees: where the verse has man, he writes the disbeliever. Al-Qurtubi reports as-Suddi's view first. He then passes on the names of a few individuals, with no chain and only the words it is said. The names add nothing to the meaning of the verse, so they are left out here, and nothing is built on them.",
+            "bn": "আল-ইনসান, মানুষ, বলতে কে? তাবারীর পাঠে সে আল্লাহকে অস্বীকারকারী, কাফির। একই মত তিনি নিজের সনদে সুদ্দী থেকেও আনেন। বাগাভীও একমত: আয়াতে যেখানে 'মানুষ', সেখানে তিনি লেখেন 'কাফির'। কুরতুবী প্রথমে সুদ্দীর মতটি জানান। তারপর কোনো সনদ ছাড়া, শুধু 'বলা হয়েছে' কথাটি দিয়ে, কয়েকজন ব্যক্তির নাম আনেন। নামগুলো আয়াতের অর্থে কিছু যোগ করে না। তাই সেগুলো এখানে বাদ রাখা হলো, আর সেগুলোর উপর কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "As-Sa'di reads the word as wide as it stands. The verse, he says, tells of the nature of man as such, and of his lack of patience and endurance in good and in evil alike, except for whoever Allah moves out of that state. Ibn Kathir and al-Muyassar simply keep the word man. The two readings are left side by side here. On the first, the verse describes a person who denies Allah. On the second, a believer too may find his own habits in it.",
+            "bn": "সা'দী শব্দটিকে তার পুরো প্রশস্ততাতেই পড়েন। তাঁর কথায়, আয়াতটি জানাচ্ছে মানুষের স্বভাবের কথা, মানুষ হিসেবে সে যেমন। কল্যাণেও তার ধৈর্য আর সহ্যশক্তি নেই, মন্দেও নেই। ব্যতিক্রম শুধু সে, আল্লাহ যাকে এ অবস্থা থেকে সরিয়ে নেন। ইবন কাসীর আর মুয়াসসার 'মানুষ' শব্দটিই রেখে দেন। দুটি পাঠই এখানে পাশাপাশি থাকল। প্রথম পাঠে আয়াতটি আল্লাহকে অস্বীকার করে এমন মানুষের ছবি। দ্বিতীয় পাঠে একজন মুমিনও এখানে নিজের অভ্যাস খুঁজে পেতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Struck Where He Was Asking",
+          "bn": "চাওয়ার জায়গাতেই আঘাত"
+        },
+        "p": [
+          {
+            "en": "Wa in massahu ash-sharr: and if evil touches him. At-Tabari describes harm that reaches the man himself: an illness, or strain in his living, or his provision being held back. Al-Qurtubi says poverty and sickness, Ibn Kathir affliction or poverty, al-Baghawi and al-Muyassar hardship and poverty. As-Sa'di gives a general word, what is disliked, and then examples: illness, poverty and trials of every kind. In all of these the evil is something that happens to him, not a wrong that he commits.",
+            "bn": "ওয়া ইম মাসসাহুশ শার: আর যদি মন্দ তাকে ছোঁয়। তাবারী বলেন এমন ক্ষতির কথা, যা মানুষটির নিজের উপর এসে পড়ে: অসুখ, জীবিকার কষ্ট, কিংবা রিযিক আটকে যাওয়া। কুরতুবী বলেন অভাব আর রোগ, ইবন কাসীর বলেন বালা-মুসিবত বা অভাব, বাগাভী আর মুয়াসসার বলেন কঠিন অবস্থা আর অভাব। সা'দী আগে একটা সাধারণ শব্দ দেন, অপছন্দের বিষয়, তারপর উদাহরণ: রোগ, অভাব আর নানা রকম পরীক্ষা। সবগুলোতেই মন্দ মানে তার উপর এসে পড়া কিছু, তার নিজের করা কোনো অন্যায় নয়।"
+          },
+          {
+            "en": "Lay these glosses beside the earlier ones and a pattern appears. The good he prays for is above all wealth and health; the evil that touches him is above all poverty and sickness. The same things are hoped for in the first half of the verse and struck in the second. The commentators do not remark on this, so it is only a reader's note. If every prayer I make concerns my income and my body, what is left to pray about with hope when those are hit?",
+            "bn": "এ ব্যাখ্যাগুলো আগেরগুলোর পাশে রাখলে একটা মিল চোখে পড়ে। যে কল্যাণ সে চায়, তা প্রধানত সম্পদ আর সুস্থতা। যে মন্দ তাকে ছোঁয়, তা প্রধানত অভাব আর রোগ। আয়াতের প্রথম ভাগে তার আশা যে জিনিস নিয়ে, দ্বিতীয় ভাগে আঘাত আসে সেগুলোর উপরেই। তাফসীরকারেরা এ নিয়ে কিছু বলেননি, কথাটা শুধুই পাঠকের টীকা। আমার সব দু'আ যদি আয় আর শরীর নিয়েই হয়, তাহলে সেখানে আঘাত এলে আশা নিয়ে চাওয়ার মতো আর কী থাকে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ya'us and Qanut Together",
+          "bn": "ইয়াউস আর কানূত পাশাপাশি"
+        },
+        "p": [
+          {
+            "en": "Then come two words with nothing between them: fa-ya'usun qanut. Both speak of lost hope. Each root is found in several other verses, but only here do the two meet in a single verse. At-Tabari gives each its own object. The man is in ya's of the ease and relief that come from Allah, and he is qanut of His mercy, and of His ever lifting the evil that has come down on him. Al-Baghawi divides them in much the same way, and so does al-Qurtubi in the first explanation he gives.",
+            "bn": "এরপর দুটি শব্দ, মাঝখানে কিছু নেই: ফাইয়াউসুন কানূত। দুটিই আশা হারানোর কথা বলে। দুটি ধাতুই কুরআনের আরও কয়েক জায়গায় আছে, কিন্তু একই আয়াতে দুটির দেখা মেলে শুধু এখানে। তাবারী প্রতিটি শব্দকে আলাদা বিষয় দেন। আল্লাহর কাছ থেকে যে আরাম আর মুক্তি আসে, মানুষটি তা নিয়ে হতাশ, ইয়াউস। আর সে কানূত তাঁর রহমত নিয়ে, এবং যে মন্দ তার উপর নেমেছে, আল্লাহ তা কখনো সরিয়ে দেবেন, এ নিয়েও। বাগাভী মোটামুটি একইভাবে ভাগ করেন। কুরতুবীর দেওয়া প্রথম ব্যাখ্যাটিও তা-ই।"
+          },
+          {
+            "en": "Al-Qurtubi then records two more ways of telling them apart. In one, ya'us is giving up on the prayer being answered, and qanut is losing hope by thinking ill of his Lord. In the other, ya'us is giving up on the end of what he dislikes, and qanut is supposing that it will last. After listing them he remarks that the meaning is close. Al-Muyassar joins parts of these: despairing of Allah's mercy, and without hope because he thinks ill of his Lord. As-Suddi, in at-Tabari, gives the pair a single gloss: the man has lost hope of good.",
+            "bn": "কুরতুবী শব্দ দুটির তফাত বোঝাতে আরও দুটি মত আনেন। একটিতে ইয়াউস মানে দু'আ কবুল হওয়ার আশা ছেড়ে দেওয়া, আর কানূত মানে রব সম্পর্কে খারাপ ধারণা করে আশা হারানো। অন্যটিতে ইয়াউস মানে অপছন্দের অবস্থাটা কেটে যাবে, সে আশা ছেড়ে দেওয়া, আর কানূত মানে ধরে নেওয়া যে তা চলতেই থাকবে। সব বলে তিনি মন্তব্য করেন, অর্থগুলো কাছাকাছি। মুয়াসসারে দুইয়ের অংশ একসঙ্গে আছে: আল্লাহর রহমত নিয়ে হতাশ, আর রব সম্পর্কে খারাপ ধারণার কারণে আশাহারা। তাবারীতে সুদ্দী জোড়াটির একটিই অর্থ দেন: মানুষটি কল্যাণের আশা হারিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Future He Has Decided",
+          "bn": "ভবিষ্যৎ নিয়ে তার আগাম রায়"
+        },
+        "p": [
+          {
+            "en": "Three of the commentaries give him a thought about the future. In Ibn Kathir, it occurs to him that after this no good will be made ready for him. In the last view al-Qurtubi records, he supposes that the trouble will last. In as-Sa'di, he supposes that this trial will destroy him. Each is a verdict on something he has not been shown. The reflection on 17:83 finds the same kind of thought beneath the despair described there.",
+            "bn": "তিনটি তাফসীরে আছে ভবিষ্যৎ নিয়ে তার মনের একটা ধারণার কথা। ইবন কাসীরে তার মনে হয়, এরপর আর কোনো কল্যাণ তার কপালে জুটবে না। কুরতুবীর আনা শেষ মতে সে ধরে নেয়, কষ্টটা চলতেই থাকবে। সা'দীতে সে ধরে নেয়, এই বিপদই তাকে ধ্বংস করে দেবে। প্রতিটিই এমন কিছু নিয়ে রায়, যা তাকে দেখানো হয়নি। ১৭:৮৩ আয়াতের আলোচনাতেও সেখানকার হতাশার নিচে এ রকম ধারণার কথা এসেছে।"
+          },
+          {
+            "en": "As-Sa'di adds a detail that the others do not have: the man is thrown into confusion when causes come about in a way other than he likes and seeks. That may look back to the first half of the verse: he had asked for one thing, and events took another road. The link is a reader's inference; the confusion is as-Sa'di's point. The state is familiar. A plan fails, and before asking what else may come, we have already called it the end.",
+            "bn": "সা'দী এমন একটা কথা যোগ করেন, যা অন্যদের লেখায় নেই। উপায়-উপকরণ যখন তার পছন্দ আর চাওয়ার বাইরে অন্যভাবে আসে, মানুষটি তখন এলোমেলো হয়ে পড়ে। কথাটা হয়তো আয়াতের প্রথম ভাগের দিকে ফিরে তাকায়: সে চেয়েছিল একটা জিনিস, আর ঘটনা গেল অন্য পথে। এই যোগটা পাঠকের অনুমান, তবে এলোমেলো হয়ে পড়ার কথাটা সা'দীর। অবস্থাটা আমাদের চেনা। একটা পরিকল্পনা ভেস্তে যায়, আর সামনে কী আসতে পারে তা জিজ্ঞেস করার আগেই আমরা বলে বসি, সব শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Moved to Better Ground",
+          "bn": "যাদের তিনি সরিয়ে নেন"
+        },
+        "p": [
+          {
+            "en": "The verse itself names no exception. As-Sa'di supplies one at each end of his comment. At the start it is whoever Allah has moved from this state to a state of completeness; at the close it is those who believe and do righteous deeds. The first wording gives the credit to Allah, and the second says what such people look like. In 11:11, after a similar portrait, the Qur'an states an exception in its own words, and the reflection on 11:10 takes it up.",
+            "bn": "আয়াতটিতে কোনো ব্যতিক্রমের কথা নেই। সা'দী তাঁর ব্যাখ্যার শুরুতে আর শেষে তা যোগ করেন। শুরুতে বলেন, আল্লাহ যাকে এ অবস্থা থেকে পূর্ণতার অবস্থায় সরিয়ে নিয়েছেন, সে ছাড়া। শেষে বলেন, যারা ঈমান এনেছে আর নেক আমল করেছে, তারা ছাড়া। প্রথম কথায় কৃতিত্ব আল্লাহর, দ্বিতীয় কথায় বোঝা যায় সে মানুষগুলো কেমন। কাছাকাছি একটা ছবির পর ১১:১১ আয়াতে কুরআন নিজেই ব্যতিক্রমের কথা বলে, ১১:১০ আয়াতের আলোচনায় তা আছে।"
+          },
+          {
+            "en": "His picture of the believers answers both halves of the verse. When good, blessing and things they love reach them, they thank Allah, and they also fear that His favours might be a gradual leading on and a respite. When something strikes them in their own selves, their wealth or their children, they are patient and hope for the bounty of their Lord, so they do not despair. Notice where the fear and the hope fall: watchful when life is easy, hopeful when it is hard.",
+            "bn": "মুমিনদের যে ছবি তিনি আঁকেন, তা আয়াতের দুই ভাগেরই জবাব। কল্যাণ, নিয়ামত আর পছন্দের জিনিস পেলে তারা আল্লাহর শোকর করে। আবার ভয়ও পায়, এ নিয়ামত ইসতিদরাজ নয় তো, অর্থাৎ ঢিল দিয়ে ধীরে ধীরে টেনে নেওয়া আর অবকাশ? নিজের শরীরে, সম্পদে বা সন্তানের উপর বিপদ এলে তারা সবর করে, রবের অনুগ্রহের আশা রাখে, তাই হতাশ হয় না। ভয় আর আশা কোথায় বসেছে, খেয়াল করুন: সুখের দিনে সতর্ক, কষ্টের দিনে আশাবাদী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on Low Spirits",
+          "bn": "মন খারাপের উপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. Low spirits, grief and depression are not a sign of disbelief. The verse describes what it describes: a way of asking and a way of giving up. It licenses nothing against any living person or community, and it entitles no one to weigh the faith of a sick, grieving or worn-out person by their mood. The commentators here speak of giving up on Allah's mercy and thinking ill of Him, not of sadness, tears or exhaustion. The reflection on 17:83 says more to a reader in such a time.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। মন খারাপ, শোক বা বিষণ্ণতা কুফরের লক্ষণ নয়। আয়াতটি যা বর্ণনা করে, শুধু তা-ই করে: চাওয়ার একটা ধরন, আর আশা ছেড়ে দেওয়ার একটা ধরন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। অসুস্থ, শোকার্ত বা ক্লান্ত কারও মনের অবস্থা দেখে তার ঈমান মাপার অধিকারও কাউকে দেয় না। তাফসীরকারেরা এখানে বলছেন আল্লাহর রহমতের আশা ছেড়ে দেওয়া আর তাঁর সম্পর্কে খারাপ ধারণা করার কথা; দুঃখ, চোখের পানি বা অবসাদের কথা নয়। এমন সময়ের পাঠকের জন্য ১৭:৮৩ আয়াতের আলোচনায় আরও কথা আছে।"
+          },
+          {
+            "en": "For oneself, the verse suggests one small change, which is to widen the asking: keep praying for health and provision, and put beside them what illness and poverty cannot take away, such as forgiveness, guidance and a good end. Then, when health or income is struck, there is still something to ask for with hope. And on a day when no way out can be seen, a person can tell Allah exactly that, and go on asking.",
+            "bn": "নিজের জন্য আয়াতটি থেকে ছোট একটা বদলের কথা ভাবা যায়, চাওয়ার পরিধি বাড়ানো: সুস্থতা আর রিযিক চাইতে থাকুন, তার পাশে রাখুন এমন কিছু, যা রোগ বা অভাব কেড়ে নিতে পারে না, যেমন মাগফিরাত, হিদায়াত, সুন্দর শেষ। তাহলে শরীরে বা আয়ে আঘাত এলেও আশা নিয়ে চাওয়ার মতো কিছু থেকে যায়। আর যেদিন বেরোনোর কোনো পথ চোখে পড়ে না, সেদিন আল্লাহকে ঠিক সে কথাটাই বলা যায়, আর চাইতে থাকা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "41:50": {
     "sections": [
       {
