@@ -5659,6 +5659,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:67": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Field's Last Word",
+          "bn": "ক্ষেতের শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Bal nahnu mahrumun: rather, we are deprived. The verse is three Arabic words, and it ends the speech of people whose crop has, in a supposition, been turned to debris. 56:65 set the condition, if We willed; 56:66 gave the first thing they would say, inna la-mughramun; this verse gives the second. After it the surah leaves the field and asks about water, at 56:68. The scene itself and the many glosses on mughramun are told in the reflection on 56:65. Here only the last three words are read.",
+            "bn": "বাল নাহনু মাহরূমূন: বরং আমরা বঞ্চিত। আরবিতে আয়াতটি মাত্র তিন শব্দের। কথাটা এমন মানুষের, যাদের ফসল খড়কুটা হয়ে গেছে বলে ধরে নেওয়া হয়েছে, আর তাদের কথা এখানেই শেষ। ৫৬:৬৫ আয়াতে ছিল শর্ত, আমি চাইলে। ৫৬:৬৬ আয়াতে এল তাদের প্রথম কথা, ইন্না লামুগরামূন। এ আয়াতে এল দ্বিতীয় কথা। এরপর সূরা ক্ষেত ছেড়ে ৫৬:৬৮ আয়াতে পানির কথা জিজ্ঞেস করে। দৃশ্যটা আর মুগরামূন শব্দের নানা ব্যাখ্যা ৫৬:৬৫ আয়াতের আলোচনায় বলা হয়েছে। এখানে পড়া হবে শুধু শেষ তিনটি শব্দ।"
+          },
+          {
+            "en": "Each word does something. Bal, rather, turns away from what was just said. Nahnu, we, puts the speakers themselves at the front of the sentence. Mahrumun, deprived, is passive: it says that something was withheld and does not say who withheld it. That silence is a reader's observation from the wording, not a point the commentaries read here make on this verse. They ask two other questions. What exactly does rather turn away from? And what is it that these people say they were denied?",
+            "bn": "প্রতিটি শব্দের আলাদা কাজ আছে। বাল, অর্থাৎ বরং, আগের কথা থেকে মুখ ফিরিয়ে নেয়। নাহনু, আমরা, বক্তাদের নিজেদেরই বাক্যের সামনে এনে দাঁড় করায়। মাহরূমূন মানে যাদের বঞ্চিত করা হয়েছে। কিছু একটা আটকে দেওয়া হয়েছে, শব্দটা এটুকু জানায়, কে আটকেছে তা জানায় না। এই নীরবতা শব্দ থেকে পাঠকের চোখে পড়া একটা বিষয়। এখানে দেখা তাফসীরগুলো এ আয়াতে কথাটা তোলেনি। তাদের প্রশ্ন অন্য দুটি। 'বরং' ঠিক কোন কথা থেকে সরে আসে? আর এই মানুষগুলো কী থেকে বঞ্চিত হওয়ার কথা বলছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Ways to Hear Rather",
+          "bn": "'বরং' শোনার তিন ধরন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari hears a denial. They say, he explains, our crop did not perish, and we were not struck in it, because we are mughramun; rather, we are a deprived people. The second sentence rejects the first as the reason. On 56:66 he had weighed the glosses of mughramun and judged the soundest to be mu'adhdhabun, punished. Put his two notes side by side and the speakers seem to be saying: this was not punishment, it was only our bad fortune. Joining the notes that way is ours; each half is his.",
+            "bn": "তাবারী এখানে শোনেন অস্বীকার। তাঁর ব্যাখ্যায় তারা বলে: আমরা মুগরামূন বলে আমাদের ফসল ধ্বংস হয়নি, এ কারণে আমাদের উপর বিপদও আসেনি; বরং আমরা বঞ্চিত মানুষ। দ্বিতীয় বাক্যটি প্রথম বাক্যের দেওয়া কারণকে নাকচ করে। ৫৬:৬৬ আয়াতে মুগরামূনের ব্যাখ্যাগুলো যাচাই করে তিনি সবচেয়ে সঠিক বলেছিলেন মুআযযাবূন, অর্থাৎ শাস্তিপ্রাপ্ত। তাঁর দুটি কথা পাশাপাশি রাখলে মনে হয় বক্তারা বলছে: এটা শাস্তি ছিল না, আমাদের কপালটাই খারাপ। এভাবে জোড়া দেওয়াটা আমাদের, তবে দুটি অংশই তাঁর।"
+          },
+          {
+            "en": "Ibn Kathir hears people going back and forth. You would vary your speech, he writes, now saying inna la-mughramun, now bal nahnu mahrumun. On this reading neither sentence cancels the other; they take turns, as talk does beside a ruined field. As-Sa'di hears something else again: after that you come to know from where you were struck, and by what cause you were overtaken, and so you say, rather, we are deprived. For him the second sentence is where confusion gives way to recognition. He does not say what the cause was.",
+            "bn": "ইবন কাসীর শোনেন এমন মানুষের কথা, যারা একবার এদিকে যায়, একবার ওদিকে। তিনি লেখেন, তোমরা নানা রকম কথা বলতে, একবার বলতে ইন্না লামুগরামূন, আরেকবার বাল নাহনু মাহরূমূন। এ ব্যাখ্যায় কোনো বাক্য অন্যটিকে বাতিল করে না। নষ্ট ক্ষেতের পাশে মানুষের কথা যেমন হয়, দুটি তেমনই পালা করে আসে। সা'দী শোনেন আরও ভিন্ন কিছু: এরপর তোমরা বুঝতে পারো কোন দিক থেকে আঘাত এসেছে, কোন কারণে বিপদে পড়েছ, আর তখন বলো, বরং আমরা বঞ্চিত। তাঁর কাছে দ্বিতীয় বাক্যেই বিভ্রান্তি কেটে গিয়ে বোধ আসে। কারণটা কী ছিল, তা তিনি বলেন না।"
+          },
+          {
+            "en": "So one small word carries three pictures: an explanation withdrawn, two moods taking turns, a fact finally understood. Al-Muyassar, paraphrasing 56:64 to 56:67 together, simply sets the sentences one after the other: we are losers, punished; rather, we are deprived of provision. None of these commentators argues against the others on this point, and this page does not choose. What the pictures share is people trying to put a name to what has happened to them.",
+            "bn": "ছোট্ট একটি শব্দে তাই তিনটি ছবি ধরা পড়ে: একটা ব্যাখ্যা ফিরিয়ে নেওয়া, দুই রকম কথার পালাবদল, আর শেষমেশ বুঝে ফেলা একটা সত্য। মুয়াসসার ৫৬:৬৪ থেকে ৫৬:৬৭ আয়াত একসঙ্গে ব্যাখ্যা করে বাক্য দুটি শুধু পরপর রাখে: আমরা ক্ষতিগ্রস্ত, শাস্তিপ্রাপ্ত; বরং আমরা রিজিক থেকে বঞ্চিত। এ বিষয়ে এই তাফসীরকারদের কেউ অন্যদের কথা খণ্ডন করেন না, এ লেখাও কোনো একটি বেছে নেয় না। তিনটি ছবিতেই একটা মিল আছে: তাদের সঙ্গে যা ঘটল, মানুষগুলো তার একটা নাম দিতে চাইছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Sought, What Was Withheld",
+          "bn": "যা চেয়েছিল, যা মেলেনি"
+        },
+        "p": [
+          {
+            "en": "Deprived of what? Al-Qurtubi answers from the farm: hurimna ma talabna min ar-ray', we have been denied the yield we were seeking. Al-Baghawi says nearly the same, naming the yield of the crop. Al-Qurtubi then widens the word into a definition. Al-mahrum is the one barred from provision, al-mamnu' min ar-rizq, and it is the opposite of al-marzuq, the one provided for. Al-Muyassar takes the wide sense directly: deprived of provision. The glosses run from one lost harvest to the whole of a person's living.",
+            "bn": "কী থেকে বঞ্চিত? কুরতুবীর জবাব আসে ক্ষেত থেকেই: হুরিমনা মা তালাবনা মিনার-রাই, যে ফলন আমরা চাইছিলাম, তা আমাদের দেওয়া হয়নি। বাগাভীও প্রায় একই কথা বলেন, ফসলের ফলনের নাম নিয়ে। এরপর কুরতুবী শব্দটাকে ছড়িয়ে একটা সংজ্ঞা দেন। মাহরূম সে, যাকে রিজিক থেকে আটকে রাখা হয়েছে, আল-মামনূ মিনার-রিযক। এর উল্টো হলো মারযূক, যাকে রিজিক দেওয়া হয়েছে। মুয়াসসার সরাসরি বড় অর্থটাই নেয়: রিজিক থেকে বঞ্চিত। ব্যাখ্যাগুলো তাই একটা হারানো ফসল থেকে শুরু করে মানুষের গোটা জীবিকা পর্যন্ত পৌঁছায়।"
+          },
+          {
+            "en": "The two complaints can also be heard as two sides of one account. On 56:66 al-Qurtubi reports from ad-Dahhak and Ibn Kaysan that mughram comes from a loss without return: we have lost the grain we sowed. That counts what went out. On 56:67 his own gloss counts what never came in. Setting them together as cost and return is our way of reading his notes, not a claim he makes. It does describe how a failed season feels: the money is spent, and the reason for spending it has gone.",
+            "bn": "দুটি আক্ষেপকে একই হিসাবের দুই দিক হিসেবেও শোনা যায়। ৫৬:৬৬ আয়াতে কুরতুবী দাহহাক আর ইবন কায়সান থেকে আনেন, মুগরাম শব্দটি এসেছে বিনিময় ছাড়া লোকসান থেকে: যে দানা বুনেছিলাম, তা গেল। এটা হাত থেকে বেরিয়ে যাওয়ার হিসাব। ৫৬:৬৭ আয়াতে তাঁর নিজের ব্যাখ্যা ধরে সেই হিসাব, যা ঘরে আর এলই না। খরচ আর ফলন হিসেবে দুটিকে পাশাপাশি রাখা আমাদের পড়ার ধরন, এটা তাঁর দাবি নয়। তবে মার খাওয়া মৌসুমের কষ্টটা এমনই: টাকা খরচ হয়ে গেছে, আর যে আশায় খরচ, সেটাও আর নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Provision That Turned Aside",
+          "bn": "যে রিজিক পাশ কাটিয়ে গেল"
+        },
+        "p": [
+          {
+            "en": "The oldest glosses speak of fortune. At-Tabari explains the deprived as people without jadd, good luck. He gives Mujahid's comment with its chain: hurifna fa-hurimna, we were turned aside, and so we were deprived. From Qatada he gives one word, muharafun, which al-Qurtubi also reports. Al-Baghawi says held back and barred. How Ibn Kathir unpacks the words of Qatada and Mujahid is told in the reflection on 56:65.",
+            "bn": "সবচেয়ে পুরোনো ব্যাখ্যাগুলো ভাগ্যের কথা বলে। তাবারীর ব্যাখ্যায় বঞ্চিত মানে যাদের জাদ্দ নেই, অর্থাৎ ভাগ্য যাদের সঙ্গে নেই। মুজাহিদের কথাটি তিনি সনদসহ আনেন: হূরিফনা ফাহুরিমনা, আমাদের পাশ কাটিয়ে দেওয়া হয়েছে, তাই আমরা বঞ্চিত হয়েছি। কাতাদা থেকে আনেন একটিমাত্র শব্দ, মুহারাফূন, যা কুরতুবীও উল্লেখ করেন। বাগাভী বলেন, আটকে রাখা, বাধা দেওয়া মানুষ। কাতাদা আর মুজাহিদের কথা ইবন কাসীর কীভাবে খুলে বলেন, তা ৫৬:৬৫ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "What is a muharaf? At 51:19, where the word matters more, al-Qurtubi explains it as the opposite of someone called blessed, and says it is used when a man's living is made hard for him, as if his provision had been tilted away from him. The image is exact. The provision exists; it simply runs past. Yet the verse only reports these words as the speech of people in loss. It does not say their account is correct, and none of the commentaries read here turns it into a teaching about luck.",
+            "bn": "মুহারাফ কাকে বলে? ৫১:১৯ আয়াতে শব্দটির গুরুত্ব বেশি, কুরতুবী সেখানে এর ব্যাখ্যা দেন। যাকে বরকতময় বলা হয়, মুহারাফ তার উল্টো। কারও জীবিকা যখন কঠিন করে দেওয়া হয়, যেন তার রিজিক কাত হয়ে অন্যদিকে সরে গেছে, তখন এ শব্দ বলা হয়। ছবিটা নিখুঁত। রিজিক আছে, শুধু পাশ দিয়ে বয়ে যায়। তবে আয়াতটি এ কথাগুলো জানায় ক্ষতির মুখে পড়া মানুষের কথা হিসেবে। তাদের হিসাব ঠিক কি না, আয়াত তা বলে না। এখানে দেখা কোনো তাফসীরও একে ভাগ্য নিয়ে কোনো শিক্ষা বানায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Sentence, Two Ruined Harvests",
+          "bn": "এক বাক্য, দুই নষ্ট ফসল"
+        },
+        "p": [
+          {
+            "en": "The same three words stand as a whole verse once more, at 68:27, in the mouths of the owners of the burnt garden. The lead-up echoes too: there inna la-dallun, we are surely lost, then bal nahnu mahrumun. Al-Qurtubi's text at 51:19 calls the garden passage the counterpart of this one. But the turn is different. There, Ibn Kathir explains, they had thought they had missed the way, and rather means: no, this is the garden, but we have no share in it. A mistake about a place is corrected.",
+            "bn": "এই তিনটি শব্দই আরেকবার গোটা একটি আয়াত হয়ে এসেছে, ৬৮:২৭ আয়াতে, পুড়ে যাওয়া বাগানের মালিকদের মুখে। আগের বাক্যটাও মেলে: সেখানে ইন্না লাদাললূন, আমরা নিশ্চয়ই পথ হারিয়েছি, তারপর বাল নাহনু মাহরূমূন। ৫১:১৯ আয়াতে কুরতুবীর লেখায় বাগানের অংশটিকে এ আয়াতের অনুরূপ বলা হয়েছে। তবে মোড়টা আলাদা। ইবন কাসীরের ব্যাখ্যায়, সেখানে তারা ভেবেছিল পথ ভুল হয়েছে। তাই 'বরং' মানে: না, এটাই সেই বাগান, কিন্তু এতে আমাদের কোনো হিস্যা নেই। শুধরে নেওয়া হচ্ছে জায়গা নিয়ে একটা ভুল।"
+          },
+          {
+            "en": "The causes differ too. On 68:27 al-Baghawi says the owners were deprived because they kept the poor out and left off saying if Allah wills; on 56:67 he gives no cause at all. The garden is a story with a plan in it, told in the reflection on 68:26. The field here is a supposition put to every listener, and the verse names no sin of the farmers, though some early readers at 56:65 did. So the sentence can be shared while the verdict is not. One should not read the garden owners' guilt into everyone whose harvest fails.",
+            "bn": "কারণও আলাদা। ৬৮:২৭ আয়াতে বাগাভী বলেন, মালিকেরা বঞ্চিত হয়েছিল গরিবদের আটকে দেওয়ায় আর ইনশাআল্লাহ না বলায়। ৫৬:৬৭ আয়াতে তিনি কোনো কারণই দেন না। বাগানের ঘটনাটি একটি কাহিনি, তার ভেতরে একটা ফন্দি আছে, ৬৮:২৬ আয়াতের আলোচনায় তা বলা হয়েছে। আর এখানকার ক্ষেত প্রত্যেক শ্রোতার সামনে রাখা একটা কল্পনা, কৃষকদের কোনো গুনাহের নাম আয়াতটি নেয় না, যদিও ৫৬:৬৫ আয়াতে প্রথম যুগের কয়েকজন ব্যাখ্যাকার গুনাহের কথা তুলেছেন। বাক্য তাই এক হতে পারে, রায় এক নয়। যার ফসলই নষ্ট হোক, তার উপর বাগানের মালিকদের দোষ চাপানো ঠিক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Claim Inside the Complaint",
+          "bn": "আক্ষেপের ভেতরে একটা হক"
+        },
+        "p": [
+          {
+            "en": "Some early readers carried this verse to another place. 51:19 says that in the wealth of the righteous there is a right for whoever asks and for al-mahrum, the deprived. Who is that? Al-Baghawi reports Muhammad ibn Ka'b al-Qurazi's answer: a person struck by a sweeping calamity, and then he recited 56:66 and 56:67. In at-Tabari on 51:19, Ibn Zayd answers in the same way, reciting from 56:63 to the end of this verse; his words, and the wider debate over who is meant, are told in the reflection on 70:25.",
+            "bn": "প্রথম যুগের কয়েকজন ব্যাখ্যাকার এ আয়াতকে নিয়ে গেছেন আরেক জায়গায়। ৫১:১৯ আয়াত বলে, নেককারদের সম্পদে হক আছে যে চায় তার, আর মাহরূমের, অর্থাৎ বঞ্চিতের। কে সেই বঞ্চিত? বাগাভী মুহাম্মাদ ইবন কাব কুরাযীর জবাব আনেন: যার উপর সব ভাসিয়ে নেওয়া বিপদ এসেছে। এরপর তিনি তিলাওয়াত করেন ৫৬:৬৬ ও ৫৬:৬৭। ৫১:১৯ আয়াতে তাবারীর বর্ণনায় ইবন যায়দের জবাবও একই ধরনের, তিনি ৫৬:৬৩ থেকে এ আয়াতের শেষ পর্যন্ত তিলাওয়াত করেন। তাঁর কথা, আর বঞ্চিত বলতে কাকে বোঝায় তা নিয়ে বড় আলোচনা, আছে ৭০:২৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Zayd ibn Aslam, also in at-Tabari, goes further. The right in 51:19, he says, is not the zakat but what people spend after paying it, and the deprived is anyone whose crop, fruit or young livestock is struck, so that he has a right upon those Muslims who were not struck. He cites both the garden and this passage. Others, Ibn Sirin and Qatada among them in al-Qurtubi, take the right there to be the obligatory zakat, and at-Tabari himself prefers a general sense that includes loss of wealth and fruit among other causes.",
+            "bn": "তাবারীর বর্ণনায় যায়দ ইবন আসলাম আরও এগিয়ে যান। তাঁর মতে ৫১:১৯ আয়াতের হক মানে যাকাত নয়, যাকাত দেওয়ার পর মানুষ যা খরচ করে, তা। আর বঞ্চিত সে, যার ফসল, ফল বা গবাদিপশুর বাচ্চা মার খেয়েছে। তাই যেসব মুসলমানের উপর সে বিপদ আসেনি, তাদের কাছে তার হক আছে। দলিল হিসেবে তিনি বাগানের ঘটনা আর এ আয়াতগুলো দুটোই আনেন। অন্যরা, কুরতুবীর বর্ণনায় যাঁদের মধ্যে ইবন সীরীন আর কাতাদা আছেন, সেখানকার হক বলতে ফরজ যাকাত বোঝেন। তাবারী নিজে পছন্দ করেন ব্যাপক অর্থ, যেখানে নানা কারণের মধ্যে সম্পদ আর ফল হারানোও পড়ে।"
+          },
+          {
+            "en": "What is owed, and by whom, is a question for a qualified scholar. But notice what this reading does with the verse. In 56:67 the farmers say of themselves, we are deprived. At 51:19 the same word names someone who has a claim on others. Read together, a sentence that sounds like the end of a story becomes the start of a duty: when someone says it, the people whose fields still stand have been addressed.",
+            "bn": "কার উপর কতটুকু পাওনা, সে প্রশ্ন যোগ্য আলেমের কাছে করার। তবে এ ব্যাখ্যা আয়াতটিকে কোথায় নিয়ে যায়, তা খেয়াল করুন। ৫৬:৬৭ আয়াতে কৃষকেরা নিজেদের সম্পর্কে বলে, আমরা বঞ্চিত। ৫১:১৯ আয়াতে একই শব্দে এমন একজনের কথা, অন্যদের কাছে যার হক আছে। দুটি একসঙ্গে পড়লে যে বাক্যকে গল্পের শেষ মনে হচ্ছিল, সেটাই হয়ে যায় একটা দায়িত্বের শুরু। কেউ যখন কথাটা বলে, তখন আসলে ডাক পড়ে তাদের, যাদের ক্ষেত এখনো দাঁড়িয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports, Weighed Apart",
+          "bn": "দুটি বর্ণনা, আলাদা ওজনে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to 56:67. A narration in Sahih Muslim (1556), not connected to this verse, shows such a loss being met. Abu Sa'id al-Khudri (RA) reported that \"in the time of Allah's Messenger (ﷺ) a man suffered loss in fruits he had bought and his debt increased; so Allah's Messenger (ﷺ) told (the people) to give him charity and they gave him charity, but that was not enough to pay the debt in full, whereupon Allah's Messenger (ﷺ) said to his creditors: 'Take what you find, you will have nothing but alms.'\"",
+            "bn": "এখানে দেখা কোনো তাফসীর ৫৬:৬৭ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। সহীহ মুসলিমের একটি বর্ণনা (১৫৫৬) এ আয়াতের সঙ্গে যুক্ত নয়, তবে এমন ক্ষতির সময় কী করা হয়েছিল, তা দেখায়। আবূ সাঈদ খুদরী (রাঃ) বর্ণনা করেন: \"আল্লাহর রাসূল ﷺ-এর যুগে এক ব্যক্তি তার কেনা ফলে ক্ষতির শিকার হলো, আর তার ঋণ বেড়ে গেল। আল্লাহর রাসূল ﷺ বললেন, তোমরা তাকে সদকা দাও। লোকেরা তাকে সদকা দিল, কিন্তু তা ঋণ শোধের জন্য যথেষ্ট হলো না। তখন আল্লাহর রাসূল ﷺ তার পাওনাদারদের বললেন, যা পাও তা নাও, এর বেশি তোমাদের জন্য কিছু নেই।\""
+          },
+          {
+            "en": "The closing Arabic words, wa laysa lakum illa dhalik, are literally: and you have nothing but that (our translation). Both complaints of the passage seem to meet in this one man, a debt that grew and fruit that failed. In the report nobody asks what he had done to deserve it. People are told to give, and creditors are told to accept what is there. How debts and spoiled crops are settled in law is for scholars; the report is set here only for the way a loss was answered.",
+            "bn": "শেষের আরবি কথাটি, ওয়া লাইসা লাকুম ইল্লা যালিক, শব্দে শব্দে এমন: আর তোমাদের জন্য এটুকু ছাড়া কিছু নেই (আমাদের অনুবাদ)। আয়াতগুচ্ছের দুটি আক্ষেপই যেন এই একজন মানুষের মধ্যে এসে মিলেছে: ঋণ বেড়েছে, ফলও নষ্ট হয়েছে। বর্ণনায় কেউ জানতে চায় না, সে কী এমন করেছিল যে তার এ দশা হলো। লোকদের বলা হয় দিতে, আর পাওনাদারদের বলা হয় যা আছে তা-ই মেনে নিতে। ঋণ আর নষ্ট ফসলের ফয়সালা আইনে কীভাবে হবে, তা আলেমদের বিষয়। বর্ণনাটি এখানে আনা হয়েছে শুধু ক্ষতির জবাবে কী করা হয়েছিল, তা দেখাতে।"
+          },
+          {
+            "en": "Al-Qurtubi closes his note on this verse with a report from Anas (RA), raised to the Prophet ﷺ, about farming on the land of the Ansar. He names no collection and gives no grading, so its wording is not repeated here and nothing is built on it. From it he turns to a question about Allah's names. This report and the one before it, he says, support those who counted az-Zari', the Grower, among them; and he adds at once that the majority of scholars refused this. He names no one on either side, and this page takes neither. The word itself stands in the plural at 56:64, az-zari'un.",
+            "bn": "কুরতুবী এ আয়াতের আলোচনা শেষ করেন আনাস (রাঃ) থেকে একটি বর্ণনা দিয়ে, যা নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। বিষয় আনসারদের জমিতে চাষাবাদ। তিনি কোনো হাদীসগ্রন্থের নাম নেন না, মানও বলেন না। তাই এর ভাষা এখানে আনা হলো না, এর উপর কোনো কথাও দাঁড় করানো হলো না। এ থেকে তিনি পৌঁছান আল্লাহর নাম নিয়ে একটি প্রশ্নে। তাঁর মতে, যাঁরা আয-যারি, অর্থাৎ উৎপন্নকারী, শব্দটিকে আল্লাহর নামের মধ্যে গুনেছেন, এ বর্ণনা আর এর আগেরটি তাঁদের পক্ষে যায়। সঙ্গে সঙ্গেই তিনি জানান, অধিকাংশ আলেম তা মানেননি। কোনো পক্ষেরই কারও নাম তিনি নেন না, এ লেখাও কোনো পক্ষ নেয় না। শব্দটি ৫৬:৬৪ আয়াতে এসেছে বহুবচনে, আয-যারিঊন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanked Before It Is Missed",
+          "bn": "হারানোর আগেই শোকর"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends where the farmers did not. So praise Allah, he tells the reader, in that He grew it for you, then kept it and completed it for you, and did not send upon it the blights by which you would be deprived of its use and its good. He takes the farmers' own word, deprived, and turns it into something that did not happen. Growing, keeping, completing, sparing: four kindnesses, of which most of us notice only the last, and only when it stops.",
+            "bn": "কৃষকেরা যেখানে পৌঁছায়নি, সা'দী সেখানে গিয়ে শেষ করেন। পাঠককে তিনি বলেন, আল্লাহর প্রশংসা করো, কারণ তিনি তোমাদের জন্য তা গজিয়েছেন, তারপর টিকিয়ে রেখেছেন, পূর্ণ করেছেন, আর এমন কোনো আপদ পাঠাননি যাতে তোমরা এর উপকার আর কল্যাণ থেকে বঞ্চিত হতে। কৃষকদের নিজেদের শব্দ, বঞ্চিত, তিনি এমন কিছুতে বদলে দেন যা ঘটেইনি। গজানো, টিকিয়ে রাখা, পূর্ণ করা, আপদ থেকে বাঁচানো: চারটি অনুগ্রহ। আমাদের বেশির ভাগের চোখে পড়ে শুধু শেষটি, তা-ও যখন সেটা থেমে যায়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what people would say if Allah turned their crop to debris. It licenses nothing against any living person or community, and it gives no one the right to call a drought, a flood or a failed business a punishment on those who suffer it. Nor does it scold a grieving person who says, I have lost my living. The words are put before those whose food did arrive, so that they may think about it while it is still on the table.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আল্লাহ চাইলে ফসল খড়কুটা হয়ে যেত, আর তখন মানুষ কী বলত, আয়াতটি সেটাই বর্ণনা করে। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না। খরা, বন্যা বা ব্যবসার লোকসানকে ভুক্তভোগীর শাস্তি বলার অধিকারও কাউকে দেয় না। শোকে ভেঙে পড়ে কেউ যদি বলে, আমার রুজি চলে গেছে, আয়াতটি তাকেও ধমকায় না। কথাগুলো রাখা হয়েছে তাদের সামনে, যাদের খাবার ঠিকই পৌঁছেছে, যাতে সামনে খাবার থাকতেই তারা ভেবে দেখে।"
+          },
+          {
+            "en": "Two habits follow. At a meal, name one thing that could have gone wrong between the seed and the plate and did not, and thank Allah for that. And when you hear someone say the farmers' sentence in earnest, after a flood, a layoff or a ruined shop, let it reach you as al-Qurazi and Ibn Zayd heard it: as the description of a person the Qur'an has already placed near the wealth of those who were spared.",
+            "bn": "এ থেকে দুটি অভ্যাস গড়া যায়। খেতে বসে এমন একটা জিনিস মনে করুন, যা বীজ থেকে থালা পর্যন্ত পথে বিগড়ে যেতে পারত, কিন্তু যায়নি। তারপর সে জন্য আল্লাহর শোকর করুন। আর বন্যা, চাকরি হারানো বা দোকান নষ্ট হওয়ার পর কাউকে যখন সত্যি সত্যি কৃষকদের এই কথাটা বলতে শুনবেন, তখন তা সেভাবে শুনুন, যেভাবে কুরাযী আর ইবন যায়দ শুনেছিলেন। এ এমন একজনের পরিচয়, যাকে কুরআন আগেই এনে দাঁড় করিয়েছে বেঁচে যাওয়া মানুষদের সম্পদের কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "56:69": {
     "sections": [
       {

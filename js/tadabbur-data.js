@@ -68165,6 +68165,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When Allah asks who makes the crop grow, answer Him: You do. Work your part, hold your successes as His gifts, and trust Him with what is hidden from you.",
     "lessonBn": "ফসল কে গজান, আল্লাহর এ প্রশ্নের জবাব দিন: আপনিই। নিজের অংশটুকু করুন, সাফল্যকে তাঁর দান হিসেবে ধরুন, আর যা আপনার চোখের আড়ালে, তা নিয়ে তাঁর উপর ভরসা রাখুন।"
+  },
+  "56:67": {
+    "reflectionEn": "The crop is gone, and the people beside the field have already said one thing about it. Then they correct themselves: no, we are the ones who have been deprived. They do not say by whom. Loss often speaks this way, trying one explanation and then another, and leaving out the only name that matters. But the field in this verse is imagined. The harvest I actually ate from was grown, kept and brought to completion, and I was spared this sentence without noticing. So the verse asks two things of me: to give thanks for what was never taken away, and to remember that somewhere a person is saying these words for real, and may be waiting for someone who was spared.",
+    "reflectionBn": "ফসল শেষ। ক্ষেতের পাশে দাঁড়ানো মানুষগুলো এ নিয়ে একটা কথা আগেই বলেছে। এবার নিজেরাই তা শুধরে নেয়: না, আমরা আসলে বঞ্চিত। কে বঞ্চিত করল, সে কথা তারা বলে না। ক্ষতির মুখে মানুষ প্রায়ই এভাবে কথা বলে। একবার এক কারণ খোঁজে, আবার আরেক কারণ, অথচ যাঁর নাম নেওয়া সবচেয়ে জরুরি, তাঁর নামটাই বাদ পড়ে যায়। তবে এ আয়াতের ক্ষেত কল্পনার। যে ফসল আমি সত্যিই খেয়েছি, তা গজানো হয়েছে, টিকিয়ে রাখা হয়েছে, পূর্ণ করা হয়েছে। এই বাক্যটা আমাকে বলতে হয়নি, আর আমি তা খেয়ালও করিনি। আয়াতটি তাই আমার কাছে দুটি জিনিস চায়। যা কেড়ে নেওয়া হয়নি, তার জন্য শোকর করি। আর মনে রাখি, কোথাও কেউ সত্যি সত্যিই কথাটা বলছে, হয়তো এমন কারও অপেক্ষায় আছে যে বেঁচে গেছে।",
+    "pointsEn": [
+      "When I last lost something I had worked for, what was my first explanation, and what was my second?",
+      "Which harvest in my life reached completion without my ever thanking Allah that it was not cut short?",
+      "When I say I have been deprived, do I also remember who gave me everything I still have?",
+      "Who do I know whose work or income has been struck this year, and what could I quietly do for them?",
+      "Do I look for a fault in people who suffer a loss, before I look for a way to help?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন খেটে গড়া কিছু হারিয়েছি, প্রথমে কী কারণ দেখিয়েছিলাম, আর তারপর কী?",
+      "আমার জীবনের কোন ফসল মাঝপথে নষ্ট না হয়ে পূর্ণ হয়েছে, অথচ তার জন্য আল্লাহর শোকর করা হয়নি?",
+      "নিজেকে যখন বঞ্চিত বলি, তখন কি মনে থাকে, যা এখনো আছে তার সবটুকু কে দিয়েছেন?",
+      "এ বছর আমার চেনা কার কাজ বা আয়ে বড় ধাক্কা লেগেছে? চুপচাপ তার জন্য আমি কী করতে পারি?",
+      "কেউ ক্ষতির মুখে পড়লে আমি কি সাহায্যের পথ খোঁজার আগেই তার দোষ খুঁজতে বসি?"
+    ],
+    "lessonEn": "Thank Allah for the harvest He completed before loss teaches you its worth, and treat the one whose harvest failed as someone to help, never as someone to judge.",
+    "lessonBn": "ক্ষতি এসে ফসলের দাম শেখানোর আগেই আল্লাহর শোকর করুন, কারণ তিনিই তা পূর্ণ করেছেন। আর যার ফসল মার খেয়েছে, তার বিচার করতে যাবেন না, তার পাশে দাঁড়ান।"
   }
 };
 
