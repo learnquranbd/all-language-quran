@@ -463,6 +463,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Reply Twelve Words Long",
+          "bn": "বারো শব্দের জবাব"
+        },
+        "p": [
+          {
+            "en": "Qul anzalahu alladhi ya'lamu al-sirra fi al-samawati wa al-ard: say, He sent it down who knows the secret in the heavens and the earth. Two charges stand behind this order. In 25:4 the deniers called the Qur'an a lie invented with other people's help, and in 25:5 old legends dictated morning and evening. The reflection on 25:4 follows who said it and whom they meant. Here the whole answer, closing names included, takes twelve Arabic words, and al-Baghawi introduces it simply as a reply to them.",
+            "bn": "কুল আনযালাহুল্লাযী ইয়ালামুস সিররা ফিস সামাওয়াতি ওয়াল আরদ: বলুন, এটি নাযিল করেছেন তিনি, যিনি আসমান ও যমীনের গোপন কথা জানেন। এই আদেশের পেছনে আছে দুটি অভিযোগ। ২৫:৪ আয়াতে অস্বীকারকারীরা কুরআনকে বলেছিল অন্যদের সাহায্যে বানানো মিথ্যা, আর ২৫:৫ আয়াতে সকাল-সন্ধ্যা পড়ে শোনানো পুরোনো কাহিনি। কে বলেছিল, কাদের কথা বোঝাতে চেয়েছিল, তা আছে ২৫:৪ আয়াতের আলোচনায়। এখানে শেষের দুই নামসহ পুরো জবাব আরবিতে মাত্র বারোটি শব্দ। বাগাভী এর পরিচয় দেন এক কথায়: তাদের জবাব।"
+          },
+          {
+            "en": "At-Tabari writes the reply out in full. Say, Muhammad, to these idolaters of your people who deny the signs of Allah: the matter is not as you say, that this Qur'an is legends of the ancients and that Muhammad ﷺ invented it with the help of others. Rather it is the truth, and it was sent down by the Lord who knows the secret of whoever is in the heavens and whoever is on the earth, from whom nothing is hidden. The denial is brief. The weight falls on who sent it.",
+            "bn": "তাবারী জবাবটি পুরো খুলে লেখেন। হে মুহাম্মাদ, আপনার কওমের যে মুশরিকরা আল্লাহর আয়াতকে মিথ্যা বলছে, তাদের বলুন: ব্যাপারটা তোমরা যেমন বলছ তেমন নয়। এ কুরআন আগের যুগের কাহিনি নয়, মুহাম্মাদ ﷺ অন্যদের সাহায্যে এটি বানিয়েও নেননি। বরং এটি সত্য। এটি নাযিল করেছেন সেই রব, যিনি আসমানে যারা আছে আর যমীনে যারা আছে সবার গোপন কথা জানেন, যাঁর কাছে কিছুই লুকানো নেই। অস্বীকারের জবাব এখানে সংক্ষিপ্ত। জোরটা পড়েছে কে নাযিল করেছেন তার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sender Needs No Tutor",
+          "bn": "যাঁর কোনো শিক্ষক লাগে না"
+        },
+        "p": [
+          {
+            "en": "The verse could have named the Sender in many ways. It chose His knowledge, and al-Qurtubi explains how that choice meets the charge. The One who sent this Qur'an down knows the secret, he writes, so He is the Knower of the unseen, and He does not need a teacher: fa-la yahtaju ila mu'allim. The accusers had pictured a chain of human instruction, someone who knew the old stories reading them to someone who did not. The reply traces the Book to a knowledge that was never taught by anyone.",
+            "bn": "যিনি নাযিল করেছেন, তাঁর পরিচয় আয়াতটি নানাভাবে দিতে পারত। বেছে নিয়েছে তাঁর জ্ঞানের কথা। এই বাছাই অভিযোগের জবাব হয় কীভাবে, কুরতুবী তা বুঝিয়ে দেন। তিনি লেখেন, এ কুরআন যিনি নাযিল করেছেন তিনি গোপন কথা জানেন, তাই তিনি গায়েবের জ্ঞানী, আর তাঁর কোনো শিক্ষকের দরকার নেই: ফালা ইয়াহতাজু ইলা মুআল্লিম। অভিযোগকারীরা কল্পনা করেছিল মানুষের কাছে মানুষের শেখার এক ধারা, যেখানে পুরোনো কাহিনি জানা কেউ তা পড়ে শোনাচ্ছে এমন একজনকে, যে জানে না। জবাব কিতাবটিকে নিয়ে যায় এমন এক জ্ঞানের কাছে, যা কারও কাছ থেকে শেখা নয়।"
+          },
+          {
+            "en": "He then asks why the verse mentions the secret and leaves out what is said openly. His answer is one line: whoever knows the secret knows the open all the more. Naming the harder thing covers the easier one. As-Sa'di reaches the same breadth by listing both sides: He whose knowledge encompasses what is in the heavens and what is on the earth, the unseen and the seen, the spoken aloud and the secret. The same pairing of open speech and secret is treated at length in the reflection on 20:7 and 20:8.",
+            "bn": "এরপর তিনি একটি প্রশ্নের জবাব দেন: আয়াতে গোপন কথার উল্লেখ আছে, প্রকাশ্য কথার নেই কেন? জবাব এক লাইনের। যিনি গোপনটা জানেন, প্রকাশ্যটা তো তিনি আরও ভালো জানেন। কঠিনটার নাম নিলে সহজটা আপনিই এসে যায়। সা'দী একই ব্যাপ্তি বোঝান দুই দিকই গুনে গুনে বলে। আসমানে যা আছে আর যমীনে যা আছে সবই তাঁর জ্ঞানের ঘেরে: গায়েব ও দৃশ্য, প্রকাশ্য ও গোপন। জোরে বলা কথা আর গোপন কথার এই জোড়া নিয়ে বিস্তারিত আলোচনা আছে ২০:৭ ও ২০:৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Secret Is Meant?",
+          "bn": "কার গোপন কথা?"
+        },
+        "p": [
+          {
+            "en": "What exactly is al-sirr here? The commentators give glosses of different width. Al-Baghawi has a single word for it: al-ghayb, the unseen. At-Tabari reads it through persons, the secret of those in the heavens and those on the earth, and he supports this with a chain to Ibn Jurayj, whose gloss is: what the people of the earth and the people of heaven keep secret. On the first reading the secret is whatever lies out of sight. On the second it is something a creature is holding back.",
+            "bn": "এখানে আস-সির্‌র বলতে ঠিক কী বোঝানো হচ্ছে? তাফসীরকারদের ব্যাখ্যা কোথাও চওড়া, কোথাও সুনির্দিষ্ট। বাগাভী এক শব্দে বলেন: আল-গাইব, অদৃশ্য। তাবারী কথাটা ধরেন গোপন যারা রাখে তাদের দিক থেকে: আসমানে যারা আছে আর যমীনে যারা আছে, তাদের গোপন কথা। এর পক্ষে তিনি সনদসহ ইবন জুরাইজের ব্যাখ্যা আনেন: যমীনবাসী ও আসমানবাসী যা গোপন রাখে। প্রথম অর্থে গোপন মানে যা কিছু চোখের আড়ালে। দ্বিতীয় অর্থে গোপন হলো তা, যা কোনো সৃষ্টি নিজের মধ্যে চেপে রাখছে।"
+          },
+          {
+            "en": "Ibn Kathir holds the two together. Allah knows the unseen of the heavens and the earth, he says, and He knows the sara'ir, the inner secrets, just as He knows outward things. The Muyassar does not single out the secret at all, and speaks of a knowledge that encompasses everything in the heavens and the earth. None of them presents his gloss as a rebuttal of another. They differ in where they stand to look: at the hidden world as a whole, or at the hidden part of each being in it.",
+            "bn": "ইবন কাসীর দুটিকে একসঙ্গে রাখেন। তাঁর কথায়, আল্লাহ আসমান ও যমীনের গায়েব জানেন, আর মনের ভেতরের গোপন বিষয় সারাইরও জানেন, ঠিক যেমন জানেন বাইরের বিষয়। মুয়াসসার গোপনের কথা আলাদা করে তোলেই না। সেখানে আছে এমন এক জ্ঞানের কথা, যা আসমান ও যমীনের সবকিছুকে ঘিরে আছে। কেউই নিজের ব্যাখ্যা দিয়ে অন্যেরটা খণ্ডন করছেন না। তফাত শুধু তাকানোর জায়গায়। কেউ দেখছেন গোটা অদৃশ্য জগৎ, কেউ দেখছেন তার ভেতরের প্রত্যেকের লুকানো দিকটুকু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If It Had Been Borrowed",
+          "bn": "যদি ধার করা হতো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi goes on to test the borrowing charge on its own terms, with two arguments. First, if the Qur'an had been taken from the People of the Book and others, it would not have gone beyond what they had. Yet it came with kinds of knowledge, funun, that lie outside their material. So it was not taken from there. The point is about content: a copy cannot hold more than its original, and a reader who suspects copying should be able to say where the surplus came from.",
+            "bn": "কুরতুবী এরপর ধার করার অভিযোগটাকে তার নিজের শর্তেই যাচাই করেন, দুটি যুক্তি দিয়ে। প্রথমত, কুরআন যদি আহলে কিতাব ও অন্যদের কাছ থেকে নেওয়া হতো, তবে তাদের কাছে যা ছিল তার বেশি কিছু এতে থাকত না। অথচ এতে এসেছে জ্ঞানের এমন নানা শাখা, ফুনূন, যা তাদের ভান্ডারের বাইরে। কাজেই এটি সেখান থেকে নেওয়া নয়। যুক্তিটা বিষয়বস্তু নিয়ে। নকলে তো আসলের চেয়ে বেশি থাকতে পারে না। যে নকলের সন্দেহ করে, বাড়তিটুকু কোথা থেকে এল সেটা তাকেই বলতে হবে।"
+          },
+          {
+            "en": "Second, had it been taken from those people, the idolaters would have been as able to get it as Muhammad ﷺ was. The supposed teachers were within everyone's reach. So why did they not produce something to oppose it: fa-halla 'araduhu? With that question he closes the case, saying that their objection fails from every side. The two arguments work differently. One looks inside the Book and finds more than the alleged source could give; the other looks at the accusers and finds that they never used the source they claimed to have found.",
+            "bn": "দ্বিতীয়ত, এটি যদি ওই লোকদের কাছ থেকে নেওয়া হতো, তবে মুহাম্মাদ ﷺ যেমন পেরেছেন, মুশরিকরাও তেমনি পারত। কথিত সেই শিক্ষকেরা তো সবারই নাগালে ছিল। তাহলে তারা এর মোকাবিলায় কিছু আনল না কেন: ফাহাল্লা আরাদূহু? এই প্রশ্ন দিয়েই তিনি আলোচনা গুটিয়ে বলেন, তাদের আপত্তি সব দিক থেকেই বাতিল। যুক্তি দুটির পথ আলাদা। একটি কিতাবের ভেতরে তাকিয়ে দেখে, কথিত উৎস যা দিতে পারত তার চেয়ে বেশি সেখানে আছে। অন্যটি অভিযোগকারীদের দিকে তাকিয়ে দেখে, যে উৎস খুঁজে পাওয়ার দাবি তারা করেছে, তা তারা নিজেরা কখনো কাজে লাগায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News That Fits the Facts",
+          "bn": "খবর, যা ঘটনার সঙ্গে মেলে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir answers the word legends directly. Allah sent down the Qur'an, he says, containing news of the earlier and the later peoples, news that is true and truthful and that matches what is really there, in the past and in the future. A legend is a story whose truth nobody can vouch for. This verse puts behind the Qur'an's accounts One to whom no part of what they tell was ever hidden. The deniers were right that the Book speaks of former peoples. They were wrong about how it knows them.",
+            "bn": "'কাহিনি' কথাটার সরাসরি জবাব দেন ইবন কাসীর। তিনি বলেন, আল্লাহ যে কুরআন নাযিল করেছেন তাতে আছে আগের ও পরের মানুষদের খবর। সে খবর হক ও সত্য, অতীতে হোক বা ভবিষ্যতে, বাস্তবের সঙ্গে তা মিলে যায়। কাহিনি হলো এমন গল্প, যার সত্যতার জামিন কেউ হতে পারে না। আর এ আয়াত কুরআনের বিবরণের পেছনে দাঁড় করায় এমন একজনকে, যাঁর কাছে এসব ঘটনার কোনো অংশ কখনো গোপন ছিল না। কিতাবে আগের জাতিদের কথা আছে, অস্বীকারকারীদের এটুকু কথা ঠিক। কিতাব সেসব জানে কীভাবে, ভুলটা তাদের সেখানে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 25:6 to 25:8 together, reads the reply as pointing to the Qur'an itself: its many subjects could be handled only by One who knows everything, hidden or exposed. It adds that the Arabs, known for their eloquence, were challenged to match a surah and did not; the reflections on 11:13 and 17:88 take up that challenge. As-Sa'di hears an invitation as well. Mentioning Allah's all-embracing knowledge alerts them and urges them to ponder the Qur'an, for had they pondered it they would have seen in it, of His knowledge and rulings, what proves its source.",
+            "bn": "মাআরিফুল কুরআন ২৫:৬ থেকে ২৫:৮ আয়াতের আলোচনা একসঙ্গে করেছে। সেখানে বলা হয়, জবাবটি খোদ কুরআনের দিকেই ইশারা করে। এর এত রকম বিষয় নিয়ে কথা বলা কেবল তাঁর পক্ষেই সম্ভব, যিনি গোপন ও প্রকাশ্য সব জানেন। আরও বলা হয়, ভাষার দক্ষতায় বিখ্যাত আরবদের একটি সূরার সমকক্ষ আনতে বলা হয়েছিল, তারা আনেনি। সেই চ্যালেঞ্জের কথা আছে ১১:১৩ ও ১৭:৮৮ আয়াতের আলোচনায়। সা'দী এখানে একটি দাওয়াতও শোনেন। আল্লাহর সর্বব্যাপী জ্ঞানের কথা তাদের সজাগ করে, কুরআন নিয়ে ভাবতে ডাকে। ভাবলে তারা এতে তাঁর জ্ঞান ও বিধানের এমন কিছু দেখত, যা এর উৎস প্রমাণ করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Knew, and Still Supported Him",
+          "bn": "সব জেনেও তাঁকে সাহায্য করলেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di finds a further proof in the same clause and calls it the way the argument is established against them. The One who sent the Book down has knowledge that encompasses everything. It is therefore impossible, he says, that a created being should forge this Qur'an in His name and say it is from Allah when it is not, while Allah knows it all and yet supports him and helps him against his enemies. As we understand it, a forger can hope to succeed only where the person he misquotes does not know.",
+            "bn": "একই বাক্যাংশে সা'দী আরেকটি প্রমাণ পান। তাঁর ভাষায়, তাদের বিরুদ্ধে দলিল দাঁড়ায় এভাবেই। কিতাব যিনি নাযিল করেছেন, তাঁর জ্ঞান সবকিছুকে ঘিরে আছে। তাই এটা অসম্ভব যে কোনো সৃষ্টি এই কুরআন নিজে বানিয়ে আল্লাহর নামে চালিয়ে দেবে, বলবে এটি আল্লাহর কাছ থেকে, অথচ তা নয়; আর আল্লাহ সব জেনেও তাকে শক্তি জোগাবেন, শত্রুদের বিরুদ্ধে সাহায্য করবেন। আমরা যতটুকু বুঝি, কারও নামে মিথ্যা কথা চালানো লোক সফল হওয়ার আশা করতে পারে কেবল তখনই, যখন যার নামে চালাচ্ছে সে কিছুই জানে না।"
+          },
+          {
+            "en": "He also sets beside this verse a passage from another surah, 26:192 to 26:194, where the Qur'an is called a revelation from the Lord of the worlds, brought down by the Trustworthy Spirit upon the Prophet's ﷺ heart. That passage fills in what this verse leaves short: here we are told who sent it, there also who carried it and where it came to rest. The reflection on 26:193 stays with that descent, and the one on 46:8 shows as-Sa'di making a similar argument when the charge of forgery returns.",
+            "bn": "এ আয়াতের পাশে তিনি অন্য সূরার একটি অংশ রাখেন, ২৬:১৯২ থেকে ২৬:১৯৪। সেখানে কুরআনকে বলা হয়েছে সারা জাহানের রবের নাযিল করা কিতাব, যা বিশ্বস্ত রূহ নবী ﷺ-এর অন্তরে নিয়ে নেমেছেন। এ আয়াতে যা সংক্ষেপে আছে, ওই অংশ তা ভরে দেয়। এখানে জানা গেল কে পাঠিয়েছেন। সেখানে আরও জানা গেল কে বয়ে এনেছেন আর কোথায় এসে পৌঁছেছে। সেই নেমে আসার কথা আছে ২৬:১৯৩ আয়াতের আলোচনায়। আর বানিয়ে বলার অভিযোগ যখন আবার ওঠে, সা'দী তখন কাছাকাছি এক যুক্তি দেন, তা আছে ৪৬:৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Their Hearts Had Settled",
+          "bn": "অন্তরে যা ঠিক করা ছিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the knowledge of secrets as a proof only. He continues: Allah keeps count of that against His creatures, and He will repay them for what their hearts resolved on and what they concealed within themselves. So the clause that defends the Book also turns towards those attacking it. Ibn Kathir says of them, in his comment on the verses just before this, that they knew in themselves that what they were claiming was false. If so, the secret known in the heavens and the earth includes theirs.",
+            "bn": "গোপন জানার কথাটাকে তাবারী শুধু প্রমাণ হিসেবে রেখে দেন না। তিনি এগিয়ে বলেন, আল্লাহ সৃষ্টির এসব কিছুর হিসাব রাখছেন। তাদের অন্তর যা সংকল্প করেছে আর মনের ভেতরে যা লুকিয়ে রেখেছে, তার প্রতিদান তিনি দেবেন। যে বাক্য কিতাবের পক্ষে দাঁড়ায়, সেটাই তাই ঘুরে তাকায় আক্রমণকারীদের দিকে। ঠিক আগের আয়াতগুলোর আলোচনায় ইবন কাসীর তাদের সম্পর্কে বলেন, নিজেদের দাবি যে মিথ্যা, তারা মনে মনে তা জানত। তা-ই যদি হয়, আসমান ও যমীনের যে গোপন কথা আল্লাহ জানেন, তার মধ্যে তাদের এই গোপন কথাটাও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiving Toward Whom?",
+          "bn": "এই ক্ষমা কাদের জন্য?"
+        },
+        "p": [
+          {
+            "en": "Innahu kana ghafuran rahima: He is ever Forgiving, Merciful. Here the commentators part. Al-Qurtubi reads the names as meant for those close to Him: forgiving to His awliya', merciful to them. The Muyassar reads them with the wrongdoers in view: forgiving to whoever repents of sins, and merciful to them in that He did not hurry their punishment. Ibn Kathir hears a call to the deniers themselves to repent, which the reflection on 25:4 has already told. The difference is real, and this page leaves it standing.",
+            "bn": "ইন্নাহূ কানা গাফূরার রাহীমা: নিশ্চয়ই তিনি ক্ষমাশীল, দয়ালু। এখানে এসে তাফসীরকারদের মত আলাদা হয়। কুরতুবীর মতে নাম দুটি তাঁর আপনজনদের জন্য: তিনি তাঁর আউলিয়াদের প্রতি ক্ষমাশীল, তাদের প্রতি দয়ালু। মুয়াসসারের দৃষ্টি গুনাহগারদের দিকে: যে গুনাহ থেকে তওবা করে তার প্রতি তিনি ক্ষমাশীল, আর দয়ালু এই অর্থে যে তাদের শাস্তি দিতে তাড়াহুড়া করেননি। ইবন কাসীর এতে খোদ অস্বীকারকারীদের জন্যই তওবার ডাক শোনেন। সে কথা ২৫:৪ আয়াতের আলোচনায় বলা হয়েছে। পার্থক্যটা সত্যিকারের, আমরা তা যেমন আছে তেমনই রাখছি।"
+          },
+          {
+            "en": "At-Tabari rests on the verb. Kana, in his paraphrase, is lam yazal: He has never ceased to pardon His creatures and have mercy on them, favouring them with His forgiveness. Then he draws the consequence in direct address: because that is His way with His creation, He gives you respite, you who said what you said of falsehood and did what you did of disbelief. In this reading the two names explain a silence. The accusers had spoken, and nothing had struck them. That was His mercy at work, and no sign that He had not heard.",
+            "bn": "তাবারী ভর দেন ক্রিয়াটির উপর। 'কানা' শব্দের মর্ম তিনি বলেন 'লাম ইয়াযাল': তিনি বরাবরই সৃষ্টিকে মাফ করে আসছেন, তাদের দয়া করে আসছেন, নিজের ক্ষমা দিয়ে তাদের উপর অনুগ্রহ করছেন। তারপর সরাসরি তাদের ডেকে ফলটা বলেন। সৃষ্টির সঙ্গে এটাই তাঁর রীতি, তাই তিনি তোমাদের অবকাশ দিচ্ছেন, তোমরা যারা এমন মিথ্যা বলেছ আর এমন কুফরি করেছ। এ ব্যাখ্যায় নাম দুটি একটি নীরবতার কারণ জানায়। অভিযোগকারীরা কথা বলে ফেলেছে, অথচ তাদের উপর কিছু নেমে আসেনি। এ ছিল তাঁর দয়া। তিনি শোনেননি, ব্যাপারটা এমন নয়।"
+          },
+          {
+            "en": "As-Sa'di gives the fullest account of rahim. He was merciful to them in not hastening a punishment they had earned; in accepting their repentance after acts of disobedience; in wiping out the wrongs that went before; in accepting their good deeds; and in restoring whoever returns after running away to the state of those who obey. The last item reaches furthest. On this account a person who comes back is not kept at the edge as a former enemy. He is given the place of the obedient.",
+            "bn": "'রহীম' নামের সবচেয়ে বিস্তারিত ব্যাখ্যা দেন সা'দী। তাদের প্রতি আল্লাহর দয়া কোথায় কোথায়? শাস্তি পাওনা হয়ে গেলেও তিনি তা দিতে তাড়াহুড়া করেননি। নাফরমানির পরেও তাদের তওবা কবুল করেছেন। আগের গুনাহ মুছে দিয়েছেন। নেক আমল কবুল করেছেন। আর যে পালিয়ে গিয়ে আবার ফিরে আসে, তাকে ফিরিয়ে দিয়েছেন অনুগতদের অবস্থায়। শেষ কথাটাই সবচেয়ে দূর পর্যন্ত যায়। এ ব্যাখ্যায়, যে ফিরে আসে তাকে সাবেক শত্রু বলে এক কোণে ফেলে রাখা হয় না। সে জায়গা পায় অনুগতদের কাতারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Completely, Invited Anyway",
+          "bn": "সব জানা, তবু ডাক আসে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith or an occasion of revelation to this verse. A sound narration on a wider theme sits close to its ending, though it is not tied to it: Sahih al-Bukhari 7378, from Abu Musa al-Ash'ari (RA), on Allah's patience with the hurtful things people say of Him while He keeps them well and provides for them. Its wording is in the reflection on 10:68.",
+            "bn": "এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের উপলক্ষ জুড়ে দেয়নি। তবে বড় পরিসরের একটি সহীহ বর্ণনা এর শেষ কথার কাছাকাছি, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। সেটি সহীহ বুখারীর ৭৩৭৮ নম্বর হাদীস, আবু মূসা আশআরী (রাঃ) থেকে। মানুষ আল্লাহ সম্পর্কে কষ্টদায়ক কথা বলে, তবু তিনি ধৈর্য ধরেন, তাদের সুস্থ রাখেন, রিযিক দেন, হাদীসটির বিষয় এই। এর পুরো ভাষ্য আছে ১০:৬৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse answers what certain idolaters of Makkah said about the Qur'an. It describes them and licenses nothing against any living person or community, and it gives no one the power to read another's hidden motives, since that knowledge is exactly what it reserves for Allah. What it leaves a reader with is personal. The One who sent this Book knows why I open it and why I put it off. The same sentence says He has always been Forgiving and Merciful. What would I tell Him, if I stopped explaining myself?",
+            "bn": "কুরআন নিয়ে মক্কার কিছু মুশরিক যা বলেছিল, এ আয়াত তার জবাব। এটি তাদের কথা বর্ণনা করে, আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি দেয় না। অন্যের মনের গোপন মতলব পড়ে ফেলার অধিকারও কাউকে দেয় না, কারণ ঠিক এই জ্ঞানটাই আয়াত আল্লাহর জন্য রেখে দিয়েছে। পাঠকের জন্য যা থাকে তা একান্ত নিজের। এ কিতাব যিনি পাঠিয়েছেন, তিনি জানেন আমি কেন এটি খুলি, আর কেন খুলতে দেরি করি। সেই একই আয়াত বলছে, তিনি বরাবরই ক্ষমাশীল, দয়ালু। নিজের পক্ষে সাফাই দেওয়া থামালে আমি তাঁকে কী বলতাম?"
+          }
+        ]
+      }
+    ]
+  },
   "25:7": {
     "sections": [
       {

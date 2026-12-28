@@ -68325,6 +68325,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah for forgiveness with hope and without presumption: rest that hope on who He is, not on what you have done, and keep the Day you will need it in view.",
     "lessonBn": "আশা নিয়ে আল্লাহর কাছে ক্ষমা চান, তবে তা নিজের পাওনা ভাববেন না। ভরসা রাখুন তিনি কে তার উপর, নিজের আমলের উপর নয়। আর যেদিন ক্ষমা দরকার হবে, সেই দিনটি চোখের সামনে রাখুন।"
+  },
+  "25:6": {
+    "reflectionEn": "They said the Book was made up, copied out, read to him morning and evening. The reply does not begin with their motives. It names a source: this was sent down by the One who knows what is hidden in the heavens and the earth. That includes what the speakers were hiding as they spoke. I would expect the next words to be a threat. Instead the verse closes with forgiveness and mercy, and says He has always been so. I hold both halves together. He knows the reason I give and the reason underneath it, and He still leaves the way back open. Being fully known is frightening only if I mean to go on hiding. If I want to return, it is a relief.",
+    "reflectionBn": "তারা বলেছিল, এ কিতাব বানানো, লিখিয়ে নেওয়া, সকাল-সন্ধ্যা তাঁকে পড়ে শোনানো হয়। জবাবে তাদের মতলবের কথা আগে তোলা হয়নি। বলা হয়েছে উৎসের কথা: এটি নাযিল করেছেন তিনি, যিনি আসমান ও যমীনের গোপন সবকিছু জানেন। কথাগুলো বলার সময় তারা মনে যা লুকাচ্ছিল, সেটাও এর মধ্যে পড়ে। মনে হয়, এবার বুঝি ধমক আসবে। অথচ আয়াত শেষ হয় ক্ষমা আর দয়ার কথায়, আর জানায় তিনি বরাবরই এমন। আমি দুটো কথা একসঙ্গে ধরে রাখি। আমি মুখে যে কারণ বলি আর তার নিচে যে কারণ চাপা থাকে, দুটোই তিনি জানেন। তবু ফেরার পথ খোলা রাখেন। লুকিয়েই থাকতে চাইলে এমন জানা ভয়ের। ফিরতে চাইলে এটাই স্বস্তি।",
+    "pointsEn": [
+      "When the Qur'an asks something hard of me, what reason do I give aloud, and what reason do I keep to myself?",
+      "What would I say differently today if I remembered that the hidden part of it is already known?",
+      "Do I open the Qur'an as words from the One who knows me, or as an old book that other people talk about?",
+      "Is there someone I have closed the door on for what they said, though the way back to God is still open to them?",
+      "What have I been hiding that I could bring to Him tonight and ask Him to forgive?"
+    ],
+    "pointsBn": [
+      "কুরআন যখন আমার কাছে কঠিন কিছু চায়, মুখে আমি কোন কারণ দেখাই, আর কোনটা নিজের মনে চেপে রাখি?",
+      "আমার কথার গোপন দিকটাও আল্লাহর জানা, এটা মনে থাকলে আজ কোন কথাটা অন্যভাবে বলতাম?",
+      "কুরআন খুলি কি এই ভেবে যে, আমাকে যিনি জানেন এ তাঁরই কথা? নাকি এ আমার কাছে লোকমুখে শোনা এক পুরোনো কিতাব?",
+      "কারও কোনো কথার জন্য আমি কি তার মুখের উপর দরজা বন্ধ করে দিয়েছি, অথচ আল্লাহর দিকে ফেরার পথ তার জন্য এখনো খোলা?",
+      "এমন কী লুকিয়ে রেখেছি, যা আজ রাতেই তাঁর সামনে এনে মাফ চাইতে পারি?"
+    ],
+    "lessonEn": "The Qur'an comes from the One who knows every secret, yours included, and He is still Forgiving and Merciful. Stop hiding behind reasons and turn back to Him.",
+    "lessonBn": "কুরআন এসেছে তাঁর কাছ থেকে, যিনি সব গোপন কথা জানেন, আপনারটাও। তবু তিনি ক্ষমাশীল, দয়ালু। অজুহাতের আড়াল ছেড়ে তাঁর দিকে ফিরে আসুন।"
   }
 };
 
