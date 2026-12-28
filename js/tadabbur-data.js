@@ -67745,6 +67745,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say of Allah only what He says of Himself, and look honestly at every share you hand out: where someone's due has been cut short, give it back.",
     "lessonBn": "আল্লাহ সম্পর্কে কেবল তা-ই বলুন যা তিনি নিজের ব্যাপারে বলেছেন। আর নিজের হাতের প্রতিটি ভাগ সৎভাবে দেখুন: কারও হক কম পড়ে থাকলে তা ফিরিয়ে দিন।"
+  },
+  "25:46": {
+    "reflectionEn": "Look at the same patch of ground at first light and again before noon. The shade that covered all of it has gone, and you did not see it leave. The verse gives that disappearance a doer: We drew it in to Us, easily. The shade was not used up, and it did not slip away by itself. The One who stretched it over the land gathered it back, too finely for the eye to catch. Much in my life goes the same way: a free hour, a season of strength, the years of someone I love. I tend to notice only when the line has moved. This verse teaches me to notice sooner, and to remember whose gathering it is.",
+    "reflectionBn": "একই জায়গার মাটি ভোরের আলোয় একবার দেখুন, দুপুরের আগে আরেকবার। যে ছায়া সবটা ঢেকে রেখেছিল, তা আর নেই, অথচ তাকে যেতে আপনি দেখেননি। কাজটা কার, আয়াত তা বলে দেয়: আমি তাকে নিজের দিকে গুটিয়ে নিয়েছি, সহজে। ছায়াটা ফুরিয়ে যায়নি, নিজে নিজে সরেও পড়েনি। যিনি জমিনের উপর তা বিছিয়েছিলেন, তিনিই গুটিয়ে নিয়েছেন, এত সূক্ষ্মভাবে যে চোখ ধরতে পারে না। আমার জীবনের অনেক কিছুও এভাবেই যায়। একটা অবসর সময়, শরীরে জোর থাকার কিছু দিন, প্রিয় কোনো মানুষের বছরগুলো। আমি সাধারণত টের পাই সীমারেখাটা সরে যাওয়ার পর। এ আয়াত আমাকে আরও আগে খেয়াল করতে শেখায়, আর মনে করিয়ে দেয় গুটিয়ে নিচ্ছেন কে।",
+    "pointsEn": [
+      "What has been quietly drawn in from my life this past year, and when did I first notice it was going?",
+      "Which gift is still spread out in front of me today, and how will I use it before it is gathered?",
+      "When something fades, do I think only of the cause I can see, or also of the One who moves the causes?",
+      "What do I treat as hard or impossible that is easy for my Lord, and have I asked Him for it?",
+      "Can I pick one shadow this week, watch it shrink, and let it turn into a moment of remembrance?"
+    ],
+    "pointsBn": [
+      "গত এক বছরে আমার জীবন থেকে চুপচাপ কী গুটিয়ে গেছে? তা যে যাচ্ছে, প্রথম কবে টের পেয়েছিলাম?",
+      "কোন নিয়ামত আজও আমার সামনে বিছানো আছে? গুটিয়ে যাওয়ার আগে আমি তা কীভাবে কাজে লাগাব?",
+      "কিছু ফুরিয়ে এলে আমি কি শুধু চোখে দেখা কারণটা নিয়েই ভাবি, নাকি কারণগুলো যিনি চালান তাঁর কথাও ভাবি?",
+      "কোন জিনিসকে আমি কঠিন বা অসম্ভব ধরে নিয়েছি, যা আমার রবের জন্য সহজ? আমি কি তাঁর কাছে তা চেয়েছি?",
+      "এ সপ্তাহে কি একটা ছায়া বেছে নিয়ে তার ছোট হয়ে আসা দেখতে পারি, আর সেই সময়টুকু জিকিরে কাটাতে পারি?"
+    ],
+    "lessonEn": "See Allah's quiet, easy power in the shade that shrinks each day, and use what He has spread before you while it is still there.",
+    "lessonBn": "প্রতিদিন ছোট হয়ে আসা ছায়ায় আল্লাহর নীরব, অনায়াস কুদরত দেখুন। আর তিনি আপনার সামনে যা বিছিয়ে রেখেছেন, তা থাকতে থাকতেই কাজে লাগান।"
   }
 };
 

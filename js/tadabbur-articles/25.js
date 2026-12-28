@@ -3759,6 +3759,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Shade's Third Movement",
+          "bn": "ছায়ার তৃতীয় দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Thumma qabadnahu ilayna qabdan yasira: then We drew it in to Us, an easy drawing in. The verse is five words long and cannot stand alone, because its \"it\" belongs to the verse before. There the Lord stretched the shade, could have made it still, and made the sun a guide over it (25:45). Now the movement closes, and what was spread is collected. The reflection on 25:45 follows the stretching. Here we stay with the withdrawal, and with what the commentators ask about it: what was drawn in, when, and how.",
+            "bn": "সুম্মা কাবাদনাহু ইলাইনা কাবদাই ইয়াসীরা: তারপর আমি তাকে নিজের দিকে গুটিয়ে নিলাম, সহজ এক গুটিয়ে নেওয়া। আয়াতটি মাত্র পাঁচ শব্দের, আর একা দাঁড়াতে পারে না। কারণ 'তাকে' বলতে যা বোঝায়, তা আছে আগের আয়াতে। সেখানে রব ছায়া বিছিয়েছেন, চাইলে তা স্থির রাখতে পারতেন, আর সূর্যকে করেছেন তার উপর দলীল (২৫:৪৫)। এবার সেই দৃশ্য শেষ হচ্ছে, যা বিছানো ছিল তা তুলে নেওয়া হচ্ছে। বিছানোর কথা আছে ২৫:৪৫ আয়াতের আলোচনায়। এ লেখা থাকবে গুটিয়ে নেওয়ার সঙ্গে, আর তাফসীরকারদের তিন প্রশ্নের সঙ্গে: কী গুটানো হলো, কখন, আর কেমন করে।"
+          },
+          {
+            "en": "Al-Muyassar tells the two verses as one sequence. Allah stretched the shade from dawn to sunrise and made the sun a sign of it; then the shade shrank little by little, and the higher the sun climbed, the more it dwindled. The wording keeps that order, with thumma, then, standing before each new step. The speaker stays the same as well: We made, of the sun, and We drew it in, of the shade. Eyes see a sun rising. The verb names who is acting.",
+            "bn": "মুয়াসসার দুই আয়াতকে একটানা এক ঘটনা হিসেবে বলে। আল্লাহ ফজর থেকে সূর্যোদয় পর্যন্ত ছায়া বিছিয়ে দিলেন, সূর্যকে করলেন তার চিহ্ন। তারপর ছায়া একটু একটু করে গুটিয়ে এল, সূর্য যত উপরে উঠল ছায়া তত কমল। আয়াতের শব্দেও এই ক্রম আছে, প্রতিটি নতুন ধাপের আগে বসেছে সুম্মা, 'তারপর'। বক্তাও একই থাকেন। সূর্যের বেলায় 'আমি করেছি', ছায়ার বেলায় 'আমি গুটিয়ে নিয়েছি'। চোখ দেখে সূর্য উঠছে। কাজটা কার, তা বলে দেয় ক্রিয়াটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gathering What Lay Open",
+          "bn": "ছড়ানো জিনিস গুটিয়ে আনা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi defines the key word: al-qabd is jam' al-munbasit min ash-shay', the gathering of what is spread out of a thing. The definition fits his picture of the scene. Before sunrise, he says, shade covers the whole earth, and when the sun rises Allah draws the shade in, part by part. So the word assumes something already lying open. It answers madda, He stretched, in 25:45. The Lord who extends a thing is the One who gathers it, and neither happens by itself.",
+            "bn": "মূল শব্দটির সংজ্ঞা দেন বাগাভী। কাব্দ মানে জাম'উল মুম্বাসিতি মিনাশ শাই, কোনো জিনিসের যা ছড়িয়ে আছে তা গুটিয়ে আনা। তাঁর আঁকা ছবির সঙ্গে সংজ্ঞাটি মিলে যায়। তিনি বলেন, সূর্য ওঠার আগে ছায়া গোটা জমিনকে ঢেকে রাখে, আর সূর্য উঠলে আল্লাহ সেই ছায়া অংশ অংশ করে গুটিয়ে নেন। অর্থাৎ শব্দটি ধরেই নেয়, আগে থেকে কিছু একটা বিছানো আছে। ২৫:৪৫ আয়াতের মাদ্দা, 'তিনি বিছিয়েছেন', এর জবাব যেন এই শব্দ। যে রব বিছিয়ে দেন, গুটিয়েও নেন তিনিই। কোনোটাই আপনা-আপনি ঘটে না।"
+          },
+          {
+            "en": "The Qur'an uses the same root elsewhere. In 67:19 birds spread their wings overhead and draw them in, wa-yaqbidna. In 2:245 Allah withholds and extends, yaqbidu wa-yabsut, a line whose meanings are followed in the reflection on that verse. Placing these beside ours compares the wording only; the commentaries read here do not make the link. It helps the ear all the same. Open and gathered are two states of one thing, and in each of these verses both states are under Allah's care.",
+            "bn": "একই ধাতুর শব্দ কুরআনে অন্য জায়গাতেও আছে। ৬৭:১৯ আয়াতে পাখিরা মাথার উপর ডানা মেলে, আবার গুটিয়ে নেয়, ওয়া ইয়াকবিদনা। ২:২৪৫ আয়াতে আল্লাহ সংকুচিত করেন আর প্রশস্ত করেন, ইয়াকবিদু ওয়া ইয়াবসুত। সে কথার অর্থগুলো আছে ওই আয়াতের আলোচনায়। এখানে মেলানো হচ্ছে শুধু শব্দ। যে তাফসীরগুলো দেখা হয়েছে, তারা এই যোগসূত্র টানেনি। তবু কান তাতে সাহায্য পায়। মেলা আর গুটানো একই জিনিসের দুই অবস্থা, আর এসব আয়াতের প্রতিটিতে দুই অবস্থাই আল্লাহর তত্ত্বাবধানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Does \"It\" Point To?",
+          "bn": "'তাকে' বলতে কাকে?"
+        },
+        "p": [
+          {
+            "en": "The pronoun in qabadnahu is small, yet it has been read in more than one way. The first reading is the shade. Al-Baghawi says so in two words, ya'ni az-zill, meaning the shade. Al-Qurtubi opens with the same: He means that stretched shade. Ibn Kathir puts the shade first too, then adds with qila, it is said, that it is the sun. He names no one for that second view and does not argue for either.",
+            "bn": "কাবাদনাহু শব্দের শেষের সর্বনামটি ছোট, অথচ তা একাধিকভাবে পড়া হয়েছে। প্রথম পাঠে এটি ছায়া। বাগাভী দুই শব্দে বলে দেন, ইয়া'নিয যিল্ল, অর্থাৎ ছায়া। কুরতুবীও শুরু করেন একই কথায়: উদ্দেশ্য হলো সেই বিছানো ছায়া। ইবন কাসীরও ছায়াকেই আগে রাখেন, তারপর 'কীলা', অর্থাৎ 'বলা হয়েছে' দিয়ে যোগ করেন যে তা সূর্য। দ্বিতীয় মতটি কার, তিনি বলেন না। কোনোটির পক্ষে যুক্তিও দেন না।"
+          },
+          {
+            "en": "At-Tabari's own paraphrase, given as he closes his comment on the verse before, is different. Then We drew in to Us, he writes, that guide, the sun over the shade, with a hidden and swift drawing in, by the fay' that We bring in the evening. On this account the sun's guiding is what gets gathered, and the afternoon shade is the means. He also reports, with qila, the view that the pronoun returns to the shade itself, drawn in after the sun has set.",
+            "bn": "তাবারীর নিজের ব্যাখ্যা অন্য রকম। আগের আয়াতের আলোচনা শেষ করতে গিয়ে তিনি তা দেন। তাঁর ভাষায়: তারপর আমি সেই দলীলকে, ছায়ার উপর সূর্যকে, নিজের দিকে গুটিয়ে নিলাম, গোপন ও দ্রুত এক গুটিয়ে নেওয়ায়, বিকেলে যে ফাই আমি নিয়ে আসি তা দিয়ে। এ হিসাবে গুটানো হয় সূর্যের পথ দেখানোটা, আর তার মাধ্যম হলো বিকেলের ছায়া। 'কীলা' দিয়ে তিনি অন্য মতটিও আনেন: সর্বনামটি ছায়ার দিকেই ফেরে, আর তা গুটানো হয় সূর্য ডোবার পর।"
+          },
+          {
+            "en": "Al-Qurtubi keeps a view close to that, again with qila: We drew in the light of the sun by the fay', an easy drawing in. So the readings face each other. If the pronoun is the shade, light clears the shade away. If it is the sun's light, the returning shade covers the light. Most of the commentaries read here take the shade, and this reflection leaves the others beside it. Fay', the evening partner of zill, is explained in the reflection on 25:45.",
+            "bn": "কাছাকাছি একটি মত কুরতুবীও রেখেছেন, সেটিও 'কীলা' দিয়ে: আমি ফাই দিয়ে সূর্যের আলোকে গুটিয়ে নিলাম, সহজ এক গুটিয়ে নেওয়া। তাহলে পাঠগুলো দাঁড়ায় মুখোমুখি। সর্বনামটি ছায়া হলে আলো এসে ছায়াকে সরায়। আর তা সূর্যের আলো হলে ফিরে আসা ছায়া আলোকে ঢেকে দেয়। এখানে দেখা তাফসীরগুলোর বেশির ভাগ ছায়াকেই নেয়, আর এ লেখা বাকি মতগুলোকেও পাশে রেখে দিচ্ছে। ফাই হলো যিল্লের বিকেলবেলার জোড়া। তার ব্যাখ্যা আছে ২৫:৪৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By Sunrise or by Nightfall",
+          "bn": "সূর্যোদয়ে, নাকি রাত নামলে"
+        },
+        "p": [
+          {
+            "en": "Even those who agree on the shade differ about the hour. The first account watches the morning. Al-Qurtubi says the shade stays in this air for the span between dawn and sunrise; when the sun rises the shade is gathered, and the sun's rays take its place, shining on the earth until it sets. He names Abu Malik and Ibrahim at-Taymi for the view that the gathering is done by the sun: once it rises, the shade starts to go, bit by bit. Al-Baghawi explains it the same way.",
+            "bn": "সর্বনামটি ছায়া, এ কথায় যাঁরা একমত, সময় নিয়ে তাঁদের মধ্যেও ভিন্নতা আছে। এক ব্যাখ্যার চোখ সকালের দিকে। কুরতুবী বলেন, এই আকাশে ছায়া থাকে ফজর থেকে সূর্যোদয় পর্যন্ত সময়টুকু। সূর্য উঠলে ছায়া গুটিয়ে যায়, তার জায়গা নেয় সূর্যের কিরণ, আর ডোবা পর্যন্ত তা জমিনকে আলোকিত রাখে। গুটানোর কাজটা হয় সূর্য দিয়ে, এ মত তিনি আনেন আবু মালিক ও ইবরাহীম তাইমীর নামে: সূর্য উঠলেই ছায়া একটু একটু করে যেতে শুরু করে। বাগাভীর ব্যাখ্যাও তা-ই।"
+          },
+          {
+            "en": "Another account waits for evening. Al-Qurtubi gives it to some people: the gathering comes with sunset, because until the sun has set some shade remains, and its passing is complete only when night arrives and darkness enters upon it. The view at-Tabari relays reasons in the same way: when the sun sets, the stretched shade is gone, and that is the time of its drawing in. Al-Qurtubi's first account sees that hour differently. After sunset there is no shade there, it says, only what is left of the daylight.",
+            "bn": "আরেক ব্যাখ্যা সন্ধ্যার অপেক্ষায় থাকে। কুরতুবী তা আনেন একদল লোকের কথা হিসেবে। তাঁদের মতে ছায়া গুটানো হয় সূর্যাস্তে। কারণ সূর্য না ডোবা পর্যন্ত কিছু ছায়া থেকেই যায়, আর তা পুরোপুরি মিলিয়ে যায় কেবল রাত এলে, অন্ধকার তার উপর নেমে পড়লে। তাবারী যে মতটি বর্ণনা করেন, তার যুক্তিও একই: সূর্য ডুবলে বিছানো ছায়া হারিয়ে যায়, আর সেটাই তাকে গুটানোর সময়। কুরতুবীর প্রথম ব্যাখ্যা ওই সময়টাকে অন্যভাবে দেখে। সূর্যাস্তের পর সেখানে ছায়া বলে কিছু নেই, আছে শুধু দিনের আলোর বাকিটুকু।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar stay with the climbing sun: the higher it goes, the smaller the shade, until, as-Sa'di says, it is gone altogether. Ma'arif al-Qur'an, reading both verses together, follows the whole day, with shades long at sunrise, shortest at noon and long again before sunset, and takes this verse as the shortening. This reflection does not choose between the hours. At either one, something spread across the land is taken back, and a reader can go out and watch.",
+            "bn": "সা'দী আর মুয়াসসার থাকেন উপরে উঠতে থাকা সূর্যের সঙ্গে। সূর্য যত ওঠে, ছায়া তত ছোট হয়, আর সা'দীর কথায়, শেষে একেবারেই চলে যায়। মাআরিফুল কুরআন দুই আয়াত একসঙ্গে পড়ে গোটা দিনটাকে অনুসরণ করে। সূর্য ওঠার সময় ছায়া লম্বা, দুপুরে সবচেয়ে ছোট, সূর্যাস্তের আগে আবার লম্বা। এ আয়াতকে সে নেয় ছায়া ছোট হয়ে আসার অর্থে। কোন সময়টা ঠিক, এ লেখা তা বেছে নিচ্ছে না। দুই সময়েই জমিনজুড়ে বিছানো কিছু একটা ফিরিয়ে নেওয়া হয়, আর পাঠক বাইরে গিয়ে তা নিজেই দেখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yasir: Swift, Hidden, Easy",
+          "bn": "ইয়াসীর: দ্রুত, গোপন, সহজ"
+        },
+        "p": [
+          {
+            "en": "Yasir describes the manner, and here the early authorities part. At-Tabari lists two views. From Ibn 'Abbas he reports sari'an, swiftly, which al-Qurtubi also gives from ad-Dahhak. From Mujahid and Ibn Jurayj he reports khafiyyan, hidden. Al-Qurtubi adds Qatada to that side, and al-Baghawi chooses the same word for his own gloss. Ibn Kathir brings one more, from Ayyub ibn Musa: qalilan qalilan, little by little. Al-Muyassar's phrase for the shrinking shade, yasiran yasiran, sits close to that last one.",
+            "bn": "ইয়াসীর শব্দটি বলে গুটানোর ধরনটা কেমন, আর এখানেই আগের যুগের আলেমদের কথা আলাদা হয়ে যায়। তাবারী দুটি মত আনেন। ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন সারী'আন, দ্রুত। কুরতুবী একই কথা আনেন দাহহাক থেকেও। আর মুজাহিদ ও ইবন জুরাইজ থেকে তাবারী বর্ণনা করেন খাফিয়্যান, গোপনে। এ পক্ষে কুরতুবী যোগ করেন কাতাদাকে, আর বাগাভী নিজের ব্যাখ্যায় এই শব্দটিই বেছে নেন। ইবন কাসীর আইয়ুব ইবন মূসা থেকে আরেকটি আনেন: কালীলান কালীলা, একটু একটু করে। ছায়া কমার কথা মুয়াসসার বলে ইয়াসীরান ইয়াসীরা শব্দে, যা এই শেষ কথাটির কাছাকাছি।"
+          },
+          {
+            "en": "Swift and hidden are not the same claim, and at-Tabari records them as separate views. Then he goes back to the language. Yasir, he says, is from yusr, ease, and in the speech of the Arabs it is what is simple and light. The sense can therefore turn towards what is related from Ibn 'Abbas and from Mujahid alike, because the ease of drawing the shade in may come with quickness and with hiddenness. The root makes room for both reports, and neither is thrown out.",
+            "bn": "দ্রুত আর গোপন এক কথা নয়, তাবারীও এ দুটিকে আলাদা মত হিসেবেই লেখেন। তারপর তিনি ফিরে যান ভাষার কাছে। তাঁর মতে ইয়াসীর এসেছে ইউসর থেকে, মানে সহজতা। আরবদের কথায় ইয়াসীর হলো যা সহজ ও হালকা। তাই ইবন আব্বাস (রাঃ) আর মুজাহিদ, দুজনের বর্ণনার দিকেই অর্থটা যেতে পারে। কারণ ছায়া গুটানো যে সহজ, তা দ্রুততার মধ্যেও ফুটতে পারে, গোপনে ঘটার মধ্যেও। মূল শব্দটি দুই বর্ণনাকেই জায়গা দেয়, কোনোটিকে বাদ দিতে হয় না।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic also starts from ease. Yasiran, he says, means sahlan, easily, and only then does he list swift, hidden and little by little. Al-Qurtubi ties the ease to its owner: drawing it in is easy for Us, he explains, and every matter of our Lord is easy for Him. With that, the word is no longer only about how fast a shadow moves. It speaks of Him who moves it, for whom clearing the shade from a whole land is no labour.",
+            "bn": "ইবন কাসীরও শুরু করেন সহজতা দিয়ে। তাঁর আরবিতে ইয়াসীরান মানে সাহলান, সহজে। দ্রুত, গোপন আর একটু একটু করে, এসব কথা তিনি আনেন তার পরে। সহজটা কার জন্য, কুরতুবী তা বলে দেন। তাঁর ব্যাখ্যায় একে গুটিয়ে নেওয়া আমার জন্য সহজ, আর আমাদের রবের প্রতিটি কাজই তাঁর জন্য সহজ। তখন শব্দটি আর শুধু ছায়ার গতির কথা থাকে না। যিনি ছায়া সরান, কথাটা তাঁকে নিয়েও। গোটা এক জমিন থেকে ছায়া তুলে নিতে তাঁর কোনো কষ্ট নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Fine as a Thread",
+          "bn": "সুতার মতো সরু সীমা"
+        },
+        "p": [
+          {
+            "en": "Why would something as large as the shade over a land be drawn in unseen? Ibn Jurayj, in at-Tabari's report, offers an image: what lies between the sun and the shade is like a thread. As-Suddi, quoted by Ibn Kathir, follows the withdrawal to its end. It is a hidden drawing in, he says, until no shade is left on earth except under a roof or under a tree. What covered everything is reduced to the small patches people stand beneath.",
+            "bn": "গোটা জমিনের উপরের ছায়া এত বড় জিনিস, তা চোখের আড়ালে গুটানো হয় কীভাবে? তাবারীর বর্ণনায় ইবন জুরাইজ একটা ছবি দেন: সূর্য আর ছায়ার মাঝখানে যা আছে, তা সুতার মতো। ইবন কাসীরের উদ্ধৃতিতে সুদ্দী এই গুটিয়ে নেওয়াকে শেষ পর্যন্ত অনুসরণ করেন। তিনি বলেন, এ এক গোপন গুটিয়ে নেওয়া, শেষে জমিনে আর কোনো ছায়া থাকে না, থাকে শুধু ছাদের নিচে বা গাছের নিচে। যা সবকিছু ঢেকে রেখেছিল, তা এসে ঠেকে মানুষের দাঁড়ানোর মতো ছোট ছোট টুকরায়।"
+          },
+          {
+            "en": "The evening reading explains the hiddenness in its own way. At-Tabari relays, with qila, that the word was chosen because the shade does not all leave at once after sunset, nor does the darkness all arrive together. The shade is drawn in unseen, one piece after another, and each piece taken is followed by a piece of the dark. Al-Qurtubi gives nearly the same explanation as the meaning of Qatada's word, and says it is Mujahid's view as well: it does not pass in a single stroke.",
+            "bn": "সন্ধ্যার পাঠ এই গোপনীয়তার ব্যাখ্যা দেয় নিজের মতো করে। তাবারী 'কীলা' দিয়ে বর্ণনা করেন, শব্দটি এসেছে এ কারণে যে সূর্যাস্তের পর ছায়া একবারে সবটা চলে যায় না, অন্ধকারও একসঙ্গে সবটা এসে পড়ে না। ছায়া গুটানো হয় চুপিসারে, এক অংশের পর আরেক অংশ, আর প্রতিটি অংশের পিছু পিছু আসে অন্ধকারের একটি অংশ। কাতাদার কথার অর্থ হিসেবে কুরতুবী প্রায় একই ব্যাখ্যা দেন, আর বলেন মুজাহিদের মতও এটাই। ছায়া এক ধাক্কায় মিলিয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Us, by His Power",
+          "bn": "ইলাইনা: আমার দিকে, কুদরতে"
+        },
+        "p": [
+          {
+            "en": "The verse says ilayna, to Us, and a listener may imagine the shade travelling somewhere. Ma'arif al-Qur'an removes that picture. It is well known, it says, that Allah is beyond body and direction, so there is no question of the shade being pulled towards Him in that sense; the meaning is that the shade shortens by His supreme power. The word still matters to the reader. It keeps the shade's going from looking like a mere absence, as if it had simply run out.",
+            "bn": "আয়াতে আছে ইলাইনা, 'আমার দিকে'। শুনে মনে হতে পারে, ছায়াটা বুঝি কোথাও চলে যাচ্ছে। মাআরিফুল কুরআন সে ছবি সরিয়ে দেয়। তার কথায়, এ তো জানা বিষয় যে আল্লাহ দেহ ও দিকের ঊর্ধ্বে। তাই ওই অর্থে তাঁর দিকে ছায়া টেনে নেওয়ার প্রশ্নই ওঠে না। উদ্দেশ্য হলো, ছায়া ছোট হয় তাঁর পরিপূর্ণ কুদরতে। তবু পাঠকের কাছে শব্দটির মূল্য আছে। ছায়ার চলে যাওয়াকে সে নিছক ফুরিয়ে যাওয়া বলে মনে হতে দেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi's gloss, easy for Us, 'alayna, puts the weight on power as well. The Qur'an uses that pair of words for something far larger. In 50:44 the gathering of the dead is hashrun 'alayna yasir, a gathering easy for Us. The commentaries read here do not join the two verses, so this is only a likeness of wording. Even so, someone who has watched the shade gathered from a whole landscape has already seen a small picture of what easy means there.",
+            "bn": "কুরতুবীর ব্যাখ্যা, 'আমার জন্য সহজ', আলাইনা, সেটাও জোর দেয় কুদরতের উপর। কুরআন এই দুই শব্দের জোড়া ব্যবহার করেছে আরও অনেক বড় কিছুর জন্য। ৫০:৪৪ আয়াতে মৃতদের জড়ো করা হলো হাশরুন আলাইনা ইয়াসীর, এমন এক সমাবেশ যা আমার জন্য সহজ। এখানে দেখা তাফসীরগুলো দুই আয়াতকে জোড়েনি, তাই মিলটা শুধু শব্দের। তবু যে মানুষ বিরাট এক প্রান্তর থেকে ছায়া গুটিয়ে যেতে দেখেছে, সেখানে 'সহজ' কথাটার মানে কী, তার ছোট একটা ছবি সে আগেই দেখে ফেলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seasons, Benefits, Prayer Times",
+          "bn": "ঋতু, উপকার আর নামাযের ওয়াক্ত"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di widens the view. Shade and sun follow one another over people, who see it with their own eyes. From that come the alternation of night and day, the succession of the seasons and many benefits. All this, he says, is among the clearest proofs of Allah's power and greatness, of the fullness of His mercy and of His care for His servants, and that He alone is worshipped, praised, loved and magnified. Al-Muyassar closes on the same note: He alone deserves worship.",
+            "bn": "সা'দী দৃষ্টিটা বড় করেন। মানুষের উপর ছায়া আর রোদ একের পর এক আসে, মানুষ তা নিজের চোখেই দেখে। এ থেকেই আসে রাত আর দিনের পালাবদল, ঋতুর পর ঋতু, আর বহু উপকার। তাঁর মতে এসবই আল্লাহর কুদরত ও মহিমার, তাঁর রহমতের পূর্ণতার আর বান্দাদের প্রতি তাঁর যত্নের সবচেয়ে স্পষ্ট প্রমাণগুলোর মধ্যে পড়ে। আরও প্রমাণ যে ইবাদত, প্রশংসা, ভালোবাসা আর সম্মান কেবল তাঁরই। মুয়াসসারও শেষ করে একই সুরে: ইবাদতের যোগ্য একমাত্র তিনি।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration, not spoken about it, shows the shade serving worship. In Sahih Muslim (612), from 'Abdullah ibn 'Amr, the Prophet ﷺ sets out the times of the prayers. One version mentions, for the noon prayer, the sun's passing its height and a man's shadow equal to his length, and it places the dawn prayer between the break of dawn and sunrise. Another line of that hadith is quoted in the reflection on 84:18.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস জুড়ে দেয়নি। তবে একটি সাধারণ বর্ণনা আছে, যা এ আয়াত প্রসঙ্গে বলা নয়। সেখানে দেখা যায়, ছায়া ইবাদতের কাজেও লাগে। সহীহ মুসলিমে (৬১২) আব্দুল্লাহ ইবন আমর (রাঃ) থেকে এসেছে, নবী ﷺ নামাযের ওয়াক্তগুলো বলে দিয়েছেন। এক বর্ণনায় যোহরের বেলায় আছে সূর্য ঢলে পড়া আর মানুষের ছায়া তার নিজের সমান হওয়ার কথা। আর ফজরের ওয়াক্ত রাখা হয়েছে সুবহে সাদিক থেকে সূর্যোদয়ের মাঝে। হাদীসটির আরেকটি অংশ উদ্ধৃত আছে ৮৪:১৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While It Is Still Spread",
+          "bn": "যতক্ষণ বিছানো আছে"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here keep the verse to shade and sunlight. What follows is a reader's reflection, not their teaching. Much that leaves us leaves in this way: a season of health, a free hour, a parent's strength, drawn in so quietly that we notice only when the line has moved. The verse does not explain such losses. It does teach us to ask who gathers as well as who gives, and the shade it speaks of is spread again with the next dawn.",
+            "bn": "এখানে দেখা তাফসীরগুলো আয়াতটিকে ছায়া আর রোদের কথাতেই রাখে। এরপর যা বলা হচ্ছে তা একজন পাঠকের ভাবনা, তাদের শিক্ষা নয়। আমাদের কাছ থেকে যা চলে যায়, তার অনেকটা এভাবেই যায়। সুস্থতার কিছু দিন, একটা অবসর সময়, মা-বাবার শরীরের জোর। এত চুপচাপ গুটিয়ে যায় যে টের পাই সীমারেখাটা সরে যাওয়ার পর। এসব হারানোর ব্যাখ্যা আয়াতটি দেয় না। তবে কে দেন, শুধু তা নয়, কে গুটিয়ে নেন সেটাও জিজ্ঞেস করতে শেখায়। আর যে ছায়ার কথা এখানে, পরের ভোরে তা আবার বিছানো হয়।"
+          },
+          {
+            "en": "A small practice can come from this. Choose one shadow you pass every day, a wall by the gate or a tree on the road. Look at it early, and again before noon, and tell yourself: my Lord stretched this, and my Lord is drawing it in. Then ask what in your own day is being gathered while you look elsewhere, and use it while it is still spread. The night that comes after the shade has its own verse, 25:47.",
+            "bn": "এখান থেকে ছোট একটা অভ্যাস গড়া যায়। প্রতিদিন যে ছায়ার পাশ দিয়ে যান, তার একটা বেছে নিন। গেটের পাশের দেয়াল হতে পারে, রাস্তার কোনো গাছও হতে পারে। ভোরে একবার দেখুন, দুপুরের আগে আরেকবার। মনে মনে বলুন: আমার রব এটা বিছিয়েছিলেন, আমার রবই এটা গুটিয়ে নিচ্ছেন। তারপর ভাবুন, আপনি অন্যদিকে তাকিয়ে থাকতে থাকতে নিজের দিনের কোন জিনিসটা গুটিয়ে যাচ্ছে। বিছানো থাকতেই তা কাজে লাগান। ছায়ার পরে যে রাত আসে, তার কথা আছে ২৫:৪৭ আয়াতে।"
+          }
+        ]
+      }
+    ]
+  },
   "25:47": {
     "sections": [
       {
