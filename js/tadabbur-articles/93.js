@@ -100,7 +100,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "No tafsir consulted for this verse attaches a hadith to the Muyassar's rule, so what follows is a general narration, not a report tied to this verse. Al-Bukhari (6646) records from Ibn Umar that the Messenger of Allah ﷺ came upon Umar ibn al-Khattab while he was travelling with a group of riders and swearing by his father. The page's English gives the Prophet's words: \"Lo! Allah forbids you to swear by your fathers, so whoever has to take an oath, he should swear by Allah or keep quiet.\"",
+            "en": "No tafsir consulted for this verse attaches a hadith to the Muyassar's rule, so what follows is a general narration, not a report tied to this verse. Al-Bukhari (6646) records from Ibn Umar that the Messenger of Allah ﷺ came upon Umar ibn al-Khattab while he was travelling with a group of riders and swearing by his father. The published English gives the Prophet's words: \"Lo! Allah forbids you to swear by your fathers, so whoever has to take an oath, he should swear by Allah or keep quiet.\"",
             "bn": "এ আয়াতের জন্য দেখা কোনো তাফসীর মুয়াসসারের নিয়মটির সঙ্গে কোনো হাদীস জোড়েনি। তাই নিচের বর্ণনা সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়। বুখারী (৬৬৪৬) ইবন উমার (রাঃ) থেকে বর্ণনা করেন: উমার ইবনুল খাত্তাব (রাঃ) একদল আরোহীর সঙ্গে পথ চলছিলেন আর নিজের বাবার নামে কসম খাচ্ছিলেন। রাসূলুল্লাহ ﷺ তাঁর কাছে এসে বললেন: \"শোনো! আল্লাহ তোমাদের নিষেধ করেছেন বাপ-দাদার নামে কসম খেতে। কাজেই যাকে কসম খেতেই হয়, সে যেন আল্লাহর নামে কসম খায়, নয়তো চুপ থাকে।\""
           },
           {
