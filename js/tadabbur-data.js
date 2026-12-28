@@ -68843,6 +68843,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Listen to the defence you give when you are cornered. If your own words prove the other side right, stop defending and follow the truth you have just spoken.",
     "lessonBn": "কোণঠাসা হলে নিজের পক্ষে যা বলেন, তা মন দিয়ে শুনুন। নিজের কথাই যদি অপর পক্ষকে সঠিক প্রমাণ করে, তবে তর্ক থামিয়ে এইমাত্র বলা সত্যটার পথ ধরুন।"
+  },
+  "51:16": {
+    "reflectionEn": "In the Garden, the people of taqwa are shown doing one simple thing: taking what their Lord has given them. Then the verse looks back and gives the reason: before that, they were doers of good. Some of those who explained the verse heard this taking as their life in this world, receiving each duty from Allah and carrying it out. Either way it is a picture of willing hands. Perhaps a person who welcomes Allah's commands is already learning how to welcome His gifts. So I look at my own hands. When a duty arrives, do I take it as a gift or as a bill? When a blessing arrives, am I content, or already comparing? And what good am I doing now, while it is still 'before'?",
+    "reflectionBn": "জান্নাতে মুত্তাকীদের দেখা যাচ্ছে খুব সহজ একটা কাজ করতে: রব যা দিয়েছেন তা তারা গ্রহণ করছে। তারপর আয়াত পেছনে ফিরে কারণটা বলে দেয়: এর আগে তারা ছিল সৎকর্মশীল। যাঁরা আয়াতটির ব্যাখ্যা করেছেন, তাঁদের কেউ কেউ এই গ্রহণ করাকে দুনিয়ার জীবনের কথা বলে বুঝেছেন। আল্লাহর কাছ থেকে একেকটা দায়িত্ব আসছে, আর তারা তা হাতে নিয়ে পালন করছে। যেভাবেই পড়ি, ছবিটা আগ্রহে বাড়ানো হাতের। আল্লাহর হুকুমকে যে স্বাগত জানায়, সে হয়তো তাঁর দান গ্রহণ করাও শিখে নিচ্ছে। তাই নিজের হাতের দিকে তাকাই। দায়িত্ব এলে আমি কি তা উপহার ভেবে নিই, নাকি বোঝা ভেবে? নিয়ামত এলে কি সন্তুষ্ট হই, নাকি তখনই তুলনা শুরু করি? আর এখন, এই 'আগে'র সময়টা থাকতে, আমি কী ভালো কাজ করছি?",
+    "pointsEn": [
+      "Which command of Allah do I still treat as a burden, and what would change if I received it as a gift?",
+      "When something good last reached me, did I thank Allah for it, or look first at what someone else had?",
+      "What good do I do that nobody has made me do?",
+      "Whom could I benefit this week with money, knowledge, advice or simply a gentle word?",
+      "If my life so far were summed up in one word after 'before that, they were', what would the word be?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন হুকুমটা আমার কাছে এখনো বোঝা মনে হয়? উপহার ভেবে নিলে কী বদলে যেত?",
+      "শেষবার যখন ভালো কিছু পেয়েছি, আল্লাহর শোকর আদায় করেছি, নাকি আগে দেখেছি অন্যজন কী পেল?",
+      "এমন কোন ভালো কাজ আমি করি, যা করতে কেউ আমাকে বাধ্য করেনি?",
+      "এ সপ্তাহে কার উপকারে আসতে পারি, টাকা দিয়ে, ইলম দিয়ে, পরামর্শ দিয়ে, কিংবা শুধু একটা নরম কথা দিয়ে?",
+      "'এর আগে তারা ছিল', এই কথার পরে আমার এ পর্যন্ত জীবনটাকে এক শব্দে বলতে হলে শব্দটা কী হতো?"
+    ],
+    "lessonEn": "Take each command of Allah as a gift and each blessing with contentment, and do good now, while your 'before' is still being written.",
+    "lessonBn": "আল্লাহর প্রতিটি হুকুম উপহার ভেবে নিন, প্রতিটি নিয়ামত নিন সন্তুষ্ট মনে, আর আপনার 'আগের' জীবন লেখা শেষ হওয়ার আগেই ভালো কাজ করুন।"
   }
 };
 

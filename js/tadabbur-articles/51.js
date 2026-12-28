@@ -1531,6 +1531,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words, Looking Both Ways",
+          "bn": "নয় শব্দে সামনে ও পেছনে"
+        },
+        "p": [
+          {
+            "en": "Akhidhina ma atahum rabbuhum, innahum kanu qabla dhalika muhsinin: taking what their Lord has given them; indeed, before that, they were doers of good. The verse is nine Arabic words, and it finishes a sentence already under way. 51:15 placed the people of taqwa among gardens and springs, and the reflection on that verse stays with the place. This verse turns to the people in it. It says what they are doing, then looks back and says what they used to be.",
+            "bn": "আখিযীনা মা আতাহুম রাব্বুহুম, ইন্নাহুম কানূ কাবলা যালিকা মুহসিনীন: রব তাদের যা দিয়েছেন তা তারা গ্রহণ করছে; এর আগে তারা ছিল সৎকর্মশীল। আয়াতটিতে আরবি শব্দ নয়টি, আর তা আগে শুরু হওয়া এক বাক্যকে শেষ করে। ৫১:১৫ আয়াত মুত্তাকীদের রেখেছে বাগান আর ঝর্ণার মাঝে, সেই জায়গার কথা আছে ওই আয়াতের আলোচনায়। এ আয়াত তাকায় সেখানকার মানুষগুলোর দিকে। তারা এখন কী করছে তা জানায়, তারপর পেছনে ফিরে বলে তারা আগে কেমন ছিল।"
+          },
+          {
+            "en": "Each half leaves a question open. In the first: what are they taking, the delights of the Garden, or the duties their Lord laid on them? In the second: before what? Before they entered the Garden, or before those duties were made binding? The commentators do not agree on either, and an answer to the first question tends to bring an answer to the second along with it. Both lines are set out below under the names of those who hold them.",
+            "bn": "আয়াতের দুই অংশেই একটা করে প্রশ্ন খোলা থাকে। প্রথম অংশে প্রশ্ন, তারা কী গ্রহণ করছে? জান্নাতের নিয়ামত, নাকি রবের দেওয়া দায়িত্ব? দ্বিতীয় অংশে প্রশ্ন, কীসের আগে? জান্নাতে ঢোকার আগে, নাকি সেই দায়িত্ব ফরয হওয়ার আগে? কোনোটিতেই তাফসীরকারেরা একমত নন। আর প্রথম প্রশ্নের উত্তর সাধারণত দ্বিতীয়টার উত্তরও সঙ্গে নিয়ে আসে। যাঁরা যে মত দিয়েছেন, নিচে তাঁদের নামেই দুটি ধারা তুলে ধরা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Garden Puts in Hand",
+          "bn": "জান্নাতে হাতে যা আসে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi hears reward. He explains atahum with a'tahum, another verb for giving, and says the gift is min al-khayr wal-karama, of good and honour. Al-Qurtubi passes on a similar reading from ad-Dahhak: what He gave them of reward and of many kinds of honour. Reward, thawab, is the word to notice there. On this reading what reaches their hands is an answer to something, and the second half of the verse will say to what.",
+            "bn": "বাগাভী এখানে পুরস্কারের কথা শোনেন। আতাহুম শব্দটি তিনি বোঝান দেওয়া অর্থের আরেক ক্রিয়া আ'তাহুম দিয়ে। আর দানটা কী, তা বলেন এভাবে: মিনাল খাইরি ওয়াল কারামাহ, কল্যাণ আর সম্মান। কুরতুবী দাহহাক থেকে কাছাকাছি একটি ব্যাখ্যা আনেন: আল্লাহ তাদের যে সওয়াব আর নানা রকম সম্মান দিয়েছেন। এখানে খেয়াল করার শব্দ সওয়াব, অর্থাৎ প্রতিদান। এ ব্যাখ্যায় তাদের হাতে যা আসছে তা কোনো কিছুর জবাবে আসছে। কীসের জবাবে, আয়াতের দ্বিতীয় অংশ তা বলবে।"
+          },
+          {
+            "en": "The Muyassar and Ibn Kathir add the feeling. In the Muyassar, Allah gave them all they wished for of the kinds of bliss, and they took it radina bihi, content with it, their souls glad of it. Ibn Kathir names what they receive as na'im, surur and ghibta: bliss, joy and glad contentment. The giver stays in view as well. The verse could have said only that they have, or that they enjoy. It says they take what rabbuhum, their Lord, has given.",
+            "bn": "মুয়াসসার আর ইবন কাসীর এর সঙ্গে মনের অবস্থাটাও যোগ করেন। মুয়াসসারের ভাষায়, আল্লাহ তাদের সব রকম নিয়ামতের যত সাধ ছিল সবই দিয়েছেন। তারা তা নিয়েছে রাদীনা বিহী, তাতে সন্তুষ্ট হয়ে, খুশি মনে। ইবন কাসীর তাদের পাওয়া জিনিসের নাম বলেন নাঈম, সুরূর আর গিবতা: নিয়ামত, আনন্দ আর তৃপ্তিভরা খুশি। দাতাও চোখের আড়াল হন না। আয়াত শুধু বলতে পারত, তাদের আছে, কিংবা তারা উপভোগ করছে। বলেছে, তারা গ্রহণ করছে তা-ই, যা দিয়েছেন রাব্বুহুম, তাদের রব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Duties Taken Up and Done",
+          "bn": "ফরয হাতে নিয়ে পালন করা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari hears something else. His gloss is 'amilina ma amarahum bihi rabbuhum, mu'addina fara'idahu: acting on what their Lord commanded them, discharging the duties He made binding. What was given, on this reading, is the command, and to take it is to do it. For it he cites a report, carried by his own chain to Ibn 'Abbas (RA), on that same topic, the obligatory duties. The chain is taken up below, and the reading is given here as at-Tabari's own.",
+            "bn": "তাবারী শোনেন অন্য কথা। তাঁর ব্যাখ্যা: আমিলীনা মা আমারাহুম বিহী রাব্বুহুম, মুআদ্দীনা ফারাইদাহু। রব তাদের যা হুকুম করেছেন তারা তা-ই করছে, তাঁর ফরযগুলো আদায় করছে। এভাবে পড়লে যা দেওয়া হয়েছে তা হলো হুকুম, আর তা গ্রহণ করা মানে পালন করা। এর পক্ষে তিনি নিজের সনদে ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছানো একটি বর্ণনা আনেন, বিষয় সেই একই, ফরযসমূহ। সনদটির কথা নিচে আসছে। এখানে ব্যাখ্যাটি তুলে ধরা হলো তাবারীর নিজের মত হিসেবেই।"
+          },
+          {
+            "en": "Al-Qurtubi records this reading too, and gives it two names, Ibn 'Abbas and Sa'id ibn Jubayr: taking what their Lord gave them means acting on the obligatory duties. He sets it directly after the reading of ad-Dahhak and does not say which he prefers. A reader who opens his page finds both meanings side by side, the reward received and the duty performed, each with an early name attached.",
+            "bn": "কুরতুবীও এ ব্যাখ্যা লিপিবদ্ধ করেন, আর এর সঙ্গে জুড়ে দেন দুটি নাম, ইবন আব্বাস ও সাঈদ ইবন জুবাইর। তাঁদের মতে রবের দেওয়া জিনিস গ্রহণ করা মানে ফরযের উপর আমল করা। দাহহাকের ব্যাখ্যার ঠিক পরেই তিনি কথাটা রাখেন, কোনটা তাঁর পছন্দ তা বলেন না। তাই তাঁর পাতা খুললে দুটি অর্থই পাশাপাশি মেলে। একদিকে পাওয়া পুরস্কার, অন্যদিকে আদায় করা ফরয, আর প্রতিটির সঙ্গে আছে প্রথম যুগের কারও নাম।"
+          },
+          {
+            "en": "How can a command be given and taken? The Qur'an speaks that way elsewhere. In 7:144 Allah tells Musa (AS) to take what He has given him and to be among the thankful, and 7:145 goes on to the tablets and tells him to take them with strength. None of the commentaries read here brings those verses in. The comparison is this page's own, offered only as a help in hearing at-Tabari's sense, not as proof of it.",
+            "bn": "হুকুম আবার দেওয়া-নেওয়া যায় কীভাবে? কুরআন অন্য জায়গায় এভাবেই কথা বলেছে। ৭:১৪৪ আয়াতে আল্লাহ মূসা (আঃ)-কে বলেন, তিনি যা দিয়েছেন তা গ্রহণ করতে আর শোকরগুজারদের দলে থাকতে। ৭:১৪৫ আয়াতে আসে ফলকের কথা, আর সেগুলো শক্ত হাতে ধরার হুকুম। এখানে পড়া কোনো তাফসীর আয়াত দুটি টেনে আনেনি। তুলনাটা এ লেখার নিজের। তা আনা হলো শুধু তাবারীর অর্থটা বোঝার সুবিধার জন্য, তার প্রমাণ হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Ibn Kathir Objects",
+          "bn": "ইবন কাসীরের আপত্তি কোথায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens his note with at-Tabari's reading, under the name Ibn Jarir, and quotes the report from Ibn 'Abbas with its chain. Then he questions it twice. On the chain, his judgement is that it is weak and that the saying is not established from Ibn 'Abbas. He goes on to note that 'Uthman ibn Abi Shayba transmitted it by another route, in which Sa'id ibn Jubayr stands between Muslim al-Batin and Ibn 'Abbas, and he adds no comment on that route.",
+            "bn": "ইবন কাসীর আলোচনা শুরু করেন তাবারীর ব্যাখ্যা দিয়েই, তাঁকে ইবন জারীর নামে উল্লেখ করে। ইবন আব্বাসের বর্ণনাটিও সনদসহ তুলে দেন। তারপর আপত্তি তোলেন দুই দিক থেকে। সনদ নিয়ে তাঁর রায়, এটি দুর্বল, আর কথাটি ইবন আব্বাস থেকে প্রমাণিত নয়। এরপর তিনি জানান, উসমান ইবন আবী শাইবা এটি আরেক পথে বর্ণনা করেছেন। সে পথে মুসলিম আল-বাতীন আর ইবন আব্বাসের মাঝখানে আছেন সাঈদ ইবন জুবাইর। ওই পথ নিয়ে তিনি কোনো মন্তব্য করেন না।"
+          },
+          {
+            "en": "On the meaning, he says the explanation is open to question, fihi nazar, and his reason is grammar. Akhidhin is a hal, a word for the state someone is in, and he ties it to the words fi jannatin wa-'uyun in the verse before. The people of taqwa, while they are in the gardens and springs, are taking what their Lord has given them. The taking happens there, and so he explains what is taken as bliss and joy.",
+            "bn": "অর্থ নিয়ে তিনি বলেন, ব্যাখ্যাটি ভেবে দেখার মতো, ফীহি নাযার, অর্থাৎ এতে আপত্তির জায়গা আছে। তাঁর যুক্তি ব্যাকরণের। আখিযীন হলো হাল, মানে কেউ কোন অবস্থায় আছে তা বোঝানোর শব্দ। তিনি একে জুড়ে দেন আগের আয়াতের ফী জান্নাতিন ওয়া উয়ূন কথাটির সঙ্গে। অর্থাৎ মুত্তাকীরা বাগান আর ঝর্ণার মাঝে থাকা অবস্থাতেই রবের দেওয়া জিনিস গ্রহণ করছে। গ্রহণটা ঘটছে সেখানে। তাই যা গ্রহণ করা হচ্ছে, তিনি তার অর্থ করেন নিয়ামত আর আনন্দ।"
+          },
+          {
+            "en": "Al-Qurtubi makes the same grammatical remark, that akhidhin is in the accusative as a hal. He draws no conclusion from it and goes on to report both readings. At-Tabari does not discuss the grammar in his note here; he says that the people of interpretation held what he holds, and cites the report from Ibn 'Abbas. The disagreement is a real one, and this page leaves it standing with the names attached to each side.",
+            "bn": "ব্যাকরণের একই কথা কুরতুবীও বলেন: আখিযীন শব্দে নসব এসেছে হাল হওয়ার কারণে। তবে তা থেকে তিনি কোনো সিদ্ধান্ত টানেন না, এগিয়ে গিয়ে দুটি ব্যাখ্যাই বর্ণনা করেন। তাবারী তাঁর এ আলোচনায় ব্যাকরণের প্রসঙ্গ তোলেন না। তিনি বলেন, তাফসীরবিদেরা তাঁর মতোই বলেছেন, আর ইবন আব্বাসের বর্ণনাটি উল্লেখ করেন। মতভেদটা সত্যিকারের। দুই পক্ষের নাম পাশে রেখে এ লেখা সেটাকে সেভাবেই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Best of Gifts",
+          "bn": "সবচেয়ে ভালো দান"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di writes yahtamil, it may mean, for each of the two. The first is the Garden: their Master has given its people all they longed for, and they took it content, with cooled eyes and glad souls. They asked for no substitute and wished for no move away from it. His wording comes close to 18:108, where those in the gardens of Firdaws desire no removal from them. He does not cite that verse; the comparison is this page's own.",
+            "bn": "সা'দী দুটি অর্থের প্রতিটির বেলায় লেখেন ইয়াহতামিলু, হতে পারে। প্রথমটা জান্নাতের। মাওলা জান্নাতবাসীদের সব সাধ পূরণ করেছেন। তারা তা নিয়েছে সন্তুষ্ট হয়ে, চোখ জুড়িয়েছে, মন ভরেছে খুশিতে। এর বদলে তারা অন্য কিছু চায়নি, এখান থেকে সরে যেতেও চায় না। তাঁর কথাগুলো ১৮:১০৮ আয়াতের খুব কাছাকাছি। সেখানে ফিরদাউসের বাগানের বাসিন্দারা সেখান থেকে সরতে চায় না। তবে সা'দী আয়াতটির উল্লেখ করেননি, তুলনাটা এ লেখার নিজের।"
+          },
+          {
+            "en": "The second is this world. The people of taqwa take what Allah gave them of commands and prohibitions, welcoming them with an open breast, carrying out what He ordered in the fullest way and holding back for His sake from what He forbade. Then comes a thought that outlasts the dispute. These commands and prohibitions are afdal al-'ataya, the best of gifts, and what they deserve is to be received with thanks to Allah and with submission.",
+            "bn": "দ্বিতীয় অর্থ এই দুনিয়ার। আল্লাহ যে আদেশ আর নিষেধ দিয়েছেন, মুত্তাকীরা তা গ্রহণ করে খোলা মনে, স্বাগত জানিয়ে। যা করতে বলেছেন তা করে সবচেয়ে সুন্দরভাবে, যা থেকে মানা করেছেন তাঁর খাতিরেই তা থেকে সরে থাকে। তারপর আসে এমন এক কথা, যা মতভেদ পেরিয়েও থেকে যায়। এই আদেশ-নিষেধই আফদালুল আতায়া, সবচেয়ে ভালো দান। এর হক হলো আল্লাহর শোকর আদায় করে আর অনুগত হয়ে তা গ্রহণ করা।"
+          },
+          {
+            "en": "He does choose. The first meaning, he says, fits the run of the passage more closely, because their life in this world and their deeds are mentioned next, in the words innahum kanu qabla dhalika. His argument is from context where Ibn Kathir's was from grammar, and both arrive at the same reading. Yet as-Sa'di leaves his praise of the second meaning on the page, and nothing in his preference takes it back.",
+            "bn": "তবে সা'দী একটা বেছে নেন। তাঁর মতে প্রথম অর্থটাই কথার ধারার সঙ্গে বেশি মেলে। কারণ দুনিয়ায় তারা কেমন ছিল আর কী আমল করত, সে কথা আসছে এর পরে, ইন্নাহুম কানূ কাবলা যালিকা অংশে। ইবন কাসীরের যুক্তি ছিল ব্যাকরণের, সা'দীর যুক্তি প্রসঙ্গের। দুজনে পৌঁছান একই অর্থে। তবু দ্বিতীয় অর্থ নিয়ে সা'দীর প্রশংসাটুকু পাতায় থেকেই যায়। নিজের পছন্দ জানাতে গিয়ে তিনি তা ফিরিয়ে নেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Garden or the Duties",
+          "bn": "জান্নাতের আগে, না ফরযের আগে"
+        },
+        "p": [
+          {
+            "en": "Qabla dhalika, before that. At-Tabari reads it as before the duties were made obligatory for them, and explains muhsinin as obedient to Allah before that. He cites the report from Ibn 'Abbas here again, on the same topic. Al-Qurtubi relays this reading too, under the name of Ibn 'Abbas and without a chain. On this view the good deeds came first and the obligation after them. It is set down here as the view of those who hold it, and nothing further is drawn from it.",
+            "bn": "কাবলা যালিকা, এর আগে। তাবারীর মতে এর মানে, তাদের উপর ফরযগুলো ফরয হওয়ার আগে। মুহসিনীন শব্দটি তিনি বোঝান এভাবে: তারা তার আগেও আল্লাহর অনুগত ছিল। এখানেও তিনি একই বিষয়ে ইবন আব্বাসের বর্ণনাটি আনেন। কুরতুবীও ইবন আব্বাসের নামে এ ব্যাখ্যা উল্লেখ করেন, তবে সনদ ছাড়া। এ মতে ভালো কাজ এসেছে আগে, ফরয হওয়া তার পরে। কথাটা এখানে রাখা হলো যাঁরা এ মত দিয়েছেন তাঁদের মত হিসেবেই, এর উপর আর কিছু দাঁড় করানো হচ্ছে না।"
+          },
+          {
+            "en": "The other answer points to life in this world as a whole. Al-Baghawi says before they entered the Garden, and the Muyassar says before that bliss. Al-Qurtubi's own gloss, given ahead of the report from Ibn 'Abbas, has the same time and adds a detail: in the world they were muhsinin bil-fara'id, doing well in the obligatory duties. So the duties are still on his page even where 'that' means the Garden. They have moved from the taking to the good that came before it.",
+            "bn": "অন্য উত্তরটি গোটা দুনিয়ার জীবনের কথা বলে। বাগাভী বলেন, জান্নাতে ঢোকার আগে। মুয়াসসার বলে, সেই নিয়ামতের আগে। কুরতুবীর নিজের ব্যাখ্যাও এই সময়ের কথাই বলে, আর ইবন আব্বাসের বর্ণনার আগেই তিনি তা দেন। সঙ্গে যোগ করেন একটি কথা: দুনিয়ায় তারা ছিল মুহসিনীনা বিল ফারাইদ, ফরয আদায়ে সুন্দর। তাই 'এর আগে' মানে জান্নাতের আগে হলেও ফরযের কথা তাঁর পাতা থেকে হারায় না। শুধু জায়গা বদলায়। গ্রহণ করার অংশ থেকে সরে চলে যায় আগের জীবনের ভালো কাজে।"
+          },
+          {
+            "en": "Ibn Kathir supports this answer with another verse. He explains the phrase as in the abode of this world and compares it with 69:24: eat and drink at ease for what you sent ahead in the days gone by. There too the people of the Garden are receiving, and there too the sentence looks back to days that are over. In both verses the receiving is mentioned first, and the life that led to it second.",
+            "bn": "ইবন কাসীর এ উত্তরের পক্ষে আরেকটি আয়াত আনেন। কথাটার অর্থ তিনি করেন দুনিয়ার ঘরে, আর মিলিয়ে দেখান ৬৯:২৪ আয়াতের সঙ্গে: তৃপ্তি নিয়ে খাও আর পান করো, বিগত দিনগুলোতে যা আগে পাঠিয়েছিলে তার বিনিময়ে। সেখানেও জান্নাতবাসীরা পাচ্ছে, সেখানেও বাক্যটি ফিরে তাকায় ফেলে আসা দিনের দিকে। দুই আয়াতেই পাওয়ার কথা আসে আগে। যে জীবন সেখানে পৌঁছে দিয়েছে, তার কথা আসে পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Wide Their Good Was",
+          "bn": "তাদের ইহসান কত দূর ছড়ানো"
+        },
+        "p": [
+          {
+            "en": "The verse does not say good at what, or good to whom. As-Sa'di takes muhsinin in its full width: it covers their ihsan in worshipping their Lord and their ihsan to His servants. The first he describes as worshipping Him as though they see Him, and if they do not see Him, He sees them. He names no source, but the words follow the Prophet's ﷺ answer to Jibril (AS) in Sahih al-Bukhari (50), a general narration, not said about this verse. Its wording is in the reflection on 31:22.",
+            "bn": "কীসে ভালো, কার প্রতি ভালো, আয়াত তা বলেনি। সা'দী মুহসিনীন শব্দটিকে নেন তার পুরো বিস্তারে। রবের ইবাদতে ইহসান এর মধ্যে আছে, আছে তাঁর বান্দাদের প্রতি ইহসানও। প্রথমটা তিনি বোঝান এভাবে: তারা আল্লাহর ইবাদত করে যেন তাঁকে দেখছে, আর তারা তাঁকে না দেখলেও তিনি তাদের দেখছেন। কোনো সূত্র তিনি বলেন না। তবে কথাগুলো সহীহ বুখারীতে (৫০) জিবরীল (আঃ)-কে দেওয়া নবী ﷺ-এর জবাবের অনুসরণে। হাদীসটি সাধারণভাবে বলা, এ আয়াত প্রসঙ্গে নয়। জবাবটির ভাষ্য আছে ৩১:২২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "For the second kind he gives a list that most people can enter somewhere: benefiting others with money, knowledge, standing or sincere advice, enjoining what is right, forbidding what is wrong, and other ways of doing good. He then goes further. Good speech and gentle words belong to it, he says, and so does kindness to those held in slavery and to animals, whether anyone owns them or not. Even a soft answer is inside the word.",
+            "bn": "দ্বিতীয়টার জন্য তিনি একটা তালিকা দেন, যার কোথাও না কোথাও প্রায় সবাই জায়গা পেতে পারে। সম্পদ, ইলম, প্রভাব বা সৎ পরামর্শ দিয়ে মানুষের উপকার করা, ভালো কাজের আদেশ, মন্দ কাজে বাধা, আর নেকির অন্য সব পথ। তারপর তিনি আরও এগিয়ে যান। তাঁর মতে ভালো কথা আর নরম ভাষাও এর মধ্যে পড়ে। দাসত্বে থাকা মানুষের প্রতি সদয় হওয়াও পড়ে, পশুর প্রতিও, তার মালিক থাকুক বা না থাকুক। একটা নরম জবাবও এই শব্দের ভেতরে।"
+          },
+          {
+            "en": "Among the best kinds of ihsan in worship he counts the night prayer, which points to sincerity and to heart and tongue agreeing. With that he has reached the next verse. Ibn Kathir says of the order that Allah then makes clear their ihsan in deeds, and 51:17 begins. Its account of the night, and the narrations cited with it, belong there. No commentary read here attaches a saying of the Prophet ﷺ to 51:16 itself.",
+            "bn": "ইবাদতে ইহসানের সেরা ধরনগুলোর মধ্যে তিনি গোনেন রাতের নামাযকে। তা ইখলাসের পরিচয় দেয়, দেখিয়ে দেয় অন্তর আর জিহ্বা এক হয়ে আছে। এ কথা বলতে বলতে তিনি পৌঁছে যান পরের আয়াতে। ইবন কাসীরও ক্রমটা ধরিয়ে দেন: এরপর আল্লাহ তাদের আমলের ইহসান খুলে বলেছেন, আর শুরু হয় ৫১:১৭। রাতের সেই বিবরণ আর তার সঙ্গে আনা হাদীসগুলো ওই আয়াতের আলোচনার বিষয়। এখানে পড়া কোনো তাফসীর খোদ ৫১:১৬ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Learning How to Receive",
+          "bn": "গ্রহণ করতে শেখা"
+        },
+        "p": [
+          {
+            "en": "Put the two readings next to each other and the same posture appears in both. In the Garden, people take what their Lord gives and are content. In this world, people take what their Lord commands and carry it out with an open breast. What follows is a reflection, not a ruling between the commentators: whoever has spent years receiving duties without resentment has already been practising contentment with what comes from Allah.",
+            "bn": "দুটি ব্যাখ্যা পাশাপাশি রাখলে একই ভঙ্গি চোখে পড়ে। জান্নাতে মানুষ রবের দেওয়া জিনিস নেয় আর সন্তুষ্ট থাকে। দুনিয়ায় মানুষ রবের হুকুম নেয় আর খোলা মনে তা পালন করে। এরপরের কথাটা নিছক ভাবনা, তাফসীরকারদের মধ্যে কোনো ফয়সালা নয়। বছরের পর বছর যে মানুষ মনে বিরক্তি না রেখে দায়িত্ব গ্রহণ করেছে, আল্লাহর কাছ থেকে যা আসে তাতে সন্তুষ্ট থাকার অভ্যাস তার আগেই হয়ে গেছে।"
+          },
+          {
+            "en": "A small test can be made today. When the call to prayer comes in the middle of work, is it welcomed or merely endured? When a prohibition closes off something wanted, is there any thanks in the answer? And when a blessing arrives, is it received with contentment, or measured at once against someone else's? The people in this verse have what they were given and, as as-Sa'di puts it, ask for nothing in its place.",
+            "bn": "ছোট্ট একটা পরীক্ষা আজই করা যায়। কাজের মাঝখানে আযান হলে তাকে কি স্বাগত জানাই, নাকি শুধু সয়ে নিই? কোনো নিষেধ যখন পছন্দের জিনিসের পথ আটকায়, আমার জবাবে কি একটুও শোকর থাকে? আর নিয়ামত এলে তা কি খুশি মনে নিই, নাকি সঙ্গে সঙ্গে অন্যেরটার সঙ্গে মাপতে বসি? এ আয়াতের মানুষেরা যা পাওয়ার তা পেয়েছে, আর সা'দীর ভাষায়, এর বদলে তারা অন্য কিছু চায় না।"
+          },
+          {
+            "en": "The word 'before' deserves the last thought. For the people described, the good already lies behind them: kanu, they were. For a reader it does not, yet. As-Sa'di's list shows where to begin: sincere advice, a gentle word, kindness to an animal that nobody owns. The verse gives no list of names and asks nobody to draw it up. It leaves each of us in the part of the story that can still be changed.",
+            "bn": "শেষ ভাবনাটা 'আগে' শব্দটি নিয়ে। আয়াতে যাদের কথা, তাদের ভালো কাজ পেছনে পড়ে গেছে: কানূ, তারা ছিল। পাঠকের বেলায় এখনো তা হয়নি। কোথা থেকে শুরু করা যায়, সা'দীর তালিকাই তা দেখিয়ে দেয়: সৎ পরামর্শ, একটা নরম কথা, মালিকহীন কোনো পশুর প্রতি দয়া। আয়াতটি কারও নামের তালিকা দেয় না, কাউকে তা বানাতেও বলে না। আমাদের প্রত্যেককে সে রেখে যায় গল্পের সেই অংশে, যা এখনো বদলানো যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "51:18": {
     "sections": [
       {
