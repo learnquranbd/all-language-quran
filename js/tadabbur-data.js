@@ -68983,6 +68983,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let hurtful words decide your worth. Honour is Allah's, all of it; seek it by obeying Him, and leave what was said with the One who heard it.",
     "lessonBn": "কষ্টের কথাকে আপনার দাম ঠিক করতে দেবেন না। সম্মান পুরোটাই আল্লাহর। তাঁর আনুগত্য করে তা চান, আর যা বলা হয়েছে তা ছেড়ে দিন তাঁর কাছে, যিনি সব শুনেছেন।"
+  },
+  "19:61": {
+    "reflectionEn": "A promise about a place no one here has seen. The verse gives the Garden its name, gardens of 'Adn, where people stay and never pack to leave. It says who promised it: the Most Merciful. It says to whom: His servants, and the verse before has just called them people who repented, believed and did good. Then it closes with certainty: His promise is always reached. I trust many things I cannot see, a wage at the end of the month, a friend's word, tomorrow's morning. This promise asks for that trust and gives far better grounds for it. What would my day look like if I worked for the Garden as steadily as I work for things I only expect?",
+    "reflectionBn": "এমন এক জায়গার ওয়াদা, যা এখানে কেউ চোখে দেখেনি। আয়াত জান্নাতের নাম বলে দেয়: আদনের বাগান, যেখানে মানুষ থেকে যায়, বিদায়ের জন্য কেউ আর ব্যাগ গোছায় না। কে ওয়াদা দিলেন, তা-ও বলে: দয়াময়। কাদের দিলেন? তাঁর বান্দাদের, আর ঠিক আগের আয়াতেই তাদের পরিচয় এসেছে: যারা তওবা করেছে, ঈমান এনেছে, নেক আমল করেছে। শেষে আসে নিশ্চয়তা: তাঁর ওয়াদায় পৌঁছানো যায়ই। না দেখেও আমি কত কিছুতে ভরসা করি: মাস শেষের বেতন, বন্ধুর কথা, আগামীকালের সকাল। এই ওয়াদাও সেই ভরসাটুকু চায়, আর তার ভিত্তি অনেক বেশি মজবুত। যা পাওয়ার কেবল আশা করি, তার জন্য যেমন নিয়মিত খাটি, জান্নাতের জন্যও যদি তেমন খাটতাম, আমার দিনটা কেমন হতো?",
+    "pointsEn": [
+      "Which of my daily efforts make sense only if the Garden is real?",
+      "When I hear that the Most Merciful is the one who promised, does it change how I picture coming back to Him after a sin?",
+      "Do I serve Allah by choice today, or only belong to Him because He made me?",
+      "What do I plan for with full confidence though I cannot see it, and why does the Garden get less planning than that?",
+      "Which direction did today's steps take me, towards what He promised or away from it?"
+    ],
+    "pointsBn": [
+      "আমার রোজকার কোন কোন চেষ্টার মানে হয় শুধু তখনই, যখন জান্নাত সত্য?",
+      "ওয়াদাটা দিয়েছেন দয়াময় নিজে। এ কথা শুনলে গুনাহের পর তাঁর কাছে ফেরার ছবিটা কি আমার মনে বদলায়?",
+      "আজ কি আমি নিজের ইচ্ছায় আল্লাহর বন্দেগি করছি, নাকি তিনি সৃষ্টি করেছেন বলেই কেবল তাঁর?",
+      "চোখে না দেখেও কোন জিনিসের জন্য আমি পুরো ভরসায় পরিকল্পনা করি? জান্নাতের জন্য পরিকল্পনা তার চেয়ে কম কেন?",
+      "আজকের পা-গুলো আমাকে কোন দিকে নিয়ে গেল: তাঁর ওয়াদার দিকে, নাকি তা থেকে দূরে?"
+    ],
+    "lessonEn": "The Garden is promised by the Most Merciful, and His promise is always reached. Believe in it unseen, and let today's worship be a step towards it.",
+    "lessonBn": "জান্নাতের ওয়াদা দিয়েছেন দয়াময়, আর তাঁর ওয়াদায় পৌঁছানো যায়ই। না দেখেই তাতে ঈমান রাখুন, আর আজকের ইবাদতকে সেদিকে এগোনোর একটা পা বানান।"
   }
 };
 

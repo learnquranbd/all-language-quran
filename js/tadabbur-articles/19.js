@@ -5431,6 +5431,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:61": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Singular Turns Plural",
+          "bn": "এক জান্নাত থেকে অনেক বাগান"
+        },
+        "p": [
+          {
+            "en": "Jannati 'Adnin allati wa'ada r-Rahmanu 'ibadahu bi-l-ghayb, innahu kana wa'duhu ma'tiyya: gardens of 'Adn, which the Most Merciful has promised His servants in the unseen; truly His promise is ever a thing come to. The sentence has eleven Arabic words, and it does not start on its own. It completes 19:60, where those who repent, believe and act rightly enter the Garden and are not wronged. Ibn Kathir begins there: the gardens that those who repent of their sins will enter are these.",
+            "bn": "জান্নাতি আদনিনিল্লাতী ওয়াআদার রাহমানু ইবাদাহু বিল গাইব, ইন্নাহু কানা ওয়া'দুহু মা'তিয়্যা: আদনের বাগান, দয়াময় তাঁর বান্দাদের না-দেখা অবস্থায় যার ওয়াদা দিয়েছেন; নিশ্চয়ই তাঁর ওয়াদা এমন, যাতে পৌঁছানো হয়। আরবিতে ১১টি শব্দ, আর বাক্যটি নিজে থেকে শুরু হয় না। এটি ১৯:৬০ আয়াতের বাকি অংশ। সেখানে তওবাকারী, ঈমানদার, নেক আমলকারীরা জান্নাতে ঢোকে, তাদের উপর কোনো যুলম হয় না। ইবন কাসীর কথা শুরু করেন সেখান থেকেই: গুনাহ থেকে তওবাকারীরা যে বাগানে ঢুকবে, তা এই বাগান।"
+          },
+          {
+            "en": "The first word shows the join. At-Tabari says that jannat takes its case ending because it explains the word Garden in the verse before; al-Qurtubi calls it a substitute for that word, and reports that az-Zajjaj also allowed it to be parsed as the start of a new sentence. One thing changes: the Garden of 19:60 is singular, and these gardens are plural. Abu Hatim, quoted by al-Qurtubi, said that but for the written text it would have been a garden of 'Adn. As-Sa'di marks the step up: this is not like other gardens.",
+            "bn": "জোড়াটা ধরা পড়ে প্রথম শব্দেই। তাবারী বলেন, জান্নাত শব্দের শেষের স্বরচিহ্ন এসেছে আগের আয়াতের জান্নাত শব্দটিকে ব্যাখ্যা করছে বলে। কুরতুবী একে বলেন ওই শব্দের বদল, আর জানান, যাজ্জাজ এখান থেকে নতুন বাক্য শুরু ধরারও সুযোগ রেখেছেন। তবে একটা জিনিস বদলায়: ১৯:৬০ আয়াতে জান্নাত একবচন, এখানে বহুবচন। কুরতুবীর উদ্ধৃতিতে আবু হাতিম বলেন, লিখিত পাঠ না থাকলে কথাটা হতো আদনের এক বাগান। মর্যাদাটা ধরিয়ে দেন সা'দী: এ জান্নাত আর দশটা বাগানের মতো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy's Name on the Promise",
+          "bn": "ওয়াদার গায়ে রহমতের নাম"
+        },
+        "p": [
+          {
+            "en": "'Adn means staying. At-Tabari says orchards of residence, and Ibn Kathir and the Muyassar agree. As-Sa'di spells out what the word rules out: no moving on, no shifting, no coming to an end. He gives the reason as the breadth of the place and the abundance of good, joy and delight in it. More on the word is told in the reflections on 13:23 and 38:50.",
+            "bn": "আদন মানে থেকে যাওয়া। তাবারী বলেন বসবাসের বাগান, ইবন কাসীর আর মুয়াসসারও তা-ই বলেন। এ শব্দ কী কী বাদ দেয়, সা'দী তা খুলে বলেন: সেখান থেকে রওনা হওয়া নেই, সরে যাওয়া নেই, ফুরিয়ে যাওয়া নেই। কারণ হিসেবে তিনি বলেন জায়গাটির প্রশস্ততা, আর সেখানকার কল্যাণ, খুশি ও আনন্দের প্রাচুর্য। শব্দটি নিয়ে আরও কথা আছে ১৩:২৩ ও ৩৮:৫০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then the verse says who promised. It could have said Allah, or your Lord; it says ar-Rahman. As-Sa'di explains the choice in two steps. The first is what the gardens hold: a mercy and a kindness past all imagining, which he puts in the words of a hadith that the reflection on 32:17 gives with its source. He adds that Allah has called the Garden His mercy outright, in 3:107, where those whose faces are made bright are in the mercy of Allah, abiding in it for ever.",
+            "bn": "এরপর আয়াত বলে, ওয়াদা কে দিলেন। বলা যেত আল্লাহ, বলা যেত আপনার রব। বলা হয়েছে আর-রাহমান। এই নাম কেন, সা'দী তা দুই ধাপে বোঝান। প্রথম ধাপ, সেই বাগানে যা আছে: কল্পনার বাইরের রহমত আর অনুগ্রহ। কথাটা তিনি বলেন এক হাদিসের ভাষায়, ৩২:১৭ আয়াতের আলোচনায় সেটি সূত্রসহ আছে। তিনি আরও বলেন, জান্নাতকে আল্লাহ সরাসরি নিজের রহমত নামেই ডেকেছেন। ৩:১০৭ আয়াতে আছে, যাদের চেহারা উজ্জ্বল হবে তারা থাকবে আল্লাহর রহমতে, সেখানে তারা চিরকাল থাকবে।"
+          },
+          {
+            "en": "His second step turns the name into an assurance about time. Since the gardens are tied to His mercy, as-Sa'di says, their joy continues, and they last as His mercy lasts, for they are its trace and its outcome. Read this way, the two halves of the phrase explain each other. 'Adn says that no one leaves. Ar-Rahman says why: the place stands on the mercy of Him who promised it, and that mercy does not run out.",
+            "bn": "দ্বিতীয় ধাপে নামটি হয়ে ওঠে সময়ের নিশ্চয়তা। সা'দী বলেন, বাগানগুলো তাঁর রহমতের সঙ্গে যুক্ত, তাই সেখানকার আনন্দ চলতেই থাকবে। তাঁর রহমত যত দিন, বাগানও তত দিন, কারণ এগুলো সেই রহমতেরই চিহ্ন আর ফল। এভাবে পড়লে কথার দুই অংশ একে অন্যকে বুঝিয়ে দেয়। আদন বলে, কেউ সেখান থেকে যাবে না। আর-রাহমান বলে, কেন যাবে না: জায়গাটি দাঁড়িয়ে আছে ওয়াদাদাতার রহমতের উপর, আর সে রহমত ফুরায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owned by Him, Devoted to Him",
+          "bn": "মালিকানার বান্দা, ইবাদতের বান্দা"
+        },
+        "p": [
+          {
+            "en": "'Ibadahu, His servants: but which servants? At-Tabari adds one word: His believing servants. As-Sa'di stops longer. The servants meant here, he says, are the servants of His divinity, those who worshipped Him and held to His laws until servanthood became a description of them. He compares the phrase servants of the Most Merciful, which opens 25:63, where the same two words, 'ibad and ar-Rahman, stand side by side.",
+            "bn": "ইবাদাহু, তাঁর বান্দাদের। কিন্তু কোন বান্দা? তাবারী একটি শব্দ যোগ করেন: তাঁর মুমিন বান্দাদের। সা'দী আরেকটু থামেন। তিনি বলেন, এখানে উদ্দেশ্য সেই বান্দারা, যারা তাঁকে ইলাহ মেনে ইবাদত করেছে, তাঁর বিধান আঁকড়ে থেকেছে, শেষে বন্দেগিই হয়ে গেছে তাদের পরিচয়। তুলনা হিসেবে তিনি আনেন ২৫:৬৩ আয়াতের শুরুর কথাটি, দয়াময়ের বান্দারা। সেখানেও ইবাদ আর আর-রাহমান শব্দদুটি পাশাপাশি।"
+          },
+          {
+            "en": "Against these he sets those who are servants only by being owned. Allah created them, provides for them and manages their affairs, so they are servants of His lordship. But they did not worship Him, and so they are outside the servanthood that is chosen. Theirs is a servanthood of necessity, he says, and it carries no praise. He is separating two senses of a word here, not drawing up a list of people. The first covers everyone He made; the second is something a person takes up.",
+            "bn": "এর বিপরীতে তিনি রাখেন তাদের, যারা বান্দা কেবল মালিকানার দিক থেকে। আল্লাহ তাদের সৃষ্টি করেছেন, রিজিক দেন, তাদের সব বিষয় চালান। তাই তিনি তাদের রব, তারা তাঁর বান্দা। কিন্তু তারা তাঁর ইবাদত করেনি, তাই স্বেচ্ছার বন্দেগিতে তাদের জায়গা নেই। সা'দীর ভাষায় তাদের বন্দেগি নিরুপায়ের বন্দেগি, এতে কোনো প্রশংসা নেই। তিনি এখানে মানুষের তালিকা করছেন না, এক শব্দের দুটি অর্থ আলাদা করছেন। এক অর্থে তাঁর সৃষ্টি করা সবাই পড়ে। অন্য অর্থটি মানুষ নিজে বেছে নেয়।"
+          },
+          {
+            "en": "The surah itself holds both senses, though as-Sa'di does not cite the verse here. In 19:93 everyone in the heavens and the earth comes to the Most Merciful as a servant. In our verse the Most Merciful makes a promise to His servants, and the people in view are the ones 19:60 has just described: those who repented, believed and did good. People who had strayed and turned back are not given some lesser title. They are called His servants.",
+            "bn": "এই সূরাতেই দুই অর্থ আছে, যদিও সা'দী এখানে সে আয়াতের কথা তোলেননি। ১৯:৯৩ আয়াতে আসমান ও জমিনের সবাই দয়াময়ের কাছে হাজির হয় বান্দা হয়ে। আর আমাদের আয়াতে দয়াময় ওয়াদা দিচ্ছেন তাঁর বান্দাদের। তারা কারা, ১৯:৬০ আয়াত এইমাত্র বলে গেছে: যারা তওবা করেছে, ঈমান এনেছে, নেক আমল করেছে। যারা পথ হারিয়ে আবার ফিরেছে, তাদের ছোট কোনো নাম দেওয়া হয়নি। তাদের ডাকা হয়েছে তাঁর বান্দা বলেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Threads From One Word",
+          "bn": "এক শব্দে তিন অর্থ"
+        },
+        "p": [
+          {
+            "en": "Bi-l-ghayb, in the unseen, is one word in the Arabic line, and as-Sa'di finds three possible meanings in it. The first ties it to the verb promised. Allah promised them the gardens as something absent, which they had not witnessed or seen; they believed in it, held its unseen reality to be true and strove for it as it deserves. Then he adds a thought. All this was without seeing. Had they seen the gardens, they would have sought them harder, desired them more and striven for them further.",
+            "bn": "বিল গাইব, অদেখা অবস্থায়। আরবি বাক্যে এটি একটিমাত্র শব্দ, আর সা'দী এতে তিনটি সম্ভাব্য অর্থ দেখেন। প্রথম অর্থে এটি ওয়াদার সঙ্গে জোড়া। আল্লাহ তাদের এমন কিছুর ওয়াদা দিয়েছেন যা চোখের আড়ালে, যা তারা দেখেনি। তবু তারা তাতে ঈমান এনেছে, সেই অদেখাকে সত্য জেনেছে, আর তার জন্য যেমন চেষ্টা দরকার তেমনই করেছে। এরপর তিনি একটি ভাবনা যোগ করেন। এত কিছু না দেখেই। দেখলে তারা আরও জোরে তা চাইত, আরও আগ্রহী হতো, আরও বেশি খাটত।"
+          },
+          {
+            "en": "The second meaning ties the word to the servants. They are those who worshipped Him in the unseen, without having seen Him. The same thought returns: such was their worship unseeing, and had they seen Him, their worship would have been stronger, their turning to Him greater, their love fuller and their longing deeper. On this reading the unseen is no longer the place that was promised. It is the state in which the servants served, and the verse honours a worship offered without sight.",
+            "bn": "দ্বিতীয় অর্থে শব্দটি বান্দাদের সঙ্গে জোড়া। তারা সেই মানুষ, যারা তাঁকে না দেখেই তাঁর ইবাদত করেছে। আগের ভাবনাটি এখানে নতুন চেহারায় ফিরে আসে। না দেখেই তাদের ইবাদত ছিল এমন। দেখলে সে ইবাদত হতো আরও গভীর, তাঁর দিকে ফেরা হতো আরও বেশি, ভালোবাসা হতো আরও ভরা, আর টান হতো আরও প্রবল। এই অর্থে গাইব আর ওয়াদা করা জায়গাটির কথা নয়। এ হলো সেই অবস্থা, যার ভেতরে থেকে বান্দারা বন্দেগি করেছে। আয়াত সম্মান দিচ্ছে না-দেখা ইবাদতকে।"
+          },
+          {
+            "en": "The third looks at the gardens themselves: they are among the things that descriptions do not reach and known to Allah alone. A brief description like this, as-Sa'di says, awakens longing; it stirs souls and moves whoever was sitting still to go in search. He compares 32:17, where no soul knows what coolness of the eyes has been hidden for them as a reward for what they used to do. Here the point is what the hiding does: it draws people on.",
+            "bn": "তৃতীয় অর্থে নজর খোদ বাগানগুলোর দিকে: এগুলো এমন জিনিস, বর্ণনা যার নাগাল পায় না, আল্লাহ ছাড়া কেউ যা জানে না। সা'দী বলেন, এমন সংক্ষিপ্ত বর্ণনা মনে টান জাগায়, অন্তরকে নাড়া দেয়, যে চুপচাপ বসে ছিল তাকেও খোঁজে নামিয়ে দেয়। তিনি তুলনা করেন ৩২:১৭ আয়াতের সঙ্গে: তাদের আমলের প্রতিদান হিসেবে চোখ জুড়ানো কী লুকিয়ে রাখা আছে, কেউ জানে না। এখানে দেখার বিষয়, আড়ালটুকু কী করে: মানুষকে সামনে টানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ending Tips the Scale",
+          "bn": "পাল্লা ভারী করে শেষ বাক্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not throw any of the three away. All the meanings are sound and established, he says, but the first is the stronger, and his evidence is the end of the verse: truly His promise is ever a thing come to. If unseen describes how the promise was given, the last clause meets the doubt that might follow: can something nobody has seen be counted on? It must take place, he says.",
+            "bn": "সা'দী তিনটির কোনোটিই ফেলে দেন না। তাঁর কথায়, সব অর্থই সঠিক ও প্রমাণিত, তবে প্রথমটি বেশি জোরালো। দলিল আয়াতের শেষটুকু: নিশ্চয়ই তাঁর ওয়াদা এমন, যাতে পৌঁছানো হয়। ওয়াদাটা যদি না-দেখা জিনিসের হয়, মনে একটা খটকা আসতে পারে: যা কেউ দেখেনি, তার উপর কি ভরসা করা যায়? শেষ বাক্য সেই খটকার জবাব দেয়। সা'দী বলেন, এ ওয়াদা ঘটবেই।"
+          },
+          {
+            "en": "The other commentaries that explain the word stay near that first reading. At-Tabari says the gardens are unseen for them because they have neither seen nor beheld them. Al-Baghawi says only that they had not seen them. The Muyassar says that they believed without seeing. Ibn Kathir says the gardens belong to the unseen in which they believe, and he names what lies behind that belief: the firmness of their certainty and the strength of their faith. None of these takes up as-Sa'di's second or third meaning, and none argues against them.",
+            "bn": "শব্দটির ব্যাখ্যা যাঁরা দিয়েছেন, বাকিরাও ওই প্রথম অর্থের কাছেই থাকেন। তাবারী বলেন, বাগানগুলো তাদের কাছে গাইব, কারণ তারা তা দেখেনি, চাক্ষুষ করেনি। বাগাভী শুধু বলেন, তারা তা দেখেনি। মুয়াসসার বলে, না দেখেই তারা তাতে ঈমান এনেছে। ইবন কাসীর বলেন, বাগানগুলো সেই গাইবের অংশ যাতে তারা ঈমান রাখে। এই ঈমানের পেছনে কী আছে, তা-ও তিনি বলেন: তাদের ইয়াকিনের দৃঢ়তা আর ঈমানের জোর। সা'দীর দ্বিতীয় বা তৃতীয় অর্থের কথা এঁরা কেউ তোলেননি, আপত্তিও করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arrived At, or Arriving",
+          "bn": "পৌঁছাই আমরা, নাকি আসে সে"
+        },
+        "p": [
+          {
+            "en": "What surprises is the last word. Ma'tiyya, a form found nowhere else in the Qur'an, is passive: a thing that is come to. At-Tabari explains it through the word before it. Promise here means the thing promised, which is the Garden, and His friends and the people of His obedience will come to it, those whom Allah brings in. Al-Baghawi relays this from him under the name Ibn Jarir, al-Qurtubi relays it from him too, and Ibn Kathir begins with the same sense: the servants are on their way to it and will come to it. The promise is a destination, and it is the people who move.",
+            "bn": "সবচেয়ে চমকে দেয় শেষ শব্দটি। মা'তিয়্যা, কুরআনের আর কোথাও এ রূপটি নেই। এর গড়নের অর্থ: যার কাছে আসা হয়। তাবারী এর ব্যাখ্যা করেন আগের শব্দটি দিয়ে। এখানে ওয়াদা মানে যে জিনিসের ওয়াদা, অর্থাৎ জান্নাত। আল্লাহর বন্ধুরা, তাঁর অনুগত মানুষেরা সেখানে আসবে, আল্লাহ যাদের সেখানে ঢোকাবেন। বাগাভী কথাটি তাঁর কাছ থেকেই আনেন, ইবন জারীর নামে; কুরতুবীও তাঁর কাছ থেকেই আনেন। ইবন কাসীরও শুরু করেন একই অর্থ দিয়ে: বান্দারা সেদিকেই চলেছে, আর সেখানে তারা আসবে। ওয়াদা এখানে এক গন্তব্য, আর চলছে মানুষ।"
+          },
+          {
+            "en": "A second reading gives the passive form an active sense: His promise is coming. Al-Qurtubi reports it from al-Qutabi, who says the word is passive in form and active in meaning, and al-Baghawi puts it first in his own comment. The Muyassar's paraphrase points the same way: Allah's promise of this Garden to His servants is coming without doubt. Now it is the promise that moves. The servant may be busy, tired or asleep, and what was promised is still on its way.",
+            "bn": "দ্বিতীয় মতে শব্দটির গড়ন এক রকম, অর্থ আরেক রকম: তাঁর ওয়াদা আসছে। কুরতুবী এটি আনেন কুতাবীর কাছ থেকে। কুতাবী বলেন, শব্দের রূপ তার, যার উপর কাজ ঘটে, কিন্তু অর্থ তার, যে কাজটি করে। বাগাভী নিজের ব্যাখ্যায় এ কথাই আগে রাখেন। মুয়াসসারের ভাষ্যও সেদিকেই যায়: বান্দাদের কাছে এই জান্নাতের যে ওয়াদা আল্লাহ দিয়েছেন, তা নিঃসন্দেহে আসছে। এবার চলছে ওয়াদা নিজে। বান্দা হয়তো ব্যস্ত, ক্লান্ত, কিংবা ঘুমিয়ে। ওয়াদা করা জিনিসটি তবু পথে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fifty Years Came to Me",
+          "bn": "পঞ্চাশ বছর আমার কাছে এসেছে"
+        },
+        "p": [
+          {
+            "en": "A third explanation joins the two: whatever comes to you, you have come to as well. At-Tabari reports it from some of the grammarians of Kufa, and Ibn Kathir and al-Baghawi relay it without naming who said it, all with an example from Arab speech: fifty years came upon me, and I came upon fifty years. In al-Qurtubi's version the number is sixty, and he adds another example, which al-Baghawi has in a shorter form: good reached me from so-and-so, and I reached good from him. Ibn Kathir says the two sentences about years mean the same.",
+            "bn": "তৃতীয় ব্যাখ্যা বলে, দুই অর্থ আসলে খুব দূরের নয়। যা আপনার কাছে আসে, আপনিও তো তার কাছে আসেন। তাবারী কথাটি আনেন কুফার কিছু ব্যাকরণবিদের কাছ থেকে। ইবন কাসীর ও বাগাভীও এটি আনেন, কে বলেছেন তা না জানিয়ে। তিনজনই উদাহরণ দেন আরবদের মুখের কথা থেকে: আমার উপর পঞ্চাশ বছর এসেছে, আর আমি পঞ্চাশ বছরে এসেছি। কুরতুবীর ভাষ্যে সংখ্যাটি ষাট। তিনি আরেকটি উদাহরণ যোগ করেন, বাগাভীতেও যা সংক্ষেপে আছে: অমুকের কাছ থেকে আমার কাছে কল্যাণ পৌঁছেছে, আর আমি তার কাছ থেকে কল্যাণে পৌঁছেছি। বছরের দুটি বাক্য নিয়ে ইবন কাসীর বলেন, দুটিরই অর্থ এক।"
+          },
+          {
+            "en": "The example is worth staying with, though none of the commentators draws a lesson from it. Nobody remembers setting out for fifty. A person lived one day and then another until the years met them, and it is equally true to say that they arrived. The image suits the promise. The believer moves towards the Garden and the Garden draws nearer, and on an ordinary day neither can be felt. The commentaries read here reject none of these readings, and this reflection leaves them side by side.",
+            "bn": "উদাহরণটির কাছে একটু থামা যায়, যদিও তাফসীরকারেরা কেউ এখান থেকে কোনো শিক্ষা টানেননি। পঞ্চাশের দিকে কবে রওনা হয়েছিল, কারও মনে থাকে না। মানুষ একটা দিন বাঁচে, তারপর আরেকটা, একসময় বছরগুলো এসে তার সঙ্গে দেখা করে। আবার এ কথাও ঠিক, সে নিজেই সেখানে পৌঁছেছে। ওয়াদার বেলায়ও ছবিটা মানায়। মুমিন এগোয় জান্নাতের দিকে, জান্নাত কাছে আসে মুমিনের। সাধারণ একটা দিনে এর কোনোটাই টের পাওয়া যায় না। এখানে পড়া তাফসীরগুলো এসব অর্থের কোনোটিকে বাতিল করেনি, এই আলোচনাও সবগুলোকে পাশাপাশি রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled Before It Is Seen",
+          "bn": "দেখার আগেই যা স্থির"
+        },
+        "p": [
+          {
+            "en": "Whatever the grammar, the clause is there to make certain. Ibn Kathir calls it a confirmation that this will happen, that it is fixed and settled, because Allah does not break His promise or change it. He sets beside it the words of 73:18, His promise is ever fulfilled, and explains them as something that will be, with no escape from it. As-Sa'di ends his comment on the same note: it must occur, for He does not fail the promise, and He is the most truthful of all who speak.",
+            "bn": "ব্যাকরণ যা-ই হোক, বাক্যটি এসেছে মন নিশ্চিত করতে। ইবন কাসীর বলেন, এটি জোর দিয়ে জানায় যে ব্যাপারটি ঘটবেই, তা স্থির, তা পাকা, কারণ আল্লাহ ওয়াদা ভাঙেন না, বদলানও না। পাশে তিনি রাখেন ৭৩:১৮ আয়াতের কথা, তাঁর ওয়াদা পূর্ণ হয়েই থাকে, আর অর্থ করেন: এমন কিছু যা হবেই, এড়ানোর পথ নেই। সা'দীও কথা শেষ করেন একই সুরে: এ ঘটতেই হবে, কারণ তিনি ওয়াদা খেলাফ করেন না, আর কথায় তাঁর চেয়ে সত্যবাদী কেউ নেই।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse with a source, and none gives an occasion for its revelation. The narrations in Ibn Kathir's abridged passage concern what is inside the Garden and belong with 19:62. So the verse rests on its own words, and they are enough to hold: a place, the One who promised it, the people it was promised to, and the certainty of arriving.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে সূত্রসহ কোনো হাদিস জুড়ে দেয়নি, নাযিলের বিশেষ কোনো উপলক্ষও বলেনি। ইবন কাসীরের সংক্ষিপ্ত সংস্করণে যে বর্ণনাগুলো আছে, সেগুলো জান্নাতের ভেতরের কথা, ১৯:৬২ আয়াতের সঙ্গেই তাদের সম্পর্ক। আয়াতটি তাই দাঁড়িয়ে আছে নিজের কথার উপর, আর ধরে রাখার জন্য সেটুকুই যথেষ্ট: একটি জায়গা, তার ওয়াদাদাতা, যাদের ওয়াদা দেওয়া হলো তারা, আর পৌঁছানোর নিশ্চয়তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking Toward It Today",
+          "bn": "আজই সেদিকে হাঁটা"
+        },
+        "p": [
+          {
+            "en": "Later the surah questions a man who boasted of what he would be given: has he looked into the unseen, or taken a covenant with the Most Merciful (19:78)? The unseen and the Most Merciful, two words of our verse, stand in that question. The link is this reflection's own, not the commentators', and it is no label for anyone living. He claimed a future that nobody had promised him. The servants here hold a promise they have not yet seen. The difference lies in what each certainty rests on, and in what it makes a person do next.",
+            "bn": "সূরার পরের দিকে এক লোককে প্রশ্ন করা হয়, যে বড়াই করেছিল সে কী কী পাবে: সে কি গাইব দেখে এসেছে, নাকি দয়াময়ের কাছ থেকে কোনো অঙ্গীকার নিয়েছে (১৯:৭৮)? আমাদের আয়াতের দুটি শব্দ আছে ওই প্রশ্নে, গাইব আর আর-রাহমান। দুই আয়াতের এই যোগ এই আলোচনার নিজের, তাফসীরকারদের নয়, আর জীবিত কারও গায়ে এটি কোনো তকমা নয়। লোকটি দাবি করেছিল এমন ভবিষ্যৎ, যার ওয়াদা তাকে কেউ দেয়নি। আর এখানে বান্দাদের হাতে আছে এমন ওয়াদা, যা তারা এখনো চোখে দেখেনি। তফাত হলো, কার নিশ্চয়তা কিসের উপর দাঁড়িয়ে, আর তা মানুষকে দিয়ে এরপর কী করায়।"
+          },
+          {
+            "en": "As-Sa'di says these servants strove for the Garden as it deserves, so the promise was never a reason for sitting down. Nor does the verse tell any reader that their own place is settled; it speaks of servants, and 19:63 will add the condition of taqwa. What it gives is firm ground under effort. A prayer nobody noticed, a habit given up again after a fall, a kindness that brought no thanks: each can be a step taken on the word of the Most Merciful. Tonight's question is simple. Which way did today's steps go?",
+            "bn": "সা'দী বলেন, এই বান্দারা জান্নাতের জন্য যেমন চেষ্টা দরকার তেমনই করেছে। ওয়াদা পেয়ে তারা বসে থাকেনি। কোনো পাঠককে আয়াতটি এ-ও বলে না যে তার নিজের জায়গা পাকা হয়ে গেছে। এখানে কথা বান্দাদের নিয়ে, আর ১৯:৬৩ আয়াত যোগ করবে তাকওয়ার শর্ত। আয়াত যা দেয় তা হলো চেষ্টার পায়ের নিচে শক্ত মাটি। যে নামায কেউ খেয়াল করেনি, হোঁচট খেয়ে আবার ছেড়ে দেওয়া যে বদভ্যাস, যে উপকারের বদলে ধন্যবাদ মেলেনি, এর প্রতিটি হতে পারে দয়াময়ের কথায় ভরসা করে ফেলা একেকটি পা। আজ রাতের প্রশ্নটা সোজা। সারা দিনের পা-গুলো কোন দিকে গেল?"
+          }
+        ]
+      }
+    ]
+  },
   "19:62": {
     "sections": [
       {
