@@ -9231,8 +9231,8 @@ Object.assign(TADABBUR_ARTICLES, {
     "sections": [
       {
         "h": {
-          "en": "An Upper Room Broken Into",
-          "bn": "সিঁধ কাটা এক মাচাঘর"
+          "en": "One Theft, Several Tellings",
+          "bn": "একটি চুরি, নানা বর্ণনা"
         },
         "p": [
           {
@@ -9240,12 +9240,12 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "ওয়া মাই ইয়া'মাল সূআন আও ইয়াযলিম নাফসাহু সুম্মা ইয়াসতাগফিরিল্লাহা ইয়াজিদিল্লাহা গাফূরার রাহীমা: যে মন্দ কাজ করে বা নিজের উপর যুলম করে, তারপর আল্লাহর কাছে ক্ষমা চায়, সে আল্লাহকে পাবে ক্ষমাশীল, দয়ালু। আয়াতটির জায়গা ৪:১০৫ থেকে ৪:১১৩ আয়াতের মাঝখানে, আর গোটা অংশটা মদীনার এক চুরির ঘটনা ঘিরে। ইবন কাসীর ৪:১০৫ আয়াতের আলোচনায় দীর্ঘ বর্ণনাটি আনেন মুহাম্মাদ ইবন ইসহাকের সূত্রে, যেমন তিরমিযী ও ইবন জারীর তা লিপিবদ্ধ করেছেন। বর্ণনাকারী কাতাদা ইবন নুমান (রাঃ), চুরি হয়েছিল তাঁর চাচার ঘরে।"
           },
           {
-            "en": "In that account Qatadah's uncle, Rifa'ah ibn Zayd, had bought fine flour from a Syrian caravan and stored it in an upper room that also held a coat of mail and a sword. By night someone tunnelled in from beneath and took food and weapons. Inquiries pointed to a household, the Banu Ubayriq, who meanwhile named Labid ibn Sahl, a man of the same quarter known for righteousness and Islam. Labid drew his sword and demanded the theft be cleared up.",
-            "bn": "সেই বর্ণনায় কাতাদার চাচা রিফাআ ইবন যায়দ শাম থেকে আসা কাফেলার কাছ থেকে মিহি আটা কিনে মাচাঘরে তুলে রেখেছিলেন। সেখানে একটা বর্ম আর একটা তলোয়ারও ছিল। রাতে কেউ নিচ থেকে সিঁধ কেটে খাবার আর অস্ত্র দুটোই নিয়ে যায়। খোঁজ নিতে গিয়ে সন্দেহ গিয়ে পড়ল বনু উবাইরিক নামের এক পরিবারের উপর। তারা ততক্ষণে একই মহল্লার লাবীদ ইবন সাহলের নাম তুলল, যিনি নেককার ও খাঁটি মুসলিম বলে পরিচিত। লাবীদ তলোয়ার খুলে দাবি করলেন, চুরির রহস্য খোলাসা হতেই হবে।"
+            "en": "At-Tirmidhi records that account (3036) and calls it gharib. He says he knows of no one but Muhammad ibn Salamah al-Harrani who gave it a connected chain; Yunus ibn Bukayr and others narrated it mursal, from Asim ibn Umar ibn Qatadah. So only its topic is mentioned here: a theft, blame laid on someone else, and the coming down of these verses. The commentators also have the occasion from other reports, which do not agree on every name. Those come in the next section.",
+            "bn": "তিরমিযী সেই বর্ণনাটি লিপিবদ্ধ করেছেন (৩০৩৬) এবং একে গরীব বলেছেন। তাঁর জানামতে মুহাম্মাদ ইবন সালামা হাররানী ছাড়া আর কেউ একে মুত্তাসিল সনদে বর্ণনা করেননি। ইউনুস ইবন বুকাইরসহ অন্যরা আসিম ইবন উমার ইবন কাতাদা থেকে মুরসাল হিসেবে বর্ণনা করেছেন। তাই এখানে শুধু এর বিষয়টুকু জানানো হলো: একটি চুরি, অন্যের ঘাড়ে চাপানো দোষ, আর এ আয়াতগুলোর নাযিল হওয়া। তাফসীরকারেরা অন্য বর্ণনা থেকেও ঘটনাটি আনেন, তবে সেগুলোতে সব নাম মেলে না। সেসব কথা আসছে পরের অংশে।"
           },
           {
-            "en": "Qatadah took the matter to the Prophet ﷺ, and then kinsmen of the household went to him saying Qatadah and his uncle were accusing a family of Islam and righteousness without proof. Then the verses came down. At-Tirmidhi, as Ibn Kathir quotes him, called the report gharib: only Muhammad ibn Salamah al-Harrani narrated it with a connected chain, while Yunus ibn Bukayr and others narrated it mursal from Asim ibn Umar ibn Qatadah. Ibn Kathir adds that al-Hakim judged a fuller version sahih on Muslim's condition.",
-            "bn": "কাতাদা বিষয়টা নবী ﷺ-এর কাছে নিয়ে গেলেন। এরপর ওই পরিবারের আত্মীয়রা গিয়ে বলল, কাতাদা আর তাঁর চাচা কোনো প্রমাণ ছাড়াই একটি দ্বীনদার, নেককার পরিবারকে চুরির দায় দিচ্ছেন। তারপর আয়াতগুলো নাযিল হলো। ইবন কাসীরের উদ্ধৃতিতে তিরমিযী বর্ণনাটিকে গরীব বলেছেন। তাঁর কথা, মুহাম্মাদ ইবন সালামা হাররানী ছাড়া আর কেউ একে মুত্তাসিল সনদে বর্ণনা করেননি। ইউনুস ইবন বুকাইরসহ অন্যরা আসিম ইবন উমার ইবন কাতাদা থেকে মুরসাল হিসেবে বর্ণনা করেছেন। ইবন কাসীর যোগ করেন, হাকিম এর একটি পূর্ণতর রূপকে মুসলিমের শর্তে সহীহ বলেছেন।"
+            "en": "The passage can also be followed from its own words. 4:107 forbids arguing on behalf of those who betray themselves, and 4:109 asks who will argue with Allah for them on the Day of Resurrection. This verse comes next. Then, on 4:111, at-Tabari speaks to the people who had argued: though you are the clan, relatives and neighbours of these traitors, you are clear of the sin they committed, but if you defend them you become like them. The offer of forgiveness stands between that question and that warning.",
+            "bn": "আয়াতগুলোর নিজের কথা ধরেও অংশটি বোঝা যায়। যারা নিজেদের সঙ্গে খিয়ানত করে, ৪:১০৭ তাদের পক্ষে তর্ক করতে নিষেধ করে। ৪:১০৯ জিজ্ঞেস করে, কিয়ামতের দিন তাদের পক্ষে আল্লাহর সঙ্গে কে তর্ক করবে? এর পরেই এই আয়াত। তারপর ৪:১১১ আয়াতের ব্যাখ্যায় তাবারী তাদের উদ্দেশে কথা বলেন, যারা তর্ক করেছিল: তোমরা এই খিয়ানতকারীদের গোত্র, আত্মীয় আর প্রতিবেশী হলেও তাদের গুনাহর দায় তোমাদের নয়, কিন্তু তাদের পক্ষ নিলে তোমরাও তাদের মতো হয়ে যাবে। সেই প্রশ্ন আর এই হুঁশিয়ারির মাঝখানে রাখা আছে ক্ষমার প্রস্তাব।"
           }
         ]
       },
@@ -9276,8 +9276,8 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "Around this verse a cover-up is being exposed, and in the middle stands an offer. Al-Qurtubi reports Ibn Abbas: with this verse Allah offered repentance to the Banu Ubayriq. Al-Baghawi closes his gloss the same way: in this verse He offers repentance to Tu'mah. And in at-Tirmidhi's narration as Ibn Kathir quotes it, the comment on these words is a single line: had they sought Allah's forgiveness, He would have forgiven them.",
-            "bn": "আয়াতের চারপাশে একটা চুরি চাপা দেওয়ার চেষ্টা ফাঁস হচ্ছে, আর ঠিক মাঝখানে রাখা আছে একটা প্রস্তাব। কুরতুবী ইবন আব্বাসের কথা আনেন: এ আয়াত দিয়ে আল্লাহ বনু উবাইরিকের সামনে তওবা পেশ করলেন। বাগাভীও তাঁর ব্যাখ্যা শেষ করেন একই কথায়: এ আয়াতে তিনি তু'মার সামনে তওবা পেশ করছেন। ইবন কাসীর তিরমিযীর যে বর্ণনা উদ্ধৃত করেন, সেখানে এই কথাগুলোর ব্যাখ্যা মাত্র এক লাইনের: তারা আল্লাহর কাছে ক্ষমা চাইলে তিনি তাদের ক্ষমা করে দিতেন।"
+            "en": "Around this verse a cover-up is being exposed, and in the middle stands an offer. Al-Qurtubi reports Ibn Abbas: with this verse Allah offered repentance to the Banu Ubayriq. Al-Baghawi closes his gloss the same way: in this verse He offers repentance to Tu'mah. Ma'arif al-Qur'an hears encouragement in the verse for those who have sinned: there is still time, and still hope, to stop and repent sincerely.",
+            "bn": "আয়াতের চারপাশে একটা চুরি চাপা দেওয়ার চেষ্টা ফাঁস হচ্ছে, আর ঠিক মাঝখানে রাখা আছে একটা প্রস্তাব। কুরতুবী ইবন আব্বাসের কথা আনেন: এ আয়াত দিয়ে আল্লাহ বনু উবাইরিকের সামনে তওবা পেশ করলেন। বাগাভীও তাঁর ব্যাখ্যা শেষ করেন একই কথায়: এ আয়াতে তিনি তু'মার সামনে তওবা পেশ করছেন। মাআরিফুল কুরআন আয়াতটিতে শোনে গুনাহগারদের জন্য উৎসাহ: থেমে গিয়ে আন্তরিকভাবে তওবা করার সময় এখনো আছে, আশাও আছে।"
           },
           {
             "en": "At-Tabari records a disagreement over whom the verse meant. Some said those Allah described in 4:107 as betraying themselves; others said those who argued for the traitors, the people addressed in 4:109. His own view is that it means everyone who does evil or wrongs himself, even though it came down about the traitors and their advocates. Ibn Kathir gives a report from Ibn Mardawayh, through al-Awfi from Ibn Abbas, applying it to those who came to the Prophet ﷺ in secret with the lie, and calls that telling gharib.",
@@ -9368,8 +9368,8 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "At-Tirmidhi's narration ends two ways. When the verses came down, the weapons were returned to Rifa'ah, who said they were for the cause of Allah, and Qatadah knew his uncle's Islam was sound. And Bashir, of the Banu Ubayriq, left to join the polytheists, and 4:115 came down. The door had been offered to that household; the report shows that an open door must still be walked through. It is one man in one report, and it licenses no verdict on anyone living.",
-            "bn": "তিরমিযীর বর্ণনা শেষ হয় দুই রকমে। আয়াতগুলো নাযিল হওয়ার পর অস্ত্রগুলো রিফাআর কাছে ফেরত দেওয়া হয়। তিনি বললেন, এগুলো আল্লাহর পথে দিলাম। কাতাদা তখন বুঝলেন, চাচার ইসলাম খাঁটি। আর বনু উবাইরিকের বাশীর চলে গেল মুশরিকদের কাছে, তখন নাযিল হয় ৪:১১৫ আয়াত। দরজাটা ওই পরিবারের সামনেই খোলা হয়েছিল। বর্ণনাটা দেখায়, দরজা খোলা থাকলেও ভেতরে পা রাখতে হয় নিজেকেই। এটি এক বর্ণনায় একজন মানুষের কথা। জীবিত কারও ব্যাপারে কোনো রায় দেওয়ার অনুমতি এ থেকে মেলে না।"
+            "en": "The door was held open, as al-Qurtubi and al-Baghawi report, to the very people who had done the wrong. An open door must still be walked through, and as-Sa'di describes the road beyond it. Allah has commanded the servant to keep his soul on the way of justice by holding it to the straight path in knowledge and in action. So he strives to teach it what it was commanded, and strives to do what is due. Effort spent on any other road, he says, is a wrong to oneself, a betrayal, and a turning from justice.",
+            "bn": "কুরতুবী ও বাগাভীর বর্ণনায় দরজাটা খোলা রাখা হয়েছিল তাদেরই সামনে, যারা অন্যায়টা করেছিল। তবু খোলা দরজা দিয়ে পা বাড়াতে হয় নিজেকেই। তার ওপারের পথটা কেমন, সা'দী তা বলে দেন। আল্লাহ বান্দাকে আদেশ করেছেন নফসকে ন্যায়ের পথে রাখতে, জ্ঞানে ও আমলে তাকে সরল পথে ধরে রেখে। তাই বান্দা চেষ্টা করে নফসকে তা শেখাতে, যার আদেশ তাকে দেওয়া হয়েছে। চেষ্টা করে যা কর্তব্য, তা পালন করতে। তাঁর মতে, এ ছাড়া অন্য পথে চেষ্টা করা নিজের উপর যুলম, খিয়ানত, আর ন্যায় থেকে সরে যাওয়া।"
           },
           {
             "en": "For a reader, the verse does not ask, before it promises, whether the wrong landed on others or on oneself, lesser or greater. It asks for the turn. As-Sa'di's conditions and al-Qurtubi's warning keep that turn honest: words spoken over a sin still held onto are not what the verse describes. And the next two verses close the other road, 4:111 on the sin earned only against oneself, and 4:112 on whoever casts it on an innocent.",
