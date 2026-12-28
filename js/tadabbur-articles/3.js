@@ -12159,6 +12159,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:161": {
+    "sections": [
+      {
+        "h": {
+          "en": "Clearing the Prophets First",
+          "bn": "আগে নবীদের কথা পরিষ্কার"
+        },
+        "p": [
+          {
+            "en": "Wa ma kana li-nabiyyin an yaghull: it is not for a prophet to betray a trust. The verse stands inside the passage on Uhud. Just before it, 3:160 tells the believers to rely on Allah, whose help no one can overcome. Just after it, 3:162 asks whether a person who follows Allah's pleasure is like a person who comes back with His anger. In between, twenty-one Arabic words make three moves: they clear the prophets of betrayal, they warn whoever does betray, and they promise every soul its full due.",
+            "bn": "ওয়ামা কানা লিনাবিয়্যিন আইঁ ইয়াগুল্ল: কোনো নবীর পক্ষে খেয়ানত করা হতে পারে না। আয়াতটি উহুদের আলোচনার ভেতরে বসা। ঠিক আগে ৩:১৬০ মুমিনদের বলে আল্লাহর উপর ভরসা করতে, যাঁর সাহায্য পেলে কেউ তাদের হারাতে পারে না। ঠিক পরে ৩:১৬২ জানতে চায়, আল্লাহর সন্তুষ্টির পথে যে চলে সে কি তাঁর ক্রোধ নিয়ে ফেরা লোকের মতো? মাঝখানের একুশটি আরবি শব্দ তিনটি কাজ করে। নবীদের খেয়ানত থেকে মুক্ত ঘোষণা করে, যে খেয়ানত করে তাকে সাবধান করে, আর প্রত্যেককে তার পুরো পাওনার কথা দেয়।"
+          },
+          {
+            "en": "The opening words, ma kana li-nabiyyin, do more than forbid. As-Sa'di explains them as saying that this is ruled out, and impossible, for those whom Allah chose for prophethood. Allah kept His prophets from everything that would stain them, he writes, and made them the best of people in character. So whoever knows that a man is a prophet already knows that he is free of such a charge. At-Tabari puts it briefly: betraying their communities is not among the deeds of prophets.",
+            "bn": "শুরুর কথাটা, মা কানা লিনাবিয়্যিন, শুধু নিষেধ নয়, তার চেয়ে বেশি। সা'দী এর মানে করেন: আল্লাহ যাঁদের নবুওয়তের জন্য বেছে নিয়েছেন, তাঁদের বেলায় এমন কাজ ঘটতেই পারে না, এ অসম্ভব। তিনি লেখেন, যা কিছু নবীদের গায়ে দাগ ফেলতে পারে, আল্লাহ তা থেকে তাঁদের বাঁচিয়ে রেখেছেন, আর চরিত্রে তাঁদের করেছেন সবার সেরা। তাই কেউ নবী, এটুকু জানা থাকলেই জানা হয়ে যায় যে এমন অভিযোগ থেকে তিনি মুক্ত। তাবারী বলেন অল্প কথায়: উম্মতের সঙ্গে খেয়ানত করা নবীদের কাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for Hidden Taking",
+          "bn": "গোপনে নেওয়ার নাম গুলূল"
+        },
+        "p": [
+          {
+            "en": "The verb is ghalla, and its noun is ghulul. Al-Qurtubi collects what the scholars of language say about it. On one account it means taking something from the spoils and hiding it from one's companions; from the same letters come ghalal, water that runs unseen among the roots of trees, and ghilala, the garment worn beneath other clothes. Ibn 'Arafa hears something else in it: it is called ghulul because hands are maghlula from it, that is, held back.",
+            "bn": "ক্রিয়াটি গাল্লা, আর তার বিশেষ্য গুলূল। এ নিয়ে ভাষাবিদেরা কী বলেন, কুরতুবী তা একত্র করেছেন। এক ব্যাখ্যায়, গনীমত থেকে কিছু নিয়ে সঙ্গীদের কাছে লুকিয়ে রাখাই গুলূল। একই অক্ষর থেকে আসে গালাল, গাছের গোড়া দিয়ে আড়ালে বয়ে চলা পানি। আসে গিলালা, অন্য কাপড়ের নিচে পরা পোশাক। ইবন আরাফা শব্দটিতে শোনেন অন্য কিছু। তাঁর মতে একে গুলূল বলা হয় কারণ হাত এ থেকে মাগলূলা, মানে আটকানো।"
+          },
+          {
+            "en": "How far does the word reach? Al-Qurtubi quotes Abu 'Ubayd: ghulul concerns the spoils in particular, and he does not derive it from betrayal in general. As-Sa'di defines it more widely, as concealing from the spoils and betraying trust in any property a person is put in charge of. He adds that it is forbidden by consensus and is a major sin. Ma'arif al-Qur'an, too, says the word is used for any breach of trust, and especially for the spoils. At-Tabari notes that no Muslim has ever held that Allah permits betraying anyone.",
+            "bn": "শব্দটি কত দূর যায়? কুরতুবী আবূ উবাইদের কথা আনেন: গুলূল খাস করে গনীমতের ব্যাপার, সাধারণ খেয়ানত থেকে শব্দটি এসেছে বলে তিনি মনে করেন না। সা'দীর সংজ্ঞা আরও চওড়া। গনীমতের কিছু লুকানো, আর যেকোনো সম্পদের দায়িত্ব পেয়ে তাতে খেয়ানত করা, দুটোই গুলূল। তিনি যোগ করেন, এটি সর্বসম্মতভাবে হারাম আর কবীরা গুনাহ। মাআরিফুল কুরআনও বলে, শব্দটি যেকোনো খেয়ানতের জন্য চলে, বিশেষ করে গনীমতের বেলায়। তাবারী মনে করিয়ে দেন, আল্লাহ কারও সঙ্গে খেয়ানতের অনুমতি দিয়েছেন, এমন কথা কোনো মুসলিম কখনো বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yaghulla: What He Never Does",
+          "bn": "ইয়াগুল্লা: তিনি যা করেন না"
+        },
+        "p": [
+          {
+            "en": "The word is recited in two ways. Al-Baghawi reports that the reciter Ibn Kathir (not the later commentator), the reciters of Basra, and 'Asim read yaghulla, with an a after the y and a u after the gh: to betray, which the verse rules out for any prophet. The others read yughalla, with those two vowels the other way round. For the first reading, Ibn Kathir the commentator gives the meaning from Ibn 'Abbas (RA) and others briefly: it is not fitting for a prophet to betray.",
+            "bn": "শব্দটি দুইভাবে পড়া হয়। বাগাভী জানান, কারী ইবন কাসীর (পরের যুগের তাফসীরকার নন), বসরার কারীরা আর আসিম পড়েন ইয়াগুল্লা, ইয়া-তে যবর আর গাইনে পেশ দিয়ে। তখন শব্দটির অর্থ খেয়ানত করা, আর আয়াত বলছে কোনো নবীর বেলায় তা হতে পারে না। বাকিরা পড়েন ইউগাল্লা, ইয়া-তে পেশ আর গাইনে যবর দিয়ে। প্রথম কিরাআতের অর্থ তাফসীরকার ইবন কাসীর এক বাক্যে আনেন ইবন আব্বাস (রাঃ) ও আরও অনেকের কাছ থেকে: কোনো নবীর পক্ষে খেয়ানত করা শোভা পায় না।"
+          },
+          {
+            "en": "Those who read yaghulla still asked which betrayal is meant, and at-Tabari sets out their answers. Some said it is taking from the spoils. Others, among them ad-Dahhak, and Ibn 'Abbas (RA) in one narration, said it concerns the sharing out: a prophet does not give to some and leave out others, but divides justly and judges by what Allah sent down. Ibn Ishaq took it to revelation itself: it is not for a prophet to hide from people what Allah sent him with, whether out of fear of them or out of desire.",
+            "bn": "ইয়াগুল্লা যাঁরা পড়েন, তাঁদের কাছেও প্রশ্ন ছিল: কোন খেয়ানতের কথা? তাবারী তাঁদের উত্তরগুলো সাজিয়ে দেন। কেউ বলেছেন, গনীমত থেকে কিছু নেওয়া। অন্যরা বলেছেন, কথাটা বণ্টন নিয়ে। তাঁদের মধ্যে আছেন দাহহাক, আর একটি বর্ণনায় ইবন আব্বাস (রাঃ)। নবী এক দলকে দিয়ে আরেক দলকে বাদ দেন না, তিনি ভাগ করেন ইনসাফের সঙ্গে, ফয়সালা করেন আল্লাহ যা নাজিল করেছেন তা দিয়ে। ইবন ইসহাক কথাটা নিয়ে যান খোদ ওহীর দিকে। আল্লাহ যা দিয়ে পাঠিয়েছেন, মানুষের ভয়ে বা কোনো কিছুর আশায় তা গোপন করা কোনো নবীর কাজ নয়।"
+          },
+          {
+            "en": "Ibn Kathir gathers these into a single sentence: the verse clears the Prophet ﷺ of every form of betrayal, in discharging trusts, in dividing spoils and in everything else. As-Suddi, in at-Tabari, turns it towards the listener: just as it is not fitting for him to betray, so do not betray. At-Tabari closes his own discussion in the same direction. By denying that ghulul is a trait of His prophets, Allah was also forbidding it to His servants, and telling them to follow the way of their Prophet.",
+            "bn": "ইবন কাসীর এ সবকিছু এক বাক্যে গুছিয়ে আনেন: আয়াতটি নবী ﷺ-কে সব রকম খেয়ানত থেকে মুক্ত ঘোষণা করে, আমানত আদায়ে, গনীমত বণ্টনে, বাকি সবকিছুতে। তাবারীর আনা বর্ণনায় সুদ্দী কথাটা ঘুরিয়ে দেন শ্রোতার দিকে: খেয়ানত করা যেমন তাঁর শোভা পায় না, তেমনি তোমরাও খেয়ানত কোরো না। তাবারীর নিজের আলোচনাও শেষ হয় ওদিকেই। গুলূল নবীদের স্বভাবে নেই, এ কথা জানিয়ে আল্লাহ তাঁর বান্দাদেরও তা থেকে নিষেধ করেছেন, আর বলেছেন তাদের নবীর পথ ধরে চলতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yughalla: What None May Do",
+          "bn": "ইউগাল্লা: তাঁর সঙ্গে যা চলে না"
+        },
+        "p": [
+          {
+            "en": "Yughalla turns the sentence round, and at-Tabari and al-Baghawi both record two explanations of it. In the first, a prophet is not to be betrayed. Al-Hasan recited it so and explained the word as being betrayed. In the second, a prophet is not to be accused of betrayal and called a traitor. The first explanation guards what passes through his hands from the hands of others. The second guards his name from their tongues.",
+            "bn": "ইউগাল্লা বাক্যটাকে উল্টো দিক থেকে দেখায়। তাবারী ও বাগাভী দুজনেই এর দুটি ব্যাখ্যা আনেন। প্রথমটি হলো, কোনো নবীর সঙ্গে খেয়ানত করা চলে না। হাসান এভাবেই পড়তেন, আর শব্দটির মানে বলতেন খেয়ানতের শিকার হওয়া। দ্বিতীয়টি হলো, কোনো নবীকে খেয়ানতের অপবাদ দেওয়া, তাঁকে খেয়ানতকারী বলা চলে না। তাঁর হাত দিয়ে যা যায়, প্রথম ব্যাখ্যা তাকে অন্যের হাত থেকে আগলায়। আর দ্বিতীয় ব্যাখ্যা তাঁর সুনামকে আগলায় মানুষের জিভ থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi says that most scholars explain yughalla in the first way: no one may betray him in the spoils, so the verse forbids people to take from them and threatens whoever does. Betraying anyone else is no more allowed, he adds. The Prophet ﷺ is singled out because betrayal in his company strikes harder and carries a heavier burden, since reverence is owed to him.",
+            "bn": "কুরতুবী জানান, অধিকাংশ আলেম ইউগাল্লার প্রথম ব্যাখ্যাটাই নেন: গনীমতের ব্যাপারে তাঁর সঙ্গে খেয়ানত করার অধিকার কারও নেই। তাই আয়াতটি মানুষকে গনীমত থেকে লুকিয়ে নিতে নিষেধ করে, আর যে নেয় তাকে ভয় দেখায়। তিনি যোগ করেন, অন্য কারও সঙ্গে খেয়ানতও জায়েয নয়। নবী ﷺ-এর কথা আলাদা করে বলা হয়েছে কারণ তাঁর সঙ্গে খেয়ানতের আঘাত বেশি, তার বোঝাও ভারী, যেহেতু তাঁকে সম্মান করা জরুরি।"
+          },
+          {
+            "en": "At-Tabari prefers yaghulla, and his reason lies in the next clause. Had the opening only forbidden accusing the Prophet ﷺ, he argues, the threat after it would have been against accusation; it is against ghulul. And had it only forbidden betraying him, why name him alone, when betraying anyone is forbidden? That is his choice between the two. Al-Baghawi sets down both recitations without choosing. Side by side they close every way in: a prophet does not betray, and he is neither to be betrayed nor accused.",
+            "bn": "তাবারীর পছন্দ ইয়াগুল্লা, আর তার কারণ পরের বাক্যাংশে। তাঁর যুক্তি, শুরুর কথাটা যদি শুধু নবী ﷺ-কে অপবাদ দিতে নিষেধ করত, তাহলে পরের হুঁশিয়ারিও আসত অপবাদের বিরুদ্ধে। অথচ এসেছে গুলূলের বিরুদ্ধে। আর যদি শুধু তাঁর সঙ্গে খেয়ানত করতে নিষেধ করত, তাহলে একা তাঁর নাম কেন, খেয়ানত তো সবার সঙ্গেই হারাম? দুটির মধ্যে এটি তাঁর বাছাই। বাগাভী দুটি কিরাআতই লিখে রাখেন, কোনোটি বেছে নেন না। পাশাপাশি রাখলে দুটি মিলে সব পথ বন্ধ করে দেয়: নবী খেয়ানত করেন না, তাঁর সঙ্গে খেয়ানতও চলে না, তাঁকে অপবাদ দেওয়াও চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Occasion, by Subject Only",
+          "bn": "নাজিলের উপলক্ষ, শুধু বিষয়টুকু"
+        },
+        "p": [
+          {
+            "en": "Reports on why the verse came down differ. Abu Dawud (3971) and at-Tirmidhi (3009) carry one from Ibn 'Abbas (RA). Its subject is an item missing from the spoils of Badr. Abu Dawud gives no grading. At-Tirmidhi calls it hasan gharib, and notes that some narrated it without naming Ibn 'Abbas (RA). It is mentioned here by its subject only, and nothing is built on it.",
+            "bn": "আয়াতটি কেন নাজিল হলো, সে বিষয়ে বর্ণনাগুলো একরকম নয়। আবূ দাঊদ (৩৯৭১) ও তিরমিযী (৩০০৯) ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন। বিষয়: বদরের গনীমত থেকে হারানো একটি জিনিস। আবূ দাঊদ এর কোনো মান উল্লেখ করেননি। তিরমিযী একে বলেন হাসান গরীব, আর জানান, কেউ কেউ এটি ইবন আব্বাস (রাঃ)-এর নাম ছাড়াই বর্ণনা করেছেন। এখানে শুধু বিষয়টুকু বলা হলো, এর উপর কোনো কথা দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "Al-Qurtubi begins from a different setting, the archers who left their posts at Uhud and the sharing of that day's spoils; the reflection on 3:152 tells of that hour. The meaning does not hang on choosing an occasion. Al-Muyassar explains the verse without naming one: it was not for a prophet to betray his companions by taking anything from the spoils beyond what Allah had assigned to him.",
+            "bn": "কুরতুবী শুরু করেন অন্য প্রসঙ্গ থেকে: উহুদে জায়গা ছেড়ে যাওয়া তীরন্দাজেরা, আর সেদিনের গনীমতের বণ্টন। সেই সময়টার কথা আছে ৩:১৫২ আয়াতের আলোচনায়। তবে অর্থ বুঝতে কোনো একটা উপলক্ষ বেছে নেওয়া জরুরি নয়। মুয়াসসার কোনো উপলক্ষের নাম না নিয়েই আয়াতটি বোঝায়: আল্লাহ নবীর জন্য যা নির্দিষ্ট করেছেন তার বাইরে গনীমত থেকে কিছু নিয়ে সঙ্গীদের সঙ্গে খেয়ানত করা কোনো নবীর কাজ হতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Hidden, Now Carried",
+          "bn": "লুকানো জিনিস এবার কাঁধে"
+        },
+        "p": [
+          {
+            "en": "Wa man yaghlul ya'ti bima ghalla yawma al-qiyamah: and whoever betrays will come with what he took on the Day of Resurrection. As-Sa'di says he bears it on his back, whether it was an animal, goods or anything else. Al-Qurtubi describes what that is like: punished by its weight, frightened by its sound, and rebuked as his betrayal is shown before all the witnesses.",
+            "bn": "ওয়া মাইঁ ইয়াগলুল ইয়া'তি বিমা গাল্লা ইয়াওমাল কিয়ামাহ: যে খেয়ানত করবে, কিয়ামতের দিন সে যা নিয়েছিল তা নিয়েই হাজির হবে। সা'দী বলেন, পশু হোক, মালপত্র হোক, অন্য কিছু হোক, সে তা পিঠে বয়ে আনবে। অবস্থাটা কেমন, কুরতুবী তা বলেন: ওজনে সে কষ্ট পাবে, আওয়াজে আতঙ্কিত হবে, আর সব সাক্ষীর সামনে খেয়ানত ফাঁস হয়ে সে তিরস্কৃত হবে।"
+          },
+          {
+            "en": "Al-Qurtubi brings here, from Sahih Muslim (1831), what Abu Hurayrah (RA) heard when the Prophet ﷺ stood among them and spoke of how grave ghulul is: \"Let me not find any of you coming on the Day of Resurrection with a grunting camel on his neck, saying: Messenger of Allah, help me! And I will say: I can do nothing for you; I conveyed the message to you\" (our translation). The warning is then repeated for a horse, a sheep, a crying person, fluttering cloths, and gold and silver. The answer never changes.",
+            "bn": "কুরতুবী এখানে সহীহ মুসলিম (১৮৩১) থেকে আবূ হুরাইরা (রাঃ)-এর বর্ণনা আনেন। নবী ﷺ একদিন তাঁদের মাঝে দাঁড়িয়ে গুলূল কত ভয়াবহ সে কথা বললেন। তারপর বললেন: \"কিয়ামতের দিন তোমাদের কাউকে যেন এমন না পাই যে তার ঘাড়ে একটা উট গোঙাচ্ছে, আর সে বলছে: হে আল্লাহর রাসূল, আমাকে বাঁচান! তখন আমি বলব: তোমার জন্য আমার কিছুই করার নেই, আমি তো তোমার কাছে পৌঁছে দিয়েছিলাম\" (আমাদের অনুবাদ)। এরপর একই হুঁশিয়ারি আসে ঘোড়া, ভেড়া, চিৎকার করতে থাকা মানুষ, উড়তে থাকা কাপড় আর সোনা-রুপা নিয়ে। প্রতিবার জবাব ওই একই।"
+          },
+          {
+            "en": "Is the load literal? Al-Qurtubi records that some scholars took it as the burden of the sin, as in 6:31, where people carry their loads on their backs. Others took it as a picture of exposure, as if he were seen carrying a grunting camel. Al-Qurtubi himself will not leave the plain sense for a figure of speech: the plain sense comes first, he says, and the Prophet ﷺ has told us of it.",
+            "bn": "বোঝাটা কি আক্ষরিক? কুরতুবী জানান, কোনো কোনো আলেম এর মানে করেছেন গুনাহের ভার, যেমন ৬:৩১ আয়াতে মানুষ নিজেদের বোঝা পিঠে বয়। অন্যরা একে দেখেছেন সবার সামনে ফাঁস হয়ে যাওয়ার ছবি হিসেবে, যেন তাকে গোঙাতে থাকা উট বয়ে বেড়াতে দেখা যাচ্ছে। কুরতুবী নিজে সোজা অর্থ ছেড়ে রূপক অর্থে যেতে রাজি নন। তাঁর কথায়, সোজা অর্থই আসল, আর নবী ﷺ সেটাই আমাদের জানিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Needle and a Gift",
+          "bn": "একটা সুঁই, একটা উপহার"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir lists narrations that carry the warning beyond the battlefield, to people given public duties. One is in Muslim (1833), from 'Adi ibn 'Amira (RA): \"Whoever among you we appoint to a task, and he hides from us a needle or anything above it, that is ghulul; he will come with it on the Day of Resurrection\" (our translation). A man of the Ansar stood up and asked to be relieved of his post. The Prophet ﷺ held to the rule: bring all of it, small and large, take what you are given, and leave what is forbidden.",
+            "bn": "ইবন কাসীর এমন কিছু হাদীস আনেন, যা এ হুঁশিয়ারিকে যুদ্ধের ময়দানের বাইরে, দায়িত্ব পাওয়া মানুষের কাছে নিয়ে যায়। একটি আছে মুসলিমে (১৮৩৩), আদী ইবন আমীরা (রাঃ) থেকে: \"তোমাদের মধ্যে যাকে আমরা কোনো কাজের দায়িত্ব দিই, আর সে একটা সুঁই বা তার উপরে কোনো কিছু আমাদের কাছে লুকায়, সেটা গুলূল; কিয়ামতের দিন সে তা নিয়ে হাজির হবে\" (আমাদের অনুবাদ)। শুনে এক আনসারী দাঁড়িয়ে দায়িত্ব থেকে অব্যাহতি চাইলেন। নবী ﷺ নিয়মে অটল রইলেন: ছোট-বড় সব এনে দাও, যা দেওয়া হয় তা নাও, যা নিষেধ করা হয় তা থেকে দূরে থাকো।"
+          },
+          {
+            "en": "Another is in al-Bukhari (7174), from Abu Humayd (RA). A man sent to collect zakat came back and set part of it aside as a gift made to him. From the pulpit the Prophet ﷺ asked, in effect, whether any gift would have reached him had he stayed at his parents' home, and warned that whatever is taken in this way will be carried on the neck on the Day of Resurrection. Al-Qurtubi concludes that gifts to officials are part of ghulul, and bring the same disgrace in the Hereafter.",
+            "bn": "আরেকটি আছে বুখারীতে (৭১৭৪), আবূ হুমাইদ (রাঃ) থেকে। যাকাত আদায়ে পাঠানো এক লোক ফিরে এসে কিছু অংশ আলাদা করে রাখল, বলল, এটা তাকে উপহার দেওয়া হয়েছে। নবী ﷺ মিম্বরে দাঁড়িয়ে যা বললেন তার সারকথা: বাবা-মায়ের ঘরে বসে থাকলে কি এ উপহার তার কাছে আসত? তিনি সাবধান করলেন, এভাবে যা-ই নেওয়া হোক, কিয়ামতের দিন তা ঘাড়ে বয়ে আনতে হবে। কুরতুবী এখান থেকে বলেন, দায়িত্বে থাকা লোকের পাওয়া উপহারও গুলূলের মধ্যে পড়ে, আর আখিরাতে তার লাঞ্ছনাও একই।"
+          },
+          {
+            "en": "The word reaches quieter places too. Al-Qurtubi relates that az-Zuhri warned against the ghulul of books and, when asked, explained: keeping them from their owners. Ma'arif al-Qur'an extends the rule to endowments and the public treasury, as the reflection on 3:163 tells. From a camel to a needle to a borrowed book, one question holds: is this mine, or is it only in my hands?",
+            "bn": "শব্দটি আরও নিরিবিলি জায়গাতেও পৌঁছায়। কুরতুবী বর্ণনা করেন, যুহরী বইয়ের গুলূল থেকে সাবধান করতেন। সেটা কী, জানতে চাইলে বললেন: মালিকের কাছ থেকে বই আটকে রাখা। মাআরিফুল কুরআন নিয়মটা ওয়াকফ আর সরকারি কোষাগার পর্যন্ত নিয়ে যায়, সে কথা আছে ৩:১৬৩ আয়াতের আলোচনায়। উট থেকে সুঁই, সুঁই থেকে ধার করা বই, সবখানে প্রশ্ন ওই একটাই: জিনিসটা কি আমার, নাকি শুধু আমার হাতে আছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then the Sentence Widens",
+          "bn": "তারপর কথাটা সবার জন্য"
+        },
+        "p": [
+          {
+            "en": "Thumma tuwaffa kullu nafsin ma kasabat: then every soul will be paid in full what it earned. Until now the subject was a single kind of person; suddenly it is everyone. As-Sa'di asks the reader to notice this. Had only the betrayer's repayment been mentioned, he says, a listener might suppose that others would not be paid in full. So the wording was made general, to take in him and everyone else.",
+            "bn": "সুম্মা তুওয়াফফা কুল্লু নাফসিম মা কাসাবাত: তারপর প্রত্যেককে তার উপার্জনের পুরোটা দেওয়া হবে। এতক্ষণ কথা চলছিল এক ধরনের মানুষ নিয়ে, হঠাৎ তা হয়ে গেল সবার কথা। সা'দী পাঠককে এ জায়গায় থেমে ভাবতে বলেন। শুধু খেয়ানতকারীর প্রতিফলের কথা থাকলে শ্রোতার মনে হতে পারত, অন্যরা হয়তো পুরো পাওনা পাবে না। তাই কথাটা বলা হয়েছে সাধারণভাবে, যাতে সে-ও থাকে, বাকি সবাইও থাকে।"
+          },
+          {
+            "en": "Wa hum la yuzlamun: and they will not be wronged. As-Sa'di reads this in both directions: nothing is added to their bad deeds, and nothing is taken from their good ones. At-Tabari says that nothing will be done to them except what ought to be done, with no wrong that leaves them short of their due. And the honest keeper whom nobody thanked is paid in full as well. The reflection on 2:281 stays longer with these same words.",
+            "bn": "ওয়া হুম লা ইউযলামূন: তাদের উপর কোনো জুলুম হবে না। সা'দী কথাটা দুই দিক থেকে বোঝান: তাদের গুনাহ বাড়িয়ে দেওয়া হবে না, নেকিও কমিয়ে দেওয়া হবে না। তাবারী বলেন, যা করা উচিত তাদের সঙ্গে শুধু তা-ই করা হবে, এমন কোনো অবিচার হবে না যাতে পাওনায় কমতি পড়ে। যে আমানতদারকে কেউ কোনোদিন ধন্যবাদ দেয়নি, তার পাওনাও পুরো মিটবে। এই একই কথা নিয়ে ২:২৮১ আয়াতের আলোচনা আরও বিস্তারিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Return It Before People Disperse",
+          "bn": "লোকজন চলে যাওয়ার আগেই ফেরত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi reports that scholars agree on the way out: whoever took from the spoils returns all of it to whoever is in charge of dividing them, before the people disperse, if he can, and that is his repentance. What to do once they have dispersed is disputed. Ghulul touches the rights of people, he writes, so it must be settled between good deeds and bad; after that, the wrongdoer is left to Allah's will.",
+            "bn": "বেরোনোর পথ নিয়ে আলেমরা একমত, কুরতুবী জানান। গনীমত থেকে যে নিয়েছে, সম্ভব হলে লোকজন ছড়িয়ে পড়ার আগেই সে সবটুকু বণ্টনের দায়িত্বে থাকা লোকের হাতে ফিরিয়ে দেবে। সেটাই তার তওবা। সবাই ছড়িয়ে পড়ার পরে কী করণীয়, তা নিয়ে মতভেদ আছে। তিনি লেখেন, গুলূলে মানুষের হক জড়িয়ে থাকে। তাই নেকি আর গুনাহ দিয়ে তার মীমাংসা হতেই হবে। এরপর সেই লোকের ব্যাপার আল্লাহর ইচ্ছার উপর।"
+          },
+          {
+            "en": "The verse describes a deed and its reckoning. It names no living person, and it licenses no one to brand a neighbour, an official or a community as betrayers. Its use is nearer home. Some things are in my hands without being mine: money collected for others, a key, a borrowed book. The verse begins with prophets, and at-Tabari reads in it a command to follow our Prophet's way. What must go back is lighter in the hand today than on the neck that Day.",
+            "bn": "আয়াতটি একটা কাজ আর তার হিসাবের কথা বলে। জীবিত কারও নাম নেয় না। প্রতিবেশী, কর্মকর্তা বা কোনো সম্প্রদায়কে খেয়ানতকারী বলে দাগিয়ে দেওয়ার অনুমতিও কাউকে দেয় না। এর কাজ আরও কাছে, নিজের ঘরে। কিছু জিনিস আমার হাতে আছে, কিন্তু আমার নয়: অন্যদের জন্য তোলা টাকা, একটা চাবি, ধার করা বই। আয়াতটি শুরু হয়েছে নবীদের দিয়ে, আর তাবারী এতে আমাদের নবীর পথ ধরে চলার নির্দেশ পান। যা ফেরত দিতে হবে, আজ হাতে তা অনেক হালকা, সেদিন ঘাড়ে ততটা হালকা থাকবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "3:162": {
     "sections": [
       {

@@ -69823,6 +69823,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not speak of what is hidden as though you had read it; hold to what Allah has told us through His Messenger ﷺ, and leave the rest to Him.",
     "lessonBn": "গায়েবের কথা এমনভাবে বলবেন না, যেন লেখা দেখে এসেছেন। আল্লাহ তাঁর রাসূল ﷺ-এর মাধ্যমে যা জানিয়েছেন তা আঁকড়ে থাকুন, বাকিটা তাঁর উপর ছেড়ে দিন।"
+  },
+  "3:161": {
+    "reflectionEn": "A prophet does not betray a trust. The verse begins there, with the cleanest of hands, and then turns to ours. Whoever takes in secret will come on the Day of Resurrection carrying the very thing he took. What was slipped into a pocket or lost among the figures will be out in the open, in front of everyone. Then the sentence widens: every soul will be paid in full for what it earned, and no one will be wronged. That warns the one who took, and it comforts the one who guarded what was not his when nobody was checking. So I look at the things that pass through my hands. Which of them are mine, and which are only with me for a while?",
+    "reflectionBn": "নবী কখনো আমানতের খেয়ানত করেন না। আয়াতটি শুরু হয় সেখান থেকে, সবচেয়ে পরিষ্কার হাতের কথা দিয়ে। তারপর ফেরে আমাদের হাতের দিকে। যে গোপনে কিছু নেয়, কিয়ামতের দিন সে ঠিক সেই জিনিসটা বয়ে নিয়েই হাজির হবে। যা পকেটে ঢুকে গিয়েছিল বা হিসাবের খাতায় হারিয়ে গিয়েছিল, তা সেদিন সবার চোখের সামনে। এরপর কথাটা ছড়িয়ে যায় সবার দিকে: প্রত্যেকে নিজের উপার্জনের পুরোটা পাবে, কারও উপর জুলুম হবে না। যে নিয়েছে, তার জন্য এ এক সতর্কবার্তা। আর কেউ দেখছে না জেনেও যে পরের জিনিস আগলে রেখেছে, তার জন্য সান্ত্বনা। তাই নিজের হাত দিয়ে যা যা যায়, সেদিকে তাকাই। এর কোনটা আমার, আর কোনটা শুধু কিছুদিনের জন্য আমার কাছে?",
+    "pointsEn": [
+      "What is in my keeping right now that belongs to someone else, and does its owner know that I have it?",
+      "Where in my work or my family does nobody check what I do, and what do I do there?",
+      "Have I ever called something a gift, or a small matter, because I did not want to ask whose it was?",
+      "If everything I ever took had to be carried in front of people, which thing would I return today?",
+      "Do I repeat suspicions about trustworthy people without knowing anything for certain?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমার কাছে এমন কী আছে যা অন্যের, আর মালিক কি জানেন যে সেটা আমার কাছে?",
+      "কাজে বা সংসারে কোন জায়গাটায় কেউ আমার হিসাব দেখে না, আর সেখানে আমি কী করি?",
+      "কোনো জিনিস আসলে কার, সেই প্রশ্ন এড়াতে আমি কি কখনো সেটাকে উপহার বা সামান্য ব্যাপার বলে চালিয়েছি?",
+      "জীবনে যা কিছু নিয়েছি সব যদি মানুষের সামনে বয়ে বেড়াতে হতো, তবে কোন জিনিসটা আজই ফেরত দিতাম?",
+      "নিশ্চিত কিছু না জেনেই আমি কি বিশ্বস্ত মানুষের নামে সন্দেহের কথা ছড়াই?"
+    ],
+    "lessonEn": "Keep faith with whatever is placed in your hands, however small, and return today what is not yours, before it has to be carried openly on the Day of Resurrection.",
+    "lessonBn": "হাতে যা আমানত আছে, যত ছোটই হোক, তার হক রক্ষা করুন। আর যা আপনার নয় তা আজই ফিরিয়ে দিন, কিয়ামতের দিন সবার সামনে বয়ে আনার আগেই।"
   }
 };
 
