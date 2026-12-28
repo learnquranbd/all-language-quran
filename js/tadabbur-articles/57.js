@@ -2244,7 +2244,7 @@ Object.assign(TADABBUR_ARTICLES, {
         },
         "p": [
           {
-            "en": "The verse runs straight on from 57:26, where Allah sent Nuh and Ibrahim and placed prophethood and scripture among their descendants. Thumma qaffayna 'ala atharihim bi-rusulina: then We sent Our messengers following on their tracks. Whose tracks? He reads them first as the tracks of the offspring just mentioned, then gives a second view, which is also at-Tabari's and al-Muyassar's reading: the tracks of Nuh and Ibrahim themselves. Al-Qurtubi names some of those messengers: Musa, Ilyas, Dawud, Sulayman, Yunus and others.",
+            "en": "The verse runs straight on from 57:26, where Allah sent Nuh and Ibrahim and placed prophethood and scripture among their descendants. Thumma qaffayna 'ala atharihim bi-rusulina: then We sent Our messengers following on their tracks. Whose tracks? Al-Qurtubi reads them first as the tracks of the offspring just mentioned, then gives a second view, which is also at-Tabari's and al-Muyassar's reading: the tracks of Nuh and Ibrahim themselves. Al-Qurtubi also names some of those messengers: Musa, Ilyas, Dawud, Sulayman, Yunus and others.",
             "bn": "আয়াতটি সরাসরি ৫৭:২৬ থেকে এগিয়ে চলে। সেখানে আল্লাহ নূহ ও ইবরাহীম (আঃ)-কে পাঠানোর কথা বলেছেন, আর তাঁদের বংশধরদের মধ্যে নবুওয়াত ও কিতাব রাখার কথা। এবার বলছেন: সুম্মা কাফফাইনা আলা আসারিহিম বিরুসুলিনা, তারপর তাদের পদচিহ্ন ধরে আমি আমার রসূলদের পাঠালাম। কার পদচিহ্ন? কুরতুবীর প্রথম ব্যাখ্যায়, এইমাত্র যে বংশধরদের কথা এল, তাদের। তারপর দ্বিতীয় একটি মত আনেন, তাবারী আর মুয়াসসারও সেভাবেই পড়েন: খোদ নূহ ও ইবরাহীম (আঃ)-এর পদচিহ্ন। কুরতুবী সেই রসূলদের কয়েকজনের নামও বলেন: মূসা, ইলিয়াস, দাউদ, সুলাইমান, ইউনুস (আঃ) ও অন্যরা।"
           },
           {
