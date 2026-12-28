@@ -1227,6 +1227,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words, Five Names",
+          "bn": "ছয় শব্দে পাঁচটি নাম"
+        },
+        "p": [
+          {
+            "en": "As-sabirina was-sadiqina wal-qanitina wal-munfiqina wal-mustaghfirina bil-ashar: the patient, the truthful, the obedient, those who spend, and those who ask forgiveness in the hours before dawn. The verse goes on describing people the surah has already introduced. 3:15 promised them gardens and Allah's approval, and 3:16 let us hear their prayer: forgive us our sins. The reflection on 3:14 and 3:15 tells of both. Then 3:18 turns to Allah's testimony to His oneness. Here we stay with the five names.",
+            "bn": "আস সাবিরীনা ওয়াস সাদিকীনা ওয়াল কানিতীনা ওয়াল মুনফিকীনা ওয়াল মুসতাগফিরীনা বিল আসহার: ধৈর্যশীল, সত্যবাদী, অনুগত, যারা ব্যয় করে, আর যারা শেষ রাতে ক্ষমা চায়। সূরা যাদের কথা আগেই তুলেছে, এ আয়াত তাদেরই পরিচয় দিয়ে চলেছে। ৩:১৫ তাদের কথা দিয়েছে জান্নাত আর আল্লাহর সন্তুষ্টির। ৩:১৬ শুনিয়েছে তাদের দোয়া: আমাদের গুনাহ মাফ করে দিন। দুটির কথাই আছে ৩:১৪ ও ৩:১৫ আয়াতের লেখায়। এরপর ৩:১৮ চলে যায় আল্লাহর নিজের সাক্ষ্যে, তিনি এক। এ লেখা থাকছে মাঝের এই পাঁচটি নাম নিয়ে।"
+          },
+          {
+            "en": "At-Tabari ties the names to what came before by their grammar. They stand in the genitive, he says, because they go back to \"those who say\" in 3:16, and that phrase goes back to \"those who fear Allah\" in 3:15. Al-Baghawi allows either a description in the genitive or an accusative of praise. Al-Qurtubi sums up the verse: in it Allah has explained the states of the God-fearing who are promised the gardens. As we read it, then, these are not five groups but the same people seen from five sides.",
+            "bn": "তাবারী ব্যাকরণ ধরে নামগুলোকে আগের কথার সঙ্গে জোড়েন। তিনি বলেন, এগুলো জের অবস্থায় আছে, কারণ এগুলো ফিরে যায় ৩:১৬ আয়াতের 'যারা বলে' কথাটির দিকে, আর সেটি ফিরে যায় ৩:১৫ আয়াতের 'যারা আল্লাহকে ভয় করে' কথাটির দিকে। বাগাভী দুভাবেই পড়ার সুযোগ রাখেন: গুণ হিসেবে জের, অথবা প্রশংসা হিসেবে নসব। কুরতুবী সারকথা বলেন, যে মুত্তাকীদের জান্নাতের কথা দেওয়া হয়েছে, এ আয়াতে আল্লাহ তাদের অবস্থা খুলে বলেছেন। আমরা তাই এভাবে পড়ি: এরা পাঁচটি আলাদা দল নয়, একই মানুষদের পাঁচ দিক থেকে দেখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patient in What, Patient From What",
+          "bn": "কিসে ধৈর্য, কী থেকে ধৈর্য"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the patient by the hard places: those who were patient in poverty, in hardship and in the time of fighting. These are the settings that 2:177 names. Qatada, whom he quotes next, turns the word towards worship: people who were patient in obeying Allah and patient in keeping from what He forbade. At-Tabari does not weigh the two against each other here. He says he has already explained these words earlier in his book.",
+            "bn": "তাবারী ধৈর্যশীলদের চেনান কঠিন জায়গাগুলো দিয়ে: যারা অভাবে, কষ্টে আর যুদ্ধের সময়ে ধৈর্য ধরেছে। ২:১৭৭ আয়াত এই ক্ষেত্রগুলোর নামই নেয়। এরপর তিনি কাতাদার কথা আনেন, যেখানে শব্দটি ঘুরে যায় ইবাদতের দিকে: যারা আল্লাহর আনুগত্যে ধৈর্য ধরেছে, আর তাঁর নিষেধ করা জিনিস থেকে নিজেকে ধরে রেখেছে। এখানে তাবারী দুটি কথার তুলনা করেন না। তিনি জানান, এসব শব্দের ব্যাখ্যা তিনি কিতাবের আগের অংশেই দিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi puts patience away from sins and desires first, and then, as something said, patience upon acts of obedience. Ibn Kathir names both, doing what is commanded and leaving what is forbidden. Al-Baghawi keeps those two and adds poverty, hardship and fighting. As-Sa'di and the Muyassar also count three: patience with obedience, patience away from disobedience, and patience under the painful things Allah decrees. The lists differ in what they include, and none of these books calls another's list wrong.",
+            "bn": "কুরতুবী আগে রাখেন গুনাহ ও কামনা থেকে ধৈর্য, তারপর 'বলা হয়েছে' বলে আনেন ইবাদতে ধৈর্য। ইবন কাসীর দুটিরই নাম নেন: আদেশ পালন করা আর নিষেধ ছেড়ে থাকা। বাগাভী এ দুটি রেখে সঙ্গে যোগ করেন অভাব, কষ্ট ও যুদ্ধ। সা'দী ও মুয়াসসারও তিনটি গোনেন: আনুগত্যে ধৈর্য, নাফরমানি থেকে ধৈর্য, আর আল্লাহর যে ফয়সালা কষ্ট দেয় তাতে ধৈর্য। কার তালিকায় কী আছে, তাতে ফারাক আছে। তবে এসব কিতাবের কোনোটিই অন্যের তালিকাকে ভুল বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Is a Person Truthful?",
+          "bn": "মানুষ কখন সত্যবাদী?"
+        },
+        "p": [
+          {
+            "en": "As-sadiqin, for at-Tabari, are those who were true to Allah in what they said. They made good their declaration of faith in Him, in His Messenger and in what he brought, by doing what Allah commanded and stopping at what He forbade. Ibn Kathir's gloss runs close to this: they were truthful in what they told of their faith, through the hard deeds they took upon themselves. On this reading a sentence has already been spoken, and the deeds are what show it to be true.",
+            "bn": "তাবারীর কাছে সাদিকীন তারা, যারা আল্লাহর সঙ্গে নিজেদের কথায় সত্য ছিল। তাঁর প্রতি, তাঁর রাসূলের প্রতি আর রাসূল যা এনেছেন তার প্রতি ঈমানের যে ঘোষণা তারা দিয়েছিল, আল্লাহর আদেশ মেনে আর নিষেধে থেমে তারা তা সত্য করে দেখিয়েছে। ইবন কাসীরের কথাও এর কাছাকাছি: নিজেদের ঈমানের যে খবর তারা দিয়েছে, কঠিন আমল কাঁধে নিয়ে তাতে তারা সত্যবাদী। এই পাঠে কথাটা আগেই বলা হয়ে গেছে, আর আমল দেখিয়ে দেয় কথাটা সত্য।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, looks inward: people whose mouths told the truth, whose hearts and tongues were upright, and who were truthful in secret and in the open. Al-Baghawi first explains the word as truthful in their faith, then gives Qatada's saying with one difference: their intentions were true. Al-Qurtubi and the Muyassar say in words and deeds. As-Sa'di says in their faith, their words and their states. The same word is explained again, for men and women together, in the reflection on 33:35.",
+            "bn": "তাবারীর আনা বর্ণনায় কাতাদা তাকান ভেতরের দিকে: যাদের মুখ সত্য বলেছে, যাদের অন্তর ও জিহ্বা সোজা থেকেছে, আর যারা গোপনে ও প্রকাশ্যে সত্যবাদী ছিল। বাগাভী প্রথমে শব্দটির অর্থ করেন ঈমানে সত্যবাদী। তারপর কাতাদার কথাটি আনেন একটি পার্থক্যসহ: তাদের নিয়ত ছিল সত্য। কুরতুবী ও মুয়াসসার বলেন, কথায় ও কাজে। সা'দী বলেন, তাদের ঈমানে, কথায় ও অবস্থায়। একই শব্দের ব্যাখ্যা, নারী-পুরুষ দুজনকে নিয়েই, আবার আছে ৩৩:৩৫ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Obedience and the Open Hand",
+          "bn": "আনুগত্য আর খোলা হাত"
+        },
+        "p": [
+          {
+            "en": "Al-qanitin brings the least disagreement. At-Tabari, Qatada and al-Qurtubi all say: those who obey. The Muyassar says complete obedience, and Ibn Kathir explains qunut as obedience and humility. Al-Baghawi adds a second word: the obedient, those who pray. As-Sa'di's comment here passes over this name without explaining it. Other places where the Qur'an uses the word are gathered in the reflection on 33:35.",
+            "bn": "আল কানিতীন নিয়ে মতভেদ সবচেয়ে কম। তাবারী, কাতাদা ও কুরতুবী সবাই বলেন: যারা আনুগত্য করে। মুয়াসসার বলে পূর্ণ আনুগত্য। ইবন কাসীর কুনূতের অর্থ করেন আনুগত্য ও বিনয়। বাগাভী আরেকটি শব্দ যোগ করেন: যারা অনুগত, যারা নামাজ পড়ে। সা'দীর আলোচনায় এ নামটির আলাদা ব্যাখ্যা নেই। কুরআনের আর কোথায় কোথায় শব্দটি এসেছে, তা একসঙ্গে পাওয়া যাবে ৩৩:৩৫ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Al-munfiqin, says at-Tabari, are those who pay the zakah on their wealth, placing it where Allah commanded, and who spend in the ways He has permitted. Ibn Kathir lists family ties, filling needs and comforting people in want. As-Sa'di also speaks of the needy, whether relatives or others. Al-Qurtubi says in the way of Allah, al-Baghawi in obedience to Him, and the Muyassar adds secretly and openly. The verse itself names no amount. Night devotion and spending also stand together in 32:16.",
+            "bn": "তাবারী বলেন, আল মুনফিকীন তারা, যারা নিজেদের সম্পদের যাকাত দেয়, আল্লাহ যেখানে দিতে বলেছেন সেখানেই দেয়, আর তাঁর অনুমোদিত পথে খরচ করে। ইবন কাসীর নাম নেন আত্মীয়তার বন্ধন, অভাব মেটানো আর দুস্থের পাশে দাঁড়ানোর। সা'দীও বলেন অভাবীদের কথা, আত্মীয় হোক বা অন্য কেউ। কুরতুবী বলেন আল্লাহর পথে, বাগাভী বলেন তাঁর আনুগত্যে, আর মুয়াসসার যোগ করে গোপনে ও প্রকাশ্যে। আয়াত নিজে কোনো পরিমাণ বলে না। রাতের ইবাদত আর দান পাশাপাশি এসেছে ৩২:১৬ আয়াতেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Are the Forgiveness Seekers?",
+          "bn": "ক্ষমাপ্রার্থী বলতে কারা?"
+        },
+        "p": [
+          {
+            "en": "On the last quality at-Tabari says openly that the people of interpretation differed over who is meant. Some said: those who pray at the ashar. He gives this from Qatada by two chains. The first says they are the people of prayer, the second that they pray at the ashar. Al-Baghawi names Mujahid, Qatada and al-Kalbi for this reading. Why prayer might be called asking forgiveness is taken up in the reflection on 51:18.",
+            "bn": "শেষ গুণটিতে এসে তাবারী খোলাখুলি জানান, এরা কারা তা নিয়ে তাফসীরকারদের মতভেদ আছে। একদল বলেন: যারা আসহারে, মানে শেষ রাতে, নামাজ পড়ে। তিনি এ মত আনেন কাতাদা থেকে, দুটি সূত্রে। প্রথমটি বলে তারা নামাজের মানুষ, দ্বিতীয়টি বলে তারা শেষ রাতে নামাজ পড়ে। বাগাভী এ পক্ষে মুজাহিদ, কাতাদা ও কালবীর নাম নেন। নামাজকে কেন ক্ষমা চাওয়া বলা হতে পারে, সে কথা আছে ৫১:১৮ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Others said: those who ask forgiveness. At-Tabari gathers reports for them. In one, a man is heard at the sahar in a corner of the mosque: my Lord, You commanded me and I obeyed You, and this is the sahar, so forgive me. It was Ibn Mas'ud (RA). In another, Nafi' says that Ibn 'Umar (RA) used to fill the night with prayer, asking him, have we reached the sahar? If the answer was no, he returned to prayer. If it was yes, he sat asking forgiveness and supplicating until morning.",
+            "bn": "অন্যরা বলেন: যারা ক্ষমা চায়। তাবারী তাদের পক্ষে কয়েকটি বর্ণনা আনেন। একটিতে সাহরের সময় মসজিদের এক কোণে একজনকে বলতে শোনা যায়: হে আমার রব, আপনি আদেশ করেছেন, আমি মেনেছি। এখন সাহর, আমাকে মাফ করে দিন। দেখা গেল, তিনি ইবন মাসউদ (রাঃ)। আরেকটিতে নাফি জানান, ইবন উমর (রাঃ) রাতভর নামাজ পড়তেন আর জিজ্ঞেস করতেন, সাহর কি হলো? উত্তর 'না' হলে আবার নামাজে ফিরতেন। 'হ্যাঁ' হলে বসে সকাল পর্যন্ত ক্ষমা চাইতেন আর দোয়া করতেন।"
+          },
+          {
+            "en": "Al-Qurtubi names Anas (RA) for this second view. At-Tabari also has words of Ja'far ibn Muhammad that join praying in the night with asking forgiveness at its end. Al-Baghawi gives the report of Ibn 'Umar as well. 51:18 speaks of the same act at the same hour, and there Ibn 'Umar's name stands with the other view; its reflection sets that out.",
+            "bn": "এই দ্বিতীয় মতের পক্ষে কুরতুবী নাম নেন আনাস (রাঃ)-এর। তাবারীর কাছে জাফর ইবন মুহাম্মাদের কথাও আছে, যেখানে রাতের নামাজের সঙ্গে জুড়েছে রাতের শেষে ক্ষমা চাওয়া। ইবন উমরের বর্ণনাটি বাগাভীও এনেছেন। একই সময়ে একই আমলের কথা বলে ৫১:১৮ আয়াতও, আর সেখানে ইবন উমরের নাম আসে অন্য মতটির পাশে। সে কথা ওই আয়াতের লেখায় আছে।"
+          },
+          {
+            "en": "The third answer is Zayd ibn Aslam's, when he was asked who these people are: those who are present for the dawn prayer. At-Tabari files it under those who attend that prayer in congregation, and al-Baghawi words it so. Al-Baghawi adds, as something said, that the verse speaks of the sahar because it lies so near to the morning. Al-Qurtubi has the same answer, but under the name of Ibn Zayd.",
+            "bn": "তৃতীয় জবাবটি যায়েদ ইবন আসলামের। এরা কারা, এ প্রশ্নের উত্তরে তিনি বলেন: যারা ফজরের নামাজে হাজির থাকে। তাবারী কথাটি রাখেন জামাতে ফজর আদায়কারীদের শিরোনামে, আর বাগাভীর ভাষ্যেও জামাতের কথা আছে। বাগাভী 'বলা হয়েছে' বলে যোগ করেন, সাহর সকালের এত কাছে বলেই আয়াতে সাহরের কথা এসেছে। কুরতুবীও একই জবাব আনেন, তবে ইবন যায়েদের নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The View at-Tabari Prefers",
+          "bn": "তাবারী যে মতটি এগিয়ে রাখেন"
+        },
+        "p": [
+          {
+            "en": "On 51:18 at-Tabari sets out the readings and moves on. Here he chooses. The fittest of these sayings, he writes, is that they are the ones who ask their Lord to cover over their disgrace. Then he turns to how they ask. The most evident meaning is that they ask Him by supplication. It may also mean that they lay themselves open to His forgiveness by deeds and prayer. Yet the most evident, he repeats, is supplication. He keeps the prayer reading possible while placing the other ahead of it.",
+            "bn": "৫১:১৮ আয়াতে তাবারী মতগুলো তুলে ধরে সামনে এগিয়ে যান। এখানে তিনি বেছে নেন। তিনি লেখেন, এসব কথার মধ্যে সবচেয়ে উপযুক্ত হলো: এরা তারা, যারা রবের কাছে চায় তিনি যেন তাদের লজ্জার বিষয়গুলো ঢেকে দেন। এরপর বলেন, তারা চায় কীভাবে। সবচেয়ে স্পষ্ট অর্থ, দোয়া করে চায়। এমনও হতে পারে যে আমল আর নামাজ দিয়ে তারা তাঁর মাগফিরাতের সামনে নিজেদের মেলে ধরে। তবু তিনি আবার বলেন, সবচেয়ে স্পষ্ট হলো দোয়া। নামাজের অর্থটিকে তিনি সম্ভব বলে রাখেন, তবে অন্যটিকে রাখেন তার আগে।"
+          },
+          {
+            "en": "Al-Qurtubi begins from the other side: there is no contradiction, since they pray and they ask forgiveness. After the reports of Ibn 'Umar and Ibn Mas'ud he concludes that all this points to asking with the tongue while the heart is present, and not to the dawn prayer in congregation. Al-Hasan's words, in al-Baghawi and as-Sa'di, keep both acts in order: they drew the prayer out to the sahar, then asked forgiveness. Ibn Kathir does not open the dispute here. We take no side.",
+            "bn": "কুরতুবী শুরু করেন অন্য দিক থেকে: এখানে কোনো বিরোধ নেই, কারণ তারা নামাজও পড়ে, ক্ষমাও চায়। ইবন উমর ও ইবন মাসউদের বর্ণনার পর তিনি সিদ্ধান্তে আসেন, এসব থেকে বোঝা যায় অন্তর হাজির রেখে মুখে ক্ষমা চাওয়ার কথাই, জামাতে ফজরের কথা নয়। বাগাভী ও সা'দীর আনা হাসানের কথায় দুটি আমল আসে পরপর: তারা নামাজ টেনে নিত সাহর পর্যন্ত, তারপর ক্ষমা চাইত। ইবন কাসীর এখানে এ মতভেদের কথা তোলেন না। আমরা কোনো পক্ষ নিলাম না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Sets the Sahar Apart",
+          "bn": "সাহর কেন আলাদা"
+        },
+        "p": [
+          {
+            "en": "Ashar is the plural of sahar, at-Tabari notes. Al-Qurtubi reports two measures of it: az-Zajjaj counts from when the night turns to go until the second dawn breaks, while Ibn Zayd says the last sixth of the night. Why name this hour? Al-Qurtubi and the Muyassar say that acceptance is hoped for in it and supplication answered, and as-Sa'di that these people watch for the times of answer. For Ibn Kathir the verse shows the merit of asking forgiveness then.",
+            "bn": "তাবারী জানান, আসহার শব্দটি সাহরের বহুবচন। কুরতুবী এর দুটি মাপ আনেন। যাজ্জাজের হিসাবে রাত যখন বিদায় নিতে থাকে তখন থেকে দ্বিতীয় ফজর হওয়া পর্যন্ত। ইবন যায়েদ বলেন, রাতের শেষ ষষ্ঠাংশ। বিশেষ করে এ সময়ের নাম কেন? কুরতুবী ও মুয়াসসার বলেন, এ সময়ে কবুল হওয়ার আশা থাকে, দোয়ার জবাব মেলে। সা'দী বলেন, এই মানুষেরা জবাব পাওয়ার সময়গুলোর খোঁজে থাকে। ইবন কাসীরের কাছে আয়াতটি এ সময়ে ক্ষমা চাওয়ার ফজিলত দেখায়।"
+          },
+          {
+            "en": "Ibn Kathir and al-Baghawi set a hadith beside the verse. Every night, when its last third remains, our Lord descends to the nearest heaven and asks who is calling on Him, who is asking of Him, and who is seeking His forgiveness. Al-Bukhari records it (1145), and the reflection on 51:18 gives the wording. Al-Qurtubi brings it too, as sounder than the measure of a sixth, in a wording where the call begins once the first third of the night has passed.",
+            "bn": "ইবন কাসীর ও বাগাভী আয়াতের পাশে একটি হাদীস রাখেন। প্রতি রাতে, যখন শেষ তৃতীয়াংশ বাকি থাকে, আমাদের রব নিকটতম আসমানে নেমে আসেন আর জিজ্ঞেস করেন, কে তাঁকে ডাকছে, কে তাঁর কাছে চাইছে, কে তাঁর কাছে ক্ষমা চাইছে। হাদীসটি বুখারীতে আছে (১১৪৫), এর পুরো ভাষ্য পাবেন ৫১:১৮ আয়াতের লেখায়। কুরতুবীও হাদীসটি আনেন, ষষ্ঠাংশের মাপের চেয়ে বেশি সহীহ বলে। তাঁর আনা ভাষ্যে এই ডাক শুরু হয় রাতের প্রথম তৃতীয়াংশ পার হলেই।"
+          },
+          {
+            "en": "Ibn Kathir adds a report from 'A'ishah (RA) that he says is in both Sahihs. In al-Bukhari (996) she says: \"In every part of the night the Messenger of Allah ﷺ prayed witr, and his witr came in the end to the sahar\" (our translation). It tells of his practice and does not mention this verse; the link is Ibn Kathir's, through the hour. We draw no ruling from it about when witr or night prayer is prayed. That is a question for a qualified scholar.",
+            "bn": "ইবন কাসীর আয়েশা (রাঃ)-এর একটি বর্ণনাও যোগ করেন, আর বলেন সেটি দুই সহীহ কিতাবেই আছে। বুখারীতে (৯৯৬) তিনি বলেন: \"রাতের সব অংশেই আল্লাহর রাসূল ﷺ বিতর পড়েছেন, আর শেষ পর্যন্ত তাঁর বিতর পৌঁছেছে সাহরে\" (আমাদের অনুবাদ)। এ হলো তাঁর আমলের খবর, আয়াতটির উল্লেখ এতে নেই। সময়ের মিল ধরে সংযোগটি ইবন কাসীরের। বিতর বা রাতের নামাজ কখন পড়তে হবে, সে মাসআলা আমরা এখান থেকে বের করছি না। সেটা যোগ্য আলেমের কাছে জানার বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After All That Good, Asking Pardon",
+          "bn": "এত ভালোর পরেও ক্ষমা চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Why would a list of such people end with a plea for pardon? As-Sa'di explains the order. After showing their praiseworthy qualities, he says, Allah mentioned how little they make of themselves. They see no state or station of their own. They see themselves as sinners who have fallen short, so they ask their Lord's forgiveness. We add one remark of our own: in 3:16 these people were already asking to be forgiven, so the portrait opens and closes on the same request.",
+            "bn": "এমন মানুষদের তালিকা কেন শেষ হয় ক্ষমা চাওয়ায়? এই ক্রমের ব্যাখ্যা দেন সা'দী। তিনি বলেন, তাদের প্রশংসার গুণগুলো জানানোর পর আল্লাহ বলেছেন, নিজেদের তারা কত সামান্য মনে করে। নিজের কোনো উঁচু অবস্থা বা মর্যাদা তাদের চোখে পড়ে না। তারা নিজেদের দেখে গুনাহগার হিসেবে, যাদের আমলে ঘাটতি রয়ে গেছে। তাই রবের কাছে ক্ষমা চায়। আমাদের নিজেদের একটি কথা যোগ করি: ৩:১৬ আয়াতেই তারা ক্ষমা চাইছিল। তাই ছবিটা শুরুও হয় যে চাওয়ায়, শেষও হয় সেই চাওয়ায়।"
+          },
+          {
+            "en": "Which words? Al-Qurtubi's choice is the supplication al-Bukhari records from Shaddad ibn Aws (RA) (6306), which the Prophet ﷺ called the chief way of asking forgiveness. In it the servant names Allah as his Lord and Creator, owns both the favours he was given and the sin he did, and asks to be forgiven. The reflection on 2:40 gives its words. The hadith speaks of saying it by day and by night, so it is not tied to the sahar.",
+            "bn": "কোন কথায় ক্ষমা চাইব? কুরতুবীর পছন্দ সেই দোয়া, যা বুখারী শাদ্দাদ ইবন আওস (রাঃ) থেকে এনেছেন (৬৩০৬), আর নবী ﷺ যাকে বলেছেন ক্ষমা চাওয়ার সেরা পথ। তাতে বান্দা আল্লাহকে নিজের রব ও স্রষ্টা বলে ডাকে। পাওয়া নেয়ামতের কথা মানে, করা গুনাহের কথাও মানে, তারপর মাফ চায়। দোয়াটির কথাগুলো আছে ২:৪০ আয়াতের লেখায়। হাদীসটিতে দিনে পড়ার কথাও আছে, রাতে পড়ার কথাও। তাই এটি শুধু সাহরের জন্য বাঁধা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If That Hour Is Beyond You",
+          "bn": "ওই সময়টা যদি নাগালে না থাকে"
+        },
+        "p": [
+          {
+            "en": "The verse praises those who ask forgiveness at this hour. It says nothing against those who cannot rise for it, because of illness, a night shift or a small child. Nobody should use it to shame them, and you need not shame yourself. The reflection on 25:62 says more to people whose nights are hard. And 3:135 praises those who remember Allah and ask forgiveness when they have done wrong, with no hour named. A quiet astaghfirullah over a feeding baby, at a factory gate or in a hospital bed is still asking.",
+            "bn": "যারা এ সময়ে ক্ষমা চায়, আয়াত তাদের প্রশংসা করে। অসুখ, রাতের ডিউটি বা ছোট বাচ্চার কারণে যারা তখন উঠতে পারে না, তাদের বিরুদ্ধে কিছুই বলে না। এ আয়াত দিয়ে কেউ যেন তাদের লজ্জা না দেয়, আপনারও নিজেকে লজ্জা দেওয়ার দরকার নেই। রাতগুলো যাদের কঠিন, তাদের জন্য আরও কথা আছে ২৫:৬২ আয়াতের লেখায়। আর ৩:১৩৫ তাদের প্রশংসা করে, যারা অন্যায় করে ফেললে আল্লাহকে মনে করে ক্ষমা চায়। সেখানে কোনো সময়ের নাম নেই। বাচ্চাকে খাওয়াতে খাওয়াতে, কারখানার গেটে, হাসপাতালের বিছানায় আস্তে একবার আস্তাগফিরুল্লাহ বলাও ক্ষমা চাওয়াই।"
+          },
+          {
+            "en": "As-Sa'di ends by calling these qualities a scale on which a servant weighs himself. Himself, we would stress, and not his neighbour. So take the five one at a time. Where is patience being asked of me? Which of my words are my deeds still to make true? What am I slow to obey? Who has been helped by what I was given? And when did I last ask forgiveness at the end of a good day, and not only after a bad one?",
+            "bn": "শেষে সা'দী বলেন, এসব গুণ দিয়ে বান্দা নিজেকে মেপে দেখে। আমরা জোর দিয়ে বলি, নিজেকে, পাশের মানুষকে নয়। তাই পাঁচটি গুণ একটি একটি করে ধরুন। কোথায় আমার কাছে ধৈর্য চাওয়া হচ্ছে? আমার কোন কথাটা আমার কাজ এখনো সত্য করে দেখায়নি? কোন আদেশ মানতে আমি দেরি করছি? আমাকে যা দেওয়া হয়েছে, তাতে কার উপকার হলো? আর শুধু খারাপ দিনের পরে নয়, কোনো ভালো দিনের শেষে শেষ কবে ক্ষমা চেয়েছি?"
+          }
+        ]
+      }
+    ]
+  },
   "3:18-19": {
     "sections": [
       {

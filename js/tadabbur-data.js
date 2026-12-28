@@ -71903,6 +71903,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Pray for the guidance of people you will never meet, and seek for yourself what was asked here: to hear Allah's words, understand them and be made cleaner by them.",
     "lessonBn": "যাদের কোনোদিন দেখবেন না, তাদের হেদায়াতের জন্যও দু'আ করুন। আর এখানে যা চাওয়া হয়েছে তা নিজের জন্যও খুঁজুন: আল্লাহর কথা শোনা, বোঝা আর তাতে পরিশুদ্ধ হওয়া।"
+  },
+  "3:17": {
+    "reflectionEn": "Five names, one after another, for the people who were promised something better: patient, truthful, obedient, giving, and asking forgiveness before dawn. I would expect such a list to end with a reward, or at least with rest. It ends with people asking to be forgiven. They have held on, kept their word, obeyed and given, and still they come to Allah with empty hands. I often do the opposite: one good deed and I feel I am owed something. Perhaps I am asleep at that hour, or ill, or on a night shift, or up with a child. The verse does not scold me. It shows me a door, and I can say a quiet word of istighfar wherever I am. After my best day, do I still ask?",
+    "reflectionBn": "যাদের আরও ভালো কিছুর কথা দেওয়া হয়েছে, তাদের পাঁচটি পরিচয় একের পর এক: ধৈর্যশীল, সত্যবাদী, অনুগত, দানকারী, আর শেষ রাতে ক্ষমাপ্রার্থী। ভেবেছিলাম এমন তালিকা শেষ হবে পুরস্কারে, অন্তত বিশ্রামে। শেষ হলো ক্ষমা চাওয়ায়। তারা সয়েছে, কথা রেখেছে, মেনে চলেছে, দিয়েছে। তবু আল্লাহর সামনে আসে খালি হাতে। আমি প্রায়ই উল্টোটা করি। একটা ভালো কাজ করেই মনে হয়, আমার কিছু পাওনা হলো। হয়তো ওই সময়ে আমি ঘুমিয়ে থাকি, কিংবা অসুস্থ, কিংবা রাতের ডিউটিতে, কিংবা বাচ্চা নিয়ে জেগে। আয়াতটি আমাকে বকে না। একটা দরজা দেখিয়ে দেয়। যেখানে আছি সেখান থেকেই আস্তে করে ইস্তিগফার পড়তে পারি। আমার সবচেয়ে ভালো দিনটির শেষেও কি আমি ক্ষমা চাই?",
+    "pointsEn": [
+      "Of the five, which one is Allah asking of me most this week, and what makes it hard?",
+      "What have I said about my faith that my actions have not yet made true?",
+      "Who near me is in need, and what could I give them quietly?",
+      "When did I last ask forgiveness after doing something good, and not only after a mistake?",
+      "If the hour before dawn is out of my reach just now, which moment of my day could hold a few words of istighfar?"
+    ],
+    "pointsBn": [
+      "পাঁচটি গুণের মধ্যে কোনটি এ সপ্তাহে আল্লাহ আমার কাছে সবচেয়ে বেশি চাইছেন? সেটা কঠিন লাগছে কেন?",
+      "নিজের ঈমান নিয়ে মুখে কী বলেছি, যা আমার কাজ এখনো সত্য করে দেখায়নি?",
+      "আমার আশেপাশে কে অভাবে আছে? চুপচাপ তাকে কী দিতে পারি?",
+      "শুধু ভুলের পরে নয়, কোনো ভালো কাজের পরে শেষ কবে ক্ষমা চেয়েছি?",
+      "শেষ রাতের সময়টা এখন যদি আমার নাগালের বাইরে থাকে, তবে দিনের কোন মুহূর্তে একটু ইস্তিগফার রাখতে পারি?"
+    ],
+    "lessonEn": "Be patient, true, obedient and giving, and when you have done your best, still ask Allah to forgive you, before dawn if you can and at any hour if you cannot.",
+    "lessonBn": "ধৈর্য ধরুন, সত্যে থাকুন, মেনে চলুন, দান করুন। সাধ্যমতো সব করার পরেও আল্লাহর কাছে ক্ষমা চান, পারলে শেষ রাতে, না পারলে যেকোনো সময়ে।"
   }
 };
 
