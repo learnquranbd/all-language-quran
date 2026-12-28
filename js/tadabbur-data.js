@@ -68523,6 +68523,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Those whom people make weak, Allah can raise. Hope in Him with patience while you are pressed down, and when relief comes, be someone others can follow in good.",
     "lessonBn": "মানুষ যাকে দুর্বল করে রাখে, আল্লাহ তাকে উঁচু করতে পারেন। চাপের দিনে ধৈর্য ধরে তাঁর উপর আশা রাখুন, আর স্বস্তি এলে এমন মানুষ হোন, যাকে দেখে অন্যরা ভালো কাজে এগোয়।"
+  },
+  "88:16": {
+    "reflectionEn": "The last thing we are shown in this Garden is what lies underfoot. The spring has been named, the couches, the cups, the cushions in their rows. Then two words: and carpets, spread about. They are not rolled up in a store, and nobody is guarding the best one. They lie here and there, ready for whoever would like to sit. I know the other feeling well, standing at the edge of a full room and wondering where I fit. The promise here is a place where that question never comes up. I cannot picture those carpets, and I do not need to. I can ask Allah for a seat on one, and make space today for somebody still standing by the door.",
+    "reflectionBn": "এই জান্নাতে শেষ যে জিনিসটা আমাদের দেখানো হয়, তা থাকে পায়ের নিচে। ঝর্ণার কথা বলা হয়ে গেছে, খাট, পানপাত্র আর সারি বাঁধা বালিশের কথাও। তারপর দুটি শব্দ: আর ছড়িয়ে বিছানো গালিচা। সেগুলো গুদামে গুটিয়ে রাখা নেই, সবচেয়ে ভালোটা কেউ আগলে বসেও নেই। এখানে-ওখানে পাতা আছে, যার বসতে ইচ্ছে করে তার জন্য। উল্টো অনুভূতিটা আমার ভালোই চেনা: ভরা ঘরের এক কোণে দাঁড়িয়ে ভাবা, আমার জায়গা কোথায়। এখানে এমন এক ঠিকানার প্রতিশ্রুতি, যেখানে সে প্রশ্নই ওঠে না। সেই গালিচা দেখতে কেমন, আমি কল্পনা করতে পারি না, দরকারও নেই। আমি আল্লাহর কাছে তার একটিতে বসার জায়গা চাইতে পারি। আর আজ যে মানুষটি এখনো দরজার পাশে দাঁড়িয়ে, তার জন্য একটু সরে বসতে পারি।",
+    "pointsEn": [
+      "When I walk into a gathering, do I notice who has nowhere to sit, or only whether I have a good place?",
+      "Which small comfort under my feet today have I never once thanked Allah for?",
+      "When I kneel on my prayer mat, is my heart present on it, or already on its way somewhere else?",
+      "Whom have I left standing at the edge of my circle of family or friends, and what would it take to make room?",
+      "How often do I actually ask Allah for a place in the Garden, in my own words?"
+    ],
+    "pointsBn": [
+      "কোনো মজলিসে ঢুকে আমি কি খেয়াল করি কে বসার জায়গা পায়নি, নাকি শুধু দেখি নিজের জায়গাটা ভালো হলো কি না?",
+      "আজ আমার পায়ের নিচে থাকা কোন ছোট আরামটুকুর জন্য আমি একবারও আল্লাহর শোকর করিনি?",
+      "জায়নামাজে যখন বসি, আমার মনও কি সেখানে থাকে, নাকি ততক্ষণে অন্য কোথাও রওনা হয়ে গেছে?",
+      "পরিবার বা বন্ধুদের আসরে কাকে আমি এক পাশে দাঁড় করিয়ে রেখেছি? তার জন্য জায়গা করতে আমাকে কী করতে হবে?",
+      "নিজের ভাষায়, মন থেকে, জান্নাতে একটু জায়গা আমি আল্লাহর কাছে কতবার চাই?"
+    ],
+    "lessonEn": "Ask Allah for a place in the Garden where room is already spread for you, and make room today for someone who is still looking for a place to sit.",
+    "lessonBn": "যে জান্নাতে আগে থেকেই জায়গা বিছানো আছে, আল্লাহর কাছে সেখানে একটু ঠাঁই চান। আর আজ যে মানুষটি বসার জায়গা খুঁজছে, তার জন্য জায়গা করে দিন।"
   }
 };
 

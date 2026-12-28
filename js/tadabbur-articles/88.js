@@ -1023,6 +1023,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "88:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Garden's Last Furnishing",
+          "bn": "জান্নাতের শেষ আসবাব"
+        },
+        "p": [
+          {
+            "en": "Wa-zarabiyyu mabthutha: and carpets spread about. Two Arabic words, and with them the surah finishes furnishing its Garden. The list began at 88:12 with a flowing spring; then came raised couches, cups set in place and cushions in rows. The carpets come last. After them the surah turns its listeners towards the camel, the sky, the mountains and the earth, which the reflection on 88:17 to 88:20 takes up. So this is the final thing the passage lets us see of that place before it brings us back to this world.",
+            "bn": "ওয়া যারাবিয়্যু মাবসূসাহ: আর ছড়িয়ে বিছানো গালিচা। আরবিতে মাত্র দুটি শব্দ, আর এ দিয়েই সূরাটি তার জান্নাত সাজানো শেষ করে। তালিকা শুরু হয়েছিল ৮৮:১২ আয়াতের বহমান ঝর্ণা দিয়ে। তারপর এল উঁচু খাট, জায়গামতো রাখা পানপাত্র আর সারি বাঁধা বালিশ। গালিচা এল সবার শেষে। এরপর সূরাটি শ্রোতার চোখ ফেরায় উট, আকাশ, পাহাড় আর জমিনের দিকে, সে আলোচনা আছে ৮৮:১৭ থেকে ৮৮:২০ আয়াতের লেখায়। তাই আমাদের এই দুনিয়ায় ফিরিয়ে আনার আগে আয়াতগুলো ওই জায়গার শেষ যে দৃশ্য দেখায়, তা এটাই।"
+          },
+          {
+            "en": "The verse is joined to what came before by a single wa, and. It has no 'in it' of its own, as 88:12 and 88:13 do. At-Tabari supplies one in his paraphrase: and in it are many tanafis and busut, spread and laid out. The neighbouring verses have their own pages, 88:13 for the couches and 88:15 for the cushions, and 88:15 has already compared rows with scattering. This page stays with two questions which that comparison leaves open: what kind of carpet the first word names, and what the second word says about how it lies.",
+            "bn": "আয়াতটি আগের কথার সঙ্গে জোড়া কেবল একটি 'ওয়া' দিয়ে, মানে 'আর'। ৮৮:১২ ও ৮৮:১৩ আয়াতে যেমন 'সেখানে' কথাটি আছে, এখানে তা আলাদা করে নেই। তাবারী নিজের ব্যাখ্যায় সেটি বসিয়ে দেন: আর সেখানে আছে বহু তানাফিস ও বুসুত, ছড়ানো, বিছানো। পাশের আয়াতগুলোর নিজস্ব লেখা আছে, খাটের জন্য ৮৮:১৩, বালিশের জন্য ৮৮:১৫। সারি বাঁধা আর ছড়িয়ে রাখার তুলনাও ৮৮:১৫ আয়াতের লেখায় হয়ে গেছে। তার পরেও দুটি প্রশ্ন বাকি থাকে, এ লেখা সে দুটি নিয়েই। প্রথম শব্দটি কেমন গালিচার নাম? আর সেটি কীভাবে পাতা, দ্বিতীয় শব্দটি সে বিষয়ে কী বলে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rug With Fine Pile",
+          "bn": "মিহি রোঁয়ার গালিচা"
+        },
+        "p": [
+          {
+            "en": "Zarabi is a plural. At-Tabari gives the singular as zirbiyya and defines it closely: it is the tunfusa that has a fine pile, khaml raqiq. Khaml is the nap that stands up from a woven surface, so the picture is of a rug with some softness and depth, not a bare mat. Al-Qurtubi brings the same definition from Ibn Abbas (RA), with the same singular. Al-Baghawi also has it from Ibn Abbas (RA), though his version says only that these rugs have a pile, and does not include the word fine.",
+            "bn": "যারাবী বহুবচন। তাবারী একবচনটি বলেন যিরবিয়্যাহ, আর সংজ্ঞাও দেন খুঁটিয়ে: এ হলো সেই তুনফুসা, যার মিহি রোঁয়া আছে, খামলুন রাকীক। বোনা কাপড়ের গায়ে যে নরম রোঁয়া উঠে থাকে, তা-ই খামল। তাই ছবিটা খসখসে চাটাইয়ের নয়, নরম আর একটু পুরু গালিচার। কুরতুবী একই সংজ্ঞা আনেন ইবন আব্বাস (রাঃ) থেকে, একবচনটিও একই। বাগাভীও ইবন আব্বাস (রাঃ)-এর কথা আনেন। তবে তাঁর বর্ণনায় শুধু আছে যে এসব গালিচার রোঁয়া থাকে, 'মিহি' শব্দটি সেখানে নেই।"
+          },
+          {
+            "en": "A second line of explanation is broader. Al-Qurtubi opens with Abu 'Ubaydah, who says the zarabi are busut, carpets or spreads, with nothing about a pile. Ibn Kathir reports that same single word from Ibn Abbas (RA), and says that ad-Dahhak and more than one other said so too. That leaves two explanations under the name of Ibn Abbas (RA), one narrow and one wide. None of the commentaries read here treats them as a conflict, and at-Tabari puts both nouns into one sentence: tanafis and busut.",
+            "bn": "আরেকটি ব্যাখ্যা এর চেয়ে চওড়া। কুরতুবী শুরুই করেন আবু উবাইদাহকে দিয়ে। তিনি বলেন, যারাবী মানে বুসুত, অর্থাৎ গালিচা বা বিছানোর জিনিস। রোঁয়ার কোনো কথা তাতে নেই। ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে ঠিক এই একটি শব্দই বর্ণনা করেন, আর বলেন দাহহাক এবং আরও একাধিক জন একই কথা বলেছেন। ফলে ইবন আব্বাস (রাঃ)-এর নামে দুটি ব্যাখ্যা পাওয়া গেল, একটি নির্দিষ্ট, আরেকটি ব্যাপক। এখানে পড়া কোনো তাফসীর এ দুটিকে পরস্পরবিরোধী বলে না। তাবারী তো দুটি শব্দই এক বাক্যে বসান: তানাফিস আর বুসুত।"
+          },
+          {
+            "en": "Three commentators add an adjective each. Al-Baghawi, before he quotes anyone, says the word means wide carpets. As-Sa'di says beautiful carpets, al-busut al-hisan. Al-Muyassar, which paraphrases 88:9 to 88:16 in one passage, says many carpets, laid out. Put together, the rugs have a pile, and they are wide, beautiful and many. Each of those details belongs to the commentator who gave it; the verse itself gives the noun and leaves the rest. None of them describes a colour, a thread or a pattern, and this page will not supply one.",
+            "bn": "তিনজন তাফসীরকার একটি করে বিশেষণ যোগ করেন। বাগাভী কারও উদ্ধৃতি দেওয়ার আগে নিজেই বলেন, এর মানে চওড়া গালিচা। সা'দী বলেন সুন্দর গালিচা, আল-বুসুতুল হিসান। মুয়াসসার ৮৮:৯ থেকে ৮৮:১৬ পর্যন্ত এক অনুচ্ছেদে ব্যাখ্যা করে, আর সেখানে বলে বহু বিছানো গালিচা। সব মিলিয়ে গালিচাগুলোর রোঁয়া আছে, আর সেগুলো চওড়া, দেখতে সুন্দর, সংখ্যায়ও অনেক। তবে যে বিবরণ যাঁর, তা তাঁরই। আয়াত শুধু নামটি বলে, বাকিটা খুলে বলে না। রং, সুতা বা নকশার কথা তাঁদের কেউ বলেননি, এ লেখাও বানিয়ে বলবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen Under 'Umar in Prayer",
+          "bn": "উমর (রাঃ)-এর নামাজের গালিচা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari supports his definition with something seen in this world. Through a chain that reaches 'Abdullah ibn 'Ammar he reports: \"I saw 'Umar ibn al-Khattab, may Allah be pleased with him, praying on an 'abqari, and it is the zarabi\" (our translation). At-Tabari passes no judgement on the chain, and the wording does not show whether the closing explanation is the witness's own or a later narrator's. In his text it serves one purpose: to show what sort of object people meant when they used the word.",
+            "bn": "তাবারী তাঁর সংজ্ঞার পক্ষে আনেন এই দুনিয়ায় দেখা একটি ঘটনা। যে সনদ আবদুল্লাহ ইবন আম্মার পর্যন্ত পৌঁছায়, তা দিয়ে তিনি বর্ণনা করেন: \"আমি উমর ইবনুল খাত্তাব রাদিয়াল্লাহু আনহুকে একটি আবকারীর উপর নামাজ পড়তে দেখেছি, আর সেটাই যারাবী\" (আমাদের অনুবাদ)। সনদটি নিয়ে তাবারী কোনো মন্তব্য করেন না। শেষের ব্যাখ্যাটুকু সাক্ষীর নিজের, নাকি পরের কোনো বর্ণনাকারীর, কথার ধরন থেকে তা বোঝা যায় না। তাঁর লেখায় বর্ণনাটির কাজ একটাই: শব্দটি বলে মানুষ কেমন জিনিস বোঝাত, তা দেখানো।"
+          },
+          {
+            "en": "'Abqari is itself a word of the Garden. It comes in 55:76, and the reflection on that verse follows it through its many glosses, zarabi among them. What this report adds is small. As it tells it, the name the Qur'an gives to carpets in Paradise was also a name for something in this world, a thing a man could stand on to pray. That is a help with the word, and it is all this page takes from the report. It draws no rule about prayer from it, and no detail of the Garden's carpets.",
+            "bn": "আবকারী নিজেও জান্নাতের বর্ণনার একটি শব্দ। এটি এসেছে ৫৫:৭৬ আয়াতে, আর সে আয়াতের লেখায় শব্দটির নানা ব্যাখ্যা আছে, যার একটি যারাবী। এই বর্ণনা যা যোগ করে, তা সামান্য। এর ভাষ্যমতে, কুরআন জান্নাতের গালিচাকে যে নামে ডাকে, এই দুনিয়ারও একটি জিনিসের সেই নাম ছিল, যার উপর দাঁড়িয়ে একজন মানুষ নামাজ পড়তে পারতেন। শব্দটি বুঝতে এটুকু সাহায্য করে, আর এ লেখা বর্ণনাটি থেকে শুধু এটুকুই নেয়। এখান থেকে নামাজের কোনো বিধান বা জান্নাতের গালিচার কোনো বিবরণ বের করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Views on Mabthutha",
+          "bn": "মাবসূসাহ নিয়ে চার মত"
+        },
+        "p": [
+          {
+            "en": "The second word, mabthutha, is where opinions differ, and al-Qurtubi lays them out one after another. Qatadah says it means spread flat, al-mabsuta; at-Tabari carries the same word from him with a chain. 'Ikrimah says some of them are on top of others. Al-Farra' says it means many. Al-Qutabi says they are dispersed among the sitting places, mutafarriqa fi al-majalis. One participle, then, has been taken to describe how the carpets lie, how they are layered, how many there are, and where they are found.",
+            "bn": "মতভেদ দেখা যায় দ্বিতীয় শব্দ মাবসূসাহ নিয়ে। কুরতুবী মতগুলো একে একে সাজিয়ে দেন। কাতাদাহ বলেন, এর মানে বিছিয়ে পাতা, আল-মাবসূতাহ। তাবারীও সনদসহ তাঁর কাছ থেকে একই শব্দ এনেছেন। ইকরিমাহ বলেন, একটির উপর আরেকটি। ফাররা বলেন, এর মানে অনেক। আর কুতাবী বলেন, বসার জায়গাগুলোতে ছড়িয়ে-ছিটিয়ে রাখা, মুতাফাররিকাতুন ফিল মাজালিস। অর্থাৎ একটি শব্দ থেকেই কেউ বুঝেছেন গালিচা কীভাবে পাতা, কেউ বুঝেছেন তার স্তর, কেউ সংখ্যা, আর কেউ তা কোথায় কোথায় আছে।"
+          },
+          {
+            "en": "The pictures differ more than they first seem to. Spread flat gives a floor that is covered. One on another gives depth, rug over rug. Many gives plenty and says nothing of arrangement. Dispersed among the sitting places gives a wide scene, with carpet wherever people might gather. At-Tabari's own wording, many, spread and laid out, takes in the first and the third without discussing the others. Al-Baghawi writes spread flat in his own voice, then records dispersed among the sitting places with qila, it was said, and leaves the two side by side.",
+            "bn": "প্রথমে যতটা মনে হয়, ছবিগুলোর তফাত তার চেয়ে বেশি। বিছিয়ে পাতা বললে চোখে ভাসে ঢাকা মেঝে। একটির উপর আরেকটি বললে আসে পুরু ভাব, গালিচার উপর গালিচা। অনেক বললে প্রাচুর্য বোঝায়, সাজানোর ধরন বোঝায় না। আর বসার জায়গায় ছড়ানো বললে দৃশ্যটা বড় হয়ে যায়, মানুষ যেখানেই বসুক সেখানেই গালিচা। তাবারীর নিজের কথা, বহু, ছড়ানো, বিছানো, প্রথম আর তৃতীয় অর্থকে ধরে, বাকি দুটি নিয়ে তিনি কিছু বলেন না। বাগাভী নিজের ভাষায় লেখেন বিছিয়ে পাতা। তারপর কীলা, মানে 'বলা হয়েছে', বলে বসার জায়গায় ছড়ানো অর্থটিও আনেন, আর দুটিকে পাশাপাশি রেখে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Qurtubi's Case for Scattered",
+          "bn": "ছড়ানো অর্থে কুরতুবীর যুক্তি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does not stop at listing. Qultu, he writes, I say: this is more correct, so they are many and dispersed. His choice falls on al-Qutabi's view, and he joins al-Farra's to it. His evidence is Qur'anic wording from the same root: wa-baththa fiha min kulli dabba, and He scattered in it every kind of creature, as in 2:164. The animals of the earth are not kept in one corner of it. They are many, and they are found all over. That is his preference; the other views remain with those who held them.",
+            "bn": "কুরতুবী শুধু তালিকা দিয়ে থামেন না। তিনি লেখেন কুলতু, আমি বলি: এটাই বেশি সঠিক, তাই সেগুলো অনেক এবং ছড়ানো। তিনি বেছে নেন কুতাবীর মত, আর তার সঙ্গে জুড়ে দেন ফাররার মতটিও। প্রমাণ আনেন একই ধাতুর কুরআনের বাক্য থেকে: ওয়া বাসসা ফীহা মিন কুল্লি দাব্বাহ, আর তিনি তাতে ছড়িয়ে দিয়েছেন সব রকম প্রাণী, যেমন আছে ২:১৬৪ আয়াতে। পৃথিবীর প্রাণীরা এক কোণে জড়ো করা নেই। তারা সংখ্যায় অনেক, আর আছে সব জায়গায়। এটা তাঁর পছন্দের মত। অন্য মতগুলো যাঁদের, তাঁদেরই থাকল।"
+          },
+          {
+            "en": "Two others describe a similar scene without arguing for it. Ibn Kathir says mabthutha means here and there, hahuna wa hahuna, for whoever wishes to sit on them. As-Sa'di says their gatherings are filled with them from every side. One has carpets placed about, each waiting for a guest; the other has sitting places where there is carpet in every direction. Both bring people into the verse. In these two notes the carpets are not a display to be admired from a distance. They are where somebody is going to sit, in company.",
+            "bn": "আরও দুজন কাছাকাছি দৃশ্য আঁকেন, তবে যুক্তিতর্কে যান না। ইবন কাসীর বলেন, মাবসূসাহ মানে হাহুনা ওয়া হাহুনা, এখানে আর ওখানে, যে বসতে চায় তার জন্য। সা'দী বলেন, তাদের মজলিসগুলো চারদিক থেকে গালিচায় ভরা। একজনের কথায় গালিচা নানা জায়গায় পাতা, প্রতিটি যেন মেহমানের অপেক্ষায়। অন্যজনের কথায় বসার জায়গার যেদিকেই তাকানো যায়, সেদিকেই গালিচা। দুজনের ব্যাখ্যাতেই আয়াতের ভেতর মানুষ চলে আসে। দূর থেকে দেখে মুগ্ধ হওয়ার জন্য এ গালিচা নয়। এখানে কেউ এসে বসবে, সঙ্গী-সাথি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Moths Also Carry",
+          "bn": "পতঙ্গের বেলায়ও একই শব্দ"
+        },
+        "p": [
+          {
+            "en": "The root b-th-th comes in nine verses of the Qur'an. Most of them speak of living things spread over the earth, such as the men and women of 4:1 and the creatures of 42:29. In 12:86 it is the grief that Ya'qub (AS) takes to Allah, and in 56:6 it is the dust the mountains become. The participle used here is found in only one other verse, 101:4, where people on that Day are like scattered moths, al-farash al-mabthuth. The feminine form describes these carpets, and the masculine describes those moths.",
+            "bn": "ব-স-স ধাতুটি কুরআনের নয়টি আয়াতে এসেছে। বেশিরভাগ জায়গায় কথা হচ্ছে পৃথিবীতে ছড়িয়ে দেওয়া প্রাণ নিয়ে, যেমন ৪:১ আয়াতে নারী-পুরুষ আর ৪২:২৯ আয়াতে জীবজন্তু। ১২:৮৬ আয়াতে এটি সেই দুঃখ, যা ইয়াকুব (আঃ) আল্লাহর কাছে খুলে বলেন। ৫৬:৬ আয়াতে এটি সেই ধুলা, পাহাড় যা হয়ে যাবে। এখানে শব্দটি যে রূপে আছে, তা আর একটিমাত্র আয়াতে পাওয়া যায়, ১০১:৪। সেখানে ওই দিন মানুষ হবে ছড়িয়ে পড়া পতঙ্গের মতো, আল-ফারাশিল মাবসূস। স্ত্রীলিঙ্গ রূপটি এই গালিচার জন্য, পুংলিঙ্গ রূপটি সেই পতঙ্গের জন্য।"
+          },
+          {
+            "en": "No commentary read for this verse sets the two side by side, so this is only a reader's observation. In 101:4 it is people who are scattered, as unsettled as moths. In 88:16 it is the carpets that are scattered, and the people have somewhere to sit. The same word that pictures alarm in one surah pictures welcome in the other. The image of the moths speaks of mankind as a whole, and neither verse tells us where any living person will end. That knowledge is with Allah, and the hope and the fear are both meant for the one reading.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীর দুটি আয়াতকে পাশাপাশি রাখেনি। তাই এটা কেবল একজন পাঠকের চোখে পড়া কথা। ১০১:৪ আয়াতে ছড়িয়ে আছে মানুষ, পতঙ্গের মতো অস্থির। ৮৮:১৬ আয়াতে ছড়িয়ে আছে গালিচা, আর মানুষ পেয়েছে বসার জায়গা। যে শব্দ এক সূরায় আতঙ্কের ছবি আঁকে, সেই শব্দই অন্য সূরায় আঁকে স্বাগত জানানোর ছবি। পতঙ্গের উপমা গোটা মানবজাতিকে নিয়ে। জীবিত কোনো মানুষের শেষ ঠিকানা কোথায়, দুই আয়াতের কোনোটিই তা বলে না। সে জ্ঞান আল্লাহর কাছে। আশা আর ভয় দুটোই তার জন্য, যে আয়াতটি পড়ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Ibn Kathir Places Beside It",
+          "bn": "ইবন কাসীর পাশে যা রাখেন"
+        },
+        "p": [
+          {
+            "en": "After explaining the carpets, Ibn Kathir's Arabic tafsir closes the passage with a narration about preparing for Paradise. He takes it from Abu Bakr ibn Abi Dawud, from Usamah ibn Zayd (RA), and notes that Ibn Majah relates it too; it is number 4332 in his Sunan. Ibn Majah gives no grading there, and Ibn Kathir gives none here. It concerns Paradise in general and mentions neither carpets nor this verse. It is named for the reader who wishes to look it up, and nothing on this page is built on it.",
+            "bn": "গালিচার ব্যাখ্যার পর ইবন কাসীর তাঁর আরবি তাফসীরে এই অংশ শেষ করেন জান্নাতের জন্য প্রস্তুতি নিয়ে একটি বর্ণনা দিয়ে। তিনি এটি নেন আবু বকর ইবন আবী দাউদ থেকে, উসামাহ ইবন যায়েদ (রাঃ)-এর সূত্রে। সঙ্গে জানান, ইবন মাজাহও এটি বর্ণনা করেছেন। তাঁর সুনানে এর নম্বর ৪৩৩২। সেখানে ইবন মাজাহ কোনো মান বলেননি, এখানে ইবন কাসীরও বলেননি। বর্ণনাটি সাধারণভাবে জান্নাত নিয়ে, তাতে গালিচা বা এই আয়াতের উল্লেখ নেই। যে পাঠক খুঁজে দেখতে চান, তাঁর জন্যই নামটুকু বলা। এ লেখার কোনো কথা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "None of the commentaries read here gives an occasion of revelation for the verse. What they do give is its place in the passage. Al-Muyassar's paraphrase runs without a break from the faces of the believers, content because of their striving in this world through acts of obedience, down to the many carpets at the end. So the people who will sit here are the people of 88:9, and the reflection on that verse follows the striving itself. The carpets stand at the far end of the same sentence.",
+            "bn": "এখানে পড়া কোনো তাফসীর আয়াতটি নাজিলের আলাদা কোনো প্রেক্ষাপট বলে না। তবে পুরো অংশের ভেতর এর জায়গাটা কোথায়, তা তাঁরা দেখান। মুয়াসসারের ব্যাখ্যা একটানা চলে। শুরু মুমিনদের মুখ দিয়ে, দুনিয়ায় আনুগত্যের কাজে চেষ্টা করেছিল বলে যারা আখিরাতে সন্তুষ্ট। শেষ বহু বিছানো গালিচায়। অর্থাৎ এখানে যারা বসবে, তারা ৮৮:৯ আয়াতেরই মানুষ। চেষ্টার কথাটা সে আয়াতের লেখায় আছে। একই বাক্যের এক মাথায় সেই চেষ্টা, আরেক মাথায় এই গালিচা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Making Room for Someone Else",
+          "bn": "অন্যের জন্য জায়গা করা"
+        },
+        "p": [
+          {
+            "en": "Most of us know what it is to look for a place to sit. A late arrival at a gathering scans the room, sees every good spot taken and stays near the door. In Ibn Kathir's short note the carpets are here and there for whoever wishes to sit, and in as-Sa'di's they fill the gatherings on every side. Nobody in that scene needs to hunt for a space. It would be claiming too much to say the verse was sent to teach seating. Still, a person who hopes for such a welcome can offer a little of it now.",
+            "bn": "বসার জায়গা খোঁজার অভিজ্ঞতা আমাদের প্রায় সবারই আছে। মজলিসে দেরিতে এসে একজন চারদিকে তাকায়, দেখে ভালো জায়গাগুলো সব ভরা, তারপর দরজার কাছেই থেকে যায়। ইবন কাসীরের ছোট্ট কথায় গালিচা আছে এখানে-ওখানে, যে বসতে চায় তার জন্য। সা'দীর কথায় মজলিস চারদিক থেকে গালিচায় ভরা। সে দৃশ্যে কাউকে জায়গা খুঁজে বেড়াতে হয় না। আয়াতটি বসার আদব শেখাতে নেমেছে, এমন বললে বাড়িয়ে বলা হবে। তবু যে মানুষ এমন অভ্যর্থনার আশা রাখে, সে এখনই তার একটুখানি অন্যকে দিতে পারে।"
+          },
+          {
+            "en": "That may mean unrolling one more mat before the guests arrive, moving along to let someone in, or seeing that the quiet person at the edge has somewhere to sit. It may also mean using the prayer mat at home with more thought. At-Tabari's definition of the word, a rug with a fine pile, is not far from what many of us have at home. The next time a forehead rests on a soft pile, these two words can come to mind, and with them a simple request to Allah for a place in that Garden.",
+            "bn": "সেটা হতে পারে মেহমান আসার আগে আরেকটা মাদুর পেতে রাখা, একটু সরে কাউকে বসতে দেওয়া, কিংবা এক পাশে চুপ করে থাকা মানুষটির বসার জায়গা হলো কি না দেখা। হতে পারে ঘরের জায়নামাজটি আরেকটু মন দিয়ে ব্যবহার করা। তাবারী শব্দটির যে সংজ্ঞা দেন, মিহি রোঁয়ার গালিচা, তা আমাদের অনেকের ঘরের জিনিস থেকে খুব দূরের নয়। এরপর যখন নরম রোঁয়ার উপর কপাল রাখবেন, শব্দ দুটি মনে পড়তে পারে। সেই সঙ্গে আল্লাহর কাছে একটা সহজ চাওয়া: ওই জান্নাতে একটু জায়গা।"
+          }
+        ]
+      }
+    ]
+  },
   "88:17-20": {
     "sections": [
       {
