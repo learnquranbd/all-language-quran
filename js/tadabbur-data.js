@@ -77541,6 +77541,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Misfortune is not in a bird, a date or a hand but in the wrong we keep doing; leave one such deed today, and leave the sorting of people to Allah.",
     "lessonBn": "দুর্ভাগ্য পাখিতে, তারিখে বা কোনো হাতে নেই, আছে সেই গুনাহে যা আমরা বারবার করি। আজই তার একটা ছাড়ুন, আর কে কোন দলে সে ফয়সালা আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "74:51": {
+    "reflectionEn": "The picture of the bolting herd is finished in three Arabic words: fleeing from a qaswarah. The word is rare, and the first generations explained it in more than one way. Some said a lion. Some said archers, or hunters. Some said it was no more than the sound of people's voices. Most of these give the herd a real danger to run from. The people in this picture ran from something else: words recited to them, sent as a reminder. Allah describes their flight so that hearers will take notice, and it is not given to us for mocking anyone. Let it ask about me. What do I run from quickly, and have I ever stopped long enough to see what it really was?",
+    "reflectionBn": "ছুটে পালানো পালের ছবিটা শেষ হয় আরবি তিনটি শব্দে: তারা পালাচ্ছে কাসওয়ারা থেকে। শব্দটা বিরল, আর প্রথম যুগের মানুষেরা এর অর্থ বলেছেন একাধিকভাবে। কেউ বলেছেন সিংহ। কেউ বলেছেন তীরন্দাজ বা শিকারি। কেউ বলেছেন, মানুষের গলার আওয়াজ, এর বেশি কিছু নয়। এসব অর্থের বেশির ভাগেই পালটার সামনে সত্যিকারের বিপদ ছিল। কিন্তু ছবিটা যাদের, তারা পালিয়েছিল অন্য কিছু থেকে: তাদের সামনে তিলাওয়াত করা কিছু কথা, যা এসেছিল উপদেশ হয়ে। আল্লাহ তাদের পালানোর কথা শোনান, যাতে শ্রোতারা সজাগ হয়। কাউকে নিয়ে হাসার জন্য এ ছবি আমাদের দেওয়া হয়নি। প্রশ্নটা বরং আমাকেই করুক। কী দেখলে আমি তাড়াতাড়ি সরে পড়ি? জিনিসটা আসলে কী, তা দেখার মতো সময় কি কখনো থেমেছি?",
+    "pointsEn": [
+      "What did I hurry away from this week without finding out what it was really asking of me?",
+      "When good advice reaches me, do I shy from the words themselves, or only from the voice that carries them?",
+      "If someone watched me at the moment a reminder comes, would they see a person listening, or one already leaving?",
+      "The first generations gave different answers about one word, and those answers were kept side by side. How do I treat someone whose understanding differs from mine?",
+      "When I read about people who turned away, whose face do I look for first: someone else's, or my own?"
+    ],
+    "pointsBn": [
+      "এই সপ্তাহে কোন কথাটা শুনে আমি তাড়াতাড়ি সরে পড়েছি, অথচ সেটা আমার কাছে আসলে কী চাইছিল তা জেনেও দেখিনি?",
+      "ভালো কোনো পরামর্শ এলে আমি কি কথাটাকেই এড়াই, নাকি শুধু যে বলছে তার গলাটাকে?",
+      "উপদেশ আসার মুহূর্তে কেউ যদি আমাকে লক্ষ করত, সে কী দেখত: একজন মন দিয়ে শুনছে, নাকি একজন উঠে চলে যাচ্ছে?",
+      "একটা শব্দ নিয়ে প্রথম যুগের মানুষেরা নানা উত্তর দিয়েছেন, আর উত্তরগুলো পাশাপাশিই রাখা হয়েছে। যার বোঝা আমার সঙ্গে মেলে না, তার সঙ্গে আমি কেমন ব্যবহার করি?",
+      "যারা মুখ ফিরিয়েছিল তাদের কথা পড়ার সময় আমি আগে কার চেহারা খুঁজি: অন্য কারও, নাকি নিজের?"
+    ],
+    "lessonEn": "Before you run from a reminder, stop and see what it is. A call to good may startle you at first, yet it comes to guard you, not to hunt you.",
+    "lessonBn": "উপদেশ থেকে পালানোর আগে একবার থেমে দেখুন, জিনিসটা কী। ভালোর ডাক প্রথমে চমকে দিতে পারে, কিন্তু সে আসে আপনাকে বাঁচাতে, শিকার করতে নয়।"
   }
 };
 

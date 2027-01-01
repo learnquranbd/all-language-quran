@@ -3971,6 +3971,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Herd Ran From",
+          "bn": "পালটা কার ভয়ে ছুটল"
+        },
+        "p": [
+          {
+            "en": "Farrat min qaswarah: fleeing from a lion, or from whatever else a qaswarah may be. The verse is three words in Arabic, and it completes the sentence begun in 74:50, where those who turn from the reminder are like alarmed donkeys. The reflection on 74:50 has told of the herd, of the question in 74:49 that the picture answers, and of the two readings of the word for bolting. What it left for this verse is the last word. What is a qaswarah, and who said so?",
+            "bn": "ফাররাত মিন কাসওয়ারা: তারা পালিয়েছে সিংহ থেকে, কিংবা কাসওয়ারা বলতে আর যা বোঝায় তা থেকে। আরবিতে আয়াতটি তিনটি শব্দের। ৭৪:৫০ আয়াতে যে বাক্যের শুরু, এখানে তার শেষ। সেখানে বলা হয়েছে, উপদেশ থেকে যারা মুখ ফেরায় তারা যেন ভয়ে সন্ত্রস্ত গাধা। পালটার কথা, ৭৪:৪৯ আয়াতের যে প্রশ্নের জবাবে এই ছবি, আর ছুটে পালানোর শব্দটির দুই কিরাআত, এসব ৭৪:৫০ আয়াতের আলোচনায় বলা হয়েছে। এ আয়াতের জন্য বাকি ছিল শেষ শব্দটা। কাসওয়ারা কী, আর কে কী বলেছেন?"
+          },
+          {
+            "en": "The verb is plain. Al-Qurtubi explains farrat with two others, nafarat and harabat: they shied, and they ran away. The noun is not plain. It is found nowhere else in the Qur'an, so no second verse helps to fix its sense, and the commentators turn to the Companions, to the generations after them and to the poets. At-Tabari opens by saying that the people of interpretation differed over the meaning of al-qaswarah. He then sets out one answer after another with their chains, and in the text read here he names no preference.",
+            "bn": "ক্রিয়াটা সহজ। কুরতুবী ফাররাত শব্দের অর্থ বোঝান আরও দুটি শব্দ দিয়ে, নাফারাত ও হারাবাত: চমকে উঠল, ছুটে পালাল। কিন্তু বিশেষ্যটা সহজ নয়। কুরআনে আর কোথাও শব্দটা আসেনি, তাই অন্য কোনো আয়াত দেখে এর অর্থ মিলিয়ে নেওয়ার উপায় নেই। তাফসীরকারেরা তাই ফিরে যান সাহাবীদের কাছে, তাঁদের পরের প্রজন্মের কাছে, আর কবিদের কাছে। তাবারী শুরুতেই বলেন, কাসওয়ারার অর্থ নিয়ে ব্যাখ্যাকারেরা একমত হননি। এরপর সনদসহ একটার পর একটা মত তুলে ধরেন। এখানে পড়া পাঠে তিনি নিজের কোনো পছন্দ জানাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bows, Arrows and the Chase",
+          "bn": "ধনুক, তীর আর শিকারির দল"
+        },
+        "p": [
+          {
+            "en": "The answer at-Tabari puts first is archers, ar-rumah. He relays it from Ibn 'Abbas (RA), from Abu Musa (RA), and from Mujahid, 'Ikrima and Qatada. Al-Qurtubi makes it his opening explanation, archers who shoot at them, and al-Baghawi credits it to Mujahid, Qatada and ad-Dahhak. Ibn Kathir calls it the view of the majority, al-jumhur. In this picture the danger is human, and it works from a distance. The herd breaks before anyone has reached it.",
+            "bn": "তাবারী সবার আগে যে মত রাখেন তা হলো তীরন্দাজ, আর-রুমাত। তিনি এটি বর্ণনা করেন ইবন আব্বাস (রাঃ) ও আবু মূসা (রাঃ) থেকে, আর মুজাহিদ, ইকরিমা ও কাতাদা থেকে। কুরতুবীও ব্যাখ্যা শুরু করেন এই অর্থ দিয়েই: এমন তীরন্দাজ, যারা ওদের দিকে তীর ছোড়ে। বাগাভী মতটি বলেন মুজাহিদ, কাতাদা ও দাহহাকের নামে। ইবন কাসীরের কথায় এটাই জুমহুর, অর্থাৎ অধিকাংশের মত। এ ছবিতে বিপদটা মানুষ, আর সে আঘাত করে দূর থেকে। কেউ পৌঁছানোর আগেই পাল ভেঙে ছুট দেয়।"
+          },
+          {
+            "en": "Close beside it stands hunters, al-qunnas. That is the word of Sa'id ibn Jubayr in at-Tabari, where Ibn 'Abbas (RA) is also reported, by another chain, as saying men of the hunt. At-Tabari lists this as a separate answer, yet some of his reports join the two. Mujahid speaks of a band of hunters from among the archers, and Qatada says they are the archers, the hunters. In one more report Qatada names not the men but what they shoot: arrows, an-nabl.",
+            "bn": "এর একেবারে পাশেই আছে আরেক মত: শিকারি, আল-কুন্নাস। তাবারীতে এ কথা সাঈদ ইবন জুবাইরের। সেখানেই আরেক সনদে ইবন আব্বাস (রাঃ) থেকেও এসেছে, শিকারে বের হওয়া লোকেরা। তাবারী একে আলাদা মত হিসেবে রাখেন, তবে তাঁর কিছু বর্ণনায় দুটি মিলে যায়। মুজাহিদ বলেন তীরন্দাজদের মধ্যকার এক দল শিকারির কথা। কাতাদা বলেন, তারা তীরন্দাজ, শিকারি। আরও একটি বর্ণনায় কাতাদা মানুষের কথা না বলে বলেন তাদের ছোড়া জিনিসের কথা: তীর, আন-নাবল।"
+          },
+          {
+            "en": "The form of the word was discussed as well. Al-Baghawi says that qaswarah in the sense of archers has no singular from its own wording, so the word names the group. Al-Qurtubi reports from some scholars of the language that al-qaswarah is the one who shoots, and that its plural is al-qasawirah. On the first account the herd faces a company of bowmen. On the second, one man is enough to scatter it. Neither commentator stops to rule between the two, and the scene holds either way.",
+            "bn": "শব্দটির গঠন নিয়েও কথা হয়েছে। বাগাভী বলেন, তীরন্দাজ অর্থে কাসওয়ারা শব্দের নিজের ভেতর থেকে কোনো একবচন নেই। অর্থাৎ শব্দটা গোটা দলেরই নাম। কুরতুবী কয়েকজন ভাষাবিদের কথা জানান: কাসওয়ারা মানে যে তীর ছোড়ে, আর তার বহুবচন কাসাওয়িরা। প্রথম কথা ধরলে পালের সামনে আছে এক দল ধনুকধারী। দ্বিতীয় কথা ধরলে একজন মানুষই গোটা পালকে ছত্রভঙ্গ করতে যথেষ্ট। দুজনের কেউ এখানে থেমে মীমাংসা করেননি, আর দৃশ্যটা দুভাবেই টিকে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Lion and Its Name",
+          "bn": "সিংহ, আর তার এই নাম"
+        },
+        "p": [
+          {
+            "en": "The other well-known answer is the lion. At-Tabari relays it from Abu Hurayra (RA), from Zayd ibn Aslam, from Ibn Zayd, and by two chains from Ibn 'Abbas (RA) as well. Al-Baghawi adds 'Ata' and al-Kalbi. Al-Muyassar, explaining 74:49 to 74:51 together, gives this sense alone: wild donkeys, violently shy, that fled from a ferocious lion. Al-Baghawi draws the reason from the animals themselves. When wild donkeys catch sight of the lion, he says, they run away.",
+            "bn": "আরেকটি সুপরিচিত মত হলো সিংহ। তাবারী এটি বর্ণনা করেন আবু হুরায়রা (রাঃ), যায়দ ইবন আসলাম ও ইবন যায়দ থেকে, আর দুটি সনদে ইবন আব্বাস (রাঃ) থেকেও। বাগাভী এর সঙ্গে আতা ও কালবীর নাম যোগ করেন। মুয়াসসার ৭৪:৪৯ থেকে ৭৪:৫১ আয়াত একসঙ্গে ব্যাখ্যা করে, আর সেখানে শুধু এই অর্থটাই আছে: ভীষণ ভীরু বুনো গাধা, যারা হিংস্র এক সিংহ থেকে পালিয়েছে। বাগাভী কারণটা বলেন প্রাণীগুলোর স্বভাব থেকেই। বুনো গাধা সিংহ দেখলেই পালায়।"
+          },
+          {
+            "en": "Al-Qurtubi quotes Ibn 'Arafa for why a lion might carry this name. He takes it from qasr in the sense of qahr, overpowering: the lion overpowers the other beasts of prey, and wild donkeys run from beasts of prey. The derivation shows how the word could suit a lion. Al-Qurtubi, who gave the archers first, does not offer it as an argument against them.",
+            "bn": "সিংহের এমন নাম কেন হতে পারে, সে কথা কুরতুবী শোনান ইবন আরাফার মুখে। তাঁর মতে নামটা এসেছে কাসর থেকে, যার অর্থ কাহর, মানে পরাভূত করা। সিংহ অন্য হিংস্র জন্তুকেও পরাভূত করে, আর বুনো গাধা পালায় হিংস্র জন্তু দেখে। সিংহের সঙ্গে শব্দটা কীভাবে মানায়, এই ব্যুৎপত্তি তা দেখায়। তবে কুরতুবী আগে তীরন্দাজের কথাই বলেছেন, আর একে সেই মতের বিরুদ্ধে দলিল হিসেবে তোলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strong Men, or Only Their Voices",
+          "bn": "শক্তিমান মানুষ, নাকি শুধু আওয়াজ"
+        },
+        "p": [
+          {
+            "en": "A third group of answers keeps people in the scene but takes away the bow. Asked about the word, Ibn 'Abbas (RA) replies in at-Tabari that he does not know it to mean the lion in the language of any of the Arabs; it is bands of men. In another report there he says it is a gathering of men, and he points to a line of pre-Islamic verse in which the word occurs. Al-Qurtubi carries the line too, in somewhat different wording.",
+            "bn": "তৃতীয় ধরনের মতগুলোতে দৃশ্যে মানুষ থাকে, কিন্তু ধনুক আর থাকে না। তাবারীর বর্ণনায় শব্দটির কথা জিজ্ঞেস করা হলে ইবন আব্বাস (রাঃ) জবাব দেন, আরবদের কারও ভাষায় এর অর্থ সিংহ বলে তিনি জানেন না, এর অর্থ মানুষের দল। সেখানেই আরেক বর্ণনায় তিনি বলেন, এর অর্থ মানুষের জমায়েত, আর প্রমাণ হিসেবে জাহেলি যুগের একটি কবিতার চরণ শোনান যেখানে শব্দটি আছে। চরণটি কুরতুবীতেও আছে, ভাষা কিছুটা আলাদা।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi relay from Zayd ibn Aslam, whom at-Tabari lists for the lion, that the word means strong men. With it comes a remark on usage. Anything strong, in al-Qurtubi's wording, is called qaswarah or qaswar among the Arabs; in al-Baghawi's wording, anything huge and strong. Al-Qurtubi adds a line by Labid ibn Rabi'a in which men called qasawir come when a shout goes up in the assembly.",
+            "bn": "যায়দ ইবন আসলামকে তাবারী রেখেছেন সিংহের মতে। কুরতুবী ও বাগাভী কিন্তু তাঁর থেকেই জানান, শব্দটির অর্থ শক্তিমান মানুষ। এর সঙ্গে আরবদের ব্যবহারের কথাও আসে। কুরতুবীর ভাষায়, শক্তিশালী যেকোনো কিছুকেই আরবরা কাসওয়ারা বা কাসওয়ার বলে। বাগাভীর ভাষায়, বিশাল ও শক্তিশালী যেকোনো কিছুকে। কুরতুবী লাবীদ ইবন রাবীআর একটি চরণও আনেন, যেখানে মজলিসে হাঁক উঠলে কাসাওয়ির নামে ডাকা মানুষেরা এসে হাজির হয়।"
+          },
+          {
+            "en": "Then the figures fade and only a sound is left. In at-Tabari, through 'Ata', Ibn 'Abbas (RA) explains the word as rikz an-nas, the voices of people. Sufyan, who passes the report on, recites 19:98, where Allah asks about generations destroyed before: do you hear from them a rikz, a sound? Al-Baghawi has a similar answer from Abu al-Mutawakkil, the clamour of people and their voices. On this reading nothing has come into view. The herd has heard something, and it is already running.",
+            "bn": "এরপর মানুষগুলোও মিলিয়ে যায়, থাকে শুধু আওয়াজ। তাবারীতে আতার সূত্রে ইবন আব্বাস (রাঃ) শব্দটির অর্থ বলেন রিকযুন নাস, মানুষের গলার আওয়াজ। বর্ণনাটি যিনি পৌঁছে দিয়েছেন সেই সুফিয়ান তখন ১৯:৯৮ আয়াত পড়েন। সেখানে আল্লাহ আগের ধ্বংস হওয়া প্রজন্মগুলো নিয়ে জিজ্ঞেস করেন: তুমি কি তাদের কোনো রিকয, কোনো আওয়াজ শুনতে পাও? বাগাভীতে আবুল মুতাওয়াক্কিলের কথাও কাছাকাছি: লোকজনের শোরগোল আর তাদের গলার আওয়াজ। এই অর্থে চোখের সামনে কিছুই আসেনি। পাল শুধু কিছু একটা শুনেছে, আর তাতেই ছুট দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Snares, and the Fall of Night",
+          "bn": "ফাঁদের দড়ি, রাতের আঁধার"
+        },
+        "p": [
+          {
+            "en": "Two further answers are carried by al-Qurtubi and al-Baghawi. One, from Ibn 'Abbas (RA) and in al-Baghawi through 'Ikrima, is the ropes of the hunters: not the hunter or his bow, but what he has set to catch them. The other is the night. Al-Baghawi has it from 'Ikrima: the darkness of night, since the blackness of its first part is called qaswarah. Al-Qurtubi has it from Ibn al-A'rabi and 'Ikrima, and adds an unnamed remark that the last of the night's blackness is not called by this name.",
+            "bn": "কুরতুবী ও বাগাভী আরও দুটি মত শোনান। একটি ইবন আব্বাস (রাঃ) থেকে, বাগাভীতে ইকরিমার সূত্রে: শিকারিদের দড়ি। অর্থাৎ শিকারি বা তার ধনুক নয়, ধরার জন্য সে যা পেতে রেখেছে তা-ই। অন্যটি রাত। বাগাভী এটি বলেন ইকরিমার নামে: রাতের অন্ধকার, কারণ রাতের প্রথম ভাগের কালোকে কাসওয়ারা বলা হয়। কুরতুবী এটি বলেন ইবনুল আ'রাবী ও ইকরিমার নামে। সঙ্গে নাম না বলে আরেকটি কথা যোগ করেন: রাতের শেষ ভাগের কালোকে এ নামে ডাকা হয় না।"
+          },
+          {
+            "en": "At-Tabari's text mentions neither of these. It records 'Ikrima for the archers, in two reports, so the same man appears under more than one answer, as Zayd ibn Aslam does and as Ibn 'Abbas (RA) does most of all. The commentators make no attempt to force the reports into one. They write down what reached them and say whose it is. Where the sources leave a matter open, a reader can leave it open too, without making anyone say more than he said.",
+            "bn": "তাবারীর পাঠে এ দুটির কোনোটিই নেই। সেখানে ইকরিমার নামে দুটি বর্ণনায় আছে তীরন্দাজের কথা। তাই একই মানুষকে একাধিক মতের নিচে পাওয়া যায়। যায়দ ইবন আসলামের বেলায়ও তা-ই, আর সবচেয়ে বেশি ইবন আব্বাস (রাঃ)-এর বেলায়। তাফসীরকারেরা জোর করে সব বর্ণনাকে এক করতে যাননি। যা তাঁদের কাছে পৌঁছেছে তা লিখেছেন, আর কথাটা কার তা বলে দিয়েছেন। উৎস যেখানে বিষয়টা খোলা রেখেছে, পাঠকও সেখানে খোলা রাখতে পারেন। কেউ যা বলেননি, তা তাঁর মুখে বসানোর দরকার পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Four Languages",
+          "bn": "চার ভাষার কাছে জিজ্ঞাসা"
+        },
+        "p": [
+          {
+            "en": "Some reports ask where the word comes from. In at-Tabari, through Yusuf ibn Mihran, Ibn 'Abbas (RA) is asked about the verse and answers with a short list: in Arabic it is al-asad, in Persian shar, in Nabataean arya, and in Abyssinian qaswarah. Ibn Kathir cites the same report with small differences in the foreign names, shir for the Persian and awya for the Nabataean. On this report a qaswarah is a lion, and the name is the Abyssinian one.",
+            "bn": "শব্দটা এসেছে কোথা থেকে, কিছু বর্ণনায় সে প্রশ্নও আছে। তাবারীতে ইউসুফ ইবন মিহরানের সূত্রে ইবন আব্বাস (রাঃ)-কে আয়াতটির কথা জিজ্ঞেস করা হলে তিনি ছোট একটা তালিকা দেন: আরবিতে আল-আসাদ, ফারসিতে শার, নাবাতি ভাষায় আরিয়া, আর হাবশি ভাষায় কাসওয়ারা। ইবন কাসীর একই বর্ণনা আনেন, শুধু ভিনদেশি নামে সামান্য তফাত: ফারসিতে শীর, নাবাতিতে আওয়া। এ বর্ণনায় কাসওয়ারা মানে সিংহ, আর নামটা হাবশিদের।"
+          },
+          {
+            "en": "Al-Qurtubi relays a list from Ibn 'Abbas (RA) too, without a chain, and it runs differently. In the tongue of the Arabs qaswarah is the lion, and in the tongue of Abyssinia it is the archers. 'Ikrima, for his part, did not accept the Abyssinian lion. At-Tabari reports that he explained the word as archers, and a man told him that it is the lion in the language of Abyssinia. 'Ikrima answered that the lion's name in the language of Abyssinia is 'anbasah.",
+            "bn": "কুরতুবীও ইবন আব্বাস (রাঃ) থেকে একটা তালিকা আনেন, সনদ ছাড়া, কিন্তু সেটা অন্য রকম। আরবদের ভাষায় কাসওয়ারা হলো সিংহ, আর হাবশার ভাষায় তীরন্দাজ। ওদিকে ইকরিমা হাবশি সিংহের কথাটা মেনে নেননি। তাবারী জানান, তিনি শব্দটির অর্থ বলেছিলেন তীরন্দাজ। তখন এক লোক তাঁকে বলল, হাবশার ভাষায় এ তো সিংহ। ইকরিমা জবাব দিলেন, হাবশার ভাষায় সিংহের নাম আনবাসা।"
+          },
+          {
+            "en": "So the reports part on the very point they were asked about. One makes the word Abyssinian for lion, one makes it Arabic for lion, and in a third Ibn 'Abbas (RA) knows of no Arabs who use it so. We repeat them as the commentaries give them and pass no judgement of our own on any of these languages. What they do show is care. The early generations did not hurry past a hard word in a short verse. They asked, compared tongues, quoted poetry, and could say: I do not know it in that sense.",
+            "bn": "অর্থাৎ যে প্রশ্ন নিয়ে জিজ্ঞাসা, ঠিক সেখানেই বর্ণনাগুলো আলাদা হয়ে যায়। একটিতে শব্দটা হাবশি, অর্থ সিংহ। আরেকটিতে আরবি, অর্থ সিংহ। তৃতীয়টিতে ইবন আব্বাস (রাঃ) এমন কোনো আরবের কথা জানেন না যারা এ অর্থে শব্দটা বলে। তাফসীরে যেমন আছে আমরা তেমনই তুলে ধরলাম, এসব ভাষা নিয়ে নিজেরা কোনো রায় দিলাম না। তবে একটা জিনিস এখানে চোখে পড়ে, সেটা যত্ন। ছোট এক আয়াতের কঠিন একটা শব্দ প্রথম যুগের মানুষেরা তাড়াহুড়ো করে পেরিয়ে যাননি। জিজ্ঞেস করেছেন, ভাষার সঙ্গে ভাষা মিলিয়েছেন, কবিতা এনেছেন। আবার বলতেও পেরেছেন, এ অর্থে আমি শব্দটা জানি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whoever Means to Catch Them",
+          "bn": "যে-ই ওদের ধরতে চায়"
+        },
+        "p": [
+          {
+            "en": "How do the later commentators carry so many answers? Ibn Kathir keeps two in his own explanation: the donkeys flee from one who means to hunt them, a lion or an archer. As-Sa'di does the same in fewer words: a hunter and archer who is after them, or a lion and its like. Ma'arif al-Qur'an, commenting on 74:49 to 74:55 together, says that the word has two meanings, a lion, and an archer or hunter, and that both have been reported from the Companions.",
+            "bn": "এত মত পরের তাফসীরকারেরা কীভাবে সামলান? ইবন কাসীর নিজের ব্যাখ্যায় দুটো রাখেন: গাধাগুলো পালায় এমন কারও থেকে যে ওদের শিকার করতে চায়, সে সিংহ হোক বা তীরন্দাজ। সা'দী একই কাজ করেন আরও কম কথায়: ওদের পেছনে লাগা কোনো শিকারি ও তীরন্দাজ, অথবা সিংহ বা তেমন কিছু। মাআরিফুল কুরআন ৭৪:৪৯ থেকে ৭৪:৫৫ আয়াত একসঙ্গে ব্যাখ্যা করতে গিয়ে বলে, শব্দটির দুটি অর্থ: সিংহ, আর তীরন্দাজ বা শিকারি। দুটিই সাহাবীদের থেকে বর্ণিত।"
+          },
+          {
+            "en": "Ibn Kathir's phrase is worth keeping, mimman yuridu saydaha, from one who means to hunt them, because it fits so many of the answers at once. Lion, archer, hunter and snare share it. This article prefers none of the readings. Whoever reads lion has Abu Hurayra (RA) before him, whoever reads archers has Abu Musa (RA), and Ibn 'Abbas (RA) is reported for both. The picture the verse needs, a headlong flight, is the same in each.",
+            "bn": "ইবন কাসীরের কথাটুকু মনে রাখার মতো: মিম্মান ইউরীদু সাইদাহা, এমন কারও থেকে যে ওদের শিকার করতে চায়। কারণ একসঙ্গে অনেকগুলো মতের সঙ্গেই এটা মেলে। সিংহ, তীরন্দাজ, শিকারি, ফাঁদ, সবার বেলায় কথাটা খাটে। এই লেখা কোনো একটি মতকে এগিয়ে রাখে না। যিনি সিংহ পড়েন তাঁর আগে আছেন আবু হুরায়রা (রাঃ), যিনি তীরন্দাজ পড়েন তাঁর আগে আছেন আবু মূসা (রাঃ), আর ইবন আব্বাস (রাঃ) থেকে দুটোই বর্ণিত। আয়াতের যে ছবিটা দরকার, দিশেহারা এক পলায়ন, তা সব মতেই এক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Had Drawn a Bow",
+          "bn": "কেউ তো ধনুক তোলেনি"
+        },
+        "p": [
+          {
+            "en": "Now the picture is set beside what really happened. Al-Baghawi draws the comparison: wild donkeys run when they see the lion, and in the same way these idolaters, when they heard the Prophet ﷺ reciting the Qur'an, ran from him. No one was hunting them. A man was reciting. As-Sa'di calls this among the greatest forms that shying from the truth can take. Yet with all this turning away, he adds, they make great claims for themselves. What they went on to demand is told in the reflection on 74:52.",
+            "bn": "এবার ছবিটাকে রাখা যাক আসল ঘটনার পাশে। তুলনাটা বাগাভীই টানেন: বুনো গাধা সিংহ দেখলে পালায়, ঠিক তেমনি এই মুশরিকরা নবী ﷺ-কে কুরআন তিলাওয়াত করতে শুনলে তাঁর কাছ থেকে পালাত। কেউ তাদের শিকার করছিল না। একজন মানুষ তিলাওয়াত করছিলেন। সা'দী বলেন, সত্য থেকে ছিটকে সরে যাওয়ার যত বড় রূপ হতে পারে, এটা তার একটি। এত মুখ ফেরানো, এত পালানোর পরও, তিনি যোগ করেন, তাদের দাবিগুলো ছিল বড় বড়। এরপর তারা কী চেয়ে বসল, তা আছে ৭৪:৫২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse or gives an occasion for its revelation. A general narration, not told about it, shows something of the one they ran from. Al-Bukhari (6483) relays from Abu Hurayra (RA) that the Prophet ﷺ compared himself to a man trying to keep moths out of a fire, for he was holding people back from the Fire while they pressed on into it. The reflection on 26:3 gives the wording. A hunter closes in to take. He ﷺ was holding on to save.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো উপলক্ষও বলেনি। তবে একটি সাধারণ হাদীস আছে, এ আয়াত প্রসঙ্গে বলা নয়, যা থেকে কিছুটা বোঝা যায় তারা কার কাছ থেকে পালাচ্ছিল। বুখারী (৬৪৮৩) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ নিজের তুলনা দিয়েছেন এমন এক লোকের সঙ্গে, যে পতঙ্গকে আগুনে পড়া থেকে ঠেকাতে চাইছে। তিনিও মানুষকে জাহান্নামের আগুন থেকে টেনে ধরছেন, আর তারা তাতেই ঢুকে পড়তে চাইছে। পুরো ভাষ্য আছে ২৬:৩ আয়াতের আলোচনায়। শিকারি কাছে আসে ধরে নিতে। তিনি ﷺ ধরে রেখেছিলেন বাঁচাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Long Enough to See",
+          "bn": "চোখ মেলে দেখার অবসর"
+        },
+        "p": [
+          {
+            "en": "The simile is Allah's own speech about idolaters who heard the reminder and fled from it. What it describes is their flight. It licenses nothing against any living person or community. No one may take the animal in it as a name for another human being, or laugh at somebody who walks away from a talk or a recitation. We do not know what such a person has heard before, or from whom, or what Allah will open for him tomorrow. The verse was recited so that people would stop running.",
+            "bn": "উপমাটি আল্লাহর নিজের কথা, সেই মুশরিকদের নিয়ে যারা উপদেশ শুনে পালিয়েছিল। এতে আঁকা হয়েছে তাদের পালানো। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আয়াতের প্রাণীটির নাম ধরে অন্য মানুষকে ডাকা যাবে না। কেউ কোনো আলোচনা বা তিলাওয়াতের আসর থেকে উঠে গেলে তাকে নিয়ে হাসাও যাবে না। সে আগে কী শুনেছে, কার মুখে শুনেছে, আর আল্লাহ কাল তার জন্য কী খুলে দেবেন, আমরা জানি না। আয়াতটি তিলাওয়াত করা হয়েছিল মানুষ যেন পালানো থামায়।"
+          },
+          {
+            "en": "What is left is for the one reading. On one of the answers above, a sound was enough: the herd never waited to see what made it. I can do the same with a verse, a sermon, or a friend who begins, may I tell you something? The habit breaks in a small way, by staying long enough to find out what is there. In 51:50 the same verb turns round and becomes a command, flee to Allah, and that reflection follows it further. There, at last, the running has somewhere safe to end.",
+            "bn": "বাকি থাকে যিনি পড়ছেন তাঁর নিজের হিসাব। ওপরের মতগুলোর একটিতে শুধু আওয়াজই যথেষ্ট ছিল। আওয়াজটা কীসের, পাল তা দেখার জন্য দাঁড়ায়নি। আমিও তো এমন করতে পারি: একটা আয়াত শুনে, একটা খুতবা শুনে, কিংবা কোনো বন্ধু যখন বলে, একটা কথা বলব? অভ্যাসটা ভাঙে খুব ছোট একটা কাজে, সামনে কী আছে তা জানা পর্যন্ত থেকে গেলে। ৫১:৫০ আয়াতে একই ক্রিয়া ঘুরে দাঁড়িয়ে আদেশ হয়ে যায়: আল্লাহর দিকে পালাও। সে আয়াতের আলোচনায় কথাটা আরও এগিয়েছে। সেখানে এসে ছোটার অবশেষে একটা নিরাপদ শেষ মেলে।"
+          }
+        ]
+      }
+    ]
+  },
   "74:52": {
     "sections": [
       {
