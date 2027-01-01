@@ -77121,6 +77121,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the fear of being disgraced before Allah send you to Him and not away from Him: ask Him now for His cover, and leave the wrong that would need it.",
     "lessonBn": "আল্লাহর সামনে লাঞ্ছিত হওয়ার ভয় যেন আপনাকে তাঁর দিকেই নেয়, তাঁর থেকে দূরে নয়। এখনই তাঁর কাছে আড়াল চান, আর যে অন্যায়ের জন্য আড়াল লাগে তা ছেড়ে দিন।"
+  },
+  "20:6": {
+    "reflectionEn": "The surah has named the One who sent the Qur'an. Now it says what belongs to Him: what is in the heavens, what is on the earth, what is between them, and what is under the soil. The list starts above my head and ends beneath my feet, in damp dark ground I cannot see. I walk over it every day. Seeds wait in it, water moves through it, and people I loved may lie in it. None of it is ownerless, and none of it is mine. What I call mine is in my hands for a while. If even the hidden soil is His, how do I treat the small piece of His world that I hold, and why do I fear that anything is lost to Him?",
+    "reflectionBn": "কুরআন কে পাঠিয়েছেন, সূরাটি তা জানিয়েছে। এবার বলছে, কী কী তাঁর: আকাশে যা আছে, পৃথিবীতে যা আছে, এ দুইয়ের মাঝে যা আছে, আর ভেজা মাটির নিচে যা আছে। তালিকা শুরু হয় আমার মাথার উপর থেকে, শেষ হয় পায়ের নিচে, সেই স্যাঁতসেঁতে অন্ধকারে যেখানে আমার চোখ পৌঁছায় না। রোজ আমি সেই মাটির উপর দিয়ে হাঁটি। সেখানে বীজ অপেক্ষা করে, পানি চলাচল করে, হয়তো আমার প্রিয় মানুষেরাও সেখানে শুয়ে আছে। এর কোনোটাই মালিকহীন নয়, আবার কোনোটাই আমার নয়। যাকে নিজের বলি, তা কিছুদিনের জন্য আমার হাতে রাখা হয়েছে। লুকানো মাটিটুকুও যখন তাঁর, তখন তাঁর দুনিয়ার যে ছোট্ট অংশ আমার হাতে, তার সঙ্গে আমি কেমন আচরণ করি? আর তাঁর কাছে কিছু হারিয়ে যাবে, এ ভয়ই বা কেন করি?",
+    "pointsEn": [
+      "Which of the things I call mine would I use differently this week if I remembered each morning whose it is?",
+      "Am I holding anything, even a small strip of land or a borrowed item, that belongs by right to someone else?",
+      "When I do not know what lies beneath a situation, can I rest in the One to whom the hidden part also belongs?",
+      "Do I feel any awe for the ordinary ground, air and sky I pass through, or have I stopped seeing them?",
+      "Whom or what have I laid in the earth, and does it comfort me that this place too is His?"
+    ],
+    "pointsBn": [
+      "যেসব জিনিসকে আমার বলি, রোজ সকালে যদি মনে রাখতাম সেগুলো আসলে কার, তাহলে এ সপ্তাহে কোনটা অন্যভাবে ব্যবহার করতাম?",
+      "আমার হাতে কি এমন কিছু আছে, হোক এক ফালি জমি বা ধার নেওয়া কোনো জিনিস, যা আসলে অন্যের হক?",
+      "কোনো পরিস্থিতির নিচে কী লুকিয়ে আছে তা যখন জানি না, তখন কি তাঁর উপর নিশ্চিন্ত হতে পারি, লুকানো অংশটুকুও যাঁর?",
+      "যে মাটি, বাতাস আর আকাশের ভেতর দিয়ে রোজ চলি, তা দেখে কি মনে কোনো বিস্ময় জাগে, নাকি এগুলো দেখাই ছেড়ে দিয়েছি?",
+      "কাকে বা কী আমি মাটির নিচে রেখে এসেছি? সেই জায়গাটাও তাঁর, এ কথা কি আমাকে সান্ত্বনা দেয়?"
+    ],
+    "lessonEn": "Everything above you, around you and beneath your feet belongs to Allah; use what He has put in your hands as something entrusted, and trust Him with what you cannot see.",
+    "lessonBn": "আপনার উপরে, চারপাশে আর পায়ের নিচে যা আছে সবই আল্লাহর। তিনি যা আপনার হাতে দিয়েছেন, আমানত ভেবে ব্যবহার করুন; আর যা চোখে দেখেন না, তার ভার তাঁর উপরই ছেড়ে দিন।"
   }
 };
 

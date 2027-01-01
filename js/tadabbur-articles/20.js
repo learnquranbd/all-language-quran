@@ -463,6 +463,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Throne Down to Soil",
+          "bn": "আরশ থেকে মাটির নিচ পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Surah Ta Ha opens by telling the Prophet ﷺ that the Qur'an was not sent down to distress him, and then it describes the Sender. In 20:4 He created the earth and the high heavens. In 20:5 He is the Most Merciful, who rose over the Throne; what the commentators say there is in the reflection on 20:5. Our verse adds the next line in twelve Arabic words: lahu ma fi as-samawati wa ma fi al-ardi wa ma baynahuma wa ma tahta ath-thara, to Him belongs what is in the heavens, what is on the earth, what is between them and what is under the soil.",
+            "bn": "সূরা ত্ব-হার শুরুতে নবী ﷺ-কে জানানো হয়, কুরআন তাঁকে কষ্ট দেওয়ার জন্য নাযিল হয়নি। এরপর আসে প্রেরকের পরিচয়। ২০:৪ আয়াতে তিনি পৃথিবী ও সুউচ্চ আকাশের স্রষ্টা। ২০:৫ আয়াতে তিনি পরম দয়াময়, যিনি আরশের উপর উঠেছেন। সেখানে তাফসীরকারেরা কী বলেছেন, তা ২০:৫ আয়াতের আলোচনায় আছে। আমাদের আয়াত বারোটি আরবি শব্দে পরিচয়ের পরের কথাটি যোগ করে: লাহু মা ফিস সামাওয়াতি ওয়া মা ফিল আরদি ওয়া মা বাইনাহুমা ওয়া মা তাহতাছ ছারা। আকাশে যা আছে, পৃথিবীতে যা আছে, এ দুইয়ের মাঝে যা আছে আর ভেজা মাটির নিচে যা আছে, সব তাঁরই।"
+          },
+          {
+            "en": "Two commentators explain why the line comes here. Ar-Razi says that sovereignty is not in order without power and knowledge, so the surah brings power in this verse and knowledge in the next, where 20:7 says He knows the secret and what is more hidden. Al-Baydawi sees a similar step: the verse points to the perfection of His power and will, and since will is never separate from knowledge, His knowledge of open and hidden things follows.",
+            "bn": "কথাটি ঠিক এখানে কেন এল, দুজন তাফসীরকার তা বুঝিয়ে দেন। রাযী বলেন, ক্ষমতা আর জ্ঞান ছাড়া রাজত্ব গুছিয়ে চলে না। তাই এই আয়াতে এল ক্ষমতার কথা, আর পরের আয়াতে জ্ঞানের: ২০:৭ বলছে, তিনি গোপন কথা জানেন, তার চেয়েও গোপন যা তা-ও জানেন। বায়যাবীও কাছাকাছি একটা ধাপ দেখেন। আয়াতটি তাঁর ক্ষমতা ও ইচ্ছার পূর্ণতা দেখায়। ইচ্ছা কখনো জ্ঞান থেকে আলাদা হয় না, তাই এর পরেই আসে প্রকাশ্য ও গোপন সবকিছু নিয়ে তাঁর জ্ঞানের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Alone, Said First",
+          "bn": "প্রথম শব্দেই মালিকের কথা"
+        },
+        "p": [
+          {
+            "en": "The verse does not begin with the things owned. It begins with the Owner: lahu, to Him. Al-Alusi explains that this is a predicate placed ahead of its subject, and he draws out the sense: His alone and no one else's, neither shared with Him nor held independently of Him. Ibn 'Ashur says the fronting serves to restrict. It answers the claim that other gods had some say in the affairs of the earth and that the jinn could look into the unseen, and the regions of existence are listed one by one to make that answer firm.",
+            "bn": "আয়াতটি মালিকানার জিনিস দিয়ে শুরু হয় না, শুরু হয় মালিককে দিয়ে: লাহু, তাঁরই। আলূসী বোঝান, বাক্যের খবর এখানে মূল বিষয়ের আগে বসেছে। অর্থটাও তিনি খুলে বলেন: একমাত্র তাঁর, অন্য কারও নয়। কেউ এতে তাঁর শরিক নয়, তাঁকে বাদ দিয়ে স্বাধীনভাবেও কেউ কিছুর মালিক নয়। ইবন আশূর বলেন, শব্দটি আগে আনা হয়েছে মালিকানা শুধু তাঁর মধ্যে সীমিত করতে। দাবি ছিল, পৃথিবীর কাজকর্মে অন্য উপাস্যদেরও হাত আছে, আর জিনেরা গায়েবের খবর পায়। এ কথা তারই জবাব। জবাব পাকা করতেই সৃষ্টির এলাকাগুলো একে একে গোনা হলো।"
+          },
+          {
+            "en": "What does it mean that all this is His? At-Tabari says it is His property, and that He manages all of it and directs the whole. Ibn Kathir's list is longer: everything is owned by Him and in His grasp, under His disposal, His will, His intent and His judgement; He is its Creator, its Owner and its God, with no god but Him and no Lord besides Him. Al-Muyassar gathers it into creation, ownership and management. Al-Alusi adds giving life and giving death, bringing into existence and bringing to an end.",
+            "bn": "এসব তাঁর, এ কথার মানে কী? তাবারী বলেন, এগুলো তাঁর মালিকানা; সবকিছুর ব্যবস্থাপনা তিনিই করেন, সবকিছু তিনিই চালান। ইবন কাসীরের তালিকা আরও লম্বা। সবই তাঁর মালিকানায়, তাঁর মুঠোয়, তাঁর পরিচালনা, চাওয়া, ইচ্ছা আর ফয়সালার অধীন। তিনিই এসবের স্রষ্টা, মালিক ও ইলাহ। তিনি ছাড়া কোনো ইলাহ নেই, তিনি ছাড়া কোনো রবও নেই। মুয়াসসার অল্প কথায় গুটিয়ে আনে: সৃষ্টি, মালিকানা ও পরিচালনা। আলূসী যোগ করেন জীবন দেওয়া ও মৃত্যু দেওয়া, অস্তিত্বে আনা ও অস্তিত্ব শেষ করে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Owned, Managed, or Known",
+          "bn": "মালিকানা, পরিচালনা, নাকি জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "Al-Mawardi lays out three ways of hearing the opening words. On the first, His is the dominion of the heavens and the earth. On the second, His is the managing of them. On the third, His is the knowledge of what is in them. Abu Hayyan also records the last view, without saying who held it: His knowledge surrounds all of this because He originated it, so the phrase would mean, His is the knowledge of what is in the heavens.",
+            "bn": "আয়াতের প্রথম কথাটি কীভাবে বোঝা যায়, মাওয়ারদী তার তিনটি পথ দেখান। প্রথমত, আকাশ ও পৃথিবীর রাজত্ব তাঁর। দ্বিতীয়ত, এগুলোর পরিচালনা তাঁর। তৃতীয়ত, এগুলোর ভেতরে যা আছে তার জ্ঞান তাঁর। শেষ মতটি আবু হাইয়ানও এনেছেন, তবে কার মত তা বলেননি। সে মতে, এসবের সূচনা করেছেন তিনিই, তাই তাঁর জ্ঞান সবকিছুকে ঘিরে আছে। বাক্যটি তখন পুরো করলে দাঁড়ায়: আকাশে যা আছে তার জ্ঞান তাঁরই।"
+          },
+          {
+            "en": "Al-Alusi mentions the reading about knowledge too, and says that the first sense, ownership and disposal, is the apparent one. The next verse makes his preference easy to follow. If 20:6 already spoke of knowledge, 20:7 would be saying it again; if 20:6 speaks of ownership, 20:7 brings something new. Still, the senses lean on each other. A person can own a field for a lifetime and never learn what lies in it. These two verses, side by side, describe an Owner of whom that cannot be said.",
+            "bn": "জ্ঞানের অর্থটি আলূসীও উল্লেখ করেন, তবে বলেন, প্রথম অর্থ, মানে মালিকানা ও পরিচালনাই এখানে স্পষ্ট। পরের আয়াতের দিকে তাকালে তাঁর পছন্দের কারণ বোঝা সহজ হয়। ২০:৬ যদি আগেই জ্ঞানের কথা বলে দিত, তাহলে ২০:৭ সেটাই আবার বলত। আর ২০:৬ যদি মালিকানার কথা বলে, তাহলে ২০:৭ নতুন কিছু জানায়। তবু অর্থগুলো একটা আরেকটার গায়ে হেলান দিয়ে আছে। মানুষ সারা জীবন একখণ্ড জমির মালিক থেকেও না জানতে পারে তার ভেতরে কী আছে। পাশাপাশি এই দুই আয়াত এমন এক মালিকের কথা বলে, যাঁর বেলায় তা বলা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Regions and Their Contents",
+          "bn": "চার এলাকা, আর সেখানে যা আছে"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi walks through the verse's four divisions and gives each its contents. In the heavens there are angels, stars and other things. In the earth there are minerals and metals. Between them is the air. Then comes what lies under the soil. As-Sa'di names the kinds of beings instead: angel, human and jinn, animal, lifeless thing and plant. Al-Alusi notes that the phrase covers both what forms part of the heavens and the earth and what is merely lodged in them.",
+            "bn": "রাযী আয়াতের চারটি ভাগ ধরে ধরে এগোন, আর কোথায় কী আছে তা বলেন। আকাশে আছে ফেরেশতা, তারা ইত্যাদি। পৃথিবীতে আছে খনিজ আর ধাতু। দুইয়ের মাঝে আছে বাতাস। তারপর আসে মাটির নিচে যা আছে। সা'দী বরং সৃষ্টির ধরনগুলোর নাম নেন: ফেরেশতা, মানুষ ও জিন, পশুপাখি, জড়বস্তু আর গাছপালা। আলূসী জানান, যা আকাশ ও পৃথিবীর নিজের অংশ, আর যা কেবল সেখানে ঠাঁই নিয়ে আছে, কথাটি দুটোকেই ধরে।"
+          },
+          {
+            "en": "The third region is the easiest to overlook. Al-Baghawi explains what is between them simply as the air. Al-Alusi looks longer. Some things are always up there, he says, such as air and clouds, and creatures we do not know and He knows; others are there most of the time, like the birds we see. Abu as-Su'ud gives nearly the same list. The space we look through without noticing, and breathe without thinking, has its own place in the sentence and its own Owner.",
+            "bn": "তৃতীয় এলাকাটিই সবচেয়ে সহজে চোখ এড়িয়ে যায়। দুইয়ের মাঝে যা আছে, বাগাভীর কাছে তা সোজা কথায় বাতাস। আলূসী আরেকটু তাকিয়ে দেখেন। তিনি বলেন, কিছু জিনিস সেখানে সব সময় থাকে, যেমন বাতাস ও মেঘ, আর এমন সৃষ্টি যাদের আমরা চিনি না, তিনি চেনেন। আবার কিছু থাকে বেশির ভাগ সময়, যেমন চোখে দেখা পাখি। আবুস সুঊদের তালিকাও প্রায় এক। যে ফাঁকা জায়গার ভেতর দিয়ে আমরা খেয়াল না করেই তাকাই, না ভেবেই যেখান থেকে শ্বাস নিই, এ বাক্যে তারও জায়গা আছে, তারও মালিক আছেন।"
+          },
+          {
+            "en": "As-Sa'di then says what follows for everyone on the list. They are all owned by Allah, servants who are managed and made subject under His decree. They hold no share of the dominion, and they do not possess for themselves benefit or harm, death or life or resurrection. His closing words follow 25:3, where the Qur'an says this of the false gods people took besides Him. Here as-Sa'di applies them to every creature he has named, and the human being is on that list. So the verse humbles its own reader too.",
+            "bn": "এরপর সা'দী বলেন, তালিকার সবার বেলায় এর ফল কী দাঁড়ায়। সবাই আল্লাহর মালিকানায়, তাঁর ফয়সালা ও পরিচালনার অধীন অনুগত বান্দা। রাজত্বে তাদের কোনো অংশ নেই। নিজেদের লাভ-ক্ষতি, মৃত্যু, জীবন বা পুনরুত্থান, কিছুই তাদের হাতে নেই। শেষ কথাগুলো ২৫:৩ আয়াতের ধাঁচে বলা, যেখানে কুরআন এ কথা বলেছে আল্লাহকে ছেড়ে মানুষের বানানো মিথ্যা উপাস্যদের সম্পর্কে। সা'দী এখানে তা প্রয়োগ করেন নিজের নাম নেওয়া প্রতিটি সৃষ্টির উপর, আর সে তালিকায় মানুষও আছে। তাই আয়াতটি নিজের পাঠককেও বিনয়ী করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ath-Thara, Soil That Is Damp",
+          "bn": "ছারা মানে ভেজা মাটি"
+        },
+        "p": [
+          {
+            "en": "The last word needs the most explaining. At-Tabari explains ath-thara through moisture: soil that is wet and soaked is called thara, and people say thariyat al-ard, the ground became moist. He cites Qatada, for whom it is anything wet, and ad-Dahhak, for whom it is the soil that comes up wet in digging. Al-Baghawi and Ibn 'Atiyya both gloss it as moist soil.",
+            "bn": "শেষ শব্দটিরই ব্যাখ্যা সবচেয়ে বেশি দরকার। তাবারী ছারা শব্দের ব্যাখ্যা করেন আর্দ্রতা দিয়ে। ভিজে চুপচুপে মাটিকে ছারা বলে, আর লোকে বলে ছারিয়াতিল আরদ, মানে মাটি ভিজে উঠল। তিনি কাতাদার কথা আনেন, যাঁর কাছে যেকোনো ভেজা জিনিসই ছারা। আনেন দাহহাকের কথাও, যাঁর কাছে এ হলো খুঁড়লে যে ভেজা মাটি উঠে আসে। বাগাভী ও ইবন আতিয়্যা দুজনেই অর্থ করেন ভেজা মাটি।"
+          },
+          {
+            "en": "Al-Alusi passes on a finer description from more than one authority: thara is moist soil, or soil that does not turn to mud when it is wetted, and the verb is used of land that grows damp and soft after drought and dryness. He records a plainer gloss as well, soil of any kind, and Ibn 'Ashur takes the word that way. Ma'arif al-Qur'an pictures the wet earth that comes up once one has dug to a certain depth. The verse names that layer and then goes below it.",
+            "bn": "একাধিক জনের কাছ থেকে আলূসী আরও সূক্ষ্ম বর্ণনা আনেন। ছারা হলো ভেজা মাটি, অথবা এমন মাটি যা ভিজলেও কাদা হয়ে যায় না। খরা আর শুষ্কতার পর জমি যখন ভিজে নরম হয়, তখন এই ক্রিয়াটি ব্যবহার হয়। সাদামাটা একটা অর্থও তিনি লিখেছেন: যেকোনো মাটি। ইবন আশূর শব্দটিকে এভাবেই নেন। মাআরিফুল কুরআন মনে করিয়ে দেয় সেই ভেজা মাটির কথা, যা কিছুদূর খুঁড়লে উঠে আসে। আয়াত সেই স্তরের নাম নেয়, তারপর নেমে যায় তারও নিচে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Far Down It Reaches",
+          "bn": "কতটা গভীর পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "A careful reader may ask why this fourth phrase is needed, since what is under the soil is already in the earth. Abu as-Su'ud answers that it is mentioned, although it is included, to affirm the point further, and al-Alusi gives the same reason. Abu Hayyan makes it depend on the phrase before. If the words mean the inside of the earth, they stress what was already said, unless what is in the earth was meant as what is upon its surface. In that case the last phrase names something new.",
+            "bn": "মনোযোগী পাঠকের মনে প্রশ্ন আসতে পারে, মাটির নিচে যা আছে তা তো পৃথিবীর ভেতরেই পড়ে, তাহলে এই চতুর্থ কথাটির দরকার কী? আবুস সুঊদের জবাব: আগের কথায় ঢুকে গেলেও এটা আলাদা করে বলা হয়েছে বিষয়টা আরও পাকা করতে। আলূসীও একই কারণ দেখান। আবু হাইয়ান বলেন, ব্যাপারটা নির্ভর করে আগের কথাটির অর্থের উপর। কথাটির মানে যদি হয় পৃথিবীর ভেতরটা, তাহলে এটা আগের কথায় জোর দেয়। তবে পৃথিবীতে যা আছে বলতে যদি মাটির উপরের জিনিস বোঝানো হয়ে থাকে, তাহলে শেষ কথাটি নতুন কিছুর নাম নেয়।"
+          },
+          {
+            "en": "They also differ over the depth. For Ibn 'Ashur it is the whole interior of the earth, and as-Sa'di and al-Muyassar likewise say no more than the earth. At-Tabari says that what is meant lies beneath the seven earths, and cites Muhammad ibn Ka'b; Ibn Kathir quotes the same man as saying, what is beneath the seventh earth. Abu Hayyan gives this as the view of Ibn 'Abbas (RA) too. As-Suddi, in al-Mawardi and others, speaks of a rock beneath the seventh earth. The seven earths have their place in the reflection on 65:12.",
+            "bn": "গভীরতা নিয়েও মতভেদ আছে। ইবন আশূরের কাছে এ হলো পৃথিবীর গোটা ভেতরটা। সা'দী ও মুয়াসসারও শুধু পৃথিবীর কথাই বলেন, এর বেশি নয়। তাবারী বলেন, এখানে সাতটি জমিনের নিচে যা আছে তা-ই বোঝানো হয়েছে, আর তিনি মুহাম্মাদ ইবন কা'বের কথা আনেন। ইবন কাসীর তাঁরই কথা উদ্ধৃত করেন এভাবে: সপ্তম জমিনের নিচে যা আছে। আবু হাইয়ান জানান, ইবন আব্বাস (রাঃ)-এরও এই মত। মাওয়ারদী ও অন্যদের কিতাবে সুদ্দী বলেন সপ্তম জমিনের নিচের এক পাথরের কথা। সাত জমিন নিয়ে কথা আছে ৬৫:১২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Our Knowing Gives Out",
+          "bn": "আমাদের জানার যেখানে শেষ"
+        },
+        "p": [
+          {
+            "en": "Some books go further and describe, layer by layer, what carries the earth. Ibn 'Atiyya says there are such stories under this phrase and that he cut them short because they are not sound, and this reflection leaves them out for the same reason. Ibn Kathir relays two long reports about the layers below that are raised to the Prophet ﷺ and calls each of them very strange, so they are only mentioned here. None of the commentaries read here reports an occasion on which this verse came down.",
+            "bn": "কিছু কিতাব আরও এগিয়ে যায়, পৃথিবীকে কী ধরে রেখেছে তা স্তরে স্তরে বর্ণনা করে। ইবন আতিয়্যা বলেন, এ কথার নিচে এমন কিছু কিসসা আছে, তবে সেগুলো সহীহ নয় বলে তিনি সংক্ষেপে সেরেছেন। একই কারণে এই আলোচনাও সেগুলো বাদ দিল। নিচের স্তরগুলো নিয়ে নবী ﷺ-এর নামে বলা দুটি লম্বা বর্ণনা ইবন কাসীর এনেছেন, আর দুটিকেই বলেছেন খুবই অদ্ভুত। তাই এখানে শুধু উল্লেখটুকুই থাকল। আয়াতটি কোন উপলক্ষে নাযিল হয়েছে, এখানে পড়া কোনো তাফসীর তা জানায় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes its point without them. What lies beneath the soil is known only to Allah, it says, and it recalls newspaper reports of an attempt to bore towards the centre of the earth with the most advanced instruments. Rock stopped the work at about 6 miles, while the earth's diameter runs to thousands. The figure belongs to the years of that book, and the point does not hang on it. The verse does not forbid the digging. It tells us whose the hidden part is, before anyone reaches it and after.",
+            "bn": "মাআরিফুল কুরআন এসব ছাড়াই নিজের কথাটি বলে। মাটির নিচে কী আছে, তা শুধু আল্লাহ জানেন। এরপর কিতাবটি মনে করিয়ে দেয় খবরের কাগজে আসা এক চেষ্টার কথা: সবচেয়ে উন্নত যন্ত্রপাতি নিয়ে পৃথিবীর কেন্দ্রের দিকে খোঁড়া হচ্ছিল। প্রায় ৬ মাইল গিয়ে পাথরে ঠেকে কাজ থেমে যায়, অথচ পৃথিবীর ব্যাস হাজার হাজার মাইল। সংখ্যাটা সেই কিতাবের সময়কার, আর মূল কথাটা এর উপর দাঁড়িয়েও নেই। আয়াত খুঁড়তে মানা করে না। শুধু জানিয়ে দেয়, লুকানো অংশটুকু কার: কেউ সেখানে পৌঁছানোর আগেও, পরেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise as Wide as the List",
+          "bn": "তালিকার সমান চওড়া প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. A supplication in Sahih Muslim (478), general and not tied to it, passes through the same places. Ibn 'Abbas (RA) relates that when the Prophet ﷺ raised his head from bowing he would say: \"O Allah, our Lord, Yours is the praise, filling the heavens and filling the earth and what is between them, and filling whatever You will of anything after that. You are worthy of praise and glory. None can withhold what You give, none can give what You withhold, and the fortune of the fortunate does not avail him against You.\" (our translation)",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। তবে সহীহ মুসলিমের একটি দোয়া (৪৭৮) একই জায়গাগুলো ছুঁয়ে যায়। দোয়াটি সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়। ইবন আব্বাস (রাঃ) বর্ণনা করেন, নবী ﷺ রুকু থেকে মাথা তুলে বলতেন: \"হে আল্লাহ, আমাদের রব, প্রশংসা আপনারই, আকাশসমূহ ভরে, পৃথিবী ভরে আর এ দুইয়ের মাঝে যা আছে তা ভরে, এরপর আপনি আর যা কিছু চান তা-ও ভরে। প্রশংসা ও মর্যাদার যোগ্য আপনিই। আপনি যা দেন তা আটকানোর কেউ নেই, আপনি যা আটকে রাখেন তা দেওয়ারও কেউ নেই। আর ভাগ্যবানের ভাগ্য আপনার সামনে তার কোনো কাজে আসে না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The supplication has the verse's own words, wa ma baynahuma, and what is between them. The verse says that everything in these places is His; the supplication says that praise enough to fill them is His. It then turns to giving and withholding, which are in no other hand. A moment after saying it the worshipper goes down in prostration, forehead to the ground, above the soil that the verse names last.",
+            "bn": "দোয়াটিতে আয়াতের হুবহু কথাই আছে: ওয়া মা বাইনাহুমা, আর এ দুইয়ের মাঝে যা আছে। আয়াত বলে, এসব জায়গায় যা আছে সব তাঁর। দোয়া বলে, এসব জায়গা ভরে যাওয়ার মতো প্রশংসাও তাঁর। এরপর আসে দেওয়া আর আটকে রাখার কথা, যা অন্য কারও হাতে নেই। দোয়াটি পড়ার একটু পরেই নামাজি সিজদায় যায়, কপাল ঠেকায় জমিনে। তার নিচেই সেই মাটি, আয়াত যার নাম নিয়েছে সবার শেষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living on Ground He Owns",
+          "bn": "তাঁর জমিনে আমার বসবাস"
+        },
+        "p": [
+          {
+            "en": "What changes for someone who believes this? The deed in the drawer still has a name on it. But 57:7 calls wealth that in which He has made you successors, and the reflection on that verse follows the thought through. A holder answers to the Owner for how he uses a thing. The same belief protects other people's property. The reflection on 65:12 gives the warning about a hand-span of land taken wrongfully: if the ground is Allah's, no one may move a boundary on it as he likes.",
+            "bn": "এ কথা যে বিশ্বাস করে, তার জীবনে কী বদলায়? আলমারিতে রাখা দলিলে নাম তার আগের মতোই থাকে। তবে ৫৭:৭ আয়াতের ভাষায় সম্পদ এমন জিনিস, যাতে তিনি তোমাদের উত্তরাধিকারী করেছেন। ওই আয়াতের আলোচনায় ভাবনাটি খুলে বলা আছে। জিনিস যার হাতে, সে কীভাবে তা ব্যবহার করল, মালিকের কাছে তাকে তার জবাব দিতে হবে। এই বিশ্বাস অন্যের সম্পদকেও বাঁচায়। অন্যায়ভাবে এক বিঘত জমি দখল করা নিয়ে যে সতর্কবাণী, তা ৬৫:১২ আয়াতের আলোচনায় আছে। জমিন যদি আল্লাহর হয়, তাহলে খেয়ালখুশিমতো তার সীমানা সরানোর অধিকার কারও নেই।"
+          },
+          {
+            "en": "The verse also reaches what we have put out of sight. Seeds lie under the soil, and 6:59 says there is no grain in the darknesses of the earth that is not in a clear record. People we love lie there too, and 20:55 says that into the earth He returns us and from it He will bring us out another time. Our verse does not describe the state of anyone in a grave. It says something simpler, which a mourner can carry home: that place also belongs to Him, and nothing laid in it has passed out of His ownership.",
+            "bn": "আমরা যা চোখের আড়ালে রেখে এসেছি, আয়াতটি সেখানেও পৌঁছায়। মাটির নিচে থাকে বীজ। ৬:৫৯ বলে, পৃথিবীর অন্ধকারে এমন কোনো দানা নেই, যা স্পষ্ট কিতাবে লেখা নেই। সেখানে শুয়ে আছে আমাদের প্রিয় মানুষেরাও। ২০:৫৫ বলে, তিনি আমাদের মাটিতেই ফিরিয়ে নেন, আর সেখান থেকেই আরেকবার বের করে আনবেন। কবরে কার কী অবস্থা, আমাদের আয়াত তা বর্ণনা করে না। বলে আরও সহজ একটা কথা, যা শোকার্ত মানুষ বুকে নিয়ে ঘরে ফিরতে পারে: ওই জায়গাটাও তাঁর। সেখানে যাকে রাখা হয়েছে, সে তাঁর মালিকানার বাইরে চলে যায়নি।"
+          },
+          {
+            "en": "Then the surah moves from the ground to the tongue. If what is buried beneath the soil is His, the next verse says, so is the knowledge of what is buried beneath our words: whether you speak aloud or keep it in, He knows the secret and what is more hidden still. The reflection on 20:7 and 20:8 takes that up. This verse leaves its reader standing somewhere ordinary, with sky above, air all around and damp earth below, and every direction already has an Owner.",
+            "bn": "এরপর সূরাটি মাটি থেকে চলে আসে মুখের কথায়। মাটির নিচে যা চাপা পড়ে আছে তা যেমন তাঁর, আমাদের কথার নিচে যা চাপা পড়ে আছে তা-ও তেমনি তাঁর জানা। পরের আয়াত তা-ই বলে: জোরে বলুন বা মনে চেপে রাখুন, তিনি গোপন কথা জানেন, তার চেয়েও গোপন যা তা-ও জানেন। সে আলোচনা আছে ২০:৭ ও ২০:৮ আয়াতের লেখায়। এই আয়াত তার পাঠককে দাঁড় করিয়ে রাখে খুব চেনা এক জায়গায়। উপরে আকাশ, চারপাশে বাতাস, নিচে ভেজা মাটি। যেদিকেই তাকান, মালিক আগে থেকেই আছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "20:7-8": {
     "sections": [
       {
