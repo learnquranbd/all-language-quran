@@ -76901,6 +76901,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before anything is asked of you, know who is asking. Let Allah, Lord of the worlds, be the first thing you remember when His words reach you.",
     "lessonBn": "কী করতে বলা হচ্ছে তার আগে জানুন কে বলছেন। আল্লাহর কথা কানে এলে সবার আগে মনে করুন, তিনি জগৎসমূহের রব।"
+  },
+  "23:99": {
+    "reflectionEn": "Until. The verse opens on that small word, and behind it lies a whole life that went on as before: the same talk, the same waving away. Then death comes to one of them, and the first word he finds is my Lord. It is the right word. He could have said it on any ordinary morning. I listen for my own untils. I will go on like this until work settles; I will keep my distance until they call first. What am I letting run on because nothing has stopped it? The man in this verse asks to be sent back. I have not been sent away. I am still here, with the same word on my tongue and a day open in front of me.",
+    "reflectionBn": "‘অবশেষে যখন’। ছোট্ট এই কথা দিয়ে আয়াতের শুরু, আর তার পেছনে পড়ে আছে গোটা একটা জীবন, যা আগের মতোই চলছিল। একই কথাবার্তা, একই উড়িয়ে দেওয়া। তারপর তাদের একজনের কাছে মৃত্যু আসে, আর তার মুখে প্রথম যে ডাকটা আসে তা হলো, হে আমার রব। ডাকটা ঠিকই আছে। যেকোনো সাধারণ সকালে সে তা বলতে পারত। আমি নিজের ভেতরের ‘যতদিন না’গুলোর দিকে কান পাতি। কাজের চাপ যতদিন না কমে, এভাবেই চলুক। ওরা যতদিন না আগে ফোন করে, আমি দূরেই থাকি। কেউ থামায়নি বলেই কোন জিনিসটা আমি চলতে দিচ্ছি? আয়াতের মানুষটি ফিরে আসতে চায়। আমাকে তো এখনো কোথাও পাঠানোই হয়নি। আমি এখানেই আছি, মুখে সেই একই ডাক, সামনে খোলা একটা দিন।",
+    "pointsEn": [
+      "What in my life is simply running on, not because I chose it but because nothing has stopped it yet?",
+      "When did I last say my Lord slowly, on a day when nothing was wrong?",
+      "If I were given back one year I have already spent, what would I do with it first, and can I start that this week?",
+      "Whose opinion do I lean on now that will not be able to stand beside me when I answer alone?",
+      "When someone dies, do I guess at their end, or do I pray for them and look to my own day?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে কোন জিনিসটা শুধু চলেই যাচ্ছে? আমি বেছে নিয়েছি বলে নয়, এখনো কিছু তাকে থামায়নি বলে?",
+      "শেষ কবে আমি ধীরে ধীরে ‘হে আমার রব’ বলেছি এমন দিনে, যেদিন কোনো বিপদই ছিল না?",
+      "ফেলে আসা একটা বছর যদি ফেরত পেতাম, প্রথমে কী করতাম? সেটা কি এ সপ্তাহেই শুরু করা যায়?",
+      "আজ কার মতামতের উপর ভর দিয়ে আছি, যে আমার একা জবাব দেওয়ার দিনে পাশে দাঁড়াতে পারবে না?",
+      "কেউ মারা গেলে আমি কি তার পরিণতি আন্দাজ করি, নাকি তার জন্য দোয়া করি আর নিজের দিনটার দিকে তাকাই?"
+    ],
+    "lessonEn": "Do not wait for death to teach you the words my Lord; say them today, and end one wrong that has been running on only because nothing stopped it.",
+    "lessonBn": "‘হে আমার রব’ বলতে শেখার জন্য মৃত্যুর অপেক্ষা করবেন না। আজই বলুন, আর যে ভুলটা শুধু কেউ থামায়নি বলে চলছে, তার একটার ইতি টানুন।"
   }
 };
 

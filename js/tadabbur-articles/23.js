@@ -8399,6 +8399,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:99": {
+    "sections": [
+      {
+        "h": {
+          "en": "What Until Is Tied To",
+          "bn": "‘অবশেষে’ কীসের শেষে"
+        },
+        "p": [
+          {
+            "en": "Hatta idha ja'a ahadahumu l-mawtu qala rabbi rji'un: until, when death comes to one of them, he says, my Lord, send me back. The verse is eight Arabic words, and its sentence runs on into 23:100, where the reason he gives, the refusal and the barrier are told. This page stays with what the eight words hold: an until, a person, a moment, and a request in an unexpected plural. The until comes first. Something was going on, and death cuts across it. What was it?",
+            "bn": "হাত্তা ইযা জাআ আহাদাহুমুল মাওতু কালা রাব্বির জি'ঊন: অবশেষে যখন তাদের কারও কাছে মৃত্যু আসে, সে বলে, হে আমার রব, আমাকে ফেরত পাঠাও। আটটি আরবি শব্দের আয়াত, আর বাক্যটা গড়িয়ে গেছে ২৩:১০০ আয়াতে। সে কেন ফিরতে চায়, কী জবাব পায়, মাঝখানের আড়ালটা কী, সে আলোচনা ওখানে। এ লেখা থাকবে এই আটটি শব্দের সঙ্গে: একটা ‘অবশেষে’, একজন মানুষ, একটা মুহূর্ত, আর এমন এক আবেদন যার ক্রিয়াটি হঠাৎ বহুবচনে। প্রথমে আসে ‘অবশেষে’। কিছু একটা চলছিল, মৃত্যু এসে তাতে ছেদ টানল। কী চলছিল?"
+          },
+          {
+            "en": "Al-Qurtubi looks back to 23:82 and 23:83, where they asked how dust and bones could be raised and called it tales of the ancients. Allah argued with them, he says, and now tells us that they persist in this until death comes to one of them. Az-Zamakhshari ties the word to something nearer, yasifun, what they describe, in 23:96: they keep up their evil talk until this hour, and the prayer for refuge in between is an aside. Or it ties, he adds, to 23:90, indeed they are liars. Al-Baydawi gives the same two.",
+            "bn": "কুরতুবী ফিরে তাকান ২৩:৮২ ও ২৩:৮৩ আয়াতের দিকে। সেখানে তারা বলেছিল, মাটি আর হাড় হয়ে গেলে আবার ওঠানো হবে কী করে, এসব তো আগের যুগের কিসসা। তিনি বলেন, আল্লাহ তাদের যুক্তি দিলেন। এখন জানাচ্ছেন, তারা এ কথাতেই অটল থাকে, যতক্ষণ না তাদের একজনের কাছে মৃত্যু আসে। যামাখশারী শব্দটিকে জোড়েন আরও কাছের এক শব্দের সঙ্গে: ২৩:৯৬ আয়াতের ইয়াসিফূন, তারা যা বলে বেড়ায়। এ সময় পর্যন্ত তাদের মন্দ কথা চলতেই থাকে। মাঝখানে আশ্রয় চাওয়ার দোয়াটি এসেছে প্রসঙ্গের ফাঁকে। অথবা, তিনি বলেন, এর যোগ ২৩:৯০ আয়াতের সঙ্গে: নিশ্চয়ই তারা মিথ্যাবাদী। বাইদাবীও এ দুটি কথাই বলেন।"
+          },
+          {
+            "en": "Ibn 'Ashur sees no need to hang it on yasifun. For him hatta opens a new statement, joined to 23:95, We are able to show you what We promise them: the surah passes from punishment in this world to what they meet after it. Abu Hayyan thinks a sentence has been left unsaid, and he supplies it from the prayer of 23:97 and 23:98: so let me not be like the disbelievers whom the devils prod and attend, until, when death comes to one of them. This page does not choose between them.",
+            "bn": "ইবন আশূর একে ইয়াসিফূনের সঙ্গে বাঁধার কোনো দরকার দেখেন না। তাঁর কাছে হাত্তা দিয়ে নতুন বক্তব্য শুরু হয়েছে, আর তার যোগ ২৩:৯৫ আয়াতের সঙ্গে: তাদের যে ওয়াদা দিই, তা তোমাকে দেখাতে আমি সক্ষম। সূরাটি এখানে দুনিয়ার শাস্তির কথা থেকে চলে যায় তার পরে তারা যা পাবে সে কথায়। আবু হাইয়ান মনে করেন, এখানে একটা বাক্য উহ্য আছে। ২৩:৯৭ ও ২৩:৯৮ আয়াতের দোয়া থেকে তিনি সেটি বের করেন: আমি যেন সেই কাফিরদের মতো না হই, শয়তানেরা যাদের খোঁচায় আর যাদের কাছে হাজির থাকে, অবশেষে যখন তাদের কারও কাছে মৃত্যু আসে। এ লেখা মতগুলোর কোনো একটি বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One of Them, One of You",
+          "bn": "তাদের একজন, তোমাদের একজন"
+        },
+        "p": [
+          {
+            "en": "Who are they? At-Tabari says these polytheists, and ad-Dahhak, in al-Qurtubi, says the same. Ibn 'Ashur traces the pronoun to the speakers of 23:82 and rules out the devils of 23:97, who stand nearer in the text. Abu Hayyan finds the disbelievers the apparent sense, since the verses run that way to their end. Ibn Kathir and al-Muyassar widen it: the disbelievers, or those who were negligent of Allah's command. As-Sa'di describes them by what they did, the negligent and the wrongdoers.",
+            "bn": "‘তারা’ কারা? তাবারী বলেন, এই মুশরিকেরা। কুরতুবীর বর্ণনায় দাহহাকও তাই বলেন। ইবন আশূর সর্বনামটিকে নিয়ে যান ২৩:৮২ আয়াতের বক্তাদের কাছে। ২৩:৯৭ আয়াতের শয়তানেরা কথায় বেশি কাছে, তবু তিনি বলেন, উদ্দেশ্য তারা নয়। আবু হাইয়ানের চোখে কাফিরেরাই স্পষ্ট অর্থ, কারণ আয়াতগুলো শেষ পর্যন্ত সেভাবেই এগিয়েছে। ইবন কাসীর ও মুয়াসসার পরিধি বাড়ান: কাফির, অথবা আল্লাহর হুকুমে যারা অবহেলা করেছে। সা'দী তাদের চেনান কাজ দিয়ে: অবহেলাকারী, যালিম।"
+          },
+          {
+            "en": "Al-Qurtubi then adds a remark in his own voice: asking to be returned is not peculiar to the disbeliever, for the believer may ask it too, as at the end of Surat al-Munafiqun. That is 63:10, and the report of Ibn 'Abbas (RA) behind the point is told in the reflection there. Ar-Razi knows the same report. He says that most take our verse to be about the disbelievers, and he finds that closer, since a believer who sees his place in the Garden wishes for nothing beyond it.",
+            "bn": "কুরতুবী এরপর নিজের একটা মন্তব্য যোগ করেন। ফিরে যেতে চাওয়া শুধু কাফিরের ব্যাপার নয়, মুমিনও তা চাইতে পারে, যেমন সূরা মুনাফিকূনের শেষে আছে। সে আয়াতটি ৬৩:১০, আর এ কথার পেছনে ইবন আব্বাস (রাঃ)-এর যে বর্ণনা, তা বলা আছে ওই আয়াতের আলোচনায়। রাযীও বর্ণনাটি জানেন। তিনি বলেন, বেশির ভাগের মতে আমাদের আয়াতটি কাফিরদের নিয়ে, আর তাঁর কাছেও এটাই বেশি সঙ্গত। কারণ মুমিন যখন জান্নাতে নিজের জায়গা দেখে, তার বেশি কিছু সে আর চায় না।"
+          },
+          {
+            "en": "The clause does not stay with other people. In 6:61 it returns with ahadakum in place of ahadahum: until, when death comes to one of you, Our messengers take him. What follows is our own observation. The talk in 23:82 belonged to a crowd: they said. Death, in this verse, does not come to a crowd. It comes to one, and the verb that answers is singular: he says. Whatever he once repeated along with the others, he now speaks alone.",
+            "bn": "কথাটা শুধু অন্যদের নিয়ে থাকে না। ৬:৬১ আয়াতে একই কথা ফিরে আসে, শুধু ‘তাদের একজন’-এর জায়গায় ‘তোমাদের একজন’: অবশেষে যখন তোমাদের কারও কাছে মৃত্যু আসে, আমার দূতেরা তাকে তুলে নেয়। এর পরের কথাটুকু আমাদের নিজেদের পর্যবেক্ষণ। ২৩:৮২ আয়াতের কথাটা ছিল দলের: তারা বলল। কিন্তু এ আয়াতে মৃত্যু দলের কাছে আসে না, আসে একজনের কাছে। জবাবের ক্রিয়াটিও একবচনে: সে বলে। এতদিন যা সে সবার সঙ্গে গলা মিলিয়ে বলেছে, এখন তার জায়গায় একাই কথা বলতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While He Can Still Speak",
+          "bn": "তখনো মুখে কথা আছে"
+        },
+        "p": [
+          {
+            "en": "At-Tantawi explains the coming of death as the coming of its signs, and the man in the verse is indeed still speaking. At-Tabari says he sees the command of Allah descending on him. Al-Qurtubi says he becomes certain that he had gone astray, and sees the angels who take his soul, and he cites 8:50. Al-Muyassar says he is on the edge of death and has seen what was prepared for him. This page adds nothing to the scene.",
+            "bn": "তানতাবী বলেন, মৃত্যু আসা মানে তার আলামতগুলো এসে যাওয়া। আয়াতের মানুষটিও তো তখনো কথা বলছে। তাবারী বলেন, সে দেখতে পায় আল্লাহর হুকুম তার উপর নেমে আসছে। কুরতুবী বলেন, সে নিশ্চিত বুঝে ফেলে যে সে ভুল পথে ছিল, আর রূহ কবজ করার ফেরেশতাদের দেখতে পায়। এখানে তিনি ৮:৫০ আয়াত আনেন। মুয়াসসার বলে, সে মৃত্যুর কিনারায়, আর তার জন্য যা তৈরি রাখা আছে তা দেখে ফেলেছে। দৃশ্যটায় এ লেখা আর কিছু যোগ করছে না।"
+          },
+          {
+            "en": "When exactly is it said? Ar-Razi reports two views. Most hold that he asks at the moment of seeing, because he is then compelled to know Allah and to know that he had disobeyed. Others place the words later, at the sight of the Fire in the Hereafter. Perhaps, ar-Razi says, they had in mind the verses in which the people of the Fire ask to return, as in 23:107. The later request does not rule out the earlier, he answers, and this verse ties its words to the presence of death.",
+            "bn": "কথাটা ঠিক কখন বলা হয়? রাযী দুটি মত জানান। বেশির ভাগের মতে, চোখে দেখার মুহূর্তেই সে এ আবেদন করে। কারণ তখন আল্লাহকে না চিনে তার উপায় থাকে না, আর সে যে নাফরমান ছিল, তা-ও না মেনে উপায় থাকে না। অন্যরা কথাটাকে নিয়ে যান আরও পরে, আখিরাতে আগুন দেখার সময়ে। রাযী বলেন, যেসব আয়াতে জাহান্নামবাসীরা ফিরতে চায়, হয়তো সেগুলোই তাঁদের মনে ছিল। ২৩:১০৭ তেমনই এক আয়াত। রাযীর জবাব, পরে চাইবে বলে আগে চাওয়া আটকায় না। আর এ আয়াত কথাটাকে বেঁধেছে মৃত্যু হাজির হওয়ার সঙ্গে।"
+          },
+          {
+            "en": "Al-Qurtubi draws a conclusion from the request itself. No one dies, he says, until he is made to know whether he is among the allies of Allah or among His enemies; were it not so, this man would not have asked to go back. People learn it before death is tasted. Notice whose knowledge this is. Al-Qurtubi gives it to the dying person, about himself, and not to those sitting beside him.",
+            "bn": "আবেদনটা থেকেই কুরতুবী একটা সিদ্ধান্ত টানেন। তিনি বলেন, কেউই মারা যায় না যতক্ষণ না সে জানতে বাধ্য হয়, সে আল্লাহর বন্ধুদের দলে, নাকি তাঁর শত্রুদের দলে। তা না হলে এ মানুষটি ফিরতে চাইত না। মৃত্যুর স্বাদ নেওয়ার আগেই মানুষ তা জেনে যায়। খেয়াল করার বিষয়, জানাটা কার। কুরতুবীর কথায় তা মুমূর্ষু মানুষের নিজের জানা, নিজের সম্পর্কে। পাশে যারা বসে আছে, তাদের হাতে তিনি এ জ্ঞান তুলে দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Aloud, or Within",
+          "bn": "মুখে বলা, নাকি মনে মনে"
+        },
+        "p": [
+          {
+            "en": "Qala, he says. Al-Qurtubi pauses on the verb, because saying can also be something inward. He cites 58:8, where people say within themselves: why does Allah not punish us for what we say? If that is the case here, the room may be quiet while the plea is being made. Nobody leaning over the bed would know that a request had gone up. We hear it only because Allah, who knows what is said inside a person, has told it to us.",
+            "bn": "কালা, সে বলে। কুরতুবী ক্রিয়াটির কাছে একটু থামেন, কারণ ‘বলা’ মনে মনেও হতে পারে। তিনি ৫৮:৮ আয়াত আনেন, যেখানে কিছু লোক মনে মনে বলে: আমরা যা বলি, তার জন্য আল্লাহ আমাদের শাস্তি দেন না কেন? এখানেও যদি তা-ই হয়, তাহলে মিনতি চলার সময় ঘরটা হয়তো নিঃশব্দই ছিল। বিছানার উপর ঝুঁকে থাকা কেউ জানতেও পারত না যে একটা আবেদন উঠে গেল। আমরা তা শুনতে পাই শুধু এ কারণে যে, মানুষের ভেতরের কথা যিনি জানেন, সেই আল্লাহ আমাদের তা জানিয়েছেন।"
+          },
+          {
+            "en": "At-Tabari hears remorse over what has passed and grief over the obedience he let slip, along with a request to have it undone. Az-Zamakhshari says that once the man is certain of death and sees how things truly stand, he is overtaken by grief for the faith and good deeds he neglected. As-Sa'di notes what is missing: he does not ask to return for the world's pleasures. What he does ask for is the subject of 23:100.",
+            "bn": "কথাটার ভেতরে তাবারী শোনেন যা চলে গেছে তার জন্য অনুতাপ, আনুগত্যের যে সুযোগ হাতছাড়া হয়েছে তার জন্য আফসোস, আর সবকিছু ফিরিয়ে নেওয়ার আবদার। যামাখশারী বলেন, মৃত্যু নিশ্চিত জেনে আর আসল ব্যাপারটা দেখে ফেলে মানুষটিকে আফসোস পেয়ে বসে, ঈমান আর নেক আমলে যে অবহেলা করেছে তার জন্য। কী সেখানে নেই, সা'দী তা ধরিয়ে দেন: দুনিয়ার মজা লোটার জন্য সে ফিরতে চায় না। সে আসলে কী চায়, তা ২৩:১০০ আয়াতের কথা।"
+          },
+          {
+            "en": "Ar-Razi asks a harder question. By now the man knows that the religion is true, and part of that religion is that there is no return. How, then, can he ask for one? A plea of this kind, he answers, may be made even by someone who knows it will not be granted, and he may want the return in the way a person wants what he can only wish for.",
+            "bn": "রাযী আরও কঠিন একটা প্রশ্ন তোলেন। এখন তো মানুষটি জানে যে দ্বীন সত্য, আর ফিরে যাওয়া বলে যে কিছু নেই, সে কথাও দ্বীনেরই অংশ। তাহলে সে ফিরতে চায় কী করে? তাঁর জবাব, পূরণ হবে না জেনেও মানুষ এমন ফরিয়াদ করতে পারে। আর ফেরার ইচ্ছাটা হতে পারে সেই রকম, যেমন মানুষ এমন কিছু চায় যা শুধু কামনাই করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Not Irji'ni",
+          "bn": "ইরজি'নী নয় কেন"
+        },
+        "p": [
+          {
+            "en": "Rabbi is singular: my Lord. Irji'un, send me back, is a command to more than one, where irji'ni would be expected. Al-Baghawi remarks on this, since the man is asking Allah alone. His first answer is the custom of the Arabs, who address one in the plural out of reverence, and he compares 15:9, where Allah says of Himself: it is We who sent down the Reminder, and We are its guardian. Al-Qurtubi also puts reverence first, az-Zamakhshari and al-Baydawi give it too, and Ibn 'Ashur shows the usage from Arabic poetry.",
+            "bn": "রাব্বি একবচন: হে আমার রব। অথচ ইরজি'ঊন, আমাকে ফেরত পাঠাও, একাধিকজনকে দেওয়া আদেশের রূপ। এখানে ইরজি'নী আসার কথা ছিল। বাগাভী ঠিক এ কথাটাই তোলেন, কারণ মানুষটি চাইছে একমাত্র আল্লাহর কাছে। তাঁর প্রথম জবাব আরবদের রীতি: সম্মান দেখাতে তারা একজনকেও বহুবচনে সম্বোধন করে। তুলনায় তিনি আনেন ১৫:৯, যেখানে আল্লাহ নিজের সম্পর্কে বলেন: আমরাই এ উপদেশবাণী নাযিল করেছি, আর আমরাই এর হেফাজতকারী। কুরতুবীও সম্মানের কথাটাই আগে রাখেন, যামাখশারী ও বাইদাবীও তা বলেন। ইবন আশূর আরবি কবিতা থেকে এ রীতির প্রমাণ দেন।"
+          },
+          {
+            "en": "The second answer finds other listeners. The man cries to Allah first, my Lord, and then turns to the angels who are taking his soul: send me back. Al-Qurtubi gives this from Ibn Jurayj, al-Baghawi under it is said, and at-Tabari explains the plural this way; the reflection on 23:100 follows his argument. At-Tantawi, after reverence, mentions the angels who keep the Fire. Ar-Razi adds that those who hold this view hear Rabb as an oath: by the Lord, send me back.",
+            "bn": "দ্বিতীয় জবাব অন্য শ্রোতা খুঁজে পায়। মানুষটি আগে আল্লাহকে ডাকে, হে আমার রব। তারপর ফেরে সেই ফেরেশতাদের দিকে, যাঁরা তার রূহ কবজ করছেন: আমাকে ফেরত পাঠাও। কুরতুবী এটি আনেন ইবন জুরাইজ থেকে, বাগাভী আনেন ‘বলা হয়’ বলে। তাবারীও বহুবচনের ব্যাখ্যা এভাবেই দেন, তাঁর যুক্তি আছে ২৩:১০০ আয়াতের আলোচনায়। তানতাবী সম্মানের কথা বলার পর জাহান্নামের রক্ষী ফেরেশতাদের কথা আনেন। রাযী যোগ করেন, এ মতের লোকেরা ‘রব’ শব্দটিকে কসম হিসেবে শোনেন: রবের দোহাই, আমাকে ফেরত পাঠাও।"
+          },
+          {
+            "en": "The third answer hears repetition. Al-Qurtubi records, under it is said, that the plural stands for asking again and again: send me back, send me back, send me back. He compares alqiya in 50:24, a verb for two that was explained as throw, throw; the reflection on 50:24 says more. Al-Baydawi mentions the same view. So one ending is explained by the greatness of the One addressed, by the presence of others, or by the urgency of the speaker. None of the commentators read here calls another's answer wrong.",
+            "bn": "তৃতীয় জবাব এখানে শোনে বারবার বলা। কুরতুবী ‘বলা হয়’ বলে লেখেন, বহুবচনটা একই কথা বারবার চাওয়ার বদলে এসেছে: আমাকে ফেরত পাঠাও, আমাকে ফেরত পাঠাও, আমাকে ফেরত পাঠাও। তুলনায় তিনি আনেন ৫০:২৪ আয়াতের আলকিয়া, দুজনকে বলার রূপ, যার ব্যাখ্যা দেওয়া হয়েছে: নিক্ষেপ করো, নিক্ষেপ করো। এ নিয়ে আরও কথা আছে ৫০:২৪ আয়াতের আলোচনায়। বাইদাবীও মতটির উল্লেখ করেন। তাহলে শব্দের একটা রূপের ব্যাখ্যা দাঁড়াল তিনটি: যাঁকে ডাকা হচ্ছে তাঁর মহত্ত্ব, পাশে অন্যদের উপস্থিতি, কিংবা যে ডাকছে তার ব্যাকুলতা। এখানে পড়া তাফসীরকারদের কেউই অন্যের জবাবকে ভুল বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Word, Said Late",
+          "bn": "একই ডাক, বড় দেরিতে"
+        },
+        "p": [
+          {
+            "en": "This section is our own observation. The word rabbi has just been heard in this passage. In 23:93 and 23:94, and again in 23:97 and 23:98, Allah taught His Prophet ﷺ to say it: my Lord, do not place me among the wrongdoing people; my Lord, I seek refuge in You. In 23:99 the same word is on the lips of a dying man. The passage does not fault him for the word. It is the right one; only the hour has changed. And the surah's last verse, 23:118, gives it back to the living: say, my Lord, forgive and have mercy.",
+            "bn": "এ অংশটুকু আমাদের নিজেদের পর্যবেক্ষণ। রাব্বি ডাকটা এ অংশেই একটু আগে শোনা গেছে। ২৩:৯৩ ও ২৩:৯৪ আয়াতে, তারপর আবার ২৩:৯৭ ও ২৩:৯৮ আয়াতে আল্লাহ তাঁর নবী ﷺ-কে তা বলতে শিখিয়েছেন: হে আমার রব, আমাকে যালিম সম্প্রদায়ের মধ্যে রেখো না; হে আমার রব, আমি তোমার আশ্রয় চাই। ২৩:৯৯ আয়াতে সেই একই ডাক মুমূর্ষু এক মানুষের মুখে। ডাকটার জন্য তাকে দোষ দেওয়া হয়নি। ডাক ঠিকই আছে, বদলে গেছে শুধু ডাকার সময়টা। আর সূরার শেষ আয়াত ২৩:১১৮ ডাকটা আবার তুলে দেয় জীবিতদের মুখে: বলো, হে আমার রব, ক্ষমা করো, দয়া করো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Report Only Mentioned",
+          "bn": "যে বর্ণনা শুধু উল্লেখ করা হলো"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an brings to this verse a report that it takes from Ibn Jarir at-Tabari. In his book it stands under 23:100: Ibn Jurayj relates it as words the Prophet ﷺ said to 'A'isha (RA), and at-Tabari gives no grading. Its subject is how a believer and a disbeliever answer when a return is offered to them. Az-Zamakhshari and ar-Razi carry it too, and neither grades it. So it is only mentioned here. None of the commentaries read for this page ties a sound hadith to 23:99.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতে একটি বর্ণনা আনে, নিয়েছে ইবন জারীর তাবারী থেকে। তাঁর গ্রন্থে সেটি আছে ২৩:১০০ আয়াতের নিচে। ইবন জুরাইজ কথাগুলো বর্ণনা করেন আয়েশা (রাঃ)-কে বলা নবী ﷺ-এর কথা হিসেবে, আর তাবারী কোনো মান জানাননি। বিষয়টা হলো, ফিরে যাওয়ার প্রস্তাব পেলে মুমিন আর কাফির কে কী জবাব দেয়। যামাখশারী ও রাযীও এটি এনেছেন, তাঁরাও মান বলেননি। তাই এখানে শুধু উল্লেখটুকু রইল। এ লেখার জন্য পড়া কোনো তাফসীরই ২৩:৯৯ আয়াতের সঙ্গে কোনো সহীহ হাদীস জোড়েনি।"
+          },
+          {
+            "en": "A general narration, which none of them attaches to this verse, speaks to people who still have time. Al-Bukhari records from Abu Hurayrah (RA) that the Prophet ﷺ forbade wishing for death, since a person doing good may yet do more, and a person doing wrong may yet turn back. Its wording is in the reflection on 2:95. Beside our verse it shows what the dying man was asking for. He wanted a day in which turning back is possible. Whoever is reading this has been given one.",
+            "bn": "একটি সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে তাঁরা কেউ তা জোড়েননি, তবে যাদের হাতে এখনো সময় আছে এটি তাদের নিয়েই। বুখারী আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ মৃত্যু কামনা করতে নিষেধ করেছেন। কারণ যে ভালো কাজ করছে সে হয়তো আরও করবে, আর যে মন্দ করছে সে হয়তো ফিরে আসবে। হাদীসটির পুরো ভাষা আছে ২:৯৫ আয়াতের আলোচনায়। আমাদের আয়াতের পাশে রাখলে বোঝা যায়, মুমূর্ষু মানুষটি আসলে কী চাইছিল। সে চেয়েছিল এমন একটা দিন, যেদিন ফিরে আসা যায়। এ লেখা যিনি পড়ছেন, তাঁর হাতে তেমন একটা দিন আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stop One Until Today",
+          "bn": "আজই একটা ‘যতদিন না’ থামান"
+        },
+        "p": [
+          {
+            "en": "The verse describes what it describes: someone who denied or neglected, at the moment death reaches him. It names nobody. It licenses nothing against any living person or community, and it lets no one say of a neighbour who has died that this was his plea. On al-Qurtubi's reading, what is known in that hour is known to the dying, and the words may never have been spoken aloud. Those who sit at a bedside are better occupied with praying for the person in it.",
+            "bn": "আয়াত যা বলে, ততটুকুই বলে: কেউ অস্বীকার করেছে বা অবহেলা করেছে, আর এখন মৃত্যু তার কাছে এসে গেছে। কারও নাম এখানে নেই। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো প্রতিবেশী মারা গেলে ‘এটাই ছিল তার মিনতি’ বলার সুযোগও কাউকে দেয় না। কুরতুবীর কথা ধরলে, সে সময় যা জানা যায় তা জানে মুমূর্ষু মানুষটিই, আর কথাগুলো হয়তো মুখে উচ্চারিতই হয়নি। যারা বিছানার পাশে বসে, তাদের জন্য ভালো কাজ হলো সেই মানুষটির জন্য দোয়া করা।"
+          },
+          {
+            "en": "For the living the matter is open. In 4:17 Allah has taken upon Himself the repentance of those who do wrong in ignorance and then soon repent, and 4:18 places the limit where death is present. In 39:53 those who have transgressed against themselves are told not to despair of Allah's mercy. So a person who has lost many years still has this year.",
+            "bn": "জীবিতদের জন্য ব্যাপারটা এখনো খোলা। ৪:১৭ আয়াতে আল্লাহ নিজের উপর নিয়েছেন তাদের তওবা কবুল করা, যারা না বুঝে মন্দ করে আর তারপর শিগগিরই ফিরে আসে। ৪:১৮ সীমা টেনেছে সেখানে, যেখানে মৃত্যু হাজির। ৩৯:৫৩ আয়াতে নিজেদের উপর বাড়াবাড়ি করা বান্দাদের বলা হয়েছে, আল্লাহর রহমত থেকে নিরাশ হয়ো না। তাই যার অনেক বছর নষ্ট হয়েছে, তার চলতি বছরটা এখনো নষ্ট হয়নি।"
+          },
+          {
+            "en": "So look for an until of your own. A quarrel that will last until the other side bends. A prayer put off until life is calmer. A debt left alone until someone asks for it. Each of them goes on quietly, because nothing has stopped it. Choose one and stop it today, without waiting to be stopped. And begin where he began, with rabbi, my Lord, said slowly, on an ordinary day, while there is still something you can do after saying it.",
+            "bn": "তাই নিজের একটা ‘যতদিন না’ খুঁজে বের করুন। যতদিন না ওপক্ষ নরম হয়, ততদিন ঝগড়াটা চলবে। যতদিন না জীবন একটু শান্ত হয়, ততদিন নামাজটা তোলা থাক। যতদিন না কেউ চায়, ততদিন ঋণের কথা তোলার দরকার নেই। এগুলো চুপচাপ চলতেই থাকে, কারণ কিছু এসে এদের থামায়নি। একটা বেছে নিন, আর নিজেই আজ সেটা থামান, কেউ এসে থামানোর অপেক্ষায় থাকবেন না। শুরু করুন সে যেখান থেকে শুরু করেছিল সেখান থেকেই: রাব্বি, হে আমার রব। ধীরে বলুন, সাধারণ একটা দিনে, যখন বলার পরেও কিছু করার সময় হাতে থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "23:100": {
     "sections": [
       {
