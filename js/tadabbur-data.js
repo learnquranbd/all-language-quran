@@ -73803,6 +73803,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the night's dark and the day's light as two gifts: rest in one, seek Allah's bounty in the other, and keep honest count of the years passing between them.",
     "lessonBn": "রাতের আঁধার আর দিনের আলো, দুটোকেই নেয়ামত হিসেবে নিন। একটিতে বিশ্রাম নিন, অন্যটিতে আল্লাহর অনুগ্রহ খুঁজুন, আর মাঝখানে যে বছরগুলো চলে যাচ্ছে তার সৎ হিসাব রাখুন।"
+  },
+  "9:6": {
+    "reflectionEn": "The verse before this one is about war. Then a single person steps out of the other side and asks for protection. The order is to give it, let him hear the words of Allah, and bring him to a place where he feels safe. Nothing is said about what he must answer. If he listens and is not persuaded, he is still taken safely home. And the reason given is gentle: they are a people who do not know. I think of the people I have written off, and of how little I ever asked what they had actually heard. When somebody from the far side of a quarrel comes near, do I make him safe first, or make him agree first?",
+    "reflectionBn": "আগের আয়াতটা যুদ্ধ নিয়ে। তারপর ওপারের ভিড় থেকে একজন মানুষ বেরিয়ে এসে আশ্রয় চায়। হুকুম হলো, তাকে আশ্রয় দিন, আল্লাহর কালাম শুনতে দিন, তারপর এমন জায়গায় পৌঁছে দিন যেখানে সে নিরাপদ বোধ করে। তাকে কী জবাব দিতে হবে, সে কথা কোথাও নেই। শুনেও যদি তার মন না গলে, তবু তাকে নিরাপদে ঘরে পৌঁছে দিতে হবে। কারণটাও বলা হয়েছে নরম করে: তারা এমন লোক, যারা জানে না। যাদের আমি মন থেকে বাদ দিয়ে দিয়েছি, তাদের কথা মনে পড়ে। তারা আসলে কী শুনেছে, তা কখনো জানতেও চাইনি। ঝগড়ার ওপাশ থেকে কেউ কাছে এলে আমি কি আগে তাকে নিরাপদ করি, নাকি আগে তাকে একমত করাতে চাই?",
+    "pointsEn": [
+      "Who has come to me from the other side of a disagreement, and did they leave feeling safer or more cornered?",
+      "Can I let somebody hear me out, disagree, and go home with their dignity whole?",
+      "Whom do I blame for rejecting something that nobody has ever properly explained to them?",
+      "If a person came to me today wanting to hear the Qur'an, what would I recite, and how would I treat them afterwards?",
+      "Do I judge a whole group so firmly that I would miss the one person in it who is asking?"
+    ],
+    "pointsBn": [
+      "মতবিরোধের ওপাশ থেকে কে আমার কাছে এসেছিল? ফেরার সময় সে কি বেশি নিরাপদ বোধ করেছিল, নাকি আরও কোণঠাসা?",
+      "কেউ আমার কথা শুনল, একমত হলো না, তবু সম্মান নিয়ে ঘরে ফিরল: এটুকু কি আমি মেনে নিতে পারি?",
+      "কাকে আমি এমন কিছু না মানার জন্য দোষ দিই, যা কেউ কোনোদিন তাকে ঠিকমতো বুঝিয়েই বলেনি?",
+      "আজ কেউ কুরআন শুনতে চেয়ে আমার কাছে এলে আমি কী পড়ে শোনাব? আর শোনানোর পর তার সঙ্গে কেমন ব্যবহার করব?",
+      "গোটা একটা দলকে কি আমি এমন শক্ত করে বিচার করে ফেলেছি যে তার ভেতরে যে একজন জানতে চাইছে, তাকে চোখেই পড়বে না?"
+    ],
+    "lessonEn": "When someone who differs from you asks to be safe and to listen, give both, and see them safely home even if they leave unconvinced.",
+    "lessonBn": "আপনার সঙ্গে যার মত মেলে না, সে নিরাপত্তা চাইলে আর শুনতে চাইলে দুটোই দিন। না মেনে ফিরে গেলেও তাকে নিরাপদে ঘরে পৌঁছে দিন।"
   }
 };
 

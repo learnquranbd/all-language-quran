@@ -743,6 +743,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "If One Man Asks",
+          "bn": "যদি একজন আশ্রয় চায়"
+        },
+        "p": [
+          {
+            "en": "Wa in ahadun mina al-mushrikina istajaraka: and if any one of the idolaters asks you for protection. The passage has been speaking of idolaters in the plural, and here it stops for one person. The word ahadun comes before its verb, and al-Qurtubi explains that it stands on an unspoken verb like the one that follows it. Al-Baghawi puts the sentence back in its plain order: if there asks you for protection one of the idolaters. As the verse has it, the person is met first and his request second.",
+            "bn": "ওয়া ইন আহাদুম মিনাল মুশরিকীনাসতাজারাকা: আর মুশরিকদের কোনো একজন যদি আপনার কাছে আশ্রয় চায়। এতক্ষণ কথা চলছিল মুশরিকদের গোটা দল নিয়ে। এখানে এসে আয়াত থামে একজন মানুষের জন্য। আহাদুন শব্দটা ক্রিয়ার আগে এসেছে। কুরতুবী বুঝিয়ে বলেন, পরে যে ক্রিয়া আছে, তেমনই একটা না-বলা ক্রিয়ার উপর শব্দটা দাঁড়িয়ে আছে। বাগাভী বাক্যটাকে সাধারণ ক্রমে সাজিয়ে দেন: আপনার কাছে যদি আশ্রয় চায় মুশরিকদের একজন। আয়াতের সাজানোয় আগে দেখা মেলে মানুষটার, তারপর তার অনুরোধের।"
+          },
+          {
+            "en": "Who is he? At-Tabari, al-Baghawi, al-Qurtubi and Ibn Kathir answer alike: one of those whom the verse before, 9:5, had ordered the Prophet ﷺ to fight. So he is no neutral passer-by. As-Sa'di explains the join. The order in 9:5 was general, for every situation and every person among them; then Allah mentioned that when a real benefit calls for bringing one of them near, it is allowed, and he corrects himself upward: rather, it is required. Whom 9:5 meant, and whom it left out, is told in the reflection on that verse.",
+            "bn": "এই লোক কে? তাবারী, বাগাভী, কুরতুবী ও ইবন কাসীরের জবাব একই: আগের আয়াত ৯:৫-এ নবী ﷺ-কে যাদের সঙ্গে লড়তে বলা হয়েছিল, সে তাদেরই একজন। কাজেই সে নিরপেক্ষ কোনো পথচারী নয়। দুই আয়াতের জোড়টা সা'দী খুলে দেখান। ৯:৫-এর হুকুম ছিল ব্যাপক, সব অবস্থায়, তাদের সবার জন্য। এরপর আল্লাহ জানালেন, সত্যিকারের কল্যাণ যদি তাদের কাউকে কাছে আনার দাবি করে, তবে তা জায়েয। এটুকু বলেই সা'দী কথাটা আরও জোরালো করেন: বরং তা ওয়াজিব। ৯:৫ কাদের কথা বলেছিল আর কাদের বাদ রেখেছিল, তা আছে সেই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for Jiwar",
+          "bn": "জিওয়ার চাওয়ার মানে"
+        },
+        "p": [
+          {
+            "en": "Istajaraka is the request, and fa-ajirhu, then protect him, is the reply, built from the same root. Al-Qurtubi explains the request as asking for your jiwar, meaning your guarantee of safety and your bond of protection, and the reply as: give it to him. At-Tabari and Ibn Kathir use the language of safety, aman: he asked you to make him safe, so make him safe. Al-Baghawi sets two verbs side by side for the reply, give him refuge and give him safety. As-Sa'di describes the substance: he asks you to shelter him and to keep harm away from him.",
+            "bn": "ইসতাজারাকা হলো চাওয়া, আর ফাআজিরহু, তাকে আশ্রয় দিন, হলো জবাব। দুটো একই ধাতু থেকে গড়া। কুরতুবীর ব্যাখ্যায় সে চেয়েছে আপনার জিওয়ার, অর্থাৎ আপনার দেওয়া নিরাপত্তা আর রক্ষার অঙ্গীকার। আর জবাবটা হলো: তাকে সেটা দিন। তাবারী ও ইবন কাসীর কথা বলেন আমান বা নিরাপত্তার ভাষায়: সে আপনার কাছে নিরাপত্তা চেয়েছে, তাকে নিরাপদ করুন। জবাবের জন্য বাগাভী পাশাপাশি দুটি ক্রিয়া রাখেন: তাকে আশ্রয় দিন, তাকে নিরাপত্তা দিন। সা'দী আসল কথাটা বলেন: সে চাইছে আপনি তাকে আগলে রাখুন, তার গায়ে ক্ষতি লাগতে না দিন।"
+          },
+          {
+            "en": "The verse attaches no test to the word fa-ajirhu. It does not tell the Prophet ﷺ to weigh the man's sincerity, or to ask for something in return. Ibn Kathir says simply: answer him in what he requested. Ma'arif al-Qur'an, drawing on al-Jassas, turns this into duties. When someone asks Muslims to explain the truth of Islam with its proofs, they owe him an answer. Whoever comes to them to learn about Islam must be allowed in and protected, and to cause him any hurt or harm is not permissible.",
+            "bn": "ফাআজিরহু শব্দটার সঙ্গে আয়াত কোনো পরীক্ষা জুড়ে দেয়নি। লোকটা কতটা আন্তরিক তা যাচাই করতে, বা বিনিময়ে কিছু চাইতে নবী ﷺ-কে বলা হয়নি। ইবন কাসীর সোজা কথায় বলেন: সে যা চেয়েছে, তাতে সাড়া দিন। মাআরিফুল কুরআন জাসসাসের আলোচনা থেকে এখানে কয়েকটা দায়িত্ব বের করে। কেউ যদি মুসলমানদের কাছে দলিলসহ ইসলামের সত্যতা বুঝতে চায়, তাকে জবাব দেওয়া তাদের কর্তব্য। ইসলাম সম্পর্কে জানতে যে আসে, তাকে আসতে দিতে হবে, রক্ষাও করতে হবে। তাকে কোনো কষ্ট দেওয়া বা তার ক্ষতি করা জায়েয নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Comes to Hear",
+          "bn": "সে কী শুনতে আসে"
+        },
+        "p": [
+          {
+            "en": "Hatta yasma'a kalama Allah: until he hears the words of Allah. At-Tabari says this is the Qur'an which Allah sent down to the Prophet ﷺ, recited to the man, and he relays the same identification from as-Suddi. Ibn Kathir fills in the scene: you recite the Qur'an to him and tell him something of the religion, by which Allah's proof is set before him. Al-Qurtubi asks for more than sound reaching an ear. To hear it, he says, means to understand its rulings, its commands and its prohibitions.",
+            "bn": "হাত্তা ইয়াসমাআ কালামাল্লাহ: যতক্ষণ না সে আল্লাহর কালাম শোনে। তাবারী বলেন, এ হলো কুরআন, যা আল্লাহ নবী ﷺ-এর উপর নাজিল করেছেন আর যা লোকটাকে পড়ে শোনানো হবে। সুদ্দী থেকেও তিনি একই কথা আনেন। ইবন কাসীর দৃশ্যটা পূর্ণ করেন: আপনি তাকে কুরআন পড়ে শোনাবেন, দ্বীনের কিছু কথা বলবেন, যাতে আল্লাহর প্রমাণ তার সামনে এসে দাঁড়ায়। কানে আওয়াজ পৌঁছালেই কুরতুবীর কাছে শোনা পূর্ণ হয় না। তাঁর ব্যাখ্যায় শোনা মানে এর বিধান, আদেশ আর নিষেধ বুঝতে পারা।"
+          },
+          {
+            "en": "The phrase also says something about recitation. The man would hear a human voice, and the verse calls what he hears the words of Allah. Al-Qurtubi reports scholars taking from this that Allah's words are heard when a reciter recites them. He adds how Muslims speak: after someone recites al-Fatihah they say, we heard the words of Allah, and they do not confuse that with hearing a poem of Imru' al-Qays. As-Sa'di finds here a clear proof that the Qur'an is Allah's own speech and not a created thing, since Allah is the One who spoke it and ascribed it to Himself.",
+            "bn": "কথাটা তিলাওয়াত সম্পর্কেও কিছু জানায়। লোকটা শুনবে একজন মানুষের গলা, অথচ আয়াত বলছে সে শুনছে আল্লাহর কালাম। কুরতুবী আলেমদের কথা আনেন, তাঁরা এখান থেকে বুঝেছেন যে তিলাওয়াতকারী যখন পড়েন, তখন আল্লাহর কালামই শোনা যায়। মুসলমানরা কীভাবে কথা বলে, সেটাও তিনি মনে করিয়ে দেন। কেউ সূরা ফাতিহা পড়লে তারা বলে, আমরা আল্লাহর কালাম শুনলাম। ইমরুল কায়সের কবিতা শোনার সঙ্গে তারা একে গুলিয়ে ফেলে না। সা'দী এখানে স্পষ্ট দলিল পান যে কুরআন আল্লাহর নিজের কথা, কোনো সৃষ্টি নয়। কারণ এ কথা আল্লাহই বলেছেন, আর একে নিজের দিকেই সম্পর্কিত করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Delivered Safe, Even Unpersuaded",
+          "bn": "না মানলেও নিরাপদে পৌঁছে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Thumma ablighhu ma'manahu: then deliver him to his place of safety. At-Tabari says exactly when this clause does its work. After the man has heard the words of Allah, if he refuses to accept Islam and takes no admonition from what was recited to him, return him to where he is safe from you and from those who obey you, until he reaches his home and his people. He relays the same from Ibn Zayd: if what you recite and tell him does not suit him, then deliver him.",
+            "bn": "সুম্মা আবলিগহু মা'মানাহ: তারপর তাকে তার নিরাপদ জায়গায় পৌঁছে দিন। এ কথাটা ঠিক কখন কাজে লাগে, তাবারী তা নির্দিষ্ট করে বলেন। আল্লাহর কালাম শোনার পরও লোকটা যদি ইসলাম গ্রহণ করতে রাজি না হয়, যা পড়ে শোনানো হলো তা থেকে উপদেশ না নেয়, তবু তাকে এমন জায়গায় ফিরিয়ে দিন, যেখানে সে আপনার আর আপনার অনুগতদের হাত থেকে নিরাপদ। সেখান থেকে সে নিজের ঘরে, নিজের লোকদের কাছে পৌঁছে যাবে। ইবন যায়দ থেকেও তিনি একই কথা আনেন: আপনি যা পড়ে শোনান আর বলেন, তা যদি তার মনে না ধরে, তাকে পৌঁছে দিন।"
+          },
+          {
+            "en": "As-Sa'di puts the two outcomes in a few words: if he accepts Islam, then so be it; if not, deliver him to the place where he is safe. Al-Qurtubi says the same of a man who refuses, and calls it a matter with no disagreement in it. So the safety was never a reward for agreeing. Mujahid, in the report at-Tabari and Ibn Kathir carry, stretches it over the whole visit: a person comes to hear what you say and what was sent down to you, and he is safe while he comes, while he listens, and until he is back where he came from.",
+            "bn": "দুই পরিণতির কথাই সা'দী অল্প কথায় বলেন: ইসলাম গ্রহণ করলে তো হলোই, না করলে তাকে তার নিরাপদ জায়গায় পৌঁছে দিন। যে রাজি হয় না, তার ব্যাপারে কুরতুবীও একই কথা বলেন, আর জানান যে এতে কোনো মতভেদ নেই। তার মানে নিরাপত্তাটা একমত হওয়ার পুরস্কার ছিল না। মুজাহিদের যে বর্ণনা তাবারী ও ইবন কাসীর এনেছেন, তাতে নিরাপত্তা ছড়িয়ে আছে পুরো সফর জুড়ে। একজন মানুষ আপনার কথা আর আপনার উপর যা নাজিল হয়েছে তা শুনতে আসে। আসার পথে সে নিরাপদ, শোনার সময় নিরাপদ, যেখান থেকে এসেছিল সেখানে ফেরা পর্যন্ত নিরাপদ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws out how much this asks. The responsibility does not end with granting a temporary asylum. Once the man has done what he came for, Muslims are to escort him, under full protective arrangements, to the place where he considers himself safe. Notice whose sense of safety counts there. The word is ma'manahu, his place of safety, and al-Baghawi identifies it as the home of his own people.",
+            "bn": "এতে কতখানি দায়িত্ব এসে পড়ে, মাআরিফুল কুরআন তা খুলে বলে। সাময়িক আশ্রয় দিলেই কাজ শেষ হয় না। লোকটা যে জন্য এসেছিল তা হয়ে গেলে মুসলমানদের দায়িত্ব তাকে পূর্ণ নিরাপত্তায় সেখানে পৌঁছে দেওয়া, যেখানে সে নিজেকে নিরাপদ মনে করে। খেয়াল করুন, এখানে কার নিরাপদ লাগাটা গোনায় ধরা হচ্ছে। শব্দটা মা'মানাহু, তার নিরাপদ জায়গা। বাগাভী বলেন, সেটা তার নিজের লোকদের এলাকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Because They Do Not Know",
+          "bn": "কারণ তারা জানে না"
+        },
+        "p": [
+          {
+            "en": "Dhalika bi-annahum qawmun la ya'lamun: that is because they are a people who do not know. At-Tabari ties the reason to both halves of the order, the safety given so that they may hear and the return to safety if they refuse. They do not grasp Allah's proof, he says, nor know what would be theirs if they believed and what they carry by leaving faith. Al-Baghawi says they do not know Allah's religion and His oneness, and so they need to hear His words.",
+            "bn": "যালিকা বিআন্নাহুম কাওমুল লা ইয়া'লামূন: এটা এ জন্য যে তারা এমন লোক, যারা জানে না। তাবারী এ কারণটাকে হুকুমের দুই অংশের সঙ্গেই বাঁধেন: শোনার জন্য নিরাপত্তা দেওয়া, আর রাজি না হলে নিরাপদে ফিরিয়ে দেওয়া। তাঁর কথায়, আল্লাহর প্রমাণ তারা বোঝে না। ঈমান আনলে তাদের কী পাওনা হতো, আর ঈমান ছেড়ে তারা কী বোঝা বইছে, তা-ও জানে না। বাগাভী বলেন, তারা আল্লাহর দ্বীন ও তাঁর একত্ব সম্পর্কে জানে না, তাই আল্লাহর কালাম শোনা তাদের দরকার।"
+          },
+          {
+            "en": "As-Sa'di reads the clause with hope. Perhaps their staying as they were came only from ignorance, and if the ignorance went they would choose Islam. Al-Muyassar says nearly the same. Ibn Kathir hears a purpose in it: safety of this kind was laid down so that such people may learn Allah's religion and His call may spread among His servants. Not knowing, then, is no insult to throw at someone. In this verse it is the reason a person is owed patience and a fair hearing, and a few lines later 9:11 speaks of verses detailed for a people who know.",
+            "bn": "সা'দী কথাটা পড়েন আশা নিয়ে। হতে পারে তারা যেমন ছিল তেমনই রয়ে গেছে শুধু না জানার কারণে। সেই অজ্ঞতা কেটে গেলে হয়তো ইসলামকেই বেছে নিত। মুয়াসসারের কথাও প্রায় তাই। ইবন কাসীর এতে একটা উদ্দেশ্য দেখেন: এমন লোকদের নিরাপত্তার বিধান এ জন্যই, যাতে তারা আল্লাহর দ্বীন জানতে পারে আর আল্লাহর দাওয়াত তাঁর বান্দাদের মধ্যে ছড়ায়। তাহলে না জানা কারও দিকে ছুড়ে মারার গালি নয়। এ আয়াতে এটাই সেই কারণ, যার জন্য একজন মানুষের ধৈর্য আর ন্যায্য শোনার সুযোগ পাওনা হয়। কয়েক আয়াত পরেই ৯:১১ বলে, আয়াতগুলো খুলে বলা হচ্ছে তাদের জন্য যারা জানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does the Order Still Stand?",
+          "bn": "হুকুমটি কি এখনো বহাল?"
+        },
+        "p": [
+          {
+            "en": "The early authorities differed over whether this verse was later replaced. Al-Qurtubi reports that ad-Dahhak and as-Suddi held it abrogated by the command to fight in 9:5. Against them he sets al-Hasan, who called it a firm verse, a practice until the Day of Resurrection, and says Mujahid held the same; al-Baghawi also relays al-Hasan's words. Ibn Zayd, in at-Tabari, says it is not abrogated. Another view kept the ruling only for the four months of respite in 9:2, and al-Qurtubi answers that this amounts to nothing.",
+            "bn": "আয়াতটা পরে রহিত হয়েছে কি না, তা নিয়ে আগের যুগের আলেমদের মতভেদ ছিল। কুরতুবী জানান, দাহহাক ও সুদ্দীর মতে ৯:৫-এর লড়াইয়ের হুকুম একে রহিত করেছে। বিপরীতে তিনি আনেন হাসানের কথা: এটি মুহকাম আয়াত, কিয়ামত পর্যন্ত চলার নিয়ম। মুজাহিদও তা-ই বলেছেন বলে তিনি জানান। হাসানের কথাটা বাগাভীও এনেছেন। তাবারীতে ইবন যায়দ বলেন, এ আয়াত রহিত নয়। আরেকটা মত ছিল, হুকুমটা শুধু ৯:২-এর ৪ মাসের অবকাশ পর্যন্ত বহাল ছিল। কুরতুবীর জবাব, এ কথার কোনো ভিত্তি নেই।"
+          },
+          {
+            "en": "Al-Qurtubi then brings an exchange from Sa'id ibn Jubayr. An idolater came to 'Ali ibn Abi Talib (RA) and asked: if one of us wishes to come to Muhammad after the four months are over, to hear the words of Allah or about some need, will he be killed? 'Ali said no, and recited this verse as his reason. Al-Qurtubi adds that this is the sound view and the verse stands firm. He gives no chain for the exchange. At-Tabari raises the same question, but the reports he lists for abrogation speak of 9:5 and 47:4, not of this verse's wording.",
+            "bn": "এরপর কুরতুবী সাঈদ ইবন জুবাইর থেকে একটা কথোপকথন আনেন। একজন মুশরিক আলী ইবন আবী তালিব (রাঃ)-এর কাছে এসে জিজ্ঞেস করল: ৪ মাস পেরিয়ে যাওয়ার পর আমাদের কেউ যদি আল্লাহর কালাম শুনতে বা কোনো দরকারে মুহাম্মাদের কাছে আসতে চায়, তাকে কি মেরে ফেলা হবে? আলী বললেন, না। কারণ হিসেবে তিনি এ আয়াতটাই পড়লেন। কুরতুবী যোগ করেন, এটাই সঠিক মত, আর আয়াতটা বহাল আছে। কথোপকথনটার কোনো সনদ তিনি দেননি। একই প্রশ্ন তাবারীও তোলেন। তবে রহিত হওয়ার পক্ষে তিনি যে বর্ণনাগুলো সাজান, সেগুলো ৯:৫ আর ৪৭:৪ নিয়ে, এ আয়াতের কথা নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guests, Envoys and Traders",
+          "bn": "অতিথি, দূত ও ব্যবসায়ী"
+        },
+        "p": [
+          {
+            "en": "How wide is the door? Al-Qurtubi says the apparent sense of the verse concerns someone who wants to hear the Qur'an and look into Islam; protection for other purposes depends on what serves the Muslims. Ibn Kathir opens it further. Whoever comes from a land at war to deliver a message, to trade, to seek peace or a truce, or for a similar cause, and asks the ruler or his deputy for safety, is given it for as long as he goes about there and until he returns to his own home.",
+            "bn": "দরজাটা কতখানি খোলা? কুরতুবী বলেন, আয়াতের বাহ্যিক অর্থ তাকে নিয়ে, যে কুরআন শুনতে আর ইসলাম নিয়ে ভেবে দেখতে চায়। অন্য উদ্দেশ্যে কাউকে আশ্রয় দেওয়া নির্ভর করে মুসলমানদের কল্যাণ কিসে, তার উপর। ইবন কাসীর দরজাটা আরও খুলে দেন। যুদ্ধরত দেশ থেকে কেউ বার্তা পৌঁছাতে, ব্যবসা করতে, শান্তি বা সন্ধি চাইতে কিংবা এমন কোনো কারণে এসে শাসক বা তাঁর প্রতিনিধির কাছে নিরাপত্তা চাইলে তাকে তা দেওয়া হবে। যতদিন সে সেখানে চলাফেরা করে, আর যতক্ষণ না নিজের দেশে ফেরে, ততক্ষণ সে নিরাপদ।"
+          },
+          {
+            "en": "He illustrates it from an earlier year, at al-Hudaybiyah. Envoys of Quraysh came to the Prophet ﷺ in turn, among them 'Urwa ibn Mas'ud and Suhayl ibn 'Amr, and returned to their people. What they saw of the Muslims' reverence for him astonished them, and they spoke of it at home. Ibn Kathir counts that, and things like it, among the greatest causes of most of them being guided. Al-Bukhari's long account of that day (2731) has 'Urwa telling Quraysh that he had visited kings and never seen any of them honoured so by his companions.",
+            "bn": "এর উদাহরণ তিনি আনেন আগের এক বছর থেকে, হুদায়বিয়ায়। কুরাইশের দূতেরা পালা করে নবী ﷺ-এর কাছে এসেছিলেন। তাঁদের মধ্যে ছিলেন উরওয়া ইবন মাসউদ আর সুহাইল ইবন আমর। তারপর তাঁরা নিজেদের লোকদের কাছে ফিরে যান। নবী ﷺ-এর প্রতি মুসলমানদের সম্মান দেখে তাঁরা অবাক হয়েছিলেন, ফিরে গিয়ে সে কথাই বলেন। ইবন কাসীরের মতে, তাদের বেশির ভাগের হেদায়াত পাওয়ার বড় কারণগুলোর মধ্যে ছিল এটা আর এমন আরও ঘটনা। সেদিনের যে দীর্ঘ বিবরণ বুখারীতে আছে (২৭৩১), তাতে উরওয়া কুরাইশকে বলেন, তিনি রাজাদের দরবারে গিয়েছেন, কিন্তু সঙ্গীদের কাছে কাউকে এতটা সম্মান পেতে দেখেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man Umm Hani Sheltered",
+          "bn": "উম্মে হানীর আশ্রয়ে একজন"
+        },
+        "p": [
+          {
+            "en": "Whose word can make a person safe? Al-Qurtubi says the ruler's guarantee is valid by agreement and a free person's in the view of scholars at large, though Ibn Habib has the ruler review it. He reports a difference about a slave's, and prefers that it stands, citing the Prophet ﷺ that the least of the Muslims may give protection on behalf of all. Abu Dawud records that narration (2751) without a grading. A woman's word is all the more valid, in the reasoning he reports; 'Abd al-Malik ibn al-Majishun, who made it depend on the ruler, stood apart from the majority.",
+            "bn": "কার কথায় একজন মানুষ নিরাপদ হয়? কুরতুবী বলেন, শাসকের দেওয়া নিরাপত্তা সবার মতে বৈধ, আর স্বাধীন ব্যক্তির দেওয়া নিরাপত্তা আলেমদের সাধারণ মতে। তবে ইবন হাবীব বলেছেন, শাসক সেটা বিবেচনা করে দেখবেন। দাসের দেওয়া নিরাপত্তা নিয়ে তিনি মতভেদ জানান, আর তা বহাল থাকার মতকেই বেশি সঠিক বলেন। দলিল আনেন নবী ﷺ-এর এ কথা: মুসলমানদের মধ্যে যে সবচেয়ে সাধারণ, সে-ও সবার পক্ষ থেকে নিরাপত্তা দিতে পারে। বর্ণনাটা আবু দাউদে আছে (২৭৫১), তিনি এর মান জানাননি। কুরতুবীর আনা যুক্তিতে নারীর দেওয়া নিরাপত্তা আরও বেশি বৈধ। আবদুল মালিক ইবনুল মাজিশুন একে শাসকের অনুমোদনের উপর ছেড়েছেন, আর তাতে তিনি অধিকাংশের মত থেকে আলাদা হয়ে গেছেন।"
+          },
+          {
+            "en": "No commentary read here ties a sound hadith to the verse itself. A general narration shows the same act. Abu Dawud (2763) gives no grading: 'Ibn 'Abbas said \"Umm Hani daughter of Abu Talib told me that in the year of the conquest she gave protection to a man from the polytheists. She came to the Prophet (ﷺ) and mentioned it to him. He said \"We have given security to those to whom you have given it.\"' Its Arabic uses the verb of our verse: ajarat, she sheltered. In al-Bukhari's account (3171) the man's life was in danger until the Prophet ﷺ upheld her word.",
+            "bn": "এখানে পড়া কোনো তাফসীর খোদ আয়াতটার সঙ্গে কোনো সহীহ হাদীস জোড়েনি। তবে একটা সাধারণ বর্ণনায় একই কাজ দেখা যায়। আবু দাউদ সেটা এনেছেন (২৭৬৩), মান জানাননি: 'ইবন আব্বাস বলেন, \"আবু তালিবের মেয়ে উম্মে হানী আমাকে বলেছেন, মক্কা বিজয়ের বছর তিনি মুশরিকদের একজনকে আশ্রয় দিয়েছিলেন। তিনি নবী ﷺ-এর কাছে এসে কথাটা জানালেন। নবী ﷺ বললেন, \"তুমি যাকে নিরাপত্তা দিয়েছ, আমরাও তাকে নিরাপত্তা দিলাম।\"' এর আরবিতে আমাদের আয়াতের ক্রিয়াটাই আছে: আজারাত, তিনি আশ্রয় দিলেন। বুখারীতেও তাঁর বিবরণ আছে (৩১৭১)। সেখানে দেখা যায়, নবী ﷺ তাঁর কথা বহাল রাখার আগ পর্যন্ত লোকটার প্রাণের ঝুঁকি কাটেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried Home, Not Cornered",
+          "bn": "কোণঠাসা নয়, ঘরে পৌঁছানো"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse speaks to one declaration, in one conflict, about people of that time, and it describes what the text describes. It licenses nothing against any living person or community. How its ruling on asylum applies today, who may grant it and on what terms, is for qualified scholars and lawful authorities; the views above are reported, not applied. Life under a covenant is guarded by a stern warning in al-Bukhari, told in the reflection on 6:151.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটা একটা নির্দিষ্ট সংঘাতে দেওয়া একটা নির্দিষ্ট ঘোষণার অংশ, সে সময়ের মানুষদের নিয়ে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আশ্রয়ের এই বিধান আজ কীভাবে খাটবে, কে দিতে পারবে, কী শর্তে, সেসব যোগ্য আলেম আর বৈধ কর্তৃপক্ষের বিষয়। উপরের মতগুলো এখানে জানানো হলো, প্রয়োগ করা হলো না। চুক্তির আশ্রয়ে থাকা প্রাণ রক্ষায় বুখারীতে কঠিন এক সতর্কবাণী আছে, তা বলা হয়েছে ৬:১৫১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What anyone can carry from it is the order of things: safety, then hearing, then safety again. A colleague with hard questions about your faith, a relative who left the prayer years ago, a neighbour who has only heard bad things: let them speak without fear, let them hear the Qur'an itself rather than your irritation, and if they leave unconvinced, let them leave unhurt. Their answer was never placed in your hands. Their safety, while they are with you, was.",
+            "bn": "এখান থেকে যে কেউ যা নিতে পারেন, তা হলো কাজের ক্রম: আগে নিরাপত্তা, তারপর শোনা, তারপর আবার নিরাপত্তা। সহকর্মী আপনার দ্বীন নিয়ে কঠিন প্রশ্ন করেন। এক আত্মীয় বহু বছর আগে নামায ছেড়েছেন। প্রতিবেশী এতদিন শুধু খারাপ কথাই শুনেছেন। তাঁদের নির্ভয়ে বলতে দিন। আপনার বিরক্তি নয়, তাঁরা যেন কুরআনটাই শোনেন। না মেনে ফিরে গেলেও যেন আঘাত নিয়ে না ফেরেন। তাঁরা কী জবাব দেবেন, তা আপনার হাতে দেওয়া হয়নি। আপনার কাছে যতক্ষণ আছেন, তাঁদের নিরাপত্তা আপনার হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "9:7": {
     "sections": [
       {
