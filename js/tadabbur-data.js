@@ -78401,6 +78401,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You already say that Allah made everything: now rely on Him as the only One who can lift your harm or send you mercy, and say, Allah is enough for me.",
     "lessonBn": "সবকিছু আল্লাহই বানিয়েছেন, এ কথা তো আপনি বলেনই। এবার ভরসাও করুন তাঁরই উপর, কারণ কষ্ট সরানো আর রহমত পাঠানো শুধু তাঁর হাতে। বলুন, আল্লাহই আমার জন্য যথেষ্ট।"
+  },
+  "3:176": {
+    "reflectionEn": "Someone you care about is walking away from Allah, and not slowly. Every talk seems to hurry them on. The Prophet ﷺ knew that pain, because he wanted good for people with all his heart. Allah does not tell him to care less. He tells him not to let it grieve him, and gives the reason: they will never harm Allah at all. His religion does not hang on who stays and who leaves, and so it does not hang on me. The loss falls on the one who runs, which is a reason for sorrow and never for contempt. So I can keep loving, speak gently, make du'a, and still set the weight down. The heart I answer for is my own. Which way has it been hurrying?",
+    "reflectionBn": "আপনার খুব আপন কেউ আল্লাহর কাছ থেকে দূরে সরে যাচ্ছে, আর যাচ্ছে বেশ জোরেই। যতবার কথা বলেন, মনে হয় সে আরও তাড়াতাড়ি পা চালায়। এ কষ্ট নবী ﷺ চিনতেন, কারণ তিনি মনপ্রাণ দিয়ে মানুষের ভালো চাইতেন। আল্লাহ তাঁকে বলেননি, দরদ কমিয়ে দিন। বলেছেন, এ যেন আপনাকে দুঃখ না দেয়। কারণটাও জানিয়েছেন: তারা কখনো আল্লাহর কিছুই ক্ষতি করতে পারবে না। কে থাকল আর কে চলে গেল, তার উপর আল্লাহর দ্বীন ঝুলে নেই। তাই আমার উপরেও ঝুলে নেই। ক্ষতিটা তার, যে দৌড়ে চলে যাচ্ছে। এতে দুঃখ হওয়ার কথা, তাকে ছোট করে দেখার কিছু নেই। তাই আমি ভালোবাসতে পারি, নরম করে বলতে পারি, দোয়া করতে পারি, আবার বোঝাটা নামিয়েও রাখতে পারি। আমাকে জবাব দিতে হবে নিজের অন্তরের জন্য। সে অন্তর কোন দিকে ছুটছে?",
+    "pointsEn": [
+      "Whose distance from Allah hurts me most, and when did I last make du'a for that person by name?",
+      "Do I speak to them as if Allah's religion were in danger, or as someone who simply wants good for them?",
+      "Has my sadness over someone ever turned into looking down on them?",
+      "What part of this is mine to do, and what part have I been carrying that was never mine?",
+      "If someone watched my week, what would they say I was hurrying towards?"
+    ],
+    "pointsBn": [
+      "কার আল্লাহ থেকে দূরে থাকা আমাকে সবচেয়ে বেশি কষ্ট দেয়? শেষ কবে তার নাম ধরে দোয়া করেছি?",
+      "তার সঙ্গে আমি কীভাবে কথা বলি? যেন আল্লাহর দ্বীন বিপদে পড়ে গেছে, নাকি যেন আমি শুধু তার ভালো চাই?",
+      "কারও জন্য আমার দুঃখ কি কখনো তাকে ছোট করে দেখায় গিয়ে ঠেকেছে?",
+      "এখানে আমার করার মতো কাজ কতটুকু? আর কোন বোঝাটা আমি বয়ে চলেছি, যা কখনো আমার ছিলই না?",
+      "কেউ আমার গোটা সপ্তাহটা দেখলে কী বলত, আমি কিসের দিকে ছুটছি?"
+    ],
+    "lessonEn": "Care for those who turn away, speak gently and pray for them, but do not let grief consume you: they cannot harm Allah, and their guidance is in His hand.",
+    "lessonBn": "যারা মুখ ফিরিয়ে নেয় তাদের জন্য দরদ রাখুন, নরম করে বলুন, দোয়া করুন, কিন্তু দুঃখে নিজেকে শেষ করবেন না: তারা আল্লাহর কোনো ক্ষতি করতে পারে না, আর তাদের হিদায়াত তাঁরই হাতে।"
   }
 };
 

@@ -17015,6 +17015,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:176": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Fear, a Word on Grief",
+          "bn": "ভয়ের পরে দুঃখের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-la yahzunka alladhina yusari'una fi al-kufr: and let them not grieve you, those who hasten into disbelief. The verse just before, 3:175, spoke to the believers about fear: do not fear them, fear Me. Now one person is addressed, and the subject is sorrow. At-Tabari fills in his name, O Muhammad; al-Muyassar writes O Messenger. In twenty-two Arabic words the verse names what hurts him, tells him what those people cannot do, and says what they themselves have lost.",
+            "bn": "ওয়ালা ইয়াহযুনকাল্লাযীনা ইউসারিঊনা ফিল কুফর: যারা কুফরের দিকে দ্রুত ছুটে যায়, তারা যেন আপনাকে দুঃখ না দেয়। ঠিক আগের আয়াত ৩:১৭৫ মুমিনদের বলেছিল ভয়ের কথা: তাদের ভয় কোরো না, আমাকে ভয় করো। এবার কথা বলা হচ্ছে একজনের সঙ্গে, আর বিষয় হলো দুঃখ। তাবারী নামটা বসিয়ে দেন, হে মুহাম্মাদ। মুয়াসসার লেখে, হে রাসূল। বাইশটি আরবি শব্দে আয়াতটি বলে দেয় কী তাঁকে কষ্ট দিচ্ছে, ওই লোকেরা কী করতে পারবে না, আর তারা নিজেরা কী হারিয়েছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, treating this verse and the next together, links them to what came before. The earlier verses mentioned the treachery and ill will of the hypocrites, and these comfort the Prophet ﷺ. The shape of the sentence is worth noticing too (the remark is ours). In 16:127 he is told directly, do not grieve over them. Here the prohibition is laid on the cause of the pain: let them not grieve you. The reflection on 10:65 lists the five places where the Qur'an speaks this way.",
+            "bn": "মাআরিফুল কুরআন এ আয়াত আর পরের আয়াতকে একসঙ্গে ধরে আগের কথার সঙ্গে জুড়ে দেয়। আগের আয়াতগুলোতে ছিল মুনাফিকদের বিশ্বাসঘাতকতা আর অশুভ ইচ্ছার কথা, আর এখানে নবী ﷺ-কে সান্ত্বনা দেওয়া হচ্ছে। বাক্যের গড়নটাও খেয়াল করার মতো, তবে এ কথাটি আমাদের। ১৬:১২৭ আয়াতে তাঁকে সরাসরি বলা হয়েছে, তাদের জন্য দুঃখ করবেন না। এখানে নিষেধটা গিয়ে পড়েছে কষ্টের কারণের উপর: তারা যেন আপনাকে দুঃখ না দেয়। কুরআন যে পাঁচ জায়গায় এভাবে বলে, ১০:৬৫ আয়াতের আলোচনায় তার তালিকা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Wanted Good for Them",
+          "bn": "তিনি তাদের ভালো চেয়েছিলেন"
+        },
+        "p": [
+          {
+            "en": "Why would other people's disbelief hurt him at all? Two commentators answer with one word, hirs, an eager wanting. Ibn Kathir says that, so strong was his eagerness for people, it used to sadden him that the disbelievers rushed to opposition, stubbornness and discord. As-Sa'di says he was eager for people and strove for their guidance, and he grieved when they were not guided. Neither speaks of wounded pride. The sorrow came from wanting something good for people who kept refusing it.",
+            "bn": "অন্যের কুফর তাঁকে কষ্ট দেবে কেন? দুজন তাফসীরকার এর উত্তর দেন একটি শব্দে: হিরস, অর্থাৎ ব্যাকুল চাওয়া। ইবন কাসীর বলেন, মানুষের জন্য তাঁর ব্যাকুলতা এত প্রবল ছিল যে কাফিররা বিরোধিতা, জেদ আর বিভেদের দিকে ছুটে গেলে তিনি দুঃখ পেতেন। সা'দী বলেন, তিনি মানুষের জন্য ব্যাকুল ছিলেন, তাদের হিদায়াতের জন্য খাটতেন, আর তারা হিদায়াত না পেলে কষ্ট পেতেন। দুজনের কেউই আহত অহংকারের কথা বলেন না। মানুষের জন্য তিনি ভালো কিছু চাইতেন, আর তারা বারবার তা ফিরিয়ে দিত। দুঃখটা সেখান থেকেই।"
+          },
+          {
+            "en": "Al-Qurtubi quotes al-Qushayri on the standing of such grief: to grieve over a disbeliever's disbelief is an act of obedience. But the Prophet's ﷺ sorrow over his people's disbelief ran very deep, al-Qushayri goes on, and so he was told to hold back from it. Two verses are cited with it: let not your soul go out over them in regrets (35:8), and perhaps you would destroy yourself over them in sorrow, if they do not believe in this message (18:6). The reflections on 35:8 and 26:3 follow that thread. The caring itself, then, is counted as obedience.",
+            "bn": "এমন দুঃখের মর্যাদা কী, সে বিষয়ে কুরতুবী কুশাইরীর কথা আনেন: কাফিরের কুফর দেখে দুঃখ পাওয়া আল্লাহর আনুগত্যেরই কাজ। তবে নিজের জাতির কুফর নিয়ে নবী ﷺ-এর দুঃখ ছিল খুব গভীর, কুশাইরী বলেন, তাই তাঁকে তা থেকে থামতে বলা হলো। এর পাশে দুটি আয়াত আনা হয়েছে: তাদের জন্য আফসোস করে করে আপনার প্রাণ যেন বেরিয়ে না যায় (৩৫:৮), আর তারা এ বাণীতে ঈমান না আনলে আপনি হয়তো তাদের পেছনে দুঃখে নিজেকে শেষ করে দেবেন (১৮:৬)। ৩৫:৮ ও ২৬:৩ আয়াতের আলোচনায় এ প্রসঙ্গ আরও এগিয়েছে। দরদটা নিজেই তাহলে আনুগত্য বলে গণ্য।"
+          },
+          {
+            "en": "As-Sa'di uses the word hirs a second time in his short comment, and now it lands on the other side. The Prophet ﷺ was eager for people; those who hasten into disbelief do so, he says, because they desire it strongly and are eager for it. So two kinds of eagerness face each other in one verse. One is spent on the good of others, and the other on something that ruins its owner. The pairing is ours, but it shows where the ache came from.",
+            "bn": "সা'দী তাঁর ছোট্ট ব্যাখ্যায় হিরস শব্দটি দ্বিতীয়বার আনেন, এবার অন্য পক্ষের বেলায়। নবী ﷺ ব্যাকুল ছিলেন মানুষের জন্য। আর যারা কুফরের দিকে ছোটে, তারা ছোটে কুফরের প্রতি প্রবল টান আর ব্যাকুলতা থেকে। একই আয়াতে দুই রকম ব্যাকুলতা তাই মুখোমুখি। একটি খরচ হয় অন্যের ভালোর জন্য। অন্যটি এমন কিছুর জন্য, যা তার মালিককেই শেষ করে দেয়। এভাবে পাশাপাশি রাখাটা আমাদের নিজের কথা, তবে কষ্টটা কোথা থেকে এসেছিল তা এতে বোঝা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yahzunka or Yuhzinka",
+          "bn": "ইয়াহযুনকা, নাকি ইউহযিনকা"
+        },
+        "p": [
+          {
+            "en": "The verb is recited in two ways, and al-Baghawi and al-Qurtubi both set them out. Nafi' reads yuhzinka, with u after the ya and i after the zay, here and wherever this verb comes in the Qur'an, except in 21:103, about the greatest terror that will not grieve those whom the angels come to meet. There he reads it with a and then u. Abu Ja'far, both say, is the opposite of him. The rest, al-Qurtubi reports, read them all with a after the ya and u after the zay: yahzunka.",
+            "bn": "ক্রিয়াটি দুইভাবে পড়া হয়, বাগাভী ও কুরতুবী দুজনেই তা জানান। নাফি' পড়েন ইউহযিনকা, ইয়া-তে পেশ আর যা-তে যের দিয়ে। এ আয়াতে তো বটেই, কুরআনের যেখানেই এ ক্রিয়া আছে সেখানেই তিনি এভাবে পড়েন। ব্যতিক্রম শুধু ২১:১০৩, যেখানে বলা হয়েছে সেই মহাত্রাসের কথা, যা ফেরেশতারা যাদের এগিয়ে নিতে আসবেন তাদের দুঃখ দেবে না। সেখানে তিনি পড়েন ইয়া-তে যবর আর যা-তে পেশ দিয়ে। দুজনেই বলেন, আবু জা'ফর তাঁর ঠিক উল্টো। কুরতুবী জানান, বাকিরা সব জায়গায় ইয়া-তে যবর আর যা-তে পেশ দিয়ে পড়েন: ইয়াহযুনকা।"
+          },
+          {
+            "en": "The sense stays the same. Both commentators call these two forms of the Arabs' speech, hazana and ahzana, each meaning to cause someone grief. Al-Baghawi says the first is the prevailing usage. Al-Qurtubi relays from an-Nahhas that the second is used less and that the first is the more eloquent of the two. For the rarer form he quotes half a line from a poet: my companions have gone, and the dwellings have grieved me.",
+            "bn": "অর্থ একই থাকে। দুজন তাফসীরকারই বলেন, এ হলো আরবদের কথা বলার দুটি ধরন, হাযানা আর আহযানা। দুটিরই মানে কাউকে দুঃখ দেওয়া। বাগাভী বলেন, প্রথমটিই বেশি চলে। কুরতুবী নাহহাস থেকে জানান, দ্বিতীয়টির ব্যবহার কম, আর দুটির মধ্যে প্রথমটিই বেশি সাবলীল। কম চলা রূপটির নমুনা হিসেবে তিনি এক কবির আধখানা চরণ আনেন: আমার সঙ্গীরা চলে গেছে, আর ঘরবাড়িগুলো আমাকে দুঃখ দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Was Hurrying",
+          "bn": "কারা ছুটছিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says these were people of hypocrisy, who turned back on their heels. He gives two reports for it: Mujahid and Ibn Ishaq both say they are the hypocrites. Others answer differently. Ad-Dahhak, in al-Baghawi and al-Qurtubi, says they are the disbelievers of Quraysh. Ibn Kathir and al-Muyassar speak simply of the disbelievers. Al-Qurtubi also relays a view that the words are general and cover all of them. The verse itself gives no name, and the answers are left side by side here.",
+            "bn": "তাবারী বলেন, এরা মুনাফিকদের দলের লোক, যারা পেছন ফিরে চলে গিয়েছিল। এর পক্ষে তিনি দুটি বর্ণনা আনেন। মুজাহিদ ও ইবন ইসহাক দুজনেই বলেন, এরা মুনাফিক। অন্যদের উত্তর আলাদা। বাগাভী ও কুরতুবীর উদ্ধৃতিতে দাহহাক বলেন, এরা কুরাইশের কাফির। ইবন কাসীর ও মুয়াসসার শুধু কাফিরদের কথা বলেন। কুরতুবী আরেকটি মতও আনেন, কথাটি ব্যাপক, সব কাফির এর মধ্যে পড়ে। আয়াত নিজে কারও নাম নেয়নি। উত্তরগুলো তাই এখানে পাশাপাশি রাখা হলো।"
+          },
+          {
+            "en": "Al-Qurtubi also gives three accounts of what lay behind the verse, none with a chain or a grading. In one, some people accepted Islam and then turned back out of fear of the idolaters, which distressed the Prophet ﷺ. Al-Kalbi speaks of the hypocrites and of Jewish leaders of that time who concealed his description in their scripture. In a third, it weighed on him that the People of the Scripture had not believed, because others said: if his word were true, they would have followed him. So none is taken here as an established occasion. The sister verse, 5:41, speaks of some, not of a whole people.",
+            "bn": "আয়াতটির পেছনে কী ছিল, তা নিয়ে কুরতুবী তিনটি বিবরণও দেন। কোনোটির সঙ্গেই সনদ বা মান উল্লেখ নেই। একটিতে আছে, কিছু লোক ইসলাম গ্রহণ করেছিল, তারপর মুশরিকদের ভয়ে ফিরে যায়, আর নবী ﷺ তাতে কষ্ট পান। কালবী বলেন মুনাফিকদের আর সে সময়ের ইহুদি নেতাদের কথা, যারা নিজেদের কিতাবে থাকা নবী ﷺ-এর বর্ণনা গোপন করেছিল। তৃতীয়টিতে আছে, আহলে কিতাব ঈমান না আনায় তাঁর মন ভারী হয়েছিল। কারণ অন্যরা বলত: তাঁর কথা সত্য হলে তো ওরাই তাঁকে মেনে নিত। তাই কোনোটিকেই এখানে প্রতিষ্ঠিত শানে নুযূল ধরা হচ্ছে না। একই রকম আয়াত ৫:৪১ কিছু লোকের কথা বলে, গোটা কোনো জাতির নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speed and Its Direction",
+          "bn": "গতি, আর তার দিক"
+        },
+        "p": [
+          {
+            "en": "What does it look like to hasten into disbelief? As-Sa'di looks inside the heart and finds strong desire. Al-Qurtubi looks at what was done: their hastening, he says, was backing one another against Muhammad ﷺ. Al-Baghawi, giving the view that they were the hypocrites, describes them as hastening into disbelief by lending their support to the disbelievers. As these two describe it, the verse is not about a person troubled by an honest question, or faith grown tired. It is about people who had taken a side and were working for it.",
+            "bn": "কুফরের দিকে ছুটে যাওয়া দেখতে কেমন? সা'দী তাকান অন্তরের ভেতরে, আর সেখানে পান প্রবল টান। কুরতুবী তাকান কাজের দিকে। তাঁর কথায়, তাদের ছুটে যাওয়া মানে মুহাম্মাদ ﷺ-এর বিরুদ্ধে একে অন্যকে মদদ দেওয়া। বাগাভী এদের মুনাফিক বলার মতটি আনতে গিয়ে বলেন, তারা কাফিরদের সাহায্য করে কুফরের দিকে ছুটত। এ দুজনের বর্ণনা ধরলে আয়াতটি এমন কারও কথা বলছে না, যার মনে খাঁটি কোনো প্রশ্ন জেগেছে, বা যার ঈমান ক্লান্ত হয়ে পড়েছে। বলছে তাদের কথা, যারা একটা পক্ষ বেছে নিয়ে তার হয়ে কাজ করছিল।"
+          },
+          {
+            "en": "The same verb has already appeared in this surah, pointing the other way. In 3:114 a group from among the People of the Scripture is praised because, among other things, they hasten in good deeds, yusari'una fi al-khayrat. The link is ours. Speed is not the fault. A heart hurries towards what it loves, and everything depends on what that is. The praise in 3:114 is also a reason not to turn 3:176 into a judgement on any community.",
+            "bn": "একই ক্রিয়া এ সূরায় আগেও এসেছে, তবে উল্টো দিকে মুখ করে। ৩:১১৪ আয়াতে আহলে কিতাবের একটি দলের প্রশংসা করা হয়েছে। তাদের গুণগুলোর একটি হলো, তারা ভালো কাজের দিকে ছুটে যায়, ইউসারিঊনা ফিল খাইরাত। যোগসূত্রটা আমাদের টানা। দোষ গতির নয়। অন্তর যা ভালোবাসে তার দিকেই ছোটে, আসল প্রশ্ন হলো সে কী ভালোবাসে। আর ৩:১১৪ আয়াতের ওই প্রশংসাও একটা কারণ, যার জন্য ৩:১৭৬ আয়াতকে কোনো সম্প্রদায়ের বিরুদ্ধে রায় বানানো চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Kingdom Loses Nothing",
+          "bn": "তাঁর রাজত্ব থেকে কিছুই যায় না"
+        },
+        "p": [
+          {
+            "en": "Innahum lan yadurru Allaha shay'an: they will never harm Allah at all. This is the reason the verse gives for its comfort, and at-Tabari sets it beside its mirror image. Had they hastened to faith, that would not have benefited Him, and in the same way their hastening to disbelief does not harm Him. Al-Qurtubi explains that they take nothing away from Allah's dominion and authority. The surah said this earlier of anyone who turns back on his heels (3:144). The next verse repeats the clause, and the reflection on 3:177 examines its wording.",
+            "bn": "ইন্নাহুম লাঁই ইয়াদুররুল্লাহা শাইআ: তারা কখনো আল্লাহর কিছুই ক্ষতি করতে পারবে না। সান্ত্বনার কারণ হিসেবে আয়াত এ কথাটিই বলে। তাবারী এর পাশে উল্টো ছবিটাও রাখেন। তারা যদি ঈমানের দিকে ছুটত, তাতে আল্লাহর কোনো লাভ হতো না। ঠিক তেমনি কুফরের দিকে ছোটায় তাঁর কোনো ক্ষতি নেই। কুরতুবী বলেন, আল্লাহর রাজত্ব ও কর্তৃত্ব থেকে তারা কিছুই কমাতে পারে না। যে পেছন ফিরে চলে যায়, তার বেলায় এ সূরা আগেই এ কথা বলেছে (৩:১৪৪)। পরের আয়াতেও বাক্যটি আবার আসে, আর ৩:১৭৭ আয়াতের আলোচনায় তার শব্দগুলো খুঁটিয়ে দেখা হয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi alone, among the commentators read here, brings a hadith, to explain this clause. In it the Prophet ﷺ relates the words of his Lord, through Abu Dharr (RA), and it stands in Sahih Muslim (2577). It is not about this verse in particular. Allah tells His servants that they can never reach the point of harming Him or of benefiting Him, and that if all of them had the most wicked heart found among them, His dominion would lose nothing by it. The first line is quoted in the reflection on 41:46, and the second in the reflection on 39:7.",
+            "bn": "এখানে পড়া তাফসীরকারদের মধ্যে কেবল কুরতুবীই একটি হাদীস আনেন, আর আনেন এ বাক্যটি বোঝাতে। আবু যর (রাঃ)-এর বর্ণনায় নবী ﷺ সেখানে তাঁর রবের কথা জানাচ্ছেন। হাদীসটি আছে সহীহ মুসলিমে (২৫৭৭)। এ আয়াত সম্পর্কে তা বলা হয়নি। আল্লাহ বান্দাদের জানিয়ে দেন, তাঁর ক্ষতি করার বা উপকার করার সাধ্য তাদের কোনোদিন হবে না। সবার অন্তর যদি তাদের সবচেয়ে পাপী মানুষটির অন্তরের মতোও হয়ে যায়, তাতেও তাঁর রাজত্বের কিছু কমবে না। প্রথম কথাটি উদ্ধৃত আছে ৪১:৪৬ আয়াতের আলোচনায়, দ্বিতীয়টি ৩৯:৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "A second explanation, which al-Qurtubi relays under the words it is said, brings the clause closer to the ground: they will not harm the friends of Allah by abandoning their support, since Allah is their helper. As-Sa'di writes in the same spirit: Allah helps His religion, supports His Messenger and carries out His command without them. They work only to harm themselves, he adds, losing faith in this world and meeting a painful punishment in the next. Al-Muyassar names the loss: they deprive themselves of the sweetness of faith and of a great reward.",
+            "bn": "কুরতুবী 'বলা হয়' বলে দ্বিতীয় একটি ব্যাখ্যা আনেন, যা কথাটিকে মাটির আরও কাছে নিয়ে আসে। সাহায্য বন্ধ করে দিয়ে তারা আল্লাহর বন্ধুদের কোনো ক্ষতি করতে পারবে না, কারণ আল্লাহই তাঁদের সাহায্যকারী। সা'দীর কথার সুরও এমন। ওদের ছাড়াই আল্লাহ তাঁর দ্বীনকে সাহায্য করেন, রাসূলকে শক্তি দেন, নিজের হুকুম কার্যকর করেন। তিনি আরও বলেন, তারা কেবল নিজেদেরই ক্ষতি করছে: দুনিয়ায় ঈমান হারাচ্ছে, আর আখিরাতে পাচ্ছে যন্ত্রণাদায়ক শাস্তি। মুয়াসসার বলে দেয় কী হারাল: ঈমানের মিষ্টতা আর বিরাট সওয়াব থেকে তারা নিজেদেরই বঞ্চিত করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Share That Was Lost",
+          "bn": "যে অংশ হাতছাড়া হলো"
+        },
+        "p": [
+          {
+            "en": "Yuridu Allahu alla yaj'ala lahum hazzan fi al-akhirah: Allah intends to give them no share in the Hereafter. Hazz is a portion, and al-Qurtubi adds that it also means good fortune; a fortunate man is called mahzuz. At-Tabari and al-Baghawi take the share to be a portion of the Hereafter's reward, and al-Qurtubi a portion in Paradise. Ibn Ishaq, in at-Tabari's report, explains it as Allah bringing their deeds to nothing. We may set 47:32 beside that, where the same two thoughts meet: they will never harm Allah at all, and He will bring their deeds to nothing.",
+            "bn": "ইউরীদুল্লাহু আল্লা ইয়াজ'আলা লাহুম হাযযান ফিল আখিরাহ: আল্লাহ চান, আখিরাতে তাদের জন্য কোনো অংশ রাখবেন না। হাযয মানে অংশ। কুরতুবী যোগ করেন, এর আরেক অর্থ সৌভাগ্য, আর ভাগ্যবান মানুষকে বলে মাহযূয। তাবারী ও বাগাভীর মতে এ হলো আখিরাতের সওয়াবের অংশ, কুরতুবীর মতে জান্নাতের অংশ। তাবারীর আনা বর্ণনায় ইবন ইসহাক বলেন, আল্লাহ তাদের আমল নিষ্ফল করে দেবেন। এর পাশে আমরা ৪৭:৩২ আয়াতটি রাখতে পারি, যেখানে এ দুটি কথাই একসঙ্গে এসেছে: তারা কখনো আল্লাহর কিছুই ক্ষতি করতে পারবে না, আর তিনি তাদের আমল নিষ্ফল করে দেবেন।"
+          },
+          {
+            "en": "How do the commentators speak of Allah's will here? At-Tabari and al-Baghawi say that because of it He withheld His help from them, and so they hastened into disbelief. Ibn Kathir calls it His wisdom concerning them, by His will and power. Al-Muyassar gives a reason on their side: they turned away from the call of truth. As-Sa'di says Allah did not grant them success, out of justice and wisdom, knowing that they would not accept right guidance, because of their corrupt character and bad intent. Al-Qurtubi finds in it a plain text that good and evil are by the will of Allah.",
+            "bn": "এখানে আল্লাহর ইচ্ছা নিয়ে তাফসীরকারেরা কীভাবে কথা বলেন? তাবারী ও বাগাভী বলেন, এ কারণেই তিনি তাদের সাহায্য করা ছেড়ে দিয়েছেন, ফলে তারা কুফরের দিকে ছুটেছে। ইবন কাসীর একে বলেন তাদের ব্যাপারে আল্লাহর হিকমত, যা তাঁর ইচ্ছা ও কুদরতে ঘটে। মুয়াসসার কারণ দেখায় তাদের দিক থেকে: তারা সত্যের ডাক থেকে মুখ ফিরিয়ে নিয়েছিল। সা'দী বলেন, আল্লাহ তাদের তাওফীক দেননি ইনসাফ ও হিকমতের কারণে। তিনি জানতেন, চরিত্রের নষ্টামি আর মন্দ উদ্দেশ্যের জন্য তারা সঠিক পথ মেনে নেবে না। কুরতুবী এতে স্পষ্ট দলিল পান যে ভালো-মন্দ সবই আল্লাহর ইচ্ছায়।"
+          },
+          {
+            "en": "These words are reported as they stand, and no argument is built on them. The verse closes: and for them is a great punishment, which at-Tabari explains as the punishment of the Fire. One comparison is ours. In 28:79 admirers of Qarun say that he has a great share, hazz 'azim, and they mean a share of this world. Here the share is gone, and only the punishment is called 'azim, great. A person can look fortunate to everyone watching and hold nothing that lasts.",
+            "bn": "কথাগুলো এখানে যেমন আছে তেমনই তুলে দেওয়া হলো, এর উপর কোনো যুক্তি দাঁড় করানো হচ্ছে না। এরপর আয়াত শেষ হয় এভাবে: আর তাদের জন্য আছে মহাশাস্তি। তাবারীর ব্যাখ্যায় তা জাহান্নামের আগুনের শাস্তি। একটা তুলনা আমাদের নিজের। ২৮:৭৯ আয়াতে কারূনের ভক্তরা বলে, তার আছে বিরাট অংশ, হাযযিন আযীম। তারা বোঝায় দুনিয়ার অংশ। এখানে অংশটাই নেই, আযীম বা 'মহা' বলা হয়েছে শুধু শাস্তিকে। যারা দেখছে তাদের সবার চোখে কেউ ভাগ্যবান হতে পারে, অথচ টিকে থাকার মতো কিছুই তার হাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Someone You Love Walks Away",
+          "bn": "আপন কেউ যখন দূরে সরে যায়"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verse describes people who hastened into disbelief in the time of the Prophet ﷺ, and it comforts the one who grieved over them. It licenses nothing against any living person or community. It gives nobody the right to say of a relative, a neighbour or a stranger that they have no share in the Hereafter. That judgement belongs to Allah. What the verse lifts from the Prophet ﷺ is the weight of sorrow. It does not ask him to stop wanting good for people.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। নবী ﷺ-এর যুগে যারা কুফরের দিকে ছুটেছিল, আয়াতটি তাদের বর্ণনা দেয়, আর যিনি তাদের জন্য দুঃখ পেয়েছিলেন তাঁকে সান্ত্বনা দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আত্মীয়, প্রতিবেশী বা অচেনা কারও সম্পর্কে 'আখিরাতে তার কোনো অংশ নেই' বলার অধিকারও এ আয়াত কাউকে দেয় না। সে ফয়সালা আল্লাহর। আয়াতটি নবী ﷺ-এর উপর থেকে দুঃখের ভার নামিয়ে দেয়। মানুষের ভালো চাওয়া বন্ধ করতে বলে না।"
+          },
+          {
+            "en": "As-Sa'di draws the practical lesson at 18:6, where the Prophet ﷺ is comforted in similar words. Whoever calls people to Allah, he says, must convey the message and use every means that leads to guidance, relying on Allah in it. If they are guided, that is well. If not, he should not grieve, for such sorrow weakens the soul, tears down its strength and brings no benefit. Let him go on with his work; what lies beyond it is outside his power.",
+            "bn": "এর কাজের শিক্ষাটা সা'দী বলেন ১৮:৬ আয়াতে, যেখানে নবী ﷺ-কে প্রায় একই কথায় সান্ত্বনা দেওয়া হয়েছে। তিনি বলেন, যে মানুষকে আল্লাহর দিকে ডাকে, তার কাজ হলো বাণী পৌঁছে দেওয়া, আর হিদায়াতের পথে নেয় এমন সব উপায়ে চেষ্টা করা, ভরসা রেখে আল্লাহর উপর। তারা হিদায়াত পেলে তো ভালোই। না পেলে সে যেন দুঃখ না করে। কারণ এমন দুঃখ মনকে দুর্বল করে, শক্তি ভেঙে দেয়, কোনো উপকারে আসে না। যে কাজ তাকে দেওয়া হয়েছে, সে তা করে যাক। এর বাইরে যা আছে, তা তার সাধ্যের বাইরে।"
+          },
+          {
+            "en": "Many of us have someone: a grown child, a brother, an old friend who changes the subject whenever Allah is mentioned. This verse does not tell us to feel nothing. Allah's religion is in no danger from their distance, so we need not speak to them in panic or anger. We can say a kind word, keep the door open, make du'a, and leave the rest with the One who guides. Then one question remains. If hearts hurry towards what they love, what has mine been hurrying towards this week?",
+            "bn": "আমাদের অনেকেরই এমন কেউ আছে: বড় হয়ে যাওয়া সন্তান, ভাই, কিংবা পুরোনো কোনো বন্ধু, আল্লাহর কথা উঠলেই যে প্রসঙ্গ বদলে ফেলে। এ আয়াত আমাদের অনুভূতিহীন হতে বলে না। তাদের দূরে থাকায় আল্লাহর দ্বীনের কোনো বিপদ নেই। তাই ভয়ে অস্থির হয়ে বা রেগে গিয়ে তাদের সঙ্গে কথা বলার দরকার নেই। আমরা একটা ভালো কথা বলতে পারি, দরজা খোলা রাখতে পারি, দোয়া করতে পারি। বাকিটা ছেড়ে দিতে পারি তাঁর হাতে, যিনি পথ দেখান। এরপর নিজের জন্য একটা প্রশ্ন থেকে যায়। অন্তর যা ভালোবাসে তার দিকেই যদি ছোটে, তবে এ সপ্তাহে আমার অন্তর কোন দিকে ছুটেছে?"
+          }
+        ]
+      }
+    ]
+  },
   "3:177": {
     "sections": [
       {
