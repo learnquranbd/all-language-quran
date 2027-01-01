@@ -447,6 +447,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "111:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Second Person Enters",
+          "bn": "সূরায় এবার দ্বিতীয়জন"
+        },
+        "p": [
+          {
+            "en": "Wa-mra'atuhu hammalata al-hatab: and his wife, the carrier of firewood. The verse has three Arabic words: wa-mra'atuhu, and his wife; hammalata, carrier; and al-hatab, firewood. Until now the surah has spoken of one man, his hands, his wealth and his fire. Here a second person enters, and she is not named. She is placed by two things only: whose wife she is, and what she carries. The commentators spend most of their words on the second, because firewood can be a thing in the arms or a figure of speech.",
+            "bn": "ওয়ামরাআতুহু হাম্মালাতাল হাতাব: আর তার স্ত্রী, যে লাকড়ি বহন করে। আয়াতে আরবি শব্দ তিনটি। ওয়ামরাআতুহু মানে আর তার স্ত্রী, হাম্মালাতা বহনকারিণী, আল-হাতাব লাকড়ি। এতক্ষণ সূরার কথা ছিল একজন পুরুষকে নিয়ে: তার হাত, তার সম্পদ, তার আগুন। এবার আসে দ্বিতীয় একজন, তবে নাম ছাড়া। তাকে চেনানো হয় শুধু দুটি কথায়: সে কার স্ত্রী, আর সে কী বয়ে বেড়ায়। তাফসীরকারেরা বেশি কথা বলেছেন দ্বিতীয়টি নিয়ে। কারণ লাকড়ি হাতে ধরা জিনিসও হতে পারে, আবার কথার উপমাও হতে পারে।"
+          },
+          {
+            "en": "They tell us who she was. Al-Baghawi calls her Umm Jamil, daughter of Harb ibn Umayya and sister of Abu Sufyan (RA). Ibn Kathir gives her name as Arwa and counts her among the leading women of Quraysh, then adds the line that matters for this verse: she was a help to her husband in his disbelief, his denial and his obstinacy. As-Sa'di describes a partnership. She too was severe in harming the Messenger of Allah ﷺ, and she and her husband helped each other in sin and aggression.",
+            "bn": "সে কে ছিল, তাফসীরকারেরা তা জানান। বাগাভী বলেন, সে উম্মু জামীল, হারব ইবন উমাইয়ার মেয়ে, আবু সুফিয়ান (রাঃ)-এর বোন। ইবন কাসীর তার নাম দেন আরওয়া, আর তাকে গণ্য করেন কুরাইশের নেতৃস্থানীয় নারীদের মধ্যে। তারপর এ আয়াতের জন্য জরুরি কথাটি বলেন: স্বামীর কুফর, অস্বীকার আর জেদে সে ছিল তার সহায়। সা'দী আঁকেন দুজনের জোট বাঁধার ছবি। রাসূলুল্লাহ ﷺ-কে কষ্ট দেওয়ায় সে-ও ছিল কঠোর, আর গুনাহ ও সীমালঙ্ঘনে স্বামী-স্ত্রী একে অন্যকে সাহায্য করত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Joined to Him or Standing Alone",
+          "bn": "আগের বাক্যের সঙ্গে, না আলাদা"
+        },
+        "p": [
+          {
+            "en": "How does this verse hang on 111:3? At-Tabari reads straight across: Abu Lahab and his wife, the carrier of firewood, will burn in a fire of flame. The Muyassar does the same: he will enter a blazing fire, he and his wife. Al-Qurtubi allows this, and allows another reading in which a new sentence begins with her. Its news is then either that she is the carrier of firewood, or that a rope is on her neck, as 111:5 says.",
+            "bn": "১১১:৩-এর সঙ্গে এ আয়াতের যোগ কোথায়? তাবারী একটানে পড়েন: আবু লাহাব আর তার লাকড়ি বহনকারিণী স্ত্রী শিখাময় আগুনে জ্বলবে। মুয়াসসারও তাই বলে: সে জ্বলন্ত আগুনে ঢুকবে, সে আর তার স্ত্রী। কুরতুবী এ পাঠের সুযোগ রাখেন, আবার আরেকটি পাঠও দেখান, যেখানে স্ত্রীকে দিয়ে শুরু হয় নতুন বাক্য। তখন তার খবরটা হয় এই যে সে লাকড়ি বহন করে, নয়তো এই যে তার গলায় দড়ি, যেমনটা ১১১:৫ বলে।"
+          },
+          {
+            "en": "The middle word was read two ways. With the ending u, hammalatu, it describes her or gives the news about her; al-Qurtubi calls this the reading of the generality, and al-Baghawi gives it to all the readers except 'Asim. With the ending a, hammalata, as it is written above, both give it to 'Asim and explain it as an expression of blame. Al-Qurtubi spells out the effect: it is as though she had become known for it, so the description comes to blame her and not merely to identify her. Both compare the word mal'unin, accursed, in 33:61.",
+            "bn": "মাঝের শব্দটি দুভাবে পড়া হয়েছে। শেষে পেশ দিয়ে হাম্মালাতু পড়লে তা তার বিবরণ, কিংবা তার সম্পর্কে খবর। কুরতুবী একে বলেন অধিকাংশের পাঠ, আর বাগাভীর মতে আসিম ছাড়া বাকি সব কারী এভাবে পড়েছেন। শেষে যবর দিয়ে হাম্মালাতা, যেমনটা উপরে লেখা আছে, দুজনেই আসিমের পাঠ বলে জানান, আর বলেন এতে নিন্দা প্রকাশ পায়। এর প্রভাবটা কুরতুবী খুলে বলেন: যেন এ কাজের জন্যই সে পরিচিত হয়ে গিয়েছিল। তাই কথাটা এসেছে নিন্দা করতে, শুধু চিনিয়ে দিতে নয়। তুলনায় দুজনেই আনেন ৩৩:৬১ আয়াতের মালঊনীন, অর্থাৎ অভিশপ্ত, শব্দটি।"
+          },
+          {
+            "en": "At-Tabari reports the same two endings and says that both were related from 'Asim. For the a-ending he too gives blame as the reason, with a second, grammatical possibility beside it. His own preference was for the u-ending, which he judged the more eloquent and the one on which the readers agreed. That is his own weighing; al-Baghawi and al-Qurtubi pass on the a-ending without any objection. What shifts between the two is the tone. One tells us what she is, and the other says it as a reproach.",
+            "bn": "তাবারীও এই দুই পাঠের কথা বলেন, আর জানান আসিম থেকে দুটিই বর্ণিত। যবরের কারণ হিসেবে তিনিও নিন্দার কথা বলেন, পাশে ব্যাকরণের আরেকটি সম্ভাবনাও রাখেন। তাঁর নিজের পছন্দ পেশের পাঠ। তাঁর বিচারে সেটি বেশি প্রাঞ্জল, আর কারীরা সেটির উপর একমত। এ তাঁর নিজের বিবেচনা। বাগাভী আর কুরতুবী যবরের পাঠটি কোনো আপত্তি ছাড়াই বর্ণনা করেন। দুই পাঠে বদলায় কেবল সুর। একটিতে জানা যায় সে কী, অন্যটিতে সেই কথাই আসে তিরস্কার হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thorns Laid by Night",
+          "bn": "রাতের আঁধারে বিছানো কাঁটা"
+        },
+        "p": [
+          {
+            "en": "The first explanation takes the wood as real. Al-Baghawi gives it from Ibn Zayd and ad-Dahhak: she used to carry thorns and thorny branches and throw them in the path of the Messenger of Allah ﷺ and his Companions, to wound them. He adds that this is also 'Atiyya's narration from Ibn 'Abbas (RA). In at-Tabari, Ibn Zayd says she did it at night, and at-Tabari's own summary of the view gives the purpose: that the thorns should enter his foot when he went out to pray. The Muyassar builds the same act into its paraphrase.",
+            "bn": "প্রথম ব্যাখ্যায় কাঠটা সত্যিকারের। বাগাভী এটি আনেন ইবন যায়দ আর দাহহাক থেকে: সে কাঁটা আর কাঁটাওয়ালা ডাল বয়ে এনে রাসূলুল্লাহ ﷺ ও তাঁর সাহাবীদের পথে ফেলত, যাতে তাঁরা জখম হন। তিনি যোগ করেন, ইবন আব্বাস (রাঃ) থেকে আতিয়্যার বর্ণনাও এটাই। তাবারীর কাছে ইবন যায়দ বলেন, কাজটা সে করত রাতে। আর মতটির সারকথা বলতে গিয়ে তাবারী উদ্দেশ্যটাও জানান: তিনি নামাজে বের হলে যেন কাঁটা তাঁর পায়ে বেঁধে। মুয়াসসারও তার ভাষ্যে এই কাজের কথাই রাখে।"
+          },
+          {
+            "en": "Others add detail. Al-Qurtubi quotes Murra al-Hamdani: every day she came with a bundle of thorns and threw it on the path of the Muslims. At-Tabari carries from 'Atiyya al-Jadali that it was as though the Prophet ﷺ were treading on a heap of sand, and al-Qurtubi has ar-Rabi' say that he trod on it as if on silk. Neither names anyone who saw it, so these are passed on as sayings of early scholars and no more. At-Tabari also relays from Yazid ibn Zayd that the surah came down over these thorns, with no grading; the better-known occasions are set out at 111:1.",
+            "bn": "আরও কিছু খুঁটিনাটি আসে অন্যদের কথায়। কুরতুবী মুররা আল-হামদানীর কথা আনেন: প্রতিদিন সে এক বোঝা কাঁটা এনে মুসলিমদের পথে ফেলত। তাবারী আতিয়্যা আল-জাদালী থেকে বর্ণনা করেন, নবী ﷺ যেন বালির ঢিবির উপর পা ফেলতেন। কুরতুবীর কাছে রবী' বলেন, তিনি তার উপর পা রাখতেন রেশমে পা রাখার মতো। নিজের চোখে দেখেছেন এমন কারও নাম দুজনের কেউ বলেন না। তাই এগুলো প্রথম যুগের আলেমদের উক্তি হিসেবেই এখানে এল, তার বেশি নয়। ইয়াযীদ ইবন যায়দ থেকে তাবারী আরও বর্ণনা করেন, এই কাঁটার ঘটনাতেই সূরাটি নাজিল হয়। তার মান তিনি বলেননি। বেশি পরিচিত প্রেক্ষাপটগুলো আছে ১১১:১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kindling Carried Between People",
+          "bn": "মানুষের মাঝে আগুনের কাঠ"
+        },
+        "p": [
+          {
+            "en": "The second explanation takes the wood as talk. Al-Baghawi gives it from Qatada, Mujahid and as-Suddi: she went about with tale-bearing, carried people's talk, cast enmity among them and lit its fire as a fire is lit. At-Tabari carries tale-bearing from 'Ikrima, Mujahid, Qatada and Sufyan, and in one of Qatada's wordings she gathered talk as one gathers firewood. Al-Qurtubi and al-Baghawi both quote the Arab idiom behind it, so-and-so gathers wood against so-and-so, which is said when someone stirs up trouble against another.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় কাঠ মানে কথা। বাগাভী এটি আনেন কাতাদা, মুজাহিদ আর সুদ্দী থেকে: সে চোগলখুরি করে বেড়াত, একের কথা অন্যের কাছে নিত, মানুষের মধ্যে শত্রুতা ঢুকিয়ে দিত, আর আগুন জ্বালানোর মতো করে সেই শত্রুতা জ্বালিয়ে তুলত। তাবারী চোগলখুরির অর্থটি বর্ণনা করেন ইকরিমা, মুজাহিদ, কাতাদা ও সুফিয়ান থেকে। কাতাদার একটি বর্ণনায় আছে, সে কথা কুড়াত, যেমন লোকে লাকড়ি কুড়ায়। এর পেছনে আরবদের যে বাগধারা, কুরতুবী আর বাগাভী দুজনেই তা উদ্ধৃত করেন: অমুক অমুকের বিরুদ্ধে লাকড়ি কুড়াচ্ছে। কেউ কারও বিরুদ্ধে উসকানি দিলে এ কথা বলা হয়।"
+          },
+          {
+            "en": "Al-Qurtubi adds a line of verse about a woman who never walked among the clan with moist wood. It means, he says, that she did not go about with tales, and the wood is called moist to suggest smoke, which is a further evil. He also passes on the advice of Aktham ibn Sayfi to his sons: beware of tale-bearing, for it is a burning fire, and the tale-bearer does in an hour what a sorcerer does not do in a month. Ma'arif al-Qur'an says what this woman carried: private matters of the Prophet ﷺ and his Companions, in order to stir up trouble.",
+            "bn": "কুরতুবী কবিতার একটি পঙ্‌ক্তিও আনেন, এমন এক নারীকে নিয়ে যে গোত্রের মধ্যে কখনো ভেজা কাঠ নিয়ে হাঁটেনি। তিনি বলেন, এর মানে সে চোগলখুরি করে বেড়াত না। আর কাঠকে ভেজা বলা হয়েছে ধোঁয়া বোঝাতে, যা অনিষ্টের উপর আরও অনিষ্ট। ছেলেদের প্রতি আকসাম ইবন সাইফীর উপদেশও তিনি শোনান: চোগলখুরি থেকে দূরে থেকো, কারণ তা জ্বালিয়ে দেওয়া আগুন। জাদুকর এক মাসে যা পারে না, চোগলখোর তা এক ঘণ্টায় করে ফেলে। এই নারী কী বয়ে বেড়াত, মাআরিফুল কুরআন তা বলে দেয়: নবী ﷺ ও সাহাবীদের ব্যক্তিগত ব্যাপার, গোলমাল বাধানোর জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Name in Two Lists",
+          "bn": "যে নাম দুই দলেই"
+        },
+        "p": [
+          {
+            "en": "The two lists of names are not as separate as they look. Al-Qurtubi puts Ibn 'Abbas (RA) first among those who said tale-bearing, and further down puts him with those who said thorns. At-Tabari's chain to Ibn 'Abbas holds both in one report: she threw thorns on the Prophet's ﷺ path to wound him and his Companions, and then, and it is said: one who carries talk about. Qatada also appears twice in al-Qurtubi, once for tale-bearing and once for a taunt about poverty, which comes below.",
+            "bn": "নামের দুই তালিকা দেখতে যতটা আলাদা, আসলে ততটা নয়। যাঁরা চোগলখুরির কথা বলেছেন, কুরতুবী তাঁদের সবার আগে রাখেন ইবন আব্বাস (রাঃ)-কে। আবার কিছুটা পরে তাঁকেই রাখেন কাঁটার মতের সঙ্গে। তাবারীর সনদে ইবন আব্বাসের একই বর্ণনায় দুটো কথাই আছে: নবী ﷺ ও তাঁর সাহাবীদের জখম করতে সে তাঁর পথে কাঁটা ফেলত। তারপর আছে: আর বলা হয়, যে কথা বয়ে বেড়ায়। কুরতুবীর কাছে কাতাদার নামও আসে দুবার, একবার চোগলখুরিতে, আরেকবার দারিদ্র্য নিয়ে খোঁটার কথায়, যা একটু পরেই আসছে।"
+          },
+          {
+            "en": "At-Tabari chooses. Nearest to correct, in his view, is that she carried thorns and threw them in the Prophet's ﷺ path, because that is the most apparent meaning of the words. Ibn Kathir, in his comment on 111:5, lists those who said tale-bearing, among them Mujahid, 'Ikrima and al-Hasan, then those who said thorns, then the taunt about poverty, and ends: the sound one is the first, and Allah knows best. Ma'arif al-Qur'an gives the two main groups without choosing. The difference is left standing here.",
+            "bn": "তাবারী একটি মত বেছে নেন। তাঁর কাছে বেশি সঠিক হলো, সে কাঁটা বয়ে এনে নবী ﷺ-এর পথে ফেলত, কারণ শব্দগুলোর সবচেয়ে প্রকাশ্য অর্থ এটাই। ইবন কাসীর ১১১:৫-এর আলোচনায় আগে বলেন চোগলখুরির মতের লোকদের কথা, যাঁদের মধ্যে আছেন মুজাহিদ, ইকরিমা ও হাসান। তারপর আনেন কাঁটার মত, তারপর দারিদ্র্যের খোঁটা। শেষে বলেন: প্রথমটিই সঠিক, আর আল্লাহই ভালো জানেন। মাআরিফুল কুরআন প্রধান দুই দলের কথা জানায়, কোনোটি বেছে নেয় না। মতভেদটি এখানেও যেমন আছে তেমনই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Taunt, a Load, a Fuel",
+          "bn": "খোঁটা, বোঝা আর জ্বালানি"
+        },
+        "p": [
+          {
+            "en": "Three more readings are recorded. In the first, from Qatada and others in al-Qurtubi, she used to taunt the Prophet ﷺ with poverty; then, for all her wealth, she carried firewood on her own back out of miserliness, and was reproached for that. At-Tabari knows a form of it from some he does not name: she taunted him with poverty and used to gather wood, so she was reproached with gathering it.",
+            "bn": "আরও তিনটি ব্যাখ্যা পাওয়া যায়। প্রথমটি কুরতুবী আনেন কাতাদা ও অন্যদের থেকে। সে নবী ﷺ-কে দারিদ্র্যের খোঁটা দিত। অথচ এত সম্পদ থাকতেও কৃপণতার কারণে নিজের পিঠে লাকড়ি বইত, তাই কৃপণতার কথা তুলেই তাকে লজ্জা দেওয়া হলো। এর একটি রূপ তাবারীও জানান, কারও নাম না বলে: সে তাঁকে দারিদ্র্যের খোঁটা দিত, আর নিজে লাকড়ি কুড়াত, তাই লাকড়ি কুড়ানোর কথা বলেই তাকে লজ্জা দেওয়া হলো।"
+          },
+          {
+            "en": "Sa'id ibn Jubayr heard a different load: carrier of sins. Al-Baghawi and al-Qurtubi both give the proof from 6:31, they carry their burdens on their backs, and al-Qurtubi adds the saying, so-and-so gathers wood on his own back. As-Sa'di describes her in the same way when he reaches 111:5, heaping burdens on her back like someone gathering firewood. Here the wood is piled up against no one but its carrier.",
+            "bn": "সাঈদ ইবন জুবাইর শুনেছেন অন্য এক বোঝার কথা: গুনাহ বহনকারিণী। এর দলিল হিসেবে বাগাভী ও কুরতুবী দুজনেই দেন ৬:৩১ আয়াতের কথা, তারা নিজেদের বোঝা পিঠে বহন করে। কুরতুবী সঙ্গে আনেন আরবদের একটি কথা: অমুক নিজের পিঠে লাকড়ি জড়ো করছে। ১১১:৫-এ এসে সা'দীও তার ছবি এভাবেই আঁকেন। লাকড়ি কুড়ানো মানুষের মতো সে পিঠে গুনাহের বোঝা জমাচ্ছে। এ অর্থে কাঠ জমছে অন্য কারও বিরুদ্ধে নয়, যে বইছে তারই বিরুদ্ধে।"
+          },
+          {
+            "en": "The last reading looks ahead. Ibn Kathir says that because she helped her husband in his disbelief, she will help in his punishment on the Day of Resurrection: she will carry the wood and throw it on him, to add to what he is in. Al-Baghawi allows this sense for the u-ending, carrier of firewood in the Fire as well. Al-Qurtubi records it and calls it far-fetched. As-Sa'di keeps it as an alternative at 111:5.",
+            "bn": "শেষ ব্যাখ্যাটি তাকায় সামনের দিকে। ইবন কাসীর বলেন, স্বামীর কুফরে সে সহায় ছিল, তাই কিয়ামতের দিন তার আযাবেও সে সহায় হবে। সে কাঠ বয়ে এনে তার উপর ফেলবে, যাতে তার শাস্তি আরও বাড়ে। পেশের পাঠে বাগাভী এ অর্থের সুযোগ রাখেন: আগুনেও সে লাকড়ি বহনকারিণী। কুরতুবী মতটি উল্লেখ করেন, তবে বলেন এটি দূরবর্তী অর্থ। সা'দী ১১১:৫-এ একে বিকল্প হিসেবে রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hadith on Carried Talk",
+          "bn": "বয়ে বেড়ানো কথা নিয়ে হাদিস"
+        },
+        "p": [
+          {
+            "en": "In the commentaries read here, no saying of the Prophet ﷺ explains this verse. What al-Qurtubi and Ma'arif al-Qur'an bring is a general warning, not about this woman: that the tale-bearer will not enter Paradise. Ma'arif places it in the two Sahihs, and it stands in Sahih Muslim 105 and Sahih al-Bukhari 6056 from Hudhayfah (RA). The reflection on 68:11 quotes it, along with the hadith of the two graves, and the wording is left to that page.",
+            "bn": "এখানে পড়া তাফসীরগুলোতে নবী ﷺ-এর এমন কোনো বাণী নেই, যা এ আয়াতের ব্যাখ্যা দেয়। কুরতুবী ও মাআরিফুল কুরআন যা আনেন তা সাধারণ সতর্কবাণী, এই নারীকে নিয়ে নয়: চোগলখোর জান্নাতে যাবে না। মাআরিফ বলে এটি দুই সহীহ গ্রন্থে আছে। হুযাইফা (রাঃ) থেকে হাদিসটি আছে সহীহ মুসলিমের ১০৫ ও সহীহ বুখারীর ৬০৫৬ নম্বরে। ৬৮:১১ আয়াতের আলোচনায় এটি দুই কবরের হাদিসসহ উদ্ধৃত হয়েছে, তাই পূর্ণ ভাষ্য সেই পাতার জন্যই থাকল।"
+          },
+          {
+            "en": "One more narration, also general and not attached to this verse, says what such talk is. In Sahih Muslim 2606, 'Abdullah ibn Mas'ud (RA) said: \"Muhammad ﷺ said: Shall I not tell you what al-'adh is? It is tale-bearing, the talk passed between people. And Muhammad ﷺ said: A man speaks the truth until he is written down as truthful, and he lies until he is written down as a liar.\" (our translation) Its first half names the very act that the second explanation finds in this verse: talk carried from one person to the next.",
+            "bn": "আরেকটি হাদিস জানায় এমন কথা আসলে কী। এটিও সাধারণ বর্ণনা, এ আয়াতের সঙ্গে জুড়ে দেওয়া নয়। সহীহ মুসলিমের ২৬০৬ নম্বরে আবদুল্লাহ ইবন মাসঊদ (রাঃ) বলেন: \"মুহাম্মাদ ﷺ বলেছেন: আমি কি তোমাদের জানাব না, আল-আদহ কী? তা হলো চোগলখুরি, মানুষের মধ্যে চালাচালি করা কথা। আর মুহাম্মাদ ﷺ বলেছেন: মানুষ সত্য বলতে থাকে, একসময় তাকে সত্যবাদী লেখা হয়। আর সে মিথ্যা বলতে থাকে, একসময় তাকে মিথ্যাবাদী লেখা হয়।\" (আমাদের অনুবাদ) দ্বিতীয় ব্যাখ্যা এ আয়াতে যে কাজটি দেখে, হাদিসের প্রথম অংশ ঠিক তারই নাম দেয়: একজনের কথা আরেকজনের কাছে বয়ে নেওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi also tells how 'Ata' ibn as-Sa'ib asked ash-Sha'bi about a report on the tale-bearer, given there without a source and so only mentioned here. Ash-Sha'bi answered with a question: is blood shed, is wealth plundered, are great troubles stirred up, except because of tale-bearing? That is an early scholar's remark and not a hadith. It shows why firewood suits the act. The one who carries the stick may walk away, and the house still burns.",
+            "bn": "কুরতুবী আরও জানান, চোগলখোর সম্পর্কে একটি বর্ণনা নিয়ে আতা ইবনুস সাইব শা'বীকে প্রশ্ন করেছিলেন। বর্ণনাটির কোনো উৎস সেখানে দেওয়া নেই, তাই এখানে শুধু উল্লেখ করা হলো। শা'বী জবাব দেন পাল্টা প্রশ্নে: চোগলখুরি ছাড়া আর কিসের জন্য রক্ত ঝরে, সম্পদ লুট হয়, বড় বড় গোলমাল বাধে? এ প্রথম যুগের একজন আলেমের কথা, হাদিস নয়। লাকড়ির উপমা এ কাজে কেন মানায়, তা এতে বোঝা যায়। যে কাঠি বয়ে আনে সে হয়তো চলে যায়, কিন্তু ঘরটা পুড়তেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Her Own Deeds, Nobody Else's",
+          "bn": "কাজ তার, দায়ও তারই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one woman of the Prophet's ﷺ own time, and it describes only what the text describes. It licenses nothing against any living person or community. It is no charge against women or wives, no judgement on her kin or descendants, and no name to hang on a neighbour who talks. The idiom the commentators quote is said of a man, and the tale-bearer described in 68:11 is a man. The fault belongs to neither sex.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর সময়ের একজন নারীর কথা বলে, আর যা বলে শুধু তা-ই বলে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। এটি নারীদের বা স্ত্রীদের বিরুদ্ধে অভিযোগ নয়, তার আত্মীয় বা বংশধরদের সম্পর্কে রায়ও নয়। পাশের বাড়ির যে মানুষটি বেশি কথা বলে, তার গায়ে সেঁটে দেওয়ার মতো কোনো নামও এটি নয়। তাফসীরকারেরা যে বাগধারা আনেন, তা বলা হয় পুরুষকে নিয়ে। ৬৮:১১ আয়াতে বর্ণিত চোগলখোরও একজন পুরুষ। দোষটা নারীরও নয়, পুরুষেরও নয়, দোষ কাজটার।"
+          },
+          {
+            "en": "Nor do the commentators blame her simply for being his wife; they give her deeds of her own. The Qur'an shows the same rule from other sides. In 66:10 the wives of Nuh (AS) and Lut (AS) gain nothing from righteous husbands, and in 66:11 the wife of Pharaoh is an example for those who believe. And 6:164 says it outright: no bearer of burdens bears the burden of another. Marriage neither saves nor condemns. Each person comes with what he or she has carried.",
+            "bn": "শুধু তার স্ত্রী বলেই তাফসীরকারেরা তাকে দোষী করেন না, তাঁরা তার নিজের কাজের কথা বলেন। কুরআন এই নিয়ম অন্য দিক থেকেও দেখায়। ৬৬:১০ আয়াতে নূহ (আঃ) ও লূত (আঃ)-এর স্ত্রীরা নেককার স্বামী পেয়েও কোনো উপকার পায়নি। আবার ৬৬:১১ আয়াতে ফিরআউনের স্ত্রী মুমিনদের জন্য দৃষ্টান্ত। আর ৬:১৬৪ সরাসরি বলে দেয়: কোনো বোঝা বহনকারী অন্যের বোঝা বইবে না। বিয়ে কাউকে বাঁচায় না, কাউকে ডোবায়ও না। প্রত্যেকে আসবে সে নিজে যা বয়েছে তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Putting the Stick Down",
+          "bn": "হাতের কাঠিটা নামিয়ে রাখা"
+        },
+        "p": [
+          {
+            "en": "Set side by side, most of these readings share one habit: leaving hurt where another person will meet it. A thorn laid in the dark, a remark carried to the wrong ear, a taunt about what someone lacks. Few of us will ever lay thorns on a road. Many of us have repeated a sentence that did the same work.",
+            "bn": "পাশাপাশি রাখলে দেখা যায়, বেশির ভাগ ব্যাখ্যায় স্বভাবটা একই: অন্য মানুষ যেখানে পা ফেলবে, সেখানে কষ্ট রেখে আসা। আঁধারে বিছানো কাঁটা, ভুল কানে পৌঁছে দেওয়া কথা, কারও অভাব নিয়ে খোঁটা। পথে কাঁটা বিছানোর মানুষ আমাদের মধ্যে কমই আছে। কিন্তু এমন কথা আমরা অনেকেই অন্যের কানে তুলেছি, যা কাঁটার কাজই করেছে।"
+          },
+          {
+            "en": "There is also the matter of helping. Ibn Kathir's word for her is 'awn, a help, and what she helped was a wrong. As-Sa'di's phrase, sin and aggression, is the phrase of 5:2, which forbids helping each other in exactly that and commands helping each other in goodness and mindfulness of Allah. So a home can ask what its people help each other to do. And before the next remark is passed on, I can ask what it is for, and put the stick down.",
+            "bn": "আছে সাহায্যের প্রশ্নটাও। ইবন কাসীর তার জন্য যে শব্দ আনেন তা আওন, অর্থাৎ সহায়। আর সে সহায় হয়েছিল অন্যায়ের। সা'দীর কথায় আছে গুনাহ ও সীমালঙ্ঘন, যা ৫:২ আয়াতেরই শব্দ। সেখানে ঠিক এ দুই কাজে একে অন্যকে সাহায্য করতে নিষেধ করা হয়েছে, আর আদেশ এসেছে নেকি ও তাকওয়ায় পরস্পরের সহায় হতে। তাই যেকোনো ঘরের মানুষ নিজেদের জিজ্ঞেস করতে পারে, আমরা একে অন্যকে কিসে সাহায্য করছি। আর পরের কথাটা কারও কানে তোলার আগে আমিও ভাবতে পারি, এটা কেন বলছি, তারপর হাতের কাঠিটা নামিয়ে রাখতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "111:5": {
     "sections": [
       {

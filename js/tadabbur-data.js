@@ -75981,6 +75981,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Put a plain question to whatever you depend on. If it cannot answer you or even help itself, let its silence turn you back to Allah, who hears.",
     "lessonBn": "যার উপর ভরসা করে আছেন, তাকে একটা সোজা প্রশ্ন করে দেখুন। সে যদি জবাব দিতে না পারে, নিজেকেও বাঁচাতে না পারে, তবে তার নীরবতাই আপনাকে ফিরিয়ে নিক সেই আল্লাহর দিকে, যিনি শোনেন।"
+  },
+  "111:4": {
+    "reflectionEn": "Three Arabic words bring a second person into the surah: his wife, the carrier of firewood. Some heard real wood in it, thorns she laid at night where the Prophet ﷺ would walk. Others heard talk, tales carried from one person to another until a quarrel caught fire. Either way, she is described by what she carried, and the verse gives no one a word to use against women, wives or anyone alive today. Read for myself, it asks what is in my own arms. A remark I pass on may weigh as little as a twig, and I may never see what it burns. Before I carry it any further, do I know where it will land, and what it is for?",
+    "reflectionBn": "আরবি তিনটি শব্দে সূরায় আসে দ্বিতীয় একজন মানুষ: তার স্ত্রী, যে লাকড়ি বহন করে। কেউ একে সত্যিকারের কাঠ বুঝেছেন, রাতের আঁধারে নবী ﷺ-এর চলার পথে বিছিয়ে রাখা কাঁটা। কেউ বুঝেছেন মানুষের কথা, যা একজনের কাছ থেকে আরেকজনের কাছে গিয়ে ঝগড়ার আগুন ধরায়। যে অর্থই নিই, তার পরিচয় তার বয়ে বেড়ানো জিনিস দিয়ে। নারী, স্ত্রী বা আজকের কোনো মানুষের বিরুদ্ধে ব্যবহার করার মতো কোনো কথা এ আয়াত কারও হাতে তুলে দেয় না। নিজের জন্য পড়লে প্রশ্নটা আমার দুহাত নিয়ে। যে কথাটা আমি আরেকজনের কানে তুলে দিই, তা হয়তো একটা শুকনো ডালের মতোই হালকা। তাতে কী পুড়ল, আমি হয়তো কোনোদিন দেখবও না। কথাটা আরেক পা এগিয়ে নেওয়ার আগে আমি কি জানি, তা কোথায় গিয়ে পড়বে, আর কেনই বা নিচ্ছি?",
+    "pointsEn": [
+      "What was the last thing I repeated about someone, and what did it do when it arrived?",
+      "Have I put something hurtful in a person's way and then stayed out of sight?",
+      "In my home, what do we help each other to do: what is right, or what we would rather not admit?",
+      "Have I ever mocked someone for having less than I have?",
+      "Which piece of talk am I holding now that I could simply put down?"
+    ],
+    "pointsBn": [
+      "কারও সম্পর্কে শেষ কোন কথাটা আমি অন্যকে বলেছি, আর সেখানে পৌঁছে কথাটা কী ঘটিয়েছে?",
+      "আমি কি কখনো কারও পথে কষ্টের কিছু রেখে নিজে আড়ালে থেকে গেছি?",
+      "আমার ঘরে আমরা একে অন্যকে কিসে সাহায্য করি: ভালো কাজে, নাকি এমন কিছুতে যা স্বীকার করতে লজ্জা পাব?",
+      "আমার চেয়ে কম আছে বলে কাউকে কি কখনো খোঁটা দিয়েছি?",
+      "এই মুহূর্তে আমার কাছে কার কোন কথা জমা আছে, যা কাউকে না বলে এখানেই থামিয়ে দিতে পারি?"
+    ],
+    "lessonEn": "Put down the talk that would set people against each other, and never help anyone in a wrong; each of us answers for what we carry, and the verse accuses no one living.",
+    "lessonBn": "যে কথা মানুষে মানুষে আগুন লাগায়, তা আর বইবেন না, আর অন্যায়ে কারও সহায় হবেন না। যে যা বহন করে, জবাব তাকেই দিতে হবে। আয়াতটি আজকের কাউকে অভিযুক্ত করে না।"
   }
 };
 
