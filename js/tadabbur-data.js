@@ -74843,6 +74843,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stop first, and trust Allah with what has passed; do not tell yourself, or anyone else, that it is too late to turn back.",
     "lessonBn": "আগে থামুন, আর যা পার হয়ে গেছে তা আল্লাহর ক্ষমার উপর ছেড়ে দিন। ফেরার সময় শেষ, এ কথা নিজেকেও বলবেন না, অন্য কাউকেও না।"
+  },
+  "5:108": {
+    "reflectionEn": "Two people have been trusted with a dying man's goods. They are made to swear after the prayer, and they know that if the oath proves false, others will swear against them. Now Allah gives the reason: that is nearer to their telling it as it was. Not certain, only nearer. Rules can bring a person to the edge of honesty. The last step is taken inside, and so the verse turns to everyone: fear Allah, and listen. I notice how often I am careful with the truth because someone might check. That care is worth having. But what do I say when nobody can check, when the only one who knows is the One whose name I would be swearing by?",
+    "reflectionBn": "মৃত্যুপথযাত্রী একজনের মালপত্র দুজনের হাতে সঁপে দেওয়া হয়েছে। নামাজের পর তাদের কসম খাওয়ানো হয়। তারা জানে, কসম মিথ্যা প্রমাণিত হলে অন্যরা তাদের বিপক্ষে কসম করবে। এবার আল্লাহ কারণটা জানিয়ে দেন: এতে তারা ঘটনাটা যেমন ছিল তেমনই বলার বেশি কাছে থাকবে। নিশ্চয়তা নয়, শুধু বেশি কাছে। নিয়মকানুন মানুষকে সততার কিনারা পর্যন্ত এনে দিতে পারে। শেষ পা-টা ফেলতে হয় মনের ভেতরে। তাই আয়াতটি এবার সবার দিকে ফেরে: আল্লাহকে ভয় করো, আর শোনো। খেয়াল করি, কেউ যাচাই করতে পারে ভেবেই কতবার আমি সত্য নিয়ে সাবধান হই। সেই সাবধানতারও দাম আছে। কিন্তু যখন কেউ যাচাই করতে পারবে না, যখন জানেন শুধু তিনি, যাঁর নামে আমি কসম করতাম, তখন আমি কী বলি?",
+    "pointsEn": [
+      "When did I last tell the truth mainly because I might have been found out, and would I have said the same if no one could check?",
+      "Is there something I have left out of an account, so that every sentence was true but the whole was not?",
+      "What am I holding for someone else, and could I show today exactly what it is?",
+      "When someone asks me for a receipt or a second signature, do I feel insulted, or do I see that it protects us both?",
+      "Fear Allah, and listen: which reminder have I been hearing lately without acting on it?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আমি মূলত ধরা পড়ার ভয়ে সত্য বলেছি? কেউ যাচাই করতে না পারলেও কি একই কথা বলতাম?",
+      "কোনো ঘটনা বলতে গিয়ে কি কিছু বাদ রেখেছি, যাতে প্রতিটি বাক্য সত্য অথচ পুরো কথাটা সত্য নয়?",
+      "অন্য কারও কোন জিনিস আমার কাছে আছে? আজই কি দেখাতে পারব ঠিক কী কী আছে?",
+      "কেউ রসিদ বা আরেকজনের সই চাইলে আমি কি অপমান বোধ করি, নাকি বুঝি যে এতে দুজনেরই সুরক্ষা?",
+      "আল্লাহকে ভয় করো, আর শোনো: ইদানীং কোন উপদেশ আমি শুনেই যাচ্ছি, অথচ আমলে আনছি না?"
+    ],
+    "lessonEn": "Give your word exactly as the matter was, leaving nothing out; let fear of Allah keep it true where no second oath could ever expose you.",
+    "lessonBn": "ঘটনা যেমন ছিল ঠিক তেমনই বলুন, কিছু বাদ না রেখে; যেখানে আরেকটা কসম এসে আপনাকে কখনো ধরিয়ে দেবে না, সেখানেও আল্লাহর ভয়ই আপনার কথাকে সত্য রাখুক।"
   }
 };
 

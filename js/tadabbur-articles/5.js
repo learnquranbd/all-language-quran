@@ -12487,6 +12487,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:108": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reason Behind the Procedure",
+          "bn": "নিয়মটার পেছনের কারণ"
+        },
+        "p": [
+          {
+            "en": "5:106 told the believers to hold two people entrusted with a bequest after the prayer, and to have them swear if they are doubted. 5:107 said what follows when that oath proves false: two others stand in their place and swear. 5:108 adds no third step. It opens with dhalika, that, looks back over what has been laid down, and says what it is for. As-Sa'di introduces it in those terms: Allah is explaining the wisdom of that testimony, of making it emphatic, and of turning it back to the dead man's relatives once betrayal appears.",
+            "bn": "৫:১০৬ মুমিনদের বলেছিল, অসিয়তের ভার যাদের হাতে, সন্দেহ হলে সেই দুজনকে নামাজের পর আটকে রেখে কসম খাওয়াতে। সেই কসম মিথ্যা বেরোলে কী হবে, তা বলেছে ৫:১০৭: অন্য দুজন তাদের জায়গায় দাঁড়িয়ে কসম করবে। ৫:১০৮ তৃতীয় কোনো ধাপ যোগ করে না। আয়াতটি শুরু হয় যালিকা শব্দে, অর্থাৎ 'সেটা'। এতক্ষণ যা বলা হলো তার দিকে ফিরে তাকিয়ে জানিয়ে দেয়, এসব কিসের জন্য। সা'দীও এভাবেই আয়াতটির পরিচয় দেন। তাঁর কথায়, আল্লাহ এখানে বুঝিয়ে দিচ্ছেন সেই সাক্ষ্যের হিকমত, কেন তাতে এত জোর দেওয়া হলো, আর খেয়ানত ধরা পড়লে কেন তা মৃতের আত্মীয়দের দিকে ফেরানো হলো।"
+          },
+          {
+            "en": "The verse has twenty-two words and three movements. First the aim: that is nearer to their bringing the testimony as it should be, or to their fearing that oaths will be turned back after their oaths. Then two commands: fear Allah, and listen. Then a warning: Allah does not guide the defiantly disobedient people. The silver cup behind the passage is told under 5:106 and 5:107. This page stays with the reason, because a law that explains itself asks to be understood as well as obeyed.",
+            "bn": "আয়াতটিতে বাইশটি শব্দ, আর তিনটি ধাপ। প্রথমে উদ্দেশ্য: এতে তাদের সাক্ষ্য ঠিকভাবে দেওয়ার সম্ভাবনা বেশি, কিংবা এই ভয় পাওয়ার যে তাদের কসমের পর কসম আবার ফিরিয়ে দেওয়া হবে। তারপর দুটি আদেশ: আল্লাহকে ভয় করো, আর শোনো। শেষে সতর্কবাণী: আল্লাহ নাফরমান লোকদের পথ দেখান না। যে রুপার পেয়ালার ঘটনা এ আলোচনার পেছনে আছে, তা ৫:১০৬ ও ৫:১০৭-এর আলোচনায় বলা হয়েছে। এ লেখা থাকবে কারণটা নিয়েই। যে বিধান নিজের কারণ জানিয়ে দেয়, সে শুধু মানতে বলে না, বুঝতেও বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Does That Cover?",
+          "bn": "'সেটা' বলতে কতটুকু"
+        },
+        "p": [
+          {
+            "en": "What exactly is nearer to the truth? At-Tabari answers from 5:106. Dhalika is what Allah has told the believers about executors: when you doubt them, and suspect them of betraying the property left in their care, you detain them after the prayer and ask them to swear about what the heirs allege. Ibn Kathir reads it in a similar way: having the two witnesses swear once they have come under suspicion. On this reading the first oath already does the work.",
+            "bn": "ঠিক কোন জিনিসটা সত্যের বেশি কাছে নিয়ে যায়? তাবারী জবাব খোঁজেন ৫:১০৬ আয়াতে। তাঁর মতে যালিকা মানে অসিয়তবাহকদের ব্যাপারে আল্লাহ মুমিনদের যা বলেছেন: তাদের নিয়ে সন্দেহ হলে, রেখে যাওয়া সম্পদে খেয়ানতের অভিযোগ উঠলে, নামাজের পর তাদের আটকাবে, আর ওয়ারিশরা যা দাবি করছে তা নিয়ে কসম খাওয়াবে। ইবন কাসীরের পাঠও এর কাছাকাছি: সন্দেহ দেখা দিলে দুই সাক্ষীকে কসম করানো। এভাবে পড়লে প্রথম কসমটাই আসল কাজ করে দেয়।"
+          },
+          {
+            "en": "Al-Baghawi leans on 5:107 instead: that which We have ruled, the turning back of the oath, is more fitting and likelier to make the executors testify as they should. The Muyassar joins the two, naming both the oath after the prayer and the refusal of their testimony, and as-Sa'di likewise has both the emphasis and the turning back in view. The commentators differ only over where in the procedure the word rests its weight.",
+            "bn": "বাগাভী ভর দেন ৫:১০৭ আয়াতের উপর: আমি যে ফয়সালা দিলাম, অর্থাৎ কসম ফিরিয়ে দেওয়া, তাতেই অসিয়তবাহক দুজনের ঠিকমতো সাক্ষ্য দেওয়ার সম্ভাবনা বেশি, সেটাই বেশি মানানসই। মুয়াসসার দুটোকে মেলায়। সেখানে নামাজের পরের কসমও আছে, তাদের সাক্ষ্য গ্রহণ না করার কথাও আছে। সা'দীর নজরেও দুটোই আছে, সাক্ষ্যে জোর দেওয়া আর তা ফিরিয়ে দেওয়া। পুরো ব্যবস্থার কোন জায়গায় শব্দটির ভর পড়েছে, মতভেদ শুধু সেটুকু নিয়ে।"
+          },
+          {
+            "en": "At-Tabari also carries a fuller picture from as-Suddi. The two are stood up after the prayer of their own religion, and before they swear the imam tells them that if they have concealed or betrayed anything he will expose them among their people, accept no testimony from them, and punish them. If he says that to them, as-Suddi adds, then that is nearer to their giving the testimony as it should be. Whoever is tempted to lie sees the cost while there is still time to turn back.",
+            "bn": "সুদ্দীর কাছ থেকে তাবারী আরও খোলা একটা ছবি আনেন। দুজনকে দাঁড় করানো হয় তাদের নিজেদের ধর্মের নামাজের পর। কসমের আগেই ইমাম তাদের জানিয়ে দেন: কিছু গোপন করলে বা খেয়ানত করলে তিনি তাদের কওমের সামনে তা ফাঁস করে দেবেন, তাদের কোনো সাক্ষ্য নেবেন না, শাস্তিও দেবেন। সুদ্দী বলেন, ইমাম এ কথা বললে সেটাই তাদের ঠিকভাবে সাক্ষ্য দেওয়ার বেশি কাছে নিয়ে যায়। মিথ্যা বলার লোভ যার মনে, ফেরার সময় থাকতেই তাকে দেখিয়ে দেওয়া হয় এর দাম কত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearer, Not Guaranteed",
+          "bn": "নিশ্চয়তা নয়, বেশি কাছে"
+        },
+        "p": [
+          {
+            "en": "The key word is modest. At-Tabari and as-Sa'di explain adna as nearer; al-Baghawi says more fitting and likelier; Qatadah, in at-Tabari, says it is likelier that they will be truthful in their testimony and will fear the outcome. No one promises that lying becomes impossible; 5:107 has just provided for an oath that failed. In 2:282 the same word is used of writing down a debt: nearer to your not falling into doubt. There the care comes before any quarrel, here after suspicion has begun.",
+            "bn": "মূল শব্দটি বিনয়ী। তাবারী ও সা'দীর ব্যাখ্যায় আদনা মানে বেশি কাছে। বাগাভী বলেন, বেশি মানানসই, যার সম্ভাবনা বেশি। তাবারীতে কাতাদার কথা: এতে তাদের সাক্ষ্যে সত্য বলার আর পরিণামকে ভয় করার সম্ভাবনা বেশি। এ ব্যবস্থায় মিথ্যা বলা অসম্ভব হয়ে যায়, এমন দাবি কেউ করেন না। যে কসম ভেঙে পড়ে, তার ব্যবস্থাই তো এইমাত্র ৫:১০৭ দিয়ে গেল। ২:২৮২ আয়াতে ঋণ লিখে রাখার বেলায়ও একই শব্দ এসেছে: তোমাদের সন্দেহে না পড়ার বেশি কাছে। সেখানে সাবধানতা আসে বিবাদের আগে, এখানে সন্দেহ শুরু হওয়ার পরে।"
+          },
+          {
+            "en": "What they are brought nearer to is testimony 'ala wajhiha, literally upon its face. Al-Baghawi glosses it as the testimony as it was; the Muyassar, as it really is; Ibn Kathir, in the manner that is approved. At-Tabari unfolds it into conduct: that they be truthful in their oaths, conceal nothing, acknowledge what is due, and do not betray. Concealment stands in his list beside lying. By that measure an account can lose its true face without one false sentence, because the detail that mattered was left out.",
+            "bn": "কিসের বেশি কাছে আনা হয়? আলা ওয়াজহিহা সাক্ষ্যের কাছে, আক্ষরিক অর্থে যে সাক্ষ্য তার নিজের চেহারায় আছে। বাগাভীর ব্যাখ্যায় তা হলো সাক্ষ্য যেমন ছিল ঠিক তেমন। মুয়াসসারে, তার আসল রূপে। ইবন কাসীরে, পছন্দনীয় ভাবে। তাবারী কথাটা আচরণে ভেঙে দেখান: তারা কসমে সত্য বলবে, কিছু লুকাবে না, হক স্বীকার করবে, খেয়ানত করবে না। তাঁর তালিকায় মিথ্যার পাশেই আছে গোপন করা। এ মাপে একটাও মিথ্যা বাক্য ছাড়াই কোনো বিবরণ তার আসল চেহারা হারাতে পারে। যে কথাটা জরুরি ছিল, সেটা বাদ দেওয়াই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Fears That Serve Truth",
+          "bn": "সত্যের কাজে লাগা দুই ভয়"
+        },
+        "p": [
+          {
+            "en": "Then comes a small word, aw, or. The Muyassar hears two fears in the sentence. The witnesses may tell the truth because they fear the punishment of the Hereafter, or because they dread that the rightful owners will swear after them and the liar will be exposed in this world. Ibn Kathir has the same pair: reverence for an oath taken by Allah, and fear of disgrace among people if the oath passes to the heirs.",
+            "bn": "তারপর ছোট্ট একটা শব্দ, আও, অর্থাৎ 'অথবা'। মুয়াসসার এ বাক্যে দুই রকম ভয় শুনতে পায়। সাক্ষীরা সত্য বলতে পারে আখিরাতের আজাবের ভয়ে। আবার এই ভয়েও বলতে পারে যে হকদাররা তাদের পরে কসম করবে, আর দুনিয়াতেই মিথ্যাবাদী ফাঁস হয়ে যাবে। ইবন কাসীরও এই জোড়াটাই তুলে ধরেন। এক দিকে আল্লাহর নামে করা কসমের প্রতি সম্মান। অন্য দিকে লোকসমাজে অপমানের ভয়, যদি কসম ওয়ারিশদের হাতে চলে যায়।"
+          },
+          {
+            "en": "At-Tabari spells out what an oath turned back would mean. Their own oaths have been found to be lies, the dead man's relatives swear after them, and the relatives become entitled to the rights they claimed. So the executors tell the truth at the start, from fear of being shamed and of having to answer for what they betrayed. Al-Baghawi names both costs, exposure and repayment: when they fear this ruling, they do not swear falsely.",
+            "bn": "কসম ফিরিয়ে দেওয়া মানে কী, তাবারী তা খুলে বলেন। তাদের নিজেদের কসম মিথ্যা বলে ধরা পড়েছে। এবার মৃতের আত্মীয়রা তাদের পরে কসম করে, আর যে হক তারা দাবি করেছিল তা পেয়ে যায়। তাই অসিয়তবাহকেরা শুরুতেই সত্য বলে, নিজেদের অপমানের ভয়ে, আর যা খেয়ানত করেছে তার দায় ঘাড়ে চাপার ভয়ে। বাগাভী দুটো ক্ষতিরই নাম নেন, ফাঁস হওয়া আর ফেরত দেওয়া। এ বিধানের ভয় থাকলে তারা মিথ্যা কসম করে না।"
+          },
+          {
+            "en": "Our own reading of that small word is that Allah's law does not refuse the lesser motive. Someone who speaks honestly only because he might be caught has still spoken honestly, and a grieving family still receives what belongs to it. Yet the verse does not leave him there. Its very next words are fear Allah, which reach the cases where no heir suspects anything and no second oath will ever be called for.",
+            "bn": "ওই ছোট্ট শব্দটি নিয়ে আমাদের নিজেদের ভাবনা এই: আল্লাহর বিধান ছোট কারণটাকেও ফিরিয়ে দেয় না। শুধু ধরা পড়ার ভয়ে যে সত্য বলে, সে-ও তো সত্যই বলেছে। শোকে থাকা পরিবারটি তার পাওনা পেয়ে গেছে। তবে আয়াতটি তাকে সেখানেই থামিয়ে রাখে না। ঠিক পরের কথাই হলো আল্লাহকে ভয় করো। যেখানে কোনো ওয়ারিশ কিছু সন্দেহ করে না, দ্বিতীয় কসমের ডাকও কখনো আসবে না, এ কথা সেখানেও পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Executors, or All People",
+          "bn": "দুজন, নাকি সব মানুষ"
+        },
+        "p": [
+          {
+            "en": "5:106 and 5:107 speak of pairs, yet here the verbs are plural: ya'tu, that they bring; yakhafu, that they fear. Who are they? Al-Qurtubi gives two answers. Some say the pronoun returns to those entrusted with the bequest, and he finds this better suited to the flow of the passage. Others say it means people at large: they are likelier to beware of betrayal, and to testify to the truth, from fear of being shamed when the oath is turned to the claimant. Al-Baghawi holds the two together: the two executors, and the rest of people like them.",
+            "bn": "৫:১০৬ ও ৫:১০৭ কথা বলে দুজন দুজন করে। অথচ এখানে ক্রিয়াগুলো বহুবচন: ইয়া'তূ, তারা আনবে; ইয়াখাফূ, তারা ভয় করবে। এই তারা কারা? কুরতুবী দুটো জবাব দেন। কেউ বলেন, সর্বনামটি ফিরেছে তাদের দিকে, যাদের হাতে অসিয়তের ভার। আলোচনার ধারার সঙ্গে এটাই তাঁর কাছে বেশি মানানসই। অন্যরা বলেন, এখানে সাধারণ মানুষ উদ্দেশ্য। কসম দাবিদারের দিকে ফিরলে অপমান হবে, এই ভয়ে মানুষ খেয়ানত থেকে বেশি সাবধান থাকবে আর সত্য সাক্ষ্য দেবে। বাগাভী দুটোকে একসঙ্গে ধরেন: দুই অসিয়তবাহক, আর তাদের মতো বাকি সব মানুষ।"
+          },
+          {
+            "en": "The wider reading matters for how the verse is used. The two men in the story behind it were Christians at the time, but what the verse guards against is a betrayed trust and a false oath, whoever commits them. It passes no verdict on the honesty of any community, and it licenses nothing against any living person or group. Al-Baghawi's phrase, the rest of people, takes in the reader too.",
+            "bn": "আয়াতটি কীভাবে কাজে লাগানো হবে, তার জন্য এই বড় অর্থটা জরুরি। পেছনের ঘটনার দুজন তখন খ্রিষ্টান ছিলেন, কিন্তু আয়াতটি ঠেকাতে চায় আমানতের খেয়ানত আর মিথ্যা কসম, তা যে-ই করুক। কোনো সম্প্রদায় সৎ কি না, সে রায় এখানে নেই। জীবিত কোনো মানুষ বা গোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। বাগাভীর 'বাকি সব মানুষ' কথাটার মধ্যে পাঠক নিজেও পড়েন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reminded, and She Confessed",
+          "bn": "মনে করানো হলো, সে স্বীকার করল"
+        },
+        "p": [
+          {
+            "en": "Apart from the case of the missing cup, the commentaries read here attach no hadith to this verse. A general narration, which none of them links to it, shows its aim at work in an ordinary quarrel. It comes from Ibn Abi Mulaykah, and the judge in it is Ibn 'Abbas (RA). One woman is hurt and another stands accused.",
+            "bn": "হারানো পেয়ালার ঘটনাটি ছাড়া এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে কোনো হাদিস জোড়েনি। তবে সাধারণ একটি বর্ণনায় আয়াতটির উদ্দেশ্য সাদামাটা এক ঝগড়ার মধ্যে কাজ করতে দেখা যায়। তাঁদের কেউ বর্ণনাটিকে এ আয়াতের সঙ্গে যুক্ত করেননি। এটি এসেছে ইবন আবী মুলাইকার কাছ থেকে, আর এতে বিচারক ইবন আব্বাস (রাঃ)। এক মহিলা আঘাত পেয়েছে, আরেকজনের উপর অভিযোগ।"
+          },
+          {
+            "en": "Sahih al-Bukhari 4552: \"Two women were sewing leather in a house, or in a room. One of them came out with an awl driven into her palm and accused the other. It was brought to Ibn 'Abbas, and Ibn 'Abbas said: The Messenger of Allah ﷺ said: If people were given what they claim, the blood and property of people would be lost. Remind her of Allah and recite to her: Those who buy with the covenant of Allah. So they reminded her, and she confessed. Ibn 'Abbas said: The Prophet ﷺ said: The oath is upon the one the claim is made against.\" (our translation)",
+            "bn": "সহীহ বুখারী ৪৫৫২: \"দুই মহিলা এক ঘরে, কিংবা এক কামরায়, চামড়া সেলাই করছিল। তাদের একজন বেরিয়ে এল হাতের তালুতে চামড়া ফোঁড়ার সুই বেঁধা অবস্থায়, আর অন্যজনকে দায়ী করল। বিষয়টি ইবন আব্বাসের কাছে তোলা হলো। ইবন আব্বাস বললেন, আল্লাহর রাসূল ﷺ বলেছেন: মানুষকে যদি তাদের দাবি অনুযায়ী দিয়ে দেওয়া হতো, তবে লোকের রক্ত আর সম্পদ শেষ হয়ে যেত। তাকে আল্লাহর কথা মনে করিয়ে দাও, আর তার সামনে পড়ো: যারা আল্লাহর অঙ্গীকারের বিনিময়ে কেনে। তারা তাকে মনে করিয়ে দিল, আর সে স্বীকার করল। ইবন আব্বাস বললেন, নবী ﷺ বলেছেন: কসম তার উপর, যার বিরুদ্ধে দাবি করা হয়েছে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The words recited to her are from 3:77, on those who sell Allah's covenant and their oaths for a small price. Before any oath is reported from her, she is reminded whose name she would be using, and the truth comes out. The oath did its work by being feared. The general rule inside the narration, that the one who denies a claim answers it on oath, is given in Muslim's wording in the reflection on 38:20.",
+            "bn": "তার সামনে যা পড়া হয়েছিল তা ৩:৭৭ আয়াতের অংশ, যেখানে আছে তাদের কথা যারা আল্লাহর অঙ্গীকার আর নিজেদের কসম অল্প দামে বেচে দেয়। বর্ণনায় তার কোনো কসমের কথা আসার আগেই তাকে মনে করিয়ে দেওয়া হয়, কার নাম সে মুখে আনতে যাচ্ছে। তাতেই সত্য বেরিয়ে আসে। কসমকে ভয় করাতেই কসমের কাজ হয়ে গেল। বর্ণনাটির ভেতরে একটা সাধারণ নিয়ম আছে: যে দাবি অস্বীকার করে, সে কসম করে জবাব দেয়। মুসলিমের ভাষায় নিয়মটি আছে ৩৮:২০-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was the Ruling Abrogated?",
+          "bn": "বিধানটি কি মানসূখ?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes his commentary here with an old dispute: is the ruling of these verses abrogated, or firm? He carries reports for abrogation from Ibrahim and from Ibn 'Abbas (RA). Al-Qurtubi, on 5:106, lists for abrogation of its clause on two others from outside you Zayd ibn Aslam, an-Nakha'i, Malik, ash-Shafi'i and Abu Hanifah, who point to 2:282 as later. He lists Abu Musa (RA) and Shurayh among those who hold it firm. He also relays that Ibn 'Abbas (RA) and al-Hasan found nothing abrogated in this surah, so reports from Ibn 'Abbas (RA) stand on both sides.",
+            "bn": "তাবারী এখানে তাঁর আলোচনা শেষ করেন পুরোনো এক মতভেদ দিয়ে: এ আয়াতগুলোর বিধান কি মানসূখ, নাকি বহাল? মানসূখ হওয়ার কথা তিনি আনেন ইবরাহীম থেকে, আর অন্য এক বর্ণনায় ইবন আব্বাস (রাঃ) থেকে। কুরতুবী ৫:১০৬-এর আলোচনায় 'তোমাদের বাইরের অন্য দুজন' অংশটি মানসূখ হওয়ার পক্ষে নাম দেন যায়দ ইবন আসলাম, নাখাঈ, মালিক, শাফিঈ ও আবু হানীফার। তাঁদের যুক্তি, ২:২৮২ পরে নাযিল হয়েছে। বহাল থাকার পক্ষে তিনি আবু মূসা (রাঃ) ও শুরাইহের নাম নেন। তিনি এটাও জানান যে ইবন আব্বাস (রাঃ) ও হাসানের মতে এ সূরায় মানসূখ কিছু নেই। ফলে ইবন আব্বাস (রাঃ) থেকে দুই দিকেই বর্ণনা আছে।"
+          },
+          {
+            "en": "At-Tabari himself holds that it is not abrogated, and argues from ordinary justice. Where a claimant has no proof, the accused is cleared by an oath. When the executors said they had bought the item, they became claimants without proof, and the oath fell to the heirs. So the verses, he says, agree with a rule the scholars do not dispute, and abrogation may not be declared without a decisive report from Allah or His Messenger ﷺ, or a transmission spread widely. As-Sa'di likewise says the claim has no evidence. Both positions are set down here without a ruling between them.",
+            "bn": "তাবারীর নিজের মত, বিধানটি মানসূখ নয়। তাঁর যুক্তি আসে সাধারণ ইনসাফ থেকে। দাবিদারের হাতে প্রমাণ না থাকলে অভিযুক্ত কসম করে দায়মুক্ত হয়। অসিয়তবাহকেরা যখন বলল জিনিসটা তারা কিনেছে, তখন তারাই হয়ে গেল প্রমাণহীন দাবিদার, আর কসমের পালা এল ওয়ারিশদের। তাঁর কথায়, আয়াতগুলো তাই এমন এক নিয়মের সঙ্গেই মেলে, যা নিয়ে আলেমদের মতভেদ নেই। আল্লাহ বা তাঁর রাসূল ﷺ থেকে অকাট্য খবর, কিংবা বহুল প্রচারিত বর্ণনা ছাড়া কোনো বিধানকে মানসূখ বলা চলে না। সা'দীও বলেন, এ দাবির পক্ষে দলিল নেই। দুই মতই এখানে তুলে ধরা হলো, কোনোটির পক্ষে রায় দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Commands Beyond the Courtroom",
+          "bn": "আদালতের বাইরেও যে আদেশ"
+        },
+        "p": [
+          {
+            "en": "Wa-ttaqu Allah: at-Tabari hears it addressed to people in general. Be watchful of Allah in your oaths, that you do not swear them falsely, use them to carry off property forbidden to you, or betray whoever trusted you. Ibn Kathir widens it to all your affairs. Wa-sma'u: listen to what you are told and admonished with, at-Tabari says, then act on it and stop where it stops you. Al-Qurtubi describes a listening that accepts and follows, and Ibn Kathir gives the word simply as obey.",
+            "bn": "ওয়াত্তাকুল্লাহ: তাবারীর মতে এ কথা সব মানুষের উদ্দেশে। কসমের ব্যাপারে আল্লাহকে মনে রেখে চলো। মিথ্যা কসম কোরো না, কসম দিয়ে এমন সম্পদ হাতিয়ে নিয়ো না যা তোমাদের জন্য হারাম, আর যে তোমাদের বিশ্বাস করেছে তার খেয়ানত কোরো না। ইবন কাসীর কথাটাকে ছড়িয়ে দেন তোমাদের সব কাজে। ওয়াসমাঊ: তাবারী বলেন, তোমাদের যা বলা হয়, যে উপদেশ দেওয়া হয়, তা শোনো, সে অনুযায়ী আমল করো, আর যেখানে থামতে বলে সেখানে থামো। কুরতুবীর কাছে এ এমন শোনা, যা মেনে নেয় ও অনুসরণ করে। ইবন কাসীর সোজা বলেন, আনুগত্য করো।"
+          },
+          {
+            "en": "Who are the fasiqin whom Allah does not guide? Ibn Zayd says that here they are the liars, who swear to what is false. At-Tabari does not reject this, but he will not confine the words to it: Allah made the statement general, and nothing narrows it. As-Sa'di describes people whose settled quality is defiance, so that they do not want guidance. 9:96 uses the same phrase of people who swear in order to please the believers: even if you are pleased with them, Allah is not pleased with the defiantly disobedient people. An oath may satisfy everyone in the room and still not satisfy Him.",
+            "bn": "যে ফাসিকদের আল্লাহ পথ দেখান না, তারা কারা? ইবন যায়দ বলেন, এখানে তারা মিথ্যাবাদী, যারা মিথ্যার উপর কসম করে। তাবারী এ মত ফেলে দেন না, তবে কথাটাকে এতেই আটকে রাখতে রাজি নন। আল্লাহ কথাটা সাধারণভাবে বলেছেন, আর একে সংকীর্ণ করার মতো কিছু নেই। সা'দীর বর্ণনায় এরা সেই লোক, নাফরমানি যাদের স্বভাব হয়ে গেছে, ফলে তারা হেদায়াত চায়ই না। ৯:৯৬ আয়াতে একই শব্দ এসেছে তাদের নিয়ে, যারা মুমিনদের খুশি করতে কসম করে: তোমরা তাদের উপর খুশি হলেও আল্লাহ নাফরমান লোকদের উপর খুশি নন। একটা কসম ঘরের সবাইকে সন্তুষ্ট করতে পারে, তবু তাঁকে সন্তুষ্ট না-ও করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Nobody Must Check",
+          "bn": "যে কথা যাচাই করতে হয় না"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection, not the commentators'. Few of us will ever swear about an estate, but we testify all the time. We sign as witness to a paper, describe an accident to the police, write a reference for a former colleague, tell a relative what another said. Each can be turned slightly so that a friend looks better, or we do. The verse's measure is short enough to carry: did I give it as it was?",
+            "bn": "এর পরের কথাগুলো আমাদের নিজেদের ভাবনা, তাফসীরকারদের নয়। কারও রেখে যাওয়া সম্পত্তি নিয়ে কসম করার দিন আমাদের খুব কম জনের জীবনেই আসবে। তবু সাক্ষ্য আমরা সারাক্ষণই দিই। দলিলে সাক্ষী হয়ে সই করি, পুলিশকে দুর্ঘটনার বিবরণ দিই, পুরোনো সহকর্মীর জন্য সুপারিশ লিখি, এক আত্মীয়ের কথা আরেকজনকে জানাই। প্রতিটিই একটু ঘুরিয়ে দেওয়া যায়, যাতে বন্ধুকে বা নিজেকে ভালো দেখায়। আয়াতের মাপকাঠি ছোট, মনে রাখা সহজ: যেমন ছিল, আমি কি তেমনই বলেছি?"
+          },
+          {
+            "en": "There is a lesson too for whoever sets the rules at home, in a shop or in a mosque committee. Two people to count the money, a receipt, a written list of what was handed over: these need not accuse anyone. They bring honest people nearer to staying honest, and they spare them suspicion. Yet the verse ends with Allah, not with the procedure, so the last question is private: if nobody could ever swear against me, what would my testimony look like?",
+            "bn": "ঘরে, দোকানে বা মসজিদ কমিটিতে যিনি নিয়ম ঠিক করেন, তাঁর জন্যও এখানে শিক্ষা আছে। টাকা গুনবে দুজন, একটা রসিদ থাকবে, যা হাতে দেওয়া হলো তার লিখিত তালিকা থাকবে। এতে কাউকে দোষী বলা হয় না। এসব নিয়ম সৎ মানুষকে সৎ থাকার আরও কাছে রাখে, সন্দেহ থেকেও বাঁচায়। তবে আয়াতটি নিয়মের কথায় শেষ হয় না, শেষ হয় আল্লাহর কথায়। তাই শেষ প্রশ্নটা একান্ত নিজের। আমার বিরুদ্ধে কসম করার মতো কেউ যদি কখনো না থাকে, আমার সাক্ষ্যের চেহারা তখন কেমন হবে?"
+          }
+        ]
+      }
+    ]
+  },
   "5:109": {
     "sections": [
       {
