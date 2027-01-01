@@ -76121,6 +76121,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whatever you are still waiting for, be quick to the good within your reach, bring Allah both your hope and your fear, and stay humble before Him.",
     "lessonBn": "যা-ই পাওয়ার অপেক্ষায় থাকুন, নাগালের ভালো কাজে দেরি করবেন না, আশা আর ভয় দুটোই আল্লাহর কাছে নিয়ে যান, আর তাঁর সামনে বিনীত থাকুন।"
+  },
+  "12:98": {
+    "reflectionEn": "They have finally said it, with no excuse attached, and the father they grieved for so many years answers them. He could have asked why it took so long. Instead he says, I will ask my Lord to forgive you, and he speaks of Allah as the Forgiving, the Merciful. The promise looks ahead, and many early scholars thought he was waiting for the quiet hour before dawn, when prayer is hoped to be heard. On that view the delay was a kind of care. I think of the people who have hurt me and then said sorry. Have I ever carried one of their names into my own prayer? Or do I tell them it is fine, and leave Allah out of it?",
+    "reflectionBn": "কথাটা তারা শেষ পর্যন্ত বলেছে, সঙ্গে কোনো অজুহাত জোড়েনি। এত বছর যে পিতাকে তারা কষ্ট দিয়েছে, এবার তিনি জবাব দিচ্ছেন। এত দেরি কেন হলো, তিনি তা জিজ্ঞেস করতে পারতেন। করলেন না। বললেন, আমি আমার রবের কাছে তোমাদের জন্য ক্ষমা চাইব। আর আল্লাহর পরিচয় দিলেন ক্ষমাশীল ও দয়ালু বলে। ওয়াদাটা সামনের দিকে তাকানো। আগের যুগের অনেক আলেম মনে করতেন, তিনি অপেক্ষা করছিলেন ফজরের আগের নীরব সময়টার জন্য, যখন দোয়া কবুলের আশা থাকে। এভাবে দেখলে দেরিটাও এক রকম যত্ন। যারা আমাকে কষ্ট দিয়ে পরে মাফ চেয়েছে, তাদের কথা মনে পড়ে। তাদের কারও নাম কি কখনো আমার দোয়ায় এসেছে? নাকি মুখে বলি 'ঠিক আছে', আর আল্লাহর কাছে কথাটা তুলিই না?",
+    "pointsEn": [
+      "Who has said sorry to me and has never yet been named in my prayer?",
+      "When someone admits a wrong, is my first sentence about the past, or about what I hope Allah will give them?",
+      "Which hour of my day or night is quiet enough for a prayer I do not want to rush?",
+      "Before I call a matter settled, have I asked how the person who was hurt most feels about it?",
+      "If someone answers my apology with 'later', can I wait without deciding that they have refused me?"
+    ],
+    "pointsBn": [
+      "কে আমার কাছে মাফ চেয়েছে, অথচ আমার দোয়ায় আজও তার নাম আসেনি?",
+      "কেউ অন্যায় স্বীকার করলে আমার প্রথম কথাটা কী নিয়ে হয়? পুরোনো দিন নিয়ে, নাকি আল্লাহ তাকে যা দেবেন বলে আশা করি তা নিয়ে?",
+      "যে দোয়াটা তাড়াহুড়ো করে করতে চাই না, তার জন্য দিনে বা রাতে আমার কোন সময়টা যথেষ্ট নিরিবিলি?",
+      "কোনো ব্যাপার মিটে গেছে বলার আগে আমি কি খোঁজ নিয়েছি, সবচেয়ে বেশি কষ্ট যে পেয়েছে তার মনের অবস্থা কী?",
+      "মাফ চাওয়ার জবাবে কেউ যদি বলে 'পরে', আমি কি অপেক্ষা করতে পারি, নাকি ধরে নিই সে আমাকে ফিরিয়ে দিল?"
+    ],
+    "lessonEn": "When someone who hurt you admits it, promise them your prayer and keep the promise: choose a quiet hour, say their name, and ask Allah to forgive them.",
+    "lessonBn": "যে আপনাকে কষ্ট দিয়েছে সে তা স্বীকার করলে তার জন্য দোয়ার কথা দিন, আর কথাটা রাখুন। নিরিবিলি একটা সময় বেছে নিয়ে তার নাম ধরে আল্লাহর কাছে ক্ষমা চান।"
   }
 };
 

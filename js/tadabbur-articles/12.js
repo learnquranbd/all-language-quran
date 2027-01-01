@@ -11259,6 +11259,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:98": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Father's Single Sentence",
+          "bn": "পিতার একটিমাত্র বাক্য"
+        },
+        "p": [
+          {
+            "en": "Qala sawfa astaghfiru lakum rabbi, innahu huwa al-Ghafur ar-Rahim: he said, I will ask my Lord to forgive you; He is the Forgiving, the Merciful. The sons have just asked for this in 12:97, and Ya'qub (AS) answers in nine Arabic words. Twice before he had met their news with another sentence: no, your own souls have made something seem good to you, in 12:18 and again in 12:83. Here, after a true admission, that line does not come. The verse records no rebuke and no reminder of the years, only a promise and the ground of his hope.",
+            "bn": "কালা সাওফা আসতাগফিরু লাকুম রাব্বী, ইন্নাহূ হুওয়াল গাফূরুর রাহীম: তিনি বললেন, আমি আমার রবের কাছে তোমাদের জন্য ক্ষমা চাইব, তিনিই তো ক্ষমাশীল, দয়ালু। ১২:৯৭ আয়াতে ছেলেরা এইমাত্র এটাই চেয়েছে। ইয়াকুব (আঃ) জবাব দেন আরবির নয়টি শব্দে। এর আগে দুবার তাদের আনা খবর শুনে তিনি অন্য কথা বলেছিলেন: না, তোমাদের মন তোমাদের জন্য কিছু একটা সাজিয়ে নিয়েছে। কথাটা আছে ১২:১৮ আয়াতে, আবার ১২:৮৩ আয়াতে। এবার তারা সত্যিই দোষ স্বীকার করেছে, তাই সে বাক্য আর আসে না। আয়াতে কোনো বকুনি নেই, এত বছরের কথা মনে করিয়ে দেওয়াও নেই। আছে শুধু এক ওয়াদা, আর তাঁর আশার ভিত্তি।"
+          },
+          {
+            "en": "At-Tabari fills out the promise: I will ask my Lord to pardon you the sins you committed against me and against Yusuf. So, in this gloss, the father counts himself as one of the two people wronged, and what he offers is still a prayer on their behalf. Al-Muyassar is shorter: I will ask my Lord to forgive you your sins. What the sons asked, and why they asked it of him, is treated in the reflection on 12:97. This one stays with the answer, and with the word in it that early commentators stopped over: sawfa, I will.",
+            "bn": "তাবারী ওয়াদাটা খুলে বলেন: তোমরা আমার সঙ্গে আর ইউসুফের সঙ্গে যে গুনাহ করেছ, আমি আমার রবের কাছে চাইব তিনি যেন তা মাফ করে দেন। এ ব্যাখ্যায় যে দুজনের উপর অন্যায় হয়েছে, পিতা নিজেই তাঁদের একজন। তবু তিনি যা দিচ্ছেন, তা ওই ছেলেদের জন্যই দোয়া। মুয়াসসারের কথা আরও ছোট: আমি আমার রবের কাছে চাইব, তিনি যেন তোমাদের গুনাহ মাফ করেন। ছেলেরা কী চেয়েছিল, আর কেন পিতার কাছেই চেয়েছিল, সে আলোচনা আছে ১২:৯৭ আয়াতের লেখায়। এ লেখা থাকছে জবাবটা নিয়ে। বিশেষ করে সেই শব্দ নিয়ে, যেখানে আগের যুগের তাফসীরকারেরা থেমেছিলেন: সাওফা, অর্থাৎ সামনে করব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "I Will, but When?",
+          "bn": "চাইব, কিন্তু কখন?"
+        },
+        "p": [
+          {
+            "en": "Why a promise, and not the prayer itself on the spot? At-Tabari treats it as a question on which the people of knowledge differed: to what time did Ya'qub (AS) put off asking forgiveness for his sons? As-Sa'di begins somewhere else. In his paraphrase the father speaks in answer to their request and hastening to respond to them, musri'an li-ijabatihim. Only afterwards does he add, under it has been said, that the asking itself was kept for a better hour. Read this way, the yes was immediate, and only the prayer waited.",
+            "bn": "ওয়াদা কেন? সেখানেই দোয়াটা করে ফেললেন না কেন? তাবারী বলেন, এ নিয়ে আলেমদের মধ্যে মতভেদ আছে: ছেলেদের জন্য ক্ষমা চাওয়াটা ইয়াকুব (আঃ) কোন সময়ের জন্য রেখে দিয়েছিলেন? সা'দী শুরু করেন অন্য জায়গা থেকে। তাঁর ভাষ্যে পিতা কথাটা বলছেন ছেলেদের আবেদনের জবাবে, আর তাদের ডাকে সাড়া দিতে তাড়াতাড়ি করে। তাঁর শব্দ: মুসরিআন লিইজাবাতিহিম। এরপর তিনি 'বলা হয়েছে' বলে যোগ করেন, আসল চাওয়াটা তুলে রাখা হয়েছিল আরও ভালো এক সময়ের জন্য। এভাবে পড়লে 'হ্যাঁ' এসেছিল সঙ্গে সঙ্গেই। অপেক্ষায় ছিল শুধু দোয়াটা।"
+          },
+          {
+            "en": "The hour most of them name is the sahar, the last part of the night before dawn. Al-Baghawi calls this the view of most commentators. At-Tabari reports it from Ibn Mas'ud (RA), Ibrahim at-Taymi and Ibn Jurayj, and al-Qurtubi gives it from Ibn 'Abbas (RA). 'Amr ibn Qays says, in at-Tabari, in the night prayer, and Ibn Kathir counts him with the same group. As-Sa'di gives the purpose: so that the asking would be more complete and nearer to being answered. Ma'arif al-Qur'an says he meant to pray for them particularly, in peace and with concentration.",
+            "bn": "বেশির ভাগের মুখে যে সময়ের নাম, তা সাহর, ফজরের আগে রাতের শেষ ভাগ। বাগাভী বলেন, অধিকাংশ তাফসীরকারের মত এটাই। তাবারী এ কথা বর্ণনা করেন ইবন মাসউদ (রাঃ), ইবরাহীম তাইমী আর ইবন জুরাইজ থেকে। কুরতুবী আনেন ইবন আব্বাস (রাঃ) থেকে। তাবারীর কাছে আমর ইবন কাইসের কথাটা হলো, রাতের নামাজে। ইবন কাসীর তাঁকেও এই দলেই গোনেন। উদ্দেশ্যটা বলেন সা'দী: চাওয়াটা যেন আরও পূর্ণ হয়, কবুলের আরও কাছে পৌঁছায়। মাআরিফুল কুরআন বলে, তিনি চেয়েছিলেন শান্ত মনে, একাগ্র হয়ে বিশেষভাবে তাদের জন্যই দোয়া করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overheard Before Dawn",
+          "bn": "শেষ রাতে কানে আসা দোয়া"
+        },
+        "p": [
+          {
+            "en": "One early report shows the verse at work in someone's night. A man who used to come to the mosque heard a voice say: O Allah, You called me and I answered, You commanded me and I obeyed, and this is the sahar, so forgive me. He listened, and it was coming from the house of 'Abdullah ibn Mas'ud (RA). Asked about it, Ibn Mas'ud said that Ya'qub (AS) had put his sons off to the sahar by saying, I will ask my Lord to forgive you. At-Tabari carries this through Muharib ibn Dithar, and Ibn Kathir copies it from him.",
+            "bn": "আয়াতটি একজন মানুষের রাতে কীভাবে জায়গা করে নিয়েছিল, পুরোনো এক বর্ণনায় তা দেখা যায়। এক ব্যক্তি মসজিদে আসতেন। একদিন শুনলেন কেউ বলছে: হে আল্লাহ, আপনি ডেকেছেন, আমি সাড়া দিয়েছি। আপনি হুকুম করেছেন, আমি মেনেছি। এখন সাহরের সময়, আমাকে মাফ করে দিন। কান পেতে বুঝলেন, আওয়াজ আসছে আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর ঘর থেকে। এ নিয়ে জিজ্ঞেস করা হলে ইবন মাসউদ বলেন, ইয়াকুব (আঃ) তো 'আমি আমার রবের কাছে তোমাদের জন্য ক্ষমা চাইব' বলে ছেলেদের ব্যাপারটা সাহর পর্যন্ত রেখে দিয়েছিলেন। তাবারী এটি এনেছেন মুহারিব ইবন দিসারের সূত্রে, আর ইবন কাসীর তাবারী থেকেই তুলে দেন।"
+          },
+          {
+            "en": "The tellings differ in small ways. In at-Tabari and al-Qurtubi the man who listened is an uncle of Muharib; in the text of Ibn Kathir he is 'Umar (RA). Al-Qurtubi's version puts the command and the obedience before the call and the answer. None of the three grades the report, and it is a Companion's practice, not a saying of the Prophet ﷺ. Still, in every telling Ibn Mas'ud (RA) explains his own prayer by pointing to Ya'qub (AS). The reflection on 3:17 has a similar report of him, heard in a corner of the mosque.",
+            "bn": "বর্ণনাগুলোর মধ্যে ছোটখাটো পার্থক্য আছে। তাবারী ও কুরতুবীর কাছে যিনি শুনেছিলেন, তিনি মুহারিবের চাচা। ইবন কাসীরের পাঠে তিনি উমার (রাঃ)। কুরতুবীর ভাষ্যে হুকুম আর মানার কথা আগে, ডাক আর সাড়ার কথা পরে। তিনজনের কেউই বর্ণনাটির মান বলেননি। এটি একজন সাহাবীর আমল, নবী ﷺ-এর বাণী নয়। তবু সব বর্ণনাতেই ইবন মাসউদ (রাঃ) নিজের দোয়ার ব্যাখ্যা দিতে গিয়ে ইয়াকুব (আঃ)-এর কথা বলেন। মসজিদের এক কোণে তাঁর দোয়া শোনার কাছাকাছি আরেকটি বর্ণনা আছে ৩:১৭ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Asked Every Night",
+          "bn": "প্রতি রাতে যে প্রশ্ন আসে"
+        },
+        "p": [
+          {
+            "en": "Why that hour? Al-Baghawi identifies it as the time when Allah says, is there anyone calling, that I may answer him. Ma'arif al-Qur'an names the source, a hadith in al-Bukhari and Muslim: in the last third of every night our Lord descends to the nearest heaven and asks who is calling on Him, who is asking of Him, and who is seeking His forgiveness. In al-Bukhari it is number 1145, from Abu Hurayrah (RA), and the reflection on 51:18 gives the wording. It is a general narration, not a comment on Ya'qub (AS), but its last question names the very thing he promised to do.",
+            "bn": "ওই সময়টাই কেন? বাগাভী চিনিয়ে দেন, এ সেই সময় যখন আল্লাহ বলেন, কেউ কি ডাকছে, আমি তার ডাকে সাড়া দেব। উৎসটা বলে দেয় মাআরিফুল কুরআন: বুখারী ও মুসলিমের এক হাদীস। প্রতি রাতের শেষ তৃতীয়াংশে আমাদের রব নিকটতম আসমানে নেমে আসেন আর জিজ্ঞেস করেন, কে তাঁকে ডাকছে, কে তাঁর কাছে চাইছে, কে তাঁর কাছে ক্ষমা চাইছে। বুখারীতে এটি ১১৪৫ নম্বর, বর্ণনাকারী আবু হুরায়রা (রাঃ)। পুরো ভাষ্য আছে ৫১:১৮ আয়াতের লেখায়। হাদীসটি সাধারণ, ইয়াকুব (আঃ)-কে নিয়ে বলা নয়। তবে এর শেষ প্রশ্নে ঠিক সেই কাজেরই কথা, যার ওয়াদা তিনি করেছিলেন।"
+          },
+          {
+            "en": "Another general narration, which none of these commentaries attaches to the verse, concerns the person praying. Ibn Majah records it from Abu Hurayrah (RA) at 3862 and gives no grading: three prayers are answered without doubt, those of the wronged, of the traveller, and of a father for his child. At-Tirmidhi, who has the last as a father's prayer against his child, grades it hasan (3448); the reflection on 27:62 gives that version. Ya'qub (AS) had been wronged, and he was a father. This verse shows which way he turned his prayer: for them.",
+            "bn": "আরেকটি সাধারণ হাদীস দোয়াকারীকে নিয়ে। এসব তাফসীরের কোনোটিই একে এ আয়াতের সঙ্গে জোড়েনি। ইবন মাজাহ এটি আবু হুরায়রা (রাঃ) থেকে এনেছেন ৩৮৬২ নম্বরে, কোনো মান বলেননি। তিনটি দোয়া নিঃসন্দেহে কবুল হয়: মজলুমের, মুসাফিরের, আর সন্তানের জন্য পিতার। তিরমিযীর বর্ণনায় শেষটি সন্তানের বিরুদ্ধে পিতার দোয়া, আর তিনি একে হাসান বলেছেন (৩৪৪৮)। সে বর্ণনা আছে ২৭:৬২ আয়াতের লেখায়। ইয়াকুব (আঃ)-এর উপর অন্যায় হয়েছিল, আবার তিনি পিতাও। দোয়াটা তিনি কোন দিকে ঘোরালেন, এ আয়াত তা দেখায়: ছেলেদের পক্ষে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Nights They Named",
+          "bn": "আরও যেসব রাতের নাম এসেছে"
+        },
+        "p": [
+          {
+            "en": "Some reports narrow the hour to a date. Tawus, in al-Qurtubi and al-Baghawi, says it was the sahar of Friday night, meaning the night that comes before Friday's day, and that it happened to fall on the night of 'Ashura. Sa'id ibn Jubayr, in al-Qurtubi, names the white nights, the thirteenth, fourteenth and fifteenth, because prayer in them is answered. These are the words of early scholars, and they do not name the same night. No position is taken here. What they share is the thought that Ya'qub (AS) was looking for a time when prayer is heard.",
+            "bn": "কিছু বর্ণনা সময়টাকে নির্দিষ্ট এক তারিখে নিয়ে যায়। কুরতুবী ও বাগাভীর কাছে তাউস বলেন, সেটা ছিল জুমার রাতের সাহর, অর্থাৎ শুক্রবার দিনের আগের রাত, আর ঘটনাক্রমে তা পড়েছিল আশুরার রাতে। কুরতুবীর কাছে সাঈদ ইবন জুবাইর বলেন আইয়ামে বীযের রাতগুলোর কথা: তেরো, চৌদ্দ ও পনেরো তারিখ, কারণ সে রাতগুলোতে দোয়া কবুল হয়। এগুলো আগের যুগের আলেমদের কথা, আর তাঁরা একই রাতের নাম বলেননি। এ লেখা কোনো পক্ষ নিচ্ছে না। সবার মধ্যে মিল এক জায়গায়: ইয়াকুব (আঃ) এমন সময় খুঁজছিলেন, যখন দোয়া শোনা হয়।"
+          },
+          {
+            "en": "Friday night is also raised to the Prophet ﷺ, and here care is needed. At-Tabari has it by two chains from Ibn 'Abbas (RA), and it is part of a long report in at-Tirmidhi (3570) about a prayer for memorising the Qur'an. At-Tirmidhi grades that report hasan gharib and says he knows it only through al-Walid ibn Muslim. Ibn Kathir calls at-Tabari's version gharib by this route and says that raising it to the Prophet ﷺ is open to question. So it is only mentioned. Al-Baghawi also describes what Ya'qub (AS) prayed and how he was answered, but names no source, and nothing is built on that.",
+            "bn": "জুমার রাতের কথাটা নবী ﷺ-এর নামেও বর্ণিত হয়েছে, আর এখানে সাবধান থাকা দরকার। তাবারী এটি ইবন আব্বাস (রাঃ) থেকে দুই সনদে আনেন। তিরমিযীতে (৩৫৭০) এটি আছে কুরআন মুখস্থ রাখার দোয়া নিয়ে লম্বা এক বর্ণনার ভেতরে। তিরমিযী সেই বর্ণনাকে হাসান গরীব বলেছেন, আর জানিয়েছেন, ওয়ালীদ ইবন মুসলিমের সূত্র ছাড়া এটি তাঁর জানা নেই। তাবারীর বর্ণনাকে ইবন কাসীর এই সূত্রে গরীব বলেন, আর নবী ﷺ পর্যন্ত এর পৌঁছানো নিয়ে প্রশ্ন আছে বলে জানান। তাই এখানে শুধু উল্লেখ করা হলো। ইয়াকুব (আঃ) কী দোয়া করেছিলেন আর কী জবাব পেয়েছিলেন, বাগাভী তারও বিবরণ দেন, কিন্তু কোনো উৎস বলেন না। তার উপরও এখানে কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First, What Does Yusuf Say?",
+          "bn": "আগে শুনি ইউসুফ কী বলে"
+        },
+        "p": [
+          {
+            "en": "'Amir ash-Sha'bi heard a different reason in the word. Al-Qurtubi and al-Baghawi both carry his paraphrase: I will ask Yusuf, and if he pardons you, I will ask my Lord to forgive you. On this reading Ya'qub (AS) is waiting for a person, not for an hour. He can speak for the pain done to him, yet part of the wrong was done to someone else, and that one's answer has to be heard first. At-Tabari's gloss, against me and against Yusuf, names the same two people, though he does not draw this conclusion from it.",
+            "bn": "আমির শা'বী শব্দটির ভেতরে শুনেছেন অন্য কারণ। কুরতুবী ও বাগাভী দুজনেই তাঁর ভাষ্য আনেন: আমি ইউসুফকে জিজ্ঞেস করব। সে যদি তোমাদের মাফ করে, তবে আমি আমার রবের কাছে তোমাদের জন্য ক্ষমা চাইব। এ ব্যাখ্যায় ইয়াকুব (আঃ) কোনো সময়ের অপেক্ষায় নেই, আছেন একজন মানুষের অপেক্ষায়। নিজের কষ্টের কথা তিনি নিজে বলতে পারেন। কিন্তু অন্যায়ের একটা অংশ হয়েছে আরেকজনের উপর, আগে তার জবাব শোনা চাই। তাবারীর ভাষ্যে 'আমার সঙ্গে আর ইউসুফের সঙ্গে' বলে এই দুজনেরই নাম আছে, যদিও তিনি তা থেকে এ সিদ্ধান্ত টানেন না।"
+          },
+          {
+            "en": "A reader may object that Yusuf (AS) had already spoken. In 12:92 he told his brothers there would be no reproach upon them, and prayed that Allah forgive them. Ash-Sha'bi's words, as they are given, do not say how he placed the two verses together, and neither al-Qurtubi nor al-Baghawi comments on it here, so the question stays open. The thought behind his reading is worth keeping all the same. In it even a father, and a prophet, does not settle the matter over the head of the one who was hurt.",
+            "bn": "পাঠক বলতে পারেন, ইউসুফ (আঃ) তো আগেই কথা বলে দিয়েছেন। ১২:৯২ আয়াতে তিনি ভাইদের জানিয়েছেন, তাদের উপর কোনো ভর্ৎসনা নেই, আর দোয়া করেছেন আল্লাহ যেন তাদের মাফ করেন। শা'বী এই দুই আয়াতকে কীভাবে মিলিয়েছিলেন, তাঁর যেটুকু কথা পাওয়া যায় তাতে তা নেই। কুরতুবী বা বাগাভীও এখানে এ নিয়ে কিছু বলেন না। প্রশ্নটা তাই খোলাই থাকছে। তবে তাঁর ব্যাখ্যার পেছনের ভাবনাটা ধরে রাখার মতো। সেখানে একজন পিতা, যিনি আবার নবীও, তিনিও যাকে কষ্ট দেওয়া হয়েছে তাকে পাশ কাটিয়ে ব্যাপারটা মিটিয়ে ফেলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yusuf's Today, Ya'qub's I Will",
+          "bn": "ছেলের 'আজ', পিতার 'করব'"
+        },
+        "p": [
+          {
+            "en": "Two answers to a confession stand close together in this surah, and they sound different. Yusuf (AS) says la tathriba 'alaykumu al-yawm, no reproach upon you today. Ya'qub (AS) says sawfa, I will. Al-Qurtubi, on 12:92, passes on a remark of 'Ata' al-Khurasani: needs are more easily sought from the young than from the old; do you not see what Yusuf said, and what Ya'qub said? It is an observation about age, and al-Qurtubi adds no criticism to it. Yusuf's side of the comparison is told in the reflection on 12:92.",
+            "bn": "এ সূরায় স্বীকারোক্তির দুটি জবাব কাছাকাছি আছে, আর দুটির সুর আলাদা। ইউসুফ (আঃ) বলেন, লা তাছরীবা আলাইকুমুল ইয়াওম, আজ তোমাদের উপর কোনো ভর্ৎসনা নেই। ইয়াকুব (আঃ) বলেন সাওফা, সামনে করব। ১২:৯২ আয়াতের আলোচনায় কুরতুবী আতা খুরাসানীর একটি কথা আনেন: প্রবীণদের চেয়ে তরুণদের কাছে প্রয়োজনের কথা বলে সাড়া পাওয়া সহজ। দেখো না ইউসুফ কী বললেন, আর ইয়াকুব কী বললেন? কথাটা বয়স নিয়ে এক পর্যবেক্ষণ, কুরতুবী এর সঙ্গে কোনো সমালোচনা জোড়েননি। ইউসুফ (আঃ)-এর দিকটা বলা আছে ১২:৯২ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Beside the views above, the delay does not read as reluctance. Those who name the sahar have him choosing the best hour for his sons, and ash-Sha'bi has him making sure of Yusuf's pardon. None of the commentaries read here faults Ya'qub (AS) for waiting or says that he was holding back. Ibn Jurayj joined the promise to the words if Allah wills in 12:99, a reading at-Tabari does not accept; the reflection on 12:99 explains it. Some pardons come at once and some come with time around them. This surah has both, in one family.",
+            "bn": "উপরের মতগুলোর পাশে রাখলে এ দেরিকে অনিচ্ছা বলে মনে হয় না। যাঁরা সাহরের কথা বলেন, তাঁদের কাছে তিনি ছেলেদের জন্য সবচেয়ে ভালো সময়টা বেছে নিচ্ছেন। শা'বীর কাছে তিনি ইউসুফের মাফ করাটা নিশ্চিত করে নিচ্ছেন। এখানে দেখা কোনো তাফসীরই অপেক্ষার জন্য ইয়াকুব (আঃ)-এর দোষ ধরেনি, তিনি মনে কিছু চেপে রেখেছিলেন এমনও বলেনি। ইবন জুরাইজ এ ওয়াদাকে জুড়েছেন ১২:৯৯ আয়াতের 'আল্লাহ চাইলে' কথাটির সঙ্গে। তাবারী সে পাঠ গ্রহণ করেননি, আর ১২:৯৯ আয়াতের লেখায় তার ব্যাখ্যা আছে। কোনো মাফ আসে সঙ্গে সঙ্গে, কোনোটা আসে সময় নিয়ে। এ সূরায় একই পরিবারে দুটোই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Asks, Allah Forgives",
+          "bn": "চাইবেন তিনি, মাফ করবেন আল্লাহ"
+        },
+        "p": [
+          {
+            "en": "Notice what Ya'qub (AS) does not say. He does not tell them, you are forgiven. He says he will ask, and names whom: rabbi, my Lord. The second clause says why asking is worth it. At-Tabari takes al-Ghafur as He who covers the sins of those who repent to Him, and ar-Rahim as merciful to them, so that He does not punish them after their repentance. Al-Muyassar too speaks of His repentant servants. Ibn Kathir is brief: whoever turns to Him in repentance, He turns to him. As-Sa'di hears a father's hope in Allah, that He will forgive them and have mercy on them.",
+            "bn": "ইয়াকুব (আঃ) কী বলেননি, সেটা খেয়াল করার মতো। তিনি বলেননি, তোমাদের মাফ হয়ে গেছে। বলেছেন, তিনি চাইবেন। কার কাছে, তাও বলেছেন: রাব্বী, আমার রবের কাছে। চেয়ে লাভ কী, তা বলে দেয় পরের অংশ। তাবারীর ব্যাখ্যায় গাফূর তিনি, যিনি তওবাকারীদের গুনাহ ঢেকে দেন। আর রাহীম তিনি, যিনি তাদের প্রতি দয়া করে তওবার পর আর শাস্তি দেন না। মুয়াসসারও বলেন তাঁর তওবাকারী বান্দাদের কথা। ইবন কাসীরের কথা সংক্ষিপ্ত: যে তাঁর দিকে তওবা করে ফেরে, তিনিও তার তওবা কবুল করেন। সা'দী এখানে শোনেন আল্লাহর কাছে এক পিতার আশা, তিনি এদের মাফ করবেন, এদের উপর রহম করবেন।"
+          },
+          {
+            "en": "The same closing words, innahu huwa al-Ghafur ar-Rahim, end two other verses. In 28:16 Musa (AS) asks his Lord for forgiveness and is forgiven. In 39:53 servants who have gone to excess against themselves are told not to despair of Allah's mercy. Ya'qub (AS) had ended an earlier sentence in the same shape. In 12:83, when more than one son was missing, he said innahu huwa al-'Alim al-Hakim, He is the Knowing, the Wise. These links are this reflection's own. In loss he leaned on Allah's knowledge and wisdom; with repentant sons before him, he leans on His forgiveness and mercy.",
+            "bn": "ইন্নাহূ হুওয়াল গাফূরুর রাহীম, হুবহু এই কথায় শেষ হয়েছে আরও দুটি আয়াত। ২৮:১৬ আয়াতে মূসা (আঃ) তাঁর রবের কাছে ক্ষমা চান, আর তাঁকে ক্ষমা করা হয়। ৩৯:৫৩ আয়াতে নিজেদের উপর বাড়াবাড়ি করা বান্দাদের বলা হয়, আল্লাহর রহমত থেকে নিরাশ হয়ো না। ইয়াকুব (আঃ) আগেও একটি কথা শেষ করেছিলেন একই ধাঁচে। ১২:৮৩ আয়াতে, যখন একের বেশি ছেলে তাঁর কাছে নেই, তিনি বলেছিলেন ইন্নাহূ হুওয়াল আলীমুল হাকীম, তিনিই সর্বজ্ঞ, প্রজ্ঞাময়। এই মিলগুলো এ লেখার নিজের দেখা। হারানোর দিনে তিনি ভর দিয়েছিলেন আল্লাহর ইলম ও হিকমতের উপর। ছেলেরা তওবা করে সামনে দাঁড়ালে ভর দেন তাঁর মাগফিরাত ও রহমতের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praying for Someone Who Hurt You",
+          "bn": "যে কষ্ট দিয়েছে, তার জন্য দোয়া"
+        },
+        "p": [
+          {
+            "en": "The verse describes one father, his sons, and a wrong they had admitted. It licenses nothing against any living person or community, and it gives nobody the right to press someone who is still being harmed to forgive on demand: here the admission in 12:97 came first. It also leaves the hour unnamed, and no sound hadith in the commentaries read here fixes it. The sahar is praised for asking forgiveness in 3:17 and 51:18, and whoever can rise then has a good hour. Whoever cannot may still ask at any other.",
+            "bn": "আয়াতটি একজন পিতা, তাঁর ছেলেরা আর তাদের স্বীকার করা এক অন্যায়ের কথা বলে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। যার উপর এখনো অন্যায় চলছে, তাকে মাফ করতে চাপ দেওয়ার অধিকারও এ আয়াত কাউকে দেয় না। এখানে আগে এসেছে ১২:৯৭ আয়াতের স্বীকারোক্তি। সময়টার নামও আয়াতে নেই, আর এখানে দেখা তাফসীরগুলোতে এমন কোনো সহীহ হাদীস নেই যা তা ঠিক করে দেয়। ক্ষমা চাওয়ার সময় হিসেবে সাহরের প্রশংসা আছে ৩:১৭ ও ৫১:১৮ আয়াতে। যে তখন উঠতে পারে, তার জন্য সময়টা ভালো। যে পারে না, সে অন্য যেকোনো সময়েও চাইতে পারে।"
+          },
+          {
+            "en": "What can be taken from Ya'qub (AS) is small enough to do this week. If someone has admitted a wrong to you and warm words will not come yet, you can still say, I will pray for you, and then do it. Pick a time when the house is quiet and you are not hurried. Say the person's name before Allah and ask Him to forgive them, without adding a list of what they did. And if the apology was yours, do not measure the answer by its speed. I will can be a yes.",
+            "bn": "ইয়াকুব (আঃ)-এর কাছ থেকে যা নেওয়া যায়, তা এ সপ্তাহেই করার মতো ছোট কাজ। কেউ হয়তো আপনার কাছে অন্যায় স্বীকার করেছে, কিন্তু নরম কথা এখনো মুখে আসছে না। তবু বলতে পারেন, আমি তোমার জন্য দোয়া করব। তারপর সত্যিই করুন। এমন সময় বেছে নিন যখন ঘর নীরব, আপনারও তাড়া নেই। আল্লাহর সামনে মানুষটির নাম নিন, তার জন্য ক্ষমা চান। সে কী কী করেছে, সে তালিকা আর জুড়বেন না। আর মাফ যদি আপনিই চেয়ে থাকেন, জবাব কত তাড়াতাড়ি এল তা দিয়ে জবাবটা মাপবেন না। 'করব' কথাটাও 'হ্যাঁ' হতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "12:99": {
     "sections": [
       {
