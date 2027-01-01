@@ -74863,6 +74863,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give your word exactly as the matter was, leaving nothing out; let fear of Allah keep it true where no second oath could ever expose you.",
     "lessonBn": "ঘটনা যেমন ছিল ঠিক তেমনই বলুন, কিছু বাদ না রেখে; যেখানে আরেকটা কসম এসে আপনাকে কখনো ধরিয়ে দেবে না, সেখানেও আল্লাহর ভয়ই আপনার কথাকে সত্য রাখুক।"
+  },
+  "43:14": {
+    "reflectionEn": "The bag is packed, the seat is found, and the journey is about to begin. At that moment I am taught to say something no ticket mentions: to our Lord we will surely return. It sounds like a strange thing to say on the way to work, or on the way to a wedding. But every trip I take has an end I planned for, and this one line names the end I did not choose. It does not ask me to be afraid or to stay at home. It asks me to travel awake. I check the lock, the charger and the time of departure. What have I checked for the other return, the one that needs no booking and can't be cancelled?",
+    "reflectionBn": "ব্যাগ গোছানো শেষ, আসনও পাওয়া গেছে, এখনই যাত্রা শুরু হবে। ঠিক তখন আমাকে এমন একটা কথা বলতে শেখানো হলো, যা কোনো টিকিটে লেখা থাকে না: আর আমরা অবশ্যই আমাদের রবের কাছে ফিরে যাব। কাজে যাওয়ার পথে বা বিয়েবাড়ি যাওয়ার পথে কথাটা কেমন যেন অচেনা শোনায়। অথচ আমার প্রতিটি যাত্রার শেষ আমি নিজে ঠিক করি, আর এই একটি বাক্য মনে করিয়ে দেয় সেই শেষের কথা, যা আমি ঠিক করিনি। আয়াতটি আমাকে ভয় পেতে বলে না, ঘরে বসে থাকতেও বলে না। বলে, জেগে থেকে পথ চলো। আমি তালা দেখি, চার্জার দেখি, ছাড়ার সময় দেখি। কিন্তু অন্য যে ফেরা, যার জন্য টিকিট কাটতে হয় না, যা বাতিলও করা যায় না, তার জন্য আমি কী দেখে রেখেছি?",
+    "pointsEn": [
+      "If this trip turned out to be my last, what would I wish I had settled before leaving the house?",
+      "Do I say these words when I travel, and when I do, does the second half reach my heart or only my tongue?",
+      "When I think of returning to my Lord, do I feel dread, comfort or nothing at all, and what does that tell me?",
+      "Which journeys of mine pass in such distraction that I arrive without remembering Allah even once?",
+      "What one good deed could I carry with me on the next road I take?"
+    ],
+    "pointsBn": [
+      "এই যাত্রাই যদি আমার শেষ যাত্রা হতো, ঘর ছাড়ার আগে কোন কাজটা মিটিয়ে আসিনি বলে আফসোস করতাম?",
+      "সফরে কি আমি এ কথাগুলো পড়ি? পড়লে শেষ অংশটা কি মনে পৌঁছায়, নাকি শুধু মুখেই থেকে যায়?",
+      "রবের কাছে ফিরে যাওয়ার কথা ভাবলে আমার কী হয়: ভয়, স্বস্তি, নাকি কিছুই না? এতে নিজের সম্পর্কে আমি কী বুঝি?",
+      "আমার কোন কোন যাত্রা এমন বেখেয়ালে কাটে যে একবারও আল্লাহকে মনে না করেই পৌঁছে যাই?",
+      "সামনে যে পথে বের হব, সেখানে সঙ্গে নেওয়ার মতো একটা নেক আমল কী হতে পারে?"
+    ],
+    "lessonEn": "Let every departure remind you of the return to your Lord: say it as you set out, put right what you can, and carry good deeds for the longer road.",
+    "lessonBn": "প্রতিটি যাত্রা আপনাকে রবের কাছে ফেরার কথা মনে করিয়ে দিক। রওনা হওয়ার সময় কথাটা বলুন, যা শুধরে নেওয়া যায় শুধরে নিন, আর লম্বা পথটার জন্য নেক আমল সঙ্গে নিন।"
   }
 };
 

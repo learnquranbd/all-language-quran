@@ -1163,6 +1163,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Rider's Closing Line",
+          "bn": "আরোহীর মুখের শেষ কথাটি"
+        },
+        "p": [
+          {
+            "en": "Wa inna ila rabbina la-munqalibun: and to our Lord we will surely return. The verse is four words in Arabic, and it does not open a new subject. It finishes what the rider was given to say in 43:13. At-Tabari begins his comment with exactly that: wa li-yaqulu aydan, and let them also say. Al-Muyassar has the same, turned to the listener: and so that you also say. The words are placed on the travellers' own tongues.",
+            "bn": "ওয়া ইন্না ইলা রাব্বিনা লামুনকালিবূন: আর আমরা অবশ্যই আমাদের রবের কাছে ফিরে যাব। আরবিতে আয়াতটিতে শব্দ চারটি। এখানে নতুন কোনো প্রসঙ্গ শুরু হয়নি। ৪৩:১৩ আয়াতে আরোহীকে যা বলতে শেখানো হয়েছিল, এ তারই শেষ অংশ। তাবারী ঠিক এ কথা দিয়েই ব্যাখ্যা শুরু করেন: ওয়া লিইয়াকূলূ আইদান, তারা যেন আরও বলে। মুয়াসসারেও তা-ই আছে, শুধু সম্বোধনটা শ্রোতার দিকে: তোমরা যেন আরও বলো। কথাটা মুসাফিরদের নিজেদের মুখেই তুলে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The reflection on 43:13 follows the rider up to the seat and through the words of praise. This one stays with what is added after them. It is a line in which the mount is not mentioned at all. Why should a sentence about the last return be spoken at the start of an ordinary ride? None of the commentaries read here gives an occasion of revelation for it, but several of them answer that question.",
+            "bn": "৪৩:১৩ আয়াতের আলোচনা আরোহীর সঙ্গে গেছে আসনে বসা পর্যন্ত, প্রশংসার কথাগুলো পর্যন্ত। এ আলোচনা থাকবে তার পরের বাড়তি কথাটুকু নিয়ে। এ এমন এক বাক্য, যেখানে বাহনের নামগন্ধ নেই। সাধারণ একটা যাত্রার শুরুতে শেষ ফেরার কথা কেন বলতে হবে? যে তাফসীরগুলো এখানে দেখা হয়েছে, তার কোনোটিই এ আয়াত নাযিলের আলাদা কোনো উপলক্ষ জানায় না। তবে প্রশ্নটার উত্তর কয়েকজন দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Glosses, One Arrival",
+          "bn": "তিন শব্দে একই পৌঁছানো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains munqalibun with two words side by side: after our death we are sa'irun to Him, bound to end up with Him, and raji'un, returning. Al-Muyassar repeats the pair. Ibn Kathir keeps the first, sa'irun to Him after our death. Al-Baghawi chooses a third, munsarifun fi l-ma'ad, going off to Him at the final return. The verse itself does not use the word death. Three of these four supply it, and the fourth says the same by naming the life to come. On this the four agree: the return meant here is not the trip back home.",
+            "bn": "মুনকালিবূন শব্দটি তাবারী বোঝান পাশাপাশি দুটি শব্দে: মৃত্যুর পর আমরা তাঁর কাছে সা-ইরূন, মানে শেষমেশ তাঁর কাছেই গিয়ে পৌঁছাব, আর রাজি'ঊন, মানে ফিরে যাব। মুয়াসসার এই জোড়াই আবার বলে। ইবন কাসীর রাখেন প্রথমটি: মৃত্যুর পর আমরা তাঁর কাছেই পৌঁছাব। বাগাভী নেন তৃতীয় একটি শব্দ, মুনসারিফূনা ফিল মাআদ: শেষ প্রত্যাবর্তনে তাঁর দিকে চলে যাব। আয়াতে মৃত্যু শব্দটি নেই। এ চারটির তিনটি সেটা যোগ করে, আর চতুর্থটি পরকালের নাম নিয়ে একই কথা বলে। চারটিই একমত, এখানে যে ফেরার কথা, তা বাড়ি ফেরা নয়।"
+          },
+          {
+            "en": "Al-Qurtubi keeps the verse's own word and sets another beside it that sounds close to it. The rider, he says, is munqalib to Allah, returning to Him, and ghayr munfalit, not slipping free, from His decree. The pairing says a good deal in little space. A traveller chooses the road, the pace and the place to stop. He may turn back halfway, or never set out. Of this return he chooses nothing, neither whether nor when.",
+            "bn": "কুরতুবী আয়াতের নিজের শব্দটাই রাখেন, আর তার পাশে বসান শুনতে কাছাকাছি আরেকটি শব্দ। তিনি বলেন, আরোহী আল্লাহর দিকে মুনকালিব, মানে ফিরে যাচ্ছে, আর তাঁর ফয়সালা থেকে গাইরু মুনফালিত, মানে ফসকে বেরিয়ে যেতে পারছে না। অল্প কথায় অনেকখানি বলা হয়ে গেল। মুসাফির পথ বেছে নেয়, গতি বেছে নেয়, কোথায় থামবে তাও বেছে নেয়। চাইলে মাঝপথ থেকে ঘুরে আসে, চাইলে বেরই হয় না। শুধু এই ফেরার বেলায় তার বাছাই করার কিছু নেই, হবে কি না তাও না, কবে হবে তাও না।"
+          },
+          {
+            "en": "Elsewhere the Qur'an uses the same verb for people reaching their own homes. In 12:62 Yusuf (AS) has the price put back in the bags so that the travellers may recognise it idha nqalabu ila ahlihim, when they have gone back to their families; al-Baghawi explains that verb with insarafu, close kin to his gloss here. In 84:9 the one whose reckoning was easy goes back to his people happy, which at-Tabari reads as his family in the Garden. The observation is ours: the rider setting out is given, for his last destination, a word that also serves for coming home.",
+            "bn": "কুরআনের অন্য জায়গায় এই একই ক্রিয়া এসেছে মানুষের নিজের ঘরে ফেরা বোঝাতে। ১২:৬২ আয়াতে ইউসুফ (আঃ) দামটা ওদের থলেতে ফিরিয়ে রাখতে বলেন, যাতে ওরা চিনতে পারে ইযানকালাবূ ইলা আহলিহিম, মানে যখন পরিবারের কাছে ফিরে যাবে। বাগাভী সেখানে ক্রিয়াটি বোঝান 'ইনসারাফূ' দিয়ে, এখানকার ব্যাখ্যার খুব কাছের শব্দ। ৮৪:৯ আয়াতে যার হিসাব সহজ হয়েছে, সে খুশিমনে ফিরে যায় আপনজনের কাছে। তাবারীর পাঠে এরা জান্নাতে তার পরিবার। আমাদের নিজেদের চোখে যা পড়ে তা এই: যে মানুষ সবে ঘর ছেড়ে বের হচ্ছে, তার শেষ গন্তব্যের জন্য তাকে দেওয়া হলো এমন শব্দ, যা ঘরে ফেরার জন্যও চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Likeness, Danger and Habit",
+          "bn": "মিল, বিপদ আর অভ্যাস"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir finds the reason in a likeness. To Him, he says, is our greatest journey, and the verse belongs to the kind of speech in which travel in this world draws attention to travel towards the next. He sets it beside two other verses that work in the same way, one about provisions and one about clothing; the reflection on 43:13 gives them both. On this reading the small trip is a picture of the large one. Whoever sees the one should think of the other.",
+            "bn": "ইবন কাসীর কারণটা খুঁজে পান মিলের ভেতরে। তাঁর কথায়, তাঁর দিকেই আমাদের সবচেয়ে বড় সফর। আয়াতটি সেই ধরনের কথা, যেখানে দুনিয়ার পথচলা দেখিয়ে আখিরাতের পথচলার দিকে নজর ফেরানো হয়। একই ধাঁচের আরও দুটি আয়াত তিনি পাশে রাখেন, একটি পাথেয় নিয়ে, অন্যটি পোশাক নিয়ে। ৪৩:১৩ আয়াতের আলোচনায় দুটিই আছে। এভাবে পড়লে ছোট সফরটা বড় সফরের ছবি। একটা চোখে পড়লে অন্যটা মনে আসার কথা।"
+          },
+          {
+            "en": "Al-Qurtubi finds it in danger. To mount is to touch one of the causes of death, so at that very moment a person is told not to forget his day. The reflection on 43:13 relates his examples. What matters here is where he says the remembering leads. The rider should not let it go, in heart or on tongue, until he is ready to meet Allah by having set himself right. He should beware too that this ride may be, in Allah's knowledge, one of the causes of his death while he is heedless.",
+            "bn": "কুরতুবী কারণ খুঁজে পান বিপদে। বাহনে ওঠা মানে মৃত্যুর একটা কারণকে ছুঁয়ে ফেলা। তাই ঠিক ওই মুহূর্তেই মানুষকে বলা হয়, নিজের দিনটির কথা ভুলো না। তাঁর দেওয়া উদাহরণগুলো ৪৩:১৩ আয়াতের আলোচনায় আছে। এখানে দেখার বিষয়, এই স্মরণ কোথায় নিয়ে যায় বলে তিনি মনে করেন। মনে আর মুখে আরোহী এটা ছাড়বে না, যতক্ষণ না নিজেকে শুধরে আল্লাহর সঙ্গে দেখা করার জন্য তৈরি হয়। এ সতর্কতাও তার থাকা চাই যে আল্লাহর জ্ঞানে এই যাত্রাই হয়তো তার মৃত্যুর একটা কারণ, অথচ সে বেখবর।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an finds it in habit. These words teach, it says, that every time a man embarks on a journey he should think also of his last arduous journey to the Hereafter, which has to be undertaken in all circumstances. Ibn Kathir's reason would hold on the safest road in the world, since the likeness remains. Al-Qurtubi's is felt most where the road is rough. The third turns both into something regular.",
+            "bn": "মাআরিফুল কুরআন কারণ খুঁজে পায় অভ্যাসে। সেখানে বলা হয়েছে, এ কথাগুলো শেখায়, মানুষ যতবার সফরে বের হবে ততবার যেন আখিরাতের সেই শেষ কঠিন সফরের কথাও ভাবে, যা সব অবস্থাতেই করতে হবে। ইবন কাসীরের কারণটি দুনিয়ার সবচেয়ে নিরাপদ রাস্তাতেও খাটে, কারণ মিলটা সেখানেও থাকে। কুরতুবীরটা সবচেয়ে বেশি টের পাওয়া যায় যেখানে পথ বিপজ্জনক। আর তৃতীয়টি দুটোকেই নিয়মিত অভ্যাসে এনে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Before a Tyrant",
+          "bn": "জালিমের সামনে একই কথা"
+        },
+        "p": [
+          {
+            "en": "Nearly the same words stand twice more in the Qur'an, and no one there is setting out on a ride. Pharaoh has threatened the magicians who believed with cutting off their hands and feet on opposite sides, and with crucifixion. They answer: inna ila rabbina munqalibun, to our Lord we will return (7:125). At-Tabari explains the word there as going back to Allah and ending up with Him. Ibn Kathir hears certainty in it: we are now sure that we are returning to Him, and His punishment is more severe than yours. As-Sa'di hears unconcern: so we do not mind your punishment.",
+            "bn": "প্রায় একই কথা কুরআনে আরও দুবার আছে, আর সেখানে কেউ বাহনে চড়ে রওনা হচ্ছে না। যে জাদুকরেরা ঈমান এনেছে, ফেরাউন তাদের হুমকি দিয়েছে বিপরীত দিক থেকে হাত-পা কেটে ফেলার, শূলে চড়ানোর। তারা জবাব দেয়: ইন্না ইলা রাব্বিনা মুনকালিবূন, আমরা তো আমাদের রবের কাছেই ফিরে যাব (৭:১২৫)। তাবারী সেখানে শব্দটির অর্থ করেন আল্লাহর কাছে ফেরা, তাঁর কাছেই গিয়ে পৌঁছানো। ইবন কাসীর এতে শোনেন নিশ্চিত বিশ্বাস: আমরা এখন নিশ্চিত যে তাঁর কাছেই ফিরছি, আর তাঁর শাস্তি তোমার শাস্তির চেয়ে কঠিন। সা'দী শোনেন বেপরোয়া ভাব: তাই তোমার শাস্তির পরোয়া আমরা করি না।"
+          },
+          {
+            "en": "In 26:50 two words come first: la dayr, no harm. At-Tabari's commentary explains the return there as a return to a Lord who will reward their patience under Pharaoh's punishment and their firmness in His oneness. Al-Qurtubi has them returning to a generous and merciful Lord. The comparison is our own: the clause that sobers a comfortable rider steadies people facing death. These verses describe a ruler of the past and what he did; they license nothing against any living person or community.",
+            "bn": "২৬:৫০ আয়াতে এর আগে আরও দুটি শব্দ আছে: লা দাইর, কোনো ক্ষতি নেই। তাবারীর তাফসীরে এই ফেরা মানে এমন রবের কাছে ফেরা, যিনি ফেরাউনের শাস্তির মুখে তাদের সবর আর তাঁর একত্বে তাদের অটল থাকার প্রতিদান দেবেন। কুরতুবীর কথায়, তারা ফিরছে দয়ালু ও মহানুভব এক রবের কাছে। তুলনাটা আমাদের নিজেদের: যে কথা আরামে বসা আরোহীকে সজাগ করে, সে কথাই মৃত্যুর মুখে দাঁড়ানো মানুষকে শক্ত রাখে। এ আয়াতগুলো অতীতের এক শাসক ও তার কাজের বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Returning Becomes a Boast",
+          "bn": "ফেরার কথা যখন অহংকার"
+        },
+        "p": [
+          {
+            "en": "Another man in the Qur'an speaks of going back to his Lord. The owner of the two gardens in al-Kahf says he does not think the Hour will come, and then: if I am brought back to my Lord, I will surely find better than this as a munqalab, a place of return (18:36). Ibn Kathir fills in his reasoning: I am favoured with my Lord, and but for that He would not have given me all this. Al-Qurtubi reads it alike. As-Sa'di weighs whether the man believed it or was mocking, and finds mockery the more apparent.",
+            "bn": "রবের কাছে ফেরার কথা কুরআনে আরেকজনও বলে। সূরা কাহফের দুই বাগানের মালিক প্রথমে বলে, কিয়ামত হবে বলে সে মনে করে না। তারপর বলে: আর যদি আমাকে আমার রবের কাছে ফিরিয়ে নেওয়া হয়ই, তবে মুনকালাব হিসেবে, মানে ফেরার জায়গা হিসেবে, আমি এর চেয়ে ভালো কিছুই পাব (১৮:৩৬)। ইবন কাসীর তার যুক্তিটা খুলে বলেন: রবের কাছে আমার কদর আছে, তা না হলে তিনি আমাকে এত কিছু দিতেন না। কুরতুবীও এভাবেই পড়েন। লোকটি সত্যিই এটা ভাবত, নাকি ঠাট্টা করছিল, সা'দী দুটোই বিবেচনা করেন। তাঁর কাছে ঠাট্টার দিকটাই বেশি স্পষ্ট।"
+          },
+          {
+            "en": "Put his sentence beside the rider's, as we do here on our own account. He treats the return as doubtful and the reward as certain. The rider is taught the reverse: the return is certain, and about the reward he claims nothing. The passage presents its two men as an example (18:32), so it is there for us to examine ourselves, and it gives no one leave to judge the faith of a person who has wealth.",
+            "bn": "তার কথাটা আরোহীর কথার পাশে রাখুন। এ তুলনাও আমাদের নিজেদের। লোকটির কাছে ফেরাটা সন্দেহের, কিন্তু পুরস্কারটা নিশ্চিত। আরোহীকে শেখানো হয় ঠিক উল্টোটা: ফেরা নিশ্চিত, আর পুরস্কার নিয়ে সে কোনো দাবি করে না। সূরাটি এই দুজনকে এনেছে উদাহরণ হিসেবে (১৮:৩২)। তাই কাহিনিটা নিজেকে যাচাই করার জন্য। কারও সম্পদ আছে বলে তার ঈমান নিয়ে রায় দেওয়ার অনুমতি এতে কেউ পায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refuge From a Sad Homecoming",
+          "bn": "দুঃখের ফেরা থেকে আশ্রয়"
+        },
+        "p": [
+          {
+            "en": "The Prophet ﷺ said this verse when he travelled. Ibn Kathir brings reports of it from 'Ali (RA) and from Ibn 'Umar (RA); the reflection on 43:13 quotes the first, and the reflection on 23:28 gives the words of the second as Sahih Muslim has it (1342). In that second report the verse is followed at once by a supplication for the road. Al-Qurtubi too follows the verse with such a supplication, and one of the things it asks refuge from is ka'abat al-munqalab, gloom at the return.",
+            "bn": "সফরে নবী ﷺ এ আয়াতটি পড়তেন। ইবন কাসীর এ নিয়ে আলী (রাঃ) ও ইবন উমার (রাঃ)-এর বর্ণনা আনেন। প্রথমটির উদ্ধৃতি আছে ৪৩:১৩ আয়াতের আলোচনায়। দ্বিতীয়টি সহীহ মুসলিমে (১৩৪২) যেভাবে এসেছে, তার কথাগুলো আছে ২৩:২৮ আয়াতের আলোচনায়। ওই দ্বিতীয় বর্ণনায় আয়াতটির ঠিক পরেই আসে পথের দোয়া। কুরতুবীও আয়াতের পরে এমন একটি দোয়া আনেন। তাতে যেসব থেকে আশ্রয় চাওয়া হয়, তার একটি কাআবাতুল মুনকালাব, মানে ফেরার সময়ের বিষণ্নতা।"
+          },
+          {
+            "en": "Sunan Abu Dawud (2598) carries a supplication of this kind, with no grading stated there: \"Narrated AbuHurayrah: When the Messenger of Allah (ﷺ) proceeded on journey, he would say: O Allah, Thou art the Companion in the journey, and the One Who looks after the family; O Allah, I seek refuge in Thee from the difficulty of travelling, finding harm when I return, and unhappiness in what I see coming to my family and property. O Allah, make the length of his journey short for us, and the journey easy for us.\"",
+            "bn": "এ ধরনের একটি দোয়া আছে সুনান আবু দাউদে (২৫৯৮), সেখানে হাদীসটির কোনো মান উল্লেখ করা হয়নি: \"আবু হুরাইরা (রাঃ) বর্ণনা করেন: রাসূলুল্লাহ ﷺ যখন সফরে বের হতেন, বলতেন: হে আল্লাহ, সফরে আপনিই সঙ্গী, আর পরিবারের দেখাশোনা আপনিই করেন। হে আল্লাহ, আমি আপনার আশ্রয় চাই সফরের কষ্ট থেকে, ফিরে এসে খারাপ কিছু পাওয়া থেকে, আর পরিবার ও সম্পদে দুঃখজনক কিছু দেখা থেকে। হে আল্লাহ, আমাদের জন্য পথের দূরত্ব কমিয়ে দিন, আর সফর সহজ করে দিন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Abu Hurayrah's (RA) narration is a general one about travel, and the commentaries read here do not attach this wording to the verse. In its Arabic, what the English calls finding harm when I return is again ka'abat al-munqalab. Munqalab and munqalibun share a root, and the echo is there for any reader to hear. The traveller says that the great return is sure, and asks that the small one not be sad. He is not told to stop caring about his door, his family or his goods.",
+            "bn": "আবু হুরাইরা (রাঃ)-এর বর্ণনাটি সফর নিয়ে সাধারণ একটি বর্ণনা। এখানে দেখা তাফসীরগুলো ঠিক এই ভাষ্যটিকে আয়াতের সঙ্গে জোড়ে না। 'ফিরে এসে খারাপ কিছু পাওয়া' কথাটির জায়গায় আরবিতে আবারও আছে কাআবাতুল মুনকালাব। মুনকালাব আর মুনকালিবূন একই মূল থেকে আসা। যে কোনো পাঠক মিলটা নিজের কানেই শুনতে পাবেন। মুসাফির বলছে, বড় ফেরাটা নিশ্চিত। আবার চাইছে, ছোট ফেরাটা যেন দুঃখের না হয়। ঘরের দরজা, পরিবার, জিনিসপত্রের চিন্তা ছেড়ে দিতে তাকে বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Month's Road, Unnoticed",
+          "bn": "এক মাসের পথ, টেরই পায়নি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes with the opposite picture. He speaks of seeking refuge in Allah from being like those who call their friends to an outing on horses or in boats and carry wine and instruments with them, drinking as they ride and remembering no one but Shaytan. Then he quotes az-Zamakhshari, who had heard of a ruler who rode from one town to another, a month apart, drinking all the way. He came to himself only after he had settled at his destination, and had felt nothing of the journey.",
+            "bn": "কুরতুবী শেষ করেন উল্টো একটা ছবি দিয়ে। তিনি আল্লাহর আশ্রয় চাওয়ার কথা বলেন তাদের মতো হওয়া থেকে, যারা বন্ধুদের ডেকে নেয় ঘোড়ায় বা নৌকায় বেড়াতে, আর সঙ্গে নেয় মদ ও বাদ্যযন্ত্র। পথে তারা পান করতে থাকে, শয়তান ছাড়া কারও কথা মনে করে না। এরপর তিনি যামাখশারীর কথা তোলেন। যামাখশারী শুনেছিলেন এক শাসকের কথা, যে এক শহর থেকে আরেক শহরে গিয়েছিল সারা পথ মদ পান করতে করতে। মাঝে ছিল এক মাসের রাস্তা। গন্তব্যে পৌঁছে থিতু হওয়ার পরে তবে তার হুঁশ ফেরে। সফরের কিছুই সে টের পায়নি।"
+          },
+          {
+            "en": "It is hearsay, told without a name or a chain, and az-Zamakhshari uses it only for the question he draws: how far are such riders from what this verse commands? The story reaches beyond wine, though the application is ours. A whole month of road went by, and the traveller did not know he had moved. Many journeys pass that way now with nothing stronger than a screen, and so can a life. The verse asks for the contrary habit. Before the first step, say aloud where all of it ends, and then travel as someone who knows he is moving.",
+            "bn": "এটি শোনা কথা, কোনো নাম নেই, কোনো সূত্রও নেই। যামাখশারী এটা এনেছেন শুধু একটা প্রশ্ন তুলতে: এ আয়াতে যা করতে বলা হলো, তা থেকে এমন আরোহীরা কত দূরে? গল্পটার নাগাল মদের চেয়েও দূরে যায়, তবে এ প্রয়োগ আমাদের নিজেদের। পুরো এক মাসের পথ পেরিয়ে গেল, অথচ মুসাফির জানলই না সে চলেছে। এখন অনেক সফর এভাবেই কাটে, মদ লাগে না, হাতের একটা পর্দাই যথেষ্ট। গোটা জীবনও এভাবে কেটে যেতে পারে। আয়াতটি চায় উল্টো অভ্যাস। প্রথম কদমের আগেই মুখে বলুন, সবকিছুর শেষ কোথায়। তারপর পথ চলুন এমন মানুষের মতো, যে জানে সে চলছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Luggage for the Last Leg",
+          "bn": "শেষ পথটুকুর সামানপত্র"
+        },
+        "p": [
+          {
+            "en": "If the last journey is certain, what makes it bearable? Ma'arif al-Qur'an answers in the verse's own imagery: the only way to make it easy is to have a vehicle of good deeds. Al-Qurtubi's answer was to put oneself right. As-Sa'di, writing on 2:197, separates two kinds of provision. Food for the road keeps the body going. The real provision, whose benefit stays with its owner in this world and the next, is taqwa, and whoever leaves it behind is stranded on the way. The reflection on 2:197 says more about that packing.",
+            "bn": "শেষ সফর যদি নিশ্চিতই হয়, তবে তা সহজ হবে কিসে? মাআরিফুল কুরআন জবাব দেয় আয়াতেরই ছবি দিয়ে: সে সফর সহজ করার একমাত্র উপায় নেক আমলের একটা বাহন থাকা। কুরতুবীর জবাব ছিল নিজেকে শুধরে নেওয়া। ২:১৯৭ আয়াতের ব্যাখ্যায় সা'দী দুই রকম পাথেয়কে আলাদা করেন। পথের খাবার শরীরটাকে চালু রাখে। আর আসল পাথেয়, যার উপকার দুনিয়া ও আখিরাতে মালিকের সঙ্গে থেকে যায়, তা হলো তাকওয়া। যে এটা ফেলে যায়, সে মাঝপথে আটকা পড়ে। এই গোছগাছ নিয়ে আরও কথা আছে ২:১৯৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What follows is our own application, for people who travel by bus, ferry, train or plane. Between sitting down and moving off there are usually a few empty seconds. They are enough for both verses. Let the second one put a question before the phone does: whom do I owe, whom have I hurt, which prayer is waiting? One of these can often be settled before the next stop. A person who checks the lock and the ticket already knows how to prepare. The verse asks for the same care.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের প্রয়োগ, যারা বাস, লঞ্চ, ট্রেন বা বিমানে চলি তাদের জন্য। বসা আর গাড়ি ছাড়ার মাঝখানে সাধারণত কয়েকটা ফাঁকা মুহূর্ত থাকে। দুটি আয়াত পড়তে এটুকুই যথেষ্ট। ফোন হাতে নেওয়ার আগে দ্বিতীয় আয়াতটিকে একটা প্রশ্ন করতে দিন: কার কাছে আমার দেনা আছে, কাকে কষ্ট দিয়েছি, কোন নামাজ বাকি? পরের স্টপেজ আসার আগেই এর একটা অনেক সময় মিটিয়ে ফেলা যায়। যে তালা আর টিকিট দেখে নেয়, সে প্রস্তুতি নিতে জানে। আয়াতটি চায় সেই একই যত্ন।"
+          },
+          {
+            "en": "None of this has to darken a trip. The Prophet ﷺ spoke these words and then asked for an easy road and a safe family. The magicians said nearly the same and found no harm in what was coming. There are also travellers who do not know when they will see their own door again: workers far from their children, and people driven from their homes. They can say this verse as fully as anyone. Every other return can be delayed or refused. This one is promised, and it is to our Lord.",
+            "bn": "এসবে সফর বিষণ্ন হয়ে যাওয়ার কোনো কারণ নেই। নবী ﷺ এ কথাগুলো বলেছেন, তারপর চেয়েছেন সহজ পথ আর নিরাপদ পরিবার। জাদুকরেরা প্রায় একই কথা বলেছিল, আর সামনে যা আসছে তাতে কোনো ক্ষতি দেখেনি। এমন মুসাফিরও আছেন, যাঁরা জানেন না নিজের ঘরের দরজা আবার কবে দেখবেন। কেউ সন্তানদের থেকে বহু দূরে কাজ করেন, কেউ ঘরছাড়া হয়েছেন। এ আয়াত তাঁরাও আর সবার মতোই পুরোপুরি বলতে পারেন। অন্য সব ফেরায় দেরি হতে পারে, বাধা আসতে পারে। এই ফেরার কথা দেওয়া আছে, আর তা আমাদের রবের কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "43:15": {
     "sections": [
       {
