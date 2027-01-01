@@ -74483,6 +74483,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stay patient with what your Lord has decided, and when anyone asks you to leave what He asked of you, refuse the request without wronging the person.",
     "lessonBn": "রবের ফয়সালায় ধৈর্য ধরে থাকুন। আল্লাহ যা চেয়েছেন তা কেউ ছাড়তে বললে অনুরোধটা ফিরিয়ে দিন, তবে মানুষটির উপর অন্যায় করবেন না।"
+  },
+  "17:102": {
+    "reflectionEn": "A king has just told a prophet that his mind is under a spell. Moses (AS) does not trade insults about minds. He speaks to what the king carries inside: you know who sent these signs. Then he tells him plainly where that road ends. The sharpest words in the verse are not about ruin. They are the words you know. A person can argue well, win the room, and still be standing against something his own heart has accepted. Nobody else may see it. Allah does. I cannot say this of another person, because I do not see hearts. I can only ask it of mine. What have I understood clearly, and keep calling by another name so that I will not have to change?",
+    "reflectionBn": "এক বাদশাহ এইমাত্র একজন নবীকে বলল, তোমাকে জাদু করা হয়েছে। মূসা (আঃ) পাল্টা গালি দিলেন না। বাদশাহ নিজের ভেতরে যা লুকিয়ে রেখেছে, তিনি কথা বললেন সোজা সেটার সঙ্গে: এসব নিদর্শন কে পাঠিয়েছেন, তা তুমি জানো। তারপর সাফ জানিয়ে দিলেন, এ পথ কোথায় গিয়ে শেষ হয়। আয়াতের সবচেয়ে ধারালো কথা ধ্বংসের কথাটা নয়। ধারালো কথা হলো: তুমি জানো। মানুষ চমৎকার তর্ক করতে পারে, সবার বাহবাও পেতে পারে, অথচ দাঁড়িয়ে থাকতে পারে এমন কিছুর বিরুদ্ধে যা তার নিজের মন মেনে নিয়েছে। আর কেউ হয়তো টের পায় না। আল্লাহ জানেন। অন্য কারও সম্পর্কে এ কথা আমি বলতে পারি না, কারণ কারও অন্তর আমি দেখি না। প্রশ্নটা করতে পারি শুধু নিজেকে। কোন কথাটা আমি পরিষ্কার বুঝে গেছি, অথচ বদলাতে হবে বলে সেটাকে অন্য নামে ডেকে চলেছি?",
+    "pointsEn": [
+      "Is there something I already know to be right that I still argue against out loud?",
+      "When I resist advice, is it because I doubt it, or because accepting it would cost me my standing?",
+      "When someone insults me, can I answer the matter itself instead of answering the insult?",
+      "Do I speak gently first, and then plainly when plainness is needed, or do I use only one of the two?",
+      "Which sign of Allah have I looked at many times without letting it open my eyes?"
+    ],
+    "pointsBn": [
+      "এমন কিছু কি আছে যা ঠিক বলে আমি জানি, অথচ মুখে এখনো তার বিরুদ্ধে তর্ক করি?",
+      "কারও পরামর্শ যখন মানতে চাই না, তখন কি সত্যিই আমার সন্দেহ থাকে, নাকি মানলে নিজের মান খোয়ানোর ভয় থাকে?",
+      "কেউ অপমান করলে আমি কি অপমানের জবাব না দিয়ে আসল কথাটার জবাব দিতে পারি?",
+      "আমি কি আগে নরম করে বলি, তারপর দরকার হলে স্পষ্ট করে বলি, নাকি দুটোর একটাই শুধু জানি?",
+      "আল্লাহর কোন নিদর্শন আমি বারবার দেখেছি, অথচ তাতে আমার চোখ খোলেনি?"
+    ],
+    "lessonEn": "Knowing the truth is not yet accepting it. When your heart has recognised what is right, say so and follow it before pride teaches you another name for it.",
+    "lessonBn": "সত্য জানা আর সত্য মেনে নেওয়া এক কথা নয়। মন যখন ঠিকটা চিনে ফেলে, তখনই তা স্বীকার করুন ও মেনে চলুন, অহংকার তার অন্য কোনো নাম শিখিয়ে দেওয়ার আগেই।"
   }
 };
 

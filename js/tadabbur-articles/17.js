@@ -10319,6 +10319,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:102": {
+    "sections": [
+      {
+        "h": {
+          "en": "The King's Sentence, Turned Around",
+          "bn": "বাদশাহর বাক্য ফিরল তারই দিকে"
+        },
+        "p": [
+          {
+            "en": "Qala laqad 'alimta ma anzala ha'ula'i illa rabbu s-samawati wa-l-ardi basa'ira, wa-inni la-azunnuka ya Fir'awnu mathbura: he said, you have known that none sent these down except the Lord of the heavens and the earth, as insights, and I do think you, O Pharaoh, to be ruined. In Arabic it is fifteen words. One introduces the speaker, ten state what Pharaoh knows, and four give him an answer about himself.",
+            "bn": "কালা লাকাদ আলিমতা মা আনযালা হাউলাই ইল্লা রাব্বুস সামাওয়াতি ওয়াল আরদি বাসাইরা, ওয়া ইন্নী লা-আযুন্নুকা ইয়া ফিরআউনু মাসবূরা: তিনি বললেন, তুমি তো জেনেই গেছ, আসমান ও যমীনের রব ছাড়া আর কেউ এগুলো নাযিল করেননি, চোখ খুলে দেওয়া নিদর্শন হিসেবে। আর হে ফেরাউন, আমি তো তোমাকে ধ্বংসপ্রাপ্তই মনে করি। আরবিতে মোট পনেরোটি শব্দ। একটি জানায় কে বলছেন, দশটি বলে ফেরাউন কী জানে, আর শেষ চারটি জবাব দেয় খোদ ফেরাউনকে নিয়ে।"
+          },
+          {
+            "en": "Those last four words are built on Pharaoh's own. In 17:101 he had said inni la-azunnuka ya Musa mashura, I think you, O Moses, to be bewitched. Moses (AS) keeps the frame, the same verb and the same form of address, and changes the name and the verdict: mathbura for mashura. Al-Qurtubi relays a gloss from ad-Dahhak that leans on this echo. Mathbur, he says, means bewitched, and Moses (AS) returned to him the like of what he had said, in a different word.",
+            "bn": "শেষ চারটি শব্দ গড়া ফেরাউনের নিজের কথার ছাঁচে। ১৭:১০১ আয়াতে সে বলেছিল, ইন্নী লা-আযুন্নুকা ইয়া মূসা মাসহূরা: হে মূসা, আমি তো তোমাকে জাদুগ্রস্ত মনে করি। মূসা (আঃ) বাক্যের কাঠামো রেখে দেন, ক্রিয়া একই, ডাকার ভঙ্গিও একই। বদলে যায় শুধু নাম আর রায়: মাসহূরার জায়গায় মাসবূরা। কুরতুবী দাহহাকের একটি ব্যাখ্যা আনেন, যার ভিত্তি এই প্রতিধ্বনি। তাঁর মতে মাসবূর মানেও জাদুগ্রস্ত। ফেরাউন যা বলেছিল, মূসা (আঃ) ভিন্ন শব্দে তেমন কথাই তাকে ফিরিয়ে দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Knew, or I Knew",
+          "bn": "তুমি জানো, নাকি আমি জানি"
+        },
+        "p": [
+          {
+            "en": "One vowel decides whose knowledge the verse speaks of. At-Tabari says the general body of readers in the cities recite laqad 'alimta, with a fatha on the ta: you have known, Moses (AS) addressing Pharaoh. The other reading is laqad 'alimtu, with a damma: I have known, Moses (AS) speaking of himself. Al-Qurtubi and al-Baghawi both name al-Kisa'i as the one who recites it so, and al-Qurtubi, commenting on 77:33, counts al-Kisa'i among the seven readers.",
+            "bn": "আয়াতে কার জানার কথা হচ্ছে, তা ঠিক করে দেয় একটিমাত্র স্বরচিহ্ন। তাবারী বলেন, বিভিন্ন শহরের কারীদের সাধারণ কিরাআত লাকাদ আলিমতা, তা অক্ষরে ফাতহা দিয়ে: তুমি জেনেছ। এতে মূসা (আঃ) ফেরাউনকে সম্বোধন করছেন। অন্য কিরাআত লাকাদ আলিমতু, দাম্মা দিয়ে: আমি জেনেছি। এতে মূসা (আঃ) নিজের কথা বলছেন। কুরতুবী ও বাগাভী দুজনেই জানান, এভাবে পড়েন কিসাঈ। আর ৭৭:৩৩ আয়াতের আলোচনায় কুরতুবী কিসাঈকে সাতজন কারীর মধ্যে গোনেন।"
+          },
+          {
+            "en": "Each vowel answers the charge of sorcery in its own way. At-Tabari explains what the second reading would imply: Pharaoh had meant, you have been bewitched, so you suppose that you speak soundly when you do not. Moses (AS) then replies that he knows exactly what he is saying and who sent the signs. At-Tabari allows this as one line of interpretation, but he will not depart from the reading the cities agreed on. There the reply goes further: it is you who know, Pharaoh, whatever you say aloud.",
+            "bn": "জাদুর অপবাদের জবাব দুই কিরাআতে দুই রকম। দ্বিতীয় কিরাআত ধরলে কী দাঁড়ায়, তাবারী তা বুঝিয়ে দেন। ফেরাউন তখন বলতে চেয়েছে, তোমাকে জাদু করা হয়েছে, তাই ভুল বলেও ভাবছ ঠিক বলছ। মূসা (আঃ) জবাব দেন, তিনি কী বলছেন আর নিদর্শনগুলো কে পাঠিয়েছেন, তা তিনি ভালো করেই জানেন। তাবারী এটিকে ব্যাখ্যার একটি পথ বলে মানেন, তবে শহরগুলোর কারীরা যে কিরাআতে একমত, তা ছাড়তে তিনি রাজি নন। সেখানে জবাব আরও এক ধাপ এগোয়: মুখে যা-ই বলো ফেরাউন, জানো তো তুমি নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Ali and Ibn 'Abbas Held",
+          "bn": "আলী ও ইবন আব্বাসের দুই মত"
+        },
+        "p": [
+          {
+            "en": "The difference is carried back to two Companions. Al-Qurtubi calls 'alimtu the reading of 'Ali (RA) and gives his reason: 'By Allah, the enemy of Allah did not know; it is Moses who knows' (our translation). In al-Baghawi the argument runs further: had Pharaoh known that Moses (AS) was in the right, he would have believed. Behind the vowel stands a serious thought, that real knowledge of Allah's signs ought to end in faith.",
+            "bn": "এ মতভেদ গিয়ে পৌঁছায় দুজন সাহাবী পর্যন্ত। কুরতুবী আলিমতু পাঠটিকে আলী (রাঃ)-এর কিরাআত বলেন, আর তাঁর যুক্তিও আনেন: 'আল্লাহর কসম, আল্লাহর দুশমন জানত না; জানেন তো মূসা' (আমাদের অনুবাদ)। বাগাভীর বর্ণনায় যুক্তিটা আরও এগোয়: মূসা (আঃ) হকের উপর আছেন, ফেরাউন তা জানলে তো ঈমানই আনত। একটি স্বরচিহ্নের পেছনে আছে গভীর এক ভাবনা। আল্লাহর নিদর্শনকে সত্যিই জানলে তার শেষ হওয়ার কথা ঈমানে।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA) answered with the Qur'an. At-Tabari gives a chain through Sa'id ibn Jubayr in which he recites 'alimta, adds O Pharaoh, and then reads 27:14: they denied the signs, while their own souls were certain of them, out of wrong and arrogance. In al-Baghawi he says it outright: 'Pharaoh knew it, but he was obstinate' (our translation). So knowing and believing can come apart, and 27:14 names what parts them. That verse deserves its own study; here it serves as his evidence.",
+            "bn": "ইবন আব্বাস (রাঃ) জবাব দেন কুরআন দিয়ে। তাবারী সাঈদ ইবন জুবাইরের সূত্রে একটি সনদ আনেন। সেখানে তিনি পড়েন আলিমতা, সঙ্গে বলেন হে ফেরাউন, তারপর তিলাওয়াত করেন ২৭:১৪: তারা নিদর্শনগুলো অস্বীকার করল, অথচ তাদের অন্তর তা নিশ্চিত জানত, জুলুম আর অহংকারের কারণে। বাগাভীর বর্ণনায় কথাটা আরও সোজা: 'ফেরাউন তা জানত, কিন্তু সে জেদ ধরেছিল' (আমাদের অনুবাদ)। তাহলে জানা আর ঈমান আনা আলাদা হয়ে যেতে পারে, আর কিসে আলাদা করে তা বলে দেয় ২৭:১৪। সে আয়াত আলাদা আলোচনার দাবি রাখে, এখানে তা তাঁর দলিল।"
+          },
+          {
+            "en": "How firm is the report from 'Ali (RA)? At-Tabari and Ibn Kathir simply say it is related from him. Al-Baghawi says it is not established, because it comes through an unknown man of Murad, and al-Qurtubi relays the same objection from Abu 'Ubayd. Both add an argument from sense: Moses (AS) would not press a case on Pharaoh by citing his own knowledge. Their doubt is about the route back to 'Ali (RA). That al-Kisa'i recited 'alimtu, neither of them disputes.",
+            "bn": "আলী (রাঃ) থেকে আসা বর্ণনাটি কতটা মজবুত? তাবারী ও ইবন কাসীর শুধু বলেন, তাঁর থেকে এমন বর্ণিত আছে। বাগাভী বলেন, এটি প্রমাণিত নয়, কারণ তা এসেছে মুরাদ গোত্রের এক অচেনা লোকের সূত্রে। কুরতুবী একই আপত্তি আনেন আবু উবাইদ থেকে। অর্থের দিক থেকেও দুই জায়গায় একটি যুক্তি আছে: নিজের জানার কথা বলে মূসা (আঃ) ফেরাউনের সামনে দলিল দাঁড় করাবেন না। সন্দেহটা আলী (রাঃ) পর্যন্ত পৌঁছানোর সূত্র নিয়ে। কিসাঈ যে আলিমতু পড়েছেন, তা নিয়ে দুজনের কারও আপত্তি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain Within, Magic in Public",
+          "bn": "মনে নিশ্চয়তা, মুখে জাদুর কথা"
+        },
+        "p": [
+          {
+            "en": "How could Moses (AS) tell a man what that man knows? At-Tabari answers from the Qur'an's own account. In 27:13 and 27:14 Pharaoh's people call the signs plain magic while their own souls are certain of them. So, he says, laqad 'alimta is Moses (AS) informing Pharaoh that he, Pharaoh, knows these are signs from Allah. Ibn Kathir supports the common reading with the same two verses. What Moses (AS) said to his face, the Qur'an confirms elsewhere about the hearts of Pharaoh and his people.",
+            "bn": "একজন মানুষ কী জানে, মূসা (আঃ) তা তাকে কীভাবে বলে দিলেন? তাবারী জবাব খোঁজেন কুরআনের নিজের বিবরণে। ২৭:১৩ ও ২৭:১৪ আয়াতে ফেরাউনের লোকেরা নিদর্শনগুলোকে স্পষ্ট জাদু বলে, আবার ঠিক তখনই মনে মনে সেগুলো নিয়ে নিশ্চিত থাকে। তাঁর মতে লাকাদ আলিমতা বলে মূসা (আঃ) ফেরাউনকে জানিয়ে দিলেন যে এগুলো আল্লাহর নিদর্শন, এ কথা ফেরাউনের জানা। ইবন কাসীরও সাধারণ কিরাআতের পক্ষে এ দুটি আয়াতই আনেন। মূসা (আঃ) যা তার মুখের উপর বলেছিলেন, কুরআন অন্য জায়গায় ফেরাউন ও তার লোকদের অন্তর সম্পর্কে সেটাই নিশ্চিত করেছে।"
+          },
+          {
+            "en": "Al-Qurtubi records another explanation, introduced by it was said. Pharaoh knew the limits of what sorcerers can manage. He knew that no sorcerer could do the like of what Moses (AS) did, and that only He who makes bodies and owns the heavens and the earth could do it. On this view his own familiarity with magic worked against him. A man surrounded by experts in illusion was well placed to recognise what was no illusion. The scene where his sorcerers bow is told at 7:120.",
+            "bn": "কুরতুবী 'বলা হয়েছে' কথাটি দিয়ে আরেকটি ব্যাখ্যা আনেন। জাদুকরদের দৌড় কতটুকু, ফেরাউন তা জানত। মূসা (আঃ) যা করেছেন, কোনো জাদুকরের পক্ষে তেমন কিছু সম্ভব নয়, তাও জানত। যিনি দেহ সৃষ্টি করেন, আসমান-যমীনের যিনি মালিক, এ কাজ কেবল তিনিই পারেন। এ মতে জাদু চেনার অভিজ্ঞতাই ফেরাউনের বিরুদ্ধে সাক্ষী হয়ে দাঁড়ায়। ভেলকির ওস্তাদদের মাঝে যার বাস, কোনটা ভেলকি নয় তা চেনা তার জন্যই তো সহজ। তার জাদুকরদের সিজদায় পড়ার দৃশ্য আছে ৭:১২০ আয়াতে।"
+          },
+          {
+            "en": "Why then say bewitched at all? As-Sa'di puts the answer in Moses's mouth as part of the meaning: this statement of yours is not the truth of the matter; you said it only to pass it off on your people and to make light of them. The word he uses, istikhfaf, is close to the Qur'an's own verdict in 43:54, that Pharaoh made light of his people and they obeyed him. The slander was not a conclusion he had reached. It was meant for the audience.",
+            "bn": "তাহলে সে জাদুগ্রস্ত বলল কেন? সা'দী জবাবটা মূসা (আঃ)-এর কথার অর্থের ভেতরেই দেখান: তোমার এ কথা আসল ব্যাপার নয়, তুমি তা বলেছ শুধু নিজের লোকদের কাছে চালিয়ে দিতে, তাদের হালকা ভেবে। তাঁর ব্যবহৃত শব্দ ইসতিখফাফ। ৪৩:৫৪ আয়াতে কুরআনের নিজের রায়ও এর কাছাকাছি: ফেরাউন তার লোকদের হালকা ভাবল, আর তারা তার কথা মেনে নিল। অপবাদটা কোনো চিন্তার ফল ছিল না। ওটা ছিল দর্শকদের শোনানোর জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Basa'ir, Signs That Give Sight",
+          "bn": "বাসাইর, যে নিদর্শন চোখ খোলে"
+        },
+        "p": [
+          {
+            "en": "Moses (AS) calls the signs basa'ir. At-Tabari and al-Baghawi give its singular, basira, and al-Baghawi explains it as that by which one sees. Ibn Kathir reads it as proofs and evidences that what I brought you is true. Al-Qurtubi widens the object: indications from which one infers Allah's power and His oneness. At-Tabari says they are insight for whoever seeks to see by them and guidance for whoever is guided by them, since no one has power over any of them except the Lord of the heavens and the earth.",
+            "bn": "মূসা (আঃ) নিদর্শনগুলোর নাম দেন বাসাইর। তাবারী ও বাগাভী এর একবচন বলেন বাসীরা, আর বাগাভীর ব্যাখ্যায় তা এমন জিনিস যা দিয়ে দেখা যায়। ইবন কাসীরের কাছে অর্থ হলো, আমি যা নিয়ে এসেছি তার সত্যতার দলিল ও প্রমাণ। কুরতুবী পরিধি বাড়ান: এমন ইশারা, যা থেকে আল্লাহর ক্ষমতা ও একত্ব বোঝা যায়। তাবারী বলেন, যে এগুলো দিয়ে দেখতে চায় তার জন্য এগুলো দৃষ্টি, যে পথ নেয় তার জন্য হিদায়াত। কারণ আসমান ও যমীনের রব ছাড়া এগুলোর একটিও ঘটানোর ক্ষমতা কারও নেই।"
+          },
+          {
+            "en": "The verb is anzala, sent down, though a staff and a hand did not fall from the sky. Al-Qurtubi comments briefly: anzala here means brought into being. And ha'ula'i, these, points to the nine signs, as he, at-Tabari and al-Baghawi all say. Ibn Kathir draws on this verse to argue what the nine were: signs that held proofs against Pharaoh and his people, such as the staff, the hand, the drought and the flood, and not commandments. The two readings of the nine are laid out at 17:101.",
+            "bn": "ক্রিয়াটি আনযালা, নাযিল করেছেন। অথচ লাঠি বা হাত তো আকাশ থেকে নামেনি। কুরতুবী ছোট্ট এক কথায় বুঝিয়ে দেন, এখানে আনযালা মানে অস্তিত্বে এনেছেন। আর হাউলাই, এগুলো, বলতে সেই নয়টি নিদর্শন। কুরতুবী, তাবারী ও বাগাভী তিনজনই তা বলেন। নয়টি কী ছিল, সে যুক্তিতে ইবন কাসীর এ আয়াতকে কাজে লাগান: এমন নিদর্শন, যাতে ফেরাউন ও তার লোকদের বিরুদ্ধে দলিল ছিল। যেমন লাঠি, হাত, অনাবৃষ্টি, তুফান; শরীয়তের আদেশ-নিষেধ নয়। নয় নিয়ে দুটি মতই ১৭:১০১ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "The same word is used of revealed scripture. In 28:43 the Book given to Moses (AS) is basa'ir for people, and in 7:203 the Qur'an is basa'ir from your Lord. Staff and scripture share a name because they share a purpose. As-Sa'di adds a phrase to this verse that is easy to miss: the signs were basa'ir from Him to His servants. Pharaoh was among those servants. What later became evidence against him had first been offered to him as light to see by.",
+            "bn": "নাযিল করা কিতাবের জন্যও কুরআন এ শব্দ ব্যবহার করে। ২৮:৪৩ আয়াতে মূসা (আঃ)-কে দেওয়া কিতাব মানুষের জন্য বাসাইর, আর ৭:২০৩ আয়াতে কুরআন তোমাদের রবের পক্ষ থেকে বাসাইর। লাঠি আর কিতাবের নাম এক, কারণ কাজও এক। সা'দী এ আয়াতে ছোট একটি কথা জুড়ে দেন, যা সহজেই চোখ এড়িয়ে যায়: নিদর্শনগুলো তাঁর পক্ষ থেকে তাঁর বান্দাদের জন্য বাসাইর। ফেরাউনও সেই বান্দাদের একজন। পরে যা তার বিরুদ্ধে প্রমাণ হলো, শুরুতে তা তাকে দেওয়া হয়েছিল পথ দেখার আলো হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Azunnu Means Certainty",
+          "bn": "আযুন্নু যখন নিশ্চিত জানা"
+        },
+        "p": [
+          {
+            "en": "Zann often means supposing. Is Moses (AS) only guessing at Pharaoh's end? Al-Qurtubi says no: zann here carries the sense of tahqiq, establishing a thing as true. The Muyassar paraphrases the same way: I am certain that you, Pharaoh, are perishing, cursed and defeated. So one verb does two jobs in two neighbouring verses. This contrast is our own observation: Pharaoh's I think covers over something he knew, while Moses's I think, on this explanation, states something of which he was sure.",
+            "bn": "যন্ন বলতে প্রায়ই ধারণা করা বোঝায়। মূসা (আঃ) কি তবে ফেরাউনের পরিণতি নিয়ে শুধু আন্দাজ করছেন? কুরতুবী বলেন, না। এখানে যন্ন এসেছে তাহকীকের অর্থে, অর্থাৎ কোনো কিছুকে সত্য বলে নিশ্চিত জানা। মুয়াসসারও তা-ই বোঝায়: আমি নিশ্চিত, হে ফেরাউন, তুমি ধ্বংস হতে যাচ্ছ, তুমি অভিশপ্ত ও পরাভূত। পাশাপাশি দুই আয়াতে একই ক্রিয়া তাই দুই কাজ করছে। তুলনাটা আমাদের নিজেদের: ফেরাউনের 'মনে করি' তার জানা কথাকে ঢেকে রাখে, আর এ ব্যাখ্যায় মূসা (আঃ)-এর 'মনে করি' জানায় এমন কথা, যা নিয়ে তিনি নিশ্চিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Many Shades of Mathbur",
+          "bn": "মাসবূর শব্দের নানা অর্থ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lists the early explanations one by one. Cursed, from Ibn 'Abbas (RA) by more than one chain. Defeated, from Ibn 'Abbas (RA) again by another chain, and from ad-Dahhak. Perishing, from Mujahid and Qatada. One who alters and changes, from 'Atiyya. Out of his mind, from Ibn Zayd, who said that the Arabs call a person mathbur when he has no understanding to benefit him in his religion and his livelihood. Al-Qurtubi has a neighbouring sense from Maymun ibn Mihran, from Ibn 'Abbas (RA): deficient in understanding.",
+            "bn": "আগের যুগের ব্যাখ্যাগুলো তাবারী একে একে সাজান। অভিশপ্ত: ইবন আব্বাস (রাঃ) থেকে, একাধিক সনদে। পরাভূত: অন্য সনদে আবার ইবন আব্বাস (রাঃ) থেকে, দাহহাক থেকেও। ধ্বংসপ্রাপ্ত: মুজাহিদ ও কাতাদা থেকে। যে বদলে দেয়, পাল্টে ফেলে: আতিয়্যা থেকে। বুদ্ধিহারা: ইবন যাইদ থেকে। তিনি বলেন, দ্বীন ও জীবিকায় কাজে লাগানোর মতো বুদ্ধি যার নেই, আরবরা তাকে মাসবূর বলে। কুরতুবী মাইমূন ইবন মিহরানের সূত্রে ইবন আব্বাস (রাঃ) থেকে কাছাকাছি একটি অর্থ আনেন: যার বুদ্ধিতে ঘাটতি আছে।"
+          },
+          {
+            "en": "At-Tabari's own wording joins two ideas: cursed, and barred from good. He takes the second from ordinary speech, where the Arabs say ma thabaraka 'an hadha, what kept you from this? Al-Baghawi has the same from al-Farra', turned away and barred from good. As-Sa'di writes that Pharaoh is detested and thrown into punishment. Ibn Kathir leads with perishing and, following Mujahid, says that it takes in all the rest. The related noun thubur, the cry for ruin on the Last Day, is treated at 25:13.",
+            "bn": "তাবারীর নিজের ব্যাখ্যায় দুটি ভাব মিলেছে: অভিশপ্ত, আর কল্যাণ থেকে আটকে রাখা। দ্বিতীয়টি তিনি নেন মুখের ভাষা থেকে। আরবরা বলে, মা সাবারাকা আন হাযা, কিসে তোমাকে এ থেকে আটকে রাখল? বাগাভী ফাররা থেকে একই অর্থ আনেন: কল্যাণ থেকে ফেরানো, বঞ্চিত। সা'দী লেখেন, ফেরাউন ঘৃণিত, আযাবে নিক্ষিপ্ত। ইবন কাসীর সবার আগে রাখেন ধ্বংসপ্রাপ্ত অর্থটি, আর মুজাহিদের বরাতে বলেন, বাকি সব অর্থ এর ভেতরেই আছে। একই মূলের সুবূর শব্দটি, শেষ দিনে ধ্বংসকে ডাকার সেই আর্তনাদ, ২৫:১৩ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Set beside the first half of the verse, at-Tabari's second idea is striking. The signs were sent down so that people could see, and the man who had seen them most closely is described as kept from good. Nothing in the verse suggests that the signs were too few or the proof too faint. What stood in the way, if we follow Ibn 'Abbas (RA) to 27:14, was wrong and arrogance. The next verse, 17:103, tells what Pharaoh then attempted and how it ended.",
+            "bn": "আয়াতের প্রথম অর্ধেকের পাশে রাখলে তাবারীর দ্বিতীয় অর্থটি মনে দাগ কাটে। নিদর্শন নাযিল হয়েছিল মানুষ যেন দেখতে পায়। অথচ সবচেয়ে কাছ থেকে যে দেখেছে, তাকেই বলা হচ্ছে কল্যাণ থেকে আটকে থাকা মানুষ। নিদর্শন কম ছিল, কিংবা প্রমাণ ঝাপসা ছিল, এমন কোনো ইঙ্গিত আয়াতে নেই। ইবন আব্বাস (রাঃ)-এর পথ ধরে ২৭:১৪ আয়াতে গেলে বোঝা যায়, বাধা ছিল জুলুম আর অহংকার। ফেরাউন এরপর কী করতে চাইল আর তার শেষ কী হলো, তা বলে পরের আয়াত, ১৭:১০৩।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gentle First, Then Plain",
+          "bn": "আগে কোমল, পরে স্পষ্ট"
+        },
+        "p": [
+          {
+            "en": "Moses (AS) had been sent with an order to speak gently, in 20:44, and here he tells a king that he is ruined. The commentaries read here on this verse do not discuss the two together, so what follows is our own reflection. Gentleness was how the call began. It never meant hiding where a road leads. Even now Moses (AS) argues before he warns: the signs come first, and who sent them, and only then the verdict. He answers a slur with the matter itself, and he does not invent a slur of his own.",
+            "bn": "২০:৪৪ আয়াতে মূসা (আঃ)-কে পাঠানো হয়েছিল নরম কথা বলার আদেশ দিয়ে। আর এখানে তিনি এক বাদশাহকে বলছেন, তুমি ধ্বংসপ্রাপ্ত। এ আয়াতে যে তাফসীরগুলো দেখা হয়েছে, সেগুলো দুটিকে মিলিয়ে আলোচনা করেনি। তাই এখানকার কথাগুলো আমাদের নিজেদের ভাবনা। দাওয়াত শুরু হয়েছিল কোমলতা দিয়ে। কোন পথ কোথায় যায় তা লুকিয়ে রাখা কোনোদিন কোমলতার অর্থ ছিল না। এখানেও মূসা (আঃ) সতর্ক করার আগে যুক্তি দেন: প্রথমে নিদর্শন, তারপর কে তা পাঠালেন, সবশেষে রায়। অপবাদের জবাবে তিনি আসল কথাটাই বলেন, নিজে কোনো অপবাদ বানান না।"
+          },
+          {
+            "en": "The limits need stating plainly. A prophet said this to one ruler, and the Qur'an itself confirmed what was in that ruler's heart. It licenses nothing against any living person or community, Egyptians included, and it gives none of us the right to tell someone who disagrees: you know I am right and you are only pretending. We do not see hearts. When Usama (RA) judged that a man's words of faith were insincere, the Prophet ﷺ asked him whether he had opened the man's heart (Sahih Muslim 96); the reflection on 8:39 gives the wording.",
+            "bn": "সীমাটা সোজাসুজি বলা দরকার। কথাটি একজন নবী বলেছিলেন একজন শাসককে, আর সেই শাসকের অন্তরে কী ছিল, কুরআন নিজে তা নিশ্চিত করেছে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না, মিসরীয়দের বিরুদ্ধেও না। কেউ দ্বিমত করলে তাকে 'তুমি জানো আমিই ঠিক, শুধু ভান করছ' বলার অধিকারও আমাদের কাউকে দেয় না। অন্তর আমরা দেখি না। উসামা (রাঃ) যখন একজনের ঈমানের কথাকে মিথ্যা ভেবেছিলেন, নবী ﷺ তাঁকে জিজ্ঞেস করেছিলেন তিনি লোকটির অন্তর খুলে দেখেছেন কি না (সহীহ মুসলিম ৯৬)। বর্ণনাটির ভাষ্য ৮:৩৯ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Question Left for Me",
+          "bn": "যে প্রশ্নটা নিজের জন্য"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a hadith to these words or reports an occasion for them; the narration on the nine signs belongs to 17:101. So the closing thought rests on its words alone. Laqad 'alimta can be heard as a question to oneself. Most of us have something we settled inwardly long ago: a debt to repay, an apology to make, a prayer to return to. We still argue the point, often quite well. The verse suggests that the argument may not be where the trouble lies. More proof will not help when what is missing is the willingness to say yes.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ কথাগুলোর সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো উপলক্ষও জানায়নি। নয়টি নিদর্শনের বর্ণনাটি ১৭:১০১ আয়াতের। তাই শেষ ভাবনাটুকু দাঁড়িয়ে আছে শুধু আয়াতের শব্দের উপর। লাকাদ আলিমতা কথাটা নিজেকে করা প্রশ্ন হিসেবেও শোনা যায়। আমাদের অনেকেরই এমন কিছু আছে, মনে মনে যার ফয়সালা বহু আগেই হয়ে গেছে: শোধ না করা ঋণ, না চাওয়া মাফ, ছেড়ে দেওয়া নামাজ। তবু আমরা তর্ক করি, বেশ গুছিয়েই করি। আয়াতটি ধরিয়ে দেয়, সমস্যা হয়তো যুক্তির জায়গায় নয়। যেখানে অভাব শুধু হ্যাঁ বলার ইচ্ছার, সেখানে আরও প্রমাণ এনে লাভ হয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "17:103": {
     "sections": [
       {
