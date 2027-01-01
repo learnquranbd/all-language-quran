@@ -75403,6 +75403,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A head that will not bow sees less, not more. While your neck still bends and your hand still opens, accept correction, do good, and leave the judging of others to Allah.",
     "lessonBn": "যে মাথা নোয়ায় না, সে বেশি নয়, কমই দেখে। ঘাড় যতদিন নোয়ে আর হাত যতদিন খোলে, ভুল ধরিয়ে দিলে মেনে নিন, নেক কাজ করুন, আর অন্যের বিচার আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "37:89": {
+    "reflectionEn": "Ibrahim (AS) says, I am ill, and adds nothing. He names no illness and gives no time. Readers have asked ever since what he meant. Some hear the sickness that reaches every mortal before the end. Some hear a soul in pain over what his people worshipped. The Qur'an, which calls him a man of truth, leaves his sentence as short as he left it. Two things stay with me. I speak of my health as though it were mine to keep, when each day of it is lent. And I can live beside what is wrong for so long that it stops hurting. He had brought his Lord a sound heart, and falsehood gave it no rest. Would mine still feel it?",
+    "reflectionBn": "ইবরাহীম (আঃ) বললেন, আমি অসুস্থ। এর বেশি কিছু নয়। কোন অসুখ, কবেকার অসুখ, কিছুই জানালেন না। তিনি কী বোঝাতে চেয়েছিলেন, পাঠকেরা সেই থেকে ভেবে আসছেন। কেউ শোনেন সেই অসুখের কথা, যা শেষের আগে প্রতিটি মানুষকে ধরে। কেউ শোনেন এমন এক মনের কষ্ট, যে মন নিজের জাতির শিরক সইতে পারছে না। কুরআন তাঁকে সত্যনিষ্ঠ বলে, আর তাঁর কথাটা তিনি যত ছোট রেখেছিলেন ততটাই ছোট রেখে দেয়। দুটো ভাবনা আমার সঙ্গে থেকে যায়। সুস্থতার কথা আমি এমনভাবে বলি যেন তা আমারই সম্পত্তি, অথচ এর প্রতিটি দিন ধার পাওয়া। আবার অন্যায়ের পাশে থাকতে থাকতে একসময় তা আর গায়ে লাগে না। তিনি রবের কাছে এনেছিলেন সুস্থ অন্তর, আর মিথ্যা সেই অন্তরকে স্বস্তি দেয়নি। আমার অন্তর কি এখনো টের পায়?",
+    "pointsEn": [
+      "If my health were taken back this month, what would I wish I had done with it while I still had it?",
+      "Which wrong around me used to trouble my heart and now passes without my noticing?",
+      "When someone's faith or conduct pains me, does the pain turn into care for them, or only into distance?",
+      "When I hear a short answer from someone, do I give it the best meaning it can carry, or the worst?",
+      "Do I reach for clever wording to protect something good, or only to protect myself from blame?"
+    ],
+    "pointsBn": [
+      "এ মাসেই যদি আমার সুস্থতা ফিরিয়ে নেওয়া হয়, তবে কোন কাজটা সময় থাকতে করিনি বলে আফসোস হবে?",
+      "চারপাশের কোন অন্যায় একসময় আমার মনে কাঁটার মতো বিঁধত, অথচ এখন চোখেই পড়ে না?",
+      "কারও ঈমান বা আচরণ দেখে কষ্ট পেলে সেই কষ্ট কি তার জন্য দরদ হয়ে ওঠে, নাকি শুধু দূরত্ব বাড়ায়?",
+      "কারও ছোট্ট জবাব শুনে আমি কি তার সবচেয়ে ভালো অর্থটা ধরি, নাকি সবচেয়ে খারাপটা?",
+      "কথার মারপ্যাঁচ কি আমি ভালো কিছু বাঁচাতে কাজে লাগাই, নাকি কেবল নিজের দোষ ঢাকতে?"
+    ],
+    "lessonEn": "Health is lent, so use it before it is called back. And keep a heart that still hurts at what is false, for a sound heart is not a numb one.",
+    "lessonBn": "সুস্থতা ধার পাওয়া জিনিস, ফেরত যাওয়ার আগেই কাজে লাগান। আর এমন অন্তর ধরে রাখুন, মিথ্যা দেখলে যা এখনো কষ্ট পায়। সুস্থ অন্তর মানে অসাড় অন্তর নয়।"
   }
 };
 

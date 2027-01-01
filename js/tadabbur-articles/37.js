@@ -6923,6 +6923,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:89": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Illness Left Unnamed",
+          "bn": "কোন অসুখ, বলা হলো না"
+        },
+        "p": [
+          {
+            "en": "Fa-qala inni saqim: and he said, I am ill. The verse is three Arabic words, and two of them are the whole of what Ibrahim (AS) says. He does not name the illness. He does not say when it began, or whether it has yet to come. The look at the stars just before it, and the festival behind it, are told in the reflection on 37:88; the people's leaving is told in the reflection on 37:90. This page stays with the sentence itself.",
+            "bn": "ফাকালা ইন্নী সাকীম: তারপর তিনি বললেন, আমি অসুস্থ। আরবিতে আয়াতটিতে তিনটি শব্দ, আর ইবরাহীম (আঃ)-এর পুরো কথাটা তার মধ্যে মাত্র দুটি। কোন অসুখ, তা তিনি বলেন না। কবে শুরু হয়েছে, নাকি সামনে আসছে, তাও না। এর ঠিক আগে তারার দিকে তাকানো আর পেছনের উৎসবের কথা আছে ৩৭:৮৮ আয়াতের আলোচনায়। লোকদের চলে যাওয়ার কথা আছে ৩৭:৯০ আয়াতের আলোচনায়। এখানে আমরা থাকব শুধু এই কথাটুকু নিয়ে।"
+          },
+          {
+            "en": "Al-Baghawi sets four explanations of the word side by side and weighs none of them. Ibn 'Abbas (RA) said mat'un, struck by plague. Al-Hasan said marid, sick. Muqatil said waji', in pain. Ad-Dahhak said sa-asqam, I shall fall ill. Three of the four describe a present state; the fourth turns the sentence toward something still ahead. In Ibn Kathir's comment one more plain gloss appears: da'if, weak.",
+            "bn": "বাগাভী শব্দটির চারটি ব্যাখ্যা পাশাপাশি রাখেন, কোনোটিকে এগিয়ে দেন না। ইবন আব্বাস (রাঃ) বলেছেন মাতঊন, প্লেগে আক্রান্ত। হাসান বলেছেন মারীয, রোগী। মুকাতিল বলেছেন ওয়াজি', ব্যথায় কাতর। দাহহাক বলেছেন সাআসকাম, আমি অসুস্থ হব। চারটির তিনটি বর্তমান অবস্থার কথা বলে, চতুর্থটি কথাটাকে ঘুরিয়ে দেয় সামনের দিকে। ইবন কাসীরের আলোচনায় আরও একটি সাদামাটা অর্থ আছে: দাঈফ, দুর্বল।"
+          },
+          {
+            "en": "At-Tabari's own gloss comes first in his comment: ta'in, plague-stricken, or ill with something the people used to run from when they heard of it. His aim, at-Tabari says, was only that they should go out and leave him. Al-Qurtubi reports ad-Dahhak on both sides. Once he explains the word as the sickness of death still to come, and once, alongside Ibn 'Abbas (RA) and Ibn Jubayr, as a hint at a sickness that spreads. One early reader, then, is reported with two answers, and neither report is withdrawn.",
+            "bn": "তাবারী শুরুতেই নিজের ব্যাখ্যা দেন: তাঈন, প্লেগে আক্রান্ত, কিংবা এমন কোনো অসুখে অসুস্থ যার কথা শুনলেই লোকেরা পালাত। তাবারীর ভাষ্যে ইবরাহীম (আঃ) শুধু চেয়েছিলেন, তারা বেরিয়ে যাক, তাঁকে একা থাকতে দিক। কুরতুবীর বর্ণনায় দাহহাককে পাওয়া যায় দুই দিকেই। একবার তিনি শব্দটির অর্থ করেন সামনে আসা মৃত্যুরোগ। আরেকবার ইবন আব্বাস (রাঃ) ও ইবন জুবাইরের সঙ্গে বলেন, এ ছিল ছোঁয়াচে কোনো রোগের ইশারা। আগের যুগের একজন ব্যাখ্যাকারের নামে তাই দুটি উত্তরই এসেছে, কোনোটিই তুলে নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was He Well That Day?",
+          "bn": "সেদিন কি তিনি সুস্থ ছিলেন?"
+        },
+        "p": [
+          {
+            "en": "The Qur'an does not answer this, and Ma'arif al-Qur'an says so directly: there is no clarification about it in the text. At-Tabari frames the discussion as a difference over how Ibrahim (AS) came to say it wa-huwa sahih, while he was in good health. Al-Qurtubi reasons from the narration about his three statements, discussed below. It shows, he says, that Ibrahim was not ill at the time; he was hinting to them, 'arrada lahum, and the hint had a true meaning of its own.",
+            "bn": "কুরআন এর উত্তর দেয় না। মাআরিফুল কুরআন সোজাসুজি বলে, এ ব্যাপারে কুরআনে কোনো স্পষ্ট বিবরণ নেই। তাবারী আলোচনাটা সাজান এভাবে: ইবরাহীম (আঃ) যে ওয়া হুয়া সাহীহ, অর্থাৎ সুস্থ থাকা অবস্থায়, কথাটা বলেছিলেন, তা কোন দিক থেকে, এ নিয়ে মতভেদ আছে। কুরতুবী যুক্তি টানেন তাঁর তিনটি কথার বর্ণনা থেকে, যার আলোচনা নিচে আসছে। তাঁর মতে এতে বোঝা যায়, ইবরাহীম তখন অসুস্থ ছিলেন না। তিনি তাদের ইশারায় বলেছিলেন, আররাদা লাহুম, আর সেই ইশারার নিজস্ব সত্য অর্থ ছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an begins from the same narration but draws a narrower point from it: he does not seem to have been so ill that he could not go. After listing other senses, it offers one more to anyone they leave unsatisfied. He really was somewhat unwell, though not enough to keep him from the festival, and his listeners took it for something serious. Ma'arif calls this explanation most reasonable. On it, the sentence is true of the very hour in which it was spoken, and only its weight was misjudged.",
+            "bn": "মাআরিফুল কুরআনও ওই একই বর্ণনা থেকে শুরু করে, তবে তা থেকে নেয় আরও ছোট একটি কথা: তিনি এতটা অসুস্থ ছিলেন বলে মনে হয় না যে যেতেই পারতেন না। অন্য অর্থগুলো জানিয়ে সে আরেকটি ব্যাখ্যা রাখে তাঁদের জন্য, যাঁদের মন সেগুলোতে ভরে না। তিনি সত্যিই কিছুটা অসুস্থ ছিলেন, তবে উৎসবে যাওয়া আটকে যাওয়ার মতো নয়। শ্রোতারা ধরে নিয়েছিল বড় কোনো অসুখ। মাআরিফ এ ব্যাখ্যাকে সবচেয়ে যুক্তিসঙ্গত বলে। এ হিসেবে কথাটা ঠিক ওই মুহূর্তের জন্যই সত্য, লোকেরা ভুল করেছিল শুধু তার মাত্রা বুঝতে।"
+          },
+          {
+            "en": "Al-Qurtubi also relays a story, through as-Suddi, from Ibn 'Abbas (RA) and Ibn Mas'ud (RA). In it Ibrahim (AS) sets out with his people, lies down along the way, and speaks of pain in his leg. Al-Qurtubi gives no grading for it. He passes on a remark from one Abu 'Abdullah that it does not contradict the plague reading, since two things may have come together in him. It is mentioned here only as a report.",
+            "bn": "কুরতুবী সুদ্দীর সূত্রে ইবন আব্বাস (রাঃ) ও ইবন মাসঊদ (রাঃ) থেকে একটি কাহিনিও আনেন। তাতে ইবরাহীম (আঃ) জাতির লোকদের সঙ্গে রওনা হন, পথে শুয়ে পড়েন, আর পায়ের ব্যথার কথা বলেন। বর্ণনাটির মান কেমন, কুরতুবী তা জানান না। আবু আবদুল্লাহ নামে একজনের মন্তব্য তিনি জুড়ে দেন: প্লেগের ব্যাখ্যার সঙ্গে এর বিরোধ নেই, কারণ দুটি ব্যাপার তাঁর মধ্যে একসঙ্গে ঘটে থাকতে পারে। এখানে এটি উল্লেখ করা হলো শুধু বর্ণনা হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With Death at His Neck",
+          "bn": "ঘাড়ের উপর মৃত্যু নিয়ে"
+        },
+        "p": [
+          {
+            "en": "The reading that looks ahead is argued most fully by al-Qurtubi. Ad-Dahhak explained it: I shall sicken with the sickness of death, since whoever has death written for him usually falls ill and then dies. Al-Qurtubi returns to this after citing the narration, and sets 39:30 beside it, where the living are told that they are to die. So the meaning, he writes, is I am ill in what lies before me, and they supposed that he was ill at that hour.",
+            "bn": "সামনের দিকে তাকানো ব্যাখ্যাটির পক্ষে সবচেয়ে বেশি কথা বলেন কুরতুবী। দাহহাক এর অর্থ করেছিলেন: মৃত্যুরোগে আমি অসুস্থ হব, কারণ যার জন্য মৃত্যু লেখা আছে সে সাধারণত আগে অসুস্থ হয়, তারপর মারা যায়। বর্ণনাটি আনার পর কুরতুবী আবার এ কথায় ফেরেন আর পাশে রাখেন ৩৯:৩০ আয়াত, যেখানে জীবিত মানুষদেরই বলা হচ্ছে, তাঁরা মারা যাবেন। তাই তাঁর মতে অর্থ দাঁড়ায়: আমার সামনে যা আছে তার হিসেবে আমি অসুস্থ। আর লোকেরা ভেবে নিল, তিনি তখনই অসুস্থ।"
+          },
+          {
+            "en": "He then shows that Arabs already spoke this way. There is the proverb that safety is illness enough. There is the poet Labid, who called on his Lord to keep him safe and well, and found that safety was itself the illness. And there is a man who died suddenly. People gathered round him saying, he died while he was healthy! A bedouin answered: is anyone healthy who has death at his neck? Health, in all three, is a condition with an end already folded inside it.",
+            "bn": "এরপর তিনি দেখান, আরবেরা আগে থেকেই এভাবে কথা বলত। একটি প্রবাদ আছে: রোগ হিসেবে সুস্থ থাকাটাই যথেষ্ট। কবি লাবীদ রবকে ডেকেছিলেন নিরাপদ ও সুস্থ থাকার জন্য, পরে দেখলেন সেই সুস্থতাই রোগ। আর এক লোক হঠাৎ মারা গেল। সবাই তাকে ঘিরে বলতে লাগল, সুস্থ অবস্থায় মারা গেল! এক বেদুইন জবাব দিল: যার ঘাড়ের উপর মৃত্যু, সে আবার সুস্থ নাকি? তিনটি কথাতেই সুস্থতা এমন এক অবস্থা, যার ভেতরে শেষটা আগে থেকেই ভাঁজ করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Report, Two Ways of Hearing",
+          "bn": "বর্ণনা এক, শোনার ধরন দুই"
+        },
+        "p": [
+          {
+            "en": "A narration from Abu Hurayrah (RA) counts this sentence among three that Ibrahim (AS) spoke. It stands in Sahih Muslim (2371) and Sahih al-Bukhari (3357 and 3358), and the reflection on 37:88 gives its wording. The word it uses for the three is from kadhib, which is usually translated as lying. None of the commentators read here questions the narration. Where they part is over how that one word is to be heard, and which explanation of saqim it leaves room for.",
+            "bn": "আবু হুরায়রা (রাঃ)-এর একটি বর্ণনায় ইবরাহীম (আঃ)-এর বলা তিনটি কথার মধ্যে এ কথাটিও গোনা হয়েছে। বর্ণনাটি আছে সহীহ মুসলিমে (২৩৭১) আর সহীহ বুখারীতে (৩৩৫৭ ও ৩৩৫৮)। এর ভাষা দেওয়া আছে ৩৭:৮৮ আয়াতের আলোচনায়। তিনটি কথার জন্য সেখানে কাযিব থেকে আসা শব্দ ব্যবহার হয়েছে, যার অনুবাদ সাধারণত করা হয় মিথ্যা। এখানে পড়া তাফসীরকারদের কেউ বর্ণনাটি নিয়ে প্রশ্ন তোলেন না। তাঁরা আলাদা হন অন্য জায়গায়: ওই একটি শব্দ কীভাবে বুঝতে হবে, আর তার পরে সাকীমের কোন ব্যাখ্যার জায়গা থাকে।"
+          },
+          {
+            "en": "At-Tabari records the view of others that the sentence holds a mi'rad, an indirect sense: everyone on the heels of death is ill, even if no illness shows in him when he speaks. He does not accept it. The report from the Messenger of Allah ﷺ runs against this view, he writes, and the Messenger's word is the truth, and nothing else is. There he stops. He does not say at this verse in what sense the report's word is meant.",
+            "bn": "তাবারী অন্যদের একটি মত উল্লেখ করেন: কথাটির মধ্যে মি'রায আছে, অর্থাৎ পরোক্ষ অর্থ। মৃত্যু যার পিছু নিয়েছে সে-ই অসুস্থ, কথা বলার সময় তার গায়ে কোনো রোগ দেখা না গেলেও। তাবারী এ মত গ্রহণ করেন না। তিনি লেখেন, রাসূলুল্লাহ ﷺ থেকে আসা বর্ণনা এর বিপরীত, আর রাসূলুল্লাহ ﷺ-এর কথাই সত্য, অন্য কিছু নয়। এখানেই তিনি থামেন। বর্ণনার শব্দটি কোন অর্থে এসেছে, এ আয়াতে তিনি তা বলেন না।"
+          },
+          {
+            "en": "Ibn Kathir accepts the report and explains its word. This is not real lying, for which a person is blamed, far be it from him; the word is used loosely, for indirect speech with a religious purpose. Al-Muyassar calls the sentence ta'rid, a hint. Ma'arif al-Qur'an says it has the form of a lie and is none in the sense the speaker intended. Al-Qurtubi puts it in two words: fa-Ibrahimu sadiq, so Ibrahim is truthful. He then turns to the prayer in 26:82, which has its own reflection.",
+            "bn": "ইবন কাসীর বর্ণনাটি মেনে নিয়ে তার শব্দটি বুঝিয়ে দেন। এ সেই আসল মিথ্যা নয় যার জন্য মানুষ নিন্দিত হয়, তাঁর বেলায় তা ভাবাই যায় না। শব্দটি এসেছে ঢিলেঢালা অর্থে, দ্বীনি উদ্দেশ্যে বলা পরোক্ষ কথা বোঝাতে। মুয়াসসার একে বলে তা'রীয, ইশারায় বলা। মাআরিফুল কুরআনের মতে এর বাইরের চেহারা মিথ্যার মতো, অথচ বক্তা যে অর্থে বলেছেন সে অর্থে এতে কোনো মিথ্যা নেই। কুরতুবী বলেন দুই শব্দে: ফা ইবরাহীমু সাদিক, অতএব ইবরাহীম সত্যবাদী। এরপর তিনি যান ২৬:৮২ আয়াতের দোয়ায়, যার আলোচনা আলাদা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Surat Maryam Says of Him",
+          "bn": "সূরা মারইয়াম তাঁকে যা বলে"
+        },
+        "p": [
+          {
+            "en": "The Qur'an has its own description of this speaker. In 19:41 it says innahu kana siddiqan nabiyya: he was a man of truth, a prophet. At-Tabari explains siddiq there as one of the people of truthfulness in his speech, his reports and his promises, la yakdhib, who does not lie. This is the same commentator who, at our verse, holds to the narration and turns down the indirect reading. He does not join his two comments himself; setting them side by side is our own step.",
+            "bn": "এ কথার বক্তা কে, কুরআন নিজেই তা জানিয়ে রেখেছে। ১৯:৪১ আয়াতে আছে ইন্নাহু কানা সিদ্দীকান নাবিয়্যা: তিনি ছিলেন সত্যনিষ্ঠ, একজন নবী। সেখানে তাবারী সিদ্দীকের অর্থ করেন, কথায়, খবরে আর ওয়াদায় যিনি সত্যবাদীদের একজন, লা ইয়াকযিব, যিনি মিথ্যা বলেন না। এই তাবারীই আমাদের আয়াতে বর্ণনাটি আঁকড়ে ধরেন আর পরোক্ষ অর্থের ব্যাখ্যাটি ফিরিয়ে দেন। নিজের দুটি মন্তব্য তিনি এক জায়গায় আনেননি। পাশাপাশি রাখার কাজটা আমাদের।"
+          },
+          {
+            "en": "As-Sa'di, at the same verse, says the siddiq is one of much truthfulness, true in his words, his deeds and his states. Al-Baghawi says much the same: one abundant in truth and constant in it. Whoever finds the narration's word hard to hear has this testimony to hold along with it. The listener is not asked to choose between a sound report and a verse of the Qur'an. The commentators above show careful readers keeping both, and keeping their respect for the prophet as they did so.",
+            "bn": "একই আয়াতে সা'দী বলেন, সিদ্দীক মানে যিনি খুব বেশি সত্যবাদী, কথায়, কাজে আর অবস্থায় যিনি সত্য। বাগাভীর কথাও কাছাকাছি: যাঁর সত্যবাদিতা প্রচুর, আর তাতে যিনি অটল। বর্ণনার শব্দটি যাঁর কানে কঠিন লাগে, তিনি এর সঙ্গে এই সাক্ষ্যটিও ধরে রাখতে পারেন। সহীহ বর্ণনা আর কুরআনের আয়াতের মধ্যে একটি বেছে নিতে শ্রোতাকে বলা হচ্ছে না। উপরের তাফসীরকারেরা দেখান, যত্ন নিয়ে পড়লে দুটোই রাখা যায়, আর নবীর প্রতি আদবও তাতে অটুট থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Used Only Twice",
+          "bn": "গোটা কুরআনে মাত্র দুবার"
+        },
+        "p": [
+          {
+            "en": "The root of saqim appears only twice in the Qur'an, both times as this word, both times in this surah, and both times of a prophet. The other is 37:145, where Yunus (AS) is cast onto open ground wa-huwa saqim, and he was ill. There the commentators describe what the illness looked like: a weakened body, says Ibn Kathir; like a chick stripped of its down, says as-Sa'di. At our verse the word comes from the prophet's own mouth, and no description follows it.",
+            "bn": "সাকীমের ধাতু কুরআনে এসেছে মাত্র দুবার। দুবারই এই শব্দ হয়ে, দুবারই এই সূরায়, আর দুবারই একজন নবীকে নিয়ে। অন্যটি ৩৭:১৪৫ আয়াতে, যেখানে ইউনুস (আঃ)-কে খোলা প্রান্তরে ফেলা হয় ওয়া হুয়া সাকীম, আর তিনি ছিলেন অসুস্থ। সেখানে অসুখটা দেখতে কেমন, তাফসীরকারেরা তা জানান। ইবন কাসীর বলেন দুর্বল শরীর। সা'দী বলেন পালকহীন ছানার মতো। আমাদের আয়াতে শব্দটি আসে নবীর নিজের মুখ থেকে, আর তার পরে কোনো বর্ণনা নেই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an calls saqim a much lighter word than marid, sick, and finds that this suits a man unsettled by what he sees. The verse about Yunus (AS) suggests that the same word can carry a grave illness too, so its weight alone cannot decide the question; that is our observation. Elsewhere Ibrahim (AS) uses the other root of himself: wa-idha maridtu fa-huwa yashfin, and when I am ill, it is He who cures me (26:80). There he says plainly where his cure comes from.",
+            "bn": "মাআরিফুল কুরআনের মতে মারীযের তুলনায় সাকীম অনেক হালকা শব্দ। চোখের সামনে যা ঘটছে তা দেখে যাঁর মন অস্থির, তাঁর মুখে এ শব্দ মানায়। তবে ইউনুস (আঃ)-এর আয়াত থেকে মনে হয়, কঠিন অসুস্থতার বেলায়ও শব্দটি চলে। তাই শুধু শব্দের ওজন দিয়ে প্রশ্নের মীমাংসা হয় না। এ পর্যবেক্ষণ আমাদের। অন্য জায়গায় ইবরাহীম (আঃ) নিজের বেলায় অপর ধাতুটি ব্যবহার করেন: ওয়া ইযা মারিদতু ফা হুয়া ইয়াশফীন, আর আমি অসুস্থ হলে তিনিই আমাকে সুস্থ করেন (২৬:৮০)। নিরাময় কার কাছ থেকে আসে, সেখানে তিনি তা খুলেই বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sound Heart That Ached",
+          "bn": "সুস্থ অন্তর, তবু ব্যথা"
+        },
+        "p": [
+          {
+            "en": "Five verses earlier this same man came to his Lord with a qalb salim, a sound heart (37:84). Now he says he is saqim. The two words sound alike and point opposite ways, one to soundness, the other to illness. None of the commentaries read here remarks on the pair, so the comparison is ours. Yet al-Qurtubi closes his comment with a reading, under the words it was said, that brings them close: saqimu n-nafs li-kufrihim, sick in soul because of their disbelief.",
+            "bn": "পাঁচ আয়াত আগে এই মানুষটিই রবের কাছে এসেছিলেন কালবুন সালীম নিয়ে, সুস্থ অন্তর নিয়ে (৩৭:৮৪)। এখন তিনি বলছেন, তিনি সাকীম। শব্দ দুটি শুনতে কাছাকাছি, অথচ অর্থে উল্টো: একটি সুস্থতা, অন্যটি অসুস্থতা। এখানে পড়া কোনো তাফসীর এ জোড়াটির কথা তোলে না, তাই তুলনাটা আমাদের। তবে কুরতুবী 'বলা হয়েছে' বলে শেষে যে ব্যাখ্যাটি আনেন, তা শব্দ দুটিকে কাছে এনে দেয়: সাকীমুন নাফস লিকুফরিহিম, তাদের কুফরের কারণে মনে অসুস্থ।"
+          },
+          {
+            "en": "On that reading the two verses explain each other. A heart clear of shirk is the very heart shirk would hurt. Feeling nothing in front of a falsehood is no sign of health, just as a limb without feeling may be the limb in danger. Nor was the ache contempt. Ma'arif al-Qur'an says Ibrahim (AS) hoped the sight of helpless idols might light a spark of true faith in someone's heart. He was pained by what they worshipped, and he wanted something better for them.",
+            "bn": "এ ব্যাখ্যা ধরলে দুটি আয়াত একে অন্যকে বুঝিয়ে দেয়। যে অন্তর শিরক থেকে মুক্ত, শিরক দেখলে সেই অন্তরেরই তো কষ্ট হওয়ার কথা। মিথ্যার সামনে কিছুই টের না পাওয়া সুস্থতার লক্ষণ নয়, যেমন শরীরের যে অঙ্গে ব্যথার বোধ নেই, বিপদ হয়তো সেখানেই। এ কষ্টের মধ্যে ঘৃণাও ছিল না। মাআরিফুল কুরআন বলে, ইবরাহীম (আঃ) আশা করেছিলেন, অসহায় মূর্তিগুলো দেখে কারও অন্তরে সত্যিকার ঈমানের আলো জ্বলে উঠবে। তাদের পূজা তাঁকে কষ্ট দিত, আর তিনি তাদের জন্য আরও ভালো কিছু চাইতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Shows Me the Way",
+          "bn": "ইনি আমাকে পথ দেখান"
+        },
+        "p": [
+          {
+            "en": "To show what such speech is like, Ma'arif al-Qur'an recalls the Hijrah, when the Prophet ﷺ was being hunted. Sahih al-Bukhari (3911) has the scene from Anas ibn Malik (RA). People who met Abu Bakr (RA) on the road asked who the man with him was, and he would answer that this man showed him the way. A listener would think of the road; Abu Bakr meant the way of goodness. Every word was true, and a life was guarded by it. The narration itself does not mention our verse.",
+            "bn": "এমন কথা কেমন হয়, তা বোঝাতে মাআরিফুল কুরআন হিজরতের কথা মনে করায়, যখন নবী ﷺ-কে খোঁজা হচ্ছিল। সহীহ বুখারীতে (৩৯১১) দৃশ্যটি এসেছে আনাস ইবন মালিক (রাঃ) থেকে। পথে যাঁরা আবু বকর (রাঃ)-কে পেতেন, তাঁরা জানতে চাইতেন সঙ্গের মানুষটি কে। তিনি জবাব দিতেন, ইনি আমাকে পথ দেখান। শ্রোতা ভাবত রাস্তার কথা, আর আবু বকর বোঝাতেন কল্যাণের পথ। প্রতিটি শব্দ সত্য, আর তাতেই একটি জীবন রক্ষা পাচ্ছিল। বর্ণনাটিতে আমাদের আয়াতের উল্লেখ নেই।"
+          },
+          {
+            "en": "Its second example comes from Ka'b ibn Malik (RA). Sahih al-Bukhari (2947) has it in short form: \"Narrated Ka`b bin Malik: Whenever Allah's Messenger (ﷺ) intended to lead a Ghazwa, he would use an equivocation from which one would understand that he was going to a different destination.\" This narration too is not attached to our verse in the collection; Ma'arif brings it for comparison. When such speech is allowed is a question for scholars of law, and this page gives no ruling on it.",
+            "bn": "তার দ্বিতীয় উদাহরণ কা'ব ইবন মালিক (রাঃ) থেকে। সহীহ বুখারীতে (২৯৪৭) তা সংক্ষেপে আছে: \"কা'ব ইবন মালিক থেকে বর্ণিত: আল্লাহর রাসূল ﷺ যখনই কোনো গাযওয়ার ইচ্ছা করতেন, এমন দ্ব্যর্থক কথা বলতেন যাতে মনে হতো তিনি অন্য একটা জায়গায় যাচ্ছেন।\" (আমাদের অনুবাদ) হাদীসগ্রন্থে এ বর্ণনাও আমাদের আয়াতের সঙ্গে যুক্ত নয়, মাআরিফ এনেছে তুলনার জন্য। এমন কথা কখন বলা যায়, সে প্রশ্ন ফিকহের আলেমদের। এ লেখা তার কোনো ফয়সালা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words to Carry Home",
+          "bn": "যে দুটি শব্দ সঙ্গে নেওয়ার"
+        },
+        "p": [
+          {
+            "en": "Some limits need saying plainly. The verse describes one prophet answering his own people, on one day, long ago. It licenses no contempt for any living person or community, and no harm to them. Nor does it hand anyone an excuse for deceiving others to get gain or escape blame. The commentators who explain his words as indirect tie them to the work he had been sent to do, and al-Qurtubi calls him truthful in plain words.",
+            "bn": "কয়েকটা সীমা সোজাসুজি বলে রাখা দরকার। আয়াতটি বহু আগের এক দিনের কথা জানায়, যেদিন একজন নবী তাঁর নিজের জাতিকে জবাব দিয়েছিলেন। আজকের কোনো মানুষ বা সম্প্রদায়কে তুচ্ছ করার বা তাদের ক্ষতি করার অনুমতি এতে নেই। লাভের আশায় বা দোষ এড়াতে মানুষকে ঠকানোর অজুহাতও এ আয়াত কারও হাতে তুলে দেয় না। যে তাফসীরকারেরা তাঁর কথাকে পরোক্ষ বলে বোঝান, তাঁরা একে জুড়ে দেন সেই কাজের সঙ্গে, যার জন্য তাঁকে পাঠানো হয়েছিল। আর কুরতুবী তাঁকে স্পষ্ট ভাষায় সত্যবাদী বলেন।"
+          },
+          {
+            "en": "What remains is a sentence any of us could say. In the bedouin's sense it is true of the strongest person in the room, and remembering that makes a healthy day feel like something to spend well. In the other sense it is a question: does what is false still hurt, or have I grown used to it? Ibrahim (AS) told his people that when he is ill, it is his Lord who cures him. Whichever illness we find in ourselves, we can take it to the same Lord.",
+            "bn": "শেষে থেকে যায় এমন একটি কথা, যা আমাদের যে কেউ বলতে পারে। বেদুইনের অর্থে ঘরের সবচেয়ে শক্তসমর্থ মানুষটির বেলায়ও তা সত্য। এটুকু মনে থাকলে সুস্থ একটা দিনকে হেলায় কাটাতে মন চায় না। অন্য অর্থে এটি এক প্রশ্ন: মিথ্যা কি আমাকে এখনো কষ্ট দেয়, নাকি গা-সওয়া হয়ে গেছে? ইবরাহীম (আঃ) তাঁর জাতিকে বলেছিলেন, তিনি অসুস্থ হলে তাঁর রবই তাঁকে সুস্থ করেন। নিজের ভেতরে যে অসুখই খুঁজে পাই, আমরা তা নিয়ে সেই একই রবের কাছে যেতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "37:90": {
     "sections": [
       {
