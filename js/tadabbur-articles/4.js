@@ -9379,6 +9379,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:101": {
+    "sections": [
+      {
+        "h": {
+          "en": "When the Road Begins",
+          "bn": "পথ যখন শুরু হয়"
+        },
+        "p": [
+          {
+            "en": "4:100 spoke of leaving home for Allah and His Messenger. This verse stays on the road: wa-idha darabtum fi al-ard, and when you strike out in the land. At-Tabari explains it simply as when you travel, O believers. Ibn Kathir sets beside it 73:20, where the same expression is used of people who travel through the land seeking Allah's bounty. So these opening words do not name a battle or an emigration. They name a journey, and they take it for granted that the one who travels is still someone who prays.",
+            "bn": "৪:১০০ আয়াতে ছিল আল্লাহ ও তাঁর রাসূলের জন্য ঘর ছাড়ার কথা। এ আয়াত পথেই থাকে: ওয়া ইযা দারাবতুম ফিল আরদ, আর যখন তোমরা জমিনে বেরিয়ে পড়ো। তাবারী সোজা কথায় বোঝান: হে মুমিনরা, যখন তোমরা সফর করো। ইবন কাসীর এর পাশে রাখেন ৭৩:২০ আয়াত, যেখানে একই কথা এসেছে আল্লাহর অনুগ্রহের খোঁজে জমিনে ঘুরে বেড়ানো মানুষদের নিয়ে। শুরুর এই শব্দগুলোতে তাই যুদ্ধের নাম নেই, হিজরতেরও নেই। আছে সফরের কথা। আর ধরেই নেওয়া হয়েছে, যে সফর করে সে তখনো নামাজি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains why the subject comes here. The verses before it dealt with striving and emigration; both usually mean travel, and on such a journey a clash with the enemy was likely. So the passage turns to the leave given in prayer for travel and its dangers. This verse moves in four steps: a journey, a leave to shorten, the words if you fear, and a reason for the fear. Most of the discussion is about how the second step and the third fit together. How prayer in danger is performed belongs to 4:102 and 4:103, and to the article on them.",
+            "bn": "প্রসঙ্গটা এখানে কেন এল, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। আগের আয়াতগুলো ছিল জিহাদ ও হিজরত নিয়ে। দুটোতেই সাধারণত সফর করতে হয়, আর তেমন সফরে শত্রুর মুখোমুখি হওয়ার সম্ভাবনা থাকত প্রবল। তাই সফর ও তার বিপদের কথা ভেবে নামাজে যে ছাড়, আলোচনা সেদিকে ফেরে। আয়াতটির ধাপ চারটি: সফর, কসরের অনুমতি, যদি ভয় করো কথাটি, আর ভয়ের কারণ। দ্বিতীয় ধাপের সঙ্গে তৃতীয় ধাপ কীভাবে মেলে, বেশির ভাগ আলোচনা তা নিয়েই। বিপদের মধ্যে নামাজ কীভাবে পড়তে হয়, সে কথা ৪:১০২ ও ৪:১০৩ আয়াতের, আর সেগুলোর প্রবন্ধের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Misgiving Laid to Rest",
+          "bn": "মনের খটকা যেভাবে কাটল"
+        },
+        "p": [
+          {
+            "en": "Fa-laysa 'alaykum junahun: there is no junah on you. At-Tabari and al-Baghawi explain the word with the same pair, haraj and ithm, blame and sin. Why would anyone suspect a sin? As-Sa'di finds the answer inside the listeners. That the prayer is owed in its complete form was firmly settled among Muslims, and for most of them the unease over doing less would not go away unless something was said against it. So the verse says it. The worry, as he describes it, came from people who took their prayer seriously.",
+            "bn": "ফা লাইসা আলাইকুম জুনাহ: তোমাদের উপর কোনো জুনাহ নেই। শব্দটি বোঝাতে তাবারী ও বাগাভী একই দুটি শব্দ আনেন, হারাজ আর ইসম, মানে দোষ আর গুনাহ। এখানে গুনাহের সন্দেহ কারও মনে আসবে কেন? সা'দী উত্তর খুঁজে পান শ্রোতাদের মনের ভেতরে। নামাজ যে পুরোটাই পড়তে হয়, মুসলিমদের মনে তা পাকাপোক্ত হয়ে বসে গিয়েছিল। কম পড়তে গেলে যে খচখচানি, উল্টো কথাটা স্পষ্ট করে না বললে বেশির ভাগের মন থেকে তা যেত না। আয়াত তাই বলে দিল। তাঁর বর্ণনা থেকে বোঝা যায়, দুশ্চিন্তাটা ছিল এমন মানুষদের, যারা নামাজকে হালকাভাবে নিত না।"
+          },
+          {
+            "en": "He adds a careful point. To say there is no blame removes a wrong impression; it does not rank the act. Shortening may still be the better choice, and the wording would not even rule out its being required. For this he points back to 2:158, on walking between as-Safa and al-Marwah, where the phrase also comes. Al-Baghawi hears it differently: no blame, he says, is used only for concessions, and not for what is binding. So this short phrase already opens the first real dispute over the verse.",
+            "bn": "এরপর তিনি একটি সূক্ষ্ম কথা যোগ করেন। দোষ নেই বলা মানে একটা ভুল ধারণা সরিয়ে দেওয়া, কাজটির মর্যাদা ঠিক করে দেওয়া নয়। কসর করাই উত্তম হতে পারে, এমনকি এই শব্দে তা ওয়াজিব হওয়াও আটকায় না। এর নজির হিসেবে তিনি ফিরে যান ২:১৫৮ আয়াতে, সাফা ও মারওয়ার মাঝে হাঁটার প্রসঙ্গে, যেখানে কথাটি আবার এসেছে। বাগাভী কথাটি শোনেন অন্যভাবে। তাঁর মতে দোষ নেই কথাটি কেবল ছাড়ের বেলায় ব্যবহার হয়, বাধ্যতামূলক কিছুর বেলায় নয়। ছোট্ট এই কথাটি থেকেই আয়াতের প্রথম বড় মতভেদ শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Units: Leave or Duty?",
+          "bn": "দুই রাকাত: ছাড়, নাকি বিধান?"
+        },
+        "p": [
+          {
+            "en": "That a traveller may shorten is agreed by the whole community, al-Baghawi says. The dispute is whether he may pray the full four. Most, by his account, hold shortening to be obligatory. He names 'Umar, 'Ali, Ibn 'Umar, Jabir and Ibn 'Abbas (RA), then al-Hasan, 'Umar ibn 'Abd al-'Aziz, Qatadah, Malik and the jurists known as ashab ar-ra'y. Others allow the full prayer. That is related from 'Uthman and Sa'd ibn Abi Waqqas (RA), and it is ash-Shafi'i's position: the traveller completes if he wishes and shortens if he wishes, and shortening is better.",
+            "bn": "মুসাফির যে কসর করতে পারে, বাগাভীর কথায় এ নিয়ে গোটা উম্মত একমত। মতভেদ হলো, সে পুরো ৪ রাকাত পড়তে পারে কি না। তাঁর হিসাবে অধিকাংশের মত, কসর ওয়াজিব। তিনি নাম নেন উমর, আলী, ইবন উমর, জাবির ও ইবন আব্বাস (রাঃ)-এর, তারপর হাসান, উমর ইবন আবদুল আযীয, কাতাদা, মালিক ও আসহাবুর রায় নামে পরিচিত ফকীহদের। অন্যরা পুরো নামাজ পড়ার অনুমতি দেন। উসমান ও সা'দ ইবন আবী ওয়াক্কাস (রাঃ) থেকে তা বর্ণিত, শাফিঈর মতও এটাই: মুসাফির চাইলে পুরো পড়বে, চাইলে কসর করবে, তবে কসরই উত্তম।"
+          },
+          {
+            "en": "The first side rests on 'A'ishah's (RA) words in al-Bukhari (350): \"Allah enjoined the prayer when He enjoined it, it was two rak`at only (in every prayer) both when in residence or on journey. Then the prayers offered on journey remained the same, but (the rak`at of) the prayers for non-travelers were increased.\" Al-Qurtubi finds no proof there, since she herself used to complete her prayer on journeys. He counts most scholars with those who call shortening a sunnah, and passes on three reports about Malik: obligatory, sunnah (the best known), or a free choice. So even the count of the majority differs between the two books.",
+            "bn": "প্রথম পক্ষের ভিত্তি বুখারীতে আসা (৩৫০) আয়েশা (রাঃ)-এর কথা: \"আল্লাহ যখন নামাজ ফরজ করলেন, তখন মুকিম অবস্থায় ও সফরে দুই দুই রাকাত করেই ফরজ করলেন। এরপর সফরের নামাজ আগের মতোই রাখা হলো, আর মুকিম অবস্থার নামাজ বাড়ানো হলো।\" কুরতুবী এতে দলিল দেখেন না, কারণ আয়েশা (রাঃ) নিজেই সফরে নামাজ পুরো পড়তেন। তাঁর হিসাবে অধিকাংশ আলেম কসরকে সুন্নাত বলেন। মালিক থেকে তিনি তিনটি বর্ণনা আনেন: ফরজ, সুন্নাত (এটিই বেশি প্রসিদ্ধ), অথবা ইচ্ছাধীন। অধিকাংশ কোন দিকে, দুই কিতাবে সেই হিসাবটুকুও তাই এক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Umar Had Wondered Too",
+          "bn": "উমরের মনেও প্রশ্নটা জেগেছিল"
+        },
+        "p": [
+          {
+            "en": "Then comes in khiftum, if you fear. Ya'la ibn Umayyah (RA) noticed the condition after the danger had passed. In Sahih Muslim (686) he says: I said to 'Umar ibn al-Khattab, \"There is no blame on you for shortening the prayer if you fear that those who disbelieve may attack you,\" but now the people are safe. He said: \"I wondered at what you have wondered at, so I asked the Messenger of Allah ﷺ about it, and he said: 'It is a charity that Allah has given you, so accept His charity'\" (our translation).",
+            "bn": "এরপর আসে ইন খিফতুম, যদি তোমরা ভয় করো। বিপদ কেটে যাওয়ার পর এই শর্তটি ইয়া'লা ইবন উমাইয়া (রাঃ)-এর চোখে পড়ে। সহীহ মুসলিমে (৬৮৬) তিনি বলেন: আমি উমর ইবনুল খাত্তাবকে বললাম, \"তোমাদের নামাজ কসর করায় কোনো দোষ নেই, যদি ভয় করো যে কাফিররা তোমাদের উপর হামলা করবে,\" অথচ মানুষ তো এখন নিরাপদ। তিনি বললেন: \"তুমি যাতে অবাক হয়েছ, আমিও তাতে অবাক হয়েছিলাম। তাই রাসূলুল্লাহ ﷺ-কে এ বিষয়ে জিজ্ঞেস করেছিলাম। তিনি বললেন: 'এ এক সদাকা, আল্লাহ তোমাদের দিয়েছেন। অতএব তাঁর সদাকা গ্রহণ করো'\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Ibn Kathir gathers reports of the Prophet ﷺ praying two units on journeys made in safety. In one, Harithah ibn Wahb (RA) prayed two behind him at Mina in a time of security (Bukhari 1083). These show plainly, Ibn Kathir says, that fear is not a condition. Why then does the verse mention it? It may describe the usual case: after the hijrah most journeys were dangerous. As-Sa'di finds a further benefit. The verse names the heaviest hardship one could picture, travel and fear together, and so shows the wisdom behind the leave, without meaning that travel alone is not enough.",
+            "bn": "ইবন কাসীর এমন অনেক বর্ণনা জড়ো করেন, যেখানে নিরাপদ সফরেও নবী ﷺ দুই রাকাত পড়েছেন। একটিতে হারিসা ইবন ওয়াহব (রাঃ) মিনায় নিরাপদ সময়ে তাঁর পেছনে দুই রাকাত পড়েন (বুখারী ১০৮৩)। ইবন কাসীরের কথায়, এগুলো স্পষ্ট দেখায় যে ভয় থাকা শর্ত নয়। আয়াতে তাহলে ভয়ের কথা কেন? হয়তো সাধারণ অবস্থাটাই বলা হয়েছে, কারণ হিজরতের পর বেশির ভাগ সফরই ছিল বিপদের। সা'দী আরেকটি ফায়দা দেখান। সবচেয়ে ভারী যে কষ্ট ভাবা যায়, সফর আর ভয় একসঙ্গে, আয়াত সেটাই উল্লেখ করেছে। তাতে ছাড়ের হিকমত বোঝা যায়। শুধু সফর যথেষ্ট নয়, এমন অর্থ তাতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Must the Traveller Be Afraid?",
+          "bn": "মুসাফিরকে কি ভয়ে থাকতেই হবে?"
+        },
+        "p": [
+          {
+            "en": "Not everyone let the condition go. At-Tabari reports that 'A'ishah (RA) told people on a journey to complete their prayers. When they said that the Messenger of Allah ﷺ prayed two, she replied that he had been at war and in fear, and asked whether they were afraid. At-Tabari also has a report that she prayed two on journeys herself. Al-Qurtubi records that a group read the verse as her reply does: the leave is for a traveller who fears an enemy, not for a traveller who is safe.",
+            "bn": "শর্তটি সবাই ছেড়ে দেননি। তাবারী বর্ণনা করেন, আয়েশা (রাঃ) সফরে লোকদের নামাজ পুরো পড়তে বলেছিলেন। তারা বলল, রাসূলুল্লাহ ﷺ তো দুই রাকাত পড়তেন। আয়েশা (রাঃ) জবাব দিলেন, নবী ﷺ তখন ছিলেন যুদ্ধে, ভয়ের মধ্যে। তারপর জানতে চাইলেন, তারাও কি ভয়ে আছে। আবার সফরে তিনি নিজে দুই রাকাত পড়তেন, এমন বর্ণনাও তাবারীতে আছে। কুরতুবী জানান, একদল আলেম আয়াতটি তাঁর ওই জবাবের মতো করেই পড়েছেন: ছাড়টি সেই মুসাফিরের জন্য, যে শত্রুর ভয়ে আছে। যে নিরাপদ, তার জন্য নয়।"
+          },
+          {
+            "en": "Others keep the condition in the Qur'an and find the leave for safe journeys in the Sunnah. Al-Qurtubi gives this as ash-Shafi'i's view. Ibn 'Umar (RA), asked where the words if you fear had gone when people were safe, answered only: the sunnah of the Messenger of Allah ﷺ. Al-Qurtubi draws a principle: Allah may allow a thing in His Book on a condition, then allow it on His Prophet's tongue without that condition. Some called this abrogation. An-Nahhas said they were mistaken, since the verse never forbade shortening in safety.",
+            "bn": "অন্যরা কুরআনের শর্তটি শর্ত হিসেবেই রাখেন, আর নিরাপদ সফরের ছাড় খুঁজে পান সুন্নাহয়। কুরতুবী এটিকে শাফিঈর মত হিসেবে আনেন। ইবন উমর (রাঃ)-কে জিজ্ঞেস করা হয়েছিল, আমরা তো নিরাপদ, তাহলে যদি ভয় করো কথাটির কী হবে? তিনি শুধু বলেছিলেন: রাসূলুল্লাহ ﷺ-এর সুন্নাহ। কুরতুবী এখান থেকে একটি মূলনীতি বের করেন। আল্লাহ তাঁর কিতাবে কোনো কিছু শর্ত দিয়ে বৈধ করতে পারেন, পরে নবীর মুখে সেটাই শর্ত ছাড়া বৈধ করতে পারেন। কেউ কেউ একে নাসখ বলেছেন। নাহহাস বলেন, তাঁরা ভুল করেছেন, কারণ নিরাপদ অবস্থায় কসর করতে আয়াত কখনো নিষেধই করেনি।"
+          },
+          {
+            "en": "A further reading ends the sentence at min as-salah, from the prayer, and ties if you fear to the prayer in danger that follows. Al-Baghawi and al-Qurtubi relay reports that the two parts came down a year apart. If that is sound, al-Qurtubi says, nobody has anything left to argue. Al-Qushayri called the reading badly forced. At-Tabari would have thought it good but for one word: 4:102 opens with wa-idha, and when, which cuts what follows from what came before.",
+            "bn": "আরেকটি পাঠে বাক্য শেষ হয় মিনাস সালাহ, অর্থাৎ নামাজ থেকে, কথাটিতে। যদি ভয় করো অংশটি তখন জুড়ে যায় পরের বিপদকালীন নামাজের সঙ্গে। বাগাভী ও কুরতুবী এমন বর্ণনা আনেন যে দুই অংশ নাযিল হয়েছে এক বছরের ব্যবধানে। কুরতুবী বলেন, বর্ণনাটি সহীহ হলে কারও আর কিছু বলার থাকে না। কুশাইরীর মতে পাঠটি ভীষণ কষ্টকল্পিত। তাবারীর কাছে এটি ভালোই লাগত, বাধা কেবল একটি শব্দ: ৪:১০২ শুরু হয় ওয়া ইযা, আর যখন, দিয়ে। শব্দটি পরের কথাকে আগের কথা থেকে আলাদা করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly Is Made Shorter",
+          "bn": "ঠিক কোন জিনিসটা কমল"
+        },
+        "p": [
+          {
+            "en": "An taqsuru min as-salah: that you shorten from the prayer. Most, Ibn Kathir says, understood number: four units become two. Al-Baghawi lists the prayers, Zuhr, 'Asr and 'Isha. As-Sa'di weighs the small word min. Had the verse said shorten the prayer, no limit would have been clear. From the prayer means a bounded part, measured by what the Prophet ﷺ and his Companions did. It also tells us that only some prayers are shortened, for Fajr and Maghrib are not.",
+            "bn": "আন তাকসুরু মিনাস সালাহ: নামাজ থেকে কিছু কমানো। ইবন কাসীর বলেন, অধিকাংশ এখানে সংখ্যা বুঝেছেন: ৪ রাকাত হয়ে যায় ২ রাকাত। বাগাভী নামাজগুলোর নাম দেন: যুহর, আসর ও ইশা। সা'দী ছোট্ট মিন শব্দটি মেপে দেখেন। আয়াতে শুধু নামাজ কমাও বলা হলে কতটুকু কমবে, তার কোনো সীমা বোঝা যেত না। নামাজ থেকে বলায় বোঝা গেল, কমবে সীমিত একটা অংশ, আর তার মাপ হলো নবী ﷺ ও তাঁর সাহাবীরা যা করেছেন। এ থেকে আরও জানা যায়, কসর হয় কেবল কিছু নামাজে। ফজর ও মাগরিবে কসর নেই।"
+          },
+          {
+            "en": "Others said that two units on a journey are not short at all. Ibn 'Umar (RA), asked about the traveller's prayer, answered in at-Tabari's report: two, complete and not shortened; shortening is the prayer of fear. As-Suddi said the same, and held that the shortened prayer is a single unit. Al-Baghawi notes that most scholars do not accept one unit alone, in fear or in safety. The article on 2:239 sets out that question.",
+            "bn": "অন্যরা বলেছেন, সফরের দুই রাকাত মোটেই কম নয়। মুসাফিরের নামাজ নিয়ে জিজ্ঞেস করা হলে ইবন উমর (রাঃ) যা বলেন, তাবারী তা বর্ণনা করেছেন: দুই রাকাত, পূর্ণ, কমানো নয়। কমানো হয় ভয়ের নামাজে। সুদ্দীও একই কথা বলেন, আর তাঁর মতে কমানো নামাজ মানে একটিমাত্র রাকাত। বাগাভী জানান, অধিকাংশ আলেম শুধু এক রাকাতকে যথেষ্ট মানেন না, ভয়েও না, নিরাপদেও না। প্রশ্নটি ২:২৩৯ আয়াতের প্রবন্ধে খুলে বলা হয়েছে।"
+          },
+          {
+            "en": "At-Tabari himself prefers a reading about form. In close combat the bowing and prostration may be left incomplete, and a person prays however he can. His proof is 4:103: once secure, establish the prayer, that is, in its full form; so the form is what fear had lifted. Ibn Kathir also argues for form. Ash-Shafi'i's followers answer, in al-Qurtubi, that Ya'la's question proves units were meant. As-Sa'di describes a reading that holds both: travel alone lightens the number, fear alone the form, and together they lighten both.",
+            "bn": "তাবারীর নিজের পছন্দ নামাজের ধরন কমার অর্থ। মুখোমুখি লড়াইয়ে রুকু ও সাজদাহ অপূর্ণ রাখা যায়, মানুষ যেভাবে পারে সেভাবেই পড়ে। তাঁর দলিল ৪:১০৩: নিরাপদ হলে নামাজ কায়েম করো, মানে পূর্ণ রূপে। ভয়ের সময় তাহলে ওই পূর্ণ রূপটাই মাফ ছিল। ইবন কাসীরও ধরন কমার পক্ষে যুক্তি দেন। কুরতুবীতে শাফিঈর অনুসারীদের জবাব আছে: ইয়া'লার প্রশ্নই প্রমাণ করে, কথাটা রাকাত নিয়ে। সা'দী এমন এক পাঠের কথা বলেন যাতে দুটিই থাকে। শুধু সফরে কমে সংখ্যা, শুধু ভয়ে কমে ধরন, আর দুটো একসঙ্গে হলে কমে দুটোই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Journey Without a Number",
+          "bn": "যে সফরের মাপ বলা নেই"
+        },
+        "p": [
+          {
+            "en": "How far is a journey? Al-Qurtubi quotes Ibn al-'Arabi: neither the Qur'an nor the Sunnah states a limit, because the Arabs addressed already knew the word. So the answers vary. Dawud allowed any journey, long or short. Al-Awza'i said a day's travel; Malik, Ahmad and Ishaq, four barids, or 16 farsakhs; al-Hasan and az-Zuhri, two days; Sufyan ath-Thawri and Abu Hanifah, three. They are listed to show how wide the question is, not to settle it. Anyone who needs a figure should ask a qualified scholar.",
+            "bn": "কতদূর গেলে সফর হয়? কুরতুবী ইবনুল আরাবীর কথা আনেন: কুরআন বা সুন্নাহ কোথাও সীমা বলা হয়নি, কারণ যে আরবদের উদ্দেশে কথা, শব্দটি তাদের জানাই ছিল। তাই উত্তরও নানা রকম। দাউদের মতে ছোট-বড় যেকোনো সফর। আওযাঈ বলেন এক দিনের পথ। মালিক, আহমাদ ও ইসহাক বলেন ৪ বারীদ, অর্থাৎ ১৬ ফারসাখ। হাসান ও যুহরী বলেন ২ দিন, সুফিয়ান সাওরী ও আবু হানীফা ৩ দিন। প্রশ্নটা কত বিস্তৃত, তা দেখাতেই এ তালিকা, মীমাংসা করতে নয়। যার নির্দিষ্ট মাপ জানা দরকার, তিনি যোগ্য আলেমকে জিজ্ঞেস করবেন।"
+          },
+          {
+            "en": "The purpose was disputed too. Some, Ibn Kathir reports, required a journey of obedience, such as hajj or seeking knowledge, as is related from Ibn 'Umar (RA) and 'Ata'. Ash-Shafi'i and Ahmad asked only that it be permissible. Abu Hanifah accepted any journey, even for a sinful purpose, because the verse is general. As-Sa'di gives the majority's reason against that: the leave is an ease from Allah, and it does not suit someone travelling to disobey Him. Al-Qurtubi adds that most begin shortening only after leaving the town's houses.",
+            "bn": "সফরের উদ্দেশ্য নিয়েও মতভেদ ছিল। ইবন কাসীর জানান, কারও কারও মতে সফরটি হতে হবে নেক কাজের, যেমন হজ বা ইলম অর্জন। ইবন উমর (রাঃ) ও আতা থেকে এমনই বর্ণিত। শাফিঈ ও আহমাদ শুধু চান, সফরটি বৈধ হোক। আবু হানীফা যেকোনো সফরেই অনুমতি দেন, গুনাহের সফর হলেও, কারণ আয়াতের কথা ব্যাপক। এর বিপক্ষে অধিকাংশের যুক্তি সা'দী জানান: ছাড় হলো আল্লাহর দেওয়া আসানি, তাঁর নাফরমানি করতে যে বেরিয়েছে তার সঙ্গে তা মানায় না। কুরতুবী যোগ করেন, অধিকাংশের মতে শহরের ঘরবাড়ি পেরোনোর পরেই কসর শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Enmity Openly Declared",
+          "bn": "যে শত্রুতা প্রকাশ্যে ঘোষিত"
+        },
+        "p": [
+          {
+            "en": "Yaftinakum comes from fitnah, trial. Here, at-Tabari says, it means that they charge while the believers are in prostration, to kill or capture them, and so come between them and the worship of Allah. Al-Baghawi compares 10:83, where people feared the same from Pharaoh. Then the reason: inna al-kafirina kanu lakum 'aduwwan mubina, the disbelievers are to you a clear enemy. Clear, at-Tabari explains, because they had shown their enmity by waging war on the believers over their faith and their leaving the idols.",
+            "bn": "ইয়াফতিনাকুম এসেছে ফিতনা থেকে, মানে পরীক্ষা বা বিপদে ফেলা। তাবারী বলেন, এখানে অর্থ হলো মুমিনরা সাজদাহয় থাকতেই তাদের উপর ঝাঁপিয়ে পড়া, হত্যা বা বন্দি করা, আর এভাবে তাদের ও আল্লাহর ইবাদতের মাঝে বাধা হয়ে দাঁড়ানো। বাগাভী তুলনা করেন ১০:৮৩ আয়াতের সঙ্গে, যেখানে মানুষ ফিরআউনের কাছ থেকে এমনটাই ভয় করছিল। তারপর কারণ: ইন্নাল কাফিরীনা কানূ লাকুম আদুওয়াম মুবীনা, কাফিররা তোমাদের স্পষ্ট শত্রু। তাবারী বোঝান, স্পষ্ট এ কারণে যে মুমিনদের ঈমান আনা আর মূর্তি ছাড়ার জন্য যুদ্ধ বাধিয়ে তারা নিজেদের শত্রুতা প্রকাশ করেছিল।"
+          },
+          {
+            "en": "The setting must stay with the sentence. In those years, Ibn Kathir recalls, the tribes around were at war with Islam and its people, and believers hardly went out except on an expedition. The words describe enemies under arms who might fall on people at prayer. They are not a portrait of everyone outside the faith, and they license nothing against any living person or community. The Qur'an draws that line itself in 60:8: Allah does not forbid kindness and fairness towards those who have not fought you over religion or driven you from your homes.",
+            "bn": "বাক্যটিকে তার প্রেক্ষাপট থেকে আলাদা করা যাবে না। ইবন কাসীর মনে করিয়ে দেন, সে সময় আশপাশের গোত্রগুলো ইসলাম ও মুসলিমদের সঙ্গে যুদ্ধে ছিল, আর মুমিনরা অভিযান ছাড়া তেমন বেরোতেনই না। এখানে বলা হয়েছে অস্ত্রধারী শত্রুর কথা, যারা নামাজরত মানুষের উপর ঝাঁপিয়ে পড়তে পারত। ইসলামের বাইরের সব মানুষের ছবি এটা নয়। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও এ আয়াত দেয় না। সীমারেখাটা কুরআন নিজেই টেনেছে ৬০:৮ আয়াতে: যারা ধর্মের কারণে তোমাদের সঙ্গে যুদ্ধ করেনি, ঘর থেকেও তাড়ায়নি, তাদের সঙ্গে সদাচার ও ইনসাফ করতে আল্লাহ নিষেধ করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking the Gift as Given",
+          "bn": "দান যেমন, গ্রহণও তেমন"
+        },
+        "p": [
+          {
+            "en": "Whatever side a scholar took, the answer given to 'Umar (RA) calls the lighter prayer a charity from Allah. Al-Qurtubi quotes ash-Sha'bi: Allah loves that His concessions be acted on, just as He loves that His firm commands be acted on. As-Sa'di notes that the Prophet ﷺ kept to shortening on all his journeys. So two units on the road are no sign of loving prayer less. Whoever shortens as he was taught is still obeying.",
+            "bn": "আলেমরা যে যে মতই নিন, উমর (রাঃ) যে জবাব পেয়েছিলেন, তাতে হালকা নামাজের নাম আল্লাহর দেওয়া সদাকা। কুরতুবী শা'বীর কথা আনেন: আল্লাহ যেমন ভালোবাসেন তাঁর দৃঢ় বিধান মানা হোক, তেমনি ভালোবাসেন তাঁর দেওয়া ছাড়ও গ্রহণ করা হোক। সা'দী মনে করিয়ে দেন, নবী ﷺ তাঁর সব সফরেই কসর করেছেন। পথের দুই রাকাত তাই নামাজকে কম ভালোবাসার চিহ্ন নয়। যেভাবে শেখানো হয়েছে সেভাবে যে কসর করে, সে-ও আনুগত্যই করছে।"
+          },
+          {
+            "en": "So think of your next journey: the station, the airport, the long drive. One mistake is to let prayer go because the day is upside down; the verse lightens the prayer and never speaks of dropping it. Another is to feel guilty about an ease that Allah Himself gave. Learn what you need from someone qualified before you set out, and make room for those travelling with you to pray. Then, standing in a strange place, thank the One who knows what a road takes out of a person.",
+            "bn": "এবার নিজের পরের সফরটার কথা ভাবুন: স্টেশন, বিমানবন্দর, গাড়িতে লম্বা পথ। একটা ভুল হলো দিন এলোমেলো বলে নামাজটাই ছেড়ে দেওয়া। আয়াত নামাজ হালকা করেছে, ছাড়ার কথা কোথাও বলেনি। আরেকটা ভুল হলো আল্লাহ নিজে যে সহজ করে দিয়েছেন, তা নিয়ে অপরাধবোধে ভোগা। বেরোনোর আগে যোগ্য কারও কাছ থেকে দরকারি নিয়মগুলো জেনে নিন, সফরসঙ্গীদেরও নামাজের সুযোগ করে দিন। তারপর অচেনা জায়গায় দাঁড়িয়ে তাঁর শোকর করুন, যিনি জানেন পথ মানুষের কতখানি শক্তি নিংড়ে নেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "4:102-103": {
     "sections": [
       {

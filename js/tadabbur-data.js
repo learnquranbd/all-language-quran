@@ -72023,6 +72023,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask first whether an act is within what Allah permits, and do not count it a sin when a sincere believer, within that same permission, chooses differently from you.",
     "lessonBn": "কাজটা আল্লাহর অনুমতির ভেতরে কি না, আগে সেটা দেখুন। আর সেই অনুমতির ভেতরে থেকে কোনো আন্তরিক মুমিন আপনার চেয়ে ভিন্ন পথ নিলে তাকে গুনাহগার ভাববেন না।"
+  },
+  "4:101": {
+    "reflectionEn": "A road changes everything about my day: where I sleep, what I eat, when I sit down. This verse walks beside the traveller and speaks about one thing that comes along on every journey, the prayer. It does not say leave it until you are home. It says there is no blame in making it shorter. He who asks for my prayer also knows what a road takes out of me, and what fear does to a heart. So the lighter prayer is not a smaller love. It is a gift, and a gift is meant to be taken. When I am next far from home, will I let the prayer slip away with my routine, or stand for it gladly in the measure I was shown?",
+    "reflectionBn": "পথে নামলে দিনের সবকিছু বদলে যায়: কোথায় ঘুমাব, কী খাব, কখন একটু বসব। এ আয়াত মুসাফিরের পাশে পাশে হাঁটে, আর কথা বলে এমন এক জিনিস নিয়ে যা প্রতিটি সফরেই সঙ্গে থাকে: নামাজ। আয়াত বলে না, বাড়ি ফেরা পর্যন্ত রেখে দাও। বলে, নামাজ ছোট করে নিলে কোনো দোষ নেই। যিনি আমার নামাজ চান, তিনি এ-ও জানেন পথ মানুষকে কতটা ক্লান্ত করে, ভয় মনের কী অবস্থা করে। তাই হালকা নামাজ মানে কম ভালোবাসা নয়। এ এক উপহার, আর উপহার তো নেওয়ার জন্যই। এরপর যখন বাড়ি থেকে দূরে থাকব, রুটিনের সঙ্গে নামাজটাও কি হাত ফসকে যাবে? নাকি যে মাপে শেখানো হয়েছে, সেই মাপে খুশি মনে দাঁড়াব?",
+    "pointsEn": [
+      "On my last journey, what happened to my prayers, and what would I do differently on the next one?",
+      "Do I ever feel guilty for taking an ease that Allah Himself has given?",
+      "Before I travel I check tickets, bags and weather. Have I ever checked what I need to know about praying on the road?",
+      "When fear or upset fills my day, is prayer the first thing I drop or the first thing I reach for?",
+      "Who travels with me, and how could I make it easier for them to pray?"
+    ],
+    "pointsBn": [
+      "শেষ সফরে আমার নামাজগুলোর কী হয়েছিল? পরের সফরে কোন কাজটা অন্যভাবে করব?",
+      "আল্লাহ নিজে যে সহজ করে দিয়েছেন, তা নিতে গিয়ে কি কখনো মনে অপরাধবোধ জাগে?",
+      "বেরোনোর আগে টিকিট, ব্যাগ, আবহাওয়া সব দেখে নিই। পথে নামাজ পড়ার নিয়মগুলো কি কখনো জেনে নিয়েছি?",
+      "ভয় বা অস্থিরতায় দিন ভরে গেলে আমি কি সবার আগে নামাজটাই ছাড়ি, নাকি সবার আগে নামাজের কাছেই যাই?",
+      "আমার সফরসঙ্গী কারা? তাদের নামাজ পড়াটা আমি কীভাবে সহজ করে দিতে পারি?"
+    ],
+    "lessonEn": "Take the prayer with you on every journey, and accept the ease Allah gives in it as a gift, without guilt and without letting the prayer go.",
+    "lessonBn": "প্রতিটি সফরে নামাজকে সঙ্গে রাখুন। আল্লাহ তাতে যে সহজ করে দিয়েছেন, তা উপহার হিসেবে নিন: মনে অপরাধবোধ না রেখে, আবার নামাজ ছেড়ে না দিয়ে।"
   }
 };
 
