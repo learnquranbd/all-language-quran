@@ -72783,6 +72783,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When your words have pushed someone away, put the wrong right before you ask for closeness again, and carry the cost yourself instead of leaving it to the one you hurt.",
     "lessonBn": "আপনার কথায় কেউ দূরে সরে গেলে আবার কাছে আসার আগে ভুলটা শুধরে নিন। আর তার দাম নিজেই দিন, যাকে কষ্ট দিয়েছেন তার উপর চাপাবেন না।"
+  },
+  "85:3": {
+    "reflectionEn": "Two words in Arabic, and neither is explained. Allah swears by a witness and by what is witnessed, and He does not say who or what they are. Readers have thought of Friday and the day of 'Arafah, of the Prophet ﷺ, of the angels, of our own hands and feet. I notice that I am in both words. I see what is done around me, and I am seen in what I do. This day is watching too, and when it goes, it goes with my deeds in it. So I need not settle every question the oath leaves open. I can ask something nearer: if today were called to speak about me, what would it have to say?",
+    "reflectionBn": "আরবিতে মাত্র দুটি শব্দ, আর কোনোটিরই ব্যাখ্যা দেওয়া নেই। আল্লাহ শপথ করছেন সাক্ষীর, আর যার সাক্ষ্য দেওয়া হয় তার। কে সেই সাক্ষী, কী সেই জিনিস, তা তিনি বলেননি। কেউ ভেবেছেন জুমা আর আরাফার দিনের কথা, কেউ নবী ﷺ-এর কথা, কেউ ফেরেশতাদের, কেউ আমাদের নিজেদের হাত-পায়ের। আমি দেখি, দুটি শব্দেই আমি আছি। চারপাশে যা ঘটে আমি তা দেখি, আবার আমি যা করি তাও দেখা হয়। আজকের দিনটাও দেখছে। চলে যাওয়ার সময় সে আমার আমল সঙ্গে নিয়েই যাবে। শপথ যে প্রশ্ন খোলা রেখেছে, তার সবটা আমাকে মেটাতে হবে না। আমি কাছের একটা প্রশ্ন করতে পারি: আজকের দিনকে যদি আমার ব্যাপারে কথা বলতে ডাকা হয়, সে কী বলবে?",
+    "pointsEn": [
+      "If this one day were asked about me tonight, which hour would I be glad for it to describe, and which would I want it to skip?",
+      "What have I seen with my own eyes that someone needs me to speak about truthfully?",
+      "Do I treat Friday as a day that is attended, or as one more day to get through?",
+      "What would my hands say about this week if they were asked before my tongue was?",
+      "When the Qur'an leaves something unnamed, can I be content with what it did say?"
+    ],
+    "pointsBn": [
+      "আজ রাতে যদি এই একটি দিনকে আমার কথা জিজ্ঞেস করা হয়, কোন সময়টার বর্ণনা শুনে আমি খুশি হব? কোনটা চাইব সে বাদ দিয়ে যাক?",
+      "নিজের চোখে আমি এমন কী দেখেছি, যা নিয়ে আমার সত্য কথাটুকু কারও দরকার?",
+      "জুমার দিনকে কি আমি ফেরেশতাদের হাজির হওয়ার দিন বলে মানি, নাকি আর দশটা দিনের মতোই পার করে দিই?",
+      "জিহ্বার আগে যদি আমার হাত দুটিকে জিজ্ঞেস করা হতো, এ সপ্তাহের কথা তারা কী বলত?",
+      "কুরআন যখন কোনো কিছুর নাম বলে না, তখন যতটুকু বলেছে ততটুকুতে কি আমার মন ভরে?"
+    ],
+    "lessonEn": "Allah swore by the witness and the witnessed and left both unnamed. Spend today as someone who is seen, and when you are the one who saw, tell the truth.",
+    "lessonBn": "আল্লাহ সাক্ষীর আর যার সাক্ষ্য দেওয়া হয় তার শপথ করেছেন, কিন্তু কারও নাম বলেননি। আজকের দিনটা কাটান এ কথা মনে রেখে যে আপনাকে দেখা হচ্ছে। আর যখন আপনি নিজে দেখেছেন, তখন সত্যটাই বলুন।"
   }
 };
 

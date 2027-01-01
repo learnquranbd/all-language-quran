@@ -159,6 +159,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "85:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words, Both Unnamed",
+          "bn": "দুটি শব্দ, কারও নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Wa shahidin wa mashhud: and by a witness, and by what is witnessed. The verse is two Arabic words, and it closes the run of oaths that began with the sky in 85:1 and the promised day in 85:2. Those two arrive with the definite article: the sky, the Day. These two arrive without it, a witness and a witnessed, and nothing in the verse says who or what is meant. What the oaths are sworn upon is discussed in the reflection on 85:1.",
+            "bn": "ওয়া শাহিদিন ওয়া মাশহূদ: শপথ এক সাক্ষীর, আর যার সাক্ষ্য দেওয়া হয় তার। আয়াতটি আরবিতে দুই শব্দের। ৮৫:১ আয়াতে আকাশ আর ৮৫:২ আয়াতে প্রতিশ্রুত দিন দিয়ে যে শপথের ধারা শুরু, এখানে এসে তা শেষ হয়। আগের দুটি শব্দের গায়ে আরবির নির্দিষ্টতার চিহ্ন 'আল' আছে। এ দুটি শব্দে সেই চিহ্ন নেই। কে সাক্ষী, কার বা কীসের সাক্ষ্য, আয়াত তা বলে না। শপথগুলো কোন কথার উপর, সে আলোচনা আছে ৮৫:১-এর লেখায়।"
+          },
+          {
+            "en": "The two words share one root, and the commentaries hear two ideas in it. One is giving testimony: al-Muyassar explains a witness who testifies, and one about whom testimony is given. The other is being present: the English Ma'arif al-Qur'an translates the pair as that which attends and that which is attended. Both ideas matter for what follows. A day can hardly speak in a court as people do, yet it can be present at a deed, and crowds and angels can be present at it.",
+            "bn": "দুটি শব্দের মূল একই, আর তাফসীরগুলো তাতে দুটি ভাব খুঁজে পায়। একটি সাক্ষ্য দেওয়া। মুয়াসসার বলে, এমন সাক্ষী যে সাক্ষ্য দেয়, আর এমন কেউ যার ব্যাপারে সাক্ষ্য দেওয়া হয়। অন্যটি হাজির থাকা। মাআরিফুল কুরআনের ইংরেজি সংস্করণ জোড়াটির অনুবাদ করে এভাবে: যে হাজির হয়, আর যার কাছে হাজির হওয়া হয়। সামনের আলোচনায় দুটি ভাবই লাগবে। মানুষ আদালতে যেভাবে কথা বলে, দিন সেভাবে বলে না। কিন্তু কাজের সময় দিনটি হাজির থাকে, আবার সেই দিনে হাজির হয় মানুষের ভিড় আর ফেরেশতারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Friday and the Day of 'Arafah",
+          "bn": "জুমা আর আরাফার দিন"
+        },
+        "p": [
+          {
+            "en": "The answer at-Tabari lists first is that the witness is Friday and the witnessed is the day of 'Arafah. He carries it as Abu Hurayrah's own statement, and from 'Ali, Ibn 'Abbas, Qatadah and Ibn Zayd, with a note that al-Hasan said the same. Qatadah calls them two great days among the days of this world. The Ma'arif follows this answer and gives a reason for naming them: both are blessed days on which believers lay up treasure for the Hereafter.",
+            "bn": "তাবারী যে উত্তরটি সবার আগে রাখেন তাতে সাক্ষী হলো জুমার দিন, আর যার সাক্ষ্য দেওয়া হয় তা আরাফার দিন। আবু হুরায়রা (রাঃ)-এর নিজের কথা হিসেবে তিনি এটি আনেন। আরও আনেন আলী (রাঃ), ইবন আব্বাস (রাঃ), কাতাদা ও ইবন যায়দ থেকে, আর জানান যে হাসানও তা-ই বলেছেন। কাতাদার ভাষায়, এ দুটি দুনিয়ার দিনগুলোর মধ্যে দুই মহান দিন। মাআরিফ এই উত্তরই নেয়, আর দিন দুটির নাম আসার কারণও বলে: দুটিই বরকতময় দিন, মু'মিনরা তখন আখিরাতের পুঁজি জমায়।"
+          },
+          {
+            "en": "Why would a Friday be called a witness? Al-Qurtubi passes on al-Qushayri's explanation: it testifies about every doer, as to what he did in it. 'Arafah is the other half, the day that is attended, and al-Qurtubi explains that too: angels are present at it and come down in it with mercy. He hopes the same may hold for the Day of Sacrifice, adding 'if Allah wills'. So one day gives evidence, and the other is a day at which others are present.",
+            "bn": "জুমার দিনকে সাক্ষী বলা হবে কেন? কুরতুবী কুশাইরীর ব্যাখ্যা তুলে দেন: সেদিন যে যা করেছে, দিনটি তার ব্যাপারে সেই সাক্ষ্য দেয়। জোড়ার অন্য অংশ আরাফা, যে দিনে হাজির হওয়া হয়। কুরতুবী তারও কারণ বলেন: ফেরেশতারা সেদিন উপস্থিত থাকেন, রহমত নিয়ে নেমে আসেন। কোরবানির দিনের বেলাতেও তিনি একই আশা রাখেন, সঙ্গে বলেন, ইনশাআল্লাহ। তাহলে একটি দিন সাক্ষ্য দেয়, আর অন্যটি এমন দিন যেখানে অন্যেরা এসে হাজির হয়।"
+          },
+          {
+            "en": "Other days of the year are named as well. Al-Qurtubi reports from al-Qushayri that Ibn 'Umar and Ibn az-Zubayr took the witness to be the Day of Sacrifice. Sa'id ibn al-Musayyib, in al-Baghawi and al-Qurtubi, has the day of Tarwiyah, one of the days of Hajj, as the witness, and 'Arafah as the witnessed. Even the majority is reported in two ways. The text of al-Baghawi read here gives most scholars Friday and the Day of Sacrifice; Ibn Kathir closes his comment by giving most of them Friday and 'Arafah.",
+            "bn": "বছরের অন্য দিনের নামও এসেছে। কুরতুবী কুশাইরীর সূত্রে জানান, ইবন উমর (রাঃ) ও ইবনুয যুবাইর (রাঃ)-এর মতে সাক্ষী হলো কোরবানির দিন। বাগাভী ও কুরতুবীর বর্ণনায় সাঈদ ইবনুল মুসাইয়িব সাক্ষী বলেন হজের দিনগুলোর একটিকে, তারবিয়ার দিনকে, আর যার সাক্ষ্য দেওয়া হয় তা আরাফা। অধিকাংশের মত কোনটি, তাও দুই ভাবে এসেছে। বাগাভীর যে পাঠ এখানে দেখা হয়েছে, তাতে অধিকাংশের মত জুমা আর কোরবানির দিন। ইবন কাসীর তাঁর আলোচনা শেষ করেন এই বলে যে অধিকাংশের মত জুমা আর আরাফা।"
+          },
+          {
+            "en": "A report raised to the Prophet ﷺ on the meaning of these oaths is in at-Tirmidhi (3339). He grades it hasan gharib, says he knows it only through one narrator, Musa ibn 'Ubaydah, and adds that this man is held to be weak in hadith. For that reason its wording is not given here and nothing is rested on it. The names above stand on what Companions and those after them are reported to have said, and they are weighed as such.",
+            "bn": "এই শপথগুলোর অর্থ নিয়ে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা আছে তিরমিযীতে (৩৩৩৯)। তিনি একে হাসান গরীব বলেন। জানান যে কেবল একজন বর্ণনাকারী, মূসা ইবন উবাইদার সূত্রেই তিনি এটি চেনেন, আর হাদীসে এই বর্ণনাকারীকে দুর্বল ধরা হয়। তাই বর্ণনাটির কথা এখানে তুলে দেওয়া হলো না, তার উপর কোনো সিদ্ধান্তও দাঁড় করানো হলো না। উপরের মতগুলো দাঁড়িয়ে আছে সাহাবী ও তাঁদের পরের মানুষদের নামে আসা কথার উপর, সেগুলোকে সেভাবেই নিতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man Who Asked Al-Hasan",
+          "bn": "হাসান (রাঃ)-কে এক ব্যক্তির প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari preserves a short scene. A man asked al-Hasan ibn 'Ali (RA) about a witness and a witnessed. Have you asked anyone before me? he said. Yes, the man answered, Ibn 'Umar and Ibn az-Zubayr, and they said the day of slaughter and Friday. No, said al-Hasan, the witness is Muhammad ﷺ. He then recited 4:41, where a witness is brought from every nation and the Prophet ﷺ is brought as a witness over these. The witnessed, he said, is the Day of Resurrection, and he recited 11:103, a Day for which people are gathered, a Day that is witnessed.",
+            "bn": "তাবারী ছোট একটি দৃশ্য ধরে রেখেছেন। এক ব্যক্তি হাসান ইবন আলী (রাঃ)-কে সাক্ষী আর যার সাক্ষ্য দেওয়া হয় তার কথা জিজ্ঞেস করল। তিনি জানতে চাইলেন, আমার আগে কাউকে জিজ্ঞেস করেছ? লোকটি বলল, হ্যাঁ, ইবন উমর আর ইবনুয যুবাইরকে। তাঁরা বলেছেন জবাইয়ের দিন আর জুমার দিন। হাসান বললেন, না, সাক্ষী হলেন মুহাম্মাদ ﷺ। তারপর পড়লেন ৪:৪১, যেখানে প্রত্যেক উম্মত থেকে একজন সাক্ষী আনা হবে আর নবী ﷺ-কে আনা হবে এদের উপর সাক্ষী করে। বললেন, যার সাক্ষ্য দেওয়া হয় তা কিয়ামতের দিন। পড়লেন ১১:১০৩: সেদিনের জন্য মানুষকে জড়ো করা হবে, আর সেদিন সবার হাজির হওয়ার দিন।"
+          },
+          {
+            "en": "What stands out is the method. He answers a question about one verse with two others, and lets the Qur'an's own use of each word decide. At-Tabari carries the same pair from Ibn 'Abbas, with 11:103. Al-Qurtubi's text names his brother al-Husayn instead, and has him recite 33:45, We have sent you as a witness; he then adds a verse of his own choosing, 2:143, where the Messenger is a witness over the believers. The reflections on 4:41, 11:103 and 33:45 take up those verses in full.",
+            "bn": "এখানে চোখে পড়ে উত্তর দেওয়ার ধরনটা। এক আয়াতের প্রশ্নের জবাব তিনি দিলেন আরও দুটি আয়াত দিয়ে। কুরআন নিজে শব্দ দুটিকে কোথায় কীভাবে এনেছে, ফয়সালা করল সেটাই। তাবারী একই জোড়া ইবন আব্বাস (রাঃ) থেকেও আনেন, সঙ্গে ১১:১০৩। কুরতুবীর কিতাবে নামটি তাঁর নয়, তাঁর ভাই হুসাইন (রাঃ)-এর, আর তিনি পড়েন ৩৩:৪৫: আমি আপনাকে সাক্ষী করে পাঠিয়েছি। কুরতুবী নিজে থেকে যোগ করেন ২:১৪৩, যেখানে রাসূল মু'মিনদের উপর সাক্ষী। ৪:৪১, ১১:১০৩ আর ৩৩:৪৫ আয়াতের পুরো আলোচনা আছে সেগুলোর নিজ নিজ লেখায়।"
+          },
+          {
+            "en": "'Ikrimah, in at-Tabari, keeps the Prophet ﷺ as the witness but makes the witnessed Friday. Al-Baghawi has another pairing from 'Abd al-'Aziz ibn Yahya: the witness is Muhammad ﷺ and the witnessed is Allah. Al-Qurtubi also records a view that turns things round, in which the prophets are the witnesses and Muhammad ﷺ is the one witnessed to, from the covenant of 3:81. The same honoured person can thus stand in either word, and each speaker has a verse in hand.",
+            "bn": "তাবারীর বর্ণনায় ইকরিমাও সাক্ষী বলেন নবী ﷺ-কে, তবে তাঁর মতে যার সাক্ষ্য দেওয়া হয় তা জুমার দিন। বাগাভী আবদুল আযীয ইবন ইয়াহইয়ার আরেকটি জোড়া আনেন: সাক্ষী মুহাম্মাদ ﷺ, আর যাঁর সাক্ষ্য দেওয়া হয় তিনি আল্লাহ। কুরতুবী এমন মতও আনেন যা উল্টো দিক থেকে দেখে। তাতে সাক্ষী হলেন নবীরা, আর যাঁর পক্ষে সাক্ষ্য তিনি মুহাম্মাদ ﷺ। এর ভিত্তি ৩:৮১ আয়াতের অঙ্গীকার। একই সম্মানিত মানুষ তাই দুই শব্দের যেকোনোটিতে বসতে পারেন, আর প্রত্যেক বক্তার হাতে একটি আয়াত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah, a Human, an Angel",
+          "bn": "আল্লাহ, মানুষ, নাকি ফেরেশতা"
+        },
+        "p": [
+          {
+            "en": "A third family of answers keeps the witnessed as the Day of Resurrection and looks again at the witness. In a report from Ibn 'Abbas the witness is Allah. Sa'id ibn Jubayr, asked by Salim ibn 'Abdullah, said the same in al-Baghawi, but made the witnessed us, ourselves. His verse was 4:79, Allah is enough as a witness. The reflection on 85:9, where the surah itself calls Allah Witness over everything, gathers who reports this view.",
+            "bn": "আরেক দল উত্তরে যার সাক্ষ্য দেওয়া হয় তা কিয়ামতের দিনই থাকে, বদলায় শুধু সাক্ষী। ইবন আব্বাস (রাঃ) থেকে আসা এক বর্ণনায় সাক্ষী আল্লাহ নিজেই। বাগাভীর কিতাবে সালিম ইবন আবদুল্লাহ প্রশ্নটি করেন সাঈদ ইবন জুবাইরকে। তিনিও সাক্ষী বলেন আল্লাহকে, তবে তাঁর মতে যাদের সাক্ষ্য দেওয়া হয় তারা আমরা নিজেরাই। তাঁর দলিল ৪:৭৯: সাক্ষী হিসেবে আল্লাহই যথেষ্ট। ৮৫:৯ আয়াতে এই সূরা নিজেই আল্লাহকে সব কিছুর সাক্ষী বলে। কে কে এই মত এনেছেন, সে আয়াতের লেখায় তা একসঙ্গে আছে।"
+          },
+          {
+            "en": "Mujahid, 'Ikrimah and ad-Dahhak, in at-Tabari, say the witness is the human being, the child of Adam, and the witnessed is the Day of Resurrection. Ad-Dahhak points to the words of 11:103 for that second half, a Day that is witnessed. Al-Qurtubi supports the human witness from another side, with 17:14, where each soul is enough to take its own account. 'Ikrimah is also reported, in al-Baghawi, as naming the angel who testifies about a person, with 50:21, where every soul comes with a driver and a witness.",
+            "bn": "তাবারীর বর্ণনায় মুজাহিদ, ইকরিমা ও দাহহাক বলেন, সাক্ষী হলো মানুষ, আদমসন্তান, আর যার সাক্ষ্য দেওয়া হয় তা কিয়ামতের দিন। দ্বিতীয় অংশের জন্য দাহহাক ১১:১০৩ আয়াতের কথাটি আনেন, যেখানে ওই দিনকেই মাশহূদ বলা হয়েছে। মানুষ যে সাক্ষী, কুরতুবী তার দলিল আনেন অন্য দিক থেকে, ১৭:১৪ আয়াত দিয়ে, যেখানে নিজের হিসাব নিতে প্রত্যেকে নিজেই যথেষ্ট। বাগাভীর কিতাবে ইকরিমার আরেকটি কথাও আছে: সাক্ষী হলো সেই ফেরেশতা যে মানুষের ব্যাপারে সাক্ষ্য দেয়। দলিল ৫০:২১, যেখানে প্রত্যেকে আসবে একজন চালক আর একজন সাক্ষী সঙ্গে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hands, Wealth and the Ground",
+          "bn": "হাত-পা, সম্পদ আর মাটি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's list runs longest. Muqatil says the witness is a person's own limbs, from 24:24, the day tongues, hands and feet testify. Al-Husayn ibn al-Fadl, whose name al-Baghawi gives in that form, says it is this community, testifying about the others, from 2:143. Some say the recording angels, with the children of Adam as the witnessed. Some say all creatures, who testify to the oneness of Allah, so that He is the witnessed. Abu Bakr al-'Attar says the Black Stone, with the pilgrims as the witnessed.",
+            "bn": "কুরতুবীর তালিকাই সবচেয়ে লম্বা। মুকাতিলের মতে সাক্ষী মানুষের নিজের অঙ্গপ্রত্যঙ্গ। দলিল ২৪:২৪, যেদিন জিহ্বা, হাত ও পা সাক্ষ্য দেবে। হুসাইন ইবনুল ফাদল, বাগাভী নামটি এভাবেই লেখেন, বলেন সাক্ষী এই উম্মত, আর সাক্ষ্য অন্য উম্মতদের ব্যাপারে। দলিল ২:১৪৩। কারও মতে সাক্ষী আমল লেখা ফেরেশতারা, আর যাদের সাক্ষ্য তারা আদমসন্তান। কারও মতে সাক্ষী গোটা সৃষ্টি, তারা সাক্ষ্য দেয় যে আল্লাহ এক। আবু বকর আত্তার বলেন, সাক্ষী হাজরে আসওয়াদ, আর যাদের সাক্ষ্য তারা হাজীরা।"
+          },
+          {
+            "en": "He then adds to the list himself. Every day is a witness, he says, and so is every night; wealth may testify about its owner, and the earth about what was done on it. For wealth he cites Sahih Muslim. The narration is there (1052), from Abu Sa'id al-Khudri (RA), and its closing point is that wealth taken without right will be a witness against whoever took it. The reflection on 72:17 tells more of that report, and 99:4 has its own, which listens to the earth giving its news.",
+            "bn": "তারপর তিনি নিজেও তালিকায় যোগ করেন। প্রতিটি দিন সাক্ষী, প্রতিটি রাতও। সম্পদ তার মালিকের ব্যাপারে সাক্ষ্য দিতে পারে, মাটি দিতে পারে তার উপর করা কাজের ব্যাপারে। সম্পদের কথায় তিনি সহীহ মুসলিমের বরাত দেন। আবু সাঈদ খুদরী (রাঃ)-এর বর্ণনাটি সেখানে আছে (১০৫২)। তার শেষ কথা হলো, যে অন্যায়ভাবে সম্পদ নেয়, সেই সম্পদ তার বিপক্ষে সাক্ষী হবে। বর্ণনাটির আরও কথা আছে ৭২:১৭-এর লেখায়। আর মাটি কীভাবে তার খবর বলবে, সে কথা ৯৯:৪-এর লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn 'Abbas, Answering Four Ways",
+          "bn": "ইবন আব্বাসের চার রকম উত্তর"
+        },
+        "p": [
+          {
+            "en": "It would be easy to picture rival camps, each with its own man. The reports do not look like that. At-Tabari alone carries at least four pairs under the name of Ibn 'Abbas: Friday and 'Arafah, Muhammad ﷺ and the Day of Resurrection, Allah and the Day of Resurrection, 'Arafah and the Day of Resurrection. Ibn Kathir brings one more through Ibn Abi Hatim, the human being and Friday. None of these commentators says which was his last word. The reports may simply differ, or one man may have seen several things the words could hold; the texts do not tell us.",
+            "bn": "মনে হতে পারে এখানে কয়েকটি পক্ষ, প্রত্যেক পক্ষের আলাদা মানুষ। বর্ণনাগুলো কিন্তু তেমন নয়। এক তাবারীই ইবন আব্বাস (রাঃ)-এর নামে অন্তত চারটি জোড়া আনেন: জুমা ও আরাফা, মুহাম্মাদ ﷺ ও কিয়ামতের দিন, আল্লাহ ও কিয়ামতের দিন, আরাফা ও কিয়ামতের দিন। ইবন কাসীর ইবন আবী হাতিমের সূত্রে আরও একটি আনেন: মানুষ ও জুমার দিন। কোনটি তাঁর শেষ কথা, এই তাফসীরকারদের কেউ তা বলেন না। হতে পারে বর্ণনাই আলাদা আলাদা। হতে পারে একজন মানুষই দেখেছিলেন, শব্দ দুটিতে অনেক কিছু ধরে। কিতাবগুলো তা জানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath Without Its Names",
+          "bn": "যে শপথে নাম বলা নেই"
+        },
+        "p": [
+          {
+            "en": "Having set out all these chains, at-Tabari does not pick one of the answers and drop the rest. The right thing to say, he writes, is that Allah swore by a witness who witnessed and a witnessed that was witnessed, and did not tell us, along with His oath, which witness and which witnessed He meant. Everything the scholars named, he adds, is something that deserves to be called by these words. He rejects none of the answers, and he gives none of them the whole verse.",
+            "bn": "এত সনদ সাজানোর পরও তাবারী একটিকে রেখে বাকিগুলো বাদ দেন না। তিনি লেখেন, সঠিক কথা হলো, আল্লাহ শপথ করেছেন এমন এক সাক্ষীর যে সাক্ষ্য দিয়েছে, আর এমন কিছুর যার সাক্ষ্য দেওয়া হয়েছে। শপথের সঙ্গে তিনি আমাদের জানাননি কোন সাক্ষী আর কোন জিনিস তাঁর উদ্দেশ্য। আলেমরা যা যা বলেছেন, তার প্রতিটিই এই নামে ডাকার যোগ্য। কোনো উত্তর তিনি ফেলে দেন না, আবার কোনোটিকে গোটা আয়াতটা দিয়েও দেন না।"
+          },
+          {
+            "en": "As-Sa'di reaches a wide reading in a single line. The words include everyone who fits the description, he says, and he opens them in three pairs: the one who sees and what is seen, the one present and what is attended, the one who looks and what is looked at. He names no day and no person. Al-Muyassar is as brief and leaves the two just as open. Ibn Kathir, by contrast, lists the reports one after another and ends with what most people held.",
+            "bn": "সাদী এক লাইনেই একটা প্রশস্ত অর্থে পৌঁছে যান। তাঁর কথায়, যার মধ্যেই এই গুণ আছে, শব্দ দুটি তাকেই শামিল করে। তিনি তিনটি জোড়ায় তা খুলে দেন: যে দেখে আর যা দেখা যায়, যে হাজির আর যার কাছে হাজির হওয়া হয়, যে তাকায় আর যার দিকে তাকানো হয়। কোনো দিনের নাম নেই, কোনো মানুষেরও না। মুয়াসসারও তেমনি সংক্ষিপ্ত, শব্দ দুটিকে সেও খোলা রেখে দেয়। ইবন কাসীরের পথ আলাদা। তিনি একের পর এক বর্ণনা সাজান, আর শেষ করেন অধিকাংশের মত দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Root, Twice More",
+          "bn": "একই মূল, আরও দুবার"
+        },
+        "p": [
+          {
+            "en": "The root does not leave the surah here. In 85:7 the people of the trench are shuhud, witnesses, over what they were doing to the believers. In 85:9 Allah is shahid, Witness, over everything. None of the commentaries read here ties 85:3 to those two verses, so this is a reader's observation and no more. Still, the order is striking: first an oath by a witness left unnamed, then men who watch what they themselves are doing, then the One who sees both them and those they burned.",
+            "bn": "শব্দের এই মূলটি সূরায় এখানেই শেষ হয় না। ৮৫:৭ আয়াতে গর্তওয়ালারা শুহূদ, মু'মিনদের সঙ্গে তারা যা করছিল তার সাক্ষী। ৮৫:৯ আয়াতে আল্লাহ শাহীদ, সব কিছুর সাক্ষী। এখানে পড়া কোনো তাফসীর ৮৫:৩-কে ওই দুই আয়াতের সঙ্গে জোড়ে না। তাই এটি কেবল একজন পাঠকের চোখে পড়া কথা, তার বেশি নয়। তবু ক্রমটা নজর কাড়ে। প্রথমে নাম না বলা এক সাক্ষীর শপথ। তারপর একদল লোক, নিজেদের নিষ্ঠুরতা যারা বসে দেখে। তারপর আল্লাহ, যিনি তাদেরও দেখেন, যাদের তারা পুড়িয়েছে তাদেরও।"
+          },
+          {
+            "en": "One limit needs saying plainly. The story that follows speaks of wrongdoers in their own time, and the oath before it describes no present-day people. Neither licenses anything against any living person or community. The answer that this community will testify about other nations is no exception. It describes a testimony given before Allah, and it makes no reader a judge over neighbours. A witness, in any of these readings, reports what was there.",
+            "bn": "একটা সীমা সোজাসুজি বলে রাখা দরকার। এরপর যে কাহিনি আসে তা নিজের যুগের জালিমদের কথা বলে, আর তার আগের এই শপথ আজকের কোনো জনগোষ্ঠীর বর্ণনা দেয় না। কোনোটিই জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুর অনুমতি দেয় না। এই উম্মত অন্য উম্মতদের ব্যাপারে সাক্ষ্য দেবে, এই মতটিও তার বাইরে নয়। সে সাক্ষ্য দেওয়া হবে আল্লাহর সামনে। তা কোনো পাঠককে প্রতিবেশীর বিচারক বানায় না। যে অর্থই নেওয়া হোক, সাক্ষীর কাজ যা ঘটেছে তা জানানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving the Day Something to Say",
+          "bn": "দিনটার মুখে ভালো কথা তুলে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Two narrations help with the days named above. Ibn Majah (1637) records from Abu Darda', giving no grading, that the Prophet ﷺ asked for many blessings on him on Friday because angels attend it; at-Tabari and al-Qurtubi cite Abu Darda's report for the view that Friday is the witnessed. On 'Arafah, Sahih Muslim (1348) has a general narration that none of them attaches to the verse: \"There is no day when God sets free more servants from Hell than the Day of 'Arafa. He draws near, then praises them to the angels, saying: What do these want?\"",
+            "bn": "উপরে যে দিনগুলোর নাম এসেছে, দুটি হাদীস সেগুলো বুঝতে সাহায্য করে। ইবন মাজাহ (১৬৩৭) আবু দারদা (রাঃ) থেকে একটি বর্ণনা আনেন, মান সম্পর্কে কিছু বলেন না। তাতে নবী ﷺ জুমার দিনে তাঁর উপর বেশি দরুদ পড়তে বলেন, কারণ সেদিন ফেরেশতারা হাজির হন। যাঁদের মতে জুমার দিনেরই সাক্ষ্য দেওয়া হয়, তাঁদের পক্ষে তাবারী ও কুরতুবী আবু দারদার বর্ণনাটিই আনেন। আরাফা নিয়ে সহীহ মুসলিমে (১৩৪৮) একটি সাধারণ হাদীস আছে, এঁদের কেউ তা এই আয়াতের সঙ্গে জোড়েননি: \"আরাফার দিনের চেয়ে বেশি আর কোনো দিন আল্লাহ বান্দাদের জাহান্নাম থেকে মুক্তি দেন না। তিনি কাছে আসেন, তারপর তাদের নিয়ে ফেরেশতাদের কাছে গর্ব করে বলেন, এরা কী চায়?\""
+          },
+          {
+            "en": "What can a reader do with an oath whose objects are left open? Live as both words. As the one witnessed, give this day something good to report: a prayer on time, a debt paid, a harsh reply held back. As the witness, say what you saw when a person's right depends on it, and do not add to it. And when Friday comes round, remember how many of the early voices heard it in this verse, and send blessings on the Prophet ﷺ before the sun goes down.",
+            "bn": "যে শপথের জিনিস দুটি খোলা রাখা হয়েছে, তা নিয়ে পাঠক কী করবেন? দুটি শব্দই নিজের জীবনে আনুন। আপনার কাজের সাক্ষ্য দেওয়া হবে, তাই আজকের দিনটাকে বলার মতো ভালো কিছু দিন: সময়মতো এক ওয়াক্ত নামাজ, শোধ করা একটা ঋণ, মুখে এসেও আটকে রাখা একটা কড়া জবাব। আবার আপনি সাক্ষীও। কারও হক যখন আপনার কথার উপর নির্ভর করে, তখন যা দেখেছেন তা বলুন, বাড়িয়ে বলবেন না। আর জুমার দিন এলে মনে করুন, শুরুর যুগের কত মানুষ এই আয়াতে সেই দিনটির কথাই শুনেছেন। সূর্য ডোবার আগে নবী ﷺ-এর উপর দরুদ পড়ুন।"
+          }
+        ]
+      }
+    ]
+  },
   "85:4": {
     "sections": [
       {
