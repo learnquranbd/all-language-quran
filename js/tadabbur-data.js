@@ -72223,6 +72223,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your attention is a price you pay: do not spend it on talk that draws you, or those who listen to you, away from the path of Allah.",
     "lessonBn": "মনোযোগও একরকম দাম। যে কথা আপনাকে বা আপনার শ্রোতাদের আল্লাহর পথ থেকে সরিয়ে নেয়, তার পেছনে এ দাম খরচ করবেন না।"
+  },
+  "5:20": {
+    "reflectionEn": "A hard command is coming in the very next verse, and Musa (AS) does not begin with it. He begins with O my people, and then he counts. Allah placed prophets among you. He made you kings, you who had belonged to Pharaoh. He gave you what He gave no one else in your time. Only after that will he ask them to walk towards something they fear. I usually do it the other way round. I meet the duty first, feel its weight, and forget everything that was put in my hands before it arrived. This verse slows me down. Who taught me about my Lord? What is mine to decide today that once was not? If I had counted first, would the next step still look so impossible?",
+    "reflectionBn": "পরের আয়াতেই আসছে এক কঠিন হুকুম, অথচ মূসা (আঃ) সেটা দিয়ে কথা শুরু করেননি। শুরু করেছেন 'হে আমার কওম' বলে, তারপর একে একে গুনেছেন। আল্লাহ তোমাদের মধ্যে নবী দিয়েছেন। তোমাদের রাজা বানিয়েছেন, অথচ একদিন তোমরা ছিলে ফেরাউনের গোলাম। তোমাদের এমন কিছু দিয়েছেন, যা তোমাদের যুগে আর কাউকে দেননি। এত কিছু মনে করিয়ে দেওয়ার পরই তিনি তাদের বলবেন ভয়ের জিনিসটার দিকে এগোতে। আমি সাধারণত উল্টোটা করি। আগে দায়িত্বটা চোখে পড়ে, তার ভার টের পাই, আর ভুলে যাই এর আগে আমার হাতে কত কিছু তুলে দেওয়া হয়েছে। এ আয়াত আমাকে একটু থামায়। আমার রবকে আমি চিনলাম কাদের কাছ থেকে? আজ কোন সিদ্ধান্তটা আমার নিজের হাতে, যা একসময় ছিল না? আগে গুনে নিলে সামনের পদক্ষেপটা কি এত অসম্ভব মনে হতো?",
+    "pointsEn": [
+      "Which hard thing am I facing now, and what did Allah give me beforehand that could help me carry it?",
+      "Who brought the words of Allah to me, and when did I last thank Him for those people?",
+      "What is in my own hands today, my time, my home, my worship, that many people are not free to decide?",
+      "When I ask something difficult of my family, do I start with the demand or with kindness and a shared memory?",
+      "Do I count my blessings so that I can do more for Allah, or only so that I can feel better?"
+    ],
+    "pointsBn": [
+      "এখন আমার সামনে কোন কঠিন কাজটা? তা বইতে সাহায্য করবে, এমন কী কী আল্লাহ আমাকে আগেই দিয়ে রেখেছেন?",
+      "আল্লাহর কথা আমার কাছে কারা পৌঁছে দিয়েছেন? তাঁদের জন্য শেষ কবে আল্লাহর শুকরিয়া আদায় করেছি?",
+      "আমার সময়, ঘর, ইবাদত, এসবের কোনটা আজ আমার নিজের হাতে, যা ঠিক করার স্বাধীনতা বহু মানুষের নেই?",
+      "পরিবারের কাছে কঠিন কিছু চাইলে আমি কি দাবি দিয়ে শুরু করি, নাকি মমতা আর একসঙ্গে কাটানো দিনের স্মৃতি দিয়ে?",
+      "আমি নিয়ামত গুনি কি আল্লাহর জন্য আরও কিছু করতে, নাকি শুধু নিজের মন ভালো করতে?"
+    ],
+    "lessonEn": "Before a hard duty, count what Allah has already given you, with your heart and your tongue; a remembered favour gives strength for the next step.",
+    "lessonBn": "কঠিন দায়িত্বের আগে আল্লাহ যা দিয়ে রেখেছেন তা মনে মনে গুনুন, মুখেও বলুন। নিয়ামতের কথা মনে থাকলে পরের পদক্ষেপের শক্তি মেলে।"
   }
 };
 

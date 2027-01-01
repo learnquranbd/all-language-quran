@@ -2299,6 +2299,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Gifts Named Before the Command",
+          "bn": "হুকুমের আগে নিয়ামতের হিসাব"
+        },
+        "p": [
+          {
+            "en": "Wa-idh qala Musa li-qawmihi ya qawmi udhkuru ni'mata Allahi 'alaykum: and when Musa said to his people, O my people, remember the favour of Allah upon you. Three gifts follow. He placed prophets among you, He made you kings, and He gave you what He had given no one in the worlds. There the verse ends, with nothing yet asked of anyone. The request comes in 5:21, enter the holy land, and the reflection on that verse takes it up. Here we stay with what was said first.",
+            "bn": "ওয়া ইয কালা মূসা লিকাওমিহী ইয়া কাওমিযকুরূ নি'মাতাল্লাহি আলাইকুম: আর যখন মূসা তাঁর কওমকে বললেন, হে আমার কওম, তোমাদের উপর আল্লাহর নিয়ামত মনে করো। এরপর আসে তিনটি দানের কথা। তিনি তোমাদের মধ্যে নবী দিয়েছেন, তোমাদের রাজা বানিয়েছেন, আর তোমাদের এমন কিছু দিয়েছেন যা বিশ্বজগতে আর কাউকে দেননি। আয়াত এখানেই শেষ, কারও কাছে তখনো কিছু চাওয়া হয়নি। চাওয়াটা আসে ৫:২১ আয়াতে: পবিত্র ভূমিতে ঢোকো। সে কথা ওই আয়াতের আলোচনায় আছে। আমরা এখানে থাকি আগে বলা কথাগুলোর সঙ্গে।"
+          },
+          {
+            "en": "The commentators hear a purpose in that order. At-Tabari says Musa (AS) reminded his people of Allah's gifts to urge them on to follow Allah's command about the overpowering people ahead. As-Sa'di says he reminded them so that they would go forward. Al-Qurtubi calls the speech tawti'a li-nufusihim, a preparing of their souls, so that they would take up the command with strength, like people whom Allah has honoured and raised. Ma'arif al-Qur'an sees a prophet's wisdom here: before announcing the command, he recalled the blessings they had received up to that time.",
+            "bn": "আগে-পরের এই সাজানোতে তাফসীরকারেরা একটা উদ্দেশ্য দেখতে পান। তাবারী বলেন, মূসা (আঃ) আল্লাহর দানের কথা মনে করিয়ে দিয়েছেন তাদের উৎসাহ দিতে, যেন সামনের প্রবল জাতিটির ব্যাপারে আল্লাহর হুকুম তারা মেনে চলে। সা'দী বলেন, মনে করিয়ে দিয়েছেন যেন তারা এগিয়ে যায়। কুরতুবী এ কথাকে বলেন তাওতিআ লিনুফূসিহিম, অর্থাৎ তাদের মনকে তৈরি করা। আল্লাহ যাদের সম্মান দিয়েছেন, উঁচু করেছেন, তাদের মতোই যেন তারা শক্ত হাতে হুকুমটা ধরে। মাআরিফুল কুরআন এতে দেখে নবীর প্রজ্ঞা: হুকুম শোনানোর আগে তিনি মনে করিয়ে দিলেন সেদিন পর্যন্ত পাওয়া সব নিয়ামতের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Musa's Words as Consolation",
+          "bn": "মূসার কাহিনিতে নবীর সান্ত্বনা"
+        },
+        "p": [
+          {
+            "en": "The verse opens with and when, and the Muyassar supplies the word that leads into it: remember, O Messenger, when Musa said this. Why should he remember it? At-Tabari answers that Allah was consoling His Prophet Muhammad ﷺ over what he met from those of his own day who opposed him: take comfort in what your brother Musa met. Al-Qurtubi also calls it a consolation. He hears the believers addressed as well: remember Allah's favour upon you, and remember the story of Musa.",
+            "bn": "আয়াতের শুরু 'আর যখন' দিয়ে। তার আগে যে শব্দটা ধরে নিতে হয়, মুয়াসসার তা বসিয়ে দেয়: হে রাসূল, মনে করুন, যখন মূসা এ কথা বলেছিলেন। কেন মনে করবেন? তাবারীর জবাব, নিজের যুগের বিরোধীদের কাছ থেকে নবী মুহাম্মদ ﷺ যা পাচ্ছিলেন, তাতে আল্লাহ তাঁকে সান্ত্বনা দিচ্ছেন: আপনার ভাই মূসা যা সয়েছেন, তা থেকে মনে জোর নিন। কুরতুবীও একে সান্ত্বনাই বলেন। তিনি এতে মুমিনদের প্রতি ডাকও শোনেন: তোমাদের উপর আল্লাহর নিয়ামত মনে করো, আর মূসার কাহিনিও মনে করো।"
+          },
+          {
+            "en": "What troubled Musa (AS) comes later, in 5:22 and 5:24, and is told there. In this verse no one has refused anything. A prophet calls people his own, ya qawmi, and lists what Allah has done for them. So this is a verse of honour for the Children of Israel in its own setting: a community that had prophets, had been set free, and had been singled out among the people of its time. That is our own way of putting it, but each part of it is in Musa's words or in the commentators' explanations below.",
+            "bn": "মূসা (আঃ)-কে যা কষ্ট দিয়েছিল, তা আসে পরে, ৫:২২ ও ৫:২৪ আয়াতে, আর সে কথা সেখানেই বলা আছে। এ আয়াতে কেউ এখনো কিছু অস্বীকার করেনি। একজন নবী মানুষগুলোকে আপন বলে ডাকছেন, ইয়া কাওমি, আর আল্লাহ তাদের জন্য কী কী করেছেন তা গুনে শোনাচ্ছেন। নিজের প্রেক্ষাপটে আয়াতটি তাই বনি ইসরাইলের সম্মানের কথা বলে: এমন এক জাতি, যাদের মধ্যে নবী এসেছেন, যারা মুক্তি পেয়েছে, নিজেদের যুগের মানুষের মধ্যে যাদের আলাদা করে দান করা হয়েছে। কথাটা এভাবে সাজিয়ে বলা আমাদের নিজেদের, তবে এর প্রতিটি অংশ আছে মূসার কথায় অথবা নিচে আনা তাফসীরকারদের ব্যাখ্যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Every Kind of Good",
+          "bn": "এক শব্দে সব কল্যাণ"
+        },
+        "p": [
+          {
+            "en": "Ni'mata Allah, the favour of Allah: which favour? At-Tabari relays two early answers. Ibn 'Uyayna said it means Allah's gifts among you and His days. Ibn 'Abbas said it means the well-being, 'afiya, that Allah gives. At-Tabari himself keeps the word as wide as it stands. Allah did not single out one favour here, he argues, but spoke of favour in general, so it covers well-being and other things too, since well-being is one of the meanings of favour. Read that way, the three gifts that follow open the list; they do not close it.",
+            "bn": "নি'মাতাল্লাহ, আল্লাহর নিয়ামত। কিন্তু কোন নিয়ামত? তাবারী আগের যুগের দুটি জবাব আনেন। ইবন উয়াইনা বলেছেন, এর মানে তোমাদের উপর আল্লাহর নানা দান আর তাঁর দিনগুলো। ইবন আব্বাস (রাঃ) বলেছেন, এর মানে আল্লাহর দেওয়া আফিয়াত, অর্থাৎ সুস্থতা ও নিরাপত্তা। তাবারী নিজে শব্দটাকে তার পুরো বিস্তারেই রাখেন। তাঁর যুক্তি, আল্লাহ এখানে বিশেষ কোনো নিয়ামত আলাদা করেননি, বলেছেন সাধারণভাবে। তাই আফিয়াত যেমন এর ভেতরে, অন্য নিয়ামতও তেমনি, কারণ আফিয়াত নিয়ামতের একটা অর্থ মাত্র। এভাবে পড়লে পরের তিনটি দান দিয়ে তালিকাটা শুরু হয়, শেষ হয় না।"
+          },
+          {
+            "en": "And how is it remembered? With your hearts and your tongues, says as-Sa'di. Then he gives the reason: remembering it calls a person to love Allah and gives energy for worship. That one line may explain the whole speech. Fear was waiting for these people, and Musa (AS) set a memory in front of it: memory that leads to love, and love that makes effort lighter. In 14:6 he gives the same command, and the gift he names there is the rescue from Pharaoh. Here he speaks of what that rescue opened the way to.",
+            "bn": "মনে করতে হবে কীভাবে? সা'দী বলেন, তোমাদের অন্তর দিয়ে, মুখ দিয়েও। তারপর কারণটা বলেন: নিয়ামতের স্মরণ মানুষকে আল্লাহর ভালোবাসার দিকে ডাকে আর ইবাদতে উদ্যম দেয়। পুরো ভাষণটা হয়তো এই এক কথাতেই বোঝা যায়। এই মানুষগুলোর সামনে ভয় অপেক্ষা করছিল। মূসা (আঃ) সেই ভয়ের আগে রাখলেন স্মৃতি। স্মৃতি থেকে আসে ভালোবাসা, আর ভালোবাসা থাকলে পরিশ্রম হালকা লাগে। ১৪:৬ আয়াতেও তিনি একই হুকুম দেন, তবে সেখানে যে দানের নাম নেন তা ফেরাউনের হাত থেকে উদ্ধার। সেই উদ্ধার যেসবের পথ খুলে দিয়েছিল, এখানে তিনি বলছেন সেসবের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Line of Prophets, Unbroken",
+          "bn": "নবীদের একটানা ধারা"
+        },
+        "p": [
+          {
+            "en": "Idh ja'ala fikum anbiya': when He placed prophets among you. At-Tabari explains them as prophets who bring you His revelation and tell you news of the unseen, something no one else was given in that time of yours. Who were they? He mentions a view that they were the seventy men Musa (AS) chose in 7:155. Ibn Kathir looks along the whole line instead: whenever a prophet died another rose among them, from their father Ibrahim (AS) until 'Isa (AS); then revelation came to the last of all prophets, Muhammad ﷺ, from the family of Isma'il (AS).",
+            "bn": "ইয জাআলা ফীকুম আম্বিয়াআ: যখন তিনি তোমাদের মধ্যে নবী দিলেন। তাবারীর ব্যাখ্যায় তাঁরা এমন নবী, যাঁরা তোমাদের কাছে আল্লাহর ওহী আনেন আর গায়েবের খবর জানান, তোমাদের ওই যুগে যা আর কাউকে দেওয়া হয়নি। তাঁরা কারা? তাবারী একটা মত উল্লেখ করেন: ৭:১৫৫ আয়াতে মূসা (আঃ) যে সত্তরজনকে বেছে নিয়েছিলেন, তাঁরাই। ইবন কাসীর তাকান গোটা ধারার দিকে। এক নবীর ইন্তেকাল হলে আরেক নবী দাঁড়াতেন, তাদের পিতা ইবরাহীম (আঃ) থেকে ঈসা (আঃ) পর্যন্ত। তারপর ওহী এল সবার শেষ নবী মুহাম্মদ ﷺ-এর কাছে, যিনি ইসমাঈল (আঃ)-এর বংশধর।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse itself. A general one speaks of the same gift: in Sahih al-Bukhari (3455), from Abu Hurayra (RA), the Prophet ﷺ describes prophets leading the Children of Israel one after another, with none to come after himself. Its wording is in the reflection on 2:40. As-Sa'di tells us what such a gift was for. Prophets call you to guidance, warn you away from ruin, urge you towards lasting happiness, and teach you what you did not know. The first favour Musa (AS) names is being taught.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে সরাসরি কোনো সহীহ হাদীস যুক্ত করেনি। তবে একই দানের কথা আছে একটি সাধারণ হাদীসে। সহীহ বুখারীতে (৩৪৫৫) আবু হুরায়রা (রাঃ)-এর বর্ণনায় নবী ﷺ জানান, একের পর এক নবী বনি ইসরাইলকে পরিচালনা করেছেন, আর তাঁর নিজের পরে কোনো নবী আসবেন না। হাদীসটির কথাগুলো আছে ২:৪০ আয়াতের আলোচনায়। এমন দান কী কাজে লাগে, তা বলেন সা'দী। নবীরা তোমাদের হেদায়েতের দিকে ডাকেন, ধ্বংস থেকে সাবধান করেন, চিরদিনের সৌভাগ্যের দিকে উৎসাহ দেন, আর যা তোমরা জানতে না তা শেখান। মূসা (আঃ) সবার আগে যে নিয়ামতের নাম নিলেন, তা হলো শিক্ষা পাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kings After Belonging to Pharaoh",
+          "bn": "ফেরাউনের হাত থেকে রাজত্বে"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'alakum mulukan: and He made you kings. Ma'arif al-Qur'an notices a change in the wording. Prophets were placed among you, since only a few are prophets; but kings is what you were made, all of you. How can a whole people be kings? It gives two explanations. By common usage the rule of a king is ascribed to his entire people. Or the word malik is wider than a crowned ruler, and is used for someone with a home, property and people who work for him. The earlier commentators mostly look beyond the throne as well.",
+            "bn": "ওয়া জাআলাকুম মুলূকা: আর তিনি তোমাদের রাজা বানালেন। মাআরিফুল কুরআনের চোখে পড়ে কথার একটা বদল। নবী দেওয়া হয়েছে তোমাদের মধ্যে, কারণ নবী হন অল্প কজনই। কিন্তু রাজা বানানো হয়েছে তোমাদের, মানে সবাইকে। গোটা একটা জাতি রাজা হয় কী করে? মাআরিফ দুটি ব্যাখ্যা দেয়। চলতি কথায় রাজার শাসনকে তাঁর পুরো জাতির শাসন বলা হয়। অথবা মালিক শব্দটা মুকুটধারী শাসকের চেয়ে বড়, যার ঘর আছে, সম্পত্তি আছে, কাজের লোক আছে, তাকেও এ নামে ডাকা হয়। আগের তাফসীরকারেরাও বেশির ভাগ সিংহাসনের বাইরেই তাকান।"
+          },
+          {
+            "en": "Some answers look back to Egypt. As-Suddi says, in at-Tabari, that each man among you owns himself, his family and his property; in al-Baghawi's version he says free people, in charge of yourselves after you had been enslaved. Al-Qurtubi's own gloss is that you own your affair and no one overpowers you, and he says al-Hasan explained it in a similar way. The Muyassar agrees. As-Sa'di adds what the freedom was good for: you were able to establish your religion. The reflection on 28:5 follows this meaning further.",
+            "bn": "কিছু ব্যাখ্যা পেছনে তাকায়, মিসরের দিকে। তাবারীর বর্ণনায় সুদ্দী বলেন, তোমাদের প্রত্যেকে নিজের, নিজের পরিবারের আর নিজের সম্পদের মালিক। বাগাভীর বর্ণনায় তাঁর কথা: স্বাধীন মানুষ, একসময় গোলাম ছিলে, এখন নিজেদের ব্যাপার নিজেদের হাতে। কুরতুবীর নিজের ব্যাখ্যা, তোমরা নিজেদের ব্যাপারের মালিক, কেউ তোমাদের উপর জোর খাটাতে পারে না। তিনি বলেন, হাসানের ব্যাখ্যাও এর কাছাকাছি। মুয়াসসারও একমত। সেই স্বাধীনতা কী কাজে লাগল, সা'দী তা যোগ করেন: তোমরা নিজেদের দ্বীন কায়েম করতে পারলে। ২৮:৫ আয়াতের আলোচনায় এ অর্থ আরও দূর পর্যন্ত বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A House, a Spouse, a Helper",
+          "bn": "ঘর, সঙ্গী আর একজন সাহায্যকারী"
+        },
+        "p": [
+          {
+            "en": "Other answers look inside the home. Ibn 'Abbas (RA) says, in at-Tabari, that a man of the Children of Israel who had a wife, a servant and a house was called a king. Mujahid and al-Hakam say much the same. Al-Hasan recited the clause and asked: is kingship anything but a mount, a servant and a home? Ad-Dahhak, in al-Baghawi, thinks of wide houses with running water. And al-Qurtubi relays from Ibn 'Abbas that a man whose house no one enters without his leave is a king.",
+            "bn": "অন্য কিছু ব্যাখ্যা তাকায় ঘরের ভেতরে। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, বনি ইসরাইলের কোনো লোকের স্ত্রী, খাদেম আর ঘর থাকলে তাকে রাজা বলা হতো। মুজাহিদ ও হাকামের কথাও প্রায় তা-ই। হাসান আয়াতের এ অংশ পড়ে জিজ্ঞেস করেছিলেন: একটা বাহন, একজন খাদেম আর একটা বাড়ি, রাজত্ব এ ছাড়া আর কী? বাগাভীর বর্ণনায় দাহহাক ভাবেন প্রশস্ত বাড়ির কথা, যেখানে পানি বয়ে যায়। আর কুরতুবী ইবন আব্বাস থেকে আনেন, যার ঘরে তার অনুমতি ছাড়া কেউ ঢোকে না, সে-ই রাজা।"
+          },
+          {
+            "en": "At-Tabari, Ibn Kathir and al-Qurtubi all bring an exchange with the Companion 'Abdullah ibn 'Amr (RA). From Sahih Muslim (2979), the first part only: \"Are we not amongst the destitute of the emigrants? Abdullah said to him: Have you a spouse with whom you live? He said: Yes. Abdullah asked: Do you not have a home in which you reside? The man replied \"Yes.\" Abdullah said: Then you are amongst the rich. He said: I have a servant also. Thereupon he (Abdullah b. 'Amr b. 'As) said: Then you are amongst the kings.\" The words are the Companion's, not about this verse; the reflection on 89:16 has a later part.",
+            "bn": "তাবারী, ইবন কাসীর ও কুরতুবী তিনজনই এখানে সাহাবী আবদুল্লাহ ইবন আমর (রাঃ)-এর একটা কথোপকথন আনেন। সহীহ মুসলিমে (২৯৭৯) তা আছে, এখানে আনা হলো শুধু প্রথম অংশ। এক লোক বলল: \"আমরা কি গরিব মুহাজিরদের মধ্যে নই?\" আবদুল্লাহ বললেন: \"তোমার কি স্ত্রী আছে, যার কাছে তুমি ফেরো?\" সে বলল: \"হ্যাঁ।\" তিনি বললেন: \"থাকার মতো ঘর আছে?\" সে বলল: \"হ্যাঁ।\" তিনি বললেন: \"তাহলে তুমি ধনীদের একজন।\" সে বলল: \"আমার তো একজন খাদেমও আছে।\" তিনি বললেন: \"তাহলে তুমি রাজাদের একজন\" (আমাদের অনুবাদ)। কথাগুলো সাহাবীর নিজের, আর তিনি এ আয়াত নিয়ে বলছিলেন না। বর্ণনাটির পরের একটি অংশ আছে ৮৯:১৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Qatada has a third answer: they were the first people to have servants. Al-Qurtubi quotes Ibn 'Atiyya calling this weak, since the Egyptians had been making the Children of Israel serve them. Reports in at-Tabari, al-Baghawi and Ibn Kathir that raise the count of house and servant to the Prophet ﷺ come without a collector's grading, so nothing rests on them. Al-Qurtubi and Ibn Kathir recall a narration about safety, health and a day's food; at-Tirmidhi (2346) grades his version hasan gharib, and it is only noted. We leave the meanings of kings side by side.",
+            "bn": "কাতাদার জবাব তৃতীয় একটা: মানুষের মধ্যে তারাই প্রথম, যাদের খাদেম ছিল। কুরতুবী ইবন আতিয়্যার কথা আনেন, যিনি একে দুর্বল বলেন। কারণ মিসরীয়রা তো এর আগেই বনি ইসরাইলকে দিয়ে নিজেদের কাজ করিয়ে নিত। ঘর আর খাদেমের এই হিসাব তাবারী, বাগাভী ও ইবন কাসীরের আনা কিছু বর্ণনায় নবী ﷺ-এর কথা হিসেবে এসেছে। সেগুলোর সঙ্গে কোনো সংকলকের মান উল্লেখ নেই, তাই সেসবের উপর আমরা কিছু দাঁড় করাইনি। নিরাপত্তা, সুস্থতা ও এক দিনের খাবার নিয়ে একটি বর্ণনার কথাও কুরতুবী ও ইবন কাসীর তোলেন। তিরমিযী (২৩৪৬) নিজের বর্ণনাটিকে হাসান গরীব বলেছেন, তাই শুধু উল্লেখ করা হলো। রাজা শব্দের অর্থগুলো আমরা পাশাপাশিই রেখে দিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Manna, Clouds, or Something Else",
+          "bn": "মান্না, মেঘ, নাকি অন্য কিছু"
+        },
+        "p": [
+          {
+            "en": "Wa-atakum ma lam yu'ti ahadan mina al-'alamin: and He gave you what He had not given anyone in the worlds. What was it? Mujahid names the manna, the quails, the stone that gave water and the clouds that shaded them, and at-Tabari has the same from Ibn 'Abbas. Another report from Ibn 'Abbas, through 'Ata', returns to the house, the servant and the wife. Al-Qurtubi lists more, each with it is said: the many prophets and the signs that came to them, hearts free of malice and deceit, and the spoils of war made lawful.",
+            "bn": "ওয়া আতাকুম মা লাম ইউ'তি আহাদাম মিনাল আলামীন: আর তিনি তোমাদের দিয়েছেন এমন কিছু, যা বিশ্বজগতে আর কাউকে দেননি। সেটা কী? মুজাহিদ নাম করেন মান্না, সালওয়া, পানি দেওয়া সেই পাথর আর ছায়া দেওয়া মেঘের। তাবারী ইবন আব্বাস (রাঃ) থেকেও একই কথা আনেন। আতার সূত্রে ইবন আব্বাসের আরেক বর্ণনা আবার ফিরে যায় ঘর, খাদেম আর স্ত্রীর কথায়। কুরতুবী আরও কয়েকটি মত দেন, প্রতিটির আগে 'বলা হয়': তাদের মধ্যে নবীদের সংখ্যা আর তাদের কাছে আসা নিদর্শন, হিংসা ও প্রতারণা থেকে মুক্ত অন্তর, আর যুদ্ধলব্ধ সম্পদ হালাল হওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi turns the last of these down. Spoils, he says, were made lawful only for the community of Muhammad ﷺ, as the Sahih establishes; the hadith is quoted in the reflection on 12:2. Others do not choose a single gift. As-Sa'di speaks of favours in religion and in worldly life. Ma'arif al-Qur'an calls the first gift spiritual, the second material, and this third one both together. Ibn Kathir mentions the manna, the quails and the clouds under it was said, and ends with Allah knows best. We do not go further than he does.",
+            "bn": "শেষ মতটা কুরতুবী নিজেই মানেন না। তিনি বলেন, যুদ্ধলব্ধ সম্পদ হালাল হয়েছে শুধু মুহাম্মদ ﷺ-এর উম্মতের জন্য, সহীহ হাদীসে তা প্রমাণিত। হাদীসটি ১২:২ আয়াতের আলোচনায় উদ্ধৃত আছে। অন্যরা একটামাত্র দান বেছে নেন না। সা'দী বলেন দ্বীন ও দুনিয়া দুইয়েরই নিয়ামতের কথা। মাআরিফুল কুরআনের হিসাবে প্রথম দানটি রুহানি, দ্বিতীয়টি দুনিয়াবি, আর এই তৃতীয়টিতে দুটোই একসঙ্গে। ইবন কাসীর মান্না, সালওয়া ও মেঘের কথা আনেন 'বলা হয়েছে' বলে, আর শেষ করেন 'আল্লাহই ভালো জানেন' দিয়ে। আমরাও তাঁর চেয়ে এগোই না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Hearing This Clause",
+          "bn": "এ কথার শ্রোতা কারা"
+        },
+        "p": [
+          {
+            "en": "Who is being spoken to is also disputed. Abu Malik and Sa'id ibn Jubayr took this last clause as addressed to the community of Muhammad ﷺ. Mujahid said it is Musa's people, and both Ibn Kathir and al-Qurtubi call that the view of the majority. At-Tabari prefers it and gives his reason: the clause is joined to remember the favour of Allah upon you, and nothing in the wording turns the speech away from those addressed at the start. Al-Qurtubi says the other reading departs from the plain sense of the words.",
+            "bn": "কথাটা কাকে বলা হচ্ছে, তা নিয়েও মতভেদ আছে। আবু মালিক ও সাঈদ ইবন জুবাইর মনে করেছেন, শেষ অংশটুকু বলা হয়েছে মুহাম্মদ ﷺ-এর উম্মতকে। মুজাহিদ বলেছেন, মূসার কওমকেই। ইবন কাসীর ও কুরতুবী দুজনেই একে অধিকাংশের মত বলেন। তাবারীর কাছেও এটিই বেশি পছন্দের। তাঁর যুক্তি, অংশটুকু জুড়ে আছে 'তোমাদের উপর আল্লাহর নিয়ামত মনে করো' কথার সঙ্গে। শুরুতে যাদের ডাকা হয়েছে, তাদের থেকে কথা অন্যদিকে ঘুরে গেছে, এমন কোনো ইঙ্গিত শব্দে নেই। কুরতুবী বলেন, অন্য মতটি কথার সোজা অর্থ থেকে সরে যায়।"
+          },
+          {
+            "en": "Then how can no one in the worlds be true, when the community of Muhammad ﷺ was given, through its Prophet, what no others were? At-Tabari raises this himself. Musa (AS) was speaking to his people on that day, he answers, and meant the worlds of his own time, not of every time. Al-Hasan, al-Baghawi, the Muyassar and Ma'arif al-Qur'an say the same. Ibn Kathir describes them as the most honoured people of their age, beside the Greeks, the Copts and the rest, and sets 45:16 next to this verse. The reflection on 2:47 treats the question in full.",
+            "bn": "তাহলে 'বিশ্বজগতে আর কাউকে নয়' কথাটা খাটে কীভাবে? মুহাম্মদ ﷺ-এর উম্মত তো তাদের নবীর মাধ্যমে এমন কিছু পেয়েছে, যা অন্য কেউ পায়নি। প্রশ্নটা তাবারী নিজেই তোলেন। তাঁর জবাব, মূসা (আঃ) সেদিন কথা বলছিলেন নিজের কওমের সঙ্গে, আর বুঝিয়েছেন তাঁর যুগের মানুষকে, সব যুগের মানুষকে নয়। হাসান, বাগাভী, মুয়াসসার ও মাআরিফুল কুরআনও তা-ই বলে। ইবন কাসীরের বর্ণনায় গ্রিক, কিবতী ও অন্য সবার পাশে তারা ছিল নিজেদের যুগের সবচেয়ে সম্মানিত মানুষ। এ আয়াতের পাশে তিনি রাখেন ৪৫:১৬। প্রশ্নটার পুরো কথা আছে ২:৪৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Count First, Then Step",
+          "bn": "আগে গোনা, তারপর পা বাড়ানো"
+        },
+        "p": [
+          {
+            "en": "A plain word on limits. The verse describes favours Allah gave the Children of Israel in the time of Musa (AS), and a prophet's gentle reminder of them. It licenses nothing against any living person or community, and it gives no one a reason to boast. In the verses themselves, the reminder of the gifts is followed at once by a duty. That is the pattern to take home: being given much is no sign that nothing will be asked of us, and being asked for something hard is no sign that we have been forgotten.",
+            "bn": "সীমার কথাটা সোজাসুজি বলি। আয়াতটি জানায়, মূসা (আঃ)-এর যুগে আল্লাহ বনি ইসরাইলকে কী কী নিয়ামত দিয়েছিলেন, আর একজন নবী কত কোমলভাবে তা মনে করিয়ে দিয়েছিলেন। আজকের কোনো মানুষ বা জাতির বিরুদ্ধে কিছু করার বা বলার অনুমতি এতে নেই, কারও অহংকার করার কারণও নেই। আয়াতগুলোতে দানের কথা মনে করানোর ঠিক পরেই আসে দায়িত্ব। ঘরে নিয়ে যাওয়ার শিক্ষা এটাই। অনেক পেয়েছি মানে এই নয় যে আমাদের কাছে কিছু চাওয়া হবে না। আবার কঠিন কিছু চাওয়া হয়েছে মানে এই নয় যে আমাদের ভুলে যাওয়া হয়েছে।"
+          },
+          {
+            "en": "So before the next hard thing, try Musa's order. Name the people through whom Allah's words reached you. Name what is now yours to decide, if you were once not free to decide it. Ask 'Abdullah ibn 'Amr's questions of yourself: is there someone I come home to, is there a roof over me? Where the answer is no, other gifts remain, for at-Tabari kept the word favour wide. Say them aloud, as as-Sa'di advises, and then take the step. And when you must ask something heavy of a child or a friend, begin as Musa (AS) did, with my people.",
+            "bn": "তাই সামনের কঠিন কাজটার আগে মূসা (আঃ)-এর সাজানো পথটা ধরে দেখুন। যাঁদের হাত ধরে আল্লাহর কথা আপনার কাছে পৌঁছেছে, তাঁদের নাম নিন। একসময় যে সিদ্ধান্ত নেওয়ার স্বাধীনতা ছিল না অথচ আজ আছে, তার নাম নিন। আবদুল্লাহ ইবন আমর (রাঃ)-এর প্রশ্নগুলো নিজেকে করুন: ঘরে ফিরলে আপন কেউ আছে কি? মাথার উপর ছাদ আছে কি? উত্তর যদি 'না' হয়, তবু অন্য নিয়ামত থেকে যায়, কারণ তাবারী শব্দটাকে বড় করেই রেখেছেন। সা'দীর কথামতো সেগুলো মুখে বলুন, তারপর পা বাড়ান। আর সন্তান বা বন্ধুর কাছে ভারী কিছু চাইতে হলে মূসা (আঃ)-এর মতোই শুরু করুন, আপন বলে ডেকে।"
+          }
+        ]
+      }
+    ]
+  },
   "5:21": {
     "sections": [
       {
