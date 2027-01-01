@@ -3747,6 +3747,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Fifth Say",
+          "bn": "পঞ্চমবারের 'বলুন'"
+        },
+        "p": [
+          {
+            "en": "Qul innama harrama rabbi: say, my Lord has only forbidden. From 7:28 to here the Prophet ﷺ is told qul, say, five times, twice in 7:32 alone. That verse asked who had forbidden Allah's adornment and good provision. Here it turns from what people had forbidden to what He did. At-Tabari says it is addressed to the idolaters who undressed to circle the House and refused lawful food. The article on 7:32 already follows that link and sums up the readings of this list; here the list itself is taken slowly.",
+            "bn": "কুল ইন্নামা হাররামা রাব্বি: বলুন, আমার রব তো হারাম করেছেন কেবল এগুলো। ৭:২৮ থেকে এ পর্যন্ত নবী ﷺ-কে 'কুল', অর্থাৎ 'বলুন', বলা হলো পাঁচবার, তার দুবারই ৭:৩২ আয়াতে। সে আয়াত জিজ্ঞেস করেছিল, আল্লাহর দেওয়া সাজসজ্জা আর ভালো রিযিক কে হারাম করল। মানুষ কী হারাম করেছিল, সেখান থেকে এ আয়াত ফিরে আসে তিনি কী হারাম করেছেন তার দিকে। তাবারী বলেন, কথাটা সেই মুশরিকদের উদ্দেশে, যারা কাপড় খুলে কাবা তাওয়াফ করত আর হালাল খাবার খেত না। ৭:৩২-এর আলোচনায় এই যোগসূত্র আর তালিকার ব্যাখ্যাগুলোর সারকথা এসে গেছে। এখানে তালিকাটা পড়া হবে ধীরে ধীরে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes the people addressed as suffering from a twofold ignorance. They kept themselves from good things that were lawful, for no reason, and took up with both arms things that were truly unlawful. So they were deprived twice, it says: of blessings they had in this world, and of blessings they might have had in the next. Al-Qurtubi also relays from al-Kalbi, without a chain, that the verse came down when Muslims circled the House clothed and the idolaters taunted them for it. None of the other commentaries read here gives that occasion.",
+            "bn": "মাআরিফুল কুরআনের ভাষায় এই লোকেরা ভুগছিল দুই রকম অজ্ঞতায়। যে ভালো জিনিস হালাল ছিল, অকারণে তা থেকে নিজেদের সরিয়ে রেখেছিল। আর যা সত্যিই হারাম, তা আঁকড়ে ধরেছিল দুহাতে। ফলে তারা বঞ্চিত হলো দুবার: দুনিয়ায় যে নিয়ামত হাতে ছিল তা থেকে, আর আখিরাতে যা পেতে পারত তা থেকেও। কুরতুবী সনদ ছাড়াই কালবীর একটি কথাও এনেছেন: মুসলিমরা কাপড় পরে তাওয়াফ করলে মুশরিকরা তাদের খোঁটা দেয়, তখন এ আয়াত নাযিল হয়। এখানে দেখা অন্য কোনো তাফসীরে এই প্রেক্ষাপটের উল্লেখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Nouns, Then You",
+          "bn": "তিনটি নাম, তারপর 'তোমরা'"
+        },
+        "p": [
+          {
+            "en": "Five things are listed. The first three are nouns: al-fawahish, the immoralities; al-ithm, sin; al-baghy, oppression. The last two are clauses built on verbs, and the verbs speak to someone: an tushriku, that you associate, and an taqulu, that you say. Al-Qurtubi explains the grammar that binds them. Both clauses stand in the accusative, joined to what came before, so all five are objects of the same verb, harrama, He forbade. The shift to you is this article's observation: a list of wrongs ends by facing the listener.",
+            "bn": "তালিকায় আছে পাঁচটি জিনিস। প্রথম তিনটি নামপদ: আল-ফাওয়াহিশ বা অশ্লীলতা, আল-ইসম বা গুনাহ, আল-বাগয়ি বা জুলুম। শেষ দুটি গড়া ক্রিয়া দিয়ে, আর সে ক্রিয়া কাউকে সম্বোধন করে: আন তুশরিকু, তোমরা যেন শরিক করো, আর আন তাকুলু, তোমরা যেন বলো। পাঁচটিকে যে ব্যাকরণ একসঙ্গে বাঁধে, কুরতুবী তা দেখিয়ে দেন। শেষ দুটি আগের শব্দগুলোর সঙ্গেই যুক্ত, তাই পাঁচটিই এক ক্রিয়ার কর্ম: হাররামা, তিনি হারাম করেছেন। 'তোমরা'-তে এসে পৌঁছানোটা এ লেখার নিজের পর্যবেক্ষণ: অন্যায়ের তালিকা শেষ হয় শ্রোতার মুখোমুখি দাঁড়িয়ে।"
+          },
+          {
+            "en": "How can so short a list be introduced with only? Other verses forbid particular things by name, as 6:151 and 5:3 do. Ma'arif al-Qur'an says the verse covers almost all kinds of prohibitions and sins, whether of belief or of conduct, whether they stay with the person or take away the rights of others. So the five read less like five items than like five headings. As-Sa'di adds how old they are: these are things Allah forbade in every law He sent. By his account, then, none of it was a new rule.",
+            "bn": "এত ছোট তালিকার শুরুতে 'কেবল' কথাটা আসে কীভাবে? অন্য আয়াতে তো নাম ধরে ধরে নানা জিনিস নিষেধ করা হয়েছে, যেমন ৬:১৫১ আর ৫:৩ আয়াতে। মাআরিফুল কুরআন বলে, প্রায় সব ধরনের নিষেধ আর গুনাহ এর ভেতরে এসে যায়: বিশ্বাসের হোক বা কাজের, নিজের মধ্যে থেকে যাক বা অন্যের হক কেড়ে নিক। তাই এগুলোকে পাঁচটি আলাদা জিনিসের চেয়ে পাঁচটি শিরোনাম বলেই বেশি মনে হয়। এগুলো কত পুরোনো, তা বলেন সা'দী: আল্লাহ যত শরিয়ত পাঠিয়েছেন, তার প্রতিটিতেই এসব হারাম ছিল। তাঁর কথা ধরলে এর কোনোটিই নতুন বিধান নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Objection From Al-Qurtubi",
+          "bn": "কুরতুবীর একটি আপত্তি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi defines al-fawahish as deeds that go to excess in ugliness. Then comes ma zahara minha wa ma batan, what is apparent of them and what is concealed. He quotes Mujahid that the apparent was the marrying of mothers in the Jahiliyya and the concealed was zina. At-Tabari has another report from the same Mujahid, in which the apparent is their unclothed tawaf and the concealed is again zina. Qatada, in al-Qurtubi, keeps it wide: the secret of them and the open. At-Tabari's own gloss is as wide, and he declines to repeat the disagreement he had set out earlier.",
+            "bn": "কুরতুবীর সংজ্ঞায় ফাওয়াহিশ হলো সেসব কাজ, কুৎসিত হওয়ার দিক থেকে যা সীমা ছাড়িয়ে গেছে। এরপর আসে মা যাহারা মিনহা ওয়া মা বাতান, এর যা প্রকাশ্য আর যা গোপন। মুজাহিদ থেকে তিনি আনেন: প্রকাশ্যটি ছিল জাহিলিয়াতে মাকে বিয়ে করা, আর গোপনটি যিনা। একই মুজাহিদ থেকে তাবারীর কাছে আছে অন্য বর্ণনা। তাতে প্রকাশ্যটি তাদের বিবস্ত্র তাওয়াফ, আর গোপনটি আবারও যিনা। কুরতুবীর আনা কাতাদার কথায় অর্থটা খোলা থাকে: এর গোপন আর প্রকাশ্য সবই। তাবারীর নিজের ব্যাখ্যাও তেমনই বিস্তৃত, আর আগে যে মতভেদ তিনি তুলে ধরেছিলেন, তা এখানে আর দোহরাতে চান না।"
+          },
+          {
+            "en": "Al-Qurtubi is not satisfied with the widest reading. There is room for doubt in it, he says, because the verse goes on to mention ithm and baghy, and that shows that al-fawahish means some of these wrongs and not all. If so, the apparent sense of the word is zina; and Allah knows best, he adds. Yet he also says that ithm and baghy do belong to the fawahish, and were named apart because they are so grave. At-Tabari raises no such difficulty, and as-Sa'di takes the word for all the great sins that are found foul. The difference stands.",
+            "bn": "সবচেয়ে বিস্তৃত অর্থটা কুরতুবীর মনঃপূত নয়। তিনি বলেন, এতে প্রশ্নের জায়গা আছে। কারণ আয়াত এরপর আলাদা করে ইসম আর বাগয়ির কথা বলেছে। তাতে বোঝা যায়, ফাওয়াহিশ বলতে এসব অন্যায়ের কিছু অংশ উদ্দেশ্য, সব নয়। তা-ই যদি হয়, তবে শব্দটির স্পষ্ট অর্থ যিনা। সঙ্গে যোগ করেন, আল্লাহই ভালো জানেন। আবার তিনিই বলেন, ইসম আর বাগয়ি আসলে ফাওয়াহিশেরই অংশ, গুরুতর বলে এদের নাম আলাদা করে নেওয়া হয়েছে। তাবারী এমন কোনো প্রশ্ন তোলেন না। সা'দী শব্দটি নেন সেই সব বড় গুনাহ অর্থে, যা মানুষের কাছে জঘন্য ঠেকে। মতভেদটা এভাবেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Half Nobody Sees",
+          "bn": "যে অর্ধেক কেউ দেখে না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the line between open and hidden in a different place. The apparent ones, he says, are tied to the movements of the body, and the concealed ones to the movements of the heart: pride, self-admiration, showing off, hypocrisy and the like. On the readings above, a hidden immorality is a deed done where no one is looking. On his, it may be done in full view, in the middle of a good deed, and still be hidden, because only its bearer knows that it is there.",
+            "bn": "প্রকাশ্য আর গোপনের মাঝখানের দাগটা সা'দী টানেন অন্য জায়গায়। তিনি বলেন, প্রকাশ্যগুলো শরীরের নড়াচড়ার সঙ্গে জড়িত, আর গোপনগুলো অন্তরের নড়াচড়ার সঙ্গে: অহংকার, আত্মমুগ্ধতা, লোক দেখানো, মুনাফিকি, এ রকম আরও কিছু। আগের ব্যাখ্যাগুলোয় গোপন অশ্লীলতা মানে লোকচক্ষুর আড়ালে করা কাজ। তাঁর ব্যাখ্যায় সেটা ঘটতে পারে সবার চোখের সামনে, এমনকি কোনো নেক আমলের মাঝখানেও। তবু তা গোপন, কারণ যে বয়ে বেড়াচ্ছে সে ছাড়া আর কেউ এর খবর জানে না।"
+          },
+          {
+            "en": "Ibn Kathir opens his comment with a hadith from 'Abdullah ibn Mas'ud (RA) which he notes is in both Sahihs, and al-Baghawi brings it too. Its point is that no one has more ghayrah, protective jealousy, than Allah, and that this is why He forbade the immoralities. Al-Bukhari's wording (4637) is quoted in the article on 7:32, and another of al-Bukhari's routes (4634) is given at 6:151. What matters here is that it repeats this verse's own phrase, the apparent and the concealed. What no person has seen is still within what He forbade.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শুরু করেন আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর বর্ণিত একটি হাদীস দিয়ে, আর জানান যে সেটি দুই সহীহতেই আছে। বাগাভীও এটি এনেছেন। এর মূল কথা: আল্লাহর চেয়ে বেশি গাইরাত, অর্থাৎ মর্যাদা রক্ষার তীব্র বোধ, আর কারও নেই, আর এ কারণেই তিনি অশ্লীলতা হারাম করেছেন। বুখারীর ভাষ্য (৪৬৩৭) উদ্ধৃত আছে ৭:৩২-এর আলোচনায়, আর তাঁরই অন্য সূত্রের বর্ণনা (৪৬৩৪) আছে ৬:১৫১-এর আলোচনায়। এখানে লক্ষ করার কথা হলো, হাদীসটি এ আয়াতের শব্দগুলোই আবার বলে: যা প্রকাশ্য আর যা গোপন। কোনো মানুষ যা দেখেনি, সেটাও তাঁর নিষেধের ভেতরেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did Ithm Mean Wine?",
+          "bn": "ইসম মানে কি মদ?"
+        },
+        "p": [
+          {
+            "en": "Most of al-Qurtubi's comment goes to one word. Al-Hasan said that ithm here is wine, and al-Baghawi records the same from him. Both quote a line of verse for it: I drank the ithm until my reason strayed; so it is, ithm carries minds away (our translation). The lexicographer al-Jawhari writes that wine may be called ithm and recites that line, and al-Harawi recites it for the same purpose. Against them al-Qurtubi sets an-Nahhas, who says ithm as wine is not known, and that its true sense is all acts of disobedience.",
+            "bn": "কুরতুবীর আলোচনার বেশির ভাগটাই একটি শব্দ নিয়ে। হাসান বলেছেন, এখানে ইসম মানে মদ। বাগাভীও তাঁর এ কথা এনেছেন। দুজনেই প্রমাণ হিসেবে একটি কবিতার চরণ তোলেন: আমি ইসম পান করলাম, শেষে আমার বুদ্ধি পথ হারাল; ইসম এভাবেই বুদ্ধি কেড়ে নেয় (আমাদের অনুবাদ)। অভিধানকার জাওহারী লিখেছেন, মদকে কখনো ইসম বলা হয়, আর তিনি এই চরণটিই শোনান। একই উদ্দেশ্যে হারাবীও এটি শোনান। এঁদের বিপরীতে কুরতুবী রাখেন নাহহাসকে। নাহহাস বলেন, মদ অর্থে ইসম শব্দটি জানা নেই, এর আসল অর্থ সব রকমের নাফরমানি।"
+          },
+          {
+            "en": "Ibn al-'Arabi answers the line of poetry itself. Had the poet said I drank the dhanb, or I drank the wizr, two other words for sin, the line would work just as well, and nobody would conclude that those are names of wine; ithm is no different. Al-Qurtubi hears him out and still finds no contradiction: the word may fall on every sin and, in the language, on wine too. Nothing about wine hangs on the outcome, this article would add, since 5:90 deals with it by name. What is at stake is how much one word in this list holds.",
+            "bn": "ইবনুল আরাবী জবাব দেন কবিতার চরণটিরই। কবি যদি বলতেন 'আমি যানব পান করলাম' বা 'আমি উইযর পান করলাম', অর্থাৎ গুনাহ বোঝাতে অন্য দুটি শব্দ আনতেন, চরণটি তাতেও দিব্যি চলত। তাই বলে কেউ ধরে নিত না যে ওগুলো মদের নাম। ইসমের বেলায়ও তা-ই। কুরতুবী তাঁর কথা তুলে ধরেন, তবু কোনো বিরোধ দেখেন না: শব্দটি সব গুনাহকে বোঝাতে পারে, আবার ভাষার দিক থেকে মদকেও। এ লেখা শুধু যোগ করবে, এর ফলাফলের উপর মদের বিষয়টা ঝুলে নেই, কারণ ৫:৯০ আয়াতে মদের কথা নাম ধরেই এসেছে। প্রশ্নটা হলো, এই তালিকার একটি শব্দ কতখানি ধরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Oppression Done With the Tongue",
+          "bn": "মুখের কথায় জুলুম"
+        },
+        "p": [
+          {
+            "en": "Wa-l-baghya bi-ghayri-l-haqq: and oppression without right. Al-Qurtubi explains baghy as wrongdoing that oversteps the limit, and adds that it is also said to mean corruption. Al-Baghawi has wrongdoing and arrogance; at-Tabari, lording it over people. Then al-Qurtubi passes on a smaller and closer picture from Tha'lab: baghy is that a man falls upon another man and talks about him, and wrongs him without right, unless he is taking back from him what is rightly his. No weapon and no wealth is needed for it. A conversation is enough.",
+            "bn": "ওয়াল বাগয়া বিগাইরিল হাক্ক: আর অন্যায়ভাবে জুলুম। কুরতুবীর ব্যাখ্যায় বাগয়ি হলো সীমা ছাড়ানো জুলুম, আর কারও কারও মতে এর অর্থ ফাসাদ। বাগাভী বলেন জুলুম আর অহংকার। তাবারী বলেন মানুষের উপর চড়ে বসা। এরপর কুরতুবী সা'লাবের কাছ থেকে আনেন আরও ছোট, আরও কাছের এক ছবি। বাগয়ি হলো একজন মানুষ আরেকজনের উপর চড়াও হয়ে তার সম্পর্কে কথা বলবে, অন্যায়ভাবে তার উপর জুলুম করবে। তবে নিজের ন্যায্য হক আদায় করলে সেটা আলাদা কথা। এর জন্য অস্ত্র লাগে না, সম্পদও লাগে না। একটা আলাপই যথেষ্ট।"
+          },
+          {
+            "en": "Is there, then, an oppression with right? The Muyassar hears no such permission: aggression against people is among the greatest sins, it says, because it is far from what is right. Tha'lab's exception concerns the one who was wronged and takes what is due to him, which 42:41 leaves free of blame. As-Sa'di names where baghy lands: on people's blood, their wealth and their honour. Mujahid, in at-Tabari, turns to the one who does it and says that his baghy falls upon himself. The article on 10:23, where the Qur'an says this in its own words, goes further into that.",
+            "bn": "তবে কি ন্যায়সঙ্গত কোনো জুলুমও আছে? মুয়াসসার এমন কোনো অনুমতি দেখে না। তার ভাষায়, মানুষের উপর সীমালঙ্ঘন সবচেয়ে বড় গুনাহগুলোর একটি, কারণ তা হক থেকে দূরে। সা'লাবের ব্যতিক্রমটা সেই মানুষের জন্য, যার উপর জুলুম হয়েছে আর যে নিজের পাওনাটুকু আদায় করে। ৪২:৪১ আয়াত তাকে দোষমুক্ত রেখেছে। বাগয়ি কোথায় গিয়ে আঘাত করে, সা'দী তা বলে দেন: মানুষের রক্তে, সম্পদে আর সম্মানে। তাবারীর আনা বর্ণনায় মুজাহিদ তাকান জালিমের দিকে: তার জুলুম এসে পড়ে তার নিজেরই উপর। কুরআন নিজের ভাষায় এ কথা বলেছে ১০:২৩ আয়াতে, সেখানকার আলোচনায় বিষয়টি আরও খোলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof That Never Came",
+          "bn": "প্রমাণহীন শরিক"
+        },
+        "p": [
+          {
+            "en": "Wa an tushriku bi-llahi ma lam yunazzil bihi sultana: and that you associate with Allah that for which He sent down no authority. Sultan, in at-Tabari, is argument and proof: your Lord forbade you to give Him a partner in worship when He never granted you any case for doing so. A hasty reader might ask whether some partner could come with proof. As-Sa'di closes that door. What Allah sent down, he says, is the argument and proof for tawhid. The Muyassar adds that whoever does this has no case to plead.",
+            "bn": "ওয়া আন তুশরিকু বিল্লাহি মা লাম ইউনাযযিল বিহী সুলতানা: আর আল্লাহর সঙ্গে এমন কিছুকে শরিক করা, যার পক্ষে তিনি কোনো প্রমাণ নাযিল করেননি। তাবারীর ব্যাখ্যায় সুলতান মানে যুক্তি আর প্রমাণ। ইবাদতে তাঁর শরিক বানানোর পক্ষে তিনি তোমাদের কোনো দলিল দেননি, আর সে কাজ তোমাদের রব হারাম করেছেন। তাড়াহুড়ো করে পড়লে কেউ ভাবতে পারে, তবে কি দলিলসহ কোনো শরিকও হতে পারে? সা'দী সে দরজা বন্ধ করে দেন। তিনি বলেন, আল্লাহ যে যুক্তি আর প্রমাণ নাযিল করেছেন, তা বরং তাওহীদের পক্ষে। মুয়াসসার যোগ করে, যে এ কাজ করে তার হাতে কোনো যুক্তি নেই।"
+          },
+          {
+            "en": "The wording therefore treats shirk as a claim as well as an act, and asks the claim for its evidence. That is this article's way of putting it, but it explains why the next item follows so naturally. Ibn Kathir joins them: under the last clause he places the lie that Allah has a son, and he cites 22:30, where shunning idols and shunning false speech stand side by side. As-Sa'di notes that lesser shirk may come in here too, such as showing off. His list for the hidden immoralities had named the same thing.",
+            "bn": "আয়াতের ভাষায় শিরক তাই শুধু একটা কাজ নয়, একটা দাবিও, আর সে দাবির কাছে প্রমাণ চাওয়া হচ্ছে। কথাটা এভাবে সাজানো এ লেখার নিজের। তবে এতে বোঝা যায়, পরের বিষয়টি কেন এত সহজে এসে পড়ে। ইবন কাসীর দুটোকে জুড়ে দেন। শেষ অংশের নিচে তিনি রাখেন আল্লাহর সন্তান আছে এমন মিথ্যা দাবি, আর উদ্ধৃত করেন ২২:৩০ আয়াত, যেখানে মূর্তি থেকে দূরে থাকা আর মিথ্যা কথা থেকে দূরে থাকা পাশাপাশি এসেছে। সা'দী বলেন, ছোট শিরকও এর ভেতরে আসতে পারে, যেমন লোক দেখানো আমল। গোপন অশ্লীলতার তালিকাতেও তিনি এর নাম নিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forbade, Commanded, or Allowed",
+          "bn": "হারাম, হুকুম, নাকি অনুমতি"
+        },
+        "p": [
+          {
+            "en": "Wa an taqulu 'ala-llahi ma la ta'lamun: and that you say about Allah what you do not know. The same words closed 7:28 as a question; here they are an item on the list. At-Tabari counts three ways of doing it: to say, without knowing, that He forbade a thing, or commanded it, or allowed it. So the error runs in both directions. Making things easy in His name without knowledge is the same wrong as making them hard. He ties it to the undressing at the House and to the cattle they had set loose and declared forbidden.",
+            "bn": "ওয়া আন তাকুলু আলাল্লাহি মা লা তা'লামুন: আর আল্লাহ সম্পর্কে এমন কথা বলা, যা তোমরা জানো না। ৭:২৮ আয়াত শেষ হয়েছিল ঠিক এই শব্দগুলো দিয়ে, তবে প্রশ্ন হিসেবে। এখানে তা তালিকার একটি বিষয়। তাবারী এর তিনটি পথ দেখান: না জেনেই বলা যে তিনি এটা হারাম করেছেন, বা এর হুকুম দিয়েছেন, বা এর অনুমতি দিয়েছেন। ভুলটা তাই দুদিকেই হতে পারে। না জেনে তাঁর নামে সহজ করে দেওয়াও সেই একই অন্যায়, যা না জেনে কঠিন করে দেওয়া। তাবারী কথাটা মেলান কাবার সামনে তাদের কাপড় খোলার সঙ্গে, আর যেসব পশু ছেড়ে দিয়ে তারা হারাম বলে বেড়াত তার সঙ্গে।"
+          },
+          {
+            "en": "How far does it reach? Muqatil, in al-Baghawi, keeps it to their ban on crops and cattle, while others there make it general: speaking in religion without certainty. As-Sa'di opens it over four fields, Allah's names, His attributes, His acts and His law. Does the list climb from the lesser wrong to the greater? None of the commentaries read here says so, and this article leaves the order unexplained. What as-Sa'di does give is the reason for the whole: these things harm people singly and together, wrong Allah's servants, and alter His religion.",
+            "bn": "এর সীমা কতদূর? বাগাভীর আনা মুকাতিলের কথায় তা কেবল ফসল আর গবাদি পশু হারাম করার মধ্যেই থাকে। সেখানেই অন্যরা একে ব্যাপক ধরেন: নিশ্চিত না জেনে দীনের বিষয়ে কথা বলা। সা'দী একে ছড়িয়ে দেন চারটি ক্ষেত্রে: আল্লাহর নাম, তাঁর গুণ, তাঁর কাজ আর তাঁর শরিয়ত। তালিকাটি কি ছোট অন্যায় থেকে বড় অন্যায়ের দিকে ওঠে? এখানে দেখা কোনো তাফসীর তা বলে না, তাই এ লেখাও ক্রমের কোনো ব্যাখ্যা দিচ্ছে না। সা'দী যা দেন তা পুরো তালিকার কারণ: এসব ব্যক্তির ক্ষতি করে, সবার ক্ষতি করে, আল্লাহর বান্দাদের উপর জুলুম করে, আর তাঁর দীনকে বদলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding the List Inward",
+          "bn": "তালিকাটা নিজের দিকে ফেরানো"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an draws a warning from the passage. People who go to excess in religion and add practices of their own tend to grow careless about its root and its real demands. The energy goes into what was never asked. That is a mirror, and it should stay one. The verse describes wrongs, and the first people it answered were idolaters at the House; it licenses nothing against any living person or community, and it gives no one leave to guess at another's hidden sins. What is concealed in someone else is, by the verse's own word, concealed.",
+            "bn": "এ অংশ থেকে মাআরিফুল কুরআন একটি সতর্কতা বের করে। যারা দীনে বাড়াবাড়ি করে, নিজেদের বানানো আমল যোগ করে, তারা ধীরে ধীরে দীনের মূল আর তার আসল দাবির ব্যাপারে উদাসীন হয়ে পড়ে। যা কখনো চাওয়াই হয়নি, শক্তিটা খরচ হয় সেখানে। এটা একটা আয়না, আয়না হয়েই থাকা উচিত। আয়াতটি কিছু অন্যায়ের বর্ণনা দেয়, আর প্রথম যাদের জবাব দিয়েছিল তারা ছিল কাবার পাশের মুশরিক। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এতে নেই। অন্যের লুকানো গুনাহ অনুমান করার অধিকারও এটি কাউকে দেয় না। আরেকজনের ভেতরে যা গোপন, আয়াতের নিজের শব্দেই তা গোপন।"
+          },
+          {
+            "en": "So let me take the five as questions for one evening. What did I do today that I would not want seen? What did I carry in my heart through a good deed? Whom did I talk about, and was it just? Did I do anything for people's eyes that belonged to Allah alone? And did I say He allows this or He forbids that, when all I had was a feeling or something half remembered? The last is the easiest to begin with, because its cure is so short: I don't know. Then I can go and ask.",
+            "bn": "তাহলে একটা সন্ধ্যার জন্য এই পাঁচটিকে প্রশ্ন বানিয়ে নিই। আজ এমন কী করেছি, যা কেউ দেখে ফেলুক তা চাই না? কোনো নেক আমলের ভেতরে অন্তরে কী বয়ে নিয়ে গেছি? কাকে নিয়ে কথা বলেছি, আর তা কি ন্যায্য ছিল? যা শুধু আল্লাহর জন্য হওয়ার কথা, তা কি মানুষের চোখের জন্য করেছি? আর শুধু একটা অনুভূতি বা আধা মনে থাকা কথার জোরে কি বলে দিয়েছি, আল্লাহ এটা হালাল করেছেন, ওটা হারাম করেছেন? শুরু করার জন্য শেষেরটাই সবচেয়ে সহজ, কারণ এর ওষুধ ছোট্ট একটা কথা: আমি জানি না। তারপর গিয়ে জিজ্ঞেস করা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "7:34": {
     "sections": [
       {

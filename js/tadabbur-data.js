@@ -77261,6 +77261,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call on your Lord now, while calling brings forgiveness and no one stands between you and Him; do not leave your asking for a day when the only answer is: you will remain.",
     "lessonBn": "এখনই আপনার রবকে ডাকুন, যখন ডাকলে ক্ষমা মেলে আর আপনার ও তাঁর মাঝখানে কেউ নেই; চাওয়াটা এমন দিনের জন্য ফেলে রাখবেন না, যেদিন একমাত্র উত্তর হবে: তোমরা থাকবে।"
+  },
+  "7:33": {
+    "reflectionEn": "The verse before asked who had dared to forbid Allah's good gifts. This one reads out what He did forbid, and the list goes where few lists go. It names the ugly deed others can see and the one nobody sees. It names the wrong I do to myself and the wrong I do to people. It names giving Him a partner with no proof. Then, last of all, it names a sentence: saying about Allah what I do not know. I can keep my hands clean and still fail there. It is easy to hold this list up to other people. Today I want to hold it up to myself, starting with the two places no one else can check: my heart, and my certainty.",
+    "reflectionBn": "আগের আয়াত জিজ্ঞেস করেছিল, আল্লাহর দেওয়া ভালো জিনিস হারাম করার সাহস কে করল? এই আয়াত শোনায় তিনি আসলে কী কী হারাম করেছেন। আর তালিকাটা এমন জায়গায় পৌঁছে যায়, যেখানে সাধারণত কোনো তালিকা পৌঁছায় না। যে কুৎসিত কাজ লোকে দেখে তার কথা আছে, যা কেউ দেখে না তার কথাও আছে। নিজের উপর করা অন্যায়ের কথা আছে, মানুষের উপর করা অন্যায়ের কথাও আছে। আছে বিনা দলিলে তাঁর শরিক বানানোর কথা। আর সবার শেষে আছে মুখের একটা কথা: আল্লাহর নামে এমন কিছু বলা, যা আমি জানি না। হাত পরিষ্কার রেখেও মানুষ ওই জায়গায় আটকে যেতে পারে। এ তালিকা অন্যের সামনে ধরা সহজ। আজ আমি এটা নিজের সামনে ধরতে চাই। শুরু করতে চাই সেই দুই জায়গা থেকে, যা আর কেউ যাচাই করতে পারে না: আমার অন্তর, আর আমার নিশ্চিত ভাব।",
+    "pointsEn": [
+      "What do I do differently when I am sure that no one will ever find out?",
+      "Is there pride, showing off or self-admiration in me that I have stopped counting as a sin because it does not show?",
+      "Whom have I wronged with my words lately, and what would it take to put that right?",
+      "When did I last say that Allah allows or forbids something, and where had I learned it?",
+      "Do I spend more care on things He never forbade than on the things He did?"
+    ],
+    "pointsBn": [
+      "যখন নিশ্চিত জানি কেউ কোনোদিন টের পাবে না, তখন আমার আচরণ কোথায় বদলে যায়?",
+      "আমার ভেতরে কি এমন অহংকার, লোক দেখানো বা আত্মমুগ্ধতা আছে, যা চোখে পড়ে না বলে আমি আর গুনাহ বলেই ধরি না?",
+      "ইদানীং কথা দিয়ে কার উপর অন্যায় করেছি, আর সেটা শুধরে নিতে আমাকে কী করতে হবে?",
+      "শেষ কবে বলেছি যে আল্লাহ এটা হালাল করেছেন বা ওটা হারাম করেছেন, আর কথাটা আমি শিখেছিলাম কোথা থেকে?",
+      "তিনি যা হারাম করেননি তা নিয়ে কি আমি বেশি ব্যস্ত, আর যা হারাম করেছেন তা নিয়ে কম?"
+    ],
+    "lessonEn": "What Allah forbade reaches the hidden heart, the harm done to others and the words spoken in His name; check yourself in all three before you measure anyone else.",
+    "lessonBn": "আল্লাহর নিষেধ পৌঁছায় লুকানো অন্তর পর্যন্ত, মানুষের উপর করা জুলুম পর্যন্ত, তাঁর নামে বলা কথা পর্যন্ত। অন্য কাউকে মাপার আগে এই তিন জায়গায় নিজেকে যাচাই করুন।"
   }
 };
 
