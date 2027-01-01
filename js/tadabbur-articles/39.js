@@ -3207,6 +3207,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "Set Against the Liar",
+          "bn": "মিথ্যাবাদীর বিপরীতে যিনি"
+        },
+        "p": [
+          {
+            "en": "The previous verse asked who does greater wrong than a person who lies about Allah and denies the truth when it reaches him (39:32). This verse sets the opposite figure beside him: wa-lladhi ja'a bi-s-sidqi wa-saddaqa bihi, he who brought the truth and believed in it. As-Sa'di describes the move briefly. Having mentioned the liar who denies, with his crime and his punishment, Allah mentions the truthful person who confirms, with his reward. That reward is stated in the next verse, and the reflection on 39:34 treats it.",
+            "bn": "আগের আয়াতে প্রশ্ন ছিল: যে আল্লাহর নামে মিথ্যা বলে আর সত্য কাছে এলে তা অস্বীকার করে, তার চেয়ে বড় যালিম কে (৩৯:৩২)? এ আয়াত তার পাশে দাঁড় করায় ঠিক বিপরীত মানুষটিকে: ওয়াল্লাযী জাআ বিস-সিদকি ওয়া সাদ্দাকা বিহ, যে সত্য নিয়ে এসেছে এবং তা সত্য বলে মেনেছে। সা'দী অল্প কথায় ব্যাপারটা বুঝিয়ে দেন। মিথ্যাবাদী অস্বীকারকারীর কথা, তার অপরাধ ও শাস্তি বলার পর আল্লাহ বলছেন সত্যবাদী স্বীকারকারীর কথা, সঙ্গে তার পুরস্কার। সে পুরস্কার কী, তা আছে পরের আয়াতে, ৩৯:৩৪-এর আলোচনায় তা এসেছে।"
+          },
+          {
+            "en": "In Arabic the whole verse is eight words. Al-Qurtubi maps its grammar: he who brought the truth is the subject, and those are the mindful is what is said about him. One root runs through the first half. Sidq is truth, and saddaqa is to hold something to be true. The verse before worked the same way, with kadhaba, he lied, beside kadhdhaba, he called it a lie. So each figure does two things: one with what he says, and one with what he is told. That way of putting it is this article's own.",
+            "bn": "আরবিতে পুরো আয়াতে শব্দ আছে আটটি। কুরতুবী এর গঠন দেখিয়ে দেন: যে সত্য নিয়ে এসেছে, কথাটা তাকে নিয়ে, আর তারাই মুত্তাকী, এ হলো তার সম্পর্কে দেওয়া খবর। প্রথম অংশ জুড়ে আছে একই ধাতু। সিদক মানে সত্য, আর সাদ্দাকা মানে কোনো কিছুকে সত্য বলে মানা। আগের আয়াতও চলেছে এভাবেই। সেখানে কাযাবা, সে মিথ্যা বলেছে, আর তার পাশে কাযযাবা, সে মিথ্যা বলে উড়িয়ে দিয়েছে। তাহলে দুজনেরই কাজ দুটি করে: একটি নিজে যা বলে তা নিয়ে, অন্যটি তাকে যা বলা হয় তা নিয়ে। এভাবে সাজিয়ে বলাটা এই প্রবন্ধের নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Brought",
+          "bn": "কী নিয়ে আসা হলো"
+        },
+        "p": [
+          {
+            "en": "What is the truth that was brought? The commentaries give two main answers. In the report at-Tabari relates from Ibn 'Abbas (RA), it is la ilaha illa Allah, there is no god but Allah. In his report from Qatada, it is the Qur'an, and al-Baghawi has the same from as-Suddi. At-Tabari's own summary keeps both: the truth is the Qur'an and the testimony that there is no god but Allah.",
+            "bn": "যে সত্য নিয়ে আসা হলো, সেটা কী? তাফসীরগুলোতে প্রধান উত্তর দুটি। তাবারী ইবন আব্বাস (রাঃ) থেকে যে বর্ণনা এনেছেন, তাতে সত্য হলো লা ইলাহা ইল্লাল্লাহ, আল্লাহ ছাড়া কোনো ইলাহ নেই। কাতাদা থেকে তাঁর আনা বর্ণনায় সত্য হলো কুরআন। বাগাভী সুদ্দী থেকেও কুরআনের কথাই এনেছেন। তাবারীর নিজের সারকথায় দুটোই আছে: সত্য মানে কুরআন, আর এই সাক্ষ্য যে আল্লাহ ছাড়া কোনো ইলাহ নেই।"
+          },
+          {
+            "en": "Others open the word further. Ma'arif al-Qur'an, in its note on 39:32 to 39:35, says that as-sidq in both verses means the teachings the Prophet ﷺ brought, whether the Qur'an or the hadith beside it. As-Sa'di and al-Muyassar bring in the person's own life: he came with the truth in his speech and in his deeds. As-Sa'di explains that this covers being truthful in what is reported from Allah and about His rulings, and in the qualities of truthfulness that show in action. On this reading, truth is carried by conduct as well as by a message.",
+            "bn": "অন্যরা শব্দটির পরিধি আরও বাড়ান। মাআরিফুল কুরআন ৩৯:৩২ থেকে ৩৯:৩৫ আয়াতের আলোচনায় বলে, দুই আয়াতেই সিদক মানে নবী ﷺ-এর আনা শিক্ষা, তা কুরআন হোক বা তার পাশাপাশি হাদীস। সা'দী ও মুয়াসসার মানুষটির নিজের জীবনকেও এর মধ্যে আনেন: সে সত্য নিয়ে এসেছে কথায় এবং কাজে। সা'দী খুলে বলেন, আল্লাহর দেওয়া সংবাদ ও তাঁর বিধান সম্পর্কে যা বলা হয় তাতে সত্যবাদী হওয়া এর মধ্যে পড়ে, আবার সততার যেসব গুণ কাজে ফুটে ওঠে, সেগুলোও পড়ে। এ পাঠে সত্য শুধু বার্তায় থাকে না, আচরণেও থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Both Halves Are One",
+          "bn": "আনা ও মানা একই জনের"
+        },
+        "p": [
+          {
+            "en": "Who is he? At-Tabari opens by saying that the interpreters differed. The first answer he lists keeps both halves on one person, the Messenger ﷺ. Under it he places the report of Ibn 'Abbas (RA), which explains he who brought the truth as whoever came with la ilaha illa Allah, and takes believed in it to mean His Messenger. Al-Baghawi gives Ibn 'Abbas (RA) the same view, with a reason: the Messenger of Allah ﷺ brought la ilaha illa Allah, and he was also the one who confirmed it, for he conveyed it to creation.",
+            "bn": "মানুষটি কে? তাবারী শুরুতেই জানিয়ে দেন, ব্যাখ্যাকারদের মধ্যে এ নিয়ে মতভেদ আছে। তাঁর তালিকার প্রথম মতে দুটি কাজই একজনের, তিনি রাসূল ﷺ। এ মতের নিচে তিনি ইবন আব্বাস (রাঃ)-এর বর্ণনাটি রাখেন। সেখানে সত্য নিয়ে এসেছে কথাটির ব্যাখ্যা, যে লা ইলাহা ইল্লাল্লাহ নিয়ে এসেছে, আর তা সত্য বলে মেনেছে মানে তাঁর রাসূল। বাগাভীও ইবন আব্বাস (রাঃ) থেকে একই মত আনেন, সঙ্গে কারণটাও দেন। আল্লাহর রাসূল ﷺ লা ইলাহা ইল্লাল্লাহ নিয়ে এসেছেন, আবার তিনিই তা সত্য বলে মেনেছেন, কারণ সৃষ্টির কাছে তিনি তা পৌঁছে দিয়েছেন।"
+          },
+          {
+            "en": "A remark of Ibn Kathir helps here, though he makes it while explaining a wider reading that takes in all believers. The Messenger ﷺ, he says, has the best claim of all people to be included in this verse, for he brought the truth, confirmed the messengers, and believed in what was sent down to him from his Lord. Ibn Kathir's closing words follow 2:285, where the Messenger and the believers believe in what was sent down. Carrying a message and believing it are two acts, and the Prophet ﷺ did both.",
+            "bn": "ইবন কাসীরের একটি কথা এখানে কাজে লাগে, যদিও তিনি তা বলেছেন আরও প্রশস্ত এক ব্যাখ্যার আলোচনায়, যাতে সব মুমিনই পড়েন। তিনি বলেন, এ আয়াতের অন্তর্ভুক্ত হওয়ার সবচেয়ে বড় হকদার রাসূল ﷺ। কারণ তিনি সত্য নিয়ে এসেছেন, রাসূলদের সত্য বলে মেনেছেন, আর তাঁর রবের কাছ থেকে যা তাঁর উপর নাযিল হয়েছে তাতে ঈমান এনেছেন। ইবন কাসীরের শেষ কথাগুলো ২:২৮৫ আয়াতের ভাষা ধরে চলে, যেখানে রাসূল ও মুমিনরা নাযিল হওয়া কিতাবে ঈমান আনেন। বার্তা বয়ে আনা আর তাতে বিশ্বাস করা, এ দুটি আলাদা কাজ। নবী ﷺ দুটোই করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bringer and Confirmer Apart",
+          "bn": "একজন আনেন, আরেকজন মানেন"
+        },
+        "p": [
+          {
+            "en": "Other reports give the two halves to two. As-Suddi, as al-Baghawi, al-Qurtubi and Ibn Kathir relate from him, said that Jibril (AS) brought the truth and Muhammad ﷺ confirmed it: in al-Baghawi's wording, he received it with acceptance. Another view has the Prophet ﷺ as the bringer and Abu Bakr (RA) as the confirmer. At-Tabari relates it with a chain from 'Ali (RA), al-Qurtubi also gives it from him, and al-Baghawi gives it from al-Kalbi and Abu al-'Aliya.",
+            "bn": "অন্য বর্ণনাগুলোতে দুই কাজ দুজনের। বাগাভী, কুরতুবী ও ইবন কাসীর সুদ্দী থেকে এনেছেন: সত্য নিয়ে এসেছেন জিবরীল (আঃ), আর তা সত্য বলে মেনেছেন মুহাম্মাদ ﷺ। বাগাভীর ভাষায়, তিনি তা কবুল করে গ্রহণ করেছেন। আরেক মতে সত্য নিয়ে এসেছেন নবী ﷺ, আর তা সত্য বলে মেনেছেন আবু বকর (রাঃ)। তাবারী সনদসহ এ মত এনেছেন আলী (রাঃ) থেকে, কুরতুবীও তাঁর থেকেই এনেছেন। বাগাভী এনেছেন কালবী ও আবুল আলিয়া থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi has a further pairing from Mujahid: the Prophet ﷺ and 'Ali (RA). Others make the confirmers a whole community. Qatada said that the believers confirmed what the Prophet ﷺ brought, and Ibn Zayd said the Muslims; al-Baghawi and al-Qurtubi name Muqatil on the same side. 'Ata', in al-Baghawi, widens both halves: the prophets brought the truth and their followers confirmed it. These names are given here as the commentaries give them. This article ranks none of them, and honour reported for one Companion takes nothing away from another.",
+            "bn": "কুরতুবী মুজাহিদ থেকে আরেকটি জোড়ার কথা আনেন: নবী ﷺ ও আলী (রাঃ)। অন্যদের মতে সত্য বলে মেনেছে গোটা এক জামাত। কাতাদা বলেছেন, নবী ﷺ যা এনেছেন তা সত্য বলে মেনেছেন মুমিনরা। ইবন যায়দ বলেছেন মুসলিমরা। বাগাভী ও কুরতুবী একই দিকে মুকাতিলের নামও নেন। বাগাভীতে আতার মত দুই দিককেই প্রশস্ত করে: সত্য এনেছেন নবীরা, আর তা মেনেছেন তাঁদের অনুসারীরা। তাফসীরগুলো নামগুলো যেভাবে দিয়েছে, এখানে সেভাবেই রাখা হলো। এ প্রবন্ধ এর কোনোটিকে অন্যটির উপরে রাখে না। একজন সাহাবীর যে মর্যাদা বর্ণিত হয়, তাতে অন্য কারও মর্যাদা কমে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arriving With the Book",
+          "bn": "কিতাব হাতে হাজির হওয়া"
+        },
+        "p": [
+          {
+            "en": "Another answer moves the scene to the Day of Resurrection. At-Tabari relates from Mujahid that they are the people of the Qur'an, who come with it on that Day and say: this is what you gave us, and we followed what is in it. Al-Qurtubi has the same from an-Nakha'i and Mujahid. Al-Hasan's version, in al-Baghawi, joins the two worlds: they are the believers, who confirmed it in this world and came with it in the next. Here, bringing the truth means arriving with a Book that was lived by.",
+            "bn": "আরেকটি উত্তর দৃশ্যটাকে নিয়ে যায় কিয়ামতের দিনে। তাবারী মুজাহিদ থেকে এনেছেন, তারা কুরআনের মানুষ। সেদিন তারা কুরআন নিয়ে আসবে আর বলবে: এ-ই তো আপনারা আমাদের দিয়েছিলেন, এতে যা আছে আমরা তা মেনে চলেছি। কুরতুবী একই কথা এনেছেন নাখাঈ ও মুজাহিদ থেকে। বাগাভীতে হাসানের কথাটি দুই জগৎকে মিলিয়ে দেয়: তারা মুমিন, দুনিয়ায় একে সত্য বলে মেনেছে, আর আখিরাতে একে নিয়ে এসেছে। এখানে সত্য নিয়ে আসা মানে এমন এক কিতাব নিয়ে হাজির হওয়া, যা মেনে জীবন কেটেছে।"
+          },
+          {
+            "en": "A general narration, not reported about this verse, describes such an arrival. Muslim records it (805) from an-Nawwas (RA): \"An-Nawwas b. Sam'an said he heard the Apostle (ﷺ) say: On the Day of Resurrection the Qur'an and those who acted according to it will be brought with Surah al-Baqara and Al 'Imran preceding them. The Messenger of Allah (ﷺ) likened them to three things, which I did not forget afterwards. He (the Holy Prophet) likened them to two clouds, or two black canopies with light between them, or like two flocks of birds in ranks pleading for one who recited them.\"",
+            "bn": "একটি সাধারণ বর্ণনায় এমনই এক হাজির হওয়ার ছবি আছে, যদিও তা এ আয়াত সম্পর্কে বর্ণিত নয়। মুসলিম (৮০৫) নাওয়াস ইবন সামআন (রাঃ) থেকে এনেছেন, তিনি নবী ﷺ-কে বলতে শুনেছেন: \"কিয়ামতের দিন কুরআনকে এবং যারা কুরআন অনুযায়ী আমল করত তাদের আনা হবে। তাদের আগে আগে থাকবে সূরা আল-বাকারা ও আলে ইমরান। রাসূলুল্লাহ ﷺ সূরা দুটির তিনটি উপমা দিলেন, এরপর আমি তা আর ভুলিনি। তিনি বললেন, এ দুটি যেন দুই খণ্ড মেঘ, কিংবা দুটি কালো ছায়া যার মাঝখানে আলো, কিংবা সারি বাঁধা দুই ঝাঁক পাখি, যারা পাঠকারীর পক্ষ নিয়ে কথা বলবে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The commentaries read here attach no hadith of the Prophet ﷺ to this verse, so the link is this article's own. What the two share is a condition. The narration from an-Nawwas (RA) speaks of those who acted according to the Qur'an, and Mujahid's people say that they followed what is in it. Owning the Book or praising it is not what either describes. What is carried to that Day is what was done with it.",
+            "bn": "এখানে পড়া তাফসীরগুলো এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। তাই যোগসূত্রটা এই প্রবন্ধের নিজের। দুই জায়গায় মিল একটা শর্তে। নাওয়াস (রাঃ)-এর বর্ণনা বলে তাদের কথা, যারা কুরআন অনুযায়ী আমল করত। মুজাহিদের বর্ণনার মানুষেরাও বলে, এতে যা আছে আমরা তা মেনে চলেছি। ঘরে কিতাব থাকা বা মুখে তার প্রশংসা করার কথা কোনোটিতেই নেই। কিতাব নিয়ে যা করা হয়েছে, সেদিন সঙ্গে যাবে সেটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari's Wider Circle",
+          "bn": "তাবারীর চোখে আরও বড় পরিসর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not settle on one name. In his judgement the verse means everyone who called to the oneness of Allah, to confirming His messengers and to acting on what His Messenger was sent with. His reason is where the verse stands. It follows a condemnation of people who denied revelation, so what comes next should be praise of those of the opposite description. When it came down these were the Messenger of Allah ﷺ and his Companions, and after them those who uphold that call in every age.",
+            "bn": "তাবারী কোনো একটি নামে এসে থামেন না। তাঁর বিচারে আয়াতটির উদ্দেশ্য এমন প্রত্যেকে, যে আল্লাহর একত্বের দিকে ডেকেছে, তাঁর রাসূলদের সত্য বলে মানতে আর তাঁর রাসূল যা নিয়ে এসেছেন তা অনুযায়ী আমল করতে ডেকেছে। তাঁর যুক্তি আয়াতটির অবস্থান। এর ঠিক আগে আছে ওহি অস্বীকারকারীদের নিন্দা। তাই এর পরে আসার কথা বিপরীত গুণের মানুষদের প্রশংসা। আয়াতটি যখন নাযিল হয়, তখন তাঁরা ছিলেন আল্লাহর রাসূল ﷺ ও তাঁর সাহাবীরা। তাঁদের পরে আছেন প্রত্যেক যুগে এই ডাক ধরে রাখা মানুষেরা।"
+          },
+          {
+            "en": "He adds that Allah did not restrict this to particular individuals or to the people of one time. He described a quality and praised people for it, so whoever has it is included. Al-Qurtubi attributes this general reading to Ibn 'Abbas (RA) and others, and notes that at-Tabari chose it. Al-Muyassar speaks of the prophets and their followers, with Muhammad ﷺ at their head, and those who believe in him and act on his law until the Day of Judgement. Ibn Kathir says of one of Mujahid's reports that it takes in every believer, for a believer speaks the truth and acts on it.",
+            "bn": "তিনি আরও বলেন, আল্লাহ এই বর্ণনাকে নির্দিষ্ট কিছু ব্যক্তি বা এক যুগের মানুষের মধ্যে আটকে রাখেননি। তিনি একটি গুণের কথা বলেছেন আর সে গুণের জন্য প্রশংসা করেছেন। তাই যার মধ্যে গুণটি আছে, সে-ই এর ভেতরে। কুরতুবী এই ব্যাপক অর্থটি ইবন আব্বাস (রাঃ) ও অন্যদের বলে উল্লেখ করেন, আর জানান যে তাবারী এটিই বেছে নিয়েছেন। মুয়াসসার বলে নবীগণ ও তাঁদের অনুসারীদের কথা। সবার আগে মুহাম্মাদ ﷺ, তারপর বিচার দিবস পর্যন্ত যারা তাঁর উপর ঈমান এনে তাঁর শরিয়ত মেনে চলে। মুজাহিদের একটি বর্ণনা নিয়ে ইবন কাসীর বলেন, এতে সব মুমিনই পড়েন, কারণ মুমিন সত্য বলে এবং সে অনুযায়ী আমল করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Who, Then Those",
+          "bn": "শুরুতে একজন, শেষে অনেকে"
+        },
+        "p": [
+          {
+            "en": "The verse opens in the singular, alladhi, he who, and closes in the plural, ula'ika hum, those are they. At-Tabari takes alladhi as singular in form and general in sense, since it fixes no particular person, and he counts the plural at the end as support. Some scholars of Arabic from Basra, he reports, gave alladhi here a collective meaning, like man, whoever. Al-Baghawi compares 2:17, where one who kindled a fire is followed by their light; the reflection on 2:17 follows that discussion.",
+            "bn": "আয়াতের শুরু একবচনে, আল্লাযী, যে ব্যক্তি। শেষ বহুবচনে, উলাইকা হুম, তারাই। তাবারীর মতে আল্লাযী দেখতে একবচন হলেও অর্থে ব্যাপক, কারণ এখানে নির্দিষ্ট কাউকে ধরা হয়নি। শেষের বহুবচনকে তিনি এর সমর্থন হিসেবে দেখেন। তিনি জানান, বসরার কিছু ভাষাবিদও এখানে আল্লাযীকে সমষ্টির অর্থে নিয়েছেন, যেমন মান, অর্থাৎ যে কেউ। বাগাভী তুলনা টানেন ২:১৭ আয়াতের সঙ্গে। সেখানে আগুন জ্বালায় একজন, অথচ পরে বলা হয় তাদের আলো। ২:১৭-এর আলোচনায় এ কথা বিস্তারিত আছে।"
+          },
+          {
+            "en": "Al-Qurtubi records two further explanations. One is that the word is really the plural, with its final nun dropped because the phrase is long. The other goes with ash-Sha'bi, who held that one person is meant, Muhammad ﷺ. The plural that follows is then, al-Qurtubi explains, the kind used for someone revered. So the same plural is read in two directions. Those who name the believers, he says, took those are the mindful as their evidence; on ash-Sha'bi's view it can honour one.",
+            "bn": "কুরতুবী আরও দুটি ব্যাখ্যা উল্লেখ করেন। একটি হলো, শব্দটি আসলে বহুবচনই, বাক্যাংশ লম্বা বলে শেষের নূন পড়ে গেছে। অন্যটি শাবীর মতের সঙ্গে চলে। তাঁর মতে উদ্দেশ্য একজনই, মুহাম্মাদ ﷺ। কুরতুবী বুঝিয়ে দেন, তখন পরের বহুবচনটি সম্মানের, যেমন শ্রদ্ধেয় একজনের কথা বলতে গিয়েও আরবিতে বহুবচন আনা হয়। একই বহুবচন তাই দুই দিকে পড়া হয়েছে। কুরতুবী বলেন, যাঁরা মুমিনদের কথা বলেন, তাঁরা তারাই মুত্তাকী কথাটিকে দলিল ধরেছেন। আর শাবীর মতে তা একজনের সম্মানেও হতে পারে।"
+          },
+          {
+            "en": "One disagreement stays open. At-Tabari finds it far from the plain sense to make the confirmer someone other than the bringer. Had that been meant, he argues, alladhi would have been repeated: he who brought the truth, and he who believed in it. It is said once, so both acts describe the same people. Against him on this point stand the reports that name two parties, from as-Suddi, Qatada and Ibn Zayd, and the one related from 'Ali (RA). Both sides are left here as they are.",
+            "bn": "একটি মতভেদ খোলাই থাকে। যিনি সত্য এনেছেন আর যিনি তা মেনেছেন, এ দুজনকে আলাদা ধরা তাবারীর কাছে সহজ অর্থ থেকে দূরের কথা। তাঁর যুক্তি, তা-ই উদ্দেশ্য হলে আল্লাযী শব্দটি দুবার আসত: যে সত্য নিয়ে এসেছে, আর যে তা সত্য বলে মেনেছে। শব্দটি এসেছে একবার, তাই দুটি কাজ একই মানুষদের। এ প্রশ্নে তাঁর বিপরীতে আছে দুই পক্ষের নাম নেওয়া বর্ণনাগুলো, সুদ্দী, কাতাদা ও ইবন যায়দ থেকে, আর আলী (রাঃ) থেকে আসা বর্ণনাটি। দুই দিকই এখানে যেমন আছে তেমন রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "True Words, Unbowed Heart",
+          "bn": "মুখে সত্য, মনে আপত্তি"
+        },
+        "p": [
+          {
+            "en": "Why name two acts, when one might seem enough? As-Sa'di answers that a person may bring the truth and yet not accept it, because he is arrogant, or because he looks down on the one who said it and brought it. So praise needs both, truthfulness and confirming. He then reads each as a sign. A person's truthfulness points to his knowledge and his justice. His confirming of the truth points to his humility and to his not being arrogant.",
+            "bn": "একটি কাজ বললেই যখন চলত মনে হয়, তখন দুটি কেন? সা'দী জবাব দেন: মানুষ সত্য নিয়ে আসতে পারে, অথচ নিজে তা না-ও মানতে পারে। কারণ হয়তো তার অহংকার, নয়তো যে কথাটা বলেছে ও এনেছে, তাকে সে তুচ্ছ ভাবে। তাই প্রশংসার জন্য দুটোই লাগে, সত্যবাদিতা আর সত্যকে মেনে নেওয়া। এরপর তিনি দুটিকেই চিহ্ন হিসেবে দেখেন। মানুষের সত্যবাদিতা তার জ্ঞান ও ইনসাফের প্রমাণ। আর সত্যকে মেনে নেওয়া তার বিনয়ের প্রমাণ, অহংকার না থাকার প্রমাণ।"
+          },
+          {
+            "en": "That second cause, contempt for the speaker, is easy to miss in ourselves. Someone can be well read, and honest in his own speech, and still stiffen when a correct word comes from a child, a rival or a person with less schooling. The examples are this article's; the fault is as-Sa'di's. A hadith on pride quoted in the reflection on 15:33 speaks of the same two things, turning from the truth and looking down on people. The truth I am asked to confirm will not always arrive in my own voice.",
+            "bn": "দ্বিতীয় কারণটি, যে বলছে তাকে তুচ্ছ ভাবা, নিজের মধ্যে সহজে চোখে পড়ে না। কেউ অনেক পড়াশোনা করেছে, নিজের কথায়ও সৎ। তবু ঠিক কথাটা কোনো শিশু, প্রতিদ্বন্দ্বী বা কম লেখাপড়া জানা মানুষের মুখে এলে সে শক্ত হয়ে যায়। উদাহরণগুলো এই প্রবন্ধের, কিন্তু দোষটা সা'দীরই ধরিয়ে দেওয়া। ১৫:৩৩-এর আলোচনায় অহংকার নিয়ে যে হাদীস আছে, তাতেও এই দুটি কথাই আসে: সত্য থেকে মুখ ফেরানো আর মানুষকে ছোট করে দেখা। যে সত্য আমাকে মানতে বলা হচ্ছে, তা সব সময় আমার নিজের গলায় আসবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Name They Are Given",
+          "bn": "যে নামে তাদের ডাকা হলো"
+        },
+        "p": [
+          {
+            "en": "Ula'ika humu l-muttaqun: those are the mindful. Ibn 'Abbas (RA), in the report at-Tabari and Ibn Kathir give, explains that they guarded themselves against shirk. At-Tabari's own gloss is longer: they feared Allah's punishment, and guarded themselves by affirming His oneness, disowning idols and rivals to Him, carrying out what He made obligatory and avoiding what is disobedience to Him. As-Sa'di shows why the title fits this verse in particular: all the qualities of taqwa go back to being true to the truth and confirming it.",
+            "bn": "উলাইকা হুমুল মুত্তাকূন: তারাই মুত্তাকী। তাবারী ও ইবন কাসীরের আনা বর্ণনায় ইবন আব্বাস (রাঃ) এর ব্যাখ্যা দেন, তারা শিরক থেকে বেঁচে থেকেছে। তাবারীর নিজের ব্যাখ্যা আরও লম্বা। তারা আল্লাহর শাস্তিকে ভয় করেছে, আর নিজেদের বাঁচিয়েছে তাঁর একত্ব মেনে, মূর্তি ও তাঁর সমকক্ষ বানানো সবকিছু থেকে সম্পর্ক ছিন্ন করে, তাঁর ফরজ আদায় করে এবং তাঁর নাফরমানি থেকে দূরে থেকে। বিশেষ করে এ আয়াতে নামটি কেন মানায়, সা'দী তা দেখিয়ে দেন: তাকওয়ার সব গুণ শেষ পর্যন্ত সত্যে অটল থাকা আর সত্যকে মেনে নেওয়ার কাছেই ফিরে আসে।"
+          },
+          {
+            "en": "The verse praises a description. It gives nobody leave to announce himself as the one it means, to rule a living person or community out of it, or to turn the reported names into a quarrel between Muslims. What it leaves is two questions for an ordinary day. Is what I say and do true? And when something true comes from someone I would rather not hear, do I accept it? Mujahid's people arrive saying, we followed what is in it, and words like those are earned here.",
+            "bn": "আয়াতটি প্রশংসা করে একটি গুণের। নিজেকে এর উদ্দেশ্য বলে ঘোষণা করার অনুমতি এ আয়াত কাউকে দেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়কে এর বাইরে বলে রায় দেওয়ার, কিংবা বর্ণিত নামগুলো নিয়ে মুসলিমদের মধ্যে ঝগড়া বাধানোর অনুমতিও দেয় না। এটি রেখে যায় রোজকার দিনের জন্য দুটি প্রশ্ন। আমি যা বলি আর করি, তা কি সত্য? আর যার কথা শুনতে ইচ্ছে করে না, তার মুখে সত্য এলে আমি কি মেনে নিই? মুজাহিদের বর্ণনার মানুষেরা এসে বলবে: এতে যা আছে আমরা তা মেনে চলেছি। এমন কথা বলার যোগ্যতা অর্জন করতে হয় এখানেই।"
+          }
+        ]
+      }
+    ]
+  },
   "39:34": {
     "sections": [
       {

@@ -76041,6 +76041,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not count on Allah's gifts while turning from His signs; answer Him first, pay what you owe today, and keep your hopes humble.",
     "lessonBn": "আল্লাহর নিদর্শন থেকে মুখ ফিরিয়ে তাঁর দানের হিসাব কষবেন না। আগে তাঁর ডাকে সাড়া দিন, যার যা পাওনা আজই মিটিয়ে দিন, আর আশা রাখুন বিনয়ের সঙ্গে।"
+  },
+  "39:33": {
+    "reflectionEn": "The verse before described someone who lied about Allah and refused the truth when it came. Now comes the opposite: someone who brings the truth and accepts it too. I notice there are two acts here, not one. I can say true things and still turn stiff when a true word reaches me from somebody I do not like, or somebody I think knows less than I do. Speaking the truth asks me to be honest. Accepting it asks me to lower my pride. Allah calls the people who join the two mindful of Him. I do not get to hand that title to myself, or to keep it from anyone else. I can only ask what I did with the last true thing I was told.",
+    "reflectionBn": "আগের আয়াতে ছিল এমন একজন, যে আল্লাহর নামে মিথ্যা বলেছে আর সত্য কাছে এলে ফিরিয়ে দিয়েছে। এবার এল তার উল্টো মানুষটি: সে সত্য নিয়ে আসে, আবার সত্যকে মেনেও নেয়। খেয়াল করি, এখানে কাজ একটা নয়, দুটো। আমি নিজে সত্য কথা বলতে পারি, অথচ যাকে পছন্দ করি না বা যাকে আমার চেয়ে কম জানে বলে ভাবি, তার মুখে সত্য শুনলে মনটা শক্ত হয়ে যায়। সত্য বলতে লাগে সততা। সত্য মানতে লাগে অহংকার নামিয়ে রাখা। যারা দুটোকে মেলায়, আল্লাহ তাদের মুত্তাকী বলেছেন। এ নাম আমি নিজেকে দিতে পারি না, অন্য কারও কাছ থেকে কেড়েও নিতে পারি না। শুধু নিজেকে জিজ্ঞেস করতে পারি: শেষবার যে সত্য কথাটা আমাকে বলা হয়েছিল, সেটা নিয়ে আমি কী করেছি?",
+    "pointsEn": [
+      "Whose voice makes it hardest for me to accept something true, and why?",
+      "Is there a truth I repeat to other people but have not yet accepted for myself?",
+      "When I pass on something about my religion, how carefully do I check that it is so?",
+      "What is one verse I know well that my day does not yet show?",
+      "When I was last corrected, did I look at the words or at the person who said them?"
+    ],
+    "pointsBn": [
+      "কার মুখে শুনলে সত্য কথা মেনে নেওয়া আমার জন্য সবচেয়ে কঠিন হয়, আর কেন?",
+      "এমন কোনো সত্য কি আছে, যা অন্যদের বারবার বলি, অথচ নিজে এখনো মেনে নিইনি?",
+      "দ্বীনের কোনো কথা অন্যকে বলার আগে সেটা ঠিক কি না, কতটা যত্ন করে যাচাই করি?",
+      "এমন কোন আয়াত আমার ভালো করে জানা, অথচ আমার সারা দিনের কাজে তার ছাপ এখনো নেই?",
+      "শেষবার কেউ যখন আমার ভুল ধরিয়ে দিল, আমি কি কথাটার দিকে তাকিয়েছিলাম, নাকি কে বলল তার দিকে?"
+    ],
+    "lessonEn": "Be truthful in what you say and do, and accept the truth when it reaches you, whoever brings it: Allah calls those who join the two the mindful.",
+    "lessonBn": "কথায় ও কাজে সত্যনিষ্ঠ থাকুন, আর সত্য যার মুখেই আসুক, মেনে নিন: যারা এ দুটোকে মেলায়, আল্লাহ তাদেরই মুত্তাকী বলেছেন।"
   }
 };
 
