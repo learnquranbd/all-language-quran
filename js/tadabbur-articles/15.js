@@ -2551,6 +2551,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "Clay First, Then Fire",
+          "bn": "আগে মাটির কথা, তারপর আগুন"
+        },
+        "p": [
+          {
+            "en": "Wal-janna khalaqnahu min qablu min nari s-samum: and al-jann, We created him before, from the fire of the samum. 15:26 has just said what man was made from, ringing clay of altered dark mud. This verse sets a second creation beside it with the same verb, khalaqna, We created. Man is told of first, yet al-jann was made first, and the verse says so itself with min qabl, before.",
+            "bn": "ওয়াল জান্না খালাকনাহু মিন কাবলু মিন নারিস সামূম: আর আল-জান্নকে আমি সৃষ্টি করেছি আগেই, সামূমের আগুন থেকে। মানুষ কী দিয়ে তৈরি, ১৫:২৬ এইমাত্র তা বলেছে: বদলে যাওয়া কালো কাদার ঠনঠনে মাটি। এ আয়াত তার পাশে বসায় আরেক সৃষ্টিকে, একই ক্রিয়া দিয়ে: খালাকনা, আমি সৃষ্টি করেছি। বলার সময় মানুষের কথা আগে এসেছে, কিন্তু সৃষ্টিতে আল-জান্নই আগে। সে কথা আয়াত নিজেই জানিয়ে দেয় 'মিন কাবলু' বলে, মানে আগে।"
+          },
+          {
+            "en": "No story has begun yet. Seven Arabic words give a name, a Maker, a time and a material, and the scene with the angels opens only in 15:28. The commentators' notes gather round three questions: before whom, who al-jann is, and what sort of fire this is. The words for clay are treated under 15:26, and marij, the word used for the fire in 55:15, under that verse.",
+            "bn": "কাহিনি এখনো শুরু হয়নি। সাতটি আরবি শব্দে আছে একটি নাম, একজন স্রষ্টা, একটি সময় আর একটি উপাদান। ফেরেশতাদের দৃশ্য খুলবে ১৫:২৮ আয়াতে গিয়ে। তাফসীরকারদের আলোচনা ঘোরে তিনটি প্রশ্নকে ঘিরে: কার আগে, আল-জান্ন কে, আর এ কেমন আগুন। মাটির শব্দগুলোর আলোচনা আছে ১৫:২৬ আয়াতে। আর ৫৫:১৫ আয়াতে এই আগুনের জন্য যে শব্দ এসেছে, মারিজ, তার আলোচনা সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Adam, With No Date",
+          "bn": "আদমের আগে, কিন্তু কত আগে?"
+        },
+        "p": [
+          {
+            "en": "On the first question the commentaries read here speak with one voice. At-Tabari and Ibn Kathir gloss min qabl as before man. Al-Qurtubi, as-Sa'di and the Muyassar say before the creation of Adam (AS), and al-Qurtubi adds the same from al-Hasan. None of them gives a number of years, or an account of what filled the gap. The verse gives an order and leaves the distance unstated.",
+            "bn": "প্রথম প্রশ্নে এখানে দেখা তাফসীরগুলোর উত্তর এক। তাবারী ও ইবন কাসীর 'মিন কাবলু'র অর্থ করেন মানুষের আগে। কুরতুবী, সা'দী ও মুয়াসসার বলেন, আদম (আঃ)-কে সৃষ্টির আগে। হাসান থেকেও কুরতুবী একই কথা আনেন। তবে কত বছর আগে, কিংবা মাঝের সময়টায় কী ছিল, সে কথা কেউ বলেননি। আয়াত শুধু ক্রমটা জানায়, মাঝের দূরত্ব না বলাই থেকে যায়।"
+          },
+          {
+            "en": "Qatada, in at-Tabari, follows the order to its consequence. Iblis was created before Adam (AS), and Adam was the last of the creation to be made. Then Iblis envied him the honour Allah had given him, and said: I am of fire, and this one is of clay. Qatada adds: the prostration was for Adam, and the obedience was for Allah. A small word about time becomes the background to an envy. The refusal is treated under 15:31 and 15:33.",
+            "bn": "তাবারীর বর্ণনায় কাতাদা এই ক্রমের পরিণতি পর্যন্ত যান। তিনি বলেন, ইবলীসকে সৃষ্টি করা হয়েছে আদম (আঃ)-এর আগে, আর আদমকে সৃষ্টি করা হয়েছে সব সৃষ্টির শেষে। তারপর আল্লাহ তাঁকে যে সম্মান দিলেন, তা দেখে ইবলীস হিংসা করল। বলল, আমি আগুনের, আর এ মাটির। কাতাদা আরও বলেন: সাজদা ছিল আদমের জন্য, আর আনুগত্য ছিল আল্লাহর জন্য। সময়ের ছোট্ট একটি শব্দ এভাবে হয়ে ওঠে এক হিংসার পটভূমি। সেই অস্বীকৃতির আলোচনা আছে ১৫:৩১ ও ১৫:৩৩ আয়াতে।"
+          },
+          {
+            "en": "Al-Qurtubi also brings a narration here, from Sahih Muslim (2611), which Anas (RA) relates from the Messenger of Allah ﷺ. In sense: after Adam (AS) had been given his form in the Garden and left as long as Allah willed, Iblis went round him to see what he was, found him hollow, and knew that this creature would not have full hold of himself. The wording is given under 38:71. Al-Qurtubi does not say why he cites it here, but it shows Iblis present while Adam was still only a form.",
+            "bn": "কুরতুবী এখানে সহীহ মুসলিমের একটি হাদীসও আনেন (২৬১১), যা আনাস (রাঃ) বর্ণনা করেছেন আল্লাহর রাসূল ﷺ থেকে। মর্মটা এই: জান্নাতে আদম (আঃ)-কে আকৃতি দেওয়ার পর আল্লাহ যত দিন চাইলেন তাঁকে সেভাবেই রেখে দিলেন। ইবলীস তাঁর চারপাশে ঘুরে দেখতে লাগল জিনিসটা কী। ভেতরটা ফাঁপা দেখে সে বুঝল, এ সৃষ্টি নিজেকে পুরোপুরি ধরে রাখতে পারবে না। হাদীসের ভাষ্য দেওয়া আছে ৩৮:৭১ আয়াতের আলোচনায়। কেন এখানে আনলেন, কুরতুবী তা বলেননি। তবে এতে দেখা যায়, আদম যখন কেবল একটি আকৃতি, ইবলীস তখনই উপস্থিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Iblis, or Another Ancestor",
+          "bn": "ইবলীস, নাকি অন্য কোনো আদিপিতা"
+        },
+        "p": [
+          {
+            "en": "Who is al-jann? At-Tabari says in his own voice that al-jann here means Iblis, the father of the jinn, and then cites Qatada. Al-Qurtubi reports the same from al-Hasan. As-Sa'di and the Muyassar both write: the father of the jinn, that is, Iblis. On the word itself, al-Qurtubi says he was called jann because he is hidden from the eyes. Ibn Kathir's Arabic comment does not say who is meant.",
+            "bn": "আল-জান্ন কে? তাবারী নিজের ভাষায় বলেন, এখানে আল-জান্ন বলতে বোঝানো হয়েছে ইবলীসকে, যে জিনদের পিতা। তারপর তিনি কাতাদার কথা আনেন। কুরতুবী হাসান থেকে একই কথা বর্ণনা করেন। সা'দী ও মুয়াসসার দুজনেই লেখেন: জিনদের পিতা, অর্থাৎ ইবলীস। শব্দটি নিয়ে কুরতুবী বলেন, চোখের আড়ালে থাকে বলেই তার নাম জান্ন। ইবন কাসীর তাঁর আরবি আলোচনায় কাকে বোঝানো হয়েছে, সে কথায় যাননি।"
+          },
+          {
+            "en": "Al-Baghawi sets out more than one answer. He opens with Ibn 'Abbas (RA): he is the father of the jinn, as Adam (AS) is the father of mankind. No name is given in that report. Next comes Qatada: he is Iblis. Then, under it is said, a third: al-jann is the father of the jinn, and Iblis is the father of the devils. That last view parts two figures whom the others join. Al-Baghawi does not choose, and neither does this article.",
+            "bn": "বাগাভী একাধিক উত্তর সাজিয়ে দেন। শুরু করেন ইবন আব্বাস (রাঃ)-এর কথা দিয়ে: সে জিনদের পিতা, যেমন আদম (আঃ) মানুষের পিতা। এ বর্ণনায় কোনো নাম নেই। এরপর কাতাদার কথা: সে ইবলীস। তারপর 'বলা হয়' কথাটি দিয়ে তৃতীয় একটি মত: আল-জান্ন হলো জিনদের পিতা, আর ইবলীস হলো শয়তানদের পিতা। অন্যরা যাকে একজন ধরেছেন, এই শেষ মতে সে দুজন আলাদা সত্তা। বাগাভী এগুলোর মধ্যে কোনোটি বেছে নেননি, এ লেখাও নিচ্ছে না।"
+          },
+          {
+            "en": "Straight after this al-Baghawi notes that among the jinn there are Muslims and disbelievers, and that they live and die. In the Qur'an the jinn say as much of themselves: among us are the righteous, and among us are those below that (72:11). So even on the reading that al-jann is Iblis, his refusal is his own and is no verdict on a whole kind. These texts describe him and his act. The verse licenses nothing against any living person or community, and lets nobody call another human being a devil.",
+            "bn": "এর ঠিক পরেই বাগাভী জানান, জিনদের মধ্যে মুসলিমও আছে, কাফিরও আছে, আর তারা বাঁচে ও মরে। কুরআনে জিনেরা নিজেদের সম্পর্কে এমন কথাই বলে: আমাদের মধ্যে নেককার আছে, আবার তার চেয়ে নিচের স্তরেরও আছে (৭২:১১)। কাজেই আল-জান্ন বলতে ইবলীসকে ধরলেও তার অস্বীকৃতির দায় তার নিজের। গোটা জাতির উপর তা কোনো রায় নয়। এসব লেখায় ইবলীস আর তার কাজের কথাই বলা হয়েছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, কোনো মানুষকে শয়তান বলে ডাকার অধিকারও কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heat That Enters the Pores",
+          "bn": "যে তাপ লোমকূপ দিয়ে ঢোকে"
+        },
+        "p": [
+          {
+            "en": "Samum belongs to the language of weather. Al-Qurtubi defines it as the hot wind, a feminine noun whose plural is sama'im; a day struck by it is called masmum, and at-Tabari gives the verb, samma yawmuna, our day turned scorching. Al-Qurtubi relays from al-Qushayri why it has the name: it enters the masamm, the pores of the body. Al-Baghawi builds that into his definition: a hot wind that enters a person's pores and kills him.",
+            "bn": "সামূম আবহাওয়ার ভাষার শব্দ। কুরতুবী এর অর্থ করেন গরম হাওয়া। শব্দটি স্ত্রীবাচক, বহুবচনে সামায়িম। যে দিনটায় এই হাওয়া লাগে, তাকে বলে মাসমূম। তাবারী ক্রিয়াটিও দেন: সাম্মা ইয়াওমুনা, আমাদের দিনটা ঝলসানো গরম হয়ে উঠল। নামের একটি কারণ কুরতুবী আনেন কুশাইরী থেকে: এ হাওয়া শরীরের 'মাসাম্ম' অর্থাৎ লোমকূপ দিয়ে ঢোকে। বাগাভীর সংজ্ঞাতেই কথাটা আছে: এমন গরম হাওয়া, যা মানুষের লোমকূপ দিয়ে ঢুকে তাকে মেরে ফেলে।"
+          },
+          {
+            "en": "At-Tabari says the people of interpretation differed over what nar as-samum means. Some took it as the hot samum that kills, which he brings from Ibn 'Abbas (RA) by two chains. In both, Ibn 'Abbas joins to it words from the parable in 2:266, where a whirlwind with fire in it burns a garden. Al-Qurtubi and Ibn Kathir carry the same gloss. So a fire nobody has seen is explained by a wind people knew on their skin.",
+            "bn": "তাবারী বলেন, 'নারুস সামূম'-এর অর্থ নিয়ে তাফসীরকারদের মধ্যে মতভেদ হয়েছে। কেউ বলেছেন, এ সেই গরম সামূম, যা প্রাণ কেড়ে নেয়। ইবন আব্বাস (রাঃ) থেকে দুটি সনদে তিনি এ কথা আনেন। দুটিতেই ইবন আব্বাস (রাঃ) এর সঙ্গে জুড়ে দেন ২:২৬৬ আয়াতের উপমার কথা, যেখানে আগুনভরা ঘূর্ণিঝড় এসে একটি বাগান পুড়িয়ে দেয়। কুরতুবী ও ইবন কাসীরও তাঁর থেকে এ অর্থ বর্ণনা করেন। এভাবে পড়লে যে আগুন কেউ দেখেনি, তা বোঝানো হচ্ছে এমন হাওয়া দিয়ে, যা মানুষ নিজের চামড়ায় টের পেয়েছে।"
+          },
+          {
+            "en": "Others, at-Tabari continues, said it means the flame of fire, and he cites ad-Dahhak. Ibn Kathir has reports from Ibn 'Abbas (RA) that al-jann was made from the flame of fire, or from the best of it, and a word from 'Amr ibn Dinar: from the fire of the sun. Al-Baghawi lists, under it is said, the fire of Jahannam. Al-Qurtubi also relays from Ibn 'Abbas a fire without smoke, as the Muyassar has it. As-Sa'di says only: intensely hot fire. At-Tabari states no preference here.",
+            "bn": "তাবারী এরপর জানান, অন্যরা বলেছেন এর মানে আগুনের শিখা, আর দাহহাকের কথা আনেন। ইবন কাসীরের কাছে ইবন আব্বাস (রাঃ) থেকে বর্ণনা আছে যে আল-জান্নকে বানানো হয়েছে আগুনের শিখা থেকে, কিংবা আগুনের সেরা অংশ থেকে। আমর ইবন দীনার থেকে আছে: সূর্যের আগুন থেকে। বাগাভী 'বলা হয়' দিয়ে জাহান্নামের আগুনের কথাও লেখেন। কুরতুবী ইবন আব্বাস (রাঃ) থেকে ধোঁয়াহীন আগুনের কথাও আনেন। মুয়াসসারও তা-ই বলে। সা'দী শুধু বলেন: প্রচণ্ড গরম আগুন। কোনটি তাঁর পছন্দ, তাবারী এখানে তা বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Wind of Night or Day",
+          "bn": "এ হাওয়া রাতের, না দিনের"
+        },
+        "p": [
+          {
+            "en": "Even the hour of this wind is disputed. At-Tabari and Ibn Kathir report two views: that the samum blows by night and by day, or that the samum belongs to the night and the harur to the day. Al-Baghawi reports the reverse: samum by day, harur by night. Abu 'Ubayda, in al-Qurtubi, agrees but adds that each may come at the other's time. Nobody here closes the question.",
+            "bn": "এ হাওয়া কখন বয়, তা নিয়েও মতভেদ আছে। তাবারী ও ইবন কাসীর দুটি মত আনেন। একটি মতে সামূম রাতেও বয়, দিনেও বয়। অন্য মতে সামূম রাতের, আর হারূর দিনের। বাগাভী আনেন ঠিক উল্টোটা: সামূম দিনে, হারূর রাতে। কুরতুবীর বর্ণনায় আবু উবায়দাও তা-ই বলেন, তবে যোগ করেন, একটির সময়ে অন্যটিও আসতে পারে। এখানে কেউ প্রশ্নটির ইতি টানেননি।"
+          },
+          {
+            "en": "The word returns in 52:27, where the people of the Garden thank Allah for guarding them from the punishment of the samum, and in 56:42, where it stands beside scalding water. In both it is something suffered. Here it is a material, and the verse threatens nobody with it. When commentators gloss the samum as a heat that kills, they are describing a wind, not a power the jinn hold over people.",
+            "bn": "শব্দটি আবার আসে ৫২:২৭ আয়াতে, যেখানে জান্নাতবাসীরা আল্লাহর শোকর করে যে তিনি তাদের সামূমের আযাব থেকে বাঁচিয়েছেন। আসে ৫৬:৪২ আয়াতেও, ফুটন্ত পানির পাশে। দুই জায়গাতেই এ এমন কিছু, যা ভোগ করতে হয়। এখানে এ কেবল উপাদানের নাম, আয়াত তা দিয়ে শ্রোতাকে কোনো ভয় দেখায় না। তাফসীরকারেরা যখন সামূমকে প্রাণঘাতী তাপ বলেন, তখন তাঁরা একটা হাওয়ার বর্ণনা দেন, মানুষের উপর জিনদের কোনো ক্ষমতার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Companion's One in Seventy",
+          "bn": "সাহাবীর মুখে সত্তরের এক ভাগ"
+        },
+        "p": [
+          {
+            "en": "One report compares that fire with the heat we know. At-Tabari gives it through Abu Ishaq, who heard from a sick man he was visiting what that man had heard from 'Abdullah: this samum is one part of seventy parts of the samum from which al-jann came; then he recited this verse. Ibn Kathir, citing at-Tayalisi, names the Companion in full, 'Abdullah ibn Mas'ud (RA). Al-Qurtubi words it otherwise: the fire of the samum from which Allah created al-jann is one part of seventy parts of the fire of Jahannam.",
+            "bn": "একটি বর্ণনা সেই আগুনকে মিলিয়ে দেখে আমাদের চেনা তাপের সঙ্গে। তাবারী সনদসহ আনেন আবু ইসহাক থেকে। তিনি এক অসুস্থ মানুষকে দেখতে গিয়ে তাঁর মুখে শোনেন আবদুল্লাহর কাছ থেকে শোনা এই কথা: যে সামূম থেকে আল-জান্ন এসেছে, আমাদের এই সামূম তার সত্তর ভাগের এক ভাগ। তারপর তিনি এ আয়াত পড়েন। ইবন কাসীর তায়ালিসীর বরাতে সাহাবীর পুরো নাম বলেন: আবদুল্লাহ ইবন মাসউদ (রাঃ)। কুরতুবীর ভাষ্য ভিন্ন: সামূমের যে আগুন থেকে আল্লাহ আল-জান্নকে সৃষ্টি করেছেন, তা জাহান্নামের আগুনের সত্তর ভাগের এক ভাগ।"
+          },
+          {
+            "en": "The two wordings measure different things: the first sets our wind against that fire, the second sets that fire against Hell. Both are given as a Companion's statement, not as words of the Prophet ﷺ, and these commentators do not grade it. A report in Sahih al-Bukhari (3265) has the same fraction for another pair, the fire people light and the Fire of Jahannam; its wording is under 56:73. The commentaries read here do not bring it on this verse, so it does not settle which wording is right.",
+            "bn": "দুই ভাষ্যের মাপ দুই জিনিসের। প্রথমটি আমাদের হাওয়াকে মাপে সেই আগুনের সঙ্গে, দ্বিতীয়টি সেই আগুনকে মাপে জাহান্নামের সঙ্গে। দুটিই এসেছে সাহাবীর কথা হিসেবে, নবী ﷺ-এর বাণী হিসেবে নয়। এই তাফসীরকারেরা এর মান নিয়ে কিছু বলেননি। সহীহ বুখারীর একটি হাদীসে (৩২৬৫) একই ভগ্নাংশ আছে অন্য এক জোড়া নিয়ে: মানুষের জ্বালানো আগুন আর জাহান্নামের আগুন। তার ভাষ্য আছে ৫৬:৭৩ আয়াতের আলোচনায়। এখানে দেখা তাফসীরগুলো এ আয়াতে সেটি আনেনি, তাই কোন ভাষ্যটি ঠিক, তা দিয়ে সে ফয়সালা করা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Qurtubi Asks for a Chain",
+          "bn": "কুরতুবী সনদ চাইলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari also transmits, through ad-Dahhak, a longer report from Ibn 'Abbas (RA). In it Iblis belonged to a tribe among the angels who were called al-jinn and were created from the fire of the samum, while the jinn mentioned in the Qur'an were created from marij of fire. Al-Baghawi and al-Qurtubi relay it too, and al-Baghawi's version ends by saying the angels were created from light. On this report samum and marij are two fires, for two groups.",
+            "bn": "দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে তাবারী আরেকটু লম্বা একটি বর্ণনাও আনেন। তাতে আছে, ইবলীস ছিল ফেরেশতাদের এক গোত্রের, যাদের বলা হতো আল-জিন, আর তাদের সৃষ্টি সামূমের আগুন থেকে। কুরআনে যে জিনদের কথা এসেছে, তাদের সৃষ্টি আগুনের মারিজ থেকে। বাগাভী ও কুরতুবীও এটি বর্ণনা করেন। বাগাভীর ভাষ্যের শেষে আছে, ফেরেশতাদের সৃষ্টি নূর থেকে। এ বর্ণনা ধরলে সামূম আর মারিজ দুটি আলাদা আগুন, দুটি আলাদা দলের জন্য।"
+          },
+          {
+            "en": "Al-Qurtubi does not let it pass. This is open to question, he writes, for it needs a chain that leaves no room for excuse, since such a thing is not said on the basis of opinion. Then he cites Sahih Muslim (2996), from 'A'isha (RA). In sense, the Messenger of Allah ﷺ said that the angels were created from light, al-jann from marij of fire, and Adam (AS) from what had been described to the listeners. The full wording is under 55:15. Al-Qurtubi argues that the words about the angels are general, covering all of them, and ends: Allah knows best.",
+            "bn": "কুরতুবী কথাটা এমনি ছেড়ে দেন না। তিনি লেখেন, এতে আপত্তির জায়গা আছে। এর জন্য এমন সনদ লাগবে, যার পরে আর ওজর চলে না, কারণ এ ধরনের কথা নিজের মত থেকে বলা যায় না। তারপর তিনি আনেন সহীহ মুসলিমের হাদীস (২৯৯৬), আয়েশা (রাঃ) থেকে। মর্মটা এই: আল্লাহর রাসূল ﷺ বলেছেন, ফেরেশতাদের সৃষ্টি নূর থেকে, আল-জান্নের সৃষ্টি আগুনের মারিজ থেকে, আর আদম (আঃ)-এর সৃষ্টি তা থেকে, যার বর্ণনা শ্রোতাদের দেওয়া হয়েছে। পুরো ভাষ্য আছে ৫৫:১৫ আয়াতের আলোচনায়। কুরতুবীর যুক্তি, ফেরেশতাদের কথাটি এখানে ব্যাপক, সব ফেরেশতাকেই ধরে। শেষে তিনি বলেন, আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Ibn Kathir brings the same hadith without that argument, and at-Tabari passes the report on without comment. Whether Iblis was ever of the angels is a long discussion, told under 2:34 and 18:50. What I can take away is al-Qurtubi's question. A claim about the unseen, even one that reached him under a great name, had to show how it was known.",
+            "bn": "ইবন কাসীর এ আয়াতে একই হাদীস আনেন, তবে ওই যুক্তি দেন না। তাবারী বর্ণনাটি তুলে দেন কোনো মন্তব্য ছাড়াই। ইবলীস কখনো ফেরেশতাদের একজন ছিল কি না, সে আলোচনা দীর্ঘ। তা আছে ২:৩৪ ও ১৮:৫০ আয়াতে। এখান থেকে সঙ্গে নেওয়ার মতো জিনিস হলো কুরতুবীর তোলা প্রশ্নটা। গায়েবের একটি দাবি তাঁর কাছে এসেছিল বড় এক নামের সঙ্গে। তবু তিনি জানতে চেয়েছেন, কথাটা জানা গেল কীভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earlier Does Not Mean Higher",
+          "bn": "আগে আসা মানেই বড় হওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment with the verse's purpose: to draw attention to the honour of Adam (AS), the goodness of his element and the purity of his origin. The verse speaks of fire, and he hears in it the honour of clay. 15:26 looks at that honour from the clay's side. Here the word before sharpens it. Al-jann had come first, and the prostration commanded in 15:29 was for Adam, who came after.",
+            "bn": "ইবন কাসীর এ আয়াতের আলোচনা শেষ করেন এর উদ্দেশ্য বলে: আদম (আঃ)-এর মর্যাদা, তাঁর উপাদানের উৎকর্ষ আর তাঁর মূলের পবিত্রতার দিকে দৃষ্টি ফেরানো। আয়াত বলছে আগুনের কথা, অথচ তিনি এর ভেতরে শুনছেন মাটির মানুষটির সম্মান। সে সম্মানকে মাটির দিক থেকে দেখা হয়েছে ১৫:২৬ আয়াতে। এখানে 'আগে' শব্দটি তাতে নতুন মাত্রা যোগ করে। আল-জান্ন এসেছিল আগে, কিন্তু ১৫:২৯ আয়াতে যে সাজদার হুকুম, তা হলো আদমের জন্য, যিনি এলেন পরে।"
+          },
+          {
+            "en": "Most of us know some version of this. The senior colleague sees a newcomer praised. A family that has prayed in one mosque for years finds a new face on the committee. I was here before you is often true, and can still be the first step towards something ugly. Qatada's sentence offers a way down: the obedience was for Allah. If honour is His to give, then what He gives to someone else has not been taken from me.",
+            "bn": "এ অভিজ্ঞতা কোনো না কোনোভাবে আমাদের প্রায় সবার চেনা। পুরোনো সহকর্মী দেখেন, নতুন একজন প্রশংসা পাচ্ছে। বহু বছর ধরে এক মসজিদে নামায পড়া পরিবার দেখে, কমিটিতে এসেছে নতুন মুখ। 'আমি তোমার আগে এসেছি' কথাটা অনেক সময় সত্যি। তবু সেখান থেকেই কুৎসিত কিছুর শুরু হতে পারে। নেমে আসার পথ দেখায় কাতাদার কথাটি: আনুগত্য ছিল আল্লাহর জন্য। সম্মান যদি তাঁরই দেওয়ার জিনিস হয়, তাহলে অন্যকে তিনি যা দিলেন, তা আমার কাছ থেকে কেড়ে নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Dread Nor Rumour",
+          "bn": "ভয়ও নয়, গুজবও নয়"
+        },
+        "p": [
+          {
+            "en": "Some of these entries carry further reports, about the kinds of jinn and about thunderbolts. They are not presented as the Prophet's ﷺ words, and are not retold here. The verse is briefer and steadier: Allah created al-jann, from a stated material. 51:56 gives the jinn and mankind a single purpose, to worship Him. That makes both servants, and leaves no creature to be feared as though it stood beside Him.",
+            "bn": "এসব আলোচনার কোনো কোনোটিতে আরও কিছু বর্ণনা আছে, জিনদের রকমফের নিয়ে, বজ্রপাত নিয়ে। সেগুলো নবী ﷺ-এর বাণী হিসেবে আনা হয়নি। এখানে সেগুলো শোনানো হলো না। আয়াতের কথা আরও সংক্ষিপ্ত, আরও স্থির: আল্লাহ আল-জান্নকে সৃষ্টি করেছেন, নির্দিষ্ট উপাদান থেকে। ৫১:৫৬ আয়াতে জিন ও মানুষের উদ্দেশ্য একটাই: তাঁর ইবাদত। তাতে দুই জাতিই দাঁড়ায় এক কাতারে, বান্দা হিসেবে। কোনো সৃষ্টিকে এমন ভয় পাওয়ার জায়গা আর থাকে না, যেন সে আল্লাহর পাশে দাঁড়িয়ে আছে।"
+          },
+          {
+            "en": "A few habits follow, as suggestions, not rulings. When a tale about the jinn reaches me, I can ask al-Qurtubi's question before I pass it on. When my heart is uneasy, I can do what 7:200 teaches for the whisper of Satan, and seek refuge in Allah. And when someone near me is ill or troubled, I can give them company, du'a and a doctor's care, and add no rumour about unseen causes to what they carry.",
+            "bn": "এ থেকে কয়েকটা অভ্যাসের কথা মনে আসে। এগুলো পরামর্শ, কোনো ফতোয়া নয়। জিনের কোনো গল্প কানে এলে, অন্যকে বলার আগে কুরতুবীর প্রশ্নটা করে নিতে পারি। মন অস্থির হলে শয়তানের কুমন্ত্রণার বেলায় ৭:২০০ আয়াত যা শেখায় তা-ই করতে পারি: আল্লাহর কাছে আশ্রয় চাইতে পারি। আর কাছের কেউ অসুস্থ বা পেরেশান হলে তাকে সঙ্গ দিতে পারি, তার জন্য দোয়া করতে পারি, ডাক্তার দেখাতে পারি। সে যে বোঝা বইছে, তার উপর অদৃশ্য কারণের গুজব চাপাব না।"
+          },
+          {
+            "en": "The verse is not a supplication, but a composed du'a in its spirit, not a transmitted one, might run: O Allah, You made those who came before me and those who will come after me. Keep me from envy of anyone You honour, from pride in anything I was made with, and from fearing what You made more than I fear You. Then 15:28 turns to the angels, and the one who came later is announced.",
+            "bn": "আয়াতটি নিজে দোয়া নয়। তবে এর ভাব থেকে নিজের ভাষায় একটি দোয়া করা যায়, যা কোনো হাদীসে বর্ণিত নয়: হে আল্লাহ, আমার আগে যারা এসেছে আর পরে যারা আসবে, সবাইকে আপনিই বানিয়েছেন। আপনি যাকে সম্মান দেন, তাকে হিংসা করা থেকে আমাকে বাঁচান। যা দিয়ে আমাকে গড়েছেন, তা নিয়ে অহংকার থেকে বাঁচান। আর আপনার কোনো সৃষ্টিকে যেন আপনার চেয়ে বেশি ভয় না করি। এরপর সূরা ফেরে ফেরেশতাদের দিকে, ১৫:২৮ আয়াতে, যেখানে পরে আসা সেই সৃষ্টির ঘোষণা শোনা যাবে।"
+          }
+        ]
+      }
+    ]
+  },
   "15:28": {
     "sections": [
       {

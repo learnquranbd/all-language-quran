@@ -78541,6 +78541,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Judge a thing by whether it is true, not by who reached it before you, and never run down a good you missed when you can still walk towards it.",
     "lessonBn": "কে আগে পৌঁছেছে তা দেখে নয়, কথাটা সত্য কি না তা দেখে বিচার করুন। আর যে ভালো জিনিস হাতছাড়া হয়েছে তার নিন্দা না করে সেদিকে হাঁটুন, পথ এখনো খোলা।"
+  },
+  "15:27": {
+    "reflectionEn": "There was a creation before us. The verse says so in one small phrase, min qabl, before, and names what it was made from: the fire of a scorching wind. We came later, from clay. If coming first made anyone great, the first had the better claim, yet in this story the honour goes to the newcomer, and the one who boasted of his fire is sent away. The unseen ones are creatures, made by Allah as I was made. So I need not fear them as if they held power of their own, nor chase stories about them. The harder question sits closer to home. When someone arrives after me and is honoured, in my family, my work or my mosque, what does my heart do?",
+    "reflectionBn": "আমাদের আগেও সৃষ্টি ছিল। আয়াত তা জানায় ছোট্ট একটি কথায়, মিন কাবলু, মানে আগে। সেই সৃষ্টির উপাদানও বলে দেয়: ঝলসানো গরম হাওয়ার আগুন। আমরা এসেছি পরে, মাটি থেকে। আগে আসাই যদি বড় হওয়ার কারণ হতো, তাহলে প্রথমজনের দাবিই জোরালো ছিল। অথচ এ কাহিনিতে সম্মান পেল যে পরে এসেছে, আর নিজের আগুন নিয়ে যে বড়াই করল, তাকে বের করে দেওয়া হলো। যাদের আমরা দেখি না, তারাও সৃষ্টি, আমাকে যেমন আল্লাহ বানিয়েছেন, তাদেরও তিনিই বানিয়েছেন। তাই তাদের হাতে নিজস্ব কোনো ক্ষমতা আছে ভেবে ভয় পাওয়ার দরকার নেই, তাদের নিয়ে গল্পের পেছনে ছোটারও দরকার নেই। কঠিন প্রশ্নটা বরং ঘরের কাছের। পরিবারে, কাজে বা মসজিদে আমার পরে এসে কেউ যখন সম্মান পায়, আমার মনের ভেতর তখন কী ঘটে?",
+    "pointsEn": [
+      "Where in my life do I lean on having been there first, and what do I think it entitles me to?",
+      "Who came after me and was honoured, and have I been glad for them or quietly counting what I lost?",
+      "When I feel uneasy about what I cannot see, do I turn first to Allah, who made it, or to stories about it?",
+      "Before I pass on something about the unseen, do I ask where it came from?",
+      "Which gift of mine do I speak of as if I had made it myself?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন জায়গায় আমি 'আগে এসেছি' কথাটার উপর ভর করি, আর ভাবি এতে আমার কী কী পাওনা হয়?",
+      "আমার পরে এসে কে সম্মান পেয়েছে? আমি কি তার জন্য খুশি হয়েছি, নাকি চুপচাপ নিজের লোকসান গুনেছি?",
+      "যা দেখি না তা নিয়ে মনে অস্বস্তি হলে আমি আগে কার দিকে ফিরি: যিনি তা বানিয়েছেন সেই আল্লাহর দিকে, নাকি তা নিয়ে চালু গল্পের দিকে?",
+      "গায়েবের কোনো কথা অন্যকে বলার আগে আমি কি খোঁজ নিই, কথাটা এল কোথা থেকে?",
+      "আমার কোন নেয়ামতের কথা আমি এমনভাবে বলি, যেন ওটা আমি নিজেই বানিয়েছি?"
+    ],
+    "lessonEn": "Coming first does not make you better: be glad when Allah honours someone who came after you, and keep your fear and trust for Him who made all that is seen and unseen.",
+    "lessonBn": "আগে এসেছেন বলেই আপনি বড় নন। আপনার পরে আসা কাউকে আল্লাহ সম্মান দিলে খুশি হোন, আর ভয় ও ভরসা রাখুন তাঁরই উপর, যিনি দেখা-অদেখা সবকিছু বানিয়েছেন।"
   }
 };
 
