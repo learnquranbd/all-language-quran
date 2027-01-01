@@ -1623,6 +1623,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "Counting the Birds",
+          "bn": "পাখিদের খোঁজ নেওয়া"
+        },
+        "p": [
+          {
+            "en": "The ant has been heard, the prayer of 27:19 has been made, and the march goes on. Al-Qurtubi introduces this verse as something else that happened to Sulayman (AS) on the same journey. In Arabic it is twelve words: one act, wa-tafaqqada at-tayr, and he inspected the birds, then one question, why do I not see the hoopoe, or is he among the absent? The warning belongs to 27:21 and the bird's answer to 27:22. This verse stays with the moment of noticing.",
+            "bn": "পিঁপড়ার কথা শোনা হয়েছে, ২৭:১৯ আয়াতের দোয়াও করা হয়েছে, যাত্রা চলছে। কুরতুবী বলেন, একই সফরে সুলাইমান (আঃ)-এর জীবনে ঘটা আরেকটি ঘটনা এখানে বলা হচ্ছে। আরবিতে আয়াতটি ১২ শব্দের। আগে একটি কাজ, ওয়া তাফাক্কাদাত তাইর, তিনি পাখিদের খোঁজ নিলেন। তারপর একটি প্রশ্ন: হুদহুদকে দেখছি না কেন, নাকি সে অনুপস্থিতদের একজন? সতর্কবাণী আসে ২৭:২১ আয়াতে, পাখির জবাব ২৭:২২ আয়াতে। এ আয়াত থেমে আছে টের পাওয়ার মুহূর্তটিতে।"
+          },
+          {
+            "en": "Al-Qurtubi defines tafaqqud as seeking what is absent from you; al-Baghawi, as seeking what has been lost. Ma'arif al-Qur'an says it means to verify who is present and who is not. The same root is heard in 12:71 and 12:72, where Yusuf's brothers ask what is missing and are told, the king's cup. At-tayr, al-Qurtubi adds, is a collective noun: the birds as a kind and a company, who travelled with Sulayman and shaded him with their wings.",
+            "bn": "তাফাক্কুদ শব্দের সংজ্ঞায় কুরতুবী বলেন, যা আপনার সামনে নেই তা খোঁজা। বাগাভী বলেন, যা হারিয়েছে তা খোঁজা। মাআরিফুল কুরআনের ভাষায়, কে আছে আর কে নেই তা যাচাই করা। একই ধাতু শোনা যায় ১২:৭১ ও ১২:৭২ আয়াতে। সেখানে ইউসুফ (আঃ)-এর ভাইয়েরা জানতে চান কী হারিয়েছে, জবাব আসে, রাজার পানপাত্র। কুরতুবী আরও বলেন, তাইর সমষ্টিবাচক শব্দ। এখানে তা পাখির গোটা জাত ও দলকে বোঝায়, যারা সফরে সুলাইমানের সঙ্গে থাকত আর ডানা মেলে তাঁকে ছায়া দিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Part of the Kingdom",
+          "bn": "রাজ্যের ছোট-বড় সবকিছু"
+        },
+        "p": [
+          {
+            "en": "Why did he inspect them? People differed, al-Qurtubi says. The first view he gives is the care that the affairs of a kingdom call for, and concern for every part of it; this, he says, is the apparent sense of the verse. As-Sa'di agrees. The act shows Sulayman's complete resolve, his good ordering of his troops, and his handling of matters small and great in person. He looked to see whether all the birds were there or some were missing.",
+            "bn": "তিনি খোঁজ নিলেন কেন? কুরতুবী জানান, এ নিয়ে মতভেদ আছে। প্রথম যে মত তিনি দেন তা হলো, রাজ্য চালাতে যে যত্ন লাগে আর তার প্রতিটি অংশের জন্য যে চিন্তা লাগে, এ তারই প্রকাশ। তাঁর মতে আয়াতের বাহ্যিক অর্থ এটাই। সা'দীও তা-ই বলেন। এ কাজে দেখা যায় সুলাইমানের পূর্ণ দৃঢ়তা, বাহিনীকে সাজিয়ে রাখার দক্ষতা, আর ছোট-বড় সব কাজ নিজে দেখার অভ্যাস। তিনি দেখছিলেন, সব পাখি আছে, নাকি কেউ বাদ পড়েছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an dwells on the size of the one he missed. A hoopoe is small and weak, and fewer in number than other birds, yet its absence did not escape him. Perhaps, Ma'arif suggests, he asked about it for that very reason, keeping a special eye on the weaker of his subjects. Al-Qurtubi argues upward from the same point: if the state of so small a bird was not hidden from him, what of the great matters of the kingdom?",
+            "bn": "যাকে পাওয়া গেল না সে কত ছোট, মাআরিফুল কুরআন সেদিকে তাকায়। হুদহুদ ছোট ও দুর্বল পাখি, অন্য পাখির চেয়ে সংখ্যায়ও কম। তবু তার না থাকা সুলাইমান (আঃ)-এর নজর এড়ায়নি। মাআরিফুল কুরআনের মতে এমনও হতে পারে যে, ঠিক এ কারণেই তিনি হুদহুদের কথা তুলেছিলেন, কারণ দুর্বল প্রজাদের দিকে তিনি বিশেষ নজর রাখতেন। কুরতুবী একই জায়গা থেকে বড় কথায় পৌঁছান: এত ছোট একটা পাখির অবস্থাও যখন তাঁর অজানা থাকেনি, রাজ্যের বড় বিষয়গুলোর বেলায় তাহলে কী হতো?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Water, a Turn, or a Gap",
+          "bn": "পানি, পালা, নাকি রোদের ফাঁক"
+        },
+        "p": [
+          {
+            "en": "Others looked for a particular cause. In at-Tabari, Ibn Abbas (RA) asks 'Abdullah ibn Salam (RA) why, of all the birds, the hoopoe was sought. The answer: Sulayman had halted on a journey and did not know how far off the water was. He asked who would know, and they said, the hoopoe. In Ibn Zayd's telling the question goes round: first men, then jinn, then birds say they know of no water, until only the hoopoe is left to ask, and he cannot find it.",
+            "bn": "কেউ কেউ খুঁজেছেন নির্দিষ্ট কোনো কারণ। তাবারীতে আছে, ইবন আব্বাস (রাঃ) আবদুল্লাহ ইবন সালাম (রাঃ)-কে জিজ্ঞেস করেন, এত পাখির মধ্যে হুদহুদেরই খোঁজ পড়ল কেন? জবাব এল, সুলাইমান সফরে এক জায়গায় নেমেছিলেন, পানি কত দূরে তা জানা ছিল না। তিনি জিজ্ঞেস করলেন, কে জানে? লোকেরা বলল, হুদহুদ। ইবন যায়েদের বর্ণনায় প্রশ্নটা এক দল থেকে আরেক দলে ঘোরে। আগে মানুষ, তারপর জিন, তারপর পাখিরা বলে, পানির খবর জানি না। বাকি থাকে শুধু হুদহুদ, আর তাকেই পাওয়া যায় না।"
+          },
+          {
+            "en": "Ibn Kathir relays, from Ibn Abbas and others, that the hoopoe was an engineer who saw water deep in the earth as a person sees a thing on its surface, and that the jinn dug where it pointed. Al-Baghawi's version says, as through glass. These are words of the Companions and of those after them. None of the commentaries read here raises them to the Prophet ﷺ, and the verse itself says nothing of water.",
+            "bn": "ইবন আব্বাস (রাঃ) ও অন্যদের থেকে ইবন কাসীর আনেন, হুদহুদ ছিল প্রকৌশলীর মতো। মানুষ যেমন মাটির উপরের জিনিস দেখে, সে তেমনি মাটির গভীরের পানি দেখত, আর তার দেখানো জায়গায় জিনেরা খনন করত। বাগাভীর বর্ণনায় আছে, যেমন কাচের ভেতর দিয়ে দেখা যায়। এসব কথা সাহাবীদের ও তাঁদের পরের লোকদের। এখানে পড়া কোনো তাফসীরেই এগুলো নবী ﷺ-এর কথা হিসেবে আসেনি। আয়াতেও পানির কোনো উল্লেখ নেই।"
+          },
+          {
+            "en": "A second account speaks of duty. Wahb ibn Munabbih, in at-Tabari, relays the claim that a bird of every kind used to come to Sulayman by turns, and one morning he saw every kind but the hoopoe. A third speaks of the sun. The birds shaded him and his troops, al-Baghawi relays under it is said, until sunlight fell through the hoopoe's place; he looked and found it empty. Al-Qurtubi lists this view too.",
+            "bn": "দ্বিতীয় বর্ণনা দায়িত্ব নিয়ে। তাবারীতে ওয়াহব ইবন মুনাব্বিহ বলেন, লোকের দাবি অনুযায়ী প্রত্যেক জাতের একটি করে পাখি পালা করে সুলাইমানের কাছে আসত। এক সকালে তিনি সব জাতের পাখি দেখলেন, দেখলেন না শুধু হুদহুদকে। তৃতীয় বর্ণনা রোদ নিয়ে। বাগাভী 'বলা হয়' বলে আনেন, পাখিরা তাঁকে ও তাঁর বাহিনীকে ছায়া দিত। একদিন হুদহুদের জায়গা দিয়ে রোদ এসে পড়ল, তাকিয়ে দেখলেন জায়গাটা খালি। কুরতুবীও এ মত উল্লেখ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Open, and Contested",
+          "bn": "কারণ খোলা, আপত্তিও আছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets Ibn Salam's answer beside Wahb's and declines to choose. Allah knows best which of them it was, he says, since no revelation has come to us about it, and no sound report from the Messenger of Allah ﷺ. What can rightly be said is that Allah has told us Sulayman inspected the birds, either because of the turn they owed and had missed, or because he needed them over the distance of the water. The act is certain; the motive he leaves open.",
+            "bn": "ইবন সালাম ও ওয়াহবের জবাব দুটি পাশাপাশি রেখে তাবারী কোনোটিই বেছে নেন না। তিনি বলেন, আসলে কোনটা ঘটেছিল তা আল্লাহই ভালো জানেন। কারণ এ নিয়ে আমাদের কাছে কোনো ওহী আসেনি, আল্লাহর রাসূল ﷺ থেকে কোনো সহীহ বর্ণনাও নেই। সঠিক কথা এটুকুই: আল্লাহ জানিয়েছেন, সুলাইমান পাখিদের খোঁজ নিয়েছিলেন। হয় তাদের পালা ছিল আর তাতে ফাঁক পড়েছিল, নয়তো পানির দূরত্ব জানতে তাদের দরকার ছিল। কাজটি নিশ্চিত, কারণটি তিনি খোলা রাখেন।"
+          },
+          {
+            "en": "As-Sa'di goes further and rejects the water account. No evidence points to it, he says, and both reason and wording tell against it. Experience and observation show that no creature of this sort sees water beneath dense earth; had it been so, Allah would have mentioned it, for it would be among the greatest signs. Had it been meant, the verse would have said that he searched for the hoopoe, not that he inspected the birds. And Sulayman had devils who could dig to any depth, and the wind at his command.",
+            "bn": "সা'দী আরও এগিয়ে পানির বর্ণনাটি নাকচ করেন। তাঁর কথায়, এর পক্ষে কোনো দলিল নেই, বরং যুক্তি ও শব্দ দুটিই এর বিপক্ষে। অভিজ্ঞতা আর চোখের দেখায় জানা যায়, এ ধরনের কোনো প্রাণী ঘন মাটির নিচের পানি দেখে না। দেখলে আল্লাহ তা উল্লেখ করতেন, কারণ তা হতো বড় নিদর্শনগুলোর একটি। আর এ অর্থ হলে আয়াতে থাকত, তিনি হুদহুদকে খুঁজলেন। পাখিদের খোঁজ নিলেন, এমন বলা হতো না। তা ছাড়া যত গভীরই হোক, মাটি খোঁড়ার জন্য সুলাইমানের হাতে শয়তানেরা ছিল, বাতাসও ছিল তাঁর অনুগত।"
+          },
+          {
+            "en": "From there he turns to how we read. Sayings are handed from earlier writers to later, he warns, until they are taken for the truth; the alert reader brings them back to the clear Arabic words of the Qur'an and weighs them there. Ibn Kathir, al-Baghawi and Ma'arif al-Qur'an, for their part, relay the water account without objecting to it. The difference stands. What no one disputes is the verse itself: he looked over the birds, and did not see the hoopoe.",
+            "bn": "এরপর তিনি আসেন আমাদের পড়ার ধরনে। তিনি সতর্ক করেন, আগের লেখকের কথা পরের লেখক নিয়ে নেন, এভাবে চলতে চলতে একসময় সেটাই সত্য বলে ধরা হয়। সজাগ পাঠক সে কথাকে কুরআনের স্পষ্ট আরবি শব্দের কাছে ফিরিয়ে এনে মেপে দেখেন। অন্যদিকে ইবন কাসীর, বাগাভী ও মাআরিফুল কুরআন পানির বর্ণনাটি আনেন কোনো আপত্তি ছাড়াই। মতভেদটা তাই থেকে যায়। আয়াত যা বলে তা নিয়ে কারও দ্বিমত নেই: তিনি পাখিদের খোঁজ নিলেন, আর হুদহুদকে দেখলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Ask About Himself?",
+          "bn": "প্রশ্নে তিনি নিজে কেন?"
+        },
+        "p": [
+          {
+            "en": "Word for word, ma liya la ara al-hudhud is: what is it with me, that I do not see the hoopoe? We might expect, what is it with the hoopoe? Al-Qurtubi and al-Baghawi say that this is indeed the sense, and both cite the Arab saying, what is it with me that I see you sad, meaning, what is it with you? Ibn 'Atiyya, in al-Qurtubi, adds that the point is the bird's absence; Sulayman asks about what follows from it, his not seeing it, and that is a kind of brevity.",
+            "bn": "মা লিয়া লা আরাল হুদহুদ কথাটির শাব্দিক অর্থ: আমার কী হলো যে হুদহুদকে দেখছি না? আমরা হয়তো আশা করতাম, হুদহুদের কী হলো? কুরতুবী ও বাগাভী বলেন, অর্থ আসলে সেটাই। দুজনেই আরবদের একটি কথা আনেন: আমার কী হলো যে তোমাকে মনমরা দেখছি, মানে তোমার কী হয়েছে? কুরতুবীর উদ্ধৃতিতে ইবন আতিয়্যা যোগ করেন, আসল কথা পাখিটির না থাকা। না থাকলে দেখা যায় না, সুলাইমান প্রশ্ন করলেন সেই না দেখা নিয়ে। অল্প কথায় বলার এ এক ধরন।"
+          },
+          {
+            "en": "Another reading, which al-Qurtubi gives under it is said, takes the words as they stand. Sulayman (AS) was considering his own state. He knew that he had been given a vast kingdom and that creatures had been made to serve him, so thanks were due from him, through steady obedience and lasting justice. Missing the blessing of the hoopoe, he thought he might have fallen short in that thanks, and began to inspect himself. This is a reading of a prophet's watchfulness, soon after his prayer for gratitude in 27:19. It does not establish a fault.",
+            "bn": "আরেকটি ব্যাখ্যা কুরতুবী আনেন 'বলা হয়েছে' বলে। তাতে কথাটি যেমন আছে তেমনই ধরা হয়। সুলাইমান (আঃ) নিজের অবস্থা ভেবে দেখছিলেন। তিনি জানতেন, তাঁকে বিশাল রাজ্য দেওয়া হয়েছে, সৃষ্টিকে তাঁর সেবায় লাগানো হয়েছে। তাই অবিচল আনুগত্য আর স্থায়ী ইনসাফ দিয়ে শুকরিয়া আদায় তাঁর উপর হক। হুদহুদের নিয়ামতটি না পেয়ে তাঁর মনে হলো, সেই শুকরিয়ায় হয়তো কমতি হয়েছে, তাই তিনি নিজের খোঁজ নিতে লাগলেন। এ ব্যাখ্যা একজন নবীর সজাগ মনের কথা বলে, কোনো দোষ সাব্যস্ত করে না। একটু আগেই ২৭:১৯ আয়াতে তিনি শুকরিয়া আদায়ের তাওফীক চেয়েছেন।"
+          },
+          {
+            "en": "Ibn al-'Arabi, in al-Qurtubi, says the masters of the spiritual path do the same: when they lose what they had, they inspect their deeds. That is so in the finer points of conduct, he adds, so how should it be with us today, when we fall short in the obligations? This is a question for our own hearts. Nothing here allows us to tell a grieving person that their loss is the price of a sin.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে ইবনুল আরাবী বলেন, আত্মশুদ্ধির পথের শায়খরাও এমন করেন। যা ছিল তা হারালে তাঁরা নিজেদের আমলের খোঁজ নেন। তিনি যোগ করেন, এ তো আদবের সূক্ষ্ম বিষয়ের কথা। আজ আমরা যখন ফরজেই ত্রুটি করছি, আমাদের তাহলে কী করা উচিত? প্রশ্নটা নিজের মনকে করার। শোকে থাকা কাউকে বলা যাবে না যে, তার এ ক্ষতি কোনো গুনাহর ফল। এমন অনুমতি এখানে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Missed, or Truly Missing?",
+          "bn": "চোখ এড়াল, নাকি সত্যিই নেই?"
+        },
+        "p": [
+          {
+            "en": "The question has two halves, and at-Tabari fills in both. Did my sight miss it, so that I do not see it though it is present, or is it absent and has not come? He relays the same from Wahb. As-Sa'di words the first half humbly: is it that I did not notice, since it is hidden among these many communities, or is it away without my leave or command? In al-Muyassar: has something screened it from me? The first possibility he raises is the limit of his own view.",
+            "bn": "প্রশ্নটির দুটি ভাগ, তাবারী দুটিই খুলে বলেন। আমার চোখ কি তাকে এড়িয়ে গেল, সে আছে অথচ আমি দেখছি না? নাকি সে অনুপস্থিত, আসেইনি? ওয়াহব থেকেও তিনি একই কথা আনেন। সা'দী প্রথম ভাগটি বলেন বিনয়ের সুরে: এত জাতের ভিড়ে সে আড়ালে পড়ে আছে বলে আমিই কি খেয়াল করিনি? নাকি আমার অনুমতি ও আদেশ ছাড়াই সে দূরে? মুয়াসসারের ভাষায়: কোনো কিছু কি তাকে আমার চোখ থেকে আড়াল করল? প্রথমেই তিনি যে সম্ভাবনা তোলেন, তা নিজের দেখার সীমা।"
+          },
+          {
+            "en": "The joining word is am. Al-Qurtubi says it means bal, rather, and Ma'arif al-Qur'an follows him: my sight has not failed; the bird is in fact not here. Al-Baghawi traces two steps. Sulayman first speaks on the footing that the hoopoe is with his troops and he does not see it; then doubt reaches him, and he asks whether it is absent. He gives rather as a second view. In al-Muyassar the warning of 27:21 comes only once it is clear that the bird is away.",
+            "bn": "দুই ভাগকে জুড়েছে আম শব্দটি। কুরতুবী বলেন, এর অর্থ বাল, অর্থাৎ 'বরং'। মাআরিফুল কুরআন তাঁকে অনুসরণ করে: আমার চোখের ভুল নয়, বরং পাখিটিই নেই। বাগাভী দেখান দুটি ধাপ। প্রথমে সুলাইমান ধরে নেন, হুদহুদ বাহিনীর সঙ্গেই আছে, তিনি শুধু দেখছেন না। তারপর মনে সন্দেহ আসে, তখন জিজ্ঞেস করেন, সে কি অনুপস্থিত? 'বরং' অর্থটি তিনি দেন দ্বিতীয় মত হিসেবে। মুয়াসসারে ২৭:২১ আয়াতের সতর্কবাণী আসে পাখিটি যে নেই, তা স্পষ্ট হওয়ার পরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Decree Arrives",
+          "bn": "তাকদির যখন এসে পড়ে"
+        },
+        "p": [
+          {
+            "en": "The water account met an objection early on. As Ibn Abbas (RA) was telling it, Nafi' ibn al-Azraq broke in, and at-Tabari, al-Qurtubi, al-Baghawi and Ibn Kathir all carry the exchange. How can the hoopoe see what is under the ground, he asked, and not see the trap until it is caught in it? Ibn Abbas replied, in al-Qurtubi's wording, that when the decree comes, sight goes blind. Ibn al-'Arabi remarks that only a scholar of the Qur'an could give such an answer.",
+            "bn": "পানির বর্ণনাটি নিয়ে আপত্তি উঠেছিল শুরুতেই। ইবন আব্বাস (রাঃ) তা শোনাচ্ছিলেন, এমন সময় নাফি' ইবনুল আযরাক মাঝখানে কথা বলে উঠলেন। তাবারী, কুরতুবী, বাগাভী ও ইবন কাসীর চারজনই কথোপকথনটি আনেন। তাঁর প্রশ্ন: হুদহুদ মাটির নিচের জিনিস দেখে, অথচ ফাঁদে আটকা পড়ার আগে ফাঁদটা দেখে না কেন? কুরতুবীর ভাষ্যে ইবন আব্বাস জবাব দেন, তাকদির যখন আসে, চোখ তখন অন্ধ হয়ে যায়। ইবনুল আরাবী মন্তব্য করেন, কুরআনের আলিম ছাড়া কেউ এমন জবাব দিতে পারে না।"
+          },
+          {
+            "en": "That is a Companion's saying, and it does not excuse carelessness. In another report in at-Tabari, Ibn Abbas says that caution used to benefit the hoopoe as long as its term had not reached it; once the term came, caution did not help. So caution keeps its place. Al-Qurtubi goes on, under this same verse, to mention the journey on which Umar (RA) was asked about precaution and decree. His answer is given in the reflection on 2:243.",
+            "bn": "এটি একজন সাহাবীর কথা, আর এতে অসাবধানতার অজুহাত নেই। তাবারীর আরেক বর্ণনায় ইবন আব্বাস বলেন, মেয়াদ না আসা পর্যন্ত সতর্কতা হুদহুদের কাজে লাগত। মেয়াদ যখন এসে গেল, সতর্কতা আর কাজে এল না। তাই সতর্ক থাকার গুরুত্ব কমে না। এ আয়াতের আলোচনাতেই কুরতুবী এরপর উমর (রাঃ)-এর সেই সফরের কথা তোলেন, যেখানে সাবধানতা আর তাকদির নিয়ে তাঁকে প্রশ্ন করা হয়েছিল। তাঁর জবাব আছে ২:২৪৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lamb by the Euphrates",
+          "bn": "ফোরাতের তীরে একটি মেষশাবক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a duty from the verse: whoever leads must look into the condition of his people and look after them. Umar (RA), he says, followed Sulayman's way, and he quotes him, without a chain: \"If a lamb on the bank of the Euphrates were taken by a wolf, Umar would be asked about it\" (our translation). He then points to Umar's journey to Syria: a leader should look into his people's state himself, and travel for it, however long the road.",
+            "bn": "কুরতুবী আয়াতটি থেকে একটি দায়িত্ব বের করেন: যিনি নেতৃত্ব দেন, তাঁকে অধীনদের অবস্থার খোঁজ রাখতে হবে, তাদের দেখেশুনে রাখতে হবে। তিনি বলেন, উমর (রাঃ) চলতেন সুলাইমানের পথেই। সনদ ছাড়া তাঁর একটি কথাও আনেন: \"ফোরাতের তীরে একটি মেষশাবককেও যদি নেকড়ে নিয়ে যায়, তার জন্য উমরকে জিজ্ঞেস করা হবে\" (আমাদের অনুবাদ)। এরপর আসে উমরের শাম সফরের কথা। কুরতুবী বলেন, নেতাকে মানুষের অবস্থা নিজে দেখতে হবে, আর পথ যত লম্বাই হোক, সে জন্য সফরও করতে হবে।"
+          },
+          {
+            "en": "That journey is in al-Bukhari (5729), and one detail of it sits close to our scene, though the narration is not about this verse. News of an epidemic had come, and those Umar consulted differed. 'Abd ar-Rahman ibn 'Awf (RA) had been absent on some business of his own. He came and said that he had knowledge of the matter, heard from the Prophet ﷺ. There too, as in 27:22, the one who was missing returned with what the others needed.",
+            "bn": "সফরটির বর্ণনা আছে বুখারীতে (৫৭২৯)। হাদীসটি এ আয়াত নিয়ে নয়, তবু তার একটি অংশ আমাদের দৃশ্যের খুব কাছাকাছি। মহামারির খবর এসেছে, উমর যাঁদের পরামর্শ চাইলেন তাঁরা একমত হতে পারলেন না। আবদুর রহমান ইবন আওফ (রাঃ) নিজের কোনো কাজে তখন অনুপস্থিত। তিনি ফিরে এসে জানালেন, এ বিষয়ে তাঁর কাছে জ্ঞান আছে, নবী ﷺ-এর কাছ থেকে শোনা। ২৭:২২ আয়াতের মতো সেখানেও যিনি ছিলেন না, তিনিই ফিরলেন সবার দরকারি কথাটি নিয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an recalls that the Prophet ﷺ used to ask after absent Companions. A general narration shows it (al-Bukhari 1337): \"Narrated Abu Huraira: A black person, a male or a female used to clean the Mosque and then died. The Prophet (p.b.u.h) did not know about it. One day the Prophet (ﷺ) remembered him and said, \"What happened to that person?\" The people replied, \"O Allah's Messenger (ﷺ)! He died.\" He said, \"Why did you not inform me?\" They said, \"His story was so and so (i.e. regarded him as insignificant).\" He said, \"Show me his grave.\" He then went to his grave and offered the funeral prayer.\"",
+            "bn": "মাআরিফুল কুরআন মনে করিয়ে দেয়, কোনো সাহাবী অনুপস্থিত থাকলে নবী ﷺ তাঁর খোঁজ নিতেন। সাধারণ একটি হাদীসে তা দেখা যায় (বুখারী ১৩৩৭): \"আবু হুরাইরা (রাঃ) থেকে বর্ণিত, একজন কালো মানুষ, পুরুষ অথবা নারী, মসজিদ ঝাড়ু দিত। সে মারা গেল, কিন্তু নবী ﷺ তার মৃত্যুর কথা জানতেন না। একদিন তার কথা মনে করে তিনি বললেন, 'সেই মানুষটির কী হলো?' লোকেরা বলল, হে আল্লাহর রাসূল, সে মারা গেছে। তিনি বললেন, 'তোমরা আমাকে জানালে না কেন?' তারা বলল, তার ব্যাপার তো এমন এমন ছিল। বর্ণনাকারী বলেন, তারা তাকে তুচ্ছ ভেবেছিল। তিনি বললেন, 'আমাকে তার কবর দেখিয়ে দাও।' তারপর তিনি তার কবরের কাছে গিয়ে জানাযা পড়লেন\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "None of the commentaries read here explains this verse by a hadith; that narration is general. Still, both scenes turn on a person of rank who missed someone others could overlook. A family, a class, a workplace or a row in the mosque has its own hoopoe. Ask, and let the first question be about yourself: how did I not see? Asking is care, not prying, which 49:12 forbids. Then leave room for the answer, because the one who was missing may have something to tell.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতকে হাদীস দিয়ে ব্যাখ্যা করেনি। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে জোড়া নয়। তবু দুই দৃশ্যেই বড় মর্যাদার একজন এমন কারও অভাব টের পেলেন, যাকে অন্যরা সহজেই ভুলে যেতে পারে। পরিবারে, ক্লাসে, কাজের জায়গায়, মসজিদের কাতারে, সবখানেই এমন একজন হুদহুদ আছে। তার খোঁজ নিন, আর প্রথম প্রশ্নটা হোক নিজেকে: আমি দেখলাম না কীভাবে? খোঁজ নেওয়া মানে যত্ন, গোয়েন্দাগিরি নয়, যা ৪৯:১২ আয়াতে নিষেধ। তারপর জবাবের জন্য জায়গা রাখুন। যে ছিল না, তার হয়তো কিছু বলার আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "27:21": {
     "sections": [
       {

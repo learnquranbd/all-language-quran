@@ -73483,6 +73483,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look at whose steps you are following and where they led; then take your share of this life in a way that leaves something for the next.",
     "lessonBn": "কার পায়ের ছাপ ধরে হাঁটছেন আর সে পথ কোথায় গিয়ে ঠেকেছে, দেখে নিন। তারপর দুনিয়ার ভাগটুকু এমনভাবে নিন, যাতে আখেরাতের জন্যও কিছু থাকে।"
+  },
+  "27:20": {
+    "reflectionEn": "A king with armies of jinn, men and birds stops to look over the birds, and sees that one small hoopoe is not there. He does not begin with an accusation. He begins with a question, and he puts himself inside it: why do I not see the hoopoe? Perhaps my eyes have passed over it. Or is it among the absent? Two things in this short scene stay with me. Someone so great noticed someone so small. And before he decided what the gap meant, he asked. There are people in my own circle whose place has been empty for a while. Have I noticed? And when I did notice, did I ask after them, or did I settle the matter in my head?",
+    "reflectionBn": "জিন, মানুষ আর পাখির বাহিনী যাঁর হাতে, সেই রাজা থেমে পাখিদের খোঁজ নিচ্ছেন। দেখলেন, ছোট্ট একটা হুদহুদ নেই। তিনি শুরুতেই দোষ দেননি। শুরু করেছেন প্রশ্ন দিয়ে, আর সে প্রশ্নে নিজেকেও রেখেছেন: আমার কী হলো, হুদহুদকে দেখছি না কেন? হয়তো আমারই চোখ এড়িয়ে গেছে। নাকি সে সত্যিই অনুপস্থিত? ছোট এই দৃশ্যের দুটি কথা মনে গেঁথে থাকে। এত বড় একজন এত ছোট একজনের না থাকা টের পেলেন। আর ফাঁকা জায়গাটার মানে ঠিক করে ফেলার আগে তিনি জিজ্ঞেস করলেন। আমার চারপাশেও এমন মানুষ আছে, যার জায়গাটা বেশ কিছুদিন খালি। আমি কি খেয়াল করেছি? আর খেয়াল করে থাকলে তার খোঁজ নিয়েছি, নাকি মনে মনেই একটা রায় দিয়ে বসে আছি?",
+    "pointsEn": [
+      "Whose place around me has been empty lately, and have I asked after them?",
+      "Among the people I am responsible for, who is so quiet or so small in rank that I might not notice if they were gone?",
+      "When something is not where I expect it, do I first allow that I may have missed it?",
+      "When a blessing slips out of my reach, do I look at how I thanked Allah for it while I had it?",
+      "Do people feel cared for when I check on them, or only watched?"
+    ],
+    "pointsBn": [
+      "আমার আশপাশে কার জায়গাটা ইদানীং খালি পড়ে আছে? আমি কি তার খোঁজ নিয়েছি?",
+      "যাদের দায়িত্ব আমার উপর, তাদের মধ্যে কে এত চুপচাপ বা এত সাধারণ যে, সে না থাকলে আমি হয়তো টেরই পাব না?",
+      "কিছু যথাস্থানে না পেলে আমি কি আগে মেনে নিই যে, আমারই চোখ এড়িয়ে যেতে পারে?",
+      "কোনো নিয়ামত হাতছাড়া হলে আমি কি ভেবে দেখি, হাতে থাকতে তার জন্য আল্লাহর কতটা শুকরিয়া করেছি?",
+      "আমি খোঁজ নিলে মানুষ কি যত্ন টের পায়, নাকি কেবল নজরদারি?"
+    ],
+    "lessonEn": "Notice who is missing, however small their place may seem, and ask about them before you decide what their absence means.",
+    "lessonBn": "কে নেই, তা খেয়াল করুন, তার জায়গাটা যত ছোটই মনে হোক। আর তার না থাকার মানে ঠিক করে ফেলার আগে তার খোঁজ নিন।"
   }
 };
 
