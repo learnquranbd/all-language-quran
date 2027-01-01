@@ -2099,6 +2099,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "68:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words on the Road",
+          "bn": "পথের চারটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-ghadaw 'ala hardin qadirin: and they went out early upon hard, able. The verse has four Arabic words and stands between a whisper and a shock. In 68:24 the owners of the garden agree that no poor person shall come in today; in 68:26 they see what is left of it. This verse holds them in between, on the way. Its first word is their own. In 68:22 they had called to each other ighdu, go early, and ghadaw says that they did so.",
+            "bn": "ওয়া গাদাও আলা হারদিন কাদিরীন: আর তারা ভোরে বেরিয়ে পড়ল 'হারদ'-এর উপর, সক্ষম হয়ে। আয়াতে আরবি শব্দ চারটি। একদিকে ফিসফিসানি আর অন্যদিকে ধাক্কা, মাঝখানে এর জায়গা। ৬৮:২৪ আয়াতে বাগানের মালিকেরা ঠিক করে নেয়, আজ কোনো মিসকীন ঢুকবে না। ৬৮:২৬ আয়াতে তারা দেখে বাগানের কী দশা হয়েছে। এ আয়াত তাদের ধরে রাখে দুইয়ের মাঝে, পথে। প্রথম শব্দটা তাদেরই মুখের। ৬৮:২২ আয়াতে তারা একে অপরকে ডেকেছিল ইগদূ বলে, ভোরে চলো। গাদাও জানিয়ে দেয়, তারা ঠিক তা-ই করেছে।"
+          },
+          {
+            "en": "The word that slows every commentator down is the third, hard, from the letters h-r-d. A search of the Qur'an's text finds it nowhere else, so no second verse settles its meaning. At-Tabari says plainly that the interpreters differed over it, and lists their answers in turn; al-Baghawi begins from the language, where he says it can mean aim, withholding or anger. What follows keeps those answers apart, with their owners, because each gives the owners of the garden a slightly different face as they walk.",
+            "bn": "যে শব্দে এসে সব তাফসীরকার থামেন, তা তৃতীয় শব্দটি, হারদ। এর মূল অক্ষর হা, রা, দাল। কুরআনের পাঠে খুঁজলে শব্দটি আর কোথাও মেলে না, তাই অন্য কোনো আয়াত এসে এর অর্থ ঠিক করে দেয় না। তাবারী সোজাসুজি বলেন, এর ব্যাখ্যায় মুফাসসিরদের মতভেদ আছে। তারপর একে একে মতগুলো সাজিয়ে দেন। বাগাভী শুরু করেন ভাষা থেকে: শব্দটির অর্থ হতে পারে লক্ষ্য, আটকে রাখা অথবা রাগ। নিচে মতগুলো আলাদা আলাদাই রাখা হলো, কার কোনটি তা বলে। কারণ একেক অর্থে পথচলা মালিকদের চেহারা একটু একটু বদলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In Earnest and Agreed",
+          "bn": "পাকা ইরাদা, এক মত"
+        },
+        "p": [
+          {
+            "en": "The first group hears determination. In at-Tabari, Mujahid says 'ala jidd, in earnest, and able in themselves; Qatada says in earnest about their affair; Ibn Zayd says much the same. Al-Hasan's answer comes with the narrator's hesitation left in: with effort, or he said, in earnest. At-Tabari places at the head of this group a gloss from Ibn Abbas (RA), dhawi qudra, people possessed of ability, and al-Baghawi also relates from him 'ala qudra, upon ability. Here the word describes the force they went with.",
+            "bn": "প্রথম দল শব্দটিতে শোনেন দৃঢ়তা। তাবারীর বর্ণনায় মুজাহিদ বলেন আলা জিদ্দিন, মানে মন শক্ত করে, আর নিজেদের ধারণায় সক্ষম হয়ে। কাতাদা বলেন, নিজেদের কাজে তারা ছিল একাগ্র। ইবন যায়দের কথাও প্রায় এক। হাসানের উত্তরটি এসেছে বর্ণনাকারীর দ্বিধাসহ: পরিশ্রম নিয়ে, অথবা তিনি বলেছেন, মন শক্ত করে। এ দলের শুরুতে তাবারী রেখেছেন ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা, যাবী কুদরাহ, সামর্থ্যের অধিকারী। বাগাভীও তাঁর থেকে আনেন আলা কুদরাহ, সামর্থ্যের উপর। এখানে শব্দটি বলে দেয়, তারা কতটা জোর নিয়ে চলছিল।"
+          },
+          {
+            "en": "A second group hears agreement. Mujahid, through another chain, and Ikrima say 'ala amrin mujma', upon a matter settled together, and al-Baghawi adds al-Qurazi to them. A report from Mujahid in at-Tabari gives the talk behind it: the field had been their father's, they were brothers, and they said, we will feed no poor man from it until we know what it yields. Al-Baghawi joins this group to the meaning of aim, since a person who aims at something is earnest and decided about it.",
+            "bn": "দ্বিতীয় দল শোনেন ঐকমত্য। অন্য এক সনদে মুজাহিদ, আর ইকরিমা, দুজনেই বলেন আলা আমরিন মুজমা, মানে সবাই মিলে ঠিক করা এক সিদ্ধান্তের উপর। বাগাভী তাঁদের সঙ্গে কুরাযীর নামও যোগ করেন। মুজাহিদ থেকে তাবারীর এক বর্ণনায় পেছনের আলাপটুকুও আছে। ক্ষেতটা ছিল তাদের বাবার, তারা ছিল ভাই ভাই। তারা বলল, কতটা ফলন হয় তা না জানা পর্যন্ত কোনো মিসকীনকে এখান থেকে খাওয়াব না। বাগাভী এ মতকে মিলিয়ে দেন লক্ষ্য অর্থটির সঙ্গে। যে কোনো কিছুর দিকে লক্ষ্য স্থির করে, সে তাতে একাগ্র আর কৃতসংকল্পই হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Flood Heading for Fruit",
+          "bn": "ফলের বাগানমুখী ঢল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does choose. The known meaning of hard in the speech of the Arabs, he says, is qasd, heading for something, and he brings a line of verse to show it: a flood has come by the command of Allah, yahrudu harda al-jannati al-mughillah, heading straight for the fruitful garden (our translation). So the reading he finds most fitting is that they went out early upon a matter they had aimed at and relied on, and had kept secret among themselves, able to do it as they saw it.",
+            "bn": "তাবারী এখানে একটি মত বেছে নেন। তিনি বলেন, আরবদের ভাষায় হারদ শব্দের পরিচিত অর্থ কাসদ, মানে কোনো কিছুর দিকে সোজা এগোনো। প্রমাণ হিসেবে আনেন কবিতার একটি চরণ: আল্লাহর হুকুমে এক ঢল এসেছে, ইয়াহরুদু হারদাল জান্নাতিল মুগিল্লাহ, সোজা ছুটছে ফলে ভরা বাগানের দিকে (আমাদের অনুবাদ)। তাই তাঁর কাছে সবচেয়ে মানানসই ব্যাখ্যা হলো, তারা ভোরে বেরিয়েছিল এমন এক কাজে, যা তারা লক্ষ্য ঠিক করে, তাতে ভরসা রেখে, নিজেদের মধ্যে গোপন করে রেখেছিল, আর নিজেদের ধারণায় তা করতে সক্ষম ছিল।"
+          },
+          {
+            "en": "Al-Qurtubi opens with the same sense: upon an aim, and an ability within themselves, thinking they already had what they wanted in hand. He says Ibn Abbas (RA) and others gave this meaning, quotes the same verse in two wordings, and cites al-Mubarrad that mughillah means having a yield. The line stays in the mind for a reason the commentators do not mention, so it is offered only as our own observation. In the poem something sent by Allah's command heads for a garden. In 68:19 something from their Lord had reached this one before its owners set out.",
+            "bn": "কুরতুবীও শুরু করেন একই অর্থ দিয়ে: লক্ষ্য নিয়ে, মনে মনে সামর্থ্য ধরে, এই ভেবে যে যা চেয়েছিল তা হাতের মুঠোয় এসে গেছে। তিনি বলেন, এ অর্থ ইবন আব্বাস (রাঃ) ও অন্যরা দিয়েছেন। একই চরণ তিনি দুই রকম শব্দে আনেন, আর মুবাররাদ থেকে জানান, মুগিল্লাহ মানে যার ফলন আছে। চরণটি মনে গেঁথে থাকার আরেকটি কারণ আছে। তাফসীরকারেরা তা বলেননি, তাই এটুকু কেবল আমাদের নিজেদের ভাবনা। কবিতায় আল্লাহর হুকুমে পাঠানো কিছু ছুটছে এক বাগানের দিকে। আর ৬৮:১৯ আয়াতে মালিকেরা রওনা হওয়ার আগেই তাদের রবের কাছ থেকে কিছু একটা এসে এ বাগান ঘুরে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like Camels Gone Dry",
+          "bn": "দুধ কমে যাওয়া উটের মতো"
+        },
+        "p": [
+          {
+            "en": "Abu Ubayda and al-Qutaybi, in al-Qurtubi and al-Baghawi, take hard as withholding. Their evidence is how Arabs spoke of animals and weather: haradat al-ibil, the camels' milk ran low, and haradat as-sanah, the year held back its rain. On this reading, al-Baghawi says, they went out with their intention fixed on keeping the poor away. As-Sa'di explains the verse along this line: upon holding back and refusing what was Allah's right, and that in an ugly state of hardness and lack of mercy.",
+            "bn": "কুরতুবী ও বাগাভীর বর্ণনায় আবু উবাইদা আর কুতাবী হারদ শব্দের অর্থ ধরেন আটকে রাখা। তাঁদের প্রমাণ পশু আর আবহাওয়া নিয়ে আরবদের মুখের কথা: হারাদাতিল ইবিল, উটের দুধ কমে গেছে; হারাদাতিস সানাহ, বছরটা বৃষ্টি আটকে রেখেছে। বাগাভী বলেন, এ অর্থে তারা বেরিয়েছিল মিসকীনদের ঠেকানোর নিয়ত পাকা করে। সা'দীও আয়াতটি এ ধারায় বোঝান: আল্লাহর হক আটকে রাখা আর না দেওয়ার উপর, তাও আবার নিষ্ঠুর, দয়াহীন এক কুৎসিত অবস্থায়।"
+          },
+          {
+            "en": "At-Tabari knows this reading too, from some of the Basran experts in Arabic, and holds back from it. He grants that it has a basis, but says he knows of no early scholar who gave it, and he does not think it allowed to go past what the early authorities agreed on. The Muyassar brings the two senses together: upon their evil aim of keeping the poor from the garden's fruit. The dispute is about one word. The plan itself is not in doubt, since 68:24 has already put it in the owners' own mouths.",
+            "bn": "এ মত তাবারীরও জানা, বসরার কয়েকজন আরবি ভাষাবিদের কাছ থেকে। তবু তিনি এটি নেন না। এর একটা ভিত্তি আছে, তা তিনি মানেন। কিন্তু বলেন, আগের যুগের কোনো আলিম এ কথা বলেছেন বলে তাঁর জানা নেই, আর তাঁরা যে বিষয়ে একমত তার বাইরে যাওয়া তাঁর মতে জায়েয নয়। মুয়াসসার দুটি অর্থকে এক করে আনে: বাগানের ফল থেকে মিসকীনদের বঞ্চিত করার মন্দ লক্ষ্য নিয়ে। মতভেদ কেবল একটি শব্দ নিয়ে। পরিকল্পনাটা নিয়ে কোনো সন্দেহ নেই, ৬৮:২৪ আয়াতে মালিকেরা নিজের মুখেই তা বলে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rage, Want, or Keeping Apart",
+          "bn": "ক্ষোভ, অভাব, নাকি আলাদা থাকা"
+        },
+        "p": [
+          {
+            "en": "Others hear a mood. At-Tabari reports from Sufyan 'ala hanaq, upon rage, and sets beside it a line of Arabic poetry in which hard is anger. Al-Qurtubi gives anger from as-Suddi and Sufyan, and al-Baghawi, from ash-Sha'bi and Sufyan, says at whom: rage and anger at the poor. Ma'arif al-Qur'an mentions both preventing and anger. Nothing in these verses shows the poor doing anything to earn it. Our own reflection is that a gate may be easier to shut once we have made ourselves angry with the people outside it.",
+            "bn": "কেউ কেউ শব্দটিতে শোনেন মনের অবস্থা। তাবারী সুফিয়ান থেকে আনেন আলা হানাক, মানে ক্ষোভ নিয়ে। পাশে রাখেন আরবি কবিতার এক চরণ, যেখানে হারদ মানে রাগ। কুরতুবী রাগের অর্থটি আনেন সুদ্দী ও সুফিয়ান থেকে। বাগাভী শা'বী ও সুফিয়ান থেকে এনে বলে দেন রাগটা কাদের উপর: মিসকীনদের উপর ক্ষোভ আর রাগ। মাআরিফুল কুরআন ঠেকানো আর রাগ, দুটোই উল্লেখ করে। অথচ মিসকীনরা রাগের মতো কিছু করেছে, এ আয়াতগুলোতে তার কোনো চিহ্ন নেই। আমাদের নিজেদের ভাবনা: বাইরের মানুষগুলোর উপর মনটাকে একবার রাগিয়ে তুলতে পারলে দরজা বন্ধ করা হয়তো সহজ হয়ে যায়।"
+          },
+          {
+            "en": "Al-Hasan appears a second time, with a different answer. Through Ma'mar, at-Tabari reports from him 'ala faqah, in need, and al-Qurtubi has it as need and want. Neither explains it further. Al-Qurtubi then adds, under the words it is said, being alone: hard as moving away from one's people and not mixing with them, as a star is called harid when it stands apart from the others. He also relays that hard was a name, of their town according to al-Azhari, of their garden according to as-Suddi. He ranks none of these.",
+            "bn": "হাসানের নাম আসে দ্বিতীয়বার, এবার অন্য উত্তর নিয়ে। মা'মারের সূত্রে তাবারী তাঁর থেকে আনেন আলা ফাকাহ, মানে অভাবের মধ্যে। কুরতুবীর ভাষ্যে তা প্রয়োজন ও অভাব। দুজনের কেউই এর বেশি খুলে বলেন না। এরপর কুরতুবী 'বলা হয়' বলে যোগ করেন একা থাকার অর্থ: নিজের লোকজন থেকে সরে যাওয়া, তাদের সঙ্গে না মেশা। যে তারা অন্য তারাদের থেকে দূরে একলা থাকে, তাকেও বলে হারীদ। হারদ একটি নাম, এমন মতও তিনি আনেন: আযহারীর মতে তাদের জনপদের নাম, সুদ্দীর মতে তাদের বাগানের। এগুলোর কোনোটিকে তিনি অন্যটির উপরে রাখেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Able, as They Saw It",
+          "bn": "নিজেদের চোখে সক্ষম"
+        },
+        "p": [
+          {
+            "en": "The last word, qadirin, able, raises its own question: able to do what? Qatada says, over their garden, in their own minds. Al-Baghawi spells that out: over their garden and its fruit, with no one to come between them and it. Ash-Sha'bi, in al-Qurtubi, says, over the poor. Al-Farra' takes the word another way, from measuring and deciding: they had settled their affair and built on it. Al-Qurtubi adds one more, under it is said: they had the means, and withheld although they had.",
+            "bn": "শেষ শব্দ কাদিরীন, সক্ষম। এ শব্দও একটা প্রশ্ন তোলে: কিসে সক্ষম? কাতাদা বলেন, নিজেদের বাগানের উপর, তাদের নিজেদের মনে। বাগাভী কথাটা খুলে দেন: নিজেদের বাগান আর তার ফলের উপর, মাঝখানে বাধা দেওয়ার কেউ নেই। কুরতুবীর বর্ণনায় শা'বী বলেন, মিসকীনদের উপর। ফাররা শব্দটিকে নেন অন্য দিক থেকে, হিসাব করে স্থির করার অর্থে: তারা নিজেদের ব্যাপার ঠিক করে নিয়েছিল আর তার উপরই সব সাজিয়েছিল। কুরতুবী 'বলা হয়' বলে আরেকটি মত যোগ করেন: তাদের সংগতি ছিল, থাকার পরও তারা দেয়নি।"
+          },
+          {
+            "en": "One small phrase keeps returning in these explanations. Mujahid, Qatada and Ibn Zayd all say fi anfusihim, in themselves; al-Qurtubi says they were thinking so; the Muyassar says fully able to carry it out, as they claimed; as-Sa'di says they were certain of their power over it. The verse just says able. The commentators, who know the next verse, place that ability inside the owners' heads. As-Sa'di had written at 68:17 that they were sure the fruit was in their hands, with nothing to prevent them, and did not know that Allah was watching.",
+            "bn": "এসব ব্যাখ্যায় ছোট একটি কথা বারবার ফিরে আসে। মুজাহিদ, কাতাদা, ইবন যায়দ, সবাই বলেন ফী আনফুসিহিম, নিজেদের মনে। কুরতুবী বলেন, তারা এমনটা ভাবছিল। মুয়াসসার বলে, তাদের দাবি অনুযায়ী তারা কাজটা করতে পুরোপুরি সক্ষম। সা'দী বলেন, এর উপর নিজেদের ক্ষমতা নিয়ে তারা নিশ্চিত ছিল। আয়াতে আছে শুধু 'সক্ষম'। তাফসীরকারেরা পরের আয়াত জানেন, তাই সেই সক্ষমতাকে তাঁরা বসান মালিকদের মনের ভেতরে। ৬৮:১৭ আয়াতে সা'দী লিখেছিলেন, তারা ধরে নিয়েছিল ফল তাদের হাতে, ঠেকানোর কেউ নেই। আল্লাহ যে নজর রাখছেন, তা তারা জানত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Power Is Not Supposed",
+          "bn": "যাঁর ক্ষমতা নিছক ধারণা নয়"
+        },
+        "p": [
+          {
+            "en": "Two other verses sharpen the word, and the comparison is ours rather than the commentators'. In 10:24 the earth puts on its finery and its people think that they are qadiruna 'alayha, able over it; then Allah's command comes by night or by day, and it is left as though reaped. At-Tabari explains their supposed power there as power over what the land had grown. That verse says 'they think' aloud. The present verse leaves the thinking unsaid, and lets the sight of the garden in the next verse say it.",
+            "bn": "আরও দুটি আয়াত শব্দটিকে স্পষ্ট করে তোলে। এ তুলনা আমাদের, তাফসীরকারদের নয়। ১০:২৪ আয়াতে জমিন সাজগোজ করে, আর তার লোকেরা ভাবে তারা কাদিরূনা আলাইহা, এর উপর সক্ষম। তারপর রাতে বা দিনে আল্লাহর হুকুম আসে, আর জমিন পড়ে থাকে কেটে নেওয়া ক্ষেতের মতো। তাবারী সেখানে তাদের সেই ধারণার ক্ষমতাকে বোঝান জমিনে যা ফলেছে তার উপর ক্ষমতা হিসেবে। ওই আয়াত 'তারা ভাবে' কথাটা মুখে বলে দেয়। এ আয়াত তা বলে না। পরের আয়াতে বাগানের দৃশ্যটাই তা জানিয়ে দেয়।"
+          },
+          {
+            "en": "The other is 75:4. The form qadirin stands in the Qur'an only there and here, by our own search. There it is Allah who speaks: yes, able to set right even his fingertips. Here are people who feel able to pick fruit by morning and are mistaken; there is the Lord who is able to remake a human being, and His power is not a thing supposed. Ability among people is real, but it is lent. The owners could walk, plan and carry baskets. What they could not do was keep the garden standing until they arrived.",
+            "bn": "অন্যটি ৭৫:৪। আমাদের খোঁজে কাদিরীন রূপটি কুরআনে আছে শুধু সেখানে আর এখানে। সেখানে কথা বলছেন আল্লাহ: হ্যাঁ, তার আঙুলের ডগা পর্যন্ত ঠিকঠাক করে দিতে সক্ষম। এক আয়াতে কিছু মানুষ ভাবছে সকালেই ফল তুলতে পারবে, আর তাদের সে ভাবনা ভুল। অন্য আয়াতে সেই রব, যিনি মানুষকে নতুন করে গড়তে সক্ষম, আর তাঁর ক্ষমতা নিছক দাবি নয়, সত্য। মানুষের সামর্থ্য মিথ্যা নয়, তবে তা ধার দেওয়া। মালিকেরা হাঁটতে পারত, পরিকল্পনা করতে পারত, ঝুড়ি বইতে পারত। পৌঁছানো পর্যন্ত বাগানটা টিকিয়ে রাখার সাধ্য তাদের ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hand That Holds Back",
+          "bn": "যে হাত দিতে চায় না"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse or reports an occasion for it. One general narration, not linked to it by them, speaks to the sense of withholding. In Sahih al-Bukhari (1433), Asma (RA) relates: 'The Prophet (ﷺ) said to me, \"Do not withhold your money, (for if you did so) Allah would withhold His blessings from you.\"' It is advice given to a believer about her own hand, and the warning in it is best taken the same way: as a word to oneself about what one is holding, and not as a measure to hold against others.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো উপলক্ষও জানায়নি। একটি সাধারণ হাদীস আছে, তাঁরা একে আয়াতটির সঙ্গে যুক্ত করেননি, তবে আটকে রাখার অর্থটির সঙ্গে তা মেলে। সহীহ বুখারীতে (১৪৩৩) আসমা (রাঃ) বলেন, নবী ﷺ আমাকে বলেছেন, 'তোমার সম্পদ আটকে রেখো না, তাহলে আল্লাহও তোমার থেকে তাঁর বরকত আটকে রাখবেন।' উপদেশটি দেওয়া হয়েছে একজন মুমিন নারীকে, তাঁর নিজের হাত নিয়ে। এর সতর্কবাণীও সেভাবেই নেওয়া ভালো: নিজের হাতে কী আটকে আছে তা নিয়ে নিজেকে বলা কথা, অন্যকে মাপার কাঠি নয়।"
+          },
+          {
+            "en": "So this needs saying plainly. The verse describes the owners of one garden on one morning, and it licenses nothing against any living person or community. It does not allow anyone to look at a neighbour's loss and call it the wage of stinginess, or to treat every confident and well-off person as one of these owners. Whether a resolve is itself counted against a person is a question al-Qurtubi takes up at 68:19, and the reflection on that verse carries it. What the owners said about themselves begins in 68:26.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি বাগানের মালিকদের একদিন সকালের কথা বলে। জীবিত কোনো মানুষ বা গোষ্ঠীর বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীর ক্ষতি দেখে তাকে কৃপণতার ফল বলার সুযোগ এখানে নেই। আত্মবিশ্বাসী আর সচ্ছল মানুষ মাত্রই এই মালিকদের মতো, এমন ভাবারও সুযোগ নেই। শুধু সংকল্পের জন্যই মানুষকে ধরা হয় কি না, সে প্রশ্ন কুরতুবী তুলেছেন ৬৮:১৯ আয়াতে, ওই আয়াতের আলোচনায় তা আছে। মালিকেরা নিজেদের সম্পর্কে কী বলেছিল, তার শুরু ৬৮:২৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Strongly, and Which Way",
+          "bn": "কত জোরে, কোন দিকে"
+        },
+        "p": [
+          {
+            "en": "Set the readings side by side and the walkers hardly change their pace. In earnest, agreed, aiming, withholding, angry, in want: in each case they are on the road early, and sure. What follows is our own reflection. Rising early, agreeing, planning and feeling equal to the work are things we ask for in our children and praise in our colleagues. This verse shows them all harnessed to a plan for keeping hungry people away. They measure the force of a deed. They cannot say whether the deed is good.",
+            "bn": "মতগুলো পাশাপাশি রাখলে দেখা যায়, পথচারীদের চলার গতি তেমন বদলায় না। একাগ্র, একমত, লক্ষ্যমুখী, আটকে রাখতে ব্যস্ত, রাগান্বিত, অভাবী: যে অর্থই ধরি, তারা ভোরে পথে নেমেছে, আর তারা নিশ্চিত। এরপরের কথাটুকু আমাদের নিজেদের ভাবনা। ভোরে ওঠা, একমত হওয়া, পরিকল্পনা করা, কাজটা পারব বলে ভরসা রাখা: এসব আমরা সন্তানদের মধ্যে দেখতে চাই, সহকর্মীদের মধ্যে দেখলে প্রশংসা করি। এ আয়াতে সবগুলোই জোতা হয়েছে মিসকীনদের দূরে রাখার কাজে। কাজে কতটা জোর আছে, এগুলো তা মাপে। কাজটা ভালো কি না, তা বলতে পারে না।"
+          },
+          {
+            "en": "So there are two questions to ask on the way, before the garden comes into view. The first is about direction: who is meant to lose if this works? If the answer is someone weaker than I am, then my energy is the last thing I should be admiring. The second is about ability: what am I counting on that only Allah can keep? An early start can carry a parcel of food to a door as easily as it can carry a lock. The owners learned where they were going when they arrived. A reader can ask sooner.",
+            "bn": "তাই বাগান চোখে পড়ার আগে, পথেই দুটি প্রশ্ন করে নেওয়া যায়। প্রথমটি দিক নিয়ে: কাজটা সফল হলে কার হারানোর কথা? উত্তর যদি হয় আমার চেয়ে দুর্বল কেউ, তবে নিজের উদ্যম নিয়ে মুগ্ধ হওয়ার কিছু নেই। দ্বিতীয়টি সামর্থ্য নিয়ে: এমন কিসের উপর ভরসা করে আছি, যা কেবল আল্লাহই টিকিয়ে রাখতে পারেন? ভোরে বেরিয়ে কারও দরজায় খাবারের পুঁটলি পৌঁছে দেওয়া যায়, আবার দরজায় তালাও ঝোলানো যায়। মালিকেরা কোথায় যাচ্ছিল, তা বুঝেছিল পৌঁছানোর পর। পাঠক প্রশ্নটা আগেই করতে পারেন।"
+          }
+        ]
+      }
+    ]
+  },
   "68:26": {
     "sections": [
       {

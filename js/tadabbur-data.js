@@ -74743,6 +74743,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "If you cannot do what is asked, come and say so truthfully; if you only do not want to, admit it. Do not hide in silence, and leave other people's excuses to Allah.",
     "lessonBn": "যা চাওয়া হয়েছে তা না পারলে এসে সত্যিটা বলুন, আর শুধু ইচ্ছে না থাকলে সেটাও স্বীকার করুন। নীরবতার আড়ালে লুকাবেন না, আর অন্যের ওজর আল্লাহর উপর ছেড়ে দিন।"
+  },
+  "68:25": {
+    "reflectionEn": "They rose early, and they agreed with one another. They had a plan, and they felt able to carry it out. Said of a harvest shared with the poor, every one of those would be praise. Here they carry a plan to keep the poor away, and the four words of this verse follow the owners up to the last stretch of road before they see what the night has done. Nobody on that road doubts himself. That is what makes it worth stopping over. Energy, agreement and confidence tell me how hard I am going; they do not tell me where. When I feel most able, have I asked who will be worse off if I succeed? And have I remembered who keeps what I am walking towards?",
+    "reflectionBn": "তারা ভোরে উঠেছে, নিজেদের মধ্যে একমত হয়েছে। হাতে পরিকল্পনা আছে, মনে বিশ্বাস আছে যে কাজটা তারা পারবে। মিসকীনদের সঙ্গে নিয়ে ফসল তোলার বেলায় এর প্রতিটিই হতো প্রশংসার কথা। অথচ এখানে এগুলো বয়ে নিচ্ছে মিসকীনদের দূরে রাখার ফন্দি। আয়াতের চারটি শব্দ বাগানের মালিকদের সঙ্গে চলে পথের শেষ অংশটুকু পর্যন্ত, রাতে কী ঘটে গেছে তা চোখে পড়ার ঠিক আগে। সে পথে কারও মনে নিজেকে নিয়ে কোনো সন্দেহ নেই। থেমে ভাবার জায়গা এটাই। উদ্যম, ঐক্য আর আত্মবিশ্বাস বলে দেয় আমি কত জোরে চলছি, কোন দিকে চলছি তা বলে না। যখন নিজেকে সবচেয়ে সক্ষম মনে হয়, তখন কি ভেবে দেখি আমি সফল হলে কার ক্ষতি হবে? আর যার দিকে হেঁটে যাচ্ছি, তা কে টিকিয়ে রেখেছেন, সে কথা কি মনে থাকে?",
+    "pointsEn": [
+      "What have I been most determined about this month, and who would lose something if I got it?",
+      "When did I last take the agreement of people around me as proof that a plan was right?",
+      "What am I sure I can do tomorrow, and have I said 'if Allah wills' over it and meant it?",
+      "Is there someone I have begun to resent only because they might ask me for something?",
+      "Which good deed deserves the early start and the firm resolve that I usually save for my own gain?"
+    ],
+    "pointsBn": [
+      "এ মাসে কোন ব্যাপারে আমি সবচেয়ে বেশি জেদ ধরে আছি? তা পেয়ে গেলে কে কিছু হারাবে?",
+      "আশপাশের সবাই রাজি, তাই পরিকল্পনাটা নিশ্চয়ই ঠিক: শেষ কবে এমন ভেবেছি?",
+      "আগামীকাল কোন কাজটা পারবই বলে ধরে রেখেছি? তার উপর কি মন থেকে 'ইনশাআল্লাহ' বলেছি?",
+      "এমন কেউ কি আছে, যে কিছু চেয়ে বসতে পারে শুধু এই ভয়ে আমি তার উপর বিরক্ত হতে শুরু করেছি?",
+      "নিজের লাভের জন্য যে ভোরে ওঠা আর দৃঢ় সংকল্প তুলে রাখি, কোন নেক আমল তার বেশি হকদার?"
+    ],
+    "lessonEn": "Before you put your strength behind a plan, ask whom it shuts out; feeling able is not the same as being right, and what you are sure of is still in Allah's hand.",
+    "lessonBn": "কোনো পরিকল্পনার পেছনে শক্তি ঢালার আগে ভেবে দেখুন তাতে কে বাদ পড়ছে। নিজেকে সক্ষম মনে হওয়া আর সঠিক হওয়া এক নয়, আর যা নিয়ে আপনি নিশ্চিত, তাও আল্লাহরই হাতে।"
   }
 };
 
