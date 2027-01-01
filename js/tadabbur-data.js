@@ -72363,6 +72363,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say in private what you said in company, and when a true word of yours is held up against you, live by it instead of wishing it unsaid.",
     "lessonBn": "সবার সামনে যা বলেছেন, আড়ালেও তা-ই বলুন। নিজের বলা সত্য কথা নিজের বিপক্ষে গেলে তা মেনে চলুন, কথাটা না বললেই হতো বলে আফসোস করবেন না।"
+  },
+  "2:207": {
+    "reflectionEn": "Three verses describe a man who is all words. Then one short verse brings in someone else, and we never hear this person speak. We are told only what they do: they sell themselves, looking for Allah's pleasure. Nothing here praises throwing a life away. What is given up is the claim to belong to myself: the comfort I guard, the money I count as safety, the silence that keeps me out of trouble. And the verse does not end on the price. It ends on the One who receives it, and He is kind to His servants. So what have I been holding back from Him, as if it would not be safe in His care?",
+    "reflectionBn": "পরপর তিনটি আয়াত এমন একজনের কথা বলে, যার সবটাই মুখের কথা। তারপর ছোট্ট একটি আয়াতে আসে আরেকজন, আর তার মুখে আমরা একটা কথাও শুনি না। শুধু জানি সে কী করে: আল্লাহর সন্তুষ্টি চেয়ে সে নিজেকে বেচে দেয়। জীবন ছুড়ে ফেলার কোনো প্রশংসা এখানে নেই। ছাড়তে হয় 'আমি শুধু আমার' এই দাবিটা: যে আরাম আমি আগলে রাখি, যে টাকাকে নিরাপত্তা ভাবি, যে চুপ থাকা আমাকে ঝামেলা থেকে বাঁচায়। আয়াতটি দামের কথায় শেষ হয় না। শেষ হয় তাঁর কথায়, যাঁর হাতে এ সব তুলে দেওয়া হয়, আর তিনি বান্দাদের প্রতি বড়ই মমতাময়। তাহলে তাঁর কাছ থেকে আমি কী আটকে রেখেছি, যেন তাঁর কাছে তা নিরাপদ থাকবে না?",
+    "pointsEn": [
+      "When I last gave something up for Allah, what was I really looking for?",
+      "Which comfort would be hardest for me to let go of if obeying Allah asked for it?",
+      "Is there an honest word I owe someone, and what am I protecting by not saying it?",
+      "Do I look after my body and my life as something Allah has trusted me with?",
+      "Where have I already seen that Allah was kind to me after I let something go?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন আল্লাহর জন্য কিছু ছেড়েছি, আসলে আমি কী চাইছিলাম?",
+      "আল্লাহর কথা মানতে গিয়ে কোন আরামটা ছাড়তে হলে আমার সবচেয়ে কষ্ট হবে?",
+      "কাউকে কি একটা সৎ কথা বলা আমার বাকি আছে? না বলে আমি কী বাঁচাচ্ছি?",
+      "নিজের শরীর আর জীবনকে কি আমি আল্লাহর দেওয়া আমানত মনে করে যত্নে রাখি?",
+      "কিছু ছেড়ে দেওয়ার পর আল্লাহর মমতা আমি নিজের জীবনে কোথায় দেখেছি?"
+    ],
+    "lessonEn": "Ask what you are seeking, and give Allah what He asks of you, in money, comfort or honest words; your life is His trust to guard, and He is kind to His servants.",
+    "lessonBn": "নিজেকে জিজ্ঞেস করুন আপনি কী চাইছেন, আর আল্লাহ যা চান তা তাঁকে দিন: টাকা, আরাম কিংবা সৎ কথা। জীবনটা তাঁর আমানত, একে আগলে রাখুন; তিনি বান্দাদের প্রতি মমতাময়।"
   }
 };
 

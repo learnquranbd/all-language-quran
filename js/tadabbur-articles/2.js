@@ -21611,6 +21611,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:207": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Talks, the Other Gives",
+          "bn": "একজন বলে, অন্যজন দেয়"
+        },
+        "p": [
+          {
+            "en": "The passage has been following one man. In 2:204 his speech pleases and he calls Allah to witness what is in his heart; in 2:205 he works at ruin; in 2:206 he is told to fear Allah and pride takes hold of him. Then the opening words of 2:204 return, wa mina n-nas, and among people, and someone else stands there. Ibn Kathir explains: having told of the hypocrites' blameworthy traits, Allah mentions the praiseworthy traits of the believers.",
+            "bn": "এতক্ষণ আয়াতগুলো একজনের পিছু পিছু চলছিল। ২:২০৪ আয়াতে তার কথা মুগ্ধ করে, আর নিজের মনের ব্যাপারে সে আল্লাহকে সাক্ষী মানে। ২:২০৫ আয়াতে সে নামে ধ্বংসের কাজে। ২:২০৬ আয়াতে তাকে আল্লাহকে ভয় করতে বলা হয়, আর অহংকার তাকে চেপে ধরে। এবার ২:২০৪ আয়াতের শুরুর শব্দগুলো ফিরে আসে, ওয়া মিনান নাস, আর মানুষের মধ্যে আছে। কিন্তু সামনে দাঁড়িয়ে অন্য একজন। ক্রমটা ইবন কাসীর বুঝিয়ে দেন: মুনাফিকদের নিন্দনীয় স্বভাবের কথা জানিয়ে আল্লাহ মুমিনদের প্রশংসনীয় স্বভাবের কথা বলেছেন।"
+          },
+          {
+            "en": "At-Tabari sets the two side by side. One says with his tongue what is not in his soul, and pride seizes him when he is forbidden. The other sells himself and seeks from Allah the pleasure of Allah. One more thing, and this remark is our own: the first man was introduced by his talk and his oath. This one is given no speech and no name. We learn what he gives, what he hopes for, and Who is kind.",
+            "bn": "তাবারী দুজনকে পাশাপাশি দাঁড় করান। একজন মুখে এমন কথা বলে যা তার মনে নেই, আর নিষেধ করলে অহংকার তাকে পেয়ে বসে। অন্যজন নিজেকে বেচে দেয়, আর আল্লাহর কাছে চায় আল্লাহরই সন্তুষ্টি। আরেকটা জিনিস চোখে পড়ে, এটুকু আমাদের নিজেদের কথা। প্রথমজনকে চেনানো হয়েছিল তার কথা আর কসম দিয়ে। এর মুখে কোনো কথা নেই, কোনো নামও নেই। আমরা শুধু জানতে পারি সে কী দেয়, কী আশা করে, আর কে মমতাময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb That Faces Both Ways",
+          "bn": "বেচা, নাকি কিনে নেওয়া?"
+        },
+        "p": [
+          {
+            "en": "The verb is yashri. At-Tabari says that shara means sold, and al-Qurtubi glosses yashri as yabi', he sells. His example is 12:20, wa sharawhu, where Yusuf (AS) was sold for a paltry price. The root sense, al-Qurtubi says, is exchange, one thing taken in place of another. The reflection on 4:74 meets the same verb, with the life of this world as the thing sold. Here what is sold is nafsahu, his own self.",
+            "bn": "ক্রিয়াটি ইয়াশরী। তাবারী বলেন, শারা মানে বেচে দিয়েছে। কুরতুবীও ইয়াশরীর অর্থ করেন ইয়াবী'উ, সে বেচে। উদাহরণ দেন ১২:২০ আয়াত থেকে, ওয়া শারাওহু, যেখানে ইউসুফ (আঃ)-কে নামমাত্র দামে বেচে দেওয়া হয়েছিল। কুরতুবী জানান, শব্দটির মূল ভাব হলো বদল, একটার জায়গায় আরেকটা নেওয়া। ৪:৭৪ আয়াতের আলোচনায় এই ক্রিয়াই এসেছে, সেখানে যা বেচা হয় তা দুনিয়ার জীবন। এখানে যা বেচা হচ্ছে তা নাফসাহু, তার নিজের সত্তা।"
+          },
+          {
+            "en": "Al-Qurtubi also records that some people take shara in the sense of ishtara, bought. Whoever reads the verse about Suhayb (RA), he remarks, needs this sense, because Suhayb bought himself with his wealth and did not sell himself. Then he allows a way back: if Suhayb's readiness to face the men who stopped him counts as a sale of himself to Allah, the word keeps its meaning of selling. One verb can hold both: paying to be free, and handing oneself over.",
+            "bn": "কুরতুবী এ-ও জানান যে কেউ কেউ শারা শব্দটিকে ইশতারা, অর্থাৎ কেনা অর্থেও নিয়েছেন। তাঁর মন্তব্য: আয়াতটি যিনি সুহাইব (রাঃ)-এর ব্যাপারে পড়েন, তাঁর এই অর্থটাই দরকার। কারণ সুহাইব নিজের সম্পদ দিয়ে নিজেকে কিনে নিয়েছিলেন, বেচেননি। এরপর তিনি ফেরার একটা পথও রাখেন। যারা পথ আটকেছিল, তাদের মুখোমুখি হতে সুহাইবের প্রস্তুত থাকাকে যদি আল্লাহর কাছে নিজেকে বেচা ধরা হয়, তবে শব্দটির বেচা অর্থই ঠিক থাকে। একটি ক্রিয়ায় তাই দুজনেরই জায়গা হয়: যে দাম দিয়ে মুক্ত হয়, আর যে নিজেকে সঁপে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Handed Over to His Commands",
+          "bn": "তাঁর হুকুমের হাতে নিজেকে তুলে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "What does it mean to sell oneself? Al-Qurtubi answers briefly: selling the self here is giving it over to the commands of Allah. Al-Muyassar names two things, struggle in His way and holding firmly to obeying Him. As-Sa'di describes people given success by Allah, who sold themselves and gave themselves freely, seeking Allah's pleasure and hoping for His reward. None of these explanations speaks of death. As this page understands them, what is given up is a self that wants to be its own master.",
+            "bn": "নিজেকে বেচা মানে কী? কুরতুবীর জবাব ছোট্ট: এখানে নিজেকে বেচা হলো আল্লাহর হুকুমের জন্য নিজেকে দিয়ে দেওয়া। মুয়াসসার দুটি জিনিসের নাম নেয়, তাঁর পথে জিহাদ আর তাঁর আনুগত্যে অটল থাকা। সা'দী বলেন এমন মানুষের কথা, যাঁদের আল্লাহ তাওফিক দিয়েছেন। তাঁরা আল্লাহর সন্তুষ্টি চেয়ে আর তাঁর সওয়াবের আশায় নিজেদের বেচে দিয়েছেন, অকাতরে দিয়ে দিয়েছেন। এসব ব্যাখ্যার কোনোটিতেই মৃত্যুর কথা নেই। আমরা যেমন বুঝি, এখানে ছাড়তে হয় সেই মনটাকে, যে নিজেই নিজের মালিক হতে চায়।"
+          },
+          {
+            "en": "At-Tabari, Ibn Kathir and as-Sa'di all open 9:111 beside this verse, where Allah has bought from the believers their selves and their wealth for Paradise. As-Sa'di draws out what kind of buyer this is: they paid the price to One who is able to pay, true to His word, and kind to the servants. The reflection on 9:111 and 9:112 stays with that sale and its terms. Notice only that it names wealth beside the self, and that 9:112 describes the sellers by repentance, worship and praise.",
+            "bn": "তাবারী, ইবন কাসীর আর সা'দী তিনজনই এ আয়াতের পাশে ৯:১১১ খুলে ধরেন, যেখানে আল্লাহ জান্নাতের বিনিময়ে মুমিনদের কাছ থেকে তাদের জান ও মাল কিনে নিয়েছেন। ক্রেতা কেমন, সা'দী তা দেখিয়ে দেন: তাঁরা দাম তুলে দিয়েছেন এমন একজনের হাতে, যিনি শোধ করতে সক্ষম, কথা রাখেন, আর বান্দাদের প্রতি মমতাময়। সেই কেনাবেচা আর তার শর্তের কথা আছে ৯:১১১ ও ৯:১১২ আয়াতের আলোচনায়। এখানে শুধু দুটি জিনিস খেয়াল করুন। সেখানে জানের পাশে মালের নামও আছে। আর ৯:১১২ আয়াত বিক্রেতাদের চেনায় তওবা, ইবাদত আর প্রশংসা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Aim, Not a Loss",
+          "bn": "চাওয়াটা সন্তুষ্টি, ক্ষতি নয়"
+        },
+        "p": [
+          {
+            "en": "Then comes the reason: ibtigha'a mardat Allah, seeking the pleasure of Allah. At-Tabari unfolds it as for the sake of seeking it, and al-Qurtubi names the grammar, a noun that tells why an act is done. Mardat, he adds, is simply rida, being pleased. The same phrase returns in 2:265, of people who spend their wealth, and in 4:114, of whoever urges charity, kindness or peace between people. What those people give is money and good words.",
+            "bn": "এরপর আসে কারণ: ইবতিগাআ মারদাতিল্লাহ, আল্লাহর সন্তুষ্টি চেয়ে। তাবারী কথাটা খুলে বলেন, সেই সন্তুষ্টি চাওয়ার জন্যই। কুরতুবী ব্যাকরণটা ধরিয়ে দেন, এ এমন বিশেষ্য যা জানায় কাজটা কেন করা হলো। আর মারদাত মানে সোজা কথায় রিদা, সন্তুষ্ট হওয়া। কথাটা আবার এসেছে ২:২৬৫ আয়াতে, যারা সম্পদ খরচ করে তাদের বেলায়। এসেছে ৪:১১৪ আয়াতেও, যে দান, ভালো কাজ বা মানুষের মধ্যে মিলমিশের কথা বলে তার বেলায়। তারা যা দেয় তা হলো টাকা আর ভালো কথা।"
+          },
+          {
+            "en": "So the verse tells us what this person is looking for, and it is not death, pain or loss. A cost may come, but a cost is not a goal. The question left with us, in this page's own words, is about aim. The same gift can be given to be seen, to win an argument or to quiet a feeling of guilt. What makes it this sale is the One whose pleasure is being sought.",
+            "bn": "তাহলে এই মানুষটি কী খুঁজছে, আয়াত নিজেই তা বলে দিচ্ছে। সে মৃত্যু খুঁজছে না, কষ্ট বা ক্ষতিও না। দাম দিতে হতে পারে, কিন্তু দাম দেওয়াটা লক্ষ্য নয়। আয়াত আমাদের সামনে যে প্রশ্ন রেখে যায় তা নিয়তের, আর এ কথাটা আমাদের নিজেদের। একই দান মানুষকে দেখাতে করা যায়, তর্কে জিততে করা যায়, মনের খচখচানি থামাতেও করা যায়। সেটা এই বেচাকেনা হয়ে ওঠে তখনই, যখন চাওয়া হয় শুধু আল্লাহর সন্তুষ্টি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Suhayb Leaves His Wealth Behind",
+          "bn": "সব সম্পদ ফেলে সুহাইবের পথচলা"
+        },
+        "p": [
+          {
+            "en": "About whom did it come down? One answer is Suhayb ibn Sinan (RA). Ibn Kathir lists Ibn 'Abbas, Anas, Sa'id ibn al-Musayyib, Abu 'Uthman an-Nahdi, 'Ikrimah and others for it, and al-Baghawi calls it the view of most commentators. At-Tabari has 'Ikrimah's telling: Suhayb's people seized him and he ransomed himself with his wealth. He set out as an emigrant, Qunfudh ibn 'Umayr caught up with him, and he gave up what was left of it and was let go.",
+            "bn": "আয়াতটি কার ব্যাপারে নাজিল হয়েছিল? একটি জবাব সুহাইব ইবন সিনান (রাঃ)। এ মতের পক্ষে ইবন কাসীর নাম নেন ইবন আব্বাস, আনাস, সাঈদ ইবনুল মুসাইয়িব, আবু উসমান আন-নাহদী, ইকরিমা ও আরও কয়েকজনের। বাগাভী বলেন, বেশির ভাগ তাফসীরকারের মত এটাই। ইকরিমার বর্ণনাটি আছে তাবারীতে। সুহাইবকে তাঁর লোকেরা আটকে ফেলে, তিনি নিজের সম্পদ দিয়ে নিজেকে ছাড়িয়ে নেন। এরপর হিজরতে বের হলে কুনফুয ইবন উমাইর তাঁকে ধরে ফেলে। যা বাকি ছিল তা-ও দিয়ে দিলে সে তাঁর পথ ছেড়ে দেয়।"
+          },
+          {
+            "en": "Ar-Rabi', also in at-Tabari, tells of a man of Makkah whom he does not name. They barred his way and locked him up. He offered: \"I give you my house and my wealth and whatever I own, so let me go and I will join this man!\" (our translation). They refused at first, then took it and released him. As he neared Madinah 'Umar (RA) came out with others to meet him and said: \"The sale has made a profit!\" (our translation).",
+            "bn": "তাবারীতেই রাবী'র বর্ণনায় আছে মক্কার এক লোকের কথা, যাঁর নাম তিনি বলেননি। লোকেরা তাঁর পথ আটকায়, তাঁকে বন্দি করে রাখে। তিনি প্রস্তাব দেন: \"আমার ঘর, আমার সম্পদ, আমার যা কিছু আছে সব তোমাদের দিচ্ছি। আমাকে ছেড়ে দাও, আমি এই মানুষটির সঙ্গে গিয়ে মিলি!\" (আমাদের অনুবাদ)। প্রথমে তারা রাজি হয়নি। পরে সব নিয়ে তাঁকে ছেড়ে দেয়। মদিনার কাছে পৌঁছালে উমর (রাঃ) কয়েকজনকে নিয়ে এগিয়ে এসে তাঁকে বলেন: \"বেচাকেনায় লাভ হয়েছে!\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The tellings do not match in everything. In one from Sa'id ibn al-Musayyib, a party of Quraysh followed Suhayb, and he dismounted and emptied out his quiver before they settled for his wealth. In another, which al-Baghawi and al-Qurtubi relate, he was tortured first, and it was Abu Bakr (RA) who greeted him. Some tellings also carry words of the Prophet ﷺ to him; no collector's grading for them could be confirmed here, so they are only mentioned. What the tellings share is a man who let his property go so that he could leave.",
+            "bn": "বর্ণনাগুলো সব জায়গায় মেলে না। সাঈদ ইবনুল মুসাইয়িবের একটি বর্ণনায় কুরাইশের একটি দল সুহাইবের পিছু নেয়। তিনি বাহন থেকে নেমে তূণের তীর সব বের করে ফেলেন, শেষে তারা তাঁর সম্পদ নিয়েই মিটমাট করে। বাগাভী ও কুরতুবীর আনা আরেক বর্ণনায় আগে তাঁকে নির্যাতন করা হয়, আর তাঁকে অভিনন্দন জানান আবু বকর (রাঃ)। কোনো কোনো বর্ণনায় তাঁর উদ্দেশে নবী ﷺ-এর কথাও আছে। সেগুলোর ব্যাপারে কোনো সংকলকের মান নির্ণয় এখানে নিশ্চিত করা যায়নি, তাই শুধু উল্লেখ করা হলো। সব বর্ণনায় মিল এইটুকু: একজন মানুষ চলে যাওয়ার জন্য নিজের সম্পদ ছেড়ে দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Emigrants, Helpers and Other Names",
+          "bn": "মুহাজির, আনসার ও আরও নাম"
+        },
+        "p": [
+          {
+            "en": "Qatadah's answer is wider: the Emigrants and the Helpers. At-Tabari lists it as the view that the verse means those who strove in Allah's way. The link that follows is ours. 59:8 describes emigrants driven from their homes and their wealth, seeking bounty from Allah and His pleasure; 59:9 praises the people of Madinah who put them before themselves, even while in need. Beside them, leaving a house and opening a house can both be ways of giving oneself.",
+            "bn": "কাতাদার জবাব আরও চওড়া: মুহাজির ও আনসার। তাবারী একে আনেন এই মত হিসেবে যে, আয়াতে উদ্দেশ্য আল্লাহর পথে জিহাদকারীরা। এর পরের যোগসূত্রটা আমাদের। ৫৯:৮ আয়াতে আছে সেই মুহাজিরদের কথা, যাঁদের ঘর আর সম্পদ থেকে বের করে দেওয়া হয়েছিল, আর যাঁরা চাইছিলেন আল্লাহর অনুগ্রহ ও সন্তুষ্টি। ৫৯:৯ আয়াত প্রশংসা করে মদিনার মানুষদের, যাঁরা নিজেদের অভাবের মধ্যেও তাঁদের আগে রেখেছেন। এ দুই আয়াতের পাশে রেখে পড়লে মনে হয়, ঘর ছেড়ে যাওয়া আর ঘরের দরজা খুলে দেওয়া, দুটোই নিজেকে দিয়ে দেওয়ার পথ হতে পারে।"
+          },
+          {
+            "en": "Other reports bring other names. 'Ikrimah adds Abu Dharr al-Ghifari (RA), whose family held him and who twice slipped away to the Prophet ﷺ. Al-Baghawi relates from Ibn 'Abbas (RA) and ad-Dahhak that it was the party of ar-Raji', who are spoken of in the reflection on 2:204. Views about 'Ali, and about az-Zubayr and al-Miqdad (RA), are only mentioned here. Ibn Kathir says most took it of everyone who strives in Allah's way. So he and al-Baghawi each report a majority, and not the same one.",
+            "bn": "অন্য বর্ণনায় আসে অন্য নাম। ইকরিমা যোগ করেন আবু যর গিফারী (রাঃ)-এর কথা। পরিবার তাঁকে আটকে রেখেছিল, আর দুবার তিনি তাদের হাত ফসকে নবী ﷺ-এর কাছে চলে আসেন। বাগাভী ইবন আব্বাস (রাঃ) ও দাহহাক থেকে আনেন রাজী'র দলটির কথা, যাঁদের প্রসঙ্গ আছে ২:২০৪ আয়াতের আলোচনায়। আলী (রাঃ)-কে নিয়ে একটি মত আর যুবাইর ও মিকদাদ (রাঃ)-কে নিয়ে আরেকটি মত এখানে শুধু উল্লেখ করা হলো। ইবন কাসীর বলেন, বেশির ভাগের মতে আয়াতটি আল্লাহর পথে প্রত্যেক জিহাদকারীর ব্যাপারে। অর্থাৎ তিনি আর বাগাভী দুজনেই 'বেশির ভাগের' মত জানান, কিন্তু মত দুটি এক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Who Speaks Up",
+          "bn": "যে চুপ করে থাকেনি"
+        },
+        "p": [
+          {
+            "en": "A third answer is the one who commands good and forbids wrong. Al-Qurtubi says 'Umar, 'Ali and Ibn 'Abbas (RA) understood it so, and at-Tabari judges this closest to the verse as it reads, since the passage sets this person against a wrongdoer who would not be corrected. He does not turn away the report about Suhayb: a verse may come down for one cause and mean everyone its words cover. That is his judgement, set down here as his.",
+            "bn": "তৃতীয় জবাব হলো সেই মানুষ, যে ভালো কাজের আদেশ দেয় আর মন্দ কাজে বাধা দেয়। কুরতুবী বলেন, উমর, আলী ও ইবন আব্বাস (রাঃ) আয়াতটি এভাবেই বুঝেছেন। তাবারীর বিচারে আয়াতের প্রকাশ্য কথার সবচেয়ে কাছের অর্থ এটাই, কারণ এখানে মানুষটিকে দাঁড় করানো হয়েছে এমন এক অন্যায়কারীর বিপরীতে, যে শোধরাতে রাজি হয়নি। সুহাইবের বর্ণনাও তিনি ফিরিয়ে দেন না। একটি আয়াত কোনো এক কারণে নাজিল হতে পারে, আর তার শব্দ যাদের ধরে তাদের সবাইকেই বোঝাতে পারে। এ বিচার তাঁর, তাঁর নামেই এখানে রাখা হলো।"
+          },
+          {
+            "en": "Abu al-Khalil, in at-Tabari, relates that 'Umar (RA) heard someone recite this verse and said the words of loss taught in 2:156, grieving over a man who was wronged for commanding good. It is grief we hear, not a cheer. Nothing in the report says that the man went looking for harm. When and how a wrong should be corrected, and on what conditions, al-Qurtubi leaves to his commentary on Al 'Imran.",
+            "bn": "তাবারীতে আবুল খলীল জানান, উমর (রাঃ) একজনকে এ আয়াত পড়তে শুনে বিপদের সেই কথাটি বলেন, যা ২:১৫৬ আয়াতে শেখানো হয়েছে। ভালো কাজের আদেশ দিতে গিয়ে জুলুমের শিকার হওয়া একজন মানুষের জন্য তিনি শোক করছিলেন। এখানে যা শোনা যায় তা শোক, উল্লাস নয়। মানুষটি নিজের ক্ষতি খুঁজতে গিয়েছিল, এমন কথা বর্ণনায় নেই। অন্যায় কখন আর কীভাবে শোধরাতে হবে, তার শর্তই বা কী, সে আলোচনা কুরতুবী রেখে দেন আলে ইমরানের তাফসীরের জন্য।"
+          },
+          {
+            "en": "Al-Baghawi ends with a hadith from Abu Umamah (RA). Ibn Majah (4012) has it at more length, without a grading: \"A man came to the Messenger of Allah (ﷺ) at the first pillar and said: ‘O Messenger of Allah, which Jihad is best?’ but he kept quiet. When he saw the second Pillar, he asked again, and he kept quiet. When he stoned ‘Aqabah Pillar, he placed his foot in the stirrup, to ride, and said: ‘Where is the one who was asking?’ (The man) said: ‘Here I am, O Messenger of Allah.’ He said: ‘A word of truth spoken to an unjust ruler.’\" The answer is a word.",
+            "bn": "বাগাভী তাঁর আলোচনা শেষ করেন আবু উমামা (রাঃ)-এর একটি হাদিস দিয়ে। ইবন মাজাহ (৪০১২) সেটি আরও বিস্তারিত এনেছেন, কোনো মান উল্লেখ করেননি: \"প্রথম জামরার কাছে এক লোক আল্লাহর রাসূল ﷺ-এর সামনে এসে বলল, হে আল্লাহর রাসূল, কোন জিহাদ সবচেয়ে উত্তম? তিনি চুপ রইলেন। দ্বিতীয় জামরা দেখার পর সে আবার জিজ্ঞেস করল, তিনি চুপ রইলেন। জামরাতুল আকাবায় পাথর মারার পর তিনি বাহনে চড়তে রেকাবে পা রাখলেন, বললেন, প্রশ্নকারী কোথায়? সে বলল, এই যে আমি, হে আল্লাহর রাসূল। তিনি বললেন, জালিম শাসকের সামনে সত্য কথা।\" (আমাদের অনুবাদ)। উত্তরটা একটা কথা, মুখে বলা কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Permission to Waste a Life",
+          "bn": "জীবন নষ্ট করার অনুমতি নয়"
+        },
+        "p": [
+          {
+            "en": "Some reports under this verse come from early battlefields, and they are left aside here. Look instead at how Suhayb (RA) gave. In the telling al-Baghawi and al-Qurtubi relate, he asks the men holding him to take his wealth and leave him his religion, and he sets a condition: a mount, and provisions for the road. He lets his property go and keeps what he needs to live and travel. The one who commands good gives something else, an honest word. Comfort, we would add, is part of both gifts: a settled home, a safe silence.",
+            "bn": "এ আয়াতের কিছু বর্ণনা এসেছে প্রথম যুগের যুদ্ধের ময়দান থেকে, সেগুলো এখানে সরিয়ে রাখা হলো। বরং দেখুন সুহাইব (রাঃ) কীভাবে দিয়েছিলেন। বাগাভী ও কুরতুবীর আনা বর্ণনায় যারা তাঁকে আটকে রেখেছিল, তাদের তিনি বলেন তাঁর সম্পদ নিয়ে তাঁর দ্বীনটা তাঁকে ছেড়ে দিতে। সঙ্গে একটা শর্তও রাখেন: একটি বাহন আর পথের খরচ। সম্পদ তিনি ছেড়ে দেন, কিন্তু বেঁচে থাকতে আর পথ চলতে যা লাগে তা রেখে দেন। যে ভালো কাজের আদেশ দেয়, সে দেয় অন্য জিনিস, একটা সৎ কথা। আমরা যোগ করি, দুটো দেওয়ার মধ্যেই আরাম ছাড়া আছে: একটায় গোছানো ঘর, আরেকটায় নিরাপদ নীরবতা।"
+          },
+          {
+            "en": "So this needs saying plainly. The verse describes what it describes, believers giving something up for Allah, and it licenses nothing against any living person or community. It is no slogan for any conflict today. Nobody may use it to seek death, to gamble with their own life, or to send someone else towards death. A little earlier stands 2:195: do not throw yourselves, with your own hands, into destruction. The reflection there shows how it was read. What belongs to Allah is to be looked after.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বলছে তা-ই বলছে: মুমিনরা আল্লাহর জন্য কিছু ছেড়ে দিচ্ছেন। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজকের কোনো সংঘাতের স্লোগানও এটি নয়। এর নাম নিয়ে কেউ মৃত্যু খুঁজতে পারে না, নিজের জীবন নিয়ে বাজি ধরতে পারে না, অন্যকেও মৃত্যুর দিকে পাঠাতে পারে না। একটু আগেই আছে ২:১৯৫: নিজের হাতে নিজেদের ধ্বংসের মধ্যে ছুড়ে ফেলো না। আয়াতটি কীভাবে পড়া হয়েছে, তা আছে সেখানকার আলোচনায়। যা আল্লাহর, তার যত্ন নিতে হয়।"
+          },
+          {
+            "en": "And if your own life has begun to feel not worth keeping, please do not hear this verse as agreeing. It ends by saying that Allah is kind to the servants, and you are one of them. Speak today to someone you trust, or to a doctor, and if you are in danger now, call your local emergency number. The reflection on 4:29 and 4:30 says more, gently.",
+            "bn": "আর যদি আপনার মনে হতে থাকে নিজের জীবনটা রাখার মতো নয়, দয়া করে ভাববেন না এ আয়াত তাতে সায় দিচ্ছে। আয়াতটি শেষ হয় এই বলে যে আল্লাহ বান্দাদের প্রতি মমতাময়, আর আপনিও তাঁর একজন বান্দা। আজই বিশ্বস্ত কারও সঙ্গে বা কোনো ডাক্তারের সঙ্গে কথা বলুন। এই মুহূর্তে বিপদে থাকলে আপনার এলাকার জরুরি নম্বরে ফোন করুন। ৪:২৯ ও ৪:৩০ আয়াতের আলোচনায় আরও কিছু কথা আছে, নরম করে বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Last Word Is Kindness",
+          "bn": "শেষ কথাটি মমতার"
+        },
+        "p": [
+          {
+            "en": "The verse could have stopped at the price. It goes on: wa Allahu ra'ufun bil-'ibad, and Allah is kind to the servants. At-Tabari explains ra'fah as the tenderness of mercy. Allah, he says, has wide mercy for the servant who sells himself to Him and for others of His believing servants, in this life and the next, and He will make good their reward. The same words close 3:30, where they follow a warning. Here they follow a gift.",
+            "bn": "আয়াতটি দামের কথাতেই থামতে পারত। কিন্তু এগিয়ে গিয়ে বলে: ওয়াল্লাহু রাঊফুম বিল-ইবাদ, আর আল্লাহ বান্দাদের প্রতি বড়ই মমতাময়। তাবারীর ব্যাখ্যায় রা'ফাহ হলো রহমতের কোমলতা। তিনি বলেন, যে বান্দা আল্লাহর কাছে নিজেকে বেচে দেয় তার জন্য, আর তাঁর অন্য মুমিন বান্দাদের জন্যও, দুনিয়া ও আখিরাতে আল্লাহর রহমত বিশাল। তাদের সওয়াব তিনি পুরোপুরি বুঝিয়ে দেবেন। এই একই কথায় শেষ হয়েছে ৩:৩০ আয়াতও। সেখানে কথাটা আসে সতর্ক করার পর, এখানে আসে দেওয়ার পর।"
+          },
+          {
+            "en": "As-Sa'di finds the kindness there before the sale as well. It was from Allah's kindness and mercy, he says, that He enabled them to do this, and His kindness makes sure they gain what they sought. So do not ask, he adds, what will come to them from the Most Generous. As we read him, the giver gives out of what was already received.",
+            "bn": "সা'দী দেখান, মমতাটা বেচাকেনার আগেও ছিল। তিনি বলেন, আল্লাহ যে তাঁদের এ কাজের তাওফিক দিয়েছেন, সেটাই তাঁর মমতা ও রহমত। আবার তাঁর মমতাই নিশ্চিত করে যে তাঁরা যা চেয়েছেন তা পাবেন। তাই জিজ্ঞেসই কোরো না, দয়াময় দাতার কাছ থেকে তাঁরা কী পাবেন। তাঁর কথা থেকে আমরা যা বুঝি, মানুষ যা দেয়, তা আগে পাওয়া জিনিস থেকেই দেয়।"
+          },
+          {
+            "en": "For most of us this sale is made in small coins. An income left because it was not clean. An hour of sleep given to a sick parent. An honest word, said gently, where silence was safer. Nobody may ever tell these stories, and the verse does not name its seller either. Before each one we can ask what we are seeking. And when the giving hurts, we can remember whose care it went into: Allah is kind to the servants.",
+            "bn": "আমাদের বেশির ভাগের জীবনে এই বেচাকেনা হয় খুচরো পয়সায়। হালাল নয় বলে একটা আয় ছেড়ে দেওয়া। অসুস্থ মা বা বাবার জন্য এক ঘণ্টার ঘুম দেওয়া। চুপ থাকাটাই যেখানে নিরাপদ, সেখানে নরম করে সৎ কথাটা বলা। এসব গল্প হয়তো কেউ কোনোদিন বলবে না, আয়াতও তো মানুষটির নাম বলেনি। প্রতিবার দেওয়ার আগে নিজেকে জিজ্ঞেস করা যায়, আমি কী চাইছি। আর দিতে গিয়ে যখন কষ্ট হয়, মনে করা যায় জিনিসটা কার কাছে গেল: আল্লাহ বান্দাদের প্রতি বড়ই মমতাময়।"
+          }
+        ]
+      }
+    ]
+  },
   "2:208-209": {
     "sections": [
       {
