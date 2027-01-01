@@ -77381,6 +77381,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Good that costs you something has to be entered, not admired from a distance; stop circling the hard deed you already know, and throw yourself into it.",
     "lessonBn": "যে ভালো কাজে কষ্ট আছে, দূর থেকে তার তারিফ করলে চলে না, তাতে নামতে হয়। যে কঠিন কাজটা আপনি আগে থেকেই চেনেন, তার চারপাশে আর না ঘুরে ঝাঁপিয়ে পড়ুন।"
+  },
+  "96:18": {
+    "reflectionEn": "Two words answer a man who counted on his crowd: We will call the zabaniya. They are angels, and their name comes from pushing. The verse does not describe them, number them or show them at work. It names them and stops. Then the surah turns to the servant who was praying and tells him to go down in prostration. He is not asked to call anyone. I find that restful. So much of my strength goes into arranging who will speak for me, who will be told, who will take my side. Here the defence of a man at prayer is taken up by the One he was praying to. What would change in me if I believed that He sees, and that His call is enough?",
+    "reflectionBn": "একজন নিজের দলবলের উপর ভরসা করে বসে ছিল। তার জবাবে এল দুটি শব্দ: আমিও যাবানিয়াকে ডাকব। তারা ফেরেশতা, আর তাদের নামটা এসেছে ধাক্কা দেওয়া থেকে। আয়াতটি তাদের বর্ণনা দেয় না, সংখ্যা বলে না, তারা কী করছে তাও দেখায় না। শুধু নামটা বলে থেমে যায়। এরপর সূরাটি ফেরে সেই বান্দার দিকে, যিনি নামাজ পড়ছিলেন। তাঁকে বলে সিজদায় যেতে। কাউকে ডাকতে তাঁকে বলা হয়নি। এতে আমি স্বস্তি পাই। কে আমার হয়ে কথা বলবে, কাকে জানাতে হবে, কে আমার পক্ষ নেবে, এসব গোছাতেই আমার কত শক্তি চলে যায়! অথচ এখানে নামাজরত মানুষটির পক্ষ নিলেন তিনিই, যাঁর জন্য সেই নামাজ। তিনি দেখছেন, আর তাঁর ডাকই যথেষ্ট, এ কথা মন থেকে মানলে আমার ভেতরে কী বদলাত?",
+    "pointsEn": [
+      "When I am treated unfairly, whom do I think of calling first, and when does Allah come to mind?",
+      "Is there someone whose prayer or good habit I have made harder, and what would it take to stop today?",
+      "Do I ever use the punishment of Allah as a threat against people I am angry with?",
+      "The angels do as they are commanded; which command of Allah have I been putting off?",
+      "Can I accept a thing of the unseen as it was told to me, without needing the details that were not given?"
+    ],
+    "pointsBn": [
+      "আমার সঙ্গে অন্যায় হলে প্রথমে কাকে ডাকার কথা ভাবি? আর আল্লাহর কথা মনে আসে কখন?",
+      "এমন কেউ কি আছে, যার নামাজ বা ভালো অভ্যাস আমি কঠিন করে তুলেছি? আজই থামতে হলে আমাকে কী করতে হবে?",
+      "যার উপর রেগে আছি, তাকে কি কখনো আল্লাহর শাস্তির ভয় দেখিয়ে শাসাই?",
+      "ফেরেশতারা যা আদেশ পান তা-ই করেন। আল্লাহর কোন আদেশটা আমি দিনের পর দিন ফেলে রেখেছি?",
+      "গায়েবের কথা যতটুকু জানানো হয়েছে, ততটুকুই কি মেনে নিতে পারি, না-বলা খুঁটিনাটির পেছনে না ছুটে?"
+    ],
+    "lessonEn": "When you are opposed for doing right, keep to your prayer and leave the reckoning to Allah; the call that settles it is His, never yours.",
+    "lessonBn": "ভালো কাজে বাধা এলে নামাজ আঁকড়ে থাকুন, হিসাবটা আল্লাহর হাতে ছেড়ে দিন। শেষ ফয়সালার ডাক তাঁর, আপনার নয়।"
   }
 };
 

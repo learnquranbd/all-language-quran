@@ -1363,6 +1363,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "96:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words Against a Crowd",
+          "bn": "ভিড়ের জবাবে দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Sanad'u z-zabaniya: We will call the zabaniya. The verse has two Arabic words, and it takes up the verb of the verse before it. In 96:17 a man who tried to stop a prayer is told: then let him call his gathering. Here comes the answer, and the One who calls is Allah. No description follows, no number, no account of what they will do. A name is given, and in 96:19 the surah has already turned to the servant who was praying.",
+            "bn": "সানাদউয যাবানিয়াহ: আমিও যাবানিয়াকে ডাকব। আয়াতটিতে আরবি শব্দ দুটি, আর আগের আয়াতের ক্রিয়াটাই এখানে ফিরে এসেছে। নামাজ বন্ধ করতে চাওয়া এক লোককে ৯৬:১৭ বলেছিল, তাহলে সে তার আসরের লোকদের ডাকুক। এবার এল জবাব, আর এখানে যিনি ডাকবেন তিনি আল্লাহ। এরপর কোনো বর্ণনা নেই, সংখ্যা নেই, তারা কী করবে সে কথাও নেই। শুধু একটা নাম বলা হলো। ৯৬:১৯ আয়াতে পৌঁছেই সূরাটি ফিরে গেছে সেই বান্দার দিকে, যিনি নামাজ পড়ছিলেন।"
+          },
+          {
+            "en": "What the man had boasted of, and how his call is weighed against Allah's, is told in the reflection on 96:17. The threat he made and what stopped him are told at 96:11, 96:12 and 96:15. This page stays with the name. Where does the word come from? What did the Arabs use it for? Whom do the commentators say it means here? And what follows from the fact that this call belongs to Allah and to nobody else?",
+            "bn": "লোকটি কী নিয়ে বড়াই করেছিল, আর তার ডাকের পাশে এ ডাকের ওজন কত, তা বলা আছে ৯৬:১৭ আয়াতের আলোচনায়। সে কী হুমকি দিয়েছিল আর কিসে থেমেছিল, তা আছে ৯৬:১১, ৯৬:১২ ও ৯৬:১৫ আয়াতে। এ লেখা থাকবে নামটা নিয়ে। শব্দটা এল কোথা থেকে? আরবেরা কাদের বেলায় এটা বলত? তাফসীরকারদের মতে এখানে কারা উদ্দেশ্য? আর এ ডাক যে শুধু আল্লাহর, অন্য কারও নয়, তা থেকে আমরা কী বুঝব?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Built on Pushing",
+          "bn": "ধাক্কা থেকে আসা নাম"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi and al-Qurtubi give the same root. The word is taken from zabn, they say, and zabn is daf', pushing or thrusting away. Al-Qurtubi adds that muzabana, the name of a kind of sale, comes from it too. Al-Baghawi then gives the reason for the name from Ibn 'Abbas (RA), without a chain: the zabaniya of Jahannam are meant, and they were called this because they push the people of the Fire towards it.",
+            "bn": "বাগাভী ও কুরতুবী একই মূলের কথা বলেন। শব্দটি এসেছে যাবন থেকে, আর যাবন মানে দাফ', অর্থাৎ ধাক্কা দেওয়া, ঠেলে সরানো। কুরতুবী যোগ করেন, মুযাবানা নামে যে এক ধরনের বেচাকেনা আছে, সে নামও এখান থেকেই। এরপর নামের কারণটা বাগাভী আনেন ইবন আব্বাস (রাঃ) থেকে, কোনো সনদ ছাড়া: এখানে জাহান্নামের যাবানিয়া উদ্দেশ্য। জাহান্নামের অধিবাসীদের তারা সেদিকে ঠেলে নিয়ে যায়, তাই তাদের এ নাম।"
+          },
+          {
+            "en": "Al-Qurtubi records a second reason as well, with the words it is said: they were named zabaniya because they work with their feet as they work with their hands. He credits it to Abu al-Layth as-Samarqandi and does not say how it fits the root, so it is left here as he left it. The first reason has an echo in 52:13, which speaks of a day when people are thrust into the fire of Jahannam with a thrust. That verse uses a different verb. The comparison is this article's own.",
+            "bn": "কুরতুবী আরেকটি কারণও লিখে রাখেন, শুরুতে 'বলা হয়' কথাটি জুড়ে: হাত দিয়ে তারা যেমন কাজ করে, পা দিয়েও তেমনি করে, তাই তারা যাবানিয়া। কথাটা তিনি আনেন আবুল লাইস সামারকান্দীর নামে। মূল শব্দের সঙ্গে এটা কীভাবে মেলে, তা তিনি বলেননি। এখানেও তাই সেভাবেই রইল। প্রথম কারণটির সুর শোনা যায় ৫২:১৩ আয়াতে, যেখানে আছে সেই দিনের কথা, যেদিন মানুষকে ধাক্কা দিয়ে দিয়ে জাহান্নামের আগুনে নেওয়া হবে। সেখানকার ক্রিয়াটি অবশ্য আলাদা। তুলনাটা এ লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking for a Singular",
+          "bn": "একজনকে কী বলা হবে"
+        },
+        "p": [
+          {
+            "en": "What would one of them be called? Al-Qurtubi gathers the answers of the language scholars. Al-Kisa'i said zibni, al-Akhfash said zabin, Abu 'Ubayda said zibniya, and zabani has also been said. Others held that there is no singular to look for, because the word is a name for the whole group, like ababil and 'abadid. Al-Baghawi gives only zibni. The same kind of search, over the flocks called ababil, is told in the reflection on 105:3.",
+            "bn": "তাদের একজনকে কী নামে ডাকা হবে? ভাষাবিদদের জবাবগুলো কুরতুবী এক জায়গায় জড়ো করেন। কিসাঈ বলেছেন যিবনী, আখফাশ বলেছেন যাবিন, আবু উবাইদা বলেছেন যিবনিয়াহ। যাবানী কথাটাও বলা হয়েছে। অন্যদের মতে একবচন খোঁজার দরকারই নেই, কারণ শব্দটি গোটা দলের নাম, যেমন আবাবীল ও আবাদীদ। বাগাভী শুধু যিবনী কথাটাই দেন। আবাবীল নামের ঝাঁকগুলোর একবচন নিয়ে এমনই এক খোঁজের কথা আছে ১০৫:৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Nothing in the meaning of the verse hangs on which of these is right, and al-Qurtubi does not choose. It may help to know, though, that the Qur'an uses this word only here. Elsewhere it speaks of those set over the Fire in other terms: its keepers in 39:71, angels harsh and severe in 66:6, angels again in 74:31. In this verse alone they carry the name that comes from pushing.",
+            "bn": "এর কোনটি ঠিক, তার উপর আয়াতের অর্থ নির্ভর করে না। কুরতুবীও কোনোটি বেছে নেননি। তবে একটা কথা জেনে রাখা ভালো, গোটা কুরআনে এ শব্দ এসেছে শুধু এখানেই। আগুনের দায়িত্বে যারা আছে, অন্য জায়গায় তাদের কথা এসেছে অন্যভাবে। ৩৯:৭১ বলে তার প্রহরীরা, ৬৬:৬ বলে কঠোর ও শক্তিশালী ফেরেশতারা, ৭৪:৩১ আয়াতেও বলা হয়েছে ফেরেশতা। ধাক্কা দেওয়া থেকে আসা নামটি তাদের জন্য এসেছে কেবল এ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada's Word for Guards",
+          "bn": "কাতাদার চোখে পাহারাদার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also passes on how the word was used outside the Qur'an. Qatada said that in the speech of the Arabs the zabaniya are the shurat, a ruler's guards. Al-Qurtubi adds that the Arabs give this name to anyone whose grip is severe, and he quotes a line of poetry as proof. It praises men who feed others and fight hard in battle, and it calls them zabaniya. So the name could be given to human beings, and even in praise.",
+            "bn": "কুরআনের বাইরে শব্দটি কীভাবে চলত, কুরতুবী তাও জানান। কাতাদা বলেছেন, আরবদের ভাষায় যাবানিয়া মানে শুরাত, শাসকের পাহারাদার বাহিনী। কুরতুবী যোগ করেন, যার পাকড়াও কঠিন, আরবেরা তাকেই এ নাম দেয়। প্রমাণ হিসেবে তিনি কবিতার একটি চরণ আনেন। সেখানে এমন লোকদের প্রশংসা, যারা মানুষকে খাওয়ায় আর যুদ্ধের মাঠে প্রাণপণে লড়ে। কবি তাদের বলেছেন যাবানিয়া। মানে নামটা মানুষকেও দেওয়া যেত, এমনকি প্রশংসা করেও।"
+          },
+          {
+            "en": "Set beside 96:17, Qatada's remark sharpens the contrast. This is our own reading, and no commentator here spells it out. The people of a gathering come because they are kin, or friends, or because they hope for something. They may also stay at home. Guards come because they have been ordered to. The man spoke of supporters, and he was answered with the name of those who carry out a command.",
+            "bn": "৯৬:১৭ আয়াতের পাশে রাখলে কাতাদার কথাটা দুই পক্ষের তফাত আরও স্পষ্ট করে। এটা আমাদের নিজেদের পাঠ, এখানকার কোনো তাফসীরকার কথাটা এভাবে বলেননি। আসরের মানুষ আসে আত্মীয় বলে, বন্ধু বলে, কিংবা কিছু পাওয়ার আশায়। আবার ঘরে বসেও থাকতে পারে। পাহারাদার আসে হুকুম পেয়ে। লোকটি শুনিয়েছিল সমর্থকদের কথা। জবাবে সে শুনল তাদের নাম, যারা হুকুম তামিল করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels Before Anything Else",
+          "bn": "সবার আগে তারা ফেরেশতা"
+        },
+        "p": [
+          {
+            "en": "On whom the word means here, the commentaries that explain it are of one mind. At-Tabari has no gloss of his own at this verse; he reports from Mujahid, Qatada and ad-Dahhak, and each says the same thing: the angels. Al-Qurtubi has the harsh and severe angels, from Ibn 'Abbas (RA) and others, and al-Baghawi brings the same words from az-Zajjaj. Ibn Kathir and the Muyassar say the angels of punishment. As-Sa'di says the keepers of Jahannam, called to seize the man and punish him.",
+            "bn": "শব্দটি দিয়ে এখানে কারা উদ্দেশ্য, তা নিয়ে যেসব তাফসীর এর ব্যাখ্যা করেছে তাদের মধ্যে মতভেদ নেই। এ আয়াতে তাবারী নিজের কোনো ব্যাখ্যা দেন না। তিনি মুজাহিদ, কাতাদা ও দাহহাকের কথা আনেন, আর তিনজনই বলেন একই কথা: ফেরেশতারা। কুরতুবী ইবন আব্বাস (রাঃ) ও অন্যদের থেকে আনেন, এরা কঠোর ও শক্তিশালী ফেরেশতা। বাগাভী একই কথা আনেন যাজ্জাজের কাছ থেকে। ইবন কাসীর ও মুয়াসসার বলেন আযাবের ফেরেশতা। সা'দী বলেন জাহান্নামের প্রহরী, যাদের ডাকা হবে লোকটিকে ধরতে আর শাস্তি দিতে।"
+          },
+          {
+            "en": "These answers fit together. One says what they are, another how they are, another what work they have been given. Harsh and severe is the wording of 66:6, and that verse goes on at once to say that they do not disobey Allah in what He commands them, and that they do what they are commanded. The reflection on 66:6 follows those clauses closely. They matter here too, because they keep the name from sounding like rage let loose. What the zabaniya do, they do under orders.",
+            "bn": "জবাবগুলো একটা আরেকটার সঙ্গে মিলে যায়। কেউ বলেন তারা কী, কেউ বলেন তারা কেমন, কেউ বলেন কী কাজ তাদের দেওয়া হয়েছে। কঠোর ও শক্তিশালী কথাটা ৬৬:৬ আয়াতের। সে আয়াত সঙ্গে সঙ্গেই জানায়, আল্লাহ যা আদেশ করেন তাতে তারা অবাধ্য হয় না, যা আদেশ পায় তা-ই করে। ৬৬:৬ আয়াতের আলোচনায় এ কথাগুলো খুঁটিয়ে দেখা হয়েছে। এখানেও তা মনে রাখা দরকার, নইলে নামটা শুনে মনে হতে পারে এ বুঝি লাগামছাড়া রাগ। যাবানিয়া যা করে, হুকুম পেয়েই করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Feet on Earth, Heads Above",
+          "bn": "পা মাটিতে, মাথা আকাশে"
+        },
+        "p": [
+          {
+            "en": "How large are they? At-Tabari carries, with a chain, a saying of 'Abdullah ibn Abi al-Hudhayl: the zabaniya have their feet on the earth and their heads in the sky. Al-Qurtubi has the same description as something found in the reports, and adds that they push the disbelievers into Jahannam. Then, with it is said, he adds that they are the greatest of the angels in build and the strongest in grip. At-Tabari's chain stops at 'Abdullah, and al-Qurtubi names no one.",
+            "bn": "তারা কত বড়? তাবারী সনদসহ আবদুল্লাহ ইবন আবুল হুযাইলের একটি কথা আনেন: যাবানিয়ার পা মাটিতে, আর মাথা আকাশে। কুরতুবীতেও একই বর্ণনা আছে। তিনি বলেন, এটা নানা বর্ণনায় পাওয়া যায়, আর তারা কাফেরদের ঠেলে জাহান্নামে ফেলে। এরপর 'বলা হয়' কথাটি দিয়ে যোগ করেন, গড়নে তারা সবচেয়ে বড় ফেরেশতা, পাকড়াওয়ে সবচেয়ে কঠিন। তাবারীর সনদ আবদুল্লাহ পর্যন্ত গিয়েই থামে। কুরতুবী কারও নাম বলেন না।"
+          },
+          {
+            "en": "So these are told as what the two commentators relay, and nothing is built on them. Al-Qurtubi also passes on, from Abu al-Layth, a report of how Abu Jahl reacted when he heard the word zabaniya. It has no chain there and no grading, so it is only mentioned. The verse gives none of these details. It says who is called and leaves their shape unsaid, and a reader can believe in them without drawing them.",
+            "bn": "তাই এগুলো এখানে রইল দুই তাফসীরকারের আনা কথা হিসেবে। এর উপর কিছু দাঁড় করানো হচ্ছে না। যাবানিয়া শব্দটি শুনে আবু জাহল কী করেছিল, তা নিয়ে একটি বর্ণনাও কুরতুবী আনেন আবুল লাইসের কাছ থেকে। সেখানে তার সনদ নেই, মানও বলা নেই, তাই শুধু উল্লেখ করা হলো। আয়াত নিজে এসব খুঁটিনাটির কিছুই জানায় না। কাদের ডাকা হবে তা বলে, দেখতে তারা কেমন তা বলে না। মনে মনে ছবি না এঁকেও তাদের উপর ঈমান রাখা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb Is Enough",
+          "bn": "একটি ক্রিয়াই যথেষ্ট"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and as-Sa'di both end this verse on a test of strength, and their words are given at 96:17. What 96:18 adds is how little the stronger side needs to say. There is no roll of names and no hint that anyone might fail to come. In 74:31 it is said that none knows the soldiers of your Lord except Him. The man could count his supporters. Nobody in the valley could count what stood on the other side.",
+            "bn": "ইবন কাসীর ও সা'দী দুজনই এ আয়াতের কথা শেষ করেন শক্তির পরীক্ষায়। তাঁদের কথাগুলো ৯৬:১৭ আয়াতে বলা আছে। ৯৬:১৮ যা যোগ করে তা হলো, যে পক্ষ শক্তিশালী তাকে কত অল্প কথা বলতে হয়। এখানে নামের কোনো তালিকা নেই। কেউ যে না-ও আসতে পারে, তার আভাসও নেই। ৭৪:৩১ আয়াতে আছে, আপনার রবের বাহিনীকে তিনি ছাড়া কেউ জানে না। লোকটি নিজের সমর্থক গুনতে পারত। অন্য পাশে কারা আছে, উপত্যকার কারও সাধ্য ছিল না তা গোনার।"
+          },
+          {
+            "en": "Even the spelling is brief. The verb sanad'u is written here without its final waw. Al-Baghawi and al-Qurtubi mention it on 17:11, where the same thing happens: the waw is not heard, because an unvowelled lam follows it, and it is left out of the script as well, while the meaning keeps it. The reflection on 17:11 explains this. It is a point of writing, and neither of them draws a lesson from it.",
+            "bn": "বানানেও শব্দটি ছোট। সানাদউ ক্রিয়াটি এখানে লেখা হয়েছে শেষের ওয়াও ছাড়া। বাগাভী ও কুরতুবী কথাটা বলেন ১৭:১১ আয়াতে, যেখানে একই ব্যাপার ঘটেছে। ওয়াওয়ের পরেই আসে সাকিন লাম, তাই ওয়াও উচ্চারণে শোনা যায় না। লেখাতেও তা বাদ পড়েছে, কিন্তু অর্থে রয়ে গেছে। ১৭:১১ আয়াতের আলোচনায় এর ব্যাখ্যা আছে। এটা লেখার নিয়মের কথা। দুজনের কেউই এখান থেকে কোনো শিক্ষা টানেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "That Very Hour",
+          "bn": "ইবন আব্বাসের কথায় সেই মুহূর্ত"
+        },
+        "p": [
+          {
+            "en": "When would the call have been answered? The reason for the name, as al-Baghawi has it, looks to the people of the Fire being pushed into it. But he, Ibn Kathir and al-Qurtubi also bring here a sentence of Ibn 'Abbas (RA): had the man called his gathering, those angels would have seized him. Ibn Kathir and al-Qurtubi have it with the words at that very hour. The commentators set down both and do not treat them as rivals.",
+            "bn": "এ ডাকের সাড়া আসত কখন? বাগাভী নামের যে কারণ দেন, তার দৃষ্টি জাহান্নামের অধিবাসীদের সেখানে ঠেলে নেওয়ার দিকে। আবার তিনি, ইবন কাসীর ও কুরতুবী তিনজনই এখানে ইবন আব্বাস (রাঃ)-এর একটি কথা আনেন: লোকটি তার আসরের লোকদের ডাকলে সেই ফেরেশতারা তাকে ধরে ফেলত। ইবন কাসীর ও কুরতুবীর বর্ণনায় আছে, সেই মুহূর্তেই। তাফসীরকারেরা দুটো কথাই লেখেন, একটাকে আরেকটার বিপরীতে দাঁড় করান না।"
+          },
+          {
+            "en": "On this verse Ibn Kathir also cites al-Bukhari's report (4958) of the threat to tread on the Prophet's ﷺ neck, and of his answer that the angels would have taken the man. Its wording is given in the reflection on 96:11 and 96:12. Muslim's longer report (2797) is given at 96:15. In both, the Prophet's ﷺ own words speak of the angels and do not use the name zabaniya. Both tell of what would have happened had the man gone further.",
+            "bn": "এ আয়াতে ইবন কাসীর বুখারীর একটি বর্ণনাও (৪৯৫৮) আনেন। তাতে আছে নবী ﷺ-এর ঘাড় মাড়ানোর হুমকি, আর তাঁর জবাব যে ফেরেশতারা লোকটিকে ধরে ফেলত। এর ভাষ্য দেওয়া আছে ৯৬:১১ ও ৯৬:১২ আয়াতের আলোচনায়। মুসলিমের লম্বা বর্ণনাটি (২৭৯৭) আছে ৯৬:১৫ আয়াতে। দুটিতেই নবী ﷺ-এর নিজের কথায় এসেছে ফেরেশতা শব্দটি, যাবানিয়া নামটি নয়। লোকটি আরও এগোলে কী ঘটত, দুটি বর্ণনাই সে কথা বলে।"
+          },
+          {
+            "en": "At-Tirmidhi has two reports from Ibn 'Abbas (RA) that name this verse (3348 and 3349). He grades the first hasan sahih gharib and the second hasan gharib sahih. Since the collector himself calls both gharib, they are mentioned and not quoted. At-Tabari also relays from Qatada words raised to the Prophet ﷺ on the same subject, with no Companion named and no grading beside them. That too is only mentioned.",
+            "bn": "তিরমিযীতে ইবন আব্বাস (রাঃ) থেকে দুটি বর্ণনা আছে, যেখানে এ আয়াতের উল্লেখ আছে (৩৩৪৮ ও ৩৩৪৯)। প্রথমটিকে তিনি বলেন হাসান সহীহ গরীব, দ্বিতীয়টিকে হাসান গরীব সহীহ। সংকলক নিজেই দুটিকে গরীব বলেছেন, তাই এখানে শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না। একই বিষয়ে তাবারী কাতাদার সূত্রে নবী ﷺ-এর নামে আরেকটি কথা আনেন। সেখানে কোনো সাহাবীর নাম নেই, মানও বলা নেই। সেটিও কেবল উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Call That Is Not Ours",
+          "bn": "এ ডাক আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse gives Allah's answer to one man in Makkah who tried to stop a servant's prayer. It licenses nothing against any living person or community. Nobody alive is to be cast as that man, and nobody may threaten another with these angels or wish them on him in anger. We will call has one speaker. A believer who repeats the words recites them; he does not take them over.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। মক্কার একজন মানুষ এক বান্দার নামাজ বন্ধ করতে চেয়েছিল, আয়াতটি তাকে দেওয়া আল্লাহর জবাব। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজকের কাউকে সেই লোকের জায়গায় বসানো চলবে না। এই ফেরেশতাদের নাম করে কাউকে ভয় দেখানো, কিংবা রাগের মাথায় কারও জন্য তাদের কামনা করাও চলবে না। 'আমি ডাকব' কথাটা একজনেরই। মুমিন তা তিলাওয়াত করে, নিজের কথা বানিয়ে নেয় না।"
+          },
+          {
+            "en": "For someone whose prayer is mocked or made difficult, there is comfort in the order of the verses. The servant is not told to answer threat with threat. Once 96:18 has been said, 96:19 asks him not to obey, to prostrate and to draw near. The Muyassar, summarising 96:14 to 96:19, adds an assurance to the Prophet ﷺ that the man will not reach him with harm. Asking people for help against real harm is not ruled out by any of this. What is lifted from the worshipper is the need to win.",
+            "bn": "যার নামাজ নিয়ে হাসাহাসি হয়, কিংবা নামাজ পড়াই কঠিন করে দেওয়া হয়, আয়াতগুলোর ক্রমে তার জন্য সান্ত্বনা আছে। হুমকির জবাবে হুমকি দিতে বান্দাকে বলা হয়নি। ৯৬:১৮ বলা হয়ে গেলে ৯৬:১৯ তাঁর কাছে চায়, ওই লোকের কথা মানবেন না, সিজদা করুন, কাছে আসুন। ৯৬:১৪ থেকে ৯৬:১৯ পর্যন্ত সারসংক্ষেপে মুয়াসসার নবী ﷺ-কে দেওয়া এ আশ্বাসও জানায় যে লোকটি তাঁর কোনো ক্ষতি করতে পারবে না। সত্যিকারের ক্ষতি থেকে বাঁচতে মানুষের সাহায্য চাওয়া এতে নিষেধ হয়ে যায় না। শুধু জেতার ভারটা নামাজি মানুষের কাঁধ থেকে নেমে যায়।"
+          },
+          {
+            "en": "And angels do other work too. In 40:7 those who carry the Throne ask Allah to forgive those who have repented and to protect them from the punishment of the Fire. The warning in this passage began with an if, in 96:15: if he does not stop. So a reader can take the verse home as a question about himself. Is there something I have been asked to stop, and could I stop it today, while there are angels praying for those who turn back?",
+            "bn": "ফেরেশতাদের অন্য কাজও আছে। ৪০:৭ আয়াতে আরশ বহনকারীরা আল্লাহর কাছে চান, যারা তওবা করেছে তাদের তিনি যেন মাফ করেন, আগুনের শাস্তি থেকে বাঁচান। এখানকার সতর্কবাণীও ৯৬:১৫ আয়াতে শুরু হয়েছিল একটা 'যদি' দিয়ে: সে যদি না থামে। তাই পাঠক আয়াতটি নিয়ে ফিরতে পারেন নিজেকে করা একটা প্রশ্ন হিসেবে। এমন কিছু কি আছে, যা আমাকে থামাতে বলা হয়েছে? যারা ফিরে আসে তাদের জন্য যখন ফেরেশতারা দোয়া করছেন, তখন আজই কি তা থামাতে পারি?"
+          }
+        ]
+      }
+    ]
+  },
   "96:19": {
     "sections": [
       {
