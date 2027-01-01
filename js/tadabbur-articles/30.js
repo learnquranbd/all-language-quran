@@ -1195,6 +1195,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Leave That, Take This",
+          "bn": "আগেরটা ছাড়ো, এবার এটা ধরো"
+        },
+        "p": [
+          {
+            "en": "Fa-amma lladhina amanu wa-'amilu s-salihati fa-hum fi rawdatin yuhbarun: as for those who believed and did righteous deeds, they will be in a garden, made glad. The verse opens with amma, as for, and al-Qurtubi stops at that small word. An-Nahhas heard az-Zajjaj explain it this way: leave what we were in, and take up something else. Sibawayh, he adds, said much the same: whatever we were in, take up something other than it.",
+            "bn": "ফা আম্মাল্লাযীনা আমানূ ওয়া আমিলুস সালিহাতি ফাহুম ফী রাওদাতিন ইউহবারূন: আর যারা ঈমান এনেছে ও নেক আমল করেছে, তারা থাকবে এক সবুজ বাগানে, আনন্দে ভরা। আয়াতের শুরু আম্মা দিয়ে, মানে 'আর যাদের কথা'। ছোট্ট এই শব্দে এসে কুরতুবী একটু থামেন। নাহহাস যাজ্জাজের মুখে এর ব্যাখ্যা শুনেছিলেন: আমরা যে কথায় ছিলাম তা ছাড়ো, এবার অন্য কথা ধরো। সীবাওয়াইহও প্রায় একই কথা বলেছেন: আমরা যে বিষয়েই থাকি না কেন, এবার তা ছেড়ে অন্যটা ধরো।"
+          },
+          {
+            "en": "What is being left is heavy. The verses before spoke of the Hour, of wrongdoers in despair (30:12), of partners who will not intercede (30:13), and of people being parted (30:14). The reflection on 30:14 shows how this verse and the next explain that parting, so that is not repeated here. What belongs to this verse is its place in the order, and the remark is ours: once the parting has been announced, the first party described is the party made glad.",
+            "bn": "যে কথা ছেড়ে আসা হচ্ছে তা বেশ ভারী। আগের আয়াতগুলোতে ছিল কিয়ামত, অপরাধীদের হতাশা (৩০:১২), সুপারিশ করতে না আসা শরীকেরা (৩০:১৩), আর মানুষের আলাদা হয়ে যাওয়া (৩০:১৪)। এ আয়াত আর পরের আয়াত মিলে সেই আলাদা হওয়ার ব্যাখ্যা কীভাবে দেয়, তা ৩০:১৪ আয়াতের আলোচনায় আছে, এখানে আর বলা হলো না। এ আয়াতের নিজের বিষয় হলো তার জায়গাটা। কথাটা আমাদের পর্যবেক্ষণ: আলাদা হওয়ার ঘোষণার পর প্রথমে যে দলের বর্ণনা আসে, সেটি আনন্দিতদের দল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Belief That Reached the Hands",
+          "bn": "ঈমান যখন হাতে নামল"
+        },
+        "p": [
+          {
+            "en": "Who are they? At-Tabari takes the two descriptions in turn. They believed in Allah and His Messenger. And they did righteous deeds, which he explains as doing what Allah commanded them and keeping away from what He forbade them. So in his reading a righteous deed is not only a thing done. The thing left alone, because Allah forbade it, is counted inside the same phrase, even though nobody may ever notice it.",
+            "bn": "এরা কারা? তাবারী দুটি পরিচয় একে একে খোলেন। তারা আল্লাহ ও তাঁর রাসূলের উপর ঈমান এনেছে। আর তারা নেক আমল করেছে, যার ব্যাখ্যায় তিনি বলেন: আল্লাহ যা আদেশ করেছেন তা পালন করেছে, যা নিষেধ করেছেন তা থেকে দূরে থেকেছে। তাহলে তাঁর কথায় নেক আমল মানে শুধু কিছু করা নয়। আল্লাহ নিষেধ করেছেন বলে যা ছেড়ে দেওয়া হলো, সেটাও এই এক কথার ভেতরেই গোনা হচ্ছে, কেউ কোনোদিন তা টের না পেলেও।"
+          },
+          {
+            "en": "As-Sa'di joins the two descriptions more tightly. They believed with their hearts, he writes, and proved it true by righteous deeds. In his sentence the deed works as a witness to something nobody can see. The Muyassar also keeps the pair together: believers in Allah and His Messenger, doers of righteous deeds. The verse itself gives no list of those deeds and sets no number on them. It says only that the faith and the deeds were both there.",
+            "bn": "সা'দী দুটি পরিচয়কে আরও শক্ত করে বাঁধেন। তিনি লেখেন, তারা অন্তর দিয়ে ঈমান এনেছে, আর নেক আমল দিয়ে সেই ঈমানকে সত্য প্রমাণ করেছে। ভেতরের যে জিনিস কেউ দেখতে পায় না, তাঁর এই বাক্যে আমল তার সাক্ষী। মুয়াসসারও জোড়াটা ভাঙে না: আল্লাহ ও তাঁর রাসূলে বিশ্বাসী, নেক আমলকারী। আয়াতটি কিন্তু সেসব আমলের কোনো তালিকা দেয় না, সংখ্যাও বেঁধে দেয় না। শুধু জানায়, ঈমান ছিল, আমলও ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes a Rawda",
+          "bn": "রাওদা কাকে বলে"
+        },
+        "p": [
+          {
+            "en": "The place is called a rawda. Al-Baghawi explains it as a garden at the height of its freshness. Ad-Dahhak, in al-Qurtubi, says that the rawda is the Garden itself, and that riyad, its plural, are the gardens of Paradise. As-Sa'di fills it with every kind of plant and every sort of thing desired. By our count the noun comes only twice in the Qur'an, here and in 42:22, and the reflection there gives at-Tabari's definition of it.",
+            "bn": "জায়গাটির নাম রাওদা। বাগাভী এর অর্থ করেন এমন বাগান, যার সজীবতা চূড়ায় পৌঁছেছে। কুরতুবী দাহহাকের কথা আনেন: রাওদা মানে জান্নাত, আর এর বহুবচন রিয়াদ মানে জান্নাতের বাগানগুলো। সা'দীর বর্ণনায় সেখানে আছে সব জাতের গাছপালা, মন যা চায় তার সব রকম। আমাদের গণনায় শব্দটি কুরআনে এসেছে মাত্র দুবার, এখানে আর ৪২:২২ আয়াতে। তাবারী রাওদার যে সংজ্ঞা দেন, তা ৪২:২২ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Al-Qurtubi also records a disagreement about the ground. Abu 'Ubayd said that a rawda lies in a low place, and that raised ground is called a tur'a instead. Others said that a rawda is at its finest on high, rugged land. They added a condition, though: the name is given only where plants are growing, and high ground with nothing growing on it is a tur'a. Other things have been said about that second word, he notes, and he leaves the matter there.",
+            "bn": "জমিটা কেমন হবে, তা নিয়ে একটা মতভেদও কুরতুবী তুলে ধরেন। আবু উবাইদ বলেছেন, রাওদা থাকে নিচু জায়গায়, আর জায়গাটা উঁচু হলে তার নাম তুরআ। অন্যরা বলেছেন, উঁচু আর শক্ত জমিতেই রাওদা সবচেয়ে সুন্দর হয়। তবে তাঁরা একটা শর্ত জুড়ে দেন: গাছপালা থাকলে তবেই রাওদা বলা যাবে। উঁচু জমিতে কিছু না জন্মালে সেটা তুরআ। তুরআ শব্দটি নিয়ে আরও কথা আছে, এটুকু জানিয়ে কুরতুবী প্রসঙ্গটা সেখানেই রেখে দেন।"
+          },
+          {
+            "en": "Two more notes in al-Qurtubi bring water near the word. Al-Qushayri says that for the Arabs a rawda was the greenery that springs up around a pool, and that they had nothing more beautiful. Al-Jawhari reports that rawd is about half a waterskin of water, and that a basin has a rawda of water in it once the water covers its floor. Put together, and the joining is ours, the notes point to ground that is alive because water has reached it.",
+            "bn": "কুরতুবীর আরও দুটি উদ্ধৃতি শব্দটির কাছে পানি এনে দেয়। কুশাইরী বলেন, আরবদের কাছে রাওদা ছিল জলাশয়ের চারপাশে গজিয়ে ওঠা সবুজ, আর তাদের চোখে এর চেয়ে সুন্দর কিছু ছিল না। জাওহারী জানান, মশকের প্রায় অর্ধেক পানিকে বলে রাওদ। আর চৌবাচ্চার তলা পানিতে ঢেকে গেলে বলা হয়, তাতে এক রাওদা পানি আছে। কথাগুলো পাশাপাশি রাখলে, আর এই মেলানোটা আমাদের, এমন এক জমির ছবি ভাসে যা পানি পেয়ে বেঁচে উঠেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why a Meadow",
+          "bn": "কেন সবুজ মাঠের ছবি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari answers a question the others leave alone: why is the rawda singled out for mention here? Because, he says, nothing was finer to look at, and nothing sweeter in scent, than such meadows. As evidence he brings three lines by the poet al-A'sha, who wants to praise a beauty and reaches for the highest comparison he has: a green meadow soaked by heavy rain, its flowers laughing with the sun, as evening draws near. Even that, says the poet, is not sweeter or lovelier.",
+            "bn": "অন্যরা যে প্রশ্নে যাননি, তাবারী তার জবাব দেন: এত কিছু থাকতে এখানে রাওদার কথাই কেন? তাঁর জবাব, এমন সবুজ বাগানের চেয়ে সুন্দর দৃশ্য আর মিষ্টি সুবাস আর কিছুতে ছিল না। প্রমাণ হিসেবে তিনি কবি আ'শার তিনটি পঙক্তি আনেন। কবি এক রূপের প্রশংসা করতে গিয়ে হাতের কাছের সবচেয়ে বড় তুলনাটি খোঁজেন: ভারী বৃষ্টিতে ভেজা সবুজ মাঠ, রোদের সঙ্গে হাসছে তার ফুল, বিকেল গড়িয়ে আসছে। কবির কথায়, সেই মাঠও এর চেয়ে সুবাসিত নয়, সুন্দরও নয়।"
+          },
+          {
+            "en": "From this at-Tabari draws the sense of the verse. By this word Allah let them know that those who believed and did righteous deeds have lovely sights, delicious scents and an easy, wholesome life, among things they love, that gladden them, and for which they are envied. The picture, then, is chosen for its listeners and begins from the best they had seen. It need not end there. The reflection on 42:22 gives as-Sa'di's reason for not measuring a meadow of Paradise by the meadows of this world.",
+            "bn": "এখান থেকেই তাবারী আয়াতের মর্ম বের করেন। এ শব্দ দিয়ে আল্লাহ তাদের জানিয়ে দিলেন, যারা ঈমান এনেছে ও নেক আমল করেছে তারা পাবে মনকাড়া দৃশ্য, মধুর সুবাস আর নির্ঝঞ্ঝাট জীবন। থাকবে তাদের ভালোবাসার জিনিসের মাঝে, যা তাদের আনন্দ দেবে, যা দেখে অন্যরা ঈর্ষা করবে। ছবিটা তাই শ্রোতার কথা ভেবে বাছা, তার দেখা সেরা জিনিস থেকে শুরু। সেখানেই যে শেষ, তা নয়। জান্নাতের বাগানকে দুনিয়ার বাগান দিয়ে কেন মাপা যায় না, সা'দীর দেওয়া সেই কারণ ৪২:২২ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Several Glosses, One Gladness",
+          "bn": "অনেক ব্যাখ্যা, এক আনন্দ"
+        },
+        "p": [
+          {
+            "en": "The last word, yuhbarun, is where the early voices part. At-Tabari says openly that the people of interpretation differed over it. Ibn 'Abbas (RA) said they are honoured, and al-Qurtubi gives ad-Dahhak the same view. Mujahid and Qatada said they are given bliss. Yahya ibn Abi Kathir said that it is delight and listening. Al-Baghawi adds Abu 'Ubayda, for whom they are made glad, and al-Qurtubi adds as-Suddi, for whom they rejoice.",
+            "bn": "শেষ শব্দ ইউহবারূনে এসে পূর্বসূরিদের কথা আলাদা হয়ে যায়। তাবারী খোলাখুলি বলেন, এর অর্থ নিয়ে তাফসীরবিদদের মতভেদ আছে। ইবন আব্বাস (রাঃ) বলেছেন, তাদের সম্মান দেওয়া হবে। কুরতুবী দাহহাকের নামেও একই মত আনেন। মুজাহিদ ও কাতাদা বলেছেন, তাদের নিয়ামতে রাখা হবে। ইয়াহইয়া ইবন আবী কাসীর বলেছেন, এ হলো স্বাদ আর শোনা। বাগাভী যোগ করেন আবু উবাইদার মত, তাদের খুশি করা হবে। কুরতুবী যোগ করেন সুদ্দীর মত, তারা উল্লাস করবে।"
+          },
+          {
+            "en": "Three commentators then weigh the list, each in his own way. At-Tabari gathers it: all these wordings return to the meaning he had already given, which was gladness, with the pleasure of listening and a wholesome life. Ibn Kathir widens it: al-habra is more general than all of this. Al-Qurtubi reconciles it: all of it is bliss, gladness and honour, so the sayings do not contradict each other. The reflection on 43:70, where the same verb is spoken to the believers themselves, follows at-Tabari and al-Qurtubi further.",
+            "bn": "এরপর তিনজন তাফসীরকার তালিকাটি যাচাই করেন, যে যাঁর মতো করে। তাবারী সব এক জায়গায় আনেন: এসব কথা ফিরে যায় তাঁর আগে দেওয়া অর্থেই, অর্থাৎ আনন্দ, সঙ্গে শোনার স্বাদ আর সুন্দর জীবন। ইবন কাসীর অর্থটা আরও বড় করেন: আল-হাবরা এই সবকিছুর চেয়েও ব্যাপক। কুরতুবী সবগুলোকে মিলিয়ে দেন: এর সবই নিয়ামত, আনন্দ আর সম্মান, তাই কথাগুলোর মধ্যে বিরোধ নেই। ৪৩:৭০ আয়াতে একই ক্রিয়া সরাসরি মুমিনদের উদ্দেশে বলা হয়েছে। তাবারী ও কুরতুবীর কথা সেই আলোচনায় আরও বিস্তারিত আছে।"
+          },
+          {
+            "en": "So the difference is real, and it is also a gentle one. The Muyassar simply sets three of the meanings side by side: they are honoured, gladdened and given bliss. A reader is not asked to choose. Someone who has been overlooked for most of a lifetime may hear the word honoured first. Someone worn down by want may hear bliss, and someone who has carried a long grief may hear gladness. That is our own reflection, but the word, as Ibn Kathir describes it, has room for all of them.",
+            "bn": "মতভেদটা তাই সত্যি, তবে বড় কোমল। মুয়াসসার তিনটি অর্থ সোজা পাশাপাশি বসিয়ে দেয়: তাদের সম্মান দেওয়া হবে, খুশি করা হবে, নিয়ামতে রাখা হবে। পাঠককে কোনো একটা বেছে নিতে বলা হচ্ছে না। সারা জীবন যে মানুষ উপেক্ষা পেয়েছে, তার কানে হয়তো আগে বাজবে সম্মান কথাটি। অভাবে যে ক্লান্ত, সে শুনবে নিয়ামত। বহুদিনের শোক যে বয়ে চলেছে, সে শুনবে আনন্দ। কথাটা আমাদের নিজেদের ভাবনা। তবে ইবন কাসীর শব্দটিকে যত ব্যাপক বলেন, তাতে এদের সবারই জায়গা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pleasure for the Ear",
+          "bn": "কানেরও আনন্দ আছে"
+        },
+        "p": [
+          {
+            "en": "Yahya ibn Abi Kathir's gloss is the most particular of them, so it deserves a closer look. At-Tabari relays it by several chains. In one, 'Amir ibn Yasaf says that he asked Yahya about this verse, and the answer was: al-habra is delight and listening. In another, through al-Awza'i, the answer is listening, in the Garden. Ibn Kathir words it as the hearing of song. As-Sa'di has moving voices and stirring sounds in his own list, among the food and drink, the company, the sights and the scents.",
+            "bn": "এসব ব্যাখ্যার মধ্যে সবচেয়ে সুনির্দিষ্ট ইয়াহইয়া ইবন আবী কাসীরের কথাটি, তাই একটু কাছ থেকে দেখা যাক। তাবারী এটি কয়েকটি সনদে আনেন। একটিতে আমির ইবন ইয়াসাফ বলেন, তিনি ইয়াহইয়াকে এ আয়াত সম্পর্কে জিজ্ঞেস করেছিলেন। জবাব এসেছিল: আল-হাবরা মানে স্বাদ আর শোনা। আওযাঈর সূত্রে আসা আরেকটিতে জবাব হলো: জান্নাতে শোনা। ইবন কাসীরের ভাষায়, গান শোনা। সা'দীর নিজের তালিকাতেও খাবার, পানীয়, সঙ্গী, দৃশ্য আর সুবাসের পাশে আছে মন দোলানো কণ্ঠ ও সুর।"
+          },
+          {
+            "en": "Around this gloss, longer reports have gathered. Al-Baghawi and al-Qurtubi carry sayings of al-Awza'i about the trees of the Garden and the voice of Israfil (AS). Al-Qurtubi adds a long scene from al-Hakim at-Tirmidhi, a report that ath-Tha'labi relays from Abu d-Darda' (RA) and raises to the Prophet ﷺ, and another that az-Zamakhshari mentions. The commentaries read here give no grading for any of them. They are named so that a reader who meets them knows where they stand, and nothing here is built on them.",
+            "bn": "এই ব্যাখ্যাকে ঘিরে কিছু লম্বা বর্ণনাও জমা হয়েছে। জান্নাতের গাছ আর ইসরাফীল (আঃ)-এর কণ্ঠ নিয়ে আওযাঈর কথা আনেন বাগাভী ও কুরতুবী। কুরতুবী আরও আনেন হাকীম তিরমিযীর উল্লেখ করা এক দীর্ঘ দৃশ্য। আনেন আবুদ দারদা (রাঃ)-এর সূত্রে নবী ﷺ-এর নামে সা'লাবীর একটি বর্ণনা, আর যামাখশারীর উল্লেখ করা আরেকটি। এখানে দেখা তাফসীরগুলো এর কোনোটিরই মান জানায় না। পাঠক কোথাও এগুলো পেলে যেন অবস্থাটা জানেন, তাই নামটুকু বলা হলো। এর উপর এখানে কিছু দাঁড় করানো হয়নি।"
+          },
+          {
+            "en": "One boundary should be kept. Yahya's answer speaks about the Garden. The verse states no ruling on singing or music in this world, and this page draws none from it. What the gloss does offer is smaller and still lovely. At-Tabari's meadow is seen, and its scent is enjoyed; with Yahya's word it is also heard. On his reading, the gladness promised here reaches the ear as well as the eye.",
+            "bn": "একটা সীমা মনে রাখা দরকার। ইয়াহইয়ার কথাটি জান্নাত সম্পর্কে। দুনিয়ার গান-বাজনা নিয়ে আয়াতটি কোনো বিধান দেয় না, এখানেও তা থেকে কোনো বিধান টানা হচ্ছে না। ব্যাখ্যাটি যা দেয় তা এর চেয়ে ছোট, তবু সুন্দর। তাবারীর সবুজ মাঠ চোখে দেখা যায়, তার সুবাস নেওয়া যায়। ইয়াহইয়ার কথায় তা কানেও শোনা যায়। তাঁর কথা ধরলে, এই আনন্দ চোখের মতো কানেও পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Gladness Leaves a Trace",
+          "bn": "আনন্দ যেখানে ছাপ ফেলে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also asks where the verb comes from. An-Nahhas heard 'Ali ibn Sulayman derive it from a saying of the Arabs, that there is a habra on someone's teeth, meaning a trace. On that view yuhbarun says that the trace of bliss becomes plain on them. Another view takes it from tahbir, to make beautiful, so that they are made beautiful. Al-Baghawi mentions tahbir in the same sense, and reports that in the language habra is every good blessing.",
+            "bn": "ক্রিয়াটি কোথা থেকে এল, কুরতুবী সে কথাও তোলেন। নাহহাস শুনেছেন, আলী ইবন সুলাইমান একে আনেন আরবদের একটি কথা থেকে: অমুকের দাঁতে হাবরা আছে, মানে দাগ বা ছাপ আছে। সে হিসেবে ইউহবারূন মানে নিয়ামতের ছাপ তাদের গায়ে স্পষ্ট ফুটে উঠবে। আরেক মতে শব্দটি এসেছে তাহবীর থেকে, মানে সুন্দর করে তোলা। তখন অর্থ হবে, তাদের সুন্দর করে তোলা হবে। বাগাভীও তাহবীরের এই অর্থ বলেন, আর জানান যে ভাষায় হাবরা মানে প্রতিটি সুন্দর নিয়ামত।"
+          },
+          {
+            "en": "On either view the gladness does not stay hidden inside. It can be seen on the person. The Qur'an says something close to this elsewhere: you will recognise in their faces the radiance of bliss (83:24). Setting the two verses together is our own step. There is a quiet match here with the start of the verse as well. As-Sa'di said that the belief in their hearts was proved by their deeds; now what Allah gives them shows outwardly too.",
+            "bn": "দুই মতের যেটিই ধরা হোক, আনন্দটা ভেতরে লুকিয়ে থাকে না, মানুষটিকে দেখলেই বোঝা যায়। কুরআন আরেক জায়গায় এর কাছাকাছি কথা বলে: তুমি তাদের চেহারায় নিয়ামতের উজ্জ্বলতা চিনতে পারবে (৮৩:২৪)। দুটি আয়াত পাশাপাশি রাখাটা আমাদের কাজ। আয়াতের শুরুর সঙ্গেও এর এক নীরব মিল আছে। সা'দী বলেছিলেন, তাদের অন্তরের ঈমান সত্য প্রমাণ হয়েছিল আমলে। এবার আল্লাহ তাদের যা দিলেন, সেটাও বাইরে ফুটে উঠছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between a House and a Pulpit",
+          "bn": "ঘর আর মিম্বরের মাঝে"
+        },
+        "p": [
+          {
+            "en": "How much gladness is meant? Ma'arif al-Qur'an says that the Qur'an has not specified it but kept it general, and points to 32:17, where no soul knows what joy is hidden for them. Al-Qurtubi goes to the same verse, and to a saying of the Prophet ﷺ about what no eye has seen; the reflection on 4:67 quotes the full report from al-Bukhari (3244). As-Sa'di ends his long list by admitting that nobody is able to describe it.",
+            "bn": "আনন্দটা কতখানি? মাআরিফুল কুরআন বলে, কুরআন তা নির্দিষ্ট করেনি, সাধারণ রেখে দিয়েছে। সেখানে ৩২:১৭ আয়াতের কথা আসে: তাদের জন্য কী আনন্দ লুকিয়ে রাখা আছে, কোনো প্রাণই তা জানে না। কুরতুবীও সেই আয়াতে যান, সঙ্গে আনেন চোখে না দেখা নিয়ামত নিয়ে নবী ﷺ-এর একটি বাণী। বুখারীর (৩২৪৪) পূর্ণ বর্ণনাটি ৪:৬৭ আয়াতের আলোচনায় আছে। আর সা'দী তাঁর লম্বা তালিকা শেষ করেন এই স্বীকারোক্তিতে যে এর বর্ণনা দেওয়ার সাধ্য কারও নেই।"
+          },
+          {
+            "en": "One more narration uses this verse's own noun. It is general, and none of the commentaries read here ties it to the verse. 'Abdullah ibn Zayd al-Mazini (RA) narrated that the Messenger of Allah ﷺ said: \"Between my house and the pulpit there is a garden of the gardens of Paradise.\" It stands in Sahih al-Bukhari (1195), with no further grading from him. In Arabic the garden is a rawda and the gardens are riyad, the pair ad-Dahhak explained above. How that garden is to be understood is a separate question, left open here.",
+            "bn": "আয়াতের রাওদা শব্দটি আরেকটি হাদিসেও আছে। হাদিসটি সাধারণ, এখানে দেখা কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। আবদুল্লাহ ইবন যায়দ আল-মাযিনী (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"আমার ঘর ও আমার মিম্বরের মাঝে যা আছে, তা জান্নাতের বাগানগুলোর একটি বাগান।\" (আমাদের অনুবাদ) এটি আছে সহীহ বুখারীতে (১১৯৫), তিনি আলাদা কোনো মান উল্লেখ করেননি। আরবিতে বাগানটি রাওদা আর বাগানগুলো রিয়াদ, উপরে দাহহাক যে জোড়ার অর্থ বলেছেন। সেই বাগানকে কীভাবে বুঝতে হবে, সে আলাদা প্রশ্ন, এখানে তা খোলাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Guest List Here",
+          "bn": "অতিথির তালিকা নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a party by its belief and its righteous deeds, and it names nobody. It gives no one leave to announce that a particular living person is in that garden, or is shut out of it, and it licenses nothing against any living person or community. None of the commentaries read here gives an occasion of revelation for it either. The sorting belongs to Allah, as the reflection on 30:14 has already said.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি দলের পরিচয় দেয় ঈমান আর নেক আমল দিয়ে, কারও নাম বলে না। জীবিত অমুক ব্যক্তি সেই বাগানে থাকবে, কিংবা সেখানে তার জায়গা নেই, এমন ঘোষণা দেওয়ার অনুমতি এ আয়াত কাউকে দেয় না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। এখানে দেখা তাফসীরগুলো আয়াতটি নাযিলের কোনো বিশেষ উপলক্ষও জানায় না। বাছাইয়ের কাজ আল্লাহর, ৩০:১৪ আয়াতের আলোচনায় যেমন বলা হয়েছে।"
+          },
+          {
+            "en": "What it gives instead is a pair to check in oneself. Where has my belief not yet become a deed? At-Tabari's two halves make the question practical: one command I keep putting off, and one forbidden thing I still keep near. Choosing one of each, and beginning today, is a fair way to answer the verse. As the deeds are not listed, a person with little money, little time or poor health can still find something among them that is within reach.",
+            "bn": "এর বদলে আয়াতটি দেয় নিজের ভেতরে মিলিয়ে দেখার মতো দুটি জিনিস। আমার ঈমান কোথায় এখনো আমল হয়ে ওঠেনি? তাবারীর দুই ভাগ প্রশ্নটাকে হাতের কাছে এনে দেয়: একটা আদেশ, যা আমি বারবার পিছিয়ে দিচ্ছি, আর একটা নিষেধ, যার কাছ থেকে এখনো সরে আসিনি। দুটো থেকে একটা করে বেছে নিয়ে আজই শুরু করলে আয়াতের একটা জবাব দেওয়া হয়। আমলের তালিকা যেহেতু বেঁধে দেওয়া হয়নি, টাকা, সময় বা স্বাস্থ্য যার কম, সেও নিজের সাধ্যের মধ্যে কিছু না কিছু পেয়ে যাবে।"
+          },
+          {
+            "en": "And for anyone reading this in a season without joy, the verse holds something gentle. It does not say that these people were cheerful in the world. It says that they believed and did good; the gladness is what they are given there. So a heavy heart is no sign of being left out. The surah's next step is small and near: glory be to Allah, when you reach the evening and when you reach the morning (30:17). That much can be said tonight.",
+            "bn": "আর যিনি আনন্দহীন এক সময়ে বসে এটি পড়ছেন, তাঁর জন্যও আয়াতে নরম একটা কথা আছে। দুনিয়ায় এই মানুষগুলো হাসিখুশি ছিল, এমনটা আয়াত বলে না। বলে, তারা ঈমান এনেছিল আর ভালো কাজ করেছিল। আনন্দটা তাদের দেওয়া হবে সেখানে। মন ভারী হয়ে থাকা তাই বাদ পড়ে যাওয়ার লক্ষণ নয়। সূরার পরের পদক্ষেপ ছোট, আর খুব কাছের: আল্লাহর পবিত্রতা, যখন তোমাদের সন্ধ্যা হয় আর যখন তোমাদের সকাল হয় (৩০:১৭)। এটুকু তো আজ রাতেই বলা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "30:16": {
     "sections": [
       {

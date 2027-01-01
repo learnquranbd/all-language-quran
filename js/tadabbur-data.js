@@ -75801,6 +75801,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Accept people's help with thanks, but give your final reliance only to the One who feeds and is never fed, and obey Him without waiting for someone else to go first.",
     "lessonBn": "মানুষের সাহায্য কৃতজ্ঞ মনে নিন, কিন্তু শেষ ভরসাটা রাখুন শুধু তাঁর উপর, যিনি খাওয়ান অথচ যাঁকে কেউ খাওয়ায় না। আর তাঁর হুকুম মানতে অন্য কারও আগে শুরু করার অপেক্ষায় থাকবেন না।"
+  },
+  "30:15": {
+    "reflectionEn": "The Hour has been announced, and people have been parted. Before anything is said about the other side, the verse turns to those who believed and did good, and it finds them in a green meadow, being made glad. It does not say that their lives were easy or that they were always cheerful. It names only two things they brought: a faith in the heart, and deeds that showed it was true. The gladness came later, and it was given to them. I chase small joys all day, and most are gone by evening. What if I let some of them go, and used the hour for a deed that leads to a joy nobody can take back? Lord, let my faith reach my hands.",
+    "reflectionBn": "কিয়ামতের কথা বলা হয়ে গেছে, মানুষ আলাদাও হয়ে গেছে। অন্য পক্ষের কথা ওঠার আগেই আয়াতটি ফিরে তাকায় তাদের দিকে, যারা ঈমান এনেছে আর নেক আমল করেছে। দেখা যায়, তারা সবুজ এক বাগানে, তাদের আনন্দে ভরিয়ে দেওয়া হচ্ছে। তাদের জীবন সহজ ছিল, কিংবা মুখে সবসময় হাসি লেগে থাকত, এমন কথা কিন্তু বলা হয়নি। বলা হয়েছে শুধু দুটি জিনিসের কথা: অন্তরের ঈমান, আর সেই ঈমানকে সত্য প্রমাণ করা আমল। আনন্দটা এসেছে পরে, আর তা তাদের দেওয়া হয়েছে। আমি সারা দিন ছোট ছোট খুশির পেছনে ছুটি, সন্ধ্যা নামতেই তার বেশির ভাগ ফুরিয়ে যায়। এর কয়েকটা ছেড়ে দিয়ে সেই সময়টুকু যদি এমন আমলে দিতাম, যার আনন্দ কেউ কেড়ে নিতে পারে না? হে রব, আমার ঈমানকে আমার হাত পর্যন্ত পৌঁছে দিন।",
+    "pointsEn": [
+      "Which part of what I believe has not yet reached my hands, and what would it look like if it did this week?",
+      "Is there something Allah has forbidden that I still keep close, while counting only the good things I do?",
+      "Which small pleasure takes the most of my day, and what does it leave behind by evening?",
+      "When I picture the Garden, do I feel any longing for it, or has it become only a word to me?",
+      "Whom could I make glad today, quietly, hoping that Allah will make me glad on that Day?"
+    ],
+    "pointsBn": [
+      "আমার বিশ্বাসের কোন অংশটা এখনো হাত পর্যন্ত পৌঁছায়নি? এ সপ্তাহে পৌঁছালে সেটা দেখতে কেমন হতো?",
+      "আল্লাহ নিষেধ করেছেন এমন কিছু কি আমি এখনো কাছে রেখে দিয়েছি, আর গুনে চলেছি শুধু নিজের ভালো কাজগুলো?",
+      "কোন ছোট্ট আনন্দটা আমার দিনের সবচেয়ে বেশি সময় নিয়ে নেয়? সন্ধ্যায় তার কতটুকু বাকি থাকে?",
+      "জান্নাতের কথা ভাবলে মনে কি কোনো টান জাগে, নাকি সেটা আমার কাছে কেবল একটা শব্দ হয়ে গেছে?",
+      "সেদিন আল্লাহ আমাকে আনন্দ দেবেন, এই আশায় আজ চুপচাপ কাকে একটু খুশি করতে পারি?"
+    ],
+    "lessonEn": "Let your faith show in what you do and in what you leave alone; the gladness Allah gives in His Garden is wider than any joy you would give up for it.",
+    "lessonBn": "যা করেন আর যা ছেড়ে দেন, দুটোতেই যেন ঈমানের ছাপ থাকে। এর জন্য যে আনন্দই ছাড়ুন, আল্লাহর জান্নাতে দেওয়া আনন্দ তার চেয়ে অনেক বড়।"
   }
 };
 
