@@ -3723,6 +3723,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "Heavy Because He Cared",
+          "bn": "ভালোবাসতেন বলেই এত ভার"
+        },
+        "p": [
+          {
+            "en": "Wa-in kana kabura 'alayka i'raduhum: and if their turning away is hard on you. At-Tabari glosses kabura with two words, it has become a great thing and it has weighed on you, and he explains i'rad as their turning from the Prophet ﷺ and from believing him in the truth he was sent with. As-Sa'di says where the weight came from: from your eagerness for them and your love that they should believe. The heaviness, as he reads it, is the shape that care takes when it is refused.",
+            "bn": "ওয়া ইন কানা কাবুরা আলাইকা ই'রাদুহুম: আর তাদের মুখ ফিরিয়ে নেওয়া যদি তোমার কাছে কঠিন লাগে। কাবুরা শব্দটিকে তাবারী খুলে দেন দুই কথায়: ব্যাপারটা বড় হয়ে উঠেছে, আর তোমার উপর ভারী হয়ে বসেছে। ই'রাদ মানে নবী ﷺ-এর কাছ থেকে সরে যাওয়া, যে সত্য দিয়ে তাঁকে পাঠানো হয়েছে তা মেনে না নেওয়া। ভারটা এল কোথা থেকে, তা বলে দেন সা'দী: তাদের জন্য তোমার ব্যাকুলতা থেকে, তারা ঈমান আনুক এই ভালোবাসা থেকে। তাঁর পাঠে মমতা যখন ফিরিয়ে দেওয়া হয়, তখন তা-ই ভার হয়ে নামে।"
+          },
+          {
+            "en": "Al-Baghawi adds a detail of daily life in Makkah. The Messenger of Allah ﷺ was most intensely eager for his people's faith, and whenever they asked for a sign, he loved that Allah should show it to them, in hope that they would believe. The comparison that follows is ours. In 10:71 the same verb, also after an if, is about Nuh's (AS) people and the weight of his staying and reminding. In 42:13 it describes those who found the call itself heavy. Here alone, of the three, the weight rests on the one who calls.",
+            "bn": "বাগাভী মক্কার প্রতিদিনের একটা ছবি জুড়ে দেন। কওমের ঈমানের জন্য আল্লাহর রাসূল ﷺ ছিলেন ভীষণ ব্যাকুল। তারা কোনো নিদর্শন চাইলে তিনি মনে মনে চাইতেন আল্লাহ তা দেখিয়ে দিন, এই আশায় যে তারা হয়তো ঈমান আনবে। এর পরের তুলনাটা আমাদের নিজেদের। ১০:৭১ আয়াতেও একই ক্রিয়া এসেছে, সেখানেও 'যদি' দিয়ে। কথাটা নূহ (আঃ)-এর কওমের, তাঁর থাকা আর উপদেশ দেওয়া তাদের কাছে ভারী লাগা নিয়ে। ৪২:১৩ আয়াতে এসেছে তাদের বেলায়, ডাকটাই যাদের কাছে ভারী ঠেকেছিল। তিনটির মধ্যে কেবল এখানেই ভারটা পড়েছে যিনি ডাকছেন তাঁর উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Jerboa's Way Out",
+          "bn": "জারবোয়ার বেরোনোর পথ"
+        },
+        "p": [
+          {
+            "en": "The first thing named is a nafaq in the earth. Ibn 'Abbas (RA), in at-Tabari, explains it as a sarab, an underground passage, and Qatada and as-Suddi say the same. At-Tabari gives the listener something to picture: the nafiqa' of the jerboa, one of the burrows of that small desert animal. Al-Baghawi uses the same picture. Al-Qurtubi defines the passage by its use, as one through which you come out at another place. So the word means more than a hole to hide in. It is a way through.",
+            "bn": "প্রথমে এসেছে মাটির ভেতরে এক নাফাকের কথা। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) এর অর্থ করেন সারাব, মানে মাটির নিচের পথ। কাতাদা ও সুদ্দীও তা-ই বলেন। তাবারী শ্রোতার চোখের সামনে একটা ছবি তুলে ধরেন: জারবোয়ার নাফিকা, মরুভূমির ওই ছোট্ট প্রাণীটির গর্তগুলোর একটি। বাগাভীও একই ছবি আনেন। কুরতুবী পথটাকে চেনান তার কাজ দিয়ে: যা দিয়ে ঢুকে অন্য জায়গায় গিয়ে বেরোনো যায়। শব্দটা তাই শুধু লুকানোর গর্ত বোঝায় না। এ হলো এপার থেকে ওপারে যাওয়ার রাস্তা।"
+          },
+          {
+            "en": "Al-Qurtubi also notes that the word munafiq, hypocrite, comes from the same source, and refers his reader to what he wrote on al-Baqarah. That is a remark about a family of words. This verse is not about hypocrites, and the tunnel in it carries no blame. It is offered, in the sentence, to a man whose only motive is that others should be guided. What matters here is the direction: down, under the ground everyone else walks on, to look for something that would finally persuade them.",
+            "bn": "কুরতুবী আরও জানান, মুনাফিক শব্দটিও একই উৎস থেকে এসেছে। এর আলোচনার জন্য তিনি পাঠককে সূরা আল-বাকারায় নিজের লেখার কাছে পাঠান। কথাটা শব্দের আত্মীয়তা নিয়ে, এর বেশি কিছু নয়। এ আয়াতের বিষয় মুনাফিকরা নয়, আর এখানকার সুড়ঙ্গে দোষের কোনো ছাপ নেই। বাক্যে সুড়ঙ্গের কথা বলা হচ্ছে এমন একজনকে, যাঁর একটাই চাওয়া, মানুষ হিদায়াত পাক। এখানে দেখার বিষয় হলো দিকটা: নিচে, সবাই যে মাটির উপর হাঁটে তারও তলায়, এমন কিছুর খোঁজে যা শেষমেশ তাদের মন গলাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Stair That Delivers Safely",
+          "bn": "নিরাপদে পৌঁছে দেওয়া সিঁড়ি"
+        },
+        "p": [
+          {
+            "en": "The second thing is a sullam in the sky. Qatada says it means steps; as-Suddi, a means of ascent; at-Tabari joins them, a way up that you climb, like a stairway and what resembles it. Al-Qurtubi calls it a sabab, a means of reaching the sky, and adds that this is tamthil, a likeness, since the ladder people climb is a means to the place above. He then relays az-Zajjaj on the word itself: it is derived from salama, safety, as though it delivers you safely to the place you want.",
+            "bn": "এরপর আসে আকাশে ওঠার এক সুল্লাম। কাতাদা বলেন এর মানে ধাপওয়ালা সিঁড়ি, সুদ্দী বলেন উপরে ওঠার উপায়। তাবারী দুটোকে মিলিয়ে দেন: যা বেয়ে উপরে ওঠা যায়, যেমন সিঁড়ি আর তার মতো কিছু। কুরতুবীর ভাষায় এ হলো সাবাব, আকাশে পৌঁছানোর মাধ্যম। তিনি বলেন, কথাটা তামসীল, মানে উপমা, কেননা যে সিঁড়ি বেয়ে ওঠা হয় তা উপরের জায়গায় পৌঁছানোর মাধ্যম। শব্দটা নিয়ে তিনি যাজ্জাজের কথাও আনেন: এটি এসেছে সালামা থেকে, যার অর্থ নিরাপত্তা। সিঁড়িটা যেন আপনাকে নিরাপদে তুলে দেয় আপনার কাঙ্ক্ষিত জায়গায়।"
+          },
+          {
+            "en": "Put the two side by side and, as we hear it, the sentence has covered everything. There is nowhere to search except below and above, and it names both. It does not say, try harder among the people of Makkah, or speak better, or choose other words. It goes straight to the far ends of the possible, so that the one who longs for their faith can see the whole distance his longing might travel. At the end of either journey stands the same small phrase, fa-ta'tiyahum bi-ayah: and bring them a sign.",
+            "bn": "দুটোকে পাশাপাশি রাখলে, আমাদের কানে অন্তত, বাক্যটা কোনো দিকই বাদ রাখে না। খোঁজার জায়গা তো হয় নিচে, নয় উপরে, আর আয়াত দুটোরই নাম নেয়। এখানে বলা হয়নি, মক্কার মানুষের মধ্যে আরও খাটো, আরও সুন্দর করে বলো, অন্য শব্দ বেছে নাও। কথা সোজা চলে যায় সম্ভাবনার শেষ সীমায়। তাদের ঈমানের জন্য যিনি এত ব্যাকুল, তিনি যেন দেখতে পান তাঁর আকুলতা কত দূর পর্যন্ত যেতে পারে। দুই পথেরই শেষে দাঁড়িয়ে আছে একই ছোট্ট কথা, ফাতা'তিয়াহুম বিআয়াহ: তারপর তাদের কাছে একটা নিদর্শন নিয়ে এসো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Answer Left Off the If",
+          "bn": "যদি আছে, তবে নেই"
+        },
+        "p": [
+          {
+            "en": "If you are able to do this, the verse says, and then it gives no answer. At-Tabari supplies it: then do so. He explains that Arabs leave out the answer where the listener already understands it. A man says to another, if you are able to get up and go with us in our need, and stops there, meaning, then do it. But no one says, if you stand, and falls silent, because the listener could not know what was coming. Al-Qurtubi agrees: the answer is left unspoken because the hearer knows it.",
+            "bn": "তুমি যদি এটা পারো, আয়াত এটুকু বলে, তারপর আর জবাব দেয় না। জবাবটা বসিয়ে দেন তাবারী: তাহলে তা-ই করো। তিনি বুঝিয়ে বলেন, শ্রোতা যেখানে নিজেই বুঝে নেয়, আরবরা সেখানে জবাবটা ছেড়ে দেয়। একজন আরেকজনকে বলে, আমাদের এই প্রয়োজনে যদি তুমি আমাদের সঙ্গে উঠে আসতে পারো, বলে থেমে যায়। মানে, তাহলে এসো। কিন্তু 'যদি তুমি দাঁড়াও' বলে কেউ চুপ করে যায় না, কারণ এরপর কী আসছে শ্রোতা তা জানে না। কুরতুবীও একমত: শ্রোতার জানা বলেই জবাবটা উহ্য।"
+          },
+          {
+            "en": "What does an unspoken do so amount to? Two commentaries answer with different weight. Al-Jalalayn says the meaning is that you will not be able to do this, so be patient until Allah gives His judgement. As-Sa'di writes, then do that, for it would not benefit them at all, and he calls the line a cutting off of his hope that people so obstinate would be guided. One points to what no human can do. The other points to what even a sign from there could not do.",
+            "bn": "এই না-বলা 'তা-ই করো' আসলে কী বোঝায়? দুটি তাফসীর দুই জায়গায় জোর দেয়। জালালাইন বলে, অর্থ হলো তুমি তা পারবে না, কাজেই আল্লাহ ফয়সালা দেওয়া পর্যন্ত সবর করো। সা'দী লেখেন, তাহলে তা করো, কেননা তাতে তাদের কোনো উপকার হবে না। তাঁর মতে এমন জেদি লোকেরা হিদায়াত পাবে, এই আশার দরজাটাই বাক্যটা বন্ধ করে দেয়। একজন দেখান মানুষের সাধ্যে কী নেই। অন্যজন দেখান, ওখান থেকে আনা নিদর্শনও কী করতে পারত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than What Was Given",
+          "bn": "যা দেওয়া হয়েছে, তারও বেশি"
+        },
+        "p": [
+          {
+            "en": "A sign, but which one? At-Tabari: a mark and a proof of the truth of your words, other than what I have brought you. Ibn 'Abbas (RA), in at-Tabari and Ibn Kathir: a sign better than the one they were given. Al-Jalalayn: one of those they had requested. All three wordings take for granted what the demand passes over. Something had already been given. The tunnel and the ladder would be for an extra proof, brought for people who had a proof in front of them and had turned from it.",
+            "bn": "নিদর্শন, তবে কোনটা? তাবারী বলেন, তোমার কথা যে সত্য তার কোনো আলামত ও দলিল, আমি তোমাকে যা দিয়েছি তার বাইরে। তাবারী ও ইবন কাসীরে ইবন আব্বাস (রাঃ)-এর কথা: তাদের যা দেওয়া হয়েছে তার চেয়েও উত্তম কোনো নিদর্শন। জালালাইন বলে, তারা যেগুলো চেয়েছিল তার একটি। দাবির মধ্যে যে কথাটা চাপা পড়ে যায়, তিনটি ভাষ্যেই তা ধরে নেওয়া আছে। কিছু একটা তো আগেই দেওয়া হয়েছে। সুড়ঙ্গ আর সিঁড়ি তাহলে বাড়তি এক দলিলের জন্য, এমন লোকদের জন্য আনা, যাদের সামনে দলিল ছিল আর তারা তা থেকে মুখ ফিরিয়েছে।"
+          },
+          {
+            "en": "Mawdudi, in Tafhim al-Qur'an, puts the reasoning as a question: if this mission had to be performed by means of miracles, could Allah not have done so Himself? He answers that the truth is to be presented in a rational way, so that those who are convinced may adopt it without coercion. The surah stays with the subject. 6:37 repeats the demand for a sign and answers that Allah is able to send it. The reflections on 6:7 and 6:111 follow what the commentators say of signs that would still be refused.",
+            "bn": "তাফহীমুল কুরআনে মওদূদী যুক্তিটা প্রশ্নের আকারে রাখেন: এই দায়িত্ব যদি মুজিযা দিয়েই সারতে হতো, আল্লাহ কি নিজেই তা করতে পারতেন না? তাঁর জবাব, সত্যকে তুলে ধরতে হবে যুক্তিসংগত পথে, যাতে যারা নিশ্চিত হয় তারা কোনো জোর-জবরদস্তি ছাড়াই তা গ্রহণ করে। সূরাটিও এ প্রসঙ্গ ছেড়ে যায় না। ৬:৩৭ আয়াতে নিদর্শনের দাবি আবার আসে, আর জবাব আসে যে আল্লাহ তা পাঠাতে সক্ষম। যে নিদর্শন এলেও প্রত্যাখ্যাত হতো, তা নিয়ে তাফসীরকারদের কথা আছে ৬:৭ ও ৬:১১১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gathered, Had He Willed It",
+          "bn": "তিনি চাইলে একত্র করতেন"
+        },
+        "p": [
+          {
+            "en": "Wa-law sha'a Allahu la-jama'ahum 'ala al-huda: had Allah willed, He would have gathered them upon guidance. At-Tabari hears in it one word and one religion shared by all, which was not far from Allah's power, but He did not do it because of what He already knew and had decreed. Those who disbelieve, he adds, do so by choice and not under compulsion. Ibn Kathir sets 10:99 beside it. He also relays from Ibn 'Abbas (RA) that the Prophet ﷺ was eager for all people to believe, and was told that only those believe for whom happiness was already written.",
+            "bn": "ওয়া লাও শাআল্লাহু লাজামাআহুম আলাল হুদা: আল্লাহ চাইলে তাদের সবাইকে হিদায়াতের উপর একত্র করতেন। তাবারী এতে শোনেন সবার একই কথা, একই দ্বীন হয়ে যাওয়ার কথা। আল্লাহর কুদরতে তা মোটেই দূরের ছিল না। কিন্তু তিনি তা করেননি, তাঁর পূর্বজ্ঞান ও ফয়সালার কারণে। তাবারী যোগ করেন, যারা কুফরি করে তারা নিজের ইচ্ছায় করে, বাধ্য হয়ে নয়। ইবন কাসীর পাশে রাখেন ১০:৯৯ আয়াত। ইবন আব্বাস (রাঃ) থেকে তিনি আরও আনেন, নবী ﷺ চাইতেন সব মানুষ ঈমান আনুক। তাঁকে জানানো হলো, ঈমান আনে কেবল তারাই, যাদের সৌভাগ্য আগেই লেখা হয়ে গেছে।"
+          },
+          {
+            "en": "Al-Qurtubi records two ways of taking the clause. In the first, He would have created them believers, with faith stamped into their nature. In the second, introduced with it is said, He would have shown them a sign that forced them to believe, but He willed to reward those among them who believe and do good. Al-Muyassar and as-Sa'di leave the reason with Allah's wisdom, al-Muyassar calling it a wisdom that He knows. This article reports these readings side by side and goes no further into the decree than they do.",
+            "bn": "কুরতুবী অংশটির দুটি অর্থ লিখে রাখেন। প্রথমটিতে, আল্লাহ তাদের সৃষ্টিই করতেন মুমিন করে, ঈমান তাদের স্বভাবে গেঁথে দিয়ে। দ্বিতীয়টি তিনি আনেন 'বলা হয়' কথাটি দিয়ে: আল্লাহ তাদের এমন নিদর্শন দেখাতেন, যা তাদের ঈমান আনতে বাধ্য করত। কিন্তু তিনি চেয়েছেন, তাদের মধ্যে যারা ঈমান আনে ও ভালো কাজ করে তাদের পুরস্কার দিতে। মুয়াসসার ও সা'দী কারণটা আল্লাহর হিকমতের উপর ছেড়ে দেন। মুয়াসসারের ভাষায়, সে হিকমত তিনি জানেন। এ লেখা ব্যাখ্যাগুলো পাশাপাশি তুলে ধরে, তাকদীরের আলোচনায় তাঁদের চেয়ে এক পা-ও বেশি এগোয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guarded From a Grief Too Far",
+          "bn": "সীমা ছাড়ানো দুঃখ থেকে আগলে রাখা"
+        },
+        "p": [
+          {
+            "en": "Then comes fa-la takunanna mina al-jahilin, so do not be of those who do not know. The commentators give the word two main senses. For at-Tabari, al-Baghawi and al-Jalalayn it concerns knowledge of this very matter: that Allah could have gathered them all. For al-Qurtubi and al-Muyassar it concerns grief, the state of people whose sorrow and regret grow until they are driven into severe distress. At-Tabari joins knowledge to relief: once you know this for certain, he says, their turning away will not be hard on you.",
+            "bn": "তারপর আসে ফালা তাকূনান্না মিনাল জাহিলীন, কাজেই যারা জানে না তাদের একজন হয়ো না। শব্দটির প্রধানত দুটি অর্থ দেন তাফসীরকারেরা। তাবারী, বাগাভী ও জালালাইনের কাছে কথাটা ঠিক এই বিষয়ের জ্ঞান নিয়ে: আল্লাহ চাইলে তাদের সবাইকে একত্র করতে পারতেন। কুরতুবী ও মুয়াসসারের কাছে কথাটা দুঃখ নিয়ে: যাদের শোক আর আফসোস বাড়তে বাড়তে তীব্র অস্থিরতায় গিয়ে ঠেকে, তাদের অবস্থা। তাবারী জ্ঞানের সঙ্গে স্বস্তিকে জুড়ে দেন। তাঁর কথায়, এটা নিশ্চিত জানলে তাদের মুখ ফেরানো আর তোমার কাছে কঠিন লাগবে না।"
+          },
+          {
+            "en": "None of them says that he ﷺ was such a person. Al-Qurtubi explains the line as a command that his grief over them should not grow severe, and he also records the view that the words address him while the community is meant, because the Muslims' hearts were tightening at the disbelief and the harm. A warning placed ahead of someone keeps him safe; it does not report a fall. Nuh (AS) heard nearly the same words in 11:46, and the reflection there shows how the scholars found honour in them.",
+            "bn": "তাঁদের কেউই বলেন না যে তিনি ﷺ তেমন কেউ ছিলেন। কুরতুবীর ব্যাখ্যায় এটি একটি নির্দেশ, তাদের জন্য তাঁর দুঃখ যেন তীব্র হয়ে না ওঠে। তিনি আরেকটি মতও লিখে রাখেন: সম্বোধন নবীকে, উদ্দেশ্য উম্মত। কেননা মুশরিকদের কুফরি আর কষ্ট দেওয়ায় মুসলমানদের মন ছোট হয়ে আসছিল। সামনে আগে থেকে সতর্কবাণী রাখা হয় মানুষকে নিরাপদ রাখতে, সে পড়ে গেছে এ খবর দিতে নয়। ১১:৪৬ আয়াতে নূহ (আঃ)-ও প্রায় একই কথা শুনেছিলেন। আলেমরা তাতে কীভাবে সম্মান খুঁজে পেয়েছেন, সেখানকার আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Daws Refused",
+          "bn": "দাউস যখন মুখ ফেরাল"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse, or an occasion for its coming down. A general report, not tied to it, shows what he did when a whole tribe refused. In Sahih al-Bukhari (4392), Abu Hurayra (RA) narrates: \"Tufail bin `Amr came to the Prophet (ﷺ) and said, 'The Daus (nation) have perished as they disobeyed and refused to accept Islam. So invoke Allah against them.' But the Prophet (ﷺ) said, 'O Allah! Give guidance to the Daus (tribe) and bring them (to Islam)!'\"",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি, নাযিলের কোনো উপলক্ষও বলেনি। তবে সাধারণ একটি বর্ণনা আছে, এ আয়াতের সঙ্গে বাঁধা নয়। গোটা একটা গোত্র মুখ ফেরালে তিনি কী করেছিলেন, তা সেখানে দেখা যায়। সহীহ বুখারীতে (৪৩৯২) আবু হুরাইরা (রাঃ) বর্ণনা করেন: \"তুফাইল ইবন আমর নবী ﷺ-এর কাছে এসে বললেন, দাউস ধ্বংস হয়ে গেছে। তারা নাফরমানি করেছে, মানতে অস্বীকার করেছে। আপনি তাদের বিরুদ্ধে আল্লাহর কাছে দোয়া করুন। তিনি বললেন, হে আল্লাহ! দাউসকে হিদায়াত দিন, আর তাদের নিয়ে আসুন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "At-Tufayl (RA) had called his people and met what this verse describes, a turning away. He asked for a prayer against them. What he heard was a prayer for them, by name. Our own reading sets that beside this verse: there is no tunnel in this story and no ladder, only a request sent to the One who can gather people upon guidance. The verse had said whose work that gathering is. The du'a asks Him to do it. Knowing that hearts are in Allah's hand did not end the asking; it told the asker where to ask.",
+            "bn": "তুফাইল (রাঃ) নিজের কওমকে ডেকেছিলেন, আর পেয়েছিলেন ঠিক সেটাই, যার কথা এ আয়াত বলে: মুখ ফিরিয়ে নেওয়া। তিনি চাইলেন তাদের বিরুদ্ধে দোয়া। শুনলেন তাদের জন্য দোয়া, নাম ধরে। এ আয়াতের পাশে ঘটনাটা আমরা নিজেরা মিলিয়ে পড়ছি। এ ঘটনায় সুড়ঙ্গ নেই, সিঁড়িও নেই। আছে শুধু তাঁর কাছে একটা চাওয়া, যিনি মানুষকে হিদায়াতের উপর একত্র করতে পারেন। একত্র করা কার কাজ, আয়াত তা বলে দিয়েছে। দোয়া তাঁকেই সে কাজটা করতে বলে। অন্তর আল্লাহর হাতে, এ কথা জানায় চাওয়া থেমে যায়নি। বরং জানা গেছে, চাইতে হয় কোথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Putting the Shovel Down",
+          "bn": "কোদালটা এবার নামিয়ে রাখা"
+        },
+        "p": [
+          {
+            "en": "One limit first. The verse speaks of people who turned from the Prophet ﷺ in his own time, and it licenses nothing against any living person or community. It gives no one the right to declare a neighbour sealed off from guidance, or to treat a relative as a lost case. As-Sa'di's line about cutting off hope explains words that came from Allah, who knows every heart. We do not know how anyone's story ends, and so for us the door of hope, and of good manners, stays open.",
+            "bn": "আগে একটা সীমার কথা। আয়াতটি বলছে তাদের কথা, যারা নবী ﷺ-এর সময়ে তাঁর দিক থেকে মুখ ফিরিয়েছিল। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। প্রতিবেশীর জন্য হিদায়াতের পথ বন্ধ, এমন রায় দেওয়ার অধিকার কাউকে দেয় না। কোনো আত্মীয়কে আশাহীন ভেবে ছেড়ে দেওয়ার অধিকারও না। আশা ছেড়ে দেওয়া নিয়ে সা'দীর কথাটা আল্লাহর বাণীর ব্যাখ্যা, যিনি প্রতিটি অন্তর জানেন। কার কাহিনি কোথায় গিয়ে শেষ হবে, আমরা জানি না। তাই আমাদের জন্য আশার দরজা খোলা, ভালো ব্যবহারের দরজাও।"
+          },
+          {
+            "en": "What can be put down is the shovel. A mother forwards one more lecture at midnight; a friend prepares a tenth answer to a question that was never really asked. The love in it is good, and as-Sa'di lets it stand: spend your effort, he says, before he says that guiding is not in your power. So do the part that is yours, clearly and kindly. Then, when the chest grows tight, say the person's name to Allah. And look once at yourself: is there a clear sign in front of me from which I am turning away?",
+            "bn": "যা নামিয়ে রাখা যায়, তা হলো কোদাল। মাঝরাতে মা আরও একটা ওয়াজের লিংক পাঠান। বন্ধু দশম জবাবটা তৈরি করে এমন প্রশ্নের, যা আসলে কখনো করাই হয়নি। এর ভেতরের ভালোবাসাটা ভালো, সা'দীও তাকে থামান না। হিদায়াত দেওয়া তোমার সাধ্যে নেই বলার আগেই তিনি বলেন, তোমার চেষ্টা ঢেলে দাও। কাজেই নিজের ভাগের কাজটুকু করুন, স্পষ্ট করে, মমতা দিয়ে। তারপর বুক ভারী হয়ে এলে মানুষটার নাম ধরে আল্লাহকে বলুন। আর একবার নিজের দিকেও তাকান: আমার সামনে কি এমন কোনো স্পষ্ট নিদর্শন আছে, যেখান থেকে আমি নিজেই মুখ ফিরিয়ে আছি?"
+          }
+        ]
+      }
+    ]
+  },
   "6:36": {
     "sections": [
       {

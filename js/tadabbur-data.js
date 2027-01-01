@@ -74683,6 +74683,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When the truth is clear, act on it even if it embarrasses you, and never make an innocent person pay for your comfort. If you are the one wronged, stay upright.",
     "lessonBn": "সত্য স্পষ্ট হলে সে অনুযায়ীই চলুন, তাতে নিজে লজ্জায় পড়লেও। নিজের স্বস্তির দাম কোনো নির্দোষ মানুষকে দিয়ে শোধ করাবেন না। আর অন্যায় যদি আপনার উপরেই হয়, সোজা পথে অটল থাকুন।"
+  },
+  "6:35": {
+    "reflectionEn": "He had brought them words that could save them, and they turned their backs. It was heavy on him, because he wanted so much good for them. So Allah shows him how far that longing might reach: a tunnel under the earth, a ladder up to the sky, one more sign brought back in his hands. Then the sentence stops, and its silence is the answer. No digging and no climbing could open a heart. Had Allah willed, He would have gathered them all upon guidance. I know small tunnels of my own: one more message, one more argument, one more sleepless night over someone who will not listen. I may keep caring, calling and praying. The opening of hearts was never placed in my hands.",
+    "reflectionBn": "তিনি তাদের কাছে এনেছিলেন এমন কথা, যা তাদের বাঁচাতে পারত। তারা মুখ ফিরিয়ে নিল। তাঁর কাছে তা খুব ভারী লাগল, কারণ তিনি তাদের ভালো চাইতেন মনপ্রাণ দিয়ে। আল্লাহ তখন দেখিয়ে দেন, সেই আকুলতা কত দূর পর্যন্ত যেতে পারে: মাটির নিচে সুড়ঙ্গ, আকাশে ওঠার সিঁড়ি, সেখান থেকে হাতে করে আনা আরও এক নিদর্শন। তারপর বাক্যটা থেমে যায়, আর সেই নীরবতাই জবাব। মাটি খুঁড়ে বা আকাশে চড়ে কারও অন্তর খোলা যায় না। আল্লাহ চাইলে তাদের সবাইকে হিদায়াতের উপর একত্র করতেন। আমারও ছোট ছোট সুড়ঙ্গ আছে: আরেকটা মেসেজ, আরেকটা তর্ক, যে শুনবে না তার চিন্তায় আরেকটা নির্ঘুম রাত। আমি ভালোবেসে যেতে পারি, ডেকে যেতে পারি, দোয়া করে যেতে পারি। কিন্তু অন্তর খোলার কাজ কখনো আমার হাতে দেওয়া হয়নি।",
+    "pointsEn": [
+      "Whose turning away weighs on me most, and is the weight love for them or hurt pride?",
+      "What tunnel am I still digging for someone, long after the message reached them clearly?",
+      "When did I last ask Allah by name to guide the person I keep arguing with?",
+      "Which sign am I still waiting for before I act on what I already know to be true?",
+      "If I accept that hearts are not in my hands, what part of the work is still mine this week?"
+    ],
+    "pointsBn": [
+      "কার মুখ ফিরিয়ে নেওয়া আমার কাছে সবচেয়ে ভারী লাগে? সেই ভার কি তার প্রতি ভালোবাসার, নাকি আমার আহত অহংকারের?",
+      "কথাটা পরিষ্কারভাবে পৌঁছে যাওয়ার বহু পরেও কার জন্য আমি এখনো সুড়ঙ্গ খুঁড়ে চলেছি?",
+      "যার সঙ্গে বারবার তর্ক করি, তার নাম ধরে আল্লাহর কাছে শেষ কবে হিদায়াত চেয়েছি?",
+      "যা সত্য বলে জানি, তা মেনে চলার আগে আমি এখনো কোন নিদর্শনের অপেক্ষায় বসে আছি?",
+      "অন্তর আমার হাতে নেই, এটা মেনে নিলে এ সপ্তাহে কাজের কোন অংশটুকু তবু আমারই থাকে?"
+    ],
+    "lessonEn": "Care for people, call them clearly and pray for them by name, but do not break yourself trying to open a heart that only Allah can open.",
+    "lessonBn": "মানুষের ভালো চান, পরিষ্কার করে ডাকুন, নাম ধরে তাদের জন্য দোয়া করুন। কিন্তু যে অন্তর কেবল আল্লাহই খুলতে পারেন, তা খুলতে গিয়ে নিজেকে ভেঙে ফেলবেন না।"
   }
 };
 
