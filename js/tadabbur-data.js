@@ -78801,6 +78801,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the Hereafter be the home your heart keeps returning to; Allah set His chosen servants apart by that remembrance, and it shaped what they did and what they called others to.",
     "lessonBn": "আখিরাতকে এমন ঘর বানান, অন্তর যেখানে বারবার ফিরে যায়। এই স্মরণ দিয়েই আল্লাহ তাঁর বাছাই করা বান্দাদের আলাদা করেছেন, আর তা-ই গড়ে দিয়েছে তাঁদের কাজ ও তাঁদের দাওয়াত।"
+  },
+  "7:9": {
+    "reflectionEn": "The heavy scale got one sentence, and so does the light one, but the light one is given a reason. These are people who lost their own selves, the verse says, because of the wrong they kept doing to Our signs. So the lightness did not fall on them that Day out of nowhere. It was made earlier, each time a sign came and was waved away. I know the small version of that: a verse that described me exactly, and I thought of somebody else; a reminder I heard, agreed with and left where it was. Nobody took anything from me in those moments. I was the one giving myself away. What did Allah show me this week, and where did I put it?",
+    "reflectionBn": "ভারী পাল্লার কথা এসেছে এক বাক্যে, হালকা পাল্লার কথাও তাই। তবে হালকা পাল্লার বেলায় কারণটাও বলে দেওয়া হয়েছে। আয়াত বলছে, এরা নিজেদেরই হারিয়েছে, কারণ আমার নিদর্শনগুলোর সঙ্গে তারা অন্যায় করে যেত। তার মানে সেদিন পাল্লা হঠাৎ হালকা হয়ে যায়নি। হালকা হয়েছে অনেক আগে, যতবার কোনো নিদর্শন এসেছে আর তা সরিয়ে দেওয়া হয়েছে। এর ছোট চেহারাটা আমি চিনি। কোনো আয়াত হুবহু আমার কথাই বলল, আর আমি ভাবলাম অন্য কারও কথা। কোনো উপদেশ শুনলাম, মাথাও নাড়লাম, তারপর যেখানে ছিল সেখানেই রেখে এলাম। ওই মুহূর্তগুলোতে কেউ আমার কিছু কেড়ে নেয়নি, আমিই নিজেকে খুইয়েছি। এ সপ্তাহে আল্লাহ আমাকে কী দেখালেন, আর আমি তা কোথায় রাখলাম?",
+    "pointsEn": [
+      "Which verse have I understood for years and still not let change anything I do?",
+      "When a reminder fits me, whose face comes to my mind first, mine or someone else's?",
+      "What truth is sitting heavily on me right now, and what would it take to carry it instead of setting it down?",
+      "What comes to me so easily that I have never asked what it will weigh?",
+      "If my scale were looked at tonight, what would I wish I had put there this morning?"
+    ],
+    "pointsBn": [
+      "কোন আয়াতের মানে আমি বহু বছর ধরে জানি, অথচ আজও তাকে আমার কোনো কাজ বদলাতে দিইনি?",
+      "কোনো উপদেশ যখন আমার সঙ্গে মিলে যায়, প্রথমে কার মুখ মনে পড়ে, আমার নিজের, নাকি অন্য কারও?",
+      "এই মুহূর্তে কোন সত্যটা আমার কাছে ভারী লাগছে? নামিয়ে না রেখে তা বয়ে নিতে হলে আমাকে কী করতে হবে?",
+      "কোন জিনিসটা আমার কাছে এত সহজে আসে যে, তার ওজন কত হবে তা কখনো ভেবেই দেখিনি?",
+      "আজ রাতেই যদি আমার পাল্লা দেখা হতো, সকালে সেখানে কী রেখে দিলে ভালো হতো বলে আফসোস করতাম?"
+    ],
+    "lessonEn": "A scale grows light one ignored sign at a time; take what Allah shows you today seriously, and put something in the pan while it is still open.",
+    "lessonBn": "একেকটা নিদর্শন উপেক্ষা করতে করতেই পাল্লা হালকা হয়। আল্লাহ আজ যা দেখাচ্ছেন তা গুরুত্ব দিয়ে নিন, আর পাল্লা খোলা থাকতেই তাতে কিছু রাখুন।"
   }
 };
 

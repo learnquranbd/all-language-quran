@@ -759,6 +759,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Half That Gives a Reason",
+          "bn": "যে অর্ধেকে কারণটা বলা"
+        },
+        "p": [
+          {
+            "en": "Wa-man khaffat mawazinuhu: and those whose scales are light. The sentence answers the one before it, built on the same plan. In 7:8 a person's scales are heavy, and such people are the successful. In 7:9 a person's scales are light, and such people have lost their own selves. Then this half goes on where the other stopped, with four more Arabic words: bima kanu bi-ayatina yazlimun, because of the wrong they used to do to Our signs. Success was announced without a stated cause. The loss is explained.",
+            "bn": "ওয়া মান খাফফাত মাওয়াযীনুহু: আর যাদের পাল্লা হালকা হবে। বাক্যটি আগের আয়াতের জোড়া, গড়নও একই। ৭:৮-এ পাল্লা ভারী, আর তারাই সফল। ৭:৯-এ পাল্লা হালকা, আর তারা নিজেদেরই হারিয়েছে। তবে আগের বাক্য যেখানে থেমেছিল, এ বাক্য সেখানে থামে না। আরও চারটি আরবি শব্দ যোগ হয়: বিমা কানূ বিআয়াতিনা ইয়াযলিমূন, আমার নিদর্শনগুলোর সঙ্গে তারা যে অন্যায় করত, তার কারণে। সফলতার ঘোষণায় কারণ বলা হয়নি। ক্ষতির বেলায় বলে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The first seven words of our verse return exactly in 23:103, and there the ending is different: in Hell they will abide. One verse says where the loss leads, the other says what it came from. A third, 101:8 and 101:9, gives the light scale its home. Whether the scale is a real one, and whether deeds, records or people are placed on it, is set out in the reflection on 7:8. This study stays with the light side, and with the reason.",
+            "bn": "আমাদের আয়াতের প্রথম সাতটি শব্দ হুবহু ফিরে আসে ২৩:১০৩-এ, কিন্তু সেখানে শেষটা আলাদা: জাহান্নামে তারা চিরকাল থাকবে। একটি আয়াত জানায় ক্ষতিটা কোথায় নিয়ে যায়, অন্যটি জানায় তা এলো কোথা থেকে। আর ১০১:৮ ও ১০১:৯ জানায় হালকা পাল্লার মানুষের ঠিকানা। পাল্লাটা সত্যিকারের কি না, আর তাতে আমল, আমলনামা নাকি মানুষ তোলা হবে, সে আলোচনা আছে ৭:৮-এর তাদাব্বুরে। এ লেখা থাকছে হালকা দিকটা আর তার কারণ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Missing From the Pan",
+          "bn": "পাল্লায় যা ছিল না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says whose lightness is meant: the scales of a person's righteous deeds. They were light because nothing had made them heavy, and he lists what would have: affirming the oneness of Allah, faith in Him and in His messengers, and following His command and His prohibition. From Mujahid he brings a single word on the phrase, hasanatuhu, his good deeds. In this reading the trouble is an absence. The pan was there, and what should have been in it never came.",
+            "bn": "হালকা মানে কীসের হালকা, তাবারী তা বলে দেন: মানুষের নেক আমলের পাল্লা। হালকা, কারণ ভারী করার মতো কিছু তাতে পড়েনি। কী পড়লে ভারী হতো, সে তালিকাও তিনি দেন: আল্লাহর একত্বের স্বীকৃতি, তাঁর ও তাঁর রাসূলদের প্রতি ঈমান, আর তাঁর আদেশ-নিষেধ মেনে চলা। এ বাক্যাংশে মুজাহিদ থেকে তিনি আনেন একটিমাত্র শব্দ, হাসানাতুহু, তার নেকিগুলো। এভাবে পড়লে সমস্যাটা শূন্যতার। পাল্লা ছিল, কিন্তু তাতে যা থাকার কথা, তা আসেইনি।"
+          },
+          {
+            "en": "Others look at the opposite pan. The Muyassar says the scales are light because the bad deeds were many. As-Sa'di says the bad deeds outweighed, and the judgment went to them. Al-Qurtubi opens by saying this verse is like the one before, then gives a saying of Ibn 'Abbas (RA), without a chain: good and bad deeds are weighed on a balance with a tongue and two pans. The believer's work comes in the most beautiful form and weighs down; the disbeliever's comes in the ugliest form and weighs so little that he falls into the Fire.",
+            "bn": "অন্যরা তাকান উল্টো পাল্লার দিকে। মুয়াসসার বলে, গুনাহ বেশি হওয়ায় পাল্লা হালকা। সা'দী বলেন, গুনাহর দিকটা ঝুঁকে গেছে, আর ফয়সালাও গেছে সেই দিকে। কুরতুবী শুরুতে বলেন, এ আয়াত আগেরটির মতোই। তারপর সনদ ছাড়া ইবন আব্বাস (রাঃ)-এর একটি কথা আনেন: নেকি ও গুনাহ মাপা হবে এমন পাল্লায়, যার কাঁটা আছে আর দুটি পাল্লা আছে। মুমিনের আমল আসবে সবচেয়ে সুন্দর চেহারায়, আর তা ভারী হবে। কাফিরের আমল আসবে সবচেয়ে কুৎসিত চেহারায়। তার ওজন এত কম হবে যে সে জাহান্নামে গিয়ে পড়বে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From One Person to a Crowd",
+          "bn": "একজন থেকে অনেকজন"
+        },
+        "p": [
+          {
+            "en": "The grammar shifts halfway. Man, whoever, and the pronoun in mawazinuhu, his scales, are singular; then comes ula'ika, those, a plural. At-Tabari explains that man is singular in form while its meaning is many, and adds that a singular here would also have been correct and eloquent. So the sentence starts at one person's scales and ends with a company of people who share one outcome. A reader meets the scales alone, as his own, before he hears about anybody else.",
+            "bn": "মাঝপথে ব্যাকরণ বদলে যায়। মান, মানে যে কেউ, আর মাওয়াযীনুহু-র সর্বনাম, মানে তার পাল্লা, দুটোই একবচন। এরপর আসে উলাইকা, ওরা, যা বহুবচন। তাবারী বুঝিয়ে দেন, মান শব্দটি গড়নে একবচন হলেও অর্থে অনেকজন। তিনি এ-ও বলেন, এখানে একবচন এলেও তা শুদ্ধ ও সাবলীল হতো। বাক্যটি তাই শুরু হয় একজনের পাল্লা দিয়ে, শেষ হয় একই পরিণতির একদল মানুষে। অন্যদের কথা শোনার আগে পাঠক পাল্লার সামনে একাই দাঁড়ায়, পাল্লাটা তার নিজের।"
+          },
+          {
+            "en": "Why scales, though, if there is one balance? Al-Qurtubi's answers are given at 7:8. Al-Baghawi raises the question here and lists his own. The word may be plural while one is meant, as in the address O messengers (23:51). It is said that every servant has a scale. It is said that there is one great scale, with a scale hanging from it for each servant. And it is said that the plural gathers the parts, the two pans, the shahidan (literally the two witnesses) and the tongue, since weighing is complete only when they come together. He chooses none of them.",
+            "bn": "কিন্তু দাঁড়িপাল্লা যদি একটাই হয়, তবে বহুবচন কেন? কুরতুবীর জবাবগুলো ৭:৮-এ আছে। বাগাভী প্রশ্নটা তোলেন এখানে, আর নিজের তালিকা দেন। হতে পারে শব্দটা বহুবচন, কিন্তু উদ্দেশ্য একটিই, যেমন 'হে রাসূলগণ' সম্বোধনে (২৩:৫১)। কেউ বলেন, প্রত্যেক বান্দার আলাদা পাল্লা আছে। কেউ বলেন, মূল পাল্লা একটিই, বিশাল, আর তাতে প্রত্যেক বান্দার জন্য একটি করে পাল্লা ঝোলানো। আবার কেউ বলেন, বহুবচন এসেছে অংশগুলো মিলিয়ে: দুই পাল্লা, দুই শাহিদ (আক্ষরিক অর্থে দুই সাক্ষী) আর কাঁটা, কারণ এগুলো একসঙ্গে না হলে ওজন পূর্ণ হয় না। তিনি কোনোটিই বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cheated by Their Own Hand",
+          "bn": "নিজের হাতেই ঠকা"
+        },
+        "p": [
+          {
+            "en": "Alladhina khasiru anfusahum: the ones who lost themselves. At-Tabari's verb is ghabanu, they cheated. They cheated their own selves of their shares in Allah's abundant reward and His honour. The Muyassar says they wasted their portion of Allah's good pleasure. Both speak of a share that was there to be had. As-Sa'di counts the loss from two sides: lasting bliss passed them by, and painful punishment came to them. On 7:8 he had said that those with heavy scales gained the great profit, so across the two verses he has profit facing loss.",
+            "bn": "আল্লাযীনা খাসিরূ আনফুসাহুম: যারা নিজেদের হারিয়েছে। তাবারীর ব্যবহৃত ক্রিয়াটি গাবানূ, তারা ঠকিয়েছে। আল্লাহর বিপুল সওয়াব ও সম্মানে তাদের যে ভাগ ছিল, তা থেকে তারা নিজেদেরই ঠকিয়েছে। মুয়াসসার বলে, আল্লাহর সন্তুষ্টিতে তাদের যে অংশ ছিল, তা তারা নষ্ট করেছে। দুই ব্যাখ্যাতেই এমন এক ভাগের কথা আছে, যা পাওয়ার সুযোগ ছিল। সা'দী ক্ষতিটা দুই দিক থেকে গোনেন: চিরস্থায়ী সুখ হাতছাড়া হলো, আর কষ্টদায়ক শাস্তি এসে পড়ল। ৭:৮-এ তিনি বলেছিলেন, ভারী পাল্লার মানুষেরা বিরাট লাভ পেয়েছে। তাঁর ব্যাখ্যায় তাই দুই আয়াতে লাভ আর ক্ষতি মুখোমুখি।"
+          },
+          {
+            "en": "The Qur'an uses this phrase elsewhere too, in 6:12, in 7:53 and in 23:103, and the reflections there follow what the commentators say of it, down to as-Sa'di's remark that every other loss is light beside it. What 7:9 adds is the moment of discovery. A person may live for years without noticing that he is giving himself away. At the scale it can be seen, and by then the share has already been let go.",
+            "bn": "কুরআনের আরও কয়েক জায়গায় কথাটা আছে: ৬:১২-তে, ৭:৫৩-তে, ২৩:১০৩-এ। মুফাসসিররা এ নিয়ে কী বলেছেন, সেসব আয়াতের তাদাব্বুরে তা এসেছে। সা'দীর সেই মন্তব্যও সেখানে আছে যে, এর পাশে আর সব ক্ষতিই সহজ। ৭:৯ যোগ করে টের পাওয়ার মুহূর্তটা। মানুষ বছরের পর বছর নিজেকে খুইয়ে চলতে পারে, অথচ খেয়ালই করে না। পাল্লার সামনে তা চোখে পড়ে, কিন্তু ততক্ষণে নিজের ভাগটা হাত থেকে চলে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How a Sign Is Wronged",
+          "bn": "নিদর্শনের সঙ্গে অন্যায় কীভাবে"
+        },
+        "p": [
+          {
+            "en": "We speak of wronging a person. Here the wrong is done to signs, bi-ayatina yazlimun. Al-Baghawi explains it in one word, yajhadun, they denied them, and he quotes this very clause at 17:59 to explain the wrong done over the she-camel. At-Tabari spells it out: they used to deny Allah's proofs and evidences, neither admitting that these were sound nor being certain that they were true. The Muyassar has two parts, that they overstepped the limit by denying the signs, and that they did not submit to them.",
+            "bn": "আমরা বলি, মানুষের সঙ্গে অন্যায় করা হয়। এখানে অন্যায়টা হয়েছে নিদর্শনের সঙ্গে, বিআয়াতিনা ইয়াযলিমূন। বাগাভী এর ব্যাখ্যা দেন একটি শব্দে, ইয়াজহাদূন, তারা অস্বীকার করত। ১৭:৫৯-এ উটনীকে ঘিরে অন্যায়ের কথা বোঝাতেও তিনি এ বাক্যাংশটিই উদ্ধৃত করেন। তাবারী খুলে বলেন: তারা আল্লাহর প্রমাণ ও দলিলগুলো অস্বীকার করত, সেগুলো যে সঠিক তা মানত না, সত্য বলে দৃঢ় বিশ্বাসও করত না। মুয়াসসারের ব্যাখ্যায় দুটি অংশ: নিদর্শন অস্বীকার করে তারা সীমা ছাড়িয়েছে, আর সেগুলোর কাছে নিজেদের সঁপে দেয়নি।"
+          },
+          {
+            "en": "Why call denial a wrong? At-Tabari answers later in this surah, at 7:103, where the same verb is used of Pharaoh and the signs brought by Musa (AS). Zulm, he says, is putting a thing where it does not belong. To disbelieve in Allah's signs is to put them out of their place and turn them away from the purpose they were meant for. Al-Baghawi says there that the wrong was putting disbelief in the place of belief. A sign has a right place in a person, and it can be refused that place.",
+            "bn": "অস্বীকারকে যুলম বলা হলো কেন? তাবারী জবাব দেন এ সূরারই পরের দিকে, ৭:১০৩-এ। সেখানে ফেরাউন ও মূসা (আঃ)-এর আনা নিদর্শন নিয়ে একই ক্রিয়া এসেছে। তাঁর কথায়, যুলম মানে কোনো জিনিসকে এমন জায়গায় রাখা, যা তার জায়গা নয়। আল্লাহর নিদর্শনে অবিশ্বাস করা মানে সেগুলোকে জায়গা থেকে সরিয়ে দেওয়া, যে উদ্দেশ্যে সেগুলো এসেছে তা থেকে ফিরিয়ে দেওয়া। বাগাভী সেখানে বলেন, তাদের যুলম ছিল ঈমানের জায়গায় কুফরকে বসানো। মানুষের ভেতরে নিদর্শনের একটা ঠিক জায়গা আছে, আর মানুষ সে জায়গা না-ও দিতে পারে।"
+          },
+          {
+            "en": "As-Sa'di's gloss on our verse comes nearest to a believer's day. They did not yield to the signs, he says, as was binding on them. His words concern the people of the verse, yet they name something a reader can check in himself: whether what he already accepts as true has been given its due. Later in the surah, 7:177 ends with the same verb and another object, themselves they used to wrong. The two endings sit well together. Whoever wrongs the sign is the one who is harmed.",
+            "bn": "আমাদের আয়াতে সা'দীর ব্যাখ্যাটি মুমিনের প্রতিদিনের সবচেয়ে কাছাকাছি। তিনি বলেন, নিদর্শনের সামনে যেভাবে নত হওয়া তাদের কর্তব্য ছিল, তারা তা হয়নি। কথাটা আয়াতের মানুষদের নিয়ে। তবু এর মধ্যে এমন কিছু আছে, যা পাঠক নিজের মধ্যে খুঁজে দেখতে পারেন: যা আমি সত্য বলে মানি, তার হক কি আদায় করেছি? সূরার পরের দিকে ৭:১৭৭ শেষ হয় একই ক্রিয়া দিয়ে, কিন্তু সেখানে অন্যায়টা হয়েছে তাদের নিজেদের সঙ্গে। দুটি শেষাংশ পাশাপাশি রাখলে মানায়। নিদর্শনের সঙ্গে যে অন্যায় করে, ক্ষতি হয় তারই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abu Bakr's Advice to 'Umar",
+          "bn": "মৃত্যুর আগে আবু বকরের কথা"
+        },
+        "p": [
+          {
+            "en": "Under this verse al-Baghawi places words of Abu Bakr (RA), spoken when death came to him, in his parting counsel to 'Umar ibn al-Khattab (RA). \"The scales of those whose scales are heavy on the Day of Resurrection are heavy only because they followed the truth in this world and it was heavy upon them; and a scale in which truth is placed tomorrow has every right to be heavy.\" (our translation) The other half mirrors it: light scales come from following falsehood, which was light to carry, and a scale holding falsehood has every right to be light.",
+            "bn": "এ আয়াতের নিচে বাগাভী আবু বকর (রাঃ)-এর একটি কথা আনেন। মৃত্যু যখন সামনে, তখন উমর ইবনুল খাত্তাব (রাঃ)-কে দেওয়া শেষ উপদেশে তিনি তা বলেছিলেন। \"কিয়ামতের দিন যাদের পাল্লা ভারী হবে, তা ভারী হবে কেবল এ জন্য যে, দুনিয়ায় তারা সত্যের অনুসরণ করেছে আর সে সত্য তাদের কাছে ভারী লেগেছে। কাল যে পাল্লায় সত্য রাখা হবে, তার ভারী হওয়াই সাজে।\" (আমাদের অনুবাদ) বাকি অর্ধেক এরই উল্টো পিঠ: পাল্লা হালকা হয় মিথ্যার পেছনে চলায়, যা বইতে হালকা ছিল। আর যে পাল্লায় মিথ্যা রাখা হয়, তার হালকা হওয়াই সাজে।"
+          },
+          {
+            "en": "Al-Baghawi gives no chain for it, and these are a Companion's words, not the Prophet's ﷺ. The reflection on 101:11 mentions a shorter form from al-Qurtubi, and 46:16 follows another part of the counsel. Its thought is easy to test. An apology owed, money that must go back, a prayer when sleep is sweet: each is heavy at the time. An excuse weighs almost nothing. On this counsel the weight felt now and the weight found then are the same weight, and a duty that presses on someone today is not a sign that he has gone wrong.",
+            "bn": "বাগাভী এর কোনো সনদ দেননি। আর কথাটা একজন সাহাবীর, নবী ﷺ-এর নয়। কুরতুবীর আনা একটি সংক্ষিপ্ত রূপের উল্লেখ আছে ১০১:১১-এর তাদাব্বুরে, আর ৪৬:১৬-এ আছে উপদেশটির অন্য একটি অংশ। কথাটা জীবনের সঙ্গে মিলিয়ে দেখা সহজ। যে ক্ষমা চাওয়া বাকি, যে টাকা ফেরত দিতে হবে, মিষ্টি ঘুমের সময়ের যে নামায, করার মুহূর্তে এর প্রতিটিই ভারী। অজুহাতের ওজন প্রায় নেই। এ উপদেশ অনুযায়ী আজ যে ভার টের পাই আর সেদিন যে ভার মিলবে, দুটো একই ভার। কোনো দায়িত্ব আজ কাউকে চেপে ধরলে তার মানে এই নয় যে সে ভুল পথে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith With Sins Beside It",
+          "bn": "ঈমান আছে, গুনাহও আছে"
+        },
+        "p": [
+          {
+            "en": "Is every light scale the scale of a denier? The verse's own reason, and at-Tabari's list, point to people who refused the signs. Ma'arif al-Qur'an, treating 7:8 to 7:11 together, speaks of two weighings, first belief against disbelief and then a believer's good against his bad; the reflection on 101:7 explains this. It adds that if our deeds prove light we deserve punishment, and that Allah may still forgive, by His grace alone or through intercession. So a believer reads this verse with fear, and not with despair.",
+            "bn": "প্রতিটি হালকা পাল্লাই কি অস্বীকারকারীর? আয়াতে বলা কারণ আর তাবারীর তালিকা, দুটোই নির্দেশ করে তাদের দিকে, যারা নিদর্শন মানেনি। মাআরিফুল কুরআন ৭:৮ থেকে ৭:১১ একসঙ্গে আলোচনা করতে গিয়ে দুই দফা ওজনের কথা বলে: প্রথমে ঈমান ও কুফরের, তারপর মুমিনের নেকি ও গুনাহর। ১০১:৭-এর তাদাব্বুরে তা বুঝিয়ে বলা আছে। মাআরিফ আরও বলে, আমাদের আমল হালকা হলে আমরা শাস্তির যোগ্য হব, তবু আল্লাহ মাফ করতে পারেন, শুধু নিজের অনুগ্রহে, কিংবা শাফাআতের মাধ্যমে। মুমিন তাই এ আয়াত পড়ে ভয় নিয়ে, হতাশা নিয়ে নয়।"
+          },
+          {
+            "en": "Al-Qurtubi adds more here: two reports raised to the Prophet ﷺ, one about blessings sent upon him and one about Adam (AS) at the scale, and a saying of Hudhayfa (RA) about settling wrongs. He gives no chain or grading for any of them, so they are only named. The settling itself is well attested elsewhere, in al-Bukhari (2449) and Muslim (2581), which the reflections on 2:123 and 26:183 quote. Good deeds can leave the pan for someone we hurt, and that debt can still be cleared today.",
+            "bn": "কুরতুবী এখানে আরও কিছু আনেন। নবী ﷺ-এর দিকে সম্বন্ধ করা দুটি বর্ণনা, একটি তাঁর ওপর দরূদ নিয়ে, অন্যটি পাল্লার কাছে আদম (আঃ)-কে নিয়ে। আর অন্যের হক মেটানো নিয়ে হুযাইফা (রাঃ)-এর একটি কথা। কোনোটির সনদ বা মান তিনি দেননি, তাই এখানে শুধু নামটুকু থাকল। হক মেটানোর বিষয়টা অবশ্য অন্যত্র প্রমাণিত, বুখারী (২৪৪৯) ও মুসলিমে (২৫৮১), যা ২:১২৩ ও ২৬:১৮৩-এর তাদাব্বুরে উদ্ধৃত আছে। যাকে কষ্ট দিয়েছি, আমার পাল্লার নেকি তার কাছে চলে যেতে পারে। সে দেনা আজও শোধ করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hundred and Fifty Becomes More",
+          "bn": "দেড়শো যখন দেড় হাজার"
+        },
+        "p": [
+          {
+            "en": "What puts weight in the pan? One general narration, not said about this verse, answers with numbers. At-Tirmidhi (3410) has it from 'Abdullah ibn 'Amr (RA), and graded it hasan sahih: \"The Messenger of Allah said: 'There are two characteristics over which a Muslim man does not guard, except that he enters Paradise. And indeed, they are easy, and those who act upon them are few: He glorifies Allah at the end of every prayer ten times (saying Subḥān Allāh) and praises Him ten times saying (Al-Ḥamdulillāh) and extols His greatness ten times (saying Allāhu Akbar).'\"",
+            "bn": "পাল্লায় ওজন আসে কীসে? একটি সাধারণ হাদীস, যা এ আয়াত প্রসঙ্গে বলা হয়নি, সংখ্যা দিয়েই জবাব দেয়। তিরমিযী (৩৪১০) আবদুল্লাহ ইবন আমর (রাঃ) থেকে এটি বর্ণনা করেছেন, আর একে হাসান সহীহ বলেছেন: \"রাসূলুল্লাহ ﷺ বলেছেন: 'দুটি অভ্যাস এমন, কোনো মুসলিম তা ধরে রাখলে সে জান্নাতে যাবেই। শুনে রাখো, দুটোই সহজ, কিন্তু তা করে এমন মানুষ কম। প্রত্যেক নামাযের শেষে সে ১০ বার আল্লাহর তাসবীহ পড়বে, ১০ বার তাঁর হামদ করবে, ১০ বার তাকবীর বলবে।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "He goes on: \"And I have seen the Messenger of Allah counting them with his hand. He said: 'So this is one hundred and fifty with the tongue, and one thousand and five hundred on the Scale. When you go to bed, you glorify Him, extol His greatness, and praise Him a hundred times, so this is one hundred with the tongue and one thousand on the Scale. Which of you perform two thousand and five hundred evil deeds in a single day and night?' They said: 'How could we not guard over them?'",
+            "bn": "এরপর তিনি বলেন: \"আমি রাসূলুল্লাহ ﷺ-কে হাতে এগুলো গুনতে দেখেছি। তিনি বললেন: 'মুখে এ হলো ১৫০, আর পাল্লায় ১ হাজার ৫০০। আর যখন বিছানায় যাবে, ১০০ বার তাঁর তাসবীহ, তাকবীর ও হামদ করবে। মুখে তা ১০০, আর পাল্লায় ১ হাজার। তোমাদের মধ্যে কে দিনে-রাতে ২ হাজার ৫০০ গুনাহ করে?' তাঁরা বললেন: 'তাহলে কেউ এগুলো ধরে রাখবে না কেন?'"
+          },
+          {
+            "en": "He said: 'Shaitan comes to one of you when he is in his Salat and says: \"Remember such and such, remember such and such\" until he turns perhaps he will not do it. And he comes to him and he is lying down and makes him sleepy until he falls asleep.'\" The question about evil deeds sets one pan against the other, and the light words win by a wide margin. What empties the pan in this report is nothing dramatic: a wandering thought after prayer, and sleep.",
+            "bn": "তিনি বললেন: 'তোমাদের কেউ নামাযে থাকলে শয়তান এসে বলে, এটা মনে করো, ওটা মনে করো। এভাবে সে নামায শেষ করে উঠে যায়, আর হয়তো তা করা হয় না। আবার সে যখন শুয়ে পড়ে, শয়তান এসে তাকে ঘুম পাড়াতে থাকে, শেষে সে ঘুমিয়েই যায়।'\" (আমাদের অনুবাদ) গুনাহর প্রশ্নটা একটি পাল্লার সামনে অন্যটিকে দাঁড় করায়, আর মুখের হালকা কথাগুলোই অনেক ব্যবধানে এগিয়ে থাকে। এ হাদীসে পাল্লা খালি থেকে যায় বড় কোনো কারণে নয়। নামাযের পর মন অন্যদিকে চলে যায়, আর চোখে ঘুম নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Pan Takes Weight",
+          "bn": "পাল্লা ভরার সময় এখনো আছে"
+        },
+        "p": [
+          {
+            "en": "The verse describes an outcome on a Day that has not come. It names no one, and it licenses nothing against any living person or community; nobody has been shown another's scale. What it offers is a reason, given early enough to be useful. If the scale grows light through signs refused, then the next sign matters: the verse heard tonight, the truth that presses, the short words after prayer that are so easy to skip. Give one of them its place today, and ask Allah to accept it.",
+            "bn": "আয়াতটি এমন এক দিনের পরিণতির কথা বলছে, যে দিন এখনো আসেনি। এতে কারও নাম নেই, আর কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। অন্যের পাল্লা কাউকে দেখানো হয়নি। আয়াতটি দেয় একটা কারণ, আর দেয় এত আগে যে তা কাজে লাগানো যায়। নিদর্শন ফিরিয়ে দিতে দিতে যদি পাল্লা হালকা হয়, তবে পরের নিদর্শনটির দাম আছে: আজ রাতে শোনা আয়াত, যে সত্য চেপে ধরছে, নামাযের পরের সেই ছোট্ট জিকির, যা এত সহজে বাদ পড়ে যায়। আজ এর একটিকে তার জায়গা দিন, আর আল্লাহর কাছে কবুল চান।"
+          }
+        ]
+      }
+    ]
+  },
   "7:10": {
     "sections": [
       {
