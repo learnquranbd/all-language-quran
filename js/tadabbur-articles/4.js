@@ -3343,6 +3343,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "Every Person Has Heirs",
+          "bn": "ওয়ারিশ আছে প্রত্যেকেরই"
+        },
+        "p": [
+          {
+            "en": "Wa-li-kullin ja'alna mawaliya mimma taraka l-walidani wa-l-aqrabun: and for everyone We have made mawali, from what parents and close relatives left. The verse before, 4:32, told people not to crave what Allah gave to another. Al-Qurtubi joins the two: Allah makes clear that every human being has heirs, so let each benefit from the inheritance Allah apportioned to him, and not wish for someone else's wealth.",
+            "bn": "ওয়া লিকুল্লিন জাআলনা মাওয়ালিয়া মিম্মা তারাকাল ওয়ালিদানি ওয়াল আকরাবূন: মা-বাবা ও নিকটাত্মীয়রা যা রেখে গেছে, তাতে প্রত্যেকের জন্য আমি মাওয়ালী ঠিক করেছি। ঠিক আগের আয়াত ৪:৩২ বলেছিল, আল্লাহ অন্যকে যা দিয়েছেন তার জন্য লালায়িত হয়ো না। কুরতুবী দুই আয়াতকে এক বাক্যে জোড়েন। আল্লাহ জানিয়ে দিলেন, প্রত্যেক মানুষেরই ওয়ারিশ আছে। তাই মীরাসে আল্লাহ যাকে যা ভাগ করে দিয়েছেন, সে তা-ই কাজে লাগাক, অন্যের সম্পদ কামনা না করুক।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an still hears the questions of 4:32 in the background. Some women had wished for the larger share, so the law of inheritance is touched on again, briefly, to say that its shares rest on a wisdom and justice that human reason cannot fully take in. Kull, al-Qurtubi notes, means taking in everything, and when it stands alone a word after it has been left out: for everyone. At-Tabari fills it in: for all of you, O people.",
+            "bn": "মাআরিফুল কুরআন এখানে ৪:৩২-এর প্রশ্নগুলোর রেশ শুনতে পায়। কয়েকজন নারী বড় অংশটা কামনা করেছিলেন। তাই মীরাসের বিধান আবার অল্প কথায় তোলা হলো, এ কথা জানাতে যে ভাগগুলো দাঁড়িয়ে আছে এমন হিকমত ও ইনসাফের উপর, মানুষের বুদ্ধি যার পুরোটা ধরতে পারে না। কুরতুবী বলেন, 'কুল্ল' মানে সবকিছুকে ঘিরে নেওয়া। শব্দটি একা বসলে বুঝতে হয় পরে একটি শব্দ উহ্য আছে: প্রত্যেক মানুষের জন্য। তাবারী সোজাসুজি বলে দেন: হে মানুষ, তোমাদের সবার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Mawali Are Meant?",
+          "bn": "মাওয়ালী এখানে কারা?"
+        },
+        "p": [
+          {
+            "en": "Most of the early voices give a short answer: heirs. Sa'id ibn Jubayr carries it from Ibn 'Abbas (RA), and Ibn Kathir lists Mujahid, Qatada, as-Suddi, ad-Dahhak and others with him. Another report from Ibn 'Abbas says 'asaba. At-Tabari's own gloss is heirs from a man's paternal cousins, his brothers and the rest of his 'asaba. The Arabs, he adds, call the cousin mawla, a usage the reflection on 19:5 follows.",
+            "bn": "প্রথম যুগের বেশির ভাগ কণ্ঠের উত্তর ছোট: ওয়ারিশ। সাঈদ ইবন জুবাইর এ কথা আনেন ইবন আব্বাস (রাঃ) থেকে। ইবন কাসীর তাঁর সঙ্গে মুজাহিদ, কাতাদা, সুদ্দী, দাহহাক ও আরও অনেকের নাম করেন। ইবন আব্বাসের আরেক বর্ণনায় শব্দটা 'আসাবা'। তাবারীর নিজের ব্যাখ্যা: মানুষের চাচাতো ভাই, আপন ভাই ও বাকি আসাবার মধ্য থেকে যারা ওয়ারিশ। তিনি আরও বলেন, আরবরা চাচাতো ভাইকে মাওলা বলে। সেই ব্যবহারের কথা ১৯:৫-এর আলোচনায় আরও আছে।"
+          },
+          {
+            "en": "Al-Qurtubi warns that mawla is a shared word. It is said of a person who frees a slave and the person freed, of a helper, a cousin and a neighbour; here, he says, it means the 'asaba. Ibn Zayd, in at-Tabari, tells some of its history. In the Jahiliyya the mawali were the 'asaba. Then non-Arabs came in among the Arabs, no name was found for them, and 33:5 called them brothers in religion and mawali. So the word came to cover both kin and freed people.",
+            "bn": "কুরতুবী সাবধান করেন, 'মাওলা' শব্দটি অনেক অর্থে চলে। যে দাস মুক্ত করে সে-ও মাওলা, যে মুক্ত হয় সে-ও। সাহায্যকারী, চাচাতো ভাই, প্রতিবেশী, এদেরও মাওলা বলে। তাঁর মতে এখানে উদ্দেশ্য আসাবা। তাবারীতে ইবন যায়দ শব্দটির কিছু ইতিহাস বলেন। জাহিলিয়াতে মাওয়ালী বলতে আসাবাকেই বোঝাত। পরে আরবদের মধ্যে অনারবরা এলো, তাদের ডাকার মতো কোনো নাম পাওয়া গেল না। তখন ৩৩:৫ তাদের বলল দ্বীনি ভাই ও মাওয়ালী। এভাবে শব্দটি আত্মীয় আর মুক্ত মানুষ, দুই দলের জন্যই চালু হলো।"
+          },
+          {
+            "en": "As-Sa'di opens the word from another side. For him the mawali are those who stand by a person and by whom he stands, in strength, support and help with their affairs. Parents and relatives, he says, takes in all the kin: those above a person, those below him and those beside him. These are the mawali of kinship, and the next clause adds a second kind. He still says that inheritance belongs to the nearest kin among them. Most hear heirs in the word; as-Sa'di hears a circle of support, with the heirs inside it.",
+            "bn": "সা'দী শব্দটিকে খোলেন অন্য দিক থেকে। তাঁর কাছে মাওয়ালী তারা, যারা মানুষের পাশে দাঁড়ায় আর সে যাদের পাশে দাঁড়ায়: শক্তি জোগাতে, সাহায্য করতে, কাজে হাত লাগাতে। তিনি বলেন, মা-বাবা ও আত্মীয় কথাটির ভেতরে সব স্বজন আছে: উপরের, নিচের ও পাশের। এরা আত্মীয়তার মাওয়ালী। পরের অংশ যোগ করে দ্বিতীয় এক ধরন। তবে তিনিও বলেন, মীরাস এদের মধ্যে নিকটতম আত্মীয়দের। বেশির ভাগ শব্দটিতে শোনেন ওয়ারিশদের কথা। সা'দী শোনেন ভরসার এক বৃত্তের কথা, ওয়ারিশরা যার ভেতরেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bound by Oath and Hand",
+          "bn": "হাতে হাত, মুখে কসম"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina 'aqadat aymanukum: and those whom your oaths have bound. At-Tabari glosses the verb as joined, tied and made firm, and the oaths as the pledges people gave each other. Two readings are recited. Al-Baghawi says the Kufans read 'aqadat, without an alif, and the others 'aaqadat, from a mutual binding. At-Tabari calls both well known and widespread among the reciters of the Muslim cities, with the same meaning.",
+            "bn": "ওয়াল্লাযীনা আকাদাত আইমানুকুম: আর যাদের তোমাদের কসম বেঁধেছে। তাবারীর ব্যাখ্যায় ক্রিয়াটির অর্থ জুড়ে দেওয়া, বেঁধে ফেলা, পাকা করা। আর কসম মানে সেই অঙ্গীকার, যা মানুষ একে অন্যকে দিয়েছিল। শব্দটির দুটি কিরাআত আছে। বাগাভী বলেন, কুফার কারীরা পড়েছেন আলিফ ছাড়া 'আকাদাত', অন্যরা আলিফসহ 'আ-কাদাত', যার মধ্যে দুই পক্ষের পরস্পরকে বাঁধার অর্থ আছে। তাবারী বলেন, মুসলিম শহরগুলোর কারীদের মধ্যে দুটিই পরিচিত ও প্রচলিত, অর্থও এক।"
+          },
+          {
+            "en": "Al-Baghawi explains the word for oaths too. Ayman is the plural of yamin, which is both hand and oath, because people making an alliance would take each other by the hand, pledging to be faithful and to hold to the covenant. The Jahiliyya pact, as he and al-Qurtubi give it, ran in part: my blood is your blood, my war is your war, my peace is your peace; you inherit from me and I from you; you pay blood money for me and I for you.",
+            "bn": "কসমের শব্দটিও বাগাভী বুঝিয়ে দেন। আইমান হলো ইয়ামীনের বহুবচন, আর ইয়ামীন মানে হাতও, কসমও। কারণ মৈত্রী করার সময় তারা একে অন্যের হাত ধরত, কথা দিত বিশ্বস্ত থাকার, অঙ্গীকার আঁকড়ে থাকার। জাহিলিয়াতের সেই চুক্তির ভাষাও তিনি এনেছেন, কুরতুবীতেও তা আছে। তার খানিকটা এমন: আমার রক্ত তোমার রক্ত, আমার যুদ্ধ তোমার যুদ্ধ, আমার সন্ধি তোমার সন্ধি। তুমি আমার ওয়ারিশ হবে, আমি তোমার। আমার হয়ে তুমি রক্তপণ দেবে, তোমার হয়ে আমি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allies, Brothers, or Adopted Sons",
+          "bn": "মিত্র, ভাই, না পালক পুত্র"
+        },
+        "p": [
+          {
+            "en": "Who were these people? One answer is sworn allies. Ibn Kathir relays it from a long list, among them 'Ata', al-Hasan, ash-Sha'bi, 'Ikrima and Qatada. In at-Tabari, 'Ikrima and al-Hasan describe two men with no kinship between them, one inheriting from the other. Another report there, from Ibn 'Abbas, speaks of a follower left with nothing when the man he had attached himself to died, until this clause came down.",
+            "bn": "এরা কারা ছিল? এক উত্তর: কসম খাওয়া মিত্র। ইবন কাসীর লম্বা তালিকা দিয়ে এ মত আনেন, তাতে আছেন আতা, হাসান, শা'বী, ইকরিমা ও কাতাদা। তাবারীতে ইকরিমা ও হাসান এমন দুজন মানুষের কথা বলেন, যাদের মধ্যে কোনো আত্মীয়তা নেই, অথচ একজন অন্যজনের ওয়ারিশ হতো। সেখানে ইবন আব্বাস (রাঃ)-এর আরেকটি বর্ণনায় আছে এমন মানুষের কথা, যে কারও অনুগামী হয়ে তার সঙ্গে থাকত। লোকটি মারা গেলে সম্পদ যেত তার পরিবারের হাতে, অনুগামীর জন্য কিছুই থাকত না। তখন এ অংশ নাজিল হলো।"
+          },
+          {
+            "en": "A second answer is the brotherhood the Prophet ﷺ made between the Emigrants and the Helpers. It comes from Ibn 'Abbas through Sa'id ibn Jubayr, and from Ibn Zayd, who adds that this was for the Prophet ﷺ alone to make and has ended. A third is from Sa'id ibn al-Musayyib: the verse came down about those who adopted men who were not their sons and made them heirs. Allah gave the adopted a portion in the bequest, he says, and returned the inheritance to the kin.",
+            "bn": "দ্বিতীয় উত্তর: মুহাজির ও আনসারদের মধ্যে নবী ﷺ যে ভ্রাতৃত্ব গড়ে দিয়েছিলেন, তার কথা। সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) এ কথা বলেন, বলেন ইবন যায়দও। ইবন যায়দ যোগ করেন, এমন বন্ধন গড়ার অধিকার ছিল কেবল নবী ﷺ-এর, আর তা শেষ হয়ে গেছে। তৃতীয় উত্তর সাঈদ ইবনুল মুসাইয়াবের। যারা অন্যের ছেলেকে পালক পুত্র বানিয়ে ওয়ারিশ করত, আয়াত নাজিল হয়েছে তাদের নিয়ে। তিনি বলেন, আল্লাহ পালক পুত্রদের জন্য অসিয়তে অংশ রাখলেন, আর মীরাস ফিরিয়ে দিলেন আত্মীয়দের কাছে।"
+          },
+          {
+            "en": "At-Tabari chooses the first, and his reason rests on the wording. The verse speaks of people bound by oaths, and Arab alliances, he says, are known to have been made by oaths and pledges. The brotherhood in Madina was not made by the brothers' own oaths, and neither was adoption. Ibn Kathir also relays a report tying the verse to a single household among the Companions, calls it strange and prefers the account of alliance; it is only mentioned here.",
+            "bn": "তাবারী বেছে নেন প্রথমটি, আর তাঁর যুক্তি আয়াতের শব্দ থেকেই। আয়াত বলছে কসমে বাঁধা মানুষের কথা। আর আরবদের মৈত্রী যে কসম ও অঙ্গীকার দিয়েই হতো, তা জানা কথা। মদীনার ভ্রাতৃত্ব সেই ভাইদের নিজেদের কসমে গড়া ছিল না, দত্তক নেওয়াও না। ইবন কাসীর এমন একটি বর্ণনাও আনেন, যা আয়াতটিকে সাহাবীদের একটি পরিবারের সঙ্গে জোড়ে। তিনি সেটিকে অপরিচিত (গরীব) কথা বলেন আর মৈত্রীর ব্যাখ্যাটিকেই সঠিক মনে করেন। তাই এখানে তা শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn 'Abbas Reads Both Halves",
+          "bn": "ইবন আব্বাসের চোখে দুই অংশ"
+        },
+        "p": [
+          {
+            "en": "One sound narration explains this very verse. Al-Bukhari records it (4580) from Ibn 'Abbas (RA), and it begins: “Regarding the Verse: \"To everyone, We have appointed heirs.\" (4.33) 'Mawali' means heirs. And regarding:-- \"And those to whom your right hands have pledged.\" When the Emigrants came to Medina, an Emigrant used to be the heir of an Ansari with the exclusion of the latter's relatives, and that was because of the bond of brotherhood which the Prophet (ﷺ) had established between them (i.e. the Emigrants and the Ansar). So when the Verses:-- \"To everyone We have appointed heirs.\" was revealed, (the inheritance through bond of brotherhood) was cancelled.”",
+            "bn": "একটি সহীহ বর্ণনা সরাসরি এ আয়াতেরই (৪.৩৩) ব্যাখ্যা। বুখারী (৪৫৮০) তা এনেছেন ইবন আব্বাস (রাঃ) থেকে। শুরুটা এই: \"'আর প্রত্যেকের জন্য আমি মাওয়ালী ঠিক করেছি', তিনি বলেন, অর্থাৎ ওয়ারিশ। 'আর যাদের সঙ্গে তোমাদের কসম বাঁধা হয়েছে': মুহাজিররা যখন মদীনায় এলেন, তখন মুহাজির আনসারীর ওয়ারিশ হতেন, আনসারীর রক্তের আত্মীয়রা নয়। কারণ নবী ﷺ তাঁদের মধ্যে ভ্রাতৃত্ব গড়ে দিয়েছিলেন। এরপর যখন নাজিল হলো 'আর প্রত্যেকের জন্য আমি মাওয়ালী ঠিক করেছি', তখন তা রহিত হয়ে গেল।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The report ends: “Ibn `Abbas then said: \"And those to whom your right hands have pledged.\" is concerned with the covenant of helping and advising each other. So allies are no longer to be the heir of each other, but they can bequeath each other some of their property by means of a will.” So the inheritance goes and the clause stays, meaning support, giving and sincere advice, with a bequest still open.",
+            "bn": "বর্ণনার শেষটুকু এই: \"এরপর তিনি বলেন, 'আর যাদের সঙ্গে তোমাদের কসম বাঁধা হয়েছে', অর্থাৎ সাহায্য, দান-সহায়তা ও কল্যাণকামী পরামর্শ। মীরাস চলে গেছে, তবে তার জন্য অসিয়ত করা যাবে।\" (আমাদের অনুবাদ) তিনি মীরাস সরিয়ে নেন, কিন্তু আয়াতের অংশটি রেখে দেন। তাতে থেকে যায় পাশে দাঁড়ানো, কিছু দেওয়া আর আন্তরিক পরামর্শ, সঙ্গে অসিয়তের দরজাও খোলা।"
+          },
+          {
+            "en": "Al-Bukhari has it again, shorter (6747), and there the Arabic seems to name the clause on oaths as what did the abrogating. Al-Qurtubi quotes Ibn Battal on this: all the copies read so, but the right order is that the opening, for everyone We have made mawali, abrogates, and the clause on oaths is what was abrogated. At-Tabari's version, he adds, has it that way. The longer text quoted above agrees.",
+            "bn": "বুখারীতে বর্ণনাটি আরেকবার আছে, সংক্ষেপে (৬৭৪৭)। সেখানকার আরবি পড়লে মনে হয়, কসমের অংশটিই যেন অন্যটিকে রহিত করেছে। কুরতুবী এ নিয়ে ইবন বাত্তালের কথা তুলে ধরেন। সব কপিতে এমনই আছে, তবে সঠিক ক্রম উল্টো: রহিত করেছে শুরুর অংশ, 'প্রত্যেকের জন্য আমি মাওয়ালী ঠিক করেছি', আর রহিত হয়েছে কসমের অংশ। তিনি যোগ করেন, তাবারীর বর্ণনাতেও তা-ই। উপরে উদ্ধৃত বড় বর্ণনাটিও এর সঙ্গে মেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Share Was Inheritance",
+          "bn": "অংশটি যদি মীরাস হয়"
+        },
+        "p": [
+          {
+            "en": "On the first view, the share was part of the estate. Allies had inherited from each other in the Jahiliyya, and Islam at first let it stand. Qatada says in at-Tabari that the ally was given a sixth of the whole, then the heirs divided their inheritance. Sa'id ibn Jubayr says there that Abu Bakr (RA) made such a pact with a mawla and inherited from him. Al-Baghawi opens with this view, and the Muyassar holds it too: this belonged to the beginning of Islam, then was lifted.",
+            "bn": "প্রথম মতে অংশটি ছিল রেখে যাওয়া সম্পদেরই ভাগ। জাহিলিয়াতে মিত্ররা একে অন্যের ওয়ারিশ হতো, ইসলামও শুরুতে তা বহাল রেখেছিল। তাবারীতে কাতাদা বলেন, মিত্রকে দেওয়া হতো পুরো সম্পদের ছয় ভাগের এক ভাগ, তারপর ওয়ারিশরা নিজেদের মীরাস ভাগ করে নিত। সেখানে সাঈদ ইবন জুবাইর বলেন, আবু বকর (রাঃ) এক মাওলার সঙ্গে এমন চুক্তি করেছিলেন, পরে তার ওয়ারিশও হয়েছিলেন। বাগাভী শুরু করেন এ মত দিয়েই। মুয়াসসারের মতও এটি: মৈত্রীর সূত্রে মীরাস ছিল ইসলামের শুরুতে, পরে সে বিধান তুলে নেওয়া হয়।"
+          },
+          {
+            "en": "Lifted by which verse? Several answers, none chosen here. Al-Hasan, 'Ikrima and Qatada name 8:75, on blood relatives being nearer to each other. Al-Qurtubi reports this from the majority of the early generations, and Abu Dawud records it from Ibn 'Abbas (2921). Ibn 'Abbas through 'Ali ibn Abi Talha names 33:6, as do al-Baghawi and Ma'arif al-Qur'an. His words in al-Bukhari name the opening of this verse itself. The Muyassar says the verses of inheritance. The bequest that stays open is told in the reflection on 33:6.",
+            "bn": "কোন আয়াত তা তুলে নিল? এখানেও উত্তর একাধিক, আর কোনোটিকে এখানে বেছে নেওয়া হলো না। হাসান, ইকরিমা ও কাতাদা বলেন ৮:৭৫, যেখানে রক্তের আত্মীয়দের পরস্পরের বেশি কাছের বলা হয়েছে। কুরতুবী সালাফের অধিকাংশ থেকে এ মত বর্ণনা করেন, আর আবু দাউদ তা এনেছেন ইবন আব্বাস (রাঃ) থেকে (২৯২১)। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস বলেন ৩৩:৬। বাগাভী ও মাআরিফুল কুরআনও তা-ই বলে। বুখারীতে তাঁর কথায় আসে এ আয়াতেরই শুরুর অংশ। মুয়াসসার বলে মীরাসের আয়াতগুলোর কথা। অসিয়তের যে দরজা খোলা রইল, তার আলোচনা আছে ৩৩:৬-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Was It Help and Counsel?",
+          "bn": "নাকি সাহায্য আর পরামর্শ?"
+        },
+        "p": [
+          {
+            "en": "The other view is that this clause never meant an estate. Mujahid says in at-Tabari that in Islam people were told to give the allies of the Jahiliyya their share of blood money, consultation and support, and no inheritance. Al-Baghawi has the like from Ibrahim and Mujahid, and draws the result: on this view the verse is not abrogated, for 5:1 says fulfil your contracts. As-Sa'di reads the share as support and assistance in whatever is not disobedience to Allah.",
+            "bn": "অন্য মতটি হলো, এ অংশে সম্পত্তির কথা কখনোই ছিল না। তাবারীতে মুজাহিদ বলেন, ইসলামে আদেশ হলো জাহিলিয়াতের মিত্রদের প্রাপ্য দিতে: রক্তপণে শরিক হওয়া, পরামর্শ আর সাহায্য, মীরাস নয়। বাগাভী ইবরাহীম ও মুজাহিদ থেকে একই রকম কথা আনেন, আর ফলটাও জানিয়ে দেন: এ মতে আয়াত রহিত নয়, কারণ ৫:১ বলছে চুক্তি পূর্ণ করো। সা'দীর কাছেও অংশ মানে সাহায্য ও সহযোগিতা, যতক্ষণ তাতে আল্লাহর নাফরমানি না থাকে।"
+          },
+          {
+            "en": "At-Tabari argues for this at length. He leans on the hadith that Islam has no such alliance but only made the older ones firmer. Muslim records it (2530), without mention of this verse, and the reflections on 5:1 and 16:91 discuss it. He adds a rule: when people differ over whether a verse is abrogated, and a sound meaning keeps it in force, no one may call it abrogated without a proof that must be accepted. So for him the verse stands, and the share is support and counsel.",
+            "bn": "তাবারী এ মতের পক্ষে লম্বা যুক্তি দেন। তাঁর ভরসা সেই হাদীস, যার সারকথা হলো ইসলামে তেমন মৈত্রী নেই, তবে আগেরগুলোকে ইসলাম আরও মজবুত করেছে। মুসলিমে তা আছে (২৫৩০), সেখানে এ আয়াতের উল্লেখ নেই। ৫:১ ও ১৬:৯১-এর আলোচনায় হাদীসটির কথা এসেছে। তিনি একটি নিয়মও যোগ করেন। কোনো আয়াত রহিত কি না তা নিয়ে মতভেদ থাকলে, আর আয়াতটি বহাল রেখেও সঠিক অর্থ করা গেলে, মানতে বাধ্য করে এমন দলিল ছাড়া তাকে রহিত বলা যায় না। তাই তাঁর কাছে আয়াতটি বহাল, আর অংশ মানে সাহায্য, পরামর্শ ও সদুপদেশ।"
+          },
+          {
+            "en": "Ibn Kathir is not persuaded. Some alliances were for help, he answers, and some were for inheritance, as Ibn 'Abbas said of the Emigrants and the Helpers; so how can the verse be called unabrogated? Al-Qurtubi goes the other way. He notes that an-Nahhas chose the view of support, and writes that abrogation is not sound here, because the two can be joined as Ibn 'Abbas explained. Both men lean on the same Companion and arrive at different ends. The disagreement is left open here.",
+            "bn": "ইবন কাসীর এতে সন্তুষ্ট নন। তাঁর জবাব, কিছু মৈত্রী ছিল সাহায্যের জন্য, কিছু ছিল মীরাসের জন্যও, যেমন ইবন আব্বাস (রাঃ) মুহাজির ও আনসারদের ব্যাপারে বলেছেন। তাহলে আয়াতটিকে রহিত নয় বলা যায় কী করে? কুরতুবী যান উল্টো দিকে। তিনি জানান, নাহহাস সাহায্যের মতটিই বেছে নিয়েছেন। এরপর লেখেন, এখানে রহিত হওয়ার কথা সঠিক নয়, কারণ ইবন আব্বাস যেভাবে বুঝিয়েছেন সেভাবে দুটোকে মেলানো যায়। দুজনেরই ভরসা একই সাহাবী, অথচ পৌঁছান দুই জায়গায়। মতভেদটি তাঁরা যেমন রেখে গেছেন, এখানেও তেমনি থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Present When the Pledge Was Made",
+          "bn": "অঙ্গীকারের সময় তিনি ছিলেন সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha kana 'ala kulli shay'in shahida: indeed Allah is ever, over all things, a Witness. 4:32 closed on His knowledge; this verse closes on His witnessing, and the commentators tie it to the pledges. Al-Qurtubi says He witnessed your pact with them, and He loves faithfulness. Ibn Kathir says He is Witness between you in those covenants. At-Tabari looks at what follows a pledge: He witnesses what you do about it, and all your other deeds, and keeps it all until He repays everyone.",
+            "bn": "ইন্নাল্লাহা কানা আলা কুল্লি শাইয়িন শাহীদা: নিশ্চয় আল্লাহ সবকিছুর সাক্ষী। ৪:৩২ শেষ হয়েছিল তাঁর জ্ঞানের কথায়, এ আয়াত শেষ হয় তাঁর সাক্ষ্যের কথায়। তাফসীরকারেরা একে অঙ্গীকারের সঙ্গে জোড়েন। কুরতুবী বলেন, তাদের সঙ্গে তোমাদের চুক্তির সাক্ষী তিনি, আর তিনি ভালোবাসেন কথা রাখা। ইবন কাসীর বলেন, সেসব অঙ্গীকারে তোমাদের মাঝে সাক্ষী আল্লাহ। তাবারী তাকান কথা দেওয়ার পরের সময়টার দিকে। সে ব্যাপারে তোমরা কী করছ, তিনি তা দেখছেন, তোমাদের বাকি কাজও। সব তিনি সংরক্ষণ করছেন, শেষে প্রত্যেককে প্রতিদান দেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Can Count on Me",
+          "bn": "আমার উপর ভরসা রাখুন"
+        },
+        "p": [
+          {
+            "en": "This page explains a verse; it does not divide an estate. Ibn Kathir records that jurists differed over whether people still inherit by alliance: Abu Hanifa and his companions, and a report from Ahmad, said yes; the majority, Malik, ash-Shafi'i and the better-known report from Ahmad, no. A question about an actual estate or will belongs with a qualified scholar. The verse describes old ties and their dues; it licenses nothing against any living person, whether an heir, a friend, or someone raised in a family not theirs by birth.",
+            "bn": "এ লেখা আয়াতের ব্যাখ্যা, কারও সম্পত্তির বণ্টন নয়। ইবন কাসীর জানান, আজও মৈত্রীর সূত্রে মীরাস পাওয়া যায় কি না, তা নিয়ে ফকীহদের মতভেদ আছে। আবু হানীফা ও তাঁর সঙ্গীদের মতে, আর আহমাদের এক বর্ণনায়, পাওয়া যায়। অধিকাংশ আলেম, মালিক, শাফিঈ ও আহমাদের প্রসিদ্ধ মতে পাওয়া যায় না। বাস্তবে সম্পত্তি বা অসিয়তের প্রশ্ন থাকলে যোগ্য আলেমের কাছে যেতে হবে। আর আয়াত বলছে পুরোনো কিছু সম্পর্ক ও তার পাওনার কথা। জীবিত কোনো মানুষের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না, সে ওয়ারিশ হোক, বন্ধু হোক, কিংবা অন্য পরিবারে বড় হওয়া কেউ।"
+          },
+          {
+            "en": "As-Suddi, in at-Tabari, describes how such ties went wrong. A man would settle among a people, and they would swear that he was one of them. When they had a claim or a fight, he stood as one of them. When he had a claim or needed support, they let him down. Someone is family while there is work to share, and a stranger once he is the one in need.",
+            "bn": "এমন সম্পর্ক কীভাবে নষ্ট হতো, তাবারীতে সুদ্দী তার ছবি আঁকেন। কেউ এসে কোনো গোত্রের মধ্যে বাস করত, আর তারা কসম খেয়ে বলত সে তাদেরই একজন। তাদের কোনো দাবি বা লড়াই থাকলে সে দাঁড়াত তাদেরই মতো। আর তার নিজের কোনো দাবি থাকলে বা সাহায্য লাগলে তারা তাকে ছেড়ে দিত। কাজের বোঝা ভাগ করার সময় মানুষটি আপন, আর তার নিজের দরকার পড়লেই পর।"
+          },
+          {
+            "en": "The two halves of the verse can be carried home together. On one side are those Allah made our heirs, whose right is not a favour from us. On the other are people tied to us only by our word. Ibn 'Abbas let the inheritance go and still kept help, advice and a bequest for them. So a person might begin with one name: someone once told, you can count on me, who is still waiting to find out whether it was true.",
+            "bn": "আয়াতের দুই অংশই সঙ্গে করে ঘরে নেওয়া যায়। এক দিকে তাঁরা, যাঁদের আল্লাহ আমাদের ওয়ারিশ করেছেন। তাঁদের হক আমাদের দয়া নয়। অন্য দিকে সেই মানুষেরা, যাঁদের সঙ্গে আমাদের বাঁধন শুধু মুখের কথার। ইবন আব্বাস (রাঃ) মীরাসের কথা ছেড়ে দিয়েও তাঁদের জন্য রেখে দিয়েছেন সাহায্য, পরামর্শ আর অসিয়ত। শুরুটা হতে পারে একটি নাম দিয়ে: এমন কেউ, যাঁকে একদিন বলেছিলাম আমার উপর ভরসা রাখুন, আর যিনি আজও অপেক্ষায় আছেন কথাটা সত্যি ছিল কি না জানতে।"
+          }
+        ]
+      }
+    ]
+  },
   "4:34": {
     "sections": [
       {

@@ -72083,6 +72083,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Honour those through whom good reached you, but keep them servants of the One who sent it; and say nothing about Allah that rests only on other people's mouths.",
     "lessonBn": "যাঁদের হাত দিয়ে কল্যাণ পেয়েছেন, তাঁদের সম্মান করুন, তবে আল্লাহর বান্দা হিসেবেই। আর আল্লাহ সম্পর্কে এমন কিছু বলবেন না, যার ভিত্তি কেবল লোকের মুখের কথা।"
+  },
+  "4:33": {
+    "reflectionEn": "What people leave behind is not left to whoever reaches it first. For every one of us Allah has made heirs, and He says it as His own act: We have made. Then the same verse turns to another kind of tie, one that birth did not give, spoken aloud and sealed with an oath. It does not say that such people can be forgotten. It says: give them their share. So two questions follow me out of this verse. Do I treat the rights of my family as something Allah settled, or as a favour I hand out when I am pleased? And those I once gave my word to, when giving it was warm and easy, what have they received from me since? Allah is Witness over both.",
+    "reflectionBn": "মানুষ যা রেখে যায়, তা আগে যে হাত বাড়াবে তার জন্য পড়ে থাকে না। আমাদের প্রত্যেকের জন্য আল্লাহ ওয়ারিশ ঠিক করে দিয়েছেন, আর বলেছেন নিজের কাজ হিসেবেই: আমি করেছি। এরপর একই আয়াত তাকায় আরেক রকম সম্পর্কের দিকে। জন্ম সে সম্পর্ক দেয়নি, দিয়েছে মুখের কথা আর কসম। আয়াত বলে না যে এদের ভুলে যাওয়া চলে। বলে: তাদের অংশ তাদের দাও। তাই দুটি প্রশ্ন আমার পিছু ছাড়ে না। পরিবারের হককে আমি কি আল্লাহর ঠিক করা বিষয় মনে করি, নাকি মন ভালো থাকলে দেওয়া দয়া? আর যাদের একদিন কথা দিয়েছিলাম, যখন কথা দেওয়া ছিল সহজ আর আন্তরিক, তারপর তারা আমার কাছ থেকে কী পেয়েছে? দুটোরই সাক্ষী আল্লাহ।",
+    "pointsEn": [
+      "Is there a relative whose right I speak of as though it were my generosity?",
+      "To whom have I said, you can count on me, and what of that is still undelivered?",
+      "Do I call someone family when I need them, and grow distant when they need me?",
+      "Is there something about money or property in my family that I have kept quiet about, though Allah is Witness to it?",
+      "If I can no longer keep a promise in the form I gave it, what help or honest advice could I still offer?"
+    ],
+    "pointsBn": [
+      "এমন কোনো আত্মীয় কি আছেন, যাঁর হকের কথা আমি এমনভাবে বলি যেন সেটা আমার উদারতা?",
+      "কাকে বলেছিলাম, আমার উপর ভরসা রাখতে পারেন? সেই কথার কতটা এখনো দেওয়া বাকি?",
+      "দরকার পড়লে কাউকে আপন বলি, আর তার দরকারের সময় দূরে সরে যাই, এমন কি হয়?",
+      "পরিবারের টাকাপয়সা বা জমিজমা নিয়ে এমন কিছু কি চেপে রেখেছি, যার সাক্ষী আল্লাহ?",
+      "যেভাবে কথা দিয়েছিলাম সেভাবে রাখা আর সম্ভব না হলে, কোন সাহায্য বা সৎ পরামর্শ এখনো দিতে পারি?"
+    ],
+    "lessonEn": "Leave to your heirs what Allah made theirs, and give those you bound yourself to by your word the help and honest counsel you owe them, for He witnesses both.",
+    "lessonBn": "আল্লাহ যা ওয়ারিশদের জন্য ঠিক করেছেন তা তাদের জন্যই থাকতে দিন, আর যাদের কথা দিয়ে নিজেকে বেঁধেছেন, তাদের পাওনা সাহায্য ও সৎ পরামর্শ পৌঁছে দিন। দুটোরই সাক্ষী তিনি।"
   }
 };
 
