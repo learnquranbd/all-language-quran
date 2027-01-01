@@ -74143,6 +74143,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn back to Allah while you can still choose to, for repentance offered only when death has arrived is not accepted; and leave the endings of others to Him.",
     "lessonBn": "বেছে নেওয়ার সুযোগ থাকতেই আল্লাহর দিকে ফিরুন, কারণ মৃত্যু এসে যাওয়ার পরের তওবা কবুল হয় না। আর অন্যের শেষটা কেমন হল, তা আল্লাহর হাতেই ছেড়ে দিন।"
+  },
+  "27:38": {
+    "reflectionEn": "Sulayman has just sent the queen's gift back with a warning of armies no one could face. Now her people are on their way, and he does not speak of armies again. He turns to his court and asks for one thing: which of you will bring me her throne before they arrive? The commentators differ over why. One reading is that he wanted her to meet a sign from Allah, something no march could have shown her. I notice how he prepares. Before she reaches his door, he is thinking about what would help her see. When someone is coming towards me with doubts, what do I get ready: my arguments, my pride, or something that would honestly help them be sure?",
+    "reflectionBn": "সুলাইমান (আঃ) একটু আগেই রানির উপঢৌকন ফিরিয়ে দিয়েছেন, সঙ্গে শুনিয়েছেন এমন বাহিনীর কথা যার সামনে কেউ দাঁড়াতে পারবে না। এখন রানির লোকেরা পথে, আর তিনি বাহিনীর কথা আর তোলেন না। দরবারের দিকে ফিরে শুধু একটা জিনিস চান: তারা এসে পৌঁছানোর আগে কে আমাকে তার সিংহাসন এনে দেবে? কেন চাইলেন, তা নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। এক ব্যাখ্যায়, তিনি চেয়েছিলেন রানি আল্লাহর এক নিদর্শনের মুখোমুখি হোন, যা কোনো অভিযান তাঁকে দেখাতে পারত না। তাঁর প্রস্তুতিটা আমার চোখে পড়ে। রানি দরজায় পৌঁছানোর আগেই তিনি ভাবছেন, কী দেখলে তাঁর চোখ খুলবে। মনে সন্দেহ নিয়ে কেউ যখন আমার দিকে আসে, আমি কী তৈরি রাখি? নিজের যুক্তি, নিজের অহংকার, নাকি এমন কিছু যা সত্যিই তাকে নিশ্চিত হতে সাহায্য করবে?",
+    "pointsEn": [
+      "Before my last difficult conversation, did I prepare to win it, or to help the other person see?",
+      "Once someone has begun to come towards me, do I keep pressing them, or do I change my tone?",
+      "What kind of proof speaks to the person I am worried about, and have I ever asked them?",
+      "Is there something belonging to another person that I treat as mine because I have the power to?",
+      "When a task is too big for me, do I ask openly who can help, or hide that I need anyone?"
+    ],
+    "pointsBn": [
+      "শেষ যে কঠিন আলাপটা করেছি, তার আগে আমি কি জেতার প্রস্তুতি নিয়েছিলাম, নাকি মানুষটাকে বুঝতে সাহায্য করার?",
+      "কেউ আমার দিকে আসতে শুরু করলে আমি কি তার উপর চাপ দিতেই থাকি, নাকি গলার সুর বদলাই?",
+      "যাকে নিয়ে আমার চিন্তা, কেমন প্রমাণ তার মনে দাগ কাটে? আমি কি কখনো তাকে সে কথা জিজ্ঞেস করেছি?",
+      "ক্ষমতা আছে বলেই কি অন্যের কোনো জিনিসকে আমি নিজের মতো করে ব্যবহার করছি?",
+      "কাজ সাধ্যের বাইরে চলে গেলে আমি কি খোলাখুলি সাহায্য চাই, নাকি কাউকে যে দরকার তা লুকিয়ে রাখি?"
+    ],
+    "lessonEn": "When someone is on their way to the truth, prepare what will help them be sure of it, and do not rely on pressure to bring them the rest of the way.",
+    "lessonBn": "কেউ যখন সত্যের দিকে পা বাড়ায়, তখন এমন কিছু তৈরি রাখুন যা তাকে নিশ্চিত হতে সাহায্য করবে। বাকি পথটুকু চাপ দিয়ে পার করানোর ভরসায় থাকবেন না।"
   }
 };
 

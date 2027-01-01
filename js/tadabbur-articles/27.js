@@ -3871,6 +3871,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Armies to an Errand",
+          "bn": "বাহিনীর হুঁশিয়ারি থেকে এক ফরমাশ"
+        },
+        "p": [
+          {
+            "en": "Qala ya ayyuha l-mala'u ayyukum ya'tini bi-'arshiha: he said, O assembly, \"which of you will bring me her throne before they come to me in submission?\" In 27:37 Sulayman (AS) sent the queen's envoy home with a warning: we will surely come to them with hosts they cannot face. A verse later the direction has turned round. He no longer speaks of going to them. They are coming to him, and what he asks for is neither a soldier nor a weapon. It is a seat from a palace far away.",
+            "bn": "কালা ইয়া আইয়ুহাল মালাউ আইয়ুকুম ইয়াতীনী বিআরশিহা: তিনি বললেন, হে সভাসদবর্গ, \"তারা আমার কাছে আত্মসমর্পণ করে আসার আগে তোমাদের মধ্যে কে তার সিংহাসন আমার নিকট নিয়ে আসবে?\" ২৭:৩৭ আয়াতে সুলাইমান (আঃ) রানির দূতকে কড়া সতর্কবাণী দিয়ে ফেরত পাঠিয়েছিলেন: আমরা এমন বাহিনী নিয়ে আসব, যার সামনে দাঁড়ানোর সাধ্য তাদের নেই। এক আয়াত পরেই দিক ঘুরে গেছে। তাদের কাছে যাওয়ার কথা তিনি আর বলছেন না। এখন তারাই আসছে তাঁর কাছে। আর তিনি যা চাইছেন, তা সৈন্যও নয়, অস্ত্রও নয়। দূরের এক প্রাসাদের একখানা আসন।"
+          },
+          {
+            "en": "Four questions hang on the sentence. When was it said, before his letter or after her gift? Who was being asked? Why this one object? And what does muslimin, the last word, say about the state in which the travellers would arrive? The offers that answered him are told in the articles on 27:39 and 27:40.",
+            "bn": "বাক্যটি ঘিরে চারটি প্রশ্ন। কথাটা কখন বলা, তাঁর চিঠির আগে, না রানির উপঢৌকনের পরে? কাদের কাছে চাওয়া? এত কিছু থাকতে এই একটা জিনিসই কেন? আর শেষ শব্দ মুসলিমীন কী জানায়, মুসাফিরেরা কোন অবস্থায় এসে পৌঁছাবে? তাঁর ডাকে যারা সাড়া দিয়েছিল, তাদের প্রস্তাবের কথা আছে ২৭:৩৯ ও ২৭:৪০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Letter, or After?",
+          "bn": "চিঠির আগে, না পরে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens with a question of timing: the people of knowledge differed over the moment when Sulayman (AS) said this. One group placed it early, when the hoopoe first came with its news of a woman on a great throne. Sulayman had answered, \"We will see whether you were truthful or were of the liars\" (27:27). On this view the throne was the test. Once it had come, and matched the bird's description, the letter was written.",
+            "bn": "তাবারী শুরু করেন সময়ের প্রশ্ন দিয়ে: সুলাইমান (আঃ) কথাটা ঠিক কখন বলেছিলেন, তা নিয়ে আলিমদের মতভেদ আছে। এক দলের মতে, একেবারে শুরুতে। হুদহুদ তখন সবে খবর এনেছে, এক নারী বিরাট এক সিংহাসনের মালিক। সুলাইমান জবাবে বলেছিলেন, আমরা দেখব তুমি সত্য বলেছ, নাকি তুমি মিথ্যাবাদীদের একজন (২৭:২৭)। এ মতে সিংহাসনটাই ছিল সেই পরীক্ষা। সেটা এল, পাখির বর্ণনার সঙ্গে মিলেও গেল, তারপর লেখা হলো চিঠি।"
+          },
+          {
+            "en": "At-Tabari sets out their reasoning. He could not have written to someone without knowing whether she was in the world at all. And if the letter had gone first, the words we will see would have had no meaning, since the bird's second report would be no better proven than its first; and a prophet does not say what has no meaning. He cites this account from Ibn 'Abbas (RA), and ad-Dahhak after him. Al-Qurtubi too relays from Ibn 'Abbas that no letter was written until the throne had come.",
+            "bn": "তাঁদের যুক্তিও তাবারী তুলে ধরেন। যে মানুষ দুনিয়ায় আদৌ আছে কি না জানা নেই, তাকে তিনি চিঠি লিখতে পারেন না। আর চিঠিই যদি আগে যেত, তাহলে 'আমরা দেখব' কথাটার কোনো মানে থাকত না। কারণ পাখির দ্বিতীয় খবরও প্রথমটার মতোই যাচাইহীন থেকে যেত, অথচ নবী অর্থহীন কথা বলেন না। এ বিবরণ তিনি আনেন ইবন আব্বাস (রাঃ) থেকে, তারপর দাহহাক থেকে। কুরতুবীও ইবন আব্বাসের কথা আনেন: সিংহাসন আসার আগে কোনো চিঠি লেখা হয়নি।"
+          },
+          {
+            "en": "Others, at-Tabari says, held that the letter itself tested the hoopoe, and that the throne was asked for after the messengers had left and the woman had set out. He cites Wahb ibn Munabbih, through Ibn Ishaq and an unnamed link. Al-Qurtubi quotes Ibn 'Atiyya: the apparent sense of the verses is that these words came after her gift had arrived and been returned, and most interpreters hold this. It is also the order in which the surah tells the story.",
+            "bn": "তাবারী জানান, অন্যদের মতে হুদহুদের পরীক্ষা হয়েছিল চিঠি দিয়েই। সিংহাসন চাওয়া হয়েছে দূতেরা ফিরে যাওয়ার আর রানি রওনা হওয়ার পরে। এর পক্ষে তিনি আনেন ওয়াহব ইবন মুনাব্বিহের বর্ণনা, ইবন ইসহাক ও এক অনামা বর্ণনাকারীর মাধ্যমে। কুরতুবী উদ্ধৃত করেন ইবন আতিয়্যাকে: আয়াতগুলোর বাহ্যিক অর্থ হলো, রানির উপঢৌকন আসা ও ফেরত যাওয়ার পরেই এ কথা বলা, আর বেশির ভাগ ব্যাখ্যাকারের মত এটাই। সূরাও কাহিনিটা এই ক্রমেই শোনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News of Travellers on the Road",
+          "bn": "পথের মুসাফিরদের খবর"
+        },
+        "p": [
+          {
+            "en": "Before they come to me: the words take for granted that a visit is on its way. How did he know? Ibn Zayd, in at-Tabari, says Allah informed Sulayman (AS) that she would come to him. Qatada, in the same book, says the hoopoe told him she had set out. In Ibn Kathir's report from Yazid ibn Ruman, Sulayman kept sending the jinn, who brought him word of her journey every day and night, until she drew near and he gathered those under his command.",
+            "bn": "তারা আমার কাছে আসার আগে: কথাটা ধরেই নিচ্ছে যে কেউ আসছে। তিনি জানলেন কী করে? তাবারীতে ইবন যায়দ বলেন, রানি যে আসবেন, আল্লাহই সুলাইমান (আঃ)-কে তা জানিয়েছিলেন। একই কিতাবে কাতাদা বলেন, রানির রওনা হওয়ার খবর দিয়েছিল হুদহুদ। ইবন কাসীরে ইয়াযীদ ইবন রুমানের বর্ণনায় সুলাইমান জ্বিনদের পাঠাতে থাকতেন। তারা প্রতিদিন ও প্রতিরাতে রানির যাত্রার খবর আনত। রানি যখন কাছে এসে গেলেন, তখন তিনি নিজের অধীন সবাইকে একত্র করলেন।"
+          },
+          {
+            "en": "Al-Qurtubi has a different scene from Ibn 'Abbas (RA). Sulayman (AS) was held in such awe that no one raised a matter until he asked about it. Then he saw dust rising close by and said: what is this? They told him it was the queen, and he put the question to his troops. This sits beside the other report from Ibn 'Abbas, which places the request before the letter, and al-Qurtubi does not reconcile them. The verse itself does not say how the news came.",
+            "bn": "কুরতুবীতে ইবন আব্বাস (রাঃ) থেকে আছে অন্য এক দৃশ্য। সুলাইমান (আঃ)-এর প্রতি সমীহ এত বেশি ছিল যে তিনি নিজে জিজ্ঞেস না করা পর্যন্ত কেউ কোনো কথা তুলত না। একদিন কাছেই ধুলা উড়তে দেখে তিনি বললেন, এটা কী? তারা জানাল, রানি আসছেন। তখন তিনি নিজের সৈন্যদের সামনে প্রশ্নটা রাখলেন। ইবন আব্বাসের অন্য বর্ণনাটি কিন্তু এ চাওয়াকে রাখে চিঠিরও আগে। কুরতুবী দুটি পাশাপাশি রেখেছেন, মেলাননি। খবরটা কীভাবে এল, আয়াত নিজে তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which of You?",
+          "bn": "তোমাদের মধ্যে কে?"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha l-mala': the queen used the same address for her own council in 27:29 and 27:32. Here it is Sulayman's (AS) court. At-Tabari explains it as the nobles among his troops who were present, jinn and human; as-Sa'di and the Muyassar also name both. Al-Qurtubi notes that Wahb and others said he was speaking to the jinn, and Qatada's account in at-Tabari says the same. What he asked them for, at-Tabari explains, is her sarir, her throne; Ibn Zayd says her majlis, the place where she sat.",
+            "bn": "ইয়া আইয়ুহাল মালাউ: ২৭:২৯ ও ২৭:৩২ আয়াতে রানি নিজের সভাসদদের ঠিক এই সম্বোধনেই ডেকেছিলেন। এখানে দরবার সুলাইমান (আঃ)-এর। তাবারীর ব্যাখ্যায় এরা তাঁর বাহিনীর উপস্থিত গণ্যমান্যরা, জ্বিন ও মানুষ দুই-ই। সা'দী ও মুয়াসসারও দুই দলের নাম নেন। কুরতুবী জানান, ওয়াহব ও আরও কেউ কেউ বলেছেন, কথাটা জ্বিনদের উদ্দেশে। তাবারীতে কাতাদার বর্ণনাও তা-ই। তিনি কী চাইলেন? তাবারী বলেন, তার সারীর, মানে সিংহাসন। ইবন যায়দ বলেন, তার মজলিস, যেখানে তিনি বসতেন।"
+          },
+          {
+            "en": "The form of the question deserves a moment, and this is our own reflection. He names no one. Ayyukum, which of you, leaves the task open to whoever is able, and the next two verses show two different speakers stepping forward. The queen had asked her nobles for an opinion; Sulayman (AS) asks his for a deed. He had said in 27:16 that he was given of all things, and still he asks: which of you?",
+            "bn": "প্রশ্নের ধরনটা একটু থেমে দেখার মতো। এটা আমাদের নিজেদের ভাবনা। তিনি কারও নাম নেন না। আইয়ুকুম, তোমাদের মধ্যে কে: যে পারবে, কাজটা তারই জন্য খোলা। পরের দুই আয়াতে দেখা যায়, এগিয়ে আসছে আলাদা দুজন। রানি তাঁর সভাসদদের কাছে চেয়েছিলেন মতামত, সুলাইমান (আঃ) চাইছেন কাজ। ২৭:১৬ আয়াতে তিনিই বলেছিলেন, তাঁদের সবকিছু থেকে দেওয়া হয়েছে। তবু তিনি জিজ্ঞেস করেন: তোমাদের মধ্যে কে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Throne, of All Things",
+          "bn": "এত কিছু থাকতে সিংহাসন কেন"
+        },
+        "p": [
+          {
+            "en": "Of everything she owned, why this? The commentators record several answers. One concerns what was lawful. Qatada says the throne was described to Sulayman (AS) and pleased him, and he knew that once they came as Muslims their property would not be lawful to take, so he asked for it before that. Ibn Kathir relays the same from 'Ata' al-Khurasani, as-Suddi and Zuhayr ibn Muhammad, and as-Sa'di explains the verse this way. Al-Baghawi calls it the view of most, and al-Qurtubi says most scholars hold it.",
+            "bn": "রানির তো কত কিছুই ছিল, তাহলে এটাই কেন? তাফসীরকারেরা কয়েকটি জবাব লিখে গেছেন। একটির সম্পর্ক হালাল-হারামের সঙ্গে। কাতাদা বলেন, সুলাইমান (আঃ)-কে সিংহাসনটির বর্ণনা দেওয়া হয়েছিল, আর তা তাঁর পছন্দ হয়েছিল। তিনি জানতেন, তারা মুসলিম হয়ে এলে তাদের সম্পদ নেওয়া আর হালাল থাকবে না। তাই তার আগেই চাইলেন। ইবন কাসীর একই কথা আনেন আতা আল-খুরাসানী, সুদ্দী ও যুহাইর ইবন মুহাম্মাদ থেকে। সা'দীর ব্যাখ্যাও এটাই। বাগাভী একে বেশির ভাগের মত বলেন, আর কুরতুবী বলেন, অধিকাংশ আলিম এ মতেই আছেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives the argument: the verse says before they come to me muslimin, and had she accepted Islam, her property would have been barred to him and brought only with her permission. The reading turns on a limit, and on a prophet who knows exactly where it stands. It should not be stretched into a tale of craving. As we read the surah, 27:36 rules that out: the same Sulayman (AS) has just sent a gift back, saying that what Allah gave him is better.",
+            "bn": "কুরতুবী যুক্তিটাও দেন: আয়াতে আছে 'মুসলিমীন হয়ে আসার আগে', আর রানি ইসলাম গ্রহণ করলে তাঁর সম্পদ সুলাইমানের জন্য নিষিদ্ধ হয়ে যেত, তাঁর অনুমতি ছাড়া আনা যেত না। এ ব্যাখ্যার ভর একটা সীমারেখার উপর, আর এমন এক নবীর উপর যিনি জানেন রেখাটা ঠিক কোথায়। একে টেনে লোভের গল্প বানানো চলে না। সূরা পড়ে আমরা যা বুঝি, ২৭:৩৬ আয়াতই সে পথ বন্ধ করে দেয়। এই সুলাইমান (আঃ)-ই তো এইমাত্র উপহার ফিরিয়ে দিয়ে বলেছেন, আল্লাহ তাঁকে যা দিয়েছেন তা আরও উত্তম।"
+          },
+          {
+            "en": "Other answers stand beside it. Qatada is also reported, in al-Baghawi and al-Qurtubi, as saying that he wished to see it after the hoopoe had described it. Some said he wanted to check the bird's words about a great throne. Ibn Zayd is reported as saying he meant to test her understanding, and al-Qurtubi connects this with the order in 27:41 to disguise it. What that test showed is told in the article on 27:42.",
+            "bn": "পাশাপাশি আরও জবাব আছে। বাগাভী ও কুরতুবীতে কাতাদার আরেকটি কথা পাওয়া যায়: হুদহুদের বর্ণনা শুনে তিনি সেটা দেখতে চেয়েছিলেন। কেউ বলেছেন, পাখিটি যে বিরাট সিংহাসনের কথা বলেছিল, তিনি তা যাচাই করতে চেয়েছিলেন। ইবন যায়দ থেকে বর্ণিত, তাঁর উদ্দেশ্য ছিল রানির বুদ্ধি পরখ করা। কুরতুবী একে মেলান ২৭:৪১ আয়াতের আদেশের সঙ্গে, যেখানে সিংহাসনের চেহারা বদলে দিতে বলা হয়। সে পরীক্ষায় কী দেখা গেল, তা আছে ২৭:৪২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof Without an Army",
+          "bn": "বাহিনী ছাড়াই এক প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari weighs the reasons he has listed and then gives his own. The view he finds most correct is that Sulayman (AS) wanted the throne to be a proof to her of his prophethood, and a way to make known to her the power of Allah and the greatness of His affair. She had left it in a room within rooms, locked. Allah brought it out of all that, he says, without a lock being opened, and delivered it to Sulayman. In that lay the greatest proof for her that what he called her to was true.",
+            "bn": "কারণগুলো গুনে দেখিয়ে তাবারী নিজের মত দেন। তাঁর কাছে সবচেয়ে সঠিক কথা হলো, সুলাইমান (আঃ) চেয়েছিলেন সিংহাসনটি রানির সামনে তাঁর নবুওয়াতের প্রমাণ হোক, আর এর মধ্য দিয়ে রানি আল্লাহর ক্ষমতা ও মহিমা চিনে নিন। রানি সেটা রেখে এসেছিলেন ঘরের ভেতরে ঘরে, তালা দিয়ে। তাবারী বলেন, কোনো তালা না খুলেই আল্লাহ সেখান থেকে তা বের করে সুলাইমানের কাছে পৌঁছে দিলেন। তিনি রানিকে যেদিকে ডেকেছিলেন তা যে সত্য, এর চেয়ে বড় প্রমাণ রানির জন্য আর ছিল না।"
+          },
+          {
+            "en": "Al-Qurtubi reports this purpose from Ibn Zayd as well, with a phrase that explains the turn in the story: the throne would be taken from her own chambers duna jayshin wa la harb, without an army and without war. Al-Baghawi records it too, after the words it is said, and Ibn Kathir's view, close to it, is given in the article on 27:40. Ma'arif al-Qur'an agrees: apart from royal grandeur, she should witness a prophetic miracle, which would help her towards faith.",
+            "bn": "কুরতুবী এ উদ্দেশ্যের কথাও আনেন ইবন যায়দ থেকে। সেখানে একটা বাক্যাংশ আছে, যা কাহিনির এই মোড়টা বুঝিয়ে দেয়: সিংহাসন আসবে রানির নিজের ঘর থেকে, দূনা জাইশিন ওয়ালা হারব, কোনো বাহিনী ছাড়া, কোনো যুদ্ধ ছাড়া। বাগাভীও 'বলা হয়' বলে মতটি উল্লেখ করেন। ইবন কাসীরের কাছাকাছি মতটি আছে ২৭:৪০ আয়াতের আলোচনায়। মাআরিফুল কুরআনও একমত: রাজকীয় জাঁকজমকের বাইরে রানি যেন নবীর এক মুজিযাও দেখেন, যা তাঁকে ঈমানের দিকে এগোতে সাহায্য করবে।"
+          },
+          {
+            "en": "Notice who acts in these sentences. At-Tabari does not say that Sulayman (AS) brought the throne out, or that the jinn did. He says Allah did. In the account he cites from Ibn 'Abbas (RA), once the throne has been carried and set down, the narrator adds: and Allah did that. Ma'arif says that moving so guarded an object over such a distance could not have been possible without the help and will of Allah.",
+            "bn": "এসব বাক্যে কাজটা কার, খেয়াল করুন। তাবারী বলেন না যে সুলাইমান (আঃ) সিংহাসন বের করে আনলেন, বা জ্বিনেরা আনল। তিনি বলেন, আল্লাহ আনলেন। ইবন আব্বাস (রাঃ) থেকে তাঁর আনা বিবরণেও সিংহাসন বয়ে এনে রাখার কথার পর বর্ণনাকারী যোগ করেন: আর আল্লাহই তা করেছেন। মাআরিফুল কুরআন বলে, এত পাহারায় রাখা জিনিস এত দূরে সরিয়ে আনা আল্লাহর সাহায্য ও ইচ্ছা ছাড়া সম্ভবই ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Muslimin: Yielding or Believing",
+          "bn": "মুসলিমীন: অনুগত, না ঈমানদার"
+        },
+        "p": [
+          {
+            "en": "The last word has two readings, and at-Tabari names both. Ibn 'Abbas (RA) says ta'i'in, obedient, which at-Tabari puts as yielding willingly. Ibn Jurayj takes it as Islam, the religion of Allah, whose sanctity would protect them and their property. Al-Baghawi has both together: believing, and from Ibn 'Abbas, obedient. The Muyassar has yielding and obedient. The same word closes the letter in 27:31, and the article there sets out how it was read in that place.",
+            "bn": "শেষ শব্দটির দুটি ব্যাখ্যা আছে, তাবারী দুটিই জানান। ইবন আব্বাস (রাঃ) বলেন, তাইঈন, অনুগত। তাবারীর ভাষায়, স্বেচ্ছায় বশ্যতা মেনে। ইবন জুরাইজ শব্দটিকে নেন ইসলাম অর্থে, আল্লাহর দ্বীন, যার মর্যাদা তাদের জান ও মাল রক্ষা করবে। বাগাভী এক লাইনেই দুটি রাখেন: ঈমানদার, আর ইবন আব্বাস থেকে, অনুগত। মুয়াসসারে আছে বশ্যতা মেনে নেওয়া ও অনুগত। ২৭:৩১ আয়াতের চিঠিও শেষ হয় এই শব্দে। সেখানে শব্দটি কীভাবে বোঝা হয়েছে, তা আছে সে আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi ties this question to the previous question. If Sulayman (AS) asked before Islam would protect their property, then muslimin means this religion. If he asked in order to show her Allah's power, it means mustaslimin, people who have yielded, and he gives that as the view of Ibn 'Abbas (RA). So whoever answers why the throne has already leaned towards an answer about the word.",
+            "bn": "কুরতুবী এ প্রশ্নকে আগের প্রশ্নের সঙ্গে বেঁধে দেন। সুলাইমান (আঃ) যদি চেয়ে থাকেন ইসলাম তাদের সম্পদ রক্ষা করার আগেই, তবে মুসলিমীন মানে এই দ্বীনের অনুসারী। আর যদি চেয়ে থাকেন রানিকে আল্লাহর ক্ষমতা দেখাতে, তবে এর মানে মুসতাসলিমীন, যারা বশ্যতা মেনে নিয়েছে। এটিকে তিনি ইবন আব্বাস (রাঃ)-এর মত বলেন। তাই সিংহাসন কেন চাওয়া হলো, এর জবাব যিনি দিয়ে ফেলেছেন, শব্দটির এক অর্থের দিকে তিনি আগেই ঝুঁকে আছেন।"
+          },
+          {
+            "en": "At-Tabari prefers Ibn 'Abbas (RA) here, and his reason comes from the story. The woman did not come to Sulayman (AS) as a Muslim; she accepted Islam after arriving, and after an exchange and questioning between them. Ma'arif argues the same way: the verses that follow show that she did so after talking with him. Her own declaration stands in 27:44. On this reading, the people on the road had agreed to come, but had not yet come to believe.",
+            "bn": "তাবারী এখানে ইবন আব্বাস (রাঃ)-এর মতটি বেছে নেন, আর তাঁর যুক্তি কাহিনি থেকেই নেওয়া। রানি সুলাইমান (আঃ)-এর কাছে মুসলিম হয়ে আসেননি। ইসলাম গ্রহণ করেছেন এসে পৌঁছানোর পরে, দুজনের মধ্যে কথাবার্তা ও প্রশ্নোত্তরের পরে। মাআরিফুল কুরআনের যুক্তিও তা-ই: পরের আয়াতগুলোই দেখায়, সুলাইমানের সঙ্গে কথা বলার পরে তিনি ইসলাম গ্রহণ করেন। তাঁর নিজের মুখের ঘোষণা আছে ২৭:৪৪ আয়াতে। এ ব্যাখ্যায় পথের মানুষগুলো আসতে রাজি হয়েছিল, তবে তখনো ঈমানে পৌঁছায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Request Does Not Permit",
+          "bn": "এ চাওয়া যার অনুমতি দেয় না"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse reports one request, by one prophet, in one story the Qur'an tells. The view that links the throne to the law of property explains that request; it hands no one a permission. Nothing here allows any person, group or state to take what belongs to another, whatever that other person believes, and nothing here may be turned against any living people or community. In at-Tabari's reading the throne came by Allah's act, as a proof for her, and no one today can claim that for himself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায় একজন নবীর একটিমাত্র চাওয়ার কথা, কুরআনের বলা একটি কাহিনির ভেতরে। সম্পদের বিধানের সঙ্গে সিংহাসনকে যে মত জুড়ে দেয়, তা ওই চাওয়াটুকুর ব্যাখ্যা। কাউকে তা কোনো অনুমতি দেয় না। অন্যের বিশ্বাস যা-ই হোক, তার জিনিস কেড়ে নেওয়ার সুযোগ কোনো ব্যক্তি, দল বা রাষ্ট্র এখান থেকে পায় না। জীবিত কোনো জাতি বা সম্প্রদায়ের বিরুদ্ধেও এ আয়াত ব্যবহার করা চলে না। তাবারীর ব্যাখ্যায় সিংহাসন এসেছিল আল্লাহর কাজে, রানির জন্য প্রমাণ হয়ে। আজ কেউ নিজের জন্য সে দাবি করতে পারে না।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse, so none is quoted. The gold, the jewels, the count of locked doors and the size of her escort are left aside as well. Ma'arif itself says that no authentic record is available on the details of this story, and that some of them are found in Israelite traditions. The verse is clear without them.",
+            "bn": "এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। তাই কোনো হাদীস উদ্ধৃত হলো না। সোনা, রত্ন, তালা দেওয়া দরজার সংখ্যা আর রানির সঙ্গীদের সংখ্যাও বাদ রাখা হলো। মাআরিফুল কুরআন নিজেই বলে, এ কাহিনির খুঁটিনাটি নিয়ে নির্ভরযোগ্য কোনো বিবরণ নেই, আর কিছু কিছু এসেছে ইসরাঈলী বর্ণনা থেকে। ওসব ছাড়াই আয়াতটি পরিষ্কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ready Before the Guest",
+          "bn": "মেহমান আসার আগেই"
+        },
+        "p": [
+          {
+            "en": "What can an ordinary reader carry away? This is our own reflection, resting on the reading at-Tabari chose. The warning had been given, and they were coming. Sulayman (AS) could have received a guest who had given way and left it there. Instead, before she reaches his door, he is seeking something that will speak to her mind, something she would know better than anyone else in the room, because it is hers.",
+            "bn": "সাধারণ একজন পাঠক এখান থেকে কী নিয়ে যাবেন? এটা আমাদের নিজেদের ভাবনা, আর এর ভিত তাবারীর বেছে নেওয়া ব্যাখ্যা। সতর্কবাণী দেওয়া হয়ে গেছে, তারাও আসছে। সুলাইমান (আঃ) চাইলে নতি মেনে আসা এক মেহমানকে গ্রহণ করেই থেমে যেতে পারতেন। তা না করে, রানি দরজায় পৌঁছানোর আগেই তিনি এমন কিছু খুঁজছেন, যা রানির মনের সঙ্গে কথা বলবে। এমন জিনিস, যা ঘরভর্তি মানুষের মধ্যে রানিই সবচেয়ে ভালো চিনবেন, কারণ সেটা তাঁরই।"
+          },
+          {
+            "en": "Most of us prepare for a hard meeting by sharpening what we will say. The verse suggests another question: what would help this person see? It may be a fact they can check for themselves, or a kindness they did not expect. We have no throne to send for, and signs are Allah's alone to give. But getting ready for someone else's sake, before they arrive, is within anyone's reach.",
+            "bn": "কঠিন কোনো সাক্ষাতের আগে আমরা বেশির ভাগ মানুষ শাণ দিই নিজের কথায়। আয়াতটি অন্য একটা প্রশ্ন মনে আনে: কী পেলে এই মানুষটার দেখতে সুবিধা হবে? হতে পারে এমন কোনো তথ্য, যা সে নিজেই যাচাই করে নিতে পারে। হতে পারে এমন একটু সদয় আচরণ, যা সে আশা করেনি। আনিয়ে নেওয়ার মতো সিংহাসন আমাদের নেই, আর নিদর্শন দেওয়ার মালিক একমাত্র আল্লাহ। তবে কেউ এসে পৌঁছানোর আগে তার ভালোর কথা ভেবে তৈরি হওয়া, এটুকু সবারই সাধ্যের মধ্যে।"
+          }
+        ]
+      }
+    ]
+  },
   "27:39": {
     "sections": [
       {
