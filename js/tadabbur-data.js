@@ -77641,6 +77641,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's signs are clear enough to act on; before you call one unclear, ask whether it is your understanding that is missing or your willingness.",
     "lessonBn": "আমল করার জন্য আল্লাহর নিদর্শন যথেষ্ট স্পষ্ট। কোনোটিকে অস্পষ্ট বলার আগে নিজেকে জিজ্ঞেস করুন, অভাবটা বোঝার, নাকি মানার ইচ্ছার।"
+  },
+  "46:33": {
+    "reflectionEn": "I have stood at a grave and felt how final it looks. The earth is closed, the voice is gone, and something in me whispers that this is the end. This verse answers that whisper with a question, and asks me to lift my eyes. Who made the sky I am standing under, and the ground I am standing on? He made them, and the making did not wear Him out or leave Him at a loss. Then is it too much for Him to give life to the dead? The verse answers its own question with one word: yes. My strength runs out by evening, and so I imagine limits everywhere. His does not. What I have laid in the earth is not beyond Him, and neither am I.",
+    "reflectionBn": "কবরের পাশে দাঁড়িয়ে টের পেয়েছি, সবকিছু কত শেষ বলে মনে হয়। মাটি বন্ধ, কণ্ঠ থেমে গেছে, আর ভেতর থেকে কে যেন ফিসফিস করে বলে, এখানেই ইতি। এ আয়াত সেই ফিসফিসানির জবাব দেয় প্রশ্ন দিয়ে, আর চোখ তুলে তাকাতে বলে। যে আসমানের নিচে আমি দাঁড়িয়ে, যে যমীনের উপর আমার পা, এগুলো কে বানিয়েছেন? তিনিই বানিয়েছেন, আর বানাতে গিয়ে তিনি ক্লান্ত হননি, দিশাও হারাননি। তাহলে মৃতকে জীবন দেওয়া কি তাঁর জন্য বেশি কিছু? প্রশ্নের জবাব আয়াত নিজেই দেয় এক শব্দে: হ্যাঁ। সন্ধ্যা হতেই আমার শক্তি ফুরিয়ে যায়, তাই সবখানে আমি সীমা কল্পনা করি। তাঁর শক্তি ফুরায় না। যাকে মাটিতে রেখে এসেছি সে তাঁর নাগালের বাইরে নয়, আমিও নই।",
+    "pointsEn": [
+      "When did I last look at the sky long enough for it to tell me something about the One who made it?",
+      "Which promise of Allah do I agree with in words but quietly treat as too hard to happen?",
+      "Where am I measuring Allah's power by my own tiredness?",
+      "If I truly expected to be raised, what would I settle, return or apologise for this week?",
+      "Whom have I buried that I could pray for today, trusting that the One I ask is able?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আসমানের দিকে এতক্ষণ তাকিয়েছি যে তা আমাকে তার স্রষ্টার কথা মনে করিয়ে দিয়েছে?",
+      "আল্লাহর কোন ওয়াদা মুখে মানি, অথচ মনে মনে ধরে নিই এত কঠিন কিছু ঘটবে না?",
+      "কোথায় আমি নিজের ক্লান্তি দিয়ে আল্লাহর কুদরত মাপছি?",
+      "আবার জীবিত হয়ে উঠব, এ কথা সত্যিই মনে থাকলে এ সপ্তাহে কোন দেনা মেটাতাম, কী ফিরিয়ে দিতাম, কার কাছে মাফ চাইতাম?",
+      "যাঁদের কবরে রেখে এসেছি, তাঁদের মধ্যে কার জন্য আজ দোয়া করতে পারি, এই ভরসায় যে যাঁর কাছে চাইছি তিনি সক্ষম?"
+    ],
+    "lessonEn": "Look at the heavens and the earth, made without weariness, and let them settle your heart about the promise that the dead will live again.",
+    "lessonBn": "ক্লান্তি ছাড়াই গড়া এই আসমান ও যমীনের দিকে তাকান, আর মৃতরা আবার জীবিত হবে, এ ওয়াদার ব্যাপারে মনকে নিশ্চিন্ত হতে দিন।"
   }
 };
 

@@ -3647,6 +3647,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "46:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Old Doubt Called Back",
+          "bn": "পুরোনো সংশয়ের কাছে ফেরা"
+        },
+        "p": [
+          {
+            "en": "A-wa-lam yaraw: do they not see? The speech of the jinn ended with 46:32, and the surah now turns to people nearer at hand. Ibn Kathir says they are those who deny the rising on the Day of Resurrection and think it far-fetched that bodies should stand again on the Day of Return. At-Tabari describes them in the same way: people who deny that Allah will give His creatures life after their death and send them out of their graves after they have decayed.",
+            "bn": "আওয়ালাম ইয়ারাও: তারা কি দেখে না? জিনদের কথা শেষ হয়েছে ৪৬:৩২ আয়াতে। সূরা এবার ফিরছে কাছের মানুষদের দিকে। ইবন কাসীর বলেন, এরা সেই লোক, যারা কিয়ামতের দিনের পুনরুত্থান মানে না, দেহ আবার উঠে দাঁড়াবে একথা যাদের কাছে সুদূরের ব্যাপার। তাবারীর বর্ণনাও একই: মৃত্যুর পর আল্লাহ তাঁর সৃষ্টিকে আবার জীবন দেবেন, পচে-গলে যাওয়ার পরও কবর থেকে বের করে আনবেন, এ কথা তারা অস্বীকার করে।"
+          },
+          {
+            "en": "At-Tabari then does something useful for a reader of the whole surah. He identifies these deniers by a sentence already heard in 46:17, where a son says uff to his parents and asks whether they promise him that he will be brought out, when generations have passed away before him. The article on 46:17 tells that scene. There the parents could only plead with him and say that the promise of Allah is true. Here, sixteen verses later, the doubt he voiced is met with a reason.",
+            "bn": "এরপর তাবারী এমন একটা কাজ করেন, যা পুরো সূরার পাঠকের কাজে লাগে। এই অস্বীকারকারীদের তিনি চেনান ৪৬:১৭ আয়াতে শোনা একটি কথা দিয়ে। সেখানে এক ছেলে বাবা-মাকে উফ বলে, আর জানতে চায়, তাকে আবার বের করে আনা হবে, এ ওয়াদাই কি তাঁরা দিচ্ছেন, অথচ তার আগে কত প্রজন্ম চলে গেছে। সে দৃশ্যের কথা আছে ৪৬:১৭ আয়াতের প্রবন্ধে। বাবা-মা সেখানে শুধু মিনতি করতে পেরেছিলেন আর বলেছিলেন, আল্লাহর ওয়াদা সত্য। ষোলো আয়াত পরে এসে তার তোলা সেই সংশয়ের জবাবে এবার যুক্তি এল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen by the Heart's Eyes",
+          "bn": "অন্তর দিয়ে তাকানো"
+        },
+        "p": [
+          {
+            "en": "Nobody watched the heavens being made, so what sort of seeing is meant? Al-Qurtubi answers in a few words: seeing here has the meaning of knowing. He supports it from the grammar. A verb of knowing in Arabic looks for two objects, and here the whole clause that begins with anna, that Allah, fills the place of both. What they are asked to see is therefore a truth about Allah, and the sky and the ground are what lead to it.",
+            "bn": "আসমান তৈরি হতে তো কেউ দেখেনি, তাহলে এখানে কোন দেখার কথা? কুরতুবী অল্প কথায় জবাব দেন: এখানে দেখা মানে জানা। ব্যাকরণ থেকেও তিনি এর সমর্থন দেখান। আরবিতে জানা অর্থের ক্রিয়া দুটি কর্ম চায়, আর এখানে 'আন্না' দিয়ে শুরু হওয়া গোটা বাক্যাংশ একাই সেই দুটির জায়গা পূরণ করেছে। তাদের তাই দেখতে বলা হচ্ছে আল্লাহ সম্পর্কে এক সত্য, আর আসমান-যমীন সেই সত্যে পৌঁছানোর পথ।"
+          },
+          {
+            "en": "At-Tabari keeps the image of sight but moves it inward. Did they not look with the eyes of their hearts, he paraphrases, so as to see and know? The Muyassar puts the same rebuke as a matter of attention: were they heedless, and did they not know? Between them the commentators describe people who have the evidence over their heads and under their feet every day, and have never asked what it says about the promise they reject. The article on 21:30 takes up another verse that asks for this kind of seeing.",
+            "bn": "তাবারী দেখার ছবিটা রাখেন, তবে তাকে নিয়ে যান ভেতরে। তাঁর ব্যাখ্যায় কথাটা এমন: তারা কি অন্তরের চোখ দিয়ে তাকায়নি, যাতে দেখতে পেত আর জানতে পারত? একই তিরস্কার মুয়াসসার আনে মনোযোগের প্রশ্ন হিসেবে: তারা কি গাফেল ছিল, তারা কি জানেনি? মুফাসসিরদের কথা মেলালে এমন মানুষের ছবি পাওয়া যায়, প্রতিদিন যাদের মাথার উপরে আর পায়ের নিচে প্রমাণ হাজির। অথচ যে ওয়াদা তারা মানে না, সে ব্যাপারে এ প্রমাণ কী বলছে, তা কখনো জিজ্ঞেস করেনি। এমন দেখার ডাক আছে আরেকটি আয়াতেও, ২১:৩০, তার কথা সেই প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Unable nor Burdened",
+          "bn": "অক্ষমও নন, ভারাক্রান্তও নন"
+        },
+        "p": [
+          {
+            "en": "Wa lam ya'ya bi-khalqihinna: and He was not wearied by creating them. Most of the glosses go to ability. Al-Baghawi says He was not unable to originate them, and the Muyassar says the same of creating them. Al-Qurtubi uses two verbs, to be unable and to be weak. At-Tabari spells out the consequence: He was not worn out by bringing them into being, such that He would then be incapable of inventing them. In this line of comment, weariness matters because it ends in failure.",
+            "bn": "ওয়ালাম ইয়া'ইয়া বিখালকিহিন্না: আর এগুলো সৃষ্টি করতে গিয়ে তিনি ক্লান্ত হননি। বেশির ভাগ ব্যাখ্যা যায় সক্ষমতার দিকে। বাগাভী বলেন, এগুলোর সূচনা করতে তিনি অক্ষম হননি। সৃষ্টির কথা বলতে গিয়ে মুয়াসসারও তা-ই বলে। কুরতুবী আনেন দুটি ক্রিয়া: অক্ষম হওয়া আর দুর্বল হওয়া। ফল কী দাঁড়ায়, তা খুলে বলেন তাবারী: এগুলোকে অস্তিত্বে আনতে গিয়ে তিনি এমন ক্লান্ত হননি যে উদ্ভাবন করতেই অপারগ হয়ে পড়বেন। এই ধারার ব্যাখ্যায় ক্লান্তির কথা আসে এজন্য যে ক্লান্তি শেষ হয় ব্যর্থতায়।"
+          },
+          {
+            "en": "Two commentators hear something gentler in the phrase. Ibn Kathir says that creating them did not weigh on Him, and as-Sa'di says He made them without being troubled by it. Al-Qurtubi adds a third shade from ordinary Arabic use: a man is said to be 'ayy in his affair when he cannot find the way to go about it. He quotes a line of poetry on people at a loss over their business, as the dove is at a loss over her egg. None of this, the verse says, touched the Maker of the heavens.",
+            "bn": "দুজন মুফাসসির এ কথায় আরও কোমল একটা সুর শোনেন। ইবন কাসীর বলেন, এগুলোর সৃষ্টি তাঁর উপর ভারী হয়নি। সা'দী বলেন, এতে কোনো কষ্ট বোধ না করেই তিনি এগুলো বানিয়েছেন। কুরতুবী সাধারণ আরবি ব্যবহার থেকে তৃতীয় একটি অর্থ যোগ করেন: কেউ নিজের কাজের কূলকিনারা খুঁজে না পেলে তার বেলায় এ শব্দ বলা হয়। তিনি কবিতার এক পঙ্‌ক্তি আনেন, যেখানে কিছু লোক নিজেদের ব্যাপারে তেমনই দিশেহারা, যেমন কবুতর দিশেহারা তার ডিম নিয়ে। আয়াত বলছে, আসমানের স্রষ্টাকে এর কিছুই ছোঁয়নি।"
+          },
+          {
+            "en": "The root of this verb occurs in only one other place in the Qur'an, and the subject there is the same. In 50:15 Allah asks: were We wearied by the first creation? Yet they are in doubt about a new creation. Other verses say it in other words. In 50:38 no weariness touched Him when He created the heavens, the earth and what lies between them, and in 2:255 keeping them does not burden Him, a phrase the article on 2:255 explains. The making did not tire Him, and the keeping does not either.",
+            "bn": "এ ক্রিয়ার মূল ধাতু কুরআনে আর মাত্র এক জায়গায় এসেছে, আর সেখানেও প্রসঙ্গ একই। ৫০:১৫ আয়াতে আল্লাহ প্রশ্ন করেন: প্রথম সৃষ্টিতে কি আমি ক্লান্ত হয়ে পড়েছিলাম? অথচ নতুন সৃষ্টি নিয়ে তারা সন্দেহে পড়ে আছে। একই কথা অন্য শব্দেও আছে। ৫০:৩৮ আয়াতে বলা হয়েছে, আসমান, যমীন আর এ দুয়ের মাঝের সবকিছু সৃষ্টি করতে কোনো ক্লান্তি তাঁকে স্পর্শ করেনি। ২:২৫৫ আয়াতে আছে, এগুলোর হেফাজত তাঁর উপর বোঝা হয় না, যার ব্যাখ্যা সেই আয়াতের প্রবন্ধে। গড়তে তিনি ক্লান্ত হননি, ধরে রাখতেও হন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Without a Pattern",
+          "bn": "কোনো নমুনা ছাড়াই গড়া"
+        },
+        "p": [
+          {
+            "en": "The commentators also say what kind of making this was. At-Tabari writes that Allah originated the seven heavens and the earth from nothing. The Muyassar adds that He created them on no earlier model. A craftsman begins with material and usually with something to copy; here there was neither. Ibn Kathir describes how it happened: He said to them, be, and they were, with no holding back and no opposition, obedient and responsive, in fear and awe. The willing answer of sky and earth is the subject of 41:11 and is told in the article there.",
+            "bn": "এ সৃষ্টি কেমন ছিল, মুফাসসিররা তা-ও বলেন। তাবারী লেখেন, সাতটি আসমান ও যমীনকে আল্লাহ শূন্য থেকে শুরু করেছেন। মুয়াসসার যোগ করে, আগের কোনো নমুনা ছাড়াই তিনি এগুলো সৃষ্টি করেছেন। কারিগর কাজে নামে উপকরণ নিয়ে, সাধারণত অনুকরণের মতো কিছু একটাও তার সামনে থাকে। এখানে দুটোর কোনোটিই ছিল না। কীভাবে হলো, তা বলেন ইবন কাসীর: তিনি এগুলোকে বললেন, হও, আর হয়ে গেল। কোনো বাধা ছিল না, বিরোধিতাও না। ছিল আনুগত্য, সাড়া, ভয় আর সমীহ। আসমান-যমীনের সেই স্বেচ্ছায় সাড়া দেওয়ার কথা ৪১:১১ আয়াতের, বিস্তারিত সেখানকার প্রবন্ধে।"
+          },
+          {
+            "en": "Set the dead beside that. The Muyassar describes them with one quiet phrase: the dead, whom He created at first. The heavens had no earlier pattern, but each person who will be raised has already been made once by the same Maker. At-Tabari says what the raising will be like: He will bring them out, after their decay in their graves, alive and in the form they had before they died. What is promised, then, is the return of someone He has already made and already knows.",
+            "bn": "এবার এর পাশে মৃতদের রাখুন। মুয়াসসার তাদের পরিচয় দেয় ছোট্ট এক কথায়: সেই মৃতরা, যাদের তিনি প্রথমে সৃষ্টি করেছিলেন। আসমানের আগের কোনো নমুনা ছিল না। কিন্তু যে মানুষকে আবার ওঠানো হবে, তাকে একই স্রষ্টা আগেই একবার গড়েছেন। সেই ওঠানো কেমন হবে, তাবারী তা বলেন: কবরে ক্ষয়ে যাওয়ার পর তিনি তাদের বের করে আনবেন জীবিত, মৃত্যুর আগে যে আকৃতিতে ছিল সেই আকৃতিতে। তাহলে ওয়াদাটা এমন একজনকে ফিরিয়ে আনার, যাকে তিনি আগেই গড়েছেন, আগে থেকেই চেনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Small Ba in Bi-Qadirin",
+          "bn": "বিকাদিরিন-এর ছোট্ট বা"
+        },
+        "p": [
+          {
+            "en": "Bi-qadirin: able. The word carries a prefixed ba that the sense does not seem to need, and the grammarians asked why it is there. Al-Qurtubi and al-Baghawi name the two sides. Abu 'Ubaydah and al-Akhfash said it is extra and serves to emphasise, like the ba of 23:20, where a tree grows with oil; al-Qurtubi also cites kafa bi-llahi shahidan, Allah is enough as witness, as in 4:79. Al-Kisa'i and al-Farra', and az-Zajjaj in al-Qurtubi, tied it to the question and the negation with which the sentence opens.",
+            "bn": "বিকাদিরিন: সক্ষম। শব্দটির আগে একটি 'বা' বসেছে, অর্থের দিক থেকে যার দরকার ছিল বলে মনে হয় না। সেটা কেন এল, ভাষাবিদেরা সে প্রশ্ন তুলেছেন। দুই পক্ষের নাম দেন কুরতুবী ও বাগাভী। আবু উবাইদা ও আখফাশ বলেন, এটি অতিরিক্ত, এসেছে জোর দিতে, যেমন ২৩:২০ আয়াতের 'বা', যেখানে এক গাছ তেল নিয়ে জন্মায়। কুরতুবী 'কাফা বিল্লাহি শাহীদা', সাক্ষী হিসেবে আল্লাহই যথেষ্ট, কথাটিও আনেন, যেমন আছে ৪:৭৯ আয়াতে। কিসাঈ ও ফাররা, আর কুরতুবীর বর্ণনায় যাজ্জাজও, একে জুড়ে দেন বাক্যের শুরুর প্রশ্ন ও না-বোধকের সঙ্গে।"
+          },
+          {
+            "en": "Az-Zajjaj gave the test: Arabs put this ba into a sentence that begins 'I did not think that Zayd', and never into one that begins 'I thought that Zayd'. So the verse, he said, amounts to: is not Allah able? At-Tabari sets out the same dispute between grammarians of Basra and of Kufa, and judges the view that the ba came in for the negation closest to being right. On either account the letter adds force. One side hears it pressing the word able, the other hears it answering the 'do they not' at the start.",
+            "bn": "যাচাইয়ের উপায়টা দেন যাজ্জাজ। 'আমি ভাবিনি যে যায়দ' দিয়ে শুরু হওয়া বাক্যে আরবরা এই 'বা' বসায়, 'আমি ভেবেছি যে যায়দ' দিয়ে শুরু হলে বসায় না। তাঁর মতে আয়াতের কথাটা তাই দাঁড়ায়: আল্লাহ কি সক্ষম নন? বসরা ও কুফার ভাষাবিদদের মধ্যে একই মতভেদ তাবারীও তুলে ধরেন। না-বোধকের কারণেই 'বা' এসেছে, এ মতকেই তিনি সঠিকের সবচেয়ে কাছাকাছি মনে করেন। যে ব্যাখ্যাই ধরা হোক, অক্ষরটি কথায় জোর আনে। এক পক্ষ শোনে 'সক্ষম' শব্দের উপর চাপ, অন্য পক্ষ শোনে শুরুর 'তারা কি দেখে না'-র প্রতিধ্বনি।"
+          },
+          {
+            "en": "There is a difference of recitation here too. Al-Baghawi and al-Qurtubi report that Ya'qub read yaqdiru, a verb, He has the power, where most reciters read bi-qadirin, able. Al-Qurtubi notes that Abu Hatim preferred the verb and Abu 'Ubayd the reading of the majority; at-Tabari also holds to the majority reading, because the reciters of the cities agreed on it. The two forms come from one root and say one thing about Allah. The form with ba, bi-qadirin 'ala, is found in three verses, 36:81, 46:33 and 75:40, each time about making people again or giving life to the dead.",
+            "bn": "এখানে কিরাআতেরও পার্থক্য আছে। বাগাভী ও কুরতুবী জানান, ইয়াকুব পড়েছেন ক্রিয়া দিয়ে, ইয়াকদিরু, তিনি ক্ষমতা রাখেন। অধিকাংশ কারী পড়েন বিকাদিরিন, সক্ষম। কুরতুবী উল্লেখ করেন, আবু হাতিমের পছন্দ ছিল ক্রিয়ার রূপটি, আর আবু উবাইদের পছন্দ অধিকাংশের পাঠ। তাবারীও অধিকাংশের পাঠই ধরেন, কারণ বিভিন্ন শহরের কারীরা এতে একমত। দুটি রূপই এক ধাতুর, আল্লাহ সম্পর্কে দুটিই বলে একই কথা। 'বা' সহ 'বিকাদিরিন আলা' কথাটি পাওয়া যায় তিনটি আয়াতে: ৩৬:৮১, ৪৬:৩৩ আর ৭৫:৪০। প্রতিবারই প্রসঙ্গ মানুষকে আবার সৃষ্টি করা কিংবা মৃতকে জীবন দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof by the Larger Work",
+          "bn": "বড় কাজটাই যখন প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di names the method in his first line: Allah is proving the return after death by something that reaches further than it. He created the heavens and the earth, for all their greatness, their breadth and the perfection of their making, without being troubled by it. So how, as-Sa'di asks, could bringing you back after your death be beyond Him, when He has power over everything? He speaks to the reader directly, your return, your death, and the argument about some deniers long ago becomes an argument about us.",
+            "bn": "পদ্ধতিটা সা'দী প্রথম লাইনেই বলে দেন: মৃত্যুর পর ফিরিয়ে আনার প্রমাণ আল্লাহ দিচ্ছেন এমন কিছু দিয়ে, যা তার চেয়েও বড়। আসমান ও যমীন এত বিশাল, এত বিস্তৃত, এত নিখুঁত, অথচ কোনো কষ্ট বোধ না করেই তিনি এগুলো সৃষ্টি করেছেন। তাহলে, সা'দীর প্রশ্ন, তোমাদের মৃত্যুর পর তোমাদের ফিরিয়ে আনতে তিনি অপারগ হবেন কীভাবে, যখন সবকিছুর উপর তাঁর ক্ষমতা? তিনি সরাসরি পাঠককে বলেন, তোমাদের ফেরা, তোমাদের মৃত্যু। ফলে বহু আগের কিছু অস্বীকারকারীকে নিয়ে যে যুক্তি, তা হয়ে ওঠে আমাদের নিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir sets one verse beside this one, 40:57, where the creation of the heavens and the earth is greater than the creation of people. The article on 40:57 follows that comparison through its several readings. What 46:33 adds is the phrase about weariness. Someone might grant that Allah made the sky and still picture a strength that was spent in the making. The verse closes that gap before anyone can raise it. The power that made the heavens was not used up by them, so nothing is lacking when the dead are to be raised.",
+            "bn": "এ আয়াতের পাশে ইবন কাসীর একটি আয়াত রাখেন, ৪০:৫৭, যেখানে বলা হয়েছে মানুষ সৃষ্টির চেয়ে আসমান ও যমীনের সৃষ্টি বড়। সেই তুলনার নানা ব্যাখ্যা আছে ৪০:৫৭ আয়াতের প্রবন্ধে। ৪৬:৩৩ এর সঙ্গে যোগ করে ক্লান্তির কথাটুকু। কেউ হয়তো মেনে নেবে যে আসমান আল্লাহই বানিয়েছেন, তবু মনে মনে ভাববে, বানাতে গিয়েই সে শক্তি খরচ হয়ে গেছে। কেউ এ কথা তোলার আগেই আয়াত সেই ফাঁক বন্ধ করে দেয়। যে কুদরত আসমান গড়েছে, তা গড়তে গিয়ে ফুরায়নি। মৃতদের ওঠানোর সময়ও তাই কোনো কিছুর কমতি পড়বে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yes, Said in Time",
+          "bn": "সময় থাকতে বলা হ্যাঁ"
+        },
+        "p": [
+          {
+            "en": "Bala: yes indeed. The question does not wait for its hearers to reply. At-Tabari fills out the one word: yes, He who created the heavens and the earth has the power to give life to the dead. Then innahu 'ala kulli shay'in qadir, He has power over all things, which he explains as whatever He wills to create and intends to do; nothing He wants is beyond Him or wearies Him. The Muyassar says simply that this is an easy matter for Allah. The answer starts with the dead and widens to everything.",
+            "bn": "বালা: হ্যাঁ, অবশ্যই। শ্রোতারা কী বলবে, প্রশ্নটি তার অপেক্ষায় থাকে না। এই একটি শব্দকে তাবারী পুরো করে বলেন: হ্যাঁ, যিনি আসমান ও যমীন সৃষ্টি করেছেন, মৃতকে জীবন দেওয়ার ক্ষমতা তাঁর আছে। তারপর ইন্নাহু আলা কুল্লি শাইয়িন কাদীর, সবকিছুর উপর তিনি ক্ষমতাবান। তাবারীর ব্যাখ্যায় এর মানে, তিনি যা সৃষ্টি করতে চান, যা করার ইচ্ছা করেন। তিনি চেয়েছেন এমন কিছুই তাঁর সাধ্যের বাইরে নয়, তাঁকে ক্লান্তও করে না। মুয়াসসার সোজা কথায় বলে, আল্লাহর জন্য এ কাজ সহজ। জবাব শুরু হয় মৃতদের দিয়ে, তারপর ছড়িয়ে যায় সবকিছুতে।"
+          },
+          {
+            "en": "At-Tabari ends with a reason that goes deeper than the resurrection. Whoever is unable to do this is weak, he says, and anyone too weak for what he intends ought not to be a god. To deny the raising, on his reasoning, is to picture a god who wants and cannot, and that is no god at all. A few verses earlier, 46:28 asked why the gods people had taken besides Allah did not help them. Read together, the two verses set helpless gods beside Him whom nothing tires. That pairing is ours, not at-Tabari's.",
+            "bn": "শেষে তাবারী যে কারণ দেন, তা পুনরুত্থানের প্রসঙ্গ ছাড়িয়ে আরও গভীরে যায়। তিনি বলেন, যে এ কাজে অক্ষম সে দুর্বল, আর যে নিজের ইচ্ছার কাজটাই করতে পারে না, এমন দুর্বল কারও ইলাহ হওয়া সাজে না। তাঁর যুক্তিতে পুনরুত্থান অস্বীকার করা মানে এমন এক উপাস্য কল্পনা করা, যে চায় কিন্তু পারে না। আর সে তো উপাস্যই নয়। কয়েক আয়াত আগে, ৪৬:২৮ আয়াতে, প্রশ্ন ছিল, আল্লাহ ছাড়া যাদের ইলাহ বানানো হয়েছিল, তারা সাহায্য করল না কেন? দুটি আয়াত একসঙ্গে পড়লে একদিকে দেখা যায় অসহায় উপাস্য, অন্যদিকে তিনি, যাঁকে কিছুই ক্লান্ত করে না। এই মিলিয়ে পড়াটা আমাদের, তাবারীর নয়।"
+          },
+          {
+            "en": "The same small word returns in the very next verse. In 46:34 those who disbelieved are set before the Fire and asked, is this not the truth? They say: bala, yes, by our Lord. It is the answer 46:33 had already supplied, and they give it when it can no longer help them. The commentaries read here do not remark on the echo, but a reader going from this verse to the next can hear it. The yes is offered first as an argument, while there is time to weigh it and live by it.",
+            "bn": "ছোট্ট এই শব্দটি ফিরে আসে ঠিক পরের আয়াতেই। ৪৬:৩৪ আয়াতে কাফিরদের আগুনের সামনে এনে জিজ্ঞেস করা হয়, এটা কি সত্য নয়? তারা বলে: বালা, হ্যাঁ, আমাদের রবের কসম। এ জবাব ৪৬:৩৩ আগেই হাতে তুলে দিয়েছিল। তারা তা মুখে আনল এমন সময়ে, যখন আর কোনো কাজে আসে না। এখানে পড়া তাফসীরগুলো এই প্রতিধ্বনি নিয়ে কিছু বলে না, তবে এক আয়াত থেকে পরের আয়াতে গেলে পাঠকের কানে তা ধরা পড়ে। হ্যাঁ কথাটা আগে আসে যুক্তি হয়ে, যখন ভেবে দেখার আর সেই অনুযায়ী চলার সময় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Under the Cemetery Sky",
+          "bn": "কবরস্থানের আকাশের নিচে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith or an occasion of revelation to this verse. A hadith of al-Bukhari on the same theme, in which Allah answers the claim that He will not create people again, is quoted in the article on 30:27. The verse itself describes people who denied the raising and gives them a reason to think again. It licenses nothing against any living person or community, and it is no tool for shaming someone who is honestly struggling with doubt. Its own way with doubt is to ask a question and give a reason.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস বা নাযিলের উপলক্ষ যুক্ত করেনি। একই বিষয়ে বুখারীর একটি হাদীস আছে। মানুষকে তিনি আবার সৃষ্টি করবেন না, এ দাবির জবাব আল্লাহ সেখানে দেন। হাদীসটি উদ্ধৃত হয়েছে ৩০:২৭ আয়াতের প্রবন্ধে। আয়াতটি এমন লোকদের কথা বলে, যারা পুনরুত্থান মানত না, আর নতুন করে ভাবার একটা কারণ তাদের সামনে রাখে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। যে মানুষ সত্যিই সংশয় নিয়ে লড়ছে, তাকে লজ্জা দেওয়ার হাতিয়ারও এটি নয়। সংশয়ের সঙ্গে আয়াতের নিজের আচরণ হলো প্রশ্ন করা আর যুক্তি দেওয়া।"
+          },
+          {
+            "en": "For a believer the verse may matter most beside a grave. Grief has its own way of making death look final, and nothing in this verse blames the one who weeps. It gives the mourner somewhere to look. The sky over the cemetery was made by the One who promised to bring the dead to life, and making it cost Him nothing. So pray for the one you have buried, put right what you still can, and call on Allah as the One who is able, because that is the word He chose for Himself here.",
+            "bn": "মুমিনের কাছে এ আয়াতের দরকার হয়তো সবচেয়ে বেশি পড়ে কবরের পাশে। শোক এমন জিনিস, মৃত্যুকে চূড়ান্ত বলে মনে করিয়ে ছাড়ে। যে কাঁদছে, তাকে এ আয়াতের কোথাও দোষ দেওয়া হয়নি। আয়াত বরং শোকার্ত মানুষকে তাকানোর একটা জায়গা দেয়। কবরস্থানের উপরের আসমান তাঁরই বানানো, যিনি মৃতকে জীবন দেওয়ার ওয়াদা করেছেন, আর তা বানাতে তাঁর কিছুই খরচ হয়নি। তাই যাঁকে কবরে রেখে এসেছেন তাঁর জন্য দোয়া করুন, যা শুধরে নেওয়ার সুযোগ এখনো আছে তা শুধরে নিন। আর আল্লাহকে ডাকুন সক্ষম জেনে, কারণ এখানে নিজের জন্য তিনি এ শব্দটিই বেছে নিয়েছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "46:35": {
     "sections": [
       {
