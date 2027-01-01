@@ -607,6 +607,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "35:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Half Left Unspoken",
+          "bn": "যে অর্ধেক মুখে আনা হয়নি"
+        },
+        "p": [
+          {
+            "en": "A-fa-man zuyyina lahu su'u 'amalihi fa-ra'ahu hasanan: is then a man to whom the evil of his deed has been made fair, so that he sees it as good...? The question stops there. No second person is set beside him and no verdict is given. The verse goes straight on: Allah leaves astray whom He wills and guides whom He wills, so let not your soul go out over them in regrets; Allah knows well what they do. In twenty-five Arabic words it passes from a deceived man to a grieving Prophet ﷺ.",
+            "bn": "আফামান যুয়্যিনা লাহু সূউ আমালিহি ফারাআহু হাসানা: যার মন্দ কাজ তার কাছে সুন্দর করে দেওয়া হয়েছে, ফলে সে তা ভালোই দেখে, সে কি...? প্রশ্নটা ওখানেই থেমে যায়। তার পাশে দ্বিতীয় কাউকে দাঁড় করানো হয় না, কোনো রায়ও শোনানো হয় না। আয়াত সোজা এগিয়ে যায়: আল্লাহ যাকে চান পথহারা রাখেন, যাকে চান পথ দেখান। তাই তাদের জন্য আফসোসে আপনার প্রাণ যেন বেরিয়ে না যায়। তারা যা করে, আল্লাহ তা ভালো করেই জানেন। পঁচিশটি আরবি শব্দে কথা চলে আসে এক প্রতারিত মানুষ থেকে এক ব্যথিত নবীর ﷺ কাছে।"
+          },
+          {
+            "en": "The verses before have prepared both figures. In 35:4 the Prophet ﷺ is told that messengers before him were also called liars. In 35:6 Satan is an enemy who invites his party to the Blaze, and 35:7 sets a severe punishment beside forgiveness and a great reward. Then comes this question. Al-Qurtubi describes the gap in terms of grammar: man, whoever, is the subject of the sentence, and its predicate has been left out. The listener has to supply it.",
+            "bn": "আগের আয়াতগুলোতেই এই দুজনের জন্য জায়গা তৈরি হয়ে আছে। ৩৫:৪ আয়াতে নবী ﷺ-কে বলা হয়, তাঁর আগের রাসূলদেরও মিথ্যাবাদী বলা হয়েছিল। ৩৫:৬ আয়াতে শয়তানকে শত্রু বলে চিনিয়ে দেওয়া হয়, যে তার দলকে জ্বলন্ত আগুনের দিকে ডাকে। ৩৫:৭ আয়াতে কঠিন শাস্তির পাশে রাখা হয় ক্ষমা আর বড় প্রতিদান। তারপরই আসে এই অসমাপ্ত প্রশ্ন। কুরতুবী ফাঁকটা ব্যাকরণ দিয়ে বোঝান: 'মান', অর্থাৎ 'যে', এ বাক্যের উদ্দেশ্য, আর তার বিধেয় উহ্য রাখা হয়েছে। সেটুকু শ্রোতাকেই বসিয়ে নিতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Ways to Finish It",
+          "bn": "শেষ করার চার রকম পথ"
+        },
+        "p": [
+          {
+            "en": "One way takes the missing words from the end of the verse. Al-Qurtubi gives it from al-Kisa'i: is it over the one whose evil deed was made fair to him, so that he saw it as good, that your soul has gone out in regrets? The clue is the later clause, let not your soul go out over them in regrets. Al-Kisa'i called this a rare turn of Arabic that few people know. An-Nahhas judged it the best thing said about the verse, because it points to the evidence for what was dropped.",
+            "bn": "একটা পথ বাদ পড়া কথাটা নেয় আয়াতের শেষ দিক থেকে। কুরতুবী তা কিসাঈর বরাতে আনেন: যার মন্দ কাজ তার কাছে সুন্দর করে দেওয়া হয়েছে আর সে তা ভালো দেখেছে, তার জন্যই কি আফসোসে আপনার প্রাণ বেরিয়ে যাচ্ছে? সূত্রটা পরের বাক্যে: তাদের জন্য আফসোসে আপনার প্রাণ যেন বেরিয়ে না যায়। কিসাঈ বলেছেন, আরবির এ এক বিরল ভঙ্গি, অল্প লোকেই তা জানে। নাহহাসের মতে এ আয়াত নিয়ে যা বলা হয়েছে তার মধ্যে এটাই সবচেয়ে সুন্দর, কারণ যা উহ্য আছে তার প্রমাণটাও এতে দেখিয়ে দেওয়া হয়।"
+          },
+          {
+            "en": "At-Tabari reads it the same way. The words your soul has gone out over them in regrets were left out, he says, because the later clause is enough to show them. He adds that the sentence about Allah leaving astray and guiding stands where the answer would stand, though the answer itself is the part left unsaid. On this reading the question is put to the Prophet ﷺ about his own sorrow: is this the man you are wearing yourself out over?",
+            "bn": "তাবারীও এভাবেই পড়েন। তিনি বলেন, 'তাদের জন্য আফসোসে আপনার প্রাণ বেরিয়ে গেছে' কথাটা বলা হয়নি, কারণ পরের বাক্যই তা বুঝিয়ে দেয়। তিনি আরও বলেন, আল্লাহর পথহারা রাখা আর পথ দেখানোর বাক্যটি বসেছে জবাবের জায়গায়, তবে আসল জবাব সেই না-বলা অংশটুকুই। এভাবে পড়লে প্রশ্নটা নবী ﷺ-কে করা হচ্ছে তাঁর নিজের দুঃখ নিয়ে: এই লোকটার জন্যই কি আপনি নিজেকে নিঃশেষ করে ফেলছেন?"
+          },
+          {
+            "en": "A second way takes the missing words from the middle. Al-Baghawi gives it first: is he, seeing falsehood as truth, like a man Allah has guided, who sees truth as truth and falsehood as falsehood? The Muyassar completes the verse in this way too, and as-Sa'di asks whether the two are equal. Al-Qurtubi records the reading and names its clue: Allah leaves astray whom He wills and guides whom He wills. Now the question is a comparison, as in 47:14, where both halves are spoken.",
+            "bn": "দ্বিতীয় পথ বাদ পড়া কথাটা নেয় আয়াতের মাঝখান থেকে। বাগাভী এটাই আগে আনেন: যে মিথ্যাকে সত্য দেখে, সে কি তার মতো, যাকে আল্লাহ পথ দেখিয়েছেন আর যে সত্যকে সত্য ও মিথ্যাকে মিথ্যা দেখে? মুয়াসসারও আয়াতটি এভাবেই পূর্ণ করে। সা'দী জিজ্ঞেস করেন, এ আর সে কি সমান? কুরতুবীও এ পাঠ উল্লেখ করে সূত্রটা ধরিয়ে দেন: আল্লাহ যাকে চান পথহারা রাখেন, যাকে চান পথ দেখান। তখন প্রশ্নটা হয়ে যায় তুলনা, যেমন ৪৭:১৪ আয়াতে, যেখানে দুই অর্ধেকই মুখে বলা আছে।"
+          },
+          {
+            "en": "Two more voices join them. Ibn Kathir hears the question as: if Allah has left such a man astray, have you any means of helping him? You have none. Al-Husayn ibn al-Fadl, quoted by al-Qurtubi and al-Baghawi, puts the clauses in another order: a man's evil was made fair to him, so let not your soul go out over such people, for Allah leaves astray whom He wills and guides whom He wills. The four are set down here without a choice between them.",
+            "bn": "আরও দুটি কণ্ঠ এখানে যোগ দেয়। ইবন কাসীরের কানে প্রশ্নটা এমন: আল্লাহ যদি এমন কাউকে পথহারা রাখেন, তার জন্য আপনার কি কোনো উপায় আছে? কোনো উপায় নেই। আর হুসাইন ইবনুল ফাদল, যাঁর কথা কুরতুবী ও বাগাভী দুজনেই এনেছেন, বাক্যগুলোর ক্রম বদলে বোঝেন: যার মন্দ কাজ তার কাছে সুন্দর করা হয়েছে, এমন লোকদের জন্য আফসোসে আপনার প্রাণ যেন বেরিয়ে না যায়, কারণ আল্লাহ যাকে চান পথহারা রাখেন, যাকে চান পথ দেখান। চারটি পাঠই এখানে রাখা হলো, কোনোটি বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Eye Is Deceived",
+          "bn": "চোখ যখন ধোঁকা খায়"
+        },
+        "p": [
+          {
+            "en": "Zuyyina is passive, and the verse leaves the one who adorns unnamed. At-Tabari, as-Sa'di and the Muyassar all name Satan, and at-Tabari brings the same from Qatada and al-Hasan. Al-Baghawi says how it is done: by whispering. The reflection on 47:14 sets out the other answers commentators have given there. As for the deeds, at-Tabari lists disobedience to Allah, disbelief in Him, and the worship of gods and idols besides Him.",
+            "bn": "যুয়্যিনা ক্রিয়াটি কর্মবাচ্যে, কে সুন্দর করে দিল আয়াত তার নাম নেয় না। তাবারী, সা'দী ও মুয়াসসার তিনজনই শয়তানের নাম বলেন, আর তাবারী একই কথা আনেন কাতাদা ও হাসান থেকে। কীভাবে করে, তা বলেন বাগাভী: ওয়াসওয়াসা দিয়ে। এ প্রশ্নে তাফসীরকারদের আরও কয়েকটি উত্তর সাজানো আছে ৪৭:১৪ আয়াতের আলোচনায়। আর কাজগুলো কী? তাবারী গোনেন আল্লাহর নাফরমানি, তাঁকে অস্বীকার করা, আর তাঁকে ছেড়ে নানা উপাস্য ও মূর্তির ইবাদত।"
+          },
+          {
+            "en": "What changes is the man's sight. At-Tabari says he reckoned the evil of it good and supposed its ugliness beautiful. Al-Qurtubi records two glosses on hasanan: right, and beautiful. Ibn Kathir says such people do evil deeds while believing and feeling that they are doing well, and as-Sa'di that such a man sees truth as falsehood and falsehood as truth. Yet the verse itself never changes its word. The deed is still su', evil, in the same sentence that tells us how good it looks to him.",
+            "bn": "বদলে যায় মানুষটার দেখা। তাবারী বলেন, সে এর মন্দকে ভালো ধরে নিয়েছে, এর কদর্যতাকে সুন্দর ভেবেছে। হাসানা শব্দের দুটি অর্থ কুরতুবী উল্লেখ করেন: সঠিক, আর সুন্দর। ইবন কাসীর বলেন, এরা মন্দ কাজ করে, অথচ বিশ্বাস করে আর অনুভবও করে যে ভালোই করছে। সা'দীর ভাষায়, এমন মানুষ সত্যকে দেখে মিথ্যা, আর মিথ্যাকে সত্য। অথচ আয়াত নিজের শব্দ বদলায় না। যে বাক্যে জানানো হয় কাজটা তার চোখে কত ভালো, সে বাক্যেই কাজটার নাম সূ', মন্দ।"
+          },
+          {
+            "en": "This is what makes the state so hard to leave. Someone who knows he is doing wrong still has a reason to stop; someone who sees his wrong as good has lost it. Believers are not safe from it either. In al-Bukhari (6492) Anas (RA) tells people of a later day that deeds they thought slight had been counted ruinous in the Prophet's ﷺ lifetime. No commentary read here ties his words to this verse; they are given under 2:12.",
+            "bn": "এ অবস্থা থেকে বেরোনো এ কারণেই এত কঠিন। যে জানে সে অন্যায় করছে, তার থামার একটা কারণ তখনো থাকে। যে নিজের অন্যায়কে ভালো দেখে, সে কারণটুকুও হারিয়েছে। মুমিনরাও এ থেকে নিজেদের নিরাপদ ভাবতে পারেন না। বুখারীতে (৬৪৯২) আনাস (রাঃ) পরের যুগের মানুষদের বলেন, যেসব কাজ তারা সামান্য ভাবে, নবীর ﷺ যুগে সেগুলোকেই সর্বনাশা গোনা হতো। এখানে পড়া কোনো তাফসীর তাঁর কথাটিকে এ আয়াতের সঙ্গে জোড়েনি। কথাটি আছে ২:১২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faces Put to the Verse",
+          "bn": "আয়াতে যাদের মুখ বসানো হয়েছে"
+        },
+        "p": [
+          {
+            "en": "Who was this man? Ibn 'Abbas (RA), in al-Baghawi, says the verse came down about Abu Jahl and the idolaters of Makkah. Al-Kalbi, in al-Qurtubi, says the disbelievers of Quraysh, and other individual opponents are named as well. Ma'arif al-Qur'an relays a report linking the verse to a supplication of the Prophet ﷺ that mentioned 'Umar (RA) and Abu Jahl. At-Tirmidhi records a supplication on that subject (3681) with a grading that includes the word gharib, so it is only mentioned here.",
+            "bn": "কে এই মানুষ? বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, আয়াতটি নেমেছে আবু জাহল ও মক্কার মুশরিকদের ব্যাপারে। কুরতুবীর বর্ণনায় কালবী বলেন, এরা কুরাইশের কাফেররা। আরও কয়েকজন বিরোধীর নামও এসেছে। মাআরিফুল কুরআন একটি বর্ণনা আনে, যা আয়াতটিকে নবী ﷺ-এর এমন এক দোয়ার সঙ্গে জোড়ে, যাতে উমর (রাঃ) ও আবু জাহলের উল্লেখ ছিল। এ বিষয়ের একটি দোয়া তিরমিযী সংকলন করেছেন (৩৬৮১), তবে তাঁর মন্তব্যে 'গরীব' শব্দটি আছে। তাই এখানে শুধু উল্লেখটুকুই থাকল।"
+          },
+          {
+            "en": "Other answers reach further. Al-Hasan, in al-Qurtubi, says Satan himself is meant, whose evil deed is leading others astray. Sa'id ibn Jubayr, in al-Baghawi, says people of whims and innovations. Some named other religious communities, or a faction among Muslims who bent the meaning of revelation. Al-Qurtubi calls the disbelievers of Quraysh the clearest of the four views he lists, because the Qur'an consoles the Prophet ﷺ over those who refused him in 2:272, 3:176, 18:6 and 26:3, and in this verse's own closing words.",
+            "bn": "অন্য উত্তরগুলো আরও দূরে যায়। কুরতুবীর বর্ণনায় হাসান বলেন, এখানে স্বয়ং শয়তানই উদ্দেশ্য, আর তার মন্দ কাজ হলো অন্যকে পথহারা করা। বাগাভীর বর্ণনায় সাঈদ ইবন জুবাইর বলেন, এরা খেয়ালখুশি আর বিদআতের অনুসারী। কেউ বলেছেন অন্য ধর্মের মানুষদের কথা, কেউ মুসলমানদেরই এমন এক দলের কথা, যারা ওহীর অর্থ বিকৃত করেছিল। কুরতুবী চারটি মত গুনে কুরাইশের কাফেরদের মতটিকেই সবচেয়ে স্পষ্ট বলেন। কারণ যারা নবী ﷺ-কে ফিরিয়ে দিয়েছিল, তাদের নিয়ে কুরআন তাঁকে সান্ত্বনা দেয় ২:২৭২, ৩:১৭৬, ১৮:৬ ও ২৬:৩ আয়াতে, আর এ আয়াতের শেষ কথাগুলোতেও।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes a person whose wrong was made to look good, and the commentators name people of the past. It licenses nothing against any living person or community. No reader has been told that a neighbour, a relative or a rival group is the one meant, and an early commentator's example is not a verdict on anyone alive today. The person described here would not recognise himself in the description. That is reason enough to begin with oneself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন একজনের বর্ণনা দেয়, যার অন্যায় তার চোখে ভালো করে দেখানো হয়েছে, আর তাফসীরকারেরা যাদের নাম নেন তারা অতীতের মানুষ। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। প্রতিবেশী, আত্মীয় বা বিরোধী কোনো দলই যে এখানে উদ্দেশ্য, কোনো পাঠককে তা জানানো হয়নি। প্রাচীন কোনো তাফসীরকারের দেওয়া উদাহরণ আজকের কারও উপর রায় নয়। এখানে যার কথা বলা হয়েছে, বর্ণনা শুনে সে নিজেকে চিনত না। নিজেকে দিয়ে শুরু করার জন্য এটুকুই যথেষ্ট কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Help Given, Help Withheld",
+          "bn": "সাহায্য দেওয়া, সাহায্য না দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Allah leaves astray whom He wills and guides whom He wills. At-Tabari explains both halves through help. Yakhdhulu: Allah leaves whom He wills without His help towards believing in Him and following and affirming the Prophet ﷺ, and so leaves him astray from the right way. Yuwaffiqu: He grants whom He wills the success to believe, to follow and to accept, and so guides him to the right path. Ibn Kathir says this is by His decree, and that in it He has the conclusive proof and complete knowledge.",
+            "bn": "আল্লাহ যাকে চান পথহারা রাখেন, যাকে চান পথ দেখান। তাবারী দুটি অংশই বোঝান সাহায্যের কথা দিয়ে। ইয়াখযুলু: তাঁর উপর ঈমান আনতে, নবী ﷺ-কে মানতে ও সত্য বলে মেনে নিতে আল্লাহ যাকে চান নিজের সাহায্য দেন না, ফলে সে সঠিক পথ থেকে দূরে থেকে যায়। ইউওয়াফফিকু: যাকে চান ঈমান আনার, অনুসরণ করার ও কবুল করার তাওফীক দেন, আর এভাবে তাকে সঠিক পথে নিয়ে আসেন। ইবন কাসীর বলেন, এসব তাঁর তাকদীরেই হয়, আর এতে আছে তাঁর চূড়ান্ত প্রমাণ ও পরিপূর্ণ জ্ঞান।"
+          },
+          {
+            "en": "None of this is offered as an excuse for the man whose deed was made fair. At-Tabari and as-Sa'di both say, on this same verse, that Allah will repay such people for what they do. How His will and a person's choosing meet is not settled in these passages, nor here. Ibn Kathir also relays two narrations on guidance and error from Ibn Abi Hatim and remarks that the second, too, is very gharib, so their wording is left out.",
+            "bn": "যার কাজ তার চোখে সুন্দর করে দেওয়া হয়েছে, এসব কথা তার জন্য অজুহাত হিসেবে আসেনি। এ আয়াতেই তাবারী ও সা'দী দুজনে বলেন, এমন মানুষদের কাজের বদলা আল্লাহ দেবেন। তাঁর ইচ্ছা আর মানুষের বেছে নেওয়া কীভাবে মেলে, এ আলোচনাগুলোতে তার মীমাংসা নেই, এখানেও তা করা হলো না। হেদায়েত ও পথভ্রষ্টতা নিয়ে ইবন আবী হাতিমের দুটি বর্ণনাও ইবন কাসীর এখানে আনেন, আর দ্বিতীয়টি নিয়ে মন্তব্য করেন যে এটিও খুবই গরীব। তাই সেগুলোর ভাষা এখানে আনা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Regrets, in the Plural",
+          "bn": "আফসোস একটি নয়, অনেক"
+        },
+        "p": [
+          {
+            "en": "Fa-la tadhhab nafsuka 'alayhim hasarat. At-Tabari: do not destroy yourself in grief over their straying, their disbelief and their calling you a liar. Al-Baghawi defines hasra as intense grief over something that has slipped away, and the verse puts it in the plural. Ibn Zayd explains it as grief and recites 39:56, where a soul cries, O my regret, over its neglect of Allah. There a person grieves for himself. Here the grief belongs to someone who wanted good for others.",
+            "bn": "ফালা তাযহাব নাফসুকা আলাইহিম হাসারাত। তাবারী বলেন: তাদের পথ হারানো, কুফরি আর আপনাকে মিথ্যাবাদী বলার দুঃখে নিজেকে শেষ করে ফেলবেন না। বাগাভী হাসরার অর্থ বলেন, যা হাতছাড়া হয়ে গেছে তার জন্য তীব্র দুঃখ। আয়াতে শব্দটি এসেছে বহুবচনে। ইবন যায়দ এর অর্থ বলেন দুঃখ, আর তিলাওয়াত করেন ৩৯:৫৬, যেখানে আল্লাহর ব্যাপারে নিজের অবহেলার জন্য এক প্রাণ চিৎকার করে ওঠে, হায় আমার আফসোস! সেখানে মানুষ কাঁদে নিজের জন্য। এখানে দুঃখটা এমন একজনের, যিনি অন্যের ভালো চেয়েছিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi looks at how the words fit together. Over them belongs with the going out of the soul, he says, as Arabs say a man perished over someone in love or died over him in grief. Regrets may give the reason: do not let your soul go because of them. Or it may describe the soul's state, as if it had turned wholly into regrets. For that he quotes a line of Jarir on riding animals so worn by travel that nothing was left of them but their chests.",
+            "bn": "শব্দগুলো কীভাবে জোড়া লেগেছে, কুরতুবী তা খুঁটিয়ে দেখেন। তিনি বলেন, 'তাদের জন্য' কথাটি প্রাণ বেরিয়ে যাওয়ার সঙ্গেই যুক্ত, যেমন আরবরা বলে, অমুক তার ভালোবাসায় শেষ হয়ে গেল, কিংবা তার শোকে মারা গেল। 'আফসোস' এখানে কারণ হতে পারে: আফসোসের কারণে আপনার প্রাণ যেন চলে না যায়। আবার প্রাণের অবস্থাও হতে পারে, যেন গোটা প্রাণটাই আফসোস হয়ে গেছে। এর নমুনা হিসেবে তিনি জারীরের একটি পঙ্‌ক্তি আনেন। সেখানে সফরে সফরে বাহনগুলো এত ক্ষয়ে গেছে যে বুকের খাঁচা ছাড়া তাদের আর কিছুই বাকি নেই।"
+          },
+          {
+            "en": "One verb is recited in two ways. Most reciters have la tadhhab nafsuka, let not your soul go out. Abu Ja'far of Madinah has la tudhhib nafsaka, do not make your own soul go out. At-Tabari prefers the first for the agreement behind it, and al-Qurtubi says the two meanings are close. He also recalls the word bakhi' of 18:6 and 26:3, and the linguist al-Asma'i, who explained it as though the Prophet ﷺ, out of the strength of his sincere goodwill towards them, were killing himself.",
+            "bn": "একটি ক্রিয়া দুভাবে পড়া হয়। অধিকাংশ কারী পড়েন লা তাযহাব নাফসুকা, আপনার প্রাণ যেন বেরিয়ে না যায়। মদীনার আবু জাফর পড়েন লা তুযহিব নাফসাকা, নিজের প্রাণ আপনি বের করে দেবেন না। প্রথমটির পক্ষে কারীদের ঐকমত্য দেখে তাবারী সেটিই পছন্দ করেন। কুরতুবী বলেন, দুটি অর্থ কাছাকাছি। ১৮:৬ ও ২৬:৩ আয়াতের 'বাখি' শব্দটির কথাও তিনি তোলেন। ভাষাবিদ আসমাঈ শব্দটি বুঝিয়েছেন এভাবে: মানুষের জন্য নবী ﷺ-এর আন্তরিক কল্যাণকামনা এত প্রবল যে তিনি যেন নিজেকেই মেরে ফেলছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yours Is the Telling",
+          "bn": "আপনার কাজ পৌঁছে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di divides the work: nothing is upon you but conveying, and nothing of their guidance is upon you. Al-Qurtubi says the same: you want to guide him, but that belongs to Allah, and what belongs to you is to deliver the message. Neither calls the sorrow a fault. How real it was shows in a narration not tied to this verse, in al-Bukhari (3231) and Muslim (1795), where he walks away grieving from people who refused him and still hopes for their descendants. It is told under 6:58.",
+            "bn": "সা'দী কাজটা ভাগ করে দেন: আপনার উপর পৌঁছে দেওয়া ছাড়া আর কিছু নেই, তাদের হেদায়েতের কোনো দায় আপনার নয়। কুরতুবীর কথাও তাই: আপনি তাকে পথ দেখাতে চান, কিন্তু সেটা আল্লাহর হাতে। আপনার হাতে আছে বার্তা পৌঁছানো। দুজনের কেউ এ দুঃখকে দোষ বলেননি। দুঃখটা কত সত্যি ছিল, তা দেখা যায় বুখারী (৩২৩১) ও মুসলিমের (১৭৯৫) এক বর্ণনায়, যা এ আয়াতের সঙ্গে যুক্ত নয়। যারা তাঁকে ফিরিয়ে দিয়েছে, তাদের কাছ থেকে তিনি ব্যথা নিয়ে ফিরছেন, তবু আশা রাখছেন তাদের বংশধরদের নিয়ে। ঘটনাটি আছে ৬:৫৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "No commentary read here attaches a sound narration to this verse. A general one shows the work that remains. Al-Bukhari records in his Sahih (3009), from Sahl (RA), that at Khaybar 'Ali (RA) asked whether he should fight until the people there became like the Muslims. The Prophet ﷺ said: \"Go to them patiently and calmly till you enter the land. Then, invite them to Islam, and inform them what is enjoined upon them, for, by Allah, if Allah gives guidance to somebody through you, it is better for you than possessing red camels.\" The guiding is Allah's; the person is the one it comes through.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে সহীহ কোনো হাদীস জোড়েনি। তবে কোন কাজটা বাকি থাকে, একটি সাধারণ হাদীসে তা দেখা যায়। বুখারী তাঁর সহীহ গ্রন্থে (৩০০৯) সাহল (রাঃ) থেকে বর্ণনা করেন, খায়বারে আলী (রাঃ) জিজ্ঞেস করেছিলেন, সেখানকার লোকেরা মুসলমানদের মতো না হওয়া পর্যন্ত তিনি লড়বেন কি না। নবী ﷺ বলেন: \"ধীরস্থিরভাবে এগিয়ে যাও, যতক্ষণ না তাদের এলাকায় পৌঁছাও। তারপর তাদের ইসলামের দিকে ডাকো, আর তাদের উপর যা আবশ্যক তা জানিয়ে দাও। আল্লাহর কসম, তোমার মাধ্যমে আল্লাহ একজন মানুষকে হেদায়েত দিলে তা তোমার জন্য লাল উটের মালিক হওয়ার চেয়েও ভালো\" (আমাদের অনুবাদ)। হেদায়েত দেন আল্লাহ, মানুষ শুধু তার মাধ্যম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Misread by Him, Known to Allah",
+          "bn": "সে ভুল পড়ে, আল্লাহ ঠিক জানেন"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha 'alimun bi-ma yasna'un: Allah knows well what they do. At-Tabari explains that Allah knows the deeds of these people to whom Satan made their evil fair, keeps count of them, and will repay them. The verse began with a man who misread his own deed and ends with the One who misreads nothing. For the Prophet ﷺ this lifts a second weight. Their guidance was not his to produce, and their reckoning is not his to keep.",
+            "bn": "ইন্নাল্লাহা আলীমুম বিমা ইয়াসনাঊন: তারা যা করে, আল্লাহ তা ভালো করেই জানেন। তাবারী বোঝান, শয়তান যাদের মন্দ কাজ সুন্দর করে দেখিয়েছে, তাদের কাজ আল্লাহ জানেন, গুনে রাখেন, আর তার বদলা দেবেন। আয়াতের শুরুতে ছিল এমন একজন, যে নিজের কাজটাই ভুল পড়েছে। শেষে আছেন তিনি, যাঁর পড়ায় কোনো ভুল নেই। নবী ﷺ-এর কাঁধ থেকে এতে আরেকটা ভার নামে। তাদের হেদায়েত ঘটানো তাঁর কাজ ছিল না, তাদের হিসাব রাখাও তাঁর কাজ নয়।"
+          },
+          {
+            "en": "Two habits can be taken from this. Towards myself: when a deed pleases me, I can ask what I would say had someone else done it, and ask Allah to show it to me as it is. Towards a person I worry about: speak gently, keep the door open, make du'a, and leave the turning of the heart with Allah. Losing sleep over a child or a friend is no sin. The verse asks only that whoever cares should not be lost as well.",
+            "bn": "এখান থেকে দুটি অভ্যাস নেওয়া যায়। নিজের বেলায়: কোনো কাজ যখন আমার ভালো লাগে, ভাবতে পারি, অন্য কেউ এটা করলে আমি কী বলতাম। আর আল্লাহর কাছে চাইতে পারি, কাজটা আসলে যেমন, তেমনই যেন দেখি। যাকে নিয়ে দুশ্চিন্তা, তার বেলায়: নরম করে বলা, দরজা খোলা রাখা, দোয়া করা, আর অন্তর ফেরানোর ভার আল্লাহর কাছে রাখা। সন্তান বা বন্ধুর চিন্তায় ঘুম হারানো কোনো গুনাহ নয়। আয়াতটি শুধু চায়, যে মানুষটা দরদ করে, সে নিজেও যেন হারিয়ে না যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "35:9": {
     "sections": [
       {

@@ -76261,6 +76261,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat every clear sign and every piece of guidance as a favour from Allah: thank Him for it and act on it, before something else takes its place.",
     "lessonBn": "প্রতিটি স্পষ্ট নিদর্শন আর হেদায়েতের প্রতিটি কথাকে আল্লাহর নিয়ামত জানুন; অন্য কিছু তার জায়গা নেওয়ার আগেই শোকর করুন আর সে অনুযায়ী চলুন।"
+  },
+  "35:8": {
+    "reflectionEn": "The verse asks about a person whose wrong has been made lovely to him, so that he looks at it and sees something good. Then it leaves the question unfinished. The silence sends me two ways. One is inward: if wrong can look right to the one doing it, then my feeling at ease with a deed proves nothing. The other is toward someone I love, who sees beauty where I see harm, however often I have spoken. Allah tells His Prophet ﷺ not to let his soul go out over such people in regrets. He reminds him who guides, and who knows all that they do. So I can speak kindly, pray for them by name, and put down the part that was never mine to carry.",
+    "reflectionBn": "আয়াতটি এমন একজনের কথা তোলে, যার অন্যায় তার চোখে সুন্দর করে দেওয়া হয়েছে। সে সেদিকে তাকায় আর ভালোই দেখে। এরপর প্রশ্নটা অসমাপ্ত রেখেই আয়াত এগিয়ে যায়। সেই নীরবতা আমাকে দুদিকে নিয়ে যায়। একটা পথ নিজের ভেতরে: অন্যায় যে করে, তার কাছেই যদি তা ঠিক মনে হতে পারে, তাহলে কোনো কাজে আমার স্বস্তি পাওয়াটা কিছুই প্রমাণ করে না। আরেকটা পথ আমার কোনো প্রিয় মানুষের দিকে। আমি যেখানে ক্ষতি দেখি, সে দেখে সৌন্দর্য, যতবারই বলি না কেন। এমন মানুষদের জন্য আফসোসে যেন প্রাণ বেরিয়ে না যায়, আল্লাহ তাঁর নবী ﷺ-কে সে কথাই বলেন। মনে করিয়ে দেন, হেদায়েত কে দেন, আর তারা যা করে তার সবটা কে জানেন। তাই আমি নরম গলায় কথা বলতে পারি, নাম ধরে তাদের জন্য দোয়া করতে পারি, আর যে বোঝা কখনো আমার ছিলই না, তা নামিয়ে রাখতে পারি।",
+    "pointsEn": [
+      "Which habit of mine do I defend most quickly, and when did I last ask whether it is actually good?",
+      "Who in my life could tell me that something I am proud of is wrong, and would I let them finish the sentence?",
+      "Whose choices keep me awake, and have I spoken to Allah about that person as often as I have worried about them?",
+      "Where have I treated someone's refusal to change as my own failure?",
+      "Is there anyone I have stopped inviting to good because I decided they will never listen?"
+    ],
+    "pointsBn": [
+      "আমার কোন অভ্যাসের পক্ষে আমি সবচেয়ে তাড়াতাড়ি সাফাই গাই? সেটা আসলেই ভালো কি না, শেষ কবে নিজেকে জিজ্ঞেস করেছি?",
+      "যা নিয়ে আমি গর্ব করি তা যে ভুল, আমার জীবনে কে সে কথা বলতে পারে? আমি কি তাকে কথাটা শেষ করতে দেব?",
+      "কার সিদ্ধান্ত আমার ঘুম কেড়ে নেয়? তাকে নিয়ে যতবার দুশ্চিন্তা করেছি, ততবার কি আল্লাহর কাছে তার কথা বলেছি?",
+      "কারও না বদলানোকে আমি কোথায় নিজের ব্যর্থতা বলে ধরে নিয়েছি?",
+      "এমন কেউ কি আছে, যে কখনোই শুনবে না ধরে নিয়ে আমি তাকে ভালোর দিকে ডাকা ছেড়ে দিয়েছি?"
+    ],
+    "lessonEn": "Do not trust a deed just because it looks good to you, and do not let grief over those who refuse guidance wear you away: convey, pray, and leave guiding to Allah.",
+    "lessonBn": "চোখে ভালো লাগলেই কোনো কাজকে ভালো ধরে নেবেন না। আর যারা হেদায়েত নেয় না, তাদের দুঃখে নিজেকে ক্ষয় করবেন না: পৌঁছে দিন, দোয়া করুন, হেদায়েতের ভার আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 
