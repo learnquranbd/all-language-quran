@@ -2255,6 +2255,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Question, One More Name",
+          "bn": "একই প্রশ্ন, আরও একটি নাম"
+        },
+        "p": [
+          {
+            "en": "Wa-Manata th-thalithata l-ukhra: and Manat, the third, the other. In Arabic these three words have no verb of their own. The verb stands in the verse before, afa-ra'aytum, have you then considered, and Manat is joined to al-Lat and al-'Uzza as something further to be looked at. The reflection on 53:19 describes those two and gathers what is reported about the three idols together. The present reflection stays with what belongs to the third: its name, its place, and the two descriptions that follow it.",
+            "bn": "ওয়া মানাতাস সালিসাতাল উখরা: আর মানাত, তৃতীয়টি, অন্যটি। আরবিতে মাত্র তিনটি শব্দ, নিজস্ব কোনো ক্রিয়াপদ নেই। ক্রিয়াটি আছে আগের আয়াতে, আফারাআইতুম, তোমরা কি ভেবে দেখেছ। লাত ও উযযার সঙ্গে জুড়ে মানাতকেও সামনে আনা হলো, যেন একেও একবার তাকিয়ে দেখা হয়। ৫৩:১৯-এর আলোচনায় ওই দুটির বিবরণ আছে, তিন মূর্তি সম্পর্কে একসঙ্গে যা বর্ণিত তা-ও আছে। এই লেখা থাকবে শুধু তৃতীয়টিকে নিয়ে: তার নাম, তার জায়গা, আর নামের পরে আসা দুটি বিশেষণ।"
+          },
+          {
+            "en": "The sentence also stops short. Al-Qurtubi says something has been left out that the wording itself points to: have you considered these gods, did they benefit or harm, so that they should be partners to Allah? The Muyassar fills the gap in nearly the same words. Al-Baghawi hears the opening as tell us: tell us, you who claim that al-Lat, al-'Uzza and Manat are daughters of Allah. That claim is taken up in 53:21 and 53:22. Here the question is simply left open, and the listener has to supply the answer.",
+            "bn": "বাক্যটি আবার মাঝপথে থেমেও যায়। কুরতুবী বলেন, এখানে কিছু কথা উহ্য আছে, আর শব্দগুলোই সেদিকে ইশারা করে: এই উপাস্যদের কথা ভেবে দেখেছ? এরা কি কোনো উপকার বা ক্ষতি করেছে যে আল্লাহর শরিক হবে? মুয়াসসারও প্রায় একই কথায় ফাঁকটা পূরণ করে। বাগাভীর কাছে শুরুর শব্দটির অর্থ 'আমাদের জানাও': তোমরা যারা দাবি করো লাত, উযযা ও মানাত আল্লাহর কন্যা, আমাদের জানাও। সেই দাবির কথা আসছে ৫৩:২১ ও ৫৩:২২-এ। এখানে প্রশ্নটা খোলাই থাকে, জবাব দেওয়ার ভার শ্রোতার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Manat or Mana'ah",
+          "bn": "মানাত, না মানাআহ"
+        },
+        "p": [
+          {
+            "en": "The name was recited in two ways. Al-Qurtubi lists those who read Mana'ah, with a long vowel and a hamza: Ibn Kathir, Ibn Muhaysin, Humayd, Mujahid, as-Sulami, and al-A'sha from Abu Bakr the transmitter. The rest read Manat without the hamza, and he calls the two forms two dialects. Al-Baghawi names only Ibn Kathir for the longer form and says the general body of readers took the shorter. This is Ibn Kathir the Qur'an reader, not the later commentator whose tafsir is cited further on.",
+            "bn": "নামটি দুভাবে পড়া হয়েছে। কুরতুবী তাঁদের নাম দেন যাঁরা টেনে, হামযাসহ 'মানাআহ' পড়েছেন: ইবন কাসীর, ইবন মুহাইসিন, হুমাইদ, মুজাহিদ, সুলামী, আর বর্ণনাকারী আবু বকরের সূত্রে আ'শা। বাকিরা পড়েছেন হামযা ছাড়া, 'মানাত'। তাঁর মতে এ দুটি আরবদের দুই উপভাষা। বাগাভী লম্বা রূপটির জন্য কেবল ইবন কাসীরের নাম করেন, আর বলেন সাধারণভাবে কারীরা ছোট রূপটিই পড়েছেন। এই ইবন কাসীর কুরআনের কারী। পরে যে তাফসীরকারের কথা আসবে, তিনি ভিন্ন মানুষ।"
+          },
+          {
+            "en": "Behind the two forms lies a small disagreement about how the Arabs spoke. Al-Baghawi supports the shorter form from people's names: the Arabs called men Zayd Manat and 'Abd Manat, and no long vowel was heard in those. Al-Qurtubi mentions the same two names, 'Abd Manat ibn Udd and Zayd Manat ibn Tamim, but says the word is both lengthened and shortened, and he quotes a line by Hawbar al-Harithi in which 'Abd Mana'ah has the long form. Either way the idol meant is the same, and the question asked about it does not change.",
+            "bn": "এই দুই রূপের পেছনে আরবদের মুখের ভাষা নিয়ে ছোট একটা মতভেদ আছে। বাগাভী ছোট রূপের পক্ষে মানুষের নাম থেকে প্রমাণ আনেন। আরবরা নাম রাখত যায়দ মানাত, আবদ মানাত, আর এসব নামে টানা উচ্চারণ শোনা যায়নি। কুরতুবীও দুটি নাম আনেন, আবদ মানাত ইবন উদ্দ ও যায়দ মানাত ইবন তামীম। তবে তিনি বলেন, শব্দটি টেনেও পড়া হয়, না টেনেও। প্রমাণ হিসেবে আনেন হাওবার আল-হারিসীর কবিতার এক পঙ্‌ক্তি, যেখানে 'আবদ মানাআহ' টানা রূপেই আছে। যেভাবেই পড়া হোক, মূর্তি একটিই, আর তাকে নিয়ে প্রশ্নটাও বদলায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Origins for One Name",
+          "bn": "এক নামের তিন উৎস"
+        },
+        "p": [
+          {
+            "en": "Where did the name come from? Al-Qurtubi gives one answer here with the words it is said, naming no one: Manat was so called because people used to pour out blood beside it, seeking nearness to it by that, and Mina was named in the same way for the amount of blood shed there. In his note on the previous verse he reports another, from mana, said when Allah measures a thing out. As-Sa'di gives a third: the idolaters took it from al-Mannan, the Bestower.",
+            "bn": "নামটা এল কোথা থেকে? কুরতুবী এখানে একটি জবাব দেন 'বলা হয়' বলে, কারও নাম না করে। মানুষ এর পাশে রক্ত ঝরিয়ে এর নৈকট্য চাইত, সেখান থেকেই নাম মানাত। মিনার নামও একইভাবে, সেখানে প্রচুর রক্ত প্রবাহিত হয় বলে। আগের আয়াতের আলোচনায় তিনি আরেকটি মত জানান: শব্দটি এসেছে 'মানা' থেকে, যা বলা হয় আল্লাহ কোনো কিছুর পরিমাণ ঠিক করে দিলে। সা'দী দেন তৃতীয় একটি: মুশরিকরা নামটি নিয়েছিল মহাদাতা আল-মান্নান থেকে।"
+          },
+          {
+            "en": "None of them settles the matter here, and the three do not agree. Set side by side, though, they show what may have been hung on one name: sacrifice, destiny and generosity. That observation is ours. As-Sa'di's judgement goes to the root of it. These are names empty of meaning, he says, which the idolaters and their fathers gave to things that neither benefit nor harm, and with them they deceived themselves and others. The reflection on 53:23 follows that argument through, since that verse makes it in so many words.",
+            "bn": "এখানে কেউই বিষয়টির মীমাংসা করেন না, আর তিনটি মত এক জায়গায় মেলেও না। তবু পাশাপাশি রাখলে দেখা যায়, একটিমাত্র নামের সঙ্গে কত কিছু জড়িয়ে থাকতে পারে: কুরবানি, ভাগ্য, দান। এ পর্যবেক্ষণ আমাদের নিজেদের। সা'দীর কথা যায় একেবারে গোড়ায়। তিনি বলেন, এগুলো অর্থশূন্য নাম। মুশরিকরা আর তাদের বাপ-দাদারা এমন জিনিসকে এসব নাম দিয়েছে, যা উপকারও করে না, ক্ষতিও করে না। এ দিয়ে তারা নিজেদের ঠকিয়েছে, অন্যদেরও। ৫৩:২৩ এ যুক্তিটাই খোলাখুলি বলে, তাই বিস্তারিত আছে সেই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pausing on the Last Letter",
+          "bn": "শেষ হরফে থামলে"
+        },
+        "p": [
+          {
+            "en": "A reader who pauses on Manat must decide how it ends, and at-Tabari gives this more room than the idol itself. Some grammarians of Basra said: when you stop, say al-Lat and Manat with the t heard, for there are Arabs who pause that way and say Talhat for Talhah. A grammarian of Kufa stopped on al-Lat with an h. Another of them preferred h for every such word that is not annexed to a following noun, and allowed both h and t for words that are.",
+            "bn": "মানাত শব্দে এসে থামলে শেষটা কেমন শোনাবে? তাবারী মূর্তিটির চেয়ে এ প্রশ্নেই বেশি জায়গা দেন। বসরার কোনো কোনো ব্যাকরণবিদ বলেন, থামলে লাত ও মানাতের শেষে 'ত' শোনা যাবে। কারণ এমন আরবও আছে যারা এভাবেই থামে, তালহাকে বলে 'তালহাত'। কুফার এক ব্যাকরণবিদ লাত শব্দে থামতেন 'হ' দিয়ে। সেখানকারই আরেকজনের মত: এ ধরনের শব্দ পরের বিশেষ্যের সঙ্গে সম্বন্ধে যুক্ত না থাকলে 'হ' দিয়ে থামাই ভালো, আর যুক্ত থাকলে 'হ' ও 'ত' দুটোই চলে।"
+          },
+          {
+            "en": "At-Tabari calls this last view the most widespread usage among the Arabs, while granting that the other has a known basis. Al-Qurtubi reports the readers: al-Kisa'i, Ibn Kathir and Ibn Muhaysin stop with h, following the word's origin, and the rest with t, following the script of the mushaf. Al-Baghawi adds a rule some gave: stop with t where the mushaf writes t, and with h where it writes h. So much care for one letter is not honour paid to an idol. It is care for the Book in which the word is recited.",
+            "bn": "তাবারীর মতে শেষের মতটিই আরবদের মধ্যে সবচেয়ে প্রচলিত, তবে অন্যটিরও পরিচিত ভিত্তি আছে বলে তিনি মানেন। কুরতুবী জানান কারীদের কথা। কিসাঈ, ইবন কাসীর ও ইবন মুহাইসিন শব্দের মূল ধরে থামেন 'হ' দিয়ে। বাকিরা মুসহাফের লিপি মেনে থামেন 'ত' দিয়ে। বাগাভী কারও কারও দেওয়া একটি নিয়মও যোগ করেন: মুসহাফে যেখানে 'ত' লেখা সেখানে 'ত', যেখানে 'হ' লেখা সেখানে 'হ'। একটা হরফ নিয়ে এত যত্ন মূর্তির সম্মানে নয়। যত্নটা সেই কিতাবের জন্য, যার ভেতরে শব্দটি তিলাওয়াত হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On the Way to Madinah",
+          "bn": "মদিনার পথে কোথাও"
+        },
+        "p": [
+          {
+            "en": "Several reports put Manat between Makkah and Madinah. Qatadah, in at-Tabari, says it was at Qudayd. Ibn Zayd says it was a house at al-Mushallal. Ibn Kathir joins the two, at al-Mushallal near Qudayd, and quotes Ibn Ishaq that this was towards the sea coast. Yet at-Tabari also records, from a Basran scholar of Arabic speech, a quite different view: all three were idols of stone that stood inside the Ka'bah, and people worshipped them. Al-Baghawi repeats it from some whom he does not name. Neither of the two chooses between these accounts.",
+            "bn": "কয়েকটি বর্ণনায় মানাতের জায়গা মক্কা ও মদিনার মাঝখানে। তাবারীতে কাতাদার কথা: এটা ছিল কুদাইদে। ইবন যায়দ বলেন, এটা ছিল মুশাল্লালের একটি ঘর। ইবন কাসীর দুটোকে মিলিয়ে দেন: কুদাইদের কাছে মুশাল্লালে। ইবন ইসহাকের সূত্রে তিনি জানান, জায়গাটা ছিল সমুদ্র উপকূলের দিকে। অথচ তাবারী আরবি ভাষার এক বসরী পণ্ডিতের কাছ থেকে একেবারে ভিন্ন মতও লিখে রাখেন: তিনটিই ছিল পাথরের মূর্তি, ছিল কাবার ভেতরে, আর লোকে এদের পূজা করত। বাগাভীও কথাটা আনেন, তবে কার কথা তা বলেন না। দুজনের কেউই এসব বর্ণনার মধ্যে কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "Its people are named just as variously. Qatadah, in al-Baghawi, says Khuza'ah, and Ibn Zayd says Banu Ka'b. Ad-Dahhak calls it an idol of Hudhayl and Khuza'ah that the people of Makkah worshipped. Al-Qurtubi quotes the dictionary as-Sihah for Hudhayl and Khuza'ah, while Ma'arif al-Qur'an says Banu Hilal. Ibn Kathir has Khuza'ah, al-Aws and al-Khazraj. Several clans may have honoured it at once, but the commentators do not say that, so the lists are left as they stand. How it was removed, and by whom, is reported in two ways under 53:19.",
+            "bn": "মানাত কাদের ছিল, সে জবাবও একেকজনের একেক রকম। বাগাভীতে কাতাদা বলেন খুযাআর, ইবন যায়দ বলেন বনু কা'বের। দাহহাকের কথায় এটা হুযায়ল ও খুযাআর মূর্তি, মক্কাবাসী এর পূজা করত। কুরতুবী 'আস-সিহাহ' অভিধান থেকে আনেন হুযায়ল ও খুযাআর নাম, আর মাআরিফুল কুরআন বলে বনু হিলাল। ইবন কাসীরের তালিকায় খুযাআ, আওস ও খাযরাজ। হতে পারে একাধিক গোত্র একসঙ্গে একে সম্মান করত। কিন্তু তাফসীরকাররা সে কথা বলেন না, তাই তালিকাগুলো যেমন আছে তেমনই রইল। কীভাবে এটা সরানো হয়, কার হাতে, তার দুই রকম বর্ণনা আছে ৫৩:১৯-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Ansar Once Revered",
+          "bn": "আনসার একসময় যাকে মানতেন"
+        },
+        "p": [
+          {
+            "en": "The closest look at those who honoured Manat comes from 'A'ishah (RA). Al-Baghawi brings her words about the Ansar into his note on this verse: they used to enter ihram for Manat, which stood opposite Qudayd. In Sahih al-Bukhari (4861) she says that they and Ghassan did so before they accepted Islam, and that men of the Ansar told the Prophet ﷺ they used not to walk between as-Safa and al-Marwah, out of reverence for Manat. Her report explains 2:158, and the reflection on that verse takes it up. It does not tell why this verse was revealed.",
+            "bn": "মানাতকে যাঁরা সম্মান করতেন, তাঁদের সবচেয়ে কাছ থেকে দেখা যায় আয়েশা (রাঃ)-এর বর্ণনায়। বাগাভী এ আয়াতের আলোচনাতেই আনসার সম্পর্কে তাঁর কথা আনেন: তাঁরা মানাতের নামে ইহরাম বাঁধতেন, আর সেটা ছিল কুদাইদের বরাবর। সহীহ বুখারীতে (৪৮৬১) তিনি বলেন, ইসলাম গ্রহণের আগে আনসার ও গাসসান গোত্র এমন করত। আনসারের কয়েকজন নবী ﷺ-কে জানান, মানাতের সম্মানে তাঁরা সাফা ও মারওয়ার মাঝে হাঁটতেন না। বর্ণনাটি ২:১৫৮-এর ব্যাখ্যা, সেই আয়াতের আলোচনায় এটি এসেছে। এই আয়াত কেন নাযিল হলো, সে কথা এতে নেই।"
+          },
+          {
+            "en": "It is worth staying with for one reason. The people who once honoured Manat are the same people who became the Ansar, the Helpers of the Messenger ﷺ. What they had revered did not fix what they could become. And when the old reverence had left a question behind, they did not hide it; they brought it to him and told him what they used to do. An answer came down, and the Muslims walked between the two hills with him. Anyone who carries a habit from an earlier life into a new one can take courage from that.",
+            "bn": "বর্ণনাটির কাছে একটু থামার কারণ আছে। একসময় যাঁরা মানাতকে সম্মান করতেন, তাঁরাই পরে হলেন আনসার, রাসূলুল্লাহ ﷺ-এর সাহায্যকারী। আগে কাকে মানতেন, তা দিয়ে তাঁদের ভবিষ্যৎ বাঁধা পড়ে যায়নি। পুরোনো সেই সম্মান যখন মনে একটা প্রশ্ন রেখে গেল, তাঁরা তা লুকাননি। নবীজি ﷺ-এর কাছে এসে খুলে বলেছেন, আগে কী করতেন। জবাব নাযিল হলো, আর মুসলিমরা তাঁর সঙ্গে দুই পাহাড়ের মাঝে হাঁটলেন। জীবনের আগের অধ্যায়ের কোনো অভ্যাস যিনি নতুন অধ্যায়ে বয়ে এনেছেন, তিনি এখান থেকে সাহস পেতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Can a Third Be Other",
+          "bn": "তৃতীয়কে কি 'অন্যটি' বলে"
+        },
+        "p": [
+          {
+            "en": "Two descriptions follow the name, and the second is a puzzle. Ath-thalithah, the third, is simple: al-Baghawi says it describes Manat, third after the two idols in the order of mention. Al-ukhra, the other, is harder. Al-Baghawi and al-Qurtubi both say that the Arabs do not use it of a third; it describes a second. The usual order would be the first, the other, and only then a third. Yet here the third itself is called other, and the commentators ask why.",
+            "bn": "নামের পরে আসে দুটি বিশেষণ, আর দ্বিতীয়টি নিয়েই ধাঁধা। 'সালিসা', তৃতীয়, কথাটা সহজ। বাগাভী বলেন, এটি মানাতের বিশেষণ: উল্লেখের ক্রমে আগের দুই মূর্তির পরে এর স্থান তৃতীয়। কঠিন হলো 'উখরা', অন্যটি। বাগাভী ও কুরতুবী দুজনেই বলেন, আরবরা তৃতীয় কিছুর বেলায় 'উখরা' বলে না, বলে দ্বিতীয়টির বেলায়। আগে প্রথমটি, তারপর অন্যটি, তারও পরে তৃতীয়টি। অথচ এখানে তৃতীয়টিকেই বলা হলো 'অন্যটি'। কেন, সে প্রশ্নই তোলেন তাফসীরকাররা।"
+          },
+          {
+            "en": "Both commentators pass on two answers. Al-Khalil said the word was chosen to agree with the ends of the verses, as in 20:18, ma'aribu ukhra, other uses, where the text does not say ukhar. The endings around this verse can be heard for oneself: al-kubra, al-'uzza, al-ukhra, al-untha, diza. The other answer, which al-Qurtubi credits to al-Husayn ibn al-Fadl, is that the words are to be understood in a different order: have you considered al-Lat, and al-'Uzza the other, and Manat the third?",
+            "bn": "দুজনেই দুটি জবাব পৌঁছে দেন। খলীলের মতে, আয়াতের শেষ ধ্বনির সঙ্গে মিল রাখতেই শব্দটি এসেছে। যেমন ২০:১৮-এ আছে 'মাআরিবু উখরা', আরও নানা কাজ, সেখানে 'উখার' বলা হয়নি। আশপাশের আয়াতের শেষগুলো পড়লে নিজের কানেই মিলটা ধরা পড়ে: আল-কুবরা, আল-উযযা, আল-উখরা, আল-উনসা, দীযা। অন্য জবাবটি কুরতুবী দেন হুসাইন ইবনুল ফাদলের নামে। তাঁর মতে শব্দের ক্রম আগে-পরে করে বুঝতে হবে: তোমরা কি ভেবে দেখেছ লাতকে, অন্যটি অর্থাৎ উযযাকে, আর তৃতীয়টি মানাতকে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Behind the Two, or Before",
+          "bn": "দুটির পরে, না আগে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds one more explanation, again with it is said. The idolaters ranked Manat after al-Lat and al-'Uzza in veneration, so the wording follows their own order. Then he recalls something he had related under the previous verse, that Manat came first and the other two were taken up after it, and for that reason, he says, it was put first in their veneration. The two statements pull in different directions. He sets them next to each other and closes with: and Allah knows best.",
+            "bn": "কুরতুবী আরও একটি ব্যাখ্যা যোগ করেন, এবারও 'বলা হয়' বলে। মুশরিকদের কাছে সম্মানের ক্রমে মানাত ছিল লাত ও উযযার পরে, তাই কথাটা তাদের সাজানো ক্রমেই চলেছে। তারপর তিনি মনে করিয়ে দেন আগের আয়াতে বলা একটি কথা: মানাতই ছিল সবার আগে, বাকি দুটি গ্রহণ করা হয় তার পরে। তিনি বলেন, এ কারণে তাদের সম্মানেও মানাত ছিল প্রথমে। দুটি কথা দুদিকে টানে। তিনি দুটোকেই পাশাপাশি রাখেন, আর শেষ করেন এই বলে: আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Nor does third mean that there were only three. Ibn Kathir says Arabia had other houses honoured like the Ka'bah, and that these three are named because they were better known. From Ibn Ishaq he lists several: Dhu l-Khalasah at Tabalah, Fals in the two mountains of Tayyi', Riyam in San'a', Ruda', and Dhu l-Ka'abat at Sindad. Few readers today would recognise one of them. The count could have run on to a fourth and a tenth, and the question in the verse would have been the same for each.",
+            "bn": "তৃতীয় বলা মানে এ-ও নয় যে মূর্তি ছিল মোটে তিনটি। ইবন কাসীর বলেন, আরবে কাবার মতো সম্মান পাওয়া আরও ঘর ছিল, এই তিনটির নাম এসেছে বেশি প্রসিদ্ধ বলে। ইবন ইসহাকের সূত্রে তিনি কয়েকটির নাম দেন: তাবালায় যুল খালাসা, তাঈ গোত্রের দুই পাহাড়ে ফালস, সানআয় রিয়াম, রুদা, আর সিনদাদে যুল কাআবাত। আজকের খুব কম পাঠকই এর একটিও চিনবেন। গোনা চলতে পারত চতুর্থ, এমনকি দশম পর্যন্ত। প্রতিটির বেলায় আয়াতের প্রশ্ন একই থাকত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One More Adds Nothing",
+          "bn": "আরও একটি, তবু শূন্য"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here gives a saying of the Prophet ﷺ about Manat itself. A general report, not attached to this verse, shows how easily one object replaced another. Abu Raja' al-'Utaridi begins it, in Sahih al-Bukhari (4376), before going on to other memories: \"We used to worship stones, and when we found a better stone than the first one, we would throw the first one and take the latter, but if we could not get a stone then we would collect some earth (i.e. soil) and then bring a sheep and milk that sheep over it, and perform the Tawaf around it.\"",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই খোদ মানাত সম্পর্কে নবী ﷺ-এর কোনো বাণী আনে না। তবে একটি সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে যুক্ত নয়, যাতে দেখা যায় এক বস্তুর জায়গায় কত সহজে আরেকটি আসত। সহীহ বুখারীতে (৪৩৭৬) আবু রাজা আল-উতারিদী পরে অন্য স্মৃতির কথাও বলেন, তবে শুরু করেন এভাবে: \"আমরা পাথরের পূজা করতাম। তার চেয়ে ভালো কোনো পাথর পেলে আগেরটা ফেলে দিয়ে অন্যটা নিতাম। পাথর না পেলে এক স্তূপ মাটি জড়ো করতাম, তারপর ভেড়া এনে তার উপর দুধ দোহাতাম, তারপর তা ঘিরে তাওয়াফ করতাম।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "This needs saying plainly. The verse questions a worship practised among the Arabs of the Prophet's ﷺ time. It describes what it describes, and it licenses nothing against any living person or community: not against anyone whose clan is named in these old reports, and not against the followers of any religion today. The clans are mentioned here only as the commentators mention them, and two of them, al-Aws and al-Khazraj, are honoured among Muslims as the Ansar. The verse asks a question. It gives no one an order to carry out.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি প্রশ্ন তোলে নবী ﷺ-এর যুগের আরবদের মধ্যে চালু এক পূজা নিয়ে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এতে কোনো কিছুর অনুমতি নেই। পুরোনো এসব বর্ণনায় যাঁদের গোত্রের নাম এসেছে তাঁদের বিরুদ্ধে নয়, আজকের কোনো ধর্মের অনুসারীর বিরুদ্ধেও নয়। গোত্রগুলোর নাম এখানে এসেছে শুধু তাফসীরকাররা নিয়েছেন বলে। আর তাদেরই দুটি, আওস ও খাযরাজ, মুসলিমদের কাছে আনসার নামে সম্মানিত। আয়াতটি প্রশ্ন করে, কাউকে কোনো হুকুম পালনের ভার দেয় না।"
+          },
+          {
+            "en": "So the question can be taken home. When one support gives way, the usual move is to stand another beside it: a new contact, a larger saving, someone else's approval. Using such means is no fault, and it is not idol worship. The trouble begins when the heart expects from them what only Allah gives. Then a third is added to two, and the sum has not changed. The verse asks me to stop counting and look: has any of these ever helped or harmed by itself? The One who does has no second beside Him, and no third.",
+            "bn": "প্রশ্নটা তাই নিজের ঘরেও নিয়ে আসা যায়। একটা ভরসা নড়ে গেলে আমরা সাধারণত পাশে আরেকটা দাঁড় করাই: নতুন কোনো পরিচিত লোক, আরেকটু বেশি সঞ্চয়, অন্য কারও বাহবা। এসব উপায় কাজে লাগানো দোষের নয়, মূর্তিপূজাও নয়। গোলমাল বাধে তখন, যখন মন এদের কাছে এমন কিছু আশা করে যা কেবল আল্লাহই দেন। তখন দুইয়ের সঙ্গে তৃতীয় যোগ হয়, যোগফল বদলায় না। আয়াতটি আমাকে গোনা থামিয়ে তাকাতে বলে: এদের কেউ কি কখনো নিজের ক্ষমতায় উপকার বা ক্ষতি করেছে? যিনি করেন, তাঁর পাশে দ্বিতীয় কেউ নেই, তৃতীয়ও নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "53:21": {
     "sections": [
       {

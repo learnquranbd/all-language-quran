@@ -75343,6 +75343,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let every gift and closeness you have been given make you more careful and more thankful, and measure only yourself by it, never anyone else.",
     "lessonBn": "যা কিছু নিয়ামত আর নৈকট্য পেয়েছেন, তা আপনাকে আরও সাবধান আর কৃতজ্ঞ করুক। এই মাপকাঠিতে শুধু নিজেকেই মাপুন, অন্য কাউকে নয়।"
+  },
+  "53:20": {
+    "reflectionEn": "The question began a verse earlier: have you considered these? Now one more name joins the list, and the wording rests on it: the third, the other. People once entered their pilgrimage in the name of Manat. Yet the verse grants it no quality and no story. It only counts it. Two helpless things and then a third, and the sum of their help has not moved. I know the habit in smaller forms. When one support gives way, I hurry to stand another beside it, and I call that being careful. This verse asks me to stop adding and look. Which of them has ever helped or harmed by itself? Then I can carry my need to the One who has no second beside Him, and no third.",
+    "reflectionBn": "প্রশ্নটা শুরু হয়েছিল আগের আয়াতেই: এদের কথা ভেবে দেখেছ কি? এবার তালিকায় যোগ হলো আরও একটি নাম, আর কথাটা তার উপর এসে একটু থামে: তৃতীয়টি, অন্যটি। একসময় মানুষ মানাতের নামে ইহরাম বাঁধত। অথচ আয়াত তার কোনো গুণ বলে না, কোনো কাহিনিও না। শুধু গুনে যায়। দুটি অসহায় বস্তুর পাশে বসল তৃতীয় একটি, কিন্তু সাহায্যের ঘর যেমন শূন্য ছিল তেমনই রইল। ছোট ছোট চেহারায় এই অভ্যাস আমারও চেনা। একটা ভরসা নড়ে উঠলে আমি তাড়াহুড়া করে পাশে আরেকটা দাঁড় করাই, আর নিজেকে বোঝাই যে এটাই সাবধানতা। আয়াতটি আমাকে যোগ করা থামিয়ে তাকাতে বলে। এদের কোনটি কবে নিজে থেকে উপকার বা ক্ষতি করেছে? তারপর আমার প্রয়োজন নিয়ে যেতে পারি তাঁর কাছে, যাঁর পাশে দ্বিতীয় কেউ নেই, তৃতীয়ও নেই।",
+    "pointsEn": [
+      "When something I relied on last failed me, did I turn to Allah, or only look for a replacement?",
+      "If I listed the things I feel I could not manage without, what could each of them really do for me by itself?",
+      "Which habit from an earlier part of my life still makes me hesitate over something good, and whom could I honestly ask about it?",
+      "Is there anything I honour mainly because it is old, or because everyone around me honours it?",
+      "Do I look down on people for what they once were, or leave room for what they may become?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন ভরসার কোনো কিছু আমাকে হতাশ করেছে, আমি কি আল্লাহর দিকে ফিরেছি, নাকি শুধু তার বদলি খুঁজেছি?",
+      "যা যা ছাড়া চলবে না বলে মনে হয়, সেগুলোর তালিকা করলে দেখা যাবে কোনটি নিজের ক্ষমতায় আমার জন্য আসলে কী করতে পারে?",
+      "জীবনের আগের কোনো অধ্যায়ের কোন অভ্যাস আজও ভালো কাজে আমাকে দ্বিধায় ফেলে? কার কাছে গিয়ে তা খোলাখুলি জিজ্ঞেস করতে পারি?",
+      "এমন কিছু কি আছে, যাকে আমি সম্মান করি মূলত পুরোনো বলে, কিংবা আশপাশের সবাই করে বলে?",
+      "মানুষ একসময় যা ছিল, তা ধরে কি আমি তাকে ছোট করি, নাকি সে যা হতে পারে তার জন্য জায়গা রাখি?"
+    ],
+    "lessonEn": "When one support fails you, do not simply stand another beside it: ask what any of them can give by itself, and take your need to Allah alone.",
+    "lessonBn": "একটি ভরসা ভেঙে গেলে শুধু আরেকটি এনে পাশে দাঁড় করাবেন না। ভেবে দেখুন নিজের ক্ষমতায় কে কী দিতে পারে, আর প্রয়োজন নিয়ে যান একমাত্র আল্লাহর কাছে।"
   }
 };
 
