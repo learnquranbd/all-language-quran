@@ -73123,6 +73123,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When something goes wrong, look honestly for your own part, turn back and mend it, trust Allah's wisdom, and never tell a person in pain that it came from them.",
     "lessonBn": "কিছু বিগড়ে গেলে সৎভাবে নিজের অংশটুকু খুঁজুন, ফিরে আসুন, শুধরে নিন, আল্লাহর হিকমতে ভরসা রাখুন। আর কষ্টে থাকা কাউকে কখনো বলবেন না যে এটা তার নিজের কারণেই হয়েছে।"
+  },
+  "4:56": {
+    "reflectionEn": "This is one of the hardest verses to read slowly. People who kept refusing Allah's verses are driven into a fire, and their skins are given back again and again, so that the punishment does not fade. I do not need to picture more than the verse says; it already says enough to make me put my excuses down. And I notice where I am standing when I hear it. I can still breathe, listen and turn back, and the very next verse opens onto gardens and shade. No living person is named here, so I have no right to hand this warning to someone else. Its first question is for me: when Allah's words reached me today, what did I do with them?",
+    "reflectionBn": "ধীরে ধীরে পড়তে গেলে সবচেয়ে কঠিন লাগে যে আয়াতগুলো, এটি তার একটি। যারা আল্লাহর আয়াত বারবার ফিরিয়ে দিয়েছে, তাদের আগুনে ঢোকানো হবে। তাদের চামড়া বারবার নতুন করে দেওয়া হবে, যেন শাস্তি ফিকে না হয়। আয়াত যতটুকু বলেছে, তার বেশি কল্পনা করার দরকার আমার নেই। নিজের অজুহাতগুলো নামিয়ে রাখার জন্য এটুকুই যথেষ্ট। আর আমি খেয়াল করি, কথাটা শুনছি কোথায় দাঁড়িয়ে। আমি এখনো শ্বাস নিচ্ছি, শুনতে পাচ্ছি, ফিরে আসতে পারি। ঠিক পরের আয়াতেই আছে জান্নাত আর ছায়ার কথা। জীবিত কারও নাম এখানে নেই, তাই এ সতর্কবাণী অন্য কারও হাতে ধরিয়ে দেওয়ার অধিকার আমার নেই। এর প্রথম প্রশ্ন আমাকেই: আজ আল্লাহর কথা যখন আমার কাছে পৌঁছাল, আমি তা নিয়ে কী করলাম?",
+    "pointsEn": [
+      "Which verse have I heard many times and answered each time with the same delay?",
+      "When a warning like this is read, do I think first of myself or of someone I disagree with?",
+      "What small act of giving, or what kind word, could I put between myself and the Fire today?",
+      "Do I speak of the Hereafter to my family with the Qur'an's own restraint, or with details I have added to frighten them?",
+      "If I believe the way back is open while I live, what am I still waiting for?"
+    ],
+    "pointsBn": [
+      "কোন আয়াতটি আমি বহুবার শুনেছি, আর প্রতিবারই 'পরে দেখব' বলে রেখে দিয়েছি?",
+      "এমন সতর্কবাণী পড়া হলে আগে কি নিজের কথা মনে আসে, নাকি যার সঙ্গে আমার মতের অমিল তার কথা?",
+      "আজ ছোট কোন দান বা কোন ভালো কথা আমি নিজের আর আগুনের মাঝখানে রাখতে পারি?",
+      "পরিবারের কাছে আখিরাতের কথা বলার সময় আমি কি কুরআনের সংযম মেনে চলি, নাকি ভয় দেখাতে নিজে থেকে কিছু জুড়ে দিই?",
+      "বেঁচে থাকা পর্যন্ত ফেরার পথ খোলা, এ কথা বিশ্বাস করলে আমি এখনো কিসের অপেক্ষায় আছি?"
+    ],
+    "lessonEn": "Let this warning reach you before anyone else: answer Allah's verses while you can still answer, guard yourself with small good deeds, and leave every other person's end to Him.",
+    "lessonBn": "এ সতর্কবাণী আগে নিজের জন্য শুনুন: সাড়া দেওয়ার সময় থাকতেই আল্লাহর আয়াতে সাড়া দিন, ছোট ছোট নেক আমলে নিজেকে বাঁচান, আর অন্যের পরিণতি আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 

@@ -5607,6 +5607,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:56": {
+    "sections": [
+      {
+        "h": {
+          "en": "From One Group to a Rule",
+          "bn": "একটি দল থেকে সবার নিয়মে"
+        },
+        "p": [
+          {
+            "en": "In 4:55 people heard the truth and divided. Some believed, some were averse, and the verse ended by saying that Hell is sufficient as a blaze. Now that blaze is described: inna alladhina kafaru bi-ayatina, indeed those who disbelieve in Our verses. In twenty Arabic words the verse gives a warning, a picture, a reason and two names of Allah. Ma'arif al-Qur'an, which explains it together with 4:57, notes the wider scope: particular believers and disbelievers were mentioned before, and what follows is stated as a universal rule.",
+            "bn": "৪:৫৫ আয়াতে মানুষ সত্য শুনে দুই ভাগ হয়ে গিয়েছিল। কেউ ঈমান আনল, কেউ মুখ ফিরিয়ে নিল। আয়াতটি শেষ হয়েছিল এ কথায় যে জ্বলন্ত আগুন হিসেবে জাহান্নামই যথেষ্ট। এবার সেই আগুনের বর্ণনা আসছে: ইন্নাল্লাযীনা কাফারূ বিআয়াতিনা, যারা আমার আয়াতসমূহ অস্বীকার করেছে। আরবি বিশটি শব্দে আছে সতর্কবাণী, দৃশ্য, কারণ আর আল্লাহর দুটি নাম। মাআরিফুল কুরআন আয়াতটি ৪:৫৭-এর সঙ্গে মিলিয়ে ব্যাখ্যা করে। সেখানে বলা হয়েছে, আগে নির্দিষ্ট কিছু মুমিন ও কাফিরের কথা ছিল, এখন আসছে সবার জন্য সাধারণ নিয়ম।"
+          },
+          {
+            "en": "At-Tabari calls the verse a wa'id, a warning from Allah, to those who persisted in denying what He sent down to Muhammad ﷺ. He mentions those from the Children of Israel who did so, and with them every other kind of denier. His word for persisted is aqamu, they stayed and settled. The verse itself names no nation; it describes what people did with Allah's verses. As this article reads at-Tabari, his word points to a refusal someone has made a home in, which is different from a question honestly asked.",
+            "bn": "তাবারী আয়াতটিকে বলেন ওয়াঈদ, আল্লাহর পক্ষ থেকে সতর্কবাণী। এটি তাদের জন্য, যারা মুহাম্মাদ ﷺ-এর উপর নাযিল হওয়া বিষয়কে অস্বীকার করার উপর অটল থেকেছে। বনী ইসরাঈলের মধ্যে যারা তা করেছে, তিনি তাদের কথা বলেন, সঙ্গে বলেন অন্য সব অস্বীকারকারীর কথাও। অটল থাকা বোঝাতে তাঁর শব্দটি আকামূ, অর্থাৎ থেকে গেছে, গেড়ে বসেছে। আয়াত নিজে কোনো জাতির নাম নেয়নি। আল্লাহর আয়াতের সঙ্গে মানুষ কী করেছে, সে কথাই বলেছে। এ লেখার পাঠে তাবারীর শব্দটি এমন অস্বীকারের দিকে ইশারা করে, যেখানে কেউ ঘর বেঁধে ফেলেছে। সৎ মনে করা প্রশ্ন তা থেকে আলাদা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Evidence Offered and Refused",
+          "bn": "দলিল এসেছিল, ফেরানো হলো"
+        },
+        "p": [
+          {
+            "en": "What was it that they refused? At-Tabari explains Our verses as the verses of Allah's revelation and the inspired words of His Book, and adds that these are His signs and proofs that Muhammad ﷺ is truthful. The Muyassar gloss runs along the same line: verses, revelation, signs and proofs. So an ayah is two things at once in this explanation, something recited and something that proves. To push it away is to turn down the evidence together with the message, after both have been placed in one's hands.",
+            "bn": "তারা আসলে কী ফিরিয়ে দিয়েছিল? তাবারীর ব্যাখ্যায় 'আমার আয়াতসমূহ' হলো আল্লাহর নাযিল করা আয়াত, তাঁর কিতাবের ওহী। তিনি যোগ করেন, এগুলোই মুহাম্মাদ ﷺ-এর সত্যতার উপর আল্লাহর নিদর্শন ও দলিল। মুয়াসসারও একই ধারায় চলে: আয়াত, ওহী, নিদর্শন, দলিল। এ ব্যাখ্যায় আয়াত তাই একসঙ্গে দুটি জিনিস, যা তিলাওয়াত করা হয় আবার যা প্রমাণও করে। তাকে ঠেলে দেওয়া মানে বার্তার সঙ্গে দলিলটাও ফিরিয়ে দেওয়া, অথচ দুটোই হাতে তুলে দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "Sawfa nuslihim naran, We will drive them into a fire. Ibn Kathir describes an entry that surrounds the whole of their bodies, and as-Sa'di a fire great in its fuel and intense in its heat. The same root stands near the beginning of this surah, in 4:10, where those who wrongfully consume the property of orphans are warned of a blaze. That earlier warning speaks of a wrong done with money. A believer who reads 4:56 as a verse about other people has already passed one, in the same surah, that asks about his own hands.",
+            "bn": "সাওফা নুসলীহিম নারা, আমি তাদের আগুনে প্রবেশ করাব। ইবন কাসীর এমন প্রবেশের কথা বলেন, যা তাদের গোটা দেহকে ঘিরে ফেলে। সা'দী বলেন এমন আগুনের কথা, যার জ্বালানি বিপুল, তাপ প্রচণ্ড। একই ধাতুর শব্দ আছে এ সূরার শুরুর দিকে, ৪:১০ আয়াতে। সেখানে জ্বলন্ত আগুনের সতর্কবাণী তাদের জন্য, যারা অন্যায়ভাবে এতিমের সম্পদ খায়। সেটা টাকাপয়সার অন্যায়ের কথা। যে মুমিন ৪:৫৬ পড়ে ভাবেন এ তো অন্যদের আয়াত, তিনি একই সূরায় এমন এক আয়াত পেরিয়ে এসেছেন, যা তাঁর নিজের হাতের হিসাব চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Time, Without a Pause",
+          "bn": "যতবার, ততবারই"
+        },
+        "p": [
+          {
+            "en": "Kullama nadijat juluduhum, every time their skins are roasted through. Al-Qurtubi notes that the verb nadija is said of a thing that has been cooked or ripened fully, and that Arabs call a person of firm judgement nadij ar-ra'y, ripe in opinion. Al-Baghawi, as-Sa'di and the Muyassar all gloss the word here with a plainer verb: burned. None of them lingers over the picture. They give the meaning a reader needs and move on, and that too is worth learning.",
+            "bn": "কুল্লামা নাদিজাত জুলূদুহুম, যতবার তাদের চামড়া পুড়ে যাবে। কুরতুবী জানান, নাদিজা ক্রিয়াটি এমন জিনিসের বেলায় বলা হয় যা পুরোপুরি সিদ্ধ হয়েছে বা পেকেছে। যার বিচারবুদ্ধি পোক্ত, আরবরা তাকে বলে নাদীজুর রায়, পাকা মতের মানুষ। বাগাভী, সা'দী ও মুয়াসসার এখানে শব্দটির অর্থ করেন আরও সহজ এক ক্রিয়ায়: পুড়ে গেল। তাঁদের কেউই দৃশ্যটির উপর দাঁড়িয়ে থাকেন না। পাঠকের যতটুকু অর্থ দরকার, ততটুকু দিয়ে এগিয়ে যান। এই আদবটাও শেখার মতো।"
+          },
+          {
+            "en": "The weight falls on kullama, every time. Ibn Kathir says that with these words Allah tells of the lasting nature of their punishment, and the Muyassar says the skins are exchanged so that it continues. Al-Qurtubi cites a verse with the same opening word, 17:97: kullama khabat zidnahum sa'ira, every time it subsides, We increase for them blazing fire. In both, the small word kullama closes the gap where relief could have entered.",
+            "bn": "সব ভার গিয়ে পড়ে কুল্লামা শব্দটির উপর: যতবার। ইবন কাসীর বলেন, এ কথাগুলো দিয়ে আল্লাহ তাদের শাস্তির স্থায়িত্বের খবর দিচ্ছেন। মুয়াসসার বলে, চামড়া বদলে দেওয়া হয় যেন শাস্তি চলতে থাকে। একই শব্দে শুরু হওয়া আরেকটি বাক্য কুরতুবী আনেন ১৭:৯৭ থেকে: কুল্লামা খাবাত যিদনাহুম সাঈরা, যখনই তা নিস্তেজ হবে, আমি তাদের জন্য আগুন বাড়িয়ে দেব। যে ফাঁক দিয়ে স্বস্তি ঢুকতে পারত, দুই জায়গাতেই ছোট্ট কুল্লামা শব্দটি তা বন্ধ করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question About Justice",
+          "bn": "প্রশ্নটা ইনসাফের"
+        },
+        "p": [
+          {
+            "en": "Baddalnahum juludan ghayraha, We replace them with other skins. At-Tabari stops here to let a questioner speak. If someone may be punished in a skin he did not have in this world, could his body and soul be exchanged too? Then those in the Fire would no longer be the people who were warned. Al-Qurtubi meets the same difficulty from someone attacking the Qur'an: how can a skin be punished that never disobeyed? Al-Baghawi raises it as well. It is a question about fairness, and the commentators answered it instead of silencing it.",
+            "bn": "বাদ্দালনাহুম জুলূদান গাইরাহা, আমি তাদের অন্য চামড়া বদলে দেব। এখানে তাবারী থামেন, একজন প্রশ্নকারীকে কথা বলতে দেন। দুনিয়ায় যে চামড়া ছিল না, তাতে যদি কাউকে শাস্তি দেওয়া যায়, তবে কি তার দেহ আর রূহও বদলানো যায়? তাহলে তো যাদের সতর্ক করা হয়েছিল, আগুনে তারা আর থাকল না। কুরতুবী একই আপত্তি শোনেন কুরআনকে আঘাত করতে চাওয়া লোকের মুখে: যে চামড়া কখনো নাফরমানি করেনি, তার শাস্তি হয় কীভাবে? বাগাভীও প্রশ্নটি তোলেন। প্রশ্নটা ইনসাফের। তাফসীরকারেরা প্রশ্নকারীকে চুপ করিয়ে দেননি, জবাব দিয়েছেন।"
+          },
+          {
+            "en": "One answer is that the skin is not the one being punished. At-Tabari reports it from a group: pain reaches the person, who is something other than skin and flesh, and the skin burns only so that pain may reach him. Al-Qurtubi gives this as his reply to the objector, since it is souls that feel and know. He finds support in the grammar. The verse says li-yadhuqu, so that they may taste; had the skins been meant, he says, the form would have been li-yadhuqna. Al-Baghawi passes on the same kind of argument.",
+            "bn": "একটি জবাব হলো, শাস্তি আসলে চামড়ার নয়। তাবারী একদল আলেমের এ মত জানান: ব্যথা পৌঁছায় মানুষটির কাছে, আর সে চামড়া-মাংস থেকে আলাদা কিছু। চামড়া পোড়ে শুধু তার কাছে ব্যথা পৌঁছানোর জন্য। আপত্তিকারীকে কুরতুবী এ জবাবই দেন, কারণ অনুভব করে আর জানে তো নফস। ভাষা থেকেও তিনি সমর্থন খুঁজে পান। আয়াতে আছে লিয়াযূকূ, যেন 'তারা' আস্বাদন করে। তিনি বলেন, চামড়া উদ্দেশ্য হলে শব্দটি হতো লিয়াযুকনা। বাগাভীও এ ধরনের যুক্তি তুলে ধরেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Jeweller and the Ring",
+          "bn": "স্যাকরা আর আংটি"
+        },
+        "p": [
+          {
+            "en": "A second answer keeps the same skin throughout. Others, in at-Tabari, hold that skin and flesh do feel, and that other skins means skins no longer burned: the first ones, made new. They compare it to what Arabs say to a jeweller: make me another ring from this ring. He breaks it and shapes it again, and people call it another, though it is the first. Al-Baghawi puts this answer first. Al-Qurtubi relays it too, and sets beside it 14:48, where the earth is replaced by another earth, which he takes to be this same earth with its features changed.",
+            "bn": "দ্বিতীয় জবাবে চামড়া আগাগোড়া একই থাকে। তাবারীর বর্ণনায় অন্যরা বলেন, চামড়া আর মাংসও ব্যথা পায়। 'অন্য চামড়া' মানে যা আর পোড়া নেই: আগের চামড়াই, নতুন করে ফিরিয়ে দেওয়া। উদাহরণ দেন আরবদের কথা থেকে। স্যাকরাকে তারা বলে, এই আংটি দিয়ে আমাকে আরেকটা আংটি গড়ে দাও। সে ভেঙে আবার গড়ে। লোকে বলে আরেকটা আংটি, অথচ এটা সেই প্রথমটাই। বাগাভী এ জবাবকেই আগে রাখেন। কুরতুবীও এটি আনেন, পাশে রাখেন ১৪:৪৮ আয়াত, যেখানে এ পৃথিবী বদলে হবে অন্য পৃথিবী। তাঁর মতে সেটি এই পৃথিবীই, কেবল তার চেহারা বদলে যাবে।"
+          },
+          {
+            "en": "A third group, also in at-Tabari, understands skins as garments, the garments of pitch in 14:50, called skins because they never leave the body. If real skin burned away, they argue, its perishing would be a rest, while Allah has said that the people of the Fire do not die and that its punishment is not lightened for them. Ibn Kathir mentions this view and calls it weak, because it departs from the apparent sense. At-Tabari lays the three out in turn and, in this passage, does not say which he prefers.",
+            "bn": "তৃতীয় একদলের কথাও তাবারী আনেন। তাঁরা চামড়া বলতে বোঝেন পোশাক, ১৪:৫০ আয়াতের আলকাতরার পোশাক। গা থেকে কখনো আলাদা হয় না বলে তাকে চামড়া বলা হয়েছে। তাঁদের যুক্তি, আসল চামড়া পুড়ে শেষ হয়ে গেলে সেই শেষ হওয়াটাই হতো আরাম। অথচ আল্লাহ জানিয়েছেন, জাহান্নামবাসীরা মরবে না, তাদের শাস্তি হালকাও করা হবে না। ইবন কাসীর মতটি উল্লেখ করে দুর্বল বলেন, কারণ তা আয়াতের বাহ্যিক অর্থের বাইরে যায়। তাবারী তিনটি মত পরপর সাজিয়ে দেন। কোনটি তাঁর পছন্দ, এ আলোচনায় তা বলেন না।"
+          },
+          {
+            "en": "So the disagreement stands, and a reader may leave it standing. What is worth noticing is the concern behind the first two answers. Whether the one who feels is the soul, or the very same skin renewed, no innocent thing is made to suffer in place of the guilty. The person who meets the punishment is the person who was warned. The scholars differ about how this happens, and the care they take over it is itself a way of reading with reverence.",
+            "bn": "মতভেদটা তাই থেকেই যায়, পাঠকও তাকে সেভাবেই রেখে দিতে পারেন। খেয়াল করার মতো হলো প্রথম দুই জবাবের পেছনের ভাবনাটা। অনুভব করুক নফস, কিংবা নতুন হয়ে ফেরা সেই একই চামড়া, দোষীর বদলে নির্দোষ কিছু কষ্ট পায় না। যাকে সতর্ক করা হয়েছিল, শাস্তির মুখোমুখি হয় সে-ই। ব্যাপারটা কীভাবে ঘটে, তা নিয়ে আলেমদের মত আলাদা। এ নিয়ে তাঁদের যত্নটাও আদবের সঙ্গে পড়ার একটা ধরন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Repeated Comes Back",
+          "bn": "যা বারবার করা, তা-ই ফেরে"
+        },
+        "p": [
+          {
+            "en": "Li-yadhuqu al-'adhab, so that they may taste the punishment. At-Tabari explains: We did this to them so that they would find its pain, its distress and its severity, because in the world they used to deny Allah's verses and reject them. As-Sa'di says the purpose is that the punishment reach them fully. The word is taste, and tasting is the nearest kind of knowing. What they had heard as a report, and had called untrue, becomes something they know for themselves, at a time when knowing no longer helps.",
+            "bn": "লিয়াযূকুল আযাব, যেন তারা শাস্তি আস্বাদন করে। তাবারীর ব্যাখ্যা: আমি তাদের সঙ্গে এমন করেছি যেন তারা এর ব্যথা, কষ্ট ও তীব্রতা টের পায়, কারণ দুনিয়ায় তারা আল্লাহর আয়াতকে মিথ্যা বলত, অস্বীকার করত। সা'দী বলেন, উদ্দেশ্য হলো শাস্তি যেন তাদের কাছে পুরোপুরি পৌঁছায়। শব্দটি আস্বাদন, আর চেখে জানার চেয়ে কাছের জানা আর নেই। যা তারা খবর হিসেবে শুনে মিথ্যা বলেছিল, তা এবার নিজেরাই জানছে। কিন্তু তখন জেনে আর লাভ নেই।"
+          },
+          {
+            "en": "As-Sa'di then explains why the punishment repeats. Disbelief and stubbornness were repeated by them until these became their description and their nature, so the punishment is repeated for them, a fitting recompense. His closing phrase, jaza'an wifaqan, is the wording of 78:26. This sits well beside at-Tabari's word persisted. A refusal hardens each time it is said again. The same is true in the other direction. Each small yes to a verse, repeated, also becomes a person's nature, and there is still time to repeat it.",
+            "bn": "শাস্তি কেন বারবার, সা'দী এরপর তা বুঝিয়ে দেন। কুফর আর জেদ তারা বারবার করেছে, শেষে তা-ই হয়ে গেছে তাদের পরিচয় আর স্বভাব। তাই শাস্তিও তাদের উপর বারবার আসে, উপযুক্ত প্রতিফল হিসেবে। তাঁর শেষ কথাটি, জাযাআন বিফাকা, ৭৮:২৬ আয়াতেরই ভাষা। তাবারীর 'অটল থাকা' শব্দটির পাশে কথাটি ভালো মানায়। অস্বীকার যতবার বলা হয়, ততবার শক্ত হয়। উল্টো দিকেও কথাটা সত্য। আয়াতের ডাকে ছোট ছোট 'হ্যাঁ' বারবার বলতে বলতে সেটাও মানুষের স্বভাব হয়ে যায়। সেই 'হ্যাঁ' বলার সময় এখনো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah Knows by Which Cubit",
+          "bn": "কোন হাতের মাপ, আল্লাহই জানেন"
+        },
+        "p": [
+          {
+            "en": "Around this verse the commentators carry reports that count: how many times, and how thick the skin. Some are sayings of Companions or of al-Hasan. Ibn Kathir and al-Baghawi also relay one whose figure is raised to the Prophet ﷺ; neither grades it here, so it is only mentioned. Al-Baghawi adds narrations from Abu Hurayra (RA) about the size of bodies in the Fire, one of which stands in Sahih Muslim (2851). That narration is general and does not name this verse. Its details can be read there.",
+            "bn": "এ আয়াত ঘিরে তাফসীরকারেরা এমন কিছু বর্ণনা আনেন, যাতে গোনা আছে: কতবার, চামড়া কত পুরু। কিছু বর্ণনা সাহাবীদের কথা বা হাসানের কথা। ইবন কাসীর ও বাগাভী এমন একটিও আনেন, যার সংখ্যাটি নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। দুজনের কেউই এখানে তার মান বলেননি, তাই শুধু উল্লেখটুকুই থাকল। জাহান্নামে দেহের আকার নিয়ে আবু হুরায়রা (রাঃ)-এর বর্ণনাও বাগাভী যোগ করেন, তার একটি আছে সহীহ মুসলিমে (২৮৫১)। সেটি সাধারণ বর্ণনা, এ আয়াতের নাম তাতে নেই। বিস্তারিত সেখানেই পড়ে নেওয়া যায়।"
+          },
+          {
+            "en": "One report teaches by the way it ends. In at-Tabari, a saying passed on from al-Hasan gives a measure in cubits and then stops with the words: and Allah knows best by which cubit. The figure is handed on, and so is the admission that its scale is not known. That is a fine rule for speaking about the Hereafter. What Allah has told us is enough to wake a heart. Someone teaching children, or warning a friend, can keep to the verse's own words, neither softening them nor adding to them.",
+            "bn": "একটি বর্ণনা শেখায় তার শেষটুকু দিয়ে। তাবারীতে হাসান থেকে পৌঁছানো একটি কথায় হাতের হিসাবে একটা মাপ দেওয়া হয়েছে, তারপর কথা থেমেছে এখানে: আর কোন হাতের মাপ, তা আল্লাহই ভালো জানেন। মাপটা যেমন পৌঁছে দেওয়া হলো, তেমনি মাপকাঠি যে জানা নেই, সেটাও বলে দেওয়া হলো। আখিরাত নিয়ে কথা বলার চমৎকার নিয়ম এটি। আল্লাহ যতটুকু জানিয়েছেন, অন্তর জাগাতে ততটুকুই যথেষ্ট। বাচ্চাদের শেখাতে বা বন্ধুকে সতর্ক করতে গিয়ে আয়াতের নিজের কথাতেই থাকা যায়, হালকা না করে, বাড়িয়েও না বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only the Lord of Fire",
+          "bn": "আগুনের রবেরই অধিকার"
+        },
+        "p": [
+          {
+            "en": "The verse closes: inna Allaha kana 'azizan hakima, indeed Allah is ever Exalted in Might and Wise. At-Tabari explains the might as a retribution no one can hold back or help another against, and the wisdom as His planning and His decree. Al-Qurtubi says that nothing is beyond His power or escapes Him, and that He is wise in what He warns His servants of. As-Sa'di extends the wisdom to His creating and commanding, His reward and His punishment. Might alone would only frighten. Wisdom beside it says that nothing here is random.",
+            "bn": "আয়াতটি শেষ হয়: ইন্নাল্লাহা কানা আযীযান হাকীমা, নিশ্চয়ই আল্লাহ পরাক্রমশালী, প্রজ্ঞাময়। তাবারীর ব্যাখ্যায় পরাক্রম মানে এমন প্রতিশোধ, যা কেউ ঠেকাতে পারে না, যার বিরুদ্ধে কেউ কাউকে সাহায্যও করতে পারে না। আর প্রজ্ঞা আছে তাঁর পরিচালনায়, তাঁর ফয়সালায়। কুরতুবী বলেন, কিছুই তাঁর সাধ্যের বাইরে নয়, কিছুই তাঁর হাত ফসকায় না, বান্দাদের যে সতর্কবাণী দেন তাতেও তিনি প্রজ্ঞাময়। সা'দীর কথায় এ প্রজ্ঞা তাঁর সৃষ্টি ও আদেশে, পুরস্কার ও শাস্তিতে। শুধু পরাক্রমের কথা কেবল ভয়ই জাগাত। পাশে প্রজ্ঞা বলে দেয়, এখানে কিছুই এলোমেলো নয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what Allah will do in the Hereafter, and it licenses nothing against any living person or community: no cruelty, no contempt, no verdict on a neighbour's end. A general narration, which no commentary read here cites, shows the limit. Abu Dawud (2675) records it from Abdullah ibn Mas'ud (RA) and gives no grading. On a journey the Prophet ﷺ had a bird's young returned to her, and when he saw an ants' nest his companions had burned, he told them that punishing with fire belongs to none but the Lord of fire.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আখিরাতে আল্লাহ কী করবেন, আয়াতটি তার বর্ণনা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না: নিষ্ঠুরতার নয়, ঘৃণার নয়, পড়শির পরিণতি নিয়ে রায় দেওয়ারও নয়। সীমাটা দেখিয়ে দেয় একটি সাধারণ বর্ণনা, এখানে পড়া কোনো তাফসীর তা আনেনি। আবু দাউদ (২৬৭৫) আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে এটি এনেছেন, কোনো মান বলেননি। এক সফরে নবী ﷺ একটি পাখির ছানা তার কাছে ফিরিয়ে দিতে বলেন। সঙ্গীরা পিঁপড়ার একটি বসতি পুড়িয়ে ফেলেছিলেন। তা দেখে তিনি জানান, আগুন দিয়ে শাস্তি দেওয়া আগুনের রব ছাড়া আর কারও কাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mentioning It, He Looked Away",
+          "bn": "কথাটা বলে মুখ ফিরিয়ে নিলেন"
+        },
+        "p": [
+          {
+            "en": "How did the Prophet ﷺ himself speak of the Fire? Al-Bukhari (6563) records a narration, general and not attached to this verse, from 'Adi bin Hatim (RA): \"The Prophet (ﷺ) mentioned the Fire and turned his face aside and asked for Allah's protection from it, and then again he mentioned the Fire and turned his face aside and asked for Allah's protection from it and said, \"Protect yourselves from the Hell-Fire, even if with one half of a date, and he who cannot afford that, then (let him do so) by (saying) a good, pleasant word.\"\"",
+            "bn": "নবী ﷺ নিজে আগুনের কথা কীভাবে বলতেন? বুখারী (৬৫৬৩) আদী ইবন হাতিম (রাঃ) থেকে একটি বর্ণনা এনেছেন। এটি সাধারণ বর্ণনা, এ আয়াতের সঙ্গে যুক্ত নয়: \"নবী ﷺ আগুনের কথা উল্লেখ করলেন, মুখ ফিরিয়ে নিলেন এবং তা থেকে আল্লাহর আশ্রয় চাইলেন। তারপর আবার আগুনের কথা উল্লেখ করলেন, মুখ ফিরিয়ে নিলেন এবং তা থেকে আল্লাহর আশ্রয় চাইলেন। এরপর বললেন, 'তোমরা আগুন থেকে বাঁচো, অর্ধেক খেজুর দিয়ে হলেও। আর যে তা-ও পায় না, সে যেন একটি ভালো কথা দিয়ে বাঁচে।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "In this narration he does not describe the Fire. He turns from it, asks for refuge, and gives his listeners something they can do before the day is over. The Qur'an leaves that door open in plain terms. 4:18 puts the limit where death arrives. Before it, 8:38 tells those who have disbelieved that if they cease, what has passed will be forgiven them, and 39:53 tells those who have wronged themselves not to despair of Allah's mercy. The warning of 4:56 is spoken to people who can still hear it, and that is part of its mercy.",
+            "bn": "এ বর্ণনায় তিনি আগুনের বিবরণ দেননি। তা থেকে মুখ ফেরালেন, আশ্রয় চাইলেন, আর শ্রোতাদের হাতে এমন কিছু দিলেন যা দিন ফুরানোর আগেই করা যায়। কুরআনও সে দরজা খোলা রেখেছে স্পষ্ট ভাষায়। ৪:১৮ সীমা টেনেছে মৃত্যু হাজির হওয়ার মুহূর্তে। তার আগে ৮:৩৮ কাফিরদের বলছে, তারা থেমে গেলে আগে যা হয়েছে তা মাফ করে দেওয়া হবে। আর যারা নিজেদের উপর বাড়াবাড়ি করেছে, ৩৯:৫৩ তাদের বলছে আল্লাহর রহমত থেকে নিরাশ না হতে। ৪:৫৬-এর সতর্কবাণী শোনানো হচ্ছে তাদের, যারা এখনো শুনতে পায়। এটাও তার রহমতেরই অংশ।"
+          },
+          {
+            "en": "And the next verse turns at once to gardens and lasting shade, a promise the reflection on 4:57 follows. Until then there is a short prayer to keep, from 2:201: protect us from the punishment of the Fire. There are also a few questions to sit with. Which verse have I been putting off? Whom have I frightened with the Fire, without weeping for myself? What half a date, or what kind word, is within my reach tonight?",
+            "bn": "পরের আয়াত সঙ্গে সঙ্গেই ফেরে জান্নাত আর ঘন ছায়ার দিকে। সেই ওয়াদার কথা আছে ৪:৫৭-এর আলোচনায়। ততক্ষণ সঙ্গে রাখার মতো ছোট একটি দোয়া আছে ২:২০১ আয়াতে: আমাদের আগুনের শাস্তি থেকে রক্ষা করুন। সঙ্গে থাকুক কয়েকটি প্রশ্নও। কোন আয়াতের ডাক আমি পিছিয়ে দিচ্ছি? আগুনের ভয় আমি কাকে দেখিয়েছি, অথচ নিজের জন্য কাঁদিনি? আজ রাতে কোন অর্ধেক খেজুর, কিংবা কোন ভালো কথা আমার নাগালের মধ্যে আছে?"
+          }
+        ]
+      }
+    ]
+  },
   "4:57": {
     "sections": [
       {
