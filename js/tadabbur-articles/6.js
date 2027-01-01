@@ -12391,6 +12391,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:120": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Wider Command Amid the Meat",
+          "bn": "গোশতের কথার মাঝে বড় হুকুম"
+        },
+        "p": [
+          {
+            "en": "The verses from 6:118 to 6:121 deal with what may be eaten and whose name was spoken over it. The reflections on 6:119 and 6:121 follow that argument, including the taunt about carrion that lay behind it. Between the two stands a sentence that names no food at all: wa dharu zahira l-ithmi wa batinah, and leave the outward part of sin and its inward part. Then comes the reason. Those who earn sin will be repaid for what they used to commit.",
+            "bn": "৬:১১৮ থেকে ৬:১২১ পর্যন্ত আয়াতগুলোর বিষয় খাবার: কী খাওয়া যাবে, আর জবাইয়ের সময় কার নাম নেওয়া হয়েছে। ৬:১১৯ ও ৬:১২১ আয়াতের আলোচনায় সেই বিতর্কের কথা আছে, মৃত পশু নিয়ে যে খোঁচা এর পেছনে ছিল, তা-ও আছে। এ দুইয়ের মাঝখানে এমন এক বাক্য দাঁড়িয়ে, যাতে কোনো খাবারের নামই নেই: ওয়া যারূ যাহিরাল ইসমি ওয়া বাতিনাহ, আর ছেড়ে দাও গুনাহের প্রকাশ্য দিক ও তার গোপন দিক। এরপর আসে কারণ। যারা গুনাহ কামাই করে, তারা যা করত তার বদলা পাবে।"
+          },
+          {
+            "en": "At-Tabari turns dharu into a plain verb, da'u, leave, and supplies the people it is spoken to: ayyuha n-nas, O people. Al-Muyassar supplies the same address and writes: leave all acts of disobedience, whatever of them was open and whatever was secret. So the command does not sound like a footnote for the man holding the knife. In both of these readings it is said to everyone, and it asks for something to be put down, not for something more to be done.",
+            "bn": "যারূ শব্দটিকে তাবারী সহজ ক্রিয়ায় খুলে বলেন: দা'ঊ, ছেড়ে দাও। কাকে বলা হচ্ছে, সেটাও তিনি জুড়ে দেন: আইয়ুহান নাস, হে মানুষ। মুয়াসসারেও একই সম্বোধন, আর সেখানে অর্থ করা হয়েছে: সব নাফরমানি ছেড়ে দাও, যা প্রকাশ্যে হয়েছে আর যা গোপনে। কাজেই হুকুমটা শুধু ছুরি হাতে দাঁড়ানো লোকটির জন্য নয়। এ দুই ব্যাখ্যায় কথাটা সবার উদ্দেশে। আর এতে বাড়তি কিছু করতে বলা হচ্ছে না, হাতের একটা জিনিস নামিয়ে রাখতে বলা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Open or Secret, Few or Many",
+          "bn": "প্রকাশ্য-গোপন, কম-বেশি"
+        },
+        "p": [
+          {
+            "en": "The first way of reading the pair is the simplest. Outward sin is what is done in the open, inward sin is what is done in secret. At-Tabari begins there: the open part of sin is its zahir, the secret part is its batin. He carries the same meaning from Qatada, from ar-Rabi' ibn Anas and from Mujahid. Ar-Rabi' spells it out: Allah forbade the outward and the inward of sin, that it be done secretly or openly.",
+            "bn": "জোড়াটি পড়ার প্রথম পথ সবচেয়ে সোজা। বাইরের গুনাহ মানে যা প্রকাশ্যে করা হয়, ভেতরের গুনাহ মানে যা গোপনে করা হয়। তাবারী এখান থেকেই শুরু করেন: গুনাহের প্রকাশ্য অংশ তার যাহির, গোপন অংশ তার বাতিন। একই অর্থ তিনি আনেন কাতাদা, রাবী' ইবন আনাস ও মুজাহিদের কাছ থেকে। রাবী' কথাটা খুলে বলেন: আল্লাহ গুনাহের যাহির ও বাতিন দুটোই নিষেধ করেছেন, তা গোপনে করা হোক বা প্রকাশ্যে।"
+          },
+          {
+            "en": "Qatada, in one of the two reports at-Tabari gives from him, adds a second pair: its little and its much, its secret and its open. Al-Baghawi draws the consequence. The phrase means all sins, he says, because sins are never without one of these two faces. Name both faces, and nothing is left standing outside the command. A small sin is not excused by its size, and a hidden one is not excused by having had no witness.",
+            "bn": "কাতাদা থেকে তাবারী দুটি বর্ণনা দেন। তার একটিতে কাতাদা আরেকটা জোড়া যোগ করেন: তার অল্প ও তার বেশি, তার গোপন ও তার প্রকাশ্য। এর ফল কী দাঁড়ায়, তা বাগাভী বলে দেন। তাঁর মতে এ কথায় সব গুনাহই বোঝানো হয়েছে, কারণ কোনো গুনাহ এ দুই চেহারার বাইরে থাকে না। দুটো চেহারার নামই যখন নেওয়া হলো, তখন হুকুমের বাইরে আর কিছু পড়ে রইল না। ছোট বলে কোনো গুনাহ ছাড় পায় না, কেউ দেখেনি বলেও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Heart Ties Down",
+          "bn": "অন্তর যে গিঁট বাঁধে"
+        },
+        "p": [
+          {
+            "en": "A second reading draws the line through the person instead of through the audience. Al-Qurtubi says the scholars have many statements here, and that they come down to this: the outward is what the body does of the things Allah forbade, and the inward is what is tied in the heart of going against Allah's command, in what He ordered and what He prohibited. By this measure a sin can be inward even in a crowded room, since no one there can see it being tied.",
+            "bn": "আরেক ব্যাখ্যায় রেখাটা টানা হয় মানুষের নিজের ভেতর দিয়ে, দর্শক আছে কি নেই তা দিয়ে নয়। কুরতুবী বলেন, এখানে আলেমদের কথা অনেক, তবে সব মিলে দাঁড়ায় এই: যাহির হলো আল্লাহর নিষেধ করা কাজ যা শরীর দিয়ে করা হয়। আর বাতিন হলো আল্লাহর আদেশ-নিষেধের বিরুদ্ধে যাওয়ার যে গিঁট অন্তরে বাঁধা হয়। এ মাপে ভরা মজলিসে বসেও কোনো গুনাহ বাতিন হতে পারে, কারণ গিঁটটা যে বাঁধা হচ্ছে, তা কেউ দেখে না।"
+          },
+          {
+            "en": "Mujahid is reported in this sense too. One of the two reports at-Tabari has from him, which Ibn Kathir also relays, says: it is what he intends, of what he is going to do. Al-Baghawi gives his view more fully. The outward is the sins a person does with his limbs, and the inward is what he intends and aims at with his heart, like someone who persists in a sin and is set on it.",
+            "bn": "মুজাহিদ থেকেও এ অর্থের বর্ণনা আছে। তাবারী তাঁর কাছ থেকে যে দুটি কথা আনেন, তার একটি ইবন কাসীরও উদ্ধৃত করেন: মানুষ যা করতে যাচ্ছে, তার মধ্যে যা সে নিয়ত করে রাখে। বাগাভী তাঁর মতটা আরও খুলে দেন। যাহির হলো সেসব গুনাহ যা মানুষ অঙ্গপ্রত্যঙ্গ দিয়ে করে। বাতিন হলো যা সে অন্তরে নিয়ত করে ও লক্ষ্য বানায়, যেমন কেউ কোনো গুনাহে অটল থাকে আর সেটাই তার উদ্দেশ্য।"
+          },
+          {
+            "en": "Persisting and aiming are not the same as a thought that passes through. The reflection on 2:284 takes up that difference at length, and gives the wording of the narration in al-Bukhari (5269) about what souls say to themselves before anything is spoken or done. An anxious reader should go there before counting every stray idea as a crime. The examples given here for the inward side are a knot, an intention and a resolve, and each of these is something a person holds on to.",
+            "bn": "অটল থাকা বা লক্ষ্য বানানো এক কথা, আর মনের উপর দিয়ে একটা ভাবনা ভেসে যাওয়া আরেক কথা। ২:২৮৪ আয়াতের আলোচনায় এ পার্থক্য বিস্তারিত আছে। বলা বা করার আগে মন নিজেকে যা বলে, তা নিয়ে বুখারীর (৫২৬৯) হাদীসের ভাষ্যও সেখানে দেওয়া আছে। যাঁর মন সহজেই দুশ্চিন্তায় পড়ে, প্রতিটি এলোমেলো ভাবনাকে অপরাধ ধরার আগে তিনি যেন সেটি পড়ে নেন। এখানে ভেতরের দিকের যে উদাহরণ এসেছে, তা হলো গিঁট, নিয়ত আর সংকল্প। এর প্রতিটিই মানুষ নিজে ধরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sins Named by Early Voices",
+          "bn": "আগের যুগে যেসব গুনাহের নাম এসেছে"
+        },
+        "p": [
+          {
+            "en": "Other early voices heard particular sins in the pair, and several of them had customs from before Islam in view. Sa'id ibn Jubayr took the outward to be the marriages forbidden in 4:22 and 4:23, with a father's wife or with close kin, and the inward to be zina. 'Ikrima, as Ibn Kathir reports him, also placed marriage within the forbidden degrees on the outward side. Ibn Zayd took the outward to be circling the House unclothed, a practice discussed at 7:28, and the inward, again, to be zina.",
+            "bn": "আগের যুগের আরও কয়েকজন এ জোড়ায় নির্দিষ্ট কিছু গুনাহের কথা শুনেছেন, আর তাঁদের কয়েকজনের সামনে ছিল ইসলামের আগের রীতি। সাঈদ ইবন জুবাইরের মতে যাহির হলো ৪:২২ ও ৪:২৩ আয়াতে নিষিদ্ধ বিয়ে, অর্থাৎ বাবার স্ত্রীকে বা নিকটাত্মীয়কে বিয়ে করা, আর বাতিন হলো যিনা। ইবন কাসীরের বর্ণনায় ইকরিমাও মাহরামকে বিয়ে করাকে যাহিরের দিকে রাখেন। ইবন যায়দের মতে যাহির হলো বিবস্ত্র হয়ে কাবা তাওয়াফ করা, যে রীতির আলোচনা ৭:২৮ আয়াতে আছে। বাতিন তাঁর কাছেও যিনা।"
+          },
+          {
+            "en": "As-Suddi kept both halves on one sin: the outward was what was openly offered and publicly known, the inward was a companion visited in secret. Al-Baghawi says most commentators took the pair this way, as zina done openly and zina kept quiet. He explains the background. A man of rank guarded his standing and hid it, while one without rank did not care and let it show, and Allah forbade both. The reflection on 6:151 tells more of how the secret kind was once thought harmless.",
+            "bn": "সুদ্দী দুই অংশকেই একটি গুনাহে রাখেন: যাহির হলো যা খোলাখুলি চলত আর সবাই জানত, বাতিন হলো যে সঙ্গিনীর কাছে গোপনে যাওয়া হতো। বাগাভী বলেন, বেশির ভাগ তাফসীরকার জোড়াটিকে এভাবেই নিয়েছেন: প্রকাশ্যে করা যিনা আর চেপে রাখা যিনা। পটভূমিও তিনি বুঝিয়ে দেন। সম্ভ্রান্ত লোক নিজের মান বাঁচাতে ব্যাপারটা লুকাত, আর সাধারণ লোক পরোয়া করত না, তাই প্রকাশ পেয়ে যেত। আল্লাহ দুটোই হারাম করলেন। গোপনেরটিকে একসময় যে দোষের মনে করা হতো না, সে কথা ৬:১৫১ আয়াতের আলোচনায় আরও আছে।"
+          },
+          {
+            "en": "These reports describe customs of a time before Islam, as the commentators received them. They license nothing against any living person or community, and no one's private life today can be read off from them. What they do show is a habit of mind that did not die with that time: the idea that a wrong becomes lighter when it is discreet, or when people of good name are the ones doing it. The verse puts the discreet wrong and the shameless one under a single verb.",
+            "bn": "এসব বর্ণনা ইসলামের আগের এক সময়ের রীতির কথা বলে, তাফসীরকারদের কাছে তা যেভাবে পৌঁছেছে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো কিছুর অনুমতি দেয় না, আর এ থেকে কারও ব্যক্তিগত জীবন আন্দাজ করাও চলে না। তবে মনের একটা অভ্যাস এখানে ধরা পড়ে, যা সে যুগের সঙ্গে শেষ হয়ে যায়নি: অন্যায় চুপচাপ হলে বা নামী মানুষের হাতে হলে বুঝি তা হালকা হয়ে যায়। আয়াত চুপচাপ অন্যায় আর বেপরোয়া অন্যায়কে একটিমাত্র ক্রিয়ার নিচে এনে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Singled Out Without Proof",
+          "bn": "দলিল ছাড়া কিছু আলাদা নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lists the particular readings and then declines to choose among them. Ithm, he says, is everything by which Allah is disobeyed among the things He made unlawful. All the sins that were named fall inside the word, and so does every disobedience that shows or hides. Since Allah spoke generally, no one may single out one part of it over another except with a proof that leaves no excuse. Ibn Kathir reaches the same place: what is correct is that the verse is general in all of that.",
+            "bn": "তাবারী নির্দিষ্ট ব্যাখ্যাগুলো একে একে তুলে ধরেন, তারপর সেগুলোর কোনো একটি বেছে নিতে রাজি হন না। তাঁর কথায় ইসম হলো আল্লাহর হারাম করা বিষয়ের মধ্যে এমন সবকিছু, যা দিয়ে তাঁর নাফরমানি হয়। যেসব গুনাহের নাম এসেছে সবই এর ভেতরে পড়ে, আর পড়ে প্রকাশ্য-গোপন প্রতিটি নাফরমানি। আল্লাহ যখন ব্যাপকভাবে বলেছেন, তখন অকাট্য দলিল ছাড়া এর এক অংশকে আলাদা করে নেওয়ার অধিকার কারও নেই। ইবন কাসীরও একই জায়গায় পৌঁছান: সঠিক কথা হলো, আয়াতটি এ সবকিছুর ব্যাপারেই ব্যাপক।"
+          },
+          {
+            "en": "Then at-Tabari adds something about the setting. If narrowing without proof were allowed, he says, the best candidate would be none of the sins above. It would be the forbidden foods, carrion and blood and what 5:3 lists, because the passage opened with them and this verse stands in its course. He does not find it unlikely that those foods were meant, with everything of their kind drawn in beside them, so that the command came out general. The meal leads into the verse, and the verse does not stop at the meal.",
+            "bn": "এরপর তাবারী প্রসঙ্গ নিয়ে একটা কথা যোগ করেন। দলিল ছাড়া অর্থ সংকীর্ণ করা যদি চলত, তাহলে উপরের গুনাহগুলোর কোনোটি নয়, সবচেয়ে মানানসই হতো হারাম খাবার: মৃত পশু, রক্ত, আর ৫:৩ আয়াতে যা যা গোনা হয়েছে। কারণ আলোচনা শুরু হয়েছিল সেগুলো দিয়েই, আর এ আয়াত সেই ধারাতেই এসেছে। তাঁর কাছে এটা অসম্ভব নয় যে ওই খাবারগুলোই উদ্দেশ্য ছিল, আর সেই জাতের সব নাফরমানিকে সঙ্গে টেনে নেওয়া হয়েছে, ফলে হুকুমটা ব্যাপক হয়ে বেরিয়েছে। খাবারের কথা আমাদের এ আয়াতে নিয়ে আসে, কিন্তু আয়াত খাবারে থেমে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sins That Go Unfelt",
+          "bn": "যে গুনাহ টের পাওয়া যায় না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears both readings at once. The command covers the secret and the open, what belongs to the body and limbs and what belongs to the heart, and it covers what touches Allah's rights and what touches the rights of His servants. Then he asks how anyone could obey it. A person cannot fully leave outward and inward sins without first knowing them and looking for them. So he counts it a duty on every responsible person to learn what the sins of the heart and the body are.",
+            "bn": "সা'দী দুটি ব্যাখ্যাকেই একসঙ্গে নেন। হুকুমের ভেতরে গোপনও আছে, প্রকাশ্যও আছে। শরীর ও অঙ্গপ্রত্যঙ্গের গুনাহ আছে, অন্তরের গুনাহও আছে। আল্লাহর হক আছে, বান্দার হকও আছে। তারপর প্রশ্ন আসে, এ হুকুম মানা যাবে কীভাবে? আগে না চিনলে, খুঁজে না দেখলে যাহির ও বাতিন গুনাহ পুরোপুরি ছাড়া যায় না। তাই অন্তর ও শরীরের গুনাহ কোনগুলো, তা জেনে নেওয়াকে তিনি প্রত্যেক দায়িত্বশীল মানুষের উপর ফরজ বলে গণ্য করেন।"
+          },
+          {
+            "en": "He gives three names for what people miss most: kibr, 'ujb and riya', pride, self-admiration and doing things to be seen. A person may carry a good deal of these, he writes, and neither sense it nor notice. He puts that down to turning away from knowledge and to a lack of insight. Al-Qurtubi is just as sober about the inward half. No one reaches that level, he says, except one who has taqwa and does good, and he cites the closing steps of 5:93, whose own reflection explains them.",
+            "bn": "মানুষের চোখ সবচেয়ে বেশি এড়িয়ে যায় যেগুলো, তার তিনটি নাম তিনি দেন: কিবর, উজব ও রিয়া, অর্থাৎ অহংকার, আত্মমুগ্ধতা আর লোক দেখানো। কারও ভেতরে এসবের অনেকটাই থাকতে পারে, তিনি লেখেন, অথচ সে টেরও পায় না। এর কারণ হিসেবে তিনি বলেন ইলম থেকে মুখ ফেরানো আর অন্তর্দৃষ্টির অভাব। ভেতরের অর্ধেক নিয়ে কুরতুবীও একই রকম গম্ভীর। তাঁর কথায়, যে তাকওয়া অবলম্বন করে ও ইহসান করে, সে ছাড়া কেউ এ স্তরে পৌঁছায় না। প্রমাণ হিসেবে তিনি আনেন ৫:৯৩ আয়াতের শেষ ধাপগুলো, যার ব্যাখ্যা সেই আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Ibn Kathir closes his comment with a narration, taken from Ibn Abi Hatim, that gives the hidden side a practical test. An-Nawwas ibn Sam'an (RA) asked the Messenger of Allah ﷺ about ithm, the very word of this verse. The answer pointed to two signs: an unease inside the chest, and a dislike of people finding out. Muslim records it in his Sahih (2553), and the reflection on 20:60 gives the wording. It suits a reader who has just been told that his own sins may escape him, because it starts from something he can feel.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন ইবন আবি হাতিমের সূত্রে আনা এক হাদীস দিয়ে, যা গোপন দিকটা যাচাই করার একটা উপায় হাতে দেয়। নাওয়াস ইবন সামআন (রাঃ) রাসূলুল্লাহ ﷺ-কে ইসম সম্পর্কে জিজ্ঞেস করেছিলেন, ঠিক এ আয়াতেরই শব্দ। জবাবে দুটি আলামতের কথা এসেছে: বুকের ভেতরে অস্বস্তি, আর মানুষ জেনে ফেলুক তা না চাওয়া। মুসলিম তাঁর সহীহ গ্রন্থে (২৫৫৩) এটি এনেছেন, আর এর ভাষ্য আছে ২০:৬০ আয়াতের আলোচনায়। নিজের গুনাহ নিজের চোখ এড়িয়ে যেতে পারে, এ কথা যে এইমাত্র শুনল, তার জন্য এটা কাজের, কারণ এর শুরু এমন কিছু দিয়ে যা সে টের পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Earned, and Then Repaid",
+          "bn": "যেমন কামাই, তেমন বদলা"
+        },
+        "p": [
+          {
+            "en": "The second half explains why leaving is urgent, and it speaks the language of income. Yaksibuna l-ithm: they earn sin. Yaqtarifun, the closing verb, was used in 6:113 as well, and there at-Tabari explains it as earning too, from the Arabs' saying that a man went out to earn for his family. Al-Baghawi, on that same verse, recalls 42:23, where the verb is used of someone who earns a good deed. The word fits either kind of wage, and here the thing earned is ithm.",
+            "bn": "ছাড়াটা কেন জরুরি, আয়াতের দ্বিতীয় অংশ তা বলে, আর বলে রোজগারের ভাষায়। ইয়াকসিবূনাল ইসম: তারা গুনাহ কামাই করে। শেষের ক্রিয়া ইয়াকতারিফূন ৬:১১৩ আয়াতেও এসেছে। সেখানে তাবারী এর অর্থও করেন কামাই করা, আরবদের এক কথার সূত্রে: লোকটি পরিবারের জন্য রোজগার করতে বেরিয়েছে। ওই আয়াতেই বাগাভী মনে করিয়ে দেন ৪২:২৩, যেখানে একই ক্রিয়া এসেছে নেক আমল কামাই করা নিয়ে। শব্দটি তাই দুই রকম উপার্জনেই খাটে। এখানে যা কামাই হচ্ছে, তা গুনাহ।"
+          },
+          {
+            "en": "Sa-yujzawna: they will be repaid. At-Tabari places it on the Day of Resurrection, for the disobedience they used to do in this world, and al-Baghawi also says: in the Hereafter. Ibn Kathir ties it back to the command: whether the sin was open or hidden, Allah will repay them for it. As-Sa'di says the repayment follows the measure of the earning, little or much. It belongs to the Hereafter, he adds, and it may also come in this world, where a servant is punished and some of his bad deeds are lightened by it.",
+            "bn": "সাইউজযাওনা: তাদের বদলা দেওয়া হবে। তাবারীর ব্যাখ্যায় এটি কিয়ামতের দিনের কথা, দুনিয়ায় তারা যে নাফরমানি করত তার বদলে। বাগাভীও বলেন, আখিরাতে। ইবন কাসীর একে জুড়ে দেন হুকুমের সঙ্গে: গুনাহ প্রকাশ্য হোক বা গোপন, আল্লাহ তার বদলা দেবেন। সা'দী বলেন, বদলা হবে কামাইয়ের মাপে, কম হোক বা বেশি। তা আখিরাতের, তবে দুনিয়াতেও আসতে পারে, তিনি যোগ করেন। বান্দা তখন শাস্তি পায়, আর তাতে তার কিছু গুনাহ হালকা হয়ে যায়।"
+          },
+          {
+            "en": "That last remark is no tool for reading other people's troubles. As-Sa'di says that this may happen, not that any illness or loss we see is someone's bill arriving. The same surah also keeps a door beside the warning. In 6:54 the Prophet ﷺ is told to greet the believers with the news that whoever does wrong in ignorance, then repents and puts things right, will find Allah forgiving and merciful. What has been earned can still be handed back before the day of payment.",
+            "bn": "শেষ কথাটা দিয়ে অন্যের বিপদের মানে বের করা চলে না। সা'দী বলছেন এমন হতে পারে। চোখের সামনে কারও অসুখ বা ক্ষতি দেখলে সেটাই তার গুনাহের হিসাব, এ কথা তিনি বলেননি। এ সূরাতেই সতর্কবাণীর পাশে একটা দরজাও খোলা আছে। ৬:৫৪ আয়াতে নবী ﷺ-কে বলা হয়েছে মুমিনদের সালাম জানিয়ে এ খবর দিতে: অজ্ঞতায় কেউ মন্দ কাজ করে ফেললে, তারপর তওবা করে শুধরে নিলে, সে আল্লাহকে পাবে ক্ষমাশীল ও দয়ালু। যা কামাই হয়ে গেছে, পাওনার দিন আসার আগে তা ফিরিয়ে দেওয়ার সুযোগ এখনো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Sides Brought to Sajdah",
+          "bn": "দুই দিক নিয়েই সিজদায়"
+        },
+        "p": [
+          {
+            "en": "One prayer matches this verse closely, though none of the commentaries read here brings it. Sahih Muslim (483) has it from Abu Hurayra (RA): \"The Messenger of Allah (ﷺ) used to say while prostrating himself: O Lord, forgive me all my sins, small and great, first and last, open and secret.\" It pairs small with great and open with secret, much as Qatada paired them when he explained this verse. We learn from it how to ask: leave no side of the matter out, and ask with the forehead on the ground.",
+            "bn": "এ আয়াতের খুব কাছাকাছি একটি দোয়া আছে, যদিও এখানে পড়া তাফসীরগুলোর কোনোটি তা উল্লেখ করেনি। সহীহ মুসলিমে (৪৮৩) আবু হুরায়রা (রাঃ) থেকে এটি এভাবে এসেছে: \"রাসূলুল্লাহ ﷺ সিজদায় বলতেন: হে আল্লাহ, আমার সব গুনাহ মাফ করে দিন, ছোট ও বড়, প্রথম ও শেষ, প্রকাশ্য ও গোপন।\" (আমাদের অনুবাদ) এখানে ছোটর পাশে বড়, প্রকাশ্যের পাশে গোপন। আয়াতটির ব্যাখ্যায় কাতাদাও প্রায় এভাবেই জোড়া মিলিয়েছিলেন। এ দোয়া আমাদের চাইতে শেখায়: কোনো দিক বাদ না দিয়ে, কপাল মাটিতে রেখে।"
+          },
+          {
+            "en": "The verse gives each reader work on himself and no warrant over anyone else. As-Sa'di's search is for a person's own sins; he does not send anyone through a neighbour's phone, past or motives. The reflection on 24:19 gives the Prophet's ﷺ warning against tracking down what Muslims keep private. Nor does leaving a hidden sin mean announcing it. The narration quoted at 31:12 warns against uncovering by morning what Allah had screened at night. Leave it, tell Him, and mend whatever was owed to people.",
+            "bn": "আয়াতটি প্রত্যেক পাঠককে কাজ দেয় নিজের উপর, অন্যের উপর কোনো অধিকার দেয় না। সা'দী যে খোঁজের কথা বলেন, তা নিজের গুনাহের খোঁজ। প্রতিবেশীর ফোন, অতীত বা মনের উদ্দেশ্য ঘাঁটতে তিনি কাউকে পাঠান না। মুসলিমদের গোপন বিষয়ের পেছনে লাগা নিয়ে নবী ﷺ-এর সতর্কবাণী আছে ২৪:১৯ আয়াতের আলোচনায়। আবার গোপন গুনাহ ছাড়া মানে তা লোকের কাছে বলে বেড়ানোও নয়। ৩১:১২ আয়াতের আলোচনায় যে হাদীস আছে, তা সাবধান করে: রাতে আল্লাহ যা ঢেকে রেখেছেন, সকালে তা নিজে খুলে দিও না। গুনাহটা ছাড়ুন, তাঁকে বলুন, আর মানুষের কোনো হক বাকি থাকলে তা মিটিয়ে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "6:121": {
     "sections": [
       {

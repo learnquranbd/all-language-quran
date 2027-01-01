@@ -76601,6 +76601,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Pass on what Allah commanded without adding to it, care for people while they are with you, and trust them to the Watcher who sees them when you cannot.",
     "lessonBn": "আল্লাহ যা হুকুম করেছেন, কিছু না বাড়িয়ে তা পৌঁছে দিন। মানুষ যতদিন কাছে আছে, ততদিন তাদের যত্ন নিন। আর যখন আপনি দেখতে পান না, তখন তাদের সঁপে দিন সেই রবের কাছে, যিনি সব সময় দেখছেন।"
+  },
+  "6:120": {
+    "reflectionEn": "The verses around this one talk about meat: what may be eaten, and what may not. Then, in the middle, one short command reaches past the plate. Leave the sin that shows, and leave the sin that hides. Most of us are better at one half than the other. Some of us are careful where people can see, and careless behind a closed door or inside the chest. Some of us mean well inwardly and let the hands do as they like. The verse accepts neither arrangement. It also hands me no torch for anyone else's hidden corners; the command is to leave, and I can only leave what is mine. What is earned will be repaid. So tonight, which side of me needs the work?",
+    "reflectionBn": "আশপাশের আয়াতে কথা চলছে গোশত নিয়ে: কোনটা খাওয়া যাবে, কোনটা যাবে না। তার ঠিক মাঝখানে ছোট্ট একটা হুকুম খাবারের থালা ছাড়িয়ে অনেক দূর চলে যায়। যে গুনাহ দেখা যায় তা ছাড়ো, যে গুনাহ লুকিয়ে থাকে তা-ও ছাড়ো। আমরা বেশির ভাগ মানুষ এর এক অর্ধেকে ভালো, অন্য অর্ধেকে কাঁচা। কেউ মানুষের সামনে সাবধান, কিন্তু দরজা বন্ধ হলে বা মনের ভেতরে বেপরোয়া। কেউ আবার ভাবে মনটা তো ভালো, তাই হাত-পা যা খুশি করুক। আয়াত দুটোর কোনোটাই মেনে নেয় না। অন্যের লুকানো কোণ খোঁজার জন্য কোনো বাতিও আমার হাতে দেয় না। হুকুমটা ছাড়ার, আর আমি ছাড়তে পারি শুধু নিজেরটা। যা কামাই করা হবে, তার বদলা মিলবে। তাহলে আজ রাতে আমার কোন দিকটায় হাত দেওয়া দরকার?",
+    "pointsEn": [
+      "What do I do when nobody can see me that I would stop at once if someone walked in?",
+      "Which feeling have I carried so long, pride, envy or the wish to be noticed, that I no longer count it as a sin?",
+      "Do I excuse something my hands do by telling myself that my heart is good?",
+      "Is there a wrong I have not done yet but have already decided on?",
+      "When I hear of a hidden sin, do I think first of someone else or of myself?"
+    ],
+    "pointsBn": [
+      "কেউ দেখছে না জেনে আমি এমন কী করি, যা কেউ ঘরে ঢুকলেই সঙ্গে সঙ্গে থামিয়ে দিতাম?",
+      "অহংকার, হিংসা বা লোকের নজরে পড়ার ইচ্ছা: কোনটা এত দিন ধরে বয়ে বেড়াচ্ছি যে এখন আর গুনাহ বলেই মনে হয় না?",
+      "'আমার মন তো ভালো', এ কথা বলে কি আমি হাতের কোনো কাজকে মাফ করে দিই?",
+      "এমন কোনো অন্যায় কি আছে, যা এখনো করিনি, কিন্তু করব বলে মনস্থির করে ফেলেছি?",
+      "গোপন গুনাহের কথা শুনলে আমার আগে কার কথা মনে পড়ে, অন্য কারও, নাকি নিজের?"
+    ],
+    "lessonEn": "Leave the sins people can see and the ones only Allah sees, begin with your own heart, and leave other people's secrets alone.",
+    "lessonBn": "মানুষ যে গুনাহ দেখে আর যে গুনাহ শুধু আল্লাহ দেখেন, দুটোই ছাড়ুন। শুরু করুন নিজের অন্তর থেকে, আর অন্যের গোপন বিষয় ঘাঁটতে যাবেন না।"
   }
 };
 
