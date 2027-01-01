@@ -303,6 +303,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Ranks to a Road",
+          "bn": "মর্যাদার কথা থেকে পথের কথায়"
+        },
+        "p": [
+          {
+            "en": "Kama akhrajaka rabbuka min baytika bi-l-haqq: just as your Lord brought you out of your home with the truth. Wa-inna fariqan mina l-mu'minina la-karihun: while a party of the believers disliked it. In 11 Arabic words the surah moves from the description of true believers in 8:2 to 8:4 to a man leaving his home. Ma'arif al-Qur'an says that from here a detailed account of Badr begins.",
+            "bn": "কামা আখরাজাকা রাব্বুকা মিম বাইতিকা বিল হাক্ক: যেমন তোমার রব তোমাকে সত্যসহ তোমার ঘর থেকে বের করে এনেছেন। ওয়া ইন্না ফারীকাম মিনাল মুমিনীনা লাকারিহূন: অথচ মুমিনদের একদল তা অপছন্দ করছিল। ৮:২ থেকে ৮:৪ আয়াতে ছিল প্রকৃত মুমিনদের পরিচয়। আরবির ১১টি শব্দে সূরা সেখান থেকে চলে আসে একজন মানুষের ঘর ছেড়ে বেরোনোর দৃশ্যে। মাআরিফুল কুরআন বলে, বদরের বিস্তারিত বর্ণনা এখান থেকেই শুরু।"
+          },
+          {
+            "en": "As-Sa'di asks why the description came first. Ahead of this great and blessed expedition, he writes, Allah put the qualities believers should live by, because whoever lives by them has his affairs set straight and his deeds made sound. 8:5 then opens a sentence that 8:6 finishes, with the argument and the fear on the way, and 8:7 recalls the promise. The reflections on those two verses tell those parts; this one stays at the door of the house.",
+            "bn": "পরিচয়টা আগে এল কেন? সা'দী এর জবাব দেন। তাঁর কথায়, এই বিরাট ও বরকতময় অভিযানের আগে আল্লাহ রেখেছেন সেই গুণগুলো, যা নিয়ে মুমিনদের চলা উচিত। কারণ যে এগুলো ধরে রাখে, তার অবস্থা সোজা হয়, আমলও ঠিক হয়। এরপর ৮:৫ একটি বাক্য শুরু করে, আর ৮:৬ পথের তর্ক ও ভয় দিয়ে তা শেষ করে। ৮:৭ মনে করিয়ে দেয় প্রতিশ্রুতির কথা। সেসব অংশ ওই দুই আয়াতের আলোচনায় আছে। এ লেখা দাঁড়িয়ে থাকে ঘরের দরজায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Did Not Simply Leave",
+          "bn": "তিনি নিজে থেকে বেরোননি"
+        },
+        "p": [
+          {
+            "en": "The Prophet ﷺ walked out on his own feet, yet the verse does not say that he left. It says akhrajaka rabbuka, your Lord brought you out. Ma'arif al-Qur'an dwells on this choice of words. It sees in it a hint of his complete servanthood and obedience: he was not acting on a plan of his own. It also notices the name used. Rabb means the Nurturer and Sustainer, so the going out was part of how Allah was raising and teaching His Prophet ﷺ, and the Muslim community through him.",
+            "bn": "নবী ﷺ নিজের পায়েই হেঁটে বেরিয়েছিলেন, তবু আয়াত বলে না যে তিনি বের হলেন। বলে, আখরাজাকা রাব্বুকা, তোমার রব তোমাকে বের করে এনেছেন। মাআরিফুল কুরআন এই শব্দচয়নের সামনে থামে। এতে সে দেখে তাঁর পূর্ণ বন্দেগি ও আনুগত্যের ইঙ্গিত: তিনি নিজের কোনো পরিকল্পনায় চলছিলেন না। কোন নামটি এসেছে, তা-ও সে খেয়াল করে। রব মানে যিনি লালন করেন, টিকিয়ে রাখেন। তাই এই বেরোনোটা ছিল আল্লাহর পক্ষ থেকে তাঁর নবী ﷺ-কে, আর তাঁর মাধ্যমে মুসলিম সমাজকে, গড়ে তোলা ও শেখানোর অংশ।"
+          },
+          {
+            "en": "Then bi-l-haqq, with the truth. The Muyassar explains it as the revelation that Jibril (AS) brought him, and al-Baghawi mentions the same sense with the words it is said. As-Sa'di reads it as the truth that Allah loves, and adds that He had decreed it and settled it. Ma'arif al-Qur'an takes it as the aim: the whole action was begun so that truth should prevail, and not out of hunger for land or a king's anger.",
+            "bn": "তারপর বিল হাক্ক, সত্যসহ। মুয়াসসারের ব্যাখ্যায় এটি সেই ওহী, যা জিবরীল (আঃ) তাঁর কাছে নিয়ে এসেছিলেন। বাগাভীও 'বলা হয়' কথাটি জুড়ে একই অর্থ উল্লেখ করেন। সা'দীর কাছে এ সেই সত্য যা আল্লাহ ভালোবাসেন, আর তিনি যোগ করেন, আল্লাহ তা আগেই নির্ধারণ ও ফয়সালা করে রেখেছিলেন। মাআরিফুল কুরআন একে দেখে লক্ষ্য হিসেবে: পুরো কাজটা শুরু হয়েছিল সত্যকে জয়ী করতে, জমির লোভে বা রাজার রাগে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which House Was It?",
+          "bn": "কোন ঘরের কথা?"
+        },
+        "p": [
+          {
+            "en": "Min baytika, from your house. At-Tabari explains the word by the city: the house is Madinah. He has this from Ibn Abi Bazza, who says Madinah, to Badr, and from Muhammad ibn 'Abbad ibn Ja'far, who says from Madinah to Badr. Ma'arif al-Qur'an reports that for most commentators the house is either his home in Madinah or the city itself, where he had come to live after the Hijra, since Badr took place in its second year.",
+            "bn": "মিম বাইতিকা, তোমার ঘর থেকে। তাবারী শব্দটির ব্যাখ্যা দেন শহর দিয়ে: ঘর মানে মদীনা। কথাটা তিনি এনেছেন ইবন আবী বাযযাহ থেকে, যিনি বলেন, মদীনা, বদরের দিকে। এনেছেন মুহাম্মাদ ইবন আব্বাদ ইবন জা'ফর থেকেও, যিনি বলেন, মদীনা থেকে বদরের দিকে। মাআরিফুল কুরআন জানায়, বেশির ভাগ তাফসীরকারের মতে ঘর বলতে হয় মদীনায় তাঁর নিজের বাড়ি, নয়তো খোদ মদীনা শহর। হিজরতের পর তিনি সেখানেই থাকতেন, আর বদর হয়েছিল হিজরতের দ্বিতীয় বছরে।"
+          },
+          {
+            "en": "A second view looks further back. Al-Baghawi records, as something that is said, that the going out meant is the one from Makkah to Madinah, and then adds that most hold it to be from Madinah to Badr. Al-Qurtubi's single line on the end of the verse suits that older road: he explains the dislike as dislike of leaving Makkah, and of leaving their wealth and their homes. Joining his line to the view al-Baghawi records is this article's own step.",
+            "bn": "আরেকটি মত তাকায় আরও পেছনে। বাগাভী 'বলা হয়' কথাটি দিয়ে উল্লেখ করেন, এখানে মক্কা থেকে মদীনায় বের করে আনার কথা বলা হয়েছে। তারপর জানান, অধিকাংশের মতে এটি মদীনা থেকে বদরের দিকে বেরোনো। আয়াতের শেষাংশ নিয়ে কুরতুবীর একটিমাত্র বাক্য ওই পুরোনো পথের সঙ্গেই মেলে। তাঁর ব্যাখ্যায় অপছন্দটা ছিল মক্কা ছাড়া, আর নিজেদের সম্পদ ও ঘরবাড়ি ছেড়ে আসা নিয়ে। তাঁর বাক্যটিকে বাগাভীর উল্লেখ করা মতের সঙ্গে জোড়া এ লেখার নিজের কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Small Kaf, Fifteen Answers",
+          "bn": "ছোট্ট এক কাফ, পনেরো জবাব"
+        },
+        "p": [
+          {
+            "en": "Just as, says the verse, but just as what? At-Tabari opens his comment by saying that the commentators differed over what brings in this kaf, and what is being likened to the going out. Ma'arif al-Qur'an says that Abu Hayyan counted fifteen answers. One family looks back to the spoils of 8:1. Az-Zajjaj, in al-Qurtubi, reads: the spoils are established as yours, as your Lord brought you out; so carry on with your decision about them even if they dislike it. Al-Qurtubi adds that al-Farra' said this too, and al-Baghawi has much the same from al-Mubarrad.",
+            "bn": "আয়াত বলছে 'যেমন', কিন্তু কিসের মতো? তাবারী আলোচনার শুরুতেই জানান, এই কাফ কোথা থেকে এল আর বের করে আনার সঙ্গে কিসের তুলনা, তা নিয়ে তাফসীরকারদের মতভেদ আছে। মাআরিফুল কুরআন বলে, আবূ হাইয়ান পনেরোটি জবাব গুনেছেন। একদল ফিরে তাকান ৮:১ আয়াতের গনীমতের দিকে। কুরতুবীর উদ্ধৃতিতে যাজ্জাজের পাঠ: গনীমত তোমার জন্য সাব্যস্ত, যেমন তোমার রব তোমাকে বের করে এনেছেন। তাই তারা অপছন্দ করলেও এ বিষয়ে তোমার সিদ্ধান্তে এগিয়ে যাও। কুরতুবী বলেন, ফাররাও এ কথা বলেছেন। বাগাভী প্রায় একই কথা আনেন মুবাররাদ থেকে।"
+          },
+          {
+            "en": "A second family looks to the commands in 8:1. 'Ikrima, in at-Tabari, joins the two verses: fear Allah, mend what is between you and obey, for this is better for you, as your being brought out with the truth was better for you. A third looks to 8:4. Sa'id ibn Mas'ada reads: those are the believers in truth, as your Lord brought you out in truth. Others tie it to the ranks and forgiveness promised there: as He kept His promise of victory in this world, so He will keep the promise of the next. Al-Qurtubi calls this a good view and says an-Nahhas chose it.",
+            "bn": "দ্বিতীয় দল দেখেন ৮:১ আয়াতের আদেশগুলোর দিকে। তাবারীর বর্ণনায় ইকরিমা দুই আয়াতকে এক সুতোয় গাঁথেন: আল্লাহকে ভয় করো, নিজেদের সম্পর্ক ঠিক করো, আনুগত্য করো। এটা তোমাদের জন্য ভালো, যেমন সত্যসহ তোমাকে বের করে আনা তোমার জন্য ভালো ছিল। তৃতীয় দল দেখেন ৮:৪ আয়াতের দিকে। সাঈদ ইবন মাসআদার পাঠ: ওরাই সত্যিকারের মুমিন, যেমন তোমার রব তোমাকে সত্যসহ বের করেছেন। অন্যরা একে জোড়েন সেখানকার মর্যাদা ও ক্ষমার প্রতিশ্রুতির সঙ্গে: দুনিয়ায় বিজয়ের প্রতিশ্রুতি তিনি যেমন রেখেছেন, আখিরাতের প্রতিশ্রুতিও তেমনি রাখবেন। কুরতুবী একে সুন্দর মত বলেন, আর জানান, নাহহাস এটিই বেছে নিয়েছেন।"
+          },
+          {
+            "en": "Some hear no likeness at all. Abu 'Ubayda takes it as an oath, by the One who brought you out, and al-Baghawi supplies what is sworn to: they argue with you. Al-Baghawi also lists remember when, and carry on upon what your Lord brought you out for. Abu Hayyan, in Ma'arif al-Qur'an, hears a cause with a word left unsaid: He helped you, because He had brought you out with the truth. At-Tabari prefers to look forward with Mujahid, to the arguing of 8:6; his reasons are given in the reflection on that verse.",
+            "bn": "কেউ কেউ এখানে কোনো তুলনাই শোনেন না। আবূ উবাইদার কাছে এটি শপথ: তাঁর কসম, যিনি তোমাকে বের করে এনেছেন। কিসের উপর কসম, বাগাভী তা বলে দেন: তারা তোমার সঙ্গে তর্ক করছে। বাগাভী আরও দুটি অর্থ আনেন: স্মরণ করো যখন, আর, যে কাজে তোমার রব তোমাকে বের করেছেন তাতে এগিয়ে চলো। মাআরিফুল কুরআনের উদ্ধৃতিতে আবূ হাইয়ান শোনেন কারণের কথা, যেখানে একটি শব্দ উহ্য: তিনি তোমাকে সাহায্য করেছেন, কারণ তিনিই তোমাকে সত্যসহ বের করেছিলেন। তাবারী মুজাহিদের সঙ্গে সামনে তাকানোই পছন্দ করেন, ৮:৬ আয়াতের তর্কের দিকে। তাঁর যুক্তিগুলো ওই আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an picks out three of these, the spoils, the promise and the cause, and calls all three probable and sound. Most of them share one thought, though putting it this way is this article's own summary. The going out is the known case, already seen to its end. Something else, a division of spoils, a command or a promise, is the case still being weighed. What you have watched turn out well is offered as the measure for what you cannot see yet.",
+            "bn": "এগুলোর মধ্যে মাআরিফুল কুরআন তিনটি বেছে নেয়: গনীমত, প্রতিশ্রুতি আর কারণ। তিনটিকেই সে সম্ভাব্য ও সঠিক বলে। বেশির ভাগ মতের ভেতরে একটা ভাবনা মিলে যায়, যদিও এভাবে গুছিয়ে বলা এ লেখার নিজের। ঘর থেকে বেরোনোটা জানা ঘটনা, তার শেষ দেখা হয়ে গেছে। অন্য বিষয়টা, গনীমতের ভাগ হোক, আদেশ হোক বা প্রতিশ্রুতি, এখনো মাপা হচ্ছে। যার ভালো পরিণাম নিজের চোখে দেখেছ, সেটাই মাপকাঠি হলো তার জন্য, যা এখনো দেখতে পাওনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Weighed on Them",
+          "bn": "মনে কী ভার ছিল"
+        },
+        "p": [
+          {
+            "en": "Disliked what, and when? The sources place the weight at different points of the journey. The Muyassar says a party disliked the going out itself. At-Tabari explains the clause with Ibn Ishaq's account from Ibn 'Abbas (RA): when the people were called to the caravan, some were quick and some were slow, because they did not think the Prophet ﷺ would meet a war. As-Suddi says they disliked going after the idolaters. Ibn Ishaq himself speaks of a later hour, when news came that Quraysh had marched, and of dislike of meeting them.",
+            "bn": "কী অপছন্দ ছিল, আর কখন? সূত্রগুলো ভারটা রাখে সফরের আলাদা আলাদা জায়গায়। মুয়াসসার বলে, একদল বেরোনোটাই অপছন্দ করেছিলেন। তাবারী বাক্যাংশটির ব্যাখ্যা দেন ইবন আব্বাস (রাঃ) থেকে ইবন ইসহাকের বর্ণনা দিয়ে: কাফেলার দিকে ডাক এলে কেউ চট করে উঠলেন, কেউ ধীরে। কারণ তাঁরা ভাবেননি যে নবী ﷺ যুদ্ধের মুখোমুখি হবেন। সুদ্দী বলেন, মুশরিকদের পিছু নেওয়াটা তাঁদের অপছন্দ ছিল। ইবন ইসহাক নিজে বলেন পরের এক সময়ের কথা, যখন কুরাইশের বেরিয়ে পড়ার খবর এল, আর তাদের মুখোমুখি হতে মন চাইল না।"
+          },
+          {
+            "en": "As-Sa'di puts it most gently: it had not crossed the believers' minds, in that going out, that there would be fighting between them and their enemy. Ibn Kathir also relays three reports that tie the coming down of this verse to what was said when the Prophet ﷺ consulted his Companions, two of them from Ibn Mardawayh's commentary and one from Ibn 'Abbas (RA). He gives no grading for them here, and they do not tell the scene alike, so they are only mentioned and nothing is built on them.",
+            "bn": "সবচেয়ে নরম করে বলেন সা'দী: ওই বেরোনোয় মুমিনদের মনেই আসেনি যে তাঁদের আর শত্রুর মধ্যে লড়াই হবে। ইবন কাসীর তিনটি বর্ণনাও আনেন। নবী ﷺ সাহাবীদের সঙ্গে পরামর্শ করার সময় যা বলা হয়েছিল, সেগুলো এ আয়াত নাযিল হওয়াকে তার সঙ্গে যুক্ত করে। দুটি ইবন মারদাওয়াইহের তাফসীর থেকে, একটি ইবন আব্বাস (রাঃ) থেকে। এখানে তিনি এগুলোর মান বলেননি, আর দৃশ্যটাও তিনটিতে এক রকম নয়। তাই এগুলো শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Inside the House, That Day",
+          "bn": "সেদিন ঘরের ভেতরে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. One narration in Sahih Muslim (1901), which they do not bring here, begins inside the house. Anas (RA) says that a scout came back with news of Abu Sufyan's caravan when no one was in the house but himself and the Messenger of Allah ﷺ, though he was unsure whether some of the wives were there too. The Prophet ﷺ then came out and spoke to the people. Setting this beside from your house is this article's own step, and it does not settle which house the verse means.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। সহীহ মুসলিমের একটি বর্ণনা (১৯০১), যা তাঁরা এখানে আনেননি, শুরু হয় ঘরের ভেতর থেকে। আনাস (রাঃ) বলেন, আবূ সুফিয়ানের কাফেলার খবর নিয়ে এক অনুসন্ধানী ফিরে এলেন। ঘরে তখন তিনি আর রাসূলুল্লাহ ﷺ ছাড়া কেউ ছিলেন না, তবে স্ত্রীদের কেউ ছিলেন কি না, তা তাঁর ঠিক মনে নেই। এরপর নবী ﷺ বেরিয়ে এসে লোকদের সঙ্গে কথা বললেন। বর্ণনাটিকে 'তোমার ঘর থেকে' কথাটির পাশে রাখা এ লেখার নিজের কাজ। আয়াতে কোন ঘর উদ্দেশ্য, এতে তার ফয়সালা হয় না।"
+          },
+          {
+            "en": "He told them: \"We are in need (of men) ; whoever has an animal to ride upon ready with him should ride with us. People began to ask him permission for bringing their riding animals which were grazing on the hillocks near Medina. He said: No. (I want) only those who have their riding animals ready.\" Later parts of this long hadith are used in the reflections on 4:84 and 8:65. Here it shows the other side of that day: some were asking to be allowed to come. And no one who stayed behind was blamed, as Ka'b ibn Malik (RA) says in the narration quoted at 8:42.",
+            "bn": "তিনি তাঁদের বললেন: \"আমাদের একটা প্রয়োজন আছে। যার বাহন তৈরি আছে, সে আমাদের সঙ্গে চলুক। তখন কিছু লোক মদীনার উঁচু এলাকায় থাকা নিজেদের বাহন আনার অনুমতি চাইতে লাগলেন। তিনি বললেন, না, কেবল যার বাহন তৈরি আছে সে-ই।\" দীর্ঘ এই হাদীসের পরের কিছু অংশ এসেছে ৪:৮৪ ও ৮:৬৫ আয়াতের আলোচনায়। এখানে এটি সেদিনের অন্য দিকটা দেখায়: কেউ কেউ সঙ্গে যাওয়ার অনুমতি চাইছিলেন। আর যাঁরা থেকে গিয়েছিলেন, তাঁদের কাউকে দোষ দেওয়া হয়নি। কা'ব ইবন মালিক (রাঃ)-এর সেই কথা ৮:৪২ আয়াতের আলোচনায় উদ্ধৃত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unwilling, and Still Believers",
+          "bn": "অনিচ্ছুক, তবু মুমিন"
+        },
+        "p": [
+          {
+            "en": "Mina l-mu'minin, from among the believers: the verse says this of the very people who disliked the road. Just before it, 8:4 had closed its portrait with the believers in truth. The party is not named, and its dislike does not cost it the title. Ma'arif al-Qur'an calls them noble Companions who found the idea heavy, and as-Sa'di, on 8:6, says that those who were reproached then obeyed in full. So the verse gives no one grounds to think less of the Companions.",
+            "bn": "মিনাল মুমিনীন, মুমিনদের মধ্য থেকে: পথটা যাঁদের ভালো লাগেনি, আয়াত ঠিক তাঁদের সম্পর্কেই এ কথা বলে। ঠিক আগের আয়াতে, ৮:৪-এ, পরিচয়ের শেষ কথা ছিল, ওরাই সত্যিকারের মুমিন। দলটির নাম বলা হয়নি, আর অপছন্দের কারণে তাঁদের মুমিন পরিচয়ও কেড়ে নেওয়া হয়নি। মাআরিফুল কুরআনের ভাষায় তাঁরা সম্মানিত সাহাবী, যাঁদের কাছে ব্যাপারটা ভারী লেগেছিল। ৮:৬ আয়াতের আলোচনায় সা'দী বলেন, যাঁদের তিরস্কার করা হয়েছিল, তাঁরা এরপর পুরোপুরি মেনে নিয়েছিলেন। তাই সাহাবীদের ছোট ভাবার কোনো সুযোগ এ আয়াত দেয় না।"
+          },
+          {
+            "en": "One more thing needs saying plainly. The you in this verse is the Prophet ﷺ, and the truth he went out with was, in the Muyassar's words, revelation. No one after him receives revelation, so no leader or group can say of its own campaign, our Lord has brought us out, and treat those who hesitate as people arguing with Allah. That conclusion is this article's own. The verse describes one going out, in one year. It is not a call to fight today, and it licenses nothing against any living person or community.",
+            "bn": "আরেকটা কথা সোজাসুজি বলা দরকার। এ আয়াতে 'তুমি' বলতে নবী ﷺ, আর যে সত্য নিয়ে তিনি বেরিয়েছিলেন, মুয়াসসারের ভাষায় তা ছিল ওহী। তাঁর পরে আর কারও কাছে ওহী আসে না। তাই কোনো নেতা বা দল নিজেদের অভিযান নিয়ে বলতে পারে না, আমাদের রব আমাদের বের করে এনেছেন। যারা দ্বিধা করে, তাদের আল্লাহর সঙ্গে তর্ককারী বলেও দাগ দিতে পারে না। এ সিদ্ধান্ত এ লেখার নিজের। আয়াতটি এক বছরের একটিমাত্র বেরোনোর বর্ণনা দেয়। এটি আজ লড়াইয়ের ডাক নয়, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disliked Twice, Good Twice",
+          "bn": "দুবার অপছন্দ, দুবারই কল্যাণ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir unfolds the comparison as two dislikes side by side. They differed over the spoils and each held on to his claim, so Allah took the matter out of their hands, and the Messenger ﷺ divided it with justice and equality; that was the full benefit for them. In the same way they disliked going out to the armed force, and the end of it was guidance, help and victory. Al-Qurtubi keeps the worry behind the first dislike: when something was given to everyone who had brought in a captive, some Companions said that most people would be left with nothing.",
+            "bn": "ইবন কাসীর তুলনাটা খুলে দেখান পাশাপাশি দুটি অপছন্দ হিসেবে। গনীমত নিয়ে তাঁদের মতভেদ হলো, প্রত্যেকে নিজের দাবি আঁকড়ে রইলেন। আল্লাহ তখন বিষয়টা তাঁদের হাত থেকে নিয়ে নিলেন, আর রাসূল ﷺ তা ইনসাফ ও সমতার সঙ্গে ভাগ করে দিলেন। তাতেই ছিল তাঁদের পুরো কল্যাণ। একইভাবে সশস্ত্র বাহিনীর দিকে বেরোতেও তাঁদের মন চায়নি, অথচ তার শেষ হলো হেদায়াত, সাহায্য আর বিজয়ে। প্রথম অপছন্দের পেছনের চিন্তাটা কুরতুবী ধরে রেখেছেন: বন্দি নিয়ে আসা প্রত্যেককে যখন কিছু দেওয়া হলো, কয়েকজন সাহাবী বললেন, তাহলে তো বেশির ভাগ লোকই কিছু পাবে না।"
+          },
+          {
+            "en": "Ibn Kathir then quotes 2:216, where people may dislike a thing while it is good for them. The reflection on that verse adds as-Sa'di's caution: this is certain of good deeds the soul finds hard, but worldly events do not all follow one rule. 8:5 keeps the same care. It does not say the road was good because it was disliked. It was good because it was bi-l-haqq, with the truth. So nobody should be told that their pain must be a blessing in disguise, and dislike alone is not a sign that a path is right, or that it is wrong.",
+            "bn": "এরপর ইবন কাসীর ২:২১৬ উদ্ধৃত করেন, যেখানে বলা হয়েছে, মানুষ এমন জিনিসও অপছন্দ করতে পারে যা তার জন্য ভালো। ওই আয়াতের আলোচনায় সা'দীর একটি সতর্কতা আছে: যে নেক আমল মনের কাছে কঠিন লাগে, তার বেলায় কথাটা নিশ্চিত, কিন্তু দুনিয়ার সব ঘটনা এক নিয়মে চলে না। ৮:৫ আয়াতেও সেই সতর্কতা আছে। এটি বলে না যে অপছন্দ ছিল বলেই পথটা ভালো। পথটা ভালো ছিল, কারণ তা ছিল বিল হাক্ক, সত্যসহ। তাই কাউকে বলা ঠিক নয় যে তার কষ্ট নিশ্চয়ই ছদ্মবেশী নেয়ামত। আর শুধু অপছন্দ দিয়ে কোনো পথ ঠিক না ভুল, তা বোঝা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Setting Out Before the Liking",
+          "bn": "ভালো লাগার আগেই রওনা"
+        },
+        "p": [
+          {
+            "en": "For us the truth of a road is learned differently: from what Allah has made plain, and, in matters He has left open, by asking Him. The istikhara prayer, which Jabir (RA) says the Prophet ﷺ taught them for all matters, is in Sahih al-Bukhari (1166). It is general guidance, not a comment on this verse, and the reflection on 6:50 gives its opening. Its closing request fits a heavy heart: \"And ordain for me whatever is good for me, And make me satisfied with it.\"",
+            "bn": "আমাদের বেলায় কোনো পথ সত্য কি না, তা জানার উপায় আলাদা। আল্লাহ যা স্পষ্ট করে দিয়েছেন, তা থেকে জানি। আর যা তিনি খোলা রেখেছেন, সেখানে তাঁর কাছেই চাই। জাবির (রাঃ) বলেন, নবী ﷺ তাঁদের সব বিষয়ে ইস্তিখারা শেখাতেন। বর্ণনাটি সহীহ বুখারীতে আছে (১১৬৬)। এটি সাধারণ নির্দেশনা, এ আয়াতের ব্যাখ্যা নয়। এর শুরুর কথাগুলো আছে ৬:৫০ আয়াতের আলোচনায়। শেষের চাওয়াটা ভারী মনের সঙ্গে খুব মেলে: \"আর আমার জন্য কল্যাণ নির্ধারণ করে দিন, তা যেখানেই থাকুক, তারপর তাতে আমাকে সন্তুষ্ট করে দিন।\""
+          },
+          {
+            "en": "Try it with one real thing this week: a visit owed, an apology, a debt to clear, a habit to leave. Is it right? Then does my not liking it change that? When someone beside me drags their feet toward a good they have already accepted, can I keep calling them what this verse calls them? And when I look back at a door I left unwillingly, can I see who brought me out?",
+            "bn": "এ সপ্তাহে একটা বাস্তব জিনিস দিয়ে চেষ্টা করে দেখুন: কারও কাছে যাওয়া বাকি আছে, মাফ চাওয়া বাকি, একটা ঋণ শোধ করা বা একটা অভ্যাস ছাড়া বাকি। কাজটা কি ঠিক? তাহলে আমার ভালো না লাগায় কি তা বদলে যায়? যে ভালো কাজ কেউ মেনে নিয়েছে, অথচ পা চলছে ধীরে, তাকে কি আমি সেই নামেই ডাকতে পারি, যে নামে এ আয়াত ডাকে? আর যে দরজা দিয়ে অনিচ্ছায় বেরিয়েছিলাম, সেদিকে তাকালে কি দেখতে পাই কে আমাকে বের করে এনেছিলেন?"
+          }
+        ]
+      }
+    ]
+  },
   "8:6": {
     "sections": [
       {

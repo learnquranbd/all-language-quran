@@ -74963,6 +74963,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Rest your faith on what Allah has made clear, not on who arrives or who leaves, and never stage a belief or a doubt to move other people.",
     "lessonBn": "কে এল আর কে গেল তার উপর নয়, আল্লাহ যা স্পষ্ট করে দিয়েছেন তার উপর ঈমান দাঁড় করান। আর মানুষকে টলাতে কখনো বিশ্বাস বা সন্দেহের অভিনয় করবেন না।"
+  },
+  "8:5": {
+    "reflectionEn": "A door opens and a man walks out of his home. The verse could have said that he left. It says your Lord brought you out, and with the truth. Then, in the same breath, it says that some of the believers did not like it. Nothing is hidden and nobody is named. They are not called pretenders or cowards; they are called believers, people who did not like where the road was going and were on it all the same. I find that kind. I have left comfortable places with a heavy heart and wondered whether the heaviness meant I was going the wrong way. Here the road was right and the hearts were heavy, both at once. What if my reluctance is only a feeling, not a verdict?",
+    "reflectionBn": "দরজা খুলে একজন মানুষ নিজের ঘর থেকে বেরোলেন। আয়াত বলতে পারত, তিনি বের হলেন। বলেছে, তোমার রব তোমাকে বের করে এনেছেন, আর তা সত্যসহ। তারপর একই নিঃশ্বাসে জানিয়েছে, মুমিনদের কেউ কেউ ব্যাপারটা পছন্দ করেননি। কিছুই লুকানো হয়নি, কারও নামও বলা হয়নি। তাঁদের ভণ্ড বা ভীরু বলা হয়নি, বলা হয়েছে মুমিন। পথটা যেদিকে যাচ্ছে তা তাঁদের ভালো লাগেনি, তবু তাঁরা সেই পথেই ছিলেন। কথাটায় আমি মমতা পাই। আমিও ভারী মন নিয়ে আরামের জায়গা ছেড়েছি, আর ভেবেছি, মন ভারী হওয়া মানে কি ভুল পথে যাচ্ছি? এখানে পথ ছিল ঠিক, মনও ছিল ভারী, দুটোই একসঙ্গে। আমার অনিচ্ছাটা যদি শুধু একটা অনুভূতি হয়, কোনো রায় না হয়?",
+    "pointsEn": [
+      "What right thing am I putting off because I am waiting to like it first?",
+      "Looking back, which door did I leave through unwillingly, and what did I find on the other side that I can honestly call good?",
+      "When I feel reluctant, do I ask whether the thing is wrong, or only whether it is uncomfortable?",
+      "Do I let other believers be unwilling for a while without deciding that their faith is weak?",
+      "Is there a comfort I have begun to treat as a right, so that leaving it feels like a loss?"
+    ],
+    "pointsBn": [
+      "কোন ঠিক কাজটা আমি ফেলে রেখেছি, আগে ভালো লাগুক তারপর করব ভেবে?",
+      "পেছনে তাকালে কোন দরজা দিয়ে আমি অনিচ্ছায় বেরিয়েছিলাম? ওপারে এমন কী পেয়েছি, যাকে সত্যি সত্যি ভালো বলতে পারি?",
+      "মন যখন সায় দেয় না, আমি কি খুঁজে দেখি কাজটা ভুল কি না, নাকি শুধু দেখি কাজটা অস্বস্তির কি না?",
+      "অন্য মুমিনদের কিছুদিন অনিচ্ছুক থাকতে দেখলে আমি কি ধৈর্য ধরি, নাকি ধরে নিই তাঁদের ঈমান দুর্বল?",
+      "এমন কোনো আরাম কি আছে, যাকে আমি নিজের পাওনা ভাবতে শুরু করেছি, তাই তা ছাড়তে গেলে মনে হয় কিছু হারালাম?"
+    ],
+    "lessonEn": "A heavy heart does not make a right road wrong: check that the thing is true, then set out, and let the liking come later.",
+    "lessonBn": "মন ভারী বলেই ঠিক পথ ভুল হয়ে যায় না। কাজটা সত্য কি না যাচাই করুন, তারপর বেরিয়ে পড়ুন; ভালো লাগাটা পরে আসুক।"
   }
 };
 
