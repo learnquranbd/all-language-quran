@@ -76581,6 +76581,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah when things go well and turn back to Him when they do not; no person carries your bad luck, for all that reaches you is with Him.",
     "lessonBn": "ভালো দিনে আল্লাহর শোকর করুন, খারাপ দিনে তাঁর দিকেই ফিরুন। কোনো মানুষ আপনার দুর্ভাগ্য বয়ে আনে না। আপনার কাছে যা পৌঁছায়, সবই তাঁর কাছ থেকে।"
+  },
+  "5:117": {
+    "reflectionEn": "Isa (AS) has denied what was claimed in his name. Now he says what he did teach, and it fits in one line: worship Allah, my Lord and your Lord. Nothing of his own was added. Then he marks the edge of his watch. I was a witness over them while I was among them. After You took me, You were the Watcher over them, and You witness everything. His seeing had a beginning and an end; Allah's has neither. I also have people near me for a while: children, students, friends. Have I passed on what Allah asked of me, without mixing in my own wishes? And when they move beyond my sight, do I remember who was watching over them all along?",
+    "reflectionBn": "তাঁর নামে যা দাবি করা হয়েছিল, ঈসা (আঃ) তা অস্বীকার করেছেন। এবার বলছেন তিনি আসলে কী শিখিয়েছিলেন, আর তা এক লাইনেই ধরে যায়: আল্লাহর ইবাদত করো, যিনি আমার রব, তোমাদেরও রব। নিজের থেকে কিছুই যোগ করেননি। তারপর নিজের দেখার সীমাটাও তিনি জানিয়ে দেন। যতদিন তাদের মাঝে ছিলাম, ততদিন আমি তাদের সাক্ষী ছিলাম। আপনি আমাকে তুলে নেওয়ার পর তাদের উপর নজর রেখেছেন আপনিই, আর আপনি তো সবকিছুরই সাক্ষী। তাঁর দেখার শুরু ছিল, শেষও ছিল। আল্লাহর দেখার শুরু নেই, শেষও নেই। আমার কাছেও কিছু মানুষ কিছুদিনের জন্য আছে: সন্তান, ছাত্র, বন্ধু। আল্লাহ যা পৌঁছাতে বলেছেন, নিজের ইচ্ছা না মিশিয়ে তা কি তাদের কাছে পৌঁছে দিয়েছি? আর তারা যখন আমার চোখের আড়ালে চলে যায়, তখন কি মনে রাখি, শুরু থেকে আসলে কে তাদের দেখে রাখছিলেন?",
+    "pointsEn": [
+      "If I had to sum up in one line what I have taught the people closest to me, what would that line honestly be?",
+      "Where have I passed off my own taste or habit as something Allah commanded?",
+      "Who is among us now, under my care, whom I keep meaning to speak to and have not?",
+      "Do I speak with confidence about things I was never there to see?",
+      "Whom can I no longer watch over, and have I placed them in Allah's care by name?"
+    ],
+    "pointsBn": [
+      "সবচেয়ে কাছের মানুষদের আমি এতদিন কী শিখিয়েছি, তা এক লাইনে বলতে হলে সত্যি করে কী বলতাম?",
+      "নিজের পছন্দ বা অভ্যাসকে কোথায় আল্লাহর হুকুম বলে চালিয়ে দিয়েছি?",
+      "আমার দায়িত্বে এখন কে আছে, যার সঙ্গে কথা বলব বলব করেও বলা হয়ে ওঠেনি?",
+      "যা নিজের চোখে দেখিনি, তা নিয়েও কি আমি জোর গলায় কথা বলি?",
+      "কাকে দেখে রাখা আর আমার সাধ্যে নেই? তার নাম ধরে কি তাকে আল্লাহর হেফাজতে সঁপে দিয়েছি?"
+    ],
+    "lessonEn": "Pass on what Allah commanded without adding to it, care for people while they are with you, and trust them to the Watcher who sees them when you cannot.",
+    "lessonBn": "আল্লাহ যা হুকুম করেছেন, কিছু না বাড়িয়ে তা পৌঁছে দিন। মানুষ যতদিন কাছে আছে, ততদিন তাদের যত্ন নিন। আর যখন আপনি দেখতে পান না, তখন তাদের সঁপে দিন সেই রবের কাছে, যিনি সব সময় দেখছেন।"
   }
 };
 

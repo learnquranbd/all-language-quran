@@ -13699,6 +13699,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:117": {
+    "sections": [
+      {
+        "h": {
+          "en": "Now What He Did Say",
+          "bn": "এবার তিনি যা বলেছিলেন"
+        },
+        "p": [
+          {
+            "en": "In 5:116 'Isa (AS) has said what he could never have claimed. Here he says what he did teach. As-Sa'di marks the turn: then he stated openly what he had commanded the Children of Israel. Twenty-nine Arabic words hold three statements: what he told them, what he saw of them while he was there, and who watched over them after that. The first two are his own part. The third he leaves with Allah, and 5:118 goes on from that point to what will be done with them.",
+            "bn": "যে দাবি ঈসা (আঃ) কখনো করতেই পারেন না, ৫:১১৬ আয়াতে তিনি সে কথা বলেছেন। এবার বলছেন, আসলে কী শিখিয়েছিলেন। সা'দী মোড়টা ধরিয়ে দেন: বনী ইসরাঈলকে তিনি যে আদেশ দিয়েছিলেন, এখানে তা খোলাখুলি জানালেন। ঊনত্রিশটি আরবি শব্দে তিনটি কথা আছে: তিনি তাদের কী বলেছিলেন, কাছে থেকে তাদের কী দেখেছিলেন, আর তারপর কে তাদের উপর নজর রেখেছেন। প্রথম দুটি তাঁর নিজের অংশ। তৃতীয়টি তিনি আল্লাহর হাতে ছেড়ে দেন। তাদের সঙ্গে কী করা হবে, সে কথা আসে এর পরে, ৫:১১৮ আয়াতে।"
+          },
+          {
+            "en": "At-Tabari closes his comment on this verse with the view of a group of the people of knowledge: the answer 'Isa (AS) gave his Lord was itself from Allah. He traces it to Tawus, and the words he quotes for it are those of 5:116, where the reflection gives the report of Abu Hurayrah (RA) on the same point. What follows here stays with the rest of his reply: one message, one limit and one name of Allah.",
+            "bn": "এ আয়াতের আলোচনা তাবারী শেষ করেন একদল আলিমের মত দিয়ে: ঈসা (আঃ) রবকে যে জবাব দিয়েছিলেন, সেই জবাবটাও এসেছিল আল্লাহর কাছ থেকে। কথাটি তিনি তাঊস থেকে বর্ণনা করেন, আর এর জন্য উদ্ধৃত করেন ৫:১১৬ আয়াতের কথাগুলো। একই বিষয়ে আবু হুরাইরা (রাঃ)-এর বর্ণনা ওই আয়াতের আলোচনায় আছে। এ আলোচনা থাকবে জবাবের বাকি অংশ নিয়ে: একটি বার্তা, একটি সীমা আর আল্লাহর একটি নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Beyond the Message",
+          "bn": "বার্তার বাইরে একটি কথাও নয়"
+        },
+        "p": [
+          {
+            "en": "Ma qultu lahum illa ma amartani bih: I said to them nothing but what You commanded me. At-Tabari explains it as, only the words You commanded me to say to them. Ibn Kathir: I called them only to what You sent me with and commanded me to convey. Al-Muyassar adds that it was revealed to him, and names it: singling You out in oneness and worship. Al-Qurtubi says when and what: in this world, with tawhid. In all of these the message starts with Allah, and 'Isa (AS) carries it.",
+            "bn": "মা কুলতু লাহুম ইল্লা মা আমারতানী বিহ: আপনি আমাকে যা হুকুম করেছেন, তা ছাড়া তাদের আমি কিছুই বলিনি। তাবারীর ব্যাখ্যা: যে কথা আপনি আমাকে তাদের বলতে বলেছিলেন, কেবল সেটুকুই বলেছি। ইবন কাসীর বলেন: যা দিয়ে আপনি আমাকে পাঠিয়েছেন আর যা পৌঁছাতে বলেছেন, আমি তাদের শুধু সেদিকেই ডেকেছি। মুয়াসসার জানায়, তা ছিল তাঁর কাছে আসা ওহী, আর তার বিষয় ছিল এক আল্লাহকে মানা ও শুধু তাঁরই ইবাদত করা। কুরতুবী সময় আর বিষয় দুটোই বলেন: দুনিয়ায়, তাওহীদের কথা। সবার ব্যাখ্যাতেই বার্তার শুরু আল্লাহর কাছে, ঈসা (আঃ) তার বাহক।"
+          },
+          {
+            "en": "As-Sa'di listens for the voice behind the words: I am a servant who follows Your command, not one who is bold before Your greatness. The wording carries that humility. A denial comes first, I said nothing to them, and then a single exception, what You commanded. A message can be spoiled by what is held back and also by what is slipped in. This sentence, as we read it, shuts the door on anything slipped in.",
+            "bn": "কথার পেছনের সুরটা সা'দী শোনান এভাবে: আমি এমন বান্দা, যে আপনার হুকুম মেনে চলে, আপনার মহিমার সামনে দুঃসাহস দেখায় না। বাক্যের গড়নেও সেই বিনয় আছে। আগে আসে অস্বীকার, তাদের আমি কিছুই বলিনি। তারপর একটিমাত্র ব্যতিক্রম, আপনি যা হুকুম করেছেন তা ছাড়া। বার্তা নষ্ট হয় কিছু চেপে গেলে, আবার নিজের কথা ঢুকিয়ে দিলেও। আমাদের পড়ায়, এ বাক্য নিজের কথা ঢোকানোর পথটাই বন্ধ করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Lord, Named Twice",
+          "bn": "রব একজনই, নাম এসেছে দুবার"
+        },
+        "p": [
+          {
+            "en": "Ani 'budu Allaha rabbi wa rabbakum: worship Allah, my Lord and your Lord. As-Sa'di says this command, to worship Allah alone and keep the religion sincerely for Him, contains two things. It forbids taking me and my mother as two gods besides Allah, and it makes plain that I am a servant who has a Lord: as He is your Lord, so He is mine. Al-Baghawi adds, associate nothing with Him. The Qur'an gives the same call in his voice in 3:51, 5:72, 19:36 and 43:64, and the reflection on 5:72 looks at the order of its words.",
+            "bn": "আনি'বুদুল্লাহা রাব্বী ওয়া রাব্বাকুম: আল্লাহর ইবাদত করো, যিনি আমার রব, তোমাদেরও রব। আদেশটা হলো একমাত্র আল্লাহর ইবাদত করা আর দ্বীনকে তাঁর জন্যই খাঁটি রাখা। সা'দী বলেন, এর ভেতরে দুটি কথা আছে। আল্লাহকে ছেড়ে আমাকে ও আমার মাকে ইলাহ বানাতে এখানে মানা করা হয়েছে। আর পরিষ্কার জানানো হয়েছে, আমি এক বান্দা, আমারও রব আছেন: তিনি যেমন তোমাদের রব, তেমনি আমারও। বাগাভী বলেন, তাঁর সঙ্গে কোনো কিছু শরিক কোরো না। ৩:৫১, ৫:৭২, ১৯:৩৬ ও ৪৩:৬৪ আয়াতেও কুরআন তাঁর মুখে এই একই ডাক শোনায়। শব্দগুলোর ক্রম নিয়ে কথা আছে ৫:৭২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi stops at the small word an that stands before the command. It may simply explain what was said, like the an of 38:6, where the leading men go off saying, walk on. It may give the verb its object: I mentioned to them nothing but the worship of Allah. Or a bi- may be understood before it, so that the command itself was this, worship Allah. All three reach the same sense: what he was ordered to say and what he said are a single sentence.",
+            "bn": "আদেশের আগে ছোট্ট একটি শব্দ আছে, 'আন'। কুরতুবী সেখানে থামেন। শব্দটি কেবল আগের কথাটা খুলে বলতে পারে, যেমন ৩৮:৬ আয়াতে নেতারা চলে যেতে যেতে বলে, চলো। আবার অর্থ হতে পারে: আল্লাহর ইবাদত ছাড়া আর কিছুর কথাই আমি তাদের কাছে তুলিনি। কিংবা এর আগে একটি 'বি' ধরে নেওয়া যায়, তখন হুকুমটাই দাঁড়ায় এই: আল্লাহর ইবাদত করো। তিনটি পথই পৌঁছায় একই অর্থে: তাঁকে যা বলতে বলা হয়েছিল আর তিনি যা বলেছেন, দুটো একই বাক্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Witness While He Was There",
+          "bn": "যতদিন ছিলেন, ততদিনের সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "Wa kuntu 'alayhim shahidan ma dumtu fihim: and I was a witness over them as long as I was among them. At-Tabari: while I was in their midst I witnessed what they did, their deeds and their words. Ibn Kathir says the same of their deeds. Al-Qurtubi gives shahid another shade, hafiz, a guardian of what I commanded them. As-Sa'di names what the witness tells apart: who upheld this command and who did not. So this is no passer-by. He stands there with the message and sees what people do with it.",
+            "bn": "ওয়া কুনতু আলাইহিম শাহীদাম মা দুমতু ফীহিম: যতদিন তাদের মাঝে ছিলাম, ততদিন আমি তাদের উপর সাক্ষী ছিলাম। তাবারী বলেন: তাদের মাঝে থাকতে তাদের কাজ আর কথা, দুটোই আমি দেখেছি। ইবন কাসীরও তাদের আমলের সাক্ষী থাকার কথা বলেন। কুরতুবী শাহীদ শব্দে আরেকটু ভিন্ন অর্থ দেখেন, হাফীয: তাদের যে হুকুম দিয়েছিলাম, তার পাহারাদার। আর সা'দী বলে দেন সাক্ষী কাদের আলাদা করে চেনেন: কে এ আদেশ মেনে চলেছে, আর কে মানেনি। তাই তিনি পথচলতি দর্শক নন। বার্তা নিয়ে তিনি মাঝখানে দাঁড়িয়ে আছেন, আর দেখছেন মানুষ তা নিয়ে কী করে।"
+          },
+          {
+            "en": "Then the limit: ma dumtu fihim. Al-Qurtubi parses it as a span of time, the time of my staying among them, and al-Baghawi glosses dumtu as aqamtu, I stayed. At-Tabari spells out what follows from it. I witnessed only some things, he has 'Isa (AS) say: what I saw with my own eyes while I lived among the people, and to that I testify. A prophet tells his Lord where his own seeing stopped. In 5:109 the messengers, asked together, hand knowledge back as well.",
+            "bn": "তারপর আসে সীমা: মা দুমতু ফীহিম। কুরতুবীর ব্যাখ্যায় এ এক সময়ের মাপ, তাদের মাঝে আমার থাকার সময়টুকু। বাগাভী দুমতু শব্দের অর্থ করেন আকামতু, আমি থেকেছি। এর ফল কী দাঁড়ায়, তাবারী তা ঈসা (আঃ)-এর মুখে খুলে বলেন: আমি কেবল কিছু বিষয়ের সাক্ষী। মানুষের মাঝে থাকতে নিজের চোখে যা দেখেছি, সাক্ষ্য দিচ্ছি শুধু সেটুকুর। একজন নবী তাঁর রবকে জানাচ্ছেন, তাঁর নিজের দেখা কোথায় গিয়ে থেমেছে। ৫:১০৯ আয়াতে রাসূলদের একসঙ্গে জিজ্ঞেস করা হলে তাঁরাও জ্ঞান আল্লাহর কাছেই ফিরিয়ে দেন।"
+          },
+          {
+            "en": "The phrase ma dumtu, as long as I am, comes in one other verse, and the speaker there is also 'Isa (AS). In 19:31, as a child, he says Allah enjoined prayer and zakah on him ma dumtu hayyan, as long as I am alive. Setting the two verses side by side is our own step. His worship was measured by his life, and his watching over people by his presence among them. The reflection on 4:41 tells of the Prophet ﷺ using words close to these.",
+            "bn": "মা দুমতু, মানে আমি যতদিন আছি, কথাটি আরও একটি আয়াতে এসেছে, আর সেখানেও বক্তা ঈসা (আঃ)। ১৯:৩১ আয়াতে শিশু অবস্থায় তিনি বলেন, আল্লাহ তাঁকে নামায ও যাকাতের আদেশ দিয়েছেন মা দুমতু হাইয়া, যতদিন আমি বেঁচে থাকি। আয়াত দুটি পাশাপাশি রাখার কাজটা আমাদের। তাঁর ইবাদতের মেয়াদ ছিল তাঁর জীবন, আর মানুষের উপর সাক্ষী থাকার মেয়াদ তাদের মাঝে তাঁর থাকা। নবী ﷺ-ও এর কাছাকাছি কথা বলেছিলেন, তা আছে ৪:৪১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When You Took Me",
+          "bn": "যখন আপনি আমাকে তুলে নিলেন"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma tawaffaytani: then, when You took me. The verb shares its root with the word Allah speaks to 'Isa (AS) in 3:55. At-Tabari: when You took me to Yourself. Al-Baghawi: You took me and raised me to You. Al-Muyassar: when You completed my term on the earth and raised me to heaven alive. Al-Qurtubi: the meaning is, when You raised me to heaven. Ibn Kathir and as-Sa'di, on this verse, pass over the verb without explaining it.",
+            "bn": "ফালাম্মা তাওয়াফফাইতানী: তারপর যখন আপনি আমাকে তুলে নিলেন। ৩:৫৫ আয়াতে আল্লাহ ঈসা (আঃ)-কে যে শব্দটি বলেছিলেন, এ ক্রিয়া সেই একই মূলের। তাবারী: যখন আপনি আমাকে আপনার কাছে নিয়ে নিলেন। বাগাভী: আমাকে নিয়ে নিলেন এবং আপনার কাছে উঠিয়ে নিলেন। মুয়াসসার: পৃথিবীতে আমার মেয়াদ যখন পূর্ণ করলেন, আর আমাকে জীবিত অবস্থায় আসমানে উঠিয়ে নিলেন। কুরতুবী: অর্থ হলো, যখন আপনি আমাকে আসমানে তুলে নিলেন। ইবন কাসীর ও সা'দী এ আয়াতে ক্রিয়াটির আলাদা ব্যাখ্যা দেননি।"
+          },
+          {
+            "en": "Al-Qurtubi also reports a different view, with no name attached: that the verse shows Allah caused him to die before raising him. He does not accept it, because, he says, the reports support one another that 'Isa (AS) was raised, is alive in heaven, and will descend and kill the Dajjal. Then he quotes al-Hasan: wafat in the Book of Allah is of three kinds, the wafat of death, as in 39:42, of sleep, as in 6:60, and of being raised, as in 3:55. The reflection on 3:55 sets out the readings there, including a report from Ibn 'Abbas (RA) that gives the word as death.",
+            "bn": "কুরতুবী আরেকটি মতও আনেন, তবে কারও নাম বলেন না: এ আয়াত নাকি দেখায়, উঠিয়ে নেওয়ার আগে আল্লাহ তাঁকে মৃত্যু দিয়েছিলেন। মতটি তিনি মানেন না। তাঁর যুক্তি, বহু বর্ণনা পরস্পরকে সমর্থন করে যে ঈসা (আঃ)-কে উঠিয়ে নেওয়া হয়েছে, তিনি আসমানে জীবিত, আর তিনি নেমে এসে দাজ্জালকে হত্যা করবেন। এরপর তিনি হাসানের কথা উদ্ধৃত করেন: আল্লাহর কিতাবে ওফাতের তিনটি ধরন আছে। মৃত্যুর ওফাত, যেমন ৩৯:৪২ আয়াতে। ঘুমের ওফাত, যেমন ৬:৬০ আয়াতে। আর উঠিয়ে নেওয়ার ওফাত, যেমন ৩:৫৫ আয়াতে। ৩:৫৫ আয়াতের আলোচনায় শব্দটির নানা ব্যাখ্যা সাজানো আছে। ইবন আব্বাস (রাঃ)-এর একটি বর্ণনাও সেখানে আছে, যাতে এর অর্থ মৃত্যু।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 5:116 and 5:117 together, argues from the setting. Using this verse to deny that he was raised, and to establish his natural death, is not a sound inference, it says: the conversation takes place on the Day of Resurrection, and by then he will have descended and died. That argument depends on when the words are spoken, and the reflection on 5:116 tells who places them on that Day and who at his raising. The readings are left here with those who hold them.",
+            "bn": "মাআরিফুল কুরআন ৫:১১৬ ও ৫:১১৭ আয়াতের আলোচনা একসঙ্গে করে, আর যুক্তি টানে সময় থেকে। সেখানে বলা হয়েছে, এ আয়াত দিয়ে তাঁর উঠিয়ে নেওয়া অস্বীকার করা আর স্বাভাবিক মৃত্যু প্রমাণ করা ঠিক নয়। কারণ এ কথাবার্তা হবে কিয়ামতের দিন, আর তার আগেই তিনি নেমে আসবেন, তাঁর মৃত্যুও হয়ে যাবে। যুক্তিটি নির্ভর করে কথাগুলো কখন বলা হচ্ছে তার উপর। কে একে কিয়ামতের দিনে রাখেন আর কে রাখেন উঠিয়ে নেওয়ার সময়ে, তা ৫:১১৬ আয়াতের আলোচনায় আছে। মতগুলো এখানে যাঁর যাঁর নামেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Lookout and the Watcher",
+          "bn": "পাহারার উঁচু জায়গা"
+        },
+        "p": [
+          {
+            "en": "Kunta anta r-raqiba 'alayhim: You, You were the Watcher over them. Al-Qurtubi notes that the second You is there for emphasis. As-Suddi and Ibn Jurayj, in at-Tabari, explain raqib as hafiz, a keeper, and at-Tabari fills out the prophet's sentence: You, not I. Al-Baghawi says He preserves their deeds. As-Sa'di says He sees into their secrets and what their hearts hide. Al-Qurtubi traces the word to muraqaba, attentive care, and says a lookout post is called marqaba because the watcher stands there, high up.",
+            "bn": "কুনতা আনতার রাকীবা আলাইহিম: তাদের উপর নজর রেখেছিলেন আপনি, আপনিই। কুরতুবী জানান, দ্বিতীয় 'আপনি' এসেছে জোর দিতে। তাবারীর বর্ণনায় সুদ্দী ও ইবন জুরাইজ রাকীব শব্দের অর্থ করেন হাফীয, যিনি হেফাজত করেন। নবীর কথাটা তাবারী পুরো করে বলেন: আপনি, আমি নই। বাগাভী বলেন, তিনি তাদের আমল সংরক্ষণ করেন। সা'দী বলেন, তিনি তাদের গোপন কথা আর মনের ভেতরটাও দেখেন। কুরতুবী শব্দটির মূল দেখান মুরাকাবায়, মানে মনোযোগ দিয়ে খেয়াল রাখা। তিনি বলেন, পাহারা দেওয়ার জায়গাকে মারকাবা বলে, কারণ পাহারাদার সেখানে উঁচুতে দাঁড়ায়।"
+          },
+          {
+            "en": "The verse closes on the word it used earlier. 'Isa (AS) was shahid with a limit, as long as I was among them. Allah is shahid with none: wa anta 'ala kulli shay'in shahid, and You are Witness over everything. At-Tabari draws the contrast himself: You witness everything, since nothing is hidden from You, while I witnessed only some things. As-Sa'di unfolds it as knowledge, hearing and sight that take in all there is to know, hear and see. Al-Qurtubi reads, what I said and what they said, or, it is also said, who disobeyed and who obeyed.",
+            "bn": "আগে যে শব্দ এসেছিল, আয়াত শেষ হয় সেই শব্দেই। ঈসা (আঃ) শাহীদ ছিলেন, তবে সীমার ভেতরে: যতদিন আমি তাদের মাঝে ছিলাম। আল্লাহ শাহীদ, কোনো সীমা ছাড়াই: ওয়া আনতা আলা কুল্লি শাইইন শাহীদ, আপনি সবকিছুরই সাক্ষী। তফাতটা তাবারী নিজেই দেখান: আপনি সব দেখেন, কিছুই আপনার কাছে লুকানো নয়, আর আমি দেখেছি কেবল কিছু বিষয়। সা'দী একে খুলে বলেন জ্ঞান, শ্রবণ ও দৃষ্টি দিয়ে: জানার, শোনার ও দেখার যা কিছু আছে, সবই তাঁর আওতায়। কুরতুবীর ব্যাখ্যা, আমি যা বলেছি আর তারা যা বলেছে। আরেক মতে, কে অবাধ্য হয়েছে আর কে মেনে চলেছে।"
+          },
+          {
+            "en": "At-Tabari finds something further here. It makes clear, he says, that Allah let 'Isa (AS) know what the people had done and said only after taking him to Himself, by asking him, did you say to the people, take me and my mother as two gods? The next thought is ours. Words were being spoken in his name, and he was not there to hear or correct them. Yet nothing had gone unseen. Their Watcher had never left.",
+            "bn": "তাবারী এখানে আরও কিছু দেখেন। তিনি বলেন, এ থেকে পরিষ্কার হয়, লোকেরা কী করেছে আর কী বলেছে, আল্লাহ তা ঈসা (আঃ)-কে জানিয়েছেন তাঁকে নিজের কাছে তুলে নেওয়ার পরেই। জানিয়েছেন এই প্রশ্ন দিয়ে: তুমি কি মানুষকে বলেছিলে, আমাকে ও আমার মাকে দুটি ইলাহ বানাও? এর পরের ভাবনাটা আমাদের। তাঁর নামে নানা কথা চলছিল, অথচ শোনার বা শুধরে দেওয়ার জন্য তিনি সেখানে ছিলেন না। তবু কিছুই অদেখা থাকেনি। তাদের উপর যিনি আসল রাকীব, তিনি তো কখনো চলে যাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Our Prophet Will Repeat",
+          "bn": "আমাদের নবী ﷺ-ও বলবেন এ কথা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi both bring a sermon of the Prophet ﷺ here, from Ibn 'Abbas (RA), and Ibn Kathir notes that al-Bukhari recorded it at this verse. Al-Bukhari's shorter text of it, number 4626, has the Prophet ﷺ say: \"You will be gathered, and some people will be taken off to the left, so I will say as the righteous servant said: And I was a witness over them as long as I was among them, up to His words, the Mighty, the Wise\" (our translation). The closing words are the end of 5:118.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই এখানে ইবন আব্বাস (রাঃ) থেকে নবী ﷺ-এর একটি খুতবা আনেন। ইবন কাসীর জানান, বুখারী এটি এ আয়াতের কাছেই এনেছেন। বুখারীর ছোট বর্ণনাটিতে, ৪৬২৬ নম্বরে, নবী ﷺ বলেন: \"তোমাদের সমবেত করা হবে, আর কিছু লোককে বাঁ দিকে নিয়ে যাওয়া হবে। তখন আমি তা-ই বলব, যা নেক বান্দা বলেছিলেন: যতদিন আমি তাদের মাঝে ছিলাম, ততদিন আমি তাদের উপর সাক্ষী ছিলাম, তাঁর বাণী 'মহাপরাক্রমশালী, প্রজ্ঞাময়' পর্যন্ত\" (আমাদের অনুবাদ)। শেষের শব্দগুলো ৫:১১৮ আয়াতের সমাপ্তি।"
+          },
+          {
+            "en": "The longer sermon is taken up in the reflection on 21:104. What matters here is whose words he borrows. He too was a witness while he lived among his people, and for what came after him he will use the sentence of 'Isa (AS) and leave it with Allah. The report names no one, and it gives nobody the right to name anyone. Notice also the title he chooses, al-'abd as-salih, the righteous servant. It is the very thing 'Isa (AS) says of himself in this verse, when he calls Allah my Lord.",
+            "bn": "লম্বা খুতবাটির কথা ২১:১০৪ আয়াতের আলোচনায় আছে। এখানে দেখার বিষয়, তিনি কার কথা ধার নিচ্ছেন। তিনিও নিজের মানুষদের মাঝে থাকতে তাদের সাক্ষী ছিলেন। তাঁর পরে যা ঘটেছে, তার বেলায় তিনি ঈসা (আঃ)-এর বাক্যটিই বলবেন, আর বিষয়টা আল্লাহর হাতে ছেড়ে দেবেন। হাদীসটি কারও নাম নেয় না, কাউকে চিহ্নিত করার অধিকারও কাউকে দেয় না। আর খেয়াল করুন, তিনি কোন পরিচয়ে তাঁকে ডাকছেন: আল-আবদুস সালিহ, নেক বান্দা। এ আয়াতে আল্লাহকে 'আমার রব' বলে ঈসা (আঃ) নিজের ঠিক এ পরিচয়ই দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Difference Spoken With Respect",
+          "bn": "মতের অমিল, সম্মানের ভাষায়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a prophet's account before his Lord of what he taught and of how long he was there to see it. It licenses nothing against any living person or community, no insult, no contempt and no harm. Christians hold 'Isa (AS) dear, as Muslims do, and the two differ over who he is. A Muslim can say what this verse says, that he called people to his Lord and theirs, and say it truthfully and kindly. In it he accuses nobody by name.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বলে, তা-ই বলে: একজন নবী তাঁর রবের সামনে হিসাব দিচ্ছেন, তিনি কী শিখিয়েছেন আর কতদিন কাছে থেকে দেখেছেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না, না অপমানের, না ঘৃণার, না ক্ষতির। মুসলিমদের মতো খ্রিস্টানরাও ঈসা (আঃ)-কে ভালোবাসেন, তবে তিনি কে, তা নিয়ে দুই পক্ষের মত আলাদা। এ আয়াতের কথাটা একজন মুসলিম সত্য রেখে, নরম গলায় বলতে পারেন: তিনি মানুষকে ডেকেছিলেন তাঁর রবের দিকে, যিনি তাদেরও রব। আয়াতে তিনি কারও নাম ধরে অভিযোগ করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Own Short Watch",
+          "bn": "আমার অল্প দিনের পাহারা"
+        },
+        "p": [
+          {
+            "en": "Every trust we hold has its own as long as I was among them. Children live at home for some years. A class has its teacher for one. A friend lives nearby until a job takes him away. While they are near, the verse gives two things to check. Did I pass on what Allah commanded, without dressing up my own preferences as His? And was I really present, seeing how they were, or only living in the same house? That window closes, often with no announcement.",
+            "bn": "আমাদের প্রতিটি দায়িত্বেরই একটা 'যতদিন আমি তাদের মাঝে ছিলাম' আছে। সন্তান ঘরে থাকে কয়েক বছর। একটা ক্লাস শিক্ষককে পায় এক বছরের জন্য। বন্ধু পাশে থাকে, যতদিন না চাকরি তাকে দূরে নিয়ে যায়। তারা কাছে থাকতে থাকতে এ আয়াত দুটি জিনিস মিলিয়ে নিতে বলে। আল্লাহর হুকুম কি পৌঁছে দিয়েছি, নিজের পছন্দকে তাঁর হুকুম বলে না সাজিয়ে? আর আমি কি সত্যিই পাশে ছিলাম, তারা কেমন আছে তা দেখেছি, নাকি শুধু এক ছাদের নিচে থেকেছি? এ সুযোগ একদিন ফুরায়, বেশির ভাগ সময় জানান না দিয়েই।"
+          },
+          {
+            "en": "Then comes the day when I am no longer there. A daughter settles in another city, a student stops writing, and in time I am taken myself. The verse does not teach us to stop caring. It tells us in whose care they were from the start. My watching covered a few hours and a few rooms; His covers everything, the years I was beside them as much as the years after. So do your part while it is yours, and for those you can no longer follow, say to Him: You are the Watcher over them.",
+            "bn": "তারপর এমন দিন আসে, যখন আমি আর সেখানে নেই। মেয়ে অন্য শহরে সংসার পাতে, ছাত্র যোগাযোগ করা ছেড়ে দেয়, আর একদিন আমাকেই তুলে নেওয়া হয়। আয়াতটি মায়া ছেড়ে দিতে শেখায় না। শুধু জানিয়ে দেয়, শুরু থেকেই তারা কার হেফাজতে ছিল। আমার চোখে ধরা পড়েছে অল্প কিছু সময়, অল্প কিছু ঘর। তাঁর দেখায় সবই আছে, আমি পাশে থাকার বছরগুলো যেমন, পরের বছরগুলোও তেমন। তাই যতদিন দায়িত্ব আপনার, নিজের কাজটুকু করে যান। আর যাদের পিছু পিছু আর যেতে পারেন না, তাদের জন্য তাঁকে বলুন: তাদের উপর নজর রাখছেন তো আপনিই।"
+          }
+        ]
+      }
+    ]
+  },
   "5:118": {
     "sections": [
       {
