@@ -78241,6 +78241,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for the many kinds of good He gives, naming them one by one, and seek His gardens by living as someone who will stand before Him.",
     "lessonBn": "আল্লাহর দেওয়া নানা রকমের নিয়ামতের নাম ধরে ধরে শুকরিয়া আদায় করুন, আর তাঁর সামনে দাঁড়াতে হবে এ কথা মনে রেখে চলে তাঁর বাগানের পথ ধরুন।"
+  },
+  "38:31": {
+    "reflectionEn": "It is late in the day, and fine horses are being brought before Sulayman (AS). The verse does not even use the word horses. It tells us how they stand, light and ready on their feet, and how well they run. This beauty passes before a man whom Allah has just called an excellent servant, one who keeps turning back to Him. There is no blame in the verse for looking. It only sets the scene: a gift, an hour, and a servant. Each of us has such a line of lovely things: a garden in flower, a car polished and waiting, a screen that always has one thing more to show. Can I enjoy the sight, and still remember who gave it and what hour it is?",
+    "reflectionBn": "বেলা পড়ে এসেছে। সুলাইমান (আঃ)-এর সামনে আনা হচ্ছে চমৎকার সব ঘোড়া। আয়াতে কিন্তু ঘোড়া শব্দটাই নেই। আছে তাদের দাঁড়ানোর ভঙ্গি, হালকা পায়ে যেন তৈরি হয়ে আছে। আর আছে তাদের ছোটার গুণ। এত সৌন্দর্য যাঁর সামনে দিয়ে যাচ্ছে, একটু আগেই আল্লাহ তাঁকে বলেছেন চমৎকার বান্দা, যিনি বারবার তাঁর দিকে ফেরেন। তাকিয়ে দেখার জন্য আয়াতে কোনো তিরস্কার নেই। শুধু দৃশ্যটা সাজানো হয়েছে: নিয়ামত, সময় আর একজন বান্দা। আমাদের প্রত্যেকের সামনেও এমন সুন্দর জিনিসের সারি আছে। ফুলে ভরা বাগান, ধুয়েমুছে রাখা গাড়ি, কিংবা এমন এক পর্দা যেখানে দেখার জিনিস ফুরায় না। দেখার আনন্দটুকু নিয়েও কি আমি মনে রাখতে পারি, এ কার দেওয়া, আর এখন কোন সময়?",
+    "pointsEn": [
+      "Which beautiful thing that Allah gave me did I look at today without thanking Him?",
+      "What is usually in front of my eyes when the late afternoon comes, and what is waiting for me at that hour?",
+      "When something I own is admired, do I think of the One who gave it, or only of myself?",
+      "Do I look after the things and the living creatures I depend on, or only enjoy having them?",
+      "Would those who know me best call me someone who keeps turning back to Allah?"
+    ],
+    "pointsBn": [
+      "আল্লাহর দেওয়া কোন সুন্দর জিনিসটা আজ দেখলাম, অথচ শোকর করলাম না?",
+      "বিকেল গড়িয়ে এলে সাধারণত আমার চোখের সামনে কী থাকে? আর সে সময়ে কোন কাজ আমার অপেক্ষায় থাকে?",
+      "আমার কোনো জিনিসের কেউ প্রশংসা করলে কি দাতার কথা মনে পড়ে, নাকি শুধু নিজের কথা?",
+      "যেসব জিনিস আর প্রাণীর উপর আমি নির্ভর করি, তাদের যত্ন নিই, নাকি শুধু থাকার আনন্দটাই ভোগ করি?",
+      "যারা আমাকে সবচেয়ে কাছ থেকে চেনে, তারা কি বলবে আমি বারবার আল্লাহর দিকে ফিরি?"
+    ],
+    "lessonEn": "Enjoy the fine things Allah sets before you as His gifts, and keep one eye on the hour, so that the gift never makes you forget the Giver.",
+    "lessonBn": "আল্লাহ যে সুন্দর জিনিস সামনে এনে দেন, তাঁর দান জেনেই তা উপভোগ করুন। সময়ের দিকেও খেয়াল রাখুন, যেন দান পেয়ে দাতাকে ভুলে না যান।"
   }
 };
 

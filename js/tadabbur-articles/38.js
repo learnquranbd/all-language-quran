@@ -3647,6 +3647,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:31": {
+    "sections": [
+      {
+        "h": {
+          "en": "Steeds Named Without the Noun",
+          "bn": "নাম না নিয়েই ঘোড়ার কথা"
+        },
+        "p": [
+          {
+            "en": "Idh 'urida 'alayhi bi-l-'ashiyyi s-safinatu l-jiyad: when there were shown to him, late in the day, the poised, swift steeds. He is Sulayman (AS). The verse before, 38:30, has just named him as Allah's gift to Dawud (AS) and praised him in a few words: an excellent servant who keeps turning back. This verse, in six Arabic words, opens the first scene the surah tells about him. So we meet the man through Allah's praise before we meet his horses.",
+            "bn": "ইয উরিদা আলাইহি বিল আশিয়্যিস সাফিনাতুল জিয়াদ: যখন পড়ন্ত বেলায় তাঁর সামনে আনা হলো স্থির ভঙ্গিতে দাঁড়ানো, দ্রুতগামী ঘোড়াগুলো। তিনি সুলাইমান (আঃ)। ঠিক আগের আয়াত ৩৮:৩০ জানিয়েছে, দাঊদ (আঃ)-কে আল্লাহ তাঁকে দান করেছিলেন। অল্প কথায় তাঁর প্রশংসাও করেছে: চমৎকার বান্দা, যিনি বারবার ফিরে আসেন। আরবি ছয়টি শব্দের এই আয়াত দিয়ে শুরু হয় সূরায় তাঁর প্রথম দৃশ্য। তাই ঘোড়াগুলো দেখার আগেই আল্লাহর প্রশংসার ভেতর দিয়ে আমরা মানুষটিকে চিনে নিই।"
+          },
+          {
+            "en": "Look for the word horses and it is not there. Arabic has a common word for them, khayl, and the Qur'an uses it in 3:14, 8:60 and 16:8. Here it gives two descriptions instead, as-safinat and al-jiyad, and neither word comes anywhere else in the Qur'an. The commentaries supply the noun. At-Tabari passes on as-Suddi's gloss of as-safinat, the horses, and al-Qurtubi opens his note the same way. The first description is about how they stand. The second, in most of the explanations below, is about how they run.",
+            "bn": "ঘোড়া শব্দটি খুঁজলে এখানে পাবেন না। আরবিতে ঘোড়ার চেনা শব্দ খাইল, কুরআনে তা আছে ৩:১৪, ৮:৬০ ও ১৬:৮ আয়াতে। এখানে তার বদলে এসেছে দুটি গুণের নাম, আস-সাফিনাত আর আল-জিয়াদ। কুরআনের আর কোথাও এ দুই শব্দ নেই। নামটা জুড়ে দেয় তাফসীর। তাবারী সুদ্দী থেকে আস-সাফিনাতের অর্থ এনেছেন: ঘোড়া। কুরতুবীও এভাবেই আলোচনা শুরু করেন। প্রথম গুণটি তাদের দাঁড়ানোর। দ্বিতীয়টি, নিচের বেশির ভাগ ব্যাখ্যায়, তাদের ছোটার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When, but Joined to What?",
+          "bn": "যখন, তবে কিসের সঙ্গে জোড়া?"
+        },
+        "p": [
+          {
+            "en": "The verse is not a complete sentence. It begins with idh, when, and leaves us asking what the when belongs to. At-Tabari looks back for the answer. Idh, he says, is tied to awwab, the last word of 38:30, so the two verses run on as one: he was one who turned to Allah in repentance, when the horses were shown to him. Read this way, the scene is attached to the praise, and his turning back is the thing to watch for.",
+            "bn": "আয়াতটি নিজে পুরো বাক্য নয়। শুরু হয় ইয দিয়ে, মানে যখন। তখন প্রশ্ন জাগে, এই যখন কথাটা কিসের সঙ্গে যুক্ত? তাবারী উত্তর খোঁজেন পেছনে। তাঁর মতে ইয যুক্ত হয়েছে ৩৮:৩০ আয়াতের শেষ শব্দ আওয়াবের সঙ্গে। তাহলে দুই আয়াত মিলে একটানা কথা: তিনি তওবা করে আল্লাহর দিকে ফিরতেন, যখন ঘোড়াগুলো তাঁর সামনে আনা হলো। এভাবে পড়লে দৃশ্যটা প্রশংসার সঙ্গেই গাঁথা থাকে, আর লক্ষ রাখার বিষয় হয় তাঁর ফিরে আসা।"
+          },
+          {
+            "en": "Al-Muyassar hears an unspoken command: remember when they were shown to him. The scene then begins afresh, much as 38:17 says aloud, remember Our servant Dawud. As for the hour, bi-l-'ashiyy, al-Muyassar says it was the time of 'Asr. Where this late part of the day begins is discussed at 38:18, and al-Qurtubi's own definition is given at 38:32. On each of them the sun has passed its height and the day is on its way down, which matters for what comes next.",
+            "bn": "মুয়াসসার এখানে একটা না-বলা হুকুম ধরে নেয়: স্মরণ করুন, যখন সেগুলো তাঁর সামনে আনা হলো। তখন দৃশ্যটা শুরু হয় নতুন করে। ৩৮:১৭ আয়াতে এমন কথা স্পষ্ট করেই বলা আছে: আমার বান্দা দাঊদকে স্মরণ করুন। আর সময়টা, বিল আশিয়্যি? মুয়াসসার বলে, আসরের সময়। বেলার এই শেষ ভাগ কখন শুরু হয়, সে আলোচনা আছে ৩৮:১৮ আয়াতে। কুরতুবীর নিজের সংজ্ঞা আছে ৩৮:৩২ আয়াতে। সব সংজ্ঞাতেই সূর্য মাথার উপর থেকে হেলে পড়েছে, দিন শেষের দিকে নামছে। পরের কথার জন্য এটুকু জরুরি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Hooves Down, One Tipped",
+          "bn": "তিন পা মাটিতে, এক পা আলতো"
+        },
+        "p": [
+          {
+            "en": "What does a safin horse do? Mujahid, in at-Tabari, describes it: the horse raises one of its forelegs until it is on the edge of the hoof. Ibn Kathir passes his view on as standing on three legs and the tip of the fourth hoof. Al-Baghawi says the tipped one may be a foreleg or a hind leg. Ibn Zayd describes the same stance, and he does not keep it for horses: mules and donkeys, he says, stand this way too.",
+            "bn": "সাফিন ঘোড়া ঠিক কী করে? তাবারীর বর্ণনায় মুজাহিদ ছবিটা আঁকেন: ঘোড়া সামনের এক পা তুলে খুরের কিনারায় ভর রাখে। ইবন কাসীর তাঁর কথাটা এনেছেন এভাবে: তিনটি পায়ে দাঁড়ানো, আর চতুর্থ পায়ের খুরের আগাটুকু মাটিতে। বাগাভী বলেন, আলতো রাখা পা-টি সামনের হতে পারে, পেছনেরও হতে পারে। ইবন যায়দ একই ভঙ্গির কথা বলেন, তবে শুধু ঘোড়ার বেলায় নয়। তাঁর কথায় খচ্চর আর গাধাও এভাবে দাঁড়ায়।"
+          },
+          {
+            "en": "Others describe it differently. At-Tabari records that some Arabs used the word of a horse that brings its forelegs together and bends the hoof-tip of one hind leg, and others of one that brings its forelegs together. Al-Farra' held that the safin is simply the one standing. Qatada explained it as their standing and the spreading of their legs. Al-Qurtubi sorts this into two views, with lines of old poetry for each: standing, which he gives to Qatada, and the raised foreleg, which he gives to Mujahid.",
+            "bn": "অন্যদের বর্ণনা আলাদা। তাবারী জানান, কোনো কোনো আরব শব্দটি বলত এমন ঘোড়ার বেলায়, যে সামনের দুই পা একত্র করে আর পেছনের এক পায়ের খুরের আগা বাঁকিয়ে রাখে। অন্যরা বলত, যে সামনের দুই পা একত্র করে। ফাররার মতে সাফিন মানে শুধুই দাঁড়ানো। কাতাদা বলেছেন, তাদের দাঁড়িয়ে থাকা আর পা মেলে রাখা। কুরতুবী সব মিলিয়ে দুটি মত সাজান, দুটির পক্ষেই পুরোনো কবিতার চরণ আনেন। একটি দাঁড়ানো, এটি তিনি কাতাদার মত বলেন। অন্যটি সামনের পা তোলা, এটি মুজাহিদের।"
+          },
+          {
+            "en": "Why does a way of standing deserve a place in the verse? Al-Muyassar offers a reason: they lift the fourth leg because of their good breeding and their lightness. As-Sa'di adds that they were a pleasing sight, of a beauty that made one marvel. Anyone who has watched a fine horse at rest, one hoof barely touching the ground, will know the picture. It is standing still, yet it looks ready to be gone. That last remark is ours; the commentators speak of the stance and its grace.",
+            "bn": "দাঁড়ানোর একটা ভঙ্গি আয়াতে জায়গা পেল কেন? মুয়াসসার কারণ দেখায়: উঁচু জাতের আর হালকা গড়নের বলেই তারা চতুর্থ পা তুলে রাখে। সা'দী যোগ করেন, দেখতে তারা ছিল মনোহর, সেই সৌন্দর্যে মুগ্ধ হতে হয়। ভালো জাতের ঘোড়াকে যিনি বিশ্রামে দেখেছেন, একটা খুর মাটি ছুঁয়েছে কি ছোঁয়নি, ছবিটা তাঁর চেনা। দাঁড়িয়ে আছে স্থির, অথচ মনে হয় এখনই ছুটবে। শেষ কথাটা আমাদের। তাফসীরকারেরা বলেছেন ভঙ্গি আর তার সৌন্দর্যের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Word, Said of People",
+          "bn": "একই শব্দ, মানুষের বেলায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both bring in a hadith here for the sake of one word. They quote it with sufunan, from the same root as safin, where al-Baghawi explains: that is, standing. At-Tirmidhi records the hadith (2755) from Mu'awiyah (RA) with the more familiar word qiyaman, and grades it hasan. In the published English it reads: \"Whoever wishes that he be received by men standing then, let him take his seat in the Fire.\" The two commentators use it only as evidence that the root can mean plain standing.",
+            "bn": "কুরতুবী আর বাগাভী দুজনেই এখানে একটি হাদীস আনেন, একটিমাত্র শব্দের খাতিরে। তাঁদের উদ্ধৃতিতে আছে সুফূনান, সাফিনের একই ধাতু থেকে। বাগাভী অর্থ বলে দেন: অর্থাৎ দাঁড়িয়ে। তিরমিযী হাদীসটি (২৭৫৫) মুআবিয়া (রাঃ) থেকে এনেছেন বেশি চেনা শব্দ কিয়ামান দিয়ে, আর একে হাসান বলেছেন: \"যে খুশি হয় যে লোকেরা তার জন্য দাঁড়িয়ে থাকুক, সে যেন জাহান্নামে নিজের আসন ঠিক করে নেয়।\" (আমাদের অনুবাদ) দুই তাফসীরকার এটি এনেছেন শুধু এটুকু দেখাতে যে এ ধাতুর অর্থ সাধারণ দাঁড়ানোও হতে পারে।"
+          },
+          {
+            "en": "The hadith was not said about this verse, and we draw no ruling from it here on rising for a guest. Al-Qurtubi explains its wording as people being kept standing for a man. Placed beside this scene, it still gives us something to weigh. Horses stood before Sulayman (AS), and that is all the verse says. To want other people on their feet for our own sake is a different thing, and the warning about it is severe.",
+            "bn": "হাদীসটি এ আয়াত নিয়ে বলা নয়। মেহমানের জন্য উঠে দাঁড়ানোর কোনো বিধানও আমরা এখান থেকে টানছি না। কুরতুবী এর অর্থ করেন, লোকেরা তার জন্য দাঁড়িয়েই থাকে। তবু এই দৃশ্যের পাশে রাখলে ভাবার মতো কিছু মেলে। সুলাইমান (আঃ)-এর সামনে দাঁড়িয়েছিল ঘোড়া, আয়াত এর বেশি কিছু বলে না। নিজের মর্যাদার জন্য অন্য মানুষকে দাঁড় করিয়ে রাখতে চাওয়া আলাদা ব্যাপার। সে বিষয়ে সতর্কবাণীটি কঠিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jawad, a Steed or a Giver",
+          "bn": "জাওয়াদ: ঘোড়াও, দানশীলও"
+        },
+        "p": [
+          {
+            "en": "Al-jiyad is the plural of jawad. At-Tabari explains it as the swift ones and relays the same from Mujahid. Al-Baghawi says the choice, swift ones, and quotes Ibn 'Abbas (RA): he means the horses that outrun others. Al-Qurtubi says a horse is called jawad when it runs hard, and then he points to another use of the word. A person is jawad too, when his giving is plentiful and generous. Arabic speaks of generous people, ajwad, and of fine horses, jiyad, from one root.",
+            "bn": "আল-জিয়াদ হলো জাওয়াদের বহুবচন। তাবারী অর্থ করেন দ্রুতগামী, মুজাহিদ থেকেও একই কথা আনেন। বাগাভী বলেন, বাছাই করা দ্রুতগামী ঘোড়া। ইবন আব্বাস (রাঃ)-এর কথাও তিনি এনেছেন: উদ্দেশ্য সেই ঘোড়া, যারা অন্যদের ছাড়িয়ে যায়। কুরতুবী বলেন, খুব জোরে ছুটলে ঘোড়াকে জাওয়াদ বলে। তারপর তিনি শব্দটির আরেক ব্যবহার দেখান। মানুষও জাওয়াদ হয়, যখন সে অঢেল দান করে। আরবিতে দানশীল লোকেরা আজওয়াদ, আর উৎকৃষ্ট ঘোড়া জিয়াদ, দুটোই এক ধাতুর।"
+          },
+          {
+            "en": "Al-Qurtubi does not say what joins the two, but a reader can guess at it: the one holds back none of its speed, the other none of his wealth. He also records a second origin, under the words it is said. The jiyad are the long-necked ones, from jid, the neck, because a long neck is among the marks of a fine horse. Whichever origin is taken, the word is praise. Good qualities in an animal are named here in the Book of Allah, and named with approval.",
+            "bn": "দুটির মিল কোথায়, কুরতুবী তা খুলে বলেন না। পাঠক আন্দাজ করতে পারেন: একজন নিজের গতি ধরে রাখে না, অন্যজন নিজের সম্পদ। আরেকটি উৎসও তিনি এনেছেন, 'বলা হয়' কথাটি দিয়ে। জিয়াদ মানে লম্বা গলার ঘোড়া, শব্দটি এসেছে জীদ থেকে, যার অর্থ গলা। কারণ লম্বা গলা ভালো ঘোড়ার একটি লক্ষণ। উৎস যেটাই ধরা হোক, শব্দটি প্রশংসার। একটা প্রাণীর ভালো গুণের নাম এসেছে আল্লাহর কিতাবে, আর এসেছে সুনামের সঙ্গেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Battle, Father or Sea",
+          "bn": "যুদ্ধ, পিতা, নাকি সাগর থেকে"
+        },
+        "p": [
+          {
+            "en": "Where did the horses come from? Al-Qurtubi and al-Baghawi relay two answers that stay on land. Al-Kalbi said that Sulayman (AS) fought the people of Damascus and Nasibin and gained a thousand horses from them. Muqatil said that he inherited a thousand from his father Dawud (AS); in al-Qurtubi's version, Dawud had taken them from the 'Amaliqa, a people of old. These are reports about ancient wars. They say nothing about the people of any town today, and give no one a claim against them.",
+            "bn": "ঘোড়াগুলো এলো কোথা থেকে? কুরতুবী ও বাগাভী দুটি উত্তর এনেছেন, যেগুলো ডাঙাতেই থাকে। কালবী বলেছেন, সুলাইমান (আঃ) দামেস্ক ও নাসীবীনের লোকদের সঙ্গে যুদ্ধ করে তাদের কাছ থেকে এক হাজার ঘোড়া পেয়েছিলেন। মুকাতিল বলেছেন, পিতা দাঊদ (আঃ)-এর কাছ থেকে তিনি উত্তরাধিকারে এক হাজার ঘোড়া পান। কুরতুবীর বর্ণনায় দাঊদ (আঃ) সেগুলো পেয়েছিলেন আমালিকা নামের প্রাচীন এক জাতির কাছ থেকে। এসব বহু আগের যুদ্ধের বর্ণনা। আজকের কোনো শহরের মানুষ সম্পর্কে এতে কিছু নেই, তাদের বিরুদ্ধে কারও কোনো দাবিও এতে দাঁড়ায় না।"
+          },
+          {
+            "en": "Other reports bring them out of the water. It has reached me, said al-Hasan, that they were horses that came out of the sea and had wings; he does not say from whom it reached him. Al-Qurtubi gives ad-Dahhak the same view. Ibn Zayd, in at-Tabari, says that Shaytan brought them out for Sulayman (AS) from one of the meadows of the sea, and that they had wings. The verse itself names no origin, and the commentaries read here do not trace any of these accounts to the Prophet ﷺ.",
+            "bn": "অন্য বর্ণনায় তারা উঠে আসে পানি থেকে। আল-হাসান বলেন, আমার কাছে পৌঁছেছে যে এগুলো সাগর থেকে বের হওয়া ঘোড়া, তাদের ডানা ছিল। কার কাছ থেকে পৌঁছেছে, তা তিনি বলেননি। কুরতুবী দাহহাকেরও একই মত জানান। তাবারীর বর্ণনায় ইবন যায়দ বলেন, শয়তান সুলাইমান (আঃ)-এর জন্য সেগুলো বের করে এনেছিল সাগরের কোনো এক চারণভূমি থেকে, আর তাদের ডানা ছিল। আয়াত কোনো উৎসের কথাই বলে না। এখানে পড়া তাফসীরগুলো এসব বর্ণনার কোনোটিকেই নবী ﷺ পর্যন্ত পৌঁছায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counts That Will Not Agree",
+          "bn": "যে হিসাব মেলে না"
+        },
+        "p": [
+          {
+            "en": "The numbers lie even further apart. At-Tabari has a report with its chain from Ibrahim at-Taymi: they were twenty horses with wings. Ibn Kathir quotes that report, then brings another from the same man through Ibn Abi Hatim, and there the figure is twenty thousand. Both pass through Sa'id ibn Masruq. Setting them side by side, Ibn Kathir says of the second, this is closer, and Allah knows best. He gives no reason in this place.",
+            "bn": "সংখ্যার ফারাক আরও বড়। তাবারী সনদসহ ইবরাহীম তাইমীর কথা এনেছেন: ডানাওয়ালা ২০টি ঘোড়া ছিল। ইবন কাসীর সেই বর্ণনা উদ্ধৃত করেন। তারপর ইবন আবী হাতিমের সূত্রে একই ব্যক্তির আরেকটি বর্ণনা আনেন, সেখানে সংখ্যা ২০ হাজার। দুটি বর্ণনাই এসেছে সাঈদ ইবন মাসরূকের মাধ্যমে। পাশাপাশি রেখে দ্বিতীয়টি সম্পর্কে ইবন কাসীর বলেন, এটিই বেশি কাছাকাছি, আর আল্লাহই ভালো জানেন। কারণ তিনি এখানে বলেননি।"
+          },
+          {
+            "en": "Al-Baghawi has twenty from Ibrahim at-Taymi, and twenty thousand with wings from 'Ikrimah. Al-Qurtubi gives twenty winged horses as a saying of 'Ali (RA), without a chain, then a hundred from someone he does not name, then at-Taymi's twenty thousand, and he too closes with Allah knows best. Al-Kalbi and Muqatil, as we saw, spoke of a thousand. The verse gives no number, so these can be carried as reports and no more. What became of the horses afterwards is told, with its own disagreement, at 38:33.",
+            "bn": "বাগাভী ইবরাহীম তাইমী থেকে এনেছেন ২০টি, আর ইকরিমা থেকে ডানাওয়ালা ২০ হাজার। কুরতুবী ডানাওয়ালা ২০টি ঘোড়ার কথা আনেন আলী (রাঃ)-এর উক্তি হিসেবে, সনদ ছাড়া। তারপর নাম না বলে কারও কাছ থেকে ১০০, তারপর তাইমীর ২০ হাজার। তিনিও শেষ করেন এই বলে, আল্লাহই ভালো জানেন। কালবী আর মুকাতিল বলেছিলেন এক হাজার, তা আমরা দেখেছি। আয়াতে কোনো সংখ্যা নেই। তাই এগুলো বর্ণনা হিসেবেই থাকুক, তার বেশি নয়। পরে ঘোড়াগুলোর কী হলো, সেই মতভেদসহ আলোচনা আছে ৩৮:৩৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cloth Horse With Wings",
+          "bn": "কাপড়ের ঘোড়া, তার দুটি ডানা"
+        },
+        "p": [
+          {
+            "en": "The talk of wings leads Ibn Kathir to a tender moment in the Prophet's ﷺ own home. Straight after the two reports he quotes one that Abu Dawud recorded from 'A'ishah (RA). The Messenger of Allah ﷺ had come back from Tabuk or Khaybar; the narrator was not sure which. A curtain hung before her store-room. The wind lifted one end of it, and behind it were some toys that belonged to her.",
+            "bn": "ডানার কথা থেকে ইবন কাসীর চলে যান নবী ﷺ-এর নিজের ঘরের এক মধুর মুহূর্তে। দুই বর্ণনার ঠিক পরেই তিনি আবু দাউদের একটি হাদীস আনেন, বর্ণনা করেছেন আয়েশা (রাঃ)। রাসূলুল্লাহ ﷺ তাবুক অথবা খাইবার থেকে ফিরেছেন; কোনটি, বর্ণনাকারী নিশ্চিত নন। আয়েশা (রাঃ)-এর ছোট ভাঁড়ার ঘরের সামনে পর্দা ঝুলছিল। বাতাসে তার এক পাশ সরে গেল। দেখা গেল, পেছনে তাঁর কিছু খেলনা।"
+          },
+          {
+            "en": "Sunan Abu Dawud (4932) continues: \"He asked: What is this? She replied: My dolls. Among them he saw a horse with wings made of rags, and asked: What is this I see among them? She replied: A horse. He asked: What is this that it has on it? She replied: Two wings. He asked: A horse with two wings? She replied: Have you not heard that Solomon had horses with wings? She said: Thereupon the Messenger of Allah (ﷺ) laughed so heartily that I could see his molar teeth.\"",
+            "bn": "সুনান আবু দাউদে (৪৯৩২) এর পরের অংশ: \"তিনি বললেন, 'আয়েশা, এগুলো কী?' বললেন, 'আমার পুতুল।' সেগুলোর মাঝে তিনি একটি ঘোড়া দেখলেন, কাপড়ের টুকরার দুটি ডানা তার। বললেন, 'এদের মাঝখানে এটা কী দেখছি?' বললেন, 'ঘোড়া।' বললেন, 'আর এর গায়ে এটা কী?' বললেন, 'দুটি ডানা।' বললেন, 'ঘোড়া, তার আবার দুটি ডানা?' বললেন, 'আপনি কি শোনেননি, সুলাইমানের এমন ঘোড়া ছিল যাদের ডানা আছে?' তিনি বলেন, তখন তিনি হেসে ফেললেন, এমনকি আমি তাঁর মাড়ির দাঁত দেখতে পেলাম।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Abu Dawud gives no grading with it. The narration was not said to explain this verse. It records what 'A'ishah (RA) said about the wings, and it records his laughter; it does not have him say that the wings were real, or that they were not. So it leaves the reports above where they stood. What it does show is warmth. He came home from an expedition, noticed a small toy, asked about it one question at a time, and laughed heartily at the answer.",
+            "bn": "আবু দাউদ এর সঙ্গে কোনো মান উল্লেখ করেননি। হাদীসটি এ আয়াতের ব্যাখ্যায় বলা হয়নি। ডানা নিয়ে আয়েশা (রাঃ) কী বলেছেন তা এতে আছে, আর আছে নবীজি ﷺ-এর হাসি। ডানা সত্যিই ছিল কি ছিল না, এমন কোনো কথা তাঁর মুখ থেকে এখানে আসেনি। তাই উপরের বর্ণনাগুলো যেখানে ছিল সেখানেই থাকে। যা দেখা যায় তা হলো মমতা। অভিযান থেকে ঘরে ফিরে তিনি ছোট্ট একটা খেলনা খেয়াল করলেন, একটা একটা করে প্রশ্ন করলেন, আর জবাব শুনে প্রাণ খুলে হাসলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fine Things at a Late Hour",
+          "bn": "পড়ন্ত বেলার সুন্দর জিনিস"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir says the horses were shown to Sulayman (AS) in his state of kingship and authority. As-Sa'di remarks that their beauty is felt most by one who needs them, as kings do. Ma'arif al-Qur'an relays an explanation from Ibn 'Abbas (RA) in which they had been prepared for jihad, and he was pleased to see them. On that account the showing was part of his duty. The verse itself has no word of blame for it. That he looked them over in person is taken up at 38:33.",
+            "bn": "ইবন কাসীর বলেন, ঘোড়াগুলো সুলাইমান (আঃ)-এর সামনে আনা হয়েছিল তাঁর রাজত্ব আর ক্ষমতার অবস্থায়। সা'দীর মন্তব্য, যাদের ঘোড়ার দরকার, যেমন রাজারা, তাদের চোখে এই সৌন্দর্য বেশি ধরা দেয়। মাআরিফুল কুরআন ইবন আব্বাস (রাঃ) থেকে একটি ব্যাখ্যা এনেছে। তাতে ঘোড়াগুলো জিহাদের জন্য তৈরি করা, আর সেগুলো দেখে তিনি খুশি হয়েছিলেন। সে হিসেবে এই দেখা ছিল তাঁর দায়িত্বেরই অংশ। আয়াতে এর জন্য কোনো তিরস্কার নেই। তিনি যে নিজে উপস্থিত থেকে দেখতেন, সে কথা আছে ৩৮:৩৩ আয়াতে।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar both add that the horses kept being shown to him until the sun had set. That belongs to the next verse, and the scholars differ over it: whether a prayer was missed, and what it was that passed behind the veil. The reflection on 38:32 sets those readings out. Here the scene is still open. The praise of 38:30 has already been spoken, and what follows is best read in its light, with the respect owed to a prophet of Allah.",
+            "bn": "সা'দী আর মুয়াসসার দুজায়গাতেই আছে, সূর্য ডোবা পর্যন্ত ঘোড়াগুলো তাঁর সামনে আনা হতেই থাকল। সেটা পরের আয়াতের কথা, আর তা নিয়ে আলেমদের মতভেদ আছে: কোনো সালাত ছুটেছিল কি না, পর্দার আড়ালে গেল কী। ৩৮:৩২ আয়াতের আলোচনায় সেই পাঠগুলো সাজানো আছে। এখানে দৃশ্যটা এখনো খোলা। ৩৮:৩০ আয়াতের প্রশংসা আগেই বলা হয়ে গেছে। পরের কথাগুলো সেই আলোতেই পড়া ভালো, আল্লাহর একজন নবীর প্রাপ্য সম্মান রেখে।"
+          },
+          {
+            "en": "We have our own late hours, when good things are set before us. A shopkeeper counts the day's takings, a farmer walks past healthy animals, a student opens one more page. There is joy in that, and 16:6 itself speaks of the beauty of livestock as they are brought home in the evening. What this verse adds, for a reader today, is its small note of time. When something fine is in front of us, we can ask what hour it is, and whose gift we are looking at.",
+            "bn": "আমাদেরও এমন পড়ন্ত বেলা আসে, যখন সামনে থাকে ভালো ভালো জিনিস। দোকানি সারা দিনের আয় গোনেন, কৃষক সুস্থ সবল গরু-ছাগলের পাশ দিয়ে হাঁটেন, ছাত্র আরও একটা পাতা খোলে। এতে আনন্দ আছে। সন্ধ্যায় ঘরে ফেরা গবাদি পশুর সৌন্দর্যের কথা ১৬:৬ আয়াত নিজেই বলে। আজকের পাঠকের জন্য এ আয়াত যোগ করে সময়ের ছোট্ট একটা ইশারা। সুন্দর কিছু সামনে এলে নিজেকে জিজ্ঞেস করা যায়, এখন কোন সময়, আর যা দেখছি তা কার দান।"
+          }
+        ]
+      }
+    ]
+  },
   "38:32": {
     "sections": [
       {
