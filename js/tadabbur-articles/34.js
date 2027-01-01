@@ -4739,6 +4739,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Replies, Then a Sight",
+          "bn": "পাঁচটি জবাব, তারপর এক দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Five verses in a row, 34:46 to 34:50, begin with qul, say. The Prophet ﷺ is handed answer after answer for the people who denied him. In 34:51 no new answer is dictated. The speech turns to him instead: wa-law tara idh fazi'u, and if you could see, when they are terrified. Then fa-la fawta, no escape, and wa-ukhidhu min makanin qarib, they are seized from a place near. The verse is ten Arabic words long. The argument has stopped; now there is something to look at.",
+            "bn": "৩৪:৪৬ থেকে ৩৪:৫০, পরপর পাঁচটি আয়াত শুরু হয়েছে 'কুল' দিয়ে: বলো। যারা নবী ﷺ-কে মিথ্যা বলছিল, তাদের জন্য তাঁর হাতে একের পর এক জবাব তুলে দেওয়া হয়েছে। ৩৪:৫১ আয়াতে এসে নতুন কোনো জবাব শেখানো হয় না। কথা এবার ঘুরে যায় তাঁর নিজের দিকে: ওয়ালাও তারা ইয ফাযিঊ, তুমি যদি দেখতে, যখন তারা আতঙ্কিত হবে। তারপর ফালা ফাওতা, কোনো রেহাই নেই। ওয়া উখিযূ মিম মাকানিন কারীব, আর তাদের ধরা হবে কাছের জায়গা থেকে। আয়াতে শব্দ মোট দশটি। তর্ক থেমে গেছে, এখন শুধু চেয়ে দেখার পালা।"
+          },
+          {
+            "en": "The sentence says if and never says then. Al-Baghawi notes that something has been left out and supplies it: you would have seen a matter to take a lesson from. The Muyassar has: you would have seen a tremendous matter. As-Sa'di piles up words: an appalling matter, a dreadful sight, a grim state. The same unfinished opening stands in 34:31, and the reflection on 6:27 explains what such a silence does. Al-Baghawi's completion adds a purpose: the sight is meant to teach.",
+            "bn": "বাক্যে 'যদি' আছে, 'তাহলে' নেই। বাগাভী ধরিয়ে দেন যে এখানে কিছু কথা উহ্য আছে, আর নিজেই তা পূরণ করেন: তুমি দেখতে এমন এক ব্যাপার, যা থেকে শিক্ষা নিতে। মুয়াসসারের পূরণ: তুমি দেখতে এক বিরাট ব্যাপার। সা'দী একের পর এক শব্দ সাজান: ভয়াবহ ব্যাপার, বীভৎস দৃশ্য, বিকট অবস্থা। এমন অসমাপ্ত 'তুমি যদি দেখতে' আছে ৩৪:৩১ আয়াতেও। এই নীরবতা শ্রোতার মনে কী করে, তা আছে ৬:২৭ আয়াতের আলোচনায়। বাগাভীর পূরণে বাড়তি পাওয়া যায় উদ্দেশ্যটুকু: দৃশ্যটা শেখানোর জন্য।"
+          },
+          {
+            "en": "Who is the you? At-Tabari and Ibn Kathir both add a name: O Muhammad. The Muyassar writes O Messenger. As-Sa'di begins there and then widens it: O Messenger, and whoever stands in your place. The verse speaks first to a man whose sanity his own people had questioned (34:46), and lets him see where their confidence ends. On as-Sa'di's wording, others may stand beside him and look at the same scene.",
+            "bn": "এই 'তুমি' কে? তাবারী ও ইবন কাসীর দুজনেই একটি নাম যোগ করে উত্তর দেন: হে মুহাম্মাদ, তুমি যদি দেখতে। মুয়াসসারের ভাষায়, হে রাসূল। সা'দীও সেখান থেকেই শুরু করেন, তারপর পরিধি বাড়ান: হে রাসূল, আর যে তোমার জায়গায় দাঁড়ায়। আয়াতটি সবার আগে এমন একজনের উদ্দেশে বলা, যাঁর সুস্থতা নিয়ে তাঁর নিজের লোকেরাই প্রশ্ন তুলেছিল (৩৪:৪৬)। তাদের সেই আত্মবিশ্বাস কোথায় গিয়ে ফুরায়, আয়াত তাঁকে তা দেখিয়ে দেয়। আর সা'দীর কথা ধরলে অন্যরাও তাঁর পাশে দাঁড়িয়ে একই দৃশ্যের দিকে তাকাতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Terror, or Answering a Cry",
+          "bn": "আতঙ্ক, নাকি ডাকে সাড়া"
+        },
+        "p": [
+          {
+            "en": "Fazi'u: they were terrified. As-Sa'di says what it is they see. They are terrified when they have seen the punishment, what the messengers had told them of it, and what they had denied. What frightens them had been described to them beforehand. Al-Qurtubi introduces the verse in the same spirit: it tells of the disbelievers at a time when they are driven to know the truth. The surah has used this root once already. In 34:23 terror is lifted from hearts; here no lifting is mentioned.",
+            "bn": "ফাযিঊ: তারা আতঙ্কিত হলো। কী দেখে, সা'দী তা বলে দেন। তারা আতঙ্কিত হয় যখন দেখতে পায় আযাব, সে সম্পর্কে রাসূলরা তাদের যা জানিয়েছিলেন, আর যা তারা মিথ্যা বলে উড়িয়ে দিয়েছিল। অর্থাৎ যা দেখে এত ভয়, তার বর্ণনা তারা আগেই শুনেছে। কুরতুবীও আয়াতের আলোচনা শুরু করেন এই সুরে: এখানে আছে কাফিরদের সেই সময়ের অবস্থা, যখন সত্যকে চিনতে তারা বাধ্য। একই ধাতুর শব্দ এ সূরায় আগেও একবার এসেছে। ৩৪:২৩ আয়াতে অন্তর থেকে আতঙ্ক সরিয়ে দেওয়ার কথা আছে। এখানে সরানোর কোনো কথা নেই।"
+          },
+          {
+            "en": "Al-Qurtubi then allows a second sense, introduced with it is possible. Arabs also say fazi'a of a man who answers someone crying out for help when fear has come upon him. He supports this with words said to the Ansar but names no collection, so they are only mentioned here. He does not say what they would be answering here, and none of the other commentaries read here takes the idea up. The reflection on 27:87 weighs the same two senses there.",
+            "bn": "এরপর কুরতুবী 'হতে পারে' বলে দ্বিতীয় একটি অর্থের জায়গা রাখেন। ভয়ে পড়ে কেউ সাহায্যের জন্য চিৎকার করলে যে লোক সাড়া দেয়, তার বেলায়ও আরবরা বলে ফাযিআ। প্রমাণ হিসেবে তিনি আনসারদের উদ্দেশে বলা একটি কথা আনেন, তবে কোন হাদীসগ্রন্থে তা আছে বলেন না। তাই এখানে শুধু উল্লেখটুকুই থাকল। এ আয়াতে তারা কিসের ডাকে সাড়া দেবে, তিনি তা বলেননি। এখানে পড়া অন্য কোনো তাফসীরেও কথাটি আসেনি। ২৭:৮৭ আয়াতের আলোচনায় তার নিজের শব্দটি নিয়েও এই দুই অর্থ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Places for the Scene",
+          "bn": "দৃশ্যটা কোন সময়ের"
+        },
+        "p": [
+          {
+            "en": "Some place the scene in the Hereafter. At-Tabari relays from al-Hasan that they were terrified on the Day of Resurrection when they came out of their graves. Al-Qurtubi has that from him too, along with another: their terror inside the graves, at the Shout. Qatada, in at-Tabari, says it is when they saw Allah's punishment; in al-Baghawi, at the raising, as they leave their graves. Ma'arif al-Qur'an says most commentators take the verse to speak of the Day of Resurrection.",
+            "bn": "কেউ কেউ দৃশ্যটাকে রাখেন আখিরাতে। তাবারী হাসান থেকে বর্ণনা করেন, কিয়ামতের দিন কবর থেকে বের হওয়ার সময় তারা আতঙ্কিত হয়েছে। কুরতুবীও তাঁর কাছ থেকে এ কথা আনেন, সঙ্গে আনেন আরেকটি: কবরের ভেতরেই বিকট আওয়াজ শুনে তাদের আতঙ্ক। তাবারীর বর্ণনায় কাতাদার কথা হলো, এটা সেই সময়, যখন তারা আল্লাহর আযাব চোখে দেখেছে। বাগাভীর বর্ণনায় তিনি বলেন, পুনরুত্থানের সময়, যখন তারা কবর থেকে বের হয়। মাআরিফুল কুরআন জানায়, বেশির ভাগ তাফসীরকারের মতে আয়াতটি কিয়ামতের দিনের কথা বলছে।"
+          },
+          {
+            "en": "Others place it in this world. Ibn 'Abbas (RA) and ad-Dahhak, in at-Tabari, call it punishment of this world. Ibn Zayd says these are the idolaters slain at Badr, and reads the verses that way to the end of the surah. As-Suddi, in al-Qurtubi, and ad-Dahhak, in al-Baghawi, also name Badr. Al-Qurtubi reports from Ibn 'Abbas a wider sense: when death, or some other might of Allah, comes down on them. Ma'arif al-Qur'an likewise records the view that the hour is the agony of death.",
+            "bn": "অন্যরা দৃশ্যটাকে রাখেন দুনিয়ায়। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) ও দাহহাক একে বলেছেন দুনিয়ার আযাব। ইবন যায়দ বলেন, এরা বদরে নিহত মুশরিক, আর সূরার শেষ পর্যন্ত আয়াতগুলোকে তিনি এভাবেই পড়েন। কুরতুবীর বর্ণনায় সুদ্দী আর বাগাভীর বর্ণনায় দাহহাকও বদরের কথা বলেছেন। কুরতুবী ইবন আব্বাস থেকে আরও প্রশস্ত একটি অর্থ আনেন: যখন মৃত্যু বা আল্লাহর অন্য কোনো কঠিন পাকড়াও তাদের উপর নেমে আসে। মাআরিফুল কুরআনও একটি মত লিখে রাখে যে সময়টা মৃত্যুযন্ত্রণার।"
+          },
+          {
+            "en": "Two commentators state a preference. At-Tabari argues from what surrounds the verse: the lines before it tell of the idolaters of the Prophet's own people and threaten them, so this is likelier to be about them than about something not yet mentioned. That settles who is meant; his paraphrase puts their fear at the sight of Allah's punishment and names no day. Ibn Kathir names it: the sound view is the Day of Resurrection, though what the others mention is connected to it. The reflection on 34:52 sets the views out further; no side is taken here.",
+            "bn": "দুজন তাফসীরকার নিজেদের পছন্দ জানিয়েছেন। তাবারীর যুক্তি আসে আগের আয়াতগুলো থেকে। সেখানে নবী ﷺ-এর নিজের কওমের মুশরিকদের কথা আছে, তাদের প্রতি হুঁশিয়ারিও আছে। তাই যার উল্লেখই হয়নি তার চেয়ে এ আয়াতে তাদের কথা থাকাই বেশি মানানসই। এতে ঠিক হয় কাদের কথা। ব্যাখ্যা করার সময় তিনি ভয়টাকে রাখেন আল্লাহর আযাব চোখে দেখার মুহূর্তে, কোনো দিনের নাম বলেন না। ইবন কাসীর নাম বলেন: সঠিক মত হলো কিয়ামতের দিন, তবে অন্যরা যা বলেছেন তাও এর সঙ্গে যুক্ত। মতগুলো আরও বিস্তারিত আছে ৩৪:৫২ আয়াতের আলোচনায়। এখানে কোনো পক্ষ নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seized Without a Chase",
+          "bn": "ধাওয়া ছাড়াই ধরা"
+        },
+        "p": [
+          {
+            "en": "Fa-la fawta is brief, and the early glosses are brief with it. Ibn 'Abbas (RA): no deliverance. Ad-Dahhak: no flight. Mujahid, in al-Qurtubi: no place to flee to. At-Tabari spells it out: there is no way for them, at that time, to slip past, or defeat Us by running, and be saved from Our punishment. Al-Baghawi also puts it in the divine voice, they will not escape Me, and sets beside it 38:3, when it was no time for getting away. That phrase has its own reflection at 38:3.",
+            "bn": "ফালা ফাওতা কথাটা ছোট, প্রথম যুগের ব্যাখ্যাগুলোও তেমনি ছোট। ইবন আব্বাস (রাঃ): কোনো মুক্তি নেই। দাহহাক: কোনো পালানো নেই। কুরতুবীর বর্ণনায় মুজাহিদ: পালানোর কোনো জায়গা নেই। তাবারী কথাটা খুলে বলেন: তখন নিজেদের নিয়ে পাশ কাটিয়ে যাওয়ার, কিংবা দৌড়ে পালিয়ে আমাকে হার মানিয়ে আমার আযাব থেকে বেঁচে যাওয়ার কোনো পথ তাদের থাকবে না। বাগাভীও কথাটা আনেন আল্লাহর জবানিতে: তারা আমার হাত থেকে ছুটে যেতে পারবে না। পাশে রাখেন ৩৮:৩ আয়াত, যেখানে আছে, তখন আর সরে পড়ার সময় ছিল না। সে বাক্যের আলোচনা আছে ৩৮:৩ আয়াতে।"
+          },
+          {
+            "en": "Ibn Kathir lists what is missing: no place to run, no stronghold, no refuge. His second word, wazar, is the word of 75:11, discussed there. Then comes the seizing. They get no chance to run, he says, but are taken from the first instant. Ma'arif al-Qur'an compares it with what we know. In this world a culprit who runs has to be searched for. There, all are seized from where they are.",
+            "bn": "কী কী নেই, ইবন কাসীর তার তালিকা দেন: পালানোর জায়গা নেই, দুর্গ নেই, আশ্রয় নেই। দ্বিতীয়টির জন্য তাঁর শব্দ 'ওয়াযার', যা কুরআনে এসেছে ৭৫:১১ আয়াতে। শব্দটির আলোচনা সেখানেই আছে। এরপর ধরার কথা। তিনি বলেন, দৌড়ানোর সুযোগ তারা পাবে না, প্রথম মুহূর্তেই ধরা পড়ে যাবে। মাআরিফুল কুরআন আমাদের চেনা অভিজ্ঞতার সঙ্গে মিলিয়ে দেখায়। দুনিয়ায় অপরাধী পালালে তাকে খুঁজে বের করতে হয়। সেখানে যে যেখানে আছে সেখান থেকেই ধরা পড়বে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near to What?",
+          "bn": "কার কাছে, কিসের কাছে?"
+        },
+        "p": [
+          {
+            "en": "Wa-ukhidhu, they were seized, does not say by whom, and min makanin qarib, from a place near, does not say near to what. At-Tabari fills both gaps. Allah seized them with His punishment from a near place, because wherever they were they were near to Allah and not far from Him. Al-Qurtubi and al-Baghawi give the same thought, each after another answer: wherever they are, they are near to Allah and do not escape Him. On this reading the near place is every place they could have stood.",
+            "bn": "ওয়া উখিযূ, তাদের ধরা হলো। কে ধরল, তা বলা নেই। মিম মাকানিন কারীব, কাছের জায়গা থেকে। কিসের কাছে, তাও বলা নেই। তাবারী দুটো ফাঁকই পূরণ করেন। আল্লাহ নিজের আযাব দিয়ে তাদের ধরেছেন কাছের জায়গা থেকে, কারণ তারা যেখানেই থাকুক, আল্লাহর কাছেই ছিল, তাঁর থেকে দূরে ছিল না। কুরতুবী ও বাগাভীও আগে অন্য একটি উত্তর দিয়ে তারপর একই কথা আনেন: যেখানেই থাকুক, তারা আল্লাহর কাছে, তাঁর হাত থেকে ছুটে যেতে পারে না। এভাবে পড়লে তারা যেখানে যেখানে দাঁড়াতে পারত, তার সবটাই কাছের জায়গা।"
+          },
+          {
+            "en": "Others look at the ground. Al-Qurtubi's first answer is: from the graves. Those who take this as the terror of the Resurrection, he adds, say they were taken from the belly of the earth to its surface; al-Baghawi has the same under it is said. Ibn Kathir relays from Mujahid, 'Atiyya al-'Awfi and Qatada: from beneath their feet, which al-Baghawi gives from al-Kalbi. For those who place the scene at death, al-Qurtubi has: their souls were taken where they were, and they could not flee from dying.",
+            "bn": "অন্যরা তাকান মাটির দিকে। কুরতুবীর প্রথম উত্তর: কবর থেকে। তিনি আরও বলেন, যাঁরা একে কিয়ামতের আতঙ্ক মনে করেন, তাঁদের কথা হলো, মাটির পেট থেকে তুলে তাদের উপরে আনা হয়েছে। বাগাভীও 'বলা হয়' বলে একই কথা আনেন। ইবন কাসীর মুজাহিদ, আতিয়্যা আওফী ও কাতাদা থেকে বর্ণনা করেন: তাদের পায়ের নিচ থেকে। বাগাভী এ কথা আনেন কালবী থেকে। আর যাঁরা দৃশ্যটাকে মৃত্যুর সময়ে রাখেন, তাঁদের জন্য কুরতুবীর কাছে আছে: যে যেখানে ছিল সেখানেই রূহ কবজ হয়েছে, মৃত্যু থেকে পালানো সম্ভব হয়নি।"
+          },
+          {
+            "en": "A third group measures the distance to the punishment itself. As-Sa'di: they are not far from the place of punishment; they are seized, then thrown into the Fire. The Muyassar: they were seized to the Fire from a place within easy reach. Al-Qurtubi records this too, under it is said: a place near to Hell, and they were cast into it. And those who read the verse of Badr, or of a seizing on earth, say they were taken in this world before being taken in the Hereafter. None of these answers leaves them any distance to use.",
+            "bn": "তৃতীয় একদল মাপেন খোদ আযাবের সঙ্গে দূরত্ব। সা'দী বলেন, আযাবের জায়গা থেকে তারা দূরে নয়; তাদের ধরা হবে, তারপর আগুনে ছুড়ে ফেলা হবে। মুয়াসসারের ভাষায়, হাত বাড়ালেই পাওয়া যায় এমন কাছের জায়গা থেকে তাদের ধরে আগুনে নেওয়া হবে। কুরতুবীও 'বলা হয়' বলে এ কথা লেখেন: জাহান্নামের কাছের এক জায়গা থেকে, তারপর তাতে নিক্ষেপ। আর যাঁরা আয়াতে বদর বা দুনিয়ার কোনো পাকড়াও দেখেন, তাঁরা বলেন, আখিরাতে ধরা পড়ার আগে দুনিয়াতেই তারা ধরা পড়েছে। উত্তর আলাদা আলাদা। কিন্তু পালানোর মতো এতটুকু দূরত্ব কোনোটিতেই বাকি থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Army Left Unnamed",
+          "bn": "যে বাহিনীর নাম বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Some early voices heard in the verse an army that the earth swallows at al-Bayda'. At-Tabari relays this from Sa'id, whom al-Qurtubi names as Sa'id ibn Jubayr, and al-Baghawi from Ibn Abza. Al-Qurtubi also passes on a report in the name of Ibn 'Abbas (RA), with no chain and no grading. Under this view stands a long narration raised to the Prophet ﷺ, which Ibn Kathir rejects outright. The reflection on 34:52 tells how it travelled, and nothing of its content is repeated here.",
+            "bn": "প্রথম যুগের কেউ কেউ এ আয়াতে শুনেছেন এক বাহিনীর কথা, বায়দায় মাটি যাদের গিলে ফেলে। তাবারী এ মত আনেন সাঈদ থেকে, কুরতুবী যাঁর পুরো নাম বলেন সাঈদ ইবন জুবাইর। বাগাভী আনেন ইবন আবযা থেকে। ইবন আব্বাস (রাঃ)-এর নামেও কুরতুবী একটি বর্ণনা দেন, তবে তার কোনো সনদ বা মান বলেন না। এ মতের পক্ষে নবী ﷺ-এর নামে একটি দীর্ঘ বর্ণনাও আছে, যা ইবন কাসীর সোজাসুজি নাকচ করেছেন। সেটি কীভাবে ছড়িয়েছে, তা আছে ৩৪:৫২ আয়াতের আলোচনায়। এর ভেতরের কোনো কথা এখানে তোলা হলো না।"
+          },
+          {
+            "en": "A sound narration about an army swallowed at al-Bayda' does exist. It is in Sahih al-Bukhari (2118), and the reflection on 22:25 gives its wording. None of the commentaries read here cites that entry for 34:51, and none attaches any other sound hadith to the verse. So the army remains one early view among several. The verse names no army, date or country. Matching it to people in the news adds what the text does not say.",
+            "bn": "বায়দায় মাটিতে ধসে যাওয়া এক বাহিনী নিয়ে সহীহ হাদীস অবশ্য আছে। সেটি আছে সহীহ বুখারীতে (২১১৮), আর তার ভাষ্য দেওয়া আছে ২২:২৫ আয়াতের আলোচনায়। তবে এখানে পড়া কোনো তাফসীর ৩৪:৫১ আয়াতের জন্য সেই হাদীসটি আনেনি, অন্য কোনো সহীহ হাদীসও এর সঙ্গে যুক্ত করেনি। কাজেই বাহিনীর কথাটি প্রথম যুগের কয়েকটি মতের একটি হয়েই থাকে। আয়াতে কোনো বাহিনী, তারিখ বা দেশের নাম নেই। খবরের কোনো মানুষের সঙ্গে একে মেলালে আয়াতে যা নেই তা-ই জুড়ে দেওয়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Word, One Verse Apart",
+          "bn": "এক আয়াত আগে-পরে একই শব্দ"
+        },
+        "p": [
+          {
+            "en": "What follows is our own comparison. Verse 34:50 ends with innahu sami'un qarib: He is Hearing, Near. Verse 34:51 ends with min makanin qarib. One word closes both. First it steadies a messenger whose Lord hears what is said to him. Then, if we follow at-Tabari, the same nearness is why no one gets away. What differs is whether a person was calling on Him or running from Him. The reflection on 2:186 follows the first kind of nearness.",
+            "bn": "এবারের তুলনাটা আমাদের নিজেদের। ৩৪:৫০ আয়াত শেষ হয় 'ইন্নাহূ সামীউন কারীব' দিয়ে: তিনি সব শোনেন, তিনি কাছেই। ৩৪:৫১ আয়াত শেষ হয় 'মিম মাকানিন কারীব' দিয়ে। দুটোরই শেষ শব্দ এক। প্রথমটিতে শব্দটি সাহস জোগায় একজন রাসূলকে, যাঁকে যা বলা হচ্ছে তার সবই তাঁর রব শুনছেন। দ্বিতীয়টিতে, তাবারীর ব্যাখ্যা ধরলে, সেই একই নৈকট্যের কারণে কেউ পালাতে পারে না। তফাতটা মানুষের দিকে: সে তাঁকে ডাকছিল, নাকি তাঁর কাছ থেকে পালাচ্ছিল। প্রথম রকমের নৈকট্যের কথা আছে ২:১৮৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The phrase min makanin qarib stands in one other verse of the Qur'an, 50:41: listen for the Day the caller calls from a near place. There a call comes; here a seizing. After our verse the surah turns to the opposite phrase, min makanin ba'id, from a place far, in 34:52 and again in 34:53. The reflection on 34:52 reads near and far together. Notice only the order: they are seized from near, and then they speak of faith, which by that time is far off.",
+            "bn": "'মিম মাকানিন কারীব' কথাটি কুরআনে আর একটি আয়াতেই আছে, ৫০:৪১: কান পেতে শোনো সেই দিনের কথা, যেদিন আহ্বানকারী ডাকবে কাছের জায়গা থেকে। সেখানে কাছ থেকে আসে ডাক, এখানে আসে পাকড়াও। এ আয়াতের পরে সূরা চলে যায় উল্টো কথাটিতে: মিম মাকানিম বাঈদ, দূরের জায়গা থেকে। তা আছে ৩৪:৫২ আয়াতে, আবার ৩৪:৫৩ আয়াতে। কাছে আর দূরে মিলিয়ে পড়া হয়েছে ৩৪:৫২ আয়াতের আলোচনায়। এখানে শুধু ক্রমটা খেয়াল করলেই চলে। আগে তারা কাছ থেকে ধরা পড়ে, তারপর মুখে আনে ঈমানের কথা, আর ততক্ষণে ঈমান চলে গেছে অনেক দূরে।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, speaks of nearness in two directions. In Sahih al-Bukhari (6488) 'Abdullah (RA) relates from the Prophet ﷺ that the Garden is closer to each of us than the strap of our own shoe, and that the Fire is just as close. The reflection on 57:20 gives the wording. It was said to people still walking about in their shoes. What is near can be walked towards or turned away from, and for the living both are possible.",
+            "bn": "একটি সাধারণ হাদীস আছে, এ আয়াতের সঙ্গে যুক্ত নয়, যেখানে নৈকট্যের কথা এসেছে দুই দিকেই। সহীহ বুখারীতে (৬৪৮৮) আবদুল্লাহ (রাঃ) নবী ﷺ থেকে বর্ণনা করেন যে জান্নাত আমাদের প্রত্যেকের কাছে নিজের জুতার ফিতার চেয়েও নিকটে, আর জাহান্নামও ঠিক ততটাই। ভাষ্যটি আছে ৫৭:২০ আয়াতের আলোচনায়। কথাটা বলা হয়েছে এমন মানুষকে, যারা এখনো জুতা পায়ে হাঁটছে। যা কাছে, তার দিকে এগোনো যায়, আবার মুখ ফিরিয়ে সরেও আসা যায়। যে বেঁচে আছে, তার জন্য দুটো পথই এখনো খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While Fear Can Still Help",
+          "bn": "ভয় যখন এখনো কাজে লাগে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes people who denied the Messenger ﷺ, at the moment they face what they denied. It licenses nothing against any living person or community, and lets no one say of a named individual that this will be their end. Nor is another's terror a thing to enjoy. Al-Baghawi's word for the sight was a lesson. A lesson is for the one who looks, and the first life it asks about is the reader's own.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বলছে তাদের কথা, যারা রাসূল ﷺ-কে মিথ্যা বলেছিল, আর বলছে সেই মুহূর্তের কথা, যখন অস্বীকার করা জিনিসটাই তাদের সামনে এসে দাঁড়ায়। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। নাম ধরে কারও সম্পর্কে 'তার পরিণতি এটাই হবে' বলার অধিকারও কাউকে দেয় না। অন্যের আতঙ্ক উপভোগ করার জিনিসও নয়। বাগাভী এ দৃশ্যকে বলেছেন শিক্ষা নেওয়ার ব্যাপার। যে দেখে, শিক্ষা নিতে হয় তাকেই। আর সবার আগে প্রশ্ন ওঠে পাঠকের নিজের জীবন নিয়ে।"
+          },
+          {
+            "en": "One mistake the verse corrects is taking delay for escape. Another general narration, in Sahih al-Bukhari (4686) from Abu Musa (RA), says that Allah gives a wrongdoer time, and that once He seizes him there is no release; the reflection on 11:20 quotes it in full. Someone who cheated a worker, or kept a sister from her inheritance, may pass many quiet years. The quiet proves only that there is still time to pay back what was taken. Our verse shows the hour when that time has run out.",
+            "bn": "এ আয়াত একটা ভুল ভাঙে: দেরি মানেই রেহাই নয়। আরেকটি সাধারণ হাদীস আছে সহীহ বুখারীতে (৪৬৮৬), আবূ মূসা (রাঃ) থেকে। তার মর্ম হলো, আল্লাহ যালিমকে সময় দেন, কিন্তু একবার ধরলে আর ছাড় নেই। পুরো ভাষ্য আছে ১১:২০ আয়াতের আলোচনায়। কেউ হয়তো শ্রমিকের মজুরি মেরেছে, কিংবা বোনকে তার মীরাসের ভাগ দেয়নি, তারপর বহু বছর নির্বিঘ্নে কেটে গেছে। এই শান্ত সময় শুধু এটুকুই বলে যে কেড়ে নেওয়া জিনিস ফিরিয়ে দেওয়ার সময় এখনো আছে। আমাদের আয়াত দেখায় সেই মুহূর্ত, যখন সময়টা ফুরিয়ে গেছে।"
+          },
+          {
+            "en": "The Qur'an uses the same word for terror in a promise. In 27:89, whoever comes with a good deed will have better than it, and such people are safe from the terror of that Day. So this fear is not laid on every soul alike. It can be met early, while it still changes something: a debt returned, a prayer no longer put off, a wrong admitted to the person who suffered it. If you could see, says the verse. We have been told. What would we do tonight if we had seen?",
+            "bn": "আতঙ্কের এই একই শব্দ কুরআন একটি প্রতিশ্রুতিতেও এনেছে। ২৭:৮৯ আয়াতে আছে, যে ভালো কাজ নিয়ে আসবে, সে পাবে তার চেয়েও ভালো কিছু, আর এমন মানুষেরা সেদিনের আতঙ্ক থেকে নিরাপদ। কাজেই এ আয়াতের ভয় সবার ভাগ্যে সমান নয়। ভয়টাকে আগেভাগেই মনে জায়গা দেওয়া যায়, যখন তা কিছু বদলাতে পারে: একটা ঋণ শোধ হয়, নামাজ আর পিছিয়ে যায় না, যার উপর অন্যায় করেছি তার কাছে গিয়ে দোষ স্বীকার করা হয়। আয়াত বলছে, তুমি যদি দেখতে! আমাদের তো জানিয়ে দেওয়া হয়েছে। নিজের চোখে দেখলে আজ রাতে আমরা কী করতাম?"
+          }
+        ]
+      }
+    ]
+  },
   "34:52": {
     "sections": [
       {

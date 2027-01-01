@@ -75283,6 +75283,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah raised Idris (AS), and the verse leaves the how unsaid. Be true in the work in front of you, and leave your standing to the One who raises.",
     "lessonBn": "আল্লাহ ইদরীস (আঃ)-কে তুলেছেন, কীভাবে তা আয়াত বলেনি। আপনি সামনের কাজে খাঁটি থাকুন, আর নিজের মর্যাদার ভার ছেড়ে দিন তাঁর উপর, যিনি তোলেন।"
+  },
+  "34:51": {
+    "reflectionEn": "If you could see. The sentence starts and never finishes, as if the sight were left for me to complete. They are terrified, there is no slipping past, and they are seized from somewhere close. Nobody has to search for them. What frightens them is not new, either; it is the very thing they had been told about and waved away. I know the habit of treating distance as safety: that matter is years off, that reckoning is far from here. This verse takes the distance away. It was shown in advance, to people who could still do something with it, and I am reading it on an ordinary day. What would I change today if I stopped counting on being far away?",
+    "reflectionBn": "তুমি যদি দেখতে! বাক্যটা শুরু হয়, কিন্তু শেষ হয় না, যেন বাকি দৃশ্যটা মনে মনে আমাকেই পূরণ করতে হবে। তারা আতঙ্কিত, পাশ কাটানোর উপায় নেই, আর ধরা পড়ছে একেবারে কাছ থেকে। কাউকে তাদের খুঁজে বেড়াতে হয় না। যা দেখে তারা ভয় পাচ্ছে তা নতুন কিছুও নয়। এ কথাই তাদের আগে বলা হয়েছিল, আর তারা উড়িয়ে দিয়েছিল। দূরত্বকে নিরাপত্তা ভাবার অভ্যাস আমারও আছে: ও তো অনেক বছর পরের কথা, সে হিসাব এখান থেকে বহু দূরে। এ আয়াত সেই দূরত্বটুকু সরিয়ে দেয়। দৃশ্যটা আগেভাগে দেখানো হয়েছে এমন মানুষকে, যাদের হাতে তখনো কিছু করার সময় ছিল। আমিও এটি পড়ছি সাধারণ একটা দিনে। 'আমি তো অনেক দূরে', এই ভরসা ছেড়ে দিলে আজ আমি কী বদলাতাম?",
+    "pointsEn": [
+      "Which warning have I heard so often that it no longer reaches me?",
+      "What am I quietly hoping to outrun: a debt, an apology, a prayer I keep missing, a wrong I did to someone?",
+      "When I think of meeting Allah, how far away do I place that day, and what does the distance allow me to do?",
+      "Does knowing that Allah is near comfort me or trouble me today, and what does my answer tell me?",
+      "What one thing can I put right this week, while being afraid can still do me good?"
+    ],
+    "pointsBn": [
+      "কোন সতর্কবাণী আমি এতবার শুনেছি যে এখন আর মনে দাগ কাটে না?",
+      "কোন জিনিসের হাত থেকে পালিয়ে বাঁচব বলে আমি চুপচাপ আশা করে আছি: কোনো ঋণ, না চাওয়া কোনো মাফ, বারবার ছুটে যাওয়া নামাজ, নাকি কারও উপর করা অন্যায়?",
+      "আল্লাহর সামনে দাঁড়ানোর দিনটিকে আমি মনে মনে কত দূরে রাখি? সেই দূরত্ব আমাকে কী কী করার সুযোগ দেয়?",
+      "আল্লাহ কাছেই আছেন, এ কথা আজ আমাকে স্বস্তি দেয়, নাকি অস্বস্তিতে ফেলে? আমার উত্তরটা আমার সম্পর্কে কী বলে?",
+      "ভয় যতক্ষণ কাজে লাগতে পারে, তার মধ্যে এ সপ্তাহে কোন একটা জিনিস আমি ঠিক করে নিতে পারি?"
+    ],
+    "lessonEn": "Do not mistake distance or delay for escape. Turn to Allah while fear can still change what you do, for when He seizes, no one slips past.",
+    "lessonBn": "দূরত্ব বা দেরিকে রেহাই ভেবে ভুল করবেন না। ভয় যতক্ষণ আপনার কাজ বদলাতে পারে, ততক্ষণে আল্লাহর দিকে ফিরুন। তিনি যখন ধরেন, কেউ পাশ কাটিয়ে যেতে পারে না।"
   }
 };
 
