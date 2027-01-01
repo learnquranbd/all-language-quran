@@ -72943,6 +72943,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a truth you once knew reaches you again, let it in and turn back at once, and never say of anyone else that they will not return.",
     "lessonBn": "একদিন যে সত্য জানতেন, তা আবার আপনার কাছে পৌঁছালে ভেতরে আসতে দিন, দেরি না করে ফিরে আসুন। আর কারও ব্যাপারে কখনো বলবেন না যে সে ফিরবে না।"
+  },
+  "27:35": {
+    "reflectionEn": "She has a letter she cannot place. Is the writer one more king who wants land and gold, or someone who truly speaks for God? She does not guess, and she does not let the men around her guess for her. She sends something kind, and then she waits to see what comes back. I am not good at that second half. I ask a question and answer it myself before the other person has spoken. Or I ask only when I already know which reply I will accept. Her waiting was real, because the answer could have cost her a great deal. When did I last ask something, of people or of my Lord, truly ready to be changed by the answer?",
+    "reflectionBn": "হাতে এমন এক চিঠি, যার লেখককে তিনি ঠিক চিনে উঠতে পারছেন না। ইনি কি জমি আর সোনার পেছনে ছোটা আরেকজন রাজা, নাকি সত্যিই আল্লাহর পক্ষ থেকে কথা বলছেন? তিনি আন্দাজে কিছু ধরে নেন না, চারপাশের লোকদের আন্দাজেও চলেন না। সৌজন্যের সঙ্গে কিছু পাঠান, তারপর অপেক্ষা করেন কী ফিরে আসে দেখতে। এই দ্বিতীয় কাজটাই আমি পারি না। প্রশ্ন করি, আর সামনের মানুষ মুখ খোলার আগে নিজেই উত্তর দিয়ে বসি। অথবা তখনই জিজ্ঞেস করি, যখন কোন জবাবটা মানব তা আগে থেকে ঠিক করা। তাঁর অপেক্ষা ছিল সত্যিকারের, কারণ জবাবটার জন্য তাঁকে অনেক কিছু হারাতে হতে পারত। মানুষের কাছে বা আমার রবের কাছে শেষ কবে এমন কিছু জানতে চেয়েছি, যার উত্তর পেলে নিজেকে বদলাতে সত্যিই তৈরি ছিলাম?",
+    "pointsEn": [
+      "Whose intentions have I already decided about, without once giving them a fair chance to show me?",
+      "When I ask for advice, am I waiting for an answer or only for agreement?",
+      "Is there a question about my faith or my habits that I avoid, because I suspect what the answer would cost me?",
+      "When I give someone a present, what am I hoping will come back with it?",
+      "What peaceful first step could I take this week in a matter where I see only fighting or giving in?"
+    ],
+    "pointsBn": [
+      "কার মনের উদ্দেশ্য আমি আগেই ধরে নিয়েছি, অথচ নিজেকে চেনানোর একটা ন্যায্য সুযোগও তাকে দিইনি?",
+      "পরামর্শ চাওয়ার সময় আমি কি জবাবের অপেক্ষায় থাকি, নাকি শুধু সমর্থনের?",
+      "আমার ঈমান বা অভ্যাস নিয়ে এমন কোনো প্রশ্ন কি আছে, যা এড়িয়ে চলি, কারণ উত্তরটার দাম কত হবে তা আঁচ করতে পারি?",
+      "কাউকে উপহার দিলে তার সঙ্গে কী ফিরে আসবে বলে আমি মনে মনে আশা করি?",
+      "যে ব্যাপারে আমি শুধু লড়াই নয়তো হার মানা দেখছি, সেখানে এ সপ্তাহে শান্তির প্রথম পা কোনটা হতে পারে?"
+    ],
+    "lessonEn": "When you do not know what someone truly wants, do not guess: take one peaceful step, wait for the answer, and be ready to follow the truth even if it costs you.",
+    "lessonBn": "কেউ আসলে কী চায় তা না জানলে আন্দাজে ধরে নেবেন না। শান্তির একটা পা বাড়ান, জবাবের অপেক্ষা করুন, আর দাম দিতে হলেও সত্যকে মেনে নিতে তৈরি থাকুন।"
   }
 };
 

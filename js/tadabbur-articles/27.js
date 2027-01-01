@@ -3107,6 +3107,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "Neither Battle Nor Surrender",
+          "bn": "যুদ্ধও নয়, নতিস্বীকারও নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-inni mursilatun ilayhim bi-hadiyyatin fa-naziratun bima yarji'u l-mursalun: and I am going to send them a gift, and see with what the messengers return. Eight Arabic words close the queen's speech to her council. Her chiefs had pointed to their strength in 27:33, and in 27:34 she told them what kings do to a city they enter. Now she says what she herself will do. It has two parts, and the second is as much a decision as the first: I will send, and then I will wait.",
+            "bn": "ওয়া ইন্নী মুরসিলাতুন ইলাইহিম বিহাদিয়্যাতিন ফানাযিরাতুম বিমা ইয়ারজিউল মুরসালূন: আমি তাঁদের কাছে এক উপহার পাঠাচ্ছি, তারপর দেখি দূতেরা কী নিয়ে ফেরে। আটটি আরবি শব্দে সভার সামনে রানির কথা শেষ হয়। ২৭:৩৩ আয়াতে নেতারা নিজেদের শক্তির কথা শুনিয়েছিলেন। রাজারা কোনো জনপদে ঢুকলে কী করে, ২৭:৩৪ আয়াতে তিনি তা মনে করিয়ে দেন। এবার বলছেন, তিনি নিজে কী করবেন। কাজ দুটি, আর দ্বিতীয়টিও প্রথমটির মতোই ভেবেচিন্তে নেওয়া সিদ্ধান্ত: আগে পাঠাব, তারপর অপেক্ষা করব।"
+          },
+          {
+            "en": "Ibn Kathir describes the turn with a run of words: she moved to truce, reconciliation and peace, and also to outwitting and humouring the other side. Al-Qurtubi opens his comment with approval: this was part of her good judgement and good management. Why she would not choose war is told at 27:34. What this verse adds is the road she found between the two answers others might see, to fight the writer of the letter or simply to yield.",
+            "bn": "এই মোড় বদল বোঝাতে ইবন কাসীর পরপর কয়েকটি শব্দ আনেন: তিনি গেলেন যুদ্ধবিরতি, মীমাংসা আর শান্তির দিকে, সেই সঙ্গে কৌশলে সামলানো ও মন রাখার দিকেও। কুরতুবী শুরুই করেন প্রশংসা দিয়ে: এ ছিল রানির সুবিবেচনা আর সুব্যবস্থাপনার অংশ। যুদ্ধ তিনি কেন বেছে নেননি, সে কথা আছে ২৭:৩৪ আয়াতের আলোচনায়। এই আয়াতে নতুন যা পাই, তা হলো মাঝখানের একটা পথ। অন্যদের চোখে হয়তো জবাব ছিল শুধু দুটি: চিঠির লেখকের সঙ্গে লড়াই, নয়তো তাঁর কাছে নত হওয়া।"
+          },
+          {
+            "en": "She says to them, ilayhim, although the letter came from one man. At-Tabari notices this: she sent to Sulayman (AS) alone, he says, and he refers back to what he explained at 10:83, where Pharaoh is named and the words their chiefs follow. Al-Baghawi and al-Muyassar fill the plural in simply: to Sulayman and his people. Ibn Kathir's paraphrase goes the other way and has to him. Either way, one man's answer is what she is waiting for.",
+            "bn": "চিঠি এসেছে একজনের কাছ থেকে, অথচ তিনি বলছেন ইলাইহিম, তাঁদের কাছে। তাবারীর চোখে এটা পড়েছে। তিনি বলেন, রানি পাঠিয়েছিলেন একা সুলাইমান (আঃ)-এর কাছেই। এ ব্যাপারে তিনি ১০:৮৩ আয়াতে নিজের দেওয়া ব্যাখ্যার দিকে ফেরান, যেখানে ফিরআউনের নামের পরে এসেছে 'তাদের নেতারা' কথাটি। বাগাভী ও মুয়াসসার বহুবচনটা সহজভাবে খুলে দেন: সুলাইমান ও তাঁর কওমের কাছে। ইবন কাসীরের ব্যাখ্যায় আবার আছে একবচন, তাঁর কাছে। যেভাবেই পড়া হোক, রানি অপেক্ষা করছেন একজন মানুষেরই জবাবের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Gift With Two Errands",
+          "bn": "এক উপহারের দুই কাজ"
+        },
+        "p": [
+          {
+            "en": "What is a hadiyya? Al-Baghawi stops to define it: something given by way of kindness and courtesy. So a gift is more than goods changing hands; it carries a manner with it. Qatadah, in al-Qurtubi and Ibn Kathir, names what she understood about this: she knew that a gift finds a place with people. The rest of his praise for her is given at 27:34.",
+            "bn": "হাদিয়্যা আসলে কী? বাগাভী থেমে এর সংজ্ঞা দেন: সৌজন্য ও কোমলতার সঙ্গে যা দেওয়া হয়। তাই উপহার মানে শুধু জিনিসের হাতবদল নয়, তার সঙ্গে একটা আচরণও পৌঁছে যায়। রানি এ ব্যাপারে কী বুঝতেন, কাতাদা তা বলেছেন; কথাটি আছে কুরতুবী ও ইবন কাসীরে: তিনি জানতেন, উপহার মানুষের মনে জায়গা করে নেয়। রানিকে নিয়ে তাঁর প্রশংসার বাকিটুকু আছে ২৭:৩৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What was this gift meant to do? The commentators give two purposes. Al-Muyassar hears her say that she will humour him with it, a present of precious things, and then wait. At-Tabari's stress is on testing: she sent it to try him by it and to know him by it. Al-Baghawi has her say both together: I will humour him with it to protect my kingdom, and test him with it. The same parcel could calm a powerful man, if that was all he was, and uncover him, if he was something more.",
+            "bn": "এই উপহারের কাজ কী ছিল? তাফসীরকারেরা দুটি উদ্দেশ্য বলেন। মুয়াসসারের ভাষায়, রানি দামি জিনিসের উপহার দিয়ে তাঁর মন রাখতে চান, তারপর অপেক্ষা করবেন। তাবারীর জোর যাচাইয়ের উপর: এ দিয়ে তাঁকে পরখ করা, তাঁকে চিনে নেওয়া। বাগাভীর বর্ণনায় রানি দুটি কথাই একসঙ্গে বলেন: এ দিয়ে তাঁর মন রেখে আমার রাজ্য বাঁচাব, আবার তাঁকে পরীক্ষাও করব। মানুষটি যদি কেবলই ক্ষমতাবান হন, এই উপহার তাঁকে শান্ত করতে পারে। আর যদি তার বেশি কিছু হন, তবে তাঁকে চিনিয়েও দিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Question, Two Possible Men",
+          "bn": "এক প্রশ্ন, দুই সম্ভাব্য মানুষ"
+        },
+        "p": [
+          {
+            "en": "The verse does not say what she hoped to learn. At-Tabari puts it as a question: is he a king, or a prophet? If he is a prophet, she reasoned, he will not accept the gift, and nothing from us will content him except that we follow him in his religion. If he is a king, he will accept it and go away. He reports this thought from Ibn 'Abbas, ad-Dahhak, Wahb ibn Munabbih and others, and al-Baghawi and al-Qurtubi explain her words in the same direction.",
+            "bn": "রানি কী জানতে চেয়েছিলেন, আয়াত তা বলে না। তাবারী সেটা প্রশ্ন করে বলেন: ইনি কি রাজা, নাকি নবী? রানির যুক্তি ছিল, নবী হলে তিনি উপহার নেবেন না, আমরা তাঁর দ্বীন মেনে না চলা পর্যন্ত আর কিছুতেই সন্তুষ্ট হবেন না। আর রাজা হলে উপহার নিয়ে ফিরে যাবেন। এই ভাবনা তাবারী বর্ণনা করেন ইবন আব্বাস (রাঃ), দাহহাক, ওয়াহব ইবন মুনাব্বিহ প্রমুখ থেকে। বাগাভী ও কুরতুবীও রানির কথার ব্যাখ্যা করেন একই দিকে।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, words it without either title. If this man's concern is only the world, we will satisfy him; if he wants only the religion, he will accept nothing else. Abu Salih's version is shorter: if he wants this world I will know it, and if he wants the Hereafter I will know it. As-Sa'di asks something different. Will he hold to his view and his word, or will the gift beguile him and change his mind? And how do he and his soldiers stand?",
+            "bn": "তাবারীতে ইবন যায়দের বর্ণনায় রাজা বা নবী কোনো উপাধিই নেই। এই মানুষটির চিন্তা যদি শুধু দুনিয়া নিয়ে হয়, আমরা তাঁকে খুশি করে দেব। আর তিনি যদি দ্বীনই চান, তবে অন্য কিছু নেবেন না। আবু সালিহের বর্ণনায় রানির কথা আরও ছোট: তিনি দুনিয়া চাইলে আমি জেনে যাব, আখিরাত চাইলেও জেনে যাব। সা'দী রানির হয়ে তোলেন অন্য প্রশ্ন। তিনি কি নিজের মত ও কথায় অটল থাকবেন, নাকি উপহারে ভুলে মন বদলাবেন? আর তাঁর ও তাঁর সৈন্যদের অবস্থাই বা কেমন?"
+          },
+          {
+            "en": "What if he turned out to be only a king? Here the reports part. Ibn Kathir relays from Ibn 'Abbas and others that she told her people: if he accepts, he is a king, so fight him. At-Tabari's version ends with the king taking his gift and leaving. Al-Qurtubi has her say that they would deal with him accordingly. Ibn Kathir's own explanation is milder than the report he relays: perhaps he will accept and leave us alone, or set a tribute for us to carry to him every year. The verse itself leaves her next step unsaid.",
+            "bn": "আর যদি দেখা যেত তিনি কেবলই রাজা? এখানে বর্ণনাগুলো আলাদা হয়ে যায়। ইবন কাসীর ইবন আব্বাস (রাঃ) ও অন্যদের থেকে আনেন, রানি তাঁর লোকদের বলেছিলেন: উপহার নিলে তিনি রাজা, তখন তাঁর সঙ্গে লড়ো। তাবারীর বিবরণ শেষ হয় রাজার উপহার নিয়ে চলে যাওয়ায়। কুরতুবীর ভাষায় রানি বলেন, তখন সেই বুঝেই তাঁর সঙ্গে চলব। ইবন কাসীরের নিজের ব্যাখ্যা তাঁর আনা বর্ণনার চেয়ে নরম: হয়তো তিনি উপহার নিয়ে আমাদের ছেড়ে দেবেন, অথবা প্রতি বছর পাঠানোর মতো একটা কর ধরে দেবেন। রানির পরের পদক্ষেপ কী হতো, আয়াত তা বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Answer Cost a Kingdom",
+          "bn": "জবাবের দাম যদি হয় রাজত্ব"
+        },
+        "p": [
+          {
+            "en": "In the report at-Tabari brings from Ibn 'Abbas, she says that if the gift is sent back, he is a prophet, and we ought to leave our kingdom, follow his religion and join him. In al-Qurtubi's telling: then we ought to believe in him and follow him in his religion. These words come from the reports and not from the verse. But on them she had named, before the messengers left, what each answer would ask of her.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে তাবারীর আনা বর্ণনায় রানি বলেন, উপহার ফেরত এলে তিনি নবী, আর তখন আমাদের উচিত রাজত্ব ছেড়ে তাঁর দ্বীন মেনে তাঁর সঙ্গে যোগ দেওয়া। কুরতুবীর বিবরণে আছে: তখন আমাদের উচিত তাঁর উপর ঈমান আনা এবং তাঁর দ্বীনের অনুসরণ করা। কথাগুলো বর্ণনার, আয়াতের নয়। তবে বর্ণনা অনুযায়ী, কোন জবাব এলে কী করতে হবে, দূতেরা রওনা হওয়ার আগেই তিনি তা বলে রেখেছিলেন।"
+          },
+          {
+            "en": "The reflection here is ours. Many questions are asked safely: whatever comes back, the one asking will carry on as before. On these reports hers was of another kind. One of the two answers would take away the very throne she was trying to protect, and she put the question all the same. When the answer came, it was the costly one (27:36). The story does not end in her ruin. It ends with her own words of surrender to Allah, Lord of the worlds, in 27:44.",
+            "bn": "এখানকার ভাবনাটুকু আমাদের নিজেদের। অনেক প্রশ্ন করা হয় নিরাপদ দূরত্বে দাঁড়িয়ে: জবাব যা-ই আসুক, প্রশ্নকর্তা আগের মতোই চলবেন। এই বর্ণনাগুলো ধরলে রানির প্রশ্ন সে রকম ছিল না। যে সিংহাসন তিনি বাঁচাতে চাইছিলেন, দুই জবাবের একটি সেটাই কেড়ে নিত। তবু তিনি প্রশ্নটা করলেন। আর জবাব যখন এল, এল সেই দামি জবাবটাই (২৭:৩৬)। কাহিনি কিন্তু তাঁর ধ্বংসে গিয়ে শেষ হয় না। শেষ হয় ২৭:৪৪ আয়াতে, রাব্বুল আলামীন আল্লাহর কাছে তাঁর নিজের মুখের আত্মসমর্পণে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why a Refusal Would Tell Her",
+          "bn": "ফিরিয়ে দিলে কী বোঝা যেত"
+        },
+        "p": [
+          {
+            "en": "Was it a fair test? Prophets do accept presents. Al-Qurtubi says so directly: the Prophet ﷺ used to accept a gift and give something for it, and would not accept charity, and so it was with Sulayman (AS) and the rest of the prophets. A returned gift, then, would not by itself mark a prophet. Al-Qurtubi finds the reason in the letter. It had said: do not hold yourselves above me, and come to me in submission (27:31). For a demand like that, he says, no ransom is accepted and no gift is taken.",
+            "bn": "পরীক্ষাটা কি ঠিক ছিল? নবীরা তো উপহার নেন। কুরতুবী সোজাসুজিই বলেন: নবী ﷺ উপহার নিতেন ও তার প্রতিদান দিতেন, কিন্তু সদকা নিতেন না। সুলাইমান (আঃ) ও বাকি নবীরাও তেমনই ছিলেন। তাই উপহার ফেরত দেওয়া মানেই নবী, ব্যাপারটা এমন নয়। কারণটা কুরতুবী খুঁজে পান চিঠির ভেতরে। তাতে লেখা ছিল: আমার উপর বড়াই কোরো না, অনুগত হয়ে আমার কাছে এসো (২৭:৩১)। তাঁর কথায়, এমন দাবির বদলে কোনো মুক্তিপণ চলে না, কোনো উপহারও নেওয়া হয় না।"
+          },
+          {
+            "en": "So he separates two things that can look alike. A gift given for affection and for keeping ties is good, and he praises it. A present offered so that a true claim will be dropped he names plainly: a bribe, the sale of truth for falsehood. Gifts from idolaters, on which he reports the scholars differing, are taken up at 27:37. No ruling is drawn here; a real case belongs with a person of knowledge.",
+            "bn": "তাই দেখতে একই রকম দুটি জিনিসকে তিনি আলাদা করেন। ভালোবাসা আর সম্পর্ক ধরে রাখার জন্য যে উপহার, তা ভালো, তার তিনি প্রশংসাই করেন। আর ন্যায্য দাবি ছেড়ে দেওয়ানোর জন্য যা দেওয়া হয়, তার নাম তিনি সোজা ভাষায় বলেন: ঘুষ, বাতিলের বিনিময়ে হক বিক্রি। মুশরিকদের উপহার নিয়ে তিনি আলেমদের মতভেদের কথা জানান; সে আলোচনা আছে ২৭:৩৭ আয়াতের সঙ্গে। এখানে কোনো ফতোয়া টানা হচ্ছে না। সত্যিই এমন ব্যাপার সামনে এলে আলেমের কাছে জিজ্ঞেস করা দরকার।"
+          },
+          {
+            "en": "None of the commentaries read here brings a hadith as an explanation of this verse. A general narration, not attached to it, shows the habit al-Qurtubi mentions: 'Narrated Abu Huraira: Whenever a meal was brought to Allah's Messenger (ﷺ), he would ask whether it was a gift or Sadaqa (something given in charity). If he was told that it was Sadaqa, he would tell his companions to eat it, but if it was a gift, he would hurry to share it with them.' (Sahih al-Bukhari 2576). Another, on his giving something in return, is in the reflection on 12:62.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এই আয়াতের ব্যাখ্যা হিসেবে কোনো হাদীস আনেনি। কুরতুবী যে অভ্যাসের কথা বললেন, তা দেখা যায় একটি সাধারণ বর্ণনায়, যা এই আয়াতের সঙ্গে বাঁধা নয়: 'আবু হুরায়রা (রাঃ) বর্ণনা করেন: রাসূলুল্লাহ ﷺ-এর কাছে কোনো খাবার আনা হলে তিনি জিজ্ঞেস করতেন, এটা উপহার, নাকি সদকা। সদকা বলা হলে তিনি সাহাবীদের তা খেতে বলতেন। আর উপহার হলে তিনি দ্রুত হাত বাড়িয়ে তাঁদের সঙ্গে খেতেন।' (সহীহ বুখারী ২৫৭৬)। তিনি যে উপহারের প্রতিদানও দিতেন, সে বর্ণনা আছে ১২:৬২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Parcel Stays Closed",
+          "bn": "মোড়ক খোলা হয়নি আয়াতে"
+        },
+        "p": [
+          {
+            "en": "The verse says a gift, and not one word about what was in it. Long stories have grown in that silence: gold, jewels and perfume, young attendants in disguise, and riddles for Sulayman (AS) to solve. At-Tabari, al-Baghawi and al-Qurtubi all pass on some of this, and the versions do not agree even on how many attendants there were. Ma'arif al-Qur'an introduces its account as Isra'ili legends. We name only the kind here and leave the details out, because nothing in the verse depends on them.",
+            "bn": "আয়াত শুধু বলে উপহার। ভেতরে কী ছিল, তা নিয়ে একটি শব্দও নেই। এই নীরবতার জায়গায় জমে উঠেছে লম্বা লম্বা কাহিনি: সোনা, রত্ন আর সুগন্ধি, ছদ্মবেশে তরুণ খাদেম, সুলাইমান (আঃ)-এর জন্য নানা ধাঁধা। তাবারী, বাগাভী ও কুরতুবী তিনজনই এর কিছু কিছু বর্ণনা করেন। খাদেমরা কতজন ছিল, তা নিয়েও বিবরণগুলো একমত নয়। মাআরিফুল কুরআন তার বিবরণ শুরুই করে একে ইসরাঈলী কাহিনি বলে। এখানে শুধু ধরনটুকু বলা হলো, খুঁটিনাটি বাদ থাকল। কারণ আয়াতের কোনো কথাই সেসবের উপর নির্ভর করে না।"
+          },
+          {
+            "en": "What the verse does mention is people: al-mursalun, those who are sent. As-Sa'di says she chose them from the sensible among her people, those with sound judgement. Somebody had to stand before Sulayman (AS), take in what he said and did, and bring it home without bending it. How these messengers become a single envoy in what follows is explained at 27:36 and 27:37.",
+            "bn": "আয়াত যাদের কথা বলে, তারা মানুষ: আল-মুরসালূন, যাদের পাঠানো হয়। সা'দী বলেন, রানি তাঁদের বেছে নিয়েছিলেন নিজের কওমের বুদ্ধিমান ও বিচক্ষণ লোকদের মধ্য থেকে। কাউকে তো সুলাইমান (আঃ)-এর সামনে দাঁড়িয়ে তিনি কী বলেন আর কী করেন তা বুঝতে হবে, তারপর একটুও না ঘুরিয়ে সেটা দেশে পৌঁছাতে হবে। এই দূতেরা পরে কীভাবে একজন দূত হয়ে যান, তার ব্যাখ্যা আছে ২৭:৩৬ ও ২৭:৩৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nazira, Looking and Waiting",
+          "bn": "নাযিরা: দেখা, আবার অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "Fa-naziratun can be heard in two close ways. Al-Qurtubi explains it as muntazira, waiting, and al-Muyassar uses the same word. At-Tabari and Ibn Kathir explain it with the verb to look: then I will look at what comes back. At-Tabari then opens up what she was looking for, and it is wider than a spoken reply. By what thing, he has her say, of his news and of what he does with my gift, will my messengers return? With acceptance and his leaving us, or with the gift sent back and his holding to the demand that we follow his religion?",
+            "bn": "ফানাযিরাতুন শব্দটি কাছাকাছি দুইভাবে শোনা যায়। কুরতুবী এর অর্থ করেন মুনতাযিরা, অপেক্ষমাণ। মুয়াসসারেও একই শব্দ। তাবারী ও ইবন কাসীর ব্যাখ্যা করেন দেখার ক্রিয়া দিয়ে: তারপর আমি দেখব কী ফিরে আসে। রানি ঠিক কী দেখতে চাইছিলেন, তাবারী এরপর তা খুলে বলেন, আর সেটা মুখের জবাবের চেয়ে বড়। তাঁর ব্যাখ্যায় রানি বলছেন: তাঁর কী খবর নিয়ে, আমার উপহার নিয়ে তিনি কী করলেন তার কোন বিবরণ নিয়ে দূতেরা ফিরবে? উপহার নেওয়া আর আমাদের ছেড়ে দেওয়ার খবর, নাকি উপহার ফেরত আর তাঁর দ্বীন মানার দাবিতে অটল থাকার খবর?"
+          },
+          {
+            "en": "The little word bima carries the question. At-Tabari and al-Qurtubi both explain that the final alif of ma, what, has been dropped to mark a real question off from a statement. At-Tabari compares the opening of 78:1, about what are they asking, and the words of 4:97, in what condition were you? She does not announce to her council what the answer will be. She tells them only that the messengers will bring back what settles it.",
+            "bn": "প্রশ্নটা বয়ে আনে ছোট্ট শব্দ বিমা। তাবারী ও কুরতুবী দুজনেই বলেন, 'মা' শব্দের শেষের আলিফ এখানে পড়ে গেছে, যাতে প্রশ্নের 'মা' সাধারণ বাক্যের 'মা' থেকে আলাদা করে চেনা যায়। তাবারী মিলিয়ে দেখান ৭৮:১ আয়াতের শুরু, তারা কী নিয়ে জিজ্ঞাসাবাদ করছে, আর ৪:৯৭ আয়াতের কথা, তোমরা কী অবস্থায় ছিলে? জবাব কী হবে, রানি সভাকে তা আগাম জানিয়ে দেন না। শুধু জানান, দূতেরা যা নিয়ে ফিরবে তাতেই মীমাংসা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Rulers, Both Watching",
+          "bn": "দুই শাসক, দুজনেরই চোখ খোলা"
+        },
+        "p": [
+          {
+            "en": "Read a little wider, the passage is full of this looking. Sulayman (AS) says of the hoopoe's report, we will see whether you told the truth, in 27:27, and tells it in 27:28 to cast the letter and see what they return. The chiefs say to the queen in 27:33, so see what you will command. She answers here that she will see what the messengers return with. In 27:41 he will disguise her throne: we will see whether she is guided. The Arabic words all come from one root, and 27:28 and 27:35 share the verb return as well.",
+            "bn": "আশপাশের আয়াতগুলো মিলিয়ে পড়লে দেখা যায়, গোটা অংশ জুড়েই আছে এই দেখা। হুদহুদের খবর শুনে সুলাইমান (আঃ) ২৭:২৭ আয়াতে বলেন, দেখব তুমি সত্য বলেছ কি না। ২৭:২৮ আয়াতে তাকে বলেন চিঠি ফেলে দিয়ে দেখতে তারা কী ফেরায়। ২৭:৩৩ আয়াতে নেতারা রানিকে বলেন, আপনিই দেখুন কী হুকুম দেবেন। এখানে রানির জবাব, দূতেরা কী নিয়ে ফেরে তা তিনি দেখবেন। ২৭:৪১ আয়াতে সিংহাসনের চেহারা বদলে সুলাইমান (আঃ) বলবেন, দেখি সে পথ পায় কি না। আরবি শব্দগুলো সব একই ধাতুর। ২৭:২৮ ও ২৭:৩৫ আয়াতে ফেরার ক্রিয়াটিও এক।"
+          },
+          {
+            "en": "The commentaries read here do not draw this line; we offer it as our own reading. Two rulers, each with power in hand, are finding out about each other before they act. He sends a letter and she sends a gift, and each of them then waits for news. They are not equals in what they know, since he is a prophet calling her to Allah. But neither of them treats a guess as knowledge.",
+            "bn": "এখানে পড়া তাফসীরগুলো এই যোগসূত্র টানেনি, এ আমাদের নিজেদের পাঠ। দুই শাসক, দুজনের হাতেই ক্ষমতা, আর কিছু করার আগে দুজনেই একে অন্যকে জেনে নিচ্ছেন। একজন পাঠান চিঠি, অন্যজন উপহার, তারপর দুজনেই খবরের অপেক্ষায় থাকেন। জানার দিক থেকে তাঁরা সমান নন, কারণ তিনি নবী, রানিকে ডাকছেন আল্লাহর দিকে। তবে আন্দাজকে জ্ঞান বলে চালান না দুজনের কেউই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting With an Open Hand",
+          "bn": "খোলা হাতে অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "A word about fairness. The verse does not name the queen; the commentaries call her Bilqis. It reports the plan of one ruler in one story, and it licenses nothing against any living person or community. Nor does it give anyone a ground for belittling the judgement of women, since al-Qurtubi's first remark on it is praise of hers. She did not yet know Allah as her Lord, and the Qur'an still lets her reasoning be heard in full, in her own voice.",
+            "bn": "ন্যায্যতার একটা কথা বলে রাখা দরকার। আয়াত রানির নাম বলেনি, বিলকিস নামটি এসেছে তাফসীরে। এখানে আছে একটি কাহিনির ভেতরে একজন শাসকের পরিকল্পনার কথা। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। নারীদের বিচারবুদ্ধিকে খাটো করার কোনো ভিত্তিও এতে নেই, কারণ এ আয়াত নিয়ে কুরতুবীর প্রথম কথাটিই রানির সুবিবেচনার প্রশংসা। তখনো তিনি আল্লাহকে নিজের রব বলে চেনেননি। তবু কুরআন তাঁর যুক্তি পুরোটা শুনতে দেয়, তাঁর নিজের মুখে।"
+          },
+          {
+            "en": "What can be carried home is modest. We do meet people whose aims we cannot read: a new colleague, a relative after a long silence, a neighbour with a complaint. It is tempting to settle the matter in our own heads. This verse shows another order: do something peaceful, leave room for a reply, and let what comes back teach you. It is not advice to set traps with presents; the gift can be sincere. And the waiting is honest only when more than one answer is allowed to arrive, even the one we would least have wished for.",
+            "bn": "ঘরে নিয়ে যাওয়ার মতো শিক্ষাটা সাদামাটা। এমন মানুষের দেখা আমরা পাই, যাদের উদ্দেশ্য ধরতে পারি না: নতুন সহকর্মী, দীর্ঘ নীরবতার পর কোনো আত্মীয়, অভিযোগ নিয়ে আসা প্রতিবেশী। তখন মনে মনেই রায় দিয়ে ফেলতে ইচ্ছে করে। এ আয়াত দেখায় অন্য এক ক্রম: শান্তির একটা কাজ করুন, জবাবের জায়গা রাখুন, তারপর যা ফিরে আসে তা থেকে শিখুন। উপহার দিয়ে ফাঁদ পাতার পরামর্শ এটা নয়, উপহার আন্তরিকই হতে পারে। আর অপেক্ষা সৎ হয় তখনই, যখন একটার বেশি জবাব আসার সুযোগ থাকে, এমনকি যে জবাব আমরা সবচেয়ে কম চাই, সেটারও।"
+          }
+        ]
+      }
+    ]
+  },
   "27:36": {
     "sections": [
       {
