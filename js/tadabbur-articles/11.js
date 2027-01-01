@@ -7851,6 +7851,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:80": {
+    "sections": [
+      {
+        "h": {
+          "en": "After They Brushed Him Aside",
+          "bn": "কথা উড়িয়ে দেওয়ার পরে"
+        },
+        "p": [
+          {
+            "en": "Lut (AS) has already spoken to the crowd once. In 11:78 he pointed them to what is lawful, told them to fear Allah, pleaded for his guests and asked for one man of sound mind. In 11:79 they brushed it aside: you know what we want. Our verse is his answer, eleven Arabic words long: if only I had some power against you, or could take refuge in a strong support. The angels speak next, in 11:81, and the reflection on that verse takes up their reply.",
+            "bn": "ভিড়ের সঙ্গে লূত (আঃ)-এর একবার কথা হয়ে গেছে। ১১:৭৮ আয়াতে তিনি তাদের হালাল পথ দেখিয়েছেন, আল্লাহকে ভয় করতে বলেছেন, মেহমানদের জন্য অনুনয় করেছেন, একজন সুবুদ্ধির মানুষ খুঁজেছেন। ১১:৭৯ আয়াতে তারা সব উড়িয়ে দিল: আমরা কী চাই, তা তুমি জানোই। আমাদের আয়াত তাঁর জবাব, আরবিতে ১১টি শব্দ: তোমাদের ঠেকানোর কোনো শক্তি যদি আমার থাকত, কিংবা যদি আশ্রয় নিতে পারতাম কোনো মজবুত খুঁটির কাছে! এরপর ১১:৮১ আয়াতে কথা বলেন ফেরেশতারা। সে জবাবের আলোচনা আছে ওই আয়াতের লেখায়।"
+          },
+          {
+            "en": "At-Tabari sets the moment: they refused everything except going through with what they had come for, and Lut had lost hope that they would accept anything he put before them. Al-Qurtubi and al-Baghawi, from Ibn Abbas (RA) and the commentators, place him behind a closed door. The angels are in the house with him, he argues and pleads through the door, and the crowd is setting about climbing the wall. None of the commentaries read here gives an occasion of revelation. What then befell the crowd is told with 54:37.",
+            "bn": "মুহূর্তটা ধরিয়ে দেন তাবারী। যে কাজে তারা এসেছে তা না করে তারা ফিরবে না, আর তাঁর কোনো প্রস্তাব তারা মানবে, সে আশাও লূত (আঃ)-এর আর নেই। ইবন আব্বাস (রাঃ) ও তাফসীরকারদের সূত্রে কুরতুবী ও বাগাভী তাঁকে দেখান বন্ধ দরজার আড়ালে। ফেরেশতারা ঘরে তাঁর সঙ্গেই আছেন। দরজার এপাশ থেকে তিনি যুক্তি দিচ্ছেন, অনুরোধ করছেন, আর ওপাশে লোকেরা দেয়াল টপকানোর চেষ্টায় লেগেছে। এখানে পড়া কোনো তাফসীরেই আয়াতটির নাযিলের আলাদা কারণ পাওয়া যায় না। ভিড়ের উপর এরপর যা নেমে এল, তা বলা হয়েছে ৫৪:৩৭ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grief, or a Warning",
+          "bn": "বেদনা, নাকি হুঁশিয়ারি"
+        },
+        "p": [
+          {
+            "en": "Law anna li bikum quwwatan: if only I had some power against you. The commentators do not all hear the same tone in this. Al-Qurtubi hears a wish. Lut saw them persisting in their error and could not drive them off, so he wished he could find help in turning them back, and he spoke, al-Qurtubi says, 'ala jihati t-tafajju'i wa-l-istikana, in anguish and helplessness. As-Sa'di prepares for the verse in a similar way: Lut's distress had become intense, and then he said these words.",
+            "bn": "লাও আন্না লী বিকুম কুওয়াহ: তোমাদের ঠেকানোর কোনো শক্তি যদি আমার থাকত! কথাটার সুর সব তাফসীরকারের কানে এক রকম বাজেনি। কুরতুবী শোনেন আকাঙ্ক্ষা। লূত (আঃ) দেখলেন, তারা ভুলের উপরই অটল, তাদের সরানোর সাধ্যও তাঁর নেই। তাই তিনি চাইলেন, তাদের ফেরাতে যদি কারও সাহায্য মিলত। কুরতুবীর ভাষায় তিনি কথাটা বলেছেন 'আলা জিহাতিত তাফাজ্জু ওয়াল ইসতিকানাহ', অর্থাৎ বেদনা আর অসহায়তা থেকে। সাদীও আয়াতের আগে এমন কথাই বলেন: লূত (আঃ)-এর উদ্বেগ তীব্র হয়ে উঠল, তখন তিনি এ কথা বললেন।"
+          },
+          {
+            "en": "Ibn Kathir hears a warning. Lut, he writes, was threatening them with these words: had I the power, I would have made an example of you, I myself and my clan. So one commentator hears the pain in the sentence and another hears the resolve. This article leaves both standing. Both have the speaker in the same place: between a crowd and the people in his house, with nothing to hold the crowd back.",
+            "bn": "ইবন কাসীর শোনেন হুঁশিয়ারি। তিনি লেখেন, লূত (আঃ) এ কথা দিয়ে তাদের ভয় দেখাচ্ছিলেন: শক্তি থাকলে আমি নিজে আর আমার গোষ্ঠী মিলে তোমাদের এমন সাজা দিতাম, যা দৃষ্টান্ত হয়ে থাকত। একই বাক্যে একজন শোনেন ব্যথা, আরেকজন দৃঢ়তা। এ লেখা দুটিকেই রেখে দিচ্ছে। তবে দুজনের কাছেই বক্তা একই জায়গায় দাঁড়িয়ে। একদিকে ভিড়, আরেকদিকে ঘরের মানুষ, মাঝখানে তিনি। আর ভিড় ঠেকানোর মতো কিছু তাঁর হাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Strength He Lacked",
+          "bn": "কোন শক্তি তাঁর ছিল না"
+        },
+        "p": [
+          {
+            "en": "What kind of quwwa, power, did he mean? At-Tabari explains it as helpers who would support me against you, and aides who would assist me. Al-Qurtubi and al-Muyassar also gloss it as helpers. Al-Qurtubi then relays a more personal reading from Ibn Abbas (RA): he meant children. Al-Baghawi keeps two possibilities side by side, strength of body, or strength through followers. Ma'arif al-Qur'an takes the first clause as strength in himself to stand against his people's onslaught, and leaves the backing of others to the second.",
+            "bn": "কুওয়াহ বা শক্তি বলতে তিনি কী বুঝিয়েছেন? তাবারীর ব্যাখ্যা: এমন সাহায্যকারী যারা তোমাদের বিরুদ্ধে আমার পাশে দাঁড়াত, এমন সহযোগী যারা আমাকে সহায়তা করত। কুরতুবী ও মুয়াসসারও অর্থ করেন সাহায্যকারী। এরপর কুরতুবী ইবন আব্বাস (রাঃ) থেকে আরও ব্যক্তিগত একটি অর্থ আনেন: তিনি সন্তানের কথা বুঝিয়েছেন। বাগাভী দুটি সম্ভাবনা পাশাপাশি রাখেন, শরীরের জোর অথবা অনুসারীর জোর। মাআরিফুল কুরআনের মতে প্রথম অংশে আছে কওমের চড়াও হওয়া ঠেকানোর নিজস্ব শক্তি, আর অন্যের সমর্থনের কথা আছে দ্বিতীয় অংশে।"
+          },
+          {
+            "en": "Helpers, sons, followers, a strong body: every reading names something ordinary that a person can simply be without. Lut (AS) was a prophet, and he said aloud that he was without it. The reflection on 26:161 describes how thin his footing in that land was. Nor is it strange for a prophet to look for people to stand with him. In 3:52 Isa (AS) asks who his helpers will be, and al-Qurtubi, commenting there, points back to this very verse.",
+            "bn": "সাহায্যকারী, সন্তান, অনুসারী, শরীরের জোর: প্রতিটি অর্থেই এমন কিছুর কথা আছে যা খুব সাধারণ, আর যা একজন মানুষের না-ও থাকতে পারে। লূত (আঃ) নবী ছিলেন, আর তিনি মুখ ফুটে বলেছেন যে তাঁর তা নেই। ওই এলাকায় তাঁর অবস্থান কতটা নড়বড়ে ছিল, ২৬:১৬১ আয়াতের লেখায় তা আছে। পাশে দাঁড়ানোর মানুষ খোঁজা কোনো নবীর জন্য অদ্ভুত কিছুও নয়। ৩:৫২ আয়াতে ঈসা (আঃ) জানতে চান কে তাঁর সাহায্যকারী হবে, আর সেখানে কুরতুবী ঠিক এই আয়াতটির কথাই মনে করিয়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verb for Being Taken In",
+          "bn": "আশ্রয় পাওয়ার ক্রিয়াটি"
+        },
+        "p": [
+          {
+            "en": "Aw awi ila ruknin shadid: or could take refuge in a strong support. At-Tabari explains the verb from everyday speech. Awaytu ilayka means I came over to you and joined myself to you. Al-Qurtubi and al-Baghawi gloss it in the same spirit, with words for seeking refuge and joining. The picture is of being gathered in among others, more than of hiding. At-Tabari adds a line of verse from a poet he does not name: \"He shelters with a support among supports, in dense numbers and a glory built high\" (our translation).",
+            "bn": "আও আওয়ী ইলা রুকনিন শাদীদ: কিংবা যদি আশ্রয় নিতে পারতাম কোনো মজবুত খুঁটির কাছে। ক্রিয়াটি তাবারী বোঝান মুখের ভাষা থেকে। আওয়াইতু ইলাইকা মানে আমি তোমার কাছে এলাম, তোমার সঙ্গে মিশে গেলাম। কুরতুবী ও বাগাভীও কাছাকাছি অর্থ দেন, আশ্রয় নেওয়া আর যুক্ত হওয়া। ছবিটা তাই লুকিয়ে থাকার চেয়ে বেশি করে আপনজনদের মাঝে ঠাঁই পাওয়ার। নাম না বলে এক কবির একটি চরণও আনেন তাবারী: \"সে আশ্রয় নেয় খুঁটিগুলোর মধ্যে এক খুঁটির কাছে, বিপুল সংখ্যা আর গড়ে তোলা গৌরবের মাঝে\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "And the rukn itself? Qatada, through three chains in at-Tabari, says the clan. Al-Hasan says a support made of people. As-Suddi says a strong army, with which I would have fought you. Ibn Ishaq says a clan to protect me or a party to help me. As-Sa'di gives the example of a protecting tribe, and al-Qurtubi says Lut meant the clan, and the protection that comes with numbers. In all these glosses the support he wished for was human. The word itself, and its use for Pharaoh's backing, are discussed with 51:39.",
+            "bn": "আর রুকন বা খুঁটিটা কী? তাবারীর তিনটি সূত্রে কাতাদা বলেন, গোষ্ঠী। হাসান বলেন, মানুষের তৈরি এক খুঁটি। সুদ্দী বলেন, শক্তিশালী এক বাহিনী, যা নিয়ে আমি তোমাদের সঙ্গে লড়তাম। ইবন ইসহাক বলেন, এমন গোষ্ঠী যা আমাকে রক্ষা করত, বা এমন দল যা আমাকে সাহায্য করত। সাদী উদাহরণ দেন রক্ষাকারী গোত্রের। কুরতুবী বলেন, লূত (আঃ) গোষ্ঠীর কথাই বুঝিয়েছেন, আর সংখ্যার জোরে পাওয়া নিরাপত্তার কথা। সব ব্যাখ্যাতেই তাঁর চাওয়া খুঁটি মানুষের। শব্দটি আর ফিরআউনের দলবলের বেলায় এর ব্যবহার নিয়ে আলোচনা আছে ৫১:৩৯ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Earlier in this surah, in 11:43, the son of Nuh (AS) says with the same verb, I will take refuge on a mountain. Setting the two side by side is this page's own step. The son wanted height for himself. Lut (AS) wanted people, so that his guests would come to no harm. Elsewhere the same root has Allah as the One who shelters: the Prophet ﷺ as an orphan in 93:6, and the believers when they were few in 8:26.",
+            "bn": "এই সূরাতেই আগে, ১১:৪৩ আয়াতে, নূহ (আঃ)-এর ছেলে একই ক্রিয়ায় বলে, আমি কোনো পাহাড়ে আশ্রয় নেব। দুটি বাক্য পাশাপাশি রাখা এ লেখার নিজের কাজ। ছেলেটি চেয়েছিল উচ্চতা, নিজে বাঁচবে বলে। লূত (আঃ) চেয়েছিলেন মানুষ, যাতে মেহমানদের ক্ষতি না হয়। অন্য জায়গায় একই মূলের শব্দে আশ্রয়দাতা আল্লাহ নিজে। ৯৩:৬ আয়াতে এতিম নবী ﷺ-কে, আর ৮:২৬ আয়াতে মুমিনদের, যখন তারা সংখ্যায় অল্প ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Half He Did Not Say",
+          "bn": "যে অর্ধেক তিনি বলেননি"
+        },
+        "p": [
+          {
+            "en": "If I had power, then what? The verse stops before the result. At-Tabari says the answer to law is left out because the words already point to it and the meaning is understood: I would have stood between you and what you came wanting from my guests. Al-Qurtubi completes it: I would have turned the corrupt back and come between them and what they want. Al-Baghawi has we would have fought you and come between you and them. As-Sa'di needs only one word, la-mana'tukum, I would have stopped you.",
+            "bn": "শক্তি থাকলে কী হতো? আয়াত ফলাফলের আগেই থেমে যায়। তাবারী বলেন, লাও শব্দের জবাবটি উহ্য, কারণ কথা নিজেই সেদিকে ইশারা করছে, অর্থও বোঝা যাচ্ছে: আমার মেহমানদের কাছে তোমরা যা চাইতে এসেছ, তার আর তোমাদের মাঝখানে আমি দাঁড়িয়ে যেতাম। কুরতুবী বাক্যটি পূরণ করেন এভাবে: নষ্ট লোকগুলোকে আমি ফিরিয়ে দিতাম, তাদের আর তাদের চাওয়ার মাঝে বাধা হতাম। বাগাভীর পূরণে: আমরা তোমাদের সঙ্গে লড়তাম, তোমাদের আর তাদের মাঝে দাঁড়াতাম। সাদীর লাগে একটিমাত্র শব্দ, লামানাতুকুম: তোমাদের আমি ঠেকিয়ে দিতাম।"
+          },
+          {
+            "en": "Of these four, three picture a barrier, a person placed in the middle, and the fourth says as much in a word. None finishes the sentence with anything Lut (AS) wanted for himself. Most of us have said at some time, if only I had some influence. The half of that sentence we leave unspoken shows what we wanted the influence for.",
+            "bn": "এই চারটি পূরণের তিনটিতেই আছে আড়াল হয়ে দাঁড়ানোর ছবি, মাঝখানে একজন মানুষ। চতুর্থটি একই কথা বলে এক শব্দে। লূত (আঃ) নিজের জন্য কিছু চেয়েছেন, এমন কথা দিয়ে কেউ বাক্যটি শেষ করেননি। একটু প্রভাব যদি থাকত, এ কথা আমরা প্রায় সবাই কখনো না কখনো বলেছি। প্রভাবটা কীসের জন্য চেয়েছিলাম, তা লুকিয়ে থাকে বাক্যের না-বলা অর্ধেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "May Allah Have Mercy on Lut",
+          "bn": "আল্লাহ লূতের উপর রহম করুন"
+        },
+        "p": [
+          {
+            "en": "Several commentators join a saying of the Prophet ﷺ to this verse. Al-Bukhari has it from Abu Hurayrah (RA) in several places, and Muslim has it too (151). The reflection on 12:50 quotes the longer form in al-Bukhari (4694), and the one on 26:165 quotes the short form (3375), a prayer that Allah forgive Lut, which is the wording al-Baghawi brings here. In each of them the Prophet ﷺ first prays for Lut (AS) and then speaks of a strong support, in the words of our verse, ruknin shadid.",
+            "bn": "কয়েকজন তাফসীরকার এ আয়াতের সঙ্গে নবী ﷺ-এর একটি বাণী যুক্ত করেন। আবূ হুরায়রা (রাঃ) থেকে বুখারী এটি কয়েক জায়গায় এনেছেন, মুসলিমেও আছে (১৫১)। বুখারীর দীর্ঘ রূপটি (৪৬৯৪) উদ্ধৃত হয়েছে ১২:৫০ আয়াতের লেখায়। ছোট রূপটি (৩৩৭৫) আছে ২৬:১৬৫ আয়াতের লেখায়, তাতে লূত (আঃ)-এর জন্য মাগফিরাতের দোয়া। বাগাভী এখানে এই ছোট রূপটিই এনেছেন। প্রতিটিতেই নবী ﷺ আগে লূত (আঃ)-এর জন্য দোয়া করেন, তারপর আমাদের আয়াতের শব্দেই বলেন রুকনিন শাদীদ, এক মজবুত আশ্রয়ের কথা।"
+          },
+          {
+            "en": "At-Tirmidhi's version (3116) recites the verse itself. After words about Yusuf (AS), which belong with 12:50, it continues: \"May Allah have mercy upon Lut, certainly he used to lean toward powerful support, since he said: 'Would that I had strength to overpower you, or that I could betake myself to some powerful support (11:80).' So Allah did not send a Prophet after him except among a high ranking family (Dhirwah) among his people.\" At-Tirmidhi adds a second chain with the word tharwah in place of dhirwah, calls it the more correct, and grades the hadith hasan.",
+            "bn": "তিরমিযীর বর্ণনায় (৩১১৬) আয়াতটি নিজেই পাঠ করা হয়েছে। প্রথমে ইউসুফ (আঃ)-কে নিয়ে কিছু কথা, যার জায়গা ১২:৫০ আয়াতে। তারপর: \"আল্লাহ লূতের উপর রহম করুন, তিনি তো মজবুত আশ্রয়ের দিকেই ঝুঁকতেন, যখন তিনি বলেছিলেন: 'তোমাদের দমন করার শক্তি যদি আমার থাকত, কিংবা যদি কোনো মজবুত আশ্রয়ে ঠাঁই নিতে পারতাম (১১:৮০)।' তাই আল্লাহ তাঁর পরে এমন কোনো নবী পাঠাননি, যিনি নিজের কওমের উঁচু মর্যাদার পরিবারে (যিরওয়াহ) ছিলেন না।\" তিরমিযী আরেকটি সূত্রও দেন, তাতে যিরওয়াহর জায়গায় আছে সারওয়াহ। সেটিকে তিনি বেশি সঠিক বলেন, আর হাদিসটিকে বলেন হাসান।"
+          },
+          {
+            "en": "Which support did the Prophet ﷺ mean? The published English of al-Bukhari puts it as something Lut wished for, and Ma'arif al-Qur'an reads it that way: he was compelled to seek the protection of some strong group. Ibn Kathir's text explains the strong support as Allah, Mighty and Majestic, and one of at-Tabari's chains carries the same explanation. On that reading the hadith says that Lut did have a strong support to turn to, his Lord. This article takes no side. Either way the sentence opens as a prayer for him, and we should speak of him in that spirit.",
+            "bn": "নবী ﷺ কোন আশ্রয়ের কথা বুঝিয়েছেন? বুখারীর প্রকাশিত ইংরেজি অনুবাদে আশ্রয়টি লূত (আঃ)-এর চাওয়া একটি জিনিস। মাআরিফুল কুরআনও সেভাবেই পড়ে: কোনো শক্তিশালী দলের আশ্রয় খুঁজতে তিনি বাধ্য হয়েছিলেন। ইবন কাসীরের পাঠে মজবুত আশ্রয়ের ব্যাখ্যা দেওয়া আছে: মহান ও পরাক্রমশালী আল্লাহ। তাবারীর একটি সূত্রেও একই ব্যাখ্যা আছে। এ অর্থে হাদিসটি বলছে, লূত (আঃ)-এর ফেরার মতো মজবুত আশ্রয় ছিলই, তিনি তাঁর রব। এ লেখা কোনো পক্ষ নিচ্ছে না। দুই অর্থেই বাক্যটির শুরু তাঁর জন্য দোয়া দিয়ে, আমাদেরও তাঁর কথা বলা উচিত সেই আদব নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Prophets Who Came After",
+          "bn": "তাঁর পরে যাঁরা এলেন"
+        },
+        "p": [
+          {
+            "en": "The last line of that hadith looks past Lut to those who followed. Muhammad ibn Amr, one of its narrators, explains tharwah as numbers and protection. At-Tabari also relays the thought from Ibn Jurayj, as something that had reached him, and from Qatada, as something mentioned to them, and both carry it down to our own Prophet ﷺ. Al-Baghawi gives it as a saying of Abu Hurayrah (RA) himself: Allah sent no prophet after him except in the protection of his clan. On these reports, what Lut wished for was given to those after him.",
+            "bn": "হাদিসটির শেষ বাক্য লূত (আঃ)-কে ছাড়িয়ে তাঁর পরের নবীদের দিকে তাকায়। এর একজন বর্ণনাকারী মুহাম্মাদ ইবন আমর সারওয়াহর অর্থ করেন সংখ্যাধিক্য ও সুরক্ষা। কথাটি তাবারী আরও আনেন ইবন জুরাইজ থেকে, তাঁর কাছে পৌঁছানো খবর হিসেবে, আর কাতাদা থেকে, তাঁদের কাছে উল্লেখ করা কথা হিসেবে। দুজনেই একে আমাদের নবী ﷺ পর্যন্ত নিয়ে আসেন। বাগাভী কথাটি দেন আবূ হুরায়রা (রাঃ)-এর নিজের উক্তি হিসেবে: তাঁর পরে আল্লাহ যে নবীকেই পাঠিয়েছেন, পাঠিয়েছেন নিজ গোষ্ঠীর সুরক্ষার ভেতরে। এসব বর্ণনা অনুযায়ী লূত (আঃ) যা চেয়েছিলেন, তাঁর পরের নবীরা তা পেয়েছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an finds this in the life of the Prophet ﷺ. Quraysh did what they could against him, yet his clan supported him without sharing his religion, and Banu Hashim sided with him in the boycott that cut off essential supplies. This surah has its own example a few verses on. Shu'ayb (AS) is told that only his clan holds his people back, and the reflection on 11:91 weighs what that protection was worth.",
+            "bn": "মাআরিফুল কুরআন এর উদাহরণ পায় নবী ﷺ-এর জীবনে। কুরাইশ তাঁর বিরুদ্ধে যা পেরেছে করেছে, তবু তাঁর গোষ্ঠী তাঁর ধর্ম না মেনেও তাঁকে সমর্থন দিয়েছে। যে বয়কটে জরুরি রসদ বন্ধ করে দেওয়া হয়েছিল, তাতেও বনু হাশিম ছিল তাঁর পক্ষে। এই সূরাতেই কয়েক আয়াত পরে আরেকটি উদাহরণ আছে। শুআইব (আঃ)-কে বলা হয়, কেবল তাঁর গোষ্ঠীর কারণেই লোকেরা হাত গুটিয়ে আছে। সে সুরক্ষার দাম কতটুকু, তা নিয়ে আলোচনা ১১:৯১ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Eyes Count, What Holds",
+          "bn": "চোখের হিসাব, আসল ভরসা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains that Lut (AS) spoke bi-hasabi l-asbabi l-mahsusa, in terms of the means that can be seen and felt; otherwise, he takes refuge in the strongest of supports, Allah, whose power no one can stand against. Al-Qurtubi says the ugliness of what they were doing brought him to these words, although he knew what is with Allah. A person can be sure of his Lord and still feel the empty place where helpers should be standing.",
+            "bn": "সাদী বোঝান, লূত (আঃ) কথাটি বলেছেন 'বিহাসাবিল আসবাবিল মাহসূসাহ', চোখে দেখা আর হাতে ছোঁয়া যায় এমন উপায়ের হিসাবে। নইলে তাঁর আশ্রয় তো সবচেয়ে মজবুত আশ্রয়, স্বয়ং আল্লাহ, যাঁর শক্তির সামনে কেউ দাঁড়াতে পারে না। কুরতুবী বলেন, আল্লাহর কাছে কী আছে তা জানা সত্ত্বেও তাদের কাজের কদর্যতা তাঁকে এ কথা পর্যন্ত নিয়ে এসেছিল। রবের উপর পুরো ভরসা রেখেও মানুষ টের পায়, পাশে যেখানে সাহায্যকারী থাকার কথা, জায়গাটা খালি।"
+          },
+          {
+            "en": "At-Tabari from Wahb ibn Munabbih, and al-Qurtubi under it is narrated, have the messengers answer him: your support is strong indeed. Both reports also describe how the messengers felt at his words. That is no saying of the Prophet ﷺ, and nothing is built on it here. In another telling, which al-Qurtubi gives from Ibn Abbas (RA) and the commentators, the same words are plain comfort: they saw his strain, his anguish and his weariness, and said, O Lut, your support is strong. Ma'arif al-Qur'an has them begin, do not worry.",
+            "bn": "তাবারী ওয়াহব ইবন মুনাব্বিহ থেকে, আর কুরতুবী 'বর্ণিত আছে' বলে আনেন যে দূতেরা বললেন: আপনার আশ্রয় তো সত্যিই মজবুত। তাঁর কথা শুনে দূতদের মনে কী হয়েছিল, দুই বর্ণনায় সে কথাও আছে। তা নবী ﷺ-এর বাণী নয়, তাই এখানে তার উপর কিছু দাঁড় করানো হচ্ছে না। ইবন আব্বাস (রাঃ) ও তাফসীরকারদের সূত্রে কুরতুবী আরেকটি বিবরণ দেন, সেখানে একই কথা নিছক সান্ত্বনা। তাঁর কষ্ট, যন্ত্রণা আর ক্লান্তি দেখে তাঁরা বললেন, হে লূত, আপনার আশ্রয় মজবুত। মাআরিফুল কুরআনে তাঁদের কথার শুরুই এভাবে: চিন্তা করবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Those With No One Behind",
+          "bn": "যাদের পেছনে কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a prophet facing a crowd of his own people, a past people, on one evening long ago. It licenses nothing against any living person or community, neither insult nor threat nor harm. Nor does the wish for power hand anyone a reason to take force into his own hands. In the verse Lut (AS) has no such force, and what came upon that town in 11:82 was Allah's command, not his.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বলছে, তা-ই বলছে: বহু আগের এক সন্ধ্যায় একজন নবী দাঁড়িয়েছেন নিজের কওমের এক ভিড়ের সামনে, আর সে কওম অতীত হয়ে গেছে। আজকের জীবিত কোনো মানুষ বা সমাজের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। অপমানের নেই, হুমকির নেই, ক্ষতিরও নেই। শক্তি চাওয়ার এই কথা কাউকে নিজের হাতে বল প্রয়োগের অজুহাতও দেয় না। আয়াতে লূত (আঃ)-এর হাতে তেমন কোনো শক্তি নেই। ১১:৮২ আয়াতে জনপদটির উপর যা এল, তা আল্লাহর হুকুম, তাঁর নয়।"
+          },
+          {
+            "en": "Someone reading this may be the only one in a family, an office or a new country who sees a wrong and has nobody to call. The verse lets that person say so without shame. And if a prophet could wish for someone to stand with him, people near us wish for it too: the newcomer, the colleague with no friends at work, the child nobody believes. We can be the one who walks over and stands there.",
+            "bn": "এ লেখা যিনি পড়ছেন, হয়তো পরিবারে, অফিসে বা নতুন কোনো দেশে একা তিনিই অন্যায়টা দেখছেন, অথচ ডাকার মতো কেউ নেই। এ আয়াতের পর সে কথা বলতে তাঁর লজ্জার কিছু নেই। আর পাশে দাঁড়ানোর মানুষ যদি একজন নবীও চাইতে পারেন, আমাদের কাছের মানুষেরাও চান। নতুন আসা মানুষটি, বন্ধুহীন সহকর্মী, যে শিশুর কথা কেউ বিশ্বাস করে না। হেঁটে গিয়ে তার পাশে দাঁড়ানোর মানুষটি আমরা হতে পারি।"
+          },
+          {
+            "en": "The verse is not itself a supplication. What follows is a prayer in its spirit, not a transmitted du'a. O Allah, You are the strongest support, and I have no power except what You give. When I am outnumbered, keep me standing in front of those You placed in my care. Send me people who will stand with me, and make me such a person for others. And have mercy on Lut, who stood by his guests.",
+            "bn": "আয়াতটি নিজে কোনো দোয়া নয়। নিচের কথাগুলো এর ভাব নিয়ে লেখা, বর্ণিত কোনো দোয়া নয়। হে আল্লাহ, আপনিই সবচেয়ে মজবুত আশ্রয়, আপনি যা দেন তা ছাড়া আমার কোনো শক্তি নেই। ওরা যখন দলে ভারী, তখনও যাদের দায়িত্ব আপনি আমাকে দিয়েছেন, তাদের সামনে আমাকে দাঁড় করিয়ে রাখুন। আমার পাশে দাঁড়ানোর মানুষ পাঠান, আর আমাকেও অন্যের জন্য তেমন মানুষ বানান। আর রহম করুন লূত (আঃ)-এর উপর, যিনি মেহমানদের পাশে দাঁড়িয়েছিলেন।"
+          }
+        ]
+      }
+    ]
+  },
   "11:81": {
     "sections": [
       {

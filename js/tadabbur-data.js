@@ -73903,6 +73903,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you turn back to Allah, hope for more than a cancelled fault: hope for nearness to Him. And leave closed what He forgave and did not name.",
     "lessonBn": "আল্লাহর দিকে ফিরলে শুধু দোষ মুছে যাওয়ার নয়, তাঁর নৈকট্যেরও আশা রাখুন। আর তিনি যা ক্ষমা করেছেন অথচ নাম বলেননি, তা না খুঁড়ে সেভাবেই থাকতে দিন।"
+  },
+  "11:80": {
+    "reflectionEn": "He has pleaded, pointed to what is lawful, and asked for one sound mind in the crowd. No one steps forward. So Lut says what is true: I do not have the strength to stop you, and I have no one strong to turn to. A prophet says this, with guests in his house. He does not wish for a way out for himself. He wishes he could stand between them and harm. I know smaller evenings like it, when I saw a wrong and had no weight to put against it. The verse does not shame the wish for help. The next verse shows that help was already in the house. Whom do I turn to when I have no one? Who has no one, unless it is me?",
+    "reflectionBn": "তিনি অনুনয় করেছেন, হালাল পথ দেখিয়েছেন, ভিড়ের মধ্যে একজন সুবুদ্ধির মানুষ খুঁজেছেন। কেউ এগিয়ে আসেনি। তখন লূত (আঃ) সত্য কথাটাই বলেন: তোমাদের থামানোর শক্তি আমার নেই, ভর দেওয়ার মতো শক্ত কেউও নেই। একজন নবী কথাটা বলছেন মুখ ফুটে, ঘরে তখন মেহমান। নিজের পালানোর পথ তিনি চাননি। চেয়েছেন মেহমান আর বিপদের মাঝখানে দাঁড়াতে। ওই সন্ধ্যার ছোট ছোট রূপ আমারও চেনা। অন্যায় দেখেছি, অথচ ঠেকানোর মতো জোর আমার ছিল না। সাহায্য চাওয়ার এই আকাঙ্ক্ষাকে আয়াত লজ্জা দেয় না। আর পরের আয়াত জানায়, সাহায্য তখন ঘরের ভেতরেই ছিল। আমার যখন কেউ থাকে না, আমি কার দিকে ফিরি? আর কার পাশে আমি ছাড়া কেউ নেই?",
+    "pointsEn": [
+      "When did I last admit plainly, to Allah or to someone I trust, that I did not have the strength for what was in front of me?",
+      "If I were given more influence tomorrow, whom would I protect with it first?",
+      "Who around me is facing something hard with no family, friend or colleague behind them?",
+      "When people let me down, do I remember that Allah is still there to turn to, or do I only count who is missing?",
+      "Is there someone in my care for whom I have stopped speaking up because I felt outnumbered?"
+    ],
+    "pointsBn": [
+      "সামনের কাজটার শক্তি আমার নেই, এ কথা শেষ কবে আল্লাহর কাছে বা বিশ্বস্ত কারও কাছে সোজাসুজি স্বীকার করেছি?",
+      "কাল যদি আমার হাতে আরও প্রভাব আসে, সবার আগে তা দিয়ে কাকে রক্ষা করব?",
+      "আমার চারপাশে কে কঠিন কিছুর মুখে দাঁড়িয়ে আছে, অথচ পেছনে পরিবার, বন্ধু বা সহকর্মী কেউ নেই?",
+      "মানুষ পাশ থেকে সরে গেলে আমি কি মনে রাখি আল্লাহর দিকে ফেরা যায়, নাকি শুধু গুনতে থাকি কে কে নেই?",
+      "আমার দায়িত্বে থাকা এমন কেউ কি আছে, দলে ভারী লোকের ভয়ে যার হয়ে কথা বলা আমি ছেড়ে দিয়েছি?"
+    ],
+    "lessonEn": "Having no strength of your own is not a disgrace. Say it honestly, turn to Allah, the strongest support, and be a support for someone who has none.",
+    "lessonBn": "নিজের শক্তি না থাকা লজ্জার কিছু নয়। অকপটে তা স্বীকার করুন, সবচেয়ে মজবুত আশ্রয় আল্লাহর দিকে ফিরুন, আর যার কেউ নেই তার ভরসা হয়ে দাঁড়ান।"
   }
 };
 
