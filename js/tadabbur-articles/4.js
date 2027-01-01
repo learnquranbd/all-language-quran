@@ -2131,6 +2131,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Other Half of the Promise",
+          "bn": "প্রতিশ্রুতির অন্য পিঠ"
+        },
+        "p": [
+          {
+            "en": "Wa-laysati t-tawbatu lilladhina ya'maluna s-sayyi'at: and repentance is not for those who do evil deeds. 4:17 said for whom Allah has taken repentance upon Himself. This verse, in twenty-four Arabic words, says for whom it is not, and names two cases: the one who says I repent only when death has come, and the one who dies while disbelieving. Ma'arif al-Qur'an reads the pair together, as the conditions under which repentance is accepted or is not. The reflection on 4:17 stays with the open door; this one looks at its edge.",
+            "bn": "ওয়া লাইসাতিত তাওবাতু লিল্লাযীনা ইয়া'মালূনাস সায়্যিআত: আর তওবা তাদের জন্য নয়, যারা মন্দ কাজ করতে থাকে। কাদের তওবা আল্লাহ নিজের দায়িত্বে নিয়েছেন, ৪:১৭ তা বলে দিয়েছে। কাদের জন্য তা নয়, চব্বিশটি আরবি শব্দে সেটা বলছে এই আয়াত। এখানে দুই অবস্থার কথা আছে। একজন মৃত্যু এসে যাওয়ার পরেই কেবল বলে, আমি তওবা করছি। আরেকজন মারা যায় কাফির অবস্থায়। মাআরিফুল কুরআন আয়াত দুটিকে একসঙ্গে পড়ে: কোন শর্তে তওবা কবুল হয়, আর কখন হয় না। ৪:১৭-এর আলোচনা খোলা দরজাটি নিয়ে। এখানে দেখা হবে সেই দরজার শেষ সীমা।"
+          },
+          {
+            "en": "Set side by side, the two verses differ in what comes after the sin. In 4:17 they do evil, then they repent from near. In 4:18 they do evil deeds until, hatta, death is present. Nothing stands between the deeds and the deathbed, no regret and no return. At-Tabari describes them as people of persistence in disobeying Allah. The Muyassar says the same more fully: they keep on committing sins and do not go back to their Lord until the throes of death reach them. The verse is about a turning that was put off for a whole life.",
+            "bn": "আয়াত দুটি পাশাপাশি রাখলে তফাতটা চোখে পড়ে গুনাহের পরের অংশে। ৪:১৭ আয়াতে তারা মন্দ কাজ করে, তারপর অল্প সময়ের মধ্যে তওবা করে। ৪:১৮ আয়াতে তারা মন্দ কাজ করতেই থাকে, হাত্তা, অর্থাৎ যতক্ষণ না মৃত্যু এসে হাজির হয়। মাঝখানে আর কিছু নেই, না অনুতাপ, না ফিরে আসা। তাবারী এদের পরিচয় দেন আল্লাহর নাফরমানিতে অটল থাকা লোক বলে। মুয়াসসার কথাটা আরেকটু খুলে বলে: তারা গুনাহ করেই চলে, মৃত্যুযন্ত্রণা আসা পর্যন্ত রবের দিকে ফেরে না। সারা জীবন ধরে যে ফেরাটা পিছিয়ে দেওয়া হয়েছে, আয়াতটি তারই কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Death's Arrival Means",
+          "bn": "মৃত্যু হাজির হওয়া মানে কী"
+        },
+        "p": [
+          {
+            "en": "Hatta idha hadara ahadahumu l-mawt: until, when death is present with one of them. The commentators fix this moment narrowly. At-Tabari: when the breath rattles in him and he has seen the angels of his Lord coming towards him to take his spirit. Al-Qurtubi: the choking, the drawing out of the soul, and the sight of the angel of death. Al-Baghawi: he has entered the drawing out, the state in which his spirit is being driven. None of them is describing old age, or illness, or a doctor's bad news.",
+            "bn": "হাত্তা ইযা হাদারা আহাদাহুমুল মাওতু: অবশেষে যখন তাদের একজনের কাছে মৃত্যু এসে হাজির হয়। তাফসীরকারেরা এ মুহূর্তটিকে খুব ছোট গণ্ডিতে বেঁধে দেন। তাবারীর ভাষায়, যখন তার বুকে ঘড়ঘড় শব্দ ওঠে, আর সে দেখে ফেলে রবের ফেরেশতারা তার রূহ নিতে এগিয়ে আসছেন। কুরতুবী বলেন, শ্বাস আটকে আসা, রূহ টেনে বের করা আর মৃত্যুর ফেরেশতাকে দেখা। বাগাভী বলেন, রূহ টেনে নেওয়া শুরু হয়ে গেছে, তাকে হাঁকিয়ে নেওয়া হচ্ছে। বার্ধক্য, অসুখ বা ডাক্তারের দেওয়া খারাপ খবরের কথা তাঁদের কেউ বলছেন না।"
+          },
+          {
+            "en": "At-Tabari carries earlier voices on the same line. Someone who heard Ibn 'Umar (RA) relates that he called repentance spread wide so long as a person is not being driven, recited this verse, and asked whether death's presence is anything other than that driving. Ibrahim passes on a saying of his time: repentance is spread wide until a man is seized at his breath. Ibn Zayd says that once death has become plain in him, Allah does not accept a repentance from him. All three put the limit at the very end, and leave everything before it open.",
+            "bn": "একই সীমা নিয়ে তাবারী আরও আগের কয়েকজনের কথা আনেন। ইবন উমর (রাঃ)-এর মুখে শুনেছেন এমন একজন জানান, তিনি বলতেন, রূহ হাঁকিয়ে নেওয়া শুরু না হওয়া পর্যন্ত তওবার সুযোগ বিছানো থাকে। তারপর এ আয়াত পড়ে তিনি জিজ্ঞেস করেন, মৃত্যুর হাজির হওয়া কি সেই হাঁকিয়ে নেওয়া ছাড়া আর কিছু? ইবরাহীম তাঁর সময়ের একটি চালু কথা শোনান: দম আটকে ধরার আগ পর্যন্ত তওবা বিছানো। ইবন যায়দ বলেন, কারও মধ্যে মৃত্যু স্পষ্ট হয়ে গেলে আল্লাহ তার তওবা আর কবুল করেন না। তিনজনই সীমাটা টানেন একেবারে শেষে। তার আগের সবটুকু খোলাই থাকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an brings a distinction from Ashraf Ali Thanavi that matters at any sickbed. Nearness to death has two stages. In the first, medicine and effort have failed and a person understands that the end is close. Repentance then is accepted, for it still falls within the soon of 4:17. In the second, the soul has begun to leave and the angels may be appearing before the dying person. Only there does acceptance stop. So whoever has been told that little time remains has not been told that it is too late.",
+            "bn": "মাআরিফুল কুরআন আশরাফ আলী থানভীর একটি পার্থক্য তুলে ধরে, যেকোনো রোগশয্যার পাশে যা মনে রাখার মতো। মৃত্যুর কাছাকাছি সময়ের দুটি ধাপ আছে। প্রথম ধাপে ওষুধ আর চেষ্টা ব্যর্থ হয়েছে, মানুষটি বুঝে গেছে শেষ সময় কাছে। তখনকার তওবা কবুল হয়, কারণ ৪:১৭ আয়াতের 'অল্প সময়ের মধ্যে' কথাটা তখনো খাটে। দ্বিতীয় ধাপে রূহ বেরোতে শুরু করেছে, মরণাপন্ন মানুষটির সামনে হয়তো ফেরেশতারাও দেখা দিচ্ছেন। কবুল হওয়া থামে কেবল সেখানে। তাই যাকে জানানো হয়েছে যে সময় বেশি নেই, তাকে কিন্তু বলা হয়নি যে দেরি হয়ে গেছে।"
+          },
+          {
+            "en": "Narrations raised to the Prophet ﷺ on this same limit are only mentioned here. At-Tirmidhi (3537) grades his hasan gharib, and the reflection on 4:17 discusses it. At-Tabari has one from 'Abdullah ibn 'Amr (RA), through a man who is not named, in which a listener objects by reciting this very verse. Ibn Kathir relays one from Abu Dharr (RA) out of Imam Ahmad's collection, with no grading given. The verse's own words, and what the commentators draw from them, are enough to carry the meaning.",
+            "bn": "এই সীমা নিয়ে নবী ﷺ পর্যন্ত পৌঁছানো কয়েকটি বর্ণনা আছে, এখানে শুধু সেগুলোর উল্লেখ থাকল। তিরমিযী (৩৫৩৭) তাঁর বর্ণনাটিকে হাসান গরীব বলেছেন, ৪:১৭-এর আলোচনায় তার কথা আছে। তাবারী আবদুল্লাহ ইবন আমর (রাঃ) থেকে একটি বর্ণনা আনেন, যার সূত্রে একজনের নাম বলা নেই। সেখানে এক শ্রোতা এই আয়াতটিই পড়ে আপত্তি তোলেন। ইবন কাসীর ইমাম আহমাদের সংকলন থেকে আবু যার (রাঃ)-এর একটি বর্ণনা আনেন, মান উল্লেখ না করে। অর্থ বোঝার জন্য আয়াতের নিজের শব্দ আর তাফসীরকারদের ব্যাখ্যাই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Choosing Is Over",
+          "bn": "বেছে নেওয়ার পালা শেষ হলে"
+        },
+        "p": [
+          {
+            "en": "Why should the same sentence count on one day and not on another? At-Tabari answers from the man's condition: he has been overpowered, and the agony has come between him and his understanding, so he said what he said in a state that is not one of repentance. Al-Qurtubi answers from duty: this is the time of despair, when obligation has already ended. He gives this as the view of Ibn 'Abbas (RA), Ibn Zayd and most commentators. As-Sa'di answers from the will: it is a repentance of compulsion, and only a repentance of choice benefits.",
+            "bn": "একই বাক্য একদিন কাজে লাগে, আরেকদিন লাগে না কেন? তাবারী জবাব খোঁজেন মানুষটির অবস্থায়। সে তখন কাবু হয়ে গেছে, যন্ত্রণা তার আর তার বোধের মাঝখানে এসে দাঁড়িয়েছে। কথাটা সে বলেছে এমন হালতে, যা তওবার হালতই নয়। কুরতুবী জবাব দেন দায়িত্বের দিক থেকে: এ হলো নিরাশার সময়, শরীয়তের দায় তখন উঠে গেছে। তিনি জানান, ইবন আব্বাস (রাঃ), ইবন যায়দ ও বেশির ভাগ তাফসীরকারের মত এটাই। সা'দী জবাব দেন ইচ্ছার দিক থেকে: এ তওবা নিরুপায় হয়ে করা, আর উপকারে আসে কেবল নিজের ইচ্ছায় করা তওবা।"
+          },
+          {
+            "en": "Other verses stand behind this. Ibn Kathir cites 40:84 and 40:85, people whose belief did not help them once they saw Allah's punishment, and 6:158, the day when belief no longer helps a soul that had not believed before. Al-Qurtubi and al-Baghawi both point to Pharaoh in the water. There the Qur'an's own reply, in 10:91, opens with the word this man uses, al-an, now. He offers it as an answer; to Pharaoh it came back as a question. The reflections on 40:85, 6:158 and 10:90 study those scenes.",
+            "bn": "এর পেছনে কুরআনের আরও আয়াত আছে। ইবন কাসীর আনেন ৪০:৮৪ ও ৪০:৮৫, যেখানে আল্লাহর শাস্তি দেখে ফেলার পরের ঈমান লোকদের কাজে আসেনি। আরও আনেন ৬:১৫৮, সেই দিনের কথা, যেদিন আগে ঈমান না আনা কারও নতুন ঈমান আর উপকার দেবে না। কুরতুবী ও বাগাভী দুজনেই মনে করিয়ে দেন ডুবন্ত ফিরআউনের কথা। সেখানে কুরআনের জবাব, ১০:৯১ আয়াতে, শুরু হয় এই লোকটির মুখের শব্দ দিয়েই: আল-আন, এখন। লোকটি শব্দটা বলে জবাব হিসেবে, ফিরআউনের কাছে সেটাই ফিরে এসেছিল প্রশ্ন হয়ে। দৃশ্যগুলোর আলোচনা আছে ৪০:৮৫, ৬:১৫৮ ও ১০:৯০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers About One Speaker",
+          "bn": "বক্তা একজন, জবাব তিনটি"
+        },
+        "p": [
+          {
+            "en": "Who is the one who says, I repent now? At-Tabari records three answers. Ar-Rabi' says hypocrites: he takes 4:17 to be about believers, the first half of this verse about hypocrites, and its last clause about disbelievers. Al-Qurtubi has the same division of the first two from Abu l-'Aliya. Sufyan ath-Thawri says it had reached him that they are Muslims, and points to the next words: do you not see that He said, nor those who die while they are disbelievers? If that clause brings in the disbelievers, the earlier one must be about someone else.",
+            "bn": "যে লোকটি বলে 'আমি এখন তওবা করছি', সে কে? তাবারী তিনটি জবাব লিখে রাখেন। রবী'র মতে এরা মুনাফিক। তিনি ৪:১৭ আয়াতকে ধরেন মুমিনদের নিয়ে, এ আয়াতের প্রথম অংশকে মুনাফিকদের নিয়ে, আর শেষ অংশকে কাফিরদের নিয়ে। প্রথম দুটির এই একই ভাগ কুরতুবী আনেন আবুল আলিয়া থেকে। সুফিয়ান সাওরী বলেন, তাঁর কাছে পৌঁছেছে যে এরা মুসলিম। প্রমাণ হিসেবে তিনি পরের কথাটি দেখান: দেখছ না, আল্লাহ বলেছেন, আর তাদের জন্যও নয় যারা কাফির অবস্থায় মারা যায়? কাফিরদের কথা যদি সেখানে আসে, তাহলে আগের অংশটি নিশ্চয়ই অন্য কারও কথা।"
+          },
+          {
+            "en": "The third answer is that the verse came down about people of faith and was then abrogated. At-Tabari gives it through 'Ali ibn Abi Talha from Ibn 'Abbas (RA): after this verse Allah sent down that He does not forgive partners being set up with Him, and forgives what is less than that for whom He wills (4:48 and 4:116). So, the report says, He barred forgiveness from whoever dies a disbeliever, left the people of tawhid to His will, and did not make them despair of forgiveness. Even where the verse is read at its strictest, this report keeps hope alive.",
+            "bn": "তৃতীয় জবাব হলো, আয়াতটি ঈমানদারদের নিয়েই নাযিল হয়েছিল, পরে মানসুখ হয়েছে। আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে তাবারী এটি আনেন। এ আয়াতের পরে আল্লাহ নাযিল করেন যে তাঁর সঙ্গে শরিক করা তিনি মাফ করেন না, আর তার নিচের সবকিছু যাকে চান মাফ করেন (৪:৪৮ ও ৪:১১৬)। বর্ণনাটি বলে, যে কাফির অবস্থায় মারা যায় তার জন্য তিনি মাগফিরাত বন্ধ করেছেন। আর তাওহীদের লোকদের রেখেছেন নিজের ইচ্ছার উপর, মাগফিরাত থেকে তাদের নিরাশ করেননি। আয়াতটিকে যত কঠিন করেই পড়া হোক, এ বর্ণনা আশাটুকু বাঁচিয়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Descriptions, Two Groups",
+          "bn": "দুই পরিচয়, দুই দল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari prefers Sufyan's answer and argues it from the wording. Hypocrites are disbelievers. If the first clause meant them, the second would have no meaning of its own, since both would be the same people, with the same reason for having no repentance. But Allah gave the two different descriptions: one He called disbelievers, the other He described as people of evil deeds and did not call disbelievers. A difference in name shows a difference in meaning. On this reading the first half speaks to someone who believes, and has been putting his return off.",
+            "bn": "তাবারী সুফিয়ানের জবাবটিকেই বেছে নেন, আর যুক্তি দেন আয়াতের শব্দ থেকে। মুনাফিকরা তো কাফিরই। প্রথম অংশে তাদের বোঝালে দ্বিতীয় অংশের আলাদা কোনো অর্থ থাকে না। তখন দুই অংশে একই লোক, তওবা না থাকার কারণও একই। অথচ আল্লাহ দুই দলের দুই রকম পরিচয় দিয়েছেন। এক দলকে বলেছেন কাফির। অন্য দলকে বলেছেন মন্দ কাজের লোক, কাফির বলেননি। নাম আলাদা মানে উদ্দেশ্যও আলাদা। এভাবে পড়লে প্রথম অংশটি এমন একজনের সঙ্গে কথা বলে, যার ঈমান আছে, শুধু ফেরাটা সে পিছিয়ে দিচ্ছে।"
+          },
+          {
+            "en": "As-Sa'di takes the same side in a few words: the evil deeds here are sins below disbelief. Al-Qurtubi explains the verse in that way too, then records another view as something said: the evil deeds are disbelief itself. The sense would then be that there is no repentance for disbelievers who repent at death, nor for those who die as disbelievers. He leaves it there without an answer. The commentators differ, then, over who is speaking, while in all these readings the hour at which he speaks stays the same.",
+            "bn": "সা'দী অল্প কথায় একই দিকে যান: এখানে মন্দ কাজ মানে কুফরের নিচের গুনাহ। কুরতুবীও আয়াতটি এভাবেই ব্যাখ্যা করেন। তারপর 'বলা হয়েছে' বলে আরেকটি মত তুলে দেন: মন্দ কাজ বলতে এখানে কুফরকেই বোঝানো হয়েছে। তখন অর্থ দাঁড়ায়, যে কাফিররা মৃত্যুর সময় তওবা করে তাদের তওবা নেই, আর যারা কাফির অবস্থাতেই মারা যায় তাদেরও নেই। মতটির কোনো জবাব তিনি দেন না। কথাটা কে বলছে, তা নিয়ে তাফসীরকারদের মতভেদ আছে। কিন্তু কখন বলছে, এসব ব্যাখ্যার সবগুলোতেই সেই সময়টা এক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Described by How They Died",
+          "bn": "পরিচয় যখন মৃত্যুর অবস্থায়"
+        },
+        "p": [
+          {
+            "en": "Wa-la lladhina yamutuna wa-hum kuffar: nor those who die while they are disbelievers. At-Tabari notes that alladhina is in the genitive here, joined to the first group, so the sense is: nor is repentance for these. Al-Qurtubi explains that whoever dies so and then repents on the Day of Resurrection has no repentance there. Ibn Kathir says regret will not help him, nor any ransom, were it the earth's fill; the reflection on 3:91 weighs that image. He also reports from Ibn 'Abbas (RA), Abu l-'Aliya and ar-Rabi' that the clause came down about people of shirk.",
+            "bn": "ওয়ালাল্লাযীনা ইয়ামূতূনা ওয়া হুম কুফফার: আর তাদের জন্যও নয়, যারা কাফির অবস্থায় মারা যায়। তাবারী দেখান, 'আল্লাযীনা' এখানে আগের দলটির সঙ্গে জুড়ে মাজরুর হয়েছে। তাই অর্থ হলো, তওবা এদের জন্যও নয়। কুরতুবী বুঝিয়ে দেন, এভাবে মারা গিয়ে কেউ কিয়ামতের দিন তওবা করলে সেখানে তার তওবা নেই। ইবন কাসীর বলেন, তখন অনুতাপ কাজে আসবে না, মুক্তিপণও নয়, পৃথিবী ভরে দিলেও নয়। ৩:৯১-এর আলোচনা সেই ছবিটি নিয়ে। ইবন আব্বাস (রাঃ), আবুল আলিয়া ও রবী' থেকে তিনি এ কথাও আনেন যে অংশটি নাযিল হয়েছে শিরকের লোকদের নিয়ে।"
+          },
+          {
+            "en": "The clause describes an ending, and only an ending. It names no nation and no person, and it licenses nothing against anyone living, whatever they believe today. For the living, the Qur'an keeps saying the opposite: 8:38 tells those who have disbelieved that if they stop, what has passed will be forgiven them. The reflection on 2:161 looks closely at the same pairing of a death and the state at that death. Who in fact died in which state is known to Allah, and the verse does not ask us to work it out.",
+            "bn": "অংশটি একটি পরিণতির বর্ণনা দেয়, শুধু পরিণতির। কোনো জাতি বা মানুষের নাম এখানে নেই। আজ যার বিশ্বাস যা-ই হোক, জীবিত কারও বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। জীবিতদের কুরআন বরং উল্টো কথাটাই শোনায়। ৮:৩৮ আয়াতে কাফিরদের বলা হয়েছে, তারা থামলে আগের সবকিছু মাফ করে দেওয়া হবে। মৃত্যু আর মৃত্যুর সময়ের অবস্থা, এ দুইয়ের জোড়াটি কাছ থেকে দেখা হয়েছে ২:১৬১-এর আলোচনায়। আসলে কে কোন অবস্থায় মারা গেছে, তা আল্লাহ জানেন। আয়াতটি আমাদের সেই হিসাব মেলাতে বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Warning Points To",
+          "bn": "সতর্কবাণীর আঙুল কার দিকে"
+        },
+        "p": [
+          {
+            "en": "Ula'ika a'tadna lahum 'adhaban alima: for those We have prepared a painful punishment. Whom does those cover? At-Tabari ties it to the ones who die as disbelievers, since they are further from repentance. The Muyassar includes both groups. Al-Qurtubi allows either, with a difference: if it points to the disbelievers, the punishment is an abiding one; if it points to everyone mentioned, then for the sinners it is a punishment without abiding in it forever. As for a'tadna, at-Tabari reports that some grammarians of Basra and of Kufa gave it one sense: We have made ready.",
+            "bn": "উলাইকা আ'তাদনা লাহুম আযাবান আলীমা: এদের জন্য আমি যন্ত্রণাদায়ক শাস্তি প্রস্তুত রেখেছি। 'এরা' বলতে কারা? তাবারী কথাটা জোড়েন তাদের সঙ্গে, যারা কাফির অবস্থায় মারা যায়, কারণ তওবা থেকে তারাই বেশি দূরে। মুয়াসসার দুই দলকেই ধরে। কুরতুবী দুটোরই সুযোগ রাখেন, তবে একটা তফাত করে। ইশারা কাফিরদের দিকে হলে শাস্তিটা চিরস্থায়ী। আর সবার দিকে হলে গুনাহগারদের বেলায় তা শাস্তি বটে, কিন্তু চিরকাল সেখানে থাকা নয়। আ'তাদনা শব্দ নিয়ে তাবারী জানান, বসরা ও কুফার কয়েকজন ভাষাবিদ এর একই অর্থ করেছেন: আমি তৈরি করে রেখেছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beside Somebody Else's Deathbed",
+          "bn": "অন্যের মৃত্যুশয্যার পাশে"
+        },
+        "p": [
+          {
+            "en": "This part is our own reflection. The commentators mark the limit by things only the dying person meets: the angels seen, the soul being drawn. Nobody at the bedside can see that line, so nobody can say that a parent, a friend or a stranger crossed it before turning back. A silent man may have repented hours earlier in his heart. This verse gives no one the right to declare another's repentance refused, and it should never be recited over someone's grief. If you have lost a person and this is your fear, leave them with their Lord, who knew them fully.",
+            "bn": "এ অংশটুকু আমাদের নিজেদের ভাবনা। তাফসীরকারেরা সীমাটা চেনান এমন কিছু দিয়ে, যা কেবল মরণাপন্ন মানুষটিই টের পায়: ফেরেশতাদের দেখা, রূহের টান। পাশে বসা কেউ সেই রেখা দেখতে পায় না। তাই বাবা-মা, বন্ধু বা অচেনা কেউ ফেরার আগেই রেখাটা পার হয়ে গেছেন, এ কথা বলার সাধ্য কারও নেই। চুপ করে থাকা মানুষটিও হয়তো কয়েক ঘণ্টা আগে মনে মনে তওবা করেছেন। কারও তওবা কবুল হয়নি, এমন ঘোষণা দেওয়ার অধিকার এ আয়াত কাউকে দেয় না। কারও শোকের সামনে এটি শুনিয়ে দেওয়াও ঠিক নয়। আপনি যদি কাউকে হারিয়ে এই ভয়ে থাকেন, তাঁকে সেই রবের হাতে ছেড়ে দিন, যিনি তাঁকে পুরোপুরি জানতেন।"
+          },
+          {
+            "en": "Three sound narrations, none attached to this verse by the commentaries read here, teach the same restraint. In Sahih Muslim (2621) a man swears that Allah will not forgive someone, and it is his own deeds that are lost; the wording is under 7:49. In Sahih al-Bukhari (1393) the Prophet ﷺ forbids speaking ill of the dead; see 2:134. And in al-Bukhari (1356) he sits by a sick boy and invites him to Islam, and the boy accepts; see 2:119. At that sickbed he came near and offered hope.",
+            "bn": "তিনটি সহীহ বর্ণনা একই সংযম শেখায়, যদিও এখানে দেখা কোনো তাফসীর এগুলোকে এ আয়াতের সঙ্গে জোড়েনি। সহীহ মুসলিমে (২৬২১) এক লোক কসম করে বলে, আল্লাহ অমুককে মাফ করবেন না। শেষে বরবাদ হয় তার নিজেরই আমল। কথাগুলো আছে ৭:৪৯-এর আলোচনায়। সহীহ বুখারীতে (১৩৯৩) নবী ﷺ মৃতদের মন্দ বলতে নিষেধ করেন, দেখুন ২:১৩৪। বুখারীরই আরেক বর্ণনায় (১৩৫৬) তিনি এক অসুস্থ ছেলের পাশে বসে তাকে ইসলামের দাওয়াত দেন, আর ছেলেটি তা কবুল করে, দেখুন ২:১১৯। সেই রোগশয্যার পাশে তিনি কাছে গিয়েছিলেন, আশা দেখিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Say It While It Counts",
+          "bn": "দাম থাকতেই কথাটা বলা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the warning back to ordinary days. Someone who persists until his faults become settled traits finds a complete repentance hard, and mostly is not helped to it. Yet, he adds, Allah may still grant even a deliberate, persistent sinner a complete repentance that wipes out all that went before. Ma'arif al-Qur'an ends on the same hope with a Persian couplet, whose sense is that this is no court of despair: though you have broken your repentance a hundred times, come back. Both are speaking to people who are still alive and can still choose.",
+            "bn": "সা'দী সতর্কবাণীটাকে ফিরিয়ে আনেন রোজকার জীবনে। যে গুনাহে লেগে থাকে, শেষে দোষগুলো তার পাকা স্বভাব হয়ে যায়। পূর্ণ তওবা তখন তার জন্য কঠিন, বেশির ভাগ সময় সে তার তাওফিকও পায় না। তবু তিনি যোগ করেন, জেনেশুনে গুনাহে লেগে থাকা মানুষকেও আল্লাহ এমন পূর্ণ তওবার তাওফিক দিতে পারেন, যা আগের সবকিছু মুছে দেয়। মাআরিফুল কুরআন একই আশায় শেষ করে একটি ফারসি কবিতা দিয়ে। তার মর্ম হলো, এ দরবার নিরাশার নয়; একশো বার তওবা ভেঙে থাকলেও ফিরে এসো। দুজনের কথাই জীবিত মানুষের জন্য, যারা এখনো বেছে নিতে পারে।"
+          },
+          {
+            "en": "So borrow the man's sentence and say it early. Inni tubtu l-an, I repent now, is a fine thing to say on an ordinary afternoon, with a clear mind and the sin still within reach. Choose one thing you have been keeping for later: a debt, an apology, a habit, a missed prayer. Stop it or begin to repair it before the day closes. If you fall again, say the sentence again. The word now belongs to whoever is still able to use it, and at this moment that is you.",
+            "bn": "তাই লোকটির কথাটাই ধার নিন, তবে বলুন সময় থাকতে। ইন্নী তুবতুল আন, আমি এখন তওবা করছি। কোনো সাধারণ বিকেলে, মাথা যখন পরিষ্কার আর গুনাহটা এখনো হাতের নাগালে, তখন এ কথা বড় সুন্দর। পরের জন্য তুলে রেখেছেন এমন একটা জিনিস বেছে নিন: কোনো দেনা, একটা মাফ চাওয়া, কোনো অভ্যাস, ছুটে যাওয়া কোনো নামাজ। দিন ফুরানোর আগেই সেটা ছাড়ুন, কিংবা শোধরানো শুরু করুন। আবার পড়ে গেলে আবার বলুন। 'এখন' শব্দটা তারই, যে এখনো তা কাজে লাগাতে পারে। এই মুহূর্তে সেই মানুষটি আপনি।"
+          }
+        ]
+      }
+    ]
+  },
   "4:19-21": {
     "sections": [
       {

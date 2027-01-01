@@ -74123,6 +74123,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Coming late does not keep anyone from the front; the verse leaves room for a few of the later, so hurry towards good and leave the counting to Allah.",
     "lessonBn": "দেরিতে আসা কাউকে সামনের সারি থেকে আটকায় না। আয়াত পরবর্তীদের অল্প কজনের জন্য জায়গা রেখেছে, তাই কল্যাণের দিকে ছুটুন আর গোনার ভার আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "4:18": {
+    "reflectionEn": "A person keeps doing wrong, year after year, and then death is in the room, and at last the words come: I repent now. The verse before this one promised that Allah turns to those who turn back soon. This one shows the other edge of that promise. The sentence is right; only its hour has gone, because there is nothing left to choose. I am not told this so that I can guess how anyone else's life ended. That knowledge was never given to me, and Allah knows what passed between Him and His servant. I am told it while I can still hear it. The word now is in my mouth today, and today it still counts. What am I keeping for a later that nobody promised me?",
+    "reflectionBn": "মানুষটা বছরের পর বছর গুনাহ করেই চলেছে। তারপর একদিন মৃত্যু এসে দাঁড়াল, আর তখন মুখে এল সেই কথা: আমি এখন তওবা করছি। আগের আয়াতে ছিল প্রতিশ্রুতি: যারা দেরি না করে ফেরে, আল্লাহ তাদের দিকে ফেরেন। এ আয়াত সেই প্রতিশ্রুতির শেষ সীমাটা দেখায়। কথাটা ঠিকই আছে, শুধু সময়টা চলে গেছে, কারণ বেছে নেওয়ার মতো আর কিছু বাকি নেই। অন্য কারও জীবন কীভাবে শেষ হল, তা আন্দাজ করার জন্য এ কথা আমাকে শোনানো হয়নি। সে খবর আমার কাছে নেই। বান্দা আর তার রবের মধ্যে কী হয়েছে, তা আল্লাহই জানেন। আমাকে শোনানো হচ্ছে এমন সময়ে, যখন আমি এখনো শুনতে পাই। 'এখন' শব্দটা আজ আমার মুখে আছে, আর আজ তার দামও আছে। যে 'পরে'র কথা কেউ আমাকে দেয়নি, তার জন্য আমি কী তুলে রাখছি?",
+    "pointsEn": [
+      "Which wrong have I been meaning to leave for so long that the meaning to has become a habit of its own?",
+      "If I said I repent now today, what would I have to stop, return or put right before evening?",
+      "Do I treat my health and my clear mind as time given for turning back, or as a reason to wait?",
+      "Have I ever spoken as though I knew how Allah would judge someone who has died, and can I leave that with Him?",
+      "Who near me has lost hope of being forgiven, and how could I tell them gently that the door is still open?"
+    ],
+    "pointsBn": [
+      "কোন গুনাহটা ছাড়ব ছাড়ব করে এত দিন কেটে গেছে যে এই 'ছাড়ব' বলাটাই এখন অভ্যাস হয়ে দাঁড়িয়েছে?",
+      "আজ যদি বলি 'আমি এখন তওবা করছি', তাহলে সন্ধ্যার আগে আমাকে কী ছাড়তে হবে, কী ফিরিয়ে দিতে হবে, কোনটা শুধরে নিতে হবে?",
+      "শরীর ভালো আছে, মাথা পরিষ্কার আছে। এটাকে কি আমি ফিরে আসার সময় বলে ধরি, নাকি আরও দেরি করার অজুহাত বানাই?",
+      "মারা গেছেন এমন কারও ব্যাপারে আমি কি কখনো এমনভাবে কথা বলেছি, যেন আল্লাহর ফয়সালা আমার জানা? সেটা কি আমি তাঁর হাতেই ছেড়ে দিতে পারি?",
+      "আমার কাছের কে ক্ষমা পাওয়ার আশা ছেড়ে দিয়েছে? দরজা যে এখনো খোলা, কথাটা তাকে নরম করে কীভাবে বলা যায়?"
+    ],
+    "lessonEn": "Turn back to Allah while you can still choose to, for repentance offered only when death has arrived is not accepted; and leave the endings of others to Him.",
+    "lessonBn": "বেছে নেওয়ার সুযোগ থাকতেই আল্লাহর দিকে ফিরুন, কারণ মৃত্যু এসে যাওয়ার পরের তওবা কবুল হয় না। আর অন্যের শেষটা কেমন হল, তা আল্লাহর হাতেই ছেড়ে দিন।"
   }
 };
 
