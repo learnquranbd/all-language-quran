@@ -76761,6 +76761,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A deed lasts by what it rests on. Believe, do it for Allah and in the way He taught, and look after your own intention instead of judging anyone else's.",
     "lessonBn": "আমল টেকে তার ভিতের জোরে। ঈমান রাখুন, কাজটা আল্লাহর জন্য এবং তাঁর শেখানো পথে করুন, আর অন্যের নিয়ত বিচার না করে নিজের নিয়তের যত্ন নিন।"
+  },
+  "12:51": {
+    "reflectionEn": "A king asks a plain question, and after years of silence the answers come. The women who once talked and stared now say they know no evil of him. Then the one with most to lose speaks. She could have kept her own part hidden behind theirs. Instead she says: the truth is out now, it was I, and he told the truth. Yusuf had asked only that the question be put, and he had named no one. Her sentence is late, and it cannot give him back those years, but it lifts a false stain from an innocent name. Is there someone still carrying the weight of something I did? What would it cost me to say, it was I?",
+    "reflectionBn": "রাজা সোজা একটা প্রশ্ন করলেন, আর বহু বছরের নীরবতা ভাঙল। যে মহিলারা একদিন নানা কথা বলেছিল, অপলক তাকিয়ে ছিল, তারাই এখন বলছে: তাঁর মধ্যে মন্দ কিছু আমরা জানি না। তারপর মুখ খুলল সে, যার হারানোর ছিল সবচেয়ে বেশি। চাইলে সে অন্যদের কথার আড়ালে নিজের অংশটা লুকিয়ে রাখতে পারত। তা না করে বলল: এখন সত্য বেরিয়ে এসেছে, কাজটা আমিই করেছিলাম, আর তিনি সত্যই বলেছিলেন। ইউসুফ শুধু চেয়েছিলেন প্রশ্নটা করা হোক, কারও নাম তিনি আলাদা করে নেননি। কথাটা দেরিতে এল, হারানো বছরগুলো এতে ফিরবে না। তবু একজন নির্দোষ মানুষের নাম থেকে মিথ্যা দাগটা উঠে গেল। আমার করা কোনো কাজের বোঝা কি এখনো অন্য কেউ বইছে? 'কাজটা আমার', এটুকু বলতে আমার কী খরচ হবে?",
+    "pointsEn": [
+      "Whose name is still carrying a fault that was mine, and who needs to hear me say so?",
+      "When others have already told the truth, do I add my own part, or stay quiet and hope nobody asks?",
+      "If I were asked today about someone I once spoke against, could I say honestly what I know, and nothing more?",
+      "What question have I avoided asking because I already suspect the answer?",
+      "When someone finally admits a wrong, do I leave them room to come back, or keep them tied to what they did?"
+    ],
+    "pointsBn": [
+      "আমার দোষ এখনো কার নামের সঙ্গে লেগে আছে? কথাটা আমার মুখ থেকে কার শোনা দরকার?",
+      "অন্যেরা সত্যটা বলে ফেলার পর আমি কি নিজের অংশটুকুও বলি, নাকি চুপ থেকে আশা করি কেউ জিজ্ঞেস করবে না?",
+      "একদিন যার বিরুদ্ধে কথা বলেছি, আজ তার ব্যাপারে জিজ্ঞেস করা হলে কি যা জানি ঠিক ততটুকুই সততার সঙ্গে বলতে পারব?",
+      "উত্তরটা আগেই আন্দাজ করতে পারি বলে কোন প্রশ্নটা আমি এড়িয়ে যাচ্ছি?",
+      "কেউ যখন শেষমেশ ভুল মেনে নেয়, আমি কি তাকে ফেরার জায়গা দিই, নাকি পুরোনো কাজটার সঙ্গেই বেঁধে রাখি?"
+    ],
+    "lessonEn": "When someone else is bearing the blame for what you did, say so plainly, even if it is late and costs you; and when asked about others, say only what you truly know.",
+    "lessonBn": "আপনার কাজের দায় অন্য কেউ বইলে সোজাসুজি তা স্বীকার করুন, দেরি হয়ে গেলেও, দাম দিতে হলেও। আর অন্যের ব্যাপারে জিজ্ঞেস করা হলে শুধু সেটুকুই বলুন, যা সত্যিই জানেন।"
   }
 };
 

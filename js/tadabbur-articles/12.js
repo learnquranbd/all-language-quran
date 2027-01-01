@@ -6275,6 +6275,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Telling Skips",
+          "bn": "কাহিনি যেটুকু না বলে এগোয়"
+        },
+        "p": [
+          {
+            "en": "Yusuf (AS) has sent the messenger back with a question about the women who cut their hands, and the next word is qala, he said. At-Tabari points out that something has been left out here because what is mentioned makes it plain: the messenger returned to the king with the message, and the king called those women and the wife of al-'Aziz. Ibn Ishaq, in at-Tabari, tells it the same way: when the messenger came with what Yusuf had sent him to say, the king gathered the women and asked.",
+            "bn": "যে মহিলারা হাত কেটে ফেলেছিল, তাদের ব্যাপারে একটা প্রশ্ন দিয়ে ইউসুফ (আঃ) দূতকে ফেরত পাঠিয়েছেন। এর পরেই শব্দটি 'কালা', তিনি বললেন। তাবারী ধরিয়ে দেন, মাঝখানে কিছু কথা বাদ আছে, কারণ যা বলা হয়েছে তাতেই তা বোঝা যায়: দূত বার্তা নিয়ে রাজার কাছে ফিরল, আর রাজা ওই মহিলাদের ও আযীযের স্ত্রীকে ডাকলেন। তাবারীর আনা ইবন ইসহাকের বর্ণনাও একই রকম। ইউসুফ যা বলে পাঠিয়েছিলেন, দূত তা নিয়ে পৌঁছালে রাজা মহিলাদের জড়ো করে জিজ্ঞেস করলেন।"
+          },
+          {
+            "en": "One detail is not agreed. Al-Qurtubi relates from Ibn 'Abbas (RA) that al-'Aziz had already died when the king sent for the women and for his wife. Ibn Kathir describes her simply as the wife of the king's minister, and says nothing here of a death. The verse itself is silent, and its interest lies elsewhere. In twenty-nine Arabic words it gives one question and two answers, first from the women together, then from one woman alone. Why Yusuf (AS) asked for this before leaving prison is told in the reflection on 12:50.",
+            "bn": "একটা খুঁটিনাটিতে সবার কথা এক নয়। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন, রাজা যখন ওই মহিলাদের আর আযীযের স্ত্রীকে ডেকে পাঠান, আযীয তখন আর বেঁচে নেই। ইবন কাসীর তাকে শুধু রাজার উজিরের স্ত্রী বলেন, মৃত্যুর কথা এখানে তোলেন না। আয়াতও এ নিয়ে চুপ, তার নজর অন্যখানে। আরবি ঊনত্রিশটি শব্দে সে একটি প্রশ্ন আর দুটি জবাব শোনায়। প্রথম জবাব মহিলাদের সবার, দ্বিতীয়টি একা একজনের। জেল ছাড়ার আগে ইউসুফ (আঃ) কেন এটা চেয়েছিলেন, তা ১২:৫০ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Already Half Sure",
+          "bn": "প্রশ্নেই অর্ধেক উত্তর"
+        },
+        "p": [
+          {
+            "en": "Ma khatbukunna: what was your affair? At-Tabari explains khatb as their matter and their business, al-Baghawi and as-Sa'di gloss it much the same, and Ibn Kathir adds khabar, their story. The word belongs to questions in the Qur'an. Ibrahim (AS) puts it to the angels (15:57 and 51:31), Musa (AS) to the Samiri (20:95) and to two women holding back at the water (28:23), and the reflection on 28:23 tells what one scholar heard in it. Ibn Kathir places the event asked about on the day of the banquet.",
+            "bn": "মা খাতবুকুন্না: তোমাদের ব্যাপারটা কী ছিল? তাবারী খাতব শব্দের অর্থ করেন তাদের বিষয়, তাদের ব্যাপার। বাগাভী ও সা'দীর ব্যাখ্যাও প্রায় একই। ইবন কাসীর যোগ করেন খবর, অর্থাৎ তাদের ঘটনা। কুরআনে শব্দটি আসে প্রশ্নের মধ্যে। ইবরাহীম (আঃ) এ শব্দে ফেরেশতাদের জিজ্ঞেস করেন (১৫:৫৭ ও ৫১:৩১)। মূসা (আঃ) জিজ্ঞেস করেন সামিরীকে (২০:৯৫), আর পানির ধারে সরে দাঁড়ানো দুই নারীকে (২৮:২৩)। এ শব্দে এক আলেম বাড়তি কী শুনেছেন, তা ২৮:২৩ আয়াতের আলোচনায় আছে। ইবন কাসীরের মতে রাজা জানতে চাইছেন সেই দাওয়াতের দিনের কথা।"
+          },
+          {
+            "en": "The king does not ask whether they tried to seduce Yusuf (AS). He asks what happened when they did. Ma'arif al-Qur'an notices this: the wording shows that he had already become certain the fault was not Yusuf's, and took the women to be the ones at fault. As-Sa'di and the Muyassar hear a further question inside it: did you see anything in him that would raise suspicion? So the king, as they read him, asks about the women's conduct and about the prisoner's, and he lets them answer for both.",
+            "bn": "তারা ইউসুফ (আঃ)-কে ফুসলাতে চেয়েছিল কি না, রাজা তা জিজ্ঞেস করেননি। জিজ্ঞেস করেছেন, যখন চেয়েছিল তখন কী ঘটেছিল। মাআরিফুল কুরআন এখানেই চোখ রাখে: কথার ধরনই বলে দেয়, দোষ যে ইউসুফের নয়, এ ব্যাপারে রাজা আগেই নিশ্চিত হয়ে গিয়েছিলেন, আর দোষী মনে করেছিলেন ওই মহিলাদের। সা'দী ও মুয়াসসার এর ভেতরে আরেকটা প্রশ্ন শোনেন: তাঁর মধ্যে সন্দেহ জাগার মতো কিছু কি তোমরা দেখেছ? তাঁদের পাঠে রাজা তাহলে মহিলাদের আচরণও জানতে চান, বন্দির আচরণও। আর দুটোরই জবাব দিতে দেন তাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Question Is Plural",
+          "bn": "প্রশ্নটা সবাইকে কেন"
+        },
+        "p": [
+          {
+            "en": "Earlier verses name one pursuer, yet the king says when you, all of you, sought to seduce him. The commentators explain the plural in different ways. Ibn Kathir says he spoke to them all while meaning his minister's wife, and al-Baghawi puts that first. Al-Baghawi then relays another view: she alone had pursued Yusuf (AS), but the other women had told him to obey her, and so the king addressed them together. On that account their share was the word they put in on her behalf.",
+            "bn": "আগের আয়াতগুলোতে পিছু নেওয়ার কথা একজনের নামেই আছে। অথচ রাজা বলছেন, যখন তোমরা সবাই তাঁকে ফুসলাতে চেয়েছিলে। এই বহুবচনের ব্যাখ্যা তাফসীরকারেরা নানাভাবে করেন। ইবন কাসীর বলেন, রাজা কথা বলছিলেন সবার সঙ্গে, কিন্তু উদ্দেশ্য ছিল তাঁর উজিরের স্ত্রী। বাগাভীও এ মতটিই আগে আনেন। তারপর তিনি আরেকটি মত শোনান: পিছু নিয়েছিল আযীযের স্ত্রী একাই, তবে অন্য মহিলারা ইউসুফ (আঃ)-কে তার কথা মেনে নিতে বলেছিল, তাই রাজা সবাইকে একসঙ্গে ধরেছেন। এ মতে তাদের অংশ ছিল ওই সুপারিশটুকু।"
+          },
+          {
+            "en": "Al-Qurtubi gives two explanations. In the first, each of the women had spoken to Yusuf (AS) on her own behalf. In the second, what is meant is that each had told him he was wronging the wife of al-'Aziz, and that pressure counted as an attempt to seduce him. He does not choose. The plural in 12:33 and 12:34 raises the same question, and the reflection on 12:34 treats it. If the women only urged him, then a person can share in a wrong by nothing more than pushing someone towards it.",
+            "bn": "কুরতুবী দুটি ব্যাখ্যা দেন। প্রথমটিতে মহিলাদের প্রত্যেকে নিজের জন্যই ইউসুফ (আঃ)-এর সঙ্গে কথা বলেছিল। দ্বিতীয়টিতে কথাটার মানে, প্রত্যেকে তাঁকে বলেছিল যে তিনি আযীযের স্ত্রীর উপর অবিচার করছেন, আর এই চাপ দেওয়াটাই ফুসলানো বলে গণ্য হয়েছে। কোনটা ঠিক, তিনি তা বলেন না। ১২:৩৩ ও ১২:৩৪ আয়াতের বহুবচন নিয়েও একই প্রশ্ন ওঠে, ১২:৩৪ আয়াতের আলোচনায় তা আছে। তারা যদি শুধু চাপই দিয়ে থাকে, তাহলে বোঝা যায়, কাউকে অন্যায়ের দিকে ঠেলে দেওয়া কথাটুকু দিয়েও মানুষ সেই অন্যায়ের ভাগীদার হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Evil, Little or Much",
+          "bn": "অল্পও না, বেশিও না"
+        },
+        "p": [
+          {
+            "en": "Qulna hasha lillah: they said, hasha lillah. Al-Qurtubi, al-Baghawi and the Muyassar all gloss it with ma'adh Allah, Allah forbid. Ibn Kathir unfolds it as Allah forbid that Yusuf (AS) should be under accusation. The same women said the same two words in 12:31, when he first came out before them, and the reflection there explains the phrase. Then it opened a cry of amazement at the sight of him. Now it opens a statement about what he did, or rather about what they never knew him to do.",
+            "bn": "কুলনা হাশা লিল্লাহ: তারা বলল, হাশা লিল্লাহ। কুরতুবী, বাগাভী ও মুয়াসসার তিনজনই এর অর্থ করেন মাআযাল্লাহ, আল্লাহ রক্ষা করুন। ইবন কাসীর খুলে বলেন: ইউসুফ (আঃ) অভিযুক্ত হবেন, এমন কথা থেকে আল্লাহর পানাহ। ১২:৩১ আয়াতে তিনি যখন প্রথম তাদের সামনে এলেন, এই মহিলারাই তখন এই দুটি শব্দ বলেছিল, সেখানকার আলোচনায় এর ব্যাখ্যা আছে। সেদিন কথাটার পরে এসেছিল তাঁকে দেখে বিস্ময়। আজ এর পরে এল তাঁর কাজের সাক্ষ্য। ঠিক করে বললে, যে কাজ তাঁকে কখনো করতে তারা দেখেনি, তার সাক্ষ্য।"
+          },
+          {
+            "en": "Ma 'alimna 'alayhi min su': we have known no evil against him. How wide is su'? Al-Qurtubi makes it the act of adultery, al-Baghawi betrayal. As-Sa'di widens it to everything, neither little nor much, and the Muyassar to the least thing that would disgrace him. As-Sa'di then marks what this answer achieved. The ground on which the suspicion had been built was gone, and nothing remained except what the wife of al-'Aziz had to say. The women speak only of what they know, and it is enough to leave one voice still to be heard.",
+            "bn": "মা আলিমনা আলাইহি মিন সূ: তাঁর বিরুদ্ধে মন্দ কিছু আমরা জানি না। 'সূ' বা মন্দ কথাটা কত দূর যায়? কুরতুবী এর অর্থ করেন ব্যভিচার, বাগাভী করেন খেয়ানত। সা'দী সবটাই ঢুকিয়ে নেন, অল্পও নয়, বেশিও নয়। মুয়াসসার বলেন, তাঁর গায়ে দাগ লাগে এমন সামান্য কিছুও নয়। এ জবাবে কী হলো, সা'দী সেটাও দেখান। যে ভিতের উপর সন্দেহটা দাঁড়িয়ে ছিল তা সরে গেল, বাকি রইল শুধু আযীযের স্ত্রীর যা বলার আছে। মহিলারা যতটুকু জানে ততটুকুই বলেছে। তাতেই বোঝা গেল, আর একটি কণ্ঠ শোনা বাকি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hashasa, a Word Used Once",
+          "bn": "হাসহাসা: একবারই আসা শব্দ"
+        },
+        "p": [
+          {
+            "en": "Al-ana hashasa l-haqq: now the truth has come out. The verb appears nowhere else in the Qur'an. At-Tabari gives one meaning from a long line of early authorities, Ibn 'Abbas (RA), Mujahid, Qatada, as-Suddi, ad-Dahhak and Ibn Zayd: it has become clear. He takes it back to hassa, doubled in the way kubkibu in 26:94 is built from kubbu. The root sense of hass is to remove a thing completely, as when hair is shorn off at the root. So falsehood and lying have gone and been cut off, and the truth has become clear and stands in view.",
+            "bn": "আল-আনা হাসহাসাল হাক্ক: এখন সত্য বেরিয়ে এসেছে। ক্রিয়াটি কুরআনে আর কোথাও নেই। তাবারী প্রথম যুগের অনেকের কাছ থেকে একই অর্থ আনেন: ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা, সুদ্দী, দাহহাক ও ইবন যায়েদ সবাই বলেন, স্পষ্ট হয়েছে। তাঁর মতে শব্দটির মূলে আছে হাসসা। ২৬:৯৪ আয়াতের কুবকিবূ যেমন কুব্বূ থেকে দ্বিগুণ হয়ে গড়া, এটিও তেমন। হাসস মানে কোনো কিছু একেবারে সরিয়ে ফেলা, যেমন গোড়া থেকে চুল চেঁছে ফেলা। অর্থ দাঁড়ায়, মিথ্যা বিদায় নিয়েছে, কাটা পড়েছে, আর সত্য পরিষ্কার হয়ে সামনে এসেছে।"
+          },
+          {
+            "en": "Al-Qurtubi traces the same root through poetry: a warrior whose helmet has worn the hair from his head, and a bare year with no good in it. He also records another view, that the word comes from hissa, a share, so that the share of truth has now been marked off from the share of falsehood. As-Sa'di chooses the picture of purity. The truth has come out unmixed, after the evil and suspicion we had been bringing upon him, which led to his prison. The Muyassar says simply that it has appeared after being hidden.",
+            "bn": "কুরতুবী একই মূলকে কবিতায় খুঁজে দেখান: এক যোদ্ধা, শিরস্ত্রাণের ঘষায় যার মাথার চুল উঠে গেছে, আর এক ন্যাড়া বছর, যাতে ভালো কিছু নেই। আরেকটি মতও তিনি আনেন। শব্দটি এসেছে হিসসা থেকে, মানে ভাগ। তখন অর্থ হয়, সত্যের ভাগ মিথ্যার ভাগ থেকে আলাদা হয়ে গেছে। সা'দী নেন খাঁটি হওয়ার ছবি। সত্য ভেজালমুক্ত হয়ে বেরিয়ে এল, এত দিন আমরা তাঁর উপর যে মন্দ কথা আর সন্দেহ চাপিয়েছিলাম, যার জন্য তাঁকে জেলে যেতে হলো, তার পরে। মুয়াসসার সহজ করে বলেন, লুকিয়ে থাকার পর তা প্রকাশ পেয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Moved Her to Speak",
+          "bn": "কিসে তার মুখ খুলল"
+        },
+        "p": [
+          {
+            "en": "Nobody in the verse turns to her by name, and yet she answers. Why? Al-Qurtubi says that she saw the women acknowledge the innocence of Yusuf (AS) and feared they would testify against her if she denied it, so she admitted it too; and he calls this a kindness from Allah to him. Al-Baghawi relays that fear as one view, and before it another: that the women turned to her and pressed her to own it, and she did. Ma'arif al-Qur'an tells it differently. She found the courage, and proclaimed the truth herself.",
+            "bn": "আয়াতে কেউ তার নাম ধরে কিছু জিজ্ঞেস করেনি, তবু সে জবাব দিল। কেন? কুরতুবী বলেন, সে দেখল মহিলারা ইউসুফ (আঃ)-এর নির্দোষিতা মেনে নিয়েছে। ভয় পেল, অস্বীকার করলে তারা তার বিরুদ্ধেই সাক্ষ্য দেবে। তাই সে-ও স্বীকার করল। কুরতুবীর ভাষায়, এ ছিল তাঁর প্রতি আল্লাহর অনুগ্রহ। বাগাভী এই ভয়ের কথাটা একটি মত হিসেবে আনেন, আর তার আগে আনেন আরেকটি মত: মহিলারা তার দিকে ফিরে তাকে চেপে ধরেছিল, তখন সে মেনে নেয়। মাআরিফুল কুরআনের বর্ণনা অন্য রকম। সে সাহস পেল, আর নিজেই সত্যটা ঘোষণা করল।"
+          },
+          {
+            "en": "These accounts need not be forced to agree, and the verse does not open her heart for us. Al-Qurtubi, who mentions the fear, goes on to say that these words, which she had not been asked for, show her repentance and confirm Yusuf's truthfulness and honour. A person may begin to tell the truth because the corner is tight and still mean it when it is told. What she felt is known to Allah. What she said is in front of us, and a reader who wants to honour the verse will take her at her word.",
+            "bn": "বর্ণনাগুলোকে জোর করে মেলানোর দরকার নেই। আয়াতও তার মনের ভেতরটা আমাদের সামনে খুলে দেয় না। কুরতুবী একদিকে ভয়ের কথা বলেন, আবার বলেন, না চাইতেই বলা এই কথাগুলো তার তওবা প্রকাশ করে, আর ইউসুফ (আঃ)-এর সত্যবাদিতা ও মর্যাদাকে পাকা করে। মানুষ হয়তো কোণঠাসা হয়েই সত্য বলতে শুরু করে, তবু বলার সময় মন থেকেই বলে। তার মনে কী ছিল, তা আল্লাহ জানেন। মুখে কী বলেছে, তা আমাদের সামনে। আয়াতের মর্যাদা যে রাখতে চায়, সে তার কথাটা কথা হিসেবেই নেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "It Was I; He Spoke Truth",
+          "bn": "আমিই, আর তিনি সত্যবাদী"
+        },
+        "p": [
+          {
+            "en": "Ana rawadtuhu 'an nafsihi: it was I who sought to seduce him. The Muyassar adds the other half from the story, and he refused. She had said nearly the same in 12:32, but there a threat of prison followed it. Here it is followed by his acquittal: wa-innahu la-mina s-sadiqin, and he is indeed of the truthful. At-Tabari, Ibn Kathir and al-Baghawi tie this to his own sentence in 12:26, she sought to seduce me. The Muyassar extends it to all that he said, and as-Sa'di to his words and his innocence.",
+            "bn": "আনা রাওয়াদতুহু আন নাফসিহি: আমিই তাঁকে ফুসলাতে চেয়েছিলাম। মুয়াসসার কাহিনির বাকি অর্ধেকও জুড়ে দেন: আর তিনি রাজি হননি। ১২:৩২ আয়াতেও সে প্রায় এ কথাই বলেছিল, তবে সেখানে এর পরে ছিল জেলের হুমকি। এখানে এর পরে আছে তাঁর নির্দোষিতার ঘোষণা: ওয়া ইন্নাহু লামিনাস সাদিকীন, তিনি নিশ্চয়ই সত্যবাদীদের একজন। তাবারী, ইবন কাসীর ও বাগাভী কথাটাকে মেলান ১২:২৬ আয়াতে ইউসুফ (আঃ)-এর নিজের কথার সঙ্গে: সে-ই আমাকে ফুসলাতে চেয়েছিল। মুয়াসসার একে নেন তাঁর সব কথার বেলায়, সা'দী নেন তাঁর কথা ও নির্দোষিতা দুইয়ের বেলায়।"
+          },
+          {
+            "en": "Her closing words had been heard before. In 12:27 the witness from her family said that if the shirt was torn from behind, then she had lied and he was mina s-sadiqin, of the truthful. The same phrase now comes from her. Al-Qurtubi explains why that matters: a person's admission against himself is stronger than testimony against him, and Allah gathered both for Yusuf (AS), the testimony and the admission, so that no suspicion should enter any soul. Who speaks next, in 12:52 and 12:53, is disputed, and those reflections set out the sides.",
+            "bn": "তার শেষ কথাটি আগেও শোনা গেছে। ১২:২৭ আয়াতে তার পরিবারের সাক্ষী বলেছিল, জামা পেছন থেকে ছেঁড়া হলে মহিলা মিথ্যা বলেছে, আর তিনি মিনাস সাদিকীন, সত্যবাদীদের একজন। সেই কথাই এখন এল তার নিজের মুখে। এর গুরুত্ব কুরতুবী বুঝিয়ে দেন: কারও বিরুদ্ধে সাক্ষ্যের চেয়ে নিজের বিরুদ্ধে তার নিজের স্বীকারোক্তি বেশি জোরালো। আল্লাহ ইউসুফ (আঃ)-এর জন্য দুটোই একত্র করলেন, সাক্ষ্যও, স্বীকারোক্তিও, যাতে কারও মনে সন্দেহ না ঢোকে। এর পরে ১২:৫২ ও ১২:৫৩ আয়াতে কে কথা বলছেন, তা নিয়ে মতভেদ আছে। ওই দুই আয়াতের আলোচনায় পক্ষগুলো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked About Another's Honour",
+          "bn": "অন্যের ইজ্জত নিয়ে প্রশ্ন এলে"
+        },
+        "p": [
+          {
+            "en": "The hadiths Ibn Kathir and Ma'arif al-Qur'an bring into this passage concern Yusuf's (AS) wish to be cleared first; none of the eight commentaries read here ties one to this verse's own words. A general narration, not attached to it, shows a similar moment. It stands in the long account of the slander against 'A'isha (RA), whose innocence Allah revealed, in Sahih al-Bukhari (2661). The Prophet ﷺ asked Zaynab bint Jahsh (RA) about her, and she replied: \"O Allah's Messenger (ﷺ)! I refrain to claim hearing or seeing what I have not heard or seen. By Allah, I know nothing except goodness about Aisha.\"",
+            "bn": "ইবন কাসীর ও মাআরিফুল কুরআন এ অংশে যে হাদীসগুলো আনে, সেগুলো ইউসুফ (আঃ)-এর আগে নির্দোষ প্রমাণিত হতে চাওয়া নিয়ে। এখানে পড়া আটটি তাফসীরের কোনোটিই এ আয়াতের নিজের কথার সঙ্গে কোনো হাদীস জুড়ে দেয় না। তবে একটি সাধারণ বর্ণনায় কাছাকাছি এক মুহূর্ত আছে, যদিও তা এ আয়াত নিয়ে নয়। আয়েশা (রাঃ)-এর বিরুদ্ধে যে অপবাদ উঠেছিল, আর আল্লাহ যাঁর নির্দোষিতা নাযিল করেছেন, সহীহ বুখারীর (২৬৬১) সেই দীর্ঘ বর্ণনার ভেতরে কথাটা আছে। নবী ﷺ যয়নব বিনতে জাহশ (রাঃ)-কে তাঁর ব্যাপারে জিজ্ঞেস করলে তিনি বলেন: \"হে আল্লাহর রাসূল! আমি আমার কান আর চোখকে বাঁচিয়ে রাখি। আল্লাহর কসম, তাঁর ব্যাপারে ভালো ছাড়া আমি কিছুই জানি না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "'A'isha (RA) adds that Zaynab was the one who used to compete with her, and that Allah protected her through her piety. So the one who was asked had a reason to hold back, and she told the truth. In the same account the Prophet ﷺ states a general rule about the servant who admits a sin and turns to Allah: his repentance is accepted. Its wording is in the reflection on 12:91, and 'A'isha (RA) had no such sin to admit. The first report speaks to a person who is asked about someone else, the second to a person who must speak about himself.",
+            "bn": "আয়েশা (রাঃ) এরপর বলেন, যয়নবই তাঁর সঙ্গে পাল্লা দিতেন, কিন্তু পরহেজগারির কারণে আল্লাহ তাঁকে রক্ষা করেছেন। অর্থাৎ যাঁকে জিজ্ঞেস করা হলো, তাঁর চুপ থাকার কারণ ছিল, তবু তিনি সত্যটাই বলেছেন। একই বর্ণনায় নবী ﷺ একটা সাধারণ নিয়মও বলেন: বান্দা গুনাহ স্বীকার করে আল্লাহর দিকে ফিরলে তার তওবা কবুল হয়। কথাটার শব্দগুলো ১২:৯১ আয়াতের আলোচনায় আছে, আর আয়েশা (রাঃ)-এর স্বীকার করার মতো এমন কোনো গুনাহ ছিল না। প্রথম কথাটা তার জন্য, যাকে অন্যের ব্যাপারে জিজ্ঞেস করা হয়। দ্বিতীয়টা তার জন্য, যাকে নিজের ব্যাপারে মুখ খুলতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lifting a Blame You Placed",
+          "bn": "নিজের চাপানো দোষ নিজেই নামানো"
+        },
+        "p": [
+          {
+            "en": "One thing should be said plainly. The verse describes what particular women did and then said in one story. It licenses no suspicion of women, no contempt for the wife of al-'Aziz, whose last quoted words here are honest ones, and nothing against any living person or community. Nor may it be held up to someone who says they have been harmed, as though they too must one day take it back. Here the one who had been harmed was the prisoner, and what the verse records is his claim being heard at last and found true.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি এক কাহিনির কয়েকজন নির্দিষ্ট মহিলা কী করেছিল আর পরে কী বলেছিল, তার বর্ণনা। এতে নারীদের সন্দেহ করার অনুমতি নেই। আযীযের স্ত্রীকে তুচ্ছ করারও অনুমতি নেই, এখানে তার শেষ কথাগুলো তো সত্য কথা। জীবিত কোনো মানুষ বা গোষ্ঠীর বিরুদ্ধেও এতে কিছু নেই। কেউ যখন বলে তার উপর জুলুম হয়েছে, তখন এ আয়াত দেখিয়ে বলা যাবে না যে একদিন তাকেও কথা ফিরিয়ে নিতে হবে। এখানে জুলুম হয়েছিল বন্দির উপর। আয়াত জানাচ্ছে, তাঁর কথা শেষমেশ শোনা হলো, আর তা সত্য প্রমাণিত হলো।"
+          },
+          {
+            "en": "Most of our versions are smaller. A mistake at work settled on a colleague while I said nothing. A brother was scolded for what I broke. A story I told about someone is still going round. Such things do not clear themselves, because the one person who knows is the one who is quiet. Her sentence gives a pattern short enough to use: it was I, and he was telling the truth. The first half owns the deed. The second gives the other person back their name, and an apology that leaves it out is not finished.",
+            "bn": "আমাদের বেলায় ব্যাপারটা সাধারণত ছোট। অফিসের একটা ভুলের দায় গিয়ে পড়ল সহকর্মীর ঘাড়ে, আমি চুপ থাকলাম। জিনিসটা ভেঙেছি আমি, বকা খেল ভাই। কারও নামে একটা কথা বলেছিলাম, কথাটা এখনো মুখে মুখে ঘুরছে। এসব আপনা থেকে মেটে না, কারণ যে জানে সে-ই চুপ। তার বাক্যটা এতই ছোট যে আমরাও কাজে লাগাতে পারি: কাজটা আমার, আর সে সত্য বলেছিল। প্রথম অর্ধেকে নিজের কাজ মেনে নেওয়া হয়। দ্বিতীয় অর্ধেকে অন্যজন তার সুনাম ফেরত পায়। ওটুকু বাদ দিলে মাফ চাওয়া পুরো হয় না।"
+          },
+          {
+            "en": "It will usually be late. Hers came after years he had spent in prison, and it was still worth saying, because a name was waiting on it. None of the commentaries read here attaches a supplication to this verse, so here is a short prayer in its own vocabulary, offered as such and not as a narration: O Allah, bring the truth out on my own tongue before it is brought out against me. Forgive me the blame I left on others, give me the courage to lift it, and count me among the truthful.",
+            "bn": "কথাটা প্রায়ই দেরিতে আসবে। তার কথাও এসেছিল ইউসুফ (আঃ)-এর কয়েক বছর জেল খাটার পর। তবু বলার দাম ছিল, কারণ একজন মানুষের সুনাম তার অপেক্ষায় ছিল। এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে কোনো দোয়া জুড়ে দেয় না। তাই আয়াতের নিজের শব্দ দিয়েই ছোট একটি দোয়া, এটি কোনো বর্ণনা নয়: হে আল্লাহ, আমার বিরুদ্ধে সত্য প্রকাশ হওয়ার আগে আমার নিজের মুখেই তা প্রকাশ করার তাওফীক দিন। যে দোষ অন্যের উপর ফেলে রেখেছি তা মাফ করুন, তা নামিয়ে দেওয়ার সাহস দিন, আর আমাকে সত্যবাদীদের মধ্যে রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "12:52": {
     "sections": [
       {
