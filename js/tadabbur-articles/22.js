@@ -3171,6 +3171,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:32": {
+    "sections": [
+      {
+        "h": {
+          "en": "Pointing Back, Leading On",
+          "bn": "পেছনে ইশারা, সামনে পথ"
+        },
+        "p": [
+          {
+            "en": "Dhalika: that. The verse opens with the same pointing word that opened 22:30, and it does not say what the word points to. Al-Qurtubi lists three ways to complete it: that is the command of Allah; or the word is itself the predicate of a subject left unsaid; or, follow that. Al-Baghawi looks back to what was just mentioned, the avoiding of filth and false speech. The Muyassar hears what Allah commanded of His oneness and of sincere worship. As-Sa'di hears what has been said about honouring His sanctities and His markers.",
+            "bn": "যালিকা: এই হলো কথা। যে ইশারার শব্দে ২২:৩০ শুরু হয়েছিল, এ আয়াতও শুরু হয় সেই শব্দে। কিন্তু ইশারাটা কিসের দিকে, তা বলা নেই। কুরতুবী বাক্যটি পুরো করার তিনটি পথ দেখান: এ হলো আল্লাহর আদেশ; অথবা শব্দটি নিজেই খবর, যার উদ্দেশ্য উহ্য; অথবা, তোমরা এটা মেনে চলো। বাগাভী তাকান একটু আগের কথার দিকে, অপবিত্রতা ও মিথ্যা কথা থেকে দূরে থাকা। মুয়াসসারের মতে ইশারা আল্লাহর তাওহীদ ও খাঁটি ইবাদতের আদেশের দিকে। সা'দীর মতে, আল্লাহর মর্যাদাপূর্ণ বিষয় ও নিদর্শনকে সম্মান করার যে কথা বলা হয়েছে, সেটাই।"
+          },
+          {
+            "en": "At-Tabari joins what came before to what comes next. In his paraphrase, what I have mentioned to you, people, and commanded you, shunning the filth of idols and false speech, upright for Allah, and honouring the markers of Allah, is from the taqwa of your hearts. So the warnings of 22:30 and 22:31 and the honouring of 22:32 stand in one sentence. What a person keeps away from and what he holds in honour come out of the same place. In 9 Arabic words the verse names an act and then tells where it was born.",
+            "bn": "তাবারী আগের কথাকে পরের কথার সঙ্গে জুড়ে দেন। তাঁর ব্যাখ্যায় কথাটা এ রকম: হে মানুষ, আমি তোমাদের যা বললাম আর যার আদেশ দিলাম, অর্থাৎ একনিষ্ঠ হয়ে মূর্তির অপবিত্রতা ও মিথ্যা কথা থেকে দূরে থাকা আর আল্লাহর নিদর্শনকে সম্মান করা, এসব তোমাদের অন্তরের তাকওয়া থেকে। এভাবে ২২:৩০ ও ২২:৩১ আয়াতের সতর্কবাণী আর ২২:৩২ আয়াতের সম্মান এক বাক্যে এসে দাঁড়ায়। মানুষ যা থেকে দূরে থাকে আর যাকে সম্মান করে, দুটোই আসে এক জায়গা থেকে। আরবি ৯টি শব্দে আয়াতটি একটা কাজের নাম নেয়, তারপর জানিয়ে দেয় তার জন্ম কোথায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Made to Be Noticed",
+          "bn": "চোখে পড়ার জন্যই যে চিহ্ন"
+        },
+        "p": [
+          {
+            "en": "Sha'a'ir is the plural of sha'ira. Al-Qurtubi defines it as everything belonging to Allah in which there is a command He has made known and announced. From the same root, he says, comes shi'ar, the sign by which people recognise one another in battle, and ish'ar, the mark made on a camel's side so that it is known as an offering. Al-Baghawi, too, traces the word to that marking of the animal. The thread running through all of these is recognition: a mark tells people what a thing is and whose it is.",
+            "bn": "শাআইর শব্দটি শাঈরার বহুবচন। কুরতুবীর সংজ্ঞায়, আল্লাহর এমন প্রতিটি জিনিসই শাঈরা যার মধ্যে তাঁর কোনো আদেশ আছে, আর সে আদেশ তিনি জানিয়ে দিয়েছেন। তিনি বলেন, একই মূল থেকে এসেছে শিআর, যুদ্ধের মাঠে যে চিহ্নে লোকে নিজের দলকে চেনে। এসেছে ইশআরও, উটের গায়ে দেওয়া সেই দাগ, যা দেখে বোঝা যায় পশুটি কুরবানীর জন্য। বাগাভীও শব্দটির মূল খুঁজে পান পশুকে এভাবে চিহ্নিত করার মধ্যে। সবগুলোর ভেতর দিয়ে একটাই সুতা চলে গেছে, তা হলো চেনা। চিহ্ন দেওয়া হয় যেন মানুষ বোঝে জিনিসটা কী, আর কার।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains the word as a symbol or distinctive sign, the emblem by which a group or a faith is known, and says that most of the rules of Hajj fall under it. As-Sa'di calls the markers a'lam ad-din az-zahira, the visible landmarks of the religion. Visible is the word to hold on to. These are things a passer-by can see: a hill, a plain full of standing people, an animal on the road to Makkah. The verse takes something entirely public and follows it back to something no eye can reach.",
+            "bn": "মাআরিফুল কুরআন শব্দটির অর্থ করে প্রতীক বা আলাদা করে চেনার চিহ্ন, যা দিয়ে কোনো দল বা ধর্মকে চেনা যায়। হজের বেশির ভাগ বিধান এর মধ্যে পড়ে বলেও সেখানে লেখা আছে। সা'দী এগুলোকে বলেন আ'লামুদ দ্বীন আয-যাহিরা, দ্বীনের প্রকাশ্য নিদর্শন। প্রকাশ্য কথাটা মনে রাখার মতো। এসব জিনিস পথচারীরও চোখে পড়ে: একটা পাহাড়, দাঁড়িয়ে থাকা মানুষে ভরা প্রান্তর, মক্কার পথে চলা পশু। আয়াতটি সবার সামনের এক জিনিসকে ধরে, তারপর তার পিছু পিছু পৌঁছে যায় এমন জায়গায় যেখানে কারও চোখ পৌঁছায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Camels, Rites or the Religion",
+          "bn": "নিদর্শনের বৃত্ত কত বড়"
+        },
+        "p": [
+          {
+            "en": "Which markers are meant? The narrowest answer is the offerings. Al-Baghawi reports from Ibn 'Abbas (RA) that the markers of Allah are the budn, the large sacrificial animals, and the hady, what is sent to the House. Ibn Kathir relays from him, through ad-Dahhak, that the budn are among the markers, which leaves room for others. Al-Qurtubi says that a group, Ibn 'Abbas and Mujahid among them, took the honouring here as fattening the budn, attending to them and paying well for them.",
+            "bn": "কোন নিদর্শনের কথা হচ্ছে? সবচেয়ে ছোট বৃত্তটি কুরবানীর পশুর। বাগাভী ইবন আব্বাস (রাঃ) থেকে জানান, আল্লাহর নিদর্শন হলো বুদন, মানে কুরবানীর বড় পশু, আর হাদী, মানে কাবার উদ্দেশে পাঠানো পশু। ইবন কাসীর দাহহাকের সূত্রে তাঁরই কথা আনেন যে বুদন আল্লাহর নিদর্শনগুলোর মধ্যে পড়ে। এ কথায় অন্য নিদর্শনেরও জায়গা থাকে। কুরতুবী বলেন, ইবন আব্বাস ও মুজাহিদসহ একদল এখানে সম্মান বলতে বুঝেছেন বুদনকে মোটাতাজা করা, তার যত্ন নেওয়া আর ভালো দামে কেনা।"
+          },
+          {
+            "en": "Others draw a map of the pilgrimage. Muhammad ibn Abi Musa, in at-Tabari, counts the standing at 'Arafa, Muzdalifa, the stoning and the budn; Ibn Kathir's version of his list adds the shaving of the head. Ibn Zayd names the stoning pillars, as-Safa and al-Marwa, al-Mash'ar al-Haram and Muzdalifa. As-Sa'di counts all the rites and quotes 2:158, where the two hills are called markers by name. Ibn Kathir ends his discussion with a saying of Ibn 'Umar (RA): the greatest of the markers is the House.",
+            "bn": "অন্যরা আঁকেন গোটা হজের মানচিত্র। তাবারীর বর্ণনায় মুহাম্মাদ ইবন আবী মূসা গোনেন আরাফায় অবস্থান, মুযদালিফা, পাথর নিক্ষেপ আর বুদন। ইবন কাসীরের কাছে তাঁর তালিকায় মাথা মুড়ানোও আছে। ইবন যায়দ নাম নেন জামারাত, সাফা ও মারওয়া, মাশআরুল হারাম আর মুযদালিফার। সা'দী হজের সব কাজকেই গোনেন এবং ২:১৫৮ আয়াত আনেন, যেখানে পাহাড় দুটিকে নাম ধরে আল্লাহর নিদর্শন বলা হয়েছে। ইবন কাসীর আলোচনা শেষ করেন ইবন উমর (রাঃ)-এর কথা দিয়ে: নিদর্শনগুলোর মধ্যে সবচেয়ে বড় হলো আল্লাহর ঘর।"
+          },
+          {
+            "en": "The widest answer leaves Makkah behind. Al-Baghawi records it under it is said: the landmarks of His religion. Ibn Kathir writes, His commands. Al-Qurtubi has the landmarks of Allah's religion, above all what belongs to the rites. At-Tabari, on this verse, draws his line around the Hajj but refuses to make it any narrower. Allah made these places and acts landmarks for His creation and singled out none of them, so honouring every one is from the taqwa of hearts, and all of them have a claim to be honoured by His believing servants. The same word in 5:2 has its own list of answers, given there.",
+            "bn": "সবচেয়ে বড় বৃত্তটি মক্কা ছাড়িয়ে যায়। 'বলা হয়' কথাটি দিয়ে বাগাভী সেটা তুলে ধরেন: আল্লাহর দ্বীনের নিদর্শন। ইবন কাসীর লেখেন, তাঁর আদেশসমূহ। কুরতুবীর কথায়, আল্লাহর দ্বীনের নিদর্শন, বিশেষ করে যা হজের কাজের সঙ্গে জড়িত। তাবারী এ আয়াতে সীমা টানেন হজ ঘিরে, কিন্তু তার চেয়ে ছোট করতে রাজি হন না। আল্লাহ এসব জায়গা ও কাজকে সৃষ্টির জন্য নিদর্শন বানিয়েছেন, কোনোটিকে আলাদা করেননি। তাই প্রতিটিকে সম্মান করাই অন্তরের তাকওয়া থেকে, আর মুমিন বান্দাদের কাছে এ সম্মান সবগুলোরই পাওনা। ৫:২ আয়াতে এই একই শব্দের আলাদা কিছু ব্যাখ্যা আছে, সেগুলো সেখানেই বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Than It Had to Be",
+          "bn": "যতটুকু লাগে, তার চেয়ে ভালো"
+        },
+        "p": [
+          {
+            "en": "What does honouring look like in practice? For the offerings the early answer is down to earth. At-Tabari records it from Ibn 'Abbas (RA) through Miqsam: holding them in high regard, choosing fine ones, choosing fat ones. Mujahid says the same. Ibn Kathir adds the memory of Abu Umama ibn Sahl, which he says al-Bukhari relates: they used to fatten the sacrificial animal in Madina, and the Muslims used to fatten theirs. The honour shows itself in feed and water, given well before the day of sacrifice.",
+            "bn": "কাজের বেলায় এ সম্মান দেখতে কেমন? কুরবানীর পশুর ক্ষেত্রে প্রথম যুগের জবাবটা একেবারে মাটির কাছাকাছি। মিকসামের সূত্রে ইবন আব্বাস (রাঃ)-এর কথা এনেছেন তাবারী: পশুকে বড় করে দেখা, সুন্দর দেখে বাছা, মোটাতাজা দেখে বাছা। মুজাহিদও তা-ই বলেন। ইবন কাসীর এর সঙ্গে আবূ উমামা ইবন সাহলের স্মৃতি যোগ করেন, তাঁর মতে এটি বুখারীর বর্ণনা: মদীনায় তাঁরা কুরবানীর পশু মোটাতাজা করতেন, মুসলমানরাও তা করতেন। সম্মান এখানে ধরা পড়ে দানাপানিতে, কুরবানীর দিনের অনেক আগে থেকেই।"
+          },
+          {
+            "en": "Al-Qurtubi finds a subtle hint here. A person may buy the animal only because something has to be done, so the purchase alone does not prove sincerity. But suppose something less would have been enough, and he still honours the offering with more. Then no reason shows for the extra except reverence for what Allah has laid down, and that, he says, is from the taqwa of hearts. As-Sa'di describes the same fullness for every marker: to revere it, to carry it out, and to complete it as perfectly as the servant is able. His measure is ability, not price.",
+            "bn": "কুরতুবী এখানে সূক্ষ্ম এক ইঙ্গিত দেখেন। কেউ হয়তো পশু কেনে শুধু কাজটা না করলে নয় বলে। তাই কেনাটুকু দিয়ে ইখলাস প্রমাণ হয় না। কিন্তু ধরুন, এর চেয়ে কমেও চলত, তবু সে আরও ভালো দিয়ে কুরবানীকে সম্মান করল। তখন ওই বাড়তিটুকুর একটাই কারণ চোখে পড়ে, আল্লাহর দেওয়া বিধানের প্রতি সম্মান। কুরতুবীর মতে, এটাই অন্তরের তাকওয়া থেকে আসে। সা'দী সব নিদর্শনের বেলায় এই পূর্ণতার কথা বলেন: তাকে বড় জানা, তা পালন করা, আর বান্দার সাধ্যে যতটা কুলায় ততটা নিখুঁত করে শেষ করা। তাঁর মাপকাঠি সাধ্য, দাম নয়।"
+          },
+          {
+            "en": "Ibn Kathir also places here a report about 'Umar (RA), which Abu Dawud records (1756) without grading it. 'Umar had set aside a fine camel as an offering and was then offered 300 dinars for it. He asked the Prophet ﷺ whether he might sell it and buy other animals with the price, and was told to sacrifice that very one. Abu Dawud's own note is that 'Umar had already marked it, and his verb, ash'araha, comes from the root of our word. Nothing is built on the report here, and rulings on offerings belong with a scholar.",
+            "bn": "ইবন কাসীর এখানে উমর (রাঃ)-এর একটি ঘটনাও আনেন। আবূ দাউদ এটি বর্ণনা করেছেন (১৭৫৬), তবে এর মান নিয়ে কিছু বলেননি। উমর (রাঃ) উন্নত জাতের এক উট কুরবানীর জন্য ঠিক করেছিলেন। পরে সেটির দাম উঠল ৩০০ দীনার। তিনি নবী ﷺ-কে জিজ্ঞেস করলেন, এটা বেচে সেই দামে অন্য পশু কেনা যাবে কি না। তাঁকে বলা হলো ওই উটটিই কুরবানী করতে। আবূ দাউদ নিজে মন্তব্য করেন, উমর আগেই উটটিতে চিহ্ন দিয়েছিলেন। তাঁর ব্যবহার করা ক্রিয়া আশআরাহা আমাদের আয়াতের শব্দটির মূল থেকেই এসেছে। এ বর্ণনার উপর এখানে কিছু দাঁড় করানো হচ্ছে না। কুরবানীর মাসআলা আলেমের কাছেই জেনে নেওয়ার বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Feminine Pronoun, Two Answers",
+          "bn": "একটি সর্বনাম, দুটি জবাব"
+        },
+        "p": [
+          {
+            "en": "Fa-innaha: then indeed it. The pronoun is feminine, and the commentators ask what it stands for. At-Tabari says the verse did not use the masculine fa-innahu because what is meant is that act of honouring, together with shunning the filth of idols. He compares a wording found in 7:153, inna rabbaka min ba'diha, indeed your Lord, after it. Al-Qurtubi likewise says the pronoun refers to the deed that the sentence contains, and he adds that the masculine would also have been allowed.",
+            "bn": "ফাইন্নাহা: তবে নিশ্চয়ই তা। আরবিতে এখানে স্ত্রীবাচক সর্বনাম এসেছে। তাফসীরকারেরা প্রশ্ন তোলেন, এ দিয়ে কী বোঝানো হলো? তাবারী বলেন, আয়াতে পুংবাচক ফাইন্নাহু আসেনি, কারণ উদ্দেশ্য হলো সেই সম্মান করার কাজটি, আর তার সঙ্গে মূর্তির অপবিত্রতা থেকে দূরে থাকা। তুলনা হিসেবে তিনি আনেন ইন্না রাব্বাকা মিম বা'দিহা, নিশ্চয়ই তোমার রব এর পরে। কথাটি ৭:১৫৩ আয়াতে আছে। কুরতুবীও বলেন, সর্বনামটি ফিরছে বাক্যের ভেতরে থাকা কাজটির দিকে। তাঁর মতে, পুংবাচক রূপটিও এখানে চলত।"
+          },
+          {
+            "en": "Al-Qurtubi then records a second view: the pronoun goes back to the markers themselves, with a word left out because the sentence already points to it, so that the sense is, the honouring of them. Al-Baghawi fills the gap in just that way: honouring them is from the taqwa of hearts. Both roads arrive at one meaning. What comes out of taqwa is not the camel or the hill but the honour a person gives it. The hill was standing there before he came. What he brought to it is the part that speaks about him.",
+            "bn": "এরপর কুরতুবী আরেকটি মত তুলে ধরেন। সর্বনামটি ফিরছে খোদ নিদর্শনগুলোর দিকে, আর মাঝের একটি শব্দ উহ্য, কারণ বাক্য নিজেই সেটির দিকে ইশারা করে। অর্থ দাঁড়ায়: সেগুলোকে সম্মান করা। বাগাভী ঠিক এভাবেই ফাঁকটা পূরণ করেন: সেগুলোকে সম্মান করা অন্তরের তাকওয়া থেকে। দুই পথ গিয়ে মেলে এক অর্থে। তাকওয়া থেকে উট আসে না, পাহাড়ও আসে না, আসে মানুষের দেওয়া সম্মান। সে আসার আগেও পাহাড়টা সেখানেই ছিল। সঙ্গে করে সে যা আনল, তার নিজের কথা বলে শুধু সেটুকুই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Address Taqwa Is Given",
+          "bn": "অন্তরের নাম কেন নেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "Min taqwa al-qulub: from the taqwa of hearts. The verse could have said taqwa and stopped. Al-Qurtubi explains the added word: taqwa is joined to the hearts because its reality is in the heart, and for this reason, he says, the Prophet ﷺ said that taqwa is here and pointed to his chest. Muslim records those words (2564) from Abu Hurayra (RA), inside a longer hadith on how Muslims treat each other; its wording is in the reflection on 26:161. It is a general teaching that al-Qurtubi brings to explain the phrase, not a report about this verse.",
+            "bn": "মিন তাকওয়াল কুলূব: অন্তরের তাকওয়া থেকে। আয়াত তো শুধু তাকওয়া বলেই থামতে পারত। বাড়তি শব্দটির কারণ কুরতুবী বুঝিয়ে দেন: তাকওয়াকে অন্তরের সঙ্গে জোড়া হয়েছে, কারণ তার আসল জায়গা অন্তর। তিনি বলেন, এ জন্যই নবী ﷺ জানিয়েছেন যে তাকওয়া এখানে, আর ইশারা করেছেন নিজের বুকের দিকে। মুসলিম (২৫৬৪) কথাটি আবূ হুরায়রা (রাঃ) থেকে বর্ণনা করেছেন লম্বা এক হাদীসের ভেতরে, যার বিষয় মুসলমানদের পারস্পরিক আচরণ। পুরো কথাটি আছে ২৬:১৬১ আয়াতের আলোচনায়। এটি সাধারণ এক শিক্ষা, কুরতুবী তা এনেছেন শব্দটি বোঝাতে। এ আয়াত প্রসঙ্গে আসা কোনো বর্ণনা এটি নয়।"
+          },
+          {
+            "en": "At-Tabari opens up what lies inside such a heart: it trembles from fear of Allah, it truly knows His greatness, and it is sincere in affirming His oneness. The Muyassar says this honouring is among the deeds of people whose hearts are marked by taqwa and the fear of Allah. As-Sa'di goes on to the reason. Whoever honours the markers gives proof of his taqwa and of the soundness of his faith, because honouring them follows from honouring Allah Himself. The respect does not stop at the thing. It goes on to Him who set it up.",
+            "bn": "এমন অন্তরের ভেতরে কী থাকে, তাবারী তা খুলে দেখান: আল্লাহর ভয়ে সে কাঁপে, তাঁর মহত্ত্বকে সে সত্যিই চেনে, আর তাঁর তাওহীদে সে খাঁটি। মুয়াসসার বলে, এ সম্মান সেই মানুষদের কাজ, যাদের অন্তরে তাকওয়া ও আল্লাহর ভয় আছে। সা'দী যান কারণের দিকে। যে নিদর্শনকে সম্মান করে, সে নিজের তাকওয়া ও ঈমানের সত্যতার প্রমাণ দেয়। কারণ নিদর্শনকে সম্মান করা আসে খোদ আল্লাহকে সম্মান করার পিছু পিছু। সম্মানটা তাই জিনিসটিতে এসে থেমে যায় না। যিনি সেটিকে নিদর্শন বানিয়েছেন, পৌঁছায় তাঁর কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Umar at the Black Stone",
+          "bn": "হাজরে আসওয়াদের সামনে উমর"
+        },
+        "p": [
+          {
+            "en": "One scene shows what such honour is, and what it is not. It is a general narration, and none of the commentaries read here attaches it to this verse. Al-Bukhari records it (1597): \"Narrated `Abis bin Rabi`a: `Umar came near the Black Stone and kissed it and said \"No doubt, I know that you are a stone and can neither benefit anyone nor harm anyone. Had I not seen Allah's Messenger (ﷺ) kissing you I would not have kissed you.\"\" It is the saying of 'Umar (RA) about an act he had seen the Prophet ﷺ do.",
+            "bn": "এমন সম্মান কী, আর কী নয়, একটি দৃশ্যে তা ধরা পড়ে। বর্ণনাটি সাধারণ, এখানে পড়া কোনো তাফসীরে একে এ আয়াতের সঙ্গে জোড়া হয়নি। বুখারী (১৫৯৭) আবিস ইবন রাবীআ থেকে বর্ণনা করেন: উমর (রাঃ) হাজরে আসওয়াদের কাছে এলেন, তাতে চুমু দিলেন, তারপর বললেন, \"নিঃসন্দেহে আমি জানি তুমি একটা পাথর, কারও উপকারও করতে পারো না, ক্ষতিও করতে পারো না। আল্লাহর রাসূল ﷺ-কে যদি তোমায় চুমু দিতে না দেখতাম, আমি তোমাকে চুমু দিতাম না।\" (আমাদের অনুবাদ) কথাটি উমর (রাঃ)-এর নিজের, এমন এক কাজ নিয়ে যা তিনি নবী ﷺ-কে করতে দেখেছেন।"
+          },
+          {
+            "en": "Two things stand side by side in his words. He denies the stone any power to help or to harm, and he kisses it all the same, because he saw the Messenger of Allah ﷺ do so. The link to our verse is this article's own, but it sits close to as-Sa'di's point that honour for the markers follows from honour for Allah. One verse earlier, 22:31 pictured the ruin of setting partners beside Him; now 22:32 asks for His markers to be honoured. 'Umar (RA) holds both together: the sign is honoured because of Allah's command, and the power is His alone.",
+            "bn": "তাঁর কথায় দুটি জিনিস পাশাপাশি দাঁড়িয়ে আছে। উপকার বা ক্ষতি করার কোনো ক্ষমতা পাথরের আছে বলে তিনি মানেন না। তবু তিনি তাতে চুমু দেন, কারণ আল্লাহর রাসূল ﷺ-কে তা করতে দেখেছেন। আমাদের আয়াতের সঙ্গে এই যোগসূত্র এ লেখার নিজের। তবে সা'দীর কথার সঙ্গে এর মিল আছে: নিদর্শনকে সম্মান করা আসে আল্লাহকে সম্মান করা থেকে। এক আয়াত আগে ২২:৩১ দেখিয়েছে আল্লাহর সঙ্গে শরীক করার ধ্বংস, আর এখন ২২:৩২ তাঁর নিদর্শনকে সম্মান করতে বলছে। উমর (রাঃ) দুটোকেই একসঙ্গে ধরে রাখেন: নিদর্শনের সম্মান আল্লাহর আদেশের কারণে, আর ক্ষমতা একমাত্র তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Measure for My Own Heart",
+          "bn": "নিজের অন্তর মাপার আয়াত"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an calls respect for the markers evidence of the piety of the heart, and says that when a heart has this quality it is reflected in all a person's actions. The direction matters. The verse lets me read my own outward care as a sign of what is within me. It does not hand me other people's hearts. Someone too poor, too ill or too far away to do much may carry more taqwa than I do, and al-Qurtubi has already said that buying the animal proves nothing by itself. No verdict on any other person can be drawn from these 9 words.",
+            "bn": "মাআরিফুল কুরআনের মতে নিদর্শনকে সম্মান করা অন্তরের তাকওয়ার প্রমাণ। অন্তরে এ গুণ থাকলে মানুষের সব কাজেই তার ছাপ পড়ে। তবে কোন দিক থেকে দেখছি, সেটা জরুরি। আমার বাইরের যত্ন দেখে আমি নিজের ভেতরটা বুঝতে পারি, আয়াত আমাকে এটুকুই দেয়। অন্যের অন্তর আমার হাতে তুলে দেয় না। যে মানুষটি গরিব, অসুস্থ কিংবা অনেক দূরে বলে বেশি কিছু করতে পারছে না, তার তাকওয়া আমার চেয়ে বেশি হতে পারে। আর কুরতুবী তো বলেই দিয়েছেন, শুধু পশু কেনা দিয়ে কিছু প্রমাণ হয় না। এই ৯টি শব্দ থেকে অন্য কারও ব্যাপারে কোনো রায় টানা যায় না।"
+          },
+          {
+            "en": "Most of us are nowhere near the Hajj today. Yet if the markers are the visible landmarks of the religion, as as-Sa'di says, some of them pass through an ordinary day; this application is our own. There is the call to prayer, the mosque, the copy of the Qur'an on the shelf. Do I lower my voice for them, come a little early, give them more than the least that will do? When the care has gone out of an act, the verse tells me where to look: past the act, to the heart it came from.",
+            "bn": "আমরা বেশির ভাগ মানুষ আজ হজের ময়দান থেকে অনেক দূরে। তবে সা'দীর কথামতো নিদর্শন যদি হয় দ্বীনের প্রকাশ্য চিহ্ন, তাহলে তার কিছু কিছু আমাদের সাধারণ দিনেও সামনে আসে। এ প্রয়োগটুকু আমাদের নিজেদের। আযান আছে, মসজিদ আছে, তাকে রাখা কুরআন আছে। এদের সামনে আমি কি গলা নামাই? একটু আগে পৌঁছাই? কোনোমতে দায় সারার চেয়ে বেশি কিছু দিই? কোনো আমল থেকে যত্ন হারিয়ে গেলে কোথায় খুঁজতে হবে, আয়াত তা বলে দেয়: আমলটা পেরিয়ে সেই অন্তরে, যেখান থেকে তা এসেছিল।"
+          },
+          {
+            "en": "The passage walks on from here. 22:33 speaks of the benefits people may take and the term set on them. 22:36 names the camels among the markers and has the needy fed from them. Then 22:37 says outright that neither meat nor blood reaches Allah, while taqwa does. Our verse has prepared the ground for that line. The hand chooses and the feet walk. What was it in me that moved them?",
+            "bn": "আলোচনা এখান থেকে সামনে এগোয়। ২২:৩৩ বলে মানুষ কী কী উপকার নিতে পারে আর তার মেয়াদ কত দিন। ২২:৩৬ উটকে নিদর্শনের মধ্যে গোনে, আর তা থেকে অভাবীকে খাওয়াতে বলে। তারপর ২২:৩৭ সোজাসুজি জানায়, আল্লাহর কাছে গোশতও পৌঁছায় না, রক্তও না, পৌঁছায় তাকওয়া। সেই কথার জমিন তৈরি করে রেখেছে আমাদের আয়াত। হাত বাছাই করে, পা হাঁটে। কিন্তু আমার ভেতরের কোন জিনিস তাদের চালিয়েছে?"
+          }
+        ]
+      }
+    ]
+  },
   "22:33": {
     "sections": [
       {

@@ -75503,6 +75503,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's commands come with His wish to explain, to guide and to turn towards you; seek to understand them, walk the road of the righteous before you, and come back when you slip.",
     "lessonBn": "আল্লাহর আদেশের সঙ্গে আছে তাঁর বুঝিয়ে দেওয়ার, পথ দেখানোর ও আপনার দিকে ফিরে তাকানোর ইচ্ছা। তাই আদেশগুলো বুঝতে চেষ্টা করুন, আগের নেককারদের পথে চলুন, আর পা পিছলালে ফিরে আসুন।"
+  },
+  "22:32": {
+    "reflectionEn": "Someone is choosing an animal to offer. Any sound one would do, but the hand keeps moving along the line, looking for the best. Nobody asked for that. Where does the extra care come from? The verse answers in a few words: whoever honours the markers of Allah, it is from the taqwa of hearts. The markers stand out in the open, places, rites and offerings that anyone can see. What lies behind the honour cannot be seen. So the verse gives me a way to look at myself. When the call to prayer sounds, or the Qur'an is opened, how do I behave? If my care has grown thin, the trouble may not be in my hands. It may be further in.",
+    "reflectionBn": "কেউ একজন কুরবানীর পশু বাছাই করছেন। সুস্থ যেকোনো একটা হলেই চলত, তবু তাঁর হাত সারি ধরে এগোতেই থাকে, সবচেয়ে ভালোটার খোঁজে। এটুকু তো কেউ চায়নি। তাহলে এই বাড়তি যত্ন এল কোথা থেকে? আয়াত অল্প কথায় জবাব দেয়: যে আল্লাহর নিদর্শনকে সম্মান করে, তা আসে অন্তরের তাকওয়া থেকে। নিদর্শনগুলো থাকে সবার চোখের সামনে: জায়গা, ইবাদতের কাজ, কুরবানীর পশু। কিন্তু সম্মানের পেছনে যা আছে, তা চোখে দেখা যায় না। আয়াতটি তাই আমাকে নিজের দিকে তাকানোর একটা পথ দেখায়। আযান হলে কিংবা কুরআন খোলা হলে আমি কেমন আচরণ করি? যত্নে যদি ভাটা পড়ে থাকে, সমস্যাটা হয়তো আমার হাতে নয়। হয়তো আরও ভেতরে।",
+    "pointsEn": [
+      "Which act of worship do I give only the least that will do, and what would one step better look like?",
+      "When the call to prayer reaches me, what changes in the next minute?",
+      "Do I take care over the signs of my religion when nobody is there to see it?",
+      "Have I ever judged someone's heart by how little they were able to do outwardly?",
+      "If my outward care has faded, what has been happening in my heart?"
+    ],
+    "pointsBn": [
+      "কোন ইবাদতে আমি শুধু ততটুকুই দিই যতটুকু না দিলে নয়? আর এক ধাপ ভালো করলে সেটা কেমন হতো?",
+      "আযান কানে এলে পরের এক মিনিটে আমার মধ্যে কী বদলায়?",
+      "কেউ দেখার না থাকলেও কি আমি দ্বীনের নিদর্শনগুলোর যত্ন নিই?",
+      "কেউ বাইরে অল্প কিছু করতে পেরেছে বলে আমি কি কখনো তার অন্তরের বিচার করে ফেলেছি?",
+      "আমার বাইরের যত্ন যদি ফিকে হয়ে এসে থাকে, তাহলে অন্তরে এত দিন কী চলছিল?"
+    ],
+    "lessonEn": "Honour what Allah has made a sign of His religion, and give it better than the least that will do, for that care shows what your heart holds.",
+    "lessonBn": "আল্লাহ যা তাঁর দ্বীনের নিদর্শন বানিয়েছেন তাকে সম্মান করুন, আর কোনোমতে দায় সারার চেয়ে ভালোটা দিন। এই যত্নেই ধরা পড়ে আপনার অন্তরে কী আছে।"
   }
 };
 
