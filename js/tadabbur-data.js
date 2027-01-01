@@ -77561,6 +77561,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you run from a reminder, stop and see what it is. A call to good may startle you at first, yet it comes to guard you, not to hunt you.",
     "lessonBn": "উপদেশ থেকে পালানোর আগে একবার থেমে দেখুন, জিনিসটা কী। ভালোর ডাক প্রথমে চমকে দিতে পারে, কিন্তু সে আসে আপনাকে বাঁচাতে, শিকার করতে নয়।"
+  },
+  "57:14": {
+    "reflectionEn": "They call across a wall, out of the dark: were we not with you? And they are told yes. That one word unsettles me. Nobody denies the rows they stood in or the fasts they kept beside others. The answer only goes on to what was happening inside: you put your own selves to trial, you waited, you doubted, wishes deceived you, until Allah's command came. Much of that could have been mended on any ordinary day. I cannot use this verse to look into someone else's heart; only Allah sees there. I can let it look into mine. What am I putting off? Which doubt have I never taken to anyone? And which of my hopes has no deed standing under it?",
+    "reflectionBn": "দেয়ালের ওপাশের অন্ধকার থেকে ডাক আসে: আমরা কি তোমাদের সঙ্গে ছিলাম না? জবাব আসে, হ্যাঁ, ছিলে। এই একটি শব্দই আমাকে নাড়িয়ে দেয়। তারা যে একই কাতারে দাঁড়িয়েছিল, একই সঙ্গে রোজা রেখেছিল, কেউ তা অস্বীকার করে না। জবাবটা শুধু ভেতরের খবরটুকু জানায়: তোমরা নিজেরাই নিজেদের বিপদে ফেলেছ, অপেক্ষায় থেকেছ, সন্দেহ করেছ, মনগড়া আশা তোমাদের ভুলিয়ে রেখেছে, শেষে আল্লাহর হুকুম এসে গেছে। এর অনেকটাই তো যেকোনো সাধারণ দিনে শুধরে নেওয়া যেত। এ আয়াত হাতে নিয়ে আমি অন্যের অন্তরে উঁকি দিতে পারি না, সেখানে দেখেন কেবল আল্লাহ। তবে নিজের অন্তরটা এর সামনে মেলে ধরতে পারি। কোন কাজটা আমি কেবল পিছিয়ে দিচ্ছি? কোন সন্দেহের কথা আজও কাউকে বলিনি? আর আমার কোন আশার নিচে কোনো আমলই নেই?",
+    "pointsEn": [
+      "If everyone who prays beside me were taken away for a month, what would be left of my worship?",
+      "What have I been meaning to repent of later, and what exactly am I waiting for?",
+      "Is there a doubt I carry quietly that I could take this week to someone with knowledge?",
+      "When I tell myself that Allah will forgive me, am I turning back to Him as I say it, or excusing myself from turning back?",
+      "Do I remember my good deeds more easily than the wrongs I have not yet put right?"
+    ],
+    "pointsBn": [
+      "আমার পাশে যাঁরা নামাজ পড়েন, এক মাসের জন্য তাঁরা কেউ না থাকলে আমার ইবাদতের কতটুকু টিকে থাকবে?",
+      "কোন গুনাহ থেকে 'পরে' তওবা করব বলে রেখে দিয়েছি? ঠিক কিসের অপেক্ষায় আছি?",
+      "মনে চেপে রাখা এমন কোনো সন্দেহ কি আছে, যা এ সপ্তাহেই কোনো আলেমের কাছে নিয়ে যেতে পারি?",
+      "'আল্লাহ মাফ করে দেবেন' কথাটা যখন নিজেকে বলি, তখন কি তাঁর দিকে ফিরছি, নাকি না ফেরার অজুহাত খুঁজছি?",
+      "যে অন্যায়গুলো এখনো শুধরাইনি, তার চেয়ে নিজের নেক কাজগুলোই কি আমার বেশি মনে পড়ে?"
+    ],
+    "lessonEn": "Being among believers is a gift, but it cannot believe for you. Stop postponing, face your doubts, and turn back to Allah before His command comes.",
+    "lessonBn": "মু'মিনদের সঙ্গে থাকা বড় নেয়ামত, কিন্তু সঙ্গ আপনার হয়ে ঈমান আনতে পারে না। আর দেরি নয়। সন্দেহের মুখোমুখি হোন, আর আল্লাহর হুকুম আসার আগেই তাঁর দিকে ফিরুন।"
   }
 };
 

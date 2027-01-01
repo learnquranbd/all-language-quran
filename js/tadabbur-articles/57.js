@@ -1335,6 +1335,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "57:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "Calling From the Dark Side",
+          "bn": "অন্ধকার পাশ থেকে ডাক"
+        },
+        "p": [
+          {
+            "en": "Yunadunahum a-lam nakun ma'akum: they call out to them, were we not with you? 57:13 ended with a wall and a door in it; this verse opens with voices across it. At-Tabari says the hypocrites call to the believers once the wall has parted them, when they are left in darkness and punishment and the believers have come to be in the Garden. Al-Baghawi has them call from behind the wall, in the dark. As-Sa'di listens to the tone: they say it pleading, and asking for mercy.",
+            "bn": "ইউনাদূনাহুম আলাম নাকুম মা'আকুম: তারা ওদের ডেকে বলবে, আমরা কি তোমাদের সঙ্গে ছিলাম না? ৫৭:১৩ শেষ হয়েছিল এক দেয়াল আর তার দরজায়। এ আয়াত শুরু হয় সেই দেয়ালের এপার-ওপার কথা দিয়ে। তাবারী বলেন, দেয়াল দুই দলকে আলাদা করে দেওয়ার পর মুনাফিকরা মু'মিনদের ডাকবে। তারা তখন পড়ে আছে অন্ধকার আর আযাবে, মু'মিনরা পৌঁছে গেছে জান্নাতে। বাগাভীর বর্ণনায় ডাকটা আসে দেয়ালের পেছন থেকে, অন্ধকারের ভেতর থেকে। সা'দী শোনেন গলার সুর: তারা বলবে কাকুতি-মিনতি করে, দয়া চেয়ে।"
+          },
+          {
+            "en": "The question is three words long, and the believers' answer takes up the rest of the verse. It begins with a yes. Then come four things the callers did or let happen, then a limit in time, until the command of Allah came, and then one more deception. The same three words are spoken in this world in 4:141, when a victory has come and there are spoils to share; that verse has its own reflection. Here nothing is left to share, and the question gets a full reply.",
+            "bn": "প্রশ্নটা মাত্র তিন শব্দের। আয়াতের বাকি প্রায় সবটাই মু'মিনদের জবাব। জবাব শুরু হয় 'হ্যাঁ' দিয়ে। এরপর আসে চারটি কথা, যা তারা নিজেরা করেছে বা নিজেদের সঙ্গে ঘটতে দিয়েছে। তারপর সময়ের একটা সীমা, আল্লাহর হুকুম আসা পর্যন্ত। সবশেষে আরও এক ধোঁকার কথা। ঠিক এই তিনটি শব্দ দুনিয়াতেও উচ্চারিত হয়েছে ৪:১৪১ আয়াতে, যখন বিজয় এসেছে আর গনীমত ভাগ হওয়ার কথা। সে আলোচনা ওই আয়াতের লেখায় আছে। এখানে ভাগ করার মতো কিছু আর বাকি নেই, তবে প্রশ্নটা এবার পুরো জবাব পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Say They Shared",
+          "bn": "একসঙ্গে কী কী করেছিল"
+        },
+        "p": [
+          {
+            "en": "With you in what? The verse does not say, and the commentators fill in the plea. Ibn Kathir's list is the longest: in the life of the world we attended the Friday prayers with you, prayed with you in congregation, stood with you at 'Arafat, went out with you on campaigns and carried out the other duties with you. Al-Qurtubi has them say that they prayed, fought and acted as the believers did. As-Sa'di puts the creed before all of these: we used to say la ilaha illa Allah.",
+            "bn": "কোন ব্যাপারে সঙ্গে ছিল? আয়াত তা বলে না, তাফসীরকারেরা কথাটা পূর্ণ করেন। সবচেয়ে লম্বা তালিকা ইবন কাসীরের: দুনিয়ার জীবনে আমরা তোমাদের সঙ্গে জুমায় গেছি, জামাতে নামাজ পড়েছি, আরাফাতে দাঁড়িয়েছি, অভিযানে বেরিয়েছি, অন্য সব দায়িত্বও পালন করেছি। কুরতুবীর ভাষায় তারা বলবে, তোমাদের মতোই নামাজ পড়েছি, যুদ্ধে গেছি, তোমরা যা করতে আমরাও তা-ই করেছি। সা'দী সবকিছুর আগে রাখেন কালিমার কথা: আমরা তো লা ইলাহা ইল্লাল্লাহ বলতাম।"
+          },
+          {
+            "en": "At-Tabari adds the ties of ordinary life. We prayed and fasted, they say, and we married among you and inherited from one another. He brings a report from Mujahid in the same vein: the hypocrites were with the believers in life, marrying among them, visiting them and keeping company with them, and they were with them in death too. So the plea is built from facts. They had shared rows, journeys and households.",
+            "bn": "তাবারী এর সঙ্গে জুড়ে দেন রোজকার জীবনের সম্পর্ক। তারা বলবে, আমরা নামাজ পড়েছি, রোজা রেখেছি, তোমাদের সঙ্গে বিয়েশাদি করেছি, একে অন্যের ওয়ারিশ হয়েছি। একই ধরনের কথা তিনি মুজাহিদ থেকেও আনেন: জীবিত অবস্থায় মুনাফিকরা মু'মিনদের সঙ্গেই ছিল, তাদের মধ্যে বিয়ে করত, আসা-যাওয়া করত, মিলেমিশে থাকত, আর মরণেও ছিল তাদেরই সঙ্গে। কাজেই তাদের আবেদন দাঁড়িয়ে আছে সত্য ঘটনার উপর। কাতার, সফর, সংসার, সবই ছিল পাশাপাশি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Yes Before the But",
+          "bn": "আগে 'হ্যাঁ', তারপর 'কিন্তু'"
+        },
+        "p": [
+          {
+            "en": "Qalu bala: they will say, yes. The believers do not dispute the shared past; they say what was missing from it. Al-Qurtubi and the Muyassar both complete the yes with one qualification: you were with us outwardly. As-Sa'di explains that their deeds looked like the believers' deeds but had no faith in them and no true, sound intention. Ibn Kathir says they were present with bodies that carried no intention and with no hearts beside them, in bewilderment and doubt, showing themselves to people and remembering Allah only a little.",
+            "bn": "কালূ বালা: তারা বলবে, হ্যাঁ। একসঙ্গে কাটানো অতীতটা মু'মিনরা অস্বীকার করে না। তারা শুধু বলে দেয়, তাতে কী ছিল না। কুরতুবী ও মুয়াসসার দুজনেই এই 'হ্যাঁ'-র সঙ্গে একটা শর্ত জুড়ে দেন: তোমরা আমাদের সঙ্গে ছিলে বাইরে বাইরে। সা'দী বোঝান, তাদের আমল দেখতে মু'মিনদের আমলের মতোই ছিল, কিন্তু ভেতরে ঈমান ছিল না, খাঁটি ও সৎ নিয়তও ছিল না। ইবন কাসীরের কথায়, হাজির ছিল কেবল শরীর। তাতে নিয়ত ছিল না, সঙ্গে অন্তরও ছিল না। তারা ছিল দিশেহারা আর সন্দিহান, লোক দেখাত, আল্লাহকে স্মরণ করত সামান্যই।"
+          },
+          {
+            "en": "Ibn Kathir then meets a question a careful reader may ask. In 74:38 to 74:47 the people of the right ask the wrongdoers what brought them into Saqar, and the wrongdoers list the causes themselves. Yet in this verse the believers already know the causes and name them. He sees no conflict in this. The question in Surah al-Muddaththir, he says, comes from them as reproach and rebuke. On that reading it is not asked for want of an answer. That question has its own reflection, at 74:42.",
+            "bn": "মনোযোগী পাঠকের মনে একটা প্রশ্ন জাগতে পারে, ইবন কাসীর নিজেই তা তুলে ধরেন। ৭৪:৩৮ থেকে ৭৪:৪৭ আয়াতে ডান দিকের লোকেরা অপরাধীদের জিজ্ঞেস করে, কী তোমাদের সাকারে নিয়ে এল? কারণগুলো তখন অপরাধীরাই বলে। অথচ এ আয়াতে মু'মিনরা কারণগুলো আগে থেকেই জানে, এক এক করে বলেও দেয়। তাঁর মতে এতে কোনো বিরোধ নেই। সূরা মুদ্দাসসিরের প্রশ্নটা তিরস্কার আর ভর্ৎসনার। এভাবে পড়লে উত্তর জানা নেই বলে প্রশ্নটা করা হয়নি। সেই প্রশ্নের নিজস্ব আলোচনা আছে ৭৪:৪২-এর লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Against Their Own Selves",
+          "bn": "নিজের হাতে নিজের ক্ষতি"
+        },
+        "p": [
+          {
+            "en": "Wa lakinnakum fatantum anfusakum: but you put your own selves to trial. At-Tabari reads this fitna as hypocrisy, you became hypocrites, and supports it with Mujahid's one-word gloss. In al-Qurtubi, Mujahid's explanation is fuller: you destroyed your selves through hypocrisy. Al-Qurtubi also passes on Abu Sinan's view, that it was through sins, and another that it was through desires and pleasures. Ibn Kathir gives the reading of some of the early generations, who put pleasures, sins and desires together.",
+            "bn": "ওয়ালাকিন্নাকুম ফাতানতুম আনফুসাকুম: কিন্তু তোমরা নিজেরাই নিজেদের ফিতনায় ফেলেছ। তাবারীর মতে এ ফিতনা হলো নিফাক, অর্থাৎ তোমরা মুনাফিক হয়ে গিয়েছিলে। এর পক্ষে তিনি মুজাহিদের এক শব্দের ব্যাখ্যা আনেন। কুরতুবীর কাছে মুজাহিদের কথাটা আরেকটু খোলা: নিফাক দিয়ে তোমরা নিজেদের ধ্বংস করেছ। কুরতুবী আবু সিনানের মতও জানান, ধ্বংসটা এসেছে গুনাহের পথে। আরেক মতে তা এসেছে কামনা আর ভোগের পথে। ইবন কাসীর সালাফদের কারও কারও ব্যাখ্যা দেন, তাঁরা ভোগ, গুনাহ আর কামনাকে একসঙ্গে ধরেন।"
+          },
+          {
+            "en": "Al-Baghawi gathers the readings into one sentence. You destroyed your selves with hypocrisy and disbelief, he says, and you used them in sins and desires, and all of it is fitna. What the glosses share is the object of the verb. The ones who did the harm and the ones who were harmed are the same people. A deceiver will be named before the verse ends, but the list does not start with him. It starts with what they did to themselves.",
+            "bn": "বাগাভী সব ব্যাখ্যাকে এক বাক্যে জড়ো করেন: তোমরা নিফাক ও কুফর দিয়ে নিজেদের ধ্বংস করেছ, নিজেদের লাগিয়েছ গুনাহ আর কামনার কাজে, আর এর সবটাই ফিতনা। ব্যাখ্যাগুলো এক জায়গায় এসে মেলে: ক্ষতি যারা করেছে আর ক্ষতি যাদের হয়েছে, তারা একই মানুষ। আয়াত শেষ হওয়ার আগে এক ধোঁকাবাজের কথা আসবে ঠিকই, কিন্তু তালিকা তাকে দিয়ে শুরু হয় না। শুরু হয় তারা নিজেদের সঙ্গে নিজেরা কী করেছে, তা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting, but for What?",
+          "bn": "কিসের অপেক্ষায় ছিল তারা"
+        },
+        "p": [
+          {
+            "en": "Wa tarabbastum: and you waited. The verb has no object here, and two kinds of answer are given. In the first, they were putting something off. At-Tabari says they delayed believing and held back from affirming Allah and His Messenger, and he brings Ibn Zayd for it. Ibn Kathir says they postponed repentance from one time to the next. Al-Baghawi names both, faith and repentance. On this reading nothing was ever refused aloud. It was only moved to later.",
+            "bn": "ওয়া তারাব্বাসতুম: আর তোমরা অপেক্ষায় থেকেছ। কিসের অপেক্ষা, ক্রিয়াটি এখানে তা বলে না। উত্তর পাওয়া যায় দুই ধরনের। প্রথম উত্তরে, তারা কিছু একটা পিছিয়ে দিচ্ছিল। তাবারী বলেন, তারা ঈমান আনতে দেরি করেছে, আল্লাহ ও তাঁর রাসূলকে মেনে নেওয়া ঠেকিয়ে রেখেছে। এর পক্ষে তিনি ইবন যায়দের কথা আনেন। ইবন কাসীর বলেন, তারা তওবাকে এক সময় থেকে আরেক সময়ে ঠেলে দিয়েছে। বাগাভী ঈমান আর তওবা দুটোরই নাম নেন। এভাবে পড়লে তারা মুখ ফুটে কখনো 'না' বলেনি। বলেছে শুধু 'পরে'।"
+          },
+          {
+            "en": "In the second, they were watching for harm to come to others. Al-Qurtubi puts this first, and the Muyassar chooses it: you awaited death for the Prophet ﷺ and turns of misfortune for the believers. Al-Baghawi reports from Muqatil that they awaited a death and said, he will soon die and we shall have rest from him. Qatada says they waited against the truth and its people. Al-Qurtubi keeps the delayed repentance as another view. The verb itself is discussed in the reflection on 9:52.",
+            "bn": "দ্বিতীয় উত্তরে, তারা চোখ রেখেছিল অন্যের ক্ষতির দিকে। কুরতুবী এ মতটিই আগে আনেন, মুয়াসসার এটিই বেছে নেয়: তোমরা অপেক্ষায় ছিলে নবী ﷺ-এর মৃত্যুর, আর মু'মিনদের উপর দুর্দিন নেমে আসার। বাগাভী মুকাতিল থেকে জানান, তারা মৃত্যুর অপেক্ষায় থেকে বলত, শিগগিরই তিনি মারা যাবেন, আমরাও রেহাই পাব। কাতাদা বলেন, তাদের অপেক্ষা ছিল সত্য ও সত্যের লোকদের বিরুদ্ধে। তওবা পিছিয়ে দেওয়ার মতটিও কুরতুবী আরেক মত হিসেবে রেখে দেন। ক্রিয়াটির নিজস্ব আলোচনা আছে ৯:৫২-এর লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Doubt First, Then Wishes",
+          "bn": "আগে সন্দেহ, পরে মনগড়া আশা"
+        },
+        "p": [
+          {
+            "en": "Wa-rtabtum: and you doubted. At-Tabari says the doubt was about the oneness of Allah and the prophethood of Muhammad ﷺ, and al-Qurtubi says the same. At-Tabari also brings Qatada, who says they were in doubt about Allah. Ibn Kathir and the Muyassar name the raising after death. Al-Baghawi names his prophethood ﷺ and his warnings. As-Sa'di leaves it wide: you doubted the report of Allah, which does not admit of doubt. An unwanted thought taken to someone with knowledge is another matter; the reflection on 57:3 speaks of that.",
+            "bn": "ওয়ারতাবতুম: আর তোমরা সন্দেহ করেছ। তাবারীর মতে সন্দেহ ছিল আল্লাহর একত্ব আর মুহাম্মাদ ﷺ-এর নবুওয়াত নিয়ে, কুরতুবীও তা-ই বলেন। তাবারী কাতাদার কথাও আনেন, তারা আল্লাহর ব্যাপারেই সন্দেহে ছিল। ইবন কাসীর ও মুয়াসসার বলেন মৃত্যুর পর আবার জীবিত হওয়ার কথা। বাগাভী বলেন নবী ﷺ-এর নবুওয়াত আর তাঁর সতর্কবাণীর কথা। সা'দী কথাটা খোলা রাখেন: তোমরা আল্লাহর দেওয়া খবরে সন্দেহ করেছ, যে খবরে সন্দেহ চলে না। তবে না চাইতেই মনে যে খটকা আসে, আর মানুষ যা নিয়ে জ্ঞানী কারও কাছে যায়, তার কথা আলাদা। তা নিয়ে কথা আছে ৫৭:৩-এর লেখায়।"
+          },
+          {
+            "en": "Wa gharratkumu al-amani: and wishes deceived you. At-Tabari says the wishes of their own souls tricked them and turned them from the path of Allah. Which wishes? Al-Baghawi answers, falsehoods, and the misfortunes they hoped would fall on the believers. Al-Qurtubi lists several views: falsehoods, long hope, the wish to see the believers weakened, the tricks of Satan according to Qatada, and this world according to Ibn 'Abbas (RA). As-Sa'di describes a wish with nothing beneath it: you hoped to reach what the believers reach, while you had no certainty.",
+            "bn": "ওয়া গাররাতকুমুল আমানী: আর মনগড়া আশা তোমাদের ধোঁকা দিয়েছে। তাবারী বলেন, নিজেদের মনের আশাই তাদের ভুলিয়েছে, আল্লাহর পথ থেকে সরিয়ে দিয়েছে। কোন আশা? বাগাভীর উত্তর, যত বাতিল কথা, আর মু'মিনদের উপর দুর্দিন নেমে আসার কামনা। কুরতুবী কয়েকটি মত দেন: বাতিল কথা, লম্বা আশা, মু'মিনদের দুর্বল দেখার ইচ্ছা, কাতাদার মতে শয়তানের ছলনা, আর ইবন আব্বাস (রাঃ)-এর মতে এই দুনিয়া। সা'দী দেখান এমন এক আশা, যার নিচে মাটি নেই: মু'মিনরা যা পায় তোমরাও তা পেতে চেয়েছ, অথচ তোমাদের মনে ইয়াকীন ছিল না।"
+          },
+          {
+            "en": "One of these wishes sounds almost pious. Ibn Kathir explains the phrase as their saying, we will be forgiven, and al-Qurtubi has the same from Abu Sinan. Al-Qurtubi follows it with a saying of Bilal ibn Sa'd: to remember your good deeds and forget your bad ones is a delusion. This is no reproach to hope in Allah's mercy. Beside the readings above, the trouble is speaking of forgiveness while putting off repentance. Hope in His mercy, held honestly, brings a person back to Him.",
+            "bn": "এর মধ্যে একটি আশা শুনতে প্রায় নেককার মানুষের কথার মতো। ইবন কাসীরের ব্যাখ্যায় তারা বলত, আমাদের তো মাফ করে দেওয়া হবে। কুরতুবী একই কথা আনেন আবু সিনান থেকে। এরপর তিনি বিলাল ইবন সা'দের একটি উক্তি দেন: নিজের নেক কাজ মনে রাখা আর গুনাহ ভুলে যাওয়া এক ধোঁকা। এটা আল্লাহর রহমতের আশা করার বিরুদ্ধে কোনো কথা নয়। উপরের ব্যাখ্যাগুলোর পাশে রাখলে বোঝা যায় সমস্যাটা কোথায়: মুখে মাফ পাওয়ার কথা, আর ওদিকে তওবা কেবল পিছিয়ে যাচ্ছে। সৎ মনে তাঁর রহমতের আশা করলে সে আশা মানুষকে তাঁর কাছেই ফিরিয়ে আনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Until the Command Arrived",
+          "bn": "যতক্ষণ না হুকুম এসে গেল"
+        },
+        "p": [
+          {
+            "en": "Hatta ja'a amru Allah: until the command of Allah came. Ibn Kathir, al-Baghawi, as-Sa'di and the Muyassar all take the command as death, and at-Tabari as Allah's decree of their deaths, which swept them away. Al-Qurtubi also gives death first. He then records another view, that it is Allah's help to His Prophet ﷺ, and Qatada's, that it is their being cast into the Fire. As-Sa'di adds that it came to them while they were still in that same blameworthy state.",
+            "bn": "হাত্তা জাআ আমরুল্লাহ: শেষ পর্যন্ত আল্লাহর হুকুম এসে গেল। ইবন কাসীর, বাগাভী, সা'দী ও মুয়াসসার, সবার মতে এ হুকুম মৃত্যু। তাবারী বলেন, তাদের মৃত্যুর ব্যাপারে আল্লাহর ফয়সালা, যা এসে তাদের উপড়ে নিয়ে গেছে। কুরতুবীও মৃত্যুর কথাই আগে বলেন। তারপর আরেক মত জানান, এ হলো নবী ﷺ-এর জন্য আল্লাহর সাহায্য। আর কাতাদার মতে এ হলো তাদের আগুনে নিক্ষেপ করা। সা'দী যোগ করেন, মৃত্যু যখন এল, তারা তখনো সেই নিন্দনীয় অবস্থাতেই ছিল।"
+          },
+          {
+            "en": "Al-Qurtubi closes his comment with two reports of the Prophet ﷺ drawing lines to show a person's hopes and his death. He names no collector for either. One, from Ibn 'Abbas (RA), is only mentioned here. The other, from Ibn Mas'ud (RA), matches a narration in Sahih al-Bukhari (6417), and its wording is in the reflection on 15:3. Al-Bukhari follows it with a shorter one from Anas ibn Malik (RA), which none of the commentaries read here attaches to this verse.",
+            "bn": "কুরতুবী তাঁর আলোচনা শেষ করেন দুটি বর্ণনা দিয়ে। দুটিতেই নবী ﷺ রেখা এঁকে মানুষের আশা আর মৃত্যু বুঝিয়েছেন। কোন সংকলনে এগুলো আছে, কুরতুবী তা বলেন না। ইবন আব্বাস (রাঃ)-এর বর্ণনাটির কথা এখানে শুধু উল্লেখ করা হলো। ইবন মাসউদ (রাঃ)-এর বর্ণনাটি সহীহ বুখারীর একটি হাদীসের (৬৪১৭) সঙ্গে মেলে, তার ভাষা আছে ১৫:৩-এর লেখায়। বুখারী ওই হাদীসের ঠিক পরেই একই বিষয়ে আরেকটি ছোট হাদীস আনেন, আনাস ইবন মালিক (রাঃ) থেকে। এখানে পড়া কোনো তাফসীর এই ছোট হাদীসটিকে এ আয়াতের সঙ্গে জোড়ে না।"
+          },
+          {
+            "en": "It reads (Sahih al-Bukhari 6418): \"Narrated Anas bin Malik: The Prophet (ﷺ) drew a few lines and said, 'This is (man's) hope, and this is the instant of his death, and while he is in this state (of hope), the nearer line (death) comes to Him.'\" The drawing is about every human being, and it accuses nobody. Nobody plans to die unready. The eye stays on the farther line, and the nearer line arrives.",
+            "bn": "হাদীসটি এই (সহীহ বুখারী ৬৪১৮): \"আনাস ইবন মালিক (রাঃ) থেকে বর্ণিত, নবী ﷺ কয়েকটি রেখা আঁকলেন। তারপর বললেন, 'এটা হলো আশা, আর এটা তার মৃত্যুক্ষণ। সে এই অবস্থাতেই থাকে, এমন সময় কাছের রেখাটি তার কাছে এসে পড়ে।'\" (আমাদের অনুবাদ) এ ছবি সব মানুষের, এতে কারও বিরুদ্ধে অভিযোগ নেই। অপ্রস্তুত অবস্থায় মরার পরিকল্পনা কেউ করে না। চোখ থাকে দূরের রেখায়, ততক্ষণে কাছের রেখাটি এসে পৌঁছে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Root Heard Three Times",
+          "bn": "এক ধাতু, তিনবার ধোঁকা"
+        },
+        "p": [
+          {
+            "en": "Wa gharrakum bi-llahi al-gharur: and the Deceiver deceived you about Allah. The verb that had wishes as its subject returns, and now its subject is al-gharur, a name made from the same root. At-Tabari explains it as Satan and brings Mujahid, Qatada and Ibn Zayd for that; al-Qurtubi has it from 'Ikrimah, and from ad-Dahhak another answer, this world. Al-Qurtubi adds that the form of the word is an intensive one, for the abundance of the deceiving. The same name stands in 31:33 and in 35:5, where its form is discussed.",
+            "bn": "ওয়া গাররাকুম বিল্লাহিল গারূর: আর মহা ধোঁকাবাজ আল্লাহর ব্যাপারে তোমাদের ধোঁকা দিয়েছে। একটু আগে যে ক্রিয়ার কর্তা ছিল মনগড়া আশা, সেটিই ফিরে এল। এবার কর্তা আল-গারূর, নামটাও একই ধাতু থেকে গড়া। তাবারীর ব্যাখ্যায় সে শয়তান, এর পক্ষে তিনি মুজাহিদ, কাতাদা ও ইবন যায়দের কথা আনেন। কুরতুবী একই কথা পান ইকরিমা থেকে, আর দাহহাক থেকে পান অন্য উত্তর: এই দুনিয়া। কুরতুবী আরও বলেন, শব্দটির গড়নে আধিক্যের অর্থ আছে, কারণ তার ধোঁকা অনেক। এ নাম ৩১:৩৩ ও ৩৫:৫ আয়াতেও আছে। ৩৫:৫-এর লেখায় শব্দটির গড়ন নিয়ে আলোচনা পাবেন।"
+          },
+          {
+            "en": "What did he tell them about Allah? At-Tabari says he made them hope to be saved from His punishment and to be safe from His torment. As-Sa'di describes how the trust grew: Satan made disbelief and doubt look attractive, and they settled down with him, relied on his promise and believed his report. Beside his gloss on doubt the contrast is sharp: they doubted Allah's report and believed the deceiver's. Qatada says they stayed in that deception until Allah cast them into the Fire.",
+            "bn": "আল্লাহর ব্যাপারে সে তাদের কী বুঝিয়েছিল? তাবারী বলেন, সে তাদের লোভ দেখিয়েছে যে আল্লাহর শাস্তি থেকে তারা বেঁচে যাবে, তাঁর আযাব থেকে নিরাপদ থাকবে। এই ভরসা কীভাবে জন্মাল, সা'দী তা দেখান। শয়তান কুফর আর সন্দেহকে তাদের চোখে সুন্দর করে তুলেছে। তারা তাকে নিয়ে নিশ্চিন্ত হয়েছে, তার ওয়াদায় ভরসা করেছে, তার খবর সত্য বলে মেনেছে। সন্দেহ নিয়ে তাঁর আগের কথার পাশে রাখলে বৈপরীত্যটা তীব্র: তারা সন্দেহ করেছে আল্লাহর খবরে, আর বিশ্বাস করেছে ধোঁকাবাজের খবর। কাতাদা বলেন, আল্লাহ তাদের আগুনে নিক্ষেপ করা পর্যন্ত তারা সেই ধোঁকাতেই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held Up to Myself Alone",
+          "bn": "আয়নাটা শুধু নিজের দিকে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a conversation on the Day of Resurrection, after Allah Himself has separated the two groups. It names no living person, and it licenses nothing against anyone. It gives nobody the right to call another person, a family or a community hypocrites, to guess at the intention behind someone's prayer, or to push anyone out of a row. The believers in the scene speak when the hidden has already been made plain. We live before that Day, and we see only what is outward.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াতে আছে কিয়ামতের দিনের এক কথোপকথন, আল্লাহ নিজে দুই দলকে আলাদা করে দেওয়ার পরের। আয়াতটি কোনো জীবিত মানুষের নাম নেয় না, কারও বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। কোনো মানুষ, পরিবার বা সম্প্রদায়কে মুনাফিক বলার অধিকার এখান থেকে কেউ পায় না। কারও নামাজের পেছনের নিয়ত আন্দাজ করার বা কাউকে কাতার থেকে সরিয়ে দেওয়ার অধিকারও নয়। দৃশ্যের মু'মিনরা কথা বলছে তখন, যখন গোপন সব কিছু প্রকাশ হয়ে গেছে। আমরা আছি সেই দিনের আগে, দেখি কেবল বাইরেরটুকু।"
+          },
+          {
+            "en": "Turned towards myself, the answer reads like a list of ordinary habits. I repent, but not this month. I have a question about my faith, and I have never asked anyone who could help. I remember what I gave and forget whom I hurt. I stand in the row and my mind is elsewhere. None of this tells me that I am one of the people in the verse, and it should not drive a worried believer to despair. It tells me where to begin, and all of it can still change today.",
+            "bn": "নিজের দিকে ফেরালে জবাবটা চেনা কিছু অভ্যাসের তালিকার মতো শোনায়। তওবা করব, তবে এ মাসে নয়। ঈমান নিয়ে মনে প্রশ্ন আছে, অথচ যিনি সাহায্য করতে পারতেন তাঁকে কখনো জিজ্ঞেস করিনি। কাকে কী দিয়েছি মনে আছে, কাকে কষ্ট দিয়েছি ভুলে গেছি। কাতারে দাঁড়াই, মন থাকে অন্য কোথাও। এর মানে এই নয় যে আমি আয়াতের ওই লোকদের একজন। চিন্তিত কোনো মু'মিনের এতে নিরাশ হওয়াও উচিত নয়। এটা শুধু দেখিয়ে দেয় কোথা থেকে শুরু করব, আর এর প্রতিটি আজও বদলানো যায়।"
+          },
+          {
+            "en": "Company still matters. The verse blames no one for praying beside believers; it asks that the heart come along with the body. So keep the row, and bring to it one true intention; keep the good friend, and let him know the doubt that troubles you. 57:15 goes on to say what can no longer be given on that Day, and 57:16 asks the believers whether the time has not come for their hearts to soften. Between the two, the reader still has time.",
+            "bn": "সঙ্গের দাম তবু আছে। মু'মিনদের পাশে নামাজ পড়ার জন্য আয়াত কাউকে দোষ দেয় না। আয়াতের চাওয়া শুধু এটুকু, শরীরের সঙ্গে অন্তরও আসুক। তাই কাতার ছাড়বেন না, তবে সেখানে একটা খাঁটি নিয়ত নিয়ে দাঁড়ান। ভালো বন্ধুকে ধরে রাখুন, যে সন্দেহ কষ্ট দিচ্ছে তা তাকে খুলে বলুন। সেদিন আর কী দেওয়ার সুযোগ থাকবে না, তা বলে ৫৭:১৫। আর ৫৭:১৬ মু'মিনদের জিজ্ঞেস করে, তাদের অন্তর নরম হওয়ার সময় কি এখনো আসেনি? এ দুইয়ের মাঝখানে পাঠকের হাতে এখনো সময় আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "57:15": {
     "sections": [
       {
