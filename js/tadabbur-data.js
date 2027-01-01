@@ -72803,6 +72803,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah swore by the witness and the witnessed and left both unnamed. Spend today as someone who is seen, and when you are the one who saw, tell the truth.",
     "lessonBn": "আল্লাহ সাক্ষীর আর যার সাক্ষ্য দেওয়া হয় তার শপথ করেছেন, কিন্তু কারও নাম বলেননি। আজকের দিনটা কাটান এ কথা মনে রেখে যে আপনাকে দেখা হচ্ছে। আর যখন আপনি নিজে দেখেছেন, তখন সত্যটাই বলুন।"
+  },
+  "4:162": {
+    "reflectionEn": "A long list of wrongs has just been read out, and the next word is but. Not all of them were like that. Some had gone deep into what they were taught, and the depth did not make them proud. It made them ready: when the truth came again, through someone outside their own people, they recognised it and believed. Then the verse shows what such knowledge looks like from outside. They keep the prayer. They give what is due. They live as people who will meet Allah. So the verse hands me two questions. When I speak of a group whose faults I know, do I remember to say but? And what I have learned over the years, has it gone down into roots, or is it only leaves?",
+    "reflectionBn": "এইমাত্র অন্যায়ের এক লম্বা তালিকা পড়ে শোনানো হলো। ঠিক তার পরের শব্দটাই হলো 'কিন্তু'। সবাই এমন ছিল না। তাদের মধ্যে কিছু মানুষ নিজেদের শেখা জ্ঞানের গভীরে গিয়েছিলেন, আর সেই গভীরতা তাঁদের অহংকারী করেনি, প্রস্তুত করেছে। সত্য যখন আবার এল, নিজেদের লোকের বাইরের একজনের মাধ্যমে, তাঁরা চিনে নিলেন, ঈমান আনলেন। এরপর আয়াত দেখায়, এমন জ্ঞান বাইরে থেকে দেখতে কেমন। তাঁরা নামায কায়েম করেন। যা দেওয়ার, তা দিয়ে দেন। আল্লাহর সামনে একদিন দাঁড়াতে হবে, এ কথা জেনেই দিন কাটান। আয়াতটি তাই আমার হাতে দুটো প্রশ্ন ধরিয়ে দেয়। যে দলের দোষ আমার জানা, তাদের কথা বলতে গিয়ে আমি কি 'কিন্তু' বলতে মনে রাখি? আর এত বছরে যা শিখলাম, তা কি শিকড় হয়ে নিচে নেমেছে, নাকি শুধু পাতা হয়েই আছে?",
+    "pointsEn": [
+      "Which group do I speak of as if all its people were the same, and whom among them have I left out?",
+      "What is one thing I have known for years that still has not changed what I do?",
+      "If the truth came to me from someone outside my own circle, what in me would resist it first?",
+      "Would a person watching my prayer and my giving this week guess what I believe about the Last Day?",
+      "Who taught me something true that I have never thanked, or never prayed for?"
+    ],
+    "pointsBn": [
+      "কোন দলের কথা আমি এমনভাবে বলি যেন তাদের সবাই একই রকম? তাদের মধ্যে কাদের কথা আমি বাদ দিয়ে গেছি?",
+      "এমন কোন কথা আমি বহু বছর ধরে জানি, অথচ আমার কাজে আজও তার কোনো ছাপ পড়েনি?",
+      "সত্য যদি আমার চেনা গণ্ডির বাইরের কারও কাছ থেকে আসে, আমার ভেতরের কোন জিনিসটা সবার আগে বাধা দেবে?",
+      "এ সপ্তাহে আমার নামায আর দান দেখে কেউ কি আঁচ করতে পারত, আখিরাত নিয়ে আমি কী বিশ্বাস করি?",
+      "কে আমাকে একটা সত্য কথা শিখিয়েছিলেন, অথচ তাঁকে কখনো ধন্যবাদ দিইনি, তাঁর জন্য দোয়াও করিনি?"
+    ],
+    "lessonEn": "Let what you know take root: believe the truth wherever it reaches you, keep the prayer, give what is due, and never speak of a whole people as if none among them were good.",
+    "lessonBn": "জ্ঞানকে শিকড় গাড়তে দিন। সত্য যেখান থেকেই আসুক, মেনে নিন, নামায কায়েম করুন, যা দেওয়ার তা দিন। আর কোনো জাতির কথা এমনভাবে বলবেন না, যেন তাদের মধ্যে ভালো কেউ নেই।"
   }
 };
 

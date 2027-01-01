@@ -14983,6 +14983,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:162": {
+    "sections": [
+      {
+        "h": {
+          "en": "The List Stops at But",
+          "bn": "তালিকা থামে একটি 'কিন্তু'-তে"
+        },
+        "p": [
+          {
+            "en": "From 4:153 the surah has been setting out charges against some of the People of the Book: a demand for a book brought down from the sky, a covenant broken, a slander, and then, in 4:160 and 4:161, wrongdoing, riba and wealth taken without right. 4:162 opens with lakin, but. At-Tabari calls it an exception made by Allah Himself, and he marks where the excepted passage begins: at the words of 4:153, the People of the Book ask you to bring down a book upon them from the sky.",
+            "bn": "৪:১৫৩ থেকে সূরাটি আহলে কিতাবের কিছু মানুষের বিরুদ্ধে একের পর এক অভিযোগ তুলে ধরছে। আকাশ থেকে কিতাব নামিয়ে আনার দাবি, ভাঙা অঙ্গীকার, অপবাদ। তারপর ৪:১৬০ ও ৪:১৬১ আয়াতে জুলুম, সুদ আর হক ছাড়া নেওয়া সম্পদ। ৪:১৬২ শুরু হয় লাকিন দিয়ে: কিন্তু। তাবারী একে বলেন আল্লাহর নিজের করা ব্যতিক্রম। কোন আলোচনা থেকে এই ব্যতিক্রম, তার শুরুটাও তিনি দেখিয়ে দেন। সেটা ৪:১৫৩ আয়াতের এই কথা: আহলে কিতাব আপনার কাছে চায়, আপনি যেন তাদের উপর আকাশ থেকে একটি কিতাব নামিয়ে আনেন।"
+          },
+          {
+            "en": "He then puts the sense into a sentence spoken to the believers: not all the People of the Book have the description I have given you. Al-Baghawi says nearly the same: not all of them are like this. As-Sa'di notices the order, that Allah mentioned the faults of the People of the Book and then mentioned those among them who are praised. The listener is corrected before he can draw the wrong conclusion.",
+            "bn": "এরপর তিনি কথাটার মর্ম মুমিনদের উদ্দেশে এক বাক্যে বলেন: তোমাদের কাছে যে বর্ণনা দিলাম, আহলে কিতাবের সবাই তেমন নয়। বাগাভীর কথাও প্রায় একই: তাদের সবাই এ রকম নয়। সা'দীর চোখে পড়ে ক্রমটা। আল্লাহ আহলে কিতাবের দোষের কথা বললেন, তারপর বললেন তাদের মধ্যকার প্রশংসিত মানুষদের কথা। শ্রোতা ভুল সিদ্ধান্তে পৌঁছানোর আগেই তাকে শুধরে দেওয়া হলো।"
+          },
+          {
+            "en": "Al-Qurtubi gives a setting for the word. The Jews, he writes, denied what 4:160 says and answered that these things had been forbidden from the beginning, that the Prophet ﷺ was making them lawful, and that they had not been forbidden because of any wrongdoing; then this verse came down. He names no narrator and gives no chain, so it stands here as his report only. Either way the verse does not argue back about food. It points to people of the same Book who knew it well and believed.",
+            "bn": "কুরতুবী শব্দটির একটি পটভূমি দেন। তিনি লেখেন, ৪:১৬০ আয়াতের কথা ইয়াহুদিরা মানতে চায়নি। তাদের জবাব ছিল, এসব জিনিস গোড়া থেকেই হারাম, আপনিই এগুলো হালাল করছেন, আমাদের কোনো জুলুমের কারণে এগুলো হারাম হয়নি। তখন এ আয়াত নাযিল হয়। তিনি কোনো বর্ণনাকারীর নাম দেননি, সনদও দেননি। তাই এখানে এটি কেবল তাঁর উল্লেখ হিসেবেই রইল। যা-ই হোক, আয়াতটি খাবার নিয়ে পাল্টা তর্কে নামে না। সে দেখিয়ে দেয় একই কিতাবের এমন মানুষদের, যাঁরা কিতাবটা ভালো করে জানতেন, আর ঈমান এনেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rooted, and Rooted in What",
+          "bn": "শিকড় কতটা, শিকড় কিসে"
+        },
+        "p": [
+          {
+            "en": "Ar-rasikhuna fi l-'ilmi minhum: those firm in knowledge among them. Al-Qurtubi defines rusukh as staying fixed, and the rasikh as one who has gone far into knowledge of the Book and stands firm in it. At-Tabari says what the knowledge is of: the rulings of Allah that His prophets brought, which these people mastered and whose truth they came to know. The phrase also stands in 3:7, and the reflection there follows the image of the planted mountain. Here one word is added to it, minhum, among them.",
+            "bn": "আর-রাসিখূনা ফিল ইলমি মিনহুম: তাদের মধ্যে যাঁরা জ্ঞানে পাকা। কুরতুবীর সংজ্ঞায় রুসূখ মানে স্থির থাকা। আর রাসিখ তিনি, যিনি কিতাবের জ্ঞানে বহু দূর গেছেন এবং তাতে অটল আছেন। জ্ঞানটা কিসের, সেটা বলেন তাবারী: আল্লাহর যেসব বিধান তাঁর নবীরা নিয়ে এসেছেন। এই মানুষগুলো তা ভালোভাবে আয়ত্ত করেছেন, তার সত্যতা চিনেছেন। কথাটা ৩:৭ আয়াতেও আছে, গেঁথে থাকা পাহাড়ের ছবিটা সেখানকার আলোচনাতেই পাবেন। এখানে তার সঙ্গে যোগ হয়েছে একটি শব্দ, মিনহুম: তাদের মধ্যে।"
+          },
+          {
+            "en": "Others look at the person more than the subject. Ibn Kathir has those who are steady in the religion, with a firm foot in beneficial knowledge. Al-Baghawi calls them people of insight who have reached far into knowledge. As-Sa'di moves the whole thing inward: knowledge settled in their hearts and certainty took root there, and it bore them a complete faith and then good deeds. His verb for this is to bear fruit, and the deeds he means are prayer and zakah.",
+            "bn": "অন্যরা বিষয়ের চেয়ে মানুষটার দিকে বেশি তাকান। ইবন কাসীরের ভাষায় তাঁরা দ্বীনে অবিচল, উপকারী জ্ঞানে তাঁদের পা শক্ত। বাগাভী তাঁদের বলেন অন্তর্দৃষ্টির মানুষ, জ্ঞানে যাঁরা অনেক গভীরে পৌঁছেছেন। সা'দী পুরো ব্যাপারটাকে নিয়ে যান ভেতরে। জ্ঞান তাঁদের অন্তরে থিতু হয়েছে, ইয়াকীন সেখানে শিকড় গেড়েছে, আর তাতে ফলেছে পরিপূর্ণ ঈমান, তারপর নেক আমল। এখানে তাঁর ক্রিয়াটাই ফল ধরার, আর আমল বলতে তিনি বোঝান নামায ও যাকাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names, and a Second Group",
+          "bn": "কিছু নাম, আর দ্বিতীয় দল"
+        },
+        "p": [
+          {
+            "en": "Who were they? Every list begins with Abdullah ibn Salam (RA). Ibn Kathir relays from Ibn Abbas (RA) that the verse came down about him, Tha'labah ibn Sa'yah, Asad and Zayd ibn Sa'yah, and Asad ibn Ubayd, who entered Islam. Ma'arif al-Qur'an names Abdullah ibn Salam, Usayd and Tha'labah. Al-Baghawi says Abdullah ibn Salam and his companions, from the Jewish scholars who accepted Islam; al-Qurtubi says Abdullah ibn Salam, Ka'b al-Ahbar and those like them. What Sa'd (RA) said about Abdullah ibn Salam is told in the reflection on 46:10.",
+            "bn": "তাঁরা কারা? যাঁরাই নাম দিয়েছেন, শুরু করেছেন আবদুল্লাহ ইবন সালাম (রাঃ)-কে দিয়ে। ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে উল্লেখ করেন, আয়াতটি নাযিল হয়েছে তাঁর সম্পর্কে, আর সা'লাবা ইবন সা'ইয়াহ, আসাদ ও যায়দ ইবন সা'ইয়াহ এবং আসাদ ইবন উবায়দ সম্পর্কে, যাঁরা ইসলামে এসেছিলেন। মাআরিফুল কুরআনে আছে আবদুল্লাহ ইবন সালাম, উসায়দ ও সা'লাবার নাম। বাগাভী বলেন, আবদুল্লাহ ইবন সালাম ও তাঁর সঙ্গীরা, ইয়াহুদি আলেমদের মধ্যে যাঁরা ইসলাম গ্রহণ করেছিলেন। কুরতুবী বলেন, আবদুল্লাহ ইবন সালাম, কা'ব আল-আহবার ও তাঁদের মতো মানুষেরা। আবদুল্লাহ ইবন সালাম সম্পর্কে সা'দ (রাঃ) কী বলেছিলেন, তা আছে ৪৬:১০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then wa-l-mu'minun, and the believers. Al-Baghawi and al-Qurtubi take these to be a second group, the Muhajirun and the Ansar. At-Tabari explains the word as believers in Allah and His messengers, and when he restates the verse he says the believers among them, which keeps the eye on the People of the Book. The abridged English Ibn Kathir reads the word as the well-grounded themselves. On the first view, scholars of an older Book and Companions of the Prophet ﷺ share one verb, yu'minun, they believe.",
+            "bn": "এরপর ওয়াল মু'মিনূন: আর মুমিনরা। বাগাভী ও কুরতুবীর মতে এঁরা দ্বিতীয় আরেক দল, মুহাজির ও আনসার। তাবারী শব্দটির ব্যাখ্যা করেন, আল্লাহ ও তাঁর রাসূলদের প্রতি যাঁরা ঈমান রাখেন। পরে আয়াতটা নিজের ভাষায় বলার সময় তিনি বলেন, তাদের মধ্যকার মুমিনরা। তাতে নজর আহলে কিতাবের দিকেই থাকে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে মুমিন বলতে জ্ঞানে পাকা ওই মানুষগুলোকেই ধরা হয়েছে। প্রথম মত ধরলে, আগের কিতাবের আলেম আর নবী ﷺ-এর সাহাবীরা একই ক্রিয়ার নিচে এসে দাঁড়ান: ইউ'মিনূন, তাঁরা ঈমান আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why They Needed No Sign",
+          "bn": "তাঁদের নিদর্শন লাগেনি কেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari ties the exception back to the demand that opened the passage. These people, he says, do not ask the Prophet ﷺ what the ignorant among them asked, a book sent down from the sky. They already knew, from what they had read in the Books of Allah and what their prophets had told them, that he was the Messenger of Allah and that following him was their duty. So they had no need to ask him for a miracle or a proof. What was rooted in their hearts had answered the question before it was raised.",
+            "bn": "যে দাবি দিয়ে আলোচনাটা শুরু হয়েছিল, তাবারী এই ব্যতিক্রমকে তার সঙ্গেই জুড়ে দেন। তিনি বলেন, তাদের মধ্যকার অজ্ঞরা নবী ﷺ-এর কাছে যা চেয়েছিল, আকাশ থেকে নামানো এক কিতাব, এই মানুষগুলো তা চান না। আল্লাহর কিতাবগুলো পড়ে আর নিজেদের নবীদের জানানো কথা থেকে তাঁরা আগেই জানতেন, তিনি আল্লাহর রাসূল, তাঁর অনুসরণ তাঁদের কর্তব্য। তাই তাঁর কাছে কোনো মু'জিযা বা প্রমাণ চাওয়ার দরকার তাঁদের ছিল না। প্রশ্ন ওঠার আগেই অন্তরে গেঁথে থাকা জ্ঞান তার জবাব দিয়ে রেখেছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes the same moment from the other end: when he came, they found in him the qualities their scriptures had told them to expect, and they believed. At-Tabari also carries a saying of Qatada, that Allah excepted a group of the People of the Book who believed in Allah, in what had been sent down to them and in what was sent down to His Prophet, and knew it to be the truth from their Lord. Qatada names no one. Learning had prepared them to recognise it.",
+            "bn": "মাআরিফুল কুরআন একই মুহূর্ত দেখায় অন্য দিক থেকে। তিনি যখন এলেন, তাঁদের কিতাবে যেসব গুণের কথা বলা ছিল, সেগুলো তাঁরা তাঁর মধ্যে পেলেন, আর ঈমান আনলেন। তাবারী কাতাদার একটি কথাও আনেন। আল্লাহ আহলে কিতাবের একটি দলকে আলাদা করেছেন, যাঁরা আল্লাহর প্রতি, নিজেদের উপর নাযিল হওয়া কিতাবের প্রতি আর আল্লাহর নবীর উপর নাযিল হওয়া কিতাবের প্রতি ঈমান রাখতেন, আর জানতেন যে এটা তাঁদের রবের কাছ থেকে আসা সত্য। কাতাদা কারও নাম নেননি। সত্যকে চিনে নেওয়ার জন্য বিদ্যাই তাঁদের তৈরি করে রেখেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word in Another Case",
+          "bn": "যে শব্দের রূপ আলাদা"
+        },
+        "p": [
+          {
+            "en": "In the middle of the row one word changes its ending. The others are in the form of a subject: ar-rasikhuna, al-mu'minuna, al-mu'tuna. But it says wa-l-muqimina s-salah, those who establish the prayer. Al-Baghawi says the Companions and the people of knowledge in general hold the form to be correct, and at-Tabari takes the way all Muslims have recited it, just as it is written, as the strongest proof that it is sound. What the commentators differ over is why Arabic puts it so.",
+            "bn": "সারির মাঝখানে একটি শব্দের শেষটা বদলে যায়। বাকিগুলো আছে কর্তার রূপে: আর-রাসিখূনা, আল-মু'মিনূনা, আল-মু'তূনা। কিন্তু এখানে বলা হয়েছে ওয়াল মুকীমীনাস সালাহ: যাঁরা নামায কায়েম করেন। বাগাভী বলেন, সাধারণভাবে সাহাবীগণ ও আলেমগণের মতে এই রূপটিই সঠিক। তাবারী বলেন, যেভাবে লেখা আছে ঠিক সেভাবেই সব মুসলিম এটি তিলাওয়াত করে এসেছেন, আর এটাই এর শুদ্ধতার সবচেয়ে বড় প্রমাণ। তাফসীরকারদের মতভেদ অন্য জায়গায়: আরবি ভাষায় শব্দটা এভাবে আসে কেন।"
+          },
+          {
+            "en": "The first answer is praise. Al-Qurtubi gives it from Sibawayh and al-Khalil: the word is lifted out of the row to honour it, as if to say, and I mean those who establish the prayer. An-Nahhas calls this the soundest thing said about it. At-Tabari reports the view from some grammarians of Kufa and Basra, who say the Arabs do this when a description grows long, then return to the first ending. Their example is 2:177, where the patient are set apart in the same way.",
+            "bn": "প্রথম জবাব: প্রশংসা। কুরতুবী এটি আনেন সীবাওয়াইহ ও খালীল থেকে। সম্মান জানাতে শব্দটিকে সারি থেকে আলাদা করে তুলে ধরা হয়েছে, যেন বলা হচ্ছে: আর আমি বলছি তাঁদের কথা, যাঁরা নামায কায়েম করেন। নাহহাসের মতে এ বিষয়ে যা কিছু বলা হয়েছে, তার মধ্যে এটিই সবচেয়ে সঠিক। তাবারী মতটি উল্লেখ করেন কুফা ও বসরার কিছু ব্যাকরণবিদের নামে। তাঁরা বলেন, কোনো বর্ণনা লম্বা হলে আরবরা এমন করে, পরে আবার প্রথম রূপে ফিরে আসে। তাঁদের উদাহরণ ২:১৭৭, যেখানে ধৈর্যশীলদের একইভাবে আলাদা করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels, or People at Prayer?",
+          "bn": "ফেরেশতা, নাকি নামাযী মানুষ?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not choose praise. The Arabs, he argues, break off to praise only once the sentence is complete, and here its completion, those We will give a great reward, has not yet come. He joins the word instead to what comes before it: they believe in what was sent down to you, in what was sent down before you, and in those who establish the prayer. Al-Kisa'i held this joining too. Al-Akhfash thought it far-fetched, since it makes people believe in those who pray.",
+            "bn": "তাবারী প্রশংসার মতটি বেছে নেননি। তাঁর যুক্তি, বাক্য পূর্ণ হওয়ার পরেই কেবল আরবরা এভাবে প্রশংসার জন্য থামে। অথচ এখানে বাক্যের পূর্ণতা, অর্থাৎ 'তাঁদেরকেই আমি মহাপুরস্কার দেব', তখনো আসেনি। তিনি শব্দটিকে জোড়েন আগের কথার সঙ্গে: তাঁরা ঈমান আনেন আপনার উপর যা নাযিল হয়েছে তাতে, আপনার আগে যা নাযিল হয়েছে তাতে, আর নামায কায়েমকারীদের প্রতি। কিসাঈও এভাবেই জুড়েছেন। আখফাশের কাছে এটি দূরের কথা মনে হয়েছে, কারণ এতে অর্থ দাঁড়ায়, তাঁরা নামাযীদের প্রতি ঈমান আনেন।"
+          },
+          {
+            "en": "Who, then, would these be? At-Tabari lists three answers. The first is the prayer itself, which Ibn Kathir explains as accepting that it is obligatory; at-Tabari calls this a claim without proof. The second is the believers who pray, trusted as 9:61 says the Prophet ﷺ trusts the believers. The third is the angels, whose prayer is glorifying their Lord and asking forgiveness for those on earth. At-Tabari prefers the angels. Ibn Kathir reports his choice and writes that it is open to question, and Allah knows best. We leave the matter where they left it.",
+            "bn": "তাহলে এঁরা কারা? তাবারী তিনটি জবাব আনেন। এক, খোদ নামায। ইবন কাসীর এর ব্যাখ্যা দেন, নামায যে ফরয, তা মেনে নেওয়া। তাবারীর মতে এ দাবির পক্ষে প্রমাণ নেই। দুই, নামাযী মুমিনগণ। তাঁদের কথায় আস্থা রাখা হয়, যেমন ৯:৬১ বলে, নবী ﷺ মুমিনদের কথায় আস্থা রাখেন। তিন, ফেরেশতাগণ। তাঁদের নামায হলো রবের তাসবীহ আর পৃথিবীবাসীর জন্য ক্ষমা চাওয়া। তাবারীর পছন্দ ফেরেশতাদের মতটি। ইবন কাসীর তাঁর এই পছন্দের কথা জানিয়ে লেখেন, এতে ভাবনার অবকাশ আছে, আল্লাহই ভালো জানেন। তাঁরা বিষয়টা যেখানে রেখেছেন, আমরাও সেখানেই রাখলাম।"
+          },
+          {
+            "en": "Whichever reading is taken, prayer is what stands out. In one, people who pray are lifted from the row for honour; in the other, angels are known by their praying. No commentary read here attaches a sound hadith to this verse. A general narration, not tied to it, brings the two together: al-Bukhari records from Abu Hurayrah (RA) that angels ask forgiveness and mercy for a person who stays at his place of prayer with his ablution unbroken. The reflection on 71:28 gives the wording.",
+            "bn": "যে মতই ধরা হোক, চোখে পড়ে নামায। এক মতে, নামাযী মানুষদের সম্মান জানাতে সারি থেকে আলাদা করা হয়েছে। অন্য মতে, ফেরেশতাদের পরিচয়ই দেওয়া হয়েছে তাঁদের নামায দিয়ে। এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। তবে একটি সাধারণ বর্ণনা, যা এ আয়াত প্রসঙ্গে নয়, দুই দলকে এক জায়গায় আনে। বুখারী আবু হুরায়রা (রাঃ) থেকে এনেছেন, কেউ ওযু না ভেঙে নামাযের জায়গায় বসে থাকলে ফেরেশতারা তার জন্য ক্ষমা ও রহমত চান। বর্ণনাটির ভাষা আছে ৭১:২৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Hands Give Away",
+          "bn": "হাত যা দিয়ে দেয়"
+        },
+        "p": [
+          {
+            "en": "Wa-l-mu'tuna z-zakah, and those who give zakah. At-Tabari takes it as wealth: they give the zakah of their property to those for whom Allah has appointed it. Al-Muyassar says the same. Ibn Kathir leaves more room: it may be the zakah of wealth, or the purifying of souls, or both, and Allah knows best. As-Sa'di asks why prayer and zakah are named at all. They are the best of deeds, he says, and between them they hold sincerity to Him who is worshipped and kindness to His servants.",
+            "bn": "ওয়াল মু'তূনায যাকাহ: আর যাঁরা যাকাত দেন। তাবারী একে সম্পদের যাকাতই ধরেন। আল্লাহ যাদের জন্য তা নির্ধারণ করেছেন, তাঁরা নিজেদের মালের যাকাত তাদের হাতে তুলে দেন। মুয়াসসারের কথাও তা-ই। ইবন কাসীর জায়গাটা আরও খোলা রাখেন। হতে পারে মালের যাকাত, হতে পারে নফসের পরিশুদ্ধি, হতে পারে দুটোই, আল্লাহই ভালো জানেন। আর সা'দী বলেন, নামায ও যাকাত সবচেয়ে উত্তম আমল। এ দুটির মধ্যে আছে মা'বুদের প্রতি ইখলাস আর তাঁর বান্দাদের প্রতি ইহসান।"
+          },
+          {
+            "en": "The row closes with those who believe in Allah and the Last Day. At-Tabari spells it out: they affirm the oneness of Allah and that He alone is God, and they affirm the rising after death, the reward and the punishment. As-Sa'di shows what the second belief did to them: they feared the threat and hoped for the promise. Set this beside 4:161, just before, where people took what they had been forbidden. Here are people who give away what is theirs, and the Day they expect is named right after the giving. The contrast is our own observation.",
+            "bn": "সারিটা শেষ হয় আল্লাহ ও শেষ দিনের প্রতি বিশ্বাসীদের দিয়ে। তাবারী খুলে বলেন, তাঁরা মেনে নেন আল্লাহর একত্ব, মেনে নেন যে ইলাহ কেবল তিনিই। আরও মেনে নেন মৃত্যুর পর আবার ওঠা, সওয়াব ও শাস্তি। এই দ্বিতীয় বিশ্বাস তাঁদের মধ্যে কী করেছিল, তা দেখান সা'দী: তাঁরা শাস্তির হুঁশিয়ারিকে ভয় করেছেন, ওয়াদার আশায় থেকেছেন। এর পাশে ঠিক আগের আয়াত ৪:১৬১ রাখুন। সেখানে কিছু মানুষ নিয়েছিল যা তাদের নিতে মানা ছিল। এখানে মানুষ নিজের জিনিস দিয়ে দিচ্ছেন, আর দেওয়ার ঠিক পরেই আসছে সেই দিনের নাম, যার অপেক্ষায় তাঁরা আছেন। এই তুলনাটা আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praised Inside the Same Passage",
+          "bn": "একই আলোচনায় প্রশংসাও"
+        },
+        "p": [
+          {
+            "en": "Ula'ika sa-nu'tihim ajran 'azima: those, We will give them a great reward. At-Tabari, Ibn Kathir and al-Muyassar all say it is Paradise. As-Sa'di gives the reason: they joined knowledge, faith and good action, and belief in the earlier Books and messengers with belief in the later. Ma'arif al-Qur'an adds a caution for every reader, that salvation rests on sound belief and on a life that ends with faith. That people of the Book who believed have their reward twice is told at 28:54.",
+            "bn": "উলাইকা সানু'তীহিম আজরান আযীমা: তাঁদেরকেই আমি মহাপুরস্কার দেব। তাবারী, ইবন কাসীর ও মুয়াসসার তিনজনই বলেন, এ পুরস্কার জান্নাত। কারণটা বলেন সা'দী। তাঁরা জ্ঞান, ঈমান ও নেক আমল একসঙ্গে জুড়েছেন, আর আগের কিতাব ও রাসূলদের প্রতি ঈমানের সঙ্গে জুড়েছেন পরের কিতাব ও রাসূলের প্রতি ঈমান। মাআরিফুল কুরআন সব পাঠকের জন্য একটি সতর্কতা যোগ করে: নাজাত নির্ভর করে সঠিক আকীদার উপর, আর ঈমান নিয়ে জীবন শেষ হওয়ার উপর। আহলে কিতাবের যাঁরা ঈমান এনেছেন তাঁদের দ্বিগুণ পুরস্কারের কথা আছে ২৮:৫৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "This needs saying plainly. The verses before this one describe what the text describes: certain deeds of certain people in a particular history. They license nothing against any Jew, any Christian or any person or community living today, neither insult nor suspicion nor harm. This verse is part of the proof. The same word, minhum, stands in 4:161 and in 4:162: a painful punishment for the disbelievers among them, a great reward for the firm in knowledge among them. Whoever recites the charges and stops before lakin has not finished the passage.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এর আগের আয়াতগুলো ততটুকুই বর্ণনা করে, যতটুকু তার শব্দে আছে: নির্দিষ্ট এক ইতিহাসে নির্দিষ্ট কিছু মানুষের কিছু কাজ। আজকের কোনো ইয়াহুদি, কোনো খ্রিস্টান, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এগুলো কোনো কিছুর অনুমতি দেয় না। অপমানের নয়, সন্দেহের নয়, ক্ষতিরও নয়। এ আয়াত নিজেই তার একটা প্রমাণ। মিনহুম, তাদের মধ্যে, এই একই শব্দ আছে ৪:১৬১ ও ৪:১৬২ দুই আয়াতেই। তাদের মধ্যকার কাফিরদের জন্য যন্ত্রণাদায়ক শাস্তি, আর তাদের মধ্যকার জ্ঞানে পাকা মানুষদের জন্য মহাপুরস্কার। অভিযোগগুলো পড়ে যে লাকিনের আগেই থেমে যায়, সে আলোচনাটা শেষ করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Has It Gone Down Yet?",
+          "bn": "শিকড় কি নেমেছে?"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di's order gives a way to test what I know. Knowledge settles, certainty takes root, faith grows complete, and then the deeds appear. So I can begin from the visible end and trace it back. Is there a prayer in my day that I keep even when nobody would notice its absence? Is there money that leaves my hand because Allah assigned it to someone else? If those are thin, collecting more information may not be the cure. What I already know may need time, practice and honesty to go down.",
+            "bn": "সা'দীর বলা ক্রমটা দিয়ে নিজের জানাটুকু যাচাই করা যায়। জ্ঞান থিতু হয়, ইয়াকীন শিকড় গাড়ে, ঈমান পূর্ণ হয়, তারপর আমল দেখা দেয়। তাই চোখে দেখা যায় যে দিকটা, সেখান থেকে শুরু করে পেছনে হাঁটতে পারি। আমার দিনে কি এমন কোনো নামায আছে, যা বাদ গেলে কেউ টের পেত না, তবু আমি ছাড়ি না? এমন কোনো টাকা কি হাত থেকে বেরোয়, শুধু এ কারণে যে আল্লাহ সেটা অন্য কারও জন্য ঠিক করে রেখেছেন? এগুলো দুর্বল হলে আরও তথ্য জমানোটা হয়তো ওষুধ নয়। যা জানি, তা নিচে নামতে হয়তো সময় লাগবে, চর্চা লাগবে, সততা লাগবে।"
+          },
+          {
+            "en": "The other lesson is in how the scholars of that Book received the truth. It came through a man who was not from their people, and it asked them to follow. Their learning could have become a reason to refuse. It became the reason they said yes. When a correction reaches me from someone younger, or from outside my circle, I can ask what my own learning is doing at that moment: opening the door, or guarding it. And when I next speak of other people's faults, I can leave room in the sentence for but.",
+            "bn": "আরেকটা শিক্ষা আছে ওই কিতাবের আলেমরা সত্যকে যেভাবে গ্রহণ করেছিলেন, তার মধ্যে। সত্য এসেছিল এমন একজনের মাধ্যমে, যিনি তাঁদের জাতির কেউ নন। আর সে সত্য তাঁদের বলেছিল অনুসরণ করতে। তাঁদের বিদ্যা ফিরিয়ে দেওয়ার অজুহাত হতে পারত, অথচ সেটাই হয়ে গেল মেনে নেওয়ার কারণ। বয়সে ছোট কেউ, বা আমার চেনা গণ্ডির বাইরের কেউ যখন আমার ভুল ধরিয়ে দেয়, তখন নিজেকে জিজ্ঞেস করতে পারি: আমার বিদ্যা এ মুহূর্তে দরজা খুলছে, নাকি দরজা আগলে দাঁড়িয়ে আছে? আর পরের বার অন্যদের দোষের কথা বলতে গেলে বাক্যের ভেতর একটা 'কিন্তু'-র জায়গা রেখে দিতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "4:163": {
     "sections": [
       {
