@@ -72063,6 +72063,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep Allah's name for what you truly mean, stand by what you swear, and if you break an oath, mend it by the way He has shown.",
     "lessonBn": "আল্লাহর নাম মুখে আনুন যখন কথাটা সত্যিই মন থেকে বলছেন। কসম খেলে তা রাখুন, আর ভেঙে ফেললে তাঁর দেখানো পথেই তা শুধরে নিন।"
+  },
+  "9:30": {
+    "reflectionEn": "A people lose their scripture, and one man gives it back to them. That is how the old reports explain the first saying in this verse. Gratitude was right; then it climbed too high, and some called the servant who had prayed for the gift the son of the One who gave it. The verse answers with three short remarks: this is a saying of their mouths, it echoes older sayings, and how are they being turned away? It judges words about Allah. It gives me no leave to scorn anyone who lives beside me. So I bring it home. Whom do I love so much that I stop weighing what I say about them? And what do I repeat about Allah only because others said it before me?",
+    "reflectionBn": "একটা জাতি তাদের কিতাব হারিয়ে ফেলল, আর একজন মানুষ তা আবার তাদের হাতে তুলে দিলেন। আয়াতের প্রথম কথাটি কীভাবে এল, পুরোনো বর্ণনাগুলো তা এভাবেই বোঝায়। কৃতজ্ঞ হওয়া ঠিকই ছিল। কিন্তু সেই ভক্তি সীমা ছাড়িয়ে গেল। যে বান্দা দোয়া করে দানটি পেয়েছিলেন, তাঁকেই কেউ কেউ বলল দাতার পুত্র। আয়াত জবাব দেয় ছোট তিনটি কথায়: এ তাদের মুখের কথা, এতে আগেকার লোকদের কথার প্রতিধ্বনি, আর তারা কীভাবে ফিরে যাচ্ছে? এখানে বিচার হচ্ছে আল্লাহ সম্পর্কে বলা কথার। আমার পাশে যিনি থাকেন, তাঁকে তুচ্ছ করার অনুমতি এতে নেই। তাই প্রশ্নটা নিজের ঘরে আনি। কাকে এত ভালোবাসি যে তাঁর ব্যাপারে কী বলছি, তা আর মেপে দেখি না? আর আল্লাহ সম্পর্কে কোন কথাটা বলি শুধু এজন্য যে আগে অন্যরা বলেছে?",
+    "pointsEn": [
+      "When a good thing reaches me through someone's hands, do I thank that person and still remember who sent it?",
+      "Is there anyone I admire so much that I have stopped checking whether my praise of them is true?",
+      "What do I say about Allah out of habit, and could I show where I learned it?",
+      "When I describe what people of another faith believe, would they recognise themselves in my words?",
+      "Have I ever blamed a whole community for something that only a few of its people said?"
+    ],
+    "pointsBn": [
+      "কারও হাত দিয়ে যখন কোনো ভালো জিনিস আমার কাছে আসে, আমি কি তাঁকে ধন্যবাদ দিই, আবার আসল দাতাকেও মনে রাখি?",
+      "এমন কেউ কি আছেন, যাঁকে এত পছন্দ করি যে তাঁর প্রশংসায় যা বলছি তা সত্য কি না, সেটা আর যাচাই করি না?",
+      "আল্লাহ সম্পর্কে অভ্যাসবশে কী কী বলি? কোথায় শিখেছি জিজ্ঞেস করলে কি দেখাতে পারব?",
+      "অন্য ধর্মের মানুষের বিশ্বাস নিয়ে আমি যা বলি, তা শুনে তাঁরা কি নিজেদের চিনতে পারবেন?",
+      "অল্প কয়েকজনের কথার জন্য আমি কি কখনো গোটা একটা সম্প্রদায়কে দোষ দিয়েছি?"
+    ],
+    "lessonEn": "Honour those through whom good reached you, but keep them servants of the One who sent it; and say nothing about Allah that rests only on other people's mouths.",
+    "lessonBn": "যাঁদের হাত দিয়ে কল্যাণ পেয়েছেন, তাঁদের সম্মান করুন, তবে আল্লাহর বান্দা হিসেবেই। আর আল্লাহ সম্পর্কে এমন কিছু বলবেন না, যার ভিত্তি কেবল লোকের মুখের কথা।"
   }
 };
 

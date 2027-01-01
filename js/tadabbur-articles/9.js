@@ -3011,6 +3011,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Sayings and Their Reply",
+          "bn": "দুটি উক্তি ও তার জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa-qalati l-yahudu 'Uzayrun ibnu llah, wa-qalati n-nasara l-Masihu ibnu llah: the Jews said, 'Uzayr is the son of Allah, and the Christians said, the Messiah is the son of Allah. The verse quotes two sayings and then comments on them: they come from mouths, they resemble something older, and their speakers are turned away from the truth. Ma'arif al-Qur'an reads it as enlarging on 9:29, which had said of certain people that they do not believe in Allah.",
+            "bn": "ওয়া কালাতিল ইয়াহূদু উযাইরুনিবনুল্লাহ, ওয়া কালাতিন নাসারাল মাসীহুবনুল্লাহ: ইহুদিরা বলল, উযাইর আল্লাহর পুত্র; খ্রিস্টানরা বলল, মাসীহ আল্লাহর পুত্র। আয়াতটি দুটি উক্তি তুলে ধরে, তারপর সেগুলো নিয়ে কথা বলে। উক্তিগুলো মুখ থেকে আসা, আগেকার কথার সঙ্গে মেলে, আর যারা বলেছে তারা সত্য থেকে ফিরে গেছে। ৯:২৯ আয়াতে কিছু লোক সম্পর্কে বলা হয়েছিল, তারা আল্লাহর প্রতি ঈমান রাখে না। মাআরিফুল কুরআনের মতে এ আয়াত সে কথাই বিস্তারিত করছে।"
+          },
+          {
+            "en": "One thing comes first. The verse describes two sayings about Allah and judges them, and the hard phrase near its end is Allah's own, about those who said them; not all Jews said the first, as al-Qurtubi notes. It licenses nothing against any living person or community: no insult or contempt towards Jews or Christians, no harm, and no withholding of anyone's rights. 'Uzayr and 'Isa (AS) are not blamed by a single word of it.",
+            "bn": "সবার আগে একটা কথা পরিষ্কার করা দরকার। আয়াতটি আল্লাহ সম্পর্কে বলা দুটি উক্তির বর্ণনা দেয় এবং সেগুলোর বিচার করে। শেষের দিকের কঠিন বাক্যটি আল্লাহর নিজের, যারা ওই কথা বলেছিল তাদের সম্পর্কে। কুরতুবী জানান, প্রথম কথাটি সব ইহুদি বলেনি। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। ইহুদি বা খ্রিস্টানদের অপমান বা অবজ্ঞা নয়, ক্ষতি নয়, কারও হক আটকে রাখাও নয়। উযাইর ও ঈসা (আঃ)-কে এর একটি শব্দও দোষ দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man, Four, or a Party",
+          "bn": "একজন, চারজন, নাকি একটি দল"
+        },
+        "p": [
+          {
+            "en": "Who said it of 'Uzayr? At-Tabari opens with the words: the interpreters differed. Some held that it was one man. He relays from 'Abdullah ibn 'Ubayd ibn 'Umayr that a single man said it, named as Finhas, also reported to have said that Allah is poor and we are rich (3:181). Al-Baghawi gives this view under the name of 'Ubayd ibn 'Umayr.",
+            "bn": "উযাইর সম্পর্কে কথাটা কে বলেছিল? তাবারী শুরুতেই জানান, মুফাসসিররা এ নিয়ে একমত নন। একদল বলেন, বক্তা ছিল একজন। আবদুল্লাহ ইবন উবায়দ ইবন উমায়রের সূত্রে তিনি বর্ণনা করেন, একজন লোকই এ কথা বলেছিল, তার নাম বলা হয় ফিনহাস। 'আল্লাহ গরিব আর আমরা ধনী' (৩:১৮১), এ কথাও তারই বলে বর্ণিত। বাগাভী একই মত এনেছেন উবায়দ ইবন উমায়রের নামে।"
+          },
+          {
+            "en": "Others held that it was a group. At-Tabari and al-Baghawi relay from Ibn 'Abbas (RA) that four Jewish men came to the Prophet ﷺ: Sallam ibn Mishkam, Nu'man ibn Awfa, Shas ibn Qays and Malik ibn as-Sayf. How can we follow you, they asked, when you have left our qibla and do not claim that 'Uzayr is the son of Allah? The report says the verse came down about that. At-Tabari gives its chain through Ibn Ishaq and adds no judgement on it. Neither he nor al-Baghawi says which view is correct, and it stays open here.",
+            "bn": "অন্যরা বলেন, বক্তা ছিল কয়েকজন। তাবারী ও বাগাভী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, ইহুদিদের চারজন লোক নবী ﷺ-এর কাছে এসেছিল: সাল্লাম ইবন মিশকাম, নুমান ইবন আওফা, শাস ইবন কায়স ও মালিক ইবনুস সায়ফ। তারা বলেছিল, আমরা কীভাবে আপনার অনুসরণ করব? আপনি আমাদের কিবলা ছেড়ে দিয়েছেন, আর উযাইর আল্লাহর পুত্র, এ দাবিও করেন না। বর্ণনায় আছে, এ কথা প্রসঙ্গেই আয়াতটি নাযিল হয়। তাবারী ইবন ইসহাকের সূত্রে এর সনদ দিয়েছেন, তবে এর মান নিয়ে কিছু বলেননি। দুই মতের কোনটি সঠিক, তিনি বা বাগাভী কেউই তা বলেন না। তাই প্রশ্নটি এখানেও খোলা থাকল।"
+          },
+          {
+            "en": "On one point the later commentators speak clearly. Al-Qurtubi says the wording is general and its meaning particular, because not all Jews said this; he compares 3:173, where the people said to them does not mean all people. As-Sa'di says it was not the saying of most of them but of a party among them. A note in Ma'arif al-Qur'an says it was not the belief of all the Jews, but of some in Arabia. Al-Qurtubi relays from an-Naqqash that no Jew is left who says it. On these words, it cannot be laid at the door of a Jewish neighbour today.",
+            "bn": "একটা বিষয়ে পরের মুফাসসিরদের কথা স্পষ্ট। কুরতুবী বলেন, শব্দটা ব্যাপক, কিন্তু অর্থ সীমিত, কারণ সব ইহুদি এ কথা বলেনি। তিনি ৩:১৭৩ আয়াতের সঙ্গে তুলনা করেন। সেখানে 'লোকেরা তাদের বলল' মানে দুনিয়ার সব লোক নয়। সা'দী বলেন, এটা তাদের অধিকাংশের কথা ছিল না, তাদের একটি দল বলেছিল। মাআরিফুল কুরআনের এক টীকায় আছে, এটা সব ইহুদির বিশ্বাস নয়, আরবের কিছু ইহুদির বিশ্বাস ছিল। কুরতুবী নাক্কাশের কথাও আনেন: এ কথা বলে এমন কোনো ইহুদি আর নেই। এসব কথার পর আজকের কোনো ইহুদি প্রতিবেশীর ঘাড়ে এ কথা চাপানো যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man Who Wept for Knowledge",
+          "bn": "ইলমের জন্য যিনি কেঁদেছিলেন"
+        },
+        "p": [
+          {
+            "en": "Why 'Uzayr? The reports answer with the Torah. In one that at-Tabari and al-Baghawi relay from Ibn 'Abbas (RA), the Israelites neglected the Torah and acted on their desires, so it was taken from their hearts and the ark was lifted away. 'Uzayr, one of their scholars, prayed and pleaded for what he had lost. While he was praying a light came down and entered him, and the Torah came back. He told his people that Allah had given it to him, and he taught them. Later the ark returned, and what was in it matched his teaching.",
+            "bn": "উযাইরকে নিয়েই কেন এমন কথা উঠল? বর্ণনাগুলোর উত্তর তাওরাতকে ঘিরে। তাবারী ও বাগাভী ইবন আব্বাস (রাঃ) থেকে যে বর্ণনা আনেন, তাতে বনী ইসরাঈল তাওরাতকে অবহেলা করে নিজেদের খেয়ালখুশিতে চলতে লাগল। ফলে তাদের অন্তর থেকে তাওরাত মুছে গেল, তাবূতও তুলে নেওয়া হলো। উযাইর ছিলেন তাদের আলিমদের একজন। যা হারিয়েছেন তা ফিরে পেতে তিনি কাকুতি-মিনতি করে দোয়া করলেন। সালাতের মধ্যেই এক নূর নেমে তাঁর ভেতরে প্রবেশ করল, তাওরাত ফিরে এল। তিনি কওমকে জানালেন, আল্লাহ আমাকে তাওরাত দিয়েছেন, তারপর তাদের শেখাতে লাগলেন। পরে তাবূত ফিরে এলে দেখা গেল, তার ভেতরের লেখা তাঁর শেখানো কথার সঙ্গে মিলে যায়।"
+          },
+          {
+            "en": "As-Suddi tells it differently, in at-Tabari and Ibn Kathir. Enemies had killed the scholars, and the young 'Uzayr wept that the Israelites had nobody to teach them. At a grave he met a woman mourning the man who had fed and clothed her. Who fed you before him? he asked. Allah, she said. Then Allah is alive and has not died, he told her. And who taught the scholars before the Israelites? she asked. Allah, he said. Then why weep for them? He knew that he had been answered. Afterwards the Torah was given to him, and he wrote it out.",
+            "bn": "সুদ্দীর বর্ণনা অন্য রকম, তাবারী ও ইবন কাসীর তা এনেছেন। শত্রুরা আলিমদের মেরে ফেলেছিল। বনী ইসরাঈল আলিমশূন্য হয়ে পড়েছে, এ দুঃখে তরুণ উযাইর কাঁদতেন। একদিন এক কবরের পাশে দেখলেন, এক মহিলা কাঁদছেন সেই মানুষটির জন্য, যিনি তাঁকে খাওয়াতেন-পরাতেন। উযাইর জিজ্ঞেস করলেন, এর আগে আপনাকে কে খাওয়াত? তিনি বললেন, আল্লাহ। উযাইর বললেন, আল্লাহ তো জীবিত, তিনি মরেননি। মহিলা জিজ্ঞেস করলেন, বনী ইসরাঈলের আগে আলিমদের কে শেখাতেন? উযাইর বললেন, আল্লাহ। তাহলে তাদের জন্য কাঁদছেন কেন? তিনি বুঝলেন, জবাব পেয়ে গেছেন। পরে তাঁকে তাওরাত দেওয়া হলো, আর তিনি তা লিখে দিলেন।"
+          },
+          {
+            "en": "None of this is raised to the Prophet ﷺ. The accounts disagree on details, as-Sa'di introduces his short version with it has been said, and the verse itself tells no story, so nothing here is built on them. Still, in the first account 'Uzayr pleads with Allah for lost knowledge and says that Allah gave it back; in the second he weeps for it. In none does he claim to be a son. Others say it of him, and Ibn Kathir's version puts it on some of their ignorant ones. By these reports 'Uzayr is a servant whom others praised past the truth.",
+            "bn": "এসবের কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায় না। খুঁটিনাটিতে বর্ণনাগুলোর মিল নেই, সা'দীও তাঁর ছোট বিবরণ শুরু করেন 'বলা হয়েছে' বলে। আয়াত নিজে কোনো কাহিনি শোনায় না। তাই এগুলোর উপর এখানে কিছু দাঁড় করানো হচ্ছে না। তবু প্রথম বর্ণনায় দেখা যায়, উযাইর হারানো ইলম ফিরে পেতে আল্লাহর কাছে মিনতি করেন, আর পেয়ে বলেন, আল্লাহই দিয়েছেন। দ্বিতীয়টিতে তিনি সেই ইলমের জন্য কাঁদেন। কোনো বর্ণনাতেই তিনি নিজেকে পুত্র বলে দাবি করেন না। কথাটা বলে অন্যরা। ইবন কাসীরের বিবরণে তা বলে তাদের কিছু অজ্ঞ লোক। এসব বর্ণনায় উযাইর এমন এক বান্দা, যাঁর প্রশংসা করতে গিয়ে অন্যরা সত্যের সীমা পেরিয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Small N, a Whole Claim",
+          "bn": "ছোট্ট এক নূন, আস্ত এক দাবি"
+        },
+        "p": [
+          {
+            "en": "The name is read in two ways. 'Asim and al-Kisa'i read 'Uzayrun, with tanwin, and al-Baghawi adds Ya'qub; al-Qurtubi lists Ibn Kathir the reciter, Nafi', Abu 'Amr and Ibn 'Amir for 'Uzayru, without it. Al-Qurtubi explains the lighter form by two unvowelled letters meeting, so that the n is dropped. None of the commentaries read here suggests that the two readings make the verse mean two different things.",
+            "bn": "নামটি দুভাবে পড়া হয়। আসিম ও কিসাঈ পড়েন উযাইরুন, তানবীনসহ। বাগাভী এঁদের সঙ্গে ইয়াকুবের নামও যোগ করেন। কুরতুবীর তালিকায় তানবীন ছাড়া উযাইরু পড়েন ক্বারী ইবন কাসীর, নাফি, আবু আমর ও ইবন আমির। কুরতুবী এর কারণ বলেন, দুটি সাকিন হরফ পাশাপাশি এসে পড়ায় নূনটি বাদ যায়। দুই পাঠে আয়াতের অর্থ দুই রকম হয়ে যায়, এখানে পড়া কোনো তাফসীরে এমন কথা নেই।"
+          },
+          {
+            "en": "At-Tabari prefers the tanwin, and his reason shows what is being quoted. Arabs drop it when son of is only a description, as in this is Zayd son of 'Abdullah. Here son is the predicate, the news the sentence brings. Those whom Allah quotes, he says, were informing about 'Uzayr that he is so, and in saying it they were lying about Allah. So the verse reports no slip of affection but a statement, and a statement can be true or false.",
+            "bn": "তাবারী তানবীনের পাঠকেই বেশি সঠিক মনে করেন। তাঁর যুক্তি থেকে বোঝা যায়, আয়াত আসলে কী উদ্ধৃত করছে। 'অমুকের পুত্র' যখন শুধু পরিচয়, যেমন 'এ হলো আবদুল্লাহর পুত্র যায়দ', আরবরা তখন তানবীন ফেলে দেয়। এখানে 'পুত্র' শব্দটা পরিচয় নয়, খবর। তাবারী বলেন, আল্লাহ যাদের কথা উদ্ধৃত করেছেন, তারা উযাইর সম্পর্কে এ খবরই দিচ্ছিল যে তিনি এমন, আর তা বলে তারা আল্লাহর নামে মিথ্যা বলছিল। কাজেই এ কোনো আদরের উপাধি নয় যে মুখ ফসকে বেরিয়ে গেছে। এ এক বক্তব্য, আর বক্তব্য সত্য হতে পারে, মিথ্যাও হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Is Denied About the Messiah",
+          "bn": "মাসীহ সম্পর্কে কী অস্বীকার করা হলো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di puts the name beside the title: the Messiah, 'Isa son of Maryam. Nothing in the verse lowers him; it denies something said about him. What sort of sonship was meant? Al-Qurtubi says the apparent sense is sonship by descent, as the Arabs said of the angels, and that the words of ad-Dahhak and at-Tabari imply the same. He then quotes Ibn 'Atiyya: it is said that some of them hold it to be a sonship of tenderness and mercy. That sense too, he says, does not make it permissible to use the word of Allah.",
+            "bn": "উপাধির পাশে সা'দী নামটিও বসিয়ে দেন: মাসীহ, অর্থাৎ মারইয়াম-পুত্র ঈসা। আয়াতের কোনো কথায় তাঁকে ছোট করা হয়নি। তাঁর সম্পর্কে যা বলা হয়েছে, সেটাই অস্বীকার করা হয়েছে। কেমন পুত্রত্ব তারা বোঝাত? কুরতুবী বলেন, বাহ্যত বংশগত পুত্রত্ব, যেমন আরবরা ফেরেশতাদের সম্পর্কে বলত। যাহহাক ও তাবারীর কথা থেকেও তা-ই বোঝা যায়। এরপর তিনি ইবন আতিয়্যার কথা আনেন: বলা হয়, তাদের কেউ কেউ একে মমতা ও রহমতের পুত্রত্ব মনে করে। ইবন আতিয়্যার মতে, এই অর্থেও আল্লাহর ব্যাপারে শব্দটি ব্যবহার করা বৈধ নয়।"
+          },
+          {
+            "en": "One remark is this article's own, not the commentators': a Christian today may well say that no bodily descent is meant, and it is only fair to describe a belief as its holders do. At-Tabari's reply is one line and does not go into kinds of sonship: it is not fitting that Allah should have a child; rather, to Him belongs whatever is in the heavens and the earth, and all are obedient to Him, this last in the words of 2:116. Whatever the word son is made to mean, 'Isa (AS) stands among those who belong to Him. The fuller reasons are in the reflections on 19:91 and 5:75.",
+            "bn": "এখানে একটি কথা এই লেখার নিজের, মুফাসসিরদের নয়: আজকের কোনো খ্রিস্টান হয়তো বলবেন, তাঁরা দৈহিক বংশধারা বোঝান না। কারও বিশ্বাসের কথা তিনি যেভাবে বোঝেন সেভাবে তুলে ধরাই ইনসাফ। এ আয়াতে তাবারীর জবাব পুত্রত্বের রকমফেরে যায় না। তিনি এক কথায় বলেন: আল্লাহর সন্তান থাকা শোভা পায় না, বরং আসমান ও জমিনে যা কিছু আছে সব তাঁরই, সবাই তাঁর অনুগত। শেষের কথাগুলো ২:১১৬ আয়াতের। পুত্র শব্দের যে অর্থই করা হোক, ঈসা (আঃ) তাঁদেরই একজন, যাঁরা আল্লাহর মালিকানায়। কারণগুলো আরও বিস্তারিত আছে ১৯:৯১ ও ৫:৭৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said by Mouths, Shown by Nothing",
+          "bn": "মুখে বলা, প্রমাণে শূন্য"
+        },
+        "p": [
+          {
+            "en": "Dhalika qawluhum bi-afwahihim: that is their saying with their mouths. All speech comes from the mouth, so why mention it? Al-Qurtubi gives two answers. The first is emphasis, as when people write the book with their hands (2:79) or a bird flies with its two wings (6:38). The second is that the saying has nothing beneath it: no explanation, no proof, only a claim. They themselves accept, he adds, that Allah took no consort, so how can they say that He has a child? As-Sa'di and Ibn Kathir read it the second way, as a claim with no evidence.",
+            "bn": "যালিকা কাওলুহুম বিআফওয়াহিহিম: এ তাদের মুখের কথা। সব কথাই তো মুখ দিয়ে বের হয়, তাহলে মুখের উল্লেখ কেন? কুরতুবী দুটি জবাব দেন। এক, জোর দেওয়ার জন্য, যেমন নিজেদের হাতে কিতাব লেখা (২:৭৯), কিংবা দুই ডানায় ওড়া পাখি (৬:৩৮)। দুই, কথাটার নিচে কিছু নেই। ব্যাখ্যা নেই, দলিল নেই, আছে শুধু দাবি। তিনি আরও বলেন, আল্লাহ কোনো সঙ্গিনী গ্রহণ করেননি, এটা তো তারাও মানে। তাহলে তাঁর সন্তান আছে বলে কীভাবে? সা'দী ও ইবন কাসীর দ্বিতীয় অর্থটিই নেন: প্রমাণহীন দাবি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an allows a third shade: they say it openly with their own tongues, and there is nothing secret about it. Al-Qurtubi and al-Baghawi both pass on a remark of the scholars of meanings, that Allah never mentions a saying together with mouths and tongues unless it is false. Al-Qurtubi's examples are 3:167, 18:5 and 48:11. The thread leads straight on to 9:32, where mouths are turned against a light.",
+            "bn": "মাআরিফুল কুরআন আরেকটি অর্থেরও সুযোগ রাখে: তারা নিজেদের মুখেই খোলাখুলি এ কথা বলে, এতে লুকোছাপা কিছু নেই। অর্থবিশারদ আলিমদের একটি মন্তব্য কুরতুবী ও বাগাভী দুজনেই এনেছেন। আল্লাহ যেখানেই কোনো কথার সঙ্গে মুখ বা জিভের উল্লেখ করেছেন, সে কথা মিথ্যা। কুরতুবীর উদাহরণ ৩:১৬৭, ১৮:৫ ও ৪৮:১১ আয়াত। এই সুতো ধরে এগোলেই ৯:৩২ আয়াত, সেখানে মুখ লাগানো হয়েছে এক আলোর বিরুদ্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Words Are Being Echoed?",
+          "bn": "কাদের কথার প্রতিধ্বনি?"
+        },
+        "p": [
+          {
+            "en": "Yudahi'una qawla lladhina kafaru min qabl: they resemble the saying of those who disbelieved before. 'Asim reads the verb with a hamza and the others read yudahuna without it; at-Tabari and al-Baghawi call these two dialects with one meaning. Ibn 'Abbas (RA) explains it as being alike. Who came before? Qatada, as-Suddi and Ibn Jurayj say that the Christians' saying about the Messiah resembled the Jews' saying about 'Uzayr, and at-Tabari explains the verse in this way.",
+            "bn": "ইউদাহিউনা কাওলাল্লাযীনা কাফারূ মিন কাবল: আগে যারা কুফরি করেছিল, এদের কথা তাদের কথার মতো। আসিম ক্রিয়াটি পড়েন হামযাসহ, অন্যরা হামযা ছাড়া ইউদাহূনা। তাবারী ও বাগাভী বলেন, এ দুটি আঞ্চলিক রূপ, অর্থ একই। ইবন আব্বাস (রাঃ) শব্দটির অর্থ করেন সাদৃশ্য রাখা। আগের লোকেরা তাহলে কারা? কাতাদা, সুদ্দী ও ইবন জুরাইজ বলেন, মাসীহ সম্পর্কে খ্রিস্টানদের কথা উযাইর সম্পর্কে ইহুদিদের কথার মতো। তাবারী আয়াতটির ব্যাখ্যা এভাবেই করেন।"
+          },
+          {
+            "en": "Others look further back. Another report from Ibn 'Abbas (RA) says they spoke as the people of idols spoke. Mujahid, in al-Baghawi, points to those who called al-Lat, al-'Uzza and Manat daughters of Allah, and as-Sa'di to those who said the same of the angels. Al-Hasan hears the disbelieving nations of the past and cites 2:118, their hearts are alike. Al-Qurtubi's third view is their own forebears, followed blindly, as in 43:22. The answers differ, but each sets this saying beside an older one.",
+            "bn": "অন্যরা আরও পেছনে তাকান। ইবন আব্বাস (রাঃ)-এর আরেক বর্ণনায় আছে, তারা মূর্তিপূজারীদের মতোই কথা বলেছে। বাগাভীর বর্ণনায় মুজাহিদ দেখান তাদের, যারা লাত, উযযা ও মানাতকে আল্লাহর কন্যা বলত। সা'দী দেখান তাদের, যারা ফেরেশতাদের সম্পর্কে একই কথা বলত। হাসানের মতে উদ্দেশ্য অতীতের কাফির জাতিগুলো, তিনি ২:১১৮ আয়াত আনেন: তাদের অন্তর একই রকম। কুরতুবীর তৃতীয় মত হলো তাদের নিজেদের পূর্বপুরুষ, যাদের তারা চোখ বুজে অনুসরণ করেছে, যেমন ৪৩:২২ আয়াতে। উত্তর আলাদা, তবে প্রতিটিই এ কথাকে আরও পুরোনো এক কথার পাশে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Phrase the Arabs Knew",
+          "bn": "আরবদের চেনা এক বাক্য"
+        },
+        "p": [
+          {
+            "en": "Qatalahumu llah, literally may Allah fight them. Ibn 'Abbas (RA), in at-Tabari, explains it as: may Allah curse them, and says that such killing in the Qur'an means cursing. Ibn Jurayj calls it an expression from the speech of the Arabs; al-Qurtubi reports him as hearing wonder in it, while al-Baghawi has him take it as may Allah kill them, and then adds another view: no real fighting is meant, only wonder. An-Naqqash, in al-Qurtubi, traces the path: it began as a prayer against someone, then was used so often that people said it in wonder, at good and bad alike, with no prayer intended.",
+            "bn": "কাতালাহুমুল্লাহ, আক্ষরিক অর্থে আল্লাহ তাদের সঙ্গে লড়ুন। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) এর অর্থ করেন, আল্লাহ তাদের লানত করুন। তিনি বলেন, কুরআনে এ ধরনের 'কতল' মানে লানত। ইবন জুরাইজ একে বলেন আরবদের কথার একটি প্রচলিত রূপ। কুরতুবীর বর্ণনায় তিনি এতে বিস্ময় শোনেন। বাগাভীর বর্ণনায় তিনি এর অর্থ করেন, আল্লাহ তাদের হত্যা করুন। বাগাভী এরপর আরেকটি মত যোগ করেন: সত্যিকারের লড়াই উদ্দেশ্য নয়, উদ্দেশ্য কেবল বিস্ময়। কুরতুবীর উদ্ধৃতিতে নাক্কাশ শব্দবন্ধটির পথচলা দেখান। শুরুতে এটা ছিল বদদোয়া। পরে এত বেশি ব্যবহৃত হলো যে ভালো-মন্দ দুই ক্ষেত্রেই লোকে বিস্ময়ে এ কথা বলত, বদদোয়ার নিয়ত ছাড়াই।"
+          },
+          {
+            "en": "Al-Asma'i's example, in al-Qurtubi, is a love poem: may Allah fight Layla, how she delights me! The closing question carries the same astonishment. Anna yu'fakun: how are they turned away? Ibn Kathir glosses it as how they stray from the truth when it is plain, and al-Baghawi adds that this comes after the proofs have been established. The same two phrases close 63:4, about the hypocrites of Madinah. In neither place are they given to us to say over other people; they are spoken by the One who knows every heart.",
+            "bn": "কুরতুবী আসমাঈর যে উদাহরণ আনেন, তা এক প্রেমের কবিতা: আল্লাহ লায়লার সঙ্গে লড়ুন, সে আমাকে কী মুগ্ধই না করে! শেষের প্রশ্নেও সেই একই বিস্ময়। আন্না ইউফাকূন: তারা কীভাবে ফিরে যাচ্ছে? ইবন কাসীর অর্থ করেন, সত্য এত স্পষ্ট, তবু তারা কীভাবে তা থেকে পথ হারায়। বাগাভী যোগ করেন, এটা ঘটছে দলিল কায়েম হওয়ার পরে। ঠিক এ দুটি বাক্য দিয়েই শেষ হয়েছে ৬৩:৪ আয়াত, মদীনার মুনাফিকদের প্রসঙ্গে। কোনো জায়গাতেই বাক্যগুলো আমাদের হাতে দেওয়া হয়নি মানুষের উপর প্রয়োগ করতে। এগুলো তাঁর কথা, যিনি প্রতিটি অন্তরের খবর রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Love That Keeps Its Measure",
+          "bn": "যে ভালোবাসা মাত্রা মানে"
+        },
+        "p": [
+          {
+            "en": "How may a believer even repeat such a sentence? Al-Qurtubi quotes Ibn al-'Arabi: our Lord's own words show that there is no blame in reporting another's disbelief, when it is told as something grave and in order to answer it, with the heart, the tongue and proof. Quote people accurately, answer with reasons, and do not repeat their words for sport. None of the commentaries read here attaches a sound hadith to this verse; a general one, in which the Prophet ﷺ guards his own community against overpraising him, is in the reflection on 5:75.",
+            "bn": "এমন কথা একজন মুমিন মুখে আনেন কীভাবে? কুরতুবী ইবনুল আরাবীর কথা আনেন: আমাদের রবের কালাম থেকেই প্রমাণ হয়, অন্যের কুফরি কথা বর্ণনা করায় দোষ নেই। শর্ত হলো, কথাটাকে গুরুতর জেনে বলতে হবে, আর বলতে হবে জবাব দেওয়ার জন্য, অন্তর, জিভ ও দলিল দিয়ে। মানুষের কথা ঠিকঠাক উদ্ধৃত করুন, যুক্তি দিয়ে জবাব দিন, মজা করার জন্য তা আওড়াবেন না। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস আনেনি। নবী ﷺ নিজের উম্মতকে তাঁর প্রশংসায় বাড়াবাড়ি করতে নিষেধ করেছেন, সেই সাধারণ হাদীসটি আছে ৫:৭৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "In the reports about 'Uzayr the error begins close to something good. People received a gift through a man, and it is easy to imagine how they loved him. Then some took a short step that went wrong, from thanking Allah for him to saying of him what belongs to no servant. That step is open to anyone who loves a teacher, a parent or a righteous person. Whose goodness have I spoken of as if it began with them? What have I said about Allah only because others say it? And whom have I judged by a sentence they never spoke?",
+            "bn": "উযাইরকে নিয়ে বর্ণনাগুলোতে ভুলটা শুরু হয় ভালো কিছুর খুব কাছ থেকে। লোকে একজন মানুষের হাত দিয়ে দান পেল। তাঁকে তারা কতটা ভালোবেসেছিল, তা সহজেই ভাবা যায়। ভুল পা-টা পড়ল অল্প একটু দূরেই। তাঁর জন্য আল্লাহর শোকর করা ছেড়ে কেউ কেউ তাঁর সম্পর্কে এমন কথা বলে বসল, যা কোনো বান্দার বেলায় খাটে না। শিক্ষক, বাবা-মা বা কোনো নেক মানুষকে যিনি ভালোবাসেন, তাঁর সামনেও এই পা ফেলার ঝুঁকি আছে। কার গুণের কথা আমি এমনভাবে বলেছি, যেন তার উৎস তিনি নিজেই? আল্লাহ সম্পর্কে কোন কথাটা বলেছি শুধু লোকে বলে বলে? আর কাকে এমন এক বাক্যের জন্য দোষী ভেবেছি, যা তিনি কখনো বলেননি?"
+          }
+        ]
+      }
+    ]
+  },
   "9:31": {
     "sections": [
       {
