@@ -73363,6 +73363,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be counted among those who glorify Allah, with tongue and heart together, and keep some of that worship between you and Him alone.",
     "lessonBn": "জিহ্বা আর অন্তর এক করে আল্লাহর তাসবীহকারীদের একজন হোন, আর সেই ইবাদতের কিছুটা রাখুন শুধু আপনার আর তাঁর মাঝে।"
+  },
+  "6:137": {
+    "reflectionEn": "A parent's love for a child is one of the strongest things Allah placed in us. Yet this verse tells of people who were talked out of it. They did not wake one morning wanting to do harm. Someone they listened to kept dressing the deed up, until the worst thing a parent can do looked like good sense. The verse then shows what stood behind that voice: it wanted to ruin them, and to blur their religion until they could not tell true from false. I may never face anything so terrible. But I do have voices I trust, and I have things I once knew were wrong that no longer trouble me. Who made them look fine, and what did it cost the people who depend on me?",
+    "reflectionBn": "সন্তানের প্রতি মা-বাবার ভালোবাসা আল্লাহর দেওয়া সবচেয়ে গভীর টানগুলোর একটি। অথচ এ আয়াতে এমন মানুষের কথা আছে, যাদের বুঝিয়ে-শুনিয়ে সেই টান থেকেও সরিয়ে নেওয়া হয়েছিল। এক সকালে ঘুম থেকে উঠে তারা ক্ষতি করতে চায়নি। যাদের কথা তারা শুনত, তারাই কাজটাকে সাজিয়ে গেছে বারবার। শেষে একজন মা-বাবার পক্ষে সবচেয়ে জঘন্য কাজটাও বুদ্ধিমানের কাজ মনে হয়েছে। সেই কণ্ঠের পেছনে কী ছিল, আয়াত তা-ও দেখিয়ে দেয়: তাদের ধ্বংস করা, আর দ্বীনকে এমন ঝাপসা করে দেওয়া যাতে সত্য-মিথ্যা আলাদা করা না যায়। এত ভয়ংকর কিছুর সামনে আমাকে হয়তো কখনো দাঁড়াতে হবে না। কিন্তু আমারও কিছু বিশ্বস্ত কণ্ঠ আছে। এমন কিছু কাজও আছে, যা একসময় অন্যায় বলে জানতাম, এখন আর মনে খচখচ করে না। কে সেগুলোকে স্বাভাবিক করে দিল? আর আমার উপর যারা নির্ভর করে, তাদের কী দাম দিতে হলো?",
+    "pointsEn": [
+      "What did I once know was wrong that now looks normal to me, and whose words made the change?",
+      "Whose advice do I follow without asking where it leads me and my family?",
+      "When fear about money or what people will say speaks loudly, who in my home ends up paying for it?",
+      "Have I ever made a wrong choice look attractive to someone who trusted me, and can I still put it right?",
+      "Which part of my religion has become blurred for me, and whom could I ask to make it clear again?"
+    ],
+    "pointsBn": [
+      "কোন কাজটাকে একসময় অন্যায় বলে জানতাম, অথচ এখন স্বাভাবিক লাগে? কার কথায় এই বদলটা এল?",
+      "কার পরামর্শ আমি মেনে চলি, অথচ কখনো ভেবে দেখি না তা আমাকে আর আমার পরিবারকে কোথায় নিয়ে যাচ্ছে?",
+      "টাকার ভয় বা লোকে কী বলবে সেই ভয় যখন জোরে কথা বলে, আমার ঘরে তার দাম শেষ পর্যন্ত কে দেয়?",
+      "আমাকে বিশ্বাস করত এমন কারও চোখে আমি কি কখনো কোনো ভুল কাজকে সুন্দর করে তুলেছি? এখনো কি তা শুধরে নেওয়া যায়?",
+      "দ্বীনের কোন বিষয়টা আমার কাছে ঝাপসা হয়ে গেছে, আর তা পরিষ্কার করে নিতে আমি কার কাছে যেতে পারি?"
+    ],
+    "lessonEn": "Do not judge a deed by how good someone makes it look; ask what Allah says about it, and guard the children and dependants who would pay for your mistake.",
+    "lessonBn": "কেউ একটা কাজকে কত সুন্দর করে দেখাল, তা দিয়ে কাজটা বিচার করবেন না। দেখুন আল্লাহ সে বিষয়ে কী বলেছেন, আর আপনার ভুলের দাম যাদের দিতে হবে, সেই সন্তান ও নির্ভরশীলদের আগলে রাখুন।"
   }
 };
 

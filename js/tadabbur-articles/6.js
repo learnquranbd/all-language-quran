@@ -13415,6 +13415,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:137": {
+    "sections": [
+      {
+        "h": {
+          "en": "First the Harvest, Then the Children",
+          "bn": "আগে ফসল, তারপর সন্তান"
+        },
+        "p": [
+          {
+            "en": "Wa-kadhalika, and likewise: the verse opens by leaning on the one before it. In 6:136 people divided crops and cattle between Allah and their partners, and cheated in the division. Al-Qurtubi joins them: just as it was made to seem fair to them to give Allah a share and their idols a share, so the killing of their children was made to seem fair to many of them. At-Tabari, Ibn Kathir and the Muyassar read the link the same way. Al-Baghawi ties it to their forbidding of crops and livestock.",
+            "bn": "ওয়া কাযালিকা, আর এভাবেই: আয়াতটি শুরু হয় আগের আয়াতের গায়ে ভর দিয়ে। ৬:১৩৬ আয়াতে মানুষ ফসল আর গবাদি পশু ভাগ করেছিল আল্লাহ ও নিজেদের শরিকদের মধ্যে, আর সেই ভাগেও কারচুপি করেছিল। কুরতুবী দুটোকে জুড়ে দেন: আল্লাহর এক ভাগ আর মূর্তির এক ভাগ রাখাকে যেমন তাদের চোখে সুন্দর করা হয়েছিল, তেমনি তাদের অনেকের চোখে সুন্দর করা হয়েছিল নিজের সন্তানকে হত্যা করা। তাবারী, ইবন কাসীর ও মুয়াসসার সম্পর্কটা একইভাবে বোঝেন। বাগাভী একে জোড়েন ফসল ও পশু হারাম করার সঙ্গে।"
+          },
+          {
+            "en": "So the same hand is at work in both verses, but the cost has changed. There it was grain and animals; here it is a son or a daughter. Ma'arif al-Qur'an, which explains 6:137 to 6:141 together, moves from false beliefs to the practical errors that grew out of them, and lists the killing of daughters among those customs. None of the commentaries read here gives an occasion of revelation for this verse. It stands as part of the surah's record of what people did once they let others speak in Allah's place.",
+            "bn": "দুই আয়াতে কাজ করছে একই হাত, বদলেছে শুধু দামটা। ওখানে ছিল শস্য আর পশু, এখানে নিজের ছেলে বা মেয়ে। মাআরিফুল কুরআন ৬:১৩৭ থেকে ৬:১৪১ আয়াতের ব্যাখ্যা একসঙ্গে করেছে। ভুল বিশ্বাসের কথা শেষ করে সেখানে আলোচনা এগোয় তা থেকে জন্মানো ভুল কাজের দিকে, আর সেসব প্রথার তালিকায় আছে মেয়েদের হত্যা। এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াত নাযিলের আলাদা কোনো উপলক্ষ জানায় না। আল্লাহর জায়গায় অন্যকে কথা বলতে দিলে মানুষ কী করে বসে, সূরাটি তারই বিবরণ দিচ্ছে, আর এ আয়াত সেই বিবরণের অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Meant by Shuraka'uhum",
+          "bn": "শুরাকাউহুম বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "The doer of the verb is held back until late in the clause: shuraka'uhum, their partners. Who were they? Mujahid says their devils, who told them to bury their children for fear of want, and as-Suddi and Ibn Zayd also name devils. At-Tabari, Ibn Kathir and the Muyassar explain it so. Al-Farra and az-Zajjaj, in al-Qurtubi, say they were those who served the idols; al-Baghawi has the same from al-Kalbi, the keepers of their gods. Al-Qurtubi also records, without a name, misguiders from among people. As-Sa'di joins two: their leaders and their devils.",
+            "bn": "কাজটা কে করল, তার নাম আসে বাক্যের শেষ দিকে: শুরাকাউহুম, তাদের শরিকেরা। কারা এরা? মুজাহিদ বলেন, তাদের শয়তানেরা, যারা অভাবের ভয় দেখিয়ে সন্তানদের পুঁতে ফেলতে বলত। সুদ্দী ও ইবন যায়দও শয়তানদের কথাই বলেন। তাবারী, ইবন কাসীর ও মুয়াসসারের ব্যাখ্যাও তা-ই। কুরতুবীতে ফাররা ও যাজ্জাজের মত হলো, এরা মূর্তির সেবায় নিয়োজিত লোকজন। বাগাভী একই কথা আনেন কালবী থেকে: তাদের দেবতাদের সেবায়েত। কুরতুবী কারও নাম না নিয়ে আরেকটি মত রাখেন, মানুষের মধ্যকার পথভ্রষ্টকারীরা। সা'দী দুটিকে একসঙ্গে ধরেন: তাদের নেতারা আর তাদের শয়তানেরা।"
+          },
+          {
+            "en": "If they were devils, why call them partners? Al-Baghawi and al-Qurtubi answer that people obeyed them in disobeying Allah, and al-Qurtubi adds that they thereby made them partners with Allah in the obedience that is due. They are called their partners, al-Baghawi says, because it was they who had taken them up. The name therefore describes what people gave them, and not anything they owned. Whether the voice was a devil's or a temple servant's, its power came from being listened to.",
+            "bn": "শয়তানই যদি হয়, তবে শরিক বলা কেন? বাগাভী ও কুরতুবীর উত্তর: আল্লাহর নাফরমানিতে মানুষ তাদের কথা মেনেছিল। কুরতুবী আরও বলেন, যে আনুগত্য আল্লাহর প্রাপ্য, তাতে মানুষ এভাবেই তাদের শরিক বানিয়েছে। আর 'তাদের' শরিক কেন? বাগাভী বলেন, কারণ মানুষ নিজেরাই এদের গ্রহণ করেছিল। নামটা তাই বলে দেয় মানুষ তাদের কী দিয়েছিল, তাদের নিজেদের কী ছিল তা নয়। কণ্ঠটা শয়তানের হোক বা মূর্তির সেবায়েতের, তার জোর এসেছিল মানুষ কান পেতে শুনত বলেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Until the Ugly Looked Good",
+          "bn": "কুৎসিত যখন সুন্দর লাগে"
+        },
+        "p": [
+          {
+            "en": "Zayyana means to adorn, to make something look attractive. Al-Qurtubi points out exactly what the partners did: they made it look fair, and they did not do the killing. At-Tabari says they made the burying of daughters seem good to them. As-Sa'di describes how it worked over time. The deeds were ugly in the extreme, he says, and their partners went on adorning them until they counted among the good things and the admired traits. Nobody had to be forced. It was enough to keep repeating the praise.",
+            "bn": "যাইয়ানা মানে সাজানো, কোনো কিছুকে আকর্ষণীয় করে তোলা। শরিকেরা ঠিক কতটুকু করেছিল, কুরতুবী তা ধরিয়ে দেন: তারা কাজটাকে সুন্দর করে দেখিয়েছে, হত্যাটা নিজেরা করেনি। তাবারী বলেন, মেয়েদের জীবন্ত পুঁতে ফেলাকে তারা মানুষের চোখে ভালো করে তুলেছিল। সময়ের সঙ্গে এটা কীভাবে কাজ করত, সা'দী তা বর্ণনা করেন। কাজগুলো ছিল চরম কুৎসিত, কিন্তু শরিকেরা সাজিয়েই যেত, শেষে সেগুলো গণ্য হতো ভালো কাজ আর প্রশংসার গুণ বলে। কাউকে জোর করতে হয়নি। প্রশংসাটা বারবার শুনিয়ে যাওয়াই যথেষ্ট ছিল।"
+          },
+          {
+            "en": "The surah has used this verb before. In 6:122 the deeds of the disbelievers are made fair to them and no one is named as having done it; here the verse gives the doer a name. In 8:48 it is Shaytan who adorns people's deeds and then walks away from them. And 35:8 asks about the one whose evil deed has been made so fair to him that he sees it as good. Notice too the word li-kathirin, to many: the verse says many of them, and does not say all.",
+            "bn": "এ ক্রিয়াটি সূরায় আগেও এসেছে। ৬:১২২ আয়াতে কাফিরদের কাজ তাদের চোখে সুন্দর করা হয়েছে, কিন্তু কে করেছে তা বলা হয়নি। এখানে আয়াত তার পরিচয় দিচ্ছে। ৮:৪৮ আয়াতে মানুষের কাজ সাজিয়ে দেখায় শয়তান, তারপর তাদের ফেলে সরে পড়ে। আর ৩৫:৮ আয়াত প্রশ্ন তোলে এমন একজনকে নিয়ে, যার মন্দ কাজ তার চোখে এত সুন্দর করা হয়েছে যে সে সেটাকে ভালোই দেখে। আরেকটা শব্দ খেয়াল করার মতো: লিকাসীরিন, অনেকের কাছে। আয়াত বলছে তাদের অনেকের কথা, সবার কথা বলছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Second Reading From Syria",
+          "bn": "শামের আরেকটি কিরাআত"
+        },
+        "p": [
+          {
+            "en": "This verse is recited in two established ways. Most readers, whom al-Qurtubi lists as the people of Makkah and Madinah, Kufa and Basra, read zayyana, with the partners as those who made the killing seem fair. Ibn 'Amir, the reader of Syria, read zuyyina, was made fair, with qatlu awladahum shuraka'ihim: the killing of their children by their partners was made to seem fair. The word order is unusual, and the grammarians discussed it. Al-Qurtubi passes on al-Qushayri's answer: when a reading is established from the Prophet ﷺ by mass transmission, that is eloquent speech.",
+            "bn": "এ আয়াত প্রতিষ্ঠিত দুটি কিরাআতে পড়া হয়। অধিকাংশ কারী পড়েন যাইয়ানা। কুরতুবী তাঁদের পরিচয় দেন মক্কা-মদীনা, কুফা ও বসরার অধিবাসী বলে। এ পাঠে হত্যাকে সুন্দর করে দেখিয়েছে শরিকেরা। শামের কারী ইবন আমির পড়েছেন যুইয়িনা, অর্থাৎ সুন্দর করে দেখানো হয়েছে, আর তার সঙ্গে কাতলু আওলাদাহুম শুরাকাইহিম: শরিকদের হাতে তাদের সন্তানদের হত্যা। শব্দের এ বিন্যাস সচরাচর দেখা যায় না, ব্যাকরণবিদেরা তা নিয়ে আলোচনাও করেছেন। কুরতুবী কুশায়রীর জবাবটি তুলে দেন: কোনো কিরাআত যখন নবী ﷺ থেকে মুতাওয়াতির সূত্রে প্রমাণিত, তখন সেটিই বিশুদ্ধ ও সাবলীল ভাষা।"
+          },
+          {
+            "en": "The same passage adds that the like is found in the speech of the Arabs, and that the codex of 'Uthman has the word with a ya, which points to Ibn 'Amir's reading. The two readings then light up one scene from two sides. In the first, the partners only adorn the deed. In the second, the killing itself is ascribed to them. Al-Baghawi explains why: they did not carry it out, but they made it attractive and called people to it, so it is as though they had done it. Whoever sells a wrong has a share in it.",
+            "bn": "একই আলোচনায় আরও আছে, আরবদের কথাবার্তায় এমন বিন্যাসের নজির আছে, আর উসমানী মুসহাফে শব্দটি ইয়া দিয়ে লেখা, যা ইবন আমিরের কিরাআতের দিকেই ইশারা করে। দুই কিরাআত মিলে একই দৃশ্যকে দুই দিক থেকে আলো দেয়। প্রথমটিতে শরিকেরা কেবল কাজটাকে সাজায়। দ্বিতীয়টিতে হত্যাটাই তাদের নামে লেখা হয়। কারণটা বাগাভী বুঝিয়ে দেন: নিজের হাতে তারা করেনি, কিন্তু কাজটাকে লোভনীয় করেছে, মানুষকে সেদিকে ডেকেছে, তাই এ যেন তাদেরই করা। অন্যায়কে যে আকর্ষণীয় করে বেচে, অন্যায়ের ভাগও তার ঘাড়ে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Want, Shame, and a Vow",
+          "bn": "অভাব, লজ্জা আর মানত"
+        },
+        "p": [
+          {
+            "en": "What did the whisper use? Ibn Kathir names two fears: children were killed for fear of poverty, and daughters were buried alive for fear of disgrace. As-Sa'di divides them by sex, sons for fear of poverty and daughters for fear of shame. Mujahid speaks of fear of want, and al-Qurtubi mentions fear of captivity as well as need. Ibn Kathir sets 16:58 and 16:59 beside the verse, where a man's face darkens at news of a girl, and 81:8 and 81:9, where the buried girl is asked for what sin she was killed. Each of those verses has its own reflection.",
+            "bn": "কুমন্ত্রণা কোন দুর্বলতাকে কাজে লাগিয়েছিল? ইবন কাসীর দুটি ভয়ের কথা বলেন: সন্তান হত্যা করা হতো দারিদ্র্যের ভয়ে, আর মেয়েদের জীবন্ত পুঁতে ফেলা হতো লোকলজ্জার ভয়ে। সা'দী ভাগটা করেন ছেলে-মেয়ে ধরে: ছেলেদের বেলায় দারিদ্র্যের ভয়, মেয়েদের বেলায় লজ্জার। মুজাহিদ বলেন অভাবের ভয়ের কথা, আর কুরতুবী অভাবের সঙ্গে বন্দি হওয়ার ভয়ও উল্লেখ করেন। ইবন কাসীর পাশে রাখেন ১৬:৫৮ ও ১৬:৫৯, যেখানে মেয়ের খবরে এক লোকের মুখ কালো হয়ে যায়। আরও রাখেন ৮১:৮ ও ৮১:৯, যেখানে পুঁতে ফেলা মেয়েটিকে জিজ্ঞেস করা হবে কোন অপরাধে তাকে হত্যা করা হলো। এ আয়াতগুলোর প্রতিটির আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "Al-Baghawi, from al-Kalbi, adds a third road, and al-Qurtubi records it under 'it is said'. A man would swear that if so many sons were born to him, he would slaughter one of them. Here the motive was neither hunger nor shame. It was a vow, something that looked like devotion. Fear at least knows that it is fear. A wrong that arrives dressed as worship is harder to recognise, and that brings us to the two aims the verse now names.",
+            "bn": "বাগাভী কালবী থেকে তৃতীয় একটি পথের কথা যোগ করেন, কুরতুবীও 'বলা হয়' বলে তা উল্লেখ করেন। কোনো লোক কসম করত, তার এতজন ছেলে হলে একজনকে সে জবাই করবে। এখানে তাগিদটা ক্ষুধা নয়, লজ্জাও নয়। এ ছিল মানত, দেখতে যা ইবাদতের মতো। ভয় অন্তত জানে যে সে ভয়। কিন্তু যে অন্যায় ইবাদতের পোশাক পরে আসে, তাকে চেনা আরও কঠিন। আয়াত এবার যে দুটি উদ্দেশ্যের নাম নিচ্ছে, কথাটা আমাদের সেখানেই নিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Irda and Labs, the Two Aims",
+          "bn": "ইরদা ও লাবস: দুই উদ্দেশ্য"
+        },
+        "p": [
+          {
+            "en": "Li-yurduhum, to bring them to ruin. Al-Qurtubi calls the lam one of purpose and gives irda as destroying. The one who dies in this verse is the child, yet the ruin it names is the parent's. The Muyassar says so directly: to bring these fathers to destruction by taking a life that Allah had forbidden. The same verb appears in 41:23, where people are told that what they assumed about their Lord has ruined them. The whisperer posed as a friend with practical advice. The verse shows that he was working against the very people who trusted him.",
+            "bn": "লিইউরদূহুম, তাদের ধ্বংসে ফেলার জন্য। কুরতুবী বলেন, লামটি এখানে উদ্দেশ্য বোঝায়, আর ইরদা মানে ধ্বংস করা। এ আয়াতে প্রাণ যায় সন্তানের, অথচ যে ধ্বংসের নাম নেওয়া হলো তা বাবা-মায়ের। মুয়াসসার সোজাসুজিই বলে: আল্লাহ যে প্রাণ হারাম করেছেন তা কেড়ে নেওয়ার মধ্য দিয়ে এই বাবাদের ধ্বংসে ফেলা। একই ক্রিয়া আছে ৪১:২৩ আয়াতে, যেখানে মানুষকে বলা হয়, রব সম্পর্কে তোমাদের ধারণাই তোমাদের ধ্বংস করেছে। কুমন্ত্রণাদাতা এসেছিল বন্ধু সেজে, কাজের পরামর্শ নিয়ে। আয়াত দেখিয়ে দেয়, যারা তাকে বিশ্বাস করেছিল, সে কাজ করছিল তাদেরই বিরুদ্ধে।"
+          },
+          {
+            "en": "Wa-li-yalbisu 'alayhim dinahum, and to confuse their religion for them. As-Suddi and at-Tabari say: to mix it up for them. Al-Baghawi relays from Ibn Abbas (RA) that the aim was to bring doubt into their religion, for they had been on the religion of Isma'il (AS) and left it through this confusion. Al-Qurtubi adds that the religion of Isma'il (AS) had no killing of children in it, so the truth became covered over. 2:42 uses the same verb: do not mix the truth with falsehood. A custom had been laid over a prophet's teaching until people could no longer tell them apart.",
+            "bn": "ওয়া লিইয়ালবিসূ আলাইহিম দীনাহুম, আর তাদের দ্বীনকে তাদের কাছে গোলমেলে করে দেওয়ার জন্য। সুদ্দী ও তাবারী বলেন, দ্বীনকে তালগোল পাকিয়ে দেওয়া। বাগাভী ইবন আব্বাস (রাঃ) থেকে আনেন, উদ্দেশ্য ছিল দ্বীন নিয়ে তাদের মনে সন্দেহ ঢোকানো। তারা ছিল ইসমাইল (আঃ)-এর দ্বীনের উপর, এই বিভ্রান্তির পথেই তা ছেড়ে সরে গেছে। কুরতুবী যোগ করেন, ইসমাইল (আঃ)-এর দ্বীনে সন্তান হত্যা ছিল না, ফলে সত্যটাই ঢাকা পড়ে গেল। ২:৪২ আয়াতে একই ক্রিয়া: সত্যকে মিথ্যার সঙ্গে মিশিয়ো না। একজন নবীর শিক্ষার উপর প্রথার এমন আস্তর পড়েছিল যে মানুষ আর দুটোকে আলাদা করতে পারত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Willed Is Not Approved",
+          "bn": "ঘটতে দেওয়া মানে সন্তুষ্টি নয়"
+        },
+        "p": [
+          {
+            "en": "Wa-law sha'a Allahu ma fa'aluh: had Allah willed, they would not have done it. At-Tabari explains: He would have guided them to the truth and they would not have killed, but He left them without that help, and they obeyed the devils. As-Sa'di says He could have come between them and the deed, yet His wisdom left them to their acts, giving them respite. Ibn Kathir says it all happened by His will as a matter of what comes to be, with perfect wisdom; the abridged English edition adds that He dislikes these practices. 6:148 answers those who turned such words into an excuse.",
+            "bn": "ওয়া লাও শা-আল্লাহু মা ফাআলূহ: আল্লাহ চাইলে তারা এটা করত না। তাবারীর ব্যাখ্যা: তিনি তাদের সত্যের পথ দেখাতেন, তখন তারা হত্যা করত না। কিন্তু সেই সাহায্য তিনি দেননি, আর তারা শয়তানদের কথাই মেনেছে। সা'দী বলেন, আল্লাহ চাইলে তাদের আর এ কাজের মাঝখানে বাধা দিতে পারতেন, তবে তাঁর হিকমত তাদের অবকাশ দিয়ে নিজেদের কাজের উপর ছেড়ে দিয়েছে। ইবন কাসীর বলেন, জগতে যা ঘটে সবই তাঁর ইচ্ছায়, পূর্ণ হিকমতে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আরও আছে, এসব কাজ আল্লাহ অপছন্দ করেন। এমন কথাকে যারা অজুহাত বানিয়েছিল, তাদের জবাব আছে ৬:১৪৮ আয়াতে।"
+          },
+          {
+            "en": "Fa-dharhum wa-ma yaftarun, so leave them and what they invent. 6:112 closes with almost the same words. At-Tabari hears a threat in it: leave them, for I am watching them, and punishment is behind them. Ibn Kathir says: keep away from them and their ways, and Allah will judge between you and them. As-Sa'di hears comfort for the Prophet ﷺ: do not grieve over them, for they cannot harm Allah at all. Leaving them did not mean silence about the deed. Before this stretch of the surah ends, 6:151 has him recite aloud: do not kill your children out of poverty.",
+            "bn": "ফাযারহুম ওয়া মা ইয়াফতারূন, কাজেই তাদের আর তাদের বানানো কথাকে ছেড়ে দিন। ৬:১১২ আয়াতও শেষ হয় প্রায় একই শব্দে। তাবারী এতে সতর্কবাণী শোনেন: ছেড়ে দাও, আমি তাদের উপর নজর রাখছি, তাদের পেছনে শাস্তি আছে। ইবন কাসীর বলেন, তাদের আর তাদের রীতি থেকে দূরে থাকুন, আল্লাহই আপনার ও তাদের মধ্যে ফায়সালা করবেন। সা'দী শোনেন নবী ﷺ-এর জন্য সান্ত্বনা: তাদের জন্য দুঃখ করবেন না, তারা আল্লাহর কোনো ক্ষতিই করতে পারবে না। ছেড়ে দেওয়ার মানে কাজটা নিয়ে চুপ থাকা নয়। সূরার এ অংশ শেষ হওয়ার আগেই ৬:১৫১ আয়াতে তাঁকে শুনিয়ে দিতে বলা হয়: দারিদ্র্যের কারণে সন্তানদের হত্যা কোরো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Have Lost a Child",
+          "bn": "যদি আপনি সন্তান হারিয়ে থাকেন"
+        },
+        "p": [
+          {
+            "en": "Two things need saying plainly. First, the verse describes what some of the polytheists of Arabia did before Islam. It licenses nothing against any living person or community, and it is no ground for scorning any people or their descendants. Even then not everyone agreed to it. Al-Bukhari (3828) has a narration about Zayd ibn 'Amr ibn Nufayl, who would step in when a man meant to kill his daughter and take on her upkeep himself. It is not attached to this verse, and its wording is given in the reflection on 2:62.",
+            "bn": "দুটি কথা সোজাসুজি বলা দরকার। প্রথমত, আয়াতটি ইসলামের আগে আরবের কিছু মুশরিক কী করত তার বর্ণনা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না, কোনো জাতি বা তাদের বংশধরদের ছোট করার ভিত্তিও দেয় না। সে যুগেও সবাই এতে সায় দেয়নি। বুখারীতে (৩৮২৮) যায়দ ইবন আমর ইবন নুফায়লের কথা আছে। কেউ মেয়েকে হত্যা করতে চাইলে তিনি এগিয়ে আসতেন, মেয়েটির ভরণপোষণের ভার নিজে নিতেন। বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়। এর পুরো কথা আছে ২:৬২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Second, a parent whose child died through illness, accident or before birth is nowhere in this verse. It speaks of a deliberate killing, and grief is not guilt. A general narration, not tied to this verse, speaks to such a heart. In al-Bukhari (6424) Abu Hurayrah (RA) reports that Allah's Messenger ﷺ said, \"Allah says, 'I have nothing to give but Paradise as a reward to my believer slave, who, if I cause his dear friend (or relative) to die, remains patient (and hopes for Allah's Reward).'\"",
+            "bn": "দ্বিতীয়ত, যে মা-বাবার সন্তান অসুখে, দুর্ঘটনায় বা জন্মের আগেই মারা গেছে, এ আয়াতের কোথাও তাঁদের কথা নেই। আয়াত বলছে জেনেবুঝে করা হত্যার কথা। শোক কোনো অপরাধ নয়। এমন হৃদয়ের জন্য একটি সাধারণ হাদীস আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়। বুখারীতে (৬৪২৪) আবু হুরায়রা (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: 'আল্লাহ বলেন, আমার মুমিন বান্দার দুনিয়ার প্রিয়জনকে যখন আমি তুলে নিই আর সে সওয়াবের আশায় সবর করে, তখন আমার কাছে তার জন্য জান্নাত ছাড়া আর কোনো প্রতিদান নেই' (আমাদের অনুবাদ)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Praise Am I Repeating",
+          "bn": "কার সাজানো কথা আমি বলছি"
+        },
+        "p": [
+          {
+            "en": "What these people did is far from most readers, but the way they were led there is not. A wrong is praised, then repeated, then counted as normal, and someone weaker pays for it. So it helps to ask early. Who is telling me this is fine, and what do they want for me? Would I call it good if nobody had praised it first? As-Sa'di's description is a useful test: when something I once knew to be ugly begins to look admirable, the deed has not changed. Only its clothing has.",
+            "bn": "এ মানুষগুলো যা করেছিল, তা বেশির ভাগ পাঠকের জীবন থেকে অনেক দূরের। কিন্তু যে পথে তাদের সেখানে নেওয়া হয়েছিল, সে পথ দূরের নয়। একটা অন্যায়ের প্রশংসা হয়, কথাটা বারবার শোনা যায়, একসময় তা স্বাভাবিক হয়ে যায়, আর দাম দেয় দুর্বল কেউ। তাই প্রশ্নগুলো আগেভাগেই করা ভালো। কে আমাকে বলছে এতে দোষ নেই, আর সে আমার জন্য কী চায়? আগে কেউ প্রশংসা না করলে আমি কি একে ভালো বলতাম? সা'দীর বর্ণনা দিয়ে নিজেকে যাচাই করা যায়। যাকে একসময় কুৎসিত বলে জানতাম, তা যখন প্রশংসার যোগ্য লাগতে শুরু করে, তখন কাজটা বদলায়নি। বদলেছে শুধু তার পোশাক।"
+          },
+          {
+            "en": "The second reading turns the question round. If those who made the deed attractive are spoken of as though they had done it, then my own words matter too: the joke that makes a cruelty seem normal, the advice that tells a frightened parent a child is a burden. The same tongue can do the opposite. It can tell that parent that Allah provides, as 6:151 and 17:31 promise, and it can offer help along with the words. A prayer in the verse's own terms: O Allah, show us wrong as wrong, and keep our religion clear to us.",
+            "bn": "দ্বিতীয় কিরাআত প্রশ্নটা ঘুরিয়ে দেয় আমার দিকে। যারা কাজটাকে লোভনীয় করেছে, তাদের কথা যদি এমনভাবে বলা হয় যেন তারাই তা করেছে, তবে আমার মুখের কথারও ওজন আছে। যে রসিকতা কোনো নিষ্ঠুরতাকে স্বাভাবিক করে তোলে, যে পরামর্শ ভীত মা-বাবাকে বোঝায় সন্তান একটা বোঝা, সেসবও হিসাবে আসে। এই জিভ উল্টো কাজও করতে পারে। সেই মা-বাবাকে সে বলতে পারে, রিযক আল্লাহই দেন, যেমন ওয়াদা আছে ৬:১৫১ ও ১৭:৩১ আয়াতে। কথার সঙ্গে বাড়িয়ে দিতে পারে সাহায্যের হাতও। আয়াতের শব্দ ধরেই একটি দোয়া: হে আল্লাহ, মন্দকে আমাদের চোখে মন্দই দেখান, আর আমাদের দ্বীনকে আমাদের কাছে পরিষ্কার রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "6:138": {
     "sections": [
       {
