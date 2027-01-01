@@ -75383,6 +75383,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not wait for a greater share before you learn to give: open your hand with the little you hold now, and leave to Allah what others would do with more.",
     "lessonBn": "দিতে শেখার জন্য বড় ভাগের অপেক্ষায় থাকবেন না। এখন হাতে যেটুকু আছে তা দিয়েই মুঠো খুলুন, আর বেশি পেলে অন্যরা কী করত, সে বিচার আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "36:8": {
+    "reflectionEn": "Picture a person whose hands are locked to the neck, with iron pushed up under the jaw. The head is forced high. From a distance that lifted chin might pass for dignity, yet it cannot come down, and the eyes above it cannot find the ground. This is how the verse draws people who had met the warning and kept refusing it. I am not asked to look around for who else wears that collar. I am asked to feel my own neck. Can I still lower my head when someone corrects me? Can my hand still open when a good deed is within reach? While I can bow, give and listen, I want to do those things today, before stiffness becomes the only posture I know.",
+    "reflectionBn": "এমন একজন মানুষের কথা ভাবুন, যার দুই হাত গলার সঙ্গে আটকানো, আর চোয়ালের নিচে ঠেসে আছে লোহা। মাথা তাই জোর করে উঁচু হয়ে আছে। দূর থেকে দেখলে ওই তোলা থুতনিকে মর্যাদা বলে ভুল হতে পারে। অথচ সে মাথা নামাতে পারে না, তার চোখ মাটি খুঁজে পায় না। সতর্কবাণী পেয়েও যারা বারবার ফিরিয়ে দিয়েছে, আয়াত তাদের ছবি এভাবেই আঁকে। আর কার গলায় এ বেড়ি আছে, তা খুঁজে বেড়ানো আমার কাজ নয়। আমাকে হাত দিয়ে দেখতে হবে নিজের গলা। কেউ ভুল ধরিয়ে দিলে আমি কি এখনো মাথা নিচু করতে পারি? নেক কাজ হাতের নাগালে এলে আমার হাত কি এখনো খোলে? যতদিন ঝুঁকতে, দিতে আর শুনতে পারছি, কাজগুলো আজই করতে চাই, শক্ত হয়ে থাকাটাই আমার একমাত্র ভঙ্গি হয়ে ওঠার আগে।",
+    "pointsEn": [
+      "When was I last corrected, and did my head go down to think or up to defend?",
+      "Which good deed has been within my reach for weeks while my hand stayed closed?",
+      "Is there something I call confidence that is really an unwillingness to look at where I am standing?",
+      "Whom have I quietly written off as unable to change, when that judgement was never mine to make?",
+      "When my forehead touches the ground in prayer today, what stiffness do I want to leave there?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কেউ আমার ভুল ধরিয়ে দিয়েছে? তখন মাথাটা কি ভাবতে গিয়ে নিচু হয়েছিল, নাকি নিজেকে বাঁচাতে উঁচু হয়েছিল?",
+      "কোন নেক কাজটা কয়েক সপ্তাহ ধরে হাতের নাগালে, অথচ আমার হাত বন্ধই থেকে গেছে?",
+      "এমন কিছু কি আছে যাকে আমি আত্মবিশ্বাস বলি, অথচ আসলে তা নিজের অবস্থার দিকে তাকাতে না চাওয়া?",
+      "কাকে আমি মনে মনে বাতিল করে দিয়েছি এই ভেবে যে সে আর বদলাবে না, অথচ সে রায় দেওয়ার ভার আমার ছিলই না?",
+      "আজ নামাজে কপাল যখন মাটি ছোঁবে, কোন কঠোরতাটা আমি সেখানে রেখে আসতে চাই?"
+    ],
+    "lessonEn": "A head that will not bow sees less, not more. While your neck still bends and your hand still opens, accept correction, do good, and leave the judging of others to Allah.",
+    "lessonBn": "যে মাথা নোয়ায় না, সে বেশি নয়, কমই দেখে। ঘাড় যতদিন নোয়ে আর হাত যতদিন খোলে, ভুল ধরিয়ে দিলে মেনে নিন, নেক কাজ করুন, আর অন্যের বিচার আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 

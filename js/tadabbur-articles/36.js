@@ -451,6 +451,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words, One Collar",
+          "bn": "দশটি শব্দে একটি বেড়ি"
+        },
+        "p": [
+          {
+            "en": "Inna ja'alna fi a'naqihim aghlalan fa-hiya ila'l-adhqani fa-hum muqmahun: indeed, We have put shackles on their necks, and they are to their chins, so they are with heads kept aloft. Ten Arabic words. The people meant are those of the two verses before: a people whose forefathers were not warned (36:6), most of whom do not believe (36:7). Each small fa carries the picture further. The neck is bound, the binding reaches the chin, and the last word shows what that does to the head.",
+            "bn": "ইন্না জাআলনা ফী আ'নাকিহিম আগলালান ফাহিয়া ইলাল আযকানি ফাহুম মুকমাহূন: আমি তাদের গলায় বেড়ি পরিয়েছি, তা থুতনি পর্যন্ত পৌঁছেছে, তাই তাদের মাথা উঁচু হয়ে আছে। আরবিতে দশটি শব্দ। কথাটা আগের দুই আয়াতের লোকদের নিয়ে: যাদের বাপ-দাদাদের সতর্ক করা হয়নি (৩৬:৬), আর যাদের বেশির ভাগ ঈমান আনে না (৩৬:৭)। ছোট্ট 'ফা' অক্ষরটি বারবার এসে ছবিটাকে ধাপে ধাপে এগিয়ে নেয়। প্রথমে গলা বাঁধা পড়ে, তারপর বাঁধন থুতনিতে গিয়ে ঠেকে, আর শেষ শব্দে দেখা যায় মাথার কী দশা হলো।"
+          },
+          {
+            "en": "As-Sa'di explains ghull, the singular of aghlal, by comparison: it is what the neck is bound with, and it is to the neck what a fetter is to the leg. Al-Qurtubi, on 13:5, brings in the hand: a band by which the hand is tied to the neck. Adhqan is the plural of dhaqan, which at-Tabari defines as the place where the two jawbones meet. As-Sa'di also says why the verse is here. It names the obstacles that kept faith from reaching their hearts. The iron is at the neck, but the concern is the heart.",
+            "bn": "আগলাল শব্দের একবচন গুল। সা'দী তুলনা দিয়ে বোঝান: গুল হলো যা দিয়ে গলা বাঁধা হয়, পায়ের জন্য শিকল যেমন, গলার জন্য এটি তেমন। ১৩:৫ আয়াতের আলোচনায় কুরতুবী হাতের কথাও আনেন: এ এমন এক বেড়, যা দিয়ে হাতকে গলার সঙ্গে বাঁধা হয়। আযকান হলো যাকানের বহুবচন। তাবারী এর অর্থ করেন, দুই চোয়ালের হাড় যেখানে এসে মেলে। আয়াতটি এখানে কেন, সেটাও সা'দী বলেন। তাদের অন্তরে ঈমান পৌঁছাতে যেসব জিনিস বাধা হয়ে দাঁড়িয়েছিল, এখানে তারই উল্লেখ। লোহা গলায়, কিন্তু আসল কথা অন্তরের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hands Left Unmentioned",
+          "bn": "যে হাতের কথা বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "A question of grammar opens the discussion. Fa-hiya, and they are to the chins: what are they? At-Tabari answers that it is the right hands, gathered by the shackles to the necks. The verse points to them with a pronoun though it has not named them, because its hearers knew what was meant: when shackles are on the neck, the hands of the shackled person are always drawn up to it. Al-Baghawi and al-Qurtubi also take the pronoun to mean the hands, and Ibn Kathir says the hands are intended even though only the neck is mentioned.",
+            "bn": "আলোচনা শুরু হয় একটা ব্যাকরণের প্রশ্ন দিয়ে। ফাহিয়া, আর তা থুতনি পর্যন্ত: এই 'তা' কী? তাবারীর উত্তর, ডান হাত, বেড়ি দিয়ে যা গলার সঙ্গে জড়ো করা। হাতের নাম না নিয়েই আয়াত সর্বনাম দিয়ে সেদিকে ইশারা করেছে, কারণ শ্রোতারা কথাটা বুঝত। গলায় বেড়ি পড়লে বন্দির হাতও সব সময় গলার কাছে টেনে বাঁধা থাকে। বাগাভী আর কুরতুবীও সর্বনামটির অর্থ করেন হাত। ইবন কাসীর বলেন, মুখে শুধু গলার কথা এলেও হাতও এখানে উদ্দেশ্য।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir support this with the same couplet, in which a poet names only the good he is seeking and yet asks which will meet him, the good or the evil. Al-Qurtubi compares 16:81, where garments guard from heat and the cold is left for the listener to supply; the reflection on 16:81 follows that silence further. As-Sa'di reads more simply. The shackles themselves are so large that they have reached the chins and pushed the heads upward. By either road the reader arrives at the same raised chin.",
+            "bn": "এর পক্ষে তাবারী ও ইবন কাসীর একই কবিতা আনেন। কবি সেখানে শুধু যে কল্যাণ খুঁজছেন তার নাম নেন, অথচ প্রশ্ন করেন কোনটা তাঁর সামনে পড়বে, কল্যাণ না অকল্যাণ। কুরতুবী তুলনা দেন ১৬:৮১ আয়াতের সঙ্গে। সেখানে পোশাক গরম থেকে বাঁচায় বলা হয়েছে, ঠান্ডার কথাটা শ্রোতা নিজেই বুঝে নেয়। ১৬:৮১ আয়াতের আলোচনায় সেই না-বলা কথার বিস্তারিত আছে। সা'দীর পাঠ আরও সরল। বেড়িগুলোই এত বড় যে থুতনিতে গিয়ে ঠেকেছে আর মাথাকে উপরে ঠেলে দিয়েছে। যে পথেই যান, শেষে দেখা যায় সেই একই উঁচু থুতনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Muqmahun Looks Like",
+          "bn": "মুকমাহূন দেখতে কেমন"
+        },
+        "p": [
+          {
+            "en": "The last word holds the posture. At-Tabari sets two explanations side by side. Some scholars of Arabic from Basra said that the chin is brought down until it rests on the chest and then the head is raised. Some of the Kufans said that a muqmah is whoever lowers his gaze after raising his head. Al-Baghawi joins the two features, a head lifted and eyes cast down. Ibn Kathir and as-Sa'di speak only of the raised head, and as-Sa'di adds the painful part: the shackle is so tight that they are unable to lower it.",
+            "bn": "ভঙ্গিটা ধরা আছে শেষ শব্দে। তাবারী দুটি ব্যাখ্যা পাশাপাশি রাখেন। বসরার কোনো কোনো আরবি ভাষাবিদ বলেন, থুতনি নামিয়ে বুকে ঠেকানো হয়, তারপর মাথা তোলা হয়। কুফার কেউ কেউ বলেন, মাথা তোলার পর যে চোখ নামিয়ে রাখে, সে-ই মুকমাহ। বাগাভী দুটো বৈশিষ্ট্য এক করেন: মাথা উঁচু, চোখ নিচু। ইবন কাসীর ও সা'দী বলেন শুধু উঁচু মাথার কথা। সা'দী সঙ্গে কষ্টের দিকটাও জুড়ে দেন: বেড়ি এত আঁট যে তারা মাথা নামাতেই পারে না।"
+          },
+          {
+            "en": "Al-Qurtubi passes on a demonstration. 'Abdullah ibn Yahya related that 'Ali ibn Abi Talib (RA) showed people the posture with his own body: he put his hands under his beard, pressed them there and raised his head. An-Nahhas, whom al-Qurtubi quotes, calls this the finest thing related about the word. Al-Qurtubi gives no fuller chain, so it stands here simply as he relays it. With both hands fixed under the jaw, the eyes go to the ceiling and the feet disappear from view.",
+            "bn": "কুরতুবী একটা হাতে-কলমে দেখানো ব্যাখ্যা তুলে ধরেন। আবদুল্লাহ ইবন ইয়াহইয়া বর্ণনা করেন, আলী ইবন আবী তালিব (রাঃ) নিজের শরীর দিয়ে ভঙ্গিটা মানুষকে দেখিয়েছিলেন। তিনি দুই হাত দাড়ির নিচে রেখে চেপে ধরলেন, তারপর মাথা তুললেন। কুরতুবী নাহহাসের কথাও আনেন: এ শব্দ নিয়ে যত বর্ণনা আছে, তার মধ্যে এটিই সবচেয়ে সুন্দর। কুরতুবী এর পূর্ণ সনদ দেননি, তাই তিনি যেভাবে এনেছেন, এখানেও সেভাবেই রাখা হলো। দুই হাত চোয়ালের নিচে আটকে থাকলে চোখ চলে যায় ছাদের দিকে, নিজের পা আর দেখা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Camel That Would Not Drink",
+          "bn": "যে উট পানি খেতে চায়নি"
+        },
+        "p": [
+          {
+            "en": "The Arabs knew this root from their animals. Al-Qurtubi cites al-Asma'i: the verb is used when a rider pulls the bridle so that the animal lifts its head. It is used too of a camel that raises its head at the trough and refuses to drink, and of camels brought to water that do not drink because of illness or cold. Al-Azhari, whom al-Qurtubi and al-Baghawi both quote, ties it to the verse: once the hands were shackled at the necks, the shackles pushed chins and heads upward. In al-Qurtubi's version he adds, like camels raising their heads.",
+            "bn": "আরবরা শব্দটির মূল চিনত নিজেদের পশু থেকে। কুরতুবী আসমাঈর কথা আনেন: আরোহী লাগাম টানলে পশু যখন মাথা তোলে, তখন এই ক্রিয়া ব্যবহার হয়। যে উট হাউজের ধারে এসে মাথা তুলে নেয়, পানি খেতে চায় না, তার বেলায়ও শব্দটি চলে। আবার রোগে বা ঠান্ডায় যে উট পানির কাছে এসেও খায় না, তার বেলায়ও। আযহারীর কথা কুরতুবী ও বাগাভী দুজনেই এনেছেন। তিনি একে আয়াতের সঙ্গে মেলান: হাত যখন গলার কাছে বেড়িতে বাঁধা পড়ল, বেড়ি তাদের থুতনি আর মাথা উপরে ঠেলে দিল। কুরতুবীর বর্ণনায় তিনি আরও বলেন, উট যেমন মাথা তোলে।"
+          },
+          {
+            "en": "The same root has a happier use. Ibn Kathir recalls Umm Zar', from the long story that 'A'isha (RA) tells, who drinks until she is satisfied and then lifts her head. In al-Bukhari (5189) her word appears with the letter nun; al-Bukhari then notes that some transmitted it with mim, fa-ataqammah, and says that this is sounder. The narration does not speak of our verse and only shows how the word was used. One head goes up because thirst has been met. Another goes up while the water is still there, untouched.",
+            "bn": "একই মূলের সুখের ব্যবহারও আছে। আয়েশা (রাঃ) যে দীর্ঘ কাহিনি শোনান, তার উম্মু যারের কথা ইবন কাসীর মনে করিয়ে দেন। তিনি তৃপ্তি মিটিয়ে পান করেন, তারপর মাথা তোলেন। বুখারীতে (৫১৮৯) তাঁর শব্দটি এসেছে নূন অক্ষর দিয়ে। এরপর বুখারী জানান, কেউ কেউ শব্দটি মীম দিয়ে বর্ণনা করেছেন, ফাআতাকাম্মাহ, আর সেটিই বেশি সহীহ। বর্ণনাটি আমাদের আয়াত নিয়ে নয়, শব্দটা কীভাবে চলত শুধু তা-ই দেখায়। একজনের মাথা ওঠে তৃষ্ণা মিটেছে বলে। আরেকজনের মাথা ওঠে, অথচ পানি সামনে পড়ে থাকে, ছোঁয়াও হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Likeness, Event or Hereafter",
+          "bn": "উপমা, ঘটনা, না আখিরাত"
+        },
+        "p": [
+          {
+            "en": "Were there ever real shackles? Al-Baghawi reports from the scholars of meanings that this is said by way of a likeness and that no shackle was there: the sense is, We held them back from faith by barriers. Al-Qurtubi gives the same approach from Yahya ibn Sallam and Abu 'Ubayda, an example Allah struck for people who hold back from guidance as a shackled man is held back. Ibn Kathir and al-Muyassar also explain the verse by comparison, and Ma'arif al-Qur'an says that the majority of commentators took it as a similitude.",
+            "bn": "সত্যিই কি কোনো বেড়ি ছিল? অর্থবিশারদদের কাছ থেকে বাগাভী জানান, কথাটা উপমা হিসেবে বলা, সেখানে কোনো বেড়ি ছিল না। মানে দাঁড়ায়: নানা বাধা দিয়ে আমি তাদের ঈমান থেকে আটকে রেখেছি। ইয়াহইয়া ইবন সাল্লাম ও আবু উবাইদার নামে কুরতুবীও একই ব্যাখ্যা আনেন। বেড়ি-পরা মানুষ যেমন আটকে থাকে, হিদায়াত থেকে তাদের বিরত থাকাও তেমন, আল্লাহ তারই উদাহরণ দিয়েছেন। ইবন কাসীর আর মুয়াসসারও আয়াতটি বোঝান তুলনা দিয়ে। মাআরিফুল কুরআন বলে, বেশির ভাগ তাফসীরকার একে উপমা হিসেবেই নিয়েছেন।"
+          },
+          {
+            "en": "Others connect it to an event. Al-Baghawi opens with the report, and al-Qurtubi gives it under it is said, that the verse came down about Abu Jahl and two men of Makhzum who meant to harm the Prophet ﷺ as he prayed. Neither gives a chain here, and Ma'arif says most such narrations are weak and cannot be the basis of the tafsir. The reflection on 36:9 describes these reports; nothing here rests on them. None of the commentaries read here attaches a sound hadith of the Prophet ﷺ to this verse as its explanation or its occasion.",
+            "bn": "অন্যরা আয়াতটিকে একটা ঘটনার সঙ্গে মেলান। বাগাভী শুরুই করেন সেই বর্ণনা দিয়ে, আর কুরতুবী আনেন 'বলা হয়' বলে: আয়াতটি নাযিল হয়েছে আবু জাহল ও মাখযূম গোত্রের দুজনকে নিয়ে, যারা নামাজরত নবী ﷺ-এর ক্ষতি করতে চেয়েছিল। দুজনের কেউই এখানে সনদ দেননি। মাআরিফুল কুরআন বলে, এ ধরনের বেশির ভাগ বর্ণনা দুর্বল, এগুলোর উপর তাফসীরের ভিত্তি রাখা যায় না। ৩৬:৯ আয়াতের আলোচনায় বর্ণনাগুলোর কথা আছে, এখানে কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই। এখানে পড়া কোনো তাফসীরই আয়াতটির ব্যাখ্যা বা নাযিলের কারণ হিসেবে নবী ﷺ-এর কোনো সহীহ হাদীস আনে না।"
+          },
+          {
+            "en": "A third reading looks ahead. Al-Qurtubi records, again under it is said, that the verse points to what will be done to some people tomorrow in the Fire, with shackles and chains placed on their necks as in 40:71, and that a past verb is used to tell of it. At-Tabari explains 40:71 of shackles set on necks in Hell, and 76:4 of hands bound by them to the necks. The reflection on 13:5 meets a similar division over the collars there. Al-Qurtubi lists the readings in turn, and here too they are left side by side.",
+            "bn": "তৃতীয় ব্যাখ্যা তাকায় সামনের দিকে। কুরতুবী এটিও আনেন 'বলা হয়' বলে: কাল আগুনে কিছু মানুষের সঙ্গে যা করা হবে, আয়াত সেদিকেই ইশারা করছে। ৪০:৭১ আয়াতে যেমন আছে, তাদের গলায় বেড়ি আর শিকল পরানো হবে, আর সে খবর দেওয়া হয়েছে অতীতকালের ক্রিয়ায়। তাবারী ৪০:৭১ আয়াতের ব্যাখ্যা করেন জাহান্নামে গলায় বেড়ি পরানো দিয়ে, আর ৭৬:৪ আয়াতের ব্যাখ্যায় বলেন, তা দিয়ে হাত বাঁধা হবে গলার সঙ্গে। ১৩:৫ আয়াতের বেড়ি নিয়েও প্রায় এমন মতভেদ আছে, সেখানকার আলোচনায় তা পাবেন। কুরতুবী ব্যাখ্যাগুলো একের পর এক সাজিয়ে দেন, এখানেও সেগুলো পাশাপাশি রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Bound Hand Misses",
+          "bn": "বাঁধা হাত যা করতে পারে না"
+        },
+        "p": [
+          {
+            "en": "If the shackle is a likeness, what exactly does it stop? Al-Farra', quoted by al-Baghawi and al-Qurtubi, says: spending in the way of Allah. He sets it beside 17:29, where the hand must not be chained to the neck. The report from Ibn 'Abbas (RA), which at-Tabari and Ibn Kathir carry, cites the same verse but reaches wider: their hands are tied to their necks and they cannot stretch them out to any good. At-Tabari's own words agree, hands not opened for any good thing, and Qatada says they are shackled from every good.",
+            "bn": "বেড়ি যদি উপমা হয়, তবে তা ঠিক কী আটকায়? বাগাভী ও কুরতুবী ফাররার কথা আনেন: আল্লাহর পথে খরচ করা। তিনি একে মেলান ১৭:২৯ আয়াতের সঙ্গে, যেখানে হাত গলায় বেঁধে রাখতে নিষেধ করা হয়েছে। ইবন আব্বাস (রাঃ)-এর বর্ণনা তাবারী ও ইবন কাসীর দুজনেই এনেছেন। তাতেও ওই একই আয়াত আসে, তবে অর্থ আরও ছড়ানো: তাদের হাত গলার সঙ্গে বাঁধা, কোনো ভালো কাজের দিকেই তারা হাত বাড়াতে পারে না। তাবারীর নিজের কথাও তা-ই, কোনো কল্যাণের জন্য সে হাত খোলে না। কাতাদা বলেন, সব কল্যাণ থেকেই তারা বেড়িতে আটকা।"
+          },
+          {
+            "en": "So the circle widens from reading to reading: money for al-Farra', every good deed for Ibn 'Abbas (RA), Qatada and at-Tabari, and faith itself for the scholars al-Baghawi reports. The two verses also speak differently. 17:29 is a command: do not let the hand become like this, so there is still something to be done. 36:8 describes a state already there. A reader who finds his hand growing slow to give, or to help, should hear 17:29, where a command can still be obeyed.",
+            "bn": "ব্যাখ্যা থেকে ব্যাখ্যায় তাই পরিধিটা বড় হতে থাকে। ফাররার কাছে তা টাকাপয়সা। ইবন আব্বাস (রাঃ), কাতাদা আর তাবারীর কাছে প্রতিটি ভালো কাজ। আর বাগাভী যাঁদের কথা এনেছেন, তাঁদের কাছে খোদ ঈমান। দুই আয়াতের কথা বলার ধরনেও তফাত আছে। ১৭:২৯ হলো আদেশ: হাতটাকে এমন হতে দিয়ো না। মানে, করার মতো কিছু এখনো আছে। ৩৬:৮ আয়াতে অবস্থাটা আগে থেকেই হয়ে আছে। দান করতে বা কাউকে সাহায্য করতে যে পাঠক টের পান তাঁর হাত ধীর হয়ে আসছে, তিনি যেন কান পাতেন ১৭:২৯ আয়াতে, যেখানে হুকুম মানার সুযোগ এখনো খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Head High, Sight Lost",
+          "bn": "মাথা উঁচু, দৃষ্টি হারানো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also records a reading that turns on the posture itself. In their arrogance towards the truth these people became like a man whose hand is shackled to his neck: his head stays raised and he does not lower it, his eyes stay lowered and he does not open them. The arrogant person, he adds, is described as having an upright neck. The likeness then quietly reverses what pride believes about itself. From outside, the lifted chin may look like strength. Inside the verse, it is only what the iron is doing to him.",
+            "bn": "কুরতুবী আরেকটি ব্যাখ্যা আনেন, যা দাঁড়িয়ে আছে এই ভঙ্গিটারই উপর। সত্যের সামনে অহংকার করতে করতে এই লোকেরা এমন মানুষের মতো হয়ে গেছে, যার হাত গলায় বেড়ি দিয়ে বাঁধা। তার মাথা উঁচুই থাকে, সে নামায় না। চোখ নামানোই থাকে, সে খোলে না। তিনি আরও বলেন, অহংকারী মানুষের পরিচয় দেওয়া হয় খাড়া ঘাড় দিয়ে। অহংকার নিজেকে যা ভাবে, উপমাটি চুপচাপ তা উল্টে দেয়। বাইরে থেকে তোলা থুতনিকে শক্তি মনে হতে পারে। আয়াতের ভেতরে তা শুধু গলার লোহার কাজ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an dwells on the danger. People whose faces and eyes are forced upward cannot see their way on the ground, and nobody in that state is safe from falling into a ditch. Al-Muyassar says their heads were forced up towards the sky, and that they neither see the truth nor find their way to it. The next verse adds the walls and the covering, which the reflection on 36:9 takes up. Here one detail is enough. Lowering the head is also what a person does to check his footing, and to admit that he may have missed a step.",
+            "bn": "মাআরিফুল কুরআন বিপদের দিকটা খুলে বলে। যাদের মুখ আর চোখ জোর করে উপরে তোলা, তারা মাটিতে নিজের পথ দেখতে পায় না। এ অবস্থায় গর্তে পড়ে যাওয়ার ভয় থেকে কেউ নিরাপদ নয়। মুয়াসসার বলে, তাদের মাথা আকাশের দিকে তুলতে বাধ্য করা হয়েছে, তারা সত্য দেখে না, তার দিকে পথও পায় না। পরের আয়াতে আসে প্রাচীর আর আবরণ, ৩৬:৯ আয়াতের আলোচনায় সেসব আছে। এখানে একটা কথাই যথেষ্ট। পা কোথায় পড়ছে দেখতে মানুষ মাথা নিচু করে। কোথাও পা ফসকে থাকতে পারে, এ কথা মানতেও মাথা নিচু করতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Have Put, and They Refused",
+          "bn": "আমি পরিয়েছি, তারাও ফিরিয়েছে"
+        },
+        "p": [
+          {
+            "en": "The verse says We have put, and the commentators relate that to the people's own refusal in different ways. Ibn Kathir speaks of those for whom wretchedness has been decreed. Al-Qurtubi says the holding back is by the creation of disbelief in their hearts, and that others explain it as the withdrawal of Allah's help, a penalty for their disbelief. Al-Muyassar describes people to whom the truth was offered, who rejected it and persisted. Ma'arif says human beings were given a choice, and whoever chooses disbelief is supplied with what leads further along it. This article reports these explanations and settles nothing between them.",
+            "bn": "আয়াতে আছে 'আমি পরিয়েছি'। ওই লোকদের নিজেদের প্রত্যাখ্যানের সঙ্গে কথাটা কীভাবে মেলে, তাফসীরকারেরা তা বলেন নানাভাবে। ইবন কাসীর বলেন তাদের কথা, যাদের জন্য দুর্ভাগ্য নির্ধারিত হয়ে গেছে। কুরতুবী বলেন, এই আটকে রাখা হয় তাদের অন্তরে কুফর সৃষ্টির মাধ্যমে। অন্য একদলের মতে, তা হয় আল্লাহর তাওফীক তুলে নেওয়ার মাধ্যমে, তাদের কুফরের শাস্তি হিসেবে। মুয়াসসার বলে এমন লোকদের কথা, যাদের সামনে সত্য তুলে ধরা হয়েছিল, তারা তা ফিরিয়ে দিয়ে জেদ ধরে থেকেছে। মাআরিফুল কুরআন বলে, মানুষকে বেছে নেওয়ার সুযোগ দেওয়া হয়েছে, আর যে কুফর বেছে নেয়, সে পথে এগোনোর উপকরণ তার জুটে যায়। এ প্রবন্ধ কথাগুলো শুধু জানায়, এগুলোর মধ্যে কোনো মীমাংসা করে না।"
+          },
+          {
+            "en": "The passage itself keeps moving. 36:10 says that for these people warning and not warning are the same, and then 36:11 names the person whom the warning does reach, who follows the reminder and fears the Most Merciful unseen. Nothing in the verse tells a reader that the collar is on his own neck, and he should not use it to excuse himself from trying. The sensible response to such a picture is to lower the head and listen.",
+            "bn": "আয়াতগুলো কিন্তু এখানে থামে না। ৩৬:১০ বলে, এদের কাছে সতর্ক করা আর না করা সমান। তার পরেই ৩৬:১১ জানায় সতর্কবাণী কার কাছে পৌঁছায়: যে উপদেশ মেনে চলে আর না দেখেও পরম দয়াময়কে ভয় করে। পাঠকের নিজের গলায় বেড়ি পড়ে গেছে, এমন কথা আয়াতে কোথাও নেই। এ আয়াতকে চেষ্টা ছেড়ে দেওয়ার অজুহাতও বানানো চলে না। এমন ছবি দেখে বুদ্ধিমানের কাজ হলো মাথা নিচু করা আর মন দিয়ে শোনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Ours to Fasten",
+          "bn": "বেড়ি পরানো আমাদের কাজ নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people of the Prophet's ﷺ own time who had heard the warning and refused it. It licenses nothing against any living person or community. Nobody today may be called shackled or sealed on the strength of it, and it gives no one permission to chain, humiliate or despise another human being. The speaker who says We have put is Allah, and the knowledge of who stands where belongs to Him. A relative who will not listen this year is not a person in this verse.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যাদের কথা বলে, শুধু তাদেরই কথা বলে: নবী ﷺ-এর সময়ের সেই লোকেরা, যারা সতর্কবাণী শুনে ফিরিয়ে দিয়েছিল। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। এর জোরে আজ কাউকে বেড়ি-পরা বা মোহর-মারা বলা যায় না। কাউকে শিকলে বাঁধার, অপমান করার বা তুচ্ছ করার অনুমতিও এতে নেই। 'আমি পরিয়েছি' কথাটা আল্লাহর, আর কে কোন অবস্থায় আছে সে জ্ঞানও তাঁরই। যে আত্মীয় এ বছর কথা শুনছেন না, তিনি এ আয়াতের কোনো চরিত্র নন।"
+          },
+          {
+            "en": "For the reader, the collar leaves three places to check. The hand: is there a good I could do today that it has not moved towards? The chin: when did I last hear a correction to the end before answering? The eyes: do I know the state of my own prayers, debts and promises, or am I looking over them? Then comes a posture this iron would never allow. In prayer the head goes down until the forehead is on the ground. Whoever can still do that freely can ask there for an open hand and a neck that bends.",
+            "bn": "পাঠকের জন্য এই বেড়ি তিনটি জায়গা দেখিয়ে দেয়, যেগুলো পরখ করা দরকার। হাত: আজ করা যেত এমন কোনো ভালো কাজ কি আছে, যার দিকে হাতটা এগোয়নি? থুতনি: জবাব দেওয়ার আগে কারও সংশোধনের কথা শেষ পর্যন্ত কবে শুনেছি? চোখ: নিজের নামাজ, দেনা আর ওয়াদার খবর কি আমি রাখি, নাকি সেগুলোর উপর দিয়ে তাকিয়ে থাকি? এরপর আসে এমন এক ভঙ্গি, এই লোহা যা কখনো করতে দিত না। নামাজে মাথা নামতে নামতে কপাল মাটিতে ঠেকে। যিনি এখনো নির্দ্বিধায় তা পারেন, তিনি সেখানেই চেয়ে নিতে পারেন একটা খোলা হাত আর একটা নোয়ানো ঘাড়।"
+          }
+        ]
+      }
+    ]
+  },
   "36:9": {
     "sections": [
       {
