@@ -74383,6 +74383,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a duty frightens you, bring the fear to Allah and ask for help; do not hand the duty back and sit down.",
     "lessonBn": "কোনো দায়িত্ব ভয় ধরালে সে ভয় নিয়ে আল্লাহর কাছে যান, সাহায্য চান; দায়িত্বটা ফিরিয়ে দিয়ে বসে পড়বেন না।"
+  },
+  "5:14": {
+    "reflectionEn": "A people gave Allah their word, were reminded of it, and let a portion of the reminder slip. They did not throw all of it away. They left a share. What came next was not a famine or a flood. It was each other: enmity and hatred, clinging like glue. This tells me about a past I am not asked to judge, for the verse ends by saying Allah Himself will tell them what they used to do. It gives me no one to look down on. It asks about my own word to Him. Which part of what I was taught have I quietly set aside? And could the coldness in my home, or in my mosque, have begun with something we all stopped doing?",
+    "reflectionBn": "একদল মানুষ আল্লাহকে কথা দিয়েছিল। সে কথা তাদের মনে করিয়েও দেওয়া হয়েছিল, তবু তার একটা অংশ তারা হাতছাড়া করল। সবটা ছুড়ে ফেলেনি, একটা ভাগ ফেলে রেখেছিল। এরপর যা এল তা দুর্ভিক্ষ নয়, বন্যাও নয়। এল নিজেদের মধ্যেই শত্রুতা আর ঘৃণা, আঠার মতো লেগে থাকা। এ এমন এক অতীতের কথা, যার বিচার করতে আমাকে বলা হয়নি। আয়াতের শেষেই আছে, তারা কী করত তা আল্লাহ নিজেই তাদের জানিয়ে দেবেন। কাউকে ছোট করে দেখার সুযোগ এ আয়াত আমাকে দেয় না। প্রশ্নটা আসে আমার নিজের দেওয়া কথা নিয়ে। যা শিখেছি, তার কোন অংশটা চুপচাপ সরিয়ে রেখেছি? আমার ঘরে বা মসজিদে যে শীতলতা, তার শুরু কি এমন কিছু থেকে, যা আমরা সবাই মিলে ছেড়ে দিয়েছি?",
+    "pointsEn": [
+      "Which reminder do I still know by heart but no longer act on, and when did I stop?",
+      "I call myself a believer: after a week beside me, what would someone say that name had meant for them?",
+      "Is there a quarrel I describe as being about religion that is really about wanting to win?",
+      "When I hear that another community is divided, do I feel pleased, or warned?",
+      "Whose name makes my heart tighten, and what first step towards peace could I take before this week ends?"
+    ],
+    "pointsBn": [
+      "কোন নসিহতটা এখনো আমার মুখস্থ, অথচ আমলে আর নেই? কবে থেকে ছেড়ে দিলাম?",
+      "আমি নিজেকে মুমিন বলি। কেউ এক সপ্তাহ আমার পাশে থাকলে এ নামের কাছে সে কী পেয়েছে বলে জানাবে?",
+      "এমন কোনো ঝগড়া কি আছে, যাকে আমি দ্বীনের ব্যাপার বলি, অথচ আসলে আমি শুধু জিততে চাই?",
+      "অন্য কোনো সম্প্রদায়ের ভেতরে ভাঙনের কথা শুনলে আমি কি খুশি হই, নাকি সাবধান হই?",
+      "কার নাম শুনলে আমার মন শক্ত হয়ে যায়? এ সপ্তাহ শেষ হওয়ার আগে মিটমাটের প্রথম কোন পদক্ষেপটা আমি নিতে পারি?"
+    ],
+    "lessonEn": "Hold on to the whole of what Allah reminded you of; when a people lets a portion go, hatred can settle in the empty place. Leave the judging of others to Him.",
+    "lessonBn": "আল্লাহ যা মনে করিয়ে দিয়েছেন তার সবটুকু ধরে রাখুন। একটা অংশ ছেড়ে দিলে সেই ফাঁকা জায়গায় ঘৃণা বাসা বাঁধতে পারে। আর অন্যের বিচার আল্লাহর হাতেই থাক।"
   }
 };
 

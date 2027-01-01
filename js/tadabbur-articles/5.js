@@ -1843,6 +1843,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Clause in Two Histories",
+          "bn": "দুই ইতিহাসে একই বাক্য"
+        },
+        "p": [
+          {
+            "en": "Twenty-five Arabic words hold a whole history: a covenant taken, a portion forgotten, an enmity that followed, and an account still to come. The verse opens with and, because it continues 5:12 and 5:13, where the covenant of the Children of Israel was taken and then broken. As-Sa'di joins the passages: just as We took the covenant from the Jews, so We took it from these.",
+            "bn": "মাত্র পঁচিশটি আরবি শব্দে পুরো এক ইতিহাস: অঙ্গীকার নেওয়া হল, তার একটা অংশ ভুলে যাওয়া হল, তারপর এল শত্রুতা, আর হিসাব এখনো বাকি। আয়াতের শুরু 'আর' দিয়ে, কারণ কথাটা ৫:১২ ও ৫:১৩ থেকে চলে আসছে। সেখানে বনী ইসরাঈলের অঙ্গীকার নেওয়া আর তা ভাঙার কথা আছে। সা'দী দুই অংশকে এভাবে জোড়েন: ইহুদিদের কাছ থেকে যেমন অঙ্গীকার নিয়েছি, তেমনি এদের কাছ থেকেও নিয়েছি।"
+          },
+          {
+            "en": "One clause stands in both verses: they forgot a portion of what they were reminded of. What stands beside it differs. In 5:13 the breaking brings hardened hearts, and the reflection on that verse follows that road. Here the forgetting brings enmity and hatred between people. The first harm is felt inside a heart, the second across a room. None of the commentaries read here gives an occasion of revelation for it.",
+            "bn": "একটা বাক্য দুই আয়াতেই আছে: যা তাদের মনে করিয়ে দেওয়া হয়েছিল, তার একটা অংশ তারা ভুলে গেল। কিন্তু তার পাশে যা আছে, তা আলাদা। ৫:১৩ আয়াতে অঙ্গীকার ভাঙার ফল শক্ত হয়ে যাওয়া অন্তর, সে পথের কথা ওই আয়াতের আলোচনায় আছে। এখানে ভুলে যাওয়ার ফল মানুষে মানুষে শত্রুতা আর ঘৃণা। প্রথম ক্ষতিটা টের পাওয়া যায় বুকের ভেতরে, দ্বিতীয়টা একই ঘরে বসা মানুষদের মাঝখানে। যেসব তাফসীর এখানে পড়া হয়েছে, তার কোনোটিতে এ আয়াতের শানে নুযূল নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name They Gave Themselves",
+          "bn": "নামটা নিজেদেরই দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa mina lladhina qalu inna nasara: and from those who say, we are Christians. The verse could have said simply, from the Christians. Al-Qurtubi notices the choice. He takes it as a sign that they themselves brought in this religion and took the name for themselves, and he says this sense is related from al-Hasan. Al-Baghawi gives al-Hasan's point more briefly: the wording shows that they are Christians by their own naming, not by a name Allah gave them.",
+            "bn": "ওয়া মিনাল্লাযীনা কালূ ইন্না নাসারা: আর তাদের কাছ থেকে, যারা বলে, আমরা খ্রিস্টান। আয়াত তো সোজা বলতে পারত, খ্রিস্টানদের কাছ থেকে। শব্দের এই বাছাই কুরতুবীর চোখে পড়ে। তাঁর মতে এতে বোঝা যায়, এ ধর্মের সূচনা তাদের নিজেদের হাতে, নামটাও তারা নিজেরাই নিয়েছে। তিনি জানান, এই মর্মের কথা হাসান থেকে বর্ণিত। বাগাভী হাসানের কথাটা আরও ছোট করে আনেন: এ থেকে প্রমাণ হয়, তারা খ্রিস্টান নিজেদের দেওয়া নামে, আল্লাহর দেওয়া নামে নয়।"
+          },
+          {
+            "en": "Others hear a claim being measured. Ibn Kathir paraphrases: those who claimed for themselves that they were Christians following the Messiah, son of Maryam (AS), and were not so; al-Muyassar says nearly the same. As-Sa'di says that they vouched for their own faith in Allah and His messengers and then broke the covenant. At-Tabari draws nothing from the phrase and writes only, We took the covenant from the Christians. They are weighing a claim against a covenant, and they hand the reader no test to use on a neighbour.",
+            "bn": "অন্যরা এখানে একটা দাবির যাচাই দেখেন। ইবন কাসীরের ভাষায়, যারা নিজেদের ব্যাপারে দাবি করেছিল যে তারা খ্রিস্টান, মারইয়াম-পুত্র মাসীহ (আঃ)-এর অনুসারী, অথচ তারা তা ছিল না। মুয়াসসারও প্রায় একই কথা বলে। সা'দী বলেন, আল্লাহ ও তাঁর রাসূলদের প্রতি ঈমানের সনদ তারা নিজেরাই নিজেদের দিয়েছিল, তারপর অঙ্গীকার ভেঙেছে। তাবারী এ শব্দগুলো থেকে আলাদা কিছু বের করেন না, শুধু লেখেন: খ্রিস্টানদের কাছ থেকে অঙ্গীকার নিয়েছি। এখানে তাফসীরকারেরা একটা দাবিকে অঙ্গীকারের পাশে রেখে মাপছেন। প্রতিবেশীর উপর চালানোর জন্য পাঠকের হাতে কোনো পরীক্ষা তুলে দিচ্ছেন না।"
+          },
+          {
+            "en": "The same words return in 5:82. There, those who say, we are Christians, are the nearest of people in affection to the believers, because among them are priests and monks and they are not arrogant. So the phrase is no insult in itself. The reflection on 5:82 and 5:83 tells that second story. A further thought is our own. Whoever names himself by a faith has made a promise in public, and that includes the one who says, I am a Muslim.",
+            "bn": "ঠিক এই শব্দগুলোই ফিরে আসে ৫:৮২ আয়াতে। সেখানে যারা বলে, আমরা খ্রিস্টান, মুমিনদের প্রতি ভালোবাসায় তারাই সবচেয়ে কাছের, কারণ তাদের মধ্যে আছেন আলেম ও সংসারবিরাগী দরবেশ, আর তারা অহংকার করে না। তাই কথাটা নিজে থেকে গালি নয়। সেই দ্বিতীয় কাহিনি আছে ৫:৮২ ও ৫:৮৩ আয়াতের আলোচনায়। আরেকটা ভাবনা আমাদের নিজেদের। যে মানুষ কোনো ধর্মের নামে নিজের পরিচয় দেয়, সে সবার সামনে একটা কথা দেয়। যে বলে 'আমি মুসলিম', সেও এর বাইরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Had Agreed To",
+          "bn": "কোন কথায় তারা রাজি হয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Akhadhna mithaqahum: We took their covenant. The verse does not list its terms, so the commentators do. At-Tabari names obedience to Allah, carrying out what He made obligatory, and following and believing His messengers. Al-Baghawi needs two words, tawhid and prophethood. Al-Qurtubi says tawhid and faith in Muhammad ﷺ, since that was written in the Gospel. Ibn Kathir says they were to follow the Messenger, support him and walk in his footsteps, and to believe in every prophet Allah sends to the people of the earth.",
+            "bn": "আখাযনা মীসাকাহুম: আমি তাদের অঙ্গীকার নিয়েছিলাম। তাতে কী কী শর্ত ছিল, আয়াত তা গুনে বলেনি, বলেছেন তাফসীরকারেরা। তাবারীর তালিকায় আছে আল্লাহর আনুগত্য, তাঁর ফরজগুলো আদায় করা, আর তাঁর রাসূলদের অনুসরণ করা ও সত্য বলে মানা। বাগাভীর লাগে দুটি শব্দ: তাওহীদ ও নবুওয়াত। কুরতুবী বলেন তাওহীদ আর মুহাম্মদ ﷺ-এর প্রতি ঈমান, কারণ ইনজীলে তা লেখা ছিল। ইবন কাসীরের মতে কথা ছিল, তারা রাসূলের অনুসরণ করবে, তাঁকে সাহায্য করবে, তাঁর পথে পা ফেলবে, আর পৃথিবীর মানুষের কাছে আল্লাহ যত নবী পাঠান সবার উপর ঈমান আনবে।"
+          },
+          {
+            "en": "Al-Muyassar puts it a little differently: this was the same firm covenant taken from the Children of Israel, that they follow their messenger, help him and support him. So al-Qurtubi points by name to the last Messenger ﷺ, and al-Muyassar to the one sent to them; at-Tabari's plural, My messengers, has room for both. Al-Qurtubi also cites al-Akhfash on the wording: it is like saying, I took from Zayd his garment and his dirham. What was taken was theirs, their own word, given by them.",
+            "bn": "মুয়াসসার কথাটা একটু অন্যভাবে বলে: বনী ইসরাঈলের কাছ থেকে যে পাকা অঙ্গীকার নেওয়া হয়েছিল, এ সেই একই অঙ্গীকার। তারা তাদের রাসূলকে মেনে চলবে, তাঁকে সাহায্য করবে, তাঁর পাশে দাঁড়াবে। অর্থাৎ কুরতুবী নাম ধরে শেষ রাসূল ﷺ-এর কথা বলেন, আর মুয়াসসার বলে তাদের কাছে পাঠানো রাসূলের কথা। তাবারীর বহুবচন 'আমার রাসূলগণ' কথাটিতে দুটোরই জায়গা হয়। বাক্যের গঠন নিয়ে কুরতুবী আখফাশের উদাহরণ আনেন: যেমন বলা হয়, যায়দের কাছ থেকে তার কাপড় আর তার দিরহাম নিলাম। যা নেওয়া হল তা তাদেরই জিনিস, তাদের নিজেদের মুখে দেওয়া কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgotten While Still in Hand",
+          "bn": "হাতে থেকেও ভুলে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-nasu hazzan mimma dhukkiru bih: so they forgot a portion of what they were reminded of. Qatada, in at-Tabari, does not make the portion small. They forgot the Book of Allah while it was among them, the covenant He had made with them, and the command He had given them. Al-Qurtubi names one thing, faith in Muhammad ﷺ, and explains the forgetting as conduct: they did not act on what they were told. Al-Muyassar agrees on that: they left a share and did not practise it.",
+            "bn": "ফানাসূ হাযযাম মিম্মা যুক্কিরূ বিহ: তারপর যা তাদের মনে করিয়ে দেওয়া হয়েছিল, তার একটা অংশ তারা ভুলে গেল। তাবারীর বর্ণনায় কাতাদা এ অংশকে ছোট করে দেখান না। আল্লাহর কিতাব তাদের মাঝেই ছিল, তবু তারা তা ভুলে গেল। ভুলে গেল তাদের সঙ্গে আল্লাহর করা অঙ্গীকার, আর তাঁর দেওয়া হুকুম। কুরতুবী একটা জিনিসের নাম নেন, মুহাম্মদ ﷺ-এর প্রতি ঈমান। ভুলে যাওয়াটাকে তিনি আমলের দিক থেকে বোঝান: যা বলা হয়েছিল তা তারা করেনি। মুয়াসসারও এতে একমত: একটা ভাগ তারা ছেড়ে দিল, তার উপর আমল করল না।"
+          },
+          {
+            "en": "As-Sa'di counts two kinds of forgetting here, one of knowledge and one of action. At-Tabari writes that they left their share, hazzahum, of the covenant. The small word their deserves a pause, and this pause is our own: what they let go was a duty, and it was also something meant for their good. Qatada's phrase deserves another. A book does not have to be lost to be forgotten. It can lie in the middle of the house, loved and recited, while one of its commands waits for someone to remember it.",
+            "bn": "সা'দী এখানে দুই রকমের ভুলে যাওয়া গোনেন: জ্ঞানের দিক থেকে, আর আমলের দিক থেকে। তাবারী লেখেন, অঙ্গীকারে তাদের যে ভাগ ছিল, হাযযাহুম, তা তারা ছেড়ে দিল। এই 'তাদের' শব্দে একটু থামা যায়, আর থামাটা আমাদের নিজেদের। যা তারা ছাড়ল তা দায়িত্ব তো বটেই, আবার তাদেরই ভালোর জন্য দেওয়া জিনিস। কাতাদার কথাটাও ভাবায়। কিতাব ভুলে যাওয়ার জন্য কিতাব হারাতে হয় না। ঘরের মাঝখানেই তা থাকতে পারে, ভালোবাসা পায়, তিলাওয়াতও হয়, অথচ তার কোনো একটা হুকুম পড়ে থাকে এই অপেক্ষায় যে কেউ মনে করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stirred Up, or Stuck Fast",
+          "bn": "উসকে ওঠা, নাকি আঠার মতো লাগা"
+        },
+        "p": [
+          {
+            "en": "Fa-aghrayna baynahum: so We stirred up among them. At-Tabari glosses the verb as setting them at odds and casting enmity between them. Al-Qurtubi begins with We stirred up, then brings a second sense, We made it stick to them, from ghira', the gum that fastens one thing to another. From ar-Rummani he adds a third, giving some of them power over others. On the picture of the gum, this hatred is not a passing mood. It clings.",
+            "bn": "ফাআগরাইনা বাইনাহুম: তাই আমি তাদের মধ্যে উসকে দিলাম। তাবারীর ব্যাখ্যায় ক্রিয়াটির মানে, একজনকে আরেকজনের বিরুদ্ধে লাগিয়ে দেওয়া, মাঝখানে শত্রুতা ঢেলে দেওয়া। কুরতুবী শুরু করেন 'উসকে দিলাম' দিয়ে, তারপর দ্বিতীয় একটা অর্থ আনেন: তাদের গায়ে লাগিয়ে দিলাম। শব্দটা এসেছে গিরা থেকে, মানে আঠা, যা এক জিনিসকে আরেক জিনিসের সঙ্গে জুড়ে দেয়। রুম্মানীর কাছ থেকে তিনি আনেন তৃতীয় অর্থ, একদলকে আরেক দলের উপর চাপিয়ে দেওয়া। আঠার ছবিটা ধরলে এ ঘৃণা দুদিনের রাগ নয়। এ লেগেই থাকে।"
+          },
+          {
+            "en": "How did it happen? At-Tabari records two answers. Ibrahim an-Nakha'i says the stirring up is these differing desires and the mutual hatred, quarrels and argument over religion. Qatada says that when they left Allah's Book, disobeyed His messengers and neglected His duties, He cast enmity between them through their own evil deeds; had they held to the Book and its command, they would not have split or hated each other. At-Tabari prefers an-Nakha'i, because their enmity lay in their differing over the Messiah, and that, he says, was desire and not revelation.",
+            "bn": "ব্যাপারটা ঘটল কীভাবে? তাবারী দুটি জবাব আনেন। ইবরাহীম নাখাঈ বলেন, এই উসকে দেওয়া মানে নানা রকমের খেয়ালখুশি আর পরস্পরের ঘৃণা, দ্বীন নিয়ে ঝগড়া আর তর্ক। কাতাদা বলেন, তারা যখন আল্লাহর কিতাব ছাড়ল, তাঁর রাসূলদের অমান্য করল, ফরজগুলো নষ্ট করল, তখন তাদেরই মন্দ আমলের কারণে আল্লাহ তাদের মধ্যে শত্রুতা ঢেলে দিলেন। কিতাব আর তার হুকুম ধরে রাখলে তারা ভাগও হত না, একে অন্যকে ঘৃণাও করত না। তাবারী নাখাঈর কথাটা বেছে নেন। কারণ তাদের শত্রুতা ছিল মাসীহকে নিয়ে মতভেদে, আর তাঁর ভাষায় তা খেয়ালখুশি, ওহী নয়।"
+          },
+          {
+            "en": "In the same passage at-Tabari passes on a line from Mu'awiya ibn Qurra: disputes over religion wipe out deeds. It is his saying and not a hadith, and it is not limited to one community. Both answers above also begin in the same place, with something people themselves did. In our own words: a guide was left, desires took its place, and desires do not agree with each other for long.",
+            "bn": "একই জায়গায় তাবারী মুআবিয়া ইবন কুররার একটি কথা আনেন: দ্বীন নিয়ে ঝগড়া আমল নষ্ট করে দেয়। এটা তাঁর নিজের কথা, হাদীস নয়। আর কথাটা কোনো এক সম্প্রদায়ের জন্য বাঁধা নয়। উপরের দুটি জবাবের শুরুও একই জায়গায়: মানুষ নিজেরা কিছু একটা করেছিল। আমাদের নিজেদের ভাষায় বললে, পথ দেখানোর জিনিসটা ছেড়ে দেওয়া হয়েছে, সে জায়গা নিয়েছে খেয়ালখুশি। আর একজনের খেয়ালখুশি আরেকজনের সঙ্গে বেশি দিন মেলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enmity Between Whom?",
+          "bn": "শত্রুতাটা কাদের মাঝে?"
+        },
+        "p": [
+          {
+            "en": "Baynahum means between them, and the commentators ask who they are. Mujahid, Qatada, as-Suddi and Ibn Zayd, in at-Tabari, say the Jews and the Christians; al-Qurtubi explains that both have just been mentioned. Ar-Rabi' ibn Anas says the Christians alone, and al-Qurtubi gives the reason for this too: they are the nearest ones mentioned. Al-Baghawi sets the two views side by side, naming Mujahid and Qatada for the first and leaving the second to some people. He does not choose here, though he holds that the verse as a whole speaks of the Christians alone.",
+            "bn": "বাইনাহুম মানে তাদের মাঝে। কিন্তু এই 'তারা' কারা? তাবারীর বর্ণনায় মুজাহিদ, কাতাদা, সুদ্দী ও ইবন যায়দ বলেন, ইহুদি ও খ্রিস্টানরা। কুরতুবী কারণটা বুঝিয়ে দেন: একটু আগেই দুই দলের কথা এসেছে। রাবী ইবন আনাস বলেন, শুধু খ্রিস্টানরা। এর কারণও কুরতুবী দেন: সবচেয়ে কাছে তাদের কথাই বলা হয়েছে। বাগাভী দুটি মত পাশাপাশি রাখেন। প্রথমটির সঙ্গে মুজাহিদ ও কাতাদার নাম দেন, দ্বিতীয়টি ছেড়ে দেন 'একদল লোক'-এর নামে। এ জায়গায় তিনি কোনোটি বেছে নেন না, যদিও তাঁর মতে পুরো আয়াতটি শুধু খ্রিস্টানদের নিয়েই।"
+          },
+          {
+            "en": "At-Tabari leans to ar-Rabi', since the account of the one people had closed and that of the other had begun; yet he says the first view is not far-fetched, only that his own is nearer. Ibn Kathir and as-Sa'di also describe a division among Christians. At-Tabari names three churches known to him, and Ibn Kathir says such groups condemned one another and barred each other from their places of worship. Until the Day of Resurrection, he adds, they will remain so. 5:64 has a similar clause, treated in its own reflection.",
+            "bn": "তাবারীর ঝোঁক রাবীর দিকে, কারণ এক দলের কথা শেষ হয়ে আরেক দলের কথা শুরু হয়ে গেছে। তবু তিনি বলেন, প্রথম মতটাও দূরের কিছু নয়, তাঁরটা শুধু বেশি কাছের। ইবন কাসীর ও সা'দীও খ্রিস্টানদের নিজেদের ভেতরের ভাঙনের কথাই বলেন। তাবারী তাঁর জানা তিনটি দলের নাম নেন। ইবন কাসীর জানান, এমন দলগুলো একে অন্যকে বাতিল বলত, নিজেদের ইবাদতখানায় অন্যদের ঢুকতে দিত না। তিনি যোগ করেন, কিয়ামত পর্যন্ত তারা এভাবেই থাকবে। ৫:৬৪ আয়াতেও কাছাকাছি একটি বাক্য আছে, তার আলোচনা সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allah's Account, Not Our Errand",
+          "bn": "হিসাব আল্লাহর, আমাদের কাজ নয়"
+        },
+        "p": [
+          {
+            "en": "Wa sawfa yunabbi'uhumu llahu bima kanu yasna'un: and Allah will inform them of what they used to do. Al-Qurtubi hears a warning that they will meet the recompense for breaking the covenant. At-Tabari says Allah will punish them according to what they deserve, and he turns the line into counsel for the Prophet ﷺ: pardon those who meant to stretch out their hands against you and your Companions, and overlook, for the requital is with Allah. At the verse's sternest words, then, he finds a call to pardon.",
+            "bn": "ওয়া সাওফা ইউনাব্বিউহুমুল্লাহু বিমা কানূ ইয়াসনাঊন: আর তারা যা করত, আল্লাহ অচিরেই তা তাদের জানিয়ে দেবেন। কুরতুবী এতে সতর্কবাণী শোনেন: অঙ্গীকার ভাঙার প্রতিফল তারা পাবে। তাবারী বলেন, যতটুকু তাদের প্রাপ্য, আল্লাহ সে অনুযায়ীই শাস্তি দেবেন। এরপর কথাটাকে তিনি নবী ﷺ-এর জন্য নির্দেশনা হিসেবে পড়েন: যারা আপনার ও আপনার সাহাবীদের দিকে হাত বাড়াতে চেয়েছিল তাদের মাফ করে দিন, এড়িয়ে যান, কারণ প্রতিফল দেওয়ার ভার আল্লাহর। আয়াতের সবচেয়ে কঠিন কথাটার সামনে এসেও নবী ﷺ-এর করণীয় হিসেবে তিনি পান মাফ করা।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes a covenant, a forgetting and a division, and leaves the account with Allah. It licenses nothing against any Christian living today, or against any other person or community: no hatred, no mockery, and no fanning of other people's quarrels. What Allah did is His act, told to us as a warning and not given to us as a task. Nor does the verse let anyone look at one man or woman and claim to know their heart or their end.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটা অঙ্গীকার, একটা ভুলে যাওয়া আর একটা ভাঙনের বর্ণনা দেয়, আর হিসাবটা রেখে দেয় আল্লাহর কাছে। আজকের কোনো খ্রিস্টানের বিরুদ্ধে, কিংবা অন্য কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না: ঘৃণার নয়, ঠাট্টার নয়, অন্যের ঝগড়ায় বাতাস দেওয়ারও নয়। আল্লাহ যা করেছেন তা তাঁর কাজ। আমাদের তা শোনানো হয়েছে সাবধান করতে, দায়িত্ব দিতে নয়। কোনো একজন মানুষের দিকে তাকিয়ে তার অন্তর বা শেষ পরিণতি জানি, এমন দাবি করার সুযোগও আয়াত কাউকে দেয় না।"
+          },
+          {
+            "en": "The verses around it hold us to this. 5:8 forbids letting hatred of a people carry believers away from justice. 5:15 turns to the People of the Scripture with an invitation. 60:8 says Allah does not forbid kindness and fairness towards those who have not fought the believers over religion or driven them from their homes. A Muslim can say clearly where belief differs and still be the honest, courteous neighbour. Whoever enjoys hearing that others are divided has missed the warning.",
+            "bn": "আশপাশের আয়াতগুলোও আমাদের এখানেই ধরে রাখে। ৫:৮ নিষেধ করে, কোনো জাতির প্রতি ঘৃণা যেন মুমিনকে ইনসাফ থেকে সরিয়ে না দেয়। ৫:১৫ কিতাবওয়ালাদের দিকে ফেরে দাওয়াত নিয়ে। ৬০:৮ বলে, যারা দ্বীনের কারণে মুমিনদের সঙ্গে যুদ্ধ করেনি, ঘর থেকেও বের করে দেয়নি, তাদের সঙ্গে সদাচার ও ইনসাফ করতে আল্লাহ নিষেধ করেন না। বিশ্বাসের পার্থক্য কোথায়, মুসলিম তা পরিষ্কার করেই বলতে পারেন, আবার সৎ ও ভদ্র প্রতিবেশীও থাকতে পারেন। অন্যরা ভাগ হয়ে গেছে শুনে যার ভালো লাগে, আয়াতের সাবধানবাণীটাই সে ধরতে পারেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two People Told to Wait",
+          "bn": "অপেক্ষায় রাখা দুজন মানুষ"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a hadith to this verse. What follows is general. Sahih Muslim (2565) has from Abu Huraira (RA) that Allah's Messenger ﷺ said: \"The gates of Paradise are not opened but on two days, Monday and Thursday. and then every servant (of Allah) is granted pardon who does not associate anything with Allah except the person in whose (heart) there is rancour against his brother. And it would be said: Look towards both of them until there is reconciliation; look toward both of them until there is reconciliation; look towards both of them until there is reconciliation.\"",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। নিচের বর্ণনাটি সাধারণ, এ আয়াতের ব্যাখ্যা নয়। সহীহ মুসলিমে (২৫৬৫) আবু হুরায়রা (রাঃ) থেকে আছে, আল্লাহর রাসূল ﷺ বলেছেন: \"সোমবার ও বৃহস্পতিবার জান্নাতের দরজাগুলো খোলা হয়। তখন এমন প্রত্যেক বান্দাকে মাফ করা হয়, যে আল্লাহর সঙ্গে কোনো কিছুকে শরিক করে না। তবে সেই লোক ছাড়া, যার ও যার ভাইয়ের মধ্যে বিদ্বেষ আছে। তখন বলা হয়: এ দুজনকে অবকাশ দাও, যতক্ষণ না তারা মিটমাট করে। এ দুজনকে অবকাশ দাও, যতক্ষণ না তারা মিটমাট করে। এ দুজনকে অবকাশ দাও, যতক্ষণ না তারা মিটমাট করে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Another narration in the same place in Muslim makes the sense clear: put both of them off until they are reconciled. Pardon is delayed there, not refused, and two people hold the key. A second hadith in Muslim (2812), worded in the reflection on 5:3, says what Satan still hopes for among those who pray: tahrish, setting them against each other. Al-Qurtubi reports that very word as one meaning of ighra' in our verse. And 3:103 reminds believers of the opposite gift: you were enemies, and He joined your hearts.",
+            "bn": "মুসলিমের একই জায়গায় আরেকটি বর্ণনায় অর্থটা পরিষ্কার হয়: মিটমাট না করা পর্যন্ত এ দুজনকে পিছিয়ে রাখো। মাফ সেখানে আটকে আছে, বাতিল হয়নি, আর চাবিটা ওই দুজনেরই হাতে। মুসলিমের আরেকটি হাদীস (২৮১২), যার ভাষ্য আছে ৫:৩ আয়াতের আলোচনায়, জানায় নামাজিদের মধ্যে শয়তান এখনো কীসের আশা রাখে: তাহরীশ, একজনকে আরেকজনের বিরুদ্ধে লাগিয়ে দেওয়া। আমাদের আয়াতের ইগরা শব্দের একটা অর্থ হিসেবে কুরতুবী ঠিক এই শব্দটাই দেন। আর ৩:১০৩ মুমিনদের মনে করিয়ে দেয় উল্টো এক নিয়ামতের কথা: তোমরা ছিলে শত্রু, তিনি তোমাদের অন্তর জুড়ে দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Share I Have Dropped",
+          "bn": "যে ভাগটা আমি ফেলে এসেছি"
+        },
+        "p": [
+          {
+            "en": "Believers have a covenant too. 5:7 recalls it: we hear and we obey. What does forgetting a portion do to any community? Qatada's sentence gives the shape, and the rest is our own reflection. One group keeps the prayer and lets kindness go; another keeps justice and lets humility go. Each guards the part it kept and measures the others by it. What would have held them together lies in the parts they put down. The reflections on 6:159 and 30:32 say more about dividing the religion.",
+            "bn": "মুমিনদেরও অঙ্গীকার আছে। ৫:৭ তা মনে করিয়ে দেয়: আমরা শুনলাম, আমরা মানলাম। একটা অংশ ভুলে গেলে যেকোনো সমাজের কী হয়? কাতাদার কথায় তার কাঠামোটা আছে, বাকিটা আমাদের নিজেদের ভাবনা। একদল নামাজ ধরে রাখে, দয়া ছেড়ে দেয়। আরেক দল ইনসাফ ধরে রাখে, বিনয় ছেড়ে দেয়। যে যেটুকু রেখেছে সে সেটুকু পাহারা দেয়, আর তা দিয়েই অন্যদের মাপে। অথচ যা তাদের এক রাখতে পারত, তা পড়ে আছে সেই অংশগুলোয়, যা তারা নামিয়ে রেখেছে। দ্বীনকে ভাগ করা নিয়ে আরও কথা আছে ৬:১৫৯ ও ৩০:৩২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So let me look for my own missing share. Which reminder do I know by heart and no longer do? Whose name makes my chest tighten, and did that begin with the truth, or with my wanting to win? I can pick up one thing today: a prayer I had let slide, a debt, a word of peace to someone I have been avoiding. O Allah, remind us of what we have forgotten, and join our hearts upon it.",
+            "bn": "এবার নিজের ফেলে আসা ভাগটা খুঁজি। কোন নসিহত আমার মুখস্থ, অথচ আর করি না? কার নাম শুনলে বুকটা শক্ত হয়ে যায়? তার শুরু কি সত্য দিয়ে হয়েছিল, নাকি আমার জেতার ইচ্ছে দিয়ে? আজই একটা জিনিস তুলে নিতে পারি: ঢিলে হয়ে যাওয়া কোনো নামাজ, কোনো দেনা, কিংবা যাকে এড়িয়ে চলছি তাকে একটা সালাম। হে আল্লাহ, যা ভুলে গেছি তা আমাদের মনে করিয়ে দিন, আর তার উপর আমাদের অন্তরগুলো জুড়ে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "5:15": {
     "sections": [
       {
