@@ -75861,6 +75861,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not live as though good and evil will come out equal: ask yourself tonight which side your deeds are on, and change what you can while you are alive.",
     "lessonBn": "ভালো আর মন্দ শেষে সমান হয়ে যাবে, এমন ভেবে চলবেন না। আজ রাতেই নিজেকে জিজ্ঞেস করুন আপনার আমল কোন দিকে, আর বেঁচে থাকতে যা পারেন বদলে নিন।"
+  },
+  "5:63": {
+    "reflectionEn": "The verse before watched people racing into sin. This one turns and looks at those standing beside them: the learned, the ones people listened to. It does not say they told the lie or ate the money. It asks why they never said no. Their silence gets its own sentence of blame, as though silence were a piece of work someone had made. The verse speaks of certain people in a past community, and it gives me no licence against any people, or any scholar, alive today. What it gives me is a place to stand and look at myself. Somewhere, someone listens to me: a child, a friend, a younger colleague. What have they seen me notice, and say nothing about?",
+    "reflectionBn": "আগের আয়াতের চোখ ছিল গুনাহের দিকে ছুটে চলা মানুষের উপর। এ আয়াত ঘুরে তাকায় পাশে দাঁড়ানো মানুষগুলোর দিকে: যাঁরা জানতেন, যাঁদের কথা লোকে শুনত। মিথ্যাটা তাঁরা বলেছেন বা টাকাটা তাঁরা খেয়েছেন, আয়াত এখানে সে কথা তোলে না। জিজ্ঞেস করে, তাঁরা না বললেন না কেন? তাঁদের চুপ থাকার জন্য আলাদা করে নিন্দা আসে, যেন চুপ থাকাও হাতে গড়া একটা কাজ। কথাটা অতীতের এক সম্প্রদায়ের কিছু মানুষকে নিয়ে। আজকের কোনো জাতি বা কোনো আলেমের বিরুদ্ধে এ আয়াত আমাকে কিছুর অনুমতি দেয় না। দেয় নিজের দিকে তাকানোর একটা জায়গা। কোথাও না কোথাও কেউ আমার কথা শোনে: সন্তান, বন্ধু, বয়সে ছোট কোনো সহকর্মী। তারা আমাকে কী দেখেও চুপ থাকতে দেখেছে?",
+    "pointsEn": [
+      "Who actually listens to me, and what wrong have I let pass in front of them without a word?",
+      "The last time I kept quiet about something I knew was wrong, what was I afraid of losing?",
+      "Do I hear this verse as a question to me, or do I reach first for the name of someone else?",
+      "When a person I love repeats something false or takes what is not theirs, can I tell them in private, early and kindly?",
+      "When someone stops me from a wrong, do I thank them, or make them sorry they spoke?"
+    ],
+    "pointsBn": [
+      "আমার কথা আসলে কে শোনে? তাদের সামনে কোন অন্যায়টা আমি একটা কথাও না বলে পার হতে দিয়েছি?",
+      "শেষবার যখন জেনেশুনে কোনো অন্যায় নিয়ে চুপ ছিলাম, কী হারানোর ভয় ছিল আমার?",
+      "এ আয়াত শুনে প্রশ্নটা কি নিজের দিকে নিই, নাকি আগে অন্য কারও নাম মনে আসে?",
+      "আপন কেউ মিথ্যা কথা ছড়ালে বা যা তার নয় তা নিলে, আমি কি আড়ালে ডেকে, সময় থাকতে, নরম করে তাকে বলতে পারি?",
+      "কেউ আমাকে অন্যায় থেকে থামালে আমি কি তাকে ধন্যবাদ দিই, নাকি এমন আচরণ করি যে সে বলে আফসোস করে?"
+    ],
+    "lessonEn": "Knowing that something is wrong is a trust: where people listen to you, say so kindly and in time, and ask this verse's question of your own silence first.",
+    "lessonBn": "কোনটা অন্যায়, তা জানা একটা আমানত। যেখানে মানুষ আপনার কথা শোনে, সেখানে সময় থাকতে নরম করে বলুন। আর এ আয়াতের প্রশ্নটা আগে করুন নিজের নীরবতাকে।"
   }
 };
 

@@ -8015,6 +8015,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Runners to the Bystanders",
+          "bn": "দৌড়ের পাশে দাঁড়ানো মানুষ"
+        },
+        "p": [
+          {
+            "en": "5:62 watched many of them racing into sin, aggression and unlawful gain. 5:63 does not add one more charge against the racers. It turns to the people beside them and opens with a question: lawla yanhahumu r-rabbaniyyuna wal-ahbar, why do the rabbis and the scholars not forbid them? At-Tabari, al-Baghawi, Ibn Kathir, as-Sa'di and al-Muyassar all explain lawla here as halla, why not. In Arabic the verse has thirteen words, as many as the one before it, and it closes on the same pattern of blame.",
+            "bn": "৫:৬২ আয়াত দেখিয়েছে, তাদের অনেকে ছুটছে গুনাহ, বাড়াবাড়ি আর হারাম উপার্জনের দিকে। ৫:৬৩ সেই ছুটে চলা লোকদের নামে নতুন কোনো অভিযোগ যোগ করে না। সে ফিরে তাকায় তাদের পাশের মানুষগুলোর দিকে, আর শুরু করে প্রশ্ন দিয়ে: লাওলা ইয়ানহাহুমুর রাব্বানিইয়ূনা ওয়াল আহবার, রব্বানী আর আলেমরা তাদের নিষেধ করে না কেন? তাবারী, বাগাভী, ইবন কাসীর, সা'দী ও মুয়াসসার, সবাই এখানে লাওলা শব্দের মানে করেন হাল্লা, অর্থাৎ কেন নয়। আরবিতে আয়াতটি তেরো শব্দের, আগেরটিও তা-ই। শেষটাও নিন্দার সেই একই ছাঁচে।"
+          },
+          {
+            "en": "The question is not waiting for information. Al-Qurtubi calls it a rebuke: their scholars are reproached for leaving off the forbidding, just as those who race into sin were reproached for racing. He explains the verb, yanhahum, as restraining them. So the verse takes something for granted about these learned people. They were there, they knew, and there was a word they could have said. None of the commentaries read here reports an incident behind the verse, so no occasion is given for it.",
+            "bn": "উত্তর জানার জন্য এ প্রশ্ন নয়। কুরতুবী একে বলেন তিরস্কার: যারা গুনাহে ছোটে তারা ছোটার জন্য তিরস্কার পেয়েছে, আর তাদের আলেমরা তিরস্কার পেলেন নিষেধ করা ছেড়ে দেওয়ার জন্য। ইয়ানহাহুম ক্রিয়াটির মানে তিনি করেন, তাদের বিরত রাখা। এই জ্ঞানী মানুষদের সম্পর্কে আয়াত তাহলে কিছু কথা ধরেই নিচ্ছে। তাঁরা সেখানে ছিলেন, তাঁরা জানতেন, আর বলার মতো একটা কথা তাঁদের ছিল। এখানে পড়া কোনো তাফসীরে এ আয়াতের পেছনের কোনো ঘটনা নেই, তাই কোনো শানে নুযূলও দেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Titles, Several Explanations",
+          "bn": "দুই উপাধির নানা ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Who are the rabbaniyyun and the ahbar? At-Tabari explains the first as their believing leaders, who knew how to manage people's affairs, and the second as their scholars and chiefs. Ibn Kathir separates them by office: the rabbaniyyun are scholars who act on their knowledge and hold authority over the people, the ahbar are scholars only. Ma'arif al-Qur'an reports a view close to his. Its own explanation is that the first are people devoted to worship, who keep away from worldly temptation, and the second are the religious scholars.",
+            "bn": "রব্বানী কারা, আহবার কারা? তাবারীর ব্যাখ্যায় প্রথম দল তাদের ঈমানদার নেতা, মানুষের বিষয়াদি কীভাবে চালাতে হয় তা যাঁরা জানতেন। দ্বিতীয় দল তাদের আলেম ও সরদার। ইবন কাসীর ভাগ করেন দায়িত্ব দিয়ে: রব্বানী হলেন সেই আলেম যিনি ইলম অনুযায়ী আমল করেন আর মানুষের উপর কর্তৃত্বও রাখেন, আর আহবার শুধু আলেম। মাআরিফুল কুরআন তাঁর কাছাকাছি একটি মত উল্লেখ করে। তার নিজের ব্যাখ্যা হলো, প্রথম দল ইবাদতে ডুবে থাকা মানুষ, দুনিয়ার লোভ থেকে যাঁরা দূরে থাকেন, আর দ্বিতীয় দল দ্বীনের আলেম।"
+          },
+          {
+            "en": "Al-Qurtubi records a different division. He gives it from al-Hasan: the rabbaniyyun are the scholars of the Christians, and the ahbar the scholars of the Jews. Al-Baghawi passes on the same view with the words it is said, after first explaining the two together simply as the scholars. Al-Qurtubi then adds another view, that all of them belong to the Jews, because these verses are about them. At-Tabari's comment reads the passage that way too. The difference is left open here.",
+            "bn": "কুরতুবী অন্য এক ভাগের কথাও আনেন, আল-হাসান থেকে: রব্বানী হলেন খ্রিষ্টানদের আলেম, আর আহবার ইহুদিদের আলেম। বাগাভী আগে দুই দলকে একসঙ্গে সোজাসুজি আলেম বলে ব্যাখ্যা করেন, তারপর 'বলা হয়' কথাটি দিয়ে এই মতটিও জানান। কুরতুবী এরপর আরেকটি মত যোগ করেন: সবাই ইহুদিদেরই, কারণ আয়াতগুলো তাদের নিয়ে। তাবারীর আলোচনাও অংশটিকে সেভাবেই পড়ে। মতভেদটি এখানে খোলাই রইল।"
+          },
+          {
+            "en": "As-Sa'di does not separate the two titles at all. He describes the people: scholars who set themselves to benefit others, whom Allah favoured with knowledge and wisdom. His description shows why the question stings. Something was given to them for other people's sake, and other people went without it. What the word rabbani means in itself, with the many early explanations of it, is told in the reflection on 3:79. The same two groups appear with honour in 5:44, as those to whom Allah's Book was entrusted.",
+            "bn": "সা'দী উপাধি দুটিকে আলাদাই করেন না। তিনি মানুষগুলোর পরিচয় দেন: এমন আলেম, যাঁরা মানুষের উপকারে এগিয়ে আসেন, যাঁদের আল্লাহ ইলম ও হিকমত দিয়ে অনুগ্রহ করেছেন। এই পরিচয় থেকেই বোঝা যায় প্রশ্নটা কেন এত বেঁধে। জিনিসটা তাঁদের দেওয়া হয়েছিল অন্যদের জন্য, অথচ অন্যরা তা পেল না। রব্বানী শব্দটির নিজের অর্থ আর তা নিয়ে আগের যুগের নানা ব্যাখ্যা আছে ৩:৭৯ আয়াতের আলোচনায়। ৫:৪৪ আয়াতে এই দুই দলের কথাই এসেছে সম্মানের সঙ্গে, আল্লাহর কিতাব যাঁদের কাছে আমানত রাখা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Heard and Let Pass",
+          "bn": "কানে এল, তবু বাধা এল না"
+        },
+        "p": [
+          {
+            "en": "Two things went unforbidden. The first is qawlihimu l-ithm, their saying what is sinful. At-Tabari explains it as lying and false speech, and al-Muyassar says the same. At-Tabari also gives the case: they judged among people by something other than Allah's ruling, and wrote books with their own hands, then said, this is from Allah's ruling and this is from His Book. Beside it he recites 2:79, where woe is declared for what their hands have written and for what they earn by it.",
+            "bn": "দুটি জিনিসে বাধা আসেনি। প্রথমটি কাওলিহিমুল ইসম, তাদের গুনাহের কথা বলা। তাবারীর মতে এর মানে মিথ্যা ও বানানো কথা, মুয়াসসারও তা-ই বলে। তাবারী ঘটনাটাও খুলে বলেন। তারা মানুষের মধ্যে বিচার করত আল্লাহর হুকুম বাদ দিয়ে অন্য কিছু দিয়ে। নিজের হাতে কিতাব লিখে বলত, এটা আল্লাহর হুকুম থেকে, এটা তাঁর কিতাব থেকে। এর পাশে তিনি পড়েন ২:৭৯ আয়াত, যেখানে তাদের হাতের লেখা আর তা দিয়ে করা উপার্জনের জন্য দুর্ভোগের ঘোষণা আছে।"
+          },
+          {
+            "en": "The second is aklihimu s-suht, their eating of unlawful gain. At-Tabari takes it here as the bribe they accepted for judging, against Allah's Book, in favour of whoever paid. Al-Muyassar words it more widely, as eating people's wealth by falsehood, and as-Sa'di speaks of the sins that came from them in general. The roots of the word suht are told at 5:42 and 5:62. What matters here is that both wrongs had witnesses. A false ruling is spoken aloud, and at least two people know of every bribe.",
+            "bn": "দ্বিতীয়টি আকলিহিমুস সুহত, তাদের হারাম উপার্জন খাওয়া। তাবারী এখানে একে ধরেন ঘুষ: যে টাকা দিত, আল্লাহর কিতাবের বিরুদ্ধে গিয়ে তার পক্ষে রায় দেওয়ার দাম। মুয়াসসার আরেকটু ছড়িয়ে বলে, অন্যায়ভাবে মানুষের মাল খাওয়া। সা'দী বলেন তাদের থেকে ঘটা গুনাহগুলোর কথা, সাধারণভাবে। সুহত শব্দের মূল নিয়ে আলোচনা আছে ৫:৪২ ও ৫:৬২ আয়াতে। এখানে বড় কথা হলো, দুটি অন্যায়েরই সাক্ষী ছিল। মিথ্যা রায় মুখেই উচ্চারণ করতে হয়, আর প্রতিটি ঘুষের কথা অন্তত দুজন মানুষ জানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silence Counted as Workmanship",
+          "bn": "চুপ থাকাও যখন হাতের কাজ"
+        },
+        "p": [
+          {
+            "en": "The closing blame is la-bi'sa ma kanu yasna'un, wretched indeed is what they used to do. Whose doing is meant? Ibn 'Abbas (RA), through 'Ali ibn Abi Talhah in at-Tabari, says the rabbaniyyun, and Ibn Kathir completes it: for leaving that off. At-Tabari hears an oath here. Allah swears that the rabbis and the scholars did a wretched thing when they stopped forbidding those who raced into sin, aggression and unlawful gain. The sentence falls on people who are blamed, in this verse, for something they did not do.",
+            "bn": "শেষের নিন্দাটা হলো লাবি'সা মা কানূ ইয়াসনাঊন, তারা যা করত তা কতই না নিকৃষ্ট। কাদের কাজ? তাবারীতে আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, রব্বানীদের। ইবন কাসীর কথাটা পুরো করেন: ওই কাজটি ছেড়ে দেওয়ার জন্য। তাবারী এখানে শপথ শুনতে পান। আল্লাহ কসম করে বলছেন, যারা গুনাহ, বাড়াবাড়ি আর হারাম উপার্জনে ছুটছিল, তাদের নিষেধ করা ছেড়ে দিয়ে রব্বানী ও আলেমরা নিকৃষ্ট কাজ করেছেন। এ আয়াতে তাঁদের দোষ এমন কিছুর জন্য, যা তাঁরা করেননি।"
+          },
+          {
+            "en": "5:62 closed with ya'malun, and here the verb is yasna'un. The reflection on 5:62 gives two explanations of the change, and both stand. Al-Qurtubi adds a shade of his own. Sun' means the same as 'amal, he says, except that it implies doing a thing well: a sword is called sani' when it has been finely made. Set beside that, the blame gains an edge. Keeping quiet can also be done with skill: the subject changed in time, the visit put off, the answer so general that nobody is disturbed.",
+            "bn": "৫:৬২ শেষ হয়েছিল ইয়ামালূন দিয়ে, এখানে ক্রিয়াটি ইয়াসনাঊন। এই বদলের দুটি ব্যাখ্যা আছে ৫:৬২ আয়াতের আলোচনায়, দুটিই বহাল রইল। কুরতুবী নিজের দিক থেকে একটা সূক্ষ্ম কথা যোগ করেন। সুন' মানে আমলই, তবে তাতে কাজটা ভালো করে করার ভাব থাকে। তলোয়ার নিপুণ হাতে গড়া হলে তাকে বলে সানী'। এর পাশে রাখলে নিন্দাটা আরও ধারালো শোনায়। চুপ থাকাও তো নিপুণভাবে করা যায়: ঠিক সময়ে প্রসঙ্গ বদলে ফেলা, দেখা করাটা পিছিয়ে দেওয়া, এমন গা-বাঁচানো উত্তর দেওয়া যাতে কারও গায়ে না লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verse Scholars Feared Most",
+          "bn": "যে আয়াতকে আলেমরা ভয় পেতেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records how the learned used to hear this verse. The scholars used to say, he writes, that no verse in the Qur'an is more severe in its rebuke of scholars than this, and none gives more cause to fear for them. He then relates two early voices, each with its chain. The first is Ibn 'Abbas (RA), who said that there is no verse in the Qur'an more severe in rebuke than this. Ibn Kathir carries the same report from at-Tabari.",
+            "bn": "জ্ঞানীরা এ আয়াত কীভাবে শুনতেন, তাবারী তা লিখে গেছেন। তিনি বলেন, আলেমরা বলতেন, আলেমদের তিরস্কারে কুরআনে এর চেয়ে কঠিন কোনো আয়াত নেই, তাঁদের জন্য এর চেয়ে বেশি ভয়েরও কোনো আয়াত নেই। এরপর তিনি সনদসহ আগের যুগের দুজনের কথা আনেন। প্রথমজন ইবন আব্বাস (রাঃ)। তিনি বলেছেন, কুরআনে এ আয়াতের চেয়ে কঠিন তিরস্কারের আয়াত আর নেই। ইবন কাসীরও তাবারী থেকে বর্ণনাটি এনেছেন।"
+          },
+          {
+            "en": "The second voice is ad-Dahhak ibn Muzahim. There is no verse in the Qur'an, he said, that I fear more than this one: that we do not forbid. The pronoun is worth a pause. The verse says they, about the learned of an earlier community, and ad-Dahhak answers with we. He did not use it to measure somebody else's scholars. He counted himself among the people being asked. That is how at-Tabari preserves the verse in use, and it is a fair test of our own reading of it.",
+            "bn": "দ্বিতীয়জন দাহহাক ইবন মুযাহিম। তিনি বলেন, কুরআনে এমন কোনো আয়াত নেই যাকে আমি এর চেয়ে বেশি ভয় করি: আমরা তো নিষেধ করি না। সর্বনামটার কাছে একটু থামা দরকার। আয়াত বলছে তারা, আগের এক সম্প্রদায়ের আলেমদের কথা। দাহহাক উত্তর দিচ্ছেন আমরা দিয়ে। এ আয়াত দিয়ে তিনি অন্য কারও আলেমদের মাপেননি। যাঁদের প্রশ্ন করা হচ্ছে, নিজেকে তিনি তাঁদের একজন ধরেছেন। আয়াতটি কীভাবে কাজে লাগানো হতো, তাবারী তার এই নমুনাই রেখে গেছেন। আমরা ঠিকভাবে পড়ছি কি না, তা যাচাই করার জন্যও এটি ভালো মাপকাঠি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned Toward Our Own House",
+          "bn": "কথাটা ফিরে আসে নিজেদের ঘরে"
+        },
+        "p": [
+          {
+            "en": "The commentators turn the verse on Muslims openly. Al-Qurtubi says it shows that whoever leaves off forbidding a wrong is like the person who commits it, and that it rebukes the scholars for abandoning the enjoining of good and the forbidding of evil. Ma'arif al-Qur'an applies it to the shaykhs and scholars of the Muslims, and goes further. When they know that people would listen, and still keep quiet out of temptation, fear or indifference, their fault is graver than that of the wrongdoers themselves.",
+            "bn": "তাফসীরকারেরা আয়াতটি খোলাখুলিই মুসলিমদের দিকে ফেরান। কুরতুবী বলেন, এ থেকে বোঝা যায়, যে অন্যায়ে নিষেধ করা ছেড়ে দেয় সে অন্যায়কারীর মতোই। আর সৎকাজের আদেশ ও অসৎকাজের নিষেধ ছেড়ে দেওয়ার জন্য এ আয়াত আলেমদের তিরস্কার করে। মাআরিফুল কুরআন একে প্রয়োগ করে মুসলিমদের শায়খ ও আলেমদের উপর, আর আরও এক ধাপ এগিয়ে যায়। মানুষ কথা শুনবে জেনেও যদি তাঁরা লোভে, ভয়ে বা উদাসীনতায় চুপ থাকেন, তবে তাঁদের দোষ খোদ অন্যায়কারীদের চেয়েও গুরুতর।"
+          },
+          {
+            "en": "Ma'arif also names what can buy such a silence: the offerings that come from followers, and the fear of losing their devotion. As-Sa'di describes the other side, what the learned owe. They are to tell people what to do and what to leave, make the lawful road clear to them, draw them toward good and warn them away from evil, so that ignorance is removed and Allah's proof is established. His list reads like a teacher's work: beside commanding and forbidding stand explaining and encouraging.",
+            "bn": "এমন নীরবতা কী দিয়ে কেনা যায়, মাআরিফ তা-ও বলে: অনুসারীদের কাছ থেকে আসা হাদিয়া, আর তাদের ভক্তি হারানোর ভয়। সা'দী বলেন অন্য দিকটা, আলেমদের উপর কী দায়িত্ব। তাঁরা মানুষকে বলবেন কী করতে হবে আর কী ছাড়তে হবে, শরীয়তের পথ তাদের কাছে পরিষ্কার করবেন, ভালোর দিকে আগ্রহী করবেন, মন্দ থেকে সাবধান করবেন। তাতে অজ্ঞতা দূর হবে, আর আল্লাহর প্রমাণও প্রতিষ্ঠিত হবে। তালিকাটা পড়লে শিক্ষকের কাজ মনে হয়: আদেশ-নিষেধের পাশেই আছে বোঝানো আর উৎসাহ দেওয়া।"
+          },
+          {
+            "en": "Ibn Kathir brings a sermon of 'Ali ibn Abi Talib (RA), taken from Ibn Abi Hatim, and no grading comes with it. 'Ali told the people that those before them were ruined by committing sins while the rabbaniyyun and the ahbar did not forbid them, until punishments seized them. So enjoin what is right and forbid what is wrong, he said, before the like of it comes down on you. Then he answered the fear that keeps mouths closed: know that doing this does not cut off a provision or bring a death nearer.",
+            "bn": "ইবন কাসীর আলী ইবন আবী তালিব (রাঃ)-এর একটি খুতবা আনেন, ইবন আবী হাতিম থেকে। এর সঙ্গে কোনো মান বলা নেই। আলী (রাঃ) মানুষকে বলেন, তোমাদের আগের লোকেরা ধ্বংস হয়েছে গুনাহ করে করে, অথচ রব্বানী ও আহবার তাদের নিষেধ করেনি। শেষে শাস্তি তাদের ধরে ফেলে। তাই তাদের উপর যা নেমেছিল তোমাদের উপরও তেমন কিছু নামার আগে সৎকাজের আদেশ দাও, অসৎকাজে নিষেধ করো। তারপর তিনি সেই ভয়ের জবাব দেন, যা মানুষের মুখ বন্ধ রাখে: জেনে রেখো, এতে রিজিক কাটা যায় না, মৃত্যুও এগিয়ে আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Able to Change It",
+          "bn": "বদলানোর সামর্থ্য যাদের আছে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir also attaches a hadith of Jarir (RA) to this verse. Ibn Majah's wording of it is quoted in the reflection on 5:62. Abu Dawud (4339) records another, with no grading of his own beside it. Jarir heard the Prophet ﷺ say: \"If any man is among a people in whose midst he does acts of disobedience, and, though they are able to make him change (his acts), they do not change, Allah will smite them with punishment before they die.\" Both wordings turn on ability. The people warned could have made a difference, and let it pass.",
+            "bn": "ইবন কাসীর এ আয়াতের সঙ্গে জারীর (রাঃ)-এর একটি হাদীসও জুড়ে দেন। ইবন মাজাহর শব্দে সেটি আছে ৫:৬২ আয়াতের আলোচনায়। আবু দাউদ (৪৩৩৯) এনেছেন আরেকটি শব্দে, পাশে নিজের কোনো মান বলেননি। জারীর (রাঃ) নবী ﷺ-কে বলতে শুনেছেন: \"কোনো মানুষ যদি এমন এক কওমের মধ্যে থাকে যাদের মাঝে সে গুনাহের কাজ করে, আর তারা তাকে (তার কাজ) বদলাতে বাধ্য করার সামর্থ্য রেখেও না বদলায়, তবে মৃত্যুর আগেই আল্লাহ তাদের শাস্তি দিয়ে পাকড়াও করবেন।\" (আমাদের অনুবাদ) দুই বর্ণনাতেই মূল কথা সামর্থ্য। সতর্ক করা হচ্ছে তাদের, যারা কিছু একটা করতে পারত, তবু হতে দিয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi cites another narration here, about people who see a wrongdoer and do not restrain him. At-Tirmidhi (2168) grades it sahih, and the reflection on 5:105 tells it. The hadith of the hand, the tongue and the heart, in Muslim (49), is quoted at 3:21 and 3:22. Al-Qurtubi and Ma'arif further relay stories of towns punished with devout people inside them. Those come without a grading, and they carry words ascribed to Allah, so they are only mentioned here and nothing is built on them.",
+            "bn": "কুরতুবী এখানে আরেকটি বর্ণনা আনেন, সেই মানুষদের নিয়ে যারা জালিমকে দেখেও তাকে আটকায় না। তিরমিযী (২১৬৮) একে সহীহ বলেছেন, আর ৫:১০৫ আয়াতের আলোচনায় তা বলা হয়েছে। হাত, মুখ ও অন্তরের হাদীসটি মুসলিমে (৪৯) আছে, উদ্ধৃত হয়েছে ৩:২১ ও ৩:২২ আয়াতে। কুরতুবী ও মাআরিফ এমন কিছু জনপদের কাহিনিও আনেন, যেখানে ইবাদতগুজার মানুষ থাকতেও শাস্তি এসেছিল। সেগুলোর কোনো মান বলা নেই, অথচ তাতে আল্লাহর নামে কথা আছে। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Stick for Anyone",
+          "bn": "কাউকে মারার লাঠি নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: certain learned people of a past community, and a wrong they let pass. It licenses nothing against any living person or community. It is no verdict on Jews today, on their rabbis, or on anyone because of the people he was born among. Soon after, 5:66 speaks of a moderate community among the People of the Scripture. The blame is tied to an act, leaving a known wrong unforbidden, and the commentators follow that act into their own community.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যাদের বর্ণনা দেয় তাদেরই বর্ণনা দেয়: অতীতের এক সম্প্রদায়ের কিছু জ্ঞানী মানুষ, আর যে অন্যায় তাঁরা হতে দিয়েছিলেন। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এটা আজকের ইহুদিদের নিয়ে কোনো রায় নয়, তাদের রাব্বিদের নিয়েও নয়, কে কোন জাতিতে জন্মেছে তা দেখে কাউকে নিয়েও নয়। একটু পরেই ৫:৬৬ কিতাবধারীদের মধ্যে একটি মধ্যপন্থী দলের কথা বলে। নিন্দাটা একটা কাজের সঙ্গে বাঁধা: জানা অন্যায়ে নিষেধ না করা। আর তাফসীরকারেরা সেই কাজটিকে খুঁজেছেন নিজেদের সম্প্রদায়ের ভেতরেও।"
+          },
+          {
+            "en": "Nor is it a licence against any scholar alive today. From outside we rarely know what a teacher has said in private, or what he judged would do harm. Naming a person and reciting this verse at him is not what ad-Dahhak did with it. What someone must do when speaking would bring danger on him is a separate question. Ma'arif discusses it; this article gives no ruling on it. Whoever is in that position should ask a scholar he trusts, and nobody should call him a coward from a safe distance.",
+            "bn": "আজকের কোনো আলেমের বিরুদ্ধেও এ আয়াত কোনো অনুমতিপত্র নয়। একজন শিক্ষক আড়ালে কাকে কী বলেছেন, কোন কথায় ক্ষতি হবে বলে মনে করেছেন, বাইরে থেকে আমরা তা কমই জানি। কারও নাম ধরে তাঁর দিকে এ আয়াত ছুড়ে দেওয়া, দাহহাক তা করেননি। মুখ খুললে যার উপর বিপদ আসবে তার কী করণীয়, সেটা আলাদা প্রশ্ন। মাআরিফ তা নিয়ে আলোচনা করেছে, এই লেখা সে বিষয়ে কোনো ফয়সালা দিচ্ছে না। যিনি এমন অবস্থায় আছেন, তিনি ভরসা করেন এমন কোনো আলেমকে জিজ্ঞেস করবেন। আর নিরাপদ দূরত্বে বসে কেউ যেন তাঁকে ভীতু না বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Someone Listens to Me",
+          "bn": "যেখানে কেউ আমার কথা শোনে"
+        },
+        "p": [
+          {
+            "en": "Most of us carry no title. Yet Ma'arif, after speaking of the scholars, widens the duty to all Muslims who know a thing to be wrong, each as far as he is able. And almost everyone is listened to somewhere. A mother hears her son boast of the trick that fooled a shopkeeper. A senior clerk sees a new colleague being taught which files move faster for a fee. A friend tells a story about someone absent, and the whole table knows it is untrue. False words and false gain are seldom far away.",
+            "bn": "আমাদের বেশির ভাগেরই কোনো উপাধি নেই। তবু আলেমদের কথা বলার পর মাআরিফ দায়িত্বটা ছড়িয়ে দেয় সব মুসলিমের উপর, যে-ই কোনো কাজকে অন্যায় বলে জানে, যার যতটুকু সামর্থ্য। আর কোথাও না কোথাও প্রায় সবার কথাই কেউ শোনে। দোকানদারকে কীভাবে বোকা বানিয়েছে, ছেলে তা গর্ব করে বলছে, মা শুনছেন। কোন ফাইল টাকা দিলে তাড়াতাড়ি নড়ে, নতুন কেরানিকে তা শেখানো হচ্ছে, বড়বাবু দেখছেন। অনুপস্থিত কাউকে নিয়ে বন্ধু গল্প বলছে, টেবিলের সবাই জানে কথাটা সত্যি নয়। মিথ্যা কথা আর হারাম টাকা আমাদের থেকে খুব দূরে থাকে না।"
+          },
+          {
+            "en": "The verse asks why they did not forbid, and I can ask it of one silence of my own. Was it that I did not know? Then I can learn. Was it that I would lose something, a customer, an invitation, someone's warmth? Then I have found the price. A word said early, in private and with kindness, may be all that is needed. And I can make the same work easier for others, by thanking the person who stops me instead of making him regret that he spoke.",
+            "bn": "আয়াত জিজ্ঞেস করে, তারা নিষেধ করল না কেন? নিজের একটা নীরবতাকে ধরে আমিও প্রশ্নটা করতে পারি। আমি কি জানতাম না? তাহলে শিখে নিতে পারি। নাকি কিছু হারানোর ভয় ছিল, কোনো খদ্দের, কোনো দাওয়াত, কারও আন্তরিকতা? তাহলে দামটা খুঁজে পেলাম। সময় থাকতে, আড়ালে, নরম গলায় বলা একটা কথাই হয়তো যথেষ্ট। আর অন্যদের জন্যও কাজটা আমি সহজ করে দিতে পারি। কেউ আমাকে থামালে তাকে ধন্যবাদ দেব, এমন কিছু করব না যাতে বলার জন্য তাকে আফসোস করতে হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "5:64": {
     "sections": [
       {
