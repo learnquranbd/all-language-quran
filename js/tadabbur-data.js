@@ -78701,6 +78701,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whatever you have more of was given to you. Thank Allah alone for it, set no one level with Him, and be fair and kind to those who depend on you.",
     "lessonBn": "আপনার যা কিছু বেশি আছে, তা আপনাকে দেওয়া হয়েছে। এর জন্য কেবল আল্লাহর শোকর করুন, কাউকে তাঁর সমান করবেন না, আর যারা আপনার উপর নির্ভর করে তাদের সঙ্গে ন্যায় ও দয়ার আচরণ করুন।"
+  },
+  "27:65": {
+    "reflectionEn": "Say it plainly, the Prophet ﷺ was told: none in the heavens and the earth knows the unseen except Allah. The angels are inside that sentence. So are the wise, the confident, and whoever offers to read tomorrow for me. And they do not perceive when they will be raised. There is rest in this. The page I keep straining to read was never handed to anyone; I am not the only one left out. But it also takes away an excuse. If no one can tell me the day, I cannot put off getting ready until it is nearer. What am I still waiting to find out before I do what I already know is right?",
+    "reflectionBn": "নবী ﷺ-কে বলা হলো, সোজা কথায় জানিয়ে দিন: আসমান ও জমিনে আল্লাহ ছাড়া কেউ গায়েব জানে না। ফেরেশতারাও এ কথার ভেতরে আছেন। আছেন জ্ঞানী মানুষ, আছে আত্মবিশ্বাসী মানুষ, আর আছে সে-ও, যে আমাকে আগামীকালের খবর পড়ে শোনাতে চায়। কবে তাদের ওঠানো হবে, সেটাও তারা টের পায় না। কথাটায় একধরনের স্বস্তি আছে। যে পাতাটা পড়ার জন্য আমি এত ছটফট করি, তা কারও হাতেই দেওয়া হয়নি। শুধু আমিই বাদ পড়িনি। তবে একটা অজুহাতও এখানে হাতছাড়া হয়ে যায়। দিনটা কবে, কেউ যখন বলতে পারে না, তখন 'কাছে এলে তৈরি হব' বলার সুযোগও আর থাকে না। যা ঠিক বলে জানি, তা করার আগে আমি আর কী জানার অপেক্ষায় বসে আছি?",
+    "pointsEn": [
+      "What about my future am I most restless to know, and have I told Allah about it as often as I have worried over it?",
+      "Whose confident prediction about my life have I been carrying around as if it were knowledge?",
+      "When did I last say 'I do not know' about tomorrow without feeling ashamed of it?",
+      "If the day I am raised will give no notice, what would I not want it to find undone?",
+      "Does it change how I ask, to remember that the One I am asking already knows what I cannot see?"
+    ],
+    "pointsBn": [
+      "ভবিষ্যতের কোন কথাটা জানার জন্য আমি সবচেয়ে অস্থির? তা নিয়ে যতবার দুশ্চিন্তা করেছি, ততবার কি আল্লাহকে বলেছি?",
+      "আমার জীবন নিয়ে কার জোর গলায় বলা ভবিষ্যদ্বাণী আমি এতদিন সত্যিকারের জ্ঞান ভেবে বয়ে বেড়াচ্ছি?",
+      "আগামীকাল নিয়ে 'আমি জানি না' কথাটা শেষ কবে লজ্জা না পেয়ে বলতে পেরেছি?",
+      "যেদিন আমাকে ওঠানো হবে, সেদিন যদি আগাম কোনো খবর না দেয়, তবে কোন কাজটা আমি বাকি রেখে যেতে চাই না?",
+      "আমি যা দেখি না, যাঁর কাছে চাইছি তিনি তা আগে থেকেই জানেন। এ কথা মনে রাখলে আমার চাওয়ার ধরন কি বদলায়?"
+    ],
+    "lessonEn": "No one holds tomorrow but Allah. Stop looking for it in those who do not have it, ask the One who does, and be ready for a day that gives no notice.",
+    "lessonBn": "আগামীকালের খবর আল্লাহ ছাড়া কারও হাতে নেই। যাদের কাছে নেই, তাদের কাছে তা খোঁজা ছেড়ে দিন। যাঁর কাছে আছে, তাঁর কাছেই চান, আর যে দিন আগাম জানিয়ে আসবে না তার জন্য তৈরি থাকুন।"
   }
 };
 

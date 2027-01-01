@@ -6883,6 +6883,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:65": {
+    "sections": [
+      {
+        "h": {
+          "en": "One More Thing to Say",
+          "bn": "বলার আছে আরও একটি কথা"
+        },
+        "p": [
+          {
+            "en": "Qul la ya'lamu man fi s-samawati wa-l-ardi l-ghayba illa Allah: say, none in the heavens and the earth knows the unseen except Allah. Fourteen Arabic words hold two denials. The first takes the unseen as a whole and leaves the knowledge of it with One. The second takes a single piece of it: wa ma yash'uruna ayyana yub'athun, and they do not perceive when they will be raised. The verse before, 27:64, also ended with a command to speak: say, bring your proof. This one tells the Prophet ﷺ to speak about what nobody has.",
+            "bn": "কুল লা ইয়া'লামু মান ফিস সামাওয়াতি ওয়াল আরদিল গাইবা ইল্লাল্লাহ: বলুন, আসমান ও জমিনে যারা আছে, আল্লাহ ছাড়া তাদের কেউ গায়েব জানে না। আরবিতে চৌদ্দটি শব্দ, আর তাতে দুটি অস্বীকৃতি। প্রথমটি গোটা গায়েবকে ধরে এবং তার জ্ঞান রেখে দেয় একজনের কাছে। দ্বিতীয়টি ধরে তার একটিমাত্র অংশ: ওয়া মা ইয়াশউরূনা আইয়ানা ইউবআসূন, কবে তাদের ওঠানো হবে তা তারা টের পায় না। আগের আয়াত ২৭:৬৪-ও শেষ হয়েছিল কথা বলার আদেশে: বলুন, তোমাদের প্রমাণ আনো। এবার নবী ﷺ-কে বলতে বলা হচ্ছে এমন জিনিস নিয়ে, যা কারও কাছেই নেই।"
+          },
+          {
+            "en": "To whom is he to say it? At-Tabari answers: to those of the polytheists who ask you about the Hour, when it will come. The unseen, he explains, is what Allah has kept to Himself and veiled from His creation, and the Hour is part of that. Al-Baghawi says the verse came down about the polytheists when they asked the Prophet ﷺ for the time of the Hour. Al-Qurtubi passes this on under the words it is said, and neither gives a chain. Ibn Kathir opens the address wider: he is to say it as one teaching the whole of creation.",
+            "bn": "কথাটা তিনি কাকে বলবেন? তাবারীর উত্তর: মুশরিকদের মধ্যে যারা আপনাকে কিয়ামত নিয়ে জিজ্ঞেস করে যে তা কবে হবে, তাদের। তিনি বুঝিয়ে বলেন, গায়েব হলো যার জ্ঞান আল্লাহ নিজের কাছে রেখেছেন, সৃষ্টির কাছ থেকে আড়াল করেছেন। কিয়ামতও তারই অংশ। বাগাভী বলেন, মুশরিকরা যখন নবী ﷺ-কে কিয়ামতের সময় জিজ্ঞেস করেছিল, আয়াতটি তখন তাদের ব্যাপারে নাযিল হয়। কুরতুবী একই কথা আনেন 'বলা হয়' বলে। দুজনের কেউই কোনো সনদ দেন না। ইবন কাসীর সম্বোধনটাকে আরও বড় করে দেখেন: তিনি এ কথা বলবেন গোটা সৃষ্টিকে শিখিয়ে দেওয়ার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Names for One Exception",
+          "bn": "এক ব্যতিক্রমের তিন নাম"
+        },
+        "p": [
+          {
+            "en": "Illa Allah, except Allah. The Name here is in the nominative, and the grammarians asked why. Az-Zajjaj, in al-Qurtubi, makes it badal, a substitute for man, whoever: say, no one knows the unseen but Allah. Al-Farra' says the word after illa is raised because what stands before it is a denial, as in ma dhahaba ahadun illa abuka, no one went but your father. Al-Qurtubi's text adds that the meaning is one and the same.",
+            "bn": "ইল্লাল্লাহ, আল্লাহ ছাড়া। আল্লাহ নামটির শেষে এখানে পেশ। কেন পেশ হলো, আরবি ব্যাকরণবিদেরা তা নিয়ে ভেবেছেন। কুরতুবীর বর্ণনায় যাজ্জাজ বলেন, এটি বদল, অর্থাৎ 'মান' বা 'যারা' শব্দের জায়গায় বসা শব্দ। তখন কথাটা দাঁড়ায়: বলুন, আল্লাহ ছাড়া কেউ গায়েব জানে না। ফাররা বলেন, ইল্লার পরের শব্দে পেশ এসেছে কারণ তার আগে আছে অস্বীকৃতি। যেমন বলা হয়, মা যাহাবা আহাদুন ইল্লা আবূকা, তোমার বাবা ছাড়া কেউ যায়নি। কুরতুবীর লেখায় এর সঙ্গে যোগ করা আছে: দুই কথার অর্থ একই।"
+          },
+          {
+            "en": "At-Tabari sets out a disagreement over the same point among the people of Arabic, naming only their cities. Some of the Basrans compare it with illa qalilun minhum, except a few of them, as in 4:66: the second word stands in for the first, because the thing was denied of the one and given to the other. Some of the Kufans call it 'atf, a joining-on. He reports both sides and does not choose.",
+            "bn": "একই জায়গা নিয়ে তাবারী আরবি ভাষাবিদদের মতভেদ তুলে ধরেন। কারও নাম নেন না, শুধু শহরের নাম বলেন। বসরার কেউ কেউ একে মেলান 'ইল্লা কালীলুম মিনহুম' কথাটির সঙ্গে, তাদের অল্প কজন ছাড়া, যেমন আছে ৪:৬৬ আয়াতে। পরের শব্দটি আগেরটির জায়গা নেয়, কারণ বিষয়টা একজনের বেলায় অস্বীকার করে অন্যজনকে দেওয়া হয়েছে। কুফার কেউ কেউ একে বলেন আতফ, অর্থাৎ জুড়ে দেওয়া। তাবারী দুই পক্ষের কথাই জানান, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "Ibn Kathir uses a third name, istithna' munqati', a disconnected exception, a term the reflection on 15:42 explains. His gloss is short: no one knows that except Allah, for He is alone in it, with no partner. Substitute, joining-on, disconnected exception: the labels describe the sentence differently, and none of them leaves a second knower in it.",
+            "bn": "ইবন কাসীর তৃতীয় একটি নাম ব্যবহার করেন, ইসতিসনা মুনকাতি, অর্থাৎ বিচ্ছিন্ন ব্যতিক্রম। ১৫:৪২ আয়াতের আলোচনায় শব্দটি বুঝিয়ে বলা আছে। তাঁর ব্যাখ্যা ছোট: আল্লাহ ছাড়া কেউ তা জানে না। এতে তিনি একা, তাঁর কোনো শরীক নেই। তাহলে নাম হলো তিনটি: বদল, আতফ আর বিচ্ছিন্ন ব্যতিক্রম। একেক নামে বাক্যটার গড়ন একেকভাবে বোঝানো হয়। কিন্তু কোনো ব্যাখ্যাতেই গায়েব জানে এমন দ্বিতীয় কেউ থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels and Prophets Included",
+          "bn": "ফেরেশতা ও নবীরাও এর ভেতরে"
+        },
+        "p": [
+          {
+            "en": "Who are those in the heavens and the earth? Ma'arif al-Qur'an, which treats this verse together with 27:64, counts them: the creatures of the heavens, like angels, and the creatures of this world, like humans and jinn. It calls knowledge of the unseen an exclusive attribute of Allah, which not even an angel or a prophet could share. As-Sa'di cites 6:59 and 31:34, each with a reflection of its own, and says of such hidden things that no angel brought near knew them, and no prophet sent.",
+            "bn": "আসমান ও জমিনে যারা আছে, তারা কারা? মাআরিফুল কুরআন এ আয়াতের আলোচনা করে ২৭:৬৪-এর সঙ্গে মিলিয়ে, আর তাদের গুনে দেখায়: আসমানের সৃষ্টি, যেমন ফেরেশতা, আর এ দুনিয়ার সৃষ্টি, যেমন মানুষ ও জিন। গায়েবের জ্ঞানকে সে বলে একান্তই আল্লাহর গুণ, যাতে কোনো ফেরেশতা বা নবীরও ভাগ নেই। সা'দী ৬:৫৯ ও ৩১:৩৪ উদ্ধৃত করে বলেন, এ ধরনের গায়েবের খবর কোনো নৈকট্যপ্রাপ্ত ফেরেশতাও জানেননি, কোনো প্রেরিত নবীও নন। আয়াত দুটির আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "This does not leave prophets with nothing to tell. In 72:26 and 72:27 Allah discloses His unseen to no one except a messenger He approves, and in 3:179 He chooses from His messengers whom He wills. The commentaries on our verse do not stop over that exception; the reflection on 72:26 does. A messenger knows what he is told, when he is told it, and passes it on as something given. What 27:65 denies to every creature is a knowledge of the unseen that is the creature's own.",
+            "bn": "তার মানে এই নয় যে নবীদের বলার মতো কোনো খবর থাকে না। ৭২:২৬ ও ৭২:২৭ বলে, আল্লাহ তাঁর গায়েব কারও কাছে প্রকাশ করেন না, তবে তাঁর পছন্দের রাসূল ছাড়া। ৩:১৭৯ বলে, তিনি তাঁর রাসূলদের মধ্য থেকে যাঁকে চান বেছে নেন। আমাদের আয়াতের তাফসীরগুলো এই ব্যতিক্রম নিয়ে থামে না, ৭২:২৬-এর আলোচনা থামে। রাসূল ততটুকুই জানেন যতটুকু তাঁকে জানানো হয়, যখন জানানো হয়। আর তিনি তা পৌঁছে দেন পাওয়া জিনিস হিসেবেই। ২৭:৬৫ প্রতিটি সৃষ্টির বেলায় যা অস্বীকার করে, তা হলো নিজে থেকে গায়েব জানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'A'isha Recites It as Proof",
+          "bn": "আয়েশা (রাঃ)-এর মুখে দলিল"
+        },
+        "p": [
+          {
+            "en": "One voice runs through three of the commentaries on this verse, that of 'A'isha (RA). In Sahih Muslim (177) Masruq is resting at her house when she tells him of three claims, any one of which is the greatest of lies against Allah. The first, and the exchange it set off, is told in the reflection on 53:13. The last concerns us here: \"He who presumes that he would inform about what was going to happen tomorrow fabricates the greatest lie against Allah.\" For her proof she recites this verse, from say to except Allah.",
+            "bn": "এ আয়াতের তিনটি তাফসীরে একজনের কথা ঘুরেফিরে আসে। তিনি আয়েশা (রাঃ)। সহীহ মুসলিমে (১৭৭) আছে, মাসরূক তাঁর ঘরে হেলান দিয়ে বিশ্রাম নিচ্ছিলেন। তখন তিনি তিনটি দাবির কথা বলেন, যার যেকোনো একটি করা মানেই আল্লাহর নামে সবচেয়ে বড় মিথ্যা বলা। প্রথমটি এবং তা নিয়ে দুজনের কথাবার্তা আছে ৫৩:১৩-এর আলোচনায়। আমাদের দরকার শেষেরটি: \"আর যে দাবি করে যে আগামীকাল কী হবে তা তিনি জানিয়ে দেন, সে আল্লাহর নামে সবচেয়ে বড় মিথ্যা বলল।\" (আমাদের অনুবাদ) দলিল হিসেবে তিনি এ আয়াতটিই পড়ে শোনান, 'বলুন' থেকে 'আল্লাহ ছাড়া' পর্যন্ত।"
+          },
+          {
+            "en": "The commentators carry her saying in slightly different words. At-Tabari, with his own chain to Masruq, has: whoever claims that he tells people what will be tomorrow. Ibn Kathir takes it from Ibn Abi Hatim: whoever claims that he knows what will be tomorrow, with a note set inside the sentence, meaning the Prophet ﷺ. Al-Qurtubi, who credits his version to Muslim, has the name itself: whoever claims that Muhammad ﷺ knows what is in tomorrow. Taken alone, at-Tabari's wording could cover anyone who makes such a claim. The other two point it at what people might say of the Prophet ﷺ.",
+            "bn": "তাফসীরকারেরা তাঁর কথাটা আনেন একটু ভিন্ন ভিন্ন শব্দে। তাবারী মাসরূক পর্যন্ত নিজের সনদে আনেন: যে দাবি করে যে আগামীকাল কী হবে তা সে মানুষকে জানায়। ইবন কাসীর নেন ইবন আবী হাতিম থেকে: যে দাবি করে যে আগামীকাল কী হবে তা তিনি জানেন। বাক্যের মাঝখানেই সেখানে একটি টীকা আছে, অর্থাৎ নবী ﷺ। কুরতুবী তাঁর বর্ণনার সূত্র হিসেবে মুসলিমের নাম নেন। সেখানে নামটাই আছে: যে দাবি করে যে মুহাম্মাদ ﷺ আগামীকালের খবর জানেন। আলাদা করে পড়লে তাবারীর শব্দগুলো এমন দাবি করা যে কারও বেলায় খাটে। বাকি দুটি স্পষ্ট করে দেয়, কথাটা নবী ﷺ সম্পর্কে এমন দাবি নিয়ে।"
+          },
+          {
+            "en": "It is worth noticing, and the thought is ours, what kind of claim she refuses. It is not an insult. It sounds like praise. Yet she answers it with the words he had been told to say to others. In her practice, honouring him includes repeating what he said about himself. The reflection on 6:50 gives his own reply to a girl who sang that he knew what tomorrow held.",
+            "bn": "তিনি কোন ধরনের দাবি ফিরিয়ে দিচ্ছেন, সেটা খেয়াল করার মতো। ভাবনাটা আমাদের নিজেদের। দাবিটা কোনো অপমান নয়। শুনতে বরং প্রশংসার মতো। তবু তিনি জবাব দেন ঠিক সেই কথা দিয়ে, যা নবী ﷺ-কে অন্যদের শোনাতে বলা হয়েছিল। তাঁর কাছে নবী ﷺ-কে সম্মান করার একটা অংশ হলো, তিনি নিজের সম্পর্কে যা বলেছেন সেটাই বলা। এক মেয়ে গেয়েছিল যে তিনি আগামীকালের কথা জানেন। তার জবাবে তিনি কী বলেছিলেন, তা আছে ৬:৫০-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Handfuls of Pebbles",
+          "bn": "দুই মুঠো নুড়ি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a story, opening with it is related and naming no source. An astrologer came in to al-Hajjaj, who detained him, then picked up some pebbles and counted them. How many are in my hand? The man reckoned and gave a number, and he was right. Al-Hajjaj took another handful, this time without counting, and asked again. The man reckoned and missed, then reckoned and missed once more. Commander, he said, I think you do not know how many there are. No, said al-Hajjaj. Then I shall not get it right.",
+            "bn": "কুরতুবী একটি ঘটনা যোগ করেন। শুরু করেন 'বর্ণিত আছে' বলে, কোনো সূত্রের নাম দেন না। এক জ্যোতিষী এসেছিল হাজ্জাজের কাছে। হাজ্জাজ তাকে আটকে রাখলেন, তারপর কিছু নুড়ি তুলে গুনলেন। জিজ্ঞেস করলেন, আমার হাতে কয়টা? লোকটি হিসাব কষে একটা সংখ্যা বলল, আর তা মিলেও গেল। হাজ্জাজ আরেক মুঠো নিলেন, এবার না গুনে, আর একই প্রশ্ন করলেন। লোকটি হিসাব করে ভুল বলল, আবার হিসাব করে আবারও ভুল বলল। তখন সে বলল, আমীর, আমার মনে হয় আপনি নিজেও জানেন না এখানে কয়টা। হাজ্জাজ বললেন, না। সে বলল, তাহলে আমিও ঠিক বলতে পারব না।"
+          },
+          {
+            "en": "What is the difference? al-Hajjaj asked. The first, said the man, you had counted, so it had left the bounds of the unseen. This one you have not counted, so it is unseen, and none in the heavens and the earth knows the unseen except Allah. The story is an anecdote, not evidence, and nothing here confirms that it happened. It does not explain the lucky first answer, and it gives no reason to trust one. What makes it worth keeping is the ending, where the astrologer himself reaches for this verse to say where his craft stops.",
+            "bn": "হাজ্জাজ জানতে চাইলেন, পার্থক্যটা কোথায়? লোকটি বলল, প্রথমবার আপনি গুনেছিলেন, তাই তা আর গায়েবের সীমায় ছিল না। এবার গোনেননি, তাই এটা গায়েব। আর আসমান ও জমিনে আল্লাহ ছাড়া কেউ গায়েব জানে না। এটা একটা গল্পমাত্র, প্রমাণ নয়। ঘটনাটা সত্যিই ঘটেছিল কি না, এখানে তা নিশ্চিত করার মতো কিছু নেই। প্রথম উত্তর কীভাবে মিলল, গল্পে তার ব্যাখ্যা নেই, আর তাতে ভরসা করারও কোনো কারণ নেই। মনে রাখার মতো হলো শেষটুকু। নিজের বিদ্যার দৌড় কোথায় শেষ, সেটা বলতে জ্যোতিষী নিজেই এ আয়াতটি টেনে আনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Born Under the Same Star",
+          "bn": "একই তারার নিচে জন্ম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment with a long saying of Qatada, which he says Ibn Abi Hatim recorded word for word. It opens with the three purposes of the stars, given in the reflection on 67:5. Then it goes on. People ignorant of Allah's command, Qatada says, have invented a soothsaying out of these stars: whoever marries under such and such a star, this and that will follow; whoever travels under such a star, this and that; whoever is born under such a star, this and that.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন কাতাদার একটি লম্বা উক্তি দিয়ে। তিনি জানান, ইবন আবী হাতিম তা হুবহু বর্ণনা করেছেন। উক্তির শুরুতে আছে তারার তিনটি উদ্দেশ্য, যা ৬৭:৫-এর আলোচনায় বলা হয়েছে। এখানে কথাটা আরও এগোয়। কাতাদা বলেন, আল্লাহর বিধান জানে না এমন কিছু লোক এই তারাগুলো থেকে গণকগিরি বানিয়ে নিয়েছে। অমুক তারায় বিয়ে করলে এই হবে, সেই হবে। অমুক তারায় সফরে বেরোলে এই হবে, সেই হবে। অমুক তারায় জন্মালে এই হবে, সেই হবে।"
+          },
+          {
+            "en": "His answer needs no instruments. By my life, he says, there is no star but that under it are born the red and the black, the short and the tall, the handsome and the plain; and this star, this beast and this bird know nothing of the unseen. Then he ends on our verse: Allah has decreed that none in the heavens and the earth knows the unseen except Him, and they do not perceive when they will be raised. Ibn Kathir calls this noble and solid speech. It is an early scholar's saying, not a hadith.",
+            "bn": "তাঁর জবাব বুঝতে কোনো যন্ত্র লাগে না। তিনি বলেন, আমার জীবনের কসম, এমন কোনো তারা নেই যার নিচে লাল ও কালো, বেঁটে ও লম্বা, সুন্দর ও অসুন্দর সব রকম মানুষ জন্মায় না। এই তারা, এই জন্তু আর এই পাখি গায়েবের কিছুই জানে না। তারপর তিনি থামেন আমাদের আয়াতে এসে: আল্লাহ ফয়সালা করে দিয়েছেন, আসমান ও জমিনে তিনি ছাড়া কেউ গায়েব জানে না, আর কবে তাদের ওঠানো হবে তা তারা টের পায় না। ইবন কাসীর একে বলেন মহৎ ও মজবুত কথা। এটি প্রথম যুগের এক আলেমের উক্তি, হাদীস নয়।"
+          },
+          {
+            "en": "Al-Qurtubi has a shorter witness. An-Nahhas said he heard az-Zajjaj bring this verse as an argument against anyone who believes an astrologer. These are scholars speaking about a practice. This article adds no ruling to theirs and names no person or group, and the fuller discussion is in the reflection on 72:26. But it is often fear that sends someone looking for a reading: a sick child, a marriage in doubt, work that will not come. To that fear the verse says something gentler than a rebuke. Nobody has what you are being offered.",
+            "bn": "কুরতুবী আনেন আরও ছোট একটি সাক্ষ্য। নাহহাস বলেন, যে জ্যোতিষীর কথা বিশ্বাস করে তার বিপক্ষে যাজ্জাজকে তিনি এ আয়াত দিয়ে যুক্তি দিতে শুনেছেন। এসব একটা চর্চা নিয়ে আলেমদের কথা। এ লেখা তার সঙ্গে নিজের কোনো রায় জোড়ে না, কোনো ব্যক্তি বা দলের নামও নেয় না। বিস্তারিত আছে ৭২:২৬-এর আলোচনায়। তবে মানুষ অনেক সময় ভাগ্য জানতে ছোটে ভয় থেকে। ঘরে অসুস্থ সন্তান, টলমল করা সংসার, কিছুতেই না জোটা কাজ। সেই ভয়কে আয়াতটি যা বলে, তা ধমকের চেয়ে নরম: আপনাকে যা দেওয়ার কথা বলা হচ্ছে, তা আসলে কারও কাছেই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Day That Gives No Notice",
+          "bn": "যে দিন আগাম জানায় না"
+        },
+        "p": [
+          {
+            "en": "Wa ma yash'uruna ayyana yub'athun. At-Tabari explains the verb by yadri, to know: none of His creation in the heavens and the earth knows when they will be raised from their graves for the coming of the Hour. He and as-Sa'di gloss ayyana as mata, when. The wide denial is followed by a single case, for the Hour, as he has said, is part of the unseen. The same four Arabic words close 16:21, about those who are called upon besides Allah.",
+            "bn": "ওয়া মা ইয়াশউরূনা আইয়ানা ইউবআসূন। তাবারী ক্রিয়াটির অর্থ করেন ইয়াদরী, অর্থাৎ জানা। আসমান ও জমিনে তাঁর সৃষ্টির কেউ জানে না, কিয়ামত কায়েম হওয়ার জন্য কবে তাদের কবর থেকে ওঠানো হবে। তিনি এবং সা'দী আইয়ানার অর্থ করেন মাতা, মানে কবে। ব্যাপক অস্বীকৃতির পরে এটি তারই একটি উদাহরণ, কারণ কিয়ামত যে গায়েবের অংশ তা তাবারী আগেই বলে রেখেছেন। হুবহু এই চারটি আরবি শব্দ দিয়েই শেষ হয় ১৬:২১, আল্লাহকে ছেড়ে যাদের ডাকা হয় তাদের প্রসঙ্গে।"
+          },
+          {
+            "en": "Who are they? At-Tabari and Ibn Kathir keep the pronoun on everyone in the heavens and the earth. Ibn Kathir sets 7:187 beside it, it lies heavy in the heavens and the earth, and explains that the knowledge of it weighs on the people of both. As-Sa'di hears a turn. Here, he says, Allah begins to tell of the weak knowledge of those who deny the Hereafter, moving from one thing to something stronger, and the reflection on 27:66 follows him down those steps.",
+            "bn": "'তারা' কারা? তাবারী ও ইবন কাসীর সর্বনামটা রাখেন আসমান ও জমিনের সবার জন্য। ইবন কাসীর এর পাশে রাখেন ৭:১৮৭, আসমান ও জমিনে তা ভারী হয়ে আছে। তাঁর ব্যাখ্যায়, এর জ্ঞান আসমান ও জমিনের বাসিন্দাদের উপর ভারী। সা'দী এখানে একটা মোড় দেখেন। তাঁর মতে, যারা আখিরাত অস্বীকার করে তাদের জ্ঞান কত দুর্বল, আল্লাহ এখান থেকে তা বলতে শুরু করেন, এক কথা থেকে তার চেয়ে জোরালো কথায় যান। সেই ধাপগুলো আছে ২৭:৬৬-এর আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di ends with a few words that carry a whole warning: fa-li-dhalika lam yasta'iddu, and for that reason they did not prepare. Not knowing when became, for them, a reason to do nothing. The same fact can be used the other way, and this is our reflection rather than his. If the day were announced, most of us would wait for the week before. Because it is not, any ordinary evening is a fair time to return what we owe, mend a quarrel, or pray the prayer we have been putting off.",
+            "bn": "সা'দী শেষ করেন অল্প কটি শব্দে, যাতে গোটা একটা সতর্কবার্তা আছে: ফালিযালিকা লাম ইয়াসতাইদ্দূ, আর সে জন্যই তারা প্রস্তুতি নেয়নি। কবে হবে জানা নেই, এটাই তাদের কাছে কিছু না করার কারণ হয়ে দাঁড়াল। অথচ একই কথাকে উল্টো দিকেও কাজে লাগানো যায়। এ ভাবনাটা তাঁর নয়, আমাদের। দিনটা আগে থেকে জানানো থাকলে আমরা বেশির ভাগই বসে থাকতাম তার আগের সপ্তাহটার জন্য। জানানো হয়নি বলেই যেকোনো সাধারণ সন্ধ্যা হতে পারে দেনা শোধ করার, ঝগড়া মিটিয়ে ফেলার, কিংবা ফেলে রাখা নামাযটা পড়ে নেওয়ার ঠিক সময়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Hiding Is For",
+          "bn": "আড়াল রাখার কারণ"
+        },
+        "p": [
+          {
+            "en": "Why keep it from everyone? Al-Qurtubi opens his comment with an answer from someone he does not name: Allah hid His unseen from creation and let no one look upon it, so that none of His servants should feel safe from His makr, His hidden plan. The phrase recalls 7:99, where only the losing people feel safe from it. On this view the closed page does some good. It gives a person a reason to stay awake and keep asking.",
+            "bn": "সবার কাছ থেকে এটা আড়াল রাখা কেন? কুরতুবী তাঁর আলোচনা শুরুই করেন এর একটি উত্তর দিয়ে, তবে কথাটা কার তা বলেন না: আল্লাহ সৃষ্টির কাছ থেকে তাঁর গায়েব লুকিয়ে রেখেছেন, কাউকে তা দেখতে দেননি, যাতে তাঁর কোনো বান্দা তাঁর মকর, অর্থাৎ গোপন কৌশল থেকে নিজেকে নিরাপদ না ভাবে। কথাটা মনে করিয়ে দেয় ৭:৯৯ আয়াতকে, যেখানে তা থেকে নিজেকে নিরাপদ ভাবে কেবল ক্ষতিগ্রস্ত লোকেরা। এ মতে বন্ধ পাতাটারও উপকার আছে। তাতে মানুষ জেগে থাকার আর চাইতে থাকার একটা কারণ পায়।"
+          },
+          {
+            "en": "As-Sa'di draws the conclusion that ties the verse to its passage. If He alone knows this, and His knowledge takes in secrets, inner things and all that is concealed, then worship is due to none but Him. From 27:60 to 27:64 the refrain asked whether there is a god with Allah, and pointed to who creates, who answers the desperate, who guides and who provides. Our verse, as we read it in that line, adds a further question to the list: who knows?",
+            "bn": "সা'দী এরপর যে সিদ্ধান্তে পৌঁছান, তা আয়াতটিকে গোটা অংশের সঙ্গে জুড়ে দেয়। এ জ্ঞান যখন একা তাঁরই, আর গোপন কথা, ভেতরের অবস্থা ও লুকানো সবকিছু যখন তাঁর জ্ঞানের ঘেরে, তখন ইবাদতও তিনি ছাড়া আর কারও প্রাপ্য নয়। ২৭:৬০ থেকে ২৭:৬৪ পর্যন্ত বারবার প্রশ্ন এসেছে, আল্লাহর সঙ্গে কি আর কোনো ইলাহ আছে? সেখানে দেখানো হয়েছে কে সৃষ্টি করেন, কে নিরুপায়ের ডাকে সাড়া দেন, কে পথ দেখান, কে রিযিক দেন। সেই ধারায় পড়লে আমাদের মনে হয়, এ আয়াত তালিকায় আরেকটি প্রশ্ন যোগ করে: কে জানেন?"
+          },
+          {
+            "en": "At-Tabari and al-Baghawi place these words before polytheists who were asking about the Hour. The verse states a limit that holds for every creature, the believer included, and it licenses nothing against any living person or community. What it asks of a reader is modest. Plan, take advice, see the doctor, and then say of tomorrow what is true: I do not know, and my Lord does.",
+            "bn": "তাবারী ও বাগাভীর মতে, কথাগুলো ছিল সেই মুশরিকদের সামনে, যারা কিয়ামতের সময় জানতে চাইছিল। আয়াতটি যে সীমার কথা বলে, তা প্রতিটি সৃষ্টির, মুমিনেরও। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। পাঠকের কাছে এর চাওয়াটা সামান্য। পরিকল্পনা করুন, পরামর্শ নিন, ডাক্তারের কাছে যান। তারপর আগামীকাল নিয়ে সত্য কথাটাই বলুন: আমি জানি না, আমার রব জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "27:66": {
     "sections": [
       {
