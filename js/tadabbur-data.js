@@ -72123,6 +72123,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give Allah a prostration that nobody else needs to see, while your back still bends, and leave the sincerity of other people's prayer to Him.",
     "lessonBn": "পিঠ যতদিন নোয়, আল্লাহকে এমন সিজদা দিন যা আর কারও দেখার দরকার নেই; আর অন্যের নামাজে কতটা ইখলাস আছে, তার বিচার তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "68:13": {
+    "reflectionEn": "Two last names close a long list of faults. The first is a hardness that shoves other people and will not itself be moved by the truth. The second has been explained in more than one way: a man known by his wrongdoing as a sheep is known by the mark at its throat, or a man attached to a people who were not his own. Whatever the word points to, nobody is to blame for how they were born, because no soul carries the burden of another. What a person repeats is a different matter. Habits become a mark that others can read from far away. What is mine saying? When a true word reaches me from someone I think little of, do I soften or set harder?",
+    "reflectionBn": "দোষের লম্বা তালিকা শেষ হচ্ছে দুটি নামে। প্রথমটি এমন এক কঠোরতা, যা অন্যকে ধাক্কা দেয়, অথচ সত্যের সামনে নিজে একটুও নড়ে না। দ্বিতীয়টির ব্যাখ্যা একাধিক: গলার চিহ্ন দেখে যেমন ভেড়া চেনা যায়, তেমনি মন্দ কাজ দিয়ে চেনা এক লোক; অথবা এমন কেউ, যে এক গোত্রের সঙ্গে জুড়ে আছে কিন্তু তাদের লোক নয়। শব্দটির অর্থ যা-ই হোক, জন্মের জন্য কেউ দোষী নয়, কারণ কেউ অন্যের বোঝা বয় না। তবে মানুষ যা বারবার করে, তার কথা আলাদা। অভ্যাস একসময় চিহ্ন হয়ে যায়, দূর থেকেও লোকে তা পড়তে পারে। আমার চিহ্নটা কী বলছে? যাকে আমি তেমন গুরুত্ব দিই না, তার মুখ থেকে সত্য কথা এলে আমি কি নরম হই, নাকি আরও শক্ত হয়ে যাই?",
+    "pointsEn": [
+      "If the people who live with me had to name one habit they know me by, what would they say?",
+      "When did I last change my mind because someone I think little of was right?",
+      "Where am I pushing people along by force of voice or position, when I could have asked?",
+      "Have I ever let a person's family, birth or background lower them in my eyes, and what do I owe them now?",
+      "Which mark on my name would I like to begin replacing this week, and with what first act?"
+    ],
+    "pointsBn": [
+      "আমার সঙ্গে যারা থাকে, তারা আমাকে কোন একটা অভ্যাস দিয়ে চেনে? জিজ্ঞেস করলে কী বলবে?",
+      "যাকে তেমন গুরুত্ব দিই না, তার কথা ঠিক বলে শেষ কবে নিজের মত বদলেছি?",
+      "কোথায় আমি গলার জোরে বা পদের জোরে মানুষকে ঠেলে নিচ্ছি, অথচ অনুরোধ করলেই চলত?",
+      "কারও পরিবার, জন্ম বা পরিচয়ের কারণে সে কি কখনো আমার চোখে ছোট হয়েছে? তার কাছে এখন আমার কী দায়?",
+      "নামের সঙ্গে লেগে যাওয়া কোন চিহ্নটা এ সপ্তাহ থেকে বদলাতে চাই, আর প্রথম কাজটা কী হবে?"
+    ],
+    "lessonEn": "Stay soft before the truth and gentle with people, blame no one for their birth, and remember that what you keep doing becomes the mark you are known by.",
+    "lessonBn": "সত্যের সামনে নরম থাকুন, মানুষের সঙ্গে কোমল হোন, জন্মের জন্য কাউকে দোষ দেবেন না। মনে রাখুন, যা বারবার করেন, একদিন সেটাই হয়ে যায় আপনার পরিচয়।"
   }
 };
 

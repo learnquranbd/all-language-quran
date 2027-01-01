@@ -1067,6 +1067,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "68:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Two Names",
+          "bn": "তালিকার শেষ দুই নাম"
+        },
+        "p": [
+          {
+            "en": "'Utullin ba'da dhalika zanim: 'utull, and with all that, zanim. These four Arabic words close the chain of blame that began in 68:10 with the ready swearer and ran on through the backbiter, the carrier of talk, the hinderer of good, the transgressor and the sinner. The next verse, 68:14, turns from what the man is like to what he owns. Between these last two names, a short phrase fastens the second to everything before it.",
+            "bn": "উতুল্লিন বা'দা যালিকা যানীম: উতুল্ল, আর এত কিছুর সঙ্গে যানীম। ৬৮:১০ আয়াতে কথায় কথায় কসম খাওয়া লোকটিকে দিয়ে যে দোষের সারি শুরু হয়েছিল, এই চারটি আরবি শব্দে তা শেষ হলো। মাঝে এসেছে পরনিন্দা, কথা লাগানো, ভালো কাজে বাধা দেওয়া, সীমা ছাড়ানো আর গুনাহে ডুবে থাকা। পরের আয়াত ৬৮:১৪ লোকটির স্বভাব ছেড়ে তার সম্পদের দিকে যায়। শেষ এই দুই নামের মাঝখানের ছোট কথাটি দ্বিতীয় নামকে আগের সবকিছুর সঙ্গে বেঁধে দেয়।"
+          },
+          {
+            "en": "On zanim the commentators do not agree. Some hear a mark by which a man is known. Some hear a man attached to a people who are not his own. Others hear plain wrongdoing. Each reading is given below under its holders' names. A further question is what is being blamed, because one reading touches on birth, and a careless reader could turn it against people who have done nothing.",
+            "bn": "যানীম শব্দে এসে তাফসীরকারেরা একমত নন। কেউ এতে শোনেন একটা চিহ্ন, যা দিয়ে লোকটিকে চেনা যায়। কেউ শোনেন এমন একজনের কথা, যে কোনো গোত্রের সঙ্গে জুড়ে আছে অথচ তাদের লোক নয়। আবার কেউ শোনেন সোজাসুজি অন্যায়ের কথা। এ আলোচনায় অর্থগুলো আলাদা রাখা হলো, কোনটি কার মত তা-ও বলা হলো। দোষটা আসলে কিসের, সে প্রশ্নও থাকছে। কারণ একটি অর্থ জন্মের প্রসঙ্গ ছুঁয়ে যায়, আর অসাবধান পাঠক সেটাকে নির্দোষ মানুষের বিরুদ্ধে অস্ত্র বানিয়ে ফেলতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hard in Temper and Will",
+          "bn": "মেজাজে কঠোর, মনেও কঠোর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains 'utull as the rough man who is hard in his disbelief, and says the Arabs call everything hard and strong 'utull. Al-Baghawi says the coarse and rough one. Al-Hasan moves from hardness to manners: foul and bad in character. Al-Farra', in al-Baghawi and al-Qurtubi, hears a man who disputes fiercely for what is false. Mujahid, in at-Tabari, says extreme in insolence.",
+            "bn": "তাবারীর ব্যাখ্যায় উতুল্ল হলো রুক্ষ লোক, নিজের কুফরে যে কঠোর। তিনি জানান, শক্ত ও মজবুত যেকোনো কিছুকেই আরবরা উতুল্ল বলে। বাগাভী বলেন, কর্কশ ও রুক্ষ লোক। হাসান কঠোরতা থেকে চলে যান আচরণে: যার স্বভাব অশ্লীল ও মন্দ। বাগাভী ও কুরতুবীর উদ্ধৃতিতে ফাররা শোনেন এমন একজনের কথা, যে বাতিলের পক্ষে প্রচণ্ড ঝগড়া করে। তাবারীর বর্ণনায় মুজাহিদ বলেন, ঔদ্ধত্যে যে চরম।"
+          },
+          {
+            "en": "A second group of glosses describes a body. Abu Razin, in at-Tabari, says the healthy man, and 'Ubayd ibn 'Umayr says the great eater and drinker, strong and hard. Ibn Kathir joins the two sides: coarse, harsh, sound of body, gathering and withholding. As this reflection reads it, health and appetite are no sins in themselves. What is ugly is strength turned to harshness, and plenty that is gathered and kept back.",
+            "bn": "আরেক দল ব্যাখ্যা শরীরের কথা বলে। তাবারীর বর্ণনায় আবু রাযীন বলেন, সুস্থ লোক। উবাইদ ইবন উমাইর বলেন, যে প্রচুর খায় ও পান করে, শক্তিশালী ও কঠোর। ইবন কাসীর দুই দিককে মেলান: কর্কশ, রূঢ়, সুস্থ দেহের, যে জমায় আর আটকে রাখে। এ আলোচনা যেভাবে পড়ছে, তাতে স্বাস্থ্য বা খাওয়ার রুচি নিজে কোনো গুনাহ নয়। কুৎসিত হলো সেই শক্তি, যা রূঢ়তায় বদলে গেছে, আর সেই প্রাচুর্য, যা জমা হয় কিন্তু কারও কাছে পৌঁছায় না।"
+          },
+          {
+            "en": "As-Sa'di comes closest to daily life: coarse, ill-tempered, hard, not yielding to the truth. The last phrase goes deepest. This is not firmness of conviction; it is a will that truth cannot lead. In 68:4 the surah told the Prophet ﷺ that he stands upon a great character. Setting the two verses side by side is this reflection's own step, but the portraits do face each other: one man is praised for his character, and another is not to be obeyed because of his.",
+            "bn": "রোজকার জীবনের সবচেয়ে কাছে আসে সা'দীর কথা: কর্কশ, বদমেজাজি, কঠোর, সত্যের কাছে নত হয় না। শেষ কথাটাই সবচেয়ে গভীরে যায়। এ কঠোরতা বিশ্বাসের দৃঢ়তা নয়; এ এমন এক জেদ, যাকে সত্যও পথ দেখাতে পারে না। এর আগে ৬৮:৪ আয়াতে নবী ﷺ-কে বলা হয়েছে, তিনি মহান চরিত্রের উপর আছেন। দুটি আয়াত পাশাপাশি রাখা এ আলোচনার নিজের কাজ, তবু ছবি দুটি যেন মুখোমুখি দাঁড়িয়ে। একজনের প্রশংসা তাঁর চরিত্রের জন্য, আরেকজনের কথা মানতে নিষেধ তার চরিত্রের কারণেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb for Dragging",
+          "bn": "টেনে নেওয়ার এক ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Where does the word come from? Al-Baghawi traces it to 'atl, pushing with violence. Al-Qurtubi records, as something said, that the 'utull drags people off to prison or punishment, from 'atl in the sense of dragging, and he cites 44:47: khudhuhu fa'tiluhu, seize him and drag him. At-Tabari explains the verb there as driving someone along by pushing and pulling. In that verse it is the sinner himself who is hauled towards the Fire.",
+            "bn": "শব্দটা এল কোথা থেকে? বাগাভী একে নিয়ে যান আতল শব্দে, যার অর্থ তিনি করেন জোর করে ধাক্কা দেওয়া। কুরতুবী 'বলা হয়' কথাটি দিয়ে আরেকটি মত আনেন: উতুল্ল সেই লোক, যে মানুষকে টেনে নিয়ে যায় জেলে বা শাস্তিতে। এখানে আতল মানে টানা। প্রমাণ হিসেবে তিনি আনেন ৪৪:৪৭ আয়াত: খুযূহু ফা'তিলূহু, তাকে ধরো, তারপর টেনে নিয়ে যাও। সেখানে তাবারী ক্রিয়াটির অর্থ করেন ধাক্কা দিয়ে ও টেনে কাউকে হাঁকিয়ে নেওয়া। ওই আয়াতে আগুনের দিকে টেনে নেওয়া হচ্ছে খোদ গুনাহগারকেই।"
+          },
+          {
+            "en": "Al-Qurtubi keeps some ordinary uses of the root as well. To pull a man violently is 'atl. A thick spear is called 'utull. And someone who says la an'atilu ma'aka means, I will not budge from my place with you. Taken together, and this is a reader's observation, the uses lean two ways: one who shoves others, and one who cannot be moved himself. Many of us have been both on a bad day.",
+            "bn": "এ মূল থেকে আসা কিছু সাধারণ ব্যবহারও কুরতুবী ধরে রেখেছেন। কাউকে সজোরে টানা হলো আতল। মোটা বর্শাকেও উতুল্ল বলে। আর কেউ যদি বলে লা আনআতিলু মা'আকা, তার মানে: তোমার সঙ্গে আমি জায়গা ছেড়ে নড়ব না। সব মিলিয়ে দেখলে ব্যবহারগুলো দুই দিকে ঝোঁকে, আর এটি পাঠক হিসেবে আমাদের লক্ষ করা কথা: একজন অন্যদের ঠেলে, আরেকজনকে কিছুতেই নড়ানো যায় না। কোনো এক খারাপ দিনে আমরা অনেকেই হয়তো দুটোই ছিলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Piled On, Not Later",
+          "bn": "পরে নয়, তার সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Ba'da dhalika looks like a note about time: after that. At-Tabari says that in this place ba'da carries the sense of ma'a, with, so the phrase means that along with being 'utull he is zanim. Al-Baghawi says the same and reaches further back: with all that We have described him by. On this reading the last fault did not arrive after the others. It sits on top of them. The reflection on 79:30 shows how some used this very verse to explain another 'after' in the Qur'an.",
+            "bn": "বা'দা যালিকা শুনলে মনে হয় সময়ের কথা: তার পরে। তাবারী বলেন, এ জায়গায় বা'দা এসেছে মা'আ অর্থে, মানে সঙ্গে। তাহলে কথাটা দাঁড়ায়, উতুল্ল হওয়ার সঙ্গে সঙ্গে সে যানীমও। বাগাভীও তা-ই বলেন, তবে আরও পেছন থেকে ধরেন: যা কিছু দিয়ে আমরা তার বর্ণনা দিয়েছি, সেসবের সঙ্গে। এভাবে পড়লে শেষ দোষটা অন্যগুলোর পরে আসেনি, চেপে বসেছে সেগুলোর উপরে। কুরআনের আরেক জায়গার 'পরে' বোঝাতে কেউ কেউ এ আয়াতকেই দলিল করেছেন, ৭৯:৩০ আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known by What He Did",
+          "bn": "কাজ দিয়েই যার পরিচয়"
+        },
+        "p": [
+          {
+            "en": "A zanama is a small piece of flesh that hangs at a sheep's throat; Ibn Kathir describes the zanma' as the sheep with two of them. Al-Bukhari (4917) records Ibn 'Abbas (RA) saying of this verse: a man of Quraysh who had a zanama like the zanama of a sheep (our translation). At-Tabari has him add, through 'Ikrimah, that the man was described and not recognised until the word zanim was said.",
+            "bn": "যানামা হলো ভেড়ার গলায় ঝুলে থাকা ছোট মাংসের টুকরা। ইবন কাসীর জানান, যে ভেড়ার এমন দুটি থাকে, তাকে বলে যানমা। বুখারী (৪৯১৭) এ আয়াত নিয়ে ইবন আব্বাস (রাঃ)-এর কথা সংকলন করেছেন: কুরাইশের এক লোক, যার ছিল ভেড়ার যানামার মতো একটি যানামা (আমাদের অনুবাদ)। তাবারীর বর্ণনায় ইকরিমার সূত্রে তিনি আরও বলেন, লোকটির বর্ণনা এসেছিল, তবু যানীম শব্দটি বলার আগে তাকে চেনা যায়নি।"
+          },
+          {
+            "en": "Was the mark flesh, or reputation? Ibn Kathir takes the report in al-Bukhari to mean fame: the man was as well known for evil as a sheep with a zanama is among its sisters. Sa'id ibn Jubayr says the zanim is known for evil as a sheep is known by its zanama, and 'Ikrimah says the same of meanness. Ibn Kathir concludes that the many views return to one sense, the person famous for evil. Yet in at-Tabari's report Ibn 'Abbas also says the man was known by a zanama on his neck. Both ways of hearing it remain.",
+            "bn": "চিহ্নটা কি মাংসের, নাকি দুর্নামের? বুখারীর বর্ণনাটিকে ইবন কাসীর পরিচিতির অর্থে নেন: যানামাওয়ালা ভেড়া যেমন পালের মধ্যে চেনা, লোকটি মন্দের জন্য তেমনই চেনা ছিল। সাঈদ ইবন জুবাইর বলেন, যানীম হলো সে, যাকে মন্দ দিয়ে চেনা যায়, যেমন ভেড়াকে চেনা যায় তার যানামা দিয়ে। ইকরিমা একই কথা বলেন নীচতা নিয়ে। ইবন কাসীরের সিদ্ধান্ত, এত মত শেষে এক অর্থেই ফেরে: মন্দের জন্য যে বিখ্যাত। তবে তাবারীর ওই বর্ণনাতেই ইবন আব্বাস আরও বলেন, লোকটির গলায় একটি যানামা ছিল, তা দিয়েই তাকে চেনা যেত। শব্দটি দুভাবেই বোঝার সুযোগ থাকে।"
+          },
+          {
+            "en": "Other glosses leave the sheep aside. At-Tabari relays from Ibn 'Abbas the word zalum, a great wrongdoer, and in another report the suspect man known for evil. From Abu Razin he has fajir, the wicked, and also a sign of disbelief. Shahr ibn Hawshab says the coarse, rough man who eats and drinks from what is unlawful. As-Sa'di turns the mark itself into morals: he has a zanama, meaning a sign in evil by which he is known. In each of these the word describes what a man does.",
+            "bn": "অন্য ব্যাখ্যাগুলোতে ভেড়ার কথা নেই। তাবারী ইবন আব্বাস থেকে আনেন যালূম শব্দটি, মানে বড় জালিম। আরেক বর্ণনায় তাঁর কথা: সন্দেহভাজন লোক, মন্দ দিয়ে যাকে চেনা যায়। আবু রাযীন থেকে আনেন ফাজির, মানে পাপাচারী, আবার কুফরের আলামতও। শাহর ইবন হাওশাব বলেন, কর্কশ ও রুক্ষ লোক, যে হারাম থেকে খায় ও পান করে। সা'দী চিহ্নটাকেই নিয়ে আসেন চরিত্রে: তার একটি যানামা আছে, মানে মন্দের একটি আলামত, যা দিয়ে তাকে চেনা যায়। এর প্রতিটিতে শব্দটি বলে মানুষ কী করে, সে কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Attached to Another People",
+          "bn": "অন্য গোত্রের সঙ্গে জোড়া"
+        },
+        "p": [
+          {
+            "en": "The other main reading is about belonging, and at-Tabari puts it first. In the speech of the Arabs, he says, the zanim is one attached to a people and not of them. He quotes a line by Hassan ibn Thabit in which a man hangs on a clan as a single cup hangs behind a rider. Sa'id ibn al-Musayyab says the same. Ibn 'Abbas and 'Ikrimah use the word da'i, a man called the son of someone who is not his father.",
+            "bn": "আরেকটি প্রধান অর্থ আপন-পরের প্রশ্ন নিয়ে, আর তাবারী এটিকেই আগে রাখেন। তাঁর কথায়, আরবদের ভাষায় যানীম সেই লোক, যে কোনো গোত্রের সঙ্গে জুড়ে আছে অথচ তাদের কেউ নয়। তিনি হাসসান ইবন সাবিতের একটি চরণ আনেন, যেখানে একজন লোক এক গোত্রে ঝুলে আছে, যেমন আরোহীর পেছনে ঝোলে একলা একটি পেয়ালা। সাঈদ ইবনুল মুসাইয়াবও একই কথা বলেন। ইবন আব্বাস ও ইকরিমা বলেন দাঈ, মানে যাকে এমন কারও ছেলে বলে ডাকা হয়, যে তার পিতা নয়।"
+          },
+          {
+            "en": "Al-Qurtubi also relays from Mujahid, Ibn al-Musayyab and 'Ikrimah that it means a child born outside marriage and joined to a people's lineage, and Ma'arif al-Qur'an says the man's descent was uncertain. In their setting these are remarks about one opponent in Quraysh. Nor is birth the only explanation. Ibn Ishaq, in al-Qurtubi, says the verse came down about al-Akhnas ibn Shariq, who was called zanim because he was an ally attached to Banu Zuhra. That is an alliance, not parentage.",
+            "bn": "কুরতুবী মুজাহিদ, ইবনুল মুসাইয়াব ও ইকরিমা থেকে আরও আনেন যে এর অর্থ বিবাহের বাইরে জন্ম নেওয়া এমন সন্তান, যাকে এক গোত্রের বংশে জুড়ে নেওয়া হয়েছে। মাআরিফুল কুরআন বলে, লোকটির বংশপরিচয় নিশ্চিত ছিল না। নিজ প্রসঙ্গে এগুলো কুরাইশের একজন বিরোধীকে নিয়ে বলা কথা। এই অর্থের ভেতরেও জন্মই একমাত্র ব্যাখ্যা নয়। কুরতুবীর উদ্ধৃতিতে ইবন ইসহাক বলেন, আয়াতটি নাজিল হয় আখনাস ইবন শারীকের ব্যাপারে। তাকে যানীম বলা হয়েছে, কারণ সে ছিল বনু যুহরার সঙ্গে জুড়ে থাকা মিত্র। সেখানে শব্দটির পেছনে আছে মৈত্রী, কারও মা-বাবার কথা নয়।"
+          },
+          {
+            "en": "The man's name stays open. Al-Qurtubi says most commentators hold that it came down about al-Walid ibn al-Mughira, and the Muyassar and Ma'arif al-Qur'an name him too. A report from Ibn 'Abbas in at-Tabari mentions al-Akhnas, under the words it is said, and adds that some of Banu Zuhra claimed it was al-Aswad ibn 'Abd Yaghuth, but it was not he. This reflection chooses none of them. The reflections on 68:10 and 68:11 say more.",
+            "bn": "লোকটির নাম খোলাই থেকে যায়। কুরতুবী বলেন, বেশির ভাগ তাফসীরকারের মতে আয়াতটি নাজিল হয়েছে ওয়ালীদ ইবনুল মুগীরার ব্যাপারে। মুয়াসসার আর মাআরিফুল কুরআনও তার নাম নেয়। তাবারীতে ইবন আব্বাসের একটি বর্ণনায় 'বলা হয়' কথাটি দিয়ে আসে আখনাসের নাম। সেখানে আরও আছে, বনু যুহরার কিছু লোকের দাবি ছিল সে আসওয়াদ ইবন আবদ ইয়াগূস, কিন্তু আসলে সে নয়। এ আলোচনা কাউকে বেছে নেয় না। নামগুলোর কথা আরও খুলে বলা আছে ৬৮:১০ ও ৬৮:১১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Blame in Being Born",
+          "bn": "জন্মে কারও দোষ নেই"
+        },
+        "p": [
+          {
+            "en": "Does the verse then blame anyone for being born? The Qur'an's own rule stands in 6:164: no bearer of burdens bears the burden of another. At-Tabari explains there that a soul is guilty by its own sin, not by someone else's, and is punished for that alone. Ma'arif al-Qur'an, on the same verse, brings the child born outside marriage under this rule, and points to a report from 'A'isha (RA) through al-Hakim, which is only mentioned here. On the verse's own rule it can be said plainly: no child carries any blame for its birth.",
+            "bn": "তাহলে আয়াতটি কি কাউকে জন্মের জন্য দোষ দেয়? কুরআনের নিজের নিয়ম আছে ৬:১৬৪ আয়াতে: কোনো ভারবাহী অন্যের ভার বইবে না। তাবারী সেখানে বোঝান, মানুষ দোষী হয় নিজের গুনাহে, অন্যের গুনাহে নয়, আর শাস্তিও পায় কেবল সেটুকুর জন্য। একই আয়াতে মাআরিফুল কুরআন বিবাহের বাইরে জন্ম নেওয়া সন্তানকে এই নিয়মের আওতায় আনে। সঙ্গে হাকিমের সূত্রে আয়েশা (রাঃ)-এর একটি বর্ণনার দিকে ইঙ্গিত করে, যা এখানে শুধু উল্লেখ করা হলো। আয়াতের নিজের নিয়ম ধরেই সোজা কথায় বলা যায়: কোনো শিশু তার জন্মের জন্য এতটুকু দোষও বহন করে না।"
+          },
+          {
+            "en": "The Qur'an also says what to call a person whose father is not known. In 33:5 the answer is: your brothers in religion and your mawali, a word al-Baghawi also relays as allies in religion. Al-Qurtubi says there that this concerns the da'i, the very word the commentators use for zanim here, and that whoever's descent is unknown is a mawla and a brother in religion. The reflection on 33:5 tells how a Companion found his own place in those words. A lost lineage is met there with a family, and not with an insult.",
+            "bn": "যার পিতা জানা নেই, তাকে কী বলে ডাকতে হবে, কুরআন তা-ও বলে দিয়েছে। ৩৩:৫ আয়াতের উত্তর: তোমাদের দ্বীনি ভাই ও তোমাদের মাওয়ালী। বাগাভী মাওয়ালীর একটি অর্থ এনেছেন দ্বীনের বন্ধু। সে আয়াতে কুরতুবী বোঝান, কথাটা দাঈ-কে নিয়ে। এখানে যানীমের ব্যাখ্যায় তাফসীরকারেরা ঠিক এই শব্দটিই ব্যবহার করেন। তিনি বলেন, যার বংশ জানা নেই, সে মাওলা ও দ্বীনি ভাই। এক সাহাবী কীভাবে ওই কথাগুলোর মধ্যে নিজের জায়গা খুঁজে পেয়েছিলেন, তা আছে ৩৩:৫ আয়াতের আলোচনায়। বংশপরিচয় হারানো মানুষ সেখানে অপমান পায় না, পায় একটি পরিবার।"
+          },
+          {
+            "en": "As-Sa'di shows how even the lineage gloss can end in conduct. He gives the word da'i, then turns to the man's morals, which he calls the ugliest of morals, and to the sign in evil by which he is known. Summing up the passage, he says Allah forbade obeying every lying swearer, base of soul and bad in character, above all in self-admiration, arrogance towards the truth and people, and contempt for others. That summary names contempt, not birth. Whoever sneers at someone's parentage with this verse has taken up a fault it condemns.",
+            "bn": "বংশের ব্যাখ্যাও যে শেষে আচরণে গিয়ে দাঁড়াতে পারে, সা'দী তা দেখান। তিনি দাঈ শব্দটি আনেন, তারপর যান লোকটির চরিত্রে, যাকে তিনি বলেন সবচেয়ে কুৎসিত চরিত্র, আর মন্দের সেই আলামতে, যা দিয়ে তাকে চেনা যায়। পুরো অংশের সারকথায় তিনি বলেন, আল্লাহ নিষেধ করেছেন প্রত্যেক মিথ্যুক কসমখোরের কথা মানতে, যার মন নীচ আর চরিত্র মন্দ। বিশেষ করে যেখানে আছে আত্মমুগ্ধতা, সত্য ও মানুষের সামনে অহংকার, আর অন্যকে তুচ্ছ করা। সে সারকথায় জন্মের কথা নেই, তুচ্ছ করার কথা আছে। এ আয়াত দিয়ে যে কারও জন্মপরিচয় নিয়ে বিদ্রূপ করে, সে আয়াতের নিন্দিত একটি দোষই তুলে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those People Look Down Upon",
+          "bn": "লোকে যাদের ছোট চোখে দেখে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi, al-Baghawi and Ibn Kathir all place one hadith here, and it is in both Sahihs. Al-Bukhari (4918) records that Haritha ibn Wahb al-Khuza'i (RA) heard the Prophet ﷺ saying: \"May I tell you of the people of Paradise? Every weak and poor obscure person whom the people look down upon but his oath is fulfilled by Allah when he takes an oath to do something. And may I inform you of the people of the Hell-Fire? They are all those violent, arrogant and stubborn people.\"",
+            "bn": "কুরতুবী, বাগাভী ও ইবন কাসীর তিনজনই এখানে একটি হাদীস আনেন, যা দুই সহীহ গ্রন্থেই আছে। বুখারীর (৪৯১৮) বর্ণনায় হারিসা ইবন ওয়াহব আল-খুযাঈ (রাঃ) নবী ﷺ-কে বলতে শুনেছেন: \"আমি কি তোমাদের জান্নাতবাসীদের কথা বলব না? প্রত্যেক দুর্বল মানুষ, লোকে যাকে দুর্বল মনে করে, অথচ সে আল্লাহর নামে কসম করলে আল্লাহ তা পূর্ণ করে দেন। আমি কি তোমাদের জাহান্নামবাসীদের কথা বলব না? প্রত্যেক রূঢ়, দাম্ভিক, অহংকারী লোক\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "In Arabic the last group is every 'utull, jawwaz, mustakbir, and it opens with our verse's first word. In Sahih Muslim (2853) one narration has the other word: jawwaz, zanim, mutakabbir, and al-Qurtubi notes it. The published English there has 'mean' for zanim, not a word about birth. Both words are kept in the company of pride. The first half turns the scale over. The man of 68:10 swears constantly to be believed; here someone whom people look down upon swears, and Allah fulfils the oath. That pairing is this reflection's own.",
+            "bn": "আরবিতে শেষ দলটির পরিচয়: প্রত্যেক উতুল্ল, জাওয়ায, মুস্তাকবির। অর্থাৎ শুরুতেই আছে আমাদের আয়াতের প্রথম শব্দটি। সহীহ মুসলিমের (২৮৫৩) এক বর্ণনায় আছে অন্য শব্দটিও: জাওয়ায, যানীম, মুতাকাব্বির। কুরতুবীও তা উল্লেখ করেছেন। সেখানে প্রকাশিত ইংরেজি অনুবাদে যানীমের জায়গায় আছে 'mean', মানে নীচ স্বভাবের; জন্মের কোনো কথা নয়। দুটি শব্দই বসেছে অহংকারের পাশে। হাদীসের প্রথম অর্ধেক পাল্লাটাই উল্টে দেয়। ৬৮:১০ আয়াতের লোকটি বিশ্বাস আদায় করতে অনবরত কসম খায়। এখানে কসম করে এমন একজন, লোকে যাকে ছোট চোখে দেখে, আর আল্লাহ সে কসম পূর্ণ করেন। এই মিলিয়ে দেখাটা এ আলোচনার নিজের।"
+          },
+          {
+            "en": "There are further reports, relayed by at-Tabari, al-Qurtubi and Ibn Kathir, in which the Prophet ﷺ himself speaks about the 'utull and the zanim. They come through Ahmad and other routes, and their wording was not confirmed in a hadith collection for this reflection. They are only mentioned, and nothing above rests on them. The narration in the two Sahihs is enough to show where the first word points: harshness joined to pride.",
+            "bn": "তাবারী, কুরতুবী ও ইবন কাসীর আরও কিছু বর্ণনা আনেন, যেখানে নবী ﷺ নিজেই উতুল্ল ও যানীম নিয়ে কথা বলেছেন। সেগুলো এসেছে আহমাদ ও অন্যান্য সূত্রে। এ আলোচনার জন্য কোনো হাদীসগ্রন্থে সেগুলোর ভাষ্য যাচাই করা যায়নি। তাই বিষয়বস্তু না বলে শুধু উল্লেখ করা হলো, উপরের কোনো কথাও সেগুলোর উপর দাঁড়িয়ে নেই। প্রথম শব্দটির মুখ কোন দিকে, তা বোঝাতে দুই সহীহ গ্রন্থের বর্ণনাটিই যথেষ্ট: অহংকারের সঙ্গে মেশা রূঢ়তার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Mark I Am Making",
+          "bn": "নিজের হাতে গড়া চিহ্ন"
+        },
+        "p": [
+          {
+            "en": "The verse describes a man, or a kind of man, who opposed the Prophet ﷺ and was not to be obeyed. It licenses nothing against any living person or community: no nickname, no prying into anyone's father, no harshness towards a child, an adopted person or a family. The Muyassar ends its comment on 68:10 to 68:15 by warning the Muslim against going along with whoever has these blameworthy traits. The warning is about traits, and it speaks to the reader.",
+            "bn": "আয়াতটি বর্ণনা দেয় এমন একজন লোকের, বা এমন এক ধরনের লোকের, যে নবী ﷺ-এর বিরোধিতা করেছিল এবং যার কথা মানা নিষেধ ছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কাউকে বিদ্রূপের নাম দেওয়া নয়, কারও পিতৃপরিচয় নিয়ে খোঁড়াখুঁড়ি নয়, কোনো শিশু, পালিত সন্তান বা পরিবারের সঙ্গে রূঢ়তাও নয়। মুয়াসসার ৬৮:১০ থেকে ৬৮:১৫ আয়াতের ব্যাখ্যা শেষ করে মুসলিমকে সতর্ক করে, যেন সে এমন নিন্দনীয় স্বভাবের লোকের সঙ্গে তাল না মেলায়। সতর্কতাটা স্বভাব নিয়ে, আর তা বলা হচ্ছে পাঠককেই।"
+          },
+          {
+            "en": "So each word can become a question. 'Utull, in as-Sa'di's sense, asks what happens in me when the truth comes from someone I think little of: do I yield, or set harder? Zanim, in Sa'id ibn Jubayr's sense, asks what I have done so often that people know me by it. A sheep does not choose what hangs at its throat. A person's mark is different. It is made by repetition, in small acts, and while there is time another can be begun.",
+            "bn": "তাহলে দুটি শব্দই প্রশ্ন হয়ে উঠতে পারে। সা'দীর অর্থে উতুল্ল জিজ্ঞেস করে: যাকে তেমন গুরুত্ব দিই না, তার মুখ থেকে সত্য এলে আমার ভেতরে কী ঘটে? আমি কি মেনে নিই, নাকি আরও শক্ত হয়ে যাই? সাঈদ ইবন জুবাইরের অর্থে যানীম জিজ্ঞেস করে: কোন কাজটা এত বেশি করেছি যে লোকে আমাকে সেটা দিয়েই চেনে? গলায় কী ঝুলবে, ভেড়া তা বেছে নেয় না। মানুষের চিহ্ন আলাদা। ছোট ছোট কাজ বারবার করতে করতে তা তৈরি হয়, আর সময় থাকতে নতুন একটা চিহ্ন শুরু করা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "68:14": {
     "sections": [
       {
