@@ -78941,6 +78941,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What is left after everyone has received their due is better than anything gained by cutting it short, even when it is less. Deal honestly where no one checks, because Allah sees.",
     "lessonBn": "সবার পাওনা বুঝিয়ে দেওয়ার পর যা থাকে, পরিমাণে কম হলেও তা অন্যকে ঠকিয়ে পাওয়া যেকোনো লাভের চেয়ে উত্তম। যেখানে কেউ যাচাই করে না সেখানেও সৎ থাকুন, কারণ আল্লাহ দেখছেন।"
+  },
+  "43:88": {
+    "reflectionEn": "He has called them to Allah. Asked who made them, they would answer rightly, and still they turn away. Now he turns from them and speaks to the One who sent him: O my Lord, these are a people who do not believe. It is one short sentence, a name for Allah and a plain report. He does not say what should be done to them, and he does not hide that it hurts. The verse lets us hear it because Allah heard it. I think of the grief I carry over someone I love who will not listen. I have told friends about it, and argued it over in my head at night. Have I told my Lord, in one honest sentence, and then left it with Him?",
+    "reflectionBn": "তিনি তাদের আল্লাহর দিকে ডেকেছেন। কে তাদের বানিয়েছেন জিজ্ঞেস করলে তারা ঠিক উত্তরই দেবে, তবু তারা মুখ ফিরিয়ে থাকে। এবার তিনি তাদের দিক থেকে ফিরে কথা বলছেন তাঁর সঙ্গে, যিনি তাঁকে পাঠিয়েছেন: হে আমার রব, এরা এমন এক জাতি যারা ঈমান আনে না। ছোট্ট একটা বাক্য। তাতে আছে রবকে ডাকা, আর যা ঘটেছে তার সোজা বিবরণ। তাদের কী করা হোক, তা তিনি বলেননি। কষ্ট যে হচ্ছে, তা-ও লুকাননি। আল্লাহ সে কথা শুনেছেন, তাই আজ আমরাও শুনতে পাই। আমার মনে পড়ে সেই প্রিয় মানুষটির কথা, যে কিছুতেই শুনতে চায় না। তাকে নিয়ে বন্ধুদের কাছে দুঃখ করেছি, রাত জেগে মনে মনে তর্ক করেছি। কিন্তু আমার রবকে কি একটা সৎ বাক্যে কথাটা বলেছি, তারপর তাঁর হাতেই ছেড়ে দিয়েছি?",
+    "pointsEn": [
+      "Whose refusal to listen hurts me most right now, and who have I told about it before telling Allah?",
+      "Can I put that hurt into one true sentence that begins with O my Lord, without making it bigger than it is?",
+      "When I speak to Allah about someone who wronged me, do I report it to Him, or do I hand Him my verdict?",
+      "Is there someone I have stopped hoping for, though Allah is still giving them time?",
+      "What would change in my next hard conversation if I had already taken the matter to my Lord?"
+    ],
+    "pointsBn": [
+      "কার না শোনাটা এখন আমাকে সবচেয়ে বেশি কষ্ট দিচ্ছে? আল্লাহকে বলার আগে কথাটা আমি কাকে কাকে বলেছি?",
+      "'হে আমার রব' দিয়ে শুরু করে একটা সত্য বাক্যে কি সেই কষ্টটা বলতে পারি, একটুও বাড়িয়ে না বলে?",
+      "কেউ আমার উপর অন্যায় করলে আল্লাহর কাছে আমি কি শুধু ঘটনাটা জানাই, নাকি নিজের রায়টাও শুনিয়ে দিই?",
+      "এমন কেউ কি আছে, যার ব্যাপারে আমি আশা ছেড়ে দিয়েছি, অথচ আল্লাহ তাকে এখনো সময় দিচ্ছেন?",
+      "বিষয়টা আগেই রবের কাছে পেশ করা থাকলে আমার পরের কঠিন আলাপটা কতটা অন্যরকম হতো?"
+    ],
+    "lessonEn": "When people will not listen, take the hurt to your Lord first: tell Him plainly what happened, leave the outcome to Him, and keep hoping while He still gives them time.",
+    "lessonBn": "মানুষ কথা না শুনলে কষ্টটা আগে রবের কাছে নিয়ে যান। যা ঘটেছে সোজাসুজি তাঁকে বলুন, ফল তাঁর হাতে ছেড়ে দিন, আর যতদিন তিনি তাদের সময় দিচ্ছেন ততদিন আশা রাখুন।"
   }
 };
 

@@ -8467,6 +8467,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:88": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Voice After the Question",
+          "bn": "প্রশ্নের পরে এক কণ্ঠস্বর"
+        },
+        "p": [
+          {
+            "en": "The verse before this one ended on a question. If the associators were asked who created them, said 43:87, they would surely say Allah; how then could they be turned away? No answer from them is reported. What comes next is another voice: wa qilihi ya rabbi inna ha'ula'i qawmun la yu'minun, and his saying, O my Lord, these are a people who do not believe. The verse has seven Arabic words. One of them introduces the speech, and the other six are the speech itself.",
+            "bn": "আগের আয়াত শেষ হয়েছিল একটা প্রশ্নে। ৪৩:৮৭ বলেছে, কে তাদের সৃষ্টি করেছেন জিজ্ঞেস করলে মুশরিকরা অবশ্যই বলবে, আল্লাহ। তাহলে এরপরও তারা কীভাবে উল্টো দিকে ফিরে যায়? তাদের কোনো জবাবের কথা বলা হয়নি। তার বদলে শোনা যায় আরেকটি কণ্ঠ: ওয়া কীলিহী ইয়া রাব্বি ইন্না হাউলাই কাওমুল লা ইউ'মিনূন। আর তাঁর কথা: হে আমার রব, এরা এমন এক জাতি যারা ঈমান আনে না। আয়াতে আরবি শব্দ সাতটি। একটি শব্দ কথাটার সূচনা করে, বাকি ছয়টিই মূল কথা।"
+          },
+          {
+            "en": "Qil is the word that opens it. Al-Qurtubi explains that it is a verbal noun like qawl, and that Arabic says qawl, qil and qal alike for an act of saying. He gives two witnesses. One is 4:122, where Allah asks who is truer than He in qil. The other is a report about qil and qal, it was said and he said. A hadith in Muslim (1715) also names such talk, among the things Allah dislikes for us; the reflection on 3:102 quotes it. The same small noun serves the truest speech and the idlest.",
+            "bn": "শুরুর শব্দটি কীল। কুরতুবী বলেন, কাওলের মতো এটিও ক্রিয়ামূল। 'বলা' বোঝাতে আরবিতে কাওল, কীল, কাল তিনটিই চলে। তিনি দুটি সাক্ষ্য আনেন। একটি ৪:১২২ আয়াত, যেখানে আল্লাহ জিজ্ঞেস করেন, কীলে, মানে কথায়, তাঁর চেয়ে সত্যবাদী কে। অন্যটি কীল ও কাল, অর্থাৎ 'বলা হয়েছে' আর 'সে বলেছে' ধরনের কথা নিয়ে একটি বর্ণনা। মুসলিমের একটি হাদীসেও (১৭১৫) এমন কথা চালাচালির উল্লেখ আছে, আল্লাহ আমাদের জন্য যা অপছন্দ করেন তার মধ্যে। ৩:১০২ আয়াতের আলোচনায় হাদীসটি উদ্ধৃত আছে। সবচেয়ে সত্য কথা আর সবচেয়ে অসার কথা, দুয়ের জন্যই এই ছোট শব্দটি চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Saying Is It",
+          "bn": "কথাটি আসলে কার"
+        },
+        "p": [
+          {
+            "en": "The verse says his saying and gives no name. Most of the commentators read here give the same one. At-Tabari: Muhammad ﷺ said his saying, complaining to his Lord of his people who called him a liar, and of what he was meeting from them. Al-Baghawi, as-Sa'di and the Muyassar say the same, each with the word shakiyan, complaining. Ma'arif al-Qur'an renders it as His prophet's saying and speaks of the Messenger ﷺ throughout.",
+            "bn": "আয়াত বলে 'তাঁর কথা', কিন্তু নাম বলে না। এখানে যে তাফসীরগুলো পড়া হয়েছে, তার বেশির ভাগ একই নাম দেয়। তাবারী বলেন, কথাটি মুহাম্মাদ ﷺ-এর। যে কওম তাঁকে মিথ্যাবাদী বলেছে, তাদের ব্যাপারে আর তাদের হাতে তিনি যা সইছিলেন তার ব্যাপারে তিনি রবের কাছে অভিযোগ জানাচ্ছেন। বাগাভী, সা'দী ও মুয়াসসারও তা-ই বলেন, তিনজনের ভাষাতেই আছে শাকিয়ান শব্দটি, মানে অভিযোগ জানিয়ে। মাআরিফুল কুরআন একে আল্লাহর নবীর কথা বলেই অনুবাদ করে, আর পুরো আলোচনায় রাসূল ﷺ-এর কথাই বলে।"
+          },
+          {
+            "en": "Ibn Kathir names those who held this view: Ibn Mas'ud (RA), Mujahid and Qatada. Qatada's words, which at-Tabari also carries, are short: this is the saying of your Prophet, complaining of his people to his Lord. Mujahid's are shorter and look at what became of the plea: fa-abarra Allahu qawla Muhammad, so Allah held true the saying of Muhammad ﷺ. In the reports given here Mujahid does not explain the remark further, and it is left as he spoke it.",
+            "bn": "এ মত কাদের, ইবন কাসীর তাঁদের নাম বলেন: ইবন মাসঊদ (রাঃ), মুজাহিদ ও কাতাদা। কাতাদার কথাটি তাবারীও এনেছেন। ছোট একটি বাক্য: এ তোমাদের নবীর কথা, তিনি রবের কাছে নিজের কওমের ব্যাপারে অভিযোগ করছেন। মুজাহিদের কথা আরও ছোট। তাঁর নজর ফরিয়াদের পরিণতির দিকে: ফা আবাররাল্লাহু কাওলা মুহাম্মাদ, অর্থাৎ আল্লাহ মুহাম্মাদ ﷺ-এর কথাকে সত্য করে দিলেন। এখানকার বর্ণনাগুলোতে মুজাহিদ এর বেশি ব্যাখ্যা দেননি, তাই কথাটি তাঁর মুখে যেমন ছিল তেমনই রাখা হলো।"
+          },
+          {
+            "en": "Al-Qurtubi alone records another view. The pronoun in qilihi, he writes, belongs to 'Isa (AS), and it has been said that it belongs to Muhammad ﷺ. He names no holder of either view. For the second he adds a reason: the Prophet ﷺ has already been mentioned, in the words of 43:81, say, if the Most Merciful had a son. The surah does also speak of 'Isa (AS) earlier, in 43:57 to 43:64, though al-Qurtubi does not draw that link. Both views are reported as he gives them.",
+            "bn": "অন্য একটি মত পাওয়া যায় শুধু কুরতুবীর কাছে। তিনি লেখেন, কীলিহী শব্দের সর্বনামটি ঈসা (আঃ)-এর জন্য, আবার বলা হয়েছে মুহাম্মাদ ﷺ-এর জন্য। কোন মতটি কার, তা তিনি বলেননি। দ্বিতীয় মতের পক্ষে একটি কারণ যোগ করেন: নবী ﷺ-এর উল্লেখ আগেই এসেছে, ৪৩:৮১ আয়াতের এই কথায়, বলুন, দয়াময়ের যদি কোনো সন্তান থাকত। সূরার আগের অংশে, ৪৩:৫৭ থেকে ৪৩:৬৪ আয়াতে, ঈসা (আঃ)-এর কথাও আছে, তবে কুরতুবী সে যোগসূত্র টানেননি। দুটি মতই তিনি যেভাবে দিয়েছেন সেভাবেই তুলে ধরা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vowel, Two Joinings",
+          "bn": "এক হরকত, দুই সংযোগ"
+        },
+        "p": [
+          {
+            "en": "The seven readers recite the first word in two ways. As printed here it is wa qilihi, with a kasra under the lam. Al-Qurtubi and al-Baghawi give this to 'Asim and Hamza. The others, whom al-Qurtubi counts as the rest of the seven, read wa qilahu, with a fatha. At-Tabari sorts them by city: most readers of Madina, Makka and Basra had the fatha, and most readers of Kufa the kasra. The speech that follows is the same either way. What can change is the thing the word is joined to.",
+            "bn": "সাতজন কারীর পাঠে প্রথম শব্দটি দুইভাবে পড়া হয়েছে। এখানে যেমন আছে, তা ওয়া কীলিহী, লামের নিচে যের। কুরতুবী ও বাগাভীর মতে এ পাঠ আসিম ও হামযার। অন্যরা পড়েছেন ওয়া কীলাহূ, লামের উপর যবর দিয়ে। কুরতুবীর হিসাবে এঁরা সাতজন কারীর বাকিরা। তাবারী ভাগ করেন শহর ধরে: মদীনা, মক্কা ও বসরার বেশির ভাগ কারীর পাঠে যবর, কুফার বেশির ভাগ কারীর পাঠে যের। এরপর যে কথা আসে, দুই পাঠেই তা এক। বদলাতে পারে শুধু এটুকু, শব্দটি কিসের সঙ্গে জুড়েছে।"
+          },
+          {
+            "en": "With the kasra, the commentators join it to 43:85: with Him is the knowledge of the Hour, and the knowledge of his saying. At-Tabari, al-Qurtubi and al-Baghawi all explain it so, and as-Sa'di takes this as the meaning of the verse without mentioning another. With the fatha, at-Tabari offers two ways. It may be joined to 43:80, so that Allah hears their secret and hears his saying too. Or a verb is understood: and he said his saying.",
+            "bn": "যের দিয়ে পড়লে তাফসীরকারেরা একে জোড়েন ৪৩:৮৫ আয়াতের সঙ্গে: তাঁর কাছেই আছে কিয়ামতের জ্ঞান, আর তাঁর কাছেই আছে রাসূলের এ কথার জ্ঞান। তাবারী, কুরতুবী ও বাগাভী তিনজনই এ ব্যাখ্যা দেন। সা'দী একেই আয়াতের অর্থ ধরেন, অন্য কোনো অর্থের কথা তোলেন না। যবর দিয়ে পড়লে তাবারী দুটি পথ দেখান। হয় তা ৪৩:৮০ আয়াতের সঙ্গে যুক্ত, অর্থাৎ আল্লাহ তাদের গোপন কথা শোনেন, রাসূলের এ কথাও শোনেন। নয়তো একটি ক্রিয়া উহ্য আছে: আর তিনি তাঁর কথাটি বললেন।"
+          },
+          {
+            "en": "At-Tabari then refuses to set one above the other. They are two readings well known in the recitation of the cities, he says, both sound in meaning, and whichever of them a reader recites, he is right. So the difference costs the listener nothing. One reading puts the Messenger's words among the things Allah knows, and the other can put them among the things Allah hears.",
+            "bn": "এরপর তাবারী একটিকে অন্যটির উপরে বসাতে রাজি হন না। তিনি বলেন, শহরগুলোর কিরাআতে দুটি পাঠই সুপরিচিত, দুটির অর্থই সঠিক, আর কারী যেটিই পড়ুন, তিনি ঠিক পড়েছেন। তাই এ পার্থক্যে শ্রোতার কিছু হারায় না। এক পাঠে রাসূল ﷺ-এর কথাটি থাকে আল্লাহর জানা বিষয়গুলোর মধ্যে। অন্য পাঠে তা থাকতে পারে আল্লাহর শোনা বিষয়গুলোর মধ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reaching Back Eight Verses",
+          "bn": "আট আয়াত পেছনের টান"
+        },
+        "p": [
+          {
+            "en": "Joining this verse to 43:80 or 43:85 means that the sentence has been held open across several verses. Al-Qurtubi names the scholars behind each choice. Al-Farra' and al-Akhfash allowed the link to 43:80, and they also allowed the reading he said his saying. Az-Zajjaj chose to explain the fatha through 43:85, as if it said: and He knows his saying. Ibn al-Anbari relates that he put the question to al-Mubarrad, by what do you give qil its fatha, and received that same answer.",
+            "bn": "এ আয়াতকে ৪৩:৮০ বা ৪৩:৮৫ আয়াতের সঙ্গে জুড়লে মানতে হয়, বাক্যটি কয়েক আয়াত ধরে খোলা ছিল। কোন মত কার, কুরতুবী তা নাম ধরে বলেন। ফাররা ও আখফাশ ৪৩:৮০ আয়াতের সঙ্গে সংযোগকে বৈধ বলেছেন, 'তিনি তাঁর কথাটি বললেন' অর্থটিও বৈধ বলেছেন। যাজ্জাজ যবরের ব্যাখ্যা বেছে নিয়েছেন ৪৩:৮৫ থেকে, যেন বলা হচ্ছে: আর তিনি তাঁর কথাটি জানেন। ইবনুল আনবারী জানান, তিনি মুবাররাদকে জিজ্ঞেস করেছিলেন, কীল শব্দে যবর দেন কিসের ভিত্তিতে? জবাবে ঠিক এ কথাই পেয়েছিলেন।"
+          },
+          {
+            "en": "The choice reaches the reciter's breath. If the verse leans on 43:85, al-Qurtubi notes, then it is not good to pause at turja'un, where 43:85 ends, or at ya'lamun, where 43:86 ends, while a pause at yaktubun, the end of 43:80, is good. If it leans on 43:80, a pause at yaktubun is the one that is not good. A sentence still waiting for its last part should not be closed early, and here the last part is a call upon the Lord.",
+            "bn": "এ বাছাইয়ের প্রভাব পড়ে তিলাওয়াতকারীর থামার জায়গাতেও। কুরতুবী বলেন, আয়াতটি ৪৩:৮৫ আয়াতের সঙ্গে যুক্ত হলে তুরজাঊনে, অর্থাৎ ৪৩:৮৫ আয়াতের শেষে, থামা ভালো নয়। ৪৩:৮৬ আয়াতের শেষে ইয়া'লামূনেও নয়। তবে ৪৩:৮০ আয়াতের শেষে ইয়াকতুবূনে থামা ভালো। আর ৪৩:৮০ আয়াতের সঙ্গে যুক্ত হলে ইয়াকতুবূনেই থামা ভালো নয়। যে বাক্যের শেষ অংশ এখনো বাকি, তাকে আগেভাগে বন্ধ করা চলে না। আর এখানে সেই শেষ অংশটি রবকে ডেকে বলা একটি কথা।"
+          },
+          {
+            "en": "Something follows from the link to 43:80 that none of these commentators spells out, so it is offered as an observation. That verse asks whether the plotters suppose that Allah does not hear their secret and their private talk. Joined to it, this verse sets a second voice beside theirs. They whispered so as not to be heard, and he spoke in order to be heard. Both reached the same Hearer, and only one of them was addressed to Him.",
+            "bn": "৪৩:৮০ আয়াতের সঙ্গে এ সংযোগ থেকে আরেকটি কথা আসে। এ তাফসীরকারদের কেউ তা খুলে বলেননি, তাই এটি আমাদের পর্যবেক্ষণ হিসেবেই থাকুক। ওই আয়াত জিজ্ঞেস করে, ষড়যন্ত্রকারীরা কি মনে করে আল্লাহ তাদের গোপন কথা আর কানাকানি শোনেন না? তার সঙ্গে জুড়লে এ আয়াত তাদের স্বরের পাশে আরেকটি স্বর এনে দাঁড় করায়। তারা ফিসফিস করেছিল যেন কেউ না শোনে। তিনি কথা বলেছেন যেন শোনা হয়। দুটোই পৌঁছেছে একই শ্রোতার কাছে, কিন্তু তাঁকে উদ্দেশ করে বলা হয়েছে একটিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath Left Unspoken",
+          "bn": "যে কসম উহ্য থেকে গেছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then quotes az-Zamakhshari, who was not satisfied with any of this. What they said, he objects, is not strong in meaning: the word is cut off from the thing it is joined to by words that do not sit well as an aside, and the arrangement jars. He finds it stronger to hear an oath here, with its particle left out. On that hearing both vowels are explained at once, the kasra and the fatha, without reaching back to any earlier verse.",
+            "bn": "কুরতুবী এরপর যামাখশারীর কথা আনেন। উপরের কোনো ব্যাখ্যাই তাঁর মনঃপূত হয়নি। তাঁর আপত্তি, অর্থের দিক থেকে কথাগুলো জোরালো নয়। শব্দটি যার সঙ্গে জুড়ছে, দুয়ের মাঝখানে এমন কথা এসে গেছে যা প্রসঙ্গের ফাঁকে বলা কথা হিসেবে মানায় না। বাক্যের গাঁথুনিও মেলে না। তাঁর কাছে বেশি জোরালো হলো এখানে একটি কসম শোনা, যার কসমের অব্যয়টি উহ্য। তাহলে যের আর যবর দুটিরই ব্যাখ্যা একসঙ্গে মেলে, পেছনের কোনো আয়াতে ফিরে যেতে হয় না।"
+          },
+          {
+            "en": "He spells out the sense: and I swear by his saying, O my Lord, these are a people who do not believe. The last words become the answer of the oath, the thing sworn to. Two points follow from his wording; they are this article's own, not his. The Messenger's call, O my Lord, is then what Allah swears by. And the sentence about the people is then affirmed by Allah's own oath. Al-Qurtubi passes the view on without judging it, and the other commentators read here do not mention it.",
+            "bn": "অর্থটা তিনি খুলে বলেন এভাবে: আমি কসম করছি তাঁর 'হে আমার রব' কথাটির, এরা এমন এক জাতি যারা ঈমান আনে না। শেষের কথাগুলো তখন হয়ে যায় কসমের জবাব, মানে যে বিষয়ে কসম করা হচ্ছে। তাঁর এ কথা থেকে দুটি বিষয় আসে। এ দুটি আমাদের নিজেদের কথা, তাঁর নয়। রাসূলের ডাক, হে আমার রব, তখন সেই জিনিস যার কসম আল্লাহ করছেন। আর ওই মানুষগুলো সম্পর্কে বাক্যটি তখন আল্লাহর নিজের কসমে নিশ্চিত করা। কুরতুবী মতটি পৌঁছে দেন, কোনো রায় দেন না। এখানে পড়া অন্য তাফসীরগুলোতে এর উল্লেখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Plaint Contains",
+          "bn": "ফরিয়াদের ভেতরে কী আছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens the short sentence out: O my Lord, these whom You commanded me to warn, and to whom You sent me to call them to You, are a people who do not believe. In his paraphrase the plea rests on the errand. The Messenger ﷺ was sent, he called, and this is how they met it. The Muyassar adds what it was they would not believe in: in You, and in what You sent me with to them.",
+            "bn": "তাবারী ছোট বাক্যটি মেলে ধরেন: হে আমার রব, যাদের সতর্ক করতে আপনি আমাকে আদেশ দিয়েছেন, আপনার দিকে ডাকার জন্য যাদের কাছে আমাকে পাঠিয়েছেন, তারা এমন এক জাতি যারা ঈমান আনে না। তাঁর এ ভাষ্যে ফরিয়াদ দাঁড়িয়ে আছে অর্পিত দায়িত্বের উপর। রাসূল ﷺ-কে পাঠানো হয়েছে, তিনি ডেকেছেন, আর তারা এভাবে সাড়া দিয়েছে। তারা কিসে ঈমান আনেনি, মুয়াসসার তা যোগ করে: আপনার উপর, আর আপনি আমাকে যা দিয়ে তাদের কাছে পাঠিয়েছেন তার উপর।"
+          },
+          {
+            "en": "Ibn Kathir sets one verse beside it, 25:30, where the Messenger says: O my Lord, my people have taken this Qur'an as a thing abandoned. Other messengers speak to their Lord in the same way. Musa (AS) calls on Him with these are a criminal people in 44:22, and Nuh (AS) tells Him from 71:5 how he called his people night and day; 44:22 and 71:5 each have a reflection of their own. Here, as in 44:22, the words do not say what should be done. A name is called, a fact is told, and the rest is left unsaid.",
+            "bn": "ইবন কাসীর এর পাশে রাখেন একটি আয়াত, ২৫:৩০। সেখানে রাসূল বলেন: হে আমার রব, আমার কওম এ কুরআনকে পরিত্যক্ত করে রেখেছে। অন্য রাসূলরাও রবের সঙ্গে এভাবে কথা বলেছেন। ৪৪:২২ আয়াতে মূসা (আঃ) তাঁকে ডেকে বলেন, এরা এক অপরাধী জাতি। ৭১:৫ আয়াত থেকে নূহ (আঃ) তাঁকে জানান, কীভাবে তিনি নিজের কওমকে রাতদিন ডেকেছেন। ৪৪:২২ ও ৭১:৫ দুটি আয়াতেরই আলাদা আলোচনা আছে। ৪৪:২২ আয়াতের মতো এখানেও কী করা হোক, তা বলা হয়নি। রবকে ডাকা হলো, ঘটনা জানানো হলো, বাকিটা না বলাই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Gentlest Complains",
+          "bn": "সবচেয়ে কোমল মানুষটির অভিযোগ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di listens for the feeling in it. The Messenger ﷺ, he writes, was complaining to his Lord that his people denied him, grieving over that, and full of sorrow that they did not believe. So as-Sa'di hears grief at the denial, and sorrow over their lack of faith. None of the commentaries read here calls the plea impatience or finds any failing in it. It is spoken to Allah, about a duty Allah gave, by the man who carried it.",
+            "bn": "কথাটির ভেতরের অনুভূতিটুকু সা'দী কান পেতে শোনেন। তিনি লেখেন, রাসূল ﷺ রবের কাছে অভিযোগ করছেন যে তাঁর কওম তাঁকে মিথ্যাবাদী বলছে। এতে তিনি দুঃখিত, আর তারা ঈমান আনছে না বলে ব্যথায় ভারাক্রান্ত। সা'দী তাই শোনেন অস্বীকৃত হওয়ার দুঃখ, আবার তাদের ঈমান না আনার ব্যথাও। এখানে পড়া কোনো তাফসীর এ ফরিয়াদকে অধৈর্য বলেনি, এতে কোনো ত্রুটিও দেখেনি। এ কথা বলা হয়েছে আল্লাহকে, আল্লাহরই দেওয়া দায়িত্ব নিয়ে, আর বলেছেন তিনিই যিনি সে দায়িত্ব বহন করছিলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an weighs the sentence by who is speaking. This is the Messenger ﷺ who was sent as a blessing for the world and who intercedes for sinners. If he himself complains that they do not believe, after repeated good counsel, then they must have hurt him to an extreme degree, for he would not have made such a plaint over an ordinary hurt. Ma'arif counts this, beside their own grave crimes, among the serious reasons for Allah's wrath upon them. On this reading the weight of the words comes from the mercy of the man.",
+            "bn": "মাআরিফুল কুরআন কথাটির ওজন মাপে বক্তাকে দিয়ে। ইনি সেই রাসূল ﷺ, যাঁকে পাঠানো হয়েছে জগতের জন্য রহমত করে, যিনি গুনাহগারদের জন্য সুপারিশ করবেন। বারবার কল্যাণের উপদেশ দেওয়ার পর তিনি নিজেই যদি বলেন এরা ঈমান আনে না, তবে বুঝতে হবে তারা তাঁকে চরম কষ্ট দিয়েছে। সাধারণ কোনো কষ্টে তিনি এমন অভিযোগ করতেন না। তাদের উপর আল্লাহর ক্রোধের গুরুতর কারণগুলোর মধ্যে মাআরিফ তাদের নিজেদের বড় অপরাধের পাশে এটিকেও গোনে। এ ব্যাখ্যায় মানুষটি এত দয়ালু বলেই তাঁর কথাটি এত ভারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known, and Not Hurried",
+          "bn": "জানেন, তবু তাড়া করেন না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends with what Allah does with such a report. He knows this state of affairs, and He is able to hasten their punishment. Yet He is Forbearing: He gives His servants time and deals with them unhurriedly, la'allahum yatubuna wa yarji'un, so that they may repent and return. A complaint about people who do not believe is met, in this comment, by a Lord who is still leaving them room. The reply itself comes in 43:89, turn aside from them and say peace, and is taken up there.",
+            "bn": "এমন খবর পেয়ে আল্লাহ কী করেন, সা'দী শেষ করেন সে কথা দিয়ে। তিনি এ অবস্থা জানেন, শাস্তি এগিয়ে আনার ক্ষমতাও রাখেন। তবু তিনি সহনশীল। বান্দাদের তিনি অবকাশ দেন, তাদের সঙ্গে তাড়াহুড়া করেন না, লাআল্লাহুম ইয়াতূবূনা ওয়া ইয়ারজিঊন, যাতে তারা তওবা করে ফিরে আসে। সা'দীর এ ব্যাখ্যায়, যারা ঈমান আনে না তাদের নিয়ে অভিযোগ পৌঁছেছে এমন রবের কাছে, যিনি তাদের জন্য এখনো জায়গা রেখে দিচ্ছেন। জবাবটি আসে ৪৩:৮৯ আয়াতে: তাদের থেকে মুখ ফিরিয়ে নিন, বলুন সালাম। তার আলোচনা সেখানেই আছে।"
+          },
+          {
+            "en": "None of these commentaries attaches a hadith about the event to this verse, or reports an occasion for its revelation. One narration, not tied to it, shows a like grief with hope beside it. In Sahih Muslim (1795), 'A'isha (RA) relates how the Prophet ﷺ walked away distressed from people who had refused him, was offered their destruction, and hoped instead for descendants of theirs who would worship Allah alone. The reflection on 6:58 gives the wording.",
+            "bn": "এ তাফসীরগুলোর কোনোটি এ আয়াতের ঘটনা নিয়ে কোনো হাদীস আনেনি, নাযিলের কোনো উপলক্ষও বলেনি। একটি বর্ণনা আছে, এ আয়াতের সঙ্গে যুক্ত নয়, তবে সেখানে এমনই এক দুঃখ দেখা যায়, আর তার পাশে আশা। সহীহ মুসলিমে (১৭৯৫) আয়েশা (রাঃ) জানান, একদল মানুষ নবী ﷺ-কে ফিরিয়ে দিলে তিনি বিষণ্ন মনে চলে আসেন। তাদের ধ্বংস করে দেওয়ার প্রস্তাব এলে তিনি বরং আশা করেন, তাদের বংশে এমন মানুষ আসবে যারা এক আল্লাহর ইবাদত করবে। পূর্ণ ভাষ্য আছে ৬:৫৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carrying It Upward First",
+          "bn": "আগে রবের কাছে নিয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "These are a people who do not believe was said by a messenger of Allah, to his Lord, about those who had refused him in his own time. It describes them and licenses nothing against any living person or community. No one today holds his office, and no one may borrow his sentence to pass judgement on a neighbour, a relative or a nation. As-Sa'di's closing words, that they may repent and return, are a reason to go on hoping for whoever is still alive to hear.",
+            "bn": "'এরা এমন এক জাতি যারা ঈমান আনে না', এ কথা বলেছেন আল্লাহর একজন রাসূল, তাঁর রবকে, তাঁর নিজের সময়ের সেই মানুষদের নিয়ে যারা তাঁকে ফিরিয়ে দিয়েছিল। এ কথা তাদেরই বর্ণনা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। তাঁর দায়িত্ব আজ কারও হাতে নেই। তাই প্রতিবেশী, আত্মীয় বা কোনো জাতির উপর রায় দিতে তাঁর বাক্যটি কেউ ধার নিতে পারে না। সা'দীর শেষ কথাটি, যাতে তারা তওবা করে ফিরে আসে, শোনার মতো বেঁচে থাকা প্রতিটি মানুষের জন্য আশা ধরে রাখার কারণ।"
+          },
+          {
+            "en": "What can be borrowed is the direction. A parent whose child will not listen, or a friend whose advice was laughed at, usually tells several people before telling Allah. Here the hurt goes up first. It is put in one line, it begins with my Lord, and it adds nothing to what happened. I can try that tonight with the refusal that weighs on me most: say it once, truthfully, to the One who already heard it, and leave with Him what becomes of it.",
+            "bn": "ধার নেওয়া যায় তাঁর কথার দিকটুকু। সন্তান কথা শোনে না, কিংবা বন্ধুকে দেওয়া পরামর্শ হাসিতে উড়ে গেছে। আমরা সাধারণত আল্লাহকে বলার আগে আরও কয়েকজনকে সে কথা বলে ফেলি। এখানে কষ্টটা আগে গেছে উপরের দিকে। এক বাক্যে বলা, শুরু 'হে আমার রব' দিয়ে, যা ঘটেছে তার বাইরে একটি কথাও নেই। যে প্রত্যাখ্যান আমার মনে সবচেয়ে ভারী হয়ে আছে, আজ রাতে তা নিয়ে আমিও এভাবে চেষ্টা করতে পারি। একবার, সত্য করে, বলব তাঁকে যিনি আগেই শুনেছেন। তারপর এর কী হবে, তা তাঁর কাছেই রেখে দেব।"
+          }
+        ]
+      }
+    ]
+  },
   "43:89": {
     "sections": [
       {
