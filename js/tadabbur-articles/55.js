@@ -1051,6 +1051,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Field and a Fragrance",
+          "bn": "এক মাঠ শস্য, একটু সুবাস"
+        },
+        "p": [
+          {
+            "en": "Wa-l-habbu dhu l-'asfi wa-r-rayhan: and grain, possessing 'asf, and rayhan. These four Arabic words finish a sentence that began in 55:10, where Allah laid the earth down for living creatures, and ran on through the fruit and the sheathed palm of 55:11. At-Tabari supplies the link: and in it, that is, in the earth, is grain. The reflection on 55:11 treats the fruit and the palm, and that on 55:13 the question that follows; here we keep to the grain and its companion.",
+            "bn": "ওয়াল হাব্বু যুল আসফি ওয়ার রায়হান: আর আছে আসফওয়ালা শস্য, আর রায়হান। আরবিতে চারটি শব্দ। এরা যে বাক্যটা শেষ করছে, তার শুরু ৫৫:১০ আয়াতে, যেখানে আল্লাহ প্রাণীকুলের জন্য যমীন বিছিয়ে দিলেন। মাঝে ৫৫:১১ আয়াতে এসেছে ফল আর আবরণে ঢাকা খেজুর গাছ। যোগসূত্রটা তাবারী ধরিয়ে দেন: আর তাতে, মানে যমীনে, আছে শস্য। ফল আর খেজুরের কথা আছে ৫৫:১১ আয়াতের আলোচনায়, আর পরের প্রশ্নটির কথা ৫৫:১৩ আয়াতের আলোচনায়। এখানে তাই কথা হবে শুধু শস্য আর তার পাশে যার নাম এসেছে তা নিয়ে।"
+          },
+          {
+            "en": "Two of the four words divided the early commentators: 'asf and rayhan. For each of them at-Tabari lists several explanations with their chains, and more than one goes back to the same Companion, Ibn 'Abbas (RA). Nearly all the answers stay among things that come up from the ground, yet the reader's picture changes. Taken one way, the verse is about food from beginning to end. Taken another, it starts with a meal and closes with a scent.",
+            "bn": "চারটি শব্দের দুটি নিয়ে প্রথম যুগের মুফাসসিরদের মধ্যে মতভেদ হয়েছে: আসফ আর রায়হান। দুটিরই কয়েকটি করে ব্যাখ্যা তাবারী সনদসহ সাজিয়ে দেন। একাধিক ব্যাখ্যা পৌঁছায় একই সাহাবীর কাছে, তিনি ইবন আব্বাস (রাঃ)। প্রায় সব উত্তরই মাটি থেকে গজানো জিনিসের মধ্যে থাকে, তবু পাঠকের চোখের ছবিটা বদলে যায়। এক অর্থে আয়াতটি আগাগোড়া খাবারের কথা। আরেক অর্থে শুরুটা খাবার দিয়ে, শেষটা ঘ্রাণ দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wheat, Barley and the Rest",
+          "bn": "গম, যব আর বাকি সব দানা"
+        },
+        "p": [
+          {
+            "en": "Habb is grain, and the commentators fill the word with names. At-Tabari says it is the grain of wheat and barley, and ad-Dahhak says the same in a report he carries. Al-Qurtubi gives wheat, barley and the like. Al-Baghawi opens it fully: all the grains that are sown in the earth. As-Sa'di counts wheat, barley, sorghum and millet among them, and Ma'arif al-Qur'an mentions wheat, gram, rice, a kind of vetch and lentils. Several of these lists end with 'and others', so they are left open.",
+            "bn": "হাব্ব মানে শস্যদানা। মুফাসসিররা শব্দটাকে ভরে দেন নানা শস্যের নামে। তাবারী বলেন, এ হলো গম আর যবের দানা। তাঁর আনা এক বর্ণনায় দাহহাকও তা-ই বলেন। কুরতুবী বলেন গম, যব ও এ ধরনের শস্য। বাগাভী দরজাটা পুরো খুলে দেন: যমীনে যত শস্য বোনা হয়, সব। সা'দী এর মধ্যে গোনেন গম, যব, জোয়ার ও বাজরা। মাআরিফুল কুরআন নাম নেয় গম, ছোলা, চাল, এক জাতের কলাই আর মসুরের। কয়েকটি তালিকার শেষেই 'ইত্যাদি' ধরনের কথা আছে। কাজেই তালিকাগুলো খোলা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an then slows down over a single grain. Each grain of the food a person eats several times a day, it says, was created by Allah out of soil and water, in ways that astonish when they are thought about. It reads the verse as a brief pointer to all the natural things a human body needs. Under 55:11 the same commentary explained fruit as something usually eaten after the meal, for pleasure. Here the surah has come to the meal itself.",
+            "bn": "মাআরিফুল কুরআন এরপর একটিমাত্র দানার সামনে এসে থামে। মানুষ দিনে কয়েকবার যে খাবার খায়, তার প্রতিটি দানা আল্লাহ সৃষ্টি করেছেন মাটি আর পানি থেকে। কীভাবে, তা ভাবতে বসলে অবাক হতে হয়। এ তাফসীরের মতে, মানুষের শরীরের জন্য প্রকৃতির যা যা দরকার, আয়াতটি অল্প কথায় সেসবের দিকেই ইশারা করছে। ৫৫:১১ আয়াতে একই তাফসীর বলেছিল, ফল সাধারণত খাওয়া হয় খাবারের পরে, মজার জন্য। এখানে সূরাটি এসে পৌঁছেছে মূল খাবারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Asf: Straw, Leaf or Husk",
+          "bn": "আসফ: খড়, পাতা, নাকি খোসা"
+        },
+        "p": [
+          {
+            "en": "The answer with the most names behind it is straw, tibn. At-Tabari relays it from Ibn 'Abbas (RA) through 'Ali ibn Abi Talha, and from Qatada and ad-Dahhak; al-Qurtubi adds al-Hasan. A second report from Ibn 'Abbas describes the green leaf of a crop whose heads have been cut, which is called 'asf once it dries. Al-Baghawi and al-Qurtubi set 105:5 beside it, where the word appears again: like eaten 'asf. At-Tabari's own wording makes room for both, since he calls 'asf the leaf that comes from the grain, and the straw when it has dried.",
+            "bn": "এ কিতাবগুলোতে সবচেয়ে বেশি জনের নামে আসা উত্তর হলো তিবন, মানে খড়। তাবারী এটি আনেন আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর কাতাদা ও দাহহাক থেকে। কুরতুবী যোগ করেন হাসানের নাম। ইবন আব্বাসের আরেক বর্ণনায় আছে সেই ফসলের সবুজ পাতার কথা, যার শীষ কেটে নেওয়া হয়েছে। শুকিয়ে গেলে তার নাম আসফ। বাগাভী ও কুরতুবী এর পাশে রাখেন ১০৫:৫ আয়াত, যেখানে শব্দটা আবার এসেছে: খেয়ে ফেলা আসফের মতো। তাবারীর নিজের কথায় দুটিরই জায়গা আছে। তাঁর মতে আসফ হলো শস্যগাছের পাতা, আর শুকালে খড়।"
+          },
+          {
+            "en": "Mujahid, in at-Tabari, says 'asf is the leaf of anything. Sa'id calls it the young greens of the crop, and al-Qurtubi, who names him as Sa'id ibn Jubayr, explains this as its first growth. A third report from Ibn 'Abbas (RA) says simply: the crop. One chain from ad-Dahhak makes it the wheat and barley themselves, though other chains from him say straw. As-Sa'di thinks of the stalk that is threshed. The Muyassar and Ma'arif al-Qur'an take it as the covering of the grain, its husk.",
+            "bn": "তাবারীতে মুজাহিদ বলেন, যেকোনো কিছুর পাতাই আসফ। সাঈদ বলেন, ফসলের কচি সবুজ অংশ। কুরতুবী তাঁর পুরো নাম বলেন সাঈদ ইবন জুবায়র, আর কথাটার ব্যাখ্যা দেন ফসলের প্রথম অঙ্কুর হিসেবে। ইবন আব্বাস (রাঃ) থেকে তৃতীয় এক বর্ণনায় আছে এক কথার উত্তর: ফসল। দাহহাকের একটি সূত্রে আসফ মানে খোদ গম আর যব, যদিও তাঁর অন্য সূত্রগুলো বলে খড়। সা'দীর চোখে এ হলো মাড়াই করা ডাঁটা। মুয়াসসার ও মাআরিফুল কুরআন একে ধরে দানার আবরণ, অর্থাৎ খোসা।"
+          },
+          {
+            "en": "Al-Qurtubi also listens to how the Arabs used the word. They said, we went out to na'sif the crop, when they cut some of it before it was ripe. In his version of Ibn 'Abbas's gloss, 'asf is the straw and leaf that the winds blow about, ta'sifuhu. Heard together, these uses gather round the parts of a field that are cut early, scattered by wind or left when the grain is taken. The verse names that part too.",
+            "bn": "আরবরা শব্দটা কীভাবে ব্যবহার করত, কুরতুবী সেদিকেও কান দেন। পাকার আগে ফসলের কিছুটা কেটে নিলে তারা বলত, আমরা ফসল 'আসফ' করতে বেরিয়েছিলাম। ইবন আব্বাসের (রাঃ) ব্যাখ্যা তাঁর কিতাবে এসেছে এভাবে: আসফ হলো ফসলের সেই খড় ও পাতা, বাতাস যা উড়িয়ে নেয়। সব মিলিয়ে শব্দটা ঘোরে মাঠের সেই অংশ ঘিরে, যা আগেভাগে কাটা পড়ে, বাতাসে ওড়ে, বা দানা তুলে নেওয়ার পর পড়ে থাকে। আয়াতটি সেই অংশেরও নাম নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From First Leaf to Ear",
+          "bn": "প্রথম পাতা থেকে শীষ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kaysan, whom al-Baghawi quotes, tells the word as a story of growth. 'Asf is the leaf of everything from which grain comes. The plant shows first as leaf, and that is the 'asf; then it becomes stalks; then Allah brings about sheaths in it; then, inside the sheaths, He brings about the grain. In this telling the 'asf is where the grain begins. The leaf that ends as straw was once the first sign of the harvest.",
+            "bn": "বাগাভী ইবন কাইসানের যে কথা আনেন, তাতে শব্দটা হয়ে ওঠে বেড়ে ওঠার গল্প। যা কিছু থেকে শস্য বের হয়, তার পাতাই আসফ। গাছটা প্রথমে দেখা দেয় পাতা হয়ে, সেটাই আসফ। তারপর হয় ডাঁটা। তারপর আল্লাহ তাতে খোল তৈরি করেন, আর খোলের ভেতর তৈরি করেন দানা। এ বর্ণনায় দানার শুরুটাই আসফ। যে পাতা শেষে খড় হয়ে পড়ে থাকে, ফসলের প্রথম লক্ষণ ছিল সেটাই।"
+          },
+          {
+            "en": "Ibn Kathir offers a picture of his own, adding that Allah knows best. Grain such as wheat and barley, while it is growing, has an 'asf, which is what is on the ear, and a rayhan, which is the leaf wrapped round its stem. Under 'it was said' he gives another order: 'asf is the leaf when the crop first comes up, and rayhan the leaf once the grain has set. He ends with a poem by Zayd ibn 'Amr ibn Nufayl that asks who makes the grain sprout in the soil; the reflection on 22:63 gives its lines.",
+            "bn": "ইবন কাসীর নিজে একটা ছবি আঁকেন, সঙ্গে বলে দেন, আল্লাহই ভালো জানেন। গম বা যবের মতো শস্য যখন বাড়তে থাকে, তার আসফও থাকে, রায়হানও থাকে। শীষের গায়ে যা থাকে তা আসফ, আর কাণ্ড জড়িয়ে থাকা পাতা হলো রায়হান। 'বলা হয়' কথাটি দিয়ে তিনি আরেকটি ক্রম দেন: ফসল প্রথম গজালে যে পাতা, তা আসফ, আর দানা বাঁধার পরের পাতা রায়হান। শেষে আনেন যায়দ ইবন আমর ইবন নুফায়লের কবিতা, যেখানে প্রশ্ন করা হয়েছে মাটিতে শস্য গজান কে। চরণগুলো আছে ২২:৬৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rayhan: Provision or Perfume",
+          "bn": "রায়হান: রিযিক, নাকি সুগন্ধ"
+        },
+        "p": [
+          {
+            "en": "The last word is the most disputed. One group hears provision, rizq. 'Ikrima relays from Ibn 'Abbas (RA) that every rayhan in the Qur'an is provision, and at-Tabari gives the same meaning from Mujahid and ad-Dahhak. Al-Baghawi calls it the view of the majority. The usage was alive in speech: the Arabs said, we went out seeking Allah's rayhan and His provision, and, glory be to You and Your rayhan, meaning the provision You give. Al-Qurtubi reports from ad-Dahhak that this is the dialect of Himyar.",
+            "bn": "সবচেয়ে বেশি মতভেদ শেষ শব্দটি নিয়ে। একদল এতে শোনেন রিযিকের কথা। ইকরিমা ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, কুরআনে যত রায়হান আছে, সবই রিযিক। তাবারী মুজাহিদ ও দাহহাক থেকেও একই অর্থ আনেন। বাগাভী বলেন, এটাই অধিকাংশের মত। মুখের ভাষায় ব্যবহারটা চালু ছিল। আরবরা বলত, আমরা আল্লাহর রায়হান আর তাঁর রিযিকের খোঁজে বের হলাম। আবার বলত, আপনি পবিত্র, আর আপনার রায়হান চাই, মানে আপনার দেওয়া রিযিক। কুরতুবী দাহহাক থেকে জানান, এটি হিময়ারের ভাষা।"
+          },
+          {
+            "en": "Others hear the fragrant plant itself. Al-Hasan says: it is this rayhan of yours. Ibn Zayd says: the sweet herbs whose scent is noticed. Another report from Ibn 'Abbas (RA) says it is the rayhan that the earth grows. The Muyassar takes this side with every plant of pleasant smell. At-Tabari records smaller views as well: the green of the crop, from Ibn 'Abbas again; whatever stands on a stalk, from Sa'id; and, in one report through Sa'id ibn Jubayr from Ibn 'Abbas, the wind.",
+            "bn": "অন্যরা শোনেন খোদ সুগন্ধি গাছটির কথা। হাসান বলেন, এ তো তোমাদের এই রায়হানই। ইবন যায়দ বলেন, সেই সব সুবাসিত লতাপাতা যার ঘ্রাণ পাওয়া যায়। ইবন আব্বাস (রাঃ) থেকে আরেক বর্ণনায় আছে, যমীন যে রায়হান গজায়, তা-ই। মুয়াসসারও এদিকে: সুন্দর ঘ্রাণের প্রতিটি উদ্ভিদ। তাবারী কয়েকটি ছোট মতও লিখে রাখেন। একটি ফসলের সবুজ অংশ, এটিও ইবন আব্বাসের নামে। একটি সাঈদের: যা কিছু ডাঁটার উপর দাঁড়ায়। আর সাঈদ ইবন জুবায়রের সূত্রে ইবন আব্বাস থেকে এক বর্ণনায় আছে বাতাস।"
+          },
+          {
+            "en": "At-Tabari chooses provision here, and says why: Allah has just described the grain by its leaf and straw, so the fitting partner for that is the grain that is eaten, which comes from the same plant. Under 56:89, where the word meets a dying person, he chooses the fragrant plant instead, as the reflection there shows. As-Sa'di leaves two doors open. If rayhan is everything people eat, the verse moves from one staple to all provision. If it is the known plant, Allah is reminding His servants of scents that gladden the spirit.",
+            "bn": "তাবারী এখানে রিযিক অর্থটি বেছে নেন, কারণও বলেন। আল্লাহ এইমাত্র শস্যের বর্ণনা দিলেন তার পাতা আর খড় দিয়ে। এর সঙ্গে তাই মানায় সেই দানা, যা খাওয়া হয় আর যা একই গাছ থেকে আসে। অথচ ৫৬:৮৯ আয়াতে, যেখানে শব্দটা এসেছে মৃত্যুপথযাত্রীর জন্য, তিনি বেছে নেন সুগন্ধি গাছ। সেই আয়াতের আলোচনায় তা আছে। সা'দী দুটি দরজাই খোলা রাখেন। রায়হান যদি মানুষের সব খাবার হয়, তবে আয়াতটি একটি প্রধান খাদ্য থেকে গেছে সব রিযিকের দিকে। আর পরিচিত গাছটি হলে আল্লাহ বান্দাদের মনে করিয়ে দিচ্ছেন সেই ঘ্রাণের কথা, যা প্রাণ জুড়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Ending, Three Recitations",
+          "bn": "এক শেষ, তিন কিরাআত"
+        },
+        "p": [
+          {
+            "en": "How the verse is recited bears on its meaning. Al-Qurtubi and al-Baghawi call it the common reading when all the nouns are raised: wa-l-habbu dhu l-'asfi wa-r-rayhanu. They join back to the fruit of 55:11, so the earth holds fruit, and palms, and grain, and rayhan as a gift of its own. At-Tabari ascribes this to the reciters of Madinah and Basra in general, with some from Makkah and Kufa. He supposes that those who chose it had the fragrant plant in mind.",
+            "bn": "আয়াতটি কীভাবে পড়া হয়, তার ছাপ অর্থেও পড়ে। কুরতুবী ও বাগাভী সাধারণের কিরাআত বলেন সেটিকে, যেখানে সব কটি বিশেষ্য পেশ দিয়ে পড়া হয়: ওয়াল হাব্বু যুল আসফি ওয়ার রায়হানু। তখন এরা জুড়ে যায় ৫৫:১১ আয়াতের ফলের সঙ্গে। যমীনে আছে ফল, আছে খেজুর, আছে শস্য, আর আলাদা এক দান হিসেবে আছে রায়হান। তাবারীর হিসাবে এভাবে পড়েছেন মদীনা ও বসরার কারিরা সাধারণভাবে, সঙ্গে মক্কা ও কুফার কেউ কেউ। তাঁর ধারণা, যাঁরা এটি বেছে নিয়েছেন, তাঁদের মনে ছিল সুগন্ধি গাছটি।"
+          },
+          {
+            "en": "Hamza and al-Kisa'i read the last word as wa-r-rayhani, joined to 'asf. Now the grain possesses two things, its 'asf and its rayhan. At-Tabari, who ascribes this to the Kufan reciters in general, finds it the better of the two readings he discusses, since it suits his view that rayhan is provision: grain that has leaf and straw, and has food to be eaten. That judgement is his own. Al-Qurtubi explains the same reading gently: the 'asf is provision for animals and the rayhan is provision for people.",
+            "bn": "হামযা ও কিসাঈ শেষ শব্দটি পড়েন যের দিয়ে, ওয়ার রায়হানি, আসফের সঙ্গে জুড়ে। তখন শস্যের সঙ্গেই থাকে দুটি জিনিস: তার আসফ আর তার রায়হান। তাবারী এটিকে কুফার কারিদের সাধারণ কিরাআত বলেন। যে দুটি কিরাআত নিয়ে তিনি আলোচনা করেন, তার মধ্যে এটিই তাঁর কাছে বেশি মানানসই, কারণ রায়হান মানে রিযিক, তাঁর এ মতের সঙ্গে এটি মেলে। শস্যের আছে পাতা ও খড়, আবার আছে খাওয়ার দানা। এ বিচার তাঁর নিজের। একই কিরাআতের সহজ ব্যাখ্যা দেন কুরতুবী: আসফ পশুর রিযিক, রায়হান মানুষের রিযিক।"
+          },
+          {
+            "en": "Ibn 'Amir gives the nouns an a-ending: wa-l-habba dha l-'asfi wa-r-rayhana. Al-Qurtubi offers two ways to hear it. They may follow on from the earth in 55:10, or a verb may be understood before them: and He created the grain. On the second, he says, it is good to pause at the end of 55:11 and begin afresh here. Al-Baghawi explains it in a similar way: He created man, and He created these things. All three recitations describe the same field.",
+            "bn": "ইবন আমির বিশেষ্যগুলো পড়েন যবর দিয়ে: ওয়াল হাব্বা যাল আসফি ওয়ার রায়হানা। কুরতুবী এটি বোঝার দুটি পথ দেখান। হয় এরা ৫৫:১০ আয়াতের যমীনের সঙ্গে জুড়ে আছে, নয়তো আগে একটি ক্রিয়া ধরে নিতে হবে: আর তিনি সৃষ্টি করেছেন শস্য। দ্বিতীয় পথে, তিনি বলেন, ৫৫:১১ আয়াতের শেষে থেমে এখান থেকে নতুন করে শুরু করা সুন্দর। বাগাভীর ব্যাখ্যাও কাছাকাছি: তিনি মানুষ সৃষ্টি করেছেন, আর সৃষ্টি করেছেন এসব জিনিস। তিনটি কিরাআতই একই মাঠের কথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Portion for the Animals",
+          "bn": "পশুরও ভাগ আছে"
+        },
+        "p": [
+          {
+            "en": "Why mention the husk at all, when nobody sits down to eat it? Several of the commentators answer with the animals. As-Sa'di says the straw of the threshed stalk benefits livestock and others. The Muyassar reads grain in its husk as provision for you and for your livestock. Al-Baghawi sums up the passage briefly: He mentioned the food of people and of livestock, and then He addressed jinn and mankind.",
+            "bn": "খোসা তো কেউ খেতে বসে না, তাহলে এর নাম নেওয়া কেন? কয়েকজন মুফাসসির উত্তর দেন পশুদের কথা বলে। সা'দী বলেন, মাড়াই করা ডাঁটার খড় গবাদি পশু ও অন্যদের কাজে লাগে। মুয়াসসার খোসাওয়ালা শস্যকে পড়ে তোমাদের ও তোমাদের পশুদের রিযিক হিসেবে। বাগাভী পুরো অংশটা অল্প কথায় গুছিয়ে দেন: তিনি মানুষ ও পশুর খাবারের কথা বললেন, তারপর সম্বোধন করলেন জিন ও মানুষকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an follows the husk further. It protected each grain from insects until the grain was ripe, and then it became fodder. Fodder keeps the animals, and the animals give people milk and carry them and their loads from place to place. So the commentary counts the husk as another bounty beside the grain. What people set aside returns to them by another road, and other creatures have had their share of Allah's provision on the way.",
+            "bn": "মাআরিফুল কুরআন খোসার পিছু পিছু আরও কিছু দূর যায়। দানা পাকা পর্যন্ত খোসা তাকে পোকামাকড় থেকে বাঁচিয়েছে, তারপর নিজে হয়েছে পশুর খাবার। সেই খাবারে পশু বাঁচে। পশু মানুষকে দুধ দেয়, মানুষ আর তার বোঝা এক জায়গা থেকে আরেক জায়গায় বয়ে নেয়। এ তাফসীর তাই শস্যের পাশে খোসাকেও আরেকটি নিয়ামত হিসেবে গোনে। মানুষ যা সরিয়ে রাখে, তা অন্য পথ ঘুরে তার কাছেই ফেরে। মাঝপথে অন্য প্রাণীরাও আল্লাহর রিযিকে নিজেদের ভাগ পেয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Light to Carry, Sweet to Smell",
+          "bn": "বইতে হালকা, ঘ্রাণে মিষ্টি"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. Al-Qurtubi cites one line about children while explaining the word, without a collection or a grading, so it is only mentioned. A general narration in Sahih Muslim (2253), not tied to this verse, does use the word rayhan, which the published English renders as flower: \"Abu Huraira reported Allah's Messenger (ﷺ) as saying: He who is presented with a flower should not reject it, for it is light to carry and pleasant in odour.\"",
+            "bn": "এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। শব্দটা বোঝাতে গিয়ে কুরতুবী সন্তান নিয়ে একটি কথা আনেন, তবে কোন কিতাবের আর কোন মানের তা বলেন না। তাই শুধু উল্লেখটুকুই থাকল। সহীহ মুসলিমে (২২৫৩) একটি সাধারণ হাদীস আছে, এ আয়াতের সঙ্গে বাঁধা নয়, তবে তাতে রায়হান শব্দটিই এসেছে। আবু হুরায়রা (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"যার সামনে রায়হান পেশ করা হয়, সে যেন তা ফিরিয়ে না দেয়। কারণ তা বইতে হালকা, ঘ্রাণে সুন্দর।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "On the reading that takes rayhan as the fragrant plant, the narration is a good companion to the verse. A sprig of it fills no stomach and costs the giver little, and still the Prophet ﷺ asked that it be accepted. As-Sa'di describes the scents Allah has made easy to find on the earth as things that gladden spirits and open hearts. A gift may be small in the hand and still deserve thanks.",
+            "bn": "যাঁরা রায়হান বলতে সুগন্ধি গাছ বোঝেন, তাঁদের পাঠে হাদীসটি আয়াতের সুন্দর সঙ্গী। এর একটা ডালে পেট ভরে না, যে দেয় তারও তেমন খরচ হয় না। তবু নবী ﷺ বলেছেন তা যেন ফেরানো না হয়। যমীনে আল্লাহ যেসব ঘ্রাণ সহজ করে দিয়েছেন, সা'দী সেগুলোর কথা বলেন এভাবে: এতে প্রাণ আনন্দ পায়, মন খুলে যায়। দান হাতে ছোট হলেও শুকরিয়ার যোগ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Plate Is Empty",
+          "bn": "থালা খালি হওয়ার আগে"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection, drawn from the glosses above. Most of us meet grain at the very end of its journey, cooked and on a plate. The verse takes us back to the field, where the same plant is leaf, then stalk, then ear, and where the straw lies beside the harvest. All of it is given. A person could begin with one meal today: name the grain, think of the soil, the water and the workers behind it, and waste as little as possible.",
+            "bn": "এবার আমাদের নিজেদের কিছু ভাবনা, উপরের ব্যাখ্যাগুলো থেকেই নেওয়া। শস্যের সঙ্গে আমাদের বেশির ভাগের দেখা হয় তার যাত্রার একেবারে শেষে, রান্না হয়ে থালায় ওঠার পর। আয়াতটি আমাদের ফিরিয়ে নেয় মাঠে। সেখানে একই গাছ প্রথমে পাতা, তারপর ডাঁটা, তারপর শীষ, আর ফসলের পাশেই পড়ে থাকে খড়। এর সবটুকুই দান। আজ একবেলার খাবার দিয়েই শুরু করা যায়। শস্যটার নাম নিন, ভাবুন এর পেছনের মাটি, পানি আর খেটে খাওয়া মানুষগুলোর কথা, আর যত কম পারেন নষ্ট করুন।"
+          },
+          {
+            "en": "The field also teaches sharing. A general hadith in al-Bukhari (2320), quoted in the reflection on 2:267, counts as charity whatever a bird, a person or an animal eats from what a Muslim has sown. The husk and the scent belong to the same lesson: a crop does good beyond the one who owns it. Then 55:13 puts its question to jinn and mankind. Someone who has just named the bread, the fodder and the fragrance already has the beginning of an honest answer.",
+            "bn": "মাঠ ভাগ করে নিতেও শেখায়। বুখারীতে (২৩২০) একটি সাধারণ হাদীস আছে, ২:২৬৭ আয়াতের আলোচনায় তা উদ্ধৃত হয়েছে। মুসলিম যা বোনে, তা থেকে পাখি, মানুষ বা পশু যা-ই খায়, তা তার জন্য সদকা হিসেবে গণ্য হয়। খোসা আর সুবাসও একই শিক্ষা দেয়: ফসলের উপকার মালিকের ঘরেই আটকে থাকে না। এরপর ৫৫:১৩ জিন ও মানুষের সামনে তার প্রশ্ন রাখে। যে এইমাত্র রুটি, পশুর খাবার আর সুগন্ধের নাম নিল, সৎ উত্তরের শুরুটা তার হাতে এসে গেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "55:13": {
     "sections": [
       {

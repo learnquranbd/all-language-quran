@@ -74243,6 +74243,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold what Allah has given you with steady effort and keep its contents in mind, so that a promise made in fear is still being kept when the fear is gone.",
     "lessonBn": "আল্লাহ যা দিয়েছেন তা লেগে থাকা চেষ্টায় ধরে রাখুন, তাতে কী আছে তা মনে রাখুন, যেন ভয়ের সময় দেওয়া কথা ভয় কেটে যাওয়ার পরেও পালন হতে থাকে।"
+  },
+  "55:12": {
+    "reflectionEn": "The list of what grows in the earth closes with two things: grain in its husk, and rayhan, a word heard as food by some and as fragrance by others. Grain is the plainest of gifts. It is in the bread and the rice, and most days nobody remarks on it. Yet the verse does not stop at the part we eat. It names the husk as well, the part that is threshed away and becomes fodder for animals. Then it ends on something green or sweet to smell. Nothing in the field is too ordinary to count. When I sit down to eat, do I see only a meal, or a field Someone brought up, with a share in it for me and for creatures I never think about?",
+    "reflectionBn": "যমীনে যা জন্মায় তার তালিকা শেষ হচ্ছে দুটি জিনিস দিয়ে। একটি খোসাওয়ালা শস্য, অন্যটি রায়হান। এ শব্দে কেউ শুনেছেন খাবারের কথা, কেউ সুগন্ধের কথা। শস্যের মতো সাদামাটা নিয়ামত আর হয় না। রুটিতে আছে, ভাতে আছে, অথচ বেশির ভাগ দিন এ নিয়ে কেউ একটা কথাও বলে না। আয়াতটি কিন্তু শুধু আমাদের খাওয়ার অংশে থামে না। খোসার নামও নেয়, যা মাড়াইয়ের পর আলাদা হয়ে পশুর খাবার হয়ে যায়। তারপর শেষ করে সবুজ বা সুবাসিত কিছু দিয়ে। মাঠের কোনো কিছুই এত তুচ্ছ নয় যে গোনায় আসবে না। আজ খেতে বসে আমি কী দেখি? শুধু এক বেলার খাবার, নাকি এমন এক মাঠ যা একজন ফলিয়ে দিয়েছেন, যেখানে আমার ভাগ আছে, আর আছে এমন প্রাণীদেরও ভাগ যাদের কথা আমি কখনো ভাবি না?",
+    "pointsEn": [
+      "Which food do I eat so often that I have stopped thanking Allah for it?",
+      "What do I throw away from my kitchen that could still feed a person, an animal or the soil?",
+      "When did a pleasant scent last make me say alhamdulillah?",
+      "Who worked in the field before this grain reached me, and do I treat people like them with respect?",
+      "Is there a small gift I turned down lately because it seemed too slight to matter?"
+    ],
+    "pointsBn": [
+      "কোন খাবারটা এত ঘন ঘন খাই যে তার জন্য আল্লাহর শুকরিয়া আদায় করাই ভুলে গেছি?",
+      "আমার রান্নাঘর থেকে এমন কী ফেলে দিই, যা দিয়ে এখনো কোনো মানুষ, পশু বা মাটির উপকার হতে পারত?",
+      "কোনো সুন্দর ঘ্রাণ পেয়ে শেষ কবে আলহামদুলিল্লাহ বলেছি?",
+      "এই শস্য আমার কাছে পৌঁছানোর আগে মাঠে কারা খেটেছেন? তাঁদের মতো মানুষদের সঙ্গে আমি কি সম্মান দিয়ে কথা বলি?",
+      "সম্প্রতি কোনো ছোট উপহার কি ফিরিয়ে দিয়েছি, কেবল সামান্য মনে হয়েছিল বলে?"
+    ],
+    "lessonEn": "Thank Allah for the plain grain you eat every day, for the husk that feeds His other creatures, and for every sweet scent He did not have to give.",
+    "lessonBn": "রোজকার সাদামাটা শস্যের জন্য আল্লাহর শুকরিয়া আদায় করুন। শুকরিয়া আদায় করুন সেই খোসার জন্য যা তাঁর অন্য সৃষ্টির খাবার, আর প্রতিটি সুঘ্রাণের জন্য, যা না দিলেও তিনি পারতেন।"
   }
 };
 
