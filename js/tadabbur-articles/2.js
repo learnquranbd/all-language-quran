@@ -25607,6 +25607,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:232": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Suitor Among the Suitors",
+          "bn": "এখন সে আর দশজনের মতোই প্রার্থী"
+        },
+        "p": [
+          {
+            "en": "Wa-idha tallaqtumu n-nisa'a fa-balaghna ajalahunna: and when you divorce women and they reach their term. The same words open 2:231, but the moment is later. There the waiting period was only nearly finished, and the husband could still take his wife back; the reflection on 2:231 explains how one verb carries both senses. Here, al-Qurtubi says, reaching the term means its complete end, because starting a marriage afresh can only be imagined once the waiting has run out. Al-Baghawi says it briefly: their waiting period has ended.",
+            "bn": "ওয়া ইযা তাল্লাকতুমুন নিসাআ ফাবালাগনা আজালাহুন্না: তোমরা যখন স্ত্রীদের তালাক দাও আর তারা তাদের মেয়াদে পৌঁছে যায়। ২:২৩১ আয়াতও ঠিক এই কথা দিয়েই শুরু, কিন্তু সময়টা আলাদা। সেখানে ইদ্দত প্রায় শেষ, স্বামী তখনো স্ত্রীকে ফিরিয়ে নিতে পারতেন। একই ক্রিয়া কীভাবে দুই অর্থ বহন করে, সে আলোচনা ২:২৩১ আয়াতের লেখায় আছে। কুরতুবী বলেন, এখানে মেয়াদে পৌঁছানো মানে মেয়াদ পুরোপুরি ফুরিয়ে যাওয়া, কারণ নতুন করে বিয়ের কথা ওঠে ইদ্দত শেষ হওয়ার পরেই। বাগাভীর ব্যাখ্যা ছোট্ট: তাদের ইদ্দত শেষ হয়ে গেছে।"
+          },
+          {
+            "en": "So the old tie is gone. As-Sa'di and the Muyassar place the verse after a divorce short of the third; what follows a third was settled in 2:230. Ad-Dahhak, in at-Tabari, describes where the man now stands: he divorces her once, then stays silent, and becomes one suitor among the suitors. If the two want each other again, it takes a new marriage. And at that point somebody else may be standing in the doorway.",
+            "bn": "পুরোনো বাঁধন তাই আর নেই। সা'দী ও মুয়াসসার আয়াতটিকে রাখেন তৃতীয় তালাকের আগের অবস্থায়। তৃতীয় তালাকের পরে কী হয়, তার ফয়সালা ২:২৩০ আয়াতেই হয়ে গেছে। লোকটি এখন কোথায় দাঁড়িয়ে, তাবারীর বর্ণনায় দাহহাক তা দেখান: সে এক তালাক দেয়, তারপর চুপ করে থাকে, শেষে আর সব প্রার্থীর মধ্যে সেও একজন প্রার্থী। দুজন আবার দুজনকে চাইলে লাগবে নতুন বিয়ে। আর ঠিক তখনই দরজায় এসে দাঁড়াতে পারে অন্য কেউ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Brother Tells It Himself",
+          "bn": "ভাইয়ের নিজের মুখে ঘটনাটা"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari (5130) records from al-Hasan that Ma'qil ibn Yasar (RA) told him the verse came down about his own case. In his words: \"I married my sister to a man and he divorced her, and when her days of 'Idda (three menstrual periods) were over, the man came again and asked for her hand, but I said to him, 'I married her to you and made her your bed (your wife) and favored you with her, but you divorced her. Now you come to ask for her hand again? No, by Allah, she will never go back to you (again)!'\"",
+            "bn": "বুখারী (৫১৩০) হাসানের সূত্রে বর্ণনা করেন, মা'কিল ইবন ইয়াসার (রাঃ) তাঁকে বলেছেন যে আয়াতটি তাঁর ব্যাপারেই নাযিল হয়েছে। তাঁর ভাষায়: \"আমি আমার বোনকে এক লোকের সঙ্গে বিয়ে দিলাম, পরে সে তাকে তালাক দিল। যখন তার ইদ্দতের দিন (তিনটি মাসিক) শেষ হলো, লোকটি আবার এসে তার জন্য প্রস্তাব দিল। আমি তাকে বললাম, 'আমি আপনার সঙ্গে তার বিয়ে দিয়েছি, তাকে আপনার শয্যাসঙ্গিনী (স্ত্রী) করেছি, তাকে দিয়ে আপনাকে সম্মানিত করেছি, অথচ আপনি তাকে তালাক দিলেন। এখন আবার তার জন্য প্রস্তাব নিয়ে এসেছেন? না, আল্লাহর কসম, সে আর কখনো আপনার কাছে ফিরে যাবে না!'"
+          },
+          {
+            "en": "He goes straight on: \"That man was not a bad man and his wife wanted to go back to him. So Allah revealed this Verse: 'Do not prevent them.' (2.232) So I said, 'Now I will do it (let her go back to him), O Allah's Messenger (ﷺ).'\" And the report ends: \"So he married her to him again.\" Notice what the brother chose to keep in. He tells his listeners that the man was decent and that his sister wanted him, the two facts that weigh against his own refusal.",
+            "bn": "এরপরই তিনি বলেন: \"লোকটি মন্দ লোক ছিল না, আর তার স্ত্রীও তার কাছে ফিরে যেতে চাইছিল। তখন আল্লাহ এই আয়াত নাযিল করলেন: 'তাদের বাধা দিয়ো না।' (২.২৩২) আমি বললাম, 'এখন আমি তা করব (তাকে তার কাছে ফিরে যেতে দেব), হে আল্লাহর রাসূল (ﷺ)।\" বর্ণনাটি শেষ হয় এভাবে: \"এরপর তিনি তাকে আবার তার সঙ্গে বিয়ে দিলেন।\" ভাই কোন কথাগুলো বাদ দেননি, খেয়াল করুন। লোকটি ভালো ছিল, বোনও তাকেই চাইছিল। নিজের আপত্তির বিরুদ্ধে যায় এমন দুটি কথাই তিনি শ্রোতাদের জানিয়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Never to Now",
+          "bn": "কখনো না থেকে এখনই"
+        },
+        "p": [
+          {
+            "en": "Another narration in al-Bukhari (5331) shows what lay behind the oath. The man had stayed away while he could still have kept her, and only afterwards came asking; that stung Ma'qil, and he stood between them. When the verse came down, the Messenger of Allah ﷺ called him and recited it to him, and he let go of his hurt pride and yielded to Allah's command. In Abu Dawud (2087), who gives no grading, Ma'qil says he expiated his oath and then married her to the man. What becomes of an oath sworn against something good is the subject of 2:224.",
+            "bn": "কসমটার পেছনে কী ছিল, তা দেখায় বুখারীরই আরেকটি বর্ণনা (৫৩৩১)। লোকটির হাতে যখন স্ত্রীকে রেখে দেওয়ার সুযোগ ছিল, তখন সে দূরে থেকেছে, প্রস্তাব নিয়ে এসেছে তার পরে। কথাটা মা'কিলের গায়ে লেগেছিল, তাই তিনি দুজনের মাঝখানে দাঁড়িয়ে যান। আয়াত নাযিল হলে রাসূলুল্লাহ ﷺ তাঁকে ডেকে তা পড়ে শোনালেন। তিনি আহত আত্মাভিমান ছেড়ে আল্লাহর হুকুমের সামনে নত হলেন। আবু দাউদ (২০৮৭) কোনো মান উল্লেখ না করে যে বর্ণনা এনেছেন, সেখানে মা'কিল বলেন, তিনি কসমের কাফফারা দিয়েছেন, তারপর বোনকে তার সঙ্গে বিয়ে দিয়েছেন। ভালো কাজের বিরুদ্ধে কসম খেলে কী করতে হয়, সে আলোচনা ২:২২৪ আয়াতে।"
+          },
+          {
+            "en": "He should be remembered for the second half of the story. His anger had love in it: he had given a man his own sister and felt the gift thrown back. He had sworn 'never', and the next word he reports of himself is 'now'. The sister is honoured here too. Her wish was heard above the quarrel, and a verse recited until the Last Day took her side.",
+            "bn": "তাঁকে মনে রাখা উচিত ঘটনার দ্বিতীয় অংশটির জন্য। তাঁর রাগের ভেতরে ভালোবাসা ছিল। নিজের বোনকে একজনের হাতে তুলে দিয়েছিলেন, মনে হয়েছিল সেই দান ফিরিয়ে ছুড়ে মারা হলো। কসম করেছিলেন 'কখনো না', আর এরপর তাঁর নিজের মুখে যে কথা পাই তা হলো 'এখন'। বোনের সম্মানও এখানে কম নয়। ঝগড়ার শোরগোল ছাপিয়ে তাঁর ইচ্ছাটাই শোনা হলো, আর কিয়ামত পর্যন্ত পঠিত এক আয়াত তাঁর পক্ষে দাঁড়াল।"
+          },
+          {
+            "en": "The reports differ on names. In at-Tabari, Ibn Jurayj calls the sister Juml and her husband Abu al-Baddah, while Abu Ishaq calls her Fatimah; al-Baghawi has Jamilah. As-Suddi says instead that the verse came down about Jabir ibn 'Abdullah (RA) and a cousin of his, whose former husband wanted her back, and she wanted him. Ibn Kathir judges the first account the sound one. At-Tabari allows that it may be either, and says the verse points to one thing whichever it was: guardians may not harm the women in their care by blocking them from former husbands they wish to marry.",
+            "bn": "নাম নিয়ে বর্ণনাগুলো এক নয়। তাবারীতে ইবন জুরাইজ বোনের নাম বলেন জুমল আর তাঁর স্বামীর নাম আবুল বাদ্দাহ, আবু ইসহাক বলেন ফাতিমা। বাগাভীর কাছে নামটি জামীলা। সুদ্দী অন্য কথা বলেন: আয়াতটি নাযিল হয়েছে জাবির ইবন আবদুল্লাহ (রাঃ) ও তাঁর এক চাচাতো বোনকে নিয়ে। আগের স্বামী তাঁকে ফিরে পেতে চাইছিলেন, তিনিও তা-ই চাইছিলেন। ইবন কাসীরের রায়ে প্রথম বর্ণনাটিই সঠিক। তাবারীর মতে দুটির যেকোনোটি হতে পারে। যা-ই হোক, আয়াতের নির্দেশনা একটাই: নারীরা আগের যে স্বামীকে আবার বিয়ে করতে চান, সেখানে বাধা দিয়ে অভিভাবকেরা তাঁদের কষ্ট দিতে পারবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Told Not to Block?",
+          "bn": "বাধা দিতে মানা কাকে?"
+        },
+        "p": [
+          {
+            "en": "The sentence raises a real question. It begins with husbands, when you divorce women, and without a pause says do not prevent them. Who is being told? At-Tabari, Ibn Kathir, as-Sa'di and the Muyassar read it as the woman's guardians; as-Sa'di says a father or anyone else. Al-Qurtubi and al-Baghawi call this the sounder view, and al-Qurtubi rests it on the occasion. Ibn 'Abbas (RA), in both at-Tabari and Ibn Kathir, describes the same scene: a man divorces once or twice, the waiting ends, both of them want to marry again, and her guardians refuse.",
+            "bn": "বাক্যটি পড়লে সত্যিই একটা প্রশ্ন ওঠে। শুরুটা স্বামীদের নিয়ে: তোমরা যখন স্ত্রীদের তালাক দাও। তারপর না থেমেই বলা হলো, তাদের বাধা দিয়ো না। কাকে বলা হলো? তাবারী, ইবন কাসীর, সা'দী ও মুয়াসসারের মতে নারীর অভিভাবকদের। সা'দী খুলে বলেন, তিনি বাবা হোন বা অন্য কেউ। কুরতুবী ও বাগাভীও এই মতকে বেশি সঠিক বলেন, আর কুরতুবীর ভিত্তি হলো নাযিলের প্রেক্ষাপট। তাবারী ও ইবন কাসীর দুজনের কাছেই ইবন আব্বাস (রাঃ) একই দৃশ্য তুলে ধরেন: লোকটি এক বা দুই তালাক দেয়, ইদ্দত শেষ হয়, দুজনই আবার বিয়ে করতে চায়, আর মেয়ের অভিভাবকেরা রাজি হয় না।"
+          },
+          {
+            "en": "Others said the husbands are still being addressed. Al-Qurtubi and al-Baghawi both report this without naming who held it. As al-Qurtubi explains it, a man must not use his right of return to lengthen her waiting and so keep her from marrying someone else. Ma'arif al-Qur'an includes both, the former husband who feels his honour hurt when she marries another, and the relatives who turn hostile to him after the divorce. In its reading the husbands she may marry can be former ones or new ones.",
+            "bn": "অন্য একদল বলেছেন, কথাটা এখনো স্বামীদেরই বলা হচ্ছে। কুরতুবী ও বাগাভী মতটি আনেন, কিন্তু কার মত তা বলেন না। কুরতুবীর ব্যাখ্যায় এর অর্থ দাঁড়ায়, ফিরিয়ে নেওয়ার অধিকার খাটিয়ে ইদ্দত লম্বা করে কেউ যেন স্ত্রীকে অন্যত্র বিয়ে থেকে আটকে না রাখে। মাআরিফুল কুরআন দুই পক্ষকেই ধরে। এক দিকে সেই সাবেক স্বামী, স্ত্রী অন্য কাউকে বিয়ে করলে যাঁর সম্মানে লাগে। আরেক দিকে সেই আত্মীয়রা, তালাকের পর যাঁরা লোকটির শত্রু হয়ে ওঠেন। এই ব্যাখ্যায় মেয়েটি যাঁকে বিয়ে করবেন, তিনি আগের স্বামীও হতে পারেন, নতুন কেউও হতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb for Something Stuck",
+          "bn": "যে ক্রিয়ায় দম আটকে আসে"
+        },
+        "p": [
+          {
+            "en": "Fa-la ta'duluhunna: then do not hold them back. At-Tabari says the verb's root meaning is tightness, and he lays out its family. Open land is said to be choked with an army when it is too narrow for their number. A woman in labour is described with this verb when the child is caught and cannot come out. An illness is called 'udal when it is too tight to leave room for a cure. Al-Qurtubi quotes al-Khalil and al-Azhari on a hen whose egg has stuck inside her, and explains the command itself as: do not confine them.",
+            "bn": "ফালা তা'দুলূহুন্না: তাহলে তাদের আটকে রেখো না। তাবারী বলেন, এই ক্রিয়ার মূল অর্থ সংকীর্ণতা। তারপর তিনি এর নানা ব্যবহার দেখান। সৈন্য এত বেশি যে খোলা প্রান্তরেও জায়গা হয় না, তখন এই ক্রিয়া আসে। প্রসবের সময় সন্তান আটকে গেলে মায়ের বেলায়ও এই ক্রিয়াই বলা হয়। যে রোগে চিকিৎসার কোনো ফাঁক নেই, তার নাম উদাল। কুরতুবী খলীল ও আযহারীর কথা আনেন সেই মুরগি নিয়ে, যার ডিম পেটেই আটকে গেছে। আর হুকুমটির অর্থ তিনি করেন: তাদের বন্দি করে রেখো না।"
+          },
+          {
+            "en": "The picture is of a life ready to move and held in place. Nobody in Ma'qil's story locks a door. One man will not say yes, and a woman who has already finished one waiting is left in another that has no date. At-Tabari names the wrong being forbidden: pressing on them by refusal, seeking to harm them. The same verb comes in 4:19, about constraining women to get back what they had been given.",
+            "bn": "ছবিটা এমন এক জীবনের, যা সামনে এগোতে তৈরি, অথচ তাকে আটকে রাখা হয়েছে। মা'কিলের ঘটনায় কেউ দরজায় তালা লাগায়নি। শুধু একজন রাজি হচ্ছেন না। আর যে নারী এক অপেক্ষা শেষ করে ফেলেছেন, তাঁকে পড়ে থাকতে হচ্ছে এমন আরেক অপেক্ষায়, যার কোনো শেষ তারিখ নেই। কোন অন্যায়টি নিষেধ করা হচ্ছে, তাবারী তা খুলে বলেন: কষ্ট দেওয়ার উদ্দেশ্যে বাধা দিয়ে তাদের জীবন সংকীর্ণ করে তোলা। একই ক্রিয়া আছে ৪:১৯ আয়াতে, যেখানে নারীকে দেওয়া সম্পদের কিছু ফেরত পেতে তাকে চাপে রাখার কথা এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Her Yes Opens the Door",
+          "bn": "দরজা খোলে তার সম্মতিতে"
+        },
+        "p": [
+          {
+            "en": "Idha taradaw baynahum bi-l-ma'ruf: when they agree between themselves in a way that is right. Everything turns on this clause, and the agreement in it is mutual. Ad-Dahhak, in at-Tabari, puts it from her side: when the woman is content, and wants to go back to her husband by a new marriage. At-Tabari explains the right way as what is lawful, with a new dower and a fresh contract; al-Baghawi says a lawful contract and a permissible dower. As-Sa'di also makes her consent part of the case: her husband wants to marry her, and she is pleased with that.",
+            "bn": "ইযা তারাদাও বাইনাহুম বিল মা'রূফ: যখন তারা নিজেদের মধ্যে সঠিক পন্থায় রাজি হয়। সবকিছু ঘুরছে এই কথাটিকে ঘিরে, আর এ রাজি হওয়া দুই তরফের। তাবারীতে দাহহাক কথাটা বলেন মেয়েটির দিক থেকে: যখন সে সন্তুষ্ট, আর নতুন বিয়ের মাধ্যমে স্বামীর কাছে ফিরতে চায়। সঠিক পন্থা বলতে তাবারী বোঝেন যা হালাল, সঙ্গে নতুন মোহর ও নতুন আকদ। বাগাভী বলেন, হালাল আকদ ও বৈধ মোহর। সা'দীর বর্ণনাতেও মেয়েটির সম্মতি শর্তের ভেতরেই আছে: স্বামী তাকে বিয়ে করতে চায়, আর সেও তাতে খুশি।"
+          },
+          {
+            "en": "Her agreement protects her in both directions. Ma'arif al-Qur'an draws from these words that a sane adult woman cannot be given in marriage without her permission, and that a missing agreement, or compulsion from any side, is a valid reason for people to stop a marriage. It warns as well that forcing someone into a marriage she did not choose ends in lasting hostility. So the verse cannot be turned into pressure. It speaks of a woman who wants to go back. It does not ask anyone who was hurt in a marriage to return to it.",
+            "bn": "এই সম্মতি তাকে দুই দিক থেকেই আগলে রাখে। মাআরিফুল কুরআন এখান থেকে বোঝে, সুস্থ মস্তিষ্কের সাবালিকা নারীকে তার অনুমতি ছাড়া বিয়ে দেওয়া যায় না। দুজনের সম্মতি না থাকলে, কিংবা কোনো দিক থেকে জবরদস্তি থাকলে, বিয়ে ঠেকানোর ন্যায্য কারণও মানুষের হাতে থাকে। সেখানে আরও সতর্ক করা হয়েছে, অপছন্দের বিয়েতে কাউকে বাধ্য করলে তার ফল হয় লাগাতার শত্রুতা। কাজেই আয়াতটিকে চাপ দেওয়ার হাতিয়ার বানানো যায় না। এখানে কথা হচ্ছে এমন নারীর, যিনি নিজেই ফিরতে চান। সংসারে যিনি আঘাত পেয়েছেন, তাঁকে সেখানে ফিরে যেতে আয়াতটি বলে না।"
+          },
+          {
+            "en": "Does the verse show that her marriage needs a guardian? At-Tabari, Ibn Kathir, al-Baghawi, al-Qurtubi and as-Sa'di say yes, several of them reasoning that nobody would be forbidden to block what was never in his hands. At-Tirmidhi, who records Ma'qil's account (2981) and grades it hasan sahih, draws the same point, and adds that it is with the women's consent. Al-Qurtubi also reports that the followers of Abu Hanifah argued the other way from this verse, since it attributes the marrying to the women themselves. Ibn Kathir notes that scholars dispute the matter. No ruling is given here; a real case belongs with a qualified scholar.",
+            "bn": "তাহলে কি আয়াতটি দেখায় যে নারীর বিয়েতে অভিভাবক লাগবেই? তাবারী, ইবন কাসীর, বাগাভী, কুরতুবী ও সা'দী বলেন, হ্যাঁ। তাঁদের কয়েকজনের যুক্তি: যা কখনো কারও হাতেই ছিল না, তা আটকাতে তাকে নিষেধ করা হতো না। তিরমিযী মা'কিলের বর্ণনাটি এনে (২৯৮১) একে হাসান সহীহ বলেছেন। তিনিও একই কথা বোঝেন, সঙ্গে যোগ করেন: তা হবে নারীদের সম্মতিতে। কুরতুবী এও জানান, আবু হানীফার অনুসারীরা এ আয়াত থেকেই উল্টো যুক্তি দিয়েছেন, কারণ বিয়ে করার কাজটি এখানে নারীদেরই বলা হয়েছে। ইবন কাসীর বলেন, বিষয়টি নিয়ে আলেমদের মধ্যে মতভেদ আছে। এই লেখা কোনো ফতোয়া দিচ্ছে না। বাস্তব ঘটনা হলে যোগ্য আলেমের কাছে যেতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cleaner Than a Grudge",
+          "bn": "মনের ক্ষোভ ধুয়ে যায় যেখানে"
+        },
+        "p": [
+          {
+            "en": "Dhalika yu'azu bihi man kana minkum yu'minu bi-llahi wa-l-yawmi l-akhir: that is counsel for whoever among you believes in Allah and the Last Day. A family's refusal can look like a private matter. The verse carries it to the Day of Judgement. At-Tabari explains the purpose: that he be mindful of Allah and not wrong her by harming her and keeping her from a man she is content to marry. As-Sa'di says that such a person's own faith holds him back from blocking her. Ibn Kathir says he obeys it, takes it to heart and is moved by it.",
+            "bn": "যালিকা ইউ'আযু বিহী মান কানা মিনকুম ইউ'মিনু বিল্লাহি ওয়াল ইয়াওমিল আখির: তোমাদের মধ্যে যে আল্লাহ ও শেষ দিনে ঈমান রাখে, এ উপদেশ তাকেই দেওয়া হচ্ছে। পরিবারের আপত্তি ঘরোয়া ব্যাপার বলেই মনে হয়। আয়াতটি তাকে নিয়ে যায় বিচার দিবস পর্যন্ত। তাবারী উদ্দেশ্যটা বুঝিয়ে দেন: সে যেন আল্লাহকে ভয় করে, মেয়েটিকে কষ্ট দিয়ে আর তার পছন্দের মানুষকে বিয়ে করতে না দিয়ে তার উপর জুলুম না করে। সা'দীর ভাষায়, এমন মানুষের ঈমানই তাকে বাধা দেওয়া থেকে ফিরিয়ে রাখে। ইবন কাসীর বলেন, সে তা মেনে চলে, তা থেকে উপদেশ নেয়, আর তাতে তার মন নড়ে ওঠে।"
+          },
+          {
+            "en": "Dhalikum azka lakum wa-athar: that is better for you and purer. A hurt guardian feels that refusing is the clean thing to do. As-Sa'di describes his reasoning: he supposes that not giving her in marriage is the right and fitting course, an answer to the first divorce. Allah says the reverse. Ibn Kathir explains it as following Allah's law in returning the women to their husbands and giving up wounded pride over it, which is purer for your hearts. The Muyassar speaks of more growth and purity for their honour, and of greater benefit and reward.",
+            "bn": "যালিকুম আযকা লাকুম ওয়া আতহার: এটাই তোমাদের জন্য উত্তম ও বেশি পবিত্র। আহত অভিভাবকের মনে হয়, না বলে দেওয়াটাই পরিচ্ছন্ন কাজ। সা'দী তার যুক্তিটা তুলে ধরেন: সে ভাবে, বিয়ে না দেওয়াই ঠিক ও মানানসই, প্রথম তালাকের উপযুক্ত জবাব। আল্লাহ বলছেন ঠিক উল্টো কথা। ইবন কাসীর ব্যাখ্যা করেন: নারীদের স্বামীর কাছে ফিরিয়ে দেওয়ার ব্যাপারে আল্লাহর বিধান মেনে চলা আর এ নিয়ে আহত অহংকার ছেড়ে দেওয়া তোমাদের অন্তরের জন্য বেশি পবিত্র। মুয়াসসার বলে, এতে তাদের সম্মান বাড়ে ও বেশি পবিত্র থাকে, আর উপকার ও সওয়াবও বেশি।"
+          },
+          {
+            "en": "At-Tabari and al-Baghawi look into the hearts of everyone involved. Where two people still love each other, the bond may draw them past what Allah has made lawful for them. The family, for its part, may begin to suspect them of something they are innocent of, and al-Baghawi says the suspecting would be the family's sin. A lawful marriage removes both dangers. It is worth noticing what this grants. The love between a divorced couple is not mocked here, or treated as something shameful. It is taken seriously enough to be given a lawful road.",
+            "bn": "তাবারী ও বাগাভী তাকান সংশ্লিষ্ট সবার মনের ভেতরে। দুজন মানুষ যদি এখনো একে অন্যকে ভালোবাসে, সেই টান তাদের আল্লাহর হালাল করা সীমার বাইরে নিয়ে যেতে পারে। পরিবারও তাদের এমন কিছু নিয়ে সন্দেহ করতে শুরু করতে পারে, যা তারা করেইনি। বাগাভী বলেন, এই সন্দেহের গুনাহ পড়বে পরিবারের ঘাড়ে। হালাল বিয়ে দুটি বিপদই দূর করে দেয়। এখানে যে জিনিসটা মেনে নেওয়া হলো, সেটাও লক্ষ করার মতো। তালাকের পরেও দুজনের মনে যে ভালোবাসা রয়ে গেছে, তা নিয়ে এখানে কোনো উপহাস নেই, লজ্জা দেওয়াও নেই। তাকে এতটা গুরুত্ব দেওয়া হয়েছে যে তার জন্য হালাল পথ খুলে দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Family Cannot See",
+          "bn": "পরিবার যা দেখতে পায় না"
+        },
+        "p": [
+          {
+            "en": "Wallahu ya'lamu wa-antum la ta'lamun: Allah knows, and you do not know. The same words close 2:216. At-Tabari ties them to this scene: Allah knows the love and longing in the heart of the man who asks and the woman who is asked for, and the guardians do not. Ibn Kathir widens it to the good in what He commands and forbids. As-Sa'di speaks to the guardian who is convinced that refusing is best: obey the One who knows your good, wants it for you, is able to bring it about, and eases it by ways you know and ways you do not.",
+            "bn": "ওয়াল্লাহু ইয়া'লামু ওয়া আনতুম লা তা'লামূন: আল্লাহ জানেন, তোমরা জানো না। ২:২১৬ আয়াতও শেষ হয়েছে এই একই কথায়। তাবারী কথাটিকে এই দৃশ্যের সঙ্গে জুড়ে দেন। যে প্রস্তাব দিচ্ছে আর যাকে দেওয়া হচ্ছে, দুজনের মনের ভালোবাসা ও টান আল্লাহ জানেন, অভিভাবকেরা জানেন না। ইবন কাসীর অর্থটা আরও ছড়িয়ে দেন: তাঁর আদেশ ও নিষেধের মধ্যে যে কল্যাণ আছে, তা তিনি জানেন। যে অভিভাবক নিশ্চিত যে না বলাই ভালো, সা'দী তাকে বলেন, তাঁর হুকুম মানো, যিনি তোমাদের কল্যাণ জানেন, তা চান, তা দিতে পারেন, আর তা সহজ করে দেন তোমাদের জানা পথে ও অজানা পথে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an names what still makes families hold a divorced woman back: keeping up honour, or the hope of money. A parent's honest worry, gently spoken, is something else. This needs saying plainly too: the verse describes people who blocked a marriage that both sides wanted, and licenses nothing against any living person or community. It excuses no low opinion of a Companion who obeyed, no pushing a woman back to a home where she was harmed, no gossip about a couple who married again. Where someone else's lawful good has to pass through my hands, let it pass.",
+            "bn": "কোন ভাবনা আজও পরিবারকে দিয়ে তালাকপ্রাপ্তা নারীকে আটকে রাখায়, মাআরিফুল কুরআন তা বলে দেয়: মান-সম্মান ধরে রাখার চিন্তা, নয়তো টাকার আশা। মা-বাবার সত্যিকারের দুশ্চিন্তা নরম করে জানানো আলাদা ব্যাপার। আরেকটা কথাও সোজাসুজি বলা দরকার। আয়াতটি এমন মানুষদের কথা বলে, যারা দুই পক্ষের চাওয়া একটি বিয়েতে বাধা দিয়েছিল। আজকের কোনো মানুষ বা সমাজের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। যে সাহাবী হুকুম মেনে নিয়েছেন, তাঁকে ছোট করে দেখা চলে না। যে ঘরে নারী নির্যাতিত হয়েছেন, সেখানে তাঁকে ঠেলে পাঠানোও চলে না, আবার বিয়ে করা দম্পতিকে নিয়ে গল্প করাও না। অন্যের হালাল কল্যাণ যদি আমার হাত হয়ে যেতে হয়, আমি যেন তা যেতে দিই।"
+          }
+        ]
+      }
+    ]
+  },
   "2:233": {
     "sections": [
       {

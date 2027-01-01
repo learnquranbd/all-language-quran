@@ -73563,6 +73563,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take your repentance and your charity straight to Allah: He alone accepts the one and receives the other, so do not wait for people's approval, and never think a small gift is lost.",
     "lessonBn": "তওবা আর সদকা সোজা আল্লাহর কাছে নিয়ে যান। কবুল করেন একমাত্র তিনিই, তাই মানুষের অনুমোদনের অপেক্ষায় থাকবেন না, আর ছোট দানকে কখনো বৃথা ভাববেন না।"
+  },
+  "2:232": {
+    "reflectionEn": "The divorce is over, the waiting is over, and something unexpected happens: they want each other back. The man asks again, and she would say yes. But someone in the family is still hurt, and he stands in the doorway. You had your chance, he says, and it sounds like honour. The verse asks him to step aside. What the two have agreed on, in a right and lawful way, is not his to choke. Her wish counts here, both ways: nobody may block the marriage she wants, and nothing here pushes her into one she does not want. I may never guard such a door. But I do hold other people's choices sometimes, and my own hurt can easily dress itself up as concern.",
+    "reflectionBn": "তালাক হয়ে গেছে, ইদ্দতও শেষ। তারপর এমন কিছু ঘটে যা কেউ ভাবেনি: দুজনই আবার দুজনকে চায়। লোকটি নতুন করে প্রস্তাব পাঠায়, মেয়েটিও রাজি। কিন্তু পরিবারের একজনের মনের ক্ষত এখনো শুকায়নি। সে দরজা আগলে দাঁড়ায়। বলে, সুযোগ তো একবার পেয়েছিলে। শুনতে কথাটা আত্মসম্মানের মতোই লাগে। আয়াতটি তাকে সরে দাঁড়াতে বলে। দুজন যা ঠিক করেছে ন্যায্য ও হালাল পথে, তার গলা চেপে ধরার অধিকার তার নেই। মেয়েটির ইচ্ছার দাম এখানে দুই দিকেই। সে যে বিয়ে চায় তা কেউ আটকাতে পারে না, আর যা সে চায় না তার দিকে এ আয়াত তাকে ঠেলেও দেয় না। এমন দরজায় আমাকে হয়তো কখনো দাঁড়াতে হবে না। তবু অন্যের সিদ্ধান্ত কখনো কখনো আমার হাতেও এসে পড়ে। আর আমি জানি, নিজের কষ্ট কত সহজে অন্যের জন্য চিন্তার পোশাক পরে নেয়।",
+    "pointsEn": [
+      "Whose decision am I holding up right now, and have I asked them what they want?",
+      "When I last said no for someone else's good, how much of it was really my own hurt?",
+      "Is there a person I have decided never to give a second chance, though those closest to the matter have forgiven them?",
+      "Have I ever sworn or announced something in anger and then defended it only because I had said it aloud?",
+      "Has anyone in my family been pressed towards a marriage, or away from one, without being properly heard?"
+    ],
+    "pointsBn": [
+      "এ মুহূর্তে কার সিদ্ধান্ত আমি আটকে রেখেছি? সে নিজে কী চায়, তা কি জিজ্ঞেস করেছি?",
+      "শেষবার যখন কারও ভালোর কথা বলে না করেছি, তার কতটা আসলে ছিল আমার নিজের কষ্ট?",
+      "এমন কেউ কি আছে যাকে আমি আর কখনো সুযোগ দেব না বলে ঠিক করেছি, অথচ যাদের ব্যাপার তারা তাকে ক্ষমা করে দিয়েছে?",
+      "রাগের মাথায় কসম খেয়ে বা ঘোষণা দিয়ে পরে কি কখনো তা আঁকড়ে থেকেছি শুধু এ জন্য যে মুখ দিয়ে বলে ফেলেছি?",
+      "আমার পরিবারে কি কাউকে ভালো করে না শুনেই বিয়ের দিকে ঠেলা হয়েছে, কিংবা বিয়ে থেকে সরানো হয়েছে?"
+    ],
+    "lessonEn": "Do not let your own hurt stand between two people and the good they have lawfully agreed on; step aside, and trust that Allah knows what you cannot see.",
+    "lessonBn": "দুজন মানুষ হালাল পথে যে কল্যাণে একমত হয়েছে, নিজের কষ্টকে তার মাঝখানে দাঁড়াতে দেবেন না। সরে দাঁড়ান, আর ভরসা রাখুন, আপনি যা দেখেন না আল্লাহ তা জানেন।"
   }
 };
 
