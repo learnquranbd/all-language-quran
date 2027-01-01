@@ -295,6 +295,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "31:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Best Speech and Its Rival",
+          "bn": "সেরা বাণীর পাশে আরেক কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-mina n-nasi man yashtari lahwa l-hadith: and among the people is one who buys the amusement of speech. The surah has just described the doers of good, for whom the wise Book is guidance and mercy (31:3), and the reflection on 31:4 looks at their prayer, their giving and their certainty. Now comes a second portrait. Here is someone with the same Book within hearing, who goes looking for other words. As-Sa'di calls him deprived and left without help before he even explains what the man buys.",
+            "bn": "ওয়া মিনান নাসি মাই ইয়াশতারী লাহওয়াল হাদীস: মানুষের মধ্যে এমন লোকও আছে, যে মন ভোলানো কথা কেনে। সূরাটি একটু আগেই সৎকর্মশীলদের কথা বলেছে, যাদের জন্য হিকমতভরা কিতাব হিদায়াত ও রহমত (৩১:৩)। তাদের নামাজ, দান ও দৃঢ় বিশ্বাসের কথা আছে ৩১:৪ আয়াতের আলোচনায়। এবার আসছে দ্বিতীয় ছবি। একই কিতাব এ লোকেরও কানের নাগালে, অথচ সে খুঁজতে বেরোয় অন্য কথা। সে কী কেনে তা ব্যাখ্যা করার আগেই সা'দী তাকে বলেন বঞ্চিত ও সাহায্যহারা।"
+          },
+          {
+            "en": "Ibn Kathir reads the two portraits as a contrast. The happy are guided by the Book of Allah and benefit from hearing it, and he quotes 39:23, which calls the Qur'an ahsan al-hadith, the best speech. The wretched turn away from that benefit and give their ears to instruments and singing. The word hadith, speech, stands in both verses, once with best and once with amusement. As-Sa'di puts the exchange in a single line: this kind of person buys the amusement of speech in place of the guidance of speech.",
+            "bn": "ইবন কাসীর ছবি দুটিকে মুখোমুখি রেখে পড়েন। সৌভাগ্যবানরা আল্লাহর কিতাব থেকে পথ পায়, তা শুনে উপকৃত হয়। এখানে তিনি ৩৯:২৩ আয়াত আনেন, যেখানে কুরআনকে বলা হয়েছে আহসানাল হাদীস, সবচেয়ে সুন্দর বাণী। দুর্ভাগারা সেই উপকার থেকে মুখ ফেরায়, কান পাতে বাদ্যযন্ত্র আর গানে। হাদীস মানে কথা, শব্দটি দুই আয়াতেই আছে। এক জায়গায় তার সঙ্গে ‘সবচেয়ে সুন্দর’, আরেক জায়গায় ‘মন ভোলানো’। সা'দী অদলবদলটা এক বাক্যে বলেন: এ ধরনের মানুষ কথার হিদায়াত ছেড়ে কথার তামাশা কেনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Paid in Coin or in Liking",
+          "bn": "দাম টাকায়, নাকি ভালো লাগায়"
+        },
+        "p": [
+          {
+            "en": "Yashtari means he buys. At-Tabari records two explanations of it. For some, this is buying in the ordinary sense, with a price. For others it means choosing the amusement of speech and liking it. Qatada says so with an oath: by Allah, he may not spend any money on it, but his buying it is his liking it. Matar says the same more briefly. At-Tabari himself prefers the first view, because a purchase with a price is the more apparent of the two meanings.",
+            "bn": "ইয়াশতারী মানে সে কেনে। তাবারী এর দুটি ব্যাখ্যা তুলে ধরেন। কারও মতে এ হলো সাধারণ অর্থের কেনা, দাম দিয়ে। অন্যদের মতে এর অর্থ মন ভোলানো কথা বেছে নেওয়া আর পছন্দ করা। কাতাদা কসম করে বলেন: আল্লাহর কসম, হয়তো সে এতে কোনো টাকাই খরচ করে না, তার পছন্দ করাটাই তার কেনা। মাতার একই কথা আরও ছোট করে বলেন। তাবারী নিজে প্রথম মতটিকে এগিয়ে রাখেন, কারণ দুই অর্থের মধ্যে দাম দিয়ে কেনাটাই বেশি স্পষ্ট।"
+          },
+          {
+            "en": "Al-Qurtubi records a group who take the buying here as borrowed language. He quotes Ibn 'Atiyya, who compares it with 2:16, where people buy error with guidance: they take the one in exchange for the other and choose it. As-Sa'di brings the two senses together. The man chooses this talk and wants it, he says, with the wanting of someone who pays the price of a thing. Qatada names the loss: it is error enough for a person to choose false talk over true talk, and what harms over what benefits.",
+            "bn": "কুরতুবী একদলের মত আনেন, যাঁদের কাছে এখানে কেনা শব্দটি রূপক। তিনি ইবন আতিয়্যার কথা তুলে ধরেন, যিনি একে মেলান ২:১৬ আয়াতের সঙ্গে। সেখানে মানুষ হিদায়াতের বদলে গোমরাহি কেনে, মানে একটা দিয়ে আরেকটা নেয় আর সেটাকেই বেছে নেয়। সা'দী দুই অর্থকে এক জায়গায় আনেন। তিনি বলেন, লোকটা এ কথা বেছে নেয় আর তা চায় সেই মানুষের আগ্রহে, যে কোনো জিনিসের দাম দেয়। ক্ষতিটা কোথায়, কাতাদা বলে দেন: সত্য কথার উপর মিথ্যা কথাকে, আর উপকারের উপর ক্ষতিকে বেছে নেওয়াই একজন মানুষের গোমরাহির জন্য যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Singing, Said Under Oath",
+          "bn": "কসম করে বলা: গান"
+        },
+        "p": [
+          {
+            "en": "What, then, is lahw al-hadith? The commentators hand down several answers, and the first is singing. At-Tabari relates from Abu s-Sahba' al-Bakri that 'Abdullah ibn Mas'ud (RA) was asked about this verse and said: singing, by the One besides whom there is no god. He repeated it three times. At-Tabari relates it also from Ibn 'Abbas (RA), in some reports as singing and things like it, from Jabir (RA) as singing and listening to it, and from 'Ikrima. Ibn Kathir's list adds Sa'id ibn Jubayr, Makhul and others.",
+            "bn": "তাহলে লাহওয়াল হাদীস কী? তাফসীরকারেরা কয়েকটি উত্তর পৌঁছে দিয়েছেন, প্রথমটি গান। তাবারী আবুস সাহবা আল-বাকরীর সূত্রে বর্ণনা করেন, আবদুল্লাহ ইবন মাসউদ (রাঃ)-কে এ আয়াত সম্পর্কে জিজ্ঞেস করা হলে তিনি বলেন: গান, সেই সত্তার কসম যিনি ছাড়া কোনো ইলাহ নেই। কথাটা তিনি তিনবার বলেন। তাবারী একই মত আনেন ইবন আব্বাস (রাঃ) থেকে, কোনো কোনো বর্ণনায় ‘গান ও এ জাতীয় জিনিস’ শব্দে। জাবির (রাঃ) থেকে আনেন ‘গান ও তা শোনা’, আর আনেন ইকরিমা থেকে। ইবন কাসীরের তালিকায় আরও আছেন সাঈদ ইবন জুবাইর, মাকহুল ও অন্যরা।"
+          },
+          {
+            "en": "Mujahid stands here too, though some of his reports reach wider: singing, listening to it, and every amusement. Ibn Kathir has from al-Hasan al-Basri that the verse came down about singing and wind instruments. Al-Qurtubi calls this answer the best of what has been said on the verse, citing a narration raised to the Prophet ﷺ and the words of Companions and Successors. He then goes on at length into legal rulings on singing, and Ma'arif al-Qur'an does likewise with games and music. Such rulings belong to the books of law and to scholars. This article gives none, and it takes no side among the answers.",
+            "bn": "মুজাহিদও এ দলে আছেন, তবে তাঁর কোনো কোনো বর্ণনা আরও ছড়ানো: গান, তা শোনা, আর সব রকম তামাশা। ইবন কাসীর হাসান বসরী থেকে আনেন, আয়াতটি নাযিল হয়েছে গান ও বাঁশি-জাতীয় বাদ্য নিয়ে। কুরতুবীর মতে এ আয়াত নিয়ে যা বলা হয়েছে, তার মধ্যে এ উত্তরই সেরা। দলিল হিসেবে তিনি আনেন নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা, আর সাহাবী ও তাবেয়ীদের কথা। এরপর তিনি গানের শরয়ি বিধান নিয়ে লম্বা আলোচনা করেন। মাআরিফুল কুরআনও খেলাধুলা ও সঙ্গীত নিয়ে তেমন আলোচনা করে। সেসব বিধানের জায়গা ফিকহের কিতাব, আর তা বলার লোক আলিমগণ। এ লেখা কোনো বিধান দেয় না, উত্তরগুলোর কোনো পক্ষও নেয় না।"
+          },
+          {
+            "en": "The narration al-Qurtubi cites, which several of these commentaries carry, comes from Abu Umama (RA) and connects the verse with singing women. At-Tirmidhi records it twice. At 3195 he calls it gharib and says that 'Ali ibn Yazid, a narrator in its chain, is held to be weak; at 1282 he notes that some scholars have weakened him. So it is only mentioned here, and nothing in this article is built on it. Of the narrations on this verse raised to the Prophet ﷺ, this article quotes none.",
+            "bn": "কুরতুবীর আনা সেই বর্ণনাটি আবু উমামা (রাঃ) থেকে, এসব তাফসীরের কয়েকটিতেই তা আছে। তাতে আয়াতটিকে গায়িকা নারীদের সঙ্গে যুক্ত করা হয়েছে। তিরমিযী এটি দুবার এনেছেন। ৩১৯৫ নম্বরে তিনি একে গরীব বলেন, আর জানান যে এর এক বর্ণনাকারী আলী ইবন ইয়াযীদকে দুর্বল ধরা হয়। ১২৮২ নম্বরেও তিনি জানান, কিছু আলিম তাঁকে দুর্বল বলেছেন। তাই এখানে শুধু উল্লেখ থাকল, এর উপর কিছু দাঁড় করানো হয়নি। এ আয়াত নিয়ে নবী ﷺ পর্যন্ত পৌঁছানো কোনো বর্ণনাই এ লেখায় উদ্ধৃত হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tales, a Drum, or Shirk",
+          "bn": "কাহিনি, ঢোল, নাকি শিরক"
+        },
+        "p": [
+          {
+            "en": "A second answer is talk itself. Al-Qurtubi says some took the phrase as the stories with which people of falsehood and play amuse themselves. Another group, he says, held that the verse came down about the talk of Quraysh, who made the matter of Islam a diversion and waded into falsehood. A third answer is narrow: at-Tabari has from Mujahid, through Ibn Jurayj, that the amusement is the drum. A fourth concerns belief itself. Ad-Dahhak says it means shirk, associating partners with Allah, and al-Qurtubi reports from al-Hasan that it is disbelief and shirk.",
+            "bn": "দ্বিতীয় উত্তর হলো কথাবার্তাই। কুরতুবী বলেন, কেউ কেউ এর অর্থ করেছেন সেসব গল্প, যা নিয়ে বাতিল আর খেলতামাশার লোকেরা মেতে থাকে। আরেক দলের মতে আয়াতটি নাযিল হয়েছে কুরাইশের কথাবার্তা নিয়ে, যারা ইসলামের বিষয়কে মজার খোরাক বানিয়েছিল আর বাতিলে ডুবে থাকত। তৃতীয় উত্তরটি ছোট গণ্ডির: তাবারী ইবন জুরাইজের সূত্রে মুজাহিদ থেকে আনেন, এ তামাশা হলো ঢোল। চতুর্থটি খোদ বিশ্বাস নিয়ে। দাহহাক বলেন, এর অর্থ শিরক, আল্লাহর সঙ্গে কাউকে শরীক করা। কুরতুবীও হাসান থেকে বর্ণনা করেন, এ হলো কুফর ও শিরক।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, reads the verse in the light of 31:7, where the man turns away in pride as if he had not heard. These are people of disbelief, he says, and the people of Islam are not like that. Some were telling the believers that the verse was about them, and he answers that it is not so. For him the phrase means the false talk those disbelievers used to babble in. His answer is worth remembering, because such a verse is easily aimed at a neighbour.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ আয়াতটি পড়েন ৩১:৭ আয়াতের আলোয়, যেখানে লোকটা অহংকারে মুখ ফিরিয়ে নেয়, যেন শোনেইনি। তিনি বলেন, এরা কুফরের লোক, ইসলামের অনুসারীরা এমন নয়। কেউ কেউ মুমিনদের বলত, আয়াতটা তোমাদের নিয়েই। তাঁর জবাব: ব্যাপারটা তা নয়। তাঁর কাছে এ কথার অর্থ সেই বাতিল কথাবার্তা, যা নিয়ে ওই কাফেররা বকবক করত। জবাবটা মনে রাখার মতো, কারণ এমন আয়াত সহজেই পাশের মানুষটার দিকে তাক করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left as Wide as It Stands",
+          "bn": "যত ব্যাপক, তত ব্যাপকই থাক"
+        },
+        "p": [
+          {
+            "en": "Having set out the answers, at-Tabari does not choose one against the rest. What is right, he says, is that the phrase means all talk that distracts from the path of Allah, of the kind that Allah or His Messenger forbade people to listen to. His reason is the wording. Allah spoke generally when He said lahw al-hadith and did not mark off one part from another, so it stays general until something shows it to be particular. Singing and shirk, he adds, are both part of it.",
+            "bn": "উত্তরগুলো সাজিয়ে তাবারী একটাকে বাকিগুলোর বিপরীতে বেছে নেন না। তাঁর মতে সঠিক কথা এই: এখানে উদ্দেশ্য আল্লাহর পথ থেকে ভুলিয়ে রাখা সব কথা, যা শুনতে আল্লাহ বা তাঁর রাসূল নিষেধ করেছেন। তাঁর যুক্তি আয়াতের শব্দ। আল্লাহ ‘লাহওয়াল হাদীস’ বলেছেন ব্যাপকভাবে, কোনো অংশকে আলাদা করেননি। তাই নির্দিষ্ট হওয়ার প্রমাণ না আসা পর্যন্ত কথাটা ব্যাপকই থাকবে। তিনি যোগ করেন, গান আর শিরক দুটোই এর ভেতরে পড়ে।"
+          },
+          {
+            "en": "Others define it by its effect as well. Al-Muyassar says it is everything that distracts from obeying Allah and bars from what pleases Him. As-Sa'di speaks of talk that distracts hearts and keeps them from the noblest thing they could seek. His list runs from words that make disbelief and sin attractive, through false argument against the truth, backbiting, tale-bearing, lies and insults, to singing and instruments, and to chatter of no use in religion or in worldly life. Ma'arif ascribes the general sense to most Companions, Successors and commentators, and counts music within it.",
+            "bn": "অন্যরাও ফল দেখে এর পরিচয় দেন। মুয়াসসার বলে, যা কিছু আল্লাহর আনুগত্য থেকে ভুলিয়ে রাখে আর তাঁর সন্তুষ্টি থেকে আটকায়, তার সবই এটা। সা'দী বলেন সেই কথার কথা, যা অন্তরকে ভুলিয়ে রাখে আর তার সবচেয়ে মহৎ চাওয়া থেকে দূরে সরায়। তাঁর তালিকা লম্বা: কুফর ও গুনাহকে লোভনীয় করে তোলা কথা, সত্যের বিরুদ্ধে মিথ্যা তর্ক, গীবত, চোগলখুরি, মিথ্যা, গালিগালাজ, গান ও বাদ্য, আর দ্বীন-দুনিয়া কোথাও কাজে না লাগা গালগল্প। মাআরিফের মতে অধিকাংশ সাহাবী, তাবেয়ী ও তাফসীরকার এই ব্যাপক অর্থই নিয়েছেন, সঙ্গীতও এর মধ্যে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Trader With Other Stories",
+          "bn": "অন্য গল্পের সওদাগর"
+        },
+        "p": [
+          {
+            "en": "Some reports put a man behind the verse. Al-Baghawi gives one from al-Kalbi and Muqatil. An-Nadr ibn al-Harith used to trade, and he would come to al-Hira, buy tales of the non-Arabs and tell them to Quraysh: Muhammad tells you of 'Ad and Thamud, and I tell you of Rustam, Isfandiyar and the Persian kings. They found his talk charming and left off listening to the Qur'an. The reflection on 31:7 tells how Ma'arif reports this, and the other report, of a singing slave woman. Al-Qurtubi brings in both with the words it is said.",
+            "bn": "কিছু বর্ণনা আয়াতের পেছনে একজন মানুষকে দাঁড় করায়। বাগাভী কালবী ও মুকাতিল থেকে একটি আনেন। নাদর ইবনুল হারিস ব্যবসা করত। সে হীরায় গিয়ে অনারবদের কাহিনি কিনত, আর কুরাইশকে শোনাত: মুহাম্মাদ তোমাদের আদ ও সামূদের কথা বলে, আমি বলি রুস্তম, ইসফানদিয়ার আর পারস্যের রাজাদের কথা। তার গল্প তাদের মজার লাগত, কুরআন শোনা তারা ছেড়ে দিত। মাআরিফ এ বর্ণনা কীভাবে এনেছে, আর এক গায়িকা দাসীর অন্য বর্ণনাটি, দুটোই আছে ৩১:৭ আয়াতের আলোচনায়। কুরতুবী দুটোই আনেন ‘বলা হয়’ বলে।"
+          },
+          {
+            "en": "At-Tabari's report from Ibn 'Abbas gives no name, only a man of Quraysh who bought a singing slave woman, and the verse says only someone among the people. So this needs saying plainly. The verse describes what this buyer did with speech and with the path of Allah. It licenses nothing against any living person or community: not against anyone said to share the man's family or tribe, not against Persians, not against singers, storytellers or traders, and not against a neighbour whose pastimes we dislike. Nobody may take it as a label to fix on someone else.",
+            "bn": "তাবারীর আনা ইবন আব্বাসের বর্ণনায় কোনো নাম নেই, আছে শুধু কুরাইশের এক লোক, যে এক গায়িকা দাসী কিনেছিল। আর আয়াত বলে শুধু ‘মানুষের মধ্যে কেউ’। তাই কথাটা সোজাসুজি বলা দরকার। এই ক্রেতা কথা নিয়ে আর আল্লাহর পথ নিয়ে কী করেছিল, আয়াত তারই বর্ণনা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। লোকটির পরিবার বা গোত্রের বলে পরিচিত কারও বিরুদ্ধে নয়, পারস্যের মানুষের বিরুদ্ধে নয়, গায়ক, গল্পকার বা ব্যবসায়ীর বিরুদ্ধে নয়, এমনকি যে প্রতিবেশীর শখ আমাদের ভালো লাগে না, তার বিরুদ্ধেও নয়। একে তকমা বানিয়ে অন্যের গায়ে সেঁটে দেওয়ার অধিকার কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Turn Others, or Himself",
+          "bn": "অন্যকে সরাতে, নাকি নিজেকে"
+        },
+        "p": [
+          {
+            "en": "Li-yudilla 'an sabili llah: to lead astray from the path of Allah. At-Tabari explains that the buyer means to bar people from the religion of Allah and obedience to Him, and from what brings them near to Him, such as reciting the Qur'an and remembering Him. Al-Qurtubi mentions that al-Bukhari placed this verse in a chapter heading which says every amusement is vain when it occupies a person from obeying Allah. That condition, when it occupies, is taken from this very clause, al-Qurtubi says. Ma'arif likewise does not count as lahw the recreation that eases tiredness, stays within limits and leaves duties undisturbed.",
+            "bn": "লিইউদিল্লা আন সাবীলিল্লাহ: আল্লাহর পথ থেকে বিপথে নেওয়ার জন্য। তাবারীর ব্যাখ্যায় ক্রেতার উদ্দেশ্য বাধা দেওয়া। আল্লাহর দ্বীন ও আনুগত্য থেকে, আর যা তাঁর কাছে নিয়ে যায়, যেমন কুরআন পড়া ও তাঁর জিকির, তা থেকে। কুরতুবী জানান, বুখারী এ আয়াতটি রেখেছেন একটি অধ্যায়ের শিরোনামে। সেখানে বলা হয়েছে, সব তামাশাই বাতিল, যখন তা মানুষকে আল্লাহর আনুগত্য থেকে সরিয়ে ব্যস্ত রাখে। কুরতুবী বলেন, ‘যখন ব্যস্ত রাখে’ শর্তটা নেওয়া হয়েছে আয়াতের ঠিক এই অংশ থেকেই। মাআরিফও এমন বিনোদনকে এ তামাশার (লাহও) মধ্যে গোনে না, যা ক্লান্তি দূর করে, সীমার ভেতরে থাকে আর জরুরি দায়িত্বে ব্যাঘাত ঘটায় না।"
+          },
+          {
+            "en": "The verb is recited in two ways, as it is in 14:30. Most read li-yudilla, to lead others off the path, and al-Qurtubi remarks that whoever leads another astray has gone astray himself. The reciters Ibn Kathir and Abu 'Amr, among others, read li-yadilla, that he himself may stray. Ibn Kathir the commentator, a different man, explains the first as acting to oppose Islam and its people. With the second, he says, the clause may state the outcome, where the buying ends up, or give the reason within Allah's decree.",
+            "bn": "ক্রিয়াটি দুইভাবে পড়া হয়, যেমন ১৪:৩০ আয়াতে। অধিকাংশ কারী পড়েন লিইউদিল্লা, অর্থাৎ অন্যকে পথ থেকে সরাতে। কুরতুবীর মন্তব্য, যে অন্যকে পথভ্রষ্ট করে, সে নিজেও পথভ্রষ্ট হয়েছে। কারী ইবন কাসীর, আবু আমর ও আরও কয়েকজন পড়েন লিইয়াদিল্লা, অর্থাৎ সে নিজেই পথ হারাবে। তাফসীরকার ইবন কাসীর আলাদা মানুষ। তিনি প্রথম পাঠের ব্যাখ্যা করেন, লোকটা এ কাজ করে ইসলাম ও মুসলিমদের বিরোধিতায়। দ্বিতীয় পাঠে তাঁর মতে এ অংশ পরিণাম জানাতে পারে, মানে কেনাকাটার শেষ কোথায়, কিংবা আল্লাহর ফয়সালার ভেতরের কারণ জানাতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Price He Never Read",
+          "bn": "যে দাম সে পড়েও দেখেনি"
+        },
+        "p": [
+          {
+            "en": "Bi-ghayri 'ilm: without knowledge. At-Tabari explains that the man bought the amusement of speech in ignorance of what it would bring him with Allah in the end, its burden and its sin. Al-Baghawi says simply that he does it out of ignorance. On this reading it is the buyer himself who does not know. He can say what the tale cost him in the market and how well it went down with his listeners. What he has not understood is the part of the price that falls due later.",
+            "bn": "বিগাইরি ইলম: জ্ঞান ছাড়া। তাবারীর ব্যাখ্যায়, এ কেনার পরিণামে আল্লাহর কাছে তার জন্য কী বোঝা আর কী গুনাহ জমা হচ্ছে, লোকটা তা না জেনেই মন ভোলানো কথা কিনেছে। বাগাভী এক কথায় বলেন, সে এ কাজ করে অজ্ঞতা থেকে। এ পাঠে যে জানে না, সে হলো ক্রেতা নিজে। বাজারে গল্পটার দাম কত পড়েছে, শ্রোতারা কতটা মজা পেয়েছে, তা সে বলতে পারে। দামের যে অংশটা পরে দিতে হবে, শুধু সেটাই সে বোঝেনি।"
+          },
+          {
+            "en": "As-Sa'di looks at the listener too. The man strayed first and then led others, since misleading grows out of being misled. He praises what is false, runs down the truth and mocks it, and so deceives someone without knowledge, who cannot tell what he is being handed. The words without knowledge also stand in 16:25, and the reflection there asks whose knowledge was missing. A general narration in Muslim (2674), which no commentary read here attaches to this verse, says that whoever calls to error carries a sin like that of those who follow. The reflection on 16:88 quotes it.",
+            "bn": "সা'দী শ্রোতার দিকেও তাকান। লোকটা আগে নিজে পথ হারিয়েছে, তারপর অন্যকে সরিয়েছে, কারণ পথভ্রষ্ট করা আসে পথভ্রষ্ট হওয়া থেকেই। সে বাতিলের গুণ গায়, সত্যের দোষ ধরে, তা নিয়ে ঠাট্টা করে। এভাবে সে ঠকায় এমন মানুষকে, যার জ্ঞান নেই, হাতে কী তুলে দেওয়া হচ্ছে সে ধরতে পারে না। ‘জ্ঞান ছাড়া’ কথাটা ১৬:২৫ আয়াতেও আছে, কার জ্ঞান ছিল না সে প্রশ্ন সেখানকার আলোচনায় তোলা হয়েছে। মুসলিমের একটি সাধারণ হাদীসে (২৬৭৪) আছে, যে গোমরাহির দিকে ডাকে, অনুসারীদের মতো গুনাহ তার উপরও পড়ে। এখানে পড়া কোনো তাফসীর হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি। ১৬:৮৮ আয়াতের আলোচনায় তা উদ্ধৃত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ridicule, and What We Hand Over",
+          "bn": "উপহাস, আর আমরা যা দিয়ে দিই"
+        },
+        "p": [
+          {
+            "en": "Wa-yattakhidhaha huzuwa: and to take it in ridicule. Take what? Mujahid says the path of Allah; Qatada, the verses of the Book. At-Tabari finds the path likelier, since it stands nearer in the sentence, and calls the other view not far from right. Ibn Kathir also prefers Mujahid's. Al-Baghawi and al-Muyassar say the verses, and al-Qurtubi allows both. The one buyer now becomes ula'ika, those, and theirs is a punishment at-Tabari describes as abasing and disgracing. The reflection on 31:7 sets this ending beside the painful punishment named there.",
+            "bn": "ওয়া ইয়াত্তাখিযাহা হুযুওয়া: আর তা নিয়ে উপহাস করার জন্য। কী নিয়ে? মুজাহিদ বলেন, আল্লাহর পথ নিয়ে। কাতাদা বলেন, কিতাবের আয়াত নিয়ে। তাবারীর কাছে পথ হওয়াটাই বেশি মানানসই, কারণ বাক্যে সেটাই কাছে আছে, তবে অন্য মতটাও তাঁর কাছে সঠিক থেকে দূরে নয়। ইবন কাসীরও মুজাহিদের মত এগিয়ে রাখেন। বাগাভী ও মুয়াসসার বলেন আয়াত, কুরতুবী দুটোরই সুযোগ রাখেন। এতক্ষণের একজন ক্রেতা এবার হয়ে যায় উলাইকা, ‘ওরা’। তাদের শাস্তিকে তাবারী বলেন লাঞ্ছনা ও অপমানের। ৩১:৭ আয়াতের আলোচনায় এ সমাপ্তি সেখানকার যন্ত্রণাদায়ক শাস্তির পাশে রাখা আছে।"
+          },
+          {
+            "en": "Few of us will ever buy a story to keep people from the Qur'an. But Qatada's remark comes close to home: no money need change hands, because liking is already a kind of paying. What we pay with is attention, and it is spent before we notice. A reader might ask what the last hour of listening left behind, and where it would take a friend who knew less. Later the surah lets us hear talk of another kind, a father teaching his son (31:13 and 31:16 to 31:19), and that too is there for anyone who will listen.",
+            "bn": "মানুষকে কুরআন থেকে দূরে রাখতে গল্প কিনবে, আমাদের মধ্যে এমন লোক কমই আছে। তবু কাতাদার কথাটা গায়ে লাগে: টাকার লেনদেন লাগে না, ভালো লাগাটাই একরকম দাম দেওয়া। আমরা দাম দিই মনোযোগ দিয়ে, আর টের পাওয়ার আগেই তা খরচ হয়ে যায়। পাঠক নিজেকে জিজ্ঞেস করতে পারেন, শেষ এক ঘণ্টা যা শুনলাম তা মনে কী রেখে গেল? যে বন্ধু আমার চেয়ে কম জানে, তাকে তা কোথায় নিয়ে যেত? এ সূরা একটু পরে আরেক রকম কথা শোনায়, এক বাবা তাঁর ছেলেকে শেখাচ্ছেন (৩১:১৩, আর ৩১:১৬ থেকে ৩১:১৯)। যে কান পাতবে, সে কথাও তার জন্যই আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "31:7": {
     "sections": [
       {

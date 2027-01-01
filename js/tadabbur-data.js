@@ -72203,6 +72203,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah does not hold a slip of the tongue against you, but He does weigh what your heart meant: so mean what you swear, and swear little.",
     "lessonBn": "মুখ ফসকে বেরিয়ে যাওয়া কসমের জন্য আল্লাহ পাকড়াও করেন না, তবে অন্তর যা চেয়েছে তার হিসাব নেন। তাই কসম কম করুন, আর করলে মন থেকে করুন।"
+  },
+  "31:6": {
+    "reflectionEn": "Someone goes shopping, and what he brings home is talk. It is pleasant, and costs more than he thinks. The verse does not stop at the purchase. It says what the purchase is for: to lead people away from the path of Allah, without knowledge, and to laugh at that path. I may never have spent a coin on such a thing. But I pay daily with the hours I listen and the attention I hand over. What comes back for it? Some talk leaves me rested and ready to pray. Some leaves the Qur'an sounding dull by comparison. And what I enjoy I pass on, so my choice is rarely mine alone. Before I share the next thing, I can ask where it will take whoever hears it.",
+    "reflectionBn": "একজন কেনাকাটায় বেরিয়েছে, আর ঘরে ফিরেছে কথা কিনে। শুনতে মজার, কিন্তু দাম যে কত, সে তা জানে না। আয়াত কেনার কথা বলেই থেমে যায় না। কেন কেনা, সেটাও বলে দেয়: না জেনে মানুষকে আল্লাহর পথ থেকে সরানো, আর সেই পথ নিয়ে হাসাহাসি করা। এমন জিনিসে আমি হয়তো এক পয়সাও খরচ করিনি। তবু দাম আমি রোজই দিই, শোনার সময়টুকু দিয়ে, মনোযোগ দিয়ে। বদলে কী পাই? কিছু কথা শুনে মন হালকা হয়, নামাজে দাঁড়াতে ভালো লাগে। আবার কিছু কথার পরে কুরআন শুনতে পানসে লাগে। আর যা আমার ভালো লাগে, তা আমি অন্যকেও দিই। তাই আমার পছন্দ খুব কমই একা আমার থাকে। পরের জিনিসটা শেয়ার করার আগে একবার ভাবতে পারি, যে শুনবে তাকে এটা কোন দিকে নিয়ে যাবে।",
+    "pointsEn": [
+      "What got the best hour of my attention yesterday, and what did it give me in return?",
+      "Is there something I listen to that makes the Qur'an feel heavier or duller when I come back to it?",
+      "What did I last pass on to others, and did I know enough about it to answer for where it leads?",
+      "Have I ever laughed along when something of Allah's path was being made into a joke?",
+      "Do I use this verse to look at my own habits, or to point at someone else's?"
+    ],
+    "pointsBn": [
+      "গতকাল আমার মনোযোগের সেরা সময়টা কী পেয়েছে, আর বদলে আমাকে কী দিয়েছে?",
+      "আমি কি এমন কিছু শুনি, যার পরে কুরআনের কাছে ফিরলে তা ভারী বা পানসে লাগে?",
+      "শেষবার অন্যদের কাছে কী পৌঁছে দিয়েছি? তা মানুষকে কোথায় নিয়ে যায়, তার জবাব দেওয়ার মতো জ্ঞান কি আমার ছিল?",
+      "আল্লাহর পথের কোনো বিষয় নিয়ে যখন ঠাট্টা চলছিল, আমি কি কখনো সেই হাসিতে যোগ দিয়েছি?",
+      "এ আয়াত দিয়ে আমি কি নিজের অভ্যাস দেখি, নাকি অন্যের দিকে আঙুল তুলি?"
+    ],
+    "lessonEn": "Your attention is a price you pay: do not spend it on talk that draws you, or those who listen to you, away from the path of Allah.",
+    "lessonBn": "মনোযোগও একরকম দাম। যে কথা আপনাকে বা আপনার শ্রোতাদের আল্লাহর পথ থেকে সরিয়ে নেয়, তার পেছনে এ দাম খরচ করবেন না।"
   }
 };
 
