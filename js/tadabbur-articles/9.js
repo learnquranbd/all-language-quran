@@ -2415,6 +2415,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "News After a Ranking",
+          "bn": "মর্যাদার রায়ের পরে সুখবর"
+        },
+        "p": [
+          {
+            "en": "Yubashshiruhum rabbuhum bi-rahmatin minhu wa ridwanin wa jannatin lahum fiha na'imun muqim: their Lord gives them good news of mercy from Him, and approval, and gardens in which there is lasting ease for them. The verse is ten Arabic words long. It opens with one verb and its subject, and all the rest is the news. In 9:19 a comparison was refused, and in 9:20 a rank was declared. Here the people who have just been ranked are simply told what is waiting for them.",
+            "bn": "ইউবাশশিরুহুম রাব্বুহুম বিরাহমাতিম মিনহু ওয়া রিদওয়ানিও ওয়া জান্নাতিল লাহুম ফীহা নাঈমুম মুকীম: তাদের রব তাদের সুখবর দিচ্ছেন নিজের পক্ষ থেকে রহমতের, সন্তুষ্টির, আর এমন বাগানের যেখানে তাদের জন্য আছে স্থায়ী সুখ। আরবিতে আয়াতটি ১০ শব্দের। শুরুতে এক ক্রিয়া আর তার কর্তা, বাকি সবটুকুই খবর। ৯:১৯ আয়াতে একটা তুলনা নাকচ হয়েছিল, ৯:২০ আয়াতে মর্যাদার ঘোষণা এসেছিল। এখানে, যাদের মর্যাদা এইমাত্র জানানো হলো, তাদের শুধু বলা হচ্ছে সামনে কী অপেক্ষা করছে।"
+          },
+          {
+            "en": "Who are they? The verse itself says only them. At-Tabari looks back a line and answers: those who believed, emigrated and strove in the way of Allah. Al-Muyassar says these believers, the emigrants. Ibn Kathir's Arabic commentary under this verse stays with the reports about 9:19, and al-Baghawi quotes the words without explaining them. So what is said here about the three gifts comes mostly from a few short notes, by at-Tabari, al-Qurtubi, as-Sa'di and al-Muyassar.",
+            "bn": "তারা কারা? আয়াতে আছে শুধু 'তাদের'। তাবারী এক লাইন পেছনে তাকিয়ে উত্তর দেন: যারা ঈমান এনেছে, হিজরত করেছে আর আল্লাহর পথে জিহাদ করেছে। মুয়াসসার বলে, এই মুমিন মুহাজিরেরা। এ আয়াতের নিচে ইবন কাসীরের আরবি তাফসীর ৯:১৯ আয়াতের বর্ণনাগুলো নিয়েই থাকে, আর বাগাভী কথাগুলো উদ্ধৃত করেন, ব্যাখ্যা করেন না। তাই তিনটি উপহার নিয়ে এখানে যা বলা হচ্ছে, তার বেশির ভাগ এসেছে কয়েকটি ছোট টীকা থেকে: তাবারী, কুরতুবী, সা'দী আর মুয়াসসার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Lord Brings It Himself",
+          "bn": "খবরটা দিচ্ছেন রব নিজে"
+        },
+        "p": [
+          {
+            "en": "The surah holds other announcements, and it hands them to someone else to deliver. In 9:3 comes the order bashshir, give tidings, of a painful punishment to those who disbelieve. In 9:34 the same order is given about those who hoard gold and silver. In 9:112 it is for the believers, and the good is left unnamed. Our verse has no order in it. Its verb is a statement, yubashshiruhum, and the one who acts is rabbuhum, their Lord. That is an observation from the wording of the surah; none of the commentaries read here makes it.",
+            "bn": "এই সূরায় আরও ঘোষণা আছে, সেগুলো পৌঁছে দেওয়ার ভার দেওয়া হয়েছে অন্যকে। ৯:৩ আয়াতে হুকুম আসে 'বাশশির', সংবাদ দাও: যারা কুফরী করেছে তাদের জন্য যন্ত্রণাদায়ক শাস্তি। ৯:৩৪ আয়াতে একই হুকুম তাদের ব্যাপারে, যারা সোনা-রুপা জমিয়ে রাখে। ৯:১১২ আয়াতে হুকুমটা মুমিনদের জন্য, কী সুখবর তা আর খুলে বলা হয়নি। আমাদের আয়াতে কোনো হুকুম নেই। ইউবাশশিরুহুম কথাটা সরাসরি জানায় যে সুখবর দেওয়া হচ্ছে, আর দিচ্ছেন রাব্বুহুম, তাদের রব। এ কথা সূরার শব্দ মিলিয়ে দেখা থেকে বলা, এখানে পড়া কোনো তাফসীর এটি বলেনি।"
+          },
+          {
+            "en": "Why does He give such news? As-Sa'di answers with a short list: generosity from Him, kindness and goodness towards them, care for them and love of them. There is no word for wages in it. On his reading the telling is already a gift, before anything in the news has been received. The Qur'an speaks this way in 42:23 too, where Allah Himself gives good news to His servants who believe and do righteous deeds.",
+            "bn": "তিনি এমন সুখবর দেন কেন? সা'দীর উত্তর ছোট একটা তালিকা: তাঁর দানশীলতা, তাদের প্রতি তাঁর অনুগ্রহ ও সদাচার, তাদের প্রতি যত্ন আর ভালোবাসা। তালিকায় মজুরির কোনো শব্দ নেই। এভাবে পড়লে খবরে যা আছে তা হাতে আসার আগেই, খবর শোনানোটাই এক উপহার। কুরআন ৪২:২৩ আয়াতেও এভাবে কথা বলে। সেখানে আল্লাহ নিজেই সুখবর দেন তাঁর সেই বান্দাদের, যারা ঈমান আনে ও নেক আমল করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard While Still on Earth",
+          "bn": "দুনিয়াতে থাকতেই শোনা"
+        },
+        "p": [
+          {
+            "en": "When do they hear it? Al-Qurtubi answers briefly: He lets them know in this world what they will have in the next, of abundant reward and lasting ease. On his reading the news is not held back until the gates open. It comes while the road is still being walked. The Qur'an says something near this about the allies of Allah in 10:64: for them are glad tidings in the life of this world and in the Hereafter.",
+            "bn": "খবরটা তারা শোনে কখন? কুরতুবী সংক্ষেপে উত্তর দেন: আখিরাতে তাদের জন্য যে বিপুল সওয়াব আর স্থায়ী সুখ আছে, আল্লাহ তা দুনিয়াতেই তাদের জানিয়ে দেন। তাঁর কথা ধরলে, জান্নাতের দরজা খোলা পর্যন্ত খবরটা আটকে রাখা হয়নি। পথ চলা শেষ হওয়ার আগেই সেটা এসে যায়। আল্লাহর ওলীদের নিয়ে ১০:৬৪ আয়াত কাছাকাছি কথাই বলে: তাদের জন্য সুসংবাদ আছে দুনিয়ার জীবনে, আখিরাতেও।"
+          },
+          {
+            "en": "A general hadith, which none of the commentaries read here attaches to this verse, tells of another hearing. In Sahih Muslim (2684), from 'A'isha (RA), the Prophet ﷺ explains that a believer who is given good news comes to love meeting Allah. In the Arabic that news has three parts, Allah's mercy, His approval and His Garden: the three gifts of our verse, in the same order. The reflection on 56:89 quotes the hadith. In al-Bukhari (6507), 'Ubada ibn as-Samit (RA) narrates it with the news arriving as death approaches. What was heard early may be heard again at the end.",
+            "bn": "একটি সাধারণ হাদীসে আরেকবার শোনার কথা আছে, যদিও এখানে পড়া কোনো তাফসীর হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি। সহীহ মুসলিমে (২৬৮৪) আয়েশা (রাঃ) থেকে এসেছে, নবী ﷺ বুঝিয়ে দেন যে সুখবর পেলে মুমিন আল্লাহর সাক্ষাৎ ভালোবাসতে শুরু করে। আরবিতে সেই সুখবরের তিনটি অংশ: আল্লাহর রহমত, তাঁর সন্তুষ্টি আর তাঁর জান্নাত। আমাদের আয়াতের তিন উপহারও এগুলোই, ক্রমও এক। হাদীসটির ভাষ্য আছে ৫৬:৮৯ আয়াতের আলোচনায়। বুখারীতে (৬৫০৭) উবাদা ইবনুস সামিত (রাঃ)-এর বর্ণনায় খবরটা আসে মৃত্যু কাছে এলে। আগে যা শোনা হয়েছিল, শেষবেলায় তা হয়তো আবার শোনা যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Mercy Covers",
+          "bn": "রহমত কতটা জুড়ে"
+        },
+        "p": [
+          {
+            "en": "Mercy comes first, and it is rahmatin minhu, a mercy from Him. At-Tabari gives it one definite content: the good news that He has had mercy on them and so will not punish them. As-Sa'di gives it two: by it He removed evils from them, and by it He brought them every good. Al-Muyassar names no content, only a size: a wide mercy. For at-Tabari, then, the word is about rescue. For as-Sa'di it is about rescue and arrival together.",
+            "bn": "সবার আগে রহমত, আর তা রাহমাতিম মিনহু, তাঁর নিজের পক্ষ থেকে রহমত। তাবারী এর একটাই নির্দিষ্ট অর্থ দেন: সুখবরটা হলো, তিনি তাদের উপর রহম করেছেন, তাই তাদের শাস্তি দেবেন না। সা'দী দেন দুটি: এই রহমত দিয়ে তিনি তাদের থেকে অনিষ্টগুলো দূর করেছেন, আবার এই রহমত দিয়েই সব কল্যাণ তাদের কাছে পৌঁছে দিয়েছেন। মুয়াসসার ভেতরে কী আছে বলে না, শুধু মাপটা বলে: প্রশস্ত রহমত। তাহলে তাবারীর কাছে শব্দটা রক্ষা পাওয়ার কথা বলে। সা'দীর কাছে রক্ষা পাওয়া আর পৌঁছে যাওয়া, দুটোরই।"
+          },
+          {
+            "en": "The two glosses let the list be heard in two ways. If mercy means being spared, the gifts follow one another: kept from punishment, met with approval, settled in gardens. If mercy already holds every good, the other two are its finest parts, named so that nobody misses them. The commentators do not draw this out; it is a reader's reflection on what they wrote. Either way, these are people who gave up homes and wealth, and the news does not open with what they gave. It opens with mercy.",
+            "bn": "দুই ব্যাখ্যায় তালিকাটা দুভাবে কানে বাজে। রহমত মানে যদি শাস্তি থেকে বেঁচে যাওয়া হয়, তবে উপহারগুলো আসে একটার পর একটা: শাস্তি থেকে রেহাই, তারপর সন্তুষ্টি, তারপর বাগানে ঠাঁই। আর রহমতের ভেতরেই যদি সব কল্যাণ থাকে, তবে বাকি দুটি তারই সেরা অংশ, আলাদা করে বলা হয়েছে যাতে কারও চোখ এড়িয়ে না যায়। তাফসীরকারেরা কথাটা এভাবে টানেননি, এ তাঁদের লেখা পড়ে পাঠকের ভাবনা। যেভাবেই পড়ি, এরা ঘরবাড়ি আর সম্পদ ছেড়ে আসা মানুষ। তবু খবরটা তাদের ত্যাগের হিসাব দিয়ে শুরু হয় না, শুরু হয় রহমত দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Approval With No Anger After",
+          "bn": "যে সন্তুষ্টির পরে রাগ নেই"
+        },
+        "p": [
+          {
+            "en": "Ridwan, al-Qurtubi notes at 3:15, is a noun from rida, being pleased. On our verse at-Tabari gives its cause: He is pleased with them because they obeyed Him and carried out what He had charged them with. As-Sa'di gives its weight and its length: it is the greatest and most splendid bliss of the Garden, and once He settles it on them He is never displeased with them again. Al-Muyassar agrees on the length: an approval with no displeasure after it. At-Tabari looks back to what they did; the other two look ahead.",
+            "bn": "রিদওয়ান শব্দটা এসেছে রিদা থেকে, মানে খুশি হওয়া। কুরতুবী এ কথা বলেছেন ৩:১৫ আয়াতে। আমাদের আয়াতে তাবারী এর কারণ জানান: তারা তাঁর আনুগত্য করেছে, যে দায়িত্ব তিনি দিয়েছিলেন তা পালন করেছে, তাই তিনি তাদের উপর সন্তুষ্ট। সা'দী জানান এর ওজন আর মেয়াদ: জান্নাতের সবচেয়ে বড় ও সবচেয়ে মহান নিয়ামত এটিই, আর একবার তাদের উপর সন্তুষ্টি নামিয়ে দিলে তিনি আর কখনো তাদের উপর নারাজ হবেন না। মেয়াদের ব্যাপারে মুয়াসসারও একমত: এমন সন্তুষ্টি, যার পরে কোনো অসন্তোষ নেই। তাবারী তাকান তাদের পেছনের আমলের দিকে, বাকি দুজন সামনের দিকে।"
+          },
+          {
+            "en": "As-Sa'di's words sit close to a hadith that he does not name here. In Sahih al-Bukhari (6549), from Abu Sa'id al-Khudri (RA), Allah asks the people of Paradise whether they are pleased, and then grants them something better than all they have been given: His approval, with no anger ever after. The wording is in the reflection on 43:68. At-Tabari ends his own note with a report on the same subject that stops at Jabir ibn 'Abdullah (RA); it is only mentioned here.",
+            "bn": "সা'দীর কথাগুলো একটি হাদীসের খুব কাছাকাছি, যদিও এখানে তিনি তার নাম নেননি। সহীহ বুখারীতে (৬৫৪৯) আবু সাঈদ খুদরী (রাঃ) থেকে এসেছে, আল্লাহ জান্নাতবাসীদের জিজ্ঞেস করবেন তারা খুশি কি না। তারপর যা কিছু তারা পেয়েছে তার চেয়েও ভালো কিছু দেবেন: তাঁর সন্তুষ্টি, যার পরে আর কখনো রাগ নেই। ভাষ্যটি আছে ৪৩:৬৮ আয়াতের আলোচনায়। তাবারী নিজের টীকা শেষ করেন একই বিষয়ের একটি বর্ণনা দিয়ে, যা জাবির ইবন আবদুল্লাহ (রাঃ) পর্যন্ত গিয়ে থামে। এখানে শুধু তার উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named Before Any Garden",
+          "bn": "বাগানের আগেই যার নাম"
+        },
+        "p": [
+          {
+            "en": "Look at where approval stands in the list. In 3:15 the gardens come first, then purified spouses, and approval from Allah comes last. In 9:72 gardens and good dwellings come first, and then approval, which that verse calls greater; the reflection on 9:72 is built around that word. Here approval comes second, right after mercy and ahead of the gardens. None of the commentaries read here explains the order, so no reason is claimed for it. It can only be noticed: in this verse nobody hears of a garden before hearing that their Lord is pleased.",
+            "bn": "তালিকায় সন্তুষ্টির জায়গাটা খেয়াল করুন। ৩:১৫ আয়াতে আগে বাগান, তারপর পবিত্র জীবনসঙ্গী, সবার শেষে আল্লাহর সন্তুষ্টি। ৯:৭২ আয়াতে আগে বাগান আর উত্তম বাসগৃহ, তারপর সন্তুষ্টি, যাকে আয়াতটি 'আরও বড়' বলেছে। ৯:৭২ আয়াতের আলোচনা ওই শব্দটি ঘিরেই। এখানে সন্তুষ্টি দ্বিতীয়, রহমতের ঠিক পরে আর বাগানের আগে। এ ক্রমের কারণ এখানে পড়া কোনো তাফসীর বলেনি, তাই কোনো কারণ দাবি করা হচ্ছে না। শুধু এটুকু চোখে পড়ে: এ আয়াতে রব খুশি হয়েছেন, এ কথা শোনার আগে কেউ বাগানের কথা শোনে না।"
+          },
+          {
+            "en": "What the commentators do speak of is its worth, and that holds wherever the word is placed. At-Tabari writes on 3:15 that Allah named His approval among the good things kept with Him because it is the highest station of honour for the people of the Garden. Ibn Kathir writes on 9:72 that Allah's being pleased with them is greater, more splendid and mightier than the bliss they are in. The gardens are a gift. Approval is how the Giver looks upon the receiver.",
+            "bn": "তাফসীরকারেরা যা বলেছেন তা সন্তুষ্টির দাম নিয়ে, আর শব্দটা যেখানেই বসুক সে কথা খাটে। ৩:১৫ আয়াতে তাবারী লেখেন, আল্লাহ তাঁর কাছে থাকা কল্যাণগুলোর মধ্যে নিজের সন্তুষ্টির নাম নিয়েছেন, কারণ জান্নাতবাসীদের সম্মানের সবচেয়ে উঁচু স্তর এটিই। ৯:৭২ আয়াতে ইবন কাসীর লেখেন, তারা যে সুখের মধ্যে আছে, তাদের উপর আল্লাহর সন্তুষ্টি তার চেয়ে বড়, মহান ও বিশাল। বাগান হলো উপহার। আর সন্তুষ্টি হলো, যিনি দিচ্ছেন তিনি গ্রহীতাকে কী চোখে দেখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Soft Living That Stays",
+          "bn": "যে আরাম সরে যায় না"
+        },
+        "p": [
+          {
+            "en": "The third gift has a clause of its own: gardens, lahum fiha na'imun muqim. Al-Qurtubi explains na'im as softness of life and its plenty. At-Tabari explains muqim: it does not pass away or perish, but stays fixed for them always. As-Sa'di fills in the ease: all that souls desire and eyes delight in, of a kind and measure that only Allah knows. His phrase echoes 43:71. That the people themselves will stay there for ever is said in the next verse, 9:22. Here it is the ease that is said to stay.",
+            "bn": "তৃতীয় উপহারের সঙ্গে আলাদা একটা বাক্য জোড়া আছে: এমন বাগান, লাহুম ফীহা নাঈমুম মুকীম। কুরতুবীর ভাষায় নাঈম মানে জীবনের কোমলতা আর স্বাচ্ছন্দ্য। মুকীমের অর্থ তাবারী বলেন: তা শেষ হয় না, নষ্টও হয় না, তাদের জন্য চিরকাল স্থির থাকে। সুখটা কেমন, সা'দী তা বলেন: মন যা চায় আর চোখ যাতে জুড়ায় তার সবই, যার ধরন ও পরিমাণ আল্লাহ ছাড়া কেউ জানে না। তাঁর কথায় ৪৩:৭১ আয়াতের সুর শোনা যায়। মানুষগুলো সেখানে চিরকাল থাকবে, সে কথা আছে পরের আয়াতে, ৯:২২। এখানে বলা হচ্ছে, সুখটা থেকে যাবে।"
+          },
+          {
+            "en": "The pair na'im muqim is found only here in the Qur'an. The same adjective is joined to punishment, 'adhab muqim, in five verses, and one of them, 9:68, is in this surah. The link comes from the Qur'an's own wording and is offered as no more than that. What the word does in our verse is remove the one fault in every comfort we know. Health, a good income, a quiet house: each is enjoyed with some worry about losing it. An ease that is muqim can be enjoyed without that worry.",
+            "bn": "'নাঈম মুকীম' জোড়াটি কুরআনে শুধু এখানেই আছে। একই বিশেষণ শাস্তির সঙ্গে বসেছে পাঁচটি আয়াতে, 'আযাব মুকীম'। তার একটি এই সূরারই ৯:৬৮। মিলটা কুরআনের নিজের শব্দ থেকে দেখা, এর বেশি কোনো দাবি নেই। আমাদের আয়াতে শব্দটা একটা কাজ করে। আমাদের চেনা সব আরামের একটাই খুঁত, সেটা সে মুছে দেয়। সুস্থ শরীর, ভালো আয়, শান্ত একটা ঘর, সবই আমরা ভোগ করি হারানোর খানিকটা ভয় নিয়ে। যে সুখ মুকীম, তাতে সেই ভয় থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Even for Those Who Stayed Home",
+          "bn": "যারা নিজের দেশেই রয়ে গেল"
+        },
+        "p": [
+          {
+            "en": "Is this news only for the first emigrants? The sentence speaks of them, and the honour is theirs. Yet as-Sa'di says on 9:20 that success belongs to whoever has their qualities and takes on their character, which leaves the description open to others. On our verse he adds that the ease includes a hundred degrees, prepared for those who strive in Allah's way, each as far from the next as the sky is from the earth. That is in Sahih al-Bukhari (2790), from Abu Hurayra (RA), and its wording is in the reflection on 4:95.",
+            "bn": "খবরটা কি শুধু প্রথম যুগের মুহাজিরদের জন্য? আয়াতের কথা তাদের নিয়েই, সম্মানও তাদের। তবে ৯:২০ আয়াতে সা'দী বলেন, সফল হয় সে-ই, যার মধ্যে তাদের গুণ আছে, যে তাদের চরিত্র নিজের মধ্যে আনে। তাতে বর্ণনাটা অন্যদের জন্যও খোলা থাকে। আমাদের আয়াতে তিনি যোগ করেন, এই সুখের মধ্যে আছে একশটি স্তর, আল্লাহর পথে যারা জিহাদ করে তাদের জন্য তৈরি। এক স্তর থেকে আরেক স্তরের দূরত্ব আসমান আর জমিনের মতো। কথাটা সহীহ বুখারীতে (২৭৯০) আছে, আবু হুরায়রা (রাঃ) থেকে। ভাষ্যটি আছে ৪:৯৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "That hadith begins with someone else. Whoever believes, prays and fasts Ramadan, the Prophet ﷺ said, will be admitted to the Garden by Allah, whether he strives or stays in the land where he was born. The Companions asked whether they should not tell people this good news, and their verb is the verb of our verse. He then spoke of the hundred degrees, and told them to ask for the highest place, al-Firdaws. Degrees differ, and the Garden is not closed to the one who stayed. It is a general narration, which al-Bukhari does not tie to 9:21.",
+            "bn": "হাদীসটি কিন্তু শুরু হয় অন্য একজনকে দিয়ে। নবী ﷺ বলেছেন, যে ঈমান আনে, নামায পড়ে আর রমযানের রোযা রাখে, আল্লাহ তাকে জান্নাতে নেবেন, সে জিহাদ করুক বা যে দেশে জন্মেছে সেখানেই থেকে যাক। সাহাবীরা জানতে চাইলেন, মানুষকে এই সুখবর দেবেন কি না। তাঁদের মুখের ক্রিয়াটি আমাদের আয়াতেরই ক্রিয়া। তখন তিনি একশ স্তরের কথা বললেন, আর শেখালেন সবচেয়ে উঁচু জায়গা ফিরদাউস চাইতে। স্তরে তফাত আছে, তবে যে রয়ে গেছে তার জন্যও জান্নাত বন্ধ নয়। বর্ণনাটি সাধারণ, বুখারী একে ৯:২১ আয়াতের সঙ্গে জোড়েননি।"
+          },
+          {
+            "en": "One limit should be stated plainly. The verse describes what a group of believers were promised by their Lord. It gives no reader the right to announce Allah's approval for himself, or to deny it to anyone else, and it licenses nothing against any living person or community. The news belongs to the One who gives it. What is left to us is to hope for it, and to take on the qualities it was given for.",
+            "bn": "একটা সীমা সোজা কথায় বলে রাখা দরকার। একদল মুমিনকে তাদের রব কী ওয়াদা দিয়েছেন, আয়াতটি তারই বর্ণনা। এতে কোনো পাঠক নিজের জন্য আল্লাহর সন্তুষ্টি ঘোষণা করার অধিকার পায় না, অন্য কারও বেলায় তা অস্বীকার করারও না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এতে নেই। খবরটা তাঁরই, যিনি তা দেন। আমাদের কাজ সেই আশা রাখা, আর যে গুণের জন্য খবরটা এসেছিল সেগুলো নিজের মধ্যে আনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Pleasure I Work For",
+          "bn": "কার খুশির জন্য আমার খাটুনি"
+        },
+        "p": [
+          {
+            "en": "The root of ridwan, r-d-y, keeps returning in this surah, often about what pleases people. 9:24 speaks of dwellings you are pleased with. 9:38 asks whether you are pleased with the life of this world in place of the Hereafter. 9:62 speaks of men who swear oaths to please you, when Allah and His Messenger ﷺ have more right to be pleased. Set beside these, our verse turns the question round. It is not about what pleases me. It is about Him being pleased. This, too, is a reader's observation from the wording.",
+            "bn": "রিদওয়ানের ধাতু র-দ-ইয়া এই সূরায় বারবার ফিরে আসে, অনেক সময় মানুষের পছন্দের কথায়। ৯:২৪ আয়াতে আছে সেই বাসগৃহের কথা, যা তোমাদের পছন্দ। ৯:৩৮ আয়াত জিজ্ঞেস করে, তোমরা কি আখিরাতের বদলে দুনিয়ার জীবন নিয়েই খুশি? ৯:৬২ আয়াতে কিছু লোক তোমাদের খুশি করতে কসম খায়, অথচ খুশি করার বেশি হকদার আল্লাহ ও তাঁর রাসূল ﷺ। এগুলোর পাশে আমাদের আয়াত প্রশ্নটা ঘুরিয়ে দেয়। আমি কীসে খুশি, কথা তা নিয়ে নয়। কথা হলো, তিনি খুশি কি না। এটিও শব্দ মিলিয়ে পাঠকের দেখা।"
+          },
+          {
+            "en": "There is a small way to practise this. Choose one good deed this week and tell nobody about it, before or after. When praise does come for something else, thank Allah, and ask inwardly whether He was pleased with it. And if someone near you is worn down by trying to do right, let them hear of mercy before they hear advice. That is where this verse begins with people who had given a great deal.",
+            "bn": "এর চর্চা ছোট কিছু দিয়েই হতে পারে। এ সপ্তাহে একটা ভালো কাজ বেছে নিন, আগে-পরে কাউকে কিছু বলবেন না। অন্য কোনো কাজের জন্য প্রশংসা এলে আল্লাহর শোকর করুন, আর মনে মনে জিজ্ঞেস করুন, তিনি কি এতে খুশি হয়েছেন? আর কাছের কেউ যদি ভালো থাকার চেষ্টা করতে করতে ক্লান্ত হয়ে পড়ে, উপদেশের আগে তাকে রহমতের কথা শোনান। যারা অনেক কিছু দিয়ে এসেছিল, তাদের সঙ্গে এই আয়াতও সেখান থেকেই কথা শুরু করেছে।"
+          },
+          {
+            "en": "The verse's own words can be turned into a request, claimed as no more than that and not as a Sunnah du'a: O Allah, give me good news of a mercy from You, of Your approval, and of gardens whose ease does not end. Then a question to keep. If I could hear only one of the three today, which would I ask for first, and does the way I spend my day agree with that answer?",
+            "bn": "আয়াতের শব্দগুলো দিয়েই একটা চাওয়া সাজানো যায়। এর বেশি কোনো দাবি নেই, এটি সুন্নাহর দোয়া নয়: হে আল্লাহ, আমাকে সুখবর দিন আপনার পক্ষ থেকে রহমতের, আপনার সন্তুষ্টির, আর এমন বাগানের যার সুখ ফুরায় না। তারপর একটা প্রশ্ন মনে রেখে দিন। আজ যদি তিনটির মধ্যে একটার খবরই শুনতে পেতাম, আগে কোনটা চাইতাম? আমার দিন যেভাবে কাটে, তার সঙ্গে কি সেই উত্তর মেলে?"
+          }
+        ]
+      }
+    ]
+  },
   "9:23": {
     "sections": [
       {

@@ -77441,6 +77441,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never make a joke of the Day of Account or ask for your due in haste; use the time before it to ask Allah for pardon and for good in both worlds.",
     "lessonBn": "হিসাবের দিন নিয়ে কখনো ঠাট্টা করবেন না, তাড়াহুড়া করে নিজের পাওনাও চাইবেন না। সেদিনের আগের সময়টুকু কাজে লাগান আল্লাহর কাছে ক্ষমা আর দুই জাহানের কল্যাণ চাইতে।"
+  },
+  "9:21": {
+    "reflectionEn": "People had been comparing their services, each sure his own was the greater. The verse before settled who stands higher with Allah. This one turns to those people and gives them news, and the One who brings it is their own Lord. Three things are named: a mercy that comes from Him, His approval, and gardens where the ease never runs out. Before a single tree is mentioned, they hear that He has been merciful to them and that He is pleased. I notice how often I work for a smaller announcement, a word of thanks or a nod from someone I admire. Those words are sweet, and they fade. What would change in my day if His approval were the news I was waiting for?",
+    "reflectionBn": "মানুষ নিজেদের খেদমত নিয়ে তুলনা করছিল, প্রত্যেকে ভাবছিল তারটাই বড়। আল্লাহর কাছে কার মর্যাদা বেশি, আগের আয়াত তা জানিয়ে দিয়েছে। এবার সেই মানুষগুলোর কাছে একটা খবর আসছে, আর খবরটা দিচ্ছেন স্বয়ং তাদের রব। তিনটি জিনিসের নাম শোনা যায়: তাঁর পক্ষ থেকে রহমত, তাঁর সন্তুষ্টি, আর এমন বাগান যার সুখ কখনো ফুরায় না। একটা গাছের কথা ওঠার আগেই তারা শুনছে, রব তাদের উপর রহম করেছেন, তিনি তাদের উপর খুশি। অথচ আমি কত সময় ছোট কোনো ঘোষণার আশায় খাটি। একটু ধন্যবাদ, কিংবা পছন্দের কারও মাথা নেড়ে সায় দেওয়া। কথাগুলো মিষ্টি, আবার মিলিয়েও যায়। আমি যদি তাঁর সন্তুষ্টির খবরটার অপেক্ষায় থাকতাম, আমার দিনটা কোথায় বদলাত?",
+    "pointsEn": [
+      "Whose approval did I work hardest for this week, and how long did the pleasure of getting it last?",
+      "Of the three gifts named here, mercy, approval and gardens, which do I actually ask for, and which do I forget to mention?",
+      "When I do something good and nobody thanks me, what does my disappointment tell me about whom it was for?",
+      "What comfort in my life am I treating as if it will stay, when only the ease of the gardens is promised to last?",
+      "Who around me needs to hear good news about Allah's mercy, and have I been bringing them only warnings?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কার সন্তুষ্টির জন্য আমি সবচেয়ে বেশি খেটেছি? পাওয়ার পর সেই আনন্দ কতক্ষণ টিকেছে?",
+      "রহমত, সন্তুষ্টি আর বাগান, এই তিন উপহারের কোনটা আমি সত্যিই চাই, আর কোনটা চাইতে ভুলে যাই?",
+      "ভালো কিছু করার পর কেউ ধন্যবাদ না দিলে আমার যে মন খারাপ হয়, তা থেকে কী বোঝা যায়? কাজটা আসলে কার জন্য ছিল?",
+      "জীবনের কোন আরামটাকে আমি চিরকালের ধরে বসে আছি, অথচ স্থায়ী সুখের কথা দেওয়া হয়েছে শুধু ওই বাগানের বেলায়?",
+      "আমার আশপাশে কার আজ আল্লাহর রহমতের সুখবর শোনা দরকার? আমি কি তাকে এতদিন শুধু ভয়ের কথাই শুনিয়েছি?"
+    ],
+    "lessonEn": "Let your Lord's approval be the news you work for; people's praise fades, while what He gives with His mercy and approval is a joy that stays.",
+    "lessonBn": "রবের সন্তুষ্টির খবরটাকেই আপনার খাটুনির লক্ষ্য বানান। মানুষের প্রশংসা মিলিয়ে যায়, আর তিনি রহমত ও সন্তুষ্টির সঙ্গে যা দেন, সেই আনন্দ থেকে যায়।"
   }
 };
 
