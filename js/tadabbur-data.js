@@ -79081,6 +79081,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah swore by a parent and a child without naming them; honour the people you came from, and look down on no one for their family or for having no child.",
     "lessonBn": "আল্লাহ এক পিতা আর তার সন্তানের শপথ করেছেন, কারও নাম না বলেই। যাঁদের থেকে এসেছেন তাঁদের সম্মান করুন, আর কারও বংশ দেখে বা সন্তান নেই বলে কাউকে ছোট করবেন না।"
+  },
+  "8:44": {
+    "reflectionEn": "Two armies come face to face, and something happens to their eyes. One man asks his neighbour whether the other side is seventy strong. A hundred, the neighbour thinks. There are about a thousand. Across the field they also see only a handful. So each steps forward, and what Allah had decided comes to pass. I trust my eyes. I look at a task and call it impossible; I look at a person and call them nobody. Both judgements feel like plain fact. This verse tells me that even how large a thing looks to me is in Allah's hands. It recalls one day long ago and sends me to fight no one. It asks me to count honestly, step forward, and leave the outcome with Him.",
+    "reflectionBn": "দুই বাহিনী মুখোমুখি, আর তখন তাদের চোখে কিছু একটা ঘটে। একজন পাশের লোককে জিজ্ঞেস করেন, ওরা কি সত্তর জন? পাশের জনের মনে হয়, একশো। অথচ ওরা প্রায় এক হাজার। মাঠের ওপাশ থেকেও দেখা যাচ্ছে মাত্র অল্প কিছু লোক। তাই দুই পক্ষই এগিয়ে আসে, আর আল্লাহ যা স্থির করেছিলেন তা ঘটে যায়। নিজের চোখের উপর আমার অনেক ভরসা। কোনো কাজ দেখে বলে দিই, অসম্ভব। কোনো মানুষকে দেখে ধরে নিই, এ কেউ না। দুটো রায়ই মনে হয় একেবারে খাঁটি সত্য। এ আয়াত আমাকে জানায়, কোন জিনিস আমার চোখে কত বড় লাগবে, সেটাও আল্লাহর হাতে। আয়াতটি বহু আগের একটি দিনের কথা স্মরণ করায়, কারও সঙ্গে লড়তে পাঠায় না। আমার কাছে চায়, সৎভাবে হিসাব করি, পা বাড়াই, আর ফল তাঁর হাতে ছেড়ে দিই।",
+    "pointsEn": [
+      "What have I been calling impossible only because of how large it looks from where I stand?",
+      "Whom have I judged to be small, and what about them have I never troubled to find out?",
+      "When I feel sure of winning an argument, is that knowledge, or only a pleasant sight?",
+      "Can I remember a time when I was given courage first, and learned only later how hard the thing really was? Did I thank Allah for it?",
+      "Which matter am I still gripping as if its end were mine to decide?"
+    ],
+    "pointsBn": [
+      "কোন কাজকে আমি অসম্ভব বলে চলেছি শুধু এ কারণে যে আমার জায়গা থেকে সেটা অনেক বড় দেখায়?",
+      "কাকে আমি ছোট ভেবে রেখেছি? তার কোন দিকটা জানার কষ্টটুকু কখনো করিনি?",
+      "কোনো তর্কে জিতবই বলে যখন মনে হয়, সেটা কি জেনে মনে হয়, নাকি শুধু দেখতে ভালো লাগছে বলে?",
+      "এমন কোনো সময় কি মনে পড়ে, যখন সাহসটা আগে পেয়েছি, আর কাজটা কত কঠিন ছিল তা জেনেছি পরে? তার জন্য কি আল্লাহর শুকরিয়া করেছি?",
+      "কোন বিষয়টা এখনো এমনভাবে আঁকড়ে আছি, যেন তার শেষটা ঠিক করা আমার কাজ?"
+    ],
+    "lessonEn": "Do not let how large or small a thing looks decide for you; count honestly, take your step, and leave the outcome with Allah, to whom every matter returns.",
+    "lessonBn": "কোন জিনিস কত বড় বা কত ছোট দেখাচ্ছে, তা দিয়ে সিদ্ধান্ত নেবেন না। সৎভাবে হিসাব করুন, নিজের পা বাড়ান, আর ফল ছেড়ে দিন আল্লাহর হাতে, সব বিষয় যাঁর কাছে ফেরে।"
   }
 };
 

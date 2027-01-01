@@ -4879,6 +4879,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "Now With Their Eyes Open",
+          "bn": "এবার খোলা চোখে"
+        },
+        "p": [
+          {
+            "en": "Wa-idh yurikumuhum: and when He showed them to you. 8:43 told of a dream; this verse tells of a sight. Al-Qurtubi marks the change in one line: this was in waking. He adds that if the sleep of 8:43 is read as the eye, a reading weighed in the reflection on that verse, then both verses may speak of waking, the first particular to the Prophet ﷺ and this one for everybody. The pronoun widens too. There the you was singular; here it is plural and takes in the whole company.",
+            "bn": "ওয়া ইয ইউরীকুমূহুম: আর যখন তিনি তাদেরকে তোমাদের দেখালেন। ৮:৪৩ আয়াতে ছিল স্বপ্নের কথা, এ আয়াতে চোখে দেখার কথা। কুরতুবী এক বাক্যে তফাতটা ধরিয়ে দেন: এটি জাগ্রত অবস্থায়। তিনি আরও বলেন, ৮:৪৩ আয়াতের ঘুমকে যদি চোখ অর্থে ধরা হয়, তবে দুই আয়াতই জাগ্রত অবস্থার কথা হতে পারে। তখন প্রথমটি শুধু নবী ﷺ-এর জন্য, আর এটি সবার জন্য। সেই অর্থ নিয়ে আলোচনা আছে ওই আয়াতের লেখায়। সম্বোধনও এখানে বড় হয়েছে। সেখানে কথা হচ্ছিল একজনের সঙ্গে, এখানে গোটা দলের সঙ্গে।"
+          },
+          {
+            "en": "The moment is fixed by the words idhi ltaqaytum, when you met. Muqatil, in al-Baghawi, tells it in order. Before the meeting the Prophet ﷺ saw in his sleep that the enemy were few, and he told his Companions; then, when they met at Badr, Allah made the idolaters few in the believers' eyes. At-Tabari ties both sights to the names that close 8:42. Allah is Hearing, Knowing, when He shows His Prophet the idolaters as few in his sleep, and when He shows them as few to the believers, though their number was great.",
+            "bn": "সময়টা বেঁধে দেয় ইযিলতাকাইতুম কথাটি: যখন তোমরা মুখোমুখি হলে। বাগাভীর তাফসীরে মুকাতিল ঘটনাটা পরপর বলেন। মুখোমুখি হওয়ার আগে নবী ﷺ ঘুমে দেখলেন শত্রু অল্প, আর সাহাবীদের তা জানালেন। তারপর বদরে যখন দেখা হলো, আল্লাহ মুমিনদের চোখে মুশরিকদের অল্প করে দিলেন। তাবারী দুটি দেখাকেই জুড়ে দেন ৮:৪২ আয়াতের শেষের দুই নামের সঙ্গে। আল্লাহ সব শোনেন, সব জানেন, যখন তিনি তাঁর নবীকে ঘুমে মুশরিকদের অল্প দেখান, আর যখন মুমিনদের চোখেও তাদের অল্প দেখান, অথচ তারা সংখ্যায় ছিল অনেক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seventy, or a Hundred?",
+          "bn": "সত্তর, নাকি একশো?"
+        },
+        "p": [
+          {
+            "en": "One man who was there left an account of what it was like. At-Tabari carries it by two chains, both through Abu 'Ubayda, from 'Abdullah, whom al-Baghawi, al-Qurtubi and Ibn Kathir name as Ibn Mas'ud (RA): \"They were made few in our eyes on the day of Badr, until I said to a man beside me: Do you see them as seventy? He said: I see them as a hundred. Then we took one of their men captive and said: How many are they? He said: A thousand\" (our translation).",
+            "bn": "সেখানে থাকা একজন মানুষ জানিয়ে গেছেন ব্যাপারটা কেমন ছিল। তাবারী দুটি সনদে কথাটি আনেন, দুটিই আবু উবায়দার সূত্রে আবদুল্লাহ থেকে। বাগাভী, কুরতুবী ও ইবন কাসীর তাঁর নাম বলেন ইবন মাসউদ (রাঃ): \"বদরের দিন আমাদের চোখে তাদের অল্প করে দেওয়া হয়েছিল। এমনকি আমার পাশের এক লোককে আমি বললাম, তোমার কি মনে হয় ওরা সত্তর জন? তিনি বললেন, আমার মনে হয় একশো। তারপর আমরা তাদের একজনকে বন্দী করে জিজ্ঞেস করলাম, ওরা কত জন? সে বলল, এক হাজার\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "These are a Companion's words about his own day, not a saying of the Prophet ﷺ. Ibn Kathir says that Ibn Abi Hatim and Ibn Jarir, who is at-Tabari, recorded them. At-Tabari adds no grading, and none of the commentaries read here traces them to one of the well-known hadith collections. What stays with a reader is how ordinary it sounds. Two men compare guesses, and both are wrong by hundreds. They learn the number only afterwards, from a captive.",
+            "bn": "এটি নিজের দেখা দিন নিয়ে একজন সাহাবীর কথা, নবী ﷺ-এর বাণী নয়। ইবন কাসীর বলেন, ইবন আবী হাতিম ও ইবন জারীর এটি বর্ণনা করেছেন। ইবন জারীরই তাবারী। তাবারী এর মান নিয়ে কিছু বলেন না। এখানে পড়া কোনো তাফসীরও একে পরিচিত কোনো হাদীস সংকলনের সঙ্গে যুক্ত করে না। পাঠকের মনে যা থেকে যায়, তা হলো কথাগুলোর সাধারণ ভাব। দুজন মানুষ আন্দাজ মিলিয়ে দেখছেন, আর দুজনের ভুলই কয়েকশোর। আসল সংখ্যা তাঁরা জানতে পারেন পরে, এক বন্দীর মুখে।"
+          },
+          {
+            "en": "And how many were they themselves? Al-Bukhari (3956) has a report from al-Bara' (RA), general to that day and not attached to this verse: \"Ibn 'Umar and I were judged too young on the day of Badr. The Emigrants on the day of Badr were sixty-odd, and the Ansar two hundred and forty-odd\" (our translation). It stands in his Sahih, with no separate grading. So a man in a company of about three hundred looked at about a thousand and guessed a hundred.",
+            "bn": "আর তাঁরা নিজেরা ছিলেন কত জন? বুখারীতে (৩৯৫৬) বারা (রাঃ)-এর একটি বর্ণনা আছে। সেটি ওই দিনের সাধারণ বর্ণনা, এ আয়াতের সঙ্গে যুক্ত নয়: \"বদরের দিন আমাকে ও ইবন উমরকে ছোট গণ্য করা হয়েছিল। বদরের দিন মুহাজিররা ছিলেন ষাটের কিছু বেশি, আর আনসাররা দুশো চল্লিশের কিছু বেশি\" (আমাদের অনুবাদ)। হাদীসটি তাঁর সহীহ গ্রন্থেই আছে, আলাদা কোনো মান বলা নেই। অর্থাৎ তিনশোর মতো মানুষের দলের একজন প্রায় এক হাজার লোকের দিকে তাকিয়ে আন্দাজ করলেন একশো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fed on One Camel",
+          "bn": "এক উটের খোরাক"
+        },
+        "p": [
+          {
+            "en": "Wa-yuqallilukum fi a'yunihim: and He made you few in their eyes. What this looked like from the other side comes in a report of as-Suddi, which at-Tabari gives with his chain, ungraded, and al-Baghawi repeats. Some of the idolaters said that the caravan had got away, so they should turn back. Abu Jahl would not hear of it, now that the Prophet ﷺ and his Companions had come out in front of them. They were not to go home, he said, until they had rooted them out.",
+            "bn": "ওয়া ইউকাল্লিলুকুম ফী আ'ইউনিহিম: আর তাদের চোখে তোমাদের অল্প করে দিলেন। ওপাশ থেকে ব্যাপারটা কেমন দেখাচ্ছিল, তা আসে সুদ্দীর এক বর্ণনায়। তাবারী সেটি সনদসহ আনেন, মান নিয়ে কিছু বলেন না। বাগাভীও এটি উল্লেখ করেন। মুশরিকদের কিছু লোক বলল, কাফেলা তো বেরিয়ে গেছে, এবার ফিরে চলো। আবু জাহল মানল না। নবী ﷺ আর তাঁর সাহাবীরা এখন সামনে এসে দাঁড়িয়েছেন, এ সময়ে ফেরা কিসের? তার কথা, এদের শেকড়সুদ্ধ উপড়ে না ফেলে ফেরা চলবে না।"
+          },
+          {
+            "en": "Then comes the order that shows how small the Muslims looked to him. Do not kill them with weapons, he says in at-Tabari's text; seize them and tie them up with ropes. The report explains the tone: he said it out of the power he felt in himself. Al-Baghawi and al-Qurtubi also have him use a phrase for their number, aklat jazur, as many as eat one slaughtered camel. A man who talks of rope before the fighting starts has already counted his prisoners.",
+            "bn": "এরপর সে যে হুকুম দেয়, তাতেই বোঝা যায় মুসলিমরা তার চোখে কত সামান্য ছিল। তাবারীর বর্ণনায় সে বলে, অস্ত্র দিয়ে এদের মেরো না, ধরে ধরে দড়ি দিয়ে বেঁধে ফেলো। কথার সুরটা বর্ণনাতেই খুলে বলা আছে: নিজের ভেতরে যে ক্ষমতা সে টের পাচ্ছিল, সেখান থেকেই এ কথা। বাগাভী ও কুরতুবীর বর্ণনায় সংখ্যা বোঝাতে সে আরেকটি কথাও বলে, আকলাতু জাযূর: একটা জবাই করা উট যত জনে খায়, এরা তত জন। লড়াই শুরুর আগেই যে দড়ির কথা বলে, সে মনে মনে বন্দী গুনে ফেলেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains the phrase. The Arabs of the time judged the size of an army by the animals slaughtered for its meals, and one camel was reckoned enough for a hundred people. So Abu Jahl, it says, was shown the whole Muslim force as a hundred. The two reports meet: a hundred, guesses a man in the Muslim line; a hundred, guesses a leader on the other side. Each had far more than that in front of him.",
+            "bn": "মাআরিফুল কুরআন কথাটা বুঝিয়ে দেয়। তখনকার আরবরা কোনো বাহিনীর আকার আন্দাজ করত তার খাবারের জন্য জবাই করা পশু দেখে। একটা উট ধরা হতো একশো মানুষের জন্য যথেষ্ট। তাই আবু জাহলকে গোটা মুসলিম বাহিনী দেখানো হয়েছিল একশো জন বলে। দুটি বর্ণনা পাশাপাশি রাখলে এক জায়গায় এসে মেলে। মুসলিমদের সারির একজন আন্দাজ করছেন একশো, ওপাশের এক নেতাও আন্দাজ করছে একশো। অথচ দুজনেরই সামনে ছিল এর চেয়ে অনেক বেশি মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lessened, or Few Already?",
+          "bn": "কমানো, নাকি এমনিতেই কম"
+        },
+        "p": [
+          {
+            "en": "The Muslims really were few. What, then, was made few in the other side's eyes? Ma'arif al-Qur'an leaves two possibilities open. It could mean that the disbelievers saw them at their true number, which was small already. Or it could mean that the number they saw was much smaller than the true one, and here it brings Abu Jahl's camel. The verse also changes its wording between the halves. Of the enemy it says, He shows them to you as few; of the believers, in a single verb, He makes you few.",
+            "bn": "মুসলিমরা তো আসলেই অল্প ছিলেন। তাহলে ওপাশের চোখে কমানো হলো কী? মাআরিফুল কুরআন দুটি সম্ভাবনা খোলা রাখে। হতে পারে, কাফিররা তাঁদের আসল সংখ্যাতেই দেখেছিল, আর সেটাই ছিল কম। আবার হতে পারে, তারা দেখেছিল আসলের চেয়েও অনেক কম। এই দ্বিতীয় কথার পক্ষেই আসে আবু জাহলের সেই উটের প্রসঙ্গ। আয়াতের দুই অংশের ভাষাও এক নয়। শত্রুর বেলায় বলা হলো, তিনি তাদের অল্প করে দেখান। মুমিনদের বেলায় একটিমাত্র ক্রিয়া: তিনি তোমাদের অল্প করে দেন।"
+          },
+          {
+            "en": "Was it a false sight, then? None of the commentaries read here calls it a deception. Ibn Kathir counts the first half as part of Allah's lutf, His gentle kindness to the believers. Ma'arif al-Qur'an calls it a marvel of divine power, and learns from it that there are occasions when, by way of miracle, what the eye observes is not how things stand. The verse never says that either army was few. It says where the fewness was: in your eyes, and in their eyes.",
+            "bn": "তবে কি দেখাটা মিথ্যা ছিল? এখানে পড়া কোনো তাফসীর একে ধোঁকা বলে না। ইবন কাসীর প্রথম অংশটিকে গোনেন মুমিনদের প্রতি আল্লাহর লুতফ, অর্থাৎ কোমল অনুগ্রহের মধ্যে। মাআরিফুল কুরআন একে বলে আল্লাহর কুদরতের বিস্ময়। সেখান থেকে তার শিক্ষা: কখনো কখনো মুজিযা হিসেবে এমনও হয় যে চোখ যা দেখে, বাস্তবতা তেমন নয়। আয়াত কোনো বাহিনীকে অল্প বলেনি। অল্পটা কোথায় ছিল, শুধু সেটাই বলেছে: তোমাদের চোখে, আর তাদের চোখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Sight, Two Reasons",
+          "bn": "একই দেখা, দুই কারণ"
+        },
+        "p": [
+          {
+            "en": "Why both ways? Al-Kalbi, in al-Baghawi, gives each side its own reason. The idolaters were made few in the believers' eyes so that the believers would not lose heart, and the believers were made few in the idolaters' eyes so that the idolaters would not run away. As-Sa'di puts both into one sentence. Each group saw the other as few, so that each would step forward.",
+            "bn": "দুই দিকেই কেন? বাগাভীর তাফসীরে কালবী দুই পক্ষের জন্য দুটি কারণ দেন। মুমিনদের চোখে মুশরিকদের অল্প করা হলো, যাতে মুমিনরা সাহস না হারান। আর মুশরিকদের চোখে মুমিনদের অল্প করা হলো, যাতে তারা পালিয়ে না যায়। সা'দী দুটিকে একটি বাক্যে আনেন। প্রতিটি দল অন্যটিকে অল্প দেখল, যাতে দুই দলই এগিয়ে আসে।"
+          },
+          {
+            "en": "At-Tabari and al-Muyassar explain the second half differently. The believers were made to look few so that the other side would leave off preparing for them, and, at-Tabari adds, so that its force would be light upon the believers. In the one reading the idolaters are kept on the field; in the other they stand on it unready. 'Ikrima, in Ibn Kathir, says only that He urged them on against one another.",
+            "bn": "দ্বিতীয় অংশের ব্যাখ্যা তাবারী ও মুয়াসসার দেন অন্যভাবে। মুমিনদের অল্প দেখানো হলো, যাতে ওপক্ষ তাঁদের জন্য প্রস্তুতি নেওয়া ছেড়ে দেয়। তাবারী যোগ করেন, যাতে তাদের শক্তির ধার মুমিনদের উপর হালকা হয়ে আসে। একটি ব্যাখ্যায় মুশরিকদের মাঠে ধরে রাখা হচ্ছে, অন্যটিতে তারা মাঠে আছে অপ্রস্তুত হয়ে। ইবন কাসীরের তাফসীরে ইকরিমার কথাটি ছোট: তিনি তাদের একদলকে অন্য দলের বিরুদ্ধে উৎসাহ দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Few First, Then Many",
+          "bn": "আগে অল্প, পরে অনেক"
+        },
+        "p": [
+          {
+            "en": "3:13 recalls the same day and speaks of seeing twice their number. How do the two verses sit together? Under our verse al-Qurtubi answers by the hour. The fewness belongs to the beginning of the fighting; once it was under way, the Muslims grew great in the idolaters' eyes and became many. Ibn Kathir agrees here. The lessening came when they faced each other. When the fighting closed and Allah supported the believers with a thousand angels, as 8:9 tells, the other army saw them as double. Each verse, he says, is true.",
+            "bn": "৩:১৩ আয়াতও একই দিনের কথা বলে, সেখানে আছে দ্বিগুণ দেখার কথা। দুই আয়াত তবে মেলে কীভাবে? এ আয়াতের আলোচনায় কুরতুবীর উত্তর সময় ধরে। অল্প দেখা ছিল লড়াইয়ের শুরুতে। লড়াই জমে উঠলে মুশরিকদের চোখে মুসলিমরা বড় হয়ে উঠলেন, সংখ্যায় অনেক হয়ে গেলেন। এখানে ইবন কাসীরও একমত। কমানোটা ছিল মুখোমুখি দাঁড়ানোর সময়ে। যখন লড়াই বেধে গেল আর আল্লাহ এক হাজার ফেরেশতা দিয়ে মুমিনদের সাহায্য করলেন, যার কথা ৮:৯ আয়াতে আছে, তখন ওই বাহিনী তাঁদের দেখল দ্বিগুণ। তিনি বলেন, দুটি আয়াতই সত্য।"
+          },
+          {
+            "en": "Under 3:13, however, Ibn Kathir gives the order the other way round: double at first sight, then few when the ranks met. At-Tabari, there, does not accept that the idolaters saw the Muslims doubled, because our verse says that each side was made few in the other's sight. For him it was the Muslims who saw the enemy as double their own number, then fewer still. Two reports from Ibn Mas'ud (RA) are his evidence that their guesses differed at different times. The reflection on 3:13 sets out the readings, and none is chosen here.",
+            "bn": "তবে ৩:১৩ আয়াতের আলোচনায় ইবন কাসীর ক্রমটা বলেন উল্টো করে: প্রথম দেখায় দ্বিগুণ, তারপর সারি মুখোমুখি হলে অল্প। আর তাবারী সেখানে মানেন না যে মুশরিকরা মুসলিমদের দ্বিগুণ দেখেছিল। কারণ আমাদের এ আয়াত বলছে, দুই পক্ষকেই অন্যের চোখে অল্প করা হয়েছিল। তাঁর মতে মুসলিমরাই শত্রুকে নিজেদের দ্বিগুণ দেখেছিলেন, পরে আরও কম। ইবন মাসউদ (রাঃ)-এর দুটি বর্ণনা তাঁর প্রমাণ যে তাঁদের আন্দাজ একেক সময়ে একেক রকম ছিল। মতগুলো একসঙ্গে আছে ৩:১৩ আয়াতের লেখায়। এখানে কোনোটি বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Words, Two Verses Later",
+          "bn": "দুই আয়াত পর একই কথা"
+        },
+        "p": [
+          {
+            "en": "Li-yaqdiya llahu amran kana maf'ula: so that Allah might accomplish a matter that was to be done. 8:42 has the same words. Why again so soon? Al-Qurtubi answers that the first time the matter is the meeting, and the second time it is what followed, the idolaters killed and the religion given might, which completes the favour upon the Muslims. Ma'arif al-Qur'an ties the repetition to the eyes. This marvel was shown so that Allah's will would be carried through to the end, with victory for a side short of numbers and means.",
+            "bn": "লিয়াকদিয়াল্লাহু আমরান কানা মাফঊলা: যাতে আল্লাহ সেই কাজ পূর্ণ করেন, যা হওয়ারই ছিল। ৮:৪২ আয়াতেও হুবহু এই কথা। এত তাড়াতাড়ি আবার কেন? কুরতুবীর উত্তর: প্রথমবার কাজটি হলো মুখোমুখি হওয়া, আর দ্বিতীয়বার তার পরের ঘটনা। মুশরিকরা নিহত হলো, দীন শক্তি পেল, আর এতেই মুসলিমদের উপর নিয়ামত পূর্ণ হলো। মাআরিফুল কুরআন পুনরাবৃত্তিটা জোড়ে চোখের দেখার সঙ্গে। এই বিস্ময় দেখানো হলো, যাতে আল্লাহর ইচ্ছা শেষ পর্যন্ত পূর্ণ হয়, আর লোকবল ও উপকরণে পিছিয়ে থাকা দলটিই বিজয়ী হয়।"
+          },
+          {
+            "en": "What was the matter? For at-Tabari, the fighting Allah decreed between them and the victory He gave the believers. Ibn Ishaq says, in at-Tabari, that He brought them together for war to punish those He willed to punish, and to complete His favour upon those He willed among the people of His care. Al-Baghawi names the raising of Islam and the honouring of its people, and explains maf'ula with one word, ka'inan: something that was coming to be.",
+            "bn": "কাজটা কী ছিল? তাবারীর মতে, তাদের মধ্যে আল্লাহ যে লড়াই ঠিক করেছিলেন, আর মুমিনদের যে বিজয় দিলেন। তাবারীর বর্ণনায় ইবন ইসহাক বলেন, আল্লাহ তাদের যুদ্ধে একত্র করলেন দুটি উদ্দেশ্যে: যাদের শাস্তি দিতে চেয়েছেন তাদের শাস্তি দিতে, আর তাঁর অভিভাবকত্বে থাকা মানুষদের মধ্যে যাদের উপর চেয়েছেন নিয়ামত পূর্ণ করতে। বাগাভী বলেন ইসলামকে উঁচু করা আর তার মানুষদের সম্মানিত করার কথা। মাফঊলা শব্দের ব্যাখ্যা তিনি দেন একটি শব্দে, কাইনান: যা ঘটার ছিল।"
+          },
+          {
+            "en": "As-Sa'di looks further than the day itself. The believers were helped, and the leaders of the other side fell. With those leaders gone, he says, it became easy for the rest to yield afterwards when they were called to Islam. So it was a kindness to those who remained as well, the people whom Allah favoured with Islam. We take from this that the kindness reached people of the side that lost, those who later came to Islam.",
+            "bn": "সা'দী তাকান সেই দিনটিরও পরে। মুমিনরা সাহায্য পেলেন, ওপক্ষের নেতারা মারা পড়ল। তিনি বলেন, এই নেতারা না থাকায় বাকিদের যখন পরে ইসলামের দিকে ডাকা হলো, তখন তাদের মেনে নেওয়া সহজ হয়ে গেল। তাই এটি ছিল বেঁচে থাকা লোকদের প্রতিও অনুগ্রহ, আল্লাহ যাদের ইসলাম দিয়ে ধন্য করেছেন। এ থেকে আমরা বুঝি, অনুগ্রহটি হেরে যাওয়া পক্ষের সেই মানুষদের কাছেও পৌঁছেছে, যাঁরা পরে ইসলামে এসেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Back to Him, Every Matter",
+          "bn": "ফেরা তাঁরই কাছে, সবকিছুর"
+        },
+        "p": [
+          {
+            "en": "Wa-ila llahi turja'u l-umur: and to Allah all matters are returned. At-Tabari looks to the Hereafter, where He will repay people as they deserve, the doer of good for his good and the doer of evil for his evil. As-Sa'di says that all the affairs of creatures go back to Him, that He sets the bad apart from the good, and that He judges with a justice that holds no wrong. The reflection on 3:109 lists the other verses that share this closing.",
+            "bn": "ওয়া ইলাল্লাহি তুরজাউল উমূর: আর সব বিষয় আল্লাহর কাছেই ফেরানো হয়। তাবারী তাকান আখিরাতের দিকে। সেখানে যার যা পাওনা, তিনি তা-ই দেবেন: নেককারকে তার নেকির, মন্দ লোককে তার মন্দের। সা'দী বলেন, সৃষ্টির সব ব্যাপার আল্লাহর কাছে ফেরে। তিনি মন্দকে ভালো থেকে আলাদা করেন, আর বিচার করেন এমন ইনসাফে, যাতে কোনো জুলুম নেই। আর কোন কোন আয়াত এই বাক্যে শেষ হয়, তার তালিকা আছে ৩:১০৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse recalls one battle in the lifetime of the Prophet ﷺ and describes what Allah showed two armies on that day. It is no call to fight anyone, and it licenses nothing against any living person or community. Nobody can claim from it that Allah has made an opponent small before him, or take his own confidence for a sign. At Badr Abu Jahl too was sure of himself. Who will win on some other day is not a thing this verse teaches anyone to predict.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর জীবনের একটি যুদ্ধের কথা স্মরণ করায়, আর সেদিন আল্লাহ দুই বাহিনীকে কী দেখিয়েছিলেন তা জানায়। কারও সঙ্গে লড়াইয়ের ডাক এতে নেই। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও এ আয়াত দেয় না। এখান থেকে কেউ দাবি করতে পারে না যে আল্লাহ তার প্রতিপক্ষকে তার সামনে ছোট করে দিয়েছেন। নিজের আত্মবিশ্বাসকেও সে নিদর্শন ধরতে পারে না। বদরে আবু জাহলও নিজেকে নিয়ে নিশ্চিত ছিল। অন্য কোনো দিনে কে জিতবে, তা আগাম বলতে এ আয়াত কাউকে শেখায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What I Have Not Counted",
+          "bn": "যা আমার গোনায় আসেনি"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection. Both armies looked across at Badr and saw few. On one side the sight was a kindness that steadied hearts; on the other it set a man talking about rope. So a small number can feed courage, and it can feed contempt. When someone looks small to me, a junior at work, a poor relative, a quiet person on the other side of a dispute, I can stop and ask what I have not counted. I may be seeing a hundred where three hundred stand.",
+            "bn": "এবারের কথাগুলো আমাদের নিজেদের ভাবনা। বদরে দুই বাহিনীই ওপাশে তাকিয়ে অল্প দেখেছিল। একদিকে সেই দেখা ছিল অনুগ্রহ, মন তাতে স্থির হয়েছে। অন্যদিকে তা একজনের মুখে এনেছে দড়ির কথা। অল্প দেখা তাই সাহসও জোগাতে পারে, আবার তাচ্ছিল্যও জাগাতে পারে। কাউকে যখন আমার ছোট মনে হয়, অফিসের কোনো কনিষ্ঠ সহকর্মী, গরিব কোনো আত্মীয়, বিবাদের ওপাশের চুপচাপ মানুষটি, তখন একটু থেমে ভাবতে পারি, কী আমার গোনায় আসেনি। হয়তো যেখানে তিনশো দাঁড়িয়ে আছে, আমি দেখছি একশো।"
+          },
+          {
+            "en": "The other half is for whatever looks large: a debt, an exam, a diagnosis, the first day of a hard job. The verse does not promise that it will shrink, and nobody in trouble should be told that it is really small. It does show that the way a thing stands before our eyes is in Allah's hands too. So I can ask Him for enough courage to take the next step, prepare as well as I am able, and leave the end of it where this verse leaves every matter.",
+            "bn": "অন্য অংশটি তার জন্য, যা চোখে বড় লাগে: ঋণ, পরীক্ষা, রোগের রিপোর্ট, কঠিন কোনো কাজের প্রথম দিন। আয়াত এমন কথা দেয় না যে তা ছোট হয়ে আসবে। বিপদে পড়া কাউকে বলাও ঠিক নয় যে তার বিপদ আসলে সামান্য। তবে এটুকু আয়াত দেখায়, কোন জিনিস আমাদের চোখে কেমন হয়ে দাঁড়াবে, সেটাও আল্লাহর হাতে। তাই তাঁর কাছে চাইতে পারি পরের পা-টা ফেলার মতো সাহস। সাধ্যমতো প্রস্তুতি নিতে পারি। আর শেষটা ছেড়ে দিতে পারি সেখানেই, এ আয়াত যেখানে সব বিষয় ছেড়ে দেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "8:45": {
     "sections": [
       {
