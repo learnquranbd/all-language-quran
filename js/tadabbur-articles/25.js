@@ -4951,6 +4951,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:53": {
+    "sections": [
+      {
+        "h": {
+          "en": "Back to Counting Favours",
+          "bn": "আবার নিয়ামতের হিসাবে ফেরা"
+        },
+        "p": [
+          {
+            "en": "Wa-huwa alladhi maraja al-bahrayn: and it is He who let loose the two seas. The verse before this one told the Prophet ﷺ not to obey the disbelievers and to strive against them with the Qur'an. Now the subject changes. Al-Qurtubi marks the turn in a few words: the speech has gone back to the mention of favours. The same opening, and it is He who, stands at the head of 25:47 and 25:48, for the night, the winds and the rain, and it returns in 25:54 for the making of a human being.",
+            "bn": "ওয়া হুয়াল্লাযী মারাজাল বাহরাইন: আর তিনিই দুই সাগরকে ছেড়ে দিয়েছেন। আগের আয়াতে নবী ﷺ-কে বলা হয়েছিল কাফিরদের কথা না মানতে, আর কুরআন দিয়ে তাদের বিরুদ্ধে সংগ্রাম করতে। এবার প্রসঙ্গ বদলায়। কুরতুবী অল্প কথায় মোড়টা ধরিয়ে দেন: কথা আবার নিয়ামতের আলোচনায় ফিরে এসেছে। 'আর তিনিই' দিয়ে এই একই শুরু আছে ২৫:৪৭ ও ২৫:৪৮ আয়াতে, রাত, বাতাস আর বৃষ্টির প্রসঙ্গে। ২৫:৫৪ আয়াতে মানুষ সৃষ্টির কথায় তা আবার ফিরে আসে।"
+          },
+          {
+            "en": "As-Sa'di puts one word into that opening: He alone. In fifteen Arabic words the verse then releases two waters, describes each by its taste, and sets between them a barrier that it names twice. Its companions elsewhere have reflections of their own: the meeting at 55:19, the barrier that is not crossed at 55:20, the unequal waters at 35:12, and the question about other gods at 27:61. This page stays with what 25:53 says in its own way, and above all with the argument at-Tabari built on its first verb.",
+            "bn": "এই শুরুর সঙ্গে সা'দী একটি শব্দ যোগ করেন: একা তিনিই। এরপর পনেরোটি আরবি শব্দে আয়াতটি দুই পানিকে ছেড়ে দেয়, স্বাদ দিয়ে প্রত্যেকটির পরিচয় দেয়, আর দুয়ের মাঝে রাখে এক আড়াল, যার নাম নেয় দুবার। কাছাকাছি আয়াতগুলোর আলাদা আলোচনা আছে: দুই সাগরের মিলন ৫৫:১৯ আয়াতে, না-পেরোনো আড়াল ৫৫:২০ আয়াতে, দুই পানির অমিল ৩৫:১২ আয়াতে, আর অন্য উপাস্য নিয়ে প্রশ্ন ২৭:৬১ আয়াতে। এ পাতা থাকবে ২৫:৫৩ আয়াতের নিজের কথায়, বিশেষ করে এর প্রথম ক্রিয়ার উপর তাবারী যে যুক্তি দাঁড় করিয়েছেন তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Maraja: Mixed or Set Free",
+          "bn": "মারাজা: মিশিয়েছেন, না ছেড়েছেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins with mixing. Allah mixed the two seas, he says, sending one into the other and pouring it out there, for the root sense of marj is mixing. Letting something go is called by the same verb because, when a man leaves a thing free until it mingles with something else, it is as if he had mixed it. He relays from Ibn 'Abbas (RA) and ad-Dahhak that He cast one upon the other, and from Mujahid that He poured one out over the other.",
+            "bn": "তাবারী শুরু করেন মেশানো থেকে। তাঁর কথায়, আল্লাহ দুই সাগরকে মিশিয়েছেন, একটিকে অন্যটির ভেতর পাঠিয়ে সেখানে ঢেলে দিয়েছেন। মারজ শব্দের মূল অর্থই মেশানো। ছেড়ে দেওয়াকেও একই শব্দে বোঝানো হয়। কারণ কেউ কোনো জিনিস ছেড়ে দিলে, আর তা অন্য কিছুর সঙ্গে মিশে গেলে, সে যেন নিজেই তা মিশিয়ে দিল। ইবন আব্বাস (রাঃ) ও দাহহাক থেকে তিনি বর্ণনা করেন, আল্লাহ একটিকে অন্যটির উপর ছেড়ে দিয়েছেন। মুজাহিদ থেকে আনেন, একটিকে অন্যটির উপর ঢেলে দিয়েছেন।"
+          },
+          {
+            "en": "Others start from release. Al-Azhari, quoted by al-Qurtubi, says He left the two free, as an animal is left to graze; Tha'lab says He made them flow. Al-Baghawi gives mixing first and then, under it is said, a second picture: He sent them down their courses and let them go as horses are let into a meadow. Ibn Kathir passes over the image and says that He created the two waters, the sweet and the salt. The choice looks small here. It will matter when the barrier comes.",
+            "bn": "অন্যরা শুরু করেন ছেড়ে দেওয়া থেকে। কুরতুবীর উদ্ধৃতিতে আযহারী বলেন, আল্লাহ দুটিকে ছেড়ে দিয়েছেন, পশুকে যেমন চরতে ছেড়ে দেওয়া হয়। সা'লাব বলেন, তিনি দুটিকে বইয়ে দিয়েছেন। বাগাভী আগে মেশানোর কথা বলেন, পরে 'বলা হয়' বলে আরেকটি ছবি আনেন: যার যার পথে তিনি দুটিকে পাঠিয়েছেন, ঘোড়াকে যেমন চারণভূমিতে ছেড়ে দেওয়া হয়। ইবন কাসীর ছবিতে যান না, সোজা বলেন, তিনি মিঠা আর লোনা দুই পানি সৃষ্টি করেছেন। এখানে পার্থক্যটা ছোট মনে হয়। আড়ালের কথা এলে এর গুরুত্ব বোঝা যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking for a Sweet Sea",
+          "bn": "মিঠা সাগরের খোঁজে"
+        },
+        "p": [
+          {
+            "en": "The verse points twice, hadha and hadha, this one and this one, as if both lay in front of the listener. The first is 'adhbun furat. At-Tabari explains furat as intensely sweet, and al-Baghawi calls it the sweetest of waters. The second is milhun ujaj, and over its last word the glosses differ a little. At-Tabari has bitter, and relays the same from Qatada. Al-Baghawi has intensely salty, then adds bitter under it is said. Al-Qurtubi keeps both. Ibn Kathir describes it as a mouth would meet it: salt, bitter, harsh, not swallowed with ease.",
+            "bn": "আয়াতটি দুবার আঙুল তুলে দেখায়, হাযা আর হাযা, এই একটি আর এই একটি, যেন দুটোই শ্রোতার সামনে। প্রথমটি আযবুন ফুরাত। তাবারী ফুরাতের অর্থ করেন খুব মিঠা, বাগাভী বলেন সবচেয়ে মিঠা পানি। দ্বিতীয়টি মিলহুন উজাজ, আর এর শেষ শব্দের ব্যাখ্যায় সামান্য তফাত আছে। তাবারী বলেন তেতো, কাতাদা থেকেও তা-ই বর্ণনা করেন। বাগাভী বলেন খুব লোনা, পরে 'বলা হয়' বলে তেতো কথাটিও যোগ করেন। কুরতুবী দুটোই রাখেন। ইবন কাসীর বর্ণনা দেন মুখে নিলে যেমন লাগে তেমন করে: লোনা, তেতো, ঝাঁঝালো, সহজে গেলা যায় না।"
+          },
+          {
+            "en": "Al-bahrayn means the two seas, yet who has seen a sweet one? Ibn Jurayj, in at-Tabari, had looked. I have found no sweet sea, he says, except the sweet rivers. He names the Nile, which pours into the sea, and the Tigris, about which he had asked someone who knew it. That person told him that it falls into the sea and does not surge about in it, and that between the two there is something like a white thread.",
+            "bn": "বাহরাইন মানে দুই সাগর। কিন্তু মিঠা সাগর কে কবে দেখেছে? তাবারীর বর্ণনায় ইবন জুরাইজ খুঁজে দেখেছিলেন। তিনি বলেন, মিঠা নদীগুলো ছাড়া কোনো মিঠা সাগর আমি পাইনি। তিনি নীল নদের নাম নেন, যা সাগরে গিয়ে পড়ে। দজলার কথাও বলেন, আর দজলা যে চেনে এমন একজনের কাছে তিনি জেনে নিয়েছিলেন। সেই লোক তাঁকে জানায়, দজলা সাগরে গিয়ে পড়ে, কিন্তু তার ভেতর ঢেউ তুলে ছড়িয়ে যায় না, আর দুয়ের মাঝে থাকে সাদা সুতোর মতো কিছু।"
+          },
+          {
+            "en": "At-Tabari takes the sweet water as that of rivers and rains, and the salt as that of the seas. Ibn Kathir agrees about the rivers and says there is no doubt in it, since no still sea is found that is sweet. The sweet sea, he says, is what runs among people, divided by Allah into rivers and springs in every land according to their need. As-Sa'di likewise has the rivers that run over the face of the earth. At 55:19 at-Tabari chose another pair, and the reflection there gives his reason.",
+            "bn": "তাবারীর মতে মিঠা পানি হলো নদী আর বৃষ্টির পানি, লোনা পানি সাগরের। নদীর ব্যাপারে ইবন কাসীর একমত, আর বলেন এতে কোনো সন্দেহ নেই, কারণ স্থির কোনো সাগর মিঠা পাওয়া যায় না। তাঁর কথায়, মিঠা সাগর সেটিই, যা মানুষের মাঝে বয়ে চলে। আল্লাহ তা প্রতিটি দেশে প্রয়োজনমতো নদী আর ঝরনায় ভাগ করে দিয়েছেন। সা'দীও বলেন জমিনের উপর বয়ে চলা নদীগুলোর কথা। ৫৫:১৯ আয়াতে তাবারী অন্য এক জোড়া বেছে নিয়েছেন, তার কারণ সেখানকার আলোচনায় আছে।"
+          },
+          {
+            "en": "Al-Qurtubi keeps two other answers. Al-Hasan said that the sea of Persia and the sea of the Romans are meant. Ibn 'Abbas (RA) and Ibn Jubayr said the sea of the sky and the sea of the earth, and Ibn 'Abbas added that the two meet every year, with a barzakh between them that is one of Allah's decrees. Al-Qurtubi passes these on under their names and does not say which he prefers.",
+            "bn": "কুরতুবী আরও দুটি মত রেখে দেন। হাসান বলেছেন, এখানে পারস্য সাগর আর রোম সাগরের কথা। ইবন আব্বাস (রাঃ) ও ইবন জুবাইর বলেছেন, আকাশের সাগর আর জমিনের সাগর। ইবন আব্বাস (রাঃ) আরও বলেন, দুটি প্রতি বছর মিলিত হয়, আর মাঝে থাকে এক বারযাখ, যা আল্লাহর ফয়সালাগুলোর একটি। কুরতুবী যার যার নামে মতগুলো পৌঁছে দেন, নিজে কোনটি বেছে নেন তা বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dry Ground or Decree",
+          "bn": "শুকনো মাটি, না আল্লাহর ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'ala baynahuma barzakhan: and He set between the two a barzakh, a barrier. What is it? One answer is the ground itself. Al-Hasan, in at-Tabari, says: this dry land. Ibn Kathir says the same, the dry part of the earth. At-Tabari also relays from Ibn 'Abbas (RA) that the barzakh is the land between them, while the partition named after it is one being held back from the other by Allah's command and decree, like the barrier of 27:61.",
+            "bn": "ওয়া জাআলা বাইনাহুমা বারযাখা: আর দুটির মাঝে তিনি রেখেছেন এক বারযাখ, এক আড়াল। জিনিসটা কী? এক জবাব হলো মাটি। তাবারীর বর্ণনায় হাসান বলেন, এই শুকনো জমিন। ইবন কাসীরও বলেন, জমিনের শুকনো অংশ। তাবারী ইবন আব্বাস (রাঃ) থেকেও বর্ণনা করেন যে বারযাখ হলো দুয়ের মাঝের জমিন। আর এর পরে যে বাধার কথা এসেছে, তা হলো আল্লাহর হুকুম আর ফয়সালায় একটিকে অন্যটি থেকে ঠেকিয়ে রাখা, ২৭:৬১ আয়াতের আড়ালের মতো।"
+          },
+          {
+            "en": "The other answer is Allah's power. Al-Qurtubi calls it a barrier from His power, so that neither overcomes its companion, and al-Baghawi a barrier by His power. Mujahid, in one of at-Tabari's reports, says it is a barrier no one sees, and in another that the two meet and do not mix. The decree that al-Qurtubi relays from Ibn 'Abbas (RA) belongs here too. So his name stands beside both answers, in two different books and for two different pairs of seas.",
+            "bn": "অন্য জবাব হলো আল্লাহর কুদরত। কুরতুবী বলেন, এ তাঁর কুদরতের এক আড়াল, যাতে একটি অন্যটিকে কাবু না করে। বাগাভীও বলেন, তাঁর কুদরতে রাখা আড়াল। তাবারীর এক বর্ণনায় মুজাহিদ বলেন, এ এমন আড়াল যা কেউ দেখে না। আরেক বর্ণনায় বলেন, দুটি মিলিত হয়, কিন্তু মেশে না। কুরতুবী ইবন আব্বাস (রাঃ) থেকে যে ফয়সালার কথা এনেছেন, তা-ও এ দিকেই পড়ে। ফলে তাঁর নাম দুই জবাবের পাশেই আছে, দুই আলাদা কিতাবে, দুই আলাদা জোড়া সাগরের প্রসঙ্গে।"
+          },
+          {
+            "en": "Ad-Dahhak, in at-Tabari, has a third sense: the barzakh is the appointed term between this world and the next, and he leaves the holding apart of the waters to the words that follow. As-Sa'di and al-Muyassar say here what the barrier does and not what it is made of. For as-Sa'di it keeps the one from mixing with the other, so that the benefit intended from them is not lost.",
+            "bn": "তাবারীর বর্ণনায় দাহহাক তৃতীয় এক অর্থ দেন: বারযাখ হলো দুনিয়া আর আখিরাতের মাঝের নির্ধারিত মেয়াদ। দুই পানি আলাদা রাখার কথাটি তিনি রাখেন পরের শব্দগুলোর জন্য। সা'দী ও মুয়াসসার এখানে বলেন আড়ালটি কী কাজ করে, কী দিয়ে তৈরি তা বলেন না। সা'দীর কথায়, তা একটিকে অন্যটির সঙ্গে মিশতে দেয় না, যাতে এগুলো থেকে যে উপকার চাওয়া হয়েছে তা নষ্ট না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Land Stood Between Them",
+          "bn": "মাঝখানে যদি মাটিই থাকত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the matter there. He says openly why he chose one reading over the other, and his reason is the first verb. Allah said at the start of the verse that He mixed the two seas, and mixing is what marj means in the speech of the Arabs. If the barzakh between the sweet and the salt were land or dry ground, he argues, there would be no mixing of the two at all, and yet Allah has told us that He mixed them.",
+            "bn": "তাবারী এখানেই থামেন না। একটি মত ছেড়ে অন্যটি কেন নিলেন তা খোলাখুলি বলেন, আর তাঁর কারণ সেই প্রথম ক্রিয়াটি। আয়াতের শুরুতেই আল্লাহ জানিয়েছেন যে তিনি দুই সাগরকে মিশিয়েছেন, আর আরবদের ভাষায় মারজ মানে মেশানো। তাঁর যুক্তি হলো, মিঠা আর লোনার মাঝের বারযাখ যদি মাটি বা শুকনো জমিন হতো, তাহলে দুই সাগরের কোনো মেশামিশিই থাকত না। অথচ আল্লাহ বলেছেন, তিনি মিশিয়েছেন।"
+          },
+          {
+            "en": "Then he says what would be lost. We know His power, he writes, by His holding this bitter salt back from spoiling this sweet water while each is mixed with the other. If each sat in a place of its own, there would be no marj, and nothing there of the wonder to which the unaware are alerted and by which they are reminded. He adds a careful clause: everything our Lord originated is wondrous, and in it are the greatest of lessons.",
+            "bn": "তারপর তিনি বলেন, তাতে কী হারাত। তাঁর কথায়, দুই পানি একে অন্যের সঙ্গে মিশে থাকা অবস্থায়ও আল্লাহ এই তেতো লোনাকে ওই মিঠা পানি নষ্ট করতে দেন না, এতেই আমরা তাঁর কুদরত চিনি। প্রতিটি যদি নিজের জায়গায় আলাদা পড়ে থাকত, তাহলে মারজ থাকত না। যে বিস্ময় দেখিয়ে বেখবর মানুষকে সজাগ করা হয়, উপদেশ দেওয়া হয়, তা-ও থাকত না। সঙ্গে তিনি সাবধানে একটি কথা জুড়ে দেন: আমাদের রবের সব সৃষ্টিই বিস্ময়কর, আর তাতে আছে সবচেয়ে বড় শিক্ষা।"
+          },
+          {
+            "en": "Ibn Kathir names at-Tabari with approval on the identity of the two waters, then takes the land reading for the barrier, without answering this argument. His gloss of the verb may be why it does not trouble him, though that is our reading and not his statement: if maraja means that He created the two waters, land between river and sea fits it well. Both readings are left standing here. In one, the sign is ground that keeps each water in its place; in the other, waters that meet and are not spoiled.",
+            "bn": "দুই পানির পরিচয়ে ইবন কাসীর সমর্থন জানিয়েই তাবারীর নাম নেন। কিন্তু আড়ালের বেলায় তিনি মাটির মতটি নেন, এ যুক্তির কোনো জবাব দেন না। হয়তো ক্রিয়াটির যে অর্থ তিনি করেছেন তাতেই যুক্তিটি তাঁকে ভাবায় না, তবে এ আমাদের ধারণা, তাঁর কথা নয়। মারাজা মানে যদি হয় তিনি দুই পানি সৃষ্টি করেছেন, তাহলে নদী আর সাগরের মাঝে মাটি থাকা ভালোই মানায়। দুই মতই এখানে রেখে দেওয়া হলো। একটিতে নিদর্শন সেই মাটি, যা প্রতিটি পানিকে নিজের জায়গায় রাখে। অন্যটিতে নিদর্শন সেই দুই পানি, যারা মেলে, তবু নষ্ট হয় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an describes river water staying distinct from the sea for miles where they meet, with no physical curtain between them, and calls it an example of Allah's power. That is its own description, reported here as such. This page does not turn the verse into a statement of modern science, nor rest the verse's truth on such a statement.",
+            "bn": "মাআরিফুল কুরআন বর্ণনা দেয়, নদীর পানি সাগরে পড়ার পর মাইলের পর মাইল আলাদা থেকে যায়, অথচ মাঝে চোখে দেখার মতো কোনো পর্দা নেই। এ কিতাব একে আল্লাহর কুদরতের দৃষ্টান্ত বলে। এ তার নিজের বর্ণনা, এখানে সেভাবেই তুলে ধরা হলো। আয়াতটিকে আমরা আধুনিক বিজ্ঞানের বক্তব্য বানাচ্ছি না, আয়াতের সত্যতাও তার উপর দাঁড় করাচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hijran Mahjuran, Said of Water",
+          "bn": "হিজরান মাহজূরা, এবার পানির বেলায়"
+        },
+        "p": [
+          {
+            "en": "The surah has used this phrase already. In 25:22 hijran mahjuran is spoken aloud on the Day the angels are seen, and the reflection there sets out who says it. Here nobody speaks it. It follows the verb He set, and so it is something Allah has put in place. At-Tabari's gloss is the one he gave there, forbidden and made forbidden. For the waters it means that He made each of them forbidden to its companion, so that it may not change or spoil it.",
+            "bn": "এ সূরায় কথাটি আগেও এসেছে। ২৫:২২ আয়াতে যেদিন ফেরেশতাদের দেখা যাবে, সেদিন 'হিজরান মাহজূরা' মুখে উচ্চারণ করা হয়। কে বলে, তা সেখানকার আলোচনায় আছে। এখানে কেউ তা মুখে বলছে না। কথাটি এসেছে 'তিনি রেখেছেন' ক্রিয়ার পরে, তাই এ আল্লাহরই বসিয়ে দেওয়া এক ব্যবস্থা। তাবারী সেখানে যে অর্থ করেছিলেন, এখানেও তা-ই করেন: হারাম, নিষিদ্ধ করে দেওয়া। পানির বেলায় এর মানে, আল্লাহ একটিকে অন্যটির জন্য হারাম করে দিয়েছেন, যাতে সে তাকে বদলাতে বা নষ্ট করতে না পারে।"
+          },
+          {
+            "en": "Ibn Zayd hears the spoken use behind it. He explains the clause as a screen set between the two so that they do not meet, and recalls that when an Arab was told something he disliked, he would say hijran: a screen against what you are saying. Al-Qurtubi tells the two nouns apart: the barzakh is what stands between, the hijr is what prevents. Al-Baghawi has a screen that is forbidden, and as-Sa'di a fortified barrier. Al-Qurtubi words the ban from both sides: it is forbidden that this salt be made sweet by the sweet, or this sweet be made salt by the salt.",
+            "bn": "ইবন যায়দ এর পেছনে মুখের সেই ব্যবহারটি শুনতে পান। তাঁর ব্যাখ্যায়, আল্লাহ দুয়ের মাঝে এক পর্দা রেখেছেন, তাই তারা মেলে না। তিনি মনে করিয়ে দেন, আরবদের কেউ কাউকে অপছন্দের কিছু বললে সে বলত 'হিজরান', মানে তুমি যা বলছ তার সামনে পর্দা। কুরতুবী শব্দ দুটিকে আলাদা করেন: বারযাখ হলো যা মাঝখানে থাকে, হিজর হলো যা ঠেকিয়ে রাখে। বাগাভী বলেন নিষিদ্ধ এক পর্দা, সা'দী বলেন মজবুত এক আড়াল। কুরতুবী নিষেধটি দুই দিক থেকেই বলেন: মিঠা পানিতে এই লোনা মিঠা হয়ে যাবে, তা হারাম; লোনা পানিতে এই মিঠা লোনা হয়ে যাবে, তা-ও হারাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cup Drawn at Sea",
+          "bn": "সাগরের বুকে এক পেয়ালা পানি"
+        },
+        "p": [
+          {
+            "en": "Who gains by the barrier? At-Tabari thinks of travellers. Allah keeps the salt from spoiling the sweet, he says, lest that harm those who ride the salt sea and leave them with no water to drink when they need it. A sign as wide as the sea comes down, in his telling, to someone thirsty on a boat. As-Sa'di speaks of everyone: Allah made the benefit of each of the two a good for His servants, the salt as well as the sweet.",
+            "bn": "আড়ালটিতে লাভ কার? তাবারীর মনে আসে মুসাফিরদের কথা। তিনি বলেন, আল্লাহ লোনা পানিকে মিঠা পানি নষ্ট করতে দেন না, যাতে লোনা সাগরে চলা যাত্রীদের ক্ষতি না হয়, দরকারের সময় তারা যেন পান করার পানি পায়। সাগরের মতো বিশাল এক নিদর্শন তাঁর কথায় এসে দাঁড়ায় নৌকায় বসা এক পিপাসার্ত মানুষের কাছে। সা'দী বলেন সবার কথা: দুই পানির প্রতিটির উপকারকে আল্লাহ বান্দাদের কল্যাণ বানিয়েছেন, মিঠারও, লোনারও।"
+          },
+          {
+            "en": "Ibn Kathir says Allah told us of this to alert His servants to His favours, so that they would thank Him. In his account even the saltness is a mercy, for it keeps the air from turning foul. He then cites the Prophet's ﷺ answer to a man who asked about making wudu with sea water, which at-Tirmidhi records (69) and grades hasan sahih; its wording is in the reflection on 20:18. None of the commentaries read here brings a hadith that explains this verse.",
+            "bn": "ইবন কাসীর বলেন, আল্লাহ এ কথা জানিয়েছেন বান্দাদের তাঁর নিয়ামতের ব্যাপারে সজাগ করতে, যাতে তারা শোকর করে। তাঁর বর্ণনায় লোনা ভাবটাও রহমত, কারণ তা বাতাসকে দূষিত হতে দেয় না। এরপর তিনি আনেন সাগরের পানি দিয়ে ওযু করা নিয়ে এক ব্যক্তির প্রশ্নে নবী ﷺ-এর জবাব। তিরমিযী তা বর্ণনা করেছেন (৬৯), মান দিয়েছেন হাসান সহীহ। এর পুরো কথা আছে ২০:১৮ আয়াতের আলোচনায়। এখানে পড়া কোনো তাফসীরেই এ আয়াতের ব্যাখ্যায় কোনো হাদিস আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mixing Without Being Lost",
+          "bn": "মিশেও হারিয়ে না যাওয়া"
+        },
+        "p": [
+          {
+            "en": "What follows is a reader's reflection, not tafsir. The river is let loose towards the sea, and in at-Tabari's reading it is mixed with it, and still Allah keeps its sweetness. Most of us live somewhat like that, among colleagues, relatives and neighbours whose habits are not ours. The verse speaks of waters, and it gives no warrant for walling one people off from another. The question it can raise is an inward one: what was given to me sweet, and is it still so by evening?",
+            "bn": "এবারের কথা এক পাঠকের ভাবনা, তাফসীর নয়। নদীকে সাগরের দিকে ছেড়ে দেওয়া হয়েছে, তাবারীর পাঠে মিশিয়েও দেওয়া হয়েছে, তবু আল্লাহ তার মিঠা স্বাদ ধরে রাখেন। আমাদের বেশির ভাগের জীবন কিছুটা এমনই। সহকর্মী, আত্মীয়, প্রতিবেশী, কত মানুষের মাঝে থাকি যাদের অভ্যাস আমাদের মতো নয়। আয়াতটি পানির কথা বলে। একটি জনগোষ্ঠীকে আরেকটি থেকে দেয়াল তুলে আলাদা করার কোনো অনুমতি এতে নেই। প্রশ্নটা নিজের ভেতরের: আমাকে কোন জিনিসটি মিঠা করে দেওয়া হয়েছিল, আর সন্ধ্যা নাগাদ তা কি তেমনই থাকে?"
+          },
+          {
+            "en": "Nor does the sweet water guard itself; He set the barrier, the verse says. So part of the practice is asking. The next time you fill a glass, notice the taste before you swallow, and say al-hamdu lillah for it. Then name one thing you would hate to see spoiled, a truthful tongue, a prayer on time, a gentle way with children, and ask the One who keeps the two waters to keep that too. The next verse turns to another water, the one from which He made you.",
+            "bn": "মিঠা পানি নিজেকে নিজে পাহারাও দেয় না। আয়াত বলছে, আড়াল রেখেছেন তিনি। তাই আমলের একটা অংশ হলো চাওয়া। এর পর যখন গ্লাসে পানি ভরবেন, গেলার আগে স্বাদটা খেয়াল করুন, আর তার জন্য আলহামদু লিল্লাহ বলুন। তারপর এমন একটি জিনিসের নাম নিন যা নষ্ট হলে আপনার খুব কষ্ট হবে: সত্য বলা জিভ, সময়মতো নামাজ, বাচ্চাদের সঙ্গে নরম ব্যবহার। দুই পানিকে যিনি আগলে রাখেন, তাঁর কাছেই চান তিনি যেন সেটিও আগলে রাখেন। পরের আয়াত যায় আরেক পানির কথায়, যা থেকে তিনি আপনাকে বানিয়েছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "25:54": {
     "sections": [
       {

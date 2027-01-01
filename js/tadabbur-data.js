@@ -74543,6 +74543,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Show the way and leave the guiding to Allah; and come to His words ready to obey, because the hearing that counts is the kind that ends in doing.",
     "lessonBn": "পথটা দেখিয়ে দিন, হেদায়েত ছেড়ে দিন আল্লাহর হাতে। আর তাঁর কথার কাছে আসুন মানার প্রস্তুতি নিয়ে, কারণ যে শোনা আমলে গিয়ে পৌঁছায়, দাম সেই শোনারই।"
+  },
+  "25:53": {
+    "reflectionEn": "A river runs down to the sea. One water I can drink; the other my throat refuses. Both are let loose by the same Lord, and still the sweet is not lost in the salt, because He set a barrier between them and made each forbidden to spoil the other. I did not arrange that, and I rarely think of it when I fill a glass. This verse asks me to think of it, and to thank Him. It also leaves me with a quieter thought. I live among people of every kind, and I should. But some things in me were given sweet: an honest word, a prayer I love, a gentle way of speaking. After a long day in the salt, are they still sweet?",
+    "reflectionBn": "নদী বয়ে যায় সাগরের দিকে। এক পানি আমি পান করতে পারি, আরেক পানি গলা দিয়ে নামতে চায় না। দুটোকেই ছেড়ে দিয়েছেন একই রব। তবু লোনার ভেতরে মিঠা হারিয়ে যায় না, কারণ দুয়ের মাঝে তিনি আড়াল রেখেছেন, একটির জন্য অন্যটিকে নষ্ট করা নিষিদ্ধ করে দিয়েছেন। এ ব্যবস্থা আমার করা নয়, আর গ্লাসে পানি ভরার সময় কথাটা মনেও আসে না। এ আয়াত চায়, আমি ভাবি, আর তাঁর শোকর করি। সঙ্গে আরেকটা কথাও মনে জাগে। নানা রকম মানুষের মাঝেই আমার বাস, আর তা-ই হওয়া উচিত। কিন্তু আমার ভেতরে কিছু জিনিস মিঠা করেই দেওয়া হয়েছিল: সত্য কথা, প্রিয় নামাজ, নরম করে কথা বলা। সারা দিন লোনা পানিতে কাটিয়ে সেগুলো কি এখনো মিঠা আছে?",
+    "pointsEn": [
+      "When did I last taste plain water and thank Allah that it was sweet?",
+      "What good quality was I given that my surroundings are slowly changing, and when did I first notice?",
+      "Can I be fully present among people who live differently from me without either looking down on them or losing what I hold dear?",
+      "Which limit that Allah placed in my life have I resented, though it may be protecting something?",
+      "Who near me lacks clean drinking water, and what small part could I play in getting it to them?"
+    ],
+    "pointsBn": [
+      "শেষ কবে সাধারণ এক গ্লাস পানি মুখে দিয়ে আল্লাহর শোকর করেছি যে পানিটা মিঠা?",
+      "আমাকে দেওয়া কোন ভালো গুণটি চারপাশের প্রভাবে আস্তে আস্তে বদলে যাচ্ছে? প্রথম কবে তা টের পেয়েছি?",
+      "যাদের জীবন আমার মতো নয়, তাদের ছোট না করে, আবার নিজের প্রিয় জিনিসগুলো না হারিয়ে, আমি কি তাদের সঙ্গে মন খুলে মিশতে পারি?",
+      "আমার জীবনে আল্লাহর দেওয়া কোন সীমাটি নিয়ে মনে মনে বিরক্ত হয়েছি, অথচ হয়তো সেটাই কিছু একটা আগলে রাখছে?",
+      "আমার কাছাকাছি কার ঘরে খাওয়ার মতো পরিষ্কার পানি নেই? তার কাছে পানি পৌঁছাতে আমি ছোট করে হলেও কী করতে পারি?"
+    ],
+    "lessonEn": "Thank Allah for the sweet water He keeps from the salt, and ask Him to guard what is good in you while you live and mix among people.",
+    "lessonBn": "লোনা পানি থেকে যে মিঠা পানি আল্লাহ আগলে রাখেন, তার জন্য শোকর করুন। আর মানুষের মাঝে মিলেমিশে চলতে চলতে নিজের ভেতরের ভালোটুকু হেফাজতে রাখার জন্য তাঁর কাছেই চান।"
   }
 };
 
