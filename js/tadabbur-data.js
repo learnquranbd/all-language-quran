@@ -75423,6 +75423,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Health is lent, so use it before it is called back. And keep a heart that still hurts at what is false, for a sound heart is not a numb one.",
     "lessonBn": "সুস্থতা ধার পাওয়া জিনিস, ফেরত যাওয়ার আগেই কাজে লাগান। আর এমন অন্তর ধরে রাখুন, মিথ্যা দেখলে যা এখনো কষ্ট পায়। সুস্থ অন্তর মানে অসাড় অন্তর নয়।"
+  },
+  "15:90": {
+    "reflectionEn": "Just as We sent down on the muqtasimin. The name can mean people who shared something out, or people who swore an oath together. Some said they split a revealed Book, some that they divided the roads of Makkah to put pilgrims off the Prophet ﷺ, some that they swore to attack a prophet by night. The commentators do not agree, and the verse licenses nothing against anyone living now. Yet in every account these people acted together. That is what stays with me. A wrong I would hesitate over alone can feel settled once a few friends have agreed to it, and a promise can make it feel like loyalty. What have I joined lately? Before I gave my word, did I ask what it was for?",
+    "reflectionBn": "যেমন আমি নাযিল করেছিলাম মুকতাসিমদের উপর। নামটির মানে হতে পারে যারা কিছু ভাগ করে নিয়েছিল, আবার হতে পারে যারা একসঙ্গে কসম খেয়েছিল। কেউ বলেছেন, তারা নাযিল হওয়া কিতাব ভাগ করেছিল। কেউ বলেছেন, হাজিদের নবী ﷺ থেকে দূরে রাখতে তারা মক্কার পথগুলো ভাগ করে নিয়েছিল। কেউ বলেছেন, তারা এক নবীর উপর রাতে হামলার কসম খেয়েছিল। তাফসীরকারেরা একমত নন, আর আজকের কোনো মানুষের বিরুদ্ধে কিছু করার অনুমতিও আয়াতটি দেয় না। তবে সব বর্ণনাতেই মানুষগুলো কাজটা করেছিল দল বেঁধে। এ কথাটাই আমার মনে থেকে যায়। যে অন্যায় একা করতে আমার বাধত, কয়েকজন বন্ধু রাজি হলে সেটাই স্বাভাবিক লাগে। কথা দিয়ে ফেললে মনে হয় এটাই বিশ্বস্ততা। সম্প্রতি আমি কোন কাজে শামিল হয়েছি? কথা দেওয়ার আগে কি জানতে চেয়েছিলাম, কথাটা কীসের জন্য?",
+    "pointsEn": [
+      "What have I agreed to in a group that I would not have chosen on my own?",
+      "Is there a promise I am keeping out of loyalty, although keeping it hurts someone?",
+      "When someone asks me about a person, a book or a verse, do I let them meet it, or hand them my verdict first?",
+      "Who around me could ask, without fear, what our plan is really for?",
+      "The Book that came to people before has also reached me. How am I receiving it?"
+    ],
+    "pointsBn": [
+      "দলের মধ্যে থেকে আমি এমন কীসে রাজি হয়েছি, যা একা থাকলে বেছে নিতাম না?",
+      "এমন কোনো কথা কি আমি বিশ্বস্ততার খাতিরে রেখে চলেছি, যা রাখতে গিয়ে কারও ক্ষতি হচ্ছে?",
+      "কেউ যখন কোনো মানুষ, বই বা আয়াত সম্পর্কে জানতে চায়, আমি কি তাকে নিজে দেখতে দিই, নাকি আগেই নিজের রায় ধরিয়ে দিই?",
+      "আমাদের পরিকল্পনাটা আসলে কীসের জন্য, এ প্রশ্ন নির্ভয়ে করতে পারে, এমন কে আছে আমার পাশে?",
+      "আগের মানুষের কাছে কিতাব এসেছিল, আমার কাছেও এসেছে। আমি তা কীভাবে গ্রহণ করছি?"
+    ],
+    "lessonEn": "Before you join others in a plan or a promise, ask what it is for and whom it will hurt; many people agreeing does not make a wrong right.",
+    "lessonBn": "কোনো পরিকল্পনা বা প্রতিশ্রুতিতে অন্যদের সঙ্গে শামিল হওয়ার আগে জেনে নিন তা কীসের জন্য আর তাতে কার ক্ষতি হবে। অনেকে একমত হলেই অন্যায় ঠিক হয়ে যায় না।"
   }
 };
 

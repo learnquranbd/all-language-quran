@@ -7731,6 +7731,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:90": {
+    "sections": [
+      {
+        "h": {
+          "en": "An As Without Its Partner",
+          "bn": "যে তুলনার এক পাশ খালি"
+        },
+        "p": [
+          {
+            "en": "Kama anzalna 'ala al-muqtasimin: just as We sent down on the muqtasimin. These four Arabic words do not stand alone. They open with ka, as, so something is being likened to something else, and the verse gives only one side of the likeness. Ar-Razi puts the question directly: the words require that a thing be compared to this sending down, so what is that thing? The verse does not say what was sent down either, or who the muqtasimin were. It leaves three gaps, and a surah in which to look for what fills them.",
+            "bn": "কামা আনযালনা আলাল মুকতাসিমীন: যেমন আমি নাযিল করেছিলাম মুকতাসিমদের উপর। আরবির এই চারটি শব্দ একা দাঁড়ায় না। শুরুতেই আছে কা, মানে 'যেমন'। অর্থাৎ কোনো কিছুকে অন্য কিছুর সঙ্গে মেলানো হচ্ছে, অথচ আয়াতে আছে তুলনার মাত্র এক পাশ। রাযী প্রশ্নটা সোজাসুজি তোলেন: কথাটির দাবি, এই নাযিল করার সঙ্গে কিছু একটার তুলনা হোক। সেই জিনিসটা কী? কী নাযিল হয়েছিল, আয়াত তা-ও বলে না, মুকতাসিম কারা ছিল তা-ও না। তিনটি ফাঁক থেকে যায়, আর সেগুলো ভরার মতো কথা খুঁজতে হয় সূরার ভেতরেই।"
+          },
+          {
+            "en": "The next verse describes these people as those who made the Qur'an into 'idin, portions, and the reflection on 15:91 takes up that word. This page stays with the four words before it. Behind them stand a gift, the seven oft-repeated and the great Qur'an, in 15:87; a counsel not to stretch the eyes toward what others enjoy, in 15:88; and a sentence to be spoken, I am the clear warner, in 15:89. Most of the commentators read here go back to the gift or to the warning for the missing half.",
+            "bn": "পরের আয়াত এই মানুষদের পরিচয় দেয়: তারা কুরআনকে ইদীন, অর্থাৎ টুকরো টুকরো করেছে। সে শব্দের আলোচনা আছে ১৫:৯১ আয়াতের তাদাব্বুরে। এখানে আমরা থাকব তার আগের চারটি শব্দে। এগুলোর পেছনে আছে এক দানের কথা, বারবার পঠিত সাতটি আয়াত আর মহান কুরআন (১৫:৮৭)। আছে এক উপদেশ, অন্যদের ভোগের জিনিসের দিকে চোখ না বাড়ানো (১৫:৮৮)। আর আছে মুখে বলার এক বাক্য, আমি তো স্পষ্ট সতর্ককারী (১৫:৮৯)। এখানে যাঁদের তাফসীর দেখা হয়েছে, তাঁদের বেশির ভাগ তুলনার হারানো পাশটি খোঁজেন ওই দানে অথবা ওই সতর্কবাণীতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reaching Back to the Gift",
+          "bn": "দানের আয়াতের সঙ্গে জোড়া"
+        },
+        "p": [
+          {
+            "en": "One answer joins the verse to 15:87. Az-Zamakhshari gives it as the first of two: We have given you, that is, We have sent down to you the like of what We sent down to the People of the Book, and they are the muqtasimin. Ar-Razi also lists it first. At-Tantawi paraphrases the whole in the same way: We gave you the seven and the great Qur'an as We sent down to those groups who divided their Book. On this reading what was sent down is scripture, and the likeness is between one revelation and another.",
+            "bn": "এক জবাব আয়াতটিকে জোড়ে ১৫:৮৭-র সঙ্গে। যামাখশারী দুটি ব্যাখ্যা দেন, এটি তার প্রথম। আমি আপনাকে দিয়েছি, মানে আপনার উপর তেমনই নাযিল করেছি যেমন নাযিল করেছিলাম আহলে কিতাবের উপর, আর তারাই মুকতাসিম। রাযীও এটিকে আগে রাখেন। তানতাবী পুরো কথাটা একইভাবে সাজিয়ে বলেন: আপনাকে সেই সাতটি আয়াত আর মহান কুরআন দিয়েছি, যেমন নাযিল করেছিলাম সেসব দলের উপর যারা নিজেদের কিতাব ভাগ করেছিল। এভাবে পড়লে যা নাযিল হয়েছিল তা কিতাব, আর তুলনাটা এক ওহীর সঙ্গে আরেক ওহীর।"
+          },
+          {
+            "en": "But 15:88 stands between the two halves. Az-Zamakhshari raises the objection himself and answers it. The comparison, he says, consoles the Messenger of Allah ﷺ over his people's denial, since others had treated other books in a similar way. So the surah pauses on what supports that consolation: not turning toward their worldly goods, not grieving over their disbelief, and giving himself wholly to the believers. Ar-Razi gives much the same answer. At-Tantawi relays from al-Alusi that, of the views he lists, this link with 15:87 is the nearest.",
+            "bn": "কিন্তু দুই পাশের মাঝখানে তো ১৫:৮৮ আছে। আপত্তিটা যামাখশারী নিজেই তোলেন, জবাবও দেন। তাঁর কথায়, এই তুলনা আল্লাহর রাসূল ﷺ-এর জন্য সান্ত্বনা। তাঁর কওম তাঁকে অস্বীকার করছে, আর অন্যরাও অন্য কিতাবের সঙ্গে এমনই করেছিল। তাই যে কথাগুলো সেই সান্ত্বনাকে মজবুত করে, সূরা মাঝখানে সেগুলো বলে নেয়: তাদের দুনিয়ার দিকে না তাকানো, তাদের কুফরের জন্য দুঃখ না করা, আর মন-প্রাণ দিয়ে মুমিনদের কাছে থাকা। রাযীর জবাবও প্রায় একই। তানতাবী আলূসী থেকে উদ্ধৃত করেন, তাঁর উল্লেখ করা মতগুলোর মধ্যে ১৫:৮৭-র সঙ্গে এই সম্পর্কটিই সবচেয়ে কাছের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reaching Back to the Warner",
+          "bn": "সতর্কবাণীর সঙ্গে জোড়া"
+        },
+        "p": [
+          {
+            "en": "The other answer joins the verse to 15:89. At-Tabari reads it so there: say to the idolaters, I am the warner who has made plain the affliction and punishment that may come down on you from Allah for persisting in your error, like what He sent down on those who divided the Qur'an. Al-Baghawi carries al-Farra''s wording of the sense: I warn you of a punishment like the punishment of the muqtasimin. As-Sa'di says as We sent down the penalty on them, and describes them as people who strove to bar others from Allah's path.",
+            "bn": "অন্য জবাব আয়াতটিকে জোড়ে ১৫:৮৯-এর সঙ্গে। সেখানে তাবারী এভাবেই পড়েন: মুশরিকদের বলুন, আমি সেই সতর্ককারী যে খুলে জানিয়ে দিয়েছে, ভুলে অটল থাকলে আল্লাহর পক্ষ থেকে তোমাদের উপর কী বিপদ ও শাস্তি নামতে পারে, যেমন তিনি নামিয়েছিলেন তাদের উপর যারা কুরআনকে ভাগ করেছিল। বাগাভী ফাররার ভাষায় অর্থটা আনেন: আমি তোমাদের সতর্ক করছি মুকতাসিমদের শাস্তির মতো এক শাস্তি সম্পর্কে। সা'দী বলেন, যেমন আমি তাদের উপর শাস্তি নামিয়েছিলাম। তাদের পরিচয় দেন এই বলে যে তারা মানুষকে আল্লাহর পথ থেকে ফেরাতে চেষ্টা করত।"
+          },
+          {
+            "en": "Al-Qurtubi notices what 15:89 leaves unsaid. A warner warns of something, yet no object is named. He takes the missing word to be punishment, understood from the warning itself, and compares 41:13, I have warned you of a thunderbolt like the thunderbolt of 'Ad and Thamud. Read this way, what was sent down is a penalty and not a book. Ibn 'Ashur allows both links, to the gift and to the warning. On either, he says, the speech passes from consoling the Prophet ﷺ to telling those who attacked the Qur'an that they will answer for it.",
+            "bn": "১৫:৮৯ কোন কথাটা না বলে রেখে দিয়েছে, কুরতুবী সেটা খেয়াল করেন। সতর্ককারী তো কোনো কিছু সম্পর্কে সতর্ক করেন, অথচ সেখানে তার নাম নেই। তাঁর মতে ঊহ্য শব্দটি শাস্তি, সতর্ক করার কথা থেকেই তা বোঝা যায়। তিনি মিলিয়ে দেখান ৪১:১৩: আমি তোমাদের সতর্ক করেছি আদ ও সামূদের বজ্রাঘাতের মতো এক বজ্রাঘাত সম্পর্কে। এভাবে পড়লে যা নাযিল হয়েছিল তা কিতাব নয়, শাস্তি। ইবন আশূর দান আর সতর্কবাণী, দুই দিকের সম্পর্কই মানেন। তাঁর কথায়, দুই ক্ষেত্রেই বক্তব্য নবী ﷺ-কে সান্ত্বনা দেওয়া থেকে এগিয়ে যায় কুরআনকে আক্রমণকারীদের কাছে: এর জবাব তাদের দিতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What One Small Letter Does",
+          "bn": "ছোট একটি হরফের কাজ"
+        },
+        "p": [
+          {
+            "en": "Even the ka is discussed. Al-Qurtubi records a view that it is extra: I have warned you of what We sent down on the muqtasimin, as in 42:11, laysa ka-mithlihi shay', there is nothing like Him. Another view keeps it: I have warned you of the like of it. Ar-Razi shows how a speaker can drop the thing compared and leave only the comparison; people say, I saw the like of the moon in beauty, and mean a person as beautiful as the moon. The reflection on 42:11 looks at how its two words of likeness sit together.",
+            "bn": "কা হরফটি নিয়েও আলোচনা আছে। কুরতুবী এক মত উল্লেখ করেন যে এটি বাড়তি: আমি তোমাদের সতর্ক করেছি সেই জিনিস সম্পর্কে, যা মুকতাসিমদের উপর নাযিল করেছিলাম। যেমন ৪২:১১ আয়াতে, লাইসা কামিসলিহী শাই', তাঁর মতো কিছুই নেই। আরেক মত হরফটিকে ধরে রাখে: সেটির মতো কিছু সম্পর্কে সতর্ক করেছি। রাযী দেখান, যার তুলনা তাকে উহ্য রেখে শুধু তুলনাটুকু বলা যায়। কেউ বলে, রূপে চাঁদের মতো দেখলাম, আর বোঝায় চাঁদের মতো সুন্দর এক মানুষকে। ৪২:১১ আয়াতে সাদৃশ্যের দুটি শব্দ কীভাবে পাশাপাশি বসেছে, তা আছে সে আয়াতের তাদাব্বুরে।"
+          },
+          {
+            "en": "Al-Qurtubi has a further possibility, and it looks forward instead of back: as We sent down punishment on the muqtasimin and sufficed you against the mockers, so proclaim what you are commanded. That ties the verse to 15:94 and 15:95. The preposition 'ala, on, has its own note. Ibn 'Ashur takes it here in the sense of on account of, comparing 2:185, and explains the phrase as what was sent in the matter of the muqtasimin, to their messengers. The commentators set these constructions side by side, and they are left side by side here.",
+            "bn": "কুরতুবীর কাছে আরেকটি সম্ভাবনা আছে, সেটি পেছনে নয়, সামনে তাকায়: যেমন আমি মুকতাসিমদের উপর শাস্তি নামিয়েছি আর উপহাসকারীদের বিরুদ্ধে আপনার জন্য যথেষ্ট হয়েছি, তাই যে আদেশ পেয়েছেন তা প্রকাশ্যে জানান। এতে আয়াতটি যুক্ত হয় ১৫:৯৪ ও ১৫:৯৫ আয়াতের সঙ্গে। আলা, অর্থাৎ 'উপর', এ শব্দ নিয়েও কথা আছে। ইবন আশূর এখানে এর অর্থ ধরেন 'কারণে', মিলিয়ে দেখান ২:১৮৫। তাঁর ব্যাখ্যায় কথাটি দাঁড়ায়, মুকতাসিমদের ব্যাপারে তাদের রাসূলদের উপর যা নাযিল হয়েছিল। তাফসীরকারেরা এই গঠনগুলো পাশাপাশি রেখেছেন, এখানেও তা পাশাপাশিই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sharing Out, or Swearing Together",
+          "bn": "ভাগাভাগি, নাকি একজোট কসম"
+        },
+        "p": [
+          {
+            "en": "The name itself can be heard two ways. At-Tantawi and Ibn 'Ashur derive it from dividing a thing into parts, and Ibn 'Ashur adds that the form suggests effort, people who took trouble over the dividing. Ibn Kathir hears an oath: al-muqtasimin are those who swore a pact to oppose the prophets, deny them and harm them. Ar-Razi states the difference in a line. If they are the people of Salih (AS), the word comes from qasam, an oath, and not from qisma, sharing out, and he calls this the choice of Ibn Qutayba.",
+            "bn": "নামটি দুই ভাবে শোনা যায়। তানতাবী ও ইবন আশূর একে আনেন কোনো জিনিস ভাগ ভাগ করার অর্থ থেকে। ইবন আশূর যোগ করেন, শব্দের গড়নে চেষ্টার ভাব আছে, যেন তারা খেটেখুটে ভাগ করেছিল। ইবন কাসীর এখানে শোনেন কসম: মুকতাসিম তারাই, যারা নবীদের বিরোধিতা করতে, তাঁদের অস্বীকার করতে আর কষ্ট দিতে কসম খেয়ে জোট বেঁধেছিল। রাযী পার্থক্যটা এক কথায় বলে দেন। তারা যদি সালিহ (আঃ)-এর কওম হয়, তবে শব্দটি এসেছে কাসাম, মানে কসম থেকে, কিসমা বা ভাগাভাগি থেকে নয়। তিনি জানান, ইবন কুতাইবা এটিই বেছে নিয়েছেন।"
+          },
+          {
+            "en": "Ibn Kathir builds his case from the Qur'an. Men of Salih's (AS) city said, swear to each other by Allah that we will attack him and his family by night (27:49). Others swore their strongest oaths that Allah would not raise the dead (16:38). Some are reminded that they once swore they would never pass away (14:44), and some had sworn that Allah's mercy would not reach certain people (7:49). It is as though, he says, they denied nothing without swearing to it, and so they were called muqtasimin. Al-Akhfash, in al-Qurtubi, likewise has people who bound themselves together by oaths.",
+            "bn": "ইবন কাসীর তাঁর কথা সাজান কুরআন থেকেই। সালিহ (আঃ)-এর শহরের কিছু লোক বলেছিল, আল্লাহর নামে পরস্পর কসম খাও, রাতে আমরা তাঁর ও তাঁর পরিবারের উপর হামলা করব (২৭:৪৯)। অন্যরা জোরালো কসম খেয়েছিল, আল্লাহ মৃতদের ওঠাবেন না (১৬:৩৮)। কাউকে মনে করিয়ে দেওয়া হয়, একদিন তোমরা কসম খেতে যে তোমাদের কোনো পতন নেই (১৪:৪৪)। আবার কেউ কসম খেয়েছিল, অমুক লোকদের কাছে আল্লাহর রহমত পৌঁছাবে না (৭:৪৯)। তাঁর ভাষায়, যেন কসম না খেয়ে তারা কিছুই অস্বীকার করত না, তাই নাম হলো মুকতাসিম। কুরতুবীর বর্ণনায় আখফাশও বলেন, তারা কসম খেয়ে একে অন্যের সঙ্গে জোট বেঁধেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Has Been Named",
+          "bn": "যাদের নাম নেওয়া হয়েছে"
+        },
+        "p": [
+          {
+            "en": "So who were they? Ibn 'Abbas (RA), in al-Bukhari's Sahih (4706), explains this verse by the Jews and the Christians, who believed in part and disbelieved in part; the wording is given in the reflection on 15:91. At-Tabari has the same from him by several chains, and the answer People of the Book from Sa'id ibn Jubayr and al-Hasan too. Mujahid says they divided their own book and split it up. 'Ikrima explains the name by mockery: one would say this surah is mine, and another, that one is mine.",
+            "bn": "তাহলে তারা কারা? বুখারীর সহীহ গ্রন্থে (৪৭০৬) ইবন আব্বাস (রাঃ) এ আয়াতের ব্যাখ্যায় বলেন ইয়াহূদী ও খ্রিস্টানদের কথা, যারা কিছু অংশে ঈমান এনেছিল আর কিছু অংশ অস্বীকার করেছিল। বর্ণনাটির ভাষা আছে ১৫:৯১ আয়াতের তাদাব্বুরে। তাবারী কয়েকটি সনদে তাঁর কাছ থেকে একই কথা আনেন। সাঈদ ইবন জুবাইর ও হাসানের কাছ থেকেও আনেন একই জবাব: আহলে কিতাব। মুজাহিদ বলেন, তারা নিজেদের কিতাব ভাগ করে আলাদা আলাদা করে ফেলেছিল। ইকরিমা নামটির কারণ দেখেন ঠাট্টায়: একজন বলত এ সূরা আমার, আরেকজন বলত ওটা আমার।"
+          },
+          {
+            "en": "Others look to Makkah. Qatada, in at-Tabari, says a band of five from Quraysh. Another view, which at-Tabari gives without an owner, has men posted on the roads in the pilgrim season, each to tell arrivals that the Prophet ﷺ was mad, or a poet, or a sorcerer. Al-Qurtubi gives this from Muqatil and al-Farra' with sixteen men; az-Zamakhshari says twelve; ar-Razi relays from Ibn 'Abbas (RA) a number near forty. None of them grades these reports. Ibn Zayd names instead the men who swore against Salih (AS), nine in 27:48.",
+            "bn": "অন্যরা তাকান মক্কার দিকে। তাবারীর বর্ণনায় কাতাদা বলেন, কুরাইশের পাঁচজনের এক দল। আরেকটি মত তাবারী কারও নাম ছাড়াই আনেন: হজের মৌসুমে পথে পথে লোক বসানো হয়েছিল, যারা আগন্তুকদের বলবে নবী ﷺ পাগল, কিংবা কবি, কিংবা জাদুকর। কুরতুবী এ কথা আনেন মুকাতিল ও ফাররা থেকে, সংখ্যা ১৬। যামাখশারী বলেন ১২। রাযী ইবন আব্বাস (রাঃ) থেকে আনেন ৪০-এর কাছাকাছি এক সংখ্যা। বর্ণনাগুলোর মান তাঁরা কেউ বলে দেননি। ইবন যায়দ বলেন অন্য দলের কথা: যারা সালিহ (আঃ)-এর বিরুদ্ধে কসম খেয়েছিল, ২৭:৪৮ আয়াতে যারা নয়জন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where at-Tabari Declines to Choose",
+          "bn": "তাবারী যেখানে বেছে নেন না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lists these answers and then declines to fix one. It may be the people of the two Books; it may be the idolaters of Quraysh, who divided the Qur'an into poetry, soothsaying and old tales; it may be both; it may be those who swore against Salih (AS). Nothing in the revelation points to one party without the others, he says, nor does any report from the Messenger ﷺ, nor plain reason. So the wording stays wide: whoever divided a book of Allah, denying part and affirming part, and banded together in disobeying Him, and was overtaken by punishment before this verse came down.",
+            "bn": "তাবারী জবাবগুলো একে একে বলেন, তারপর কোনো একটিতে স্থির হতে রাজি হন না। হতে পারে দুই কিতাবের অনুসারীরা। হতে পারে কুরাইশের মুশরিকরা, যারা কুরআনকে কবিতা, গণকের কথা আর পুরোনো কাহিনি বলে ভাগ করেছিল। হতে পারে দুই দলই। হতে পারে তারা, যারা সালিহ (আঃ)-এর বিরুদ্ধে কসম খেয়েছিল। তাঁর যুক্তি, বাকিদের বাদ দিয়ে এক দলকে দেখিয়ে দেয় এমন কিছু ওহীতে নেই, রাসূল ﷺ-এর কোনো হাদীসে নেই, সাধারণ বুদ্ধিতেও নেই। তাই কথাটা ব্যাপকই থাকে: যে-ই আল্লাহর কিতাবকে ভাগ করে কিছু মেনেছে আর কিছু অস্বীকার করেছে, তাঁর নাফরমানিতে জোট বেঁধেছে, আর এ আয়াত নাযিলের আগেই শাস্তির মুখে পড়েছে।"
+          },
+          {
+            "en": "At-Tantawi also prefers a wide sense, covering the people of the two Books and the idolaters who made pacts against the prophets. Ibn 'Ashur does not go that far. The name is left general here, he says, and 15:91 explains it, so only two parties fit: men of Quraysh, or groups among the People of the Book. That leaves out the people of Salih (AS). The disagreement is real, and part of it turns on 15:91. Does that verse describe the muqtasimin, or, as ar-Razi reports from Ibn Zayd, begin a new sentence that is completed by the oath in 15:92?",
+            "bn": "তানতাবীও ব্যাপক অর্থটিই পছন্দ করেন: দুই কিতাবের অনুসারীরা, আর সেই মুশরিকরাও যারা নবীদের বিরুদ্ধে জোট বেঁধেছিল। ইবন আশূর অতদূর যান না। তাঁর মতে নামটি এখানে অস্পষ্ট রাখা হয়েছে, আর ১৫:৯১ তা খুলে দিয়েছে। তাই কেবল দুটি দলই এখানে খাটে: কুরাইশের কিছু লোক, অথবা আহলে কিতাবের কিছু দল। এতে সালিহ (আঃ)-এর কওম বাদ পড়ে। মতভেদটা সত্যিকারের, আর তার একটা অংশ ঘোরে ১৫:৯১ আয়াতকে ঘিরে। সে আয়াত কি মুকতাসিমদেরই পরিচয়? নাকি, রাযী যেমন ইবন যায়দ থেকে জানান, সেখানে শুরু হয়েছে নতুন বাক্য, যা পূর্ণ হয় ১৫:৯২-এর শপথে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Old Event, No One's Label",
+          "bn": "পুরোনো ঘটনা, কারও গায়ের তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. Some early authorities named Jews and Christians here, others men of Quraysh, others men of an older people. The verse describes what the text describes: people who divided something or swore a pact, and what Allah sent down. It licenses nothing against any living Jew or Christian, nor against any other person or community, and it gives nobody a word to pin on a neighbour. Where the phrase is read as punishment, the verse says We sent down. The act is Allah's own, and no human hand is asked to add to it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। প্রথম যুগের আলিমদের কেউ এখানে ইয়াহূদী ও খ্রিস্টানদের নাম নিয়েছেন, কেউ কুরাইশের কিছু লোকের, কেউ আরও পুরোনো এক কওমের। আয়াতটি যা বলছে তা-ই বলছে: কিছু মানুষ ভাগাভাগি করেছিল বা কসম খেয়ে জোট বেঁধেছিল, আর আল্লাহ কিছু নাযিল করেছিলেন। আজকের কোনো ইয়াহূদী বা খ্রিস্টানের বিরুদ্ধে, কিংবা অন্য কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। প্রতিবেশীর গায়ে সেঁটে দেওয়ার মতো কোনো নামও এটি কারও হাতে দেয় না। যাঁরা কথাটিকে শাস্তি অর্থে পড়েন, তাঁদের পাঠেও আয়াত বলে 'আমি নাযিল করেছি'। কাজটা আল্লাহর নিজের, কোনো মানুষকে তাতে হাত লাগাতে বলা হয়নি।"
+          },
+          {
+            "en": "The man told to speak in 15:89 was told to call himself a warner. On this passage Ibn Kathir cites a narration from Abu Musa (RA), in the two Sahihs, in which the Prophet ﷺ likens himself to a man who has seen an army and tells his people; some leave in time, and others do not believe him. The wording from al-Bukhari is given in the reflection on 53:56. It does not say who the muqtasimin were, and no report from the Prophet ﷺ naming them is cited in the commentaries read here. It shows what a warning is for: that people get away safely.",
+            "bn": "১৫:৮৯ আয়াতে যাঁকে কথা বলতে বলা হলো, তাঁকে নিজের পরিচয় দিতে বলা হলো সতর্ককারী বলে। এ অংশের আলোচনায় ইবন কাসীর দুই সহীহ গ্রন্থ থেকে আবূ মূসা (রাঃ)-এর একটি বর্ণনা আনেন। তাতে নবী ﷺ নিজেকে তুলনা করেন এমন এক মানুষের সঙ্গে, যে সেনাদল দেখে এসে নিজের কওমকে জানায়। কেউ সময় থাকতে সরে যায়, কেউ তাকে বিশ্বাস করে না। বুখারীর ভাষাটি আছে ৫৩:৫৬ আয়াতের তাদাব্বুরে। মুকতাসিম কারা, হাদীসটি তা বলে না। এখানে দেখা তাফসীরগুলোতেও নবী ﷺ থেকে তাদের পরিচয় জানানো কোনো বর্ণনা আসেনি। তবে সতর্ক করা হয় কেন, হাদীসটি তা দেখিয়ে দেয়: মানুষ যেন নিরাপদে সরে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Give My Word",
+          "bn": "কথা দেওয়ার আগে"
+        },
+        "p": [
+          {
+            "en": "Whichever answer seems stronger, these people did something together. They shared out a book, or shared out roads, or swore to each other by Allah. A plan that a person might be ashamed of alone can feel settled once others have agreed to it, and an oath can make it feel like loyalty. The men in 27:49 even agreed on the denial they would give afterwards. So before giving my word I can ask what the promise is for, and who will be harmed if I keep it.",
+            "bn": "যে জবাবই কারও কাছে বেশি ঠিক মনে হোক, এই মানুষগুলো কাজটা করেছিল একসঙ্গে। তারা কিতাব ভাগ করেছিল, অথবা পথ ভাগ করেছিল, অথবা আল্লাহর নামে পরস্পর কসম খেয়েছিল। যে পরিকল্পনায় একা থাকলে লজ্জা লাগত, অন্যরা রাজি হয়ে গেলে সেটাই স্বাভাবিক ঠেকে। আর কসম খেয়ে ফেললে মনে হয় এটাই তো বিশ্বস্ততা। ২৭:৪৯ আয়াতের লোকেরা তো পরে কী বলে অস্বীকার করবে, তা-ও আগেই ঠিক করে রেখেছিল। তাই কথা দেওয়ার আগে আমি জিজ্ঞেস করতে পারি, কথাটা কীসের জন্য, আর তা রাখলে কার ক্ষতি হবে।"
+          },
+          {
+            "en": "The report of the roads offers a smaller test. Travellers came to Makkah, and someone stood in the way with a ready word. I may never do that on a mountain pass, but I can do it at a table, when someone asks about a person, a book or a verse and I hand over my verdict before they have looked. Better to let them look. And the first reading joins this verse to a gift: scripture came down to people before, and the verse remembers them by what they did with it. The Qur'an has now come to me.",
+            "bn": "পথ ভাগ করার বর্ণনাটি আরও ছোট এক পরীক্ষা সামনে আনে। মুসাফিররা মক্কায় আসছিল, আর তৈরি এক কথা মুখে নিয়ে কেউ দাঁড়িয়ে ছিল তাদের পথে। পাহাড়ি পথে আমি হয়তো কখনো এমন করব না, কিন্তু খাবার টেবিলে বসেই করতে পারি। কেউ কোনো মানুষ, বই বা আয়াত সম্পর্কে জানতে চাইল, আর সে নিজে দেখার আগেই আমি তার হাতে নিজের রায় ধরিয়ে দিলাম। তার চেয়ে তাকে দেখতে দেওয়াই ভালো। আর প্রথম পাঠ তো এ আয়াতকে জোড়ে এক দানের সঙ্গে। আগের মানুষের কাছেও কিতাব এসেছিল, আর তা নিয়ে তারা যা করেছিল, আয়াত তাদের মনে রেখেছে সেই পরিচয়ে। এখন কুরআন এসেছে আমার কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "15:91": {
     "sections": [
       {
