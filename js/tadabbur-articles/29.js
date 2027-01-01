@@ -3911,6 +3911,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "Before It, No Other Book",
+          "bn": "এর আগে কোনো কিতাব নয়"
+        },
+        "p": [
+          {
+            "en": "Wa ma kunta tatlu min qablihi min kitabin: and you did not recite any book before it. The verse just before said that the Book was sent down to the Prophet ﷺ, and that some believed in it while others denied it (29:47). Now Allah turns to the man who carried it and speaks of his past. At-Tabari explains tatlu as you read, and before it as before this Book which I sent down to you. Al-Qurtubi likewise takes the pronoun back to the Book, the Qur'an. Much of the argument rests on that small phrase, before it.",
+            "bn": "ওয়া মা কুনতা তাতলূ মিন কাবলিহী মিন কিতাব: এর আগে তুমি কোনো কিতাব পড়োনি। ঠিক আগের আয়াতে বলা হয়েছে, নবী ﷺ-এর ওপর কিতাব নাযিল হয়েছে, কেউ তাতে ঈমান এনেছে আর কেউ অস্বীকার করেছে (২৯:৪৭)। এবার আল্লাহ কথা বলছেন সেই মানুষটির অতীত নিয়ে, যিনি এই কিতাব বয়ে এনেছেন। তাবারীর ব্যাখ্যায় তাতলূ মানে তুমি পড়তে, আর 'এর আগে' মানে তোমার ওপর আমার নাযিল করা এই কিতাবের আগে। কুরতুবীও সর্বনামটিকে কিতাবের দিকে, অর্থাৎ কুরআনের দিকে ফেরান। যুক্তির অনেকখানি ভার ওই ছোট্ট কথাটুকুর ওপর: এর আগে।"
+          },
+          {
+            "en": "Wa la takhuttuhu bi-yaminik: nor did you write it with your right hand. The verb is from kh-t-t, a root the Qur'an uses in this single place. At-Tabari puts the clause simply: you did not write with your right hand; you were unlettered, ummi. He supports this with the words of Ibn 'Abbas (RA), that the Prophet of Allah ﷺ was unlettered, reading nothing and writing nothing, and with those of Qatada, who explains the ummi as someone who does not write. Where the word ummi comes from is discussed in the reflection on 7:157.",
+            "bn": "ওয়ালা তাখুত্তুহূ বিইয়ামীনিক: আর তোমার ডান হাতে তা লেখোওনি। ক্রিয়াটি এসেছে খ-ত-ত ধাতু থেকে, কুরআনে এই ধাতুর ব্যবহার কেবল এই এক জায়গাতেই। তাবারী কথাটা সহজ করে বলেন: তুমি ডান হাতে লিখতে না, তুমি ছিলে উম্মি। সমর্থনে তিনি আনেন ইবন আব্বাস (রাঃ)-এর কথা: আল্লাহর নবী ﷺ ছিলেন উম্মি, কিছু পড়তেন না, কিছু লিখতেনও না। আনেন কাতাদার কথাও, যিনি উম্মির অর্থ করেন: যে লেখে না। উম্মি শব্দটি কোথা থেকে এল, সে আলোচনা আছে ৭:১৫৭ আয়াতের তাদাব্বুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Any Book, With Any Hand",
+          "bn": "না কোনো কিতাব, না কোনো হাত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir listens to how firmly this is said. The words before it any book are there, he notes, to strengthen the negation, and with your right hand strengthens it again. The right hand is named because that is how writing usually happens, so nobody should hear in it a hint that he wrote with the other. He compares 6:38, which speaks of a bird that flies with its two wings. Birds fly that way in any case, yet the verse names the wings.",
+            "bn": "কথাটা কত জোর দিয়ে বলা হয়েছে, ইবন কাসীর সেদিকে কান পাতেন। তিনি বলেন, 'এর আগে কোনো কিতাব' কথাটি এসেছে না-বাচক অর্থকে মজবুত করতে, আর 'তোমার ডান হাতে' কথাটি তাকে আরও একবার মজবুত করে। ডান হাতের নাম এসেছে, কারণ লেখার কাজ সাধারণত ওই হাতেই হয়। কাজেই অন্য হাতে লিখতেন, এমন ইশারা এখানে খোঁজার সুযোগ নেই। ইবন কাসীর তুলনা টানেন ৬:৩৮ আয়াতের সঙ্গে, যেখানে আছে দুই ডানায় ভর করে ওড়া পাখির কথা। পাখি তো ডানা দিয়েই ওড়ে, তবু আয়াত ডানার নাম নেয়।"
+          },
+          {
+            "en": "We may add an observation of our own. 2:79 warns those who write the scripture with their hands and then say, this is from Allah. There the hands are named to expose an invention. Here a hand is named to clear a man of one. A few verses later the Book is described as something recited to people (29:51). How it lives in the breasts of those who carry it is the subject of 29:49.",
+            "bn": "এখানে আমাদের নিজেদের একটা পর্যবেক্ষণ যোগ করি। ২:৭৯ আয়াতে কুরআন সতর্ক করে তাদের, যারা নিজ হাতে কিতাব লিখে বলে, এ আল্লাহর কাছ থেকে। সেখানে হাতের কথা এসেছে বানানো জিনিস ফাঁস করতে। আর এখানে হাতের কথা এসেছে একজন মানুষকে সেই অভিযোগ থেকে মুক্ত করতে। কয়েক আয়াত পরে কিতাবের পরিচয় আসে এভাবে: তা মানুষের সামনে তিলাওয়াত করা হয় (২৯:৫১)। এরপর যারা তা বহন করে তাদের বুকে কিতাব কীভাবে বেঁচে থাকে, সে কথা ২৯:৪৯ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Life in Plain View",
+          "bn": "সবার চোখের সামনে কাটানো জীবন"
+        },
+        "p": [
+          {
+            "en": "The proof works because it could be checked. The Muyassar counts this among the Prophet's ﷺ clear miracles and adds a short clause: and they know that. Ibn Kathir's picture of those years is given in the reflection on 29:49. As-Sa'di brings in his character as well. His people knew his truthfulness, his trustworthiness, his comings and goings and the rest of his circumstances, and they knew he neither wrote nor read a written line. That he brought this Book in such a state is, for as-Sa'di, among the clearest and most decisive proofs that it is from Allah.",
+            "bn": "এ প্রমাণ কাজ করে, কারণ তা যাচাই করা যেত। মুয়াসসার একে নবী ﷺ-এর সুস্পষ্ট মুজিযাগুলোর মধ্যে গোনে, আর ছোট্ট একটা কথা জুড়ে দেয়: তারা তা জানে। সেই বছরগুলোর যে ছবি ইবন কাসীর আঁকেন, তা আছে ২৯:৪৯ আয়াতের তাদাব্বুরে। সা'দী সঙ্গে আনেন তাঁর চরিত্রের কথাও। তাঁর সত্যবাদিতা, আমানতদারি, কোথায় যান কোথায় আসেন, তাঁর সব অবস্থাই তাঁর কওম জানত। জানত যে তিনি লেখেন না, লেখা কিছু পড়েনও না। এমন অবস্থায় তিনি এই কিতাব নিয়ে এলেন। সা'দীর কাছে এটি সবচেয়ে স্পষ্ট ও অকাট্য প্রমাণগুলোর একটি যে এ কিতাব আল্লাহর কাছ থেকে।"
+          },
+          {
+            "en": "An-Nahhas, quoted by al-Qurtubi, frames it as a proof for Quraysh. He ﷺ did not read, write or mix with the People of the Book, and there were none of them in Makkah; yet he brought its people the accounts of the prophets and the nations, and so the doubt was removed. Ma'arif al-Qur'an says the same of Makkah, and counts forty years lived this way. We understand both as speaking of a settled community with its scholars. The few individuals in the city whom the accusers pointed to are discussed at 16:103.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে নাহহাস একে কুরাইশের জন্য প্রমাণ হিসেবে সাজান। তিনি ﷺ পড়তেন না, লিখতেন না, আহলে কিতাবের সঙ্গে মেলামেশাও করতেন না, আর মক্কায় আহলে কিতাব ছিলও না। অথচ তিনি মক্কাবাসীর কাছে নিয়ে এলেন নবীদের আর নানা জাতির সংবাদ। এভাবেই সন্দেহ দূর হয়ে গেল। মাআরিফুল কুরআনও মক্কা সম্পর্কে একই কথা বলে, আর হিসাব দেয় এভাবে কাটানো চল্লিশ বছরের। আমরা বুঝি, দুজনেই বলছেন আলেমসহ বসবাস করা কোনো সম্প্রদায়ের কথা। অভিযোগকারীরা শহরের যে দু-একজন ব্যক্তির দিকে আঙুল তুলত, তাদের আলোচনা আছে ১৬:১০৩ আয়াতে।"
+          },
+          {
+            "en": "The commentators also look at what he brought. Al-Qurtubi says it was sent down to him at the very height of inimitability, holding news of the unseen and more. As-Sa'di recalls the challenge to masters of eloquence, determined opponents: bring its like, or a surah like it. They fell completely short, and he says they did not even think of trying. That challenge is treated at 2:23 and 2:24.",
+            "bn": "তিনি কী এনেছেন, তাফসীরকারেরা সেদিকেও তাকান। কুরতুবী বলেন, এ কিতাব তাঁর ওপর নাযিল হয়েছে অলৌকিকতার চূড়ান্ত পর্যায়ে, তাতে আছে গায়েবের খবর এবং আরও অনেক কিছু। সা'দী মনে করিয়ে দেন সেই চ্যালেঞ্জের কথা, যা দেওয়া হয়েছিল ভাষার ওস্তাদদের, যারা আবার কট্টর বিরোধীও ছিল: এর মতো কিছু আনো, কিংবা এর মতো একটি সূরা। তারা পুরোপুরি অক্ষম হলো। সা'দী বলেন, চেষ্টা করার কথা তাদের মনেও আসেনি। সে চ্যালেঞ্জের আলোচনা আছে ২:২৩ ও ২:২৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Could Have Said",
+          "bn": "তখন তারা যা বলতে পারত"
+        },
+        "p": [
+          {
+            "en": "Idhan la-rtaba al-mubtilun: in that case the falsifiers would have doubted. At-Tabari fills it in: had you been reading or writing before revelation came to you, they would for that reason have doubted you and what you brought them from your Lord. He gives their words from Qatada: this is only something Muhammad learned and wrote down. As-Sa'di and the Muyassar word it in much the same way: he learned it from the earlier books, or copied it out of them.",
+            "bn": "ইযাল লারতাবাল মুবতিলূন: তেমন হলে বাতিলপন্থীরা সন্দেহ করত। তাবারী কথাটা খুলে বলেন: ওহি আসার আগে তুমি যদি পড়তে বা লিখতে, তবে সে কারণেই তারা তোমাকে নিয়ে আর রবের কাছ থেকে তোমার আনা কিতাব নিয়ে সন্দেহে পড়ত। তারা কী বলত, কাতাদার সূত্রে তিনি তা-ও জানান: এ তো মুহাম্মাদ শিখে নিয়েছে আর লিখে রেখেছে। সা'দী আর মুয়াসসারের ভাষাও প্রায় একই: আগের কিতাবগুলো থেকে সে শিখেছে, কিংবা সেখান থেকে নকল করেছে।"
+          },
+          {
+            "en": "Al-Qurtubi hears a second objection. The doubt of the People of the Book would have had something to hang on, for they could say: the one we find in our books is unlettered, neither writing nor reading, and this is not he. Mujahid, in at-Tabari, says that they used to find this in their books, and so the verse came down; it is a Successor's report, and we give it as that. One fact, then, meets two suspicions: that he borrowed the Book, and that he did not fit the description.",
+            "bn": "কুরতুবী শোনেন দ্বিতীয় এক আপত্তি। তখন আহলে কিতাবের সন্দেহ ঝুলে থাকার মতো একটা অবলম্বন পেত। তারা বলতে পারত: আমাদের কিতাবে যাঁর কথা পাই তিনি উম্মি, লেখেন না, পড়েনও না, আর ইনি তো তিনি নন। তাবারীতে মুজাহিদ বলেন, তারা নিজেদের কিতাবে এ কথা পেত, তাই আয়াতটি নাযিল হয়। এটি একজন তাবেয়ির বর্ণনা, আমরা সেভাবেই তুলে ধরছি। তাহলে একটিমাত্র সত্য দুটি সন্দেহের জবাব দিচ্ছে: তিনি কিতাব ধার করেছেন, আর বর্ণনার সঙ্গে তিনি মেলেন না।"
+          },
+          {
+            "en": "Did the doubt then stay away? Ibn Kathir says no. They made the charge even while knowing that he was unlettered, and he quotes 25:5, where they speak of legends of the ancients that he has had written down. The reply to that charge is read at 25:6. So 29:48 does not promise that nobody would doubt. It shows that the doubt, when it came, had been left with nothing to stand on.",
+            "bn": "তবে কি সন্দেহ আর আসেনি? ইবন কাসীর বলেন, এসেছে। তিনি উম্মি, এ কথা জেনেও তারা অভিযোগটা করেছে। প্রমাণ হিসেবে তিনি আনেন ২৫:৫ আয়াত, যেখানে তারা বলে, এ তো আগের লোকদের কাহিনি, যা সে লিখিয়ে নিয়েছে। সে অভিযোগের জবাব পড়া হয়েছে ২৫:৬ আয়াতে। তাই ২৯:৪৮ এমন কথা দেয় না যে কেউ সন্দেহ করবে না। আয়াতটি দেখায়, সন্দেহ যখন এসেছে, তখন তার পায়ের নিচে কোনো মাটি ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Falsifiers, but Which Ones",
+          "bn": "বাতিলপন্থী, কিন্তু কারা"
+        },
+        "p": [
+          {
+            "en": "Who are al-mubtilun? At-Tabari describes them by their claim: those who say it is rhymed prose and soothsaying, and legends of the ancients. From Mujahid he relays one word, Quraysh. Al-Baghawi first says the idolaters of Makkah, closing that explanation with Qatada's name, and then reports from Muqatil that they are the Jews, who would have said he did not match the description in the Torah. Al-Qurtubi's own gloss is: from the People of the Book. Ibn Kathir names no community, only some ignorant people. We leave these readings side by side.",
+            "bn": "আল-মুবতিলূন কারা? তাবারী তাদের চেনান তাদের দাবি দিয়ে: যারা বলে এ ছন্দমেলানো গদ্য, গণকের কথা, আগের লোকদের কাহিনি। মুজাহিদ থেকে তিনি আনেন একটিমাত্র শব্দ: কুরাইশ। বাগাভী প্রথমে বলেন মক্কার মুশরিকরা, আর সেই ব্যাখ্যার শেষে কাতাদার নাম দেন। তারপর মুকাতিল থেকে জানান, তারা ইহুদিরা, যারা বলত তাওরাতের বর্ণনার সঙ্গে তিনি মেলেন না। কুরতুবীর নিজের ব্যাখ্যা: আহলে কিতাবের মধ্য থেকে। ইবন কাসীর কোনো সম্প্রদায়ের নাম নেন না, শুধু বলেন কিছু অজ্ঞ লোক। মতগুলো আমরা পাশাপাশিই রেখে দিলাম।"
+          },
+          {
+            "en": "The same word stands in four other verses: 7:173, 30:58, 40:78 and 45:27. In 30:58 it changes sides, for there the disbelievers throw it at the Prophet ﷺ and the believers. Our verse describes certain people and licenses nothing against any living person or community, Jewish, Christian or any other. Nor does it scold the honest questioner. Whoever sincerely asks where the Qur'an came from is asking what this very verse sets out to answer.",
+            "bn": "শব্দটি আরও চারটি আয়াতে আছে: ৭:১৭৩, ৩০:৫৮, ৪০:৭৮ আর ৪৫:২৭। ৩০:৫৮ আয়াতে তা পক্ষ বদলায়, সেখানে কাফিররাই নবী ﷺ ও মুমিনদের দিকে শব্দটা ছুড়ে মারে। আমাদের আয়াতটি কিছু লোকের বর্ণনা দিচ্ছে। ইহুদি, খ্রিস্টান বা অন্য কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। সৎ প্রশ্নকারীকেও আয়াত ধমক দেয় না। কুরআন কোথা থেকে এল, এ কথা যে মন থেকে জানতে চায়, তার প্রশ্নের জবাব দিতেই তো এই আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Paper at al-Hudaybiya",
+          "bn": "হুদাইবিয়ার সেই কাগজ"
+        },
+        "p": [
+          {
+            "en": "Did he ﷺ ever write in later years? Scholars asked because of the treaty of al-Hudaybiya, as al-Bara' (RA) tells it. In al-Bukhari (2698 and 3184) and Muslim (1783), 'Ali (RA) writes the document and puts in the words Messenger of Allah. The Makkans object. The Prophet ﷺ asks 'Ali to remove them, and he cannot bring himself to do it; Ma'arif al-Qur'an explains that he declined out of reverence. So the Prophet ﷺ removes the words with his own hand. So far these three agree.",
+            "bn": "পরের বছরগুলোতে তিনি ﷺ কি কখনো লিখেছেন? প্রশ্নটা আলেমদের মনে এসেছে হুদাইবিয়ার সন্ধির কারণে, যার বর্ণনা দেন বারা (রাঃ)। বুখারী (২৬৯৮ ও ৩১৮৪) আর মুসলিমে (১৭৮৩) আছে, আলী (রাঃ) দলিলটি লেখেন আর তাতে বসান 'আল্লাহর রাসূল' কথাটি। মক্কার লোকেরা আপত্তি তোলে। নবী ﷺ আলীকে কথাটা মুছে দিতে বলেন, কিন্তু আলীর হাত ওঠে না। মাআরিফুল কুরআন বোঝায়, শ্রদ্ধার কারণেই তিনি রাজি হননি। তখন নবী ﷺ নিজের হাতে কথাটা মুছে দেন। এ পর্যন্ত এই তিনটি বর্ণনা একমত।"
+          },
+          {
+            "en": "They differ over what follows. In al-Bukhari (2699) he took the document and wrote. Another of al-Bukhari's reports (4251) sets a remark inside that sentence: \"and he was not versed in writing, then he wrote\" (our translation). The one at 3184 says in passing that he \"used not to write\", and mentions only the erasing. In Muslim (1783) he asks to be shown the place, erases it, and the Arabic continues, and wrote, without naming who; the published English takes it as 'Ali (RA). In the report of Anas (RA), given at 13:36, he tells 'Ali what to write.",
+            "bn": "এরপর কী হলো, সেখানেই তফাত। বুখারীর এক বর্ণনায় (২৬৯৯) আছে, তিনি দলিলটি নিলেন ও লিখলেন। বুখারীর আরেক বর্ণনা (৪২৫১) ওই বাক্যের ভেতরেই একটা মন্তব্য রাখে: \"আর তিনি লেখায় পারদর্শী ছিলেন না, অতঃপর লিখলেন\" (আমাদের অনুবাদ)। ৩১৮৪ নম্বর বর্ণনায় কথার ফাঁকে বলা হয়েছে যে তিনি লিখতেন না, আর সেখানে শুধু মুছে দেওয়ার কথাই আছে। মুসলিমে (১৭৮৩) তিনি জায়গাটা দেখিয়ে দিতে বলেন, তারপর মুছে দেন। এরপর আরবিতে আছে 'এবং লিখলেন', কে লিখলেন তা বলা নেই। প্রকাশিত ইংরেজি অনুবাদ ধরেছে আলী (রাঃ)। ১৩:৩৬ আয়াতে দেওয়া আনাস (রাঃ)-এর বর্ণনায় তিনি আলীকে বলে দেন কী লিখতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When It Says He Wrote",
+          "bn": "'লিখলেন' কথাটির মানে"
+        },
+        "p": [
+          {
+            "en": "Some took the wording as it stands. Al-Qurtubi names the later scholars as-Simnani, Abu Dharr and al-Baji, who held that he wrote with his own hand that day. They saw no clash with his being unlettered or with this verse. It was a further miracle: with no learning behind it, Allah moved his hand and pen in strokes that read Ibn 'Abdullah. The narrator himself, they noted, still says he was not versed in writing. Al-Qurtubi's teacher Abu al-'Abbas Ahmad ibn 'Umar adds that the question is not a matter of decisive proof: reason does not rule it out, nor does anything decisive in the Shari'a.",
+            "bn": "একদল আলেম শব্দগুলোকে যেমন আছে তেমনই নিয়েছেন। কুরতুবী নাম নেন পরবর্তী যুগের আলেম সিমনানী, আবু যার আর বাজীর। তাঁদের মতে সেদিন তিনি নিজ হাতেই লিখেছিলেন। এতে তাঁর উম্মি হওয়ার সঙ্গে বা এই আয়াতের সঙ্গে তাঁরা কোনো বিরোধ দেখেননি। তাঁদের চোখে এ ছিল বাড়তি এক মুজিযা: কোনো শিক্ষা ছাড়াই আল্লাহ তাঁর হাত ও কলম এমনভাবে চালালেন যে রেখাগুলো পড়া গেল 'ইবন আবদুল্লাহ'। তাঁরা খেয়াল করান, বর্ণনাকারী নিজেও তখন বলছেন যে তিনি লেখায় পারদর্শী ছিলেন না। কুরতুবীর উস্তাদ আবুল আব্বাস আহমাদ ইবন উমর যোগ করেন, বিষয়টি অকাট্য দলিলের নয়। যুক্তি একে অসম্ভব বলে না, শরীয়তেও এমন অকাট্য কিছু নেই যা একে অসম্ভব করে।"
+          },
+          {
+            "en": "Others hold that he never wrote at all. Ibn Kathir says he remained so always, setting down no line and no letter, and he reads the words took it and wrote through another wording, in which he gave the order and it was written. Al-Qurtubi quotes a later scholar: the sign lies in his not writing, and miracles do not push one another aside; wrote means that he told one of his scribes to write. Al-Qurtubi calls it the sound view that he wrote not even one letter. Ibn Kathir adds, in fairness to al-Baji, that he seems to have meant a miracle and not a skill.",
+            "bn": "অন্যরা বলেন, তিনি কখনোই লেখেননি। ইবন কাসীরের কথা, তিনি সব সময় এমনই ছিলেন, একটি লাইনও লেখেননি, একটি অক্ষরও না। 'তিনি তা নিলেন ও লিখলেন' কথাটিকে তিনি বোঝেন আরেক বর্ণনার আলোয়: তিনি হুকুম দিলেন, আর লেখা হলো। কুরতুবী পরবর্তী যুগের এক আলেমের কথা আনেন: নিদর্শন তো তাঁর না লেখাতেই, আর এক মুজিযা আরেকটিকে ঠেলে সরায় না। 'লিখলেন' মানে তিনি কোনো লেখককে লিখতে বললেন। কুরতুবীর মতে সহীহ কথা এটাই যে তিনি একটি অক্ষরও লেখেননি। বাজীর প্রতি ইনসাফ করে ইবন কাসীর যোগ করেন, মনে হয় তিনি মুজিযার কথাই বোঝাতে চেয়েছেন, লেখার দক্ষতার কথা নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reports that some scholars went further and said he was later taught to read and write. It prefers the idiom, since a letter is credited to whoever has it written. It leaves room for a miracle that day, and says a few words make nobody literate. Al-Qurtubi also mentions reports brought by an-Naqqash about his writing and reading; Ibn 'Atiyya calls them weak, and nothing is built on them here. We take no side. This verse speaks of the time before revelation, and about that time these commentators do not differ.",
+            "bn": "মাআরিফুল কুরআন জানায়, কেউ কেউ আরও এগিয়ে বলেছেন, পরে তাঁকে পড়া ও লেখা শেখানো হয়েছিল। এ তাফসীর প্রাধান্য দেয় ভাষার প্রচলিত ব্যবহারকে: যিনি চিঠি লেখান, চিঠিটা তাঁরই লেখা বলা হয়। সেদিন মুজিযা ঘটার সম্ভাবনাও সে খোলা রাখে, আর বলে, দু-চারটি শব্দ লিখলে কেউ শিক্ষিত হয়ে যায় না। তাঁর লেখা ও পড়া নিয়ে নাক্কাশের আনা কিছু বর্ণনার কথাও কুরতুবী উল্লেখ করেন। ইবন আতিয়্যা সেগুলোকে দুর্বল বলেন, তাই এখানে সেগুলোর ওপর কিছু দাঁড় করানো হয়নি। আমরা কোনো পক্ষ নিচ্ছি না। এই আয়াত বলছে ওহির আগের সময়ের কথা, আর সে সময় নিয়ে এই তাফসীরকারদের মধ্যে কোনো মতভেদ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scribes Around Him",
+          "bn": "তাঁর চারপাশে লেখকেরা"
+        },
+        "p": [
+          {
+            "en": "On either view, the Messenger ﷺ had others write for him. Ibn Kathir says he had scribes who wrote down the revelation before him, and his letters to distant regions. The later scholar quoted by al-Qurtubi counts twenty-six of them. Nor does the verse praise illiteracy in the rest of us. Ma'arif al-Qur'an calls it an honour and a miracle in him, and the reflection on 36:69 passes on a warning against using his example as an excuse. Someone who never had the chance to learn has nothing to be ashamed of; someone who has the chance should take it.",
+            "bn": "যে মতই নেওয়া হোক, রাসূল ﷺ অন্যদের দিয়ে লেখাতেন। ইবন কাসীর বলেন, তাঁর লেখকেরা ছিলেন। তাঁরা তাঁর সামনে বসে ওহি লিখতেন, দূর দূর অঞ্চলে পাঠানো তাঁর চিঠিও লিখতেন। কুরতুবীর উদ্ধৃত সেই পরবর্তী আলেম তাঁদের সংখ্যা গোনেন ছাব্বিশ। আমাদের বেলায় নিরক্ষরতার প্রশংসাও এ আয়াতে নেই। মাআরিফুল কুরআন একে তাঁর জন্য সম্মান ও মুজিযা বলে, আর ৩৬:৬৯ আয়াতের তাদাব্বুরে আছে তাঁর উদাহরণকে অজুহাত বানানোর বিরুদ্ধে সতর্কতা। শেখার সুযোগ যিনি কখনো পাননি, তাঁর লজ্জার কিছু নেই। সুযোগ যাঁর আছে, তাঁর উচিত তা কাজে লাগানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does My Doubt Have Ground",
+          "bn": "আমার সন্দেহের কি ভিত্তি আছে"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection. The answer to the charge had been lived for years, in front of everyone, before the charge was made. That leaves a question for the reader who carries a doubt. Does it rest on something I could write down and take to someone who knows? Then it deserves to be asked, without shame. Or has its ground gone already, and do I keep it because believing would ask something of me? Only I can tell which it is.",
+            "bn": "এবার আমাদের নিজেদের ভাবনা। অভিযোগ ওঠার বহু বছর আগে থেকেই তার জবাব সবার চোখের সামনে ছিল, একটা গোটা জীবনের ভেতরে। যে পাঠক মনে সন্দেহ বয়ে বেড়ান, তাঁর জন্য এখানে একটা প্রশ্ন থাকে। আমার সন্দেহ কি এমন কিছুর ওপর দাঁড়িয়ে, যা লিখে কোনো জানাশোনা মানুষের কাছে নিয়ে যেতে পারি? তাহলে তা জিজ্ঞেস করাই উচিত, লজ্জার কিছু নেই। নাকি তার ভিত্তি আগেই সরে গেছে, আর আমি তা ধরে রেখেছি কারণ ঈমান আমার কাছে কিছু চাইবে? কোনটা সত্যি, তা কেবল আমিই বলতে পারি।"
+          },
+          {
+            "en": "There is comfort here too. His case was his alone, and nobody's lack is a proof of prophethood after him ﷺ. Yet the verse shows that what people count as missing does not limit what Allah gives. A person who came late to reading, or whose schooling was cut short, can still learn a short surah by ear and live by it. And the one who reads easily might read a page of the Qur'an slowly today, remembering that it reached us through a man who had read no book before it.",
+            "bn": "এখানে সান্ত্বনাও আছে। তাঁর ব্যাপারটা ছিল কেবল তাঁরই, তাঁর ﷺ পরে কারও কমতি নবুওয়াতের প্রমাণ নয়। তবু আয়াতটি দেখায়, মানুষ যাকে কমতি ভাবে, তা আল্লাহর দানকে বেঁধে রাখতে পারে না। যিনি দেরিতে পড়তে শিখেছেন, কিংবা যাঁর লেখাপড়া মাঝপথে থেমে গেছে, তিনিও শুনে শুনে একটি ছোট সূরা শিখে সেই মতো চলতে পারেন। আর যিনি অনায়াসে পড়তে পারেন, তিনি আজ ধীরে ধীরে কুরআনের একটি পাতা পড়ুন। মনে রাখুন, এ কিতাব আমাদের কাছে এসেছে এমন একজনের মাধ্যমে, যিনি এর আগে কোনো কিতাব পড়েননি।"
+          }
+        ]
+      }
+    ]
+  },
   "29:49": {
     "sections": [
       {

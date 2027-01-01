@@ -74323,6 +74323,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh a message by whether it is true, not by the rank of those who bring it or follow it. What the eye counts as low may be honoured with Allah.",
     "lessonBn": "কথাটা সত্য কি না, তা দিয়েই বিচার করুন; কে আনল বা কারা মানল, তাদের মর্যাদা দিয়ে নয়। চোখ যাকে ছোট দেখে, আল্লাহর কাছে সে সম্মানিত হতে পারে।"
+  },
+  "29:48": {
+    "reflectionEn": "Everyone around him knew this much: he read no books, and his right hand had never written one. In another life that might have been counted as something missing. Here Allah names it as a proof. Had he been a reader, the doubters would have had something to hold on to. They had nothing, and some of them doubted all the same. So I learn two things about myself. What I call my lack is known to Allah, and it does not stop Him from giving. And my doubts deserve an honest look: do they stand on something, or do I simply prefer them? The Book is open before me today. Do I come to it to learn, or to find a reason to stay as I am?",
+    "reflectionBn": "আশপাশের সবাই তাঁর সম্পর্কে এটুকু জানত: তিনি কোনো বই পড়েননি, তাঁর ডান হাত কখনো কিছু লেখেনি। অন্য কারও জীবনে হয়তো একে কমতি বলেই ধরা হতো। এখানে আল্লাহ একেই প্রমাণ হিসেবে তুলে ধরছেন। তিনি পড়ুয়া মানুষ হলে সন্দেহকারীরা ধরার মতো কিছু একটা পেয়ে যেত। তেমন কিছুই তাদের হাতে ছিল না, তবু কেউ কেউ সন্দেহ করেছে। এখান থেকে নিজের ব্যাপারে দুটো কথা শিখি। যাকে আমি নিজের কমতি বলি, আল্লাহ তা জানেন, আর সেটা তাঁর দেওয়াকে আটকাতে পারে না। আর আমার সন্দেহগুলোর দিকেও সৎভাবে তাকানো দরকার: সেগুলো কি কিছুর ওপর দাঁড়িয়ে আছে, নাকি সন্দেহ করতেই আমার ভালো লাগে? কিতাব আজ আমার সামনে খোলা। আমি কি শিখতে আসি, নাকি যেমন আছি তেমনই থেকে যাওয়ার অজুহাত খুঁজতে?",
+    "pointsEn": [
+      "Which doubt of mine has a real question behind it, and which one do I keep because it asks nothing of me?",
+      "What do I think of as missing in me, and have I ever asked Allah to bring good through that very place?",
+      "When I pass on something about Islam, do I say plainly where I learned it?",
+      "Do I judge what people say by their schooling and status, or do I listen for whether it is true?",
+      "I can open the Qur'an and read it. How much of today have I given to that gift?"
+    ],
+    "pointsBn": [
+      "আমার কোন সন্দেহের পেছনে সত্যিকারের প্রশ্ন আছে, আর কোনটা পুষে রাখি শুধু এজন্য যে তা আমার কাছে কিছু দাবি করে না?",
+      "নিজের মধ্যে কোন জিনিসটার অভাব আমি টের পাই? ঠিক সেই জায়গা দিয়েই কল্যাণ আনতে আল্লাহর কাছে কি কখনো চেয়েছি?",
+      "দ্বীনের কোনো কথা অন্যকে বলার সময় কোথা থেকে শিখেছি, তা কি খোলাখুলি বলি?",
+      "মানুষের কথা কি আমি তার ডিগ্রি আর মর্যাদা দেখে মাপি, নাকি কথাটা সত্য কি না সেদিকে কান দিই?",
+      "আমি কুরআন খুলে পড়তে পারি। আজকের দিনের কতটুকু সময় এই নিয়ামতকে দিয়েছি?"
+    ],
+    "lessonEn": "Bring your doubts to the Qur'an honestly and ask what they rest on, and trust that what you lack is no barrier to what Allah can give.",
+    "lessonBn": "নিজের সন্দেহ নিয়ে সৎভাবে কুরআনের কাছে আসুন, দেখুন তা কিসের ওপর দাঁড়িয়ে আছে। আর ভরসা রাখুন, আপনার কমতি আল্লাহর দানকে আটকাতে পারে না।"
   }
 };
 
