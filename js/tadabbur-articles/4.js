@@ -7591,6 +7591,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:77": {
+    "sections": [
+      {
+        "h": {
+          "en": "Hands Told to Be Still",
+          "bn": "যে হাত থামিয়ে রাখা হলো"
+        },
+        "p": [
+          {
+            "en": "Kuffu aydiyakum wa-aqimu as-salata wa-atu az-zakah: restrain your hands, establish prayer and give zakah. The verses just before, 4:74 to 4:76, call the believers of that time to fight for the oppressed held in Makkah. Now the passage looks back at people who had once been given the opposite instruction. It opens with a-lam tara, have you not seen. At-Tabari explains this as sight with the heart: have you not seen with your heart, O Muhammad, and so come to know, about those who were told this?",
+            "bn": "কুফফূ আইদিয়াকুম ওয়া আকীমুস সালাতা ওয়া আতুয যাকাহ: তোমাদের হাত থামিয়ে রাখো, নামায কায়েম করো, যাকাত দাও। ঠিক আগের আয়াতগুলো, ৪:৭৪ থেকে ৪:৭৬, সেই যুগের মুমিনদের ডাকছিল মক্কায় আটকে পড়া মজলুমদের জন্য লড়তে। এবার কথা ফিরে তাকায় এমন মানুষদের দিকে, যাদের একসময় উল্টো হুকুম দেওয়া হয়েছিল। শুরুটা আলাম তারা দিয়ে: তুমি কি দেখোনি? তাবারীর ব্যাখ্যায় এ দেখা অন্তরের দেখা: হে মুহাম্মাদ, যাদের এ কথা বলা হয়েছিল, আপনি কি অন্তর দিয়ে তাদের দেখে জেনে নেননি?"
+          },
+          {
+            "en": "Ibn Kathir describes the time. In Makkah, at the beginning of Islam, the believers were commanded to pray, to support the poor among them, to pardon the idolaters and to be patient for a while. They burned with longing to be allowed to fight. He gives reasons why the time was not right: they were few and their enemies many, and they were living in their own city, a sacred land and the noblest place on earth. The command came in Madinah, once they had a home, strength and helpers. How leave was first given is told in the article on 22:39.",
+            "bn": "সময়টার ছবি আঁকেন ইবন কাসীর। ইসলামের শুরুতে, মক্কায়, মুমিনদের উপর হুকুম ছিল নামায পড়ার, নিজেদের গরিবদের পাশে দাঁড়ানোর, মুশরিকদের মাফ করার আর কিছুকাল সবর করার। লড়াইয়ের অনুমতির জন্য তাঁদের মন পুড়ত। কিন্তু সময়টা এর উপযোগী ছিল না। ইবন কাসীর কারণও বলেন: তাঁরা ছিলেন অল্প, শত্রু অনেক। আর তাঁরা থাকতেন নিজেদের শহরে, যা হারাম এলাকা, পৃথিবীর সবচেয়ে সম্মানিত জায়গা। হুকুম এল মদীনায়, যখন তাঁদের ঘর হলো, শক্তি হলো, সাহায্যকারী হলো। প্রথম অনুমতি কীভাবে এসেছিল, সে কথা আছে ২২:৩৯-এর লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Commanded to Pardon",
+          "bn": "হুকুম ছিল মাফ করার"
+        },
+        "p": [
+          {
+            "en": "An-Nasa'i records a scene from those days (3086), and gives no grading with it: \"It was narrated from Ibn Abbas: that Abdur-Rahman bin Awf and some of his companions came to the Prophet in Makkah and said: \"O Messenger of Allah! We were respected when we were idolaters and when we believed, we were humiliated.\" He said: \"I have been commanded to pardon, so do not fight.\" Then, when Allah caused us to move to Al-Madinah, He commanded us to fight, but they refrained. Then Allah, the Mighty and Sublime, revealed: Have you not seen those who were told to hold back their hands (from fighting) and perform As-Salah\"",
+            "bn": "সেই দিনগুলোর এক দৃশ্য নাসাঈ বর্ণনা করেছেন (৩০৮৬), আর এর সঙ্গে কোনো মান উল্লেখ করেননি: \"ইবন আব্বাস থেকে বর্ণিত: আবদুর রহমান ইবন আওফ ও তাঁর কয়েকজন সঙ্গী মক্কায় নবীর কাছে এসে বললেন: 'হে আল্লাহর রাসূল! আমরা যখন মুশরিক ছিলাম তখন সম্মানে ছিলাম, আর ঈমান আনার পর লাঞ্ছিত হলাম।' তিনি বললেন: 'আমাকে মাফ করার হুকুম দেওয়া হয়েছে, তাই তোমরা লড়াই কোরো না।' তারপর আল্লাহ যখন আমাদের মদীনায় নিয়ে এলেন, তিনি আমাদের লড়াইয়ের হুকুম দিলেন, কিন্তু তারা বিরত রইল। তখন মহান ও পরাক্রমশালী আল্লাহ নাযিল করলেন: তুমি কি তাদের দেখোনি, যাদের বলা হয়েছিল তোমাদের হাত (লড়াই থেকে) থামিয়ে রাখো আর নামায কায়েম করো।\""
+          },
+          {
+            "en": "Al-Qurtubi, Ibn Kathir and at-Tabari all bring this report. It names a man who asked; of those who held back it says only they. Al-Baghawi writes that the command was hard on some of them, and no commentary read here puts a name to that party. At-Tabari also relays from Qatada, and al-Baghawi from al-Kalbi, accounts about Muslims in Makkah who asked leave to fight and were told to wait. Neither is given a grading, so they are only mentioned.",
+            "bn": "কুরতুবী, ইবন কাসীর ও তাবারী তিনজনই বর্ণনাটি এনেছেন। যিনি জানতে চেয়েছিলেন, এতে তাঁর নাম আছে। যারা বিরত রইল, তাদের বেলায় আছে শুধু 'তারা'। বাগাভী লেখেন, হুকুমটা তাঁদের কারও কারও কাছে কঠিন লেগেছিল। এখানে পড়া কোনো তাফসীরই সেই দলের কারও নাম বলে না। মক্কার মুসলিমরা লড়াইয়ের অনুমতি চেয়েছিলেন আর তাঁদের অপেক্ষা করতে বলা হয়েছিল, এমন বর্ণনা তাবারী কাতাদা থেকে আর বাগাভী কালবী থেকেও আনেন। কোনোটিরই মান বলা হয়নি, তাই শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Work for Waiting Hands",
+          "bn": "অপেক্ষার দিনের কাজ"
+        },
+        "p": [
+          {
+            "en": "The same sentence that held their hands back also gave them something to do. At-Tabari explains the two orders: perform the prayer Allah made obligatory on you, within its limits, and give zakah to those Allah assigned it to, as a purification of your bodies and your wealth. Ibn Kathir and as-Sa'di add a note about the word. In Makkah it meant comforting the poor, not the zakah known by its fixed thresholds; that, as-Sa'di says, was made obligatory only in Madinah.",
+            "bn": "যে বাক্য তাঁদের হাত থামাল, সেই বাক্যই তাঁদের হাতে কাজও তুলে দিল। তাবারী দুটি হুকুমের ব্যাখ্যা দেন: আল্লাহ যে নামায ফরয করেছেন তা তার সীমা মেনে আদায় করো, আর আল্লাহ যাদের হকদার করেছেন তাদের যাকাত দাও, তোমাদের শরীর ও সম্পদ পবিত্র করার জন্য। যাকাত শব্দটি নিয়ে ইবন কাসীর ও সা'দী একটি কথা যোগ করেন। মক্কায় এর মানে ছিল গরিবের পাশে দাঁড়ানো, নির্দিষ্ট নিসাবের যাকাত নয়। সা'দী বলেন, সেই যাকাত ফরয হয়েছে মদীনায়।"
+          },
+          {
+            "en": "As-Sa'di looks for the wisdom in the delay. Allah lays down His laws in a way that does not crush His servants, beginning with what matters most and what is easiest. Had fighting been imposed while they were few and poorly equipped, he writes, Islam itself might have faded away, so the greater good was guarded. What suited those days was to carry out the orders of those days, and he quotes 4:66: had they done what they were counselled, it would have been better for them.",
+            "bn": "দেরির হিকমত খোঁজেন সা'দী। আল্লাহ এমনভাবে বিধান দেন যাতে বান্দার উপর তা দুঃসহ না হয়। শুরু করেন সবচেয়ে জরুরি আর সবচেয়ে সহজটা দিয়ে। তিনি লেখেন, সংখ্যা আর সরঞ্জাম যখন এত কম, তখন লড়াই ফরয হলে ইসলামই মুছে যাওয়ার পথে যেত। তাই বড় কল্যাণটা রক্ষা করা হলো। সেই দিনগুলোতে মানানসই ছিল সেই দিনের হুকুমগুলোই পালন করা। এখানে তিনি ৪:৬৬ আয়াত আনেন: যে উপদেশ তাদের দেওয়া হয় তা পালন করলে তাদের জন্যই ভালো হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Made Up That Party?",
+          "bn": "কারা ছিল সেই দলে?"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma kutiba 'alayhimu al-qital idha fariqun minhum yakhshawna an-nas: then, when fighting was prescribed for them, at once a party of them feared people. On who they were, the commentators divide. At-Tabari says it has been mentioned that the verse came down about some of the Companions, who believed before fighting was made obligatory, asked for it, and found it hard when it came. He cites Ibn Abbas, 'Ikrima, Qatada and as-Suddi. Al-Hasan, in al-Qurtubi, also says it is about believers: their fear was the kind human beings are made with, and not defiance.",
+            "bn": "ফালাম্মা কুতিবা আলাইহিমুল কিতালু ইযা ফারীকুম মিনহুম ইয়াখশাওনান নাস: তারপর যখন তাদের উপর লড়াই ফরয হলো, অমনি তাদের একদল মানুষকে ভয় করতে লাগল। এরা কারা, তা নিয়ে তাফসীরকারদের মত ভাগ হয়ে যায়। তাবারী বলেন, উল্লেখ করা হয়েছে যে আয়াতটি নেমেছে কয়েকজন সাহাবীকে নিয়ে। লড়াই ফরয হওয়ার আগেই তাঁরা ঈমান এনেছিলেন, এর হুকুম চেয়েছিলেন, আর হুকুম আসার পর তা কঠিন লেগেছিল। তিনি ইবন আব্বাস, ইকরিমা, কাতাদা ও সুদ্দীর বর্ণনা আনেন। কুরতুবীতে হাসানও বলেন, কথাটা মুমিনদের নিয়েই: এ ভয় মানুষের স্বভাবের ভয়, অবাধ্যতা নয়।"
+          },
+          {
+            "en": "Al-Qurtubi relays another view, that this describes the hypocrites, and judges it closer to the flow of the verse. Allah forbid, he writes, that such words should come from a noble Companion who knows that lifespans are fixed and provision is apportioned. They carried out Allah's commands, hearing and obeying, and held that reaching the lasting home was better than staying in the passing one. He leaves room for one case only: a speaker whose foot was not yet firm in faith, since people of faith differ in its degrees.",
+            "bn": "কুরতুবী আরেকটি মত আনেন: এ বর্ণনা মুনাফিকদের। আয়াতের ধারার সঙ্গে এটিই তাঁর কাছে বেশি মেলে। তিনি লেখেন, আল্লাহর পানাহ, এমন কথা কোনো সম্মানিত সাহাবীর মুখ থেকে বের হতে পারে না, যিনি জানেন হায়াত নির্ধারিত আর রিযিক বণ্টন করা। তাঁরা তো আল্লাহর হুকুম শুনতেন, মানতেন, পালন করতেন। এই ক্ষণস্থায়ী ঘরে থাকার চেয়ে চিরস্থায়ী ঘরে পৌঁছানোকেই তাঁরা ভালো মনে করতেন। তিনি শুধু একটা সম্ভাবনা খোলা রাখেন: কথাটা এমন কারও, ঈমানে যার পা তখনো মজবুত হয়নি। কারণ ঈমানদারদের মধ্যেও স্তরের তফাত আছে।"
+          },
+          {
+            "en": "Al-Baghawi sets out three answers without choosing: hypocrites; or believers not yet firmly grounded in knowledge, who spoke from fear and not from conviction, and then repented; or people who had believed and turned hypocrite when the command came. At-Tabari also reports from Mujahid that the verse and those after it concern the Jews, and beside that a report from Ibn Abbas that Allah forbade this community to do as they had done. None of these views licenses anything against any Jew, or against any living person or community.",
+            "bn": "বাগাভী তিনটি জবাব পাশাপাশি রাখেন, কোনোটি বেছে নেন না। এরা মুনাফিক। অথবা এমন মুমিন, ইলমে যাদের ভিত তখনো পাকা হয়নি, কথাটা বলেছিল ভয়ে, বিশ্বাস থেকে নয়, পরে তওবাও করেছে। অথবা এমন লোক, যারা ঈমান এনেছিল, কিন্তু হুকুম আসার পর মুনাফিক হয়ে যায়। তাবারী মুজাহিদ থেকে এটাও বর্ণনা করেন যে এ আয়াত ও পরের কয়েকটি ইহুদিদের নিয়ে। এর পাশে আনেন ইবন আব্বাসের বর্ণনা: আল্লাহ এই উম্মতকে তাদের মতো কাজ করতে নিষেধ করেছেন। এসব মতের কোনোটিই কোনো ইহুদির বিরুদ্ধে, বা জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Fear Owed to Allah",
+          "bn": "যে ভয় আল্লাহর পাওনা"
+        },
+        "p": [
+          {
+            "en": "Ka-khashyati Allahi aw ashadda khashya: as Allah is feared, or with greater fear. Al-Baghawi takes the people feared to be the idolaters of Makkah, and the likeness to be their own fear of Allah. Al-Qurtubi, giving the view that these were hypocrites, explains it as fearing death at the idolaters' hands the way they feared death from Allah; the greater fear, he adds, is so in their own eyes and belief.",
+            "bn": "কাখাশইয়াতিল্লাহি আও আশাদ্দা খাশইয়াহ: আল্লাহকে ভয় করার মতো, অথবা তার চেয়েও বেশি ভয়। বাগাভীর মতে, যাদের ভয় করা হচ্ছিল তারা মক্কার মুশরিক, আর তুলনাটা তাদের নিজেদের আল্লাহভীতির সঙ্গে। এরা মুনাফিক, এই মতটি বলতে গিয়ে কুরতুবী ব্যাখ্যা দেন: আল্লাহর দিক থেকে আসা মৃত্যুকে তারা যেমন ভয় করত, মুশরিকদের হাতে মরাকেও তেমনি ভয় করছিল। আর 'তার চেয়েও বেশি' কথাটা তাদের নিজেদের চোখে, নিজেদের ধারণায়।"
+          },
+          {
+            "en": "Does or mean that the matter is in doubt? Ibn Kathir, commenting on 2:200, lists this verse among others built the same way and says it is certainly not doubt: the word confirms that the thing is so, or more than so. The reflection on 2:200 takes the question further. Fear of harm, as al-Hasan's remark allows, is part of how people are made. What the verse weighs, as we read it, is whose displeasure counts for more when the two pull apart.",
+            "bn": "'অথবা' মানে কি এখানে সন্দেহ আছে? ২:২০০ আয়াতের তাফসীরে ইবন কাসীর একই গড়নের কয়েকটি আয়াতের মধ্যে এটিকেও রাখেন। তিনি বলেন, এ কিছুতেই সন্দেহ নয়। শব্দটি নিশ্চিত করে যে ব্যাপারটা এমনই, বা এর চেয়েও বেশি। এ আলোচনা আরও আছে ২:২০০-এর লেখায়। হাসানের কথা থেকে বোঝা যায়, ক্ষতির ভয় মানুষের স্বভাবেই আছে। আমাদের পাঠে আয়াতটি মেপে দেখে অন্য জিনিস: মানুষ আর আল্লাহর সন্তুষ্টি যখন দুই দিকে টানে, কার অসন্তুষ্টি আমার কাছে বেশি ভারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plea for a Little Longer",
+          "bn": "আর কটা দিনের আবদার"
+        },
+        "p": [
+          {
+            "en": "Rabbana lima katabta 'alayna al-qital, law-la akhkhartana ila ajalin qarib: our Lord, why have You prescribed fighting for us? If only You had put it off for a short term. What is the short term? At-Tabari says: until they die on their beds and in their homes. Ibn Jurayj, as-Suddi and al-Baghawi also say it is death. Ibn Kathir takes it as some later time, because fighting means bloodshed, orphaned children and widowed women; as-Sa'di agrees that it is a later time. The reply in 4:78, that death reaches everyone, has its own article.",
+            "bn": "রাব্বানা লিমা কাতাবতা আলাইনাল কিতাল, লাওলা আখখারতানা ইলা আজালিন কারীব: হে আমাদের রব, আমাদের উপর লড়াই কেন ফরয করলেন? অল্প কিছু সময় যদি পিছিয়ে দিতেন! অল্প সময়টা কত দূর? তাবারী বলেন, যত দিন না তারা নিজেদের ঘরে, নিজেদের বিছানায় মারা যায়। ইবন জুরাইজ, সুদ্দী ও বাগাভীও বলেন, এ হলো মৃত্যু। ইবন কাসীর বোঝেন পরের কোনো সময়, কারণ লড়াই মানে রক্তপাত, এতিম শিশু আর বিধবা নারী। সা'দীও বলেন, পরের কোনো সময়। মৃত্যু সবার কাছে পৌঁছায়, ৪:৭৮ আয়াতের এ জবাব নিয়ে আলাদা লেখা আছে।"
+          },
+          {
+            "en": "How grave were these words? As-Sa'di hears annoyance and objection in them, where acceptance and patience were called for. Ma'arif al-Qur'an, drawing on Bayan al-Qur'an, reads them more gently: a soft complaint and not an objection, from people who had at last found rest after long hurt. Perhaps it was never spoken aloud, since they said can mean they said within themselves, and passing thoughts are not counted as sins. To charge those Muslims with sin over it, the work says, is not correct.",
+            "bn": "কথাটা কতটা গুরুতর ছিল? সা'দী এতে শোনেন বিরক্তি আর আপত্তি, অথচ তখন দরকার ছিল মেনে নেওয়া আর সবর করা। মাআরিফুল কুরআন, বয়ানুল কুরআনের বরাতে, কথাটা নেয় আরও নরম করে: এ আপত্তি নয়, মৃদু অনুযোগ। দীর্ঘ কষ্টের পর মানুষগুলো সবে একটু শান্তি পেয়েছিলেন। হয়তো মুখে তা বলাও হয়নি, কারণ 'তারা বলল' মানে মনে মনে বলাও হতে পারে, আর মনে ভেসে আসা চিন্তা গুনাহ হিসেবে ধরা হয় না। এ কারণে সেই মুসলিমদের গুনাহগার বলা ঠিক নয়, বলে এই তাফসীর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Little, Beside What Lasts",
+          "bn": "যা থাকে তার পাশে সামান্য"
+        },
+        "p": [
+          {
+            "en": "Qul mata'u ad-dunya qalil, wal-akhiratu khayrun: say, the enjoyment of this world is little, and the Hereafter is better. At-Tabari gives the reason: this world perishes and so does what is in it, while the Hereafter remains and its bliss never ends. Al-Qurtubi explains mata' as the world's benefit and the enjoyment of its pleasures, called little because it does not last. As-Sa'di compares the two in themselves, in their pleasures and in their length: pleasures here come mixed with pain and worry, and a human life is short.",
+            "bn": "কুল মাতাউদ দুনইয়া কালীল, ওয়াল আখিরাতু খাইর: বলুন, দুনিয়ার ভোগ সামান্য, আর আখিরাত উত্তম। কারণটা তাবারী বলেন: দুনিয়া ফুরিয়ে যাবে, এর ভেতরের সবকিছুও। আখিরাত থেকে যাবে, তার নিয়ামতের শেষ নেই। কুরতুবীর ব্যাখ্যায় মাতা হলো দুনিয়ার উপকার আর তার স্বাদ উপভোগ। একে সামান্য বলা হয়েছে, কারণ এ টেকে না। সা'দী দুটিকে মেপে দেখেন তিন দিক থেকে: জিনিসটা নিজে কেমন, তার স্বাদ কেমন, আর তা কত দিনের। এখানকার স্বাদে মিশে থাকে কষ্ট আর দুশ্চিন্তা। আর মানুষের হায়াতও ছোট।"
+          },
+          {
+            "en": "Two sound narrations stand beside the clause. Al-Baghawi ends his comment, with his own chain, on al-Mustawrid's hadith about a finger dipped in the sea; Muslim records it (2858), and its wording is in the reflection on 9:38. As-Sa'di recalls the Prophet's ﷺ saying that the space of a whip in Paradise is better than this world and what is in it. Al-Bukhari records it (3250), and the reflection on 3:185 returns to it.",
+            "bn": "কথাটির পাশে দুটি সহীহ হাদীস দাঁড়ায়। বাগাভী নিজের সনদে মুস্তাওরিদের হাদীস এনে আলোচনা শেষ করেন, যেখানে সাগরে আঙুল ডোবানোর উপমা আছে। মুসলিম তা বর্ণনা করেছেন (২৮৫৮), আর পুরো কথাটা আছে ৯:৩৮-এর লেখায়। সা'দী মনে করিয়ে দেন নবী ﷺ-এর কথা: জান্নাতে একটা চাবুক রাখার জায়গাও দুনিয়া আর এর মধ্যে যা আছে তার চেয়ে ভালো। বুখারী এটি বর্ণনা করেছেন (৩২৫০), আর ৩:১৮৫-এর লেখায় এ নিয়ে আরও কথা আছে।"
+          },
+          {
+            "en": "Ibn Kathir relays that al-Hasan recited these words and said: \"May Allah have mercy on a servant who keeps this world's company on those terms. The whole of this world, from first to last, is only like a man who took a nap, saw in his dream some of what he loves, and then woke up\" (our translation). This is al-Hasan's own saying, not a hadith. As-Sa'di draws out the comfort: when a soul knows that its hardship will not stay long, the hardship becomes light to carry.",
+            "bn": "ইবন কাসীর বর্ণনা করেন, হাসান এই কথাগুলো পড়ে বলেছিলেন: \"আল্লাহ সেই বান্দার উপর রহম করুন, যে দুনিয়ার সঙ্গে এই হিসাবেই চলে। শুরু থেকে শেষ পর্যন্ত গোটা দুনিয়াটা কেবল এমন এক লোকের মতো, যে একটু ঘুমাল, স্বপ্নে তার পছন্দের কিছু দেখল, তারপর জেগে উঠল\" (আমাদের অনুবাদ)। এটি হাসানের নিজের কথা, হাদীস নয়। এর ভেতরের সান্ত্বনাটা বের করে আনেন সা'দী: মন যখন জানে কষ্টটা বেশি দিন থাকবে না, তখন তা বওয়া সহজ হয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Thread Short",
+          "bn": "এক সুতাও কম নয়"
+        },
+        "p": [
+          {
+            "en": "The promise is addressed: li-man ittaqa, for whoever is mindful of Allah. At-Tabari explains this as fearing Allah by carrying out His obligations and keeping away from disobedience to Him. As-Sa'di says it is guarding against shirk and everything forbidden. Ibn Kathir puts the comparison in personal terms: for whoever has taqwa, his Hereafter is better than his own life in this world.",
+            "bn": "প্রতিশ্রুতিটা কার জন্য, তা বলা আছে: লিমানিত্তাকা, যে তাকওয়া অবলম্বন করে। তাবারীর ব্যাখ্যায় এর মানে আল্লাহকে ভয় করা, তাঁর ফরয কাজগুলো আদায় করে আর তাঁর নাফরমানি থেকে দূরে থেকে। সা'দী বলেন, শিরক আর সব হারাম থেকে বেঁচে থাকা। ইবন কাসীর তুলনাটা টানেন মানুষটির নিজের জীবনেই: মুত্তাকীর আখিরাত তার নিজের দুনিয়ার চেয়ে ভালো।"
+          },
+          {
+            "en": "Wa-la tuzlamuna fatila: and you will not be wronged by as much as a fatil. Al-Baghawi lists the readers: Ibn Kathir the reciter, Abu Ja'far, Hamza and al-Kisa'i recite it with ya, they will not be wronged, and the rest with ta, you. A fatil, says al-Muyassar, is the thread in the split of a date-stone. At-Tabari applies it to reward: Allah will not reduce what your deeds have earned by even that much.",
+            "bn": "ওয়ালা তুযলামূনা ফাতীলা: তোমাদের উপর এক ফাতীল পরিমাণও যুলুম করা হবে না। কারা কীভাবে পড়েন, বাগাভী তা জানান: ক্বারী ইবন কাসীর, আবু জাফর, হামযা ও কিসাঈ পড়েন ইয়া দিয়ে, অর্থাৎ 'তাদের উপর'। বাকিরা পড়েন তা দিয়ে, 'তোমাদের উপর'। মুয়াসসার বলে, ফাতীল হলো খেজুরের আঁটির ফাটলের সুতাটা। তাবারী কথাটা লাগান সওয়াবের বেলায়: তোমাদের আমলের প্রতিদান থেকে আল্লাহ এতটুকুও কমাবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Wait Is Over",
+          "bn": "অপেক্ষা যেদিন ফুরায়"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. The verse recalls a command given to the community around the Prophet ﷺ, in its own war, after years in which it had been told to hold back. It calls no reader to fight anyone, and it licenses nothing against any living person or community. Nor does it hand anyone a label for a frightened Muslim; the commentators themselves could not agree on who was meant. What carries over is this: waiting was an act of obedience when Allah asked for it, and so was acting.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি এমন এক হুকুমের কথা মনে করায়, যা দেওয়া হয়েছিল নবী ﷺ-এর চারপাশের মানুষদের, তাঁদের নিজেদের যুদ্ধে, বহু বছর হাত থামিয়ে রাখার পর। এ আয়াত কোনো পাঠককে কারও বিরুদ্ধে লড়তে ডাকে না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। ভয় পাওয়া কোনো মুসলিমের গায়ে নাম সেঁটে দেওয়ার সুযোগও এখানে নেই। কাদের কথা বলা হচ্ছে, তা নিয়ে তাফসীরকারেরাই তো একমত নন। আমাদের জন্য থেকে যায় এটুকু: আল্লাহ যখন অপেক্ষা করতে বলেছেন, অপেক্ষাই ছিল আনুগত্য। যখন কাজ করতে বলেছেন, তখন কাজ।"
+          },
+          {
+            "en": "As-Sa'di finds a pattern of character here. This often happens, he says, to someone who is not steady and who hurries things before their time: when they arrive, he usually has little patience for them and cannot carry their weight. A person begs for a position, a marriage, a child, a place in a good work, and when it comes with its early mornings and its costs, asks for a little longer. The cure is in the first half of the verse. Pray today's prayers and give today's help, and let them train the hands for what comes next.",
+            "bn": "সা'দী এখানে স্বভাবের একটা ধরন চিনিয়ে দেন। তিনি বলেন, যে মানুষ ধীরস্থির নয়, সময়ের আগেই সবকিছু পেতে চায়, তার বেলায় এমন প্রায়ই হয়। জিনিসটা যখন আসে, তখন তার আর সবর থাকে না, ভারও সে বইতে পারে না। কেউ কেঁদে কেঁদে চায় একটা পদ, বিয়ে, সন্তান, কোনো ভালো কাজে শরিক হওয়ার সুযোগ। তারপর তা যখন আসে ভোরে ওঠা আর খরচের হিসাব নিয়ে, তখন সে আরেকটু সময় চায়। ওষুধটা আয়াতের প্রথম অর্ধেকেই আছে। আজকের নামায পড়ুন, আজকের সাহায্যটুকু দিন। সামনে যা আসছে, এতেই হাত তার জন্য তৈরি হবে।"
+          },
+          {
+            "en": "And when the larger duty arrives and the heart shrinks, name the comfort about to be lost, and ask how long it would have lasted anyway. The Qur'an gives words for that hour too. In 3:147 people under great strain ask their Lord to forgive their sins and excesses and to make their feet firm. It is a prayer for steadiness, and not for delay.",
+            "bn": "বড় দায়িত্বটা এসে পড়লে মন যদি কুঁকড়ে যায়, যে আরামটা হারাতে বসেছেন তার নাম বলুন। তারপর নিজেকে জিজ্ঞেস করুন, এমনিতেও এটা কত দিন থাকত? এমন মুহূর্তের দোয়াও কুরআনে আছে। ৩:১৪৭ আয়াতে কঠিন চাপের মধ্যে থাকা মানুষেরা রবের কাছে চায়, তিনি যেন তাদের গুনাহ আর বাড়াবাড়ি মাফ করেন, আর তাদের পা মজবুত রাখেন। এ দোয়া দৃঢ়তা চায়, দেরি চায় না।"
+          }
+        ]
+      }
+    ]
+  },
   "4:78": {
     "sections": [
       {

@@ -73403,6 +73403,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Begin in Allah's name and leave the ending in His hands too. What carries you is His power and His mercy, never the vessel alone.",
     "lessonBn": "আল্লাহর নামে শুরু করুন, শেষটাও তাঁরই হাতে ছেড়ে দিন। আপনাকে বয়ে নেয় তাঁর কুদরত ও রহমত, শুধু বাহনটি নয়।"
+  },
+  "4:77": {
+    "reflectionEn": "There was a time when they were told: keep your hands still, stand in prayer, give to the poor. Some, it is told, were hurting and longed to strike back. Then the command did come, and a party of them looked at people with the fear that belongs to Allah, and said: our Lord, why now? Could it not wait a little? Those days are past, and nobody is called to a battle here. The answer they were given is still for me. This world's enjoyment is little. The Hereafter is better, and there not a thread of anyone's effort goes missing. I ask for a duty while it is far away. When it stands at my door, do I ask for more time?",
+    "reflectionBn": "একসময় তাদের বলা হয়েছিল: হাত থামিয়ে রাখো, নামাযে দাঁড়াও, গরিবকে দাও। বর্ণনায় আছে, কেউ কেউ তখন কষ্টে ছিলেন, পাল্টা জবাব দিতে মন চাইত। তারপর একদিন সেই হুকুম এসেই গেল। তখন তাদের একদল মানুষকে এমন ভয় করল, যে ভয় আল্লাহর পাওনা। বলল: হে আমাদের রব, এখনই কেন? আর কটা দিন পরে হলে হতো না? সেই দিনগুলো পার হয়ে গেছে, এখানে কাউকে লড়াইয়ে ডাকা হচ্ছে না। কিন্তু তাদের যে জবাব দেওয়া হয়েছিল, তা আজও আমার জন্য। দুনিয়ার ভোগ সামান্য। আখিরাত এর চেয়ে ভালো, আর সেখানে কারও চেষ্টার এক সুতাও হারায় না। দায়িত্ব যখন দূরে, আমি তা চেয়ে বেড়াই। যখন সেটা দরজায় এসে দাঁড়ায়, আমি কি তখন আরেকটু সময় চাই?",
+    "pointsEn": [
+      "Which duty did I once ask Allah for, and am now asking Him to put off?",
+      "Whose opinion or anger weighs on me more than Allah's does, and what has it stopped me from doing?",
+      "When I am told to wait, do I use the time for prayer and giving, or only count the days?",
+      "What comfort am I protecting right now, and how long will it really last?",
+      "Which good deed of mine went unnoticed, and can I leave it with the One who loses nothing?"
+    ],
+    "pointsBn": [
+      "কোন দায়িত্বটা একদিন আমি আল্লাহর কাছে চেয়েছিলাম, আর আজ চাইছি তা পিছিয়ে যাক?",
+      "কার কথা বা রাগের ভয় আমার উপর আল্লাহর ভয়ের চেয়েও ভারী হয়ে আছে? সে ভয়ে কোন কাজটা আটকে আছে?",
+      "অপেক্ষা করতে বলা হলে সময়টা কি আমি নামায আর দানে লাগাই, নাকি শুধু দিন গুনি?",
+      "এই মুহূর্তে কোন আরামটা আমি আগলে রাখছি? সেটা আসলে কত দিন টিকবে?",
+      "আমার কোন ভালো কাজ কারও চোখে পড়েনি? যাঁর কাছে কিছুই হারায় না, তাঁর হাতে কি সেটা ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "Do today's duty while you wait for the larger one, and when it comes, weigh the comfort you fear to lose against a Hereafter that is better and lasts.",
+    "lessonBn": "বড় দায়িত্বের অপেক্ষায় থেকে আজকের দায়িত্বটা পালন করুন। আর সেটা এসে গেলে যে আরাম হারানোর ভয় পাচ্ছেন, তাকে মেপে দেখুন আখিরাতের পাশে, যা এর চেয়ে ভালো আর চিরকাল থাকবে।"
   }
 };
 
