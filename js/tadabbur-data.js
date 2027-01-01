@@ -78461,6 +78461,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not try to outlast a true word by naming its bearer and waiting; answer it while you have time, because the truth does not die with the one who brought it.",
     "lessonBn": "বক্তার গায়ে একটা নাম সেঁটে দিয়ে অপেক্ষায় বসে থাকবেন না যে সত্য কথাটা একদিন থেমে যাবে। সময় থাকতে তার জবাব দিন, কারণ যিনি সত্য পৌঁছে দেন তাঁর সঙ্গে সত্য মরে যায় না।"
+  },
+  "94:7": {
+    "reflectionEn": "The Arabic is three words, and two of them are verbs: when you have finished, exert yourself. The surah has just promised, twice, that ease comes with hardship. I expected the next line to tell me I could stop. It does speak to someone who is free at last, but it gives that freedom a use: bring your effort to prayer, to asking, to Allah. This is no order to break the body; rest has its place too. It is about the small gap that opens when something ends, when the prayer is over, the work is closed, the worry has passed. That gap fills quickly, usually with whatever is nearest. What do I let into it first, and does Allah get any of it?",
+    "reflectionBn": "আরবিতে মাত্র তিনটি শব্দ, তার দুটি ক্রিয়া: যখন অবসর পাবেন, তখন পরিশ্রমে লেগে যান। সূরাটি এইমাত্র দুবার কথা দিয়েছে, কষ্টের সাথেই স্বস্তি আছে। ভেবেছিলাম পরের কথাটা হবে, এবার থামুন। যে মানুষ অবশেষে হাত খালি পেয়েছে, কথাটা তাকেই বলা। তবে সেই খালি সময়ের একটা কাজও ঠিক করে দেওয়া হয়েছে: চেষ্টাটুকু নিয়ে আসুন নামাযে, দোয়ায়, আল্লাহর কাছে। শরীর ভেঙে ফেলার হুকুম এটা নয়, বিশ্রামেরও জায়গা আছে। কথাটা সেই ছোট্ট ফাঁকটুকু নিয়ে, যা কিছু একটা শেষ হলে তৈরি হয়। নামায শেষ হলো, কাজ গোটানো হলো, দুশ্চিন্তা কেটে গেল। ফাঁকটা ভরে যেতে দেরি হয় না, হাতের কাছে যা থাকে তা দিয়েই ভরে। সেখানে আমি সবার আগে কাকে ঢুকতে দিই? আল্লাহর জন্য কি তার কিছু থাকে?",
+    "pointsEn": [
+      "What did I finish today, and what did I reach for in the first five minutes after it?",
+      "When a hardship passes, does my asking pass with it, or do I keep coming back to Allah?",
+      "Do I leave the prayer the moment it ends, or stay long enough to ask for one thing I need?",
+      "Which small act of worship could I attach to something I already finish every day?",
+      "Am I tired from what matters to me, and does any of that tiredness come from worship?"
+    ],
+    "pointsBn": [
+      "আজ আমি কোন কাজটা শেষ করেছি? শেষ করার পর প্রথম পাঁচ মিনিটে হাত বাড়িয়েছি কিসের দিকে?",
+      "কষ্ট কেটে গেলে আমার দোয়াও কি থেমে যায়, নাকি আমি আল্লাহর কাছে বারবার ফিরে আসি?",
+      "নামায শেষ হতেই কি আমি উঠে যাই, নাকি একটা প্রয়োজনের কথা বলার মতো সময় বসে থাকি?",
+      "প্রতিদিন যে কাজ আমি এমনিতেই শেষ করি, তার সঙ্গে ছোট কোন আমলটা জুড়ে দিতে পারি?",
+      "যা আমার কাছে জরুরি, তার জন্য কি আমি ক্লান্ত হই? সেই ক্লান্তির কতটুকু ইবাদত থেকে আসে?"
+    ],
+    "lessonEn": "When one good work ends, let the free moment after it carry some effort for Allah: a prayer, a supplication, a little of the night.",
+    "lessonBn": "একটা ভালো কাজ শেষ হলে তার পরের খালি সময়টুকুতে আল্লাহর জন্য কিছু চেষ্টা রাখুন: একটু নামায, একটু দোয়া, রাতের সামান্য অংশ।"
   }
 };
 

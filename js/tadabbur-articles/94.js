@@ -315,6 +315,138 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "94:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between Promise and Longing",
+          "bn": "প্রতিশ্রুতি আর আকাঙ্ক্ষার মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Fa-idha faraghta fa-nsab: so when you have finished, exert yourself. The verse stands between two others that have their own reflections. Before it comes the promise said twice, that with hardship is ease (94:5 and 94:6). After it comes the longing that is to go to the Lord alone (94:8). Between the relief and the longing the surah places a command, and the command is about effort. It does not say what has been finished, and it does not say what the effort should be spent on. Nearly everything the commentators discuss here comes from those two silences.",
+            "bn": "ফাইযা ফারাগতা ফানসাব: অতএব যখন আপনি অবসর পাবেন, তখন পরিশ্রমে লেগে যান। আয়াতটির দুই পাশে এমন আয়াত আছে, যেগুলোর আলাদা আলোচনা রয়েছে। আগে দুবার বলা প্রতিশ্রুতি, কষ্টের সাথেই স্বস্তি আছে (৯৪:৫ ও ৯৪:৬)। পরে সেই আকাঙ্ক্ষা, যা যাবে একমাত্র রবের দিকে (৯৪:৮)। স্বস্তি আর আকাঙ্ক্ষার মাঝখানে সূরা বসিয়েছে একটি আদেশ, আর সে আদেশ পরিশ্রমের। কোন কাজ শেষ হলো, আয়াত তা বলে না। পরিশ্রমটা কিসে লাগবে, তা-ও বলে না। তাফসীরকারদের প্রায় সব আলোচনা এই দুটি না-বলা কথা ঘিরে।"
+          },
+          {
+            "en": "Whose command is it? As-Sa'di answers in his opening line: Allah commanded His Messenger ﷺ first, and the believers as his followers, to thank Him and to carry out what His favours require. On this reading the effort is a form of thanks for the chest, the burden and the name of the surah's first verses. Al-Wasit ties the verse to the same list: after counting those great favours, Allah commanded His Prophet ﷺ to strive in worship, urging him and, in his person, those who follow him to keep up good deeds without breaking off.",
+            "bn": "আদেশটা কার জন্য? সা'দী শুরুতেই জবাব দেন: আল্লাহ মূলত তাঁর রাসূল ﷺ-কে, আর তাঁর অনুসারী হিসেবে মুমিনদেরও আদেশ দিয়েছেন তাঁর শোকর আদায় করতে এবং তাঁর নিয়ামতের হক পূরণ করতে। এভাবে পড়লে এ পরিশ্রম নিজেই এক শোকর, সূরার শুরুর সেই খুলে দেওয়া বুক, নামিয়ে দেওয়া বোঝা আর উঁচু করা নামের জন্য। আল-ওয়াসীতও আয়াতটিকে ওই তালিকার সঙ্গে জোড়ে: বড় বড় নিয়ামত গোনানোর পর আল্লাহ তাঁর নবী ﷺ-কে ইবাদতে চেষ্টা করতে বলেছেন। উদ্দেশ্য, তিনি এবং তাঁর মাধ্যমে তাঁর অনুসারীরা যেন নেক আমল চালিয়ে যান, মাঝপথে ছেড়ে না দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Emptied Vessel, a Tired Body",
+          "bn": "খালি পাত্র, ক্লান্ত শরীর"
+        },
+        "p": [
+          {
+            "en": "Al-Wasit goes back to the root of the first verb. Faragh, it says, is originally the emptiness of a vessel once the food or anything else in it is gone; here it means being clear of the tasks that keep a person occupied. As-Sa'di carries that emptiness inward. He explains the verse as: when you are free of your occupations, and nothing is left in your heart to hold it back, then strive in worship and supplication. A person can close the shop and still carry it in his head. In as-Sa'di's reading the heart too has been set down.",
+            "bn": "আল-ওয়াসীত প্রথম ক্রিয়াটির গোড়ায় ফিরে যায়। তার ভাষায়, ফারাগ মূলত পাত্র খালি হওয়া, ভেতরের খাবার বা অন্য কিছু ফুরিয়ে গেলে যেমন হয়। এখানে অর্থ, যেসব কাজ মানুষকে ব্যস্ত রাখে সেগুলো থেকে মুক্ত হওয়া। সা'দী এই খালি হওয়াকে অন্তর পর্যন্ত নিয়ে যান। তাঁর ব্যাখ্যা: যখন আপনার ব্যস্ততা থেকে অবসর পাবেন, আর অন্তরে বাধা দেওয়ার মতো কিছু থাকবে না, তখন ইবাদত আর দোয়ায় চেষ্টা করুন। দোকান বন্ধ করেও মানুষ দোকানটা মাথায় বয়ে বেড়াতে পারে। সা'দীর ব্যাখ্যায় মনের বোঝাটাও নামিয়ে রাখা হয়েছে।"
+          },
+          {
+            "en": "The second verb comes from nasab. Al-Baghawi glosses it with the plainest word he has: fa-t'ab, tire yourself, for nasab is tiredness. Al-Wasit widens it a little: tiredness, and striving to reach what is sought. Others give the sense without the fatigue. The Muyassar has be earnest in worship, and al-Qurtubi, passing on Ibn 'Abbas (RA) and Qatada, has go to great lengths in supplication. The same noun names the tiredness that never touches the people of the Garden; the reflection on 35:35 follows it through the Qur'an. Here it is asked for, and it is asked for in this life.",
+            "bn": "দ্বিতীয় ক্রিয়াটি এসেছে নাসাব থেকে। বাগাভী একেবারে সোজা শব্দে অর্থ করেন: ফাতআব, নিজেকে ক্লান্ত করুন, কারণ নাসাব মানে ক্লান্তি। আল-ওয়াসীত অর্থটা একটু বাড়ায়: ক্লান্তি, আর যা চাওয়া হচ্ছে তা পাওয়ার চেষ্টা। অন্যরা ক্লান্তির কথা না তুলে মর্মটুকু দেন। মুয়াসসার বলে, ইবাদতে মন দিয়ে লেগে যান। কুরতুবী ইবন আব্বাস (রাঃ) ও কাতাদার কথা আনেন: দোয়ায় যতদূর পারেন এগিয়ে যান। জান্নাতবাসীদের যে ক্লান্তি কখনো ছোঁয় না, তার নামও এই শব্দ। কুরআনে শব্দটি কোথায় কোথায় এসেছে, ৩৫:৩৫ আয়াতের আলোচনায় তা আছে। এখানে সেই ক্লান্তিই চাওয়া হচ্ছে, এই জীবনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still on the Prayer Mat",
+          "bn": "নামাযের ঠিক পরেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says plainly that the people of interpretation differed, and he sets out their views in groups. The first hears: when you have finished your prayer, exert yourself before your Lord in supplication and ask Him for what you need. He relays it from Ibn 'Abbas (RA), who says in one report, when you have finished the prayer made obligatory on you, ask Allah, turn to Him in longing and exert yourself for Him. Qatada says the Prophet ﷺ was commanded, once he finished his prayer, to go to great lengths in his supplication. Al-Baghawi adds Muqatil and al-Kalbi to this group.",
+            "bn": "তাবারী সোজাসুজি বলেন, ব্যাখ্যাকারেরা এখানে একমত নন। তিনি তাঁদের মতগুলো দলে দলে সাজিয়ে দেন। প্রথম দল শোনে: নামায শেষ হলে আপনার রবের সামনে দোয়ায় পরিশ্রম করুন, আপনার যা দরকার তাঁর কাছে চান। কথাটি তিনি আনেন ইবন আব্বাস (রাঃ) থেকে। একটি বর্ণনায় তিনি বলেন, আপনার উপর ফরজ করা নামায শেষ হলে আল্লাহর কাছে চান, তাঁর দিকে আকাঙ্ক্ষা নিয়ে ফিরুন, তাঁর জন্য পরিশ্রম করুন। কাতাদা বলেন, নবী ﷺ-কে আদেশ করা হয়েছিল, নামায শেষ হলে তিনি যেন দোয়ায় যতদূর সম্ভব এগিয়ে যান। বাগাভী এ দলে মুকাতিল ও কালবীর নামও যোগ করেন।"
+          },
+          {
+            "en": "Two voices place the moment a little earlier, before the prayer has closed. In at-Tabari, ad-Dahhak says: from the written prayer, before you give the salam, then exert yourself. In al-Baghawi, ash-Sha'bi says: when you have finished the tashahhud, supplicate for your life in this world and your hereafter. A hadith that none of these commentaries attaches to the verse shows that place in the prayer. In Sahih al-Bukhari (835), 'Abdullah (RA) relates how the Prophet ﷺ taught them the words of the tashahhud, and that after it the worshipper picks the supplication he likes best.",
+            "bn": "দুজনের কথায় মুহূর্তটা আরেকটু আগে, নামায তখনো পুরোপুরি শেষ হয়নি। তাবারীর বর্ণনায় দাহহাক বলেন: ফরজ নামায থেকে, সালাম ফেরানোর আগে, তখন পরিশ্রম করুন। বাগাভীর বর্ণনায় শা'বী বলেন: তাশাহহুদ শেষ হলে আপনার দুনিয়া ও আখিরাতের জন্য দোয়া করুন। নামাযের ওই জায়গাটি একটি হাদীসে দেখা যায়, যদিও এসব তাফসীরের কেউ তা এ আয়াতের সঙ্গে জোড়েননি। সহীহ বুখারীতে (৮৩৫) আবদুল্লাহ (রাঃ) জানান, নবী ﷺ তাঁদের তাশাহহুদের কথাগুলো শিখিয়েছিলেন, আর তার পরে মুসল্লি নিজের সবচেয়ে পছন্দের দোয়াটি বেছে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Home From the Struggle",
+          "bn": "জিহাদ থেকে ফিরে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's second group hears a different ending: when you have finished the struggle against your enemy, exert yourself in the worship of your Lord. He gives it from al-Hasan, who says the Prophet ﷺ was commanded, once he finished a campaign, to strive in supplication and worship, and from Ibn Zayd, passing on his father's words. Ibn Kathir names Zayd ibn Aslam and ad-Dahhak for it. A return from danger is a moment when anyone would expect to be left alone. In this reading it is also a moment for standing before Allah.",
+            "bn": "তাবারীর দ্বিতীয় দল শেষ হওয়া কাজটাকে অন্যভাবে শোনে: শত্রুর বিরুদ্ধে জিহাদ শেষ হলে আপনার রবের ইবাদতে পরিশ্রম করুন। কথাটি তিনি আনেন হাসান থেকে। হাসান বলেন, নবী ﷺ-কে আদেশ করা হয়েছিল, অভিযান শেষ হলে তিনি যেন দোয়া ও ইবাদতে চেষ্টা করেন। ইবন যায়দও তাঁর বাবার কথা হিসেবে এটি জানান। ইবন কাসীর এ মতে যায়দ ইবন আসলাম ও দাহহাকের নাম নেন। বিপদ থেকে ফিরে মানুষ সাধারণত একটু একা থাকতে চায়। এই ব্যাখ্যায় সেটি আল্লাহর সামনে দাঁড়ানোরও সময়।"
+          },
+          {
+            "en": "The reading concerns what comes after fighting has ended. It tells the Prophet ﷺ to turn from it to prayer, and it licenses nothing against any person or community today. It also shows how loosely these names sit in their groups. Al-Hasan appears here, yet al-Qurtubi reports from him something close to the third reading as well. Qatada is quoted for the prayer and for the struggle. Ad-Dahhak stands with the prayer in at-Tabari and with the struggle in Ibn Kathir. The early scholars may have been giving examples of one command, though the commentaries do not say so.",
+            "bn": "ব্যাখ্যাটি লড়াই শেষ হওয়ার পরের কথা বলে। তা নবী ﷺ-কে লড়াই থেকে নামাযের দিকে ফিরতে বলে। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এখানে আরেকটা জিনিস চোখে পড়ে: নামগুলো এক দলে আটকে থাকে না। হাসান এই দলে আছেন, আবার কুরতুবী তাঁর কাছ থেকে তৃতীয় মতের কাছাকাছি কথাও আনেন। কাতাদার নাম নামাযের মতেও আছে, জিহাদের মতেও। দাহহাক তাবারীর কাছে নামাযের দলে, ইবন কাসীরের কাছে জিহাদের দলে। হতে পারে, তাঁরা একই আদেশের নানা উদাহরণ দিচ্ছিলেন। তবে তাফসীরগুলো সে কথা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Supper Is Served",
+          "bn": "আগে রাতের খাবার"
+        },
+        "p": [
+          {
+            "en": "The third group hears ordinary life: when you have finished with the affairs of your world, exert yourself in the worship of your Lord. At-Tabari gives it from Mujahid by way of Mansur, and in two of those reports Mujahid adds a single word, pray. In another he says: when you have finished with worldly matters and stood up to pray, make your desire and your intention His. Ibn Kathir puts this reading first and fills it out: cut the ties of those occupations, then rise to worship with energy, with a mind at rest, and with intention and longing kept pure for your Lord.",
+            "bn": "তৃতীয় দল শোনে রোজকার জীবনের কথা: দুনিয়ার কাজ শেষ হলে আপনার রবের ইবাদতে পরিশ্রম করুন। তাবারী এটি আনেন মুজাহিদ থেকে, মানসূরের মাধ্যমে। তার দুটি বর্ণনায় মুজাহিদ শুধু একটি শব্দ যোগ করেন: নামায পড়ুন। আরেকটিতে বলেন, দুনিয়ার কাজ শেষ করে যখন নামাযে দাঁড়াবেন, তখন আপনার আকাঙ্ক্ষা আর নিয়ত তাঁর জন্যই রাখুন। ইবন কাসীর এই ব্যাখ্যাটি সবার আগে এনে খুলে বলেন: ওসব ব্যস্ততার বাঁধন কেটে ফেলুন, তারপর উদ্যম নিয়ে, শান্ত মনে ইবাদতে দাঁড়ান, আর নিয়ত ও আকাঙ্ক্ষা আপনার রবের জন্য খাঁটি রাখুন।"
+          },
+          {
+            "en": "To show what a mind at rest means, Ibn Kathir sets two sayings beside the verse as things of the same kind, not as comments on it. One, in Sahih Muslim (560), is described in the reflection on 94:8. The other he gives in words close to those of Sahih al-Bukhari (671), where 'A'isha (RA) narrates that the Prophet ﷺ said: \"If supper is served, and Iqama is pronounced one should start with the supper.\" A hungry man at prayer has not finished yet. Seen this way, eating first is part of getting ready to stand well.",
+            "bn": "শান্ত মন বলতে কী বোঝায়, তা দেখাতে ইবন কাসীর আয়াতের পাশে দুটি হাদীস রাখেন। এগুলো আয়াতের ব্যাখ্যা নয়, একই ধরনের কথা। একটি সহীহ মুসলিমে (৫৬০), তার কথা ৯৪:৮ আয়াতের আলোচনায় আছে। অন্যটি তিনি যে শব্দে আনেন, তা সহীহ বুখারীর (৬৭১) শব্দের কাছাকাছি। সেখানে আয়েশা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"রাতের খাবার সামনে রাখা হলে আর নামাযের ইকামত হয়ে গেলে আগে খাবার দিয়ে শুরু করো।\" (আমাদের অনুবাদ) ক্ষুধা নিয়ে যে নামাযে দাঁড়ায়, তার অবসর এখনো হয়নি। এভাবে দেখলে আগে খেয়ে নেওয়াটাও ভালোভাবে দাঁড়ানোর প্রস্তুতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Duties First, Then the Night",
+          "bn": "আগে ফরজ, তারপর রাত"
+        },
+        "p": [
+          {
+            "en": "Ibn Mas'ud (RA) fits none of the three groups neatly, and at-Tabari does not list him. Al-Qurtubi, al-Baghawi and Ibn Kathir all relay his words: when you have finished the obligatory duties, exert yourself in standing the night. What is finished here is worship, and what follows is more worship, in the hours when nobody is asking for it. Ibn Kathir knows a second report from him, in which the exertion and the longing come after the prayer, while you are still sitting. That report brings him close to Ibn 'Abbas (RA).",
+            "bn": "ইবন মাসঊদ (রাঃ)-এর কথা তিন দলের কোনোটিতেই ঠিকঠাক বসে না, তাবারীও তাঁকে তালিকায় আনেননি। কুরতুবী, বাগাভী আর ইবন কাসীর তিনজনই তাঁর কথাটি জানান: ফরজগুলো শেষ হলে রাতের নামাযে পরিশ্রম করুন। এখানে যা শেষ হচ্ছে তা ইবাদত, পরে যা আসছে তা-ও ইবাদত, এমন সময়ে যখন কেউ তার দাবি করছে না। ইবন কাসীর তাঁর থেকে আরেকটি বর্ণনা জানেন। সেখানে পরিশ্রম আর আকাঙ্ক্ষা আসে নামায শেষ করার পর, বসা অবস্থাতেই। এ বর্ণনায় তিনি ইবন আব্বাস (রাঃ)-এর কাছাকাছি চলে আসেন।"
+          },
+          {
+            "en": "Al-Kalbi, in al-Qurtubi and al-Baghawi, hears the largest task of all: when you have finished conveying the message, exert yourself, meaning seek forgiveness. What he tells the Prophet ﷺ to ask for, in al-Qurtubi's wording, repeats the phrase of 47:19, for himself and for the believing men and women. We notice that 110:1 to 110:3 has a like order: help and victory come, and then glorify and seek forgiveness. Al-Qurtubi also relays al-Junayd in one line: when you have finished with the affairs of people, strive in worshipping the One who is True.",
+            "bn": "কুরতুবী ও বাগাভীর বর্ণনায় কালবী শোনেন সবচেয়ে বড় কাজটির কথা: রিসালাত পৌঁছে দেওয়া শেষ হলে পরিশ্রম করুন, অর্থাৎ ইস্তিগফার করুন। নবী ﷺ কার জন্য মাগফিরাত চাইবেন, কুরতুবীর শব্দে তা ৪৭:১৯ আয়াতেরই কথা: নিজের জন্য, আর মুমিন পুরুষ ও মুমিন নারীদের জন্য। আমাদের চোখে পড়ে, ১১০:১ থেকে ১১০:৩ আয়াতেও ক্রমটা এমন: সাহায্য ও বিজয় আসে, তারপর তাসবীহ আর ইস্তিগফারের আদেশ। কুরতুবী একটি বাক্যে জুনায়দের কথাও আনেন: মানুষের কাজ থেকে অবসর পেলে সত্য রবের ইবাদতে চেষ্টা করুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Keeps It Open",
+          "bn": "তাবারী দরজা খোলা রাখেন"
+        },
+        "p": [
+          {
+            "en": "After the three groups at-Tabari gives his own judgement, and he takes none of them alone. The soundest view, he says, is that Allah commanded His Prophet ﷺ to turn every release from what had occupied him, in his worldly affairs or his hereafter, into exertion in worship, into what brings him near to Allah, and into asking Him for his needs. Allah did not single out one state of being free from another. Prayer, struggle or a worldly matter: all are alike, because the condition in the verse, when you have finished, is general.",
+            "bn": "তিনটি দলের কথা বলার পর তাবারী নিজের রায় দেন, আর কোনো একটিকে একা বেছে নেন না। তাঁর মতে সবচেয়ে সঠিক কথা হলো: নবী ﷺ দুনিয়ার বা আখিরাতের যে কাজেই ব্যস্ত ছিলেন, তা থেকে প্রতিটি অবসরকে আল্লাহ লাগাতে বলেছেন ইবাদতের পরিশ্রমে, তাঁর নৈকট্য এনে দেয় এমন কাজে, আর তাঁর কাছে নিজের প্রয়োজন চাওয়ায়। কোনো এক রকম অবসরকে আল্লাহ আলাদা করে দেননি। নামায হোক, জিহাদ হোক, দুনিয়ার কোনো কাজ হোক, সবই সমান। কারণ আয়াতের শর্তটি, 'যখন অবসর পাবেন', সবার জন্য খোলা।"
+          },
+          {
+            "en": "Al-Wasit reads with the same breadth: when you have finished one deed, strive in another that brings you near to Allah, such as prayer, the night vigil or reciting the Qur'an. Ma'arif al-Qur'an, by contrast, settles on the day's work of teaching and other worldly affairs, as the reflection on 94:8 explains. We may set another verse beside this one. In 62:10, when the prayer is concluded, people are told to disperse, seek Allah's bounty and remember Him often. There prayer opens onto work; here, on the third reading, work opens onto prayer. Remembrance has a place on both sides.",
+            "bn": "আল-ওয়াসীতও এমন খোলা অর্থে পড়ে: একটি কাজ শেষ হলে আল্লাহর নৈকট্য এনে দেয় এমন আরেকটি কাজে চেষ্টা করুন, যেমন নামায, তাহাজ্জুদ বা কুরআন তিলাওয়াত। মাআরিফুল কুরআন অবশ্য শিক্ষাদানের দিনের কাজ আর অন্যান্য দুনিয়াবি কাজের অর্থটিই নেয়, ৯৪:৮ আয়াতের আলোচনায় তা এসেছে। এ আয়াতের পাশে আমরা আরেকটি আয়াত রাখতে পারি। ৬২:১০ আয়াতে নামায শেষ হলে মানুষকে বলা হয় ছড়িয়ে পড়তে, আল্লাহর অনুগ্রহ খুঁজতে আর তাঁকে বেশি বেশি স্মরণ করতে। সেখানে নামাযের পরে কাজ, আর এখানে তৃতীয় ব্যাখ্যায় কাজের পরে নামায। আল্লাহর জিকির দুই দিকেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remove the Rope",
+          "bn": "দড়িটা খুলে ফেলো"
+        },
+        "p": [
+          {
+            "en": "How tired is tired enough? No commentary read here attaches a hadith to the verse as its explanation, but a general narration in Sahih al-Bukhari (1150) guards against a wrong answer. Anas ibn Malik (RA) tells of a rope the Prophet ﷺ saw hanging between two pillars of the mosque. The people said: \"This rope is for Zainab who, when she feels tired, holds it (to keep standing for the prayer.)\" The Prophet ﷺ said: \"Don't use it. Remove the rope. You should pray as long as you feel active, and when you get tired, sit down.\"",
+            "bn": "কতটা ক্লান্ত হলে যথেষ্ট? এখানে পড়া কোনো তাফসীর এ আয়াতের ব্যাখ্যা হিসেবে কোনো হাদীস আনেনি। তবে সহীহ বুখারীর (১১৫০) একটি সাধারণ বর্ণনা ভুল উত্তর থেকে বাঁচায়। আনাস ইবন মালিক (রাঃ) একটি দড়ির কথা বলেন, নবী ﷺ যা মসজিদের দুই খুঁটির মাঝে টানানো দেখেছিলেন। লোকেরা বলল: \"এটি যায়নাবের দড়ি। তিনি ক্লান্ত হয়ে পড়লে এটি ধরে থাকেন।\" (আমাদের অনুবাদ) নবী ﷺ বললেন: \"না, দড়িটা খুলে ফেলো। তোমাদের কেউ যতক্ষণ উদ্যম থাকে ততক্ষণ নামায পড়বে, আর ক্লান্ত হয়ে গেলে বসে পড়বে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "So the verse asks for effort, and the hadith keeps effort from becoming harm. Someone who is ill, or nursing a child, or coming off a night shift has not failed this verse by sleeping. What it asks can be small: two minutes of supplication before standing up from the prayer, a page of the Qur'an when the laptop closes, two rak'ahs before bed. These examples are ours. At-Tabari's reading leaves the door that wide, since any ending will do. Something will finish today. The verse has already said what may begin there.",
+            "bn": "আয়াত চায় পরিশ্রম, আর হাদীসটি সেই পরিশ্রমকে ক্ষতিতে গড়াতে দেয় না। যে অসুস্থ, যে মা কোলের শিশু সামলাচ্ছেন, যে মানুষ রাতের ডিউটি সেরে ফিরলেন, ঘুমিয়ে পড়লে তাঁরা এ আয়াতের কাছে হেরে যান না। আয়াতের চাওয়া ছোট কিছু দিয়েও পূরণ হতে পারে: নামায থেকে ওঠার আগে দুই মিনিটের দোয়া, ল্যাপটপ বন্ধ করে কুরআনের এক পাতা, ঘুমানোর আগে দুই রাকাত। উদাহরণগুলো আমাদের। তাবারীর ব্যাখ্যা দরজাটা এতখানিই খোলা রাখে, কারণ যেকোনো কাজ শেষ হলেই চলে। আজও কিছু একটা শেষ হবে। তারপর কী শুরু হতে পারে, আয়াত তা আগেই বলে রেখেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "94:8": {
     "sections": [
       {
