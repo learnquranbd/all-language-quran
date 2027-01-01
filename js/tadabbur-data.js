@@ -76941,6 +76941,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stand firmly on the evidence Allah has given, say honestly what is not in your hands, and leave the final judgement to Him, the best of those who decide.",
     "lessonBn": "আল্লাহ যে স্পষ্ট প্রমাণ দিয়েছেন তার উপর শক্ত হয়ে দাঁড়ান, যা আপনার হাতে নেই তা সৎভাবে স্বীকার করুন, আর শেষ ফয়সালা ছেড়ে দিন তাঁর কাছে, যিনি সবচেয়ে উত্তম ফয়সালাকারী।"
+  },
+  "53:6": {
+    "reflectionEn": "Three Arabic words finish the description of the one who taught the Prophet ﷺ: possessed of mirra, and he stood. Mirra goes back to a rope twisted so tightly that it is hard to undo. Those who explained it heard strength in it, soundness, a fine form, and a mind whose judgement holds. Most take him to be Jibril (AS). So the revelation was carried by one in whom nothing hung loose. I am not made like that. What I know, what I promise and what I do come apart easily, one strand at a time. But a rope is not found ready made; it is twisted, turn after turn. Which strand of mine has worked loose, and what would one more turn look like today?",
+    "reflectionBn": "নবী ﷺ-কে যিনি শিখিয়েছেন, মাত্র তিনটি আরবি শব্দে তাঁর পরিচয় পূর্ণ হয়: তিনি মিররার অধিকারী, আর তিনি স্থির হয়ে দাঁড়ালেন। মিররা শব্দের গোড়ায় আছে এমন এক দড়ি, যা এত শক্ত করে পাকানো যে খোলা কঠিন। যাঁরা শব্দটির ব্যাখ্যা করেছেন, তাঁরা এতে শুনেছেন শক্তি, সুস্থতা, সুন্দর গড়ন আর এমন বুদ্ধি যার বিচারে ভরসা করা যায়। বেশির ভাগের মতে তিনি জিবরীল (আঃ)। ওয়াহী তাহলে এসেছে এমন একজনের হাতে, যাঁর ভেতরে কিছুই ঢিলে ছিল না। আমি তেমন নই। যা জানি, যা কথা দিই আর যা করি, সেগুলো সহজেই আলগা হয়ে যায়, একটা একটা করে। তবে দড়ি তো তৈরি অবস্থায় মেলে না, পাকের পর পাক দিয়ে বানাতে হয়। আমার কোন সুতোটা ঢিলে হয়ে গেছে? আজ তাতে আরেকটা পাক দিতে হলে কী করতে হবে?",
+    "pointsEn": [
+      "Which promise, habit or act of worship has worked loose in me this month, and what single turn would tighten it?",
+      "When I am trusted with a message, does it arrive as it was given to me, or does something slip out on the way?",
+      "Do I judge people's strength by how they look, and whom might I have underrated because of it?",
+      "Is my judgement firm enough that someone could rely on it when I am tired, angry or under pressure?",
+      "Who carried the Qur'an to me with care, and have I thanked them or prayed for them?"
+    ],
+    "pointsBn": [
+      "এ মাসে আমার কোন কথা দেওয়া, কোন অভ্যাস বা কোন ইবাদত ঢিলে হয়ে গেছে? একটিমাত্র কোন পদক্ষেপ তা আবার শক্ত করবে?",
+      "কেউ ভরসা করে আমাকে কোনো কথা পৌঁছাতে দিলে তা কি যেমন পেয়েছি তেমনই পৌঁছায়, নাকি পথে কিছু খসে পড়ে?",
+      "আমি কি চেহারা দেখে মানুষের শক্তি মাপি? এ কারণে কাকে হয়তো কম করে দেখেছি?",
+      "ক্লান্তি, রাগ বা চাপের মধ্যেও কি আমার বিচারবুদ্ধি এতটা স্থির থাকে যে অন্য কেউ তাতে ভরসা করতে পারে?",
+      "কে যত্ন করে কুরআন আমার কাছে পৌঁছে দিয়েছেন? তাঁকে কি কখনো ধন্যবাদ জানিয়েছি, তাঁর জন্য দোয়া করেছি?"
+    ],
+    "lessonEn": "The revelation was carried by one sound and firm in every strand; tighten what has come loose in your own word, judgement and worship, and pass on whole whatever you are trusted with.",
+    "lessonBn": "ওয়াহী এসেছে এমন একজনের হাতে, যিনি সব দিক থেকে সুদৃঢ়। নিজের কথা, বিচারবুদ্ধি আর ইবাদতে যা ঢিলে হয়ে গেছে তা শক্ত করুন, আর যে আমানত পেয়েছেন তা অক্ষত পৌঁছে দিন।"
   }
 };
 

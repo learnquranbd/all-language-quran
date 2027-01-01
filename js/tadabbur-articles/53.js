@@ -611,6 +611,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "Mirra, and Then He Stood",
+          "bn": "মিররা, তারপর দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "Dhu mirratin fa-stawa: one of soundness, and he stood. The verse is three Arabic words. The first two describe someone: dhu, possessor of, and mirra, the word most of this article is about. The third is a verb joined on by fa, and so, and with it the description begins to move. 53:5 has just called the teacher of the Prophet ﷺ intense in strength, and 53:7 will say where he was. Between the two, this verse adds one more quality and one act.",
+            "bn": "যূ মিররাতিন ফাসতাওয়া: মিররার অধিকারী, আর তিনি স্থির হয়ে দাঁড়ালেন। আয়াতটি তিনটি আরবি শব্দের। প্রথম দুটি কারও পরিচয় দেয়: যূ মানে অধিকারী, আর মিররা সেই শব্দ যা নিয়ে এ প্রবন্ধের বেশির ভাগ আলোচনা। তৃতীয়টি ক্রিয়া, 'ফা' অর্থাৎ 'অতঃপর' দিয়ে জোড়া। এখান থেকে পরিচয় গড়ায় ঘটনায়। ৫৩:৫ এইমাত্র নবী ﷺ-এর শিক্ষককে প্রবল শক্তির অধিকারী বলেছে, আর ৫৩:৭ জানাবে তিনি কোথায় ছিলেন। মাঝখানে এই আয়াত যোগ করে আরও একটি গুণ আর একটি কাজ।"
+          },
+          {
+            "en": "Each half raises a question. What exactly is mirra: a strong body, a fine form, a firm mind? And who stood? The commentaries read here answer the first with several glosses that mostly sit well together. Their answers to the second do not all fit together: most of them name Jibril (AS), and al-Qurtubi records others besides. None of them gives an occasion of revelation for this verse, so the article keeps to these two questions.",
+            "bn": "দুই অংশে দুটি প্রশ্ন ওঠে। মিররা আসলে কী: মজবুত শরীর, সুন্দর গড়ন, নাকি দৃঢ় বুদ্ধি? আর যিনি দাঁড়ালেন, তিনি কে? এখানে পড়া তাফসীরগুলো প্রথম প্রশ্নের কয়েকটি উত্তর দেয়, যেগুলো মোটের উপর পাশাপাশি মানিয়ে যায়। দ্বিতীয় প্রশ্নের উত্তরগুলো সব একসঙ্গে মেলে না। বেশির ভাগ তাফসীর জিবরীল (আঃ)-এর নাম বলে, কুরতুবী আরও কিছু মত তুলে ধরেন। কোনোটিতেই এ আয়াত নাযিলের আলাদা প্রেক্ষাপট নেই। তাই প্রবন্ধটি এই দুই প্রশ্নেই থাকবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cord Hard to Undo",
+          "bn": "যে পাক সহজে খোলে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi goes back to the origin of the word. It comes, he says, from the tight twisting of a rope, as though the twisting went on and on until it reached a point where undoing it is hard. The picture helps a reader see how one word could be used of a body, a will and a mind: in each, separate strands have been wound into something that holds. The reflection on 54:2 meets the same rope behind another word, the mustamirr of those who called a sign magic.",
+            "bn": "কুরতুবী শব্দটির গোড়ায় ফিরে যান। তাঁর কথায়, এটি এসেছে দড়ি শক্ত করে পাকানো থেকে। যেন পাকের পর পাক চলতে চলতে এমন জায়গায় পৌঁছেছে, যেখানে তা খোলা কঠিন। ছবিটা পাঠককে বুঝতে সাহায্য করে, একই শব্দ কীভাবে শরীর, সংকল্প আর বুদ্ধি সবার বেলায় চলে। প্রতিটিতেই আলাদা আলাদা সুতো পাকিয়ে এমন কিছু হয়েছে যা টিকে থাকে। ৫৪:২-এর প্রবন্ধে একই দড়ির দেখা মেলে আরেকটি শব্দের পেছনে: মুসতামির, যা বলেছিল তারা, যারা নিদর্শন দেখে জাদু বলেছিল।"
+          },
+          {
+            "en": "He calls poets as witnesses. In a line he gives to Imru' al-Qays, the speaker was always a man of resource among them, \"firm of mirra, trusted in what he ties\" (our translation). Beside the lexicographer al-Jawhari's entry, where marir is a strong man, a man of mirra, stands a line by a poet he does not name: \"You see the thin man and think little of him, while what fills his clothes is a sturdy lion\" (our translation). In that line the strength cannot be read from the build at all.",
+            "bn": "সাক্ষী হিসেবে তিনি কবিদের ডাকেন। ইমরুল কায়সের নামে আনা এক চরণে বক্তা তাদের মধ্যে সবসময় ছিলেন কৌশলী মানুষ, \"মিররায় মজবুত, যার বাঁধা গিঁটে ভরসা করা যায়\" (আমাদের অনুবাদ)। অভিধানবিদ জাওহারীর মতে মারীর মানে শক্তিশালী মানুষ, মিররাওয়ালা মানুষ। এর পাশে আছে আরেকটি চরণ, কবির নাম কুরতুবী বলেননি: \"রোগা মানুষটাকে দেখে তুমি তুচ্ছ ভাবো, অথচ তার কাপড়ের ভেতরে আছে এক বলিষ্ঠ সিংহ\" (আমাদের অনুবাদ)। এ চরণে শরীরের গড়ন দেখে শক্তি বোঝার কোনো উপায়ই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fine Form, Strength, Sound Body",
+          "bn": "সুন্দর গড়ন, শক্তি, সুস্থ দেহ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the interpreters differed, and sets out two views. In the first, the phrase means of fine make: he reports from Ibn 'Abbas (RA), of fine appearance, and from Qatada, of tall and fine build. In the second it means of strength, which he reports from Mujahid, Sufyan and Ibn Zayd, the last putting it shortly: mirra is strength. Al-Baghawi sets both side by side, strength and firmness in his make, then the fine appearance from Ibn 'Abbas; the tall, fine build he gives to Muqatil.",
+            "bn": "তাবারী বলেন, ব্যাখ্যাকারেরা এখানে একমত হননি, আর তিনি দুটি মত তুলে ধরেন। প্রথম মতে কথাটির মানে সুন্দর গড়নের অধিকারী। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন: সুদর্শন। কাতাদা থেকে আনেন: দীর্ঘ ও সুন্দর গড়নের। দ্বিতীয় মতে মানে শক্তির অধিকারী। এটি তিনি আনেন মুজাহিদ, সুফিয়ান ও ইবন যায়দ থেকে। ইবন যায়দের কথা একেবারে সংক্ষিপ্ত: মিররা মানে শক্তি। বাগাভী দুটোই পাশাপাশি রাখেন: গড়নে শক্তি ও দৃঢ়তা, তারপর ইবন আব্বাসের সুদর্শন। দীর্ঘ ও সুন্দর গড়নের কথাটি তিনি দেন মুকাতিলের নামে।"
+          },
+          {
+            "en": "At-Tabari's own choice is worded a little differently from either. What is meant by mirra, he says, is soundness of the body and its freedom from harm and defect; when a human body is like that, it is strong. His reason is about the word: mirra is the singular of mirar, and what is intended is a mirra that is sawiyya, even and sound. He then supports it with a hadith, which has its own section below.",
+            "bn": "তাবারীর নিজের পছন্দের কথাটি দুই মতের কোনোটির সঙ্গেই হুবহু মেলে না। তাঁর মতে মিররা বলতে বোঝানো হয়েছে শরীরের সুস্থতা, কোনো ক্ষতি বা ত্রুটি থেকে মুক্ত থাকা। মানুষের শরীর এমন হলে সে শক্তিশালী হয়। কারণটা তিনি শব্দ থেকেই দেখান: মিররা হলো মিরার শব্দের একবচন, আর এখানে উদ্দেশ্য এমন মিররা যা সাওয়িয়্যা, অর্থাৎ সুষম ও নিখুঁত। এরপর সমর্থনে একটি হাদীস আনেন, নিচে তার জন্য আলাদা অংশ আছে।"
+          },
+          {
+            "en": "Ibn Kathir sees no quarrel here. He gives strength to Mujahid, al-Hasan and Ibn Zayd, fine appearance to Ibn 'Abbas (RA), and tall, fine build to Qatada, then says the two do not exclude each other, for Jibril (AS) has both a fine appearance and intense strength. As-Sa'di gathers it all in one line: strength, a fine make, and beauty outward and inward. The Muyassar, which has just called the angel intense in strength, explains our phrase by the fine appearance alone.",
+            "bn": "ইবন কাসীর এখানে কোনো বিরোধ দেখেন না। শক্তির অর্থটি তিনি দেন মুজাহিদ, হাসান ও ইবন যায়দের নামে, সুদর্শন অর্থটি ইবন আব্বাস (রাঃ)-এর নামে, আর দীর্ঘ ও সুন্দর গড়ন কাতাদার নামে। তারপর বলেন, দুই কথায় কোনো সংঘর্ষ নেই, কারণ জিবরীল (আঃ) একই সঙ্গে সুদর্শন ও প্রবল শক্তিধর। সা'দী সব এক বাক্যে জড়ো করেন: শক্তি, সুন্দর গড়ন, আর বাইরের ও ভেতরের সৌন্দর্য। মুয়াসসার ফেরেশতাকে এইমাত্র প্রবল শক্তিধর বলেছে, আর এ শব্দবন্ধের ব্যাখ্যায় বলে শুধু সুদর্শন হওয়ার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Firm in Speech and Judgement",
+          "bn": "কথায় ও বিচারে দৃঢ়"
+        },
+        "p": [
+          {
+            "en": "Two glosses in al-Qurtubi move beyond the body. If the one who stood is Jibril, he says, then dhu mirra describes him as of fine speech, dhu mantiqin hasan, and he names Ibn 'Abbas (RA) for it. At-Tabari, Ibn Kathir and al-Baghawi have a very similar phrase from Ibn 'Abbas: dhu manzarin hasan, of fine appearance. The two differ by one word, speech or appearance, and both stand under the same name. The article does not decide between them.",
+            "bn": "কুরতুবীর আনা দুটি ব্যাখ্যা শরীর ছাড়িয়ে যায়। তিনি বলেন, যিনি দাঁড়ালেন তিনি যদি জিবরীল হন, তবে যূ মিররা তাঁর পরিচয়ে বোঝায় সুন্দর কথার অধিকারী, যূ মানতিকিন হাসান। এর জন্য তিনি ইবন আব্বাস (রাঃ)-এর নাম নেন। তাবারী, ইবন কাসীর ও বাগাভী ইবন আব্বাস থেকে খুব কাছাকাছি একটি কথা আনেন: যূ মানযারিন হাসান, সুদর্শন। পার্থক্য একটিমাত্র শব্দে, কথা নাকি চেহারা, আর দুটোই একই নামে বর্ণিত। এখানে কোনোটিকে বেছে নেওয়া হয়নি।"
+          },
+          {
+            "en": "The other comes from Qutrub: the Arabs say dhu mirra of anyone weighty in opinion and firm in reason. The text then applies this to the angel: it was from his weighty opinion and firm reason that Allah entrusted him with His revelation to all His messengers. Al-Jawhari too, al-Qurtubi adds, gives mirra as strength and also as firmness of intellect.",
+            "bn": "অন্যটি কুতরুবের: যার মত ওজনদার আর বুদ্ধি দৃঢ়, আরবরা তাকেই বলে যূ মিররা। তারপর কথাটি ফেরেশতার বেলায় খাটানো হয়: তাঁর ওজনদার মত ও দৃঢ় বুদ্ধির কারণেই আল্লাহ সব রাসূলের কাছে নিজের ওয়াহী পৌঁছানোর আমানত তাঁকে দিয়েছেন। কুরতুবী যোগ করেন, জাওহারীও মিররার অর্থ দিয়েছেন শক্তি, আবার বুদ্ধির দৃঢ়তাও।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, which renders mirrah as strength or vigour, asks what the quality is doing here. Jibril (AS) is no weakling, it says, but strong and firm, so that no one may suspect that the devil could intercept the angel carrying the revelation and snatch it from him. As-Sa'di made a similar point about 53:5, and it is told in the reflection there. Al-Qurtubi also brings al-Kalbi's list of the angel's feats, without a chain; most of them are told in the reflection on 81:20, and nothing here rests on them.",
+            "bn": "মাআরিফুল কুরআন মিররার অর্থ করে শক্তি বা তেজ, তারপর দেখায় গুণটি এখানে কেন এসেছে। জিবরীল (আঃ) দুর্বল নন, তিনি শক্তিমান ও সুদৃঢ়। তাই কারও মনে এ সন্দেহ যেন না আসে যে ওয়াহী নিয়ে আসার পথে শয়তান ফেরেশতাকে আটকে তা ছিনিয়ে নিতে পারে। সা'দী ৫৩:৫ নিয়ে প্রায় একই কথা বলেছেন, সেখানকার প্রবন্ধে তা আছে। কুরতুবী কালবীর নামে ফেরেশতার শক্তির কিছু ঘটনার তালিকাও আনেন, কোনো সনদ ছাড়া। সেগুলোর বেশির ভাগ ৮১:২০-এর প্রবন্ধে বলা হয়েছে, এখানে কোনো কথা তার উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Phrase in a Hadith",
+          "bn": "হাদীসে একই শব্দবন্ধ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, al-Qurtubi and Ibn Kathir all bring one hadith to show the word in use. Sunan Ibn Majah (1839) has it so: \"Abu Hurairah narrated that: the Messenger of Allah said: \"Charity is not permissible for a rich person, or for one who is strong and healthy.\"\" The Arabic behind the last words is dhi mirratin sawiyy. Ibn Majah adds no grading. At-Tirmidhi (652) has it from 'Abdullah ibn 'Amr (RA) and calls that hadith hasan; the reflection on 9:60 mentions it.",
+            "bn": "শব্দটির ব্যবহার দেখাতে তাবারী, কুরতুবী ও ইবন কাসীর তিনজনই একটি হাদীস আনেন। সুনান ইবন মাজাহতে (১৮৩৯) আবু হুরায়রা (রাঃ) থেকে বর্ণিত, রাসূলুল্লাহ ﷺ বলেছেন: \"সদকা হালাল নয় ধনীর জন্য, আর না শক্তিমান সুস্থ মানুষের জন্য।\" (আমাদের অনুবাদ) শেষ কথাটির আরবি হলো যী মিররাতিন সাওয়িয়্য। ইবন মাজাহ কোনো মান উল্লেখ করেননি। তিরমিযী (৬৫২) এটি এনেছেন আবদুল্লাহ ইবন আমর (রাঃ) থেকে, আর সেই হাদীসকে হাসান বলেছেন। ৯:৬০-এর প্রবন্ধে তার উল্লেখ আছে।"
+          },
+          {
+            "en": "The hadith is about charity; it does not mention this verse or Jibril (AS), and the commentators bring it for the sense of a word. It should not be turned against anyone in need. At-Tirmidhi himself adds that when a strong man is needy and has nothing, charity given to him counts for the giver in the view of the people of knowledge, and that some of them took the hadith to be about asking. Who may receive is a question for scholars, and a person's need cannot be read from his build.",
+            "bn": "হাদীসটি সদকা নিয়ে। এতে এ আয়াতের বা জিবরীল (আঃ)-এর কোনো উল্লেখ নেই, তাফসীরকারেরা এটি এনেছেন একটি শব্দের অর্থ বোঝাতে। অভাবী কারও বিরুদ্ধে এ হাদীস ব্যবহার করা ঠিক নয়। তিরমিযী নিজেই যোগ করেন, কেউ শক্তিমান হয়েও যদি অভাবী হয়, তার কাছে কিছুই না থাকে, তবে তাকে দেওয়া সদকা আলেমদের মতে দাতার পক্ষ থেকে আদায় হয়ে যায়। আর কোনো কোনো আলেম হাদীসটি বুঝেছেন মানুষের কাছে চাওয়ার প্রসঙ্গে। কে সদকা নিতে পারে, সে প্রশ্ন আলেমদের। শরীরের গড়ন দেখে কারও অভাব বোঝা যায় না।"
+          },
+          {
+            "en": "The same care belongs to the verse. It describes the one who brought the revelation, and it is not a scale for weighing human bodies. Someone living with illness, disability or old age is not being measured here and found short. At-Tabari's words about a sound body explain what a word means; they say nothing about anyone's worth. The Qur'an names its own measure of that in 49:13: the most honoured of you with Allah is the one most mindful of Him.",
+            "bn": "আয়াতটির বেলাতেও একই সতর্কতা দরকার। এটি ওয়াহীর বাহকের পরিচয় দেয়, মানুষের শরীর মাপার পাল্লা নয়। যিনি অসুস্থতা, প্রতিবন্ধিতা বা বার্ধক্য নিয়ে বেঁচে আছেন, তাঁকে এখানে মেপে কম বলা হচ্ছে না। সুস্থ শরীর নিয়ে তাবারীর কথাগুলো একটি শব্দের অর্থ বোঝায়, কারও মর্যাদা নিয়ে কিছু বলে না। মর্যাদার মাপকাঠি কুরআন নিজেই জানিয়েছে ৪৯:১৩ আয়াতে: তোমাদের মধ্যে আল্লাহর কাছে সে-ই সবচেয়ে সম্মানিত, যে সবচেয়ে বেশি তাকওয়ার অধিকারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is It That Stood",
+          "bn": "কে দাঁড়ালেন"
+        },
+        "p": [
+          {
+            "en": "Fa-stawa has no named subject, and most of the commentaries read here supply Jibril (AS). Ibn Kathir does, naming Mujahid, al-Hasan, Qatada and ar-Rabi' ibn Anas. At-Tabari, under this verse, relays the same name from ar-Rabi'. Al-Baghawi and as-Sa'di write Jibril after the verb and stop there. Al-Qurtubi says the meaning that Jibril stood on the higher horizon is the better one.",
+            "bn": "ফাসতাওয়া ক্রিয়ার কর্তার নাম বলা নেই। এখানে পড়া বেশির ভাগ তাফসীর সেখানে বসায় জিবরীল (আঃ)-কে। ইবন কাসীর তা-ই করেন, মুজাহিদ, হাসান, কাতাদা ও রাবী' ইবন আনাসের নাম নিয়ে। তাবারী এ আয়াতের নিচে রাবী' থেকে একই নাম আনেন। বাগাভী ও সা'দী ক্রিয়াটির পরে শুধু জিবরীল লিখে থেমে যান। কুরতুবী বলেন, জিবরীল ঊর্ধ্ব দিগন্তে দাঁড়ালেন, এই অর্থটিই বেশি ভালো।"
+          },
+          {
+            "en": "Another reading is carried from al-Hasan, and it changes where a reciter would pause. On his view, al-Qurtubi says, the sentence is complete at dhu mirra, which means possessor of strength, strength being among the attributes of Allah; then fa-stawa begins, and its subject is Allah, who rose over the Throne. What the commentators say of that rising is in the reflections on 7:54 and 20:5, and nothing is added here.",
+            "bn": "হাসান থেকে আরেকটি ব্যাখ্যা বর্ণিত আছে, তাতে তিলাওয়াতে থামার জায়গাও বদলে যায়। কুরতুবী বলেন, তাঁর মতে বাক্য শেষ হয় যূ মিররায়, যার মানে শক্তির অধিকারী, আর শক্তি আল্লাহর গুণগুলোর একটি। তারপর ফাসতাওয়া থেকে নতুন কথা শুরু, এর কর্তা আল্লাহ, যিনি আরশের উপর উঠেছেন। সে বিষয়ে তাফসীরকারেরা কী বলেন, তা ৭:৫৪ ও ২০:৫-এর প্রবন্ধে আছে। এখানে নতুন কিছু যোগ করা হলো না।"
+          },
+          {
+            "en": "A third reading has Jibril and Muhammad ﷺ stand together on the higher horizon on the night of the Isra'. Al-Qurtubi gives it to ar-Rabi' ibn Anas and al-Farra'; the argument over its grammar is told in the reflection on 53:7. So two early names appear on different sides. Al-Hasan is reported for Allah in al-Qurtubi and for Jibril in Ibn Kathir; ar-Rabi' for the two together in al-Qurtubi, and for Jibril in at-Tabari and Ibn Kathir. The article leaves the reports as they stand and takes no position.",
+            "bn": "তৃতীয় ব্যাখ্যায় ইসরার রাতে জিবরীল ও মুহাম্মাদ ﷺ দুজন একসঙ্গে ঊর্ধ্ব দিগন্তে দাঁড়িয়েছিলেন। কুরতুবী এটি দেন রাবী' ইবন আনাস ও ফাররার নামে। এর ব্যাকরণ নিয়ে বিতর্ক ৫৩:৭-এর প্রবন্ধে বলা আছে। ফলে আগের যুগের দুটি নাম একাধিক পক্ষে দেখা যায়। হাসানের মত কুরতুবীতে আল্লাহর পক্ষে, ইবন কাসীরে জিবরীলের পক্ষে। রাবী'-এর মত কুরতুবীতে দুজন একসঙ্গে, তাবারী ও ইবন কাসীরে শুধু জিবরীল। প্রবন্ধটি বর্ণনাগুলো যেমন আছে তেমনই রাখল, কোনো পক্ষ নিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rising, Appearing, or Settling",
+          "bn": "ওঠা, দেখা দেওয়া, নাকি স্থির হওয়া"
+        },
+        "p": [
+          {
+            "en": "If it was Jibril (AS), what did he do? Al-Qurtubi gives two answers. In one, from Sa'id ibn al-Musayyab and Ibn Jubayr, he rose and went up to a place in heaven after he had taught Muhammad ﷺ. In the other, introduced with it is said, he stood in the form in which Allah created him, since he used to come to the Prophet ﷺ in human form. The Muyassar is close to the second: he appeared and stood in his true form on the highest horizon.",
+            "bn": "তিনি যদি জিবরীল (আঃ) হন, তাহলে তিনি কী করলেন? কুরতুবী দুটি উত্তর দেন। একটি সাঈদ ইবনুল মুসাইয়িব ও ইবন জুবাইরের: মুহাম্মাদ ﷺ-কে শেখানোর পর তিনি উঠে আসমানের এক জায়গায় চলে গেলেন। অন্যটি তিনি আনেন 'বলা হয়' বলে: আল্লাহ তাঁকে যে আকৃতিতে সৃষ্টি করেছেন, সেই আকৃতিতে তিনি দাঁড়ালেন, কারণ নবী ﷺ-এর কাছে তিনি আসতেন মানুষের রূপে। মুয়াসসার দ্বিতীয়টির কাছাকাছি: তিনি আসল আকৃতিতে সর্বোচ্চ দিগন্তে দেখা দিলেন ও স্থির হলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an starts from the word itself: istawa means to become straight or level. Jibril was coming down from heaven when he was first seen, it says, and having come down he settled straight on the highest part of the horizon. Al-Qurtubi lists further views with no early name attached: that the Qur'an settled in the chest, Jibril's or Muhammad's ﷺ; that Muhammad ﷺ stood balanced, in his strength or in his message, which he takes from al-Mawardi; or that Muhammad ﷺ was raised in the Mi'raj.",
+            "bn": "মাআরিফুল কুরআন শুরু করে শব্দটি থেকেই: ইসতাওয়া মানে সোজা বা সমান হওয়া। তার ভাষায়, প্রথমবার যখন জিবরীলকে দেখা যায় তিনি তখন আসমান থেকে নামছিলেন, আর নেমে দিগন্তের সবচেয়ে উঁচু অংশে সোজা হয়ে স্থির হলেন। কুরতুবী আরও কিছু মত তালিকা করেন, আগের যুগের কারও নাম ছাড়া। কুরআন বুকে স্থির হলো, জিবরীলের বা মুহাম্মাদ ﷺ-এর। অথবা মুহাম্মাদ ﷺ নিজের শক্তিতে বা রিসালাতে সুষম হয়ে দাঁড়ালেন, এটি মাওয়ার্দী থেকে নেওয়া। অথবা মি'রাজে মুহাম্মাদ ﷺ-কে উপরে তোলা হলো।"
+          },
+          {
+            "en": "That the Prophet ﷺ saw Jibril (AS) in his own form rests on sound reports, and they are quoted elsewhere: al-Bukhari's narration of 600 wings in the reflection on 53:10, and 'A'ishah's (RA) answer to Masruq, in Muslim's wording, in the reflection on 53:7. Al-Qurtubi also relays, under this verse, a long exchange between the two of them about the angel's form. He gives it no chain and names no collection for it, so it is only mentioned here.",
+            "bn": "নবী ﷺ যে জিবরীল (আঃ)-কে তাঁর নিজের আকৃতিতে দেখেছেন, তা সহীহ বর্ণনায় আছে, আর সেগুলো অন্য জায়গায় উদ্ধৃত। বুখারীর ৬০০ ডানার বর্ণনাটি আছে ৫৩:১০-এর প্রবন্ধে। মাসরূককে দেওয়া আয়েশা (রাঃ)-এর উত্তরটি মুসলিমের পাঠে আছে ৫৩:৭-এর প্রবন্ধে। এ আয়াতের নিচে কুরতুবী ফেরেশতার আকৃতি নিয়ে দুজনের মধ্যে এক দীর্ঘ কথোপকথনও আনেন। তিনি এর কোনো সনদ দেননি, কোনো সংকলনের নামও বলেননি। তাই এখানে শুধু উল্লেখ রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turn by Turn, Like Rope",
+          "bn": "দড়ির মতো, পাকের পর পাক"
+        },
+        "p": [
+          {
+            "en": "The Qur'an joins firmness and standing in two other places, and a reader may set them beside this verse; the link is this article's, not a commentator's. Musa (AS) reached his full strength, wa-stawa, and was then given judgement and knowledge (28:14). A crop sends out its shoot, thickens, fa-stawa, and stands on its stems (48:29). In both, something grows firm and then stands. Here too the quality is named before the act: first mirra, then he stood.",
+            "bn": "দৃঢ়তা আর দাঁড়ানোকে কুরআন আরও দুই জায়গায় পাশাপাশি আনে। পাঠক সেগুলো এ আয়াতের পাশে রাখতে পারেন। মিলটি এই প্রবন্ধের দেখা, কোনো তাফসীরকারের নয়। মূসা (আঃ) পূর্ণ শক্তিতে পৌঁছালেন, ওয়াসতাওয়া, তারপর পেলেন প্রজ্ঞা ও জ্ঞান (২৮:১৪)। ফসল অঙ্কুর বের করে, পুষ্ট হয়, ফাসতাওয়া, নিজের কাণ্ডের উপর দাঁড়ায় (৪৮:২৯)। দুই জায়গাতেই আগে দৃঢ়তা, তারপর দাঁড়ানো। এখানেও কাজের আগে গুণের নাম: প্রথমে মিররা, তারপর তিনি দাঁড়ালেন।"
+          },
+          {
+            "en": "A rope also gives an ordinary week its method. No one becomes reliable in a single effort; it comes by turns. Choose one strand that has worked loose, a prayer that keeps slipping, a promise left hanging, a message passed on carelessly, and give it one turn today and another tomorrow. And remember the thin man in the poem before weighing anyone by appearance: the firm one in the room may be the one nobody noticed.",
+            "bn": "সাধারণ একটা সপ্তাহের জন্যও দড়ি পথ দেখিয়ে দেয়। এক চেষ্টাতেই কেউ ভরসার মানুষ হয়ে ওঠে না, হয় একটু একটু করে। ঢিলে হয়ে যাওয়া একটা সুতো বেছে নিন: যে নামাজ বারবার ছুটে যাচ্ছে, যে কথা দিয়ে ঝুলিয়ে রেখেছেন, যে খবর অসাবধানে পৌঁছে দিয়েছেন। আজ তাতে একটা পাক দিন, কাল আরেকটা। আর চেহারা দেখে কাউকে মাপার আগে কবিতার সেই রোগা মানুষটির কথা মনে করুন। ঘরের সবচেয়ে দৃঢ় মানুষটি হয়তো সে-ই, যাকে কেউ খেয়াল করেনি।"
+          },
+          {
+            "en": "A short supplication in the spirit of the verse, composed for this article and not a transmitted du'a: O Allah, You sent Your word by a messenger sound and strong, and it reached us whole. Make firm in me what has come loose, my word, my judgement and my worship. Let me carry what I am trusted with and lose none of it, and let me never look down on a servant of Yours whose strength You have hidden from me.",
+            "bn": "আয়াতটির ভাব থেকে ছোট একটি দোয়া, এই প্রবন্ধের জন্য লেখা, হাদীসে বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, আপনি আপনার বাণী পাঠিয়েছেন সুদৃঢ় ও শক্তিমান এক বার্তাবাহকের হাতে, আর তা আমাদের কাছে অক্ষত পৌঁছেছে। আমার ভেতরে যা ঢিলে হয়ে গেছে তা মজবুত করে দিন: আমার কথা, আমার বিচারবুদ্ধি, আমার ইবাদত। যে আমানত পেয়েছি তা যেন কিছুই না হারিয়ে বয়ে নিতে পারি। আপনার যে বান্দার শক্তি আপনি আমার চোখের আড়ালে রেখেছেন, তাকে যেন কখনো ছোট করে না দেখি।"
+          }
+        ]
+      }
+    ]
+  },
   "53:7": {
     "sections": [
       {
