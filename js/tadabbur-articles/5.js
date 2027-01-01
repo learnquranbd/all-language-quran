@@ -2307,6 +2307,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words of Self-Praise",
+          "bn": "চার শব্দের আত্মপ্রশংসা"
+        },
+        "p": [
+          {
+            "en": "Wa qalati al-yahudu wa an-nasara nahnu abna'u Allahi wa ahibba'uh: the Jews and the Christians say, we are the children of Allah and His beloved. 5:17 answered a saying about the Messiah. This verse answers a saying that people made about themselves. In Arabic the claim is four words long, and the answer takes the remaining 23: a question, a correction, a statement about forgiveness and punishment, and a reminder of who owns everything and where everyone is going.",
+            "bn": "ওয়া কালাতিল ইয়াহূদু ওয়ান নাসারা নাহনু আবনাউল্লাহি ওয়া আহিব্বাউহ: ইহুদি ও খ্রিষ্টানরা বলে, আমরা আল্লাহর সন্তান ও তাঁর প্রিয়জন। ৫:১৭ আয়াতে জবাব ছিল মসীহকে নিয়ে বলা একটা কথার। এ আয়াতে জবাব দেওয়া হচ্ছে এমন কথার, যা মানুষ বলেছে নিজেদের নিয়েই। আরবিতে দাবিটা মাত্র চারটি শব্দের, আর জবাব বাকি ২৩ শব্দ জুড়ে। তাতে আছে একটা প্রশ্ন, একটা সংশোধন, ক্ষমা ও শাস্তির কথা, আর শেষে মনে করিয়ে দেওয়া যে সবকিছুর মালিক কে এবং সবাই কোথায় ফিরছে।"
+          },
+          {
+            "en": "As-Sa'di names what is wrong with the claim before he explains it. Both groups said it, he writes, each of itself, a claim with no truth in it, by which they declare themselves pure, and they brought no proof. The Qur'an closes that door to everyone in 53:32: do not claim yourselves to be pure; He knows best who fears Him. So anybody can fall into the fault answered here: giving oneself a rank with Allah that He has not announced.",
+            "bn": "দাবিটা বোঝানোর আগেই সা'দী এর গলদ ধরিয়ে দেন। তিনি লেখেন, দুটি দলই কথাটা বলেছে, প্রত্যেকে নিজের সম্পর্কে। দাবিটা অসার, এ দিয়ে তারা নিজেদের পবিত্র বলে ঘোষণা করে, অথচ কোনো প্রমাণ দেয়নি। এ দরজা কুরআন সবার জন্যই বন্ধ করেছে ৫৩:৩২ আয়াতে: নিজেদের পবিত্র বলে দাবি কোরো না, কে তাঁকে ভয় করে তা তিনিই সবচেয়ে ভালো জানেন। কাজেই যে দোষের জবাব এখানে, তাতে যে কেউ পড়তে পারে। দোষটা হলো আল্লাহর কাছে নিজের জন্য এমন মর্যাদা ধরে নেওয়া, যার কথা আল্লাহ জানাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Meant by Children",
+          "bn": "সন্তান বলে তারা কী বোঝাত"
+        },
+        "p": [
+          {
+            "en": "The commentators are careful not to overstate the claim. As-Sa'di says they did not mean real sonship; in their language, he says, son means beloved, and real sonship was held only by the Christians about the Messiah. Ibn Kathir agrees that they did not claim for themselves what was claimed for 'Isa (AS). They meant their honour and standing with Allah. Al-Baghawi relays it as a comparison: Allah is to us like a father in tenderness, and we are to Him like children in nearness and rank.",
+            "bn": "দাবিটাকে বাড়িয়ে না দেখাতে তাফসীরকারেরা সতর্ক। সা'দী বলেন, তারা সত্যিকারের সন্তান হওয়া বোঝায়নি। তাঁর কথায়, তাদের ভাষায় পুত্র মানে প্রিয়জন, আর প্রকৃত পুত্রত্বের বিশ্বাস ছিল শুধু মসীহ সম্পর্কে খ্রিষ্টানদের। ইবন কাসীরও বলেন, ঈসা (আঃ)-এর ব্যাপারে যা দাবি করা হয়েছিল, নিজেদের ব্যাপারে তারা তা করেনি। তারা বোঝাত আল্লাহর কাছে নিজেদের সম্মান আর মর্যাদা। বাগাভী কথাটা আনেন তুলনা হিসেবে: মমতায় আল্লাহ আমাদের কাছে পিতার মতো, আর নৈকট্য ও মর্যাদায় আমরা তাঁর কাছে সন্তানের মতো।"
+          },
+          {
+            "en": "Where did the words come from? Ibn Kathir says they related from their Book that Allah told His servant Isra'il, you are My firstborn son, and that the Christians related from theirs that 'Isa (AS) said, I am going to my father and your father, meaning my Lord and your Lord. People of understanding among them who became Muslim, he says, answered that such words were used among them for honour. Al-Qurtubi gives both sources too, the first from as-Suddi.",
+            "bn": "কথাটা এল কোথা থেকে? ইবন কাসীর জানান, তারা নিজেদের কিতাব থেকে বর্ণনা করত, আল্লাহ তাঁর বান্দা ইসরাঈলকে বলেছেন, তুমি আমার প্রথম সন্তান। খ্রিষ্টানরা তাদের কিতাব থেকে বর্ণনা করত, ঈসা (আঃ) বলেছেন, আমি যাচ্ছি আমার পিতা ও তোমাদের পিতার কাছে, অর্থাৎ আমার রব ও তোমাদের রবের কাছে। তাদের মধ্যে যে বুদ্ধিমান মানুষেরা মুসলিম হয়েছিলেন, তাঁরা জবাব দিয়েছেন যে এমন কথা তাদের মধ্যে সম্মান বোঝাতে বলা হতো। কুরতুবীও দুটি উৎসেরই কথা বলেন, প্রথমটি সুদ্দীর সূত্রে।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi also relay another reading, without naming who held it: we are the children of Allah's messengers, with the word messengers left unsaid. On that reading the boast is about descent from prophets. Al-Qurtubi does not settle between the explanations. He draws them together instead: in short, they saw a superiority for themselves, and Allah answered what they said.",
+            "bn": "বাগাভী ও কুরতুবী আরেকটি ব্যাখ্যাও আনেন, তবে কার মত তা বলেন না: আমরা আল্লাহর রাসূলদের সন্তান, এখানে রাসূল শব্দটা উহ্য। এভাবে পড়লে বড়াইটা নবীদের বংশধর হওয়া নিয়ে। কুরতুবী ব্যাখ্যাগুলোর মধ্যে কোনো একটাকে বেছে নেন না, বরং সবগুলোর সারকথা বলেন: মোট কথা, তারা নিজেদের জন্য বাড়তি শ্রেষ্ঠত্ব দেখেছিল, আর আল্লাহ তাদের সে কথার জবাব দিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Voice Is Quoted Here",
+          "bn": "কাদের মুখের কথা এটি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari introduces the verse as news from Allah about a group of the Jews and the Christians who said this. He then brings a report from Ibn 'Abbas, through Ibn Ishaq, which al-Qurtubi and Ibn Kathir also carry. The Prophet ﷺ spoke with three Jewish men, called them to Allah and warned them of His punishment, and they answered with these words. The chain itself is unsure whether Sa'id ibn Jubayr or 'Ikrimah passed it on. It is given here as a report, not as an established occasion.",
+            "bn": "তাবারী আয়াতটির পরিচয় দেন এভাবে: ইহুদি ও খ্রিষ্টানদের একদল লোক এ কথা বলেছিল, আল্লাহ সেই খবর দিচ্ছেন। এরপর তিনি ইবন ইসহাকের সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন, যা কুরতুবী ও ইবন কাসীরও এনেছেন। নবী ﷺ তিনজন ইহুদির সঙ্গে কথা বলেন, তাদের আল্লাহর দিকে ডাকেন, তাঁর শাস্তির ব্যাপারে সাবধান করেন। জবাবে তারা এ কথাই বলে। বর্ণনাটি সাঈদ ইবন জুবাইর পৌঁছে দিয়েছেন, নাকি ইকরিমা, সূত্রের ভেতরেই তা নিয়ে সংশয় আছে। তাই এখানে একে শুধু একটি বর্ণনা হিসেবে আনা হলো, প্রতিষ্ঠিত শানে নুযূল হিসেবে নয়।"
+          },
+          {
+            "en": "Why, then, is it worded as the speech of whole communities? At-Tabari points to Arab habit. When Arabs boast, they say, we are the generous, though the generous one may be a single man among them and not even the speaker. He reads the verse's words about the Christians in this way, adding, if Allah wills. So the verse answers a claim. It describes what it describes, and licenses no contempt, insult or harm toward any Jew or Christian living today. The same surah orders justice even toward people one dislikes, in 5:8.",
+            "bn": "তাহলে কথাটা গোটা সম্প্রদায়ের মুখে বসানো হলো কেন? তাবারী এখানে আরবদের কথা বলার রীতি দেখান। বড়াই করার সময় আরবরা বলে, আমরা দানশীল, অথচ দানশীল হয়তো তাদের মধ্যে একজনই, আর সে বক্তা নিজেও নয়। খ্রিষ্টানদের সম্পর্কে আয়াতের কথাটা তিনি এভাবেই বোঝেন, সঙ্গে বলেন ইনশাআল্লাহ। কাজেই আয়াতটি একটা দাবির জবাব দেয়। যা বর্ণনা করার তা-ই বর্ণনা করে। আজকের কোনো ইহুদি বা খ্রিষ্টানকে ঘৃণা, অপমান বা ক্ষতি করার অনুমতি এতে নেই। এ সূরাতেই, ৫:৮ আয়াতে, অপছন্দের মানুষের সঙ্গেও ইনসাফ করার হুকুম আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then Why Does He Punish You?",
+          "bn": "তবে তিনি শাস্তি দেন কেন?"
+        },
+        "p": [
+          {
+            "en": "Qul fa-lima yu'adhdhibukum bi-dhunubikum: say, then why does He punish you for your sins? At-Tabari explains that the question rests on something they already granted. A lover does not punish his beloved, and you admit that He will punish you; the Jews, he says, had spoken of forty days in the Fire. Al-Baghawi adds the other half of the claim: a father does not punish his child. Those days are discussed in the reflection on 2:80.",
+            "bn": "কুল ফালিমা ইউআযযিবুকুম বিযুনূবিকুম: বলো, তাহলে তোমাদের গুনাহের জন্য তিনি তোমাদের শাস্তি দেন কেন? তাবারী বোঝান, প্রশ্নটা দাঁড়িয়ে আছে এমন কিছুর উপর, যা তারা আগেই মেনে নিয়েছে। যে ভালোবাসে সে তার প্রিয়জনকে শাস্তি দেয় না, অথচ তোমরা নিজেরাই মানছ যে তিনি তোমাদের শাস্তি দেবেন। তাবারী জানান, ইহুদিরা আগুনে চল্লিশ দিন থাকার কথা বলত। বাগাভী দাবির বাকি অর্ধেকটাও জুড়ে দেন: পিতা তার সন্তানকে শাস্তি দেয় না। ওই দিনগুলোর কথা আছে ২:৮০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi lays the argument out as two roads. If they say, He does punish us, then they are not His children and His beloved, and their own admission shows it. If they say, He does not, they deny what is in their books and what their messengers brought, and they make every sin permissible. Yet they accept that the disobedient among them will be punished, and for that reason they hold to the rulings of their books.",
+            "bn": "কুরতুবী যুক্তিটাকে দুই পথে সাজিয়ে দেখান। তারা যদি বলে, তিনি আমাদের শাস্তি দেন, তাহলে তারা তাঁর সন্তান ও প্রিয়জন নয়, নিজেদের স্বীকারোক্তিই তার প্রমাণ। আর যদি বলে, শাস্তি দেন না, তাহলে তারা নিজেদের কিতাবের কথা আর রাসূলদের আনা শিক্ষা অস্বীকার করে বসে, সব গুনাহও বৈধ করে ফেলে। অথচ নিজেদের মধ্যে যারা অবাধ্য তাদের শাস্তি হবে, এটা তারা মানে। সে কারণেই তারা কিতাবের বিধান মেনে চলে।"
+          },
+          {
+            "en": "Which punishment is meant? At-Tabari's answer looks ahead to the days in the Fire that they admitted, and Ibn Kathir also speaks of the Fire prepared. Al-Baghawi and al-Qurtubi relay a second view as well, that the verb points back: why did He punish people before you for their sins, when they were people like you? Al-Qurtubi gives the reason behind that view. An argument is not built on what has not yet happened, since they could simply say, we will not be punished tomorrow. It is built on what they already knew.",
+            "bn": "কোন শাস্তির কথা বলা হচ্ছে? তাবারীর জবাবের চোখ সামনের দিকে, আগুনের সেই দিনগুলোর দিকে, যা তারা নিজেরাই মানত। ইবন কাসীরও প্রস্তুত রাখা আগুনের কথা বলেন। বাগাভী ও কুরতুবী এর পাশে আরেকটি মত আনেন, যেখানে ক্রিয়াটি পেছনের দিকে ইশারা করে: তোমাদের আগে যারা ছিল, তারা তো তোমাদেরই মতো মানুষ, তাহলে তাদের গুনাহের জন্য তিনি শাস্তি দিলেন কেন? এ মতের কারণটা বলেন কুরতুবী। যা এখনো ঘটেনি তা দিয়ে যুক্তি দাঁড় করানো হয় না, কারণ তারা বলে দিতে পারে, আগামীকাল আমাদের শাস্তি হবে না। যুক্তি দাঁড়ায় তাদের জানা জিনিসের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does a Lover Punish?",
+          "bn": "যে ভালোবাসে, সে কি শাস্তি দেয়?"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir tells a short story here. A shaykh asked a jurist: where do you find in the Qur'an that a lover does not punish his beloved? The jurist had no reply, so the shaykh recited this verse: say, then why does He punish you for your sins? Ibn Kathir calls that a good answer. So the verse teaches something about love while denying a claim to it: to be truly loved by Allah is to be safe from His punishment.",
+            "bn": "ইবন কাসীর এখানে ছোট্ট একটা ঘটনা বলেন। এক শায়খ এক ফকীহকে জিজ্ঞেস করলেন, যে ভালোবাসে সে তার প্রিয়জনকে শাস্তি দেয় না, এ কথা কুরআনের কোথায় পান? ফকীহ কোনো জবাব দিতে পারলেন না। তখন শায়খ এ আয়াতই পড়লেন: বলো, তাহলে তোমাদের গুনাহের জন্য তিনি তোমাদের শাস্তি দেন কেন? ইবন কাসীর বলেন, কথাটা সুন্দর। তাই আয়াতটি ভালোবাসার একটা দাবি নাকচ করতে করতেই ভালোবাসা সম্পর্কে কিছু শিখিয়ে দেয়: আল্লাহ যাকে সত্যিই ভালোবাসেন, সে তাঁর শাস্তি থেকে নিরাপদ।"
+          },
+          {
+            "en": "He supports it with a report from Ahmad's Musnad about a mother and her small child, which he says Ahmad alone recorded. It is only mentioned here, since he gives it no grading. A sound narration on a mother's love, not attached to this verse, is in al-Bukhari (5999): Allah is more merciful to His servants than a mother is to her child. The reflection on 20:38 quotes it in full. Its word is servants. Nobody has to be called His child to be shown that mercy.",
+            "bn": "এর সমর্থনে তিনি আহমাদের মুসনাদ থেকে এক মা ও তার ছোট শিশুকে নিয়ে একটি বর্ণনা আনেন, আর বলেন যে এটি কেবল আহমাদই এনেছেন। বর্ণনাটির মান তিনি বলেননি, তাই এখানে শুধু উল্লেখটুকু থাকল। মায়ের মমতা নিয়ে একটি সহীহ হাদীস আছে বুখারীতে (৫৯৯৯), যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়: মা তার সন্তানের প্রতি যতটা দয়ালু, আল্লাহ তাঁর বান্দাদের প্রতি তার চেয়েও বেশি দয়ালু। ২০:৩৮ আয়াতের আলোচনায় হাদীসটি পুরো আছে। সেখানে শব্দটা হলো বান্দা। সেই রহমত পেতে কাউকে তাঁর সন্তান নামে পরিচিত হতে হয় না।"
+          },
+          {
+            "en": "One caution belongs beside this, and it is our own. The verse says for your sins. It does not say that everyone who suffers is unloved. In 2:155 Allah tells the believers that He will test them with fear, hunger and loss, and then gives good news to the patient. So a hard year does not prove that Allah has turned away from someone. This verse should not be used to judge another person's pain.",
+            "bn": "এর পাশে একটা সতর্কতা রাখা দরকার, আর তা আমাদের নিজেদের কথা। আয়াত বলছে, তোমাদের গুনাহের জন্য। যে-ই কষ্টে আছে আল্লাহ তাকে ভালোবাসেন না, এমন কথা আয়াতে নেই। ২:১৫৫ আয়াতে আল্লাহ মুমিনদের জানিয়েছেন, ভয়, ক্ষুধা আর ক্ষতি দিয়ে তিনি তাদের পরীক্ষা করবেন, তারপর সুসংবাদ দিয়েছেন ধৈর্যশীলদের। তাই কারও একটা কঠিন বছর এ প্রমাণ দেয় না যে আল্লাহ তার দিক থেকে মুখ ফিরিয়েছেন। অন্যের কষ্ট বিচার করার কাজে এ আয়াত ব্যবহার করা ঠিক হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Human, Like Everyone He Made",
+          "bn": "তাঁর গড়া আর সবার মতোই মানুষ"
+        },
+        "p": [
+          {
+            "en": "Bal antum basharun mimman khalaq: rather, you are human beings, among those He created. Bal turns the claim aside and puts a description in its place. At-Tabari spells it out: Allah made you like the rest of the children of Adam. If you do good you are repaid for it, as they are, and if you do wrong you are repaid for it, as others are. You have nothing with Allah except what others of His creation have. Al-Muyassar and al-Baghawi explain it in nearly the same way.",
+            "bn": "বাল আনতুম বাশারুম মিম্মান খালাক: বরং তোমরা মানুষ, তিনি যাদের সৃষ্টি করেছেন তাদেরই অংশ। বাল শব্দটি দাবিটাকে সরিয়ে দিয়ে তার জায়গায় বসায় একটা পরিচয়। তাবারী কথাটা খুলে বলেন: আল্লাহ তোমাদের বানিয়েছেন আদমের আর সব সন্তানের মতোই। ভালো করলে তার প্রতিদান পাবে, যেমন তারা পায়। মন্দ করলে তারও প্রতিফল পাবে, যেমন অন্যরা পায়। আল্লাহর কাছে তাঁর অন্য সৃষ্টির জন্য যা আছে, তার বাইরে তোমাদের জন্য আলাদা কিছু নেই। মুয়াসসার ও বাগাভীর ব্যাখ্যাও প্রায় একই।"
+          },
+          {
+            "en": "As-Sa'di puts it in one line: the judgments of justice and of bounty run over you. That is a comfort as well as a correction, for bounty is in the sentence too. A narration in Sunan Abi Dawud (5116), which no commentary read here ties to this verse, stands on the same ground. Abu Hurayrah reports that the Prophet ﷺ said Allah has taken away the old pride in forefathers, and that people are children of Adam, and Adam was from dust. Abu Dawud gives it no grading.",
+            "bn": "সা'দী এক বাক্যে বলেন, তোমাদের উপরও চলে ইনসাফ আর অনুগ্রহের বিধান। এতে যেমন সংশোধন আছে, তেমনি সান্ত্বনাও আছে, কারণ অনুগ্রহের কথাটাও বাক্যেই রয়েছে। সুনান আবু দাউদের (৫১১৬) একটি হাদীস একই কথার উপর দাঁড়ানো, যদিও এখানে দেখা কোনো তাফসীর তাকে এ আয়াতের সঙ্গে যুক্ত করে না। আবু হুরায়রা (রাঃ) জানান, নবী ﷺ বলেছেন যে বাপ-দাদা নিয়ে আগের যুগের অহংকার আল্লাহ দূর করে দিয়েছেন, মানুষ আদমের সন্তান, আর আদম মাটি থেকে। আবু দাউদ এর কোনো মান উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Kinship That Sways Him",
+          "bn": "কোনো আত্মীয়তা তাঁকে টলায় না"
+        },
+        "p": [
+          {
+            "en": "Yaghfiru li-man yasha'u wa yu'adhdhibu man yasha': He forgives whom He wills and punishes whom He wills. Al-Baghawi adds one word to each half: He forgives out of bounty, and He punishes out of justice. As-Sa'di ties both to what people bring, the causes of forgiveness or the causes of punishment. At-Tabari says He forgives whom He wills of those who believe in Him and covers their sins by His mercy. Al-Qurtubi reads the first half as being for those among them who repent.",
+            "bn": "ইয়াগফিরু লিমাই ইয়াশাউ ওয়া ইউআযযিবু মাই ইয়াশা: তিনি যাকে চান ক্ষমা করেন, যাকে চান শাস্তি দেন। বাগাভী দুই অংশে একটি করে শব্দ যোগ করেন: ক্ষমা করেন অনুগ্রহে, শাস্তি দেন ইনসাফে। সা'দী দুটিকেই জুড়ে দেন মানুষ কী নিয়ে আসছে তার সঙ্গে: ক্ষমা পাওয়ার কারণ, নাকি শাস্তি পাওয়ার কারণ। তাবারী বলেন, যারা তাঁর উপর ঈমান রাখে তাদের মধ্যে যাকে চান তিনি ক্ষমা করেন, নিজ রহমতে তার গুনাহ ঢেকে দেন। কুরতুবীর মতে প্রথম অংশটা তাদের মধ্যে যারা তওবা করে তাদের জন্য।"
+          },
+          {
+            "en": "Then the verse says that the dominion of the heavens, the earth and what is between them belongs to Allah. At-Tabari draws the point straight at the claim. No one could hold His punishment back from you, because there is no kinship between Him and anyone for which He would show favour, and nobody else owns anything by which to step in between. The last words are wa ilayhi al-masir, and to Him is the destination. Ibn Kathir says He will judge there as the Just, who does not wrong. For anyone resting on a title, that is a warning.",
+            "bn": "এরপর আয়াত জানায়, আসমান, জমিন ও এ দুয়ের মাঝে যা আছে, সবকিছুর রাজত্ব আল্লাহর। তাবারী কথাটাকে সোজা দাবিটার দিকে ফেরান। তাঁর শাস্তি তোমাদের থেকে কেউ ঠেকাতে পারবে না। কারণ কারও সঙ্গে তাঁর এমন কোনো আত্মীয়তা নেই যে সে খাতিরে তিনি পক্ষপাত করবেন। অন্য কারও হাতে এমন কোনো মালিকানাও নেই, যার জোরে সে মাঝখানে এসে দাঁড়াবে। শেষ কথাটা হলো ওয়া ইলাইহিল মাসীর, আর ফেরার জায়গা তাঁরই কাছে। ইবন কাসীর বলেন, সেখানে ফয়সালা করবেন সেই ন্যায়বিচারক, যিনি জুলুম করেন না। যে কোনো উপাধির উপর ভর দিয়ে বসে আছে, তার জন্য এ এক সতর্কবার্তা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not by the Rank of Forefathers",
+          "bn": "পূর্বপুরুষের মর্যাদায় পার নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari hears in all this a warning to people who leaned on the rank of their righteous ancestors. He gives it in the voice of the verse: do not be deceived by their place with Me. They reached what they reached by obeying Me and preferring My pleasure to what they loved, not by wishes. He forgives whom He wills of those who obey Him, and not a person whose fathers were near to Him while he himself opposes His command. Nothing in that reasoning stops at a single community.",
+            "bn": "এ সবকিছুর মধ্যে তাবারী সতর্কবার্তা শোনেন তাদের জন্য, যারা নেককার পূর্বপুরুষদের মর্যাদার উপর ভরসা করে বসে ছিল। তিনি কথাটা বলেন আয়াতের কণ্ঠে: আমার কাছে তাদের যে জায়গা, তা দেখে ধোঁকায় পোড়ো না। তারা যা পেয়েছে, পেয়েছে আমার আনুগত্য করে, নিজেদের পছন্দের চেয়ে আমার সন্তুষ্টিকে বড় করে দেখে, শুধু আশা করে নয়। যারা আনুগত্য করে তাদের মধ্যে যাকে চান তিনি ক্ষমা করেন। কিন্তু যার বাপ-দাদা কাছের ছিল, অথচ সে নিজে তাঁর হুকুমের বিরোধী, তার জন্য তা নয়। এ যুক্তির কোনোটাই নির্দিষ্ট এক সম্প্রদায়ে এসে থেমে যায় না।"
+          },
+          {
+            "en": "The Prophet ﷺ said the same to his own family. This is a general narration, not attached to this verse. Sahih al-Bukhari (3527) has it from Abu Hurayrah, in the published English: \"O Bani `Abd Munaf! Buy yourselves from Allah; O Bani `Abdul-Muttalib! Buy yourselves from Allah; O mother of Az-Zubair bin Al-Awwam, the aunt of Allah's Messenger (ﷺ), and O Fatima bint Muhammad! Buy yourselves from Allah, for I cannot defend you before Allah. You (both) can ask me from my property as much as you like.\"",
+            "bn": "নবী ﷺ নিজের পরিবারকেও একই কথা বলেছেন। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ বুখারীতে (৩৫২৭) আবু হুরায়রা (রাঃ) থেকে এসেছে: “হে বনু আবদে মানাফ! আল্লাহর কাছ থেকে নিজেদের কিনে নাও। হে বনু আবদুল মুত্তালিব! আল্লাহর কাছ থেকে নিজেদের কিনে নাও। হে যুবাইর ইবনুল আওয়ামের মা, আল্লাহর রাসূলের ফুফু! হে মুহাম্মাদের কন্যা ফাতিমা! তোমরা দুজন আল্লাহর কাছ থেকে নিজেদের কিনে নাও। আল্লাহর সামনে তোমাদের জন্য কিছু করার ক্ষমতা আমার নেই। আমার সম্পদ থেকে তোমরা যা চাও, আমার কাছে চেয়ে নাও।”"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Claim I Never Say Aloud",
+          "bn": "যে দাবি আমি মুখে আনি না"
+        },
+        "p": [
+          {
+            "en": "Few Muslims would ever say the sentence this verse quotes. But it has quieter forms. I come from a religious family. I belong to the right group. People like us will be fine in the end. Each of these gives me a rank that Allah has not announced, and each makes a sin feel smaller than it is. The verse's question fits them all. If I am as close to Him as I assume, why am I so easy about the thing He told me to leave?",
+            "bn": "আয়াতে যে বাক্যটা উদ্ধৃত হয়েছে, খুব কম মুসলিমই তা মুখে বলবে। কিন্তু এর নীরব কিছু চেহারা আছে। আমি দ্বীনদার পরিবারের ছেলে বা মেয়ে। আমি সঠিক দলের মানুষ। আমাদের মতো লোকদের শেষমেশ কিছু হবে না। এর প্রত্যেকটাই আমাকে এমন মর্যাদা দিয়ে দেয়, যার কথা আল্লাহ জানাননি। প্রত্যেকটাই গুনাহকে আসলের চেয়ে ছোট করে দেখায়। আয়াতের প্রশ্নটা সবগুলোর বেলাতেই খাটে। আমি যদি তাঁর ততটাই কাছের হই যতটা ভাবি, তাহলে তিনি যা ছাড়তে বলেছেন, তা নিয়ে আমি এত নিশ্চিন্ত কেন?"
+          },
+          {
+            "en": "The verse does not shut the way to being loved. Al-Muyassar says on it that Allah loves only those who obey Him, and 3:31 shows the road: follow the Prophet ﷺ, and Allah will love you and forgive you your sins. So love is something to seek, and it is open to anyone among those He created. Tonight I can name one thing I have been excusing in myself, ask Him to forgive it, and put right what I can. And I can leave other people's standing to Him.",
+            "bn": "ভালোবাসা পাওয়ার পথ এ আয়াত বন্ধ করে দেয় না। মুয়াসসার এখানে বলে, আল্লাহ কেবল তাকেই ভালোবাসেন যে তাঁর আনুগত্য করে। আর পথটা দেখায় ৩:৩১ আয়াত: নবী ﷺ-কে অনুসরণ করো, আল্লাহ তোমাদের ভালোবাসবেন, তোমাদের গুনাহ মাফ করবেন। কাজেই এ ভালোবাসা খুঁজে নেওয়ার জিনিস, আর তাঁর সৃষ্টির যে কারও জন্যই তা খোলা। আজ রাতে আমি এমন একটা দোষের নাম নিতে পারি, যা নিজের বেলায় এতদিন মাফ করে এসেছি। তার জন্য তাঁর কাছে ক্ষমা চাইতে পারি, যতটুকু পারি শুধরে নিতে পারি। আর অন্যদের অবস্থান তাঁর হাতেই ছেড়ে দিতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "5:19": {
     "sections": [
       {

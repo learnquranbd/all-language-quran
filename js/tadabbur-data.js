@@ -73303,6 +73303,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "While you live, the way back to Allah is open: turn back now and from the root of the wrong, not from its edges and not at the last breath.",
     "lessonBn": "যতদিন বেঁচে আছেন, আল্লাহর দিকে ফেরার পথ খোলা। তাই এখনই ফিরুন, অন্যায়ের গোড়া ছেড়ে ফিরুন। শুধু ডালপালা ছেড়ে নয়, শেষ নিঃশ্বাসের অপেক্ষায় থেকেও নয়।"
+  },
+  "5:18": {
+    "reflectionEn": "Some people once said: we are the children of Allah and His beloved. They were not boasting of wealth or strength. They were boasting of being close to Him, and that is the easiest boast to mistake for faith. The answer is one calm question: then why does He punish you for your sins? After it comes a plain description that fits every one of us: you are human beings, among those He created. No family, nation or name stands outside that sentence, and mine does not either. He forgives whom He wills and punishes whom He wills, everything belongs to Him, and the road ends with Him. So I can stop counting on who I am, and start asking what I am bringing.",
+    "reflectionBn": "একদল মানুষ বলেছিল, আমরা আল্লাহর সন্তান, তাঁর প্রিয়জন। ধনসম্পদ বা শক্তি নিয়ে তাদের এই বড়াই ছিল না। বড়াই ছিল আল্লাহর কাছের মানুষ হওয়া নিয়ে, আর এই বড়াইকেই সবচেয়ে সহজে ঈমান বলে ভুল হয়। জবাবে এল শান্ত একটা প্রশ্ন: তাহলে তোমাদের গুনাহের জন্য তিনি তোমাদের শাস্তি দেন কেন? তারপর এল সোজাসাপটা এক পরিচয়, যা আমাদের সবার গায়ে লাগে: তোমরা মানুষ, তাঁর সৃষ্টিরই অংশ। কোনো বংশ, জাতি বা নাম এ কথার বাইরে নয়, আমারটাও নয়। তিনি যাকে চান মাফ করেন, যাকে চান শাস্তি দেন। সবকিছু তাঁর, পথের শেষও তাঁর কাছে। তাই আমি কে, সেই ভরসা ছেড়ে এবার ভাবতে পারি, আমি কী নিয়ে যাচ্ছি।",
+    "pointsEn": [
+      "What do I quietly count on to make me safe with Allah: my family, my community, my name, or the good I did years ago?",
+      "When I hear this verse, do I think first of other people, or do I let its question reach me?",
+      "Which sin have I stopped worrying about because I assume Allah will overlook it in someone like me?",
+      "Whom do I look down on as further from Allah than I am, and what do I really know about where they stand with Him?",
+      "If I say that I love Allah, what did I do today that shows it?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কাছে নিরাপদ থাকব ভেবে মনে মনে আমি কিসের উপর ভরসা করি: আমার বংশ, আমার সমাজ, আমার নাম, নাকি বহু বছর আগের কোনো নেক কাজ?",
+      "এ আয়াত শুনলে আমার কি আগে অন্যদের কথা মনে পড়ে, নাকি প্রশ্নটাকে নিজের কাছে আসতে দিই?",
+      "কোন গুনাহ নিয়ে আমি আর ভাবিই না, কারণ ধরে নিয়েছি আমার মতো মানুষের এটুকু আল্লাহ এমনিই ছেড়ে দেবেন?",
+      "কাকে আমি নিজের চেয়ে আল্লাহর থেকে দূরের মানুষ ভেবে ছোট করে দেখি? আল্লাহর কাছে তার জায়গা কোথায়, তার কতটুকু আমি জানি?",
+      "আমি যদি বলি আল্লাহকে ভালোবাসি, তাহলে আজ এমন কী করেছি যাতে তার প্রমাণ মেলে?"
+    ],
+    "lessonEn": "No name, family or community is a shelter from Allah's justice. You are one of those He created, so seek His love by obeying Him and His forgiveness by turning back.",
+    "lessonBn": "কোনো নাম, বংশ বা সমাজ আল্লাহর ন্যায়বিচার থেকে আড়াল হতে পারে না। আপনিও তাঁর সৃষ্টিরই একজন। তাই তাঁর ভালোবাসা খুঁজুন আনুগত্যে, আর তাঁর ক্ষমা খুঁজুন তওবায়।"
   }
 };
 
