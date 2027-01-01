@@ -5459,6 +5459,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words and One Doer",
+          "bn": "তিন শব্দ, কর্তা একজন"
+        },
+        "p": [
+          {
+            "en": "Wa-rafa'nahu makanan 'aliyya: and We raised him to a high place. This is the second and last line given to Idris (AS) alone in this surah. The line before it says what he was, a man of truth and a prophet; the reflection on 19:56 takes up those words, his name, and what is reported of his life. Here something is done to him. At-Tabari glosses the phrase as meaning to a place that has height and elevation. The gloss gives no time, no manner and no map.",
+            "bn": "ওয়া রাফা'নাহু মাকানান আলিয়্যা: আর আমি তাঁকে উঁচু স্থানে তুলেছি। এ সূরায় শুধু ইদরীস (আঃ)-কে নিয়ে এটিই দ্বিতীয় ও শেষ কথা। আগের আয়াত জানায় তিনি কেমন ছিলেন: সত্যনিষ্ঠ, আর নবী। সেই শব্দগুলো, তাঁর নাম, তাঁর জীবন নিয়ে যা বর্ণিত, সবই আছে ১৯:৫৬ আয়াতের আলোচনায়। এখানে তাঁর সঙ্গে কিছু একটা করা হচ্ছে। তাবারী কথাটির অর্থ করেন, এমন এক স্থানে যা উঁচু ও উন্নত। কখন, কীভাবে, কোথায়, তার কিছুই এ ব্যাখ্যায় নেই।"
+          },
+          {
+            "en": "The verb carries its doer, We, and the one it is done to, him. What remains is a place and its quality. Surah Maryam has already set two places before the reader in the same shape: Maryam withdrew to an eastern place (19:16), and then to a far one (19:22). There she is the one who moves; here Idris (AS) is the one who is moved. The comparison is this reflection's own and not the commentators'. It shows where the sentence puts its weight: on the One who raises, before the height of the place.",
+            "bn": "ক্রিয়াটির ভেতরেই আছেন কর্তা, আমি, আর যাঁকে তোলা হলো, তাঁকে। বাকি থাকে একটি স্থান আর তার গুণ। সূরা মারইয়াম একই গড়নে আরও দুটি স্থানের কথা আগেই বলেছে। মারইয়াম সরে গিয়েছিলেন পূর্ব দিকের এক স্থানে (১৯:১৬), তারপর দূরের এক স্থানে (১৯:২২)। সেখানে তিনি নিজে সরে যান, আর এখানে ইদরীস (আঃ)-কে তুলে নেওয়া হয়। তুলনাটি এ আলোচনার নিজের, তাফসীরকারদের নয়। এতে ধরা পড়ে বাক্যের ভার কোথায়: স্থানের উচ্চতার আগে, যিনি তোলেন তাঁর উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mountain, a Mention, a Man",
+          "bn": "পাহাড়, সুনাম আর একজন মানুষ"
+        },
+        "p": [
+          {
+            "en": "Was he lifted in rank or in body? The verb alone cannot decide, because the Qur'an uses it for both. In the same form, rafa'na, We raised, it tells of the mount raised over the Children of Israel (2:63, 2:93, 4:154), a thing lifted in space. It also tells of some people raised above others in degrees (43:32), and of the mention of the Prophet ﷺ raised high (94:4), where nothing moves from its place. This gathering of verses is ours. It shows only that both senses are at home in the word.",
+            "bn": "তাঁকে মর্যাদায় তোলা হলো, নাকি সশরীরে? শুধু ক্রিয়াটি দেখে তা ঠিক করা যায় না, কারণ কুরআন দুই অর্থেই একে ব্যবহার করে। একই রূপে, রাফা'না, আমি তুলেছি, বলা হয়েছে বনী ইসরাঈলের উপর পাহাড় তুলে ধরার কথা (২:৬৩, ২:৯৩, ৪:১৫৪); সেখানে একটি বস্তু সত্যিই উপরে ওঠে। আবার বলা হয়েছে কিছু মানুষকে অন্যদের উপর মর্যাদায় তোলার কথা (৪৩:৩২), আর নবী ﷺ-এর আলোচনাকে উঁচু করার কথা (৯৪:৪); সেখানে কিছুই জায়গা বদলায় না। আয়াতগুলো এভাবে একত্র করেছি আমরা। এ থেকে শুধু এটুকু বোঝা যায়, শব্দটিতে দুই অর্থেরই জায়গা আছে।"
+          },
+          {
+            "en": "One more verse is very close in form. In 7:176 Allah says of a man who was given His signs: had We willed, We would have raised him by them. The reflection there gives at-Tabari's judgement that such raising can cover rank with Allah, honour in this world and a good name, and that none of these should be singled out without evidence. And on 2:253, where Allah raised some of the messengers in degrees, al-Qurtubi relays as a possible sense the raising of Idris (AS) to the high place. There his height is counted among the degrees of the prophets.",
+            "bn": "আরেকটি আয়াত গড়নে খুব কাছের। ৭:১৭৬ আয়াতে আল্লাহ এমন একজনের কথা বলেন, যাকে তিনি তাঁর নিদর্শন দিয়েছিলেন: আমি চাইলে সেগুলো দিয়ে তাকে উপরে তুলতাম। সেখানকার আলোচনায় তাবারীর মত আছে: এমন তোলার মধ্যে আল্লাহর কাছে মর্যাদা, দুনিয়ার সম্মান, সুনাম, সবই পড়তে পারে, আর প্রমাণ ছাড়া এর একটিকে আলাদা করে ধরা ঠিক নয়। আর ২:২৫৩ আয়াতে আল্লাহ কোনো কোনো রাসূলকে মর্যাদায় উঁচু করার কথা বলেন। সেখানে কুরতুবী একটি সম্ভাব্য অর্থ হিসেবে জানান ইদরীস (আঃ)-কে উঁচু স্থানে তোলার কথা। অর্থাৎ তাঁর উচ্চতা সেখানে নবীদের মর্যাদার স্তরগুলোর মধ্যেই গণ্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "High Before People, High With Allah",
+          "bn": "মানুষের মুখে, আল্লাহর কাছে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di and al-Muyassar read the height as honour, and their sentence has two halves. Allah raised his mention in the worlds, and his standing among those brought near; so he was high in mention and high in standing. One half faces people, who hear the name and speak well of it. The other faces Allah, with whom the rank itself is held. Ma'arif al-Qur'an explains the verse in a similar way, as a special position among the prophets and closeness to Allah. Al-Baghawi relays, without naming who held it, that it is elevation of rank in this world.",
+            "bn": "সা'দী ও মুয়াসসার এ উচ্চতাকে সম্মান হিসেবে পড়েন, আর তাঁদের কথাটির দুটি ভাগ। আল্লাহ জগৎজুড়ে তাঁর সুনাম উঁচু করেছেন, আর নৈকট্যপ্রাপ্তদের মধ্যে তাঁর মর্যাদা উঁচু করেছেন। তাই তাঁর সুনামও উঁচু, মর্যাদাও উঁচু। এক ভাগ মানুষের দিকে, যারা নামটি শোনে আর ভালো বলে। অন্য ভাগ আল্লাহর দিকে, আসল মর্যাদা যাঁর কাছে। মাআরিফুল কুরআনের ব্যাখ্যাও কাছাকাছি: নবীদের মধ্যে বিশেষ এক অবস্থান, আর আল্লাহর নৈকট্য। বাগাভী একটি মত জানান, কার মত তা না বলে: এ হলো দুনিয়াতে মর্যাদার উচ্চতা।"
+          },
+          {
+            "en": "The surah offers a companion to this reading seven verses earlier. In 19:50, after Ibrahim, Ishaq and Ya'qub (AS), Allah says He gave them lisana sidqin 'aliyya, a true and high renown, closing on the same word, 'aliyya. At-Tabari explains it there as fine praise, called high because the people of every religion speak well of them. As-Sa'di calls that praise true and not false, high and not hidden. None of the commentaries read here joins the two verses. Set side by side, they show that in this surah something can be called high without being far up.",
+            "bn": "সাতটি আয়াত আগে এ সূরাতেই এই পাঠের এক সঙ্গী আছে। ১৯:৫০ আয়াতে ইবরাহীম, ইসহাক ও ইয়াকুব (আঃ)-এর কথার পর আল্লাহ বলেন, তিনি তাঁদের দিয়েছেন লিসানা সিদকিন আলিয়্যা, সত্য ও উঁচু সুখ্যাতি। সে আয়াতও শেষ হয় একই শব্দে, আলিয়্যা। তাবারী সেখানে এর অর্থ করেন সুন্দর প্রশংসা, আর উঁচু বলার কারণ জানান: সব ধর্মের মানুষ তাঁদের ভালো বলে। সা'দীর কথায় সে প্রশংসা সত্য, মিথ্যা নয়; উঁচু, লুকানো নয়। এখানে পড়া কোনো তাফসীর আয়াত দুটিকে মেলায়নি। পাশাপাশি রাখলে দেখা যায়, এ সূরায় দূর উপরে না থেকেও কিছু উঁচু হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fourth, Sixth, or the Garden",
+          "bn": "চতুর্থ, ষষ্ঠ, না জান্নাত"
+        },
+        "p": [
+          {
+            "en": "Others take the words as a place above this world. At-Tabari passes on two locations. The fourth heaven reaches him from Mujahid and from Abu Sa'id al-Khudri (RA). The sixth comes from Ibn 'Abbas (RA) and from ad-Dahhak. Al-Qurtubi adds Anas ibn Malik (RA) to the first group, and holds that the fourth is the sound position, resting on the narrations in Sahih Muslim. A third answer is Paradise: Ibn Kathir has it from al-Hasan and others, and al-Baghawi lists it first, without a name.",
+            "bn": "অন্যরা কথাটিকে এ দুনিয়ার উপরের কোনো স্থান হিসেবে নেন। তাবারী দুটি জায়গার কথা জানান। চতুর্থ আসমানের কথা তিনি পান মুজাহিদ ও আবু সাঈদ খুদরী (রাঃ) থেকে। ষষ্ঠ আসমানের কথা আসে ইবন আব্বাস (রাঃ) ও দাহহাক থেকে। কুরতুবী প্রথম দলে আনাস ইবন মালিক (রাঃ)-এর নাম যোগ করেন, আর সহীহ মুসলিমের বর্ণনার ভিত্তিতে চতুর্থ আসমানকেই সঠিক বলেন। তৃতীয় উত্তর জান্নাত। ইবন কাসীর এটি আনেন হাসান ও অন্যদের থেকে, আর বাগাভী একে সবার আগে রাখেন, কারও নাম ছাড়াই।"
+          },
+          {
+            "en": "The fourth heaven has a link to the Prophet ﷺ which the other answers, in the texts read here, do not. At-Tabari reports that Qatada, on this very verse, passed on from Anas (RA) what the Prophet ﷺ told of meeting Idris (AS) there when he was taken up. At-Tirmidhi records it too; the reflection on 19:56 quotes his wording and gives his grading. At-Tabari also has a longer account of the Ascent here, through Abu al-'Aliyah, from Abu Hurayra (RA) or someone else. Its narrator was unsure which, and no grading is given, so it is only mentioned.",
+            "bn": "চতুর্থ আসমানের মতটির সঙ্গে নবী ﷺ-এর কথার যোগ আছে। এখানে পড়া তাফসীরগুলোতে অন্য মতগুলোর তা নেই। তাবারী জানান, ঠিক এ আয়াতের প্রসঙ্গেই কাতাদা আনাস (রাঃ) থেকে শুনিয়েছেন, উপরে নিয়ে যাওয়ার সময় সেখানে ইদরীস (আঃ)-এর সঙ্গে দেখা হওয়ার কথা নবী ﷺ বলেছেন। তিরমিযীও এটি বর্ণনা করেছেন; তাঁর ভাষ্য ও তাঁর দেওয়া মান আছে ১৯:৫৬ আয়াতের আলোচনায়। তাবারী এখানে মি'রাজের আরও দীর্ঘ একটি বর্ণনা আনেন আবুল আলিয়ার সূত্রে, আবু হুরায়রা (রাঃ) অথবা অন্য কারও থেকে। কার থেকে, বর্ণনাকারী নিজেই নিশ্চিত নন, কোনো মানও দেওয়া নেই। তাই এটি শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Welcomed There as a Brother",
+          "bn": "সেখানে ভাই বলে স্বাগত"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari (3887) has the long account of the Ascent from Malik ibn Sa'sa'ah (RA), the Companion whose narration al-Baghawi cites for this verse. One passage, in the published English, runs: \"The gate was opened, and when I went over the fourth heaven, there I saw Idris. Gabriel said (to me), 'This is Idris; pay him your greetings.' So I greeted him and he returned the greeting to me and said, 'You are welcomed, O pious brother and pious Prophet.'\" What the hadith lets us see in that place is a greeting given and a greeting returned.",
+            "bn": "মি'রাজের দীর্ঘ বর্ণনাটি বুখারীতে (৩৮৮৭) আছে মালিক ইবন সা'সাআ (রাঃ) থেকে। এ আয়াতের আলোচনায় বাগাভী এই সাহাবীর বর্ণনাই আনেন। তার একটি অংশ এমন: \"দরজা খোলা হলো। আমি চতুর্থ আসমানে পৌঁছে সেখানে ইদরীসকে দেখলাম। জিবরীল বললেন, 'ইনি ইদরীস, তাঁকে সালাম দিন।' আমি তাঁকে সালাম দিলাম, তিনি জবাব দিলেন, তারপর বললেন, 'স্বাগতম, হে নেককার ভাই ও নেককার নবী'\" (আমাদের অনুবাদ)। সে স্থানে হাদীস আমাদের যা দেখায়, তা হলো একটি সালাম আর সালামের জবাব।"
+          },
+          {
+            "en": "Two limits belong beside it. The hadith tells where he was met that night; it does not say how or when he came to be there. And the same journey goes on to Harun (AS) in the fifth heaven, Musa (AS) in the sixth and Ibrahim (AS) in the seventh. The narration itself draws no ranking from that order, and nor do we, though some commentators on 2:253 connect the heavens with the prophets' ranks. Why Idris (AS) says brother and not son is discussed in the reflections on 7:59 and 19:58.",
+            "bn": "এর পাশে দুটি সীমা মনে রাখা দরকার। হাদীস জানায় সে রাতে তাঁর সঙ্গে কোথায় দেখা হয়েছিল। তিনি কীভাবে বা কবে সেখানে গেলেন, তা বলে না। আর একই সফরে এরপর পঞ্চম আসমানে হারূন (আঃ), ষষ্ঠ আসমানে মূসা (আঃ) আর সপ্তম আসমানে ইবরাহীম (আঃ)-এর সঙ্গে দেখা হয়। বর্ণনাটি নিজে এ ক্রম থেকে মর্যাদার কোনো তালিকা বানায় না, আমরাও বানাচ্ছি না, যদিও ২:২৫৩ আয়াতে কোনো কোনো তাফসীরকার আসমানগুলোকে নবীদের মর্যাদার সঙ্গে মেলান। ইদরীস (আঃ) কেন ছেলে না বলে ভাই বলেন, সে আলোচনা আছে ৭:৫৯ ও ১৯:৫৮ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did Death Reach Him There?",
+          "bn": "সেখানেই কি তাঁর মৃত্যু?"
+        },
+        "p": [
+          {
+            "en": "A further question divides those who read a raising to the heavens. At-Tabari relays from Mujahid, by two routes, that Idris (AS) was raised and did not die, as 'Isa (AS) was raised. From Ibn 'Abbas (RA) he relays that Idris (AS) was raised to the sixth heaven and died in it, and from ad-Dahhak that death reached him there. Al-Baghawi records the matter as an open dispute: some said he is dead, and some said he is alive, counting him and 'Isa (AS) as two living prophets in heaven.",
+            "bn": "যাঁরা আসমানে তোলা বোঝেন, তাঁদের মধ্যেও আরেকটি প্রশ্নে মতভেদ আছে। তাবারী দুই সূত্রে মুজাহিদের কথা জানান: ইদরীস (আঃ)-কে তোলা হয়েছে, তাঁর মৃত্যু হয়নি, যেমন ঈসা (আঃ)-কে তোলা হয়েছে। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন, ইদরীস (আঃ)-কে ষষ্ঠ আসমানে তোলা হয় আর সেখানেই তাঁর মৃত্যু হয়। দাহহাক থেকেও আনেন, সেখানেই তাঁর কাছে মৃত্যু আসে। বাগাভী একে খোলা মতভেদ হিসেবেই লেখেন। কেউ বলেছেন তিনি মৃত, কেউ বলেছেন জীবিত; দ্বিতীয় দল তাঁকে ও ঈসা (আঃ)-কে আসমানে থাকা দুই জীবিত নবী হিসেবে গোনেন।"
+          },
+          {
+            "en": "Al-Baghawi does not choose between them, and at-Tabari, who carries both reports, adds no judgement of his own here. The words of the verse fit either, because they say raised and then stop. About 'Isa (AS) the Qur'an says more: that he was not killed, and that Allah raised him to Himself (4:157 and 4:158). The reflections on 3:55 and 4:157 set that out. About Idris (AS) it says a high place, and his end is left untold. Since the verse does not ask us to settle it, we can read past it without loss.",
+            "bn": "বাগাভী দুই মতের কোনোটি বেছে নেন না। তাবারী দুই বর্ণনাই আনেন, কিন্তু এখানে নিজের কোনো রায় দেন না। আয়াতের কথা দুটির সঙ্গেই মেলে, কারণ আয়াত তোলার কথা বলে থেমে যায়। ঈসা (আঃ) সম্পর্কে কুরআন আরও বেশি বলে: তাঁকে হত্যা করা হয়নি, আল্লাহ তাঁকে নিজের কাছে তুলে নিয়েছেন (৪:১৫৭ ও ৪:১৫৮)। ৩:৫৫ ও ৪:১৫৭ আয়াতের আলোচনায় তা খুলে বলা আছে। ইদরীস (আঃ) সম্পর্কে বলে শুধু উঁচু এক স্থানের কথা, তাঁর শেষটা না বলাই থাকে। আয়াত আমাদের কাছে এর মীমাংসা চায়নি, তাই না জেনে এগিয়ে গেলেও কোনো ক্ষতি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tales That Trace to Ka'b",
+          "bn": "যে কাহিনির সূত্র কা'ব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi fill that silence with stories of how the raising came about, told from Ka'b al-Ahbar and Wahb ibn Munabbih, and in al-Qurtubi from as-Suddi as well. The stories do not agree with one another, even on whether Idris (AS) died. Ibn Kathir's verdict on Ka'b's version, that it is one of his Isra'iliyyat and that part of it is objectionable, is given in the reflection on 19:56. Ma'arif al-Qur'an quotes that same verdict on our verse, and does not retell the story.",
+            "bn": "সেই নীরবতা কুরতুবী ও বাগাভী ভরেন কাহিনি দিয়ে, কীভাবে তাঁকে তোলা হলো তার কাহিনি। সেগুলো এসেছে কা'ব আল-আহবার ও ওয়াহব ইবন মুনাব্বিহ থেকে, কুরতুবীতে সুদ্দী থেকেও। কাহিনিগুলো একটার সঙ্গে আরেকটা মেলে না, ইদরীস (আঃ)-এর মৃত্যু হয়েছিল কি না তা নিয়েও না। কা'বের কাহিনি সম্পর্কে ইবন কাসীরের রায় আছে ১৯:৫৬ আয়াতের আলোচনায়: এটি তাঁর ইসরাঈলিয়্যাতের একটি, আর এর কিছু অংশ আপত্তিকর। মাআরিফুল কুরআন এ আয়াতে সেই রায়টিই উদ্ধৃত করে, কাহিনিটি আর বলে না।"
+          },
+          {
+            "en": "Ibn Kathir also shows where one of these tales comes from. A version in Ibn Abi Hatim carries the name of Ibn 'Abbas (RA), yet it opens with him asking Ka'b. The name of a great Companion at its head does not make the story his own teaching, still less a hadith. None of the commentaries read here raises these stories to the Prophet ﷺ. So they are left untold here, and nothing is built on them. What he ﷺ taught about hearing the earlier scriptures, neither to affirm nor to deny, is in the reflections on 2:4 and 6:156.",
+            "bn": "এমন একটি কাহিনি কোথা থেকে আসে, ইবন কাসীর তা-ও দেখান। ইবন আবী হাতিমের এক বর্ণনায় ইবন আব্বাস (রাঃ)-এর নাম আছে, অথচ তার শুরুতেই তিনি প্রশ্ন করছেন কা'বকে। শুরুতে বড় এক সাহাবীর নাম থাকলেই কাহিনিটি তাঁর নিজের শিক্ষা হয়ে যায় না, হাদীস তো নয়ই। এখানে পড়া কোনো তাফসীর এসব কাহিনিকে নবী ﷺ-এর কথা বলে না। তাই এখানে সেগুলো বলা হলো না, সেগুলোর উপর কিছু দাঁড়ও করানো হলো না। আগের কিতাবের কথা শুনলে সত্যও না বলা, মিথ্যাও না বলা, নবী ﷺ-এর এই শিক্ষা আছে ২:৪ ও ৬:১৫৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Hangs on the Answer",
+          "bn": "উত্তরের উপর কিছু আটকে নেই"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, citing Bayan al-Qur'an, closes the matter calmly. The words of the Qur'an do not specify whether he was given a lofty position or lifted bodily to the sky. His bodily ascent is therefore not definite, and explaining the Qur'an does not depend on the question. Al-Baghawi's manner is much the same. He sets down Paradise, rank in this world and the fourth heaven in turn, each introduced by \"it is said\", and adds no preference. This reflection takes no side either.",
+            "bn": "মাআরিফুল কুরআন বয়ানুল কুরআনের বরাতে শান্তভাবে আলোচনাটি শেষ করে। তাঁকে উঁচু মর্যাদা দেওয়া হয়েছিল নাকি সশরীরে আসমানে তোলা হয়েছিল, কুরআনের শব্দ তা নির্দিষ্ট করে না। তাই সশরীরে ওঠার কথা নিশ্চিত নয়, আর কুরআনের তাফসীরও এ প্রশ্নের উপর নির্ভর করে না। বাগাভীর ধরনও অনেকটা এমন। জান্নাত, দুনিয়ার মর্যাদা, চতুর্থ আসমান, একের পর এক তিনটিই তিনি লেখেন 'বলা হয়েছে' বলে, কোনোটিকে এগিয়ে রাখেন না। এ আলোচনাও কোনো পক্ষ নেয় না।"
+          },
+          {
+            "en": "It helps to notice how much survives the disagreement. Whether the place is a rank, a heaven or the Garden, it was Allah who raised him, he was a truthful prophet, and the place is high. No commentator read here doubts any of these. What they differ over is what the three words leave out. There is a courtesy in reading like this: holding firmly what was said, passing on the views with their owners' names, and leaving the rest with Him who knows it.",
+            "bn": "মতভেদের পরেও কতখানি অটুট থাকে, তা খেয়াল করার মতো। স্থানটি মর্যাদা হোক, আসমান হোক বা জান্নাত, তুলেছেন আল্লাহ, যাঁকে তোলা হয়েছে তিনি সত্যনিষ্ঠ এক নবী, আর স্থানটি উঁচু। এখানে পড়া কোনো তাফসীরকারের এ নিয়ে সন্দেহ নেই। তাঁদের মতভেদ সেখানে, যেখানে তিনটি শব্দ কিছু বলেনি। এভাবে পড়ার মধ্যে এক ধরনের আদব আছে: যা বলা হয়েছে তা শক্ত করে ধরা, মতগুলো যাঁর যাঁর নামে পৌঁছে দেওয়া, আর বাকিটা তাঁর কাছে রেখে দেওয়া, যিনি তা জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given a Height, Not Chasing It",
+          "bn": "উচ্চতা পাওয়া, পিছু ছোটা নয়"
+        },
+        "p": [
+          {
+            "en": "The verse before this one names his truthfulness; this one names what Allah did. The order invites a thought that is ours and not a commentator's: being true was his part, and the place was given. The Qur'an speaks of other ranks in the same way. In 58:11 it is Allah who raises those who believe and those given knowledge, by degrees. Of the man in 7:176 it says that he could have been raised, but clung to the earth and followed his desire. In neither verse is anyone told to arrange his own height.",
+            "bn": "আগের আয়াতে আছে তাঁর সত্যনিষ্ঠার কথা, এ আয়াতে আল্লাহ যা করলেন তার কথা। এ ক্রম থেকে একটি ভাবনা আসে, যা আমাদের, কোনো তাফসীরকারের নয়: সত্যনিষ্ঠ থাকা ছিল তাঁর কাজ, আর স্থানটি তাঁকে দেওয়া হয়েছে। অন্য মর্যাদার কথাও কুরআন এভাবেই বলে। ৫৮:১১ আয়াতে ঈমানদার ও জ্ঞানপ্রাপ্তদের স্তরে স্তরে উঁচু করেন আল্লাহ। আর ৭:১৭৬ আয়াতের লোকটি সম্পর্কে বলা হয়, তাকে তোলা যেত, কিন্তু সে মাটি আঁকড়ে রইল আর নিজের খেয়ালের পেছনে চলল। দুই আয়াতের কোথাও কাউকে নিজের উচ্চতা নিজে গুছিয়ে নিতে বলা হয়নি।"
+          },
+          {
+            "en": "Much of our tiredness comes from managing how high we stand with people: who mentioned us, who sat nearer the front, whose name came first. Choose one good deed this week that no one will hear about, do it well, and leave it unmentioned. Then read one verse further. In 19:58 the prophets of this surah, Idris (AS) among them, hear the verses of the Most Merciful and fall down in prostration, weeping. Right after the line about a high place, the Qur'an shows them with their faces to the ground.",
+            "bn": "আমাদের ক্লান্তির অনেকটাই আসে মানুষের চোখে কত উঁচুতে আছি তা সামলাতে গিয়ে: কে আমার কথা বলল, কে সামনের দিকে বসল, কার নাম আগে এল। এ সপ্তাহে এমন একটি ভালো কাজ বেছে নিন, যার কথা কেউ জানবে না। কাজটি সুন্দর করে করুন, তারপর চুপ থাকুন। এরপর আর একটি আয়াত পড়ুন। ১৯:৫৮ আয়াতে এ সূরার নবীরা, ইদরীস (আঃ)-ও তাঁদের একজন, দয়াময়ের আয়াত শুনে কাঁদতে কাঁদতে সিজদায় লুটিয়ে পড়েন। উঁচু স্থানের কথাটির ঠিক পরেই কুরআন দেখায়, তাঁদের মুখ মাটিতে।"
+          }
+        ]
+      }
+    ]
+  },
   "19:58": {
     "sections": [
       {

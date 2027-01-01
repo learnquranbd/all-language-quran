@@ -75263,6 +75263,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give the real reason, not a harmless one that hides it. When you have failed someone, tell them plainly and early, and listen fairly to those who fear they won't be believed.",
     "lessonBn": "আসল কারণটাই বলুন, তাকে আড়াল করা নিরীহ কোনো কারণ নয়। কারও প্রতি দায়িত্বে ত্রুটি হলে দেরি না করে সোজাসুজি জানান। আর যে ভাবে তার কথা কেউ বিশ্বাস করবে না, তার কথা ন্যায্যভাবে শুনুন।"
+  },
+  "19:57": {
+    "reflectionEn": "Three words in Arabic: We raised him to a high place. The verse does not say how it happened, or when, or where the place is. It says who did it. Idris (AS) is not shown climbing. He was truthful, he was a prophet, and Allah raised him. I spend a good deal of effort on my own height: being noticed, being thanked, being seated where people can see me. Some of that may be granted, and the same people who gave it may take it back. What Allah lifts does not depend on them. So perhaps my part is smaller and quieter than I thought: to be true in the work in front of me, and to leave my place to Him.",
+    "reflectionBn": "আরবিতে মাত্র তিনটি শব্দ: আমি তাঁকে উঁচু স্থানে তুলেছি। কীভাবে, কবে, সে স্থান কোথায়, আয়াত কিছুই বলে না। শুধু বলে, কে তুলেছেন। ইদরীস (আঃ) নিজে উপরে উঠছেন, এমন ছবি এখানে নেই। তিনি ছিলেন সত্যনিষ্ঠ, ছিলেন নবী, আর আল্লাহ তাঁকে তুলেছেন। অথচ নিজের উচ্চতা নিয়ে আমার কত খাটুনি! লোকে খেয়াল করুক, ধন্যবাদ দিক, এমন জায়গায় বসাক যেখানে সবাই দেখে। এর কিছু হয়তো জুটেও যায়, আবার যারা দিয়েছিল তারাই ফিরিয়ে নিতে পারে। আল্লাহ যাকে তোলেন, তার উচ্চতা মানুষের হাতে থাকে না। আমার কাজটা হয়তো যা ভেবেছিলাম তার চেয়ে ছোট, আরও নীরব: সামনের কাজে খাঁটি থাকা, আর আমার জায়গা কোথায় হবে তা তাঁর উপর ছেড়ে দেওয়া।",
+    "pointsEn": [
+      "Whose notice am I working for this week, and would I still do the work if nobody mentioned it?",
+      "When someone else is raised in front of me, what is my first feeling, and what do I do with it?",
+      "Which part of my standing with people could vanish tomorrow, and how much of my peace rests on it?",
+      "Can I leave a question open when Allah has left it open, or do I rush to fill the gap with a story?",
+      "What good deed could I do today and tell no one about?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কার নজরে পড়ার জন্য খাটছি? কেউ কিছু না বললেও কি কাজটা করতাম?",
+      "আমার চোখের সামনে অন্য কেউ উপরে উঠলে মনে প্রথম কী আসে, আর সেই অনুভূতি নিয়ে আমি কী করি?",
+      "মানুষের কাছে আমার যে মর্যাদা, তার কোন অংশ কালই উবে যেতে পারে? আমার মনের শান্তির কতটা তার উপর দাঁড়িয়ে?",
+      "আল্লাহ যে প্রশ্ন খোলা রেখেছেন, আমি কি তা খোলা রাখতে পারি, নাকি কোনো গল্প দিয়ে ফাঁকটা ভরে ফেলতে ছুটি?",
+      "আজ কোন ভালো কাজটি করে কাউকে না জানিয়ে থাকতে পারি?"
+    ],
+    "lessonEn": "Allah raised Idris (AS), and the verse leaves the how unsaid. Be true in the work in front of you, and leave your standing to the One who raises.",
+    "lessonBn": "আল্লাহ ইদরীস (আঃ)-কে তুলেছেন, কীভাবে তা আয়াত বলেনি। আপনি সামনের কাজে খাঁটি থাকুন, আর নিজের মর্যাদার ভার ছেড়ে দিন তাঁর উপর, যিনি তোলেন।"
   }
 };
 
