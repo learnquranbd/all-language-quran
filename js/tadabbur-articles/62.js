@@ -307,6 +307,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "62:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eight Words for the Absent",
+          "bn": "যারা তখনো আসেনি, তাদের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-akharina minhum lamma yalhaqu bihim, wa-huwa l-'azizu l-hakim: and others of them who have not yet joined them, and He is the Exalted in Might, the Wise. The verse is eight words long in Arabic, and it does not say by itself what these others are given. For that it leans on 62:2, where a Messenger is sent among the unlettered to recite, purify and teach. The reflection on 62:2 covers that sending. Here the subject is the people added to it.",
+            "bn": "ওয়া আখারীনা মিনহুম লাম্মা ইয়ালহাকূ বিহিম, ওয়া হুওয়াল আযীযুল হাকীম: আর তাদেরই অন্যদের মাঝেও, যারা এখনো তাদের সঙ্গে মেলেনি; আর তিনি মহাপরাক্রমশালী, প্রজ্ঞাময়। আরবিতে আয়াতটি ৮ শব্দের। এই অন্যরা কী পেল, আয়াত নিজে তা বলে না। সেজন্য তাকাতে হয় ৬২:২ আয়াতের দিকে। সেখানে নিরক্ষরদের মাঝে একজন রাসূল পাঠানো হয়েছে, যিনি আয়াত পড়ে শোনান, পবিত্র করেন, শেখান। সেই আলোচনা ৬২:২ আয়াতের লেখায় আছে। এখানে কথা তাদের নিয়ে, যাদের সেই সঙ্গে জুড়ে দেওয়া হলো।"
+          },
+          {
+            "en": "So few words leave three questions. How is the added phrase tied to what came before it? Who are the others? And in what sense have they not yet joined? The commentaries read here give no separate occasion for the verse. They do bring a sound report in which the Prophet ﷺ was asked the second question directly, about this very verse, and that report comes below before the opinions.",
+            "bn": "এই অল্প কথায় তিনটি প্রশ্ন থেকে যায়। বাড়তি অংশটুকু আগের কথার সঙ্গে জুড়ল কীভাবে? এই অন্যরা কারা? আর 'এখনো মেলেনি' কথাটার মানে কী? এখানে পড়া তাফসীরগুলো আয়াতটি নাযিলের আলাদা কোনো উপলক্ষ জানায় না। তবে তারা একটি সহীহ বর্ণনা আনে। সেখানে এই আয়াত নিয়েই নবী ﷺ-কে সরাসরি দ্বিতীয় প্রশ্নটি করা হয়েছিল। তাই আলেমদের মতামতের আগে সেই বর্ণনাটি দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ways to Tie the Phrase",
+          "bn": "কথাটা জোড়ে দুইভাবে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari joins akharin to the unlettered of 62:2 and reads it in the genitive: it is He who sent a Messenger among the unlettered, and among others of them who have not yet joined them. Al-Baghawi and al-Qurtubi give this reading first. On it, a single act of sending reaches two groups, the people who stood before the Messenger ﷺ and people who were nowhere near him. Both are held by the same verb, and neither is given a lesser word.",
+            "bn": "তাবারী 'আখারীন' শব্দটিকে জোড়েন ৬২:২ আয়াতের নিরক্ষরদের সঙ্গে, আর পড়েন মাজরূর হিসেবে। তখন অর্থ হয়: তিনিই রাসূল পাঠিয়েছেন নিরক্ষরদের মাঝে, আর তাদেরই অন্যদের মাঝে, যারা এখনো তাদের সঙ্গে মেলেনি। বাগাভী আর কুরতুবীও এই পাঠটিই আগে আনেন। এভাবে পড়লে একবারের পাঠানো দুই দলের কাছে পৌঁছায়। এক দল রাসূল ﷺ-এর সামনেই ছিল, আরেক দল তাঁর ধারেকাছেও ছিল না। দুই দলের জন্যই ক্রিয়া একটাই, কারও জন্য কম ওজনের কোনো শব্দ আসেনি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notices the difficulty in this. Sending the Prophet ﷺ among the people of his own day is plain enough, but how is anyone sent among people who have not yet come? It passes on an answer from Bayan al-Qur'an: sent among them here means sent for them, since the Arabic preposition fi can also carry that sense. He was sent for them, then, while they were still on their way.",
+            "bn": "মাআরিফুল কুরআন এখানে একটা খটকা ধরিয়ে দেয়। নিজের যুগের মানুষের মাঝে নবী ﷺ-কে পাঠানো সহজেই বোঝা যায়। কিন্তু যারা এখনো আসেইনি, তাদের মাঝে কাউকে পাঠানো হয় কীভাবে? উত্তরটি সে নেয় বয়ানুল কুরআন থেকে: এখানে 'তাদের মাঝে পাঠানো' মানে 'তাদের জন্য পাঠানো', কারণ আরবি 'ফী' অব্যয়টি এ অর্থেও আসে। অর্থাৎ তারা পথে থাকতেই তাঁকে তাদের জন্য পাঠানো হয়ে গেছে।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi also allow a second placing, in the accusative, joined to the pronoun in he teaches them: he teaches them, and he teaches others among the believers. Ma'arif al-Qur'an says Mazhari prefers this. Al-Qurtubi explains how it can be true of people he never met. When teaching passes on in order to the end of time, all of it is credited to its beginning, as though he himself had carried out every part of it. A child learning a surah today is, on this reading, still his pupil.",
+            "bn": "বাগাভী ও কুরতুবী আরেকভাবেও জোড়ার সুযোগ রাখেন। শব্দটি তখন মানসূব, আর জোড়া লাগে 'তিনি তাদের শেখান' কথার 'তাদের' সর্বনামের সঙ্গে: তিনি তাদের শেখান, আর মুমিনদের মধ্যে অন্যদেরও শেখান। মাআরিফুল কুরআন জানায়, মাযহারী এটিকেই এগিয়ে রাখেন। যাদের সঙ্গে তাঁর দেখাই হয়নি, তাদের বেলায় এ কথা খাটে কী করে? কুরতুবী বলেন, শিক্ষা যখন একের পর এক হাত বদলে শেষ যুগ পর্যন্ত চলে, তখন পুরোটাই তার শুরুর দিকে ফেরে, যেন এর সবটুকু তিনি নিজেই করেছেন। এভাবে পড়লে আজ যে শিশু একটা সূরা শিখছে, সে-ও তাঁরই ছাত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked Until the Third Time",
+          "bn": "তিনবার করা একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari (4897) records from Abu Hurayrah (RA): \"We were sitting with the Prophet ﷺ when Surat al-Jumu'ah was revealed to him: and others of them who have not yet joined them. I said: Who are they, O Messenger of Allah? He did not answer him until he had asked three times, and among us was Salman al-Farisi. The Messenger of Allah ﷺ put his hand on Salman, then said: If faith were at the Pleiades, men, or a man, from these would reach it\" (our translation). The shift from I to he, and the doubt between men and a man, are in the report itself.",
+            "bn": "বুখারী (৪৮৯৭) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন: \"আমরা নবী ﷺ-এর কাছে বসা ছিলাম, তখন তাঁর উপর সূরা জুমুআ নাযিল হলো: আর তাদেরই অন্যদের মাঝেও, যারা এখনো তাদের সঙ্গে মেলেনি। আমি বললাম, হে আল্লাহর রাসূল, তারা কারা? তিনি তাকে জবাব দিলেন না, যতক্ষণ না সে তিনবার জিজ্ঞেস করল। আমাদের মাঝে ছিলেন সালমান ফারসী। রাসূলুল্লাহ ﷺ সালমানের উপর হাত রাখলেন, তারপর বললেন: ঈমান যদি সুরাইয়া তারার কাছেও থাকত, এদের মধ্য থেকে কিছু লোক, অথবা একজন লোক, তা পেয়ে যেত\" (আমাদের অনুবাদ)। 'আমি' থেকে 'সে'-তে চলে যাওয়া, আর 'কিছু লোক' নাকি 'একজন লোক' সেই সংশয়, দুটোই বর্ণনার ভেতরে আছে।"
+          },
+          {
+            "en": "In Muslim's version (2546) the one who asks is a man in the gathering. Muslim also has a shorter form that does not mention the verse; it says the religion where this one says faith, and names Persia openly. None of the commentaries read here explains why the Prophet ﷺ waited. When he did answer, he began with a touch. Salman (RA) was already sitting there as a believer, so from these looks past him to the people he came from.",
+            "bn": "মুসলিমের বর্ণনায় (২৫৪৬) প্রশ্নটি করেন মজলিসের একজন লোক। মুসলিমে আরেকটি ছোট বর্ণনাও আছে, তাতে আয়াতের উল্লেখ নেই। এখানে যেখানে 'ঈমান', সেখানে আছে 'দ্বীন', আর পারস্যের নাম সেখানে সরাসরিই এসেছে। নবী ﷺ কেন অপেক্ষা করলেন, এখানে পড়া কোনো তাফসীর তা বলে না। যখন জবাব দিলেন, শুরু করলেন হাতের স্পর্শ দিয়ে। সালমান (রাঃ) তো তখন ঈমান নিয়েই সেখানে বসা। তাই 'এদের মধ্য থেকে' কথাটা তাঁকে ছাড়িয়ে তাঁর জাতির মানুষের দিকে যায়।"
+          },
+          {
+            "en": "How far does the answer reach? Ibn Kathir says the Prophet ﷺ explained the others by Persia, and he draws two things from the report: that the surah is Madinan, and that the Prophet ﷺ was sent to all people. That is why, he adds, he wrote to Persia, Rome and other nations, calling them to Allah. Ma'arif al-Qur'an, citing Mazhari, says the report does not limit the verse to the people of Persia. It proves that they are included, and it honours all non-Arabs who embrace Islam.",
+            "bn": "এই জবাব কত দূর যায়? ইবন কাসীর বলেন, নবী ﷺ 'অন্যদের' ব্যাখ্যা করেছেন পারস্য দিয়ে। বর্ণনাটি থেকে তিনি দুটি কথা বের করেন: সূরাটি মাদানী, আর নবী ﷺ-কে পাঠানো হয়েছে সব মানুষের কাছে। তিনি আরও বলেন, এ কারণেই নবী ﷺ পারস্য, রোম ও অন্যান্য জাতির কাছে চিঠি লিখে তাদের আল্লাহর দিকে ডেকেছেন। মাআরিফুল কুরআন মাযহারীর সূত্রে বলে, বর্ণনাটি আয়াতকে পারস্যের মানুষের মধ্যে আটকে দেয় না। তারাও যে এর ভেতরে আছে, সেটুকু প্রমাণ করে। আর যত অনারব ইসলাম গ্রহণ করে, সবার জন্যই এতে বড় সম্মান আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Non-Arabs, Followers, or Everyone",
+          "bn": "অনারব, তাবেয়ী, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "The early scholars gave more than one answer. The first is the non-Arabs. Al-Baghawi and al-Qurtubi report it from Ibn 'Umar (RA) and Sa'id ibn Jubayr, and at-Tabari brings it from Mujahid by several chains through Layth. At-Tabari also places here a report in which Ibn 'Umar (RA) recites the surah as far as this verse and tells the man before him: you are they. Ibn Kathir words Mujahid's view as the non-Arabs, and everyone outside the Arabs who affirmed the Prophet ﷺ.",
+            "bn": "প্রথম যুগের আলেমদের উত্তর একটা নয়। প্রথম উত্তর: অনারবরা। বাগাভী ও কুরতুবী এটি আনেন ইবন উমর (রাঃ) ও সাঈদ ইবন জুবাইর থেকে। তাবারী আনেন মুজাহিদ থেকে, লাইসের সূত্রে কয়েকটি সনদে। তাবারী এখানে আরেকটি বর্ণনাও রাখেন। তাতে ইবন উমর (রাঃ) সূরাটি এই আয়াত পর্যন্ত পড়েন, তারপর সামনের লোকটিকে বলেন: তোমরাই তারা। ইবন কাসীর মুজাহিদের মতটি বলেন এভাবে: অনারবরা, আর আরবদের বাইরে যে কেউ নবী ﷺ-কে সত্য বলে মেনেছে।"
+          },
+          {
+            "en": "The second answer is 'Ikrimah's: they are the Followers, the generation after the Companions. Al-Baghawi adds Muqatil to him. The third is the widest. Ibn Zayd says they are all who enter Islam after the Prophet ﷺ until the Day of Resurrection, Arab and non-Arab. Mujahid says nearly the same in at-Tabari's other route from him, through Ibn Abi Najih. So two different answers stand under one man's name, and at-Tabari records both.",
+            "bn": "দ্বিতীয় উত্তর ইকরিমার: তারা তাবেয়ী, অর্থাৎ সাহাবীদের পরের প্রজন্ম। বাগাভী তাঁর সঙ্গে মুকাতিলের নামও যোগ করেন। তৃতীয় উত্তরটি সবচেয়ে বড়। ইবন যায়দ বলেন, নবী ﷺ-এর পরে কিয়ামত পর্যন্ত আরব-অনারব যত মানুষ ইসলামে ঢুকবে, তারা সবাই। মুজাহিদ থেকে তাবারীর আরেকটি সূত্র আছে, ইবন আবী নাজীহ হয়ে। সেখানে মুজাহিদও প্রায় একই কথা বলেন। ফলে একজনের নামেই দুটি আলাদা উত্তর পাওয়া যায়, আর তাবারী দুটিই লিখে রেখেছেন।"
+          },
+          {
+            "en": "At-Tabari then chooses the widest answer: everyone who joined the Companions in their Islam, from whatever people. His reason is the wording. Allah spoke of the others in general and did not single out one kind of them apart from another. Whoever joins is therefore one of these others, who were not in the number of the first, those to whom the Messenger of Allah ﷺ was reciting the verses of Allah.",
+            "bn": "এরপর তাবারী বেছে নেন সবচেয়ে বড় উত্তরটি: সাহাবীদের পরে যে-ই ইসলামে এসে তাঁদের সঙ্গে মিলেছে, সে যে জাতিরই হোক। তাঁর যুক্তি আয়াতের শব্দ। আল্লাহ 'অন্যদের' কথা সাধারণভাবে বলেছেন, তাদের এক ধরনকে বাদ দিয়ে আরেক ধরনকে আলাদা করেননি। কাজেই যে-ই এসে মেলে, সে এই 'অন্যদের' একজন। তারা সেই প্রথম মানুষদের মধ্যে ছিল না, যাঁদের সামনে রাসূলুল্লাহ ﷺ আল্লাহর আয়াত পড়ে শোনাতেন।"
+          },
+          {
+            "en": "Al-Qurtubi leans elsewhere. After listing the views he says the first is better established, and his list began with the non-Arabs. As-Sa'di has people other than the unlettered who come after them, the People of the Book included, and the Muyassar says Arabs and others. Al-Qurtubi and Ibn Kathir also relay a report from Sahl ibn Sa'd (RA) in which this verse is recited; neither grades it, so it is only mentioned. The difference is left standing here.",
+            "bn": "কুরতুবীর ঝোঁক অন্য দিকে। মতগুলো বলার পর তিনি জানান, প্রথমটিই বেশি প্রতিষ্ঠিত। আর তাঁর তালিকায় প্রথমে আছে অনারবদের কথা। সা'দীর কাছে তারা নিরক্ষরদের বাইরের মানুষ, যারা এদের পরে আসবে, আহলে কিতাবও তাদের মধ্যে। মুয়াসসার বলে, আরব আর অন্যরা। কুরতুবী ও ইবন কাসীর সাহল ইবন সা'দ (রাঃ) থেকে আরেকটি বর্ণনা আনেন, যাতে এ আয়াত পড়া হয়েছে। দুজনের কেউ তার মান বলেননি, তাই শুধু উল্লেখ করা হলো। মতভেদটা এখানে মতভেদ হিসেবেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why It Says 'of Them'",
+          "bn": "'তাদেরই' বলা হলো কেন"
+        },
+        "p": [
+          {
+            "en": "If the others come from different peoples, how can the verse call them minhum, of them? Al-Baghawi answers that it means of the believers who hold to their religion. Once people accept Islam they have become of them, because the Muslims are all one community. As-Sa'di looks at the same people from where they started and says from other than them, meaning other than the unlettered. One tells us where they came from, the other where they have arrived.",
+            "bn": "অন্যরা যদি নানা জাতির মানুষ হয়, আয়াত তাদের 'মিনহুম', অর্থাৎ 'তাদেরই' বলে কীভাবে? বাগাভীর উত্তর: মানে সেই মুমিনদের, যারা তাদের দ্বীন মেনে চলে। মানুষ ইসলাম গ্রহণ করলেই তাদের একজন হয়ে যায়, কারণ সব মুসলিম মিলে এক উম্মত। সা'দী একই মানুষদের দেখেন তাদের শুরুর জায়গা থেকে, তাই বলেন 'তাদের বাইরের', অর্থাৎ নিরক্ষরদের বাইরের। একজন জানান তারা কোথা থেকে এসেছে, আরেকজন জানান কোথায় এসে পৌঁছেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, drawing on Ruh al-Ma'ani, takes the joining as a promise. The later generations of Muslims will be attached to the earlier ones, the noble Companions, and it calls this great good news for those who come after. The Qur'an makes such room more than once. The reflection on 9:100 tells how Ubayy ibn Ka'b (RA) set this verse beside 59:10 and 8:75, two others that speak of believers who came later.",
+            "bn": "মাআরিফুল কুরআন রূহুল মাআনীর সূত্রে এই মিলে যাওয়াকে সুসংবাদ হিসেবে নেয়। পরের প্রজন্মের মুসলিমদের জুড়ে দেওয়া হবে আগের প্রজন্মের সঙ্গে, অর্থাৎ সম্মানিত সাহাবীদের সঙ্গে। পরে যারা আসছে, তাদের জন্য এ বিরাট খুশির খবর। কুরআন এমন জায়গা একবারই করেনি। উবাই ইবন কা'ব (রাঃ) এ আয়াতকে ৫৯:১০ ও ৮:৭৫ আয়াতের পাশে রেখেছিলেন, সে দুটিতেও পরে আসা মুমিনদের কথা আছে। ঘটনাটি ৯:১০০ আয়াতের লেখায় বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Behind in Time, or in Rank",
+          "bn": "পিছিয়ে সময়ে, না মর্যাদায়"
+        },
+        "p": [
+          {
+            "en": "Lamma yalhaqu bihim: they have not yet joined them. At-Tabari explains it as they have not come yet, and they will come, and he cites Ibn Zayd for the first half. Al-Qurtubi says they were not in the time of the first group and will come after them; al-Baghawi says much the same. On this reading the distance is one of years. The sentence speaks of people who are missing, and it already expects them.",
+            "bn": "লাম্মা ইয়ালহাকূ বিহিম: তারা এখনো তাদের সঙ্গে মেলেনি। তাবারীর ব্যাখ্যায়, তারা এখনো আসেনি, তবে আসবে। প্রথম অংশটুকুর জন্য তিনি ইবন যায়দের কথা আনেন। কুরতুবী বলেন, তারা প্রথম দলের যুগে ছিল না, তাদের পরে আসবে। বাগাভীর কথাও প্রায় একই। এভাবে পড়লে দূরত্বটা বছরের। আয়াত এমন মানুষদের কথা বলছে যারা উপস্থিত নেই, অথচ তাদের আসার অপেক্ষা কথাটার ভেতরেই আছে।"
+          },
+          {
+            "en": "There is another reading. Al-Baghawi records, under it is said, that they have not joined them in virtue and precedence, because the Followers do not reach the standing of the Companions. As-Sa'di mentions both, in virtue or in time, and says both meanings are sound. A latecomer can then hear two things in one phrase: you are counted in, and you do not stand where the first ones stood. The reflection on 62:4 gives as-Sa'di's words about that first company.",
+            "bn": "আরেকটি ব্যাখ্যাও আছে। বাগাভী 'বলা হয়েছে' কথাটি দিয়ে জানান, তারা মেলেনি মর্যাদায় ও অগ্রগামিতায়, কারণ তাবেয়ীরা সাহাবীদের স্তরে পৌঁছান না। সা'দী দুটোই বলেন, মর্যাদায় অথবা সময়ে, আর তাঁর মতে দুটি অর্থই ঠিক। পরে আসা মানুষ তাহলে একই কথায় দুটো জিনিস শুনতে পায়। তাকে গোনায় ধরা হয়েছে, আবার প্রথম মানুষেরা যেখানে দাঁড়িয়েছিলেন, সে ঠিক সেখানে দাঁড়িয়ে নেই। সেই প্রথম দলটি নিয়ে সা'দীর কথা আছে ৬২:৪ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Nation Holds the Deed",
+          "bn": "এ কথা কোনো জাতির দলিল নয়"
+        },
+        "p": [
+          {
+            "en": "The report about Salman (RA) contains praise, and praise of a people is easily turned into a claim. What it praises is reaching faith, even if faith were as far away as the stars. It says men, or a man, from these, and not all of them, and it gives no one faith by descent. This is a reader's observation from the wording. No nation, movement or group today can read its own name into it, and nothing in it ranks one people above another.",
+            "bn": "সালমান (রাঃ)-এর বর্ণনাটিতে প্রশংসা আছে। আর কোনো জাতির প্রশংসাকে দাবি বানিয়ে ফেলা খুব সহজ। এখানে প্রশংসা করা হয়েছে ঈমান পর্যন্ত পৌঁছানোর, ঈমান তারার মতো দূরে থাকলেও। বলা হয়েছে এদের মধ্য থেকে কিছু লোক বা একজন লোক, সবাই নয়। বংশের জোরে কেউ ঈমান পেয়ে যাবে, এমন কথাও নেই। এটুকু বর্ণনার শব্দ থেকে পাঠকের লক্ষ করা। আজকের কোনো জাতি, আন্দোলন বা দল এতে নিজের নাম বসাতে পারে না। এক জাতিকে আরেক জাতির উপরে রাখার কিছুও এতে নেই।"
+          },
+          {
+            "en": "The verse and the report license nothing against any living person or community: not against Arabs, not against non-Arabs, and not against those who have not come to this faith. At-Tabari's reason guards this door as well, since he found no kind of people singled out in the others. Where the Qur'an does speak of who is most noble with Allah, in 49:13, it names the most mindful of Him, just after mentioning peoples and tribes.",
+            "bn": "এ আয়াত আর এ বর্ণনা জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। আরবদের বিরুদ্ধে নয়, অনারবদের বিরুদ্ধে নয়, যারা এই ঈমানে আসেনি তাদের বিরুদ্ধেও নয়। তাবারীর যুক্তিটাও এখানে পাহারা দেয়, কারণ 'অন্যদের' মধ্যে কোনো এক ধরনের মানুষকে আলাদা করা হয়েছে বলে তিনি পাননি। আল্লাহর কাছে কে বেশি সম্মানিত, কুরআন তা বলেছে ৪৯:১৩ আয়াতে। সেখানে জাতি ও গোত্রের কথার ঠিক পরেই এসেছে তার নাম, যে সবচেয়ে বেশি তাকওয়াবান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer From the Same Root",
+          "bn": "মিলিয়ে দেওয়ার দোয়া"
+        },
+        "p": [
+          {
+            "en": "The verb form yalhaqu, they join, comes in only one other verse of the Qur'an. In 3:170 those killed in the way of Allah are glad about the ones behind them who have not yet joined them, that no fear will be on them and they will not grieve. Its own reflection covers that verse. In both places some have gone ahead, others are still to come, and the ones still to come are not forgotten.",
+            "bn": "ইয়ালহাকূ, অর্থাৎ 'তারা মেলে', এ রূপের ক্রিয়াটি কুরআনে আর মাত্র একটি আয়াতে আছে। ৩:১৭০ আয়াতে আল্লাহর পথে নিহতরা খুশি হন তাঁদের পেছনের মানুষদের নিয়ে, যারা এখনো তাঁদের সঙ্গে মেলেনি: তাদের কোনো ভয় নেই, তারা দুঃখও পাবে না। তার আলোচনা আছে সেই আয়াতের লেখায়। দুই জায়গাতেই কেউ আগে চলে গেছেন, কেউ এখনো আসার পথে। আর যারা আসার পথে, তাদের কেউ ভুলে যায়নি।"
+          },
+          {
+            "en": "From the same root comes a prayer. Yusuf (AS) asks in 12:101, and Ibrahim (AS) in 26:83: join me with the righteous. In 52:21 Allah says He will join to the believers their offspring who followed them in faith. No commentary read here draws these verses together; the link is only in the shared root. Still, it offers something to do with this verse. Two prophets asked to be joined, and a person who comes late can borrow their words.",
+            "bn": "একই ধাতু থেকে এসেছে একটি দোয়াও। ১২:১০১ আয়াতে ইউসুফ (আঃ) আর ২৬:৮৩ আয়াতে ইবরাহীম (আঃ) চান: আমাকে নেককারদের সঙ্গে মিলিয়ে দিন। ৫২:২১ আয়াতে আল্লাহ বলেন, মুমিনদের যে সন্তানেরা ঈমানে তাদের অনুসরণ করেছে, তিনি তাদেরও মুমিনদের সঙ্গে মিলিয়ে দেবেন। এখানে পড়া কোনো তাফসীর এই আয়াতগুলোকে একসঙ্গে আনেনি, মিলটা শুধু ধাতুর। তবু এ আয়াত পড়ে কী করা যায়, তার একটা পথ এতে মেলে। দুজন নবী মিলিয়ে দেওয়ার দোয়া করেছেন। দেরিতে আসা মানুষও তাঁদের কথাগুলো ধার নিতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mighty Enough to Bring Them",
+          "bn": "যিনি তাদের আনতে পারেন"
+        },
+        "p": [
+          {
+            "en": "The verse closes with two names. At-Tabari reads them as might in His retribution on those of them who disbelieve in Him, and wisdom in His management of His creation. Ibn Kathir finds might and wisdom in His law and His decree. The Muyassar says He prevails over everything and is wise in His words and His acts. The same pair closes 62:1, where the reflection treats it. Coming here, after people who have not yet arrived, it may also reassure: He can bring them, and He knows when.",
+            "bn": "আয়াতটি শেষ হয় দুটি নাম দিয়ে। তাবারীর ব্যাখ্যায় পরাক্রম হলো তাদের মধ্যে যারা তাঁকে অস্বীকার করে তাদের শাস্তি দেওয়ায়, আর প্রজ্ঞা হলো তাঁর সৃষ্টির পরিচালনায়। ইবন কাসীর পরাক্রম ও প্রজ্ঞা দেখেন তাঁর শরীয়তে আর তাঁর তাকদীরে। মুয়াসসারের ভাষায়, তিনি সবকিছুর উপর বিজয়ী, কথায় ও কাজে প্রজ্ঞাময়। ৬২:১ আয়াতের শেষেও এই জোড়া নাম আছে, আলোচনাও সেখানকার লেখায় আছে। এখানে নাম দুটি এসেছে এমন মানুষদের কথার পরে, যারা এখনো পৌঁছায়নি। তাই এতে ভরসাও মেলে: তিনি তাদের আনতে পারেন, আর কখন আনবেন তা-ও জানেন।"
+          },
+          {
+            "en": "That leaves the reader, who has come late. Someone taught my teacher, and someone taught theirs, and al-Qurtubi's remark runs all the way up that line to the Prophet ﷺ. Have I taken in what was sent for me, or only inherited its name? When a person from another people or another past sits down beside me to learn, do I move over? And what am I passing down the line, to those who have not yet joined us?",
+            "bn": "বাকি থাকে পাঠক, যে দেরিতে এসেছে। আমার উস্তাদকে কেউ শিখিয়েছেন, তাঁর উস্তাদকেও কেউ শিখিয়েছেন। কুরতুবীর কথাটা এই সারি ধরে উঠতে উঠতে নবী ﷺ পর্যন্ত পৌঁছায়। যা আমার জন্য পাঠানো হয়েছিল, তা কি আমি সত্যিই নিয়েছি, নাকি শুধু নামটা উত্তরাধিকারে পেয়েছি? অন্য জাতির, অন্য অতীতের কোনো মানুষ শিখতে এসে আমার পাশে বসলে আমি কি একটু সরে জায়গা দিই? আর যারা এখনো আমাদের সঙ্গে মেলেনি, এই সারি ধরে তাদের দিকে আমি কী পাঠাচ্ছি?"
+          }
+        ]
+      }
+    ]
+  },
   "62:4": {
     "sections": [
       {

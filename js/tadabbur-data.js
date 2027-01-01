@@ -75603,6 +75603,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every messenger called to the worship of Allah alone; trace what you believe back to what He actually sent, and give no one a share of what is His.",
     "lessonBn": "সব রাসূল ডেকেছেন এক আল্লাহর ইবাদতের দিকে। তাই যা বিশ্বাস করেন, মিলিয়ে দেখুন আল্লাহ সত্যিই তা পাঠিয়েছেন কি না, আর তাঁর পাওনায় কাউকে ভাগ দেবেন না।"
+  },
+  "62:3": {
+    "reflectionEn": "Long before I was born, this verse had already left room for me. A Messenger is sent among one people, and then the sentence reaches past them, to others who have not yet joined them. Not yet: it does not say too late, and it does not say never. No face is drawn, and no country is named. Whoever comes to this faith steps into a line that was written before they arrived. That could make me proud, or it could make me careful. Those ahead of me listened, were purified, and learned. If I say I have joined them, something of that should show in my day. And behind me are people who are not here yet either. What will reach them from my hands?",
+    "reflectionBn": "আমার জন্মের বহু আগেই এ আয়াত আমার জন্য জায়গা রেখে দিয়েছে। একটি জাতির মাঝে রাসূল পাঠানো হলো। তারপর কথাটা তাদের ছাড়িয়ে আরও দূরে গেল, অন্যদের দিকে, যারা এখনো তাদের সঙ্গে এসে মেলেনি। এখনো মেলেনি। আয়াত বলেনি যে দেরি হয়ে গেছে, বলেনি যে কোনোদিন মিলবে না। কারও চেহারা আঁকা হয়নি, কোনো দেশের নামও নেওয়া হয়নি। যে-ই এই ঈমানে আসে, সে এমন এক সারিতে পা রাখে যার কথা তার আসার আগেই লেখা ছিল। এ কথায় আমার অহংকার আসতে পারে, আবার সাবধানতাও আসতে পারে। আমার আগের মানুষেরা শুনেছেন, পবিত্র হয়েছেন, শিখেছেন। আমি যদি বলি তাঁদের সঙ্গে মিলেছি, আমার দিনের ভেতরে তার কিছু ছাপ থাকা চাই। আর আমার পেছনেও এমন মানুষ আছে, যারা এখনো আসেনি। আমার হাত থেকে তাদের কাছে কী পৌঁছাবে?",
+    "pointsEn": [
+      "When I feel I was born too late, what changes if I remember that the Qur'an spoke of latecomers before they came?",
+      "The first believers were recited to, purified and taught. Which of these three have I been putting off?",
+      "Do I ever act as if this faith belongs to my language, my country or my family more than to someone else's?",
+      "Who came to faith after me, and what have I done to make a place for them beside me?",
+      "What am I handing on to people who are not here yet, and would I want them to copy it exactly as I do it?"
+    ],
+    "pointsBn": [
+      "যখন মনে হয় আমি বড় দেরিতে জন্মেছি, তখন কি মনে রাখি যে পরে আসা মানুষদের কথা কুরআন তাদের আসার আগেই বলে রেখেছে? মনে রাখলে কী বদলায়?",
+      "প্রথম মুমিনদের আয়াত পড়ে শোনানো হয়েছে, পবিত্র করা হয়েছে, শেখানো হয়েছে। এ তিনটির কোনটিকে আমি কেবল পিছিয়ে দিচ্ছি?",
+      "আমি কি কখনো এমনভাবে চলি, যেন এই দ্বীন অন্যদের চেয়ে আমার ভাষা, আমার দেশ বা আমার পরিবারেরই বেশি আপন?",
+      "আমার পরে কে ঈমানের পথে এসেছে? আমার পাশে তার জায়গা করে দিতে আমি কী করেছি?",
+      "যারা এখনো আসেনি, তাদের জন্য আমি কী রেখে যাচ্ছি? আমি যেভাবে করি, তারা হুবহু সেভাবেই করুক, এটা কি আমি চাইব?"
+    ],
+    "lessonEn": "You are not too late: take your place by learning what the first believers learned, make room for whoever comes after you, and claim no rank for your own people.",
+    "lessonBn": "আপনি দেরি করে ফেলেননি। প্রথম মুমিনেরা যা শিখেছিলেন তা শিখে নিজের জায়গাটা নিন, পরে যে আসবে তার জন্য জায়গা করে দিন, আর নিজের জাতিকে কারও চেয়ে বড় দাবি করবেন না।"
   }
 };
 
