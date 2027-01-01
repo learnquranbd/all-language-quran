@@ -72503,6 +72503,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A voice can be beautiful and still lead nowhere good. Look at where it takes the people who follow it before you join them, and take care where your own words lead.",
     "lessonBn": "কণ্ঠ সুন্দর হলেই পথ ভালো হয় না। কারও পেছনে চলার আগে দেখুন সে তার অনুসারীদের কোথায় নিয়ে যাচ্ছে, আর খেয়াল রাখুন আপনার নিজের কথা মানুষকে কোন দিকে নেয়।"
+  },
+  "4:2": {
+    "reflectionEn": "A fat sheep leaves the orphan's flock and a lean one takes its place. Count the animals and nothing is missing. The only person who was wronged is too young to notice. This verse noticed. It tells whoever holds an orphan's wealth to give it, not to trade their good for your bad, and not to let it slide into what is yours, and it calls that a great sin. Most of what I hold for others is never checked either: a shared account, a relative's papers, a colleague's share of the work. The numbers can be right while the heart knows better. And if I was once the child, nobody had to tell Allah what was taken. He had already called it mine.",
+    "reflectionBn": "এতিমের পাল থেকে মোটাতাজা ভেড়াটা চলে গেল, তার জায়গায় এল একটা রোগা ভেড়া। গুনে দেখুন, একটাও কমেনি। যার ক্ষতি হলো, সে এত ছোট যে টেরই পেল না। এ আয়াত টের পেয়েছে। এতিমের সম্পদ যার হাতে, তাকে বলা হলো: তাদের সম্পদ তাদের দাও, তাদের ভালোটার বদলে তোমার খারাপটা রেখো না, নিজের সম্পদের ভেতর তা গড়িয়ে আসতে দিও না। এ এক বড় গুনাহ। অন্যের যা কিছু আমার হাতে, তার বেশির ভাগও তো কেউ মিলিয়ে দেখে না: যৌথ হিসাব, আত্মীয়ের কাগজপত্র, সহকর্মীর ভাগের কাজ। হিসাব মিলে যেতে পারে, অথচ মন ঠিকই জানে। আর একসময় আমিই যদি সেই শিশু হয়ে থাকি, কী নেওয়া হয়েছিল তা আল্লাহকে কারও জানাতে হয়নি। তিনি আগেই বলে রেখেছেন, ওটা আমার।",
+    "pointsEn": [
+      "What am I holding right now for someone who could not check it, and would I be at ease if they could?",
+      "Have I ever given back the right number but not the right thing?",
+      "Where has something that belongs to another slowly begun to feel like mine?",
+      "If I lost a parent young, what do I need to hear in a verse that calls that wealth theirs?",
+      "What could I write down, return or set apart this week, before anyone has to ask?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে এমন কার জিনিস আমার হাতে, যার মিলিয়ে দেখার উপায় নেই? উপায় থাকলে আমি কি নিশ্চিন্ত থাকতে পারতাম?",
+      "কখনো কি এমন হয়েছে, গুনতিতে ঠিক ফেরত দিয়েছি, কিন্তু আসল জিনিসটা দিইনি?",
+      "অন্যের কোন জিনিস ধীরে ধীরে আমার নিজের বলে মনে হতে শুরু করেছে?",
+      "ছোটবেলায় মা বা বাবাকে হারিয়ে থাকলে, যে আয়াত ওই সম্পদকে 'তাদের' বলে ডাকে, তার কাছে আমার কী শোনার আছে?",
+      "কেউ চাওয়ার আগেই এ সপ্তাহে আমি কী লিখে রাখতে, ফিরিয়ে দিতে বা আলাদা করে রাখতে পারি?"
+    ],
+    "lessonEn": "Give those who cannot check on you exactly what is theirs, as good as it was, and never let it drift into your own, for Allah sees the exchange.",
+    "lessonBn": "যে আপনার হিসাব মিলিয়ে দেখতে পারে না, তার জিনিস যেমন ছিল তেমনই তাকে দিন। নিজের সম্পদের সঙ্গে তা মিশে যেতে দেবেন না, কারণ অদলবদলটা আল্লাহ দেখেন।"
   }
 };
 

@@ -171,6 +171,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "The First Right Named",
+          "bn": "সবার আগে যে হকের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-atu al-yatama amwalahum: and give the orphans their wealth. Wa-la tatabaddalu al-khabitha bi-t-tayyib: and do not exchange the bad for the good. Wa-la ta'kulu amwalahum ila amwalikum: and do not consume their wealth into your own. Innahu kana huban kabira: that is a great sin. One command, two prohibitions and a verdict, in sixteen Arabic words. At-Tabari says the executors of orphans are being addressed, and al-Qurtubi and al-Baghawi name guardians along with them.",
+            "bn": "ওয়া আতুল ইয়াতামা আমওয়ালাহুম: এতিমদের তাদের সম্পদ দিয়ে দাও। ওয়ালা তাতাবাদ্দালুল খাবীসা বিত-তায়্যিব: ভালোর সঙ্গে খারাপের বদল কোরো না। ওয়ালা তা'কুলূ আমওয়ালাহুম ইলা আমওয়ালিকুম: তাদের সম্পদ নিজেদের সম্পদের ভেতর টেনে নিয়ে খেয়ো না। ইন্নাহূ কানা হূবান কাবীরা: এ এক বড় গুনাহ। ষোলোটি আরবি শব্দে একটি আদেশ, দুটি নিষেধ আর একটি রায়। তাবারী বলেন, কথাটা এতিমদের অসিদের উদ্দেশে। কুরতুবী ও বাগাভী অসিদের সঙ্গে অভিভাবকদের কথাও বলেন।"
+          },
+          {
+            "en": "As-Sa'di calls this the first of the rights of people that Allah enjoins in the surah. Orphans, he says, lost the fathers who provided for them while they were small, weak and unable to see to their own interests. Ma'arif al-Qur'an ties the verse to 4:1, which spoke of the ties of kinship. An orphan's guardian is usually a relative, so guarding the child's property is part of honouring those ties.",
+            "bn": "সা'দী বলেন, এ সূরায় মানুষের যত হকের ব্যাপারে আল্লাহ তাগিদ দিয়েছেন, এটি তার প্রথম। এতিমদের পরিচয়ও তিনি দেন। যে বাবা তাদের দেখতেন, তাঁকে তারা হারিয়েছে। তারা ছোট, দুর্বল, নিজের ভালোটা নিজে সামলাতে পারে না। মাআরিফুল কুরআন আয়াতটিকে জুড়ে দেয় ৪:১-এর সঙ্গে, যেখানে আত্মীয়তার বন্ধনের কথা ছিল। এতিমের অভিভাবক সাধারণত কোনো আত্মীয়ই হন। কাজেই শিশুটির সম্পদ আগলে রাখাও আত্মীয়তার হক আদায়ের অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Name Already Outgrown",
+          "bn": "বড় হয়েও রয়ে যাওয়া নাম"
+        },
+        "p": [
+          {
+            "en": "Who is a yatim? Ma'arif al-Qur'an says the word literally means alone, as in the orphan pearl, a pearl by itself in its shell. In law it is a child whose father has died; al-Baghawi says a child with neither father nor grandfather. Ma'arif cites part of a narration in Abu Dawud (2873), who gives no grading. 'Ali ibn Abi Talib (RA) said: \"I memorised (a tradition) from the Messenger of Allah (ﷺ): There is no orphanhood after puberty, and there is no silence for the whole day till the night.\" It explains the word; it is not about this verse.",
+            "bn": "ইয়াতীম কে? মাআরিফুল কুরআন বলে, শব্দটির মূল অর্থ একা। ঝিনুকের ভেতর যে মুক্তা একলা থাকে, তাকেও বলে এতিম মুক্তা। শরিয়তের ভাষায় এতিম সেই শিশু, যার বাবা মারা গেছেন। বাগাভী বলেন, যে ছোট শিশুর বাবাও নেই, দাদাও নেই। মাআরিফ একটি হাদীসের অংশও আনে, যা আবু দাউদ (২৮৭৩) বর্ণনা করেছেন, কোনো মান উল্লেখ করেননি। আলী ইবন আবি তালিব (রাঃ) বলেন: \"আমি রাসূলুল্লাহ ﷺ থেকে মুখস্থ রেখেছি: বালেগ হওয়ার পর আর এতিমি নেই, আর দিনভর রাত পর্যন্ত চুপ করে থাকা নেই।\" এতে শব্দটি বোঝা যায়, তবে হাদীসটি এ আয়াত প্রসঙ্গে নয়।"
+          },
+          {
+            "en": "Then why are those old enough to receive their wealth still called orphans? Al-Qurtubi and al-Baghawi answer: by what they used to be. Al-Qurtubi compares 7:120, where the sorcerers fall down in prostration: the sorcery was over, yet the name stayed. The Prophet ﷺ too, he recalls, used to be called the orphan of Abu Talib. This reflection hears some tenderness in it. The adult who comes to collect is still someone who once lost a father.",
+            "bn": "তাহলে সম্পদ বুঝে নেওয়ার মতো বড় হয়ে যাওয়ার পরও তাদের এতিম বলা হলো কেন? কুরতুবী ও বাগাভীর জবাব: আগে তারা যা ছিল, সেই নামেই ডাকা হয়েছে। কুরতুবী মিলিয়ে দেখান ৭:১২০ আয়াতের সঙ্গে। জাদুকরেরা সেখানে সিজদায় লুটিয়ে পড়ে। জাদু তখন শেষ, নামটা তবু রয়ে গেল। তিনি মনে করিয়ে দেন, নবী ﷺ-কেও বলা হতো আবু তালিবের এতিম। এ লেখার কাছে ডাকটায় একটু মমতা আছে বলে মনে হয়। আজ যে বড় মানুষটি নিজের পাওনা নিতে এসেছে, সে-ই তো একদিন বাবাকে হারিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Does Giving Begin?",
+          "bn": "দেওয়া শুরু হয় কবে থেকে"
+        },
+        "p": [
+          {
+            "en": "Several commentators hear the day of handover in the word give. At-Tabari says: give them their wealth once they have reached puberty and sound judgement has been seen in them. As-Sa'di and the Muyassar name the same two conditions. Ibn Kathir mentions puberty, and like as-Sa'di wants the wealth complete and undiminished. The testing, the age and the witnesses belong to 4:6 and are set out in the reflection on 4:5 and 4:6.",
+            "bn": "'দিয়ে দাও' কথাটিতে কয়েকজন তাফসীরকার শোনেন সম্পদ বুঝিয়ে দেওয়ার দিনের কথা। তাবারী বলেন, তারা যখন বালেগ হবে আর তাদের মধ্যে বিচারবুদ্ধি দেখা যাবে, তখন তাদের সম্পদ তাদের দিয়ে দাও। সা'দী ও মুয়াসসারেও এই দুই শর্ত। ইবন কাসীর বালেগ হওয়ার কথা বলেন, আর সা'দীর মতো তিনিও চান পুরোটা দেওয়া হোক, কোনো কমতি ছাড়া। যাচাই, বয়স আর সাক্ষীর বিষয়টি ৪:৬-এর, তা আছে ৪:৫ ও ৪:৬-এর আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi finds two kinds of giving. While the guardianship lasts, it means keeping up the child's food and clothing, since nothing else can be given to someone not yet entitled to the whole. Later it means placing the property in his hands, and once the guardian is sure of his sound judgement, holding it back is forbidden. Ma'arif al-Qur'an takes the clause as protecting the property so that it can be given at its proper time. As-Sa'di agrees: giving in full includes guarding it and helping it grow.",
+            "bn": "কুরতুবী দুই রকম দেওয়ার কথা বলেন। অভিভাবকত্ব যতদিন আছে, ততদিন দেওয়া মানে শিশুটির খাবার ও কাপড় জুগিয়ে যাওয়া। পুরোটা নেওয়ার যোগ্য যে এখনো হয়নি, তাকে এ ছাড়া অন্যভাবে দেওয়া যায় না। পরে দেওয়া মানে সম্পদ তার হাতে তুলে দেওয়া। তার বিচারবুদ্ধি নিয়ে অভিভাবক নিশ্চিত হয়ে গেলে সম্পদ আটকে রাখা হারাম। মাআরিফুল কুরআনের মতে কথাটির মানে সম্পদটা আগলে রাখা, যাতে ঠিক সময়ে তা দেওয়া যায়। সা'দীও বলেন, পুরোপুরি দেওয়ার মধ্যেই পড়ে তা পাহারা দেওয়া আর বাড়িয়ে তোলা।"
+          },
+          {
+            "en": "And if a grown orphan never shows sound judgement? Al-Qurtubi reports that for Abu Hanifa he receives all his wealth at 25, whatever his state. Abu Bakr ar-Razi argues for it: this verse commands the giving without that condition and 4:6 sets it, so 4:6 applies before that age and this verse after it. Ibn al-'Arabi rejects this, saying that fixed figures must come from a text and here there is none. Both are only reported here; a real case belongs with a scholar who can examine it.",
+            "bn": "বড় হওয়ার পরও যদি এতিমের মধ্যে বিচারবুদ্ধি দেখা না যায়? কুরতুবী জানান, আবু হানীফার মতে ২৫ বছর হলে অবস্থা যা-ই হোক, তাকে তার সব সম্পদ দিয়ে দেওয়া হবে। আবু বকর আর-রাযী এর পক্ষে যুক্তি দেন: এ আয়াত শর্তটি ছাড়াই দিতে বলেছে, আর ৪:৬ শর্তটি জুড়েছে। তাই ওই বয়সের আগে চলবে ৪:৬, পরে এ আয়াত। ইবনুল আরাবী তা মানেন না। তাঁর কথা, নির্দিষ্ট সংখ্যা আসতে হবে দলিলের ভাষ্য থেকে, আর এখানে তেমন কিছু নেই। দুটি মতই এখানে শুধু জানানো হলো। বাস্তব কোনো ঘটনা নিয়ে যেতে হবে এমন আলেমের কাছে, যিনি তা খতিয়ে দেখতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sheep for a Sheep",
+          "bn": "ভেড়ার বদলে ভেড়া"
+        },
+        "p": [
+          {
+            "en": "As-Suddi, in at-Tabari, describes the exchange. A man would take the fat sheep from the orphan's flock, put a lean one in its place and say: a sheep for a sheep! He would take the good dirham, leave a counterfeit and say: a dirham for a dirham! Al-Qurtubi places the habit in the days before Islam and gives the saying as a name for a name, a head for a head. Sa'id ibn al-Musayyab and az-Zuhri also speak of lean for fat, and an-Nakha'i of counterfeit for good.",
+            "bn": "বদলটা কীভাবে হতো, তাবারীতে সুদ্দী তার ছবি আঁকেন। এতিমের পাল থেকে কেউ মোটাতাজা ভেড়াটা নিয়ে নিত, সেখানে রেখে দিত একটা রোগা ভেড়া, আর বলত: ভেড়ার বদলে ভেড়া! খাঁটি দিরহামটা তুলে নিয়ে সেখানে ফেলে রাখত একটা মেকি দিরহাম, আর বলত: দিরহামের বদলে দিরহাম! কুরতুবী এ অভ্যাসকে ইসলামের আগের যুগের বলেন। তাঁর বর্ণনায় কথাটা এমন: নামের বদলে নাম, মাথার বদলে মাথা। সাঈদ ইবনুল মুসাইয়িব ও যুহরীও মোটার বদলে রোগা দেওয়ার কথা বলেন, আর নাখাঈ বলেন খাঁটির বদলে মেকির কথা।"
+          },
+          {
+            "en": "The trick is that the count comes out right. Ma'arif al-Qur'an says some people left the number of the orphan's things unchanged and lowered their quality. Such a man could plead that he had taken nothing, only exchanged, so the Qur'an forbids the exchange by name. Ma'arif extends it to any deal a guardian makes that leaves the child worse off. So a complete list of what the child owns can still hide a theft. Someone has to remember what the first sheep looked like.",
+            "bn": "কৌশলটা এখানেই যে গুনতিতে কোনো গরমিল থাকে না। মাআরিফুল কুরআন বলে, কিছু লোক এতিমের জিনিসের সংখ্যা ঠিক রাখত, কমিয়ে দিত মান। এমন লোক সাফাই দিতে পারত, আমি তো কিছু নিইনি, শুধু বদলেছি। তাই কুরআন বদলানোটাই নাম ধরে নিষেধ করেছে। মাআরিফ কথাটা আরও দূরে নেয়: অভিভাবকের এমন যেকোনো লেনদেনও এর মধ্যে পড়ে, যাতে শিশুটির ক্ষতি হয়। তার মানে সম্পদের তালিকা পুরো মিলে যেতে পারে, অথচ ভেতরে চুরি লুকিয়ে থাকে। প্রথম ভেড়াটা দেখতে কেমন ছিল, কাউকে তা মনে রাখতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Meanings of the Exchange",
+          "bn": "অদলবদলের আরও কিছু অর্থ"
+        },
+        "p": [
+          {
+            "en": "Others heard something else. Mujahid, in a report, and Abu Salih: do not hurry to unlawful provision before the lawful provision measured out for you arrives. Ibn Zayd recalled that before Islam women and the young were given no inheritance and the eldest took it; his own share is good, and what he took from them is bad. 'Ata', in al-Qurtubi: do not make a profit out of your orphan while he is young and inexperienced. Sa'id ibn Jubayr, in Ibn Kathir: do not squander your own lawful wealth and eat other people's, which is unlawful to you.",
+            "bn": "অন্যরা শুনেছেন অন্য অর্থ। এক বর্ণনায় মুজাহিদ, আর আবু সালিহ বলেন: তোমার জন্য মেপে রাখা হালাল রিজিক আসার আগেই হারাম রিজিকের দিকে তাড়াহুড়া কোরো না। ইবন যায়দ মনে করিয়ে দেন, ইসলামের আগে নারী আর ছোটদের মিরাস দেওয়া হতো না, বড়জন নিয়ে নিত। তার নিজের ভাগটুকু ভালো, আর তাদের থেকে যা নিল তা খারাপ। কুরতুবীতে আতা বলেন: তোমার এতিম যখন ছোট আর অনভিজ্ঞ, তখন তার কাছ থেকে মুনাফা কোরো না। ইবন কাসীরে সাঈদ ইবন জুবাইর বলেন: নিজের হালাল সম্পদ উড়িয়ে দিয়ে মানুষের সম্পদ খেয়ো না, তা তোমার জন্য হারাম।"
+          },
+          {
+            "en": "At-Tabari prefers the swapped goods. To exchange, he argues, is to take one thing and put another in its place, and an heir who takes everything puts nothing back. He says the same of hurrying to the unlawful, unless it means that eating the unlawful costs a person the lawful; that sense he calls reasonable, but less apparent in a verse about orphans' wealth. Al-Qurtubi calls the swap the evident meaning and sets Ibn Zayd and 'Ata' outside it. Al-Baghawi lists several readings and chooses none. No side is taken here.",
+            "bn": "তাবারী বেছে নেন জিনিস বদলানোর অর্থটাই। তাঁর যুক্তি, বদলানো মানে একটা জিনিস নিয়ে তার জায়গায় আরেকটা রাখা, অথচ যে ওয়ারিশ সবটা নিয়ে নেয়, সে তো কিছুই রেখে যায় না। হারামের দিকে তাড়াহুড়ার ব্যাপারেও তাঁর একই আপত্তি। তবে যদি অর্থ হয়, হারাম খেলে মানুষ হালালটা হারায়, সে অর্থকে তিনি যুক্তিসংগত বলেন, কিন্তু এতিমের সম্পদের আয়াতে তা কম স্পষ্ট। কুরতুবী জিনিস বদলানোকেই বলেন আয়াতের প্রকাশ্য অর্থ, আর ইবন যায়দ ও আতার কথাকে রাখেন তার বাইরে। বাগাভী কয়েকটি মত জানান, কোনোটি বেছে নেন না। এখানে কোনো পক্ষ নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Sheep Was Bad?",
+          "bn": "খারাপ ভেড়া তাহলে কোনটি"
+        },
+        "p": [
+          {
+            "en": "A quieter difference lies inside the swap itself. Which thing is khabith, the bad? For al-Qurtubi and the Muyassar it is whatever is poor in quality, the lean sheep and the counterfeit coin. At-Tabari turns it round. The orphan's wealth is the bad thing for you, because it is forbidden to you, and your own wealth is the good, because it is lawful. On his reading, the guardian who leads away the fat sheep has picked up what is bad and let go of what was good.",
+            "bn": "এই অদলবদলের ভেতরেই আরেকটা সূক্ষ্ম পার্থক্য আছে। খাবীস, মানে খারাপ কোনটা? কুরতুবী আর মুয়াসসারের কাছে নিম্নমানেরটা: রোগা ভেড়া, মেকি মুদ্রা। তাবারী ব্যাপারটা উল্টে দেন। এতিমের সম্পদই আপনার জন্য খারাপ, কারণ তা আপনার জন্য হারাম। আর নিজের সম্পদই ভালো, কারণ তা হালাল। তাঁর ব্যাখ্যা ধরলে, যে অভিভাবক মোটাতাজা ভেড়াটা টেনে নিয়ে গেল, সে খারাপটাই তুলে নিল, আর ছেড়ে দিল ভালোটা।"
+          },
+          {
+            "en": "As-Sa'di keeps both. The bad is eating an orphan's wealth without right, and the good is what is lawful, with no unease in it and nothing to answer for. He adds that taking the child's precious thing and leaving something worthless is part of this exchange too. At-Tabari's sense leaves this reflection with a thought. The finest thing in the house can be the worst in it, if it belongs to a child who does not know.",
+            "bn": "সা'দী দুটোই রাখেন। খারাপ হলো অধিকার ছাড়া এতিমের সম্পদ খাওয়া। আর ভালো হলো হালাল, যাতে মনের খচখচানি নেই, জবাবদিহির ভয়ও নেই। তারপর তিনি যোগ করেন, শিশুটির দামি জিনিস নিয়ে সস্তাটা রেখে দেওয়াও এই বদলের মধ্যে পড়ে। তাবারীর অর্থটা এ লেখাকে একটু ভাবায়। ঘরের সবচেয়ে সুন্দর জিনিসটাই হতে পারে ঘরের সবচেয়ে খারাপ জিনিস, যদি তা এমন শিশুর হয় যে কিছুই জানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Theirs, Drawn Into Yours",
+          "bn": "তাদেরটা যখন নিজেরটায় মেশে"
+        },
+        "p": [
+          {
+            "en": "The last prohibition turns on a small word, ila, to. Al-Baghawi reads it as with: do not consume their wealth together with yours, and he compares 3:52, where the reflection discusses the same word. Al-Qurtubi reports that view from some later scholars and does not favour it. The skilled scholars, he says, leave ila its own sense: do not add their wealth to yours when you eat, and come to treat it as your own. Mujahid: do not mix them and eat both.",
+            "bn": "শেষ নিষেধটা দাঁড়িয়ে আছে ছোট একটি শব্দের উপর: ইলা, অর্থাৎ দিকে। বাগাভী একে পড়েন 'সঙ্গে' অর্থে: নিজেদের সম্পদের সঙ্গে তাদের সম্পদ খেয়ো না। তিনি মিলিয়ে দেখান ৩:৫২-এর সঙ্গে, যার আলোচনায় এ শব্দের কথা আছে। কুরতুবী মতটি পরের যুগের কিছু আলেমের বলে জানান, তবে পছন্দ করেন না। তাঁর ভাষায়, দক্ষ আলেমরা ইলাকে নিজের অর্থেই রাখেন: খাওয়ার বেলায় তাদের সম্পদ নিজেদেরটার সঙ্গে জুড়ে নিয়ো না, তাহলে একসময় ওটাকে নিজেরই ভাববে। মুজাহিদ বলেন: মিশিয়ে নিয়ে সবটা খেয়ে ফেলো না।"
+          },
+          {
+            "en": "Does that forbid a shared kitchen? Al-Hasan, in at-Tabari, says that when this verse came down people disliked mixing with orphans, until 2:220 allowed it. Mujahid, in al-Qurtubi, says 2:220 abrogated a ban found here; al-Hasan, through Ibn Furak, that people had read the ban into the verse and were then given ease. The reflection on 2:220 tells more. Ma'arif al-Qur'an tells a guardian to keep the child's property apart, or else to keep accounts so clear that he is sure none of it went on himself.",
+            "bn": "তাহলে কি এক হাঁড়িতে খাওয়াও মানা? তাবারীতে হাসান বলেন, এ আয়াত নাযিল হলে মানুষ এতিমদের সঙ্গে মেলামেশা অপছন্দ করতে লাগল, পরে ২:২২০ তার অনুমতি দিল। কুরতুবীতে মুজাহিদের কথা, এখানে মেশানোর যে নিষেধ ছিল, ২:২২০ তা রহিত করেছে। আর ইবন ফূরাকের সূত্রে হাসান বলেন, মানুষ নিজেরাই আয়াতটি থেকে নিষেধ বুঝে নিয়েছিল, পরে তা সহজ করা হয়। বাকিটা আছে ২:২২০-এর আলোচনায়। মাআরিফুল কুরআন অভিভাবককে বলে শিশুটির সম্পদ আলাদা রাখতে, আর খরচ এক করলে হিসাব এত পরিষ্কার রাখতে, যেন নিশ্চিত থাকা যায় তার কিছুই নিজের পেছনে যায়নি।"
+          },
+          {
+            "en": "Why mention your wealth at all? As-Sa'di hears a rebuke: eating an orphan's property is uglier when Allah has given you your own. Ma'arif al-Qur'an catches the same hint: such people have lawful belongings at hand, and still stoop to a child's. So need is not always what moves the hand. Sometimes the thing is simply close, and nobody is asking about it.",
+            "bn": "'তোমাদের সম্পদ' কথাটা তোলাই বা হলো কেন? সা'দী এতে একটা তিরস্কার শোনেন। আল্লাহ যাকে নিজের সম্পদে রিজিক দিয়েই রেখেছেন, সে এতিমেরটা খেলে কাজটা আরও কুৎসিত। মাআরিফুল কুরআনও একই ইশারা ধরে: যাদের বলা হচ্ছে, হালাল সম্পদ তাদের হাতের কাছেই আছে, তবু তারা একটা শিশুর সম্পদের দিকে নিচু হয়। হাত তাহলে সব সময় অভাবে বাড়ে না। কখনো বাড়ে শুধু এ কারণে যে জিনিসটা কাছে আছে, আর কেউ তা নিয়ে কিছু জিজ্ঞেস করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hub, the Heavy Word",
+          "bn": "হূব শব্দের ভার"
+        },
+        "p": [
+          {
+            "en": "Innahu, that, points to the eating, say at-Tabari and al-Qurtubi. The word for the sin, hub, comes nowhere else in the Qur'an. Ibn 'Abbas explains it as a great sin; Qatada, in a report, as a great wrong; al-Hasan swears to it: a sin, by Allah, and great. Al-Qurtubi traces the word to the scolding of camels, and says sin was named hub because people are scolded away from it. Ma'arif al-Qur'an relays from Ibn 'Abbas that it is an Ethiopian word, which al-Qurtubi gives from Muqatil.",
+            "bn": "তাবারী ও কুরতুবী বলেন, ইন্নাহূ, মানে 'এটা', ইশারা করছে ওই খাওয়ার দিকে। গুনাহ বোঝাতে যে হূব শব্দটি এসেছে, কুরআনে তা আর কোথাও নেই। ইবন আব্বাস এর অর্থ করেন বড় গুনাহ। এক বর্ণনায় কাতাদা বলেন বড় যুলুম। হাসান কসম করে বলেন: গুনাহ, আল্লাহর কসম, বিরাট গুনাহ। কুরতুবী শব্দটির গোড়া খুঁজে পান উটকে ধমকানোতে। তাঁর মতে গুনাহর নাম হূব, কারণ ধমক দিয়ে মানুষকে তা থেকে ফেরানো হয়। মাআরিফুল কুরআন ইবন আব্বাস থেকে জানায়, শব্দটি হাবশি ভাষার। কুরতুবী সে কথা আনেন মুকাতিল থেকে।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi relay an occasion from Muqatil and al-Kalbi. A man of Ghatafan withheld his orphaned nephew's wealth when the boy came of age, and gave it back when this verse came down. Neither gives a chain or a grading there, so nothing is built on it, and the words they go on to ascribe to the Prophet ﷺ are left out. The reflection on 4:10 mentions a similar report.",
+            "bn": "বাগাভী ও কুরতুবী মুকাতিল ও কালবী থেকে নাযিলের একটি উপলক্ষ আনেন। গাতফান গোত্রের এক লোকের হাতে ছিল তার এতিম ভাতিজার সম্পদ। ছেলেটি বালেগ হয়ে চাইলে সে দিতে রাজি হয়নি। তখন এ আয়াত নাযিল হয়, আর সে সম্পদ ফিরিয়ে দেয়। দুজনের কেউই সেখানে সনদ বা মান উল্লেখ করেননি। তাই এর উপর কিছু দাঁড় করানো হলো না। এরপর নবী ﷺ-এর নামে তাঁরা যে কথা আনেন, তা-ও এখানে বাদ রইল। ৪:১০-এর আলোচনায় কাছাকাছি একটি বর্ণনার উল্লেখ আছে।"
+          },
+          {
+            "en": "The same root appears in a prayer. At-Tirmidhi records from Ibn 'Abbas (RA), and grades hasan sahih, a supplication of the Prophet ﷺ (3551) in which he asks: \"accept my repentance, wash my sin\". The Arabic for my sin there is hawbati. The commentaries read here do not tie this narration to the verse; the link is only the word. Still, whoever knows what he took can return it, and has words to bring to his Lord.",
+            "bn": "একই ধাতুর শব্দ এসেছে এক দোয়াতেও। ইবন আব্বাস (রাঃ) থেকে তিরমিযী নবী ﷺ-এর একটি দোয়া (৩৫৫১) বর্ণনা করেছেন, মান বলেছেন হাসান সহীহ। তাতে তিনি চান: \"আমার তওবা কবুল করুন, আমার গুনাহ ধুয়ে দিন\"। 'আমার গুনাহ' কথাটির আরবি সেখানে হাওবাতী। এখানে পড়া তাফসীরগুলো হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি, মিল শুধু শব্দে। তবু কী নিয়েছে তা যার জানা, সে জিনিসটা ফিরিয়ে দিতে পারে, আবার রবের কাছে বলার মতো কথাও তার আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guardian and Orphan Both",
+          "bn": "অভিভাবক আর এতিম দুজনেই"
+        },
+        "p": [
+          {
+            "en": "If a child's property is in your hands, you hold a trust for someone who cannot check the accounts. Write down what is his, and not only how many but in what condition. Before you sell or swap anything, ask whether you would accept the same trade if you were the child. Let another honest person see the record. This is a reminder, not legal advice; your own case is a question for a scholar.",
+            "bn": "কোনো শিশুর সম্পদ আপনার হাতে থাকলে আপনি এমন একজনের আমানত বইছেন, যে হিসাব মিলিয়ে দেখতে পারে না। কী কী তার, লিখে রাখুন। শুধু কয়টা, তা নয়, কেমন অবস্থায় আছে তা-ও। কিছু বেচা বা বদলানোর আগে নিজেকে জিজ্ঞেস করুন, শিশুটির জায়গায় আমি হলে এ লেনদেনে রাজি হতাম কি? আরেকজন সৎ মানুষকে খাতাটা দেখতে দিন। এ শুধু মনে করিয়ে দেওয়া, আইনি পরামর্শ নয়। আপনার নিজের ব্যাপারটা জানতে হবে আলেমের কাছে।"
+          },
+          {
+            "en": "And if you were that child, notice that the verse says amwalahum, their wealth, twice. It was yours while you were too small to ask for it. Perhaps you learned years later that something had been quietly replaced, or only wondered. Allah named the exchange before you could. Or perhaps someone looked after you honestly and was never thanked. Asking gently what became of your share is not ingratitude, and neither is a prayer for the one who kept it well.",
+            "bn": "আর আপনি নিজেই যদি সেই শিশু হয়ে থাকেন, খেয়াল করুন, আয়াতটি দুবার বলেছে আমওয়ালাহুম: তাদের সম্পদ। চাওয়ার মতো বড় যখন হননি, তখনো ওটা আপনারই ছিল। হয়তো বহু বছর পর জেনেছেন, কিছু একটা চুপচাপ বদলে গেছে। হয়তো কোনোদিন জানতেই পারেননি, শুধু মনে প্রশ্ন জেগেছে। আপনি বলার আগেই আল্লাহ সেই অদলবদলের নাম নিয়েছেন। আবার এমনও হতে পারে, কেউ সৎভাবে আপনাকে আগলে রেখেছেন, কিন্তু ধন্যবাদটুকু পাননি। নিজের অংশের কী হলো, নরম গলায় তা জানতে চাওয়া অকৃতজ্ঞতা নয়। যিনি ভালোভাবে রেখেছেন, তাঁর জন্য দোয়া করতেও ভুলবেন না।"
+          },
+          {
+            "en": "The verse describes a wrong and forbids it; it licenses nothing against any living person or community. It gives no one leave to accuse an uncle, a step-parent or a guardian on suspicion, and a real dispute belongs with scholars who can hear both sides. What it leaves with each of us is closer. Somewhere there is a fat sheep that is not ours, and nobody is counting. Allah has already told us: give it to them.",
+            "bn": "আয়াতটি একটি অন্যায়ের বর্ণনা দেয় আর তা নিষেধ করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। শুধু সন্দেহের বশে কোনো চাচা, সৎবাবা, সৎমা বা অভিভাবককে দোষ দেওয়ার ছাড়ও নেই। সত্যিকারের বিরোধ নিয়ে যেতে হবে এমন আলেমদের কাছে, যাঁরা দুই পক্ষের কথা শুনতে পারেন। আমাদের প্রত্যেকের জন্য যা থাকে, তা আরও কাছের। কোথাও একটা মোটাতাজা ভেড়া আছে, সেটা আমাদের নয়, আর কেউ গুনছেও না। আল্লাহ আগেই বলে দিয়েছেন: তাদের দিয়ে দাও।"
+          }
+        ]
+      }
+    ]
+  },
   "4:3": {
     "sections": [
       {
