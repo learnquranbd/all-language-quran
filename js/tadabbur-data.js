@@ -78261,6 +78261,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Enjoy the fine things Allah sets before you as His gifts, and keep one eye on the hour, so that the gift never makes you forget the Giver.",
     "lessonBn": "আল্লাহ যে সুন্দর জিনিস সামনে এনে দেন, তাঁর দান জেনেই তা উপভোগ করুন। সময়ের দিকেও খেয়াল রাখুন, যেন দান পেয়ে দাতাকে ভুলে না যান।"
+  },
+  "53:61": {
+    "reflectionEn": "The question that began with wonder and laughter ends with two words: while you are samidun. People of old explained the word in several ways: absent in mind, busy with amusement, singing so as not to hear, holding the head too high. Each of them describes someone standing within reach of the Qur'an whom the Qur'an does not reach. The sound arrives and the person is elsewhere. I know that place. I have listened to a whole recitation while planning my day, and heard a warning and thought at once of someone else. This verse was spoken to people who mocked, and I may not pin it on my neighbour. I can only ask where I am when these words are being read.",
+    "reflectionBn": "বিস্ময় আর হাসি দিয়ে যে প্রশ্নের শুরু, তার শেষ দুটি শব্দে: আর তোমরা সামিদূন। আগের যুগের মানুষ শব্দটিকে কয়েকভাবে বুঝিয়েছেন: মন অন্য কোথাও, খেল-তামাশায় মেতে থাকা, কানে যেন না আসে তাই গান ধরা, মাথা বেশি উঁচু করে রাখা। সব কটি ছবিতেই মানুষটা কুরআনের নাগালের মধ্যে দাঁড়িয়ে, অথচ কুরআন তার ভেতরে পৌঁছায় না। আওয়াজ আসে, মানুষটা থাকে অন্য কোথাও। জায়গাটা আমার চেনা। সারা দিনের কাজের হিসাব কষতে কষতে আমি পুরো তেলাওয়াত শুনে ফেলেছি। সতর্কবাণী শুনে সঙ্গে সঙ্গে অন্য কারও কথা ভেবেছি। আয়াতটি বলা হয়েছিল বিদ্রূপকারীদের, একে প্রতিবেশীর গায়ে সেঁটে দেওয়ার অধিকার আমার নেই। আমি শুধু নিজেকে জিজ্ঞেস করতে পারি, এই কথাগুলো যখন পড়া হয়, তখন আমি কোথায় থাকি?",
+    "pointsEn": [
+      "When the Qur'an is being recited near me, what usually takes my mind away from it?",
+      "Is there a sound or a screen I reach for when I would rather not be alone with what I have just heard?",
+      "Which verse do I always hear as meant for other people, and what would change if I heard it as meant for me?",
+      "When a command of Allah does not suit me, does my face close before my mind has listened?",
+      "Which few lines could I listen to today with nothing else going on?"
+    ],
+    "pointsBn": [
+      "আমার কাছে কুরআন তেলাওয়াত হলে সাধারণত কোন জিনিস আমার মনটা সরিয়ে নিয়ে যায়?",
+      "যা এইমাত্র শুনলাম তার সঙ্গে একা থাকতে ইচ্ছে না করলে আমি কি কোনো আওয়াজ বা পর্দার দিকে হাত বাড়াই?",
+      "কোন আয়াত শুনলেই মনে হয় এটা অন্যদের জন্য? নিজের জন্য ভেবে শুনলে কী বদলে যেত?",
+      "আল্লাহর কোনো হুকুম মনমতো না হলে মন দিয়ে শোনার আগেই কি আমার মুখ ভার হয়ে যায়?",
+      "আজ কোন কয়েকটি আয়াত আমি আর সব কাজ সরিয়ে রেখে শুনতে পারি?"
+    ],
+    "lessonEn": "Be present when the Qur'an is recited: put down the distraction and the pride that keep its words outside, and let what you hear reach you first.",
+    "lessonBn": "কুরআন তেলাওয়াতের সময় মনটাকেও হাজির রাখুন। যে ব্যস্ততা আর অহংকার এর কথাকে বাইরে আটকে রাখে তা নামিয়ে রাখুন, আর যা শুনছেন তা আগে নিজের ভেতরে পৌঁছাতে দিন।"
   }
 };
 

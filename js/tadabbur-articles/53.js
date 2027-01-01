@@ -6139,6 +6139,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:61": {
+    "sections": [
+      {
+        "h": {
+          "en": "How the Question Ends",
+          "bn": "প্রশ্নটা যেখানে এসে থামে"
+        },
+        "p": [
+          {
+            "en": "Wa antum samidun: while you are samidun. The verse is only two words in Arabic, and it does not stand alone. A question opened in 53:59, is it at this discourse that you wonder; it ran on in 53:60, and you laugh and do not weep; and here it closes. The Muyassar explains these verses together: you associates wonder that this Qur'an should be true, you laugh at it in mockery, you do not weep in fear of its threat, and all the while you are diverted and turning away from it.",
+            "bn": "ওয়া আনতুম সামিদূন: আর তোমরা সামিদূন। আরবিতে আয়াতটি মাত্র দুই শব্দের, আর তা একা দাঁড়িয়ে নেই। ৫৩:৫৯ আয়াতে একটা প্রশ্ন শুরু হয়েছিল: এই বাণী নিয়েই কি তোমরা বিস্মিত হচ্ছ? ৫৩:৬০ আয়াতে তা এগিয়ে গেল: আর হাসছ, কাঁদছ না। এখানে এসে প্রশ্নটা শেষ হলো। মুয়াসসার আয়াতগুলো একসঙ্গে বুঝিয়ে দেয়: হে মুশরিকরা, এ কুরআন সত্য হবে ভেবে তোমরা অবাক হও, বিদ্রূপ করে হাসো, এর হুঁশিয়ারির ভয়ে কাঁদো না, আর পুরোটা সময় মেতে থাকো অন্য কিছুতে, মুখ ফিরিয়ে রাখো এর দিক থেকে।"
+          },
+          {
+            "en": "Everything in the verse hangs on its second word. The root s-m-d is found nowhere else in the Qur'an, so there is no other verse to lay beside it. The commentators turn instead to the speech of the Arabs and to what the Companions and their students said. They come back with several answers: diverted, heedless, singing, proud, sullen, even standing. The reflection on 53:59 deals with the wonder itself. Here we stay with the state those listeners were in while they wondered and laughed.",
+            "bn": "আয়াতের সবটুকু ভার দ্বিতীয় শব্দটির ওপর। স-ম-দ ধাতু কুরআনের আর কোথাও আসেনি, তাই পাশে রেখে মিলিয়ে দেখার মতো অন্য আয়াত নেই। তাফসীরকারেরা তাই খোঁজ করেন আরবদের মুখের ভাষায়, আর সাহাবী ও তাঁদের ছাত্রদের কথায়। সেখান থেকে তাঁরা কয়েকটি জবাব নিয়ে ফেরেন: খেলায় মত্ত, উদাসীন, গানে ব্যস্ত, অহংকারী, গোমড়ামুখো, এমনকি দাঁড়িয়ে থাকা। বিস্ময়ের কথাটা ৫৩:৫৯ আয়াতের আলোচনায় আছে। এখানে আমরা দেখব, অবাক হওয়া আর হাসাহাসির সেই সময়ে শ্রোতাদের অবস্থাটা কেমন ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leave Off Your Sumud",
+          "bn": "তোমার সুমূদ রাখো তো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives his own explanation before he lists any report: you are diverted from the lessons and the reminder in it, and turning away from its verses. He supports this from everyday speech. A man is told da' 'anna sumudak, spare us your sumud, and what is meant is lahw, his idle amusement. Al-Baghawi has almost the same phrase. He explains samidun as diverted and heedless, and he defines sumud as being heedless of a thing and taken up with diversion.",
+            "bn": "কোনো বর্ণনা আনার আগেই তাবারী নিজের ব্যাখ্যাটা দেন: এতে যে শিক্ষা আর উপদেশ আছে, তোমরা তা ভুলে অন্য কিছুতে মেতে আছ, এর আয়াত থেকে মুখ ফিরিয়ে আছ। প্রমাণ আনেন মানুষের মুখের কথা থেকে। কাউকে বলা হয় 'দা' আন্না সুমূদাক', তোমার সুমূদ থেকে আমাদের রেহাই দাও। বোঝানো হয় তার লাহও, মানে অনর্থক আমোদ। বাগাভীর কাছেও প্রায় একই বাক্য আছে। তিনি সামিদূনের অর্থ করেন আমোদে মত্ত ও উদাসীন, আর সুমূদের সংজ্ঞা দেন: কোনো জিনিস থেকে গাফেল থাকা আর আমোদে ডুবে যাওয়া।"
+          },
+          {
+            "en": "Many of the early voices stand close to this. At-Tabari relates from Ibn 'Abbas (RA), by two chains, the single word lahun, diverted; al-Qurtubi has it from him as diverted and turning away. Al-Hasan and Qatada say heedless. Ibn Zayd says that the samid is the heedless one. Ad-Dahhak, in at-Tabari, explains sumud as diversion and play. Ma'arif al-Qur'an begins from the same place: the word literally denotes being heedless, and here it is used for people who are unmindful.",
+            "bn": "প্রথম যুগের অনেকের কথা এর কাছাকাছি। তাবারী দুটি সনদে ইবন আব্বাস (রাঃ) থেকে একটিমাত্র শব্দ আনেন: লাহূন, আমোদে মত্ত। কুরতুবীর কাছে তাঁর কথাটা এসেছে এভাবে: আমোদে মত্ত, মুখ ফিরিয়ে থাকা। হাসান ও কাতাদা বলেন, উদাসীন। ইবন যায়দ বলেন, সামিদ মানে গাফেল মানুষ। তাবারীর বর্ণনায় দাহহাক সুমূদ বলতে বোঝান আমোদ আর খেলাধুলা। মাআরিফুল কুরআনও এখান থেকেই শুরু করে: শব্দটির মূল অর্থ গাফেল থাকা, আর এখানে তা এসেছে বেখেয়াল মানুষদের বোঝাতে।"
+          },
+          {
+            "en": "The two words these voices use most, heedless and diverted, are near neighbours, yet a reader can feel a difference between them. This observation is ours, not theirs. Heedlessness is an empty chair: nobody is there to receive what is said. Diversion is a chair already taken: something else got there first. In both cases the words are spoken aloud, within hearing, and they find no place to sit down.",
+            "bn": "তাঁদের মুখে সবচেয়ে বেশি আসা শব্দ দুটি, উদাসীন আর আমোদে মত্ত, অর্থে খুব কাছাকাছি। তবু পাঠক দুটির মধ্যে একটু তফাত টের পেতে পারেন। কথাটা আমাদের, তাঁদের নয়। উদাসীনতা যেন খালি চেয়ার: যা বলা হচ্ছে তা নেওয়ার জন্য কেউ বসে নেই। আর মত্ততা যেন আগে থেকে দখল হয়ে যাওয়া চেয়ার, অন্য কিছু এসে বসে পড়েছে। দুই বেলাতেই কথাগুলো জোরে বলা হয়, কানের কাছেই বলা হয়, কিন্তু বসার জায়গা পায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word From the Yemen",
+          "bn": "ইয়েমেনের মুখের একটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "A second explanation also goes back to Ibn 'Abbas (RA), through 'Ikrima: it is singing. At-Tabari has it by several chains. The word is Yemeni, the report says; people there say ismid lana, and they mean, sing for us. In some versions it is called the speech of Himyar. Al-Qurtubi adds that a singing girl would be told asmidina, which he explains as: divert us with singing. In that phrase the two meanings meet, since the song is asked for as a diversion.",
+            "bn": "দ্বিতীয় ব্যাখ্যাটিও ইবন আব্বাস (রাঃ) পর্যন্ত পৌঁছায়, ইকরিমার মাধ্যমে: এর মানে গান গাওয়া। তাবারী কয়েকটি সনদে তা এনেছেন। বর্ণনায় আছে, শব্দটি ইয়েমেনি। সেখানকার লোকেরা বলে 'ইসমিদ লানা', মানে আমাদের গান শোনাও। কোনো কোনো বর্ণনায় একে বলা হয়েছে হিময়ারের ভাষা। কুরতুবী যোগ করেন, গায়িকাকে বলা হতো 'আসমিদীনা'। তিনি এর অর্থ করেন: গান দিয়ে আমাদের মাতিয়ে রাখো। এই কথায় এসে দুই অর্থ মিলে যায়, কারণ গানটা চাওয়াই হচ্ছে মেতে থাকার জন্য।"
+          },
+          {
+            "en": "The report also says when they did it. Whenever they heard the Qur'an, they sang and played. Al-Qurtubi's wording carries the purpose as well: so that they would not hear. The reflection on 41:26 tells of a noise raised over the recitation in order to defeat it. In al-Qurtubi's wording here the tune works on the singers themselves. Their song was a way of keeping his words from getting in.",
+            "bn": "কখন তারা এমন করত, বর্ণনায় তা-ও আছে। কুরআন কানে এলেই তারা গান ধরত আর খেলায় মেতে উঠত। কুরতুবীর বর্ণনায় উদ্দেশ্যটাও বলা আছে: যাতে শুনতে না হয়। ৪১:২৬ আয়াতের আলোচনায় এমন হট্টগোলের কথা আছে, যা তোলা হতো তেলাওয়াতকে হারিয়ে দিতে। কুরতুবীর এই বর্ণনায় সুরটা কাজ করে গায়কদের নিজেদের ওপরেই। কথাগুলো যেন ভেতরে না ঢোকে, গানটা ছিল তারই ব্যবস্থা।"
+          },
+          {
+            "en": "At-Tabari leaves a small difference in plain view. In some chains 'Ikrima relates this from Ibn 'Abbas (RA); in another, Mujahid reports it as what 'Ikrima used to say, with the note that Ibn 'Abbas is not in it. Ma'arif al-Qur'an attributes the reading to some of the Imams and says it can fit the context equally well. The explanation tells us what a word meant and what these people did when revelation was recited. This article draws no ruling about singing from it; the reflection on 31:6 handles the related phrase there.",
+            "bn": "একটা ছোট তফাত তাবারী আড়াল করেননি। কয়েকটি সনদে ইকরিমা কথাটি বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে। আরেকটিতে মুজাহিদ জানান, ইকরিমা নিজে এমন বলতেন, আর সঙ্গে বলা আছে যে এতে ইবন আব্বাসের নাম নেই। মাআরিফুল কুরআন এ ব্যাখ্যার কথা বলে কয়েকজন ইমামের নামে, আর জানায় যে প্রসঙ্গের সঙ্গে এটিও সমান খাপ খায়। ব্যাখ্যাটি আমাদের জানায় শব্দটির অর্থ কী ছিল, আর ওহী তেলাওয়াতের সময় এই লোকেরা কী করত। গান নিয়ে কোনো বিধান এ লেখা এখান থেকে বের করছে না। কাছাকাছি একটি কথা ৩১:৬ আয়াতে আছে, সেখানকার আলোচনায় তা দেখা যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like a Stallion Among Camels",
+          "bn": "উটের পালে মাথা-উঁচু মদ্দা"
+        },
+        "p": [
+          {
+            "en": "A third group of reports hears pride in the word. At-Tabari relates, through ad-Dahhak, that Ibn 'Abbas (RA) said they used to pass by the Prophet ﷺ with heads held high, and asked his listeners whether they had not seen how the stallion among the camels carries itself aloft. Ibn Kathir has from Ibn 'Abbas the plain gloss, you are being arrogant, and says that as-Suddi held it. From ad-Dahhak himself al-Qurtubi gives lofty and proud, and al-Baghawi gives insolent and exultant.",
+            "bn": "তৃতীয় একদল বর্ণনা শব্দটির মধ্যে অহংকার শুনতে পায়। তাবারী দাহহাকের সূত্রে আনেন, ইবন আব্বাস (রাঃ) বলেছেন, তারা নবী ﷺ-এর পাশ দিয়ে মাথা উঁচু করে চলে যেত। শ্রোতাদের তিনি জিজ্ঞেস করেন, উটের পালে মদ্দা উটটা কেমন মাথা তুলে থাকে তা কি তোমরা দেখোনি? ইবন কাসীর ইবন আব্বাস থেকে সোজা অর্থটা আনেন: তোমরা অহংকার করছ। তিনি জানান, সুদ্দীও এ কথাই বলেন। দাহহাকের নিজের কথা কুরতুবীর কাছে এসেছে উদ্ধত ও অহংকারী, আর বাগাভীর কাছে দাম্ভিক ও উল্লাসে মত্ত।"
+          },
+          {
+            "en": "Al-Qurtubi brings support from the dictionary as-Sihah: samada is said of someone who raises his head in pride, and everyone who raises his head is a samid. Ibn al-A'rabi, he adds, explained the verb as rising high. On this reading the word describes a neck more than an ear. Then the next verse, 53:62, tells these same people to prostrate. The link is this article's own: the head that was held too high is told to come down to the ground.",
+            "bn": "কুরতুবী সমর্থন আনেন আস-সিহাহ অভিধান থেকে: যে অহংকারে মাথা তোলে তার বেলায় 'সামাদা' বলা হয়, আর যে-ই মাথা উঁচু করে সে-ই সামিদ। তিনি আরও জানান, ইবনুল আ'রাবী ক্রিয়াটির অর্থ করেছেন উঁচু হওয়া। এভাবে পড়লে শব্দটা কানের চেয়ে ঘাড়ের কথাই বেশি বলে। এরপর ৫৩:৬২ আয়াত এই মানুষদেরই বলে সিজদা করতে। যোগসূত্রটা এ লেখার নিজের: যে মাথা বেশি উঁচু হয়ে ছিল, তাকেই বলা হলো মাটিতে নেমে আসতে।"
+          },
+          {
+            "en": "Mujahid's word is bartama. They used to pass by the Prophet ﷺ angry, he says, and mubartimin. In al-Baghawi someone asks him what bartama is, and he answers: turning away. That fits what Ibn Kathir gives from him, that samidun means people who turn away. So in Mujahid's explanation the angry passer-by and the one who turns his back are the same man.",
+            "bn": "মুজাহিদের শব্দটি হলো বারতামা। তিনি বলেন, তারা নবী ﷺ-এর পাশ দিয়ে যেত রাগ নিয়ে, মুবারতিম হয়ে। বাগাভীর বর্ণনায় কেউ তাঁকে জিজ্ঞেস করে, বারতামা কী? তিনি জবাব দেন: মুখ ফিরিয়ে নেওয়া। ইবন কাসীর তাঁর থেকে যা এনেছেন তার সঙ্গে এটা মেলে, সামিদূন মানে যারা মুখ ফিরিয়ে নেয়। মুজাহিদের ব্যাখ্যায় তাই রাগী পথচারী আর পিঠ ফেরানো লোকটা একই মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On Their Feet, Awaiting the Imam",
+          "bn": "ইমামের অপেক্ষায় দাঁড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "Some reports carry the word into a very different setting, a congregation about to pray. At-Tabari relates from Abu Khalid that 'Ali (RA) came out to them while they were standing and said, \"Why do I see you samidin?\" (our translation). Another wording explains that they were on their feet waiting for the imam. Here the word is used for people who had come to pray, not for the mockers of 53:59.",
+            "bn": "একগুচ্ছ বর্ণনা শব্দটিকে নিয়ে যায় একেবারে অন্য পরিবেশে, নামাযের জন্য জড়ো হওয়া মানুষদের মাঝে। তাবারী আবু খালিদ থেকে আনেন, তাঁরা দাঁড়িয়ে ছিলেন, এমন সময় আলী (রাঃ) বেরিয়ে এসে বললেন, \"কী ব্যাপার, তোমাদের সামিদ হয়ে থাকতে দেখছি কেন?\" (আমাদের অনুবাদ)। আরেক বর্ণনায় খুলে বলা আছে, তাঁরা দাঁড়িয়ে ইমামের অপেক্ষা করছিলেন। শব্দটি এখানে এসেছে নামায পড়তে আসা মানুষদের বেলায়, ৫৩:৫৯ আয়াতের বিদ্রূপকারীদের বেলায় নয়।"
+          },
+          {
+            "en": "A later authority named Ibrahim, not the prophet, gives it as an explanation of the verse: people standing before the imam comes. He also says that they used to dislike waiting for the imam on their feet, and that this was called sumud, or a part of it. Al-Qurtubi has a similar gloss from al-Hasan, and from 'Ali (RA) a different one, that they sit neither praying nor waiting for the prayer. He relays as well a report on this subject raised to the Prophet ﷺ, without a grading, so it is only mentioned here.",
+            "bn": "পরের যুগের একজন আলেম, নাম ইবরাহীম (নবী নন), এটাকে আয়াতের ব্যাখ্যা হিসেবেই বলেন: ইমাম আসার আগে লোকদের দাঁড়িয়ে থাকা। তিনি আরও বলেন, দাঁড়িয়ে ইমামের অপেক্ষা করা তাঁরা অপছন্দ করতেন, আর একে বলা হতো সুমূদ, কিংবা সুমূদের অংশ। কুরতুবী হাসান থেকে কাছাকাছি একটি অর্থ আনেন। আলী (রাঃ) থেকে আনেন আলাদা একটি: তারা বসে থাকে, না নামায পড়ে, না নামাযের অপেক্ষা করে। এ বিষয়ে নবী ﷺ-এর নামে একটি বর্ণনাও তিনি আনেন, তবে তার মান বলেন না। তাই এখানে শুধু উল্লেখটুকুই থাকল।"
+          },
+          {
+            "en": "On rising for the prayer there is a narration, though none of the commentaries read here ties it to this verse. Al-Bukhari (637) records from Abu Qatada (RA) that the Prophet ﷺ said: \"If the Iqama is pronounced then do not stand for the prayer till you see me (in front of you).\" At-Tirmidhi (592), who grades his own version hasan sahih, notes that some of the Companions and others disliked waiting for the imam while standing, and that others saw it differently when the imam is already in the mosque. Anyone who needs a ruling should ask a scholar.",
+            "bn": "নামাযের জন্য কখন দাঁড়াতে হবে, তা নিয়ে একটি হাদীস আছে। তবে এখানে পড়া কোনো তাফসীর একে এই আয়াতের সঙ্গে জোড়েনি। বুখারী (৬৩৭) আবু কাতাদা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"ইকামত দেওয়া হলে আমাকে না দেখা পর্যন্ত তোমরা নামাযের জন্য দাঁড়াবে না\" (আমাদের অনুবাদ)। তিরমিযী (৫৯২) নিজের বর্ণনাটিকে হাসান সহীহ বলেছেন। তিনি জানান, সাহাবীদের কেউ কেউ এবং অন্যরাও দাঁড়িয়ে ইমামের অপেক্ষা করা অপছন্দ করতেন, আর ইমাম মসজিদে থাকলে সে অবস্থায় কারও কারও মত ছিল আলাদা। কারও বিধান জানার দরকার হলে আলেমকে জিজ্ঞেস করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Names, Different Answers",
+          "bn": "একই নাম, আলাদা জবাব"
+        },
+        "p": [
+          {
+            "en": "These answers cannot be sorted into tidy camps, because the same names keep returning. Ibn 'Abbas (RA) is cited for diverted, for singing, for turning away and for pride. 'Ikrima is cited for singing and, in Ibn Kathir, for turning away too. Al-Hasan says heedless in at-Tabari and Ibn Kathir, while al-Qurtubi has him speak of standing for the prayer. Ibn Kathir gives heedless as a narration from 'Ali (RA) as well.",
+            "bn": "জবাবগুলোকে পরিপাটি কয়েকটা দলে ভাগ করা যায় না, কারণ একই নাম বারবার ফিরে আসে। ইবন আব্বাস (রাঃ)-এর নামে পাওয়া যায় আমোদে মত্ত, গান গাওয়া, মুখ ফেরানো আর অহংকার, সব কটিই। ইকরিমার নামে আছে গান, আবার ইবন কাসীরের কাছে মুখ ফেরানোও। তাবারী ও ইবন কাসীরে হাসান বলেন উদাসীন, আর কুরতুবীর কাছে তাঁর কথা নামাযে দাঁড়ানো নিয়ে। ইবন কাসীর জানান, উদাসীন অর্থটি আলী (রাঃ) থেকেও বর্ণিত।"
+          },
+          {
+            "en": "At-Tabari has a way of holding them together. Having given his own explanation, he says that the people of interpretation said the like of it, though their words for it differ, and he names heedless, singing and mubartimun. Al-Qurtubi casts the widest net. He includes al-Mubarrad's khamidun, people gone still. Yet he also says what is well known in the language: samada is said of someone who is diverted and turns away. Both men record the variety and still name a centre.",
+            "bn": "সবগুলোকে একসঙ্গে ধরার একটা পথ তাবারী দেখান। নিজের ব্যাখ্যা দিয়ে তিনি বলেন, তাফসীরবিদেরা এমন কথাই বলেছেন, যদিও তাঁদের শব্দ আলাদা। এরপর নাম করেন উদাসীন, গানে ব্যস্ত আর মুবারতিম অর্থগুলোর। সবচেয়ে বড় জাল ফেলেন কুরতুবী। মুবাররাদের 'খামিদূন' অর্থটিও তিনি আনেন, মানে যারা নিথর হয়ে গেছে। তবু ভাষায় কোনটি সুপরিচিত, তা-ও বলে দেন: যে আমোদে মাতে আর মুখ ফেরায়, তার বেলায় 'সামাদা' বলা হয়। দুজনেই বৈচিত্র্যটা লিখে রাখেন, আবার কেন্দ্রটাও দেখিয়ে দেন।"
+          },
+          {
+            "en": "Al-Qurtubi also relays a few reports about laughter and weeping after these verses came down, one of them here through an-Nahhas and others under 53:60. He gives no grading for them, so they are mentioned by topic and nothing is built on them. No commentary read here brings a hadith with a grading that explains the word samidun. What the surah's first hearers did when it ended is told in the reflection on 53:62.",
+            "bn": "এই আয়াতগুলো নাযিলের পর হাসি ও কান্না নিয়ে কয়েকটি বর্ণনাও কুরতুবী এনেছেন। একটি এখানেই, নাহহাসের সূত্রে, বাকিগুলো ৫৩:৬০ আয়াতের আলোচনায়। এগুলোর মান তিনি জানাননি। তাই এখানে শুধু বিষয়টুকু বলা হলো, এর ওপর কোনো কথা দাঁড় করানো হলো না। সামিদূন শব্দের ব্যাখ্যা দেয়, আবার সঙ্গে মানও বলা আছে, এমন কোনো হাদীস এখানে পড়া তাফসীরগুলো আনেনি। সূরা শেষ হলে প্রথম শ্রোতারা কী করেছিলেন, সে কথা আছে ৫৩:৬২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard, but Not Pondered",
+          "bn": "শোনা হলো, ভাবা হলো না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di explains samidun in two short phrases: heedless of it, and diverted from pondering it. The second phrase matters. He does not say they were diverted from hearing the Qur'an but from tadabbur, from turning it over in the mind. Ibn Kathir's English abridgement describes the same people: they hear the Qur'an, yet turn away from it in heedless play. The voice had reached them. What never happened was the next step, when a listener stops and asks what the words want from him.",
+            "bn": "সা'দী সামিদূনকে বোঝান ছোট দুটি কথায়: তা থেকে গাফেল, আর তা নিয়ে তাদাব্বুর করা থেকে অন্যমনস্ক। দ্বিতীয় কথাটা খেয়াল করার মতো। তিনি বলেননি যে তারা কুরআন শোনা থেকে সরে ছিল। বলেছেন তাদাব্বুর থেকে, মানে কথাগুলো মনের ভেতর উল্টেপাল্টে দেখা থেকে। ইবন কাসীরের ইংরেজি সংক্ষেপেও এই লোকদের ছবিটা এমন: তারা কুরআন শোনে, অথচ গাফেল হয়ে খেলায় মেতে তা থেকে মুখ ফেরায়। আওয়াজ তাদের কাছে পৌঁছেছিল। পরের ধাপটাই শুধু আসেনি, যেখানে শ্রোতা থেমে জিজ্ঞেস করে, এ কথা আমার কাছে কী চায়?"
+          },
+          {
+            "en": "He then names a cause, speaking to those deniers: this comes from how little sense and religion you have. Had you worshipped Allah and sought His pleasure in every state, you would not be in this condition, which people of understanding disdain. Attention, then, is not described as a talent that some are born with. It grows out of worship, out of wanting Allah to be pleased. And the next verse, 53:62, calls those same listeners to exactly that.",
+            "bn": "এরপর ওই অস্বীকারকারীদের উদ্দেশে তিনি কারণটা বলেন: এটা এসেছে তোমাদের বুদ্ধি আর দ্বীনের ঘাটতি থেকে। তোমরা যদি আল্লাহর ইবাদত করতে, সব অবস্থায় তাঁর সন্তুষ্টি খুঁজতে, তবে তোমাদের এ দশা হতো না, যাকে বুদ্ধিমান মানুষেরা নিজেদের জন্য হীন মনে করেন। মনোযোগকে তাহলে তিনি জন্মগত কোনো গুণ বলেননি। তা জন্মায় ইবাদত থেকে, আল্লাহকে খুশি করার ইচ্ছা থেকে। আর পরের আয়াত ৫৩:৬২ ঠিক এদিকেই ওই শ্রোতাদের ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Was I During the Recitation?",
+          "bn": "তেলাওয়াতের সময় আমি কোথায় ছিলাম"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says these words are addressed to the associates of Quraysh. The verse describes how they met the recitation in their own time, and it licenses nothing against any living person or community. No one may use samidun as a name for a neighbour: not for someone who sings, not for someone who does not share our faith, and not for a believer whose mind wanders in prayer through tiredness, illness or grief. A wandering mind that wants to come back is not the mockery described here.",
+            "bn": "তাবারী জানান, কথাগুলো বলা হচ্ছে কুরাইশের মুশরিকদের। নিজেদের সময়ে তারা তেলাওয়াতকে কীভাবে নিয়েছিল, আয়াতটি তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। সামিদূন শব্দটা কেউ প্রতিবেশীর গায়ে সেঁটে দিতে পারে না: যে গান গায় তার গায়ে নয়, যে আমাদের ধর্মের নয় তার গায়েও নয়। ক্লান্তি, অসুখ বা শোকে নামাযে যে মুমিনের মন ছুটে যায়, তার গায়েও নয়। যে মন ছুটে গিয়েও ফিরে আসতে চায়, সে এখানে বলা বিদ্রূপকারী নয়।"
+          },
+          {
+            "en": "Turned towards oneself, though, each old gloss becomes a fair question. Diverted: what was already sitting in my mind when the recitation began? Singing: what do I switch on so that I need not hear? Head held high: which verses do I keep for other people? Mujahid's angry passer-by: which command makes me walk on faster? These are this article's questions and not the commentators', but each grows from a meaning they recorded.",
+            "bn": "তবে নিজের দিকে ফেরালে পুরোনো প্রতিটি অর্থই একেকটা ন্যায্য প্রশ্ন হয়ে ওঠে। আমোদে মত্ত: তেলাওয়াত শুরু হওয়ার সময় আমার মনে আগে থেকেই কী বসে ছিল? গান: না শোনার জন্য আমি কোন জিনিসটা চালিয়ে দিই? উঁচু মাথা: কোন আয়াতগুলো আমি অন্যদের জন্য তুলে রাখি? মুজাহিদের সেই রাগী পথচারী: কোন হুকুম শুনলে আমি পা চালিয়ে সরে যাই? প্রশ্নগুলো এ লেখার, তাফসীরকারদের নয়। তবে প্রতিটির গোড়ায় আছে তাঁদের লিখে রাখা কোনো অর্থ।"
+          },
+          {
+            "en": "The remedy can be small. Before the next recitation, name the thing that is already occupying you and put it down for a few minutes. Listen to a handful of verses whose meaning you have read beforehand. When a line touches something in your own life, stop there and do not hurry to the end. Then pray, and carry that line into your prostration. What this verse asks is simple: when the words arrive, let there be someone at home.",
+            "bn": "প্রতিকারটা ছোটই হতে পারে। পরের বার তেলাওয়াত শোনার আগে দেখে নিন কোন চিন্তা আপনাকে দখল করে আছে, তারপর কয়েক মিনিটের জন্য সেটা নামিয়ে রাখুন। অল্প কয়েকটি আয়াত শুনুন, যার অর্থ আগেই পড়ে নিয়েছেন। কোনো কথা নিজের জীবনের কোথাও ছুঁয়ে গেলে সেখানেই থামুন, শেষ করার তাড়া করবেন না। তারপর নামাযে দাঁড়ান, আর কথাটা সঙ্গে নিয়ে সিজদায় যান। এ আয়াতের চাওয়া সহজ: কথাগুলো যখন আসে, তখন ঘরে যেন কেউ থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "53:62": {
     "sections": [
       {
