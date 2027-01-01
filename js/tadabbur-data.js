@@ -73463,6 +73463,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Joined hearts are a gift no wealth can buy: thank Allah for the love you already have, do your part where it is broken, and ask Him for what only He can do.",
     "lessonBn": "মনের মিল এমন দান, যা কোনো সম্পদে কেনা যায় না। যে ভালোবাসা পেয়েছেন তার শোকর করুন, যেখানে ভেঙেছে সেখানে নিজের কাজটুকু করুন, আর যা শুধু আল্লাহই পারেন তা তাঁর কাছেই চান।"
+  },
+  "9:69": {
+    "reflectionEn": "Someone stood here before me, with more than I have: stronger arms, a fuller purse, a house louder with children. They used up their share of life, talked their way through what was serious, and left. The verse speaks to people doing the same again, one step behind, as if nobody had walked there first. Nothing in it says that having a share is wrong. The sorrow is in a share that was only used up, with nothing sent ahead. It is easy to read this and think of some other people. I would rather look at my own day. What did I do with my strength, my money, my talk? If someone followed my steps exactly, where would they arrive?",
+    "reflectionBn": "আমার আগেও এখানে কেউ দাঁড়িয়ে ছিল, আর তার ছিল আমার চেয়ে বেশি: গায়ে বেশি জোর, হাতে বেশি টাকা, সন্তানের কোলাহলে ভরা ঘর। জীবনের ভাগটুকু তারা খরচ করে ফেলল, গুরুতর বিষয় উড়িয়ে দিল গল্পে গল্পে, তারপর চলে গেল। আয়াতটি কথা বলছে এমন লোকদের সঙ্গে, যারা এক কদম পেছনে থেকে ঠিক সেই কাজই আবার করছে, যেন এ পথে আগে কেউ হাঁটেনি। ভাগ পাওয়াটা দোষের, এমন কথা এখানে নেই। আফসোস সেই ভাগের জন্য, যা শুধু ফুরিয়েই গেল, সামনের জন্য কিছু পাঠানো হলো না। এসব পড়ে অন্য কারও কথা ভাবা সহজ। আমি বরং নিজের দিনটার দিকে তাকাই। আমার শক্তি, টাকা আর কথা দিয়ে আজ কী করলাম? কেউ যদি হুবহু আমার পায়ের ছাপ ধরে হাঁটে, সে কোথায় গিয়ে পৌঁছাবে?",
+    "pointsEn": [
+      "Which part of my share of this life have I only used up, and which part have I sent ahead?",
+      "Whose way of living am I copying step by step, and did I ever choose it?",
+      "What serious matter do I keep turning into light talk, and what am I avoiding by doing so?",
+      "If my strength, savings and family were all doubled, what would that change about how I meet Allah?",
+      "What is one thing I enjoy every day that I could also use to please Allah, starting today?"
+    ],
+    "pointsBn": [
+      "জীবনে পাওয়া ভাগের কোন অংশটা আমি শুধু খরচ করে ফেলেছি, আর কোন অংশটা আখেরাতের জন্য পাঠিয়েছি?",
+      "কার জীবনযাপন আমি ধাপে ধাপে নকল করছি? আমি কি কখনো ভেবেচিন্তে সেটা বেছে নিয়েছিলাম?",
+      "কোন গুরুতর বিষয়কে আমি বারবার হালকা গল্প বানিয়ে ফেলি? তা করে আসলে কী এড়িয়ে যাচ্ছি?",
+      "আমার শক্তি, সঞ্চয় আর পরিবার যদি দ্বিগুণ হয়ে যেত, আল্লাহর সামনে দাঁড়ানোর বেলায় তাতে কী বদলাত?",
+      "রোজ উপভোগ করি এমন কোন জিনিসটা আজ থেকেই আল্লাহকে খুশি করার কাজেও লাগাতে পারি?"
+    ],
+    "lessonEn": "Look at whose steps you are following and where they led; then take your share of this life in a way that leaves something for the next.",
+    "lessonBn": "কার পায়ের ছাপ ধরে হাঁটছেন আর সে পথ কোথায় গিয়ে ঠেকেছে, দেখে নিন। তারপর দুনিয়ার ভাগটুকু এমনভাবে নিন, যাতে আখেরাতের জন্যও কিছু থাকে।"
   }
 };
 

@@ -7231,6 +7231,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:69": {
+    "sections": [
+      {
+        "h": {
+          "en": "Now the Hypocrites Are Addressed",
+          "bn": "এবার সরাসরি মুনাফিকদের উদ্দেশে"
+        },
+        "p": [
+          {
+            "en": "Ka-lladhina min qablikum: like those before you. In 9:67 and 9:68 the hypocrites were they: their portrait, then the verdict on it. Now someone is being spoken to. At-Tabari hears the sentence as part of what the Prophet ﷺ was told to say in 9:65, to those who had pleaded that they were only plunging and playing. Was it Allah, His verses and His Messenger you were mocking, like the nations before you who did as you have done, and whom Allah destroyed?",
+            "bn": "কাল্লাযীনা মিন কাবলিকুম: তোমাদের আগের লোকদের মতো। ৯:৬৭ ও ৯:৬৮ আয়াতে মুনাফিকরা ছিল 'তারা': আগে তাদের ছবি, তারপর তাদের পরিণতি। এবার কাউকে সামনে রেখে কথা বলা হচ্ছে। তাবারীর মতে, ৯:৬৫ আয়াতে নবী ﷺ-কে যা বলতে বলা হয়েছিল, এ বাক্য তারই অংশ। কথাটা তাদের উদ্দেশে, যারা অজুহাত দিয়েছিল যে তারা শুধু গল্পগুজব আর খেলা করছিল। তোমরা কি আল্লাহ, তাঁর আয়াত আর তাঁর রাসূলকে নিয়ে বিদ্রূপ করছিলে, তোমাদের আগের সেই জাতিগুলোর মতো, যারা তোমাদের মতোই কাজ করেছিল আর আল্লাহ যাদের ধ্বংস করেছেন?"
+          },
+          {
+            "en": "Who, then, is you? At-Tabari and the Muyassar say the hypocrites. Al-Baghawi, at the words you have enjoyed your portion, has both the disbelievers and the hypocrites. Ma'arif al-Qur'an records two explanations: on one the address is to the hypocrites, on the other it is to Muslims. The reports that Ibn Kathir and al-Qurtubi bring under the verse, which come further down this page, also carry the likeness to the Muslim community. The commentators leave these side by side, and so does this page.",
+            "bn": "তাহলে এই 'তোমরা' কারা? তাবারী ও মুয়াসসার বলেন, মুনাফিকরা। বাগাভী 'তোমরাও তোমাদের অংশ ভোগ করেছ' কথাটির জায়গায় কাফির ও মুনাফিক দুই দলকেই ধরেন। মাআরিফুল কুরআন দুটি ব্যাখ্যা উল্লেখ করে: একটিতে সম্বোধন মুনাফিকদের, অন্যটিতে মুসলমানদের। ইবন কাসীর ও কুরতুবী এ আয়াতের নিচে যেসব বর্ণনা আনেন, যা এ লেখার পরের দিকে আসছে, সেগুলোও মিলটাকে মুসলিম উম্মাহ পর্যন্ত নিয়ে যায়। তাফসীরকারেরা মতগুলো পাশাপাশি রেখে দিয়েছেন, এ লেখাও তা-ই করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Kaf Hangs On",
+          "bn": "'মতো' কথাটি কীসের সঙ্গে জোড়া"
+        },
+        "p": [
+          {
+            "en": "The verse opens with a single letter, ka, like, and no stated verb. Like them in what? Al-Qurtubi gives three answers. Az-Zajjaj ties the letter to the verse before: Allah promised the disbelievers the fire of Hell as He promised those before them. Others, under it is said, supply a verb: you did as those before you did, in enjoining wrong and forbidding right. A third view, also under it is said, supplies only a subject: you are like those before you.",
+            "bn": "আয়াত শুরু হয়েছে একটিমাত্র হরফ দিয়ে, 'কা', অর্থাৎ মতো, আর সঙ্গে কোনো ক্রিয়া বলা নেই। কোন দিক থেকে তাদের মতো? কুরতুবী তিনটি উত্তর দেন। যাজ্জাজ হরফটিকে জোড়েন আগের আয়াতের সঙ্গে: আল্লাহ কাফিরদের জাহান্নামের আগুনের ওয়াদা দিয়েছেন, যেমন ওয়াদা দিয়েছিলেন তাদের আগের লোকদের। 'বলা হয়েছে' বলে আনা দ্বিতীয় মতে একটি ক্রিয়া ধরে নিতে হয়: মন্দের আদেশ আর ভালো কাজে নিষেধ করার বেলায় তোমরা আগের লোকদের মতোই করেছ। একইভাবে আনা তৃতীয় মতে শুধু কর্তাটুকু ধরলেই চলে: তোমরা তোমাদের আগের লোকদের মতো।"
+          },
+          {
+            "en": "Each answer leans on a different neighbour. The first joins the verse to the promise in 9:68. The second joins it to the portrait in 9:67, where enjoining wrong and forbidding right are named. The third lets it stand as a statement of its own. Al-Baghawi's wording is close to the second but wider: you did as those before you did, in turning away from Allah's command. At-Tabari draws out the warning carried by the likeness: beware that there come down on you, of Allah's punishment, the like of what came down on them.",
+            "bn": "প্রতিটি উত্তর ভর দেয় আলাদা এক প্রতিবেশী আয়াতের উপর। প্রথমটি আয়াতকে জোড়ে ৯:৬৮ আয়াতের ওয়াদার সঙ্গে। দ্বিতীয়টি জোড়ে ৯:৬৭ আয়াতের ছবির সঙ্গে, যেখানে মন্দের আদেশ আর ভালো কাজে নিষেধের কথা আছে। তৃতীয়টিতে আয়াত দাঁড়ায় নিজের পায়ে। বাগাভীর কথা দ্বিতীয়টির কাছাকাছি, তবে আরও ব্যাপক: আল্লাহর আদেশ থেকে সরে গিয়ে তোমরা আগের লোকদের মতোই কাজ করেছ। এ মিলের ভেতরে যে সতর্কবার্তা আছে, তাবারী তা খুলে বলেন: সাবধান, আল্লাহর যে শাস্তি তাদের উপর নেমেছিল, তেমন শাস্তি যেন তোমাদের উপরও না নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stronger, Yet Not Shielded",
+          "bn": "শক্তি বেশি ছিল, তবু ঢাল হয়নি"
+        },
+        "p": [
+          {
+            "en": "Kanu ashadda minkum quwwatan: they were stronger than you in power, and had more wealth and children. At-Tabari explains the power as force in striking; al-Baghawi adds the means to defend oneself. At-Tabari makes this the reason for the warning: beware, for they were stronger than you. Al-Qurtubi finishes the thought: they were stronger, and still they had no way of lifting Allah's punishment from themselves. The argument runs from the greater to the lesser. If so much could not protect them, what is the smaller amount expected to do?",
+            "bn": "কানূ আশাদ্দা মিনকুম কুওয়াহ: শক্তিতে তারা ছিল তোমাদের চেয়ে প্রবল, ধনসম্পদ আর সন্তানও ছিল বেশি। তাবারী এ শক্তির ব্যাখ্যা করেন প্রবল আঘাত হানার ক্ষমতা দিয়ে। বাগাভী যোগ করেন আত্মরক্ষার সামর্থ্য। সতর্ক করার কারণ হিসেবে তাবারী এটাকেই দাঁড় করান: সাবধান হও, কারণ তারা তোমাদের চেয়েও শক্তিশালী ছিল। কুরতুবী কথাটা পূর্ণ করেন: তারা বেশি শক্তিশালী ছিল, তবু আল্লাহর শাস্তি নিজেদের উপর থেকে সরানোর কোনো উপায় তাদের ছিল না। যুক্তিটা বড় থেকে ছোটর দিকে নামে। অত কিছু যাদের বাঁচাতে পারেনি, তার চেয়ে কম কিছু দিয়ে তাহলে কী হবে?"
+          },
+          {
+            "en": "The Qur'an returns to this comparison in other places. 30:9 speaks of earlier people greater in power, who worked the earth and built it up more. 40:82 says what they used to earn did not avail them. 28:78 puts it to one rich man, who credited his wealth to his own knowledge: did he not know that Allah had destroyed before him generations greater in power and in what they amassed? Our verse gives no names. Those come in 9:70, which has its own reflection.",
+            "bn": "কুরআন এ তুলনায় ফিরে আসে আরও কয়েক জায়গায়। ৩০:৯ আয়াতে আছে আগের লোকদের কথা, যারা শক্তিতে ছিল প্রবল, জমি চাষ করেছিল আর তা আবাদ করেছিল আরও বেশি। ৪০:৮২ আয়াত বলে, তারা যা অর্জন করত, তা তাদের কোনো কাজে আসেনি। ২৮:৭৮ আয়াতে প্রশ্নটা একজন ধনী লোককে নিয়ে, যে বলত তার সম্পদ এসেছে নিজের জ্ঞানের জোরে: সে কি জানত না, তার আগে আল্লাহ এমন বহু প্রজন্মকে ধ্বংস করেছেন, যারা শক্তিতে আর সঞ্চয়ে তার চেয়ে এগিয়ে ছিল? আমাদের আয়াতে কারও নাম নেই। নামগুলো আসে ৯:৭০ আয়াতে, যার আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Share of What?",
+          "bn": "কীসের অংশ এই খালাক"
+        },
+        "p": [
+          {
+            "en": "Khalaq is explained as nasib, a portion. A portion of what is where the readings part. Al-Baghawi says of this world, spent in following desires; the Muyassar likewise speaks of passing pleasures. Al-Hasan, as at-Tabari and Ibn Kathir report, says it means their religion, and al-Qurtubi and Ibn Kathir bring the same word, religion, from Abu Hurayra (RA). Al-Qurtubi himself explains that they took benefit from their portion of religion as those before them had done. At-Tabari names both at once: their portion and lot of their world and their religion.",
+            "bn": "খালাক শব্দের ব্যাখ্যা করা হয় নাসীব দিয়ে, মানে অংশ বা ভাগ। কীসের ভাগ, মতভেদ শুরু হয় সেখানে। বাগাভী বলেন দুনিয়ার ভাগ, যা তারা খরচ করেছে প্রবৃত্তির পেছনে। মুয়াসসারও ক্ষণস্থায়ী ভোগের কথাই বলে। তাবারী ও ইবন কাসীরের বর্ণনায় হাসান বলেন, এর মানে তাদের দ্বীন। আবু হুরায়রা (রাঃ) থেকেও কুরতুবী ও ইবন কাসীর একই অর্থ আনেন: দ্বীন। কুরতুবীর নিজের ব্যাখ্যা, আগের লোকেরা যেমন করেছিল, এরাও তেমনি দ্বীনের ভাগ থেকে ফায়দা তুলেছে। তাবারী দুটোকেই একসঙ্গে ধরেন: দুনিয়া ও দ্বীন, দুই দিক থেকে পাওয়া তাদের অংশ।"
+          },
+          {
+            "en": "Each reading has its own sting. If the portion is the world, a person has spent it as though nothing came after it. If it is religion, then faith itself has been handled as something to get use out of. That is this page's way of putting it, not a commentator's. The same word stands in 2:200, about the one who prays only for this world and has no khalaq in the Hereafter; the reflection there tells who was meant. Here the portion was given, and it was used up.",
+            "bn": "দুই অর্থেরই আলাদা খোঁচা আছে। ভাগটা যদি দুনিয়া হয়, তবে মানুষ তা এমনভাবে খরচ করেছে, যেন এর পরে আর কিছু নেই। আর যদি দ্বীন হয়, তবে খোদ ঈমানকেই সে বানিয়েছে ফায়দা তোলার জিনিস। কথাটা এভাবে সাজানো এ লেখার নিজের, কোনো তাফসীরকারের নয়। একই শব্দ আছে ২:২০০ আয়াতে, সেই লোকের কথায়, যে শুধু দুনিয়া চেয়ে দোয়া করে আর আখেরাতে যার কোনো খালাক নেই; সেখানে কাদের কথা বলা হয়েছে, তা ওই আয়াতের আলোচনায় আছে। এখানে ভাগটা দেওয়া হয়েছিল, আর তা ফুরিয়ে ফেলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Steps, Then Yours",
+          "bn": "আগে তাদের পা, পরে তোমাদের"
+        },
+        "p": [
+          {
+            "en": "The verb istamta'a, to take enjoyment, comes three times in this one verse, and khalaq comes with it each time. They enjoyed their portion; you have enjoyed your portion; as those before you enjoyed their portion. None of the commentaries read here says why the line goes round like this. On this page's reading it works like footprints: theirs, then yours, then theirs again underneath yours. At-Tabari puts the sense in plain words: you hypocrites have travelled their road in taking enjoyment of your portion.",
+            "bn": "ইসতামতাআ, অর্থাৎ ভোগ করা, ক্রিয়াটি এই একটি আয়াতেই এসেছে তিনবার, আর প্রতিবার তার সঙ্গে আছে খালাক। তারা তাদের অংশ ভোগ করেছে; তোমরা তোমাদের অংশ ভোগ করেছ; যেমন তোমাদের আগের লোকেরা তাদের অংশ ভোগ করেছিল। বাক্যটি কেন এভাবে ঘুরে আসে, এখানে পড়া কোনো তাফসীর তা বলে না। এ লেখার চোখে ব্যাপারটা পায়ের ছাপের মতো: আগে তাদের ছাপ, তারপর তোমাদের, আর তোমাদের ছাপের নিচে আবার তাদেরই ছাপ। তাবারী সোজা কথায় বলেন: হে মুনাফিকরা, নিজেদের অংশ ভোগ করার বেলায় তোমরা তাদের পথেই চলেছ।"
+          },
+          {
+            "en": "Is enjoyment itself the fault, then? At-Tabari's wording places it elsewhere: they were content with that portion in this world as a substitute for their portion in the Hereafter. Al-Baghawi says the same, content with it in exchange for the Hereafter. The Qur'an can also speak kindly of a share. In 28:77 Qarun's people tell him to seek the home of the Hereafter through what Allah has given him, and not to forget his share of this world. How as-Sa'di describes a believer's enjoyment is told in the reflection on 9:70.",
+            "bn": "তাহলে কি ভোগ করাটাই দোষ? তাবারীর কথায় দোষটা অন্য জায়গায়: আখেরাতের অংশের বদলে দুনিয়ার ওই অংশটুকু নিয়েই তারা সন্তুষ্ট ছিল। বাগাভীও তা-ই বলেন, আখেরাতের বিনিময়ে তারা এতেই খুশি ছিল। দুনিয়ার অংশ নিয়ে কুরআন কোমল সুরেও কথা বলে। ২৮:৭৭ আয়াতে কারূনকে তার জাতির লোকেরা বলে, আল্লাহ যা দিয়েছেন তা দিয়ে আখেরাতের ঘর খোঁজো, আর দুনিয়ায় নিজের অংশটুকুও ভুলে যেয়ো না। মু'মিনের ভোগ কেমন হয়, সা'দীর সেই বর্ণনা আছে ৯:৭০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wading Where They Waded",
+          "bn": "যে পানিতে তারা নেমেছিল"
+        },
+        "p": [
+          {
+            "en": "Wa-khudtum ka-lladhi khadu: and you plunged as they plunged. Al-Qurtubi goes back to the water inside the word. Khudtu al-ma' is I waded into the water, and a makhada is the place where people cross it, on foot or mounted. From there it passes to speech: people wade into talk when they go into it together. In 9:65 the accused chose this verb for their own excuse, we were only plunging and playing. Four verses later it is handed back to them as part of the charge.",
+            "bn": "ওয়া খুদতুম কাল্লাযী খাদূ: আর তোমরাও ডুবেছ, যেমন তারা ডুবেছিল। শব্দটির ভেতরে যে পানির ছবি আছে, কুরতুবী সেখানে ফিরে যান। খুদতুল মা মানে আমি পানিতে নেমে হাঁটলাম, আর মাখাদা হলো সেই জায়গা, যেখান দিয়ে মানুষ হেঁটে বা সওয়ার হয়ে পানি পার হয়। সেখান থেকে শব্দটা আসে কথাবার্তায়: সবাই মিলে কোনো আলাপে ঢুকে পড়া। ৯:৬৫ আয়াতে অভিযুক্তরা নিজেদের অজুহাতে এ ক্রিয়াটিই বেছে নিয়েছিল: আমরা তো শুধু গল্পগুজব আর খেলা করছিলাম। চারটি আয়াত পরে সেই শব্দই তাদের কাছে ফিরে আসে অভিযোগ হয়ে।"
+          },
+          {
+            "en": "Into what did they wade? At-Tabari says into lies and falsehood about Allah. Al-Baghawi lists more: falsehood, lying about Allah, denying His messengers and mocking the believers. Al-Qurtubi's first reading is milder on the surface: you plunged into the means of this world with amusement and play. His second, under it is said, is the matter of Muhammad ﷺ, met with denial. So the word can hold a loud lie, and it can also hold a life that never stops playing long enough to listen.",
+            "bn": "তারা কীসে নেমেছিল? তাবারী বলেন, আল্লাহ সম্পর্কে মিথ্যা আর বাতিল কথায়। বাগাভীর তালিকা আরও লম্বা: বাতিল, আল্লাহর নামে মিথ্যা, তাঁর রাসূলদের অস্বীকার আর মু'মিনদের নিয়ে বিদ্রূপ। কুরতুবীর প্রথম অর্থ উপর থেকে দেখলে কিছুটা হালকা: তোমরা দুনিয়ার উপায়-উপকরণে ডুবেছ আমোদ আর খেলা নিয়ে। 'বলা হয়েছে' বলে আনা তাঁর দ্বিতীয় অর্থ হলো মুহাম্মাদ ﷺ-এর ব্যাপার, তাঁকে মিথ্যাবাদী বলা। শব্দটিতে তাই গলা উঁচু করে বলা মিথ্যাও ধরে, আবার সেই জীবনও ধরে, যার খেলা কখনো এতটুকু থামে না যে একটু কান পেতে শুনবে।"
+          },
+          {
+            "en": "A small point of grammar leaves two pictures open. Alladhi is singular in form. Al-Baghawi first takes the phrase as like their plunging, so that the act is compared. Then, under it is said, he gives like those who plunged, so that the people are compared, since alladhi can stand for one or for many. His example is 2:17, which opens with one who kindled a fire and goes on to say that Allah took away their light. Al-Qurtubi also says the word serves for singular and plural.",
+            "bn": "ব্যাকরণের ছোট একটা কথা এখানে দুটি ছবি খোলা রাখে। আল্লাযী শব্দটি দেখতে একবচন। বাগাভী প্রথমে অর্থ করেন, তাদের ডুবে যাওয়ার মতো; তখন তুলনা হয় কাজের সঙ্গে। এরপর 'বলা হয়েছে' বলে আনেন, যারা ডুবেছিল তাদের মতো; তখন তুলনা হয় মানুষের সঙ্গে, কারণ আল্লাযী একজনের জন্যও আসে, অনেকের জন্যও। তাঁর উদাহরণ ২:১৭ আয়াত। সেখানে কথা শুরু হয় একজনকে দিয়ে, যে আগুন জ্বালাল, তারপর বলা হয় আল্লাহ 'তাদের' আলো নিয়ে গেলেন। কুরতুবীও বলেন, শব্দটি একবচন ও বহুবচন দুই অর্থেই চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Down to the Lizard's Hole",
+          "bn": "গুইসাপের গর্ত পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Under this verse al-Baghawi narrates, through al-Bukhari, a hadith of Abu Sa'id al-Khudri (RA). It stands in Sahih al-Bukhari (7320), in the published English: The Prophet (ﷺ) said, \"You will follow the ways of those nations who were before you, span by span and cubit by cubit (i.e., inch by inch) so much so that even if they entered a hole of a mastigure, you would follow them.\" We said, \"O Allah's Messenger (ﷺ)! (Do you mean) the Jews and the Christians?\" He said, \"Whom else?\" A mastigure is a kind of lizard.",
+            "bn": "এ আয়াতের নিচে বাগাভী বুখারীর সূত্রে আবু সাঈদ খুদরী (রাঃ)-এর একটি হাদীস বর্ণনা করেন। সহীহ বুখারীতে (৭৩২০) আছে, নবী ﷺ বলেছেন: \"তোমরা অবশ্যই তোমাদের আগের লোকদের পথ অনুসরণ করবে, বিঘত বিঘত করে আর হাত হাত করে, এমনকি তারা যদি গুইসাপের গর্তে ঢুকে থাকে, তোমরাও তাদের পেছনে যাবে।\" আমরা বললাম, \"হে আল্লাহর রাসূল, ইহুদি ও খ্রিষ্টানরা?\" তিনি বললেন, \"তবে আর কারা?\" (আমাদের অনুবাদ) হাদীসের 'দব্ব' এক ধরনের সরীসৃপ, বাংলায় যাকে সাধারণত গুইসাপ বলা হয়।"
+          },
+          {
+            "en": "A close narration from Abu Hurayra (RA) is also in al-Bukhari (7319). In it the warning is tied to the time before the Hour, and the people asked about are the Persians and the Byzantines. At-Tabari relays from Ibn Abbas (RA), on this verse and without grading the chain, a saying that reads like a proverb: \"How like tonight is to last night!\" (our translation). These, he says, are the Children of Israel, and it is we who have been likened to them. Notice where he points: the likeness he hears is about us.",
+            "bn": "আবু হুরায়রা (রাঃ) থেকে কাছাকাছি আরেকটি বর্ণনাও বুখারীতে আছে (৭৩১৯)। সেখানে সতর্কবার্তাটি কিয়ামতের আগের সময়ের সঙ্গে জুড়ে আছে, আর প্রশ্ন করা হয় পারসিক ও রোমানদের কথা। এ আয়াতে তাবারী ইবন আব্বাস (রাঃ) থেকে প্রবাদের মতো একটি কথা আনেন, তবে সনদের মান বলেন না: \"আজকের রাত গত রাতের কতই না মতো!\" (আমাদের অনুবাদ) তিনি বলেন, এরা হলো বনী ইসরাঈল, আর তাদের সঙ্গে তুলনা করা হয়েছে আমাদেরই। আঙুলটা তিনি কোন দিকে তুলছেন, খেয়াল করুন: মিলটা তিনি শুনছেন আমাদের নিজেদের নিয়ে।"
+          },
+          {
+            "en": "So the hadith is a warning to those who hear it, not a description to hang on somebody else. It faults the follower for following, down a hole with nothing in it for him. Ma'arif al-Qur'an, which mentions a report of this kind, draws the duty from it: Muslim men and women should keep away from such ways themselves and help others do the same. Nothing in it permits contempt or harm towards any Jewish or Christian neighbour, or towards any other people. The one being examined is the one who copies.",
+            "bn": "হাদীসটি তাই শ্রোতার জন্য সতর্কবার্তা, অন্য কারও গায়ে ঝোলানোর বর্ণনা নয়। দোষ ধরা হচ্ছে অনুসারীর, যে পেছন পেছন এমন গর্তেও ঢোকে, যেখানে তার জন্য কিছুই নেই। মাআরিফুল কুরআন এ ধরনের একটি বর্ণনা এনে তা থেকে দায়িত্বটা বের করে: মুসলিম নারী-পুরুষ নিজেরা এসব পথ থেকে দূরে থাকবে, অন্যদেরও দূরে থাকতে সাহায্য করবে। কোনো ইহুদি বা খ্রিষ্টান প্রতিবেশীকে, কিংবা অন্য কোনো জাতিকে ঘৃণা বা ক্ষতি করার কোনো অনুমতি এখানে নেই। যাচাই হচ্ছে তার, যে নকল করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cheated in Their Own Bargain",
+          "bn": "নিজের সওদায় নিজেই ঠকা"
+        },
+        "p": [
+          {
+            "en": "Ula'ika habitat a'maluhum: those are the ones whose deeds have come to nothing, in this world and the Hereafter. At-Tabari takes those as the men who said we were only plunging and playing: their deeds went to waste, because they lay in what angers Allah. Al-Baghawi hears those before first, then the listener: as their deeds failed and they lost, so your deeds have failed and you have lost. Ibn Kathir says their efforts bring them no reward, being corrupt. Al-Qurtubi and the Muyassar say what was lost was their good deeds.",
+            "bn": "উলাইকা হাবিতাত আ'মালুহুম: এরাই তারা, দুনিয়া ও আখেরাতে যাদের আমল বরবাদ হয়ে গেছে। তাবারীর মতে 'এরা' হলো সেই লোকেরা, যারা বলেছিল আমরা শুধু গল্পগুজব আর খেলা করছিলাম। তাদের আমল বৃথা গেছে, কারণ তা ছিল আল্লাহর অসন্তুষ্টির কাজে। বাগাভী কথাটা আগে শোনেন আগের লোকদের নিয়ে, তারপর শ্রোতাদের নিয়ে: তাদের আমল যেমন নষ্ট হয়েছে আর তারা লোকসানে পড়েছে, তোমাদেরও তেমনি। ইবন কাসীর বলেন, তাদের চেষ্টা নষ্ট ছিল বলে তাতে কোনো সওয়াব নেই। কুরতুবী ও মুয়াসসারের মতে, যা হারিয়েছে তা তাদের নেক আমল।"
+          },
+          {
+            "en": "The last word is al-khasirun, the losers, and at-Tabari explains it from the market. They are the ones cheated in their deal, because they sold the bliss of the Hereafter for their khalaq of this world, which is small and slight. The Muyassar describes the same sale. That brings the portion back one final time. It was real, and it was theirs; the loss lay in what they let go to keep it. No one else cheated them in this bargain. They set the price themselves.",
+            "bn": "শেষ শব্দ আল-খাসিরূন, অর্থাৎ ক্ষতিগ্রস্ত। তাবারী এর ব্যাখ্যা আনেন বাজার থেকে। এরা নিজেদের সওদায় ঠকেছে, কারণ আখেরাতের নিয়ামত বেচে দিয়েছে দুনিয়ার খালাকের বদলে, যা অল্প আর তুচ্ছ। মুয়াসসারও একই বেচাকেনার কথা বলে। এভাবে সেই ভাগের কথা শেষবারের মতো ফিরে আসে। ভাগটা সত্যি ছিল, তাদেরই ছিল। লোকসান হলো সেটা ধরে রাখতে গিয়ে যা ছেড়ে দিল তাতে। এ সওদায় অন্য কেউ তাদের ঠকায়নি, দামটা ঠিক করেছিল তারা নিজেরাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Footprints Are Under Mine",
+          "bn": "আমার পায়ের নিচে কার ছাপ"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verse describes hypocrites of the Prophet's time ﷺ and nations that had already perished. It licenses nothing against any living person or community, and it gives nobody the right to call a neighbour a hypocrite or to declare someone else's deeds void. Nor does it say that every hardship is a punishment, or that wealth and children are a bad sign. Allah knows what is in hearts and what He accepts. What the verse leaves to us is the comparison, and each of us can make it only at home.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর সময়ের মুনাফিকদের আর অনেক আগে ধ্বংস হয়ে যাওয়া জাতিগুলোর বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। প্রতিবেশীকে মুনাফিক বলার, কিংবা কারও আমল বরবাদ বলে ঘোষণা করার অধিকারও কাউকে দেয় না। প্রতিটি কষ্টই শাস্তি, অথবা ধনসম্পদ আর সন্তান খারাপ লক্ষণ, এমন কথাও এখানে নেই। অন্তরে কী আছে আর তিনি কী কবুল করেন, তা আল্লাহই জানেন। আয়াত আমাদের হাতে রেখে যায় শুধু মিলিয়ে দেখার কাজটুকু, আর তা প্রত্যেকে করতে পারে কেবল নিজের ঘরে।"
+          },
+          {
+            "en": "So make it there. Take one thing from your portion, an hour, a salary, a skill, and ask what it has been exchanged for this month. Take one conversation you waded into because everyone else had, and ask whether you would have entered it alone. Steps are followed a span at a time, and they can be left the same way. The next verses name the old nations and then, in 9:71, turn to the believing men and women, who walk together as well, but towards prayer, zakah and obedience.",
+            "bn": "তাহলে সেখানেই মিলিয়ে দেখুন। নিজের ভাগ থেকে একটা জিনিস নিন, একটা ঘণ্টা, এক মাসের বেতন কিংবা কোনো দক্ষতা। এ মাসে সেটা কীসের বদলে গেল? এমন একটা আলাপের কথা ভাবুন, যাতে নেমেছিলেন সবাই নেমেছিল বলে। একা হলে কি নামতেন? মানুষ অন্যের পথে যায় এক বিঘত এক বিঘত করে, ফিরেও আসা যায় সেভাবেই। পরের আয়াত পুরোনো জাতিগুলোর নাম বলে, তারপর ৯:৭১ আয়াত ফেরে মু'মিন নারী-পুরুষের দিকে। তারাও একসঙ্গে হাঁটে, তবে সালাত, যাকাত আর আনুগত্যের দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "9:70": {
     "sections": [
       {
