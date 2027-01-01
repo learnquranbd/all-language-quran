@@ -77941,6 +77941,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are given simple words for asking forgiveness, say them as they were given and mean them. A clever substitute asks for nothing.",
     "lessonBn": "ক্ষমা চাওয়ার সহজ কথা হাতে তুলে দেওয়া হলে সেটাই বলুন, মন থেকে বলুন। চালাকি করে বদলে দেওয়া কথায় কিছুই চাওয়া হয় না।"
+  },
+  "27:59": {
+    "reflectionEn": "The stories of ruined peoples have just ended, and the first word spoken after them is praise. Not relief, not scorn, but: praise belongs to Allah. Then comes peace, sent to the servants He chose. Only after praise and peace does the question arrive: is Allah better, or the things they set beside Him? Nobody needs help with the answer, and that is what makes it uncomfortable. I know who is better. Yet I can know it and still give my first thought of the day, my deepest worry or my warmest thanks to something else. The order of this verse teaches me as well. Before I argue for what I believe, have I thanked Allah? Have I wished anyone peace?",
+    "reflectionBn": "ধ্বংস হয়ে যাওয়া জাতিগুলোর কাহিনি এইমাত্র শেষ হলো, আর তার পরের প্রথম কথাটাই প্রশংসা। হাঁফ ছাড়া নয়, বিদ্রূপও নয়, বরং: সব প্রশংসা আল্লাহর। তারপর সালাম, তাঁর বাছাই করা বান্দাদের প্রতি। প্রশংসা আর সালামের পরেই কেবল প্রশ্নটা আসে: আল্লাহ ভালো, নাকি তারা যাদের তাঁর পাশে বসায়? উত্তরটা কাউকে বলে দিতে হয় না, আর অস্বস্তিটা সেখানেই। কে ভালো, আমি জানি। তবু জেনেশুনেও দিনের প্রথম ভাবনা, মনের গভীরতম দুশ্চিন্তা কিংবা সবচেয়ে আন্তরিক কৃতজ্ঞতা আমি অন্য কিছুকে দিয়ে ফেলতে পারি। আয়াতের সাজানোটাও আমাকে শেখায়। নিজের বিশ্বাসের পক্ষে কথা বলার আগে আমি কি আল্লাহর শোকর করেছি? কারও জন্য শান্তি চেয়েছি?",
+    "pointsEn": [
+      "When a hard story ends well for me, is praise of Allah the first thing I say, or something I remember later?",
+      "If someone watched my week, what would they say I treat as better than Allah?",
+      "When did I last ask Allah's peace for the prophets and the righteous, slowly enough to mean it?",
+      "Do I begin my difficult conversations with praise and peace, or go straight to the point I want to win?",
+      "When I hear of people brought down, does my heart turn to gratitude and humility, or to satisfaction?"
+    ],
+    "pointsBn": [
+      "কোনো কঠিন সময় ভালোয় ভালোয় পার হলে আমার মুখে প্রথমেই কি আল্লাহর প্রশংসা আসে, নাকি অনেক পরে মনে পড়ে?",
+      "কেউ যদি আমার একটা সপ্তাহ খেয়াল করে দেখত, সে কী বলত? কোন জিনিসকে আমি আল্লাহর চেয়ে বড় করে দেখি?",
+      "নবীগণ আর নেক বান্দাদের জন্য শেষ কবে এমন ধীরেসুস্থে সালাম চেয়েছি যে কথাটা মন থেকে এসেছে?",
+      "কঠিন আলাপগুলো আমি কি প্রশংসা আর সালাম দিয়ে শুরু করি, নাকি যে কথায় জিততে চাই সোজা সেখানে চলে যাই?",
+      "কারও পতনের কথা শুনলে আমার মন কি কৃতজ্ঞতা আর বিনয়ের দিকে ফেরে, নাকি তৃপ্তির দিকে?"
+    ],
+    "lessonEn": "Let praise of Allah and peace upon His servants come before your arguments, and let your own days answer the question of who is better.",
+    "lessonBn": "তর্কের আগে আসুক আল্লাহর প্রশংসা আর তাঁর বান্দাদের প্রতি সালাম। আর কে ভালো, সে প্রশ্নের উত্তর দিক আপনার নিজের দিনগুলো।"
   }
 };
 

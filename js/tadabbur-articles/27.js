@@ -5955,6 +5955,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Storytelling Stops",
+          "bn": "কাহিনি যেখানে থামে"
+        },
+        "p": [
+          {
+            "en": "Quli l-hamdu lillah: say, praise belongs to Allah. The verse is twelve words in Arabic, and it arrives just after the last ruin in the surah's stories. From 27:45 the surah has told of Thamud and then of the people of Lut (AS), and 27:58 closes with an evil rain on those who had been warned. Now a command begins, in three parts: praise Allah, send peace on the servants He chose, and put a question about Him and what people set beside Him.",
+            "bn": "কুলিল হামদু লিল্লাহ: বলুন, সব প্রশংসা আল্লাহর। আরবিতে আয়াতটিতে বারোটি শব্দ, আর এটি আসে সূরার কাহিনিগুলোর শেষ ধ্বংসের ঠিক পরে। ২৭:৪৫ থেকে সূরা শুনিয়েছে সামূদ জাতির কথা, তারপর লূত (আঃ)-এর জাতির কথা। ২৭:৫৮ শেষ হয় যাদের সতর্ক করা হয়েছিল তাদের উপর নেমে আসা মন্দ এক বৃষ্টিতে। এবার শুরু হয় আদেশ। তার তিনটি অংশ: আল্লাহর প্রশংসা করা, তাঁর বাছাই করা বান্দাদের প্রতি সালাম পাঠানো, আর আল্লাহ ও মানুষ যা তাঁর পাশে দাঁড় করায় তা নিয়ে একটি প্রশ্ন তোলা।"
+          },
+          {
+            "en": "Ibn Kathir looks back from here. Allah has mentioned the rescue, help and support He gave His friends, and the disgrace and defeat that came upon His enemies; so He commands His Messenger ﷺ, and those who follow him, to praise Him for all His acts and to greet His chosen servants. At-Tabari also looks ahead: after this question, he says, Allah begins to count out His favours to these people and to show them how little they have thanked Him. The reflections on 27:60, 27:61, 27:62 and 27:64 follow that count.",
+            "bn": "ইবন কাসীর এখান থেকে পেছনে তাকান। আল্লাহ তাঁর প্রিয় বান্দাদের যে মুক্তি, সাহায্য ও শক্তি দিয়েছেন তা বলেছেন। তাঁর শত্রুদের উপর যে লাঞ্ছনা আর পরাজয় নেমেছে তা-ও বলেছেন। তাই তিনি তাঁর রাসূল ﷺ-কে, আর যারা তাঁকে অনুসরণ করে তাদের, আদেশ দেন আল্লাহর সব কাজের জন্য প্রশংসা করতে এবং তাঁর বাছাই করা বান্দাদের সালাম জানাতে। তাবারী সামনেও তাকান। তাঁর কথায়, এ প্রশ্নের পর আল্লাহ এদের উপর নিজের নিয়ামতগুলো একে একে গুনতে শুরু করেন, আর দেখিয়ে দেন তারা কত কম শোকর করেছে। সেই গণনা ধরে এগিয়েছে ২৭:৬০, ২৭:৬১, ২৭:৬২ ও ২৭:৬৪ আয়াতের আলোচনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to Lut, or to Muhammad?",
+          "bn": "কাকে বলা হলো: বলুন?"
+        },
+        "p": [
+          {
+            "en": "Who is being told to speak? Al-Qurtubi opens with a view that al-Farra' relays from the scholars of the Qur'an's meanings: it was said to Lut (AS), say, praise belongs to Allah for their destruction. On that reading the story is not quite over: the rescued prophet gives thanks. Ma'arif al-Qur'an has a softer form of this: most commentators take the sentence as addressed to the Prophet ﷺ, while some feel that it is also addressed to Lut (AS).",
+            "bn": "কাকে বলতে বলা হচ্ছে? কুরতুবী শুরু করেন এমন এক মত দিয়ে, যা ফাররা কুরআনের অর্থ নিয়ে কাজ করা আলেমদের থেকে বর্ণনা করেন: কথাটি বলা হয়েছিল লূত (আঃ)-কে, বলুন, তাদের ধ্বংসের জন্য সব প্রশংসা আল্লাহর। এভাবে পড়লে কাহিনি তখনো পুরো শেষ হয়নি, উদ্ধার পাওয়া নবী শোকর করছেন। মাআরিফুল কুরআনে এর নরম এক রূপ আছে: বেশির ভাগ তাফসীরকার বাক্যটিকে নবী ﷺ-এর প্রতি সম্বোধন ধরেন। তবে কারও কারও মনে হয়েছে, কথাটি লূত (আঃ)-কেও বলা।"
+          },
+          {
+            "en": "Al-Qurtubi then reports that a group of scholars differed with al-Farra' and took the words as spoken to our Prophet Muhammad ﷺ. An-Nahhas calls this the more fitting view and gives a rule for it: the Qur'an was sent down to the Prophet ﷺ, so everything in it addresses him, except where the meaning can only be sound for someone else. At-Tabari, al-Baghawi, Ibn Kathir and al-Muyassar all read the command as his, and none of them mentions the other view here.",
+            "bn": "এরপর কুরতুবী জানান, একদল আলেম ফাররার সঙ্গে একমত হননি। তাঁদের মতে কথাটি বলা হয়েছে আমাদের নবী মুহাম্মাদ ﷺ-কে। নাহহাস এ মতকেই বেশি মানানসই বলেন, আর তার পক্ষে একটি নিয়ম দেন: কুরআন নাযিল হয়েছে নবী ﷺ-এর উপর, তাই এর সব কথাতেই সম্বোধন তাঁকে, শুধু সেখানে নয় যেখানে অর্থটা অন্য কারও বেলাতেই কেবল ঠিক হয়। তাবারী, বাগাভী, ইবন কাসীর ও মুয়াসসার সবাই আদেশটিকে তাঁর প্রতিই ধরেন, অন্য মতটির কথা এখানে কেউ তোলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks for Which Mercy?",
+          "bn": "কোন অনুগ্রহের শোকর?"
+        },
+        "p": [
+          {
+            "en": "Praise for what? Al-Baghawi gives first the destruction of the disbelievers of past nations, then, under 'it is said', all of Allah's blessings. For at-Tabari it is for Allah's favour to us and for the guidance He enabled us to reach. Ibn Kathir makes it wider still: for blessings on His servants that cannot be counted, and for His own lofty attributes and most beautiful names. Ma'arif al-Qur'an ties it to the stories in another way, as gratitude that the Prophet's followers have been exempted from such punishment in this world.",
+            "bn": "প্রশংসা কিসের জন্য? বাগাভী প্রথমে বলেন আগের জাতিগুলোর কাফিরদের ধ্বংসের কথা, তারপর 'বলা হয়' বলে আনেন আল্লাহর সব নিয়ামতের কথা। তাবারীর কাছে এ প্রশংসা আমাদের উপর আল্লাহর নিয়ামতের জন্য, আর যে হেদায়াতের তাওফীক তিনি আমাদের দিয়েছেন তার জন্য। ইবন কাসীর পরিধিটা আরও বাড়ান: বান্দাদের উপর তাঁর অগণিত নিয়ামতের জন্য, আর তাঁর সুউচ্চ গুণাবলি ও সুন্দরতম নামসমূহের জন্য। মাআরিফুল কুরআন কাহিনির সঙ্গে যোগটা দেখায় অন্যভাবে: নবী ﷺ-এর অনুসারীদের দুনিয়ায় এমন শাস্তি থেকে রেহাই দেওয়া হয়েছে, এ তারই শোকর।"
+          },
+          {
+            "en": "As-Sa'di holds the two sides together. Allah deserves complete praise for the perfection of His attributes, for His kindness and gifts, and for His justice and wisdom in punishing those who denied and did wrong. What is praised there is Allah's justice, not the sight of people suffering. The verse speaks of ancient peoples whose case Allah Himself judged, after warning them. It licenses nothing against any living person or community, and it gives nobody permission to enjoy another people's disaster or to name it a punishment.",
+            "bn": "সা'দী দুই দিককে একসঙ্গে ধরেন। আল্লাহ পূর্ণ প্রশংসার হকদার: তাঁর গুণাবলির পূর্ণতার জন্য, তাঁর অনুগ্রহ ও দানের জন্য, আর যারা অস্বীকার করেছে ও জুলুম করেছে তাদের শাস্তি দেওয়ায় তাঁর ইনসাফ ও হিকমতের জন্য। এখানে প্রশংসা আল্লাহর ইনসাফের, মানুষের কষ্ট দেখার নয়। আয়াতটি বলছে প্রাচীন কিছু জাতির কথা, যাদের সতর্ক করার পর আল্লাহ নিজে তাদের ফয়সালা করেছেন। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুই করার অনুমতি দেয় না। অন্য কোনো জাতির দুর্যোগে খুশি হওয়ার, কিংবা সেটাকে আযাব বলে দেওয়ার অনুমতিও কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Greeting and a Safety",
+          "bn": "সালাম, আবার নিরাপত্তাও"
+        },
+        "p": [
+          {
+            "en": "Wa-salamun 'ala 'ibadihi: and peace upon His servants. Ibn Kathir hears a greeting. As the Prophet ﷺ is told to praise Allah, so he is told to give salam to those Allah chose. As-Sa'di hears the same, and says what the greeting is for: it lifts up their mention and makes their rank known. He adds that it speaks of their safety too. They are safe from evil and from stain, and what they said about their Lord is safe from any fault or deficiency.",
+            "bn": "ওয়া সালামুন আলা ইবাদিহী: আর সালাম তাঁর বান্দাদের প্রতি। ইবন কাসীর এখানে সম্ভাষণ শোনেন। নবী ﷺ-কে যেমন আল্লাহর প্রশংসা করতে বলা হয়েছে, তেমনি বলা হয়েছে আল্লাহ যাদের বেছে নিয়েছেন তাদের সালাম জানাতে। সা'দীও তা-ই শোনেন, আর এ সালামের উদ্দেশ্যও বলেন: এতে তাঁদের আলোচনা উঁচু হয়, তাঁদের মর্যাদা সবার সামনে আসে। সঙ্গে তিনি বলেন, এতে তাঁদের নিরাপদ থাকার কথাও আছে। মন্দ আর কলুষ থেকে তাঁরা নিরাপদ। আর নিজেদের রব সম্পর্কে তাঁরা যা বলেছেন, তা-ও সব দোষ-ত্রুটি থেকে মুক্ত।"
+          },
+          {
+            "en": "At-Tabari begins from that second sense. Salam, he says, means security from Him: security from the punishment with which He punished the people of Lut (AS) and the people of Salih (AS). Al-Muyassar joins the two words as well, peace from Him and security. Heard this way, the phrase answers the verse just before it. There, something came down on those who were warned; here, something else rests on those who were chosen. In one hearing the Prophet ﷺ offers the peace, in the other Allah gives it.",
+            "bn": "তাবারী শুরুই করেন দ্বিতীয় অর্থটি থেকে। তাঁর কথায়, সালাম মানে আল্লাহর দেওয়া নিরাপত্তা: লূত (আঃ)-এর জাতি আর সালিহ (আঃ)-এর জাতিকে তিনি যে শাস্তি দিয়েছেন, তা থেকে নিরাপত্তা। মুয়াসসারও দুটি শব্দ পাশাপাশি রাখে, তাঁর পক্ষ থেকে সালাম ও নিরাপত্তা। এভাবে শুনলে কথাটি ঠিক আগের আয়াতের জবাব হয়ে ওঠে। সেখানে যাদের সতর্ক করা হয়েছিল তাদের উপর নেমেছিল একটা কিছু, আর এখানে যাদের বেছে নেওয়া হয়েছে তাদের উপর আছে অন্য কিছু। এক অর্থে সালাম জানাচ্ছেন নবী ﷺ, অন্য অর্থে তা দিচ্ছেন আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Circles of the Chosen",
+          "bn": "বাছাই করা কারা: চার মত"
+        },
+        "p": [
+          {
+            "en": "Alladhina stafa: those whom He chose. The first answer is the prophets. Al-Baghawi has it from Muqatil and Ibn Kathir from 'Abd ar-Rahman ibn Zayd ibn Aslam, and both point to the close of Surah as-Saffat, where peace is sent upon the messengers (37:181). Al-Qurtubi, glossing the verb itself, says He chose them for His message, and cites that verse too. Al-Muyassar says the same. The reflection on 37:182 follows that closing passage.",
+            "bn": "আল্লাযীনাস তাফা: যাদের তিনি বেছে নিয়েছেন। প্রথম উত্তর, তাঁরা নবীগণ। বাগাভী এ মত আনেন মুকাতিল থেকে, ইবন কাসীর আনেন আবদুর রহমান ইবন যায়দ ইবন আসলাম থেকে। দুজনেরই দলিল সূরা সাফফাতের শেষ অংশ, যেখানে রাসূলগণের প্রতি সালাম পাঠানো হয়েছে (৩৭:১৮১)। কুরতুবী ক্রিয়াটির অর্থ বলতে গিয়ে লেখেন, তিনি তাঁদের বেছে নিয়েছেন নিজের রিসালাতের জন্য। তিনিও ওই আয়াতটি আনেন। মুয়াসসারেও তা-ই আছে। ওই শেষ অংশের আলোচনা আছে ৩৭:১৮২ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The second answer is the Companions. At-Tabari explains the verse this way: those Allah selected for His Prophet ﷺ and made his companions and his helpers in the religion. He reports it from Ibn 'Abbas (RA) through Abu Malik. He also reports that al-Walid ibn Muslim asked 'Abdullah ibn al-Mubarak who the people in this verse are, and he answered with what Sufyan ath-Thawri had told him: they are the Companions of the Messenger of Allah ﷺ. Ibn Kathir adds as-Suddi to those who said so.",
+            "bn": "দ্বিতীয় উত্তর, তাঁরা সাহাবীগণ। তাবারী আয়াতটির ব্যাখ্যা এভাবেই করেন: আল্লাহ যাদের তাঁর নবী ﷺ-এর জন্য বাছাই করেছেন, আর বানিয়েছেন তাঁর সঙ্গী ও দ্বীনের কাজে তাঁর সাহায্যকারী। আবু মালিকের সূত্রে ইবন আব্বাস (রাঃ) থেকে তিনি এ কথা বর্ণনা করেন। তিনি আরও আনেন, ওয়ালীদ ইবন মুসলিম আবদুল্লাহ ইবনুল মুবারককে জিজ্ঞেস করলেন, এ আয়াতে এঁরা কারা? তিনি জবাব দিলেন সুফিয়ান সাওরীর কাছে শোনা কথা দিয়ে: তাঁরা রাসূলুল্লাহ ﷺ-এর সাহাবী। এ মতের লোকদের মধ্যে ইবন কাসীর সুদ্দীর নামও যোগ করেন।"
+          },
+          {
+            "en": "Two wider circles remain. Al-Baghawi gives al-Kalbi's view that they are the community of Muhammad ﷺ, and then, unnamed, that they are all the believers, those who came before and those who come after. As-Sa'di also leaves the circle open: the prophets, the messengers and the best of Allah's creation. Ibn Kathir sees no contradiction between the first two answers, for if the Companions are among the chosen, the prophets are so with all the more right. The words of 35:32 come close to ours, and its reflection asks who is meant there.",
+            "bn": "আরও বড় দুটি পরিধি বাকি। বাগাভী কালবীর মত আনেন যে তাঁরা মুহাম্মাদ ﷺ-এর উম্মত। তারপর কারও নাম না নিয়ে আনেন আরেক মত: তাঁরা সব মুমিন, যারা আগে এসেছেন আর যারা পরে আসবেন। সা'দীও পরিধিটা খোলা রাখেন: নবী, রাসূল আর সৃষ্টির মধ্যে আল্লাহর সেরা বান্দারা। প্রথম দুই উত্তরের মধ্যে ইবন কাসীর কোনো বিরোধ দেখেন না। সাহাবীগণ যদি বাছাই করা বান্দাদের মধ্যে পড়েন, তবে নবীগণ তো আরও বেশি করেই পড়েন। ৩৫:৩২ আয়াতের কথাও আমাদের আয়াতের খুব কাছাকাছি। সেখানে কাদের কথা বলা হয়েছে, তা আছে ওই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better, With No Rival",
+          "bn": "ভালো, অথচ তুলনা নেই"
+        },
+        "p": [
+          {
+            "en": "A-Allahu khayrun amma yushrikun: is Allah better, or what they associate? Better normally weighs two things that both have some good, and al-Qurtubi collects ways of reading it here. One is that khayr does not mean better than in this verse. It works as in a poet's line, may the worse of you two be ransom for the better (our translation), where the sense is: the one in whom the evil lies, for the one in whom the good lies. If it compared degrees, both men would hold some evil. So the question becomes: in which of these is there good at all?",
+            "bn": "আ-আল্লাহু খাইরুন আম্মা ইউশরিকূন: আল্লাহ ভালো, নাকি তারা যা শরীক করে? সাধারণত বেশি ভালো বলতে এমন দুটি জিনিসের তুলনা বোঝায়, যার দুটোতেই কিছু ভালো আছে। এখানে কথাটি কীভাবে পড়া যায়, কুরতুবী তার কয়েকটি পথ একত্র করেন। একটি হলো, এ আয়াতে খাইর মানে কারও চেয়ে ভালো নয়। এর ব্যবহার এক কবির চরণের মতো: তোমাদের দুজনের মন্দজন ভালোজনের জন্য কুরবান হোক (আমাদের অনুবাদ)। অর্থাৎ যার মধ্যে মন্দ, সে তার জন্য, যার মধ্যে ভালো। মাত্রার তুলনা হলে দুজনের মধ্যেই কিছু মন্দ ধরে নিতে হতো। প্রশ্নটা তাই দাঁড়ায়: এ দুইয়ের কোনটিতে আদৌ কোনো ভালো আছে?"
+          },
+          {
+            "en": "He passes on an example from Sibawayh: is happiness dearer to you, or misery? The one asking knows the answer. Other readings keep the comparison real. It may weigh outcomes, whether Allah's reward is better or the punishment for what you associate. Or it may meet the idolaters on their own ground, since they believed there was some good in worshipping idols. Yet another holds that the form is a question and the meaning a statement. Al-Qurtubi states the first reading outright and brings these later ones under 'it is said'. The reflection on 25:24 meets the same puzzle, and as-Sa'di's answer to it, in a verse about the Garden.",
+            "bn": "সীবাওয়াইহ থেকে তিনি একটি উদাহরণ আনেন: সুখ তোমার বেশি প্রিয়, নাকি দুঃখ? যিনি জিজ্ঞেস করছেন, উত্তর তাঁর জানা। অন্য কিছু পাঠে তুলনাটা সত্যিকারের তুলনাই থাকে। হতে পারে এখানে পরিণাম মাপা হচ্ছে: আল্লাহর সওয়াব ভালো, নাকি তোমরা যা শরীক করো তার শাস্তি? আবার হতে পারে মুশরিকদের সঙ্গে কথা হচ্ছে তাদের নিজেদের ধারণা ধরে, কারণ তারা মনে করত মূর্তিপূজায় কিছু ভালো আছে। আরেক মতে বাক্যের চেহারাটা প্রশ্নের, কিন্তু অর্থটা খবরের। কুরতুবী প্রথম পাঠটি সোজাসুজি বলেন, পরের এগুলো আনেন 'বলা হয়' বলে। ২৫:২৪ আয়াতে জান্নাতের প্রসঙ্গে এই একই প্রশ্ন ওঠে, সা'দীর জবাবসহ তার আলোচনা সেখানে আছে।"
+          },
+          {
+            "en": "Ibn Kathir calls the sentence a question of disapproval, aimed at worshipping other gods beside Allah. As-Sa'di says its answer is already settled and known, then states it: Allah is better than what they associate. Al-Qurtubi also relays, with no chain and no collector named, a report of what the Prophet ﷺ would say on reciting this verse; since it comes without either, its words are left out here. No commentary read here gives a graded hadith on the verse.",
+            "bn": "ইবন কাসীর পুরো বাক্যটিকে বলেন আপত্তির প্রশ্ন, আল্লাহর সঙ্গে অন্য উপাস্যের ইবাদতের বিরুদ্ধে। সা'দী বলেন, এর উত্তর আগেই স্থির ও জানা, তারপর নিজেই তা বলে দেন: তারা যা শরীক করে তার চেয়ে আল্লাহ ভালো। এ আয়াত পড়ে নবী ﷺ কী বলতেন, সে বিষয়েও কুরতুবী একটি বর্ণনা আনেন, তবে কোনো সনদ বা সংকলকের নাম দেন না। তাই তার কথাগুলো এখানে দেওয়া হলো না। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে মান উল্লেখ করা কোনো হাদীস আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Evidence They Had Just Heard",
+          "bn": "সদ্য শোনা প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "The last word is recited in two ways. Al-Qurtubi names Abu 'Amr, 'Asim and Ya'qub for yushrikun, what they associate, which reports about a people; the rest read tushrikun, what you associate, which speaks to their faces. Al-Baghawi says the second addresses the people of Makkah. At-Tabari words his explanation as direct speech: say to those of your people whose deeds We have made attractive to them, so that they wander blindly. That description comes from the opening of this same surah, 27:4, about those who do not believe in the Hereafter.",
+            "bn": "শেষ শব্দটি দুইভাবে পড়া হয়। কুরতুবী আবু আমর, আসিম ও ইয়াকূবের নাম দেন ইউশরিকূন পাঠের জন্য, তারা যা শরীক করে। এতে একদল মানুষের কথা জানানো হচ্ছে। বাকিরা পড়েন তুশরিকূন, তোমরা যা শরীক করো। এতে কথাটা সরাসরি তাদের মুখের উপর বলা। বাগাভী বলেন, দ্বিতীয় পাঠে সম্বোধন মক্কাবাসীকে। তাবারী তাঁর ব্যাখ্যা সাজান সরাসরি কথার ঢঙে: আপনার জাতির সেই লোকদের বলুন, যাদের কাজ আমি তাদের চোখে সুন্দর করে দিয়েছি, ফলে তারা দিশেহারা ঘুরছে। এ বর্ণনা এ সূরারই শুরুর দিকের, ২৭:৪ আয়াতের, যেখানে কথাটি আখিরাতে অবিশ্বাসীদের নিয়ে।"
+          },
+          {
+            "en": "Why ask it here? Because, al-Baghawi says, the proof has just been given. Allah rescued those who worshipped Him, while the idols were of no use to their worshippers when the punishment came down. At-Tabari argues the same way: is it Allah, who gave His friends the favours told in this surah and destroyed His enemies, or your idols, which bring no benefit and turn away no harm, even from themselves? This, he says, is not unclear to anyone with reason. So the question rests on what its hearers were just told.",
+            "bn": "প্রশ্নটা এখানেই কেন? বাগাভীর জবাব, কারণ প্রমাণ এইমাত্র দেওয়া হয়ে গেছে। যারা আল্লাহর ইবাদত করত তাদের তিনি বাঁচিয়েছেন, অথচ আযাব নামার সময় মূর্তিগুলো তাদের পূজারিদের কোনো কাজে আসেনি। তাবারীর যুক্তিও একই: ভালো কি আল্লাহ, যিনি তাঁর প্রিয় বান্দাদের এ সূরায় বলা নিয়ামতগুলো দিয়েছেন আর তাঁর শত্রুদের ধ্বংস করেছেন? নাকি তোমাদের মূর্তি, যা কোনো উপকার আনে না, কোনো ক্ষতি ঠেকায় না, নিজেদের উপর থেকেও না? তাঁর কথায়, যার বুদ্ধি আছে তার কাছে এটা অস্পষ্ট নয়। প্রশ্নটা তাই দাঁড়িয়ে আছে শ্রোতাদের সদ্য শোনা কথার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Manner Handed to Speakers",
+          "bn": "বক্তাদের শেখানো আদব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records one more reading, in which the verse is an opening. The Prophet ﷺ was told to recite these verses, which speak the proofs of Allah's oneness, power and wisdom, and to open with praise and with peace on the prophets and the chosen. There is a fine teaching in this, the passage goes on. It urges speakers to seek blessing in these two remembrances and to lean on them, so that what is said may be accepted, listened to, and given its place in the hearts of those who hear.",
+            "bn": "কুরতুবী আরও একটি পাঠ আনেন, যেখানে আয়াতটি এক সূচনা। এ আয়াতগুলো আল্লাহর একত্ব, ক্ষমতা ও হিকমতের প্রমাণ শোনায়। নবী ﷺ-কে বলা হয়েছে সেগুলো পড়ে শোনাতে, আর শুরু করতে আল্লাহর প্রশংসা দিয়ে, নবীগণ ও বাছাই করা বান্দাদের প্রতি সালাম দিয়ে। আলোচনাটি এগিয়ে বলে, এতে সুন্দর এক শিক্ষা আছে। এখানে বক্তাকে উৎসাহ দেওয়া হচ্ছে এই দুই জিকির থেকে বরকত নিতে, এ দুটির উপর ভর করতে। তাতে কথা কবুল হওয়ার আশা থাকে, শ্রোতারা কান দেয়, আর কথাটা তাদের অন্তরে জায়গা পায়।"
+          },
+          {
+            "en": "Scholars, preachers and those who give counsel inherited this manner, generation after generation, the passage says. Ma'arif al-Qur'an draws the same lesson: an address should start with praise of Allah and with blessings and peace on the prophets, which it calls the constant practice of the Prophet ﷺ and his Companions. A general narration, not attached to this verse, shows the first half of it. In Sahih Muslim (867), Jabir ibn 'Abdullah (RA) relates that in his sermon the Prophet ﷺ would praise Allah and extol Him before going on to what he had to say.",
+            "bn": "ওই আলোচনায় আছে, আলেম, খতিব আর নসিহতকারীরা প্রজন্মের পর প্রজন্ম এ আদব পেয়ে এসেছেন। মাআরিফুল কুরআনও একই শিক্ষা নেয়: বক্তব্য শুরু হবে আল্লাহর প্রশংসা দিয়ে, নবীগণের প্রতি দরূদ ও সালাম দিয়ে। একে সেখানে বলা হয়েছে নবী ﷺ ও তাঁর সাহাবীগণের সব সময়ের আমল। এর প্রথম অর্ধেক দেখা যায় একটি সাধারণ বর্ণনায়, যা এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ মুসলিমে (৮৬৭) জাবির ইবন আবদুল্লাহ (রাঃ) জানান, নবী ﷺ তাঁর খুতবায় আগে আল্লাহর প্রশংসা ও গুণগান করতেন, তারপর নিজের কথায় যেতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Make My Case",
+          "bn": "নিজের কথা তোলার আগে"
+        },
+        "p": [
+          {
+            "en": "A worshipper already sends a peace much like this one every day. The words of the tashahhud, quoted in the reflection on 33:44, ask peace for the Prophet ﷺ, for ourselves and for Allah's righteous servants. In the version at Sahih al-Bukhari (831), 'Abdullah (RA) reports the Prophet ﷺ adding that when we say them, they reach every righteous servant in the heaven and on the earth. That narration is about the prayer, not about 27:59. Still, whichever circle of the chosen one prefers, here is a greeting that leaves none of them out.",
+            "bn": "একজন নামাযী তো প্রতিদিনই এর খুব কাছাকাছি এক সালাম পাঠান। তাশাহহুদের কথাগুলো ৩৩:৪৪ আয়াতের আলোচনায় উদ্ধৃত আছে। সেখানে শান্তি চাওয়া হয় নবী ﷺ-এর জন্য, আমাদের নিজেদের জন্য, আর আল্লাহর নেক বান্দাদের জন্য। সহীহ বুখারীর (৮৩১) বর্ণনায় আবদুল্লাহ (রাঃ) জানান, নবী ﷺ আরও বলেছেন, আমরা এ কথা বললে তা আসমান ও যমীনের প্রত্যেক নেক বান্দার কাছে পৌঁছে যায়। বর্ণনাটি নামায নিয়ে, ২৭:৫৯ নিয়ে নয়। তবু বাছাই করা বান্দা বলতে যে পরিধিই কেউ ধরুন, এ সালাম থেকে তাঁদের কেউ বাদ পড়েন না।"
+          },
+          {
+            "en": "The praise has its own thread. The words al-hamdu lillah come three times in this surah: from Dawud and Sulayman (AS) over the knowledge they were given (27:15), here after the stories, and in its last verse (27:93). That leaves the question, and it need not stay with the people of Makkah. I can say easily that Allah is better. What do my hours say, and my fears, and the thing I turn to first when I am frightened? Praise, then peace, then an honest answer.",
+            "bn": "প্রশংসারও নিজস্ব একটা সুতো আছে। আলহামদু লিল্লাহ কথাটি এ সূরায় এসেছে তিনবার: জ্ঞান পেয়ে দাঊদ ও সুলাইমান (আঃ)-এর মুখে (২৭:১৫), কাহিনিগুলোর পরে এখানে, আর সূরার শেষ আয়াতে (২৭:৯৩)। বাকি থাকে প্রশ্নটা, আর তা শুধু মক্কাবাসীর জন্য রেখে দেওয়ার দরকার নেই। আল্লাহ ভালো, এ কথা মুখে বলা আমার জন্য সহজ। কিন্তু আমার সময়গুলো কী বলে? আমার ভয়গুলো? ভয় পেলে আমি প্রথম যার দিকে ছুটি, সে কী বলে? আগে প্রশংসা, তারপর সালাম, তারপর একটা সৎ উত্তর।"
+          }
+        ]
+      }
+    ]
+  },
   "27:60": {
     "sections": [
       {
