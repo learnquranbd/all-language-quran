@@ -2579,6 +2579,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:25": {
+    "sections": [
+      {
+        "h": {
+          "en": "Forgiven in Three Words",
+          "bn": "তিন শব্দে ক্ষমা"
+        },
+        "p": [
+          {
+            "en": "Fa-ghafarna lahu dhalik: so We forgave him that. The verse before ends with Dawud (AS) asking his Lord's forgiveness, falling down and turning back; the reflection on 38:24 follows that scene. This verse opens with the reply. A small fa, so, ties the two together, and as-Sa'di draws a lesson from the tie in his notes under 38:40. Allah made the forgiveness follow upon Dawud's asking and his prostration, he says, so asking forgiveness and worship, prayer especially, are among the things that wipe faults away.",
+            "bn": "ফাগাফারনা লাহু যালিক: তখন আমি তাকে তা ক্ষমা করে দিলাম। আগের আয়াত শেষ হয়েছে দাঊদ (আঃ)-এর ক্ষমা চাওয়া, লুটিয়ে পড়া আর ফিরে আসায়। সেই দৃশ্যের কথা আছে ৩৮:২৪ আয়াতের আলোচনায়। এ আয়াত শুরুই হয় জবাব দিয়ে। ছোট্ট একটি ফা, অর্থাৎ 'তখন', দুই আয়াতকে জুড়ে দেয়। ৩৮:৪০ আয়াতের নিচে সা'দী এই জোড়া থেকে একটি শিক্ষা বের করেন। তিনি বলেন, আল্লাহ এ ক্ষমা দিয়েছেন দাঊদের ইস্তিগফার আর সিজদার পরিণামে। তাই ইস্তিগফার ও ইবাদত, বিশেষ করে সালাত, গুনাহ মুছে দেওয়ার উপায়গুলোর মধ্যে পড়ে।"
+          },
+          {
+            "en": "The verse has nine Arabic words, and they fall into two parts. The first three say what was done: We forgave him that. In this form, ghafarna, the verb stands nowhere else in the Qur'an. The other six say what remains, and they carry inna and a lam for emphasis: and indeed, for him with Us is nearness and a good place of return. At-Tabari explains the first part as pardoning him and passing over it, so that he is not taken to account.",
+            "bn": "আয়াতে আরবি শব্দ নয়টি, আর তার দুটি ভাগ। প্রথম তিনটি বলে কী করা হলো: আমি তাকে তা ক্ষমা করে দিলাম। ঠিক এই রূপে, গাফারনা, ক্রিয়াটি কুরআনে আর কোথাও নেই। বাকি ছয়টি বলে কী রয়ে গেল, আর সেখানে জোর দিতে এসেছে ইন্না ও লাম: নিশ্চয়ই আমার কাছে তার জন্য আছে নৈকট্য আর উত্তম প্রত্যাবর্তনস্থল। প্রথম অংশের ব্যাখ্যায় তাবারী বলেন, আল্লাহ তাঁকে মাফ করলেন আর বিষয়টি এড়িয়ে গেলেন, যাতে এর জন্য তাঁকে পাকড়াও করা না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word the Verse Keeps Closed",
+          "bn": "যে শব্দ আয়াত খোলে না"
+        },
+        "p": [
+          {
+            "en": "Dhalika, that, points at something without naming it. The commentators gloss it briefly. Al-Baghawi says, that fault; Qatada, in at-Tabari, says, the fault; al-Qurtubi, his fault. As-Sa'di writes, what had come from him, and the Muyassar leaves the pronoun as it stands. These are their own words, and none of these short glosses says what the matter was.",
+            "bn": "যালিকা মানে 'তা'। শব্দটি কোনো কিছুর দিকে আঙুল তোলে, নাম বলে না। তাফসীরকারেরা এর অর্থ দেন দু-এক কথায়। বাগাভী বলেন, সেই গুনাহ। তাবারীর বর্ণনায় কাতাদা বলেন, গুনাহটি। কুরতুবী বলেন, তাঁর গুনাহ। সা'দী লেখেন, তাঁর কাছ থেকে যা প্রকাশ পেয়েছিল। আর মুয়াসসার সর্বনামটিকে যেমন আছে তেমনই রেখে দেয়। এগুলো তাঁদের নিজেদের কথা, আর এই ছোট ব্যাখ্যাগুলোর একটিও বলে না বিষয়টা কী ছিল।"
+          },
+          {
+            "en": "As-Sa'di then says why the silence is right. Allah did not mention it because there was no need to mention it, and to go into it is takalluf, loading oneself with what was never asked. The benefit, he says, is in what Allah did tell us: His gentleness towards Dawud, Dawud's repentance and turning back, and the fact that his standing rose. Ma'arif al-Qur'an keeps the same distance: whatever the matter was, it lay between him and his Lord. The stories told around this passage are weighed in the reflection on 38:24 and are not retold here.",
+            "bn": "এই নীরবতাই কেন ঠিক, সা'দী এরপর তা বলেন। আল্লাহ বিষয়টি উল্লেখ করেননি, কারণ উল্লেখের দরকার ছিল না। তা নিয়ে ঘাঁটতে যাওয়া তাকাল্লুফ, মানে যে ভার কেউ দেয়নি তা নিজের ঘাড়ে তুলে নেওয়া। তাঁর মতে, উপকার আছে আল্লাহ যা জানিয়েছেন তাতে: দাঊদের প্রতি তাঁর কোমলতা, দাঊদের তওবা ও ফিরে আসা, আর তাঁর মর্যাদা যে উঁচু হলো সেই কথা। মাআরিফুল কুরআনও একই দূরত্ব রাখে: বিষয়টা যা-ই হোক, তা ছিল তাঁর আর তাঁর রবের মধ্যে। এ অংশ ঘিরে চালু কাহিনিগুলোর বিচার আছে ৩৮:২৪ আয়াতের আলোচনায়, এখানে সেগুলো বলা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where a Reciter May Stop",
+          "bn": "তিলাওয়াতে কোথায় থামা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a question for the reciter: where does the first sentence end? Ibn al-Anbari says that fa-ghafarna lahu dhalika is complete, and the reader then begins afresh at wa inna lahu. Al-Qushayri allows a second way: stop after fa-ghafarna lahu, so We forgave him, and begin again at dhalika wa inna lahu. Read like that, dhalika no longer points to what was forgiven. It stands on its own, and its sense is given as: the matter is that.",
+            "bn": "কুরতুবী তিলাওয়াতকারীর জন্য একটি প্রশ্ন তুলে আনেন: প্রথম বাক্যটা শেষ হয় কোথায়? ইবনুল আম্বারী বলেন, ফাগাফারনা লাহু যালিকা পর্যন্ত কথা পূর্ণ, তারপর পাঠক নতুন করে শুরু করবে ওয়া ইন্না লাহু থেকে। কুশাইরী আরেকটি পথেরও অনুমতি দেন: ফাগাফারনা লাহু, 'তখন আমি তাকে ক্ষমা করে দিলাম', বলে থামা, তারপর যালিকা ওয়া ইন্না লাহু থেকে শুরু করা। এভাবে পড়লে যালিকা আর ক্ষমা করা বিষয়টির দিকে ইশারা করে না। সে একাই দাঁড়ায়, আর তার অর্থ দেওয়া হয়েছে এভাবে: ব্যাপারটা এ-ই।"
+          },
+          {
+            "en": "His parallel comes from this same surah, 38:55: hadha wa inna li-t-taghina, this, and indeed for the transgressors, where the pointing word stands alone and a new statement follows. On the first reading the pardon is tied to one matter. On the second it is left without an object: We forgave him, and no more is said. Both leave Dawud (AS) forgiven and honoured. The second, in our own view, draws the eye even further from the thing itself.",
+            "bn": "তাঁর উদাহরণটি এ সূরারই, ৩৮:৫৫ আয়াত থেকে: হাযা ওয়া ইন্না লিত্তাগীন, 'এ-ই, আর সীমালঙ্ঘনকারীদের জন্য তো আছে'। সেখানেও ইশারার শব্দটি একা দাঁড়ায়, পরে আসে নতুন কথা। প্রথম পাঠে ক্ষমা একটি নির্দিষ্ট বিষয়ের সঙ্গে বাঁধা। দ্বিতীয় পাঠে কী ক্ষমা করা হলো তার উল্লেখই থাকে না: আমি তাকে ক্ষমা করে দিলাম, ব্যস। দুই পাঠেই দাঊদ (আঃ) ক্ষমাপ্রাপ্ত ও সম্মানিত, তবে আমাদের চোখে দ্বিতীয়টি বিষয়টা থেকে নজর আরও দূরে সরিয়ে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Zulfa, Nearness With Him",
+          "bn": "যুলফা: তাঁর কাছে থাকা"
+        },
+        "p": [
+          {
+            "en": "Then comes zulfa. At-Tabari explains it as closeness to Us on the Day of Resurrection, and Ibn Kathir as a closeness by which Allah will bring him near on that Day. Al-Baghawi adds rank to closeness and sets both after the forgiveness. Al-Qurtubi has the same order from Muhammad ibn Ka'b and Muhammad ibn Qays, closeness after forgiveness, and from Mujahid, from Abdullah ibn Umar (RA): zulfa is drawing near to Allah on the Day of Resurrection. As-Sa'di says a high station and closeness to Us, without naming a time. None of these glosses describes how it will be.",
+            "bn": "এরপর আসে যুলফা। তাবারীর ব্যাখ্যায় এটি কিয়ামতের দিন আল্লাহর নৈকট্য। ইবন কাসীরের ব্যাখ্যায় এমন নৈকট্য, যা দিয়ে আল্লাহ সেদিন তাঁকে কাছে টেনে নেবেন। বাগাভী নৈকট্যের সঙ্গে মর্যাদাও যোগ করেন, আর দুটোকেই রাখেন ক্ষমার পরে। মুহাম্মাদ ইবন কা'ব ও মুহাম্মাদ ইবন কাইস থেকে কুরতুবীও একই ক্রম আনেন: ক্ষমার পর নৈকট্য। মুজাহিদের সূত্রে আবদুল্লাহ ইবন উমর (রাঃ) থেকে তিনি আনেন: যুলফা মানে কিয়ামতের দিন আল্লাহর কাছাকাছি হওয়া। সা'দী বলেন উঁচু মর্যাদা আর আল্লাহর নৈকট্য, কোনো সময়ের কথা বলেন না। সেটা কেমন হবে, এসব ব্যাখ্যার কোনোটিই তার বর্ণনা দেয় না।"
+          },
+          {
+            "en": "The word zulfa comes in this exact form four times in the Qur'an. In 39:3 people say they worship others only so that these may bring them near to Allah. In 34:37 the listeners are told that what brings them near is not wealth or children, but faith and good deeds. In 38:25 and 38:40 it is a gift, given to Dawud and then to Sulayman (AS). The comparison is ours: here nearness is given to one who asked forgiveness, fell down and turned back.",
+            "bn": "ঠিক এই রূপে যুলফা শব্দটি কুরআনে আছে ৪ বার। ৩৯:৩ আয়াতে একদল লোক বলে, তারা অন্যদের ইবাদত করে শুধু এজন্য যে এরা তাদের আল্লাহর কাছে পৌঁছে দেবে। ৩৪:৩৭ আয়াতে শ্রোতাদের বলা হয়, সম্পদ আর সন্তান নয়, ঈমান আর নেক আমলই কাছে আনে। আর ৩৮:২৫ ও ৩৮:৪০ আয়াতে এটি উপহার, প্রথমে দাঊদ, পরে সুলাইমান (আঃ)-এর জন্য। তুলনাটা আমাদের: এখানে নৈকট্য পেলেন এমন একজন, যিনি ক্ষমা চেয়েছেন, লুটিয়ে পড়েছেন, ফিরে এসেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Turning Leads",
+          "bn": "ফেরা যেখানে পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Wa husna ma'ab: and a good place of return. At-Tabari explains ma'ab as the place he goes back to on the Day of Resurrection, and relays two glosses, Qatada's good destination and as-Suddi's good place to turn to. Al-Baghawi and as-Sa'di also say return. Ibn Kathir says what it is: the high ranks in Paradise. Ma'ab shares its root with awwab, one who keeps turning back, which is how 38:17 praised Dawud (AS). The echo, our own observation, is that one who kept returning is given somewhere good to return to.",
+            "bn": "ওয়া হুসনা মাআব: আর উত্তম প্রত্যাবর্তনস্থল। তাবারী মাআবের অর্থ করেন, কিয়ামতের দিন তিনি যেখানে ফিরে যাবেন। সঙ্গে আনেন দুটি ব্যাখ্যা: কাতাদা বলেন উত্তম গন্তব্য, সুদ্দী বলেন ফেরার উত্তম জায়গা। বাগাভী ও সা'দীও ফেরার জায়গাই বলেন। সেটা কী, ইবন কাসীর তা জানান: জান্নাতের উঁচু উঁচু মর্যাদা। মাআব আর আওয়াব একই ধাতুর শব্দ। আওয়াব মানে যে বারবার ফিরে আসে, ৩৮:১৭ আয়াতে এ শব্দেই দাঊদ (আঃ)-এর প্রশংসা হয়েছে। যিনি বারবার ফিরতেন, তাঁকেই দেওয়া হলো ফেরার এক সুন্দর ঠিকানা। এই মিলটুকু আমাদের নিজেদের লক্ষ করা।"
+          },
+          {
+            "en": "Why was he given this? Ibn Kathir answers: for his repentance and for his complete justice in his kingdom. For the second he cites the sound hadith about the just and their pulpits of light, which the reflection on 38:26 quotes. He also relays a report about the just ruler; at-Tirmidhi (1329) grades it hasan gharib, so only its subject is named here. On his reading the honour rests on how Dawud turned to his Lord and on how he dealt with people.",
+            "bn": "কেন তাঁকে এটি দেওয়া হলো? ইবন কাসীরের জবাব: তাঁর তওবার জন্য, আর নিজের রাজত্বে তাঁর পরিপূর্ণ ইনসাফের জন্য। দ্বিতীয়টির পক্ষে তিনি আনেন ন্যায়পরায়ণদের নূরের মিম্বরের সহীহ হাদীসটি, যা ৩৮:২৬ আয়াতের আলোচনায় উদ্ধৃত আছে। ন্যায়পরায়ণ শাসককে নিয়ে আরেকটি বর্ণনাও তিনি আনেন। তিরমিযী (১৩২৯) সেটিকে বলেছেন হাসান গারীব, তাই এখানে শুধু বিষয়টুকু বলা হলো। তাঁর পাঠে সম্মানটা দাঁড়িয়ে আছে এর উপর যে দাঊদ রবের দিকে কীভাবে ফিরেছেন, আর মানুষের সঙ্গে কেমন আচরণ করেছেন।"
+          },
+          {
+            "en": "These last six words return unchanged in 38:40, for Sulayman (AS), where at-Tabari ties the nearness to his turning to Allah, his repentance and his obedience. A good return, husna ma'ab, is then promised to all the mindful in 38:49, and 38:55 speaks of its opposite, an evil return, for those who transgress. So the good return is held out to more than prophets. The nearness affirmed for Dawud and Sulayman (AS) is their honour, and nobody can announce it for himself.",
+            "bn": "শেষের এই ছয়টি শব্দ হুবহু ফিরে আসে ৩৮:৪০ আয়াতে, সুলাইমান (আঃ)-এর জন্য। সেখানে তাবারী নৈকট্যটাকে জোড়েন তাঁর আল্লাহমুখী হওয়া, তওবা আর আনুগত্যের সঙ্গে। তারপর ৩৮:৪৯ আয়াতে হুসনা মাআব, উত্তম প্রত্যাবর্তন, সব মুত্তাকীর জন্যই ঘোষণা করা হয়। ৩৮:৫৫ বলে এর উল্টোটা, সীমালঙ্ঘনকারীদের মন্দ প্রত্যাবর্তনের কথা। উত্তম প্রত্যাবর্তনের আশা শুধু নবীদের জন্য নয়। তবে দাঊদ ও সুলাইমান (আঃ)-এর যে নৈকট্যের কথা জানানো হলো, তা তাঁদের সম্মান। নিজের জন্য কেউ তা ঘোষণা করতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports of Long Weeping",
+          "bn": "দীর্ঘ কান্নার বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi write at length here about what came afterwards: years of tears, dry barley bread, days set aside for lament. They relay most of it from Wahb ibn Munabbih, 'Ata' al-Khurasani, al-Hasan and other later narrators. Some reports are raised to the Prophet ﷺ, among them one that al-Qurtubi gives from Abu Hurayra (RA) and one that both give through al-Awza'i. Neither commentator grades them, so only their subject, his weeping, is named here.",
+            "bn": "এরপর কী হলো, তা নিয়ে কুরতুবী ও বাগাভী এখানে অনেক কিছু লিখেছেন: বছরের পর বছর কান্না, যবের শুকনো রুটি, বিলাপের জন্য আলাদা করা দিন। এর বেশির ভাগ তাঁরা আনেন ওয়াহব ইবন মুনাব্বিহ, আতা আল-খুরাসানী, হাসান ও পরের যুগের অন্য বর্ণনাকারীদের থেকে। কিছু বর্ণনা নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। তার একটি কুরতুবী আনেন আবু হুরাইরা (রাঃ) থেকে, আরেকটি দুজনেই আনেন আওযাঈর মাধ্যমে। তাঁদের কেউ এগুলোর মান বলেননি, তাই এখানে শুধু বিষয়টুকু বলা হলো: তাঁর কান্না।"
+          },
+          {
+            "en": "The verse itself is quieter. It counts no days and shows no scene of grief. Between turned back in 38:24 and We forgave there is only the fa. Sorrow over a fault is no shame. But no one should conclude from such reports that His pardon waits until the weeping reaches a certain measure, or that a person whose eyes stay dry has been refused. That is our own reading of the verse's brevity.",
+            "bn": "আয়াতটি নিজে অনেক শান্ত। দিনের হিসাব নেই, শোকের কোনো দৃশ্যও নেই। ৩৮:২৪ আয়াতের 'ফিরে এল' আর 'আমি ক্ষমা করে দিলাম', মাঝখানে শুধু একটি ফা। দোষের জন্য কষ্ট পাওয়া লজ্জার কিছু নয়। কিন্তু এসব বর্ণনা থেকে কেউ যেন না ভাবেন, কান্না একটা নির্দিষ্ট মাপে না পৌঁছালে তাঁর ক্ষমা আটকে থাকে। যার চোখ শুকনো থাকে, তাকে ফিরিয়ে দেওয়া হয়েছে, এমনও নয়। আয়াতের সংক্ষিপ্ততা থেকে এটুকু আমাদের নিজেদের বোঝা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Repentance, Our Thanks",
+          "bn": "তাঁর তওবা, আমাদের শোকর"
+        },
+        "p": [
+          {
+            "en": "Two narrations look back to this moment. In Sunan an-Nasa'i (957), Ibn Abbas (RA) narrates that the Prophet ﷺ prostrated in Sad and said: \"Dawud did this prostration in repentance and we do it in thanksgiving.\" An-Nasa'i gives no grading with it. Ibn Kathir brings the report in his comment on this passage. We may see one reason for the thanks in 38:25, though the link is our own: a prophet turned back, and Allah forgave him and brought him near.",
+            "bn": "দুটি হাদীস এই মুহূর্তটার দিকে ফিরে তাকায়। সুনান নাসাঈতে (৯৫৭) ইবন আব্বাস (রাঃ) বর্ণনা করেন, নবী ﷺ সোয়াদে সিজদা করলেন আর বললেন: \"দাঊদ এ সিজদা করেছিলেন তওবা হিসেবে, আর আমরা তা করি শোকর হিসেবে।\" নাসাঈ এর সঙ্গে কোনো মান উল্লেখ করেননি। ইবন কাসীর এ অংশের আলোচনায় বর্ণনাটি এনেছেন। ৩৮:২৫ আয়াতে এ শোকরের একটি কারণ দেখা যায়, যদিও যোগসূত্রটা আমাদের নিজেদের: একজন নবী ফিরে এলেন, আর আল্লাহ তাঁকে ক্ষমা করলেন, কাছে টেনে নিলেন।"
+          },
+          {
+            "en": "In Sunan Abi Dawud (1410), Abu Sa'id al-Khudri (RA) tells how the Prophet ﷺ recited Sad on the pulpit, came down at the place of prostration and prostrated, and the people with him. On another day he recited it again, and they made ready. He said: \"It is only the repentance of a prophet, but I saw that you had made ready to prostrate\" (our translation). Then he came down and prostrated, and so did they. Abu Dawud gives no grading there. The ruling on this prostration belongs to the books of law.",
+            "bn": "সুনান আবু দাউদে (১৪১০) আবু সাঈদ খুদরী (রাঃ) জানান, নবী ﷺ মিম্বরে সোয়াদ তিলাওয়াত করলেন, সিজদার জায়গায় এসে নেমে সিজদা করলেন, লোকেরাও তাঁর সঙ্গে সিজদা করল। আরেক দিন তিনি আবার সূরাটি পড়লেন, আর লোকেরা সিজদার জন্য তৈরি হয়ে গেল। তিনি বললেন: \"এ তো একজন নবীর তওবা, তবে দেখলাম তোমরা সিজদার জন্য তৈরি হয়ে গেছ\" (আমাদের অনুবাদ)। তারপর তিনি নেমে সিজদা করলেন, তারাও করল। আবু দাউদ সেখানে কোনো মান বলেননি। এ সিজদার বিধানের জায়গা ফিকহের কিতাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Higher After Than Before",
+          "bn": "আগের চেয়েও উঁচুতে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his comment on a striking line: Dawud's standing rose, so that after the repentance he was better than before it. Ma'arif al-Qur'an says the same of his bond with Allah: once he had sought forgiveness and turned to Him with his whole heart, his nearness grew. Under 38:40 as-Sa'di widens it into a care Allah shows His prophets and chosen ones: He tries them, what was feared for them passes, and they come back to a state more complete than their first.",
+            "bn": "সা'দী তাঁর ব্যাখ্যা শেষ করেন মনে গেঁথে যাওয়ার মতো এক কথায়: দাঊদের মর্যাদা উঁচু হলো, তওবার পরে তিনি হলেন আগের চেয়েও উত্তম। আল্লাহর সঙ্গে তাঁর সম্পর্কের ব্যাপারে মাআরিফুল কুরআনও তা-ই বলে: তিনি যখন ক্ষমা চাইলেন আর মনপ্রাণ দিয়ে তাঁর দিকে ফিরলেন, তাঁর নৈকট্য আরও বেড়ে গেল। ৩৮:৪০ আয়াতের নিচে সা'দী কথাটা আরও বড় করে দেখেন, নবী ও বাছাই করা বান্দাদের প্রতি আল্লাহর যত্ন হিসেবে। তিনি তাঁদের পরীক্ষা করেন, আশঙ্কার বিষয়টা কেটে যায়, আর তাঁরা ফেরেন প্রথম অবস্থার চেয়েও পূর্ণ অবস্থায়।"
+          },
+          {
+            "en": "He adds a point about people. No one should think that what happened to the two prophets lowered their rank with Allah. When He forgives His sincere servants and removes the trace of a fault, as-Sa'di writes, He removes all that follows from it, even what settles in people's hearts. For when people hear of someone's fault, they tend to feel that he has dropped from his first rank. Seen this way, the verse guards Dawud's honour before everyone who would ever read his story.",
+            "bn": "মানুষকে নিয়েও তিনি একটি কথা যোগ করেন। এ দুই নবীর বেলায় যা ঘটেছে, তাতে আল্লাহর কাছে তাঁদের মর্যাদা কমেছে, এমন ধারণা যেন কেউ না করে। সা'দী লেখেন, আল্লাহ যখন তাঁর একনিষ্ঠ বান্দাদের ক্ষমা করেন আর গুনাহের চিহ্ন মুছে দেন, তখন তার পেছনে যা যা আসে সবই মুছে দেন, এমনকি মানুষের মনে যা জমে তা-ও। কারণ কারও দোষের কথা জানলে মানুষের মনে হয়, সে আগের জায়গা থেকে নেমে গেছে। এভাবে দেখলে, যারাই কোনো দিন দাঊদ (আঃ)-এর কাহিনি পড়বে, তাদের সবার সামনে আয়াতটি তাঁর সম্মান পাহারা দেয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse speaks of a prophet whom Allah forgave and honoured. It gives no one leave to speak lightly of him, or to borrow his name as an excuse. It does not make a wrong done to another person small because repentance is possible, and it asks no one who was hurt to call the hurt nothing. It licenses nothing against any living person or community. Nor is it a certificate: we hope for Allah's forgiveness, for ourselves and for others, and we do not hand it out.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন এক নবীর কথা বলে, যাঁকে আল্লাহ ক্ষমা করেছেন, সম্মান দিয়েছেন। তাঁকে নিয়ে হালকা কথা বলার, কিংবা তাঁর নাম অজুহাত হিসেবে টানার অনুমতি এ আয়াত কাউকে দেয় না। তওবার সুযোগ আছে বলে অন্যের প্রতি করা অন্যায় ছোট হয়ে যায় না, আর যে কষ্ট পেয়েছে তাকেও বলা হচ্ছে না যে তার কষ্টটা কিছুই নয়। জীবিত কোনো মানুষ বা গোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। এটা কোনো সনদও নয়: নিজের ও অন্যের জন্য আমরা আল্লাহর ক্ষমার আশা করি, তা বিলি করি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shown Without Being Shamed",
+          "bn": "লজ্জা না দিয়ে বুঝিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an asks why a dispute was sent to Dawud (AS) when revelation could have alerted him directly. It finds guidance there for anyone who corrects others: this takes wisdom, and it is better to help a person see the matter for himself, through an example that carries the message without hurting him. As-Sa'di, under 38:40, looks from the other side. Someone who is advised, however great his rank and learning, should not grow angry or recoil, but accept it and be thankful, as Dawud was not put off by the two who spoke to him.",
+            "bn": "মাআরিফুল কুরআন প্রশ্ন তোলে: ওহীর মাধ্যমে সরাসরিই তো দাঊদ (আঃ)-কে সজাগ করা যেত, তাহলে তাঁর কাছে একটি বিবাদ পাঠানো হলো কেন? জবাবে সেখানে পাওয়া যায় অন্যকে শোধরানোর দিকনির্দেশনা। এ কাজে হিকমত লাগে। ভালো হলো মানুষটিকে নিজে থেকে বুঝতে সাহায্য করা, এমন উদাহরণ দিয়ে যা কথাটা পৌঁছে দেয় অথচ আঘাত করে না। সা'দী ৩৮:৪০ আয়াতের নিচে দেখেন উল্টো দিক থেকে। যাকে উপদেশ দেওয়া হয়, সে যত বড় মর্যাদার আর জ্ঞানেরই হোক, রাগ করবে না, বিরক্ত হবে না। মেনে নেবে, শুকরিয়া জানাবে। সেই দুজনের কথায় দাঊদও তো বিরক্ত হননি।"
+          },
+          {
+            "en": "A general narration, not tied to this verse, shows one road towards good company in the Hereafter. In Sahih Muslim (489), Rabi'a ibn Ka'b al-Aslami (RA) said: \"I used to spend the night near the Messenger of Allah ﷺ, and I brought him his water for wudu and what he needed. He said to me: Ask. I said: I ask to be with you in Paradise. He said: Or something other than that? I said: It is that. He said: Then help me, against your own self, with much prostration\" (our translation).",
+            "bn": "একটি সাধারণ হাদীস, যা এ আয়াতের সঙ্গে যুক্ত নয়, আখিরাতে ভালো সঙ্গ পাওয়ার একটি পথ দেখায়। সহীহ মুসলিমে (৪৮৯) রাবীআ ইবন কা'ব আল-আসলামী (রাঃ) বলেন: \"আমি আল্লাহর রাসূল ﷺ-এর কাছে রাত কাটাতাম, তাঁর ওযুর পানি আর যা দরকার তা এনে দিতাম। তিনি আমাকে বললেন: চাও। আমি বললাম: আমি জান্নাতে আপনার সঙ্গ চাই। তিনি বললেন: এ ছাড়া অন্য কিছু? আমি বললাম: এটাই। তিনি বললেন: তাহলে বেশি বেশি সিজদা দিয়ে তোমার নিজের নফসের বিরুদ্ধে আমাকে সাহায্য করো\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "So stay a little longer in one prostration tonight, and tell Allah the thing you have been carrying. He knows its name, and no one else needs to hear it. If it touched another person's right, go and put that right as well. Then think of someone whose old mistake you still bring up, and let it rest, as this verse lets a word rest. Ask for pardon, and do not stop there. Ask also to be brought near.",
+            "bn": "তাই আজ রাতে একটা সিজদায় একটু বেশি সময় থাকুন, যে বোঝা বয়ে বেড়াচ্ছেন তার কথা আল্লাহকে বলুন। তার নাম তিনি জানেন, আর কারও শোনার দরকার নেই। তাতে যদি অন্য কারও হক জড়িয়ে থাকে, গিয়ে সেটাও ঠিক করে দিন। তারপর ভাবুন এমন একজনের কথা, যার পুরোনো ভুল আপনি এখনো তোলেন। সেটাকে এবার থাকতে দিন, যেমন এ আয়াত একটি শব্দকে থাকতে দিয়েছে। ক্ষমা চান, তবে সেখানেই থেমে যাবেন না। তাঁর কাছে টেনে নেওয়ার কথাও বলুন।"
+          }
+        ]
+      }
+    ]
+  },
   "38:26": {
     "sections": [
       {

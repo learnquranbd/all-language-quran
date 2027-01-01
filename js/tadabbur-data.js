@@ -73883,6 +73883,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your years speak before your words do. A life of honesty is evidence people can check, and a truth that comes with such evidence deserves thought, not refusal.",
     "lessonBn": "মুখের কথার আগে নিজের জীবনকে কথা বলতে দিন। সততার জীবন এমন প্রমাণ, যা মানুষ যাচাই করতে পারে; আর এমন প্রমাণ নিয়ে আসা সত্যকে ফিরিয়ে না দিয়ে তা নিয়ে ভাবুন।"
+  },
+  "38:25": {
+    "reflectionEn": "Dawud (AS) has just fallen down in prostration and turned back to his Lord. The answer comes at once: so We forgave him that. The verse does not open the word that, and I notice how much I want it to. It moves on to what it does want me to know: he has nearness with Allah, and a good place to return to. The pardon is told once, and the honour stays. I think of how long I keep an old mistake beside someone's name, and how long I keep my own, as though turning back could only bring a person to where they stood before. What would change if I hoped that the way back could lead nearer to Him than the place I left?",
+    "reflectionBn": "দাঊদ (আঃ) সবেমাত্র সিজদায় লুটিয়ে পড়েছেন, রবের দিকে ফিরেছেন। জবাব আসতে দেরি হয় না: তখন আমি তাকে তা ক্ষমা করে দিলাম। সেই 'তা' কী, আয়াত খুলে বলে না। আর আমি টের পাই, জানার জন্য মনটা কেমন উসখুস করছে। আয়াত কিন্তু এগিয়ে যায় সেই কথায়, যা সে আমাকে জানাতে চায়: আল্লাহর কাছে তাঁর জন্য আছে নৈকট্য, আছে ফিরে যাওয়ার সুন্দর এক ঠিকানা। ক্ষমার কথা একবার বলা হলো, সম্মানটা রয়ে গেল। ভাবি, কারও পুরোনো ভুল আমি তার নামের পাশে কত দিন ধরে রাখি। নিজেরটাও কত দিন বয়ে বেড়াই, যেন ফিরে এলে মানুষ বড়জোর আগের জায়গাটুকুই ফেরত পায়। যদি আশা রাখতাম, ফেরার পথ আমাকে আগের চেয়েও তাঁর কাছে নিয়ে যেতে পারে, তাহলে কী বদলে যেত?",
+    "pointsEn": [
+      "What am I still carrying that I have never once named to Allah in prostration?",
+      "Whose old mistake do I still bring up, though they turned away from it long ago?",
+      "When a story leaves a fault unnamed, do I let it rest, or do I go looking for the details?",
+      "Do I ask Allah only to cancel what I did, or do I also ask Him to bring me near?",
+      "The last time I had to show someone a mistake, did I leave them room to see it for themselves?"
+    ],
+    "pointsBn": [
+      "কোন বোঝাটা আমি এখনো বয়ে বেড়াচ্ছি, যার কথা সিজদায় আল্লাহকে একবারও বলিনি?",
+      "কার পুরোনো ভুলের কথা আমি এখনো তুলি, অথচ সে কবেই তা থেকে ফিরে এসেছে?",
+      "কোনো ঘটনায় দোষটার নাম না থাকলে আমি কি সেখানেই থামি, নাকি খুঁটিনাটি খুঁজতে নেমে পড়ি?",
+      "আমি কি আল্লাহর কাছে শুধু গুনাহ মুছে দেওয়াই চাই, নাকি তাঁর কাছে টেনে নেওয়ার কথাও বলি?",
+      "শেষবার যখন কাউকে ভুল ধরিয়ে দিতে হলো, আমি কি তাকে নিজে থেকে বুঝে নেওয়ার সুযোগ দিয়েছিলাম?"
+    ],
+    "lessonEn": "When you turn back to Allah, hope for more than a cancelled fault: hope for nearness to Him. And leave closed what He forgave and did not name.",
+    "lessonBn": "আল্লাহর দিকে ফিরলে শুধু দোষ মুছে যাওয়ার নয়, তাঁর নৈকট্যেরও আশা রাখুন। আর তিনি যা ক্ষমা করেছেন অথচ নাম বলেননি, তা না খুঁড়ে সেভাবেই থাকতে দিন।"
   }
 };
 
