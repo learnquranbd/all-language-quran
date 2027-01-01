@@ -3167,6 +3167,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Cave Story Lets Go",
+          "bn": "যেখানে এসে গুহার কাহিনি থামে"
+        },
+        "p": [
+          {
+            "en": "Wa-tlu ma uhiya ilayka min kitabi rabbik: and recite what has been revealed to you of the Book of your Lord. From 18:9 the surah has been telling of the sleepers in the cave, and of people who argued over their number and their years. In 18:26 the last of those questions was handed back to Allah. Now, in fifteen Arabic words, come an order, a statement and a warning: recite; none can change His words; apart from Him you will never find a refuge.",
+            "bn": "ওয়াতলু মা ঊহিয়া ইলাইকা মিন কিতাবি রাব্বিক: আপনার রবের কিতাব থেকে আপনার কাছে যা ওহী করা হয়েছে, তা তিলাওয়াত করুন। ১৮:৯ থেকে সূরাটি গুহার ঘুমন্ত মানুষদের কথা বলে আসছে। বলছে তাদের কথাও, যারা ওদের সংখ্যা আর বছর নিয়ে তর্ক করত। ১৮:২৬ আয়াতে সেসব প্রশ্নের শেষটিও আল্লাহর কাছে ফিরিয়ে দেওয়া হলো। এবার পনেরোটি আরবি শব্দে এল এক আদেশ, এক ঘোষণা আর এক সতর্কবাণী: তিলাওয়াত করুন; তাঁর কথা বদলানোর কেউ নেই; তাঁকে ছাড়া কোনো আশ্রয় আপনি কখনো পাবেন না।"
+          },
+          {
+            "en": "Al-Qurtubi opens with a view he gives under the words it is said: this verse completes the story of the cave. Follow the Qur'an, it means, for nothing changes the words of Allah, and nothing He has told of that story will prove otherwise. Al-Qushayri, whom he quotes, says the story ends here. As-Sa'di prepares the step at the close of his note on 18:26: no creature has a road to the unseen except the road by which Allah informs His servants, and this Qur'an contains much of the unseen.",
+            "bn": "কুরতুবী শুরু করেন এমন এক মত দিয়ে, যা তিনি আনেন 'বলা হয়েছে' কথাটির অধীনে: এ আয়াত গুহার কাহিনিরই সমাপ্তি। অর্থ দাঁড়ায়, কুরআন অনুসরণ করুন, কারণ আল্লাহর কথা বদলানোর কেউ নেই, আর ওই কাহিনির যে খবর তিনি দিয়েছেন তার কোনো হেরফের হবে না। কুশাইরীর কথাও তিনি আনেন: কাহিনির শেষ এখানেই। সা'দী এই মোড়ের জমি তৈরি করেন ১৮:২৬-এর আলোচনার শেষে: গায়েবের কাছে পৌঁছানোর কোনো পথ সৃষ্টির হাতে নেই, আছে শুধু সেই পথ, যে পথে আল্লাহ নিজে বান্দাদের জানান। আর এই কুরআনে গায়েবের অনেক খবর আছে।"
+          },
+          {
+            "en": "In their notes on this verse, the commentaries read here give no hadith explaining its words and no occasion of revelation. The reflection on 18:28 tells of a report that joins it to the next verse. Al-Qurtubi does close with a long tale, taken from ath-Tha'labi, about Companions being sent to the cave. He gives it no chain and no grading, so it is only mentioned here.",
+            "bn": "এ আয়াতের আলোচনায় এখানে পড়া তাফসীরগুলো এর শব্দ ব্যাখ্যা করে এমন কোনো হাদীস আনেনি, নাযিলের কোনো উপলক্ষও বলেনি। একটি বর্ণনায় আয়াতটি পরের আয়াতের সঙ্গে একই অংশে পড়ে; সে কথা আছে ১৮:২৮-এর আলোচনায়। কুরতুবী অবশ্য শেষে সা'লাবীর সূত্রে লম্বা এক কাহিনি তোলেন, গুহায় সাহাবীদের পাঠানো নিয়ে। তিনি তার কোনো সনদ দেননি, মানও বলেননি, তাই এখানে শুধু উল্লেখটুকুই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reciter Who Walks Behind",
+          "bn": "তিলাওয়াত মানে পেছনে চলা"
+        },
+        "p": [
+          {
+            "en": "What is the Prophet ﷺ told to do? At-Tabari's first word for it is follow: follow, O Muhammad, what has been sent down to you of this Book of your Lord. Then he widens it. Do not leave off reciting it, nor following the command and prohibition in it, nor acting by what it makes lawful and unlawful. Al-Baghawi keeps both halves in a shorter line: read what has been revealed to you, meaning the Qur'an, and follow what is in it.",
+            "bn": "নবী ﷺ-কে এখানে কী করতে বলা হচ্ছে? তাবারীর প্রথম শব্দটিই হলো অনুসরণ: হে মুহাম্মাদ, আপনার রবের এই কিতাব থেকে আপনার কাছে যা নাযিল হয়েছে, তা অনুসরণ করুন। তারপর তিনি কথাটা আরও খুলে বলেন। এর তিলাওয়াত ছাড়বেন না, এর আদেশ-নিষেধ মানা ছাড়বেন না, এর হালাল-হারাম অনুযায়ী আমলও ছাড়বেন না। বাগাভী দুটি দিকই রাখেন ছোট এক বাক্যে: আপনার কাছে যা ওহী করা হয়েছে, অর্থাৎ কুরআন, তা পড়ুন আর তাতে যা আছে তা মেনে চলুন।"
+          },
+          {
+            "en": "As-Sa'di makes it a definition: tilawah is following. He then says how a person follows: by knowing and understanding the meanings, by believing what the Book reports, and by carrying out its commands and keeping away from its prohibitions. Ibn Kathir looks outward instead. For him Allah is ordering His Messenger to recite His mighty Book and to convey it to people. Al-Muyassar keeps the bare verb: recite, O Messenger, what Allah has revealed to you of the Qur'an.",
+            "bn": "সা'দী একে সংজ্ঞাই বানিয়ে দেন: তিলাওয়াত হলো অনুসরণ। কীভাবে অনুসরণ করতে হয়, তাও বলেন। অর্থ জেনে ও বুঝে, কিতাব যে খবর দেয় তা বিশ্বাস করে, তার আদেশ পালন করে আর নিষেধ থেকে দূরে থেকে। ইবন কাসীরের নজর বাইরের দিকে। তাঁর কাছে আল্লাহ এখানে রাসূলকে আদেশ দিচ্ছেন তাঁর মহান কিতাব তিলাওয়াত করতে এবং মানুষের কাছে তা পৌঁছে দিতে। মুয়াসসার মূল ক্রিয়াটিই রেখে দেয়: হে রাসূল, আল্লাহ কুরআন থেকে আপনার কাছে যা ওহী করেছেন, তা তিলাওয়াত করুন।"
+          },
+          {
+            "en": "The language allows this. On 91:2, where the moon tala the sun, al-Qurtubi notes the usage: talawtu someone is said when you have followed him. The moon comes after the sun, and the reciter comes after the verse. The same sense stands in 2:121, of those who recite the Book as it should be recited, and the reflection on 2:120 and 2:121 gives the early reports on it. So a page can be read aloud and still be waiting for someone to come after it.",
+            "bn": "ভাষাতেই এর জায়গা আছে। ৯১:২ আয়াতে চাঁদ সূর্যের 'তালা' করে। কুরতুবী সেখানে ব্যবহারটা দেখান: কারও পিছু পিছু গেলে বলা হয় 'তালাওতু', আমি তাকে অনুসরণ করেছি। চাঁদ আসে সূর্যের পরে, তিলাওয়াতকারী আসে আয়াতের পরে। একই অর্থ আছে ২:১২১ আয়াতে, যেখানে বলা হয়েছে তাদের কথা যারা কিতাব তিলাওয়াত করে যেমন করা উচিত। এ নিয়ে প্রথম যুগের বর্ণনাগুলো আছে ২:১২০ ও ২:১২১-এর আলোচনায়। তাই কোনো পাতা জোরে পড়া হয়ে গেলেও সেটি অপেক্ষায় থাকতে পারে, কেউ তার পেছনে আসবে বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Lord's Book, Not Yours",
+          "bn": "কিতাবটি আপনার রবের"
+        },
+        "p": [
+          {
+            "en": "Two small phrases say whose words these are. Ma uhiya ilayka: what has been revealed to you. Min kitabi rabbika: of the Book of your Lord. The order in 29:45 begins almost identically, recite what has been revealed to you of the Book, and goes on to the prayer. Here the Book is called your Lord's, and the verse goes on to His words and His refuge. That comparison is this article's own. Either way, the words are handed to the reciter; they are not his.",
+            "bn": "কথাগুলো কার, তা বলে দেয় ছোট দুটি অংশ। মা ঊহিয়া ইলাইকা: যা আপনার কাছে ওহী করা হয়েছে। মিন কিতাবি রাব্বিকা: আপনার রবের কিতাব থেকে। ২৯:৪৫ আয়াতের আদেশও শুরু হয় প্রায় একইভাবে: কিতাব থেকে আপনার কাছে যা ওহী করা হয়েছে, তা তিলাওয়াত করুন। সেখানে এরপর আসে নামাযের কথা। এখানে কিতাবটিকে বলা হয়েছে আপনার রবের কিতাব, আর এরপর আসে তাঁর কথা ও তাঁর আশ্রয়ের প্রসঙ্গ। তুলনাটি এ লেখার নিজের। দুই জায়গাতেই কথাগুলো তিলাওয়াতকারীর হাতে তুলে দেওয়া, তাঁর নিজের নয়।"
+          },
+          {
+            "en": "In 10:15 people asked for that to be otherwise: bring a Qur'an other than this, or change it. The Prophet ﷺ is told to answer that it is not for him to change it of his own accord, and that he follows only what is revealed to him. Following, revealing and changing, the three ideas of our verse, meet in that reply; the link, again, is this article's. The reflection on 10:15 takes up the demand itself. Our verse states the calm side of it: nobody can.",
+            "bn": "১০:১৫ আয়াতে কিছু লোক উল্টোটা চেয়েছিল: এটা ছাড়া অন্য কোনো কুরআন আনুন, নয়তো এটা বদলে দিন। নবী ﷺ-কে বলা হলো জবাব দিতে, নিজের পক্ষ থেকে এটা বদলানো তাঁর কাজ নয়, তিনি শুধু তা-ই অনুসরণ করেন যা তাঁর কাছে ওহী করা হয়। অনুসরণ, ওহী আর বদল, আমাদের আয়াতের এই তিনটি ভাবনা ওই একটি জবাবে এসে মিলেছে। এ যোগসূত্রও এ লেখার নিজের। দাবিটা নিয়ে আলোচনা আছে ১০:১৫-এর লেখায়। আমাদের আয়াত বলছে তার শান্ত দিকটি: বদলানোর সাধ্যই কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Story, the Threat, the Text",
+          "bn": "কাহিনি, হুঁশিয়ারি, নাকি গোটা কিতাব"
+        },
+        "p": [
+          {
+            "en": "La mubaddila li-kalimatihi: none can change His words. Which words? Three answers are recorded. Al-Baghawi names al-Kalbi for the first: nothing changes the Qur'an. At-Tabari gives the second, and al-Qurtubi quotes him while al-Baghawi adds it without a name: nothing changes what Allah, by these words, has threatened for those who disobey Him and act against this Book. The third is the view that opens al-Qurtubi's note, that the words are what He has told of the People of the Cave.",
+            "bn": "লা মুবাদ্দিলা লিকালিমাতিহী: তাঁর কথা বদলানোর কেউ নেই। কোন কথা? তিনটি জবাব পাওয়া যায়। প্রথমটি বাগাভী আনেন কালবীর নামে: কুরআনকে বদলানোর কেউ নেই। দ্বিতীয়টি তাবারীর। কুরতুবী তাঁর নামেই তা উদ্ধৃত করেন, আর বাগাভী আনেন নাম ছাড়া: যারা আল্লাহর নাফরমানি করে আর এই কিতাবের উল্টো চলে, তাদের তিনি এসব কথায় যে শাস্তির হুঁশিয়ারি দিয়েছেন, তা বদলানোর কেউ নেই। তৃতীয়টি কুরতুবীর আলোচনার শুরুর মত: কথা বলতে গুহাবাসীদের সম্পর্কে তাঁর দেওয়া খবর।"
+          },
+          {
+            "en": "At-Tabari's choice follows the setting. In 6:34 he takes the words none can change as the promise of help to the Prophet ﷺ, and in 10:64 as good news that will not be broken. Here, after an order to follow the Book, he hears the threat against leaving it. The same assurance can comfort in one place and warn in another. Setting the three side by side is this article's step; the reflection on 6:115 treats its own verse.",
+            "bn": "তাবারী অর্থ বেছে নেন প্রসঙ্গ দেখে। ৬:৩৪ আয়াতে যে কথা বদলানোর কেউ নেই, তা তাঁর কাছে নবী ﷺ-কে সাহায্য করার ওয়াদা। ১০:৬৪ আয়াতে তা এমন সুসংবাদ, যার ওয়াদা ভঙ্গ হবে না। আর এখানে, কিতাব অনুসরণের আদেশের পরে, তিনি শোনেন কিতাব ছেড়ে দেওয়ার বিরুদ্ধে হুঁশিয়ারি। একই নিশ্চয়তা তাই কোথাও সান্ত্বনা, কোথাও সতর্কতা। তিনটি আয়াত পাশাপাশি রাখার কাজটি এ লেখার নিজের। ৬:১১৫ নিয়ে কথা আছে সেই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir describes the changing rather than the words: none can alter them, distort them or explain them away. Readers do misread, of course, and a misreading leaves its mark on the reader, while the word stays what it was; that remark is ours. The clause praises what Allah has said. The threat in at-Tabari's reading falls on disobedience and names nobody. It licenses nothing against any living person or community, and no contempt for another scripture or for those who hold to it.",
+            "bn": "ইবন কাসীর বলেন বদলানোটা কেমন, সেই কথা: এগুলো পাল্টানোর কেউ নেই, বিকৃত করার কেউ নেই, ব্যাখ্যার জোরে অর্থ ঘুরিয়ে দেওয়ারও কেউ নেই। পাঠক ভুল বোঝে বটে। তবে সে ভুলের দাগ পড়ে পাঠকের উপর, কথা যেমন ছিল তেমনই থাকে; শেষের এই মন্তব্য আমাদের। বাক্যটি আল্লাহর কথার প্রশংসা। তাবারীর ব্যাখ্যায় যে হুঁশিয়ারি, তা নাফরমানির বিরুদ্ধে, কারও নাম সেখানে নেই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না। অন্য কোনো কিতাব বা তার অনুসারীদের অবজ্ঞা করার অনুমতিও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Missing, Nothing to Mend",
+          "bn": "কমতি নেই, তাই বদলও নেই"
+        },
+        "p": [
+          {
+            "en": "Why can they not be changed? As-Sa'di answers from the words themselves. They are not altered because of their truth, their justice, and a beauty that has gone beyond every limit. He quotes 6:115, the word of your Lord is complete in truth and justice, and reasons from it: because they are complete, change is impossible for them; had they been lacking, change, or something of it, would have come to them. Al-Muyassar says the same in brief: none can change them, for their truth and their justice.",
+            "bn": "কেন বদলানো যায় না? সা'দী জবাব খোঁজেন কথাগুলোর ভেতরেই। এগুলো বদলায় না এদের সত্যতার জন্য, ন্যায়ের জন্য, আর এমন সৌন্দর্যের জন্য যা সব সীমা ছাড়িয়ে গেছে। তিনি ৬:১১৫ আয়াত তোলেন, আপনার রবের কথা সত্যে ও ন্যায়ে পূর্ণ, আর সেখান থেকে যুক্তি টানেন: পূর্ণ বলেই এদের বদল অসম্ভব। কমতি থাকলে বদল, অন্তত তার কিছুটা, এসেই পড়ত। মুয়াসসার একই কথা বলে সংক্ষেপে: সত্যতা ও ন্যায়ের কারণেই এগুলো বদলানোর কেউ নেই।"
+          },
+          {
+            "en": "We know the opposite from our own drafts. A letter is rewritten because the first version said too much, a rule is amended because someone was forgotten, a promise is softened once its cost is clear. As-Sa'di hears in this clause an honouring of the Qur'an, and folded inside it an encouragement to turn towards it.",
+            "bn": "উল্টোটা আমরা চিনি নিজেদের লেখা থেকে। প্রথম খসড়ায় বেশি বলা হয়ে গেছে, তাই চিঠি আবার লিখি। কারও কথা মনে ছিল না, তাই নিয়ম শুধরাই। দাম কত পড়বে বুঝে ফেলার পর দেওয়া কথা নরম করে ফেলি। সা'দী এই বাক্যে শোনেন কুরআনের মর্যাদার ঘোষণা, আর তারই ভাঁজে কুরআনের দিকে এগিয়ে আসার উৎসাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaning, and the Place Leaned On",
+          "bn": "ঝোঁকা, আর ঝোঁকার জায়গা"
+        },
+        "p": [
+          {
+            "en": "Wa-lan tajida min dunihi multahada: and apart from Him you will never find a multahad. The glosses gather round one picture. Mujahid, in at-Tabari's chains, says a refuge. Qatada says a place to escape to, and in another report neither a refuge nor a place to escape to; Ibn Kathir has from him a guardian or protector. Al-Baghawi gives Ibn 'Abbas (RA) a safe-hold and al-Hasan a place to enter, then, unnamed, a place to turn aside to and a place to flee to. At-Tabari says their wordings differ but the sense is his own.",
+            "bn": "ওয়ালান তাজিদা মিন দূনিহী মুলতাহাদা: তাঁকে ছাড়া কোনো মুলতাহাদ আপনি কখনো পাবেন না। শব্দটির অর্থগুলো একটি ছবিকেই ঘিরে থাকে। তাবারীর সনদে মুজাহিদ বলেন আশ্রয়। কাতাদা বলেন পালিয়ে বাঁচার জায়গা, আরেক বর্ণনায় আশ্রয়ও নয়, পালিয়ে বাঁচার জায়গাও নয়। ইবন কাসীর তাঁর থেকে আনেন অভিভাবক বা রক্ষাকারী। বাগাভীর কাছে ইবন আব্বাস (রাঃ) বলেন সুরক্ষিত স্থান, হাসান বলেন ঢোকার জায়গা। এরপর নাম ছাড়া আসে সরে যাওয়ার জায়গা আর পালানোর জায়গা। তাবারী বলেন, শব্দ তাঁদের আলাদা, তবে অর্থ তাঁর কথার মতোই।"
+          },
+          {
+            "en": "The root is about leaning. Al-Baghawi and al-Qurtubi both say that the word comes from inclining, and al-Qurtubi explains the step: whoever you take refuge with, you have leaned towards. Ibn Zayd, in at-Tabari, derives it from lahd. Lahadtu to a thing is said when you incline to it; the niche of a grave is called lahd because it lies at the side and is not the trench down the middle; and ilhad in religion is turning away from it stubbornly and leaving it.",
+            "bn": "শব্দটির মূলে আছে ঝোঁকা। বাগাভী ও কুরতুবী দুজনেই বলেন, এটি এসেছে ঝুঁকে পড়ার অর্থ থেকে। কুরতুবী ধাপটা বুঝিয়ে দেন: যার কাছে আপনি আশ্রয় নেন, তার দিকেই তো আপনি ঝুঁকলেন। তাবারীর বর্ণনায় ইবন যায়দ শব্দটিকে নিয়ে যান 'লাহদ'-এর কাছে। কোনো কিছুর দিকে ঝুঁকলে বলা হয় লাহাদতু। কবরের লাহদকে লাহদ বলে, কারণ তা থাকে এক পাশে, মাঝখানের খাদটি নয়। আর দ্বীনের ব্যাপারে ইলহাদ হলো জেদ করে দ্বীন থেকে সরে যাওয়া, তা ছেড়ে দেওয়া।"
+          },
+          {
+            "en": "So one root serves for leaning away from the truth, as in 7:180 and 41:40, and for the place a frightened person leans towards. Nobody stands without leaning somewhere, and the verse asks only where; that reading is ours. The word multahad comes twice in the Qur'an, here and in 72:22, where the Prophet ﷺ is told to say of himself that he will find no refuge apart from Allah. The reflection on 72:23 follows what comes after it.",
+            "bn": "তাহলে একই মূল থেকে আসে সত্য থেকে হেলে সরে যাওয়া, যেমন ৭:১৮০ ও ৪১:৪০ আয়াতে, আবার ভয় পাওয়া মানুষ যেদিকে ঝোঁকে সেই জায়গাটিও। কোথাও না ঝুঁকে কেউ দাঁড়িয়ে থাকে না, আয়াতটি শুধু জিজ্ঞেস করে, কোথায়; এ পাঠ আমাদের নিজের। মুলতাহাদ শব্দটি কুরআনে এসেছে দুবার, এখানে আর ৭২:২২ আয়াতে। সেখানে নবী ﷺ-কে নিজের সম্পর্কে বলতে বলা হয়েছে, আল্লাহকে ছাড়া কোনো আশ্রয় তিনি পাবেন না। তার পরের কথা আছে ৭২:২৩-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Book Were Left Aside",
+          "bn": "কিতাব যদি সরিয়ে রাখা হতো"
+        },
+        "p": [
+          {
+            "en": "How does the last clause join the first? At-Tabari supplies a condition. If you, O Muhammad, did not recite what has been revealed to you and follow it, and Allah's threat to those who cross His limits then reached you, you would find no place apart from Him to escape or turn to, because His power surrounds you and all His creation. Al-Baghawi and al-Qurtubi add the same if: should you not follow the Qur'an. Ibn Kathir quotes at-Tabari and sets beside it 5:67, the order to convey, and 28:85.",
+            "bn": "শেষ বাক্যটি প্রথমটির সঙ্গে জোড়া লাগে কীভাবে? তাবারী মাঝে একটি শর্ত বসান। হে মুহাম্মাদ, আপনার কাছে যা ওহী করা হয়েছে তা যদি আপনি তিলাওয়াত না করতেন, অনুসরণ না করতেন, আর সীমা লঙ্ঘনকারীদের জন্য আল্লাহর হুঁশিয়ারি আপনাকে ধরত, তবে তাঁকে ছাড়া পালানোর বা সরে যাওয়ার কোনো জায়গা পেতেন না। কারণ তাঁর ক্ষমতা আপনাকে আর তাঁর গোটা সৃষ্টিকে ঘিরে আছে। বাগাভী ও কুরতুবীও একই 'যদি' যোগ করেন: যদি কুরআন অনুসরণ না করেন। ইবন কাসীর তাবারীর কথা তুলে পাশে রাখেন ৫:৬৭ আয়াতের পৌঁছে দেওয়ার আদেশ, আর ২৮:৮৫।"
+          },
+          {
+            "en": "A condition is not a report. Nothing here says that the Prophet ﷺ left any of it unrecited, and the reflection on 5:67 gathers what the commentators say of how fully he conveyed it. What the if does show is that the message was never his to trim. At-Tabari also states the rule in general terms: whoever opposes the Book and leaves off following it is heading, on the Day of Resurrection, for the Fire. That warning is for each reader to hear about himself, not a sentence to pass on others.",
+            "bn": "শর্ত মানে কিন্তু ঘটনার খবর নয়। নবী ﷺ এর কোনো অংশ তিলাওয়াত না করে রেখে দিয়েছেন, এমন কথা এখানে নেই। তিনি কত পূর্ণভাবে তা পৌঁছে দিয়েছেন, সে বিষয়ে তাফসীরকারদের কথা জড়ো করা আছে ৫:৬৭-এর আলোচনায়। এই 'যদি' বরং দেখায়, বার্তাটি কাটছাঁট করার অধিকার কখনো তাঁর হাতে ছিল না। তাবারী নিয়মটা সাধারণভাবেও বলেন: যে এ কিতাবের বিরোধিতা করে আর অনুসরণ ছেড়ে দেয়, কিয়ামতের দিন তার গন্তব্য জাহান্নাম। এ সতর্কবাণী প্রত্যেক পাঠকের নিজের জন্য শোনার, অন্য কারও উপর রায় দেওয়ার হাতিয়ার নয়।"
+          },
+          {
+            "en": "Two of the commentaries leave the if out. Al-Muyassar says plainly that you will find, apart from your Lord, no refuge to go to and no shelter to seek, and as-Sa'di uses almost the same words. Read that way, the clause is less a threat than a fact about where safety is. Both readings point one way: to the same Lord.",
+            "bn": "দুটি তাফসীরে এই 'যদি' নেই। মুয়াসসার সোজাসুজি বলে: আপনার রবকে ছাড়া এমন কোনো আশ্রয় পাবেন না যেখানে যাবেন, এমন কোনো ঠাঁই পাবেন না যেখানে রক্ষা চাইবেন। সা'দীর কথাও প্রায় হুবহু তা-ই। এভাবে পড়লে বাক্যটি যতটা না হুঁশিয়ারি, তার চেয়ে বেশি এক সত্যের ঘোষণা: নিরাপত্তা কোথায় আছে। দুটি পাঠই দেখায় একটি দিকে, সেই একই রবের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Any Cave Shelters Only So Long",
+          "bn": "গুহার আশ্রয়ও একদিন ফুরায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di carries the clause into daily life. Once it is settled that Allah alone is the refuge in every matter, it is settled too that He alone is the one to be worshipped, longed for in ease and in hardship, needed in every condition and asked for everything. Ease is on his list too. Most of us remember a refuge when the roof leaks. The verse speaks to someone reciting, perhaps on a day when nothing is wrong.",
+            "bn": "সা'দী বাক্যটিকে নিয়ে আসেন রোজকার জীবনে। সব ব্যাপারে আশ্রয় যখন একমাত্র আল্লাহই, তখন এটাও স্থির হয়ে গেল যে ইবাদত পাবেন শুধু তিনিই। সুখে-দুঃখে চাওয়ার মুখ তাঁরই দিকে, সব অবস্থায় প্রয়োজন তাঁকেই, সব কিছু চাইতে হবে তাঁরই কাছে। তাঁর কথায় সুখের সময়ও আছে। আমাদের বেশির ভাগের আশ্রয়ের কথা মনে পড়ে ছাদ চুঁইয়ে পানি পড়লে। আয়াতটি কথা বলছে এমন একজনের সঙ্গে, যিনি তিলাওয়াত করছেন, হয়তো এমন দিনে যেদিন কোনো বিপদই নেই।"
+          },
+          {
+            "en": "Coming where it does, the clause also looks back at the cave; this thought is ours, not a commentator's. The youths did take shelter, and rightly. Yet in 18:16 what they hoped for there was their Lord's mercy, and the rock was only where it reached them. We have our own caves: savings, a trusted friend, a locked door, a doctor's care. Using them is no failure of faith. The mistake is to lean on them as though they stood apart from Him.",
+            "bn": "যেখানে এসে বসেছে, সেখান থেকে বাক্যটি একবার গুহার দিকেও ফিরে তাকায়। এ ভাবনা আমাদের, কোনো তাফসীরকারের নয়। যুবকেরা আশ্রয় নিয়েছিল, ঠিকই করেছিল। তবু ১৮:১৬ আয়াতে সেখানে তাদের আশা ছিল রবের রহমতের, পাথরের গুহা ছিল শুধু সেই রহমত পৌঁছানোর জায়গা। আমাদেরও নিজেদের গুহা আছে: জমানো টাকা, বিশ্বস্ত বন্ধু, তালা দেওয়া দরজা, ডাক্তারের চিকিৎসা। এসব কাজে লাগানো ঈমানের কমতি নয়। ভুলটা হয় তখন, যখন এগুলোর উপর এমনভাবে ভর দিই যেন এগুলো তাঁর থেকে আলাদা কিছু।"
+          },
+          {
+            "en": "The order is small enough to keep today: recite something, then walk a step behind it. If the portion speaks of forgiving, there may be a message to send before night. If it speaks of a promise, there may be a worry to set down. The next verse turns to the company a reciter keeps, and it has its own reflection. When a hard day comes, the words recited on this one will still say what they say now.",
+            "bn": "আদেশটি আজই পালন করার মতো ছোট: কিছুটা তিলাওয়াত করুন, তারপর তার পেছনে এক কদম হাঁটুন। আয়াতে যদি থাকে মাফ করার কথা, রাত নামার আগে হয়তো কাউকে বার্তা পাঠানো বাকি আছে। যদি থাকে কোনো ওয়াদার কথা, হয়তো একটা দুশ্চিন্তা এবার নামিয়ে রাখা যায়। পরের আয়াত বলে তিলাওয়াতকারীর সঙ্গী কারা হবে, তার আলোচনা আলাদা আছে। কঠিন দিন এলে দেখবেন, আজ যে কথা পড়া হলো, সেদিনও তা ঠিক এ কথাই বলছে।"
+          }
+        ]
+      }
+    ]
+  },
   "18:28": {
     "sections": [
       {

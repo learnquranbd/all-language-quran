@@ -78041,6 +78041,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The Book came to make clear what you need. Bring it one real question, act on the answer, and live as someone whose reply to the Messenger ﷺ will be told.",
     "lessonBn": "আপনার যা দরকার তা স্পষ্ট করতেই এ কিতাব এসেছে। সত্যিকারের একটি প্রশ্ন নিয়ে এর কাছে আসুন, যে উত্তর পান তার উপর আমল করুন, আর মনে রাখুন, রাসূল ﷺ-এর ডাকে আপনি কী সাড়া দিলেন তা একদিন বলা হবে।"
+  },
+  "18:27": {
+    "reflectionEn": "The story of the cave has just ended. People had argued over how many sleepers there were and how many years they slept, and the answer was: Allah knows best. Then comes an order that leaves the argument behind: recite what has been revealed to you of the Book of your Lord. Two reasons follow. None can change His words, and apart from Him you will never find a refuge. Almost everything I lean on does change: plans, moods, people, my own promises. Here is a word that stays as it was sent, and a Lord who stays when other shelters give way. So how do I recite? Do my eyes pass over the lines, or do I let them lead me, and walk behind?",
+    "reflectionBn": "গুহার কাহিনি এইমাত্র শেষ হলো। ঘুমন্ত মানুষগুলো কজন ছিল, কত বছর ঘুমিয়েছিল, তা নিয়ে লোকে তর্ক করছিল। জবাব এল: আল্লাহই ভালো জানেন। এরপর এমন এক আদেশ, যা তর্কটাকে পেছনে ফেলে দেয়: আপনার রবের কিতাব থেকে আপনার কাছে যা ওহী করা হয়েছে, তা তিলাওয়াত করুন। সঙ্গে এল দুটি কারণ। তাঁর কথা বদলানোর কেউ নেই, আর তাঁকে ছাড়া কোনো আশ্রয় আপনি কখনো পাবেন না। আমি যা কিছুর উপর ভর দিই, তার প্রায় সবই বদলায়: পরিকল্পনা, মেজাজ, মানুষ, আমার নিজের দেওয়া কথাও। অথচ এখানে আছে এমন কথা, যা যেমন নেমেছে তেমনই থাকে। আছেন এমন রব, অন্য সব আশ্রয় সরে গেলেও যিনি থাকেন। তাহলে আমার তিলাওয়াত কেমন? চোখ কি শুধু লাইনের উপর দিয়ে চলে যায়, নাকি আয়াতকে সামনে রেখে আমি তার পেছনে হাঁটি?",
+    "pointsEn": [
+      "Which verse have I recited many times but not yet followed, and what would one step behind it look like this week?",
+      "Which question do I keep arguing about that brings me no closer to the Book itself?",
+      "When life turns hard, where do I run first, and when in that running do I remember my Lord?",
+      "Is there a verse I quietly wish said something else, and what does that wish tell me about myself?",
+      "What steady portion of recitation could I keep even on my busiest day?"
+    ],
+    "pointsBn": [
+      "কোন আয়াত আমি বহুবার পড়েছি, কিন্তু এখনো মেনে চলিনি? এ সপ্তাহে তার পেছনে এক কদম হাঁটা কেমন হতে পারে?",
+      "কোন প্রশ্ন নিয়ে আমি বারবার তর্ক করি, অথচ তা আমাকে কিতাবের একটুও কাছে আনে না?",
+      "জীবন কঠিন হয়ে উঠলে আমি প্রথমে কোথায় ছুটি? সেই ছোটাছুটির কোন পর্যায়ে রবের কথা মনে পড়ে?",
+      "এমন কোনো আয়াত কি আছে, মনে মনে চাই তা অন্য কিছু বলুক? সেই চাওয়া আমার সম্পর্কে কী বলে?",
+      "সবচেয়ে ব্যস্ত দিনেও ধরে রাখা যায়, তিলাওয়াতের এমন কতটুকু অংশ আমি ঠিক করতে পারি?"
+    ],
+    "lessonEn": "Recite your Lord's Book and walk behind what it says. His words will not change, and no shelter you find apart from Him will last.",
+    "lessonBn": "রবের কিতাব তিলাওয়াত করুন, আর তা যা বলে তার পেছনে চলুন। তাঁর কথা বদলাবে না, আর তাঁকে ছেড়ে যে আশ্রয়ই খুঁজুন, তা টিকবে না।"
   }
 };
 
