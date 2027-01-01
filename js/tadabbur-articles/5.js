@@ -5303,6 +5303,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Charge, Then One Command",
+          "bn": "আগে অভিযোগ, তারপর আদেশ"
+        },
+        "p": [
+          {
+            "en": "The verse has twenty-six words in Arabic and two halves that seem to pull apart. The first describes certain people: samma'una lil-kadhib, constant listeners to falsehood, akkaluna lis-suht, constant eaters of suht. The second tells the Prophet ﷺ what to do if such people come to him: judge between them or turn away, and if you judge, judge with justice. So the charge does not decide the case. People can be described this severely and still be owed a fair hearing.",
+            "bn": "আরবিতে আয়াতটি ছাব্বিশ শব্দের। এর দুটি ভাগ, শুনলে মনে হয় দুটি দুই দিকে টানছে। প্রথম ভাগে কিছু মানুষের বর্ণনা: সাম্মাঊনা লিল কাযিব, মিথ্যায় সব সময় কান পেতে থাকা লোক; আক্কালূনা লিস সুহত, সুহত খেয়েই চলা লোক। দ্বিতীয় ভাগে নবী ﷺ-কে বলা হচ্ছে, এমন মানুষ এলে তিনি কী করবেন: ফায়সালা করুন অথবা মুখ ফিরিয়ে নিন, আর ফায়সালা করলে ইনসাফের সঙ্গে করুন। তার মানে, অভিযোগ দিয়ে মামলার রায় হয়ে যায় না। যাদের বর্ণনা এত কঠিন, তাদেরও ন্যায়বিচার পাওনা থাকে।"
+          },
+          {
+            "en": "Who are they? At-Tabari reads the line as continuing the description in 5:41, of the Jews who had been described to the Prophet ﷺ there; Qatadah, in his commentary, says it was about judges among them. The reflection on that verse tells the case behind it, and shows that the Qur'an was speaking of some, not all. Ma'arif al-Qur'an adds who should be listening now: the passage speaks of their condition, but its message is aimed at Muslims, so that they stay safe from the same thing.",
+            "bn": "এরা কারা? তাবারীর মতে বাক্যটি ৫:৪১-এর বর্ণনারই পরের অংশ, সেখানে যে ইহুদিদের কথা নবী ﷺ-কে জানানো হয়েছিল তাদের নিয়েই। তাঁর তাফসীরে কাতাদা বলেন, কথাটা ছিল তাদের বিচারকদের নিয়ে। ৫:৪১ নিয়ে আলাদা আলোচনা আছে, পেছনের ঘটনাসহ। সেখানে দেখা যায়, কুরআন কিছু মানুষের কথা বলছিল, সবার নয়। মাআরিফুল কুরআন জানিয়ে দেয় আজ কার কান পাতা দরকার: বর্ণনাটা তাদের অবস্থার, কিন্তু বার্তাটা মুসলিমদের জন্য, যাতে তারা একই বিপদ থেকে বেঁচে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Bribe Shown From a Sleeve",
+          "bn": "আস্তিনের ভেতর ঘুষ"
+        },
+        "p": [
+          {
+            "en": "Samma'un is the form for someone who does a thing again and again. Al-Qurtubi says the phrase is repeated from 5:41 for emphasis. What kind of hearing is meant? As-Sa'di answers: the hearing of response. They said yes to whoever called them to a false word. At-Tabari fills in the falsehoods they accepted: that Muhammad ﷺ was no prophet, and that the Torah's ruling in a certain case was something other than what it was.",
+            "bn": "যে একই কাজ বারবার করে, আরবিতে তার জন্য সাম্মা' গড়নের শব্দ আসে। কুরতুবী বলেন, ৫:৪১-এর কথাটাই এখানে জোর দিতে আবার এসেছে। কেমন শোনা? সা'দীর জবাব: সাড়া দেওয়ার শোনা। যে তাদের মিথ্যার দিকে ডাকত, তার ডাকে তারা সাড়া দিত। কোন মিথ্যা তারা মেনে নিত, তাবারী তা-ও বলেন: মুহাম্মাদ ﷺ নবী নন, আর একটি বিষয়ে তাওরাতের বিধান যা, আসলে নাকি তা নয়।"
+          },
+          {
+            "en": "Al-Hasan al-Basri joins the two traits in one scene. In at-Tabari he says: those judges heard a lie and ate a bribe. Al-Baghawi has him describe how it was done. Someone would bring the judge a bribe; the judge put it in his sleeve, let the man see it there, and the man spoke of what he wanted. The judge listened to him and did not look at his opponent. So he heard the lie and ate the bribe. The money buys the ear before it buys the verdict.",
+            "bn": "হাসান বসরী দুটি দোষকে এক দৃশ্যে মিলিয়ে দেন। তাবারীর বর্ণনায় তিনি বলেন, ওই বিচারকেরা একটা মিথ্যা শুনত আর একটা ঘুষ খেত। কীভাবে তা হতো, বাগাভীর বর্ণনায় তাঁর মুখেই সে কথা আছে। কেউ ঘুষ নিয়ে এলে বিচারক তা আস্তিনে রাখত, লোকটিকে দেখাত, আর লোকটি নিজের দরকারের কথা বলত। বিচারক তার কথাই শুনত, প্রতিপক্ষের দিকে ফিরেও তাকাত না। এভাবে সে মিথ্যা শুনত আর ঘুষ খেত। টাকা রায় কেনার আগে কান কিনে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Suht: What Strips a Person Bare",
+          "bn": "সুহত: যা মানুষকে নিঃস্ব করে"
+        },
+        "p": [
+          {
+            "en": "Akkalun is also a form of abundance; al-Qurtubi notes that it points to how much and how often. What they eat is suht, which the reciters read in two ways, as-suht and as-suhut, two forms of one word. Al-Qurtubi gives its root as destruction and hardship; a barber who takes the hair right off is described with the same verb. He also relays al-Farra', who starts from ravenous hunger. At-Tabari explains the word by that hunger. The reflection on 5:62 tells more of both.",
+            "bn": "আক্কালূন শব্দেও আধিক্যের অর্থ আছে। কুরতুবী বলেন, এ গড়ন পরিমাণে অনেক বোঝায়। তারা যা খায় তা সুহত। কারীরা শব্দটি দুইভাবে পড়েন, সুহত ও সুহুত, একই শব্দের দুই রূপ। কুরতুবীর মতে এর মূলে আছে ধ্বংস আর কষ্ট। যে নাপিত চুল গোড়া থেকে চেঁছে ফেলে, তার কাজকেও এ শব্দ দিয়ে বোঝানো হয়। তিনি ফাররার কথাও আনেন, যিনি শুরু করেন প্রচণ্ড ক্ষুধা থেকে। তাবারীও সেই ক্ষুধা দিয়েই শব্দটি বোঝান। দুটি অর্থ নিয়েই আরও কথা আছে ৫:৬২-এর আলোচনায়।"
+          },
+          {
+            "en": "What does it strip? Al-Qurtubi mentions two answers: a person's obedience to Allah, or his muru'ah, his decency as a human being. He prefers the first and says it carries the second with it, for when religion goes, decency goes too. Ma'arif al-Qur'an looks past the individual: bribery destroys giver and taker, then a whole country, because where bribes become normal the law stops working, and no one's life, property or honour is safe. So one word covers a private ruin and a public one.",
+            "bn": "এ মাল কী কেড়ে নেয়? কুরতুবী দুটি জবাব আনেন: আল্লাহর আনুগত্য, অথবা মুরুআত, মানে মানুষ হিসেবে তার ভদ্রতা ও আত্মসম্মান। তিনি প্রথমটিকে এগিয়ে রাখেন। তাঁর কথায় দ্বিতীয়টি এর ভেতরেই আছে, কারণ দ্বীন গেলে মুরুআতও যায়। মাআরিফুল কুরআন ব্যক্তি ছাড়িয়ে আরও দূরে তাকায়। ঘুষ দাতা ও গ্রহীতা দুজনকেই শেষ করে, তারপর গোটা দেশকে। যেখানে ঘুষ চালু হয়ে যায়, সেখানে আইন অচল হয়ে পড়ে; আর আইন অচল হলে কারও জান, মাল বা ইজ্জত নিরাপদ থাকে না। একজনের ভেতরের সর্বনাশ আর সবার সর্বনাশ, দুটোই এই এক শব্দে ধরা পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Favour That Sends a Bill",
+          "bn": "উপকারের পরে উপহার"
+        },
+        "p": [
+          {
+            "en": "How far does the word reach? Mujahid and ad-Dahhak, in at-Tabari, keep it to the bribe taken for a verdict. Ibn Mas'ud (RA) goes wider. In al-Baghawi and at-Tabari he says: whoever intercedes to restore a right or remove a wrong, is given a gift for it and accepts it, that is suht. When he was told that people had thought it meant only payment for a judgement, he called that something graver and recited 5:44, whose warning is explained in its own reflection. Al-Baghawi closes with the broadest line: suht is every earning that is not lawful.",
+            "bn": "শব্দটির সীমা কতদূর? তাবারীর বর্ণনায় মুজাহিদ ও দাহহাক একে রাখেন রায়ের বিনিময়ে নেওয়া ঘুষের মধ্যে। ইবন মাসউদ (রাঃ) আরও দূরে যান। বাগাভী ও তাবারীর বর্ণনায় তিনি বলেন, কেউ যদি কারও হক ফেরাতে বা জুলুম সরাতে সুপারিশ করে, আর তার জন্য উপহার পেয়ে তা নিয়ে নেয়, তবে সেটা সুহত। তাঁকে বলা হলো, লোকে তো ভাবত এটা কেবল রায়ের বিনিময়ে নেওয়া টাকা। তিনি সেটাকে আরও গুরুতর বললেন এবং ৫:৪৪ পড়লেন। সে আয়াতের সতর্কবাণীর ব্যাখ্যা আছে তার নিজের আলোচনায়। বাগাভী শেষ করেন সবচেয়ে চওড়া কথায়: যে উপার্জন হালাল নয়, তার সবই সুহত।"
+          },
+          {
+            "en": "At-Tabari shows the early Muslims applying this to themselves. Masruq once spoke up for a man in some need, and the man sent him a gift. Masruq was furious. Had he known, he said, he would never have spoken for him, and he would not speak again for what remained of that need; then he repeated what he had heard from Ibn Mas'ud. Anas ibn Malik (RA) sent a short message to a man whose father served in the police of Madinah: tell your father to beware of bribery, for it is suht.",
+            "bn": "প্রথম যুগের মুসলিমরা কথাটা নিজেদের উপর কীভাবে খাটাতেন, তাবারীর বর্ণনায় তা দেখা যায়। মাসরূক একবার এক লোকের প্রয়োজনে তার হয়ে সুপারিশ করেছিলেন, পরে লোকটি তাঁকে উপহার পাঠায়। মাসরূক ভীষণ রেগে গেলেন। বললেন, এমন করবে জানলে তিনি তার হয়ে কথাই বলতেন না, আর যেটুকু কাজ বাকি আছে তা নিয়েও আর বলবেন না। তারপর ইবন মাসউদ (রাঃ)-এর কাছে শোনা কথাটা শোনালেন। আরেক লোকের বাবা মদীনার পুলিশে কাজ করতেন। আনাস ইবন মালিক (রাঃ) তাকে দিয়ে ছোট্ট একটা কথা পাঠালেন: তোমার বাবাকে বোলো ঘুষ থেকে বাঁচতে, কারণ তা সুহত।"
+          },
+          {
+            "en": "And the person who pays because he is cornered? Al-Baghawi relays from al-Hasan that the blame is for paying to win what is false or to cancel a right; a man who gives to an official whose injustice he fears, to keep it off himself, does no wrong. Al-Qurtubi carries the same from Wahb ibn Munabbih. This is their reported view; anyone facing such a case should ask a scholar. Both commentaries also relay that the Prophet ﷺ cursed the briber and the bribed; the wording and its grading are at 2:188.",
+            "bn": "আর যে মানুষ নিরুপায় হয়ে দেয়? বাগাভী হাসান থেকে আনেন, দোষ তখনই যখন টাকা দিয়ে মিথ্যা দাবি আদায় করা হয় বা কারও হক বাতিল করা হয়। যে শাসকের জুলুমের ভয় আছে, নিজেকে বাঁচাতে তাকে কিছু দিলে দোষ নেই। কুরতুবী একই কথা আনেন ওয়াহব ইবন মুনাব্বিহ থেকে। এটা তাঁদের মত হিসেবেই এখানে জানানো হলো; এমন অবস্থায় পড়লে আলেমের কাছে জিজ্ঞেস করা দরকার। দুই তাফসীরেই আছে, ঘুষ যে দেয় ও যে নেয় দুজনকেই নবী ﷺ লানত করেছেন। সে হাদীসের পাঠ ও মান আছে ২:১৮৮-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Free to Step Back",
+          "bn": "সরে দাঁড়ানোর অনুমতি"
+        },
+        "p": [
+          {
+            "en": "Fa-in ja'uka: so if they come to you. Then the Prophet ﷺ may judge between them or turn away, and at-Tabari says the choice is his. Why would a judge be allowed to decline? Ibn Kathir gives the reason: in bringing him the case they were not seeking the truth, only what suited their wishes. As-Sa'di says the same, and draws a rule: a scholar who knows that the asker will not be content with a ruling against him is not obliged to judge or to answer him.",
+            "bn": "ফা ইন জাঊকা: তারা যদি আপনার কাছে আসে। তখন নবী ﷺ ফায়সালা করতে পারেন, মুখ ফিরিয়েও নিতে পারেন। তাবারী বলেন, সিদ্ধান্ত তাঁর হাতে। বিচারক কেন ফিরিয়ে দিতে পারবেন? ইবন কাসীর কারণটা বলেন: মামলা নিয়ে এসে তারা সত্য খুঁজছিল না, খুঁজছিল নিজেদের মনমতো কিছু। সা'দীও তা-ই বলেন, আর সেখান থেকে একটি নিয়ম টানেন। আলেম যদি জানেন যে রায় বিপক্ষে গেলে প্রশ্নকারী তা মানবে না, তবে তাকে ফায়সালা বা ফতোয়া দিতে তিনি বাধ্য নন।"
+          },
+          {
+            "en": "Then comes a promise: wa in tu'rid 'anhum fa-lan yadurruka shay'a, if you turn away from them, they will never harm you at all. At-Tabari explains that they will have no power to harm you in religion or in worldly life, so leave their case if that is what you choose. Declining disappoints people, and the fear of what they might say or do can drag a person into a judgement he should not give. Here that fear is taken away first.",
+            "bn": "এরপর আসে এক প্রতিশ্রুতি: ওয়া ইন তু'রিদ আনহুম ফালান ইয়াদুররূকা শাইআ, আপনি মুখ ফিরিয়ে নিলে তারা আপনার কোনো ক্ষতিই করতে পারবে না। তাবারীর ব্যাখ্যায়, দ্বীনের দিক থেকেও নয়, দুনিয়ার দিক থেকেও নয়; তাই চাইলে তাদের মামলা ছেড়ে দিন। না বললে মানুষ মন খারাপ করে। তারা কী বলবে, কী করবে, সেই ভয় একজনকে এমন রায় দিতে টেনে নিতে পারে যা তার দেওয়া উচিত নয়। এখানে আগে সেই ভয়টাই সরিয়ে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Sides Claim the Majority",
+          "bn": "দুই পক্ষেই 'অধিকাংশ আলেম'"
+        },
+        "p": [
+          {
+            "en": "Did that choice last? At-Tabari sets out two camps. Ibrahim an-Nakha'i, ash-Sha'bi and 'Ata' said that it did: a Muslim judge to whom such a case is brought may hear it or leave it, and if he hears it he judges by what is in Allah's Book. 'Ikrimah, Mujahid and as-Suddi said that it was abrogated by the command to judge between them by what Allah sent down. Abu Dawud (3590) records that view from Ibn 'Abbas (RA) and gives no grading for it. Qatadah is quoted on both sides.",
+            "bn": "সেই সুযোগ কি পরেও থেকে গেছে? তাবারী দুই দলের কথা আনেন। ইবরাহীম নাখঈ, শা'বী ও আতা বলেন, আছে। মুসলিম বিচারকের কাছে এমন মামলা এলে তিনি শুনতে পারেন, ছেড়েও দিতে পারেন; শুনলে আল্লাহর কিতাবে যা আছে তা দিয়ে ফায়সালা করবেন। ইকরিমা, মুজাহিদ ও সুদ্দী বলেন, আল্লাহ যা নাযিল করেছেন তা দিয়ে ফায়সালা করার আদেশ এসে একে রহিত করেছে। আবূ দাঊদ (৩৫৯০) এ মত ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, কোনো মান উল্লেখ করেননি। কাতাদার নাম দুই দিকেই পাওয়া যায়।"
+          },
+          {
+            "en": "At-Tabari himself prefers the first view and argues for it. One text abrogates another only when the two cannot both be acted on, and these can: judge between them by what Allah sent down may simply mean, when you choose to judge. Nor, he says, is there a sound report from the Prophet ﷺ that one replaced the other, or a consensus of Muslims. As-Sa'di also says the verse is not abrogated. An-Nahhas, in al-Qurtubi, argues the reverse: the choice belonged to the first days in Madinah, and the later command closed it.",
+            "bn": "তাবারী নিজে প্রথম মতটি পছন্দ করেন, যুক্তিও দেন। দুটি কথা একসঙ্গে মানা অসম্ভব হলে তবেই একটি অন্যটিকে রহিত করে। এখানে দুটোই মানা যায়: আল্লাহ যা নাযিল করেছেন তা দিয়ে ফায়সালা করুন, এর মানে হতে পারে, যখন ফায়সালা করতে চাইবেন তখন। একটি যে অন্যটির জায়গা নিয়েছে, নবী ﷺ থেকে এমন কোনো সহীহ বর্ণনা নেই, মুসলিমদের ইজমাও নেই, এ-ও তাঁর কথা। সা'দীও বলেন, আয়াতটি রহিত নয়। কুরতুবীর উদ্ধৃতিতে নাহহাসের যুক্তি উল্টো: সুযোগটা ছিল মদীনার প্রথম দিনগুলোর জন্য, পরের আদেশ এসে তা বন্ধ করে দেয়।"
+          },
+          {
+            "en": "The two sides even count heads differently. Al-Baghawi says most people of knowledge hold that the ruling stands; an-Nahhas, as al-Qurtubi quotes him, says most scholars hold that it is abrogated. This article takes no position; the reflections on 5:48 and 5:49 give what the commentators add there. It is a question for courts and jurists, not for a reader at home. What neither side disputes is the next clause. Whether a judge may decline or must hear the case, once he judges he has only one way to do it.",
+            "bn": "কোন দিকে বেশি আলেম, তা নিয়েও দুই পক্ষের হিসাব মেলে না। বাগাভী বলেন, অধিকাংশ আলেমের মতে বিধানটি বহাল; কুরতুবীর উদ্ধৃতিতে নাহহাস বলেন, অধিকাংশ আলেমের মতে এটি রহিত। এ আলোচনা কোনো পক্ষ নিচ্ছে না। ৫:৪৮ ও ৫:৪৯-এর আলোচনায় তাফসীরকারদের আরও কথা আছে। তা ছাড়া প্রশ্নটা আদালত আর ফকীহদের, ঘরে বসে পাঠকের মীমাংসা করার নয়। পরের বাক্যটি নিয়ে কিন্তু কোনো পক্ষের আপত্তি নেই। বিচারক ফিরিয়ে দিতে পারুন বা শুনতে বাধ্য হোন, ফায়সালা করতে বসলে তার পথ একটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Half for Some, Full for Others",
+          "bn": "কারও অর্ধেক, কারও পুরো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records two accounts of what brought this down: the case told at 5:41, and a dispute over blood-money. Abu Dawud (3591) has the second and gives no grading: \"Narrated Abdullah ibn Abbas: When this verse was revealed: \"If they do come to thee, either judge between them, or decline to interfere....If thou judge, judge in equity between them.\" Banu an-Nadir used to pay half blood-money if they killed any-one from Banu Qurayzah. When Banu Qurayzah killed anyone from Banu an-Nadir, they would pay full blood-money. So the Messenger of Allah (ﷺ) made it equal between them.\"",
+            "bn": "কোন ঘটনায় এটি নাযিল হলো, তাবারী তার দুটি বিবরণ আনেন: একটি ৫:৪১-এ বলা ঘটনা, অন্যটি রক্তপণ নিয়ে বিবাদ। দ্বিতীয়টি আছে আবূ দাঊদে (৩৫৯১), তিনি কোনো মান উল্লেখ করেননি: \"আবদুল্লাহ ইবন আব্বাস (রাঃ) থেকে বর্ণিত: যখন এ আয়াত নাযিল হলো: 'তারা যদি তোমার কাছে আসে, তবে তাদের মধ্যে ফায়সালা করো অথবা তাদের থেকে মুখ ফিরিয়ে নাও... আর যদি ফায়সালা করো, তবে তাদের মধ্যে ইনসাফের সঙ্গে ফায়সালা করো।' বনূ নাযীর বনূ কুরাইযার কাউকে হত্যা করলে অর্ধেক রক্তপণ দিত। আর বনূ কুরাইযা বনূ নাযীরের কাউকে হত্যা করলে তাদের পুরো রক্তপণ দিত। তখন রাসূলুল্লাহ ﷺ তাদের মধ্যে তা সমান করে দিলেন।\""
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, tells it from the weaker side. The ruling of an-Nadir's own leader gave a man of an-Nadir two payments and a man of Qurayzah one. Qurayzah would not accept that, and said: let us take our case to Muhammad. In this telling, those who came had been given half. How the two accounts fit together is taken up at 5:44. In both, the same thing had gone wrong: the measure changed with a person's rank. Judging with justice meant one measure for both.",
+            "bn": "তাবারীর বর্ণনায় ইবন যায়দ ঘটনাটা বলেন দুর্বল পক্ষের দিক থেকে। নাযীরের এক নেতার ফায়সালায় নাযীরের লোকের জন্য ছিল দুই রক্তপণ, কুরাইযার লোকের জন্য এক। কুরাইযা তা মানতে চাইল না। বলল, আমরা মুহাম্মাদের কাছে বিচার নিয়ে যাব। এ বর্ণনায় তাহলে যারা এসেছিল, তারা ছিল অর্ধেক পাওয়া মানুষ। দুই বিবরণ কীভাবে মেলে, সে কথা আছে ৫:৪৪-এর আলোচনায়। দুটোতেই গোলমালটা একই: মানুষের মর্যাদা দেখে মাপ বদলে যাচ্ছিল। ইনসাফের ফায়সালা মানে দুজনের জন্য এক মাপ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qist, Owed Even to Them",
+          "bn": "তাদেরও পাওনা ইনসাফ"
+        },
+        "p": [
+          {
+            "en": "Fa-hkum baynahum bil-qist: judge between them with qist. Mujahid's explanation is one word, justice. Ibn Kathir adds: even if they are wrongdoers who have left the way of justice themselves. As-Sa'di says it still more plainly: even if they are wrongdoers and enemies, let that not keep you from being just between them. The same duty is given to all believers in 5:8. At-Tabari also notes how close the opposite lies: aqsata means he was just, while qasata means he was unjust, as in 72:15.",
+            "bn": "ফাহকুম বাইনাহুম বিল কিসত: তাদের মধ্যে কিসত দিয়ে ফায়সালা করুন। মুজাহিদের ব্যাখ্যা এক শব্দের, ইনসাফ। ইবন কাসীর যোগ করেন, তারা নিজেরা ইনসাফের পথ ছেড়ে দেওয়া জালিম হলেও। সা'দী আরও সোজা করে বলেন: তারা জালিম ও শত্রু হলেও তা যেন আপনাকে তাদের মধ্যে ইনসাফ করতে বাধা না দেয়। একই দায়িত্ব ৫:৮ আয়াতে সব মুমিনকে দেওয়া হয়েছে। উল্টো অর্থটা কত কাছে, তাবারী তা-ও দেখান: আকসাতা মানে সে ইনসাফ করল, আর কাসাতা মানে সে জুলুম করল, যেমন ৭২:১৫ আয়াতে।"
+          },
+          {
+            "en": "Then the verse gives its reason: inna Allaha yuhibbu al-muqsitin, Allah loves those who act justly. Al-Baghawi sets beside it the hadith of the just on pulpits of light, which Muslim records (1827); the reflection on 38:26 has its wording. The verse describes certain people of that time and what they did. It licenses nothing against any Jew living today, or against any other person or community. Its command about those very people was fairness, so whoever uses it to excuse contempt has turned it against itself.",
+            "bn": "এরপর আয়াত কারণটা জানায়: ইন্নাল্লাহা ইউহিব্বুল মুকসিতীন, আল্লাহ ইনসাফকারীদের ভালোবাসেন। বাগাভী এর পাশে আনেন নূরের মিম্বরে বসা ইনসাফকারীদের হাদীস, যা মুসলিমে আছে (১৮২৭); এর পাঠ আছে ৩৮:২৬-এর আলোচনায়। আয়াতটি সে সময়ের কিছু মানুষ আর তাদের কাজের বর্ণনা দেয়। আজকের কোনো ইহুদির বিরুদ্ধে, কিংবা অন্য কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। ঠিক ওই মানুষগুলোকে নিয়েই এর আদেশ ছিল ইনসাফ। তাই যে একে ঘৃণার অজুহাত বানায়, সে আয়াতটিকে তার নিজের বিরুদ্ধেই দাঁড় করায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What My Ear Has Accepted",
+          "bn": "আমার কান যা মেনে নিয়েছে"
+        },
+        "p": [
+          {
+            "en": "Most of us will never hold a court, yet people bring us their quarrels: two children, two relatives, two colleagues. The judge with the full sleeve is not so far away. Someone reaches me early, or is dearer to me, or once did me a favour, and I stop looking at the opponent. Before I say who was wrong, I can ask the absent person. If I cannot be fair, because I am too close or too angry, I say so and step back, and I trust that refusing will not ruin me.",
+            "bn": "আমাদের বেশির ভাগ মানুষ কোনোদিন আদালতে বসবে না। তবু মানুষ আমাদের কাছে ঝগড়া নিয়ে আসে: দুই সন্তান, দুই আত্মীয়, দুই সহকর্মী। আস্তিনভরা ঘুষের সেই বিচারক খুব দূরের কেউ নয়। এক পক্ষ আমার কাছে আগে পৌঁছায়, বা আমার বেশি আপন, বা কোনোদিন উপকার করেছিল, আর আমি অন্য পক্ষের দিকে তাকানো বন্ধ করে দিই। কে দোষী বলার আগে যে সামনে নেই তাকে জিজ্ঞেস করি। খুব আপন বলে বা খুব রেগে আছি বলে ইনসাফ করতে না পারলে সে কথা বলে সরে দাঁড়াই। ভরসা রাখি, না বলায় আমার সর্বনাশ হবে না।"
+          },
+          {
+            "en": "The other half of the verse is about what I eat. Ma'arif al-Qur'an describes a bribe as taking payment for what one was already bound to do, and gives the example of an official, paid his salary, who also takes something from the person whose file is on his desk. The envelope may be called tea money, thanks or a gift. So I can look at my own income with one question: would this have come to me if I had simply done my duty? And what I have accepted wrongly can still be given back.",
+            "bn": "আয়াতের অন্য দিকটা আমার খাওয়া নিয়ে। যে কাজ করা আগে থেকেই আমার দায়িত্ব, তার জন্য বিনিময় নেওয়াকে মাআরিফুল কুরআন ঘুষ বলে। উদাহরণ দেয় এমন কর্মচারীর, যে বেতন পায়, আবার যার ফাইল টেবিলে আছে তার কাছ থেকেও কিছু নেয়। খামটার নাম হতে পারে চা-নাশতার টাকা, খুশি হয়ে দেওয়া বা উপহার। তাই নিজের আয়ের দিকে একটা প্রশ্ন নিয়ে তাকাতে পারি: আমি শুধু দায়িত্বটুকু পালন করলে কি এটা আমার কাছে আসত? আর অন্যায়ভাবে যা নিয়ে ফেলেছি, তা এখনো ফিরিয়ে দেওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "5:43": {
     "sections": [
       {

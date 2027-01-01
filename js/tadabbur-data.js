@@ -73603,6 +73603,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When something ends between you and another person, pay what is due without being asked, then remember grace: give or forgive a little more than anyone could demand.",
     "lessonBn": "কারও সঙ্গে কিছু শেষ হয়ে গেলে চাওয়ার আগেই তার পাওনা মিটিয়ে দিন। তারপর অনুগ্রহের কথা মনে রাখুন: কেউ যতটুকু দাবি করতে পারে, তার চেয়ে একটু বেশি দিন বা ছেড়ে দিন।"
+  },
+  "5:42": {
+    "reflectionEn": "They listened readily to what was false, and ate what was never theirs. Then people of that kind might walk in and ask for a verdict. The Prophet ﷺ was given two honest choices: judge between them, or turn away. He was promised that turning away would bring him no harm. What he was not given was a third choice, to judge them unfairly because of what they were. If you judge, judge with justice, for Allah loves those who act justly. I may never sit in court, yet I hear two sides at home, at work, among friends. Has one side's gift, or charm, or closeness already reached me before the other has spoken? And do I still owe fairness to someone I have good reason to distrust?",
+    "reflectionBn": "মিথ্যা কথায় তারা সহজেই কান দিত, আর যা নিজের নয় তা খেত। এমন মানুষই হয়তো এসে ফায়সালা চাইবে। নবী ﷺ-কে দুটি সৎ পথ দেওয়া হলো: তাদের মধ্যে ফায়সালা করুন, নয়তো মুখ ফিরিয়ে নিন। কথা দেওয়া হলো, মুখ ফিরিয়ে নিলে তাঁর কোনো ক্ষতি হবে না। কিন্তু তৃতীয় কোনো পথ খোলা রাখা হলো না যে, তারা এমন লোক বলে তাদের বিচারটা একটু বাঁকা হবে। ফায়সালা করলে ইনসাফের সঙ্গেই করতে হবে, কারণ আল্লাহ ইনসাফকারীদের ভালোবাসেন। আমি হয়তো কোনোদিন আদালতে বসব না। তবু ঘরে, কাজের জায়গায়, বন্ধুদের মাঝে দুই পক্ষের কথা আমাকে শুনতে হয়। এক পক্ষের উপহার, মিষ্টি কথা বা ঘনিষ্ঠতা কি অন্য পক্ষ মুখ খোলার আগেই আমার কাছে পৌঁছে গেছে? আর যাকে অবিশ্বাস করার যথেষ্ট কারণ আছে, তার প্রতিও কি আমি ইনসাফ করি?",
+    "pointsEn": [
+      "Whose version of a quarrel have I accepted lately without once asking the other person?",
+      "Has a gift, a favour or a friendship ever made me slower to see that someone was in the wrong?",
+      "Is there money or a benefit in my life that I would be uneasy to explain if I were asked where it came from?",
+      "When I cannot judge a matter fairly, am I willing to step back, or do I give an opinion anyway?",
+      "To which person I dislike do I still owe a fair hearing?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কোন ঝগড়ায় আমি এক পক্ষের কথা মেনে নিয়েছি, অথচ অন্যজনকে একবারও জিজ্ঞেস করিনি?",
+      "কোনো উপহার, উপকার বা বন্ধুত্বের কারণে কারও অন্যায় চোখে পড়তে কি আমার কখনো দেরি হয়েছে?",
+      "আমার জীবনে কি এমন টাকা বা সুবিধা আছে, কোথা থেকে এল জিজ্ঞেস করলে যার জবাব দিতে অস্বস্তি হবে?",
+      "কোনো বিষয়ে ইনসাফ করে মত দিতে না পারলে আমি কি সরে দাঁড়াই, নাকি তবু একটা মত দিয়ে বসি?",
+      "যাদের আমি অপছন্দ করি, তাদের মধ্যে কার কথা মন দিয়ে শোনা এখনো আমার কাছে পাওনা?"
+    ],
+    "lessonEn": "Do not feed on what is not yours or on what is not true; and when people bring you their dispute, step back honestly or be fair to everyone in it.",
+    "lessonBn": "যা আপনার নয় তা খাবেন না, যা সত্য নয় তাতে কান দেবেন না। আর মানুষ বিবাদ নিয়ে এলে হয় সৎভাবে সরে দাঁড়ান, নয়তো সবার সঙ্গেই ইনসাফ করুন।"
   }
 };
 
