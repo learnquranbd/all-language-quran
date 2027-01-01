@@ -76361,6 +76361,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You will be brought before Allah with a witness to all you did, good and bad; live today so that there is something good to be said.",
     "lessonBn": "আপনাকে আল্লাহর সামনে আনা হবে, সঙ্গে থাকবে আপনার ভালো-মন্দ সব কাজের সাক্ষী। আজকের দিনটা এমনভাবে কাটান, যেন বলার মতো ভালো কিছু থাকে।"
+  },
+  "8:26": {
+    "reflectionEn": "Think of a year when you were small in someone else's place: few friends, little money, a voice nobody waited to hear. This verse asks the believers to go back to such a time on purpose. You were few. You were held to be weak. You were afraid of being snatched away. Then came three gifts: a place to go, help that made you strong, and good things to live on. The verse does not say, so be proud. It says, so that you might be grateful. I notice how quickly I retell my hard years as proof of my own effort. Whose door opened for me? Who stood beside me? And who is now as small and frightened as I was, waiting near my door?",
+    "reflectionBn": "এমন একটা বছরের কথা ভাবুন, যখন অন্যের জায়গায় আপনি ছিলেন ছোট একজন মানুষ। বন্ধু কম, টাকা কম, আপনার কথা শোনার জন্য কেউ অপেক্ষা করে না। এ আয়াত মুমিনদের ইচ্ছে করেই তেমন এক সময়ে ফিরে যেতে বলে। তোমরা ছিলে অল্প। তোমাদের দুর্বল ভাবা হতো। ভয় ছিল, কখন কে ছোঁ মেরে নিয়ে যায়। তারপর এল তিনটি দান: যাওয়ার মতো একটা জায়গা, শক্তি জোগানো সাহায্য, আর বেঁচে থাকার ভালো ভালো জিনিস। আয়াত বলে না, তাই গর্ব করো। বলে, যাতে তোমরা শোকর করো। খেয়াল করি, নিজের কষ্টের বছরগুলোর গল্প আমি কত সহজে নিজের কৃতিত্বের গল্প বানিয়ে ফেলি। কার দরজা আমার জন্য খুলেছিল? কে পাশে দাঁড়িয়েছিল? আর আমি যেমন ছিলাম, তেমনই ছোট আর ভীত কে আজ আমার দরজার কাছে অপেক্ষা করছে?",
+    "pointsEn": [
+      "Which year of my life do I need to remember honestly, before comfort rewrites it?",
+      "When I tell the story of how I came through, where does Allah appear in it, and how late?",
+      "Whose home, hand or good word did Allah use to shelter me, and have I ever thanked them?",
+      "What good thing on my table today would have seemed out of reach to me ten years ago?",
+      "Who near me is few, weak or afraid right now, and what shelter could I offer this week?"
+    ],
+    "pointsBn": [
+      "আরাম এসে স্মৃতি বদলে দেওয়ার আগে জীবনের কোন বছরটা আমার সততার সঙ্গে মনে করা দরকার?",
+      "কষ্ট পেরিয়ে আসার গল্প যখন বলি, আল্লাহর কথা সেখানে কোথায় আসে, আর কত দেরিতে?",
+      "কার ঘর, কার হাত বা কার ভালো কথা দিয়ে আল্লাহ আমাকে আশ্রয় দিয়েছিলেন? তাঁকে কি কখনো ধন্যবাদ জানিয়েছি?",
+      "আজ আমার সামনে এমন কোন ভালো জিনিস আছে, যা দশ বছর আগে নাগালের বাইরে মনে হতো?",
+      "আমার আশেপাশে এখন কে একা, দুর্বল বা ভীত? এ সপ্তাহে তাকে আমি কী আশ্রয় দিতে পারি?"
+    ],
+    "lessonEn": "Remember the time you were weak, name the One who sheltered you, and let the memory make you grateful to Him and gentle with whoever is weak now.",
+    "lessonBn": "নিজের দুর্বল সময়টা মনে রাখুন, কে আশ্রয় দিয়েছিলেন তাঁর নাম নিন। সে স্মৃতি আপনাকে তাঁর প্রতি কৃতজ্ঞ করুক, আর আজ যে দুর্বল তার প্রতি কোমল করুক।"
   }
 };
 

@@ -2451,6 +2451,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Memory Between Two Cautions",
+          "bn": "দুই সতর্কতার মাঝে এক স্মৃতি"
+        },
+        "p": [
+          {
+            "en": "Wa-dhkuru: and remember. The verse before this one warned of a trial that does not stop at the wrongdoers (8:25), and the verse after it forbids betrayal (8:27). Between the two stands a memory. At-Tabari calls it a reminder from Allah to the Companions of His Messenger ﷺ, and sincere counsel. He ties it back to 8:24: answer Allah when He calls you to what gives you life, even when the command is hard on you, for He makes it easy through your obedience.",
+            "bn": "ওয়াযকুরূ: আর স্মরণ করো। এর আগের আয়াতে ছিল এমন এক ফিতনার সতর্কতা, যা শুধু জালিমদের উপর থেমে থাকে না (৮:২৫)। পরের আয়াতে আছে খিয়ানতের নিষেধ (৮:২৭)। দুইয়ের মাঝখানে একটি স্মৃতি। তাবারী বলেন, এ হলো রাসূল ﷺ-এর সাহাবীদের প্রতি আল্লাহর স্মরণ করিয়ে দেওয়া, আর আন্তরিক উপদেশ। তিনি একে ৮:২৪ আয়াতের সঙ্গে জুড়ে দেন: যা তোমাদের জীবন দেয়, আল্লাহ সেদিকে ডাকলে সাড়া দাও, হুকুমটা কষ্টের হলেও। তোমাদের আনুগত্যের কারণেই তিনি তা সহজ করে দেন।"
+          },
+          {
+            "en": "The proof at-Tabari offers is their own past. Allah will do this for you, he says in effect, as He did when you believed and followed Him while you were few. Ma'arif al-Qur'an hears the same purpose: the verse recalls things that could make the divine commands easy to carry, and so draws the listeners towards obedience. A person who is asked for something difficult is not first given an argument here. He is asked to look back at what he has already been carried through.",
+            "bn": "তাবারী যে প্রমাণ দেন, তা তাঁদের নিজেদেরই অতীত। তাঁর কথার সার হলো, আল্লাহ তোমাদের জন্য এটা করবেন, যেমন করেছিলেন তখন, যখন তোমরা অল্প কজন ঈমান এনে তাঁর পথে চলেছিলে। মাআরিফুল কুরআনও উদ্দেশ্যটা এভাবেই দেখে: আয়াতটি এমন কিছু কথা মনে করায় যাতে আল্লাহর হুকুম মানা সহজ হয়, আর শ্রোতার মন আনুগত্যের দিকে ঝোঁকে। কঠিন কিছু চাওয়ার সময় এখানে আগে যুক্তি দেওয়া হয়নি। বলা হয়েছে, পেছনে তাকিয়ে দেখো, কত কিছু তোমাদের পার করে আনা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Few, Overpowered, and Afraid",
+          "bn": "অল্প, অসহায় আর ভীত"
+        },
+        "p": [
+          {
+            "en": "Three descriptions come in a row. Qalil, few: al-Baghawi says few in number. Mustad'afun, held to be weak: as-Sa'di explains it as subdued under the rule of others, and the Muyassar as overpowered. At-Tabari says what that weakness cost them. The disbelievers thought them weak and so tried to turn them from their religion, and hurt them in their persons and their honour. Ibn Kathir adds that they were in hiding and hard pressed, and calls them poor as well.",
+            "bn": "পরপর তিনটি বর্ণনা। কালীল, অল্প: বাগাভী বলেন, সংখ্যায় অল্প। মুসতাদআফূন, যাদের দুর্বল গণ্য করা হয়: সা'দী এর ব্যাখ্যা করেন, অন্যের শাসনের নিচে দমিত, আর মুয়াসসার বলে পরাভূত। সেই দুর্বলতার দাম কী ছিল, তাবারী তা জানান। কাফিররা তাঁদের দুর্বল ভেবে দীন থেকে ফেরানোর চেষ্টা করত, আর তাঁদের জান ও সম্মানে আঘাত দিত। ইবন কাসীর যোগ করেন, তাঁরা লুকিয়ে থাকতেন, ছিলেন নিরুপায়। তিনি তাঁদের দরিদ্রও বলেন।"
+          },
+          {
+            "en": "Who were they, and where? Al-Baghawi opens his comment with an address: O company of Emigrants. For him, al-Qurtubi and the Muyassar, the land is the land of Makkah. Al-Qurtubi relays al-Kalbi: it came down about the Emigrants, and describes their state before the Hijra, at the beginning of Islam. 'Ikrima, in at-Tabari, also places it in Makkah, with the Prophet ﷺ and those who followed him from Quraysh, its allies and its clients. Qatada has a wider answer, which comes below.",
+            "bn": "তাঁরা কারা, আর কোথায়? বাগাভী তাঁর ব্যাখ্যা শুরুই করেন সম্বোধন দিয়ে: হে মুহাজিরের দল। তাঁর মতে, কুরতুবী ও মুয়াসসারের মতেও, এ জমিন হলো মক্কার জমিন। কুরতুবী কালবীর কথা আনেন: আয়াতটি নাযিল হয়েছে মুহাজিরদের ব্যাপারে, হিজরতের আগে ইসলামের শুরুর দিকে তাঁদের যে অবস্থা ছিল তার বর্ণনা দিয়ে। তাবারীতে ইকরিমাও একে মক্কায় রাখেন, নবী ﷺ এবং কুরাইশ, তাদের মিত্র ও মাওয়ালীদের মধ্যে যাঁরা তাঁর অনুসারী ছিলেন, তাঁদের সঙ্গে। কাতাদার উত্তর আরও বিস্তৃত, তা নিচে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Hands Did They Fear?",
+          "bn": "কাদের হাতের ভয় ছিল?"
+        },
+        "p": [
+          {
+            "en": "Takhafuna an yatakhattafakumu n-nas: you feared that people would snatch you away. Al-Qurtubi defines khatf as taking quickly, and the Muyassar keeps that speed in its paraphrase. At-Tabari spells out the dread: that they would be seized, killed, and uprooted to the last one. The same verb is in 28:57, where some Makkans excuse themselves from faith by saying they would be snatched from their land, and in 29:67, whose reflection tells of people being snatched all around a safe sanctuary.",
+            "bn": "তাখাফূনা আই ইয়াতাখাত্তাফাকুমুন নাস: তোমরা ভয় করতে, মানুষ তোমাদের ছোঁ মেরে নিয়ে যাবে। কুরতুবীর সংজ্ঞায় খাতফ মানে দ্রুত তুলে নেওয়া, আর মুয়াসসারের ভাষ্যেও এই দ্রুততার কথা আছে। ভয়টা কেমন ছিল, তাবারী তা খুলে বলেন: তাঁদের ধরে ফেলা হবে, হত্যা করা হবে, একজনও বাকি না রেখে উপড়ে ফেলা হবে। একই ক্রিয়া আছে ২৮:৫৭ আয়াতে, যেখানে মক্কার কিছু লোক ঈমান না আনার অজুহাত দেয় যে তাদের দেশ থেকে ছোঁ মেরে তুলে নেওয়া হবে। আছে ২৯:৬৭ আয়াতেও। নিরাপদ হারামের চারপাশে মানুষকে ছিনিয়ে নেওয়ার কথা সেই আয়াতের আলোচনায় বলা আছে।"
+          },
+          {
+            "en": "Who are these people? The commentators differ. At-Tabari sets out two sides. Some said the disbelievers of Quraysh, and he cites 'Ikrima. Others said people other than Quraysh: Wahb ibn Munabbih says Persia, and elsewhere Persia and Rome. Al-Baghawi himself says the disbelievers of Makkah, then gives 'Ikrima's view as the disbelievers of the Arabs, and Wahb's as Persia and Rome. Ibn Kathir joins them all: idolaters, Magians and Romans, from every side, were hostile to a group so few.",
+            "bn": "এই মানুষেরা কারা? তাফসীরকারদের মত এক নয়। তাবারী দুটি পক্ষ সাজান। কেউ বলেছেন কুরাইশের কাফিররা, এর জন্য তিনি ইকরিমার কথা আনেন। অন্যরা বলেছেন, কুরাইশ নয়, অন্য কেউ। ওয়াহব ইবন মুনাব্বিহ বলেন পারস্য, অন্যত্র পারস্য ও রোম। বাগাভী নিজে বলেন মক্কার কাফিররা। এরপর ইকরিমার মত দেন আরবের কাফিররা, আর ওয়াহবের মত পারস্য ও রোম। ইবন কাসীর সবাইকে একসঙ্গে ধরেন: মুশরিক, মাজূসী ও রোমান, চারদিকের সবাই এই অল্প কজন মানুষের বিরোধী ছিল।"
+          },
+          {
+            "en": "At-Tabari chooses, and gives his reason. The view closest to correct, he says, is that the idolaters of Quraysh are meant, because before the Hijra the Muslims did not fear anyone else for their lives: Quraysh were the nearest to them, the harshest on them, and far greater in number. One more report, from al-Kalbi or Qatada or both, moves the scene to another day: the verse came down on the day of Badr, when they feared being snatched away. Even so, the fear is the same. Only the day changes.",
+            "bn": "তাবারী একটি মত বেছে নেন, কারণও দেখান। তাঁর কাছে সঠিকের সবচেয়ে কাছের মত হলো, এখানে কুরাইশের মুশরিকরাই উদ্দেশ্য। কারণ হিজরতের আগে মুসলিমরা অন্য কারও হাতে প্রাণ হারানোর ভয় করতেন না। কুরাইশরাই ছিল তাঁদের সবচেয়ে কাছে, সবচেয়ে কঠোর, আর সংখ্যায় অনেক বেশি। কালবী বা কাতাদা, অথবা দুজনেরই আরেকটি বর্ণনা দৃশ্যটা সরিয়ে দেয়: আয়াত নাযিল হয়েছে বদরের দিনে, যখন তাঁরা ছোঁ মেরে তুলে নেওয়ার ভয়ে ছিলেন। তাতেও ভয়টা একই থাকে। বদলায় কেবল দিনটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada Recalls a Hungry People",
+          "bn": "কাতাদার মনে ক্ষুধার দিন"
+        },
+        "p": [
+          {
+            "en": "Qatada, in both at-Tabari and Ibn Kathir, hears the verse speak of the Arabs as a whole. He describes his own people without softening anything: lowly and poor, hungry, scarcely clothed, far astray, eaten by others and never the ones who ate. Ibn Kathir's text has them pinned between Persia and Rome, with nothing in their land that anyone would envy. Then Allah brought Islam, gave them a firm place in the lands, widened their provision, and raised them to rule.",
+            "bn": "কাতাদার কথা তাবারী ও ইবন কাসীর দুজনেই এনেছেন। তাঁর মতে আয়াতটি গোটা আরব জাতির কথা বলছে। নিজের জাতির বর্ণনা দিতে গিয়ে তিনি কিছুই নরম করেন না: তারা ছিল হীন ও গরিব, ক্ষুধার্ত, গায়ে কাপড় প্রায় নেই, পথ থেকে অনেক দূরে। অন্যেরা তাদের খেত, তারা কাউকে খেতে পারত না। ইবন কাসীরের পাঠে আছে, তারা আটকে ছিল পারস্য আর রোমের মাঝখানে, আর তাদের দেশে হিংসা করার মতো কিছুই ছিল না। তারপর আল্লাহ ইসলাম আনলেন, তাদের দেশে দেশে প্রতিষ্ঠা দিলেন, রিযিক বাড়িয়ে দিলেন, শাসনের আসনে তুললেন।"
+          },
+          {
+            "en": "This is a Successor talking to his own listeners about their grandparents, and the point he draws is thanks. Through Islam, he tells them, Allah gave you what you see, so be grateful to Him for His favours; your Lord is a giver who loves gratitude, and grateful people are given more. Nothing in his words makes rule over others a right, or any nation low by nature. The people he calls lowest are his own. What lifted them, he insists, was a gift. The promise of more for the thankful is the subject of 14:7.",
+            "bn": "একজন তাবিঈ এখানে নিজের শ্রোতাদের কাছে তাদেরই দাদা-পরদাদার কথা বলছেন, আর তা থেকে তিনি বের করেন শোকরের শিক্ষা। তিনি বলেন, তোমরা যা দেখছ তা আল্লাহ ইসলামের মাধ্যমেই দিয়েছেন, তাই তাঁর নিয়ামতের শোকর করো। তোমাদের রব দাতা, শোকর ভালোবাসেন, আর শোকরকারীরা আরও পায়। অন্যের উপর কর্তৃত্ব কারও অধিকার, কিংবা কোনো জাতি স্বভাবেই নিচু, এমন কথা তিনি বলেননি। যাদের তিনি সবচেয়ে নিচু বলছেন, তারা তাঁর নিজের লোক। যা তাদের তুলেছে, তাঁর জোর দিয়ে বলা কথা, তা ছিল দান। শোকরকারীকে বাড়িয়ে দেওয়ার ওয়াদা ১৪:৭ আয়াতের আলোচনার বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drawn In, Not Merely Arrived",
+          "bn": "শুধু পৌঁছানো নয়, কাছে টেনে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-awakum: then He sheltered you. Al-Qurtubi separates two verbs that sound alike. Awa with a long first vowel means to draw someone in to oneself; with a short one it means to go and join someone. The verse uses the long form, so the people here are the ones taken in. At-Tabari paraphrases: He made for you a refuge to which you could go for safety from them. The same verb speaks to the Prophet ﷺ in 93:6: did He not find you an orphan, and give shelter?",
+            "bn": "ফাআওয়াকুম: তারপর তিনি তোমাদের আশ্রয় দিলেন। কুরতুবী কাছাকাছি উচ্চারণের দুটি ক্রিয়া আলাদা করেন। শুরুর স্বর দীর্ঘ হলে অর্থ কাউকে নিজের কাছে টেনে নেওয়া, হ্রস্ব হলে অর্থ নিজে গিয়ে কারও সঙ্গে যোগ দেওয়া। আয়াতে এসেছে দীর্ঘ রূপটি, তাই এখানে মানুষগুলোকে কাছে টেনে নেওয়া হয়েছে। তাবারীর ভাষ্য: তিনি তোমাদের জন্য এমন এক ঠিকানা করে দিলেন, যেখানে গিয়ে তোমরা তাদের হাত থেকে বাঁচতে পারো। ৯৩:৬ আয়াতে নবী ﷺ-কে একই ক্রিয়ায় বলা হয়েছে: তিনি কি আপনাকে এতিম পাননি, তারপর আশ্রয় দেননি?"
+          },
+          {
+            "en": "Where was the refuge? As-Suddi, in at-Tabari, says: to the Ansar, in Madinah. Al-Qurtubi gives the Ansar as the answer of Ibn 'Abbas (RA) and Madinah as that of as-Suddi, and remarks that the meaning is one. A city shelters nobody until someone in it opens a door. Ibn Kathir says Allah appointed its people for them: they gave shelter and help, shared their wealth, and spent their very lives in obedience. What that welcome looked like inside one house is told in the reflection on 59:9.",
+            "bn": "সে আশ্রয় কোথায়? তাবারীতে সুদ্দী বলেন, মদীনায়, আনসারদের কাছে। কুরতুবীর বর্ণনায় 'আনসারদের কাছে' কথাটি ইবন আব্বাস (রাঃ)-এর, আর 'মদীনায়' কথাটি সুদ্দীর। তিনি মন্তব্য করেন, অর্থ একই। ভেতর থেকে কেউ দরজা না খুললে কোনো শহরই কাউকে আশ্রয় দেয় না। ইবন কাসীর বলেন, আল্লাহ মদীনার লোকদের তাঁদের জন্য ঠিক করে দিয়েছিলেন। তাঁরা আশ্রয় দিলেন, সাহায্য করলেন, নিজেদের সম্পদ ভাগ করলেন, আনুগত্যের পথে জীবনও ঢেলে দিলেন। একটি ঘরের ভেতরে সেই আপ্যায়ন কেমন ছিল, তা ৫৯:৯ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength Lent, Then Good Things",
+          "bn": "আগে শক্তি, তারপর ভালো রিযিক"
+        },
+        "p": [
+          {
+            "en": "Wa-ayyadakum bi-nasrihi: and He strengthened you with His help. Through whom? At-Tabari first speaks of help against the enemy at Badr, and later says the help was the Ansar. Al-Baghawi joins them: He made you strong on the day of Badr through the Ansar. Al-Kalbi, whom he quotes next, says through the angels. Al-Qurtubi gives simply His aid, then lists the Ansar and the angels as things that were said. In 8:62 the same verb returns, with help and believers named side by side.",
+            "bn": "ওয়া আইয়াদাকুম বিনাসরিহি: আর তাঁর সাহায্য দিয়ে তোমাদের শক্তিশালী করলেন। কাদের মাধ্যমে? তাবারী প্রথমে বলেন বদরে শত্রুর বিরুদ্ধে সাহায্যের কথা, পরে বলেন, সে সাহায্য আনসাররা। বাগাভী দুটোকে মিলিয়ে দেন: বদরের দিন আনসারদের দিয়ে তিনি তোমাদের শক্তি দিয়েছেন। এরপর তিনি কালবীর কথা আনেন: ফেরেশতাদের দিয়ে। কুরতুবী সোজাসুজি বলেন তাঁর সাহায্য, তারপর 'বলা হয়েছে' বলে আনসার ও ফেরেশতা দুটোই উল্লেখ করেন। ৮:৬২ আয়াতে একই ক্রিয়া আবার আসে, সেখানে সাহায্য আর মুমিনদের নাম পাশাপাশি।"
+          },
+          {
+            "en": "Wa-razaqakum mina t-tayyibat: and He provided you with good things. Al-Qurtubi and al-Baghawi say the spoils, and al-Baghawi adds that Allah made them lawful for this community and for none before it, a point the reflection on 8:69 takes up. The Muyassar leaves the word open: good things, of which the spoils are a part. Ibn Kathir reads provision after poverty. As-Sa'di pairs each gift with what it replaced: help after humiliation, many after few, sufficiency after want.",
+            "bn": "ওয়া রাযাকাকুম মিনাত তাইয়িবাত: আর ভালো ভালো জিনিস থেকে তোমাদের রিযিক দিলেন। কুরতুবী ও বাগাভী বলেন, গনীমত। বাগাভী যোগ করেন, আল্লাহ তা এই উম্মতের জন্য হালাল করেছেন, আগে কারও জন্য করেননি। ৮:৬৯ আয়াতের আলোচনায় কথাটি বিস্তারিত আছে। মুয়াসসার শব্দটাকে খোলা রাখে: ভালো জিনিস, গনীমত যার একটা অংশ। ইবন কাসীর দেখেন দারিদ্র্যের পরে রিযিক। সা'দী প্রতিটি দানের পাশে রাখেন আগের অভাবটিকে: লাঞ্ছনার পরে সাহায্য, অল্পের পরে আধিক্য, অভাবের পরে সচ্ছলতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted, and Tested Even So",
+          "bn": "গোনা হলো, তবু পরীক্ষা এল"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse. A general one, in Sahih Muslim (149), touches the same memory of numbers and fear. It comes from Hudhayfa (RA), and it is not about the verse's revelation. Al-Bukhari has the report too (3060), in different wording, and his versions do not agree on the count: fifteen hundred in one, five hundred in another, six hundred to seven hundred in a third. Muslim's version is given whole in the next paragraph.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। তবে সহীহ মুসলিমের (১৪৯) একটি সাধারণ হাদীস সংখ্যা আর ভয়ের এই একই স্মৃতি ছুঁয়ে যায়। বর্ণনা করেছেন হুযাইফা (রাঃ), আর তা আয়াতটির নাযিল হওয়া নিয়ে নয়। বুখারীও (৩০৬০) এটি এনেছেন ভিন্ন শব্দে। তাঁর বর্ণনাগুলোতে সংখ্যা এক নয়: একটিতে পনেরোশো, আরেকটিতে পাঁচশো, তৃতীয়টিতে ছয়শো থেকে সাতশো। মুসলিমের বর্ণনাটি পরের অনুচ্ছেদে পুরোটা দেওয়া হলো।"
+          },
+          {
+            "en": "\"Hudhaifa reported: We were in the company of the Messenger of Allah (ﷺ) when he said. Count for me those who profess al-Islam. We said: Messenger of Allah, do you entertain any fear concerning us and we are (at this time) between six hundred and seven hundred (in strength). He (the Holy Prophet) remarked: You don't perceive; you may be put to some trial, He (the narrator) said: We actually suffered trial so much so that some of our men were constrained to offer their prayers in concealment.\"",
+            "bn": "\"হুযাইফা (রাঃ) বলেন: আমরা আল্লাহর রাসূল ﷺ-এর সঙ্গে ছিলাম। তিনি বললেন: কতজন মুখে ইসলামের কথা বলে, আমার জন্য গুনে দাও। আমরা বললাম: হে আল্লাহর রাসূল, আমরা ছয়শো থেকে সাতশো জন, তবু আপনি আমাদের নিয়ে ভয় করছেন? তিনি বললেন: তোমরা জানো না, হয়তো তোমাদের পরীক্ষায় ফেলা হবে। তিনি বলেন: এরপর সত্যিই আমরা পরীক্ষায় পড়লাম, এমনকি আমাদের কেউ কেউ গোপনে ছাড়া সালাত পড়তে পারত না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Set beside the verse, and this is our own reading, the report keeps the memory honest. The people who had been few were now hundreds, and the number made them feel safe. He did not share their confidence, and a time came when some of them prayed in secret again. Safety had been given, and it could be tested. So the verse does not say that you were weak once and never will be again. It asks what you did with the shelter while you had it.",
+            "bn": "আয়াতের পাশে রাখলে, আর এ আমাদের নিজেদের পাঠ, হাদীসটি স্মৃতিকে সৎ রাখে। যাঁরা একদিন হাতে গোনা ছিলেন, তাঁরা তখন কয়েকশো, আর সংখ্যাটাই তাঁদের নিরাপদ বোধ করাচ্ছিল। নবী ﷺ সেই নিশ্চিন্ত ভাবে সায় দেননি। পরে এমন সময় এল, যখন তাঁদের কেউ কেউ আবার গোপনে সালাত পড়েছেন। নিরাপত্তা ছিল দান, আর তা পরীক্ষায়ও পড়তে পারে। তাই আয়াত বলে না, একদিন দুর্বল ছিলে, আর কখনো হবে না। জানতে চায়, আশ্রয় যখন হাতে ছিল, তা নিয়ে তোমরা কী করলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Shelter Was For",
+          "bn": "আশ্রয় দেওয়া হলো যে জন্য"
+        },
+        "p": [
+          {
+            "en": "La'allakum tashkurun: that you might be grateful. At-Tabari glosses it as a purpose, so that you thank Him for what He provided and for His other favours to you. What does that thanks look like? As-Sa'di answers: that you worship Him and associate nothing with Him. Ma'arif al-Qur'an says the finest show of gratitude is obedience to what Allah commands. Ibn Kathir reports that it was given: He asked them for thanks, and they obeyed Him and carried out all that He ordered.",
+            "bn": "লাআল্লাকুম তাশকুরূন: যাতে তোমরা শোকর করো। তাবারী একে উদ্দেশ্য হিসেবে বোঝান: যা তিনি রিযিক দিয়েছেন আর যত নিয়ামত তোমাদের দিয়েছেন, তার জন্য যেন তাঁর শোকর করো। সে শোকর দেখতে কেমন? সা'দীর উত্তর, তাঁর ইবাদত করবে, তাঁর সঙ্গে কাউকে শরিক করবে না। মাআরিফুল কুরআন বলে, শোকরের সবচেয়ে সুন্দর প্রকাশ আল্লাহর হুকুম মানা। ইবন কাসীর জানান, সে শোকর আদায়ও হয়েছিল: তিনি তাঁদের কাছে শোকর চাইলেন, তাঁরা তাঁর আনুগত্য করলেন আর সব হুকুম পালন করলেন।"
+          },
+          {
+            "en": "In 7:86 another people is told to remember when they were few and Allah made them many, and there the reminder follows an order to stop blocking the road. That reflection looks at the pair from its own side. Here the order of the clauses does the work: fear first, then a home, then strength, then food, and thanks at the end. The last word, in our reading, explains the rest. The gifts were not the destination. They cleared a space in which people could turn to the Giver without looking over their shoulders.",
+            "bn": "৭:৮৬ আয়াতে আরেক জাতিকে মনে করতে বলা হয়, তারা অল্প ছিল, আল্লাহ তাদের বাড়িয়ে দিয়েছেন। সেখানে কথাটা এসেছে পথ আটকানো বন্ধ করার হুকুমের পরে, আর সেই আলোচনায় দুই আয়াতের মিলটা ওদিক থেকে দেখা হয়েছে। এখানে কথার ক্রমটাই কাজ করে: আগে ভয়, তারপর ঘর, তারপর শক্তি, তারপর খাবার, সবশেষে শোকর। আমাদের পাঠে শেষ শব্দটাই বাকি সব বুঝিয়ে দেয়। দানগুলো গন্তব্য ছিল না। সেগুলো এমন একটু জায়গা করে দিয়েছে, যেখানে মানুষ পেছনে ভয়ে না তাকিয়ে দাতার দিকে ফিরতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once Weak, Now Gentle",
+          "bn": "দুর্বল ছিলাম, তাই কোমল হই"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verse describes what some people once feared and how Allah rescued them. The names the commentators give, Quraysh, the other Arabs, Persia and Rome, belong to that time. It licenses nothing against any living person or community, and it is no song of triumph over anyone. Ibn Kathir sets this verse beside 4:94, where believers are told that they too were once like the man they doubted. There, the memory of weakness is a reason to be careful with someone else.",
+            "bn": "একটা কথা পরিষ্কার করে বলা দরকার। একদল মানুষ একসময় কী ভয় করত, আর আল্লাহ কীভাবে তাদের উদ্ধার করলেন, আয়াতটি তারই বর্ণনা। তাফসীরকারেরা যে নামগুলো দেন, কুরাইশ, অন্য আরবরা, পারস্য ও রোম, সেগুলো সেই সময়ের। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে আয়াতটি কিছুরই অনুমতি দেয় না। এ কারও উপর বিজয়ের গানও নয়। ইবন কাসীর এ আয়াতকে ৪:৯৪ আয়াতের পাশে রাখেন। সেখানে মুমিনদের বলা হয়, যে লোকটিকে তোমরা সন্দেহ করলে, একদিন তোমরাও তার মতোই ছিলে। দুর্বলতার স্মৃতি সেখানে অন্যের ব্যাপারে সাবধান হওয়ার কারণ।"
+          },
+          {
+            "en": "So let the memory work on us. A family that once shared one rented room can remember it when a new tenant asks for a few more days. Someone who was the only stranger in a class can sit beside the one who is alone there now. And at night, before sleep, each of us can name one year of fear, one door that opened, and one good thing eaten today, and say al-hamdu lillah for each of them, slowly, to the One who did it.",
+            "bn": "স্মৃতিটা এবার আমাদের উপর কাজ করুক। যে পরিবার একদিন ভাড়ার এক কামরায় গাদাগাদি করে থেকেছে, নতুন ভাড়াটে কয়েকটা দিন সময় চাইলে তারা সেই ঘরটার কথা মনে করতে পারে। ক্লাসে যে একদিন একমাত্র অচেনা মুখ ছিল, আজ সেখানে যে একা, তার পাশে গিয়ে সে বসতে পারে। আর রাতে ঘুমের আগে আমরা প্রত্যেকে মনে করতে পারি ভয়ের একটা বছর, খুলে যাওয়া একটা দরজা, আর আজকের খাওয়া একটা ভালো জিনিস। তারপর যিনি এসব করেছেন তাঁকে ধীরে ধীরে, প্রতিটির জন্য, বলতে পারি আলহামদুলিল্লাহ।"
+          }
+        ]
+      }
+    ]
+  },
   "8:27": {
     "sections": [
       {
