@@ -78601,6 +78601,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave what people say with Allah, force no one, and keep reminding with the Qur'an, beginning with your own heart.",
     "lessonBn": "মানুষের কথা আল্লাহর কাছে ছেড়ে দিন, কারও উপর জোর খাটাবেন না, আর কুরআন দিয়ে মনে করিয়ে দিতে থাকুন, শুরুটা হোক নিজের অন্তর থেকে।"
+  },
+  "19:27": {
+    "reflectionEn": "She had gone far away so that no one would see her. Under the palm she had wished to be forgotten. Now she lifts her newborn son and walks back to the very people whose words she had feared. Nothing about them has changed. What has changed is that her Lord has settled her heart. They look, and they speak at once: you have brought something monstrous. It was false; she was pure, chosen and honoured by Allah. Yet look at how it was said: a verdict, with no question before it. So I ask myself two things. Can I walk towards what I fear when Allah has told me to? And when someone stands before me with something I cannot explain, do I ask, or do I sentence?",
+    "reflectionBn": "কেউ যেন না দেখে, তাই তিনি অনেক দূরে চলে গিয়েছিলেন। খেজুর গাছের নিচে বসে চেয়েছিলেন, মানুষ তাঁকে ভুলে যাক। এবার তিনি উঠে দাঁড়ালেন, সদ্যোজাত ছেলেকে কোলে নিলেন, আর হেঁটে গেলেন ঠিক সেই মানুষদের কাছে, যাদের কথার ভয় তাঁর ছিল। তারা কিন্তু একটুও বদলায়নি। বদলেছে শুধু এটুকু: তাঁর রব তাঁর মনে ভরসা দিয়েছেন। তারা দেখল, আর সঙ্গে সঙ্গে বলে বসল: তুমি তো সাংঘাতিক এক কাণ্ড করে এনেছ। কথাটা ছিল মিথ্যা। তিনি ছিলেন পবিত্র, আল্লাহ নিজে তাঁকে বেছে নিয়েছেন, সম্মান দিয়েছেন। তবু কথাটা কীভাবে বলা হলো, খেয়াল করুন। আগে কোনো প্রশ্ন নেই, সোজা রায়। তাই নিজেকে দুটো কথা জিজ্ঞেস করি। আল্লাহ যেতে বললে আমি কি ভয়ের জায়গাটার দিকেও হেঁটে যেতে পারি? আর কেউ যখন এমন কিছু নিয়ে সামনে দাঁড়ায় যার ব্যাখ্যা আমার জানা নেই, আমি কি জানতে চাই, নাকি রায় দিয়ে দিই?",
+    "pointsEn": [
+      "Which people or which conversation have I been keeping away from, though I know it is right to go back?",
+      "When I am afraid of what others will say, what has Allah already told me that I could hold on to?",
+      "When did I last pass judgement on someone before I had asked them a single question?",
+      "If someone I love came home today with news that shocked me, what would I want my first sentence to be?",
+      "Is there someone whose name I helped to hurt, and how could I begin to put it right?"
+    ],
+    "pointsBn": [
+      "কোন মানুষের কাছে ফেরা, বা কোন কথাটা বলা, আমি এড়িয়ে চলছি, অথচ জানি যে ফিরে যাওয়াটাই ঠিক?",
+      "লোকে কী বলবে ভেবে যখন ভয় পাই, তখন আঁকড়ে ধরার মতো কোন কথাটা আল্লাহ আমাকে আগেই বলে রেখেছেন?",
+      "একটা প্রশ্নও না করে শেষ কবে কারও সম্পর্কে রায় দিয়ে ফেলেছি?",
+      "প্রিয় কেউ আজ এমন খবর নিয়ে ঘরে ফিরল যা শুনে আমি চমকে গেলাম। আমার মুখের প্রথম কথাটা কী হলে ভালো হয়?",
+      "এমন কেউ কি আছেন, যাঁর সুনাম নষ্ট হওয়ায় আমারও হাত ছিল? সেটা শোধরানোর শুরুটা কীভাবে করতে পারি?"
+    ],
+    "lessonEn": "When your Lord has settled your heart, walk towards what you feared; and when someone brings you what you cannot explain, ask before you judge.",
+    "lessonBn": "রব যখন মনে ভরসা দিয়েছেন, তখন ভয়ের জায়গাটার দিকেও হেঁটে যান। আর কেউ যদি এমন কিছু নিয়ে আসে যা আপনি বোঝেন না, রায় দেওয়ার আগে জিজ্ঞেস করুন।"
   }
 };
 

@@ -2867,6 +2867,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:27": {
+    "sections": [
+      {
+        "h": {
+          "en": "She Comes Back Herself",
+          "bn": "নিজেই ফিরে এলেন"
+        },
+        "p": [
+          {
+            "en": "Fa-atat bihi qawmaha tahmiluh: then she brought him to her people, carrying him. In 19:22 Maryam (AS) had gone away with the child she was expecting to a remote place, and in 19:26 she was told what to do if anyone spoke to her. Here she turns round. The Muyassar says she came to them from that distant place with her newborn, and al-Qurtubi calls it the far spot to which she had withdrawn. In the verse itself nobody fetches her. The verb is hers: she came.",
+            "bn": "ফাআতাত বিহী কাওমাহা তাহমিলুহ: তারপর তিনি তাঁকে বয়ে নিয়ে নিজের লোকদের কাছে এলেন। ১৯:২২ আয়াতে মারইয়াম (আঃ) গর্ভের সন্তান নিয়ে দূরের এক জায়গায় চলে গিয়েছিলেন। কেউ কথা বলতে এলে কী করতে হবে, ১৯:২৬ আয়াতে তাঁকে তা জানিয়ে দেওয়া হয়। এবার তিনি ফিরছেন। মুয়াসসার বলে, সেই দূরের জায়গা থেকেই নবজাতককে নিয়ে তিনি তাদের কাছে আসেন। কুরতুবীও বলেন, এটা সেই দূরের জায়গা যেখানে তিনি সরে গিয়েছিলেন। আয়াতের কথায় কেউ তাঁকে ধরে আনেনি। ক্রিয়াটা তাঁরই: তিনি এলেন।"
+          },
+          {
+            "en": "Two small words repay a second look (the observation is ours). The people are qawmaha, her own people, the ones whose talk she had dreaded under the palm (19:23). And the last word is tahmiluhu, carrying him. In 19:22 the same verb, hamala, told of her conceiving him, away from every eye. Now it tells of her holding him where all can see. The very thing everyone will ask about is in her arms.",
+            "bn": "ছোট দুটি শব্দ আরেকবার দেখার মতো। এ কথাটা আমাদের নিজেদের লক্ষ করা। লোকগুলো কাওমাহা, তাঁর নিজের লোক। খেজুর গাছের নিচে এদের কথার ভয়ই তিনি করেছিলেন (১৯:২৩)। আর শেষ শব্দ তাহমিলুহু, তাঁকে বহন করছেন। ১৯:২২ আয়াতে এই একই ক্রিয়া, হামালা, বলেছিল তাঁকে গর্ভে ধারণ করার কথা, সবার চোখের আড়ালে। এখন সেটাই বলছে তাঁকে কোলে রাখার কথা, সবার চোখের সামনে। যা নিয়ে সবাই প্রশ্ন তুলবে, তা তাঁর কোলেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Her Calm Came From",
+          "bn": "মনের এই স্থিরতা কোথা থেকে"
+        },
+        "p": [
+          {
+            "en": "What gave her the strength to go? At-Tabari says that when 'Isa (AS) had spoken to his mother, her soul grew calm, she surrendered to the command of Allah, and she carried him until she reached her people. He quotes Wahb ibn Munabbih: the distress of the trial and the fear of people had made her forget the good news of 'Isa that she used to hear from the angels. Then her son spoke to her, and what Allah had promised stood confirmed before her. So she took him up and set out.",
+            "bn": "ফিরে যাওয়ার জোর তিনি কোথায় পেলেন? তাবারী বলেন, ঈসা (আঃ) মায়ের সঙ্গে কথা বলার পর তাঁর মন শান্ত হয়, তিনি আল্লাহর হুকুমের কাছে নিজেকে সঁপে দেন, আর ছেলেকে বয়ে নিয়ে নিজের লোকদের কাছে পৌঁছান। তিনি ওয়াহব ইবন মুনাব্বিহের কথা আনেন। পরীক্ষার কষ্ট আর মানুষের ভয় তাঁকে ভুলিয়ে দিয়েছিল ঈসার সেই সুসংবাদ, যা তিনি ফেরেশতাদের কাছে শুনতেন। তারপর ছেলে কথা বলল। আল্লাহর ওয়াদা যে সত্যি, তা তিনি চোখের সামনে পেয়ে গেলেন। তখন তাঁকে কোলে তুলে রওনা দিলেন।"
+          },
+          {
+            "en": "Ibn Kathir goes back to the instruction of 19:26. She was told to keep silent that day because her affair would be taken care of and her proof would be established, and so she submitted to Allah's command, yielded to His decree, and took her child to them. Al-Qurtubi relates that the signs she had seen reassured her, and that she knew Allah would make her excuse plain. Ma'arif al-Qur'an says much the same: she had been comforted by signs that Allah would protect her from disgrace.",
+            "bn": "ইবন কাসীর ফিরে যান ১৯:২৬ আয়াতের নির্দেশে। সেদিন তাঁকে চুপ থাকতে বলা হয়েছিল, কারণ তাঁর ব্যাপারটা সামলানো হবে, তাঁর পক্ষে প্রমাণও দাঁড় করানো হবে। তাই তিনি আল্লাহর হুকুম মেনে নিলেন, তাঁর ফয়সালার সামনে নত হলেন, আর সন্তানকে নিয়ে তাদের কাছে গেলেন। কুরতুবীর বর্ণনায়, যেসব নিদর্শন তিনি দেখেছিলেন তাতে তাঁর মন আশ্বস্ত হয়েছিল, আর তিনি জানতেন আল্লাহ তাঁর নির্দোষিতা পরিষ্কার করে দেবেন। মাআরিফুল কুরআনের কথাও কাছাকাছি: আল্লাহ তাঁকে বদনাম থেকে বাঁচাবেন, এমন নিদর্শনে তিনি সান্ত্বনা পেয়েছিলেন।"
+          },
+          {
+            "en": "As-Sa'di looks at her own heart. She came carrying him, he says, because she knew her innocence and her purity, and so she came without minding them and without being troubled. Set that beside 19:23, where the same woman wished she had died and been forgotten. Her people had not softened in between, and no one had yet spoken up for her. What had changed was what she had heard from her Lord. That was enough to turn a flight into a return.",
+            "bn": "সা'দী তাকান তাঁর নিজের মনের দিকে। তিনি বলেন, মারইয়াম (আঃ) জানতেন তিনি নির্দোষ, তিনি পবিত্র। তাই ছেলেকে বয়ে নিয়ে এলেন কারও পরোয়া না করে, বিচলিত না হয়ে। পাশে রাখুন ১৯:২৩ আয়াত। সেখানে এই একই মানুষ চেয়েছিলেন, আগেই যদি মরে যেতেন, সবাই যদি তাঁকে ভুলে যেত। এর মধ্যে তাঁর লোকদের মন নরম হয়নি, তাঁর পক্ষে কেউ মুখও খোলেনি। বদলেছে শুধু রবের কাছ থেকে তিনি যা শুনেছেন। দূরে সরে যাওয়া মানুষটিকে ফিরিয়ে আনতে সেটুকুই যথেষ্ট ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By Noon, or Forty Days",
+          "bn": "দুপুরেই, নাকি চল্লিশ দিন পর"
+        },
+        "p": [
+          {
+            "en": "How long after the birth did she come? The verse does not say, and the reports differ. Al-Qurtubi gives one from Ibn 'Abbas (RA): she left her people when the sun had risen and came back to them at noon with a boy in her arms, so that the pregnancy and the birth took three hours of a day. Al-Baghawi mentions, under 'it is said', that she carried him to them straight after the birth. Al-Kalbi, in both books, says she stayed away forty days, until the bleeding after childbirth was over.",
+            "bn": "জন্মের কতদিন পর তিনি এলেন? আয়াত তা বলে না, আর বর্ণনাগুলো একেক রকম। কুরতুবী ইবন আব্বাস (রাঃ) থেকে একটি আনেন: সূর্য ওঠার পর তিনি লোকদের কাছ থেকে বেরিয়েছিলেন, আর দুপুরেই ফিরে আসেন কোলে ছেলে নিয়ে। অর্থাৎ গর্ভ আর প্রসব মিলিয়ে লেগেছিল দিনের তিনটি ঘণ্টা। বাগাভী 'বলা হয়' বলে উল্লেখ করেন, প্রসবের পরপরই তিনি তাঁকে নিয়ে তাদের কাছে যান। আর কালবীর মত দুই কিতাবেই আছে: তিনি চল্লিশ দিন দূরে ছিলেন, নিফাস শেষ হওয়া পর্যন্ত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, citing Ruh al-Ma'ani, brings the forty days from Ibn 'Abbas (RA) as well, through Ibn 'Asakir. So one Companion's name carries two different lengths. As-Sa'di also has her come after that bleeding had ended, and gives no number. None of these reports is raised to the Prophet ﷺ, and the commentaries read here attach no grading to them. How long the pregnancy itself lasted is discussed in the reflection on 19:22.",
+            "bn": "মাআরিফুল কুরআন রূহুল মাআনীর বরাতে চল্লিশ দিনের কথাটি ইবন আব্বাস (রাঃ) থেকেও আনে, ইবন আসাকিরের সূত্রে। তাহলে একজন সাহাবীর নামেই দুই রকম সময় পাওয়া যাচ্ছে। সা'দীও বলেন, নিফাস শেষ হওয়ার পরই তিনি আসেন, তবে কোনো সংখ্যা দেন না। এসব বর্ণনার একটিও নবী ﷺ পর্যন্ত পৌঁছায় না, আর এখানে পড়া তাফসীরগুলো এগুলোর কোনো মানও বলে না। গর্ভকাল কতদিনের ছিল, সে আলোচনা আছে ১৯:২২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stories of the Meeting",
+          "bn": "দেখা হওয়ার গল্পগুলো"
+        },
+        "p": [
+          {
+            "en": "Who moved first? As-Suddi, in at-Tabari, says that Satan went and told the Children of Israel that Maryam (AS) had given birth, and they came running and called for her. Nawf al-Bikali, in a report Ibn Kathir takes from Ibn Abi Hatim, has her people out searching, for she came from a house of prophethood and honour. A cowherd told them that in the night he had seen his cows prostrating towards a valley. They went that way, and she came to meet them, then sat down with her son in her lap.",
+            "bn": "আগে কে এগিয়েছিল? তাবারীর কিতাবে সুদ্দী বলেন, শয়তান গিয়ে বনী ইসরাঈলকে খবর দেয় যে মারইয়াম (আঃ)-এর সন্তান হয়েছে। তারা ছুটে এসে তাঁকে ডাক দেয়। ইবন কাসীর ইবন আবী হাতিম থেকে নাওফ আল-বিকালীর একটি বর্ণনা আনেন। সেখানে তাঁর লোকেরাই তাঁকে খুঁজতে বেরিয়েছিল, কারণ তিনি ছিলেন নবুওয়াত ও সম্মানের ঘরের মেয়ে। এক রাখাল তাদের বলে, রাতে সে তার গরুগুলোকে এক উপত্যকার দিকে সিজদা করতে দেখেছে। তারা সেদিকে গেল। তিনিও তাদের সামনে এলেন, তারপর ছেলেকে কোলে নিয়ে বসলেন।"
+          },
+          {
+            "en": "Other details are told too. Al-Baghawi has al-Kalbi say that on the road 'Isa (AS) spoke to his mother and gave her good news of who he was. Al-Qurtubi relays from as-Suddi and Wahb that a crowd of men and women gathered, and that those who moved to hurt her, by hand or by word, were stopped, until the rest lowered their voices. These are stories from the early generations, given without a grading, and they do not all agree. Nothing here is built on them.",
+            "bn": "আরও কিছু খুঁটিনাটি পাওয়া যায়। বাগাভীর কিতাবে কালবী বলেন, পথেই ঈসা (আঃ) মায়ের সঙ্গে কথা বলেন আর নিজের পরিচয়ের সুসংবাদ দেন। কুরতুবী সুদ্দী ও ওয়াহব থেকে আনেন, নারী-পুরুষের ভিড় জমে গিয়েছিল। হাতে বা মুখে যারা তাঁকে কষ্ট দিতে গিয়েছিল তারা থেমে যেতে বাধ্য হয়, শেষে বাকিরা গলা নামিয়ে কথা বলে। এগুলো প্রথম যুগের মানুষদের বলা কাহিনি, কোনো মান উল্লেখ ছাড়াই এসেছে, একটার সঙ্গে আরেকটা মেলেও না। এ লেখার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Fariyya Might Mean",
+          "bn": "ফারিয়্যা মানে কী"
+        },
+        "p": [
+          {
+            "en": "They said: ya Maryam, laqad ji'ti shay'an fariyya. Everything turns on the last word. Its root comes again and again in the Qur'an for inventing lies, but in this form, fariyy, it stands only here. Mujahid, Qatada and as-Suddi, in at-Tabari and Ibn Kathir, explain it as 'azim, grave or enormous. At-Tabari puts it in their mouths this way: you have brought an astonishing matter and done an enormous thing. Al-Baghawi adds that it means something abhorrent, and as-Sa'di something grave and ruinous.",
+            "bn": "তারা বলল: ইয়া মারইয়ামু লাকাদ জি'তি শাইআন ফারিয়্যা। সব কথা আটকে আছে শেষ শব্দটিতে। এর ধাতু কুরআনে বারবার আসে মিথ্যা বানানোর অর্থে, কিন্তু ফারিয়্য রূপে শব্দটি আছে শুধু এখানেই। তাবারী ও ইবন কাসীরের কিতাবে মুজাহিদ, কাতাদা ও সুদ্দী এর মানে করেন আযীম, গুরুতর বা বিরাট। তাবারী তাদের কথাটা সাজান এভাবে: তুমি এক আশ্চর্য ব্যাপার নিয়ে এসেছ, বিরাট এক কাণ্ড ঘটিয়েছ। বাগাভী যোগ করেন, এর মধ্যে জঘন্য হওয়ার অর্থও আছে। সা'দীর ভাষায়, গুরুতর আর সর্বনাশা।"
+          },
+          {
+            "en": "Others hear wonder in it. Abu 'Ubayda, in al-Qurtubi, says fariyy is the strange and rare thing, and in al-Baghawi that it is any matter, a marvel or a deed, that goes beyond the usual. Al-Akhfash also says strange. Qutrub takes it from the word for a new waterskin: you have brought something new, which no one did before you. Taken alone, these glosses accuse nobody. They only say that nothing like it has been seen.",
+            "bn": "অন্যরা এতে শোনেন বিস্ময়। কুরতুবীর কিতাবে আবু উবাইদা বলেন, ফারিয়্য মানে অদ্ভুত ও বিরল জিনিস। বাগাভীর কিতাবে তাঁর কথা, বিস্ময়কর হোক বা কোনো কাজ, যা-ই সাধারণের সীমা ছাড়িয়ে যায় তা-ই ফারিয়্য। আখফাশও বলেন, অদ্ভুত। কুতরুব শব্দটি নেন নতুন মশকের নাম থেকে: তুমি এমন নতুন কিছু এনেছ, যা তোমার আগে কেউ করেনি। শুধু এই অর্থগুলো ধরলে কারও নামে কোনো অভিযোগ থাকে না। এগুলো কেবল বলে, এমন কিছু আগে দেখা যায়নি।"
+          },
+          {
+            "en": "A third group hears invention. Sa'id ibn Mas'ada, in al-Qurtubi, says it means something made up and contrived, and the Muyassar joins two senses: a grave thing, invented. Ma'arif al-Qur'an cites Abu Hayyan, that the word may be used for anything extraordinary, good or bad, and adds that here it is meant for something monstrous. So the tone is hardly in doubt; what the word itself carries, gravity, strangeness or fabrication, stays a real difference among the scholars.",
+            "bn": "তৃতীয় একদল এতে শোনেন বানানো কথার অর্থ। কুরতুবীর কিতাবে সাঈদ ইবন মাসআদা বলেন, এর মানে মনগড়া, সাজানো কিছু। মুয়াসসার দুটি অর্থ মিলিয়ে দেয়: গুরুতর, আর বানানো। মাআরিফুল কুরআন আবু হাইয়ানের কথা আনে: ভালো হোক বা মন্দ, অসাধারণ যেকোনো কিছুর জন্যই শব্দটি চলে। তারপর বলে, এখানে এর উদ্দেশ্য ভয়ানক কিছু। তাই বক্তাদের সুর নিয়ে সন্দেহ তেমন থাকে না। কিন্তু শব্দটির নিজের ভেতরে কী আছে, গুরুতর হওয়া, অদ্ভুত হওয়া, নাকি বানানো হওয়া, এ নিয়ে আলেমদের মতভেদ সত্যিই রয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Cutting to Praise",
+          "bn": "কাটা থেকে প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "Behind the word lies an act of the hand. Al-Qurtubi says fary is cutting, as if the thing tears through what is customary, or cuts speech short because it is so strange and rare. Ma'arif al-Qur'an too begins from cutting and splitting. At-Tabari goes to the craftsman: whoever does a piece of work and does it well and finely is said to have done fary of it. He quotes a line of rajaz verse for this; al-Qurtubi quotes it too, explaining the phrase as making much of something.",
+            "bn": "শব্দটির পেছনে আছে হাতের একটি কাজ। কুরতুবী বলেন, ফারয় মানে কাটা। যেন ব্যাপারটা চেনা নিয়ম চিরে বেরিয়ে যায়, কিংবা এতই অদ্ভুত ও বিরল যে মুখের কথা কেটে দেয়। মাআরিফুল কুরআনও শুরু করে কাটা আর চেরা থেকে। তাবারী যান কারিগরের কাছে: যে কোনো কাজ করে এবং তা সুন্দর ও নিখুঁতভাবে করে, তার বেলায় এই ক্রিয়াটি বলা হয়। এর পক্ষে তিনি রাজায ছন্দের একটি চরণ আনেন। কুরতুবীও চরণটি আনেন, আর কথাটির মানে করেন কোনো কিছুকে বড় করে দেখা।"
+          },
+          {
+            "en": "Al-Baghawi reaches for a word of the Prophet ﷺ about 'Umar (RA) that uses the same expression, yafri fariyyah. It belongs to a dream narrated by 'Abdullah ibn 'Umar (RA) in Sahih al-Bukhari (3682), which has no separate grading there. At a well, the bucket grew very large in 'Umar's hands, and the Prophet ﷺ had never seen anyone so mighty do such work, until the people had drunk their fill. The hadith is not about this verse, and its wording is in the reflection on 55:76. There the word is pure admiration; here it is a reproach.",
+            "bn": "বাগাভী উমর (রাঃ) সম্পর্কে নবী ﷺ-এর একটি কথা আনেন, যেখানে একই ভঙ্গি আছে: ইয়াফরী ফারিয়্যাহ। কথাটি একটি স্বপ্নের বর্ণনার অংশ। সহীহ বুখারীতে (৩৬৮২) আবদুল্লাহ ইবন উমর (রাঃ) তা বর্ণনা করেছেন, সেখানে আলাদা কোনো মান লেখা নেই। এক কুয়ার ধারে উমরের হাতে বালতিটা বিরাট হয়ে গেল। এত শক্তিমান কাউকে এমন কাজ করতে নবী ﷺ আর দেখেননি, শেষ পর্যন্ত সব মানুষ তৃপ্ত হয়ে পান করল। হাদীসটি এ আয়াত নিয়ে নয়, এর পূর্ণ পাঠ আছে ৫৫:৭৬ আয়াতের লেখায়। সেখানে শব্দটি নিখাদ প্রশংসা, এখানে তিরস্কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tears in a Pious House",
+          "bn": "নেক ঘরে কান্না"
+        },
+        "p": [
+          {
+            "en": "In what mood did they say it? Al-Kalbi, in al-Qurtubi, says that when they saw her with the boy they grieved, for they were a righteous household; in al-Baghawi they wept and grieved. Ibn Kathir says they thought her case enormous and objected to it strongly, and al-Qurtubi too calls their words an objection. So on al-Kalbi's telling these first voices were not those of enemies. They belonged to a family that loved its good name, and that believed it had just been broken.",
+            "bn": "কথাটা তারা কোন মন নিয়ে বলেছিল? কুরতুবীর কিতাবে কালবী বলেন, কোলে ছেলেসহ তাঁকে দেখে তারা দুঃখে ভেঙে পড়ে, কারণ তারা ছিল নেককার পরিবার। বাগাভীর পাঠে আছে, তারা কেঁদেছিল, কষ্ট পেয়েছিল। ইবন কাসীর বলেন, ব্যাপারটা তাদের কাছে ভয়ানক ঠেকেছিল, তারা কঠিনভাবে আপত্তি তুলেছিল। কুরতুবীও তাদের কথাকে আপত্তি বলেন। তাহলে কালবীর বর্ণনায় প্রথম কণ্ঠগুলো শত্রুর ছিল না। ছিল এমন এক পরিবারের, যারা নিজেদের সুনাম ভালোবাসত, আর ভেবেছিল সেটা এইমাত্র ভেঙে গেছে।"
+          },
+          {
+            "en": "That brings the scene nearer to us than malice would. Their sorrow may have been sincere, and still they were wrong. Look, too, at the shape of what they said. It opens with her name and with laqad, a particle of certainty, and it holds no question. The verse says she brought him, bihi; they said she had brought a thing. They were looking at a child whom Allah had called a sign and a mercy (19:21), and the word they found for him was 'thing'. This last remark is our own.",
+            "bn": "নিছক শত্রুতা হলে দৃশ্যটা আমাদের থেকে দূরে থাকত। এভাবে তা কাছে চলে আসে। তাদের দুঃখ হয়তো খাঁটি ছিল, তবু তারা ভুল ছিল। কথাটার গড়নও দেখুন। শুরু তাঁর নাম ধরে, তারপর লাকাদ, নিশ্চয়তার শব্দ। কোথাও কোনো প্রশ্ন নেই। আয়াত বলে তিনি তাঁকে নিয়ে এলেন, বিহী। আর তারা বলল, তুমি একটা জিনিস নিয়ে এসেছ। তাদের চোখের সামনে এমন এক শিশু, যাঁকে আল্লাহ বলেছেন নিদর্শন ও রহমত (১৯:২১)। আর তাঁর জন্য তারা শব্দ খুঁজে পেল 'জিনিস'। শেষ কথাটি আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "False From the First Word",
+          "bn": "গোড়া থেকেই মিথ্যা"
+        },
+        "p": [
+          {
+            "en": "What were they charging her with? Wahb, in at-Tabari, hears the word as gross indecency. As-Sa'di will not report that meaning without answering it in the same breath: they meant unchastity by it, and far be she from that. The Qur'an had already answered before they spoke. In 19:20 Maryam (AS) says that no man has touched her, in 19:21 the matter is declared decreed by her Lord, and in 3:42 the angels tell her that Allah has chosen her and purified her. Her innocence was never in question.",
+            "bn": "তারা তাঁর উপর কী চাপাচ্ছিল? তাবারীর কিতাবে ওয়াহব শব্দটির মানে করেন জঘন্য অশ্লীলতা। সা'দী এ অর্থ বলার সঙ্গে সঙ্গেই তার জবাব দেন: তারা এতে অসতীত্ব বোঝাতে চেয়েছিল, আর তিনি তা থেকে সম্পূর্ণ পবিত্র। তারা মুখ খোলার আগেই কুরআন জবাব দিয়ে রেখেছে। ১৯:২০ আয়াতে মারইয়াম (আঃ) বলেন, কোনো পুরুষ তাঁকে ছোঁয়নি। ১৯:২১ আয়াতে ঘোষণা আসে, বিষয়টি তাঁর রবের ফয়সালা। আর ৩:৪২ আয়াতে ফেরেশতারা তাঁকে জানান, আল্লাহ তাঁকে বেছে নিয়েছেন, পবিত্র করেছেন। তাঁর নির্দোষিতা কখনোই প্রশ্নের বিষয় ছিল না।"
+          },
+          {
+            "en": "Their own word can be turned over, and here we speak for ourselves. If fariyy means something never seen before, they said more than they knew, since a child born with no father was a sign for all people. If it means something invented, then the invention was in the charge and not in her arms. Elsewhere the Qur'an names what was said against her a great slander, and the reflection on 4:156 follows that thread. Her answer, a hand raised towards the child, comes in 19:29.",
+            "bn": "তাদের নিজেদের শব্দটাই উল্টে দেখা যায়। এ কথা আমাদের নিজেদের। ফারিয়্য মানে যদি হয় আগে কখনো না দেখা কিছু, তাহলে তারা না বুঝেই অনেক বড় কথা বলে ফেলেছে। পিতা ছাড়া জন্ম নেওয়া এই শিশু তো সব মানুষের জন্য নিদর্শন। আর মানে যদি হয় বানানো কিছু, তাহলে বানানো জিনিসটা ছিল তাদের অভিযোগে, তাঁর কোলে নয়। অন্যত্র কুরআন তাঁর বিরুদ্ধে বলা কথাকে বলেছে গুরুতর অপবাদ। ৪:১৫৬ আয়াতের লেখায় সে আলোচনা আছে। তাঁর জবাব, শিশুর দিকে তোলা একটি হাত, আসে ১৯:২৯ আয়াতে।"
+          },
+          {
+            "en": "The verse tells what some people said to one woman on one day, and the verses after it show that they were mistaken. It licenses nothing against any person or community alive today, Jews and Christians included, nor against the descendants of those who spoke. And it gives no one leave to suspect a woman because her situation is hard to explain. Whoever repeats the charge should repeat it only as a falsehood that Allah Himself answered.",
+            "bn": "কিছু মানুষ একদিন একজন নারীকে কী বলেছিল, আয়াতটি সেটুকুই জানায়। আর পরের আয়াতগুলো দেখিয়ে দেয়, তারা ভুল ছিল। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইহুদি ও খ্রিস্টানসহ, এ আয়াত কোনো কিছুর অনুমতি দেয় না। যারা কথাটা বলেছিল, তাদের বংশধরদের বিরুদ্ধেও নয়। কোনো নারীর অবস্থা সহজে বোঝা যাচ্ছে না বলে তাঁকে সন্দেহ করার অনুমতিও কেউ পায় না। অভিযোগটির কথা বলতে হলে বলতে হবে এমন এক মিথ্যা হিসেবে, যার জবাব আল্লাহ নিজে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ways of Meeting Fear",
+          "bn": "ভয়ের সামনে দুই রকম মানুষ"
+        },
+        "p": [
+          {
+            "en": "Two kinds of people meet in this verse. One of them is afraid and still comes, because her Lord has given her His word. Many of us have a door like that: a family to go back to, or a truth that will be misread. Maryam (AS) did not wait until people were ready to be kind. She waited until her heart was settled with Allah, and then she carried what He had given her and walked.",
+            "bn": "এ আয়াতে দুই ধরনের মানুষ মুখোমুখি হয়। একজন ভয় পেয়েও আসেন, কারণ তাঁর রব তাঁকে কথা দিয়েছেন। আমাদের অনেকের জীবনেই এমন একটা দরজা আছে। হয়তো ফিরতে হবে পরিবারের কাছে, হয়তো বলতে হবে এমন সত্য যা লোকে ভুল বুঝবে। মানুষ কবে সদয় হবে, মারইয়াম (আঃ) সে অপেক্ষায় থাকেননি। তিনি অপেক্ষা করেছেন আল্লাহর ভরসায় মন স্থির হওয়া পর্যন্ত। তারপর তাঁর দেওয়া আমানত কোলে নিয়ে হেঁটে গেছেন।"
+          },
+          {
+            "en": "The others are shocked, and they speak out of the shock. We stand in their place more often than in hers: a son or daughter comes home with news, a friend's life takes a strange turn, a message about someone arrives on the phone. The first sentence is the hardest to take back. It costs little to ask, 'Are you well? What happened?' before we name what we think we see. In this story the ones who named it at once were wrong, and the truth was lying in front of them, in his mother's arms.",
+            "bn": "অন্যরা চমকে যায়, আর সেই চমক থেকেই কথা বলে বসে। তাঁর জায়গার চেয়ে এদের জায়গাতেই আমরা বেশি দাঁড়াই। ছেলে বা মেয়ে ঘরে ফেরে কোনো খবর নিয়ে, বন্ধুর জীবন এমন মোড় নেয় যার হিসাব মেলে না, ফোনে কারও সম্পর্কে একটা মেসেজ আসে। মুখের প্রথম কথাটাই ফিরিয়ে নেওয়া সবচেয়ে কঠিন। যা দেখছি ভাবছি তার নাম দেওয়ার আগে জিজ্ঞেস করতে তেমন কিছু খরচ হয় না: তুমি ঠিক আছ তো? কী হয়েছে? এ কাহিনিতে যারা সঙ্গে সঙ্গে নাম দিয়ে ফেলেছিল, ভুল ছিল তারাই। সত্যটা তখন তাদের সামনেই, মায়ের কোলে শুয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "19:28": {
     "sections": [
       {
