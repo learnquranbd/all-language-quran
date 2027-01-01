@@ -6439,6 +6439,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:57": {
+    "sections": [
+      {
+        "h": {
+          "en": "Evidence Yes, Punishment No",
+          "bn": "প্রমাণ আছে, শাস্তি হাতে নেই"
+        },
+        "p": [
+          {
+            "en": "Qul inni 'ala bayyinatin min rabbi: say, I am on clear evidence from my Lord. The verse before, 6:56, gave the Prophet ﷺ a refusal to speak: I will not follow your desires. This one, twenty-two words in Arabic, gives the ground he refuses from. At-Tabari names the listeners: those who set up equals to their Lord and were inviting him to do the same. The verse then sorts things by where they lie. The evidence is from his Lord, and he stands on it. What they are impatient for is not with him. The judgement belongs to Allah alone.",
+            "bn": "কুল ইন্নী আলা বাইয়িনাতিম মির রাব্বী: বলুন, আমি আমার রবের কাছ থেকে আসা স্পষ্ট প্রমাণের উপর আছি। আগের আয়াত ৬:৫৬ নবী ﷺ-কে শিখিয়েছিল না বলতে: আমি তোমাদের খেয়াল-খুশির পেছনে চলব না। আরবিতে বাইশ শব্দের এই আয়াত জানায়, কিসের উপর দাঁড়িয়ে তিনি না বলছেন। শ্রোতা কারা, তা বলেন তাবারী: যারা নিজেদের রবের সমকক্ষ দাঁড় করাত আর তাঁকেও সেই পথে ডাকছিল। এরপর আয়াতটি দেখিয়ে দেয় কোন জিনিস কোথায়। প্রমাণ এসেছে তাঁর রবের কাছ থেকে, তিনি তার উপর দাঁড়িয়ে। তাদের যা নিয়ে এত তাড়া, তা তাঁর কাছে নেই। আর ফয়সালা একমাত্র আল্লাহর।"
+          },
+          {
+            "en": "As-Sa'di draws the contrast with the worship refused in 6:56. As for what I am on, he has the Prophet ﷺ say, the oneness of Allah and sincerity of action for Him, it is the truth on which proofs and decisive evidence stand. The argument is therefore about grounds. One side has been answered as following desire; the other names what it rests on and who gave it. The next verse, 6:58, takes up the demand for punishment again with an if, and the reflection there follows that condition.",
+            "bn": "৬:৫৬ আয়াতে যে ইবাদত ফিরিয়ে দেওয়া হয়েছে, সা'দী তার পাশে এটিকে রেখে তফাতটা দেখান। তাঁর ব্যাখ্যায় নবী ﷺ বলছেন: আর আমি যার উপর আছি, আল্লাহর তাওহীদ আর তাঁর জন্য খাঁটি আমল, সেটাই সত্য, দলিল আর অকাট্য প্রমাণ তারই পক্ষে দাঁড়ায়। তাই এখানে আসল প্রশ্ন ভিত্তি নিয়ে। এক পক্ষকে বলা হয়েছে, তোমরা চলছ খেয়াল-খুশির পেছনে। অন্য পক্ষ জানিয়ে দেয় তার ভিত্তি কী আর কে তা দিয়েছেন। পরের আয়াত ৬:৫৮ শাস্তির দাবিটা আবার তোলে একটা 'যদি' দিয়ে, সেই শর্তের কথা আছে সেখানকার আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word That Makes Plain",
+          "bn": "যে শব্দ নিজেই খোলাসা করে"
+        },
+        "p": [
+          {
+            "en": "What is a bayyina? At-Tabari: I am upon a clarity that I have seen plainly, and a proof that has become manifest to me. He then gives it a content: my affirming my Lord's oneness, and sincere servitude with nothing made a partner to Him. The Arabs, he adds, say that a man is on a bayyina of a matter when he has clear knowledge of it. Al-Qurtubi lists indication, certainty, argument and proof, and adds, not upon desire. It is called bayyina, he says, because it makes the truth clear and brings it into view.",
+            "bn": "বাইয়িনা কী? তাবারীর ভাষায়: আমি আছি এমন এক স্পষ্টতার উপর যা আমি পরিষ্কার দেখেছি, এমন এক প্রমাণের উপর যা আমার কাছে ফুটে উঠেছে। তারপর তিনি বলে দেন এর ভেতরে কী আছে: আমার রবকে এক বলে মানা, আর তাঁর সঙ্গে কোনো কিছু শরিক না করে খাঁটি বন্দেগি। তিনি আরও বলেন, কারও কোনো বিষয় পরিষ্কার জানা থাকলে আরবরা বলে, লোকটি এ ব্যাপারে বাইয়িনার উপর আছে। কুরতুবী একে একে বলেন নিদর্শন, ইয়াকিন, দলিল ও প্রমাণ, আর যোগ করেন: খেয়াল-খুশির উপর নয়। তাঁর মতে এর নাম বাইয়িনা, কারণ তা সত্যকে স্পষ্ট করে আর সামনে এনে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir says basira, insight, into the law of Allah that He revealed to me. The Muyassar says the same and spells out what it comes to: singling Him out alone in worship. Al-Baghawi has clarity, insight and proof. As-Sa'di speaks of certainty: I am sure that this is right and that whatever differs from it is false. He calls the sentence a firm testimony from the Messenger ﷺ, with no room for wavering, and calls him the most just of witnesses. Nuh (AS) speaks of such ground in 11:28, and the reflection there follows his case.",
+            "bn": "ইবন কাসীর বলেন বাসীরাত, অর্থাৎ অন্তর্দৃষ্টি, আল্লাহর সেই শরিয়ত সম্পর্কে যা তিনি আমার কাছে ওহি করেছেন। মুয়াসসারও তা-ই বলে, আর এর সারকথা জানিয়ে দেয়: ইবাদতে একমাত্র তাঁকেই মানা। বাগাভীর কথায় স্পষ্টতা, অন্তর্দৃষ্টি ও প্রমাণ। সা'দী জোর দেন ইয়াকিনের উপর: এটাই যে ঠিক, আর এর বাইরে যা আছে তা যে বাতিল, এ নিয়ে আমি নিশ্চিত। তাঁর মতে এ হলো রাসূল ﷺ-এর দৃঢ় সাক্ষ্য, যাতে দোটানার জায়গা নেই, আর সাক্ষীদের মধ্যে তিনিই সবচেয়ে ন্যায়নিষ্ঠ। ১১:২৮ আয়াতে নূহ (আঃ)-ও এমন ভিত্তির কথা বলেন, তাঁর কথা আছে সেই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lines From a Poet's Old Age",
+          "bn": "এক কবির শেষ বয়সের পঙ্‌ক্তি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does something unusual here. He says that the sense of this verse and of 6:56 is found in some lines that Mus'ab ibn 'Abdullah ibn az-Zubayr, whom he calls a fine poet, recited of his own. They open with a question: \"Shall I sit, now that my bones have trembled and death is the nearest thing to me, disputing with every quarrelsome objector, and make his religion a target for mine? Shall I leave what I know for another man's opinion, when opinion is not like certain knowledge?\" (our translation)",
+            "bn": "কুরতুবী এখানে একটু অন্যরকম কাজ করেন। তিনি বলেন, এ আয়াত আর ৬:৫৬ আয়াতের মর্ম পাওয়া যায় কয়েকটি পঙ্‌ক্তিতে, যা মুসআব ইবন আবদুল্লাহ ইবনুয যুবাইর নিজে লিখে শুনিয়েছিলেন। কুরতুবীর চোখে তিনি ছিলেন চমৎকার কবি। শুরুটা প্রশ্ন দিয়ে: \"আমার হাড় কেঁপে উঠেছে, মৃত্যু এখন আমার সবচেয়ে কাছে। এরপরও কি আমি বসে বসে প্রতিটি ঝগড়াটে আপত্তিকারীর সঙ্গে তর্ক করব, আর তার দ্বীনকে বানাব আমার দ্বীনের নিশানা? অন্যের মতের জন্য ছেড়ে দেব যা আমি জানি, অথচ মত তো ইয়াকিনি জ্ঞানের মতো নয়?\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Near the end he says that what he knows is enough for him, and asks to be kept away from what he does not know. The lines are a later man's, set beside the verse and not offered as its source. Still, they catch two things in it: knowledge that has arrived need not be traded for someone's view, and not every argument has to be joined. A caution of our own belongs here. The evidence in this verse came to the Prophet ﷺ from his Lord. We hold it by following him, and it does not turn our own opinions into certainty.",
+            "bn": "শেষ দিকে তিনি বলেন, যা জানি তা-ই আমার জন্য যথেষ্ট, আর যা জানি না তা থেকে আমাকে দূরে রাখো। পঙ্‌ক্তিগুলো পরের যুগের একজন মানুষের। আয়াতের পাশে এগুলো রাখা হয়েছে, আয়াতের উৎস হিসেবে নয়। তবু আয়াতের দুটি কথা এতে ধরা পড়ে: যে জ্ঞান এসে গেছে, কারও মতের বদলে তা ছেড়ে দেওয়ার দরকার নেই, আর সব তর্কে নামতেও হয় না। এখানে আমাদের নিজেদের একটা সতর্কতা যোগ করা দরকার। এ আয়াতের প্রমাণ নবী ﷺ-এর কাছে এসেছে তাঁর রবের কাছ থেকে। আমরা তা পাই তাঁর অনুসরণ করে। আমাদের নিজেদের মতামত তাতে ইয়াকিন হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Pronoun, Several Answers",
+          "bn": "একটি সর্বনাম, কয়েকটি জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa-kadhdhabtum bihi: and you have denied it. Denied what? Al-Qurtubi opens with the evidence itself. The word bayyina is feminine and the pronoun is not, so he explains that bayyina carries the meaning of bayan, clarity, and he points to 4:8, where those present at a division are to be provided for from it, as a similar case. Then he relays three other answers, each under the words it is said. It refers to the Lord, who has just been mentioned: you have denied my Lord. Or it refers to the punishment. Or to the Qur'an.",
+            "bn": "ওয়া কাযযাবতুম বিহী: আর তোমরা তা অস্বীকার করেছ। কী অস্বীকার করেছে তারা? কুরতুবী শুরু করেন প্রমাণটা দিয়েই। বাইয়িনা শব্দটি স্ত্রীবাচক, অথচ সর্বনামটি তা নয়। তাই তিনি বুঝিয়ে দেন, বাইয়িনার ভেতরে আছে বায়ান বা স্পষ্টতার অর্থ। একই রকম উদাহরণ হিসেবে তিনি আনেন ৪:৮ আয়াত, যেখানে ভাগ-বণ্টনের সময় উপস্থিত লোকদের তা থেকে কিছু দিতে বলা হয়েছে। এরপর 'বলা হয়' কথাটি দিয়ে তিনি আরও তিনটি জবাব আনেন। সর্বনামটি ফিরছে রবের দিকে, যাঁর কথা এইমাত্র এসেছে: তোমরা আমার রবকে অস্বীকার করেছ। অথবা শাস্তির দিকে। অথবা কুরআনের দিকে।"
+          },
+          {
+            "en": "At-Tabari takes the pronoun to the Lord and mentions nothing else: you have denied your Lord. Al-Baghawi has what I brought; Ibn Kathir, the truth that came to me from Allah; the Muyassar, the call to worship Him alone. The answers stay close to each other, since each names the One who sent, or what was sent, or what it warned of. As-Sa'di leaves the pronoun and speaks to the deniers. It did not deserve this from you, he says, and nothing suits it except to be believed.",
+            "bn": "তাবারী সর্বনামটি নেন রবের দিকে, অন্য কোনো মতের কথা তোলেন না: তোমরা তোমাদের রবকে অস্বীকার করেছ। বাগাভী বলেন, আমি যা এনেছি তা। ইবন কাসীর বলেন, আল্লাহর কাছ থেকে আমার কাছে আসা সত্য। মুয়াসসার বলে, একমাত্র তাঁর ইবাদতের এই ডাক। জবাবগুলো পরস্পরের কাছাকাছিই থাকে। কোনোটিতে আছেন যিনি পাঠিয়েছেন তিনি, কোনোটিতে যা পাঠানো হয়েছে তা, কোনোটিতে যার ব্যাপারে সাবধান করা হয়েছে তা। সা'দী সর্বনামের আলোচনায় না গিয়ে সরাসরি অস্বীকারকারীদের বলেন: তোমাদের কাছে এর এমন ব্যবহার পাওনা ছিল না, একে বিশ্বাস করাই একমাত্র মানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hurrying Toward an Unnamed Thing",
+          "bn": "নাম না বলা জিনিসের তাড়া"
+        },
+        "p": [
+          {
+            "en": "Ma 'indi ma tasta'jiluna bihi: what you are impatient for is not with me. The verse does not name the thing. Most of the commentaries read here say it is the punishment. At-Tabari: Allah's vengeance and punishment are not in my hand, and I have no power over that. Al-Qurtubi puts this first and explains the tone. So extreme was their denial that they asked for it to come down in mockery, as in 17:92, where they want the sky dropped on them in pieces, and 8:32, where they ask for stones to rain on them. The reflection on 8:32 takes up that prayer.",
+            "bn": "মা ইনদী মা তাসতা'জিলূনা বিহী: তোমরা যার জন্য তাড়াহুড়া করছ, তা আমার কাছে নেই। জিনিসটা কী, আয়াত তা বলে না। এখানে দেখা বেশির ভাগ তাফসীরের মতে তা শাস্তি। তাবারীর ভাষায়: আল্লাহর প্রতিশোধ আর আযাব আমার হাতে নেই, সে ক্ষমতাও আমার নেই। কুরতুবী এ অর্থটাই আগে আনেন আর সুরটা বুঝিয়ে দেন। তাদের অস্বীকার এতদূর গিয়েছিল যে ঠাট্টা করে তারা শাস্তি নামাতে বলত। যেমন ১৭:৯২ আয়াতে তারা চায় আকাশ টুকরো টুকরো হয়ে তাদের উপর পড়ুক, আর ৮:৩২ আয়াতে চায় পাথরের বৃষ্টি। সেই দোয়ার কথা আছে ৮:৩২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Two other answers are on record. Al-Qurtubi relays that it means the signs you keep proposing. Al-Baghawi relays that it means the Resurrection, and cites 42:18: those who do not believe in it seek to hasten it. At-Tabari, though he reads punishment, describes a wider scene. They had called the Messenger ﷺ a mere man, and the Qur'an muddled dreams, an invention, the work of a poet, and they wanted a sign like those sent with earlier messengers (21:3 and 21:5). So he is told to answer that signs are in Allah's hand, and that his own charge is only to convey.",
+            "bn": "আরও দুটি মত পাওয়া যায়। কুরতুবী একটি মত আনেন: তোমরা যেসব নিদর্শনের ফরমাশ দিচ্ছ, সেগুলো। বাগাভী আনেন আরেকটি মত: কিয়ামত। এর পক্ষে আসে ৪২:১৮ আয়াত, যারা তাতে বিশ্বাস করে না তারাই তার জন্য তাড়াহুড়া করে। তাবারী শাস্তির অর্থ নিলেও দৃশ্যটা আঁকেন আরও বড় করে। তারা রাসূল ﷺ-কে বলেছিল নিছক একজন মানুষ। কুরআনকে বলেছিল এলোমেলো স্বপ্ন, মনগড়া কথা, কবির রচনা। আর চেয়েছিল আগের রাসূলদের মতো কোনো নিদর্শন (২১:৩ ও ২১:৫)। তাই তাঁকে জবাব দিতে বলা হলো, নিদর্শন আল্লাহর হাতে, তাঁর নিজের দায়িত্ব শুধু পৌঁছে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Early or Late, His to Decide",
+          "bn": "আগে না পরে, ঠিক করেন তিনি"
+        },
+        "p": [
+          {
+            "en": "Ini l-hukmu illa lillah: the judgement is for none but Allah. Judgement in what? Al-Qurtubi answers first from the dispute at hand: in delaying the punishment and in bringing it early. Then he relays a second answer, the judgement that separates truth from falsehood. Ibn Kathir follows the first: the matter goes back to Allah, who will hasten what you asked for if He wills, or give you time if He wills, for the great wisdom He has in that. At-Tabari holds both together: judgement in what you are hurrying for, and judgement between me and you.",
+            "bn": "ইনিল হুকমু ইল্লা লিল্লাহ: ফয়সালা আল্লাহ ছাড়া আর কারও নয়। কিসের ফয়সালা? কুরতুবী প্রথম জবাবটা দেন চলতি বিবাদ থেকেই: শাস্তি পিছিয়ে দেওয়া আর এগিয়ে আনার ফয়সালা। তারপর আনেন দ্বিতীয় একটি মত, হক আর বাতিলকে আলাদা করে দেওয়ার ফয়সালা। ইবন কাসীর চলেন প্রথমটির পথে: ব্যাপারটা আল্লাহর দিকেই ফেরে। তিনি চাইলে তোমরা যা চেয়েছ তা তাড়াতাড়ি দেবেন, চাইলে তোমাদের সময় দেবেন, কারণ এর পেছনে আছে তাঁর মহান হিকমত। তাবারী দুটোকেই একসঙ্গে ধরেন: তোমরা যার জন্য তাড়াহুড়া করছ তার ফয়সালা, আর আমার ও তোমাদের মাঝের ফয়সালা।"
+          },
+          {
+            "en": "As-Sa'di widens it. Just as Allah is the one who gave the judgement of law, commanding and forbidding, so He will give the judgement of recompense, rewarding and punishing as His wisdom requires. In the commentaries read here, then, the sentence answers people who were demanding punishment and disputing about worship. None of them turns it into a slogan against a ruler or against fellow believers, and it should not be cut loose from its place for that. 12:40 has the same words from Yusuf (AS) in prison, and 6:62 says it again of the Return: His is the judgement.",
+            "bn": "সা'দী কথাটা আরও ছড়িয়ে দেন। আদেশ-নিষেধ দিয়ে শরিয়তের হুকুম যেমন আল্লাহই দিয়েছেন, তেমনি প্রতিদানের হুকুমও তিনিই দেবেন। নিজের হিকমত অনুযায়ী তিনি পুরস্কার দেবেন, শাস্তিও দেবেন। তাই এখানে দেখা তাফসীরগুলোতে বাক্যটি জবাব দেয় তাদের, যারা শাস্তি দাবি করছিল আর ইবাদত নিয়ে বিবাদ করছিল। কোনো শাসকের বিরুদ্ধে বা মুমিন ভাইদের বিরুদ্ধে একে স্লোগান বানান না কেউই। সে কাজে একে নিজের জায়গা থেকে ছিঁড়ে আনাও ঠিক নয়। ১২:৪০ আয়াতে কারাগারে ইউসুফ (আঃ)-এর মুখে আছে একই কথা। আর ৬:৬২ আয়াত ফিরে যাওয়ার দিনের প্রসঙ্গে আবার বলে: ফয়সালা তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Relates, or He Judges",
+          "bn": "তিনি বর্ণনা করেন, নাকি ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "The next clause is recited in two ways. Al-Baghawi says the people of the Hijaz and 'Asim read yaqussu l-haqq, He tells the truth, and the others read yaqdi l-haqq, He judges with truth. Al-Qurtubi names Nafi', Ibn Kathir the reciter and 'Asim for the first, along with Mujahid, al-A'raj and Ibn 'Abbas (RA). The remaining readers, he says, have the second, and so read 'Ali (RA), Abu 'Abd ar-Rahman as-Sulami and Sa'id ibn al-Musayyab.",
+            "bn": "পরের অংশটি পড়া হয় দুইভাবে। বাগাভী জানান, হিজাযের লোকেরা ও আসিম পড়েন ইয়াকুসসুল হাক্ক, তিনি সত্য বর্ণনা করেন। অন্যরা পড়েন ইয়াকদিল হাক্ক, তিনি সত্য দিয়ে ফয়সালা করেন। কুরতুবী প্রথম পাঠের পক্ষে নাম নেন নাফি', কারি ইবন কাসীর ও আসিমের, সঙ্গে মুজাহিদ, আল-আ'রাজ আর ইবন আব্বাস (রাঃ)-এর। তাঁর কথায়, বাকি কারিদের পাঠ দ্বিতীয়টি। আলী (রাঃ), আবু আবদুর রহমান আস-সুলামী আর সাঈদ ইবনুল মুসাইয়্যাবও সেভাবেই পড়েছেন।"
+          },
+          {
+            "en": "Each side has its reasons. For telling, Ibn 'Abbas (RA) recited 12:3 beside it, We relate to you the best of stories; at-Tabari gives this with a chain. Al-Baghawi adds that every copy of the mushaf writes the word without a ya', and that the verse says al-haqq and not bi-l-haqq. For judging, the verse itself ends with the best of deciders, and deciding between parties is done by a verdict, not a story. Al-Qurtubi adds that the word judgement stands just before it. As for the missing ya', al-Baghawi explains that it was dropped because it is heavy before the alif and lam.",
+            "bn": "দুই পক্ষেরই যুক্তি আছে। বর্ণনার পক্ষে ইবন আব্বাস (রাঃ) এর পাশে পড়েছিলেন ১২:৩ আয়াত, আমি আপনার কাছে সবচেয়ে সুন্দর কাহিনি বর্ণনা করছি। তাবারী কথাটা আনেন সনদসহ। বাগাভী যোগ করেন, সব মুসহাফেই শব্দটি লেখা ইয়া ছাড়া, আর আয়াতে আছে আল-হাক্ক, বিল-হাক্ক নয়। ফয়সালার পক্ষে যুক্তি হলো, আয়াত শেষ হয়েছে সেরা ফয়সালাকারীর কথায়, আর দুই পক্ষের মীমাংসা হয় রায় দিয়ে, কাহিনি দিয়ে নয়। কুরতুবী মনে করিয়ে দেন, ঠিক আগেই আছে হুকুম শব্দটি। আর ইয়া নেই কেন? বাগাভীর জবাব, আলিফ-লামের আগে তা উচ্চারণে ভারী লাগে বলে ফেলে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "At-Tabari holds the reading with judging to be the more correct of the two. Makki, quoted by al-Qurtubi, prefers the one with telling, because the readers of the two sanctuaries and 'Asim agree on it. He also argues that judging would have needed the preposition bi; an-Nahhas answers that this does not follow, since such a bi is often dropped. Side by side, the two readings say something whole: what Allah tells is the truth, and what He judges by is the truth.",
+            "bn": "তাবারীর মতে দুটির মধ্যে ফয়সালার পাঠটিই বেশি সঠিক। কুরতুবীর উদ্ধৃতিতে মাক্কীর পছন্দ বর্ণনার পাঠ, কারণ দুই হারামের কারিরা আর আসিম এতে একমত। মাক্কীর আরেকটি যুক্তি, ফয়সালার অর্থ হলে এখানে 'বি' অব্যয়টি লাগত। আন-নাহহাস জবাব দেন, কথাটা অনিবার্য নয়, এমন 'বি' প্রায়ই বাদ পড়ে। পাশাপাশি রাখলে দুই পাঠ মিলে একটা পুরো কথা দাঁড়ায়: আল্লাহ যা বলেন তা সত্য, আর যা দিয়ে তিনি ফয়সালা করেন তা-ও সত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Bribe, No Kinship, No Tilt",
+          "bn": "ঘুষ নেই, আত্মীয়তা নেই, পক্ষপাত নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-huwa khayru l-fasilin: and He is the best of those who decide. At-Tabari explains the title by what bends a human verdict. Allah is the best at making clear who is right and who is wrong, and the most just of them, because no leaning towards anyone enters His judgement, whether for some means of access a person has to Him, or for kinship. Nor is there injustice in it, for He does not take a bribe in judgement and so do wrong. Ibn Kathir is brief: He is the best of those who settle cases and judge between His servants.",
+            "bn": "ওয়া হুয়া খাইরুল ফাসিলীন: আর তিনিই সবচেয়ে উত্তম ফয়সালাকারী। মানুষের রায় যেসব কারণে বেঁকে যায়, তাবারী সেগুলো দিয়েই কথাটা বোঝান। কে হকের উপর আর কে বাতিলের উপর, তা স্পষ্ট করে দিতে আল্লাহই সবার সেরা, সবার চেয়ে ন্যায়বান। কারণ তাঁর ফয়সালা কারও দিকে ঝোঁকে না, তাঁর কাছে কারও কোনো সুযোগ-সূত্র আছে বলেও নয়, আত্মীয়তার কারণেও নয়। তাতে জুলুমও নেই, কেননা তিনি বিচারে ঘুষ নেন না যে অন্যায় রায় দেবেন। ইবন কাসীর বলেন অল্প কথায়: যারা মামলার মীমাংসা করে আর বান্দাদের মাঝে ফয়সালা দেয়, তিনি তাদের সবার সেরা।"
+          },
+          {
+            "en": "As-Sa'di joins the telling to the deciding. Allah made the way plain and related the truth to His servants in a manner that cut off their excuses, so that whoever perished would perish upon clear evidence and whoever lived would live upon clear evidence. He is echoing 8:42, and the word there is this verse's own, bayyina. The evidence comes before the verdict. And the verdict, in this world and the next, brings Him praise, as-Sa'di says, even from the person it goes against.",
+            "bn": "সা'দী বর্ণনা আর ফয়সালাকে এক সুতোয় গাঁথেন। আল্লাহ পথ স্পষ্ট করে দিয়েছেন, বান্দাদের কাছে সত্য এমনভাবে বর্ণনা করেছেন যে তাদের আর কোনো অজুহাত থাকে না। যে ধ্বংস হলো সে যেন স্পষ্ট প্রমাণের পর ধ্বংস হয়, আর যে বাঁচল সে যেন স্পষ্ট প্রমাণের উপর বাঁচে। কথাটা ৮:৪২ আয়াতের প্রতিধ্বনি, আর সেখানেও শব্দটি এ আয়াতেরই বাইয়িনা। আগে আসে প্রমাণ, পরে রায়। আর দুনিয়া ও আখিরাতে সেই রায় এমন যে, সা'দীর কথায়, যার বিরুদ্ধে তা যায় সে-ও এর জন্য আল্লাহর প্রশংসা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Firm Ground, Empty Hands",
+          "bn": "পায়ের নিচে জমিন, হাত খালি"
+        },
+        "p": [
+          {
+            "en": "No commentary read here gives an occasion for this verse, and none attaches a hadith to it; the hadith Ibn Kathir brings belongs to 6:58. The verse describes idolaters of the Prophet's own time who denied what he brought and called for punishment. It licenses nothing against any living person or community. Nobody may borrow the words I am on clear evidence from my Lord for a private opinion about other people, threaten them with a punishment he does not hold, or speak as if Allah's judgement had been handed to him.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াত নাযিলের উপলক্ষ জানায় না, কোনোটি এর সঙ্গে হাদীসও জুড়ে দেয় না। ইবন কাসীর যে হাদীস আনেন, তা ৬:৫৮ আয়াতের। আয়াতটি বর্ণনা করে নবী ﷺ-এর নিজের যুগের মুশরিকদের, যারা তাঁর আনা বাণী অস্বীকার করেছিল আর শাস্তি দাবি করেছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। 'আমি আমার রবের স্পষ্ট প্রমাণের উপর আছি', এ কথা ধার করে কেউ অন্যদের সম্পর্কে নিজের মতকে চালাতে পারে না। যে শাস্তি তার হাতে নেই, তার ভয়ও দেখাতে পারে না। আল্লাহর ফয়সালা যেন তার হাতে তুলে দেওয়া হয়েছে, এমন ভাবে কথাও বলতে পারে না।"
+          },
+          {
+            "en": "What can a reader carry away? Perhaps the way the two halves sit together. He is entirely sure of what was given to him, and entirely open about what was not. Many of us manage only one: we blur our convictions to avoid trouble, or we defend them by claiming more than we have. When someone presses for an answer you do not hold, it is no defeat to say so. Keep learning what Allah has made clear, pass it on gently, and when a dispute will not close, remember who decides, and that He is never unfair.",
+            "bn": "পাঠক এখান থেকে কী নিয়ে যাবেন? হয়তো দুই অংশের এই পাশাপাশি থাকাটাই। যা তাঁকে দেওয়া হয়েছে তা নিয়ে তিনি পুরোপুরি নিশ্চিত, আর যা দেওয়া হয়নি তা নিয়ে পুরোপুরি খোলামেলা। আমরা অনেকেই পারি এর একটা। ঝামেলা এড়াতে নিজের বিশ্বাসকে ঝাপসা করে ফেলি, নয়তো তা বাঁচাতে গিয়ে যতটুকু আছে তার চেয়ে বেশি দাবি করি। কেউ এমন জবাবের জন্য চেপে ধরলে যা আপনার কাছে নেই, সে কথা বলে দেওয়া হার নয়। আল্লাহ যা স্পষ্ট করেছেন তা শিখতে থাকুন, নরম গলায় অন্যকে জানান। আর কোনো বিবাদ যখন মেটে না, মনে রাখুন ফয়সালা কার হাতে, আর তিনি কখনো অবিচার করেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "6:58": {
     "sections": [
       {

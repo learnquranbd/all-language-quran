@@ -76921,6 +76921,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not wait for death to teach you the words my Lord; say them today, and end one wrong that has been running on only because nothing stopped it.",
     "lessonBn": "‘হে আমার রব’ বলতে শেখার জন্য মৃত্যুর অপেক্ষা করবেন না। আজই বলুন, আর যে ভুলটা শুধু কেউ থামায়নি বলে চলছে, তার একটার ইতি টানুন।"
+  },
+  "6:57": {
+    "reflectionEn": "The Prophet ﷺ is given two things to say in one breath. He stands on clear evidence from his Lord, and they have denied it. And what they keep demanding is not in his hands. He says both aloud, to people ready to mock the second. I tend to get these the wrong way round. I am shaky about what I have been given, and I talk as if the outcome were mine to hand out. This verse puts each thing where it belongs. The evidence is there to stand on. The judgement is Allah's alone, and no one decides more fairly. So I can hold to what has come from Him, admit what is beyond me, and leave the verdict with the One it belongs to.",
+    "reflectionBn": "নবী ﷺ-কে এক নিশ্বাসে দুটি কথা বলতে শেখানো হলো। তিনি দাঁড়িয়ে আছেন রবের দেওয়া স্পষ্ট প্রমাণের উপর, আর তারা তা অস্বীকার করেছে। আর তারা যা বারবার চাইছে, তা তাঁর হাতে নেই। দুটি কথাই তিনি বলেন সবার সামনে, এমন লোকদের, যারা দ্বিতীয় কথাটা নিয়ে ঠাট্টা করতে তৈরি। আমার বেলায় প্রায়ই উল্টোটা ঘটে। যা আমাকে দেওয়া হয়েছে তা নিয়ে আমি দোটানায় থাকি, আর ফলাফল নিয়ে এমনভাবে কথা বলি যেন তা বিলি করার মালিক আমি। এ আয়াত প্রতিটি জিনিস তার নিজের জায়গায় রাখে। প্রমাণ হলো দাঁড়ানোর জমিন। ফয়সালা একমাত্র আল্লাহর, আর তাঁর চেয়ে ন্যায্য ফয়সালা কেউ করে না। তাই তাঁর কাছ থেকে যা এসেছে তা আমি আঁকড়ে ধরতে পারি, যা আমার সাধ্যের বাইরে তা মেনে নিতে পারি, আর রায়টা ছেড়ে দিতে পারি যাঁর রায় তাঁরই হাতে।",
+    "pointsEn": [
+      "What do I believe only because people around me do, and what have I come to see clearly from what Allah sent down?",
+      "When did I last say plainly, 'That is not in my hands', instead of promising or threatening what I could not bring about?",
+      "Which truth have I kept at a distance because accepting it would cost me something?",
+      "In which quarrel am I acting as the judge, when I am only one of the two sides?",
+      "If Allah decided between me and the person I resent today, would I be at ease with a perfectly fair verdict?"
+    ],
+    "pointsBn": [
+      "কোন কথাগুলো আমি মানি শুধু আশপাশের মানুষ মানে বলে, আর কোনগুলো আল্লাহর নাযিল করা বাণী থেকে নিজে পরিষ্কার বুঝে নিয়েছি?",
+      "যা ঘটানোর সাধ্য আমার নেই, তার ওয়াদা বা ভয় না দেখিয়ে শেষ কবে সোজাসুজি বলেছি, 'এটা আমার হাতে নেই'?",
+      "কোন সত্যকে আমি দূরে সরিয়ে রেখেছি, কারণ মেনে নিলে আমার কিছু হারাতে হবে?",
+      "কোন বিবাদে আমি বিচারক সেজে বসে আছি, অথচ আমি সেখানে দুই পক্ষের এক পক্ষ মাত্র?",
+      "যার উপর আমার ক্ষোভ, আজ আল্লাহ যদি তার আর আমার মাঝে ফয়সালা করে দেন, পুরোপুরি ন্যায্য সেই রায়ে আমি কি স্বস্তি পাব?"
+    ],
+    "lessonEn": "Stand firmly on the evidence Allah has given, say honestly what is not in your hands, and leave the final judgement to Him, the best of those who decide.",
+    "lessonBn": "আল্লাহ যে স্পষ্ট প্রমাণ দিয়েছেন তার উপর শক্ত হয়ে দাঁড়ান, যা আপনার হাতে নেই তা সৎভাবে স্বীকার করুন, আর শেষ ফয়সালা ছেড়ে দিন তাঁর কাছে, যিনি সবচেয়ে উত্তম ফয়সালাকারী।"
   }
 };
 
