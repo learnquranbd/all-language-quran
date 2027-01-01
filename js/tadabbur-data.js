@@ -76141,6 +76141,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When someone who hurt you admits it, promise them your prayer and keep the promise: choose a quiet hour, say their name, and ask Allah to forgive them.",
     "lessonBn": "যে আপনাকে কষ্ট দিয়েছে সে তা স্বীকার করলে তার জন্য দোয়ার কথা দিন, আর কথাটা রাখুন। নিরিবিলি একটা সময় বেছে নিয়ে তার নাম ধরে আল্লাহর কাছে ক্ষমা চান।"
+  },
+  "17:45": {
+    "reflectionEn": "He recites, and they are near enough to hear. Yet something stands in between, and no one can see it. A wall I can see at least tells me which side I am on. This one gives no warning. I think of days when I finished a page and could not say what it had told me. I will not call that this screen, and I will not hang the name on anyone else. But I can ask what I had settled in my mind before I opened the Book. These people had already ruled out the Hereafter, and so much of what was being recited was about that Day. Before I recite, I want to ask Allah for a heart with nothing standing in front of it.",
+    "reflectionBn": "তিনি পড়ছেন, আর তারা এত কাছে যে শুনতে পায়। তবু মাঝখানে কিছু একটা দাঁড়িয়ে আছে, যা কারও চোখে পড়ে না। দেখা যায় এমন দেয়াল অন্তত জানিয়ে দেয় আমি কোন পাশে। এ পর্দা কোনো জানান দেয় না। মনে পড়ে সেসব দিনের কথা, যেদিন এক পৃষ্ঠা পড়ে শেষ করেছি, অথচ কী পড়লাম বলতে পারিনি। সেটাকে আমি এই পর্দা বলব না, অন্য কারও গায়েও এ নাম সেঁটে দেব না। তবে নিজেকে জিজ্ঞেস করতে পারি, কিতাব খোলার আগেই মনে মনে কী ঠিক করে রেখেছিলাম। এই মানুষগুলো আখিরাতকে আগেই বাতিল করে দিয়েছিল, অথচ যা পড়া হচ্ছিল তার কত কথাই তো সেই দিন নিয়ে। পড়া শুরুর আগে তাই আল্লাহর কাছে এমন একটা অন্তর চাই, যার সামনে কিছুই দাঁড়িয়ে নেই।",
+    "pointsEn": [
+      "What had I already decided the last time I opened the Qur'an, and did that decision keep any verse from reaching me?",
+      "When a verse speaks of the Day I will stand before Allah, do I read it as news about me or as something distant?",
+      "Which page do I recite easily from habit, and could I say in a few words what it asks of me?",
+      "When someone near me seems unmoved by the Qur'an, do I pass judgement on his heart, or keep reciting gently and leave his heart to Allah?",
+      "What could I put away or silence before I recite today, so that less stands between me and the words?"
+    ],
+    "pointsBn": [
+      "শেষবার কুরআন খোলার সময় আমি আগে থেকেই কী ঠিক করে রেখেছিলাম? সেই সিদ্ধান্ত কি কোনো আয়াতকে আমার কাছে পৌঁছাতে দেয়নি?",
+      "যে দিন আল্লাহর সামনে দাঁড়াব, কোনো আয়াত সে দিনের কথা বললে আমি কি তা নিজের খবর ভেবে পড়ি, নাকি দূরের কোনো বিষয় ভেবে?",
+      "কোন পৃষ্ঠাটা অভ্যাসে গড়গড় করে পড়ে যাই? সে পৃষ্ঠা আমার কাছে কী চায়, তা কি দু-চার কথায় বলতে পারব?",
+      "কাছের কেউ কুরআন শুনেও নড়ে না মনে হলে আমি কি তার অন্তর নিয়ে রায় দিয়ে ফেলি, নাকি নরম সুরে পড়ে যাই আর তার অন্তরের ভার আল্লাহর হাতে ছেড়ে দিই?",
+      "আজ পড়তে বসার আগে কোন জিনিসটা সরিয়ে রাখতে বা বন্ধ করতে পারি, যাতে আমার আর এই কথাগুলোর মাঝে বাধা কমে?"
+    ],
+    "lessonEn": "Before you recite, ask Allah to let nothing stand between you and His words, and come to them ready to believe what they say about the Day you will meet Him.",
+    "lessonBn": "পড়ার আগে আল্লাহর কাছে চান, তাঁর কালাম আর আপনার মাঝে যেন কিছুই না দাঁড়ায়। আর যে দিন তাঁর সঙ্গে দেখা হবে, সে দিনের কথা মেনে নেওয়ার মন নিয়ে পড়তে বসুন।"
   }
 };
 

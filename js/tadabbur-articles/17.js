@@ -5075,6 +5075,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:45": {
+    "sections": [
+      {
+        "h": {
+          "en": "Near Enough to Hear",
+          "bn": "কানে পৌঁছায়, এত কাছে"
+        },
+        "p": [
+          {
+            "en": "Wa-idha qara'ta l-qur'ana ja'alna baynaka wa-bayna lladhina la yu'minuna bi-l-akhirati hijaban mastura: and when you recite the Qur'an, We place between you and those who do not believe in the Hereafter a concealed screen. Twelve Arabic words. The verse before has just said that everything glorifies Allah, but you do not understand their glorifying. Here the words are human speech, recited to people in front of him, and some of them still take nothing from it. That contrast is this reflection's own observation.",
+            "bn": "ওয়া ইযা কারা'তাল কুরআনা জা'আলনা বাইনাকা ওয়া বাইনাল্লাযীনা লা ইউ'মিনূনা বিল আখিরাতি হিজাবাম মাসতূরা: আপনি যখন কুরআন পড়েন, তখন আপনার আর আখিরাতে অবিশ্বাসীদের মাঝে আমি এক গোপন পর্দা রেখে দিই। আরবিতে বারোটি শব্দ। ঠিক আগের আয়াত বলেছে, সব কিছুই আল্লাহর তাসবীহ পড়ে, কিন্তু তোমরা তাদের তাসবীহ বোঝো না। এবারের কথাগুলো মানুষের ভাষায়, সামনের মানুষকেই পড়ে শোনানো হচ্ছে। তবু তাদের কেউ কেউ কিছুই নিতে পারছে না। দুই আয়াতের এই ফারাকটা এই লেখার নিজের চোখে দেখা।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir fill in the scene: when you, Muhammad, recite the Qur'an to these idolaters. Al-Muyassar adds that they hear it, so the screen is not a silence. As-Sa'di pauses over what was being recited, a Book that holds admonition, reminder, guidance, faith, good and much knowledge. All of that was on offer. What the screen kept back, and from which part of the listener, is where the commentators part ways, and most of what follows is about that.",
+            "bn": "দৃশ্যটা খুলে দেন তাবারী ও ইবন কাসীর: হে মুহাম্মাদ, আপনি যখন এই মুশরিকদের সামনে কুরআন পড়েন। মুয়াসসার যোগ করেন, তারা তা শোনেও। পর্দা মানে তাই নীরবতা নয়। কী পড়া হচ্ছিল, সা'দী সেখানে একটু থামেন। এ এমন কিতাব যাতে আছে উপদেশ, স্মরণ, হিদায়াত, ঈমান, কল্যাণ আর অনেক জ্ঞান। এর সবটাই তাদের সামনে মেলে ধরা হয়েছিল। পর্দা তাহলে কী আটকাল, আর শ্রোতার কোন জায়গায় আটকাল? তাফসীরকারদের মত এখানেই ভাগ হয়ে যায়। নিচের আলোচনার বেশির ভাগ সেটা নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known by the Day They Denied",
+          "bn": "যে দিন মানে না, সেটাই পরিচয়"
+        },
+        "p": [
+          {
+            "en": "The verse gives no tribe and no name. It marks these listeners by one thing: they do not believe in the Hereafter. At-Tabari opens the phrase out. They do not accept as true that people will be raised, and they do not acknowledge reward and punishment. The same description appears in 17:10, near the start of the surah, and a few verses from here, in 17:49, such people put their denial into words of their own. Each of those verses has its own reflection.",
+            "bn": "আয়াতে কোনো গোত্রের কথা নেই, কারও নামও নেই। এই শ্রোতাদের চেনানো হয়েছে একটা কথা দিয়ে: তারা আখিরাতে বিশ্বাস করে না। তাবারী কথাটা খুলে বলেন। মানুষকে আবার ওঠানো হবে, এ কথা তারা সত্য বলে মানে না। পুরস্কার আর শাস্তিও স্বীকার করে না। সূরার শুরুর দিকে ১৭:১০ আয়াতেও হুবহু এই পরিচয় এসেছে। আর কয়েক আয়াত পরে, ১৭:৪৯-এ, এমন মানুষেরা নিজেদের মুখেই তাদের অস্বীকারের কথাটা বলে। দুটি আয়াতেরই আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "Why name them by that belief here? None of the commentaries read for this verse asks, so what follows is only a reflection. Much of the Qur'an speaks of a meeting and an account. Someone who has ruled that Day out will hear its warnings as being about nothing. On the order of events the commentators are clearer. At-Tabari and al-Muyassar call the screen a punishment for their disbelief, and as-Sa'di says it fell on people who had rejected the truth and turned away from it.",
+            "bn": "এখানে এই বিশ্বাসের কথা দিয়েই তাদের চেনানো হলো কেন? এ আয়াতে যে তাফসীরগুলো পড়া হয়েছে, কোনোটিতেই প্রশ্নটা নেই। তাই পরের কথাটুকু নিছক ভাবনা। কুরআনের অনেকখানি জুড়ে আছে এক সাক্ষাৎ আর এক হিসাবের কথা। যে মানুষ সেই দিনটাকেই বাতিল করে দিয়েছে, তার কানে সতর্কবাণীগুলো শোনাবে ফাঁকা কথার মতো। তবে কোনটা আগে কোনটা পরে, তাফসীরকারেরা তা স্পষ্ট করেই বলেন। তাবারী ও মুয়াসসারের মতে পর্দাটা তাদের কুফরির শাস্তি। সা'দী বলেন, এ শাস্তি তাদের, যারা সত্যকে ফিরিয়ে দিয়েছে আর তা থেকে মুখ ঘুরিয়ে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Concealed, or Concealing?",
+          "bn": "নিজে ঢাকা, নাকি ঢেকে রাখে?"
+        },
+        "p": [
+          {
+            "en": "Hijab here, at-Tabari says, is al-satir, the thing that covers. The puzzle is the word after it. Mastur has the form for something covered, yet covering is what a screen does. He quotes a grammarian of Basra who takes it as satir, covering, an active sense in a passive form, as the Arabs said mash'um and maymun of a person who brings others ill or good fortune. Ibn Kathir gives the same pair. Al-Baghawi compares ma'tiyya in 19:61, which he reads the same way, and al-Muyassar simply writes satir.",
+            "bn": "তাবারী বলেন, এখানে হিজাব মানে সাতির, অর্থাৎ যা ঢেকে দেয়। ধাঁধাটা তার পরের শব্দে। মাসতূর শব্দের গড়ন বলে জিনিসটা নিজে ঢাকা, অথচ পর্দার কাজ তো অন্যকে ঢাকা। তাবারী বসরার এক ব্যাকরণবিদের মত আনেন: শব্দের গড়ন কর্মবাচ্যের, কিন্তু অর্থ কর্তার, মানে যা ঢেকে রাখে। আরবরা যেমন কারও কারণে অন্যের অমঙ্গল বা মঙ্গল হলে তাকে বলত মাশঊম আর মাইমূন। ইবন কাসীরও এই জোড়া উদাহরণই দেন। বাগাভী তুলনা টানেন ১৯:৬১ আয়াতের মা'তিয়্যা শব্দের সঙ্গে, সেটিও তিনি এভাবেই পড়েন। আর মুয়াসসার সোজা লিখে দেয় সাতির।"
+          },
+          {
+            "en": "Others take the word as it stands. The screen itself is concealed from people, so they do not see it. At-Tabari finds this closer to the evident sense of the wording: what is concealed is the screen, and Allah has a cover that human sight does not reach. He still grants that the first view has an intelligible sense. Ibn Kathir notes where he leaned and spells out the result: eyes do not see it, and even so it is a screen between them and guidance. Al-Qurtubi sets down both views without choosing.",
+            "bn": "অন্যরা শব্দটাকে তার নিজের গড়নেই নেন। পর্দাটাই মানুষের চোখের আড়ালে, তাই তারা তা দেখে না। তাবারীর কাছে আয়াতের কথার সঙ্গে এই অর্থই বেশি মেলে। গোপন জিনিসটা হলো পর্দা নিজে, আর আল্লাহর এমন আড়াল আছে যেখানে মানুষের দৃষ্টি পৌঁছায় না। তবু তিনি মানেন, প্রথম মতটিরও বোধগম্য একটা দিক আছে। তাবারী কোন দিকে ঝুঁকেছেন, ইবন কাসীর তা জানিয়ে ফলটা খুলে বলেন: চোখে দেখা যায় না, অথচ তাদের আর হিদায়াতের মাঝে সেটা পর্দাই। কুরতুবী দুটি মতই লিখে রাখেন, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "The two need not be rivals. The first says what the screen does, and the second says why it goes unnoticed. A wall that can be seen invites a question: what is behind it, and is there a way round? A wall that cannot be seen invites nothing, and a person may stand before it sure that his view is clear. This way of putting the two side by side is a reflection, and the commentators keep them as separate answers.",
+            "bn": "মত দুটিকে একে অন্যের প্রতিপক্ষ ভাবার দরকার নেই। প্রথমটি বলে পর্দা কী করে, দ্বিতীয়টি বলে কেন তা টের পাওয়া যায় না। যে দেয়াল চোখে পড়ে, তা প্রশ্ন জাগায়: ওপাশে কী আছে, ঘুরে যাওয়ার পথ আছে কি? যা চোখেই পড়ে না, তা কোনো প্রশ্ন জাগায় না। মানুষ তার সামনে দাঁড়িয়েও নিশ্চিন্তে ভাবতে পারে, সে সবই পরিষ্কার দেখছে। দুটিকে এভাবে পাশাপাশি রাখাটা এই লেখার ভাবনা। তাফসীরকারেরা এগুলোকে আলাদা দুটি উত্তর হিসেবেই রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kept From the Meaning",
+          "bn": "অর্থ থেকে আড়াল"
+        },
+        "p": [
+          {
+            "en": "What does it hide? The first answer is the meaning. At-Tabari says it screens their hearts from understanding what is recited to them and so from benefiting by it. He relays from Qatada that the concealed screen is coverings over their hearts; they obeyed Satan, Qatada adds, and he gained mastery over them. Ibn Zayd recited the words of 41:5, our hearts are in coverings from what you call us to, and said that it does not get through to them. Ibn Kathir names both men for this view, and al-Baghawi opens with it.",
+            "bn": "পর্দাটা কী আড়াল করে? প্রথম উত্তর: অর্থ। তাবারী বলেন, যা পড়ে শোনানো হচ্ছে তা বোঝা থেকে এ পর্দা তাদের অন্তরকে আটকে দেয়, ফলে তা থেকে উপকারও তারা পায় না। কাতাদা থেকে তিনি আনেন, গোপন পর্দা হলো তাদের অন্তরের উপরকার আবরণ। কাতাদা আরও বলেন, তারা শয়তানের কথা মেনেছিল, তাই সে তাদের উপর চেপে বসেছে। ইবন যায়দ ৪১:৫ আয়াতের কথাটা পড়েন: আপনি আমাদের যেদিকে ডাকছেন, তা থেকে আমাদের অন্তর আবরণে ঢাকা। তারপর বলেন, সেটা তাদের কাছে পৌঁছায় না। ইবন কাসীর এই মতে দুজনেরই নাম নেন, আর বাগাভী শুরুই করেন এটি দিয়ে।"
+          },
+          {
+            "en": "As-Sa'di describes what is lost in three steps: truly understanding the Qur'an, coming to know its realities for oneself, and yielding to the good it calls to. A person may have the words and still miss all three. On this reading 17:45 and 17:46 speak of one condition, since the next verse names the coverings and the heaviness in the ears. The reflection on 17:46 explains those images, and the one on 41:5 looks at people who spoke of such a screen as their own excuse.",
+            "bn": "কী হাতছাড়া হয়, সা'দী তা তিন ধাপে বলেন: কুরআনকে সত্যিকারভাবে বোঝা, এর সত্যগুলো নিজের মধ্যে উপলব্ধি করা, আর যে কল্যাণের দিকে তা ডাকে তার সামনে নত হওয়া। শব্দগুলো কারও জানা থাকতে পারে, তবু এই তিনটিই তার হাতছাড়া হতে পারে। এভাবে পড়লে ১৭:৪৫ আর ১৭:৪৬ একই অবস্থার কথা বলে, কারণ পরের আয়াতেই আসে অন্তরের আবরণ আর কানের ভারের কথা। সেই ছবিগুলোর ব্যাখ্যা আছে ১৭:৪৬ আয়াতের আলোচনায়। আর এমন পর্দার কথা যারা নিজেদের অজুহাত হিসেবে তুলেছিল, তাদের কথা আছে ৪১:৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Kept From His Person",
+          "bn": "নাকি তাঁকেই আড়াল করা"
+        },
+        "p": [
+          {
+            "en": "The second answer is sight. Al-Qurtubi relays from az-Zajjaj and others that the verse came down about people who used to harm the Messenger ﷺ when he recited, and that Allah screened him from their eyes, so that they passed by and did not see him. He gives no chain for this. He calls it the more evident meaning in the verse. Al-Baghawi mentions it as the explanation of some. At-Tabari, whose comment stays with the heart, does not bring it here at all.",
+            "bn": "দ্বিতীয় উত্তর: দৃষ্টি। কুরতুবী যাজ্জাজ ও অন্যদের থেকে আনেন, রাসূল ﷺ কুরআন পড়লে কিছু লোক তাঁকে কষ্ট দিত, আয়াতটি তাদের নিয়েই নেমেছে। আল্লাহ তাদের চোখ থেকে তাঁকে আড়াল করে দিলেন। তারা পাশ দিয়ে চলে যেত, অথচ তাঁকে দেখত না। এ কথার কোনো সনদ তিনি দেননি। তবে তাঁর মতে আয়াতে এই অর্থই বেশি স্পষ্ট। বাগাভী একে উল্লেখ করেন কারও কারও ব্যাখ্যা হিসেবে। আর তাবারীর আলোচনা অন্তরেই থাকে, এ মতটি তিনি এখানে আনেনইনি।"
+          },
+          {
+            "en": "With this view come reports about the wife of Abu Lahab, who came looking for the Prophet ﷺ after Surah 111 was revealed and did not see him, though he was sitting with Abu Bakr (RA). Ibn Kathir takes one from Abu Ya'la, from Asma' bint Abi Bakr (RA). Al-Qurtubi has hers as well, and both he and al-Baghawi bring another from Sa'id ibn Jubayr. No grading stands beside any of them, so they are only mentioned here, as they are in the reflection on 111:5.",
+            "bn": "এই মতের সঙ্গে আসে আবু লাহাবের স্ত্রীকে নিয়ে কয়েকটি বর্ণনা। সূরা ১১১ নাযিলের পর সে নবী ﷺ-কে খুঁজতে আসে, কিন্তু তাঁকে দেখতে পায়নি, যদিও তিনি আবু বকর (রাঃ)-এর সঙ্গেই বসে ছিলেন। ইবন কাসীর একটি বর্ণনা নেন আবু ইয়া'লা থেকে, আসমা বিনতে আবু বকর (রাঃ)-এর সূত্রে। কুরতুবীও তাঁর বর্ণনাটি আনেন। সাঈদ ইবন জুবায়র থেকে আরেকটি আনেন কুরতুবী ও বাগাভী দুজনেই। কোনোটির পাশেই মান লেখা নেই। তাই এখানে শুধু উল্লেখটুকু থাকল, যেমন আছে ১১১:৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The wording gives each side something, though this weighing is the article's own. The screen is set between you and them, not between the Qur'an and them, and that suits a hiding of his person. Yet it is set when you recite, and the next verse goes straight on to hearts and ears, which suits a hiding of the meaning. Both readings are left standing here. None of the commentaries read for this verse attaches to it a report from al-Bukhari or Muslim that would decide between them.",
+            "bn": "আয়াতের শব্দ দুই পক্ষকেই কিছু না কিছু দেয়, যদিও এই ওজন করাটা এ লেখার নিজের। পর্দাটা রাখা হয়েছে আপনার আর তাদের মাঝে। কুরআন আর তাদের মাঝে, এমন কথা বলা হয়নি। এতে তাঁকে আড়াল করার অর্থটা জোর পায়। আবার পর্দাটা পড়ে তখনই, যখন আপনি পড়েন, আর পরের আয়াত সোজা চলে যায় অন্তর আর কানের কথায়। এতে জোর পায় অর্থ আড়াল করার মতটি। এখানে দুটি মতই যেমন আছে তেমনই থাকল। এ আয়াতে পড়া কোনো তাফসীরই বুখারী বা মুসলিমের এমন কোনো বর্ণনা জুড়ে দেয়নি, যা দিয়ে মীমাংসা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As If a Curtain Hung There",
+          "bn": "যেন মাঝখানে পর্দা ঝুলছে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi keeps a third voice, al-Hasan's. Because they turn away from your recitation and pay you no heed, he says, they are like someone who has a screen between himself and you and so does not see you, as though there were covers over their hearts. The key word is like. For al-Hasan the verse draws a picture of what not caring does to a listener. The man in front of them was in plain view and might as well have been behind a curtain.",
+            "bn": "তৃতীয় একটি কণ্ঠও কুরতুবী ধরে রেখেছেন, হাসানের। তিনি বলেন, আপনার পড়া থেকে তারা মুখ ফিরিয়ে নেয়, আপনার দিকে খেয়ালই করে না। তাই তাদের অবস্থা এমন মানুষের মতো, যার আর আপনার মাঝে পর্দা আছে বলে সে আপনাকে দেখে না। যেন তাদের অন্তরের উপর ঢাকনা পড়ে আছে। আসল শব্দটা হলো 'মতো'। হাসানের কাছে আয়াতটি একটা ছবি আঁকে: গা না করা একজন শ্রোতার কী দশা করে। সামনের মানুষটি চোখের সামনেই ছিলেন, অথচ তাদের কাছে তিনি পর্দার আড়ালে থাকার মতোই।"
+          },
+          {
+            "en": "So there are three accounts: a cover on the heart, a cover on the eye, and a likeness for people who would not attend. Al-Hasan begins from what they did, while the verse says ja'alna, We placed, and gives the act to Allah. How His placing and their refusing meet is a question the reflections on 6:25 and 41:5 take up, and no side is taken here. What all three share is simple. These people were close to the best of reciters, and they went away with nothing.",
+            "bn": "তাহলে বিবরণ দাঁড়াল তিনটি: অন্তরের উপর আবরণ, চোখের উপর আবরণ, আর যারা খেয়াল করতে চায়নি তাদের একটা উপমা। হাসান শুরু করেন তাদের কাজ থেকে। আর আয়াত বলে জা'আলনা, আমি রেখেছি, কাজটা আল্লাহর। তাঁর রাখা আর তাদের ফিরিয়ে দেওয়া কীভাবে মেলে, সে প্রশ্ন আছে ৬:২৫ ও ৪১:৫ আয়াতের আলোচনায়। এখানে কোনো পক্ষ নেওয়া হলো না। তিনটি বিবরণেই একটা সোজা কথা আছে। এই মানুষগুলো ছিল সেরা তিলাওয়াতকারীর একেবারে কাছে, আর ফিরে গেছে খালি হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Scholar in Open Ground",
+          "bn": "খোলা মাঠে এক আলেম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also gathers reports, from Ka'b and from ath-Tha'labi, about verses recited so as to be hidden from an enemy: 18:57, 16:108 and 45:23, to which he adds the opening of Ya Sin as far as 36:9. Ka'b's report speaks of the Prophet's ﷺ own practice, and no grading is given with it, so the topic is mentioned and nothing is built on it. The account from the night of the Hijra that he cites for Ya Sin is touched on in the reflection on 36:9.",
+            "bn": "শত্রুর চোখ থেকে আড়ালে থাকতে কিছু আয়াত পড়ার বর্ণনাও কুরতুবী জড়ো করেছেন, কা'ব ও সা'লাবীর সূত্রে। আয়াতগুলো হলো ১৮:৫৭, ১৬:১০৮ ও ৪৫:২৩। এর সঙ্গে তিনি নিজে যোগ করেন সূরা ইয়াসীনের শুরু থেকে ৩৬:৯ পর্যন্ত। কা'বের বর্ণনাটি খোদ নবী ﷺ-এর আমল নিয়ে। সঙ্গে কোনো মান বলা নেই। তাই শুধু প্রসঙ্গটুকু জানানো হলো, এর উপর কিছু দাঁড় করানো হলো না। ইয়াসীনের বেলায় তিনি হিজরতের রাতের যে বিবরণ আনেন, তার কথা আছে ৩৬:৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then he tells something that happened to him. In al-Andalus, near a fortress in the district of Cordoba, he had fled from an enemy and was sitting on open ground with nothing to cover him, reciting the opening of Ya Sin and other parts of the Qur'an. Two horsemen sent after him passed him, came back and rode away without seeing him, and he praises Allah for it. It is one man's grateful memory. This article draws no practice from it and promises nobody that reciting a verse will make him unseen.",
+            "bn": "তারপর তিনি নিজের জীবনের একটা ঘটনা বলেন। আন্দালুসে, কর্ডোবা এলাকার এক দুর্গের কাছে, শত্রুর হাত থেকে পালিয়ে তিনি খোলা মাঠে বসে ছিলেন। আড়াল করার মতো কিছুই ছিল না। তিনি পড়ছিলেন সূরা ইয়াসীনের শুরুটা আর কুরআনের আরও কিছু অংশ। তাঁর খোঁজে পাঠানো দুই ঘোড়সওয়ার পাশ দিয়ে গেল, আবার ফিরে এল, তারপর তাঁকে না দেখেই চলে গেল। এজন্য তিনি আল্লাহর প্রশংসা করেন। এ একজন মানুষের কৃতজ্ঞ স্মৃতি। এই লেখা এখান থেকে কোনো আমল বের করে না। কোনো আয়াত পড়লেই কেউ অদৃশ্য হয়ে যাবে, এমন কথাও কাউকে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Idolater Who Was Reached",
+          "bn": "একজন মুশরিকের কাছে যা পৌঁছাল"
+        },
+        "p": [
+          {
+            "en": "Did every idolater within earshot have this screen before him? One sound narration, which no commentary read here attaches to this verse, teaches caution. In al-Bukhari (4854), Jubayr ibn Mut'im (RA) tells how he heard the Prophet ﷺ recite Surat at-Tur in the Maghrib prayer and what it did to his heart; the reflection on 52:36 quotes him in full. Ibn Kathir, writing on 52:35, says he had come after Badr about the ransom of the captives, was an idolater at the time, and that this hearing was among the things that later brought him to Islam.",
+            "bn": "শোনার দূরত্বে থাকা প্রত্যেক মুশরিকের সামনেই কি এই পর্দা ছিল? একটি সহীহ বর্ণনা এখানে সাবধান হতে শেখায়, যদিও পড়া তাফসীরগুলোর কোনোটি একে এ আয়াতের সঙ্গে জোড়েনি। বুখারীতে (৪৮৫৪) জুবায়র ইবন মুত'ইম (রাঃ) জানান, মাগরিবের নামাযে নবী ﷺ-কে তিনি সূরা তূর পড়তে শুনেছিলেন, আর তাতে তাঁর অন্তরের কী অবস্থা হয়েছিল। পুরো কথাটা আছে ৫২:৩৬ আয়াতের আলোচনায়। ৫২:৩৫ আয়াতে ইবন কাসীর লেখেন, বদরের পর তিনি এসেছিলেন বন্দিদের মুক্তিপণের ব্যাপারে। তখনো তিনি মুশরিক। এই শোনাটাও পরে তাঁকে ইসলামে নিয়ে আসার একটা কারণ।"
+          },
+          {
+            "en": "Nobody standing there could have told from outside which listener the words were reaching. In 50:45 the Prophet ﷺ is told that he is no compeller over them, and that he should remind with the Qur'an whoever fears the warning. The reciting was his; where it landed was not. Anyone who reads to a child who fidgets, or to a relative who looks away, can take some ease from that. Read well and read gently, and do not try to measure what has gone in.",
+            "bn": "কথাগুলো কার ভেতরে পৌঁছাচ্ছে, সেখানে দাঁড়িয়ে বাইরে থেকে কারও তা বোঝার উপায় ছিল না। ৫০:৪৫ আয়াতে নবী ﷺ-কে জানানো হয়, তাদের উপর জোর খাটানোর দায়িত্ব তাঁর নয়। যে সতর্কবাণীকে ভয় করে, তাকে তিনি কুরআন দিয়ে স্মরণ করিয়ে দেবেন। পড়াটা ছিল তাঁর কাজ, কোথায় গিয়ে লাগবে সেটা তাঁর হাতে ছিল না। যিনি ছটফটে বাচ্চাকে বা মুখ ঘুরিয়ে রাখা কোনো আত্মীয়কে কুরআন পড়ে শোনান, তিনি এতে একটু স্বস্তি পেতে পারেন। সুন্দর করে পড়ুন, নরম করে পড়ুন। ভেতরে কতটুকু গেল, তা মাপতে যাবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Left in Between",
+          "bn": "মাঝখানে যেন কিছু না থাকে"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes people who met the Prophet's ﷺ recitation with denial in his own time. It licenses nothing against any living person or community. A screen that, by the reading at-Tabari leaned to, no human eye can see is the last thing anyone should claim to have spotted in somebody else. Nobody alive may be called veiled on the strength of it, and nobody who struggles to understand the Qur'an, or reads it without feeling much, should conclude that this verse is about him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে নবী ﷺ-এর নিজের যুগের সেসব মানুষের কথা, যারা তাঁর তিলাওয়াতের জবাব দিয়েছিল অস্বীকার দিয়ে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না। তাবারী যে অর্থের দিকে ঝুঁকেছেন, তাতে এ পর্দা মানুষের চোখে ধরাই পড়ে না। সেই পর্দা অন্যের মধ্যে দেখে ফেলেছি, এমন দাবি কোনো মানুষের মুখে মানায় না। এ আয়াতের জোরে জীবিত কাউকে পর্দায় ঢাকা বলা চলে না। কুরআন বুঝতে যার কষ্ট হয়, বা পড়েও যে তেমন কিছু অনুভব করে না, সে-ও যেন ধরে না নেয় আয়াতটি তাকে নিয়ে।"
+          },
+          {
+            "en": "What a reader can do is look at his own side. Al-Hasan spoke of turning away and not paying heed, and those are things a person can begin to undo today. Put the phone in another room. Read fewer verses, with their meaning. When a verse speaks of the Hereafter, pause and say, this is about a Day I will see. Then ask Allah, who places screens and alone can lift them, to let His words in. It is a small request, and it can be made before every page.",
+            "bn": "পাঠক যা পারেন, তা হলো নিজের দিকটা দেখা। হাসান বলেছিলেন মুখ ফেরানো আর খেয়াল না করার কথা। এ দুটো অভ্যাস মানুষ আজ থেকেই ছাড়তে শুরু করতে পারে। ফোনটা অন্য ঘরে রেখে আসুন। আয়াত কম পড়ুন, তবে অর্থসহ পড়ুন। আখিরাতের কথা এলে একটু থেমে নিজেকে বলুন, এ সেই দিনের কথা যা আমি দেখব। তারপর চান তাঁর কাছে, যিনি পর্দা রাখেন, আর যিনি ছাড়া তা সরানোর কেউ নেই: তাঁর কথা যেন ভেতরে ঢোকে। চাওয়াটা ছোট, প্রতিটি পৃষ্ঠার আগেই চাওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "17:46": {
     "sections": [
       {
