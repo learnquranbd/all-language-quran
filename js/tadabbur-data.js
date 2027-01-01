@@ -73203,6 +73203,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every shade in this world moves on; thank Allah for the shelter you have, be shelter for someone else, and work for the shade that never draws back.",
     "lessonBn": "দুনিয়ার সব ছায়াই একসময় সরে যায়। যে আশ্রয় পেয়েছেন তার জন্য আল্লাহর শোকর করুন, অন্যের জন্য ছায়া হোন, আর আমল করুন সেই ছায়ার আশায় যা কখনো গুটিয়ে যায় না।"
+  },
+  "33:36": {
+    "reflectionEn": "The verse before this one promised believing men and believing women the same forgiveness. This one tells the same two what faith asks when a decision has come down. Once Allah and His Messenger ﷺ have settled a matter, a believer does not reopen it as though it were still up for choice. Only two are named here, Allah and His Messenger. No parent, husband, teacher or ruler can borrow the sentence for an order of their own, and it gives no one grounds to force a marriage. So I read it first against myself. Where do I already know what Allah has asked, and keep bargaining? And where have I presented my own wish to others as if it were His command?",
+    "reflectionBn": "আগের আয়াতে মু'মিন পুরুষ আর মু'মিন নারী একই মাগফিরাতের ওয়াদা পেয়েছেন। এ আয়াত সেই দুজনকেই বলছে, ফয়সালা এসে গেলে ঈমান কী চায়। আল্লাহ ও তাঁর রসূল ﷺ কোনো বিষয় স্থির করে দিলে মু'মিন সেটাকে আর নতুন করে বাছাইয়ের জিনিস বানায় না। এখানে নাম আছে শুধু দুজনের: আল্লাহ আর তাঁর রসূল। মা-বাবা, স্বামী, শিক্ষক বা শাসক কেউই নিজের হুকুম চালাতে এ কথা ধার নিতে পারেন না। কাউকে জোর করে বিয়ে দেওয়ার কোনো দলিলও এতে নেই। তাই আয়াতটা আগে নিজের সঙ্গেই মেলাই। আল্লাহ কী চেয়েছেন তা জেনেও কোথায় আমি এখনো দর-কষাকষি করছি? আর কোথায় নিজের ইচ্ছাকে অন্যের সামনে তাঁর আদেশ বলে চালিয়েছি?",
+    "pointsEn": [
+      "Which clear command of Allah do I still treat as one option among several?",
+      "When His command and my wish pull apart, what do I usually say to myself to buy more time?",
+      "Have I ever used religious words to make someone accept what was really only my own preference?",
+      "If someone in my family says no to a marriage or a plan, do I listen, or do I press until they give in?",
+      "Before I call something the decision of Allah and His Messenger ﷺ, how carefully do I make sure that it is?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন স্পষ্ট আদেশকে আমি এখনো পাঁচটা পথের একটা বলে ধরে রেখেছি?",
+      "তাঁর আদেশ আর আমার ইচ্ছা দুদিকে টানলে সময় নেওয়ার জন্য আমি নিজেকে সাধারণত কী বোঝাই?",
+      "যা আসলে শুধু আমারই পছন্দ, দ্বীনের কথা বলে তা কি কখনো কাউকে মানতে বাধ্য করেছি?",
+      "পরিবারের কেউ কোনো বিয়ে বা পরিকল্পনায় 'না' বললে আমি কি শুনি, নাকি রাজি না হওয়া পর্যন্ত চাপ দিয়ে যাই?",
+      "কোনো কিছুকে আল্লাহ ও তাঁর রসূল ﷺ-এর ফয়সালা বলার আগে আমি কতটা যত্ন নিয়ে যাচাই করি যে তা সত্যিই তাই?"
+    ],
+    "lessonEn": "When Allah and His Messenger ﷺ have settled a matter, let your own wish give way; and never dress your own wish up as their command to others.",
+    "lessonBn": "আল্লাহ ও তাঁর রসূল ﷺ কোনো বিষয়ে ফয়সালা দিলে নিজের ইচ্ছাকে সরে দাঁড়াতে দিন, আর নিজের ইচ্ছাকে কখনো তাঁদের আদেশ বলে অন্যের ওপর চাপাবেন না।"
   }
 };
 

@@ -3603,6 +3603,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Same Two, Now Asked",
+          "bn": "যাঁদের ওয়াদা, তাঁদেরই দায়িত্ব"
+        },
+        "p": [
+          {
+            "en": "The verse before this one, 33:35, set believing men and believing women side by side and promised them forgiveness and a great reward. This verse takes up the same two and tells them what faith asks when a decision comes down: wa-ma kana li-mu'minin wa-la mu'minatin, it is not for a believing man, nor for a believing woman. Each is named. The promise was shared between them, and the duty is shared in the same way, so neither can leave it to the other.",
+            "bn": "আগের আয়াত ৩৩:৩৫ মু'মিন পুরুষ আর মু'মিন নারীকে পাশাপাশি রেখে দুজনকেই মাগফিরাত ও বিরাট প্রতিদানের ওয়াদা দিয়েছে। এ আয়াত সেই দুজনকেই আবার ডাকে, আর বলে দেয় ফয়সালা এসে গেলে ঈমান কী চায়: ওয়া মা কানা লিমু'মিনিন ওয়ালা মু'মিনাতিন, কোনো মু'মিন পুরুষের জন্য নয়, কোনো মু'মিন নারীর জন্যও নয়। দুজনের কথাই আলাদা করে বলা। ওয়াদায় দুজনের ভাগ ছিল, দায়িত্বেও তাই। একজন আরেকজনের ঘাড়ে তা ছেড়ে দিতে পারেন না।"
+          },
+          {
+            "en": "As-Sa'di notices the order of the verse. It first mentions what makes a person not oppose the command of Allah and His Messenger, and that is faith. Only afterwards does it mention what holds him back from opposing, the warning of going astray. Nothing suits someone described by faith, he writes, except hurrying towards what pleases Allah and His Messenger and fleeing from what angers them. So the verse speaks to what the believer already is before it says a word about danger.",
+            "bn": "আয়াতের সাজানোর ধরনটা সা'দীর চোখে পড়ে। আল্লাহ ও তাঁর রসূলের আদেশের বিরোধিতা না করার কারণটা আগে এসেছে, আর সেই কারণ হলো ঈমান। যা বিরোধিতা থেকে ঠেকিয়ে রাখে, অর্থাৎ পথ হারানোর ভয়, তা এসেছে পরে। তিনি লেখেন, যার পরিচয় ঈমান, তাকে মানায় শুধু আল্লাহ ও তাঁর রসূলের সন্তুষ্টির দিকে ছুটে যাওয়া আর তাঁদের অসন্তুষ্টি থেকে পালানো। বিপদের কথা তোলার আগে আয়াত তাই মু'মিনকে মনে করিয়ে দেয়, সে কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Small Words That Bar",
+          "bn": "'মা কানা' বলে পথ আটকানো"
+        },
+        "p": [
+          {
+            "en": "How strong is ma kana, it is not for? Al-Qurtubi says that this phrase and others like it carry the sense of barring and preventing, and he sorts their uses. Sometimes reason itself rules the thing out, as in 27:60, where people could never have made the trees grow. Sometimes we know from revelation that it cannot be, as in 3:79 and 42:51. And sometimes the phrase is used for what is only recommended, as when you tell someone: it was not for you to leave the voluntary prayers.",
+            "bn": "'মা কানা', অর্থাৎ 'তার জন্য নয়', কথাটা কত জোরালো? কুরতুবী বলেন, এ ধরনের কথার মূল অর্থ বাধা দেওয়া, নিষেধ করা। এরপর তিনি এর ব্যবহারগুলো ভাগ করে দেখান। কখনো বিবেকই বলে দেয় কাজটা অসম্ভব, যেমন ২৭:৬০ আয়াতে: গাছ গজানোর সাধ্য মানুষের কোনোদিন ছিল না। কখনো ওহী থেকে জানা যায় যে এমন হতে পারে না, যেমন ৩:৭৯ ও ৪২:৫১ আয়াতে। আবার কখনো কথাটা আসে শুধু মুস্তাহাব কাজের বেলায়, যেমন কাউকে বলা হয়: নফল ছেড়ে দেওয়া তোমার উচিত হয়নি।"
+          },
+          {
+            "en": "Here, he says, it bars something and rules that it is not to be. He then reasons from the whole verse. Allah denied any choice once His command and His Messenger's command are heard, called it disobedience to keep one, and tied straying to that disobedience. Al-Qurtubi counts this the clearest proof for the view he ascribes to most jurists of his own circle and ash-Shafi'i's, that a command in its basic form makes a thing obligatory. How that rule applies to each text is work for scholars. Its direction is plain to any reader.",
+            "bn": "কুরতুবীর মতে, এখানে কথাটা এসেছে একটা কাজে বাধা দিতে এবং জানিয়ে দিতে যে তা হবার নয়। এরপর তিনি পুরো আয়াত থেকে যুক্তি টানেন। আল্লাহ ও তাঁর রসূলের আদেশ শোনার পর আর বাছাইয়ের সুযোগ রাখা হয়নি, সুযোগ ধরে রাখাকে বলা হয়েছে নাফরমানি, আর সেই নাফরমানির সঙ্গে জোড়া হয়েছে পথ হারানো। নিজের ধারার ও শাফিঈর ধারার অধিকাংশ ফকীহের যে মত তিনি উল্লেখ করেন, আদেশ মূলত কাজকে ওয়াজিব করে, এ আয়াতকে তিনি তার সবচেয়ে স্পষ্ট দলিল মনে করেন। কোন আয়াত বা হাদীসে নিয়মটা কীভাবে খাটবে, তা আলিমদের কাজ। তবে কথাটা কোন দিকে যাচ্ছে, তা যেকোনো পাঠকই বোঝেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Settled, Then Binding",
+          "bn": "স্থির হলো, তাই মানতে হবে"
+        },
+        "p": [
+          {
+            "en": "The bar falls only at a certain point: idha qada llahu wa-rasuluhu amran, when Allah and His Messenger have decided a matter. At-Tabari explains it as a judgement they have decreed concerning the believers themselves, and the Muyassar likewise speaks of a ruling given about them. As-Sa'di chooses stronger verbs: they made it final and made it binding. Ma'arif al-Qur'an says that when the Prophet ﷺ orders someone to do a thing as an obligation, it becomes obligatory, even if it was not so to begin with.",
+            "bn": "বাধাটা আসে একটা নির্দিষ্ট মুহূর্তে: ইযা কাদাল্লাহু ওয়া রাসূলুহূ আমরান, যখন আল্লাহ ও তাঁর রসূল কোনো বিষয়ে ফয়সালা করে দেন। তাবারীর ব্যাখ্যায় এ হলো মু'মিনদের নিজেদের ব্যাপারে দেওয়া ফয়সালা। মুয়াসসারও বলে তাদের সম্পর্কে দেওয়া হুকুমের কথা। সা'দীর শব্দ আরও জোরালো: তাঁরা বিষয়টা চূড়ান্ত করে দিয়েছেন, মানা আবশ্যক করে দিয়েছেন। মাআরিফুল কুরআন বলে, নবী ﷺ কাউকে কোনো কাজ আবশ্যিকভাবে করতে বললে তা ওয়াজিব হয়ে যায়, আগে ওয়াজিব না থাকলেও।"
+          },
+          {
+            "en": "What is removed is al-khiyara, which al-Baghawi glosses as choosing: to want other than what Allah wanted, or to hold back from what Allah and His Messenger commanded. As-Sa'di puts it as the option of doing it or not. The same word stands in 28:68, where the choosing is Allah's. The reciters of Kufa read an yakuna and the others an takuna; al-Qurtubi and al-Baghawi explain both by the grammar of the feminine noun that follows, and neither draws a different ruling from it.",
+            "bn": "যা তুলে নেওয়া হলো তা আল-খিয়ারাহ। বাগাভীর মতে এর অর্থ বাছাই করা: আল্লাহ যা চেয়েছেন তার বাইরে কিছু চাওয়া, কিংবা আল্লাহ ও তাঁর রসূল যা আদেশ করেছেন তা থেকে বিরত থাকা। সা'দী বলেন, করব কি করব না, সেই এখতিয়ার। একই শব্দ আছে ২৮:৬৮ আয়াতে, সেখানে বাছাই আল্লাহর। কুফার কারীরা পড়েন আন ইয়াকূনা, অন্যরা পড়েন আন তাকূনা। পরের স্ত্রীবাচক শব্দটির ব্যাকরণ দিয়ে কুরতুবী ও বাগাভী দুই পাঠেরই ব্যাখ্যা দেন, আর এ থেকে আলাদা কোনো হুকুম কেউ বের করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proposal on Zayd's Behalf",
+          "bn": "যায়েদ (রাঃ)-এর জন্য প্রস্তাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari introduces the occasion with the words it was mentioned. The verse came down about Zaynab bint Jahsh (RA), daughter of the Prophet's paternal aunt, when he ﷺ sought her hand for Zayd ibn Harithah (RA), whom he had freed from slavery. At-Tabari brings this from Ibn 'Abbas (RA), Mujahid and Qatada. In Qatada's account she was pleased at first, believing the proposal was for the Prophet himself ﷺ, and declined when she learned it was for Zayd. After the verse came, she accepted.",
+            "bn": "নাযিলের প্রেক্ষাপট তাবারী শুরু করেন 'উল্লেখ করা হয়েছে' বলে। আয়াতটি নাযিল হয় নবী ﷺ-এর ফুফাতো বোন যায়নাব বিনতে জাহশ (রাঃ)-এর ব্যাপারে। নবী ﷺ তাঁকে বিয়ের প্রস্তাব দিয়েছিলেন যায়েদ ইবন হারিসা (রাঃ)-এর জন্য, যাঁকে তিনি গোলামি থেকে মুক্ত করেছিলেন। তাবারী কথাটা আনেন ইবন আব্বাস (রাঃ), মুজাহিদ ও কাতাদা থেকে। কাতাদার বর্ণনায় যায়নাব (রাঃ) প্রথমে খুশি হয়েছিলেন, ভেবেছিলেন প্রস্তাবটা নবী ﷺ-এর নিজের জন্য। যায়েদ (রাঃ)-এর জন্য জেনে তিনি রাজি হননি। আয়াত নাযিলের পর তিনি মেনে নেন।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi add her brother, 'Abdullah ibn Jahsh (RA), who was reluctant as she was. Al-Baghawi even reads the two nouns of the verse as these two: the believing man is 'Abdullah, the believing woman is Zaynab. In al-Qurtubi's version the brother then told the Prophet ﷺ to command him as he wished. Al-Baghawi says both accepted and submitted, and that the Prophet ﷺ sent her ten dinars and sixty dirhams, along with clothing and food.",
+            "bn": "বাগাভী ও কুরতুবী এর সঙ্গে তাঁর ভাই আবদুল্লাহ ইবন জাহশ (রাঃ)-এর কথাও আনেন। বোনের মতো তিনিও রাজি ছিলেন না। বাগাভী তো আয়াতের দুটি শব্দকে এ দুজনের ওপরই বসান: মু'মিন পুরুষ হলেন আবদুল্লাহ, মু'মিন নারী হলেন যায়নাব। কুরতুবীর বর্ণনায় ভাই এরপর নবী ﷺ-কে বলেন, আপনি আমাকে যা চান আদেশ করুন। বাগাভী জানান, দুজনেই সন্তুষ্ট মনে মেনে নেন, আর নবী ﷺ যায়নাব (রাঃ)-এর কাছে ১০ দিনার, ৬০ দিরহাম, সঙ্গে কাপড় ও খাবার পাঠান।"
+          },
+          {
+            "en": "These commentaries give no grading for the chains, so the story is passed on here as they report it. What it shows is two people with a preference of their own who laid it down once the decision was clear. That is honour, not blame. Zaynab (RA) would later become a Mother of the Believers, and Zayd (RA) is named in the very next verse. How their marriage went, and what followed it, belongs to 33:37, and the reflection there tells it.",
+            "bn": "এসব তাফসীরে সনদগুলোর কোনো মান বলা নেই, তাই ঘটনাটি তাঁরা যেভাবে এনেছেন সেভাবেই এখানে বলা হলো। এতে দেখা যায়, দুজন মানুষের নিজস্ব পছন্দ ছিল, আর ফয়সালা স্পষ্ট হতেই তাঁরা তা নামিয়ে রেখেছেন। এটা তাঁদের সম্মান, দোষ নয়। যায়নাব (রাঃ) পরে উম্মুল মু'মিনীন হয়েছেন, আর যায়েদ (রাঃ)-এর নাম এসেছে ঠিক পরের আয়াতেই। তাঁদের সংসার কেমন চলেছিল, এরপর কী হয়েছিল, সে কথা ৩৩:৩৭ আয়াতের, আর সেখানকার আলোচনাতেই তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Another Name, a Wider Reach",
+          "bn": "আরেকটি নাম, আরও বড় পরিধি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then adds, under it was said, a second report, from Ibn Zayd. Umm Kulthum bint 'Uqba (RA), among the first women to emigrate, offered herself in marriage to the Prophet ﷺ, and he married her to Zayd. She and her brother had hoped for the Prophet himself ﷺ and were unhappy, and the verse came down; al-Qurtubi adds that both then agreed. Ibn Kathir supposes this was after Zayd and Zaynab had parted. Her emigration itself is in Sahih al-Bukhari (2711): she came during the truce of Hudaybiya, and was not sent back.",
+            "bn": "এরপর তাবারী 'বলা হয়েছে' বলে ইবন যায়দের দ্বিতীয় একটি বর্ণনা আনেন। উম্মু কুলসুম বিনতে উকবা (রাঃ) ছিলেন প্রথম দিকে হিজরত করা নারীদের একজন। তিনি নিজেকে নবী ﷺ-এর কাছে বিয়ের জন্য পেশ করেন, আর নবী ﷺ তাঁকে বিয়ে দেন যায়েদ (রাঃ)-এর সঙ্গে। তিনি ও তাঁর ভাই চেয়েছিলেন নবী ﷺ-কেই, তাই মন খারাপ করেন। তখন আয়াতটি নাযিল হয়। কুরতুবী যোগ করেন, এরপর দুজনেই রাজি হন। ইবন কাসীরের ধারণা, এটা যায়েদ ও যায়নাব (রাঃ)-এর বিচ্ছেদের পরের ঘটনা। তাঁর হিজরতের কথা সহীহ বুখারীতেই আছে (২৭১১): হুদায়বিয়ার সন্ধির সময়ে তিনি এসেছিলেন, তাঁকে ফেরত পাঠানো হয়নি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says most commentators take the occasion to be Zaynab's marriage, and sees no contradiction, since several events may stand behind a verse. Ibn Kathir also brings from Ahmad, without grading it, a long account of how Julaybib (RA) was married to a young woman of the Ansar. The end of his life is in Sahih Muslim (2472). After a battle the Prophet ﷺ asked who was missing, and when others had named no one more, he said that he missed Julaybib, who was found slain, and he carried him to his grave himself.",
+            "bn": "মাআরিফুল কুরআন বলে, অধিকাংশ তাফসীরকারের মতে প্রেক্ষাপট যায়নাব (রাঃ)-এর বিয়ে। বর্ণনাগুলোর মধ্যে সে কোনো বিরোধও দেখে না, কারণ এক আয়াতের পেছনে একাধিক ঘটনা থাকতে পারে। ইবন কাসীর আহমাদ থেকে আরেকটি দীর্ঘ বর্ণনা আনেন, মান উল্লেখ না করে: জুলাইবীব (রাঃ)-এর সঙ্গে আনসারদের এক তরুণীর বিয়ের কথা। তাঁর জীবনের শেষটুকু আছে সহীহ মুসলিমে (২৪৭২)। এক যুদ্ধের পর নবী ﷺ জানতে চাইলেন, কাকে পাওয়া যাচ্ছে না। অন্যরা যখন আর কারও নাম বলতে পারল না, তিনি জানালেন, তিনি জুলাইবীবকে পাচ্ছেন না। তাঁকে পাওয়া গেল নিহতদের মধ্যে, আর নবী ﷺ নিজের হাতে তাঁকে কবর পর্যন্ত বয়ে নিলেন।"
+          },
+          {
+            "en": "How far does the verse reach beyond these households? Ibn Zayd calls it particular, and says a more inclusive word came in 33:6, where the Prophet ﷺ has a greater claim on the believers than they have on themselves. Ibn Kathir calls this very verse general, covering all matters: once Allah and His Messenger have judged, no one may go against it, and no choice, opinion or saying remains. Al-Hasan, in al-Qurtubi, also states it without tying it to any one case.",
+            "bn": "এ কয়েকটি ঘরের বাইরে আয়াতটি কত দূর যায়? ইবন যায়দ একে বলেন বিশেষ এক বিষয়ের আয়াত। তাঁর মতে এর চেয়ে ব্যাপক কথা এসেছে ৩৩:৬ আয়াতে, যেখানে মু'মিনদের ওপর নবী ﷺ-এর হক তাদের নিজেদের চেয়েও বেশি। ইবন কাসীর এ আয়াতকেই বলেন সাধারণ, সব বিষয়ের জন্য: আল্লাহ ও তাঁর রসূল ফয়সালা দিলে তার বিরুদ্ধে যাওয়ার সুযোগ কারও নেই, বাছাই, মত বা কথারও জায়গা নেই। কুরতুবীর উদ্ধৃতিতে হাসানও কথাটা কোনো একটি ঘটনার সঙ্গে না বেঁধেই বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does Lineage Count in Marriage?",
+          "bn": "বিয়েতে বংশ কি বিবেচ্য?"
+        },
+        "p": [
+          {
+            "en": "In a version al-Qurtubi gives, the reluctance came from lineage: she was of Quraysh, and he had lately been a slave. So the reports touch an old measure, rank by birth. Al-Qurtubi takes the verse as proof, indeed as an explicit text, that suitability in marriage is weighed by religion and not by ancestry, and he names Malik and ash-Shafi'i among those who held otherwise. He lists other such marriages, among them al-Miqdad to Duba'a bint az-Zubayr, and Bilal to a sister of 'Abd ar-Rahman ibn 'Awf (RA).",
+            "bn": "কুরতুবীর আনা এক বর্ণনায় অনিচ্ছার কারণ ছিল বংশ: যায়নাব (রাঃ) কুরাইশের মেয়ে, আর যায়েদ (রাঃ) কিছুদিন আগেও ছিলেন দাস। বর্ণনাগুলো তাই পুরোনো এক মাপকাঠিকে ছুঁয়ে যায়, জন্ম দিয়ে মর্যাদা মাপা। কুরতুবীর কাছে এ আয়াত প্রমাণ, এমনকি স্পষ্ট দলিল যে বিয়েতে উপযুক্ততা দেখা হবে দ্বীন দিয়ে, বংশ দিয়ে নয়। ভিন্নমত যাঁদের, তাঁদের মধ্যে তিনি মালিক ও শাফিঈর নাম নেন। এমন আরও বিয়ের কথাও তিনি বলেন, যেমন দুবাআ বিনতে যুবাইরের সঙ্গে মিকদাদের, আর আবদুর রহমান ইবন আউফের এক বোনের সঙ্গে বিলালের বিয়ে (রাঃ)।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an weighs it differently. Likeness between spouses is worth considering, so that they live in harmony; it is the woman's right, shared with her guardians where lineage is concerned, and giving it up for a higher religious good is praiseworthy. It adds that this never lets a man of high family think another man low, since with Allah rank rests on taqwa. The two views are left here side by side. Anyone facing a real marriage decision should take it to a scholar.",
+            "bn": "মাআরিফুল কুরআন বিষয়টা অন্যভাবে দেখে। স্বামী-স্ত্রীর মধ্যে মিল থাকা বিবেচনার যোগ্য, যাতে সংসারে বনিবনা থাকে। এটা নারীর হক, আর বংশের প্রশ্নে তাঁর অভিভাবকেরাও এতে শরীক। দ্বীনের বড় কোনো কল্যাণের জন্য এ হক ছেড়ে দেওয়া প্রশংসার কাজ। সঙ্গে সে এটাও বলে, উঁচু বংশের কেউ এই সুযোগে অন্যকে ছোট ভাবতে পারে না, আল্লাহর কাছে মর্যাদা তাকওয়ায়। দুটি মতই এখানে পাশাপাশি থাকল। বাস্তবে কারও বিয়ের সিদ্ধান্ত সামনে এলে তা নিয়ে আলিমের কাছে যাওয়া উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Barira Asked Which It Was",
+          "bn": "বারীরা (রাঃ) আগে জেনে নিলেন"
+        },
+        "p": [
+          {
+            "en": "Did every word the Prophet ﷺ said about a marriage close the matter? A report in Sahih al-Bukhari (5283), quoted in the reflection on 4:85, answers that. Barira (RA) was no longer with her husband, and the Prophet ﷺ raised the idea of her going back. She asked whether this was an order. Told that he was only interceding, she declined, and her answer stood. None of the commentaries read here attaches this report to the verse, yet it shows where the line runs: a decree binds, a recommendation leaves the choice in place.",
+            "bn": "বিয়ে নিয়ে নবী ﷺ যা-ই বলতেন, তাতেই কি বিষয়টা চূড়ান্ত হয়ে যেত? উত্তর আছে সহীহ বুখারীর এক হাদীসে (৫২৮৩), যার কথাগুলো ৪:৮৫ আয়াতের আলোচনায় আছে। বারীরা (রাঃ) তখন আর স্বামীর সঙ্গে ছিলেন না। নবী ﷺ তাঁর ফিরে যাওয়ার কথা তুললেন। বারীরা জানতে চাইলেন, এটা কি আদেশ? যখন জানলেন এ শুধু সুপারিশ, তিনি রাজি হলেন না, আর তাঁর কথাই বহাল থাকল। এখানে পড়া কোনো তাফসীর হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি। তবু সীমারেখাটা এতে স্পষ্ট: ফয়সালা মানতে হয়, সুপারিশে বাছাইয়ের সুযোগ থেকে যায়।"
+          },
+          {
+            "en": "Her question is worth learning. She did not argue with a command, and she did not assume that there was a command; she asked. As-Sa'di's words, made final and made binding, leave the same room. So when someone tells me that Allah and His Messenger have decided a thing, I may ask in good faith where that decision is found and what the scholars say of it. Asking in order to obey is not the disobedience this verse warns of.",
+            "bn": "বারীরা (রাঃ)-র প্রশ্নটা শেখার মতো। তিনি আদেশের সঙ্গে তর্ক করেননি, আবার আদেশ হয়ে গেছে বলে ধরেও নেননি। জিজ্ঞেস করেছেন। সা'দীর কথা, বিষয়টা চূড়ান্ত ও আবশ্যক হতে হবে, সেখানেও এই জায়গাটুকু আছে। তাই কেউ যখন আমাকে বলে, এ তো আল্লাহ ও তাঁর রসূলের ফয়সালা, আমি ভালো নিয়তে জানতে চাইতে পারি সেই ফয়সালা কোথায় আছে, আলিমরা এ নিয়ে কী বলেন। মানার জন্য জানতে চাওয়া সেই নাফরমানি নয়, যা থেকে এ আয়াত সাবধান করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Yours to Borrow",
+          "bn": "এ কথা ধার নেওয়া চলে না"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The sentence names two whose decision ends the choosing: Allah and His Messenger ﷺ. No parent, husband, elder, teacher, employer or ruler stands in it, and none of them may recite it over an order of their own. It is no ground for forcing a daughter or a son into a marriage. Ma'arif al-Qur'an rests the duty of Zaynab (RA) and her brother on the claim in 33:6, and that claim is the Prophet's ﷺ. Others are obeyed only in what is good, as the hadith told at 7:122 and 7:123 teaches.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যাঁদের ফয়সালায় বাছাইয়ের সুযোগ শেষ হয়, আয়াতে তাঁরা দুজন: আল্লাহ আর তাঁর রসূল ﷺ। মা-বাবা, স্বামী, মুরব্বি, শিক্ষক, মালিক বা শাসক, কারও নাম এখানে নেই। নিজের হুকুমের পক্ষে এ আয়াত পড়ে শোনানোর অধিকারও তাঁদের কারও নেই। ছেলে বা মেয়েকে জোর করে বিয়ে দেওয়ার দলিল এটি নয়। যায়নাব (রাঃ) ও তাঁর ভাইয়ের দায়িত্বকে মাআরিফুল কুরআন দাঁড় করায় ৩৩:৬ আয়াতের হকের ওপর, আর সে হক নবী ﷺ-এর। অন্যদের মানা হয় শুধু ভালো কাজে। ৭:১২২ ও ৭:১২৩ আয়াতের আলোচনায় যে হাদীস আছে, তার শিক্ষা এটাই।"
+          },
+          {
+            "en": "What did the Prophet ﷺ himself decide when a father chose for his daughter against her will? Sahih al-Bukhari (5138) records it: \"Narrated Khansa bint Khidam Al-Ansariya: that her father gave her in marriage when she was a matron and she disliked that marriage. So she went to Allah's Messenger (ﷺ) and he declared that marriage invalid.\" Matron here means a woman who had been married before. The hadith is not attached to this verse, but it too is a decision of Allah's Messenger, and a family that overrides her no is not obeying him.",
+            "bn": "মেয়ের অমতে বাবা বিয়ে ঠিক করলে নবী ﷺ নিজে কী ফয়সালা দিয়েছিলেন? সহীহ বুখারীতে আছে (৫১৩৮): \"খানসা বিনতে খিযাম আনসারী থেকে বর্ণিত, তিনি আগে বিবাহিত ছিলেন, এমন অবস্থায় তাঁর বাবা তাঁকে বিয়ে দেন, আর সে বিয়ে তাঁর অপছন্দ ছিল। তিনি আল্লাহর রাসূল ﷺ-এর কাছে এলেন, আর তিনি সে বিয়ে বাতিল করে দিলেন।\" (আমাদের অনুবাদ) হাদীসটি এ আয়াতের সঙ্গে জোড়া নয়। কিন্তু এটাও আল্লাহর রাসূলেরই ফয়সালা। যে পরিবার মেয়ের 'না'-কে পায়ে ঠেলে, তারা তাঁর আনুগত্য করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Off the Road, in Plain Sight",
+          "bn": "পথ ছেড়ে দূরে, প্রকাশ্যেই"
+        },
+        "p": [
+          {
+            "en": "The close is stern: whoever disobeys Allah and His Messenger has strayed, dalalan mubina. At-Tabari hears a traveller in it, one who has swerved from the right path and taken a road other than guidance. Al-Baghawi says he has made an evident mistake, and the Muyassar that he has gone plainly far from what is right. Ibn Kathir hears the same severity in 24:63, and sets beside it 4:65, where faith means making the Messenger judge and finding no resistance within to what he decided.",
+            "bn": "শেষ কথাটা কঠিন: যে আল্লাহ ও তাঁর রসূলকে অমান্য করে, সে পথ হারিয়েছে, দালালাম মুবীনা। তাবারী এতে এক পথিককে দেখেন, যে সোজা পথ থেকে সরে গিয়ে হিদায়াতের বাইরের রাস্তা ধরেছে। বাগাভী বলেন, সে স্পষ্ট ভুল করেছে। মুয়াসসার বলে, সে সঠিক পথ থেকে প্রকাশ্যেই দূরে সরে গেছে। একই কঠোরতা ইবন কাসীর পান ২৪:৬৩ আয়াতে। পাশে রাখেন ৪:৬৫, যেখানে ঈমান মানে রাসূলকে বিচারক মানা, আর তাঁর ফয়সালা নিয়ে মনে কোনো আপত্তি না রাখা।"
+          },
+          {
+            "en": "The sentence describes an act and where it leads. It names nobody, and it licenses no one to call a living person or community astray. Its use is inward, and as-Sa'di shows how: a believer does not let some desire of the self become a screen between him and the command of Allah and His Messenger. Most of us can find such a screen, some matter where we know what was asked and are still negotiating. Taking it down is where obedience to this verse begins.",
+            "bn": "বাক্যটি একটি কাজের কথা বলে, আর সে কাজ কোথায় নিয়ে যায় তা জানায়। কারও নাম নেয় না। আজকের কোনো মানুষ বা সম্প্রদায়কে পথভ্রষ্ট বলার অনুমতিও কাউকে দেয় না। এর কাজ নিজের ভেতরে, আর কীভাবে তা সা'দী দেখিয়ে দেন: মু'মিন নিজের কোনো খেয়ালকে তার আর আল্লাহ ও তাঁর রসূলের আদেশের মাঝে পর্দা হতে দেয় না। এমন পর্দা খুঁজলে আমাদের অনেকেই পাব, কোনো একটা বিষয়, যেখানে কী চাওয়া হয়েছে জানি, তবু দর-কষাকষি থামেনি। সেই পর্দাটা সরানো থেকেই এ আয়াত মানার শুরু।"
+          }
+        ]
+      }
+    ]
+  },
   "33:37": {
     "sections": [
       {
