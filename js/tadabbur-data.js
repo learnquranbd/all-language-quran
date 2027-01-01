@@ -78641,6 +78641,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Regret for a truth laughed away comes too late for many. Hear it now, weigh the reminder before you smile at the one who brings it, and grieve for those who turn away.",
     "lessonBn": "সত্যকে হেসে উড়িয়ে দেওয়ার আফসোস অনেকের কাছে আসে বড় দেরিতে। তা এখনই শুনুন, উপদেশদাতাকে দেখে হাসার আগে উপদেশটা যাচাই করুন, আর যারা মুখ ফিরিয়ে নেয় তাদের জন্য দুঃখ করুন।"
+  },
+  "76:10": {
+    "reflectionEn": "A plate changes hands, and behind it stands a reason: we fear from our Lord a Day that frowns, grim and hard. The fear does not freeze these people. It gets them up, and someone eats because of it. I know other fears, about money, about tomorrow, about what people will say, and most of them close my hand. This one opens it. It also knows where to turn. The Day comes from our Lord, so the one who dreads it still knows whom to ask for safety. If that Day is long and narrow, what have I sent ahead, hoping He will meet me gently on it? And whose hard day could I make a little lighter before mine arrives?",
+    "reflectionBn": "একটা থালা এক হাত থেকে আরেক হাতে যায়, আর তার পেছনে থাকে একটা কারণ: আমরা আমাদের রবের কাছ থেকে এমন এক দিনকে ভয় করি, যে দিন ভ্রুকুটি-ভরা, ভীষণ কঠিন। এ ভয় মানুষগুলোকে অবশ করে দেয় না। বরং উঠিয়ে দাঁড় করায়, আর সে ভয়ের কারণেই কেউ একজন খেতে পায়। আমার অন্য ভয়ও আছে: টাকার, আগামীকালের, লোকে কী বলবে তার। সেগুলোর বেশির ভাগই আমার হাত গুটিয়ে দেয়। এ ভয় হাত খুলে দেয়। কোন দিকে ফিরতে হবে, তাও সে জানে। দিনটি আসবে আমাদের রবের কাছ থেকে, তাই যে তাকে ভয় পায়, নিরাপত্তা কার কাছে চাইতে হবে তা তার জানা। সেই দিন যদি দীর্ঘ আর সংকীর্ণ হয়, তাহলে তিনি আমাকে কোমলভাবে গ্রহণ করবেন, এই আশায় আগে থেকে কী পাঠিয়ে রেখেছি? আর আমার সেই দিন আসার আগে কার কঠিন দিনটা একটু হালকা করে দিতে পারি?",
+    "pointsEn": [
+      "When I think of the Last Day, what do my hands do next, or does the thought pass without moving anything?",
+      "Which of my fears close my hand, and which one has ever made me more generous?",
+      "Do I let hope sit beside my fear of Allah, or have I been carrying one without the other?",
+      "Who near me is living through a long, tight day right now, and what could I bring them?",
+      "Do I say 'we fear' and count myself in, or do I mostly think of that Day as a warning for other people?"
+    ],
+    "pointsBn": [
+      "শেষ দিনের কথা মনে এলে এরপর আমার হাত কী করে? নাকি কিছুই না নাড়িয়ে ভাবনাটা চলে যায়?",
+      "আমার কোন ভয়গুলো হাত গুটিয়ে দেয়, আর কোন ভয় কখনো আমাকে আরও উদার করেছে?",
+      "আল্লাহকে ভয় করার পাশে কি আশাকেও জায়গা দিই, নাকি একটাকে বাদ দিয়ে অন্যটা বয়ে বেড়াচ্ছি?",
+      "আমার কাছের কে এখন দীর্ঘ, দমবন্ধ একটা সময় পার করছে? তার জন্য আমি কী নিয়ে যেতে পারি?",
+      "আমি কি 'আমরা ভয় করি' বলে নিজেকেও তার ভেতরে ধরি, নাকি সেই দিনটাকে বেশির ভাগ সময় অন্যদের জন্য সতর্কবার্তা ভাবি?"
+    ],
+    "lessonEn": "Let your fear of the hard Day ahead come with hope in your Lord, and let it reach someone else as food, ease or kindness today.",
+    "lessonBn": "সামনের কঠিন দিনের ভয়ের সঙ্গে রবের প্রতি আশাও রাখুন, আর সেই ভয় আজই কারও কাছে পৌঁছাক খাবার, স্বস্তি বা মমতা হয়ে।"
   }
 };
 

@@ -1051,6 +1051,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "76:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Speech Across Two Verses",
+          "bn": "দুই আয়াত জুড়ে এক কথা"
+        },
+        "p": [
+          {
+            "en": "Inna nakhafu min rabbina yawman 'abusan qamtarira: we fear from our Lord a Day that frowns, grim and hard. In 76:9 the people who feed the needy, the orphan and the captive say what they want, the Face of Allah, and what they do not want, repayment or thanks. These seven Arabic words finish their speech. No new speaker comes in; the 'we' who feed are the 'we' who fear.",
+            "bn": "ইন্না নাখাফু মির রব্বিনা ইয়াওমান আবূসান কামতারীরা: আমরা আমাদের রবের কাছ থেকে এমন এক দিনকে ভয় করি, যে দিন ভ্রুকুটি-ভরা, ভীষণ কঠিন। মিসকীন, ইয়াতীম আর বন্দিকে যারা খাওয়ায়, ৭৬:৯ আয়াতে তারা বলেছে কী চায় আর কী চায় না। চায় আল্লাহর চেহারা; প্রতিদান বা কৃতজ্ঞতা চায় না। আরবির এই সাতটি শব্দে তাদের কথা শেষ হয়। নতুন কোনো বক্তা আসেনি। যে 'আমরা' খাওয়ায়, সেই 'আমরা'ই ভয় করে।"
+          },
+          {
+            "en": "At-Tabari reads the two verses as one statement. We do not feed you, he has them say, to ask you for a return or for thanks; we feed you in the hope that our Lord will keep us safe from His punishment on a Day whose terror is severe and whose affair is immense. Ibn Kathir follows the same thread: we do this only so that perhaps Allah will have mercy on us and meet us with His gentleness on that Day.",
+            "bn": "তাবারী দুই আয়াতকে একটানা একটি কথা হিসেবে পড়েন। তাঁর ব্যাখ্যায় তারা বলছে: তোমাদের কাছে বিনিময় বা কৃতজ্ঞতা চাইতে তোমাদের খাওয়াই না। খাওয়াই এই আশায় যে, যে দিনের বিভীষিকা প্রচণ্ড আর ব্যাপার বিরাট, সেই দিনে আমাদের রব তাঁর শাস্তি থেকে আমাদের নিরাপদ রাখবেন। ইবন কাসীরও একই সুতো ধরে এগোন: আমরা এটা করি শুধু এজন্য যে, হয়তো আল্লাহ আমাদের উপর রহম করবেন আর সেই দিনে তাঁর কোমলতা দিয়ে আমাদের গ্রহণ করবেন।"
+          },
+          {
+            "en": "Was it said aloud? The question covers the whole speech, and the reflection on 76:9 sets out the answers: spoken to the guest, said by their state, or, with Mujahid and Sa'id ibn Jubayr, never uttered and known to Allah from their hearts. Al-Muyassar, explaining the verses together, has them say it within themselves. As for the accounts of who these people were, the reflection on 76:8 gives them, along with what was said about their soundness. Under this verse itself, the commentaries read here mention no occasion of revelation.",
+            "bn": "কথাটা কি মুখে বলা হয়েছিল? প্রশ্নটা পুরো বক্তব্য নিয়েই, আর ৭৬:৯ আয়াতের আলোচনায় উত্তরগুলো সাজানো আছে: মেহমানকে মুখে বলা হয়েছে, অবস্থার ভাষায় বলা হয়েছে, কিংবা মুজাহিদ ও সাঈদ ইবন জুবাইরের মতে কখনো উচ্চারণই হয়নি, আল্লাহ অন্তর থেকে জেনেছেন। মুয়াসসার আয়াতগুলো একসঙ্গে ব্যাখ্যা করে বলে, তারা মনে মনে এ কথা বলে। এ মানুষগুলো কারা ছিলেন, সে বিষয়ের বর্ণনা আর সেগুলোর শুদ্ধতা নিয়ে যা বলা হয়েছে, তা আছে ৭৬:৮ আয়াতের আলোচনায়। এ আয়াতের নিচে এখানে পড়া তাফসীরগুলো নাযিলের কোনো ঘটনা উল্লেখ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dread That Still Hopes",
+          "bn": "যে ভয় আশা ছাড়ে না"
+        },
+        "p": [
+          {
+            "en": "The verse says fear, yet both paraphrases are built on hope. At-Tabari's phrase is raja'an minna, out of hope on our part, that our Lord will make us safe. Ibn Kathir's word is la'alla, perhaps: perhaps Allah will have mercy on us. Neither of them stops to explain the change. Our own guess is simple. Someone who feared that Day and had no hope at all would see little use in feeding anybody. The plate in their hands already shows that they expect mercy to be possible.",
+            "bn": "আয়াতে আছে ভয়ের কথা, অথচ দুজনের ব্যাখ্যাই দাঁড়িয়ে আছে আশার উপর। তাবারীর শব্দ রাজাআন মিন্না, আমাদের পক্ষ থেকে এই আশায়, যে আমাদের রব আমাদের নিরাপদ রাখবেন। ইবন কাসীরের শব্দ লাআল্লা, হয়তো: হয়তো আল্লাহ আমাদের উপর রহম করবেন। ভয় থেকে আশায় কেন গেলেন, দুজনের কেউ তা বুঝিয়ে বলেন না। আমাদের নিজেদের ধারণাটা সহজ। যে ওই দিনকে ভয় পায় কিন্তু কোনো আশাই রাখে না, কাউকে খাইয়ে লাভ কী, সে ভাবত। হাতের থালাটাই বলে দিচ্ছে, রহমত পাওয়া যেতে পারে বলে তারা বিশ্বাস করে।"
+          },
+          {
+            "en": "Look also at where the fear points. Min rabbina, from our Lord: the Day they dread is no blind disaster. It comes from the One whose Face they were seeking a verse earlier, and they still call Him ours. The commentaries read here do not pause on this phrase, so the thought is offered as a reflection. We usually run from whatever frightens us. These people move towards the One from whom the Day will come, and they bring Him a deed. Fear of His judgement and longing for His pleasure sit in the same speech without any strain.",
+            "bn": "ভয়টা কোন দিকে মুখ করে আছে, সেটাও দেখার মতো। মির রব্বিনা, আমাদের রবের কাছ থেকে। যে দিনকে তারা ভয় পায়, তা কোনো অন্ধ দুর্যোগ নয়। আগের আয়াতে যাঁর চেহারা তারা চেয়েছে, দিনটি আসবে তাঁরই কাছ থেকে, আর এখনো তারা তাঁকে বলছে 'আমাদের' রব। এখানে পড়া তাফসীরগুলো এ শব্দে থামেনি, তাই কথাটা আমাদের ভাবনা হিসেবেই রইল। যা ভয় দেখায়, আমরা সাধারণত তার কাছ থেকে পালাই। এরা এগিয়ে যায় তাঁরই দিকে, যাঁর কাছ থেকে দিনটি আসবে, আর সঙ্গে নেয় একটা আমল। তাঁর বিচারের ভয় আর তাঁর সন্তুষ্টির আকাঙ্ক্ষা একই কথায় পাশাপাশি থাকে, কোনো টানাটানি ছাড়াই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Can a Day Frown?",
+          "bn": "দিন কীভাবে ভ্রু কুঁচকায়?"
+        },
+        "p": [
+          {
+            "en": "'Abus is built on the verb 'abasa, to frown, and a frown belongs to a face. How can a day have one? Al-Baghawi answers from the way Arabs speak. Faces will frown on that Day from its terror and severity, and the frown is credited to the Day itself, as people say yawmun sa'im wa-laylun qa'im, a fasting day and a standing night, though it is a person who fasts and stands. Al-Qurtubi gets there with one small added word: we fear yawman dha 'ubus, a day that has frowning in it.",
+            "bn": "আবূস এসেছে আবাসা ক্রিয়া থেকে, মানে ভ্রু কুঁচকানো, মুখ কালো করা। সে তো মুখের কাজ। দিনের আবার ভ্রুকুটি হয় কী করে? বাগাভী উত্তর দেন আরবদের কথা বলার ধরন থেকে। সেই দিনের বিভীষিকা আর কঠোরতায় মুখগুলো কুঁচকে যাবে, আর সেই ভ্রুকুটিকে বলা হয়েছে দিনেরই ভ্রুকুটি। যেমন লোকে বলে ইয়াওমুন সাইম ওয়া লাইলুন কাইম, রোজাদার দিন আর নামাযে দাঁড়ানো রাত, যদিও রোজা রাখে আর দাঁড়ায় মানুষ। কুরতুবী ছোট্ট একটি শব্দ যোগ করে একই জায়গায় পৌঁছান: আমরা ভয় করি ইয়াওমান যা উবূস, এমন দিনকে যার মধ্যে ভ্রুকুটি আছে।"
+          },
+          {
+            "en": "Al-Baghawi then adds a second explanation under 'it was said': the Day is described with a frown because of the severity in it. On the first account the faces frown and the Day borrows their look; on the second the harshness is the Day's own. At-Tabari lets both be heard together. Faces will frown on it from the severity of its hateful things, he writes, and the trial of its people will be long and hard. As-Sa'di goes straight to the Day: severe in its grimness and its evil.",
+            "bn": "এরপর বাগাভী 'বলা হয়েছে' বলে দ্বিতীয় একটি ব্যাখ্যা আনেন: দিনটির ভেতরে যে কঠোরতা আছে, তার জন্যই তাকে ভ্রুকুটির গুণ দেওয়া হয়েছে। প্রথম ব্যাখ্যায় ভ্রু কুঁচকায় মুখগুলো, দিন তাদের চেহারাটা ধার নেয়। দ্বিতীয়টিতে রুক্ষতা দিনটির নিজেরই। তাবারীর কথায় দুটোই একসঙ্গে শোনা যায়। তিনি লেখেন, সেই দিনের অপ্রিয় বিষয়গুলোর তীব্রতায় মুখ কুঁচকে যাবে, আর সেদিনের মানুষদের বিপদ হবে দীর্ঘ ও কঠিন। সা'দী সোজা দিনটির কথাই বলেন: তার রুক্ষতা ও অনিষ্ট প্রচণ্ড।"
+          },
+          {
+            "en": "The root comes in two other verses, 74:22 and 80:1, and the reflection on 80:1 notes how rare it is. In both of those the frown is a person's. Only here does a day wear it. Al-Baghawi also carries a gloss from al-Kalbi: the 'abus is that which has no inbisat in it, no ease, no opening out. Most of us have sat across from a closed face and found nothing in it that let us come nearer.",
+            "bn": "এ ধাতু আর দুটি আয়াতে এসেছে, ৭৪:২২ আর ৮০:১। শব্দটা যে কত বিরল, ৮০:১ আয়াতের আলোচনায় তা বলা আছে। ওই দুই জায়গায় ভ্রুকুটিটা মানুষের। শুধু এখানেই ভ্রুকুটি একটা দিনের। বাগাভী কালবীর একটি ব্যাখ্যাও আনেন: আবূস তা-ই, যার মধ্যে কোনো ইনবিসাত নেই, কোনো প্রসন্নতা নেই, খোলামেলা ভাব নেই। গোমড়া মুখের সামনে আমরা অনেকেই বসেছি, যেখানে কাছে যাওয়ার মতো কোনো ফাঁক মেলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lips, Eyebrows and Forehead",
+          "bn": "ঠোঁট, ভ্রু আর কপাল"
+        },
+        "p": [
+          {
+            "en": "Qamtarir appears nowhere else in the Qur'an, and many early explainers reach for the face again. At-Tabari carries from Ibn 'Abbas (RA), by several routes, that it means drawing tight what is between the eyes; one of them has a Day on which a man contracts his brow and his face. Mujahid says much the same, and in another report that it draws the face together in a scowl. Qatada says that faces frown on it and tighten between the eyes out of loathing for that Day.",
+            "bn": "কামতারীর শব্দটি কুরআনে আর কোথাও নেই। প্রথম যুগের অনেক ব্যাখ্যাকার এখানেও মুখের দিকেই তাকান। তাবারী কয়েকটি সনদে ইবন আব্বাস (রাঃ) থেকে আনেন, এর মানে দুই চোখের মাঝখানটা কুঁচকে ফেলা। তার একটিতে আছে এমন দিনের কথা, যেদিন মানুষ ভ্রুর মাঝখান আর মুখ কুঁচকে ফেলবে। মুজাহিদও প্রায় একই কথা বলেন। তাঁর আরেক বর্ণনায় আছে, তা মুখকে বিরক্তিতে গুটিয়ে দেয়। কাতাদা বলেন, সেই দিনকে অপছন্দ করে মুখগুলো কালো হবে, দুই চোখের মাঝখান কুঁচকে যাবে।"
+          },
+          {
+            "en": "In al-Qurtubi, Mujahid shares the two words out: the 'abus is with the lips, the qamtarir with the forehead and the eyebrows. He made them, al-Qurtubi remarks, descriptions of a face altered by the hardships of that Day. Ibn Kathir gives a similar division from Sa'id ibn Jubayr and Qatada, and puts terror behind both movements. Abu 'Ubayda adds ordinary usage: a man is called qamtarir when he is knotted between the eyes. Al-Baghawi reports the facial sense from Qatada, Mujahid and Muqatil, and al-Muyassar follows it, with faces frowning and foreheads knitting.",
+            "bn": "কুরতুবীর বর্ণনায় মুজাহিদ শব্দ দুটি ভাগ করে দেন: আবূস হয় ঠোঁটে, কামতারীর হয় কপালে আর ভ্রুতে। কুরতুবী মন্তব্য করেন, মুজাহিদ এ দুটিকে ধরেছেন সেই দিনের কষ্টে বদলে যাওয়া মুখের বর্ণনা হিসেবে। ইবন কাসীর কাছাকাছি একটি ভাগ আনেন সাঈদ ইবন জুবাইর ও কাতাদা থেকে, আর দুটোর পেছনেই কারণ দেখান বিভীষিকা। আবূ উবাইদা চলতি ব্যবহার জানান: যে মানুষের দুই চোখের মাঝখান কুঁচকে আছে, তাকে কামতারীর বলে। বাগাভী মুখের এই অর্থটি আনেন কাতাদা, মুজাহিদ ও মুকাতিল থেকে। মুয়াসসারও সে পথেই যায়: মুখ কালো হবে, কপালে ভাঁজ পড়বে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrow, Long, Severe",
+          "bn": "সংকীর্ণ, দীর্ঘ, কঠোর"
+        },
+        "p": [
+          {
+            "en": "A second pair of glosses leaves the face and describes the Day. Through 'Ali ibn Abi Talha, Ibn 'Abbas (RA) says that 'abus means dayyiq, narrow, and qamtarir means tawil, long. At-Tabari lists this as a view of its own, and al-Qurtubi and Ibn Kathir both carry it. Put together, they give a Day that presses in from the sides and does not soon end. As-Sa'di finds the tightness in the other word: for him it is qamtarir that means hard-pressed and narrow.",
+            "bn": "আরেক জোড়া অর্থ মুখ ছেড়ে দিনটিরই বর্ণনা দেয়। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, আবূস মানে দাইয়িক, সংকীর্ণ, আর কামতারীর মানে তাবীল, দীর্ঘ। তাবারী এটিকে আলাদা মত হিসেবে আনেন, কুরতুবী আর ইবন কাসীরও তা উল্লেখ করেন। দুটি মিলিয়ে দাঁড়ায় এমন এক দিন, যা চারপাশ থেকে চেপে ধরে আর সহজে ফুরায় না। সা'দী সংকীর্ণতা খুঁজে পান অন্য শব্দটিতে: তাঁর কাছে কামতারীরই হলো কষ্টকর ও সংকীর্ণ।"
+          },
+          {
+            "en": "Others say simply: severe. Ibn Zayd, in at-Tabari, takes 'abus as evil and qamtarir as severe, and al-Kalbi, in al-Baghawi, also has severe for qamtarir. Al-Akhfash, whom al-Baghawi and al-Qurtubi both cite, joins hardness to length: the hardest of days, and the longest in trial. At-Tabari himself defines qamtarir as severe and then describes it in almost those same terms.",
+            "bn": "অন্যরা সোজা বলেন: কঠোর। তাবারীতে ইবন যায়দের মতে আবূস মানে অনিষ্ট আর কামতারীর মানে কঠোর। বাগাভীতে কালবীও কামতারীরের অর্থ করেন কঠোর। আখফাশের কথা বাগাভী আর কুরতুবী দুজনেই আনেন। তিনি কাঠিন্যের সঙ্গে দৈর্ঘ্য জুড়ে দেন: সবচেয়ে কঠিন দিন, আর বিপদে সবচেয়ে লম্বা। তাবারী নিজে কামতারীরের অর্থ করেন কঠোর, তারপর প্রায় একই ভাষায় তার বর্ণনা দেন।"
+          },
+          {
+            "en": "Ibn Kathir does state a preference. Having listed the glosses, he calls the saying of Ibn 'Abbas (RA) the clearest, sweetest and worthiest of them. Yet he has just quoted two sayings from him, the narrow and long Day and another about a frown, which comes below, and he does not say here which one he means. We leave it as he left it.",
+            "bn": "ইবন কাসীর অবশ্য একটি পছন্দ জানান। অর্থগুলো সাজিয়ে তিনি বলেন, এগুলোর মধ্যে ইবন আব্বাস (রাঃ)-এর কথাই সবচেয়ে স্পষ্ট, সবচেয়ে মিষ্টি, সবচেয়ে অগ্রগণ্য। কিন্তু একটু আগে তিনি তাঁর দুটি কথা উদ্ধৃত করেছেন। এক, সংকীর্ণ ও দীর্ঘ দিন; দুই, ভ্রুকুটি নিয়ে আরেকটি কথা, যা নিচে আসছে। কোনটি বোঝাচ্ছেন, তা এখানে বলেননি। তিনি যেমন রেখে গেছেন, আমরাও তেমনই রাখলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Battle Dust and a She-Camel",
+          "bn": "যুদ্ধের ধুলা আর এক উটনী"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gathers what the Arabs did with the word. They call a day qamtarir, qumatir or 'asib in one sense, and say iqmatarra when it turns severe. At-Tabari has the same family, and 'asib is what Lut (AS) calls the day his guests arrive, in 11:77. One line in al-Qurtubi sets 'abus beside qumatir on a battlefield: 'So they fled when the dust of war rose, and the frowning, grim day held on in it' (our translation).",
+            "bn": "আরবরা শব্দটি কীভাবে ব্যবহার করত, কুরতুবী তা জড়ো করেন। তারা একই অর্থে কোনো দিনকে বলে কামতারীর, কুমাতির বা আসীব, আর দিন কঠোর হয়ে উঠলে বলে ইকমাতাররা। তাবারীও এই শব্দগুলো একসঙ্গে আনেন। ১১:৭৭ আয়াতে মেহমানরা আসার দিনটিকে লূত (আঃ) আসীব বলেছিলেন। কুরতুবীর আনা একটি কবিতার চরণে আবূস আর কুমাতির যুদ্ধের মাঠে পাশাপাশি দাঁড়ায়: 'যুদ্ধের ধুলা উঠতেই তারা পালাল, আর ভ্রুকুটি-ভরা কঠিন দিনটা সেখানে চলতেই থাকল' (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Az-Zajjaj goes to the herd instead. Iqmatarrat is said of a she-camel when she raises her tail, draws her two sides together and lifts her nose; he derives the verb from qutr, a side, with the letter mim added. Al-Kisa'i pairs it with izmaharra, and so the day is both qamtarir and zamharir. That second word is waiting three verses on, in 76:13, where the people of the Garden see no zamharir; the reflection on 76:12 to 76:22 explains it there. Al-Qurtubi does not draw the link, and we only note the echo.",
+            "bn": "যাজ্জাজ যান উটের পালের কাছে। উটনী যখন লেজ তোলে, শরীরের দুই পাশ গুটিয়ে আনে আর নাক উঁচু করে, তখন বলা হয় ইকমাতাররাত। তাঁর মতে ক্রিয়াটি এসেছে কুতর থেকে, মানে পাশ, আর মাঝের মীম অক্ষরটি বাড়তি। কিসাঈ এর জোড়া হিসেবে আনেন ইযমাহাররা ক্রিয়াটি, তাই দিনটি যেমন কামতারীর, তেমনি যামহারীর। দ্বিতীয় শব্দটি অপেক্ষা করছে তিনটি আয়াত পরে, ৭৬:১৩ আয়াতে, যেখানে জান্নাতের মানুষ কোনো যামহারীর দেখবে না। সেখানে এর অর্থ কী, তা আছে ৭৬:১২ থেকে ৭৬:২২ আয়াতের আলোচনায়। কুরতুবী এই যোগ টানেননি, আমরা শুধু মিলটুকু খেয়াল করছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sweat, and Who Says 'We'",
+          "bn": "ঘাম, আর 'আমরা' বলে কারা"
+        },
+        "p": [
+          {
+            "en": "One report goes further than a frown. At-Tabari and Ibn Kathir carry it from Ibn 'Abbas (RA) through 'Ikrima, and al-Qurtubi has it without a chain: the disbeliever will frown on that Day until sweat like tar runs from him; the first two say, from between his eyes. At-Tabari also records 'Ikrima's own wording, that the qamtarir is what comes out of their foreheads like tar and runs down their faces. This is a Companion explaining a word. None of the commentaries read here raises it to the Prophet ﷺ, or brings any hadith under this verse.",
+            "bn": "একটি বর্ণনা ভ্রুকুটির চেয়েও এগিয়ে যায়। তাবারী আর ইবন কাসীর তা আনেন ইকরিমার মাধ্যমে ইবন আব্বাস (রাঃ) থেকে, কুরতুবী আনেন সনদ ছাড়া: সেই দিন কাফির ভ্রু কুঁচকে থাকবে, শেষে তার শরীর থেকে আলকাতরার মতো ঘাম গড়াবে। প্রথম দুজনের বর্ণনায় তা গড়ায় দুই চোখের মাঝখান থেকে। তাবারী ইকরিমার নিজের ভাষ্যও আনেন: কামতারীর হলো যা তাদের কপাল থেকে আলকাতরার মতো বেরিয়ে মুখ বেয়ে নামবে। এটি একজন সাহাবীর করা শব্দের ব্যাখ্যা। এখানে পড়া কোনো তাফসীর একে নবী ﷺ পর্যন্ত পৌঁছায় না, এ আয়াতের নিচে কোনো হাদীসও আনে না।"
+          },
+          {
+            "en": "A general hadith, which none of them attaches to this verse, also speaks of sweat on that Day. Al-Bukhari records in his Sahih (6532) from Abu Hurayra (RA) that Allah's Messenger ﷺ said: \"The people will sweat so profusely on the Day of Resurrection that their sweat will sink seventy cubits deep into the earth, and it will rise up till it reaches the people's mouths and ears.\" It speaks of people, and it does not mention tar, so the two should not be blended. Ibn 'Umar's (RA) narration about the same scene is quoted in the reflection on 83:5.",
+            "bn": "সেই দিনের ঘামের কথা একটি সাধারণ হাদীসেও আছে, যদিও এ তাফসীরগুলোর কোনোটি তাকে এ আয়াতের সঙ্গে জোড়ে না। বুখারী তাঁর সহীহ গ্রন্থে (৬৫৩২) আবূ হুরাইরা (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"কিয়ামতের দিন মানুষ এত ঘামবে যে তাদের ঘাম জমিনের সত্তর হাত গভীরে চলে যাবে, আর তা উপরে উঠে মানুষের মুখ ও কান পর্যন্ত পৌঁছাবে।\" (আমাদের অনুবাদ) এখানে কথা হচ্ছে মানুষকে নিয়ে, আলকাতরার উল্লেখও নেই। তাই দুটিকে মিলিয়ে ফেলা ঠিক নয়। একই দৃশ্য নিয়ে ইবন উমর (রাঃ)-এর বর্ণনাটি উদ্ধৃত আছে ৮৩:৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The report from Ibn 'Abbas (RA) describes a scene of that Day. It licenses nothing against any living person or community, and no tired or unhappy face today tells us where its owner will stand then. The speakers in the verse point at nobody. They do not say that others should be afraid; they say, we fear. The surah has already promised the righteous a cup and a spring in 76:5 and 76:6, and here those same righteous people count themselves among the ones who need to be kept safe.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর কথাটি সেই দিনের এক দৃশ্যের বর্ণনা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আজ কারও ক্লান্ত বা মলিন মুখ দেখে সেদিন সে কোথায় দাঁড়াবে, তা-ও জানা যায় না। আয়াতের বক্তারা কারও দিকে আঙুল তোলে না। অন্যদের ভয় পাওয়া উচিত, এমন কথা বলে না; বলে, আমরা ভয় করি। এই সূরাই ৭৬:৫ ও ৭৬:৬ আয়াতে নেককারদের পানপাত্র আর ঝর্ণার ওয়াদা দিয়েছে। অথচ সেই নেককাররাই এখানে নিজেদের ধরছে তাদের মধ্যে, যাদের নিরাপত্তা দরকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hard Day, a Gentle Hand",
+          "bn": "কঠিন দিন, কোমল হাত"
+        },
+        "p": [
+          {
+            "en": "The next verse answers this one, and the reflection on 76:11 follows that answer closely. Two small links can be added from this side, both our own observation. The Day they feared wears a frown, and what they are given is nadra, a radiance the commentators place in the face. And when Ibn Kathir voices their hope, the verb he uses is yatalaqqana, that He meet us with His gentleness. In 76:11 Allah laqqahum, from the same root of meeting: He gives them radiance and joy.",
+            "bn": "পরের আয়াতই এ আয়াতের জবাব, আর ৭৬:১১ আয়াতের আলোচনায় সেই জবাব খুঁটিয়ে দেখা হয়েছে। এ পাশ থেকে ছোট দুটি মিল যোগ করা যায়, দুটোই আমাদের নিজেদের চোখে পড়া। যে দিনকে তারা ভয় করত তার মুখে ভ্রুকুটি, আর তারা পায় নাদরা, এমন উজ্জ্বলতা যা তাফসীরকারদের মতে ফোটে মুখে। আবার ইবন কাসীর যখন তাদের আশাটা ভাষায় আনেন, তাঁর ক্রিয়া ইয়াতালাক্কানা, তিনি যেন কোমলতা দিয়ে আমাদের গ্রহণ করেন। ৭৬:১১ আয়াতে আছে লাক্কাহুম, সাক্ষাতের সেই একই ধাতু থেকে: আল্লাহ তাদের দেন উজ্জ্বলতা আর আনন্দ।"
+          },
+          {
+            "en": "And in the meantime, what did the fear do? It fed someone. A general hadith, which these commentaries do not bring here, runs the same way. Al-Bukhari (2442) records from 'Abdullah ibn 'Umar (RA) that whoever brings a fellow Muslim out of a distress, Allah will bring him out of a distress of the Day of Resurrection; the reflection on 49:10 has the wording. The people in our passage met a hard Day ahead by easing a hard day in front of them.",
+            "bn": "আর এর মাঝখানে ভয়টা কী করল? একজনকে খাওয়াল। একটি সাধারণ হাদীস একই দিকে যায়, যদিও এ তাফসীরগুলো তা এখানে আনে না। বুখারী (২৪৪২) আবদুল্লাহ ইবন উমর (রাঃ) থেকে বর্ণনা করেন, যে কোনো মুসলিম ভাইকে একটি কষ্ট থেকে বের করে আনে, আল্লাহ তাকে কিয়ামতের দিনের একটি কষ্ট থেকে বের করে আনবেন। হাদীসটির ভাষ্য আছে ৪৯:১০ আয়াতের আলোচনায়। আমাদের আয়াতগুলোর মানুষেরা সামনের কঠিন দিনের মোকাবিলা করেছে চোখের সামনের একটা কঠিন দিনকে সহজ করে দিয়ে।"
+          },
+          {
+            "en": "So the verse gives me something to ask about my own fear. Some fear only circles inside, and a person worn down by it needs kindness and help, not a lecture about the Day. The fear described here moves outward. It hopes, it knows whose Day is coming, and it ends at somebody's plate. When the thought of that Day reaches me, what do my hands do next? They could carry a meal, let a debt go, or knock on the door of someone whose own day is long and narrow.",
+            "bn": "তাই আয়াতটি আমার নিজের ভয় নিয়ে একটা প্রশ্ন হাতে তুলে দেয়। কিছু ভয় শুধু ভেতরেই ঘুরপাক খায়। যে মানুষ তাতে কাহিল, তার দরকার মমতা আর সাহায্য, কিয়ামত নিয়ে বক্তৃতা নয়। এ আয়াতের ভয় বাইরের দিকে হাঁটে। সে আশা রাখে, কার দিন আসছে তা জানে, আর গিয়ে থামে কারও খাবারের থালায়। সেই দিনের কথা মনে এলে আমার হাত এরপর কী করে? একবেলা খাবার পৌঁছে দিতে পারে, একটা পাওনা ছেড়ে দিতে পারে, কিংবা টোকা দিতে পারে এমন কারও দরজায়, যার নিজের দিনটাই দীর্ঘ আর সংকীর্ণ।"
+          }
+        ]
+      }
+    ]
+  },
   "76:11": {
     "sections": [
       {
