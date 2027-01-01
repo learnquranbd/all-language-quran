@@ -1303,6 +1303,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "Their Invitation, His Question",
+          "bn": "ওদের ডাক, তাঁর প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Qul a-ghayra Allahi attakhidhu waliyyan: say, is it other than Allah that I should take as a protector? Just before this, 6:12 and 6:13 said whose the heavens and the earth are, and all that rests by night and by day. Here the Prophet ﷺ is told to draw the conclusion for himself: if everything is His, whom else could I lean on? The verse has twenty-four words in Arabic and says qul, say, twice: once for a question, once for an order he has received.",
+            "bn": "কুল আগাইরাল্লাহি আত্তাখিযু ওয়ালিয়্যান: বলুন, আমি কি আল্লাহ ছাড়া অন্য কাউকে অভিভাবক বানাব? এর ঠিক আগে ৬:১২ ও ৬:১৩ জানিয়েছে, আসমান-জমিন কার, আর রাতে ও দিনে যা কিছু স্থিত, সেসব কার। এখানে নবী ﷺ-কে বলা হচ্ছে নিজের বেলায় তার ফলটা বলে দিতে: সবই যদি তাঁর হয়, আমি আর কার উপর ভর করব? আরবিতে আয়াতটি চব্বিশ শব্দের। এতে 'কুল', অর্থাৎ 'বলুন', এসেছে দুবার: একবার প্রশ্নের জন্য, আরেকবার তাঁর পাওয়া একটি আদেশ জানানোর জন্য।"
+          },
+          {
+            "en": "The commentators hear a reply in it. Al-Qurtubi says the words were sent down when they called him to worship idols, the religion of his forefathers. Al-Baghawi gives the same setting more briefly. Neither names a narrator, so it stands here as their account of the background and not as an established occasion of revelation. At-Tabari describes the listeners: people who set idols level with their Lord, objected to his keeping worship purely for Him, and invited him to their gods. The reflection on 39:64 tells more of that pressure.",
+            "bn": "তাফসীরকারেরা এতে একটা জবাব শুনতে পান। কুরতুবী বলেন, তারা যখন তাঁকে মূর্তিপূজার দিকে, তাঁর বাপ-দাদার ধর্মের দিকে ডাকল, তখন আল্লাহ এ কথা নাযিল করেন। বাগাভী একই পটভূমি আরও সংক্ষেপে বলেন। দুজনের কেউই কোনো বর্ণনাকারীর নাম দেননি। তাই এখানে কথাটা রইল তাঁদের বলা পটভূমি হিসেবে, প্রমাণিত শানে নুযূল হিসেবে নয়। শ্রোতা কারা, তাবারী তা জানান: যারা মূর্তিকে তাদের রবের সমান বানাত, কেবল তাঁরই ইবাদত করায় আপত্তি তুলত, আর নবী ﷺ-কে নিজেদের উপাস্যদের দিকে ডাকত। সেই চাপের কথা আরও আছে ৩৯:৬৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than a Helper",
+          "bn": "সাহায্যকারীর চেয়ে বেশি"
+        },
+        "p": [
+          {
+            "en": "What is the wali he refuses to look for elsewhere? At-Tabari explains the verb through need: someone whose help and support I would seek against calamities and the blows of events. He then cites as-Suddi, whose answer goes deeper: the wali is whoever they give their allegiance to and acknowledge as lord. Al-Qurtubi joins both sides: a lord, an object of worship and a helper. Al-Muyassar says a protector and helper, and as-Sa'di asks which of these powerless creatures would take charge of me and help me.",
+            "bn": "কোন অভিভাবককে তিনি অন্য কোথাও খুঁজতে রাজি নন? তাবারী শব্দটা বোঝান প্রয়োজনের দিক থেকে: বিপদ-আপদ আর দুর্ঘটনায় যার কাছে আমি সাহায্য ও সহায়তা চাইব। তারপর তিনি সুদ্দীর কথা আনেন, যা আরও গভীরে যায়: ওয়ালী সে-ই, যাকে তারা অভিভাবক মানে আর যার রুবুবিয়্যাত, অর্থাৎ প্রভুত্ব, তারা স্বীকার করে। কুরতুবী দুটো দিক এক করেন: রব, মাবুদ ও সাহায্যকারী। মুয়াসসার বলে অভিভাবক ও সাহায্যকারী। সা'দী জিজ্ঞেস করেন, এই অক্ষম সৃষ্টিগুলোর কোনটা আমার ভার নেবে, আমাকে সাহায্য করবে?"
+          },
+          {
+            "en": "So the question does not forbid people to help each other. The Qur'an itself uses the plural of this word for believers, men and women, who are awliya' of each other (9:71), and the reflection on 5:55 follows that use. What is refused here is a patron in the place of a lord: someone to be worshipped, or trusted as if the outcome were in his hands.",
+            "bn": "কাজেই মানুষ মানুষকে সাহায্য করবে, এ প্রশ্ন তাতে বাধা দেয় না। এ শব্দেরই বহুবচন কুরআন ব্যবহার করেছে মুমিন নারী-পুরুষের জন্য, যারা একে অপরের আওলিয়া (৯:৭১)। ৫:৫৫ আয়াতের আলোচনা সেই ব্যবহার নিয়েই। এখানে যা নাকচ হচ্ছে তা হলো রবের জায়গায় বসানো অভিভাবক: যার ইবাদত করা হবে, কিংবা যার উপর এমন ভরসা রাখা হবে যেন ফলাফল তারই হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving the One Who Began It",
+          "bn": "যিনি শুরু করেছেন, তাঁকে ছেড়ে?"
+        },
+        "p": [
+          {
+            "en": "The first reason is a name: fatiri s-samawati wa-l-ard, Originator of the heavens and the earth. At-Tabari explains it as the One who devised them, began them and created them, and brings as-Suddi and Qatada, who both say simply, Creator of the heavens and the earth. Ibn Kathir adds that He made them on no earlier model. As-Sa'di joins to the making a second act that never stopped: He is their Creator and the One who manages them. At-Tabari also carries here the account of Ibn 'Abbas (RA) learning the word from two Bedouins who were disputing over a well; the reflection on 35:1 tells it.",
+            "bn": "প্রথম কারণটা একটা নাম: ফাতিরিস সামাওয়াতি ওয়াল আরদ, আসমান ও জমিনের সূচনাকারী। তাবারী এর অর্থ করেন, যিনি এগুলো উদ্ভাবন করেছেন, শুরু করেছেন, সৃষ্টি করেছেন। তিনি সুদ্দী ও কাতাদার কথাও আনেন। দুজনেই সোজা বলেন, আসমান ও জমিনের স্রষ্টা। ইবন কাসীর যোগ করেন, আগের কোনো নমুনা ছাড়াই তিনি এসব বানিয়েছেন। সা'দী সৃষ্টির সঙ্গে জুড়ে দেন আরেকটা কাজ, যা কখনো থামেনি: তিনি এদের স্রষ্টা, আবার পরিচালকও। একটা কুয়া নিয়ে দুই বেদুইনের ঝগড়া শুনে ইবন আব্বাস (রাঃ) শব্দটির মানে বুঝেছিলেন, তাবারী সে বর্ণনাও এখানে আনেন। ঘটনাটা বলা আছে ৩৫:১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Grammar adds something. At-Tabari and al-Qurtubi take fatir as a description of Allah's name, which is why it carries the same ending. Al-Qurtubi also lists other endings that grammarians said the language would allow. One of them, from Abu 'Ali al-Farisi, rests on a verb left unsaid: shall I abandon the Originator of the heavens and the earth? It can be left unsaid, he explains, because taking another protector already points to abandoning His protection. He offers it as a point of grammar, yet it shows the price hidden in the offer.",
+            "bn": "ব্যাকরণ থেকেও কিছু পাওয়া যায়। তাবারী ও কুরতুবী 'ফাতির' শব্দটিকে আল্লাহ নামের বিশেষণ ধরেন, তাই দুটোর শেষের হরকতও এক। ভাষার নিয়মে আর কোন কোন হরকত চলতে পারে, ব্যাকরণবিদদের সে মতগুলোও কুরতুবী তুলে ধরেন। এর একটি আবু আলী আল-ফারিসীর, যার ভিত্তি একটি না-বলা ক্রিয়া: আমি কি আসমান-জমিনের সূচনাকারীকে ছেড়ে দেব? তাঁর ব্যাখ্যা, ক্রিয়াটা না বললেও চলে, কারণ অন্য কাউকে অভিভাবক বানানোর কথাই তাঁর অভিভাবকত্ব ছেড়ে দেওয়া বুঝিয়ে দেয়। কথাটা ব্যাকরণের, কিন্তু প্রস্তাবের ভেতরে লুকানো দামটা এতে বেরিয়ে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Feeding Runs One Way",
+          "bn": "খাওয়ানো চলে একদিকেই"
+        },
+        "p": [
+          {
+            "en": "The second reason is wa-huwa yut'imu wa-la yut'am: and He feeds and is not fed. At-Tabari takes feeding as standing for provision: He provides for His creation and is not provided for, and as-Suddi says the same in two verbs. Al-Qurtubi and al-Baghawi agree. Al-Muyassar spells out the second half: no one provides for Him. Everyone else in the heavens and the earth stands on the receiving side of this sentence.",
+            "bn": "দ্বিতীয় কারণ: ওয়া হুয়া ইউতইমু ওয়ালা ইউতআম, তিনি খাওয়ান, তাঁকে খাওয়ানো হয় না। তাবারী খাওয়ানো বলতে বোঝেন রিজিক দেওয়া: তিনি সৃষ্টিকে রিজিক দেন, তাঁকে কেউ রিজিক দেয় না। সুদ্দীও দুটি ক্রিয়ায় একই কথা বলেন। কুরতুবী আর বাগাভীও একমত। মুয়াসসার দ্বিতীয় অংশটা খুলে বলে: কেউ তাঁকে রিজিক দেয় না। আসমান-জমিনের বাকি সবাই এ বাক্যে শুধু পাওয়ার দিকে।"
+          },
+          {
+            "en": "Ibn Kathir adds the point on which the argument turns: He provides for His creatures without needing them. He supports it with 51:56 to 51:58, where Allah says that He created jinn and mankind only to worship Him, that He wants no provision from them and does not want them to feed Him, and that He is the Provider. Al-Qurtubi and al-Baghawi bring the middle verse of the three. The reflections on 51:57 and 51:58 take those verses up.",
+            "bn": "যুক্তিটা যে কথার উপর দাঁড়িয়ে, ইবন কাসীর তা যোগ করেন: সৃষ্টির কাছে কোনো প্রয়োজন ছাড়াই তিনি তাদের রিজিক দেন। এর পক্ষে তিনি আনেন ৫১:৫৬ থেকে ৫১:৫৮ আয়াত। সেখানে আল্লাহ বলেন, জিন ও মানুষকে তিনি সৃষ্টি করেছেন কেবল তাঁর ইবাদতের জন্য। তাদের কাছে তিনি রিজিক চান না, তারা তাঁকে খাওয়াবে তা-ও চান না। রিজিকদাতা তো তিনিই। কুরতুবী ও বাগাভী আনেন এ তিনটির মাঝের আয়াতটি। বিস্তারিত আছে ৫১:৫৭ ও ৫১:৫৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Food Was Singled Out",
+          "bn": "এত নেয়ামত থাকতে খাবার কেন"
+        },
+        "p": [
+          {
+            "en": "Why does the verse choose feeding? Al-Qurtubi answers that feeding is mentioned apart from His other kinds of favour because the need for it presses hardest on all creatures. Other needs can wait for a season. Hunger comes back within hours, to the rich and the poor, and to the patron as surely as to whoever begs from him. Ibrahim (AS), telling his people who his Lord is, also mentions being fed by Him (26:79); the reflection on 37:91 takes that up.",
+            "bn": "আয়াত খাওয়ানোর কথাই কেন বেছে নিল? কুরতুবীর জবাব, অন্য সব নেয়ামত রেখে খাওয়ানোর কথা আলাদা করে বলা হয়েছে, কারণ সব সৃষ্টির কাছে এর প্রয়োজনটাই সবচেয়ে তীব্র। অন্য প্রয়োজন কিছুদিন অপেক্ষা করতে পারে। খিদে ফিরে আসে কয়েক ঘণ্টা পরেই। আসে ধনীর কাছে, গরিবের কাছে, যে হাত পাতে তার কাছে, যার কাছে হাত পাতা হয় তার কাছেও। ইবরাহীম (আঃ) নিজের জাতিকে রবের পরিচয় দিতে গিয়ে বলেছিলেন, তিনিই তাঁকে খাওয়ান (২৬:৭৯)। সে কথা আছে ৩৭:৯১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari, gathering the question up again before he moves on, lays the two sides next to each other. Shall I take, other than Allah, who provides for me and for others while no one provides for Him, a protector who is himself His owned servant and a creature He created? Put that way, the offer fails before any quarrel about the power of idols begins. Whatever is offered in place of Allah is already on His list of dependants.",
+            "bn": "পরের অংশে যাওয়ার আগে তাবারী প্রশ্নটা আবার গুছিয়ে বলেন, দুই পক্ষকে পাশাপাশি রেখে। আল্লাহ আমাকে ও অন্যদের রিজিক দেন, তাঁকে কেউ রিজিক দেয় না। তাঁকে ছেড়ে আমি কি এমন কাউকে অভিভাবক বানাব, যে নিজেই তাঁর মালিকানাধীন বান্দা আর তাঁরই হাতে গড়া সৃষ্টি? এভাবে বললে মূর্তির ক্ষমতা নিয়ে তর্ক ওঠার আগেই প্রস্তাবটা ভেঙে পড়ে। আল্লাহর জায়গায় যা-ই আনা হোক, তার নিজের রিজিকই আসে আল্লাহর কাছ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to Yield Before Others",
+          "bn": "সবার আগে নত হওয়ার আদেশ"
+        },
+        "p": [
+          {
+            "en": "The second say turns from question to order: inni umirtu an akuna awwala man aslama, I have been commanded to be the first who submits. Al-Baghawi explains islam here as istislam, giving oneself up to the command of Allah, and al-Qurtubi opens with the same sense. At-Tabari describes what it involves: humbling oneself before Him in servitude, being lowly before His command and His prohibition, and being led by Him. Both al-Qurtubi and al-Baghawi also record the view that the word means being sincere.",
+            "bn": "দ্বিতীয় 'বলুন' প্রশ্ন থেকে আদেশে চলে আসে: ইন্নী উমিরতু আন আকূনা আওওয়ালা মান আসলামা, আমাকে আদেশ করা হয়েছে, আমি যেন সবার আগে আত্মসমর্পণ করি। বাগাভী এখানে ইসলামের অর্থ করেন ইসতিসলাম, আল্লাহর হুকুমের কাছে নিজেকে সঁপে দেওয়া। কুরতুবীও শুরু করেন এ অর্থ দিয়ে। এতে কী কী লাগে, তাবারী তা বলেন: বন্দেগিতে তাঁর সামনে নত হওয়া, তাঁর আদেশ-নিষেধের কাছে ছোট হয়ে থাকা, আর তাঁর কথামতো চলা। কুরতুবী ও বাগাভী আরেকটি মতও উল্লেখ করেন, শব্দটির মানে এখানে ইখলাস, খাঁটি হওয়া।"
+          },
+          {
+            "en": "First among whom? At-Tabari says, of the people of my age and my time. Ibn Kathir, al-Baghawi and al-Muyassar say, of this community. Al-Qurtubi, relaying from al-Hasan and others, has of my people and my community. The circles differ a little in how they are drawn, but none of these commentators counts the earlier prophets inside them. Why that matters, and how those prophets also spoke of submitting, is told in the reflections on 39:12, 6:162 and 6:163, where nearly the same words return.",
+            "bn": "কাদের মধ্যে প্রথম? তাবারী বলেন, আমার যুগ ও আমার সময়ের মানুষের মধ্যে। ইবন কাসীর, বাগাভী ও মুয়াসসার বলেন, এ উম্মতের মধ্যে। কুরতুবী হাসান ও অন্যদের থেকে আনেন, আমার কওম ও আমার উম্মতের মধ্যে। বৃত্তটা একেকজন একটু আলাদা করে টানেন, কিন্তু এঁদের কেউই আগের নবীদের এর ভেতরে ধরেন না। কথাটা কেন জরুরি, আর সেই নবীরাও আত্মসমর্পণের কথা কীভাবে বলেছেন, তা আছে ৩৯:১২, ৬:১৬২ ও ৬:১৬৩ আয়াতের আলোচনায়। সেখানে প্রায় একই শব্দ আবার এসেছে।"
+          },
+          {
+            "en": "As-Sa'di names no circle. He gives a reason instead, in the Prophet's ﷺ own voice: because I, more than anyone else, ought to carry out the commands of my Lord. On that reading, being first is less a title than a debt. Whoever brings the message owes it obedience before the people he brings it to. And since he was commanded, the matter was never his to bargain with.",
+            "bn": "সা'দী কোনো বৃত্ত টানেন না। তিনি বরং কারণটা বলেন, নবী ﷺ-এর নিজের জবানিতে: আমার রবের হুকুম মানার দায় অন্য সবার চেয়ে আমারই বেশি। এ ব্যাখ্যায় প্রথম হওয়াটা যতটা না উপাধি, তার চেয়ে বেশি দায়। যিনি বার্তা নিয়ে আসেন, যাদের কাছে আনেন তাদের আগে তাঁকেই তা মানতে হয়। আর এটা যখন আদেশ, তখন এ নিয়ে দর-কষাকষির এখতিয়ারও তাঁর ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Order's Other Half",
+          "bn": "আদেশের বাকি অর্ধেক"
+        },
+        "p": [
+          {
+            "en": "Then the sentence changes its footing: wa-la takunanna mina l-mushrikin, and do not ever be of those who associate partners. He was speaking as I, and suddenly someone is speaking to him. At-Tabari explains the join. To say I was commanded already means it was said to me, so the verse can go straight on to the words that were said: be the first who submits, and do not be of those who associate partners. Al-Qurtubi and al-Baghawi supply the same missing phrase, and it was said to me.",
+            "bn": "এরপর বাক্যের ভঙ্গি বদলে যায়: ওয়ালা তাকূনান্না মিনাল মুশরিকীন, আর তুমি কখনো মুশরিকদের একজন হয়ো না। এতক্ষণ তিনি 'আমি' বলে কথা বলছিলেন, হঠাৎ কেউ তাঁকেই সম্বোধন করছেন। জোড়াটা তাবারী বুঝিয়ে দেন। 'আমাকে আদেশ করা হয়েছে' বলার মানেই হলো 'আমাকে বলা হয়েছে'। তাই আয়াত সরাসরি চলে যেতে পারে সেই বলা কথাগুলোয়: সবার আগে আত্মসমর্পণ করো, আর মুশরিকদের একজন হয়ো না। কুরতুবী আর বাগাভীও সেই উহ্য কথাটাই বসান: আর আমাকে বলা হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar turn it back into his own speech: and I was forbidden to be one of them. A prohibition is not a report that something happened. None of the commentaries read here hears in it any fault of the Prophet ﷺ. As-Sa'di calls it the most binding of all the duties upon me. The next verse, 6:15, has him add what he fears should he ever disobey.",
+            "bn": "সা'দী ও মুয়াসসার কথাটা আবার তাঁর নিজের জবানিতে ফিরিয়ে আনেন: আর আমাকে নিষেধ করা হয়েছে তাদের একজন হতে। নিষেধ মানে এ নয় যে কিছু একটা ঘটেছিল। এখানে পড়া তাফসীরগুলোর কোনোটিই এতে নবী ﷺ-এর কোনো ত্রুটির কথা বলে না। সা'দীর ভাষায়, আমার উপর যত ফরজ, এটাই তার মধ্যে সবচেয়ে বড়। এর পরে ৬:১৫ আয়াতে তিনি জানান, অবাধ্য হলে তাঁর কিসের ভয়।"
+          },
+          {
+            "en": "The verse tells the Prophet ﷺ how to answer people who were pressing him to worship something besides Allah. It describes that exchange, and it licenses nothing against any living person or community: no insult, no harm, no right to decide from outside what is in a neighbour's heart. Its form is worth copying. He asks a question, gives his reasons, says what he himself has been ordered to do, and every I in the verse points at the speaker.",
+            "bn": "কিছু লোক নবী ﷺ-কে আল্লাহ ছাড়া অন্য কিছুর ইবাদতে টানতে চাইছিল। তাদের কী জবাব দিতে হবে, আয়াতটি তাঁকে তা-ই শেখায়। এটা সেই কথোপকথনের বর্ণনা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই: অপমান নয়, ক্ষতি নয়, প্রতিবেশীর মনে কী আছে বাইরে থেকে তার রায় দেওয়াও নয়। বরং এর ধরনটা শেখার মতো। তিনি প্রশ্ন করেন, কারণ দেখান, নিজে কী আদেশ পেয়েছেন তা বলেন। আয়াতের প্রতিটি 'আমি' বক্তার নিজের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fed, Sheltered, Ready for Bed",
+          "bn": "খাওয়া হলো, ছাদ আছে, এবার ঘুম"
+        },
+        "p": [
+          {
+            "en": "Of the commentaries read here, only Ibn Kathir's sets a hadith beside this verse. It is a long praise said after a meal, from Abu Hurayrah (RA). He names no collection for it and gives no grading, so it is only mentioned here. For the words the Prophet ﷺ used when the dining sheet was lifted, as al-Bukhari records them, see the reflection on 14:34. A sound narration about another hour of the day, general and not attached to this verse, is found in Sahih Muslim.",
+            "bn": "এখানে পড়া তাফসীরগুলোর মধ্যে এ আয়াতের পাশে হাদীস এনেছেন শুধু ইবন কাসীর। সেটি আবু হুরায়রা (রাঃ) থেকে, খাওয়ার পরে পড়া একটি দীর্ঘ হামদ। কোন হাদীসগ্রন্থে আছে তা তিনি বলেননি, মানও জানাননি। তাই এখানে শুধু তার উল্লেখই থাকল। দস্তরখান তোলার সময় নবী ﷺ যা বলতেন, বুখারীর বর্ণনায় তা আছে ১৪:৩৪ আয়াতের আলোচনায়। দিনের আরেকটি সময় নিয়ে একটি সহীহ বর্ণনা আছে সহীহ মুসলিমে। বর্ণনাটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়।"
+          },
+          {
+            "en": "Anas (RA) relates that when the Messenger of Allah ﷺ went to his bed, he would say: \"Praise be to Allah, who fed us and gave us drink, sufficed us and gave us shelter. How many there are who have no one to suffice them and no one to shelter them\" (our translation) (Sahih Muslim 2715). It begins where our verse does, with being fed by Him. Then it looks past the speaker's own roof. Whoever says it on a full stomach has just been reminded of someone who cannot, and morning is a good time to go and look for him.",
+            "bn": "আনাস (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বিছানায় গেলে বলতেন: \"সব প্রশংসা আল্লাহর, যিনি আমাদের খাইয়েছেন, পান করিয়েছেন, আমাদের প্রয়োজন মিটিয়েছেন আর আমাদের আশ্রয় দিয়েছেন। কত মানুষ আছে, যাদের প্রয়োজন মেটানোর কেউ নেই, আশ্রয় দেওয়ারও কেউ নেই\" (আমাদের অনুবাদ) (সহীহ মুসলিম ২৭১৫)। দোয়াটা শুরু হয় আমাদের আয়াতের কথা দিয়েই: তিনিই খাওয়ান। তারপর চোখ চলে যায় নিজের ছাদ পেরিয়ে। ভরা পেটে যে এটা পড়ে, তার মনে পড়ে যায় এমন কারও কথা, যার পেট ভরেনি। সকাল হলে তাকে খুঁজতে বেরোনো যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lists of People to Lean On",
+          "bn": "ভরসার মানুষদের তালিকা"
+        },
+        "p": [
+          {
+            "en": "Most of us keep such a list without writing it down: the manager who signs, the relative with money, the official behind the desk. Asking them for what they can do is no betrayal of this verse. The trouble starts when one of them becomes the person I cannot afford to displease, even where Allah has spoken. A simple test is to finish the verse's question with a name. Shall I take him as my protector, when he too will be hungry tonight? Then ask him politely, and ask Allah first.",
+            "bn": "এমন একটা তালিকা আমাদের প্রায় সবারই আছে, লেখা না থাকলেও: যে কর্মকর্তা সই করেন, যে আত্মীয়ের টাকা আছে, যে অফিসারের টেবিলে ফাইল আটকে আছে। তাদের সাধ্যে যা আছে তা চাইলে এ আয়াতের সঙ্গে বেঈমানি হয় না। সমস্যা শুরু হয় তখন, যখন তাদের কাউকে আর কিছুতেই চটানো চলে না, আল্লাহর স্পষ্ট হুকুমের বেলায়ও না। একটা সহজ পরীক্ষা আছে। আয়াতের প্রশ্নটায় তার নাম বসিয়ে দেখুন: আমি কি তাকে অভিভাবক বানাব, যার নিজেরই আজ রাতে খিদে পাবে? তারপর তাকে ভদ্রভাবে বলুন, তবে আগে চান আল্লাহর কাছে।"
+          },
+          {
+            "en": "The second half asks for something too. In a family, an office or a group of friends, there is often a good thing everyone agrees on and nobody starts: the prayer on time, the honest figure, the apology. Nobody after the Prophet ﷺ can be the first of this community, but a person can stop waiting for the others. So which command have I been holding back until it feels normal around me? And when I lay down last night, fed and under a roof, whom did I thank?",
+            "bn": "আয়াতের দ্বিতীয় অর্ধেকও কিছু চায়। পরিবারে, অফিসে বা বন্ধুদের মধ্যে প্রায়ই এমন একটা ভালো কাজ থাকে, যা নিয়ে সবাই একমত অথচ কেউ শুরু করে না: সময়মতো নামায, হিসাবের সঠিক অঙ্কটা, একটা ক্ষমা চাওয়া। নবী ﷺ-এর পরে এ উম্মতের প্রথম আর কেউ হতে পারবে না। তবে অন্যদের জন্য বসে থাকাটা বন্ধ করা যায়। তাহলে কোন হুকুমটা আমি আটকে রেখেছি, আশেপাশে সেটা স্বাভাবিক হওয়ার আশায়? আর গত রাতে ভরা পেটে, ছাদের নিচে শুয়ে আমি কার শোকর করেছিলাম?"
+          }
+        ]
+      }
+    ]
+  },
   "6:15": {
     "sections": [
       {
@@ -3683,15 +3839,15 @@ Object.assign(TADABBUR_ARTICLES, {
           "bn": "নিচে সুড়ঙ্গ, উপরে সিঁড়ি"
         },
         "p": [
-  {
-    "en": "Verse 35 carries the address on: if their turning away weighs heavily on you, then if you can seek a tunnel into the earth or a ladder into the sky and bring them a sign, do so. The commentators read it as born of the Prophet's eagerness for his people. Al-Baghawi says he ﷺ was most intensely eager for their faith, and when they asked for a sign he wished Allah would show it to them, hoping they would believe. As-Sa'di says it weighed on him from his love of their believing, and that guiding whom Allah has not willed to guide was not within his power.",
-    "bn": "৩৫ নম্বর আয়াতে সম্বোধন চলতে থাকে: তাদের মুখ ফিরিয়ে নেওয়া যদি তোমার কাছে খুব ভারী লাগে, তবে পারলে মাটির নিচে সুড়ঙ্গ বা আকাশে ওঠার সিঁড়ি খুঁজে নিয়ে তাদের কাছে কোনো নিদর্শন এনে দাও। তাফসীরকারেরা একে পড়েন কওমের প্রতি নবী ﷺ-এর আকুলতা থেকে জন্ম নেওয়া কথা হিসেবে। বাগাভী বলেন, তিনি ﷺ কওমের ঈমানের জন্য সবচেয়ে বেশি ব্যাকুল ছিলেন। তারা কোনো নিদর্শন চাইলে তিনি চাইতেন আল্লাহ তা দেখিয়ে দিন, এই আশায় যে তারা ঈমান আনবে। সা'দী বলেন, তাদের ঈমানের প্রতি ভালোবাসার কারণেই তা তাঁর কাছে ভারী লেগেছিল, আর আল্লাহ যাকে হিদায়াত দিতে চাননি, তাকে হিদায়াত দেওয়া তাঁর সাধ্যে ছিল না।"
-  },
-  {
-    "en": "That verse ends by saying that, had Allah willed, He would have gathered them upon guidance, and it tells him not to be of the jahilin. For at-Tabari this lifts a weight: once he knows it, their turning away will not be heavy on him. The reflection on 6:35 takes up the rest, the tunnel and the ladder, the answer left unsaid, and the commentators' readings of that last word. What matters beside 6:34 is the order. First he is told that messengers before him were denied and were patient until help came. Then he is told how much of the outcome was never his to carry.",
-    "bn": "ওই আয়াতের শেষে বলা হয়েছে, আল্লাহ চাইলে তাদের সবাইকে হিদায়াতের উপর একত্র করতেন, আর তাঁকে বলা হয়েছে জাহিলদের অন্তর্ভুক্ত না হতে। তাবারীর কাছে এ কথা একটা বোঝা নামিয়ে দেয়: এটা জানলে তাদের মুখ ফেরানো আর তাঁর কাছে ভারী লাগবে না। বাকিটা আছে ৬:৩৫ আয়াতের আলোচনায়: সুড়ঙ্গ ও সিঁড়ি, শর্তের উহ্য জবাব, আর শেষ শব্দটি নিয়ে তাফসীরকারদের ব্যাখ্যা। ৬:৩৪ আয়াতের পাশে দেখার বিষয় হলো ক্রমটা। আগে তাঁকে বলা হলো, তাঁর আগের রাসূলদেরও মিথ্যাবাদী বলা হয়েছিল, আর সাহায্য আসা পর্যন্ত তাঁরা ধৈর্য ধরেছিলেন। তারপর বলা হলো, ফলাফলের কতটুকু কখনোই তাঁর বইবার ছিল না।"
-  }
-]
+          {
+            "en": "Verse 35 carries the address on: if their turning away weighs heavily on you, then if you can seek a tunnel into the earth or a ladder into the sky and bring them a sign, do so. The commentators read it as born of the Prophet's eagerness for his people. Al-Baghawi says he ﷺ was most intensely eager for their faith, and when they asked for a sign he wished Allah would show it to them, hoping they would believe. As-Sa'di says it weighed on him from his love of their believing, and that guiding whom Allah has not willed to guide was not within his power.",
+            "bn": "৩৫ নম্বর আয়াতে সম্বোধন চলতে থাকে: তাদের মুখ ফিরিয়ে নেওয়া যদি তোমার কাছে খুব ভারী লাগে, তবে পারলে মাটির নিচে সুড়ঙ্গ বা আকাশে ওঠার সিঁড়ি খুঁজে নিয়ে তাদের কাছে কোনো নিদর্শন এনে দাও। তাফসীরকারেরা একে পড়েন কওমের প্রতি নবী ﷺ-এর আকুলতা থেকে জন্ম নেওয়া কথা হিসেবে। বাগাভী বলেন, তিনি ﷺ কওমের ঈমানের জন্য সবচেয়ে বেশি ব্যাকুল ছিলেন। তারা কোনো নিদর্শন চাইলে তিনি চাইতেন আল্লাহ তা দেখিয়ে দিন, এই আশায় যে তারা ঈমান আনবে। সা'দী বলেন, তাদের ঈমানের প্রতি ভালোবাসার কারণেই তা তাঁর কাছে ভারী লেগেছিল, আর আল্লাহ যাকে হিদায়াত দিতে চাননি, তাকে হিদায়াত দেওয়া তাঁর সাধ্যে ছিল না।"
+          },
+          {
+            "en": "That verse ends by saying that, had Allah willed, He would have gathered them upon guidance, and it tells him not to be of the jahilin. For at-Tabari this lifts a weight: once he knows it, their turning away will not be heavy on him. The reflection on 6:35 takes up the rest, the tunnel and the ladder, the answer left unsaid, and the commentators' readings of that last word. What matters beside 6:34 is the order. First he is told that messengers before him were denied and were patient until help came. Then he is told how much of the outcome was never his to carry.",
+            "bn": "ওই আয়াতের শেষে বলা হয়েছে, আল্লাহ চাইলে তাদের সবাইকে হিদায়াতের উপর একত্র করতেন, আর তাঁকে বলা হয়েছে জাহিলদের অন্তর্ভুক্ত না হতে। তাবারীর কাছে এ কথা একটা বোঝা নামিয়ে দেয়: এটা জানলে তাদের মুখ ফেরানো আর তাঁর কাছে ভারী লাগবে না। বাকিটা আছে ৬:৩৫ আয়াতের আলোচনায়: সুড়ঙ্গ ও সিঁড়ি, শর্তের উহ্য জবাব, আর শেষ শব্দটি নিয়ে তাফসীরকারদের ব্যাখ্যা। ৬:৩৪ আয়াতের পাশে দেখার বিষয় হলো ক্রমটা। আগে তাঁকে বলা হলো, তাঁর আগের রাসূলদেরও মিথ্যাবাদী বলা হয়েছিল, আর সাহায্য আসা পর্যন্ত তাঁরা ধৈর্য ধরেছিলেন। তারপর বলা হলো, ফলাফলের কতটুকু কখনোই তাঁর বইবার ছিল না।"
+          }
+        ]
       },
       {
         "h": {

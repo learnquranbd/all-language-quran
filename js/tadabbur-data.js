@@ -75781,6 +75781,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What was denied will one day simply be pointed at. Take the warning while it is still only words, and give up today what you would dread to be reminded of then.",
     "lessonBn": "যা অস্বীকার করা হয়েছিল, একদিন আঙুল তুলে সেটাই দেখিয়ে দেওয়া হবে। সাবধানবাণী যতদিন শুধু কথা, ততদিনেই তা কানে নিন। সেদিন যা মনে করিয়ে দিলে লজ্জায় পড়বেন, তা আজই ছেড়ে দিন।"
+  },
+  "6:14": {
+    "reflectionEn": "Someone offers the Prophet ﷺ another patron, and he is told to answer with a question: should I take anyone but Allah, who began the heavens and the earth, who feeds and is not fed? I read it and look at my own list of protectors. The employer I am afraid to displease gets hungry by noon. The friend with connections needs a doctor some nights. They may help me, and I thank them, but each of them is being fed, just as I am. Only One gives and needs nothing back. Then he is told that he has been ordered to be the first to submit. He does not wait to see who else will come. I keep waiting for company before I obey.",
+    "reflectionBn": "নবী ﷺ-কে অন্য এক অভিভাবকের দিকে ডাকা হচ্ছে। তাঁকে বলা হলো, জবাব দিন প্রশ্ন দিয়ে: আমি কি আল্লাহকে ছেড়ে আর কাউকে অভিভাবক বানাব? আসমান-জমিনের সূচনা তো তিনিই করেছেন, তিনিই খাওয়ান, তাঁকে কেউ খাওয়ায় না। পড়তে পড়তে নিজের ভরসার তালিকাটা দেখি। যে মালিককে চটাতে ভয় পাই, দুপুর হলে তারও খিদে পায়। যে বন্ধুর অনেক চেনাজানা, কোনো কোনো রাতে তারও ডাক্তার লাগে। তারা আমার উপকার করে, আমি কৃতজ্ঞও থাকি। কিন্তু তারাও আমার মতোই অন্যের দেওয়া খাবারে বাঁচে। শুধু একজন আছেন, যিনি দেন অথচ বদলে কিছুই তাঁর লাগে না। এরপর তাঁকে জানাতে বলা হলো, সবার আগে আত্মসমর্পণের আদেশ তিনি পেয়েছেন। আর কে আসবে, সে অপেক্ষা তাঁর নেই। আমি কিন্তু হুকুম মানার আগে সঙ্গী খুঁজতে থাকি।",
+    "pointsEn": [
+      "Whose displeasure am I more afraid of this week than the displeasure of Allah?",
+      "When trouble comes, whose name rises in my mind first, and when do I get round to asking Allah?",
+      "Who has fed me, paid me or helped me lately, and have I thanked both them and the One who provided for us both?",
+      "Which command am I putting off until someone around me goes first?",
+      "If someone offered me something I badly want at the price of my worship, would my answer be ready?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আল্লাহর অসন্তুষ্টির চেয়ে কার অসন্তুষ্টিকে আমি বেশি ভয় পাচ্ছি?",
+      "বিপদ এলে সবার আগে কার নাম মনে আসে? আর আল্লাহর কাছে চাইতে আমার কত দেরি হয়?",
+      "ইদানীং কে আমাকে খাইয়েছে, বেতন দিয়েছে বা সাহায্য করেছে? আমি কি তাকে ধন্যবাদ দিয়েছি, আর শোকর করেছি তাঁর, যিনি আমাদের দুজনকেই রিজিক দেন?",
+      "আশেপাশের কেউ আগে শুরু করবে, এই আশায় কোন হুকুমটা আমি ফেলে রেখেছি?",
+      "খুব চাওয়া কোনো জিনিস কেউ যদি আমার ইবাদতের দামে দিতে চায়, আমার জবাব কি তৈরি আছে?"
+    ],
+    "lessonEn": "Accept people's help with thanks, but give your final reliance only to the One who feeds and is never fed, and obey Him without waiting for someone else to go first.",
+    "lessonBn": "মানুষের সাহায্য কৃতজ্ঞ মনে নিন, কিন্তু শেষ ভরসাটা রাখুন শুধু তাঁর উপর, যিনি খাওয়ান অথচ যাঁকে কেউ খাওয়ায় না। আর তাঁর হুকুম মানতে অন্য কারও আগে শুরু করার অপেক্ষায় থাকবেন না।"
   }
 };
 
