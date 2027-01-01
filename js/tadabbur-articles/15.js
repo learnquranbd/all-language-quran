@@ -2079,6 +2079,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between Dying and Gathering",
+          "bn": "মৃত্যু আর সমাবেশের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad 'alimna al-mustaqdimina minkum wa-laqad 'alimna al-musta'khirin: and We have known those of you who went ahead, and We have known those who stay behind. These seven Arabic words stand between two larger statements. In 15:23 Allah says that it is He who gives life and causes death, and that He is the Inheritor. In 15:25 He says that He will gather them. Between the dying and the gathering comes one sentence about knowledge.",
+            "bn": "ওয়া লাকাদ আলিমনাল মুসতাকদিমীনা মিনকুম ওয়া লাকাদ আলিমনাল মুসতা'খিরীন: তোমাদের মধ্যে যারা আগে গেছে তাদের আমরা জানি, আর যারা পেছনে রয়েছে তাদেরও আমরা জানি। আরবিতে মাত্র সাতটি শব্দ, দাঁড়িয়ে আছে দুটি বড় কথার মাঝখানে। ১৫:২৩ আয়াতে আল্লাহ বলেন, জীবন আর মৃত্যু তিনিই দেন, আর তিনিই উত্তরাধিকারী। ১৫:২৫ আয়াতে বলেন, তিনি তাদের একত্র করবেন। মৃত্যু আর একত্র করার মাঝে এসেছে এই একটি বাক্য, জানার কথা নিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir introduces the verse as Allah telling of the completeness of His knowledge of them, the first of them and the last. The order answers a worry that 15:23 could leave behind. If everyone dies and He alone inherits, has anyone been lost on the way? The verse replies before the question is asked: each one is known. The gathering itself belongs to the reflection on 15:25.",
+            "bn": "ইবন কাসীর আয়াতটির পরিচয় দেন এভাবে: তাদের প্রথম জন থেকে শেষ জন পর্যন্ত সবার ব্যাপারে আল্লাহর জ্ঞান যে পূর্ণ, এখানে তিনি তা-ই জানাচ্ছেন। ১৫:২৩ আয়াতের পর মনে একটা দুশ্চিন্তা থেকে যেতে পারে। সবাই যদি মারা যায় আর উত্তরাধিকারী থাকেন শুধু তিনি, তবে পথে কেউ কি হারিয়ে গেল? প্রশ্ন ওঠার আগেই জবাব এসে যায়: প্রত্যেককেই তিনি জানেন। একত্র করার আলোচনা আছে ১৫:২৫ আয়াতের তাদাব্বুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said in Full, Twice",
+          "bn": "পুরো কথাটাই দুবার"
+        },
+        "p": [
+          {
+            "en": "The verse could have said once that Allah knows both groups. Instead the whole opening returns. Wa-laqad 'alimna, and We have surely known, stands before the first group and again, word for word, before the second. The commentaries read here do not stop to explain the repetition, so this is only an observation: each group receives its own complete sentence. Those who come late are not an afterthought attached to those who came first. They are known with the same knowing.",
+            "bn": "আল্লাহ দুই দলকেই জানেন, কথাটা একবারে বলে দেওয়া যেত। কিন্তু পুরো শুরুটাই ফিরে আসে। ‘ওয়া লাকাদ আলিমনা’, অর্থাৎ আমরা অবশ্যই জানি, প্রথম দলের আগে একবার, দ্বিতীয় দলের আগে হুবহু আরেকবার। এখানে যে তাফসীরগুলো পড়া হয়েছে, তাদের কোনোটিই এই পুনরাবৃত্তি নিয়ে আলাদা কিছু বলে না। তাই এটুকু নিছক পাঠকের পর্যবেক্ষণ: প্রতিটি দল নিজের জন্য আস্ত একটি বাক্য পেয়েছে। যারা পরে আসে, তারা আগের দলের লেজে জুড়ে দেওয়া কেউ নয়। একই জানায় তাদেরও জানা হয়েছে।"
+          },
+          {
+            "en": "The two names form a pair: al-mustaqdimin, those who go ahead, and al-musta'khirin, those who hold back or come later. The Qur'an sets the same two verbs together in 7:34, about the fixed term that no nation can delay by an hour or bring forward, and this surah has already used one of them for that term in 15:5. But ahead and behind in what? In time, in goodness, in a row? The verse does not say, and the readings begin from that silence.",
+            "bn": "নাম দুটি জোড়ায় আসে। আল-মুসতাকদিমীন, যারা এগিয়ে যায়। আল-মুসতা'খিরীন, যারা পিছিয়ে থাকে বা পরে আসে। ৭:৩৪ আয়াতে কুরআন এই দুই ক্রিয়াকেই পাশাপাশি এনেছে, প্রতিটি জাতির নির্ধারিত সময়ের কথায়। সে সময় কেউ এক মুহূর্ত পেছাতেও পারে না, এগিয়ে আনতেও পারে না। এ সূরাতেও ১৫:৫ আয়াতে সেই সময়ের প্রসঙ্গে একটি ক্রিয়া আগেই এসেছে। কিন্তু এগিয়ে বা পিছিয়ে কিসে? সময়ে, ভালো কাজে, নাকি কোনো সারিতে? আয়াত তা বলে না। সেই নীরবতা থেকেই ব্যাখ্যাগুলোর শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gone, Living, Not Yet Born",
+          "bn": "গত, জীবিত আর অনাগত"
+        },
+        "p": [
+          {
+            "en": "The largest family of readings is about time. 'Ikrima, as at-Tabari reports him, says that those who went ahead are everyone already created and the nations that have passed, and those who stay behind are whoever has not yet been created. In another wording he says they are all of Allah's creation: He knows whom He has created until today, and He knows whom He will create after today. Al-Qurtubi lists this reading first, and gives it to Qatada and 'Ikrima among others.",
+            "bn": "সবচেয়ে বেশি ব্যাখ্যা সময় নিয়ে। তাবারীর বর্ণনায় ইকরিমা বলেন, আগে গেছে তারা, যাদের সৃষ্টি হয়ে গেছে, আর যেসব জাতি পার হয়ে গেছে। পেছনে আছে তারা, যাদের এখনো সৃষ্টি করা হয়নি। আরেক বর্ণনায় তাঁর কথা: এরা আল্লাহর গোটা সৃষ্টি। আজ পর্যন্ত যাদের সৃষ্টি করেছেন তাদের তিনি জানেন, আজকের পরে যাদের সৃষ্টি করবেন তাদেরও জানেন। কুরতুবী তাঁর তালিকায় এ মতটিই প্রথমে রাখেন, আর কাতাদা, ইকরিমা ও আরও কয়েকজনের নামে উল্লেখ করেন।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA) is reported in different forms. In the form Qatada passes on, those ahead are Adam (AS) and his descendants who have passed, and those behind are the ones still in the loins of men. In another, those ahead are the dead, and those behind are the living who have not died; ad-Dahhak says the same. Ibn Kathir's wording joins the two: everyone who has perished since Adam (AS), then whoever is alive and whoever will come until the Day of Resurrection.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর কথা একাধিক রূপে এসেছে। কাতাদার পৌঁছে দেওয়া বর্ণনায় আগে গেছেন আদম (আঃ) ও তাঁর গত হয়ে যাওয়া বংশধরেরা, আর পেছনে আছে তারা, যারা এখনো পুরুষের ঔরসে। আরেক বর্ণনায় আগে গেছে মৃতরা, আর পেছনে আছে জীবিতরা, যাদের এখনো মৃত্যু হয়নি। দাহহাকও তা-ই বলেন। ইবন কাসীরের ভাষ্যে দুটি কথা এক হয়ে যায়: আদম (আঃ) থেকে শুরু করে যত মানুষ মারা গেছে তারা একদিকে, আর যারা জীবিত ও কিয়ামত পর্যন্ত যারা আসবে তারা অন্যদিকে।"
+          },
+          {
+            "en": "The Muyassar follows that joined wording closely: those of you who have perished since Adam, those who are alive, and those who will come until the Day of Resurrection. The line falls differently each time. For 'Ikrima the living stand with those ahead, because they have already been created. In the second report from Ibn 'Abbas they stand with those behind, because they have not yet left. Someone reading the verse today changes sides with the reading, and is known on either side.",
+            "bn": "মুয়াসসার প্রায় এই মেলানো কথাটাই বলে: আদম থেকে তোমাদের যারা মারা গেছে, যারা জীবিত আছে, আর কিয়ামত পর্যন্ত যারা আসবে। দাগটা একেক বর্ণনায় একেক জায়গায় পড়ে। ইকরিমার কথায় জীবিতরা আগের দলে, কারণ তাদের সৃষ্টি হয়ে গেছে। ইবন আব্বাস (রাঃ)-এর দ্বিতীয় বর্ণনায় তারা পেছনের দলে, কারণ তারা এখনো যায়নি। আজ যিনি আয়াতটি পড়ছেন, ব্যাখ্যা বদলালে তাঁর দলও বদলায়। কিন্তু যে দলেই থাকুন, আল্লাহ তাঁকে জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Early Ages and the Last Community",
+          "bn": "প্রথম যুগ আর শেষ উম্মত"
+        },
+        "p": [
+          {
+            "en": "Two more readings keep the sense of time but draw the line elsewhere. Ash-Sha'bi says: the first of creation and the last of it. Al-Baghawi gives his view even more briefly, the first ones and the later ones. Mujahid is more particular. Those ahead are the early generations, the nations that have passed; those behind are the community of Muhammad ﷺ. At-Tabari sets this out as a view of its own, with several chains that go back to Mujahid.",
+            "bn": "আরও দুটি ব্যাখ্যা সময়ের অর্থই ধরে রাখে, তবে দাগটা টানে অন্য জায়গায়। শা'বী বলেন: সৃষ্টির প্রথম ভাগ আর শেষ ভাগ। বাগাভী তাঁর মত আরও ছোট করে আনেন: আগের লোকেরা আর পরের লোকেরা। মুজাহিদ আরও নির্দিষ্ট করে বলেন। আগে গেছে প্রথম যুগের প্রজন্মগুলো, অর্থাৎ পার হয়ে যাওয়া জাতিরা। আর পেছনে আছে মুহাম্মাদ ﷺ-এর উম্মত। তাবারী একে আলাদা একটি মত হিসেবে রাখেন, মুজাহিদ পর্যন্ত পৌঁছানো কয়েকটি সনদসহ।"
+          },
+          {
+            "en": "On Mujahid's reading, to be behind carries no blame at all. It is simply the place in the line that the last community was given. At-Tabari also carries a report in which 'Ikrima and Mujahid together give a plainer meaning, those who died and those who remain. So the same early teacher can stand under two headings, and none of the reports leaves any generation unknown to Allah.",
+            "bn": "মুজাহিদের ব্যাখ্যায় পেছনে থাকা মোটেই দোষের কিছু নয়। সারিতে শেষ উম্মতকে যে জায়গা দেওয়া হয়েছে, এ শুধু সেটুকুই। তাবারী আরেকটি বর্ণনাও আনেন, যেখানে ইকরিমা আর মুজাহিদ দুজনেই আরও সাদামাটা অর্থ বলেন: যারা মারা গেছে আর যারা রয়ে গেছে। তাই প্রথম যুগের একই আলেমের নাম দুই জায়গায় আসতে পারে। আর কোনো বর্ণনাতেই কোনো প্রজন্ম আল্লাহর অজানা থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quick to Good, or Slow",
+          "bn": "নেকিতে কে আগে, কে ধীরে"
+        },
+        "p": [
+          {
+            "en": "Al-Hasan moves the verse from time to conduct. Qatada relays that he used to say: those ahead are ahead in obedience to Allah, and those behind are behind in disobedience to Him. In a second report he says those ahead in good, and explains the others as those who are slow to reach it. Al-Baghawi keeps that second word, the slow, and al-Qurtubi's list also has the reading under al-Hasan's name.",
+            "bn": "হাসান আয়াতটিকে সময় থেকে সরিয়ে আমলের দিকে নিয়ে যান। কাতাদা জানান, তিনি বলতেন: আল্লাহর আনুগত্যে যারা এগিয়ে, আর আল্লাহর নাফরমানিতে যারা পিছিয়ে। দ্বিতীয় এক বর্ণনায় তিনি বলেন, ভালো কাজে যারা এগিয়ে। আর অন্য দলের ব্যাখ্যা দেন: যারা ভালো কাজে পৌঁছাতে ঢিলেমি করে। বাগাভী এই ঢিলেমির শব্দটাই রাখেন। কুরতুবীর তালিকাতেও এ মত হাসানের নামে আছে।"
+          },
+          {
+            "en": "Others name particular places where people come early or late. Al-Awza'i, quoted by al-Baghawi, says it means those who pray at the beginning of the time and those who delay to its end. Al-Qurtubi records from Sa'id ibn al-Musayyib that it means the rows in battle, and al-Baghawi has a similar view from Muqatil. On readings like al-Hasan's and al-Awza'i's, to be behind is something to be sorry for. It is also something a person can still change before the day is over.",
+            "bn": "কেউ কেউ নির্দিষ্ট জায়গার কথা বলেন, যেখানে মানুষ আগে আসে বা দেরি করে। বাগাভীর উদ্ধৃতিতে আওযাঈ বলেন, এরা তারা, যারা ওয়াক্তের শুরুতে নামাজ পড়ে, আর যারা শেষ পর্যন্ত দেরি করে। কুরতুবী সাঈদ ইবনুল মুসায়্যিবের মত আনেন: যুদ্ধের সারি। বাগাভী মুকাতিল থেকে কাছাকাছি একটি মত দেন। হাসান আর আওযাঈর মতো ব্যাখ্যায় পেছনে থাকাটা আফসোসের বিষয়। তবে এ এমন কিছু, যা দিন ফুরানোর আগেই মানুষ বদলে ফেলতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rows of Prayer, a Disputed Report",
+          "bn": "নামাজের কাতার ও বিতর্কিত বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The eighth and last reading in al-Qurtubi's list is about the rows of prayer, those who stand ahead in them and those who stand further back. Al-Baghawi and at-Tabari carry it too, and at-Tabari has it from Abu al-Jawza' in a single line: those of you who are ahead in the rows in prayer, and those who are behind. A longer report ties the verse to how some worshippers chose their rows, and names Ibn 'Abbas (RA) as its source. Muhammad ibn Ka'b al-Qurazi did not accept the rows as the meaning; his answer is told in the reflection on 15:25.",
+            "bn": "কুরতুবীর তালিকায় অষ্টম ও শেষ ব্যাখ্যাটি নামাজের কাতার নিয়ে: কাতারে যারা সামনে দাঁড়ায় আর যারা পেছনে দাঁড়ায়। বাগাভী আর তাবারীও এটি এনেছেন। তাবারীতে আবুল জাওযার কথাটা এক লাইনের: তোমাদের মধ্যে নামাজের কাতারে যারা এগিয়ে, আর যারা পিছিয়ে। এর চেয়ে লম্বা একটি বর্ণনাও আছে। কিছু মুসল্লি কীভাবে কাতার বেছে নিতেন, সেটি আয়াতকে তার সঙ্গে জুড়ে দেয়, আর সূত্র হিসেবে ইবন আব্বাস (রাঃ)-এর নাম করে। মুহাম্মাদ ইবন কা'ব আল-কুরাযী কাতারের অর্থটা মেনে নেননি। তাঁর জবাব আছে ১৫:২৫ আয়াতের তাদাব্বুরে।"
+          },
+          {
+            "en": "At-Tirmidhi records that longer report (3122) and then adds his own caution: Ja'far ibn Sulayman transmitted it through the same teacher, from Abu al-Jawza', without mentioning Ibn 'Abbas, and this is more likely to be the sounder version. Al-Qurtubi calls the report the occasion of the verse, yet he too says the version without Ibn 'Abbas is sounder. Ibn Kathir thinks the words appear to be Abu al-Jawza's alone. The details are not retold here, and nothing in this reflection rests on them.",
+            "bn": "তিরমিযী লম্বা বর্ণনাটি এনেছেন (৩১২২), তারপর নিজেই সতর্ক করেছেন। জাফর ইবন সুলাইমান একই শিক্ষকের মাধ্যমে আবুল জাওযা থেকে এটি বর্ণনা করেছেন, কিন্তু ইবন আব্বাসের নাম নেননি। তিরমিযীর মতে সেটিই বেশি সহীহ হওয়ার কাছাকাছি। কুরতুবী বর্ণনাটিকে আয়াত নাযিলের কারণ বলেন, তবে তিনিও বলেন, ইবন আব্বাসের নাম ছাড়া বর্ণনাটিই বেশি সহীহ। ইবন কাসীরের কাছে মনে হয়, কথাটা শুধু আবুল জাওযারই। তাই বর্ণনার খুঁটিনাটি এখানে বলা হলো না, আর এ লেখার কোনো কথা তার উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Reads the Verses Around",
+          "bn": "আগে-পরের আয়াত দেখে তাবারীর সিদ্ধান্ত"
+        },
+        "p": [
+          {
+            "en": "Having set out the views, at-Tabari says which he holds most worthy of being correct. We have known the dead among you, children of Adam, whose death came first; and We have known those whose death comes later, those now alive and those of you still to come who have not yet come into being. Ibn Kathir gives nearly the same from Ibn 'Abbas, and notes that it was at-Tabari's choice.",
+            "bn": "সব মত তুলে ধরার পর তাবারী জানান, কোনটিকে তিনি সঠিক হওয়ার সবচেয়ে যোগ্য মনে করেন। হে আদমসন্তান, তোমাদের মধ্যে যাদের মৃত্যু আগে হয়েছে, সেই মৃতদের আমরা জানি। আর যাদের মৃত্যু পরে হবে তাদেরও জানি, অর্থাৎ যারা এখন জীবিত, আর তোমাদের মধ্যে যারা পরে আসবে কিন্তু এখনো অস্তিত্বে আসেনি। ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে যা এনেছেন, এ তার কাছাকাছি। ইবন কাসীর নিজেই জানান, তাবারী এ মতটিই বেছে নিয়েছেন।"
+          },
+          {
+            "en": "His reason is the setting. Before the verse stands the statement that Allah gives life and causes death and is the Inheritor. After it comes the gathering. The verse lies between these two, he argues, and nothing in the speech before it or after it points to a different meaning. A sentence held between death and gathering is best read, then, about those who have died and those who will.",
+            "bn": "তাঁর যুক্তি আয়াতের অবস্থান। আগের আয়াতে বলা হয়েছে, আল্লাহই জীবন দেন, মৃত্যু দেন, আর তিনিই উত্তরাধিকারী। পরের আয়াতে আছে একত্র করার কথা। তাবারী বলেন, আয়াতটি এই দুই কথার মাঝখানে, আর এর আগে বা পরে এমন কিছু নেই যা অন্য কোনো অর্থের দিকে ইশারা করে। মৃত্যু আর একত্র করার মাঝে বসানো একটি বাক্য তাই সবচেয়ে মানায় তাদের বেলায়, যারা মারা গেছে আর যারা মারা যাবে।"
+          },
+          {
+            "en": "He does not shut the other door. It is possible, he writes, that the verse came down about people in the rows, and that Allah then made its meaning cover all creation: He has counted those who have passed and what they did, those who are alive, those still to come, and the deeds of all, good and bad. Ma'arif al-Qur'an likewise sees no real contradiction among the sayings, since Allah's knowledge takes in everyone who goes ahead or stays behind, in whatever sense.",
+            "bn": "অন্য সম্ভাবনার দরজা তিনি বন্ধ করেন না। তিনি লেখেন, হতে পারে আয়াতটি কাতারের লোকদের প্রসঙ্গেই নাযিল হয়েছে, তারপর আল্লাহ এর অর্থ সব সৃষ্টির জন্য ব্যাপক করে দিয়েছেন। যারা পার হয়ে গেছে তাদের আর তাদের কাজকর্মের হিসাব তিনি রেখেছেন। যারা জীবিত, যারা পরে আসবে, আর সবার ভালো-মন্দ আমলের হিসাবও রেখেছেন। মাআরিফুল কুরআনও মতগুলোর মধ্যে আসল কোনো বিরোধ দেখে না। যে অর্থেই কেউ এগিয়ে যাক বা পিছিয়ে থাকুক, আল্লাহর জ্ঞান সবাইকে ঘিরে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Come Forward, He Told Them",
+          "bn": "তিনি বললেন, এগিয়ে এসো"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here joins the following narration to the verse, so it is offered as a general one. Its Arabic uses words from the same two roots, going forward and keeping back. In Sahih Muslim (438), Abu Sa'id al-Khudri (RA) reports: \"The Messenger of Allah (ﷺ) saw (a tendency ) among his Companions to go to the back, so he said to them: Come forward and follow my lead, and let those who come after you follow your lead. People will continue to keep back till Allah will put them at the back.\"",
+            "bn": "এখানে পড়া কোনো তাফসীরই পরের হাদীসটিকে এ আয়াতের সঙ্গে যুক্ত করেনি। তাই এটি সাধারণ একটি হাদীস হিসেবেই আনা হলো। এর আরবিতে এগিয়ে আসা আর পিছিয়ে থাকার শব্দ দুটি একই দুই ধাতু থেকে। সহীহ মুসলিমে (৪৩৮) আবু সাঈদ খুদরী (রাঃ) বর্ণনা করেন: আল্লাহর রাসূল ﷺ তাঁর সাহাবীদের মধ্যে পিছিয়ে থাকার ভাব দেখলেন। তখন তাদের বললেন, ‘এগিয়ে এসো, আমাকে অনুসরণ করো, আর তোমাদের পরে যারা আছে তারা তোমাদের অনুসরণ করুক। কিছু লোক পিছিয়ে থাকতেই থাকবে, শেষে আল্লাহ তাদের পিছিয়ে দেবেন’ (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The words begin as an invitation. He calls those who love to learn from him to come nearer, and the reason he gives is larger than themselves: others will stand behind them and follow what they do. The warning at the end is about a habit, people who go on keeping back. It is not a verdict on someone who arrived late or is tired and prays in the last row.",
+            "bn": "কথাটা শুরু হয় ডাক দিয়ে। যারা তাঁর কাছে শিখতে ভালোবাসেন, তাঁদের তিনি কাছে আসতে বলেন। কারণ হিসেবে যা বলেন, তা তাঁদের নিজেদের চেয়েও বড়: পেছনে আরও মানুষ দাঁড়াবে, আর তাঁদের দেখে অনুসরণ করবে। শেষের সতর্কবাণী একটা অভ্যাস নিয়ে, যারা বারবার পিছিয়েই থাকে। কেউ দেরিতে এসে বা ক্লান্ত শরীরে শেষ কাতারে দাঁড়ালে এ কথা তার বিরুদ্ধে রায় নয়।"
+          },
+          {
+            "en": "Al-Qurtubi takes the merit of the first row from this verse, and brings a narration for it. It says that if people knew what lies in the call to prayer and the first row, and could reach it only by drawing lots, they would draw lots; its wording is quoted in the reflection on 3:44. He then counts three merits a worshipper can gather: the start of the time, the first row, and a place near the imam. Someone who misses one of them, he shows case by case, may still have gained another.",
+            "bn": "কুরতুবী এ আয়াত থেকে প্রথম কাতারের ফজিলত বের করেন, আর তার জন্য একটি হাদীস আনেন। তার সারকথা: আযান আর প্রথম কাতারে কী আছে মানুষ যদি জানত, আর লটারি ছাড়া তা পাওয়ার উপায় না থাকত, তবে তারা লটারিই করত। হাদীসটির পূর্ণ ভাষ্য আছে ৩:৪৪ আয়াতের তাদাব্বুরে। এরপর তিনি মুসল্লির জন্য তিনটি ফজিলত গোনেন: ওয়াক্তের শুরু, প্রথম কাতার, আর ইমামের কাছের জায়গা। একটা একটা করে অবস্থা ধরে তিনি দেখান, একটি হাতছাড়া হলেও আরেকটি পাওয়া হয়ে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known From Wherever I Stand",
+          "bn": "যেখানেই দাঁড়াই, তিনি জানেন"
+        },
+        "p": [
+          {
+            "en": "After his eight readings al-Qurtubi writes one sentence that covers them all. Every one of these is known to Allah, for He knows all that exists and all that does not, whom He has created and whom He will create until the Day of Resurrection. The readings differ over which people the verse names, not over whether anyone lies outside His knowledge. A great-grandmother whose grave is lost and a child not yet born are both inside this verse.",
+            "bn": "আটটি ব্যাখ্যা শেষ করে কুরতুবী একটি কথা লেখেন, যা সবগুলোকেই ঢেকে দেয়। এর প্রতিটিই আল্লাহর জানা। যা আছে তা তিনি জানেন, যা নেই তা-ও জানেন। কাকে সৃষ্টি করেছেন আর কিয়ামত পর্যন্ত কাকে সৃষ্টি করবেন, সবই জানেন। মতভেদ তাই এটুকু নিয়ে যে আয়াত কাদের কথা বলছে। কেউ তাঁর জ্ঞানের বাইরে আছে কি না, তা নিয়ে কোনো মতভেদ নেই। যে বড়দাদির কবরের চিহ্ন হারিয়ে গেছে, আর যে শিশু এখনো জন্মায়নি, দুজনেই এ আয়াতের ভেতরে আছে।"
+          },
+          {
+            "en": "Notice also who the knower is. The verse says We have known; it does not say that you know. Nobody is handed a list of who is ahead and who is behind with Allah. The verse gives no licence to rank the people in a mosque, or to call any living person or community the ones left behind. The row someone stands in can be seen by others. What he carried into it, and what kept him from coming nearer, is known to Allah.",
+            "bn": "কে জানেন, সেটাও দেখার মতো। আয়াত বলছে, আমরা জানি। বলছে না যে তোমরা জানো। আল্লাহর কাছে কে এগিয়ে আর কে পিছিয়ে, তার তালিকা কারও হাতে দেওয়া হয়নি। মসজিদের মানুষদের উঁচু-নিচু সারিতে সাজানোর অনুমতি এ আয়াত দেয় না। কোনো জীবিত মানুষ বা সম্প্রদায়কে পিছিয়ে পড়া বলে দাগিয়ে দেওয়ার অনুমতিও দেয় না। কে কোন কাতারে দাঁড়িয়েছে, অন্যরা তা দেখতে পায়। সে মনে কী নিয়ে এসেছে, আর কেন আরও সামনে আসতে পারেনি, তা আল্লাহ জানেন।"
+          },
+          {
+            "en": "For now I am among those who stay behind, in the plain sense that my death has not come. That is no disgrace; it is time still in my hands. Someone I loved has gone ahead and is known, and I am here and am known too. There is probably one good thing I have been slow about: a prayer I push to the end of its time, a visit I keep putting off. I could bring one of them forward today, before my own place in this verse changes.",
+            "bn": "আমার মৃত্যু এখনো আসেনি, এই সোজা অর্থে আমি আজ পেছনে রয়ে যাওয়াদের একজন। এতে লজ্জার কিছু নেই, বরং হাতে এখনো সময় আছে। যাকে ভালোবাসতাম সে আগে চলে গেছে, আল্লাহ তাকে জানেন। আমি এখানে আছি, আমাকেও জানেন। কোনো একটা ভালো কাজে হয়তো আমি ঢিলেমি করছি। কোনো নামাজ রোজ ওয়াক্তের শেষে ঠেলে দিই, কাউকে দেখতে যাওয়া বারবার পিছিয়ে দিই। এর একটাকে আজই এগিয়ে আনা যায়, এ আয়াতে আমার নিজের জায়গাটা বদলে যাওয়ার আগেই।"
+          }
+        ]
+      }
+    ]
+  },
   "15:25": {
     "sections": [
       {

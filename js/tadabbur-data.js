@@ -72963,6 +72963,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you do not know what someone truly wants, do not guess: take one peaceful step, wait for the answer, and be ready to follow the truth even if it costs you.",
     "lessonBn": "কেউ আসলে কী চায় তা না জানলে আন্দাজে ধরে নেবেন না। শান্তির একটা পা বাড়ান, জবাবের অপেক্ষা করুন, আর দাম দিতে হলেও সত্যকে মেনে নিতে তৈরি থাকুন।"
+  },
+  "15:24": {
+    "reflectionEn": "Some people left before me: grandparents whose faces I never saw, whole peoples whose names no book kept. Others will come after me and never hear my name. This verse sets the two groups side by side and says of each, We have known them. They are not guessed at or half remembered; they are known. I stand between them, for now among those still here, one day among those who have gone. I forget most of the people I have met. My Lord forgets no one He made. That comforts me when I miss someone the world has stopped mentioning. It also asks me something. He knows when I came forward to something good, and when I hung back hoping nobody saw. Which would today show?",
+    "reflectionBn": "আমার আগে কত মানুষ চলে গেছে। দাদা-দাদি, নানা-নানি, যাদের মুখ কখনো দেখিনি। কত জাতি, যাদের নাম কোনো বইয়ে লেখা নেই। আমার পরেও মানুষ আসবে, তারা আমার নামটুকুও শুনবে না। আয়াতটি দুই দলকে পাশাপাশি রাখে, আর প্রত্যেকের বেলায় বলে: আমরা তাদের জানি। আন্দাজে জানা নয়, আবছা মনে থাকাও নয়, সত্যিই জানা। আমি দাঁড়িয়ে আছি মাঝখানে। আজ যারা রয়ে গেছে তাদের দলে, একদিন থাকব যারা চলে গেছে তাদের দলে। জীবনে যত মানুষের সঙ্গে দেখা হয়েছে, বেশির ভাগকেই আমি ভুলে গেছি। আমার রব তাঁর সৃষ্টির একজনকেও ভোলেন না। যার কথা দুনিয়া আর তোলে না, তার জন্য মন কাঁদলে এ কথায় সান্ত্বনা পাই। সঙ্গে একটা প্রশ্নও আসে। ভালো কাজে কবে এগিয়ে গেছি, আর কবে কেউ দেখছে না ভেবে পিছিয়ে থেকেছি, তিনি দুটোই জানেন। আজকের দিনটা কোনটা দেখাবে?",
+    "pointsEn": [
+      "Whose name do I miss that nobody around me mentions any more, and have I made dua for them this week?",
+      "What good thing have I been slow to reach lately, and what is really holding me back?",
+      "If only Allah knew about a good deed of mine, would I still come forward to do it?",
+      "Do I ever decide in my heart who is ahead and who is behind with Allah, as if that knowledge were mine?",
+      "What would I like to send ahead while I am still among those who remain?"
+    ],
+    "pointsBn": [
+      "কার কথা আমার মনে পড়ে, অথচ আশপাশের কেউ আর তার নাম নেয় না? এ সপ্তাহে তার জন্য কি দোয়া করেছি?",
+      "ইদানীং কোন ভালো কাজে আমি দেরি করছি? আসলে কী আমাকে আটকে রাখছে?",
+      "আমার কোনো নেক আমলের খবর যদি আল্লাহ ছাড়া আর কেউ না জানে, তবু কি আমি এগিয়ে যাব?",
+      "আল্লাহর কাছে কে এগিয়ে আর কে পিছিয়ে, মনে মনে আমি কি তা ঠিক করে ফেলি, যেন সে খবর আমারই জানা?",
+      "যত দিন এখানে রয়ে গেছি, তার মধ্যে নিজের জন্য আগে কী পাঠিয়ে রাখতে চাই?"
+    ],
+    "lessonEn": "Allah knows everyone who has gone and everyone still to come: leave the ranking of people to Him, and come forward to good while you are still here.",
+    "lessonBn": "যারা চলে গেছে আর যারা এখনো আসেনি, আল্লাহ সবাইকে জানেন। কে এগিয়ে কে পিছিয়ে সে বিচার তাঁর হাতে ছেড়ে দিন, আর যত দিন আছেন, ভালো কাজে এগিয়ে আসুন।"
   }
 };
 
