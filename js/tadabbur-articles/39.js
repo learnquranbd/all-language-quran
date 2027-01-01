@@ -6631,6 +6631,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:74": {
+    "sections": [
+      {
+        "h": {
+          "en": "Their Turn to Speak",
+          "bn": "এবার তাঁদের বলার পালা"
+        },
+        "p": [
+          {
+            "en": "Wa qalu l-hamdu lillahi lladhi sadaqana wa'dah: and they will say, praise belongs to Allah, who was true to us in His promise. In 39:73 the keepers of the Garden did the speaking: peace be upon you, you have been good, so enter and remain. Now those who were greeted speak, and what they say is turned to Allah. At-Tabari identifies them as the people who were driven in groups and have gone in, and he glosses their praise as thanks that is purely for Allah.",
+            "bn": "ওয়া কালুল হামদু লিল্লাহিল্লাযী সাদাকানা ওয়া'দাহ: আর তারা বলবে, সব প্রশংসা আল্লাহর, যিনি আমাদের দেওয়া ওয়াদা সত্য করেছেন। ৩৯:৭৩ আয়াতে কথা বলেছিলেন জান্নাতের প্রহরীরা: তোমাদের উপর সালাম, তোমরা ভালো ছিলে, চিরদিনের জন্য ঢুকে পড়ো। এবার বলছেন তাঁরা, যাঁদের সালাম জানানো হয়েছিল। আর তাঁদের কথাটা আল্লাহকে ঘিরে। তাবারী বলেন, এঁরা সেই মানুষ, যাঁদের দলে দলে আনা হয়েছিল এবং যাঁরা ভেতরে ঢুকে গেছেন। তাঁদের প্রশংসার অর্থ তিনি করেন এভাবে: খাঁটি শোকর, কেবল আল্লাহর জন্য।"
+          },
+          {
+            "en": "When do they say it? Al-Qurtubi says when they enter the Garden. As-Sa'di says as they enter it and settle, praising their Lord for what He gave them and for guiding them. Ibn Kathir ties it to sight: they say it when they see the abundant reward, the immense gift, the lasting bliss. He sets beside it two more sentences from the same people, 7:43, praise for guidance, and 35:34, praise for grief removed, and each has its own reflection. This sentence thanks Him for a word kept.",
+            "bn": "কথাটা তাঁরা কখন বলবেন? কুরতুবীর মতে, জান্নাতে ঢোকার সময়। সা'দী বলেন, ঢুকে থিতু হওয়ার সময়। রব তাঁদের যা দিয়েছেন আর যে পথ দেখিয়েছেন, প্রশংসা তারই জন্য। ইবন কাসীর একে জুড়ে দেন চোখে দেখার সঙ্গে: অঢেল সওয়াব, বিরাট দান আর স্থায়ী সুখ সামনে দেখেই তাঁরা এ কথা বলেন। এর পাশে তিনি একই মানুষদের আরও দুটি কথা রাখেন। ৭:৪৩ আয়াতে প্রশংসা হেদায়েতের জন্য, ৩৫:৩৪ আয়াতে দুঃখ দূর হওয়ার জন্য। দুটিরই আলাদা আলোচনা আছে। আর এখানে শোকর একটা কথা রাখার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Made Good",
+          "bn": "যে ওয়াদা পূর্ণ হলো"
+        },
+        "p": [
+          {
+            "en": "Which promise? The commentators agree on its substance, and each adds something. At-Tabari: the promise He made us in the world for obeying Him, which He has made real by fulfilling it for us today. Al-Muyassar and Ibn Kathir add how it arrived, on the tongues of His messengers. As-Sa'di names the content and the condition: He promised us the Garden, on the tongues of His messengers, if we believed and became upright, and He gave us in full what He had promised.",
+            "bn": "কোন ওয়াদা? মূল কথায় তাফসীরকারেরা একমত, তবে প্রত্যেকে কিছু না কিছু যোগ করেন। তাবারী বলেন, দুনিয়ায় তাঁর আনুগত্যের বিনিময়ে তিনি আমাদের যে ওয়াদা দিয়েছিলেন, আজ পূরণ করে তা বাস্তব করে দিলেন। ওয়াদাটা কোন পথে এসেছিল, মুয়াসসার আর ইবন কাসীর সেটা জানান: রাসূলগণের মুখে। সা'দী বলেন ওয়াদার বিষয় আর শর্ত, দুটোই। রাসূলগণের মুখে তিনি আমাদের জান্নাতের ওয়াদা দিয়েছিলেন, যদি আমরা ঈমান আনি ও নেককার হই। তারপর যা বলেছিলেন, পুরোপুরি তা দিয়েছেন।"
+          },
+          {
+            "en": "Ibn Kathir hears an old prayer being answered. In the world, he says, they had called on Him: our Lord, give us what You promised us through Your messengers, and do not disgrace us on the Day of Resurrection; You do not break the promise (3:194). The reflection on 3:194 takes up that supplication, and why anyone would ask for a thing already promised. Here the same promise is spoken of from the other side. What they once asked for in hope, they now describe as done.",
+            "bn": "ইবন কাসীর এখানে পুরোনো এক দোয়ার জবাব শুনতে পান। তিনি বলেন, দুনিয়ায় তাঁরা আল্লাহকে ডেকে বলেছিলেন: হে আমাদের রব, আপনার রাসূলগণের মাধ্যমে আমাদের যে ওয়াদা দিয়েছেন তা আমাদের দিন, কিয়ামতের দিন আমাদের লাঞ্ছিত করবেন না, আপনি তো ওয়াদা ভাঙেন না (৩:১৯৪)। সেই দোয়া নিয়ে, আর যা আগেই ওয়াদা করা আছে তা কেউ কেন চায় তা নিয়ে, কথা আছে ৩:১৯৪ আয়াতের আলোচনায়। এখানে সেই ওয়াদাকেই দেখা যাচ্ছে ওপার থেকে। একদিন যা আশা নিয়ে চেয়েছিলেন, আজ তাঁরা বলছেন তা হয়ে গেছে।"
+          },
+          {
+            "en": "The surah itself has carried this promise. In 39:20 those who were mindful of their Lord are told of lofty chambers, built one above another, with rivers flowing beneath: the promise of Allah, and Allah does not fail in the promise. Those people are named in Arabic as alladhina ttaqaw rabbahum, and 39:73 uses the very same words for those brought to the Garden. None of the commentaries read here draws the link; it is offered as a reader's observation. What was promised earlier in the surah is thanked for near its end.",
+            "bn": "এই ওয়াদা সূরাটি নিজেই বয়ে এনেছে। ৩৯:২০ আয়াতে রবকে ভয় করে চলা মানুষদের বলা হয়েছে উঁচু উঁচু কক্ষের কথা, একটির উপর আরেকটি গড়া, নিচ দিয়ে বয়ে যায় নদী। সঙ্গে বলা হয়েছে: এ আল্লাহর ওয়াদা, আল্লাহ ওয়াদা খেলাফ করেন না। আরবিতে সেখানে তাঁদের পরিচয় আল্লাযীনাত তাকাও রাব্বাহুম, আর ৩৯:৭৩ আয়াতে যাঁদের জান্নাতে আনা হয় তাঁদের পরিচয়ও হুবহু এই শব্দে। এখানে পড়া কোনো তাফসীরে এই যোগসূত্রের কথা নেই, এ কেবল পাঠকের চোখে পড়া একটা মিল। সূরার আগের দিকে যে ওয়াদা, শেষের কাছে এসে তারই শোকর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Earth They Inherit",
+          "bn": "কোন যমীনের উত্তরাধিকার"
+        },
+        "p": [
+          {
+            "en": "Wa awrathana l-ard: and He made us inherit the earth. Almost every voice here takes this earth to be the land of Paradise. At-Tabari reports that gloss, ard al-jannah, from Qatadah, as-Suddi and Ibn Zayd; Ibn Kathir lists Abu al-'Aliyah and Abu Salih with them; al-Baghawi, as-Sa'di and al-Muyassar say it in their own voices. Ibn Kathir finds it confirmed in the words that follow: this is why they said, we settle in Paradise wherever we will.",
+            "bn": "ওয়া আওরাসানাল আরদ: আর তিনি আমাদের যমীনের উত্তরাধিকারী করেছেন। এখানে প্রায় সবাই এই যমীন বলতে জান্নাতের যমীন বোঝেন। তাবারী কাতাদা, সুদ্দী ও ইবন যায়েদ থেকে এই ব্যাখ্যাই আনেন: আরদুল জান্নাহ, জান্নাতের যমীন। ইবন কাসীর তাঁদের সঙ্গে আবুল আলিয়া ও আবু সালিহের নামও রাখেন। বাগাভী, সা'দী ও মুয়াসসার কথাটা বলেন নিজেদের ভাষায়। পরের শব্দগুলোতে ইবন কাসীর এর সমর্থন পান। তাঁর কথায়, এ কারণেই তাঁরা বলেছেন, জান্নাতের যেখানে ইচ্ছা আমরা থাকি।"
+          },
+          {
+            "en": "Al-Qurtubi also records a second view: it is said that this is the earth of this world, with the words taken in a changed order. He names no one for it and does not show how the sentence would then run, so it is passed on here as he left it. For the first reading, Ibn Zayd recited 21:105, that the earth is inherited by My righteous servants, and al-Baghawi and Ibn Kathir cite it too. In that verse the same noun is disputed more widely, and the reflection on 21:105 sets out the sides.",
+            "bn": "কুরতুবী দ্বিতীয় একটি মতও লিখে রাখেন: বলা হয়েছে, এ হলো দুনিয়ার যমীন, বাক্যের শব্দগুলো আগে-পরে করে ধরলে। মতটা কার, তিনি বলেন না। তখন বাক্যটা কেমন দাঁড়াবে, তা-ও দেখান না। তাই তিনি যেটুকু বলেছেন, এখানেও সেটুকুই রইল। প্রথম মতের পক্ষে ইবন যায়েদ তিলাওয়াত করেছিলেন ২১:১০৫ আয়াত: যমীনের উত্তরাধিকারী হবে আমার সৎকর্মশীল বান্দারা। বাগাভী ও ইবন কাসীরও আয়াতটি আনেন। সেখানে এই একই শব্দ নিয়ে মতভেদ আরও ছড়ানো, আর ২১:১০৫ আয়াতের আলোচনায় সব পক্ষের কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heirs to a Vacant Estate",
+          "bn": "খালি থাকা ঘরের ওয়ারিশ"
+        },
+        "p": [
+          {
+            "en": "To inherit is to receive what might have been another's. At-Tabari says whose: Allah took the land of the Garden that would have belonged to the people of the Fire, had they obeyed Him in the world and entered it, and made it an inheritance for us from them. Al-Qurtubi relays the same view and credits it to Abu al-'Aliyah, Abu Salih, Qatadah, as-Suddi and most commentators. Where at-Tabari and Ibn Kathir quote such early voices on this verse, the gloss is shorter: the land of Paradise, and nothing about earlier owners.",
+            "bn": "উত্তরাধিকার মানে এমন কিছু পাওয়া, যা অন্যের হতে পারত। কার হতে পারত, তাবারী তা বলেন। জাহান্নামিরা দুনিয়ায় আল্লাহর আনুগত্য করলে জান্নাতে ঢুকত, আর সেখানকার যমীন তাদেরই হতো। আল্লাহ তা তাদের কাছ থেকে আমাদের উত্তরাধিকার করে দিলেন। কুরতুবীও এই মত আনেন, আর একে আবুল আলিয়া, আবু সালিহ, কাতাদা, সুদ্দী ও বেশির ভাগ তাফসীরকারের কথা বলে জানান। তবে এ আয়াতে তাবারী ও ইবন কাসীর যখন আগের যুগের এমন আলেমদের উদ্ধৃত করেন, ব্যাখ্যাটা সেখানে ছোট: জান্নাতের যমীন। আগে কার ছিল, সে কথা নেই।"
+          },
+          {
+            "en": "A hadith in Ibn Majah (4341) speaks of two abodes for every person, and of the people of Paradise inheriting the one left empty. It is tied there to 23:10, not to this verse; the reflection on 23:11 gives its wording and asks why a reward is called an inheritance. Here the heirs name no former owner. The verse licenses nobody to point at a living person or community and call their place forfeit, for who enters the Fire is known to Allah alone. The heirs only thank the One who gave.",
+            "bn": "ইবনে মাজাহর একটি হাদিসে (৪৩৪১) আছে, প্রত্যেক মানুষের জন্য দুটি ঘর থাকে, আর যে ঘর খালি পড়ে থাকে জান্নাতিরা তার উত্তরাধিকারী হয়। সেখানে কথাটা ২৩:১০ আয়াতের সঙ্গে জোড়া, এ আয়াতের সঙ্গে নয়। হাদিসের ভাষ্য, আর পুরস্কারকে উত্তরাধিকার বলা হলো কেন, দুটিই আছে ২৩:১১ আয়াতের আলোচনায়। এখানে ওয়ারিশেরা আগের কোনো মালিকের নাম নেন না। জীবিত কোনো মানুষ বা জনগোষ্ঠীর দিকে আঙুল তুলে তার জায়গা বাতিল বলার অনুমতি এ আয়াত কাউকে দেয় না, কারণ জাহান্নামে কে যাবে তা জানেন কেবল আল্লাহ। ওয়ারিশেরা শুধু দাতার শোকর করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Title to Land Today",
+          "bn": "আজকের কোনো জমির দলিল নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports words spoken in Paradise, by people who have entered it, and nearly every commentator read here takes the land they thank Allah for to be the land of Paradise. It is not a deed to any country, city or field in this world. It gives no person, people or state a right to another's home, and it licenses nothing against any living person or community. Even the view that reads it of this world reaches us as a bare remark, with no place named and no instruction attached.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াতে আছে জান্নাতের ভেতরে বলা কথা, বলছেন তাঁরা, যাঁরা সেখানে ঢুকে গেছেন। যে যমীনের জন্য তাঁরা শোকর করছেন, এখানে পড়া প্রায় সব তাফসীরেই তা জান্নাতের যমীন। দুনিয়ার কোনো দেশ, শহর বা খেতের দলিল এটি নয়। অন্যের ভিটার উপর কোনো মানুষ, জাতি বা রাষ্ট্রকে এ আয়াত কোনো অধিকার দেয় না। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতিও দেয় না। যে মত একে দুনিয়ার যমীন বলে, সেটিও এসেছে মাত্র এক লাইনে। তাতে কোনো জায়গার নাম নেই, কোনো নির্দেশও নেই।"
+          },
+          {
+            "en": "The order of the scene points the same way. Before anyone speaks this sentence, 39:69 has the record set in place and judgement given in truth, with no one wronged, and the reflection on 39:73 describes the bridge where people settle what they owe one another before they go in. Whoever has taken a neighbour's ground has a wrong to put right before that Day, and will find no defence in this verse. The land it speaks of is received from Allah; no one in it says, we took.",
+            "bn": "দৃশ্যগুলোর ক্রমও একই কথা বলে। কারও মুখে এ বাক্য আসার আগেই ৩৯:৬৯ আয়াতে আমলনামা রাখা হয়েছে, ন্যায়ের সঙ্গে বিচার হয়েছে, কারও উপর জুলুম হয়নি। আর জান্নাতে ঢোকার আগে যে সেতুতে মানুষ পরস্পরের পাওনা মেটায়, তার কথা আছে ৩৯:৭৩ আয়াতের আলোচনায়। প্রতিবেশীর জমি যে দখল করেছে, সেই দিনের আগেই তার একটা অন্যায় শুধরানোর আছে, আর এ আয়াতে সে নিজের পক্ষে কোনো সাফাই পাবে না। এখানে যমীন আসে আল্লাহর হাত থেকে। আমরা দখল করেছি, এমন কথা কেউ বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pearl Above, Musk Below",
+          "bn": "মুক্তার তাঁবু, মেশকের মাটি"
+        },
+        "p": [
+          {
+            "en": "After explaining the word land, Ibn Kathir turns to narrations that describe the ground of Paradise. One is the end of the Prophet's ﷺ account of his ascension. In al-Bukhari (3342), where Anas (RA) relates it from Abu Dharr (RA), the long narration closes with this sentence: \"Then I was admitted into Paradise where I found small tents (made) of pearls and its earth was musk (a kind of perfume).\" The rest of that narration concerns the heavens and the prayers, and is not retold here.",
+            "bn": "যমীন শব্দের ব্যাখ্যা দিয়ে ইবন কাসীর যান এমন কিছু বর্ণনায়, যেখানে জান্নাতের মাটির কথা আছে। একটি হলো মিরাজ নিয়ে নবী ﷺ-এর বর্ণনার শেষ অংশ। বুখারীতে (৩৩৪২) আনাস (রাঃ) তা আনেন আবু যর (রাঃ) থেকে। দীর্ঘ বর্ণনাটি শেষ হয় এই বাক্যে: \"এরপর আমাকে জান্নাতে প্রবেশ করানো হলো। দেখি, সেখানে মুক্তার ছোট ছোট তাঁবু, আর তার মাটি মেশক।\" (আমাদের অনুবাদ) বর্ণনার বাকি অংশ আসমানগুলো আর নামাজ নিয়ে, এখানে তা বলা হলো না।"
+          },
+          {
+            "en": "The other is a brief exchange in Muslim (2928), from Abu Sa'id (RA). In his first wording the Prophet ﷺ asks Ibn Sa'id about the earth of Paradise. He answers, in the published English, \"It is like a fine white musk\", and the Prophet ﷺ tells him he has spoken the truth. In Muslim's second wording it is Ibn Sayyad who asks. Ibn Kathir mentions both. Neither narration was said about 39:74. Ibn Kathir sets them here beside a verse that calls Paradise a land, and they say what its soil is like.",
+            "bn": "অন্যটি মুসলিমের (২৯২৮) ছোট এক কথোপকথন, আবু সাঈদ (রাঃ) থেকে। তাঁর প্রথম বর্ণনায় নবী ﷺ ইবন সায়িদকে জান্নাতের মাটি কেমন জিজ্ঞেস করেন। সে বলে, \"তা মিহি সাদা মেশকের মতো\" (আমাদের অনুবাদ), আর নবী ﷺ জানান, সে সত্য বলেছে। মুসলিমের দ্বিতীয় বর্ণনায় প্রশ্নটা করে ইবন সাইয়াদ। ইবন কাসীর দুটিই উল্লেখ করেন। কোনোটিই ৩৯:৭৪ আয়াত নিয়ে বলা নয়। যে আয়াত জান্নাতকে যমীন বলে, ইবন কাসীর তার পাশে এগুলো রাখেন। সেই যমীনের মাটি কেমন, এগুলো তা জানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A House, and Room to Roam",
+          "bn": "নিজের ঘর, ঘোরার স্বাধীনতা"
+        },
+        "p": [
+          {
+            "en": "Natabawwa'u mina l-jannati haythu nasha': we settle in Paradise wherever we will. At-Tabari: we take a house from the Garden and live in it where we love and desire. As-Suddi, al-Baghawi and al-Muyassar use the plain verb nanzil, we come down and stay. Ibn Kathir: wherever we wish, there we settle. As-Sa'di goes beyond the address. We stay in any place we want, and take from it any delight we want; nothing we desire is kept from us.",
+            "bn": "নাতাবাওয়াউ মিনাল জান্নাতি হাইসু নাশা: জান্নাতের যেখানে ইচ্ছা আমরা থাকি। তাবারী বলেন, জান্নাতে আমরা ঘর নিই, আর যেখানে ভালো লাগে, মন চায়, সেখানে বাস করি। সুদ্দী, বাগাভী ও মুয়াসসার নেন সহজ শব্দ নানযিল, অর্থাৎ আমরা গিয়ে উঠি। ইবন কাসীরের কথায়, যেখানে চাই সেখানেই আমরা থাকি। সা'দী শুধু ঠিকানায় থামেন না। যে জায়গা চাই সেখানে থাকি, যে নিয়ামত চাই তা-ই নিই। আমরা চাই এমন কিছুই আমাদের জন্য বারণ নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an hears freedom of movement as well: besides their own special dwellings, the people of Paradise will be allowed to visit others there and go about in it for pleasure. It connects this with 4:69 and with a report about someone who feared being parted from the Prophet ﷺ in Paradise, and concludes that believers will be able to visit its higher stations. The report is only mentioned here; the reflection on 4:69 and 4:70 speaks of that fear. One reading thinks of the home, the other of the visits.",
+            "bn": "মাআরিফুল কুরআন এখানে চলাফেরার স্বাধীনতাও দেখে। নিজেদের বিশেষ ঘর তো থাকবেই, তার বাইরেও জান্নাতিরা অন্যদের কাছে বেড়াতে যেতে পারবেন, আনন্দে ঘুরতে পারবেন। কথাটা সেখানে জোড়া হয়েছে ৪:৬৯ আয়াতের সঙ্গে, আর এমন একজনের বর্ণনার সঙ্গে, যাঁর ভয় ছিল জান্নাতে তিনি নবী ﷺ-এর কাছ থেকে দূরে পড়ে যাবেন। সিদ্ধান্ত টানা হয়েছে, মুমিনেরা উঁচু স্তরগুলোতেও যেতে পারবেন। বর্ণনাটি এখানে কেবল উল্লেখ করা হলো, সেই ভয়ের কথা আছে ৪:৬৯ ও ৪:৭০ আয়াতের আলোচনায়। এক ব্যাখ্যার চোখ ঘরের দিকে, অন্যটির চোখ বেড়ানোর দিকে।"
+          },
+          {
+            "en": "The same phrase is used of Yusuf (AS) in 12:56, settling in Egypt wherever he willed after years in which others had decided where he slept. That was a mercy inside this world. In this surah, 39:34 promises the doers of good whatever they will with their Lord. Read beside those two verses, and this is a reader's note, our sentence sounds like a wish that has met no fence. Today our will meets many: rent, borders, illness, and the rights of other people, which a believer respects.",
+            "bn": "১২:৫৬ আয়াতে ইউসুফ (আঃ)-এর বেলায়ও এই কথাই এসেছে। বহু বছর তিনি কোথায় থাকবেন তা ঠিক করেছে অন্যরা, তারপর মিসরে তিনি থাকতে পারলেন যেখানে ইচ্ছা। সেটি ছিল দুনিয়ার ভেতরের এক রহমত। আর এ সূরারই ৩৯:৩৪ আয়াতে নেককারদের জন্য ওয়াদা আছে, রবের কাছে তাঁরা যা চাইবেন তা-ই পাবেন। দুটি আয়াত পাশে রেখে পড়লে, আর এ কেবল পাঠকের কথা, মনে হয় এখানে ইচ্ছার সামনে কোনো বেড়া নেই। আজ আমাদের ইচ্ছা বেড়ায় ঠেকে বারবার: ভাড়া, সীমান্ত, অসুখ, আর অন্যের হক, যা মুমিন মেনে চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Theirs, or the Lord's Reply?",
+          "bn": "শেষ কথাটা কার মুখে"
+        },
+        "p": [
+          {
+            "en": "Fa-ni'ma ajru l-'amilin: how excellent is the reward of the workers. Who says it? Al-Qurtubi passes on two answers, each introduced by it is said, and does not choose. It may be the end of their own speech: how excellent a reward this is. Or it may be Allah's word: how excellent is the reward of those who do good, this that I have given them. Nothing in the wording of the verse marks a change of speaker, so both can be heard.",
+            "bn": "ফানি'মা আজরুল আমিলীন: আমলকারীদের প্রতিদান কতই না চমৎকার। কথাটা কার? কুরতুবী দুটি জবাব আনেন, দুটিই 'বলা হয়েছে' বলে, কোনোটি বেছে নেন না। এটি জান্নাতিদের কথার শেষ অংশ হতে পারে: কী চমৎকার এই সওয়াব! আবার আল্লাহর কথাও হতে পারে: নেককারদের এই সওয়াব কতই না চমৎকার, যা আমি তাদের দিলাম। বক্তা যে বদলে গেছে, আয়াতের শব্দে এমন কোনো চিহ্ন নেই। তাই দুভাবেই শোনা যায়।"
+          },
+          {
+            "en": "Others lean without arguing. Ibn Kathir's paraphrase keeps the words in the believers' mouths: how excellent a wage is ours for our work. Al-Baghawi writes Allah the Exalted said before the clause, which sits with the second answer. At-Tabari, as-Sa'di and al-Muyassar explain it without naming a speaker. If the believers say it, their thanks is finishing its own sentence. If Allah says it, their praise has been answered by the Lord they praised. Al-Qurtubi leaves both standing, and so does this reflection.",
+            "bn": "অন্যরা তর্কে না গিয়েও একদিকে ঝোঁকেন। ইবন কাসীরের ব্যাখ্যায় কথাটা মুমিনদের মুখেই থাকে: আমাদের আমলের বদলে আমাদের এই প্রতিদান কতই না চমৎকার। বাগাভী বাক্যটির আগে লেখেন, আল্লাহ তাআলা বলেছেন, যা দ্বিতীয় জবাবের সঙ্গে মেলে। তাবারী, সা'দী ও মুয়াসসার অর্থ বলেন, বক্তার নাম বলেন না। মুমিনেরা বলে থাকলে তাঁদের শোকর এখানে নিজের বাক্য শেষ করছে। আর আল্লাহ বলে থাকলে, যাঁর প্রশংসা তাঁরা করলেন, জবাব দিচ্ছেন তিনি নিজেই। কুরতুবী দুটি মতই রেখে দেন, এ আলোচনাও তা-ই করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Short Labour, Lasting Wage",
+          "bn": "অল্প দিনের খাটুনি, চিরদিনের মজুরি"
+        },
+        "p": [
+          {
+            "en": "The workers, for at-Tabari, are those who obeyed Allah and worked for Him in the world; al-Muyassar calls them doers of good who strove in obeying their Lord. As-Sa'di weighs the exchange: they strove for a short time that comes to an end, and by it gained an immense good that stays. The same praise of the workers' wage closes 3:136 and 29:58, and the reflections on 3:136 and 29:59 look at who they are. How work and sheer bounty fit together is the subject at 35:35.",
+            "bn": "তাবারীর কাছে আমলকারী তাঁরা, যাঁরা দুনিয়ায় আল্লাহর আনুগত্য করেছেন, তাঁর জন্য কাজ করেছেন। মুয়াসসার বলেন, তাঁরা নেককার মানুষ, রবের আনুগত্যে যাঁরা খেটেছেন। সা'দী দুই পাল্লা মেপে দেখান: খাটুনি ছিল অল্প সময়ের, যা ফুরিয়ে যায়। তার বদলে মিলল বিরাট কল্যাণ, যা থেকে যায়। আমলকারীদের প্রতিদানের এই প্রশংসা দিয়ে শেষ হয় ৩:১৩৬ ও ২৯:৫৮ আয়াতও। তাঁরা কারা, সে কথা আছে ৩:১৩৬ ও ২৯:৫৯ আয়াতের আলোচনায়। আর আমল ও নিছক অনুগ্রহ কীভাবে একসঙ্গে চলে, তার আলোচনা ৩৫:৩৫ আয়াতে।"
+          },
+          {
+            "en": "As-Sa'di ends by looking at the home itself: the abode that truly deserves praise, filled with so much of Allah's mercy and honour that a part of it would gladden the grieving and clear their distress away. None of its people is heard boasting here. They mention His promise, His gift and His permission before the word workers is spoken. That order can be practised now. When something good arrives, praise Him first. When His promise still seems far, keep working, and keep the promises you have made to others.",
+            "bn": "সা'দী শেষে তাকান ঘরটার দিকেই। সত্যিকার প্রশংসার যোগ্য ঘর এটিই। আল্লাহর রহমত ও সম্মানে তা এত ভরা যে তার সামান্য একটু পেলেও দুঃখী মানুষ খুশি হয়ে যায়, মনের কষ্ট কেটে যায়। এ ঘরের কাউকে এখানে বড়াই করতে শোনা যায় না। আমলকারী শব্দটা আসার আগেই তাঁরা বলে নেন আল্লাহর ওয়াদা, তাঁর দান আর তাঁর অনুমতির কথা। এই ক্রম আজই রপ্ত করা যায়। ভালো কিছু এলে আগে তাঁর প্রশংসা করুন। তাঁর ওয়াদা দূরের মনে হলেও কাজ চালিয়ে যান, আর মানুষকে দেওয়া নিজের কথাগুলো রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "39:75": {
     "sections": [
       {

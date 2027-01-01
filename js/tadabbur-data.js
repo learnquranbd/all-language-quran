@@ -75643,6 +75643,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being without equal is still being created. Thank the One who made your strength, spend it as He likes, and do not let wonder at the mighty replace learning from their end.",
     "lessonBn": "যার জুড়ি নেই, সেও সৃষ্টিই। আপনার শক্তি যিনি গড়েছেন তাঁর শোকর করুন, তাঁর পছন্দের পথে তা খরচ করুন। শক্তিমানদের দেখে মুগ্ধ হতে গিয়ে তাদের পরিণতির শিক্ষাটা হারিয়ে ফেলবেন না।"
+  },
+  "39:74": {
+    "reflectionEn": "They are inside. The gates, the greeting and the long road are behind them, and now they speak. They do not begin with what they did, or with how hard it was. They say: praise belongs to Allah, who kept His promise to us. Every clause that follows has Him as the giver: He was true, He made us heirs, we settle wherever we will. Only the last words mention work, and even those call it a wage that is excellent. I am still on the road they have finished. I have His promise, but not yet the sight of it. What would change today if I trusted His word as they now see it? And when good reaches me, whose name do I say first?",
+    "reflectionBn": "তাঁরা এখন ভেতরে। দরজা, সালাম, লম্বা পথ, সব পেছনে ফেলে এবার তাঁরা মুখ খুলছেন। নিজেরা কী করেছেন তা দিয়ে শুরু করেন না, কত কষ্ট হয়েছে তা-ও বলেন না। বলেন: সব প্রশংসা আল্লাহর, যিনি আমাদের দেওয়া কথা রেখেছেন। এরপর যা আসে, সবখানে দাতা তিনিই। তিনি কথা রেখেছেন, তিনি উত্তরাধিকারী করেছেন, তাই যেখানে ইচ্ছা আমরা থাকি। কাজের কথা আসে একেবারে শেষে, তা-ও চমৎকার এক প্রতিদানের নামে। যে পথ তাঁরা শেষ করেছেন, আমি এখনো সেই পথে। তাঁর ওয়াদা আমার কাছে আছে, চোখের দেখাটা বাকি। তাঁরা চোখে দেখে যতটা নিশ্চিত, তাঁর কথার উপর আমার ভরসা যদি ততটাই পাকা হতো, আমার আজকের দিনটা কতটা বদলে যেত? আর ভালো কিছু পেলে আমি সবার আগে কার নাম নিই?",
+    "pointsEn": [
+      "When something I prayed for finally arrives, is praise the first thing I say, or does it come after I have told everyone how I managed it?",
+      "Which promise of Allah do I find hardest to live by while I cannot yet see it?",
+      "Whom have I given my word to, and is there a promise I could keep this week?",
+      "Am I holding anything, land, money or credit, that belongs to someone else and should go back before that Day?",
+      "What small, steady work for Allah would I be glad to have done when the wage is seen?"
+    ],
+    "pointsBn": [
+      "যা চেয়ে দোয়া করেছি তা যখন হাতে আসে, আমার প্রথম কথা কি আল্লাহর প্রশংসা? নাকি আগে সবাইকে শোনাই আমি কীভাবে তা পেলাম?",
+      "আল্লাহর কোন ওয়াদাটা চোখে না দেখে তার উপর ভর করে চলা আমার কাছে সবচেয়ে কঠিন লাগে?",
+      "আমি কাকে কথা দিয়ে রেখেছি? এই সপ্তাহেই রাখা যায়, এমন কোনো কথা কি বাকি আছে?",
+      "জমি, টাকা বা কৃতিত্ব, অন্যের কোনো হক কি আমার হাতে রয়ে গেছে, যা সেই দিনের আগেই ফিরিয়ে দেওয়া দরকার?",
+      "আল্লাহর জন্য ছোট কিন্তু নিয়মিত কোন আমলটা করলে প্রতিদান দেখার দিন আমি খুশি হব?"
+    ],
+    "lessonEn": "Live by Allah's promise before you can see it: work for Him in the short time you have, keep your own word, and let praise be your first response to every good.",
+    "lessonBn": "চোখে দেখার আগেই আল্লাহর ওয়াদার উপর ভরসা করে চলুন: হাতে থাকা অল্প সময়টুকু তাঁর জন্য কাজে লাগান, নিজের দেওয়া কথা রাখুন, আর যেকোনো ভালো পেলে সবার আগে তাঁর প্রশংসা করুন।"
   }
 };
 
