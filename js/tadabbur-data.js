@@ -76421,6 +76421,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When relief comes, keep calling on the One you called in hardship: name the gift as His, thank Him for it, and give no one else His place.",
     "lessonBn": "স্বস্তি এলে তাঁকেই ডাকতে থাকুন, যাঁকে কষ্টের দিনে ডেকেছিলেন। নিয়ামতটি যে তাঁরই দেওয়া তা স্বীকার করুন, শোকর করুন, আর তাঁর জায়গায় কাউকে বসাবেন না।"
+  },
+  "6:140": {
+    "reflectionEn": "Two wrongs stand side by side in one sentence: they killed their children, and they forbade what Allah had given them. They had their reasons, and the verse calls the first folly and the second a lie. Some of them feared poverty, yet they shut away good food and useful animals under rules Allah never made. Fear and false strictness cost them the very gifts they had been handed. The verse speaks of what some people did long ago. It accuses no grieving parent and no living people. It asks me something quieter. What has Allah placed in my hands, a child, a meal, an ordinary day, that I have treated as a threat, or fenced off with a rule of my own?",
+    "reflectionBn": "এক বাক্যে পাশাপাশি দুটি অন্যায়: তারা নিজেদের সন্তানকে হত্যা করেছে, আর আল্লাহ যা দিয়েছিলেন তা হারাম করে নিয়েছে। কারণ তাদেরও ছিল। আয়াত প্রথমটির নাম দিয়েছে নির্বুদ্ধিতা, দ্বিতীয়টির নাম মিথ্যা। তাদের কেউ কেউ অভাবকে ভয় পেত, অথচ ভালো খাবার আর কাজের পশু আটকে রাখত এমন নিয়মে, যা আল্লাহ দেননি। ভয় আর বানানো কড়াকড়ি তাদের হাত থেকে সেই নিয়ামতগুলোই কেড়ে নিল, যা তাদের দেওয়া হয়েছিল। আয়াতটি বহু আগের কিছু মানুষের কাজের কথা বলছে। কোনো শোকার্ত মা-বাবাকে এটি দোষ দেয় না, আজকের কোনো জাতিকেও না। আমাকে এটি আরও নিচু গলায় একটা প্রশ্ন করে। আল্লাহ আমার হাতে যা দিয়েছেন, একটি সন্তান, এক বেলার খাবার, সাদামাটা একটা দিন, তার কোনটিকে আমি বিপদ ভেবেছি, কিংবা নিজের বানানো নিয়মে ঘিরে রেখেছি?",
+    "pointsEn": [
+      "Which gift in my life do I keep describing as a burden, and who hears me say it?",
+      "What am I so afraid of losing that the fear itself has begun to cost me something?",
+      "Is there a good thing I avoid as though Allah forbade it, when the rule is really mine?",
+      "Who in my home is weaker than I am, and would pay first if I decided something in panic?",
+      "Before a hard decision, whom do I ask, so that I am not acting without knowledge?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন নিয়ামতকে আমি বারবার বোঝা বলে যাচ্ছি, আর কথাটা কার কানে যাচ্ছে?",
+      "কী হারানোর ভয় আমাকে এতটা পেয়ে বসেছে যে ভয়টাই এখন আমার কাছ থেকে কিছু কেড়ে নিচ্ছে?",
+      "এমন কোনো ভালো জিনিস কি আছে, যা আমি আল্লাহর নিষেধ ভেবে এড়িয়ে চলি, অথচ নিয়মটা আসলে আমার নিজের?",
+      "আমার ঘরে আমার চেয়ে দুর্বল কে, ঘাবড়ে গিয়ে কিছু ঠিক করলে যাকে সবার আগে দাম দিতে হবে?",
+      "কঠিন সিদ্ধান্তের আগে আমি কাকে জিজ্ঞেস করি, যাতে না জেনে কিছু করে না বসি?"
+    ],
+    "lessonEn": "Do not let fear or a rule of your own making turn Allah's gifts into losses: protect those who depend on you, and accept with thanks what He has made lawful.",
+    "lessonBn": "ভয় কিংবা নিজের বানানো নিয়মের কারণে আল্লাহর নিয়ামতকে ক্ষতিতে বদলে ফেলবেন না। যারা আপনার উপর নির্ভর করে তাদের আগলে রাখুন, আর তিনি যা হালাল করেছেন তা শুকরিয়ার সঙ্গে গ্রহণ করুন।"
   }
 };
 

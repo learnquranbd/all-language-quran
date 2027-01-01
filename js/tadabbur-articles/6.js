@@ -14475,6 +14475,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:140": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Wrongs, One Verdict",
+          "bn": "দুই অন্যায়, এক রায়"
+        },
+        "p": [
+          {
+            "en": "Since 6:136 the surah has been listing what the idolaters of Arabia did: the harvest divided, the children killed, the cattle fenced off, the contents of the belly kept for men. This verse stops listing and sums up. Qad khasira: lost indeed are those who killed their children in folly, without knowledge, and forbade what Allah had provided for them, inventing a lie against Allah. At-Tabari says it came down about the people described from 6:136 onwards, who set animals apart and buried daughters alive.",
+            "bn": "৬:১৩৬ থেকে সূরাটি একে একে বলে আসছে আরবের মুশরিকরা কী করত: ফসলের ভাগাভাগি, সন্তান হত্যা, পশুর উপর নিষেধ, পেটের ভেতরের জিনিস শুধু পুরুষের জন্য রাখা। এ আয়াতে তালিকা থামে, আসে সারকথা। কাদ খাসিরা: নিশ্চয়ই ক্ষতিগ্রস্ত হয়েছে তারা, যারা নির্বুদ্ধিতায়, না জেনে নিজেদের সন্তানকে হত্যা করেছে, আর আল্লাহ তাদের যে রিজিক দিয়েছিলেন তা হারাম করেছে আল্লাহর নামে মিথ্যা বানিয়ে। তাবারী বলেন, ৬:১৩৬ থেকে যাদের কথা চলছে, যারা পশু আলাদা করে ছেড়ে রাখত আর মেয়েদের জীবন্ত কবর দিত, আয়াতটি তাদের সম্পর্কেই নাযিল হয়েছে।"
+          },
+          {
+            "en": "Two acts of very different weight share the sentence. The first takes a life, and the reflection on 6:137 tells how it was made to look good. The second takes food and animals out of use, as the reflections on 6:138 and 6:139 describe. The verse gives each its own description, folly without knowledge for the killing, a lie against Allah for the forbidding, and then closes over both: they have gone astray and were not guided. Two verses later, in 6:142, comes the opposite instruction: eat of what Allah has provided for you.",
+            "bn": "ওজনে একেবারে আলাদা দুটি কাজ এক বাক্যে এসেছে। প্রথমটি প্রাণ কেড়ে নেয়। কাজটাকে কীভাবে সুন্দর করে দেখানো হয়েছিল, তা আছে ৬:১৩৭ আয়াতের আলোচনায়। দ্বিতীয়টি খাবার আর পশুকে অকেজো করে রাখে, যার বিবরণ ৬:১৩৮ ও ৬:১৩৯ আয়াতের আলোচনায়। আয়াত দুটিকে আলাদা পরিচয় দেয়: হত্যার বেলায় না জেনে করা নির্বুদ্ধিতা, হারাম করার বেলায় আল্লাহর নামে মিথ্যা। তারপর দুটির উপর একই সমাপ্তি: তারা পথ হারিয়েছে, তারা হেদায়েতপ্রাপ্ত ছিল না। দুই আয়াত পরে ৬:১৪২-এ আসে ঠিক উল্টো নির্দেশ: আল্লাহ তোমাদের যে রিজিক দিয়েছেন তা থেকে খাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly They Lost",
+          "bn": "ঠিক কী হারাল তারা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains khasira as halaka, they have perished, and al-Muyassar puts the two words together: lost and perished. The same opening, qad khasira alladhina, stands in 6:31 and 10:45, where the losers are those who denied the meeting with Allah, and 10:45 also ends with the words that end this verse, and they were not guided. The reflection on 6:31 follows the word into the language of trade.",
+            "bn": "তাবারী খাসিরার অর্থ করেন হালাকা, তারা ধ্বংস হয়েছে। মুয়াসসার দুটি শব্দই পাশাপাশি রাখে: ক্ষতিগ্রস্ত হয়েছে ও ধ্বংস হয়েছে। কাদ খাসিরাল্লাযীনা, এই একই সূচনা আছে ৬:৩১ ও ১০:৪৫ আয়াতে। সেখানে ক্ষতিগ্রস্ত তারা, যারা আল্লাহর সঙ্গে সাক্ষাৎকে অস্বীকার করেছে। ১০:৪৫-এর শেষটাও এ আয়াতের শেষের মতোই: তারা হেদায়েতপ্রাপ্ত ছিল না। শব্দটির সঙ্গে বেচাকেনার যে যোগ, তা আছে ৬:৩১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir divides the loss between two worlds. Here they lost their children by killing them, and they made their own wealth narrow by forbidding things they had thought up themselves. In the Hereafter they come to the worst of dwellings, because they lied about Allah. He cites 10:69 and 10:70: those who invent a lie against Allah will not succeed; a brief enjoyment in this world, then to Him is their return.",
+            "bn": "ইবন কাসীর ক্ষতিটাকে দুই জগতে ভাগ করেন। দুনিয়ায় তারা সন্তানকে হত্যা করে সন্তান হারিয়েছে, আর নিজেদের মনগড়া নিষেধে নিজেদেরই সম্পদকে সংকীর্ণ করে ফেলেছে। আখিরাতে তাদের ঠিকানা সবচেয়ে মন্দ জায়গা, কারণ তারা আল্লাহর নামে মিথ্যা বলেছে। তিনি আনেন ১০:৬৯ ও ১০:৭০: যারা আল্লাহর নামে মিথ্যা বানায় তারা সফল হবে না। দুনিয়ায় সামান্য ভোগ, তারপর তাঁর কাছেই ফেরা।"
+          },
+          {
+            "en": "As-Sa'di counts three losses: their religion, their children and their minds. After sound reason, he says, their description became ruinous folly and straying. The child stands in the middle of his list, between faith and reason. Read this way, the word loss says something about the child as well. Nobody is told that he has lost a thing without worth. People who had counted a daughter as a burden are told by Allah that in killing her they lost her.",
+            "bn": "সা'দী তিনটি ক্ষতির হিসাব দেন: তাদের দ্বীন, তাদের সন্তান, তাদের বিবেকবুদ্ধি। তিনি বলেন, স্থির বুদ্ধির পর তাদের পরিচয় হয়ে দাঁড়াল সর্বনাশা নির্বুদ্ধিতা আর পথভ্রষ্টতা। তাঁর তালিকায় সন্তান আছে মাঝখানে, ঈমান আর বুদ্ধির মধ্যে। এভাবে পড়লে ক্ষতি শব্দটা সন্তানের মূল্যের কথাও বলে। যার দাম নেই, তা হারালে কেউ ক্ষতিগ্রস্ত হয় না। মেয়েকে যারা বোঝা গুনেছিল, আল্লাহ তাদের জানিয়ে দিচ্ছেন, তাকে হত্যা করে তারা আসলে তাকে হারিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Folly That Had Its Reasons",
+          "bn": "যে নির্বুদ্ধিতার অজুহাত ছিল"
+        },
+        "p": [
+          {
+            "en": "Safahan, in folly. Al-Baghawi explains it simply as ignorance. At-Tabari spells it out: they did this ignorant of what was for them and what was against them, with deficient reason and weak judgement, and with little grasp of the harm that comes soon and the punishment that comes later. By our count this noun, safah, occurs nowhere else in the Qur'an.",
+            "bn": "সাফাহান, নির্বুদ্ধিতায়। বাগাভী সোজা কথায় বলেন, অজ্ঞতা। তাবারী কথাটা খুলে দেন: তারা এ কাজ করেছে নিজেদের লাভ-ক্ষতি না বুঝে, বুদ্ধির ঘাটতি আর দুর্বল বিবেচনা নিয়ে। এর যে ক্ষতি এখনই আসে আর যে শাস্তি পরে আসে, সে বোধও তাদের ছিল সামান্য। আমাদের গণনায় সাফাহ বিশেষ্যটি কুরআনে আর কোথাও নেই।"
+          },
+          {
+            "en": "Bi-ghayri 'ilm, without knowledge. They would hardly have agreed, for they had reasons to offer: want, captivity, honour. A fear repeated often enough can feel like knowledge. The surah does not accept it as such. In 6:143 they are told, inform me with knowledge, and in 6:144 the phrase of this verse returns for whoever invents a lie against Allah to lead people astray without knowledge. What they lacked was not a motive. They had nothing from Allah to show for what they did.",
+            "bn": "বিগাইরি ইলম, না জেনে। তারা নিজেরা হয়তো কথাটা মানত না। কারণ দেখানোর মতো অনেক কিছুই তাদের ছিল: অভাব, বন্দিত্ব, সম্মান। বারবার বলা ভয়কে একসময় জ্ঞান বলেই মনে হয়। সূরাটি তা মেনে নেয় না। ৬:১৪৩-এ তাদের বলা হয়, জ্ঞানের ভিত্তিতে আমাকে জানাও। আর ৬:১৪৪-এ এ আয়াতের কথাটিই ফিরে আসে তার বেলায়, যে না জেনে মানুষকে পথভ্রষ্ট করতে আল্লাহর নামে মিথ্যা বানায়। তাদের উদ্দেশ্যের অভাব ছিল না। অভাব ছিল আল্লাহর কাছ থেকে আসা কোনো প্রমাণের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some Tribes, Not All",
+          "bn": "কিছু গোত্র, সবাই নয়"
+        },
+        "p": [
+          {
+            "en": "'Ikrimah, in at-Tabari, says the words came down about those of Rabi'a and Mudar who buried their daughters. In his account a man would set his wife a condition, that she keep a girl alive and bury another. When the time came he would leave, telling her she would be to him like his mother's back if he returned and it had not been done. The rest of the account is left aside here. It shows a mother acting under a threat made in her own home.",
+            "bn": "তাবারীতে ইকরিমা বলেন, কথাটি নাযিল হয়েছে রাবীআ ও মুদার গোত্রের তাদের সম্পর্কে, যারা মেয়েদের জীবন্ত কবর দিত। তাঁর বর্ণনায়, স্বামী স্ত্রীকে শর্ত দিত, এক মেয়েকে বাঁচিয়ে রাখবে, আরেকজনকে কবর দেবে। সময় এলে সে বেরিয়ে যেত এই বলে: ফিরে এসে যদি দেখি কাজটা হয়নি, তবে তুমি আমার কাছে আমার মায়ের পিঠের মতো। বর্ণনার বাকিটুকু এখানে আনা হলো না। এতে দেখা যায়, মা কাজটা করছেন নিজের ঘরেই দেওয়া এক হুমকির নিচে।"
+          },
+          {
+            "en": "Al-Baghawi widens the list and also limits it. The verse came down about Rabi'a, Mudar and some other Arabs, who buried girls alive for fear of captivity and poverty, and Banu Kinanah did not do that. Qatadah, in at-Tabari, names the same two fears and calls it the doing of the people of Jahiliyya. So the list is not of all Arabs, and a tribe that kept clear of it is named. Al-Baghawi also notes that Ibn 'Amir and the reciter Ibn Kathir read the verb as qattalu, doubled, which expresses a large number.",
+            "bn": "বাগাভী তালিকাটা বাড়ান, আবার সীমাও টেনে দেন। তাঁর কথায়, আয়াতটি নাযিল হয়েছে রাবীআ, মুদার ও আরও কিছু আরবের সম্পর্কে, যারা বন্দিত্ব ও দারিদ্র্যের ভয়ে মেয়েদের জীবন্ত কবর দিত। আর বনু কিনানা এ কাজ করত না। তাবারীতে কাতাদাও এ দুটি ভয়ের কথাই বলেন, আর একে বলেন জাহিলিয়াতের লোকদের কাজ। তালিকাটা তাই সব আরবের নয়, আর যে গোত্র এ থেকে দূরে ছিল তার নামও আছে। বাগাভী আরও জানান, ইবন আমির ও কারী ইবন কাসীর ক্রিয়াটি পড়েছেন কাত্তালূ, তাশদীদ দিয়ে, যা সংখ্যার আধিক্য বোঝায়।"
+          },
+          {
+            "en": "On the motive the two differ. Al-Baghawi gives Rabi'a and Mudar fear. Al-Qurtubi separates those who killed for fear of want from those who did it in folly, with no argument at all, and it is among the second that he puts Rabi'a and Mudar, who killed daughters out of hamiyya, fierce pride. Others, he says, called the angels daughters of Allah and sent their girls to join them. He adds, with no more than 'it is narrated', a report of a Companion's grief over his own past. He names no collector or grading, so only its subject is mentioned.",
+            "bn": "কারণ নিয়ে দুজনের কথা মেলে না। বাগাভীর মতে রাবীআ ও মুদার এটা করত ভয়ে। কুরতুবী দুই দলকে আলাদা করেন: একদল হত্যা করত অভাবের ভয়ে, আরেক দল নিছক নির্বুদ্ধিতায়, কোনো যুক্তি ছাড়াই। রাবীআ ও মুদারকে তিনি রাখেন দ্বিতীয় দলে, যারা মেয়েদের হত্যা করত হামিয়্যার কারণে, অর্থাৎ উগ্র অহংকারে। তিনি বলেন, কেউ কেউ ফেরেশতাদের আল্লাহর মেয়ে বলত, আর নিজেদের মেয়েদের তাদের সঙ্গে মিলিয়ে দিত। এরপর শুধু 'বর্ণিত আছে' বলে তিনি এক সাহাবীর নিজের অতীত নিয়ে দুঃখের একটি বর্ণনা আনেন। সংকলক বা মান কিছুই বলেননি, তাই এখানে শুধু বিষয়টুকু বলা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Afraid of Want, Careless With Plenty",
+          "bn": "অভাবের ভয়, প্রাচুর্যে হেলা"
+        },
+        "p": [
+          {
+            "en": "Why does one verse hold a child and a herd together? Al-Qurtubi finds the answer in how badly the two acts fit each other. They killed their children in folly, for fear of destitution, and they barred themselves from their own property without fearing destitution at all. This, he says, lays bare the contradiction in their thinking. The same household that had no room for another mouth had camels to spare for a rule.",
+            "bn": "একই আয়াতে শিশু আর পশুপাল একসঙ্গে কেন? কুরতুবী উত্তর খুঁজে পান দুই কাজের অমিলের মধ্যে। তারা নির্বুদ্ধিতায় সন্তান হত্যা করেছে অভাবের ভয়ে, অথচ নিজেদের সম্পদ নিজেদের উপরই বন্ধ করে রেখেছে, তখন অভাবের ভয় হয়নি। তিনি বলেন, এতেই তাদের চিন্তার স্ববিরোধ ধরা পড়ে। যে ঘরে আরেকটা মুখের জায়গা হয় না, সে ঘরেই বানানো নিয়মের জন্য উট ছেড়ে রাখার সামর্থ্য আছে।"
+          },
+          {
+            "en": "What they forbade, al-Baghawi says, was the bahirah, the sa'ibah, the wasilah and the ham, the animals named in 5:103. Qatadah lists the same four and calls it the devils' high-handed rule over their wealth. As-Sa'di looks at what was being refused. Allah had made these things a mercy for them and sent them as provision, and they turned back their Lord's generosity. They did not stop there, he says; they described it as forbidden, when it was among the most lawful of lawful things.",
+            "bn": "কী হারাম করেছিল তারা? বাগাভী বলেন, বাহীরা, সাইবা, ওয়াসীলা ও হাম, ৫:১০৩ আয়াতে যে পশুগুলোর নাম আছে। কাতাদাও এ চারটির কথাই বলেন, আর একে বলেন তাদের সম্পদের উপর শয়তানদের জবরদস্তি। সা'দী তাকান কী ফিরিয়ে দেওয়া হচ্ছিল সেদিকে। আল্লাহ এগুলোকে তাদের জন্য রহমত বানিয়েছিলেন, রিজিক হিসেবে পৌঁছে দিয়েছিলেন, আর তারা রবের সেই দান ফিরিয়ে দিল। এখানেই থামেনি, তিনি বলেন। একে তারা হারাম বলে বেড়াল, অথচ তা ছিল হালালের মধ্যেও সবচেয়ে হালাল।"
+          },
+          {
+            "en": "Iftira'an 'ala Allah, a lie invented against Allah. Al-Baghawi explains where the lie lay: they said that Allah had commanded them to do it. By our count the noun iftira' comes only twice in the Qur'an, in 6:138 and here, both times about forbidding what He had provided. Al-Muyassar draws the rule from it. The lawful is what Allah made lawful, the forbidden is what He forbade, and no one from His creation, a single person or a group, may legislate for His servants what He has not permitted.",
+            "bn": "ইফতিরাআন আলাল্লাহ, আল্লাহর নামে বানানো মিথ্যা। মিথ্যাটা কোথায়, বাগাভী তা বলে দেন: তারা বলত, আল্লাহই তাদের এ হুকুম দিয়েছেন। আমাদের গণনায় ইফতিরা বিশেষ্যটি কুরআনে এসেছে মাত্র দুবার, ৬:১৩৮ আয়াতে আর এখানে। দুবারই কথা হচ্ছে তাঁর দেওয়া রিজিক হারাম করা নিয়ে। মুয়াসসার এখান থেকে মূলনীতি টানে। হালাল তা-ই যা আল্লাহ হালাল করেছেন, হারাম তা-ই যা তিনি হারাম করেছেন। তাঁর অনুমতি নেই এমন বিধান তাঁর বান্দাদের জন্য তৈরি করার অধিকার সৃষ্টির কারও নেই, একজনেরও না, দলেরও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Astray Before, or Astray Thereby",
+          "bn": "আগেই পথহারা, নাকি এ কাজে"
+        },
+        "p": [
+          {
+            "en": "Qad dallu: they have gone astray. At-Tabari takes it of these very deeds. In doing this they left the clear road of truth and turned off the level path. Of wa-ma kanu muhtadin he says that those who did it were not upon guidance or uprightness in what they had been doing before, nor were they guided to what was right in it. He then reports another reading from Abu Razin, in a few words: they had gone astray before that.",
+            "bn": "কাদ দাল্লূ: তারা পথ হারিয়েছে। তাবারী কথাটা এ কাজগুলোর বেলাতেই ধরেন। এসব করে তারা সত্যের স্পষ্ট রাস্তা ছেড়েছে, সোজা পথ থেকে সরে গেছে। ওয়া মা কানূ মুহতাদীন সম্পর্কে তিনি বলেন, এ কাজ যারা করেছে, আগে থেকে তারা যা করে আসছিল তাতে তারা হেদায়েত বা সরলতার উপর ছিল না, সঠিকটার দিশাও পায়নি। এরপর তিনি আবু রাযীনের আরেকটি মত আনেন, খুব ছোট: তারা এর আগেই পথ হারিয়েছিল।"
+          },
+          {
+            "en": "At-Tabari explains what Abu Razin meant: they had strayed in other matters before they ever killed a child or forbade a gift. He sets the view down without arguing against it. On the first reading the deeds are the straying. On the second they are what an older straying led to. If Abu Razin is right, the verse also carries a warning about small departures, since the gravest wrong in it was not the first.",
+            "bn": "আবু রাযীন কী বোঝাতে চেয়েছেন, তাবারী তা খুলে দেন: সন্তান হত্যা আর রিজিক হারাম করার আগেই তারা অন্য নানা বিষয়ে পথ হারিয়েছিল। মতটির বিরুদ্ধে তিনি কোনো যুক্তি দেন না। প্রথম ব্যাখ্যায় কাজগুলোই পথ হারানো। দ্বিতীয় ব্যাখ্যায় এগুলো পুরোনো এক পথ হারানোর ফল। আবু রাযীনের কথা ধরলে আয়াতে ছোট ছোট বিচ্যুতি নিয়েও সতর্কতা আছে, কারণ এখানকার সবচেয়ে বড় অন্যায়টা তাদের প্রথম অন্যায় ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Allah Did Forbid",
+          "bn": "আল্লাহ যা সত্যিই হারাম করেছেন"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas (RA) pointed people to this part of al-An'am, past its hundred and thirtieth verse, if they wished to know the ignorance of the Arabs, and he recited this verse. Al-Bukhari records it (3524), and Ibn Kathir says he placed it in the chapter on the virtues of Quraysh. The wording is given in the reflection on 6:1. It is a Companion's remark, not a saying of the Prophet ﷺ, and it describes an age that had passed, not the nature of a people.",
+            "bn": "ইবন আব্বাস (রাঃ) বলেছেন, আরবদের অজ্ঞতা কেমন ছিল জানতে চাইলে সূরা আনআমের একশ ত্রিশ আয়াতের পরের অংশ পড়তে, আর তিনি এ আয়াতটিই তিলাওয়াত করেছেন। বুখারী এটি এনেছেন (৩৫২৪)। ইবন কাসীর জানান, তিনি এটি রেখেছেন কুরাইশের মর্যাদার অধ্যায়ে। পুরো কথাটি আছে ৬:১ আয়াতের আলোচনায়। এটি একজন সাহাবীর মন্তব্য, নবী ﷺ-এর হাদীস নয়। আর এতে আছে পেরিয়ে আসা এক যুগের বর্ণনা, কোনো জাতির স্বভাবের নয়।"
+          },
+          {
+            "en": "None of the commentaries read here ties a sound saying of the Prophet ﷺ to this verse. A general one, not attached to it, speaks to both of its halves. Al-Bukhari records (5975) from al-Mughirah (RA): The Prophet (ﷺ) said, \"Allah has forbidden you ( 1 ) to be undutiful to your mothers (2) to withhold (what you should give) or (3) demand (what you do not deserve), and (4) to bury your daughters alive. And Allah has disliked that (A) you talk too much about others ( B), ask too many questions (in religion), or (C) waste your property.\"",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটি নবী ﷺ-এর কোনো সহীহ হাদীসকে এ আয়াতের সঙ্গে জোড়েনি। একটি সাধারণ হাদীস আছে, এ আয়াতের সঙ্গে যুক্ত নয়, তবু আয়াতের দুই অংশেরই কথা তাতে আছে। বুখারী (৫৯৭৫) মুগীরা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: 'আল্লাহ তোমাদের উপর হারাম করেছেন (১) মায়েদের অবাধ্য হওয়া, (২) যা দেওয়ার তা আটকে রাখা, (৩) যা পাওনা নয় তা চাওয়া, আর (৪) মেয়েদের জীবন্ত কবর দেওয়া। আর তিনি তোমাদের জন্য অপছন্দ করেছেন শোনা কথা বলে বেড়ানো, বেশি বেশি প্রশ্ন করা আর সম্পদ নষ্ট করা' (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Set beside the verse, the contrast is plain. They had allowed the killing and forbidden the gift. Here Allah forbids the killing, and what He dislikes is that property go to waste. The hadith also names mothers and daughters in one list. In 'Ikrimah's account a mother was threatened so that a daughter would be buried; in these words both are protected by the same command.",
+            "bn": "আয়াতের পাশে রাখলে তফাতটা পরিষ্কার দেখা যায়। তারা হত্যাকে চলতে দিয়েছিল, আর নিয়ামতকে করেছিল হারাম। এখানে আল্লাহ হারাম করছেন হত্যাকে, আর অপছন্দ করছেন সম্পদের অপচয়। হাদীসটি মা আর মেয়ের কথা একই তালিকায় আনে। ইকরিমার বর্ণনায় মাকে হুমকি দেওয়া হতো মেয়েকে কবর দেওয়ার জন্য। আর এ কথায় একই হুকুম দুজনকেই আগলে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Past Nobody Inherits",
+          "bn": "যে অতীতের দায় কারও নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what some idolaters of Arabia did before Islam. It licenses nothing against any living person or community, and it is no ground for contempt towards Arabs or towards the descendants of any tribe named above. Nor does it shut the door on a person with a terrible past. In 25:68 the taking of a life is named among the gravest sins, and 25:70 makes an exception for whoever repents, believes and does good.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ইসলামের আগে আরবের কিছু মুশরিক কী করত তার বর্ণনা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। আরবদের, কিংবা উপরে যেসব গোত্রের নাম এসেছে তাদের বংশধরদের ছোট করার ভিত্তিও এটি নয়। যার অতীত ভয়াবহ, তার জন্যও আয়াতটি দরজা বন্ধ করে না। ২৫:৬৮ আয়াতে প্রাণ হরণ এসেছে বড় বড় গুনাহের মধ্যে, আর ২৫:৭০ আলাদা করে রাখে তাকে, যে তওবা করে, ঈমান আনে ও নেক আমল করে।"
+          },
+          {
+            "en": "If your child died through illness, through an accident or before birth, this verse is not about you. Its loss is the loss of people who chose to kill, and your grief is no sign of it. The reflection on 6:137 carries a narration for parents in that sorrow. The verse also gives no ruling on spacing or planning a family. That is a separate question, to be taken to a trusted scholar and a doctor.",
+            "bn": "আপনার সন্তান যদি অসুখে, দুর্ঘটনায় বা জন্মের আগেই মারা গিয়ে থাকে, এ আয়াত আপনার কথা বলছে না। এখানকার ক্ষতি তাদের, যারা জেনেবুঝে হত্যা করেছে। আপনার শোক সে ক্ষতির চিহ্ন নয়। এমন মা-বাবার জন্য একটি হাদীস আছে ৬:১৩৭ আয়াতের আলোচনায়। পরিবার পরিকল্পনা বা দুই সন্তানের মাঝে বিরতি নিয়েও আয়াতটি কোনো বিধান দেয় না। সেটা আলাদা প্রশ্ন, যা নিয়ে যেতে হয় নির্ভরযোগ্য আলেম আর চিকিৎসকের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gifts I Have Turned Away",
+          "bn": "যে নিয়ামত আমি ফিরিয়ে দিয়েছি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's contradiction is worth looking for at home. I may say there is no money for a relative in need and never notice what my habits cost. Before I name anyone a burden, I can look at what I spend without complaint. And when I am about to act out of fear, I can stop at this verse's phrase, without knowledge, and ask someone who knows.",
+            "bn": "কুরতুবী যে স্ববিরোধ ধরিয়ে দিলেন, তা নিজের ঘরেও খুঁজে দেখার মতো। অভাবী আত্মীয়ের বেলায় বলি হাতে টাকা নেই, অথচ আমার শখ আর অভ্যাসের পেছনে কত যাচ্ছে তা খেয়ালই করি না। কাউকে বোঝা বলার আগে দেখা যায়, কোন খরচগুলো আমি বিনা আপত্তিতে করছি। আর ভয়ের মাথায় কিছু করতে গেলে এ আয়াতের 'না জেনে' কথাটার কাছে থামা যায়, আর যিনি জানেন তাঁকে জিজ্ঞেস করা যায়।"
+          },
+          {
+            "en": "The second half asks about gifts refused. Some people deny themselves rest, good food or lawful joy and feel that Allah must want it so. If He did not say it, the strictness is mine. I may still choose to live simply, as long as I do not put His name on my choice. A prayer in our own words, not a transmitted one: O Allah, let me see Your gifts as gifts. Keep those who depend on me safe from my fear, and keep my tongue from forbidding what You have given.",
+            "bn": "আয়াতের দ্বিতীয় অংশ জিজ্ঞেস করে ফিরিয়ে দেওয়া নিয়ামতের কথা। কেউ কেউ নিজেকে বিশ্রাম, ভালো খাবার বা হালাল আনন্দ থেকে সরিয়ে রাখেন, আর ভাবেন আল্লাহ নিশ্চয়ই এটাই চান। তিনি যদি তা না বলে থাকেন, তবে কড়াকড়িটা আমার নিজের। সাদাসিধে জীবন আমি বেছে নিতেই পারি, শুধু সেই পছন্দের গায়ে তাঁর নাম না লাগালেই হলো। আমাদের নিজের ভাষায় একটি দোয়া, বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, আপনার নিয়ামতকে নিয়ামত বলে চিনতে দিন। যারা আমার উপর নির্ভর করে, আমার ভয় থেকে তাদের নিরাপদ রাখুন। আর আপনি যা দিয়েছেন তা হারাম বলা থেকে আমার জিহ্বাকে বাঁচান।"
+          }
+        ]
+      }
+    ]
+  },
   "6:141": {
     "sections": [
       {
