@@ -5451,6 +5451,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:46": {
+    "sections": [
+      {
+        "h": {
+          "en": "What Set the Three Apart",
+          "bn": "তিনজনকে যা আলাদা করল"
+        },
+        "p": [
+          {
+            "en": "Inna akhlasnahum bi-khalisatin dhikra d-dar: We singled them out by a thing set apart, the remembrance of the Home. In Arabic it is five words. The verse before, 38:45, named Ibrahim, Ishaq and Ya'qub (AS) and praised them as people of hands and of sight. Here there is no new name, only the pronoun them, and the line moves from what they had to what Allah did with them. The verb belongs to Him: it does not say that they made themselves special.",
+            "bn": "ইন্না আখলাসনাহুম বিখালিসাতিন যিকরাদ দার: আমি তাঁদের আলাদা করে নিয়েছি এক বিশেষ জিনিস দিয়ে, তা হলো সেই ঘরের স্মরণ। আরবিতে আয়াতটি পাঁচটি শব্দের। আগের আয়াত ৩৮:৪৫ ইবরাহীম, ইসহাক ও ইয়াকুব (আঃ)-এর নাম নিয়েছে, তাঁদের প্রশংসা করেছে হাত আর দৃষ্টির অধিকারী বলে। এ আয়াতে নতুন কোনো নাম নেই, আছে শুধু 'তাঁদের'। তাঁদের কী ছিল, সেখান থেকে কথা এগোয় আল্লাহ তাঁদের নিয়ে কী করেছেন সেদিকে। কাজটা আল্লাহর। তাঁরা নিজেরা নিজেদের বিশেষ বানিয়েছেন, আয়াত তা বলে না।"
+          },
+          {
+            "en": "The next verse, 38:47, will say that with Allah they are among the chosen, the best. This line stands between the two praises, and what it leaves out is worth noticing. Ibrahim (AS) was thrown into a fire, as 21:68 and 21:69 tell, and Ya'qub (AS) grieved until his eyes turned white, as 12:84 tells. None of that is mentioned here. What the verse names instead is a remembrance.",
+            "bn": "পরের আয়াত ৩৮:৪৭ বলবে, আল্লাহর কাছে তাঁরা বাছাই করা উত্তম বান্দাদের মধ্যে। দুই প্রশংসার মাঝখানে এই একটি লাইন। এতে কী বলা হয়নি, সেটাও খেয়াল করার মতো। ইবরাহীম (আঃ)-কে আগুনে ফেলা হয়েছিল, সে কথা আছে ২১:৬৮ ও ২১:৬৯ আয়াতে। শোকে ইয়াকুব (আঃ)-এর চোখ সাদা হয়ে গিয়েছিল, সে কথা আছে ১২:৮৪ আয়াতে। এখানে এসবের কোনো উল্লেখ নেই। তার বদলে আয়াত নাম নেয় একটি স্মরণের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Root, Sounded Twice",
+          "bn": "একই ধাতু, পরপর দুইবার"
+        },
+        "p": [
+          {
+            "en": "The verb akhlasna and the noun khalisa come from one root, kh-l-s, and the commentators' first move is to put it in plainer words. At-Tabari writes: We singled them out by something special, khassasnahum bi-khassa, the remembrance of the Home. The Muyassar says the same and calls it a great distinction. Al-Baghawi glosses the verb as istafaynahum, We chose them. As-Sa'di describes the khalisa as great, and as an immense distinguishing trait. On this side of the root, the word is about being set apart.",
+            "bn": "আখলাসনা ক্রিয়া আর খালিসা বিশেষ্য, দুটোই এসেছে একই ধাতু খ-ল-স থেকে। মুফাসসিররা প্রথমেই একে সহজ শব্দে বলে দেন। তাবারী লেখেন: আমি তাঁদের বিশেষ এক জিনিস দিয়ে বিশিষ্ট করেছি, খাসসাসনাহুম বিখাসসাহ, আর তা হলো ঘরের স্মরণ। মুয়াসসারও একই কথা বলে, আর একে বলে মহান এক বৈশিষ্ট্য। বাগাভী ক্রিয়াটির অর্থ করেন ইসতাফাইনাহুম, আমি তাঁদের বেছে নিয়েছি। সা'দীর ভাষায় এই খালিসা মহান, বিরাট এক বৈশিষ্ট্য। ধাতুটির এই দিকে আছে আলাদা করে নেওয়ার অর্থ।"
+          },
+          {
+            "en": "The root has another side, purity. Al-Qurtubi takes khalisa in some of his parsings as a verbal noun, standing either for khulus, being unmixed, or for ikhlas, making something unmixed. As-Sa'di brings that sense in as well when he says that sincerity and watchfulness towards Allah were their constant description. The two sides sit easily together, though the joining is this reflection's own: a thing set apart from everything else is also a thing nothing else is mixed into. What exactly was unmixed? Two ways of reciting the verse answer differently.",
+            "bn": "ধাতুটির আরেকটি দিক আছে, খাঁটি হওয়া। কুরতুবী তাঁর কয়েকটি বিশ্লেষণে খালিসাকে ধরেন ক্রিয়ামূল হিসেবে। তখন এর অর্থ হয় খুলূস, মানে নির্ভেজাল থাকা, অথবা ইখলাস, মানে কোনো কিছুকে নির্ভেজাল করা। সা'দীও এই অর্থ টেনে আনেন। তিনি বলেন, ইখলাস আর আল্লাহর প্রতি সজাগ থাকা ছিল তাঁদের সবসময়ের পরিচয়। দুটি দিক সহজেই মেলে, যদিও মেলানোটা এই আলোচনার নিজের: যা সবকিছু থেকে আলাদা করা, তাতে অন্য কিছুর মিশেলও থাকে না। তাহলে নির্ভেজাল ছিল ঠিক কোন জিনিসটা? আয়াতটি পড়ার দুটি ধরন এর দুই রকম জবাব দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With Tanwin, or Joined",
+          "bn": "তানবীনসহ, নাকি জুড়ে পড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records that the readers of Madinah generally recited bi-khalisati dhikra d-dar, joining the first word to the second, while the readers of Iraq generally recited bi-khalisatin, with tanwin. Al-Qurtubi gives names for the joined reading: Nafi', Shayba, Abu Ja'far, and Hisham from Ibn 'Amir. The tanwin, he says, is the reading of the majority and the choice of Abu 'Ubayd and Abu Hatim. At-Tabari refuses to rank them. Both are widespread among the readers of the cities, and whichever a person recites, he is correct.",
+            "bn": "তাবারী জানান, মদীনার কারীরা সাধারণভাবে পড়েছেন বিখালিসাতি যিকরাদ দার, প্রথম শব্দকে দ্বিতীয়টির সঙ্গে জুড়ে। আর ইরাকের কারীরা সাধারণভাবে পড়েছেন বিখালিসাতিন, তানবীনসহ। জুড়ে পড়ার পক্ষে কুরতুবী নাম দেন নাফি', শাইবা, আবু জাফর আর ইবন আমির থেকে হিশামের। তাঁর কথায় তানবীন হলো বেশির ভাগের পাঠ, আবু উবাইদ ও আবু হাতিমও এটিই বেছে নিয়েছেন। তাবারী কোনোটিকে উপরে তোলেন না। দুটি পাঠই বিভিন্ন শহরের কারীদের মধ্যে সুপরিচিত। যে যেটাই পড়ুক, সে ঠিক পড়েছে।"
+          },
+          {
+            "en": "With tanwin, the last two words explain the first. By what special thing? By the remembrance of the Home. Al-Qurtubi calls it a badal, a noun that stands in for the one before it, and al-Baghawi's text gives the meaning as a pure trait, and that trait is the remembrance of the Home. At-Tabari notices that a definite noun is here explaining an indefinite one, and points to the same pattern a few verses on: an evil place of return in 38:55, and then its name, Hell, in 38:56.",
+            "bn": "তানবীনসহ পড়লে শেষের দুই শব্দ প্রথমটিকে খুলে বলে। কোন বিশেষ জিনিস দিয়ে? ঘরের স্মরণ দিয়ে। কুরতুবী একে বলেন বদল, মানে এমন শব্দ যা আগের শব্দটির জায়গায় দাঁড়িয়ে তার পরিচয় দেয়। বাগাভীর কিতাবে অর্থটা আছে এভাবে: এক খাঁটি গুণ দিয়ে, আর সেই গুণ হলো ঘরের স্মরণ। তাবারী লক্ষ করেন, এখানে নির্দিষ্ট একটি শব্দ এসে অনির্দিষ্ট একটি শব্দের পরিচয় দিচ্ছে। একই ধরন তিনি দেখান কয়েক আয়াত পরেই: ৩৮:৫৫ আয়াতে নিকৃষ্ট ফেরার জায়গা, তারপর ৩৮:৫৬ আয়াতে তার নাম, জাহান্নাম।"
+          },
+          {
+            "en": "Joined, the two words are no longer one and the same thing. At-Tabari explains it through 40:35, when that verse is recited as every heart of an arrogant one: the arrogant man is the one who has the heart; he is not the heart. So here the khalisa belongs to the remembrance without being the remembrance itself. It is something pure, or something choice, that goes with the Home and its mention. What that something is, the early voices say differently further down.",
+            "bn": "জুড়ে পড়লে দুটি শব্দ আর একই জিনিস থাকে না। তাবারী সেটা বোঝান ৪০:৩৫ আয়াত দিয়ে, যখন তা পড়া হয় 'প্রত্যেক অহংকারীর অন্তর' অর্থে। সেখানে অহংকারী হলো অন্তরটির মালিক, সে নিজে অন্তর নয়। তেমনি এখানে খালিসা স্মরণের সঙ্গে যুক্ত, কিন্তু নিজে স্মরণ নয়। তা এমন কিছু যা খাঁটি বা সেরা, আর যার সম্পর্ক ঘর ও ঘরের স্মরণের সঙ্গে। সেই কিছুটা কী, প্রথম যুগের আলিমরা তা নানাভাবে বলেছেন। সে কথা আসছে একটু পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Purity From Either Side",
+          "bn": "খাঁটি হওয়ার দুই দিক"
+        },
+        "p": [
+          {
+            "en": "Each of al-Qurtubi's parsings shows the three men a little differently. If the remembrance is the khalisa, the sense is that they were singled out by remembering the Home of the Hereafter, preparing for it, longing for it, and making others long for it. If khalisa is a verbal noun with the remembrance as its doer, the remembrance itself became pure for them. If the remembrance is its object, then they were the ones who made the remembrance pure.",
+            "bn": "কুরতুবী ব্যাকরণের কয়েকটি পথ দেখান। প্রতিটি পথে তিনজনকে একটু অন্যভাবে দেখা যায়। স্মরণটাই যদি খালিসা হয়, তাহলে অর্থ: তাঁদের বিশিষ্ট করা হয়েছে এজন্য যে তাঁরা আখিরাতের ঘরকে স্মরণ করেন, তার জন্য তৈরি হন, তার আকাঙ্ক্ষা রাখেন আর মানুষের মনেও সেই আকাঙ্ক্ষা জাগান। আবার খালিসাকে যদি ক্রিয়ামূল ধরা হয় আর স্মরণকে তার কর্তা, তাহলে স্মরণটা নিজেই তাঁদের জন্য খাঁটি হয়ে গেছে। আর স্মরণকে কর্ম ধরলে দাঁড়ায়, তাঁরাই স্মরণকে খাঁটি করেছেন।"
+          },
+          {
+            "en": "The joined reading, he says, allows the same pair: by their making the remembrance of the Home pure, or by its being pure for them. In the first the servant is at work, keeping the thought of the Hereafter free of whatever would cloud it. In the second the thought reaches him already clear. Al-Qurtubi lists both and does not choose. A reader may notice that the verse's own verb stands over either. Whether they worked at that purity or were handed it, the sentence opens with We.",
+            "bn": "কুরতুবী বলেন, জুড়ে পড়লেও এই দুটি অর্থই চলে: তাঁরা ঘরের স্মরণকে খাঁটি করেছেন, অথবা তা তাঁদের জন্য খাঁটি হয়েছে। প্রথমটিতে বান্দা নিজে খাটছে, আখিরাতের ভাবনাকে ঘোলা করে এমন সবকিছু থেকে তা বাঁচিয়ে রাখছে। দ্বিতীয়টিতে ভাবনাটা তার কাছে আসে আগে থেকেই স্বচ্ছ হয়ে। কুরতুবী দুটোই লিখে রাখেন, কোনোটি বেছে নেন না। পাঠক খেয়াল করতে পারেন, আয়াতের নিজের ক্রিয়াটি দুটোরই উপরে আছে। এই খাঁটিত্ব তাঁদের খেটে পাওয়া হোক বা দান হিসেবে পাওয়া, বাক্যের শুরুতে আছে 'আমি'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Concern Left Inside",
+          "bn": "অন্তরে একটিই চিন্তা"
+        },
+        "p": [
+          {
+            "en": "The first answer looks inward. Mujahid, in at-Tabari, says it was by the remembrance of the Hereafter, so that they have no concern other than it. Ibn Kathir carries him in these words: We made them work for the Hereafter, with no concern besides it. As-Suddi names two things: their remembering the Home of the Hereafter and their working for it. Al-Baghawi reports as-Suddi differently, that they were made pure by fear of the Hereafter. In most of these the remembrance is more than a thought; it is already moving the hands.",
+            "bn": "প্রথম জবাবটা তাকায় ভেতরের দিকে। তাবারীর বর্ণনায় মুজাহিদ বলেন, তা হলো আখিরাতের স্মরণ, ফলে এ ছাড়া তাঁদের আর কোনো চিন্তা নেই। ইবন কাসীর তাঁর কথা আনেন এভাবে: আমি তাঁদের এমন করেছি যে তাঁরা আখিরাতের জন্য কাজ করেন, এ ছাড়া তাঁদের আর কোনো চিন্তা নেই। সুদ্দী দুটি কথা একসঙ্গে বলেন: আখিরাতের ঘরকে তাঁদের স্মরণ করা, আর তার জন্য তাঁদের কাজ করা। বাগাভী সুদ্দীর কথা আনেন অন্যভাবে: আখিরাতের ভয় দিয়ে তাঁদের খাঁটি করা হয়েছে। বেশির ভাগ কথায় এ স্মরণ শুধু মনে পড়া নয়, তা হাত দুটোকেও কাজে নামিয়ে দিয়েছে।"
+          },
+          {
+            "en": "Malik ibn Dinar describes what had to leave for this to enter. In Ibn Kathir's text he says that Allah drew out of their hearts the love of this world and its mention, and made them pure with the love of the Hereafter and its mention; 'Ata' al-Khurasani, Ibn Kathir adds, said the same. Al-Qurtubi relays from Ibn Zayd that they remember the Hereafter, desire it, and hold back from this world. These sayings speak of love and concern. None of them says that the three left their families or their work.",
+            "bn": "এই চিন্তা ঢোকার জন্য কোন জিনিসটাকে বেরিয়ে যেতে হয়েছিল, মালিক ইবন দীনার তা বলেন। ইবন কাসীরের বর্ণনায় তাঁর কথা: আল্লাহ তাঁদের অন্তর থেকে দুনিয়ার ভালোবাসা আর দুনিয়ার আলোচনা টেনে বের করে দিয়েছেন, আর তাঁদের খাঁটি করেছেন আখিরাতের ভালোবাসা আর আখিরাতের স্মরণ দিয়ে। ইবন কাসীর যোগ করেন, আতা আল-খুরাসানীও তা-ই বলেছেন। কুরতুবী ইবন যায়দ থেকে আনেন: তাঁরা আখিরাতকে স্মরণ করেন, তা পেতে চান, আর দুনিয়ার প্রতি নির্মোহ থাকেন। কথাগুলো ভালোবাসা আর চিন্তা নিয়ে। তিনজন পরিবার বা কাজ ছেড়ে দিয়েছিলেন, এ কথা কেউ বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Aloud to Others",
+          "bn": "অন্যকেও মনে করিয়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The second answer turns outward. By this, Qatada says in at-Tabari, Allah singled them out: they used to call people to the Hereafter and to Allah. Ibn Kathir words it that they used to remind people of the Home of the Hereafter and of working for it. The word dhikra has been explained in both directions. Al-Baghawi says it has the meaning of dhikr, remembrance, while al-Qurtubi, in one of his parsings, explains it as tadhkir, reminding. On Qatada's reading, the three did not keep their distinction to themselves.",
+            "bn": "দ্বিতীয় জবাবটা তাকায় বাইরের দিকে। তাবারীর বর্ণনায় কাতাদা বলেন, আল্লাহ তাঁদের বিশিষ্ট করেছেন এটা দিয়েই: তাঁরা মানুষকে আখিরাতের দিকে আর আল্লাহর দিকে ডাকতেন। ইবন কাসীরের ভাষায়, তাঁরা মানুষকে আখিরাতের ঘরের কথা আর তার জন্য কাজ করার কথা মনে করিয়ে দিতেন। যিকরা শব্দটির ব্যাখ্যা দুই দিকেই হয়েছে। বাগাভী বলেন, এর অর্থ যিকর, মানে স্মরণ। আর কুরতুবী তাঁর একটি বিশ্লেষণে এর অর্থ করেন তাযকীর, মানে স্মরণ করিয়ে দেওয়া। কাতাদার ব্যাখ্যায় তিনজনের বিশেষ গুণটা তাঁরা নিজেদের মধ্যে আটকে রাখেননি।"
+          },
+          {
+            "en": "At-Tabari weighs the two for the reading with tanwin. The most fitting, he holds, is that Allah singled them out by the remembrance of the Home of the Hereafter, so they worked for it in this world, obeyed Allah and stayed watchful of Him. Calling others may enter their description too, because that calling is itself part of obeying Allah and working for the Hereafter; but the meaning of the phrase is the first. The Muyassar runs them in a line: it was placed in their hearts, they worked for it, and they called people to it.",
+            "bn": "তানবীনসহ পাঠের জন্য তাবারী দুটি মতকে ওজন করেন। তাঁর মতে সবচেয়ে মানানসই অর্থ হলো, আল্লাহ তাঁদের বিশিষ্ট করেছেন আখিরাতের ঘরের স্মরণ দিয়ে। তাই দুনিয়ায় তাঁরা তার জন্য কাজ করেছেন, আল্লাহর আনুগত্য করেছেন, তাঁর ব্যাপারে সজাগ থেকেছেন। মানুষকে ডাকাও তাঁদের বর্ণনার মধ্যে আসতে পারে, কারণ সেই ডাকও আল্লাহর আনুগত্য আর আখিরাতের কাজের অংশ। তবে কথাটির মূল অর্থ প্রথমটিই। মুয়াসসার সব এক লাইনে সাজায়: আখিরাতের স্মরণ তাঁদের অন্তরে রাখা হলো, তাঁরা তার জন্য কাজ করলেন, আর মানুষকে সেদিকে ডাকলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Home Is the Gift",
+          "bn": "ঘরটিই যখন উপহার"
+        },
+        "p": [
+          {
+            "en": "A third answer belongs, at-Tabari says, to the joined reading. Ibn Zayd explains: with the best of what is in the Hereafter We singled them out, and We gave it to them. The Home, he says, is the Garden, and he recites 28:83, that Home of the Hereafter, and 16:30, how excellent is the home of the God-fearing. At-Tabari's own wording for this reading is close to it: a choice part of what is mentioned in the Home of the Hereafter. A word meaning in was dropped, he says, and he compares man's prayer for good in 41:49.",
+            "bn": "তাবারীর কথায়, তৃতীয় জবাবটি জুড়ে পড়া পাঠের সঙ্গে যায়। ইবন যায়দ ব্যাখ্যা করেন: আখিরাতে যা আছে তার সেরাটা দিয়ে আমি তাঁদের বিশিষ্ট করেছি, আর তা তাঁদের দিয়েছি। তিনি বলেন, ঘর মানে জান্নাত। এর পক্ষে তিনি পড়েন ২৮:৮৩, সেই আখিরাতের ঘর, আর ১৬:৩০, মুত্তাকীদের ঘর কতই না চমৎকার। এই পাঠের জন্য তাবারীর নিজের কথাও এর কাছাকাছি: আখিরাতের ঘরে যা কিছুর উল্লেখ আছে, তার বাছাই করা অংশ। তাঁর মতে এখানে 'মধ্যে' অর্থের একটি শব্দ বাদ পড়েছে। তুলনা হিসেবে তিনি আনেন ৪১:৪৯ আয়াতে মানুষের কল্যাণ চাওয়ার কথা।"
+          },
+          {
+            "en": "Other early glosses lean the same way. Sa'id ibn Jubayr says in at-Tabari: the final outcome of the Home. In Ibn Kathir he says the Home is the Garden, and that Allah made it purely theirs because they remembered it. From Mujahid two more sayings are carried beside his words above: in at-Tabari, that they are the people of the Home; in al-Qurtubi, that Allah singled them out by mentioning the Garden to them. Sa'id's second saying ties what they remembered to what they received.",
+            "bn": "প্রথম যুগের আরও কয়েকটি ব্যাখ্যা এদিকেই ঝোঁকে। তাবারীর বর্ণনায় সাঈদ ইবন জুবাইর বলেন: ঘরের শেষ পরিণাম। ইবন কাসীরের বর্ণনায় তিনি বলেন, ঘর মানে জান্নাত, আর তাঁরা একে স্মরণ করতেন বলে আল্লাহ একে খাঁটিভাবে তাঁদেরই করে দিয়েছেন। মুজাহিদের আগের কথাটির পাশে আরও দুটি কথা বর্ণিত আছে। তাবারীতে: তাঁরাই সেই ঘরের মানুষ। কুরতুবীতে: আল্লাহ তাঁদের কাছে জান্নাতের কথা উল্লেখ করে তাঁদের বিশিষ্ট করেছেন। তাঁরা যা স্মরণ করেছেন আর যা পেয়েছেন, সাঈদের দ্বিতীয় কথাটি এই দুটোকে এক সুতোয় বাঁধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If the Home Is This World",
+          "bn": "ঘর যদি হয় এই দুনিয়া"
+        },
+        "p": [
+          {
+            "en": "Which home is meant? The other commentaries read here take it as the Hereafter or its Garden. Al-Qurtubi allows a second possibility beside that: ad-dar may be this world. Then they remember the world in order to hold back from it, and it is kept pure for them through the good praise spoken of them. For the praise he cites the words of 19:50, that Allah gave them a true and high renown. Those words fit closely, since 19:49 has just named Ishaq and Ya'qub as gifts to Ibrahim (AS).",
+            "bn": "কোন ঘরের কথা বলা হচ্ছে? এখানে পড়া বাকি তাফসীরগুলো একে ধরে আখিরাত, বা আখিরাতের জান্নাত। কুরতুবী তার পাশে আরেকটি সম্ভাবনা রাখেন: আদ-দার হতে পারে এই দুনিয়া। তখন অর্থ হয়, তাঁরা দুনিয়াকে স্মরণ করেন তার প্রতি নির্মোহ থাকার জন্য, আর মানুষের মুখে তাঁদের সুন্দর প্রশংসার মধ্য দিয়ে দুনিয়া তাঁদের জন্য খাঁটি থাকে। প্রশংসার জন্য তিনি আনেন ১৯:৫০ আয়াতের কথা, আল্লাহ তাঁদের দিয়েছেন সত্য ও উঁচু সুনাম। কথাটা ভালোভাবেই খাপ খায়, কারণ ঠিক আগের ১৯:৪৯ আয়াতে ইসহাক ও ইয়াকুবের নাম এসেছে ইবরাহীম (আঃ)-কে দেওয়া দান হিসেবে।"
+          },
+          {
+            "en": "As-Sa'di reaches the good name by another road, without changing which home it is. Allah placed the remembrance of the Home of the Hereafter in their hearts and made working for it the best of their time. Then He made the men themselves a remembrance of the Home: whoever is ready to be reminded is reminded by their states, whoever takes lessons takes them from these men, and they are mentioned with the finest mention. People who kept the Hereafter in mind became, for those after them, a reason to remember it.",
+            "bn": "সা'দী সুনামের কথায় পৌঁছান অন্য পথে, ঘরের অর্থ না বদলেই। আল্লাহ আখিরাতের ঘরের স্মরণ তাঁদের অন্তরে রেখেছেন, আর তার জন্য কাজ করাকে বানিয়েছেন তাঁদের সময়ের সেরা অংশ। তারপর মানুষগুলোকেই তিনি বানিয়েছেন সেই ঘরের স্মারক। যে উপদেশ নিতে চায়, তাঁদের অবস্থা দেখে তার মনে পড়ে। যে শিক্ষা নিতে চায়, সে তাঁদের কাছ থেকেই তা নেয়। আর তাঁদের কথা বলা হয় সবচেয়ে সুন্দর ভাষায়। যাঁরা আখিরাতকে মনে রেখেছিলেন, পরের মানুষদের জন্য তাঁরাই হয়ে উঠলেন আখিরাত মনে পড়ার উপলক্ষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Verse Says Home",
+          "bn": "আয়াত কেন ঘর বলে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an stops at the choice of word. The verse could have said al-akhirah; it says ad-dar, the home. So people are warned to take the Hereafter as their real home and make concern for it the basis of all they think and do. It adds that such concern sharpens a person's powers of mind and body, and rejects the view that it blunts them. The line before fits this well: it praised the very same men for their hands and their sight.",
+            "bn": "মাআরিফুল কুরআন থামে শব্দ বাছাইয়ের কাছে। আয়াতে আল-আখিরাহ বলা যেত, বলা হয়েছে আদ-দার, মানে ঘর। এভাবে মানুষকে সতর্ক করা হচ্ছে, তারা যেন আখিরাতকেই নিজেদের আসল ঘর ভাবে, আর যা কিছু ভাবে ও করে তার ভিত্তি বানায় সেই ঘরের চিন্তাকে। মাআরিফ আরও বলে, এই চিন্তা মানুষের মন ও শরীরের শক্তিকে শানিয়ে তোলে। এতে শক্তি ভোঁতা হয়ে যায়, এমন ধারণা সে মানে না। আগের আয়াতের সঙ্গে কথাটা ভালোই মেলে, সেখানে এই মানুষগুলোরই হাত আর দৃষ্টির প্রশংসা এসেছে।"
+          },
+          {
+            "en": "No hadith is attached to this verse in the commentaries read here. A general one speaks of the same concern. In Sunan Ibn Majah (4105), Zayd ibn Thabit (RA) reports the Prophet ﷺ saying: \"Whoever is focused only on this world, Allah will confound his affairs and make him fear poverty constantly, and he will not get anything of this world except that which has been decreed for him. Whoever is focused on the Hereafter, Allah will settle his affairs for him and make him feel content with his lot, and his provision and worldly gains will undoubtedly come to him.\" Ibn Majah gives no grading.",
+            "bn": "এখানে পড়া তাফসীরগুলোতে এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত নেই। তবে একই চিন্তা নিয়ে সাধারণ একটি হাদীস আছে। সুনান ইবন মাজাহয় (৪১০৫) যায়দ ইবন সাবিত (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"দুনিয়াই যার চিন্তা, আল্লাহ তার কাজকর্ম এলোমেলো করে দেন, তার অভাব রেখে দেন তার দুই চোখের সামনে, আর দুনিয়ার যতটুকু তার জন্য লেখা আছে তার বাইরে কিছুই তার কাছে আসে না। আর আখিরাত যার নিয়ত, আল্লাহ তার কাজকর্ম গুছিয়ে দেন, তার সচ্ছলতা রেখে দেন তার অন্তরে, আর দুনিয়া বাধ্য হয়ে তার কাছে আসে।\" (আমাদের অনুবাদ) ইবন মাজাহ কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "A home does not need to be memorised. People who are away from it think of it while buying, while resting, while deciding when to leave. The verse describes three men for whom the Hereafter was like that, and it can be tried on a small scale: one decision today weighed by where it leads at the end, one gentle reminder to someone in the house, one want let go because it was crowding the heart. The hands and the eyes of 38:45 are still needed for all of it. This verse tells them which way to face.",
+            "bn": "ঘরের কথা মুখস্থ করতে হয় না। ঘর থেকে দূরে থাকা মানুষ কেনাকাটার সময়, বিশ্রামের সময়, কখন রওনা দেবে ভাবার সময় ঘরের কথাই ভাবে। আয়াতের তিনজন মানুষের কাছে আখিরাত ছিল তেমনই। ছোট আকারে আমরাও চেষ্টা করতে পারি। আজকের একটা সিদ্ধান্ত নিই তার শেষ পরিণাম ভেবে। ঘরের একজনকে নরম গলায় কথাটা মনে করিয়ে দিই। যে চাওয়াটা অন্তরে ভিড় জমাচ্ছে, তেমন একটা ছেড়ে দিই। এসবের জন্য ৩৮:৪৫ আয়াতের হাত আর চোখ এখনো লাগবে। কোন দিকে মুখ করতে হবে, সেটা বলে দেয় এই আয়াত।"
+          }
+        ]
+      }
+    ]
+  },
   "38:48": {
     "sections": [
       {

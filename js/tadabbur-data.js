@@ -78781,6 +78781,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Speak about what you truly know, stop where your knowledge stops, and leave the rest with Allah, who knows while you do not.",
     "lessonBn": "যা সত্যিই জানেন তা নিয়ে কথা বলুন, জ্ঞান যেখানে শেষ সেখানে থামুন, আর বাকিটা আল্লাহর উপর ছেড়ে দিন। তিনি জানেন, আমরা জানি না।"
+  },
+  "38:46": {
+    "reflectionEn": "Three men are singled out by Allah, and what sets them apart is not wealth, children or fame. It is a remembrance: they kept the Home in mind. The word is a plain one. A home is where you belong, where you go when the day is done, and you do not forget it because the road is busy. They had families, journeys and griefs like anyone, yet one concern stayed at the centre and everything else took its place around it. I watch what fills my own mind when nobody is asking anything of me. Is it the next purchase, an old hurt, what people think of me? If my thoughts were left to walk home by themselves, which home would they go to?",
+    "reflectionBn": "আল্লাহ তিনজন মানুষকে আলাদা করে নিলেন। যা তাঁদের আলাদা করল, তা সম্পদ নয়, সন্তান নয়, খ্যাতিও নয়। তা এক স্মরণ: আসল ঘরের কথা তাঁরা ভোলেননি। শব্দটা খুব সাধারণ। ঘর মানে যেখানে মানুষ আপন, দিন ফুরোলে যেখানে ফেরে। পথে যত ব্যস্ততাই থাকুক, ঘরের কথা কেউ ভোলে না। সবার মতো তাঁদেরও পরিবার ছিল, সফর ছিল, দুঃখ ছিল। তবু একটা চিন্তা ছিল মাঝখানে, বাকি সব তার চারপাশে নিজের জায়গা নিয়েছিল। কেউ যখন আমার কাছে কিছু চাইছে না, তখন আমার মন কী নিয়ে ভরে থাকে, সেটা খেয়াল করি। পরের কেনাকাটা? পুরোনো কোনো কষ্ট? লোকে আমাকে নিয়ে কী ভাবে? আমার ভাবনাগুলোকে নিজে নিজে ঘরে ফিরতে দিলে তারা কোন ঘরে গিয়ে উঠবে?",
+    "pointsEn": [
+      "When my mind is idle, what does it return to first, and what does that say about where I think my home is?",
+      "Which decision this week would I make differently if the Hereafter were the first thing I weighed and not the last?",
+      "Is there a love of something in this world that has grown so large it leaves no room for remembering where I am going?",
+      "Who in my life reminds me of the Hereafter just by the way they live, and do I spend enough time near them?",
+      "When did I last remind someone in my own house, gently, of the home we are all travelling to?"
+    ],
+    "pointsBn": [
+      "মন যখন ফাঁকা থাকে, সবার আগে সে কোথায় ফিরে যায়? আমি কোন জায়গাকে নিজের ঘর ভাবি, তা থেকে কী বোঝা যায়?",
+      "আখিরাতের হিসাবটা সবার শেষে না করে সবার আগে করলে এ সপ্তাহের কোন সিদ্ধান্তটা অন্যরকম হতো?",
+      "দুনিয়ার কোনো কিছুর ভালোবাসা কি এত বড় হয়ে গেছে যে কোথায় যাচ্ছি সেটা মনে রাখার জায়গাই আর নেই?",
+      "আমার চেনা কোন মানুষটির চলাফেরা দেখলেই আখিরাতের কথা মনে পড়ে? তার কাছাকাছি আমি কতটুকু সময় কাটাই?",
+      "আমরা সবাই যে ঘরের দিকে চলেছি, নিজের পরিবারের কাউকে শেষ কবে নরম গলায় সে কথা মনে করিয়ে দিয়েছি?"
+    ],
+    "lessonEn": "Let the Hereafter be the home your heart keeps returning to; Allah set His chosen servants apart by that remembrance, and it shaped what they did and what they called others to.",
+    "lessonBn": "আখিরাতকে এমন ঘর বানান, অন্তর যেখানে বারবার ফিরে যায়। এই স্মরণ দিয়েই আল্লাহ তাঁর বাছাই করা বান্দাদের আলাদা করেছেন, আর তা-ই গড়ে দিয়েছে তাঁদের কাজ ও তাঁদের দাওয়াত।"
   }
 };
 
