@@ -2059,6 +2059,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "75:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words Answer the When",
+          "bn": "‘যখন’-এর জবাব চার শব্দে"
+        },
+        "p": [
+          {
+            "en": "Ila rabbika yawma'idhin al-masaq: to your Lord, that Day, is the driving. Four Arabic words, and they finish something. Back in 75:26 a sentence opened with when: when the soul reaches the collarbones. Then came the question about a healer, the certainty of parting, and the shin wound about the shin. The reflections on 75:27 and 75:29 stay beside that bed. A listener has been held through four verses, waiting to hear what happens then. This verse is where the waiting ends.",
+            "bn": "ইলা রাব্বিকা ইয়াওমাইযিনিল মাসাক: সেদিন যাত্রা তোমার রবের দিকে। আরবিতে চারটি শব্দ, আর তা দিয়ে একটা কথা পূর্ণ হয়। ৭৫:২৬ আয়াতে বাক্যটা শুরু হয়েছিল ‘যখন’ দিয়ে: প্রাণ যখন কণ্ঠার হাড়ে পৌঁছে। তারপর এল ঝাড়ফুঁক করার লোকের খোঁজ, বিদায়ের নিশ্চিত জ্ঞান, আর পায়ের নলার সঙ্গে নলার জড়িয়ে যাওয়া। ৭৫:২৭ ও ৭৫:২৯ আয়াতের আলোচনা সেই শয্যার পাশেই থাকে। চার আয়াত ধরে শ্রোতা অপেক্ষায় আছে, তখন কী হবে? সেই অপেক্ষা ফুরায় এখানে।"
+          },
+          {
+            "en": "The Jalalayn says this openly. The word al-masaq, it notes, points to what the earlier when depends on, and the meaning is: when the soul reaches the throat, it will be driven towards the judgement of its Lord. The order of the Arabic is worth hearing as well, though this remark is ours and not a commentator's. The destination is spoken first, then the day, and the driving only at the end. Before a listener knows that there is a journey, he has been told to whom it goes.",
+            "bn": "জালালাইন কথাটা খোলাখুলিই বলে। আগের ‘যখন’ যে কথার উপর দাঁড়িয়ে আছে, আল-মাসাক শব্দটি তা দেখিয়ে দেয়। অর্থ দাঁড়ায়: প্রাণ যখন কণ্ঠে পৌঁছবে, তখন তাকে নেওয়া হবে তার রবের ফয়সালার দিকে। আরবি শব্দগুলোর সাজও কান পেতে শোনার মতো, তবে এ কথাটি আমাদের, কোনো তাফসীরকারের নয়। প্রথমে আসে গন্তব্য, তারপর দিন, যাত্রার কথা সবার শেষে। সফর যে একটা আছে, তা জানার আগেই শ্রোতা জেনে যায় সফরটা কার কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Masaq, From the Verb Saqa",
+          "bn": "সাকা থেকে মাসাক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi explains how the word is built. Al-masaq is the verbal noun of saqa, yasuqu, to drive, just as maqal, speech, comes from qala, yaqulu, to say. The Jalalayn simply replaces it with as-sawq, driving, from the same root. Ma'arif al-Qur'an, on 50:21, describes a driver from ordinary life: he stays behind a herd or a group of people and moves them to a particular place. So the word is not about strolling, or even about setting out. It is about being moved.",
+            "bn": "শব্দটা কীভাবে গড়া, কুরতুবী তা বুঝিয়ে দেন। সাকা, ইয়াসূকু মানে হাঁকিয়ে নেওয়া, আর আল-মাসাক সেই ক্রিয়ারই বিশেষ্য। ঠিক যেমন কালা, ইয়াকূলু মানে বলা, আর তা থেকে আসে মাকাল, কথা। জালালাইন এর জায়গায় একই ধাতুর সহজ শব্দ আস-সাওক বসিয়ে দেয়। ৫০:২১ আয়াতে মাআরিফুল কুরআন চালকের ছবি আঁকে রোজকার জীবন থেকে: সে থাকে পশুর পাল বা একদল মানুষের পেছনে, আর তাদের নিয়ে যায় নির্দিষ্ট এক জায়গায়। তাই শব্দটিতে হেঁটে বেড়ানোর ভাব নেই, নিজে থেকে রওনা হওয়ার ভাবও নেই। আছে কারও হাতে চালিত হওয়ার ভাব।"
+          },
+          {
+            "en": "Several commentators also explain it with a word for returning. For al-Qurtubi it is al-marji', the return. Ibn Kathir has al-marji' wa-l-ma'ab, the place of return and the destination. Al-Baghawi joins both ideas in a short line: the return of the servants that day is to Allah, and they are driven to Him. As we read them, these glosses do not compete. Driving names the movement, and returning names where it ends. The word for returning is also warmer, since people return to where they already belong.",
+            "bn": "কয়েকজন তাফসীরকার শব্দটি বোঝান ফেরার শব্দ দিয়েও। কুরতুবীর কাছে এর মানে আল-মারজি', প্রত্যাবর্তন। ইবন কাসীর লেখেন আল-মারজি' ওয়াল মাআব, ফেরার জায়গা ও গন্তব্য। বাগাভী ছোট্ট একটি লাইনে দুটি ভাবই মিলিয়ে দেন: সেদিন বান্দাদের প্রত্যাবর্তন আল্লাহর দিকে, তাঁর দিকেই তাদের চালিয়ে নেওয়া হবে। আমাদের পাঠে এ ব্যাখ্যাগুলোর মধ্যে বিরোধ নেই। একটি বলে চলার কথা, অন্যটি বলে চলা কোথায় গিয়ে থামে। ফেরা শব্দটায় একটু উষ্ণতাও আছে, কারণ মানুষ ফেরে সেখানেই, যেখানে সে আগে থেকেই আপন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Day of Dying, Day of Rising",
+          "bn": "মৃত্যুর দিন, নাকি ওঠার দিন"
+        },
+        "p": [
+          {
+            "en": "Which day is that Day? At-Tabari keeps it at the bedside. He paraphrases: to your Lord, O Muhammad, on the day the shin is wound about the shin, is his driving. It is the day the last verse described, and the person being driven is the man who is dying. Ibn Kathir's comment goes the same way, for he explains the verse by what happens to the soul once it has left the body. The Jalalayn, as we saw, ties the driving to the moment the soul reaches the throat.",
+            "bn": "‘সেদিন’ বলতে কোন দিন? তাবারী দিনটাকে শয্যার পাশেই রাখেন। তাঁর ভাষায়: হে মুহাম্মাদ, যেদিন নলা জড়িয়ে যাবে নলার সঙ্গে, সেদিন তার যাত্রা আপনার রবের দিকে। অর্থাৎ দিনটি আগের আয়াতে বলা সেই দিন, আর যাকে নেওয়া হচ্ছে সে ওই মুমূর্ষু মানুষটি। ইবন কাসীরের আলোচনাও সেদিকে যায়। দেহ ছেড়ে যাওয়ার পর রূহের কী হয়, তা দিয়েই তিনি আয়াতটি বোঝান। আর জালালাইন, একটু আগেই যেমন দেখা গেল, যাত্রাটিকে বাঁধে প্রাণ কণ্ঠে পৌঁছানোর মুহূর্তের সঙ্গে।"
+          },
+          {
+            "en": "Al-Qurtubi answers differently, and briefly: that Day means the Day of Resurrection. The Muyassar agrees with him. In its paraphrase the soul rises in the chest, the dying man is sure of the parting, one hardship joins another, and then the sentence steps forward to the driving of the servants on the Day of Resurrection. The surah gives this reading some company, as we see it. The same yawma'idhin, that Day, stood in 75:22 and 75:24, where faces are bright or gloomy at the rising.",
+            "bn": "কুরতুবীর জবাব অন্যরকম, আর ছোট: সেদিন মানে কিয়ামতের দিন। মুয়াসসারও তাঁর সঙ্গে একমত। সেখানে প্রাণ উঠে আসে বুকের উপরে, মুমূর্ষু মানুষটি বিদায়ের ব্যাপারে নিশ্চিত হয়, এক কষ্ট গিয়ে মেলে আরেক কষ্টে। তারপর বাক্যটা এক কদম এগিয়ে পৌঁছে যায় কিয়ামতের দিনে বান্দাদের যাত্রায়। আমাদের চোখে, সূরাতেও এ পাঠের সঙ্গী আছে। একই ইয়াওমাইযিন, সেদিন, শব্দটি ছিল ৭৫:২২ ও ৭৫:২৪ আয়াতে, যেখানে পুনরুত্থানের দিন কিছু মুখ উজ্জ্বল আর কিছু মুখ বিবর্ণ।"
+          },
+          {
+            "en": "A similar difference appears at 6:62, then they are returned to Allah, their true Lord, which Ibn Kathir quotes under our verse. At-Tabari's comment there stays with the angels who have just taken the souls. Al-Qurtubi says instead that Allah returns them by raising them for the reckoning. We leave both readings standing in both places. On the first, the road to Allah begins at the last breath; on the second, the verse looks to the Day when everyone is gathered. Neither lets the journey end anywhere else.",
+            "bn": "কাছাকাছি একটা মতভেদ দেখা যায় ৬:৬২ আয়াতেও: তারপর তাদের ফিরিয়ে নেওয়া হয় আল্লাহর কাছে, যিনি তাদের প্রকৃত মালিক। ইবন কাসীর আমাদের আয়াতের নিচে এটি উদ্ধৃত করেন। সেখানে তাবারীর কথা থাকে সেই ফেরেশতাদের নিয়ে, যাঁরা এইমাত্র রূহ নিয়েছেন। কুরতুবী বলেন, আল্লাহ তাদের ফিরিয়ে নেন হিসাবের জন্য পুনরুত্থিত করে। দুই জায়গাতেই আমরা দুটি মত পাশাপাশি রেখে দিই। প্রথম মতে আল্লাহর দিকে পথ শুরু হয় শেষ নিঃশ্বাসে। দ্বিতীয় মতে আয়াতের চোখ সেই দিনের দিকে, যেদিন সবাই একত্র হবে। কোনো মতেই এ যাত্রা অন্য কোথাও গিয়ে থামে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Twin Line in 75:12",
+          "bn": "৭৫:১২ আয়াতের জোড়া বাক্য"
+        },
+        "p": [
+          {
+            "en": "The surah has said almost this sentence already. In 75:12 it was ila rabbika yawma'idhin al-mustaqarr: to your Lord, that Day, is the settling. Three of the four words are the same, and only the last changes. There a person was looking for somewhere to run, and the reflection on 75:11 tells of his cry. At-Tabari hears the word your differently in the two places. In 75:12 he writes, to your Lord, O man; here he writes, to your Lord, O Muhammad, as though the Prophet ﷺ were being told about the dying man.",
+            "bn": "প্রায় এই বাক্যটিই সূরায় আগে একবার এসেছে। ৭৫:১২ আয়াতে ছিল ইলা রাব্বিকা ইয়াওমাইযিনিল মুসতাকার: সেদিন ঠাঁই তোমার রবের কাছেই। চারটি শব্দের তিনটি হুবহু এক, বদলেছে শুধু শেষেরটি। সেখানে মানুষ পালানোর জায়গা খুঁজছিল। তার সেই আর্তনাদের কথা আছে ৭৫:১১ আয়াতের আলোচনায়। ‘তোমার’ শব্দটি তাবারী দুই জায়গায় দুভাবে শোনেন। ৭৫:১২ আয়াতে লেখেন, তোমার রবের দিকে, হে মানুষ। আর এখানে লেখেন, আপনার রবের দিকে, হে মুহাম্মাদ। যেন নবী ﷺ-কে ওই মুমূর্ষু মানুষটির কথা জানানো হচ্ছে।"
+          },
+          {
+            "en": "The explanations of the two lines also lean on each other. On 75:12 Ibn Kathir has the return and the destination, close to what he writes here, and al-Qurtubi relays from Ibn Mas'ud (RA): to your Lord is the destination and the return. As-Sa'di says there that no one will be able to hide or flee from that standing. Set side by side, and this is our reading, the first line closes every exit and the second describes the movement. A person who cannot run away is also not left standing still.",
+            "bn": "দুই বাক্যের ব্যাখ্যাও একে অন্যের গায়ে হেলান দিয়ে আছে। ৭৫:১২ আয়াতে ইবন কাসীর লেখেন প্রত্যাবর্তন ও গন্তব্য, এখানকার কথার খুব কাছাকাছি। সেখানে কুরতুবী ইবন মাসউদ (রাঃ) থেকে আনেন: গন্তব্য ও প্রত্যাবর্তন তোমার রবের কাছেই। সা'দী সেখানে বলেন, সেই দাঁড়ানোর জায়গা থেকে লুকানোর বা পালানোর সাধ্য কারও হবে না। পাশাপাশি রাখলে আমরা এভাবে পড়ি: প্রথম বাক্য বেরোনোর সব পথ বন্ধ করে, দ্বিতীয় বাক্য দেখায় চলা। যে পালাতে পারে না, তাকে দাঁড় করিয়েও রাখা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Driving With No Named Driver",
+          "bn": "চালকের নাম বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "A noun like this lets the verse stay silent about who does the driving. Al-Baghawi and as-Sa'di keep that silence: they are driven, it is driven. Al-Qurtubi passes on one suggestion, which he found in some of the commentaries and does not tie to any name: the person is driven by his angel, the one who used to keep the record of his bad deeds. He adds no chain and no argument. The driver who comes with every soul in 50:21 is discussed in the reflection there, and we add nothing to it here.",
+            "bn": "এমন বিশেষ্য ব্যবহার করলে কে চালাচ্ছে, সে ব্যাপারে আয়াত চুপ থাকতে পারে। বাগাভী ও সা'দী সেই নীরবতা রক্ষা করেন: তাদের নেওয়া হয়, তাকে নেওয়া হয়। কুরতুবী একটি কথা পৌঁছে দেন, যা তিনি পেয়েছেন কোনো কোনো তাফসীরে, তবে কারও নাম নেননি: তাকে চালিয়ে নেন তারই ফেরেশতা, যিনি তার মন্দ কাজের হিসাব রাখতেন। এর সঙ্গে তিনি কোনো সনদ দেননি, যুক্তিও দেননি। ৫০:২১ আয়াতে প্রত্যেক প্রাণের সঙ্গে যে চালক আসে, তার আলোচনা সেখানেই আছে। এখানে আমরা তাতে কিছু যোগ করছি না।"
+          },
+          {
+            "en": "Who is being driven is easier to trace, and the answers widen as one reads. At-Tabari says his driving, the one man on the bed. As-Sa'di means the soul, which his comment on the verse before had described as long at home in the body and never apart from it; now it is driven to Allah. The Jalalayn says the souls. Al-Baghawi and the Muyassar say the servants, and that is everybody. A reader may begin by watching a stranger's last hour, and by the end of the list he is in it himself.",
+            "bn": "কাকে নেওয়া হচ্ছে, তা খুঁজে পাওয়া সহজ। পড়তে পড়তে উত্তরটা বড় হতে থাকে। তাবারী বলেন ‘তার যাত্রা’, শয্যার সেই একজন মানুষ। সা'দী বোঝান রূহকে। আগের আয়াতে তিনি বলেছিলেন, এই রূহ দেহকে আপন করে নিয়েছিল, কখনো তাকে ছেড়ে থাকেনি। এখন তাকে নেওয়া হচ্ছে আল্লাহর দিকে। জালালাইন বলে রূহগুলো। বাগাভী ও মুয়াসসার বলেন বান্দারা, মানে সবাই। পাঠক হয়তো শুরু করেছিলেন অচেনা কারও শেষ সময় দেখতে দেখতে। তালিকার শেষে এসে দেখেন, তিনি নিজেও তার ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taken Up to Its Lord",
+          "bn": "রবের কাছে তুলে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains the verse by the soul's journey: it is raised to the heavens, and for what is said about it there he points to the long report of al-Bara' (RA). The version we could check, Sunan Abi Dawud (4753), tells of the questioning in the grave and does not contain that ascent, so we mention it and build nothing on it. The reflection on 28:65 describes that version. Ibn Kathir then turns to the Qur'an's own words, 6:61 and 6:62: Allah's messengers take the soul and do not fall short, and then people are returned to Allah.",
+            "bn": "ইবন কাসীর আয়াতটি বোঝান রূহের সফর দিয়ে: তাকে আসমানে তোলা হয়। সেখানে তার ব্যাপারে কী বলা হয়, সেজন্য তিনি আল-বারা (রাঃ)-এর দীর্ঘ বর্ণনাটির দিকে ইশারা করেন। যে ভাষ্যটি আমরা মিলিয়ে দেখতে পেরেছি, সুনান আবু দাউদ (৪৭৫৩), তাতে আছে কবরের প্রশ্নোত্তর, ওই উপরে ওঠার কথা নেই। তাই আমরা শুধু উল্লেখ করছি, এর উপর কিছু দাঁড় করাচ্ছি না। ২৮:৬৫ আয়াতের আলোচনায় ভাষ্যটির পরিচয় আছে। এরপর ইবন কাসীর যান কুরআনের নিজের কথায়, ৬:৬১ ও ৬:৬২ আয়াতে: আল্লাহর পাঠানো ফেরেশতারা রূহ নেন, কোনো ত্রুটি করেন না, তারপর মানুষকে ফিরিয়ে নেওয়া হয় আল্লাহর কাছে।"
+          },
+          {
+            "en": "Sahih Muslim (2872) has a report on the same journey from Abu Hurayra (RA). None of the commentaries read here attaches it to this verse, and the description is given in Abu Hurayra's words, with the Messenger of Allah ﷺ named in its closing line. In gist, two angels receive the believer's soul and carry it up, the people of heaven welcome it and pray for it and for the body it lived in, and it is taken to its Lord, then sent on to its appointed term. The disbeliever's soul, the report says, is also sent on to its term.",
+            "bn": "একই সফর নিয়ে সহীহ মুসলিমে (২৮৭২) আবু হুরায়রা (রাঃ) থেকে একটি বর্ণনা আছে। এখানে পড়া কোনো তাফসীর এটিকে এ আয়াতের সঙ্গে জোড়েনি। বিবরণটি এসেছে আবু হুরায়রা (রাঃ)-এর ভাষায়, আর রাসূলুল্লাহ ﷺ-এর উল্লেখ আছে শেষ লাইনে। সারকথা এই: দুজন ফেরেশতা মুমিনের রূহকে গ্রহণ করে উপরে নিয়ে যান। আসমানবাসীরা তাকে স্বাগত জানান, তার জন্য আর যে দেহে সে বাস করত তার জন্য দোয়া করেন। তাকে নেওয়া হয় তার রবের কাছে, তারপর পাঠানো হয় তার নির্ধারিত মেয়াদের দিকে। বর্ণনাটি বলে, কাফিরের রূহকেও পাঠানো হয় তার মেয়াদের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question From the Bier",
+          "bn": "খাটিয়া থেকে একটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "The body has a journey of its own, and a general narration, not attached to this verse, describes it. Al-Bukhari (1314) records from Abu Sa'id al-Khudri (RA) that Allah's Messenger ﷺ said: \"When the funeral is ready and the men carry it on their shoulders, if the deceased was righteous it will say, 'Present me (hurriedly),' and if he was not righteous, it will say, 'Woe to it (me)! Where are they taking it (me)?' Its voice is heard by everything except man and if he heard it he would fall unconscious.\"",
+            "bn": "দেহেরও নিজের একটা সফর আছে। একটি সাধারণ হাদীসে তার কথা এসেছে, যা এ আয়াতের সঙ্গে জুড়ে দেওয়া নয়। বুখারী (১৩১৪) আবু সাঈদ খুদরী (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: “জানাযা যখন রাখা হয় আর পুরুষেরা তা কাঁধে তুলে নেয়, তখন সে নেককার হলে বলে, ‘আমাকে এগিয়ে নাও।’ আর নেককার না হলে বলে, ‘হায় তার দুর্ভোগ! তাকে নিয়ে এরা কোথায় যাচ্ছে?’ মানুষ ছাড়া সবকিছুই তার আওয়াজ শোনে। মানুষ তা শুনলে বেহুঁশ হয়ে পড়ত।” (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "One voice asks to be taken forward, and the other asks where. Our verse, as we hear it beside this hadith, has already given the answer to both: to your Lord. What the hadith says next matters just as much for those who walk behind. They cannot hear. No one carrying a bier knows which of the two was said, so no one may claim to know it or hint at it to the family. What the living can do is carry gently, pray for the one they carry, and keep their guesses to themselves.",
+            "bn": "একটি কণ্ঠ এগিয়ে যেতে চায়, অন্যটি জানতে চায় কোথায়। হাদীসটির পাশে রেখে আমরা যেভাবে শুনি, আমাদের আয়াত দুজনকেই আগেভাগে জবাব দিয়ে রেখেছে: তোমার রবের কাছে। যারা পেছনে হেঁটে চলে, তাদের জন্য হাদীসের পরের কথাটিও সমান জরুরি। তারা শুনতে পায় না। যে কাঁধ দিচ্ছে, সে জানে না দুটির কোনটি বলা হলো। তাই জানার দাবি কেউ করতে পারে না, পরিবারের সামনে ইশারাও দিতে পারে না। জীবিতরা যা পারে তা হলো যত্ন করে বয়ে নেওয়া, যাকে বইছে তার জন্য দোয়া করা, আর নিজের আন্দাজ নিজের কাছেই রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Waits Past the Arrival",
+          "bn": "পৌঁছানোর পরে যা আছে"
+        },
+        "p": [
+          {
+            "en": "Two commentators follow the road one step further. The Muyassar closes its paraphrase by saying that the servants are driven to Allah, then either to the Garden or to the Fire. As-Sa'di gives the purpose: the soul is driven to Allah so that He may repay it for its deeds and have it acknowledge what it did. The Qur'an uses the same root for both of those later roads, in 39:71 and 39:73, and the reflections there describe them. Our verse stops earlier, at the Lord before whom all of this is decided.",
+            "bn": "দুজন তাফসীরকার পথটা আরেক ধাপ এগিয়ে দেখেন। মুয়াসসার কথা শেষ করে এই বলে যে বান্দাদের যাত্রা আল্লাহর দিকে, তারপর হয় জান্নাতে, নয় জাহান্নামে। সা'দী উদ্দেশ্যটা বলেন: রূহকে আল্লাহর কাছে নেওয়া হয়, যাতে তিনি তাকে তার কাজের প্রতিদান দেন আর সে কী করেছে তা তাকে দিয়ে স্বীকার করান। পরের সেই দুই পথের জন্যও কুরআন একই ধাতুর শব্দ ব্যবহার করেছে, ৩৯:৭১ ও ৩৯:৭৩ আয়াতে। সেগুলোর বিবরণ সেখানকার আলোচনায় আছে। আমাদের আয়াত থামে তার আগেই, সেই রবের কাছে, যাঁর সামনে এসবের ফয়সালা হয়।"
+          },
+          {
+            "en": "That stopping place asks something of us. The verse describes what the text describes, and it licenses nothing against any living person or community. It gives nobody a verdict to pass on a neighbour, a relative or a stranger who has died, and nothing in it makes a hard death or an easy death into a sign. To someone who is grieving it can be said simply, without promises we have no right to make: the person you miss has been taken to the Lord who knows the whole of that life, including what nobody else saw.",
+            "bn": "এই থামার জায়গাটা আমাদের কাছেও কিছু চায়। আয়াতটি তা-ই বর্ণনা করে যা এর ভাষায় আছে, কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। মারা গেছেন এমন প্রতিবেশী, আত্মীয় বা অচেনা কারও ব্যাপারে রায় দেওয়ার অধিকারও কাউকে দেয় না। কঠিন মৃত্যু বা সহজ মৃত্যু, কোনোটাকেই এ আয়াত আলামত বানায় না। যিনি শোকে আছেন, তাঁকে সহজ করে এটুকু বলা যায়, যে প্রতিশ্রুতি দেওয়ার অধিকার আমাদের নেই তা না দিয়েই: যাঁর জন্য আপনার মন কাঁদছে, তাঁকে নেওয়া হয়েছে সেই রবের কাছে, যিনি তাঁর গোটা জীবনটা জানেন, যা আর কেউ দেখেনি তা-ও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Let the Heart Go First",
+          "bn": "মনটা আগে রওনা হোক"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then does something lovely with the verb. This rebuke, he says, drives hearts to what saves them and holds them back from what would ruin them. He uses yasuqu, the very verb behind al-masaq. So there are two drivings in his comment. One comes at the end, and nobody is asked. The other is happening now, as the verse is recited, and a heart can go along with it or resist. He adds that the stubborn person, whom the signs do not help, carries on as before, and 75:31 turns to that man.",
+            "bn": "এরপর ক্রিয়াটি নিয়ে সা'দী সুন্দর একটা কাজ করেন। তিনি বলেন, এই তিরস্কার অন্তরকে চালিয়ে নেয় সেদিকে, যাতে তার মুক্তি, আর ফিরিয়ে রাখে তা থেকে, যাতে তার ধ্বংস। এখানে তাঁর শব্দ ইয়াসূকু, আল-মাসাক যে ক্রিয়া থেকে এসেছে ঠিক সেটিই। তাহলে তাঁর কথায় চালিয়ে নেওয়া আছে দুটি। একটি আসে শেষে, তখন কারও মত নেওয়া হয় না। অন্যটা চলছে এখনই, আয়াত তিলাওয়াতের সময়, আর অন্তর তাতে সাড়া দিতে পারে, আবার বেঁকেও বসতে পারে। তিনি আরও বলেন, নিদর্শন যার কোনো কাজে আসে না, সেই জেদি মানুষ আগের মতোই চলতে থাকে। ৭৫:৩১ আয়াত তার কথাতেই যায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads these verses as drawing a person's attention to his own approaching death, so that he believes and does good before it overtakes him. That can begin today, and in small ways. Return what was borrowed. Make the call that has been put off. Stand in the next prayer knowing that you stand before the same Lord this verse names. Whoever keeps turning to Him by choice has already begun to travel in the direction he will be taken in the end, and the last stretch of the road will not be wholly new to him.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতগুলোকে পড়ে মানুষের নিজের এগিয়ে আসা মৃত্যুর দিকে মনোযোগ ফেরানোর ডাক হিসেবে, যাতে মৃত্যু এসে পড়ার আগেই সে ঈমান আনে ও নেক আমল করে। তা শুরু হতে পারে আজই, ছোট ছোট কাজে। ধার নেওয়া জিনিসটা ফেরত দিন। যে ফোনটা করব করব করে করা হয়নি, সেটা করুন। পরের নামাযে দাঁড়ান এটা মনে রেখে যে, এ আয়াত যে রবের কথা বলছে, দাঁড়াচ্ছেন তাঁরই সামনে। যে নিজের ইচ্ছায় বারবার তাঁর দিকে ফেরে, শেষে তাকে যেদিকে নেওয়া হবে, সেদিকে সে আগেই হাঁটা শুরু করেছে। পথের শেষটুকু তার কাছে একেবারে অচেনা লাগবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "75:31": {
     "sections": [
       {

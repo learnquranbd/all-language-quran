@@ -77701,6 +77701,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When every way out costs something, choose the loss that keeps you clear of sin, and tell Allah plainly that you cannot stay clear of it without Him.",
     "lessonBn": "সব পথেই যখন কিছু না কিছু হারাতে হয়, তখন সেই ক্ষতিটা বেছে নিন যা গুনাহ থেকে দূরে রাখে। আর আল্লাহকে খুলে বলুন, তাঁকে ছাড়া আপনি দূরে থাকতে পারবেন না।"
+  },
+  "75:30": {
+    "reflectionEn": "Every journey I plan begins with my choosing. I pick the place, the hour and the company. This verse names one journey that nobody picks. Someone has asked for a healer, the dying man knows this is the parting, and four short words say where the road goes: to your Lord, that Day. The destination comes first, before the day and before the travelling. The verse does not ask me to guess how anyone else's road will end. It tells me to whom mine leads. If I know that already, then today is not spare time before the meeting. It is part of the way there. What would I like to have said to Him, often and freely, before I am brought to Him?",
+    "reflectionBn": "যত সফরের পরিকল্পনা করি, সবগুলোর শুরু আমার পছন্দ দিয়ে। কোথায় যাব, কখন যাব, কার সঙ্গে যাব, সব আমিই ঠিক করি। এ আয়াত এমন এক সফরের কথা বলে, যা কেউ বেছে নেয় না। কেউ একজন ঝাড়ফুঁক করার লোক খুঁজেছে, মুমূর্ষু মানুষটি বুঝে গেছে এবার বিদায়। তারপর ছোট্ট চারটি শব্দ জানিয়ে দেয় পথটা কোন দিকে: তোমার রবের দিকে, সেদিন। গন্তব্যের কথা আসে সবার আগে, দিনেরও আগে, যাত্রারও আগে। অন্য কারও পথ কীভাবে শেষ হবে, তা আন্দাজ করতে আয়াতটি আমাকে বলে না। বলে শুধু, আমার পথ কার কাছে গিয়ে থামবে। তা যদি জানাই থাকে, তবে আজকের দিনটা সেই সাক্ষাতের আগের ফাঁকা সময় নয়, সেই পথেরই অংশ। তাঁর কাছে নিয়ে যাওয়ার আগে, নিজের ইচ্ছায় বারবার কোন কথাগুলো তাঁকে বলে রাখতে চাই?",
+    "pointsEn": [
+      "If I were told today to whom I am being taken, and nothing else, what would I want to put right first?",
+      "Which of my plans would look different if I remembered where every road of mine ends?",
+      "Do I speak to my Lord often enough now that meeting Him would not feel like meeting a stranger?",
+      "When someone dies, do I leave their end to Allah, or do I let myself guess at it?",
+      "What gentle word could I offer this week to a person who is grieving?"
+    ],
+    "pointsBn": [
+      "আজ যদি আমাকে শুধু এটুকু জানানো হয় যে কার কাছে আমাকে নেওয়া হচ্ছে, তাহলে সবার আগে কোন জিনিসটা ঠিক করে নিতে চাইব?",
+      "আমার সব পথ কোথায় গিয়ে শেষ হয়, তা মনে রাখলে আমার কোন পরিকল্পনাটা অন্যরকম হতো?",
+      "রবের সঙ্গে এখন কি এতটা কথা বলি যে তাঁর সামনে দাঁড়ানোটা অচেনা কারও সামনে দাঁড়ানোর মতো লাগবে না?",
+      "কেউ মারা গেলে তার পরিণতি কি আল্লাহর হাতে ছেড়ে দিই, নাকি মনে মনে আন্দাজ করতে বসি?",
+      "শোকের মধ্যে আছে এমন কাউকে এ সপ্তাহে কোন নরম কথাটা বলতে পারি?"
+    ],
+    "lessonEn": "You will be taken to your Lord on a day you do not choose, so turn towards Him now, while going to Him is still something you can choose.",
+    "lessonBn": "যে দিন আপনি বেছে নেবেন না, সে দিন আপনাকে আপনার রবের কাছে নেওয়া হবে। তাই এখনই তাঁর দিকে ফিরুন, যখন তাঁর দিকে যাওয়াটা আপনার নিজের ইচ্ছার ব্যাপার।"
   }
 };
 
