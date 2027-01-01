@@ -9855,6 +9855,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:90": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Glance at the Sunrise",
+          "bn": "সূর্যোদয়ে এক পলক"
+        },
+        "p": [
+          {
+            "en": "Hatta idha balagha matli'a sh-shamsi wajadaha tatlu'u 'ala qawmin lam naj'al lahum min duniha sitra: until, when he reached the rising of the sun, he found it rising on a people for whom We had made no cover against it. These fifteen Arabic words are all that the surah tells of what he found in the east. The road that led here is the subject of 18:89, and the verse that closes the visit is the subject of 18:91.",
+            "bn": "হাত্তা ইযা বালাগা মাতলিআশ শামসি ওয়াজাদাহা তাতলুউ আলা কাওমিন লাম নাজআল লাহুম মিন দূনিহা সিতরা: অবশেষে যখন তিনি সূর্যোদয়ের জায়গায় পৌঁছালেন, দেখলেন সূর্য উঠছে এমন এক জাতির উপর, যাদের জন্য আমি রোদ থেকে বাঁচার কোনো আড়াল রাখিনি। পূর্বদিকে তিনি কী পেলেন, সূরায় তার পুরো বর্ণনা আরবির এই পনেরোটি শব্দেই। যে পথ তাঁকে এখানে আনল, তার কথা ১৮:৮৯ আয়াতে। যে আয়াত এ সফরের ইতি টানে, সেটি ১৮:৯১।"
+          },
+          {
+            "en": "The western arrival sounds almost the same, and the difference is worth hearing. There the verb he found comes twice: he found the sun setting, and he found near it a people (18:86). Here it comes once. He finds the sun rising on a people, so that the light and those it falls on are seen in a single glance. No one speaks, no choice is offered and no name is given. The one thing we are told about these human beings is something they did not have. This comparison is ours, drawn from the wording.",
+            "bn": "পশ্চিমে পৌঁছানোর বর্ণনাও শুনতে প্রায় একই রকম, তবে তফাতটা খেয়াল করার মতো। সেখানে 'পেলেন' ক্রিয়াটি এসেছে দুবার: তিনি সূর্যকে ডুবতে পেলেন, আর তার কাছে পেলেন একদল মানুষ (১৮:৮৬)। এখানে এসেছে একবার। তিনি দেখেন সূর্য উঠছে মানুষের উপর। আলো আর আলো যাদের গায়ে পড়ছে, দুটোই ধরা পড়ে এক পলকে। কেউ কথা বলে না, কোনো এখতিয়ার দেওয়া হয় না, কোনো নামও আসে না। মানুষগুলো সম্পর্কে আমরা জানতে পারি শুধু একটা কথা, তাদের কী ছিল না। এ তুলনা আমাদের নিজেদের, আয়াতের শব্দ থেকে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the People Ended",
+          "bn": "জনবসতির শেষ সীমা"
+        },
+        "p": [
+          {
+            "en": "What did he reach? Al-Baghawi explains matli' as the place where the sun rises. Al-Qurtubi quotes al-Jawhari, who says the word is used for the place of rising as well as for the rising itself. Ibn Kathir, paraphrasing the verse, adds a small phrase, min al-ard: the sun's rising place on the earth. The Qur'an uses the word in one other verse, for the coming of dawn, and the reflection on 97:5 tells how at-Tabari separates its two vowellings.",
+            "bn": "তিনি পৌঁছালেন কোথায়? বাগাভীর ব্যাখ্যায় মাতলি মানে সূর্য ওঠার জায়গা। কুরতুবী আনেন জাওহারীর কথা: শব্দটি দিয়ে ওঠার কাজটা যেমন বোঝায়, ওঠার জায়গাও তেমনি বোঝায়। ইবন কাসীর আয়াতের কথাটা নিজের ভাষায় বলতে গিয়ে ছোট্ট একটু যোগ করেন, মিনাল আরদ: পৃথিবীর যেখানে সূর্য ওঠে। কুরআনে শব্দটি আর একটি আয়াতেই আছে, ফজর উদয়ের বেলায়। সেখানে এর দুই রকম উচ্চারণকে তাবারী কীভাবে আলাদা করেন, তা আছে ৯৭:৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "None of this carries a traveller up to the sun. Al-Qurtubi gives the meaning in a sentence: he came to the place of a people with no other human being between them and the sun's rising, while the sun itself rises a long distance beyond that. More on this is in the reflection on 18:86. As-Sa'di measures the distance by knowledge: it was a place that the knowledge of the earth's people had not reached, let alone their bodies.",
+            "bn": "এর কোনোটাই মুসাফিরকে সূর্যের কাছে তুলে নিয়ে যায় না। কুরতুবী এক বাক্যে অর্থটা বলে দেন: তিনি এমন এক জাতির কাছে পৌঁছালেন, যাদের আর সূর্যোদয়ের মাঝখানে অন্য কোনো মানুষ ছিল না। সূর্য তো ওঠে সেখান থেকেও বহু দূরে। এ নিয়ে আরও কথা আছে ১৮:৮৬ আয়াতের আলোচনায়। সা'দী দূরত্বটা মাপেন জ্ঞান দিয়ে: সে জায়গার খবরই পৃথিবীর মানুষের কাছে ছিল না, সশরীরে সেখানে যাওয়া তো দূরের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Curtain They Could Not Draw",
+          "bn": "যে পর্দা টানার উপায় ছিল না"
+        },
+        "p": [
+          {
+            "en": "The last word of the verse is sitr, a cover. Al-Qurtubi explains it as hijab, a screen by which they could hide from the sun as it rose. The root of the word appears in only two other verses of the Qur'an. In 17:45 a hidden screen, hijaban mastura, is placed between the Prophet ﷺ as he recites and those who do not believe in the Hereafter. In 41:22 a verb from it is used of people and the witness of their own hearing, sight and skins; how that verb is read is told in the reflection there.",
+            "bn": "আয়াতের শেষ শব্দ সিতর, মানে আড়াল বা ঢাকনা। কুরতুবী এর অর্থ করেন হিজাব, এমন পর্দা যা দিয়ে সূর্য ওঠার সময় তারা নিজেদের আড়াল করতে পারত। শব্দটির মূল ধাতু কুরআনে আর মাত্র দুটি আয়াতে আছে। ১৭:৪৫ আয়াতে নবী ﷺ যখন তিলাওয়াত করেন, তখন তাঁর আর আখিরাতে অবিশ্বাসীদের মাঝে রাখা হয় এক অদৃশ্য পর্দা, হিজাবান মাসতূরা। ৪১:২২ আয়াতে এ ধাতুর একটি ক্রিয়া এসেছে মানুষ আর তাদের নিজেদের কান, চোখ ও চামড়ার সাক্ষ্য নিয়ে। সে ক্রিয়ার অর্থ কীভাবে করা হয়েছে, তা আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Min duniha puts the cover where it would be needed, between the people and the sun. A phrase of the same shape describes Maryam (AS) in 19:17: she took min dunihim hijaban, a screen between herself and her family. She had a curtain to draw when she wished to be alone. The people of this verse had nothing to draw. No commentary read here makes that comparison. It is offered because the two phrases are built alike, and because it shows how ordinary a cover seems until it is missing.",
+            "bn": "মিন দূনিহা কথাটি আড়ালটাকে বসায় ঠিক যেখানে তার দরকার, মানুষ আর সূর্যের মাঝখানে। একই ছাঁচের কথা আছে ১৯:১৭ আয়াতে, মারইয়াম (আঃ)-এর বর্ণনায়: মিন দূনিহিম হিজাবা, তিনি নিজের আর পরিবারের মাঝে একটা পর্দা টেনে নিলেন। একা থাকতে চাইলে টানার মতো পর্দা তাঁর ছিল। এই আয়াতের মানুষদের টানার মতো কিছুই ছিল না। এখানে পড়া কোনো তাফসীর এ তুলনা করেনি। কথাটা আনা হলো শুধু এ জন্য যে দুটি বাক্যাংশের গড়ন এক। আর এতে বোঝা যায়, আড়াল জিনিসটা কত মামুলি লাগে, যতদিন না তা হারিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cloth, Tent, Wall, Tree, Hill",
+          "bn": "কাপড়, তাঁবু, দেয়াল, গাছ, পাহাড়"
+        },
+        "p": [
+          {
+            "en": "What exactly was missing? Ibn Kathir names two things: they had no building to shelter them, and no trees to shade and cover them from the sun's heat. Al-Muyassar names the same two. At-Tabari starts from the land and adds a third: it had no mountain and no tree, and it would not bear a building for them to live in. Al-Qurtubi, explaining the words of Qatada, says that they had neither a mountain cave nor a house to shelter them from it.",
+            "bn": "ঠিক কী ছিল না তাদের? ইবন কাসীর দুটি জিনিসের নাম করেন: আশ্রয় দেওয়ার মতো কোনো দালান ছিল না, আর রোদের তাপ থেকে ছায়া দেওয়ার, ঢেকে রাখার মতো কোনো গাছ ছিল না। মুয়াসসারও এ দুটিরই কথা বলে। তাবারী শুরু করেন জমি থেকে, আর যোগ করেন তৃতীয়টি: সেখানে পাহাড় ছিল না, গাছ ছিল না, আর মাটি এমন ছিল যে তাতে বাস করার মতো দালান টিকত না। কুরতুবী কাতাদার কথা বোঝাতে গিয়ে বলেন, রোদ থেকে আশ্রয় নেওয়ার মতো না ছিল পাহাড়ের গুহা, না ছিল ঘর।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an widens the list to what a person wears. These people, it says, were not accustomed to using houses, tents and dress as protection against the sun. Al-Baghawi passes on from al-Kalbi that they were without clothing. Taken together, the commentaries move outward from the skin: cloth, tent, wall, tree, hill. These lists do not clash. The verse says sitran, a cover, without saying which, so every kind is denied, and each commentator names what he would have looked for.",
+            "bn": "মাআরিফুল কুরআন তালিকাটা বাড়িয়ে নিয়ে যায় গায়ের পোশাক পর্যন্ত। তাদের কথায়, ঘর, তাঁবু ও পোশাক দিয়ে রোদ ঠেকানোর অভ্যাস এ মানুষদের ছিল না। বাগাভীও কালবীর কাছ থেকে আনেন যে তাদের গায়ে কাপড় ছিল না। সব মিলিয়ে দেখলে তাফসীরগুলো শরীর থেকে ক্রমে বাইরের দিকে যায়: কাপড়, তাঁবু, দেয়াল, গাছ, পাহাড়। তালিকাগুলোর মধ্যে কোনো বিরোধ নেই। আয়াত বলেছে সিতরান, কোনো আড়াল, কোনটা তা বলেনি। না-বাচক বাক্যে এর মানে দাঁড়ায়, কোনো ধরনের আড়ালই ছিল না। যে তাফসীরকার যেটা খুঁজতেন, তিনি সেটারই নাম করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ground That Held No Walls",
+          "bn": "যে মাটিতে দেয়াল টিকত না"
+        },
+        "p": [
+          {
+            "en": "Why did they have no cover? Most of the answers point at the ground. Qatada, in at-Tabari, begins with the words it was mentioned to us, and says that they were in a place where no building would stay firm. Al-Hasan, also in at-Tabari, calls it a land that would not bear building. Ibn Jurayj, whom Ibn Kathir quotes, says that nothing was ever built there, and gives as the reason that their land had no mountain. In these reports the bareness belongs to the place before it belongs to the people.",
+            "bn": "তাদের আড়াল ছিল না কেন? বেশির ভাগ জবাব আঙুল তোলে মাটির দিকে। তাবারীর বর্ণনায় কাতাদা শুরু করেন 'আমাদের কাছে উল্লেখ করা হয়েছে' বলে। তারপর জানান, তারা থাকত এমন জায়গায় যেখানে কোনো দালান স্থির থাকত না। তাবারীতেই হাসান একে বলেন এমন জমি, যা দালানের ভার নিতে পারত না। ইবন কাসীর আনেন ইবন জুরাইজের কথা: সেখানে কখনো কিছুই তৈরি হয়নি, কারণ তাদের দেশে পাহাড় ছিল না। এসব বর্ণনায় শূন্যতা আগে ওই জায়গার, পরে ওই মানুষদের।"
+          },
+          {
+            "en": "As-Sa'di allows two other explanations. Either they had not equipped themselves with dwellings, which he puts down to their way of life, in words harsher than any in the verse. Or the sun was always with them, not setting for them in any way worth mentioning. He does not choose between them. He also names a part of the world as an example; it is left out here, because the verse names none. The commentators have given causes; the Qur'an gives only the fact.",
+            "bn": "সা'দী আরও দুটি ব্যাখ্যার জায়গা রাখেন। হয় তারা থাকার মতো ঘরের ব্যবস্থা করেনি, যার কারণ হিসেবে তিনি বলেন তাদের জীবনযাপনের ধরনের কথা, আর বলেন আয়াতের চেয়ে কড়া ভাষায়। নয়তো সূর্য সব সময় তাদের সঙ্গেই থাকত, বলার মতো করে অস্ত যেত না। দুটির কোনোটিই তিনি বেছে নেন না। উদাহরণ হিসেবে পৃথিবীর একটা এলাকার নামও করেন। আয়াতে কোনো নাম নেই বলে এখানে তা বাদ থাকল। তাফসীরকারেরা কারণ বলেছেন, কুরআন জানিয়েছে শুধু ঘটনাটুকু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Living Around the Heat",
+          "bn": "রোদ বুঝে দিন কাটানো"
+        },
+        "p": [
+          {
+            "en": "People without cover still have to live, and the reports say how. In Qatada's account they stayed in asrab, burrows in the ground, and when the sun had passed its height they came out to their livelihoods and their fields. In al-Hasan's account they went down into the water when the sun rose over them, and came out later to find food. Ibn Jurayj has both: they entered their burrows until the sun declined, or they entered the sea. Sa'id ibn Jubayr, in Ibn Kathir, says that their homes were caves and that most of their living came from fish.",
+            "bn": "আড়াল না থাকলেও মানুষকে বাঁচতে তো হয়। কীভাবে, তা বলে বর্ণনাগুলো। কাতাদার বর্ণনায় তারা থাকত আসরাবে, মানে মাটির নিচের গর্তে। সূর্য মাথার উপর থেকে হেলে গেলে বেরিয়ে আসত জীবিকার কাজে, খেতখামারে। হাসানের বর্ণনায় সূর্য উঠলে তারা পানিতে নেমে যেত, পরে উঠে এসে খাবার খুঁজত। ইবন জুরাইজের কথায় দুটোই আছে: সূর্য হেলে পড়া পর্যন্ত তারা গর্তে থাকত, অথবা সাগরে নেমে যেত। ইবন কাসীরের আনা বর্ণনায় সাঈদ ইবন জুবাইর বলেন, তাদের ঘর ছিল গুহা, আর জীবিকার বেশির ভাগ আসত মাছ থেকে।"
+          },
+          {
+            "en": "The accounts part over small things. In at-Tabari and Ibn Kathir, al-Hasan has them leave the water when the sun had set; in al-Baghawi and al-Qurtubi, when it had risen away from them. In the first two books he adds that this is the account of Samura (RA), and nothing there says that it goes back to the Prophet ﷺ. Al-Qurtubi finds no conflict between al-Hasan and Qatada: perhaps some of them went into the river and some into the burrows. At-Tabari had already joined the two with an or in his own explanation. These are reports, and the verse does not depend on them.",
+            "bn": "বর্ণনাগুলোর তফাত ছোটখাটো বিষয়ে। তাবারী ও ইবন কাসীরে হাসানের কথা হলো, সূর্য ডুবলে তারা পানি থেকে উঠত। বাগাভী ও কুরতুবীতে তা হলো, সূর্য তাদের থেকে উপরে উঠে গেলে। প্রথম দুই কিতাবে তিনি যোগ করেন, এটা সামুরা (রাঃ)-এর বর্ণনা। কথাটা নবী ﷺ পর্যন্ত পৌঁছায়, এমন কিছু সেখানে বলা নেই। হাসান আর কাতাদার কথায় কুরতুবী কোনো বিরোধ দেখেন না: হয়তো তাদের কেউ নদীতে নামত, কেউ ঢুকত গর্তে। তাবারীও আগেই নিজের ব্যাখ্যায় দুটিকে 'অথবা' দিয়ে জুড়েছিলেন। এগুলো বর্ণনা মাত্র, আয়াতের অর্থ এর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nameless in the Telling",
+          "bn": "নাম না-বলা এক জাতি"
+        },
+        "p": [
+          {
+            "en": "Who were they? The verse says qawm, a people, and Ibn Kathir explains it as umma, a nation. Al-Qurtubi notes that there is disagreement about them and sets out several names, cities and lines of descent. At-Tabari, in his comment on 18:91, and Ibn Kathir here carry a report that ties them to a real people. All of these are left out, because the reports disagree and the Qur'an gives no name. Al-Qurtubi himself remarks that the accounts of life without buildings indicate that there was no city there.",
+            "bn": "তারা কারা? আয়াত বলে কাওম, একটি জাতি। ইবন কাসীর এর অর্থ করেন উম্মাহ, মানে এক জনগোষ্ঠী। কুরতুবী জানান, তাদের পরিচয় নিয়ে মতভেদ আছে। তারপর তিনি কয়েকটি নাম, শহর ও বংশপরিচয় তুলে ধরেন। তাবারী ১৮:৯১ আয়াতের ব্যাখ্যায় আর ইবন কাসীর এখানে এমন এক বর্ণনা আনেন, যা তাদের একটি বাস্তব জাতির সঙ্গে মেলায়। এর সবই বাদ থাকল, কারণ বর্ণনাগুলো একে অন্যের সঙ্গে মেলে না, আর কুরআন কোনো নাম দেয়নি। কুরতুবী নিজেই বলেন, দালান ছাড়া জীবনের এসব কথা থেকে বোঝা যায় সেখানে কোনো শহর ছিল না।"
+          },
+          {
+            "en": "Other material is only mentioned here. Some reports give these people strange bodies, a traveller's tale tells of a visit to them, and Ibn Jurayj adds a story about an army. Al-Qurtubi also refers to a long narration, raised to the Prophet ﷺ, about two cities in the east and the west; he gives it no grading, and nothing in this reflection rests on it. None of the commentaries read here brings a narration on this verse that it calls sound.",
+            "bn": "আরও কিছু কথা এখানে শুধু উল্লেখ করা হলো। কোনো কোনো বর্ণনা এদের অদ্ভুত শরীরের কথা বলে, এক মুসাফিরের গল্পে আছে তাদের কাছে যাওয়ার কাহিনি, আর ইবন জুরাইজ জোড়েন এক বাহিনীর গল্প। কুরতুবী একটি লম্বা বর্ণনার কথাও বলেন, যা নবী ﷺ পর্যন্ত নিয়ে যাওয়া হয়েছে, পূর্ব ও পশ্চিমের দুই শহর নিয়ে। তিনি এর কোনো মান জানাননি, আর এই আলোচনার কিছুই এর উপর দাঁড়িয়ে নেই। এখানে পড়া কোনো তাফসীর এ আয়াতে এমন কোনো হাদীস আনেনি যাকে সে সহীহ বলেছে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes one people at one moment of a story. It does not blame them for what they lacked, and it licenses nothing against any living person or community. No nation, colour or region of today may be read into it, and no one who is poor, homeless or differently dressed may be looked down on because of it. What Ma'arif al-Qur'an says about the silence over their faith, and about how Dhul-Qarnayn dealt with them, is told in the reflections on 18:89 and 18:91.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এক কাহিনির এক মুহূর্তে একটি জাতির বর্ণনা দেয়। যা তাদের ছিল না, তার জন্য তাদের দোষ দেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধেও এটি কোনো কিছুর অনুমতি দেয় না। আজকের কোনো জাতি, গায়ের রং বা অঞ্চলকে এর ভেতরে পড়া চলে না। গরিব, গৃহহীন বা ভিন্ন পোশাকের কাউকে এ আয়াত দেখিয়ে ছোট করাও চলে না। তাদের ঈমান নিয়ে কুরআনের নীরবতা আর যুলকারনাইন তাদের সঙ্গে কী করেছিলেন, এ নিয়ে মাআরিফুল কুরআনের কথা আছে ১৮:৮৯ ও ১৮:৯১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Made, We Had Not Made",
+          "bn": "কাউকে দেওয়া, কাউকে না-দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Lam naj'al lahum: We had not made for them. The verse could have said that they had no cover. It says instead who had not given them one. The same verb stands in another surah with the opposite sense. In 16:80 and 16:81 Allah counts what ja'ala lakum, He made for you: rest in your houses, tents of hide, shade from what He created, shelters in the mountains, garments that protect you from the heat. The reflections on those two verses go through the gifts one by one.",
+            "bn": "লাম নাজআল লাহুম: আমি তাদের জন্য রাখিনি। আয়াত বলতে পারত, তাদের কোনো আড়াল ছিল না। তার বদলে বলেছে, আড়ালটা কে দেননি। একই ক্রিয়া আরেক সূরায় এসেছে উল্টো অর্থে। ১৬:৮০ ও ১৬:৮১ আয়াতে আল্লাহ একে একে বলেন জাআলা লাকুম, তিনি তোমাদের জন্য কী কী করে দিয়েছেন: ঘরে বিশ্রাম, চামড়ার তাঁবু, তাঁর সৃষ্টি থেকে ছায়া, পাহাড়ে আশ্রয়, গরম থেকে বাঁচানোর জামা। ওই দুই আয়াতের আলোচনায় নিয়ামতগুলোর কথা এক এক করে বলা আছে।"
+          },
+          {
+            "en": "Set side by side, the two lists meet almost item by item. Houses and tents, trees that give shade, hollows in the mountains, clothes: these are the covers the commentators find missing at the rising of the sun. The pairing is this article's own; none of the commentaries on this verse draws it. It says nothing about the worth of either people. It shows that a roof is a gift before it is an achievement, since here was a land where Allah had not given it, and the verse charges its people with nothing.",
+            "bn": "পাশাপাশি রাখলে দুটি তালিকা প্রায় প্রতিটি জিনিসে মিলে যায়। ঘর ও তাঁবু, ছায়া দেওয়া গাছ, পাহাড়ের গুহা, গায়ের কাপড়: সূর্যোদয়ের দেশে তাফসীরকারেরা ঠিক এই আড়ালগুলোই পান না। এভাবে মেলানো এ লেখার নিজের কাজ, এ আয়াতের কোনো তাফসীর তা করেনি। কোন জাতির মর্যাদা কতটা, সে কথা এতে নেই। এতে শুধু এটুকু বোঝা যায়, মাথার ছাদ আগে দান, পরে অর্জন। কারণ এমন এক দেশও ছিল যেখানে আল্লাহ তা দেননি। আর আয়াত সেখানকার মানুষের উপর কোনো দোষ চাপায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shade Enough to Share",
+          "bn": "ভাগ করে নেওয়ার মতো ছায়া"
+        },
+        "p": [
+          {
+            "en": "Most of us meet the morning sun through something: a curtain, a wall, a tree by the road, a sleeve. We rarely count these things, because they are there before we wake. This verse lets us see them by showing a place without them. In Sahih Muslim 2715 Anas (RA) relates how the Prophet ﷺ, on going to bed, praised Allah for food, drink and shelter, and remembered the many who have no one to shelter them. That narration is general and is not attached to this verse; its wording is in the reflection on 6:14.",
+            "bn": "আমাদের বেশির ভাগের কাছে সকালের রোদ আসে কিছু একটা পেরিয়ে: জানালার পর্দা, দেয়াল, পথের ধারের গাছ, জামার হাতা। এগুলো আমরা গুনি না, কারণ ঘুম ভাঙার আগে থেকেই এগুলো থাকে। এই আয়াত এমন এক জায়গা দেখায় যেখানে এসব নেই, আর তাতেই এগুলো চোখে পড়ে। সহীহ মুসলিম ২৭১৫-তে আনাস (রাঃ) জানান, নবী ﷺ বিছানায় গেলে খাবার, পানীয় ও আশ্রয়ের জন্য আল্লাহর প্রশংসা করতেন, আর স্মরণ করতেন সেই বহু মানুষকে যাদের আশ্রয় দেওয়ার কেউ নেই। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। এর কথাগুলো আছে ৬:১৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The next step is ours, not a commentator's. Someone near us meets the sun with nothing in between: a labourer at noon, a family whose roof has gone, a seller on the pavement with no awning. Why Allah gave cover to one and not to another the verse does not explain. What we can do is help a little shade reach someone. A bottle of water, an hour's rest in the worst of the day, a sheet of tin over a stall: each is small to the one who gives it.",
+            "bn": "পরের কথাটা আমাদের, কোনো তাফসীরকারের নয়। আমাদের কাছেই কেউ না কেউ রোদের মুখোমুখি হয় মাঝখানে কিছু ছাড়াই: ভরদুপুরের দিনমজুর, চাল উড়ে যাওয়া এক পরিবার, ফুটপাতে ছাউনি ছাড়া বসা দোকানি। আল্লাহ একজনকে আড়াল দিলেন, আরেকজনকে দিলেন না কেন, আয়াত তা বলেনি। যা পারি তা হলো, একটুখানি ছায়া কারও কাছে পৌঁছে দিতে। এক বোতল পানি, কড়া রোদের সময় এক ঘণ্টার বিশ্রাম, দোকানের মাথায় একখানা টিন। যে দেয়, তার কাছে এগুলো সামান্যই।"
+          },
+          {
+            "en": "There is also a question about how we look. Dhul-Qarnayn came with great means in his hands (18:84), and the verse records what he found: people, and the cover they did not have. It records no scorn from him. When I come upon someone whose life is barer than mine, what do I find first, the person or the lack? The verse puts the word qawm, a people, before it says anything about what was missing. That order is a small courtesy, and we can keep it.",
+            "bn": "আমরা কীভাবে তাকাই, সে প্রশ্নও আছে। যুলকারনাইন এসেছিলেন হাতে বিপুল উপায়-উপকরণ নিয়ে (১৮:৮৪)। আয়াত জানায় তিনি কী পেলেন: একদল মানুষ, আর যে আড়াল তাদের ছিল না। তাঁর দিক থেকে কোনো তাচ্ছিল্যের কথা আয়াতে নেই। আমার চেয়ে অভাবী কারও সামনে পড়লে আমি আগে কাকে পাই, মানুষটাকে, নাকি তার অভাবকে? কী ছিল না, সে কথা বলার আগেই আয়াত বলে কাওম, একদল মানুষ। এই আগে-পরেটুকু ছোট্ট এক সৌজন্য। আমরাও তা মেনে চলতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "18:91": {
     "sections": [
       {

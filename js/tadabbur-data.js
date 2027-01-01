@@ -78321,6 +78321,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not argue your way to a place near Allah; He is everyone's Lord, each carries his own deeds, and what you can offer Him is a sincere heart.",
     "lessonBn": "তর্ক করে আল্লাহর কাছের মানুষ হওয়া যায় না; তিনি সবারই রব, আমল যার যার, আর তাঁর সামনে আপনি যা পেশ করতে পারেন তা হলো খাঁটি মন।"
+  },
+  "18:90": {
+    "reflectionEn": "He has crossed the earth to where the sun comes up, and there he finds people with nothing between them and its light. The verse gives no name, no speech, no verdict. It tells us one thing about them: We had made for them no cover. I have never had to think about that sentence. Something has always stood between me and the morning: a curtain, a wall, a tree on the road, the sleeve on my arm. I did not count them, because they were there before I woke. Here is a place where they were not given, and so I can see that mine were. Who near me meets the day without them? And when I notice, do I see a person first, or only what is missing?",
+    "reflectionBn": "পৃথিবী পাড়ি দিয়ে তিনি পৌঁছেছেন সেখানে, যেখানে সূর্য ওঠে। দেখলেন এমন কিছু মানুষ, যাদের আর রোদের মাঝখানে কিছুই নেই। আয়াত তাদের নাম বলে না, তাদের মুখে কোনো কথা দেয় না, কোনো রায়ও দেয় না। শুধু একটা কথা জানায়: আমি তাদের জন্য কোনো আড়াল রাখিনি। এই বাক্য নিয়ে আমাকে কখনো ভাবতে হয়নি। আমার আর সকালের রোদের মাঝে সব সময়ই কিছু একটা ছিল: জানালার পর্দা, ঘরের দেয়াল, পথের ধারের গাছ, গায়ের জামার হাতা। এগুলো গুনিনি, কারণ ঘুম ভাঙার আগে থেকেই এগুলো ছিল। এখানে দেখছি এমন এক জায়গা, যেখানে এসব দেওয়া হয়নি। তাই বুঝতে পারি, আমারগুলো দেওয়া হয়েছে। আমার কাছাকাছি কে দিন শুরু করে এসব ছাড়া? আর চোখে পড়লে আমি কি আগে মানুষটাকে দেখি, নাকি শুধু তার অভাবটাকে?",
+    "pointsEn": [
+      "What stood between me and the heat or the cold today, and did I thank Allah for any of it?",
+      "Who do I pass each week who works or sleeps without shade, and what small cover could I offer?",
+      "When I meet someone whose life is barer than mine, what do I notice first, the person or what they lack?",
+      "Have I ever treated my comforts as proof that I am better than someone who was not given them?",
+      "When I have no shelter from a hardship, can I still plan my hours around it and go on with my work?"
+    ],
+    "pointsBn": [
+      "আজ গরম বা ঠান্ডা আর আমার মাঝখানে কী কী আড়াল ছিল? তার একটির জন্যও কি আল্লাহর শোকর করেছি?",
+      "প্রতি সপ্তাহে আমি কার পাশ দিয়ে যাই, যে ছায়া ছাড়া কাজ করে বা ঘুমায়? তাকে ছোট্ট কোন আড়ালটুকু দিতে পারি?",
+      "আমার চেয়ে অভাবী কারও সঙ্গে দেখা হলে আগে কী চোখে পড়ে, মানুষটা, নাকি তার যা নেই?",
+      "আমার আরাম-আয়েশকে কি কখনো এই প্রমাণ ভেবেছি যে, যাকে এসব দেওয়া হয়নি তার চেয়ে আমি ভালো?",
+      "কোনো কষ্ট থেকে বাঁচার আড়াল না থাকলেও কি আমি সময়টা গুছিয়ে নিয়ে নিজের কাজ চালিয়ে যেতে পারি?"
+    ],
+    "lessonEn": "Every cover over you, from roof to sleeve, was given before you noticed it. Thank Allah for it, and share some shade with those who have none, without looking down on them.",
+    "lessonBn": "মাথার ছাদ থেকে গায়ের জামা, আপনার প্রতিটি আড়াল আপনি খেয়াল করার আগেই দেওয়া হয়েছে। এর জন্য আল্লাহর শোকর করুন, আর যার আড়াল নেই তাকে ছোট না ভেবে নিজের ছায়ার ভাগ দিন।"
   }
 };
 
