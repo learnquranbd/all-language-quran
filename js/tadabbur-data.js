@@ -75841,6 +75841,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "He who hears you in the storm was carrying you in the good wind. Call on Him sincerely while things are calm, and thank Him before fear makes you promise to.",
     "lessonBn": "ঝড়ে যিনি আপনার ডাক শোনেন, অনুকূল বাতাসেও তিনিই আপনাকে বয়ে নিচ্ছিলেন। দিন শান্ত থাকতেই খাঁটি মনে তাঁকে ডাকুন, ভয়ে পড়ে কথা দেওয়ার আগেই শুকরিয়া আদায় করুন।"
+  },
+  "45:21": {
+    "reflectionEn": "Some thoughts are never said aloud; we simply live by them. One of them is that it will all come out the same in the end: the honest and the crooked, the one who prayed and the one who never cared. This verse takes that thought out of the heart, says it in plain words, and calls it a bad judgement. It does not point at anyone in the room. People who loved Allah used to stand at night over this verse and could not get past it, because they were asking about themselves. I know what my hands gathered today. Do I live as though it makes a difference? And if it does, what would I still like to change while I have a life to change it in?",
+    "reflectionBn": "কিছু ভাবনা আমরা কখনো মুখে বলি না, শুধু সেই মতো চলি। তেমন একটা ভাবনা হলো, শেষে গিয়ে সব সমান হয়ে যাবে: সৎ মানুষ আর অসৎ মানুষ, যে নামাজ পড়েছে আর যে কোনোদিন পরোয়াই করেনি। এ আয়াত ভাবনাটাকে মনের ভেতর থেকে টেনে বের করে, সোজা কথায় উচ্চারণ করে, তারপর বলে: ফয়সালাটা বড় মন্দ। আয়াত ঘরের কারও দিকে আঙুল তোলে না। আল্লাহকে যাঁরা ভালোবাসতেন, তাঁরা রাতে এ আয়াতে এসে দাঁড়িয়ে যেতেন, আর এগোতে পারতেন না। কারণ প্রশ্নটা তাঁরা করতেন নিজেকে নিয়ে। আজ আমার হাত কী কামাই করল, তা আমি জানি। আমি কি এমনভাবে চলি, যেন এতে সত্যিই কিছু আসে যায়? যদি আসে যায়, তবে বদলানোর মতো জীবন হাতে থাকতে থাকতে কোন জিনিসটা বদলাতে চাই?",
+    "pointsEn": [
+      "Where in my week do I act as if doing right and doing wrong will end up the same?",
+      "If I had to stand all night with one question about myself, which would it be?",
+      "What did my hands, feet and tongue gather today, and which part of it would I not want to keep?",
+      "When someone who does wrong seems to live well, what do I quietly conclude about Allah's justice?",
+      "Which good deed have I let slip because nobody seemed to notice the difference?"
+    ],
+    "pointsBn": [
+      "সপ্তাহের কোন কাজগুলোতে আমি এমনভাবে চলি, যেন ভালো করা আর মন্দ করার ফল শেষে একই হবে?",
+      "নিজেকে নিয়ে একটিমাত্র প্রশ্ন হাতে করে যদি সারা রাত দাঁড়াতে হতো, সেটা কোন প্রশ্ন?",
+      "আজ আমার হাত, পা আর জিহ্বা কী কী কামাই করেছে? তার কোনটুকু আমি নিজের কাছে রাখতে চাই না?",
+      "অন্যায় করেও কেউ যখন সুখে আছে বলে মনে হয়, তখন আল্লাহর ইনসাফ নিয়ে আমি মনে মনে কী ধরে নিই?",
+      "কেউ তফাতটা খেয়াল করে না ভেবে কোন নেক আমলটা আমি ছেড়ে দিয়েছি?"
+    ],
+    "lessonEn": "Do not live as though good and evil will come out equal: ask yourself tonight which side your deeds are on, and change what you can while you are alive.",
+    "lessonBn": "ভালো আর মন্দ শেষে সমান হয়ে যাবে, এমন ভেবে চলবেন না। আজ রাতেই নিজেকে জিজ্ঞেস করুন আপনার আমল কোন দিকে, আর বেঁচে থাকতে যা পারেন বদলে নিন।"
   }
 };
 

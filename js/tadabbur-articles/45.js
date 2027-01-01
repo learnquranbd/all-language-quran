@@ -1955,6 +1955,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "45:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Supposition Said Aloud",
+          "bn": "মনের ধারণা মুখে আনা"
+        },
+        "p": [
+          {
+            "en": "Am hasiba alladhina ijtarahu s-sayyi'ati an naj'alahum ka-lladhina amanu wa 'amilu s-salihati sawa'an mahyahum wa mamatuhum, sa'a ma yahkumun: or do those who have committed evil deeds suppose that We will make them like those who believe and do righteous deeds, equal in their life and their death? Evil is what they judge. In Arabic the verse is seventeen words. It follows 45:20, where the Qur'an is called insight for people, and guidance and mercy for those who are certain.",
+            "bn": "আম হাসিবাল্লাযীনাজ তারাহুস সায়্যিআতি আন নাজ'আলাহুম কাল্লাযীনা আমানূ ওয়া আমিলুস সালিহাতি সাওয়াআম মাহইয়াহুম ওয়া মামাতুহুম, সাআ মা ইয়াহকুমূন: যারা মন্দ কাজ কামাই করেছে তারা কি ভেবেছে, আমি তাদেরকে ঈমানদার ও সৎকর্মশীলদের মতো করে দেব, তাদের জীবন ও মরণ হবে সমান? কত মন্দ তাদের এ ফয়সালা! আরবিতে আয়াতটি সতেরো শব্দের। এর ঠিক আগে ৪৫:২০, যেখানে কুরআনকে বলা হয়েছে মানুষের জন্য অন্তর্দৃষ্টি, আর নিশ্চিত বিশ্বাসীদের জন্য হিদায়াত ও রহমত।"
+          },
+          {
+            "en": "A close question stands in 38:28: or should We treat those who believe and do righteous deeds like the corrupters in the land? The reflection there follows its wording. Set side by side, the two begin in different places. In 38:28 the first verb is Allah's own, shall We make. Here the first verb belongs to the people: do they suppose. So this verse first brings forward a thought about how things will turn out. It is spoken aloud, and then answered.",
+            "bn": "৩৮:২৮ আয়াতে কাছাকাছি একটা প্রশ্ন আছে: আমি কি ঈমানদার ও সৎকর্মশীলদেরকে যমীনে ফাসাদকারীদের মতো করে দেব? সে আয়াতের আলোচনা ওখানেই আছে। দুটিকে পাশাপাশি রাখলে দেখা যায়, শুরুটা দুই জায়গা থেকে। ৩৮:২৮-এর প্রথম ক্রিয়া আল্লাহর নিজের: আমি কি করে দেব। এখানে প্রথম ক্রিয়াটি ওই মানুষদের: তারা কি ভেবেছে। তাই এ আয়াত সবার আগে সামনে আনে একটা ভাবনাকে, শেষটা কেমন হবে তা নিয়ে। সেটা মুখে উচ্চারণ করে, তারপর জবাব দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Am, a Question That Denies",
+          "bn": "আম: যে প্রশ্ন নাকচ করে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi stops at the opening word. Am hasiba, he says, is a question joined to something before it, and its sense is inkar, denial; the Arabs allow it with nothing to join to when it comes in the middle of an address. Some, he reports, supply unspoken words from 45:19: Allah is the ally of the God-fearing, so do the idolaters know that, or do they suppose that We make them equal? Others call it the detached am, whose hidden question denies the supposing itself.",
+            "bn": "কুরতুবী থামেন একেবারে প্রথম শব্দে। তাঁর কথায়, আম হাসিবা আগের কথার সঙ্গে জোড়া একটি প্রশ্ন, আর এর অর্থ ইনকার, মানে নাকচ করা। কথার মাঝখানে এলে আরবরা আগে জোড়ার মতো কিছু না থাকলেও এমন প্রশ্ন ব্যবহার করে। তিনি জানান, কেউ কেউ এখানে ৪৫:১৯ থেকে কিছু না-বলা কথা ধরে নেন: আল্লাহ মুত্তাকীদের অভিভাবক, মুশরিকরা কি তা জানে, নাকি ভেবেছে আমি দুই দলকে সমান করব? অন্যরা বলেন, এটি বিচ্ছিন্ন আম। এর ভেতরে লুকানো প্রশ্নটি ওই ভাবনাকেই নাকচ করে।"
+          },
+          {
+            "en": "At-Tabari writes the denial out. Kalla, he says, no: Allah was never going to do that. He has set the two parties apart, and placed the party of faith in the Garden and the party of disbelief in the blazing Fire. Ibn Kathir puts the answer before the verse. Believers and disbelievers are not equal, he begins, and he quotes 59:20: not equal are the companions of the Fire and the companions of the Garden; the companions of the Garden are the ones who succeed.",
+            "bn": "নাকচের কথাটা তাবারী খুলে লেখেন। কাল্লা, তিনি বলেন, কখনোই না: আল্লাহ এমন করার নন। তিনি দুই দলকে আলাদা করে দিয়েছেন, ঈমানের দলকে রেখেছেন জান্নাতে আর কুফরের দলকে জ্বলন্ত আগুনে। ইবন কাসীর জবাবটা আনেন আয়াতেরও আগে। মুমিন আর কাফির সমান নয়, এই বলে তিনি শুরু করেন, তারপর ৫৯:২০ উদ্ধৃত করেন: জাহান্নামের অধিবাসী আর জান্নাতের অধিবাসী সমান নয়, জান্নাতের অধিবাসীরাই সফল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Evil Gathered by the Limbs",
+          "bn": "অঙ্গপ্রত্যঙ্গের মন্দ কামাই"
+        },
+        "p": [
+          {
+            "en": "The verb for committing is ijtarahu. Al-Qurtubi explains ijtirah as iktisab, acquiring, and says that the jawarih, the limbs, are named from it. Ibn Kathir glosses it: they did them and earned them. Al-Baghawi and al-Muyassar also say earned. In this form the verb occurs nowhere else in the Qur'an. Its simpler form is in 6:60, what you earned by day, and the reflection there gives at-Tabari's account of the root. The word pictures evil as something a person went out and collected.",
+            "bn": "কাজ করা বোঝাতে এখানে এসেছে ইজতারাহূ। কুরতুবী বলেন, ইজতিরাহ মানে ইকতিসাব, কামাই করা, আর জাওয়ারিহ, মানে অঙ্গপ্রত্যঙ্গ, নামটা এসেছে এখান থেকেই। ইবন কাসীরের ব্যাখ্যা: তারা সেগুলো করেছে ও কামিয়েছে। বাগাভী ও মুয়াসসারও কামাইয়ের কথাই বলেন। ক্রিয়াটির এই রূপ কুরআনে আর কোথাও নেই। এর সরল রূপ আছে ৬:৬০ আয়াতে, দিনে তোমরা যা কামাই করো, আর ধাতুটি নিয়ে তাবারীর ব্যাখ্যা সেখানকার আলোচনায় আছে। শব্দটার ছবিতে মন্দ এমন জিনিস, যা মানুষ নিজে বেরিয়ে গিয়ে কুড়িয়ে এনেছে।"
+          },
+          {
+            "en": "Who are these people? At-Tabari and al-Muyassar join three things to their evil deeds: they denied Allah's messengers, went against their Lord's command and worshipped others besides Him. Al-Baghawi says they earned acts of disobedience and disbelief. As-Sa'di does not mention disbelief in his description. He speaks of evildoers who sin much and fall short in what they owe their Lord, and sets against them people who fulfil those rights, avoid what angers Him and keep choosing His pleasure over their own desire.",
+            "bn": "এরা কারা? তাবারী ও মুয়াসসার মন্দ কাজের সঙ্গে আরও তিনটি কথা জোড়েন: এরা আল্লাহর রাসূলদের মিথ্যা বলেছে, রবের হুকুমের বিরোধিতা করেছে, আর তাঁকে ছাড়া অন্যের ইবাদত করেছে। বাগাভী বলেন, এরা কামাই করেছে নাফরমানি আর কুফর। সা'দী তাঁর বর্ণনায় কুফরের কথা তোলেন না। তিনি বলেন সেই মন্দকারীদের কথা, যারা অনেক গুনাহ করে আর রবের হক আদায়ে ত্রুটি করে। তাদের বিপরীতে রাখেন সেই মানুষদের, যারা রবের হক আদায় করে, তাঁর অসন্তুষ্টির কাজ থেকে দূরে থাকে, আর নিজের খেয়ালের চেয়ে তাঁর সন্তুষ্টিকে সব সময় আগে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Favoured Now, So Favoured Later",
+          "bn": "এখানে ভালো, তাই ওখানেও ভালো"
+        },
+        "p": [
+          {
+            "en": "Two commentators attach an occasion. Al-Baghawi says the verse came down about a few of the idolaters of Makkah who told the believers: if what you say is true, we will surely be favoured over you in the Hereafter as we have been favoured over you in this world. Al-Qurtubi has something near it under the words it is said: some idolaters claimed they would be given better in the Hereafter than the believer. He sets beside it the speaker of 41:50, who expects the best from his Lord if he is ever returned to Him.",
+            "bn": "দুজন তাফসীরকার নাযিলের উপলক্ষ উল্লেখ করেন। বাগাভী বলেন, আয়াতটি নাযিল হয়েছে মক্কার কয়েকজন মুশরিককে নিয়ে। তারা মুমিনদের বলেছিল: তোমাদের কথা যদি সত্যি হয়, তবে দুনিয়ায় যেমন আমরা তোমাদের চেয়ে বেশি পেয়েছি, আখিরাতেও তেমনি বেশি পাব। কুরতুবীর কাছেও কাছাকাছি একটা কথা আছে, বলা হয় শব্দ দিয়ে: কিছু মুশরিক দাবি করেছিল, আখিরাতে তাদের দেওয়া হবে মুমিনের চেয়ে ভালো জিনিস। এর পাশে তিনি রাখেন ৪১:৫০-এর সেই বক্তাকে, যে ভাবে রবের কাছে কখনো ফিরলেও তার জন্য ভালোটাই থাকবে।"
+          },
+          {
+            "en": "Before that, al-Qurtubi gives names from al-Kalbi. The doers of evil are 'Utba and Shayba, the sons of Rabi'a, and al-Walid ibn 'Utba; the believers are 'Ali, Hamza and 'Ubayda ibn al-Harith (RA), who met them in combat on the day of Badr. As he relays it, this says whom the verse means, not when it came down. Neither commentator gives a chain or names a collection, and the reports differ. They are set down here as found.",
+            "bn": "তার আগে কুরতুবী কালবী থেকে কয়েকটি নাম আনেন। মন্দকারীরা হলো রাবীআর দুই ছেলে উতবা ও শাইবা, আর ওয়ালীদ ইবন উতবা। ঈমানদাররা হলেন আলী, হামযা ও উবাইদা ইবনুল হারিস (রাঃ), যাঁরা বদরের দিন তাদের মুখোমুখি লড়েছিলেন। কুরতুবী যেভাবে কথাটা এনেছেন, তাতে বলা হয়েছে আয়াতটি কাদের বোঝায়, কখন নাযিল হয়েছে তা নয়। এসব বর্ণনার কোনো সনদ বা সংকলনের নাম দুজনের কেউই দেননি, আর বর্ণনাগুলোও পরস্পর আলাদা। যেমন পাওয়া গেছে, তেমনই এখানে রাখা হলো।"
+          },
+          {
+            "en": "The claim in al-Baghawi's report has a logic many people still know: I am doing well, so I must be well regarded. Ma'arif al-Qur'an, commenting on 45:21 and 45:22 together, grants the first half. Wrongdoers often do live in comfort while obedient people struggle. What it draws from this is the opposite conclusion, that a full reckoning must still be ahead, and the reflection on 45:22 follows that argument. Ease in this life is no certificate.",
+            "bn": "বাগাভীর বর্ণনায় যে দাবি, তার যুক্তিটা আজও অনেকের চেনা: আমি ভালো আছি, তার মানে আমার কদরও নিশ্চয়ই বেশি। মাআরিফুল কুরআন ৪৫:২১ ও ৪৫:২২ একসঙ্গে আলোচনা করে, আর প্রথম অর্ধেকটা মেনেও নেয়। অন্যায়কারীরা প্রায়ই আরামে থাকে, আর অনুগত মানুষেরা কষ্টে দিন কাটায়। কিন্তু এ থেকে তাফসীরটি টানে উল্টো সিদ্ধান্ত: পুরো হিসাব তাহলে এখনো সামনে। ৪৫:২২-এর আলোচনায় সে যুক্তি বিস্তারিত আছে। দুনিয়ার আরাম কারও মর্যাদার সনদ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sawa'an and Sawa'un",
+          "bn": "সাওয়াআন, সাওয়াউন: দুই পাঠ"
+        },
+        "p": [
+          {
+            "en": "The word for equal is recited in two ways. Sawa'an, the accusative printed above, is given by al-Baghawi to Hamza, al-Kisa'i, Hafs and Ya'qub; al-Qurtubi names Hamza, al-Kisa'i and al-A'mash for it, and says Abu 'Ubayd chose it. The others read sawa'un, the nominative. At-Tabari credits that to the general readers of Madinah and Basra and some of Kufa. His own judgement is that both are well-known readings, sound in meaning, and that whoever recites either is right.",
+            "bn": "সমান শব্দটি দুইভাবে পড়া হয়। সাওয়াআন, শেষে যবর দিয়ে, যেমনটা উপরে আছে। বাগাভী এ পাঠ দেন হামযা, কিসাঈ, হাফস ও ইয়াকুবের নামে। কুরতুবী নাম করেন হামযা, কিসাঈ ও আ'মাশের, আর জানান আবু উবাইদ এটিই বেছে নিয়েছেন। বাকিরা পড়েন সাওয়াউন, শেষে পেশ দিয়ে। তাবারী এ পাঠের কথা বলেন মদীনা ও বসরার সাধারণ কারীদের আর কুফার কয়েকজনের নামে। তাঁর নিজের রায়: দুটিই সুপরিচিত পাঠ, দুটির অর্থই সঠিক, আর যে যেটিই পড়ুক, সে ঠিক পড়েছে।"
+          },
+          {
+            "en": "With sawa'an, equality belongs to the thing supposed. Al-Baghawi spells it out: did they suppose that the life and death of the disbelievers would be like the life and death of the believers, equal? And he answers, kalla, no. On this reading nothing in the phrase states a fact about anyone's life or death. All of it sits inside the mistaken thought. At-Tabari notes that the nominative too can be made to carry this sense.",
+            "bn": "সাওয়াআন পড়লে সমান হওয়ার কথাটা থাকে ওই ধারণার ভেতরেই। বাগাভী খুলে বলেন: তারা কি ভেবেছে, কাফিরদের জীবন ও মরণ মুমিনদের জীবন ও মরণের মতোই হবে, সমান সমান? তারপর নিজেই জবাব দেন: কাল্লা, কখনোই না। এ পাঠে বাক্যাংশটি কারও জীবন বা মরণ নিয়ে কোনো তথ্য জানায় না। জীবন, মরণ আর সমান শব্দটি, সবই ওই ভুল ভাবনার অংশ। তাবারী জানান, পেশ দিয়ে পড়লেও এ অর্থ নেওয়া যায়।"
+          },
+          {
+            "en": "With sawa'un, a number of interpreters take the supposition to end at righteous deeds, and a new sentence to begin: equal are their life and their death. At-Tabari relays Mujahid's explanation: the believer is a believer in this world and the Hereafter, and the disbeliever a disbeliever in both. Each person's death then matches his own life. Al-Qurtubi first refers the phrase to the disbelievers alone, an evil life and a death like it, and then allows that it may cover both groups. Al-Baghawi refers it to both.",
+            "bn": "সাওয়াউন পড়লে একদল ব্যাখ্যাকারের মতে ধারণার কথাটা শেষ হয় সৎকাজ পর্যন্ত এসে, তারপর শুরু হয় নতুন বাক্য: তাদের জীবন ও মরণ সমান। তাবারী এখানে মুজাহিদের ব্যাখ্যা আনেন: মুমিন দুনিয়া ও আখিরাত দুই জায়গাতেই মুমিন, আর কাফির দুই জায়গাতেই কাফির। তখন অর্থ দাঁড়ায়, প্রত্যেকের মরণ তার নিজের জীবনের সঙ্গে মেলে। কুরতুবী কথাটা প্রথমে নেন শুধু কাফিরদের নিয়ে: মন্দ জীবন, মরণও তেমন। তারপর বলেন, এতে দুই দলকেই ধরা যেতে পারে। বাগাভী দুই দলকেই ধরেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parted in Life, Parted After",
+          "bn": "জীবনে আলাদা, পরেও আলাদা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records a comment from Qatada through his chain: \"By my life, the people parted in this world, and they parted at death, and so they differed in where they arrived\" (our translation). It follows the order of the verse, life and then death, and adds the destination. In his telling the separation begins while people are still living beside each other, and what comes later follows from it.",
+            "bn": "তাবারী নিজের সনদে কাতাদার একটি কথা আনেন: 'আমার জীবনের কসম, মানুষগুলো দুনিয়ায় আলাদা হয়ে গেছে, মরণের সময়ও আলাদা হয়েছে, তাই তাদের গন্তব্যও হয়েছে ভিন্ন' (আমাদের অনুবাদ)। কথাটা আয়াতের ক্রম ধরেই এগোয়, আগে জীবন, পরে মরণ, তারপর তিনি জোড়েন গন্তব্য। তাঁর বর্ণনায় এই আলাদা হওয়া শুরু হয় তখনই, যখন মানুষ পাশাপাশি বেঁচে আছে। পরে যা আসে, তা এরই ফল।"
+          },
+          {
+            "en": "The commentators place the difference with different weight. At-Tabari's paraphrase speaks of being made alike in the Hereafter. Ibn Kathir names both abodes: Allah does not make the righteous and the wicked equal, in the next home or here. As-Sa'di also speaks of both. Believers who do good have help, success, happiness and reward, sooner and later, each according to the measure of his good; the evildoers have anger, humiliation, punishment and misery in this world and the next.",
+            "bn": "তফাতটা কোথায়, তা নিয়ে তাফসীরকারদের জোর একেক জায়গায়। তাবারীর ব্যাখ্যায় কথা হলো আখিরাতে সমান করে দেওয়া নিয়ে। ইবন কাসীর দুই ঘরের কথাই বলেন: আল্লাহ নেককার আর পাপাচারীকে পরকালের ঘরেও সমান করেন না, এ ঘরেও না। সা'দীও দুটোর কথাই বলেন। সৎকর্মশীল ঈমানদারদের জন্য আছে সাহায্য, সফলতা, সুখ আর সওয়াব, এখনো, পরেও, যার যার নেকির পরিমাণ অনুযায়ী। আর মন্দকারীদের জন্য দুনিয়া ও আখিরাতে আছে গজব, লাঞ্ছনা, আযাব আর দুর্ভাগ্য।"
+          },
+          {
+            "en": "A reader may look around and ask where that difference is, since comfort is plainly shared out on other lines. At-Tabari, Ibn Kathir and as-Sa'di do not stop here to answer. Mujahid's explanation suggests one place to look: what a person is before Allah while he lives. Two people can share a street, a wage and an illness and still not be living the same life. That is this reflection's own inference from his words, not theirs.",
+            "bn": "পাঠক চারপাশে তাকিয়ে জিজ্ঞেস করতে পারেন, সেই তফাতটা কোথায়? আরাম তো দেখা যায় অন্য হিসাবে ভাগ হচ্ছে। তাবারী, ইবন কাসীর বা সা'দী এখানে থেমে এর জবাব দেন না। মুজাহিদের ব্যাখ্যা থেকে খোঁজার একটা জায়গা মেলে: বেঁচে থাকতে মানুষটা আল্লাহর সামনে কী। দুজন একই গলিতে থাকতে পারে, একই বেতন পেতে পারে, একই রোগে ভুগতে পারে, তবু দুজনের জীবন এক নয়। এটা মুজাহিদের কথা থেকে এ আলোচনার নিজের অনুমান। তাবারী, ইবন কাসীর বা সা'দীর কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Misjudging the Most Just",
+          "bn": "সবচেয়ে ন্যায়বানকে ভুল বোঝা"
+        },
+        "p": [
+          {
+            "en": "Sa'a ma yahkumun, evil is what they judge. The same words close 29:4, after another question that opens with am hasiba, and the reflection there shows a loose supposition hardening into a ruling. In 29:4 the evildoers suppose they can get ahead of Allah, so their error concerns His power. Here Ibn Kathir names a different target: evil is what they thought of Us and of Our justice, that We would make the righteous and the wicked equal.",
+            "bn": "সাআ মা ইয়াহকুমূন, কত মন্দ তাদের এ ফয়সালা। হুবহু এই কথায় শেষ হয় ২৯:৪ আয়াতও। সেখানেও প্রশ্ন শুরু হয় আম হাসিবা দিয়ে, আর একটা আলগা ধারণা কীভাবে শক্ত রায় হয়ে ওঠে, তা সেখানকার আলোচনায় আছে। ২৯:৪-এ মন্দকারীরা ভাবে আল্লাহর নাগাল এড়িয়ে যাবে, তাই তাদের ভুলটা তাঁর ক্ষমতা নিয়ে। এখানে ইবন কাসীর অন্য জায়গা দেখান: আমার সম্পর্কে আর আমার ইনসাফ সম্পর্কে তারা কত মন্দ ধারণা করেছে যে, আমি নেককার আর পাপাচারীকে সমান করে দেব।"
+          },
+          {
+            "en": "As-Sa'di says why the judgement is bad. It goes against the wisdom of the wisest of judges and the best of those who act justly; it contradicts sound minds and upright natures; and it opposes what the Books brought down and what the messengers told. The Qur'an puts the same challenge in 68:35 and 68:36, a link made here and not in these commentaries: shall We treat those who submit like the criminals? What is wrong with you? How do you judge?",
+            "bn": "ফয়সালাটা কেন মন্দ, সা'দী তা বলেন। যিনি সব বিচারকের সেরা বিচারক, সব ন্যায়বানের সেরা ন্যায়বান, এ ফয়সালা তাঁর হিকমতের উল্টো। সুস্থ বিবেক আর সরল স্বভাবও একে মানে না। কিতাবগুলো যা নিয়ে এসেছে, রাসূলেরা যা জানিয়েছেন, এ তারও বিপরীত। একই প্রশ্ন কুরআন তোলে ৬৮:৩৫ ও ৬৮:৩৬ আয়াতে। এ যোগসূত্র এই আলোচনার, তাফসীরগুলোর নয়: আমি কি অনুগতদেরকে অপরাধীদের মতো করে দেব? তোমাদের কী হলো? কেমন ফয়সালা করো তোমরা?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verse Until Morning",
+          "bn": "এক আয়াতে ভোর"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both pass on a memory from Masruq. A man of Makkah pointed out to him the place where Tamim ad-Dari (RA) used to stand, and said he had seen him there one night until morning, or nearly morning, reciting one verse of Allah's Book, bowing, prostrating and weeping. The verse was this one. Ibn Kathir has the same from at-Tabarani, in shorter form: Tamim stood a night until morning repeating it. None of the three grades the report. It describes a Companion's own practice.",
+            "bn": "মাসরূকের একটি স্মৃতি কুরতুবী ও বাগাভী দুজনেই আনেন। মক্কার এক লোক তাঁকে দেখিয়েছিল তামীম আদ-দারী (রাঃ) কোথায় দাঁড়াতেন। লোকটি বলেছিল, এক রাতে সে তাঁকে সেখানে দেখেছে ভোর পর্যন্ত, বা প্রায় ভোর পর্যন্ত। আল্লাহর কিতাবের একটিমাত্র আয়াত পড়ছেন, রুকু করছেন, সিজদা করছেন আর কাঁদছেন। আয়াতটি ছিল এটিই। ইবন কাসীর একই কথা আনেন তাবারানী থেকে, আরও সংক্ষেপে: তামীম এক রাতে ভোর পর্যন্ত দাঁড়িয়ে এ আয়াত বারবার পড়েছেন। তিনজনের কেউই বর্ণনাটির মান বলেননি। এটি একজন সাহাবীর নিজের আমলের বিবরণ।"
+          },
+          {
+            "en": "Al-Qurtubi adds two more nights. Someone named Bashir stayed with ar-Rabi' ibn Khuthaym, who rose to pray, came to this verse, and did not get past it until morning, weeping hard. Ibrahim ibn al-Ash'ath often saw al-Fudayl ibn 'Iyad repeat this verse and its like from the beginning of the night to its end, and then say: \"Would that I knew! Which of the two groups are you from?\" (our translation). In the telling, he seems to be speaking to himself.",
+            "bn": "কুরতুবী আরও দুটি রাতের কথা আনেন। বাশীর নামে একজন এক রাতে ছিলেন রাবী' ইবন খুসাইমের কাছে। রাবী' নামাজে দাঁড়ালেন, এ আয়াতে এসে পৌঁছালেন, তারপর অঝোরে কাঁদতে কাঁদতে ভোর পর্যন্ত আর এটি পেরোতে পারলেন না। ইবরাহীম ইবনুল আশআস প্রায়ই দেখতেন, ফুদাইল ইবন ইয়াদ রাতের শুরু থেকে শেষ পর্যন্ত এ আয়াত আর এর মতো আয়াত বারবার পড়ছেন, তারপর বলছেন: 'হায়, যদি জানতাম! দুই দলের কোনটির তুমি?' (আমাদের অনুবাদ)। বর্ণনা পড়ে মনে হয়, প্রশ্নটা তিনি করছেন নিজেকেই।"
+          },
+          {
+            "en": "Al-Qurtubi closes with a name the verse was given: mabkat al-'abidin, the weeping place of the worshippers, because, he says, it is muhkama, a verse firm and clear in meaning. Most of the commentators describe its evildoers as people who disbelieved. These worshippers believed, and still they stood before it as though the question were open for them. On a night spent with a single verse, the reflection on 5:118 has a report about the Prophet ﷺ himself.",
+            "bn": "শেষে কুরতুবী জানান, আয়াতটির একটা নাম ছিল: মাবকাতুল আবিদীন, ইবাদতকারীদের কান্নার জায়গা। কারণ হিসেবে বলেন, এটি মুহকাম, অর্থাৎ এর অর্থ পাকা ও পরিষ্কার। বেশির ভাগ তাফসীরকার এ আয়াতের মন্দকারীদের বর্ণনা দেন কুফরকারী হিসেবে। এই ইবাদতকারীরা ছিলেন ঈমানদার, তবু তাঁরা এর সামনে এমনভাবে দাঁড়াতেন, যেন প্রশ্নটা তাঁদের জন্যও খোলা। একটিমাত্র আয়াত নিয়ে রাত কাটানোর কথা খোদ নবী ﷺ সম্পর্কেও বর্ণিত আছে, ৫:১১৮-এর আলোচনায় তা পাওয়া যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked of Oneself Alone",
+          "bn": "প্রশ্নটা শুধু নিজেকে"
+        },
+        "p": [
+          {
+            "en": "That is also the limit of the verse in our hands. It describes people who do evil and suppose it will make no difference, and it licenses nothing against any living person or community. It gives no one leave to place a neighbour, a relative or a rival among them. On hadith, Ibn Kathir brings one report through Abu Dharr (RA) and himself calls it gharib, so it is only mentioned; the commentaries read here attach no sound hadith to the verse.",
+            "bn": "আয়াতটি আমাদের হাতে কতদূর যায়, তার সীমাও এখানেই। এটি সেই মানুষদের বর্ণনা দেয়, যারা মন্দ কাজ করে আর ভাবে এতে কিছু আসে যায় না। কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। প্রতিবেশী, আত্মীয় বা প্রতিপক্ষকে ওই দলে ফেলার অধিকারও কেউ পায় না। হাদীসের কথা বললে, ইবন কাসীর আবু যর (রাঃ)-এর সূত্রে একটি বর্ণনা আনেন আর নিজেই তাকে গরীব বলেন, তাই শুধু উল্লেখ রইল। এখানে পড়া তাফসীরগুলো আয়াতটির সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          },
+          {
+            "en": "What remains is al-Fudayl's question, and it can be asked in an ordinary week. Recite the verse once in a night prayer, slowly, and stay with it before moving on. Then take one thing your hands gathered that day which you would not want to be raised with, and begin to put it right: return it, apologise, stop. Take one good deed that seemed to make no difference, and do it again tomorrow. The verse says the difference is real.",
+            "bn": "বাকি থাকে ফুদাইলের প্রশ্নটা, আর সাধারণ একটা সপ্তাহেও তা করা যায়। রাতের নামাজে একবার আয়াতটা ধীরে পড়ুন, সামনে এগোনোর আগে একটু থামুন। তারপর সেদিন নিজের হাতে কামানো এমন একটা জিনিস বেছে নিন, যা নিয়ে আপনি পুনরুত্থিত হতে চান না। সেটা শোধরানো শুরু করুন: ফিরিয়ে দিন, মাফ চান, থেমে যান। আর এমন একটা নেক আমল নিন, যেটাতে কিছু আসে যায় না বলে মনে হয়েছিল। কাল সেটা আবার করুন। আয়াত বলছে, তফাতটা সত্যি।"
+          }
+        ]
+      }
+    ]
+  },
   "45:22": {
     "sections": [
       {
