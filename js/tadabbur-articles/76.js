@@ -1359,6 +1359,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "76:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "So, After the Gift",
+          "bn": "উপহারের পরেই 'তাই'"
+        },
+        "p": [
+          {
+            "en": "Fa-sbir li-hukmi rabbika wa-la tuti' minhum athiman aw kafura: so be patient for the decision of your Lord, and do not obey from among them a sinner or an ungrateful one. The verse has nine Arabic words and two commands, one to hold on and one to refuse. It opens with fa, so, which ties it to what came before. In 76:23 Allah tells the Prophet ﷺ that it is He who sent the Qur'an down to him. The patience follows from that.",
+            "bn": "ফাসবির লিহুকমি রাব্বিকা ওয়ালা তুতি' মিনহুম আছিমান আও কাফূরা: তাই আপনার রবের ফয়সালার জন্য ধৈর্য ধরুন, আর তাদের মধ্যে কোনো পাপাচারী বা অকৃতজ্ঞের আনুগত্য করবেন না। আরবিতে নয়টি শব্দ, নির্দেশ দুটি: একটি ধরে রাখার, অন্যটি ফিরিয়ে দেওয়ার। শুরুতে আছে 'ফা', মানে তাই। এই ছোট্ট অক্ষর আয়াতটিকে আগের কথার সঙ্গে বেঁধে দেয়। ৭৬:২৩ আয়াতে আল্লাহ নবী ﷺ-কে জানান, কুরআন তিনিই তাঁর উপর নাজিল করেছেন। ধৈর্যের নির্দেশ আসে সেই কথার সূত্র ধরে।"
+          },
+          {
+            "en": "The commentators hear the link differently. Ibn Kathir paraphrases: just as I honoured you with what I sent down to you, be patient with His decree, and know that He will manage your affairs well. At-Tabari says on 76:23 that the Qur'an was sent down as a trial and a test from Allah, and here he writes: be patient with what your Lord has tested you with. As-Sa'di finds in 76:23 itself the command to carry out the Qur'an's orders fully, and to be patient in doing so.",
+            "bn": "এই যোগসূত্র তাফসীরকারেরা একেকজন একেকভাবে শোনেন। ইবন কাসীর কথাটা এভাবে খুলে বলেন: আপনার উপর যা নাজিল করেছি তা দিয়ে যেমন আপনাকে সম্মানিত করেছি, তেমনি তাঁর ফয়সালায় ধৈর্য ধরুন, আর জেনে রাখুন তিনি আপনার কাজ সুন্দরভাবে সামলাবেন। তাবারী ৭৬:২৩ আয়াতে বলেন, কুরআন নাজিল হয়েছে আল্লাহর পক্ষ থেকে পরীক্ষা হিসেবে। আর এখানে লেখেন: আপনার রব যা দিয়ে আপনাকে পরীক্ষা করেছেন, তাতে ধৈর্য ধরুন। সা'দী ৭৬:২৩ আয়াতের ভেতরেই কুরআনের হুকুম পুরোপুরি পালনের আর তাতে ধৈর্য ধরার নির্দেশ দেখতে পান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Decision Heard Several Ways",
+          "bn": "ফয়সালা বলতে কী বোঝায়"
+        },
+        "p": [
+          {
+            "en": "What is the hukm, the decision, that calls for patience? At-Tabari answers with duties: the obligations his Lord laid on him, the delivery of His messages, and upholding what the revelation bound him to. Al-Qurtubi begins with the decree of your Lord, then relays ad-Dahhak from Ibn 'Abbas (RA): be patient with the harm of the idolaters; so have I decreed. Next come the words: it was then abrogated by the verse of fighting. Al-Qurtubi does not weigh them, and no other commentary read here mentions an abrogation.",
+            "bn": "যে হুকম বা ফয়সালার জন্য ধৈর্য চাওয়া হচ্ছে, সেটা কী? তাবারীর উত্তরে আছে দায়িত্বের কথা: রব তাঁর উপর যা ফরজ করেছেন, রবের বার্তা পৌঁছে দেওয়া, আর ওহী তাঁকে যা পালন করতে বলেছে তা ধরে রাখা। কুরতুবী শুরু করেন 'আপনার রবের ফয়সালা' অর্থ দিয়ে। তারপর ইবন আব্বাস (রাঃ) থেকে দাহহাকের বর্ণনা আনেন: মুশরিকদের কষ্ট দেওয়ায় ধৈর্য ধরুন, আমি এমনই ফয়সালা করেছি। এরপরই আছে এ কথা: পরে যুদ্ধের আয়াত দিয়ে এটি রহিত হয়েছে। কুরতুবী কথাটি যাচাই করেন না, আর এখানে পড়া অন্য কোনো তাফসীরে রহিত হওয়ার উল্লেখ নেই।"
+          },
+          {
+            "en": "Al-Qurtubi adds two readings without saying who held them. In one, the patience is for the acts of obedience Allah has ruled upon him. In the other, it becomes waiting: await Allah's judgement, since He has promised you help against them, and do not hurry it, for it will certainly come. As-Sa'di joins two senses. There is the ruling of decree, which is not to be resented, and the ruling of religion, which is to be carried on with, no obstacle holding him back. The Muyassar says much the same.",
+            "bn": "কুরতুবী আরও দুটি ব্যাখ্যা আনেন, তবে সেগুলো কার তা বলেন না। একটিতে ধৈর্য মানে আল্লাহ যেসব ইবাদত ও আনুগত্যের হুকুম দিয়েছেন তাতে লেগে থাকা। অন্যটিতে ধৈর্য হয়ে যায় অপেক্ষা: আল্লাহর ফয়সালার অপেক্ষা করুন, কারণ তিনি তাদের বিরুদ্ধে আপনাকে সাহায্যের ওয়াদা দিয়েছেন। তাড়াহুড়া করবেন না, তা আসবেই। সা'দী দুটি অর্থকে এক জায়গায় আনেন। একটি তাকদীরের ফয়সালা, যাতে অসন্তুষ্ট হওয়া চলে না। অন্যটি দ্বীনের হুকুম, যার উপর চলতে হয়, কোনো বাধায় থামা যায় না। মুয়াসসারের কথাও প্রায় একই।"
+          },
+          {
+            "en": "So the patience faces three ways: bearing what people do, carrying what Allah commands, and waiting for what He has promised. None of these writers calls another reading wrong. The same phrase, be patient for the decision of your Lord, stands in 52:48 and 68:48, and the reflections there follow the word hukm further. In 52:48 it leads to the assurance that he is in Allah's sight, and in 68:48 to a warning drawn from the companion of the fish. Only here does it lead straight to a refusal.",
+            "bn": "তাহলে ধৈর্যের দিক তিনটি: মানুষের দেওয়া কষ্ট সওয়া, আল্লাহর হুকুম বয়ে চলা, আর তাঁর ওয়াদার জন্য অপেক্ষা করা। এই লেখকদের কেউ অন্যের ব্যাখ্যাকে ভুল বলেন না। 'আপনার রবের ফয়সালার জন্য ধৈর্য ধরুন' কথাটি ৫২:৪৮ ও ৬৮:৪৮ আয়াতেও আছে, হুকম শব্দের আরও আলোচনা সেই দুই আয়াতের আলোচনায় পাবেন। ৫২:৪৮ আয়াতে এর পরে আসে আশ্বাস, তিনি আল্লাহর চোখের সামনেই আছেন। ৬৮:৪৮ আয়াতে আসে মাছওয়ালার ঘটনা থেকে নেওয়া সতর্কতা। কেবল এখানেই কথাটি সোজা গিয়ে পৌঁছায় এক প্রত্যাখ্যানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Athim and Kafur Side by Side",
+          "bn": "পাশাপাশি আছিম আর কাফূর"
+        },
+        "p": [
+          {
+            "en": "Athim comes from ithm, sin. Al-Qurtubi explains it as a person who has sin upon him, at-Tabari ties it to committing acts of disobedience to Allah, and as-Sa'di says: a doer of sin and disobedience. Kafur can carry ingratitude as well as disbelief, and at-Tabari keeps both. He describes a person who denies Allah's favours and bounties to him, and so disbelieves in Him and worships something else. Near the start of the surah, in 76:3, the same word stands opposite shakir, the thankful.",
+            "bn": "আছিম এসেছে ইছম থেকে, মানে পাপ। কুরতুবীর ব্যাখ্যায় সে পাপের অধিকারী। তাবারী শব্দটিকে জোড়েন আল্লাহর নাফরমানির কাজে লিপ্ত হওয়ার সঙ্গে। সা'দী বলেন, যে পাপ ও নাফরমানি করে। কাফূর শব্দে অকৃতজ্ঞতা আর কুফর দুই অর্থই থাকতে পারে, তাবারী দুটোই রাখেন। তিনি এমন মানুষের কথা বলেন, যে তার উপর আল্লাহর নিয়ামত ও অনুগ্রহ অস্বীকার করে, আর তাই তাঁকে অবিশ্বাস করে অন্যের ইবাদত করে। সূরার শুরুর দিকে ৭৬:৩ আয়াতে এই শব্দটিই দাঁড়িয়ে আছে শাকির বা কৃতজ্ঞের উল্টো দিকে।"
+          },
+          {
+            "en": "Are these two kinds of person, or one? Ibn Kathir separates them: the athim is wicked in his deeds, the kafur disbelieving in his heart. Al-Qurtubi relays another division without a name: the athim is the hypocrite, and the kafur is the disbeliever who shows his disbelief. The Muyassar speaks of one sunk in desires and one extreme in disbelief and misguidance. Ibn Zayd, as at-Tabari reports him, joins the two: the athim is the sinning wrongdoer, and so is the kafur; all of this is one.",
+            "bn": "এরা কি দুই রকম মানুষ, নাকি একই? ইবন কাসীর আলাদা করেন: আছিম কাজে পাপাচারী, কাফূর অন্তরে অবিশ্বাসী। কুরতুবী কারও নাম না দিয়ে আরেকটি ভাগ আনেন: আছিম হলো মুনাফিক, আর কাফূর সেই কাফির যে নিজের কুফর প্রকাশ করে। মুয়াসসার বলে দুজনের কথা: একজন প্রবৃত্তিতে ডুবে আছে, আরেকজন কুফর ও গোমরাহিতে সীমা ছাড়িয়েছে। তাবারীর বর্ণনায় ইবন যায়দ দুটোকে মিলিয়ে দেন: আছিম হলো পাপী জালিম, কাফূরও তা-ই; সব মিলিয়ে একই।"
+          },
+          {
+            "en": "These answers do not line up. For Ibn Kathir the kafur is known by what is in the heart; in the unnamed view he is the person who hides nothing. They are left here as their authors gave them. What the readings share is that both words describe a stance towards Allah: disobeying Him, or denying Him and what He gave. Neither word names a tribe, a family or a trade, and neither is a label the verse hands to its reader for use on others.",
+            "bn": "উত্তরগুলো এক সুতোয় গাঁথা নয়। ইবন কাসীরের কাছে কাফূরের পরিচয় অন্তরের ভেতরে। নামহীন মতটিতে কাফূর সে-ই, যে কিছুই লুকায় না। যাঁর কথা যেমন, এখানে তেমনই রাখা হলো। মিল এক জায়গায়: দুটি শব্দই আল্লাহর প্রতি মানুষের অবস্থান বোঝায়। কেউ তাঁর নাফরমানি করে, কেউ তাঁকে আর তাঁর দেওয়া নিয়ামতকে অস্বীকার করে। কোনো শব্দই গোত্র, পরিবার বা পেশার নাম নয়। অন্যের গায়ে সেঁটে দেওয়ার জন্য আয়াত পাঠকের হাতে কোনো তকমাও তুলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Or and Not And",
+          "bn": "'এবং' নয়, কেন 'অথবা'"
+        },
+        "p": [
+          {
+            "en": "Between the two words stands aw, or. Is the Prophet ﷺ told to avoid only one of them? No commentator here reads it so. Al-Qurtubi gives az-Zajjaj's answer: aw is stronger here than and. Say do not obey Zayd and 'Amr, and a man who obeys only one of them has not disobeyed you, since you forbade the two together. Say or, and each of them, taken alone, is someone to be refused.",
+            "bn": "দুটি শব্দের মাঝখানে আছে 'আও', মানে অথবা। তাহলে কি নবী ﷺ-কে দুজনের কেবল একজনকে এড়াতে বলা হচ্ছে? এখানকার কোনো তাফসীরকার তা বলেন না। কুরতুবী যাজ্জাজের উত্তর আনেন: এখানে 'এবং'-এর চেয়ে 'অথবা' বেশি জোরালো। ধরুন বললেন, যায়দ এবং আমরের কথা মানবে না। কেউ শুধু একজনের কথা মানলে সে আপনার অবাধ্য হলো না, কারণ আপনি দুজনকে একসঙ্গে মানতে নিষেধ করেছিলেন। কিন্তু 'অথবা' বললে দুজনের প্রত্যেকেই আলাদাভাবে এমন মানুষ হয়ে যায়, যার কথা মানা যাবে না।"
+          },
+          {
+            "en": "Al-Farra' takes another road. In al-Qurtubi's wording, he says aw stands here in the place of la, as if the verse said: nor an ungrateful one. At-Tabari has him say that it stands in the place of and, and that in denials, questions and conditions it can carry the sense of nor. Both quote the same lines of verse, where a mourner measures his grief against a bereaved mother's, and or plainly means nor.",
+            "bn": "ফাররা যান অন্য পথে। কুরতুবীর ভাষ্যে তিনি বলেন, 'আও' এখানে 'লা'-এর জায়গায় বসেছে, যেন আয়াতটি বলছে: কোনো অকৃতজ্ঞেরও না। তাবারীর বর্ণনায় তাঁর কথা হলো, শব্দটি এখানে 'এবং'-এর জায়গায়, আর না-বাচক, প্রশ্ন ও শর্তের বাক্যে এতে 'এটাও না' অর্থ আসতে পারে। দুজনেই একই কবিতার পঙ্‌ক্তি আনেন। সেখানে এক শোকার্ত মানুষ সন্তানহারা মায়ের শোকের সঙ্গে নিজের শোক মাপে, আর 'অথবা' সেখানে পরিষ্কারভাবেই 'এটাও না' বোঝায়।"
+          },
+          {
+            "en": "Al-Baghawi is the briefest: the sense is and, he says, with the alif being an added letter. Al-Qurtubi also uses this verse as an example elsewhere. On 51:39 he cites it for or in the sense of and; on 7:98 he cites it for the or that takes in either of two things. The explanations differ, yet they arrive at the same meaning. The sinner is not to be obeyed, nor the ungrateful, nor the two together.",
+            "bn": "সবচেয়ে ছোট কথা বাগাভীর: অর্থ হলো 'এবং অকৃতজ্ঞ', আলিফটি বাড়তি অক্ষর। কুরতুবী অন্য জায়গায়ও এ আয়াতকে উদাহরণ হিসেবে আনেন। ৫১:৩৯ আয়াতের আলোচনায় দেখান, 'অথবা' কখনো 'এবং' অর্থে আসে। ৭:৯৮ আয়াতের আলোচনায় দেখান সেই 'অথবা', যা দুটি জিনিসের যেকোনোটিকেই ধরে। ব্যাখ্যা আলাদা, অথচ সবাই এসে মেলে একই অর্থে। পাপাচারীর কথা মানা যাবে না, অকৃতজ্ঞের কথাও না, দুজন একসঙ্গে হলেও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Threat and Two Offers",
+          "bn": "এক হুমকি আর দুই প্রস্তাব"
+        },
+        "p": [
+          {
+            "en": "Two reports put names to the pair. At-Tabari introduces the first with it was said: Qatada held that the words came down about Abu Jahl. In a second line, through Ma'mar, Qatada says it had reached him that Abu Jahl vowed to tread on Muhammad's neck if he saw him praying, and that Allah then sent down this sentence. Al-Qurtubi has the same from Ma'mar, and al-Baghawi places it at the time when prayer was made obligatory for the Prophet ﷺ.",
+            "bn": "দুটি বর্ণনা এই দুজনের নাম বলে। প্রথমটি তাবারী আনেন 'বলা হয়েছে' কথাটি দিয়ে: কাতাদার মতে কথাগুলো নাজিল হয়েছে আবু জাহল সম্পর্কে। মা'মারের সূত্রে আরেক বর্ণনায় কাতাদা বলেন, তাঁর কাছে এ খবর পৌঁছেছে যে আবু জাহল বলেছিল, মুহাম্মাদকে নামাজ পড়তে দেখলে সে তাঁর ঘাড় মাড়িয়ে দেবে। তখন আল্লাহ এই বাক্য নাজিল করেন। কুরতুবীও মা'মারের সূত্রে একই কথা আনেন। বাগাভী ঘটনাটি রাখেন সেই সময়ে, যখন নবী ﷺ-এর উপর নামাজ ফরজ হলো।"
+          },
+          {
+            "en": "The second comes from Muqatil, in al-Baghawi and al-Qurtubi. The sinner was 'Utba ibn Rabi'a and the ungrateful al-Walid ibn al-Mughira, as al-Baghawi has it. They asked the Prophet ﷺ to turn back from this matter. 'Utba offered his daughter in marriage without a dower, and al-Walid offered money until he was satisfied. Tafsir al-Jalalayn names the same two men, then allows that every sinner and every disbeliever may be meant.",
+            "bn": "দ্বিতীয় বর্ণনা মুকাতিলের, আছে বাগাভী ও কুরতুবীতে। বাগাভীর ভাষ্যে আছিম হলো উতবা ইবন রাবীআ, আর কাফূর ওয়ালীদ ইবনুল মুগীরা। তারা নবী ﷺ-কে এ কাজ থেকে ফিরে আসতে বলেছিল। উতবা প্রস্তাব দেয়, মোহর ছাড়াই নিজের মেয়েকে তাঁর সঙ্গে বিয়ে দেবে। ওয়ালীদ বলে, তিনি খুশি না হওয়া পর্যন্ত সম্পদ দিয়ে যাবে। তাফসীরে জালালাইন এই দুজনেরই নাম নেয়, তারপর জানায়, প্রত্যেক পাপাচারী ও প্রত্যেক কাফিরও উদ্দেশ্য হতে পারে।"
+          },
+          {
+            "en": "None of these books grades either account here, so both stay as reports, not as an established occasion. Nor does any of them attach a saying of the Prophet ﷺ to this verse. The threat itself is in al-Bukhari (4958), from Ibn 'Abbas (RA), and in Muslim (2797), from Abu Hurayrah (RA). Al-Bukhari's report names no verse, and Muslim's names verses of Surah 96. The reflections on 96:11 and 96:15 give the wording.",
+            "bn": "এসব কিতাবের কোনোটিই এখানে বর্ণনা দুটির মান বলে না। তাই দুটোই বর্ণনা হিসেবে থাকল, প্রতিষ্ঠিত শানে নুযুল হিসেবে নয়। এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদিসও এগুলোতে নেই। হুমকির ঘটনাটি অবশ্য বুখারীতে আছে (৪৯৫৮), ইবন আব্বাস (রাঃ) থেকে, আর মুসলিমে আছে (২৭৯৭), আবু হুরায়রা (রাঃ) থেকে। বুখারীর বর্ণনা কোনো আয়াতের নাম নেয় না, মুসলিমের বর্ণনা বলে ৯৬ নম্বর সূরার আয়াতের কথা। হাদিস দুটির ভাষা আছে ৯৬:১১ ও ৯৬:১৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to One Already Standing",
+          "bn": "যিনি অটল, তাঁকেই বলা"
+        },
+        "p": [
+          {
+            "en": "The words are addressed to the Prophet ﷺ, and nothing in the texts read here says that he obeyed such people or leaned towards them. The story of the offers tells only what was put to him. Ibn Kathir hears a command to go on: if the disbelievers and the hypocrites want to turn you from what was sent down to you, do not obey them; convey it, and rely on Allah, for He will protect you from the people. That promise is the subject of 5:67.",
+            "bn": "কথাটা বলা হচ্ছে নবী ﷺ-কে। তিনি এমন লোকের কথা মেনেছিলেন বা তাদের দিকে ঝুঁকেছিলেন, এখানে পড়া কোনো তাফসীরে তা নেই। প্রস্তাবের বর্ণনায় আছে শুধু তাঁর সামনে কী রাখা হয়েছিল। ইবন কাসীর এখানে এগিয়ে চলার নির্দেশ শোনেন: আপনার উপর যা নাজিল হয়েছে তা থেকে কাফির ও মুনাফিকরা ফেরাতে চাইলে তাদের কথা মানবেন না। তা পৌঁছে দিন, আল্লাহর উপর ভরসা করুন, কারণ মানুষের হাত থেকে তিনিই আপনাকে রক্ষা করবেন। সেই ওয়াদার কথা আছে ৫:৬৭ আয়াতে।"
+          },
+          {
+            "en": "The Qur'an gives him this refusal in other places too, often with something to do beside it. In 25:52 it is striving with the Qur'an, in 33:48 relying on Allah, in 96:19 prostrating and drawing near. Here the companion is patience, and it comes first. The commentators do not explain that order. As our own reflection: someone who cannot wait for Allah's decision is easily hurried into someone else's.",
+            "bn": "কুরআন তাঁকে এই প্রত্যাখ্যানের নির্দেশ অন্য জায়গাতেও দিয়েছে, অনেক সময় পাশে একটা কাজও দিয়েছে। ২৫:৫২ আয়াতে তা কুরআন দিয়ে জোর চেষ্টা, ৩৩:৪৮ আয়াতে আল্লাহর উপর ভরসা, ৯৬:১৯ আয়াতে সিজদা করা আর কাছে আসা। এখানে সঙ্গী হলো ধৈর্য, আর সেটাই এসেছে আগে। এই ক্রমের কারণ তাফসীরকারেরা বলেননি। আমাদের নিজেদের ভাবনা এটুকু: আল্লাহর ফয়সালার জন্য যে অপেক্ষা করতে পারে না, অন্যের ফয়সালায় তাকে তাড়িয়ে নেওয়া সহজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Order Refused, Not the Person",
+          "bn": "ফেরানো হয় নির্দেশ, মানুষ নয়"
+        },
+        "p": [
+          {
+            "en": "How wide is the refusal? At-Tabari fences it with one phrase: do not obey, in disobedience to Allah, a sinner or an ungrateful one among the idolaters of your people. Al-Jalalayn's wider reading has the same fence: obey neither of them in what he may call you to of sin or disbelief. As-Sa'di has in view stubborn opponents who want to turn him back, and says such people order only what their own desires want.",
+            "bn": "এই প্রত্যাখ্যানের সীমা কতদূর? তাবারী একটি কথা দিয়ে বেড়া টেনে দেন: আল্লাহর নাফরমানির কাজে আপনার কওমের মুশরিকদের কোনো পাপাচারী বা অকৃতজ্ঞের কথা মানবেন না। জালালাইনের ব্যাপক ব্যাখ্যাতেও একই বেড়া: পাপ বা কুফরের যে দিকেই ডাকুক, দুজনের কারও কথা মানবেন না। সা'দীর চোখের সামনে আছে সেই একগুঁয়ে বিরোধীরা, যারা তাঁকে ফিরিয়ে দিতে চায়। তিনি বলেন, এমন লোক হুকুম দেয় কেবল নিজের মন যা চায় তারই।"
+          },
+          {
+            "en": "So the verse is no licence to disobey whoever is in charge. Parents, teachers, employers and officials give many orders that involve no sin, and this verse does not speak of those. The Qur'an shows the shape of a right refusal in 31:15: parents who press a child to associate partners with Allah are not obeyed in that, and are still kept company with kindness. The general hadith on obeying except in sin, al-Bukhari (7144), is given in the reflection on 4:59; it is not a comment on this verse.",
+            "bn": "তাই দায়িত্বে যিনিই থাকুন, তাঁর অবাধ্য হওয়ার ছাড়পত্র এ আয়াত নয়। মা-বাবা, শিক্ষক, মালিক, কর্মকর্তা অনেক নির্দেশ দেন যাতে কোনো গুনাহ নেই। আয়াতটি সেসব নিয়ে কথা বলছে না। ঠিকভাবে ফিরিয়ে দেওয়ার চেহারা কুরআন দেখায় ৩১:১৫ আয়াতে: মা-বাবা শিরক করতে চাপ দিলে সে কথায় আনুগত্য নেই, তবু তাঁদের সঙ্গে থাকতে হবে সদ্ভাবে। গুনাহ ছাড়া অন্য কাজে আনুগত্যের সাধারণ হাদিসটি, বুখারী (৭১৪৪), আছে ৪:৫৯ আয়াতের আলোচনায়। সেটি এ আয়াতের ব্যাখ্যা হিসেবে আসেনি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes people in Makkah who were pressing the Prophet ﷺ to leave what he was sent with. It describes what it describes, and it licenses nothing against any living person or community. No one may take the words sinner and ungrateful and pin them on a neighbour, a relative, a rival or a leader. Nor does refusing an order permit insult, a broken promise or unfair dealing with the person who gave it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মক্কার সেই লোকদের কথা বলে, যারা নবী ﷺ-কে তাঁর আনা বার্তা ছাড়তে চাপ দিচ্ছিল। যা বর্ণনা করে তা এটুকুই। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না। 'পাপাচারী' আর 'অকৃতজ্ঞ' শব্দ দুটি তুলে নিয়ে প্রতিবেশী, আত্মীয়, প্রতিদ্বন্দ্বী বা নেতার গায়ে সেঁটে দেওয়ার অধিকার কারও নেই। কারও নির্দেশ ফিরিয়ে দিলেই তাকে অপমান করা, ওয়াদা ভাঙা বা তার সঙ্গে বেইনসাফি করাও জায়েজ হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Yes Is Spoken",
+          "bn": "মুখে 'হ্যাঁ' আসার আগে"
+        },
+        "p": [
+          {
+            "en": "The passage does not leave patience without support. As-Sa'di closes his comment by noting that standing in Allah's worship helps a person to be patient, and that is his bridge to 76:25, the Lord's name morning and evening. Ma'arif al-Qur'an calls the worship that follows a remedy for the persecution. The reflection on 76:25 takes it up from there. The order is worth keeping in mind: revelation, patience, refusal, then remembrance.",
+            "bn": "ধৈর্যকে একা ফেলে রাখা হয়নি। সা'দী তাঁর আলোচনা শেষ করেন এই বলে যে আল্লাহর ইবাদতে দাঁড়ানো মানুষকে ধৈর্য ধরতে সাহায্য করে। এভাবেই তিনি ৭৬:২৫ আয়াতে যান, যেখানে আছে সকাল-সন্ধ্যায় রবের নাম। পরের আয়াতগুলোর ইবাদতকে মাআরিফুল কুরআন বলে নির্যাতনের ওষুধ। সেখান থেকে বাকি কথা ৭৬:২৫ আয়াতের আলোচনায়। ক্রমটা মনে রাখার মতো: আগে ওহী, তারপর ধৈর্য, তারপর প্রত্যাখ্যান, তারপর জিকির।"
+          },
+          {
+            "en": "Whatever the standing of the two reports, they picture two ways a person gets moved: by fear and by favour. What follows is our own application. A manager wants a false figure on a form and hints at trouble. A friend offers an easy profit and asks me not to ask where it comes from. I may refuse politely and still lose by it, and the verse does not promise a quick return. It asks for patience with the decision of my Lord. So before the next yes, I can stop long enough to ask what it would make me leave.",
+            "bn": "বর্ণনা দুটির মান যা-ই হোক, মানুষকে নড়ানোর দুটি পথ সেখানে দেখা যায়: ভয় আর লোভ। এরপরের কথাগুলো আমাদের নিজেদের প্রয়োগ। অফিসের বড় কর্তা ফরমে একটা মিথ্যা সংখ্যা বসাতে বলেন, না বসালে ঝামেলার ইঙ্গিতও দেন। বন্ধু সহজ লাভের প্রস্তাব আনে, সঙ্গে বলে দেয়, টাকা কোথা থেকে আসছে জানতে চেয়ো না। ভদ্রভাবে ফিরিয়ে দিয়েও আমার ক্ষতি হতে পারে। আয়াত তাড়াতাড়ি ফল পাওয়ার ওয়াদা দেয় না, চায় রবের ফয়সালায় ধৈর্য। তাই পরের 'হ্যাঁ' বলার আগে একটু থেমে ভাবতে পারি, এটা বললে আমাকে কী ছাড়তে হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "76:25": {
     "sections": [
       {

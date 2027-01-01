@@ -74463,6 +74463,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When an argument has run its course, say where you yourself stand before Allah, keep the invitation open, and leave the outcome to the One who sees His servants.",
     "lessonBn": "তর্ক যখন আর এগোয় না, তখন আল্লাহর সামনে আপনি নিজে কোথায় দাঁড়িয়ে তা বলুন, দাওয়াতের দরজা খোলা রাখুন, আর ফলাফল ছেড়ে দিন তাঁর হাতে, যিনি বান্দাদের দেখছেন।"
+  },
+  "76:24": {
+    "reflectionEn": "The verse before this one says who sent the Qur'an down. The next word is so. So be patient for your Lord's decision, and do not obey, among those pressing you, a sinner or an ungrateful one. One command asks me to stay where my Lord has put me. The other asks me not to be moved by whoever wants me somewhere else. Neither tells me to hate anyone, or to go about deciding who is a sinner. What I can weigh is the request. Does it ask me to leave something Allah has asked of me? Then the answer is no, whether the voice is charming or harsh. If it does not, I can listen with courtesy. Whose voice moved me this week, and where did it take me?",
+    "reflectionBn": "কুরআন কে নাজিল করেছেন, আগের আয়াত সে কথা জানিয়ে দিয়েছে। তার পরের শব্দটাই 'তাই'। তাই আপনার রবের ফয়সালার জন্য ধৈর্য ধরুন, আর যারা চাপ দিচ্ছে তাদের কোনো পাপাচারী বা অকৃতজ্ঞের কথা মানবেন না। প্রথম নির্দেশ বলে, রব যেখানে রেখেছেন সেখানে থাকো। দ্বিতীয়টি বলে, যে তোমাকে সেখান থেকে সরাতে চায় তার টানে নড়ো না। কাউকে ঘৃণা করতে বলা হয়নি, কে পাপী তা ঠিক করে বেড়াতেও বলা হয়নি। আমি যা মাপতে পারি তা হলো অনুরোধটা। এতে কি আল্লাহর চাওয়া কিছু ছাড়তে হবে? তাহলে উত্তর 'না', গলা মিষ্টি হোক বা কড়া। তা না হলে ভদ্রভাবে শুনতে বাধা নেই। এ সপ্তাহে কার কথায় আমি নড়েছি, আর গিয়ে দাঁড়িয়েছি কোথায়?",
+    "pointsEn": [
+      "Which decision of my Lord am I finding hardest to be patient with right now: something that happened, something He asked of me, or something that has not come yet?",
+      "When did I last say yes to a request I knew was wrong, and was it fear or a favour that moved me?",
+      "Can I refuse what someone asks and still speak to them kindly the next morning?",
+      "Do I ever use the words sinner or ungrateful for other people when I should be looking for them in myself?",
+      "What would I lose this month if I politely refused the one thing I know I should not do, and can I leave that loss with Allah?"
+    ],
+    "pointsBn": [
+      "রবের কোন ফয়সালায় ধৈর্য ধরা এখন আমার কাছে সবচেয়ে কঠিন: যা ঘটে গেছে, যা তিনি আমার কাছে চেয়েছেন, নাকি যা এখনো আসেনি?",
+      "অন্যায় জেনেও শেষ কবে কারও অনুরোধে 'হ্যাঁ' বলেছি? ভয়ে বলেছিলাম, নাকি কিছু পাওয়ার আশায়?",
+      "কারও কথা ফিরিয়ে দিয়েও কি পরদিন সকালে তার সঙ্গে নরম গলায় কথা বলতে পারি?",
+      "'পাপী' বা 'অকৃতজ্ঞ' শব্দ দুটো কি আমি অন্যের গায়ে লাগাই, যখন নিজের ভেতরেই খোঁজা দরকার ছিল?",
+      "যে কাজটা করা উচিত নয় বলে জানি, এ মাসে সেটা ভদ্রভাবে ফিরিয়ে দিলে আমার কী হারাবে? সেই ক্ষতিটুকু কি আল্লাহর হাতে ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "Stay patient with what your Lord has decided, and when anyone asks you to leave what He asked of you, refuse the request without wronging the person.",
+    "lessonBn": "রবের ফয়সালায় ধৈর্য ধরে থাকুন। আল্লাহ যা চেয়েছেন তা কেউ ছাড়তে বললে অনুরোধটা ফিরিয়ে দিন, তবে মানুষটির উপর অন্যায় করবেন না।"
   }
 };
 
