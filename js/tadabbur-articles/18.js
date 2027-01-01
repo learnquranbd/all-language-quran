@@ -8663,6 +8663,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:86": {
+    "sections": [
+      {
+        "h": {
+          "en": "As Far as the Road Went",
+          "bn": "পথ যেখানে গিয়ে ফুরায়"
+        },
+        "p": [
+          {
+            "en": "Hatta idha balagha maghriba sh-shamsi wajadaha taghrubu fi 'aynin hami'atin wa-wajada 'indaha qawma: until, when he reached the setting of the sun, he found it setting in a spring of dark mud, and he found near it a people. Then a voice: qulna ya dha l-qarnayn, We said, O Dhul-Qarnayn, either you punish or you adopt towards them goodness. Twenty-four Arabic words hold an arrival, a sight, a meeting and a choice. The road that brought him here is the subject of 18:85.",
+            "bn": "হাত্তা ইযা বালাগা মাগরিবাশ শামসি ওয়াজাদাহা তাগরুবু ফী আইনিন হামিআতিন ওয়া ওয়াজাদা ইনদাহা কাওমা: অবশেষে যখন সে সূর্যাস্তের জায়গায় পৌঁছাল, সে দেখল সূর্য ডুবছে কালো কাদার এক প্রস্রবণে, আর তার কাছে পেল একদল মানুষ। তারপর এক ডাক, কুলনা ইয়া যাল কারনাইন: আমরা বললাম, হে যুলকারনাইন, হয় তুমি শাস্তি দেবে, নয় তাদের সঙ্গে ভালো আচরণ বেছে নেবে। আরবিতে চব্বিশটি শব্দ। তার ভেতরে একটা পৌঁছানো, একটা দৃশ্য, একটা সাক্ষাৎ আর একটা এখতিয়ার। যে পথ তাঁকে এখানে আনল, তার কথা আছে ১৮:৮৫ আয়াতে।"
+          },
+          {
+            "en": "What did he reach? The commentaries that explain it describe a limit on land. Ma'arif al-Qur'an says he came to the far edge of the west, beyond which no one lived. Al-Qurtubi carries the same from al-Qaffal, who had it from some of the scholars: he came to the end of settled country on the western side. Ibn Kathir's refusal of the tales that send him to the sun's own place in the sky is told in the reflection on 18:87.",
+            "bn": "তিনি পৌঁছালেন কোথায়? যেসব তাফসীর এর ব্যাখ্যা দেয়, তাদের বর্ণনায় জায়গাটা স্থলভাগেরই এক সীমানা। মাআরিফুল কুরআন বলে, তিনি এসেছিলেন পশ্চিমের শেষ প্রান্তে, যার ওপারে আর জনবসতি ছিল না। কুরতুবী একই কথা আনেন কাফফালের বরাতে, আর কাফফাল তা পেয়েছেন কিছু আলেমের কাছ থেকে: পশ্চিম দিকে আবাদি জমি যেখানে শেষ, তিনি সেখানে পৌঁছেছিলেন। যেসব গল্প তাঁকে আকাশে সূর্যের নিজের জায়গায় নিয়ে যায়, ইবন কাসীর সেগুলো মানেননি। সে কথা আছে ১৮:৮৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Eye Found There",
+          "bn": "চোখে যা ধরা পড়ল"
+        },
+        "p": [
+          {
+            "en": "The verb is wajadaha, he found it, and it has a person behind it. Most of the commentaries read here explain the sight from where he stood. The Muyassar writes that he found the sun fi mar'a l-'ayn, as the eye sees, as though it were setting in the spring, and as-Sa'di uses the same expression. How he, Ibn Kathir and Ma'arif al-Qur'an picture that sunset is told in the reflection on 18:87. What belongs here is the word found. On this explanation the verse tells what met one traveller's eye, at one place and one hour.",
+            "bn": "ক্রিয়াটি ওয়াজাদাহা, সে তাকে পেল বা দেখল। দেখার পেছনে একজন মানুষ আছেন। এখানকার বেশির ভাগ তাফসীর দৃশ্যটা বোঝায় তাঁর দাঁড়ানোর জায়গা থেকে। মুয়াসসার লেখে, ফী মারআল আইন, অর্থাৎ চোখের দেখায় সূর্য যেন ওই প্রস্রবণে ডুবছে। সা'দীও একই শব্দ ব্যবহার করেন। সেই সূর্যাস্তের ছবি তিনি, ইবন কাসীর ও মাআরিফুল কুরআন কীভাবে আঁকেন, তা আছে ১৮:৮৭ আয়াতের আলোচনায়। এখানে দেখার বিষয় 'পেল' শব্দটি। এই ব্যাখ্যায় আয়াত জানায়, এক জায়গায়, এক মুহূর্তে, একজন মুসাফিরের চোখে কী ধরা পড়েছিল।"
+          },
+          {
+            "en": "Al-Qaffal's report, in al-Qurtubi, argues the point from the surah itself. He did not reach the body of the sun and touch it, it says, for the sun is far too great to enter any spring of the earth; he found it so fi ra'y al-'ayn, in the eye's view, just as we watch it on level ground seem to go into the land. Then it turns to the eastern journey. There he finds the sun rising on a people (18:90), and that, it says, does not mean that the sun touches them or clings to them. It means they are the first it rises on.",
+            "bn": "কুরতুবীর আনা কাফফালের কথাটি যুক্তি টানে এই সূরা থেকেই। তাতে বলা হয়েছে, তিনি সূর্যের গায়ে পৌঁছে তা ছুঁয়ে ফেলেননি, কারণ পৃথিবীর কোনো প্রস্রবণে ঢোকার তুলনায় সূর্য অনেক বড়। তিনি এমন দেখেছেন ফী রা'য়িল আইন, চোখের দেখায়, যেমন সমতল জমিতে আমরা দেখি সূর্য যেন মাটিতে ঢুকে যাচ্ছে। এরপর আসে পূর্বের সফর। সেখানে তিনি সূর্যকে এক জাতির উপর উঠতে দেখেন (১৮:৯০)। তার মানে এ নয় যে সূর্য তাদের গায়ে লেগে ওঠে। মানে শুধু এই, সূর্য সবার আগে ওঠে তাদের উপর।"
+          },
+          {
+            "en": "Another explanation works on the small word in. Al-Baghawi quotes it from al-Qutaybi, whose name al-Qurtubi writes as al-Qutabi. In al-Baghawi he allows two senses: that a muddy spring lay beside the setting sun, or that this is the eye's view. In al-Qurtubi he allows that the sun sets behind the spring, or along with it, or beside it, a particle standing in the place of another. There he also allows that this spring may be part of the sea, which comes close to Ibn Kathir's reading of the sight as the surrounding ocean. All of these are offered only as possibilities.",
+            "bn": "আরেকটি ব্যাখ্যা ছোট্ট 'ফী' বা 'মধ্যে' শব্দটি নিয়ে। বাগাভী এটি আনেন কুতাইবীর কাছ থেকে, কুরতুবী যাঁর নাম লেখেন কুতাবী। বাগাভীর বর্ণনায় তিনি দুটি অর্থ সম্ভব মনে করেন: ডুবন্ত সূর্যের পাশে ছিল এক কাদাময় প্রস্রবণ, অথবা এটা চোখের দেখা। কুরতুবীর বর্ণনায় তাঁর মতে সূর্য ডুবতে পারে প্রস্রবণের পেছনে, তার সঙ্গে, কিংবা তার পাশে। এক অব্যয় তখন আরেকটির জায়গায় বসেছে। সেখানে তিনি এ-ও বলেন, প্রস্রবণটি সাগরের অংশ হতে পারে। ইবন কাসীর দৃশ্যটাকে পড়েন চারপাশ ঘিরে থাকা মহাসাগর হিসেবে, কথাটা তার কাছাকাছি। এর সবই বলা হয়েছে কেবল সম্ভাবনা হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dark Mud or Hot Water",
+          "bn": "কালো কাদা, না গরম পানি"
+        },
+        "p": [
+          {
+            "en": "The word that describes the spring is recited in two ways, and both are established. One is hami'a, with a hamza, from ham'a, black mud. The other is hamiya, with a long a and no hamza, meaning hot. At-Tabari gives hami'a to some readers of Madina and Basra, and hamiya to a group from Madina and most of the readers of Kufa. Al-Baghawi and al-Qurtubi both name Hamza and al-Kisa'i for hamiya; al-Baghawi adds Abu Ja'far and the reciter Abu Bakr. Each list also holds a name that is unclear in the text read here, so this is not the full list. All outside the lists, both say, read hami'a.",
+            "bn": "প্রস্রবণের বর্ণনায় যে শব্দ, তা তিলাওয়াত হয় দুইভাবে, আর দুটিই প্রতিষ্ঠিত। একটি হামিআ, হামযাসহ, হামআ শব্দ থেকে, মানে কালো কাদা। অন্যটি হামিয়া, টেনে পড়া আ দিয়ে, হামযা ছাড়া, মানে গরম। তাবারী হামিআ পান মদিনা ও বসরার কিছু কারীর কাছে। হামিয়া পান মদিনার একদল আর কুফার বেশির ভাগ কারীর কাছে। বাগাভী ও কুরতুবী দুজনেই হামিয়া পাঠে নাম করেন হামযা ও কিসাঈর। বাগাভী সঙ্গে যোগ করেন আবু জাফর ও কারী আবু বকরকে। দুজনের তালিকাতেই আরও নাম আছে, যা এখানে পড়া লেখায় স্পষ্ট নয়। তাই উপরের নামগুলো পুরো তালিকা নয়। দুজনেই বলেন, তাঁদের তালিকার বাইরের সবাই পড়েন হামিআ।"
+          },
+          {
+            "en": "Al-Qurtubi explains the first word through the language of wells. Of a well people say hama'tu, I cleared its mud out, and hami'at, its mud became plentiful; so a spring that is hami'a is one thick with black mud. Ibn Kathir ties it to the verse about the making of man from hama' masnun (15:28), where the same word for mud appears. At-Tabari relays the same sense from Qatada, black mud, and from Mujahid, who uses another word for mud, tha't. What such mud does to the colour of the water is told in the reflection on 18:87.",
+            "bn": "প্রথম শব্দটা কুরতুবী বোঝান কূপের ভাষা দিয়ে। কূপের বেলায় লোকে বলে হামা'তু, আমি এর কাদা তুলে ফেলেছি। আবার বলে হামিআত, এতে কাদা বেড়ে গেছে। তাই হামিআ প্রস্রবণ মানে কালো কাদায় ভরা প্রস্রবণ। ইবন কাসীর শব্দটা মেলান হামাইন মাসনূন থেকে মানুষ সৃষ্টির আয়াতের সঙ্গে (১৫:২৮), কাদার শব্দটা সেখানেও একই। তাবারী একই অর্থ আনেন কাতাদার কাছ থেকে, যিনি বলেন কালো কাদা। মুজাহিদের কাছ থেকেও আনেন, যিনি বোঝান কাদার আরেকটি আরবি শব্দ দিয়ে, সা'ত। এমন কাদায় পানির রং কেমন দেখায়, তা আছে ১৮:৮৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Spring, Described Twice",
+          "bn": "প্রস্রবণ এক, বর্ণনা দুই"
+        },
+        "p": [
+          {
+            "en": "Does one reading push the other out? At-Tabari says no. They are, in his judgement, two readings widespread in the recitation of the cities, each with a sound sense, and neither spoils the other. The spring can be hot and also have mud and clay in it. Whoever recites hamiya describes it by its heat; whoever recites hami'a describes it by its mud. He gives this answer about the words and the spring, and does not take up the question of how the sight appeared to the eye.",
+            "bn": "এক পাঠ কি অন্যটিকে সরিয়ে দেয়? তাবারীর জবাব, না। তাঁর বিচারে দুটিই নানা শহরের তিলাওয়াতে ছড়িয়ে থাকা পাঠ। প্রতিটির সঠিক অর্থ আছে, আর একটি অন্যটিকে নষ্ট করে না। প্রস্রবণ গরম হতে পারে, আবার তাতে কাদামাটিও থাকতে পারে। যিনি হামিয়া পড়েন তিনি বলছেন এর তাপের কথা, যিনি হামিআ পড়েন তিনি বলছেন এর কাদার কথা। তাবারীর এ জবাব শব্দ দুটি আর প্রস্রবণ নিয়ে। দৃশ্যটা চোখে কেমন লেগেছিল, সে প্রশ্ন তিনি তোলেননি।"
+          },
+          {
+            "en": "Ibn Kathir agrees that the two meanings do not exclude each other, and al-Qurtubi also allows them to be joined: it was hot, and it had mud. Al-Qurtubi then adds a further possibility, that hamiya may itself come from the word for mud, its hamza softened into a ya. The Muyassar does the joining without comment. Its single sentence speaks of a hot spring with black clay. Two reciters may stand side by side here, each giving a true word about one place.",
+            "bn": "ইবন কাসীরও বলেন, দুই অর্থে কোনো বিরোধ নেই। কুরতুবীর কাছেও দুটিকে মেলানো চলে: প্রস্রবণ ছিল গরম, আর তাতে কাদাও ছিল। কুরতুবী আরেকটি সম্ভাবনা যোগ করেন। হামিয়া শব্দটি নিজেও কাদার শব্দ থেকে আসতে পারে, হামযা নরম হয়ে ইয়া হয়ে গেছে। মুয়াসসার কোনো মন্তব্য ছাড়াই দুটিকে মিলিয়ে দেয়। তার এক বাক্যেই আছে কালো কাদার গরম প্রস্রবণ। এখানে দুই কারী পাশাপাশি দাঁড়াতে পারেন, একই জায়গা নিয়ে দুজনের কথাই সত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Companions Recited It Differently",
+          "bn": "সাহাবীদের দুই রকম তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "The difference goes back to the first generations. At-Tabari carries reports in which Ibn Abbas (RA) recites hami'a and explains it as having black mud, while Mu'awiya (RA), and in another report Amr ibn al-As (RA), recite hamiya. Ibn Abbas is also reported, by a different chain, to have explained hamiya as hot, and al-Hasan al-Basri recited it that way. The reports say the question was put to Ka'b al-Ahbar, who knew the earlier scriptures, and that he spoke of mud. In one report he begins by saying: you know the Qur'an better than I do.",
+            "bn": "এ পার্থক্য প্রথম যুগ থেকেই চলে আসছে। তাবারীর আনা বর্ণনায় ইবন আব্বাস (রাঃ) পড়েন হামিআ, আর বোঝান কালো কাদাওয়ালা বলে। মুআবিয়া (রাঃ) পড়েন হামিয়া, আরেক বর্ণনায় আমর ইবনুল আস (রাঃ)-ও তা-ই। আবার ভিন্ন সনদে এসেছে, ইবন আব্বাস হামিয়ার অর্থ বলেছেন গরম। হাসান বসরীও এভাবেই পড়তেন। বর্ণনাগুলো বলে, প্রশ্নটা নেওয়া হয়েছিল কা'ব আল-আহবারের কাছে, আগের কিতাবগুলো যাঁর জানা ছিল। তিনি বলেন কাদার কথা। একটি বর্ণনায় তাঁর প্রথম কথাটাই ছিল: কুরআন আপনারা আমার চেয়ে ভালো জানেন।"
+          },
+          {
+            "en": "At-Tabari does not let that answer decide the matter; after relating it he still upholds both recitations. There is also a narration, in Abu Dawud and at-Tirmidhi, that traces hami'a through Ubayy ibn Ka'b (RA) to the Prophet ﷺ. At-Tirmidhi calls it gharib, known only by this route, and holds that what is sound is the recitation reported from Ibn Abbas himself. So it is mentioned here and nothing is rested on it. On the meeting and the choice that follow, the commentaries read here attach no hadith.",
+            "bn": "তাবারী ওই জবাব দিয়ে ব্যাপারটার ফয়সালা করেন না। বর্ণনাগুলো আনার পরও তিনি দুই তিলাওয়াতকেই বহাল রাখেন। আবু দাউদ ও তিরমিযীতে একটি বর্ণনা আছে, যা হামিআ পাঠটিকে উবাই ইবন কা'ব (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত নিয়ে যায়। তিরমিযী একে গরীব বলেন, কেবল এই এক সূত্রেই জানা। তাঁর মতে সহীহ হলো ইবন আব্বাসের নিজের তিলাওয়াত হিসেবে যা এসেছে। তাই এখানে শুধু উল্লেখ থাকল, এর উপর কিছু দাঁড় করানো হলো না। পরের সাক্ষাৎ আর এখতিয়ারের অংশে এখানকার তাফসীরগুলো কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only the Word Qawm",
+          "bn": "শুধু একটা শব্দ, কাওম"
+        },
+        "p": [
+          {
+            "en": "Wa-wajada 'indaha qawma: and he found near it a people. The verb he found comes a second time, and now what he finds can look back at him. Near what? Al-Baghawi and Ma'arif al-Qur'an say near the spring; al-Qurtubi says near the spring or near its end; the Muyassar and as-Sa'di say at the place of the setting. As for who they were, the verse gives a single indefinite noun. Ibn Kathir explains it as a nation among the nations, and adds that they are said to have been a great one, from the children of Adam.",
+            "bn": "ওয়া ওয়াজাদা ইনদাহা কাওমা: আর তার কাছে সে পেল একদল মানুষ। 'পেল' ক্রিয়াটি এল দ্বিতীয়বার, আর এবার যাদের পেলেন, তারাও তাঁর দিকে ফিরে তাকাতে পারে। কিসের কাছে? বাগাভী ও মাআরিফুল কুরআন বলে, প্রস্রবণের কাছে। কুরতুবী বলেন, প্রস্রবণের কাছে বা তার শেষ প্রান্তে। মুয়াসসার ও সা'দী বলেন, সূর্যাস্তের জায়গায়। তারা কারা? আয়াত দেয় শুধু একটা অনির্দিষ্ট শব্দ। ইবন কাসীর এর অর্থ করেন, জাতিগুলোর মধ্যে একটি জাতি। সঙ্গে জানান, বলা হয় তারা ছিল আদমসন্তানদের এক বিরাট জাতি।"
+          },
+          {
+            "en": "Others filled the gap. At-Tabari passes on a name for them with the words it has been mentioned; al-Qurtubi has other names, a city, a lineage, and a long tale of the traveller's campaigns from Wahb ibn Munabbih; al-Baghawi and Ibn Kathir relay Ibn Jurayj on the size of their city. None of these is traced to the Prophet ﷺ in the texts read here, and their details are left out. As-Sa'di's advice about the traveller's means, told in the reflection on 18:87, fits here as well: where neither Allah nor His Messenger has told us, we stay silent.",
+            "bn": "অন্যরা ফাঁকটা ভরেছেন। তাবারী 'বলা হয়েছে' কথাটি দিয়ে তাদের একটা নাম আনেন। কুরতুবীতে আছে আরও নাম, এক শহর, এক বংশপরিচয়, আর ওয়াহব ইবন মুনাব্বিহের মুখে এই মুসাফিরের অভিযানের লম্বা কাহিনি। বাগাভী ও ইবন কাসীর তাদের শহরের আকার নিয়ে ইবন জুরাইজের কথা আনেন। এখানে পড়া লেখায় এর কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায় না, তাই খুঁটিনাটি বাদ থাকল। মুসাফিরের উপকরণ নিয়ে সা'দীর যে পরামর্শ ১৮:৮৭ আয়াতের আলোচনায় আছে, তা এখানেও খাটে: আল্লাহ বা তাঁর রাসূল যা জানাননি, সেখানে আমরা চুপ থাকি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Either This, or Goodness",
+          "bn": "হয় শাস্তি, নয় সদাচরণ"
+        },
+        "p": [
+          {
+            "en": "Imma an tu'adhdhiba wa-imma an tattakhidha fihim husna: either you punish, or you adopt towards them goodness. What the first branch could mean is told in the reflection on 18:87. Over the second the commentators differ. Al-Baghawi's first meaning is that you pardon and overlook. At-Tabari has him take them captive, then teach them guidance and show them the right way; al-Baghawi passes on much the same with the words it is said. The Muyassar and as-Sa'di say: treat them well, and the Muyassar adds the teaching and the showing. These explain one story; they instruct no reader.",
+            "bn": "ইম্মা আন তুআযযিবা ওয়া ইম্মা আন তাত্তাখিযা ফীহিম হুসনা: হয় শাস্তি দেবে, নয় তাদের সঙ্গে ভালো আচরণ বেছে নেবে। প্রথম পথটার অর্থ কী হতে পারে, তা আছে ১৮:৮৭ আয়াতের আলোচনায়। দ্বিতীয়টি নিয়ে তাফসীরকারদের কথা ভিন্ন। বাগাভীর প্রথম অর্থ, তুমি ক্ষমা করবে, ছেড়ে দেবে। তাবারীর পাঠে তিনি তাদের বন্দি করবেন, তারপর হেদায়েত শেখাবেন, সঠিক পথ দেখাবেন। বাগাভীও প্রায় একই কথা আনেন 'বলা হয়েছে' বলে। মুয়াসসার ও সা'দী বলেন, তাদের সঙ্গে ভালো ব্যবহার করবে। মুয়াসসার সঙ্গে যোগ করে হেদায়েত শেখানো আর পথ দেখানোর কথা। এগুলো একটি ঘটনার ব্যাখ্যা, পাঠকের জন্য কোনো নির্দেশ নয়।"
+          },
+          {
+            "en": "Al-Qurtubi sets other verses beside this one. Ibrahim ibn as-Sari said that Allah gave him a choice between two courses as He gave Muhammad ﷺ a choice, in the words: so if they come to you, judge between them or turn away from them (5:42). An-Nahhas allows a comparison with other words Allah spoke to His Prophet ﷺ, built on the same either and or: favour afterwards or ransom (47:4). What the comparison shows is that the choice was given, not seized. Two roads were opened by the One who owns both, and a servant was asked to walk one of them.",
+            "bn": "কুরতুবী এর পাশে আরও আয়াত রাখেন। ইবরাহীম ইবনুস সারী বলেন, আল্লাহ তাঁকে দুই পথের মধ্যে বেছে নিতে দিলেন, যেমন মুহাম্মাদ ﷺ-কে দিয়েছিলেন এই কথায়: তারা আপনার কাছে এলে তাদের মধ্যে বিচার করুন, অথবা তাদের থেকে মুখ ফিরিয়ে নিন (৫:৪২)। নাহহাস তুলনা টানার সুযোগ দেখেন নবী ﷺ-কে বলা আল্লাহর আরেক কথার সঙ্গে, যার ছাঁচও 'হয় এটা, নয় ওটা': এরপর হয় অনুগ্রহ, নয় মুক্তিপণ (৪৭:৪)। তুলনাটা থেকে বোঝা যায়, এখতিয়ারটা দেওয়া হয়েছিল, কেড়ে নেওয়া নয়। দুই পথই খুলে দিয়েছেন তিনি, যিনি দুটিরই মালিক। বান্দাকে বলা হয়েছে তার একটিতে হাঁটতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Words Reached Him",
+          "bn": "কথাটা তাঁর কাছে এল কীভাবে"
+        },
+        "p": [
+          {
+            "en": "We said, the verse has it, and the commentators ask how. Al-Qurtubi quotes al-Qushayri: if he was a prophet, it was revelation, and if he was not, it was inspiration from Allah. Al-Baghawi notes that those who held him a prophet argue from this address; he himself thinks it more correct that he was not, and takes the words as inspiration. An-Nahhas allows that Allah addressed him on the tongue of a prophet of his time. Ma'arif al-Qur'an's fuller weighing of the question is in the reflection on 18:87. It stays open here.",
+            "bn": "আয়াতে আছে, আমরা বললাম। তাফসীরকারেরা জানতে চান, কীভাবে? কুরতুবী কুশাইরীর কথা আনেন: তিনি নবী হলে এটা ওহি, নবী না হলে আল্লাহর পক্ষ থেকে ইলহাম। বাগাভী জানান, যাঁরা তাঁকে নবী মনে করেন, তাঁরা এই সম্বোধন থেকেই দলিল নেন। তাঁর নিজের কাছে বেশি সঠিক হলো তিনি নবী ছিলেন না, আর কথাটার অর্থ ইলহাম। নাহহাসের মতে এমনও হতে পারে, আল্লাহ তাঁকে সম্বোধন করেছেন সে সময়ের কোনো নবীর মুখে। মাআরিফুল কুরআনের বিস্তারিত আলোচনা আছে ১৮:৮৭ আয়াতের আলোচনায়। প্রশ্নটা এখানে খোলাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Power Over Others, Held to Account",
+          "bn": "হাতে মানুষ, উপরে হিসাব"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one ruler, one people in his own age, and a choice that Allah Himself put before him. It licenses nothing against any living person or community, and it hands no reader a right to punish. No one today can say of a neighbour, a minority or a defeated enemy that the words either you punish were spoken to them. What he answered, for the one who wrongs and for the one who believes, is told in 18:87 and 18:88.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একজন শাসকের কথা বলে, তাঁর নিজের যুগের একটি জাতির কথা বলে, আর এমন এক এখতিয়ারের কথা বলে যা স্বয়ং আল্লাহ তাঁর সামনে রেখেছিলেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুরই অনুমতি দেয় না। কোনো পাঠকের হাতে শাস্তি দেওয়ার অধিকারও তুলে দেয় না। প্রতিবেশী, সংখ্যালঘু বা হেরে যাওয়া শত্রুকে দেখিয়ে আজ কেউ বলতে পারে না, 'হয় তুমি শাস্তি দেবে' কথাটা তাকেই বলা হয়েছে। অন্যায়কারী আর ঈমানদারের ব্যাপারে তিনি কী জবাব দিলেন, তা আছে ১৮:৮৭ ও ১৮:৮৮ আয়াতে।"
+          },
+          {
+            "en": "What does carry over is the test. Ibn Kathir says that Allah gave him power over them and let him judge, and that his justice and faith then showed in what he declared. The power came first and the man was seen through it. Most of us meet the same test in small rooms: a parent with a child, an employer with a worker, a lender with someone who cannot pay. The two roads are there, and no one in the room can stop us. The verse ends on the word husn, goodness, with the choice still unmade.",
+            "bn": "যা আমাদের পর্যন্ত আসে, তা হলো পরীক্ষাটা। ইবন কাসীর বলেন, আল্লাহ তাঁকে তাদের উপর ক্ষমতা দিলেন, বিচারের ভার দিলেন, আর তাঁর ইনসাফ ও ঈমান চেনা গেল তাঁর ঘোষণায়। ক্ষমতা এল আগে, মানুষটাকে চেনা গেল তার ভেতর দিয়ে। আমাদের বেশির ভাগের এই পরীক্ষা হয় ছোট ঘরে: সন্তানের সামনে মা-বাবা, কর্মচারীর সামনে মালিক, শোধ দিতে না পারা মানুষের সামনে পাওনাদার। দুই পথই খোলা, আর ঘরে এমন কেউ নেই যে আমাদের থামাবে। আয়াত শেষ হয় হুসন শব্দে, মানে সদাচরণ। বেছে নেওয়া তখনো বাকি।"
+          },
+          {
+            "en": "The sunset has something to say to that hour too, and this is our own reflection, not a commentator's. He found the sun going down into dark water because of where he stood, and the commentaries explain the sight by his place on the shore. A person with power also stands somewhere. From there another's fault can look like the whole of them. Before choosing, it helps to remember that what we have found is what our eye could reach, and that the One who said We said sees both of us entirely.",
+            "bn": "ওই মুহূর্ত নিয়ে সূর্যাস্তেরও কিছু বলার আছে। এ ভাবনা আমাদের নিজেদের, কোনো তাফসীরকারের নয়। তিনি সূর্যকে কালচে পানিতে ডুবতে দেখেছিলেন তাঁর দাঁড়ানোর জায়গার কারণে। তাফসীরগুলোও দৃশ্যটা বোঝায় তীরে তাঁর ওই জায়গা দিয়ে। ক্ষমতা যার হাতে, সেও তো কোথাও না কোথাও দাঁড়িয়ে থাকে। সেখান থেকে অন্যের একটা দোষকেই মনে হতে পারে গোটা মানুষটা। বেছে নেওয়ার আগে তাই মনে রাখা ভালো, আমরা দেখেছি ততটুকুই, যতটুকু চোখে ধরা পড়েছে। আর যিনি বলেছেন 'আমরা বললাম', তিনি আমাদের দুজনকেই পুরোপুরি দেখেন।"
+          }
+        ]
+      }
+    ]
+  },
   "18:87": {
     "sections": [
       {

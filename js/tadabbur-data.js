@@ -72443,6 +72443,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not count an old wrong as a finished one. Put it right while there is time, and leave the judgement of other people with Allah.",
     "lessonBn": "পুরোনো অন্যায়কে চুকে যাওয়া অন্যায় ভাববেন না। সময় থাকতে তা শুধরে নিন, আর অন্যদের বিচার আল্লাহর হাতেই ছেড়ে দিন।"
+  },
+  "18:86": {
+    "reflectionEn": "He has walked as far west as the road will go. In front of him the sun sinks, and to his eye it goes down into dark water. Near that water he finds a people. They have done nothing to him that the verse tells us. Then he hears that he may punish them, or choose goodness towards them. The most beautiful hour of the day opens onto the hardest question a strong person can meet. Most of us will never hold a nation. We do hold a child, a worker, a brother who owes us, someone whose mistake is in our hands. In that hour no one can stop me. What does my strength reach for first, and who taught it to reach that way?",
+    "reflectionBn": "পশ্চিমে পথ যত দূর যায়, তিনি তত দূর এসে গেছেন। সামনে সূর্য নামছে। চোখে দেখা যাচ্ছে, যেন কালচে পানির ভেতরেই ডুবে যাচ্ছে। সেই পানির কাছে তিনি পেলেন একদল মানুষ। তারা তাঁর কোনো ক্ষতি করেছে, এমন কথা আয়াতে নেই। তারপর তাঁকে বলা হলো, চাইলে এদের শাস্তি দাও, চাইলে এদের সঙ্গে ভালো আচরণ করো। দিনের সবচেয়ে সুন্দর সময়টায় সামনে এল শক্তিমান মানুষের সবচেয়ে কঠিন প্রশ্ন। গোটা একটা জাতি আমাদের প্রায় কারও হাতেই আসবে না। তবে হাতে আছে সন্তান, কর্মচারী, পাওনা বাকি রাখা ভাই, কিংবা এমন কেউ যার ভুলটা আমি ধরে ফেলেছি। তখন আমাকে থামানোর কেউ নেই। আমার শক্তি সবার আগে কোন দিকে হাত বাড়ায়? আর এমন করে হাত বাড়াতে তাকে শেখাল কে?",
+    "pointsEn": [
+      "Who is in my hands right now, unable to stop me whatever I decide about them?",
+      "When I last had the upper hand in a quarrel, which came to me first: to hurt, or to do good?",
+      "Where do I speak as if what I saw from my own spot were the whole of the matter?",
+      "If someone watched only how I treat people weaker than me, what would they conclude about my faith?",
+      "What one goodness could I choose this week for a person I have every chance to make pay?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে কে আমার হাতে আছে, যার ব্যাপারে আমি যা-ই ঠিক করি, সে আমাকে ঠেকাতে পারবে না?",
+      "শেষবার কোনো ঝগড়ায় যখন আমার জোর বেশি ছিল, মনে আগে কোনটা এসেছিল: কষ্ট দেওয়া, নাকি ভালো কিছু করা?",
+      "নিজের জায়গা থেকে যতটুকু দেখেছি, সেটাকেই পুরো ব্যাপার ধরে নিয়ে আমি কোথায় কথা বলি?",
+      "আমার চেয়ে দুর্বলদের সঙ্গে আমি কেমন আচরণ করি, কেউ যদি শুধু এটুকু দেখে, আমার ঈমান নিয়ে সে কী ভাববে?",
+      "যাকে শোধ দেওয়ার সব সুযোগ আমার আছে, এ সপ্তাহে তার জন্য কোন একটা ভালো কাজ আমি বেছে নিতে পারি?"
+    ],
+    "lessonEn": "Having people in your power is a test of you, not only of them. When you are free to hurt or to do good, remember who gave you the choice.",
+    "lessonBn": "মানুষ আপনার হাতে এলে পরীক্ষা শুধু তাদের নয়, আপনারও। কষ্ট দেওয়া আর ভালো করা, দুটোরই সুযোগ যখন থাকে, তখন মনে রাখুন এ সুযোগ কে দিয়েছেন।"
   }
 };
 
