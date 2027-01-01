@@ -299,6 +299,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words Hanging on a Command",
+          "bn": "এক আদেশের গায়ে নয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Dhurriyyata man hamalna ma'a Nuh, innahu kana 'abdan shakura: offspring of those We carried with Nuh; indeed, he was a grateful servant. The verse before it, 17:2, tells of the Book given to Musa (AS) and closes on a command: take no wakil, no one to hand your affairs to, besides Me. Then come these nine Arabic words. The first of them, dhurriyyata, offspring, stands in the accusative with no verb of its own in the verse and no word of address before it. Something has to explain why it is there.",
+            "bn": "যুররিয়্যাতা মান হামালনা মাআ নূহ, ইন্নাহু কানা আবদান শাকূরা: নূহের সঙ্গে যাদের আমি বহন করেছিলাম তাদের বংশধর, নিশ্চয়ই সে ছিল কৃতজ্ঞ বান্দা। ঠিক আগের আয়াত ১৭:২ বলে মূসা (আঃ)-কে দেওয়া কিতাবের কথা। তার শেষে আছে এক আদেশ: আমাকে ছাড়া কাউকে ওয়াকীল বানিয়ো না, অর্থাৎ নিজের সব ভার কারও হাতে তুলে দিয়ো না। এরপরই আসে এই নয়টি আরবি শব্দ। প্রথম শব্দ যুররিয়্যাতা, বংশধর। শব্দটির শেষে যবর, অথচ এ আয়াতে তার নিজের কোনো ক্রিয়া নেই, আগে ডাকার কোনো শব্দও নেই। শব্দটি এখানে কেন এল, তার একটা ব্যাখ্যা লাগে।"
+          },
+          {
+            "en": "The commentaries read here explain it in more than one way, and the choice decides what these people are doing in the sentence. They may be the ones spoken to. They may be the ones nobody should lean on. The second half of the verse is a plain statement about one man's gratitude. The reflection on 17:2 covers the word wakil and its glosses. The question here is what a family line, a ship and a thankful man are doing right beside it.",
+            "bn": "এখানে পড়া তাফসীরগুলো এর ব্যাখ্যা দেয় একাধিকভাবে। কোনটি ধরা হলো, তার উপর নির্ভর করে বাক্যে এই মানুষগুলোর জায়গা কোথায়। হতে পারে তাদেরকেই ডাকা হচ্ছে। আবার হতে পারে, তাদের উপরই ভর দিতে মানা করা হচ্ছে। আয়াতের দ্বিতীয় অংশটি সোজা কথা, একজন মানুষের কৃতজ্ঞতা নিয়ে। ওয়াকীল শব্দ আর তার ব্যাখ্যাগুলো আছে ১৭:২ আয়াতের আলোচনায়। এখানকার প্রশ্ন হলো, সে কথার ঠিক পাশে এক বংশধারা, এক নৌকা আর এক কৃতজ্ঞ মানুষ কেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Call With No 'O'",
+          "bn": "যে ডাকে 'হে' নেই"
+        },
+        "p": [
+          {
+            "en": "Mujahid said that this is a call. Al-Baghawi gives the explanation in his name, and al-Qurtubi relays it from him through Ibn Abi Najih: O offspring of those We carried. Ibn Kathir supplies the same O, and so do as-Sa'di and al-Muyassar. Al-Muyassar also completes the sentence: do not associate anything with Allah in His worship, and be thankful for His favours, following the example of Nuh (AS). Read this way, 17:2 gives the instruction and 17:3 turns to the very people who have to hear it.",
+            "bn": "মুজাহিদ বলেছেন, এটা একটা ডাক। বাগাভী তাঁর নামেই ব্যাখ্যাটি দেন, আর কুরতুবী তা আনেন ইবন আবী নাজীহের সূত্রে: হে তাদের বংশধর, যাদের আমি বহন করেছিলাম। ইবন কাসীর, সা'দী ও মুয়াসসারও এখানে 'হে' ধরে নিয়েছেন। মুয়াসসার বাক্যটি পুরোও করে দেয়: আল্লাহর ইবাদতে কাউকে শরিক কোরো না, আর নূহ (আঃ)-এর পথ ধরে তাঁর নেয়ামতের শোকর করো। এভাবে পড়লে ১৭:২ দেয় আদেশ, আর ১৭:৩ ঘুরে তাকায় ঠিক তাদের দিকে, যাদের সে আদেশ শোনা দরকার।"
+          },
+          {
+            "en": "Ibn Kathir says what such a form of address does. It stirs the listeners and alerts them to a favour. In his paraphrase: O line of those We saved and carried with Nuh in the ship, be like your father; he was a grateful servant, so remember My favour to you in sending Muhammad ﷺ. People can be called by their town, their trade or their faults. This call names them by a rescue. Ibn Kathir compares this same form of address in his comment on 2:40, and the reflection there takes it up.",
+            "bn": "এমন ডাকে কী হয়, ইবন কাসীর তা বলেন। শ্রোতার মন নড়ে ওঠে, আর একটা অনুগ্রহের কথা মনে পড়ে যায়। তাঁর ভাষায় কথাটা এই: হে তাদের বংশধর, যাদের আমি বাঁচিয়েছি আর নূহের সঙ্গে নৌকায় বহন করেছি, তোমরা তোমাদের পিতার মতো হও। তিনি ছিলেন কৃতজ্ঞ বান্দা। তাই মুহাম্মাদ ﷺ-কে পাঠিয়ে তোমাদের যে নেয়ামত দিয়েছি, তা মনে রাখো। মানুষকে তার শহর, পেশা বা দোষের নামেও ডাকা যায়। এ ডাক তাদের চেনায় এক উদ্ধারের নামে। ২:৪০ আয়াতের ব্যাখ্যায় ইবন কাসীর সম্বোধনের এই ধরনটির সঙ্গে তুলনা টানেন, সেখানকার আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Those Not to Lean On",
+          "bn": "নাকি যাদের উপর ভর দেওয়া মানা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also records, opening with 'it is said', a different construction. Dhurriyya may be a second object of the verb in 17:2, take, with wakil meant as a plural. Or it may stand in place of wakil, as though He had said: do not take the offspring of those We carried with Nuh. On either, the people of the ship's line are not the hearers. They are the ones the hearers must not rely on. He adds that an unspoken 'I mean' or 'I praise' could govern the word, since the Arabs use this case for praise and blame.",
+            "bn": "কুরতুবী 'বলা হয়েছে' বলে আরেক রকম গঠনের কথাও আনেন। যুররিয়্যা হতে পারে ১৭:২ আয়াতের 'গ্রহণ কোরো না' ক্রিয়ার দ্বিতীয় কর্ম, তখন ওয়াকীল শব্দে বহুবচন বুঝতে হবে। অথবা শব্দটি বসেছে ওয়াকীলের জায়গায়, যেন বলা হলো: নূহের সঙ্গে যাদের আমি বহন করেছিলাম, তাদের বংশধরদের গ্রহণ কোরো না। দুই ক্ষেত্রেই নৌকার মানুষদের বংশধরেরা এখানে শ্রোতা নয়। তারা হলো সেই মানুষ, যাদের উপর ভরসা করতে শ্রোতাকে মানা করা হচ্ছে। তিনি আরও বলেন, আগে একটা উহ্য 'আমি বোঝাচ্ছি' বা 'আমি প্রশংসা করছি' ধরেও শব্দটির যবর ব্যাখ্যা করা যায়, কারণ প্রশংসা ও নিন্দায় আরবরা এমন করে।"
+          },
+          {
+            "en": "At-Tabari supplies no O and does not discuss the question. His paraphrase simply runs on: We gave Musa (AS) the Book and made it a guidance for the Children of Israel, offspring of those We carried with Nuh (AS). Al-Qurtubi puts the call first and lists the rest after it without judging between them, and we leave them so. The second reading does suggest a thought, which is ours and not theirs. Anyone we might lean on comes from people who once had to be carried.",
+            "bn": "তাবারী কোনো 'হে' যোগ করেন না, প্রশ্নটি নিয়ে আলোচনাও করেন না। তাঁর ব্যাখ্যায় কথাটা সোজা এগিয়ে যায়: আমি মূসা (আঃ)-কে কিতাব দিয়েছি আর তা বনী ইসরাঈলের জন্য হেদায়েত করেছি, যারা নূহ (আঃ)-এর সঙ্গে আমার বহন করা মানুষদের বংশধর। কুরতুবী সবার আগে রাখেন ডাকের মতটি। বাকিগুলো তার পরে সাজিয়ে দেন, কোনটি ঠিক সে রায় দেন না। আমরাও তা খোলা রাখলাম। তবে দ্বিতীয় পাঠটি একটা কথা মনে আনে। কথাটা আমাদের, তাঁদের নয়: যার উপরেই আমরা ভর দিতে যাই, সে এমন মানুষদেরই বংশধর, যাদের একদিন বহন করে বাঁচাতে হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All Nations, or One People",
+          "bn": "সব জাতি, নাকি একটি কওম"
+        },
+        "p": [
+          {
+            "en": "Who are these offspring? At-Tabari answers as widely as he can: all those against whom Allah brings His argument by this Qur'an, from every kind of nation, Arab and non-Arab, the Children of Israel and others. His reason is that everyone on earth descends from those Allah carried with Nuh (AS). He brings Qatada, who says that all people are the offspring of those Allah saved in that ship, and Mujahid, through Ibn Jurayj: of the Children of Israel and others. Al-Qurtubi gives the same view from al-Mahdawi.",
+            "bn": "এই বংশধর কারা? তাবারীর উত্তর যতটা সম্ভব ব্যাপক: এই কুরআন দিয়ে আল্লাহ যাদের সামনে প্রমাণ দাঁড় করিয়েছেন তারা সবাই। সব জাতির মানুষ, আরব ও অনারব, বনী ইসরাঈল ও অন্যরা। তাঁর যুক্তি হলো, আল্লাহ নূহ (আঃ)-এর সঙ্গে যাদের বহন করেছিলেন, পৃথিবীর প্রতিটি মানুষ তাদেরই বংশধর। তিনি কাতাদার কথা আনেন: আল্লাহ সেই নৌকায় যাদের বাঁচিয়েছিলেন, সব মানুষ তাদের বংশধর। আনেন ইবন জুরাইজের সূত্রে মুজাহিদের কথাও: বনী ইসরাঈল ও অন্যদের মধ্য থেকে। কুরতুবী একই মত দেন মাহদাবীর নামে।"
+          },
+          {
+            "en": "Al-Mawardi, whom al-Qurtubi quotes next, hears a narrower audience: Musa (AS) and his people among the Children of Israel, told not to associate partners with Allah. Nuh (AS) is mentioned, the text goes on, to remind them of the favour of their fathers' rescue from drowning. This reading sits close to the neighbours, for 17:2 and 17:4 both name the Children of Israel. Al-Qurtubi does not choose between the two, and we leave both standing. Whether later people all descend from Nuh's own sons is a separate question, taken up at 37:77.",
+            "bn": "এরপর কুরতুবী আনেন মাওয়ারদীর কথা। তাঁর কাছে শ্রোতা আরও নির্দিষ্ট: মূসা (আঃ) ও তাঁর কওম বনী ইসরাঈল, যাদের বলা হচ্ছে আল্লাহর সঙ্গে শরিক না করতে। কথাটা আরও এগোয় এভাবে: নূহ (আঃ)-এর উল্লেখ এসেছে তাদের মনে করিয়ে দিতে যে তাদের পূর্বপুরুষদের ডুবে যাওয়া থেকে বাঁচানো হয়েছিল। আশপাশের আয়াতের সঙ্গে এ পাঠ কাছাকাছি, কারণ ১৭:২ ও ১৭:৪ দুটিতেই বনী ইসরাঈলের নাম আছে। কুরতুবী দুই মতের কোনোটি বেছে নেন না, আমরাও দুটিই রেখে দিলাম। পরের সব মানুষ নূহের নিজের ছেলেদের বংশধর কি না, সেটা আলাদা প্রশ্ন। তার আলোচনা আছে ৩৭:৭৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carried, Not Merely Escaped",
+          "bn": "নিজে বাঁচেনি, বহন করা হয়েছে"
+        },
+        "p": [
+          {
+            "en": "Hamalna means We carried. The verse does not say those who boarded, or those who got away. Al-Baghawi explains: in the ship, and We saved them from the flood. As-Sa'di puts the favour into the phrase itself, those to whom We were gracious and whom We carried with Nuh (AS). He then tells the descendants what to remember: Allah let them remain and made them successors on the earth, while He drowned others. In 69:11 the same verb is spoken to later listeners directly, We carried you, and the reflection there explains how.",
+            "bn": "হামালনা মানে আমি বহন করেছি। যারা নৌকায় উঠেছিল বা যারা পালিয়ে বেঁচেছিল, আয়াত এমন বলেনি। বাগাভী ব্যাখ্যা করেন: নৌকায় বহন করেছি, আর তুফান থেকে তাদের বাঁচিয়েছি। সা'দী অনুগ্রহের কথাটা বাক্যের ভেতরেই বসিয়ে দেন: যাদের প্রতি আমি অনুগ্রহ করেছি আর নূহ (আঃ)-এর সঙ্গে বহন করেছি। এরপর বংশধরদের কী মনে রাখতে হবে, তিনি তা বলেন। আল্লাহ তাদের টিকিয়ে রেখেছেন, পৃথিবীতে উত্তরাধিকারী করেছেন, আর অন্যদের ডুবিয়ে দিয়েছেন। ৬৯:১১ আয়াতে একই ক্রিয়া এসেছে সরাসরি পরের যুগের শ্রোতাদের উদ্দেশে: আমি তোমাদের বহন করেছি। তা কীভাবে হয়, সেখানকার আলোচনায় আছে।"
+          },
+          {
+            "en": "On who was aboard, the reports at-Tabari brings here differ. Qatada counts Nuh (AS), his three sons, his wife and three other women. Mujahid counts Nuh, his sons and their wives, and says that Nuh's wife was not with them. The verse gives no number, and 11:40 has the wider spread of reports. One thing should be said plainly. The drowning happened to those people, then, and it licenses nothing against any living person or community. Coming from the rescued is a reason for thanks. It is no rank above anybody else.",
+            "bn": "নৌকায় কারা ছিল, তা নিয়ে তাবারীর আনা বর্ণনাগুলো এক নয়। কাতাদার হিসাবে নূহ (আঃ), তাঁর তিন ছেলে, তাঁর স্ত্রী আর আরও তিনজন নারী। মুজাহিদের হিসাবে নূহ, তাঁর ছেলেরা আর তাদের স্ত্রীরা। তিনি বলেন, নূহের স্ত্রী তাঁদের সঙ্গে ছিলেন না। আয়াত কোনো সংখ্যা দেয়নি। আরও নানা বর্ণনা আছে ১১:৪০ আয়াতের আলোচনায়। একটা কথা সোজাসুজি বলা দরকার। ডুবে যাওয়ার ঘটনাটি সেই সময়ের সেই মানুষদের। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে তা কোনো কিছুর অনুমতি দেয় না। উদ্ধার পাওয়া মানুষের বংশধর হওয়া শোকরের কারণ, অন্যের চেয়ে উঁচু হওয়ার সনদ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Title This Is",
+          "bn": "উপাধিটি কার"
+        },
+        "p": [
+          {
+            "en": "Innahu, indeed he: at-Tabari refers the pronoun to Nuh (AS) and paraphrases, Nuh was a servant grateful to Allah for His favours. Ibn Kathir, as-Sa'di, al-Baghawi and al-Muyassar understand it the same way. Al-Qurtubi does too, and then records another view under 'it is said': that Musa (AS) was the grateful servant, since Allah had made him of Nuh's offspring. He names nobody for it. Nuh is the nearest name to the pronoun, and every other comment read here stays with him.",
+            "bn": "ইন্নাহু, নিশ্চয়ই সে। তাবারীর মতে এই সর্বনাম নূহ (আঃ)-এর দিকে ফেরে। তাঁর কথায়, নূহ ছিলেন আল্লাহর নেয়ামতের জন্য তাঁর কৃতজ্ঞ বান্দা। ইবন কাসীর, সা'দী, বাগাভী ও মুয়াসসারও তা-ই বুঝেছেন। কুরতুবীও প্রথমে তা-ই বলেন, তারপর 'বলা হয়েছে' বলে আরেকটি মত আনেন: কৃতজ্ঞ বান্দা হলেন মূসা (আঃ), কারণ আল্লাহ তাঁকে নূহের বংশধর করেছেন। মতটি কার, তিনি তা বলেন না। সর্বনামের সবচেয়ে কাছের নামটি নূহের, আর এখানে পড়া বাকি সব ব্যাখ্যা তাঁর কথাই বলে।"
+          },
+          {
+            "en": "Ibn Kathir ends his comment by noting that al-Bukhari brings the long hadith of the intercession at this point. It stands in his Sahih (4712), from Abu Hurayra (RA). On the Day of Resurrection people in distress come to Nuh (AS), and among the things they say to him is that Allah named him a thankful servant. The reflection on 11:25 has the words of that address. So in the hadith the title belongs to Nuh, and people still know him by it on the hardest of days.",
+            "bn": "ইবন কাসীর তাঁর ব্যাখ্যা শেষ করেন এই বলে যে বুখারী ঠিক এ জায়গায় সুপারিশের দীর্ঘ হাদীসটি এনেছেন। সেটি আছে তাঁর সহীহ গ্রন্থে (৪৭১২), আবু হুরায়রা (রাঃ) থেকে। কিয়ামতের দিন দিশেহারা মানুষ নূহ (আঃ)-এর কাছে আসবে। তাঁকে যা যা বলবে, তার একটি হলো, আল্লাহ তাঁর নাম দিয়েছেন কৃতজ্ঞ বান্দা। সে সম্বোধনের ভাষ্য আছে ১১:২৫ আয়াতের আলোচনায়। অর্থাৎ হাদীসে উপাধিটি নূহেরই, আর সবচেয়ে কঠিন দিনেও মানুষ তাঁকে চিনবে এই নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Food, Drink and a Worn Shirt",
+          "bn": "খাবার, পানীয় আর পুরোনো জামা"
+        },
+        "p": [
+          {
+            "en": "Why was he given this name? At-Tabari says the interpreters differed, and he lists their reports without choosing. Salman (RA), through Abu 'Uthman, says that Nuh (AS) praised Allah whenever he put on a garment or ate. Sa'id ibn Mas'ud, as at-Tabari has the name, says much the same. Mujahid, through Ibn Jurayj, adds drink, and praise for a garment when it wore out as well as when it was new. Qatada also has the old garment beside the new. In al-Qurtubi, Qatada's report has Allah's name on putting the garment on and praise on taking it off.",
+            "bn": "এ নাম তিনি পেলেন কেন? তাবারী বলেন, তাফসীরকারদের মধ্যে এ নিয়ে মতভেদ আছে। তিনি বর্ণনাগুলো সাজিয়ে দেন, কোনোটি বেছে নেন না। আবু উসমানের সূত্রে সালমান (রাঃ) বলেন, নূহ (আঃ) কাপড় পরলে বা খাবার খেলেই আল্লাহর প্রশংসা করতেন। সাঈদ ইবন মাসউদও, তাবারীতে নামটি এভাবেই আছে, প্রায় একই কথা বলেন। ইবন জুরাইজের সূত্রে মুজাহিদ যোগ করেন পানীয়ের কথা। আরও বলেন, কাপড় নতুন হলে যেমন, পুরোনো হয়ে গেলেও তেমনি তিনি প্রশংসা করতেন। কাতাদাও নতুনের পাশে পুরোনো কাপড়ের কথা বলেন। কুরতুবীতে কাতাদার বর্ণনাটি একটু অন্য রকম: কাপড় পরার সময় আল্লাহর নাম, খোলার সময় প্রশংসা।"
+          },
+          {
+            "en": "'Imran ibn Sulaym has the longest list: eating, drinking, dressing, putting on sandals, relieving himself. Each time, in his telling, Nuh (AS) praised Allah for the gift and owned that Allah could have withheld it. These are sayings of a Companion and of later scholars. None of those quoted here is traced to the Prophet ﷺ, and no grading comes with them, though Ibn Kathir says in general terms that a hadith has come on it too. They show how early Muslims pictured his thanks. The verse itself gives the title and no list.",
+            "bn": "সবচেয়ে লম্বা তালিকাটি ইমরান ইবন সুলাইমের: খাওয়া, পান করা, কাপড় পরা, জুতা পরা, প্রয়োজন সারা। তাঁর বর্ণনায় নূহ (আঃ) প্রতিবারই নেয়ামতের জন্য আল্লাহর প্রশংসা করতেন, আর মেনে নিতেন যে আল্লাহ চাইলে তা না-ও দিতে পারতেন। এগুলো একজন সাহাবী ও পরের যুগের আলেমদের কথা। এখানে আনা কোনো বর্ণনাই নবী ﷺ পর্যন্ত পৌঁছায় না, সঙ্গে কোনো মানও বলা নেই। তবে ইবন কাসীর সাধারণভাবে বলেন, এ বিষয়ে হাদীসও এসেছে। প্রথম যুগের মুসলিমরা তাঁর শোকরের ছবিটা কীভাবে দেখতেন, বর্ণনাগুলো থেকে তা জানা যায়। আয়াত নিজে শুধু উপাধিটা দেয়, কোনো তালিকা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small Thanks, Many Times Over",
+          "bn": "ছোট শোকর, বহুবার"
+        },
+        "p": [
+          {
+            "en": "Beside these reports Ibn Kathir sets a hadith of the Prophet ﷺ from Anas (RA). Muslim (2734) and at-Tirmidhi (1816) both record it, and at-Tirmidhi grades it hasan. Its subject is how pleased Allah is with a servant who praises Him for something eaten or drunk, and the reflection on 36:34 gives it. The hadith does not mention Nuh (AS). It speaks of any servant at any meal. Ibn Kathir also passes on, from Malik, a saying of Zayd ibn Aslam that widens the picture: he used to praise Allah in every state.",
+            "bn": "এসব বর্ণনার পাশে ইবন কাসীর রাখেন আনাস (রাঃ) থেকে নবী ﷺ-এর এক হাদীস। মুসলিম (২৭৩৪) ও তিরমিযী (১৮১৬) দুজনেই তা এনেছেন, আর তিরমিযী একে হাসান বলেছেন। হাদীসটির বিষয়, কিছু খেয়ে বা পান করে যে বান্দা আল্লাহর প্রশংসা করে, তার উপর আল্লাহর সন্তুষ্টি। তা আছে ৩৬:৩৪ আয়াতের আলোচনায়। হাদীসে নূহ (আঃ)-এর নাম নেই। কথাটা যে কোনো বান্দার, যে কোনো খাবারের। মালিকের সূত্রে ইবন কাসীর যায়দ ইবন আসলামের একটি কথাও আনেন, যাতে ছবিটা আরও বড় হয়: তিনি সব অবস্থায় আল্লাহর প্রশংসা করতেন।"
+          },
+          {
+            "en": "Al-Baghawi explains shakur as kathir ash-shukr, one who gives thanks a great deal. Al-Muyassar spreads that thanks over the whole person: with his heart, his tongue and his limbs. Al-Qurtubi looks at what lay behind it: Nuh (AS) thanked Allah for His favours and saw no good except as coming from Him. The same word closes 34:13, where few of Allah's servants are called shakur, and the reflection there treats thanks as work. Put the word beside the reports, and the picture that forms, to our reading, is of small moments thanked for again and again.",
+            "bn": "বাগাভী শাকূর শব্দের অর্থ করেন কাসীরুশ শুকর, যে অনেক বেশি শোকর করে। মুয়াসসার সে শোকরকে ছড়িয়ে দেয় গোটা মানুষটির মধ্যে: অন্তরে, জবানে, অঙ্গপ্রত্যঙ্গে। এর পেছনে কী ছিল, কুরতুবী তা বলেন। নূহ (আঃ) আল্লাহর নেয়ামতের শোকর করতেন, আর যা কিছু ভালো, তা কেবল তাঁর কাছ থেকেই আসে বলে জানতেন। একই শব্দে শেষ হয়েছে ৩৪:১৩, যেখানে আল্লাহর অল্প বান্দাকেই শাকূর বলা হয়েছে। সেখানকার আলোচনায় শোকর এসেছে কাজ হিসেবে। শব্দটি আর বর্ণনাগুলো পাশাপাশি রাখলে মনে হয়, ছবিটা ছোট ছোট মুহূর্তের, যার জন্য বারবার শোকর করা হয়েছে। এটুকু আমাদের পাঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Forefather to Follow",
+          "bn": "কোন পূর্বপুরুষের পথ ধরব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi states the aim of the verse: you are of the offspring of Nuh (AS), and he was a grateful servant, so you have more reason to follow him than your ignorant forefathers. As-Sa'di hears in it both praise of Nuh and an urging to his descendants to follow him in thanks. Every family hands down more than one past. There are habits we would be proud to keep and others that ought to stop with us. The verse reaches behind all of them to one man and one habit, and says: take this.",
+            "bn": "আয়াতের উদ্দেশ্য কুরতুবী সোজা কথায় বলেন: তোমরা নূহ (আঃ)-এর বংশধর, আর তিনি ছিলেন কৃতজ্ঞ বান্দা। তাই তোমাদের অজ্ঞ বাপ-দাদার চেয়ে তাঁকে অনুসরণ করাই তোমাদের বেশি সাজে। সা'দী এখানে শোনেন নূহের প্রশংসা, আর বংশধরদের প্রতি শোকরে তাঁর পথ ধরার উৎসাহ। প্রতিটি পরিবার একাধিক অতীত রেখে যায়। কিছু অভ্যাস ধরে রাখতে গর্ব হয়, আবার কিছু আমাদের পর্যন্ত এসেই থেমে যাওয়া ভালো। আয়াতটি সেসবের পেছনে গিয়ে একজন মানুষ আর একটি অভ্যাসের কাছে পৌঁছায়, আর যেন বলে: এটা নাও।"
+          },
+          {
+            "en": "It also answers the command before it. Someone who remembers who fed him this morning will not easily hand his whole trust to another. So choose one thing today that usually passes unnoticed: a glass of water, a clean shirt, the shoes by the door. Say al-hamdu lillah, and think for a moment of a day without it. If today is hard and thanks comes slowly, begin with the smallest thing you still have. The man called grateful here had preached long, and 11:40 says only a few believed with him.",
+            "bn": "আগের আদেশের সঙ্গেও এর যোগ আছে। আজ সকালের খাবারটা কে দিলেন, যার তা মনে থাকে, সে সহজে অন্যের হাতে নিজের সব ভরসা তুলে দেয় না। তাই আজ এমন একটা জিনিস বেছে নিন, যা সাধারণত চোখ এড়িয়ে যায়: এক গ্লাস পানি, একটা পরিষ্কার জামা, দরজার পাশে রাখা জুতাজোড়া। আলহামদুলিল্লাহ বলুন, আর এক মুহূর্ত ভাবুন এটা ছাড়া একটা দিন কেমন হতো। দিনটা যদি কঠিন হয়, শোকর যদি সহজে মুখে না আসে, তবে যা এখনো আছে তার সবচেয়ে ছোটটা দিয়ে শুরু করুন। এখানে যাঁকে কৃতজ্ঞ বলা হলো, তিনি বহুকাল মানুষকে ডেকেছিলেন, অথচ ১১:৪০ বলছে, তাঁর সঙ্গে ঈমান এনেছিল অল্প কয়েকজনই।"
+          }
+        ]
+      }
+    ]
+  },
   "17:4": {
     "sections": [
       {

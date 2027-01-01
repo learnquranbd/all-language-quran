@@ -75683,6 +75683,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat every promise, to Allah or to people, as a statement you still have to make true. Promise less, and keep what you promise.",
     "lessonBn": "আল্লাহকে দেওয়া হোক বা মানুষকে, প্রতিটি ওয়াদাকে এমন কথা ভাবুন যা সত্য করে দেখানো এখনো বাকি। কথা কম দিন, আর যা দেন তা রাখুন।"
+  },
+  "17:3": {
+    "reflectionEn": "Before I had a name, someone in my line was lifted onto a ship. I did not build it, and I was not there to be brave. I am here because others were carried. That is how this verse speaks to us: offspring of those We carried with Nuh. Then it says one thing about him, and it is not how long he called or how much he bore. He was a grateful servant. The first generations remembered him praising Allah over food, a drink, a shirt. I keep my thanks for the big rescues and let the small ones pass without a word. What if thanks is a family habit I was meant to inherit, and it begins at my next glass of water?",
+    "reflectionBn": "আমার নাম রাখারও বহু আগে আমার বংশের কাউকে একটা নৌকায় তুলে নেওয়া হয়েছিল। সে নৌকা আমি বানাইনি, সাহস দেখানোর জন্য সেখানে ছিলামও না। অন্যদের বহন করা হয়েছিল বলেই আজ আমি আছি। এ আয়াত আমাদের সঙ্গে এভাবেই কথা বলে: নূহের সঙ্গে যাদের আমি বহন করেছিলাম, তাদের বংশধর। তারপর তাঁর সম্পর্কে একটা কথাই বলে। কত দিন ডেকেছেন, কত কষ্ট সয়েছেন, সে কথা নয়। তিনি ছিলেন কৃতজ্ঞ বান্দা। প্রথম যুগের মুসলিমরা তাঁকে মনে রেখেছেন খাবারে, পানীয়ে, গায়ের জামায় আল্লাহর প্রশংসা করা মানুষ হিসেবে। আমি শোকর জমিয়ে রাখি বড় বড় বিপদ থেকে বাঁচার জন্য, ছোটগুলো চুপচাপ পার হয়ে যায়। শোকর যদি হয় বংশের সেই অভ্যাস, যা আমারও পাওয়ার কথা ছিল? আর তার শুরু যদি হয় পরের গ্লাস পানিতেই?",
+    "pointsEn": [
+      "What did I eat, drink or put on today without one word of thanks?",
+      "Who was carried through hardship so that I could have the life I have now, and have I ever thanked Allah for that?",
+      "If my children copied only my habit of thanks, what would they be copying?",
+      "Which habit from my family should I keep, and which should I let end with me?",
+      "Do I lean on someone as if they could carry me, forgetting that they too are being carried?"
+    ],
+    "pointsBn": [
+      "আজ কী খেলাম, কী পান করলাম, কী পরলাম, অথচ একবারও শোকর করিনি?",
+      "আমার আজকের জীবনটার জন্য কাদের কঠিন সময় পার করে আনা হয়েছিল? সেজন্য কি কখনো আল্লাহর শোকর করেছি?",
+      "সন্তানেরা যদি আমার শুধু শোকরের অভ্যাসটুকু নকল করত, তবে তারা কী শিখত?",
+      "পরিবার থেকে পাওয়া কোন অভ্যাস আমি ধরে রাখব, আর কোনটা আমাতেই শেষ হওয়া উচিত?",
+      "আমি কি কারও উপর এমনভাবে ভর দিই যেন সে-ই আমাকে বয়ে নেবে, অথচ ভুলে যাই তাকেও বয়ে নেওয়া হচ্ছে?"
+    ],
+    "lessonEn": "You are here because others were carried to safety. Take after Nuh: thank Allah for the meal, the drink and the shirt, not only for the great rescues.",
+    "lessonBn": "অন্যদের নিরাপদে বহন করা হয়েছিল বলেই আজ আপনি আছেন। নূহ (আঃ)-এর মতো হোন: শুধু বড় বিপদ থেকে বাঁচলে নয়, খাবার, পানি আর গায়ের জামার জন্যও আল্লাহর শোকর করুন।"
   }
 };
 
