@@ -3151,6 +3151,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "Now Spoken To Directly",
+          "bn": "এবার সরাসরি তাঁদের ডাক"
+        },
+        "p": [
+          {
+            "en": "Ya nisa'a n-nabiyyi man ya'ti minkunna bi-fahishatin mubayyinatin yuda'af laha l-'adhabu di'fayn: O wives of the Prophet, whoever of you should commit a clear immorality, the punishment would be doubled for her, and that is easy for Allah. In 33:28 and 33:29 the Prophet ﷺ was told to carry a message to his wives (RA). Here the speech turns to them, and it calls them by the tie that honours them. The same call comes again in 33:32.",
+            "bn": "ইয়া নিসাআন নাবিয়্যি মাই ইয়া'তি মিনকুন্না বিফাহিশাতিম মুবাইয়িনাতিই ইউদাআফ লাহাল আযাবু দি'ফাইন: হে নবীর স্ত্রীগণ, তোমাদের কেউ প্রকাশ্য কোনো ফাহিশা (গুরুতর অন্যায়) করলে তার শাস্তি দ্বিগুণ করা হবে, আর আল্লাহর পক্ষে তা সহজ। ৩৩:২৮ ও ৩৩:২৯ আয়াতে নবী ﷺ-কে বলা হয়েছিল স্ত্রীদের (রাঃ) কাছে একটি বার্তা পৌঁছে দিতে। এখানে কথা ঘুরে এসেছে সরাসরি তাঁদের দিকে। আর তাঁদের ডাকা হয়েছে সেই সম্পর্কের নামে, যা তাঁদের সম্মান। ৩৩:৩২ আয়াতে একই ডাক আবার আসে।"
+          },
+          {
+            "en": "The commentators read it in the light of the choice just made. Ibn Kathir says Allah is counselling the wives who chose Allah, His Messenger and the home of the Hereafter, and whose life with the Messenger of Allah ﷺ was now settled, by telling them of a ruling that is theirs apart from other women. As-Sa'di begins at the same place: when they had chosen, He mentioned the doubling of their reward, and the doubling of the burden if a wrong were to come from them. The warning is spoken to women who had already answered well.",
+            "bn": "তাফসীরকারেরা আয়াতটি পড়েন একটু আগের সেই বাছাইয়ের আলোয়। ইবন কাসীর বলেন, যে স্ত্রীরা আল্লাহ, তাঁর রাসূল আর আখিরাতের ঘর বেছে নিয়েছেন এবং রাসূলুল্লাহ ﷺ-এর সংসারে যাঁদের থাকা স্থির হয়ে গেছে, আল্লাহ তাঁদের নসিহত করছেন। জানাচ্ছেন এমন এক বিধান, যা অন্য নারীদের নয়, শুধু তাঁদের। সা'দীর শুরুও সেখানে: তাঁরা বেছে নেওয়ার পর আল্লাহ তাঁদের প্রতিদান দ্বিগুণ হওয়ার কথা বললেন, আর কোনো গুনাহ ঘটলে তার বোঝা দ্বিগুণ হওয়ার কথাও। সতর্কবাণীটি তাই এমন নারীদের প্রতি, যাঁরা আগেই সুন্দর জবাব দিয়ে ফেলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An If, Not an Event",
+          "bn": "এ শর্ত, কোনো ঘটনা নয়"
+        },
+        "p": [
+          {
+            "en": "Before any word is explained, one thing has to be settled. The verse does not say that any of the Prophet's ﷺ wives (RA) did what it names. Ibn Kathir puts it as a rule: whatever the word means here, this is a condition, and a condition does not require that the thing happen. Al-Baghawi relays the same in plain words: it is like 39:65, and not that any of them had committed a fahisha. Al-Qurtubi breaks into his own sentence to say that Allah protects His Messenger ﷺ from that, and points to the account of the slander.",
+            "bn": "কোনো শব্দের ব্যাখ্যায় যাওয়ার আগে একটা কথা পরিষ্কার হওয়া চাই। নবী ﷺ-এর কোনো স্ত্রী (রাঃ) এমন কিছু করেছেন, আয়াত তা বলে না। ইবন কাসীর কথাটা নিয়মের মতো করে বলেন: শব্দের অর্থ যা-ই ধরা হোক, এটি শর্ত, আর শর্ত থাকলেই ঘটনা ঘটতে হয় না। বাগাভী একই কথা আনেন সোজা ভাষায়: এটি ৩৯:৬৫ আয়াতের মতো, এমন নয় যে তাঁদের কেউ ফাহিশা করেছিলেন। কুরতুবী নিজের বাক্য মাঝপথে থামিয়ে বলেন, আল্লাহ তাঁর রাসূল ﷺ-কে তা থেকে রক্ষা করেন। তিনি মনে করিয়ে দেন অপবাদের ঘটনার কথা।"
+          },
+          {
+            "en": "Ibn Kathir sets four verses beside this one, all built on a supposition: 39:65, where the messengers are told that associating anything with Allah would ruin their deeds; 6:88, which says the same of the prophets; and 43:81 and 39:4, which suppose a child for the Most Merciful so as to deny it. Nobody reads those verses as news of something done. The reflection on 17:75 follows another such sentence, spoken to the Prophet ﷺ himself. As for the slander, 24:11 calls it a lie, and its reflection tells how it was answered.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে আরও চারটি আয়াত রাখেন, সবগুলোই দাঁড়িয়ে আছে 'যদি'র উপর। ৩৯:৬৫ আয়াতে রাসূলদের বলা হয়েছে, শিরক করলে আমল বরবাদ হয়ে যাবে। ৬:৮৮ আয়াতে নবীদের সম্পর্কে একই কথা। আর ৪৩:৮১ ও ৩৯:৪ আয়াতে রহমানের সন্তান থাকার কথা ধরে নেওয়া হয়েছে কেবল তা নাকচ করার জন্য। এসব আয়াতকে কেউ ঘটে যাওয়া কিছুর খবর বলে পড়ে না। এমন আরেকটি বাক্য খোদ নবী ﷺ-কে বলা হয়েছে, ১৭:৭৫ আয়াতের আলোচনায় তা আছে। আর অপবাদের ব্যাপারে ২৪:১১ আয়াত বলে দিয়েছে, তা মিথ্যা। কীভাবে তার জবাব এসেছিল, সে কথা ওই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Wide Is Fahisha?",
+          "bn": "ফাহিশা শব্দের পরিধি"
+        },
+        "p": [
+          {
+            "en": "What, then, does fahisha mubayyina name? The commentators differ. Ibn 'Abbas (RA), in Ibn Kathir and al-Baghawi, says it means nushuz, a wife setting herself against her husband, and bad manners. Al-Baghawi's own gloss is an open act of disobedience, and al-Muyassar's is the same. At-Tabari takes the word at its gravest, as an act of shame. He is explaining what the condition names, and he mentions no event and no person. Whichever sense is taken, Ibn Kathir's rule covers it: a condition is not a report.",
+            "bn": "তাহলে ফাহিশা মুবাইয়িনা বলতে কী বোঝায়? এখানে তাফসীরকারেরা একমত নন। ইবন কাসীর ও বাগাভীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, এর অর্থ নুশূয, মানে স্বামীর প্রতি স্ত্রীর অবাধ্যতা, আর মন্দ আচরণ। বাগাভীর নিজের ব্যাখ্যা: প্রকাশ্য নাফরমানি। মুয়াসসারও তা-ই বলে। তাবারী শব্দটিকে নেন সবচেয়ে গুরুতর অর্থে, লজ্জাজনক কাজ। তিনি শুধু শর্তে বলা কথাটার অর্থ বোঝাচ্ছেন, কোনো ঘটনা বা কোনো মানুষের উল্লেখ করেননি। অর্থ যেটাই ধরা হোক, ইবন কাসীরের নিয়ম সবখানেই খাটে: শর্ত কোনো খবর নয়।"
+          },
+          {
+            "en": "Al-Qurtubi records two ways of settling it. Some said the form of the word decides. When fahisha comes with the definite article it means sexual sin; when it comes without it, any other sin; and when it comes with a describing word, as it does here, a wife's disobedience to her husband and living badly with him. Another group said that fahisha mubayyina covers every sin, and so does fahisha in whatever form it comes. He sets the two side by side and does not choose between them in this passage.",
+            "bn": "কুরতুবী মীমাংসার দুটি পথ উল্লেখ করেন। একদল বলেছেন, শব্দের গড়নই অর্থ ঠিক করে দেয়। ফাহিশা যখন আলিফ-লাম দিয়ে নির্দিষ্ট হয়ে আসে, তখন তা যৌন গুনাহ। নির্দিষ্ট না হয়ে এলে অন্য যেকোনো গুনাহ। আর সঙ্গে বিশেষণ থাকলে, যেমন এখানে আছে, স্বামীর অবাধ্যতা আর সংসারে মন্দ ব্যবহার। আরেক দল বলেছেন, ফাহিশা মুবাইয়িনা সব গুনাহকেই বোঝায়, আর ফাহিশা শব্দটি যে রূপেই আসুক, অর্থ তা-ই। কুরতুবী দুটি মত পাশাপাশি রাখেন, এ আলোচনায় কোনোটিকে বেছে নেন না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an does choose. It says the word cannot mean an act of shame here, because Allah kept the wives of all His prophets from that, a point the reflection on 24:26 takes up. Its second argument comes from the verse itself: mubayyina means open and manifest, while acts of that kind are done in secret. So it reads the phrase as ordinary sins, or causing the Prophet ﷺ pain, and it relays from Muqatil ibn Sulayman: disobeying him, or asking of him what was hard for him to give.",
+            "bn": "মাআরিফুল কুরআন কিন্তু একটি মত বেছে নেয়। সেখানে বলা হয়েছে, এখানে শব্দটির অর্থ লজ্জাজনক কাজ হতেই পারে না, কারণ আল্লাহ সব নবীর স্ত্রীকে তা থেকে রক্ষা করেছেন। ২৪:২৬ আয়াতের আলোচনায় এ কথা এসেছে। দ্বিতীয় যুক্তি আয়াতের ভেতর থেকেই: মুবাইয়িনা মানে খোলা, প্রকাশ্য, অথচ ওই ধরনের কাজ হয় গোপনে। তাই মাআরিফের মতে এর অর্থ সাধারণ গুনাহ, কিংবা নবী ﷺ-কে কষ্ট দেওয়া। মুকাতিল ইবন সুলাইমানের কথাও সেখানে আছে: তাঁর কথা অমান্য করা, অথবা এমন কিছু চাওয়া যা দেওয়া তাঁর জন্য কঠিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb, Two or Three",
+          "bn": "এক ক্রিয়া, দুই না তিন"
+        },
+        "p": [
+          {
+            "en": "Yuda'af laha l-'adhabu di'fayn: how much is meant? At-Tabari reports that most readers of the great cities read yuda'af, with an alif, while Abu 'Amr read yuda''af, with the middle letter doubled. Abu 'Amr had a reason. To him yuda''af meant making one thing into two, while yuda'af meant adding two more like it, so that one becomes three. He chose the reading that kept the sense at two: twice the punishment of other women. Al-Baghawi says Abu 'Amr doubled the letter in this one word because di'fayn follows it.",
+            "bn": "ইউদাআফ লাহাল আযাবু দি'ফাইন: পরিমাণটা কত? তাবারী জানান, বড় শহরগুলোর অধিকাংশ কারী আলিফ দিয়ে ইউদাআফ পড়েছেন, আর আবু আমর মাঝের হরফে তাশদীদ দিয়ে পড়েছেন ইউদা'আফ। এর পেছনে আবু আমরের যুক্তি ছিল। তাঁর কাছে তাশদীদওয়ালা রূপের অর্থ একটা জিনিসকে দুটি করা। আর আলিফওয়ালা রূপের অর্থ তার সঙ্গে আরও দুটি যোগ করা, ফলে একটা হয়ে যায় তিনটি। তাই তিনি সেই পাঠ নিলেন, যাতে অর্থ দুইয়ে থাকে: অন্য নারীদের শাস্তির দ্বিগুণ। বাগাভী বলেন, পরে দি'ফাইন আছে বলেই আবু আমর শুধু এই শব্দে তাশদীদ দিয়েছেন।"
+          },
+          {
+            "en": "At-Tabari does not accept the distinction. Others who read with the alif, he says, knew of no difference between the two forms, and he knows of no scholar who claimed one except Abu 'Amr and Abu 'Ubayda. Al-Baghawi calls them two usages of one word, like ba''ada and ba'ada. An-Nahhas, in al-Qurtubi, gives an everyday case: if you say, hand me a dirham and I will hand you its di'fayn, you mean two dirhams. He also leans on the reward given twice in 33:31, and the reflection there sets that argument out.",
+            "bn": "তাবারী এই পার্থক্য মানেন না। তিনি বলেন, আলিফ দিয়ে যাঁরা পড়েছেন, তাঁরা দুই রূপের মধ্যে কোনো তফাত জানতেন না। আর আবু আমর ও আবু উবাইদা ছাড়া কোনো আলেম এমন দাবি করেছেন বলে তাঁরও জানা নেই। বাগাভীর মতে এ একই শব্দের দুই রকম ব্যবহার, যেমন তাশদীদ দিয়ে বা'আদা আর আলিফ দিয়ে বাআদা। কুরতুবীর বর্ণনায় নাহহাস দৈনন্দিন জীবনের একটা উদাহরণ দেন: কেউ যদি বলে, আমাকে একটা দিরহাম দাও, আমি তোমাকে তার দি'ফাইন দেব, তবে সে দুই দিরহামই বোঝায়। ৩৩:৩১ আয়াতে দুবার প্রতিদানের কথাও তাঁর দলিল। সে যুক্তি খুলে বলা হয়েছে ওই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Doubled Beside What?",
+          "bn": "কিসের তুলনায় দ্বিগুণ"
+        },
+        "p": [
+          {
+            "en": "Two things can be counted here, and the commentators do not all count the same one. Some measure against other women. At-Tabari says the punishment is twice what it would be for the wives of other men, and he places it in the Hereafter, relaying from Ibn 'Abbas (RA): it means the punishment of the Hereafter. Ma'arif al-Qur'an says it in the terms of a record of deeds: one sin from them would stand for two, as one good deed from them stands for two.",
+            "bn": "এখানে দুভাবে হিসাব করা যায়, আর সব তাফসীরকার একই হিসাব ধরেননি। কেউ তুলনা করেন অন্য নারীদের সঙ্গে। তাবারী বলেন, অন্য মানুষের স্ত্রীদের যে শাস্তি হতো, এ তার দ্বিগুণ। তিনি একে রাখেন আখিরাতে, আর ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: এর অর্থ আখিরাতের শাস্তি। মাআরিফুল কুরআন কথাটা বলে আমলনামার ভাষায়: তাঁদের একটি গুনাহ দাঁড়াবে দুটির সমান, যেমন তাঁদের একটি নেক আমল দাঁড়ায় দুটির সমান।"
+          },
+          {
+            "en": "Others count two worlds. Ibn Kathir relays from Malik, from Zayd ibn Aslam, that di'fayn means in this world and the Hereafter, and the like from Mujahid; al-Qurtubi has it from Qatada. Ibn 'Atiyya, in al-Qurtubi, calls that view weak. Muqatil keeps both doublings in the Hereafter, since the reward given twice belongs there too. Al-Qurtubi calls this good, and his reason is a defence of them: the wives of the Prophet ﷺ (RA) do not commit a fahisha that would call for a penalty in this life.",
+            "bn": "অন্যরা গোনেন দুই জগৎ। ইবন কাসীর মালিকের সূত্রে যায়দ ইবন আসলাম থেকে আনেন, দি'ফাইন মানে দুনিয়ায় আর আখিরাতে। মুজাহিদ থেকেও একই রকম কথা আনেন। কুরতুবী তা আনেন কাতাদা থেকে। কুরতুবীর বর্ণনায় ইবন আতিয়্যা এ মতকে দুর্বল বলেন। মুকাতিলের মতে শাস্তি আর প্রতিদান দুটোরই দ্বিগুণ হওয়া আখিরাতের ব্যাপার, কারণ দুবার প্রতিদান তো সেখানেই মিলবে। কুরতুবী একে ভালো মত বলেন। তাঁর কারণটা আসলে তাঁদেরই পক্ষে কথা: নবী ﷺ-এর স্ত্রীরা (রাঃ) এমন কোনো ফাহিশা করেন না, যার জন্য দুনিয়ায় সাজা আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Weight Is Greater",
+          "bn": "ভার কেন বেশি"
+        },
+        "p": [
+          {
+            "en": "Most of the reasons given come back to honour. Ibn Kathir says that because their place was lofty, it was fitting that a wrong, if it came from them, should be treated as heavier, to guard their dignity. Al-Muyassar says nearly the same and adds the dignity of the Messenger of Allah ﷺ. Al-Qurtubi names the nobility of their station, the excellence of their degree and their precedence over other women. Muqatil, in al-Baghawi, ties the heavier penalty to their nobility and the doubled reward to their raised rank.",
+            "bn": "যত কারণ বলা হয়েছে, তার বেশির ভাগ ফিরে আসে সম্মানের কাছে। ইবন কাসীর বলেন, তাঁদের মর্যাদা উঁচু, তাই তাঁদের থেকে কোনো গুনাহ ঘটলে তা বেশি গুরুতর ধরাই মানানসই, যাতে তাঁদের সম্মান সুরক্ষিত থাকে। মুয়াসসারও প্রায় একই কথা বলে, সঙ্গে যোগ করে রাসূলুল্লাহ ﷺ-এর সম্মানের কথা। কুরতুবী বলেন তাঁদের অবস্থানের আভিজাত্য, মর্যাদার শ্রেষ্ঠত্ব আর অন্য নারীদের চেয়ে এগিয়ে থাকার কথা। বাগাভীর বর্ণনায় মুকাতিল ভারী শাস্তিকে জোড়েন তাঁদের আভিজাত্যের সঙ্গে, আর দ্বিগুণ সওয়াবকে তাঁদের উঁচু মর্যাদার সঙ্গে।"
+          },
+          {
+            "en": "Another reason looks at who would be hurt. Al-Qurtubi gives it under the words it was said, and adds that Ilkiya at-Tabari, a different scholar from the at-Tabari named above, chose it: a wrong from them would do great harm, because it would hurt the Messenger of Allah ﷺ. Ma'arif al-Qur'an explains how that works. Pain that reached him from others was hard; from his own home it would have been far more severe. The people closest to us can wound us most, and that is part of what closeness means.",
+            "bn": "আরেকটি কারণ তাকায় কষ্টটা কে পাবেন, সেদিকে। কুরতুবী তা আনেন 'বলা হয়েছে' বলে, আর জানান যে ইলকিয়া তাবারী এটিই বেছে নিয়েছেন (উপরে যে তাবারীর কথা এসেছে, ইনি তিনি নন): তাঁদের দিক থেকে কোনো অন্যায় হলে ক্ষতি হতো বড়, কারণ তাতে কষ্ট পেতেন রাসূলুল্লাহ ﷺ। মাআরিফুল কুরআন ব্যাপারটা বুঝিয়ে দেয়। অন্যের দেওয়া কষ্টই কঠিন, নিজের ঘর থেকে এলে তা হতো আরও অনেক তীব্র। সবচেয়ে কাছের মানুষই আমাদের সবচেয়ে গভীর আঘাত দিতে পারে। কাছে থাকার মানের মধ্যে এটাও আছে।"
+          },
+          {
+            "en": "As-Sa'di looks past the penalty to what the warning is for. Allah mentioned the two doublings, he says, so that their caution would grow, and their thanks to Him. That puts the verse in a different light. It does not wait for a fault; it builds up the care that keeps a fault away, and it gives gratitude a place beside that care. A third reason, that revelation came down where they lived, is told in the reflection on 33:31.",
+            "bn": "সা'দী শাস্তি পেরিয়ে তাকান সতর্কবাণীর উদ্দেশ্যের দিকে। তিনি বলেন, আল্লাহ দুই দিকের দ্বিগুণের কথাই জানিয়েছেন, যাতে তাঁদের সাবধানতা বাড়ে, আর বাড়ে আল্লাহর প্রতি তাঁদের কৃতজ্ঞতা। এভাবে দেখলে আয়াতটি অন্য আলোয় ধরা দেয়। এ আয়াত কোনো দোষের অপেক্ষায় বসে নেই। যে সাবধানতা দোষকে দূরে রাখে, আয়াত সেটাই গড়ে তোলে, আর তার পাশে জায়গা দেয় শোকরকে। তৃতীয় আরেকটি কারণ হলো, তাঁদের ঘরেই ওহি নামত। সে কথা আছে ৩৩:৩১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When 'Umar Raised His Voice",
+          "bn": "উমর যখন গলা তুলতেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi keeps a small memory of this verse being recited aloud. Abu Rafi' said that 'Umar (RA) often recited Surah Yusuf and Surah al-Ahzab in the dawn prayer, and when he reached Ya nisa'a n-nabiyy he would raise his voice. Someone asked him about it. He answered: I remind them of the covenant. Al-Qurtubi gives no chain for the report and no grading, and he does not explain which covenant is meant, so it is told here only as he tells it.",
+            "bn": "আয়াতটি উঁচু গলায় পড়ার ছোট্ট একটি স্মৃতি কুরতুবী ধরে রেখেছেন। আবু রাফি বলেন, উমর (রাঃ) ফজরের নামাজে প্রায়ই সূরা ইউসুফ আর সূরা আহযাব পড়তেন। ইয়া নিসাআন নাবিয়্যি পর্যন্ত পৌঁছালে তিনি গলা উঁচু করতেন। কেউ তাঁকে এর কারণ জিজ্ঞেস করলে তিনি বলেন: আমি তাঁদের অঙ্গীকারের কথা মনে করিয়ে দিই। কুরতুবী এ বর্ণনার কোনো সনদ দেননি, মানও বলেননি। কোন অঙ্গীকার, তাও খুলে বলেননি। তাই তিনি যেভাবে বলেছেন, এখানে শুধু সেভাবেই বলা হলো।"
+          },
+          {
+            "en": "One detail is worth keeping. In this telling his voice rises at the address, O wives of the Prophet, and the word he gives for his purpose is reminding. He does not say that anyone had done wrong. That is our observation, not al-Qurtubi's, but it sits well with what as-Sa'di said about caution and thanks. A reminder can be given to people one honours, and honour can be heard in the giving of it.",
+            "bn": "একটা খুঁটিনাটি মনে রাখার মতো। এ বর্ণনায় তাঁর গলা উঁচু হয় ডাকটার কাছে এসে, হে নবীর স্ত্রীগণ। আর নিজের উদ্দেশ্য বোঝাতে তিনি বলেন মনে করিয়ে দেওয়ার কথা। কেউ কোনো অন্যায় করেছেন, এমন কথা তিনি বলেননি। এটা আমাদের পর্যবেক্ষণ, কুরতুবীর নয়। তবে সাবধানতা আর শোকর নিয়ে সা'দী যা বলেছেন, তার সঙ্গে এর বেশ মিল আছে। যাঁদের আমরা সম্মান করি, তাঁদেরও মনে করিয়ে দেওয়া যায়, আর সেই বলার মধ্যেই সম্মান টের পাওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Easy, Whoever It Concerns",
+          "bn": "যিনিই হোন, আল্লাহর পক্ষে সহজ"
+        },
+        "p": [
+          {
+            "en": "Wa-kana dhalika 'ala Allahi yasira: and that is easy for Allah. At-Tabari says that means the doubling of the punishment for whoever of them did such a thing. Ibn Kathir has two plain words for it, easy and light, and Muqatil, in al-Baghawi, says the same of the punishment. For us the line also says something about rank. The highest tie a woman could have to the Messenger ﷺ would not make justice harder for his Lord. At 33:32 Ma'arif al-Qur'an warns against leaning on that tie without taqwa.",
+            "bn": "ওয়া কানা যালিকা আলাল্লাহি ইয়াসীরা: আর আল্লাহর পক্ষে তা সহজ। তাবারী বলেন, তাঁদের কেউ এমন কিছু করলে তার শাস্তি দ্বিগুণ করার কথাই এখানে বলা হয়েছে। ইবন কাসীর সাদামাটা দুটি শব্দ দেন: সহজ, হালকা। বাগাভীর বর্ণনায় মুকাতিলও শাস্তি নিয়ে একই কথা বলেন। আমাদের চোখে বাক্যটি মর্যাদা সম্পর্কেও কিছু বলে। রাসূল ﷺ-এর সঙ্গে একজন নারীর সবচেয়ে উঁচু যে সম্পর্ক হতে পারে, তাও তাঁর রবের জন্য ইনসাফকে কঠিন করে না। ৩৩:৩২ আয়াতে মাআরিফুল কুরআন সাবধান করে, তাকওয়া ছাড়া শুধু এই সম্পর্কের উপর ভরসা করা চলে না।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. One general narration, not about it, shows the same doubling in the Prophet ﷺ himself. In al-Bukhari (5648) 'Abdullah (RA) visits him in a high fever, and hears that he bears as much of it as two men; asked whether that is because his reward is doubled, he says yes. The reflection on 21:83 gives the wording of a close version. In that house the one who taught the others carried a double load first.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। তবে একটি সাধারণ হাদীস আছে, যা এ আয়াত নিয়ে নয়। তাতে খোদ নবী ﷺ-এর জীবনে একই রকম দ্বিগুণ হওয়া দেখা যায়। বুখারীতে (৫৬৪৮) আছে, তীব্র জ্বরের সময় আবদুল্লাহ (রাঃ) তাঁকে দেখতে যান। শোনেন, দুজন মানুষের সমান জ্বর তিনি একাই সইছেন। এর কারণ কি তাঁর দ্বিগুণ প্রতিদান? জিজ্ঞেস করলে তিনি বলেন, হ্যাঁ। কাছাকাছি একটি বর্ণনার পুরো কথা আছে ২১:৮৩ আয়াতের আলোচনায়। ওই ঘরে যিনি অন্যদের শেখাতেন, দ্বিগুণ ভার সবার আগে তিনিই বয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Measure for Myself Only",
+          "bn": "এ মাপকাঠি শুধু নিজের জন্য"
+        },
+        "p": [
+          {
+            "en": "So the limits need stating. Ibn Kathir says the ruling belongs to the Prophet's ﷺ wives (RA) and not to other women. The verse gives no one a doubled scale to use on a wife, a scholar's family or any woman today, and it is no threat for a husband to borrow. It gives no licence to suspect the Mothers of the Believers or to repeat talk about them. Al-Baghawi hears the opposite in it: a sign that they are the noblest women of the worlds. How that is weighed is discussed at 33:32.",
+            "bn": "তাই সীমাগুলো পরিষ্কার করে বলা দরকার। ইবন কাসীর বলেন, এ বিধান নবী ﷺ-এর স্ত্রীদের (রাঃ) জন্য, অন্য নারীদের জন্য নয়। নিজের স্ত্রী, কোনো আলেমের পরিবার বা আজকের কোনো নারীর উপর খাটানোর মতো দ্বিগুণের মাপকাঠি এ আয়াত কারও হাতে দেয় না। কোনো স্বামী একে হুমকি হিসেবেও ধার নিতে পারেন না। মুমিনদের মায়েদের সন্দেহ করার বা তাঁদের নিয়ে কানাঘুষা ছড়ানোর অনুমতিও এতে নেই। বাগাভী এখানে বরং উল্টোটা শোনেন: তাঁরা যে জগতের নারীদের মধ্যে সবচেয়ে সম্মানিত, এ তারই ইশারা। সে কথা কীভাবে বুঝতে হবে, তার আলোচনা আছে ৩৩:৩২ আয়াতে।"
+          },
+          {
+            "en": "What a reader may carry away is a question turned inward. Whoever has been taught more, trusted more or raised among good people has been given something, and a gift can be used in two ways. It can become an excuse: surely I, of all people, will be let off. Or it can become what as-Sa'di names here, more care and more thanks. Choose one gift you have today, thank Allah for it by name, and ask what it makes you answerable for.",
+            "bn": "পাঠক এখান থেকে যা নিয়ে যেতে পারেন, তা নিজের দিকে ফেরানো একটি প্রশ্ন। যে বেশি শিখেছে, বেশি বিশ্বাস পেয়েছে, বা ভালো মানুষের মধ্যে বড় হয়েছে, সে কিছু একটা পেয়েছে। সেই পাওয়াকে কাজে লাগানোর পথ দুটি। তা অজুহাত হতে পারে: আমাকে তো নিশ্চয়ই ছাড় দেওয়া হবে। আবার তা হতে পারে সা'দী এখানে যা বলেছেন, তা-ই: আরও সাবধানতা, আরও শোকর। আজ নিজের একটা নিয়ামত বেছে নিন। নাম ধরে তার জন্য আল্লাহর শোকর করুন, আর ভাবুন, এর জন্য আমাকে কিসের জবাব দিতে হবে।"
+          }
+        ]
+      }
+    ]
+  },
   "33:31": {
     "sections": [
       {

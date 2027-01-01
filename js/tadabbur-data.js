@@ -75323,6 +75323,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do your work in full and in right measure, neither careless nor forced, and let it be righteous work, because Allah sees every part of it, even the parts no one checks.",
     "lessonBn": "কাজ করুন পুরোপুরি আর ঠিক মাপে, হেলাফেলাও নয়, জোরাজুরিও নয়। সে কাজ যেন নেক কাজ হয়, কারণ আল্লাহ তার প্রতিটি অংশ দেখেন, কেউ যা পরখ করে না তা-ও।"
+  },
+  "33:30": {
+    "reflectionEn": "They had just chosen Allah, His Messenger and the home of the Hereafter. The next words call them by their honour, O wives of the Prophet, and tell them that a wrong from them would weigh twice. The sentence rests on an if. It reports nothing, and no fault may be read into the Mothers of the Believers. A warning given to someone so near is a form of care: it guards the rank it speaks about. And it ends by saying that this is easy for Allah, so no closeness stands between a person and His justice. I have my own share of gifts: what I was taught, who raised me, who trusts me. Do I treat them as cover, or as a reason to be more careful?",
+    "reflectionBn": "তাঁরা সবে বেছে নিয়েছেন আল্লাহকে, তাঁর রাসূলকে আর আখিরাতের ঘরকে। এর পরের কথাতেই তাঁদের ডাকা হলো সম্মানের নামে, হে নবীর স্ত্রীগণ। জানানো হলো, তাঁদের দিক থেকে কোনো অন্যায় হলে তার ভার হবে দ্বিগুণ। গোটা বাক্য দাঁড়িয়ে আছে একটা 'যদি'র উপর। এতে কোনো ঘটনার খবর নেই, আর মুমিনদের মায়েদের উপর এখান থেকে কোনো দোষ চাপানোর অধিকার কারও নেই। এত কাছের মানুষকে সাবধান করা আসলে যত্ন, কারণ তাতে তাঁদের মর্যাদাই পাহারা পায়। শেষে বলা হলো, আল্লাহর পক্ষে এটা সহজ। মানে কোনো নৈকট্যই মানুষ আর তাঁর ইনসাফের মাঝখানে দাঁড়ায় না। আমিও তো কত কিছু পেয়েছি: যা শিখেছি, যাঁরা আমাকে বড় করেছেন, যাঁরা আমাকে বিশ্বাস করেন। এগুলোকে কি আমি আড়াল বানাই, নাকি আরও সাবধান হওয়ার কারণ?",
+    "pointsEn": [
+      "What have I been given that many others were not, and what does it ask of me this week?",
+      "Do I ever count on my family, my teachers or my good name to soften a wrong I keep doing?",
+      "When someone who loves me warns me, do I hear an accusation or a kindness?",
+      "Who would be hurt most by a wrong of mine, because they trusted me most?",
+      "Do I speak of the Prophet's ﷺ wives with the honour this verse gives them?"
+    ],
+    "pointsBn": [
+      "এমন কী আমি পেয়েছি, যা আরও অনেকে পায়নি? এ সপ্তাহে তা আমার কাছে কী চায়?",
+      "যে অন্যায় আমি করেই চলেছি, পরিবার, উস্তাদ বা সুনামের জোরে তা হালকা হয়ে যাবে, এমন ভরসা কি আমার মনে আছে?",
+      "যিনি আমাকে ভালোবাসেন, তিনি সাবধান করলে আমি কি অভিযোগ শুনি, নাকি মমতা?",
+      "আমার কোনো অন্যায়ে সবচেয়ে বেশি কষ্ট পাবেন কে, কারণ তিনিই আমাকে সবচেয়ে বেশি বিশ্বাস করেছিলেন?",
+      "এ আয়াত নবী ﷺ-এর স্ত্রীদের যে সম্মান দিয়েছে, আমি কি সেই সম্মান রেখেই তাঁদের কথা বলি?"
+    ],
+    "lessonEn": "Let every gift and closeness you have been given make you more careful and more thankful, and measure only yourself by it, never anyone else.",
+    "lessonBn": "যা কিছু নিয়ামত আর নৈকট্য পেয়েছেন, তা আপনাকে আরও সাবধান আর কৃতজ্ঞ করুক। এই মাপকাঠিতে শুধু নিজেকেই মাপুন, অন্য কাউকে নয়।"
   }
 };
 
