@@ -303,6 +303,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "57:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Names, One Pronoun",
+          "bn": "চার নাম, এক সর্বনাম"
+        },
+        "p": [
+          {
+            "en": "Huwa al-awwalu wa al-akhiru wa az-zahiru wa al-batin, wa huwa bi-kulli shay'in 'alim: He is the First and the Last, the Manifest and the Hidden, and He is Knowing of all things. The verse is nine Arabic words long and has no verb in it. Twice it says huwa, He. The first huwa carries four names, each joined to the next by wa, and. The second carries one description, the Knowing, and sets no limit on what He knows.",
+            "bn": "হুওয়াল আওয়ালু ওয়াল আখিরু ওয়ায যাহিরু ওয়াল বাতিন, ওয়া হুওয়া বিকুল্লি শাইয়িন আলীম: তিনিই প্রথম, তিনিই শেষ, তিনিই প্রকাশ্য, তিনিই গুপ্ত, আর তিনি সবকিছু জানেন। আরবিতে আয়াতটি ৯ শব্দের, তাতে কোনো ক্রিয়া নেই। 'হুওয়া', অর্থাৎ তিনি, এসেছে দুবার। প্রথমবার তার সঙ্গে আছে চারটি নাম, প্রতিটি পরেরটির সঙ্গে 'ওয়া' (আর) দিয়ে জোড়া। দ্বিতীয়বার আছে একটি গুণ, তিনি জানেন, আর সেই জানার কোনো সীমা টানা হয়নি।"
+          },
+          {
+            "en": "The place matters too. In 57:1 everything in the heavens and the earth glorifies Allah, and in 57:2 their dominion is His, and He gives life and causes death. Here the surah pauses over Him alone and names Him. The next verse, 57:4, goes back to the heavens and the earth and to His being with you wherever you are, and has its own reflection. Az-Zahir and al-Batin, with the definite article, occur nowhere else in the Qur'an, so this line is where a reader meets them as names.",
+            "bn": "আয়াতটি কোথায় বসেছে, সেটাও দেখার মতো। ৫৭:১ আয়াতে আসমান ও জমিনের সবকিছু আল্লাহর তাসবীহ পড়ে। ৫৭:২ আয়াতে সেই আসমান-জমিনের রাজত্ব তাঁর, জীবন ও মৃত্যু তিনিই দেন। এখানে এসে সূরা কেবল তাঁর কথাতেই থামে, তাঁর নাম বলে। পরের আয়াত ৫৭:৪ আবার ফিরে যায় আসমান-জমিনের কথায়, আর জানায় তোমরা যেখানেই থাকো তিনি তোমাদের সঙ্গে আছেন। সে আয়াতের আলাদা আলোচনা আছে। 'আল' যুক্ত হয়ে আয-যাহির আর আল-বাতিন কুরআনের আর কোথাও আসেনি। নাম হিসেবে এ দুটির সঙ্গে পাঠকের দেখা হয় এখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Explained in a Bedtime Prayer",
+          "bn": "ঘুমের আগের দোয়ায় ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi says that the meanings of these names are disputed and that he has set them out in another book of his. Then he says something stronger: the Messenger of Allah ﷺ explained them himself, in a way that leaves no need for anyone else's word. He means a supplication in Sahih Muslim, from Abu Hurayra (RA). Al-Baghawi brings the same supplication with his own chain through Muslim, and Ibn Kathir gives it under this verse from both Ahmad and Muslim.",
+            "bn": "কুরতুবী বলেন, এ নামগুলোর অর্থ নিয়ে মতভেদ আছে, নিজের আরেকটি কিতাবে তিনি তা খুলে বলেছেন। এরপর আরও জোরালো একটি কথা বলেন: রাসূলুল্লাহ ﷺ নিজেই এগুলোর ব্যাখ্যা করে দিয়েছেন, এমনভাবে যে আর কারও কথার দরকার থাকে না। তিনি বলছেন সহীহ মুসলিমের একটি দোয়ার কথা, যা আবু হুরায়রা (রাঃ) থেকে এসেছে। বাগাভী মুসলিম হয়ে নিজের সনদে সেই দোয়াটিই আনেন। ইবন কাসীরও এ আয়াতের আলোচনায় আহমাদ ও মুসলিম দুজনের সূত্রে তা উল্লেখ করেন।"
+          },
+          {
+            "en": "In Muslim (2713), Suhayl says that Abu Salih used to tell them to lie on the right side before sleep and say it. It opens by calling on the Lord of the heavens, the earth and the Throne, and seeks refuge in Him. Then, in the published English: 'O Allah, Thou art the First, there is naught before Thee, and Thou art the Last and there is naught after Thee, and Thou art Evident and there is nothing above Thee, and Thou art Innermost and there is nothing beyond Thee. Remove the burden of debt from us and relieve us from want.'",
+            "bn": "মুসলিমের (২৭১৩) বর্ণনায় সুহাইল বলেন, আবু সালিহ তাঁদের বলতেন ঘুমাতে গেলে ডান কাতে শুয়ে দোয়াটি পড়তে। শুরুতে ডাকা হয় আসমান, জমিন ও আরশের রবকে, তাঁর কাছে আশ্রয় চাওয়া হয়। তারপর আসে এই কথা: 'হে আল্লাহ, আপনিই প্রথম, আপনার আগে কিছু নেই। আপনিই শেষ, আপনার পরে কিছু নেই। আপনিই প্রকাশ্য, আপনার উপরে কিছু নেই। আপনিই গুপ্ত, আপনাকে ছাড়িয়ে কিছু নেই। আমাদের ঋণ শোধ করে দিন, অভাব থেকে আমাদের মুক্ত করুন।'"
+          },
+          {
+            "en": "Abu Salih narrated this from Abu Hurayra, from the Prophet ﷺ. A second narration in Muslim says that the Messenger of Allah ﷺ used to tell them to say it on going to bed, and a third that he taught it to his daughter Fatima (RA) when she came to ask for a servant. Each name is explained by what it rules out: no before, no after, nothing above, nothing beyond. As-Sa'di and al-Muyassar explain the four names in almost exactly these words.",
+            "bn": "আবু সালিহ এটি বর্ণনা করতেন আবু হুরায়রা থেকে, তিনি নবী ﷺ থেকে। মুসলিমের দ্বিতীয় বর্ণনায় আছে, বিছানায় যাওয়ার সময় রাসূলুল্লাহ ﷺ তাঁদের এ দোয়া পড়তে বলতেন। তৃতীয় বর্ণনায় আছে, মেয়ে ফাতিমা (রাঃ) খাদেম চাইতে এলে তিনি তাঁকে এই দোয়া শিখিয়ে দেন। প্রতিটি নামের ব্যাখ্যা এসেছে একটি 'নেই' দিয়ে: আগে কিছু নেই, পরে কিছু নেই, উপরে কিছু নেই, ছাড়িয়ে কিছু নেই। সা'দী ও মুয়াসসার প্রায় হুবহু এই কথাতেই চারটি নামের অর্থ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Everything, After Everything",
+          "bn": "সবকিছুর আগে, সবকিছুর পরে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the first two names together. He is before everything, without limit, and after everything, without end. He gives the reason plainly: Allah was when nothing besides Him existed, and He will be after all things have passed away. For this at-Tabari quotes 28:88, everything will perish except His Face. Al-Baghawi says much the same: first with no beginning, last with no ending; things pass away and He remains. He presents this, with his gloss on the other two names, as the sense of what Ibn 'Abbas (RA) said.",
+            "bn": "প্রথম দুটি নাম তাবারী একসঙ্গে ব্যাখ্যা করেন। তিনি সবকিছুর আগে, যার কোনো সীমা নেই; তিনি সবকিছুর পরে, যার কোনো শেষ নেই। কারণটাও সোজা কথায় বলেন: আল্লাহ তখনো ছিলেন যখন তিনি ছাড়া আর কিছুর অস্তিত্ব ছিল না, আর সব ফুরিয়ে যাওয়ার পরও তিনি থাকবেন। এর পক্ষে তাবারী ২৮:৮৮ আনেন, তাঁর চেহারা ছাড়া সবকিছুই ধ্বংস হবে। বাগাভীর কথাও প্রায় একই: তিনি প্রথম, তাঁর কোনো শুরু নেই; তিনি শেষ, তাঁর কোনো সমাপ্তি নেই। সব মুছে যায়, তিনি থেকে যান। বাকি দুই নামের ব্যাখ্যাসহ এ কথাকে তিনি ইবন আব্বাস (রাঃ)-এর বক্তব্যের মর্ম বলে জানান।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an cites the same verse and adds a point of care. Paradise and Hell, and the people who enter them, will not actually perish. Yet perishing is possible for them in a way it never is for Him, so He alone is the Last. It also passes on, from Ruh al-Ma'ani, another view of this name by al-Ghazali: Allah is the Last because knowing Him is the final goal, which a person reaches only after passing through the stages on the way.",
+            "bn": "মাআরিফুল কুরআনও সেই আয়াতটিই আনে, সঙ্গে একটি সতর্ক কথা যোগ করে। জান্নাত, জাহান্নাম আর সেখানকার বাসিন্দারা বাস্তবে ধ্বংস হবে না। তবু তাদের বেলায় ধ্বংস হওয়া সম্ভব, আল্লাহর বেলায় তা কখনোই সম্ভব নয়। তাই 'শেষ' কেবল তিনিই। রূহুল মাআনীর সূত্রে এ নাম নিয়ে গাযালীর আরেকটি কথাও সেখানে আছে: আল্লাহ শেষ এই অর্থে যে, তাঁকে চেনাই মানুষের শেষ লক্ষ্য। পথের একেকটি ধাপ পেরিয়ে তবেই মানুষ সেখানে পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Above Everything, Nearer Than Everything",
+          "bn": "সবার উপরে, সবার কাছে"
+        },
+        "p": [
+          {
+            "en": "On az-Zahir the commentators differ. At-Tabari: He is over everything beneath Him, the High above all things, and nothing is higher than He. Al-Baghawi: the Prevailing, the High over everything. Al-Qurtubi, straight after quoting the prayer, says the name means He who prevails, and adds that Allah knows best. Ma'arif al-Qur'an takes it as the Manifest: nothing is more evident than He, since His wisdom and power can be seen in every particle of the world.",
+            "bn": "আয-যাহির নামের ব্যাখ্যায় তাফসীরকারেরা সবাই এক কথা বলেন না। তাবারী বলেন, নিজের নিচের সবকিছুর উপর তিনি, সবার উপরে সুউচ্চ, তাঁর চেয়ে উঁচু কিছু নেই। বাগাভী বলেন, সবকিছুর উপর বিজয়ী ও সুউচ্চ। কুরতুবী দোয়াটি আনার পরপরই বলেন, এ নামের অর্থ বিজয়ী, আর শেষে যোগ করেন, আল্লাহই ভালো জানেন। মাআরিফুল কুরআন একে নেয় 'প্রকাশ্য' অর্থে: তাঁর চেয়ে স্পষ্ট কিছু নেই, কারণ জগতের প্রতিটি কণায় তাঁর হিকমত ও কুদরত চোখে পড়ে।"
+          },
+          {
+            "en": "On al-Batin they differ again. At-Tabari says that nothing is nearer to anything than He is, and quotes 50:16, We are nearer to him than his jugular vein. Al-Baghawi and al-Qurtubi say the name means the One who knows. Ma'arif al-Qur'an says His true being is hidden, beyond the reach of any mind. Ibn Kathir quotes a note from al-Bukhari, in the words of a Yahya whom al-Mizzi identified as al-Farra', that ties both names to knowledge: az-Zahir over everything in knowledge, al-Batin over everything in knowledge.",
+            "bn": "আল-বাতিন নিয়েও কথা আলাদা। তাবারী বলেন, কোনো কিছুর এত কাছে আর কেউ নেই যত কাছে তিনি। দলিল হিসেবে আনেন ৫০:১৬, আমি তার গলার শিরার চেয়েও তার কাছে। বাগাভী ও কুরতুবীর মতে এ নামের অর্থ, যিনি জানেন। মাআরিফুল কুরআন বলে, তাঁর প্রকৃত সত্তা গোপন, কোনো বুদ্ধি সেখানে পৌঁছায় না। ইবন কাসীর বুখারীর একটি মন্তব্য তুলে দেন, যা দুটি নামকেই জ্ঞানের সঙ্গে জোড়ে: জ্ঞানে তিনি সবকিছুর উপর যাহির, জ্ঞানে তিনি সবকিছুর উপর বাতিন। কথাটি ইয়াহইয়ার। ইবন কাসীরের উস্তাদ মিযযী জানান, ইনি ফাররা।"
+          },
+          {
+            "en": "So one name is read as height, victory and clear evidence, and the other as nearness, knowledge and being beyond our grasp. This reflection does not choose among them, and how the nearness in 50:16 is understood has its own discussion there. What holds the readings together is the boundary the Prophet ﷺ gave: nothing above Him, nothing beyond Him. We stop where those words stop and add no picture of our own.",
+            "bn": "তাহলে একটি নামের অর্থ করা হয়েছে উচ্চতা, বিজয় ও স্পষ্ট প্রকাশ। অন্যটির অর্থ করা হয়েছে নৈকট্য, জ্ঞান ও আমাদের নাগালের বাইরে থাকা। এ আলোচনা এর কোনো একটি বেছে নেয় না। ৫০:১৬ আয়াতের নৈকট্য কীভাবে বোঝা হয়েছে, তা সে আয়াতের নিজের আলোচনায় আছে। সব ব্যাখ্যাকে এক জায়গায় ধরে রাখে নবী ﷺ-এর টেনে দেওয়া সীমা: তাঁর উপরে কিছু নেই, তাঁকে ছাড়িয়ে কিছু নেই। সে কথা যেখানে থেমেছে আমরাও সেখানে থামি, নিজের থেকে কোনো ছবি আঁকি না।"
+          },
+          {
+            "en": "English readers therefore meet these two names under many words: Ascendant and Intimate, Manifest and Hidden, Evident and Innermost. Each choice leans towards one of the readings above. Ascendant suits nothing above Him; Manifest and Evident suit the signs that point to Him. Intimate and Innermost suit nearness; Hidden suits what no mind can reach. None of them is the whole name. The sentence in the prayer explains each name without replacing it.",
+            "bn": "এ কারণেই অনুবাদে নাম দুটির জন্য এত রকম শব্দ চোখে পড়ে। আয-যাহিরের জায়গায় কেউ লেখেন সুউচ্চ, কেউ প্রকাশ্য, কেউ সুস্পষ্ট। আল-বাতিনের জায়গায় কেউ লেখেন নিকটতম, কেউ অন্তরতম, কেউ গুপ্ত। প্রতিটি শব্দ উপরের কোনো একটি ব্যাখ্যার দিকে ঝুঁকে আছে। 'সুউচ্চ' মেলে তাঁর উপরে কিছু না থাকার সঙ্গে, 'প্রকাশ্য' মেলে তাঁর নিদর্শনের সঙ্গে, 'নিকটতম' মেলে নৈকট্যের সঙ্গে, 'গুপ্ত' মেলে বুদ্ধির নাগালের বাইরে থাকার সঙ্গে। কোনোটিই পুরো নাম নয়। দোয়ার বাক্যটিতে নামের অর্থ আছে, আবার নামটিও অটুট আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "More Than Ten Sayings",
+          "bn": "দশটিরও বেশি ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir speaks of ten-odd sayings about this verse, and Ma'arif al-Qur'an, which also speaks of more than ten, says they do not contradict one another. Al-Baghawi preserves several. As-Suddi turned each name into a moment in a believer's life: the First by His kindness, when He made you know that He is One; the Last by His generosity, when He taught you to repent of what you did; az-Zahir by His help, when He enabled you to prostrate to Him; al-Batin by His covering, when you disobeyed and He concealed it.",
+            "bn": "ইবন কাসীর জানান, এ আয়াত নিয়ে দশের কিছু বেশি কথা আছে। মাআরিফুল কুরআনও দশটির বেশি ব্যাখ্যার কথা বলে, আর জানায় এগুলোর একটির সঙ্গে আরেকটির বিরোধ নেই। বাগাভী তার কয়েকটি ধরে রেখেছেন। সুদ্দী প্রতিটি নামকে মুমিনের জীবনের একেকটি মুহূর্তের সঙ্গে মিলিয়েছেন। তিনি প্রথম তাঁর অনুগ্রহে, যখন তোমাকে চিনিয়েছেন যে তিনি এক। তিনি শেষ তাঁর দানে, যখন কৃত গুনাহ থেকে তওবা করতে শিখিয়েছেন। তিনি যাহির তাঁর তাওফীকে, যখন তোমাকে সিজদা করতে দিয়েছেন। তিনি বাতিন তাঁর ঢেকে রাখায়, যখন তুমি নাফরমানি করেছ আর তিনি তা আড়াল করেছেন।"
+          },
+          {
+            "en": "Al-Junayd's version is shorter: the First by opening hearts, the Last by forgiving sins, az-Zahir by lifting distress, al-Batin by knowing the unseen. And when 'Umar (RA) asked Ka'b about the verse, al-Baghawi reports, Ka'b answered that Allah's knowledge of the first is like His knowledge of the last, and His knowledge of the outward like His knowledge of the inward. These are people's words, not hadith, and they do not replace the Prophet's explanation ﷺ. They show what the names meant to those who lived with them.",
+            "bn": "জুনাইদের কথা আরও ছোট: তিনি প্রথম অন্তর খুলে দেওয়ায়, শেষ গুনাহ মাফ করায়, যাহির কষ্ট দূর করায়, বাতিন গায়েব জানায়। বাগাভী আরও বর্ণনা করেন, উমর (রাঃ) এ আয়াত নিয়ে কা'বকে জিজ্ঞেস করেছিলেন। কা'ব জবাব দেন, শেষকে আল্লাহ যেমন জানেন, প্রথমকেও তেমনি জানেন; ভেতরকে যেমন জানেন, বাইরকেও তেমনি জানেন। এগুলো মানুষের কথা, হাদীস নয়। নবী ﷺ-এর ব্যাখ্যার জায়গায় এগুলো বসে না। তবে নামগুলোকে সঙ্গী করে যাঁরা চলেছেন, তাঁদের কাছে এর মানে কী ছিল তা এখানে দেখা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Doubt Stirs",
+          "bn": "মনে সন্দেহ জাগলে"
+        },
+        "p": [
+          {
+            "en": "Abu Dawud (5110) records a conversation that Ibn Kathir also brings here. Abu Zumayl asked Ibn 'Abbas (RA) about something he found in his chest. What is it? By Allah, he said, I will not speak of it. Is it some kind of doubt? asked Ibn 'Abbas, and he laughed. No one has escaped that, he said, and he recited from 10:94. Then, in the published English: 'If you find something in your heart, say: He is the first and the Last, the Evident and the Immanent, and He has full knowledge of all things.'",
+            "bn": "আবু দাউদ (৫১১০) একটি কথোপকথন বর্ণনা করেন, ইবন কাসীরও তা এখানে আনেন। আবু যুমাইল ইবন আব্বাস (রাঃ)-কে বললেন, বুকের ভেতর একটা কিছু টের পান, সেটা কী? ইবন আব্বাস জানতে চাইলেন, কী সেটা? তিনি বললেন, আল্লাহর কসম, আমি তা মুখে আনব না। ইবন আব্বাস জিজ্ঞেস করলেন, সন্দেহজাতীয় কিছু? তারপর হাসলেন। বললেন, এ থেকে কেউ রেহাই পায়নি, আর ১০:৯৪ থেকে তিলাওয়াত করলেন। শেষে বললেন: 'মনে এমন কিছু পেলে বলবে: তিনিই প্রথম, তিনিই শেষ, তিনিই প্রকাশ্য, তিনিই গুপ্ত, আর তিনি সবকিছু জানেন।'"
+          },
+          {
+            "en": "Abu Dawud gives no grading with it, and the advice is a Companion's own, not raised to the Prophet ﷺ. Ma'arif al-Qur'an opens its comment on this verse with it, in the form of advice to recite the words softly when a whisper makes a person doubt Allah or the religion. Look at how Ibn 'Abbas answers. He does not press for the thought itself, does not call the man weak in faith, and does not open a debate. He laughs, tells him he is not alone, and gives him a verse to say.",
+            "bn": "আবু দাউদ এর সঙ্গে কোনো মান উল্লেখ করেননি। পরামর্শটিও একজন সাহাবীর নিজের, নবী ﷺ-এর কথা হিসেবে বর্ণিত নয়। মাআরিফুল কুরআন এ আয়াতের আলোচনা শুরুই করে এটি দিয়ে, আর বলে, কুমন্ত্রণায় আল্লাহ বা দ্বীন নিয়ে সন্দেহ এলে আয়াতটি আস্তে আস্তে পড়তে। ইবন আব্বাস কীভাবে জবাব দিলেন, সেটা দেখুন। চিন্তাটা কী, তা খুলে বলতে চাপ দিলেন না। লোকটিকে দুর্বল ঈমানের বললেন না, তর্কও জুড়লেন না। হাসলেন, জানালেন এমন শুধু তার একার হয় না, তারপর পড়ার জন্য একটি আয়াত দিলেন।"
+          },
+          {
+            "en": "There is comfort here for anyone frightened by a thought they never invited. Abu Zumayl's reluctance to say it aloud shows how much it troubled him. He went to someone with knowledge, and was given words that turn the mind from the thought to Allah; both are open to us as well. If such thoughts keep returning and wear a person down, asking for help is no failure of faith. And whoever is asked can learn from that laugh, and answer gently.",
+            "bn": "না চাইতেই মাথায় আসা কোনো চিন্তা যাকে ভয় পাইয়ে দেয়, তার জন্য এখানে সান্ত্বনা আছে। আবু যুমাইল কথাটা মুখে আনতে চাননি, এতেই বোঝা যায় তা তাঁকে কতটা কষ্ট দিচ্ছিল। তিনি যা করেছেন, আমরাও তা পারি। তিনি একজন আলেমের কাছে গেছেন, আর এমন কথা পেয়েছেন যা মনকে সেই চিন্তা থেকে সরিয়ে আল্লাহর দিকে ফেরায়। এমন চিন্তা বারবার ফিরে এসে কাউকে কাহিল করে দিলে সাহায্য চাওয়া ঈমানের দুর্বলতা নয়। আর যাঁকে জিজ্ঞেস করা হয়, তিনি সেই হাসি থেকে শিখতে পারেন, নরম গলায় জবাব দিতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Reports, Mentioned Only",
+          "bn": "দুই বর্ণনা, শুধু উল্লেখ"
+        },
+        "p": [
+          {
+            "en": "Two other reports stand beside this verse in the commentaries. One, from al-'Irbad, speaks of a verse of special merit without naming it; Ibn Kathir takes it to be this one, and the reflection on 57:1 discusses it. The other is a long report about the layers of the heavens and the earths, which at-Tirmidhi (3298) records. He calls it gharib by this route and notes that, according to three earlier scholars, al-Hasan did not hear from Abu Hurayra. So it is mentioned here and nothing is built on it. None of the commentaries read here gives an occasion for the verse.",
+            "bn": "তাফসীরগুলোতে এ আয়াতের পাশে আরও দুটি বর্ণনা আছে। একটি ইরবাদ (রাঃ)-এর, তাতে বিশেষ ফযীলতের একটি আয়াতের কথা আছে, তবে আয়াতটির নাম নেই। ইবন কাসীরের মতে সেটি এই আয়াত। ৫৭:১ আয়াতের আলোচনায় তা এসেছে। অন্যটি আসমান ও জমিনের স্তর নিয়ে দীর্ঘ এক বর্ণনা, তিরমিযী (৩২৯৮) তা এনেছেন। তিনি একে এই সূত্রে গরীব বলেন, আর আগের তিনজন আলেমের বরাতে জানান, হাসান আবু হুরায়রা থেকে সরাসরি শোনেননি। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কোনো কথা দাঁড় করানো হলো না। এখানে পড়া কোনো তাফসীরে আয়াতটি নাযিলের কোনো উপলক্ষও পাওয়া যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Names, Then a Debt",
+          "bn": "চার নামের পর ঋণের কথা"
+        },
+        "p": [
+          {
+            "en": "The verse closes: and He is Knowing of all things. At-Tabari says that nothing is hidden from Him, not an atom's weight in the earth or the sky, nor anything smaller or larger, words close to 10:61. Al-Qurtubi: He knows what was and what will be. As-Sa'di says His knowledge takes in the outward and the inward, secrets and hidden things, matters early and late. His pairs, we may notice, answer the names: early and late beside the First and the Last, outward and inward beside az-Zahir and al-Batin.",
+            "bn": "আয়াত শেষ হয় এই কথায়: আর তিনি সবকিছু জানেন। তাবারী বলেন, কিছুই তাঁর কাছে গোপন নয়, জমিনে বা আসমানে এক কণা পরিমাণও নয়, তার চেয়ে ছোট বা বড় কিছুও নয়। কথাটি ১০:৬১ আয়াতের ভাষার কাছাকাছি। কুরতুবী বলেন, যা ছিল আর যা হবে, সবই তিনি জানেন। সা'দী বলেন, তাঁর জ্ঞান ঘিরে আছে বাইরের ও ভেতরের বিষয়, রহস্য ও গোপন কথা, আগের ও পরের ব্যাপার। খেয়াল করলে দেখা যায়, তাঁর এই জোড়াগুলো যেন নামগুলোরই প্রতিধ্বনি: প্রথম ও শেষের পাশে আগের ও পরের, আয-যাহির ও আল-বাতিনের পাশে বাইরের ও ভেতরের।"
+          },
+          {
+            "en": "Go back to the prayer and see where it goes next. Right after the names, with no pause, comes a request about debt and want. The widest words a person can say about Allah lead straight to an unpaid bill. Nobody is asked to become lofty before mentioning money, and the need is not too small for the names. It may also be why the names come first: whoever has just said that nothing is above Him and nothing is beyond Him asks differently, with less panic and more trust.",
+            "bn": "দোয়াটির কাছে আবার ফিরে দেখুন এরপর কী আসে। নামগুলোর পরই, মাঝে কোনো বিরতি ছাড়া, ঋণ আর অভাবের কথা। আল্লাহ সম্পর্কে মানুষ যত বড় কথা বলতে পারে, তা সোজা গিয়ে ঠেকে শোধ না হওয়া এক দেনায়। টাকাপয়সার কথা তোলার আগে খুব উঁচু স্তরের মানুষ হতে হবে, এমন শর্ত নেই। এত বড় নামের সামনে এই দরকারটুকু তুচ্ছও নয়। নামগুলো আগে আসার কারণও হয়তো এটাই। যে এইমাত্র বলল তাঁর উপরে কিছু নেই, তাঁকে ছাড়িয়ে কিছু নেই, তার চাওয়ার ধরন বদলে যায়। তাতে অস্থিরতা কমে, ভরসা বাড়ে।"
+          },
+          {
+            "en": "So the verse can be carried to bed tonight. Lie down on the right side, as the narration describes, and say the prayer slowly enough to hear each name. Let the First answer the regret about how something began, and the Last the fear of how it will end. Let the other two answer whatever you show the world and whatever you hide from it. Then name the debt, the illness or the worry in your own words. He knew it already; the telling is for you.",
+            "bn": "তাই আজ রাতেই আয়াতটি সঙ্গে নিয়ে ঘুমাতে যাওয়া যায়। বর্ণনায় যেমন আছে, ডান কাতে শুয়ে পড়ুন। দোয়াটি এমন ধীরে পড়ুন যেন প্রতিটি নাম নিজের কানে পৌঁছায়। কোনো কিছুর শুরুটা নিয়ে আফসোস থাকলে তার জবাব হোক 'প্রথম' নামটি। শেষটা নিয়ে ভয় থাকলে তার জবাব হোক 'শেষ' নামটি। মানুষকে যা দেখান আর যা লুকিয়ে রাখেন, তার জবাব হোক বাকি দুটি নাম। তারপর ঋণ, অসুখ বা দুশ্চিন্তার কথাটা নিজের ভাষায় বলুন। তিনি আগে থেকেই জানতেন, বলাটা আপনার নিজের জন্য।"
+          }
+        ]
+      }
+    ]
+  },
   "57:4": {
     "sections": [
       {

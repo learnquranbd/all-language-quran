@@ -73703,6 +73703,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When your faith feels shaken, go back to what Allah has left within reach, His Book and the way of His Messenger ﷺ, and hold on to Him, not to your own strength.",
     "lessonBn": "ঈমান নড়বড়ে লাগলে আল্লাহ যা হাতের নাগালে রেখেছেন, তাঁর কিতাব আর তাঁর রাসূল ﷺ-এর পথ, সেখানেই ফিরে যান; আর নিজের শক্তিকে নয়, আঁকড়ে ধরুন আল্লাহকে।"
+  },
+  "57:3": {
+    "reflectionEn": "Before the first thing existed, He was. After the last thing is gone, He will be. Nothing is above Him and nothing is beyond Him. Then the verse adds that He knows everything. I live between beginnings I did not choose and endings I cannot stop, and I often behave as if both were mine to hold. This verse takes that weight off me. It also reaches the part of me that nobody sees: the doubt I am ashamed to say aloud, the debt I keep from my family, the fear that comes at night. None of it is hidden from Him. I do not need perfect words before I turn to Him. I can begin with His names, and then tell Him what I need.",
+    "reflectionBn": "প্রথম জিনিসটিও যখন ছিল না, তখন তিনি ছিলেন। শেষ জিনিসটি মুছে যাওয়ার পরও তিনি থাকবেন। তাঁর উপরে কিছু নেই, তাঁকে ছাড়িয়েও কিছু নেই। তারপর আয়াত জানায়, তিনি সবকিছু জানেন। আমার শুরুটা আমি বেছে নিইনি, শেষটাও আমি ঠেকাতে পারি না। অথচ চলাফেরায় ভাবটা এমন, যেন দুটোই আমার হাতে। এ আয়াত সেই ভার কাঁধ থেকে নামিয়ে দেয়। আমার যে দিকটা কেউ দেখে না, সেখানেও এ আয়াত পৌঁছে যায়: যে সন্দেহের কথা মুখে আনতে লজ্জা পাই, যে ঋণের কথা ঘরের মানুষকে বলিনি, রাত হলে যে ভয় এসে বসে। এর কিছুই তাঁর অজানা নয়। তাঁর দিকে ফেরার আগে কথা গুছিয়ে নিতে হবে, এমন নয়। তাঁর নাম ধরে ডেকে শুরু করতে পারি, তারপর বলতে পারি আমার কী দরকার।",
+    "pointsEn": [
+      "Which beginning or ending in my life am I still trying to control, though it was never in my hands?",
+      "When a doubt troubles me, do I hide it in shame, or do I turn to Allah with it and ask someone who can help?",
+      "What do I show people on the outside that does not match what Allah knows of me on the inside?",
+      "Before I ask Allah for what I need, do I pause to remember who He is?",
+      "Which of these four names do I most need to remember tonight, and why that one?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন শুরু বা কোন শেষকে আমি এখনো নিজের মুঠোয় রাখতে চাইছি, যা কখনো আমার হাতে ছিলই না?",
+      "মনে সন্দেহ এলে আমি কি লজ্জায় লুকিয়ে রাখি, নাকি তা নিয়ে আল্লাহর দিকে ফিরি আর সাহায্য করতে পারেন এমন কাউকে জিজ্ঞেস করি?",
+      "মানুষকে বাইরে যা দেখাই, তার কোনটা আমার ভেতরের সঙ্গে মেলে না, অথচ আল্লাহ তা জানেন?",
+      "আল্লাহর কাছে নিজের দরকারের কথা বলার আগে আমি কি একটু থেমে মনে করি তিনি কে?",
+      "এই চার নামের কোনটি আজ রাতে আমার সবচেয়ে বেশি মনে রাখা দরকার, আর কেন সেটিই?"
+    ],
+    "lessonEn": "Call on Allah by the names of this verse when doubt, debt or fear keeps you awake: nothing came before Him, nothing outlasts Him, and nothing about you is hidden from Him.",
+    "lessonBn": "সন্দেহ, ঋণ বা ভয়ে ঘুম না এলে এ আয়াতের নাম ধরে আল্লাহকে ডাকুন। তাঁর আগে কিছু ছিল না, তাঁর পরে কিছু থাকবে না, আর আপনার কোনো কিছুই তাঁর কাছে গোপন নয়।"
   }
 };
 
