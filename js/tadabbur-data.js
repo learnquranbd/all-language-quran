@@ -74343,6 +74343,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bring your doubts to the Qur'an honestly and ask what they rest on, and trust that what you lack is no barrier to what Allah can give.",
     "lessonBn": "নিজের সন্দেহ নিয়ে সৎভাবে কুরআনের কাছে আসুন, দেখুন তা কিসের ওপর দাঁড়িয়ে আছে। আর ভরসা রাখুন, আপনার কমতি আল্লাহর দানকে আটকাতে পারে না।"
+  },
+  "37:47": {
+    "reflectionEn": "Most harm does not announce itself. It arrives inside something pleasant, and by the time I notice, it has already taken what it came for. The cup of the Garden is praised for the opposite: nothing is hidden in it, no pain for the body, no theft of the mind, and those who drink stay fully awake to the joy around them. This is a promise about the Garden, not a permission for the wine forbidden here. Yet it teaches me to look closely at what I take in now. What is travelling inside the things I enjoy? What have they been carrying off, sip by sip, while I was smiling? And do I long for a joy that takes nothing from me?",
+    "reflectionBn": "বেশির ভাগ ক্ষতি জানান দিয়ে আসে না। ভালো লাগার কোনো জিনিসের ভেতরে লুকিয়ে আসে। যখন টের পাই, ততক্ষণে যা নেওয়ার তা নিয়ে গেছে। জান্নাতের পেয়ালার প্রশংসা ঠিক উল্টো কারণে: তাতে লুকোনো কিছু নেই। শরীরের কষ্ট নেই, বুদ্ধি চুরি যাওয়ার ভয় নেই। যারা পান করে, চারপাশের আনন্দে তারা পুরোপুরি সজাগ থাকে। এ হলো জান্নাতের প্রতিশ্রুতি, এখানে যে মদ হারাম তার অনুমতি নয়। তবু আয়াতটি আমাকে শেখায়, এখন যা গ্রহণ করছি তা ভালো করে দেখে নিতে। যা আমি উপভোগ করি, তার ভেতরে আর কী আসছে? আমি যখন হাসছিলাম, চুমুকে চুমুকে তা কী কী নিয়ে গেছে? আর যে আনন্দ আমার কাছ থেকে কিছুই কেড়ে নেয় না, তার জন্য কি আমার মন টানে?",
+    "pointsEn": [
+      "Which of my enjoyments has a cost I noticed only after it had been paid?",
+      "What in my day quietly takes my attention, my sleep or my money while it keeps me amused?",
+      "When do I enjoy a blessing with a clear mind, and when am I too distracted to taste it?",
+      "Do I speak of the Garden's drink in a way that keeps it clearly apart from what is forbidden here?",
+      "Who near me is struggling to leave something harmful, and how can I help without looking down on them?"
+    ],
+    "pointsBn": [
+      "আমার কোন আনন্দের দাম আমি টের পেয়েছি কেবল দাম চুকিয়ে দেওয়ার পর?",
+      "সারা দিনে কোন জিনিস আমাকে মজিয়ে রেখে চুপচাপ আমার মনোযোগ, ঘুম বা টাকা নিয়ে যাচ্ছে?",
+      "কখন আমি পরিষ্কার মনে একটা নিয়ামত উপভোগ করি, আর কখন এত আনমনা থাকি যে তার স্বাদই পাই না?",
+      "জান্নাতের পানীয়ের কথা বলার সময় আমি কি তাকে এখানকার হারাম জিনিস থেকে স্পষ্ট আলাদা রাখি?",
+      "আমার কাছের কে ক্ষতিকর কিছু ছাড়ার জন্য লড়ছে? তাকে ছোট না করে আমি কীভাবে পাশে দাঁড়াতে পারি?"
+    ],
+    "lessonEn": "Harm often slips in with what pleases us. Look at what a pleasure carries before you take it in, and work for the Garden, where delight hides no injury to body or mind.",
+    "lessonBn": "ভালো লাগার জিনিসের সঙ্গেই অনেক সময় ক্ষতি ঢুকে পড়ে। কোনো আনন্দ গ্রহণের আগে দেখে নিন তার ভেতরে কী আছে। আর সেই জান্নাতের জন্য আমল করুন, যেখানে আনন্দের আড়ালে শরীর বা মনের কোনো ক্ষতি নেই।"
   }
 };
 

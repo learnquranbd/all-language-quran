@@ -3387,6 +3387,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:47": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nothing Hidden in the Cup",
+          "bn": "পেয়ালায় লুকোনো কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "La fiha ghawlun wa-la hum 'anha yunzafun: no bad effect is there in it, nor from it will they be intoxicated. Seven Arabic words complete the description of a drink. In 37:45 a cup from a flowing spring goes round among Allah's sincere servants, and 37:46 calls it white and delicious to those who drink. Those two verses say what the drink is. This one says what it is not, in two negations joined by wa-la. One thing is absent from the cup, and one thing never happens to the people who drink from it.",
+            "bn": "লা ফীহা গাওলুন ওয়া লা হুম আনহা ইউনযাফূন: তাতে ক্ষতিকর কিছু নেই, আর তা পান করে তারা মাতালও হবে না। আরবিতে সাতটি শব্দ, আর এতেই একটি পানীয়ের বর্ণনা পূর্ণ হয়। ৩৭:৪৫ আয়াতে আল্লাহর একনিষ্ঠ বান্দাদের মাঝে ঘোরে বহমান ঝর্ণার পেয়ালা। ৩৭:৪৬ জানায়, তা সাদা, পানকারীদের কাছে সুস্বাদু। ওই দুই আয়াত বলে পানীয়টি কেমন। এ আয়াত বলে তাতে কী নেই, দুটি না-বাচক কথায়, মাঝে ওয়া লা। একটি জিনিস পেয়ালার ভেতরে নেই। আর একটি ব্যাপার পানকারীদের বেলায় কখনো ঘটে না।"
+          },
+          {
+            "en": "Al-Muyassar, which explains 37:46 and 37:47 together, takes the pair as covering the whole person: there is in the drink no harm to the body and none to the mind. As-Sa'di is almost as brief and a little wider. The drink, he writes, is safe from the ghawl of the mind and its loss, from draining it, and from draining its owner's wealth, and there is no headache in it and nothing to trouble it. The first key word, ghawl, stands nowhere else in the Qur'an. The second, yunzafun, has one partner, in 56:19.",
+            "bn": "মুয়াসসার ৩৭:৪৬ ও ৩৭:৪৭ একসঙ্গে ব্যাখ্যা করে। তার কাছে দুটো কথা মিলে গোটা মানুষটাকেই ধরে: এ পানীয়ে শরীরের কোনো ক্ষতি নেই, বুদ্ধিরও নেই। সা'দীর কথাও প্রায় এমনই ছোট, তবে একটু বেশি ছড়ানো। তিনি লেখেন, এ পানীয় বুদ্ধির গাওল ও বুদ্ধি লোপ থেকে মুক্ত, বুদ্ধি নিঃশেষ করা থেকে মুক্ত, মালিকের সম্পদ নিঃশেষ করা থেকেও মুক্ত। তাতে মাথাব্যথা নেই, কোনো মলিনতাও নেই। প্রথম মূল শব্দ গাওল কুরআনের আর কোথাও আসেনি। দ্বিতীয়টি, ইউনযাফূন, জোড়া পেয়েছে একটিই জায়গায়, ৫৬:১৯ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Damage That Arrives Unseen",
+          "bn": "যে ক্ষতি আসে চোখের আড়ালে"
+        },
+        "p": [
+          {
+            "en": "What is a ghawl? Al-Baghawi and al-Qurtubi both pass on a definition from the scholars of meanings, ahl al-ma'ani: it is corruption that sets in secretly. The verb ightala is used, they explain, when someone spoils another's affair without being noticed. Al-Qurtubi follows the family one step further, to ghila, which is killing in secret. On this definition the word names damage that was already at work before anyone saw it. A drink with no ghawl in it is a drink with nothing waiting inside.",
+            "bn": "গাওল কী? বাগাভী ও কুরতুবী দুজনেই আহলুল মাআনী, অর্থাৎ অর্থবিশারদদের একটি সংজ্ঞা আনেন: গাওল হলো এমন ক্ষতি, যা গোপনে এসে লাগে। তাঁরা বোঝান, কেউ যখন আড়ালে থেকে কারও কাজ নষ্ট করে দেয়, তখন ইগতালা ক্রিয়াটি বলা হয়। কুরতুবী শব্দ-পরিবার ধরে আরেক ধাপ এগোন, গীলা পর্যন্ত, যার মানে গোপনে হত্যা। এই সংজ্ঞায় শব্দটি বলে এমন ক্ষতির কথা, যা কারও চোখে পড়ার আগেই কাজ শুরু করে দিয়েছে। যে পানীয়ে গাওল নেই, তার ভেতরে ওত পেতে থাকা কিছুই নেই।"
+          },
+          {
+            "en": "At-Tabari reaches the word through the speech of the Arabs. Ghawl, he says, is whatever seizes a person and carries him off, and so they made it a figure for anyone struck by something he dislikes: a ghul has carried so-and-so off. Al-Qurtubi quotes two sayings of the same kind, that wine is a ghawl to good judgement and war is a ghawl to lives, because each of them takes those things away.",
+            "bn": "তাবারী শব্দটির কাছে পৌঁছান আরবদের মুখের ভাষা ধরে। তিনি বলেন, যা মানুষকে পাকড়াও করে নিয়ে চলে যায়, তা-ই গাওল। তাই কারও উপর অপ্রিয় কিছু এসে পড়লে আরবরা উপমা দিয়ে বলত, অমুককে গূল ধরে নিয়ে গেছে। কুরতুবী একই ধাঁচের দুটি প্রবচন আনেন: মদ বিবেচনাবোধের গাওল, আর যুদ্ধ প্রাণের গাওল। কারণ এরা ওগুলো কেড়ে নিয়ে যায়।"
+          },
+          {
+            "en": "Both cite the same line of poetry, without naming its poet: the cup kept seizing us unawares, carrying off the first, then the next (our translation). Al-Qurtubi explains that it fells them one after another. The speaker is one of the drinkers, and the line remembers a gathering in this world. The harm came round with the very cup they were enjoying, and it reached each of them in turn. That is the picture this verse lifts away from the cup that circulates in the Garden.",
+            "bn": "দুজনেই কবির নাম না বলে একই কবিতার চরণ আনেন: পেয়ালা আমাদের অজান্তে ঘায়েল করেই চলল, একে একে নিয়ে গেল প্রথমজনকে, তারপর তার পরের জনকে (আমাদের অনুবাদ)। কুরতুবী বুঝিয়ে দেন, তা একজন একজন করে ধরাশায়ী করে। যে বলছে সে নিজেও পানকারীদের একজন, আর চরণটি এই দুনিয়ারই এক আসরের স্মৃতি। যে পেয়ালা তারা উপভোগ করছিল, ক্ষতিটা ঘুরছিল তারই সঙ্গে, আর পালা করে পৌঁছে যাচ্ছিল প্রত্যেকের কাছে। জান্নাতে যে পেয়ালা ঘোরে, আয়াতটি তার উপর থেকে এ ছবিটাই সরিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Head, Stomach, Mind or Sin",
+          "bn": "মাথা, পেট, বুদ্ধি, না গুনাহ"
+        },
+        "p": [
+          {
+            "en": "The early interpreters named the missing harm differently, and at-Tabari sets their answers out in groups. The first is headache, which he reports from Ibn 'Abbas (RA). The second is a pain in the stomach. By another chain that too comes from Ibn 'Abbas, and it is the view of Mujahid and of Ibn Zayd, who adds that the drinker of wine here suffers in his stomach. Qatada's words join the two: no stomach pain in it and no headache. Al-Qurtubi gives headache from al-Hasan as well, and from Ibn Kaysan the word for cramp.",
+            "bn": "কোন ক্ষতিটা নেই, প্রথম যুগের ব্যাখ্যাকারেরা তা বলেছেন নানাভাবে। তাবারী তাঁদের উত্তরগুলো দলে দলে সাজান। প্রথম উত্তর মাথাব্যথা, যা তিনি আনেন ইবন আব্বাস (রাঃ) থেকে। দ্বিতীয় উত্তর পেটের ব্যথা। আরেক সনদে এটিও ইবন আব্বাস থেকেই এসেছে, আর এটাই মুজাহিদ ও ইবন যায়দের মত। ইবন যায়দ যোগ করেন, এখানকার মদ যে খায়, সে পেটের কষ্টে ভোগে। কাতাদার কথায় দুটি উত্তরই আছে: তাতে পেটের ব্যথা নেই, মাথাব্যথাও নেই। কুরতুবী মাথাব্যথার কথাটা হাসান থেকেও আনেন। আর ইবন কায়সান থেকে আনেন পেট মোচড়ানোর শব্দটি।"
+          },
+          {
+            "en": "A third group looks to the mind. As-Suddi, in at-Tabari, says the drink does not steal away their minds, and al-Qurtubi gives the same from ash-Sha'bi and Abu 'Ubayda. A fourth answer, from Sa'id ibn Jubayr, names no part of the person at all: no harm in it and nothing disliked. At-Tabari also records a view without saying whose it is, that there is no sin in it. Al-Baghawi and al-Qurtubi give that one to al-Kalbi, and al-Qurtubi sets beside it 52:23, where the Garden's cup brings neither ill speech nor sin. The reflection on 52:23 takes up that side.",
+            "bn": "তৃতীয় দলের চোখ বুদ্ধির দিকে। তাবারীর বর্ণনায় সুদ্দী বলেন, এ পানীয় তাদের বুদ্ধি চুরি করে নেয় না। কুরতুবী একই কথা আনেন শা'বী ও আবু উবায়দা থেকে। চতুর্থ উত্তর সাঈদ ইবন জুবাইরের। তিনি মানুষের কোনো অঙ্গের নামই নেন না: তাতে কোনো কষ্ট নেই, অপ্রিয় কিছুও নেই। তাবারী আরও একটি মত লেখেন, কার মত তা না জানিয়ে: তাতে কোনো গুনাহ নেই। বাগাভী ও কুরতুবীর কাছে এটি কালবীর কথা। কুরতুবী এর পাশে রাখেন ৫২:২৩ আয়াত, যেখানে জান্নাতের পেয়ালায় বাজে কথাও নেই, গুনাহও নেই। ৫২:২৩ আয়াতের আলোচনায় এ দিকটি আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Harm or Every Harm",
+          "bn": "একটি ক্ষতি, না সব ক্ষতি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir chooses among them. After listing the views he writes that the correct one is Mujahid's: it is pain of the stomach. This world's wine, he explains, brings on colic and the like because it is so watery. For the second half of the verse he again begins with Mujahid, whose words there are that their minds do not go, and he names Ibn 'Abbas (RA), al-Hasan and others with him. Read this way, the first half clears the drink of bodily pain and the second clears it of harm to the mind.",
+            "bn": "ইবন কাসীর এগুলোর মধ্য থেকে একটি বেছে নেন। মতগুলো একে একে বলার পর তিনি লেখেন, মুজাহিদের কথাই সঠিক: এটি পেটের ব্যথা। তিনি বোঝান, দুনিয়ার মদে পানির ভাগ বেশি বলে তা থেকে শূলবেদনা বা এ রকম কষ্ট হয়। আয়াতের দ্বিতীয় অংশেও তিনি শুরু করেন মুজাহিদকে দিয়ে। সেখানে মুজাহিদের কথা হলো, তাদের বুদ্ধি চলে যায় না। সঙ্গে তিনি ইবন আব্বাস (রাঃ), হাসান ও আরও কয়েকজনের নাম নেন। এভাবে পড়লে প্রথম অংশ পানীয়টিকে শরীরের ব্যথা থেকে মুক্ত বলে, দ্বিতীয় অংশ বুদ্ধির ক্ষতি থেকে।"
+          },
+          {
+            "en": "At-Tabari declines to choose. Each of these views has its basis, he says, because the one whose mind has gone, the one whose stomach hurts, the one whose head is splitting and the one who met something he disliked have all been carried off by a ghul. Allah denied that there is ghawl in the Garden's drink, so the fitting course is to deny every meaning the word has. The widest way to put it, he concludes, is that there is no harm in it and nothing disliked for those who drink it, in body, in mind or in anything else.",
+            "bn": "তাবারী কোনো একটিকে বেছে নিতে রাজি নন। তিনি বলেন, এসব মতের প্রত্যেকটিরই ভিত্তি আছে। যার বুদ্ধি গেছে, যার পেটে ব্যথা, যার মাথা ফেটে যাচ্ছে, আর যার উপর অপ্রিয় কিছু এসে পড়েছে, গূল তাদের সবাইকেই ধরেছে। আল্লাহ জানিয়েছেন, জান্নাতের পানীয়ে গাওল নেই। তাই শব্দটির সব অর্থকেই নাকচ করা সবচেয়ে মানানসই। তাঁর শেষ কথা, সবচেয়ে ব্যাপকভাবে বলতে গেলে: পানকারীদের জন্য তাতে কোনো কষ্ট নেই, অপ্রিয় কিছু নেই, না শরীরে, না বুদ্ধিতে, না অন্য কিছুতে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reports his conclusion and says itself that the word is used to convey all these meanings. Al-Qurtubi, after the answers about headache, illness and stomach pain, remarks only that they are close to one another. So a real difference stands here: Ibn Kathir holds the word to one pain, and at-Tabari opens it to all of them. On either reading, by the time the verse has ended, no harm is left in the cup.",
+            "bn": "মাআরিফুল কুরআন তাঁর এই সিদ্ধান্ত তুলে ধরে, আর নিজেও বলে, শব্দটি এ সব অর্থই বোঝায়। কুরতুবী মাথাব্যথা, অসুখ আর পেটব্যথার মতগুলো বলার পর শুধু মন্তব্য করেন, এগুলো পরস্পরের কাছাকাছি। এখানে তাই সত্যিকারের একটা মতভেদ থেকে যায়। ইবন কাসীর শব্দটিকে একটি ব্যথাতেই রাখেন, তাবারী তা খুলে দেন সব ক্ষতির জন্য। যেভাবেই পড়া হোক, আয়াত শেষ হতে হতে পেয়ালায় আর কোনো ক্ষতি বাকি থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Vowels on One Letter",
+          "bn": "এক হরফে দুই হরকত"
+        },
+        "p": [
+          {
+            "en": "The last word is recited in two ways, and al-Baghawi names the reciters. Hamza and al-Kisa'i read yunzifun here, with a kasra on the zay. The others read yunzafun, with a fatha, and that is the vowel in the text printed with this verse. In al-Waqi'ah, he adds, 'Asim agrees with Hamza and al-Kisa'i, and 56:19 is printed with the kasra. At-Tabari describes the same division by city: the fatha for most reciters of Madina and Basra and some of Kufa, the kasra for most reciters of Kufa.",
+            "bn": "শেষ শব্দটির তিলাওয়াত এসেছে দুই ভাবে, আর বাগাভী কারীদের নাম বলে দেন। হামযা ও কিসাঈ এখানে পড়েন ইউনযিফূন, যায়ে যের দিয়ে। বাকিরা পড়েন ইউনযাফূন, যবর দিয়ে। এ আয়াতের ছাপা লিপিতে এই যবরই আছে। তিনি যোগ করেন, সূরা ওয়াকিয়ায় আসিম হামযা ও কিসাঈর সঙ্গে একমত। ৫৬:১৯ আয়াত ছাপাও হয় যের দিয়ে। তাবারী একই ভাগ দেখান শহর ধরে। মদীনা ও বসরার অধিকাংশ কারী আর কূফার কয়েকজন পড়েন যবর দিয়ে, কূফার অধিকাংশ কারী যের দিয়ে।"
+          },
+          {
+            "en": "With the fatha, al-Baghawi explains, the drink does not overpower their minds and they do not become drunk. With the kasra, their drink does not run out. At-Tabari gives the same two senses and judges that both readings are well known and sound in meaning, so whichever a reciter uses, he is right: in the Garden the drink does not run out, and drinking it does not take their minds. Al-Qurtubi quotes an-Nahhas, who finds the first reading clearer and sounder in meaning, because the leading interpreters, Mujahid among them, explained the word as their minds not going.",
+            "bn": "বাগাভী বোঝান, যবর দিয়ে পড়লে অর্থ হয়: এ পানীয় তাদের বুদ্ধিকে কাবু করে না, তারা মাতাল হয় না। যের দিয়ে পড়লে অর্থ হয়: তাদের পানীয় ফুরিয়ে যায় না। তাবারীও এই দুই অর্থই দেন। তাঁর রায়, দুটো পাঠই পরিচিত, দুটোরই অর্থ সঠিক, কারী যেটাই পড়ুন ঠিক পড়েছেন। কারণ জান্নাতে পানীয় ফুরায় না, আর তা পান করে কারও বুদ্ধিও যায় না। কুরতুবী নাহহাসের কথা উদ্ধৃত করেন। নাহহাসের কাছে প্রথম পাঠটি বেশি স্পষ্ট, অর্থেও বেশি সঠিক। কারণ মুজাহিদসহ বড় বড় ব্যাখ্যাকারেরা শব্দটির অর্থ করেছেন, তাদের বুদ্ধি চলে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Couplet Under Two Names",
+          "bn": "এক কবিতা, দুই কবির নামে"
+        },
+        "p": [
+          {
+            "en": "For this second half at-Tabari brings glosses from Ibn 'Abbas (RA), Mujahid, as-Suddi, Ibn Zayd and Qatada, and all of them speak of the mind: it does not go, it is not drained, it is not overpowered. Then he notices a gap. Those who passed the glosses on did not say which vowel was being explained. It may be both, he says, for the Arabs use nuzifa and anzafa alike of a man whose mind has gone from drink. Of a company whose wine is used up, he has heard only anzafa.",
+            "bn": "দ্বিতীয় অংশের জন্য তাবারী ব্যাখ্যা আনেন ইবন আব্বাস (রাঃ), মুজাহিদ, সুদ্দী, ইবন যায়দ ও কাতাদা থেকে। সবার কথাই বুদ্ধি নিয়ে: তা চলে যায় না, নিঃশেষ হয় না, কাবু হয় না। এরপর একটা ফাঁক তাঁর চোখে পড়ে। যাঁরা এসব ব্যাখ্যা বর্ণনা করেছেন, তাঁরা বলেননি কোন হরকতের ব্যাখ্যা হচ্ছে। তিনি বলেন, দুটোরই হতে পারে। কারণ মদে যার বুদ্ধি গেছে, তার বেলায় আরবরা নুযিফা ও আনযাফা দুটোই বলে। আর যে দলের মদ ফুরিয়ে গেছে, তাদের বেলায় তিনি শুনেছেন কেবল আনযাফা।"
+          },
+          {
+            "en": "His proof for anzafa as drunkenness is a line that taunts the family of Abjar as poor drinking companions; the reflection on 56:19 gives its wording. At-Tabari cites it from al-Ubayrid. Al-Qurtubi cites the line from al-Hutay'a, and for the other sense, wine that has run out. One line has come down under two poets' names and serves two meanings. The line alone does not settle the matter between them.",
+            "bn": "আনযাফা যে মাতলামি বোঝায়, তার প্রমাণ হিসেবে তাবারী একটি কবিতার চরণ আনেন। তাতে আবজারের বংশকে মন্দ পানসঙ্গী বলে খোঁচা দেওয়া হয়েছে। চরণটির কথাগুলো আছে ৫৬:১৯ আয়াতের আলোচনায়। তাবারী এটি আনেন উবাইরিদের নামে। কুরতুবী চরণটি আনেন হুতাইআর নামে, আর অন্য অর্থের প্রমাণ হিসেবে: মদ ফুরিয়ে যাওয়া। একই চরণ এসেছে দুই কবির নামে, কাজে লেগেছে দুই অর্থে। শুধু এই চরণ দিয়ে তাঁদের মাঝে ফয়সালা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does the Verse Repeat Itself",
+          "bn": "আয়াত কি একই কথা দুবার বলে"
+        },
+        "p": [
+          {
+            "en": "If ghawl is the loss of the mind and the last word is drunkenness, is the same thing said twice? Al-Qurtubi passes on al-Mahdawi's answer about the kasra reading. It would not mean drunkenness here, he says, because no ghawl has come before it, in the sense that their minds are not stolen, and that would be repetition; in al-Waqi'ah the sense is allowed. Then he leaves another way open. If ghawl here means that they do not fall ill, the second half can mean either that they are not drunk or that their drink does not run out.",
+            "bn": "গাওল যদি হয় বুদ্ধি লোপ, আর শেষ শব্দটি যদি হয় মাতলামি, তবে কি একই কথা দুবার বলা হলো? যেরের পাঠ নিয়ে মাহদাভীর উত্তরটি কুরতুবী তুলে ধরেন। মাহদাভী বলেন, এখানে তার অর্থ মাতলামি হবে না। কারণ আগেই এসেছে, তাতে গাওল নেই, অর্থাৎ তাদের বুদ্ধি চুরি হয় না। তাহলে কথাটা পুনরাবৃত্তি হয়ে যেত। সূরা ওয়াকিয়ায় অবশ্য সে অর্থ চলে। এরপর তিনি আরেকটা পথ খোলা রাখেন। এখানে গাওল মানে যদি হয় তারা অসুস্থ হয় না, তবে দ্বিতীয় অংশের অর্থ হতে পারে তারা মাতাল হয় না, কিংবা তাদের পানীয় ফুরায় না।"
+          },
+          {
+            "en": "The question shows how the two halves lean on each other: what a reader hears in the first word shapes what is left for the last. As-Suddi, in at-Tabari, heard the mind in both. On at-Tabari's wide reading another order appears, though he does not draw it out himself, and it is offered here only as an observation. First every harm is denied in one general word. Then one harm is named by itself, the loss of reason, as if the listener might still be worrying about that one.",
+            "bn": "প্রশ্নটা দেখিয়ে দেয়, আয়াতের দুই অংশ একে অপরের উপর কতটা ভর করে আছে। প্রথম শব্দে পাঠক যা শোনেন, শেষ শব্দের জন্য কী বাকি থাকবে তা সেখানেই ঠিক হয়ে যায়। তাবারীর বর্ণনায় সুদ্দী দুই জায়গাতেই বুদ্ধির কথা শুনেছেন। তাবারীর ব্যাপক অর্থ ধরলে আরেকটা বিন্যাস চোখে পড়ে। তিনি নিজে তা বলেননি, এখানে কেবল পাঠকের পর্যবেক্ষণ হিসেবে বলা হলো। আগে একটি সাধারণ শব্দে সব ক্ষতি নাকচ হলো। তারপর একটি ক্ষতির কথা আলাদা করে এল, বুদ্ধি হারানো, যেন শ্রোতার মনে ওই একটা নিয়ে তখনো দুশ্চিন্তা থেকে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So the Delight Is Not Cut",
+          "bn": "আনন্দে যেন ছেদ না পড়ে"
+        },
+        "p": [
+          {
+            "en": "Why should clear minds be part of the gift? Al-Qurtubi answers in one sentence: Allah turned drunkenness away from the people of the Garden so that their delight in their bliss would not be cut off. A clouded mind misses what it has been given. Those who drink from this cup stay aware of everything around it, the faces opposite them in 37:44 and the conversation that begins in 37:50.",
+            "bn": "পরিষ্কার বুদ্ধি কেন এই উপহারের অংশ? কুরতুবী একটি বাক্যে উত্তর দেন: আল্লাহ জান্নাতবাসীদের কাছ থেকে মাতলামি সরিয়ে দিয়েছেন, যাতে নিয়ামতের স্বাদ পাওয়ায় তাদের কোনো ছেদ না পড়ে। ঘোলাটে মন টেরই পায় না তাকে কী দেওয়া হয়েছে। এ পেয়ালা থেকে যারা পান করে, তারা চারপাশের সবকিছু নিয়ে সজাগ থাকে: ৩৭:৪৪ আয়াতের মুখোমুখি বসা সঙ্গীরা, আর ৩৭:৫০ আয়াতে শুরু হওয়া কথোপকথন।"
+          },
+          {
+            "en": "Ibn Kathir and al-Qurtubi relay, through ad-Dahhak, a saying of Ibn 'Abbas (RA): wine has four properties, drunkenness, headache, vomiting and urine, and Allah mentioned the wine of the Garden and declared it free of them. It is a Companion's saying, and neither grades it. No commentary read here attaches to this verse a hadith graded sound, or an occasion of revelation. A general narration, not tied to this verse, is in Sahih Muslim (2835), from Jabir (RA): the people of the Garden eat and drink without such bodily burdens. The reflection on 13:35 gives its wording.",
+            "bn": "ইবন কাসীর ও কুরতুবী দাহহাকের সূত্রে ইবন আব্বাস (রাঃ)-এর একটি কথা আনেন: মদের চারটি স্বভাব, মাতলামি, মাথাব্যথা, বমি আর পেশাব। আল্লাহ জান্নাতের সুরার কথা বলেছেন এবং তাকে এসব থেকে মুক্ত ঘোষণা করেছেন। এটি একজন সাহাবীর কথা, আর দুজনের কেউই এর মান বলেননি। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে সহীহ বলে চিহ্নিত কোনো হাদিস বা নাযিলের উপলক্ষ জুড়ে দেয়নি। এ আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ বর্ণনা আছে সহীহ মুসলিমে (২৮৩৫), জাবির (রাঃ) থেকে: জান্নাতবাসীরা খায়, পান করে, কিন্তু শরীরের এ ধরনের ঝামেলা তাদের নেই। বর্ণনাটির কথাগুলো আছে ১৩:৩৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Looking Before the First Sip",
+          "bn": "প্রথম চুমুকের আগে দেখে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Nothing in this verse speaks well of the wine of this life. Several of the commentaries explain it precisely by what wine does to people here. The Qur'an's word to the believers about intoxicants stands in 5:90: avoid it. This verse describes a reward in the Garden and gives no permission now. Nor does it give anyone a reason to despise a person who is struggling to leave a drink or a drug behind. For someone in that struggle, a promise of joy that injures nothing may be a further reason to keep going.",
+            "bn": "এ আয়াতের কোথাও দুনিয়ার মদের প্রশংসা নেই। কয়েকটি তাফসীর তো আয়াতটি বোঝায়ই এখানে মদ মানুষের কী করে, তা দেখিয়ে। নেশার জিনিস নিয়ে মুমিনদের প্রতি কুরআনের কথা আছে ৫:৯০ আয়াতে: তা থেকে দূরে থাকো। এ আয়াত জান্নাতের এক পুরস্কারের বর্ণনা, এখনকার জন্য কোনো অনুমতি নয়। যে মানুষ মদ বা মাদক ছাড়ার জন্য লড়ছে, তাকে ঘৃণা করার কোনো অজুহাতও এখানে নেই। যে সেই লড়াইয়ে আছে, তার জন্য এমন আনন্দের প্রতিশ্রুতি, যা কোনো ক্ষতি করে না, লড়ে যাওয়ার আরেকটা কারণ হতে পারে।"
+          },
+          {
+            "en": "The word ghawl also leaves a question for ordinary days. Some things please us while they take from us: a purchase that becomes a debt, a joke that costs an absent friend his good name, a screen that swallows the night. As-Sa'di's mention of drained wealth belongs here too. The loss is usually noticed afterwards, as the headache is. The verse teaches us to look earlier, at what is travelling inside the pleasure. And for the joy that hides nothing, 37:61 tells us what to do: for the like of this let the workers work.",
+            "bn": "গাওল শব্দটি প্রতিদিনের জীবনের জন্যও একটা প্রশ্ন রেখে যায়। কিছু জিনিস আমাদের আনন্দ দিতে দিতেই আমাদের কাছ থেকে নিয়ে যায়। শখের কেনাকাটা ঋণ হয়ে দাঁড়ায়, একটা রসিকতায় অনুপস্থিত বন্ধুর সুনাম যায়, একটা স্ক্রিন গোটা রাত গিলে ফেলে। সা'দী যে সম্পদ নিঃশেষ হওয়ার কথা বলেছেন, তা-ও এখানে খাটে। ক্ষতিটা সাধারণত টের পাওয়া যায় পরে, মাথাব্যথার মতোই। আয়াতটি শেখায় আরও আগে তাকাতে, আনন্দের ভেতরে আর কী আসছে তা দেখে নিতে। আর যে আনন্দে লুকোনো কিছু নেই, তার জন্য কী করতে হবে তা বলে দেয় ৩৭:৬১: এমন সাফল্যের জন্যই আমলকারীরা আমল করুক।"
+          }
+        ]
+      }
+    ]
+  },
   "37:48": {
     "sections": [
       {
