@@ -3891,6 +3891,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Answer to Iblis Ends",
+          "bn": "ইবলীসকে দেওয়া জবাবের শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Eight Arabic words bring a hard exchange to its close: laha sab'atu abwab, likulli babin minhum juz'un maqsum. It has seven gates; for every gate there is, of them, a portion assigned. In 15:39 Iblis swore to make wrong look attractive on the earth and to mislead people all together. From 15:41 the reply is Allah's: a straight path, no authority for Iblis except over those who follow him, and Hell as the promised place of them all. This verse describes that place. The next one, 15:45, turns to gardens and springs.",
+            "bn": "আটটি আরবি শব্দে কঠিন এক কথোপকথন শেষ হয়: লাহা সাব'আতু আবওয়াব, লিকুল্লি বাবিম মিনহুম জুযউম মাকসূম। তার সাতটি দরজা, আর প্রত্যেক দরজার জন্য তাদের মধ্য থেকে ভাগ করা একটি অংশ। ১৫:৩৯ আয়াতে ইবলীস কসম খেয়েছিল, পৃথিবীতে অন্যায়কে সে সুন্দর করে দেখাবে আর মানুষকে একসঙ্গে পথভ্রষ্ট করবে। ১৫:৪১ থেকে আল্লাহর জবাব শুরু: এ এক সরল পথ, অনুসারীদের ছাড়া আর কারও ওপর ইবলীসের কোনো কর্তৃত্ব নেই, আর তাদের সবার প্রতিশ্রুত জায়গা জাহান্নাম। সেই জায়গার বর্ণনা আসে এই আয়াতে। তার পরেই ১৫:৪৫ মোড় নেয় বাগান আর ঝরনার দিকে।"
+          },
+          {
+            "en": "The small word minhum, of them, decides who is meant. At-Tabari, as-Sa'di and Ibn Kathir all explain it as the followers of Iblis, and al-Muyassar, taking 15:43 and 15:44 together, says Iblis and his followers. So the verse does not start from a nation or a name. It starts from an act, the following spoken of in 15:42, and the reflection on that verse looks at what following means. What is new here is the dividing. A crowd promised one place turns out not to be treated as one mass.",
+            "bn": "কাদের কথা হচ্ছে, তা ঠিক করে দেয় ছোট্ট একটা শব্দ: মিনহুম, তাদের মধ্য থেকে। তাবারী, সা'দী ও ইবন কাসীর তিনজনই এর অর্থ করেন ইবলীসের অনুসারীরা। মুয়াসসার ১৫:৪৩ ও ১৫:৪৪ একসঙ্গে ধরে বলে, ইবলীস আর তার অনুসারীরা। অর্থাৎ আয়াতটি কোনো জাতি বা নাম দিয়ে শুরু করে না। শুরু করে একটা কাজ দিয়ে, ১৫:৪২ আয়াতে বলা সেই অনুসরণ দিয়ে। অনুসরণ মানে কী, তা নিয়ে কথা আছে ওই আয়াতের আলোচনায়। এখানে নতুন হলো ভাগ করাটা। যে ভিড়কে একটাই জায়গার কথা দেওয়া হলো, দেখা গেল তাকে এক দঙ্গল হিসেবে দেখা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Like the Gates We Know",
+          "bn": "আমাদের চেনা দরজার মতো নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records, through Hittan ibn 'Abdullah, a question that 'Ali (RA) put to those around him: do you know how the gates of the Fire are? They said: like these gates. No, he answered, but like this. Abu Harun al-Ghanawi, who passes the report on, described layers, one above another. In another telling, heard while 'Ali was giving a sermon, the later narrator Shu'ba laid one hand on top of the other to show it. The listeners had pictured the kind of door they used every day, and he corrected the picture.",
+            "bn": "তাবারী হিত্তান ইবন আবদুল্লাহর সূত্রে একটি প্রশ্নের কথা বর্ণনা করেন। আলী (রাঃ) আশপাশের লোকদের জিজ্ঞেস করেছিলেন: আগুনের দরজাগুলো কেমন, জানো? তারা বলল: এই দরজাগুলোর মতোই। তিনি বললেন: না, বরং এমন। বর্ণনাটি যাঁর হাত ধরে এসেছে, সেই আবু হারূন গানাভী তখন স্তরের কথা বোঝালেন, একটার ওপর আরেকটা। আরেক বর্ণনায় আলী (রাঃ) খুতবা দিচ্ছিলেন। সেখানে পরবর্তী বর্ণনাকারী শু'বা এক হাতের ওপর আরেক হাত রেখে ব্যাপারটা দেখান। শ্রোতাদের মনে ছিল রোজ যে দরজা দিয়ে তারা আসা-যাওয়া করে, তার ছবি। সেই ছবিটা তিনি শুধরে দিলেন।"
+          },
+          {
+            "en": "A second report from 'Ali (RA), through Hubayra, adds movement: the gates of Hell are seven, one above another; the first fills, then the second, then the third, until all of them are full. At-Tabari gives several chains for these words and no grading, and the commentaries read here leave them as a Companion's words, not a saying of the Prophet ﷺ. 'Ikrima says the same briefly: it has seven layers. At-Tabari makes that his own gloss on the verse: Hell has seven layers, and each layer has its share of the followers of Iblis.",
+            "bn": "হুবাইরার সূত্রে আলী (রাঃ) থেকে দ্বিতীয় একটি বর্ণনা ছবিটাকে সচল করে: জাহান্নামের দরজা সাতটি, একটার ওপর আরেকটা। প্রথমটা ভরবে, তারপর দ্বিতীয়টা, তারপর তৃতীয়টা, এভাবে সবগুলো ভরে যাবে। তাবারী কথাটির কয়েকটি সনদ দেন, তবে মান নিয়ে কিছু বলেন না। এখানে পড়া তাফসীরগুলো একে সাহাবীর কথা হিসেবেই রাখে, নবী ﷺ-এর বাণী হিসেবে নয়। ইকরিমা একই কথা বলেন সংক্ষেপে: তার সাতটি স্তর। আয়াতের ব্যাখ্যায় তাবারীর নিজের কথাও তাই। জাহান্নামের সাতটি স্তর, আর প্রত্যেক স্তরের জন্য ইবলীসের অনুসারীদের একটা ভাগ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Way In, Then a Level",
+          "bn": "ঢোকার পথ, থাকার জায়গা"
+        },
+        "p": [
+          {
+            "en": "Does bab, gate, then simply mean a layer? At-Tabari, al-Qurtubi and al-Baghawi gloss the gates as atbaq, layers, and al-Baghawi explains each share as the people who live in that level. As-Sa'di and al-Muyassar keep the word gate and say that each is lower than the other. Ma'arif al-Qur'an gives the reading of 'Ali (RA), seven levels one upon the other, and then reports that some others took them as common gates, each reserved for a special kind of sinner. It does not choose between them.",
+            "bn": "তাহলে বাব, মানে দরজা, কি আসলে স্তরেরই আরেক নাম? তাবারী, কুরতুবী ও বাগাভী দরজাগুলোর অর্থ করেন আতবাক, মানে স্তর। বাগাভীর ব্যাখ্যায় প্রতিটি ভাগ হলো সেই স্তরের বাসিন্দারা। সা'দী ও মুয়াসসার দরজা শব্দটাই রাখে, আর বলে একটা আরেকটার চেয়ে নিচে। মাআরিফুল কুরআন আগে আলী (রাঃ)-এর ব্যাখ্যা দেয়: সাতটি স্তর, একটার ওপর আরেকটা। তারপর জানায়, অন্য কেউ কেউ এগুলোকে সাধারণ দরজাই ধরেছেন, যার প্রতিটি এক বিশেষ ধরনের গুনাহগারের জন্য নির্ধারিত। কোনটা ঠিক, মাআরিফ সে রায় দেয় না।"
+          },
+          {
+            "en": "Ibn Kathir keeps both halves of the image in one sentence: each person enters by a gate according to his deeds, and settles in a level by the measure of what he did. There the gate is how someone arrives and the darak is where he stays, and deeds decide both. Right after it he relays the reports of layers from 'Ali (RA) and 'Ikrima. The reflection on 4:145 explains darak, a step that goes downward; the one on 39:71 tells how the gates open. Door or floor, no one here is placed by accident.",
+            "bn": "ইবন কাসীর ছবির দুটো দিকই এক বাক্যে ধরে রাখেন। প্রত্যেকে তার আমল অনুযায়ী একটা দরজা দিয়ে ঢুকবে, আর যা করেছে তার মাপে একটা স্তরে গিয়ে থিতু হবে। এখানে দরজা মানে পৌঁছানোর পথ, দারাক মানে থাকার জায়গা, আর দুটোই ঠিক করে দেয় আমল। এর পরপরই তিনি আলী (রাঃ) ও ইকরিমার স্তরের বর্ণনাগুলো আনেন। দারাক মানে নিচের দিকে নামা ধাপ, তার ব্যাখ্যা আছে ৪:১৪৫ আয়াতের আলোচনায়। আর দরজাগুলো কীভাবে খুলবে, সে কথা আছে ৩৯:৭১ আয়াতের আলোচনায়। দরজাই ভাবুন বা তলা, এখানে কেউ আন্দাজে কোথাও গিয়ে পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Names in Two Orders",
+          "bn": "সাত নাম, দুই রকম ক্রম"
+        },
+        "p": [
+          {
+            "en": "Ibn Jurayj puts a name to each of the seven: the first is Jahannam, then Laza, then al-Hutama, then as-Sa'ir, then Saqar, then al-Jahim, then al-Hawiya. At-Tabari, al-Baghawi and Ibn Kathir all relay this, and Ibn Kathir says something similar is told from Ibn 'Abbas (RA), through ad-Dahhak. The names are the Qur'an's own: Laza is in 70:15, al-Hutama in 104:4, Saqar in 74:26, Hawiya in 101:9. Yet 15:44 gives only the number. Joining the seven names to the seven gates is the work of these early reports.",
+            "bn": "সাতটির প্রত্যেকটির নাম দেন ইবন জুরাইজ: প্রথমটি জাহান্নাম, তারপর লাযা, তারপর হুতামা, তারপর সাঈর, তারপর সাকার, তারপর জাহীম, তারপর হাবিয়া। তাবারী, বাগাভী ও ইবন কাসীর তিনজনই কথাটি আনেন। ইবন কাসীর জানান, দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকেও কাছাকাছি কথা বর্ণিত আছে। নামগুলো কুরআনেরই: লাযা আছে ৭০:১৫ আয়াতে, হুতামা ১০৪:৪ আয়াতে, সাকার ৭৪:২৬ আয়াতে, হাবিয়া ১০১:৯ আয়াতে। তবু ১৫:৪৪ শুধু সংখ্যাটা বলে। সাত দরজার সঙ্গে সাত নাম মিলিয়ে দেওয়ার কাজটা করেছে আদি যুগের এসব বর্ণনা।"
+          },
+          {
+            "en": "The order is disputed. Beside the report from 'Ali (RA), al-Qurtubi copies an addition by ath-Tha'labi in which Jahannam is the lowest, with al-Hutama above it and al-Hawiya at the very top. This is how the explanation has come down, he remarks, and then he sets against it what most scholars hold: Jahannam is the highest of the levels, and al-Hawiya comes last. That highest level, he adds, is for the disobedient among the community of Muhammad ﷺ, and it is the one that will be emptied of its people.",
+            "bn": "ক্রম নিয়ে মতভেদ আছে। আলী (রাঃ)-এর বর্ণনার পাশে কুরতুবী সা'লাবীর একটি বাড়তি অংশ তুলে দেন। সেখানে জাহান্নাম সবচেয়ে নিচে, তার ওপরে হুতামা, আর একেবারে ওপরে হাবিয়া। কুরতুবী মন্তব্য করেন, ব্যাখ্যাটি এভাবেই এসেছে। তারপর এর বিপরীতে রাখেন অধিকাংশ আলেমের মত: স্তরগুলোর মধ্যে জাহান্নামই সবচেয়ে ওপরে, আর হাবিয়া আসে সবার শেষে। তিনি আরও বলেন, সবচেয়ে ওপরের এই স্তরটি মুহাম্মাদ ﷺ-এর উম্মতের গুনাহগারদের জন্য, আর এই স্তরটিই একদিন তার বাসিন্দাদের থেকে খালি হয়ে যাবে।"
+          },
+          {
+            "en": "Al-Qurtubi reports this as the view of the majority and cites no hadith for it here, so it is left as he gives it. Still, a believer may notice what it holds together. Belonging to this community is no reason to stop fearing the Fire, since a level is named for its disobedient. And for the people he describes there, the place is not final. Fear and hope stand in the same sentence.",
+            "bn": "কুরতুবী একে অধিকাংশের মত হিসেবেই জানান, এখানে এর পক্ষে কোনো হাদীস আনেন না। তাই তিনি যেভাবে দিয়েছেন, কথাটা সেভাবেই রাখা হলো। তবু এখানে পাশাপাশি যা আছে, মুমিনের তা খেয়াল করার মতো। এই উম্মতের একজন হলেই আগুনের ভয় ছেড়ে দেওয়া যায়, এমন কথা এখানে নেই, কারণ উম্মতের গুনাহগারদের জন্যও একটা স্তরের কথা বলা হয়েছে। আবার সেখানে যাদের কথা তিনি বলছেন, জায়গাটা তাদের শেষ ঠিকানাও নয়। একই বাক্যে ভয় আছে, আশাও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Share With Its Measure",
+          "bn": "মাপা একটা ভাগ"
+        },
+        "p": [
+          {
+            "en": "Juz'un maqsum is glossed in close but separate ways. At-Tabari: a share and a lot, divided out. Al-Qurtubi: a known lot. As-Sa'di and al-Muyassar add the measure, according to their deeds. Qatada, whom at-Tabari quotes, puts an oath behind it: they are, by Allah, stations according to their deeds. Ibn Kathir stresses that the matter is settled: for each gate a portion of the followers of Iblis has been written, who will enter it and have no way of turning from it. In mid-sentence he stops to pray: may Allah protect us from it.",
+            "bn": "জুযউম মাকসূম কথাটির ব্যাখ্যাগুলো কাছাকাছি, তবে হুবহু এক নয়। তাবারী: ভাগ করে দেওয়া একটা অংশ, একটা হিস্যা। কুরতুবী: জানা একটা হিস্যা। সা'দী ও মুয়াসসার মাপটাও বলে দেয়: তাদের আমল অনুযায়ী। তাবারী কাতাদার কথা আনেন, যিনি কসম করে বলেন: আল্লাহর কসম, এগুলো তাদের আমল অনুযায়ী ঠিকানা। ইবন কাসীর জোর দেন যে ব্যাপারটা চূড়ান্ত। প্রত্যেক দরজার জন্য ইবলীসের অনুসারীদের একটা অংশ লেখা হয়ে গেছে, তারা সেখানে ঢুকবেই, এড়ানোর উপায় নেই। বাক্যের মাঝখানেই তিনি থেমে দোয়া করেন: আল্লাহ আমাদের তা থেকে রক্ষা করুন।"
+          },
+          {
+            "en": "As-Sa'di then quotes 26:94 and 26:95: they are hurled into the Fire, they and those who strayed, and the soldiers of Iblis, all together. They go in together, and yet each portion is marked. Company does not blur the account. The reflection on 26:95 looks at who those soldiers are; what 15:44 adds is that even among them there is sorting, and that it follows what each person did.",
+            "bn": "এরপর সা'দী ২৬:৯৪ ও ২৬:৯৫ আয়াত আনেন। সেখানে আগুনে ছুড়ে ফেলা হয় তাদের, পথহারাদের, আর ইবলীসের সব সৈন্যকে, একসঙ্গে। তারা যাচ্ছে একসঙ্গে, অথচ প্রত্যেক ভাগ আলাদা করে ঠিক করা। সঙ্গী অনেক বলে হিসাব ঝাপসা হয়ে যায় না। ওই সৈন্যরা কারা, তা নিয়ে কথা আছে ২৬:৯৫ আয়াতের আলোচনায়। ১৫:৪৪ যোগ করে এটুকু: তাদের ভেতরেও বাছাই আছে, আর সে বাছাই চলে যে যা করেছে তার ভিত্তিতে।"
+          },
+          {
+            "en": "Maqsum, divided out, occurs nowhere else in the Qur'an, but the idea of a portion meets Iblis in another surah. In 4:118 he says of Allah's servants that he will surely take from among them nasiban mafruda, an appointed portion. He talks as though the share were his to claim. In 15:44 the one who apportions is Allah, and what is handed out is no prize for Iblis, only a place in the Fire for those who followed him. This comparison of the two wordings is made on this page; the commentaries read here do not draw it.",
+            "bn": "মাকসূম, মানে ভাগ করে দেওয়া, শব্দটি কুরআনে আর কোথাও নেই। তবে ভাগের কথাটা ইবলীসের মুখে শোনা যায় আরেক সূরায়। ৪:১১৮ আয়াতে আল্লাহর বান্দাদের নিয়ে সে বলে, তাদের মধ্য থেকে সে অবশ্যই নেবে নাসীবাম মাফরূদা, নির্ধারিত একটা অংশ। যেন ভাগটা দাবি করার অধিকার তারই। ১৫:৪৪ আয়াতে ভাগ করেন আল্লাহ। আর যা ভাগ হয়, তা ইবলীসের কোনো পুরস্কার নয়, তার অনুসারীদের জন্য আগুনে একটা জায়গা মাত্র। দুই আয়াতের শব্দ মিলিয়ে দেখার এই কাজটি এ লেখার নিজের, এখানে পড়া তাফসীরগুলো এ তুলনা করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Ankles to Collarbones",
+          "bn": "গোড়ালি থেকে কণ্ঠার হাড়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his note with a report he takes from Ibn Abi Hatim, through Samura ibn Jundub (RA), in which the Prophet ﷺ is said to speak about this very clause. No grading comes with it, so it is only mentioned here. Sahih Muslim, however, has a narration from the same Companion about how far the Fire reaches different people. The text in Muslim does not name 15:44, and no commentary read here attaches it to the verse, so it stands beside the verse as a general narration.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন ইবন আবী হাতিম থেকে নেওয়া একটি বর্ণনা দিয়ে, সামুরা ইবন জুনদুব (রাঃ)-এর সূত্রে। তাতে বলা হয়, নবী ﷺ ঠিক এই বাক্যাংশটি নিয়েই কথা বলেছেন। বর্ণনাটির মান সম্পর্কে সেখানে কিছু বলা নেই, তাই এখানে শুধু উল্লেখ করা হলো। তবে একই সাহাবীর একটি বর্ণনা সহীহ মুসলিমে আছে, আগুন কাকে কতদূর পর্যন্ত ধরবে তা নিয়ে। মুসলিমের পাঠে ১৫:৪৪ আয়াতের নাম নেই, এখানে পড়া কোনো তাফসীরও একে এ আয়াতের সঙ্গে জোড়েনি। তাই আয়াতের পাশে এটি একটি সাধারণ বর্ণনা হিসেবেই থাকল।"
+          },
+          {
+            "en": "The Prophet ﷺ said: \"Among them are those whom the Fire takes to their ankles, among them are those whom the Fire takes to their knees, among them are those whom the Fire takes to their waists, and among them are those whom the Fire takes to their collarbones\" (our translation; Sahih Muslim 2845). The marks climb one body from its lowest joint almost to the throat. This narration measures by the body and not by gates, yet it teaches plainly that the people of the Fire are not all in one state.",
+            "bn": "নবী ﷺ বলেছেন: \"তাদের মধ্যে কেউ এমন, আগুন যাকে ধরবে তার দুই গোড়ালি পর্যন্ত; কেউ এমন, আগুন যাকে ধরবে তার দুই হাঁটু পর্যন্ত; কেউ এমন, আগুন যাকে ধরবে তার কোমর পর্যন্ত; আর কেউ এমন, আগুন যাকে ধরবে তার কণ্ঠার হাড় পর্যন্ত\" (আমাদের অনুবাদ; সহীহ মুসলিম ২৮৪৫)। একটাই শরীর, দাগগুলো নিচের গিঁট থেকে উঠতে উঠতে প্রায় গলা পর্যন্ত পৌঁছায়। এখানে মাপ দরজা দিয়ে নয়, শরীর দিয়ে। তবু কথাটা পরিষ্কার: আগুনের সব বাসিন্দার অবস্থা এক নয়।"
+          },
+          {
+            "en": "There is justice in that. A portion measured by deeds means that no one is made to carry a share earned by somebody else. It also means that the wrongs a person waves away as minor are still being weighed, and the lowest mark in the narration is still fire. The reflection on 6:132 takes up the wider rule, that everyone has degrees from what they have done and that the Lord is not unaware of what they do. In 15:44 the same rule is heard from its most frightening side.",
+            "bn": "এর মধ্যে ইনসাফ আছে। ভাগ যদি আমলের মাপে হয়, তাহলে অন্যের কামানো অংশ কাউকে বইতে হয় না। আবার এর মানে এও যে, যে অন্যায়কে মানুষ সামান্য বলে উড়িয়ে দেয়, সেটাও ওজনে উঠছে। বর্ণনার সবচেয়ে নিচের দাগটাও তো আগুনেরই দাগ। প্রত্যেকের জন্য তার আমল অনুযায়ী স্তর আছে, আর তারা যা করে রব তা থেকে বেখবর নন: এই বড় নিয়মটি নিয়ে কথা আছে ৬:১৩২ আয়াতের আলোচনায়। ১৫:৪৪ আয়াতে সেই একই নিয়ম শোনা যায় তার সবচেয়ে ভয়ের দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A List We Do Not Fill",
+          "bn": "যে তালিকা আমরা পূরণ করি না"
+        },
+        "p": [
+          {
+            "en": "Some early reports go further and say who enters where. Ibn Kathir, al-Baghawi and al-Qurtubi relay such a list from ad-Dahhak, and its details differ from book to book. It is his own saying, none of them traces it to the Prophet ﷺ, and it is not confirmed, so it is not repeated here. At-Tirmidhi has a narration from Ibn 'Umar (RA) on one of the seven gates (3123), which he himself calls gharib. Al-Qurtubi relays another from Anas (RA) on the seven portions, which al-Halimi discusses only on the condition that it is established. Both are mentioned and no more.",
+            "bn": "কিছু পুরোনো বর্ণনা আরও এগিয়ে বলে দেয়, কে কোথায় ঢুকবে। ইবন কাসীর, বাগাভী ও কুরতুবী দাহহাক থেকে এমন একটা তালিকা আনেন, যার খুঁটিনাটি এক কিতাব থেকে আরেক কিতাবে আলাদা। কথাটা দাহহাকের নিজের, তাঁদের কেউ একে নবী ﷺ পর্যন্ত পৌঁছান না, আর এটি প্রমাণিতও নয়। তাই এখানে তা আর বলা হলো না। সাত দরজার একটি নিয়ে ইবন উমর (রাঃ)-এর একটি বর্ণনা তিরমিযীতে আছে (৩১২৩), তিনি নিজেই সেটিকে গরীব বলেছেন। সাতটি ভাগ নিয়ে আনাস (রাঃ)-এর নামে আরেকটি বর্ণনা আনেন কুরতুবী। হালীমী সেটি নিয়ে কথা বলেন এই শর্তে যে, যদি তা প্রমাণিত হয়। দুটোর শুধু উল্লেখ থাকল, এর বেশি নয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes the end of those who follow Iblis; it gives the number of the gates and says that each has its portion, and it names nobody. It licenses nothing against any living person or community, and it gives no reader the right to assign a neighbour, a group or a people to one of those gates. How any life ends, and what each person's deeds weigh, is known to Allah alone. The one record a reader can open and change is his own, and he can do it only now.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যারা ইবলীসের পেছনে চলে, আয়াতটি তাদের পরিণতির বর্ণনা দেয়। দরজার সংখ্যা বলে, প্রত্যেকটির একটা ভাগ আছে তাও বলে, কিন্তু কারও নাম বলে না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। কোনো প্রতিবেশী, দল বা জাতিকে ওই দরজাগুলোর কোনো একটায় বসিয়ে দেওয়ার অধিকারও পাঠককে দেয় না। কার জীবন কীভাবে শেষ হবে, কার আমলের ওজন কত, তা শুধু আল্লাহই জানেন। পাঠক যে একটা আমলনামা খুলে বদলাতে পারে, সেটা তার নিজের, আর তা পারে কেবল এখনই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard Before Any Gate",
+          "bn": "কোনো দরজায় পৌঁছানোর আগেই শোনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also relays two stories of people overcome with fear on hearing these verses: Salman al-Farisi (RA) at 15:43, and a Bedouin woman at 15:44. He gives no full chain for either and no grading, so their details are left aside. The fear itself needs no story to justify it. Ibn Kathir's short prayer in the middle of his explanation shows what a listener can do with it: the prayer points at nobody, and asks Allah for protection from all of it.",
+            "bn": "এ আয়াতগুলো শুনে ভয়ে ভেঙে পড়া দুজন মানুষের কাহিনিও কুরতুবী আনেন: ১৫:৪৩ আয়াতে সালমান ফারসী (রাঃ), আর ১৫:৪৪ আয়াতে এক বেদুঈন নারী। কোনোটিরই পুরো সনদ তিনি দেন না, মানও বলেন না। তাই বিস্তারিত এখানে বলা হলো না। ভয় পাওয়ার জন্য অবশ্য কাহিনির দরকার নেই। সেই ভয় নিয়ে শ্রোতা কী করতে পারে, তা দেখা যায় ব্যাখ্যার মাঝখানে ইবন কাসীরের ছোট্ট দোয়ায়। দোয়াটা কারও দিকে আঙুল তোলে না। আল্লাহর কাছে শুধু পুরোটা থেকেই আশ্রয় চায়।"
+          },
+          {
+            "en": "The surah does not leave the listener standing at the gates. After gardens and springs in 15:45, 15:49 has the Prophet ﷺ inform Allah's servants that He is the Forgiving, the Merciful, before 15:50 tells them that His punishment is the painful punishment. The reflection on 15:49 weighs that pair. Read in that company, seven gates are a warning given in time.",
+            "bn": "সূরাটি শ্রোতাকে ওই দরজার সামনে দাঁড় করিয়ে রেখে চলে যায় না। ১৫:৪৫ আয়াতে আসে বাগান আর ঝরনা। ১৫:৪৯ আয়াতে নবী ﷺ-কে বলা হয় আল্লাহর বান্দাদের জানিয়ে দিতে যে তিনি পরম ক্ষমাশীল, পরম দয়ালু। তারপর ১৫:৫০ জানায়, তাঁর শাস্তিই যন্ত্রণাদায়ক শাস্তি। এই জোড়া কথার ওজন নিয়ে আলোচনা আছে ১৫:৪৯ আয়াতে। এদের পাশে রেখে পড়লে সাতটি দরজার কথা হয়ে ওঠে সময় থাকতে দেওয়া সাবধানবাণী।"
+          },
+          {
+            "en": "So the verse can be turned into a small daily habit. At night, take one thing done that day because others were doing it, or because a whisper made it look harmless, and ask whose steps it was in. If the answer hurts, the road back is not long: leave it, ask forgiveness, and put right whatever was owed to someone. In 39:53 Allah tells those who have wronged themselves not to despair of His mercy. The portions in 15:44 follow deeds, and today's deeds are not finished yet.",
+            "bn": "আয়াতটিকে তাই রোজকার ছোট একটা অভ্যাসে নামিয়ে আনা যায়। রাতে দিনের একটা কাজ বেছে নিন, যা করেছিলেন অন্যরা করছিল বলে, বা কোনো ফিসফিসানি সেটাকে নির্দোষ দেখিয়েছিল বলে। নিজেকে জিজ্ঞেস করুন, পা-টা পড়েছিল কার পায়ের ছাপে। উত্তরে কষ্ট হলে ফেরার পথ লম্বা নয়: কাজটা ছেড়ে দিন, মাফ চান, আর কারও হক বাকি থাকলে তা মিটিয়ে দিন। ৩৯:৫৩ আয়াতে আল্লাহ নিজেদের ওপর জুলুম করা বান্দাদের বলেছেন তাঁর রহমত থেকে নিরাশ না হতে। ১৫:৪৪ আয়াতে ভাগ হয় আমল দেখে, আর আজকের আমল এখনো শেষ হয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "15:45": {
     "sections": [
       {

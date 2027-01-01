@@ -74803,6 +74803,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The body you use belongs to Allah, who can make any part of it speak; own your faults before Him now, while your tongue is still free to choose its words.",
     "lessonBn": "যে শরীর আপনি ব্যবহার করছেন তা আল্লাহর, এর যেকোনো অংশকে তিনি কথা বলাতে পারেন। তাই জিহ্বা যতক্ষণ নিজের কথা নিজে বেছে নিতে পারছে, ততক্ষণেই তাঁর কাছে নিজের দোষ স্বীকার করুন।"
+  },
+  "15:44": {
+    "reflectionEn": "Iblis boasted that he would mislead them all, and the answer ends with a place: seven gates, and for every gate a share already marked out. The crowd that followed him does not stay a crowd. It is divided, each portion by what it did. That takes away a comfort I sometimes lean on, the thought that wrong done along with everyone else weighs less. No one is lost in the numbers here. Yet I am hearing this before any gate, while I can still turn, and the very next verse speaks of gardens and springs. So the verse is not handed to me to decide who belongs where. It asks where my own small, repeated choices are walking, and whether I will change direction today.",
+    "reflectionBn": "ইবলীস বড়াই করে বলেছিল, সবাইকে সে পথভ্রষ্ট করবে। জবাবটা গিয়ে থামে এক ঠিকানায়: সাতটি দরজা, আর প্রতিটি দরজার জন্য আগে থেকেই ভাগ করা একটা অংশ। তার পেছনে যে ভিড় চলেছিল, তা আর ভিড় থাকে না। ভাগ হয়ে যায়, যে যা করেছে সেই হিসাবে। মাঝে মাঝে আমি একটা সান্ত্বনা আঁকড়ে ধরি: সবাই মিলে করলে অন্যায়টা বুঝি একটু হালকা হয়। সেই সান্ত্বনা এখানে আর টেকে না। সংখ্যার ভেতরে কেউ হারিয়ে যায় না। তবু কথাটা আমি শুনছি কোনো দরজায় পৌঁছানোর আগে, যখন ফেরার সময় আছে। আর ঠিক পরের আয়াতেই আছে বাগান আর ঝরনার কথা। কে কোথায় যাবে, তা ঠিক করার জন্য আয়াতটি আমার হাতে দেওয়া হয়নি। সে জানতে চায়, আমার রোজকার ছোট ছোট সিদ্ধান্তগুলো কোন দিকে হাঁটছে, আর আজই আমি দিক বদলাব কি না।",
+    "pointsEn": [
+      "Which wrong feels lighter to me only because so many people around me do it too?",
+      "If my habits of this past month were a road, where would I honestly say it leads?",
+      "When I hear a verse about the Fire, do I think first of someone else or of myself?",
+      "What is one thing I have been following that I could stop following today?",
+      "Does fear of Allah's punishment move me to turn back to Him, or only make me look away?"
+    ],
+    "pointsBn": [
+      "কোন অন্যায়টা আমার কাছে হালকা লাগে শুধু এই কারণে যে চারপাশে অনেকেই তা করে?",
+      "গত এক মাসের অভ্যাসগুলো যদি একটা রাস্তা হতো, সত্যি করে বললে সেটা কোথায় গিয়ে পৌঁছাত?",
+      "আগুনের কোনো আয়াত শুনলে আগে কার কথা মনে আসে, অন্য কারও, নাকি নিজের?",
+      "এতদিন যার পেছনে চলেছি, এমন কোন একটা জিনিস আজই ছেড়ে দিতে পারি?",
+      "আল্লাহর শাস্তির ভয় কি আমাকে তাঁর দিকে ফিরিয়ে আনে, নাকি শুধু চোখ সরিয়ে নিতে শেখায়?"
+    ],
+    "lessonEn": "No one is lost in a crowd before Allah: each share is measured by deeds, so leave what you would not want counted as yours, and turn back to Him now.",
+    "lessonBn": "আল্লাহর সামনে কেউ ভিড়ে হারিয়ে যায় না, প্রত্যেকের ভাগ তার আমলের মাপে। তাই যে কাজ নিজের হিসাবে দেখতে চান না তা ছেড়ে দিন, আর এখনই তাঁর দিকে ফিরে আসুন।"
   }
 };
 
