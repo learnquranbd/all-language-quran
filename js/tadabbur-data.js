@@ -76521,6 +76521,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You are still allowed to speak to your Lord at any hour; use that permission today, and never belittle anyone for using theirs.",
     "lessonBn": "রবের সঙ্গে যেকোনো সময় কথা বলার অনুমতি আপনার এখনো আছে। আজই তা কাজে লাগান, আর অন্য কেউ কাজে লাগালে তাকে কখনো ছোট করবেন না।"
+  },
+  "14:16": {
+    "reflectionEn": "Seven Arabic words carry the obstinate tyrant of the verse before to where his road was going. Hell is ahead of him, the verse says, in a word that can also mean after, or out of sight. He did not see it, and that changed nothing about its being there. What he is then given to drink is named in a word or two, and I do not need to picture it. I need the question underneath. Most of what my habits are building is still out of my sight too: the small refusals, the apology I keep putting off, the person I speak down to. None of it feels like a direction while I am walking. But it is one, and today the road can still be changed.",
+    "reflectionBn": "আগের আয়াতের উদ্ধত জালিমের পথ কোথায় গিয়ে ঠেকছিল, সাতটি আরবি শব্দে তা জানিয়ে দেওয়া হলো। জাহান্নাম তার সামনে। যে শব্দে কথাটা বলা হয়েছে, তার মানে 'পরে' হতে পারে, 'চোখের আড়ালে'ও হতে পারে। সে দেখতে পায়নি, তাতে জাহান্নাম সরে যায়নি। তারপর তাকে কী পান করানো হবে, তা বলা হয়েছে দু-এক শব্দে। সে দৃশ্য কল্পনা করার দরকার আমার নেই। দরকার ভেতরের প্রশ্নটা। আমার অভ্যাসগুলো কী গড়ে তুলছে, তার বেশির ভাগই তো আমারও চোখের আড়ালে: ছোট ছোট অস্বীকার, বারবার পিছিয়ে দেওয়া ক্ষমা চাওয়া, যে মানুষটার সঙ্গে আমি ছোট করে কথা বলি। চলার সময় এগুলোকে কোনো দিক বলে মনে হয় না। অথচ দিক ঠিকই আছে, আর আজও পথ বদলানো যায়।",
+    "pointsEn": [
+      "If my habits of this past month simply carried on, where would they take me?",
+      "What do I know is coming, yet treat as unreal because I cannot see it?",
+      "Whom have I spoken down to lately, and what would it take to put that right this week?",
+      "When I hear a verse about the Fire, does my mind go first to someone else or to myself?",
+      "How often do I ask Allah for Paradise and for safety from the Fire, slowly and meaning it?"
+    ],
+    "pointsBn": [
+      "গত এক মাসের অভ্যাসগুলো যদি এভাবেই চলতে থাকে, সেগুলো আমাকে কোথায় নিয়ে যাবে?",
+      "কোন জিনিস আসছে বলে আমি জানি, অথচ চোখে দেখি না বলে সত্যি মনে করি না?",
+      "ইদানীং কার সঙ্গে ছোট করে কথা বলেছি? এ সপ্তাহেই তা শুধরে নিতে আমাকে কী করতে হবে?",
+      "জাহান্নামের আয়াত শুনলে আমার মন আগে কার দিকে যায়, অন্য কারও দিকে, নাকি নিজের দিকে?",
+      "ধীরে ধীরে, মন থেকে, আমি কতবার আল্লাহর কাছে জান্নাত চাই আর জাহান্নাম থেকে নিরাপত্তা চাই?"
+    ],
+    "lessonEn": "Look honestly at where your habits are leading, turn back while the road is open, and ask Allah to keep you from the Fire before you think of anyone else's end.",
+    "lessonBn": "আপনার অভ্যাস আপনাকে কোন দিকে নিচ্ছে তা সৎভাবে দেখুন, পথ খোলা থাকতেই ফিরে আসুন, আর অন্যের পরিণতি নিয়ে ভাবার আগে নিজের জন্য আল্লাহর কাছে জাহান্নাম থেকে আশ্রয় চান।"
   }
 };
 

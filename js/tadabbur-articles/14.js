@@ -1811,6 +1811,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words About His Road",
+          "bn": "তার পথ নিয়ে সাতটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Min wara'ihi jahannamu wa yusqa min ma'in sadid: ahead of him is Hell, and he is given to drink of a water that is sadid. The verse is seven Arabic words long and leans on the verse before it. Its him is the obstinate tyrant of 14:15, and Ibn Kathir and as-Sa'di both say so in their comments. The Muyassar says this disbeliever. Who that tyrant is, and why no reader may pin the words on anyone, is told in the reflection on 14:15.",
+            "bn": "মিন ওয়ারাইহী জাহান্নামু ওয়া ইউসকা মিম মাইন সাদীদ: তার সামনে জাহান্নাম, আর তাকে পান করানো হবে এমন পানি যা সাদীদ। আরবিতে মাত্র সাতটি শব্দ, আর পুরোটাই আগের আয়াতের উপর ভর করে আছে। 'তার' বলতে ১৪:১৫ আয়াতের সেই উদ্ধত জালিম, ইবন কাসীর ও সা'দী দুজনেই ব্যাখ্যায় তা বলে দেন। মুয়াসসার বলে, এই কাফির। সেই জালিম কে, আর কোনো পাঠক কেন কথাটা কারও গায়ে লাগাতে পারেন না, তা আছে ১৪:১৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Two things are said of him: where he is heading, and what he is given there. The commentators spend most of their effort on the first word, wara', because it usually means behind and here most of them read it as in front. The second half turns on one word, sadid. How the drink is taken, and what follows it, belongs to 14:17 and its reflection. This one stays with the direction and the name.",
+            "bn": "তার সম্পর্কে দুটি কথা বলা হলো: সে কোন দিকে যাচ্ছে, আর সেখানে তাকে কী দেওয়া হবে। তাফসীরকারেরা বেশি সময় দিয়েছেন প্রথম শব্দ ওয়ারা নিয়ে। কারণ শব্দটির চেনা অর্থ পেছনে, অথচ তাঁদের বেশির ভাগ এখানে পড়েছেন সামনে। দ্বিতীয় অংশ দাঁড়িয়ে আছে একটি শব্দের উপর, সাদীদ। পানীয়টা সে কীভাবে গিলবে আর তারপর কী হয়, তা ১৪:১৭ আয়াত ও তার আলোচনার বিষয়। এখানে থাকছে শুধু দিক আর নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Death Is Min Wara'ik",
+          "bn": "মৃত্যু তোমার ওয়ারায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the word as in front: ahead of every tyrant is Hell, and they will come down to it. He shows the usage from speech, where one says inna l-mawta min wara'ik, death is min wara'ik, meaning ahead of you, and from a line of old verse. Ibn Kathir and al-Baghawi give the same gloss and set 18:79 beside it, where a king who seized every ship was wara' the people of the boat, that is, ahead of them. The Muyassar also writes: in front of this disbeliever.",
+            "bn": "তাবারী শব্দটিকে নেন সামনে অর্থে: প্রত্যেক জালিমের সামনে জাহান্নাম, তারা সেখানে গিয়ে পৌঁছাবে। এর প্রমাণ তিনি আনেন মুখের ভাষা থেকে। আরবরা বলে, ইন্নাল মাওতা মিন ওয়ারাইক, মৃত্যু তোমার ওয়ারায়, মানে তোমার সামনে। পুরোনো কবিতার একটি ছত্রও আনেন। ইবন কাসীর ও বাগাভী একই অর্থ দেন আর পাশে রাখেন ১৮:৭৯, যেখানে প্রতিটি নৌকা কেড়ে নেওয়া এক রাজা ছিল নৌকার লোকদের ওয়ারায়, অর্থাৎ সামনে। মুয়াসসারও লেখে: এই কাফিরের সামনে।"
+          },
+          {
+            "en": "Al-Qurtubi records this reading too, under it is said, and names Abu 'Ubayda and Qutrub among those who held it. He brings poets to support it. One line runs: \"Ahead of you is a day you will reach; no settled man can escape it, nor any man of the desert\" (our translation). In another, the poet Labid looks ahead to old age: if his death is delayed, what is wara' him is a staff to cling to, with his fingers bent over it.",
+            "bn": "কুরতুবীও 'বলা হয়' বলে এই পাঠটি আনেন, আর যাঁরা এ মত দিয়েছেন তাঁদের মধ্যে আবু উবাইদা ও কুতরুবের নাম নেন। সমর্থনে তিনি কবিদের ডাকেন। একটি ছত্র এ রকম: \"তোমার সামনে এমন এক দিন, যেখানে তুমি পৌঁছাবেই; শহরের মানুষ তা এড়াতে পারে না, মরুর মানুষও না\" (আমাদের অনুবাদ)। আরেক ছত্রে কবি লাবীদ তাকিয়ে আছেন নিজের বার্ধক্যের দিকে। মৃত্যু যদি দেরি করে, তবে তাঁর ওয়ারায় আছে একটি লাঠি, যা আঁকড়ে ধরতে হবে বাঁকা আঙুলে।"
+          },
+          {
+            "en": "These examples share something. A day no one escapes, old age, death: each is called wara' while a person is still walking towards it. None of them is in view, and nobody in the lines has met it yet. Read this way, the verse places Hell where those poets placed what was surely coming to them. The word is weighed in other settings in the reflections on 45:10, 23:100 and 76:27, and the boat's king in the one on 18:79.",
+            "bn": "উদাহরণগুলোর মধ্যে একটা মিল আছে। যে দিন এড়ানো যায় না, বার্ধক্য, মৃত্যু: মানুষ যখন এখনো সেদিকে হাঁটছে, তখনই এগুলোকে বলা হচ্ছে ওয়ারা। কোনোটাই চোখের সামনে নেই, কবিতার কেউ এখনো তার দেখা পায়নি। এভাবে পড়লে জাহান্নামকে আয়াত সেখানেই রাখছে, যেখানে কবিরা রেখেছিলেন নিজেদের নিশ্চিত ভবিষ্যৎকে। অন্য প্রসঙ্গে শব্দটির বিচার আছে ৪৫:১০, ২৩:১০০ ও ৭৬:২৭ আয়াতের আলোচনায়, আর নৌকার সেই রাজার কথা ১৮:৭৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After Him, and Catching Up",
+          "bn": "তার পরে, আর ধরে ফেলার পথে"
+        },
+        "p": [
+          {
+            "en": "The first gloss al-Qurtubi gives is a different one. Min wara'ihi, he writes, means after this disbeliever, that is, after his destruction. Here he reads the closing clause of 14:17 the same way, though on that verse itself he writes ahead of him. He supports the sense after with a line of an-Nabigha: \"and after Allah a man has nowhere to go\" (our translation). Al-Baghawi reports the same meaning from Muqatil in one word, ba'dahu, after him. On this reading the word marks time: 14:15 tells of the tyrant's loss, and 14:16 tells what comes next.",
+            "bn": "কুরতুবী প্রথমে যে অর্থ দেন তা আলাদা। তিনি লেখেন, মিন ওয়ারাইহী মানে এই কাফিরের পরে, অর্থাৎ তার ধ্বংসের পরে। ১৪:১৭ আয়াতের শেষ অংশও তিনি এখানে এভাবে পড়েন, যদিও সেই আয়াতের নিজের ব্যাখ্যায় লেখেন, তার সামনে। 'পরে' অর্থের পক্ষে আনেন নাবিগার একটি ছত্র: \"আর আল্লাহর পরে মানুষের যাওয়ার কোনো জায়গা নেই\" (আমাদের অনুবাদ)। বাগাভী মুকাতিল থেকে একই অর্থ আনেন এক শব্দে, বা'দাহু, তার পরে। এ পাঠে শব্দটি সময়ের কথা বলে: ১৪:১৫ জানায় জালিমের ব্যর্থতা, আর ১৪:১৬ জানায় তার পরে কী।"
+          },
+          {
+            "en": "Al-Akhfash, whom al-Qurtubi and al-Baghawi both quote, hears it as people say this matter is min wara'ik, meaning it will come to you. He adds a second usage: I am min wara' so-and-so, which al-Qurtubi's text explains as I am in pursuit of him and will reach him. In that picture the man is not only walking towards something. Something is on its way to him, and it does not lose the track. Neither commentator rejects this.",
+            "bn": "আখফাশের কথা কুরতুবী ও বাগাভী দুজনেই আনেন। তিনি শব্দটিকে বোঝেন মানুষের এই কথার মতো: এ ব্যাপারটা তোমার ওয়ারায়, মানে তা তোমার কাছে আসবেই। আরেকটা ব্যবহারও তিনি দেখান: আমি অমুকের ওয়ারায়। কুরতুবীর পাঠে এর ব্যাখ্যা, আমি তার খোঁজে আছি, তার কাছে পৌঁছে যাব। এই ছবিতে মানুষটা শুধু কোনো কিছুর দিকে হাঁটছে না, কিছু একটা তার দিকেও আসছে, আর সে পথ হারায় না। দুই তাফসীরকারের কেউ এ কথা বাতিল করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word, Two Directions?",
+          "bn": "এক শব্দে দুই দিক?"
+        },
+        "p": [
+          {
+            "en": "How can one word point both ways? Al-Baghawi quotes Abu 'Ubayda: it is one of the addad, words that carry a sense and its opposite. Al-Qurtubi has the same from al-Azhari, that wara' can mean behind and in front. At-Tabari reports this view without naming its owner, and beside it two explanations from grammarians. One of Basra says that what is ahead of you is called wara' because it lies beyond the state you are in now.",
+            "bn": "এক শব্দ দুই দিকে ইশারা করে কীভাবে? বাগাভী আবু উবাইদার কথা আনেন: এটি আদদাদের একটি, অর্থাৎ সেই সব শব্দের, যেগুলো একটি অর্থ আর তার উল্টো অর্থ দুটোই বহন করে। কুরতুবী আযহারী থেকেও একই কথা আনেন, ওয়ারা মানে পেছনেও হয়, সামনেও হয়। তাবারী মতটি কারও নাম না বলে উল্লেখ করেন, আর তার পাশে রাখেন ব্যাকরণবিদদের দুটি ব্যাখ্যা। বসরার একজন বলেন, যা আপনার সামনে তাকে ওয়ারা বলা হয়, কারণ আপনি এখন যে অবস্থায় আছেন তা তার ওপারে।"
+          },
+          {
+            "en": "A grammarian of Kufa, in the same passage, says this usage is mostly for times: a time passes over you, and once you have gone past it, it is behind you. An-Nahhas, in al-Qurtubi, disagrees with the whole idea of opposites. The word comes, he says, from tawara, to be hidden. Al-Qurtubi then gives the explanation Ibn al-Anbari relayed: Hell is concealed and does not appear, so it is called wara' because it is not seen. Of this al-Qurtubi says, it is good.",
+            "bn": "একই জায়গায় কুফার এক ব্যাকরণবিদ বলেন, এই ব্যবহার বেশির ভাগ সময়ের বেলায় চলে। সময় আপনার উপর দিয়ে বয়ে যায়, আর আপনি তা পার হয়ে গেলে তা আপনার পেছনে পড়ে। কুরতুবীর পাঠে নাহহাস দুই উল্টো অর্থের ধারণাটাই মানেন না। তাঁর মতে শব্দটি এসেছে তাওয়ারা থেকে, মানে আড়ালে যাওয়া। এরপর কুরতুবী ইবনুল আম্বারীর আনা ব্যাখ্যাটি দেন: জাহান্নাম আড়ালে আছে, প্রকাশ পায় না, চোখে দেখা যায় না বলেই তা ওয়ারা। কুরতুবী এ সম্পর্কে বলেন, কথাটা সুন্দর।"
+          },
+          {
+            "en": "So the commentaries leave three ways to hear the phrase: ahead of him, after him, or out of his sight. They do not cancel one another, and this reflection chooses none. All three agree on the point that matters to a reader. While he is being obstinate, the tyrant has not yet met the end of it. That he has not met it is no evidence that it is not there, and the word itself, on an-Nahhas's account, is a name for what is there and hidden.",
+            "bn": "তাফসীরগুলো তাহলে কথাটা শোনার তিনটি পথ রেখে যায়: তার সামনে, তার পরে, কিংবা তার চোখের আড়ালে। একটি আরেকটিকে বাতিল করে না, আর এই আলোচনা কোনোটিকে বেছে নেয় না। পাঠকের জন্য যা জরুরি, সেখানে তিনটিই এক। জালিম যখন হঠকারিতা করছে, তখনও সে তার শেষের দেখা পায়নি। দেখা পায়নি মানে এই নয় যে জিনিসটা নেই। নাহহাসের কথা ধরলে শব্দটাই তো এমন কিছুর নাম, যা আছে, কিন্তু আড়ালে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting Where the Road Ends",
+          "bn": "পথের শেষে অপেক্ষায়"
+        },
+        "p": [
+          {
+            "en": "Two commentators describe Hell here with a phrase about watching a road. Ibn Kathir writes that it is for him bi-l-mirsad, lying in wait, and as-Sa'di uses the same expression of this obstinate tyrant, adding that he cannot avoid coming to it. The Qur'an says something close in 78:21: Hell has been lying in wait. The tyrant of 14:15 behaved as if nothing stood above him. The picture in these comments is of a man whose route was known all along.",
+            "bn": "দুজন তাফসীরকার এখানে জাহান্নামের কথা বলেন পথ পাহারা দেওয়ার ভাষায়। ইবন কাসীর লেখেন, জাহান্নাম তার জন্য বিল-মিরসাদ, অর্থাৎ ওত পেতে আছে। সা'দীও এই উদ্ধত জালিম সম্পর্কে একই শব্দ ব্যবহার করেন, আর যোগ করেন, সেখানে না গিয়ে তার উপায় নেই। ৭৮:২১ আয়াতেও কাছাকাছি কথা আছে: জাহান্নাম ওত পেতে আছে। ১৪:১৫ আয়াতের জালিম এমনভাবে চলত, যেন তার উপরে কেউ নেই। এই ব্যাখ্যাগুলোতে যে ছবি ফোটে তা এমন এক মানুষের, যার পথ শুরু থেকেই জানা ছিল।"
+          },
+          {
+            "en": "Ibn Kathir adds the times. The tyrant will live in Hell on the Day of Return, and until then he is shown to it morning and evening. That second point has its own verse in 40:46, about Pharaoh's people, and the reflection there gives a narration from Sahih al-Bukhari on each of the dead being shown a place. The link to 14:16 is Ibn Kathir's. The verse itself says only that Hell is wara' him and leaves the when unsaid.",
+            "bn": "ইবন কাসীর সময়টাও জুড়ে দেন। প্রত্যাবর্তনের দিনে জালিম জাহান্নামে বাস করবে, আর তার আগ পর্যন্ত সকাল-সন্ধ্যা তাকে তার সামনে আনা হয়। এই দ্বিতীয় কথাটির নিজের আয়াত ৪০:৪৬, ফেরাউনের লোকদের নিয়ে। মৃতদের প্রত্যেককে তার জায়গা দেখানো নিয়ে সহীহ বুখারীর একটি বর্ণনা সেখানকার আলোচনায় আছে। ১৪:১৬ আয়াতের সঙ্গে এই সম্পর্ক টেনেছেন ইবন কাসীর। আয়াত নিজে শুধু বলে, জাহান্নাম তার ওয়ারায়। কখন, তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called Water, Then Explained",
+          "bn": "নাম পানি, তারপর ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Wa yusqa min ma'in sadid: and he is given to drink of a water, sadid. At-Tabari notices the order. The verse first says water, then makes clear what that water is, and that is why the word sadid takes the same case ending as water: it is there to explain it. Al-Baghawi says it in short form, of a water that is sadid. On this reading the hearer is offered the most ordinary word for relief and then told what it means in that place.",
+            "bn": "ওয়া ইউসকা মিম মাইন সাদীদ: আর তাকে পান করানো হবে এক পানি, সাদীদ। তাবারী শব্দের ক্রমটা খেয়াল করেন। আয়াত প্রথমে বলে পানি, তারপর খুলে বলে সেই পানি কী। এ কারণেই সাদীদ শব্দের শেষের হরকত পানি শব্দটির মতোই, কারণ সে এসেছে পানির পরিচয় দিতে। বাগাভী ছোট করে বলেন, এমন পানি যা সাদীদ। এ পাঠে শ্রোতা আগে শোনে স্বস্তির সবচেয়ে চেনা শব্দটি, তারপর জানতে পারে সেখানে শব্দটির মানে কী।"
+          },
+          {
+            "en": "Al-Qurtubi begins elsewhere. He takes it as a comparison: water like sadid, the way a brave man is called a lion. After that, under it is said, he gives the view that it is sadid itself. He also records a third explanation that looks to another root: it is water the drinker loathes and turns away from, so that sadid is taken from sadd, turning away. If that view is followed, the surah has used the root already, in 14:3, of those who turn people away from Allah's road.",
+            "bn": "কুরতুবী শুরু করেন অন্য জায়গা থেকে। তাঁর কাছে এটা তুলনা: সাদীদের মতো পানি, যেমন সাহসী মানুষকে সিংহ বলা হয়। তারপর 'বলা হয়' বলে তিনি সেই মত আনেন, যেখানে জিনিসটা সাদীদই। তৃতীয় আরেকটি ব্যাখ্যাও তিনি লেখেন, যা তাকায় অন্য ধাতুর দিকে: এ এমন পানি যা পানকারীর ঘৃণা লাগে, যা থেকে সে মুখ ফেরায়, তাই সাদীদ এসেছে সাদ্দ থেকে, মানে মুখ ফেরানো। এ মত ধরলে সূরাটি ধাতুটি আগেই ব্যবহার করেছে, ১৪:৩ আয়াতে, যারা মানুষকে আল্লাহর পথ থেকে ফেরায় তাদের নিয়ে।"
+          },
+          {
+            "en": "The verb deserves a look as well. Yusqa means he is given to drink, and the verse does not say by whom. The same verb, in the plural, is used in 83:25 of the righteous, who are given to drink from what was kept sealed for them. Between the two stands a gift already in our hands. Later in this surah, in 14:32, Allah sends down water from the sky and brings out fruits with it as provision. Every cup drunk today comes from that kindness.",
+            "bn": "ক্রিয়াটির দিকেও একবার তাকানো দরকার। ইউসকা মানে তাকে পান করানো হবে, কে করাবে আয়াত তা বলে না। একই ক্রিয়া বহুবচনে এসেছে ৮৩:২৫ আয়াতে, নেককারদের নিয়ে; তাঁদের পান করানো হবে এমন পানীয়, যা তাঁদের জন্য মোহর করে রাখা ছিল। এই দুইয়ের মাঝখানে আছে এক নিয়ামত, যা এখনই আমাদের হাতে। এই সূরাতেই পরে, ১৪:৩২ আয়াতে, আল্লাহ আসমান থেকে পানি নামান আর তা দিয়ে রিজিক হিসেবে ফল ফলান। আজ যে গ্লাসটা আমরা খাই, তা সেই দয়া থেকেই আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Sadid Is Said to Be",
+          "bn": "সাদীদ বলতে কী বোঝানো হয়েছে"
+        },
+        "p": [
+          {
+            "en": "The early glosses lie close together. Mujahid, in at-Tabari's reports, says pus and blood, and Ibn Kathir gives the same from Mujahid and 'Ikrima. Qatada says it is what flows from the man's own flesh and skin. Another report speaks of what comes from inside the disbeliever, mixed with pus and blood; at-Tabari has it from ad-Dahhak, while Ibn Kathir gives it as a second report from Qatada. Al-Baghawi and the Muyassar speak more widely, of what comes from the bodies of the disbelievers or of the people of the Fire.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলো পরস্পরের কাছাকাছি। তাবারীর বর্ণনায় মুজাহিদ বলেন, পুঁজ ও রক্ত; ইবন কাসীর একই কথা আনেন মুজাহিদ ও ইকরিমা থেকে। কাতাদা বলেন, লোকটির নিজের মাংস ও চামড়া থেকে যা ঝরে। আরেক বর্ণনায় আছে, কাফিরের ভেতর থেকে যা বের হয়, পুঁজ ও রক্ত মেশানো। তাবারী কথাটা আনেন দাহহাক থেকে, আর ইবন কাসীর আনেন কাতাদার দ্বিতীয় বর্ণনা হিসেবে। বাগাভী ও মুয়াসসার আরও ব্যাপক করে বলেন, কাফিরদের বা জাহান্নামবাসীদের শরীর থেকে যা বের হয়।"
+          },
+          {
+            "en": "As-Sa'di does not define the word; he says the water is foul in colour, taste and smell, and extremely hot. Ibn Kathir widens the view: the only drinks there are hamim, at the limit of heat, and ghassaq, at the limit of cold and stench, as in 38:57. What those two words mean is set out in the reflection on that verse. Al-Qurtubi and al-Baghawi carry a further gloss, from Muhammad ibn Ka'b, whose detail is left in their books. The plain word is warning enough.",
+            "bn": "সা'দী শব্দটির সংজ্ঞা দেন না। তিনি বলেন, সেই পানি রঙে, স্বাদে ও গন্ধে জঘন্য, আর প্রচণ্ড গরম। ইবন কাসীর দৃষ্টি আরও ছড়িয়ে দেন: সেখানে পানীয় বলতে কেবল হামীম, যা গরমের শেষ সীমায়, আর গাসসাক, যা ঠান্ডা ও দুর্গন্ধের শেষ সীমায়, যেমন ৩৮:৫৭ আয়াতে। শব্দ দুটির অর্থ সেই আয়াতের আলোচনায় আছে। মুহাম্মাদ ইবন কা'ব থেকে কুরতুবী ও বাগাভী আরেকটি ব্যাখ্যা আনেন, তার খুঁটিনাটি তাঁদের কিতাবেই থাকল। সতর্ক হওয়ার জন্য সোজা শব্দটাই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Narrations Named, Not Leaned On",
+          "bn": "উল্লেখ আছে, ভরসা নয়"
+        },
+        "p": [
+          {
+            "en": "A narration about this drink is raised to the Prophet ﷺ from Abu Umama (RA); al-Qurtubi and Ibn Kathir bring it here, and its subject is what the drink does. At-Tirmidhi records it (2583) and calls it gharib, so its words are not given; the reflection on 14:17 notes it too. Ibn Kathir also relays one from Asma bint Yazid (RA), on the meaning of a term connected with the Fire, without naming a collection or a grade. It is mentioned only. The commentaries read here attach no narration to 14:16 that its collector graded sound.",
+            "bn": "এই পানীয় নিয়ে আবু উমামা (রাঃ) থেকে একটি বর্ণনা নবী ﷺ পর্যন্ত পৌঁছানো হয়। কুরতুবী ও ইবন কাসীর তা এখানে আনেন, বিষয় হলো পানীয়টির প্রভাব। তিরমিযী এটি এনেছেন (২৫৮৩) আর একে গরীব বলেছেন, তাই এর কথাগুলো এখানে দেওয়া হলো না; ১৪:১৭ আয়াতের আলোচনাতেও এর উল্লেখ আছে। আসমা বিনতে ইয়াযীদ (রাঃ) থেকেও ইবন কাসীর একটি বর্ণনা আনেন, জাহান্নামের সঙ্গে জড়িত একটি শব্দের অর্থ নিয়ে, কোনো কিতাব বা মান না জানিয়ে। এটিও শুধু উল্লেখ করা হলো। এখানে পড়া তাফসীরগুলো ১৪:১৬ আয়াতের সঙ্গে এমন কোনো বর্ণনা জোড়ে না, যাকে তার সংকলক সহীহ বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Hell Asks for Your Safety",
+          "bn": "জাহান্নাম যখন আপনার নিরাপত্তা চায়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the end of the man it describes, and it licenses nothing against any living person or community. Nobody may point to a neighbour, a ruler or a people and say that Hell is ahead of them, or treat anyone roughly as though this verse had asked for it. We do not see how any life will close. Nor is it a verse for frightening a child, or someone ill or grieving. It was sent as a warning to those who can still turn.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যার পরিণতি বলছে, শুধু তার কথাই বলছে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কোনো প্রতিবেশী, শাসক বা জাতিকে দেখিয়ে কেউ বলতে পারে না যে জাহান্নাম তাদের সামনে। এ আয়াতের নামে কারও সঙ্গে রূঢ় আচরণও চলে না। কার জীবন কীভাবে শেষ হবে, আমরা তা দেখি না। শিশুকে, অসুস্থ মানুষকে বা শোকে ভেঙে পড়া কাউকে ভয় দেখানোর আয়াতও এটি নয়। এ সতর্কবার্তা তাদের জন্য, যারা এখনো ফিরতে পারে।"
+          },
+          {
+            "en": "For them there is something to say. In a general narration, which no commentary read here attaches to this verse, Anas ibn Malik (RA) reports from the Messenger of Allah ﷺ: \"Whoever asks Allah for Paradise three times, Paradise will say: 'O Allah, admit him to Paradise.' And whoever seeks protection from Hell three times, Hell will say: 'O Allah, protect him from the Fire.'\" An-Nasa'i records it (5521) without a grading. At-Tirmidhi, who has it too (2572), notes that it is also reported as Anas's own words.",
+            "bn": "তাদের জন্য বলার মতো কথাও আছে। একটি সাধারণ বর্ণনা, এখানে পড়া কোনো তাফসীর যা এ আয়াতের সঙ্গে জোড়েনি। আনাস ইবন মালিক (রাঃ) রাসূলুল্লাহ ﷺ থেকে বর্ণনা করেন: \"যে ব্যক্তি আল্লাহর কাছে তিনবার জান্নাত চায়, জান্নাত বলে: 'হে আল্লাহ, তাকে জান্নাতে প্রবেশ করান।' আর যে ব্যক্তি তিনবার জাহান্নাম থেকে আশ্রয় চায়, জাহান্নাম বলে: 'হে আল্লাহ, তাকে জাহান্নাম থেকে রক্ষা করুন।'\" (আমাদের অনুবাদ) নাসাঈ এটি এনেছেন (৫৫২১), কোনো মান জানাননি। তিরমিযীও এনেছেন (২৫৭২), আর জানিয়েছেন যে কথাটা আনাসের নিজের উক্তি হিসেবেও বর্ণিত।"
+          },
+          {
+            "en": "Set that beside the verse. Here Hell is ahead of a man who would not bend; there Hell itself asks that someone who sought refuge be kept from it. Asking takes the very humility the tyrant lacked. So ask for Paradise three times tonight, and for safety from the Fire three times, slowly. Then take one thing you can see only dimly ahead of you, a habit, a debt, a hardness towards someone, and turn a step away from where it leads.",
+            "bn": "কথাটা আয়াতের পাশে রাখুন। এখানে জাহান্নাম এমন একজনের সামনে, যে কিছুতেই নত হয়নি। ওখানে জাহান্নাম নিজেই চাইছে, যে আশ্রয় চেয়েছে তাকে যেন তা থেকে বাঁচানো হয়। চাইতে গেলে সেই বিনয়টাই লাগে, যা জালিমের ছিল না। তাই আজ রাতে তিনবার জান্নাত চান, তিনবার জাহান্নাম থেকে নিরাপত্তা চান, ধীরে ধীরে। তারপর সামনে যা আবছা দেখতে পাচ্ছেন তার একটা বেছে নিন, কোনো অভ্যাস, কোনো ঋণ, কারও প্রতি মনের কঠোরতা, আর তা যেদিকে নিয়ে যাচ্ছে সেখান থেকে এক পা সরে আসুন।"
+          }
+        ]
+      }
+    ]
+  },
   "14:17": {
     "sections": [
       {
