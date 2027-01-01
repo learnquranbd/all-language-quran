@@ -3119,6 +3119,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "They Answer Their Own Question",
+          "bn": "নিজেদের প্রশ্নের জবাব নিজেরাই"
+        },
+        "p": [
+          {
+            "en": "Hayhata hayhata li-ma tu'adun: how far, how far, is what you are promised. In 23:35 the chiefs had put a question to their people: does he promise you that when you have died and become dust and bones you will be brought out? They do not wait for anyone to reply. These four Arabic words are the reply, supplied by the askers themselves, and the next verse states the creed underneath it: there is only our life in this world, and we will not be raised (23:37).",
+            "bn": "হাইহাতা হাইহাতা লিমা তূআদূন: দূরে, বহু দূরে সেই জিনিস, যার ওয়াদা তোমাদের দেওয়া হচ্ছে। ২৩:৩৫ আয়াতে সর্দারেরা নিজেদের লোকদের সামনে একটা প্রশ্ন রেখেছিল: সে কি তোমাদের ওয়াদা দেয় যে মরে গিয়ে মাটি আর হাড় হয়ে যাওয়ার পর তোমাদের আবার বের করে আনা হবে? কারও জবাবের অপেক্ষা তারা করেনি। আরবির এই চারটি শব্দই জবাব, আর তা দিয়েছে প্রশ্নকর্তারা নিজেরাই। এর নিচে যে আকীদা, পরের আয়াত তা খুলে বলে: আমাদের এই দুনিয়ার জীবন ছাড়া কিছু নেই, আমাদের আর উঠানো হবে না (২৩:৩৭)।"
+          },
+          {
+            "en": "At-Tabari introduces the verse as Allah's report of what the chiefs of Thamud said, and he unfolds it as an address to the crowd: far is what you are promised, O people, that after your death and your becoming dust and bones you will be brought out of your graves alive. He relays from Qatada a shorter note on what is promised: he means the raising. Not every commentator settles on Thamud; the reflections on 23:32 and 23:35 lay out that question, and nothing in these four words decides it.",
+            "bn": "তাবারী আয়াতটির পরিচয় দেন এভাবে: সামূদের সর্দারেরা কী বলেছিল, এ তারই খবর, আল্লাহর পক্ষ থেকে। তাঁর ব্যাখ্যায় কথাটা জনতাকে উদ্দেশ করে বলা: হে লোকেরা, তোমাদের যে ওয়াদা দেওয়া হচ্ছে, মৃত্যুর পর মাটি আর হাড় হয়ে গিয়েও তোমরা কবর থেকে জীবিত বের হবে, তা অনেক দূরের কথা। কীসের ওয়াদা, সে বিষয়ে কাতাদার ছোট্ট একটি কথাও তিনি আনেন: উদ্দেশ্য পুনরুত্থান। সব তাফসীরকার অবশ্য সামূদের নাম নেননি। ২৩:৩২ আর ২৩:৩৫ আয়াতের আলোচনায় সে প্রশ্ন খোলা হয়েছে, আর এই চারটি শব্দে তার মীমাংসা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Glossed as Distance",
+          "bn": "যে শব্দের মানে দূরত্ব"
+        },
+        "p": [
+          {
+            "en": "On the sense of hayhat the commentaries hardly differ. At-Tabari gives the explanation of Ibn 'Abbas (RA) with its chain: ba'id, ba'id, far, far. Al-Qurtubi and al-Baghawi report him as saying that it is a word for distance, so that the chiefs are saying: far is what you are promised. Ibn Kathir's Arabic note is a single line, ba'uda ba'uda dhalik, far, far off is that. The Muyassar writes ba'id haqqan, truly far, and then names the thing held at that distance: coming out of the graves alive after death.",
+            "bn": "হাইহাত শব্দের অর্থ নিয়ে তাফসীরগুলোতে মতভেদ প্রায় নেই। তাবারী সনদসহ ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা আনেন: বাঈদ, বাঈদ, অর্থাৎ দূরে, দূরে। কুরতুবী ও বাগাভীর বর্ণনায় তিনি বলেছেন, এটি দূরত্ব বোঝানোর শব্দ। তাহলে সর্দারদের কথাটা দাঁড়ায়: তোমাদের যার ওয়াদা দেওয়া হচ্ছে তা দূরে। ইবন কাসীরের আরবি টীকা মাত্র এক লাইনের: বাউদা বাউদা যালিক, দূরে, দূরে ওটা। মুয়াসসার লেখে বাঈদ হাক্কান, সত্যিই দূরে। তারপর বলে দেয় কোন জিনিসটাকে এত দূরে রাখা হচ্ছে: মৃত্যুর পর কবর থেকে জীবিত বের হওয়া।"
+          },
+          {
+            "en": "The word is said twice, and it would be easy to build a lesson on that. None of the commentaries read here stops to say what the repetition adds. They simply carry it across: Ibn 'Abbas (RA) says far two times, and so do Ibn Kathir and as-Sa'di. A reader may well hear insistence in the doubling, but that is the reader's ear and not a reported explanation. What the wording itself shows is its order. The distance is announced, and announced again, before the promise is mentioned at all.",
+            "bn": "একই শব্দ এখানে দুইবার এসেছে, আর এর উপর একটা শিক্ষা দাঁড় করিয়ে ফেলা সহজ। কিন্তু এখানে যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই থেমে বলেনি এই পুনরাবৃত্তিতে বাড়তি কী আসে। তাঁরা কেবল ব্যাখ্যাতেও তা ধরে রেখেছেন। ইবন আব্বাস (রাঃ) পরপর দুবার বলেছেন দূরে, ইবন কাসীর আর সা'দীও তা-ই। পাঠক এতে জোর শুনতে পারেন, তবে সেটা পাঠকের নিজের কানে শোনা, কারও বর্ণিত ব্যাখ্যা নয়। আয়াতের শব্দ থেকে যা দেখা যায় তা হলো ক্রম। ওয়াদার কথা মুখে আনার আগেই দূরত্বের ঘোষণা হয়ে গেছে, তা-ও দুবার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Kind of Word Is It",
+          "bn": "শব্দটা আসলে কোন জাতের"
+        },
+        "p": [
+          {
+            "en": "Hayhat needed explaining, because it carries the sense of a verb without being built like a verb. Al-Qurtubi passes on the view of Abu 'Ali that it holds the place of a verb, as though the chiefs had said ba'uda ma tu'adun, what you are promised is far off. At-Tabari describes it from the other side. In the explanation he gives, the Arabs treated hayhat as an adah, a fixed tool of speech that is not derived from any verb. The first account looks at the work the word does, the second at where it comes from.",
+            "bn": "হাইহাত শব্দটার একটু ব্যাখ্যা লাগে। কারণ এর মানে ক্রিয়ার মতো, অথচ গড়ন ক্রিয়ার মতো নয়। কুরতুবী আবু আলীর মত তুলে ধরেন: শব্দটা ক্রিয়ার জায়গায় বসে, যেন সর্দারেরা বলেছে বাউদা মা তূআদূন, তোমাদের যার ওয়াদা দেওয়া হচ্ছে তা দূরে পড়ে আছে। তাবারী দেখান অন্য দিক থেকে। তাঁর দেওয়া ব্যাখ্যায় আরবরা হাইহাতকে ধরত আদাত হিসেবে, অর্থাৎ কথার এমন এক বাঁধা হাতিয়ার, যা কোনো ক্রিয়া থেকে আসেনি। প্রথম কথাটা দেখে শব্দটা কী কাজ করে, দ্বিতীয়টা দেখে তা কোথা থেকে এল।"
+          },
+          {
+            "en": "That origin explains a small letter in the verse, the li of li-ma tu'adun. The Arabs, at-Tabari says, sometimes put this lam on the noun that goes with hayhat and sometimes leave it off: hayhata laka with it, hayhata ma tabtaghi, far is what you seek, without it. He compares halumma laka, come here, where halumma is likewise not taken from a verb. With the true verb aqbil, come forward, they do not add laka, since a verb can carry its pronoun inside itself. Either way the sense is the same: the promise is far.",
+            "bn": "এই উৎস থেকেই আয়াতের একটা ছোট্ট হরফের ব্যাখ্যা মেলে: লিমা তূআদূনের লাম। তাবারী বলেন, হাইহাতের সঙ্গে যে বিশেষ্য আসে, আরবরা কখনো তাতে এই লাম লাগায়, কখনো লাগায় না। লাম দিয়ে বলে হাইহাতা লাকা। লাম ছাড়া বলে হাইহাতা মা তাবতাগী, তুমি যা চাও তা দূরে। তিনি তুলনা দেন হালুম্মা লাকা দিয়ে, মানে এদিকে এসো। হালুম্মাও কোনো ক্রিয়া থেকে আসেনি। কিন্তু আকবিল, এগিয়ে এসো, খাঁটি ক্রিয়া, তাই তার সঙ্গে তারা লাকা জোড়ে না। ক্রিয়া নিজের ভেতরেই সর্বনাম বহন করতে পারে। দুভাবেই অর্থ এক: ওয়াদাটা দূরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Poets Use the Word",
+          "bn": "দুই কবির মুখে একই শব্দ"
+        },
+        "p": [
+          {
+            "en": "The commentators bring poetry to show how Arabs used the word. At-Tabari quotes a line of Jarir: fa-hayhata hayhata al-'aqiqu wa-man bihi, far, far away is al-'Aqiq and whoever is there, and far away is a friend in al-'Aqiq with whom we would keep our ties (our translation). He explains its grammar in a phrase: it is as if the poet said, al-'Aqiq and its people. Here the distance is real ground, a place and the people in it, and the speaker sounds like someone who wishes he were nearer.",
+            "bn": "আরবরা শব্দটা কীভাবে ব্যবহার করত, তা দেখাতে তাফসীরকারেরা কবিতা আনেন। তাবারী জারীরের একটি পঙ্‌ক্তি উদ্ধৃত করেন: ফা-হাইহাতা হাইহাতাল আকীকু ওয়ামান বিহি। দূরে, কত দূরে আকীক আর সেখানকার মানুষ, আর কত দূরে আকীকের সেই বন্ধু, যার সঙ্গে আমরা সম্পর্ক ধরে রাখতে চাই (আমাদের অনুবাদ)। ব্যাকরণটা তিনি এক কথায় বোঝান: কবি যেন বলছেন, আকীক ও তার অধিবাসীরা। এখানকার দূরত্ব সত্যিকারের মাটির দূরত্ব, একটা জায়গা আর তার মানুষজন। কবির গলায় শোনা যায় আরেকটু কাছে যাওয়ার ইচ্ছা।"
+          },
+          {
+            "en": "Al-Qurtubi, listing the forms the word takes among the Arabs, quotes al-Ahwas: I remembered days of youth that have passed, and far, far off is their return to you (our translation). This distance is measured in years, and no journey closes it. Set beside the verse, these lines sharpen it. The poets say hayhat over something they love and cannot reach. The chiefs say it over life after death, offered to them as a promise, and in their mouths nothing of the longing is left. That contrast is our own reading, not the commentators'.",
+            "bn": "আরবদের মুখে শব্দটার নানা রূপ গুনতে গিয়ে কুরতুবী আনেন আহওয়াসের পঙ্‌ক্তি: মনে পড়ল যৌবনের ফেলে আসা দিনগুলো, আর তোমার কাছে তাদের ফিরে আসা কত দূরে, কত দূরে (আমাদের অনুবাদ)। এ দূরত্ব বছরের, কোনো সফরে তা ঘোচে না। আয়াতের পাশে রাখলে পঙ্‌ক্তি দুটো আয়াতকে আরও স্পষ্ট করে। কবিরা হাইহাত বলেন এমন কিছু নিয়ে, যা তাঁরা ভালোবাসেন অথচ নাগাল পান না। সর্দারেরা বলে মৃত্যুর পরের জীবন নিয়ে, যা তাদের সামনে এসেছে ওয়াদা হয়ে। তাদের মুখে সেই আকুলতার কিছুই বাকি নেই। এই তুলনা আমাদের নিজেদের পাঠ, তাফসীরকারদের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Vowels and a Pause",
+          "bn": "দুই হরকত আর একটি বিরতি"
+        },
+        "p": [
+          {
+            "en": "The last letter is read in two ways. At-Tabari reports that the reciters of the great cities, apart from Abu Ja'far, read hayhata hayhata with a fathah on the ta', while Abu Ja'far read hayhati hayhati with a kasrah. At-Tabari keeps to the fathah, because the authoritative reciters agree on it. Al-Baghawi calls the forms he lists sound usages of Arabic, and likens the form with fathah to ayna and kayfa, the form with kasrah to amsi and ha'ula'i. Neither commentator draws a difference in meaning from the vowel.",
+            "bn": "শব্দের শেষ হরফটি পড়া হয় দুভাবে। তাবারী জানান, আবু জাফর ছাড়া বড় শহরগুলোর কারীরা তা-তে যবর দিয়ে পড়েছেন হাইহাতা হাইহাতা, আর আবু জাফর যের দিয়ে পড়েছেন হাইহাতি হাইহাতি। তাবারী যবরের পাঠই ধরে রাখেন, কারণ নির্ভরযোগ্য কারীরা তাতে একমত। বাগাভী যে রূপগুলো উল্লেখ করেন, সেগুলোকে আরবির বিশুদ্ধ ব্যবহার বলেন। যবরের রূপটিকে তিনি মেলান আইনা আর কাইফার সঙ্গে, যেরের রূপটিকে আমসি আর হাউলাইর সঙ্গে। হরকতের এই পার্থক্য থেকে দুজনের কেউই অর্থের কোনো পার্থক্য বের করেননি।"
+          },
+          {
+            "en": "How to stop on the word is a further question. In at-Tabari's account al-Kisa'i chose to pause on a ha', hayhah, while al-Farra' chose the ta', arguing that some Arabs give it a kasrah, which shows it is not the feminine ha'. Al-Baghawi says most reciters pause on the ta'. Al-Qurtubi relays from Ibn al-Anbari that the choice turns on the pair: whoever treats them as a single inseparable expression, like the Arabic for 15, pauses only on the second; whoever means them separately pauses on both.",
+            "bn": "শব্দটির উপর থামা হবে কীভাবে, সেটা আরেক প্রশ্ন। তাবারীর বর্ণনায় কিসাঈ পছন্দ করতেন হা দিয়ে থামা, হাইহাহ। ফাররা পছন্দ করতেন তা দিয়ে থামা। তাঁর যুক্তি, কিছু আরব এতে যের দেয়, তাতে বোঝা যায় এটি স্ত্রীলিঙ্গের হা নয়। বাগাভী বলেন, অধিকাংশ কারী থামেন তা দিয়ে। কুরতুবী ইবনুল আনবারী থেকে জানান, ব্যাপারটা নির্ভর করে জোড়াটাকে কীভাবে দেখা হচ্ছে তার উপর। যিনি দুটোকে মিলিয়ে এক অবিচ্ছেদ্য কথা ধরেন, আরবিতে ১৫ বলার মতো, তিনি থামেন কেবল দ্বিতীয়টিতে। যিনি আলাদা ধরেন, তিনি দুটোতেই থামেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Far Means Never",
+          "bn": "দূরে মানে যখন কখনোই না"
+        },
+        "p": [
+          {
+            "en": "How far did the chiefs mean? Taken literally, the word measures a gap, and a gap can be crossed. The commentators do not let it rest there. At-Tabari ends his paraphrase with their intent: they are saying, that is not going to be. Al-Qurtubi says the same: this, the raising he speaks of, will not happen. Ibn Kathir's abridged English commentary, covering 23:31 to 23:40 together, uses a milder phrase, very unlikely. Between unlikely and never there is room, but the creed of the next verse leaves the chiefs none.",
+            "bn": "সর্দারেরা কতটা দূরের কথা বলছিল? বাইরে থেকে দেখলে শব্দটা একটা ফাঁক মাপে, আর ফাঁক পার হওয়া যায়। তাফসীরকারেরা কথাটা সেখানে থামতে দেন না। তাবারী নিজের ব্যাখ্যা শেষ করেন তাদের উদ্দেশ্য দিয়ে: তারা বলছে, ওটা হওয়ার নয়। কুরতুবীর কথাও তা-ই: যে পুনরুত্থানের কথা তিনি বলছেন, তা ঘটবে না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর ২৩:৩১ থেকে ২৩:৪০ একসঙ্গে আলোচনা করে। সেখানে কথাটা একটু নরম: খুবই অসম্ভাব্য। অসম্ভাব্য আর কখনোই না, এ দুয়ের মাঝে কিছুটা জায়গা থাকে। কিন্তু পরের আয়াতের আকীদা সর্দারদের জন্য সে জায়গা রাখেনি।"
+          },
+          {
+            "en": "Other deniers in the Qur'an measure the same way. In 50:3 they ask about dying and becoming dust, and conclude: that is a far return. Ibn Kathir explains there that they held it to be impossible. In 70:6, which Ibn Kathir applies to the punishment and the coming of the Hour, they see it as far; in 70:7, We see it as near. The thing seen has not moved between those verses; only the onlooker has changed. The reflection on 36:63 follows the word promised to the moment when nobody can call it far.",
+            "bn": "কুরআনে অন্য অস্বীকারকারীরাও এভাবেই মাপে। ৫০:৩ আয়াতে তারা মরে মাটি হয়ে যাওয়ার কথা তুলে সিদ্ধান্ত টানে: এ তো বহু দূরের ফেরা। ইবন কাসীর সেখানে বলেন, তারা একে অসম্ভবই মনে করত। ৭০:৬ আয়াতকে ইবন কাসীর নেন আযাব আর কিয়ামত আসার অর্থে। সেখানে তারা একে দেখে দূরে, আর ৭০:৭ আয়াতে আমি একে দেখি কাছে। এই আয়াতগুলোর মাঝখানে জিনিসটা একটুও সরেনি, বদলেছে কেবল কে দেখছেন। ওয়াদা শব্দটা শেষ পর্যন্ত কোথায় পৌঁছায়, যখন কেউ আর তাকে দূরে বলতে পারে না, ৩৬:৬৩ আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Own Reach as the Ruler",
+          "bn": "নিজেদের সাধ্যই মাপকাঠি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di shows where the distance came from. They looked with a short-sighted look, he says; they saw that the raising was not possible for their own power, and so they measured the power of the Creator by theirs. What they had really found was the edge of human ability, and they took it for the edge of everything. In doing so, he adds, they forgot their own first creation. For Him who brought them out of nothing, restoring them after decay is easier still, and both are light for Him.",
+            "bn": "দূরত্বটা এল কোথা থেকে, সা'দী তা দেখিয়ে দেন। তিনি বলেন, তারা তাকিয়েছিল খাটো নজরে। দেখল, নিজেদের ক্ষমতায় পুনরুত্থান সম্ভব নয়, তাই স্রষ্টার ক্ষমতাকেও মেপে ফেলল নিজেদেরটা দিয়ে। আসলে তারা খুঁজে পেয়েছিল মানুষের সাধ্যের সীমানা, আর ধরে নিল সবকিছুর সীমানাই বুঝি ওখানে। সা'দী আরও বলেন, এটা করতে গিয়ে তারা ভুলে গেল নিজেদের প্রথম সৃষ্টির কথা। যিনি তাদের অস্তিত্বহীনতা থেকে এনেছেন, পচে যাওয়ার পর ফিরিয়ে আনা তাঁর জন্য আরও সহজ, আর দুটোই তাঁর কাছে হালকা।"
+          },
+          {
+            "en": "Then he presses them on consistency. Why do they not deny their first creation as well, and say against plain evidence that they have always existed? Only then would their denial of the raising hold together, and the discussion would have to move to proving that there is a Creator. Since they plainly did begin, their own existence argues against them. He sets two more proofs beside this: the earth brought to life after its death, a sign the Qur'an spells out in 41:39, and the answer given to the deniers of 50:2 and 50:3.",
+            "bn": "এরপর তিনি তাদের কথার সংগতি ধরে চাপ দেন। তাহলে তারা নিজেদের প্রথম সৃষ্টিটাও অস্বীকার করে না কেন? চোখের সামনের প্রমাণ উড়িয়ে দিয়ে কেন বলে না, আমরা চিরকালই ছিলাম? কেবল তখনই তাদের পুনরুত্থান অস্বীকার করা খাপ খেত, আর আলোচনাটা সরে যেত স্রষ্টা আছেন কি না সেই প্রমাণে। অথচ তাদের যে একটা শুরু আছে তা স্পষ্ট, কাজেই তাদের নিজেদের অস্তিত্বই তাদের বিপক্ষে কথা বলে। এর পাশে তিনি আরও দুটি প্রমাণ রাখেন: মরে যাওয়া জমিনের আবার বেঁচে ওঠা, যে নিদর্শন কুরআন খুলে বলে ৪১:৩৯ আয়াতে, আর ৫০:২ ও ৫০:৩ আয়াতের অস্বীকারকারীদের দেওয়া জবাব।"
+          },
+          {
+            "en": "That answer, in 50:4, is about knowledge: We know what the earth takes away from them, and with Us is a record that preserves. A body scattered in the soil is lost to its family, not to Him. None of the commentaries read here attaches a hadith to this verse. A general narration in Sahih al-Bukhari (4974), which does not mention this verse, touches the same doubt: Allah speaks there of the human being who says he will not be remade. Its wording is given in the reflection on 30:27.",
+            "bn": "৫০:৪ আয়াতের সেই জবাব জ্ঞান নিয়ে: জমিন তাদের কতটুকু ক্ষয় করে তা আমি জানি, আর আমার কাছে আছে এক সংরক্ষণকারী কিতাব। মাটিতে ছড়িয়ে যাওয়া দেহ পরিবারের কাছে হারিয়ে যায়, তাঁর কাছে নয়। এখানে পড়া কোনো তাফসীরই এই আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। সহীহ বুখারীর একটি সাধারণ বর্ণনা (৪৯৭৪) একই সন্দেহ ছুঁয়ে যায়, যদিও তাতে এই আয়াতের উল্লেখ নেই। সেখানে আল্লাহ সেই মানুষের কথা বলেন, যে বলে তাকে আর নতুন করে বানানো হবে না। বর্ণনাটির ভাষা আছে ৩০:২৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Distance Comes Back",
+          "bn": "দূরত্বটা ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "Read a few verses on, and the passage takes up their measure. They had said far, far. When their messenger asks for help (23:39), the reply opens with 'amma qalil, after a little while, they will surely be regretful (23:40). Then the Shriek takes them, and the scene closes with fa-bu'dan, away with the wrongdoing people (23:41). Bu'd, distance, is the very word the commentators use to explain hayhat. The commentaries on this verse do not draw the link; we offer it only as something a reader can notice. They called God's promise far; what came upon them was near, and the distance fell to them.",
+            "bn": "আর কয়েক আয়াত এগোলে দেখা যায়, বর্ণনাটা তাদের মাপজোখের কথাই আবার তুলেছে। তারা বলেছিল দূরে, বহু দূরে। তাদের রাসূল যখন সাহায্য চান (২৩:৩৯), জবাবের শুরুতেই আসে আম্মা কালীল, অল্প কিছু সময় পরেই তারা অবশ্যই অনুতপ্ত হবে (২৩:৪০)। তারপর সেই বিকট আওয়াজ তাদের পাকড়াও করে, আর দৃশ্যটা শেষ হয় ফা-বু'দান দিয়ে: দূর হোক জালিম সম্প্রদায় (২৩:৪১)। বু'দ মানে দূরত্ব, আর ঠিক এই শব্দ দিয়েই তাফসীরকারেরা হাইহাতের অর্থ বোঝান। এই আয়াতের তাফসীরগুলো মিলটা দেখায়নি। পাঠকের চোখে পড়ার মতো একটা জিনিস হিসেবেই কেবল কথাটা তোলা হলো। আল্লাহর ওয়াদাকে তারা দূরে বলেছিল। যা তাদের উপর এল তা ছিল কাছেই, আর দূরত্বটা জুটল তাদেরই ভাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Is Not Scoffing",
+          "bn": "জানতে চাওয়া আর উপহাস আলাদা"
+        },
+        "p": [
+          {
+            "en": "The verse reports what the leaders of a vanished people said to their messenger's face. It describes them, and it licenses nothing against any living person or community. Nor does it teach us to mock honest doubt. The chiefs had closed the matter before they spoke; someone who lies awake wondering how the dead could live again has not. Ibrahim (AS), who already believed, asked his Lord to show him how He gives life to the dead, so that his heart might be at rest, and he was answered with a sign (2:260). A person who asks deserves patience and reasons.",
+            "bn": "এক বিলুপ্ত জাতির নেতারা তাদের রাসূলের মুখের উপর কী বলেছিল, আয়াতটি তা-ই জানায়। বর্ণনাটা তাদেরই। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। আন্তরিক সংশয় নিয়ে ঠাট্টা করতেও আয়াতটি শেখায় না। সর্দারেরা মুখ খোলার আগেই বিষয়টা চুকিয়ে ফেলেছিল। মৃতরা আবার কীভাবে বাঁচবে, এ ভাবনায় যার রাতে ঘুম আসে না, সে তো চুকিয়ে ফেলেনি। ইবরাহীম (আঃ)-এর ঈমান আগে থেকেই ছিল। তবু তিনি তাঁর রবের কাছে দেখতে চেয়েছিলেন তিনি কীভাবে মৃতকে জীবিত করেন, যাতে তাঁর অন্তর প্রশান্ত হয়। জবাবে তিনি পেয়েছিলেন এক নিদর্শন (২:২৬০)। যে জানতে চায়, তার পাওনা ধৈর্য আর যুক্তি।"
+          },
+          {
+            "en": "For ourselves the verse is a quieter test. Few believers would ever say hayhat about the resurrection, but a calendar can say it without a word. A debt is left because there is time, an apology waits for a better year, a prayer is pushed to the end of its hour. Each delay treats the promised day as far. As-Sa'di's remedy is to remember the first creation: each of us was once nothing, and is here. Start from that, and choose one postponed duty to finish before tonight.",
+            "bn": "আমাদের নিজেদের জন্য আয়াতটা আরও নীরব এক পরীক্ষা। পুনরুত্থান নিয়ে হাইহাত কথাটা খুব কম মুমিনই মুখে আনবেন, কিন্তু দিনপঞ্জি তা বলে ফেলতে পারে নিঃশব্দে। সময় আছে ভেবে ঋণটা পড়ে থাকে, মাফ চাওয়াটা অপেক্ষা করে আরও ভালো কোনো বছরের, নামাজ গড়ায় ওয়াক্তের একেবারে শেষে। প্রতিটি দেরি ওয়াদার দিনটাকে দূরের জিনিস বানায়। সা'দীর দেখানো প্রতিকার প্রথম সৃষ্টির কথা মনে করা: আমরা প্রত্যেকে একদিন কিছুই ছিলাম না, অথচ আজ আছি। সেখান থেকেই শুরু করুন। ফেলে রাখা একটা দায়িত্ব বেছে নিয়ে আজ রাতের আগেই শেষ করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "23:38": {
     "sections": [
       {

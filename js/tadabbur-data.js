@@ -77481,6 +77481,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you give your heart to anything, ask whether it can answer you, harm you or help you. Then take your need to Allah, who hears and is able.",
     "lessonBn": "কোনো কিছুকে মন দিয়ে ফেলার আগে দেখে নিন, সেটা কি জবাব দিতে পারে, ক্ষতি বা উপকার করতে পারে? তারপর নিজের দরকার নিয়ে যান আল্লাহর কাছে, যিনি শোনেন এবং যাঁর সাধ্য আছে।"
+  },
+  "23:36": {
+    "reflectionEn": "Far, so far, is what you are promised. The chiefs said it to a crowd about the day the dead are raised. They offered no reason; they only pushed the promise out of sight and let the word do the work. But far from whom? They had looked at dust and bones, looked at their own hands, and decided that what they could not do could not be done. They forgot that they had once not existed at all, and had been made without anyone asking them. I may never say their sentence aloud. Still, I can file the meeting with God under later, and plan my week as if it were too distant to matter. How far away have I put it?",
+    "reflectionBn": "দূরে, বহু দূরে সেই জিনিস, যার ওয়াদা তোমাদের দেওয়া হচ্ছে। মৃতদের উঠে দাঁড়ানোর দিন নিয়ে জনতাকে কথাটা শুনিয়েছিল সর্দারেরা। কোনো যুক্তি তারা দেয়নি। ওয়াদাটাকে শুধু চোখের আড়ালে ঠেলে দিয়েছে, বাকি কাজ ছেড়ে দিয়েছে ওই একটা শব্দের উপর। কিন্তু দূরে কার কাছে? তারা তাকিয়েছিল মাটি আর হাড়ের দিকে, তারপর নিজেদের হাতের দিকে। ধরে নিয়েছিল, আমরা যা পারি না তা হওয়ারই নয়। ভুলে গিয়েছিল, একদিন তারা নিজেরাও ছিল না, আর তাদের বানানো হয়েছে কারও কাছে কিছু জিজ্ঞেস না করেই। তাদের কথাটা আমি হয়তো কোনোদিন মুখে আনব না। তবু আল্লাহর সঙ্গে সাক্ষাৎকে 'পরে দেখা যাবে' বলে সরিয়ে রাখতে পারি, সপ্তাহটা সাজাতে পারি এমনভাবে যেন তা ভাবার মতো কাছে নয়। আমি তাকে কত দূরে সরিয়ে রেখেছি?",
+    "pointsEn": [
+      "If someone read only my plans for this month, would they guess that I expect to be raised and asked?",
+      "What have I called impossible for God simply because I could not see how it would be done?",
+      "When did I last wave something away with a word or a tone, without giving a reason?",
+      "If a friend told me honestly that the resurrection is hard for them to believe, would they feel safe with me?",
+      "What one thing would I settle today if the promised day felt near?"
+    ],
+    "pointsBn": [
+      "কেউ যদি শুধু আমার এ মাসের পরিকল্পনাগুলো পড়ে, সে কি বুঝবে যে আমি আবার ওঠা আর হিসাব দেওয়ার অপেক্ষায় আছি?",
+      "কোন জিনিসকে আমি আল্লাহর জন্য অসম্ভব ভেবেছি শুধু এ কারণে যে, কীভাবে হবে তা আমার মাথায় আসেনি?",
+      "কোনো যুক্তি না দিয়ে শুধু একটা শব্দে বা গলার সুরে শেষ কবে আমি কোনো কথা উড়িয়ে দিয়েছি?",
+      "কোনো বন্ধু যদি মন খুলে বলে, পুনরুত্থানে বিশ্বাস করা তার জন্য কঠিন হচ্ছে, আমার কাছে সে কি নিরাপদ বোধ করবে?",
+      "ওয়াদার দিনটা কাছে মনে হলে আজই আমি কোন একটা কাজ চুকিয়ে ফেলতাম?"
+    ],
+    "lessonEn": "What looks far to you is not far for the One who made you the first time. Do not push His promise out of sight; bring it into today's choices.",
+    "lessonBn": "আপনার চোখে যা দূর, যিনি আপনাকে প্রথমবার বানিয়েছেন তাঁর কাছে তা দূর নয়। তাঁর ওয়াদাকে চোখের আড়ালে ঠেলে দেবেন না, আজকের সিদ্ধান্তেই তাকে জায়গা দিন।"
   }
 };
 
