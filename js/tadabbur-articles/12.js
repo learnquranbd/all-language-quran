@@ -8655,6 +8655,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:80": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Plea Ran Out",
+          "bn": "অনুরোধ যখন ফুরাল"
+        },
+        "p": [
+          {
+            "en": "The plea for Binyamin has just been refused. His brothers had offered one of themselves in his place (12:78), and Yusuf (AS), whom they still knew only as the 'Aziz, sought refuge in Allah from taking anyone but the one with whom the goods were found (12:79). Now the surah follows them aside. In thirty-seven Arabic words it gives a despair, a private circle and one brother's speech, which runs on into the message of 12:81.",
+            "bn": "বিনয়ামীনের জন্য অনুরোধ এইমাত্র ফিরিয়ে দেওয়া হয়েছে। ভাইয়েরা তার জায়গায় নিজেদের একজনকে রেখে দিতে বলেছিল (১২:৭৮)। তাদের কাছে ইউসুফ (আঃ) তখনো কেবল আযীয। যার কাছে মাল পাওয়া গেছে তাকে ছাড়া আর কাউকে ধরা থেকে তিনি আল্লাহর আশ্রয় চাইলেন (১২:৭৯)। সূরা এবার ভাইদের সঙ্গে একপাশে সরে আসে। সাঁইত্রিশটি আরবি শব্দে আছে এক নিরাশা, এক গোপন পরামর্শ আর এক ভাইয়ের কথা, যে কথা গড়িয়ে যায় ১২:৮১ আয়াতের বার্তায়।"
+          },
+          {
+            "en": "Fa-lamma istay'asu minhu: when they had despaired of him. Al-Qurtubi says the longer verb simply means ya'isu, they despaired, as 'ajiba and ista'jaba both mean to wonder. At-Tabari names what they gave up on: that Yusuf would let Binyamin go, take one of them instead, and grant what they had asked. From Ibn Ishaq he relays that they despaired of him and saw how firm he was in the matter. Al-Baghawi adds another gloss, from Abu 'Ubaydah: they became certain that the brother would not be returned to them.",
+            "bn": "ফালাম্মাস তাইআসূ মিনহু: যখন তারা তার ব্যাপারে নিরাশ হলো। কুরতুবী বলেন, ক্রিয়ার এই লম্বা রূপের অর্থ সোজা ইয়াইসূ, তারা নিরাশ হলো। যেমন আজিবা আর ইসতা'জাবা, দুটোরই অর্থ অবাক হওয়া। কোন আশা তারা ছেড়ে দিল, তাবারী তা খুলে বলেন: ইউসুফ বিনয়ামীনকে ছেড়ে দেবেন, বদলে তাদের একজনকে রাখবেন, তাদের আবদার মেনে নেবেন। ইবন ইসহাক থেকে তিনি আনেন, তারা তাঁর ব্যাপারে নিরাশ হলো এবং দেখল এ বিষয়ে তিনি কতটা কঠোর। বাগাভী আবূ উবায়দার আরেকটি ব্যাখ্যা যোগ করেন: তারা নিশ্চিত হয়ে গেল যে ভাইকে আর ফেরত দেওয়া হবে না।"
+          },
+          {
+            "en": "The despair has a definite object. For al-Baghawi and as-Sa'di it is despair of Yusuf, that he would agree; for Ibn Kathir it is despair of freeing Binyamin, whom they had bound themselves to return. None of them reads it as despair of Allah. A few verses on, Ya'qub (AS) uses the same root to forbid exactly that: \"despair not of relief from Allāh\" (12:87). The end of this verse shows that the eldest still expected an answer from Him.",
+            "bn": "এ নিরাশা কিসের, তা স্পষ্ট। বাগাভী ও সা'দীর কাছে নিরাশাটা ইউসুফকে নিয়ে, তিনি রাজি হবেন না। ইবন কাসীরের কাছে বিনয়ামীনকে ছাড়ানো নিয়ে, যাকে ফিরিয়ে দিতে তারা অঙ্গীকারে বাঁধা ছিল। আল্লাহর ব্যাপারে নিরাশা, এমন কথা তাঁদের কেউ বলেননি। কয়েক আয়াত পরেই ইয়া'কূব (আঃ) একই ধাতুর শব্দে ঠিক সেটাই নিষেধ করবেন: আল্লাহর রহমত থেকে নিরাশ হয়ো না (১২:৮৭)। বড় ভাই যে তখনো তাঁর ফায়সালার আশায় ছিল, আয়াতের শেষটুকু তা দেখিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drawn Apart, Speaking Low",
+          "bn": "সবার আড়ালে নিচু গলায়"
+        },
+        "p": [
+          {
+            "en": "Khalasu najiyyan: they drew apart, conferring. Khalasu tells us who was absent. At-Tabari: no one else mixed with them. Qatadah, in his report: they withdrew by themselves. Ibn Kathir: they went apart from people. As-Sa'di: they gathered alone, with no one else among them. Al-Qurtubi adds that he, meaning Yusuf, was not with them. Najiyyan tells us what they did once alone, and Ibn Ishaq gives it a voice: they sat alone together, and then they said, what do you think?",
+            "bn": "খালাসূ নাজিয়্যা: তারা আলাদা হয়ে গোপনে পরামর্শ করল। খালাসূ জানায়, সেখানে কে ছিল না। তাবারী: অন্য কেউ তাদের সঙ্গে মিশে ছিল না। তাঁর আনা বর্ণনায় কাতাদা: তারা একা একা সরে গেল। ইবন কাসীর: তারা মানুষজন থেকে আলাদা হলো। সা'দী: তারা শুধু নিজেরা জড়ো হলো, সঙ্গে আর কেউ নেই। কুরতুবী যোগ করেন, তিনিও তাদের সঙ্গে ছিলেন না, অর্থাৎ ইউসুফ। নাজিয়্যা জানায়, একা হয়ে তারা কী করল। ইবন ইসহাক তাতে কণ্ঠ জুড়ে দেন: তারা নিজেরা নিজেরা একান্তে বসল, তারপর বলল, তোমাদের কী মত?"
+          },
+          {
+            "en": "Najiyyan is singular in form, yet it describes a group. At-Tabari explains it as a verbal noun turned into a description, like 'adl, justice, which Arabs use for one just man or for many; al-Baghawi says the same. Al-Qurtubi makes it a hal, a word for the state they were in, and takes the form to mean munaji, one who confides. All three cite 19:52, where the same word describes Musa (AS) alone, when Allah brought him near.",
+            "bn": "নাজিয়্যা শব্দটি গঠনে একবচন, অথচ বোঝাচ্ছে একটা দলকে। তাবারীর ব্যাখ্যা: এটি মূলত ক্রিয়ামূল, পরে বিশেষণ হিসেবে চলে এসেছে। যেমন আদল, অর্থাৎ ন্যায়। আরবরা একজন ন্যায়পরায়ণ মানুষকেও আদল বলে, অনেককেও বলে। বাগাভীর কথাও তাই। কুরতুবী একে বলেন হাল, মানে তাদের তখনকার অবস্থার বর্ণনা, আর অর্থ করেন মুনাজী, যে গোপনে কথা বলে। তিনজনই ১৯:৫২ আয়াত টানেন। সেখানে একই শব্দ একা মূসা (আঃ)-এর জন্য, যখন আল্লাহ তাঁকে কাছে টেনে নিলেন।"
+          },
+          {
+            "en": "These brothers have taken counsel among themselves before in this surah. In 12:9 and 12:10 they weighed killing Yusuf or casting him away, and in 12:15 they agreed on the well. The comparison is a reader's observation; the commentaries read here do not draw it. Yet the verse itself joins the two scenes, because the speaker brings Yusuf's name into this scene. Then, the question was how to be rid of a brother. Now it is how to face a father who has lost two.",
+            "bn": "এই ভাইয়েরা নিজেদের মধ্যে শলাপরামর্শ এ সূরায় আগেও করেছে। ১২:৯ ও ১২:১০ আয়াতে তারা ভেবেছিল ইউসুফকে মেরে ফেলবে, নাকি দূরে কোথাও ফেলে দেবে। ১২:১৫ আয়াতে এসে কুয়ার ব্যাপারে একমত হয়েছিল। এই তুলনাটা পাঠকের চোখে দেখা, এখানে পড়া তাফসীরগুলো তা টানেনি। তবে আয়াত নিজেই দুই দৃশ্যকে জুড়ে দেয়, কারণ বক্তা এ বৈঠকেও ইউসুফের নাম তোলে। তখন প্রশ্ন ছিল, ভাইকে সরানো যায় কীভাবে। এখন প্রশ্ন, যে বাবা দুই ছেলে হারালেন, তাঁর সামনে দাঁড়ানো যায় কীভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Elder by What Measure?",
+          "bn": "কোন মাপে সে বড়?"
+        },
+        "p": [
+          {
+            "en": "Qala kabiruhum: their elder said. Kabir may point to years or to standing, and the verse gives no name. At-Tabari sets out two views. In the first, the word means the greatest in understanding and knowledge, not in age; Mujahid, through several chains, says this was Sham'un, who stayed behind, while Rubil was older by birth. In the second, it means the eldest in years, and Qatadah says this was Rubil, who had advised them not to kill Yusuf.",
+            "bn": "কালা কাবীরুহুম: তাদের বড়জন বলল। কাবীর বয়সে বড়ও হতে পারে, মর্যাদায় বড়ও হতে পারে। আয়াতে কোনো নাম নেই। তাবারী দুটি মত আনেন। প্রথম মতে শব্দটির অর্থ বুদ্ধি আর জ্ঞানে বড়, বয়সে নয়। কয়েকটি সনদে মুজাহিদ বলেন, সে শামঊন, যে পেছনে থেকে গিয়েছিল, আর জন্মের হিসাবে রূবীল তার চেয়ে বড়। দ্বিতীয় মতে অর্থ বয়সে বড়। কাতাদা বলেন, সে রূবীল, যে ভাইদের পরামর্শ দিয়েছিল ইউসুফকে হত্যা না করতে।"
+          },
+          {
+            "en": "At-Tabari prefers the second and argues from usage. When Arabs say the kabir of a people and add nothing, they mean either their chief or their eldest; if they mean the greatest in intellect, they say so. Sham'un, he reports from the people of interpretation, held no leadership over his brothers for all his knowledge. Only age is left, and all agree that Rubil was the oldest. Al-Baghawi, though, takes the word as understanding and knowledge, not age, and relays from Mujahid that Sham'un did hold leadership over them. Others name Yahudha or Lawi; the reflection on 12:81 sets out those reports. The question stays open here.",
+            "bn": "তাবারী দ্বিতীয় মতটি বেছে নেন, আর যুক্তি দেন ভাষার ব্যবহার থেকে। আরবরা যখন বাড়তি কিছু না জুড়ে কাউকে কওমের কাবীর বলে, তখন বোঝায় হয় নেতা, নয় বয়সে সবার বড়। বুদ্ধিতে বড় বোঝাতে চাইলে সেটা তারা বলেই দেয়। তাফসীরবিদদের বরাতে তিনি জানান, শামঊনের জ্ঞান যতই থাক, ভাইদের উপর তার নেতৃত্ব ছিল না। তাহলে বাকি থাকে শুধু বয়স, আর রূবীল যে সবার বড়, তাতে সবাই একমত। বাগাভী কিন্তু শব্দটিকে বয়স নয়, বুদ্ধি আর জ্ঞানের অর্থে নেন, আর মুজাহিদ থেকে আনেন যে ভাইদের উপর শামঊনের নেতৃত্ব ছিল। অন্যরা ইয়াহূদা বা লাবীর নামও বলেন। সেসব বর্ণনা আছে ১২:৮১ আয়াতের আলোচনায়। প্রশ্নটা এখানে খোলাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Oath and an Older Failure",
+          "bn": "এক অঙ্গীকার, এক পুরোনো ত্রুটি"
+        },
+        "p": [
+          {
+            "en": "Alam ta'lamu: do you not know? He tells them nothing new. First comes the pledge, mawthiqan min Allah. In 12:66 Ya'qub (AS) had refused to send Binyamin until they gave him a pledge by Allah to bring him back, unless they should be surrounded. Al-Baghawi glosses mawthiq as a covenant; al-Qurtubi, as a covenant from Allah to guard his son and return him. In the verse the speaker does not mention that exception.",
+            "bn": "আলাম তা'লামূ: তোমরা কি জানো না? নতুন কিছু সে বলছে না। প্রথমে আসে অঙ্গীকারের কথা, মাওসিকাম মিনাল্লাহ। ১২:৬৬ আয়াতে ইয়া'কূব (আঃ) বিনয়ামীনকে পাঠাতে রাজি হননি, যতক্ষণ না তারা আল্লাহর নামে কথা দেয় যে তাকে ফিরিয়ে আনবে। ছাড় ছিল একটাই, যদি তারা চারদিক থেকে ঘেরাও হয়ে পড়ে। বাগাভী মাওসিকের অর্থ করেন অঙ্গীকার। কুরতুবীর কাছে এ আল্লাহর নামে এক অঙ্গীকার: তাঁর ছেলেকে আগলে রাখতে হবে, ফিরিয়েও দিতে হবে। আয়াতে বক্তা ওই ছাড়ের কথা তোলে না।"
+          },
+          {
+            "en": "Then the older matter: wa min qablu ma farrattum fi Yusuf. Al-Baghawi glosses farrattum as you fell short. The commentators ask what ma is doing here, and al-Baghawi, at-Tabari and al-Qurtubi give the same three answers. It may hang on do you not know: do you not also know your earlier neglect of Yusuf? It may open a new sentence: and before this came your neglect of Yusuf. Or ma may be a connecting particle, and the words simply say: and before this you neglected Yusuf.",
+            "bn": "এরপর পুরোনো কথাটা: ওয়া মিন কাবলু মা ফাররাততুম ফী ইউসুফ। বাগাভী ফাররাততুমের অর্থ করেন, তোমরা ত্রুটি করেছ। 'মা' শব্দটি এখানে কী কাজ করছে, তাফসীরকারেরা সে প্রশ্ন তোলেন। বাগাভী, তাবারী ও কুরতুবী তিনজনই একই তিনটি উত্তর দেন। হতে পারে তা 'তোমরা কি জানো না'-র সঙ্গে যুক্ত: ইউসুফের ব্যাপারে তোমাদের আগের অবহেলাও কি তোমরা জানো না? হতে পারে এখান থেকে নতুন বাক্য শুরু: আর এর আগে ঘটেছে ইউসুফের ব্যাপারে তোমাদের অবহেলা। আবার 'মা' নিছক সংযোগের শব্দও হতে পারে। তখন কথাটা শুধু এই: এর আগে তোমরা ইউসুফের ব্যাপারে অবহেলা করেছ।"
+          },
+          {
+            "en": "On every reading the brother lost years ago stands beside the brother held today. As-Sa'di puts it directly: two things have come together against you, your earlier neglect of Yusuf, and now your failure to bring his brother back. In the verse the speaker says you, not we. As-Sa'di's paraphrase then has him turn at once to himself: so I have no face with which to meet my father.",
+            "bn": "যেভাবেই পড়া হোক, বহু বছর আগে হারানো ভাই এসে দাঁড়ায় আজ আটকে থাকা ভাইয়ের পাশে। সা'দী সোজাসুজি বলেন: তোমাদের উপর দুটি ব্যাপার একসঙ্গে জমেছে। আগে ইউসুফের বেলায় অবহেলা, আর এখন তার ভাইকে ফিরিয়ে আনতে না পারা। আয়াতে বক্তা 'তোমরা' বলে, 'আমরা' বলে না। সা'দীর ভাষ্যে কিন্তু পরক্ষণেই সে নিজের দিকে ফেরে: তাই বাবার সামনে দাঁড়ানোর মুখ আমার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ashamed to Go Home",
+          "bn": "বাড়ি ফিরতে লজ্জা"
+        },
+        "p": [
+          {
+            "en": "Fa-lan abraha al-ard: so I will not leave the land. At-Tabari and al-Baghawi say the land is Egypt, where he was standing; Ibn Kathir says, this town. Al-Qurtubi explains the verb: bariha means to go away, and once negated it turns positive, so the sense is that he will keep to the land and go on staying in it. Musa (AS) uses the same verb in 18:60, where he will not stop until he reaches the meeting of the two seas.",
+            "bn": "ফালান আবরাহাল আরদ: তাই আমি এ ভূমি ছাড়ব না। তাবারী ও বাগাভী বলেন, ভূমিটা মিসর, যেখানে সে দাঁড়িয়ে। ইবন কাসীর বলেন, এই জনপদ। ক্রিয়াটি বুঝিয়ে দেন কুরতুবী: বারিহা মানে সরে যাওয়া, আর 'না' যুক্ত হলে অর্থ উল্টে ইতিবাচক হয়। অর্থাৎ সে এ ভূমি আঁকড়ে থাকবে, এখানেই বাস করতে থাকবে। ১৮:৬০ আয়াতে মূসা (আঃ)-এর মুখেও এই ক্রিয়া। দুই সমুদ্রের মিলনস্থলে না পৌঁছে তিনি থামবেন না।"
+          },
+          {
+            "en": "Hatta ya'dhana li abi: until my father permits me. At-Tabari and Ibn Ishaq take this as leave to depart from Egypt, and al-Baghawi adds, and calls me. Ibn Kathir hears more in it than permission to travel: leave to return to him while he is content with me. Al-Qurtubi supplies the reason in the speaker's own voice: for I am ashamed before him. On these readings he stays because he cannot walk in without the brother he swore to bring, and he leaves it to his father to say when he may come.",
+            "bn": "হাত্তা ইয়া'যানা লী আবী: যতক্ষণ না আমার বাবা আমাকে অনুমতি দেন। তাবারী ও ইবন ইসহাকের কাছে এ হলো মিসর ছাড়ার অনুমতি। বাগাভী যোগ করেন, আর আমাকে ডেকে নেন। ইবন কাসীর এতে সফরের অনুমতির চেয়ে বেশি কিছু শোনেন: বাবা আমার উপর সন্তুষ্ট থেকে ফেরার অনুমতি দেবেন। কুরতুবী বক্তার নিজের কণ্ঠেই কারণটা বসিয়ে দেন: কেননা আমি তাঁর সামনে লজ্জিত। এসব ব্যাখ্যায় সে থেকে যায়, কারণ যে ভাইকে ফিরিয়ে আনার শপথ করেছিল, তাকে ছাড়া ঘরে ঢোকা তার পক্ষে সম্ভব নয়। কবে আসা যাবে, সে কথা বলার ভার সে বাবার উপরই ছেড়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Decision Was He Awaiting?",
+          "bn": "কোন ফায়সালার অপেক্ষা?"
+        },
+        "p": [
+          {
+            "en": "Aw yahkuma Allahu li: or Allah decides for me. What decision does he mean? At-Tabari's own reading is modest: or my Lord decrees that I leave Egypt and leave my brother Binyamin behind; otherwise I am not going. Al-Baghawi gives that as one possibility and sets another before it: by returning my brother to me. As-Sa'di keeps both, that Allah decree my coming alone or with my brother. Al-Muyassar joins them differently: that my Lord decree my leaving, and that I be able to take my brother.",
+            "bn": "আও ইয়াহকুমাল্লাহু লী: কিংবা আল্লাহ আমার জন্য ফায়সালা করেন। কোন ফায়সালা? তাবারীর নিজের ব্যাখ্যা সাদামাটা: কিংবা আমার রব ফায়সালা দেন যে আমি মিসর ছেড়ে যাব, আমার ভাই বিনয়ামীনকে রেখেই। নইলে আমি যাচ্ছি না। বাগাভী এটিকে একটি সম্ভাবনা হিসেবে রাখেন, তবে তার আগে রাখেন আরেকটি: আমার ভাইকে আমার কাছে ফিরিয়ে দিয়ে। সা'দী দুটোই রাখেন, আল্লাহ আমার আসা নির্ধারণ করবেন, একা অথবা ভাইকে সঙ্গে নিয়ে। মুয়াসসার দুটোকে জোড়ে অন্যভাবে: আমার রব আমার বেরোনোর ফায়সালা দেবেন, আর আমি ভাইকে নিয়ে যেতে পারব।"
+          },
+          {
+            "en": "Another reading brings in fighting. At-Tabari reports from Abu Salih a single phrase, by the sword, and explains what he seems to have meant: that Allah decide for me war against whoever kept me from taking Binyamin home, and I fight him. Al-Baghawi, al-Qurtubi and Ibn Kathir record this under it is said. Al-Qurtubi links it to the pledge: he fights and recovers his brother, or proves unable and goes home with an excuse, since whoever fights and proves unable has been surrounded, the exception Ya'qub (AS) had allowed.",
+            "bn": "আরেকটি ব্যাখ্যায় আসে লড়াইয়ের কথা। তাবারী আবূ সালিহ থেকে শুধু একটি কথা আনেন: তরবারি দিয়ে। তারপর বুঝিয়ে দেন, তিনি সম্ভবত কী বলতে চেয়েছেন: বিনয়ামীনকে নিয়ে বাড়ি ফিরতে যে আমাকে বাধা দিল, আল্লাহ তার সঙ্গে আমার যুদ্ধের ফায়সালা দেবেন, আর আমি লড়ব। বাগাভী, কুরতুবী ও ইবন কাসীর মতটি আনেন 'বলা হয়' বলে। কুরতুবী একে অঙ্গীকারের সঙ্গে মেলান। হয় সে লড়ে ভাইকে ফিরে পাবে, নয় অক্ষম হয়ে ওজর নিয়ে ফিরবে। কারণ লড়াই করে যে অক্ষম হলো, সে তো ঘেরাও হয়েই পড়ল, আর ইয়া'কূব (আঃ) ঠিক এই ছাড়টুকুই দিয়েছিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi also carries long tales at this point about the brothers' anger and strength. He opens with a line ascribed to Ibn Abbas (RA), continues with it came in the report, and gives no chain for either. They are not retold here. The verse records no fight. It gives one man's words about his own family's trouble, and no one may take from them a licence to take up arms, or a reason to suspect any family or people living today.",
+            "bn": "কুরতুবী এখানে ভাইদের রাগ আর শক্তি নিয়ে লম্বা কিছু কাহিনিও আনেন। শুরুটা ইবন আব্বাস (রাঃ)-এর নামে একটি কথা দিয়ে, তারপর চলে 'বর্ণনায় এসেছে' বলে। কোনোটিরই সনদ তিনি দেননি। সেগুলো এখানে আর বলা হলো না। আয়াতে কোনো লড়াইয়ের খবর নেই। আছে নিজের পরিবারের বিপদ নিয়ে একজন মানুষের কিছু কথা। তা থেকে কেউ অস্ত্র তোলার অনুমতি নিতে পারে না, আজকের কোনো পরিবার বা জনগোষ্ঠীকে সন্দেহ করার কারণও খুঁজে নিতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Title Left to Allah",
+          "bn": "যে উপাধি আল্লাহর জন্য"
+        },
+        "p": [
+          {
+            "en": "Wa huwa khayru al-hakimin: and He is the best of judges. At-Tabari explains: the best of those who have judged, and the most just of those who have decided between people. The same phrase closes 7:87 and 10:109, and in both the hearer is told to be patient until Allah judges. Here no one gives the speaker that order. He takes up the waiting himself and ends it with the same words. He does not say what verdict he deserves. He says only whose verdict is best.",
+            "bn": "ওয়া হুওয়া খাইরুল হাকিমীন: আর তিনিই সর্বোত্তম বিচারক। তাবারীর ব্যাখ্যা: যারা বিচার করেছে তাদের মধ্যে সর্বোত্তম, আর মানুষের মধ্যে যারা মীমাংসা করেছে তাদের মধ্যে সবচেয়ে ন্যায়পরায়ণ। একই কথায় শেষ হয়েছে ৭:৮৭ আর ১০:১০৯ আয়াত। দুই জায়গাতেই শ্রোতাকে বলা হয়েছে, আল্লাহ ফায়সালা করা পর্যন্ত ধৈর্য ধরো। এখানে বক্তাকে কেউ সে আদেশ দেয়নি। অপেক্ষাটা সে নিজেই কাঁধে তুলে নেয়, আর শেষ করে একই কথা দিয়ে। কী রায় তার পাওনা, সে তা বলে না। শুধু বলে, কার রায় সবচেয়ে ভালো।"
+          },
+          {
+            "en": "A general narration, not about this verse, also speaks of judging. Sunan Abu Dawud 4955 begins: \"Narrated Hani ibn Yazid: When Hani went with his people in a deputation to the Messenger of Allah (ﷺ), he heard them calling him by his kunyah (surname), AbulHakam. So the Messenger of Allah (ﷺ) called him and said: Allah is the judge (al-Hakam), and to Him judgment belongs. Why are you given the kunyah AbulHakam? He replied: When my people disagree about a matter, they come to me, and I decide between them, and both parties are satisfied with my decision.\"",
+            "bn": "একটি সাধারণ বর্ণনা এ আয়াত নিয়ে নয়, তবে বিচার-ফায়সালার কথাই বলে। সুনান আবূ দাঊদ ৪৯৫৫ শুরু হয় এভাবে: \"হানী (রাঃ) থেকে বর্ণিত, তিনি যখন নিজ কওমের সঙ্গে প্রতিনিধি হয়ে আল্লাহর রাসূল ﷺ-এর কাছে এলেন, তিনি শুনলেন, তারা তাঁকে আবুল হাকাম উপনামে ডাকছে। আল্লাহর রাসূল ﷺ তাঁকে ডেকে বললেন: নিশ্চয় আল্লাহই হাকাম, ফায়সালাও তাঁরই। তাহলে তোমাকে আবুল হাকাম ডাকা হয় কেন? তিনি বললেন: আমার কওম কোনো বিষয়ে মতভেদ করলে আমার কাছে আসে। আমি তাদের মধ্যে ফায়সালা করি, আর দুই পক্ষই খুশি থাকে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "It continues: \"He said: How good this is! What children have you? He replied: I have Shurayh, Muslim and Abdullah. He asked; Who is the oldest of them? I replied: Shurayh. He said: Then you are AbuShurayh.\" Abu Dawud gives it no grading, and no commentary read here attaches a hadith to 12:80. Set beside the verse, it shows that settling people's disputes well is praised, while the title of Judge is kept for Allah. The eldest has just spoken hard words to his brothers, and he leaves the last judgement where it belongs.",
+            "bn": "বর্ণনাটি এগোয় এভাবে: \"তিনি বললেন: কী চমৎকার! তোমার সন্তান কে কে? তিনি বললেন: আমার আছে শুরাইহ, মুসলিম ও আবদুল্লাহ। তিনি বললেন: তাদের মধ্যে বড় কে? আমি বললাম: শুরাইহ। তিনি বললেন: তাহলে তুমি আবূ শুরাইহ।\" (আমাদের অনুবাদ) আবূ দাঊদ এর কোনো মান উল্লেখ করেননি। এখানে পড়া কোনো তাফসীরও ১২:৮০ আয়াতের সঙ্গে হাদীস জোড়েনি। আয়াতের পাশে রাখলে দেখা যায়, মানুষের বিবাদ ভালোভাবে মেটানো প্রশংসার কাজ, কিন্তু বিচারকের উপাধিটা আল্লাহর জন্যই তোলা থাকে। বড় ভাই এইমাত্র ভাইদের শক্ত কথা শোনাল। তবে শেষ বিচারটা সে যাঁর, তাঁর হাতেই ছেড়ে দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Staying With Your Share",
+          "bn": "নিজের ভাগের দায়টুকু নিয়ে"
+        },
+        "p": [
+          {
+            "en": "The verse neither clears these brothers nor invites anyone to despise them. It describes particular men in one story, whose later admission the surah also records (12:97), and it licenses nothing against any living person or community. What it lets us hear is one of them saying aloud, among those who share the fault, what was done to Yusuf. Binyamin's detention was not his doing, and he could have rested on that. He reaches back instead to the older failure, and counts it.",
+            "bn": "আয়াতটি এই ভাইদের নির্দোষ বলে না, আবার কাউকে তাদের ঘৃণা করতেও ডাকে না। এখানে একটি কাহিনির নির্দিষ্ট কয়েকজন মানুষের কথা, যাদের পরের স্বীকারোক্তিও সূরাটি তুলে ধরে (১২:৯৭)। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আমরা যা শুনতে পাই তা হলো, দোষের ভাগীদারদের মাঝে বসেই তাদের একজন মুখ ফুটে বলছে ইউসুফের সঙ্গে কী হয়েছিল। বিনয়ামীনের আটকে পড়া তার কারণে ঘটেনি। এ কথা বলেই সে দায় সারতে পারত। তা না করে সে হাত বাড়ায় পুরোনো ত্রুটির দিকে, সেটাকেও হিসাবে ধরে।"
+          },
+          {
+            "en": "Most of us know some version of that road home: a promise we could not keep, and someone waiting at the other end. His words suggest an order. Remember what was promised. Name the older wrong that this one has reopened. Do the part that is still possible, and leave the verdict to Allah. He could not free Binyamin or undo the well. He could stay, send the account ahead of him (12:81), and wait for his father's word. Some days that is all the repair there is, and it is worth doing.",
+            "bn": "বাড়ি ফেরার এমন পথ আমাদের অনেকেরই চেনা। একটা কথা রাখা যায়নি, আর পথের ওপারে কেউ অপেক্ষা করছেন। বড় ভাইয়ের কথায় কাজের একটা ক্রম পাওয়া যায়। কী কথা দিয়েছিলাম, তা মনে করা। এই ব্যর্থতা যে পুরোনো অন্যায়কে আবার জাগিয়ে তুলল, তার নাম নেওয়া। যেটুকু এখনো করা যায় তা করা, আর রায় আল্লাহর হাতে ছেড়ে দেওয়া। বিনয়ামীনকে ছাড়ানো বা কুয়ার ঘটনা মুছে ফেলা তার সাধ্যে ছিল না। সে থেকে যেতে পারত, আগে খবরটা পাঠাতে পারত (১২:৮১), আর বাবার কথার অপেক্ষা করতে পারত। কোনো কোনো দিন শোধরানোর পথ বলতে এটুকুই থাকে। সেটুকুও করার মতো কাজ।"
+          }
+        ]
+      }
+    ]
+  },
   "12:81": {
     "sections": [
       {

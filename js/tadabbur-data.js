@@ -72883,6 +72883,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When others are pained by your good or glad at your hurt, answer with patience and taqwa, leave their scheming to Allah who surrounds it, and keep your own heart from enjoying anyone's fall.",
     "lessonBn": "আপনার ভালোতে কেউ কষ্ট পেলে বা আপনার কষ্টে কেউ খুশি হলে জবাব দিন সবর আর তাকওয়া দিয়ে। তাদের চক্রান্ত আল্লাহর হাতে ছেড়ে দিন, তিনি তা ঘিরে আছেন। আর কারও পতনে নিজের মনকে খুশি হতে দেবেন না।"
+  },
+  "12:80": {
+    "reflectionEn": "The last plea has failed. The brothers step away from everyone and speak in low voices, and the eldest reminds them: you gave your father a pledge by Allah, and before this you failed Yusuf. Then he says what he himself will do. He will not leave this land until his father permits him, or Allah decides for him. He cannot free the brother who is held, and he cannot undo the well. What he can do is refuse to walk home as if nothing were owed. I know that moment, when a new failure wakes an old one. Do I look for an excuse, or do I name what I promised, stay with my share of it, and leave the verdict to the best of judges?",
+    "reflectionBn": "শেষ অনুরোধটাও কাজে এল না। ভাইয়েরা সবার কাছ থেকে সরে গিয়ে নিচু গলায় পরামর্শে বসল। বড় ভাই তাদের মনে করিয়ে দিল: তোমরা আল্লাহর নামে বাবাকে অঙ্গীকার দিয়েছ, আর এর আগে ইউসুফের বেলায়ও দায়িত্বে ত্রুটি করেছ। তারপর বলল, সে নিজে কী করবে। বাবা অনুমতি না দিলে, কিংবা আল্লাহ তার জন্য ফায়সালা না করলে, সে এ দেশ ছাড়বে না। আটকে পড়া ভাইকে ছাড়ানোর সাধ্য তার নেই, কুয়ার ঘটনাও মুছে ফেলা যাবে না। তবে একটা কাজ সে পারে। কোনো দায় নেই, এমন ভাব করে বাড়ি ফিরতে সে রাজি নয়। এমন মুহূর্ত আমারও চেনা, যখন নতুন ব্যর্থতা পুরোনো একটাকে জাগিয়ে তোলে। তখন আমি কি অজুহাত খুঁজি? নাকি কী কথা দিয়েছিলাম তা মুখে আনি, নিজের ভাগের দায়টুকু নিয়ে দাঁড়িয়ে থাকি, আর রায় ছেড়ে দিই সর্বোত্তম বিচারকের হাতে?",
+    "pointsEn": [
+      "Which promise, made with Allah's name or in His sight, have I let slip, and who is still waiting on it?",
+      "When something goes wrong today, does it touch an older wrong that I have never spoken about aloud?",
+      "When my family or friends talk in private, do I help the talk turn towards what is right, or towards covering up?",
+      "Is there someone I avoid facing because I let them down, and what could I send ahead of me: the truth, an apology, a request for leave to come?",
+      "What part of this trouble is still in my hands, and what part must I leave for Allah to decide?"
+    ],
+    "pointsBn": [
+      "আল্লাহর নামে বা তাঁকে সাক্ষী রেখে দেওয়া কোন কথাটা আমি রাখিনি? কে এখনো সেটার অপেক্ষায় আছে?",
+      "আজ যখন কিছু বিগড়ে যায়, তা কি এমন কোনো পুরোনো অন্যায়ে গিয়ে লাগে, যার কথা আমি কখনো মুখ ফুটে বলিনি?",
+      "পরিবার বা বন্ধুরা যখন আড়ালে কথা বলে, আমি কি আলাপটাকে ন্যায়ের দিকে নিতে সাহায্য করি, নাকি দোষ ঢাকার দিকে?",
+      "এমন কেউ কি আছেন, যাঁকে নিরাশ করেছি বলে আমি তাঁর সামনে যাই না? নিজে যাওয়ার আগে তাঁর কাছে কী পাঠাতে পারি: সত্যটা, ক্ষমা চাওয়া, নাকি আসার অনুমতি চাওয়া?",
+      "এই সমস্যার কোন অংশ এখনো আমার হাতে, আর কোন অংশ আল্লাহর ফায়সালার জন্য ছেড়ে দিতে হবে?"
+    ],
+    "lessonEn": "When you cannot keep a promise, do not slip away from it: name what you owed, stay with the part you can still do, and leave the verdict to Allah, the best of judges.",
+    "lessonBn": "কথা রাখতে না পারলে চুপিচুপি সরে যাবেন না। কী দায় ছিল তা স্বীকার করুন, যেটুকু এখনো করা যায় সেটুকু নিয়ে থাকুন, আর রায় ছেড়ে দিন সর্বোত্তম বিচারক আল্লাহর হাতে।"
   }
 };
 
