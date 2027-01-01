@@ -4939,6 +4939,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "Room Given, and Its Reason",
+          "bn": "প্রশস্ততা, আর তার কারণ"
+        },
+        "p": [
+          {
+            "en": "You may put off whom you will of them, and take in to yourself whom you will; and if you seek any of those you had set aside, there is no blame on you. That is nearer to their eyes being cooled, and to their not grieving, and to their being pleased with what you have given them, all of them. And Allah knows what is in your hearts, and Allah is ever Knowing, Forbearing. The words address the Prophet ﷺ about his own household.",
+            "bn": "তুমি তাঁদের মধ্যে যাঁকে চাও পিছিয়ে দিতে পারো, যাঁকে চাও নিজের কাছে স্থান দিতে পারো। যাঁদের সরিয়ে রেখেছিলে, তাঁদের কাউকে আবার চাইলে তোমার কোনো দোষ নেই। এতে বেশি আশা করা যায় যে তাঁদের চোখ জুড়াবে, তাঁরা দুঃখ পাবেন না, আর তুমি যা দিয়েছ তাতে তাঁরা সবাই খুশি থাকবেন। তোমাদের অন্তরে কী আছে আল্লাহ জানেন। আল্লাহ সর্বজ্ঞ, সহনশীল। এখানে সম্বোধন নবী ﷺ-কে, আর বিষয়টি তাঁর নিজের ঘরের।"
+          },
+          {
+            "en": "As-Sa'di opens by saying that this too is Allah's widening for His Messenger, and His mercy to him. Verse 33:50 had listed who was lawful to him, and 33:52 will draw a limit; the reflections on those verses tell that part. This verse does something of its own. It grants a freedom and then gives the reason for it, and the reason is the contentment of the women in his house.",
+            "bn": "সা'দী শুরুতেই বলেন, এ-ও রাসূলের জন্য আল্লাহর দেওয়া প্রশস্ততা, তাঁর প্রতি আল্লাহর রহমত। কারা তাঁর জন্য হালাল, ৩৩:৫০ তা জানিয়েছে। ৩৩:৫২ এরপর একটা সীমা টানবে। সে কথা আছে ওই দুই আয়াতের আলোচনায়। এ আয়াতের কাজ আলাদা। আগে একটা স্বাধীনতা দেয়, তারপর নিজেই তার কারণ বলে। কারণটা হলো তাঁর ঘরের নারীদের মনের তৃপ্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Verbs, Several Readings",
+          "bn": "দুটি ক্রিয়া, কয়েকটি পাঠ"
+        },
+        "p": [
+          {
+            "en": "Turji means you put off, and tu'wi means you draw close and give a place. At-Tabari relays the first gloss from Ibn 'Abbas (RA), and al-Baghawi explains both words the same way. Al-Qurtubi adds that turji is recited with a hamza and without it, two forms with the same meaning. So the plain sense of the two words is clear. What the early readers differed over is whom they concern here, and what the putting off amounts to.",
+            "bn": "তুরজী মানে পিছিয়ে দেওয়া, আর তু'উই মানে কাছে টেনে জায়গা দেওয়া। প্রথম অর্থটি তাবারী আনেন ইবন আব্বাস (রাঃ) থেকে, আর বাগাভী দুটি শব্দই এভাবে বোঝান। কুরতুবী যোগ করেন, তুরজী শব্দটি হামযা দিয়েও পড়া হয়, হামযা ছাড়াও পড়া হয়। রূপ দুটি, অর্থ একই। কাজেই শব্দ দুটির সাধারণ অর্থ পরিষ্কার। প্রথম যুগের পাঠকদের মতভেদ অন্য জায়গায়: এখানে কথাটা কাদের নিয়ে, আর পিছিয়ে দেওয়া বলতে ঠিক কী বোঝায়।"
+          },
+          {
+            "en": "The first reading takes the verse to be about his wives and the sharing out of his days among them. Qatada says Allah left him free to do this without fixed turns, and Mujahid speaks of setting aside without divorce. Al-Baghawi calls this the best known view, al-Qurtubi calls it the soundest, and al-Muyassar follows it. A second reading, which at-Tabari also carries from Ibn 'Abbas (RA), hears in the two verbs letting go and keeping.",
+            "bn": "প্রথম পাঠে আয়াতটি তাঁর স্ত্রীদের নিয়ে, তাঁদের মধ্যে দিন ভাগ করা নিয়ে। কাতাদা বলেন, বাঁধা পালা ছাড়াই চলার স্বাধীনতা আল্লাহ তাঁকে দিয়েছেন। মুজাহিদ বলেন তালাক ছাড়া সরিয়ে রাখার কথা। বাগাভী একে সবচেয়ে প্রসিদ্ধ মত বলেন, কুরতুবী বলেন সবচেয়ে সহীহ, মুয়াসসারও এ পথেই যায়। দ্বিতীয় পাঠটিও তাবারী আনেন ইবন আব্বাস (রাঃ) থেকে। সে পাঠে ক্রিয়া দুটির অর্থ বিদায় দেওয়া আর রেখে দেওয়া।"
+          },
+          {
+            "en": "A third reading, from al-Hasan, looks outside the house: among the women of his community he could marry whom he wished, and not marry whom he wished. A fourth says the verse speaks of the women who offered themselves to him in marriage. Ash-Sha'bi held this, as-Sa'di says many commentators did, and it leans on a report from 'A'isha (RA) which the reflection on 33:50 gives. At-Tabari takes the words as covering both his wives and those women, since nothing in them singles out one group. Ibn Kathir calls that good and strong, because it brings the reports together. The question stays open here.",
+            "bn": "তৃতীয় পাঠ হাসানের, তা ঘরের বাইরের দিকে তাকায়: উম্মতের নারীদের মধ্যে যাঁকে চান বিয়ে করতে পারেন, যাঁকে চান না-ও করতে পারেন। চতুর্থ মতে আয়াতটি সেই নারীদের নিয়ে, যাঁরা নিজেদের তাঁর কাছে বিয়ের জন্য নিবেদন করেছিলেন। এটি শা'বীর মত, আর সা'দী বলেন অনেক মুফাসসিরই এ কথা বলেছেন। এর ভিত্তি আয়িশা (রাঃ)-এর একটি বর্ণনা, যা ৩৩:৫০ আয়াতের আলোচনায় আছে। তাবারীর মতে কথাটা স্ত্রীদের আর সেই নারীদের, সবার জন্যই, কারণ শব্দে কোনো এক দলকে আলাদা করা হয়নি। ইবন কাসীর এ মতকে ভালো ও মজবুত বলেন, এতে বর্ণনাগুলো একসঙ্গে মেলে। প্রশ্নটি এখানে খোলা রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drawn Close Again",
+          "bn": "আবার কাছে টেনে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-mani btaghayta mimman 'azalta: and whomever you seek of those you had set aside. Al-Qurtubi explains ibtaghayta as you sought, and 'azalta as you removed. Here too at-Tabari records two readings. In Qatada's, all of this concerns the wives he already had: a wife who was set aside may be drawn close again. In the other, from Ibn 'Abbas (RA), it concerns marrying from among the kinswomen named in 33:50 in the place of a wife who had died or been released.",
+            "bn": "ওয়া মানিবতাগাইতা মিম্মান আযালতা: আর যাঁদের তুমি সরিয়ে রেখেছিলে, তাঁদের কাউকে যদি চাও। কুরতুবীর ব্যাখ্যায় ইবতাগাইতা মানে তুমি চাইলে, আযালতা মানে তুমি সরিয়ে দিলে। এখানেও তাবারী দুটি পাঠ আনেন। কাতাদার পাঠে পুরো কথাটাই তাঁর তখনকার স্ত্রীদের নিয়ে: যাঁকে সরিয়ে রাখা হয়েছিল, তাঁকে আবার কাছে টানা যায়। ইবন আব্বাস (রাঃ)-এর পাঠে কথাটা অন্য: কোনো স্ত্রী ইন্তেকাল করলে বা তাঁকে বিদায় দেওয়া হলে তাঁর জায়গায় ৩৩:৫০ আয়াতে বলা আত্মীয়াদের কাউকে বিয়ে করা।"
+          },
+          {
+            "en": "At-Tabari prefers the first, and his proof is the very next clause. Their eyes being cooled, he argues, would make no sense if the words were about someone taking the place of a wife who was gone. Al-Qurtubi ties junah, blame, to the saying that a ship janahat when it leans over to the ground: there is no leaning against you with reproach.",
+            "bn": "তাবারী প্রথমটি বেছে নেন, আর তাঁর প্রমাণ ঠিক পরের কথাটি। তিনি বলেন, যিনি আর ঘরে নেই তাঁর জায়গায় অন্য কেউ এলে 'তাঁদের চোখ জুড়াবে' কথাটার কোনো মানে থাকে না। কুরতুবী থামেন লা জুনাহা, কোনো দোষ নেই, কথাটিতে। নৌকা মাটির দিকে হেলে পড়লে আরবিতে বলে জানাহাত। সেখান থেকেই তিনি অর্থ টানেন: তিরস্কার নিয়ে তোমার দিকে কোনো হেলে পড়া নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Free, Yet He Asked Leave",
+          "bn": "স্বাধীন, তবু অনুমতি চাইতেন"
+        },
+        "p": [
+          {
+            "en": "What did he do with this freedom? Qatada, straight after describing it, says that even so the Prophet of Allah ﷺ used to divide his days among them. Ibn Zayd says he went on being just between them until he met Allah. Az-Zuhri, in al-Qurtubi, says: we do not know that he put off any of his wives; he gave a place to them all. Al-Baghawi notes that not every early report agrees on this last point, and he leaves the difference standing.",
+            "bn": "এ স্বাধীনতা পেয়ে তিনি কী করলেন? কাতাদা স্বাধীনতার কথাটা বলেই জানান, আল্লাহর নবী ﷺ তবু তাঁদের মধ্যে দিন ভাগ করে চলতেন। ইবন যায়দ বলেন, আল্লাহর সঙ্গে সাক্ষাৎ পর্যন্ত তিনি তাঁদের মধ্যে ইনসাফ করে গেছেন। কুরতুবী যুহরীর কথা আনেন: তিনি তাঁর কোনো স্ত্রীকে পিছিয়ে দিয়েছেন বলে আমরা জানি না, বরং সবাইকেই কাছে জায়গা দিয়েছেন। বাগাভী জানান, এই শেষ কথাটিতে প্রথম যুগের সব বর্ণনা এক নয়। মতভেদটি তিনি মতভেদ হিসেবেই রেখে দেন।"
+          },
+          {
+            "en": "Al-Bukhari (4789) records from Mu'adha, who asks the question here, from 'A'isha (RA): \"The Messenger of Allah ﷺ used to ask leave on the day of a woman among us, after this verse was sent down: You may put off whom you will of them, and take in to yourself whom you will; and if you seek any of those you had set aside, there is no blame on you. I said to her: What did you use to say? She said: I used to say to him: If that is mine to decide, then I do not wish, Messenger of Allah, to prefer anyone over you.\" (our translation)",
+            "bn": "বুখারী (৪৭৮৯) মুআযার সূত্রে আয়িশা (রাঃ) থেকে বর্ণনা করেন, আর এতে প্রশ্নটি করছেন মুআযা: \"রাসূলুল্লাহ ﷺ আমাদের কারও দিন হলে অনুমতি চাইতেন, এ আয়াত নাযিল হওয়ার পর: তুমি তাঁদের মধ্যে যাঁকে চাও পিছিয়ে দিতে পারো, যাঁকে চাও নিজের কাছে স্থান দিতে পারো। যাঁদের সরিয়ে রেখেছিলে, তাঁদের কাউকে আবার চাইলে তোমার কোনো দোষ নেই। আমি তাঁকে বললাম, আপনি কী বলতেন? তিনি বললেন, আমি তাঁকে বলতাম, এ যদি আমার হাতে থাকে, তবে হে আল্লাহর রাসূল, আপনার উপর আমি কাউকে প্রাধান্য দিতে চাই না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The permission had already come, and he still asked. Ma'arif al-Qur'an places beside this his last illness, when moving from house to house had become hard: he sought the leave of all his wives before staying in 'A'isha's (RA) house, and al-Bukhari (198) records that they gave it. The same commentary says this was the habit of the prophets. When Allah eased a rule for them, they generally kept to the original rule, out of gratitude to Him.",
+            "bn": "অনুমতি এসে গেছে, তবু তিনি জিজ্ঞেস করছেন। মাআরিফুল কুরআন এর পাশে রাখে তাঁর শেষ অসুস্থতার কথা। এক ঘর থেকে আরেক ঘরে যাওয়া তখন কষ্টের হয়ে উঠেছিল। আয়িশা (রাঃ)-এর ঘরে থাকার আগে তিনি সব স্ত্রীর অনুমতি চাইলেন, আর বুখারীর বর্ণনায় (১৯৮) আছে, তাঁরা অনুমতি দিলেন। একই তাফসীর বলে, নবীদের অভ্যাসই ছিল এমন। আল্লাহ কোনো বিধান তাঁদের জন্য সহজ করে দিলেও তাঁরা সাধারণত মূল বিধানেই থাকতেন, আল্লাহর শোকর হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "That Their Eyes Be Cooled",
+          "bn": "যাতে তাঁদের চোখ জুড়ায়"
+        },
+        "p": [
+          {
+            "en": "Dhalika adna an taqarra a'yunuhunna: that is nearer to their eyes being cooled. How can lifting a duty toward them bring them comfort? The commentators answer in more than one way. Qatada looks at where the ruling came from. Once they knew that this had come from Allah, as an easing He gave, it was sweeter to their souls and made their grief less. At-Tabari says the same as he unfolds the clause: they would know that it came by Allah's pleasure and Allah's leave, and not from the Prophet ﷺ himself.",
+            "bn": "যালিকা আদনা আন তাকাররা আ'ইয়ুনুহুন্না: এতে তাঁদের চোখ জুড়ানোর আশা বেশি। তাঁদের প্রতি একটা দায়িত্ব তুলে নেওয়া হলো, তাতে তাঁরা সান্ত্বনা পাবেন কীভাবে? তাফসীরকারেরা এর উত্তর দিয়েছেন একাধিক পথে। কাতাদা দেখেন বিধানটা কোথা থেকে এল। তাঁরা যখন জানলেন এটি আল্লাহর কাছ থেকে আসা ছাড়, তখন তা তাঁদের মনে মধুর লাগল, দুঃখও কমল। বাক্যটি খুলে বলতে গিয়ে তাবারীও একই কথা বলেন: তাঁরা জানবেন, এটি এসেছে আল্লাহর সন্তুষ্টি আর আল্লাহর অনুমতিতে, নবী ﷺ-এর নিজের থেকে নয়।"
+          },
+          {
+            "en": "Ibn Kathir's answer looks at the giving. They knew that no blame would fall on the Prophet ﷺ whichever way he chose, and still he shared his days among them, by choice and not as something imposed. So they were glad of it, he writes, and recognised his kindness in treating them equally and justly. As-Sa'di puts it from their side: they knew that he had left no duty undone and had neglected no right that was owed.",
+            "bn": "ইবন কাসীর দেখেন দেওয়ার ধরনটা। তাঁরা জানতেন, নবী ﷺ যে পথই নিন, তাঁর কোনো দোষ হবে না। তবু তিনি তাঁদের মধ্যে দিন ভাগ করছেন নিজের ইচ্ছায়, চাপানো দায়িত্ব হিসেবে নয়। তাই তাঁরা খুশি হলেন, ইবন কাসীর লেখেন, আর সবার সঙ্গে সমান ও ইনসাফের আচরণে তাঁর অনুগ্রহটা চিনলেন। সা'দী কথাটা বলেন তাঁদের দিক থেকে: তাঁরা জানতেন, তিনি কোনো ওয়াজিব ছাড়েননি, কারও পাওনা হকে ত্রুটিও করেননি।"
+          },
+          {
+            "en": "Al-Qurtubi describes the working of the heart behind this. A person who knows that nothing is owed is content with what is given, even if it is little; a person who knows that a right is owed is not satisfied with whatever comes. He adds that the Prophet ﷺ, with all this freedom, was strict with himself about keeping them equal, so as to gladden their hearts. The remark explains this household under its own ruling; it never tells anyone to stop claiming a right that Allah has given them.",
+            "bn": "এর পেছনে মনের যে নিয়ম কাজ করে, কুরতুবী তা খুলে বলেন। যে জানে তার কিছু পাওনা নেই, সে যা পায় তাতেই খুশি, অল্প হলেও। আর যে জানে তার হক আছে, যা-ই হাতে আসুক তাতে তার মন ভরে না। তিনি আরও বলেন, এত স্বাধীনতা পেয়েও নবী ﷺ তাঁদের সমান রাখার ব্যাপারে নিজের উপর কড়া ছিলেন, যাতে তাঁদের মন খুশি থাকে। কথাটা এই ঘরকে তার নিজের বিধানের ভেতরে বোঝায়। আল্লাহ যাকে যে হক দিয়েছেন, তা দাবি করা ছেড়ে দিতে এ কথা কাউকে বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every One of Them",
+          "bn": "তাঁদের প্রত্যেকে"
+        },
+        "p": [
+          {
+            "en": "Three things are hoped for: that their eyes be cooled, that they not grieve, and that they be pleased. Then a last word is added, kulluhunna, all of them. It stands right beside what you have given them. At-Tabari says it belongs further back, with be pleased, so that the sense is: and that all of them be pleased. Al-Qurtubi passes on al-Farra's way of saying it, that each one of them be content.",
+            "bn": "আশা করা হচ্ছে তিনটি জিনিস: তাঁদের চোখ জুড়াক, তাঁরা দুঃখ না পান, তাঁরা খুশি থাকুন। এরপর যোগ হয় শেষ একটি শব্দ, কুল্লুহুন্না, তাঁরা সবাই। শব্দটা বসেছে 'তুমি তাঁদের যা দিয়েছ' কথাটির ঠিক পাশে। তাবারী বলেন, এর সম্পর্ক আরও আগের শব্দের সঙ্গে, 'খুশি থাকবেন'-এর সঙ্গে। অর্থ দাঁড়ায়: আর তাঁরা সবাই খুশি থাকবেন। কুরতুবী ফাররার ভাষায় কথাটা আনেন: তাঁদের প্রত্যেকে সন্তুষ্ট থাকবেন।"
+          },
+          {
+            "en": "The word is small and its reach is wide. The verse does not speak only of a household that is content on the whole. It counts each person in it, and wishes contentment for each. That is this article's own reflection, built on the grammar just described. It also shows how the Mothers of the Believers are spoken of here: as people whose gladness and grief Allah Himself takes into account.",
+            "bn": "শব্দটা ছোট, কিন্তু অনেক দূর যায়। ঘরটা মোটের উপর খুশি থাকুক, আয়াত শুধু এটুকু বলে না। ঘরের প্রত্যেককে আলাদা করে গোনে, প্রত্যেকের সন্তুষ্টি চায়। এ কথা এই লেখার নিজের ভাবনা, উপরে বলা ব্যাকরণের উপর দাঁড়ানো। মুমিনদের মায়েদের কথা এখানে কীভাবে বলা হচ্ছে, তা-ও এতে ধরা পড়ে। তাঁদের খুশি আর তাঁদের দুঃখ আল্লাহ নিজে হিসাবে রাখেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Before It Is Spoken",
+          "bn": "বলার আগেই যা জানা"
+        },
+        "p": [
+          {
+            "en": "Wallahu ya'lamu ma fi qulubikum: and Allah knows what is in your hearts. The your is plural now, so the address has opened out. At-Tabari and al-Muyassar take it of the hearts of men, which lean toward one more than another; at-Tabari says this is why the hardship was lifted from the Prophet ﷺ, as a favour and an honour to him. Al-Qurtubi calls it a general statement that takes in the believers too. Allah tells us He knows that leaning, he writes, and has been lenient about it, since no servant can turn his heart away from it.",
+            "bn": "ওয়াল্লাহু ইয়া'লামু মা ফী কুলূবিকুম: তোমাদের অন্তরে কী আছে আল্লাহ জানেন। এবার 'তোমাদের' বহুবচন, সম্বোধন আরও বড় হয়ে গেছে। তাবারী ও মুয়াসসার একে নেন পুরুষদের অন্তর নিয়ে, যা একজনের চেয়ে আরেকজনের দিকে বেশি ঝোঁকে। তাবারী বলেন, এ কারণেই নবী ﷺ-এর উপর থেকে অসুবিধা তুলে নেওয়া হয়েছে, তাঁর প্রতি অনুগ্রহ আর সম্মান হিসেবে। কুরতুবীর মতে কথাটা ব্যাপক, মুমিনরাও এর ভেতরে। তিনি লেখেন, এই ঝোঁক যে আল্লাহ জানেন তা তিনি আমাদের জানিয়ে দিলেন, আর এতে ছাড়ও দিলেন, কারণ কোনো বান্দা নিজের অন্তরকে তা থেকে ফেরাতে পারে না।"
+          },
+          {
+            "en": "Ibn Kathir and al-Qurtubi both recall here the prayer in which the Prophet ﷺ, after sharing his days justly, asked not to be blamed for what Allah controls and he does not. The reflection on 4:129 gives its wording, from Abu Dawud (2134), together with at-Tirmidhi's note (1140) that the form of the report which does not name 'A'isha (RA) is the more correct one.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই এখানে একটি দুআর কথা মনে করান। নবী ﷺ ইনসাফ করে দিন ভাগ করতেন, তারপর চাইতেন, যা আল্লাহর হাতে আর তাঁর নিজের হাতে নয়, তার জন্য যেন তাঁকে দোষ দেওয়া না হয়। দুআটির শব্দ আছে ৪:১২৯ আয়াতের আলোচনায়, আবু দাউদ (২১৩৪) থেকে। সঙ্গে আছে তিরমিযীর মন্তব্য (১১৪০): বর্ণনাটির যে রূপে আয়িশা (রাঃ)-এর নাম নেই, সেটিই বেশি সহীহ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, drawing on Ruh al-Ma'ani, hears the clause speaking to every reader as well. Rulings given to the Prophet ﷺ alone might stir a doubt in somebody's mind. So among them comes this reminder: guard against such thoughts, and be sure that these exceptions come from Allah's wisdom and that selfish desire has no place in them. What we think of the Messenger ﷺ and his household is also among the things Allah knows.",
+            "bn": "মাআরিফুল কুরআন রূহুল মাআনীর সূত্রে এ বাক্যে প্রত্যেক পাঠকের জন্যও কথা শোনে। শুধু নবী ﷺ-এর জন্য দেওয়া বিধান দেখে কারও মনে সন্দেহ জাগতে পারে। তাই এসব বিধানের মাঝখানেই মনে করানো হলো: এমন ভাবনা থেকে নিজেকে বাঁচাও। নিশ্চিত থাকো, এ ব্যতিক্রমগুলো আল্লাহর হিকমত থেকে এসেছে, এখানে নফসের চাওয়ার কোনো জায়গা নেই। রাসূল ﷺ ও তাঁর ঘর নিয়ে আমরা কী ভাবি, আল্লাহ তা-ও জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Husband May Borrow This",
+          "bn": "কোনো স্বামী এ অনুমতি পাননি"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly: the allowance was the Prophet's ﷺ alone. Ma'arif al-Qur'an says the rule is specific to him, and that any other Muslim husband who has several wives must give them equal nights and equal provision. Al-Qurtubi, commenting on this same verse, says that a man must be just between his wives, a day and a night for each, and calls it the view of scholars in general. The believers' own rules stand in 4:3 and 4:129.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার: এ অনুমতি ছিল কেবল নবী ﷺ-এর। মাআরিফুল কুরআন বলে, বিধানটি তাঁর জন্যই খাস। অন্য যে মুসলিম স্বামীর একাধিক স্ত্রী আছেন, তাঁকে রাত ও ভরণপোষণ সমান করে দিতে হবে। কুরতুবী এ আয়াতের আলোচনাতেই বলেন, স্ত্রীদের মধ্যে ইনসাফ করা পুরুষের কর্তব্য, প্রত্যেকের জন্য এক দিন ও এক রাত। তিনি একে সাধারণভাবে আলেমদের মত বলেন। মুমিনদের নিজেদের বিধান আছে ৪:৩ ও ৪:১২৯ আয়াতে।"
+          },
+          {
+            "en": "So the verse licenses nothing against any woman. It gives no man leave to neglect a wife, to keep her waiting, or to tell her that she should be happy with whatever she gets. Nor does it open the Prophet's ﷺ home to curiosity. It speaks of his wives with tenderness, and they are the Mothers of the Believers. A husband who wants to follow him here can follow the conduct: he was free to choose, and he was fair, and he asked.",
+            "bn": "তাই এ আয়াত কোনো নারীর বিরুদ্ধে কিছুরই অনুমতি দেয় না। স্ত্রীকে অবহেলা করা, তাঁকে অপেক্ষায় ঝুলিয়ে রাখা, বা 'যা পাচ্ছ তাতেই খুশি থাকো' বলা, কোনোটির ছাড়পত্র এখানে নেই। নবী ﷺ-এর ঘর নিয়ে কৌতূহল মেটানোর জায়গাও এটি নয়। আয়াতটি তাঁর স্ত্রীদের কথা বলে মমতা নিয়ে, আর তাঁরা মুমিনদের মা। কোনো স্বামী যদি এখানে তাঁকে অনুসরণ করতে চান, তবে অনুসরণের জিনিস হলো তাঁর আচরণ। বেছে নেওয়ার স্বাধীনতা তাঁর ছিল, তবু তিনি ইনসাফ করেছেন, অনুমতিও চেয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Knows, and He Forbears",
+          "bn": "তিনি জানেন, তবু সহনশীল"
+        },
+        "p": [
+          {
+            "en": "Wa-kana llahu 'aliman halima: and Allah is ever Knowing, Forbearing. Ibn Kathir explains the first name as knowing what is most hidden in the heart, and the second as forbearing and forgiving. At-Tabari says Allah does not hurry to punish those who sin, so that whoever will repent may repent. Knowledge alone could frighten us, since nothing in us is hidden from Him. Beside forbearance, it becomes a reason to turn back.",
+            "bn": "ওয়া কানাল্লাহু আলীমান হালীমা: আল্লাহ সর্বজ্ঞ, সহনশীল। ইবন কাসীর প্রথম নামটির অর্থ করেন, অন্তরের সবচেয়ে গোপন কথাও যিনি জানেন। দ্বিতীয়টির অর্থ, যিনি সহ্য করেন ও ক্ষমা করেন। তাবারী বলেন, আল্লাহ গুনাহগারকে শাস্তি দিতে তাড়া করেন না, যাতে যে তওবা করবে সে তওবা করতে পারে। শুধু জানার কথা হলে ভয় লাগত, কারণ আমাদের কিছুই তাঁর কাছে গোপন নয়। পাশে সহনশীলতা আছে বলে সেই জানাই হয়ে ওঠে তাঁর দিকে ফেরার কারণ।"
+          },
+          {
+            "en": "Most of us hold some small room to choose over other people: a parent over children, an older child over ageing parents, someone who sets the hours of others at work. The ruling in this verse is not ours, but the question it raises can be. Does anyone near me rest easier because of how I use what I have been given? Tonight I could ask one person's leave where I need not, and give one thing gladly that nobody was counting on.",
+            "bn": "অন্যদের ব্যাপারে বেছে নেওয়ার একটু সুযোগ আমাদের প্রায় সবার হাতে আছে। সন্তানের ব্যাপারে মা-বাবার, বুড়ো মা-বাবার ব্যাপারে বড় সন্তানের, কাজের জায়গায় যিনি অন্যদের সময় ঠিক করেন তাঁর। এ আয়াতের বিধান আমাদের নয়, কিন্তু প্রশ্নটা আমাদের হতে পারে। যে সুযোগ আমি পেয়েছি, তা যেভাবে কাজে লাগাই, তাতে কি কাছের কেউ একটু স্বস্তি পান? আজ রাতে একজনের অনুমতি চাইতে পারি, যেখানে না চাইলেও চলে। আর খুশিমনে এমন একটা কিছু দিতে পারি, যা কেউ আশা করে বসে ছিল না।"
+          }
+        ]
+      }
+    ]
+  },
   "33:52": {
     "sections": [
       {

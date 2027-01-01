@@ -72143,6 +72143,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Stay soft before the truth and gentle with people, blame no one for their birth, and remember that what you keep doing becomes the mark you are known by.",
     "lessonBn": "সত্যের সামনে নরম থাকুন, মানুষের সঙ্গে কোমল হোন, জন্মের জন্য কাউকে দোষ দেবেন না। মনে রাখুন, যা বারবার করেন, একদিন সেটাই হয়ে যায় আপনার পরিচয়।"
+  },
+  "33:51": {
+    "reflectionEn": "Allah gives His Messenger ﷺ room in his own home: he may put off and take in as he sees fit, and no blame falls on him. Then the verse says what this room is for. It is so that their eyes may be cooled, that they may not grieve, and that every one of them may be pleased. The freedom is his, and its stated purpose is the peace of the women in his house. This allowance was his alone; no husband may borrow it. What we can carry home is the purpose. Where I have been given room to choose, does anyone rest easier because of how I choose? And Allah knows what is in my heart while I choose.",
+    "reflectionBn": "আল্লাহ তাঁর রাসূল ﷺ-কে নিজের ঘরের ব্যাপারে প্রশস্ততা দিলেন। তিনি যেমন ভালো মনে করেন তেমন পিছিয়ে দিতে পারেন, কাছে টেনে নিতে পারেন, তাতে তাঁর কোনো দোষ নেই। তারপর আয়াত নিজেই বলে দেয়, এ প্রশস্ততা কীসের জন্য। যাতে তাঁদের চোখ জুড়ায়, তাঁরা দুঃখ না পান, আর তাঁদের প্রত্যেকে খুশি থাকেন। স্বাধীনতা তাঁর, আর তার উদ্দেশ্য বলা হলো তাঁর ঘরের নারীদের মনের শান্তি। এ অনুমতি শুধু তাঁর, কোনো স্বামী তা ধার নিতে পারেন না। আমরা ঘরে নিয়ে যেতে পারি উদ্দেশ্যটুকু। যেখানে বেছে নেওয়ার সুযোগ আমার হাতে, সেখানে আমার সিদ্ধান্তে কি কারও মন একটু হালকা হয়? আমি যখন বেছে নিই, তখন আমার অন্তরে কী আছে, আল্লাহ তা জানেন।",
+    "pointsEn": [
+      "Where do I have the freedom to decide for others, and is their peace anywhere in my reasons?",
+      "Is there something I do for my family only because I must, which I could begin to do gladly?",
+      "When did I last ask someone's leave, although I could have simply gone ahead?",
+      "What gift do I keep measuring against what I think I was owed, instead of thanking Allah for it?",
+      "What is in my heart about someone close to me that only Allah knows, and how will I keep it from making me unfair?"
+    ],
+    "pointsBn": [
+      "কোথায় অন্যদের হয়ে সিদ্ধান্ত নেওয়ার সুযোগ আমার হাতে? আমার ভাবনায় তাঁদের মনের শান্তির কোনো জায়গা আছে কি?",
+      "পরিবারের জন্য এমন কী করি, যা শুধু করতে হয় বলেই করি? তা কি এবার খুশিমনে করা শুরু করতে পারি?",
+      "নিজে থেকেই এগিয়ে যেতে পারতাম, তবু কারও অনুমতি চেয়েছি, এমনটা শেষ কবে করেছি?",
+      "কোন পাওয়াকে আমি বারবার নিজের পাওনার হিসাবে মাপি, অথচ তার জন্য আল্লাহর শোকর করি না?",
+      "কাছের কোনো মানুষকে নিয়ে আমার মনে এমন কী আছে, যা শুধু আল্লাহ জানেন? তা যেন আমাকে বেইনসাফ না করে, সে জন্য আমি কী করব?"
+    ],
+    "lessonEn": "Where Allah has given you room to choose, use it so that the people near you rest easier, and keep your heart honest, because He knows what is in it.",
+    "lessonBn": "আল্লাহ যেখানে আপনাকে বেছে নেওয়ার সুযোগ দিয়েছেন, সেখানে এমনভাবে বেছে নিন যাতে কাছের মানুষেরা স্বস্তি পান। মনটাকে সৎ রাখুন, কারণ তাতে কী আছে আল্লাহ জানেন।"
   }
 };
 
