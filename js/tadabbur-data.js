@@ -73743,6 +73743,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take today's need to Allah first and in your own words, for everyone in the heavens and the earth asks of Him, and no day passes without His care.",
     "lessonBn": "আজকের প্রয়োজনটা সবার আগে আল্লাহর কাছে নিজের ভাষায় বলুন। আসমান ও জমিনের সবাই তাঁরই কাছে চায়, আর তাঁর যত্ন ছাড়া একটা দিনও কাটে না।"
+  },
+  "9:92": {
+    "reflectionEn": "They had not come to be excused. They had come to be taken along, and the answer was that there was nothing to carry them on. They turned back, and the tears came, not for something they had lost but for something they could not give. Nobody asked them to cry, and nobody would have blamed them for walking home relieved. Allah told their grief in His Book and put them among those who carry no blame. I think of the good I cannot reach just now, because of money, or health, or someone who needs me at home. Did I ask before I decided it was impossible? And when the answer was no, did something in me ache, or did I feel quietly let off?",
+    "reflectionBn": "তাঁরা ছুটি চাইতে আসেননি। এসেছিলেন সঙ্গে যাওয়ার জন্য। জবাব এলো, তাঁদের বহন করার মতো কিছুই নেই। তাঁরা ফিরে চললেন, আর চোখ ভরে পানি নামল। কিছু হারিয়েছেন বলে নয়, কিছু দিতে পারলেন না বলে। কেউ তাঁদের কাঁদতে বলেনি। হাঁফ ছেড়ে বাড়ি ফিরলেও কেউ দোষ দিত না। আল্লাহ তাঁদের সেই দুঃখের কথা নিজের কিতাবে বলেছেন, আর তাঁদের রেখেছেন দোষমুক্তদের দলে। আমি ভাবি সেই ভালো কাজগুলোর কথা, যা এখন আমার নাগালের বাইরে। কখনো টাকার অভাবে, কখনো শরীরের কারণে, কখনো ঘরে কারও আমাকে দরকার বলে। অসম্ভব ধরে নেওয়ার আগে আমি কি একবার চেয়ে দেখেছি? আর জবাব যখন 'না' হলো, ভেতরে কি কোথাও লাগল, নাকি চুপচাপ হালকা বোধ করলাম?",
+    "pointsEn": [
+      "Which good deed have I written off as impossible without ever asking anyone for help with it?",
+      "When a duty or a chance to give passed me by, was my first feeling grief or relief?",
+      "What small part of the good I long for is still within my reach this week?",
+      "When I have to tell someone that I have nothing to give, do I say it in a way that honours what they came for?",
+      "Whom do I know who wants to do good and lacks only the means, and could I be the one who carries them?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটাকে আমি অসম্ভব বলে বাদ দিয়ে রেখেছি, অথচ কারও কাছে একবার সাহায্যও চাইনি?",
+      "কোনো দায়িত্ব বা দান করার সুযোগ হাতছাড়া হলে আমার প্রথম অনুভূতি কী ছিল, দুঃখ না স্বস্তি?",
+      "যে ভালো কাজটার জন্য মন টানে, তার কোন ছোট্ট অংশ এ সপ্তাহেও আমার সাধ্যের মধ্যে আছে?",
+      "দেওয়ার মতো কিছু নেই, এ কথা কাউকে বলতে হলে আমি কি এমনভাবে বলি, যাতে তার চাওয়াটার সম্মান থাকে?",
+      "আমার চেনা কে আছে, যে ভালো কাজ করতে চায়, আটকে আছে শুধু সামর্থ্যের অভাবে? তাকে এগিয়ে দেওয়ার মানুষটা কি আমি হতে পারি?"
+    ],
+    "lessonEn": "Ask for your share in a good deed, grieve if it is beyond your means, and then do what is still in reach. Allah sees the longing that had nothing to spend.",
+    "lessonBn": "ভালো কাজে নিজের ভাগটা চেয়ে নিন, সামর্থ্যে না কুলালে দুঃখ করুন, তারপর যতটুকু নাগালে আছে ততটুকু করুন। যে আকাঙ্ক্ষার হাতে খরচ করার কিছু ছিল না, আল্লাহ তা-ও দেখেন।"
   }
 };
 

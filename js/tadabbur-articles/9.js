@@ -9587,6 +9587,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:92": {
+    "sections": [
+      {
+        "h": {
+          "en": "Cleared by a Second Nor",
+          "bn": "আরেকটি 'না' দিয়ে দোষমুক্ত"
+        },
+        "p": [
+          {
+            "en": "Wa la 'ala alladhina: nor upon those. The verse opens in the middle of a sentence that 9:91 began. There the weak, the sick and those with nothing to spend were cleared, and the doers of good were told that no road of blame runs against them. Now one more group is added by a second nor. At-Tabari carries the earlier word forward: there is no way, either, against those who came to you. Al-Baghawi says the same: none against the first ones, and none against these.",
+            "bn": "ওয়া লা আলাল্লাযীনা: আর তাদের উপরও নয়। ৯:৯১ আয়াতে যে কথা শুরু হয়েছিল, এ আয়াত তার মাঝখান থেকে এগোয়। সেখানে দুর্বল, পীড়িত আর যাদের খরচ করার কিছু নেই, তারা দোষমুক্ত হয়েছে। বলা হয়েছে, সৎকর্মশীলদের বিরুদ্ধে অভিযোগের কোনো পথ নেই। এবার আরেকটি 'না' দিয়ে যোগ হলো আরও একটি দল। তাবারী আগের শব্দটাই এখানে টেনে আনেন: যারা তোমার কাছে এসেছিল, তাদের বিরুদ্ধেও কোনো পথ নেই। বাগাভীর কথাও তাই: আগের লোকদের বিরুদ্ধে নেই, এদের বিরুদ্ধেও নেই।"
+          },
+          {
+            "en": "Why name them apart, when people with nothing to spend were already on the list? Ma'arif al-Qur'an, commenting on both verses together, answers by describing two kinds of excuse. Some people were blind, sick or disabled, and their excuse was plain to see. Others were ready to go, and eager, but had no animal to ride on a long road in great heat. The second kind could have been missed by anyone watching. So the verse does not describe a condition of the body. It describes a scene: a request, an answer, and a walk home.",
+            "bn": "যাদের খরচ করার কিছু নেই, তারা তো তালিকায় ছিলই। তাহলে এদের আলাদা করে বলা কেন? মাআরিফুল কুরআন দুটি আয়াতের আলোচনা একসঙ্গে করে, আর সেখানে দুই ধরনের ওজরের কথা আসে। কেউ ছিলেন দৃষ্টিহীন, অসুস্থ বা প্রতিবন্ধী, তাঁদের ওজর চোখেই দেখা যায়। আবার কেউ ছিলেন যাওয়ার জন্য তৈরি, উৎসুক, কিন্তু প্রচণ্ড গরমে লম্বা পথ পাড়ি দেওয়ার বাহন তাঁদের ছিল না। এই দ্বিতীয় ওজরটা বাইরে থেকে চোখ এড়িয়ে যেতে পারত। তাই আয়াতটি শরীরের কোনো অবস্থার কথা বলে না। বলে একটি দৃশ্যের কথা: একটা চাওয়া, একটা জবাব, আর বাড়ি ফেরার পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Asked to Ride",
+          "bn": "কিসে চড়ে যেতে চেয়েছিলেন"
+        },
+        "p": [
+          {
+            "en": "Li-tahmilahum: so that you would carry them. At-Tabari explains that they were asking for al-humlan, mounts, to reach the campaign with the Prophet ﷺ. Al-Baghawi notes that the commentators differed over the request. Ibn 'Abbas said they asked to be put on riding animals. Others, whom he does not name, said they asked for leather boots and stitched sandals, so that they could campaign with him. Al-Qurtubi has the same request for footwear from al-Qushayri. He gives both views and does not choose between them.",
+            "bn": "লিতাহমিলাহুম: যাতে তুমি তাদের বহন করে নাও। তাবারী বোঝান, তাঁরা চাইছিলেন হুমলান, অর্থাৎ বাহন, যাতে নবী ﷺ-এর সঙ্গে অভিযানে পৌঁছাতে পারেন। বাগাভী জানান, চাওয়াটা ঠিক কী ছিল তা নিয়ে মতভেদ আছে। ইবন আব্বাস (রাঃ) বলেছেন, তাঁরা চেয়েছিলেন সওয়ারির পশু। আরেক দলের মতে, যাদের নাম তিনি দেননি, তাঁরা চেয়েছিলেন চামড়ার মোজা আর সেলাই করা জুতা, যাতে তাঁর সঙ্গে অভিযানে যেতে পারেন। জুতা চাওয়ার কথাটি কুরতুবীও আনেন কুশাইরীর সূত্রে। তিনি দুটি মতই দেন, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "Either way the need was real. After Ibn 'Abbas's view al-Qurtubi adds a practical detail: because the road was so long, a man needed two camels, one to ride and one to carry his water and provisions. If the other report is right, these men had brought their request down to almost nothing, something to put on their feet. Both reports describe people who came with a particular thing to ask for.",
+            "bn": "যে মতই নিন, প্রয়োজনটা ছিল সত্যি। ইবন আব্বাস (রাঃ)-এর মতের পরে কুরতুবী একটা বাস্তব কথা জুড়ে দেন: পথ এত লম্বা ছিল যে একজন মানুষের দুটো উট লাগত, একটা চড়ার জন্য, আরেকটা পানি আর রসদ বইবার জন্য। আর অন্য বর্ণনাটি ঠিক হলে তাঁরা চাওয়াটা নামিয়ে এনেছিলেন প্রায় শূন্যে, শুধু পায়ে দেওয়ার মতো কিছু। দুই বর্ণনাতেই এমন মানুষের দেখা মেলে, যাঁরা নির্দিষ্ট একটা জিনিস চাইতে এসেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "I Find Nothing to Carry You",
+          "bn": "বহন করার মতো কিছু পাচ্ছি না"
+        },
+        "p": [
+          {
+            "en": "Qulta la ajidu ma ahmilukum 'alayhi: you said, I find nothing to carry you on. As-Sa'di adds one word about how it was said: mu'tadhiran, offering them an excuse. In the surrounding verses it is people who bring excuses to the Prophet ﷺ; here, as as-Sa'di reads it, he is the one who explains himself to them. The verb matters too. He says la ajidu, I do not find, and the verse ends with alla yajidu, that they do not find. That echo is our own observation, not a commentator's: one lack was felt on both sides.",
+            "bn": "কুলতা লা আজিদু মা আহমিলুকুম আলাইহি: তুমি বলেছিলে, তোমাদের বহন করার মতো কিছু আমি পাচ্ছি না। কথাটা কীভাবে বলা হয়েছিল, সা'দী তা এক শব্দে জানান: মু'তাযিরান, ওজর জানিয়ে। আশপাশের আয়াতে মানুষ ওজর নিয়ে আসে নবী ﷺ-এর কাছে। আর এখানে, সা'দীর পাঠ অনুযায়ী, তিনিই তাঁদের কাছে নিজের অপারগতার কথা জানাচ্ছেন। ক্রিয়াটাও খেয়াল করার মতো। তিনি বলেন লা আজিদু, আমি পাচ্ছি না। আর আয়াত শেষ হয় আল্লা ইয়াজিদূ দিয়ে, তারা পাচ্ছে না। এই মিলটা আমাদের চোখে পড়া, কোনো তাফসীরকারের কথা নয়: একই অভাব দুই পক্ষই টের পাচ্ছিল।"
+          },
+          {
+            "en": "Al-Qurtubi also relays from al-Hasan that the verse came down about Abu Musa and his companions, and points to the sound hadith about them. In al-Bukhari's version (4415) Abu Musa (RA) is sent by his companions, before Tabuk, to ask for mounts. He is told no, and goes back grieved. A short while later Bilal (RA) calls him, and he is handed six camels that had just been bought from Sa'd. In another version (3133) the Prophet ﷺ tells them that it was Allah, not he, who had given them their mounts. Neither text mentions this verse.",
+            "bn": "কুরতুবী হাসানের সূত্রে আরও জানান, আয়াতটি নাযিল হয়েছে আবু মূসা (রাঃ) ও তাঁর সঙ্গীদের ব্যাপারে। তাঁদের নিয়ে যে সহীহ হাদীস আছে, সেটির দিকেও তিনি ইশারা করেন। বুখারীর এক বর্ণনায় (৪৪১৫) তাবূকের আগে সঙ্গীরা আবু মূসা (রাঃ)-কে পাঠান বাহন চাইতে। জবাব আসে 'না', তিনি দুঃখ নিয়ে ফিরে যান। একটু পরেই বিলাল (রাঃ) তাঁকে ডাকেন, আর তাঁর হাতে তুলে দেওয়া হয় ছয়টি উট, যা তখনই সা'দের কাছ থেকে কেনা হয়েছিল। আরেক বর্ণনায় (৩১৩৩) নবী ﷺ তাঁদের জানান, বাহন তিনি দেননি, দিয়েছেন আল্লাহ। দুই বর্ণনার কোনোটিতেই এ আয়াতের উল্লেখ নেই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an tells a similar ending for the weepers themselves: six camels arrived and were given to some of them, and 'Uthman (RA) arranged mounts for three more. It takes the first part from Mazhari and gives no grading for either, so it stays a report. The verse itself does not say what happened next. It stops at the tears. Whether or not a camel came later, they were already clear of blame at the moment when they had nothing and were walking away.",
+            "bn": "যাঁরা কেঁদেছিলেন, তাঁদের ব্যাপারেও মাআরিফুল কুরআন কাছাকাছি একটা পরিণতির কথা বলে: ছয়টি উট এসে পৌঁছায়, সেগুলো তাঁদের কয়েকজনকে দেওয়া হয়, আর উসমান (রাঃ) আরও তিনজনের বাহনের ব্যবস্থা করেন। প্রথম অংশটি মাযহারী থেকে নেওয়া। কোনো অংশেরই মান বলা হয়নি, তাই এটি বর্ণনা হিসেবেই থাকল। এরপর কী হয়েছিল, আয়াত নিজে তা বলে না। আয়াত থেমে যায় চোখের পানিতে। পরে উট আসুক বা না আসুক, যে মুহূর্তে তাঁদের হাতে কিছুই ছিল না আর তাঁরা ফিরে যাচ্ছিলেন, তখনই তাঁরা দোষমুক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eyes That Overflowed",
+          "bn": "উপচে পড়া চোখ"
+        },
+        "p": [
+          {
+            "en": "Tawallaw wa a'yunuhum tafidu mina d-dam'i hazana: they turned away, their eyes overflowing with tears, out of grief. At-Tabari explains tawallaw simply: they turned their backs and left you. The same verb stands in 9:76, where people who had been given wealth were stingy with it and turned away, wa hum mu'ridun, while they were averse. Set the two side by side, a pairing of our own, and the clause after the verb makes all the difference. One group turned away with closed hands. This group turned away with full eyes.",
+            "bn": "তাওয়াল্লাও ওয়া আ'ইউনুহুম তাফীদু মিনাদ দাম'ই হাযানা: তারা ফিরে গেল, দুঃখে তাদের চোখ অশ্রুতে উপচে পড়ছিল। তাওয়াল্লাও শব্দের ব্যাখ্যা তাবারী দেন সহজভাবে: তোমার কাছ থেকে পিঠ ফিরিয়ে চলে গেল। একই ক্রিয়া আছে ৯:৭৬ আয়াতে। সেখানে কিছু লোক সম্পদ পেয়ে কৃপণতা করেছিল আর মুখ ফিরিয়ে নিয়েছিল, ওয়া হুম মু'রিদূন, বিমুখ হয়ে। দুটি আয়াত পাশাপাশি রাখুন, মেলানোটা আমাদের নিজেদের, দেখবেন ক্রিয়ার পরের অংশটুকুই সব বদলে দেয়। একদল ফিরেছিল মুঠো বন্ধ করে। আরেক দল ফিরল চোখ ভরা পানি নিয়ে।"
+          },
+          {
+            "en": "What exactly grieved them? At-Tabari stays close to the wording: they wept from grief that they could not find what to spend and what would carry them to strive in Allah's path. Al-Muyassar puts the sorrow a step further on: they wept in regret over the honour and reward of the jihad that had passed them by, because they found nothing to spend and nothing to carry them. At-Tabari places the grief on the empty hand, al-Muyassar on what the empty hand made them miss. The readings fit together.",
+            "bn": "ঠিক কী নিয়ে তাঁদের দুঃখ? তাবারী আয়াতের শব্দের কাছেই থাকেন: তাঁরা কাঁদছিলেন এই দুঃখে যে, খরচ করার মতো কিছু পাচ্ছেন না, আল্লাহর পথে জিহাদে যাওয়ার বাহনও জুটছে না। মুয়াসসার দুঃখটাকে আরেক ধাপ সামনে রাখে: জিহাদের যে সম্মান আর সওয়াব হাতছাড়া হলো, তার আফসোসে তাঁরা কেঁদেছেন, কারণ খরচ করার বা চড়ে যাওয়ার কিছুই তাঁরা পাননি। তাবারীর ব্যাখ্যায় দুঃখ খালি হাতের জন্য, মুয়াসসারে খালি হাতের কারণে যা হারাল তার জন্য। ব্যাখ্যাগুলো একসঙ্গেই খাটে।"
+          },
+          {
+            "en": "The Qur'an uses this same picture of overflowing eyes in 5:83, for people who heard what was sent down to the Messenger and wept because of the truth they recognised. There the tears come from having received something; here they come from having nothing to give. And a few verses before this one, 9:81 describes men who stayed behind and were glad of it. The surah lets us see two groups who did not march, one rejoicing and one in tears, and it speaks of them in opposite ways.",
+            "bn": "চোখ উপচে পড়ার এই একই ছবি কুরআন এঁকেছে ৫:৮৩ আয়াতে। সেখানে কিছু মানুষ রসূলের উপর নাযিল হওয়া বাণী শুনে কেঁদেছিল, কারণ তারা সত্যকে চিনতে পেরেছিল। সেখানে অশ্রু আসে কিছু পেয়ে, এখানে আসে কিছু দিতে না পেরে। আবার এ আয়াতের কয়েক আয়াত আগে, ৯:৮১ আয়াতে, আছে এমন লোকদের কথা, যারা পেছনে থেকে গিয়ে খুশি হয়েছিল। অভিযানে যায়নি এমন দুই দলকে সূরাটি আমাদের দেখায়। একদল আনন্দ করছে, আরেক দলের চোখে পানি। আর দুই দলের কথা সে বলে একেবারে উল্টো সুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Weepers, Several Lists",
+          "bn": "সাতজন ক্রন্দনকারী, কয়েকটি তালিকা"
+        },
+        "p": [
+          {
+            "en": "Who were they? The reports do not agree. Mujahid, in at-Tabari and Ibn Kathir, says they were Banu Muqarrin of the tribe of Muzaynah. Al-Qurtubi says most commentators hold this, and describes them as seven brothers who all kept the Prophet's ﷺ company. Others said the verse came down about 'Irbad ibn Sariyah (RA), and at-Tabari records two men who visited him and described him that way. Al-Qurtubi also lists 'A'idh ibn 'Amr (RA), and, from al-Hasan and Bakr ibn 'Abdullah, 'Abdullah ibn Mughaffal (RA).",
+            "bn": "কারা ছিলেন তাঁরা? বর্ণনাগুলো এক কথা বলে না। তাবারী ও ইবন কাসীরে মুজাহিদের কথা আছে: তাঁরা মুযায়না গোত্রের বনু মুকাররিন। কুরতুবী বলেন, বেশির ভাগ তাফসীরকার এ মতেই আছেন। তাঁর বর্ণনায় এঁরা ছিলেন সাতজন ভাই, সবাই নবী ﷺ-এর সাহচর্য পেয়েছেন। অন্যরা বলেছেন, আয়াতটি নাযিল হয়েছে ইরবায ইবন সারিয়া (রাঃ)-এর ব্যাপারে। তাবারী এমন দুজনের বর্ণনা আনেন, যাঁরা তাঁর সঙ্গে দেখা করতে গিয়েছিলেন আর তাঁর এ পরিচয়ই দিয়েছেন। কুরতুবী আইয ইবন আমর (রাঃ)-এর নামও আনেন। আর হাসান ও বকর ইবন আবদুল্লাহর সূত্রে আনেন আবদুল্লাহ ইবন মুগাফফাল (রাঃ)-এর নাম।"
+          },
+          {
+            "en": "A third group of reports speaks of seven men from different clans, remembered as al-bakka'un, the weepers. At-Tabari has this from Muhammad ibn Ka'b and Ibn Ishaq; al-Baghawi and al-Qurtubi give it too. Even here the lists differ. Salim ibn 'Umayr (RA) is in each full list, while other places are filled by different names, and al-Qurtubi says openly that there is disagreement about them. None of these commentaries settles the matter. What every report shares is the scene itself, which the verse has already told us.",
+            "bn": "আরেক ধরনের বর্ণনায় আছে বিভিন্ন গোত্রের সাতজনের কথা, যাঁদের মানুষ মনে রেখেছে আল-বাক্কাঊন নামে, মানে যাঁরা খুব কেঁদেছিলেন। তাবারী এটি আনেন মুহাম্মাদ ইবন কা'ব ও ইবন ইসহাক থেকে। বাগাভী ও কুরতুবীও এ কথা বলেন। কিন্তু এখানেও তালিকা এক নয়। প্রতিটি পূর্ণ তালিকায় সালিম ইবন উমাইর (রাঃ) আছেন, অথচ অন্য জায়গাগুলোতে নাম বদলে যায়। কুরতুবী খোলাখুলিই বলেন, এ নিয়ে মতভেদ আছে। কোনো তাফসীরই এর চূড়ান্ত মীমাংসা করে না। সব বর্ণনায় যা এক, তা হলো দৃশ্যটা। আর সে দৃশ্য তো আয়াতই আমাদের দেখিয়েছে।"
+          },
+          {
+            "en": "One detail in Muhammad ibn Ka'b's list deserves a pause. Of a man from Banu Harithah, whom he names as 'Abd ar-Rahman ibn Yazid, he says: he is the one who gave his honour as charity, and Allah accepted it from him. The report explains no further, and it carries no grading here. Yet it sits well beside the verse. A man who could find nothing to spend is remembered for having given something that no one would think to count as wealth.",
+            "bn": "মুহাম্মাদ ইবন কা'বের তালিকার একটা কথায় একটু থামতে হয়। বনু হারিসার একজনের নাম তিনি বলেন আবদুর রহমান ইবন ইয়াযীদ। তাঁর সম্পর্কে বলেন: ইনিই সেই মানুষ, যিনি নিজের সম্মান সদকা করেছিলেন, আর আল্লাহ তা কবুল করেছেন। বর্ণনাটি এর বেশি কিছু খুলে বলে না, এখানে এর মানও বলা হয়নি। তবু আয়াতের পাশে কথাটা মানিয়ে যায়। যে মানুষ খরচ করার কিছুই খুঁজে পাননি, তাঁকে মানুষ মনে রেখেছে এমন কিছু দেওয়ার জন্য, যাকে সম্পদ বলে গোনার কথা কারও মাথায় আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Tears Can Prove",
+          "bn": "চোখের পানি কতটুকু প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi finds a lesson about evidence in these tears. The words their eyes overflowing, he says, support drawing conclusions from the signs of a person's state. Some signs give certain knowledge: pass a house where loud mourning has broken out, and you know that someone has died. Others leave room for doubt, like the tears of orphans at the doors of judges. He recalls the brothers of Yusuf (AS), who came to their father weeping while they were lying. Even so, he says, such signs are relied on in most cases.",
+            "bn": "এই অশ্রু থেকে কুরতুবী প্রমাণ নিয়ে একটা শিক্ষা বের করেন। তিনি বলেন, 'তাদের চোখ অশ্রুতে উপচে পড়ছিল' কথাটি থেকে বোঝা যায়, মানুষের অবস্থার আলামত দেখে সিদ্ধান্তে আসা চলে। কিছু আলামত নিশ্চিত জ্ঞান দেয়। যেমন কোনো বাড়ি থেকে জোরে মাতমের শব্দ এলে বোঝা যায়, কেউ মারা গেছে। আবার কিছু আলামতে সন্দেহের জায়গা থাকে, যেমন বিচারকের দরজায় এতিমের কান্না। তিনি মনে করিয়ে দেন ইউসুফ (আঃ)-এর ভাইদের কথা, যারা কাঁদতে কাঁদতে বাবার কাছে এসেছিল, অথচ মিথ্যা বলছিল। তারপরও, তাঁর কথায়, বেশির ভাগ ক্ষেত্রে এমন আলামতের উপর ভরসা করা হয়।"
+          },
+          {
+            "en": "The reflection on 12:16 looks at those brothers and at tears that are put on. The tears of 9:92 stand in another place. We do not have to judge them from outside, because Allah Himself reports them and names their cause: hazanan, out of grief, that they could not find what to spend. Most of the tears we meet come with no such witness. That is a reason to be gentle with someone who weeps before us, and slow to announce what is in their heart.",
+            "bn": "ওই ভাইদের কথা আর বানানো কান্নার কথা আছে ১২:১৬ আয়াতের আলোচনায়। ৯:৯২ আয়াতের অশ্রুর জায়গা আলাদা। বাইরে থেকে এর বিচার আমাদের করতে হয় না। আল্লাহ নিজেই এর খবর দিচ্ছেন, কারণটাও বলে দিচ্ছেন: হাযানান, দুঃখে, কারণ খরচ করার মতো কিছু তারা পাচ্ছে না। আমাদের সামনে যে কান্না আসে, তার বেশির ভাগের সঙ্গে এমন সাক্ষ্য থাকে না। তাই কেউ সামনে কাঁদলে তার সঙ্গে নরম হওয়া চাই, আর তার মনে কী আছে তা চট করে বলে ফেলা ঠিক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted With Those Who Went",
+          "bn": "যাঁরা গেলেন, তাঁদেরই সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the verse's largest conclusion. These men were unable, yet they were offering themselves, and their grief showed it. Once blame is lifted from them, he says, the matter returns to its basic rule: whoever intends good, and joins to that firm intention an effort in what he can do, and then is unable, is placed in the position of one who did it completely. He makes the same point at 4:95. Here the verse shows the effort: they came, and they asked.",
+            "bn": "আয়াতের সবচেয়ে বড় সিদ্ধান্তটি টানেন সা'দী। এই মানুষগুলো অক্ষম ছিলেন, তবু নিজেদের বিলিয়ে দিতে তৈরি ছিলেন, আর তাঁদের দুঃখেই তা ধরা পড়ে। তিনি বলেন, তাঁদের উপর থেকে দোষ সরে গেলে বিষয়টা ফিরে যায় মূল নিয়মে: যে ভালো কাজের নিয়ত করে, সেই পাকা নিয়তের সঙ্গে সাধ্যমতো চেষ্টাও করে, তারপর আর পেরে ওঠে না, সে পুরো কাজটা যে করেছে তার জায়গাতেই থাকে। ৪:৯৫ আয়াতেও তিনি একই কথা বলেন। আর এখানে চেষ্টাটা আয়াতেই দেখা যায়: তাঁরা এসেছিলেন, চেয়েছিলেন।"
+          },
+          {
+            "en": "Ibn Kathir brings narrations here about people left behind in Madinah who shared the marchers' reward. One, from al-Hasan through Ibn Abi Hatim, ends with this verse being recited; he names no Companion in it, and it is only mentioned here. Another is Jabir's (RA), which Ibn Kathir traces to Muslim and Ibn Majah. In Ibn Majah's wording (2765) the Messenger of Allah ﷺ said: \"in Al-Madinah there are men who, every time you crossed a valley or travelled a road, they shared with you in the reward. They were kept behind by (legitimate) excuses.\" Ibn Majah gives no grading.",
+            "bn": "মদীনায় থেকে যাওয়া যে মানুষেরা অভিযাত্রীদের সওয়াবে ভাগ পেয়েছেন, তাঁদের নিয়ে কয়েকটি বর্ণনা ইবন কাসীর এখানে আনেন। একটি ইবন আবী হাতিমের সূত্রে হাসান থেকে, যার শেষে এ আয়াত তিলাওয়াতের কথা আছে। তাতে কোনো সাহাবীর নাম নেই, তাই এখানে শুধু উল্লেখ করা হলো। আরেকটি জাবির (রাঃ)-এর, ইবন কাসীর যেটির সূত্র দেন মুসলিম ও ইবন মাজাহ থেকে। ইবন মাজাহর বর্ণনায় (২৭৬৫) রাসূলুল্লাহ ﷺ বলেছেন: \"মদীনায় এমন কিছু মানুষ আছে, তোমরা যে উপত্যকাই পার হয়েছ আর যে পথেই চলেছ, তারা সওয়াবে তোমাদের সঙ্গে শরিক হয়েছে। ওজর তাদের আটকে রেখেছিল\" (আমাদের অনুবাদ)। ইবন মাজাহ এর কোনো মান বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Good Out of Reach",
+          "bn": "ভালো কাজ যখন নাগালের বাইরে"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of particular people before one particular expedition. It is not a call to fight, and it licenses nothing against any living person or community. Nor does it make tears a test of faith, so that whoever does not cry is suspected. What it leaves for every reader is the value of a longing that has no means. Illness, poverty, or the care of a child or a parent can close the way to a good deed that someone truly wanted.",
+            "bn": "আয়াতটি নির্দিষ্ট একটি অভিযানের আগে নির্দিষ্ট কিছু মানুষের কথা বলে। এটি যুদ্ধের ডাক নয়, আর জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। চোখের পানিকে এটি ঈমানের পরীক্ষাও বানায় না যে, কেউ না কাঁদলেই তাকে সন্দেহ করা হবে। প্রত্যেক পাঠকের জন্য এখানে যা থাকে, তা হলো সামর্থ্যহীন আকাঙ্ক্ষার দাম। অসুখ, অভাব, কিংবা সন্তান বা মা-বাবার দেখাশোনা এমন ভালো কাজের পথ বন্ধ করে দিতে পারে, যা কেউ মন থেকেই চেয়েছিল।"
+          },
+          {
+            "en": "The scene leaves us something to carry home. They asked before they gave up, so the no they heard was a real no. And the grief the verse names is over the good itself: that they had nothing to spend. After that, something is usually still within reach: a small gift, a prayer for those who went, help for someone who can go. The reflection on 50:40 tells of poor people who complained that the rich had money to do more with, and who were taught words of remembrance that cost nothing.",
+            "bn": "এই দৃশ্য থেকে সঙ্গে নেওয়ার মতো কিছু আছে। হাল ছাড়ার আগে তাঁরা চেয়েছিলেন, তাই যে 'না' শুনলেন তা ছিল সত্যিকারের 'না'। আর আয়াত যে দুঃখের কথা বলে, তা ভালো কাজটা নিয়েই: খরচ করার মতো কিছু তাঁদের ছিল না। এরপরও সাধারণত কিছু একটা নাগালে থেকে যায়: ছোট্ট একটা দান, যাঁরা গেলেন তাঁদের জন্য দোয়া, যে যেতে পারে তাকে একটু সাহায্য। ৫০:৪০ আয়াতের আলোচনায় আছে এমন গরিব মানুষদের কথা, যাঁরা বলেছিলেন, সম্পদ থাকায় ধনীরা বেশি করতে পারে, আর তাঁদের শেখানো হয়েছিল এমন যিকির, যাতে কোনো খরচ নেই।"
+          },
+          {
+            "en": "There is a place in this verse for the other side too. Someone had to say, I have nothing to carry you on, and as-Sa'di heard an apology in it. If I must turn a person away from a good they came for, I can do it as someone who shares the loss. And if the means are mine, the next verse is waiting for me: 9:93 sends the blame to those who ask to be excused while they are rich.",
+            "bn": "আয়াতটিতে অন্য পক্ষের জন্যও জায়গা আছে। কাউকে তো বলতে হয়েছিল, তোমাদের বহন করার মতো কিছু পাচ্ছি না। সা'দী সে কথায় ওজর জানানোর সুর শুনেছেন। কেউ ভালো কাজের আশা নিয়ে এলে তাকে যদি ফিরিয়ে দিতেই হয়, আমি তা পারি এমনভাবে, যেন তার না-পাওয়াটা আমারও গায়ে লাগে। আর সামর্থ্য যদি আমারই থাকে, তবে পরের আয়াতটি আমার অপেক্ষায় আছে: ধনী হয়েও যারা ছাড় চায়, ৯:৯৩ অভিযোগের পথ ঘুরিয়ে দেয় তাদের দিকে।"
+          }
+        ]
+      }
+    ]
+  },
   "9:93": {
     "sections": [
       {
