@@ -78761,6 +78761,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Love for the Qur'an does not need hurry: let its words reach you first, and trust Allah with what is His to keep.",
     "lessonBn": "কুরআনকে ভালোবাসতে তাড়াহুড়ো লাগে না: আগে শব্দগুলোকে আপনার কাছে পৌঁছাতে দিন, আর যা রক্ষা করার ভার আল্লাহর, তা তাঁর উপরেই ছেড়ে দিন।"
+  },
+  "3:66": {
+    "reflectionEn": "Here you are, the verse says, and holds up a mirror: you have argued about what you have some knowledge of, so why argue about what you have none of? It speaks to people who had a scripture and real learning. The fault it names is the next step, when the confidence of one subject is carried into another where no knowledge stands behind it. I know that step. I am good at one thing, so I sound sure about everything. Someone asks, and silence feels like losing. Then the verse ends by taking a weight off me: Allah knows, and you do not. Can I hear that as a relief, and say the plain words I keep avoiding, I do not know?",
+    "reflectionBn": "আয়াতটি বলছে, এই যে তোমরা! যেন সামনে একটা আয়না ধরা হলো। যে বিষয়ে তোমাদের কিছু জ্ঞান আছে তা নিয়ে তো তর্ক করেছ, কিন্তু যে বিষয়ে কোনো জ্ঞানই নেই, তা নিয়ে কেন? যাদের বলা হচ্ছে, তাদের হাতে কিতাব ছিল, সত্যিকারের বিদ্যাও ছিল। ভুলটা তার পরের ধাপে। এক বিষয়ের আত্মবিশ্বাস চলে যায় এমন আরেক বিষয়ে, যার পেছনে কোনো জ্ঞান নেই। এই ধাপটা আমার চেনা। একটা কাজ ভালো জানি বলে সব ব্যাপারেই নিশ্চিত গলায় কথা বলি। কেউ কিছু জিজ্ঞেস করলে চুপ থাকাটা হার মনে হয়। আয়াতের শেষ কথাটা আমার কাঁধ থেকে একটা বোঝা নামিয়ে দেয়: আল্লাহ জানেন, তোমরা জানো না। এ কথায় কি আমি স্বস্তি পাই? যে সহজ কথাটা এড়িয়ে চলি, 'আমি জানি না', সেটা কি মুখে আনতে পারি?",
+    "pointsEn": [
+      "Which subject do I speak about most confidently, and how much of it have I actually learned, seen or checked?",
+      "When did I last say 'I do not know' in front of people whose opinion matters to me?",
+      "What have I said about another faith that its own followers would not recognise?",
+      "Is there something I do know to be true, yet argue around because admitting it would cost me?",
+      "In which worry of mine would it help to repeat: Allah knows, and I do not?"
+    ],
+    "pointsBn": [
+      "কোন বিষয়ে আমি সবচেয়ে নিশ্চিত গলায় কথা বলি? তার কতটুকু আমি সত্যিই শিখেছি, দেখেছি বা যাচাই করেছি?",
+      "যাদের মতামত আমার কাছে দামি, তাদের সামনে শেষ কবে বলেছি, 'আমি জানি না'?",
+      "অন্য ধর্ম নিয়ে আমি এমন কী বলেছি, যা শুনলে সে ধর্মের মানুষেরা নিজেদের কথা বলে চিনতেই পারবে না?",
+      "এমন কিছু কি আছে, যা সত্য বলে জানি, অথচ মেনে নিলে ক্ষতি হবে ভেবে ঘুরিয়ে তর্ক করি?",
+      "আমার কোন দুশ্চিন্তায় বারবার এ কথা বললে মন হালকা হতো: আল্লাহ জানেন, আমি জানি না?"
+    ],
+    "lessonEn": "Speak about what you truly know, stop where your knowledge stops, and leave the rest with Allah, who knows while you do not.",
+    "lessonBn": "যা সত্যিই জানেন তা নিয়ে কথা বলুন, জ্ঞান যেখানে শেষ সেখানে থামুন, আর বাকিটা আল্লাহর উপর ছেড়ে দিন। তিনি জানেন, আমরা জানি না।"
   }
 };
 

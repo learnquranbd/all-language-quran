@@ -5883,6 +5883,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:66": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Same Words, Minus Knowledge",
+          "bn": "একই শব্দ, শুধু জ্ঞানটুকু নেই"
+        },
+        "p": [
+          {
+            "en": "Ha antum ha'ula'i hajajtum fima lakum bihi 'ilm: here you are, you who have argued about that of which you have knowledge. Fa-lima tuhajjuna fima laysa lakum bihi 'ilm: so why do you argue about that of which you have no knowledge? The two halves are built from the same material. The arguing comes twice, first as something already done and then as something still going on. Knowledge comes twice as well. What divides the halves is one small word, laysa, not.",
+            "bn": "হা আনতুম হাউলাই হাজাজতুম ফীমা লাকুম বিহী ইলম: এই যে তোমরা, যে বিষয়ে তোমাদের জ্ঞান আছে তা নিয়ে তো তর্ক করেছ। ফালিমা তুহাজ্জূনা ফীমা লাইসা লাকুম বিহী ইলম: তাহলে যে বিষয়ে তোমাদের কোনো জ্ঞান নেই, তা নিয়ে কেন তর্ক করছ? দুই অংশ প্রায় একই শব্দে গড়া। তর্কের কথা এসেছে দুবার, একবার যা হয়ে গেছে, আরেকবার যা এখনো চলছে। জ্ঞানের কথাও দুবার। দুই অংশকে আলাদা করেছে ছোট্ট একটি শব্দ: লাইসা, নেই।"
+          },
+          {
+            "en": "The verse before it, 3:65, answered the claim over Ibrahim (AS) with the order of events: the Torah and the Gospel came after him. This verse leaves the dates aside and asks about the right to speak at all. As-Sa'di counts it as a separate reply, and his word for the disputants is ajanib, outsiders: they were arguing over a matter to which they were strangers. The verdict on Ibrahim himself waits for 3:67. Before it comes, the listeners are asked to notice where their own knowledge ends.",
+            "bn": "আগের আয়াত ৩:৬৫ ইবরাহীম (আঃ)-কে নিয়ে দাবির জবাব দিয়েছে ঘটনার ক্রম দিয়ে: তাওরাত ও ইঞ্জিল এসেছে তাঁর পরে। এ আয়াত সময়ের হিসাব সরিয়ে রেখে জিজ্ঞেস করে, এ নিয়ে কথা বলার অধিকারটাই বা কোথা থেকে এল? সা'দী একে আলাদা একটি জবাব হিসেবে গোনেন। বিতর্ককারীদের জন্য তাঁর শব্দ 'আজানিব', অর্থাৎ বাইরের লোক: যে বিষয়ে তারা তর্ক করছে, সে বিষয়ে তারা অচেনা। ইবরাহীম সম্পর্কে রায় আসবে ৩:৬৭ আয়াতে। তার আগে শ্রোতাদের বলা হচ্ছে, নিজেদের জ্ঞান কোথায় শেষ, সেটা দেখে নাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking Ha Antum Apart",
+          "bn": "'হা আনতুম' শব্দটি খুলে দেখা"
+        },
+        "p": [
+          {
+            "en": "The opening catches the ear, and the commentators look at how it is made. Al-Qurtubi relays from Abu 'Amr ibn al-'Ala and al-Akhfash that ha antum was originally a'antum, and that the first hamza was turned into ha because the two letters are sisters; an-Nahhas calls this a good view. Al-Baghawi gives al-Akhfash's comparison: Arabs say both haraqtu and araqtu for pouring out water. The other view, which both commentators also record, is that ha is a word that calls for attention, set in front of antum, you.",
+            "bn": "শুরুটা কান টানে, তাই তাফসীরকারেরা দেখেন শব্দটা কীভাবে তৈরি। কুরতুবী আবু আমর ইবনুল আলা ও আখফাশ থেকে আনেন যে 'হা আনতুম' মূলে ছিল 'আআনতুম'। প্রথম হামযাটি হা হয়ে গেছে, কারণ হরফ দুটি পরস্পরের বোন। নাহহাস একে সুন্দর মত বলেছেন। বাগাভী আখফাশের দেওয়া তুলনাটাও আনেন: পানি ঢালার কথায় আরবরা 'হারাকতু' বলে, আবার 'আরাকতু'ও বলে। অন্য মতটিও দুজনেই উল্লেখ করেছেন: 'হা' মনোযোগ টানার শব্দ, বসেছে 'আনতুম' অর্থাৎ 'তোমরা'-র আগে।"
+          },
+          {
+            "en": "Ha'ula'i, these, is heard as an address too. Al-Baghawi and al-Qurtubi both explain it as ya ha'ula'i, O you people, and the Muyassar writes it out that way. Al-Qurtubi allows other ways of building the sentence as well. However it is parsed, the hearers are made to look at themselves before they are asked anything. The same ha antum opens 3:119, 4:109 and 47:38, and each of those is discussed in its own place.",
+            "bn": "'হাউলাই' মানে এরা, আর এটাকেও ডাক হিসেবে পড়া হয়। বাগাভী ও কুরতুবী দুজনেই এর ব্যাখ্যা করেন 'ইয়া হাউলাই', হে লোকেরা। মুয়াসসারও ঠিক সেভাবেই লেখে। কুরতুবী বাক্যটি অন্যভাবে গঠনের পথও খোলা রাখেন। যেভাবেই ধরা হোক, কিছু জিজ্ঞেস করার আগেই শ্রোতাদের নিজেদের দিকে তাকাতে হয়। একই 'হা আনতুম' দিয়ে শুরু হয়েছে ৩:১১৯, ৪:১০৯ ও ৪৭:৩৮। সেগুলোর আলোচনা যার যার জায়গায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Subject Did They Know?",
+          "bn": "কোন বিষয়টি তাদের জানা ছিল?"
+        },
+        "p": [
+          {
+            "en": "On the first half the commentators differ: what was it that they did have knowledge of? At-Tabari answers broadly. It is the matter of your religion, which you found in your books and which Allah's messengers brought to you, and whatever else you were given and hold to be established. As-Suddi, whom he quotes, is narrower: what was forbidden to them and what they were commanded. Ibn Kathir and the Muyassar also take it as their own religion, and as-Sa'di names the rulings of the Torah and the Gospel.",
+            "bn": "প্রথম অংশ নিয়ে তাফসীরকারদের মত এক নয়: কোন বিষয়ে তাদের জ্ঞান ছিল? তাবারীর উত্তরটা প্রশস্ত। তোমাদের দ্বীনের বিষয়, যা তোমরা নিজেদের কিতাবে পেয়েছ আর আল্লাহর রাসূলেরা যা তোমাদের কাছে এনেছেন। সঙ্গে আরও যা কিছু তোমাদের দেওয়া হয়েছে এবং যার সত্যতা তোমাদের কাছে প্রতিষ্ঠিত। তিনি সুদ্দীর যে কথা আনেন তা আরও নির্দিষ্ট: তাদের উপর যা হারাম করা হয়েছিল আর যার আদেশ তাদের দেওয়া হয়েছিল। ইবন কাসীর ও মুয়াসসারও একে তাদের নিজেদের দ্বীন বলেই ধরেন। সা'দী বলেন তাওরাত ও ইঞ্জিলের বিধানের কথা।"
+          },
+          {
+            "en": "Qatada, also quoted by at-Tabari, describes a way of knowing rather than a subject: what you witnessed, saw and beheld. He explains the second half by the opposite, what you did not witness, see or behold, and at-Tabari notes that ar-Rabi' said the same. Al-Baghawi puts first the matter of Musa and 'Isa (AS): you argued about them and claimed to be on their religion, when the Torah and the Gospel had been sent down to you. Ma'arif al-Qur'an, commenting on the whole passage, speaks simply of incomplete knowledge.",
+            "bn": "তাবারী কাতাদার কথাও আনেন। কাতাদা কোনো বিষয়ের নাম করেন না, বলেন জানার পথের কথা: যা তোমরা প্রত্যক্ষ করেছ, দেখেছ, চোখের সামনে পেয়েছ। দ্বিতীয় অংশে তার উল্টোটা: যা তোমরা প্রত্যক্ষ করোনি, দেখোনি, চোখের সামনে পাওনি। তাবারী জানান, রাবী'ও একই কথা বলেছেন। বাগাভী প্রথমে রাখেন মূসা ও ঈসা (আঃ)-এর বিষয়: তোমরা তাঁদের নিয়ে তর্ক করেছ, দাবি করেছ তোমরা তাঁদের দ্বীনের উপর আছ, আর তাওরাত ও ইঞ্জিল তো তোমাদের উপরই নাযিল হয়েছে। মাআরিফুল কুরআন পুরো অংশের আলোচনায় শুধু অসম্পূর্ণ জ্ঞানের কথা বলে।"
+          },
+          {
+            "en": "Al-Qurtubi's answer is different again: the matter of Muhammad ﷺ. They knew about him, he says, from the description of him that they found in their book, and they argued about him with falsehood. Al-Baghawi records this view second, introducing it with it is said, and at-Tabari does not mention it at this verse. All of these readings are left standing here. The recognition al-Qurtubi speaks of is the subject of 2:146.",
+            "bn": "কুরতুবীর উত্তর আবার আলাদা: বিষয়টি মুহাম্মাদ ﷺ। তিনি বলেন, নিজেদের কিতাবে তাঁর যে বর্ণনা তারা পেত, তা থেকে তাঁর কথা তারা জানত, তবু তাঁকে নিয়ে অন্যায়ভাবে তর্ক করেছে। বাগাভী এ মত রাখেন দ্বিতীয় স্থানে, 'বলা হয়' কথাটি জুড়ে। তাবারী এ আয়াতে এর উল্লেখ করেননি। এখানে সব মত যেমন আছে তেমনই রইল। কুরতুবী যে চেনার কথা বলেন, তা ২:১৪৬ আয়াতের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was the First Argument Better?",
+          "bn": "প্রথম তর্কটা কি তবে ভালো ছিল?"
+        },
+        "p": [
+          {
+            "en": "How the first half sounds depends on the reading. Ibn Kathir hears in it a subject they could more fittingly have kept to: had they argued over the knowledge in their hands, about the religions laid down for them until Muhammad ﷺ was sent, that would have been more suitable for them. As-Sa'di leaves that first argument unjudged. They disputed about the rulings of their two books, he says, whether they were mistaken or correct, but that gave them no case to argue about Ibrahim (AS).",
+            "bn": "কোন মত ধরা হচ্ছে, তার উপর প্রথম অংশের সুর বদলে যায়। ইবন কাসীর এতে এমন এক বিষয়ের কথা শোনেন, যেখানে থেমে থাকাই তাদের জন্য মানানসই ছিল। মুহাম্মাদ ﷺ প্রেরিত হওয়া পর্যন্ত তাদের জন্য যে দ্বীন নির্ধারিত ছিল, সে বিষয়ে নিজেদের হাতের জ্ঞান নিয়ে তর্ক করলে সেটাই তাদের পক্ষে বেশি শোভন হতো। সা'দী সেই প্রথম তর্কের কোনো রায় দেন না। তিনি বলেন, দুই কিতাবের বিধান নিয়ে তারা তর্ক করেছে, ভুল হোক বা ঠিক। কিন্তু তাতে ইবরাহীম (আঃ)-কে নিয়ে তর্ক করার কোনো ভিত্তি তাদের হাতে আসে না।"
+          },
+          {
+            "en": "On al-Qurtubi's reading the opening half is a reproach as well. There, knowledge was present and was argued against; in the second half knowledge was missing and the arguing went on without it. These are different ways for a dispute to go wrong. The former needs the honesty to admit what is known. The latter needs the restraint to stop where knowledge runs out. That pairing is a reflection on his reading, not something he says himself.",
+            "bn": "কুরতুবীর মত ধরলে প্রথম অংশটাও তিরস্কার। সেখানে জ্ঞান ছিল, তর্কটা হয়েছে সেই জ্ঞানেরই বিরুদ্ধে। দ্বিতীয় অংশে জ্ঞান ছিল না, তবু তর্ক থামেনি। বিতর্ক নষ্ট হওয়ার এগুলো আলাদা আলাদা পথ। আগেরটির জন্য চাই সততা, জানা কথাটা মেনে নেওয়ার। পরেরটির জন্য চাই সংযম, না জানলে থেমে যাওয়ার। এভাবে মিলিয়ে দেখাটা তাঁর মত নিয়ে আমাদের ভাবনা, তাঁর নিজের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Book, No Prophet, No Witness",
+          "bn": "কিতাবে নেই, নবীও বলেননি, চোখেও দেখেনি"
+        },
+        "p": [
+          {
+            "en": "On the second half the commentaries agree: what they had no knowledge of was the matter of Ibrahim (AS). Al-Qurtubi makes it exact, their claim that he was a Jew or a Christian. At-Tabari explains why it counted as unknown by going through the ways they might have known it. You did not find it in the books of Allah, your prophets did not bring it to you, and you did not witness it so as to know it.",
+            "bn": "দ্বিতীয় অংশে তাফসীরগুলো একমত: যে বিষয়ে তাদের জ্ঞান ছিল না, তা ইবরাহীম (আঃ)-এর বিষয়। কুরতুবী কথাটা নির্দিষ্ট করে দেন: তাদের এই দাবি যে তিনি ইয়াহূদী বা খ্রিস্টান ছিলেন। এটা কেন অজানা বলে গণ্য, তাবারী তা বোঝান জানার সম্ভাব্য পথগুলো একে একে দেখিয়ে। আল্লাহর কিতাবে তোমরা তা পাওনি, তোমাদের নবীরা তা তোমাদের কাছে আনেননি, আর তোমরা নিজেরাও তা দেখোনি যে জানবে।"
+          },
+          {
+            "en": "Al-Baghawi says it in one line: it is not in your book that he was a Jew or a Christian. A reader who remembers 2:140 may pause here, because at-Tabari says there that their books did tell them about Ibrahim and the prophets of his family, that they were upright and submitting to Allah, and that this was the testimony they concealed. Al-Baghawi's wording lets both verses stand. Their books could speak of Ibrahim and still give them no knowledge that he had been one of them. Joining them this way is our own reading; the details are at 2:140.",
+            "bn": "বাগাভী এক বাক্যে বলেন: তিনি ইয়াহূদী বা খ্রিস্টান ছিলেন, এ কথা তোমাদের কিতাবে নেই। যাঁর ২:১৪০ মনে আছে, তিনি এখানে একটু থামতে পারেন। সেখানে তাবারী বলেন, ইবরাহীম ও তাঁর বংশের নবীদের কথা তাদের কিতাবে ছিল: তাঁরা ছিলেন একনিষ্ঠ, আল্লাহর কাছে আত্মসমর্পিত। এই সাক্ষ্যই তারা গোপন করেছিল। বাগাভীর কথাটা মনে রাখলে দুই আয়াতই নিজের জায়গায় থাকে। কিতাবে ইবরাহীমের কথা থাকতে পারে, তবু তিনি তাদেরই একজন ছিলেন, এমন কোনো জ্ঞান তাতে মেলে না। দুটিকে এভাবে মিলিয়ে পড়া আমাদের; বিস্তারিত আছে ২:১৪০-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions About a Man's Camels",
+          "bn": "এক ব্যক্তির উট নিয়ে কয়েকটি প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a general point from the verse. It is evidence, he says, that a person without knowledge is to be kept from arguing, and that one who has not verified a thing is barred from it. He does not conclude that all argument is blameworthy. The command to argue has come for the one who knows and is certain, and he quotes 16:125, argue with them in a way that is best.",
+            "bn": "আয়াত থেকে কুরতুবী একটি সাধারণ কথা বের করেন। তিনি বলেন, যার জ্ঞান নেই তাকে তর্ক থেকে বিরত রাখার দলিল এখানে আছে, আর যে কোনো কিছু যাচাই করেনি, তার জন্যও তর্ক নিষেধ। তাই বলে সব তর্ককে তিনি মন্দ বলেন না। যে জানে এবং নিশ্চিত, তার জন্য তর্কের আদেশ এসেছে। প্রমাণ হিসেবে তিনি ১৬:১২৫ উদ্ধৃত করেন: তাদের সঙ্গে তর্ক করো সবচেয়ে সুন্দর পন্থায়।"
+          },
+          {
+            "en": "Then he brings an example of argument done well. Al-Bukhari records it from Abu Hurayrah (RA), at 5305, 6847 and 7314; the reflection on 82:6 gives the wording, so only the gist follows. A man was troubled because a black son had been born to him. The Prophet ﷺ asked about his camels: what colour they were, whether an odd-coloured one was among them, and where that had come from. The man himself answered that some line of descent had brought it out. The Prophet ﷺ replied that the same might be true of his son.",
+            "bn": "তারপর তিনি সুন্দর তর্কের একটি নমুনা আনেন। বুখারী ঘটনাটি আবু হুরায়রা (রাঃ) থেকে এনেছেন, ৫৩০৫, ৬৮৪৭ ও ৭৩১৪ নম্বরে। পুরো ভাষ্য আছে ৮২:৬-এর আলোচনায়, তাই এখানে শুধু সারকথা। নবজাতক ছেলের গায়ের রং কালো হওয়ায় এক ব্যক্তি অস্থির হয়ে পড়েছিল। নবী ﷺ তাকে জিজ্ঞেস করলেন তার উটের কথা: সেগুলোর রং কী, ভিন্ন রঙের কোনোটা আছে কি না, আর সেটা এল কোথা থেকে। লোকটি নিজেই জবাব দিল, হয়তো বংশের কোনো ধারা থেকে। নবী ﷺ বললেন, তার ছেলের বেলায়ও তা-ই হতে পারে।"
+          },
+          {
+            "en": "Al-Qurtubi calls this the true nature of argument, and the furthest point in making a proof clear. He brings it as an example, not as an account of the people this verse addressed, and the commentaries read here attach no other saying of the Prophet ﷺ to the verse. Set beside it, the exchange shows a direction. It begins from what the man knew well, his own herd, and leads him to what he did not know. Nobody is shamed. In the version numbered 7314, the man is not permitted to disown the child: suspicion was not allowed to pass for knowledge.",
+            "bn": "কুরতুবীর ভাষায় এটাই তর্কের আসল রূপ, আর প্রমাণ স্পষ্ট করার শেষ সীমা। তিনি একে এনেছেন নমুনা হিসেবে, এ আয়াতে যাদের বলা হয়েছে তাদের ঘটনা হিসেবে নয়। এখানে দেখা তাফসীরগুলো আয়াতটির সঙ্গে নবী ﷺ-এর আর কোনো হাদীস যুক্ত করেনি। আয়াতের পাশে রাখলে এই কথোপকথন একটা দিক দেখায়। শুরু হয় লোকটির ভালো করে জানা জিনিস থেকে, তার নিজের উটের পাল। সেখান থেকে তাকে নিয়ে যায় না-জানা বিষয়ের দিকে। কাউকে লজ্জা দেওয়া হয়নি। ৭৩১৪ নম্বর বর্ণনায় আছে, সন্তানকে অস্বীকার করার অনুমতি তাকে দেওয়া হয়নি। সন্দেহকে জ্ঞান বলে চালানোর সুযোগ সেখানে ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Verses Close This Way",
+          "bn": "চার আয়াতের একই সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu ya'lamu wa antum la ta'lamun: and Allah knows, while you do not know. At-Tabari fills it in. Allah knows what was absent from you, what you neither witnessed nor saw and what His messengers did not bring you, in the matter of Ibrahim (AS) and in other matters, because nothing in the heavens or on the earth is hidden from Him. And you know of it only what you beheld for yourselves, or what reached you by report and by hearing. The sentence does not say people know nothing. It shows them how small their share is.",
+            "bn": "ওয়াল্লাহু ইয়া'লামু ওয়া আনতুম লা তা'লামূন: আল্লাহ জানেন, আর তোমরা জানো না। তাবারী কথাটা ভরে দেন। যা তোমাদের আড়ালে ছিল, যা তোমরা প্রত্যক্ষ করোনি, দেখোনি, আল্লাহর রাসূলেরাও যা তোমাদের কাছে আনেননি, আল্লাহ তা জানেন। ইবরাহীম (আঃ)-এর বিষয়েও, অন্য বিষয়েও। কারণ আসমান ও জমিনের কিছুই তাঁর কাছে গোপন নয়। আর তোমরা জানো কেবল ততটুকু, যা নিজেরা দেখেছ, অথবা যা খবর ও শোনার মাধ্যমে তোমাদের কাছে পৌঁছেছে। মানুষ কিছুই জানে না, কথাটা এমন নয়। মানুষের ভাগটা কত ছোট, সেটাই দেখানো হলো।"
+          },
+          {
+            "en": "Ibn Kathir hears a command in it: they are told to hand back what they do not know to the One who knows the unseen and the seen, and who knows things as they really are. The same words close three other verses, each on a different matter: fighting that people dislike in 2:216, a family standing in the way of a remarriage in 2:232, and the spreading of indecency in 24:19. Here the matter is a claim about the past. Each time, people are brought to the edge of what they can see.",
+            "bn": "ইবন কাসীর এতে একটি আদেশ শোনেন: যা তারা জানে না, তা ফিরিয়ে দিতে হবে তাঁর কাছে, যিনি গায়েব ও প্রকাশ্য সব জানেন, প্রতিটি বিষয়কে তার আসল রূপে জানেন। হুবহু এ কথাতেই শেষ হয়েছে আরও তিনটি আয়াত, প্রতিটি আলাদা বিষয়ে। ২:২১৬-তে মানুষের অপছন্দের যুদ্ধ, ২:২৩২-এ পুনর্বিবাহের পথে পরিবারের বাধা, ২৪:১৯-এ অশ্লীলতা ছড়ানো। এখানে বিষয়টি অতীত নিয়ে একটি দাবি। প্রতিবারই মানুষকে এনে দাঁড় করানো হয় তার দৃষ্টির শেষ সীমায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Phrase Reaches Muslims Too",
+          "bn": "কথাটি মুসলিমদেরও বলা হয়েছে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks to particular people in one dispute in the time of the Prophet ﷺ, those Jews and Christians who each claimed Ibrahim (AS) for their own side, and it describes what they did in that dispute. It is no judgement on the learning or the worth of Jews or Christians as peoples, and it licenses no contempt, mockery or harm towards any person or community living today. Its first words even grant that those it answers had knowledge of some things.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগের একটি বিতর্কে নির্দিষ্ট কিছু মানুষকে বলা, যে ইয়াহূদী ও খ্রিস্টানরা প্রত্যেকে ইবরাহীম (আঃ)-কে নিজেদের পক্ষের বলে দাবি করেছিল। সে বিতর্কে তারা যা করেছে, আয়াত তারই বর্ণনা দেয়। জাতি হিসেবে ইয়াহূদী বা খ্রিস্টানদের বিদ্যা বা মর্যাদা নিয়ে এখানে কোনো রায় নেই। আজকের কোনো মানুষ বা সম্প্রদায়কে অবজ্ঞা, উপহাস বা ক্ষতি করার কোনো অনুমতিও এ আয়াত দেয় না। যাদের জবাব দেওয়া হচ্ছে, কিছু বিষয়ে তাদের যে জ্ঞান ছিল, আয়াতের শুরুর কথাই তা মেনে নেয়।"
+          },
+          {
+            "en": "Nor does the fault belong to one community. The words ma laysa lakum bihi 'ilm, that of which you have no knowledge, come again in 24:15, and there they are said to Muslims who had passed a slander from mouth to mouth. In 17:36 the thought becomes a standing command: do not pursue that of which you have no knowledge. Ibn Kathir calls 3:66 a rebuke of whoever argues about what he does not know. As-Sa'di says these verses forbid such disputing, and that whoever does it speaks on a matter where he has been given no place.",
+            "bn": "দোষটা কোনো এক সম্প্রদায়েরও নয়। 'মা লাইসা লাকুম বিহী ইলম', যে বিষয়ে তোমাদের কোনো জ্ঞান নেই, কথাটি আবার এসেছে ২৪:১৫ আয়াতে। সেখানে তা বলা হয়েছে সেই মুসলিমদের, যারা একটি অপবাদ মুখে মুখে ছড়িয়েছিল। ১৭:৩৬-এ ভাবটি স্থায়ী আদেশ হয়ে আসে: যে বিষয়ে তোমার জ্ঞান নেই, তার পেছনে ছুটো না। ইবন কাসীর ৩:৬৬-কে বলেন এমন প্রত্যেকের প্রতি তিরস্কার, যে না জেনে তর্ক করে। সা'দী বলেন, এ আয়াতগুলো এমন তর্ক নিষেধ করে, আর যে তা করে সে এমন বিষয়ে কথা বলে যেখানে তাকে কোনো জায়গা দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stopping at My Own Edge",
+          "bn": "নিজের জানার সীমায় থামা"
+        },
+        "p": [
+          {
+            "en": "Confidence spills over easily. Someone who knows his own trade is asked about medicine, another faith or a neighbour's marriage, and he answers in the same steady voice. At-Tabari's two human sources make a fair test before speaking: did I see this myself, or did it reach me through a report I can name? If neither, what I hold is a guess, and it should be offered as a guess or kept back. That matters most when the subject is someone else's religion or good name.",
+            "bn": "আত্মবিশ্বাস সহজেই এক জায়গা থেকে আরেক জায়গায় গড়িয়ে যায়। নিজের পেশাটা যে ভালো জানে, তাকে চিকিৎসা, অন্য ধর্ম বা প্রতিবেশীর সংসার নিয়ে জিজ্ঞেস করা হলে সে একই রকম নিশ্চিত গলায় জবাব দেয়। মানুষের জানার যে দুটি পথ তাবারী দেখিয়েছেন, কথা বলার আগে তা দিয়ে নিজেকে যাচাই করা যায়। এটা কি আমি নিজে দেখেছি? নাকি এমন কোনো খবরে পেয়েছি, যার উৎসের নাম বলতে পারি? কোনোটাই না হলে আমার হাতে আছে শুধু অনুমান। সেটা অনুমান বলেই জানাব, নয়তো চুপ থাকব। বিষয়টা অন্যের ধর্ম বা সুনাম হলে এ সতর্কতা সবচেয়ে বেশি দরকার।"
+          },
+          {
+            "en": "The last sentence also brings relief, since it asks me only not to pretend. Ibn Mas'ud (RA) taught, in a report of al-Bukhari (4809), that to say Allah knows best about what one does not know is itself a sign of knowledge; his words are in the reflection on 38:86. So in one conversation this week I can stop at the edge of what I know and say so. A prayer in our own words: O Allah, teach me what benefits me, keep my tongue from what I do not know, and make me content that You know.",
+            "bn": "শেষ বাক্যটিতে স্বস্তিও আছে। আমার কাছে সে শুধু এটুকু চায়, না জেনে জানার ভান যেন না করি। বুখারীর একটি বর্ণনায় (৪৮০৯) ইবন মাসউদ (রাঃ) শিখিয়েছেন, অজানা বিষয়ে 'আল্লাহই ভালো জানেন' বলাটাও জ্ঞানের লক্ষণ। তাঁর পুরো কথা আছে ৩৮:৮৬-এর আলোচনায়। তাই এ সপ্তাহের অন্তত একটি আলাপে আমি নিজের জানার সীমায় এসে থামতে পারি, আর সে কথা বলেও দিতে পারি। আমাদের নিজেদের ভাষায় একটি দোয়া: হে আল্লাহ, যা আমার উপকারে আসে তা আমাকে শেখান। যা জানি না তা থেকে আমার জিহ্বাকে বাঁচান। আর আপনি জানেন, এতেই আমার মনকে শান্ত রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "3:67-68": {
     "sections": [
       {
