@@ -72903,6 +72903,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you cannot keep a promise, do not slip away from it: name what you owed, stay with the part you can still do, and leave the verdict to Allah, the best of judges.",
     "lessonBn": "কথা রাখতে না পারলে চুপিচুপি সরে যাবেন না। কী দায় ছিল তা স্বীকার করুন, যেটুকু এখনো করা যায় সেটুকু নিয়ে থাকুন, আর রায় ছেড়ে দিন সর্বোত্তম বিচারক আল্লাহর হাতে।"
+  },
+  "3:156": {
+    "reflectionEn": "News comes that someone who left home will not be coming back. Almost at once a sentence forms: if only he had stayed with us, he would be alive. Longing speaks like that, and Allah knows what a mourner carries. But this verse turns believers away from making the sentence a belief, as if our house could hold death back and the road could summon it. Held that way, it returns no one. It only settles in the heart as regret. Then comes the answer: it is Allah who gives life and causes death. So I may weep, take care, call the doctor, ask someone I love to travel safely. What I can put down is the idea that their life was mine to keep.",
+    "reflectionBn": "খবর আসে, ঘর ছেড়ে যে বেরিয়েছিল, সে আর ফিরবে না। প্রায় সঙ্গে সঙ্গেই মনে একটা কথা দানা বাঁধে: আমাদের কাছে থাকলে তো আজ বেঁচে থাকত। প্রিয়জনের টানে মানুষ এমন কথা বলে, আর শোকার্ত মানুষের বুকে কী আছে আল্লাহ তা জানেন। এ আয়াত মুমিনদের থামায় ঠিক এর পরের ধাপে: কথাটা যেন বিশ্বাস হয়ে না দাঁড়ায়, যেন আমাদের ঘর মৃত্যু ঠেকাতে পারত আর পথই মৃত্যু ডেকে এনেছে। সেভাবে ধরে রাখলে কেউ ফিরে আসে না, শুধু আফসোস হয়ে তা অন্তরে বসে যায়। তারপর আসে জবাব: জীবন দেন আল্লাহ, মৃত্যুও দেন তিনিই। তাই আমি কাঁদতে পারি, সাবধান হতে পারি, ডাক্তার ডাকতে পারি, প্রিয় মানুষকে বলতে পারি দেখেশুনে পথ চলতে। শুধু এ ধারণাটা নামিয়ে রাখতে পারি যে, তার জীবন ধরে রাখার ভার আমার হাতে ছিল।",
+    "pointsEn": [
+      "Which 'if only' have I been repeating for years, and what has it given me apart from regret?",
+      "When I hear of a death, do my first words comfort the family, or explain how it could have been avoided?",
+      "Do I take sensible care and then leave the outcome with Allah, or do I treat my care as a guarantee?",
+      "Is there someone blaming himself for a death who needs to hear from me that life and death are in Allah's hand?",
+      "Whom can I pray for today instead of going over how I lost them?"
+    ],
+    "pointsBn": [
+      "কোন 'যদি' আমি বছরের পর বছর মনে মনে আওড়ে চলেছি? আফসোস ছাড়া তা আমাকে আর কী দিয়েছে?",
+      "কারও মৃত্যুর খবর শুনলে আমার প্রথম কথাগুলো কি পরিবারকে সান্ত্বনা দেয়, নাকি বোঝাতে বসে কীভাবে তা এড়ানো যেত?",
+      "আমি কি সাধ্যমতো সাবধান হয়ে ফলাফল আল্লাহর হাতে ছেড়ে দিই, নাকি সাবধানতাকেই নিশ্চয়তা ভেবে বসি?",
+      "কারও মৃত্যুর জন্য নিজেকে দুষছে, এমন কেউ কি আছে, যার আমার মুখ থেকে শোনা দরকার যে জীবন-মৃত্যু আল্লাহর হাতে?",
+      "হারানোর হিসাব বারবার না কষে আজ আমি কার জন্য দোয়া করতে পারি?"
+    ],
+    "lessonEn": "Grieve, and take every sensible care, but do not let 'if only he had stayed' become a belief: life and death are in Allah's hand alone.",
+    "lessonBn": "শোক করুন, সাধ্যমতো সাবধানও হোন, কিন্তু 'আমাদের কাছে থাকলে বাঁচত' কথাটাকে বিশ্বাস বানাবেন না: জীবন আর মৃত্যু কেবল আল্লাহর হাতে।"
   }
 };
 

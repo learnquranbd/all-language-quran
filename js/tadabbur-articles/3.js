@@ -13107,6 +13107,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:156": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between a Pardon and a Promise",
+          "bn": "ক্ষমা আর ওয়াদার মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Verse 155 closed an account: those who turned back on the day the two armies met have been pardoned. Verse 157 will make a promise, forgiveness and mercy for those who are killed in Allah's way or die. Between the two stands a warning about something people say. Believers are told not to be like those who disbelieved and said about their brothers, when they travelled through the land or were out on campaign: if they had been with us, they would not have died and would not have been killed.",
+            "bn": "১৫৫ আয়াত একটা হিসাব চুকিয়ে দিয়েছে: দুই দল মুখোমুখি হওয়ার দিন যারা ফিরে গিয়েছিল, আল্লাহ তাদের মাফ করে দিয়েছেন। ১৫৭ আয়াতে আসবে ওয়াদা: আল্লাহর পথে যারা নিহত হয় বা মারা যায়, তাদের জন্য মাগফিরাত আর রহমত। এ দুইয়ের মাঝখানে আছে মানুষের মুখের একটা কথা নিয়ে সতর্কবাণী। মুমিনদের বলা হচ্ছে, তোমরা তাদের মতো হয়ো না, যারা কুফরী করেছে। তাদের ভাইয়েরা যখন সফরে বেরিয়েছে বা যুদ্ধে গেছে, তখন তারা বলেছে: আমাদের কাছে থাকলে এরা মরত না, নিহতও হতো না।"
+          },
+          {
+            "en": "Ibn Kathir says Allah is forbidding His believing servants to resemble the disbelievers in a corrupt belief, and that their saying is what points to it. As-Sa'di sees a general rule and a particular case: believers are kept from resembling them in everything, and in this matter especially. Ma'arif al-Qur'an, commenting on 3:156 to 3:158 together, explains why believers needed to hear it: sincere Muslims might have been affected by the doubts such talk spreads.",
+            "bn": "ইবন কাসীর বলেন, আল্লাহ তাঁর মুমিন বান্দাদের নিষেধ করছেন এক ভ্রান্ত বিশ্বাসে কাফিরদের মতো হতে, আর সে বিশ্বাসের খোঁজ মেলে তাদের মুখের কথায়। সা'দী এখানে দেখেন সাধারণ নিয়ম আর বিশেষ ক্ষেত্র, দুটোই: কোনো কিছুতেই তাদের মতো হওয়া চলবে না, বিশেষ করে এ ব্যাপারে। মাআরিফুল কুরআন ৩:১৫৬ থেকে ৩:১৫৮ পর্যন্ত একসঙ্গে আলোচনা করে। মুমিনদের কেন এ কথা শোনানো দরকার ছিল, সেখানে তার কারণ আছে: এমন কথায় যে সন্দেহ ছড়ায়, খাঁটি মুসলিমরাও তাতে প্রভাবিত হতে পারত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brothers of Which Kind",
+          "bn": "কেমন ভাই তারা"
+        },
+        "p": [
+          {
+            "en": "Who spoke like this? At-Tabari's own paraphrase is broad: do not be like someone who disbelieved in Allah and His Messenger and said this of his brothers among the people of disbelief. Then he records a narrower view. As-Suddi says they are the hypocrites, the companions of 'Abdullah ibn Ubayy, and Mujahid calls it the saying of Ibn Ubayy himself. Others, at-Tabari adds, take it as all the hypocrites, and he cites Ibn Ishaq. As-Sa'di leaves the circle open: people who do not believe in Allah's decree, hypocrites and others.",
+            "bn": "এমন কথা কারা বলেছিল? তাবারীর নিজের ব্যাখ্যা ব্যাপক: আল্লাহ ও তাঁর রাসূলকে অস্বীকার করে যে তার কুফরীর সঙ্গী ভাইদের নিয়ে এ কথা বলেছে, তার মতো হয়ো না। এরপর তিনি আনেন আরও নির্দিষ্ট মত। সুদ্দী বলেন, এরা মুনাফিক, আবদুল্লাহ ইবন উবাইয়ের সঙ্গীরা। মুজাহিদ বলেন, কথাটা ইবন উবাইয়ের নিজের। তাবারী যোগ করেন, অন্যদের মতে এখানে সব মুনাফিকের কথাই বলা হয়েছে, আর এর পক্ষে তিনি ইবন ইসহাকের বক্তব্য আনেন। সা'দী পরিধিটা খোলা রাখেন: যারা আল্লাহর ফয়সালা আর তাকদীরে বিশ্বাস করে না, মুনাফিক হোক বা অন্য কেউ।"
+          },
+          {
+            "en": "The word brothers is read in several ways too. At-Tabari and the Muyassar understand brothers in disbelief. Al-Baghawi says brothers in hypocrisy and disbelief, then adds, as something that has been said, brothers by lineage. Al-Qurtubi allows hypocrisy or lineage, and as-Sa'di religion or lineage. Where lineage is meant, the speakers are talking about their own kin, and the scene moves close to any house that has received such news.",
+            "bn": "ভাই শব্দটাও একাধিক ভাবে পড়া হয়েছে। তাবারী আর মুয়াসসার বোঝেন কুফরীর ভাই। বাগাভী বলেন নিফাক ও কুফরীর ভাই, তারপর 'বলা হয়েছে' কথাটি দিয়ে যোগ করেন বংশের ভাই। কুরতুবীর কাছে দুটোই চলে, নিফাকের ভাই বা বংশের ভাই। সা'দীর কাছে দ্বীনের ভাই বা বংশের ভাই। বংশের ভাই হলে বক্তারা কথা বলছে নিজেদেরই আত্মীয়দের নিয়ে। তখন দৃশ্যটা এমন যেকোনো বাড়ির খুব কাছে চলে আসে, যেখানে মৃত্যুর খবর পৌঁছেছে।"
+          },
+          {
+            "en": "Li-ikhwanihim might sound like something said to the brothers. Ibn Kathir explains it as about their brothers, and the sentence bears him out, since those it speaks of have died. The same phrase stands in 33:18, where those who hold others back say to their brothers, come to us, and there the brothers are alive to hear it. In 3:168 it returns for the dead, next to the remark that the speakers themselves had sat back.",
+            "bn": "'লি-ইখওয়ানিহিম' শুনে মনে হতে পারে কথাটা ভাইদের উদ্দেশে বলা। ইবন কাসীর বোঝান, ভাইদের সম্পর্কে বলা। বাক্যটাও তাঁর পক্ষে যায়, কারণ যাদের কথা হচ্ছে তারা মারা গেছে। একই শব্দ আছে ৩৩:১৮ আয়াতে। যারা অন্যদের আটকে রাখে, তারা সেখানে ভাইদের ডাকে: আমাদের কাছে চলে এসো। সেখানে ভাইয়েরা জীবিত, ডাকটা শুনতেও পায়। ৩:১৬৮ আয়াতে শব্দটা আবার ফিরে আসে মৃতদের নিয়ে, পাশেই বলা আছে যে বক্তারা নিজেরা বসে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pattern, Not One Day",
+          "bn": "শুধু এক দিনের কথা নয়"
+        },
+        "p": [
+          {
+            "en": "A small point of grammar widens the verse. They said is in the past tense, and at-Tabari notes that Arabic would normally follow it with idh, the when of a past event: I honoured you idh you visited me. The verse has idha instead, the when that belongs with what is still to come. His explanation is that those who names no fixed persons here. The Arabs treat such a word as they treat whoever, so the verb is past in form and future in sense. On this account the verse describes whoever speaks this way.",
+            "bn": "ব্যাকরণের ছোট্ট এক কথা আয়াতের অর্থকে চওড়া করে দেয়। 'তারা বলেছে' অতীতকালের শব্দ। তাবারী বলেন, এর পরে আরবিতে সাধারণত বসে 'ইয', যা অতীত ঘটনার 'যখন': তুমি যখন এসেছিলে, আমি তোমাকে সম্মান করেছিলাম। আয়াতে এসেছে 'ইযা', যে 'যখন' সামনের কথার সঙ্গে চলে। তাঁর ব্যাখ্যা হলো, 'যারা' বলতে এখানে নির্দিষ্ট কাউকে বোঝানো হয়নি। আরবরা এমন শব্দকে 'যে-ই' অর্থে ব্যবহার করে। তাই ক্রিয়ার চেহারা অতীতের, অর্থ ভবিষ্যতের। এ হিসাবে যে-ই এভাবে কথা বলে, আয়াত তারই বর্ণনা দিচ্ছে।"
+          },
+          {
+            "en": "Al-Qurtubi starts from the same open word and comes out on the other side. The clause, he says, is about what had already passed, and idha has taken the place of idh because the sentence carries the sense of a condition. That suits the setting he gives the remark, the parties the Prophet ﷺ sent out to Bi'r Ma'unah, which the reflection on 3:157 mentions. One commentator hears a sentence already spoken, the other a sentence anyone may speak next.",
+            "bn": "কুরতুবী শুরু করেন একই খোলা শব্দ থেকে, কিন্তু পৌঁছান অন্য দিকে। তাঁর মতে কথাটা যা ঘটে গেছে তা নিয়েই। বাক্যে শর্তের অর্থ আছে বলে 'ইয'-এর জায়গায় 'ইযা' বসেছে। তিনি কথাটার যে পটভূমি দেন, তার সঙ্গে এটা মেলে: বি'রে মা'উনার দিকে নবী ﷺ-এর পাঠানো অভিযান, ৩:১৫৭ আয়াতের আলোচনায় যার উল্লেখ আছে। একজন শোনেন এমন কথা, যা বলা হয়ে গেছে। অন্যজন শোনেন এমন কথা, যা এরপর যে কেউ বলে ফেলতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Roads Away From Home",
+          "bn": "ঘর ছাড়ার দুই পথ"
+        },
+        "p": [
+          {
+            "en": "Darabu fi al-ard: at-Tabari says the root idea is going far into the land. Which journeys are meant? He records two answers. As-Suddi says trade, and at-Tabari describes that view as travel for commerce and for seeking a livelihood. Ibn Ishaq says going about the land in obedience to Allah and His Messenger. At-Tabari's own paraphrase has room for both: someone who died on a journey undertaken in obedience to Allah, or for trade.",
+            "bn": "'দারাবূ ফিল আরদ' কথাটার মূল ভাব, তাবারী বলেন, চলতে চলতে জমিনের দূর পর্যন্ত চলে যাওয়া। কোন সফরের কথা হচ্ছে? তিনি দুটি জবাব আনেন। সুদ্দী বলেন ব্যবসা। এ মতকে তাবারী বোঝান ব্যবসার সফর আর রোজগারের খোঁজে পথে নামা হিসেবে। ইবন ইসহাক বলেন, আল্লাহ ও তাঁর রাসূলের আনুগত্যে জমিনে বের হওয়া। তাবারীর নিজের ব্যাখ্যায় দুটোরই জায়গা আছে: আল্লাহর আনুগত্যে বা ব্যবসার কাজে বেরিয়ে সফরে যে মারা গেছে।"
+          },
+          {
+            "en": "The second road is ghuzzan, the plural of ghazi, one who is out on campaign; at-Tabari compares shahid and shuhhad. Verse 73:20 names the same two kinds of people in the same order, those who travel through the land seeking Allah's bounty and those who fight in His way, and there Allah makes the recitation of the night lighter for them. Neither road is blamed there, nor in 3:156. The fault lies in what was said at home.",
+            "bn": "দ্বিতীয় পথ 'গুযযান', একবচনে 'গাযী', অর্থাৎ যে অভিযানে বেরিয়েছে। তাবারী তুলনা দেন 'শাহিদ' আর 'শুহহাদ' শব্দের সঙ্গে। ৭৩:২০ আয়াতে ঠিক এই দুই ধরনের মানুষের কথা আছে, একই ক্রমে: যারা আল্লাহর অনুগ্রহের খোঁজে জমিনে সফর করে, আর যারা তাঁর পথে লড়াই করে। সেখানে আল্লাহ তাদের জন্য রাতের তিলাওয়াত হালকা করে দিয়েছেন। কোনো পথকেই সেখানে দোষ দেওয়া হয়নি, ৩:১৫৬ আয়াতেও নয়। দোষ সেই কথায়, যা ঘরে বসে বলা হয়েছিল।"
+          },
+          {
+            "en": "Wanting someone home is not the fault either. In a general narration, which none of these commentators attaches to the verse, al-Bukhari (1804) records from Abu Hurayrah (RA) that the Prophet ﷺ said: \"Traveling is a kind of torture as it prevents one from eating, drinking and sleeping properly. So, when one's needs are fulfilled, one should return quickly to one's family.\" The road is hard, and going back to one's family is urged. What the verse turns away from is another thought: that the road took a life which the house would have kept.",
+            "bn": "কাউকে ঘরে ফিরে পেতে চাওয়াও দোষের নয়। একটি সাধারণ বর্ণনা আছে, যা এই তাফসীরকারদের কেউ এ আয়াতের সঙ্গে জুড়ে দেননি। বুখারী (১৮০৪) আবূ হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"সফর আযাবের একটি টুকরো। তা তোমাদের খাওয়া, পান করা আর ঘুমে বাধা দেয়। তাই কেউ তার প্রয়োজন সেরে ফেললে যেন তাড়াতাড়ি পরিবারের কাছে ফিরে যায়।\" (আমাদের অনুবাদ) পথ কষ্টের, আর পরিবারের কাছে ফিরতে তাগিদও দেওয়া হয়েছে। আয়াত মুখ ফেরাতে বলে অন্য এক ভাবনা থেকে: ঘর যে জীবন ধরে রাখত, পথ তা কেড়ে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If They Had Stayed With Us",
+          "bn": "আমাদের কাছে থাকলে বাঁচত"
+        },
+        "p": [
+          {
+            "en": "Law kanu 'indana, if they had been with us: Ibn Kathir explains with us as in the town. The sentence does not say they might have lived longer. It says flatly, ma matu wa-ma qutilu, they would not have died and would not have been killed. At-Tabari says they speak in ignorance that this belongs to Allah and lies in His hand. As-Sa'di says they are setting themselves against the decree, and he calls the statement untrue, citing the answer already given in 3:154.",
+            "bn": "'লাও কানূ ইনদানা', যদি তারা আমাদের কাছে থাকত। ইবন কাসীর বোঝান, আমাদের কাছে মানে শহরে। বাক্যটা বলে না যে তারা হয়তো আরও কিছুদিন বাঁচত। সোজা বলে দেয়, 'মা মাতূ ওয়া মা কুতিলূ', তারা মরত না, নিহতও হতো না। তাবারী বলেন, এ বিষয় যে আল্লাহর আর তাঁরই হাতে, তা না জেনেই তারা এমন কথা বলে। সা'দী বলেন, তারা তাকদীরের বিরুদ্ধে দাঁড়াচ্ছে। কথাটাকে তিনি অসত্য বলেন, আর প্রমাণ আনেন ৩:১৫৪ আয়াতে আগেই দেওয়া জবাব থেকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an also hears this remark as an extension of the one in 3:154. Yet the answer in 3:154 itself begins with if: had you been in your houses. So the word alone is not the trouble. The reflection on 3:154 quotes a general hadith from Muslim (2664) about if, which none of the commentators read here brings to this verse. What 3:156 describes is an if that hands life and death to a place, and leaves Allah out of the sentence.",
+            "bn": "মাআরিফুল কুরআনও এ কথাকে ৩:১৫৪ আয়াতের উক্তির বিস্তার হিসেবে দেখে। অথচ ৩:১৫৪ আয়াতের জবাবটাও শুরু হয়েছে 'যদি' দিয়ে: যদি তোমরা তোমাদের ঘরেও থাকতে। কাজেই শুধু শব্দটাতে সমস্যা নেই। ৩:১৫৪ আয়াতের আলোচনায় মুসলিমের (২৬৬৪) একটি সাধারণ হাদীস উদ্ধৃত হয়েছে এই 'যদি' নিয়ে। এখানে দেখা তাফসীরকারদের কেউ তা এ আয়াতে আনেননি। ৩:১৫৬ আয়াতের 'যদি' আলাদা। তা জীবন আর মৃত্যু তুলে দেয় একটা জায়গার হাতে, আর বাক্যে আল্লাহর কোনো উল্লেখই রাখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Becomes of the Saying",
+          "bn": "কথাটা শেষে কী হয়ে দাঁড়ায়"
+        },
+        "p": [
+          {
+            "en": "Li-yaj'ala Allahu dhalika hasratan: so that Allah may make that a regret in their hearts. That, say al-Qurtubi and al-Baghawi, is their supposition and their words. What is the so that attached to? Al-Qurtubi first joins it to they said: their idea that those men would not have been killed had they stayed turns into remorse. At-Tabari reads it in the same direction, they say it so that Allah may make it grief and distress. Ibn Kathir says Allah created this belief in them so that their regret over the dead would grow.",
+            "bn": "'লিয়াজআলাল্লাহু যালিকা হাসরাতান': যাতে আল্লাহ ওটাকে তাদের অন্তরে আফসোস বানিয়ে দেন। কুরতুবী আর বাগাভী বলেন, 'ওটা' মানে তাদের ধারণা আর তাদের কথা। কিন্তু 'যাতে' জুড়েছে কিসের সঙ্গে? কুরতুবী প্রথমে একে জোড়েন 'তারা বলেছে'-র সঙ্গে: বের না হলে ওরা নিহত হতো না, এ ধারণাই অনুতাপে পরিণত হয়। তাবারীর পাঠও এ দিকেই: তারা কথাটা বলে, যাতে আল্লাহ তাকে দুঃখ আর মনোকষ্ট বানিয়ে দেন। ইবন কাসীর বলেন, আল্লাহ তাদের মনে এ বিশ্বাস সৃষ্টি করেছেন, যাতে মৃতদের নিয়ে তাদের আফসোস আরও বাড়ে।"
+          },
+          {
+            "en": "Al-Qurtubi then lists three more explanations, each introduced with it is said. The phrase may hang on something unstated: do not be like them, so that Allah may make that saying a regret in their hearts, because their hypocrisy has come to light. Or the sense is, do not believe them or pay them attention, and that becomes their regret. Or the regret belongs to the Day of Resurrection, when they see their own disgrace and the honour given to the Muslims. He argues for none of them over the rest. Mujahid, in at-Tabari, puts the outcome simply: their saying grieves them and does them no good at all.",
+            "bn": "এরপর কুরতুবী আরও তিনটি ব্যাখ্যা আনেন, প্রতিটির আগে 'বলা হয়েছে'। এক, কথাটা জুড়েছে এমন কিছুর সঙ্গে যা উহ্য: তোমরা তাদের মতো হয়ো না, যাতে আল্লাহ ওই কথাকে তাদের অন্তরের আফসোস বানান, কারণ তাদের নিফাক প্রকাশ হয়ে গেছে। দুই, অর্থটা হলো, তাদের কথা বিশ্বাস করো না, তাতে কানও দিয়ো না, আর সেটাই তাদের আফসোস হয়ে দাঁড়ায়। তিন, এ আফসোস কিয়ামতের দিনের, যখন তারা দেখবে নিজেদের লাঞ্ছনা আর মুসলিমদের সম্মান। কোনোটিকে তিনি এগিয়ে রাখেন না। শেষ ফলটা তাবারীর বর্ণনায় মুজাহিদ সোজা করে বলেন: তাদের কথা তাদেরই দুঃখ দেয়, কোনো উপকারে আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Gives Life, He Causes Death",
+          "bn": "জীবন-মৃত্যু তাঁরই হাতে"
+        },
+        "p": [
+          {
+            "en": "Wa-Allahu yuhyi wa-yumit: Ibn Kathir and as-Sa'di both call this the reply. No one lives or dies, Ibn Kathir says, except by Allah's will and decree, and no lifespan is lengthened or shortened except by His decree. Al-Qurtubi turns it directly on the sentence just quoted: Allah is able to give life to whoever goes out to fight, and to cause death to whoever stays among his family. At-Tabari adds that no one dies or is killed before the term written for him runs out, and that the believers were therefore not to give way to panic over their dead.",
+            "bn": "'ওয়াল্লাহু ইউহয়ী ওয়া ইউমীত': ইবন কাসীর আর সা'দী দুজনেই বলেন, এটাই জবাব। ইবন কাসীরের কথায়, আল্লাহর ইচ্ছা আর তাকদীর ছাড়া কেউ বাঁচে না, কেউ মরেও না। তাঁর ফয়সালা ছাড়া কারও আয়ু বাড়ে না, কমেও না। কুরতুবী জবাবটা সরাসরি ওই কথার মুখোমুখি দাঁড় করান: যে লড়াইয়ে বের হয়, আল্লাহ তাকে বাঁচিয়ে রাখতে পারেন। আর যে পরিবারের মাঝে থেকে যায়, তাকে মৃত্যু দিতে পারেন। তাবারী যোগ করেন, লেখা আয়ু না ফুরালে কেউ মরে না, নিহতও হয় না। তাই মৃতদের জন্য অস্থির হয়ে ভেঙে পড়তে মুমিনদের নিষেধ করা হয়েছে।"
+          },
+          {
+            "en": "As-Sa'di sums up: caution does not avail against decree. Heard alone, that could pass for a reason to stop being careful, and the verse gives no such reason. The reflection on 2:243 tells how 'Umar (RA) turned back from a land of plague and called it going from Allah's decree to Allah's decree. So a family that calls a doctor, or asks a son to put off a dangerous journey, is not repeating the sentence of 3:156. Care belongs to what has not happened yet. The verse corrects a claim made about what already has.",
+            "bn": "সা'দী সারকথা বলেন: সাবধানতা তাকদীরকে ঠেকাতে পারে না। কথাটা একা শুনলে মনে হতে পারে, তাহলে আর সাবধান হয়ে কী লাভ। আয়াতে কিন্তু এমন কোনো যুক্তি নেই। ২:২৪৩ আয়াতের আলোচনায় আছে, উমর (রাঃ) মহামারির এলাকায় না ঢুকে ফিরে এসেছিলেন, আর একে বলেছিলেন আল্লাহর এক তাকদীর থেকে আরেক তাকদীরের দিকে যাওয়া। তাই যে পরিবার ডাক্তার ডাকে, কিংবা ছেলেকে বিপজ্জনক সফর পিছিয়ে দিতে বলে, তারা ৩:১৫৬ আয়াতের ওই কথা আওড়াচ্ছে না। সাবধানতা যা এখনো ঘটেনি তার জন্য। আয়াত শুধরে দেয় যা ঘটে গেছে তা নিয়ে এক দাবিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tears Without the Claim",
+          "bn": "কান্না আছে, দাবি নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The commentators describe a belief, in Ibn Kathir's word, and a stand against the decree, in as-Sa'di's. They do not describe a mother who says through her tears, if only he had stayed. That is longing, and no one may use this verse to scold the bereaved, to measure their faith by their weeping, or to tell them they were wrong to seek treatment. Nor does it license anything against any living person or community, or any violence today. It does not permit calling someone a hypocrite over a sentence spoken in grief.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। তাফসীরকারেরা যা বর্ণনা করেন, ইবন কাসীরের ভাষায় তা এক বিশ্বাস, আর সা'দীর ভাষায় তাকদীরের বিরুদ্ধে দাঁড়ানো। যে মা কাঁদতে কাঁদতে বলেন, ছেলেটা যদি থেকে যেত, তাঁর কথা তাঁরা বলছেন না। সেটা প্রিয়জনের টান। এ আয়াত দিয়ে শোকার্ত মানুষকে বকা দেওয়া চলে না, কান্না দেখে তাঁর ঈমান মাপা চলে না, চিকিৎসা করানো ভুল হয়েছিল বলাও চলে না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না, আজকের দিনে কোনো সহিংসতারও না। শোকের মুখে বলা কথার জন্য কাউকে মুনাফিক ডাকার অনুমতিও দেয় না।"
+          },
+          {
+            "en": "The Prophet ﷺ himself held certainty and tears together. When a daughter of his sent word that her child was dying, he reminded her that everything with Allah has its fixed term. Then he came, the child was brought to him struggling for breath, and he wept, and when he was asked about it he called the tears mercy. Al-Bukhari (1284) records it from Usamah ibn Zayd (RA); it is general and not tied to this verse, and the reflection on 13:8 gives the words of his message. Certainty about the term did not dry his eyes.",
+            "bn": "নবী ﷺ নিজে বিশ্বাস আর অশ্রু একসঙ্গে ধরে রেখেছিলেন। তাঁর এক কন্যা খবর পাঠালেন, সন্তান মৃত্যুর মুখে। তিনি মনে করিয়ে দিলেন, আল্লাহর কাছে সবকিছুরই নির্ধারিত সময় আছে। তারপর নিজে এলেন। শ্বাসকষ্টে কাতর শিশুটিকে তাঁর কাছে আনা হলো, আর তাঁর চোখ বেয়ে পানি পড়ল। জিজ্ঞেস করা হলে সেই অশ্রুকে বললেন রহমত। বুখারী (১২৮৪) এটি উসামা ইবন যায়দ (রাঃ) থেকে বর্ণনা করেছেন। বর্ণনাটি সাধারণ, এ আয়াতের সঙ্গে বাঁধা নয়। তাঁর পাঠানো কথাগুলো আছে ১৩:৮ আয়াতের আলোচনায়। সময় যে নির্ধারিত, এ বিশ্বাস তাঁর চোখের পানি শুকিয়ে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen in What We Say",
+          "bn": "মুখের কথাও তাঁর সামনে"
+        },
+        "p": [
+          {
+            "en": "The verse closes: and Allah is seeing of what you do. Al-Baghawi notes two recitations. Ibn Kathir, here the reciter and not the commentator, with Hamzah and al-Kisa'i, reads what they do; the others read what you do. At-Tabari explains the second as a word to the believers: Allah sees the good and the bad you do, so be mindful of Him, for He keeps count of it all until He repays each person. A sentence said at home about the dead is among the things seen.",
+            "bn": "আয়াত শেষ হয় এভাবে: তোমরা যা করো, আল্লাহ তা দেখেন। বাগাভী দুটি কিরাআতের কথা বলেন। ইবন কাসীর, হামযা ও কিসাঈ পড়েন 'তারা যা করে', অন্যরা পড়েন 'তোমরা যা করো'। এই ইবন কাসীর কারী, তাফসীরকার নন। দ্বিতীয় পাঠকে তাবারী বোঝান মুমিনদের উদ্দেশে বলা কথা হিসেবে: তোমাদের ভালো-মন্দ সব আল্লাহ দেখেন, তাই তাঁকে ভয় করো। তিনি সব গুনে রাখছেন, শেষে প্রত্যেককে তার প্রতিদান দেবেন। মৃতদের নিয়ে ঘরে বসে বলা কথাও তাঁর দেখার বাইরে নয়।"
+          },
+          {
+            "en": "Think of a worker who dies abroad while earning for his family. The house fills with visitors, and with sentences: who let him go, who bought the ticket, he would be alive if he had listened. His wife hears them, and so does the brother who drove him to the airport. Before adding another, a believer can ask what it will do once it is spoken. It will not bring him back, and it may stay in someone's heart for years. There are better things to say: Allah gives life and causes death, and then a prayer for him by name.",
+            "bn": "ধরুন, পরিবারের জন্য রোজগার করতে গিয়ে কেউ বিদেশে মারা গেলেন। বাড়ি ভরে যায় মানুষে, আর নানা কথায়: কে যেতে দিল, টিকিট কে কেটে দিল, কথা শুনলে আজ বেঁচে থাকত। তাঁর স্ত্রী এসব শোনেন। যে ভাই তাঁকে বিমানবন্দরে পৌঁছে দিয়েছিল, সে-ও শোনে। আরেকটা কথা যোগ করার আগে মুমিন ভেবে নিতে পারেন, মুখ থেকে বেরোলে কথাটা কী করবে। তা মানুষটাকে ফিরিয়ে আনবে না, বরং কারও বুকে বছরের পর বছর রয়ে যেতে পারে। বলার মতো ভালো কথা আছে: জীবন দেন আল্লাহ, মৃত্যুও দেন তিনি। তারপর তাঁর নাম ধরে দোয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "3:157": {
     "sections": [
       {
