@@ -747,6 +747,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "60:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Comfort for a Costly Obedience",
+          "bn": "কষ্টের আনুগত্যে সান্ত্বনা"
+        },
+        "p": [
+          {
+            "en": "'Asa Allahu an yaj'ala baynakum wa bayna alladhina 'adaytum minhum mawaddah: perhaps Allah will put affection between you and those of them you have held as enemies. The verse has fifteen Arabic words, and it arrives after six verses that asked a great deal. Ma'arif al-Qur'an describes what that obedience looked like among the Companions: in some homes the father was a Muslim and the son was not, or the other way round, and friendly ties were cut. 'Obviously, this situation was not easy for their human nature,' it says.",
+            "bn": "আসাল্লাহু আন ইয়াজআলা বাইনাকুম ওয়া বাইনাল্লাযীনা আদাইতুম মিনহুম মাওয়াদ্দাহ: হয়তো আল্লাহ তোমাদের আর তাদের মধ্যে যাদের তোমরা শত্রু জেনেছ, তাদের মাঝে ভালোবাসা গড়ে দেবেন। আরবিতে পনেরোটি শব্দ। এর আগের ছয়টি আয়াত মুমিনদের কাছে অনেক কিছু চেয়েছে। সাহাবীদের ঘরে ঘরে সেই আনুগত্য কেমন চেহারা নিয়েছিল, মাআরিফুল কুরআন তা জানায়: কোথাও বাবা মুসলিম, ছেলে নয়, কোথাও উল্টো, আর বন্ধুত্বের সম্পর্ক ছিন্ন হয়ে গেছে। মানুষের স্বভাবের পক্ষে এ অবস্থা যে সহজ ছিল না, তাফসীরটি সে কথা স্পষ্ট করেই বলে।"
+          },
+          {
+            "en": "Two commentators make that pain the very setting of the verse. Al-Baghawi, carrying on from words he cites at 60:6 from Muqatil, says that Allah knew how intensely the believers felt this, and so He sent it down. Al-Qurtubi says the same at the end of his comment on 60:6, and the reflection on that verse relates it. Neither gives a chain. Ma'arif al-Qur'an calls the verse an assurance that the hardship would soon be over. So before it says anything about the other side, the verse speaks to people who had obeyed and were hurting.",
+            "bn": "দুজন তাফসীরকার এই কষ্টকেই আয়াতের প্রেক্ষাপট বলেন। বাগাভী ৬০:৬-এ মুকাতিলের যে কথা এনেছেন, তারই জের ধরে বলেন, এতে মুমিনদের মনে কত তীব্র বেদনা, আল্লাহ তা জানতেন, তাই আয়াতটি নাযিল করলেন। কুরতুবীও ৬০:৬-এর আলোচনার শেষে একই কথা বলেন, সে আয়াতের তাদাব্বুরে তা আছে। দুজনের কেউ সনদ দেননি। মাআরিফুল কুরআন আয়াতটিকে বলে আশ্বাস: এ কষ্ট শিগগিরই কেটে যাবে। অর্থাৎ অন্য পক্ষের কথায় যাওয়ার আগে আয়াত কথা বলছে সেই মানুষদের সঙ্গে, যাঁরা আদেশ মেনেছেন এবং ভেতরে ভেতরে কষ্ট পাচ্ছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Returns as a Gift",
+          "bn": "শব্দটা ফিরল উপহার হয়ে"
+        },
+        "p": [
+          {
+            "en": "Mawaddah, affection, is not new to this surah. In 60:1 it is heard twice: an affection some were extending, and then confiding in secret, to people who had driven the Prophet ﷺ from his home. There it is forbidden. Here the word comes a third time, and the doer has changed. No believer is told to offer it. Allah Himself may put it there, between the two sides. That contrast is our own reading of the surah's wording, not a commentator's. The story behind the first two is told at 60:1.",
+            "bn": "মাওয়াদ্দাহ, অর্থাৎ ভালোবাসা, এ সূরায় নতুন শব্দ নয়। ৬০:১ আয়াতে তা দুবার এসেছে। যারা নবী ﷺ-কে ঘরছাড়া করেছিল, কেউ কেউ তাদের দিকে ভালোবাসা বাড়িয়ে দিচ্ছিলেন, আবার গোপনেও জানাচ্ছিলেন। সেখানে তা নিষেধ। এখানে শব্দটা এল তৃতীয়বার, কিন্তু কাজটা যাঁর, তিনি বদলে গেছেন। কোনো মুমিনকে ভালোবাসা পাঠাতে বলা হচ্ছে না। দুই পক্ষের মাঝখানে তা রাখতে পারেন আল্লাহ নিজে। এই তুলনা সূরার শব্দ দেখে আমাদের নিজেদের পাঠ, কোনো তাফসীরকারের কথা নয়। প্রথম দুবারের পেছনের ঘটনা আছে ৬০:১-এর তাদাব্বুরে।"
+          },
+          {
+            "en": "Ibn Kathir unfolds the word in pairs: love after hatred, affection after aversion, closeness after separation. The Muyassar says it would come through their hearts opening to Islam. As-Sa'di explains why this does not clash with what came before. The enmity was commanded for as long as those people held to their idolatry, and a ruling turns with its cause; if they move to faith, the affection of faith returns. So do not despair, believers, he writes, of their coming back to faith. 60:4 had set the same limit: until you believe in Allah alone.",
+            "bn": "ইবন কাসীর শব্দটি খোলেন জোড়ায় জোড়ায়: ঘৃণার পরে ভালোবাসা, বিমুখতার পরে টান, বিচ্ছেদের পরে ঘনিষ্ঠতা। মুয়াসসার বলে, তা আসবে ইসলামের জন্য তাদের বুক খুলে যাওয়ার মধ্য দিয়ে। আগের আয়াতগুলোর সঙ্গে এর বিরোধ নেই কেন, সা'দী তা বোঝান। শত্রুতার আদেশ ছিল ততক্ষণ, যতক্ষণ তারা শিরক ধরে থাকে। আর হুকুম তার কারণের সঙ্গেই ঘোরে। তারা ঈমানে এলে ঈমানের ভালোবাসাও ফিরে আসে। তাই তিনি লেখেন, হে মুমিনরা, তাদের ঈমানে ফেরার ব্যাপারে নিরাশ হয়ো না। ৬০:৪ আয়াতও একই সীমা টেনেছিল: যতক্ষণ না তোমরা এক আল্লাহর প্রতি ঈমান আনো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hope Given by Allah",
+          "bn": "‘হয়তো’ যখন আল্লাহ বলেন"
+        },
+        "p": [
+          {
+            "en": "'Asa, perhaps, is a word of hope. At this verse al-Wasit says just that, and adds that when it comes from Allah it is sure to happen, because it comes from the most generous of the generous. Two others say much the same elsewhere. On 9:102 at-Tabari first glosses it as perhaps, then says that from Allah it is binding. On 4:99 al-Baghawi says the same and gives a reason: the word raises hope, and when Allah raises a servant's hope, He brings him to it. Those two remarks were written for those verses, and the reflections on 9:102 and 4:97 carry them.",
+            "bn": "আসা আশার শব্দ, মানে ‘হয়তো’। এ আয়াতে আল-ওয়াসীত ঠিক এ কথাই বলে, আর যোগ করে: আল্লাহর পক্ষ থেকে এলে তা নিশ্চিত ঘটবে, কারণ তা আসে সবচেয়ে বড় দাতার কাছ থেকে। আরও দুজন অন্য জায়গায় প্রায় একই কথা বলেন। ৯:১০২ আয়াতে তাবারী প্রথমে এর অর্থ করেন ‘হয়তো’, তারপর বলেন, আল্লাহর পক্ষ থেকে এলে তা অবধারিত। ৪:৯৯ আয়াতে বাগাভীও তা-ই বলেন, কারণসহ: শব্দটি আশা জাগায়, আর আল্লাহ কোনো বান্দার মনে আশা জাগালে তাকে সেখানে পৌঁছে দেন। এ দুটি কথা ওই আয়াতগুলোর জন্য লেখা, ৯:১০২ ও ৪:৯৭-এর তাদাব্বুরে তা আছে।"
+          },
+          {
+            "en": "The commentators also point to what happened. Allah did that with them, at-Tabari writes: many of them accepted Islam and became the believers' allies. He cites Ibn Zayd, who says of these idolaters that Allah has done it. As-Sa'di finds in the verse an indication and glad news that some who were then enemies would accept Islam; it came about, he adds, and praise is due to Allah. Ma'arif al-Qur'an calls it a prophecy fulfilled. Those who first heard it, though, had no such page to turn to. They had the word perhaps, and the Lord who said it.",
+            "bn": "কী ঘটেছিল, তাফসীরকারেরা তা-ও দেখান। তাবারী লেখেন, আল্লাহ তাদের বেলায় তা-ই করেছেন। তাদের অনেকে ইসলাম গ্রহণ করে মুমিনদের মিত্র হয়ে গেছে। তিনি ইবন যায়দের কথা আনেন, এই মুশরিকদের ব্যাপারে আল্লাহ তা করেই দিয়েছেন। সা'দী আয়াতে পান ইশারা ও সুসংবাদ: তখন যারা শত্রু ছিল, তাদের কেউ কেউ ইসলাম গ্রহণ করবে। তা ঘটেছে, আর প্রশংসা আল্লাহরই, এ কথাও তিনি জুড়ে দেন। মাআরিফুল কুরআন একে বলে পূর্ণ হওয়া ভবিষ্যদ্বাণী। তবে প্রথম যাঁরা শুনেছিলেন, তাঁদের সামনে এমন কোনো লেখা ছিল না। তাঁদের ছিল শুধু ‘হয়তো’ শব্দটি, আর যিনি তা বলেছেন, তিনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Came Across",
+          "bn": "ওপার থেকে যাঁরা এলেন"
+        },
+        "p": [
+          {
+            "en": "Minhum, of them: which people? At-Tabari says Allah's enemies among the idolaters of Quraysh. Al-Baghawi says the disbelievers of Makkah. The Muyassar brings it closest to home: your own relatives among the idolaters. Al-Qurtubi takes the affection to mean that the disbeliever accepts Islam, and he gives names. Some of them became Muslim after the conquest of Makkah and the Muslims mixed with them, such as Abu Sufyan ibn Harb, al-Harith ibn Hisham, Suhayl ibn 'Amr and Hakim ibn Hizam (RA). Al-Baghawi adds that they became allies and brothers, and that the two sides intermarried.",
+            "bn": "মিনহুম, ‘তাদের মধ্যে’: কাদের? তাবারী বলেন, কুরাইশের মুশরিকদের মধ্যে যারা আল্লাহর শত্রু। বাগাভী বলেন, মক্কার কাফিররা। মুয়াসসার কথাটা একেবারে ঘরের কাছে আনে: তোমাদেরই মুশরিক আত্মীয়রা। কুরতুবীর মতে এই ভালোবাসার মানে কাফিরের ইসলাম গ্রহণ, আর তিনি নামও দেন। মক্কা বিজয়ের পর তাদের কিছু লোক মুসলিম হন, মুসলমানরা তাঁদের সঙ্গে মিশে যান। যেমন আবু সুফিয়ান ইবন হারব, হারিস ইবন হিশাম, সুহাইল ইবন আমর ও হাকীম ইবন হিযাম (রাঃ)। বাগাভী যোগ করেন, তাঁরা মিত্র ও ভাই হয়ে গেলেন, দুই পক্ষে বিয়েশাদিও হলো।"
+          },
+          {
+            "en": "On the number they speak differently. As-Sa'di says some of the idolaters, at-Tabari and al-Baghawi say many, and Ma'arif al-Qur'an, citing Tafsir Mazhari, says that apart from those who were killed, the rest of the people became Muslims; it joins this to 110:2. On the time, Ibn Zayd, al-Qurtubi and Ma'arif all point to the conquest of Makkah. Three of al-Qurtubi's four names also stand in as-Sa'di's list, given at 3:128, of chiefs who had once been prayed against and whom Allah later guided. As-Sa'di follows those names with a prayer: may Allah be pleased with them.",
+            "bn": "সংখ্যার ব্যাপারে তাঁদের কথা আলাদা। সা'দী বলেন মুশরিকদের কেউ কেউ, তাবারী ও বাগাভী বলেন অনেকে। মাআরিফুল কুরআন তাফসীরে মাযহারীর বরাতে বলে, যারা নিহত হয়েছিল তারা ছাড়া বাকি লোকেরা মুসলিম হয়ে যায়, আর কথাটি জুড়ে দেয় ১১০:২-এর সঙ্গে। সময়ের ব্যাপারে ইবন যায়দ, কুরতুবী ও মাআরিফুল কুরআন সবাই মক্কা বিজয়ের কথা বলেন। সা'দী এক জায়গায় সেই নেতাদের নাম দিয়েছেন, যাঁদের বিরুদ্ধে একসময় দোয়া হয়েছিল, পরে আল্লাহ যাঁদের পথ দেখান। ৩:১২৮-এ সে তালিকা আছে, আর কুরতুবীর চারটি নামের তিনটিই সেখানে মেলে। সেই নামগুলোর পরে সা'দী দোয়া করেন: আল্লাহ তাঁদের প্রতি সন্তুষ্ট হোন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was It One Marriage?",
+          "bn": "কথাটা কি একটি বিয়ে নিয়ে?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also records, under it is said, a narrower reading: the affection is the marriage of the Prophet ﷺ to Umm Habiba (RA), the daughter of Abu Sufyan (RA), after which her father's hostility softened. He gives it again as a saying of Ibn 'Abbas (RA), without a chain, and there the affection is placed after the conquest. Ibn Kathir relays from Muqatil ibn Hayyan that the verse came down about Abu Sufyan, the marriage being the affection between the two men. The reflection on 41:34 meets a similar report from the same Muqatil.",
+            "bn": "কুরতুবী ‘বলা হয়’ বলে আরেকটি সংকীর্ণ ব্যাখ্যাও আনেন। এতে ভালোবাসা মানে আবু সুফিয়ান (রাঃ)-এর মেয়ে উম্মে হাবীবা (রাঃ)-এর সঙ্গে নবী ﷺ-এর বিয়ে, যার পর তাঁর বাবার শত্রুতা নরম হয়ে আসে। কথাটি তিনি আবার আনেন ইবন আব্বাস (রাঃ)-এর উক্তি হিসেবে, সনদ ছাড়া, আর সেখানে এই ভালোবাসার সময় বলা হয়েছে মক্কা বিজয়ের পর। ইবন কাসীর মুকাতিল ইবন হাইয়ান থেকে বর্ণনা করেন, আয়াতটি নাযিল হয়েছে আবু সুফিয়ানকে নিয়ে, আর বিয়েটিই দুজনের মাঝের সেই ভালোবাসা। ৪১:৩৪-এর তাদাব্বুরে একই মুকাতিলের কাছাকাছি একটি বর্ণনা আছে।"
+          },
+          {
+            "en": "Ibn Kathir says this view needs a second look. The marriage took place before the conquest, he writes, while Abu Sufyan accepted Islam only on the night of the conquest, without dispute. He finds better a report that Ibn Abi Hatim carries from Ibn Shihab about Abu Sufyan's later service to Islam, in which Ibn Shihab counts him among those about whom Allah sent this verse down. Ibn Shihab names no source for it. So one reading looks to a whole people, another to one household, and a third to one man's later years. They are left here under their own names.",
+            "bn": "ইবন কাসীরের মতে এ কথা আবার ভেবে দেখার মতো। তিনি লেখেন, বিয়েটি হয়েছিল মক্কা বিজয়ের আগে, অথচ আবু সুফিয়ান ইসলাম গ্রহণ করেন বিজয়ের রাতেই, এতে কোনো দ্বিমত নেই। তাঁর কাছে বেশি ভালো মনে হয় ইবন আবী হাতিমের আনা একটি বর্ণনা, ইবন শিহাব থেকে। সেটি আবু সুফিয়ানের পরের জীবনে ইসলামের খেদমত নিয়ে। ইবন শিহাব সেখানে তাঁকে তাঁদের একজন গণ্য করেন, যাঁদের নিয়ে আল্লাহ এ আয়াত নাযিল করেছেন। কার কাছে শুনেছেন, ইবন শিহাব তা বলেননি। তাহলে এক ব্যাখ্যা দেখে গোটা একটি জনগোষ্ঠীকে, আরেকটি একটি পরিবারকে, তৃতীয়টি একজন মানুষের শেষ জীবনকে। যাঁর কথা, তাঁর নামেই এখানে রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Hind Said to Him",
+          "bn": "হিন্দ (রাঃ) তাঁকে যা বললেন"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here bring no hadith in which the Prophet ﷺ explains this verse. A general narration in Sahih al-Bukhari (7161), not attached to it, lets us hear such a change in the first person. 'A'ishah (RA) reports that Hind bint 'Utbah (RA) came and said: \"O Allah's Messenger (ﷺ)! By Allah, there was no family on the surface of the earth, I like to see in degradation more than I did your family, but today there is no family on the surface of the earth whom I like to see honored more than yours.\" The narration then moves to her question about household money; 60:12 tells that ruling.",
+            "bn": "এখানে পড়া তাফসীরগুলো এমন কোনো হাদীস আনেনি, যেখানে নবী ﷺ এ আয়াতের ব্যাখ্যা দিয়েছেন। সহীহ বুখারীর একটি সাধারণ বর্ণনায় (৭১৬১) এমন বদলের কথা শোনা যায় মানুষটির নিজের মুখেই, তবে তা এ আয়াতের সঙ্গে যুক্ত নয়। আয়েশা (রাঃ) জানান, হিন্দ বিনতে উতবা (রাঃ) এসে বললেন: ‘হে আল্লাহর রাসূল! আল্লাহর কসম, পৃথিবীর বুকে এমন কোনো পরিবার ছিল না, যার লাঞ্ছনা আমার কাছে আপনার পরিবারের লাঞ্ছনার চেয়ে বেশি প্রিয় ছিল। আর আজ পৃথিবীর বুকে এমন কোনো পরিবার নেই, যার সম্মান আমার কাছে আপনার পরিবারের সম্মানের চেয়ে বেশি প্রিয়।’ (আমাদের অনুবাদ) এরপর বর্ণনাটি যায় সংসারের খরচ নিয়ে তাঁর প্রশ্নে। সে বিধান আছে ৬০:১২-এর তাদাব্বুরে।"
+          },
+          {
+            "en": "She was the wife of Abu Sufyan (RA), as Muslim's narration (1714) says, so her words come from the very household the last section spoke of. She does not soften the old feeling or explain it away. She sets it beside the new one and lets the distance show. Thumama ibn Uthal (RA), a man of Banu Hanifa, told the Prophet ﷺ of a like reversal, and the reflection on 47:4 quotes him. Neither of them says how a heart travels so far. The verse says only who can make it travel, and that is where its next words go.",
+            "bn": "মুসলিমের বর্ণনায় (১৭১৪) আছে, তিনি আবু সুফিয়ান (রাঃ)-এর স্ত্রী। অর্থাৎ আগের অংশে যে পরিবারের কথা এসেছে, এ কথা সেই ঘর থেকেই উঠে আসা। পুরোনো অনুভূতিকে তিনি নরম করে বলেননি, অজুহাতও দেননি। নতুনটির পাশে সেটিকে রেখে দিয়েছেন, দূরত্বটা আপনিই চোখে পড়ে। বনু হানীফার সুমামা ইবন উসাল (রাঃ)-ও নবী ﷺ-কে এমনই এক বদলের কথা বলেছিলেন, ৪৭:৪-এর তাদাব্বুরে তাঁর কথাগুলো আছে। একটা মন এত দূর পথ কীভাবে পাড়ি দেয়, দুজনের কেউ তা বলেননি। আয়াত শুধু বলে কে তা পারেন, আর পরের শব্দগুলো সেদিকেই যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Able to Turn a Heart",
+          "bn": "মন ঘোরানোর ক্ষমতা যাঁর"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu qadir: and Allah is able. At-Tabari keeps the name tied to the sentence before it: He has the power to put affection between you and the idolaters you have held as enemies. Ibn Kathir widens it to whatever He wills of bringing together things that repel each other and differ, so that He joins hearts after enmity and hardness and they are united. As-Sa'di says He is able to do everything, and that this includes guiding hearts and turning them from state to state. The name answers a listener who has looked across and thought: not them.",
+            "bn": "ওয়াল্লাহু কাদীর: আর আল্লাহ সক্ষম। তাবারী নামটিকে আগের বাক্যের সঙ্গেই বেঁধে রাখেন: যে মুশরিকদের তোমরা শত্রু জেনেছ, তাদের আর তোমাদের মাঝে ভালোবাসা গড়ার ক্ষমতা তাঁর আছে। ইবন কাসীর পরিধি বাড়ান। যা একে অন্যকে দূরে ঠেলে, যা পরস্পর আলাদা, তিনি চাইলে তা-ও একত্র করেন। শত্রুতা আর কঠোরতার পরে তিনি মনগুলো জুড়ে দেন, তখন তা এক হয়ে যায়। সা'দী বলেন, তিনি সবকিছুই পারেন, আর অন্তরকে হেদায়েত দেওয়া, এক অবস্থা থেকে আরেক অবস্থায় ঘুরিয়ে দেওয়া তারই অংশ। ওপারের দিকে তাকিয়ে যে শ্রোতা ভেবেছে ‘ওরা তো কখনোই নয়’, এ নাম তারই জবাব।"
+          },
+          {
+            "en": "Ibn Kathir's proof is something the believers of Madinah had already lived through. He cites 3:103, 8:62 and 8:63, where Allah joins hearts once at enmity, and the Prophet's ﷺ address to the Ansar; the reflections on 3:102 and 8:63 tell that story. He adds a line from an unnamed poet: 'Allah may bring two scattered ones together after they had felt quite sure they would never meet' (our translation). He also cites, as a hadith, a line on keeping love and dislike within measure. At-Tirmidhi (1997) calls it gharib, and says what is sound from 'Ali (RA) is that the words are his own, so it is only mentioned.",
+            "bn": "ইবন কাসীরের প্রমাণ এমন কিছু, যা মদীনার মুমিনরা নিজেদের জীবনেই দেখেছিলেন। তিনি আনেন ৩:১০৩, ৮:৬২ ও ৮:৬৩, যেখানে একসময়ের শত্রু মনগুলোকে আল্লাহ জুড়ে দেন, আর আনেন আনসারদের উদ্দেশে নবী ﷺ-এর ভাষণ। সে কাহিনি আছে ৩:১০২ ও ৮:৬৩-এর তাদাব্বুরে। নাম না বলে এক কবির একটি পঙ্‌ক্তিও দেন: ‘আল্লাহ কখনো দুই বিচ্ছিন্নকে মিলিয়ে দেন, অথচ তারা প্রায় নিশ্চিত ছিল যে আর দেখা হবে না’ (আমাদের অনুবাদ)। ভালোবাসা ও অপছন্দকে মাত্রার মধ্যে রাখা নিয়ে একটি কথাও তিনি হাদীস হিসেবে আনেন। তিরমিযী (১৯৯৭) একে গরীব বলেন, আর জানান, আলী (রাঃ) থেকে সহীহ হলো এটি তাঁর নিজের কথা। তাই এখানে শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiveness Facing Both Ways",
+          "bn": "ক্ষমা দুই দিকেই খোলা"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu ghafurun rahim: and Allah is Forgiving, Merciful. Whose sin is in view? At-Tabari looks at the believers' own side: Allah forgives the sin of whoever extended affection to the idolaters, once he repents of it, and is too merciful to punish such people after their repentance. Ibn Kathir looks across: Allah forgives the disbelievers their disbelief when they repent of it, turn back to their Lord and submit to Him. He then opens it to everyone who turns to Allah in repentance, from any sin at all.",
+            "bn": "ওয়াল্লাহু গাফূরুর রাহীম: আর আল্লাহ ক্ষমাশীল, দয়ালু। কার গুনাহের কথা এখানে? তাবারী তাকান মুমিনদের নিজেদের দিকে। যে মুশরিকদের দিকে ভালোবাসা বাড়িয়ে দিয়েছিল, সে তওবা করলে আল্লাহ তার গুনাহ মাফ করেন, আর তওবার পরে তাদের শাস্তি দেন না, এ তাঁর দয়া। ইবন কাসীর তাকান ওপারে। কাফিররা কুফর থেকে তওবা করলে, রবের দিকে ফিরে এসে তাঁর কাছে নিজেদের সঁপে দিলে আল্লাহ তাদের কুফরও মাফ করেন। এরপর তিনি দরজাটা সবার জন্য খুলে দেন: যে-ই তওবা করে তাঁর দিকে ফেরে, গুনাহ যা-ই হোক।"
+          },
+          {
+            "en": "Others name no side. Qatada, in at-Tabari, says He forgives many sins and is merciful to His servants, and the Muyassar also says simply His servants. As-Sa'di writes that no sin is too great for Him to forgive and no fault too large for Him to cover, and he recites 39:53, which has its own reflection. Put next to each other, these comments let the two names stand over both camps: the believer who had leaned the wrong way, and the enemy who comes across. That joining is ours. An affection built by Allah would need pardon on each side of it.",
+            "bn": "অন্যরা কোনো পক্ষের নাম নেন না। তাবারীর আনা কাতাদার কথায়, তিনি অনেক গুনাহ মাফ করেন, বান্দাদের প্রতি তিনি দয়ালু। মুয়াসসারও শুধু বলে, তাঁর বান্দাদের প্রতি। সা'দী লেখেন, কোনো গুনাহ এত বড় নয় যে তিনি তা মাফ করতে পারেন না, কোনো দোষ এত বড় নয় যে তিনি তা ঢাকতে পারেন না। এরপর তিনি পড়েন ৩৯:৫৩, যার আলাদা তাদাব্বুর আছে। কথাগুলো পাশাপাশি রাখলে নাম দুটি দুই শিবিরের উপরেই থাকে: যে মুমিন ভুল দিকে ঝুঁকেছিল, আর যে শত্রু এপারে চলে আসে। এভাবে মেলানোটা আমাদের। আল্লাহ যে ভালোবাসা গড়েন, তার দুই পাশেই ক্ষমার দরকার পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope Without a Date",
+          "bn": "দিনক্ষণ না জানা আশা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks to the first believers about the people of Makkah who opposed them, and the commentators explain the affection through what happened to those people. It describes what the text describes. It licenses nothing against any living person or community, it gives no one the right to call a neighbour an enemy, and it is no plan for anyone's politics today. Nor does decency have to wait for hearts to change. The very next verse, 60:8, leaves kindness and justice open toward those who have not fought the believers over religion or driven them out.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি প্রথম যুগের মুমিনদের বলছে মক্কার সেই লোকদের কথা, যারা তাঁদের বিরোধিতা করেছিল। তাফসীরকারেরাও এই ভালোবাসার ব্যাখ্যা দেন তাদের জীবনে যা ঘটেছিল তা দিয়েই। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এটি দেয় না। প্রতিবেশীকে শত্রু বলার অধিকার কাউকে দেয় না, আজকের কারও রাজনীতির নকশাও এটি নয়। আর ভালো ব্যবহার কারও মন বদলানোর অপেক্ষায় থাকে না। ঠিক পরের আয়াত ৬০:৮ সদাচার ও ইনসাফের পথ খোলা রাখে তাদের প্রতি, যারা দীনের কারণে মুমিনদের সঙ্গে লড়েনি, ঘরছাড়াও করেনি।"
+          },
+          {
+            "en": "What a reader can carry away is smaller and closer. 41:34 tells us our part, to answer with what is better. This verse tells us which part is not ours. Someone at odds with me may have been hurtful, and hope does not ask me to call that harmless or to walk back into harm. It asks me not to write the last line. I can leave unsaid the sentence that could never be taken back, ask Allah to guide that person and to mend me, and stay ready. The verse gave its first hearers no date. It gave them His name, three times in a single short line.",
+            "bn": "পাঠক যা সঙ্গে নিতে পারেন, তা আরও ছোট, আরও কাছের। ৪১:৩৪ আমাদের কাজটা বলে দেয়: জবাব দাও উত্তম দিয়ে। এ আয়াত বলে দেয় কোন কাজটা আমাদের নয়। যার সঙ্গে আমার বিরোধ, সে হয়তো সত্যিই কষ্ট দিয়েছে। আশা আমাকে সে কষ্টকে তুচ্ছ বলতে বলে না, আবার ক্ষতির মুখে ফিরে যেতেও বলে না। শুধু বলে, শেষ লাইনটা তুমি লিখো না। যে কথা একবার বললে আর ফেরানো যায় না, তা না বলে থাকতে পারি। তার হেদায়েত আর নিজের সংশোধন আল্লাহর কাছে চাইতে পারি, মনটা তৈরি রাখতে পারি। প্রথম শ্রোতাদের আয়াতটি কোনো দিনক্ষণ দেয়নি। দিয়েছে তাঁর নাম, ছোট্ট এক আয়াতে তিনবার।"
+          }
+        ]
+      }
+    ]
+  },
   "60:8": {
     "sections": [
       {

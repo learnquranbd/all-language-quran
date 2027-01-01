@@ -78881,6 +78881,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for the gifts that never miss a day, the sun, the moon, the night and the day, and keep one small good deed just as steadily for His sake.",
     "lessonBn": "যে নিয়ামত একদিনও বাদ যায় না, সেই সূর্য, চাঁদ, রাত আর দিনের জন্য আল্লাহর শুকরিয়া আদায় করুন, আর তাঁরই জন্য ছোট একটি নেক আমল তেমনি নিয়ম করে ধরে রাখুন।"
+  },
+  "60:7": {
+    "reflectionEn": "Obeying Allah had cost these believers people they loved. Fathers, sons and cousins now stood on the other side. Into that ache comes a short verse: perhaps Allah will put affection between you and those of them you hold as enemies. It does not say how, or when. It does not pretend the quarrel was about nothing. It takes the ending out of their hands and leaves it with Him: He is able, and He is Forgiving, Merciful. I think of the face I have already filed under never. I know what that person did. I do not know what Allah may yet do with them, or with me. So I keep my anger from becoming a final verdict, and I leave room for a better ending.",
+    "reflectionBn": "আল্লাহর কথা মানতে গিয়ে এই মুমিনরা আপনজনদের হারিয়েছিলেন। বাবা, ছেলে, চাচাতো ভাই তখন দাঁড়িয়ে আছে উল্টো দিকে। সেই কষ্টের মধ্যে এল ছোট্ট এক আয়াত: হয়তো আল্লাহ তোমাদের আর তাদের মধ্যে যাদের তোমরা শত্রু জেনেছ, তাদের মাঝে ভালোবাসা গড়ে দেবেন। কীভাবে, কবে, তা বলা হয়নি। বিরোধটা যে তুচ্ছ ছিল, এমন ভানও নেই। শুধু শেষটা তাঁদের হাত থেকে তুলে আল্লাহর হাতে রাখা হলো: তিনি সক্ষম, তিনি ক্ষমাশীল, দয়ালু। আমার মনে পড়ে সেই মুখটা, যাকে আমি ‘আর কখনো নয়’ বলে সরিয়ে রেখেছি। সে কী করেছে তা আমি জানি। আল্লাহ তাকে নিয়ে, কিংবা আমাকে নিয়ে, সামনে কী করবেন তা জানি না। তাই রাগকে শেষ রায় হতে দিই না, ভালো একটা সমাপ্তির জন্য জায়গা রেখে দিই।",
+    "pointsEn": [
+      "Whose name have I quietly filed under never, and who gave me the right to close that file?",
+      "What have I said in anger that would make it hard for someone to come back to me?",
+      "When doing right by Allah costs me someone's company, do I bring Him that sadness or hide it?",
+      "Do I pray for the guidance of people who dislike me, or only for relief from them?",
+      "If Allah softened a heart towards me today, would mine be ready to receive it?"
+    ],
+    "pointsBn": [
+      "কার নাম আমি চুপচাপ ‘আর কখনো নয়’-এর খাতায় তুলে রেখেছি? সে খাতা বন্ধ করার অধিকার আমাকে কে দিল?",
+      "রাগের মাথায় এমন কী বলেছি, যার কারণে কারও পক্ষে আমার কাছে ফিরে আসা কঠিন হয়ে গেছে?",
+      "আল্লাহর কথা মানতে গিয়ে কারও সঙ্গ হারালে সেই মন খারাপটা কি তাঁকে বলি, নাকি লুকিয়ে রাখি?",
+      "যারা আমাকে অপছন্দ করে, তাদের হেদায়েতের জন্য কি দোয়া করি, নাকি শুধু তাদের হাত থেকে রেহাই চাই?",
+      "আল্লাহ আজ কারও মন আমার দিকে নরম করে দিলে আমার মন কি তা গ্রহণ করতে তৈরি?"
+    ],
+    "lessonEn": "Never treat an enmity as final: Allah is able to turn hearts and ready to forgive, so leave room for the person against you to become dear.",
+    "lessonBn": "কোনো শত্রুতাকেই শেষ কথা ভাববেন না। অন্তর ঘোরানোর ক্ষমতা আল্লাহর, ক্ষমাও তাঁরই কাছে। তাই আজ যে বিপক্ষে, কাল সে আপন হতে পারে, সেই জায়গাটুকু রেখে দিন।"
   }
 };
 
