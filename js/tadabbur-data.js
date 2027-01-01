@@ -77501,6 +77501,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What looks far to you is not far for the One who made you the first time. Do not push His promise out of sight; bring it into today's choices.",
     "lessonBn": "আপনার চোখে যা দূর, যিনি আপনাকে প্রথমবার বানিয়েছেন তাঁর কাছে তা দূর নয়। তাঁর ওয়াদাকে চোখের আড়ালে ঠেলে দেবেন না, আজকের সিদ্ধান্তেই তাকে জায়গা দিন।"
+  },
+  "66:2": {
+    "reflectionEn": "Some sentences leave the mouth in a second and then stand in the way for years. I will never go there again. I swear I am done with that. Later the heart softens, a better course appears, and my own words are blocking the road. This verse tells believers that Allah has already laid down a way out of their oaths. Already: before I spoke, before I regretted it. That does not mean shrugging and forgetting, for an oath in His name has weight. Nor does it mean staying tied up and calling that loyalty. Then the verse says who He is to us: our Protector, Knowing, Wise. Which of my words am I still hiding behind, when He has shown me how to put them right?",
+    "reflectionBn": "কিছু কথা মুখ থেকে বেরোয় এক মুহূর্তে, তারপর পথ আটকে দাঁড়িয়ে থাকে বছরের পর বছর। ওখানে আর কোনোদিন যাব না। কসম, ওটা আমার শেষ। পরে মন নরম হয়, আরও ভালো পথ চোখে পড়ে, অথচ রাস্তা জুড়ে পড়ে আছে নিজেরই কথা। এ আয়াত মুমিনদের জানায়, কসম থেকে বেরোনোর পথ আল্লাহ আগেই ঠিক করে রেখেছেন। আমার মুখ খোলারও আগে, আফসোস করারও আগে। কাঁধ ঝাঁকিয়ে ভুলে যাওয়া সে পথ নয়। তাঁর নামে খাওয়া কসমের ওজন আছে। আবার বাঁধা পড়ে থেকে তাকে বিশ্বস্ততা বলাও সে পথ নয়। তারপর আয়াত জানায় তিনি আমাদের কে: অভিভাবক, সর্বজ্ঞ, প্রজ্ঞাময়। ঠিক করে নেওয়ার উপায় তো তিনি দেখিয়ে দিয়েছেন। তবু নিজের কোন কথার আড়ালে আমি এখনো লুকিয়ে আছি?",
+    "pointsEn": [
+      "Is there something good I have stopped doing only because I once said I never would?",
+      "How often do I bring Allah's name into a sentence just to win an argument or end one?",
+      "When I find I was wrong to swear, do I look for the proper way to put it right, or hope it will be forgotten?",
+      "Does it change how I feel about a rule when I remember that it comes from my Protector?",
+      "Who in my family is still waiting on the far side of something I said in anger?"
+    ],
+    "pointsBn": [
+      "এমন কোনো ভালো কাজ কি আছে, যা আমি ছেড়ে দিয়েছি শুধু একবার 'আর কখনো করব না' বলেছিলাম বলে?",
+      "তর্কে জিততে বা তর্ক থামাতে আমি কত ঘন ঘন আল্লাহর নাম টেনে আনি?",
+      "কসমটা খাওয়া ঠিক হয়নি বুঝতে পারলে আমি কি শুধরে নেওয়ার সঠিক পথ খুঁজি, নাকি আশায় থাকি সবাই ভুলে যাবে?",
+      "বিধানটা এসেছে আমার অভিভাবকের কাছ থেকে, এ কথা মনে পড়লে বিধানের প্রতি আমার মনোভাব কি বদলায়?",
+      "রাগের মাথায় বলা কোনো কথার ওপারে পরিবারের কে এখনো অপেক্ষা করে আছে?"
+    ],
+    "lessonEn": "Do not let your own rash oath keep you from what is better; Allah has laid down a way to be released, so take it properly, and swear less.",
+    "lessonBn": "ঝোঁকের মাথায় খাওয়া কসম যেন আপনাকে ভালো কাজ থেকে আটকে না রাখে। মুক্তির পথ আল্লাহই ঠিক করে দিয়েছেন, সে পথ ঠিকমতো ধরুন, আর কসম খান কম।"
   }
 };
 

@@ -155,6 +155,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "66:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Singular to Everyone",
+          "bn": "এক ঘরের ঘটনা, সবার বিধান"
+        },
+        "p": [
+          {
+            "en": "Qad farada-llahu lakum tahillata aymanikum: Allah has already ordained for you the release of your oaths. The verse has eleven Arabic words, and its first surprise is a small one. 66:1 spoke to the Prophet ﷺ alone: you forbid, lawful for you, your wives, each in the singular. Here the address opens out. For you, your oaths and your Mawla are all plural. At-Tabari explains the first part with the words O people and the next with O believers, and the Muyassar also writes O believers.",
+            "bn": "কাদ ফারাদাল্লাহু লাকুম তাহিল্লাতা আইমানিকুম: আল্লাহ তোমাদের জন্য তোমাদের কসম থেকে মুক্ত হওয়ার বিধান দিয়েই রেখেছেন। আয়াতে আরবি শব্দ ১১টি। শুরুতেই চোখে পড়ে ছোট একটা বদল। ৬৬:১ কথা বলেছিল শুধু নবী ﷺ-এর সঙ্গে: আপনি হারাম করছেন, আপনার জন্য হালাল, আপনার স্ত্রীরা। এখানে সম্বোধন ছড়িয়ে যায় সবার দিকে। তোমাদের জন্য, তোমাদের কসম, তোমাদের মাওলা, সবই বহুবচন। তাবারী প্রথম অংশের ব্যাখ্যায় বলেন 'হে মানুষ', পরের অংশে 'হে মুমিনগণ'। মুয়াসসারও লেখে 'হে মুমিনগণ'।"
+          },
+          {
+            "en": "So a moment in the Prophet's ﷺ home becomes a provision for everyone. What that moment was, and how the accounts differ, is told in the reflection on 66:1. One remark is enough here. In at-Tabari's pages on that verse, Qatada relays from ash-Sha'bi that the Prophet ﷺ had both forbidden something to himself and sworn: the reproach was for the forbidding, and the expiation came for the oath. On that account the two verses do two things. The first asks why a lawful thing was given up, and ours shows the way back to it.",
+            "bn": "এভাবে নবী ﷺ-এর ঘরের একটি মুহূর্ত সবার জন্য এক ব্যবস্থা হয়ে গেল। মুহূর্তটা কী ছিল, বর্ণনাগুলো কোথায় আলাদা, তা আছে ৬৬:১ আয়াতের আলোচনায়। এখানে একটা কথাই যথেষ্ট। সে আয়াতের ব্যাখ্যায় তাবারী কাতাদার সূত্রে শা'বীর কথা আনেন: নবী ﷺ নিজের জন্য কিছু হারামও করেছিলেন, কসমও খেয়েছিলেন। অনুযোগ ছিল হারাম করা নিয়ে, আর কাফফারা এলো কসমের জন্য। এ বর্ণনা ধরলে দুই আয়াতের কাজ দুটি। প্রথমটি জানতে চায় হালাল জিনিস কেন ছাড়া হলো, আর আমাদের আয়াত দেখায় সেখানে ফেরার পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Opening Written as Law",
+          "bn": "বিধান হয়ে আসা খোলা পথ"
+        },
+        "p": [
+          {
+            "en": "What does farada mean here? The commentators give close but different answers. At-Tabari says bayyana: He made the release of your oaths clear to you and defined it for you. Al-Baghawi says He made clear and made binding that you expiate them when you break them. The Muyassar chooses shara'a, He laid it down as law, and as-Sa'di has He laid down and measured out. Put together, they describe something settled: nobody has to invent a way out of an oath.",
+            "bn": "এখানে ফারাদা মানে কী? তাফসীরকারদের উত্তরগুলো কাছাকাছি, তবে হুবহু এক নয়। তাবারী বলেন বাইয়ানা: তোমাদের কসম থেকে মুক্তির উপায় তিনি স্পষ্ট করেছেন, তার সীমাও বেঁধে দিয়েছেন। বাগাভীর কথায়, কসম ভাঙলে কাফফারা দিতে হবে, এটা তিনি স্পষ্ট করেছেন এবং আবশ্যক করেছেন। মুয়াসসার নেয় শারাআ শব্দটি, অর্থাৎ বিধান দিয়েছেন। সা'দী বলেন, বিধান দিয়েছেন ও পরিমাণ ঠিক করেছেন। সব মিলিয়ে ছবিটা পাকাপোক্ত এক ব্যবস্থার। কসম থেকে বেরোনোর পথ কাউকে নিজে বানাতে হয় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the verse as a reminder: where breaking an oath is necessary or better, Allah has prescribed a way to be absolved of it by expiation, and other verses give the details. Something else can be noticed, and the thought is our own. In 33:50 this verb comes with 'alayhim, what We have ordained upon them. Here it comes with lakum, for you. We tend to hear an obligation as a weight on the shoulders. Here what is ordained opens a door.",
+            "bn": "মাআরিফুল কুরআনের কাছে এ আয়াত এক স্মরণ করিয়ে দেওয়া: কসম ভাঙা যেখানে জরুরি বা বেশি ভালো, সেখানে কাফফারা দিয়ে দায়মুক্ত হওয়ার পথ আল্লাহ ঠিক করে দিয়েছেন, বিস্তারিত আছে অন্য আয়াতে। আরেকটা জিনিস চোখে পড়ে, ভাবনাটা আমাদের নিজেদের। ৩৩:৫০ আয়াতে এ ক্রিয়ার সঙ্গে আছে আলাইহিম, অর্থাৎ তাদের উপর যা ফরজ করেছি। এখানে আছে লাকুম, তোমাদের জন্য। ফরজ শুনলেই আমাদের মনে আসে কাঁধে চাপানো বোঝা। অথচ এখানে যা ঠিক করে দেওয়া হলো, তা দরজা খুলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Knot and Its Loosing",
+          "bn": "বাঁধন আর বাঁধন খোলা"
+        },
+        "p": [
+          {
+            "en": "The key word is tahilla. Al-Qurtubi explains its build: it was tahlila, and the two lams merged; it belongs to the same pattern as tasmiya, naming, and tawsiya, enjoining. So it means the releasing of the oath. Then he gives a picture: \"It is as if the oath is a knot, and the expiation an untying\" (our translation). On another explanation he relays, the expiation is called tahilla because it makes lawful to the swearer what he had forbidden himself; once he has expiated, he is like someone who never swore.",
+            "bn": "মূল শব্দটি তাহিল্লাহ। কুরতুবী এর গড়ন বুঝিয়ে দেন: আসলে ছিল তাহলিলাহ, দুই লাম মিশে এক হয়েছে। তাসমিয়াহ (নাম দেওয়া) আর তাওসিয়াহ (অসিয়ত করা) একই ছাঁচের শব্দ। তাই এর অর্থ কসম খুলে দেওয়া। তারপর তিনি একটা ছবি আঁকেন: \"কসম যেন এক গিঁট, আর কাফফারা সেই গিঁট খোলা\" (আমাদের অনুবাদ)। আরেকটি ব্যাখ্যাও তিনি তুলে ধরেন। কাফফারাকেই তাহিল্লাহ বলা হয়, কারণ কসমকারী নিজের জন্য যা হারাম করেছিল, কাফফারা তা হালাল করে দেয়। কাফফারা দিয়ে দিলে সে এমন, যেন কসমই খায়নি।"
+          },
+          {
+            "en": "In 5:89 the oaths people are held to are the ones they have bound, and the reflection there follows al-Qurtubi's comparison with a tied rope. Our verse, as we see it, holds the other end of that rope. The word tahilla comes only here in the Qur'an. It is heard again in the Arabic of a hadith in al-Bukhari (6656), illa tahillata-l-qasam, about a Muslim who has lost three children. That hadith speaks of another oath, not of this verse, and its wording is in the reflection on 19:71.",
+            "bn": "৫:৮৯ আয়াতে মানুষকে দায়ী করা হয় সেই কসমের জন্য, যা তারা বেঁধে নিয়েছে। সেখানকার আলোচনায় কুরতুবীর দেওয়া দড়ি বাঁধার উপমাটি আছে। আমাদের চোখে, এ আয়াত সেই দড়ির অন্য মাথাটা ধরে আছে। তাহিল্লাহ শব্দটি কুরআনে এসেছে শুধু এখানেই। বুখারীর এক হাদীসের (৬৬৫৬) আরবিতে শব্দটি আবার শোনা যায়: ইল্লা তাহিল্লাতাল কাসাম। হাদীসটি সেই মুসলিমকে নিয়ে, যিনি তিনটি সন্তান হারিয়েছেন। সেখানে অন্য এক কসমের কথা, এ আয়াতের নয়। হাদীসের কথাগুলো আছে ১৯:৭১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "And what unties the knot? The Muyassar answers from 5:89: feeding ten needy people, or clothing them, or freeing a slave, and for whoever cannot, a fast of three days. Al-Qurtubi, al-Baghawi and as-Sa'di also point to al-Ma'ida, and the reflection on 5:89 has the details. As-Sa'di adds a distinction. Allah has laid down, he says, both what loosens your oaths before you break them and what expiates them afterwards.",
+            "bn": "গিঁট খোলে কীসে? মুয়াসসার জবাব দেয় ৫:৮৯ থেকে: দশজন মিসকীনকে খাওয়ানো, বা তাদের কাপড় দেওয়া, বা একজন দাস মুক্ত করা। যার সামর্থ্য নেই, তার জন্য তিনটি রোজা। কুরতুবী, বাগাভী আর সা'দীও সূরা মায়িদার দিকে ইঙ্গিত করেন। খুঁটিনাটি আছে ৫:৮৯ আয়াতের আলোচনায়। সা'দী একটা পার্থক্য যোগ করেন। তাঁর কথায়, আল্লাহ দুটোরই বিধান দিয়েছেন: ভাঙার আগে কসম যাতে খুলে যায়, আর ভাঙার পরে যাতে তার কাফফারা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Readings Passed Along",
+          "bn": "কম শোনা দুই ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Under the words it is said, al-Qurtubi passes on two other ways of hearing the phrase. In one, the release is the istithna, the exception a person adds to an oath, which the reflection on 18:23 and 18:24 explains as saying if Allah wills. It is as if He said: from now on, make the exception in what you swear. Some allowed it at any time, even after a while. Most, he says, allow it only when it is joined to the oath itself.",
+            "bn": "'বলা হয়েছে' কথাটি জুড়ে কুরতুবী আরও দুটি ব্যাখ্যা তুলে ধরেন। একটিতে মুক্তির উপায় হলো ইসতিসনা, কসমের সঙ্গে জুড়ে দেওয়া ব্যতিক্রম। ১৮:২৩ ও ১৮:২৪ আয়াতের আলোচনায় এর মানে দেওয়া আছে: 'আল্লাহ চাইলে' বলা। যেন বলা হচ্ছে, এরপর কসম খেলে ব্যতিক্রমটা জুড়ে দিয়ো। কারও কারও মতে যেকোনো সময় তা বলা চলে, কিছুকাল পরে হলেও। তিনি জানান, অধিকাংশের মতে কসমের সঙ্গে লাগোয়া না হলে তা চলে না।"
+          },
+          {
+            "en": "In the other, ayman is not oaths but right hands, as in the phrase what your right hands possess, and the sense is that Mariyah (RA) was lawful to the Prophet ﷺ, so he need not forbid her to himself. This leans on the report that names her, given with the others at 66:1. It speaks from a world where people were held in slavery, and gives no leave to hold anyone. Al-Qurtubi's own opening line is simpler: releasing the oath is expiating it.",
+            "bn": "অন্য ব্যাখ্যায় আইমান মানে কসম নয়, ডান হাত, যেমন আছে 'তোমাদের ডান হাত যার মালিক' কথাটিতে। তখন অর্থ হয়, মারিয়া (রাঃ) নবী ﷺ-এর জন্য হালাল ছিলেন, তাই তাঁকে নিজের জন্য হারাম করার দরকার নেই। এ ব্যাখ্যার ভিত্তি সেই বর্ণনা, যাতে তাঁর নাম এসেছে। ৬৬:১ আয়াতের আলোচনায় অন্য বর্ণনাগুলোর পাশে সেটিও আছে। কথাটা এমন এক সমাজের, যেখানে মানুষকে দাস করে রাখা হতো। কাউকে দাস বানানোর অনুমতি এতে নেই। কুরতুবীর নিজের প্রথম কথাটি সহজ: কসম থেকে মুক্তি মানে তার কাফফারা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did He ﷺ Expiate?",
+          "bn": "নবী ﷺ কি কাফফারা দিয়েছিলেন?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets down two answers. It is said that the Prophet ﷺ expiated his oath. From al-Hasan it is related that he did not, because he had been forgiven what came before and what came after, and the expiation in this surah was a command to his community. The words al-Hasan leans on are those of 48:2, and the reflection there gathers what has been said of them. Al-Qurtubi calls the first answer sounder: the Prophet ﷺ is the one meant, and then the community follows him in it.",
+            "bn": "কুরতুবী দুটি উত্তর রাখেন। একটি হলো, বলা হয় নবী ﷺ তাঁর কসমের কাফফারা দিয়েছিলেন। অন্যটি হাসান থেকে বর্ণিত: তিনি দেননি, কারণ তাঁর আগের ও পরের সব ক্ষমা করে দেওয়া হয়েছিল, আর এ সূরায় কাফফারার আদেশ এসেছে তাঁর উম্মতের জন্য। হাসান যে কথার উপর ভর করেন তা ৪৮:২ আয়াতের, সেখানকার আলোচনায় এ নিয়ে তাফসীরকারদের কথাগুলো আছে। কুরতুবীর মতে প্রথম উত্তরটি বেশি সঠিক: এখানে উদ্দেশ্য নবী ﷺ নিজে, তারপর উম্মত এতে তাঁকে অনুসরণ করে।"
+          },
+          {
+            "en": "Several reports stand on that first side. Al-Qurtubi has from Zayd ibn Aslam and from Muqatil that he freed a slave, and Ma'arif al-Qur'an says the same at 66:1. At-Tirmidhi (1201) has a report naming 'A'ishah (RA) that also mentions expiation, but he judges the version without her name, which has a gap in its chain, to be sounder. Ibn Majah (2072) has it too, with no grading.",
+            "bn": "প্রথম উত্তরের পক্ষে কয়েকটি বর্ণনা আছে। কুরতুবী যায়দ ইবন আসলাম ও মুকাতিল থেকে আনেন যে তিনি একজন দাস মুক্ত করেছিলেন। ৬৬:১ আয়াতের ব্যাখ্যায় মাআরিফুল কুরআনও তা-ই বলে। তিরমিযীতে (১২০১) আয়েশা (রাঃ)-এর নামে আসা এক বর্ণনাতেও কাফফারার উল্লেখ আছে। তবে তিরমিযীর বিচারে যে বর্ণনায় তাঁর নাম নেই, অর্থাৎ যার সনদে ফাঁক আছে, সেটিই বেশি সঠিক। ইবন মাজাহতেও (২০৭২) এটি আছে, মান উল্লেখ ছাড়া।"
+          },
+          {
+            "en": "This article chooses neither answer. Both, as we read them, honour him ﷺ: he was in no need of it, or he did it and became the example. When Ibn 'Abbas (RA) ruled on such words, he recited 33:21, that in the Messenger of Allah you have an excellent example. Al-Baghawi and Ibn Kathir bring that report on our verse, and al-Bukhari's version (4911) is quoted at 66:1. It is a Companion's ruling. None of the commentaries read here explains this verse's words by a saying of the Prophet ﷺ himself.",
+            "bn": "এ লেখা কোনো উত্তর বেছে নেয় না। আমাদের পাঠে দুটোতেই তাঁর ﷺ সম্মান আছে। একটি বলে, তাঁর এর দরকারই ছিল না। অন্যটি বলে, তিনি তা করেছেন আর তাতেই আদর্শ হয়েছেন। এ ধরনের কথার ফতোয়া দিতে গিয়ে ইবন আব্বাস (রাঃ) পড়েছিলেন ৩৩:২১, আল্লাহর রাসূলের মধ্যে তোমাদের জন্য আছে উত্তম আদর্শ। বাগাভী ও ইবন কাসীর আমাদের আয়াতে বর্ণনাটি আনেন। বুখারীর পাঠ (৪৯১১) উদ্ধৃত আছে ৬৬:১ আয়াতের আলোচনায়। এটি একজন সাহাবীর ফতোয়া। এখানে পড়া কোনো তাফসীর এ আয়াতের শব্দের ব্যাখ্যায় খোদ নবী ﷺ-এর কোনো বাণী আনে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is Saying Forbidden an Oath?",
+          "bn": "হারাম বললেই কি কসম?"
+        },
+        "p": [
+          {
+            "en": "Suppose someone says of a lawful food, this is forbidden to me, and never says by Allah. Has he sworn? The commentators differ. Al-Baghawi reports a group for whom it is no oath, so whoever says it of food owes nothing; ash-Shafi'i went this way. For another group it is an oath, just as if he had sworn not to eat, and nothing is due until he eats. That is related from Abu Bakr (RA) and 'A'ishah (RA), and al-Awza'i and Abu Hanifa held it.",
+            "bn": "ধরুন, কেউ হালাল কোনো খাবার নিয়ে বলল, এটা আমার জন্য হারাম, কিন্তু 'আল্লাহর কসম' বলল না। তার কি কসম হয়ে গেল? এ নিয়ে তাফসীরকারদের মত আলাদা। বাগাভী জানান, একদলের কাছে এটা কসম নয়, কাজেই খাবার নিয়ে এমন বললে কিছু দিতে হয় না। শাফিঈ এ মত নিয়েছেন। আরেক দলের কাছে এটা কসম, যেন সে না খাওয়ার কসমই খেয়েছে। তবে না খাওয়া পর্যন্ত তার উপর কিছু আসে না। এ মত আবু বকর (রাঃ) ও আয়েশা (রাঃ) থেকে বর্ণিত, আওযাঈ ও আবু হানীফাও তা-ই বলেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi, speaking for his own school, says food and drink do not become forbidden this way, since the expiation belongs to an oath and not to a forbidding. Ibn Kathir names Ahmad and others who require expiation from whoever forbids himself any permitted thing, and as-Sa'di writes to the same effect. Such words said to a wife are a weightier matter, and the scholars' views on them are many, as 66:1 mentions. None of this decides anyone's case; a person who has really said such words should ask a qualified scholar.",
+            "bn": "কুরতুবী নিজের মাযহাবের পক্ষ থেকে বলেন, এভাবে বললে খাবার বা পানীয় হারাম হয়ে যায় না, কারণ কাফফারা কসমের জন্য, হারাম বলার জন্য নয়। ইবন কাসীর আহমাদ ও অন্য কয়েকজনের মত জানান: বৈধ যেকোনো জিনিস নিজের জন্য হারাম করলে কাফফারা লাগবে। সা'দীর কথাও সেরকম। স্ত্রীকে এমন কথা বলা আরও গুরুতর ব্যাপার, আর তা নিয়ে আলেমদের মত অনেক, ৬৬:১ আয়াতের আলোচনায় তার উল্লেখ আছে। এতে কারও মাসআলার মীমাংসা হয় না। সত্যিই এমন কথা বলে থাকলে যোগ্য আলেমের কাছে জেনে নেওয়া উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Something Better Appears",
+          "bn": "আরও ভালো কিছু সামনে এলে"
+        },
+        "p": [
+          {
+            "en": "A general narration, which none of these commentaries ties to our verse, shows such a release in the Prophet's ﷺ own words. In al-Bukhari (6680) Abu Musa al-Ash'ari (RA) tells how he and some men of his people asked for mounts, and the Prophet ﷺ swore he would not give them any. Later on he said: \"By Allah, Allah willing, if ever I take an oath (to do something) and later on I find something else better than the first, then I do the better one and give expiation for the dissolution of my oath.\"",
+            "bn": "একটি সাধারণ হাদীসে নবী ﷺ-এর নিজের মুখে এমন মুক্তির কথা শোনা যায়, যদিও এই তাফসীরগুলোর কোনোটি একে আমাদের আয়াতের সঙ্গে জোড়ে না। বুখারীতে (৬৬৮০) আবু মূসা আশআরী (রাঃ) জানান, গোত্রের কয়েকজনকে নিয়ে তিনি সওয়ারি চাইতে গিয়েছিলেন, আর নবী ﷺ কসম করে বলেছিলেন দেবেন না। পরে তিনি বললেন: \"আল্লাহর কসম, আল্লাহ চাইলে, আমি যখনই কোনো কসম খাই আর তারপর তার চেয়ে ভালো কিছু দেখি, তখন ভালোটাই করি এবং কসম থেকে নিজেকে মুক্ত করে নিই।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The last word of the Arabic, tahallaltuha, comes from the same root as our tahilla. The story of the mounts is touched on at 9:92, and 2:224 takes up the oath that stands in the way of a good deed. Ma'arif al-Qur'an speaks of breaking an oath where that is necessary or better, and 16:91 forbids breaking oaths once they are confirmed. As we understand it, the release is for the oath that blocks a good. It is no excuse for a word that has merely become inconvenient.",
+            "bn": "আরবিতে শেষ শব্দটি তাহাল্লালতুহা, আমাদের তাহিল্লাহ যে ধাতুর, এটিও সেই ধাতুর। সওয়ারির ঘটনাটি ছুঁয়ে গেছে ৯:৯২ আয়াতের আলোচনা। আর যে কসম ভালো কাজের পথ আটকায়, তার কথা আছে ২:২২৪ আয়াতে। মাআরিফুল কুরআন কসম ভাঙার কথা বলে সেখানে, যেখানে তা জরুরি বা বেশি ভালো। আর পাকা করার পর কসম ভাঙতে নিষেধ করে ১৬:৯১। আমরা যেভাবে বুঝি, মুক্তিটা সেই কসমের জন্য, যা কোনো ভালোকে আটকে রেখেছে। কথা রাখতে এখন অসুবিধা হচ্ছে, শুধু এটুকু কোনো অজুহাত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Mawla Behind the Ruling",
+          "bn": "বিধানের পেছনে যে অভিভাবক"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu mawlakum: and Allah is your Mawla. Al-Baghawi explains it as your guardian and your helper, and at-Tabari says He takes charge of you with His help. Al-Qurtubi ties the help closely to the subject. Allah helps you by lifting the ban from what you had forbidden yourselves, by permitting you to release your oaths through expiation, and by rewarding you for what you spend on it. On this reading, even what a person pays to get free of his own words comes back as reward.",
+            "bn": "ওয়াল্লাহু মাওলাকুম: আর আল্লাহ তোমাদের মাওলা। বাগাভীর ব্যাখ্যায়, তোমাদের অভিভাবক ও সাহায্যকারী। তাবারী বলেন, তিনি সাহায্য দিয়ে তোমাদের দায়িত্ব নেন। কুরতুবী এ সাহায্যকে প্রসঙ্গের সঙ্গে শক্ত করে বাঁধেন। তোমরা নিজেদের জন্য যা হারাম করেছিলে, আল্লাহ তার বাধা সরিয়ে দেন। কাফফারা দিয়ে কসম থেকে মুক্ত হওয়ার অনুমতি দেন। আর কাফফারায় যা খরচ করো, তার জন্য সওয়াবও দেন। এ ব্যাখ্যা ধরলে, নিজের কথার বাঁধন থেকে ছাড়া পেতে মানুষ যে দাম দেয়, তা-ও তার কাছে ফিরে আসে সওয়াব হয়ে।"
+          },
+          {
+            "en": "As-Sa'di goes further into the word. Allah takes charge of your affairs and raises you with the best of upbringing, in your religion and your worldly life, and in what keeps harm away from you. For that reason, he says, He ordained the release of your oaths, so that you would be cleared of what you owe. The care comes first, and the rule grows out of it. The same word returns in 66:4, where Allah is the Mawla of His Prophet ﷺ. Here He is called that for all the believers.",
+            "bn": "সা'দী শব্দটির আরও ভেতরে যান। আল্লাহ তোমাদের সব ব্যাপারের দায়িত্ব নেন, তোমাদের গড়ে তোলেন সবচেয়ে সুন্দরভাবে, দ্বীনে, দুনিয়ায়, আর যা তোমাদের থেকে ক্ষতি দূরে রাখে তাতেও। সা'দী বলেন, এ কারণেই তিনি কসম থেকে মুক্তির বিধান দিয়েছেন, যাতে তোমরা দায়মুক্ত হতে পারো। তাঁর বর্ণনায় আগে আসে যত্ন, আর বিধান জন্মায় সেই যত্ন থেকে। ৬৬:৪ আয়াতে শব্দটি আবার আসে, সেখানে আল্লাহ তাঁর নবী ﷺ-এর মাওলা। এখানে তিনি সব মুমিনের মাওলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Knows What Suits You",
+          "bn": "কীসে ভালো, তিনিই জানেন"
+        },
+        "p": [
+          {
+            "en": "Wa-huwa-l-'alimu-l-hakim: and He is the All-Knowing, the All-Wise. At-Tabari keeps both names near the reader: He knows what is good for you, and is wise in how He manages you and turns you towards what He knows best. As-Sa'di says His knowledge surrounds your outward and your inward, so He gave you rulings that fit your interests and your circumstances. The same pair, in this same form, is on the lips of the angels in 2:32, of Ya'qub (AS) in 12:83 and of Yusuf (AS) in 12:100.",
+            "bn": "ওয়া হুয়াল আলীমুল হাকীম: আর তিনিই সর্বজ্ঞ, প্রজ্ঞাময়। তাবারী দুই নামকেই পাঠকের কাছে এনে রাখেন: কীসে তোমাদের ভালো তা তিনি জানেন, আর তোমাদের পরিচালনায়, তিনি যা ভালো জানেন সেদিকে তোমাদের ফেরানোয় তিনি প্রজ্ঞাময়। সা'দী বলেন, তোমাদের বাইরের ও ভেতরের সবই তাঁর জ্ঞানের ঘেরে, তাই তিনি এমন বিধান দিয়েছেন যা তোমাদের কল্যাণ আর অবস্থার সঙ্গে মেলে। ঠিক এ রূপেই নাম দুটি পাশাপাশি আসে ২:৩২ আয়াতে ফেরেশতাদের মুখে, ১২:৮৩ আয়াতে ইয়াকুব (আঃ)-এর মুখে, ১২:১০০ আয়াতে ইউসুফ (আঃ)-এর মুখে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse gives believers a mercy, and it licenses nothing against anyone. It is no opening for talk about the Prophet's ﷺ home or his wives, the Mothers of the Believers (33:6). Nor is it a tool for weighing someone else's oath, telling them it was nothing, or holding it over them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মুমিনদের একটা রহমত দেয়, কারও বিরুদ্ধে কিছু করার অনুমতি দেয় না। নবী ﷺ-এর ঘর নিয়ে বা তাঁর স্ত্রীদের নিয়ে কথা তোলার সুযোগ এতে নেই, তাঁরা মুমিনদের মা (৩৩:৬)। অন্যের কসম মেপে দেখার, 'ওটা কিছু না' বলে দেওয়ার, কিংবা সে কসম তার মাথার উপর ঝুলিয়ে রাখার হাতিয়ারও এটি নয়।"
+          },
+          {
+            "en": "For the rest of us there is an ordinary kind of knot. I swear I will never speak to him again. By Allah, I am finished with this family. Years later the anger has gone and only the sentence is left, and pride keeps us obeying it. The verse invites us to look again. If the oath is holding back something good, ask how to be released, and pay what is due. Then keep His name for words we mean, as 5:89 asks: guard your oaths.",
+            "bn": "আমাদের বাকি সবার জীবনে গিঁটটা খুব চেনা। কসম, ওর সঙ্গে আর কথা বলব না। আল্লাহর কসম, এ পরিবারের সঙ্গে আমার সব শেষ। বছর কয়েক পর রাগ চলে গেছে, রয়ে গেছে শুধু বাক্যটা। আর অহংকারে আমরা তার হুকুম মেনে চলছি। এ আয়াত ডাকে আরেকবার তাকাতে। কসমটা যদি কোনো ভালো কাজ আটকে রাখে, তবে মুক্তির নিয়ম জেনে নিন, যা দেওয়ার তা দিয়ে দিন। তারপর তাঁর নাম তুলে রাখুন সেই কথার জন্য, যা সত্যিই মন থেকে বলা। ৫:৮৯ আয়াতও তা-ই চায়: তোমাদের কসম রক্ষা করো।"
+          }
+        ]
+      }
+    ]
+  },
   "66:3": {
     "sections": [
       {
