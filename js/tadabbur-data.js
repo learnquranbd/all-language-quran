@@ -76741,6 +76741,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah shows His unseen only to the messengers He approves, and He set guards around what He sent them; take news of the hidden from that guarded revelation and from no one's guess.",
     "lessonBn": "আল্লাহ তাঁর অদৃশ্যের খবর দেন শুধু তাঁর পছন্দের রাসূলদের, আর তাঁদের কাছে পাঠানো বাণীর চারপাশে পাহারা বসান। তাই অদেখা জগতের খবর নিন সেই পাহারা-ঘেরা ওহী থেকে, কারও অনুমান থেকে নয়।"
+  },
+  "25:23": {
+    "reflectionEn": "Sunlight comes through a small window and the air fills with specks. They look like something. Put out a hand and there is nothing to hold; step into the shade and they are gone. That is the picture given here for deeds that people had counted on. They had worked, and tired themselves, and hoped. What was missing was faith in Allah and work done for Him. I cannot see what lies under anyone else's deeds, and no one has asked me to look. But I know a little about my own. Some of what I do well is done for eyes that are watching. What would be left of this week's good if only Allah had known of it?",
+    "reflectionBn": "ছোট একটা জানালা দিয়ে রোদ ঢোকে, আর ঘরের বাতাস কণায় কণায় ভরে ওঠে। মনে হয় যেন কিছু একটা আছে। হাত বাড়ালে মুঠোয় কিছুই আসে না, ছায়ায় সরে গেলে আর দেখাও যায় না। মানুষ যেসব আমলের ভরসায় ছিল, সেগুলোর জন্য এই ছবিই দেওয়া হয়েছে। তারা খেটেছে, ক্লান্ত হয়েছে, আশাও করেছে। ছিল না আল্লাহর উপর ঈমান, ছিল না তাঁর জন্য কাজ করা। অন্যের আমলের নিচে কী আছে আমি দেখতে পাই না, দেখার ভারও কেউ আমাকে দেয়নি। তবে নিজেরটা একটু হলেও জানি। আমার কিছু ভালো কাজ সুন্দর হয় কারও চোখ আছে বলে। এ সপ্তাহের ভালো কাজগুলোর কথা যদি শুধু আল্লাহই জানতেন, তবে তার কতটুকু টিকে থাকত?",
+    "pointsEn": [
+      "Which good deed of mine would I still do if no one could ever find out about it?",
+      "What am I counting on to stand for me before Allah, and have I looked closely at what it rests on?",
+      "Is there something I do for Allah mostly out of habit, and how could I begin it with a real intention tomorrow?",
+      "Who am I when the door is closed, and does that person match the one others see?",
+      "When I see someone else's good work, am I glad of it, or do I start guessing at their motives?"
+    ],
+    "pointsBn": [
+      "আমার কোন ভালো কাজটা আমি তখনও করতাম, যদি কেউ কোনোদিন তা জানতে না পারত?",
+      "আল্লাহর সামনে কোন আমলের ভরসায় আছি, আর সেটা কিসের উপর দাঁড়িয়ে আছে তা কি ভালো করে দেখেছি?",
+      "আল্লাহর জন্য করা কোন কাজটা এখন মূলত অভ্যাসে চলছে? কাল সেটা খাঁটি নিয়ত দিয়ে কীভাবে শুরু করতে পারি?",
+      "দরজা বন্ধ হলে আমি কেমন মানুষ? লোকে যাকে দেখে, তার সঙ্গে কি সে মেলে?",
+      "অন্যের ভালো কাজ দেখলে আমি কি খুশি হই, নাকি তার নিয়ত নিয়ে আন্দাজ শুরু করি?"
+    ],
+    "lessonEn": "A deed lasts by what it rests on. Believe, do it for Allah and in the way He taught, and look after your own intention instead of judging anyone else's.",
+    "lessonBn": "আমল টেকে তার ভিতের জোরে। ঈমান রাখুন, কাজটা আল্লাহর জন্য এবং তাঁর শেখানো পথে করুন, আর অন্যের নিয়ত বিচার না করে নিজের নিয়তের যত্ন নিন।"
   }
 };
 

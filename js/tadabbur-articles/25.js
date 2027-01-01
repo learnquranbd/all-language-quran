@@ -2243,6 +2243,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Doers to the Deeds",
+          "bn": "মানুষ থেকে তাদের আমলে"
+        },
+        "p": [
+          {
+            "en": "In 25:22 the deniers see the angels, and no good news comes with them. The next nine Arabic words turn from the people to what they had done: wa-qadimna ila ma 'amilu min 'amalin fa-ja'alnahu haba'an manthura, and We shall turn to whatever deeds they did and make them scattered dust. At-Tabari identifies the doers as these criminals, the word 25:22 has just used. Ibn Kathir identifies the day: the Day of Resurrection, when Allah calls His servants to account for the good and the evil they did.",
+            "bn": "২৫:২২ আয়াতে অস্বীকারকারীরা ফেরেশতাদের দেখে, কিন্তু কোনো সুখবর পায় না। পরের নয়টি আরবি শব্দে কথা সরে যায় মানুষ থেকে তাদের কাজের দিকে: ওয়া কাদিমনা ইলা মা আমিলূ মিন আমালিন ফাজাআলনাহু হাবাআন মানসূরা, তারা যে আমলই করেছে আমি তার দিকে এগোব, তারপর তাকে করে দেব ছড়ানো ধুলা। তাবারী বলেন, কাজগুলো এই অপরাধীদেরই, ২৫:২২ আয়াত এইমাত্র যাদের এ নামে ডেকেছে। দিনটা কোন দিন, বলেন ইবন কাসীর: কিয়ামতের দিন, যখন আল্লাহ বান্দাদের ভালো ও মন্দ সব কাজের হিসাব নেবেন।"
+          },
+          {
+            "en": "Al-Qurtubi begins his comment with a single remark on the scene: it draws attention to how immense the Day of Resurrection is. The verse does not say that these people arrive with nothing behind them. It speaks of deeds, and then of what becomes of them. Ibn Kathir puts the result plainly. Of the works they had supposed would be their rescue, nothing at all comes into their hands. The loss described here is the loss of something they were relying on.",
+            "bn": "কুরতুবী শুরুতেই দৃশ্যটা নিয়ে একটি কথা বলেন: কিয়ামতের দিন কত বিশাল, এখানে সেদিকে দৃষ্টি ফেরানো হয়েছে। এই লোকেরা জীবনে কিছুই করেনি, আয়াত তা বলছে না। আয়াতে আমলের কথা আছে, তারপর আছে সেই আমলের পরিণতি। ফলটা ইবন কাসীর সোজা কথায় বলেন। যেসব কাজ তাদের বাঁচাবে বলে তারা ভেবেছিল, তার কিছুই তাদের হাতে আসে না। এখানে যা হারায়, তার উপরই তারা ভরসা করে ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qadimna: To Make For",
+          "bn": "কাদিমনা: লক্ষ্য করে এগোনো"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains qadimna as 'amadna, We turned to it on purpose, and relays that gloss from Mujahid. He supports it with a line of rajaz verse about a band who made for the servants of their Lord and told them that their blood was lawful; the verb there, he says, means that they set out for them deliberately. Ibn Kathir gives the same gloss from Mujahid, Sufyan ath-Thawri and as-Suddi, and adds that some say: We came to it.",
+            "bn": "তাবারী কাদিমনা শব্দের অর্থ করেন আমাদনা, অর্থাৎ আমি ইচ্ছা করেই সেদিকে মন দিলাম। এই অর্থ তিনি মুজাহিদ থেকে বর্ণনা করেন। প্রমাণ হিসেবে আনেন রাজায ছন্দের একটি কবিতা। সেখানে একদল লোক তাদের রবের বান্দাদের দিকে এগিয়ে গিয়ে বলে, তোমাদের রক্ত আমাদের জন্য হালাল। তাবারীর কথা হলো, ক্রিয়াটির অর্থ সেখানে জেনেবুঝে তাদের লক্ষ্য করে যাওয়া। ইবন কাসীর একই অর্থ আনেন মুজাহিদ, সুফিয়ান সাওরী ও সুদ্দী থেকে। সঙ্গে জানান, কেউ কেউ বলেন: আমি তার কাছে এলাম।"
+          },
+          {
+            "en": "Al-Qurtubi's word is qasadna, We aimed at it, and he notes the ordinary usage: a man is said to qadima to a matter when he makes for it. Then, under the words it is said, he records another view. The coming is that of the angels, and Allah reports it of Himself because it is He who brings it about. Al-Qurtubi names no one for this view and does not argue against it. On either account the deeds are not passed over. They are approached on purpose, and then the verse says what is made of them.",
+            "bn": "কুরতুবীর শব্দ কাসাদনা, আমি সেটিকে লক্ষ্য করলাম। সাধারণ ব্যবহারটাও তিনি দেখান: কেউ কোনো কাজের উদ্দেশ্যে এগোলে বলা হয়, সে ওই কাজের দিকে কাদিমা করেছে। এরপর 'বলা হয়' কথাটি দিয়ে তিনি আরেকটি মত আনেন। এই আসা আসলে ফেরেশতাদের আসা। আল্লাহ তা নিজের কাজ হিসেবে জানিয়েছেন, কারণ তিনিই তা ঘটান। মতটি কার, কুরতুবী বলেন না, এর বিপক্ষেও কিছু বলেন না। যে অর্থই নিই, আমলগুলো নজর এড়িয়ে যায় না। ইচ্ছা করেই সেদিকে যাওয়া হয়, তারপর আয়াত জানায় সেগুলোর কী করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Goodness by Their Own Estimate",
+          "bn": "নিজেদের হিসাবে যা নেকি"
+        },
+        "p": [
+          {
+            "en": "Which deeds are meant? Al-Qurtubi answers: what the criminals used to do of 'amal birr 'inda anfusihim, work that was goodness in their own estimation. The Muyassar speaks of outward forms of good and kindness. As-Sa'di describes deeds they hoped would bring them good and over which they tired themselves. Ibn Kathir describes deeds they took for a means of escape. In these four descriptions the deeds are not the crimes of these people. They are the part of their lives they would have wished to show.",
+            "bn": "কোন আমলের কথা হচ্ছে? কুরতুবীর উত্তর: অপরাধীরা যেসব কাজ করত আমালু বিররিন ইনদা আনফুসিহিম হিসেবে, অর্থাৎ নিজেদের হিসাবে যা ছিল নেক কাজ। মুয়াসসার বলে বাইরে থেকে ভালো ও কল্যাণকর দেখায় এমন কাজের কথা। সা'দী বলেন সেসব আমলের কথা, যা থেকে তারা ভালো কিছুর আশা করত আর যার পেছনে খেটে ক্লান্ত হতো। ইবন কাসীর বলেন সেসব আমলের কথা, যাকে তারা ভেবেছিল বাঁচার উপায়। এই চারটি বর্ণনায় আমলগুলো তাদের অপরাধের তালিকা নয়। জীবনের যে দিকটা তারা দেখাতে চাইত, এ সেই দিক।"
+          },
+          {
+            "en": "Ibn Kathir then sums up the scene. They did deeds which they believed to be something, and when these were laid before the King, the Wise, the Just, who is never unfair and wrongs no one, they turned out to be nothing at all. His sentence about their loss carries the names of Allah's justice inside it. How the good done by someone without faith is repaid in this world is a separate question, and the hadith of Anas (RA) on it in Sahih Muslim (2808) is taken up in the reflection on 11:15.",
+            "bn": "এরপর ইবন কাসীর পুরো দৃশ্যের সারকথা বলেন। তারা এমন সব আমল করেছিল, যেগুলোকে তারা কিছু একটা মনে করত। সেগুলো যখন পেশ করা হলো সেই বাদশাহর সামনে, যিনি প্রজ্ঞাময়, ন্যায়পরায়ণ, যিনি অবিচার করেন না, কারও উপর জুলুমও করেন না, তখন দেখা গেল সেগুলো একেবারে কিছুই নয়। তাদের ক্ষতির কথা বলতে গিয়েও তিনি আল্লাহর ইনসাফের কথা বাদ দেননি। ঈমানহীন মানুষের ভালো কাজের প্রতিদান দুনিয়ায় কীভাবে মেলে, সে প্রশ্ন আলাদা। এ নিয়ে সহীহ মুসলিমে আনাস (রাঃ)-এর হাদীসটি (২৮০৮) আছে ১১:১৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reason Nothing Remained",
+          "bn": "কেন কিছুই রইল না"
+        },
+        "p": [
+          {
+            "en": "The verse gives no reason; the commentators do. At-Tabari says: We made it void, because they did not do it for Allah; they did it for Satan. Al-Baghawi says it is void and without reward, since they did not do it for Allah. Al-Qurtubi says it brings no benefit, because Allah voided it through disbelief. As-Sa'di says they lost the deed and were denied its wage because faith was missing from it, and because it came from someone who denied Allah and His messengers.",
+            "bn": "কারণটা আয়াতে বলা নেই, বলেছেন তাফসীরকারেরা। তাবারীর কথা: আমি তা বাতিল করে দিলাম, কারণ তারা তা আল্লাহর জন্য করেনি, করেছে শয়তানের জন্য। বাগাভী বলেন, তা বাতিল, তাতে কোনো সওয়াব নেই, কারণ তারা আল্লাহর জন্য তা করেনি। কুরতুবী বলেন, তাতে কোনো উপকার মেলে না, কারণ কুফরের দরুন আল্লাহ তা বাতিল করেছেন। সা'দী বলেন, তারা আমলটাই খুইয়েছে, তার পারিশ্রমিক থেকেও বঞ্চিত হয়েছে। তাতে ঈমান ছিল না, আর তা এসেছিল এমন মানুষের কাছ থেকে, যে আল্লাহ ও তাঁর রাসূলদের অস্বীকার করত।"
+          },
+          {
+            "en": "Ibn Kathir speaks of a missing condition: either sincerity, or following what Allah has laid down. A deed that is not both pure and on the approved path is void, he says; the deeds of the disbelievers lack one of the two, and when they lack both they are further still from acceptance. The Muyassar counts three things a deed needs to be of use in the Hereafter: faith in Allah, sincerity to Him, and following His Messenger Muhammad ﷺ. As-Sa'di states it from the other side: the deed Allah accepts comes from a believer who is sincere, who affirms the messengers and follows them in it.",
+            "bn": "ইবন কাসীর বলেন একটি শর্তের অভাবের কথা: হয় ইখলাস, নয়তো আল্লাহর দেওয়া বিধান মেনে চলা। তাঁর মতে, যে আমল খাঁটি নয় এবং পছন্দনীয় শরীয়তের উপরও নয়, তা বাতিল। কাফিরদের আমলে এ দুটির একটি থাকে না, আর দুটিই না থাকলে তা কবুল হওয়া থেকে আরও দূরে। আখিরাতে আমল কাজে আসার জন্য মুয়াসসার তিনটি জিনিস গোনে: আল্লাহর উপর ঈমান, তাঁর জন্য ইখলাস আর তাঁর রাসূল মুহাম্মাদ ﷺ-এর অনুসরণ। সা'দী একই কথা বলেন উল্টো দিক থেকে: আল্লাহ যে আমল কবুল করেন তা আসে এমন মুমিনের কাছ থেকে, যে মুখলিস, রাসূলদের সত্য বলে মানে আর সেই আমলে তাঁদের অনুসরণ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Specks in a Shaft of Sun",
+          "bn": "রোদের রেখায় ভাসা কণা"
+        },
+        "p": [
+          {
+            "en": "What is haba'? At-Tabari describes something many people have watched indoors. When sunlight enters through an opening in a wall, something like dust appears. The onlooker takes it for dust, yet it is nothing that hands can grasp or touch, and in the shade it is not seen. He relays from 'Ikrima: the dust that is in the sun. From Mujahid he relays: the sun's ray from the opening. Al-Hasan adds the gesture: it is the ray in the opening of someone's house, and if he went to take hold of it he could not.",
+            "bn": "হাবা কী? তাবারী এমন এক জিনিসের বর্ণনা দেন, যা ঘরে বসে অনেকেই দেখেছে। দেয়ালের ফাঁক দিয়ে রোদ ঢুকলে ধুলার মতো কিছু চোখে পড়ে। যে দেখে সে তাকে ধুলাই ভাবে, অথচ হাত দিয়ে তা ধরাও যায় না, ছোঁয়াও যায় না, আর ছায়ায় তা দেখা যায় না। ইকরিমা থেকে তিনি বর্ণনা করেন: রোদের মধ্যে যে ধুলা থাকে। মুজাহিদ থেকে: ফাঁক দিয়ে আসা সূর্যের রশ্মি। হাসান বসরী হাত বাড়ানোর কথাটাও যোগ করেন: এ হলো কারও ঘরের ফাঁক দিয়ে আসা রশ্মি, সে তা মুঠোয় ধরতে গেলে পারবে না।"
+          },
+          {
+            "en": "The same picture is reported from 'Ali (RA). In al-Baghawi his words are close to at-Tabari's: it is seen in the opening when sunlight falls there, like dust, not touched by hands and not seen in the shade. Ibn Kathir and al-Qurtubi give a shorter form from him, the sun's ray that comes in through the opening. Ibn Kathir says the like is narrated from Ibn 'Abbas (RA), Sa'id ibn Jubayr, as-Suddi, ad-Dahhak and others. Al-Qurtubi adds the lexicographer al-Azhari, and draws the sense: Allah voided their deeds until they were in the position of scattered dust.",
+            "bn": "একই ছবি বর্ণিত হয়েছে আলী (রাঃ) থেকেও। বাগাভীতে তাঁর কথা তাবারীর বর্ণনার খুব কাছাকাছি: ফাঁকে রোদ পড়লে ধুলার মতো যা দেখা যায়, হাতে ছোঁয়া যায় না, ছায়ায় দেখাও যায় না। ইবন কাসীর ও কুরতুবী তাঁর থেকে আনেন আরও ছোট একটি রূপ: ফাঁক দিয়ে ঢোকা সূর্যের রশ্মি। ইবন কাসীর জানান, এমন কথা বর্ণিত হয়েছে ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবাইর, সুদ্দী, দাহহাক ও আরও অনেকের থেকে। কুরতুবী ভাষাবিদ আযহারীর কথাও যোগ করেন, তারপর অর্থটা বলেন: আল্লাহ তাদের আমল বাতিল করলেন, শেষে তা ছড়ানো ধুলার পর্যায়ে নেমে এল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaves, Water, Hooves, Ashes",
+          "bn": "পাতা, পানি, খুর ও ছাই"
+        },
+        "p": [
+          {
+            "en": "Others saw a different thing in the word. At-Tabari records a second view: what the winds sweep up of soil and strew of broken trees. Through 'Ata' al-Khurasani he has it from Ibn 'Abbas (RA), and he has it from Qatada, who in Ibn Kathir asks his listener: have you not seen the dry growth of the trees when the wind strews it? It is those leaves. A third view in at-Tabari, through 'Ali ibn Abi Talha from Ibn 'Abbas (RA), is water poured out. At-Tabari himself explains the word by the motes in the sunlight.",
+            "bn": "অন্যরা শব্দটিতে দেখেছেন অন্য কিছু। তাবারী দ্বিতীয় একটি মত আনেন: বাতাস যে মাটি উড়িয়ে নেয় আর গাছের যে ভাঙা টুকরো ছড়িয়ে দেয়। এ মত তিনি আতা খুরাসানীর সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন, আনেন কাতাদা থেকেও। ইবন কাসীরের বর্ণনায় কাতাদা শ্রোতাকে জিজ্ঞেস করেন: গাছের শুকনো অংশ বাতাসে উড়তে দেখোনি? এ সেই পাতা। তাবারীতে তৃতীয় মতটি আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) থেকে: ঢেলে ফেলা পানি। তাবারী নিজে শব্দটির ব্যাখ্যা করেন রোদে ভাসা কণা দিয়ে।"
+          },
+          {
+            "en": "Al-Baghawi reports from Muqatil that it is what rises from the hooves of animals as they travel, and Ibn Kathir relays from 'Ali (RA), too, the dust that animals raise. Ash is another answer, which Ibn Kathir has from Ya'la ibn 'Ubayd and al-Qurtubi from 'Ubayd ibn Ya'la. The lists do not divide neatly. Ibn 'Abbas (RA) is named for the sunlight, for the wind and for the water, and Sa'id ibn Jubayr stands with the sunlight in Ibn Kathir and with the wind in al-Baghawi.",
+            "bn": "বাগাভী মুকাতিল থেকে আনেন: পশু চলার সময় খুর থেকে যা ওড়ে। ইবন কাসীর আলী (রাঃ) থেকেও পশুর ওড়ানো ধুলার কথা বর্ণনা করেন। আরেক উত্তর ছাই। ইবন কাসীর তা আনেন ইয়া'লা ইবন উবাইদ থেকে, আর কুরতুবী উবাইদ ইবন ইয়া'লা থেকে। কে কোন মতের, সে তালিকা একেবারে আলাদা করা যায় না। রোদ, বাতাস ও পানি, তিনটি মতেই ইবন আব্বাস (রাঃ)-এর নাম আছে। সাঈদ ইবন জুবাইরকে ইবন কাসীর রাখেন রোদের মতে, বাগাভী রাখেন বাতাসের মতে।"
+          },
+          {
+            "en": "Ibn Kathir does not pick one. What these sayings come to, he writes, is that they draw attention to what the verse contains: the deeds are likened to a paltry, worthless, scattered thing over which its owner has no power at all. The sayings differ over which object to picture, and that difference is left standing here. A mote, a dead leaf, spilled water and ash have this much in common, that no one who had counted on them could gather them up again.",
+            "bn": "ইবন কাসীর এগুলোর একটিকে বেছে নেন না। তিনি লেখেন, সব কথার সারমর্ম হলো আয়াতের মূল বক্তব্যের দিকে দৃষ্টি ফেরানো। আমলগুলোকে তুলনা করা হয়েছে তুচ্ছ, মূল্যহীন, ছড়িয়ে যাওয়া এক জিনিসের সঙ্গে, যার উপর মালিকের কোনো জোরই খাটে না। কোন জিনিসটির ছবি মনে আনতে হবে, মতভেদ সেখানে, আর সে মতভেদ এখানে যেমন আছে তেমনই থাকল। রোদের কণা, মরা পাতা, গড়িয়ে যাওয়া পানি আর ছাই, এক জায়গায় এদের মিল আছে: যে এগুলোর ভরসায় ছিল, সে আর কুড়িয়ে নিতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Manthur Here, Munbathth There",
+          "bn": "এখানে মানসূর, সেখানে মুনবাসস"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi glosses manthur as scattered apart. He then records, under it is said, a distinction from 56:6, where the crumbled mountains become haba' munbathth: the manthur is what is seen in the opening, and the munbathth is what the winds send flying from the hooves of horses. Al-Qurtubi also explains the munbathth as the dust horses raise with their hooves. So the surahs use one noun for mountains and for deeds. How the mountains come to that state is told in the reflection on 56:5.",
+            "bn": "বাগাভী মানসূর শব্দের অর্থ করেন আলাদা আলাদা হয়ে ছড়িয়ে যাওয়া। এরপর 'বলা হয়' কথাটি দিয়ে ৫৬:৬ আয়াতের সঙ্গে একটি পার্থক্য আনেন, যেখানে চূর্ণ পাহাড় হয়ে যায় হাবা মুনবাসস। মানসূর হলো জানালার ফাঁকে যা দেখা যায়, আর মুনবাসস হলো ঘোড়ার খুর থেকে বাতাস যা উড়িয়ে নেয়। কুরতুবীও মুনবাসসের ব্যাখ্যা করেন ঘোড়ার খুরে ওড়া ধুলা দিয়ে। কুরআনে তাহলে পাহাড় আর আমল, দুইয়ের জন্যই এসেছে একই বিশেষ্য। পাহাড়ের সেই দশা কীভাবে হয়, তা আছে ৫৬:৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi adds what the lexicographers say. The singular is habah and the plural ahba', and he quotes al-Harith ibn Hilliza, who describes a she-camel and the fine dust behind her as if it were ahba'. Ibn 'Arafa explains habwa and haba' as fine soil. Al-Jawhari gives the verb, haba, yahbu, for dust when it rises. What these notes share is something very fine and light, and in al-Jawhari's verb it has already left the ground.",
+            "bn": "ভাষাবিদেরা কী বলেন, কুরতুবী তা-ও যোগ করেন। শব্দটির একবচন হাবাহ, বহুবচন আহবা। তিনি হারিস ইবন হিল্লিযার কবিতা আনেন, যেখানে কবি এক উটনীর কথা বলেন, আর তার পেছনে ওড়া মিহি ধুলাকে তুলনা করেন আহবার সঙ্গে। ইবন আরাফার মতে হাবওয়া ও হাবা মানে মিহি মাটি। জাওহারী দেন ক্রিয়াটি: ধুলা উপরে উঠলে বলা হয় হাবা, ইয়াহবূ। সব কথাতেই মেলে খুব মিহি, খুব হালকা কিছুর ছবি, আর জাওহারীর ক্রিয়ায় তা মাটি ছেড়ে উঠেও গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Deeds Like Tihamah's Mountains",
+          "bn": "তিহামার পাহাড়ের মতো নেকি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets three verses beside this one: ash in a storm at 14:18, a mirage at 24:39, and a bare rock at 2:264. The last is spoken to those who believe, and warns them not to void their own charity. Each has its own reflection. The commentaries read here attach no hadith to 25:23. A general narration in Sunan Ibn Majah (4245), not tied to the verse, has its very phrase, haba'an manthura. Ibn Majah gives it no grading.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে তিনটি আয়াত রাখেন: ১৪:১৮ আয়াতে ঝড়ের মুখে ছাই, ২৪:৩৯ আয়াতে মরীচিকা, ২:২৬৪ আয়াতে খালি পাথর। শেষেরটি বলা হয়েছে মুমিনদের, যেন তারা নিজেদের দান নিজেরাই নষ্ট না করে। প্রতিটির আলাদা আলোচনা আছে। এখানে পড়া তাফসীরগুলো ২৫:২৩ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। সুনান ইবন মাজাহর একটি সাধারণ বর্ণনায় (৪২৪৫) অবশ্য হুবহু এ আয়াতের শব্দ আছে, হাবাআন মানসূরা, যদিও তা আয়াতটির সঙ্গে যুক্ত নয়। ইবন মাজাহ এর কোনো মান বলেননি।"
+          },
+          {
+            "en": "In it Thawban (RA) hears the Prophet ﷺ speak of people of his own ummah whose good deeds will come like the mountains of Tihamah and be turned to dust, because of what they did with forbidden things when they were alone. Its wording is in the reflection on 13:10. These are not the deniers of 25:22; they are called brothers, and they worship at night. Thawban (RA) asks for a description so that he and those with him should not join them unknowingly. He asks on his own account, not to expose anyone.",
+            "bn": "সেখানে সাওবান (রাঃ) নবী ﷺ-কে নিজের উম্মতেরই কিছু মানুষের কথা বলতে শোনেন। তাদের নেকি আসবে তিহামার পাহাড়ের মতো হয়ে, তারপর ধুলা হয়ে যাবে। কারণ, একা হলে তারা হারাম বিষয়ে যা করত। পুরো বর্ণনাটি আছে ১৩:১০ আয়াতের আলোচনায়। এরা ২৫:২২ আয়াতের অস্বীকারকারী নয়। তাদের ভাই বলা হয়েছে, তারা রাতে ইবাদতও করে। সাওবান (রাঃ) তাদের পরিচয় জানতে চান, যেন না জেনে তিনি ও তাঁর সঙ্গীরা তাদের দলে পড়ে না যান। তাঁর জিজ্ঞাসা নিজেকে নিয়ে, কাউকে ধরিয়ে দিতে নয়।"
+          },
+          {
+            "en": "That narration does not speak of a person who slips and turns back. This surah does: 25:70 says that whoever repents, believes and does righteous work, Allah will replace their evil deeds with good. So the surah that shows deeds becoming dust also shows a record turned the other way, and the door between the two is repentance, for as long as a person lives. How the commentators understood that exchange is told in the reflection on 25:70.",
+            "bn": "যে মানুষ পা পিছলে আবার ফিরে আসে, তার কথা ওই বর্ণনায় নেই। এই সূরায় আছে: ২৫:৭০ আয়াত বলে, যে তওবা করে, ঈমান আনে আর নেক আমল করে, আল্লাহ তার মন্দ কাজগুলো নেকি দিয়ে বদলে দেবেন। যে সূরা আমলকে ধুলা হতে দেখায়, সেই সূরাই দেখায় আমলনামা উল্টো দিকে বদলে যেতেও। দুইয়ের মাঝের দরজাটা তওবা, মানুষ যতদিন বেঁচে আছে। এই বদলে দেওয়ার অর্থ তাফসীরকারেরা কীভাবে বুঝেছেন, তা আছে ২৫:৭০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Weighing Is Not Ours",
+          "bn": "ওজন করার ভার আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what becomes of the deeds of the deniers it has been speaking of, on a Day when Allah Himself turns to those deeds. It licenses nothing against any living person or community. No one may use it to call a neighbour's kindness dust, or to announce that a stranger's charity is void. The commentators name faith and sincerity as what was missing, and both lie in the heart, where we cannot look. 'A'isha (RA) once asked the Prophet ﷺ about one man's generosity; the reflection on 14:18 carries that narration.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যে অস্বীকারকারীদের কথা চলছিল, আয়াত বলছে তাদেরই আমলের পরিণতি, এমন এক দিনে যখন আল্লাহ নিজে সেই আমলের দিকে এগোবেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। এ আয়াত দেখিয়ে প্রতিবেশীর সদাচারকে ধুলা বলা যাবে না, অচেনা কারও দানকে বাতিল ঘোষণাও করা যাবে না। তাফসীরকারেরা যে ঈমান ও ইখলাসের অভাবের কথা বলেন, দুটিই থাকে অন্তরে, আমাদের চোখ সেখানে পৌঁছায় না। একজন মানুষের দানশীলতা নিয়ে আয়েশা (রাঃ) একবার নবী ﷺ-কে জিজ্ঞেস করেছিলেন। সেই বর্ণনা আছে ১৪:১৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What we can look at is our own work, while it can still be mended. The questions come from the commentators' reasons: do I believe in Allah, is this deed for Him, and is it done the way His Messenger ﷺ taught? At-Tabari's motes are visible only where the light comes in. It is a reader's thought, not his, that a little honest light on our own deeds now is better than a first look at them on that Day. The next verse, 25:24, turns to those who have somewhere to settle.",
+            "bn": "আমরা দেখতে পারি নিজের কাজ, যতক্ষণ তা শুধরে নেওয়ার সময় আছে। প্রশ্নগুলো তাফসীরকারদের বলা কারণ থেকেই আসে। আল্লাহর উপর কি আমার ঈমান আছে? কাজটা কি তাঁর জন্য? তাঁর রাসূল ﷺ যেভাবে শিখিয়েছেন, সেভাবেই কি করছি? তাবারীর বলা কণাগুলো চোখে পড়ে শুধু সেখানে, যেখানে আলো ঢোকে। এরপরের ভাবনাটা পাঠকের, তাবারীর নয়: নিজের আমলের উপর আজই একটু সৎ আলো ফেলা ভালো, সেদিন প্রথমবার দেখার চেয়ে। পরের আয়াত ২৫:২৪ বলে তাদের কথা, যাদের থিতু হওয়ার জায়গা আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "25:24": {
     "sections": [
       {
