@@ -5739,6 +5739,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "More Is Said, Nothing Named",
+          "bn": "আরও আছে, নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Wa akharu min shaklihi azwaj: and another of its kind, in pairs. These four Arabic words close a short description. In 38:55 the transgressors, at-taghin, were promised an evil place of return; 38:56 named the place, and 38:57 named two drinks in it. Now the list goes on, but the naming stops. The verse says that there is more, that it resembles what came before, and that it is of many kinds. It does not say what it is. In 38:59 the passage leaves description behind and voices begin to speak.",
+            "bn": "ওয়া আখারু মিন শাকলিহী আযওয়াজ: আর এরই মতো আরও আছে, জোড়ায় জোড়ায়। আরবি এই চারটি শব্দে ছোট একটি বর্ণনা শেষ হয়। ৩৮:৫৫ আয়াতে সীমালঙ্ঘনকারীদের, অর্থাৎ আত-তাগীনের, জন্য নিকৃষ্ট ফেরার জায়গার কথা এসেছিল। ৩৮:৫৬ আয়াত সে জায়গার নাম বলেছে, আর ৩৮:৫৭ আয়াত বলেছে সেখানকার দুই পানীয়ের নাম। তালিকা এবার এগোয়, কিন্তু নাম বলা থেমে যায়। আয়াত জানায় আরও আছে, তা আগেরগুলোর মতোই, আর তার নানা ধরন। জিনিসটা কী, সে কথা বলে না। ৩৮:৫৯ আয়াতে বর্ণনা ফুরিয়ে মানুষের গলা শোনা যেতে শুরু করে।"
+          },
+          {
+            "en": "On the plain sense the commentators agree. Al-Muyassar, which treats 38:57 and 38:58 together, says: and for them is another punishment of this sort, varieties and colours. As-Sa'di says: of its type, a number of the varieties of punishment, by which they are punished and disgraced. Al-Baghawi says: other varieties of punishment. Three questions stay open beyond that. Is the first word singular or plural? What exactly do the pairs count? And can anyone give this other punishment a name?",
+            "bn": "মূল অর্থে মুফাসসিরগণ একমত। মুয়াসসার ৩৮:৫৭ ও ৩৮:৫৮ একসঙ্গে ব্যাখ্যা করে বলে: তাদের জন্য এ ধরনের আরেক শাস্তি আছে, নানা রকমের, নানা রঙের। সা'দী বলেন: তারই জাতের, শাস্তির কয়েকটি প্রকার, যা দিয়ে তাদের শাস্তিও হবে, লাঞ্ছনাও হবে। বাগাভী বলেন: শাস্তির অন্যান্য প্রকার। এর বাইরে তিনটি প্রশ্ন খোলা থাকে। প্রথম শব্দটি কি একবচন, না বহুবচন? জোড়া বলে ঠিক কী কী গোনা হচ্ছে? আর এই অন্য শাস্তির এমন কোনো নাম কি আছে, যা কেউ বলতে পারে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Akharu, or Ukharu",
+          "bn": "আখারু, নাকি উখারু"
+        },
+        "p": [
+          {
+            "en": "The opening word is recited in two ways. Al-Qurtubi says Abu 'Amr read wa ukharu, the plural of ukhra, just as kubar is the plural of kubra, while the others read wa akharu, a masculine singular. Al-Baghawi gives the plural to the people of Basra. At-Tabari gives it to some of the Meccans and some of the Basrans, and the singular to most of the reciters of Madina and Kufa. Al-Baghawi describes the difference by sound: the plural opens with a u, the singular with an a that is drawn out.",
+            "bn": "শুরুর শব্দটির তিলাওয়াত দুই রকম। কুরতুবী জানান, আবু আমর পড়েছেন ওয়া উখারু। এটি উখরা শব্দের বহুবচন, যেমন কুবরা থেকে কুবার। বাকিরা পড়েছেন ওয়া আখারু, পুংলিঙ্গ একবচন। বাগাভী বহুবচনের পাঠটি বসরাবাসীর বলে উল্লেখ করেন। তাবারীর হিসাবে বহুবচন পড়েছেন মক্কার কিছু ও বসরার কিছু কারী, আর একবচন পড়েছেন মদীনা ও কুফার অধিকাংশ কারী। তফাতটা বাগাভী বোঝান উচ্চারণ দিয়ে: বহুবচনের শুরু উ দিয়ে, আর একবচনের শুরু টেনে পড়া আ দিয়ে।"
+          },
+          {
+            "en": "What does the vowel change? With the singular, at-Tabari reads: this is boiling water and ghassaq, so let them taste it, and another punishment, like the boiling water, of colours and kinds. With the plural, al-Qurtubi reads: and other kinds of punishment. The picture hardly moves, since both end in variety. The difficulty is one of grammar. The last word, azwaj, is a plural in either reading, and a listener may ask how a single other can be described as pairs.",
+            "bn": "এই স্বরে অর্থের কী বদলায়? একবচন ধরে তাবারীর পাঠ: এ হলো ফুটন্ত পানি আর গাসসাক, তারা এর স্বাদ নিক। সঙ্গে আছে ফুটন্ত পানির মতোই আরেক শাস্তি, নানা রঙের, নানা ধরনের। বহুবচন ধরে কুরতুবী অর্থ করেন: আর শাস্তির অন্যান্য ধরন। ছবিটা প্রায় একই থাকে, কারণ দুই পাঠই শেষ হয় বৈচিত্র্যে। জটিলতা ব্যাকরণের। শেষ শব্দ আযওয়াজ দুই পাঠেই বহুবচন। শ্রোতা তাই ভাবতে পারেন, একটিমাত্র 'আরেক' কীভাবে অনেক জোড়া হয়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Objections, Both Set Aside",
+          "bn": "দুটি আপত্তি, টেকেনি একটিও"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records an objection from each side. Abu 'Amr would not accept the singular because of the word azwaj: one thing, he held, is not spoken of through a plural. Al-Baghawi says Abu 'Ubayda chose the plural on the same ground. From the other side, 'Asim al-Jahdari would not accept the plural. Had it been ukharu, he said, the next phrase would have been min shakliha, with a feminine pronoun, and not min shaklihi. Al-Qurtubi's verdict is brief: neither rejection is binding, and both readings are sound.",
+            "bn": "দুই দিকের দুটি আপত্তিই কুরতুবী তুলে ধরেন। আযওয়াজ শব্দটির কারণে আবু আমর একবচনের পাঠ মানেননি। তাঁর কথা, একটি জিনিসের খবর বহুবচন দিয়ে দেওয়া যায় না। বাগাভী জানান, আবু উবায়দাও একই যুক্তিতে বহুবচন বেছে নিয়েছিলেন। উল্টো দিকে আসিম আল-জাহদারী মানেননি বহুবচনের পাঠ। তাঁর যুক্তি, শব্দটি উখারু হলে পরের অংশ হতো মিন শাকলিহা, স্ত্রীবাচক সর্বনাম দিয়ে, মিন শাকলিহী নয়। কুরতুবীর রায় ছোট: কোনো আপত্তিই মানতে বাধ্য করে না, দুটি কিরাআতই সহীহ।"
+          },
+          {
+            "en": "At-Tabari answers the first objection from ordinary speech. The Arabs, he says, do not refuse to describe such a noun by many, by few or by two: you may say that so-and-so's punishment is kinds, or that it is two different kinds. He then states his own liking. The singular pleases him more, because its derivation in Arabic is sounder and because the meaning is singular in the interpretation. Yet he calls the other reading sound as well, since its recitation is widespread among the reciters of the great cities.",
+            "bn": "প্রথম আপত্তির জবাব তাবারী দেন রোজকার কথাবার্তা থেকে। তিনি বলেন, এমন বিশেষ্যের বর্ণনায় অনেক, অল্প বা দুই, কোনোটিই আনতে আরবদের বাধা নেই। বলা যায়, অমুকের শাস্তি নানা রকম। আবার বলা যায়, তা আলাদা দুই রকম। তারপর জানান নিজের পছন্দের কথা। একবচনই তাঁর বেশি ভালো লাগে, কারণ আরবি ভাষায় তার গঠন বেশি শুদ্ধ, আর তাফসীরেও অর্থটা একবচনের। তবু অন্য পাঠটিকেও তিনি সহীহ বলেন, কেননা বড় বড় শহরের কারীদের মধ্যে তা ব্যাপকভাবে চালু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Pairs Count",
+          "bn": "জোড়ার হিসাবে কী কী"
+        },
+        "p": [
+          {
+            "en": "At-Tabari offers two ways to hear the sentence. In the first, the variety belongs to the unnamed punishment alone: it is one more thing, and it comes in many forms, as people say, you will have from so-and-so a punishment, sorts and kinds. In the second, which he puts forward as possible, the word azwaj describes three things together: the boiling water, the ghassaq, and another of its kind. Then the last word of 38:58 reaches back over 38:57 and gathers up everything the two verses have mentioned.",
+            "bn": "বাক্যটি শোনার দুটি পথ তাবারী দেখান। প্রথম পথে বৈচিত্র্যটা কেবল নাম-না-বলা শাস্তির। জিনিস সেটি আরও একটাই, কিন্তু তার রূপ অনেক। লোকে যেমন বলে, অমুকের কাছ থেকে তুমি শাস্তি পাবে, নানা জাতের, নানা ধরনের। দ্বিতীয় পথটি তিনি আনেন সম্ভাবনা হিসেবে। সেখানে আযওয়াজ শব্দটি একসঙ্গে তিনটি জিনিসের বর্ণনা: ফুটন্ত পানি, গাসসাক, আর তারই মতো আরেকটি। তখন ৩৮:৫৮ আয়াতের শেষ শব্দ পেছনে ফিরে ৩৮:৫৭ আয়াতকেও ধরে, আর দুই আয়াতে যা যা এসেছে সব এক জায়গায় জড়ো করে।"
+          },
+          {
+            "en": "Al-Qurtubi works through the grammar and finds two roads. The word akhar may be the subject, with a small sentence after it as its news: of its kind there are pairs. Or its news may be left unspoken, and for them is another, because 38:57 has already said let them taste it and so has shown that this is theirs. On that second road the words of its kind, pairs, simply describe the other punishment. The difference is fine, but it shows how closely this verse leans on 38:57.",
+            "bn": "কুরতুবী ব্যাকরণ ধরে এগোন, আর তিনিও দুটি পথ পান। আখার শব্দটি উদ্দেশ্য হতে পারে, আর তার খবর হবে পরের ছোট বাক্যটি: তার মতো আছে নানা জোড়া। আবার খবরটা উহ্যও থাকতে পারে: তাদের জন্য আছে আরেকটি। কারণ ৩৮:৫৭ আয়াতে 'তারা এর স্বাদ নিক' বলা হয়ে গেছে, তাতেই বোঝা গেছে এসব তাদেরই জন্য। এই দ্বিতীয় পথে 'তার মতো, জোড়ায় জোড়ায়' কথাটুকু শুধু সেই অন্য শাস্তির বর্ণনা। তফাতটা সূক্ষ্ম। তবে এতে বোঝা যায়, আয়াতটি ৩৮:৫৭ আয়াতের গায়ে কতটা হেলান দিয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shakl, of the Same Sort",
+          "bn": "শাকল মানে একই জাতের"
+        },
+        "p": [
+          {
+            "en": "Min shaklihi, at-Tabari says, means of its sort and near to it, and he brings the phrase down to daily talk: one man tells another, you are not of my shakl, meaning you are not of my sort. He reports from Ibn 'Abbas (RA) and from Qatada the same short gloss, of its like, and from Ibn Zayd that shakl is what resembles. The vowel matters. Al-Qurtubi cites Ya'qub: with an a, shakl is a likeness; with an i, shikl is a woman's charm of manner. At-Tabari draws the same line between the two words.",
+            "bn": "তাবারী বলেন, মিন শাকলিহী মানে তার জাতের, তার কাছাকাছি। কথাটা তিনি রোজকার আলাপে নামিয়ে আনেন: একজন আরেকজনকে বলে, তুমি আমার শাকলের নও, মানে তুমি আমার জাতের নও। ইবন আব্বাস (রাঃ) ও কাতাদা থেকে তিনি একই ছোট ব্যাখ্যা আনেন, এর মতো। ইবন যায়দ থেকে আনেন, শাকল মানে যা কোনো কিছুর সঙ্গে মেলে। এখানে স্বরচিহ্ন জরুরি। কুরতুবী ইয়াকুবের কথা তুলে দেন: আ দিয়ে শাকল মানে সদৃশ, আর ই দিয়ে শিকল মানে নারীর মন-কাড়া ভঙ্গি। দুই শব্দের মাঝে একই রেখা তাবারীও টানেন।"
+          },
+          {
+            "en": "Like what, then? The pronoun is singular, though two drinks have just been named. Al-Baghawi answers simply: like the boiling water and the ghassaq. Al-Qurtubi allows it to go back to the boiling water, or to the ghassaq, or to the sense of what we have mentioned. However it is taken, what is not named is not wholly unknown. It belongs with what has been named, so the verse gives its family while keeping back its name.",
+            "bn": "তাহলে কীসের মতো? একটু আগে দুটি পানীয়ের নাম এসেছে, অথচ সর্বনামটি একবচন। বাগাভীর উত্তর সোজা: ফুটন্ত পানি আর গাসসাকের মতো। কুরতুবীর মতে সর্বনামটি ফুটন্ত পানির দিকে ফিরতে পারে, গাসসাকের দিকেও পারে, আবার 'আমরা যা উল্লেখ করেছি' এই অর্থের দিকেও পারে। যেভাবেই ধরা হোক, যার নাম বলা হয়নি তা একেবারে অচেনা নয়। নাম-জানা জিনিসগুলোর সঙ্গেই তার জায়গা। আয়াত তার গোত্র জানিয়ে দিল, নামটা রেখে দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kinds, or Opposites Paired",
+          "bn": "নানা ধরন, নাকি বিপরীত জোড়া"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators hear azwaj as kinds. At-Tabari glosses it as colours and sorts, and reports al-Hasan: colours of punishment. Ibn Kathir has the same words from al-Hasan al-Basri. From Qatada at-Tabari brings something closer to the word itself, zawj zawj, pair upon pair of punishment, and from Ibn Zayd, pairs of punishment in the Fire. Al-Qurtubi says varieties and colours. The widening of this word from couples to kinds is not special to this verse; the article on 36:36 follows it through the created world.",
+            "bn": "অধিকাংশ মুফাসসিরের কানে আযওয়াজ মানে নানা ধরন। তাবারী এর অর্থ করেন নানা রঙ ও নানা রকম, আর হাসান থেকে আনেন: নানা রঙের শাস্তি। হাসান বসরীর এই একই কথা ইবন কাসীরও এনেছেন। কাতাদা থেকে তাবারী যা আনেন তা মূল শব্দের আরও কাছাকাছি: যাওজ যাওজ, জোড়ায় জোড়ায় শাস্তি। ইবন যায়দ থেকে আনেন: আগুনের ভেতরে শাস্তির নানা জোড়া। কুরতুবী বলেন, নানা প্রকার ও নানা রঙ। জোড়া থেকে ধরনের দিকে শব্দটির এই ছড়িয়ে পড়া শুধু এ আয়াতের ব্যাপার নয়। সৃষ্টিজগতে এর বিস্তার দেখানো হয়েছে ৩৬:৩৬ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Ibn Kathir keeps the sense of a true pair. He explains: and things of this sort, a thing and its opposite, by which they are punished. That suits his reading of 38:57, where he takes ghassaq as the cold opposite of boiling water. He then relays a list from someone he does not name: bitter cold and scorching wind, drinking the boiling water and eating from zaqqum, climbing and falling, and other things that differ and oppose each other. This article repeats his list as he gives it, and adds nothing to it.",
+            "bn": "ইবন কাসীর জোড়ার আসল অর্থটাই ধরে রাখেন। তাঁর ব্যাখ্যা: এ ধরনের আরও নানা জিনিস, একটি আর তার বিপরীতটি, যা দিয়ে তাদের শাস্তি দেওয়া হবে। ৩৮:৫৭ আয়াতে গাসসাককে তিনি ফুটন্ত পানির বিপরীত, অর্থাৎ ঠান্ডা, বলে ধরেছেন। তার সঙ্গে এ ব্যাখ্যা মিলে যায়। এরপর নাম না বলে তিনি আরেকজনের একটি তালিকা আনেন: তীব্র শীত ও ঝলসানো বাতাস, ফুটন্ত পানি পান ও যাক্কুম খাওয়া, উপরে ওঠা ও নিচে পড়া, এমন আরও নানা ভিন্ন ও বিপরীত জিনিস। তালিকাটি তিনি যেমন দিয়েছেন এখানে তেমনই রইল, কিছু যোগ করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Name Offered: Bitter Cold",
+          "bn": "একটি নামই মেলে: যামহারীর"
+        },
+        "p": [
+          {
+            "en": "One early voice does give the other punishment a name. At-Tabari introduces it with it was said: it is the zamharir, the bitter cold. He brings this by four routes, all through as-Suddi, from 'Abd Allah, whom the last route names in full as 'Abd Allah ibn Mas'ud (RA); one of them has the punishment of the zamharir. Al-Qurtubi also gives the saying to Ibn Mas'ud. In the Qur'an itself the word comes once, in 76:13, where the people of the Garden see neither sun nor zamharir.",
+            "bn": "প্রথম যুগের একটি কণ্ঠ অবশ্য এই অন্য শাস্তির নাম বলে। তাবারী কথাটা শুরু করেন 'বলা হয়েছে' দিয়ে: এটি যামহারীর, অর্থাৎ হাড়-কাঁপানো তীব্র শীত। চারটি সূত্রে তিনি এটি আনেন, সব কটিই সুদ্দীর মাধ্যমে, আবদুল্লাহ থেকে। শেষ সূত্রে পুরো নাম আছে, আবদুল্লাহ ইবন মাসঊদ (রাঃ)। একটি সূত্রের ভাষা হলো যামহারীরের আযাব। কুরতুবীও কথাটা ইবন মাসঊদের বলেই উল্লেখ করেন। কুরআনে শব্দটি এসেছে একবারই, ৭৬:১৩ আয়াতে। সেখানে জান্নাতবাসীরা না দেখে রোদ, না দেখে যামহারীর।"
+          },
+          {
+            "en": "Al-Qurtubi then asks how one cold could be meant by those who recite the plural, ukharu. He gives three answers. The cold may be of several classes, and so be counted as many. Or each part of it may be called a zamharir and the parts then gathered, as Arabs say of one man that his partings have turned grey. Or the plural is allowed by what surrounds it, because this cold, the utmost of cold, is set over against the plurality in let them taste it, boiling water and ghassaq.",
+            "bn": "এরপর কুরতুবী একটি প্রশ্নের মীমাংসা করেন। যাঁরা বহুবচনে উখারু পড়েন, তাঁরা একটিমাত্র শীতকে কীভাবে বোঝাবেন? তিনি তিনটি উত্তর দেন। শীতটি হয়তো কয়েক শ্রেণির, তাই একে অনেক বলে গোনা যায়। অথবা তার প্রতিটি অংশকেই যামহারীর বলে পরে সব জড়ো করা হয়েছে। আরবরা যেমন একজন মানুষের বেলায়ও বলে, তার সিঁথিগুলো পেকে গেছে। কিংবা আশপাশের কথাই বহুবচনের সুযোগ করে দেয়। কারণ শীতের এই চরম সীমা বসেছে 'তারা স্বাদ নিক, ফুটন্ত পানি আর গাসসাক' কথাটির বহুত্বের মুখোমুখি।"
+          },
+          {
+            "en": "A reader of 38:57 will have met this cold already, since Ibn 'Abbas (RA) is reported there as giving the same meaning to ghassaq. So one report places the zamharir in the first verse and another places it in the second, and the commentaries read here do not settle between them. A hadith in al-Bukhari (3260), which none of them attaches to this verse, speaks of the Fire being allowed two breaths, one in winter and one in summer, and its Arabic uses this same word; it is quoted under 76:12 to 76:22.",
+            "bn": "৩৮:৫৭ আয়াতের পাঠক এই শীতের কথা আগেই পেয়েছেন। ইবন আব্বাস (রাঃ) থেকে সেখানে বর্ণিত আছে, গাসসাক অর্থই এই শীত। তাহলে এক বর্ণনা যামহারীরকে রাখে প্রথম আয়াতে, আরেক বর্ণনা রাখে দ্বিতীয়টিতে। এখানে পড়া তাফসীরগুলো এ দুয়ের মীমাংসা করে না। বুখারীর একটি হাদীসে (৩২৬০) আছে, জাহান্নামকে দুটি নিঃশ্বাসের অনুমতি দেওয়া হয়েছে, একটি শীতে, একটি গ্রীষ্মে। তার আরবিতেও এই শব্দটিই আছে। তবে এসব তাফসীরের কোনোটি হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি। পুরো হাদীস আছে ৭৬:১২ থেকে ৭৬:২২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pairs Allah Did Not Name",
+          "bn": "আল্লাহ যেসব জোড়ার নাম নেননি"
+        },
+        "p": [
+          {
+            "en": "Other early voices leave the blank as it is. Ibn Zayd, in at-Tabari, says: of every likeness of that punishment which Allah has named, there are pairs that Allah has not named. At-Tabari also relays, from al-Hasan, that Allah mentioned the punishment, the chains and the shackles and what is found in this world, and then said, and another of its kind, in pairs: another, al-Hasan explained, that has not been seen in this world. On this hearing the missing name is part of the meaning, because the listener has nothing to compare it with.",
+            "bn": "প্রথম যুগের অন্য কয়েকজন ফাঁকটা ফাঁকই রাখেন। তাবারীর বর্ণনায় ইবন যায়দ বলেন: আল্লাহ যে শাস্তির নাম বলেছেন, তার মতো প্রতিটি রকমের এমন আরও জোড়া আছে, যার নাম আল্লাহ বলেননি। হাসান থেকেও তাবারী একটি কথা আনেন। আল্লাহ শাস্তির কথা বলেছেন, শিকল ও বেড়ির কথা বলেছেন, দুনিয়ায় যা পাওয়া যায় তার কথাও বলেছেন। তারপর বলেছেন, আর এরই মতো আরও আছে, জোড়ায় জোড়ায়। হাসানের ব্যাখ্যা, এ এমন আরেক শাস্তি যা দুনিয়ায় দেখা যায়নি। এভাবে শুনলে নাম না থাকাটাও অর্থের অংশ, কারণ তুলনা করার মতো কিছুই শ্রোতার হাতে নেই।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA) brings this verse into another scene. On 7:44, where the two peoples ask each other about the promise, at-Tabari reports him saying that Allah promised the people of the Garden bliss, honour and every good, whether people knew of it or not, and promised the people of the Fire every disgrace and punishment, known or unknown; and that, he says, is His word, and another of its kind, in pairs. The unknown lies on both sides. For the good side, 32:17 says that no soul knows what has been hidden for the believers.",
+            "bn": "ইবন আব্বাস (রাঃ) আয়াতটিকে নিয়ে যান আরেক দৃশ্যে। ৭:৪৪ আয়াতে দুই দলের মধ্যে ওয়াদা নিয়ে কথা হয়। সেখানে তাবারী তাঁর বক্তব্য আনেন: আল্লাহ জান্নাতবাসীকে ওয়াদা দিয়েছেন নিয়ামত, সম্মান আর সব কল্যাণের, মানুষ তা জানুক বা না জানুক। আর জাহান্নামবাসীকে ওয়াদা দিয়েছেন সব লাঞ্ছনা ও শাস্তির, জানা হোক বা অজানা। তিনি বলেন, এটাই আল্লাহর সেই কথা: আর এরই মতো আরও আছে, জোড়ায় জোড়ায়। অজানা তাহলে দুই দিকেই আছে। ভালোর দিকটা নিয়ে ৩২:১৭ আয়াত বলে, মুমিনদের জন্য কী লুকিয়ে রাখা হয়েছে তা কেউ জানে না।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic text also places here a report about a bucket of ghassaq, and a saying of Ka'b about the same drink. Both explain the word in 38:57, and the article on that verse gives the report together with at-Tirmidhi's reservation about it. Beyond that, none of the commentaries read here attaches to this verse a hadith that its collector graded sound, and none gives an occasion for its revelation.",
+            "bn": "ইবন কাসীরের আরবি তাফসীরে এখানে এক বালতি গাসসাকের একটি বর্ণনা আছে, আর একই পানীয় নিয়ে কা'বের একটি উক্তিও আছে। দুটিই ৩৮:৫৭ আয়াতের শব্দটির ব্যাখ্যা। বর্ণনাটি নিয়ে তিরমিযীর যে আপত্তি, তাসহ সেটি ওই আয়াতের লেখায় দেওয়া আছে। এর বাইরে এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে এমন হাদীস জোড়েনি, যাকে তার সংকলক সহীহ বলেছেন। নাযিলের কোনো বিশেষ উপলক্ষও কেউ বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving the Blank Alone",
+          "bn": "ফাঁকটা ফাঁকই থাকুক"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes a punishment in the Hereafter for at-taghin, the transgressors of 38:55, and that is all it describes. It licenses nothing against any living person or community, and it lets no one say who will meet it. It also gives no licence to the imagination. Where Allah has left a thing unnamed, nobody may fill the space with pictures of his own to frighten a child or to silence an opponent. In 17:36 we are told not to follow what we have no knowledge of, and this is such a place.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি আখিরাতের এক শাস্তির বর্ণনা, যা ৩৮:৫৫ আয়াতের আত-তাগীন বা সীমালঙ্ঘনকারীদের জন্য। এর বেশি কিছু সে বলে না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কে এ শাস্তি পাবে, তা বলার অধিকারও এ আয়াত কাউকে দেয় না। কল্পনাকেও ছাড়পত্র দেয় না। আল্লাহ যার নাম বলেননি, শিশুকে ভয় দেখাতে বা প্রতিপক্ষকে চুপ করাতে সেখানে নিজের বানানো ছবি বসানো চলে না। ১৭:৩৬ আয়াতে বলা হয়েছে, যে বিষয়ে জ্ঞান নেই তার পেছনে পড়ো না। এটি তেমনই এক জায়গা।"
+          },
+          {
+            "en": "What the reader can do with the silence is pray. The Qur'an supplies the words: in 25:65 the servants of the Most Merciful say, our Lord, turn the punishment of Hell away from us. That prayer asks for no list. It covers the heat and the cold, the named and the unnamed, in one request. Then comes the work that goes with asking: to leave one known wrong today, to return what belongs to someone else, to speak of the Fire only as far as revelation speaks. Enough has been told for that, and the door of return is still open.",
+            "bn": "এই নীরবতা নিয়ে পাঠক একটা কাজ করতে পারেন, দোয়া। ভাষাটা কুরআনই দিয়ে দেয়। ২৫:৬৫ আয়াতে রহমানের বান্দারা বলেন: হে আমাদের রব, আমাদের উপর থেকে জাহান্নামের আযাব সরিয়ে দিন। এ দোয়ায় কোনো তালিকা লাগে না। তাপ ও শীত, নাম-জানা ও নাম-না-জানা, সবই এক আবেদনে এসে যায়। তারপর আসে চাওয়ার সঙ্গে মানানসই কাজ: জানা একটি গুনাহ আজই ছেড়ে দেওয়া, অন্যের হক ফিরিয়ে দেওয়া, আর জাহান্নামের কথা ততটুকুই বলা যতটুকু ওহী বলেছে। এটুকুর জন্য যথেষ্ট জানানো হয়েছে, আর ফেরার দরজা এখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "38:59": {
     "sections": [
       {

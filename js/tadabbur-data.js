@@ -77761,6 +77761,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let one hard hour decide whether Allah's promise is true; guard what you say of Him then, and take your doubts to Him instead of spreading them.",
     "lessonBn": "একটা কঠিন সময় দেখে আল্লাহর ওয়াদা সত্য কি না তার রায় দেবেন না। তখন তাঁকে নিয়ে কী বলছেন খেয়াল রাখুন, আর সংশয় ছড়িয়ে না দিয়ে তাঁর কাছেই নিয়ে যান।"
+  },
+  "38:58": {
+    "reflectionEn": "And another of its kind, in pairs. The verse before named two drinks; this one says there is more, and then does not say what. Four words, and no name among them. My first wish is to ask for the details, or to make up my own. But what Allah left unsaid was not forgotten, and it is not my task to fill it in. What I have been told is enough to act on: there is an end I do not want, and the road away from it is open today. So let the silence do its work. It can make me careful with my tongue when I speak of the Fire, and quick to ask for shelter from it. Which wrong can I leave before tonight?",
+    "reflectionBn": "আর এ রকমই আরও আছে, জোড়ায় জোড়ায়। আগের আয়াতে দুটি পানীয়ের নাম এসেছিল। এ আয়াত জানায় আরও আছে, কিন্তু কী আছে তা বলে না। চারটি শব্দ, একটিতেও নাম নেই। মন প্রথমেই চায় খুঁটিনাটি জানতে, না পেলে নিজেই বানিয়ে নিতে। অথচ আল্লাহ যা বলেননি তা ভুলে বাদ পড়েনি, আর সেই ফাঁক ভরাট করার দায়িত্বও আমার নয়। যতটুকু জানানো হয়েছে, কাজে নামার জন্য ততটুকুই যথেষ্ট: এমন এক পরিণতি আছে যা আমি চাই না, আর তা থেকে সরে যাওয়ার পথ আজও খোলা। এই নীরবতা তাহলে আমার উপর কাজ করুক। জাহান্নামের কথা বলতে গিয়ে আমার জিভ সংযত হোক, আর সেখান থেকে আশ্রয় চাইতে যেন দেরি না করি। আজ রাতের আগেই কোন অন্যায়টা ছেড়ে দিতে পারি?",
+    "pointsEn": [
+      "When revelation leaves something unsaid, am I at peace with not knowing, or do I go looking for someone who will fill the gap?",
+      "Have I ever added details of my own when speaking about the Fire, to make the warning sound stronger?",
+      "What have I already been told clearly enough that I need no further detail before I act on it?",
+      "How often do I ask Allah, in my own words, to turn the punishment of the Fire away from me and from those I love?",
+      "When I warn a child or a friend, do they come away wanting to return to Allah, or only afraid?"
+    ],
+    "pointsBn": [
+      "ওহী যেখানে কিছু না বলে থেমে যায়, সেখানে না জেনে থাকতে আমার মন কি শান্ত থাকে, নাকি ফাঁকটা ভরে দেওয়ার মতো কাউকে খুঁজতে বের হই?",
+      "সতর্কবাণী আরও জোরালো শোনাবে ভেবে জাহান্নামের বর্ণনায় আমি কি কখনো নিজের থেকে কিছু জুড়ে দিয়েছি?",
+      "কোন কথাটা আমাকে আগেই এত পরিষ্কার করে জানানো হয়েছে যে আমল শুরু করতে আর কোনো খুঁটিনাটি জানার দরকার নেই?",
+      "আমার আর আমার প্রিয়জনদের উপর থেকে জাহান্নামের আযাব সরিয়ে দিতে নিজের ভাষায় আল্লাহর কাছে কতবার চাই?",
+      "কোনো শিশু বা বন্ধুকে সতর্ক করলে সে কি আল্লাহর দিকে ফেরার ইচ্ছা নিয়ে ওঠে, নাকি শুধু ভয় নিয়ে?"
+    ],
+    "lessonEn": "Allah told us enough about the Fire to turn back from it, and left the rest unnamed; do not fill in what He left unsaid, but ask Him for shelter today.",
+    "lessonBn": "জাহান্নাম থেকে ফিরে আসার জন্য যতটুকু জানা দরকার, আল্লাহ তা জানিয়েছেন, বাকিটার নাম বলেননি। তিনি যা বলেননি তা বানিয়ে ভরাট করবেন না, বরং আজই তাঁর কাছে আশ্রয় চান।"
   }
 };
 
