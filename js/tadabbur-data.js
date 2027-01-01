@@ -78921,6 +78921,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Living close to faith is a gift, but it is not faith itself; when it is time to leave what is wrong, be among those who go, not those who stay.",
     "lessonBn": "ঈমানদারদের কাছে থাকা নেয়ামত, তবে সেটাই ঈমান নয়। মন্দ ছেড়ে আসার সময় হলে যারা বেরিয়ে আসে তাদের একজন হোন, যারা রয়ে যায় তাদের নয়।"
+  },
+  "11:86": {
+    "reflectionEn": "The measure has been filled, the buyer has gone home, and something is left in the tray. Shu'ayb (AS) speaks about that something. What Allah leaves you, he tells his people, is better for you, if you are believers. He does not say it will be more. He says it is better, and it takes faith to see that, because honest and dishonest coins look alike. Then he adds: I am not a guardian over you. No prophet stood at every scale in Madyan, and none stands at mine. I am left with what I gained today and with the One who sees it. Once everyone has received what is theirs, what remains, and can I be content with it?",
+    "reflectionBn": "মাপ পুরো দেওয়া হলো, ক্রেতা বাড়ি চলে গেল, পাত্রে কিছুটা রয়ে গেল। শু'আয়ব (আঃ) কথা বলছেন ওই রয়ে যাওয়াটুকু নিয়ে। নিজের সম্প্রদায়কে তিনি বলছেন, আল্লাহ তোমাদের জন্য যা বাকি রাখেন সেটাই তোমাদের জন্য উত্তম, যদি তোমরা মুমিন হও। পরিমাণে বেশি হবে, এমন কথা তিনি দেননি। বলেছেন উত্তম। সেটা দেখতে ঈমান লাগে, কারণ সৎ টাকা আর অসৎ টাকা দেখতে একই রকম। তারপর বলছেন, আমি তোমাদের পাহারাদার নই। মাদইয়ানের প্রতিটি দাঁড়িপাল্লার পাশে কোনো নবী দাঁড়িয়ে থাকেননি, আমারটার পাশেও কেউ নেই। আছে শুধু আমার আজকের আয়, আর আছেন তিনি, যিনি সব দেখছেন। সবার পাওনা বুঝিয়ে দেওয়ার পর আমার হাতে কতটুকু থাকে? সেটুকু নিয়ে কি আমি খুশি থাকতে পারি?",
+    "pointsEn": [
+      "If I set aside everything in my earnings that still belongs to someone else, how much would be left?",
+      "When honest dealing leaves me with less, do I feel cheated, or do I trust that it is better?",
+      "Where do I behave well only because somebody might check?",
+      "What extra am I reaching for that I do not need and that is quietly harming me?",
+      "When I have given someone sincere advice, can I leave the rest to Allah without trying to control them?"
+    ],
+    "pointsBn": [
+      "আমার আয়ের ভেতরে অন্যের যা যা পাওনা রয়ে গেছে, সব আলাদা করে রাখলে আমার জন্য কতটুকু থাকবে?",
+      "সৎ থাকতে গিয়ে হাতে কম এলে কি মনে হয় আমি ঠকে গেলাম, নাকি ভরসা রাখি যে এটাই উত্তম?",
+      "কোথায় কোথায় আমি ঠিকঠাক চলি শুধু এই ভয়ে যে কেউ হয়তো যাচাই করে দেখবে?",
+      "বাড়তি কোন জিনিসের পেছনে ছুটছি, যা আমার দরকার নেই, অথচ চুপচাপ আমার ক্ষতি করে যাচ্ছে?",
+      "কাউকে মন থেকে ভালো পরামর্শ দেওয়ার পর তাকে নিয়ন্ত্রণ করতে না গিয়ে বাকিটা কি আল্লাহর উপর ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "What is left after everyone has received their due is better than anything gained by cutting it short, even when it is less. Deal honestly where no one checks, because Allah sees.",
+    "lessonBn": "সবার পাওনা বুঝিয়ে দেওয়ার পর যা থাকে, পরিমাণে কম হলেও তা অন্যকে ঠকিয়ে পাওয়া যেকোনো লাভের চেয়ে উত্তম। যেখানে কেউ যাচাই করে না সেখানেও সৎ থাকুন, কারণ আল্লাহ দেখছেন।"
   }
 };
 

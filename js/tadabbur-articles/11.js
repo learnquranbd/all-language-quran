@@ -9599,6 +9599,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:86": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Command, a Reason",
+          "bn": "আদেশের পরে কারণটা"
+        },
+        "p": [
+          {
+            "en": "Shu'ayb (AS) has already told Madyan what to stop and what to do. 11:84 forbids the short measure; 11:85 commands the full one and warns against corruption in the land. Each has its own article. A trader might still wonder, though the text does not voice it: what will I have at the end of the day? This verse speaks to that. It gives no new order. It says that what Allah leaves them is better, sets a condition, and ends with what the speaker himself is not.",
+            "bn": "কী ছাড়তে হবে আর কী করতে হবে, মাদইয়ানকে শু'আয়ব (আঃ) তা বলে দিয়েছেন। ১১:৮৪ কম মাপতে নিষেধ করেছে। ১১:৮৫ পুরো মাপ দিতে বলেছে, জমিনে ফাসাদ ছড়াতে মানা করেছে। দুটিরই আলাদা প্রবন্ধ আছে। শুনতে শুনতে কোনো ব্যবসায়ীর মনে একটা প্রশ্ন থেকে যেতে পারে, যদিও আয়াতে তা উচ্চারিত হয়নি: দিনের শেষে আমার হাতে থাকবে কী? এ আয়াত সেই জায়গাতেই কথা বলে। নতুন কোনো হুকুম এখানে নেই। আছে এই কথা যে আল্লাহ যা বাকি রাখেন সেটাই উত্তম, সঙ্গে একটি শর্ত, আর শেষে বক্তা নিজে কী নন তার ঘোষণা।"
+          },
+          {
+            "en": "In Arabic this takes eleven words, in three short parts. Baqiyyatu-llahi khayrun lakum: what Allah leaves is better for you. In kuntum mu'minin: if you are believers. Wa ma ana 'alaykum bi-hafiz: and I am not a guardian over you. Ma'arif al-Qur'an says he explained this to them affectionately. A word from 11:84 also returns, though the link is this article's own remark: there he saw them bi-khayr, in good circumstances, and here he tells them where the better thing lies, khayrun lakum.",
+            "bn": "আরবিতে এটুকু বলতে লেগেছে ১১টি শব্দ, ছোট ছোট তিনটি অংশে। বাকিয়্যাতুল্লাহি খাইরুল লাকুম: আল্লাহ যা বাকি রাখেন তা তোমাদের জন্য উত্তম। ইন কুনতুম মু'মিনীন: যদি তোমরা মুমিন হও। ওয়া মা আনা আলাইকুম বিহাফীয: আর আমি তোমাদের পাহারাদার নই। মাআরিফুল কুরআন বলে, কথাটা তিনি তাদের বুঝিয়েছিলেন স্নেহের সুরে। ১১:৮৪-এর একটি শব্দও এখানে ফিরে এসেছে, তবে এই মিলটা এ প্রবন্ধের নিজের লক্ষ করা। সেখানে তিনি তাদের দেখেছিলেন বিখাইর, ভালো অবস্থায়। এখানে জানাচ্ছেন, আসল ভালোটা কোথায়: খাইরুল লাকুম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Remainders, Two Hands",
+          "bn": "দুই রকম অবশিষ্ট, দুই হাত"
+        },
+        "p": [
+          {
+            "en": "Baqiyya is a remainder. At-Tabari explains it as a verbal noun, from a person's saying baqiyat baqiyyatun min kadha, a remainder was left of such a thing. The same noun stands in two other verses: 2:248 uses it for what was left by the families of Musa (AS) and Harun (AS), and 11:116, later in this surah, for people of a remnant who forbid corruption. Here it is joined to Allah's name. Something is left over, and He is the One who leaves it.",
+            "bn": "বাকিয়্যা মানে অবশিষ্ট, যা রয়ে যায়। তাবারী একে ক্রিয়ামূল হিসেবে ব্যাখ্যা করেন, যেমন লোকে বলে বাকিয়াত বাকিয়্যাতুন মিন কাযা, অমুক জিনিসের কিছুটা রয়ে গেছে। একই বিশেষ্য আরও দুটি আয়াতে আছে। ২:২৪৮ আয়াতে তা মূসা (আঃ) ও হারূন (আঃ)-এর পরিবারের রেখে যাওয়া জিনিস। আর এই সূরাতেই সামনে, ১১:১১৬ আয়াতে, তা এসেছে ফাসাদে বাধা দেওয়া মানুষদের বর্ণনায়। এখানে শব্দটি যুক্ত হয়েছে আল্লাহর নামের সঙ্গে। কিছু একটা রয়ে যাচ্ছে, আর তা রেখে দিচ্ছেন তিনিই।"
+          },
+          {
+            "en": "At-Tabari's own reading: what Allah has left for you, after you give people their rights by measure and scale in justice, and so has made lawful to you, is better for you than what is left to you by shortchanging them. Al-Jalalayn says it is the provision that remains after full measure and weight. Al-Muyassar names it the lawful profit, better than what is taken by short-measuring and other unlawful earning. Al-Baghawi reports the same sense from Ibn 'Abbas (RA).",
+            "bn": "তাবারীর নিজের পাঠ এ রকম: মাপে ও ওজনে ইনসাফের সঙ্গে মানুষের হক বুঝিয়ে দেওয়ার পর আল্লাহ তোমাদের জন্য যা বাকি রেখেছেন, আর তাই হালাল করেছেন, মানুষকে কম দিয়ে তোমাদের কাছে যা থেকে যায় তার চেয়ে সেটা উত্তম। জালালাইন বলেন, এ হলো পুরো মাপ ও ওজন দেওয়ার পর রয়ে যাওয়া রিযিক। মুয়াসসার একে বলে হালাল মুনাফা, যা মাপে কম দিয়ে বা অন্য হারাম পথে কামাই করা সম্পদের চেয়ে উত্তম। বাগাভী একই অর্থ বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকে।"
+          },
+          {
+            "en": "So there are two remainders, and at-Tabari uses the same word for both: the one Allah left, and the one that stays behind from wronging people. Al-Qurtubi puts the contrast in the verbs. What Allah leaves you after rights are paid in justice is greater in blessing, and its outcome more praiseworthy, than what you leave for yourselves from the surplus of short-measuring, by high-handedness and wrong. Two heaps in one shop may differ only in whose hand left them.",
+            "bn": "তাহলে অবশিষ্ট দুই রকম, আর তাবারী দুটোর জন্য একই শব্দ ব্যবহার করেন। একটা আল্লাহর রেখে দেওয়া, অন্যটা মানুষের উপর জুলুম করে রয়ে যাওয়া। কুরতুবী তফাতটা দেখান ক্রিয়াপদে। জোর-জুলুমে মাপ কমিয়ে যে বাড়তিটুকু তোমরা নিজেরা নিজেদের জন্য রাখো, তার চেয়ে ইনসাফের সঙ্গে হক আদায়ের পর আল্লাহ তোমাদের জন্য যা রাখেন তাতে বরকত বেশি, তার পরিণামও বেশি প্রশংসনীয়। একই দোকানের দুটো স্তূপের তফাত হয়তো শুধু এই, কোনটা কার হাত রেখে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Glosses on One Phrase",
+          "bn": "এক কথার সাত ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Not everyone heard profit in the phrase. Mujahid said: obedience to Allah is better for you, and at-Tabari brings this from him by several chains. Qatada said: your share from your Lord is better for you. Al-Qurtubi gives that answer to both Qatada and al-Hasan. Ibn Kathir reports something different from al-Hasan: Allah's provision is better for you than your shortchanging people. Allah's provision is also the short gloss handed down from Ibn 'Abbas (RA), beside the longer gloss above.",
+            "bn": "কথাটায় সবাই মুনাফার অর্থ শোনেননি। মুজাহিদ বলেছেন, আল্লাহর আনুগত্য তোমাদের জন্য উত্তম। তাবারী কয়েকটি সনদে তাঁর এ কথা এনেছেন। কাতাদা বলেছেন, তোমাদের রবের কাছ থেকে পাওয়া তোমাদের অংশ তোমাদের জন্য উত্তম। কুরতুবী এ জবাব কাতাদা ও হাসান দুজনেরই বলে জানান। ইবন কাসীর হাসান থেকে ভিন্ন কথা আনেন: মানুষকে কম দেওয়ার চেয়ে আল্লাহর রিযিক তোমাদের জন্য উত্তম। ইবন আব্বাস (রাঃ) থেকেও উপরের লম্বা ব্যাখ্যার পাশাপাশি এই ছোট ব্যাখ্যাটি বর্ণিত হয়েছে: আল্লাহর রিযিক।"
+          },
+          {
+            "en": "Three more remain. Ar-Rabi' ibn Anas said: Allah's charge to you, wasiyyat Allah, is better for you. Al-Farra', in al-Qurtubi, said muraqabat Allah, staying mindful that Allah watches. Ibn Zayd explained the word by its opposite: ruin lies in the punishment, and the remnant lies in mercy; al-Qurtubi shortens his view to Allah's mercy. Counted together, the commentaries offer seven: the lawful remainder, obedience, a share, provision, a charge, watchfulness and mercy.",
+            "bn": "বাকি থাকে আরও তিনটি। রবী ইবন আনাস বলেছেন, ওয়াসিয়্যাতুল্লাহ, আল্লাহর দেওয়া নির্দেশ তোমাদের জন্য উত্তম। কুরতুবীর বর্ণনায় ফাররা বলেছেন মুরাকাবাতুল্লাহ, আল্লাহ দেখছেন এই খেয়াল রাখা। ইবন যায়দ শব্দটি বুঝিয়েছেন তার উল্টো দিক দিয়ে: ধ্বংস আছে আযাবে, আর বাকি থাকা আছে রহমতে। কুরতুবী তাঁর মতটা সংক্ষেপে বলেন, আল্লাহর রহমত। সব মিলিয়ে তাফসীরগুলোতে ব্যাখ্যা সাতটি: হালাল অবশিষ্ট, আনুগত্য, প্রাপ্য অংশ, রিযিক, নির্দেশ, মুরাকাবা আর রহমত।"
+          },
+          {
+            "en": "How far apart are they? Only at-Tabari argues that the word leaves room for one alone; the other commentaries read here rule none out. What follows is just a way of holding the list. Lawful gain, a share and provision name something that reaches the hand. Obedience, a charge and watchfulness name how a person stands before Allah while earning it. Mercy names what he hopes to meet afterwards. Al-Qurtubi opens with the lawful remainder, then gives the others. At-Tabari says which he prefers.",
+            "bn": "ব্যাখ্যাগুলো একে অন্যের থেকে কতটা দূরে? শব্দটির একটাই অর্থ হতে পারে, এ যুক্তি দেন শুধু তাবারী। এখানে পড়া অন্য তাফসীরগুলো কোনোটা বাদ দেয় না। নিচের কথাটা শুধু তালিকাটা মনে রাখার একটা উপায়। হালাল লাভ, অংশ আর রিযিক বোঝায় এমন কিছু, যা হাতে এসে পৌঁছায়। আনুগত্য, নির্দেশ আর মুরাকাবা বোঝায়, কামাই করার সময় মানুষ আল্লাহর সামনে কীভাবে দাঁড়ায়। আর রহমত হলো পরে যা পাওয়ার আশা সে রাখে। কুরতুবী শুরু করেন হালাল অবশিষ্ট দিয়ে, তারপর অন্যগুলো আনেন। তাবারী জানিয়ে দেন, তাঁর পছন্দ কোনটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Preference and Its Grounds",
+          "bn": "পছন্দের পেছনের যুক্তি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives two reasons for preferring the lawful remainder. The first is the setting. The passage has just forbidden them to shortchange people, and Shu'ayb (AS) has called them to give up cheating with measure and scale. News of their share for paying in full, in this world and the Hereafter, follows that best. The second is the word. Since baqiyya means what is left of something, he sees no other way to take it than as what Allah left them once others had their rights.",
+            "bn": "হালাল অবশিষ্টকে বেছে নেওয়ার দুটি কারণ দেন তাবারী। প্রথমটি প্রসঙ্গ। একটু আগেই মানুষকে কম দিতে নিষেধ করা হয়েছে, আর শু'আয়ব (আঃ) তাদের ডেকেছেন মাপ ও পাল্লার কারচুপি ছেড়ে দিতে। এর পরে সবচেয়ে মানায় এই খবর যে পুরো মাপ দিলে দুনিয়ায় ও আখিরাতে তাদের জন্য কী অংশ আছে। দ্বিতীয়টি শব্দ। বাকিয়্যা মানে কোনো কিছুর যা রয়ে যায়। তাই তাঁর মতে এর অর্থ একটাই হতে পারে: অন্যের হক দেওয়ার পর আল্লাহ তাদের জন্য যা রেখে দিলেন।"
+          },
+          {
+            "en": "He is equally open about what does not support him. This reading, he says, has been related from Ibn 'Abbas (RA) with a chain not accepted by the people of transmission. The shorter gloss, Allah's provision, reaches him through Sufyan from someone who mentioned it, a man left unnamed. So he warns about the chain of the very view he prefers, and rests it on setting and wording instead of on a great name. Ibn Kathir passes on at-Tabari's view and his note that it is related from Ibn 'Abbas, without the warning.",
+            "bn": "কোনটা তাঁর পক্ষের দলিল নয়, তা-ও তিনি খোলাখুলি বলেন। তাঁর কথায়, এ ব্যাখ্যা ইবন আব্বাস (রাঃ) থেকে বর্ণিত হয়েছে এমন সনদে, যা হাদীস বর্ণনার বিশেষজ্ঞদের কাছে গ্রহণযোগ্য নয়। আর ছোট ব্যাখ্যাটি, আল্লাহর রিযিক, তাঁর কাছে এসেছে সুফিয়ানের মাধ্যমে, যিনি শুনেছেন নাম না বলা একজনের কাছে। অর্থাৎ যে মত তাঁর সবচেয়ে পছন্দ, তার সনদ নিয়েই তিনি সাবধান করে দেন। মতটাকে দাঁড় করান প্রসঙ্গ আর শব্দের উপর, বড় কোনো নামের উপর নয়। ইবন কাসীর তাবারীর মতটি তুলে ধরেন, ইবন আব্বাস থেকে তা বর্ণিত হওয়ার কথাটিও আনেন, তবে সনদ নিয়ে সতর্কতাটুকু আনেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better, on One Condition",
+          "bn": "উত্তম, তবে এক শর্তে"
+        },
+        "p": [
+          {
+            "en": "In kuntum mu'minin. At-Tabari fills in what the believing is about: if you hold true Allah's promise and His threat, and what He has made lawful and unlawful. Al-Muyassar turns it into a call: if you truly believe in Allah, then carry out His command. As-Sa'di agrees: act by what faith requires. Al-Baghawi, continuing from Mujahid's gloss, gives the belief a more particular object: that what you have comes from Allah's provision and His giving.",
+            "bn": "ইন কুনতুম মু'মিনীন। কিসের উপর ঈমান, তাবারী তা খুলে দেন: যদি তোমরা আল্লাহর ওয়াদা ও হুঁশিয়ারি, তাঁর হালাল ও হারাম সত্য বলে মানো। মুয়াসসার একে ডাকে বদলে দেয়: সত্যিই যদি আল্লাহকে বিশ্বাস করো, তাহলে তাঁর হুকুম মেনে চলো। সা'দীও তা-ই বলেন, ঈমানের যা দাবি সেইমতো আমল করো। বাগাভী মুজাহিদের ব্যাখ্যার সূত্র ধরে ঈমানের বিষয়টা আরও নির্দিষ্ট করেন: তোমাদের কাছে যা আছে তা আল্লাহর দেওয়া রিযিক ও দান, এই বিশ্বাস।"
+          },
+          {
+            "en": "Why attach a condition at all? Al-Qurtubi answers that they would recognise the truth of this only if they were believers. An account book cannot show it; there the honest seller's figure may simply be the smaller one. He then adds, under it is said, that they may have acknowledged Allah as their Creator, and that Shu'ayb (AS) was addressing them through that. On the first answer faith opens the eye; on the second he builds on something they already granted. 7:85 ends with the same condition.",
+            "bn": "শর্ত জুড়ে দেওয়া কেন? কুরতুবীর জবাব, মুমিন হলেই কেবল তারা এ কথার সত্যতা বুঝতে পারত। হিসাবের খাতা তা দেখাতে পারে না, সেখানে সৎ বিক্রেতার অঙ্কটা হয়তো ছোটই। এরপর 'বলা হয়েছে' দিয়ে তিনি আরেকটি কথা আনেন। হতে পারে তারা আল্লাহকে নিজেদের স্রষ্টা বলে মানত, আর শু'আয়ব (আঃ) সেই স্বীকৃতি ধরেই তাদের সম্বোধন করেছেন। প্রথম জবাবে ঈমান চোখ খুলে দেয়। দ্বিতীয়টিতে তিনি কথা গড়েন এমন কিছুর উপর, যা তারা আগেই মেনে নিয়েছে। ৭:৮৫ আয়াতও শেষ হয় এই একই শর্তে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Prophet at Every Scale",
+          "bn": "সব পাল্লার পাশে নবী নেই"
+        },
+        "p": [
+          {
+            "en": "Wa ma ana 'alaykum bi-hafiz. At-Tabari has him say: I am no watcher over you, people, observing you as you measure and weigh, to see whether you pay others their rights or wrong them. My part is only to convey my Lord's message, and I have conveyed it. Al-Qurtubi begins the same way and draws out the practical side: I cannot be present at every dealing that passes between you, so as to hold you to paying what is due.",
+            "bn": "ওয়া মা আনা আলাইকুম বিহাফীয। তাবারীর ব্যাখ্যায় শু'আয়ব (আঃ) বলছেন: হে লোকেরা, আমি তোমাদের উপর নজরদার নই যে মাপার আর ওজন করার সময় তাকিয়ে দেখব, তোমরা মানুষের হক পুরো দিচ্ছ নাকি জুলুম করছ। আমার কাজ শুধু আমার রবের বার্তা পৌঁছে দেওয়া, আর তা আমি পৌঁছে দিয়েছি। কুরতুবীও এভাবেই শুরু করেন, তারপর কথাটার বাস্তব দিক বের করে আনেন: তোমাদের প্রতিটি লেনদেনে হাজির থাকা আমার পক্ষে সম্ভব নয় যে পাওনা পুরো দেওয়ার জন্য তোমাদের ধরব।"
+          },
+          {
+            "en": "Other senses are recorded. Al-Qurtubi adds, under it is said: it is not in my power to guard you from losing Allah's blessings through your sins. Ma'arif al-Qur'an stands near this: if they would not listen, he was not responsible should some punishment seize them. Al-Baghawi glosses the word as wakil, one put in charge, and mentions a view that he said it because he had not been commanded to fight them. Al-Jalalayn has: a watcher who would requite you, when I was sent only as a warner.",
+            "bn": "আরও কয়েকটি অর্থ বর্ণিত আছে। কুরতুবী 'বলা হয়েছে' দিয়ে যোগ করেন: তোমাদের গুনাহের কারণে আল্লাহর নিয়ামত চলে গেলে তা থেকে তোমাদের বাঁচানোর সাধ্য আমার নেই। মাআরিফুল কুরআনের কথা এর কাছাকাছি: তারা না শুনলে, আর কোনো শাস্তি তাদের ধরে ফেললে, সে দায় তাঁর নয়। বাগাভী শব্দটির অর্থ করেন ওয়াকীল, দায়িত্বপ্রাপ্ত। তিনি এমন একটি মতও আনেন যে তাদের সঙ্গে লড়াইয়ের হুকুম তাঁকে দেওয়া হয়নি বলেই কথাটা বলেছেন। জালালাইনে আছে: এমন নজরদার নই যে তোমাদের কাজের প্রতিফল দেব, আমি তো প্রেরিত হয়েছি কেবল সতর্ককারী হিসেবে।"
+          },
+          {
+            "en": "As-Sa'di says who does keep the record: I do not preserve your deeds; Allah preserves them, and I only deliver what I was sent with. Ibn Kathir hears a lesson about motive: do this for Allah, not so that people will see you. Earlier in the surah, in 11:57, Hud (AS) says that his Lord is Hafiz over all things. Read beside that, Shu'ayb (AS) gives up only a watch that was never his. The same four closing words end 6:104, which has its own article.",
+            "bn": "তাহলে হিসাব রাখেন কে? সা'দী বলেন: তোমাদের আমল আমি সংরক্ষণ করি না, তা সংরক্ষণ করেন আল্লাহ। আমি শুধু পৌঁছে দিই যা দিয়ে আমাকে পাঠানো হয়েছে। ইবন কাসীর এখানে নিয়তের শিক্ষা পান: কাজটা করো আল্লাহর জন্য, মানুষ দেখবে বলে নয়। এ সূরাতেই আগে, ১১:৫৭ আয়াতে, হূদ (আঃ) বলেছেন তাঁর রব সবকিছুর উপর হাফীয। সে কথার পাশে রাখলে দেখা যায়, শু'আয়ব (আঃ) শুধু সেই পাহারার দায় থেকে সরে দাঁড়াচ্ছেন, যা কখনো তাঁর ছিলই না। শেষের এই চারটি শব্দ দিয়েই শেষ হয়েছে ৬:১০৪, যার আলাদা প্রবন্ধ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Smaller Heap May Win",
+          "bn": "ছোট স্তূপটাই হয়তো ভালো"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets 5:100 beside this verse: the bad and the good are not equal, even if the abundance of the bad impresses you. That verse has its own article. It lends this one an honest admission: the wrong heap can be the larger. Shu'ayb (AS) does not promise Madyan more; he says better. As-Sa'di hears enough in it: the good that Allah has left you suffices you, so do not crave a thing you can do without and that harms you greatly.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে রাখেন ৫:১০০: মন্দ আর ভালো সমান নয়, মন্দের প্রাচুর্য তোমাকে যতই মুগ্ধ করুক। সে আয়াতের আলাদা প্রবন্ধ আছে। এখানে তা একটা সৎ স্বীকারোক্তি যোগ করে: অন্যায়ের স্তূপটা আকারে বড় হতেই পারে। শু'আয়ব (আঃ) মাদইয়ানকে বেশি পাওয়ার কথা দেননি, বলেছেন উত্তম। সা'দী এতে শোনেন যথেষ্ট হওয়ার কথা: আল্লাহ যে কল্যাণ তোমাদের জন্য রেখেছেন তা-ই তোমাদের জন্য যথেষ্ট। যা ছাড়াই তোমাদের চলে, আর যা তোমাদের ভীষণ ক্ষতি করে, তার লোভ কোরো না।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith to this verse. One general narration, not spoken about Madyan, describes carelessness over where money comes from. In Sahih al-Bukhari (2059), from Abu Hurairah (RA), the Prophet ﷺ said: \"A time will come when one will not care how one gains one's money, legally or illegally.\" The Arabic closes with the words halal and haram. That is the line at-Tabari drew between the two remainders; here people stop asking which side they are on.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। তবে একটি সাধারণ বর্ণনা আছে, মাদইয়ান নিয়ে বলা নয়, যা আয়ের উৎস নিয়ে বেপরোয়া ভাবের কথা বলে। সহীহ বুখারীতে (২০৫৯) আবু হুরাইরা (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন: \"মানুষের সামনে এমন এক সময় আসবে, যখন কেউ পরোয়া করবে না সে যা নিল তা কোথা থেকে নিল, হালাল থেকে না হারাম থেকে।\" (আমাদের অনুবাদ) দুই অবশিষ্টের মাঝখানে তাবারী যে রেখা টেনেছেন, হালাল আর হারামের সেই রেখাই এখানে। পার্থক্য এই, এখানে মানুষ আর জিজ্ঞেসই করে না সে রেখার কোন পাশে আছে।"
+          },
+          {
+            "en": "Al-Bukhari (2079) also records from Hakim ibn Hizam (RA) that a sale is blessed when both sides speak truthfully and make things clear, and that its blessing is wiped out when they conceal and lie. The reflection on 4:29 and 4:30 gives the wording in full. This too is general, and al-Qurtubi does not cite it here. Still, it sits close to his phrase, greater in blessing, and shows that a gain can lose something no scale would register.",
+            "bn": "বুখারী (২০৭৯) হাকীম ইবন হিযাম (রাঃ) থেকে আরেকটি বর্ণনা এনেছেন। তার সারকথা, দুই পক্ষ সত্য বললে আর সব খুলে জানালে বেচাকেনায় বরকত হয়, আর লুকালে ও মিথ্যা বললে সেই বরকত মুছে যায়। পুরো ভাষ্য আছে ৪:২৯ ও ৪:৩০ আয়াতের আলোচনায়। এটিও সাধারণ শিক্ষা, কুরতুবী এখানে তা উদ্ধৃত করেননি। তবু আল্লাহর রেখে দেওয়া অংশ নিয়ে তাঁর যে কথা, তাতে বরকত বেশি, এ বর্ণনা তার খুব কাছের। লাভের ভেতর থেকে এমন কিছুও হারিয়ে যেতে পারে, যা কোনো পাল্লায় ধরা পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to Whoever Holds the Scale",
+          "bn": "কথাটা পাল্লা যার হাতে, তাকে"
+        },
+        "p": [
+          {
+            "en": "The verse reports what a prophet said to his own people. It describes Madyan as the text describes them and licenses nothing against any living person, trade or community. It gives no one the right to judge a neighbour's faith by his shop. It does not promise that honest dealing will make anyone rich, and a thin income is no proof of a fault. If even Shu'ayb (AS) was not their guardian, a reader has less claim to that post.",
+            "bn": "একজন নবী নিজের সম্প্রদায়কে কী বলেছিলেন, আয়াতটি তা-ই জানায়। মাদইয়ানের বর্ণনা ততটুকুই, যতটুকু আয়াতে আছে। জীবিত কোনো মানুষ, পেশা বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতি এতে নেই। দোকান দেখে প্রতিবেশীর ঈমান মাপার অধিকারও এ আয়াত কাউকে দেয় না। সৎ থাকলেই কেউ ধনী হবে, এমন ওয়াদা এখানে নেই। কারও আয় কম হলে তা তার দোষের প্রমাণও নয়। শু'আয়ব (আঃ) নিজেই যখন তাদের পাহারাদার ছিলেন না, তখন সে পদে পাঠকের দাবি আরও কম।"
+          },
+          {
+            "en": "What it leaves with me is my own scale. Most dealings happen where nobody else can look: the hours written on an invoice, the fault only the seller knows about, the change counted wrongly in my favour. Before asking how much I made, I can ask how much of it still belongs to somebody, and send that back. Whatever is left then, small or large, I can eat from without hiding anything.",
+            "bn": "আমার জন্য যা থাকে, তা আমার নিজের পাল্লা। বেশির ভাগ লেনদেন হয় এমন জায়গায়, যেখানে আর কারও চোখ পৌঁছায় না। বিলে লেখা কাজের ঘণ্টা, যে খুঁতের কথা শুধু বিক্রেতা জানে, ভুল করে আমাকে বেশি দেওয়া খুচরা টাকা। কত আয় হলো সে হিসাবের আগে জিজ্ঞেস করা যায়, এর কতটুকু এখনো অন্য কারও? সেটুকু ফিরিয়ে দিই। তারপর যা থাকে, কম হোক বা বেশি, কিছু না লুকিয়ে সেখান থেকে খেতে পারি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Content With What He Leaves",
+          "bn": "তিনি যা রাখেন, তাতেই খুশি"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here transmit no supplication with this verse, so what follows is built only from its meaning. O Allah, let what You leave me be enough for me, and let me see the good in it even when it is little. Leave nothing in my hands that belongs to another. Keep me honest where no one is checking, for You are watching. And when I advise others, let me deliver the word kindly and leave their account to You.",
+            "bn": "এখানে পড়া তাফসীরগুলোতে এ আয়াতের সঙ্গে কোনো দোয়া বর্ণিত হয়নি। তাই নিচের দোয়াটি শুধু আয়াতের অর্থ থেকে গড়া। হে আল্লাহ, আপনি আমার জন্য যা রাখেন তা-ই আমার জন্য যথেষ্ট করে দিন। অল্প হলেও তার ভেতরের কল্যাণ আমাকে দেখতে দিন। অন্যের পাওনা কোনো জিনিস আমার হাতে থাকতে দেবেন না। যেখানে কেউ যাচাই করে না সেখানেও আমাকে সৎ রাখুন, কারণ আপনি তো দেখছেন। আর অন্যকে উপদেশ দিলে যেন নরম ভাষায় কথাটা পৌঁছে দিই, তাদের হিসাব ছেড়ে দিই আপনার হাতে।"
+          },
+          {
+            "en": "Some questions to carry away. If the two remainders were set side by side in my accounts, could I tell them apart? Which of the seven glosses do I most need this week? Would I still call the honest heap better if it stayed smaller all year? And whose dealings am I busy guarding, while my own scale stands without anyone beside it?",
+            "bn": "কয়েকটি প্রশ্ন সঙ্গে নিয়ে যাওয়া যায়। আমার হিসাবে দুই রকম অবশিষ্ট পাশাপাশি রাখলে আমি কি আলাদা করে চিনতে পারব? সাতটি ব্যাখ্যার মধ্যে এ সপ্তাহে কোনটা আমার সবচেয়ে দরকার? সৎ স্তূপটা সারা বছর ছোটই থেকে গেলে তখনো কি তাকে উত্তম বলব? আর কার লেনদেন পাহারা দিতে আমি এত ব্যস্ত, যখন আমার নিজের পাল্লার পাশে কেউ দাঁড়িয়ে নেই?"
+          }
+        ]
+      }
+    ]
+  },
   "11:87": {
     "sections": [
       {
