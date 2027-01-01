@@ -7111,6 +7111,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:68": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Punishment Told, Not Sent",
+          "bn": "যে শাস্তি এল না, তার খবর"
+        },
+        "p": [
+          {
+            "en": "This verse is a sentence about something that did not happen. Lawla, were it not for: one thing was in place, and so another was kept away. The thing in place is a kitab from Allah that had gone ahead. The thing kept away is a great punishment, for what you took. Ten Arabic words carry both, and the listeners learn in one breath that danger had stood near and that they had already been guarded from it.",
+            "bn": "এ আয়াতের কথা এমন কিছু নিয়ে, যা ঘটেনি। লাওলা, মানে যদি না থাকত। একটা জিনিস আগে থেকে ছিল বলে আরেকটা জিনিস আসতে পারেনি। যা ছিল, তা আল্লাহর পক্ষ থেকে আগেই হয়ে যাওয়া এক কিতাব, এক লিখন। যা আসেনি, তা মহাশাস্তি, 'তোমরা যা নিয়েছ তার জন্য'। দশটি আরবি শব্দে দুটো কথাই ধরা আছে। শ্রোতারা একসঙ্গেই জানতে পারেন, বিপদ কত কাছে ছিল আর তা থেকে তাঁদের আগেই আগলে রাখা হয়েছিল।"
+          },
+          {
+            "en": "At-Tabari names who is being spoken to: the people of Badr who took spoils, and who took ransom from the captives. The counsel given over those captives, and the tears that followed, are told in the reflection on 8:67; the permission that came next is told at 8:69. Between reproach and permission stands this one verse. It gives its own reason, for what you took, and this article adds no verdict of its own on the Prophet ﷺ or on the Companions who stood with him.",
+            "bn": "কাদের বলা হচ্ছে, তাবারী তা নাম ধরে বলেন: বদরের সেই মানুষেরা, যাঁরা গনিমত নিয়েছিলেন আর বন্দীদের কাছ থেকে মুক্তিপণ নিয়েছিলেন। বন্দীদের নিয়ে পরামর্শ আর তার পরের কান্নার ঘটনা আছে ৮:৬৭ আয়াতের আলোচনায়, আর এরপর যে অনুমতি এল তা আছে ৮:৬৯ আয়াতের আলোচনায়। তিরস্কার আর অনুমতির মাঝখানে দাঁড়িয়ে আছে এই একটি আয়াত। কারণটা আয়াত নিজেই বলে দেয়: তোমরা যা নিয়েছ তার জন্য। নবী ﷺ বা তাঁর পাশে দাঁড়ানো সাহাবীদের ব্যাপারে এ লেখা নিজের কোনো রায় যোগ করছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Written, Where Others Say Word",
+          "bn": "কালিমা নয়, এখানে কিতাব"
+        },
+        "p": [
+          {
+            "en": "What is this kitab? At-Tabari glosses it as qada', a decree that had gone ahead for the people of Badr in the Preserved Tablet, and al-Baghawi explains it in nearly the same words. In Ibn Kathir, Ali ibn Abi Talha reports from Ibn Abbas (RA) that it was in the first Mother of the Book, and at-Tabari has Mother of the Book from al-Hasan as well. They are close to one another on where the writing was. They part over what it said.",
+            "bn": "এই কিতাব কী? তাবারী এর অর্থ করেন 'কাদা', অর্থাৎ ফয়সালা, যা বদরের মানুষদের জন্য লাওহে মাহফুজে আগেই হয়ে গিয়েছিল। বাগাভীর ব্যাখ্যাও প্রায় একই শব্দে। ইবন কাসীরে আলী ইবন আবী তালহা ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, তা ছিল প্রথম উম্মুল কিতাবে। তাবারী হাসান থেকেও উম্মুল কিতাবের কথা আনেন। লেখাটা কোথায় ছিল, এ নিয়ে এই তাফসীরকারেরা কাছাকাছি। তাঁদের মত আলাদা হয়ে যায় অন্য প্রশ্নে: সেখানে কী লেখা ছিল?"
+          },
+          {
+            "en": "Five verses open their clause in nearly the same way: lawla kalimatun sabaqat min rabbika, were it not for a word that preceded from your Lord: 10:19, 11:110, 20:129, 41:45 and 42:14. In four of them, all but 20:129, what is held back is a judgement between people who differ. Our verse alone puts kitab after lawla, and says from Allah where those say from your Lord. What is held back here is a punishment, and those it would have touched are believers.",
+            "bn": "পাঁচটি আয়াতে কাছাকাছি আরেকটি সূচনা আছে, 'লাওলা কালিমাতুন সাবাকাত মির রাব্বিকা', আপনার রবের একটি কথা আগেই না থাকলে: ১০:১৯, ১১:১১০, ২০:১২৯, ৪১:৪৫ ও ৪২:১৪। ২০:১২৯ বাদে বাকি চারটিতে যা আটকে আছে, তা হলো মতভেদে জড়ানো মানুষদের মধ্যে ফয়সালা। লাওলার পরে কালিমার জায়গায় কিতাব এসেছে কেবল আমাদের আয়াতে। ওখানে 'আপনার রবের পক্ষ থেকে', এখানে 'আল্লাহর পক্ষ থেকে'। এখানে যা আটকে গেছে তা এক শাস্তি, আর যাঁদের তা ছুঁয়ে যেত তাঁরা মু'মিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Decreed Lawful, Not Yet Announced",
+          "bn": "হালাল লেখা ছিল, ঘোষণা আসেনি"
+        },
+        "p": [
+          {
+            "en": "The answer with the most names behind it is that the decree was about spoils: it had already been written that they would be lawful for this community. At-Tabari reports it from Ibn Abbas (RA), Abu Hurayrah (RA), al-Hasan, al-A'mash, ad-Dahhak and Ata'. Al-Qurtubi calls it the soundest of the views. As-Sa'di and the Muyassar give it in their own voices. The Muyassar counts the ransom with the spoils, both taken before any legislation about them had come down.",
+            "bn": "সবচেয়ে বেশি নাম আছে যে উত্তরের পেছনে, তা হলো: লিখনটা ছিল গনিমত নিয়ে। এ উম্মতের জন্য গনিমত হালাল হবে, একথা আগেই লেখা হয়ে গিয়েছিল। তাবারী এ মত আনেন ইবন আব্বাস (রাঃ), আবু হুরায়রা (রাঃ), হাসান, আ'মাশ, দাহহাক ও আতা থেকে। কুরতুবীর বিচারে মতগুলোর মধ্যে এটিই সবচেয়ে সঠিক। সা'দী ও মুয়াসসার নিজেদের ভাষাতেই এ কথা বলেন। মুয়াসসার গনিমতের সঙ্গে বন্দীদের মুক্তিপণও ধরে, আর বলে, দুটোই নেওয়া হয়েছিল এ বিষয়ে কোনো বিধান নামার আগে।"
+          },
+          {
+            "en": "Behind this answer stands an older rule. As al-Baghawi gives Ibn Abbas's (RA) report, spoils had been forbidden to the prophets and the nations; what they gained they set aside as an offering, and a fire came down from the sky and consumed it. Then at Badr the believers hurried to the spoils and took the ransom, and this verse came down. At-Tirmidhi (3085) has a narration from Abu Hurayrah (RA) that ties the same subject to this verse. He grades it hasan sahih gharib, so it is only mentioned here.",
+            "bn": "এ উত্তরের পেছনে আছে আরও পুরোনো এক নিয়ম। বাগাভী ইবন আব্বাস (রাঃ)-এর বর্ণনা যেভাবে দেন: আগের নবী ও উম্মতদের জন্য গনিমত হারাম ছিল। যা পেতেন, কুরবানি হিসেবে আলাদা করে রাখতেন, আর আসমান থেকে আগুন নেমে তা খেয়ে ফেলত। তারপর বদরের দিন মু'মিনরা তাড়াতাড়ি গনিমতের দিকে গেলেন, মুক্তিপণও নিলেন, আর এ আয়াত নাযিল হলো। তিরমিযীতে (৩০৮৫) আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা একই প্রসঙ্গকে এ আয়াতের সঙ্গে জুড়ে দেয়। তিরমিযী একে হাসান সহীহ গরীব বলেছেন, তাই এখানে শুধু উল্লেখটুকু থাকল।"
+          },
+          {
+            "en": "On this reading the permission was already settled and not yet spoken. At-Tabari reports al-Hasan saying that Allah was going to feed this community the spoils, and that they took the ransom of Badr's captives before they had been commanded to; Allah faulted that in them, and then He made it lawful. What they took was already on its way to them; only the word of its arrival was missing. The sound narration that spoils were made lawful to no one earlier is quoted at 8:69.",
+            "bn": "এ পড়ায় অনুমতির ফয়সালা হয়ে গিয়েছিল, শুধু মুখে বলা হয়নি। তাবারী হাসানের কথা বর্ণনা করেন: আল্লাহ এ উম্মতকে গনিমত খাওয়াবেন, এটা ঠিক ছিল। কিন্তু আদেশ আসার আগেই তাঁরা বদরের বন্দীদের মুক্তিপণ নিয়ে নেন। আল্লাহ তাঁদের এ কাজের দোষ ধরেন, তারপর তা হালাল করে দেন। যা তাঁরা নিলেন, তা তাঁদের দিকেই আসছিল। শুধু এসে পৌঁছানোর খবরটা বাকি ছিল। আগে আর কারও জন্য গনিমত হালাল হয়নি, এ বিষয়ের সহীহ হাদীসটি ৮:৬৯ আয়াতের আলোচনায় উদ্ধৃত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good That Preceded for Badr",
+          "bn": "বদরের মানুষদের জন্য আগাম কল্যাণ"
+        },
+        "p": [
+          {
+            "en": "A second answer makes the decree about people and not about property. Al-Baghawi gives it from al-Hasan, Mujahid and Sa'id ibn Jubayr: it had been decreed that Allah would punish no one who was present at Badr with the Prophet ﷺ. At-Tabari's reports are shorter. In one, al-Hasan says only that good had gone ahead from Allah for the people of Badr. Qatada puts two answers in one line: good from Allah had gone ahead for them, and He made the spoils lawful for them.",
+            "bn": "দ্বিতীয় উত্তরে লিখনটা সম্পদ নিয়ে নয়, মানুষ নিয়ে। বাগাভী এটি আনেন হাসান, মুজাহিদ ও সাঈদ ইবন জুবাইর থেকে: ফয়সালা হয়ে গিয়েছিল, নবী ﷺ-এর সঙ্গে যিনি বদরে হাজির ছিলেন, আল্লাহ তাঁদের কাউকে শাস্তি দেবেন না। তাবারীর বর্ণনাগুলো আরও ছোট। একটিতে হাসান কেবল বলেন, বদরের মানুষদের জন্য আল্লাহর পক্ষ থেকে কল্যাণ আগেই হয়ে গিয়েছিল। কাতাদা এক বাক্যে দুটি উত্তরই রাখেন: তাঁদের জন্য আল্লাহর কল্যাণ আগেই ছিল, আর তিনি তাঁদের জন্য গনিমত হালাল করলেন।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari, puts it most warmly. Pardon for them and mercy to them had gone ahead from Allah, he says; it had gone ahead that He does not punish the believers, because He does not punish His Messenger and those who believed in him, emigrated with him and helped him. Heard this way, the verse that names a great punishment also bears witness for the people it addresses: it was Allah who kept it from them.",
+            "bn": "সবচেয়ে মমতার সুরে কথাটা বলেন ইবন যায়দ, তাবারীর বর্ণনায়। আল্লাহর পক্ষ থেকে তাঁদের জন্য ক্ষমা আর রহমত আগেই হয়ে গিয়েছিল। আগেই ঠিক ছিল, তিনি মু'মিনদের শাস্তি দেবেন না। কারণ তিনি তাঁর রাসূলকে শাস্তি দেন না, আর তাঁদেরও না, যাঁরা রাসূলের উপর ঈমান এনেছেন, তাঁর সঙ্গে হিজরত করেছেন, তাঁকে সাহায্য করেছেন। এভাবে শুনলে যে আয়াতে মহাশাস্তির নাম আছে, সে আয়াতই তাঁদের পক্ষে সাক্ষ্য দেয়। তা থেকে তাঁদের বাঁচিয়েছেন আল্লাহ নিজেই।"
+          },
+          {
+            "en": "Al-Qurtubi notes that some limited this pardon to the one act at issue, and he holds the general sense to be sounder. His support is a narration in Sahih Muslim (2494), in which the Prophet ﷺ tells Umar (RA) that Allah may have looked upon the people of Badr and forgiven them. That story, told at 60:1, comes from another occasion and speaks about those people; no one after them can claim it as leave to do as they please.",
+            "bn": "কুরতুবী জানান, কেউ কেউ এ ক্ষমাকে শুধু আলোচ্য কাজটির মধ্যে সীমিত রেখেছেন। তাঁর কাছে ব্যাপক অর্থটিই বেশি সঠিক। দলিল হিসেবে তিনি আনেন সহীহ মুসলিমের (২৪৯৪) একটি হাদীস। সেখানে নবী ﷺ উমর (রাঃ)-কে বলেন, হয়তো আল্লাহ বদরের মানুষদের দিকে তাকিয়ে তাঁদের ক্ষমা করে দিয়েছেন। পুরো ঘটনা আছে ৬০:১ আয়াতের আলোচনায়। সেটা অন্য এক সময়ের কথা, আর কথাটা ওই মানুষগুলোকে নিয়েই। পরে আসা কেউ একে যা খুশি করার ছাড়পত্র বানাতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Penalty Before the Notice",
+          "bn": "আগে জানানো, তারপর হিসাব"
+        },
+        "p": [
+          {
+            "en": "The third answer looks at what the listeners had been told. At-Tabari has it through Ibn Jurayj from Mujahid, and al-Baghawi gives it under Ibn Jurayj's own name. Mujahid recites 9:115, that Allah would not lead a people astray after He had guided them until He makes clear to them what they should guard against. That had gone ahead, he says; and it had gone ahead too that He does not take a people to task for something they did in ignorance.",
+            "bn": "তৃতীয় উত্তর তাকায় অন্য দিকে: শ্রোতাদের আগে কী জানানো হয়েছিল? তাবারী এটি আনেন ইবন জুরাইজের সূত্রে মুজাহিদ থেকে, আর বাগাভী দেন সরাসরি ইবন জুরাইজের নামে। মুজাহিদ ৯:১১৫ আয়াত পড়েন: কোনো জাতিকে হিদায়াত দেওয়ার পর আল্লাহ তাদের পথভ্রষ্ট করেন না, যতক্ষণ না স্পষ্ট করে দেন কী থেকে তাদের বেঁচে চলতে হবে। তিনি বলেন, এ কথা আগেই হয়ে গিয়েছিল। আরও হয়ে গিয়েছিল যে, না জেনে করা কাজের জন্য আল্লাহ কোনো জাতিকে পাকড়াও করেন না।"
+          },
+          {
+            "en": "Two more reports lean the same way. Ibn Kathir carries one through Ibn Ishaq to Ibn Abbas (RA), about the spoils of Badr before they were made lawful: Allah does not punish until He has first given notice. Ibn Ishaq's own explanation, in at-Tabari, is that punishment comes only after a prohibition, that none had been given here, and that the spoils were then made lawful as a mercy and a favour. Both put the warning first. The reflection on 17:15 takes up that principle.",
+            "bn": "আরও দুটি বর্ণনা একই দিকে যায়। ইবন কাসীর একটি আনেন ইবন ইসহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে, হালাল হওয়ার আগের বদরের গনিমত প্রসঙ্গে: আগে না জানিয়ে আল্লাহ শাস্তি দেন না। তাবারীতে ইবন ইসহাকের নিজের ব্যাখ্যা হলো, শাস্তি আসে কেবল নিষেধের পরে। এখানে কোনো নিষেধ করা হয়নি। তারপর রহমত ও অনুগ্রহ হিসেবে গনিমত হালাল করে দেওয়া হলো। দুটো বর্ণনাতেই সতর্ক করার কথাটা আগে আসে। এ নীতির আলোচনা আছে ১৭:১৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers Kept Together",
+          "bn": "তিন উত্তর একসঙ্গে রাখা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lists these answers with their chains, then declines to pick one. The words were it not for a decree from Allah that preceded are, he says, a general statement, not confined to one meaning rather than another. What was done in ignorance, the making lawful of spoils, the forgiveness of the people of Badr: all of it was written for them. So there is no ground for singling one out, when Allah has given no indication that the statement is particular.",
+            "bn": "তাবারী সনদসহ উত্তরগুলো সাজান, তারপর কোনো একটি বেছে নিতে রাজি হন না। তাঁর কথায়, 'আল্লাহর এক লিখন আগে না থাকলে' বাক্যটি ব্যাপক খবর, এক অর্থ বাদ দিয়ে আরেক অর্থে সীমিত নয়। না জেনে করা কাজ, গনিমত হালাল হওয়া, বদরের মানুষদের ক্ষমা: সবই তাঁদের জন্য লেখা ছিল। একটিমাত্র অর্থে সীমিত করার কোনো ইঙ্গিত আল্লাহ দেননি। তাই এগুলোর মধ্যে একটিকে আলাদা করে নেওয়ার কোনো কারণ নেই।"
+          },
+          {
+            "en": "His opening gloss has done this already, setting all three side by side in a single sentence. Al-Qurtubi, who himself prefers the spoils, reports it the same way: for at-Tabari all these meanings come under the wording. Ibn Kathir, as his text runs on under the next verse, counts at-Tabari among those who chose the spoils. At-Tabari's own pages on this verse are wider than that.",
+            "bn": "আসলে শুরুর ব্যাখ্যাতেই তিনি এ কাজ করে রেখেছেন। সেখানে এক বাক্যে তিনটি কথাই পাশাপাশি আছে। কুরতুবীর নিজের পছন্দ গনিমতের মত, তবু তাবারীর অবস্থান তিনি এভাবেই জানান: তাবারীর কাছে সব অর্থই এই শব্দগুলোর ভেতরে পড়ে। ইবন কাসীরের আলোচনা পরের আয়াত পর্যন্ত গড়ায়, আর সেখানে তিনি তাবারীকে গনিমতের মত বেছে নেওয়াদের মধ্যে ধরেন। এ আয়াতে তাবারীর নিজের লেখা তার চেয়ে ব্যাপক।"
+          },
+          {
+            "en": "The names themselves cross from one answer to another. Al-Hasan stands under the spoils and under Badr. Mujahid stands under Badr and under the rule of 9:115. Ibn Abbas (RA) stands under the spoils and, in Ibn Kathir, under the rule of prior notice. Al-Qurtubi adds further views without naming their owners: that they would not be punished while Muhammad ﷺ was among them, which recalls 8:33, and that small sins are wiped away when the great ones are avoided, which recalls 4:31. The difference stays open here.",
+            "bn": "নামগুলোও এক উত্তর থেকে আরেক উত্তরে যাওয়া-আসা করে। হাসানের নাম আছে গনিমতের মতে, আবার বদরের মতেও। মুজাহিদ আছেন বদরের মতে, আবার ৯:১১৫ আয়াতের নীতিতেও। ইবন আব্বাস (রাঃ) আছেন গনিমতের মতে, আর ইবন কাসীরের বর্ণনায় আগে জানানোর নীতিতেও। কুরতুবী কারও নাম না নিয়ে আরও কিছু মত যোগ করেন। একটি হলো, মুহাম্মদ ﷺ তাঁদের মধ্যে থাকতে তাঁদের শাস্তি দেওয়া হবে না। এটি ৮:৩৩ আয়াত মনে করিয়ে দেয়। আরেকটি হলো, বড় গুনাহ থেকে বেঁচে থাকলে ছোট গুনাহ মুছে দেওয়া হয়। এটি মনে করায় ৪:৩১ আয়াত। মতভেদটা এখানে খোলাই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Object Left Unnamed",
+          "bn": "কী নেওয়া হয়েছিল, নাম নেই"
+        },
+        "p": [
+          {
+            "en": "Lamassakum, it would have touched you: at-Tabari and al-Baghawi both gloss it as reaching them. Then comes fima akhadhtum, for what you took, and the verse does not say what. At-Tabari says both, the spoils and the ransom. Al-Baghawi says the ransom, before you were commanded to take it. Ibn Abbas (RA), through Ibn Jurayj, says the captives you took; Ibn Zayd says the spoils of that day. Ma'arif al-Qur'an finds no contradiction, since ransom taken from prisoners is itself part of the spoils.",
+            "bn": "লামাসসাকুম, তোমাদের ছুঁয়ে যেত: তাবারী ও বাগাভী দুজনেই এর অর্থ করেন, তোমাদের কাছে পৌঁছাত। তারপর 'ফীমা আখাযতুম', তোমরা যা নিয়েছ তার জন্য। কী নিয়েছ, আয়াত তা বলে না। তাবারী বলেন দুটোই, গনিমত আর মুক্তিপণ। বাগাভী বলেন মুক্তিপণ, তা নেওয়ার আদেশ আসার আগেই। ইবন জুরাইজের সূত্রে ইবন আব্বাস (রাঃ) বলেন, যাদের তোমরা বন্দী করেছ। ইবন যায়দ বলেন, সেদিনের গনিমত। মাআরিফুল কুরআন এতে কোনো বিরোধ দেখে না, কারণ বন্দীদের থেকে নেওয়া মুক্তিপণও গনিমতেরই অংশ।"
+          },
+          {
+            "en": "Several of these books also relay, in differing forms, a saying about who would have been safe had the punishment come down. None of them grades it, and at-Tabari has it only from Ibn Zayd and Ibn Ishaq, who name no one between themselves and the Prophet ﷺ. So it is left there. What Sahih Muslim (1763) preserves of those days, the counsel and the weeping, is told at 8:67.",
+            "bn": "শাস্তি নেমে এলে কে কে নিরাপদ থাকতেন, এ নিয়ে একটি কথাও এ কিতাবগুলোর কয়েকটিতে নানা রূপে এসেছে। কেউ এর মান বলেননি। তাবারী এটি পান কেবল ইবন যায়দ ও ইবন ইসহাকের কাছ থেকে, আর তাঁরা নিজেদের ও নবী ﷺ-এর মাঝখানে কারও নাম বলেন না। তাই উল্লেখ করেই এটি ছেড়ে দেওয়া হলো। সহীহ মুসলিম (১৭৬৩) সে দিনগুলোর যে পরামর্শ আর কান্নার কথা ধরে রেখেছে, তা আছে ৮:৬৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "A plain statement belongs here. The verse speaks of one day and one group, about what was taken in a battle fought under the Prophet ﷺ. This article draws from it no ruling on captives or booty, and the verse licenses nothing against any living person or community. Nor does it give anyone grounds to speak lightly of the Companions. Allah addressed them, held the punishment back from them and, in the very next verse, told them to eat.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি এক দিনের আর এক দল মানুষের কথা বলে, নবী ﷺ-এর অধীনে হওয়া এক যুদ্ধে যা নেওয়া হয়েছিল তা নিয়ে। বন্দী বা গনিমতের কোনো বিধান এ লেখা এখান থেকে বের করছে না। আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কিছু করার অনুমতিও এ আয়াত দেয় না। সাহাবীদের নিয়ে হালকা কথা বলার সুযোগও এতে নেই। আল্লাহ তাঁদের ডেকে কথা বলেছেন, শাস্তি তাঁদের থেকে ফিরিয়ে রেখেছেন, আর ঠিক পরের আয়াতেই বলেছেন: খাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lamassakum, in Two Surahs",
+          "bn": "দুই সূরায় একই লামাসসাকুম"
+        },
+        "p": [
+          {
+            "en": "Lamassakum comes in one other verse, 24:14, and the likeness is close: were it not for Allah's favour upon you and His mercy, in this world and the Hereafter, a great punishment would have touched you for what you plunged into. There the matter is talk, a slander passed from mouth to mouth; here it is taking. Both address believers, and both call the punishment great. What stands in its way is named differently: favour and mercy there, a prior decree here.",
+            "bn": "লামাসসাকুম শব্দটি আর একটিমাত্র আয়াতে আছে, ২৪:১৪। মিলটা খুব কাছের: দুনিয়া ও আখিরাতে তোমাদের প্রতি আল্লাহর অনুগ্রহ ও রহমত না থাকলে, তোমরা যাতে মেতে উঠেছিলে তার জন্য মহাশাস্তি তোমাদের ছুঁয়ে যেত। ওখানে বিষয় কথা, মুখে মুখে ছড়ানো এক অপবাদ। এখানে বিষয় নেওয়া। দুই জায়গাতেই মু'মিনদের সঙ্গে কথা হচ্ছে, দুই জায়গাতেই শাস্তিকে বলা হয়েছে মহা। শাস্তির পথ আটকে দাঁড়ানো জিনিসটার নাম শুধু আলাদা। ওখানে অনুগ্রহ ও রহমত, এখানে আগেই হয়ে যাওয়া এক লিখন।"
+          },
+          {
+            "en": "This comparison is the article's own; the commentaries read here do not make it under our verse. It sits well with Ibn Zayd, who used the word mercy for what had gone ahead. A general narration, not attached to this verse, says that Allah wrote, before He created the creation, that His mercy has preceded His anger. It is given from Sahih al-Bukhari (7554) at 10:19, and its verb is the one our verse uses, sabaqa.",
+            "bn": "দুই আয়াতকে পাশাপাশি রাখা এ লেখার নিজের তুলনা। এখানে পড়া তাফসীরগুলো আমাদের আয়াতের নিচে এ তুলনা টানে না। তবে ইবন যায়দের কথার সঙ্গে তা মিলে যায়, কারণ যা আগেই হয়ে গিয়েছিল তার জন্য তিনি রহমত শব্দটিই বলেছিলেন। একটি সাধারণ হাদীস আছে, যা এ আয়াতের সঙ্গে জোড়া নয়: সৃষ্টির আগেই আল্লাহ লিখে রেখেছেন, তাঁর রহমত তাঁর ক্রোধের আগে চলে গেছে। সহীহ বুখারীর (৭৫৫৪) এ হাদীস আছে ১০:১৯ আয়াতের আলোচনায়। তার ক্রিয়াটিও আমাদের আয়াতের ক্রিয়া: সাবাকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spared Without Ever Knowing",
+          "bn": "টের না পেয়েই বেঁচে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "A reader can carry two things from this. The first is about taking. By the answer with the most names behind it, what was taken at Badr was about to be allowed, and it still mattered that the word had not come. So 'it will probably turn out fine' is not a permission. Before I take a share, a credit or an advantage, I can ask whether it is lawful for me, and wait for the answer.",
+            "bn": "পাঠক এখান থেকে দুটি জিনিস সঙ্গে নিতে পারেন। প্রথমটা নেওয়া নিয়ে। যে উত্তরের পেছনে সবচেয়ে বেশি নাম, সে অনুযায়ী, বদরে যা নেওয়া হয়েছিল তার অনুমতি আসতে আর বাকি ছিল না। তবু সে কথা যে তখনো আসেনি, তার গুরুত্ব কমেনি। তাই 'শেষমেশ ঠিকই হয়ে যাবে' ভাবনাটা কোনো অনুমতি নয়। কোনো ভাগ, কৃতিত্ব বা সুবিধা নেওয়ার আগে জেনে নিতে পারি, তা আমার জন্য হালাল কি না। উত্তরের জন্য অপেক্ষা করতেও রাজি থাকতে পারি।"
+          },
+          {
+            "en": "The second is about being spared. These listeners were told of a punishment they might never have known was near. Much may be kept from us with no announcement, and it is easy to read the quiet as approval. Nobody can lean on a decree they have not been shown; what is left is thanks, and care. A prayer in this article's own words, not a narrated one: O Allah, keep me from taking what You have not allowed me, and forgive me where You spared me and I did not notice.",
+            "bn": "দ্বিতীয়টা রেহাই পাওয়া নিয়ে। এই শ্রোতাদের এমন এক শাস্তির কথা জানানো হলো, যা যে এত কাছে ছিল তা হয়তো তাঁরা কখনো জানতেই পারতেন না। আমাদের থেকেও হয়তো কত কিছু সরিয়ে রাখা হয়, কোনো ঘোষণা ছাড়াই। সেই নীরবতাকে সম্মতি ভেবে নেওয়া সহজ। যে লিখন কাউকে দেখানো হয়নি, তার উপর ভর করে নিশ্চিন্ত থাকা যায় না। হাতে থাকে শোকর আর সাবধানতা। এ লেখার নিজের ভাষায় একটি দোয়া, হাদীসে বর্ণিত নয়: হে আল্লাহ, আপনি যা আমাকে নেওয়ার অনুমতি দেননি তা নেওয়া থেকে আমাকে বাঁচান। যেখানে আপনি আমাকে রেহাই দিয়েছেন অথচ আমি টের পাইনি, সেখানে আমাকে মাফ করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "8:69": {
     "sections": [
       {

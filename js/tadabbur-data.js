@@ -72983,6 +72983,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah knows everyone who has gone and everyone still to come: leave the ranking of people to Him, and come forward to good while you are still here.",
     "lessonBn": "যারা চলে গেছে আর যারা এখনো আসেনি, আল্লাহ সবাইকে জানেন। কে এগিয়ে কে পিছিয়ে সে বিচার তাঁর হাতে ছেড়ে দিন, আর যত দিন আছেন, ভালো কাজে এগিয়ে আসুন।"
+  },
+  "8:68": {
+    "reflectionEn": "This verse tells people about something that never happened to them. They had taken a thing before word came that it was allowed, and a great punishment would have touched them for it, had a decree from Allah not gone ahead. They hear of the danger and of the rescue in the same breath. What the decree said, the verse does not spell out. It only says that it came first. I think of times I reached for something without asking whether it was mine to take, and nothing happened. I called it luck, or proof that it had been fine. It may have been neither. Something may have been held back, and I was given time. What do I do with a harm I was spared and never saw?",
+    "reflectionBn": "এ আয়াত কিছু মানুষকে এমন এক বিপদের কথা শোনায়, যা তাদের উপর কখনো আসেইনি। অনুমতির কথা পৌঁছানোর আগেই তারা কিছু নিয়ে ফেলেছিল। আল্লাহর এক লিখন আগে থেকে না থাকলে এর জন্য মহাশাস্তি তাদের ছুঁয়ে যেত। বিপদ আর রেহাই, দুটোর খবর তারা পায় একই নিশ্বাসে। সেই লিখনে কী ছিল, আয়াত তা খুলে বলে না। শুধু বলে, তা আগেই হয়ে গিয়েছিল। আমার মনে পড়ে সেসব সময়ের কথা, যখন জিনিসটা আমার নেওয়ার কি না তা না জেনেই হাত বাড়িয়েছি, আর কিছুই হয়নি। ভেবেছি কপাল ভালো, কিংবা কাজটা ঠিকই ছিল। হয়তো দুটোর কোনোটাই নয়। হয়তো কিছু একটা আটকে রাখা হয়েছিল, আর আমাকে দেওয়া হয়েছিল সময়। যে ক্ষতি থেকে বেঁচে গেছি অথচ টেরও পাইনি, তার জবাবে আমি কী করি?",
+    "pointsEn": [
+      "What have I taken lately, money, credit or someone's time, without first asking whether it was mine to take?",
+      "When I do something doubtful and nothing bad follows, do I read the silence as approval?",
+      "Which harm do I now see that I was kept from, and have I ever thanked Allah for it?",
+      "Is there something I expect to be allowed soon that I have already begun to use as if it were?",
+      "When I hear of another person's fault, do I remember that I too have been spared?"
+    ],
+    "pointsBn": [
+      "টাকা, কৃতিত্ব বা কারও সময়, সম্প্রতি কী নিয়েছি, অথচ আগে জেনে নিইনি তা আমার নেওয়ার কি না?",
+      "সন্দেহের কোনো কাজ করার পর খারাপ কিছু না ঘটলে আমি কি সেই নীরবতাকে সম্মতি ধরে নিই?",
+      "কোন ক্ষতি থেকে আমাকে বাঁচানো হয়েছে বলে এখন বুঝতে পারি? তার জন্য কি কখনো আল্লাহর শোকর করেছি?",
+      "শিগগির অনুমতি পাব ভেবে কোনো কিছু কি আমি এখনই এমনভাবে ব্যবহার করছি, যেন অনুমতি পেয়ে গেছি?",
+      "অন্যের দোষের কথা শুনলে কি মনে রাখি, আমাকেও কতবার রেহাই দেওয়া হয়েছে?"
+    ],
+    "lessonEn": "Wait for the permission before you take the thing; and when you find that you were spared, let it move you to thanks and care, not to ease.",
+    "lessonBn": "কিছু নেওয়ার আগে অনুমতির অপেক্ষা করুন। আর যখন বুঝবেন আপনাকে রেহাই দেওয়া হয়েছে, তখন গা ছেড়ে না দিয়ে শোকর করুন, সাবধান হোন।"
   }
 };
 
