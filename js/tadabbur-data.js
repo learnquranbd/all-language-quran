@@ -73843,6 +73843,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What a person owns does not show how they stand with Allah. Thank Him for the wishes He turned away, and let another's fall send you back to yourself, never to gloating.",
     "lessonBn": "কার কত আছে, তা দিয়ে আল্লাহর কাছে তার মর্যাদা বোঝা যায় না। যে চাওয়াগুলো তিনি ফিরিয়ে দিয়েছেন, তার জন্যও শোকর করুন। আর অন্যের পতন দেখে খুশি না হয়ে নিজের দিকে তাকান।"
+  },
+  "10:10": {
+    "reflectionEn": "What is left to say when nothing is missing? The people of the Garden have rivers beneath them and no fear ahead of them, and the verse lets us hear them speak. They begin with Exalted are You, O Allah. They greet with peace. They end with praise to the Lord of the worlds. No list of wants, no old complaint, no one else's faults. I notice how different my own day sounds. I open it with a worry, greet people with half my attention, and finish it counting what went wrong. Yet these three sentences are already in my mouth, in every prayer. I do not have to wait for the Garden to learn its speech. I can begin tonight, slowly, meaning each word.",
+    "reflectionBn": "যেখানে কিছুরই অভাব নেই, সেখানে মানুষ কী বলে? জান্নাতবাসীদের নিচে নদী বইছে, সামনে কোনো ভয় নেই, আর আয়াতটি আমাদের তাঁদের কথা শোনায়। তাঁরা শুরু করেন, 'হে আল্লাহ, আপনি পবিত্র' বলে। অভিবাদন জানান সালাম দিয়ে। শেষ করেন জগৎসমূহের রবের প্রশংসায়। চাওয়ার লম্বা তালিকা নেই, পুরোনো অভিযোগ নেই, অন্যের দোষের গল্পও নেই। আমার দিনটা শুনতে কত আলাদা! শুরু হয় দুশ্চিন্তা দিয়ে, সালাম দিই আধা মনোযোগে, আর রাতে হিসাব করি কী কী খারাপ গেল। অথচ এই তিনটি কথা প্রতিদিন নামাজে আমার মুখেই আছে। জান্নাতের ভাষা শিখতে জান্নাত পর্যন্ত অপেক্ষা করতে হয় না। আজ রাতেই শুরু করা যায়, ধীরে ধীরে, প্রতিটি শব্দ মন থেকে বলে।",
+    "pointsEn": [
+      "If someone listened to me for one whole day, which three sentences would they hear most?",
+      "When I call on Allah, do I ever stop to glorify Him before I start asking?",
+      "Who hears salam from me as a habit, and who needs to hear it from me as a real promise of safety?",
+      "What did I finish today, a meal, a task, a talk, without praising the One who carried me through it?",
+      "Is remembering Allah a duty I get over with, or has any part of it begun to taste sweet?"
+    ],
+    "pointsBn": [
+      "কেউ যদি সারাদিন আমার কথা শোনে, কোন তিনটি কথা সবচেয়ে বেশি শুনবে?",
+      "আল্লাহকে ডাকার সময় চাইতে শুরু করার আগে আমি কি একটু থেমে তাঁর পবিত্রতা ঘোষণা করি?",
+      "কাকে আমি শুধু অভ্যাসে সালাম দিই? আর কার দরকার আমার সালামে সত্যিকারের নিরাপত্তার আশ্বাস পাওয়া?",
+      "আজ কোন খাবার, কোন কাজ বা কোন আলাপ শেষ করেছি, অথচ যিনি পার করে দিলেন তাঁর প্রশংসা করিনি?",
+      "আল্লাহর জিকির কি আমার কাছে কোনোমতে সেরে ফেলার দায়িত্ব, নাকি এর কোনো অংশে স্বাদ পেতে শুরু করেছি?"
+    ],
+    "lessonEn": "Practise the speech of the Garden now: glorify Allah before you ask, let your salam mean safety, and end what you do with His praise.",
+    "lessonBn": "জান্নাতের ভাষার চর্চা এখনই শুরু করুন। চাওয়ার আগে আল্লাহর পবিত্রতা বলুন, আপনার সালামে যেন সত্যিই নিরাপত্তা থাকে, আর প্রতিটি কাজ শেষ করুন তাঁর প্রশংসায়।"
   }
 };
 

@@ -1087,6 +1087,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Overhearing the People of Paradise",
+          "bn": "জান্নাতবাসীদের মুখের কথা"
+        },
+        "p": [
+          {
+            "en": "The previous verse brought the believers to the Gardens of Bliss and showed rivers flowing beneath them; the reflection on 10:9 stays with that arrival. This verse adds no new scenery. It lets us listen. Ibn Kathir introduces it simply: this is the state of the people of the Garden. In fourteen Arabic words we are told what they call out, how they are greeted, and how their calling ends.",
+            "bn": "আগের আয়াত মুমিনদের পৌঁছে দিয়েছে নিয়ামতভরা জান্নাতে, দেখিয়েছে তাঁদের নিচ দিয়ে বয়ে চলা নদী। সেই পৌঁছানোর কথা আছে ১০:৯ আয়াতের আলোচনায়। এ আয়াত নতুন কোনো দৃশ্য আঁকে না, আমাদের কান পাততে দেয়। ইবন কাসীর সহজ কথায় পরিচয় করিয়ে দেন: এ হলো জান্নাতবাসীদের অবস্থা। আরবি চৌদ্দটি শব্দে জানা যায় তাঁরা কী বলে ডাকেন, কীভাবে তাঁদের অভিবাদন হয়, আর তাঁদের ডাক কোন কথায় গিয়ে শেষ হয়।"
+          },
+          {
+            "en": "Three short sayings carry it. Subhanaka Allahumma: exalted are You, O Allah. Salam: peace. Al-hamdu lillahi rabbi l-'alamin: praise belongs to Allah, Lord of the worlds. A Muslim who prays already knows all three by heart. Nothing in this speech is foreign to us, and that may be the first surprise of the verse. The place is beyond anything we have seen, but its language is ours to use every day. The observation is ours, not a commentator's.",
+            "bn": "পুরো আয়াত দাঁড়িয়ে আছে ছোট তিনটি কথার উপর। সুবহানাকা আল্লাহুম্মা: হে আল্লাহ, আপনি পবিত্র। সালাম: শান্তি। আলহামদু লিল্লাহি রাব্বিল আলামীন: সব প্রশংসা জগৎসমূহের রব আল্লাহর। যে মুসলিম নামাজ পড়েন, তিনটিই তাঁর মুখস্থ। এ ভাষার কিছুই আমাদের অচেনা নয়, আয়াতের প্রথম বিস্ময় হয়তো এখানেই। জায়গাটা আমাদের দেখা সবকিছুর বাইরে, অথচ সেখানকার ভাষা আমরা রোজ বলি। এ পর্যবেক্ষণ আমাদের, কোনো মুফাসসিরের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Call, Speech or Worship",
+          "bn": "ডাক, কথা, না ইবাদত"
+        },
+        "p": [
+          {
+            "en": "Everything turns on da'wahum, their call. In everyday use da'wa can mean a claim, and Ma'arif al-Qur'an warns that this is not the sense here. At-Tabari explains it as their du'a', their supplication. Al-Qurtubi agrees and gives the form: da'wa is a verbal noun of da'a, yad'u, to call, just as shakwa, complaint, comes from shaka, yashku. The Muyassar has the same: their supplication in the Garden is glorification.",
+            "bn": "সবকিছু ঘোরে একটি শব্দকে ঘিরে: দা'ওয়াহুম, তাঁদের ডাক। সাধারণ ব্যবহারে দা'ওয়া মানে দাবিও হয়। মাআরিফুল কুরআন সাবধান করে দেয়, এখানে সে অর্থ নয়। তাবারীর ব্যাখ্যায় এর মানে তাঁদের দু'আ। কুরতুবীও তা-ই বলেন, সঙ্গে শব্দের গড়নটা দেখান: দা'আ, ইয়াদ'উ অর্থাৎ ডাকা থেকে দা'ওয়া, যেমন শাকা, ইয়াশকু থেকে শাকওয়া, মানে অভিযোগ। মুয়াসসারেও একই কথা: জান্নাতে তাঁদের দু'আ হলো তাসবীহ।"
+          },
+          {
+            "en": "Others hear it more widely. Al-Baghawi puts their saying and their speech first, and gives supplication second, under it is said. Qatada, in at-Tabari, also says: that is their saying in it. As-Sa'di goes further and explains it as their worship of Allah there, which begins with glorifying Him and ends with praising Him. Al-Qurtubi lists two more views without naming who held them: that it is their call to those who serve them, or that it means wishing, as in 41:31.",
+            "bn": "অন্যরা শব্দটিকে আরও প্রশস্ত অর্থে নেন। বাগাভী আগে বলেন তাঁদের উক্তি ও কথাবার্তা, তারপর 'বলা হয়' দিয়ে আনেন দু'আর অর্থ। তাবারীর বর্ণনায় কাতাদাও বলেন: সেখানে এটাই তাঁদের কথা। সা'দী আরও এগিয়ে যান। তাঁর কাছে এ হলো সেখানে আল্লাহর জন্য তাঁদের ইবাদত, যার শুরু তাসবীহে, শেষ প্রশংসায়। কুরতুবী আরও দুটি মত আনেন, কার মত তা বলেন না: এটি সেবকদের প্রতি তাঁদের ডাক, অথবা এর মানে মনের আকাঙ্ক্ষা, যেমন ৪১:৩১ আয়াতে।"
+          },
+          {
+            "en": "The same word, da'wahum, stands in only two other verses, 7:5 and 21:15. There it is the cry of towns overtaken by punishment, and what they cry is that they were wrongdoers; the reflection on 7:5 follows it. Here it is the call of people who have arrived safely. Setting the verses side by side is our own step. It leaves a quiet question: of all I say in this life, what will have become my call by the end?",
+            "bn": "ঠিক এই শব্দ, দা'ওয়াহুম, আর মাত্র দুটি আয়াতে আছে: ৭:৫ আর ২১:১৫। সেখানে এটি শাস্তিতে ধরা পড়া জনপদের আর্তনাদ, আর তাদের মুখে একটাই কথা, আমরা জালিম ছিলাম। ৭:৫ আয়াতের আলোচনায় তা বিস্তারিত আছে। এখানে এটি নিরাপদে পৌঁছে যাওয়া মানুষের ডাক। আয়াতগুলো পাশাপাশি রাখা আমাদের নিজের কাজ। তাতে নীরব একটা প্রশ্ন জাগে: জীবনভর যা বলে যাচ্ছি, শেষে তার কোনটা আমার ডাক হয়ে থাকবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Request That Asks Nothing",
+          "bn": "যে দু'আয় কিছুই চাওয়া নেই"
+        },
+        "p": [
+          {
+            "en": "If this is supplication, where is the request? Ma'arif al-Qur'an raises the question itself. Exalted are You, O Allah contains no asking at all. Its first answer is that the people of the Garden have all they could wish for, so nothing is left to ask, and glorification takes the place of asking. They say it with delight, not as the set duty it was in their earthly lives.",
+            "bn": "এ যদি দু'আ হয়, তবে চাওয়াটা কোথায়? প্রশ্নটা মাআরিফুল কুরআন নিজেই তোলে। 'হে আল্লাহ, আপনি পবিত্র', এ কথায় তো কিছুই চাওয়া হয়নি। তার প্রথম উত্তর: জান্নাতবাসীরা যা চাইতে পারেন তার সবই পেয়ে গেছেন, চাওয়ার কিছু আর বাকি নেই। তাই চাওয়ার জায়গা নিয়েছে তাসবীহ। দুনিয়ায় যা ছিল নির্ধারিত দায়িত্ব, সেখানে তাঁরা তা বলেন আনন্দে।"
+          },
+          {
+            "en": "Al-Qurtubi adds that glorifying, praising and saying there is no god but Allah can themselves be called supplication. His proof is the words the Prophet ﷺ used to say in distress, which al-Bukhari and Muslim both record from Ibn 'Abbas (RA). They declare Allah's oneness and greatness and ask for nothing, yet at-Tabari, as al-Qurtubi quotes him, says the early Muslims called them the supplication of distress. The reflection on 23:86 gives the wording.",
+            "bn": "কুরতুবী যোগ করেন, তাসবীহ, হামদ আর লা ইলাহা ইল্লাল্লাহ বলাকেও দু'আ বলা যায়। তাঁর দলিল সেই কথাগুলো, যা নবী ﷺ কষ্টের সময় বলতেন। বুখারী ও মুসলিম দুজনেই ইবন আব্বাস (রাঃ) থেকে তা বর্ণনা করেছেন। সেখানে আছে আল্লাহর একত্ব আর মহত্ত্বের ঘোষণা, কোনো চাওয়া নেই। তবু কুরতুবীর উদ্ধৃতিতে তাবারী বলেন, সালাফ একে বলতেন কষ্টের দু'আ। কথাগুলো আছে ২৩:৮৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "He then brings what he says settles the matter: the call of Yunus (AS) from inside the whale, which a hadith names a supplication. At-Tirmidhi (3505) has it from Sa'd (RA) without grading it, and the reflection on 21:87 quotes it. Al-Qurtubi also passes on, through Ibn 'Uyayna, a saying ascribed to Allah about praise and asking. He gives it no chain and no grading, so it is only mentioned here.",
+            "bn": "এরপর তিনি এমন দলিল আনেন, যা তাঁর মতে বিতর্ক মিটিয়ে দেয়: মাছের পেট থেকে ইউনুস (আঃ)-এর ডাক। একটি হাদীসে সেটিকে দু'আ বলা হয়েছে। তিরমিযী (৩৫০৫) সা'দ (রাঃ) থেকে এটি এনেছেন, কোনো মান উল্লেখ করেননি। ২১:৮৭ আয়াতের আলোচনায় তার কথাগুলো আছে। কুরতুবী ইবন উয়াইনার সূত্রে প্রশংসা আর চাওয়া নিয়ে আল্লাহর নামে বলা একটি উক্তিও আনেন। তার সনদ বা মান তিনি দেননি, তাই এখানে শুধু উল্লেখটুকু রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Bird and the Table",
+          "bn": "পাখি আর দস্তরখানের বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "When do they say it? Several early voices tie the words to food. Ibn Jurayj, in at-Tabari and Ibn Kathir, says he was told that when a bird they desire passes by, they say, exalted are You, O Allah. An angel brings what they wished for and greets them, and they return the greeting. When they have eaten, they praise Allah. In this account each clause of the verse becomes a moment in a meal.",
+            "bn": "কথাটা তাঁরা কখন বলেন? প্রথম যুগের কয়েকজন একে খাবারের সঙ্গে জুড়েছেন। তাবারী ও ইবন কাসীরে ইবন জুরাইজ বলেন, তাঁকে জানানো হয়েছে: পছন্দের কোনো পাখি পাশ দিয়ে গেলে তাঁরা বলেন, হে আল্লাহ, আপনি পবিত্র। তখন ফেরেশতা সেই জিনিস নিয়ে এসে সালাম দেন, তাঁরাও জবাব দেন। খাওয়া শেষে তাঁরা আল্লাহর প্রশংসা করেন। এ বর্ণনায় আয়াতের একেকটি অংশ যেন একবেলা খাবারের একেকটি মুহূর্ত।"
+          },
+          {
+            "en": "Sufyan ath-Thawri says more broadly that they say it when they want to call for anything. Al-Baghawi credits the people of tafsir with calling it a sign between the people of the Garden and those who serve them. Ibn Kathir brings a similar saying from Muqatil ibn Hayyan. Some of these accounts carry large figures for servants and dishes, which we leave out. As-Sa'di mentions the whole view last, under it has been said.",
+            "bn": "সুফিয়ান সাওরী কথাটা আরও ব্যাপক করেন: যেকোনো কিছু চাইতে হলেই তাঁরা এটি বলেন। বাগাভী তাফসীরবিদদের বরাতে বলেন, এটি জান্নাতবাসী আর তাঁদের সেবকদের মধ্যে একটি সংকেত। ইবন কাসীর মুকাতিল ইবন হাইয়ান থেকেও এমন কথা আনেন। কোনো কোনো বর্ণনায় সেবক আর থালার বড় বড় সংখ্যা আছে, আমরা সেগুলো বাদ রেখেছি। সা'দী পুরো মতটি আনেন সবার শেষে, 'বলা হয়েছে' বলে।"
+          },
+          {
+            "en": "These are the words of early scholars. In the commentaries read here none of them is traced to the Prophet ﷺ, and Ibn Jurayj does not name the person who told him. They may be kept as explanations, but the verse itself mentions no bird and no table. What it does tell us is enough: whatever the moment is, the words that come to their lips are about Allah and not about the gift.",
+            "bn": "এগুলো প্রথম যুগের আলিমদের কথা। এখানে পড়া তাফসীরগুলোতে এর কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায় না। ইবন জুরাইজ কার কাছে শুনেছেন, তাঁর নামও বলেননি। ব্যাখ্যা হিসেবে কথাগুলো রাখা যায়, তবে আয়াতে পাখির কথাও নেই, দস্তরখানের কথাও নেই। আয়াত যতটুকু বলে ততটুকুই যথেষ্ট। মুহূর্তটা যা-ই হোক, তাঁদের ঠোঁটে যে কথা আসে তা আল্লাহকে নিয়ে, নিয়ামতকে নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Far Above Every Flaw",
+          "bn": "সব ত্রুটির ঊর্ধ্বে তিনি"
+        },
+        "p": [
+          {
+            "en": "What does subhanaka say? At-Tabari unfolds it as an address: we declare You free, our Lord, of the lies and inventions that those who set up partners ascribed to You. Al-Baghawi calls it a word of tanzih, declaring Allah free of every evil. At-Tabari also relays several reports in which the Prophet ﷺ is asked what the phrase means. His text gives them no grading, so they are mentioned and not quoted.",
+            "bn": "সুবহানাকা কথাটা কী বলে? তাবারী একে সম্বোধনের ভঙ্গিতে খুলে দেন: হে আমাদের রব, শিরককারীরা আপনার নামে যে মিথ্যা আর বানানো কথা জুড়েছে, আমরা আপনাকে তা থেকে পবিত্র ঘোষণা করছি। বাগাভী একে বলেন তানযীহের কথা, যা আল্লাহকে সব মন্দ থেকে মুক্ত ঘোষণা করে। কথাটির অর্থ নিয়ে নবী ﷺ-কে প্রশ্ন করার কয়েকটি বর্ণনাও তাবারী এনেছেন। তাঁর লেখায় সেগুলোর মান বলা নেই, তাই শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না।"
+          },
+          {
+            "en": "One answer there belongs to a Companion. Asked about subhan Allah, 'Ali (RA) said: a word that Allah was pleased with for Himself. A general narration in Sahih Muslim (2731), which none of these commentaries attaches to this verse, points the same way: \"Abu Dharr reported that Allah's Messenger (ﷺ) was asked as to which words were the best. He said: Those for which Allah made a choice for His Angels and His servants (and the words are):\" Hallowed be Allah and praise is due to Him.\"\"",
+            "bn": "সেখানে একটি উত্তর একজন সাহাবীর। সুবহানাল্লাহ সম্পর্কে জিজ্ঞেস করা হলে আলী (রাঃ) বলেন: এটি এমন কথা, যা আল্লাহ নিজের জন্য পছন্দ করেছেন। সহীহ মুসলিমের একটি সাধারণ বর্ণনাও (২৭৩১) একই দিকে ইশারা করে, যদিও এই তাফসীরগুলোর কোনোটি তা এ আয়াতের সঙ্গে জোড়েনি: \"আবু যর (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ-কে জিজ্ঞেস করা হলো, কোন কথা সবচেয়ে উত্তম? তিনি বললেন: যে কথা আল্লাহ তাঁর ফেরেশতাদের ও তাঁর বান্দাদের জন্য বেছে নিয়েছেন: সুবহানাল্লাহি ওয়া বিহামদিহি।\""
+          },
+          {
+            "en": "That short phrase holds both ends of our verse, the glorification that opens the call and the praise that closes it. The link is our own. Someone who says it on the way to work is already speaking, in a handful of syllables, the way the people of the Garden speak. That is no pretence of being there already. It is learning to love what they love to say.",
+            "bn": "ছোট্ট এই বাক্যে আমাদের আয়াতের দুই প্রান্তই ধরা আছে: যে তাসবীহ দিয়ে ডাকের শুরু, আর যে প্রশংসায় তার শেষ। মিলটা আমাদের নিজেদের দেখা। কাজে যাওয়ার পথে কেউ এটুকু বললে তিনি গুটিকয় শব্দে জান্নাতবাসীদের মতোই কথা বলছেন। তিনি সেখানে পৌঁছে গেছেন, এমন ভান করছেন না। তাঁরা যা বলতে ভালোবাসেন, তিনি সেটাকেই ভালোবাসতে শিখছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Duty Becomes Delight",
+          "bn": "দায়িত্ব যখন আনন্দ হয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di asks us to notice what has ended. In the home of reward, he says, obligations have fallen away from them. What remains is the most complete of pleasures, sweeter to them than delicious food: the remembrance of Allah, in which hearts find rest and souls rejoice. He compares it to breathing, without burden or hardship. So remembrance does not stop when the command stops. It stays, because by then it is what they love.",
+            "bn": "কী শেষ হয়ে গেছে, সা'দী সেদিকে চোখ ফেরান। তিনি বলেন, প্রতিদানের ঘরে তাঁদের উপর থেকে সব বাধ্যবাধকতা উঠে গেছে। বাকি আছে সবচেয়ে পরিপূর্ণ স্বাদ, সুস্বাদু খাবারের চেয়েও যা তাঁদের কাছে মধুর: আল্লাহর জিকির, যাতে অন্তর শান্তি পায়, রূহ খুশি হয়। তিনি একে তুলনা করেন শ্বাস নেওয়ার সঙ্গে, যাতে কোনো কষ্ট বা চাপ নেই। তাই হুকুম থেমে গেলেও জিকির থামে না। থেকে যায়, কারণ ততদিনে সেটাই তাঁদের ভালোবাসার জিনিস।"
+          },
+          {
+            "en": "The comparison has a sound source. Ibn Kathir brings here the hadith that the people of the Garden are inspired with glorification and praise as they are inspired with breath, and al-Baghawi has it as well. Muslim records it (2835) from Jabir (RA), and the reflection on 13:35 gives the published wording. Ibn Kathir explains the cause: they see Allah's favours multiplied, renewed and increased, with no end and no limit, and so the praise keeps rising.",
+            "bn": "এ তুলনার সহীহ ভিত্তি আছে। ইবন কাসীর এখানে সেই হাদীস আনেন, যাতে আছে জান্নাতবাসীদের মনে তাসবীহ আর প্রশংসা শ্বাসের মতোই ঢেলে দেওয়া হবে। বাগাভীও এটি এনেছেন। মুসলিম জাবির (রাঃ) থেকে তা বর্ণনা করেছেন (২৮৩৫), ১৩:৩৫ আয়াতের আলোচনায় কথাগুলো আছে। কারণটা ইবন কাসীর বুঝিয়ে দেন: তাঁরা দেখেন আল্লাহর নিয়ামত বাড়ছে, ফিরে ফিরে আসছে, তার শেষ নেই, সীমা নেই। তাই প্রশংসাও জেগে উঠতেই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Peace, From Whose Lips",
+          "bn": "কার মুখে এই সালাম"
+        },
+        "p": [
+          {
+            "en": "Between the two calls stands a greeting: wa-tahiyyatuhum fiha salam. Who gives it? At-Tabari says they greet one another, and he unfolds the word: you are safe, and secure from what the people of the Fire were tried with. As-Sa'di also places it among themselves, when they meet and visit, and describes it as speech free of idle talk and sin. Al-Baghawi begins with the same view, then reports, under it is said, that angels greet them, or bring them peace from their Lord.",
+            "bn": "দুই ডাকের মাঝখানে একটি অভিবাদন: ওয়া তাহিয়্যাতুহুম ফীহা সালাম। সালামটা দেন কে? তাবারীর মতে তাঁরা একে অন্যকে দেন। শব্দটা তিনি খুলে বলেন: তুমি নিরাপদ, জাহান্নামবাসীরা যে পরীক্ষায় পড়েছে তা থেকে তুমি সুরক্ষিত। সা'দীও একে তাঁদের নিজেদের মধ্যে দেখা-সাক্ষাতের সালাম বলেন, যে কথায় বাজে আলাপ বা গুনাহ নেই। বাগাভী এই মত দিয়েই শুরু করেন। তারপর জানান, বলা হয় ফেরেশতারা সালাম দেন, কিংবা তাঁদের রবের কাছ থেকে সালাম নিয়ে আসেন।"
+          },
+          {
+            "en": "Al-Qurtubi sets out three possibilities without choosing: Allah's greeting to them, the angel's, or their own to each other. The Muyassar simply joins all three. Ibn Kathir places beside the verse 33:44, 56:25 and 56:26, 36:58, and 13:23 and 13:24. Ma'arif al-Qur'an, which speaks of Allah and the angels, sees no contradiction: sometimes the peace may come from Allah directly, sometimes from the angels. The reflection on 36:58 treats the greeting of the Lord Himself.",
+            "bn": "কুরতুবী তিনটি সম্ভাবনা পাশাপাশি রাখেন, কোনোটি বেছে নেন না: আল্লাহর সালাম, ফেরেশতার সালাম, অথবা তাঁদের একে অন্যকে সালাম। মুয়াসসার তিনটিকেই একসঙ্গে নেয়। ইবন কাসীর এ আয়াতের পাশে রাখেন ৩৩:৪৪, ৫৬:২৫ ও ৫৬:২৬, ৩৬:৫৮, আর ১৩:২৩ ও ১৩:২৪। মাআরিফুল কুরআন আল্লাহ ও ফেরেশতাদের সালামের কথা বলে, আর তাতে কোনো বিরোধ দেখে না: কখনো সালাম আসতে পারে সরাসরি আল্লাহর কাছ থেকে, কখনো ফেরেশতাদের কাছ থেকে। স্বয়ং রবের সালামের কথা আছে ৩৬:৫৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ma'arif adds a fine point. In this world salam is a prayer: we ask that the other person be kept safe. In the Garden everything has been granted, so the word no longer asks. It becomes good news that the safety is already there. Every salam we give now is the asking half of that. It means little if the one who hears it is not safe from our tongue and hands, the mark of a Muslim in al-Bukhari (10), quoted in the reflection on 2:218.",
+            "bn": "মাআরিফুল কুরআন একটি সূক্ষ্ম কথা যোগ করে। দুনিয়ায় সালাম হলো দু'আ: আমরা চাই, অন্যজন নিরাপদ থাকুক। জান্নাতে সবই দেওয়া হয়ে গেছে, তাই শব্দটা আর কিছু চায় না। সে তখন সুখবর: নিরাপত্তা এসে গেছে। আজ আমরা যত সালাম দিই, সবই সেই চাওয়ার অংশ। তবে যাকে সালাম দিলাম, সে যদি আমার জিভ আর হাত থেকেই নিরাপদ না থাকে, তাহলে এ সালামের দাম সামান্যই। বুখারীর হাদীসে (১০) এটাই মুসলিমের পরিচয়, ২:২১৮ আয়াতের আলোচনায় তা উদ্ধৃত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Last Word, Lasting Praise",
+          "bn": "শেষ কথা, অশেষ প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "Wa-akhiru da'wahum an al-hamdu lillahi rabbi l-'alamin. At-Tabari explains that the last of their supplication is that they say these words, and that an is light here, without doubling, because the verse is reporting their speech. Al-Baghawi reads the two calls as a frame: they open their talk with glorification and close it with praise. Last, then, is the end of each call. None of these commentaries says that the praise itself runs out.",
+            "bn": "ওয়া আখিরু দা'ওয়াহুম আনিল হামদু লিল্লাহি রাব্বিল আলামীন। তাবারী বলেন, তাঁদের দু'আর শেষ হলো এই কথাগুলো বলা। এখানে 'আন' হালকা, তাশদীদ ছাড়া, কারণ আয়াত তাঁদের মুখের কথাই তুলে ধরছে। বাগাভীর চোখে দুই ডাক যেন কথার দুই প্রান্ত: তাঁরা কথা শুরু করেন তাসবীহ দিয়ে, শেষ করেন প্রশংসায়। তাই 'শেষ' মানে প্রতিটি ডাকের শেষ। প্রশংসা একসময় ফুরিয়ে যাবে, এ কথা এই তাফসীরগুলোর কোনোটি বলে না।"
+          },
+          {
+            "en": "Ibn Kathir hears the opposite of an ending. The clause shows, he says, that Allah is the One praised always and worshipped through all time. He praised Himself at the beginning of His creation (6:1) and at the sending down of His Book (18:1), and He is praised in this life and the next, in every state. Ma'arif al-Qur'an finds an order in the two calls: glorification answers to His majesty and praise to His honour, the pair named together in 55:78.",
+            "bn": "ইবন কাসীর এখানে সমাপ্তির উল্টো সুর শোনেন। তাঁর মতে এ অংশ দেখায়, আল্লাহ চিরকাল প্রশংসিত, সব যুগে তিনিই মাবুদ। সৃষ্টির শুরুতে তিনি নিজের প্রশংসা করেছেন (৬:১), কিতাব নাযিলের কথাতেও (১৮:১)। দুনিয়া ও আখিরাতে, সব অবস্থায় প্রশংসা তাঁরই। মাআরিফুল কুরআন দুই ডাকের মধ্যে একটা ক্রম খুঁজে পায়: তাসবীহ তাঁর মহিমার দিকে, প্রশংসা তাঁর সম্মান ও অনুগ্রহের দিকে। ৫৫:৭৮ আয়াতে এ দুটির নাম একসঙ্গে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rehearsing It at Our Tables",
+          "bn": "আমাদের ঘরে সেই ভাষার চর্চা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws two habits from the verse. Name Allah when you begin to eat or drink and praise Him when you finish, following the people of the Garden; he supports this with a hadith of Anas (RA) in Muslim (2734), quoted in the reflection on 36:34. And when you supplicate, end as they end, with praise to the Lord of the worlds. He also likes the closing verses of as-Saffat, which the reflection on 37:182 explores.",
+            "bn": "কুরতুবী এ আয়াত থেকে দুটি অভ্যাস তুলে আনেন। খাওয়া বা পান করা শুরু করুন আল্লাহর নামে, শেষ করুন তাঁর প্রশংসায়, জান্নাতবাসীদের অনুসরণে। এর পক্ষে তিনি মুসলিম থেকে আনাস (রাঃ)-এর হাদীস আনেন (২৭৩৪), যা ৩৬:৩৪ আয়াতের আলোচনায় উদ্ধৃত আছে। আর দু'আ করলে শেষ করুন তাঁদের মতো, জগৎসমূহের রবের প্রশংসা দিয়ে। সূরা আস-সাফফাতের শেষ আয়াতগুলো পড়াও তিনি সুন্দর মনে করেন। ৩৭:১৮২ আয়াতের আলোচনায় সেগুলোর কথা আছে।"
+          },
+          {
+            "en": "The verse speaks of those described in 10:9, who believed and did good. It names no living person, and it gives no one the right to say who will or will not join that company. What it offers is a pattern to practise. Tonight, before asking for anything, glorify Allah and mean it. Give one salam to someone you have been cold to. Then let the last words of the day be praise, and notice whether they feel like a duty or have begun to feel like breath.",
+            "bn": "আয়াতটি তাঁদের কথা বলে, ১০:৯ আয়াতে যাঁদের পরিচয় এসেছে: যাঁরা ঈমান এনেছেন, সৎকাজ করেছেন। জীবিত কারও নাম এতে নেই। কে সেই দলে থাকবে আর কে থাকবে না, তা বলার অধিকারও এ আয়াত কাউকে দেয় না। এটি দেয় চর্চা করার মতো একটা নমুনা। আজ রাতে কিছু চাওয়ার আগে মন থেকে আল্লাহর পবিত্রতা বলুন। যার সঙ্গে সম্পর্ক শীতল হয়ে আছে, তাকে একটা সালাম দিন। তারপর দিনের শেষ কথাটা হোক প্রশংসা। খেয়াল করুন, কথাটা এখনো শুধু দায়িত্ব মনে হচ্ছে, নাকি একটু একটু করে শ্বাসের মতো সহজ হয়ে আসছে।"
+          }
+        ]
+      }
+    ]
+  },
   "10:11": {
     "sections": [
       {
