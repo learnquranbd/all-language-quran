@@ -17198,5 +17198,165 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "6:165": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where Al-An'am Comes to Rest",
+          "bn": "আল-আনআম যেখানে এসে থামে"
+        },
+        "p": [
+          {
+            "en": "The verse before this one ended with a return: to your Lord you go back, and He will tell you about what you differed over (6:164). One verse is left. Ma'arif al-Qur'an calls it a comprehensive note of advice, one that turns the reader from the history of earlier peoples towards what lies ahead. After it, Ibn Kathir, at-Tabari and al-Qurtubi each write that the commentary on the surah is finished.",
+            "bn": "আগের আয়াতটি শেষ হয়েছিল ফিরে যাওয়ার কথা দিয়ে: তোমরা রবের কাছে ফিরবে, আর যা নিয়ে মতভেদ করতে তিনি তা জানিয়ে দেবেন (৬:১৬৪)। বাকি রইল একটি আয়াত। মাআরিফুল কুরআন একে বলে সার্বিক এক উপদেশ, যা আগের জাতিগুলোর ইতিহাস থেকে পাঠকের চোখ ফেরায় সামনের দিকে। এর পরেই ইবন কাসীর, তাবারী ও কুরতুবী তিনজনই লিখেছেন, সূরার তাফসীর এখানে শেষ।"
+          },
+          {
+            "en": "It names two acts of Allah and then the reason for them. He made you khala'if of the earth, and He raised some of you above others in degrees. The reason is to test you in what He gave you. Then come two descriptions of Him, swift in penalty, and Forgiving, Merciful. Ma'arif al-Qur'an looks back from here to 6:1 and sees the whole frame: the surah began with praise of Allah and ends on forgiveness.",
+            "bn": "আয়াতটি প্রথমে জানায় দুটি কাজের কথা, তারপর কারণ। আল্লাহ তোমাদের পৃথিবীর খালাইফ বানিয়েছেন। তোমাদের কাউকে কারও উপরে মর্যাদায় তুলেছেন। কারণ, যা দিয়েছেন তাতে তিনি তোমাদের পরীক্ষা করবেন। এরপর তাঁর পরিচয় আসে দুই দিক থেকে: শাস্তি দিতে দ্রুত, আবার ক্ষমাশীল, পরম দয়ালু। মাআরিফুল কুরআন এখান থেকে ৬:১ আয়াতের দিকে ফিরে তাকায়। সূরা শুরু হয়েছিল আল্লাহর প্রশংসায়, শেষ হলো মাগফিরাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Keys Handed Down by Strangers",
+          "bn": "অচেনা মানুষের রেখে যাওয়া চাবি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and al-Baghawi both say khala'if is the plural of khalifa. At-Tabari takes it from everyday speech: so-and-so succeeded so-and-so in his house, so he is a khalifa in it. Al-Qurtubi makes it a rule: everyone who comes after someone who has passed is a khalifa. So the word needs no throne. A family that moves into a dead neighbour's rooms fits it too.",
+            "bn": "তাবারী ও বাগাভী দুজনেই বলেন, খালাইফ হলো খলীফার বহুবচন। তাবারী শব্দটা বোঝান রোজকার কথা দিয়ে: অমুক অমুকের ঘরে তার পরে এসেছে, তাই সে ওই ঘরে তার খলীফা। কুরতুবী একে নিয়মের মতো করে বলেন: যে চলে গেছে তার পরে যে-ই আসে, সে-ই খলীফা। শব্দটির জন্য তাই সিংহাসন লাগে না। মৃত প্রতিবেশীর ঘরে উঠে আসা পরিবারের বেলায়ও তা খাটে।"
+          },
+          {
+            "en": "Who came after whom? At-Tabari says Allah destroyed the generations and nations before you and put you in their place, to live on the earth and build it up after them; he relays the same from as-Suddi. Al-Baghawi addresses it to the community of Muhammad ﷺ. Ibn Kathir, citing Ibn Zayd and others, hears something wider: people filling the earth generation after generation, the later following the earlier. As-Sa'di likewise says you succeed one another, and adds that Allah put all that is in the earth at your service.",
+            "bn": "কার পরে কে এল? তাবারী বলেন, আল্লাহ তোমাদের আগের যুগের মানুষ ও জাতিগুলোকে ধ্বংস করে তাদের জায়গায় তোমাদের এনেছেন, যাতে তাদের পরে তোমরা পৃথিবীতে থাকো ও তা আবাদ করো। সুদ্দী থেকেও তিনি একই কথা আনেন। বাগাভীর মতে সম্বোধনটি মুহাম্মাদ ﷺ-এর উম্মতের প্রতি। ইবন কাসীর ইবন যায়দ ও অন্যদের বরাতে আরও ব্যাপক অর্থ নেন: প্রজন্মের পর প্রজন্ম মানুষ পৃথিবী আবাদ করছে, আগের জনের পরে আসছে পরের জন। সা'দীও বলেন, তোমরা একে অন্যের পরে আসো। তিনি যোগ করেন, পৃথিবীর সবকিছু আল্লাহ তোমাদের কাজে লাগিয়ে দিয়েছেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an brings it to the front door. No home or land that you call your private property today was without another human owner yesterday; Allah moved them and seated you there. Whether khalifa means a deputy or one who comes after is weighed in the reflections on 35:39 and 2:30. Al-Muyassar adds what the turn is for: to build up the earth after them in obedience to your Lord.",
+            "bn": "মাআরিফুল কুরআন কথাটাকে একেবারে ঘরের দরজায় এনে দাঁড় করায়। আজ যে বাড়ি বা জমিকে নিজের সম্পত্তি বলছেন, গতকাল তার মালিক ছিল অন্য একজন মানুষ। আল্লাহ তাদের সরিয়ে আপনাকে সেখানে বসিয়েছেন। খলীফা মানে প্রতিনিধি, নাকি পরে আসা জন, সে আলোচনা আছে ৩৫:৩৯ ও ২:৩০ আয়াতের তাদাব্বুরে। এ পালা কীসের জন্য, মুয়াসসার তা বলে দেয়: রবের আনুগত্যে থেকে তাদের পরে পৃথিবীকে আবাদ করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lists of What Sets People Apart",
+          "bn": "কীসে কীসে মানুষের তফাত"
+        },
+        "p": [
+          {
+            "en": "Wa rafa'a ba'dakum fawqa ba'din darajat: and He raised some of you above others in degrees. Degrees of what? As-Suddi, in at-Tabari, answers in one word, provision. At-Tabari himself draws two pairs. One person is given wealth beyond what a poor man has; another is given strength beyond what a weak man has. Allah made their conditions differ, he says, by raising this one's degree over that one's. Al-Muyassar keeps to the same two, provision and strength.",
+            "bn": "ওয়া রাফাআ বা'দাকুম ফাওকা বা'দিন দারাজাত: আর তিনি তোমাদের কাউকে কারও উপরে মর্যাদায় তুলেছেন। কীসের মর্যাদা? তাবারীর বর্ণনায় সুদ্দীর জবাব এক শব্দে: রিজিকে। তাবারী নিজে দুটি জোড়া সামনে আনেন। কাউকে এমন সম্পদ দেওয়া হয়েছে যা গরিব মানুষটির নেই, আবার কাউকে এমন শক্তি দেওয়া হয়েছে যা দুর্বল মানুষটির নেই। তিনি বলেন, একজনের মর্যাদা আরেকজনের উপরে তুলে আল্লাহ তাদের অবস্থা আলাদা করেছেন। মুয়াসসারও এ দুটিতেই থাকে: রিজিক ও শক্তি।"
+          },
+          {
+            "en": "The others lengthen the list. Al-Qurtubi has build, provision, strength, ample means, merit and knowledge. As-Sa'di has strength, good health, provision, physical form and character. Ibn Kathir goes furthest: Allah made you differ in provisions and in character, in good qualities and bad, in looks, shapes and colours, and the wisdom in that is His. So the lists mix two kinds of thing. Nobody picks a face, a skin colour or a strong constitution. Character, though, is something a person can work on. Beside our verse Ibn Kathir sets 43:32 and 17:21, which have their own reflections.",
+            "bn": "অন্যরা তালিকাটা লম্বা করেন। কুরতুবীর তালিকায় আছে গড়ন, রিজিক, শক্তি, সচ্ছলতা, গুণ ও জ্ঞান। সা'দীর তালিকায় শক্তি, সুস্থতা, রিজিক, শরীরের গড়ন ও চরিত্র। সবচেয়ে দূরে যান ইবন কাসীর: আল্লাহ তোমাদের মধ্যে তফাত রেখেছেন রিজিকে ও চরিত্রে, ভালো গুণে ও মন্দ গুণে, চেহারায়, আকৃতিতে ও রঙে, আর এর হিকমত তাঁরই জানা। তাহলে তালিকাগুলোতে দুই রকম জিনিস মিশে আছে। মুখের গড়ন, গায়ের রং বা মজবুত শরীর কেউ বেছে নেয় না। চরিত্র কিন্তু মানুষ চেষ্টা করে গড়তে পারে। এ আয়াতের পাশে ইবন কাসীর রাখেন ৪৩:৩২ ও ১৭:২১ আয়াত, যাদের আলাদা তাদাব্বুর আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Ends of the Ladder Examined",
+          "bn": "মইয়ের দুই মাথাতেই পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "Li-yabluwakum fi ma atakum: so that He may test you in what He has given you. At-Tabari says what the test brings out: who obeys Allah in what He commanded and forbade and who disobeys, and who pays the due He ordered from what he was given and who falls short in paying it. Al-Muyassar puts it more briefly: so that the thankful are made apparent to people, apart from the rest.",
+            "bn": "লিয়াবলুওয়াকুম ফী মা আতাকুম: যেন তিনি তোমাদের যা দিয়েছেন তাতে তোমাদের পরীক্ষা করেন। এ পরীক্ষায় কী বেরিয়ে আসে, তাবারী তা বলেন: আল্লাহর আদেশ-নিষেধ কে মানে আর কে মানে না, যা পেয়েছে তা থেকে আল্লাহর ঠিক করে দেওয়া হক কে আদায় করে আর কে তাতে গাফিলতি করে। মুয়াসসার আরও ছোট করে বলে: যেন মানুষের সামনে স্পষ্ট হয়ে যায় কে শোকরগুজার আর কে নয়।"
+          },
+          {
+            "en": "Does Allah need a test in order to find out? Al-Qurtubi answers in passing: by His knowledge He has always been free of any need. The testing makes appear from you the thing that ends in reward or punishment. Then he names both candidates. Allah tried the well-off with wealth and asked him for thanks, and tried the one in hardship with poverty and asked him for patience. Ibn Kathir says the same and adds that each will be questioned: the rich about his thanks, the poor about his patience.",
+            "bn": "জানার জন্য কি আল্লাহর পরীক্ষা নেওয়ার দরকার পড়ে? কুরতুবী চলতি কথায় এর জবাব দিয়ে দেন: তিনি তাঁর ইলমের কারণে সব সময়ই অমুখাপেক্ষী। পরীক্ষা শুধু তোমাদের ভেতর থেকে সেটা বের করে আনে, যার শেষে আছে সওয়াব বা শাস্তি। এরপর তিনি দুই পরীক্ষার্থীর কথা বলেন। সচ্ছলকে আল্লাহ পরীক্ষা করেছেন সম্পদ দিয়ে, তার কাছে চেয়েছেন শোকর। অভাবীকে পরীক্ষা করেছেন অভাব দিয়ে, তার কাছে চেয়েছেন সবর। ইবন কাসীরও একই কথা বলেন, সঙ্গে যোগ করেন যে দুজনকেই প্রশ্ন করা হবে: ধনীকে তার শোকর নিয়ে, গরিবকে তার সবর নিয়ে।"
+          },
+          {
+            "en": "Al-Baghawi widens the hall: rich and poor, highborn and lowly, free and enslaved, all are being tried. Al-Qurtubi also records a second reading under the words it is said: He tests you by means of one another, as in 25:20, where Allah made some people a trial for others. On that reading the examination paper is a person. The neighbour who has less is part of my test, and the neighbour who has more is part of it too.",
+            "bn": "বাগাভী পরীক্ষার ঘরটা আরও বড় করেন: ধনী ও গরিব, অভিজাত ও সাধারণ, স্বাধীন ও দাস, সবারই পরীক্ষা চলছে। কুরতুবী 'বলা হয়' কথাটি দিয়ে আরেকটি ব্যাখ্যাও আনেন: তিনি তোমাদের একজনকে দিয়ে আরেকজনকে পরীক্ষা করেন, যেমন ২৫:২০ আয়াতে আছে যে আল্লাহ মানুষকে একে অন্যের জন্য পরীক্ষা বানিয়েছেন। এ ব্যাখ্যায় প্রশ্নপত্রটাই একজন মানুষ। যে প্রতিবেশীর কম আছে সে আমার পরীক্ষার অংশ, যার বেশি আছে সে-ও তাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Step Is Not a Verdict",
+          "bn": "ধাপ মানেই রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse says Allah raised some above others, and it says why: to test. It never says the one above is better, nearer to Him or more deserving. Nobody may use it to defend oppression, caste, racial pride or contempt for the poor, and no one holding power may quote it to keep others down. Colour stands in Ibn Kathir's list as a difference Allah made, and 49:13 says who is noblest with Him: the one with most taqwa. That is known to Him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত বলছে, আল্লাহ কাউকে কারও উপরে তুলেছেন, আর কেন তুলেছেন তা-ও বলছে: পরীক্ষার জন্য। উপরের জন উত্তম, আল্লাহর বেশি কাছের বা বেশি যোগ্য, এমন কথা আয়াতে নেই। জুলুম, জাতপাত, বর্ণের অহংকার বা গরিবকে তাচ্ছিল্য করার পক্ষে এ আয়াত দাঁড় করানো যায় না। ক্ষমতা যার হাতে, অন্যকে দাবিয়ে রাখতে সে-ও এ আয়াত শোনাতে পারে না। ইবন কাসীরের তালিকায় গায়ের রং আছে আল্লাহর গড়া একটা তফাত হিসেবে। আর তাঁর কাছে সবচেয়ে সম্মানিত কে, তা বলা আছে ৪৯:১৩ আয়াতে: যার তাকওয়া সবচেয়ে বেশি। সে খবর তিনিই জানেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an offers a way to feel this. If being rich or being low were in our own control, who would have chosen to stay poor and low? The difference, it says, points to another Being in whose hand the choice lies. Patience, we would add, is what Allah asks of the poor; it is no excuse for the rich to withhold a due, and no order to stay silent under injustice. And the peoples who were removed before us are mentioned as a fact of history, which licenses nothing against any living person or community.",
+            "bn": "মাআরিফুল কুরআন এটা অনুভব করার একটা পথ দেখায়। ধনী হওয়া বা নিচে থাকা যদি নিজের হাতে থাকত, তবে গরিব আর নিচু হয়ে থাকাটা কে বেছে নিত? তাফসীরটি বলে, এ তফাতই ইশারা করে এমন এক সত্তার দিকে, বাছাইটা যাঁর হাতে। আমরা যোগ করি, সবর আল্লাহ চান গরিবের কাছে। সেটাকে অজুহাত বানিয়ে ধনী কারও হক আটকে রাখতে পারে না, আর অন্যায়ের মুখে চুপ থাকার হুকুমও এটা নয়। আমাদের আগে যেসব জাতিকে সরিয়ে দেওয়া হয়েছে, তাদের কথা এসেছে ইতিহাসের ঘটনা হিসেবে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে তা কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rider Who Kept Looking Around",
+          "bn": "যে আরোহী এদিক-ওদিক তাকাচ্ছিল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings one hadith under the testing clause. Muslim records it (2742) from Abu Nadra, from Abu Sa'id al-Khudri (RA). It calls the world sweet and green, and says that Allah makes people successors in it and looks at how they act. The full wording is in the reflection on 10:13. The same Abu Nadra relates another report from the same Companion, also in Sahih Muslim. No commentary read here ties it to this verse, so we set it down as a general one.",
+            "bn": "পরীক্ষার কথাটির নিচে ইবন কাসীর একটি হাদীস আনেন। মুসলিম তা বর্ণনা করেছেন (২৭৪২) আবু নাদরার সূত্রে, আবু সাঈদ খুদরী (রাঃ) থেকে। তাতে দুনিয়াকে বলা হয়েছে মিষ্টি ও সবুজ। আরও বলা হয়েছে, আল্লাহ এখানে মানুষকে একের পর এক স্থলাভিষিক্ত করেন, তারপর দেখেন তারা কেমন আমল করে। পুরো বর্ণনাটি আছে ১০:১৩ আয়াতের তাদাব্বুরে। সেই আবু নাদরাই একই সাহাবী থেকে আরেকটি হাদীস বর্ণনা করেছেন, সেটিও সহীহ মুসলিমে। এখানে দেখা কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে জোড়েনি, তাই আমরা তা আনছি সাধারণ হাদীস হিসেবে।"
+          },
+          {
+            "en": "Abu Sa'id (RA) reported: \"While we were with the Messenger of Allah (ﷺ) on a journey, a person came upon his mount and began to stare on the right and on the left, (it was at this moment) that Allah's Messenger (ﷺ) said: He who has an extra mount should give that to one who has no mount for him, and he who has surplus of provisions should give them to him who has no provisions, and he made mention of so many kinds of wealth until we were of the opinion that none of us has any right over the surplus.\" (Sahih Muslim 1728)",
+            "bn": "আবু সাঈদ (রাঃ) বলেন: \"আমরা আল্লাহর রাসূল ﷺ-এর সঙ্গে এক সফরে ছিলাম। এমন সময় একজন লোক তার বাহনে চড়ে এল। সে ডানে-বাঁয়ে চোখ ঘুরিয়ে তাকাতে লাগল। তখন আল্লাহর রাসূল ﷺ বললেন: যার কাছে বাড়তি বাহন আছে, সে যেন তা তাকে দেয় যার বাহন নেই। আর যার কাছে বাড়তি পাথেয় আছে, সে যেন তা তাকে দেয় যার পাথেয় নেই। এভাবে তিনি নানা রকম সম্পদের কথা বলে গেলেন। শেষে আমাদের মনে হলো, বাড়তি কোনো কিছুতেই আমাদের কারও কোনো হক নেই।\" (আমাদের অনুবাদ) (সহীহ মুসলিম ১৭২৮)"
+          },
+          {
+            "en": "The report never says that the man asked for anything. He looked right and left, and the Prophet ﷺ spoke to those who had something to spare. The Arabic word for what is spare is fadl, and at-Tabari uses its verb on our verse: Allah favoured one person over another, faddalahu, by the wealth He gave him. Here we draw no legal ruling about what must be given away. We only notice that what was extra was spoken of together with the person who lacked it.",
+            "bn": "লোকটি কিছু চেয়েছিল, এমন কথা বর্ণনায় নেই। সে এসে ডানে-বাঁয়ে তাকাল, আর নবী ﷺ কথা বললেন তাদের উদ্দেশে, যাদের কাছে বাড়তি কিছু ছিল। বাড়তি বোঝাতে আরবিতে এসেছে ফাদল শব্দটি। আমাদের আয়াতের ব্যাখ্যায় তাবারীও এরই ক্রিয়াটি ব্যবহার করেন, ফাদ্দালাহু: আল্লাহ যে সম্পদ দিয়েছেন তা দিয়ে একজনকে আরেকজনের উপরে বাড়তি দিয়েছেন। কতটুকু দিয়ে দেওয়া ওয়াজিব, সে মাসআলা আমরা এখান থেকে বের করছি না। শুধু খেয়াল করছি, বাড়তি জিনিসের কথা যখন এল, যার তা নেই তার কথাও একসঙ্গেই এল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Can Swift Mean Later?",
+          "bn": "দেরি আছে, তবু দ্রুত কেন?"
+        },
+        "p": [
+          {
+            "en": "Inna rabbaka sari'u l-'iqab: your Lord is swift in penalty. Al-Qurtubi stops at a difficulty. Allah is also described as giving people time, and the punishment of the Fire belongs to the Hereafter, so how is it swift? He answers that everything that is coming is near. He quotes 16:77, where the matter of the Hour is like the blink of an eye or nearer, and 70:6 and 70:7, where they see it as far off and Allah sees it as near. Al-Baghawi gives the same reason: what is on its way is quick and close.",
+            "bn": "ইন্না রাব্বাকা সারীউল ইকাব: তোমার রব শাস্তি দিতে দ্রুত। এখানে কুরতুবী একটা খটকার কথা তোলেন। আল্লাহ তো মানুষকে সময়ও দেন, আর জাহান্নামের শাস্তি আখিরাতের ব্যাপার। তাহলে দ্রুত কীভাবে? তাঁর জবাব: যা আসবেই, তা কাছে। তিনি ১৬:৭৭ আয়াত আনেন, যেখানে কিয়ামতের ব্যাপারটা চোখের পলকের মতো, বা তার চেয়েও কাছে। আনেন ৭০:৬ ও ৭০:৭ আয়াতও: ওরা একে দূরে দেখে, আর আল্লাহ দেখেন কাছে। বাগাভীও একই কারণ দেখান: যা আসছে, তা দ্রুত ও কাছেই।"
+          },
+          {
+            "en": "Both also leave room for this life. Al-Qurtubi says He may be swift with someone who deserves it in this world, which makes the line a warning to anyone about to fall into a sin; al-Baghawi reports, as it is said, that it means ruin in this world. For whom is it? At-Tabari ties it to the test itself: for one whom Allah tried with His bounty and who met it by turning away. None of this lets us point at a sick or ruined person and call that a penalty.",
+            "bn": "দুজনেই দুনিয়ার জীবনের সম্ভাবনাও খোলা রাখেন। কুরতুবী বলেন, যে এর যোগ্য হয়েছে তাকে তিনি দুনিয়াতেও দ্রুত শাস্তি দিতে পারেন, তাই কথাটা গুনাহে পড়তে যাওয়া মানুষের জন্য সতর্কবার্তা। বাগাভী 'বলা হয়' বলে আনেন যে এর অর্থ দুনিয়ায় ধ্বংস। কথাটা কার জন্য? তাবারী একে পরীক্ষার সঙ্গেই বাঁধেন: এমন একজনের জন্য, আল্লাহ যাকে নিজের অনুগ্রহ দিয়ে পরীক্ষা করলেন আর সে মুখ ফিরিয়ে নিল। এসবের কোনোটিই আমাদের অনুমতি দেয় না অসুস্থ বা সর্বস্বান্ত কোনো মানুষকে দেখিয়ে বলতে যে এটা তার শাস্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiveness Gets the Final Word",
+          "bn": "শেষ কথাটি ক্ষমার"
+        },
+        "p": [
+          {
+            "en": "Wa innahu la-ghafurun rahim: and He is indeed Forgiving, Merciful. At-Tabari keeps the test in view here too. Ghafur means that He covers the sins of one who, when tried with a blessing, comes towards Him in obedience, and does not disgrace him with them at the standing of the reckoning. Rahim means that He leaves off punishing him for the sins that went before, since he repented and turned back to Him before meeting Him. The person who failed yesterday's test is still being spoken to.",
+            "bn": "ওয়া ইন্নাহু লাগাফূরুর রাহীম: আর তিনি অবশ্যই ক্ষমাশীল, পরম দয়ালু। এখানেও তাবারী পরীক্ষার কথাটা চোখের সামনে রাখেন। গাফূর মানে, নেয়ামত দিয়ে পরীক্ষা করার সময় একজন মানুষ আনুগত্য নিয়ে তাঁর দিকে এগিয়ে এলে তিনি তার গুনাহ ঢেকে দেন। হিসাবের ময়দানে সেগুলো দিয়ে তাকে অপদস্থ করেন না। রাহীম মানে, আগের গুনাহের জন্য তাকে আর শাস্তি দেন না, কারণ তাঁর সঙ্গে দেখা হওয়ার আগেই সে তওবা করে ফিরে এসেছে। গতকালের পরীক্ষায় যে পারেনি, কথাটা আজও তাকে বলা হচ্ছে।"
+          },
+          {
+            "en": "Ibn Kathir calls the two halves a warning and an encouragement, and says Allah often joins them, as in 13:6 and in 15:49 and 15:50. Sometimes He calls people by hope, sometimes by fear, sometimes by both, so that each is helped according to his state. He also relays a short line from Muhammad ibn Ishaq: He has mercy on the servants in spite of what is in them. The same pair of descriptions closes 7:167, in the next surah, about one people's story. Here it closes a verse addressed to all who come after others.",
+            "bn": "ইবন কাসীর দুই অংশকে বলেন ভয় দেখানো আর আশা জাগানো। তিনি বলেন, আল্লাহ প্রায়ই দুটিকে পাশাপাশি আনেন, যেমন ১৩:৬ আয়াতে, আবার ১৫:৪৯ ও ১৫:৫০ আয়াতে। কখনো তিনি মানুষকে ডাকেন আশা দিয়ে, কখনো ভয় দিয়ে, কখনো দুটি দিয়েই, যেন যার যেমন অবস্থা তার তেমন উপকার হয়। মুহাম্মাদ ইবন ইসহাকের ছোট একটি কথাও তিনি আনেন: বান্দাদের মধ্যে যা-ই থাকুক, তিনি তাদের প্রতি দয়া করেন। একই জোড়া পরিচয় দিয়ে শেষ হয়েছে পরের সূরার ৭:১৬৭ আয়াত, সেখানে কথাটা এক জাতির কাহিনি নিয়ে। আর এখানে তা শেষ করেছে এমন এক আয়াত, যার সম্বোধন অন্যদের পরে আসা সব মানুষের প্রতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Finding the Step I Stand On",
+          "bn": "আমি কোন ধাপে দাঁড়িয়ে"
+        },
+        "p": [
+          {
+            "en": "These last thoughts are our own. Most of us stand on several steps at once: higher than a colleague in salary and lower in health, ahead of a brother in learning and behind him in patience. So each of us sits both examinations, thanks and patience. Take one thing you have more of than someone you know. Ask what is due from it, to Allah and to people, and pay a part of that this week, before someone asks.",
+            "bn": "শেষের এই কথাগুলো আমাদের নিজেদের। আমরা বেশির ভাগ মানুষ একসঙ্গে কয়েকটা ধাপে দাঁড়িয়ে থাকি। বেতনে সহকর্মীর উপরে, স্বাস্থ্যে তার নিচে। পড়াশোনায় ভাইয়ের আগে, সবরে তার পেছনে। তাই দুটো পরীক্ষাই আমাদের প্রত্যেকের চলছে, শোকরের আর সবরের। পরিচিত কারও চেয়ে আপনার বেশি আছে, এমন একটা জিনিস বেছে নিন। ভেবে দেখুন তাতে আল্লাহর কী হক, মানুষের কী হক। তার একটা অংশ এ সপ্তাহেই আদায় করুন, কেউ চাওয়ার আগেই।"
+          },
+          {
+            "en": "Then take one thing you have less of. Say honestly that it hurts, work for what is lawful, and refuse the thought that Allah ranked you low. Last, look round the room you are sitting in. Somebody may have called it theirs before you, and somebody will after. What you can leave them is a place kept in obedience to its Lord. And if the years so far have gone badly, the surah does not end on the penalty. It ends on His forgiveness and mercy.",
+            "bn": "এরপর এমন একটা জিনিস বেছে নিন যা আপনার কম আছে। কষ্ট যে হয়, তা সৎভাবে মানুন। হালাল পথে চেষ্টা চালান। আর আল্লাহ আপনাকে ছোট করে রেখেছেন, এ চিন্তাকে মনে জায়গা দেবেন না। শেষে যে ঘরে বসে আছেন তার চারপাশে একবার তাকান। আপনার আগে হয়তো কেউ একে নিজের বলত, আপনার পরেও কেউ বলবে। তাদের জন্য রেখে যেতে পারেন এমন এক জায়গা, যেখানে রবের আনুগত্য হয়েছে। আর এত দিনের হিসাব যদি খারাপও হয়, সূরাটি শাস্তির কথায় শেষ হয়নি। শেষ হয়েছে তাঁর ক্ষমা আর রহমতের কথায়।"
+          }
+        ]
+      }
+    ]
   }
 });

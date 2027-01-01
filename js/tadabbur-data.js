@@ -75443,6 +75443,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you join others in a plan or a promise, ask what it is for and whom it will hurt; many people agreeing does not make a wrong right.",
     "lessonBn": "কোনো পরিকল্পনা বা প্রতিশ্রুতিতে অন্যদের সঙ্গে শামিল হওয়ার আগে জেনে নিন তা কীসের জন্য আর তাতে কার ক্ষতি হবে। অনেকে একমত হলেই অন্যায় ঠিক হয়ে যায় না।"
+  },
+  "6:165": {
+    "reflectionEn": "The keys in my pocket were once in someone else's, and one day they will be in someone else's again. This verse says it about the whole earth: Allah made us people who come after people. Then it looks at the steps we stand on. One has more money, another more strength, another more knowledge or better health. It does not say the higher step means a better person. It says each of us is being tested in what he was given. The one with plenty is tested, and so is the one with little. The surah then ends by naming the Lord who gives the test: swift in penalty, and Forgiving, Merciful. So I look at my step today and ask what it is asking of me.",
+    "reflectionBn": "আমার পকেটের চাবিটা একদিন আরেকজনের পকেটে ছিল, একদিন আবার অন্য কারও পকেটে চলে যাবে। গোটা পৃথিবী নিয়ে এ আয়াত সে কথাই বলে: আল্লাহ আমাদের বানিয়েছেন এমন মানুষ, যারা আগের মানুষদের পরে আসে। এরপর আয়াত তাকায় আমাদের যার যার ধাপের দিকে। কারও টাকা বেশি, কারও শক্তি, কারও জ্ঞান, কারও বা স্বাস্থ্য ভালো। উপরের ধাপের মানুষটিই যে উত্তম, সে কথা আয়াত বলে না। বলে, যাকে যা দেওয়া হয়েছে তা দিয়েই তার পরীক্ষা চলছে। যার অনেক আছে তারও পরীক্ষা, যার অল্প আছে তারও। তারপর সূরা শেষ হয় পরীক্ষা যিনি নিচ্ছেন তাঁর পরিচয় দিয়ে: তিনি শাস্তি দিতে দেরি করেন না, আবার তিনি ক্ষমাশীল, পরম দয়ালু। তাই আজ নিজের ধাপটার দিকে তাকিয়ে ভাবি, এ আমার কাছে কী চায়?",
+    "pointsEn": [
+      "Who lived, worked or prayed in the place I now call mine, and who might come after me?",
+      "Which of my advantages do I quietly treat as proof that I am better than someone?",
+      "What do I have more of than I need this week, and who near me has none of it?",
+      "Where I have been given less, am I being patient with Allah while still seeking what is rightfully mine?",
+      "Which half of the closing line do I forget more easily, the warning or the mercy?"
+    ],
+    "pointsBn": [
+      "যে জায়গাটাকে আজ আমার বলি, আগে সেখানে কে থাকতেন, কাজ করতেন বা নামাজ পড়তেন? আমার পরে কে আসতে পারেন?",
+      "আমার কোন সুবিধাটাকে আমি মনে মনে ধরে নিই অন্যের চেয়ে ভালো হওয়ার প্রমাণ বলে?",
+      "এ সপ্তাহে কোন জিনিসটা আমার প্রয়োজনের চেয়ে বেশি আছে, আর আমার কাছের কার তা একেবারেই নেই?",
+      "যেখানে আমাকে কম দেওয়া হয়েছে, সেখানে ন্যায্য হকটুকু চাইতে চাইতেও কি আমি আল্লাহর ফয়সালায় সবর রাখছি?",
+      "শেষ কথাটির কোন অর্ধেক আমি সহজে ভুলে যাই, সাবধানবাণী নাকি রহমত?"
+    ],
+    "lessonEn": "Treat whatever you have more of as a question from Allah and not as a compliment, and answer it by giving what is due while it is still in your hands.",
+    "lessonBn": "যা আপনার বেশি আছে, তাকে প্রশংসা ভাববেন না, আল্লাহর করা প্রশ্ন ভাবুন। জিনিসটা হাতে থাকতে থাকতেই তার হক আদায় করে জবাব দিন।"
   }
 };
 
