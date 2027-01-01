@@ -4159,6 +4159,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Proof, the Prison",
+          "bn": "প্রমাণের পরেও কারাগার"
+        },
+        "p": [
+          {
+            "en": "Thumma bada lahum min ba'di ma ra'awu al-ayat: then it occurred to them, after they had seen the signs. La-yasjununnahu hatta hin: that they should surely imprison him for a time. The eleven Arabic words hold a decision, its timing and its term, but no charge. Prison had already been named in 12:25, where the wife of the 'Aziz proposed it as a penalty, and in 12:32, where she threatened it. In 12:33 Yusuf (AS) told his Lord that it was dearer to him than what they invited him to. Here it is decided.",
+            "bn": "ছুম্মা বাদা লাহুম মিম বা'দি মা রাআউল আয়াত: এরপর নিদর্শনগুলো দেখার পরেও তাদের মনে হলো। লাইয়াসজুনুন্নাহু হাত্তা হীন: কিছুকালের জন্য তাঁকে অবশ্যই জেলে দিতে হবে। আরবির এই ১১টি শব্দে আছে একটি সিদ্ধান্ত, তার সময় আর তার মেয়াদ। নেই শুধু কোনো অভিযোগ। জেলের কথা আগেও এসেছে। ১২:২৫ আয়াতে আযীযের স্ত্রী একে শাস্তি হিসেবে প্রস্তাব করেছিল, ১২:৩২ আয়াতে এরই হুমকি দিয়েছিল। ১২:৩৩ আয়াতে ইউসুফ (আঃ) রবকে বলেছিলেন, ওরা যেদিকে ডাকছে তার চেয়ে জেলই তাঁর কাছে বেশি প্রিয়। এবার সেটাই ঠিক হয়ে গেল।"
+          },
+          {
+            "en": "The middle phrase carries the weight. Without 'after they had seen the signs', the verse would only report that a servant was jailed. With it, we learn what those who jailed him knew. Ibn Kathir says this came after they had recognised his innocence, and after the signs, meaning the proofs, of his truthfulness about his chastity and integrity had appeared. Al-Muyassar likewise speaks of evidence of his innocence and chastity. The answered prayer of 12:34 and the prison company of 12:36 have their own reflections; this one stays with the decision.",
+            "bn": "আসল ভার মাঝের কথাটায়। 'নিদর্শনগুলো দেখার পরেও' অংশটুকু না থাকলে আয়াতটি শুধু জানাত, একজন সেবককে জেলে দেওয়া হয়েছে। এটুকু থাকায় আমরা জানতে পারি, যারা জেলে দিল তারা কী জানত। ইবন কাসীর বলেন, এটা ঘটেছে তাঁর নির্দোষিতা তারা বুঝে ফেলার পর। নিজের পবিত্রতা ও নিষ্কলুষতার ব্যাপারে তিনি যে সত্যবাদী, তার নিদর্শন অর্থাৎ দলিলও ততদিনে সামনে এসে গেছে। মুয়াসসারও তাঁর নির্দোষিতা আর পবিত্রতার প্রমাণের কথাই বলে। ১২:৩৪ আয়াতের কবুল হওয়া দোয়া আর ১২:৩৬ আয়াতের জেলের সঙ্গীদের নিয়ে আলাদা আলোচনা আছে। এ লেখা থাকছে সিদ্ধান্তটি নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When an Opinion Turned",
+          "bn": "মত যখন ঘুরে গেল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and as-Sa'di gloss bada lahum as zahara lahum, it appeared to them. What had they thought before? Al-Baghawi answers that they had meant to go no further in Yusuf's affair than telling him to turn away from it, which recalls the words spoken to him in 12:29; then it occurred to them to confine him. At-Tabari records a similar view under 'it is said': their opinion had been to leave Yusuf at liberty, and then they saw fit to imprison him, after seeing the signs that he was innocent of what the wife of the 'Aziz had accused him of.",
+            "bn": "কুরতুবী ও সা'দী বাদা লাহুম কথাটির অর্থ করেন যাহারা লাহুম, অর্থাৎ তাদের কাছে প্রকাশ পেল। তাহলে আগে তারা কী ভেবেছিল? বাগাভীর জবাব, ইউসুফের ব্যাপারে তারা শুধু বিষয়টা এড়িয়ে যেতে বলেই থামতে চেয়েছিল। ১২:২৯ আয়াতে তাঁকে বলা কথাটা এখানে মনে পড়ে। পরে তাদের মনে হলো তাঁকে আটকে রাখতে হবে। তাবারীও 'বলা হয়' বলে কাছাকাছি একটি মত আনেন। আগে তাদের মত ছিল ইউসুফকে মুক্ত রাখা। তারপর তারা তাঁকে জেলে দেওয়া ঠিক মনে করল, অথচ আযীযের স্ত্রীর অভিযোগ থেকে তিনি যে মুক্ত, সে নিদর্শন তারা দেখে ফেলেছে।"
+          },
+          {
+            "en": "Al-Qurtubi also passes on the grammarians' question: what exactly appeared? Sibawayh takes the imprisoning itself as the subject of the verb. Al-Mubarrad calls that a mistake, since a whole sentence cannot be a subject, and supplies a noun from the verb itself. Others supply the word opinion: a view occurred to them that they had not known before. On none of these readings does the verse mention a new fact against Yusuf (AS). In its own order the signs come first and the change of mind comes after them.",
+            "bn": "ব্যাকরণবিদদের একটি প্রশ্নও কুরতুবী তুলে ধরেন: ঠিক কোন জিনিসটা প্রকাশ পেল? সিবাওয়াইহ জেলে দেওয়ার কথাটাকেই ক্রিয়ার কর্তা ধরেন। মুবাররাদ বলেন, এটা ভুল, কারণ আস্ত একটা বাক্য কর্তা হতে পারে না। তিনি ক্রিয়াটি থেকেই একটি বিশেষ্য ধরে নেন। অন্যেরা ধরে নেন 'মত' শব্দটি: তাদের মাথায় এমন এক মত এলো, যা আগে তাদের জানা ছিল না। এর কোনো পাঠেই আয়াতটি ইউসুফ (আঃ)-এর বিরুদ্ধে নতুন কোনো তথ্যের কথা বলে না। আয়াতের নিজের ক্রমে নিদর্শন আগে, মত বদল তার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man Behind a Plural",
+          "bn": "বহুবচনের আড়ালে কে"
+        },
+        "p": [
+          {
+            "en": "Who are 'they'? At-Tabari says the 'Aziz, the husband. The pronoun is plural though he is one man, because he is not mentioned by name or singled out, and at-Tabari compares 3:173, 'those to whom the people said', where the speaker is said to have been one person. Others keep the plural. Al-Baghawi and al-Muyassar have the 'Aziz and his companions, and al-Qurtubi the 'Aziz and those he consulted. As-Sa'di simply says his masters.",
+            "bn": "এই 'তারা' কারা? তাবারী বলেন, আযীয, অর্থাৎ ওই মহিলার স্বামী। মানুষ একজন, তবু সর্বনাম বহুবচন, কারণ তার নাম নেওয়া হয়নি, তাকে আলাদা করে দেখানোও হয়নি। তাবারী তুলনা দেন ৩:১৭৩ আয়াতের সঙ্গে, 'যাদেরকে লোকেরা বলেছিল'। বলা হয়, সেখানেও কথাটা বলেছিল একজনই। অন্যেরা বহুবচনকে বহুবচনই রাখেন। বাগাভী ও মুয়াসসারের মতে আযীয আর তার সঙ্গীরা। কুরতুবীর মতে আযীয আর যাদের সঙ্গে সে পরামর্শ করত। সা'দী শুধু বলেন, তাঁর মনিবেরা।"
+          },
+          {
+            "en": "Al-Qurtubi adds a view from Abu 'Ali: the wording is masculine, lahum and not lahunna, as if it reported on the women and their helpers together, with the masculine prevailing. The verb that follows is emphatic. Al-Farra', in al-Qurtubi, hears in its opening lam the answer to an unspoken oath, as though they said: we will surely imprison him. At-Tabari records grammarians disputing that lam, one of them insisting that it is an oath. So the resolve is stated firmly, while the verse names neither the one who decided nor any offence.",
+            "bn": "কুরতুবী আবু আলীর একটি মতও যোগ করেন। শব্দগুলো পুংলিঙ্গ, লাহুম, লাহুন্না নয়। যেন খবরটা ওই মহিলারা আর তাদের সহযোগীদের সবাইকে নিয়ে, আর তাতে পুংলিঙ্গই প্রাধান্য পেয়েছে। এরপরের ক্রিয়াটিতে জোর আছে। কুরতুবীর বর্ণনায় ফাররা এর শুরুর 'লাম' অক্ষরে শুনতে পান এক না-বলা কসমের জবাব, যেন তারা বলল: আমরা তাকে জেলে দেবই। এই লাম নিয়ে ব্যাকরণবিদদের বিতর্ক তাবারীও লিখেছেন, তাঁদের একজন জোর দিয়ে বলেন এটা কসমই। সংকল্পটা তাই পাকা। অথচ কে ঠিক করল আর কোন অপরাধে, আয়াত তার কোনোটিরই নাম করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting the Signs They Saw",
+          "bn": "কোন কোন নিদর্শন তারা দেখেছিল"
+        },
+        "p": [
+          {
+            "en": "The verse says 'the signs' and does not list them. At-Tabari names three: the shirt torn from behind, scratches on the face, and the women's cutting of their hands. The early authorities he cites give shorter lists. Ibn 'Abbas (RA), through 'Ikrima, mentions the tear in the shirt and the scratches. Mujahid mentions only the shirt torn from behind. Qatada and as-Suddi join the shirt to the cut hands. Ibn Ishaq says the signs showed he was innocent of what he was accused of, by the tear at the back of his shirt.",
+            "bn": "আয়াতে আছে 'নিদর্শনগুলো', কিন্তু তালিকা নেই। তাবারী তিনটির নাম করেন: পেছন থেকে ছেঁড়া জামা, মুখে আঁচড়, আর মহিলাদের হাত কেটে ফেলা। প্রথম যুগের যাঁদের কথা তিনি আনেন, তাঁদের তালিকা আরও ছোট। ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) বলেন জামার ছেঁড়া আর মুখের আঁচড়ের কথা। মুজাহিদ বলেন শুধু পেছন থেকে ছেঁড়া জামার কথা। কাতাদা ও সুদ্দী জামার সঙ্গে যোগ করেন কাটা হাত। ইবন ইসহাক বলেন, জামার পেছন দিকের ছেঁড়াতেই বোঝা গিয়েছিল, যে অভিযোগ তাঁর উপর দেওয়া হয়েছে তা থেকে তিনি মুক্ত।"
+          },
+          {
+            "en": "Al-Qurtubi calls them marks of Yusuf's innocence and adds the testimony of the witness. He also relays from Ibn 'Abbas (RA), through Mujahid and Muqatil, a list of four: the shirt, the witness, the cut hands, and the women's awe of him. Al-Baghawi counts the speech of the child, and the women losing their senses. Whether that witness was a child or a grown man is disputed, and the reflection on 12:26 sets out both sides. One more reading, in al-Qurtubi, takes the signs as blessings that kept opening to the household while Yusuf was among them; he says the first is sounder.",
+            "bn": "কুরতুবী এগুলোকে বলেন ইউসুফের নির্দোষিতার আলামত, আর সঙ্গে যোগ করেন সাক্ষীর সাক্ষ্য। মুকাতিল ও মুজাহিদের সূত্রে ইবন আব্বাস (রাঃ) থেকে তিনি চারটির একটি তালিকাও আনেন: জামা, সাক্ষী, কাটা হাত, আর তাঁকে দেখে মহিলাদের অভিভূত হওয়া। বাগাভী গোনেন শিশুর কথা বলা আর মহিলাদের হুঁশ হারানো। সাক্ষী শিশু ছিল নাকি বয়স্ক মানুষ, তা নিয়ে মতভেদ আছে। দুই পক্ষের কথাই আছে ১২:২৬ আয়াতের আলোচনায়। কুরতুবী আরেকটি পাঠও জানান: ইউসুফ যতদিন ওই ঘরে ছিলেন, ততদিন তাদের উপর যে বরকত খুলে যাচ্ছিল, নিদর্শন বলতে সেটাই। তবে তাঁর মতে প্রথমটিই বেশি সঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Jail a Man They Cleared?",
+          "bn": "নির্দোষ জেনেও জেল কেন?"
+        },
+        "p": [
+          {
+            "en": "The verse gives no motive, so the commentators supply their own. Al-Qurtubi says it was to hide the story so that it would not spread among the common people, and to keep him and her apart. As-Sa'di describes how talk behaves. The news was out, and people were excusing, blaming or disparaging. Something widely known goes on being mentioned while its causes are present, and when they are gone it is forgotten. So they wanted the report cut off, and saw this as being in their own interest. Al-Muyassar says it in a phrase: to prevent a scandal.",
+            "bn": "আয়াতে কোনো উদ্দেশ্যের কথা নেই, তাই তাফসীরকারেরা তা খোঁজেন। কুরতুবী বলেন, ঘটনাটা চেপে রাখা, যাতে সাধারণ মানুষের মধ্যে না ছড়ায়, আর দুজনকে আলাদা রাখা। কানাকানির স্বভাবটা বুঝিয়ে দেন সা'দী। খবর রটে গেছে। মানুষের কেউ ওজর দেখাচ্ছে, কেউ দোষ দিচ্ছে, কেউ নিন্দা করছে। কোনো কথা একবার ছড়ালে, তার কারণগুলো সামনে থাকা পর্যন্ত লোকে তা বলতেই থাকে। কারণ সরে গেলে ভুলে যায়। তারা তাই চাইল কথাটা থেমে যাক, আর এতেই নিজেদের স্বার্থ দেখল। মুয়াসসার এক কথায় বলে: কেলেঙ্কারি ঠেকাতে।"
+          },
+          {
+            "en": "Ibn Kathir goes further, adding 'and Allah knows best'. It is as if they jailed him, once the talk had spread, to give the impression that he had tried to seduce her and was being punished for it. That, he says, is why Yusuf (AS) later refused to leave until he was cleared, a scene that belongs to 12:50. Al-Qurtubi offers his own 'as if': the 'Aziz, though he knew Yusuf was innocent, gave in to his wife over the imprisonment.",
+            "bn": "ইবন কাসীর আরও এক ধাপ এগোন, তবে সঙ্গে বলে রাখেন 'আল্লাহই ভালো জানেন'। কথা ছড়িয়ে পড়ার পর তারা যেন তাঁকে জেলে দিল এমন ধারণা তৈরি করতে যে, তিনিই মহিলাকে ফুসলাতে চেয়েছিলেন আর সেজন্যই এই সাজা। তাঁর মতে এ কারণেই ইউসুফ (আঃ) পরে নির্দোষ প্রমাণিত না হওয়া পর্যন্ত জেল ছাড়তে রাজি হননি। সে দৃশ্য ১২:৫০ আয়াতের। কুরতুবীও 'যেন' বলেই নিজের কথাটা জানান: আযীয ইউসুফকে নির্দোষ জেনেও জেলে দেওয়ার ব্যাপারে স্ত্রীর কথা মেনে নিল।"
+          },
+          {
+            "en": "A report from as-Suddi, in at-Tabari and al-Baghawi, supplies a conversation. The wife told her husband that this servant had disgraced her by telling people she had tried to seduce him; either let her go out and give her own excuse, or lock him up. It is a later commentator's account and not the verse's words. Ibn Kathir cites as-Suddi too: they jailed him so that what she had done would not become known. These explanations differ, yet not one of them finds the reason in anything Yusuf did wrong.",
+            "bn": "তাবারী ও বাগাভীতে সুদ্দীর একটি বর্ণনা আছে, তাতে একটি কথোপকথন পাওয়া যায়। স্ত্রী স্বামীকে বলল, এই সেবক মানুষের কাছে তার মান ডুবিয়েছে, বলে বেড়াচ্ছে সে নাকি তাকে ফুসলাতে চেয়েছিল। হয় তাকে বাইরে গিয়ে নিজের ওজর জানাতে দেওয়া হোক, নয়তো ওকে আটকে রাখা হোক। এটা পরের যুগের এক তাফসীরকারের বিবরণ, আয়াতের কথা নয়। ইবন কাসীরও সুদ্দীর কথা আনেন: মহিলার কাজটা যাতে জানাজানি না হয়, সেজন্যই তাঁকে জেলে দেওয়া হয়। এই ব্যাখ্যাগুলো আলাদা, কিন্তু একটিও বলে না যে কারণটা ছিল ইউসুফের কোনো অন্যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Term With No Date",
+          "bn": "তারিখ ছাড়া এক মেয়াদ"
+        },
+        "p": [
+          {
+            "en": "Hatta hin: until a time. Al-Qurtubi reports that many commentators take it as a period left unspecified, and al-Muyassar says a time that may be long or short. At-Tabari and al-Baghawi tie it to the jailers' judgement: until such time as they should decide. Others tie it to the gossip. Al-Qurtubi gives from Ibn 'Abbas (RA), until what had spread in the city died away, and al-Baghawi gives much the same from 'Ata'. On these readings the length of the sentence depended on other people's opinion or other people's talk, and on nothing the prisoner could do.",
+            "bn": "হাত্তা হীন: এক সময় পর্যন্ত। কুরতুবী জানান, অনেক তাফসীরকারের মতে এ এমন মেয়াদ যা নির্দিষ্ট করা হয়নি। মুয়াসসার বলে, সে সময় লম্বাও হতে পারে, ছোটও হতে পারে। তাবারী ও বাগাভী একে বাঁধেন যারা জেলে দিল তাদের বিবেচনার সঙ্গে: যতদিন না তারা কোনো সিদ্ধান্তে আসে। অন্যেরা বাঁধেন কানাকানির সঙ্গে। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন, শহরে যা রটেছে তা থেমে যাওয়া পর্যন্ত। বাগাভী আতা থেকে প্রায় একই কথা আনেন। এসব পাঠে সাজার দৈর্ঘ্য ঝুলে ছিল অন্যের মত আর অন্যের মুখের কথার উপর। বন্দির নিজের হাতে কিছুই ছিল না।"
+          },
+          {
+            "en": "Some early authorities are quoted with figures. In al-Qurtubi, Sa'id ibn Jubayr says six months, al-Kalbi five years and Muqatil seven, and Ilkiya relays thirteen months. 'Ikrima says seven years in at-Tabari and al-Baghawi, but nine in al-Qurtubi. Al-Qurtubi also has Wahb say that he stayed in prison twelve years. These are opinions that do not agree, and none of the texts read here traces a figure to the Prophet ﷺ. The verse itself gives no number. How long he actually stayed is taken up at 12:42.",
+            "bn": "প্রথম যুগের কারও কারও নামে সংখ্যাও পাওয়া যায়। কুরতুবীর বর্ণনায় সাঈদ ইবন জুবাইর বলেন ৬ মাস, কালবী ৫ বছর, মুকাতিল ৭ বছর, আর ইলকিয়া উল্লেখ করেন ১৩ মাস। ইকরিমার মত তাবারী ও বাগাভীতে ৭ বছর, কিন্তু কুরতুবীতে ৯ বছর। কুরতুবী ওয়াহবের কথাও আনেন, তিনি জেলে ছিলেন ১২ বছর। এগুলো মত, আর মতগুলো একে অন্যের সঙ্গে মেলে না। এখানে পড়া কোনো তাফসীর এসব সংখ্যার কোনোটিকে নবী ﷺ পর্যন্ত পৌঁছায়নি। আয়াত নিজে কোনো সংখ্যা দেয়নি। তিনি আসলে কতদিন ছিলেন, সে আলোচনা ১২:৪২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Honour Stayed Clean",
+          "bn": "সম্মানে দাগ লাগেনি"
+        },
+        "p": [
+          {
+            "en": "What does the prison say about Yusuf (AS)? Ibn Kathir's answer is that when his innocence was finally established he came out naqiyy al-'ird, with his honour clean. Al-Qurtubi says prison was used to force him toward indecency and he did not consent, because of his great standing and noble rank. He adds that Yusuf was patient and sought refuge from the scheme, and that Allah answered him. Read this way, the cell was the price of his refusal, and so a witness to his chastity.",
+            "bn": "এই জেল ইউসুফ (আঃ) সম্পর্কে কী বলে? ইবন কাসীরের জবাব: শেষে যখন তাঁর নির্দোষিতা প্রতিষ্ঠিত হলো, তিনি বেরিয়ে এলেন নাকিয়্যুল ইরদ হয়ে, অর্থাৎ নিষ্কলঙ্ক সম্মান নিয়ে। কুরতুবী বলেন, জেল দিয়ে তাঁকে অশ্লীলতার দিকে বাধ্য করার চেষ্টা হয়েছিল, তিনি রাজি হননি, কারণ তাঁর মর্যাদা ছিল বিরাট, মান ছিল উঁচু। তিনি আরও বলেন, ইউসুফ সবর করেছেন, ওই ছলনা থেকে আশ্রয় চেয়েছেন, আর আল্লাহ তাঁর ডাকে সাড়া দিয়েছেন। এভাবে পড়লে জেলখানা ছিল তাঁর 'না' বলার দাম, আর তাই তাঁর পবিত্রতারই সাক্ষী।"
+          },
+          {
+            "en": "Some of these books also connect the imprisonment with the word hamma in 12:24, and carry a saying under Ibn 'Abbas's (RA) name in that direction. At-Tabari introduces the idea with 'as has been mentioned', and his chain for the saying opens with 'I was told', without naming who told him. It is not repeated here, and nothing is built on it. The word itself is discussed at 12:24. Our verse says nothing against Yusuf (AS). It says that signs had been seen, and the commentators' main reading is that they were signs of his innocence.",
+            "bn": "এসব কিতাবের কয়েকটিতে জেলে যাওয়াকে ১২:২৪ আয়াতের হাম্মা শব্দের সঙ্গেও জোড়া হয়েছে, আর সেই অর্থে ইবন আব্বাস (রাঃ)-এর নামে একটি কথাও আনা হয়েছে। তাবারী ধারণাটা আনেন 'যেমন উল্লেখ করা হয়' বলে। কথাটির সনদ তিনি শুরু করেন 'আমাকে বলা হয়েছে' দিয়ে, কে বলেছে তার নাম দেন না। তাই এখানে তা বলা হলো না, এর উপর কিছু দাঁড় করানোও হলো না। শব্দটির আলোচনা আছে ১২:২৪ আয়াতে। আমাদের আয়াত ইউসুফ (আঃ)-এর বিরুদ্ধে কিছুই বলে না। বলে শুধু, নিদর্শন দেখা হয়ে গিয়েছিল। আর তাফসীরকারদের প্রধান মত, সেগুলো ছিল তাঁর নির্দোষিতারই নিদর্শন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing Right, Ruling Otherwise",
+          "bn": "হক জেনেও উল্টো রায়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration on judging, not about this story, is in Abu Dawud's Sunan (3573), from Buraydah ibn al-Hasib (RA). The Prophet ﷺ said: \"Judges are of three types, one of whom will go to Paradise and two to Hell. The one who will go to Paradise is a man who knows what is right and gives judgment accordingly; but a man who knows what is right and acts tyrannically in his judgment will go to Hell; and a man who gives judgment for people when he is ignorant will go to Hell.\"",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদিস জুড়ে দেয়নি। বিচার নিয়ে একটি সাধারণ হাদিস আছে আবু দাউদের সুনানে (৩৫৭৩), বুরাইদা ইবনুল হুসাইব (রাঃ) থেকে। এটি এই কাহিনি নিয়ে নয়। নবী ﷺ বলেছেন: \"বিচারক ৩ ধরনের। একজন জান্নাতে, দুজন জাহান্নামে। জান্নাতে যাবে সেই ব্যক্তি, যে হক চিনেছে এবং সে অনুযায়ী রায় দিয়েছে। যে হক চিনেও রায়ে জুলুম করেছে, সে জাহান্নামে। আর যে না জেনেই মানুষের মধ্যে রায় দিয়েছে, সেও জাহান্নামে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Abu Dawud comments that this is the soundest thing on the subject. That compares it with other reports on the same topic, and nothing is added to it here. The hadith separates not knowing from knowing and then doing wrong, and the second is the danger our verse brings to mind with 'after they had seen the signs'. This is a reminder for whoever decides about others, and no verdict on the fate of anyone in the story. The verse describes what particular people did to one man; it licenses nothing against any living person or community, nor against women as a class.",
+            "bn": "আবু দাউদ মন্তব্য করেন, এ বিষয়ে যা আছে তার মধ্যে এটিই সবচেয়ে বিশুদ্ধ। কথাটা একই বিষয়ের অন্য বর্ণনার সঙ্গে তুলনা করে বলা, এখানে তার সঙ্গে আর কিছু যোগ করা হলো না। হাদিসটি না জানা আর জেনেও অন্যায় করাকে আলাদা করে দেয়। 'নিদর্শনগুলো দেখার পরেও' কথাটা ওই দ্বিতীয় বিপদটাই মনে করিয়ে দেয়। যে-ই অন্যের ব্যাপারে সিদ্ধান্ত নেয়, এ তার জন্য সতর্কবাণী। কাহিনির কারও পরিণতি নিয়ে এ কোনো রায় নয়। আয়াতটি জানায়, নির্দিষ্ট কিছু মানুষ একজনের সঙ্গে কী করেছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না, নারীদের গোটা জাতের বিরুদ্ধেও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cell Is Not Proof",
+          "bn": "জেলে থাকা মানেই দোষী নয়"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection and not the commentators'. People are held today for things they did not do, or held with no date given. This verse settles no particular case, and a claim of innocence still has to be heard with evidence. But it does show that being in a cell is not the same as being guilty. So hold back the easy assumption. Ask after the prisoner, stand by the family left outside, and support the lawful ways by which a wrong judgement can be put right.",
+            "bn": "এবারের কথাগুলো আমাদের নিজেদের ভাবনা, তাফসীরকারদের নয়। আজও মানুষ আটক থাকে এমন কাজের জন্য যা সে করেনি। কেউ আটক থাকে, কবে ছাড়া পাবে সে তারিখটুকুও না জেনে। এ আয়াত নির্দিষ্ট কোনো মামলার ফয়সালা দেয় না। কেউ নিজেকে নির্দোষ বললে প্রমাণসহ তা শুনতেই হবে। তবে আয়াতটি দেখিয়ে দেয়, জেলে থাকা আর দোষী হওয়া এক কথা নয়। তাই চট করে ধরে নেবেন না। বন্দির খোঁজ নিন, বাইরে পড়ে থাকা পরিবারের পাশে দাঁড়ান, আর ভুল রায় শোধরানোর যে আইনি পথ আছে তাতে সাহায্য করুন।"
+          },
+          {
+            "en": "The same thing happens in smaller rooms. In a family, an office or a school, the one who told the truth is moved aside until the talk dies down, because that is easier than facing the one who did wrong. If the decision is ours, we can ask what signs we have already seen. If we are the one moved aside, Yusuf (AS) went before us. They wanted the affair forgotten. Instead the Qur'an tells it, and in every recitation of this verse the signs of his innocence come before his prison.",
+            "bn": "ছোট ছোট ঘরেও একই ঘটনা ঘটে। পরিবারে, অফিসে বা স্কুলে যে সত্যটা বলেছে, তাকেই সরিয়ে রাখা হয় কথা থেমে যাওয়া পর্যন্ত। যে অন্যায় করেছে তার মুখোমুখি হওয়ার চেয়ে এটাই সহজ। সিদ্ধান্ত যদি আমাদের হাতে থাকে, নিজেকে জিজ্ঞেস করি, কোন কোন নিদর্শন আমি আগেই দেখে ফেলেছি। আর সরিয়ে দেওয়া মানুষটি যদি আমরাই হই, ইউসুফ (আঃ) এ পথে আমাদের আগে হেঁটেছেন। তারা চেয়েছিল ঘটনাটা লোকে ভুলে যাক। অথচ কুরআন তা শুনিয়ে যাচ্ছে। এ আয়াত যতবার পড়া হয়, তাঁর জেলের আগে আসে তাঁর নির্দোষিতার নিদর্শনের কথা।"
+          }
+        ]
+      }
+    ]
+  },
   "12:36": {
     "sections": [
       {

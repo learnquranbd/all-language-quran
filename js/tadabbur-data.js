@@ -74663,6 +74663,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give, and let go of what you gave: do not fish for a larger return, do not remind people of it, and do not hold your deeds up before Allah as a debt.",
     "lessonBn": "দিন, আর দেওয়ার পর তা ছেড়ে দিন। বড় কিছু ফেরত পাওয়ার ফন্দি আঁটবেন না, মানুষকে খোঁটা দেবেন না, আর নিজের আমল আল্লাহর সামনে এমনভাবে তুলে ধরবেন না যেন তাঁর কাছে কিছু পাওনা আছে।"
+  },
+  "12:35": {
+    "reflectionEn": "They had seen the proof. The torn shirt, the witness's words, the cut hands all pointed one way, and still it was decided that he should go to prison for a while. Nobody in this verse says he is guilty. It simply seemed better to them. Many wrongs are done like this, not out of ignorance but out of convenience, when the truth would embarrass an important house and the one made to pay has the least power to object. Yusuf had said that prison was dearer to him than the sin, and he went in with his honour whole. Where have I seen the signs clearly, and then decided as if I had not?",
+    "reflectionBn": "প্রমাণ তাদের চোখের সামনেই ছিল। ছেঁড়া জামা, সাক্ষীর কথা, কাটা হাত, সবই এক দিকে ইশারা করছিল। তবু ঠিক হলো, কিছুদিনের জন্য তাঁকে জেলে পাঠানো হবে। এ আয়াতে কেউ বলছে না যে তিনি দোষী। তাদের কাছে এটাই সুবিধার মনে হলো, ব্যস। অনেক অন্যায় এভাবেই হয়। না জেনে নয়, সুবিধা দেখে। সত্যটা মানলে বড় ঘরের মান যায়, আর যার ঘাড়ে দায় চাপে, প্রতিবাদ করার জোর তারই সবচেয়ে কম। ইউসুফ বলেছিলেন, ওই গুনাহের চেয়ে জেলখানা তাঁর কাছে বেশি প্রিয়। তিনি জেলে ঢুকলেন সম্মান অটুট রেখে। আমি কোথায় সব নিদর্শন স্পষ্ট দেখেও এমন সিদ্ধান্ত নিয়েছি, যেন কিছুই দেখিনি?",
+    "pointsEn": [
+      "When did I last know who was in the right and still choose what was easier for me?",
+      "Whose good name have I let suffer so that my family, friends or workplace would not be embarrassed?",
+      "When I settle something 'for a while' at another person's cost, do I ask how long it will feel to them?",
+      "If doing right brought me blame instead of thanks, what would help me stay steady?",
+      "Is someone near me being blamed unfairly, and what true word could I say for them this week?"
+    ],
+    "pointsBn": [
+      "কে হকের উপর আছে তা জেনেও শেষ কবে আমি নিজের সুবিধার পথটাই বেছে নিয়েছি?",
+      "পরিবার, বন্ধু বা কাজের জায়গার মুখ বাঁচাতে গিয়ে কার সুনাম আমি নষ্ট হতে দিয়েছি?",
+      "অন্যের ক্ষতি করে যখন 'কিছুদিনের জন্য' কোনো ব্যবস্থা করি, তখন কি ভেবে দেখি সেই কিছুদিন তার কাছে কত লম্বা?",
+      "ঠিক কাজ করে ধন্যবাদের বদলে যদি দোষ জোটে, কোন জিনিস আমাকে অটল থাকতে সাহায্য করবে?",
+      "আমার কাছের কাউকে কি অন্যায়ভাবে দোষ দেওয়া হচ্ছে? এ সপ্তাহে তার পক্ষে কোন সত্য কথাটা আমি বলতে পারি?"
+    ],
+    "lessonEn": "When the truth is clear, act on it even if it embarrasses you, and never make an innocent person pay for your comfort. If you are the one wronged, stay upright.",
+    "lessonBn": "সত্য স্পষ্ট হলে সে অনুযায়ীই চলুন, তাতে নিজে লজ্জায় পড়লেও। নিজের স্বস্তির দাম কোনো নির্দোষ মানুষকে দিয়ে শোধ করাবেন না। আর অন্যায় যদি আপনার উপরেই হয়, সোজা পথে অটল থাকুন।"
   }
 };
 
