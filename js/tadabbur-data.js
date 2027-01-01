@@ -76981,6 +76981,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live so that you would not fear your deeds being seen, never mock or mark anyone's face, and lower your own before Allah while the choice is still yours.",
     "lessonBn": "এমনভাবে চলুন যেন নিজের আমল প্রকাশ পাওয়ার ভয় না থাকে। কারও চেহারা নিয়ে বিদ্রূপ করবেন না, আর সুযোগ থাকতেই নিজের মুখ আল্লাহর সামনে নামিয়ে দিন।"
+  },
+  "2:202": {
+    "reflectionEn": "Two pilgrims walk home on the same road with the same dust on their feet. Both stood, both walked, both asked. One asked only for what he could carry back. The other asked for good here, good in the life to come, and safety from the Fire. Now a short sentence follows them: a share of what they earned, from the One who is swift in account. Tiredness alone does not decide what the share will be; the hope inside the effort counts too. Even a prayer is work that He does not lose. So I look back at my own worship, the early mornings, the money, the effort, and ask what I was hoping for, before I am asked.",
+    "reflectionBn": "দুজন হাজি একই পথ ধরে বাড়ি ফিরছেন, দুজনের পায়ে একই ধুলো। দুজনেই দাঁড়িয়েছেন, হেঁটেছেন, চেয়েছেন। একজন চেয়েছেন শুধু সেটুকু, যা সঙ্গে করে বাড়ি নেওয়া যায়। অন্যজন চেয়েছেন এপারের কল্যাণ, ওপারের কল্যাণ, আর আগুন থেকে রক্ষা। এবার ছোট্ট একটা কথা তাঁদের পেছনে পেছনে আসে: যা কামাই করেছে, তার অংশ পাবে, আর যিনি দেবেন তিনি দ্রুত হিসাব নেন। সে অংশ কেমন হবে, শুধু ক্লান্তি দিয়ে তা ঠিক হয় না। খাটুনির ভেতরে যে আশা ছিল, সেটাও গোনা হয়। এমনকি একটা দোয়াও তাঁর কাছে আমল, হারিয়ে যায় না। তাই নিজের ইবাদতের দিকে ফিরে তাকাই। সেই ভোরে ওঠা, সেই খরচ, সেই কষ্ট। আমাকে জিজ্ঞেস করার আগে নিজেকেই জিজ্ঞেস করি, কিসের আশায় করেছিলাম?",
+    "pointsEn": [
+      "What was I really hoping for the last time I tired myself out in worship?",
+      "If my prayers of this past week were written down, how many of them would mention the Hereafter?",
+      "Do I ever treat asking Allah as something less than work, and so leave it until everything else is done?",
+      "Whose intention have I been guessing at, when the only one I can examine is mine?",
+      "What could I put right today, so that my own account will be lighter later?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন ইবাদতে শরীর ক্লান্ত করেছি, মনে মনে আসলে কী আশা করছিলাম?",
+      "গত এক সপ্তাহের দোয়াগুলো লিখে রাখলে তার কয়টায় আখিরাতের কথা পাওয়া যেত?",
+      "আল্লাহর কাছে চাওয়াকে কি আমি কাজ বলে ধরি না, তাই সব কাজ সেরে তারপর দোয়ার জন্য বসি?",
+      "কার নিয়ত নিয়ে আমি আন্দাজ করে চলেছি, অথচ যাচাই করতে পারি শুধু নিজেরটা?",
+      "আজ কোন জিনিসটা ঠিক করে নিলে পরে আমার হিসাব হালকা হবে?"
+    ],
+    "lessonEn": "Your effort and your prayers are both counted, and so is what you hoped for in them: ask Allah for good in both worlds, and take account of yourself before He does.",
+    "lessonBn": "আপনার খাটুনি আর দোয়া দুটোই গোনা হয়, গোনা হয় তার ভেতরের আশাটাও। তাই আল্লাহর কাছে দুই জগতের কল্যাণ চান, আর তিনি হিসাব নেওয়ার আগে নিজের হিসাব নিজে নিন।"
   }
 };
 

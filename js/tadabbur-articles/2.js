@@ -22107,6 +22107,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:202": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Reply to the Askers",
+          "bn": "দোয়াকারীদের জন্য জবাব"
+        },
+        "p": [
+          {
+            "en": "Ula'ika lahum nasibun mimma kasabu, wa-llahu sari'u l-hisab: those will have a share of what they earned, and Allah is swift in account. The rites are over and two prayers have been heard. One asks for this world alone (2:200). The other asks for good in this world, good in the Hereafter and protection from the Fire (2:201). Each has its own reflection, and neither is retold here. This verse is the reply. It is only eight words long in Arabic, and the commentators found a question in almost every part of it.",
+            "bn": "উলাইকা লাহুম নাসীবুম মিম্মা কাসাবূ, ওয়াল্লাহু সারীউল হিসাব: যা তারা কামাই করেছে, তা থেকে তাদের অংশ আছে, আর আল্লাহ দ্রুত হিসাব নেন। হজের কাজ শেষ, দুটি দোয়াও শোনা হয়ে গেছে। একজন চেয়েছে শুধু দুনিয়া (২:২০০)। অন্যজন চেয়েছে দুনিয়ার কল্যাণ, আখিরাতের কল্যাণ আর আগুন থেকে রক্ষা (২:২০১)। দুটি আয়াতেরই আলাদা আলোচনা আছে, এখানে তা আর বলা হচ্ছে না। এ আয়াত হলো জবাব। আরবিতে মোটে আটটি শব্দ, অথচ এর প্রায় প্রতিটি অংশে মুফাসসিররা একটা করে প্রশ্ন পেয়েছেন।"
+          },
+          {
+            "en": "Who are those? Why is it called a share? Does of mean out of, or because of? Is the earning the hajj, or the prayer itself? And how can so vast a reckoning be swift? The passage then turns back to remembrance in the counted days (2:203). Before the pilgrims scatter, they are told what becomes of what they did and what they asked for.",
+            "bn": "'ওরা' বলতে কারা? একে অংশ বলা হলো কেন? 'তা থেকে' মানে কি তার একটা ভাগ, নাকি তার কারণে? কামাই বলতে কি হজ, নাকি দোয়াটাই? আর এত মানুষের হিসাব দ্রুত হয় কী করে? এ আয়াতের পর আলোচনা আবার ফিরে যায় গোনা কয়েকটি দিনের জিকিরে (২:২০৩)। হাজিরা ছড়িয়ে পড়ার আগে জেনে নেয়, যা তারা করেছে আর যা তারা চেয়েছে, তার কী হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stands Behind 'Those'?",
+          "bn": "'ওরা' বলে কাদের ডাকা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the word to mean the second group only: people who ask, when their rites are done, for good in both worlds, longing for what is with Allah and knowing that all good comes from Him. The share is theirs apart from the other party. He carries Ibn Zayd, who says these are the Prophet ﷺ and the believers, and that the reward is for what they did in this world. Al-Muyassar agrees: those who make this supplication have a great reward because of the righteous deeds they earned.",
+            "bn": "তাবারীর মতে শব্দটি শুধু দ্বিতীয় দলের জন্য। হজের কাজ শেষে তারা দুই জগতের কল্যাণ চায়, আল্লাহর কাছে যা আছে তার টানে, আর এ কথা জেনে যে সব কল্যাণ তাঁরই হাত থেকে আসে। অংশটা তাদেরই, অন্য দলের নয়। তিনি ইবন যায়দের কথা আনেন: এরা নবী ﷺ ও মুমিনরা, দুনিয়ায় যে আমল করেছে তার প্রতিদান তাদের জন্য। মুয়াসসারও একই কথা বলে: যারা এ দোয়া করে, নেক আমল কামাই করার কারণে তাদের জন্য আছে বড় সওয়াব।"
+          },
+          {
+            "en": "Ar-Razi reports the argument for that side: the first group's case was already settled in 2:200, where it has no share in the Hereafter. Al-Qurtubi also puts the second group first. They have the reward of the hajj, or the reward of the supplication, because a believer's supplication is worship. Al-Baydawi and Ibn 'Ashur point the same way. Ibn 'Ashur adds that the pointing word hints at a reason: what follows it is theirs because of what came before it, their faith in the Hereafter.",
+            "bn": "এ মতের পক্ষে যুক্তিটা পাওয়া যায় রাযীর তাফসীরে: প্রথম দলের ফয়সালা তো ২:২০০ আয়াতেই হয়ে গেছে, আখিরাতে তাদের কোনো অংশ নেই। কুরতুবীও দ্বিতীয় দলের কথাই আগে আনেন। তাদের জন্য আছে হজের সওয়াব, অথবা দোয়ার সওয়াব, কারণ মুমিনের দোয়াও ইবাদত। বায়যাবী আর ইবন আশূরের ইশারাও সেদিকে। ইবন আশূর আরেকটু যোগ করেন। 'ওরা' বলে দেখিয়ে দেওয়ার মধ্যেই কারণের আভাস আছে: আগে তাদের যে গুণ বলা হলো, তার জন্যই পরের পাওনাটা তাদের। সে গুণ হলো আখিরাতে ঈমান।"
+          },
+          {
+            "en": "Others open the word to both. As-Sa'di says each group has a share of its earning and work, and Allah will repay them by their deeds, aims and intentions. Az-Zamakhshari prefers those who asked for both goods, yet allows that each group may have a share of the kind it earned. Al-Qurtubi records this view without naming who held it: the believer has the reward of his work and prayer, and the disbeliever the penalty of his shirk and of looking no further than this world. The difference stays open here.",
+            "bn": "অন্যরা শব্দটিকে দুই দলের জন্যই খোলা রাখেন। সা'দী বলেন, দুই দলের প্রত্যেকেরই নিজের কামাই ও আমলের অংশ আছে। আল্লাহ তাদের প্রতিদান দেবেন আমল, লক্ষ্য আর নিয়ত অনুযায়ী। যামাখশারী আগে বলেন দুই কল্যাণ যারা চেয়েছে তাদের কথা, তবে এ সম্ভাবনাও মানেন যে প্রত্যেক দল যেমন কামাই করেছে তেমন অংশই পাবে। কুরতুবী এ মতটি আনেন কারও নাম না করে: মুমিন পাবে তার আমল ও দোয়ার সওয়াব, আর কাফির পাবে তার শিরকের এবং দুনিয়ার বাইরে না তাকানোর শাস্তি। মতভেদটা এখানে খোলাই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Asking Counts as Earning",
+          "bn": "চাওয়াও যখন কামাই"
+        },
+        "p": [
+          {
+            "en": "Mimma kasabu: of what they earned. Az-Zamakhshari and al-Baydawi unfold the phrase in the same ways. It may name the kind: a share of the same kind as the good deeds they earned, which is their reward. It may give the cause, as in 71:25, where the same word, mimma, says that a people were drowned because of their sins. Or the earning may be the prayer itself: a share of what they asked for.",
+            "bn": "মিম্মা কাসাবূ: যা তারা কামাই করেছে তা থেকে। যামাখশারী ও বায়যাবী কথাটা একইভাবে খোলেন। হতে পারে এখানে ধরনটা বলা হচ্ছে: যেমন নেক আমল, তেমন অংশ, আর সেটাই তার সওয়াব। হতে পারে কারণটা বলা হচ্ছে, যেমন ৭১:২৫ আয়াতে ওই একই শব্দ 'মিম্মা' জানায়, এক জাতি ডুবেছিল তাদের গুনাহর কারণে। আবার কামাই বলতে দোয়াটাও হতে পারে: যা চেয়েছে, তার থেকে অংশ।"
+          },
+          {
+            "en": "How can asking be called earning? Because supplication is a deed, both men answer, and deeds are what people are said to earn. Ibn 'Ashur reaches a similar place through the verb. He first explains kasabu here as they sought, since the word can be used for seeking something one desires. Then he allows the other sense, in which the earning is their work and the share is its reward. Al-Baghawi keeps the phrase wide and lets it cover good, supplication, reward and recompense together.",
+            "bn": "চাওয়াকে কামাই বলা যায় কীভাবে? দুজনেরই উত্তর: দোয়া একটা আমল, আর মানুষ যা কামাই করে তা তো আমলই। ইবন আশূর ক্রিয়াটির পথ ধরে কাছাকাছি জায়গায় পৌঁছান। প্রথমে তিনি বলেন, এখানে কাসাবূ মানে তারা চেয়েছে, কারণ পছন্দের কিছু খোঁজা বোঝাতেও শব্দটি আসে। তারপর অন্য অর্থটিও তিনি মানেন, যেখানে কামাই হলো তাদের আমল আর অংশ হলো তার সওয়াব। বাগাভী কথাটাকে চওড়া রাখেন। তাঁর ব্যাখ্যায় কল্যাণ, দোয়া, সওয়াব আর প্রতিদান সবই এর ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Only a Share",
+          "bn": "পুরোটা না বলে অংশ কেন"
+        },
+        "p": [
+          {
+            "en": "Ar-Razi raises the question a careful listener would raise. A share of what they earned sounds small, so what is meant? They have a share of this world and of the Hereafter, he answers, because of their earning and work. The word min marks where the share comes from; it does not cut a piece out of it. At-Tabari's gloss is generous as well: a share and a portion from their hajj and rites, and an ample reward for work they undertook with their wealth and their own bodies.",
+            "bn": "মন দিয়ে শুনলে যে প্রশ্নটা মনে আসে, রাযী সেটাই তোলেন। 'যা কামাই করেছে তা থেকে অংশ' শুনতে তো কম কম লাগে, তাহলে উদ্দেশ্য কী? তাঁর জবাব: নিজেদের কামাই ও আমলের কারণে দুনিয়া আর আখিরাত দুই জায়গাতেই তাদের অংশ আছে। 'মিন' শব্দটি বলছে অংশটা কোথা থেকে আসছে, তা থেকে টুকরো কেটে রাখার কথা বলছে না। তাবারীর ব্যাখ্যাও উদার: হজ ও তার আমলগুলো থেকে তাদের হিস্যা আছে, আর আছে প্রচুর সওয়াব, কারণ এ কাজের কষ্ট তারা বয়েছে নিজের সম্পদ আর নিজের শরীর দিয়ে।"
+          },
+          {
+            "en": "Ibn 'Ashur does hear a measure in the word. A nasib, he says, is what is allotted to someone, good or bad, little or much. He reads the verse as Allah's promise to answer the Muslims who call on Him in those blessed places. What is promised is something of what they asked, as their circumstances and Allah's wisdom require. So the word is left indefinite, true of a little and of a great deal. If all of it is granted, he says, that is stronger and better.",
+            "bn": "ইবন আশূর অবশ্য শব্দটিতে একটা পরিমাপ শোনেন। তাঁর কথায়, নাসীব হলো কারও জন্য বরাদ্দ হিস্যা, ভালো হোক বা মন্দ, কম হোক বা বেশি। তিনি আয়াতটিকে পড়েন আল্লাহর ওয়াদা হিসেবে: ওই বরকতময় জায়গাগুলোতে যে মুসলিমরা তাঁকে ডাকে, তিনি তাদের ডাকে সাড়া দেবেন। ওয়াদা হলো যা চেয়েছে তার কিছু দেওয়ার, তাদের অবস্থা আর আল্লাহর হিকমত যেমন চায় তেমন। শব্দটি তাই অনির্দিষ্ট রাখা হয়েছে, যেন অল্পের বেলায়ও খাটে, অনেকের বেলায়ও খাটে। আর সবটাই যদি মেলে, তাঁর ভাষায় সেটা আরও জোরালো, আরও সুন্দর।"
+          },
+          {
+            "en": "One more question from ar-Razi: does recompense follow work here? Yes, he says, but because Allah promised it, and not because a deed has a claim of its own. As-Sa'di writes that the recompense moves between justice and grace, and Allah is praised for it most fully. So the word share need not disappoint. The work was real, the wage is real, and the promise that joined them was a gift.",
+            "bn": "রাযীর আরও একটি প্রশ্ন আছে: আমলের পেছনে প্রতিদান আসে, এ কথা কি আয়াতটি থেকে বোঝা যায়? তিনি বলেন, হ্যাঁ। তবে আসে আল্লাহ ওয়াদা করেছেন বলে, আমলের নিজস্ব কোনো দাবি আছে বলে নয়। সা'দী লেখেন, এ প্রতিদান ঘোরে ইনসাফ আর অনুগ্রহের মাঝখানে, আর এর জন্য আল্লাহরই প্রাপ্য পরিপূর্ণ প্রশংসা। 'অংশ' শুনে তাই মন ছোট করার কিছু নেই। খাটুনিটা সত্যি, মজুরিটাও সত্যি। আর যে ওয়াদা এদের জুড়ে দিয়েছে, সেটা তাঁর দান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Road, Different Hopes",
+          "bn": "পথ এক, আশা আলাদা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not picture the other party as idle. They too bore the strain and weariness of their deeds, he says, and took on their journeys. What they lacked was desire for the reward with their Lord; they hoped for some paltry thing of this world. Under this verse he brings Qatada's words about the first asker: this is a servant who intended this world; for it he worked and for it he toiled. Two people can come home equally tired, then, and differ in what they hoped for. Asking for worldly good is no fault, as the reflection on 2:201 explains; asking for nothing else is.",
+            "bn": "অন্য দলটিকে তাবারী অলস বলে আঁকেন না। তাঁর কথায়, আমলের ধকল আর ক্লান্তি তারাও বয়েছে, সফরের কষ্টও করেছে। ছিল না শুধু রবের কাছে যে প্রতিদান আছে তার প্রতি কোনো টান। তাদের আশা ছিল দুনিয়ার তুচ্ছ কিছু জিনিস। এ আয়াতের নিচেই তিনি প্রথম প্রার্থনাকারী সম্পর্কে কাতাদার কথা আনেন: এ এমন বান্দা, যার নিয়ত ছিল দুনিয়া। দুনিয়ার জন্যই সে খেটেছে, দুনিয়ার জন্যই ক্লান্ত হয়েছে। দুজন মানুষ তাহলে সমান ক্লান্ত হয়ে বাড়ি ফিরতে পারে। তফাতটা শুধু কে কিসের আশায় ছিল। দুনিয়ার কল্যাণ চাওয়া দোষের নয়, ২:২০১ আয়াতের আলোচনায় তা বলা আছে। দোষ হলো আর কিছুই না চাওয়া।"
+          },
+          {
+            "en": "This needs saying plainly. The verse speaks of two kinds of asking as the text describes them, and it licenses nothing against any living person or community. Nobody can look along a row of pilgrims, or of worshippers in a mosque, and say who belongs to which kind, because the difference lies in what was hoped for, and hope is not visible. The account is Allah's. A reader can examine one heart only, the reader's own.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতে দুই রকম চাওয়ার কথা এসেছে, কুরআন যেভাবে বর্ণনা করেছে সেভাবেই। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার বা বলার অনুমতি এতে নেই। হাজিদের সারি কিংবা মসজিদের কাতারের দিকে তাকিয়ে কেউ বলতে পারে না, কে কোন দলের। তফাতটা তো আশায়, আর আশা চোখে দেখা যায় না। হিসাব আল্লাহর। পাঠক যাচাই করতে পারেন শুধু একটা মন, তাঁর নিজেরটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Worked for His Passage",
+          "bn": "মজুরি খেটে হজের সফর"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings one report here, from al-Hakim's Mustadrak. Sa'id ibn Jubayr relates that a man came to Ibn 'Abbas (RA). He had hired himself out to some people on condition that they carry him, and had given up part of his wage so that they would let him perform hajj with them. Would that be enough? Ibn 'Abbas told him that he was one of those about whom Allah said that they will have a share of what they earned. This is a Companion's answer to one man's worry, not an occasion of revelation.",
+            "bn": "ইবন কাসীর এখানে একটি বর্ণনাই আনেন, হাকিমের আল-মুস্তাদরাক থেকে। সাঈদ ইবন জুবাইর বলেন, এক লোক এল ইবন আব্বাস (রাঃ)-এর কাছে। সে কিছু লোকের কাছে মজুর খেটেছে এই শর্তে যে তারা তাকে সওয়ারিতে নেবে। আর মজুরির একটা অংশ ছেড়ে দিয়েছে, যেন তারা তাকে নিজেদের সঙ্গে হজ করতে দেয়। এতে কি তার চলবে? ইবন আব্বাস বললেন, তুমি তাদেরই একজন, যাদের সম্পর্কে আল্লাহ বলেছেন, যা তারা কামাই করেছে তা থেকে তাদের অংশ আছে। এ হলো একজন মানুষের দুশ্চিন্তার জবাবে একজন সাহাবীর কথা। আয়াত কেন নাযিল হয়েছিল, তার বিবরণ নয়।"
+          },
+          {
+            "en": "Al-Qurtubi carries another saying from Ibn 'Abbas (RA): this is the man who takes money to perform hajj for someone else, and so has a reward. He also relays from him a report linking the verse to a question put to the Prophet ﷺ about a father who had died without hajj. He names no collection and gives no grading, so it is only mentioned. An-Nasa'i (2639) records a question of that kind through Ibn 'Abbas, and this verse is not in it. The worry of those who hired out camels to pilgrims is told at 2:198.",
+            "bn": "কুরতুবী ইবন আব্বাস (রাঃ) থেকে আরেকটি কথা আনেন: এ হলো সেই লোক, যে টাকা নিয়ে অন্যের হয়ে হজ করে, তাই তারও সওয়াব থাকে। তাঁর থেকে আরও একটি বর্ণনা তিনি আনেন। হজ না করে মারা যাওয়া এক বাবার ব্যাপারে নবী ﷺ-কে করা প্রশ্নের সঙ্গে তা আয়াতটিকে জুড়ে দেয়। কোন কিতাবে আছে তিনি বলেননি, মানও জানাননি, তাই এখানে শুধু উল্লেখ করা হলো। নাসাঈ (২৬৩৯) ইবন আব্বাসের সূত্রেই এ ধরনের একটি প্রশ্ন এনেছেন, তাতে এ আয়াতের কথা নেই। হাজিদের কাছে যারা উট ভাড়া দিত, তাদের দুশ্চিন্তার কথা আছে ২:১৯৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Bukhari has a narration on the same subject in his Sahih (1852): \"Narrated Ibn `Abbas: A woman from the tribe of Juhaina came to the Prophet (ﷺ) and said, 'My mother had vowed to perform Hajj but she died before performing it. May I perform Hajj on my mother's behalf?' The Prophet (ﷺ) replied, 'Perform Hajj on her behalf. Had there been a debt on your mother, would you have paid it or not? So, pay Allah's debt as He has more right to be paid.'\" It is not attached to this verse, and rulings on hajj for another are left to the scholars.",
+            "bn": "একই বিষয়ে বুখারীর সহীহে একটি বর্ণনা আছে (১৮৫২): \"ইবন আব্বাস (রাঃ) থেকে বর্ণিত: জুহাইনা গোত্রের এক মহিলা নবী ﷺ-এর কাছে এসে বললেন, 'আমার মা হজ করার মানত করেছিলেন, কিন্তু হজ করার আগেই মারা গেছেন। আমি কি তাঁর পক্ষ থেকে হজ করব?' তিনি বললেন, 'হ্যাঁ, তাঁর পক্ষ থেকে হজ করো। বলো তো, তোমার মায়ের উপর ঋণ থাকলে তুমি কি তা শোধ করতে? আল্লাহর পাওনা শোধ করো। পাওনা পাওয়ার হক আল্লাহরই বেশি।'\" (আমাদের অনুবাদ) বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়। অন্যের হয়ে হজ করার মাসআলা আলিমদের হাতেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Swift to Answer, Swift to Count",
+          "bn": "সাড়ায় দ্রুত, হিসাবেও দ্রুত"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu sari'u l-hisab. Even at-Tabari, who gives the share to one group, gives the reckoning to both: Allah encompasses the work of the two parties, counts it with the swiftest count and will repay each for what it did. He is called swift because He counts without folded fingers or deliberation, which weak creatures need. Nothing on earth or in heaven is hidden from Him. Al-Baghawi says nearly the same. More on the swiftness is at 14:51 and 40:17.",
+            "bn": "ওয়াল্লাহু সারীউল হিসাব। তাবারী অংশটা দিয়েছেন এক দলকে, কিন্তু হিসাবের বেলায় তিনিও দুই দলকেই রাখেন। আল্লাহ দুই দলের আমলই ঘিরে আছেন, দ্রুততম হিসাবে তা গুনে রাখেন, তারপর প্রত্যেককে তার কাজের প্রতিদান দেবেন। তাঁকে দ্রুত বলা হয়েছে কেন? কারণ তাঁর গোনায় আঙুলের কর ভাঁজ করা নেই, ভাবনাচিন্তা নেই, দুর্বল সৃষ্টির যা লাগে। আসমানে বা জমিনে কিছুই তাঁর কাছে গোপন নয়। বাগাভীর কথাও প্রায় একই। এ দ্রুততার আরও ব্যাখ্যা আছে ১৪:৫১ ও ৪০:১৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ar-Razi lists one meaning that suits this place especially. Swift in account can mean swift to accept His servants' prayers and answer them. At one moment people ask Him for different things, of this world and the next, and He gives each what was sought without confusing any of it. Two verses full of people asking have just gone by. Heard this way, and this is our own remark, the closing words tell every asker in that crowd that no voice was lost among the others.",
+            "bn": "রাযী কয়েকটি অর্থ গোনেন, তার একটি এ জায়গায় বিশেষভাবে মানায়। দ্রুত হিসাব নেওয়ার মানে হতে পারে বান্দাদের দোয়া দ্রুত কবুল করা, দ্রুত সাড়া দেওয়া। একই মুহূর্তে মানুষ তাঁর কাছে নানা জিনিস চায়, দুনিয়ার আর আখিরাতের। তিনি প্রত্যেককে তার চাওয়া জিনিস দেন, কোনোটা কোনোটার সঙ্গে গুলিয়ে যায় না। এইমাত্র দুটি আয়াত গেল, মানুষের চাওয়ায় ভরা। এভাবে শুনলে শেষ কথাটা ভিড়ের প্রত্যেক প্রার্থীকে বলে দেয়, কারও গলা অন্যের গলার নিচে হারিয়ে যায়নি। এ মন্তব্য আমাদের নিজেদের।"
+          },
+          {
+            "en": "Others hear how near the Day is. Az-Zamakhshari says Allah will soon bring the Hour and call His servants to account, so hasten to remember Him often and to seek the Hereafter. Al-Baydawi says much the same: hasten to obedience and earn good deeds. Al-Baghawi relays that what is certain to be is near, and cites 42:17, perhaps the Hour is near. Al-Qurtubi also reports a reading in which the words warn of the Day of Resurrection.",
+            "bn": "কেউ কেউ শোনেন দিনটা কত কাছে। যামাখশারী বলেন, আল্লাহ শিগগিরই কিয়ামত কায়েম করবেন, বান্দাদের হিসাব নেবেন। তাই বেশি বেশি জিকির আর আখিরাত চাওয়ার দিকে ছুটে এসো। বায়যাবীর কথাও প্রায় তাই: আনুগত্যের দিকে ছোটো, নেকি কামাই করো। বাগাভী এ কথা আনেন যে, যা ঘটবেই তা কাছেই, আর প্রমাণ দেন ৪২:১৭ থেকে: হয়তো কিয়ামত কাছেই। কুরতুবীও একটি মত আনেন, যেখানে কথাটির উদ্দেশ্য কিয়ামতের দিন সম্পর্কে সতর্ক করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Account Made Lighter",
+          "bn": "যে হিসাব হালকা হয়ে আসে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi calls all the readings possible, then turns to what a person can do. Let the servant lighten his own reckoning with righteous deeds, for the reckoning in the Hereafter is light only for someone who reckoned with himself in this world. He also explains what the reckoning is: Allah makes His servants know the measure of recompense for their deeds and reminds them of what they have forgotten, and he cites 58:6, where Allah has kept count of it while they forgot it.",
+            "bn": "কুরতুবী বলেন, সব ব্যাখ্যাই হতে পারে। তারপর তিনি আসেন মানুষের করণীয়তে। বান্দা যেন নেক আমল দিয়ে নিজের হিসাব হালকা করে নেয়, কারণ আখিরাতের হিসাব হালকা হবে কেবল তার, যে দুনিয়াতে নিজের হিসাব নিজে নিয়েছে। হিসাব জিনিসটা কী, তাও তিনি বুঝিয়ে দেন: আল্লাহ বান্দাদের জানিয়ে দেবেন কোন আমলের প্রতিদান কতটুকু, আর মনে করিয়ে দেবেন যা তারা ভুলে গেছে। তিনি আনেন ৫৮:৬, যেখানে আল্লাহ সব গুনে রেখেছেন, অথচ তারা ভুলে গেছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, treating this verse together with 2:201, also asks everyone to assess his deeds, and above all the intention behind them. So after any act of worship, pause and ask. What was I hoping for while I did it? What did I ask for, and was the Hereafter in it? What do I need to repair before I forget it? Nobody else has to hear the answers.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতকে ২:২০১ আয়াতের সঙ্গে মিলিয়ে আলোচনা করে। সেখানেও কথাটা এই: প্রত্যেকে যেন নিজের আমল যাচাই করে, সবচেয়ে বেশি তার পেছনের নিয়ত। যেকোনো ইবাদতের পর তাই একটু থামুন, নিজেকে জিজ্ঞেস করুন। কাজটা করার সময় কিসের আশায় ছিলাম? কী চাইলাম, তার মধ্যে আখিরাত ছিল তো? কোন জিনিসটা ভুলে যাওয়ার আগেই শুধরে নেওয়া দরকার? উত্তরগুলো অন্য কারও শোনার দরকার নেই।"
+          },
+          {
+            "en": "There is comfort here too for anyone who fears the effort was too mixed to count: the labourer who earned his way to hajj, the daughter pushing her mother's wheelchair, the man who remembered the Hereafter only on the last evening. Ibn 'Abbas (RA) did not send the worried labourer away. He placed him inside the verse. What was done for Allah is known to Him, what was asked of Him was heard, and He forgets nothing.",
+            "bn": "কারও মনে ভয় থাকতে পারে, তার আমলে এত কিছু মিশে ছিল যে তা হয়তো গোনাই হবে না। হয়তো কেউ মজুর খেটে হজে পৌঁছেছে। হয়তো কোনো মেয়ে সারাক্ষণ মায়ের হুইলচেয়ার ঠেলেছে। হয়তো কারও আখিরাতের কথা মনে পড়েছে একেবারে শেষ সন্ধ্যায়। তাদের জন্য এখানে সান্ত্বনাও আছে। দুশ্চিন্তায় পড়া সেই মজুরকে ইবন আব্বাস (রাঃ) ফিরিয়ে দেননি, আয়াতের ভেতরেই জায়গা করে দিয়েছেন। আল্লাহর জন্য যা করা হয়েছে তিনি তা জানেন, তাঁর কাছে যা চাওয়া হয়েছে তিনি তা শুনেছেন। আর তিনি কিছুই ভোলেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "2:203": {
     "sections": [
       {
