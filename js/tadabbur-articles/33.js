@@ -5271,6 +5271,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:43": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Commands, Then an Answer",
+          "bn": "দুটি আদেশ, তারপর সাড়া"
+        },
+        "p": [
+          {
+            "en": "Huwa lladhi yusalli 'alaykum wa-mala'ikatuh: He it is who sends salah upon you, and His angels do too. The word here is not the ritual prayer. Two commands have just been given, in 33:41 and 33:42: remember Allah much, and glorify Him morning and evening. This verse commands nothing. At-Tabari reads it as what follows from those two: when you do that, the Lord you are remembering has mercy on you and praises you, and His angels pray for you.",
+            "bn": "হুয়াল্লাযী ইউসাল্লী আলাইকুম ওয়া মালাইকাতুহ: তিনিই তোমাদের উপর সালাত পাঠান, তাঁর ফেরেশতারাও। এখানে সালাত মানে নামায নয়। এর ঠিক আগে দুটি আদেশ গেছে, ৩৩:৪১ ও ৩৩:৪২ আয়াতে: আল্লাহকে অনেক স্মরণ করো, আর সকাল-সন্ধ্যা তাঁর তাসবীহ পড়ো। এ আয়াতে কোনো আদেশ নেই। তাবারী একে পড়েন আগের দুটিরই ফল হিসেবে। তোমরা যখন তা করো, তখন যে রবকে স্মরণ করছ তিনিই তোমাদের রহম করেন, তোমাদের প্রশংসা করেন, আর তাঁর ফেরেশতারা তোমাদের জন্য দোয়া করেন।"
+          },
+          {
+            "en": "Ibn Kathir hears encouragement in it, a stirring of the heart towards remembrance: He remembers you, so remember Him. He sets 2:152 beside it, along with a divine saying about a person who remembers Allah alone or in company, whose wording is given in the reflection on 2:152. Ma'arif al-Qur'an speaks of habit. When remembrance has become plentiful and regular, Allah honours the person with His blessings and with the angels' supplication. What counts as much remembrance is told in the reflection on 33:41 and 33:42.",
+            "bn": "ইবন কাসীর এতে শোনেন উৎসাহ, জিকিরের দিকে মনকে জাগিয়ে তোলার ডাক: তিনি তোমাদের স্মরণ করেন, তাই তোমরাও তাঁকে স্মরণ করো। পাশে তিনি রাখেন ২:১৫২। সঙ্গে আনেন এক হাদীসে কুদসী, যেখানে একা বা মজলিসে আল্লাহকে স্মরণ করার কথা আছে; তার ভাষ্য ২:১৫২ আয়াতের আলোচনায় দেওয়া আছে। মাআরিফুল কুরআন বলে অভ্যাসের কথা। জিকির যখন প্রচুর আর নিয়মিত হয়ে ওঠে, আল্লাহ তখন বান্দাকে সম্মানিত করেন তাঁর রহমত দিয়ে, ফেরেশতাদের দোয়া দিয়ে। কতটুকু হলে 'অনেক' জিকির হয়, তা আছে ৩৩:৪১ ও ৩৩:৪২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Comes Down From Him",
+          "bn": "তাঁর কাছ থেকে যা নামে"
+        },
+        "p": [
+          {
+            "en": "What does it mean that Allah sends salah on a believer? At-Tabari answers with two verbs, He has mercy on you and He praises you, and al-Muyassar repeats both. At-Tabari then adds another reading, introduced with it is said: He spreads good mention of you among His servants. Al-Baghawi puts mercy first, then lists that same good mention and, after it, praise, each under it is said. Al-Qurtubi writes that it is Allah's mercy to the servant and His blessing upon him.",
+            "bn": "আল্লাহ একজন মুমিনের উপর সালাত পাঠান, এর মানে কী? তাবারী জবাব দেন দুটি ক্রিয়ায়: তিনি তোমাদের রহম করেন, আর তোমাদের প্রশংসা করেন। মুয়াসসারও এ দুটিই বলে। এরপর তাবারী 'বলা হয়' দিয়ে আরেকটি অর্থ যোগ করেন: তিনি নিজের বান্দাদের মধ্যে তোমাদের সুনাম ছড়িয়ে দেন। বাগাভী প্রথমে রাখেন রহমত। তারপর 'বলা হয়' দিয়ে আনেন সেই সুনাম, আর তার পরে প্রশংসা। কুরতুবী লেখেন, এ হলো বান্দার প্রতি আল্লাহর রহমত আর তার উপর তাঁর বরকত।"
+          },
+          {
+            "en": "Ibn Kathir begins with the praise. Allah's salah is His praise of the servant in the presence of the angels, a saying al-Bukhari relays from Abu al-'Aliyah. Others, he says, explained it as mercy. Then he adds that it may be said the two do not exclude each other, and Allah knows best. In 2:157, too, salawat from their Lord and mercy stand side by side, promised to people who are patient in loss. The same word, when it is sent upon the Prophet ﷺ, is discussed in the reflection on 33:56.",
+            "bn": "ইবন কাসীর শুরু করেন প্রশংসা দিয়ে। আল্লাহর সালাত মানে ফেরেশতাদের সামনে বান্দার প্রশংসা করা; কথাটি আবুল আলিয়ার, বুখারী তা এনেছেন। অন্যরা এর অর্থ করেছেন রহমত। এরপর তিনি যোগ করেন, বলা যেতে পারে দুই কথার মধ্যে কোনো বিরোধ নেই, আর আল্লাহই ভালো জানেন। ২:১৫৭ আয়াতেও রবের পক্ষ থেকে সালাওয়াত আর রহমত পাশাপাশি এসেছে। সেখানে প্রতিশ্রুতিটা তাদের জন্য, যারা হারানোর কষ্টে সবর করে। নবী ﷺ-এর উপর সালাতের বেলায় শব্দটির অর্থ কী, তা আছে ৩৩:৫৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Two further reports are only mentioned here. Al-Baghawi relays from as-Suddi, and al-Qurtubi from an-Nahhas, a story in which the Children of Israel put a question to Musa (AS) about the salah of their Lord. Al-Qurtubi also carries, through Ibn 'Atiyyah, a report in which the Prophet ﷺ is asked about it. The commentaries give neither a grading, so their content is left out and nothing rests on them.",
+            "bn": "আরও দুটি বর্ণনার কথা এখানে শুধু উল্লেখ করা হলো। একটি কাহিনিতে বনী ইসরাঈল মূসা (আঃ)-কে তাদের রবের সালাত নিয়ে প্রশ্ন করেছিল। বাগাভী তা আনেন সুদ্দী থেকে, কুরতুবী আনেন নাহহাস থেকে। কুরতুবী ইবন আতিয়্যার সূত্রে আরেকটি বর্ণনা আনেন, যেখানে নবী ﷺ-কে এ নিয়ে জিজ্ঞেস করা হয়। তাফসীরগুলো কোনোটিরই মান জানায় না। তাই এগুলোর বক্তব্য এখানে বাদ রাখা হলো, এর উপর কোনো কথাও দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Angels Ask For",
+          "bn": "ফেরেশতারা যা চান"
+        },
+        "p": [
+          {
+            "en": "The angels' share is explained with little disagreement. Ibn Kathir says it means supplication for people and asking forgiveness for them, and al-Qurtubi says the same of the believers. Al-Baghawi has only the asking of forgiveness; at-Tabari and al-Muyassar have only the supplication. Ma'arif al-Qur'an notes that one word is used for Allah and for the angels, yet the meaning is not the same. For Him it is the bestowing of blessings. The angels, it says, have no volition of their own, so theirs is a request that He bestow them.",
+            "bn": "ফেরেশতাদের অংশটুকু নিয়ে মতভেদ সামান্য। ইবন কাসীর বলেন, এর মানে মানুষের জন্য দোয়া করা আর তাদের মাগফিরাত চাওয়া। মুমিনদের বেলায় কুরতুবীও তা-ই বলেন। বাগাভী বলেন শুধু মাগফিরাত চাওয়ার কথা, তাবারী ও মুয়াসসার শুধু দোয়ার কথা। মাআরিফুল কুরআন ধরিয়ে দেয়, আল্লাহ আর ফেরেশতা দুইয়ের জন্য একই শব্দ এলেও অর্থ এক নয়। আল্লাহর বেলায় এর মানে রহমত দান করা। ফেরেশতাদের নিজস্ব কোনো ইচ্ছা-ক্ষমতা নেই, তাই তাঁদের বেলায় এর মানে আল্লাহর কাছে সেই রহমত চাওয়া।"
+          },
+          {
+            "en": "What do they say? Ibn Kathir and as-Sa'di both turn to 40:7, 40:8 and 40:9, where those who carry the Throne and those around it pray for the believers. They ask Allah to forgive those who repent and follow His way, to guard them from the Fire, and to admit them to lasting gardens with the righteous among their parents, spouses and children. As-Sa'di calls the Throne-bearers the best of the angels. That prayer has its own reflections, beginning at 40:7.",
+            "bn": "তাঁরা কী বলেন? ইবন কাসীর ও সা'দী দুজনেই যান ৪০:৭, ৪০:৮ ও ৪০:৯ আয়াতে। সেখানে আরশ বহনকারীরা আর আরশের চারপাশের ফেরেশতারা মুমিনদের জন্য দোয়া করেন। যারা তওবা করে আল্লাহর পথে চলে, তাদের তিনি যেন মাফ করেন, আগুন থেকে বাঁচান। আর নেককার মা-বাবা, স্বামী-স্ত্রী ও সন্তানদের সঙ্গে তাদের যেন চিরস্থায়ী বাগানে জায়গা দেন। সা'দীর ভাষায় আরশ বহনকারীরা ফেরেশতাদের মধ্যে সেরা। সেই দোয়া নিয়ে আলাদা আলোচনা আছে, শুরু ৪০:৭ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Words Over the Rows",
+          "bn": "কাতারের বেলায় একই কথা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches to this verse a hadith that explains the angels' salah. A general narration uses its very words of people standing in prayer. An-Nasa'i records it (811) from al-Bara' ibn 'Azib (RA), and gives no grading: \"The Messenger of Allah (ﷺ) used to go between the rows from one side to another, patting our shoulders and chests and saying: 'Do not make your rows ragged or your hearts will be filled with enmity toward one another.' And he used to say: 'Allah and His angels send Salah upon the front rows.'\"",
+            "bn": "ফেরেশতাদের সালাত কী, তা বোঝাতে এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। তবে সাধারণ একটি বর্ণনায় নামাযে দাঁড়ানো মানুষদের জন্য ঠিক এই শব্দগুলোই এসেছে। নাসাঈ (৮১১) তা এনেছেন বারা ইবন আযিব (রাঃ) থেকে, কোনো মান জানাননি: \"রাসূলুল্লাহ ﷺ কাতারের এক পাশ থেকে আরেক পাশ পর্যন্ত ভেতর দিয়ে হেঁটে যেতেন, আমাদের কাঁধে ও বুকে হাত বুলিয়ে দিতেন আর বলতেন: 'তোমরা আগে-পিছে হয়ো না, তাহলে তোমাদের অন্তরও আলাদা হয়ে যাবে।' তিনি আরও বলতেন: 'নিশ্চয়ই আল্লাহ ও তাঁর ফেরেশতারা সামনের কাতারগুলোর উপর সালাত পাঠান।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The link between this narration and the verse is ours. It lets a hidden thing touch an ordinary place: shoulders in line, a hand straightening them, and a blessing named over people who can see only the back in front of them. It is not a verdict on whoever stands further back. Another general narration, in al-Bukhari (445), tells of the angels praying for a person who remains where he has prayed; its wording is in the reflection on 71:28.",
+            "bn": "এ বর্ণনার সঙ্গে আয়াতের যোগটা আমাদের করা। এতে চোখের আড়ালের একটা বিষয় খুব চেনা জায়গায় নেমে আসে। কাঁধে কাঁধ মেলানো মানুষ, একটি হাত এসে তাদের সোজা করে দিচ্ছে। তারা দেখছে শুধু সামনের জনের পিঠ, অথচ তাদের উপর রহমতের কথা বলা হচ্ছে। যে পেছনে দাঁড়ায়, তার বিরুদ্ধে এটা কোনো রায় নয়। বুখারীর (৪৪৫) আরেকটি সাধারণ বর্ণনায় আছে, নামাযের জায়গায় যে থেকে যান তাঁর জন্য ফেরেশতারা দোয়া করেন। তার ভাষ্য আছে ৭১:২৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is There a Share for Us?",
+          "bn": "আমাদেরও কি ভাগ আছে?"
+        },
+        "p": [
+          {
+            "en": "Some reports tie this verse to 33:56, where Allah and His angels send salah upon the Prophet ﷺ. Al-Baghawi relays from Anas (RA) that when those words came down, Abu Bakr (RA) said to him that Allah had never singled him out with an honour without giving them a share in it, and then Allah sent down this verse. In al-Wahidi's book on the occasions of revelation, nearly the same account comes from Mujahid.",
+            "bn": "কয়েকটি বর্ণনা এ আয়াতকে জুড়ে দেয় ৩৩:৫৬ আয়াতের সঙ্গে, যেখানে আল্লাহ ও তাঁর ফেরেশতারা নবী ﷺ-এর উপর সালাত পাঠান। বাগাভী আনাস (রাঃ) থেকে আনেন, কথাগুলো নাযিল হলে আবু বকর (রাঃ) নবী ﷺ-কে বলেন, আল্লাহ যখনই আপনাকে বিশেষ কোনো সম্মান দিয়েছেন, আমাদেরও তাতে শরিক করেছেন। তখন আল্লাহ এ আয়াত নাযিল করেন। নাযিলের উপলক্ষ নিয়ে ওয়াহিদীর কিতাবে প্রায় একই বিবরণ এসেছে মুজাহিদ থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi has it from Ibn 'Abbas (RA) with other speakers. The Emigrants and the Helpers said: this is for you alone, Messenger of Allah, and there is nothing in it for us. Then Allah sent this verse down. As these books print them, the reports come without a chain or a grading, so they are passed on here as reports and not as a settled occasion. They agree on this much: people who loved the Prophet ﷺ heard of his honour, thought of their own portion, and were answered with this verse.",
+            "bn": "কুরতুবী ঘটনাটি আনেন ইবন আব্বাস (রাঃ) থেকে, তবে সেখানে কথাটা বলেন অন্যরা। মুহাজির ও আনসাররা বললেন: ইয়া রাসূলাল্লাহ, এ তো শুধু আপনার জন্য, এতে আমাদের কিছু নেই। তখন আল্লাহ এ আয়াত নাযিল করেন। এসব কিতাবে বর্ণনাগুলো যেভাবে ছাপা আছে, তাতে সনদও নেই, মানও নেই। তাই এখানে এগুলো শুধু বর্ণনা হিসেবেই জানানো হলো, নিশ্চিত উপলক্ষ হিসেবে নয়। এক জায়গায় সবগুলোর মিল: নবী ﷺ-কে যাঁরা ভালোবাসতেন, তাঁরা তাঁর সম্মানের কথা শুনে নিজেদের অংশের কথা ভেবেছিলেন, আর জবাবে পেয়েছিলেন এই আয়াত।"
+          },
+          {
+            "en": "Al-Qurtubi then speaks for himself. This, he says, is a favour from Allah to this community, one of the greatest of favours, and a proof of its merit; he cites 3:110. Merit of this kind is a gift, and a gift leaves no room for looking down on anyone. The wording of the two verses keeps a difference as well. In 33:56 the believers are told to send salah upon the Prophet ﷺ themselves. Here they are told only what they are being given.",
+            "bn": "এরপর কুরতুবী নিজের কথা বলেন। তাঁর মতে এটি এ উম্মতের উপর আল্লাহর নিয়ামত, সবচেয়ে বড় নিয়ামতগুলোর একটি, আর এ উম্মতের মর্যাদার প্রমাণ। দলিল হিসেবে তিনি আনেন ৩:১১০। এমন মর্যাদা আসলে দান। আর দান পেয়ে কাউকে ছোট করে দেখার সুযোগ থাকে না। দুই আয়াতের ভাষায় একটা পার্থক্যও আছে। ৩৩:৫৬ আয়াতে মুমিনদের বলা হয়েছে, তোমরাও নবী ﷺ-এর উপর সালাত পাঠাও। এখানে শুধু জানানো হয়েছে, তারা কী পাচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Darkness, Whose Hand",
+          "bn": "কোন অন্ধকার, কার হাতে মুক্তি"
+        },
+        "p": [
+          {
+            "en": "Li-yukhrijakum mina z-zulumati ila n-nur: to bring you out of the darknesses into the light. At-Tabari glosses this as from misguidance to guidance and from disbelief to faith, and brings Qatada and Ibn Zayd for the first pair. Al-Baghawi says from disbelief to faith. Ibn Kathir names ignorance and misguidance as the darkness, guidance and certainty as the light. As-Sa'di puts sins beside ignorance, and answers them with faith, Allah's enabling help, knowledge and deeds.",
+            "bn": "লিইউখরিজাকুম মিনায যুলুমাতি ইলান নূর: যাতে তিনি তোমাদের অন্ধকার থেকে আলোতে বের করে আনেন। তাবারীর ব্যাখ্যায় এর মানে ভ্রষ্টতা থেকে হিদায়াতে, কুফর থেকে ঈমানে। প্রথম জোড়াটির পক্ষে তিনি আনেন কাতাদা ও ইবন যায়দকে। বাগাভী বলেন কুফর থেকে ঈমানে। ইবন কাসীর এক পাশে রাখেন অজ্ঞতা আর ভ্রষ্টতা, অন্য পাশে হিদায়াত আর ইয়াকীন। সা'দী অজ্ঞতার পাশে গুনাহকেও রাখেন। তার বিপরীতে রাখেন ঈমান, তাওফীক, ইলম আর আমল।"
+          },
+          {
+            "en": "How does it happen? At-Tabari puts it in order: Allah's angels pray for you, and then Allah brings you out. Ibn Kathir names three causes together: His mercy on you, His praise of you, and His angels' supplication for you. The angels ask, and the bringing out remains His act. Two neighbours of this phrase have their own reflections. In 57:9 the clear verses sent down to His servant come just before it, and 2:257 sets beside it those who lead people the other way, out of light into darkness.",
+            "bn": "ঘটে কীভাবে? তাবারী পরপর সাজিয়ে দেন: আল্লাহর ফেরেশতারা তোমাদের জন্য দোয়া করেন, তারপর আল্লাহ তোমাদের বের করে আনেন। ইবন কাসীর তিনটি কারণ একসঙ্গে বলেন: তোমাদের প্রতি তাঁর রহমত, তোমাদের প্রশংসা আর তোমাদের জন্য তাঁর ফেরেশতাদের দোয়া। ফেরেশতারা চান, কিন্তু বের করে আনার কাজটা আল্লাহরই। কাছাকাছি কথা আছে আরও দুই আয়াতে, দুটিরই আলাদা আলোচনা আছে। ৫৭:৯ আয়াতে এর ঠিক আগে আসে বান্দার উপর নাযিল করা স্পষ্ট আয়াতের কথা। আর ২:২৫৭ আয়াত পাশে দেখায় তাদের, যারা মানুষকে উল্টো দিকে নেয়, আলো থেকে অন্ধকারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For People Already Guided",
+          "bn": "যারা আগেই পথ পেয়েছে"
+        },
+        "p": [
+          {
+            "en": "A question hides in this promise. The passage opened in 33:41 with O you who have believed, so how are believers brought out of the dark? Al-Qurtubi answers it directly. He too explains the phrase as from misguidance to guidance, then says that its meaning here is being kept firm upon guidance, because at the time they were addressed they were already upon it. On his reading, staying in the light is as much His gift as entering it.",
+            "bn": "এ প্রতিশ্রুতির ভেতরে একটা প্রশ্ন আছে। ৩৩:৪১ আয়াতে কথা শুরু হয়েছিল 'হে মুমিনগণ' বলে। তাহলে মুমিনদের আবার অন্ধকার থেকে বের করা হয় কীভাবে? কুরতুবী সোজাসুজি এর জবাব দেন। তিনিও কথাটির ব্যাখ্যা করেন ভ্রষ্টতা থেকে হিদায়াতে। তারপর বলেন, এখানে এর অর্থ হিদায়াতের উপর অটল রাখা, কারণ যখন তাদের সম্বোধন করা হয়েছে তখন তারা হিদায়াতের উপরেই ছিল। তাঁর ব্যাখ্যা মানলে আলোতে ঢোকা যেমন আল্লাহর দান, আলোতে টিকে থাকাও তেমনি তাঁরই দান।"
+          },
+          {
+            "en": "Al-Baghawi looks backwards instead. He paraphrases in the past tense: by His mercy, His guidance and the angels' prayer for you, He brought you out of the darkness of disbelief into the light. As-Sa'di's list leaves room for the present, since sins and ignorance are things a believer may still be walking out of. The commentators do not set these against each other. Put side by side, which is our own arrangement, they cover a whole life: what He brought me out of, what He is bringing me out of, and where He keeps me.",
+            "bn": "বাগাভী তাকান পেছনের দিকে। তিনি কথাটা বলেন অতীতকালে: নিজের রহমতে, হিদায়াতে আর তোমাদের জন্য ফেরেশতাদের দোয়ায় তিনি তোমাদের কুফরের অন্ধকার থেকে আলোতে বের করে এনেছেন। সা'দীর তালিকায় বর্তমানেরও জায়গা আছে। গুনাহ আর অজ্ঞতা এমন জিনিস, যা থেকে একজন মুমিন এখনো বেরিয়ে আসার পথে থাকতে পারেন। তাফসীরকারেরা এসব কথাকে মুখোমুখি দাঁড় করাননি। পাশাপাশি সাজানোটা আমাদের, আর তাতে গোটা জীবন ধরা পড়ে: যা থেকে তিনি আমাকে বের করেছেন, যা থেকে বের করছেন, আর যেখানে তিনি আমাকে ধরে রাখছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Merciful Here and Hereafter",
+          "bn": "দুই জীবনেই তাঁর দয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-kana bi-l-mu'minina rahima: and He is ever merciful to the believers. At-Tabari explains that He is too merciful to punish those who believe in Him and His Messenger while they obey Him and follow His command. Ibn Kathir sees mercy in both lives. In this life He guided them to a truth others did not know and showed them the road. In the next He makes them safe from the greatest terror and has His angels meet them with good news, all out of His love and tenderness for them.",
+            "bn": "ওয়া কানা বিল মুমিনীনা রাহীমা: আর মুমিনদের প্রতি তিনি পরম দয়ালু। তাবারীর ব্যাখ্যায়, যারা আল্লাহ ও তাঁর রাসূলে ঈমান রাখে, তাঁর কথা মানে আর তাঁর আদেশ মেনে চলে, তাদের শাস্তি না দেওয়াই এ দয়া। ইবন কাসীর দয়া দেখেন দুই জীবনেই। এ জীবনে তিনি তাদের এমন সত্যের দিশা দিয়েছেন যা অন্যরা জানত না, পথও চিনিয়ে দিয়েছেন। পরের জীবনে তিনি তাদের মহা আতঙ্ক থেকে নিরাপদ রাখবেন, তাঁর ফেরেশতারা সুসংবাদ নিয়ে তাদের স্বাগত জানাবেন। এ সবই তাদের প্রতি তাঁর ভালোবাসা আর মমতার কারণে।"
+          },
+          {
+            "en": "To show that love he turns to mothers. One report, which he takes from Ahmad through Anas (RA), is about a mother who feared for her small child on the road; he says none of the Six Books has it, so it is only mentioned here. The other is in al-Bukhari (5999), from 'Umar (RA), about a captive woman nursing a child, and it says that Allah's mercy to His servants is greater than hers. The reflection on 20:38 gives it in full. Neither speaks about this verse by name.",
+            "bn": "সেই ভালোবাসা বোঝাতে তিনি মায়েদের কথা আনেন। একটি বর্ণনা তিনি নেন আহমাদ থেকে, আনাস (রাঃ)-এর সূত্রে। এক মা রাস্তায় তাঁর ছোট সন্তানকে নিয়ে ভয় পেয়েছিলেন, ঘটনাটি তাঁকে নিয়ে। ইবন কাসীর বলেন, ছয়টি কিতাবের কোনোটিতে এটি নেই, তাই এখানে শুধু উল্লেখ করা হলো। অন্যটি বুখারীতে (৫৯৯৯), উমর (রাঃ) থেকে। যুদ্ধবন্দী এক নারী শিশুকে দুধ খাওয়াচ্ছিলেন। হাদীসটি জানায়, বান্দাদের প্রতি আল্লাহর দয়া ওই মায়ের দয়ার চেয়েও বেশি। পুরো বর্ণনা আছে ২০:৩৮ আয়াতের আলোচনায়। দুটির কোনোটিই নাম ধরে এ আয়াতের কথা বলে না।"
+          },
+          {
+            "en": "The verse names the believers as the people of this mercy. It does not tell any of us who is still in the dark, and it licenses nobody to pass that sentence on a neighbour, a relative or a stranger, of our faith or of another. Bringing out is His work. As for how the mercy continues, the next verse, 33:44, speaks of the greeting of peace on the day they meet Him, and it has its own reflection.",
+            "bn": "আয়াতটি এ দয়ার অধিকারী হিসেবে মুমিনদের নাম নিয়েছে। কে এখনো অন্ধকারে আছে, তা আমাদের কাউকে বলে দেয়নি। প্রতিবেশী, আত্মীয় বা অচেনা কারও উপর, সে আমাদের ধর্মের হোক বা অন্য ধর্মের, এমন রায় দেওয়ার অনুমতিও দেয়নি। বের করে আনার কাজ আল্লাহর। এ দয়া সামনে কোথায় গিয়ে পৌঁছায়, তা বলে পরের আয়াত ৩৩:৪৪। সেখানে আছে তাঁর সঙ্গে সাক্ষাতের দিনের সালাম, তার আলাদা আলোচনাও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks for an Unheard Prayer",
+          "bn": "না-শোনা দোয়ার শোকর"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the practical line. This is the greatest favour Allah has bestowed on His obedient servants, he writes, and it calls for two things from them: thanks for it, and much remembrance of the Lord who was gentle with them and had mercy on them. So the passage circles back to where it began. Remembrance was commanded in 33:41; here it becomes the natural reply of someone who has found out what was being done for them.",
+            "bn": "করণীয়টা বলে দেন সা'দী। তিনি লেখেন, আল্লাহর অনুগত বান্দাদের উপর এটিই তাঁর সবচেয়ে বড় নিয়ামত। এ নিয়ামত তাদের কাছে দুটি জিনিস চায়: এর জন্য শোকর, আর যিনি তাদের প্রতি কোমল হয়েছেন, রহম করেছেন, তাঁর অনেক জিকির। কথা তাই ঘুরে আসে শুরুর জায়গায়। ৩৩:৪১ আয়াতে জিকির ছিল আদেশ। এখানে এসে তা হয়ে যায় মনের সহজ সাড়া, যখন মানুষ জানতে পারে তার জন্য কী করা হচ্ছিল।"
+          },
+          {
+            "en": "Two small practices can carry this into a day. At the end of the morning remembrance, pause for one breath and name a darkness you no longer live in, a habit, a doubt or a grudge, and thank Him for that one by name. Then do for someone else what the angels do: ask Allah, without telling the person, to forgive them and give them light. The verse describes a prayer the believer does not hear. We can add a quiet one of our own.",
+            "bn": "ছোট দুটি অভ্যাসে এ আয়াত দিনের ভেতরে আসতে পারে। সকালের জিকির শেষে এক মুহূর্ত থামুন। এমন একটা অন্ধকারের নাম নিন, যার মধ্যে আপনি আর নেই: কোনো বদভ্যাস, কোনো সন্দেহ, কারও প্রতি জমে থাকা রাগ। ঠিক সেটার জন্য আল্লাহর শোকর করুন। তারপর ফেরেশতারা যা করেন, অন্য কারও জন্য তা-ই করুন। তাকে না জানিয়ে আল্লাহর কাছে চান, তিনি যেন তাকে মাফ করেন আর আলো দেন। আয়াতটি এমন দোয়ার কথা বলে, যা মুমিনের কানে পৌঁছায় না। আমরাও তার সঙ্গে নিজেদের একটা নীরব দোয়া যোগ করতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "33:44": {
     "sections": [
       {

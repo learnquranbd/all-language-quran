@@ -77881,6 +77881,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When a feared day ends safely, name it as Allah's favour and thank Him before moving on, and follow what pleases Him whether or not the gain comes.",
     "lessonBn": "ভয়ের দিনটা নিরাপদে কেটে গেলে তাকে আল্লাহর নিয়ামত বলে চিনুন, সামনে এগোনোর আগে তাঁর শুকরিয়া আদায় করুন। আর লাভ আসুক বা না আসুক, তিনি যাতে খুশি তার পেছনেই চলুন।"
+  },
+  "33:43": {
+    "reflectionEn": "I remember Allah for a few minutes in the morning and it feels like a small, one-sided thing: my voice, my tired mind, a room with nobody in it. This verse turns the picture around. While I am remembering Him, He is sending His mercy and His praise, and His angels are asking Him to forgive me. None of it makes a sound I can hear. What I can look for is its result: a little more light than before, a wrong I no longer want, a truth I used to miss. He says why He does it, to bring people out of the dark, and then He says what He has always been to the believers. Merciful. So who reached for whom first?",
+    "reflectionBn": "সকালে কয়েক মিনিট আল্লাহকে স্মরণ করি। মনে হয় কাজটা ছোট আর একতরফা: আমার গলার আওয়াজ, ক্লান্ত মন, আর একটা ফাঁকা ঘর। এ আয়াত ছবিটা উল্টে দেয়। আমি যখন তাঁকে স্মরণ করছি, তিনি তখন পাঠাচ্ছেন তাঁর রহমত আর প্রশংসা। তাঁর ফেরেশতারা তাঁর কাছে আমার মাগফিরাত চাইছেন। এর কোনো শব্দ আমার কানে আসে না। তবে ফলটা আমি খুঁজে দেখতে পারি: আগের চেয়ে একটু বেশি আলো, এমন কোনো গুনাহ যা আর টানে না, এমন কোনো সত্য যা আগে চোখে পড়ত না। কেন তিনি এমন করেন, তা তিনি নিজেই বলেছেন: মানুষকে অন্ধকার থেকে বের করে আনতে। তারপর বলেছেন, মুমিনদের প্রতি তিনি বরাবরই দয়ালু। তাহলে কে কার দিকে আগে এগিয়ে এসেছিল?",
+    "pointsEn": [
+      "If I believed angels were asking forgiveness for me this morning, what would I stop doing before noon?",
+      "Which darkness has Allah already brought me out of, and when did I last thank Him for it?",
+      "What do I still keep in the dark because I am not ready to leave it?",
+      "When remembrance feels dry, do I give it up, or do I trust that more is happening than I can feel?",
+      "Who around me is struggling to find light, and have I asked Allah for them without judging them?"
+    ],
+    "pointsBn": [
+      "আজ সকালে ফেরেশতারা আমার মাগফিরাত চাইছেন, এ কথা সত্যিই বিশ্বাস করলে দুপুরের আগে আমি কোন কাজটা ছেড়ে দিতাম?",
+      "কোন অন্ধকার থেকে আল্লাহ আমাকে এরই মধ্যে বের করে এনেছেন? শেষ কবে তার জন্য শোকর করেছি?",
+      "কোন জিনিসটা আমি এখনো অন্ধকারে লুকিয়ে রাখি, কারণ সেটা ছাড়তে আমি তৈরি নই?",
+      "জিকিরে যখন মন বসে না, আমি কি ছেড়ে দিই, নাকি ভরসা রাখি যে আমার অনুভবের বাইরেও কিছু ঘটছে?",
+      "আমার আশপাশে কে আলোর খোঁজে কষ্ট পাচ্ছে? তাকে বিচার না করে আমি কি আল্লাহর কাছে তার জন্য চেয়েছি?"
+    ],
+    "lessonEn": "Keep remembering Allah even when you feel nothing, because His mercy and the angels' prayers are already at work, bringing you further into the light.",
+    "lessonBn": "কিছু অনুভব না করলেও আল্লাহর জিকির ধরে রাখুন। তাঁর রহমত আর ফেরেশতাদের দোয়া আপনাকে আরও আলোর দিকে নিয়ে চলেছে।"
   }
 };
 
