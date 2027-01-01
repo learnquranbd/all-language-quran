@@ -1207,6 +1207,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Smaller Word Takes Over",
+          "bn": "এবার ছোট সংখ্যার শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa qalilun mina l-akhirin: and a few from the later. The sentence began in the verse before, with a company from the first (56:13), and it is completed here. It is still about the forerunners, whom the surah has called the ones brought near (56:10 and 56:11). The two halves are built alike, each ending in min and a plural: from the first, from the later. What changes is the opening word. The first half says thulla, a company. This half says qalil, few.",
+            "bn": "ওয়া কালীলুম মিনাল আখিরীন: আর পরবর্তীদের মধ্য থেকে অল্প কজন। বাক্যটি শুরু হয়েছিল আগের আয়াতে, পূর্ববর্তীদের একটি দলের কথা দিয়ে (৫৬:১৩)। এখানে এসে তা পূর্ণ হলো। কথা এখনো চলছে অগ্রবর্তীদের নিয়েই, সূরা যাদের নাম দিয়েছে নৈকট্যপ্রাপ্ত (৫৬:১০ ও ৫৬:১১)। দুই অংশের গড়ন একই রকম: পূর্ববর্তীদের মধ্য থেকে, পরবর্তীদের মধ্য থেকে। বদলে গেছে শুধু শুরুর শব্দ। আগের অংশে ছিল সুল্লা, একটি দল। এ অংশে আছে কালীল, অল্প।"
+          },
+          {
+            "en": "Al-Qurtubi ends his note on this verse with the origin of the word that few answers. He gives it from az-Zajjaj: thulla comes from thalaltu sh-shay', I cut the thing, so a thulla carries the sense of a firqa, a group set apart. If that is so, much of the sense of size comes from the contrast: beside few, the other portion is heard as the larger one. How the commentators describe that larger company is told at 56:13. This article stays with the few.",
+            "bn": "কালীলের বিপরীতে যে শব্দটি দাঁড়িয়ে আছে, কুরতুবী এ আয়াতের আলোচনা শেষ করেন তার উৎস জানিয়ে। যাজ্জাজের বরাতে তিনি বলেন, সুল্লা এসেছে কোনো জিনিস কেটে আলাদা করার অর্থ থেকে। তাই সুল্লা মানে দাঁড়ায় ফিরকা, আলাদা করা একটি দল। তা-ই যদি হয়, তবে আকারের ধারণাটা অনেকখানি আসে তুলনা থেকে। পাশে অল্প কথাটি আছে বলেই অন্য অংশটিকে বড় শোনায়। সেই বড় দলের বর্ণনা তাফসীরকারেরা কীভাবে দিয়েছেন, তা আছে ৫৬:১৩ আয়াতের আলোচনায়। এ লেখা থাকবে অল্প কজনকে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called Later for Coming Last",
+          "bn": "শেষে এসেছে, তাই পরবর্তী"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's comment on the verse is a single line. The few are from the umma of Muhammad ﷺ; they are the later, he says, and they were called the later because they are the last of the nations. Al-Baghawi makes the same identification in a short phrase: He means, from this umma. On this reading the name speaks of a place in time. It tells when these people came, and it carries no reproach for having come when they did.",
+            "bn": "এ আয়াতে তাবারীর মন্তব্য মাত্র এক লাইনের। অল্প কজন হবে মুহাম্মাদ ﷺ-এর উম্মত থেকে। তারাই পরবর্তী, আর তাদের পরবর্তী বলা হয়েছে কারণ তারা জাতিগুলোর মধ্যে সবার শেষে এসেছে। বাগাভীও ছোট্ট একটি কথায় একই পরিচয় দেন: অর্থাৎ এই উম্মতের মধ্য থেকে। এ পাঠে নামটি সময়ের হিসাবে একটি অবস্থান বোঝায়। মানুষগুলো কখন এসেছে, নামটি তা জানায়। সে সময়ে আসার জন্য কোনো তিরস্কার এতে নেই।"
+          },
+          {
+            "en": "The Prophet ﷺ himself spoke of coming last. A hadith in Sahih al-Bukhari (876) says that the Muslims are the last to come and will be the foremost on the Day of Resurrection; the reflection on 62:9 gives its wording. Ibn Kathir reports that at-Tabari drew support from this saying for his reading. Set beside it, the word later loses any shadow it might have had. To arrive after every other nation is one thing, and to be left behind is another.",
+            "bn": "সবার শেষে আসার কথা নবী ﷺ নিজেই বলেছেন। সহীহ বুখারীর একটি হাদীসে (৮৭৬) আছে, মুসলিমরা এসেছে সবার শেষে, আর কিয়ামতের দিন তারা থাকবে সবার আগে। হাদীসটির পুরো কথা আছে ৬২:৯ আয়াতের আলোচনায়। ইবন কাসীর জানান, তাবারী তাঁর ব্যাখ্যার পক্ষে এ বাণী থেকে সমর্থন নিয়েছেন। হাদীসটি পাশে রাখলে পরবর্তী শব্দটির গায়ে আর কোনো ছায়া থাকে না। সব জাতির পরে আসা এক কথা, পিছিয়ে পড়া আরেক কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Az-Zajjaj Counts the Eyewitnesses",
+          "bn": "যাজ্জাজ গোনেন প্রত্যক্ষদর্শীদের"
+        },
+        "p": [
+          {
+            "en": "Why would the later be few? For the reading in which the first are the earlier nations, al-Baghawi passes on an answer from az-Zajjaj. Those who saw all the prophets with their own eyes, from Adam (AS) onwards, and believed them, are more than those who saw the Prophet ﷺ. His comparison is between eyewitnesses. On one side stand the people who met a prophet and believed him, age after age. On the other stand those who met the last of them.",
+            "bn": "পরবর্তীরা অল্প হবে কেন? যে পাঠে পূর্ববর্তী মানে আগের জাতিগুলো, সে পাঠের জন্য বাগাভী যাজ্জাজের একটি উত্তর তুলে আনেন। আদম (আঃ) থেকে শুরু করে সব নবীকে যারা নিজের চোখে দেখেছে আর তাঁদের সত্য বলে মেনেছে, তাদের সংখ্যা নবী ﷺ-কে যারা দেখেছে তাদের চেয়ে বেশি। তাঁর তুলনাটা প্রত্যক্ষদর্শীদের মধ্যে। এক পাশে যুগের পর যুগ ধরে সেই মানুষেরা, যারা কোনো নবীর দেখা পেয়ে ঈমান এনেছে। অন্য পাশে তারা, যারা দেখা পেয়েছে শেষ নবীর।"
+          },
+          {
+            "en": "Al-Qurtubi's own reason, set out at 56:13, runs close to this one: the earlier prophets were many, so those who were first to believe in them were many. Both explanations work by counting. Neither man says here that the few were weaker in faith or loved less. A long line of prophets, each with his first believers, is set beside one Prophet ﷺ and his. Heard this way, few describes how history was shared out, and it finds no fault with the people it counts.",
+            "bn": "কুরতুবী নিজে যে কারণ দেখান, তা আছে ৫৬:১৩ আয়াতের আলোচনায়, আর তা যাজ্জাজের কথার কাছাকাছি। আগের নবীরা ছিলেন অনেক, তাই তাঁদের উপর প্রথমে ঈমান আনা মানুষও অনেক। দুটি ব্যাখ্যাই চলে সংখ্যার হিসাবে। অল্প কজনের ঈমান দুর্বল ছিল বা তাদের প্রতি ভালোবাসা কম ছিল, এমন কথা দুজনের কেউ এখানে বলেন না। নবীদের দীর্ঘ এক সারি, প্রত্যেকের সঙ্গে তাঁর প্রথম ঈমানদারেরা। তার পাশে একজন নবী ﷺ আর তাঁর সঙ্গীরা। এভাবে শুনলে অল্প কথাটি জানায় ইতিহাসে কার ভাগে কত মানুষ পড়েছে। যাদের গোনা হচ্ছে, তাদের কোনো দোষ সে ধরে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hastening Until They Catch Up",
+          "bn": "ছুটতে ছুটতে নাগাল পাওয়া"
+        },
+        "p": [
+          {
+            "en": "Others place the few at the far end of this same umma. Ibn Kathir prefers that reading, and al-Muyassar, taking 56:13 to 56:16 together, speaks of a few from the last part of this umma. Al-Qurtubi records it under it is said: a company from the first of this umma, and a few from the later, who hasten in acts of obedience until they reach the rank of the first. The case each side makes is laid out at 56:13. Both readings are reported here, and this article does not choose between them.",
+            "bn": "অন্যরা অল্প কজনকে দেখেন এই উম্মতেরই শেষ দিকে। ইবন কাসীর এ পাঠকেই অগ্রাধিকার দেন, আর মুয়াসসার ৫৬:১৩ থেকে ৫৬:১৬ একসঙ্গে ধরে বলে এই উম্মতের শেষ ভাগের অল্প কজনের কথা। কুরতুবী মতটি আনেন 'বলা হয়' কথাটি দিয়ে: এই উম্মতের প্রথম ভাগ থেকে একটি দল, আর পরবর্তীদের মধ্য থেকে অল্প কজন, যারা আনুগত্যের কাজে ছুটতে থাকে, শেষে প্রথমদের মর্যাদায় পৌঁছে যায়। কোন পক্ষের যুক্তি কী, তা ৫৬:১৩ আয়াতের আলোচনায় আছে। এখানে দুটি পাঠই জানানো হলো, কোনোটিকে বেছে নেওয়া হলো না।"
+          },
+          {
+            "en": "That clause in al-Qurtubi deserves a second look, because it says what the few do. They hasten, and their hastening carries them to a rank that others reached before them. He follows it with the Prophet's ﷺ saying on the excellence of his own generation, which Sahih al-Bukhari (2651) has from 'Imran ibn Husayn (RA); 56:13 gives the wording of a similar report. So the merit of the first stands beside the running of the later. In his note the first is honoured and the second is still possible.",
+            "bn": "কুরতুবীর এই বাক্যটি আরেকবার পড়ার মতো, কারণ অল্প কজন কী করে, তা এখানে বলা আছে। তারা ছুটে চলে, আর সেই ছোটা তাদের এমন মর্যাদায় পৌঁছে দেয়, যেখানে অন্যরা আগেই পৌঁছেছে। এরপরই তিনি আনেন নিজের যুগের শ্রেষ্ঠত্ব নিয়ে নবী ﷺ-এর বাণী। সহীহ বুখারীতে (২৬৫১) তা আছে ইমরান ইবন হুসাইন (রাঃ) থেকে। একই রকম আরেকটি হাদীসের পুরো কথা আছে ৫৬:১৩ আয়াতের আলোচনায়। এভাবে প্রথমদের মর্যাদা আর পরবর্তীদের ছুটে চলা পাশাপাশি দাঁড়ায়। তাঁর আলোচনায় প্রথমটির সম্মান অটুট, দ্বিতীয়টির সুযোগও খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On the Whole, Says as-Sa'di",
+          "bn": "সা'দীর মাপা কথা: সামগ্রিকভাবে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a conclusion from the verse and words it with care. This points, he says, to the merit of the early part of this umma, fi l-jumla, on the whole, over its later part, because the ones brought near among the first are more than those among the later. Then he says who the ones brought near are: the elite of creation. His argument rests on number. More of the early reached the highest rank, so the early part, taken as a body, is the better.",
+            "bn": "সা'দী আয়াতটি থেকে একটি সিদ্ধান্ত টানেন, আর কথাটা বলেন মেপে। তাঁর মতে এটি এই উম্মতের প্রথম ভাগের শ্রেষ্ঠত্ব বোঝায় পরের ভাগের উপর, তবে ফিল জুমলা, সামগ্রিকভাবে। কারণ নৈকট্যপ্রাপ্তদের মধ্যে পূর্ববর্তীদের সংখ্যা পরবর্তীদের চেয়ে বেশি। এরপর তিনি জানান নৈকট্যপ্রাপ্ত কারা: সৃষ্টির বাছাই করা মানুষেরা। তাঁর যুক্তি দাঁড়িয়ে আছে সংখ্যার উপর। সর্বোচ্চ মর্যাদায় প্রথমদের মধ্য থেকে বেশি মানুষ পৌঁছেছে, তাই গোটা ভাগ হিসেবে প্রথম ভাগটিই উত্তম।"
+          },
+          {
+            "en": "On the whole is a phrase worth keeping. What follows is our own reflection on it. A statement about a generation describes a body of people, and it tells no single later reader that the front is out of reach. The verse is just as measured. It gives two groups and two sizes, names nobody in either, and puts some of the later in the same rank. A reader can honour the first with a full heart and still have work to do.",
+            "bn": "সামগ্রিকভাবে কথাটি মনে রাখার মতো। এ নিয়ে আমাদের নিজেদের একটি ভাবনা বলি। একটি প্রজন্ম নিয়ে বলা কথা পুরো দলটির ছবি আঁকে। পরে আসা কোনো একজন পাঠককে তা বলে দেয় না যে সামনের সারি তার নাগালের বাইরে। আয়াতও ঠিক এমনই মাপা। সেখানে আছে দুটি দল আর তাদের ছোট-বড় আকার, কোনো দলেরই কারও নাম নেই। আর পরবর্তীদের কিছু মানুষকেও রাখা হয়েছে সেই একই মর্যাদায়। প্রথমদের প্রতি মনভরা শ্রদ্ধা রেখেও একজন পাঠকের নিজের কাজ বাকি থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Few in One Rank Only",
+          "bn": "অল্প শুধু একটি স্তরেই"
+        },
+        "p": [
+          {
+            "en": "The word few belongs to one rank. Al-Qurtubi makes the point as soon as he has quoted the verse: of the companions of the right, who are other than the forerunners, the surah says a company from the first and a company from the later (56:39 and 56:40). Near the end of his note he says it again: among the companions of the right, the first and the later are made equal. So this verse does not count the later who are saved. It counts those who reach the front, and 56:40 tells of the wider welcome.",
+            "bn": "অল্প কথাটি কেবল একটি স্তরের জন্য। আয়াতটি উদ্ধৃত করেই কুরতুবী তা ধরিয়ে দেন। ডান দিকের দল অগ্রবর্তীদের থেকে আলাদা, আর তাদের বেলায় সূরা বলে পূর্ববর্তীদের একটি দল আর পরবর্তীদের একটি দল (৫৬:৩৯ ও ৫৬:৪০)। আলোচনার শেষ দিকে তিনি কথাটা আবার বলেন: ডান দিকের দলে পূর্ববর্তী আর পরবর্তীদের সমান রাখা হয়েছে। তাই পরবর্তীদের কতজন নাজাত পাবে, এ আয়াত তা গুনছে না। গুনছে কতজন সামনের সারিতে পৌঁছাবে। বড় পরিসরের সেই অভ্যর্থনার কথা আছে ৫৬:৪০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Here al-Qurtubi also relays from Abu Bakr (RA), without a chain, that both companies of the right are from the umma of Muhammad ﷺ, some in its first part and some in its last. The note likens this to another verse, where some wrong themselves, some keep a middle course and some are foremost in good deeds (35:32). Beside it he gives a report from Ibn 'Abbas (RA) on the same matter, raised to the Prophet ﷺ. It is not confirmed in a hadith collection here, so it is only mentioned.",
+            "bn": "কুরতুবী এখানে আবু বকর (রাঃ)-এর একটি কথাও আনেন, সনদ ছাড়া: ডান দিকের দুটি দলই মুহাম্মাদ ﷺ-এর উম্মত থেকে, কেউ এর প্রথম ভাগে, কেউ শেষ ভাগে। আলোচনায় কথাটিকে মেলানো হয়েছে আরেকটি আয়াতের সঙ্গে, যেখানে কেউ নিজের উপর জুলুম করে, কেউ মাঝামাঝি পথে চলে, আর কেউ ভালো কাজে সবার আগে (৩৫:৩২)। এর পাশে একই বিষয়ে তিনি ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন, যা নবী ﷺ-এর বাণী হিসেবে এসেছে। কোনো হাদীসগ্রন্থে তা এখানে নিশ্চিত করা যায়নি, তাই শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Else the Few Appear",
+          "bn": "কুরআনে আর কোথায় অল্প কজন"
+        },
+        "p": [
+          {
+            "en": "In several places the Qur'an says few of people who are in the right. Few of My servants are grateful (34:13). Those who believe and do good are set apart from partners who wrong each other, and few they are (38:24). Only a few believed with Nuh (AS) (11:40). When Talut's army came to the river, all but a few of them drank from it, and it was those with him who were sure of meeting Allah who said how many small companies have overcome large ones by His leave (2:249).",
+            "bn": "কুরআনের কয়েকটি জায়গায় অল্প কথাটি এসেছে এমন মানুষদের নিয়ে, যারা সঠিক পথে আছে। আমার বান্দাদের মধ্যে কৃতজ্ঞ অল্পই (৩৪:১৩)। যে শরিকেরা একে অন্যের উপর জুলুম করে, তাদের থেকে আলাদা করা হয়েছে ঈমানদার ও নেক আমলকারীদের, আর তারা সংখ্যায় অল্প (৩৮:২৪)। নূহ (আঃ)-এর সঙ্গে ঈমান এনেছিল অল্প কজনই (১১:৪০)। তালুতের বাহিনী নদীর কাছে এলে অল্প কজন ছাড়া সবাই তা থেকে পান করল। এরপর তাঁর সঙ্গীদের মধ্যে যারা আল্লাহর সঙ্গে সাক্ষাতের ব্যাপারে নিশ্চিত ছিল, তারা বলেছিল, কত ছোট দল আল্লাহর হুকুমে কত বড় দলকে হারিয়েছে (২:২৪৯)।"
+          },
+          {
+            "en": "This gathering of verses is ours; the commentaries read here do not make it at 56:14. It also has a limit. The word is not praise in itself, for Pharaoh used it to sneer at the people of Musa (AS) (26:54). What these verses show is that being few need not be a disgrace. They do not show that being few makes anyone right. A small group cannot claim this verse for itself on the strength of its size, since the few here are known to Allah and unnamed to us.",
+            "bn": "আয়াতগুলো একসঙ্গে সাজানো আমাদের নিজেদের কাজ। যে তাফসীরগুলো এখানে পড়া হয়েছে, সেগুলো ৫৬:১৪ আয়াতে এমনটা করে না। এর একটা সীমাও আছে। শব্দটি নিজে কোনো প্রশংসা নয়। মূসা (আঃ)-এর কওমকে তুচ্ছ করতে ফিরআউনও এ শব্দ বলেছিল (২৬:৫৪)। আয়াতগুলো দেখায়, সংখ্যায় অল্প হওয়া লজ্জার কিছু নাও হতে পারে। কিন্তু অল্প হলেই কেউ সঠিক, এ কথা সেগুলো বলে না। ছোট কোনো দল শুধু আকারের জোরে এ আয়াতকে নিজের বলে দাবি করতে পারে না। এই অল্প কজনকে আল্লাহ চেনেন, আমাদের কাছে তাদের নাম বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Will Come, Says at-Tabari",
+          "bn": "তারা আসবে, বলেন তাবারী"
+        },
+        "p": [
+          {
+            "en": "Another verse speaks of people who had yet to arrive. The Messenger ﷺ was sent to the unlettered, and to others of them who have not yet joined them (62:3). The word there is akharin, others, and not the akhirin, later ones, of this verse. Still, at-Tabari's note on 62:3 meets our subject. Of two views, he prefers that which takes in everyone who joins the Companions in Islam, from any people whatever, and he glosses the clause: they have not come yet, and they will come.",
+            "bn": "আরেকটি আয়াতে এমন মানুষদের কথা আছে, যারা তখনো আসেনি। রাসূল ﷺ-কে পাঠানো হয়েছে উম্মীদের মাঝে, আর তাদের মধ্য থেকে অন্যদের মাঝেও, যারা এখনো তাদের সঙ্গে মিলিত হয়নি (৬২:৩)। সেখানে শব্দটি আখারীন, মানে অন্যরা। এ আয়াতের আখিরীন, মানে পরবর্তীরা, আলাদা শব্দ। তবু ৬২:৩ আয়াতে তাবারীর আলোচনা আমাদের বিষয়ের সঙ্গে মিলে যায়। দুটি মতের মধ্যে তিনি সেটিই পছন্দ করেন, যাতে ইসলামে এসে সাহাবীদের সঙ্গে মিলিত হওয়া প্রত্যেকে পড়ে, সে যে জাতিরই হোক। আর কথাটির ব্যাখ্যায় তিনি বলেন: তারা এখনো আসেনি, তবে আসবে।"
+          },
+          {
+            "en": "A general narration, not attached to 56:14, shows one road by which late arrivals may draw near. In Sahih Muslim (2948), Ma'qil ibn Yasar (RA) reports the Prophet ﷺ as saying: \"Worshiping during the period of widespread turmoil is like emigration towards me.\" No one born later could make that journey to him in Madinah. Yet worship kept up while people are shaken and distracted is likened to it. The hadith does not say that such a worshipper is among the few. It does say that lateness has not emptied the road.",
+            "bn": "একটি সাধারণ হাদীস, যা ৫৬:১৪ আয়াতের সঙ্গে সম্পৃক্ত নয়, দেখিয়ে দেয় দেরিতে আসা মানুষ কোন পথে কাছে যেতে পারে। সহীহ মুসলিমে (২৯৪৮) মা'কিল ইবন ইয়াসার (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"চারদিকে ছড়িয়ে পড়া বিশৃঙ্খলার সময়ে ইবাদত করা আমার দিকে হিজরত করার মতো।\" (আমাদের অনুবাদ) পরে যাদের জন্ম, তাদের কারও পক্ষে মদীনায় তাঁর কাছে হিজরত করে যাওয়া সম্ভব ছিল না। অথচ মানুষ যখন দিশাহারা আর অন্যমনস্ক, তখনকার ইবাদতকে সেই হিজরতের সঙ্গেই তুলনা করা হলো। এমন ইবাদতকারী যে অল্প কজনের একজন, হাদীসটি তা বলে না। তবে দেরিতে এলেও পথ যে খোলা আছে, তা জানিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Count Left With Allah",
+          "bn": "গোনার ভার আল্লাহর কাছে"
+        },
+        "p": [
+          {
+            "en": "The verse describes ranks in the Garden, and Allah alone fills them. It licenses nothing for or against any living person, community or nation. No one may use it to announce who is near to Him, to shut anyone out, or to look down on the people of a later age. Nor is it a reason to despair. The commentaries relay that the Companions themselves felt the weight of these words, a report taken up with its limits at 56:13, and the surah goes on to speak of a company from the later (56:40).",
+            "bn": "আয়াতটি জান্নাতের মর্যাদার কথা বলে, আর সেসব আসন পূরণ করেন একমাত্র আল্লাহ। জীবিত কোনো মানুষ, সমাজ বা জাতির পক্ষে বা বিপক্ষে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কে তাঁর কাছের, তা ঘোষণা করতে, কাউকে বাইরে রাখতে বা পরের যুগের মানুষকে ছোট করতে কেউ এ আয়াত ব্যবহার করতে পারে না। এতে হতাশ হওয়ারও কারণ নেই। তাফসীরগুলো জানায়, কথাগুলোর ভার সাহাবীরাও অনুভব করেছিলেন। সেই বর্ণনা ও তার সীমাবদ্ধতার কথা আছে ৫৬:১৩ আয়াতের আলোচনায়। আর সূরা সামনে গিয়ে পরবর্তীদেরও একটি দলের কথা বলে (৫৬:৪০)।"
+          },
+          {
+            "en": "What remains for the reader is small and near at hand. Nobody chooses the century of their birth, but everyone chooses what to do with the next hour. The Qur'an gives those who came after a prayer to begin with, asking forgiveness for themselves and for the brothers who went before them in faith (59:10). After the prayer comes the pace: an obligation met on time, a wrong put right today, a good deed done while it is still unnoticed. The few are not named, and the day is not over.",
+            "bn": "পাঠকের জন্য যা বাকি থাকে, তা ছোট, আর হাতের কাছেই। কোন শতাব্দীতে জন্ম হবে, তা কেউ বেছে নেয় না। কিন্তু সামনের একটা ঘণ্টা কীভাবে কাটবে, তা প্রত্যেকেই বেছে নেয়। পরে যারা এসেছে, কুরআন তাদের হাতে একটি দোয়া দিয়েছে শুরু করার জন্য: নিজেদের জন্য আর ঈমানে আগে চলে যাওয়া ভাইদের জন্য মাগফিরাত চাওয়া (৫৯:১০)। দোয়ার পরে আসে চলার গতি। সময়মতো একটি ফরজ আদায়, কারও প্রতি করা অন্যায় আজই শুধরে নেওয়া, কারও চোখে পড়ার আগেই একটি ভালো কাজ সেরে ফেলা। অল্প কজনের নাম বলা হয়নি, আর দিনও এখনো ফুরায়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "56:15": {
     "sections": [
       {

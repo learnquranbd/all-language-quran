@@ -74103,6 +74103,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When someone stirs your fear for your home or way of life, find out what the accused person truly said and asked for before you believe the charge or repeat it.",
     "lessonBn": "কেউ যখন আপনার ঘর বা জীবনধারা হারানোর ভয় জাগিয়ে তোলে, অভিযোগটা বিশ্বাস করা বা ছড়ানোর আগে জেনে নিন, যাঁর বিরুদ্ধে অভিযোগ তিনি আসলে কী বলেছেন আর কী চেয়েছেন।"
+  },
+  "56:14": {
+    "reflectionEn": "I was born late. The prophets had come and gone, the first believers had run their race, and I arrived long after the dust had settled. Then I read three Arabic words about those brought nearest to Allah: and a few from the later. Few can sound like a door almost shut. Yet the verse could have left the later ones out, and it did not. It does not say who the few are, so I cannot count myself in, and I cannot count anyone else out. It gives no figure, so no one can tell me the places are taken. What is left to me is my own pace. I did not choose to come late. Will I still choose to hurry today?",
+    "reflectionBn": "আমার জন্ম অনেক পরে। নবীরা এসে চলে গেছেন, প্রথম যুগের ঈমানদাররা তাঁদের দৌড় শেষ করেছেন, পথের ধুলোও থিতিয়ে গেছে। তারও বহু পরে আমি এলাম। এরপর আল্লাহর সবচেয়ে কাছের মানুষদের নিয়ে তিনটি আরবি শব্দ পড়ি: আর পরবর্তীদের মধ্য থেকে অল্প কজন। অল্প শুনলে মনে হয় দরজাটা বুঝি প্রায় বন্ধ। অথচ আয়াত পরবর্তীদের বাদ দিতে পারত, দেয়নি। এই অল্প কজন কারা, তা বলা হয়নি। তাই নিজেকে তাদের একজন ধরে নিতে পারি না, অন্য কাউকে বাদও দিতে পারি না। সংখ্যাও বলা হয়নি, তাই কেউ বলতে পারে না যে জায়গা ফুরিয়ে গেছে। আমার হাতে আছে শুধু নিজের চলার গতি। দেরিতে আসাটা আমি বেছে নিইনি। আজ ছুটে চলাটা কি বেছে নেব?",
+    "pointsEn": [
+      "Do I use the time I was born into as a reason to expect little of myself?",
+      "Which good deed have I been walking towards slowly, and what would hurrying towards it look like today?",
+      "When I am one of only a few doing what is right, does the small number make me lonely, proud or steady?",
+      "Have I ever decided in my heart who is near to Allah and who is far, when He has not told me?",
+      "What could I do this week that someone who comes after me would be glad to follow?"
+    ],
+    "pointsBn": [
+      "যে যুগে জন্মেছি, সেটাকে কি আমি নিজের কাছে কম আশা করার অজুহাত বানাই?",
+      "কোন ভালো কাজটার দিকে আমি ধীর পায়ে এগোচ্ছি? আজ সেদিকে ছুটলে সেটা দেখতে কেমন হতো?",
+      "সঠিক কাজে যখন আমরা মাত্র অল্প কজন, তখন সংখ্যাটা কি আমাকে একা করে দেয়, অহংকারী করে, নাকি অবিচল রাখে?",
+      "কে আল্লাহর কাছের আর কে দূরের, তিনি আমাকে না জানালেও আমি কি কখনো মনে মনে তা ঠিক করে ফেলেছি?",
+      "এ সপ্তাহে এমন কী করতে পারি, যা আমার পরে আসা কেউ খুশি মনে অনুসরণ করবে?"
+    ],
+    "lessonEn": "Coming late does not keep anyone from the front; the verse leaves room for a few of the later, so hurry towards good and leave the counting to Allah.",
+    "lessonBn": "দেরিতে আসা কাউকে সামনের সারি থেকে আটকায় না। আয়াত পরবর্তীদের অল্প কজনের জন্য জায়গা রেখেছে, তাই কল্যাণের দিকে ছুটুন আর গোনার ভার আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 
