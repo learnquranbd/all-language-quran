@@ -78981,6 +78981,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Meet every gift with thanks and every sin with repentance, hoping for Allah's generosity rather than exact repayment; and never call another person's loss a punishment.",
     "lessonBn": "প্রতিটি নিয়ামতের জবাব দিন শোকর দিয়ে, প্রতিটি গুনাহের জবাব তওবা দিয়ে। হুবহু প্রতিফল নয়, আল্লাহর অনুগ্রহের আশা রাখুন। আর অন্যের ক্ষতিকে কখনো শাস্তি বলে দেবেন না।"
+  },
+  "18:81": {
+    "reflectionEn": "The boy is gone, and behind him are a mother and a father. Al-Khidr now says what was wished for them: that their Lord would give them another in his place, better in purity and nearer in mercy. Of all the things a person could want in a child, these two are named. Nothing is said of cleverness, strength or success. The giver is named too, and it is not al-Khidr; it is their Lord. This is the story of two parents only. It explains no other family's loss, and it gives nobody a reason to cause one. Yet it turns me toward my own home, and toward my place in it as somebody's child. Is my heart clean? Am I gentle with those who raised me?",
+    "reflectionBn": "বালকটি আর নেই। পেছনে রয়ে গেছেন এক মা আর এক বাবা। তাঁদের জন্য কী চাওয়া হয়েছিল, খিযির এবার সেটাই বলছেন: তাঁদের রব যেন তার বদলে এমন একজনকে দেন, যে পবিত্রতায় আরও উত্তম, মমতায় আরও কাছের। সন্তানের মধ্যে মানুষ কত কিছুই তো চায়। এখানে এল শুধু এই দুটি গুণের নাম। মেধা, শক্তি বা সাফল্যের কোনো কথা নেই। কে দেবেন, তা-ও বলা আছে। খিযির নন, তাঁদের রব। এ কাহিনি কেবল ওই দুজন মা-বাবার। অন্য কোনো পরিবারের শোকের ব্যাখ্যা এতে নেই, আর কারও বুক খালি করার অজুহাতও এখানে কেউ পাবে না। তবু আয়াতটি আমাকে নিজের ঘরের দিকে তাকাতে বলে, যেখানে আমিও কারও সন্তান। আমার মনটা কি পরিষ্কার? যাঁরা আমাকে বড় করেছেন, তাঁদের সঙ্গে আমি কি কোমল?",
+    "pointsEn": [
+      "When I pray for the children in my life, do purity and kindness come first, or do other wishes crowd them out?",
+      "Would my parents say that I have grown nearer to them in mercy over the years, or further away?",
+      "Is there a loss I am still waiting to understand, and can I leave it with my Lord without an explanation?",
+      "Have I ever tried to explain a grieving person's loss to them, when sitting quietly beside them would have been kinder?",
+      "What good thing came to me after something was taken, and did I thank the One who gave it?"
+    ],
+    "pointsBn": [
+      "আপন শিশুদের জন্য দোয়া করার সময় আমি কি আগে পবিত্র মন আর মমতা চাই, নাকি অন্য চাওয়ার ভিড়ে এ দুটি হারিয়ে যায়?",
+      "আমার মা-বাবাকে জিজ্ঞেস করলে তাঁরা কী বলবেন? বছরের পর বছর মমতায় আমি তাঁদের আরও কাছে এসেছি, নাকি দূরে সরে গেছি?",
+      "এমন কোনো হারানোর কষ্ট কি আছে, যার মানে আমি এখনো খুঁজছি? ব্যাখ্যা না পেয়েও কি তা আমার রবের হাতে ছেড়ে দিতে পারি?",
+      "শোকে থাকা কাউকে আমি কি কখনো তার শোকের কারণ বোঝাতে গেছি, যখন চুপ করে পাশে বসে থাকাটাই বেশি দরদের হতো?",
+      "কিছু হারানোর পর কোন ভালো জিনিসটা আমার কাছে এসেছে? যিনি দিলেন, তাঁর শোকর কি করেছি?"
+    ],
+    "lessonEn": "Ask your Lord for clean hearts and tenderness in your home, be that kind of child to your own parents, and leave what you have lost with the One who gives.",
+    "lessonBn": "রবের কাছে নিজের ঘরের জন্য পবিত্র মন আর মমতা চান, মা-বাবার কাছে নিজেও তেমন সন্তান হোন, আর যা হারিয়েছেন তা ছেড়ে দিন সেই রবের হাতে, যিনি দেন।"
   }
 };
 

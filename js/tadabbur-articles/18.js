@@ -8699,6 +8699,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:81": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Wish After the Fear",
+          "bn": "আশঙ্কার পরে এক চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-aradna an yubdilahuma rabbuhuma khayran minhu zakatan wa-aqraba ruhma: so we wished that their Lord would give them in his place one better than him in purity and nearer in mercy. The killing itself is told in 18:74, and the fear behind it in 18:80; neither is retold here. This verse completes the explanation by turning from what the two parents were spared to what was wished for them: an exchange, from their own Lord, and the two qualities it would bring.",
+            "bn": "ফাআরাদনা আন ইউবদিলাহুমা রাব্বুহুমা খাইরাম মিনহু যাকাতান ওয়া আকরাবা রুহমা: তাই আমরা চাইলাম, তাঁদের রব যেন তার বদলে তাঁদের এমন একজনকে দেন, যে পবিত্রতায় তার চেয়ে উত্তম আর মমতায় আরও কাছের। হত্যার ঘটনাটি আছে ১৮:৭৪ আয়াতে, তার পেছনের আশঙ্কা ১৮:৮০ আয়াতে। সেসব এখানে আর বলা হলো না। এ আয়াত ব্যাখ্যাটি শেষ করে মুখ ঘুরিয়ে। মা-বাবা কীসের হাত থেকে বাঁচলেন, সে কথার পর আসে তাঁদের জন্য কী চাওয়া হলো: নিজেদের রবের কাছ থেকে এক বদল, আর তাতে দুটি গুণ।"
+          },
+          {
+            "en": "Who is speaking in we? The reflection on 18:80 sets out two views about that verse's we feared. Here Ma'arif al-Qur'an offers a pair of its own. Al-Khidr may have ascribed the wish to himself and to Allah together. Or he may mean himself alone, and then we wished means we prayed to Allah, because replacing a child with a better child lies wholly in Allah's hands, and neither al-Khidr nor any other human being has a share in it.",
+            "bn": "এই 'আমরা' কে? ১৮:৮০ আয়াতের 'আমরা আশঙ্কা করলাম' নিয়ে দুটি মত সে আয়াতের প্রবন্ধে আছে। এখানে মাআরিফুল কুরআন নিজে দুটি সম্ভাবনার কথা বলে। হতে পারে খিযির চাওয়াটাকে একসঙ্গে নিজের আর আল্লাহর দিকে সম্পর্কিত করেছেন। আবার হতে পারে তিনি শুধু নিজের কথাই বলছেন। তখন 'আমরা চাইলাম' মানে দাঁড়ায়, আমরা আল্লাহর কাছে দোয়া করলাম। কারণ এক সন্তানের বদলে আরও ভালো সন্তান দেওয়া পুরোপুরি আল্লাহর কাজ। তাতে খিযির বা অন্য কোনো মানুষের ভাগ নেই।"
+          },
+          {
+            "en": "The wording keeps that line clear. The wish is in the plural, but the giver is one and is named: rabbuhuma, their Lord. The Muyassar paraphrases it as Allah giving his parents someone better, and al-Qurtubi as Allah providing them with a child. Al-Khidr does not say that he will make good the loss. He leaves it with the One who was their Lord before the boy came and was still their Lord after. His three explanations are compared in the reflection on 18:82.",
+            "bn": "আয়াতের শব্দ এই সীমারেখা স্পষ্ট রাখে। চাওয়ার ক্রিয়াটি বহুবচন, কিন্তু দাতা একজনই, আর তাঁর নামও বলা আছে: রাব্বুহুমা, তাঁদের রব। মুয়াসসার কথাটি খুলে বলে এভাবে: আল্লাহ যেন তার মা-বাবাকে তার চেয়ে ভালো একজনকে দেন। কুরতুবী বলেন, আল্লাহ যেন তাঁদের একটি সন্তান দান করেন। ক্ষতিটা তিনি নিজে পুষিয়ে দেবেন, খিযির এমন কথা বলেন না। তিনি তা ছেড়ে দেন সেই সত্তার হাতে, যিনি ছেলেটি আসার আগেও তাঁদের রব ছিলেন, পরেও রইলেন। তাঁর তিনটি ব্যাখ্যার তুলনা আছে ১৮:৮২ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb in Three Surahs",
+          "bn": "তিন সূরায় এক ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The verb is recited in two ways. At-Tabari reports that a group of the reciters of Makkah, Madinah and Basra read yubaddilahuma, with a doubled dal, and that most of Kufa read yubdilahuma, with a light dal. At-Tabari judges the two close in meaning, each read by a group of reciters, so whichever a person recites, he is right. Al-Qurtubi compares baddala and abdala to nazzala and anzala, and says that most read the doubled form.",
+            "bn": "ক্রিয়াটি দুভাবে পড়া হয়। তাবারী জানান, মক্কা, মদীনা ও বসরার একদল কারী পড়েছেন ইউবাদ্দিলাহুমা, দাল অক্ষরে তাশদীদ দিয়ে। আর কুফার অধিকাংশ কারী পড়েছেন ইউবদিলাহুমা, তাশদীদ ছাড়া। তাবারীর রায়, দুটির অর্থ কাছাকাছি, আর দুটিই পড়েছেন একেক দল কারী। তাই যে যেটাই পড়ুক, ঠিক পড়েছে। কুরতুবী বাদ্দালা আর আবদালাকে তুলনা করেন নাযযালা আর আনযালার সঙ্গে। তিনি বলেন, অধিকাংশের পাঠ তাশদীদসহ।"
+          },
+          {
+            "en": "Al-Baghawi names Abu Ja'far, Nafi' and Abu Amr for the doubled reading, and notes that they read it so in two other surahs as well, at-Tahrim (66:5) and al-Qalam (68:32). In all three places something better is spoken of in exchange for what was there. He calls the two forms two usages of the Arabs, then reports a distinction that some drew: tabdil changes a thing, or its state, while the thing itself remains; ibdal lifts a thing away and sets another in its place. He does not say which of them the verse requires.",
+            "bn": "তাশদীদসহ পাঠের জন্য বাগাভী নাম নেন আবু জা'ফর, নাফি' আর আবু আমরের। তিনি জানান, আরও দুটি সূরায় তাঁরা এভাবেই পড়েছেন: তাহরীম (৬৬:৫) ও কলম (৬৮:৩২)। তিনটি জায়গাতেই যা ছিল তার বদলে আরও ভালো কিছুর কথা আছে। বাগাভীর মতে দুটি রূপই আরবদের ভাষায় চলে। এরপর তিনি কারও কারও করা একটি পার্থক্য শোনান। তাবদীল মানে জিনিসটা রেখে তাকে বা তার অবস্থাকে পাল্টে দেওয়া। আর ইবদাল মানে একটা জিনিস সরিয়ে তার জায়গায় আরেকটা রাখা। আয়াতে এর কোনটি চাই, তা তিনি বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering the Word Zakiyya",
+          "bn": "যাকিয়্যা শব্দের জবাব"
+        },
+        "p": [
+          {
+            "en": "Better in what? Zakatan, in purity. At-Tabari explains it as better than the boy who was killed in righteousness and religion, and he brings Ibn Jurayj's gloss in a single word: Islam. Al-Qurtubi has religion and righteousness, and al-Baghawi righteousness and taqwa. As-Sa'di describes the child himself: righteous, pure, one who keeps the ties of his kin. Zakah is also the name of the alms, but none of these commentators reads it so here.",
+            "bn": "কীসে উত্তম? যাকাতান, পবিত্রতায়। তাবারী এর ব্যাখ্যা দেন: নিহত বালকটির চেয়ে নেকি ও দ্বীনে উত্তম। ইবন জুরাইজ থেকে তিনি এক শব্দের একটি ব্যাখ্যাও আনেন: ইসলাম। কুরতুবী বলেন দ্বীন ও নেকি, আর বাগাভী বলেন নেকি ও তাকওয়া। সা'দী বলেন সন্তানটির কথা: নেককার, পবিত্র, আত্মীয়তার হক আদায়কারী। যাকাত শব্দটি ফরয দানেরও নাম, তবে এই তাফসীরকারদের কেউ এখানে সে অর্থ নেননি।"
+          },
+          {
+            "en": "The choice of word sounds like a reply. Objecting in 18:74, Musa (AS) had called the boy nafsan zakiyya, a pure soul. In the long report of the journey in Sahih al-Bukhari (4726), a short remark ties the two together: better than him in purity, because of his saying, have you killed a pure soul? As the reflection on 18:80 notes, the report does not mark such remarks as the Prophet's ﷺ own words. Musa (AS) spoke of the purity that could be seen. The answer speaks of purity as Allah knows it.",
+            "bn": "শব্দটি যেন একটি কথার জবাব। ১৮:৭৪ আয়াতে আপত্তি তোলার সময় মূসা (আঃ) বালকটিকে বলেছিলেন নাফসান যাকিয়্যা, এক পবিত্র প্রাণ। সহীহ বুখারীতে (৪৭২৬) এই সফরের দীর্ঘ বর্ণনায় ছোট একটি মন্তব্য দুটি কথাকে জুড়ে দেয়: পবিত্রতায় তার চেয়ে উত্তম, কারণ তিনি বলেছিলেন, আপনি কি এক পবিত্র প্রাণকে হত্যা করলেন? ১৮:৮০ আয়াতের প্রবন্ধে বলা আছে, এসব মন্তব্যকে বর্ণনাটি নবী ﷺ-এর নিজের কথা বলে চিহ্নিত করে না। মূসা (আঃ) বলেছিলেন সেই পবিত্রতার কথা, যা চোখে দেখা যায়। জবাবে এল সেই পবিত্রতা, যা আল্লাহ জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tender Toward Whom?",
+          "bn": "কার মমতা কার প্রতি"
+        },
+        "p": [
+          {
+            "en": "Wa-aqraba ruhma: and nearer in mercy. Ruhm shares its root with rahma, and this is the only verse in the Qur'an where this noun occurs. Al-Qurtubi sets the two side by side as nouns of one verb, to have mercy on someone. Al-Baghawi glosses it as 'atf, affection, from mercy. He adds that Ibn Amir, Abu Ja'far and Ya'qub recite it ruhuma, with a vowel on the second letter, and the rest without one. At-Tabari's text likens the pair to 'usr and 'usur, two shapes of one word.",
+            "bn": "ওয়া আকরাবা রুহমা: আর মমতায় আরও কাছের। রুহম আর রহমত একই ধাতুর শব্দ, আর কুরআনে রুহম শব্দটি এসেছে কেবল এ আয়াতেই। কুরতুবী দুটিকে পাশাপাশি রাখেন, দয়া করা অর্থের একই ক্রিয়ার দুটি বিশেষ্য হিসেবে। বাগাভী এর অর্থ করেন আতফ, রহমত থেকে আসা স্নেহ। তিনি জানান, ইবন আমির, আবু জা'ফর ও ইয়া'কুব পড়েছেন রুহুমা, মাঝের অক্ষরে পেশ দিয়ে। বাকিরা পড়েছেন সাকিন দিয়ে। তাবারীর কিতাবে এ জোড়ার তুলনা আছে উসর আর উসুরের সঙ্গে: একই শব্দের দুটি গড়ন।"
+          },
+          {
+            "en": "Who, though, is tender to whom? The first reading looks from the child toward the parents. Qatada says: more dutiful to his parents; and in another report from him, nearer in good. At-Tabari words this view as nearer in mercy to his parents, and kinder to them, than the boy who was killed. The Muyassar takes the same side, adding goodness to the two of them.",
+            "bn": "কিন্তু মমতাটা কার, আর কার প্রতি? প্রথম ব্যাখ্যায় তা সন্তানের দিক থেকে মা-বাবার প্রতি। কাতাদা বলেন: মা-বাবার সঙ্গে আরও সদাচারী। তাঁর থেকে আরেক বর্ণনায় আছে: কল্যাণে আরও কাছের। এ মতটিকে তাবারী নিজের ভাষায় বলেন: নিহত বালকটির চেয়ে মা-বাবার প্রতি বেশি দয়ালু, তাঁদের সঙ্গে বেশি সদাচারী। মুয়াসসারও এ দিকেই যায়, তাঁদের দুজনের সঙ্গে সদ্ব্যবহারের কথা যোগ করে।"
+          },
+          {
+            "en": "The other reading looks from the parents toward the child. Ibn Jurayj says that they would be more merciful to him than to the one al-Khidr killed; Ibn Kathir gives this first and Qatada's view after it. The remark in Sahih al-Bukhari (4726) says the same: they are more merciful to him than to the first. That is striking, since the commentators on 18:80 speak of how strong their love for the first boy was. Heard this way, the wish is for a love with no danger hidden in it.",
+            "bn": "আরেক ব্যাখ্যায় মমতাটা মা-বাবার দিক থেকে সন্তানের প্রতি। ইবন জুরাইজ বলেন, খিযির যাকে হত্যা করেছিলেন তার চেয়ে এই সন্তানের প্রতি তাঁরা বেশি দয়ালু হবেন। ইবন কাসীর আগে এ মতটি আনেন, পরে কাতাদার মত। সহীহ বুখারীর (৪৭২৬) মন্তব্যেও একই কথা: প্রথমজনের চেয়ে এর প্রতি তাঁরা বেশি দয়ালু। কথাটা ভাবায়। প্রথম ছেলের প্রতি তাঁদের টান কত প্রবল ছিল, ১৮:৮০ আয়াতের তাফসীরকারেরা তো সে কথাই বলেছেন। এভাবে শুনলে চাওয়াটা এমন এক ভালোবাসার, যার ভেতরে কোনো বিপদ লুকিয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Not Simply Kinship",
+          "bn": "আত্মীয়তার অর্থ কেন নয়"
+        },
+        "p": [
+          {
+            "en": "A third reading takes ruhm as rahim, the tie of the womb, kinship. At-Tabari has it from some in Basra, who supported it with a line of the poet al-'Ajjaj. Al-Baghawi and al-Qurtubi record it too, introduced by it is said, and al-Baghawi follows it with words from Qatada: better at keeping the tie of kin, and more dutiful to his parents. At-Tabari sees no ground for it here, and his reason is simple. The boy who was killed and the child given in exchange were both children of the same two parents. Their kinship to them was equal, so neither could be called nearer in it.",
+            "bn": "তৃতীয় এক ব্যাখ্যায় রুহম মানে রাহিম, অর্থাৎ রক্তের সম্পর্ক, আত্মীয়তা। তাবারী এটি এনেছেন বসরার কারও কারও মত হিসেবে, যাঁরা কবি আজ্জাজের একটি পঙ্‌ক্তি দিয়ে এর পক্ষে দলিল দিয়েছেন। বাগাভী ও কুরতুবীও মতটি তুলে ধরেন 'বলা হয়' বলে। এর পরেই বাগাভী কাতাদার কথা আনেন: আত্মীয়তার বন্ধন রক্ষায় আরও ভালো, মা-বাবার সঙ্গে আরও সদাচারী। তাবারী এখানে এ অর্থের কোনো জায়গা দেখেন না। তাঁর যুক্তি সহজ। নিহত বালক আর তার বদলে দেওয়া সন্তান, দুজনই একই মা-বাবার। আত্মীয়তায় দুজন সমান, তাই তাতে একজনকে অন্যজনের চেয়ে কাছের বলা চলে না।"
+          },
+          {
+            "en": "So at-Tabari returns to Qatada's reading: nearer than the slain boy to having mercy on his parents and being good to them. He grants that the words could also be turned to mean nearer to being shown mercy by them, but he does not choose it. Ibn Kathir sets both down and prefers neither. On either reading, the house that lost a son is wished a gentler bond.",
+            "bn": "তাই তাবারী ফিরে আসেন কাতাদার ব্যাখ্যায়: মা-বাবার প্রতি দয়া আর সদ্ব্যবহারে এ সন্তান নিহত বালকটির চেয়ে কাছের। তিনি মানেন, কথাটিকে ঘুরিয়ে এ অর্থও করা যায় যে মা-বাবার দয়া পাওয়ায় সে আরও কাছের। তবে সেটি তিনি বেছে নেননি। ইবন কাসীর দুটি মতই লিখে দেন, কোনোটিকে এগিয়ে রাখেন না। যে ব্যাখ্যাই নিন, যে ঘর একটি ছেলে হারাল, তার জন্য চাওয়া হলো আরও কোমল এক বন্ধন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Perhaps a Girl, Perhaps a Boy",
+          "bn": "হয়তো মেয়ে, হয়তো ছেলে"
+        },
+        "p": [
+          {
+            "en": "Was the wish granted, and how? The verse does not say, and the commentators turn to early reports. Several speak of a girl: Sa'id ibn Jubayr and Ya'qub ibn Asim in at-Tabari, with Amr ibn Qays, who says only that it had reached him. Sahih al-Bukhari (4726) ends with the same word, from others than Sa'id, and from Dawud ibn Abi Asim on the authority of more than one. Ibn Jurayj, in at-Tabari and Ibn Kathir, says that the mother was at that time carrying a Muslim boy.",
+            "bn": "চাওয়াটা কি পূরণ হয়েছিল? হলে কীভাবে? আয়াত তা বলে না। তাফসীরকারেরা তাই প্রাথমিক যুগের কিছু বর্ণনার দিকে যান। কয়েকজন বলেন একটি মেয়ের কথা। তাবারীর কিতাবে আছেন সাঈদ ইবন জুবাইর ও ইয়া'কুব ইবন আসিম, আর আমর ইবন কাইস, যিনি শুধু বলেন, কথাটা তাঁর কাছে পৌঁছেছে। সহীহ বুখারীর (৪৭২৬) বর্ণনাও শেষ হয় এ কথা দিয়ে, সাঈদ ছাড়া অন্যদের থেকে, আর একাধিক জনের সূত্রে দাউদ ইবন আবী আসিম থেকে। তাবারী ও ইবন কাসীরে ইবন জুরাইজ বলেন, মায়ের গর্ভে তখন ছিল এক মুসলিম ছেলে।"
+          },
+          {
+            "en": "Some reports go on to the girl's descendants and say that prophets came from her line. They are relayed from al-Kalbi, from Qatada, and from Ibn Abbas (RA), and their numbers do not agree. On the largest of them al-Qurtubi passes on the judgement of his scholars that it is far-fetched: prophets in such numbers are known only among the Children of Israel, and this woman was not of them. The commentaries read here trace none of this to the Prophet ﷺ, and nothing is built on it.",
+            "bn": "কিছু বর্ণনা আরও এগিয়ে মেয়েটির বংশধরদের কথা বলে, তার বংশে নবী আসার কথা বলে। এগুলো এসেছে কালবী, কাতাদা ও ইবন আব্বাস (রাঃ) থেকে, আর সংখ্যাগুলো একে অন্যের সঙ্গে মেলে না। সবচেয়ে বড় সংখ্যাটি নিয়ে কুরতুবী তাঁর আলেমদের রায় জানান: কথাটা দূরের। এত বেশি নবীর কথা জানা যায় কেবল বনী ইসরাঈলের মধ্যে, অথচ এই মহিলা তাঁদের কেউ ছিলেন না। এখানে পড়া তাফসীরগুলো এর কোনোটিকেই নবী ﷺ পর্যন্ত পৌঁছায় না, তাই এর উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "What can safely be said is smaller. The verse names the child's qualities and leaves the rest open, son or daughter, soon or late. Those who passed on the report of a girl evidently found nothing odd in calling a daughter better than him in purity and nearer in mercy. Anyone who weighs a child's worth by whether it is a boy might pause there. The measure this verse gives is purity and mercy, and any child, boy or girl, can be raised toward it.",
+            "bn": "নিশ্চিন্তে যেটুকু বলা যায়, তা এর চেয়ে ছোট। আয়াত সন্তানটির গুণের কথা বলে, বাকিটা খোলা রাখে। ছেলে না মেয়ে, শিগগির না দেরিতে, কিছুই বলে না। যাঁরা মেয়ের বর্ণনাটি পৌঁছে দিয়েছেন, পবিত্রতায় উত্তম আর মমতায় কাছের কথাটা একটি মেয়ের বেলায় বলতে তাঁদের কাছে বেমানান লাগেনি। ছেলে কি না তা দেখে যিনি সন্তানের দাম মাপেন, তিনি এখানে একটু থামতে পারেন। এ আয়াতের মাপকাঠি পবিত্রতা আর মমতা। ছেলে হোক বা মেয়ে, যেকোনো সন্তানকে সেদিকে গড়ে তোলা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Two, and Other Parents",
+          "bn": "সেই দুজন, আর অন্য মা-বাবা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi finds a comfort in this verse. It makes lighter, he writes, the calamity of losing children, even though they are pieces of one's own liver, as we would say of the heart; and for whoever submits to the decree, the end uncovers a gracious favour. He then gives Qatada's words on this couple's joy at a birth and grief at a death, which al-Baghawi has from Mutarrif. Those words can be read in the reflection on 18:80.",
+            "bn": "কুরতুবী এ আয়াতে একটি সান্ত্বনা খুঁজে পান। তিনি লেখেন, সন্তান হারানোর মুসিবতকে এ আয়াত হালকা করে, যদিও সন্তান কলিজার টুকরা। আর যে আল্লাহর ফায়সালা মেনে নেয়, শেষে তার সামনে এক উজ্জ্বল অনুগ্রহ প্রকাশ পায়। এরপর তিনি কাতাদার কথা আনেন, এই মা-বাবার সন্তান জন্মের আনন্দ আর মৃত্যুর শোক নিয়ে। বাগাভী কথাটি এনেছেন মুতাররিফ থেকে। কথাগুলো পড়া যাবে ১৮:৮০ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "This needs care. The verse speaks of two parents and one boy, and its reason was given by someone whom Allah had informed. It does not explain why any other child died, and it does not promise every bereaved home another child in this life. No one should tell a grieving mother or father that theirs must have been such a case, or that a replacement is on its way. Nor are their tears a failure of trust: the reflection on 12:84 recalls how the Prophet ﷺ himself wept as his son was dying.",
+            "bn": "কথাটা সাবধানে নেওয়া দরকার। আয়াত বলছে দুজন মা-বাবা আর একটি ছেলের কথা, আর কারণটি জানিয়েছেন এমন একজন, যাঁকে আল্লাহ জানিয়েছিলেন। অন্য কোনো শিশু কেন মারা গেল, তার ব্যাখ্যা এতে নেই। সন্তানহারা প্রতিটি ঘর এ জীবনেই আরেকটি সন্তান পাবে, এমন প্রতিশ্রুতিও নেই। শোকে ভাঙা কোনো মা বা বাবাকে কেউ যেন না বলে যে তাঁদের বেলায়ও নিশ্চয়ই এমন কিছু ছিল, কিংবা বদলে আরেকজন আসছে। তাঁদের চোখের পানিও ভরসার অভাব নয়। নিজের ছেলের শেষ সময়ে নবী ﷺ নিজেও কেঁদেছেন, সে কথা আছে ১২:৮৪ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "A general narration, which none of these commentators attaches to the verse, speaks to grieving mothers. Sahih al-Bukhari (1249) has it from Abu Sa'id (RA): \"The women said to the Prophet ﷺ, 'Set a day for us.' So he admonished them and said, 'Any woman who has three children die, they will be a screen from the Fire.' A woman said, 'And two?' He said, 'And two.'\" (our translation) By another chain al-Bukhari adds from Abu Hurayra (RA) that these are children who had not reached the age of sin.",
+            "bn": "একটি সাধারণ হাদীস শোকার্ত মায়েদের সঙ্গে কথা বলে, যদিও এই তাফসীরকারদের কেউ একে এ আয়াতের সঙ্গে যুক্ত করেননি। সহীহ বুখারীতে (১২৪৯) আবু সাঈদ (রাঃ) থেকে বর্ণিত: \"মহিলারা নবী ﷺ-কে বললেন, 'আমাদের জন্য একটি দিন ঠিক করে দিন।' তিনি তাঁদের নসিহত করলেন আর বললেন, 'যে নারীর তিনটি সন্তান মারা যায়, তারা আগুন থেকে আড়াল হয়ে থাকবে।' এক মহিলা বললেন, 'আর দুজন হলে?' তিনি বললেন, 'দুজন হলেও।'\" (আমাদের অনুবাদ) আরেক সনদে বুখারী আবু হুরায়রা (রাঃ) থেকে যোগ করেন, এরা সেই সন্তান, যারা গুনাহের বয়সে পৌঁছায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Life Only Allah Knew",
+          "bn": "যে জীবন শুধু আল্লাহ জানতেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his comment with what was averted: had the boy who was killed reached maturity, he would have wronged his parents with the gravest disobedience, by driving them to disbelief and transgression. Ma'arif al-Qur'an takes up a question this raises. If Allah knew that he would become so, how did it not come about? Citing Tafsir Mazhari, it answers that the knowledge carried a condition, if he reached maturity. He was killed before that, so nothing happened contrary to what Allah knew.",
+            "bn": "সা'দী কথা শেষ করেন যা ঠেকানো হলো তা দিয়ে। নিহত ছেলেটি প্রাপ্তবয়স্ক হলে মা-বাবার সবচেয়ে কঠিন অবাধ্যতা করত, তাঁদের কুফর আর সীমালঙ্ঘনের দিকে ঠেলে দিয়ে। এ থেকে যে প্রশ্ন ওঠে, মাআরিফুল কুরআন তা হাতে নেয়। আল্লাহ যদি জানতেন সে এমন হবে, তবে তা ঘটল না কেন? তাফসীরে মাযহারীর বরাতে জবাব আসে: সেই জ্ঞানের সঙ্গে একটি শর্ত ছিল, যদি সে প্রাপ্তবয়স্ক হয়। তার আগেই সে নিহত হলো। তাই আল্লাহর জ্ঞানের বিপরীত কিছুই ঘটেনি।"
+          },
+          {
+            "en": "Consider what kind of knowledge that is: knowledge of a life that was never lived. No one among us has it. Al-Khidr had it about one boy because Allah told him, and in 18:82 he says that he did nothing of his own accord. So this verse licenses nothing against any living person or community. No one may harm a child or an adult on a claim of hidden knowledge, a dream, an inner feeling, or fear of what a person may become. Meaning well does not change that. The reflection on 18:74 sets out why that door is shut.",
+            "bn": "ভেবে দেখুন, এ কেমন জ্ঞান! যে জীবন কখনো যাপনই করা হয়নি, তার খবর। আমাদের কারও কাছে তা নেই। খিযির একটি ছেলের বেলায় তা জেনেছিলেন, কারণ আল্লাহ তাঁকে জানিয়েছিলেন। আর ১৮:৮২ আয়াতে তিনি বলেন, এর কিছুই তিনি নিজের ইচ্ছায় করেননি। তাই জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। গায়েবি জ্ঞানের দাবি, স্বপ্ন, মনের ইশারা বা কেউ ভবিষ্যতে কেমন হবে সেই ভয়, এসবের কোনোটির জোরেই কোনো শিশু বা বড় মানুষের ক্ষতি করা যাবে না। নিয়ত ভালো হলেও না। সে দরজা কেন বন্ধ, তা আছে ১৮:৭৪ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "What stays open to us is the wish, and on one of the readings in Ma'arif al-Qur'an the wish was a prayer. A person can ask their Lord for children who are clean of heart and gentle, for tenderness between the old and the young of a house, and for good to follow a loss in whatever form He chooses. And each of us is somebody's child. Purity and nearness in mercy are worth asking for ourselves too, and worth bringing home to our parents while they are still with us.",
+            "bn": "আমাদের জন্য খোলা আছে চাওয়ার দরজা। মাআরিফুল কুরআনের একটি ব্যাখ্যায় এই চাওয়াটাই ছিল দোয়া। মানুষ তার রবের কাছে চাইতে পারে পরিষ্কার মনের কোমল সন্তান, চাইতে পারে ঘরের বড় আর ছোটর মধ্যে মমতা। হারানোর পরে কল্যাণও চাইতে পারে, তিনি যে রূপে দেন সে রূপেই। আর আমরা প্রত্যেকেই তো কারও না কারও সন্তান। পবিত্রতা আর মমতার নৈকট্য নিজের জন্যও চাওয়ার জিনিস। মা-বাবা যত দিন পাশে আছেন, তাঁদের কাছে তা নিয়ে যাওয়ার জিনিস।"
+          }
+        ]
+      }
+    ]
+  },
   "18:82": {
     "sections": [
       {
