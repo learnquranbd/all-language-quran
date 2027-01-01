@@ -4959,6 +4959,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:50": {
+    "sections": [
+      {
+        "h": {
+          "en": "Shared Out, Then Shrugged Off",
+          "bn": "ভাগ করে দেওয়া, তবু উপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad sarrafnahu baynahum li-yadhdhakkaru fa-aba aktharu n-nasi illa kufura: and We have certainly turned it about among them so that they might be reminded, but most people refused all but kufur. The verse is nine Arabic words. In 25:48 the winds came and pure water was sent down; in 25:49 that water gave life to dead land and drink to livestock and people. This verse adds two things to the story: how the gift was shared, and how the sharing was received.",
+            "bn": "ওয়ালাকাদ সাররাফনাহু বাইনাহুম লিইয়াযযাক্কারূ ফাআবা আকসারুন নাসি ইল্লা কুফূরা: আমি তা তাদের মাঝে ঘুরিয়ে ঘুরিয়ে দিয়েছি, যাতে তাদের মনে পড়ে। কিন্তু বেশির ভাগ মানুষ কুফূর ছাড়া আর কিছুতেই রাজি হলো না। আরবিতে আয়াতটিতে নয়টি শব্দ। ২৫:৪৮ আয়াতে বাতাস এসেছে, আকাশ থেকে পবিত্র পানি নেমেছে। ২৫:৪৯ আয়াতে সেই পানি মৃত জমিনকে প্রাণ দিয়েছে, পশু আর মানুষের তৃষ্ণা মিটিয়েছে। এ আয়াত তার সঙ্গে দুটি কথা যোগ করে: দানটা কীভাবে ভাগ হলো, আর মানুষ সেই ভাগাভাগিকে কীভাবে নিল।"
+          },
+          {
+            "en": "It moves in three steps: an act, We turned it about; a purpose, so that they might be reminded; and an outcome, most refused. The first two belong to the Giver and the last to those who received. The verses before it have their own articles, and the article on 25:51 carries the picture of sharing into the sending of warners.",
+            "bn": "আয়াতটি এগোয় তিনটি ধাপে। প্রথমে কাজ: আমি তা ঘুরিয়ে দিয়েছি। তারপর উদ্দেশ্য: যাতে তাদের মনে পড়ে। শেষে ফল: বেশির ভাগ মানুষ মানল না। প্রথম দুটি দাতার দিকের কথা, শেষেরটি গ্রহীতাদের। আগের আয়াতগুলোর আলাদা আলোচনা আছে। ভাগাভাগির এই ছবি কীভাবে সতর্ককারী পাঠানোর প্রসঙ্গে গিয়ে পৌঁছায়, তা আছে ২৫:৫১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What \"It\" Points Back To",
+          "bn": "ঘোরানো হলো কোন জিনিস"
+        },
+        "p": [
+          {
+            "en": "Most of the commentaries read here answer: the water. At-Tabari has Allah say, We divided this water, which We sent down pure from the sky to give life to dead ground, among Our servants. Al-Baghawi needs one word, al-matar, the rain. Ibn Kathir, the Muyassar and Ma'arif al-Qur'an explain the verse the same way, and every early saying at-Tabari brings on the phrase, from Ibn 'Abbas and Ibn Mas'ud (RA), Mujahid and Ibn Zayd, is about rain.",
+            "bn": "এখানে পড়া তাফসীরগুলোর বেশির ভাগের উত্তর: পানি। তাবারীর ব্যাখ্যায় আল্লাহ বলছেন, মৃত জমিনকে প্রাণ দিতে আকাশ থেকে যে পবিত্র পানি নামিয়েছি, তা আমার বান্দাদের মাঝে ভাগ করে দিয়েছি। বাগাভীর লাগে এক শব্দ, আল-মাতার, অর্থাৎ বৃষ্টি। ইবন কাসীর, মুয়াসসার আর মাআরিফুল কুরআনও একই ব্যাখ্যা দেয়। এ কথার ওপর তাবারী প্রথম যুগের যত উক্তি এনেছেন, ইবন আব্বাস ও ইবন মাসঊদ (রাঃ), মুজাহিদ আর ইবন যায়দের, সবই বৃষ্টি নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi opens somewhere else. It means the Qur'an, he writes, and he looks back across the surah for support: 25:1, where the Criterion is sent down; 25:29, where a man says he was led away from the Reminder after it had come to him; and 25:30, where the Messenger says his people took this Qur'an as a thing abandoned. Only after that does he give the rain, under \"it was said\", and he names Ibn 'Abbas and Ibn Mas'ud (RA) for it.",
+            "bn": "কুরতুবী শুরু করেন অন্য জায়গা থেকে। তিনি লেখেন, এখানে উদ্দেশ্য কুরআন। প্রমাণ খুঁজতে তিনি সূরার পেছনের দিকে তাকান। ২৫:১ আয়াতে ফুরকান নাযিলের কথা আছে। ২৫:২৯ আয়াতে একজন বলছে, উপদেশ তার কাছে আসার পরও তাকে তা থেকে সরিয়ে দেওয়া হয়েছে। ২৫:৩০ আয়াতে রাসূল বলছেন, তাঁর জাতি এ কুরআনকে পরিত্যক্ত জিনিস বানিয়ে রেখেছে। এরপরই কেবল 'বলা হয়েছে' বলে তিনি বৃষ্টির মতটি আনেন, আর তাতে ইবন আব্বাস ও ইবন মাসঊদ (রাঃ)-এর নাম নেন।"
+          },
+          {
+            "en": "A reader can add a detail that none of these commentaries mentions: 17:89 says that Allah has turned about every kind of likeness for people in this Qur'an, and it closes on the same words as our verse, fa-aba aktharu n-nasi illa kufura. Al-Qurtubi and al-Baghawi also record, without a name, that the turning about is of the wind; the article on 2:164 deals with that phrase. As-Sa'di speaks more widely of visible signs which Allah turned about for His servants so that they would know Him, thank Him and remember Him. No choice is made here.",
+            "bn": "পাঠক এখানে একটি কথা যোগ করতে পারেন, যা এই তাফসীরগুলোর কোনোটিতে নেই। ১৭:৮৯ আয়াত বলছে, আল্লাহ এ কুরআনে মানুষের জন্য সব রকম দৃষ্টান্ত ঘুরিয়ে ঘুরিয়ে বলেছেন। সেই আয়াত শেষও হয় আমাদের আয়াতের হুবহু একই কথায়: ফাআবা আকসারুন নাসি ইল্লা কুফূরা। কুরতুবী ও বাগাভী কারও নাম না নিয়ে আরেকটি মত লেখেন, এ ঘোরানো বাতাসের। ২:১৬৪ আয়াতের আলোচনায় সে প্রসঙ্গ আছে। সা'দী বলেন আরও ব্যাপক কথা: চোখে দেখা নিদর্শনগুলো আল্লাহ বান্দাদের জন্য ঘুরিয়ে ঘুরিয়ে এনেছেন, যাতে তারা তাঁকে চেনে, তাঁর শুকরিয়া করে, তাঁকে মনে রাখে। এখানে কোনোটিকে বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Cloud That Passes Over",
+          "bn": "যে মেঘ পেরিয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "If it is the rain, how is it turned about? Mujahid, in at-Tabari, says Allah sends the rain down on one land and does not send it down on another. Ibn Zayd says it is here one time and there another. Ibn Kathir follows a cloud on its way: it is driven along, passes over one land, crosses it and goes on to the next, so that one has plenty while not a drop falls on the other. In this, he says, Allah has the conclusive argument and the decisive wisdom.",
+            "bn": "তা যদি বৃষ্টি হয়, তবে ঘোরানোটা কেমন? তাবারীতে মুজাহিদ বলেন, আল্লাহ এক জমিনে বৃষ্টি নামান, আরেক জমিনে নামান না। ইবন যায়দ বলেন, বৃষ্টি একবার এখানে, আরেকবার ওখানে। ইবন কাসীর একটা মেঘের পিছু নেন। মেঘটাকে চালিয়ে নেওয়া হয়, সে এক জমিনের ওপর দিয়ে যায়, তা পেরিয়ে পৌঁছায় পরেরটায়। ফলে এক জমিন পায় প্রচুর, অন্যটায় এক ফোঁটাও পড়ে না। তিনি বলেন, এতে আছে আল্লাহর চূড়ান্ত প্রমাণ আর অকাট্য হিকমত।"
+          },
+          {
+            "en": "Two Companions said something more. At-Tabari has it from Ibn 'Abbas (RA) by two routes, both through Sa'id ibn Jubayr: \"No year has more rain than another year, but Allah turns it about among His creation\" (our translation). Then he recited this verse. From Ibn Mas'ud (RA), through Abu Juhayfah, comes nearly the same sentence, followed by the same recitation. Al-Qurtubi draws out the sense: what is added for some is taken from others.",
+            "bn": "দুজন সাহাবী আরও একটু বলেছেন। ইবন আব্বাস (রাঃ)-এর কথাটি তাবারী এনেছেন দুটি সূত্রে, দুটিই সাঈদ ইবন জুবাইর হয়ে: \"কোনো বছর অন্য বছরের চেয়ে বেশি বৃষ্টির নয়, তবে আল্লাহ তা তাঁর সৃষ্টির মাঝে ঘুরিয়ে দেন\" (আমাদের অনুবাদ)। তারপর তিনি এ আয়াত পড়েন। আবু জুহাইফার সূত্রে ইবন মাসঊদ (রাঃ) থেকেও প্রায় একই কথা এসেছে, তার পরেও একই তিলাওয়াত। কুরতুবী কথাটার মর্ম খুলে বলেন: কারও জন্য যা বাড়ানো হয়, তা অন্যদের থেকে কমে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes this to mean that the total sent down is equal every year, while its allocation to different lands changes as Allah wills. Here the saying stands as two Companions' explanation of the verse, not as a measurement. Reports raised to the Prophet ﷺ on the same subject appear in al-Baghawi and al-Qurtubi with no grading, and Ibn Kathir relays one about the clouds which he himself calls mursal, with a link missing from its chain. Nothing is built on them.",
+            "bn": "মাআরিফুল কুরআন এ থেকে বোঝে, প্রতি বছর মোট বৃষ্টি সমান নামে, শুধু কোন জমিন কতটা পাবে তা আল্লাহর ইচ্ছায় বদলায়। কথাটি এখানে দুজন সাহাবীর করা আয়াতের ব্যাখ্যা হিসেবে রাখা হলো, মাপজোকের হিসাব হিসেবে নয়। একই বিষয়ে নবী ﷺ-এর নামে বর্ণিত কিছু কথা বাগাভী ও কুরতুবীতে আছে, কোনো মান উল্লেখ ছাড়া। মেঘ নিয়ে আরেকটি বর্ণনা ইবন কাসীর আনেন, আর নিজেই তাকে মুরসাল বলেন, মানে তার সনদে একটি সংযোগ নেই। এগুলোর ওপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Kinds, Many Uses",
+          "bn": "কত রকম বৃষ্টি, কত কাজে"
+        },
+        "p": [
+          {
+            "en": "Two further explanations keep the rain but place the turning about elsewhere. In the first it lies in the kinds of rain: al-Qurtubi lists wabil, tashsh, tall, riham and radhadh. Two of these names meet in 2:265, where a downpour, wabil, or failing that a drizzle, tall, is enough for a garden on high ground. In the second, which only al-Qurtubi gives, it lies in what the water does: drinking, giving to drink, sowing, purification, watering gardens, washing and the like. What the verb means at its root is set out in the article on 17:41.",
+            "bn": "আরও দুটি ব্যাখ্যা বৃষ্টিকেই ধরে রাখে, তবে ঘোরানোটা দেখে অন্য জায়গায়। প্রথমটিতে তা বৃষ্টির ধরনে। কুরতুবী নাম গোনেন: ওয়াবিল, তাশশ, তাল্ল, রিহাম, রাযায। এর দুটি নাম একসঙ্গে আছে ২:২৬৫ আয়াতে। উঁচু জমির এক বাগানের জন্য ওয়াবিল, মানে মুষলধারে বৃষ্টি, আর তা না হলে তাল্ল, মানে হালকা বৃষ্টিই যথেষ্ট। দ্বিতীয় ব্যাখ্যাটি শুধু কুরতুবীর কাছে মেলে। সেখানে ঘোরানোটা পানির কাজে: পান করা, পান করানো, চাষ, পবিত্রতা অর্জন, বাগানে সেচ, ধোয়ামোছা আর এ রকম আরও কিছু। ক্রিয়াটির মূল অর্থ কী, তা আছে ১৭:৪১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Watered and the Waiting",
+          "bn": "যে পেল, যে অপেক্ষায়"
+        },
+        "p": [
+          {
+            "en": "Li-yadhdhakkaru: so that they might be reminded. Of what? At-Tabari says, of My favours upon them, so that they thank Me for My kindness to them. Al-Baghawi says they are to take heed and reflect on the power of Allah. Al-Qurtubi says they are to recall His favours and know that no partner may be set beside their Giver. Ibn Kathir offers a reminder drawn from the ground itself: He who brings the dead earth to life is able to bring the dead to life. The articles on 7:57 and 30:50 follow that link.",
+            "bn": "লিইয়াযযাক্কারূ: যাতে তাদের মনে পড়ে। কী মনে পড়বে? তাবারী বলেন, তাদের ওপর আমার নিয়ামতের কথা, যাতে তাদের প্রতি আমার অনুগ্রহের জন্য তারা শুকরিয়া করে। বাগাভী বলেন, তারা উপদেশ নেবে আর আল্লাহর কুদরত নিয়ে ভাববে। কুরতুবী বলেন, তারা তাঁর নিয়ামত মনে করবে আর বুঝবে, যিনি এসব দিলেন তাঁর সঙ্গে কাউকে শরিক করা চলে না। ইবন কাসীর স্মরণের বিষয়টি খুঁজে পান মাটিতেই: মৃত জমিনকে যিনি জীবন দেন, তিনি মৃত মানুষকেও জীবন দিতে পারেন। এ যোগসূত্র আছে ৭:৫৭ ও ৩০:৫০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then he turns to the land the cloud passed by. Or, he writes, so that whoever is denied rain may remember that this came to him through a sin of his, and leave it. The Muyassar sets the two groups side by side. Those who received the rain remember the favour and give thanks; those denied it hurry to repent, so that Allah may have mercy on them and give them water. Ma'arif al-Qur'an adds that too much rain, as well as too little, can come as a punishment for misdeeds.",
+            "bn": "এরপর তিনি ফেরেন সেই জমিনের দিকে, মেঘ যাকে পাশ কাটিয়ে গেছে। তিনি লেখেন, অথবা যার কাছ থেকে বৃষ্টি আটকে রাখা হলো সে যেন মনে করে, তার নিজের কোনো গুনাহের কারণেই এমন হয়েছে, আর তা যেন ছেড়ে দেয়। মুয়াসসার দুই দলকে পাশাপাশি রাখে। যারা বৃষ্টি পেল তারা আল্লাহর নিয়ামত মনে করে শুকরিয়া করবে। যারা পেল না তারা তাড়াতাড়ি তওবা করবে, যাতে তিনি তাদের রহম করেন আর পানি দেন। মাআরিফুল কুরআন যোগ করে, বৃষ্টি কম হওয়ার মতো বেশি হওয়াও কখনো মন্দ কাজের শাস্তি হয়ে আসতে পারে।"
+          },
+          {
+            "en": "These sentences tell a person what to remember about himself, not what to conclude about the village across the river. None of the commentaries names a people or a drought as its example, and the article on 42:28 states the limit in full: no dry season today may be read as a sentence on those who suffer it. In the Muyassar's line repentance leads to mercy, and mercy to water.",
+            "bn": "কথাগুলো মানুষকে বলে নিজের ব্যাপারে কী মনে করতে হবে। নদীর ওপারের গ্রাম নিয়ে কী সিদ্ধান্তে আসতে হবে, তা বলে না। তাফসীরগুলোর কোনোটিই উদাহরণ হিসেবে কোনো জাতি বা খরার নাম নেয়নি। ৪২:২৮ আয়াতের আলোচনায় সীমাটা পুরো বলা আছে: আজকের কোনো খরাকে ভুক্তভোগীদের ওপর রায় হিসেবে পড়া চলে না। মুয়াসসারের বাক্যে তওবা নিয়ে যায় রহমতের দিকে, রহমত পানির দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bringing Back What Slipped Away",
+          "bn": "যা মন থেকে সরে গেছে"
+        },
+        "p": [
+          {
+            "en": "The verb has two canonical readings, li-yadhkuru, from dhikr, and li-yadhdhakkaru, from tadhakkur; the article on 17:41 names the reciters and compares the pair. Here al-Qurtubi adds a fine point. The two words are close, he says, except that tadhakkur is used of something that has gone away from the heart, so that a person has to take trouble to recall it.",
+            "bn": "ক্রিয়াটির দুটি স্বীকৃত কিরাআত আছে: লিইয়াযকুরূ, যিকর থেকে, আর লিইয়াযযাক্কারূ, তাযাক্কুর থেকে। কারা কোনটি পড়েছেন আর দুটির তুলনা কী, তা আছে ১৭:৪১ আয়াতের আলোচনায়। কুরতুবী এখানে সূক্ষ্ম একটা কথা যোগ করেন। তিনি বলেন, শব্দ দুটি কাছাকাছি, তবে তাযাক্কুর বলা হয় এমন কিছুর বেলায় যা অন্তর থেকে দূরে সরে গেছে, তাই তা মনে করতে মানুষকে কষ্ট করতে হয়।"
+          },
+          {
+            "en": "That suits rain well, though the application is ours. Nobody forgets that it rained. What slips away is who sent it. After long dry months the first shower brings His name to the tongue by itself; by the middle of the wet season the same water is traffic, mud and washing that will not dry. With tadhakkur, the verse asks for the harder sort of remembrance, the kind a person goes looking for.",
+            "bn": "বৃষ্টির সঙ্গে কথাটা চমৎকার মেলে, যদিও মেলানোটা আমাদের। বৃষ্টি যে হয়েছে তা কেউ ভোলে না। মন থেকে সরে যায় কে পাঠালেন, সেই কথা। লম্বা খরার পর প্রথম পশলায় তাঁর নাম আপনিই মুখে আসে। ভরা বর্ষায় সেই একই পানি হয়ে যায় যানজট, কাদা আর না-শুকানো কাপড়। তাযাক্কুরের কিরাআতে আয়াতটি চায় কঠিন ধরনের স্মরণ, যা মানুষকে নিজে গিয়ে খুঁজে আনতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How a Favour Gets Denied",
+          "bn": "নিয়ামত অস্বীকার হয় যেভাবে"
+        },
+        "p": [
+          {
+            "en": "Illa kufura: they refused everything but kufur. At-Tabari explains the word as juhud, a denial of My favours and My kindnesses to them. Al-Baghawi and the Muyassar use juhud too, and an English rendering of Ibn Kathir has ingratitude. Al-Qurtubi, for whom \"it\" is the Qur'an, explains kufur as denying it and calling it a lie.",
+            "bn": "ইল্লা কুফূরা: কুফূর ছাড়া আর কিছুই তারা মানল না। তাবারী শব্দটির ব্যাখ্যা করেন জুহূদ দিয়ে, অর্থাৎ তাদের ওপর আমার নিয়ামত আর অনুগ্রহ অস্বীকার করা। বাগাভী ও মুয়াসসারও জুহূদ বলেন। ইবন কাসীরের একটি ইংরেজি অনুবাদে আছে অকৃতজ্ঞতা। কুরতুবীর কাছে 'তা' মানে কুরআন, তাই কুফূরকে তিনি বোঝান কুরআন অস্বীকার করা আর তাকে মিথ্যা বলা দিয়ে।"
+          },
+          {
+            "en": "'Ikrimah makes it concrete. In at-Tabari he says it is their talk about the anwa', the star-settings; Ibn Kathir gives it as those who say, we were given rain by such and such a star. Al-Baghawi explains their ingratitude by that same saying, and the Muyassar offers it as an example. An-Nahhas, quoted by al-Qurtubi, says he knows of no disagreement among the commentators that kufr here is this saying. Yet al-Qurtubi's own opening gloss was different, so both are kept.",
+            "bn": "ইকরিমা একে বাস্তব উদাহরণে নামিয়ে আনেন। তাবারীর বর্ণনায় তিনি বলেন, এ হলো আনওয়া, মানে নক্ষত্র অস্ত যাওয়া নিয়ে তাদের কথা। ইবন কাসীর কথাটা পুরো দেন: যারা বলে, অমুক অমুক নক্ষত্রের কারণে আমরা বৃষ্টি পেয়েছি। বাগাভী তাদের অকৃতজ্ঞতা বলতে এই কথাটাকেই বোঝান, মুয়াসসার একে আনে উদাহরণ হিসেবে। কুরতুবীর উদ্ধৃতিতে নাহহাস বলেন, এখানে কুফর মানে যে এই কথাটাই, তা নিয়ে তাফসীরকারদের মধ্যে কোনো মতভেদ তাঁর জানা নেই। তবে কুরতুবীর নিজের প্রথম ব্যাখ্যা ছিল আলাদা। তাই দুটোই এখানে রাখা হলো।"
+          },
+          {
+            "en": "Ibn Kathir supports 'Ikrimah with a narration in Muslim's Sahih (71), which al-Baghawi also brings through Malik from Zayd ibn Khalid al-Juhani (RA). Its scene is the dawn prayer at al-Hudaybiyah after a rainy night. Its gist is that one rain found two kinds of speaker: those who credited it to Allah's bounty and mercy, and those who credited a star. Al-Bukhari's wording of it is given in full with 10:21. What is wrong in such a sentence, and why naming a season is something else, is explained with 56:82. The narration does not name our verse.",
+            "bn": "ইকরিমার কথার সমর্থনে ইবন কাসীর আনেন সহীহ মুসলিমের একটি বর্ণনা (৭১)। বাগাভীও তা এনেছেন মালিকের সূত্রে, যায়দ ইবন খালিদ আল-জুহানী (রাঃ) থেকে। ঘটনাটা হুদাইবিয়ার, বৃষ্টিভেজা রাতের পর ফজরের নামাযের। সারকথা হলো, একই বৃষ্টি, তার পর শোনা গেল দুই রকম কথা। কেউ বৃষ্টির কৃতিত্ব দিল আল্লাহর অনুগ্রহ আর রহমতকে, কেউ দিল নক্ষত্রকে। বুখারীর ভাষ্যে পুরোটা আছে ১০:২১ আয়াতের সঙ্গে। এমন কথায় দোষটা কোথায়, আর মৌসুমের নাম নেওয়া কেন আলাদা ব্যাপার, তা বলা আছে ৫৬:৮২ আয়াতে। বর্ণনাটি আমাদের আয়াতের নাম নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Fridays Over Madinah",
+          "bn": "মদীনার আকাশে দুই জুমা"
+        },
+        "p": [
+          {
+            "en": "A general narration, which none of these commentaries attaches to the verse, shows rain being moved. Al-Bukhari records from Anas ibn Malik (RA), in his Sahih (1033), that a year of hunger struck people in the Prophet's ﷺ lifetime. On a Friday a Bedouin asked him to pray for rain, and it rained until the next Friday. Another wording of that first Friday is told with 42:28. Then the same man, or someone else, stood up and said that houses had collapsed and livestock had drowned, and asked him to pray.",
+            "bn": "বৃষ্টি কীভাবে সরে যায়, তা দেখায় একটি সাধারণ বর্ণনা। এই তাফসীরগুলোর কোনোটিই একে এ আয়াতের সঙ্গে জোড়েনি। বুখারী তাঁর সহীহতে (১০৩৩) আনাস ইবন মালিক (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ-এর জীবদ্দশায় এক বছর মানুষ অনাহারে পড়েছিল। এক জুমায় এক বেদুঈন তাঁকে বৃষ্টির জন্য দোয়া করতে বলল। বৃষ্টি চলল পরের জুমা পর্যন্ত। সেই প্রথম জুমার কথা অন্য ভাষ্যে আছে ৪২:২৮ আয়াতের সঙ্গে। এরপর সেই লোক বা অন্য কেউ দাঁড়িয়ে জানাল, ঘরবাড়ি ধসে গেছে, পশু ডুবে গেছে। সে তাঁকে দোয়া করতে বলল।"
+          },
+          {
+            "en": "It goes on: \"So Allah's Messenger (ﷺ) raised both his hands and said, 'O Allah! Around us and not on us.' Whichever side the Prophet (ﷺ) directed his hand, the clouds dispersed from there till a hole (in the clouds) was formed over Medina. The valley of Qanat remained flowing (with water) for one month and none, came from outside who didn't talk about the abundant rain.\" The quotation is the closing part of the narration, and its place in al-Bukhari's Sahih is its standing.",
+            "bn": "বর্ণনাটি এরপর বলে: \"তখন আল্লাহর রাসূল ﷺ তাঁর দুই হাত তুলে বললেন, 'হে আল্লাহ! আমাদের আশপাশে, আমাদের ওপরে নয়।' তিনি আকাশের যে দিকেই হাত দিয়ে ইশারা করলেন, সেদিকের মেঘ সরে গেল, শেষে মদীনার ওপরটা হয়ে গেল মেঘের মাঝে এক ফাঁকা গর্তের মতো। কানাত উপত্যকা একটা মাস ধরে বইতে থাকল। যেদিক থেকেই কেউ এসেছে, সে প্রচুর বৃষ্টির কথাই বলেছে\" (আমাদের অনুবাদ)। উদ্ধৃতিটি বর্ণনার শেষ অংশ। বুখারীর সহীহতে জায়গা পাওয়াই এর মান।"
+          },
+          {
+            "en": "As a reader's remark: the same rain was rescue on one Friday and hardship by the next, and the prayer did not ask for the gift to end. It asked for it to fall around them instead. And the town that knew both the hunger and the flood was the Prophet's own ﷺ. Nothing in this narration treats either one as a verdict on the people who lived through it.",
+            "bn": "পাঠক হিসেবে চোখে পড়ে, একই বৃষ্টি এক জুমায় ছিল উদ্ধার, পরের জুমায় হয়ে গেল কষ্ট। তবু দোয়াটা দান বন্ধ করার জন্য ছিল না। ছিল দানটা যেন তাঁদের আশপাশে গিয়ে পড়ে। আর যে শহর ক্ষুধাও দেখল, প্লাবনও দেখল, সেটি নবী ﷺ-এর নিজের শহর। সেই দিনগুলো যাঁরা পার করেছেন, এই বর্ণনার কোথাও ক্ষুধা বা প্লাবনকে তাঁদের ওপর কোনো রায় হিসেবে দেখানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My First Words When It Rains",
+          "bn": "বৃষ্টি নামলে মুখের প্রথম কথা"
+        },
+        "p": [
+          {
+            "en": "Most people refused: that is the Qur'an's own description, and it describes what it describes. It licenses nothing against any living person or community. It gives no one the right to count a neighbour among the refusers, or to explain someone else's drought or flood to them as their sin. At-Tabari's gloss, a denial of favours received, is better used as a mirror. A believer, too, can take Allah's gifts all day and mention only the forecast or his own hard work.",
+            "bn": "বেশির ভাগ মানুষ মানল না: এ কুরআনের নিজের বর্ণনা, যাদের কথা বলছে তাদের কথাই বলছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। প্রতিবেশীকে অস্বীকারকারীদের দলে গোনার অধিকারও কাউকে দেয় না, অন্যের খরা বা বন্যাকে তার গুনাহ বলে বোঝানোর অধিকারও না। তাবারীর ব্যাখ্যা হলো, পাওয়া নিয়ামত অস্বীকার করা। এ ব্যাখ্যা আয়না হিসেবেই বেশি কাজে লাগে। মুমিনও সারা দিন আল্লাহর দান নিয়ে মুখে শুধু পূর্বাভাস বা নিজের খাটুনির কথা বলতে পারেন।"
+          },
+          {
+            "en": "So let the next rain find a sentence ready. Name the One who sent it before you say anything about the roads; the short prayer the Prophet ﷺ used to say on seeing rain is with 6:99. If the cloud passes you by, be glad for the field it reached, look honestly at yourself, and ask for your share. And if water has reached you while someone nearby is still waiting, pass some of it on. He turns His gifts about among people, and your hands may be one of the ways.",
+            "bn": "তাই পরের বৃষ্টির জন্য একটা কথা তৈরি রাখুন। রাস্তাঘাটের কথা তোলার আগে নাম নিন তাঁর, যিনি পাঠালেন। বৃষ্টি দেখে নবী ﷺ যে ছোট্ট দোয়া পড়তেন, তা আছে ৬:৯৯ আয়াতের সঙ্গে। মেঘ আপনাকে পাশ কাটিয়ে গেলে যে জমিতে পৌঁছাল তার জন্য খুশি হোন, সৎভাবে নিজের দিকে তাকান, আর নিজের ভাগটুকু চান। আর আপনার কাছে পানি এসেছে, অথচ কাছেই কেউ এখনো অপেক্ষায়, তবে তাকে কিছুটা এগিয়ে দিন। তিনি মানুষের মাঝে তাঁর দান ঘুরিয়ে ঘুরিয়ে দেন। আপনার হাতও তার একটা পথ হতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "25:51": {
     "sections": [
       {

@@ -78721,6 +78721,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one holds tomorrow but Allah. Stop looking for it in those who do not have it, ask the One who does, and be ready for a day that gives no notice.",
     "lessonBn": "আগামীকালের খবর আল্লাহ ছাড়া কারও হাতে নেই। যাদের কাছে নেই, তাদের কাছে তা খোঁজা ছেড়ে দিন। যাঁর কাছে আছে, তাঁর কাছেই চান, আর যে দিন আগাম জানিয়ে আসবে না তার জন্য তৈরি থাকুন।"
+  },
+  "25:50": {
+    "reflectionEn": "A cloud crosses my street without stopping and empties itself over the next district. Another day it is the other way round. This verse says the going and coming is no accident: Allah turns the gift about among people, and He does it so that we will remember. The ones who got the rain have someone to thank. The ones who are still waiting have someone to ask. Yet most people, the verse says, answer with nothing but denial. I would like to think that means others. But how often does rain reach me and get only a complaint about wet shoes, or a nod to the season? The gift moved on purpose. Did anything in me move when it came?",
+    "reflectionBn": "এক টুকরো মেঘ আমার গলির ওপর দিয়ে না থেমে চলে যায়, তারপর পাশের এলাকায় গিয়ে সবটুকু ঢেলে দেয়। আরেক দিন হয় উল্টোটা। এ আয়াত বলছে, এই আসা-যাওয়া এমনি এমনি ঘটে না। আল্লাহই দানটা মানুষের মাঝে ঘুরিয়ে ঘুরিয়ে দেন, যাতে আমাদের মনে পড়ে। যে বৃষ্টি পেল, তার শুকরিয়া জানানোর একজন আছেন। যে এখনো অপেক্ষায়, তার চাওয়ার একজন আছেন। অথচ আয়াত বলছে, বেশির ভাগ মানুষের জবাব কেবল অস্বীকার। ভাবতে ভালো লাগে, কথাটা অন্যদের নিয়ে। কিন্তু কতবার বৃষ্টি এসেছে, আর আমি শুধু ভেজা জুতো নিয়ে বিরক্ত হয়েছি, কিংবা বলেছি মৌসুমটাই এমন! দানটা ঘুরেছে উদ্দেশ্য নিয়ে। সে যখন এল, আমার ভেতরে কি কিছু নড়ল?",
+    "pointsEn": [
+      "What was the first sentence I said the last time it rained, and whom did it credit?",
+      "Which gift comes to me so regularly that remembering its Giver now takes effort?",
+      "When something good passes me by and reaches someone else, can I be glad for them and still ask Allah for my share?",
+      "In a dry stretch of my own life, do I look honestly at myself, or only look for someone to blame?",
+      "What has Allah placed with me that could be passed on to someone who is still waiting?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন বৃষ্টি হলো, আমার মুখের প্রথম কথাটা কী ছিল? তাতে কৃতিত্বটা কাকে দিয়েছিলাম?",
+      "কোন নিয়ামত এত নিয়মিত আসে যে তার দাতাকে মনে করতে এখন আমার চেষ্টা লাগে?",
+      "ভালো কিছু আমাকে পাশ কাটিয়ে অন্যের কাছে গেলে আমি কি তার জন্য খুশি হতে পারি, আবার নিজের ভাগটুকুও আল্লাহর কাছে চাইতে পারি?",
+      "নিজের জীবনের খরার সময়ে আমি কি সৎভাবে নিজের দিকে তাকাই, নাকি শুধু দোষ দেওয়ার মতো কাউকে খুঁজি?",
+      "আল্লাহ আমার কাছে এমন কী রেখেছেন, যা এখনো অপেক্ষায় থাকা কারও হাতে তুলে দেওয়া যায়?"
+    ],
+    "lessonEn": "Allah turns His gifts about among people so that they remember Him: thank Him when the rain reaches you, turn back to Him when it does not, and credit no one else.",
+    "lessonBn": "আল্লাহ মানুষের মাঝে তাঁর দান ঘুরিয়ে ঘুরিয়ে দেন, যাতে তারা তাঁকে মনে করে। বৃষ্টি এলে তাঁর শুকরিয়া করুন, না এলে তাঁর দিকেই ফিরুন, আর দানের কৃতিত্ব কখনো অন্য কিছুকে দেবেন না।"
   }
 };
 
