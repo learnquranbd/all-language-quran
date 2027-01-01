@@ -79041,6 +79041,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bring what you cannot understand to Allah as an honest question, and let your heart rest on this: He creates what He wills, with the usual means or without them.",
     "lessonBn": "যা বুঝতে পারছেন না, তা খোলা মনে আল্লাহর কাছেই জিজ্ঞেস করুন। আর মনকে স্থির রাখুন এই কথায়: তিনি যা চান সৃষ্টি করেন, চেনা উপায়ে হোক বা উপায় ছাড়া।"
+  },
+  "2:147": {
+    "reflectionEn": "Seven words, and they come at a hard moment. People have been arguing about which way to pray, and some who knew the truth have kept it to themselves. The reply is short. It says where truth comes from: your Lord, the One who has been bringing you up all along. So the truth does not hang on who agrees with it, who hides it, or how I happen to feel tonight. Never be among the doubters is no ban on asking. A question carried all the way to its answer is a road to certainty. What wears me down is something else: sure in the morning, unsure by evening, and never once sitting down to think it through.",
+    "reflectionBn": "মাত্র সাতটি শব্দ, এসেছে এক কঠিন সময়ে। কোন দিকে ফিরে নামায হবে, তা নিয়ে তর্ক চলছে। সত্যটা জেনেও কেউ কেউ চেপে গেছে। জবাবটা ছোট। সত্য কোথা থেকে আসে, শুধু সেটুকুই বলে দেয়: আপনার রবের কাছ থেকে, যিনি শুরু থেকে আপনাকে লালন করে আসছেন। তাই কে মানল, কে লুকাল, কিংবা আজ রাতে আমার মন কেমন, সত্য এসবের উপর ঝুলে নেই। সন্দেহকারীদের দলে না যাওয়ার মানে প্রশ্ন করা বারণ, তা নয়। যে প্রশ্ন জবাব পর্যন্ত পৌঁছায়, তা ইয়াকীনেরই রাস্তা। আমাকে ক্ষয় করে অন্য জিনিস: সকালে নিশ্চিত, সন্ধ্যায় দোটানা, অথচ একবারও বসে ভেবে দেখা হয় না।",
+    "pointsEn": [
+      "Which truth do I hold firmly until someone I admire disagrees with it?",
+      "Is there a question about my faith that I keep circling and have never taken to anyone who knows?",
+      "When did I last sit with a few verses long enough to understand them, and not only to finish them?",
+      "Do I hear the commands of Allah as coming from the One who raises and cares for me, or only as rules?",
+      "When someone brings me an honest doubt, do I make it easier or harder for them to ask again?"
+    ],
+    "pointsBn": [
+      "কোন সত্যটা আমি শক্ত করে ধরে রাখি, কিন্তু পছন্দের কেউ দ্বিমত করলেই হাত আলগা হয়ে যায়?",
+      "ঈমান নিয়ে এমন কোনো প্রশ্ন কি আছে, যা মনে মনে ঘুরপাক খায়, অথচ জানেন এমন কারও কাছে কখনো নিয়ে যাইনি?",
+      "শেষ কবে কয়েকটা আয়াত নিয়ে বসেছি বোঝার জন্য, কেবল পড়া শেষ করার জন্য নয়?",
+      "আল্লাহর আদেশ কি আমি শুনি এমন একজনের কথা হিসেবে যিনি আমাকে লালন করেন, নাকি শুধু নিয়মকানুন হিসেবে?",
+      "কেউ যখন মনের খাঁটি একটা সংশয় নিয়ে আমার কাছে আসে, আবার জিজ্ঞেস করা তার জন্য আমি সহজ করে দিই, না কঠিন?"
+    ],
+    "lessonEn": "Truth is safe because it comes from your Lord; when your heart wavers, think and ask until you are sure, and do not make a home in doubt.",
+    "lessonBn": "সত্য নিরাপদ, কারণ তা আপনার রবের কাছ থেকে আসে; মন দুলে উঠলে ভাবুন আর জিজ্ঞেস করুন যতক্ষণ না নিশ্চিত হন, সন্দেহের মধ্যে ঘর বাঁধবেন না।"
   }
 };
 

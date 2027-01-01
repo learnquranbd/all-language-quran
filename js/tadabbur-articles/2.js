@@ -16107,6 +16107,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:147": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words Between Two Verses",
+          "bn": "দুই আয়াতের মাঝে সাতটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Al-haqqu min rabbika fa-la takunanna mina l-mumtarin: the truth is from your Lord, so never be among the doubters. The verse has seven words and stands between two longer ones. 2:146 has just told of a group who hide the truth while they know it. 2:148 will call the believers to race toward good deeds. Between the hiding and the racing comes this short sentence about where truth is from. A listener who has just heard that people can hide a truth now hears that its source is out of their reach.",
+            "bn": "আল হাক্কু মির রাব্বিকা ফালা তাকূনান্না মিনাল মুমতারীন: সত্য আপনার রবের কাছ থেকে, তাই কখনো সন্দেহকারীদের দলে থাকবেন না। আয়াতটিতে সাতটি শব্দ, দুপাশে দুটি লম্বা আয়াত। একটু আগে ২:১৪৬ এমন এক দলের কথা বলেছে, যারা জেনেশুনে সত্য লুকায়। সামনে ২:১৪৮ মুমিনদের ডাকবে ভালো কাজে এগিয়ে যাওয়ার প্রতিযোগিতায়। লুকানো আর দৌড়ের মাঝখানে এই ছোট বাক্য, সত্য কোথা থেকে আসে তা জানাতে। মানুষ সত্য লুকাতে পারে, শ্রোতা এইমাত্র তা শুনেছেন। এবার শুনলেন, সত্যের উৎস তাদের নাগালের বাইরে।"
+          },
+          {
+            "en": "The word al-haqq runs through the whole passage. In 2:144 those who were given the Book know that it is the truth from their Lord. In 2:146 a group of them hides the truth. Here the truth is from your Lord, and 2:149 will say the same about turning to the Sacred Mosque. Ibn Kathir tells what this verse does among them: Allah makes His Prophet ﷺ and the believers firm, and informs them that what the Messenger ﷺ brought is the truth, with no uncertainty and no doubt in it.",
+            "bn": "আল-হাক্ক, মানে সত্য, শব্দটা পুরো আলোচনা জুড়েই ঘুরেফিরে আসে। ২:১৪৪ আয়াতে যাদের কিতাব দেওয়া হয়েছে তারা জানে, এ তাদের রবের কাছ থেকে আসা সত্য। ২:১৪৬ আয়াতে তাদেরই একটি দল সত্য লুকায়। এখানে সত্য আপনার রবের কাছ থেকে, আর মাসজিদুল হারামের দিকে ফেরা নিয়ে ২:১৪৯ একই কথা বলবে। এদের মাঝে এ আয়াতের কাজ কী, ইবন কাসীর তা জানান: আল্লাহ তাঁর নবী ﷺ ও মুমিনদের মন মজবুত করছেন। তাঁদের জানাচ্ছেন, রাসূল ﷺ যা এনেছেন তা-ই সত্য, তাতে কোনো সংশয় নেই, সন্দেহও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Qiblah, or Everything Sent",
+          "bn": "শুধু কিবলা, নাকি পুরো ওহি"
+        },
+        "p": [
+          {
+            "en": "Which truth is meant? At-Tabari begins with a wide sentence: know, O Muhammad, that the truth is what your Lord has taught you and what has come to you from Him. Then he ties it to the setting. This is news from Allah that the direction He turned His Prophet ﷺ toward is the true qiblah, the one kept by Ibrahim (AS) and the prophets after him. He relays from ar-Rabi': do not be in doubt, for it is your qiblah and the qiblah of the prophets before you. Al-Qurtubi too takes the truth here as facing the Ka'bah.",
+            "bn": "কোন সত্যের কথা হচ্ছে? তাবারী শুরু করেন চওড়া একটা বাক্য দিয়ে: হে মুহাম্মাদ, জেনে রাখুন, সত্য তা-ই যা আপনার রব আপনাকে জানিয়েছেন, যা তাঁর কাছ থেকে আপনার কাছে এসেছে। তারপর কথাটাকে তিনি প্রসঙ্গের সঙ্গে বাঁধেন। আল্লাহ খবর দিচ্ছেন, নবী ﷺ-কে তিনি যেদিকে ফিরিয়েছেন সেটাই আসল কিবলা, ইবরাহীম (আঃ) ও তাঁর পরের নবীদের কিবলা। রাবী' থেকে তিনি বর্ণনা করেন: সন্দেহে থাকবেন না, এ আপনার কিবলা, আপনার আগের নবীদেরও কিবলা। কুরতুবীর মতেও এখানে সত্য মানে কাবার দিকে মুখ করা।"
+          },
+          {
+            "en": "Others leave the word as wide as the revelation. The Muyassar says that what has been sent down to you, O Prophet, is the truth from your Lord, and Ibn Kathir speaks of all that the Messenger ﷺ brought. As-Sa'di goes further: this deserves the name of truth more than anything else, because of what it holds, its lofty aims, its good commands, its purifying of souls and its urging them toward what benefits them and away from what harms. The two scopes differ and are left as they stand, though the qiblah is itself part of what was revealed.",
+            "bn": "অন্যরা শব্দটাকে ওহির মতোই বিস্তৃত রাখেন। মুয়াসসার বলে, হে নবী, আপনার কাছে যা নাযিল হয়েছে তা-ই আপনার রবের কাছ থেকে আসা সত্য। ইবন কাসীরের কথাও রাসূল ﷺ যা কিছু এনেছেন তার সবটা নিয়ে। সা'দী আরও এগিয়ে যান: সত্য নামটা সবচেয়ে বেশি মানায় একেই। কারণ এর ভেতরে আছে উঁচু লক্ষ্য, সুন্দর আদেশ আর মনের পরিশুদ্ধি। যা উপকারী, এ মনকে সেদিকে টানে; যা ক্ষতিকর, তা থেকে সরায়। দুই ব্যাখ্যার পরিধি আলাদা, এখানে সেভাবেই রাখা হলো। তবে কিবলার আদেশও তো ওহিরই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth Known by Its Source",
+          "bn": "উৎস দিয়ে সত্য চেনা"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an holds both scopes together. It explains the truth that some people hid as the new ruling on the qiblah. Then it adds that the words may also be taken in a general sense, as a definition of what truth is: that alone is truth which comes from Allah. Whoever has understood this, it says, can never let himself be in doubt about this particular truth, or about any other that Allah has revealed to a prophet. So the verse settles one question and hands over a measure for the rest.",
+            "bn": "মাআরিফুল কুরআন দুটি পরিধিকেই জায়গা দেয়। যে সত্য কিছু লোক লুকিয়েছিল, তার ব্যাখ্যায় সে বলে কিবলার নতুন বিধানের কথা। তারপর যোগ করে, কথাটাকে সাধারণ অর্থেও নেওয়া যায়, সত্য কাকে বলে তার সংজ্ঞা হিসেবে: সত্য কেবল তা-ই, যা আল্লাহর কাছ থেকে আসে। কথাটা যে বুঝেছে, সে এই বিশেষ সত্য নিয়ে কখনো সন্দেহে পড়তে পারে না। কোনো নবীর কাছে আল্লাহর পাঠানো অন্য কোনো সত্য নিয়েও না। এভাবে পড়লে আয়াতটি একটি প্রশ্নের মীমাংসা করে, আবার বাকি সব প্রশ্নের জন্য মাপকাঠিও হাতে দেয়।"
+          },
+          {
+            "en": "Two of the commentators sharpen this with a contrast. At-Tabari says the truth is what your Lord taught you, not what the Jews and the Christians say to you; al-Qurtubi says, not what the Jews told you about their qiblah. They are describing an argument of that time over one act of worship. The verse itself names no people. It licenses nothing against any living person or community, no insult, no harm and no suspicion. The disputes around the change are told in the reflections on 2:142 and 2:145, and who hid what in the one on 2:146.",
+            "bn": "দুজন তাফসীরকার কথাটা স্পষ্ট করেন তুলনা টেনে। তাবারী বলেন, সত্য তা-ই যা আপনার রব জানিয়েছেন, ইহুদি ও খ্রিস্টানরা আপনাকে যা বলে তা নয়। কুরতুবী বলেন, ইহুদিরা তাদের কিবলা নিয়ে আপনাকে যা জানিয়েছে তা নয়। তাঁরা বলছেন সে সময়ের এক বিতর্কের কথা, একটিমাত্র ইবাদত নিয়ে। আয়াত নিজে কোনো জাতির নাম নেয় না। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না: অপমান নয়, ক্ষতি নয়, সন্দেহও নয়। কিবলা বদলের বিতর্ক আছে ২:১৪২ ও ২:১৪৫ আয়াতের আলোচনায়, আর কে কী লুকিয়েছিল তা ২:১৪৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Ways the Sentence Stands",
+          "bn": "বাক্যটি দাঁড়ায় তিনভাবে"
+        },
+        "p": [
+          {
+            "en": "The Arabic opens on a noun with no verb in sight, and al-Qurtubi lists three ways to account for it. Al-haqq may be the subject: the truth is from your Lord. It may be the predicate of a subject left unspoken: it is the truth, from your Lord. Or an unspoken verb may stand before it: the truth has come to you from your Lord. Al-Baghawi gives the last two, putting this is the truth first and adding the other with the words it is said. None of the three changes who the truth comes from.",
+            "bn": "আরবি বাক্যটি শুরু হয় একটি বিশেষ্য দিয়ে, কোনো ক্রিয়া চোখে পড়ে না। কুরতুবী এর তিনটি ব্যাখ্যা দেন। আল-হাক্ক নিজেই উদ্দেশ্য হতে পারে: সত্য আপনার রবের কাছ থেকে। আবার উদ্দেশ্যটা না-বলা থাকতে পারে, আর এ শব্দ তার খবর: এটাই সত্য, আপনার রবের কাছ থেকে। কিংবা আগে একটা ক্রিয়া উহ্য থাকতে পারে: আপনার রবের কাছ থেকে আপনার কাছে সত্য এসেছে। বাগাভী শেষের দুটি দেন। 'এটাই সত্য' তিনি আগে রাখেন, অন্যটি আনেন 'বলা হয়েছে' বলে। তিনটির কোনোটিতেই বদলায় না সত্য কার কাছ থেকে এসেছে।"
+          },
+          {
+            "en": "Each parsing does bring out a shade, as this page hears them. The first defines: truth, wherever it is found, is from Him. The second points at something just mentioned: that is the truth. The third tells of an arrival, and 10:94 says it aloud, the truth has come to you from your Lord. Al-Qurtubi also passes on a remark of an-Nahhas about position. In 21:24 the same word, al-haqq, comes in the middle of a verse, as the thing most of them do not know. Here it begins one.",
+            "bn": "তবে প্রতিটি ব্যাখ্যায় অর্থের একটু আলাদা আভা ফোটে, অন্তত এই লেখার কাছে তা-ই মনে হয়। প্রথমটি সংজ্ঞা দেয়: সত্য যেখানেই থাকুক, তা তাঁরই কাছ থেকে। দ্বিতীয়টি এইমাত্র বলা কথার দিকে আঙুল তোলে: ওটাই সত্য। তৃতীয়টি জানায় পৌঁছানোর খবর। ১০:৯৪ আয়াতে সে কথা মুখ ফুটেই বলা আছে: আপনার রবের কাছ থেকে আপনার কাছে সত্য এসে গেছে। শব্দের জায়গা নিয়ে নাহহাসের একটি মন্তব্যও কুরতুবী তুলে ধরেন। ২১:২৪ আয়াতে একই শব্দ আল-হাক্ক আছে আয়াতের মাঝখানে, অধিকাংশ লোক যা জানে না তা বোঝাতে। এখানে শব্দটি দিয়েই আয়াতের শুরু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the One Who Nurtures",
+          "bn": "যিনি লালন করেন, তাঁর কাছ থেকে"
+        },
+        "p": [
+          {
+            "en": "The verse could have named Allah. It says your Lord, rabbika, and as-Sa'di stops at that word. This is the truth, he says, because it issues from your Lord, and part of His nurturing of you is that He sent down to you this Qur'an, in which there is nurture for minds and souls and every kind of benefit. He hears in Rabb its sense of tarbiyah, bringing someone up with care. On this reading the truth arrives as part of that care, from the Lord who already knows what His servant needs.",
+            "bn": "আয়াতে আল্লাহর নাম আসতে পারত। এসেছে রাব্বিকা, আপনার রব। সা'দী এ শব্দেই থামেন। তিনি বলেন, এ সত্য, কারণ এসেছে আপনার রবের কাছ থেকে। তিনি যে আপনাকে লালন করেন, তারই অংশ হলো আপনার উপর এই কুরআন নাযিল করা, যার ভেতরে আছে বুদ্ধি ও মনের লালন আর সব রকমের কল্যাণ। রব শব্দে তিনি তারবিয়াতের অর্থ শোনেন, যত্ন করে বড় করে তোলা। এভাবে পড়লে সত্য আসে সেই যত্নেরই অংশ হয়ে, এমন রবের কাছ থেকে যিনি আগেই জানেন তাঁর বান্দার কী দরকার।"
+          },
+          {
+            "en": "What follows is this page's own reflection, not a commentator's. The word Lord changes how the second half sounds. Had the sentence only laid down a fact, never be among the doubters could be heard as a bare order. After your Lord, it sounds like reassurance from the One who has looked after you until now. A believer in the rows, told to turn while others object, may well ask whether the ground will shift again. The verse recalls who gives the direction. The qiblah changed; the Lord who gave both directions did not.",
+            "bn": "এরপরের কথাগুলো এই লেখার নিজের ভাবনা, কোনো তাফসীরকারের নয়। রব শব্দটা আয়াতের দ্বিতীয় অংশের সুরও বদলে দেয়। শুধু একটা তথ্য জানানো হলে 'সন্দেহকারীদের দলে থাকবেন না' কথাটা শুকনো হুকুমের মতো শোনাতে পারত। কিন্তু 'আপনার রব' বলার পর তা শোনায় আশ্বাসের মতো, সেই সত্তার কাছ থেকে যিনি এতদিন আগলে রেখেছেন। কাতারে দাঁড়ানো কোনো মুমিনকে দিক বদলাতে বলা হলো, আর চারপাশে লোকে আপত্তি তুলছে। তার মনে প্রশ্ন আসতেই পারে: পায়ের নিচের মাটি কি আবার সরবে? আয়াত মনে করিয়ে দেয়, দিকটা কে দিচ্ছেন। কিবলা বদলেছে। যে রব দুটি দিকই দিয়েছেন, তিনি বদলাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Mind, Pulled Two Ways",
+          "bn": "এক মনে দুই দিকের টান"
+        },
+        "p": [
+          {
+            "en": "Who are al-mumtarin? Al-Baghawi and the Muyassar answer in a word, the doubters, and at-Tabari has the same from Ibn Zayd. At-Tabari derives the word from miryah, which he says is doubt. Al-Qurtubi describes the state itself. A man is said to have imtara over something when certainty comes to him at one time and doubt at another, and he pushes the one away with the other. The picture is of a mind that keeps answering itself back, and neither side ever settles the matter.",
+            "bn": "মুমতারীন কারা? বাগাভী ও মুয়াসসার এক কথায় জবাব দেন: সন্দেহকারীরা। তাবারীও ইবন যায়দ থেকে তা-ই বর্ণনা করেন। তাবারীর মতে শব্দটি এসেছে মিরইয়াহ থেকে, আর তার মানে সন্দেহ। কুরতুবী বর্ণনা করেন মনের অবস্থাটা। কেউ কোনো বিষয়ে ইমতিরা করেছে বলা হয় তখন, যখন তার কাছে একবার নিশ্চয়তা আসে, আরেকবার সন্দেহ, আর সে একটিকে দিয়ে অন্যটিকে ঠেলে সরায়। এ এমন মনের ছবি, যে নিজেই নিজের কথার পাল্টা জবাব দিয়ে চলে। কোনো পক্ষই শেষ কথা বলার সুযোগ পায় না।"
+          },
+          {
+            "en": "From the same root, al-Qurtubi says, comes mira', wrangling, because each of the two arguing doubts what the other says. So the word reaches from a quarrel inside one person to a quarrel between two. A general narration, not attached to this verse, promises a house in Paradise to the one who gives up such wrangling even when he is right. Abu Dawud records it (4800) from Abu Umamah (RA) and gives no grading; the reflection on 3:105 has its wording. By our own count al-mumtarin itself comes back in 3:60, 6:114 and 10:94 only, each time after the truth has been named.",
+            "bn": "কুরতুবী বলেন, একই মূল থেকে এসেছে মিরা', মানে তর্কাতর্কি। কারণ দুজনের প্রত্যেকেই অন্যজনের কথায় সন্দেহ করে। শব্দটা তাই একজনের মনের ভেতরের ঝগড়া থেকে দুজনের মাঝের ঝগড়া পর্যন্ত ছড়ানো। একটি সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে জোড়া নয়। হক পথে থেকেও যে এমন তর্ক ছেড়ে দেয়, তাতে তার জন্য জান্নাতে একটি ঘরের ওয়াদা আছে। আবু দাউদ (৪৮০০) এটি আবু উমামা (রাঃ) থেকে এনেছেন, মান উল্লেখ করেননি। কথাগুলো আছে ৩:১০৫ আয়াতের আলোচনায়। আমাদের নিজেদের গণনায় মুমতারীন শব্দটি আবার আসে কেবল ৩:৬০, ৬:১১৪ ও ১০:৯৪ আয়াতে, প্রতিবারই সত্যের কথা বলার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Galloping Horse as Witness",
+          "bn": "সাক্ষী এক ছুটন্ত ঘোড়া"
+        },
+        "p": [
+          {
+            "en": "To show that mumtarun means doubters, at-Tabari cites a line by the poet al-A'sha that speaks of a gallop and a mirage. Ibn 'Atiyyah, whom al-Qurtubi quotes, thinks at-Tabari slipped here. Abu 'Ubaydah and others, he says, explained the mumtarun of that line as riders who press their horses with their legs to make them run, as if milking the running out of them. In his view the line holds no sense of doubt at all. Here the dispute is over the witness, not over the verse.",
+            "bn": "মুমতারূন মানে যে সন্দেহকারী, তা দেখাতে তাবারী কবি আল-আ'শার একটি পঙ্‌ক্তি আনেন। তাতে আছে ঘোড়ার ছোটা আর মরীচিকার কথা। কুরতুবী ইবন আতিয়্যার কথা তুলে ধরেন, যাঁর মতে এখানে তাবারীর একটা ভ্রম হয়েছে। ইবন আতিয়্যা বলেন, আবু উবায়দা ও অন্যরা ওই পঙ্‌ক্তির মুমতারূনের ব্যাখ্যা করেছেন এমন সওয়ার হিসেবে, যারা পায়ের চাপে ঘোড়া ছোটায়, যেন দুধ দোহানোর মতো করে তার ভেতর থেকে দৌড় বের করে আনছে। তাঁর মতে পঙ্‌ক্তিটিতে সন্দেহের কোনো অর্থই নেই। এখানে বিরোধ সাক্ষীটি নিয়ে, আয়াতটি নিয়ে নয়।"
+          },
+          {
+            "en": "Al-Qurtubi comes to at-Tabari's defence. Doubt can be found in the line, he says, since the rider may be testing his horse: does it still run as he knew it to, or has something happened to it? Or he has just bought it and gallops it to learn its pace. Al-Qurtubi adds from al-Jawhari that a related verb is used for drawing out a horse's running, with a whip or otherwise, and for stroking a camel's udder so that her milk flows. This page takes one thing from the debate: a doubt that is put to the test is already on its way to an answer.",
+            "bn": "কুরতুবী তাবারীর পক্ষ নেন। তিনি বলেন, পঙ্‌ক্তিতে সন্দেহের অর্থ পাওয়া যায়। হতে পারে সওয়ার তার ঘোড়াকে পরখ করছে: আগে যেমন ছুটত, এখনো কি তেমনই ছোটে, নাকি তার কিছু হয়েছে? কিংবা সবে কিনেছে, তাই দৌড় করিয়ে গতিটা বুঝে নিচ্ছে। জাওহারী থেকে কুরতুবী আরও জানান, একই মূলের একটি ক্রিয়া ব্যবহার হয় চাবুক বা অন্য কিছু দিয়ে ঘোড়ার দৌড় বের করে আনতে, আর উটনীর ওলানে হাত বুলিয়ে দুধ নামাতে। এ আলোচনা থেকে এই লেখা একটি কথাই তুলে নেয়: যে সন্দেহকে পরখ করে দেখা হয়, তা জবাবের পথে পা বাড়িয়েই দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to One Already Certain",
+          "bn": "যিনি নিশ্চিত, তাঁকেই বলা"
+        },
+        "p": [
+          {
+            "en": "Was the Prophet ﷺ in doubt, then, that he should be told not to be? At-Tabari raises the question himself, about the truth from his Lord and about the qiblah. His answer is that the Arabs bring out a command or a prohibition in the form of an address to one person while they mean someone else. He shows it from 33:1 and 33:2, where the Prophet ﷺ is told to fear Allah, not to obey the disbelievers and the hypocrites, and to follow what is revealed to him. There, he says, those meant are his Companions who believed in him.",
+            "bn": "তাহলে নবী ﷺ কি সন্দেহে ছিলেন যে তাঁকে বারণ করতে হলো? প্রশ্নটা তাবারী নিজেই তোলেন, রবের কাছ থেকে আসা সত্য নিয়েও, কিবলা নিয়েও। তাঁর জবাব: আরবরা আদেশ বা নিষেধ করে একজনকে সম্বোধন করে, অথচ বোঝায় অন্য কাউকে। প্রমাণ দেখান ৩৩:১ ও ৩৩:২ থেকে। সেখানে নবী ﷺ-কে বলা হয়েছে আল্লাহকে ভয় করতে, কাফির ও মুনাফিকদের কথা না মানতে, আর তাঁর কাছে যে ওহি আসে তা মেনে চলতে। তাবারী বলেন, সেখানে উদ্দেশ্য তাঁর সাহাবীরা, যাঁরা তাঁর উপর ঈমান এনেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi says it in one line: the address is to the Prophet ﷺ, and what is meant is his community. The Muyassar says the same, that though the words are spoken to the Messenger ﷺ they are directed to the ummah. Ibn Kathir includes both, the Prophet ﷺ and the believers, in the firmness that Allah gives here. They differ a little over how wide the circle is, and none of them says that he doubted. The same way of speaking is explained in the reflections on 2:145 and 10:95.",
+            "bn": "কুরতুবী এক লাইনেই বলেন: সম্বোধন নবী ﷺ-কে, উদ্দেশ্য তাঁর উম্মত। মুয়াসসারও তা-ই বলে: কথাটা রাসূল ﷺ-কে বলা হলেও তা উম্মতের দিকে ফেরানো। আল্লাহ এখানে যে দৃঢ়তা দিচ্ছেন, ইবন কাসীর তাতে দুপক্ষকেই রাখেন, নবী ﷺ-কে এবং মুমিনদের। অর্থাৎ বৃত্তটা কত বড়, তা নিয়ে কথায় সামান্য তফাত আছে। কিন্তু তিনি সন্দেহ করেছিলেন, এ কথা এসব তাফসীরের একটিও বলে না। কথা বলার এই ধরনটির ব্যাখ্যা আছে ২:১৪৫ ও ১০:৯৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Think Until You Are Sure",
+          "bn": "নিশ্চিত হওয়া পর্যন্ত ভাবুন"
+        },
+        "p": [
+          {
+            "en": "What should someone do who does feel the pull? As-Sa'di turns the prohibition into an instruction. Let not the slightest doubt or misgiving about it reach you, he says; rather reflect on it and ponder, until by that you arrive at certainty. Reflection, he adds, is bound to drive doubt away and bring a person to certainty. So his cure for doubt is more thought, given to the revelation itself. Nothing here asks anyone to stop thinking, and an honest question is not condemned.",
+            "bn": "কিন্তু মনে যার সত্যিই টান লাগে, সে কী করবে? সা'দী নিষেধটাকে করণীয় বানিয়ে দেন। তিনি বলেন, এ নিয়ে আপনার মনে যেন সামান্যতম সন্দেহ বা সংশয়ও না আসে; বরং এ নিয়ে চিন্তা করুন, গভীরভাবে ভাবুন, যতক্ষণ না তা দিয়ে ইয়াকীনে পৌঁছে যান। তিনি আরও বলেন, চিন্তাভাবনা সন্দেহ দূর করবেই, আর পৌঁছে দেবে ইয়াকীনে। তাঁর কাছে সন্দেহের ওষুধ তাই আরও বেশি ভাবা, আর সে ভাবনা খোদ ওহি নিয়ে। আয়াত কাউকে ভাবনা থামাতে বলে না। খাঁটি প্রশ্ন নিয়ে যে আসে, এ আয়াত তাকে দোষী করেনি।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. Two general reports, not tied to it, show how questions were met. In Sahih Muslim (132), from Abu Hurayrah (RA), some Companions spoke of thoughts too grave to say aloud, and the Prophet ﷺ told them this was plain faith; the reflection on 7:200 has the wording and its explanation. In Sahih al-Bukhari (103), Ibn Abi Mulaykah says that 'A'ishah (RA) would go back over whatever she did not understand until she understood it. The reflection on 84:8 tells of one such question.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। তবে দুটি সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে বাঁধা নয়, যা দেখায় প্রশ্নকে কীভাবে নেওয়া হতো। সহীহ মুসলিমে (১৩২) আবু হুরায়রা (রাঃ) থেকে: কয়েকজন সাহাবী এমন ভাবনার কথা জানালেন, যা মুখে আনাও ভারী। নবী ﷺ জানালেন, এ তো স্পষ্ট ঈমান। কথাগুলো ও তার ব্যাখ্যা আছে ৭:২০০ আয়াতের আলোচনায়। সহীহ বুখারীতে (১০৩) ইবন আবী মুলাইকা বলেন, আয়েশা (রাঃ) কোনো কথা না বুঝলে বোঝা পর্যন্ত বারবার জিজ্ঞেস করতেন। তেমন একটি প্রশ্নের কথা আছে ৮৪:৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So take one verse that troubles you, or one command you obey with half a heart, and give it an unhurried hour this week. Read what comes before it and after it. Look up what the scholars said. If the question is still there, carry it to someone who knows. When people argue around you, remember where the truth was before the argument began. O Allah, You are my Lord, and the truth is from You. Let it settle in my heart, and when my heart sways, bring me back to You.",
+            "bn": "তাই এ সপ্তাহে একটা আয়াত বেছে নিন, যা আপনাকে ভাবায়, কিংবা এমন একটা আদেশ, যা মানেন আধখানা মন নিয়ে। তাড়াহুড়ো ছাড়া এক ঘণ্টা সময় দিন। আগে-পরের আয়াত পড়ুন। আলেমরা কী বলেছেন দেখুন। তারপরও প্রশ্ন থেকে গেলে এমন কারও কাছে নিয়ে যান যিনি জানেন। আর চারপাশে তর্ক জমে উঠলে মনে রাখুন, তর্ক শুরু হওয়ার আগেও সত্য কোথায় ছিল। হে আল্লাহ, আপনি আমার রব, সত্য আপনারই কাছ থেকে। তাকে আমার মনে থিতু করে দিন। মন যখন দুলে ওঠে, আমাকে আপনার কাছে ফিরিয়ে আনুন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:148": {
     "sections": [
       {
