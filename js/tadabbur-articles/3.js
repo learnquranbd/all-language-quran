@@ -4103,6 +4103,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:47": {
+    "sections": [
+      {
+        "h": {
+          "en": "Her Turn to Speak",
+          "bn": "এবার কথা বললেন মারইয়াম"
+        },
+        "p": [
+          {
+            "en": "Since 3:42 the angels have been speaking and Maryam (AS) has been listening. They have called her by name three times, told her she is chosen, and described a son who will speak in the cradle. Now we hear her own voice, for the first time since 3:37. Qalat rabbi anna yakunu li waladun wa-lam yamsasni bashar: she said, my Lord, how will I have a child when no human being has touched me? The verse runs to twenty-three Arabic words: first her question, then its answer.",
+            "bn": "৩:৪২ থেকে ফেরেশতারা বলে চলেছেন, আর মারইয়াম (আঃ) শুনছেন। তিনবার তাঁকে নাম ধরে ডাকা হয়েছে। জানানো হয়েছে, তাঁকে বেছে নেওয়া হয়েছে। এমন এক ছেলের কথা বলা হয়েছে, যিনি দোলনায় কথা বলবেন। ৩:৩৭ আয়াতের পর এই প্রথম আবার শোনা গেল তাঁর নিজের কণ্ঠ। কালাত রাব্বি আন্না ইয়াকূনু লী ওয়ালাদুন ওয়ালাম ইয়ামসাসনী বাশার: তিনি বললেন, হে আমার রব, আমার সন্তান হবে কীভাবে, অথচ কোনো মানুষ আমাকে স্পর্শ করেনি? আয়াতটিতে আরবি শব্দ তেইশটি। আগে তাঁর প্রশ্ন, তারপর তার জবাব।"
+          },
+          {
+            "en": "Ibn Kathir sets the moment: when she heard the angels give her this good news from Allah, she said it in her munajat, her intimate talk with Him. None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse or gives an occasion for its revelation. The names her son receives belong to 3:45, and his speech to 3:46. The list of what he will be taught begins in 3:48. This verse stands between them, and it holds a single exchange.",
+            "bn": "মুহূর্তটা ইবন কাসীর এভাবে ধরেন: আল্লাহর পক্ষ থেকে ফেরেশতাদের মুখে এই সুসংবাদ শুনে তিনি কথাটা বলেছিলেন তাঁর মুনাজাতে, রবের সঙ্গে একান্ত আলাপে। এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি, নাযিলের আলাদা কোনো উপলক্ষও জানায়নি। ছেলের নাম-পরিচয়ের আলোচনা ৩:৪৫ আয়াতে, তাঁর কথা বলার আলোচনা ৩:৪৬ আয়াতে। তাঁকে কী কী শেখানো হবে, সেই তালিকা শুরু হয় ৩:৪৮ আয়াতে। মাঝখানে এই আয়াত, আর এতে আছে একটিমাত্র প্রশ্নোত্তর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom She Called Rabbi",
+          "bn": "'রাব্বি' বলে কাকে ডাকলেন"
+        },
+        "p": [
+          {
+            "en": "Rabbi means my Lord, yet the commentators do not all hear it addressed to the same listener. Al-Qurtubi explains it as 'O my master' and says she is speaking to Jibril (AS), because when he appeared to her he had said: I am only the messenger of your Lord, to give you a pure boy. That sentence is in 19:19. Al-Baghawi also begins with the address to Jibril, then adds a second view under 'it is said', that she says it to Allah. Ibn Kathir's word munajat, as we read it, leans to that second side.",
+            "bn": "রাব্বি মানে হে আমার রব। তবে কথাটা কাকে বলা, এ নিয়ে সব তাফসীরকার এক কথা বলেন না। কুরতুবী এর অর্থ করেন 'হে আমার মনিব'। তাঁর মতে মারইয়াম (আঃ) কথা বলছেন জিবরীল (আঃ)-এর সঙ্গে। কারণ জিবরীল তাঁর সামনে এসে বলেছিলেন: আমি তো কেবল আপনার রবের দূত, আপনাকে এক পবিত্র ছেলে দিতে এসেছি। বাক্যটি আছে ১৯:১৯ আয়াতে। বাগাভীও শুরু করেন জিবরীলকে সম্বোধনের কথা দিয়ে। তারপর 'বলা হয়' বলে দ্বিতীয় মতটি আনেন: কথাটা তিনি আল্লাহকেই বলছেন। আমরা যেভাবে পড়ি, ইবন কাসীরের 'মুনাজাত' শব্দটি এই দ্বিতীয় দিকেই ঝুঁকে থাকে।"
+          },
+          {
+            "en": "The same spread appears over who answers. The text has only qala, he said, or He said. At-Tabari reads: so Allah said to her. Ibn Kathir reads: the angel said to her, on behalf of Allah, in reply to this question. Al-Muyassar too has the angel speak. Ma'arif al-Qur'an has an angel bring the news and calls the reply the Divine answer. Where the angel speaks, Ibn Kathir says outright that he speaks for Allah, and no commentator here has him answering on his own.",
+            "bn": "জবাব কে দিলেন, সে প্রশ্নেও একই রকম ভিন্নতা। আয়াতে আছে শুধু কালা, বললেন। তাবারীর পাঠ: তখন আল্লাহ তাঁকে বললেন। ইবন কাসীরের পাঠ: এ প্রশ্নের জবাবে ফেরেশতা আল্লাহর পক্ষ থেকে তাঁকে বললেন। মুয়াসসারেও কথা বলছেন ফেরেশতা। মাআরিফুল কুরআনে খবর আনেন ফেরেশতা, আর জবাবকে বলা হয় আল্লাহর জবাব। ফেরেশতা যেখানে কথা বলছেন, সেখানে ইবন কাসীর স্পষ্টই জানান যে তিনি বলছেন আল্লাহর পক্ষ থেকে। ফেরেশতা নিজে থেকে উত্তর দিয়েছেন, এমন কথা এখানে কোনো তাফসীরকার বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wonder, With No Doubt in It",
+          "bn": "বিস্ময় আছে, সন্দেহ নেই"
+        },
+        "p": [
+          {
+            "en": "Is this question a doubt? As-Sa'di answers in so many words. A child, in the usual course, comes only when a human being has touched the mother, so this was her finding it strange; it was not doubt about the power of Allah. Al-Baghawi says she spoke in wonder, because it had not been the custom for a child to be born without a father. Al-Muyassar describes her the same way, as marvelling at the matter. What surprised her was the news. None of them says she questioned the One who sent it.",
+            "bn": "প্রশ্নটা কি সন্দেহ? সা'দী সোজাসুজি জবাব দেন। স্বাভাবিক নিয়মে কোনো মানুষের স্পর্শ ছাড়া সন্তান হয় না। তাই ব্যাপারটা তাঁর কাছে অদ্ভুত লেগেছিল, আল্লাহর ক্ষমতায় সন্দেহ জাগেনি। বাগাভী বলেন, তিনি কথাটা বলেছিলেন বিস্ময়ে, কারণ বাবা ছাড়া সন্তান জন্মানোর রীতি তো ছিল না। মুয়াসসারও একইভাবে বলে, বিষয়টিতে তিনি অবাক হয়েছিলেন। তাঁকে চমকে দিয়েছিল খবরটা। খবর যিনি পাঠিয়েছেন, তাঁকে নিয়ে তিনি প্রশ্ন তুলেছেন, এমন কথা এঁদের কেউ বলেন না।"
+          },
+          {
+            "en": "Others hear less astonishment and more enquiry. At-Tabari explains anna as 'from what direction', and spells out what she was asking: will it be through a husband I am to marry, or will You begin his creation in me without a husband and without any human touching me? Al-Qurtubi passes on, under 'it is said', a view that names the same two ways and opens clearly: she did not think anything remote from the power of Allah, she only wished to know how this child would come. Ma'arif al-Qur'an keeps both, the surprise and the enquiry: would it be a Divine miracle, or would she be asked to marry?",
+            "bn": "অন্যরা এতে বিস্ময়ের চেয়ে জানতে চাওয়াটাই বেশি শোনেন। তাবারীর ব্যাখ্যায় আন্না মানে 'কোন দিক থেকে'। মারইয়াম (আঃ) কী জানতে চাইছিলেন, তিনি তা খুলে বলেন: আমি কি কাউকে বিয়ে করব, আর সেই স্বামীর মাধ্যমে হবে? নাকি স্বামী ছাড়া, কোনো মানুষের স্পর্শ ছাড়াই আপনি আমার মধ্যে তাঁর সৃষ্টি শুরু করবেন? কুরতুবী 'বলা হয়' বলে একটি মত আনেন, যাতে এই দুই সম্ভাবনাই আছে। মতটির শুরুতেই পরিষ্কার কথা: আল্লাহর ক্ষমতার কাছে কিছুই তাঁর অসম্ভব মনে হয়নি, তিনি শুধু জানতে চেয়েছিলেন সন্তানটি কীভাবে আসবে। মাআরিফুল কুরআনে দুটোই আছে, বিস্ময়ও, জানতে চাওয়াও: এ কি আল্লাহর অলৌকিক কাজ হবে, নাকি তাঁকে বিয়ে করতে বলা হবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Modest Word for Touch",
+          "bn": "স্পর্শ: লাজুক একটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Lam yamsasni bashar, no human being has touched me. She states a private fact in three Arabic words and leaves it there. Al-Qurtubi explains the touching as marriage, and then notes that the phrase by itself is wide enough to cover the lawful and the unlawful alike. That is why, he says, the clause she adds in Surah Maryam, nor have I been unchaste, is there for emphasis. Her longer wording is in 19:20. Here the short form is enough, and it already says everything.",
+            "bn": "লাম ইয়ামসাসনী বাশার, কোনো মানুষ আমাকে স্পর্শ করেনি। একান্ত ব্যক্তিগত একটা সত্য তিনি তিনটি আরবি শব্দে বলে থেমে যান। কুরতুবীর ব্যাখ্যায় এখানে স্পর্শ মানে বিয়ের সম্পর্ক। তারপর তিনি খেয়াল করান, শুধু এই কথাটুকুই এত ব্যাপক যে হালাল-হারাম দুটোই এর মধ্যে পড়ে। তাই তাঁর মতে সূরা মারইয়ামে যে বাড়তি কথাটি আছে, আর আমি ব্যভিচারিণীও নই, তা এসেছে জোর দেওয়ার জন্য। সেই লম্বা বাক্যটি ১৯:২০ আয়াতে। এখানে ছোট রূপটিই যথেষ্ট, সবটা এতেই বলা হয়ে গেছে।"
+          },
+          {
+            "en": "Ibn Kathir puts the question into fuller words on her behalf: how can this child come from me when I have no husband, do not intend to marry, and am not unchaste? He then adds hasha lillah, Allah forbid, as though he could not let even the denial pass without honouring her. None of the commentators read here questions her word. The lesson in manners is our own addition, not theirs: when a woman tells us what did and did not happen to her, her own statement deserves a respectful hearing.",
+            "bn": "ইবন কাসীর তাঁর হয়ে প্রশ্নটা আরেকটু খুলে বলেন: এ সন্তান আমার থেকে কীভাবে আসবে, আমার তো স্বামী নেই, বিয়ের ইচ্ছাও নেই, আর আমি চরিত্রহীনও নই? সঙ্গে সঙ্গে জুড়ে দেন হাশা লিল্লাহ, আল্লাহ রক্ষা করুন। যেন অস্বীকারের কথাটুকুও তাঁকে সম্মান না জানিয়ে তিনি লিখতে পারছিলেন না। এখানে পড়া কোনো তাফসীরকারই মারইয়াম (আঃ)-এর কথা নিয়ে প্রশ্ন তোলেন না। এখান থেকে আদবের যে শিক্ষা, তা আমাদের নিজেদের সংযোজন, তাঁদের কথা নয়: কোনো নারী যখন বলেন তাঁর জীবনে কী ঘটেছে আর কী ঘটেনি, তাঁর সেই কথা সম্মানের সঙ্গে শোনা উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Creates, Where He Said Does",
+          "bn": "'করেন' নয়, 'সৃষ্টি করেন'"
+        },
+        "p": [
+          {
+            "en": "The reply begins kadhaliki Allahu yakhluqu ma yasha': thus Allah creates what He wills. In 3:40 Zakariyya (AS) had asked his own anna, and the reply he heard was kadhalika Allahu yaf'alu ma yasha': thus Allah does what He wills. The two sentences are nearly the same, and Ibn Kathir explains the opening of both with nearly the same words: such is the command of Allah, mighty, and nothing is beyond Him. Then one verb changes. Zakariyya (AS), old and with a barren wife, hears does. Maryam (AS) hears creates.",
+            "bn": "জবাবের শুরু: কাযালিকিল্লাহু ইয়াখলুকু মা ইয়াশা, এভাবেই আল্লাহ যা চান সৃষ্টি করেন। ৩:৪০ আয়াতে যাকারিয়া (আঃ)-ও 'আন্না' বলে প্রশ্ন করেছিলেন। তিনি শুনেছিলেন: কাযালিকাল্লাহু ইয়াফআলু মা ইয়াশা, এভাবেই আল্লাহ যা চান করেন। বাক্য দুটি প্রায় একই। দুটির শুরুর অংশ ইবন কাসীর প্রায় একই ভাষায় বোঝান: আল্লাহর নির্দেশ এমনই মহান, কোনো কিছুই তাঁর সাধ্যের বাইরে নয়। তারপর বদলে যায় একটি ক্রিয়া। বৃদ্ধ যাকারিয়া (আঃ), যাঁর স্ত্রী বন্ধ্যা, শোনেন 'করেন'। মারইয়াম (আঃ) শোনেন 'সৃষ্টি করেন'।"
+          },
+          {
+            "en": "Ibn Kathir stops at that change. Allah said plainly here that He creates, he writes, and did not say does, as in the account of Zakariyya (AS), so that no doubtful idea should remain; and He confirmed it with the words that follow, about Be. The next step is ours, drawn from his point: someone who is created is a creature, however wonderful his coming. Other verses answer the claims made about 'Isa (AS) at length, 5:17 and 3:59 among them, and each has its own reflection. Here the point rests on one verb, spoken to his mother.",
+            "bn": "এই বদলটির কাছে এসে ইবন কাসীর থামেন। তিনি লেখেন, এখানে আল্লাহ স্পষ্ট করে বলেছেন যে তিনি সৃষ্টি করেন। যাকারিয়া (আঃ)-এর ঘটনার মতো 'করেন' বলেননি, যাতে কোনো সংশয় বাকি না থাকে। এরপর 'হও' কথাটি দিয়ে তা আরও জোরালো করেছেন। পরের কথাটি আমাদের, তাঁর এই কথা থেকেই নেওয়া: যাঁকে সৃষ্টি করা হয় তিনি সৃষ্টি, তাঁর আগমন যত বিস্ময়করই হোক। ঈসা (আঃ)-কে নিয়ে নানা দাবির বিস্তারিত জবাব আছে অন্য আয়াতে, যেমন ৫:১৭ ও ৩:৫৯। সেগুলোর আলোচনা আলাদা। এখানে কথাটা দাঁড়িয়ে আছে একটি ক্রিয়ার উপর, আর তা বলা হচ্ছে তাঁরই মাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Strange to Stranger Still",
+          "bn": "আশ্চর্য থেকে আরও আশ্চর্যে"
+        },
+        "p": [
+          {
+            "en": "Why does the surah tell of Yahya (AS) first? As-Sa'di finds a wisdom in the order. Allah leads His servants by steps, from what is strange to what is stranger than it. First comes a child born to two parents, one of them aged and the other barren. Then comes something more wonderful: 'Isa (AS), from a mother without a father. The purpose, he says, is to show His servants that He does whatever He intends, that what He wills comes to be, and what He does not will does not.",
+            "bn": "সূরাটি আগে ইয়াহইয়া (আঃ)-এর কথা বলে কেন? এই ক্রমের মধ্যে সা'দী একটা হিকমত খুঁজে পান। আল্লাহ বান্দাদের ধাপে ধাপে নিয়ে যান, আশ্চর্য থেকে আরও আশ্চর্যের দিকে। প্রথমে এমন সন্তান, যাঁর মা-বাবা দুজনই আছেন, তবে একজন বৃদ্ধ, অন্যজন বন্ধ্যা। তারপর তার চেয়েও বিস্ময়কর ঘটনা: ঈসা (আঃ), যাঁর মা আছেন, বাবা নেই। সা'দীর কথায় উদ্দেশ্য হলো বান্দাদের দেখানো, আল্লাহ যা ইচ্ছা করেন তা-ই করেন। তিনি যা চান তা হয়, আর যা চান না তা হয় না।"
+          },
+          {
+            "en": "There is a kindness in teaching this way. The listener does not meet the hardest thing straight away; an easier wonder comes before it and stretches the heart. A third step waits in 3:59, where Adam (AS) comes from dust with no parent at all, though that comparison is this reflection's addition here and not part of as-Sa'di's remark. As-Sa'di also says what certainty does to a person. Whoever is sure that this was created by Him who says Be to whatever He wills, and it is, finds that the strangeness leaves him.",
+            "bn": "এভাবে শেখানোর মধ্যে মমতা আছে। সবচেয়ে কঠিন কথাটা শ্রোতার সামনে একবারে আসে না। আগে আসে তুলনায় সহজ এক বিস্ময়, তাতে মন একটু প্রশস্ত হয়। তৃতীয় ধাপ অপেক্ষা করছে ৩:৫৯ আয়াতে: মাটি থেকে আদম (আঃ), যাঁর মা-বাবা কেউই নেই। তবে এখানে এই তুলনাটা এ আলোচনার নিজের সংযোজন, সা'দীর কথার অংশ নয়। ইয়াকীন মানুষের মধ্যে কী ঘটায়, সা'দী সেটাও বলেন। এ সৃষ্টি তাঁরই, যিনি যা চান তাকে বলেন 'হও' আর তা হয়ে যায়: এ কথায় যার দৃঢ় বিশ্বাস আছে, তার কাছে ব্যাপারটা আর অদ্ভুত লাগে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With a Husband or Without",
+          "bn": "স্বামী থাকুক বা না থাকুক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari turns the reply into a rule about every child. Thus, he says, Allah will create a child from you without any human touching you, and make him a sign and a lesson for people; for He creates what He wills. He gives a child to whom He wills, with a man's part in it or without, and He withholds it from whom He wills among women, even one who has a husband. Nothing He intends to create is difficult for Him. The ordinary birth and the fatherless one both rest on the same will.",
+            "bn": "তাবারী এই জবাব থেকে প্রতিটি সন্তানের জন্য খাটে এমন এক নিয়ম বের করেন। তিনি বলেন, এভাবেই আল্লাহ কোনো মানুষের স্পর্শ ছাড়া আপনার থেকে সন্তান সৃষ্টি করবেন, আর তাঁকে মানুষের জন্য নিদর্শন ও শিক্ষা বানাবেন। কারণ তিনি যা চান সৃষ্টি করেন। যাকে চান সন্তান দেন, পুরুষের মাধ্যমে বা তা ছাড়াই। আবার নারীদের মধ্যে যাকে চান সন্তান দেন না, তার স্বামী থাকলেও। তিনি যা সৃষ্টি করতে চান, তা তাঁর জন্য কঠিন নয়। সাধারণ জন্ম আর বাবা ছাড়া জন্ম, দুটোই দাঁড়িয়ে আছে একই ইচ্ছার উপর।"
+          },
+          {
+            "en": "That middle clause deserves care, because someone reading it may be waiting for a child. At-Tabari speaks of what Allah gives and withholds; he does not say the one from whom it is withheld has done anything wrong. The same words, He creates what He wills, stand in 42:49 just before the gifts of daughters and sons, and the reflection on 42:50 explains why no family's share is a ranking. Ma'arif al-Qur'an says here that He needs no medium and no cause. So we may use every lawful means, and keep our asking for Him.",
+            "bn": "মাঝের কথাটুকু একটু যত্ন নিয়ে পড়া দরকার। যিনি পড়ছেন, তিনি হয়তো নিজেই একটি সন্তানের অপেক্ষায় আছেন। তাবারী বলছেন আল্লাহ কাকে দেন আর কাকে দেন না, সেই কথা। যাকে দেওয়া হয়নি তার কোনো দোষ আছে, এমন কথা তিনি বলেন না। 'তিনি যা চান সৃষ্টি করেন', এই একই কথা আছে ৪২:৪৯ আয়াতে, মেয়ে ও ছেলে দেওয়ার কথার ঠিক আগে। কোনো পরিবারের ভাগ কেন মর্যাদার মাপকাঠি নয়, তা বলা আছে ৪২:৫০ আয়াতের আলোচনায়। মাআরিফুল কুরআন এখানে বলে, আল্লাহর কোনো মাধ্যম বা কারণের দরকার হয় না। তাই হালাল সব উপায় আমরা কাজে লাগাব, আর চাইব কেবল তাঁর কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Gap After the Command",
+          "bn": "নির্দেশের পর দেরি নেই"
+        },
+        "p": [
+          {
+            "en": "Idha qada amran fa-innama yaqulu lahu kun fa-yakun: when He decrees a matter, He only says to it, Be, and it is. Ibn Kathir takes this as the confirmation of creates: the thing is not delayed at all but exists right after the command, with no interval. He sets 54:50 beside it, Our command is but one, like a glance of the eye. At-Tabari passes on, through Ibn Ishaq, the gloss of Muhammad ibn Ja'far ibn az-Zubayr: He makes what He wants and creates what He wills, human or other than human, and it becomes what He wanted.",
+            "bn": "ইযা কাদা আমরান ফাইন্নামা ইয়াকূলু লাহু কুন ফাইয়াকূন: তিনি যখন কোনো বিষয় স্থির করেন, তাকে শুধু বলেন, হও, আর তা হয়ে যায়। ইবন কাসীরের মতে এ কথা 'সৃষ্টি করেন' কথাটিকেই জোরালো করে: জিনিসটা একটুও পিছিয়ে থাকে না, নির্দেশের ঠিক পরেই অস্তিত্বে আসে, মাঝে কোনো ফাঁক নেই। পাশে তিনি রাখেন ৫৪:৫০ আয়াত: আমার নির্দেশ তো একটিই, চোখের পলকের মতো। তাবারী ইবন ইসহাকের সূত্রে আনেন মুহাম্মাদ ইবন জাফর ইবন যুবাইরের ব্যাখ্যা: তিনি যা চান করেন, যা ইচ্ছা সৃষ্টি করেন, মানুষ হোক বা অন্য কিছু, আর তা তেমনই হয় যেমন তিনি চেয়েছেন।"
+          },
+          {
+            "en": "The sentence comes back in other settings: after the making of the heavens and the earth in 2:117, after the denial that Allah has a son in 19:35, after life and death in 40:68. Those reflections unfold its wording, so it is not done again here. What is particular to 3:47 is the listener. Here the sentence is an answer to one woman's question about her own life. Al-Baghawi closes it with two quiet words, kama yurid, as He wills. She is not told the method. She is told whose matter it is.",
+            "bn": "এই বাক্য আরও কয়েক জায়গায় ফিরে আসে: ২:১১৭ আয়াতে আসমান ও জমিন সৃষ্টির পর, ১৯:৩৫ আয়াতে আল্লাহর সন্তান থাকার কথা নাকচ করার পর, ৪০:৬৮ আয়াতে জীবন ও মৃত্যুর কথার পর। শব্দগুলোর ব্যাখ্যা আছে সেসব আয়াতের আলোচনায়, তাই এখানে আর বলা হলো না। ৩:৪৭-এর বিশেষত্ব এর শ্রোতা। এখানে বাক্যটি এসেছে একজন নারীর নিজের জীবন নিয়ে করা প্রশ্নের জবাবে। বাগাভী শেষ করেন ছোট্ট দুটি শব্দে, কামা ইউরীদ, যেমন তিনি চান। কোন উপায়ে হবে, তা মারইয়াম (আঃ)-কে বলা হয়নি। বলা হয়েছে, ব্যাপারটা কার হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Without Letting Go",
+          "bn": "প্রশ্ন থাকুক, হাত না ছুটুক"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse honours a mother and tells of her son's creation. It describes what the text describes and licenses nothing against any living person or community: no mockery, no contempt, no harm. Many people outside our own community also love and honour Maryam (AS), so there is much here to speak of warmly. Where beliefs about her son differ, the difference can be said calmly. The testimony that he is Allah's servant, His messenger and His word is in al-Bukhari 3435, given in the reflection on 4:171.",
+            "bn": "একটা কথা পরিষ্কার করে বলা দরকার। এ আয়াত একজন মাকে সম্মান জানায়, আর তাঁর ছেলের সৃষ্টির কথা বলে। আয়াত যা বর্ণনা করে, তা বর্ণনাই। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ কিছুরই অনুমতি দেয় না: উপহাসের নয়, অবজ্ঞার নয়, ক্ষতিরও নয়। আমাদের সম্প্রদায়ের বাইরেও বহু মানুষ মারইয়াম (আঃ)-কে ভালোবাসেন, সম্মান করেন। তাই আন্তরিকভাবে কথা বলার অনেক কিছুই এখানে আছে। তাঁর ছেলেকে নিয়ে বিশ্বাসে যেখানে পার্থক্য, তা শান্তভাবেই বলা যায়। তিনি আল্লাহর বান্দা, তাঁর রাসূল ও তাঁর বাণী, এই সাক্ষ্যের হাদীসটি আছে বুখারী ৩৪৩৫-এ, যা ৪:১৭১ আয়াতের আলোচনায় দেওয়া আছে।"
+          },
+          {
+            "en": "For an ordinary week, the verse offers a way of asking. Her words open with my Lord; open yours by calling on Allah, then say what does not add up: the debt, the diagnosis, the door that will not open. No commentator read here blames her for asking. Then listen for the kind of answer she got. It may not bring the steps, and it is no promise that whatever we picture will happen; it says that what He wills, He creates. Do the next lawful thing in front of you, and leave the how with Him.",
+            "bn": "সাধারণ একটা সপ্তাহের জন্য এ আয়াত শেখায় কীভাবে চাইতে হয়। তাঁর কথা শুরু হয় 'হে আমার রব' দিয়ে। আপনিও শুরু করুন আল্লাহকে ডেকে, তারপর বলুন কোন হিসাবটা মিলছে না: ঋণ, অসুখের রিপোর্ট, যে দরজা কিছুতেই খুলছে না। প্রশ্ন করার জন্য এখানে পড়া কোনো তাফসীরকার তাঁকে দোষ দেননি। এরপর তেমন জবাবের জন্য কান পাতুন, যেমনটা তিনি পেয়েছিলেন। তাতে ধাপগুলো না-ও থাকতে পারে। আমরা যা কল্পনা করি তা-ই ঘটবে, এমন প্রতিশ্রুতিও এ নয়। এ শুধু বলে, তিনি যা চান তা-ই সৃষ্টি করেন। সামনে যে হালাল কাজটা আছে সেটা করুন, আর কীভাবে হবে তা তাঁর উপর ছেড়ে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "3:48": {
     "sections": [
       {

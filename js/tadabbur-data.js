@@ -79021,6 +79021,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When regret lands on you, do not explain it away or sit alone with it: admit that you went astray and ask your Lord for mercy and forgiveness.",
     "lessonBn": "আফসোস যখন এসে পড়ে, অজুহাতে তা উড়িয়ে দেবেন না, একা একা বয়েও বেড়াবেন না। পথ হারিয়েছিলেন মেনে নিন, আর রবের কাছে রহমত ও মাগফিরাত চান।"
+  },
+  "3:47": {
+    "reflectionEn": "She has just been told wonderful news, and she cannot see how it will happen. No human being has touched her, so how will there be a child? Maryam does not hide the question, and she does not turn it into a refusal. She begins with my Lord and then asks. The answer does not walk her through each step. It tells her who is doing this: Allah creates what He wills, and when He decides a matter He says Be, and it is. I often want the whole plan before I will be calm. She was given something smaller and firmer, the One behind the plan. When something I am facing cannot be explained yet, do I carry the question to my Lord, or carry it away from Him?",
+    "reflectionBn": "তিনি এইমাত্র অপূর্ব এক সুখবর শুনলেন, অথচ কীভাবে তা হবে বুঝতে পারছেন না। কোনো মানুষ তাঁকে স্পর্শ করেনি, তাহলে সন্তান হবে কীভাবে? মারইয়াম প্রশ্নটা লুকান না, আবার প্রশ্নকে অস্বীকারও বানিয়ে ফেলেন না। আগে বলেন, হে আমার রব, তারপর জিজ্ঞেস করেন। জবাবে ধাপে ধাপে কোনো বিবরণ আসে না। আসে কাজটা কে করছেন, সেই কথা: আল্লাহ যা চান সৃষ্টি করেন, আর কোনো বিষয় স্থির করলে শুধু বলেন, হও, আর তা হয়ে যায়। পুরো পরিকল্পনা হাতে না পেলে আমার মন প্রায়ই শান্ত হয় না। তিনি পেয়েছিলেন আরও ছোট, কিন্তু আরও মজবুত কিছু: পরিকল্পনাটা যাঁর, তাঁর পরিচয়। আমার সামনের যে ব্যাপারটার ব্যাখ্যা এখনো মেলে না, সেই প্রশ্ন নিয়ে আমি কি রবের কাছে যাই, নাকি তাঁর কাছ থেকে দূরে সরি?",
+    "pointsEn": [
+      "Which question have I been keeping from Allah because I was afraid it sounded like weak faith?",
+      "When I ask how something can happen, am I asking for understanding, or have I already decided that it cannot?",
+      "What am I treating as impossible only because I cannot see the usual way to it?",
+      "Could I be at peace with an answer that tells me who is in charge but not how it will unfold?",
+      "Do my words ever add to the burden of someone whose family looks different from what people expect?"
+    ],
+    "pointsBn": [
+      "ঈমান দুর্বল শোনাবে, এই ভয়ে কোন প্রশ্নটা আমি আল্লাহর কাছে তুলিনি?",
+      "যখন বলি 'এটা কীভাবে হবে', তখন কি বুঝতে চাই, নাকি মনে মনে ধরেই নিয়েছি যে হবে না?",
+      "চেনা পথটা দেখতে পাচ্ছি না বলেই কোন জিনিসটাকে আমি অসম্ভব ধরে নিয়েছি?",
+      "কীভাবে হবে তা না জেনে, শুধু কার হাতে আছে সেটুকু জেনে কি আমি শান্ত থাকতে পারি?",
+      "যাঁর পরিবার মানুষের চেনা ছকে পড়ে না, আমার কথায় কি কখনো তাঁর কষ্ট বাড়ে?"
+    ],
+    "lessonEn": "Bring what you cannot understand to Allah as an honest question, and let your heart rest on this: He creates what He wills, with the usual means or without them.",
+    "lessonBn": "যা বুঝতে পারছেন না, তা খোলা মনে আল্লাহর কাছেই জিজ্ঞেস করুন। আর মনকে স্থির রাখুন এই কথায়: তিনি যা চান সৃষ্টি করেন, চেনা উপায়ে হোক বা উপায় ছাড়া।"
   }
 };
 
