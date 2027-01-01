@@ -76841,6 +76841,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take sensible care when you are in danger, and be clear with yourself about which loss matters most: guard your faith before everything else you could lose.",
     "lessonBn": "বিপদে সাবধান হোন, আর কোনটা হারানো সবচেয়ে বড় ক্ষতি তা নিজের কাছে পরিষ্কার রাখুন। হারানোর মতো যা কিছু আছে, তার মধ্যে সবার আগে আগলে রাখুন ঈমান।"
+  },
+  "6:123": {
+    "reflectionEn": "Every town has people others look up to. This verse speaks of towns where such people used their standing to plot: to turn others from the truth, with words dressed up to sound like concern. It looks as if the harm is landing on those they plotted against. Then the verse turns the picture round. They plot against no one but themselves, and they do not feel it. That last part is what stops me. A person can be hurting himself badly and count it as success. The verse hands me no name to accuse today. It asks about my own reach. Who follows me, at home or at work? And have I ever used their trust to steer them away from something true?",
+    "reflectionBn": "সব জনপদেই এমন কিছু মানুষ থাকে, যাদের দিকে অন্যরা তাকিয়ে থাকে। এ আয়াতে সেই জনপদগুলোর কথা, যেখানে এমন লোকেরা নিজেদের মর্যাদা খাটিয়ে চক্রান্ত করেছে। সত্য থেকে মানুষকে ফিরিয়েছে এমন কথায়, যা শুনতে লাগে হিতৈষীর মতো। মনে হয় ক্ষতিটা হচ্ছে যাদের বিরুদ্ধে চক্রান্ত, তাদেরই। আয়াত তখন ছবিটা উল্টে দেয়। তারা চক্রান্ত করছে শুধু নিজেদের বিরুদ্ধে, অথচ টের পাচ্ছে না। এই শেষ কথাটাই আমাকে থামিয়ে দেয়। মানুষ নিজের ভীষণ ক্ষতি করেও সেটাকে সাফল্য ভাবতে পারে। আজ কাউকে দোষী বানানোর জন্য কোনো নাম এ আয়াত আমার হাতে তুলে দেয় না। প্রশ্ন করে আমার নিজের প্রভাব নিয়ে। ঘরে বা কাজে কে আমাকে দেখে শেখে? তাদের বিশ্বাস কাজে লাগিয়ে আমি কি কখনো তাদের কোনো সত্য থেকে সরিয়ে দিয়েছি?",
+    "pointsEn": [
+      "Who copies what I do, and what have they learned from me this month that I would not want to answer for?",
+      "Have I ever warned people about someone mainly so that they would not listen to him fairly?",
+      "Which plan of mine seems to be working, and what might it be costing me that I have stopped feeling?",
+      "Whom do I follow because of their money or position, and have I ever checked where that road leads?",
+      "When I read about the criminals of this verse, do I look for a name in the news or for a habit in myself?"
+    ],
+    "pointsBn": [
+      "আমাকে দেখে কে শেখে? এ মাসে সে আমার কাছ থেকে এমন কী শিখেছে, যার জবাব দিতে আমার ভালো লাগবে না?",
+      "কারও ব্যাপারে মানুষকে কি কখনো মূলত এ জন্যই সাবধান করেছি, যাতে তারা তার কথা ন্যায্যভাবে না শোনে?",
+      "আমার কোন পরিকল্পনাটা সফল হচ্ছে বলে মনে হয়? তার জন্য আমার কী ক্ষতি হচ্ছে, যা আমি আর টেরই পাই না?",
+      "টাকা বা পদ দেখে আমি কার পেছনে চলি? সে পথ কোথায় গিয়ে থামে, কখনো কি যাচাই করেছি?",
+      "এ আয়াতের অপরাধীদের কথা পড়ে আমি কি খবরের কোনো নাম খুঁজি, নাকি নিজের কোনো অভ্যাস?"
+    ],
+    "lessonEn": "Use whatever influence you have to open the way to what is true, because a plot against others is a plot against yourself, even while you feel nothing.",
+    "lessonBn": "আপনার যতটুকু প্রভাব আছে, তা দিয়ে সত্যের পথ খুলে দিন। অন্যের বিরুদ্ধে চক্রান্ত আসলে নিজের বিরুদ্ধেই চক্রান্ত, টের না পেলেও।"
   }
 };
 

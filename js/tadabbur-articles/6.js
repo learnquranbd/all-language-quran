@@ -12995,6 +12995,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:123": {
+    "sections": [
+      {
+        "h": {
+          "en": "From One Man to Every Town",
+          "bn": "একজনের কথা থেকে সব জনপদে"
+        },
+        "p": [
+          {
+            "en": "Wa-kadhalika: and thus. The verse opens with a comparison, and the first question is what it compares with. Ar-Razi sets down two answers. In the first, the word reaches back to the sentence just before it, where what the disbelievers were doing was made to seem fair to them. At-Tabari and al-Qurtubi read it so: as We made their deeds seem fair, so We placed in every town its great ones, its criminals. Who made those deeds seem fair is discussed in the reflection on 6:122.",
+            "bn": "ওয়া কাযালিকা: আর এভাবেই। আয়াত শুরু হচ্ছে তুলনা দিয়ে। তাই প্রথম প্রশ্ন, তুলনাটা কীসের সঙ্গে? রাযী দুটি উত্তর লিখেছেন। প্রথম উত্তরে শব্দটি ফিরে যায় ঠিক আগের বাক্যে, যেখানে কাফিরদের চোখে তাদের কাজ সুন্দর করে দেখানোর কথা আছে। তাবারী ও কুরতুবী এভাবেই পড়েন: যেমন তাদের কাজ তাদের চোখে সুন্দর করে দিয়েছি, তেমনি প্রতিটি জনপদে রেখেছি তার বড়দের, তার অপরাধীদের। কাজগুলো কে সুন্দর করে দেখিয়েছিল, সে আলোচনা আছে ৬:১২২ আয়াতের তাদাব্বুরে।"
+          },
+          {
+            "en": "In the second the comparison is with Makkah. Al-Baghawi, az-Zamakhshari, Ibn Kathir, al-Muyassar and Tantawi's al-Wasit all take it this way: as it is with the leading men of Makkah, so it has been in every town. Ibn Kathir words it as speech to the Prophet ﷺ: in your town, O Muhammad, there are chiefs who call to disbelief, bar people from the path of Allah and oppose you, and the messengers before you were tried with the same.",
+            "bn": "দ্বিতীয় উত্তরে তুলনাটা মক্কার সঙ্গে। বাগাভী, যামাখশারী, ইবন কাসীর, মুয়াসসার আর তানতাবীর আল-ওয়াসীত, সবাই এভাবে নিয়েছেন: মক্কার নেতাদের বেলায় যা দেখছ, প্রতিটি জনপদে তা-ই হয়ে এসেছে। ইবন কাসীর কথাটা সাজান নবী ﷺ-কে সম্বোধন করে: হে মুহাম্মাদ, আপনার জনপদে এমন সর্দাররা আছে যারা কুফরের দিকে ডাকে, আল্লাহর পথে বাধা দেয়, আপনার বিরোধিতা করে। আপনার আগের রাসূলদেরও একই পরীক্ষায় পড়তে হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Two Words Are Joined",
+          "bn": "দুটি শব্দের জোড়"
+        },
+        "p": [
+          {
+            "en": "Akabira mujrimiha is two words, and the commentators do not join them in the same way. Akabir is the plural of akbar, greater or greatest, as at-Tabari, al-Qurtubi and al-Baghawi all note. Mujrimiha means its criminals, those of the town itself. Mujahid and Qatada, in at-Tabari's chains, explain akabir simply as its great men. The difficulty lies in the joining. Did Allah make the town's criminals its great men, or did He place there the greatest among its criminals?",
+            "bn": "আকাবিরা মুজরিমীহা, মাত্র দুটি শব্দ। তাফসীরকারেরা এ দুটিকে একভাবে জোড়া দেন না। আকাবির হলো আকবার শব্দের বহুবচন, মানে বড় বা সবচেয়ে বড়। তাবারী, কুরতুবী ও বাগাভী তিনজনই তা বলেছেন। মুজরিমীহা মানে তার অপরাধীরা, অর্থাৎ ওই জনপদেরই অপরাধী। তাবারীর সনদে মুজাহিদ ও কাতাদা আকাবিরের সহজ ব্যাখ্যা দেন: তার বড় মানুষেরা। জটিলতা জোড়ার জায়গায়। আল্লাহ কি জনপদের অপরাধীদেরই তার বড় মানুষ বানিয়েছেন, নাকি সেখানে রেখেছেন অপরাধীদের মধ্যে যারা সবচেয়ে বড় তাদের?"
+          },
+          {
+            "en": "Al-Qurtubi takes the first way. The verb ja'ala here means to make a thing into something, so it needs two objects. Criminals is the first and great ones the second, although the second is spoken first: We made its criminals great ones. Ar-Razi holds the same, and says the words cannot be read as a possessive phrase, since the verb would then be left waiting for its second object.",
+            "bn": "কুরতুবী প্রথম পথ ধরেন। তাঁর মতে জাআলা ক্রিয়াটির অর্থ এখানে কোনো কিছুকে অন্য কিছু বানানো, তাই এর দুটি কর্ম লাগে। প্রথম কর্ম অপরাধীরা, দ্বিতীয় কর্ম বড়রা, যদিও দ্বিতীয়টি উচ্চারিত হয়েছে আগে: আমি তার অপরাধীদের বড় বানিয়েছি। রাযীর মতও তা-ই। তিনি বলেন, দুটি শব্দকে সম্বন্ধপদ ধরে পড়া চলে না। তাহলে ক্রিয়াটি দ্বিতীয় কর্মের অপেক্ষায় ঝুলে থাকে।"
+          },
+          {
+            "en": "Al-Wasit reports the other way from al-Jamal and calls it the best parsing. The words belong together, the great ones of its criminals, as the first object. The second is in every town, placed early so that the word its has something to refer to. Ibn Kathir's paraphrase, great ones from among the criminals, sits close to this. As-Sa'di hears greatness in the crime as well: chiefs whose offence had grown great.",
+            "bn": "আল-ওয়াসীত অন্য পথটি এনেছে আল-জামালের বরাতে, আর একেই বলেছে সবচেয়ে ভালো বিশ্লেষণ। এখানে দুটি শব্দ একসঙ্গে, তার অপরাধীদের বড়রা, আর এটাই প্রথম কর্ম। দ্বিতীয় কর্ম হলো প্রতিটি জনপদে। সেটি আগে এসেছে, নইলে 'তার' শব্দটি কার দিকে ফিরবে? ইবন কাসীরের ভাষ্য, অপরাধীদের মধ্য থেকে বড়রা, এর কাছাকাছি। সা'দী বড়ত্ব শোনেন অপরাধের ভেতরেও: এরা সেই সর্দার, যাদের অপরাধ বড় হয়ে উঠেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Placed So That They Plot?",
+          "bn": "চক্রান্ত করার জন্যই কি রাখা?"
+        },
+        "p": [
+          {
+            "en": "Li-yamkuru fiha: so that they plot in it. The little word li often states a purpose, and the verse has just said We placed. Did Allah then will the plotting? Ar-Razi argues that He did. The wording, he says, requires that He gave them this standing because He willed that they plot, and it shows that good and evil both fall under the will of Allah. Ibn Kathir comes near this in fewer words: among the readings of the command in 17:16 he lists one that takes it as a decree, and sets this clause beside it.",
+            "bn": "লিয়ামকুরূ ফীহা: যাতে তারা সেখানে চক্রান্ত করে। ছোট্ট 'লি' প্রায়ই উদ্দেশ্য বোঝায়, আর আয়াত এইমাত্র বলেছে, আমি রেখেছি। তবে কি চক্রান্তটা আল্লাহরই ইচ্ছায়? রাযীর যুক্তি, হ্যাঁ। তিনি বলেন, বাক্যের দাবি হলো, আল্লাহ তাদের এ অবস্থান দিয়েছেন কারণ তিনি চেয়েছেন তারা মানুষের সঙ্গে চক্রান্ত করুক। ভালো-মন্দ দুটোই যে আল্লাহর ইচ্ছার অধীন, এতে তিনি তার দলিল দেখেন। ইবন কাসীর অল্প কথায় এর কাছাকাছি আসেন। ১৭:১৬ আয়াতের আদেশের যে কয়টি ব্যাখ্যা তিনি লেখেন, তার একটিতে আদেশ মানে তাকদীরের ফয়সালা, আর তার পাশেই তিনি এ অংশটি রাখেন।"
+          },
+          {
+            "en": "Ar-Razi also records people who read it otherwise. Al-Jubba'i took the li to mean outcome: they were placed there, and plotting is what it came to. Others said that since Allah did not prevent them, it came to look as if He had wanted it, and the verse speaks by that likeness. Az-Zamakhshari explains it in a similar sense: We left them to plot and did not hold them back from it. The disagreement is old, and it is left standing here.",
+            "bn": "যাঁরা অন্যভাবে পড়েছেন, রাযী তাঁদের কথাও লিখেছেন। আল-জুব্বাঈ 'লি'-কে নিয়েছেন পরিণতির অর্থে: তাদের সেখানে রাখা হয়েছিল, আর শেষ পর্যন্ত তা গড়িয়েছে চক্রান্তে। অন্যরা বলেছেন, আল্লাহ তাদের বাধা দেননি, তাই ব্যাপারটা দেখতে এমন হয়েছে যেন তিনি তা চেয়েছেন। আয়াত সেই সাদৃশ্য ধরেই কথা বলেছে। যামাখশারীর ব্যাখ্যাও এর কাছাকাছি: আমি তাদের চক্রান্ত করতে ছেড়ে দিয়েছি, তা থেকে আটকাইনি। মতভেদটা পুরোনো, এখানে তা মতভেদ হিসেবেই থাকল।"
+          },
+          {
+            "en": "The plotting, on any of these readings, is theirs: the verse makes them its doers, and 6:124 says their punishment is for what they used to plot. A report from Ibn 'Abbas (RA), through Ibn Abi Talha in Ibn Kathir, keeps a clear order: We gave power to its wicked ones and they disobeyed in it, and when they do that, We destroy them with punishment. The reflection on 6:137 asks how what Allah wills differs from what He approves.",
+            "bn": "যে পাঠই নেওয়া হোক, চক্রান্তটা তাদেরই: আয়াতে কাজটির কর্তা তারা, আর ৬:১২৪ আয়াত বলছে, তাদের শাস্তি হবে তারা যে চক্রান্ত করত তার কারণে। ইবন কাসীরে ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ)-এর এক বর্ণনায় ধাপগুলো পরিষ্কার: আমি তার মন্দ লোকদের ক্ষমতা দিলাম, তারা সেখানে নাফরমানি করল, আর যখন তারা তা করে, আমি আযাব দিয়ে তাদের ধ্বংস করি। আল্লাহর ইচ্ছা আর তাঁর সন্তুষ্টি যে এক জিনিস নয়, সে আলোচনা ৬:১৩৭ আয়াতের তাদাব্বুরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Leading Men",
+          "bn": "নেতাদের কথাই কেন"
+        },
+        "p": [
+          {
+            "en": "Ordinary people also do wrong, so why speak of the great? Al-Qurtubi answers: because they are more able to cause corruption. Az-Zajjaj, quoted by ar-Razi, says their leadership makes them more able than others to betray, to plot and to make falsehood sell among people. Az-Zamakhshari says they are the ones who carry others into misguidance, and al-Wasit adds that the weak follow them in it.",
+            "bn": "অন্যায় তো সাধারণ মানুষও করে, তবে বড়দের কথাই কেন? কুরতুবীর উত্তর: কারণ ফাসাদ ছড়ানোর ক্ষমতা তাদের বেশি। রাযী যাজ্জাজের কথা আনেন: নেতৃত্বের জোরে তারা অন্যদের চেয়ে বেশি পারে বিশ্বাসঘাতকতা করতে, চক্রান্ত করতে, মানুষের মাঝে মিথ্যা চালিয়ে দিতে। যামাখশারী বলেন, এরাই অন্যদের গোমরাহির দিকে টেনে নেয়। আল-ওয়াসীত যোগ করে, দুর্বলেরা তাতে এদের পেছনে চলে।"
+          },
+          {
+            "en": "Al-Baghawi notices who stands on the other side. It is the way of Allah, he says, that in every town the followers of the messengers were its weak and the depraved were its great, and he cites what was said to Nuh (AS) in 26:111. Ibn Kathir sets 34:34 and 43:23 here, where the comfortable people of each town turn down its warner. That is a pattern in the messengers' stories. It does not make every poor person right, or every rich person a plotter.",
+            "bn": "অন্য পাশে কারা দাঁড়িয়ে, বাগাভী সেটা খেয়াল করেন। তিনি বলেন, এটা আল্লাহর নিয়ম যে প্রতিটি জনপদে রাসূলদের অনুসারী হয়েছে তার দুর্বলেরা, আর ফাসিকেরা ছিল তার বড় মানুষ। প্রমাণ হিসেবে তিনি আনেন ২৬:১১১ আয়াতে নূহ (আঃ)-কে বলা কথাটি। ইবন কাসীর এখানে রাখেন ৩৪:৩৪ ও ৪৩:২৩, যেখানে প্রতিটি জনপদের আয়েশি লোকেরা সতর্ককারীকে ফিরিয়ে দেয়। রাসূলদের কাহিনিতে এ ছবি বারবার আসে। তাই বলে সব গরিব মানুষ সঠিক হয়ে যায় না, সব সচ্ছল মানুষও চক্রান্তকারী হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Men at Every Pass",
+          "bn": "প্রতিটি গিরিপথে চারজন"
+        },
+        "p": [
+          {
+            "en": "What is makr? At-Tabari defines it as deceiving a person and contriving against him by treachery, to land him in something hateful. Al-Qurtubi calls it scheming against uprightness, and traces the word to twisting. In this verse, at-Tabari says, it was done with deceptive words or false deeds, against the religion of Allah and His prophets. Ibn Kathir explains it as calling people to misguidance with gilded speech and action, and sets 71:22 beside it.",
+            "bn": "মাকর কী? তাবারীর সংজ্ঞায়, বিশ্বাসঘাতকতা করে কাউকে ধোঁকা দেওয়া, তার বিরুদ্ধে ফন্দি আঁটা, যাতে সে অপছন্দের কিছুতে গিয়ে পড়ে। কুরতুবী একে বলেন সরলতার বিরুদ্ধে ফন্দি, আর শব্দটির মূলে পান পাকানো বা মোচড়ানোর অর্থ। তাবারী বলেন, এ আয়াতে তা হয়েছে ধোঁকার কথায় বা বাতিল কাজে, আল্লাহর দ্বীন ও তাঁর নবীদের বিরুদ্ধে। ইবন কাসীরের ব্যাখ্যায় এ হলো সাজানো কথা আর কাজ দিয়ে মানুষকে গোমরাহির দিকে ডাকা। এর পাশে তিনি ৭১:২২ আয়াত রাখেন।"
+          },
+          {
+            "en": "Makkah supplies a picture. Al-Baghawi says they seated four men on each of its roads to turn people away from believing in Muhammad ﷺ, and these told every arrival: beware of this man, he is a soothsayer, a sorcerer, a liar. Al-Qurtubi has much the same from Mujahid, with four at every mountain pass, as earlier nations had done with their prophets. Neither gives a chain. At-Tabari carries from 'Ikrima that the verse came down about the mockers, yet its words speak of every town.",
+            "bn": "মক্কা থেকে একটা ছবি পাওয়া যায়। বাগাভী বলেন, মুহাম্মাদ ﷺ-এর প্রতি ঈমান আনা থেকে মানুষকে ফেরাতে তারা মক্কার প্রতিটি পথে চারজন করে লোক বসিয়েছিল। যে-ই আসত, তারা বলত: এই লোক থেকে সাবধান, সে গণক, জাদুকর, মিথ্যাবাদী। কুরতুবী প্রায় একই কথা আনেন মুজাহিদ থেকে, সেখানে চারজন করে বসত প্রতিটি গিরিপথে, যেমন আগের উম্মতেরা করেছিল তাদের নবীদের সঙ্গে। দুজনের কেউই এখানে সনদ দেননি। তাবারী ইকরিমা থেকে বর্ণনা করেন যে আয়াতটি নাযিল হয়েছে বিদ্রূপকারীদের নিয়ে। তবে আয়াতের নিজের শব্দে আছে প্রতিটি জনপদের কথা।"
+          },
+          {
+            "en": "Notice the method. The men on the road do not answer the Qur'an. They reach the traveller first, so that whatever he hears later he hears through their warning. Ibn Abi Hatim, in Ibn Kathir, relays a saying of Sufyan that every plot in the Qur'an is a deed. In 7:86 another people are told not to sit on every path, threatening and turning believers from the way of Allah.",
+            "bn": "কৌশলটুকু খেয়াল করুন। পথের লোকগুলো কুরআনের কোনো জবাব দেয় না। কুরআন পৌঁছানোর আগেই তারা মুসাফিরের কাছে পৌঁছে যায়। পরে সে যা-ই শুনুক, শুনবে তাদের সতর্কবাণীর ভেতর দিয়ে। ইবন কাসীরে ইবন আবী হাতিম সুফিয়ানের একটি কথা আনেন: কুরআনে যত মাকর আছে, সবই আমল। ৭:৮৬ আয়াতে আরেক কওমকে বলা হয়েছে, প্রতিটি পথে বসে ভয় দেখিয়ো না, মুমিনদের আল্লাহর পথ থেকে ফিরিয়ো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Harm Comes Home",
+          "bn": "ক্ষতি যার ঘরে ফেরে"
+        },
+        "p": [
+          {
+            "en": "Wa-ma yamkuruna illa bi-anfusihim: and they plot against none but themselves. To anyone watching, the harm was landing on the believers. At-Tabari explains that the plotting closes in on no one but the plotters, because Allah is behind them with punishment for barring people from His path. Al-Qurtubi says its evil result goes back to them, and that this is Allah's recompense. As-Sa'di gives the reason in the words of 8:30: they plot and Allah plots, and Allah is the best of planners.",
+            "bn": "ওয়ামা ইয়ামকুরূনা ইল্লা বিআনফুসিহিম: আর তারা চক্রান্ত করে শুধু নিজেদেরই বিরুদ্ধে। বাইরে থেকে যে দেখত, তার মনে হতো ক্ষতিটা হচ্ছে মুমিনদের। তাবারী বোঝান, সেই চক্রান্ত ঘিরে ধরে শুধু চক্রান্তকারীদেরই, কারণ আল্লাহর পথে বাধা দেওয়ার শাস্তি নিয়ে আল্লাহ তাদের পেছনে আছেন। কুরতুবী বলেন, এর মন্দ ফল তাদের দিকেই ফেরে, আর এ হলো আল্লাহর দেওয়া প্রতিফল। সা'দী কারণটা বলেন ৮:৩০ আয়াতের কথায়: তারা চক্রান্ত করে, আল্লাহও কৌশল করেন, আর আল্লাহ সবচেয়ে উত্তম কৌশলকারী।"
+          },
+          {
+            "en": "Ibn Kathir adds a weight that is easy to miss. What comes back is the harm of the plotting, and with it the harm of misleading those they misled. He cites 29:13, on people who will carry their own loads and other loads besides, and 16:25, on the burdens of those led astray without knowledge. So a larger following is not a larger success. Each traveller turned back adds to the load of whoever turned him.",
+            "bn": "ইবন কাসীর আরেকটি ভারের কথা যোগ করেন, যা সহজেই চোখ এড়ায়। ফিরে আসে চক্রান্তের ক্ষতি, আর তার সঙ্গে যাদের গোমরাহ করেছে তাদের গোমরাহ করার ক্ষতিও। তিনি আনেন ২৯:১৩, যেখানে মানুষ নিজের বোঝার সঙ্গে আরও বোঝা বইবে। আনেন ১৬:২৫, যেখানে আছে না জেনে পথ হারানো মানুষদের বোঝার কথা। তাই অনুসারী বেশি হওয়া মানেই বেশি সাফল্য নয়। পথ থেকে ফিরিয়ে দেওয়া প্রতিটি মুসাফির তার বোঝা বাড়ায়, যে তাকে ফিরিয়েছে।"
+          },
+          {
+            "en": "He also brings the scene of 34:31 to 34:33, where followers and leaders stand before their Lord and trade the blame. It was plotting by night and day, the followers say, when you ordered us to disbelieve in Allah. When does the harm return? Al-Wasit says in this world and the next. Ar-Razi points to 35:43, where the evil plot closes in only on its own people.",
+            "bn": "তিনি ৩৪:৩১ থেকে ৩৪:৩৩ আয়াতের দৃশ্যটিও আনেন। সেখানে অনুসারী আর নেতারা রবের সামনে দাঁড়িয়ে একে অন্যকে দোষ দেয়। অনুসারীরা বলে, এ তো ছিল রাত-দিনের চক্রান্ত, যখন তোমরা আমাদের আল্লাহকে অস্বীকার করতে হুকুম দিতে। ক্ষতিটা ফেরে কখন? আল-ওয়াসীত বলে, দুনিয়া ও আখিরাত দুই জায়গাতেই। রাযী দেখান ৩৫:৪৩ আয়াত, যেখানে মন্দ চক্রান্ত ঘিরে ধরে শুধু তার নিজের লোকদেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Part They Cannot Feel",
+          "bn": "যেটুকু তারা টের পায় না"
+        },
+        "p": [
+          {
+            "en": "Wa-ma yash'urun: and they do not perceive. Perceive what? At-Tabari says they do not know what painful punishment Allah has prepared for them, and so they press on in their error and defiance. Al-Qurtubi puts it in the present: at that moment, out of sheer ignorance, they do not feel that the evil of their plotting is returning to them. Al-Wasit describes it from inside: their insight has been blotted out, so they imagine that they will get away with it.",
+            "bn": "ওয়ামা ইয়াশউরূন: আর তারা টের পায় না। কী টের পায় না? তাবারী বলেন, আল্লাহ তাদের জন্য কী যন্ত্রণাদায়ক আযাব তৈরি রেখেছেন তা তারা জানে না, তাই ভ্রষ্টতা আর অবাধ্যতায় এগিয়েই চলে। কুরতুবী কথাটা রাখেন বর্তমানে: চরম অজ্ঞতার কারণে ওই মুহূর্তে তারা বোঝে না যে চক্রান্তের মন্দ ফল তাদের দিকেই ফিরছে। আল-ওয়াসীত ভেতরের অবস্থাটা বলে: তাদের অন্তর্দৃষ্টি মুছে গেছে, তাই তারা ভাবে পার পেয়ে যাবে।"
+          },
+          {
+            "en": "So the clause is a warning too. Pain usually makes a person stop; here nothing hurts. The reflection on 6:26 gathers the other verses that end this way. For the Prophet ﷺ the same words were a comfort. Az-Zamakhshari calls the verse a consolation and an advance promise of help against them, and Ibn Kathir, citing 25:31, says that the messengers before him were tried like this and the good outcome was then theirs.",
+            "bn": "তাই এ অংশ এক সতর্কবার্তাও। ব্যথা পেলে মানুষ সাধারণত থামে। এখানে কোনো ব্যথা নেই। যেসব আয়াত এভাবে শেষ হয়েছে, ৬:২৬ আয়াতের তাদাব্বুরে সেগুলো একসঙ্গে আছে। নবী ﷺ-এর জন্য এই একই কথা ছিল সান্ত্বনা। যামাখশারী আয়াতটিকে বলেন সান্ত্বনা, আর তাদের বিরুদ্ধে সাহায্যের আগাম ওয়াদা। ইবন কাসীর ২৫:৩১ আয়াত এনে বলেন, আগের রাসূলেরাও এভাবে পরীক্ষায় পড়েছেন, তারপর শুভ পরিণাম হয়েছে তাঁদেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Flag Raised by Measure",
+          "bn": "মাপমতো তোলা পতাকা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse itself. A general narration, not tied to it, speaks of betrayal and rank. In Sahih Muslim (1738), Abu Sa'id (RA) reports that the Messenger of Allah ﷺ said: \"On the Day of Judgment there will be a flag for every person guilty of the breach of faith. It will be raised in proportion to the extent of his guilt; and there is no guilt of treachery more serious than the one committed by the ruler of men.\"",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই খোদ এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। একটি সাধারণ হাদীস আছে বিশ্বাসঘাতকতা আর পদমর্যাদা নিয়ে, তবে তা এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ মুসলিমে (১৭৩৮) আবু সাঈদ (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"কিয়ামতের দিন প্রত্যেক বিশ্বাসঘাতকের জন্য একটি পতাকা থাকবে। তার বিশ্বাসঘাতকতার পরিমাণ অনুযায়ী তা উঁচু করা হবে। জেনে রাখো, জনসাধারণের শাসকের চেয়ে বড় বিশ্বাসঘাতক আর কেউ নেই।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Two things in it sit close to our verse. The flag is measured, rising with the size of the betrayal. And the gravest betrayal belongs to whoever is in charge of everybody. Another warning, about a person who is given charge of people and does not look after them honestly, is in al-Bukhari (7150) and is quoted in the reflection on 40:29. High standing does not shrink a wrong. It makes it heavier.",
+            "bn": "এর দুটি কথা আমাদের আয়াতের খুব কাছের। পতাকাটা মাপা, বিশ্বাসঘাতকতা যত বড়, তত উঁচু। আর সবচেয়ে বড় বিশ্বাসঘাতকতা তার, যার হাতে সবার দায়িত্ব। মানুষের দায়িত্ব পেয়ে যে সততার সঙ্গে তাদের দেখাশোনা করে না, তার ব্যাপারে আরেকটি সতর্কবাণী আছে বুখারীতে (৭১৫০)। ৪০:২৯ আয়াতের তাদাব্বুরে সেটি উদ্ধৃত আছে। উঁচু পদ অন্যায়কে ছোট করে না, আরও ভারী করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Name to Fill In",
+          "bn": "কোনো নাম বসানোর ঘর নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes leading men who plotted against the messengers, in Makkah and in the towns before it. It licenses nothing against any living person or community. It names no leader, party, government or wealthy family of our day, and no one may read it out as a verdict on them. Nor does it say that to lead is to plot. In 2:251 Allah gives Dawud (AS) kingship and wisdom together.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সেই নেতাদের বর্ণনা দেয় যারা রাসূলদের বিরুদ্ধে চক্রান্ত করেছিল, মক্কায় এবং তার আগের জনপদগুলোতে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আমাদের সময়ের কোনো নেতা, দল, সরকার বা ধনী পরিবারের নাম এতে নেই, আর কেউ তাদের উপর রায় হিসেবে এটি পড়ে শোনাতে পারে না। নেতৃত্ব মানেই চক্রান্ত, এমন কথাও আয়াত বলে না। ২:২৫১ আয়াতে আল্লাহ দাঊদ (আঃ)-কে রাজত্ব আর হিকমত একসঙ্গে দিয়েছেন।"
+          },
+          {
+            "en": "Ma'arif draws practical counsel from the verse: stop treating the big and the wealthy as models to be followed in a crowd, keep the end of each deed in view, and learn to work out for yourself what is good for you. That speaks to followers. Most of us are also followed, by a child, a younger colleague or a friend who trusts our judgement.",
+            "bn": "মাআরিফ আয়াতটি থেকে কাজের পরামর্শ নেয়: বড়লোক আর ক্ষমতাবানদের আদর্শ ধরে ভিড়ের মতো তাদের পেছনে ছোটা বন্ধ করুন, প্রতিটি কাজের শেষ কোথায় তা চোখের সামনে রাখুন, আর নিজের জন্য কোনটা ভালো তা নিজে বুঝতে শিখুন। এ কথা অনুসারীদের জন্য। তবে আমাদের প্রায় সবাইকেই কেউ না কেউ অনুসরণ করে: সন্তান, ছোট সহকর্মী, কিংবা এমন বন্ধু যে আমাদের বিচারবুদ্ধিতে ভরসা রাখে।"
+          },
+          {
+            "en": "So the questions come close to home. Have I ever reached someone first, so that he would meet another person only through my warning? Have I used a good position to make a doubtful thing look normal? The plotters could not feel what they were doing to themselves, which is a reason to ask an honest friend, and to ask Allah, what I have stopped feeling. What I find can still be undone: a word taken back, a person told the truth.",
+            "bn": "প্রশ্নগুলো তাই ঘরের কাছে চলে আসে। আমি কি কখনো কারও কাছে আগেভাগে পৌঁছে গেছি, যাতে অন্য একজনকে সে চেনে শুধু আমার সতর্কবাণীর ভেতর দিয়ে? নিজের ভালো অবস্থান খাটিয়ে সন্দেহজনক কিছুকে কি স্বাভাবিক দেখিয়েছি? চক্রান্তকারীরা নিজেদের কী ক্ষতি করছে, টের পায়নি। তাই একজন সৎ বন্ধুকে জিজ্ঞেস করা দরকার, আল্লাহর কাছেও চাওয়া দরকার: আমি কী টের পাওয়া বন্ধ করে দিয়েছি? যা ধরা পড়বে, তা এখনো শোধরানো যায়। একটা কথা ফিরিয়ে নেওয়া যায়, কাউকে সত্যটা জানানো যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "6:124": {
     "sections": [
       {
