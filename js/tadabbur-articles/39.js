@@ -2155,6 +2155,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "A But That Changes Subject",
+          "bn": "যে 'কিন্তু' প্রসঙ্গ বদলে দেয়"
+        },
+        "p": [
+          {
+            "en": "Lakini lladhina ttaqaw rabbahum lahum ghurafun min fawqiha ghurafun mabniyyatun: but those who feared their Lord, for them are chambers, above them chambers, built. The verse goes on to rivers and closes on a promise, twenty Arabic words in all. Just before it, 39:19 asked about the man on whom the word of punishment has come due, and whether anyone could save him. Now the subject changes. Ibn Kathir introduces it simply: then Allah told of His blessed servants, that they have chambers in Paradise.",
+            "bn": "লাকিনিল্লাযীনাত তাকাও রাব্বাহুম লাহুম গুরাফুম মিন ফাওকিহা গুরাফুম মাবনিয়্যাহ: কিন্তু যারা তাদের রবকে ভয় করেছে, তাদের জন্য আছে কক্ষ, তার উপরে আরও কক্ষ, নির্মিত। এরপর আসে নহরের কথা, আর শেষ হয় এক ওয়াদায়। সব মিলিয়ে আরবিতে বিশটি শব্দ। ঠিক আগের আয়াত ৩৯:১৯ প্রশ্ন তুলেছিল সেই মানুষকে নিয়ে, যার উপর শাস্তির বাণী অবধারিত হয়ে গেছে: কেউ কি তাকে বাঁচাতে পারে? এবার প্রসঙ্গ ঘুরে যায়। ইবন কাসীর সহজ কথায় ভূমিকা দেন: তারপর আল্লাহ তাঁর সৌভাগ্যবান বান্দাদের কথা জানালেন, জান্নাতে তাদের জন্য কক্ষ আছে।"
+          },
+          {
+            "en": "Al-Qurtubi pauses over the first word. Lakin is not here for istidrak, he says, the correcting 'but' that follows a negation, as in: I did not see Zayd, but 'Amr. No negation has come before it. It leaves an account for another unlike the first, as you might say: Zayd came to me, but 'Amr did not come. The same opening words, down to lahum, for them, stand in 3:198, and there he does call lakin a correction, because he hears a negation in what precedes. The reflection on 3:198 sets that out.",
+            "bn": "কুরতুবী প্রথম শব্দটিতেই থামেন। তিনি বলেন, লাকিন এখানে ইসতিদরাকের জন্য নয়। ইসতিদরাক হলো সেই 'কিন্তু', যা না-বাচক কথার পরে এসে তা শুধরে দেয়, যেমন: আমি যায়দকে দেখিনি, কিন্তু আমরকে দেখেছি। এখানে আগে কোনো না-বাচক কথা নেই। এ লাকিন এক বিবরণ ছেড়ে তার বিপরীত আরেক বিবরণে যায়, যেমন কেউ বলে: যায়দ আমার কাছে এসেছে, কিন্তু আমর আসেনি। হুবহু এই শুরু, লাহুম (তাদের জন্য) পর্যন্ত, ৩:১৯৮ আয়াতেও আছে। সেখানে তিনি লাকিনকে ইসতিদরাকই বলেন, কারণ আগের কথায় তিনি না-বাচক অর্থ পান। ৩:১৯৮ আয়াতের আলোচনায় তা খুলে বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rooms Where Others Had Fire",
+          "bn": "আগুনের স্তরের বিপরীতে কক্ষ"
+        },
+        "p": [
+          {
+            "en": "What is the other account? Al-Qurtubi names it. When Allah had made clear that the disbelievers have canopies of fire above them and beneath them, He made clear that the God-fearing have chambers with chambers above them. He is pointing back to 39:16, whose own reflection describes those canopies. For him the two pictures are a pair. He adds the reason the second one is stacked: Paradise is made of ranks, darajat, some of them rising above others.",
+            "bn": "অন্য বিবরণটা কী? কুরতুবী নিজেই তা বলে দেন। আল্লাহ যখন জানালেন যে কাফিরদের উপরে আগুনের ছাউনি, নিচেও আগুনের ছাউনি, তখন এও জানালেন যে মুত্তাকীদের জন্য আছে কক্ষ, আর তার উপরে কক্ষ। ইশারাটা ৩৯:১৬ আয়াতের দিকে, সে ছাউনির বর্ণনা ওই আয়াতের আলোচনায় আছে। তাঁর চোখে ছবি দুটি জোড়া। দ্বিতীয় ছবিটা কেন থাকে থাকে সাজানো, সে কারণও তিনি জানান: জান্নাত নানা মর্যাদার স্তরে, দারাজাতে, ভাগ করা, যার একটি আরেকটির উপরে।"
+          },
+          {
+            "en": "The Arabic of the two verses invites a closer look, and what follows is a reader's observation, not a commentator's. Both begin with lahum, for them, and both use above and beneath. In 39:16 the words are min fawqihim and min tahtihim, above them and beneath them: the people are in the middle, and the fire closes on them from two sides. In 39:20 they are min fawqiha and min tahtiha, and the pronoun belongs to the chambers. What is overhead is more room, and what is below is running water. No one is hemmed in.",
+            "bn": "দুই আয়াতের আরবি পাশাপাশি রাখলে আরেকটা জিনিস চোখে পড়ে। এটি পাঠকের পর্যবেক্ষণ, কোনো তাফসীরকারের কথা নয়। দুটোই শুরু হয় লাহুম দিয়ে, তাদের জন্য। দুটোতেই আছে উপর আর নিচ। ৩৯:১৬ আয়াতে শব্দ দুটি মিন ফাওকিহিম ও মিন তাহতিহিম, তাদের উপরে ও তাদের নিচে। মানুষগুলো মাঝখানে, আগুন চেপে আসছে দুই দিক থেকে। ৩৯:২০ আয়াতে মিন ফাওকিহা ও মিন তাহতিহা, এখানে সর্বনাম ফেরে কক্ষের দিকে। মাথার উপরে আরও জায়গা, আর নিচে বয়ে চলা পানি। এখানে কেউ আটকা পড়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Their Fear Did",
+          "bn": "যে ভয় কাজে ধরা দেয়"
+        },
+        "p": [
+          {
+            "en": "The verse gives one description of these people: ittaqaw rabbahum, they feared their Lord. At-Tabari says how: by performing what He made obligatory and keeping away from what He prohibited. Al-Muyassar names two things as well, obeying Him and making worship sincerely His. Sincerity has been this surah's subject from its opening, and 39:14 had just told the Prophet ﷺ to say that he worships Allah alone, sincere to Him in his religion. Between them the two glosses cover the deed done, the deed left, and the intention inside both.",
+            "bn": "এ মানুষগুলোর একটাই পরিচয় আয়াতে আছে: ইত্তাকাও রাব্বাহুম, তারা তাদের রবকে ভয় করেছে। কীভাবে? তাবারী বলেন, তাঁর ফরজ কাজগুলো পালন করে আর তাঁর হারাম করা জিনিস থেকে দূরে থেকে। মুয়াসসারও দুটি জিনিস বলে: তাঁর আনুগত্য, আর ইবাদত খাঁটিভাবে তাঁরই জন্য করা। শুরু থেকেই এ সূরার কথা ইখলাস নিয়ে। একটু আগে ৩৯:১৪ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে যে তিনি শুধু আল্লাহরই ইবাদত করেন, দ্বীনকে তাঁর জন্য খাঁটি রেখে। দুই ব্যাখ্যা মিলিয়ে তাই পাওয়া যায় যা করা হলো, যা ছাড়া হলো, আর দুটোর ভেতরের নিয়ত।"
+          },
+          {
+            "en": "As-Sa'di opens his comment with a cry of relief: but the riches, all riches, and the winning, all winning, belong to the God-fearing, for whom such honour and such kinds of bliss have been prepared as cannot be measured. Set beside 39:15, which had just named the plain loss, the words sound like its opposite. The surah uses the same verb of other scenes: 39:24, where a man tries to shield himself with his face, and 39:73, where those who feared their Lord are brought to the Garden. Each has its own reflection.",
+            "bn": "সা'দীর কথা শুরু হয় স্বস্তির সুরে: কিন্তু ঐশ্বর্য, সবটুকু ঐশ্বর্য, আর সাফল্য, সবটুকু সাফল্য, মুত্তাকীদেরই। তাদের জন্য এমন সম্মান আর এত রকমের নিয়ামত তৈরি আছে, যার পরিমাপ করা যায় না। একটু আগে ৩৯:১৫ আয়াত বলেছে স্পষ্ট ক্ষতি কাকে বলে। তার পাশে রাখলে কথাটা শোনায় ঠিক তার উল্টো পিঠের মতো। একই ক্রিয়া সূরার আরও দৃশ্যে আসে: ৩৯:২৪ আয়াতে এক মানুষ মুখ দিয়ে নিজেকে বাঁচাতে চায়, আর ৩৯:৭৩ আয়াতে যারা রবকে ভয় করেছে তাদের জান্নাতে নেওয়া হয়। প্রতিটির আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ghuraf in Four Glosses",
+          "bn": "গুরাফ শব্দের চার ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Ghuraf is the plural of ghurfa, and the commentators who gloss it hear height in it. Ibn Kathir: towering palaces, al-qusur ash-shahiqa. At-Tabari uses the word 'alali, upper rooms, one above another. Al-Baghawi: dwellings in Paradise raised high, and above them dwellings higher than they are. As-Sa'di: lofty dwellings, richly adorned. Al-Baghawi's phrasing gives the repeated word a direction. The second ghuraf is not the same floor mentioned twice; it is the next one up.",
+            "bn": "গুরাফ হলো গুরফার বহুবচন। যে তাফসীরকারেরা শব্দটির ব্যাখ্যা দেন, তাঁরা সবাই এতে উচ্চতার অর্থ পান। ইবন কাসীর বলেন আল-কুসূরুশ শাহিকা, আকাশছোঁয়া প্রাসাদ। তাবারী বলেন আলালী, উপরতলার কক্ষ, একটির উপর আরেকটি। বাগাভী বলেন, জান্নাতের উঁচু আবাস, আর তার উপরে তার চেয়েও উঁচু আবাস। সা'দী বলেন, উঁচু আবাস, সুন্দর সাজে সাজানো। বাগাভীর কথায় দুবার আসা শব্দটার একটা দিক পাওয়া যায়। দ্বিতীয় গুরাফ একই তলার পুনরুক্তি নয়, তার পরের তলা।"
+          },
+          {
+            "en": "The chambers are met elsewhere in the Qur'an too. In 25:75 the servants of the Most Merciful are rewarded with al-ghurfa for their patience. In 29:58 those who believe and do righteous deeds are settled in ghuraf with rivers beneath them. In 34:37 such people are secure in the ghurufat, and the reflection on that verse looks at the word and its readings. Here the key given is taqwa. None of the four verses offers the height for wealth or birth. Az-Zumar itself is also called Surat al-Ghuraf, as the reflection on 39:1 reports.",
+            "bn": "এ কক্ষের কথা কুরআনে আরও আছে। ২৫:৭৫ আয়াতে দয়াময়ের বান্দারা সবরের বদলে পায় আল-গুরফা। ২৯:৫৮ আয়াতে যারা ঈমান আনে ও নেক আমল করে, তাদের রাখা হয় এমন গুরাফে, যার নিচে নহর বয়। ৩৪:৩৭ আয়াতে এমন মানুষেরাই গুরুফাতে নিরাপদ। শব্দটি আর তার কিরাআত নিয়ে কথা আছে সে আয়াতের আলোচনায়। আর এখানে চাবি হলো তাকওয়া। চারটি আয়াতের কোনোটিতেই সম্পদ বা বংশের জোরে এ উচ্চতা মেলে না। সূরা যুমারের আরেক নামও সূরাতুল গুরাফ, ৩৯:১ আয়াতের আলোচনায় তা বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mabniyya, Built and Firm",
+          "bn": "মাবনিয়্যা: মজবুত গড়নের ঘর"
+        },
+        "p": [
+          {
+            "en": "One adjective follows the second ghuraf: mabniyya, built. In this form the word occurs nowhere else in the Qur'an. Ibn Kathir unfolds it as storey upon storey, built, firmly made, adorned and high. Al-Muyassar keeps it short: built, one above another. Al-Qurtubi relays from Ibn 'Abbas (RA), without a chain, what they are built of: chrysolite (zabarjad) and ruby. The reflection on 34:37 has a close saying of his about the chambers there. It is his description, and the verse itself names no material.",
+            "bn": "দ্বিতীয় গুরাফের পরে আসে একটি বিশেষণ: মাবনিয়্যা, নির্মিত। ঠিক এই রূপে শব্দটি কুরআনে আর কোথাও নেই। ইবন কাসীর এর ভাঁজ খোলেন এভাবে: তলার উপর তলা, নির্মিত, মজবুত, সাজানো, উঁচু। মুয়াসসার অল্প কথায় সারে: নির্মিত, একটির উপর আরেকটি। কী দিয়ে নির্মিত, কুরতুবী তা আনেন ইবন আব্বাস (রাঃ) থেকে, সনদ ছাড়া: যবরজদ আর ইয়াকুত, দুটোই মূল্যবান পাথর। ৩৪:৩৭ আয়াতের আলোচনায় সেখানকার কক্ষ নিয়ে তাঁর কাছাকাছি একটি কথা আছে। বর্ণনাটি তাঁর, আয়াত নিজে কোনো উপাদানের নাম নেয় না।"
+          },
+          {
+            "en": "As-Sa'di goes further into materials and clearness, and his details run close to two reports that Ibn Kathir brings here. At-Tirmidhi records both. One, from 'Ali (RA), is about what the chambers look like and who they are for; he calls it gharib and notes criticism of a narrator's memory (2527). The other, from Abu Hurayra (RA), includes what Paradise is built of; he says of the chain he gives that it is not strong and, in his view, not connected (2526). Ibn Kathir adds a similar one from Ahmad, through Abu Malik al-Ash'ari (RA). All three are named here and left unquoted.",
+            "bn": "উপাদান আর স্বচ্ছতার কথায় সা'দী আরও এগিয়ে যান। তাঁর বিবরণ এমন দুটি বর্ণনার কাছাকাছি, যা ইবন কাসীর এখানে আনেন। দুটোই তিরমিযীতে আছে। একটি আলী (রাঃ) থেকে, কক্ষগুলো দেখতে কেমন আর কাদের জন্য, তা নিয়ে। তিরমিযী একে গারীব বলেন, আর এক বর্ণনাকারীর স্মৃতিশক্তি নিয়ে আপত্তির কথা জানান (২৫২৭)। অন্যটি আবু হুরাইরা (রাঃ) থেকে, তাতে জান্নাত কী দিয়ে গড়া সে কথাও আছে। তিরমিযী তাঁর দেওয়া সনদ সম্পর্কে বলেন, তা মজবুত নয়, আর তাঁর মতে তা সংযুক্তও নয় (২৫২৬)। ইবন কাসীর আহমাদ থেকে আবু মালিক আশআরী (রাঃ)-এর সূত্রে কাছাকাছি আরেকটি আনেন। তিনটিরই শুধু নাম রইল, কথাগুলো তোলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen From the Lower Floors",
+          "bn": "নিচতলা থেকে যেমন দেখায়"
+        },
+        "p": [
+          {
+            "en": "How high is high? Here the commentators have sound narrations to offer. Ibn Kathir cites one from Sahl ibn Sa'd (RA), found in both Sahihs. Al-Bukhari's wording is short: The Prophet (ﷺ) said, \"The people of Paradise will see the Ghuraf (special abodes) in Paradise as you see a star in the sky.\" (6555) The next entry carries an addition from Abu Sa'id al-Khudri (RA): \"As you see a glittering star remaining in the eastern horizon and the western horizon.\" (6556) They describe Paradise in general, and neither wording mentions this verse.",
+            "bn": "উঁচু মানে কতটা উঁচু? এখানে তাফসীরকারদের হাতে সহীহ বর্ণনা আছে। ইবন কাসীর একটি আনেন সাহল ইবন সা'দ (রাঃ) থেকে, যা দুই সহীহ গ্রন্থেই আছে। বুখারীর ভাষ্য ছোট: নবী ﷺ বলেছেন, \"জান্নাতবাসীরা জান্নাতের কক্ষগুলো দেখবে, যেমন তোমরা আকাশে তারা দেখো।\" (আমাদের অনুবাদ) (৬৫৫৫) পরের বর্ণনায় আবু সাঈদ খুদরী (রাঃ) থেকে একটু বাড়তি আছে: \"যেমন তোমরা পূর্ব ও পশ্চিম দিগন্তে অস্তগামী তারা দেখো।\" (আমাদের অনুবাদ) (৬৫৫৬) এগুলো সাধারণভাবে জান্নাতের বর্ণনা, কোনোটিতেই এ আয়াতের উল্লেখ নেই।"
+          },
+          {
+            "en": "Al-Baghawi, commenting on this very verse, narrates through al-Bukhari a longer hadith of Abu Sa'id (RA) with the same star (3256). It is quoted in the reflection on 17:21, so only its turn is given here. The listeners supposed that such heights must be the stations of the prophets, which no one else reaches. The Prophet ﷺ swore by the One in whose hand was his soul that men who believed in Allah and affirmed the messengers reach them. The height is real, and it is not closed to those who are not prophets.",
+            "bn": "বাগাভী ঠিক এই আয়াতের ব্যাখ্যাতেই বুখারীর সূত্রে আবু সাঈদ (রাঃ)-এর আরও লম্বা একটি হাদীস আনেন, তাতেও সেই তারার উপমা (৩২৫৬)। হাদীসটি ১৭:২১ আয়াতের আলোচনায় তোলা আছে, তাই এখানে শুধু তার মোড়টুকু। শ্রোতারা ভেবেছিলেন, এত উঁচু জায়গা নিশ্চয়ই নবীদের, আর কেউ সেখানে পৌঁছায় না। নবী ﷺ তাঁর প্রাণ যাঁর হাতে তাঁর কসম করে জানালেন, যে মানুষেরা আল্লাহর প্রতি ঈমান এনেছে আর রাসূলদের সত্য বলে মেনেছে, তারাও সেখানে পৌঁছায়। উচ্চতাটা সত্যি, আর যাঁরা নবী নন তাঁদের জন্যও তার দরজা বন্ধ নয়।"
+          },
+          {
+            "en": "A version from Abu Hurayra (RA), which Ibn Kathir also brings, is in at-Tirmidhi (2556), who grades it hasan sahih. There the people ask whether those are the prophets, and the answer is yes, and also groups who believed in Allah and His Messenger and affirmed the messengers. Both versions explain the distance by the difference in rank between the people of Paradise, which is al-Qurtubi's point about the stacked chambers: its ranks rise one above another. Even the lower rooms are in Paradise, and from them one looks up at stars.",
+            "bn": "আবু হুরাইরা (রাঃ) থেকে একটি বর্ণনাও ইবন কাসীর আনেন। সেটি তিরমিযীতে আছে (২৫৫৬), আর তিনি একে হাসান সহীহ বলেছেন। সেখানে মানুষ জিজ্ঞেস করে, তাঁরা কি নবী? উত্তর আসে, হ্যাঁ, আর এমন সব দলও, যারা আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান এনেছে আর রাসূলদের সত্য বলে মেনেছে। দুই বর্ণনাতেই এ দূরত্বের কারণ জান্নাতবাসীদের মর্যাদার পার্থক্য। কক্ষের উপর কক্ষ নিয়ে কুরতুবীর কথাও এটাই: জান্নাতের স্তরগুলো একটি আরেকটির উপরে। নিচের কক্ষগুলোও জান্নাতেই, আর সেখান থেকে উপরে তাকালে তারা দেখা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Runs Underneath",
+          "bn": "নিচ দিয়ে যা বয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Tajri min tahtiha l-anhar: rivers flow beneath them. Beneath what, exactly? At-Tabari places the rivers under the trees of their gardens. Al-Muyassar places them under their chambers and dwellings, staying close to the rooms the verse has just named. Ibn Kathir has the rivers threading between all of it, as the people wish and wherever they want. The three pictures differ in where they put the water, and the commentators leave them so. In each of them the height of the rooms does not cost their people the nearness of water.",
+            "bn": "তাজরী মিন তাহতিহাল আনহার: তার নিচ দিয়ে নহর বয়ে যায়। ঠিক কিসের নিচ দিয়ে? তাবারীর মতে নহরগুলো তাদের বাগানের গাছের নিচ দিয়ে। মুয়াসসারের মতে তাদের কক্ষ আর আবাসের নিচ দিয়ে, আয়াতে এইমাত্র যে ঘরের কথা এসেছে, এ ব্যাখ্যা তার কাছাকাছিই থাকে। ইবন কাসীরের বর্ণনায় নহর চলে এ সবকিছুর ফাঁকে ফাঁকে, তারা যেমন চায়, যেখানে চায়। পানি কোথায়, তা নিয়ে তিনটি ছবি তিন রকম, আর তাফসীরকারেরা সেভাবেই রেখে দিয়েছেন। তবে কোনো ছবিতেই ঘর উঁচু বলে বাসিন্দারা পানি থেকে দূরে পড়ে যায় না।"
+          },
+          {
+            "en": "Two others say what the rivers are for. Al-Qurtubi: the place gathers every cause of nuzha, delight and refreshment. As-Sa'di follows the water into the orchards. The rivers pour out, they water bright gardens and pure trees, and these yield delicious fruits of many kinds. The very next verse, 39:21, turns to water in this world, rain threaded into the ground and crops that yellow and crumble. Its reflection shows how al-Qurtubi joins that rain to the promise made here.",
+            "bn": "নহরগুলো কিসের জন্য, তা বলেন আরও দুজন। কুরতুবীর কথায়, এ জায়গায় জমা হয়েছে নুযহার, অর্থাৎ আনন্দ আর মন জুড়ানোর, সব উপকরণ। সা'দী পানির পিছু পিছু বাগানে ঢোকেন। নহর উপচে বয়, উজ্জ্বল বাগান আর পবিত্র গাছে পানি দেয়, আর তাতে ফলে নানা রকম সুস্বাদু ফল। ঠিক পরের আয়াত ৩৯:২১ ফেরে এ দুনিয়ার পানির দিকে: মাটিতে চালিয়ে দেওয়া বৃষ্টি, আর এমন ফসল যা হলুদ হয়ে গুঁড়িয়ে যায়। কুরতুবী সেই বৃষ্টিকে এখানকার ওয়াদার সঙ্গে কীভাবে জোড়েন, তা ওই আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Word Behind the Walls",
+          "bn": "দেয়ালের পেছনে তাঁর কথা"
+        },
+        "p": [
+          {
+            "en": "Wa'da Llah: the promise of Allah. The phrase has no verb of its own, and al-Qurtubi explains why it stands in the accusative. It is a verbal noun, because 'for them are chambers' already means: Allah promised them that, a promise. Grammar would also allow the nominative, he says, in the sense: that is the promise of Allah. Al-Baghawi reads it the first way, He promised them those chambers and dwellings with a promise He does not break. So the description of the rooms was itself the promise being made.",
+            "bn": "ওয়া'দাল্লাহ: আল্লাহর ওয়াদা। কথাটির নিজের কোনো ক্রিয়া নেই। তাহলে ওয়া'দা শব্দের শেষে যবর (নসব) কেন, কুরতুবী তা বুঝিয়ে দেন। এটি মাসদার বা ক্রিয়ামূল, কারণ 'তাদের জন্য আছে কক্ষ' বলার মানেই হলো: আল্লাহ তাদের এ ওয়াদা দিয়েছেন, এক ওয়াদা। তিনি বলেন, ব্যাকরণে পেশও (রফা) চলে, তখন অর্থ দাঁড়ায়: এ হলো আল্লাহর ওয়াদা। বাগাভী প্রথম পথেই পড়েন: আল্লাহ তাদের সেই কক্ষ আর আবাসের ওয়াদা দিয়েছেন, এমন ওয়াদা যা তিনি ভাঙেন না। তার মানে, কক্ষের বর্ণনা দেওয়াটাই ছিল ওয়াদা দেওয়া।"
+          },
+          {
+            "en": "La yukhlifu Llahu l-mi'ad: Allah does not fail in the promise. At-Tabari says it from both sides: He does not break His promise to them, rather He fulfils it. Al-Qurtubi widens it to what He promised the two parties, al-fariqayn, so that the sentence covers both pictures he had paired. Close to these words, believers pray in 3:194, and the reflection there asks why anyone would request what is already promised. In 39:74 the people of the Garden look back and praise Allah, who made His promise to them true.",
+            "bn": "লা ইউখলিফুল্লাহুল মীআদ: আল্লাহ ওয়াদার খেলাফ করেন না। তাবারী কথাটা দুই দিক থেকে বলেন: তিনি তাদের দেওয়া ওয়াদা ভাঙেন না, বরং তা পূরণ করেন। কুরতুবী একে ছড়িয়ে দেন দুই দলকে, আল-ফারীকাইনকে, দেওয়া ওয়াদা পর্যন্ত। ফলে তিনি যে দুই ছবিকে জোড়া বানিয়েছিলেন, বাক্যটি দুটোকেই ধরে। এর কাছাকাছি কথায় মুমিনেরা দোয়া করে ৩:১৯৪ আয়াতে। যা আগেই ওয়াদা করা, তা আবার চাওয়া কেন, সে প্রশ্ন আছে সেখানকার আলোচনায়। আর ৩৯:৭৪ আয়াতে জান্নাতবাসীরা পেছনে তাকিয়ে আল্লাহর প্রশংসা করে, যিনি তাদের দেওয়া ওয়াদা সত্য করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Side Left to Us",
+          "bn": "যে দিকটা আমাদের হাতে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the promise into advice. Allah has promised the God-fearing this reward, he says, so it must be fulfilled; let them then fulfil the qualities of taqwa, so that He pays them their wages in full. His words for both sides come from a single root, w-f-y, to fulfil and to pay in full. One side is already certain. The other is the side a person can work on, and at-Tabari has said where to begin: an obligation carried out, a forbidden thing left. It may be a prayer on time today, or a dishonest gain refused.",
+            "bn": "ওয়াদাটিকে সা'দী উপদেশ বানিয়ে দেন। তিনি বলেন, আল্লাহ মুত্তাকীদের এ প্রতিদানের ওয়াদা দিয়েছেন, তাই তা পূরণ হবেই। এবার তারাও যেন তাকওয়ার গুণগুলো পূরণ করে, যাতে তিনি তাদের পাওনা পুরোপুরি মিটিয়ে দেন। দুই দিকের জন্যই তাঁর শব্দগুলো আসে একই ধাতু থেকে, ও-ফ-য়, পূরণ করা আর পুরোপুরি মিটিয়ে দেওয়া। এক দিক তো নিশ্চিত হয়েই আছে। অন্য দিকটায় মানুষ হাত লাগাতে পারে। কোথা থেকে শুরু, তাবারী তা বলেই দিয়েছেন: একটা ফরজ আদায়, একটা হারাম ছেড়ে দেওয়া। হতে পারে তা আজকের নামাযটা ওয়াক্তমতো পড়া, কিংবা অসৎ একটা লাভ ফিরিয়ে দেওয়া।"
+          },
+          {
+            "en": "One limit belongs here. The verse describes two outcomes, and al-Qurtubi's pairing makes the contrast sharp, but it licenses nothing against any living person or community. It names a quality, fear of one's Lord, and no reader can measure that in someone else's chest or declare another person's floor in Paradise, high or low. No one can claim a chamber for himself on the strength of reading about it either. What the verse leaves each of us is a promise that will not fail, and the work of being among those it was made to.",
+            "bn": "একটা সীমা এখানে মনে রাখা চাই। আয়াত দুই রকম পরিণতির কথা বলে, আর কুরতুবীর জোড়া ছবিতে ফারাকটা আরও স্পষ্ট হয়। তবু কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার বা বলার অনুমতি এ আয়াত দেয় না। আয়াত একটি গুণের নাম নেয়, রবের ভয়। অন্যের বুকের ভেতর সে ভয় মাপার সাধ্য কোনো পাঠকের নেই। কার জায়গা জান্নাতের কোন তলায়, উঁচুতে না নিচুতে, সে রায়ও কেউ দিতে পারে না। আবার শুধু পড়েছি বলে নিজের জন্যও কেউ একটা কক্ষ দাবি করতে পারে না। আয়াত আমাদের হাতে রেখে যায় এমন এক ওয়াদা যা ভাঙবে না, আর সেই দলে থাকার চেষ্টা, যাদের এ ওয়াদা দেওয়া হয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "39:21": {
     "sections": [
       {

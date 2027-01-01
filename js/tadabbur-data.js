@@ -78661,6 +78661,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your fear of the hard Day ahead come with hope in your Lord, and let it reach someone else as food, ease or kindness today.",
     "lessonBn": "সামনের কঠিন দিনের ভয়ের সঙ্গে রবের প্রতি আশাও রাখুন, আর সেই ভয় আজই কারও কাছে পৌঁছাক খাবার, স্বস্তি বা মমতা হয়ে।"
+  },
+  "39:20": {
+    "reflectionEn": "A few verses earlier there was fire above people and fire beneath them. Now the surah turns to others, and the picture is layered again, but this time with rooms: high chambers, more chambers built over them, rivers running below. Nobody is told how to buy such a place. One thing is said about its people, that they feared their Lord. Then the verse adds something I can lean on today. This is the promise of Allah, and He does not fail in what He promises. My own promises slip, and so do those made to me. This one does not. So the open question is not whether the rooms are real. It is whether my days are spent among those they were promised to.",
+    "reflectionBn": "কয়েক আয়াত আগেই ছিল মানুষের উপরে আগুন, নিচেও আগুন। এবার সূরা ফেরে অন্য একদল মানুষের দিকে। ছবিটা এবারও স্তরে স্তরে সাজানো, তবে আগুনের নয়, ঘরের: উঁচু কক্ষ, তার উপর আরও কক্ষ, নিচে বয়ে চলা নহর। এমন জায়গা কীভাবে কেনা যায়, সে কথা কাউকে বলা হয়নি। এর বাসিন্দাদের সম্পর্কে বলা হয়েছে একটাই কথা, তারা তাদের রবকে ভয় করেছে। তারপর আয়াত এমন এক কথা জুড়ে দেয়, যার উপর আজই ভর দেওয়া যায়। এ আল্লাহর ওয়াদা, আর তিনি ওয়াদার খেলাফ করেন না। আমার নিজের কথা নড়ে যায়, আমাকে দেওয়া কথাও নড়ে যায়। এ কথা নড়ে না। তাই ঘরগুলো সত্যি কি না, প্রশ্ন সেটা নয়। প্রশ্ন হলো, যাদের এ ওয়াদা দেওয়া হয়েছে, আমার দিনগুলো কি তাদের মতো কাটছে?",
+    "pointsEn": [
+      "What did I do today, or leave alone today, only because I feared my Lord?",
+      "Whose broken promise has made me slow to trust, and have I let that touch how I hear Allah's promise?",
+      "How much care goes into the home I live in now, and how much into the one I hope for?",
+      "Which duty have I been putting off that would be a good place to start this week?",
+      "When I read of Paradise, do I picture myself working towards it, or only admire it from a distance?"
+    ],
+    "pointsBn": [
+      "আজ কোন কাজটা করেছি, বা কোনটা থেকে সরে এসেছি, শুধু রবের ভয়ে?",
+      "কার ভাঙা কথা আমাকে সহজে ভরসা করতে দেয় না? সেই ছায়া কি আল্লাহর ওয়াদা শোনার সময়ও মনে পড়ে?",
+      "এখন যে ঘরে থাকি তার পেছনে কতটা যত্ন দিই, আর যে ঘরের আশা করি তার জন্য কতটা?",
+      "কোন ফরজ কাজটা ফেলে রেখেছি, যা দিয়ে এ সপ্তাহেই শুরু করা যায়?",
+      "জান্নাতের কথা পড়ে আমি কি সেদিকে হাঁটার কথা ভাবি, নাকি দূর থেকে শুধু মুগ্ধ হই?"
+    ],
+    "lessonEn": "Fear your Lord by doing what He made obligatory and leaving what He forbade, and rest your hope on His promise, because He never fails in it.",
+    "lessonBn": "আল্লাহ যা ফরজ করেছেন তা পালন করে আর যা নিষেধ করেছেন তা ছেড়ে দিয়ে রবকে ভয় করুন, আর আশা রাখুন তাঁর ওয়াদার উপর, কারণ তিনি কখনো তার খেলাফ করেন না।"
   }
 };
 
