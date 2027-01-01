@@ -20407,6 +20407,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:199": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Commands on One Road",
+          "bn": "এক পথে দুটি হুকুম"
+        },
+        "p": [
+          {
+            "en": "Thumma afidu min haythu afada n-nas: then pour forth from where the people poured forth, and ask Allah's forgiveness; Allah is Forgiving, Merciful. There are two commands. The first is about a road that everyone takes, and the second is about what to ask for along it. The reflection on 2:198 explains ifadah, the moving of a crowd like poured water, and describes the stop at al-Mash'ar al-Haram. This reflection stays with what 2:199 adds: the people, and the pardon.",
+            "bn": "সুম্মা আফীদূ মিন হাইসু আফাদান নাস: তারপর মানুষ যেখান থেকে ঢলের মতো রওনা হয়েছে, তোমরাও সেখান থেকে রওনা হও, আর আল্লাহর কাছে মাফ চাও। আল্লাহ ক্ষমাশীল, দয়ালু। এখানে হুকুম দুটি। প্রথমটি সেই পথ নিয়ে, যে পথে সবাই চলে। দ্বিতীয়টি বলে দেয়, চলতে চলতে কী চাইতে হবে। ইফাদা মানে পানির ঢলের মতো ভিড়ের রওনা হওয়া। সে কথা আর মাশআরুল হারামে থামার বিবরণ আছে ২:১৯৮ আয়াতের আলোচনায়। এখানে আমরা থাকব ২:১৯৯ যা যোগ করে তা নিয়ে: সেই মানুষেরা, আর সেই ক্ষমা।"
+          },
+          {
+            "en": "At-Tabari opens by saying that the commentators differed over two things: who is being told to pour forth, and who 'the people' are whose departure they must follow. A third question hangs on these: is the place 'Arafat or Muzdalifah? At-Tabari, al-Baghawi, al-Qurtubi and Ibn Kathir all begin with one setting, the way Quraysh made the pilgrimage before Islam, and then record another reading beside it. Both are given below with the names behind them, and neither is chosen here.",
+            "bn": "তাবারী শুরুতেই বলেন, তাফসীরকারদের মতভেদ দুটি জায়গায়। রওনা হতে বলা হচ্ছে কাদের? আর যে 'মানুষের' পথ ধরতে হবে, তারা কারা? এ দুটির সঙ্গে জুড়ে আছে তৃতীয় প্রশ্ন: জায়গাটা আরাফাত, না মুযদালিফা? তাবারী, বাগাভী, কুরতুবী ও ইবন কাসীর, চারজনই শুরু করেন একই প্রেক্ষাপট দিয়ে। ইসলামের আগে কুরাইশ যেভাবে হজ করত, সেটাই তাঁদের প্রথম কথা। তারপর পাশে রাখেন আরেকটি ব্যাখ্যা। নিচে দুটিই দেওয়া হলো, কে কোনটি বলেছেন তাঁদের নামসহ। এখানে কোনোটিকে বেছে নেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ones Called Hums",
+          "bn": "যাদের বলা হতো হুমস"
+        },
+        "p": [
+          {
+            "en": "The setting comes from 'A'isha (RA). In al-Bukhari's wording (4520) she said: \"Quraysh and those who followed their religion used to halt at Muzdalifah, and they were called the Hums, and the rest of the Arabs used to halt at 'Arafat. When Islam came, Allah commanded His Prophet ﷺ to go to 'Arafat, then halt there, then pour forth from it. That is His saying, exalted is He: then pour forth from where the people poured forth\" (our translation). Muslim (1219) and Abu Dawud (1910) record it too, and at-Tirmidhi (884) grades his version hasan sahih.",
+            "bn": "প্রেক্ষাপটটা জানা যায় আয়েশা (রাঃ) থেকে। বুখারীর ভাষ্যে (৪৫২০) তিনি বলেন: \"কুরাইশ আর যারা তাদের ধর্ম মেনে চলত, তারা মুযদালিফায় অবস্থান করত। তাদের বলা হতো হুমস। বাকি আরবেরা অবস্থান করত আরাফাতে। যখন ইসলাম এল, আল্লাহ তাঁর নবী ﷺ-কে হুকুম দিলেন আরাফাতে যেতে, তারপর সেখানে অবস্থান করতে, তারপর সেখান থেকে রওনা হতে। এটাই আল্লাহ তাআলার কথা: তারপর মানুষ যেখান থেকে রওনা হয়েছে, তোমরাও সেখান থেকে রওনা হও\" (আমাদের অনুবাদ)। মুসলিম (১২১৯) ও আবু দাউদও (১৯১০) এটি এনেছেন। তিরমিযী (৮৮৪) নিজের বর্ণনাটিকে বলেছেন হাসান সহীহ।"
+          },
+          {
+            "en": "Who were they? 'Urwa, in a letter to 'Abd al-Malik ibn Marwan that at-Tabari preserves, describes the Hums as Quraysh and those born of Quraysh among Khuza'ah and Banu Kinanah, with Banu 'Amir counted in for the same reason. Qatadah speaks of Quraysh with every ally and sister's son. Ma'arif al-Qur'an explains what made the difference: Muzdalifah lies inside the sacred limits, and 'Arafat lies outside them.",
+            "bn": "তারা কারা ছিল? আবদুল মালিক ইবন মারওয়ানকে লেখা উরওয়ার একটি চিঠি তাবারী সংরক্ষণ করেছেন। সেখানে হুমস মানে কুরাইশ, আর খুযাআ ও বনু কিনানার মধ্যে যাদের জন্মসূত্র কুরাইশের সঙ্গে বাঁধা। একই কারণে বনু আমিরও তাদের মধ্যে গণ্য। কাতাদা বলেন কুরাইশ, তাদের সব মিত্র ও ভাগনেদের কথা। পার্থক্যটা কোথায়, মাআরিফুল কুরআন তা বুঝিয়ে দেয়: মুযদালিফা হারামের সীমানার ভেতরে, আরাফাত তার বাইরে।"
+          },
+          {
+            "en": "In Qatadah's report they said: we are the people of Allah, so we do not go out of His sanctuary. Al-Qurtubi has them reason that they should honour the sanctuary and nothing of the land outside it. As-Suddi, in at-Tabari, gives the feeling beneath the argument: Quraysh thought themselves too great to stand with the other Arabs at 'Arafat. 'Ata', explaining where the verse sends them, needs only a phrase: from where the main body of people pour forth.",
+            "bn": "কাতাদার বর্ণনায় তাদের কথা ছিল: আমরা তো আল্লাহর লোক, তাই তাঁর হারাম ছেড়ে বেরোই না। কুরতুবী তাদের যুক্তিটা তুলে ধরেন এভাবে: আমাদের উচিত হারামকে সম্মান করা, হারামের বাইরের কোনো জায়গাকে নয়। যুক্তির তলায় যে মনোভাব ছিল, তাবারীতে সুদ্দী তা বলে দেন। আরাফাতে অন্য আরবদের সঙ্গে দাঁড়ানোকে কুরাইশ নিজেদের মর্যাদার নিচে মনে করত। আয়াত তাদের কোথায় পাঠাচ্ছে, আতা তা বোঝান অল্প কথায়: মানুষের মূল জামাত যেখান থেকে রওনা হয়, সেখান থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How a Privilege Grew",
+          "bn": "বিশেষ সুবিধা যেভাবে বাড়ল"
+        },
+        "p": [
+          {
+            "en": "The longest account in at-Tabari comes through Ibn Ishaq from 'Abdullah ibn Abi Najih. Quraysh, it says, began the matter of the Hums as an opinion they formed among themselves, and the narrator does not know whether that was before the event of the Elephant or after it. They said: we are the sons of Ibrahim, the people of the sacred precinct, the guardians of the House and the residents of Makkah. No other Arab has a right like ours or a standing like ours.",
+            "bn": "তাবারীতে সবচেয়ে লম্বা বিবরণটা এসেছে ইবন ইসহাকের সূত্রে আবদুল্লাহ ইবন আবী নাজীহ থেকে। সেখানে বলা হয়েছে, হুমসের ব্যাপারটা কুরাইশ চালু করেছিল নিজেদের মধ্যে ঠিক করা এক মত হিসেবে। সেটা হাতির ঘটনার আগে না পরে, বর্ণনাকারীর তা জানা নেই। তারা বলত: আমরা ইবরাহীমের সন্তান, হারামের লোক, কাবার অভিভাবক, মক্কার বাসিন্দা। আমাদের মতো হক আর কোনো আরবের নেই, আমাদের মতো মর্যাদাও নেই।"
+          },
+          {
+            "en": "Their conclusion was strange. If you honour the land outside as you honour the sanctuary, they told one another, the Arabs will think lightly of your sanctuary. So they gave up standing at 'Arafat, though they knew and admitted that it belonged to the rites, to the Hajj and to the religion of Ibrahim (AS), and though they held that everyone else should stand there. Honour for a holy place had become their reason for leaving out an act of worship.",
+            "bn": "এখান থেকে তারা পৌঁছাল এক অদ্ভুত সিদ্ধান্তে। একে অন্যকে বলল, হারামের মতো করে বাইরের জমিকেও যদি সম্মান দাও, তাহলে আরবেরা তোমাদের হারামকে হালকা চোখে দেখবে। তাই তারা আরাফাতে অবস্থান ছেড়ে দিল। অথচ তারা জানত, মুখে স্বীকারও করত যে এটা হজের নিদর্শন, হজেরই অংশ, ইবরাহীম (আঃ)-এর দীনের কাজ। এ-ও মানত যে বাকি সবার সেখানে দাঁড়ানোই উচিত। পবিত্র জায়গার সম্মানই হয়ে দাঁড়াল একটা ইবাদত বাদ দেওয়ার কারণ।"
+          },
+          {
+            "en": "Then the list grew. In the same report the Hums in ihram were not to make dried curd or clarify butter, or take shade except under leather. Next came rules for other people: visitors were not to eat in the sanctuary the food they had brought from outside, and were to make their first tawaf in clothes of the Hums. The reflection on 7:28 tells what that did to those who had none. Staying apart had turned into a burden on others. With Islam, the report ends, Allah lifted it from people.",
+            "bn": "তারপর তালিকা লম্বা হতে থাকল। একই বর্ণনায় আছে, ইহরাম অবস্থায় হুমসরা শুকনো পনির বানাবে না, ঘি জ্বাল দেবে না, ছায়া নিলে নেবে কেবল চামড়ার তাঁবুতে। এরপর নিয়ম এল অন্যদের জন্য। বাইরে থেকে আনা খাবার হারামে বসে খাওয়া চলবে না, আর প্রথম তাওয়াফ করতে হবে হুমসদের কাপড় পরে। যাদের সে কাপড় জুটত না তাদের কী হতো, তা আছে ৭:২৮ আয়াতের আলোচনায়। আলাদা থাকাটা শেষে অন্যের ঘাড়ে বোঝা হয়ে বসল। বর্ণনাটি শেষ হয় এই বলে যে, ইসলামের মাধ্যমে আল্লাহ মানুষের উপর থেকে তা তুলে নিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen Where Nobody Expected Him",
+          "bn": "যেখানে তাঁকে কেউ আশা করেনি"
+        },
+        "p": [
+          {
+            "en": "One man saw the custom broken in front of him. Jubayr ibn Mut'im (RA), in al-Bukhari's wording (1664), said: \"I lost a camel of mine and went looking for it on the day of 'Arafah, and I saw the Prophet ﷺ standing at 'Arafah. I said: This man, by Allah, is one of the Hums, so what is he doing here?\" (our translation). Muslim's wording (1220) adds that he was standing with the people. Ibn Kathir brings the report under this verse. The Arabic does not say which year it was; what it keeps is the surprise.",
+            "bn": "প্রথাটা ভাঙতে দেখেছিলেন একজন, একেবারে নিজের চোখে। বুখারীর ভাষ্যে (১৬৬৪) জুবাইর ইবন মুতইম (রাঃ) বলেন: \"আমার একটা উট হারিয়ে গেল। আরাফার দিন সেটা খুঁজতে বেরোলাম। দেখি, নবী ﷺ আরাফায় দাঁড়িয়ে আছেন। বললাম: আল্লাহর কসম, ইনি তো হুমসদের একজন, তাহলে এখানে কী করছেন?\" (আমাদের অনুবাদ)। মুসলিমের ভাষ্যে (১২২০) বাড়তি আছে, তিনি দাঁড়িয়ে ছিলেন মানুষের সঙ্গে। ইবন কাসীর এ আয়াতের আলোচনায় বর্ণনাটি এনেছেন। কোন বছরের ঘটনা, আরবি ভাষ্যে তা নেই। যা ধরা আছে, তা হলো জুবাইরের বিস্ময়।"
+          },
+          {
+            "en": "Jabir (RA), in his long account of the Farewell Hajj in Muslim (1218), records a similar expectation. When the Prophet ﷺ set out, Quraysh had no doubt that he would halt at al-Mash'ar al-Haram, as they used to do in the Jahiliyyah; he went on past it until he came to 'Arafah. The commentaries read here do not bring Jabir's sentence under 2:199, and setting it beside the verse is our own link. In both reports a man of Quraysh, the best of them, stands on the common ground.",
+            "bn": "বিদায় হজ নিয়ে জাবির (রাঃ)-এর লম্বা বর্ণনা আছে মুসলিমে (১২১৮)। সেখানেও এমন এক প্রত্যাশার কথা পাই। নবী ﷺ যখন রওনা হলেন, কুরাইশের কোনো সন্দেহই ছিল না যে তিনি মাশআরুল হারামে থামবেন, জাহেলি যুগে তারা যেমন থামত। তিনি সে জায়গা পেরিয়ে সোজা আরাফায় গিয়ে পৌঁছলেন। এখানে পড়া তাফসীরগুলো ২:১৯৯ আয়াতে জাবিরের এ কথা আনেনি, পাশাপাশি রাখাটা আমাদের নিজেদের। দুই বর্ণনাতেই কুরাইশের একজন, তাদের শ্রেষ্ঠ মানুষটি, দাঁড়িয়ে আছেন সবার জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man Called the People",
+          "bn": "একজনকেই বলা হলো মানুষ"
+        },
+        "p": [
+          {
+            "en": "The second reading starts from ad-Dahhak: 'the people' here is Ibrahim (AS). On this view, al-Qurtubi says, the verse addresses the whole community. How can a plural word mean one man? At-Tabari answers that the Arabs often speak this way, and points to 3:173, where 'the people' told the believers that the people had gathered against them, though one man said it. Al-Qurtubi cites the same words. Al-Baghawi cites 4:54, and explains that it is said of someone who is followed and who is the tongue of his people.",
+            "bn": "দ্বিতীয় ব্যাখ্যার শুরু দাহহাক থেকে: এখানে 'মানুষ' বলতে ইবরাহীম (আঃ)। কুরতুবী বলেন, এ মত ধরলে আয়াতের সম্বোধন গোটা উম্মতের প্রতি। কিন্তু বহুবচনের শব্দে একজন মানুষ বোঝায় কীভাবে? তাবারীর জবাব, আরবেরা প্রায়ই এভাবে কথা বলে। তিনি দেখান ৩:১৭৩ আয়াত। সেখানে মুমিনদের 'মানুষ' জানিয়েছিল যে তাদের বিরুদ্ধে মানুষ জড়ো হয়েছে, অথচ কথাটা বলেছিল একজন। কুরতুবীও এই আয়াত আনেন, বাগাভী আনেন ৪:৫৪। বাগাভী আরেকটু খুলে বলেন: যাঁকে সবাই অনুসরণ করে, যিনি নিজের জাতির মুখপাত্র, তাঁর বেলায় এমন বলা হয়।"
+          },
+          {
+            "en": "As at-Tabari sets this reading out, the departure is from Muzdalifah, onward to Mina; al-Qurtubi says it could also be from 'Arafat. As-Sa'di takes it as Muzdalifah and does not mention the Hums: pour forth from Muzdalifah, from where people have done so from the time of Ibrahim (AS) until now, towards the stoning, the offerings, the tawaf, the sa'i and the nights at Mina. Ibn Kathir notes that a report of Ibn 'Abbas (RA) in al-Bukhari (4521) points to this departure too, though he also lists Ibn 'Abbas among those who hold the first reading. He leaves it at: Allah knows best.",
+            "bn": "তাবারী যেভাবে ব্যাখ্যাটা সাজান, তাতে রওনা হওয়াটা মুযদালিফা থেকে মিনার দিকে। কুরতুবী বলেন, এ মতে তা আরাফাত থেকেও হতে পারে। সা'দী মুযদালিফাই ধরেন, হুমসদের কথা তোলেন না। তাঁর কথায়, মুযদালিফা থেকে রওনা হও, ইবরাহীম (আঃ)-এর সময় থেকে আজ পর্যন্ত মানুষ যেখান থেকে রওনা হয়ে আসছে। সামনে আছে কংকর মারা, কুরবানি, তাওয়াফ, সাঈ আর মিনায় রাত কাটানো। ইবন কাসীর জানান, বুখারীতে (৪৫২১) ইবন আব্বাস (রাঃ)-এর এক বর্ণনাও এই রওনার দিকেই ইঙ্গিত করে। আবার প্রথম মতের লোকদের তালিকাতেও তিনি ইবন আব্বাসের নাম রাখেন। শেষে শুধু বলেন, আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "There are smaller branches. For al-Baghawi the people are all the Arabs apart from the Hums; he also reports al-Kalbi, who says the people of Yemen and Rabi'ah, and az-Zuhri, who says Adam (AS) alone. The Muyassar joins two strands in a single sentence: let your departure be from 'Arafat, from where Ibrahim (AS) departed, unlike those of the Jahiliyyah who did not stand there.",
+            "bn": "ছোট ছোট আরও কিছু মত আছে। বাগাভীর কাছে মানুষ মানে হুমস ছাড়া বাকি সব আরব। তিনি কালবীর কথাও আনেন, যিনি বলেন ইয়েমেনবাসী ও রাবীআ গোত্র। আনেন যুহরীর কথা, যিনি বলেন শুধু আদম (আঃ)। মুয়াসসার দুটি সুতো এক বাক্যে গেঁথে দেয়: তোমাদের রওনা হোক আরাফাত থেকে, যেখান থেকে ইবরাহীম (আঃ) রওনা হয়েছিলেন, জাহেলি যুগের যারা সেখানে দাঁড়াত না তাদের মতো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Small Word Under Strain",
+          "bn": "ছোট্ট এক 'সুম্মা' নিয়ে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Much of the argument turns on thumma, 'then'. 2:198 has already said: when you pour forth from 'Arafat, remember Allah at al-Mash'ar al-Haram. If 2:199 goes on to mean 'Arafat, the order seems to run backwards. At-Tabari presses the point himself: there is no sense in telling people to leave a place they have already left. He would have preferred ad-Dahhak's view, he says, but for the agreement of the authorities in interpretation on the first reading and the many reports behind it. So he holds the first.",
+            "bn": "তর্কের অনেকটাই ঘোরে 'সুম্মা' বা 'তারপর' শব্দটা ঘিরে। ২:১৯৮ আগেই বলে দিয়েছে: আরাফাত থেকে যখন রওনা হবে, মাশআরুল হারামে আল্লাহকে স্মরণ করো। এরপর ২:১৯৯ আয়াতেও যদি আরাফাতই বোঝায়, তাহলে ক্রমটা উল্টে যায় বলে মনে হয়। তাবারী নিজেই প্রশ্নটা জোর দিয়ে তোলেন। যে জায়গা মানুষ ছেড়ে এসেছে, সেখান থেকে আবার রওনা হতে বলার তো মানে হয় না। তিনি বলেন, দাহহাকের মতটাকেই তিনি এগিয়ে রাখতেন, যদি না প্রথম মতের উপর তাফসীরের ইমামদের ঐকমত্য থাকত, আর তার পক্ষে এত বর্ণনা থাকত। তাই তিনি প্রথমটিই ধরেন।"
+          },
+          {
+            "en": "Those who read 'Arafat have answers. At-Tabari and al-Baghawi take the clause as moved from its place: in meaning it follows the words in 2:197 that rule out quarrelling in Hajj. Al-Baghawi also records that thumma can mean 'and', as in 90:17. Al-Qurtubi says it does not mark sequence here but joins a separate statement. If Muzdalifah is meant, he notes, the word keeps its usual sense. He himself calls the first reading the sound one, because of 'A'isha's plain words, and al-Baghawi calls it the view of most commentators.",
+            "bn": "যাঁরা আরাফাত ধরেন, তাঁদের কাছে জবাব আছে। তাবারী ও বাগাভীর মতে বাক্যটা নিজের জায়গা থেকে সরে এসেছে। অর্থের দিক থেকে এটি ২:১৯৭ আয়াতে হজে ঝগড়া নিষেধের কথার ঠিক পরে বসে। বাগাভী এ-ও জানান যে সুম্মা কখনো 'আর' অর্থে আসে, যেমন ৯০:১৭ আয়াতে। কুরতুবী বলেন, শব্দটা এখানে ক্রম বোঝায় না, আলাদা একটা কথাকে জুড়ে দেয়। আর মুযদালিফা ধরলে শব্দটা নিজের চেনা অর্থেই থাকে, এ কথাও তিনি বলেন। তাঁর নিজের বিচারে প্রথম মতটাই সহীহ, কারণ আয়েশা (রাঃ)-এর কথা স্পষ্ট। বাগাভীর ভাষায় এটাই বেশির ভাগ তাফসীরকারের মত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgive Me, at the Finish",
+          "bn": "শেষ বেলায় মাফ করে দিন"
+        },
+        "p": [
+          {
+            "en": "The second command is wa-staghfiru llah. Why ask forgiveness here? Al-Qurtubi's first answer is the setting: these are the places for it, where acceptance is looked for and mercy comes down. He then records a group who tie it to the first reading: ask forgiveness for what you did against the way of Ibrahim (AS), in halting at Muzdalifah and not at 'Arafah. Ma'arif al-Qur'an speaks the same way.",
+            "bn": "দ্বিতীয় হুকুম ওয়াস্তাগফিরুল্লাহ। এখানে মাফ চাইতে বলা কেন? কুরতুবীর প্রথম জবাব জায়গাটা নিয়ে: এগুলোই তো মাফ চাওয়ার জায়গা। এখানে কবুল হওয়ার আশা থাকে, এখানে রহমত নামে। এরপর তিনি একদলের কথা আনেন, যাঁরা কথাটাকে প্রথম ব্যাখ্যার সঙ্গে জোড়েন। আরাফায় না গিয়ে মুযদালিফায় থেমে তোমরা ইবরাহীম (আঃ)-এর সুন্নতের উল্টো কাজ করেছ, তার জন্য মাফ চাও। মাআরিফুল কুরআনের কথাও তেমনই।"
+          },
+          {
+            "en": "As-Sa'di looks at the worship itself. These are the closing rites of the Hajj, so when they are done the servant asks forgiveness for the flaws in how he carried them out, and remembers Allah in thanks for being enabled to do them. So it should be, he says, whenever anyone finishes an act of worship. Beside this he sets another person, who thinks he has completed the worship, counts it as a favour to his Lord and believes it has won him a high rank. The first, he says, is fit to be accepted and helped to further deeds.",
+            "bn": "সা'দী তাকান ইবাদতটার দিকেই। এগুলো হজের শেষ দিকের আমল। তাই শেষ হলে বান্দা মাফ চায় আদায়ের ত্রুটি আর ঘাটতির জন্য। আর আল্লাহকে স্মরণ করে শুকরিয়া জানায়, কারণ তিনিই এ কাজের তাওফীক দিয়েছেন। সা'দী বলেন, যেকোনো ইবাদত শেষ করে বান্দার এমনটাই করা উচিত। এর পাশে তিনি রাখেন আরেকজনকে। সে ভাবে, ইবাদত সে নিখুঁতভাবে সেরে ফেলেছে। রবকে সে এর খোঁটা দেয়, আর মনে করে এতে তার উঁচু মর্যাদা পাকা হয়ে গেছে। সা'দীর মতে প্রথমজনই কবুলের যোগ্য, আরও আমলের তাওফীক পাওয়ারও যোগ্য।"
+          },
+          {
+            "en": "Ibn Kathir observes that Allah often commands His remembrance once acts of worship are complete, and he cites Muslim's report that the Prophet ﷺ asked forgiveness three times on finishing the prayer. Its wording (591) is in the reflection on 6:127; it concerns the prayer and does not mention this verse. At-Tabari ties the two Names at the end to the command: Forgiving of your sins at that time, as a bounty from Him, and Merciful to you.",
+            "bn": "ইবন কাসীর লক্ষ্য করেন, ইবাদত শেষ হলে আল্লাহ প্রায়ই তাঁকে স্মরণ করতে বলেন। তিনি মুসলিমের বর্ণনা আনেন যে নবী ﷺ নামাজ শেষ করে তিনবার মাফ চাইতেন। এর ভাষ্য (৫৯১) আছে ৬:১২৭ আয়াতের আলোচনায়। হাদীসটি নামাজ নিয়ে, তাতে এ আয়াতের উল্লেখ নেই। আয়াতের শেষের দুটি নামকে তাবারী হুকুমের সঙ্গে মেলান: সেই সময়ে তিনি তোমাদের গুনাহ মাফ করেন, নিজের অনুগ্রহে, আর তিনি তোমাদের প্রতি দয়ালু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Reserved Ground",
+          "bn": "কারও জন্য আলাদা জায়গা নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. On the first reading, the verse corrects a custom that Quraysh and their allies kept before Islam. It licenses nothing against any living person or community, whether those who live beside the sacred places and serve them or those who descend from Quraysh. The people of that custom did change: in Muslim's report (1219), when the verse came down they went back to 'Arafat. What the pilgrim owes at each station belongs to the scholars of fiqh; nothing here is a ruling.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। প্রথম ব্যাখ্যা অনুযায়ী আয়াতটি এমন এক প্রথা শুধরে দেয়, যা ইসলামের আগে কুরাইশ ও তাদের মিত্ররা মেনে চলত। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। পবিত্র জায়গাগুলোর পাশে যাঁরা থাকেন ও খেদমত করেন তাঁদের বিরুদ্ধেও না, কুরাইশের বংশধরদের বিরুদ্ধেও না। সেই প্রথার মানুষেরাও তো বদলেছিল। মুসলিমের বর্ণনায় (১২১৯) আছে, আয়াত নাযিল হলে তারা আরাফাতে ফিরে গেল। আর কোন জায়গায় হাজীর কী করণীয়, তা ফিকহের আলেমদের বিষয়। এখানকার কোনো কথাই মাসআলা হিসেবে বলা হয়নি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a social lesson. Behaving as someone special and keeping apart from others is arrogance, and it is worse in ihram, where dress and place teach that rich and poor, learned and unlearned are equal; people of standing should live among the rest like members of one large family. Our own reserved ground may be quieter than a separate halting place. It can be a row in the mosque we think of as ours, a chore we feel too senior to do, or years of service we expect others to notice.",
+            "bn": "মাআরিফুল কুরআন এখান থেকে সমাজের জন্য একটা শিক্ষা নেয়। নিজেকে বিশেষ কেউ ভেবে অন্যদের থেকে দূরে থাকা অহংকার। ইহরামে তা আরও খারাপ, কারণ সেখানে পোশাক আর জায়গা দুটোই শেখায় যে ধনী-গরিব, আলেম-সাধারণ সবাই সমান। মর্যাদাবান মানুষের উচিত বাকিদের সঙ্গে এক বড় পরিবারের সদস্যের মতো থাকা। আমাদের আলাদা জায়গাটা হয়তো এত চোখে পড়ে না। মসজিদের যে কাতারটাকে নিজের ভাবি, যে কাজে হাত লাগাতে বড়ত্বে বাধে, কিংবা বহু বছরের যে খেদমত অন্যেরা খেয়াল করুক বলে আশা করি, সেটাই হয়তো সেই জায়গা।"
+          },
+          {
+            "en": "The two commands need each other. Someone can join the crowd and be proud of having joined it, and someone can ask forgiveness in private and still keep his distance. So the verse asks for both: come to where everyone stands, and ask to be pardoned even while doing a great deed. 2:200 then takes up the remembrance that follows the rites. Whatever a person was called on the way in, they leave by the same road as the rest, asking the same Lord for the same thing.",
+            "bn": "হুকুম দুটি একে অন্যকে ছাড়া চলে না। ভিড়ে মিশেও কেউ মিশতে পারার গর্ব করতে পারে। আবার একান্তে মাফ চেয়েও কেউ মানুষ থেকে দূরেই থেকে যেতে পারে। তাই আয়াত দুটোই চায়। সবাই যেখানে দাঁড়ায় সেখানে আসুন, আর বড় কোনো আমলের মাঝেও মাফ চান। আমল শেষের যে জিকির, তার কথা আসছে ২:২০০ আয়াতে। আসার পথে যার যে পরিচয়ই থাকুক, ফেরার পথ সবার এক। সবাই একই রবের কাছে একই জিনিস চাইতে চাইতে ফেরে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:200": {
     "sections": [
       {

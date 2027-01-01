@@ -72283,6 +72283,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You can fold yourself away from every eye, but never from the One who knows what breasts hold. So stop hiding from Him, and bring Him what is there.",
     "lessonBn": "সবার চোখ থেকে নিজেকে আড়াল করা যায়, কিন্তু বুকের ভেতরের কথা যিনি জানেন, তাঁর থেকে যায় না। তাই তাঁর কাছ থেকে লুকানো ছাড়ুন, মনে যা আছে তা নিয়ে তাঁর কাছেই আসুন।"
+  },
+  "2:199": {
+    "reflectionEn": "Before Islam, the keepers of the House had a stopping place of their own. Everyone else went out to the open plain; they stayed inside the sacred boundary and said that people like them did not leave it. It sounded like reverence, and it kept them away from the crowd. Many commentators hear this verse speaking to them: go out from where the people go out, and ask Allah to forgive you. Others hear it telling every pilgrim to follow the road of Ibrahim (AS). Either way, nobody is given a private road. And at the height of a great act of worship, the words to say are not 'see what I have done' but 'forgive me'. Where have I kept a special place for myself before Allah?",
+    "reflectionBn": "ইসলামের আগে কাবার দেখভাল যারা করত, হজে তাদের থামার জায়গাটা ছিল আলাদা। বাকি সবাই চলে যেত খোলা ময়দানে। তারা থেকে যেত হারামের সীমানার ভেতরে, বলত, আমাদের মতো মানুষ এ সীমানা ছেড়ে বেরোয় না। শুনতে লাগত ভক্তির মতো, অথচ এতে তারা সাধারণ মানুষ থেকে দূরেই থাকত। অনেক তাফসীরকারের মতে এ আয়াত তাদেরই বলছে: মানুষ যেখান থেকে রওনা হয়, তোমরাও সেখান থেকে রওনা হও, আর আল্লাহর কাছে মাফ চাও। অন্যরা বলেন, এখানে সব হাজীকে ইবরাহীম (আঃ)-এর পথ ধরতে বলা হচ্ছে। যেভাবেই বুঝি, কারও জন্য আলাদা রাস্তা রাখা হয়নি। আর এত বড় ইবাদতের মাঝখানে মুখের কথাটা 'দেখো, আমি কী করেছি' নয়, বরং 'আমাকে মাফ করো'। আল্লাহর সামনে নিজের জন্য আমি কোথায় বিশেষ জায়গা আগলে রেখেছি?",
+    "pointsEn": [
+      "Is there an act of worship or service I avoid because it would put me among people I think are below me?",
+      "Have I ever called something reverence when it was really a wish to stand apart?",
+      "When I finish a prayer, a fast or a good deed, do I ask forgiveness for how I did it, or do I start counting it?",
+      "What rule or expectation of mine has become a burden on other people who only came to worship?",
+      "If someone told me today that my habit was wrong, would I walk out to where everyone else is standing?"
+    ],
+    "pointsBn": [
+      "এমন কোনো ইবাদত বা খেদমত কি আছে, যা আমি এড়িয়ে চলি কেবল এ জন্য যে তাতে এমন মানুষের পাশে দাঁড়াতে হবে যাদের আমি ছোট ভাবি?",
+      "আলাদা থাকার ইচ্ছাকে আমি কি কখনো ভক্তি বলে চালিয়ে দিয়েছি?",
+      "নামাজ, রোজা বা কোনো ভালো কাজ শেষ করে আমি কি তার ত্রুটির জন্য মাফ চাই, নাকি সঙ্গে সঙ্গে হিসাব কষতে বসি?",
+      "যারা শুধু ইবাদত করতে এসেছে, আমার কোন নিয়ম বা আবদার তাদের ঘাড়ে বোঝা হয়ে বসেছে?",
+      "আজ কেউ যদি বলে আমার বহুদিনের অভ্যাসটা ভুল, আমি কি হেঁটে গিয়ে সবার সঙ্গে দাঁড়াতে পারব?"
+    ],
+    "lessonEn": "Give up any special place you have kept for yourself in worship, stand where everyone stands, and when a great deed is done, ask forgiveness instead of counting it.",
+    "lessonBn": "ইবাদতে নিজের জন্য আগলে রাখা বিশেষ জায়গাটা ছেড়ে দিন, সবার সঙ্গে দাঁড়ান, আর বড় কোনো আমল শেষ হলে তার হিসাব না কষে আল্লাহর কাছে মাফ চান।"
   }
 };
 
