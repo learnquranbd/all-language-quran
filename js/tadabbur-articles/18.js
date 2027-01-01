@@ -2119,6 +2119,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Why Behind the Whisper",
+          "bn": "কেন এত চুপিচুপি"
+        },
+        "p": [
+          {
+            "en": "Innahum in yazharu 'alaykum yarjumukum aw yu'idukum fi millatihim: if they come to know of you, they will stone you or return you to their religion. The verse has thirteen Arabic words, and they still belong to the young men of the cave. In 18:19 they chose one of their number to go into the city, told him to go gently, and said: let him make no one aware of you. Here they tell him why.",
+            "bn": "ইন্নাহুম ইন ইয়াযহারূ আলাইকুম ইয়ারজুমূকুম আও ইউঈদূকুম ফী মিল্লাতিহিম: ওরা তোমাদের খোঁজ পেলে তোমাদের পাথর মারবে, অথবা নিজেদের ধর্মে ফিরিয়ে নেবে। আয়াতটিতে তেরোটি আরবি শব্দ, আর কথাগুলো এখনো গুহার সেই যুবকদেরই। ১৮:১৯ আয়াতে তারা নিজেদের একজনকে শহরে পাঠানোর জন্য বেছে নিয়েছিল। বলেছিল সে যেন নরমভাবে চলে, আর তোমাদের কথা কাউকে টের পেতে না দেয়। এখানে তারা কারণটা জানাচ্ছে।"
+          },
+          {
+            "en": "Ibn Ashur reads the sentence as the cause behind both halves of that order, the gentleness and the silence. He adds that it shows why the prohibition was given its emphatic ending, the nun that closes yush'iranna: the warning was strong because what might follow was grave. Ash-Shawkani says briefly that the command and the prohibition are now given their reason. After this verse the surah quotes the youths no further. In 18:21 they have been found, and others are speaking about them.",
+            "bn": "ইবন আশূরের মতে, আগের নির্দেশের দুই অংশেরই কারণ এই বাক্য: নরমভাবে চলা আর চুপ থাকা। তিনি আরও বলেন, ইউশইরান্না শব্দের শেষে জোর বোঝানোর যে নূন আছে, তার কারণও এখানে মেলে। পরিণাম ভয়াবহ ছিল বলেই নিষেধটা এত জোরালো। শাওকানী সংক্ষেপে বলেন, আগের আদেশ ও নিষেধের কারণ এবার জানানো হলো। এ আয়াতের পর সূরাটি যুবকদের আর কোনো কথা উদ্ধৃত করে না। ১৮:২১ আয়াতে তাদের খোঁজ পাওয়া গেছে, আর কথা বলছে অন্যরা, তাদের নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A King, a City, Anyone",
+          "bn": "রাজা, শহরবাসী, নাকি যে কেউ"
+        },
+        "p": [
+          {
+            "en": "Who are they? The verse says only hum, and the commentators supply the rest. At-Tabari: Daqyanus and his companions. Ibn Kathir: the companions of Daqyanus. Ibn 'Atiyya: the disbelievers, the house of Daqyus. Al-Muyassar leaves the name out and writes, your people. How little weight such names can bear is told at 18:10. Az-Zamakhshari and al-Baydawi work from the grammar instead: the pronoun goes back to the people of the city, understood from the word ayyuha in 18:19.",
+            "bn": "এই ‘ওরা’ কারা? আয়াতে আছে শুধু ‘হুম’, বাকিটা বলেছেন তাফসীরকারেরা। তাবারী বলেন, দাকইয়ানুস ও তার সঙ্গীরা। ইবন কাসীর বলেন, দাকইয়ানুসের সঙ্গীরা। ইবন আতিয়্যার কথায়, কাফিররা, অর্থাৎ দাকয়ূসের লোকজন। মুয়াসসার নাম বাদ দিয়ে লেখে, তোমাদের কওম। এসব নামের উপর কত কম ভর দেওয়া যায়, তা বলা আছে ১৮:১০ আয়াতের আলোচনায়। যামাখশারী ও বায়যাবী এগোন ব্যাকরণের পথে: সর্বনামটি ফিরছে শহরের বাসিন্দাদের দিকে, ১৮:১৯ আয়াতের আইয়ুহা শব্দের ভেতরে যারা উহ্য আছে।"
+          },
+          {
+            "en": "Abu Hayyan also takes it as the disbelievers of that city, and then records a second view: it may return to ahadan, anyone, a word general enough to take a plural, as in 69:47. Ibn Ashur follows that path. In the story Ibn 'Atiyya passes on, the youth sent out is calmed when he sees that Daqyus is no longer there. The youths did not know this when they spoke. They had left the length of their stay to Allah in 18:19, and the verse reports their fear without correcting it.",
+            "bn": "আবু হাইয়ানও বোঝেন সেই শহরের কাফিরদের। তারপর আরেকটি মত আনেন: সর্বনামটি ফিরতে পারে ‘আহাদান’, অর্থাৎ ‘কেউ’ শব্দের দিকে। শব্দটি এত ব্যাপক যে তার জন্য বহুবচন চলে, যেমন ৬৯:৪৭ আয়াতে। ইবন আশূর এই পথেই যান। ইবন আতিয়্যা যে কাহিনি বর্ণনা করেন, তাতে শহরে পাঠানো যুবকটি দাকয়ূসকে আর না দেখে আশ্বস্ত হয়। কথাগুলো বলার সময় যুবকেরা তা জানত না। কতকাল ছিল সে হিসাব তারা ১৮:১৯ আয়াতে আল্লাহর উপর ছেড়ে দিয়েছে। আয়াত তাদের ভয়ের কথা জানায়, শুধরে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb From the Rooftop",
+          "bn": "ছাদের উপর থেকে নেওয়া ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "In yazharu 'alaykum: at-Tabari, Ibn Kathir and al-Baghawi take this as knowing where you are, and al-Muyassar as coming upon you. Ar-Razi explains how the verb gets there. They would look down upon your place, or upon you yourselves, from the saying zahartu 'ala fulan, I rose above so-and-so, and zahartu 'ala s-sath, I got up on the roof. He hears the same height in 61:14, where the believers become zahirin, and in 9:33, where the religion of truth is raised over all religion.",
+            "bn": "ইন ইয়াযহারূ আলাইকুম। তাবারী, ইবন কাসীর ও বাগাভীর কাছে এর মানে তোমাদের ঠিকানা জেনে ফেলা, মুয়াসসারের কাছে তোমাদের সন্ধান পাওয়া। ক্রিয়াটি এই অর্থে কীভাবে এল, রাযী তা বুঝিয়ে দেন। ওরা তোমাদের জায়গা বা তোমাদেরই উপর থেকে দেখে ফেলবে। আরবরা কারও উপরে উঠলে বলে যাহারতু আলা ফুলান, আর ছাদে উঠলে বলে যাহারতু আলাস সাতহ। একই উচ্চতা তিনি পান ৬১:১৪ আয়াতে, যেখানে মুমিনরা যাহিরীন, বিজয়ী। পান ৯:৩৩ আয়াতেও, যেখানে সত্য দ্বীনকে সব দ্বীনের উপরে তোলার কথা।"
+          },
+          {
+            "en": "Others hear power in it. Ibn 'Atiyya: they would seize you through their ascendancy and dominance. Ibn Ashur starts from coming out into the open, then moves to getting hold of a thing and overcoming a person, and says this is what is meant here; he cites 24:31 and 66:3. Al-Baydawi allows both, finding you out or getting you in their grip. The comparison with 9:8 is this article's own: the same words, in yazharu 'alaykum, are used there of people who would honour no tie if they gained the upper hand.",
+            "bn": "অন্যরা এতে শোনেন ক্ষমতার সুর। ইবন আতিয়্যা বলেন, ওরা প্রভাব আর দাপটের জোরে তোমাদের ধরে ফেলবে। ইবন আশূর শুরু করেন খোলা জায়গায় বেরিয়ে আসা থেকে, তারপর যান কোনো কিছু হাতে পাওয়া ও কারও উপর জয়ী হওয়ার অর্থে। বলেন, এখানে সেটাই উদ্দেশ্য, আর প্রমাণ আনেন ২৪:৩১ ও ৬৬:৩ থেকে। বায়যাবী দুটোই রাখেন: সন্ধান পাওয়া, অথবা কবজায় পাওয়া। ৯:৮ আয়াতের সঙ্গে মিলটা এ লেখার নিজের দেখা। হুবহু এই শব্দগুলো সেখানে এসেছে এমন লোকদের বেলায়, যারা প্রবল হলে কোনো সম্পর্কের মর্যাদা রাখত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pelted by Tongue, Hand or Stone",
+          "bn": "কথা, হাত, নাকি পাথরের আঘাত"
+        },
+        "p": [
+          {
+            "en": "Yarjumukum is where the commentators part. At-Tabari explains it as pelting with abusive words, and cites Ibn Jurayj: they will revile you with speech, they will hurt you. Ibn al-Jawzi gives the same from Mujahid as well, and Abu Hayyan from Ibn Jubayr. Al-Hasan, in al-Mawardi and Ibn al-Jawzi, says with their hands, in rejection of you. And Ibn al-Jawzi reports from Ibn 'Abbas (RA) the plainest and heaviest sense: they will kill you.",
+            "bn": "ইয়ারজুমূকুম শব্দে এসে তাফসীরকারদের পথ আলাদা হয়ে যায়। তাবারীর ব্যাখ্যায় এ হলো গালির আঘাত। তিনি ইবন জুরাইজের কথা আনেন: ওরা মুখে তোমাদের গালি দেবে, কষ্ট দেবে। ইবনুল জাওযী একই কথা মুজাহিদ থেকেও আনেন, আর আবু হাইয়ান আনেন ইবন জুবাইর থেকে। মাওয়ারদী ও ইবনুল জাওযীর কিতাবে হাসান বলেন, হাত দিয়ে মারবে, তোমাদের প্রত্যাখ্যান করে। ইবন আব্বাস (রাঃ) থেকে ইবনুল জাওযী আনেন সবচেয়ে সোজা আর সবচেয়ে ভারী অর্থটা: ওরা তোমাদের মেরে ফেলবে।"
+          },
+          {
+            "en": "Az-Zajjaj says with stones, and al-Qurtubi, who quotes him, calls this the sounder view, because the king had been set on killing them. Ibn 'Atiyya gives the same verdict for the same reason, Abu Hayyan calls stones the apparent sense, and al-Muyassar writes of stones that kill. So at-Tabari stands on one side and these on the other, and both readings are left here as they are. Ibn Kathir describes the outcome rather than the word: every kind of torture, until the youths went back or died.",
+            "bn": "যাজ্জাজ বলেন, পাথর দিয়ে। তাঁর কথা উদ্ধৃত করে কুরতুবী এটাকেই বেশি সঠিক বলেন, কারণ রাজা তাদের হত্যা করতে বদ্ধপরিকর ছিল। ইবন আতিয়্যার রায়ও তাই, কারণও একই। আবু হাইয়ানের মতে পাথরের অর্থটাই শব্দের বাহ্যিক অর্থ, আর মুয়াসসার লেখে এমন পাথরের কথা যাতে প্রাণ যায়। এক পাশে তাবারী, অন্য পাশে এঁরা। দুই মতই এখানে যেমন আছে তেমন থাকল। ইবন কাসীর শব্দের বদলে পরিণতির বর্ণনা দেন: নানা রকমের নির্যাতন চলত, যতক্ষণ না তারা ফিরে যেত বা মারা যেত।"
+          },
+          {
+            "en": "Why stones, out of all the ways to kill? Ash-Shawkani answers that it was those people's custom. Ibn 'Atiyya and al-Qurtubi relay that in earlier times it was the punishment for opposing a people's religion, since it soothed the anger of its followers and let them all take part. Ibn Ashur calls it a killing meant to humiliate. The Qur'an uses this word for threats against others too, and the articles on 11:91, 19:46, 36:18 and 44:20 weigh it there. Here those in danger are a few young believers.",
+            "bn": "মারার এত উপায় থাকতে পাথর কেন? শাওকানীর জবাব, ওটাই ছিল সেই লোকদের রীতি। ইবন আতিয়্যা ও কুরতুবী বর্ণনা করেন, আগের যুগে কোনো জাতির ধর্মের বিরোধিতা করলে এ শাস্তি দেওয়া হতো। এতে সেই ধর্মের অনুসারীদের রাগ মিটত, আর সবাই তাতে হাত লাগাতে পারত। ইবন আশূরের ভাষায়, এ হলো অপমান করার জন্য হত্যা। কুরআনে অন্যদের বেলাতেও এই শব্দে হুমকি এসেছে। ১১:৯১, ১৯:৪৬, ৩৬:১৮ ও ৪৪:২০ আয়াতের লেখায় তার আলোচনা আছে। এখানে বিপদে আছে অল্প কজন ঈমানদার যুবক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Return, or Be Made to Enter",
+          "bn": "ফেরা, নাকি জোর করে ঢোকানো"
+        },
+        "p": [
+          {
+            "en": "Aw yu'idukum fi millatihim: or return you to their religion. Had the youths ever followed it? Ash-Shawkani keeps both answers. It may mean the religion you were on before Allah guided you, or, if they had never been on it, the verb means to make someone become. Az-Zamakhshari calls that second sense the most usual in Arab speech, and Abu Hayyan says a return need not imply having been there before. Al-Baydawi reads it that way, then adds that, as was said, they first shared their people's religion and later believed.",
+            "bn": "আও ইউঈদূকুম ফী মিল্লাতিহিম: অথবা নিজেদের ধর্মে তোমাদের ফিরিয়ে নেবে। যুবকেরা কি কখনো সে ধর্মে ছিল? শাওকানী দুটো জবাবই রাখেন। হতে পারে সেই ধর্ম, আল্লাহ পথ দেখানোর আগে তোমরা যাতে ছিলে। আর কখনো না থেকে থাকলে ক্রিয়াটির মানে হবে, তোমাদের তেমন বানিয়ে ছাড়বে। যামাখশারীর মতে, আরবদের কথায় এই দ্বিতীয় অর্থটাই বেশি চলে। আবু হাইয়ান বলেন, ফেরা বললেই আগে সেখানে থাকা বোঝায় না। বায়যাবীও এভাবে পড়েন, তারপর যোগ করেন, বলা হয়েছে যে তারা প্রথমে কওমের ধর্মেই ছিল, পরে ঈমান আনে।"
+          },
+          {
+            "en": "The same question is asked about Shu'ayb (AS), and the article on 7:89 follows it there. What these three commentators agree on here is the force behind the verb. Az-Zamakhshari writes of violent coercion, al-Baydawi of being brought in unwillingly, Abu Hayyan of being made to enter under compulsion. Ash-Shawkani notices the small word fi, in, where ila, to, could have stood: it points to being settled there. The aim was not a word spoken once at the door, but staying inside.",
+            "bn": "শুআইব (আঃ)-এর বেলাতেও এই প্রশ্ন ওঠে, ৭:৮৯ আয়াতের লেখায় তার আলোচনা আছে। এখানে তিনজন তাফসীরকারই একমত ক্রিয়াটির পেছনের জবরদস্তি নিয়ে। যামাখশারী লেখেন কঠোর জবরদস্তির কথা, বায়যাবী অনিচ্ছায় ঢোকানোর কথা, আবু হাইয়ান বাধ্য করে ঢোকানোর কথা। শাওকানীর চোখে পড়ে ছোট্ট শব্দ ‘ফী’, মানে ভেতরে। এখানে ‘ইলা’, মানে দিকে, আসতে পারত। ‘ফী’ বোঝায় সেখানে থিতু হয়ে যাওয়া। দরজায় দাঁড়িয়ে একবার কিছু বলিয়ে নেওয়া নয়, লক্ষ্য ছিল ভেতরে রেখে দেওয়া।"
+          },
+          {
+            "en": "Between the two halves stands aw, or. Ibn Ashur says their case would not escape one of the two: being returned to that religion, or being killed. Ar-Razi quotes a scholar he calls only al-Qadi: for a believer fleeing with his religion nothing is graver than this pair, since one destroys the life and the other destroys the religion. In 7:88 and 14:13 the threat is expulsion or return. These youths have already left home, and what remains for them is stones or return; that comparison is this article's own.",
+            "bn": "দুই অংশের মাঝখানে আছে ‘আও’, অথবা। ইবন আশূর বলেন, দুটোর একটা তাদের সঙ্গে ঘটতই: হয় সে ধর্মে ফেরানো, নয় হত্যা। রাযী একজন আলেমের কথা আনেন, যাঁকে তিনি শুধু ‘কাযী’ বলে উল্লেখ করেন। নিজের দ্বীন নিয়ে পালানো মুমিনের জন্য এ দুটোর চেয়ে বড় বিপদ নেই। একটায় প্রাণ ধ্বংস হয়, অন্যটায় দ্বীন। ৭:৮৮ ও ১৪:১৩ আয়াতে হুমকিটা ছিল বহিষ্কার অথবা ফেরা। এই যুবকেরা ঘর আগেই ছেড়েছে, তাদের সামনে বাকি পাথর অথবা ফেরা। তুলনাটা এ লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "But What If They Are Forced?",
+          "bn": "কিন্তু যদি বাধ্য করা হয়?"
+        },
+        "p": [
+          {
+            "en": "A hard question sits here, and ar-Razi asks it. If they were forced until they showed disbelief, no harm would be on them, so how could they say you would never succeed? He offers an answer as a possibility. Held under compulsion, they might go on displaying that disbelief for a time, until their hearts leaned towards it and they became disbelievers in truth. That possibility was real, he says, and it was what they feared; and Allah knows best.",
+            "bn": "এখানে একটা কঠিন প্রশ্ন আছে, আর রাযী সেটা তোলেন। জবরদস্তির মুখে তারা যদি বাইরে কুফর প্রকাশ করত, তাতে তো তাদের ক্ষতি হতো না। তাহলে তারা কেন বলল, তোমরা কখনো সফল হবে না? একটা সম্ভাবনা হিসেবে তিনি জবাব দেন। জবরদস্তির ভেতরে আটকে থেকে তারা হয়তো কিছুকাল সেই কুফর প্রকাশ করে যেত। একসময় মন সেদিকে ঝুঁকত, আর তারা সত্যিই কাফির হয়ে যেত। রাযী বলেন, এ সম্ভাবনা ছিল, তাদের ভয়ও ছিল এটা নিয়েই। আর আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Others place the weight on the condition. Ibn Kathir: if you go along with them in returning. At-Tabari: if you return to their religion. Al-Baghawi: if you go back to it. Al-Muyassar: if you do that. In their wording the failure follows the going back, not the threat. 16:106 excepts whoever is forced while his heart is at rest in faith, and how the scholars discuss him is told there. This article gives no ruling, and nobody who has been broken by pressure should be measured with this verse.",
+            "bn": "অন্যরা জোর দেন শর্তের উপর। ইবন কাসীর বলেন, ফেরার ব্যাপারে তোমরা যদি তাদের কথায় সায় দাও। তাবারী বলেন, যদি তাদের ধর্মে ফিরে যাও। বাগাভী বলেন, যদি সেদিকে ফেরো। মুয়াসসার বলে, যদি তা করো। তাঁদের ভাষায় ব্যর্থতা আসে ফিরে যাওয়া থেকে, হুমকি থেকে নয়। যাকে বাধ্য করা হয়েছে অথচ অন্তর ঈমানে স্থির, ১৬:১০৬ আয়াত তাকে আলাদা রাখে। তাকে নিয়ে আলেমদের আলোচনা সেখানেই আছে। এ লেখা কোনো ফতোয়া দেয় না। চাপে ভেঙে পড়া কোনো মানুষকে এ আয়াত দিয়ে মাপা ঠিক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Loss They Called Failure",
+          "bn": "যে ক্ষতিকে তারা ব্যর্থতা বলল"
+        },
+        "p": [
+          {
+            "en": "Wa-lan tuflihu idhan abada: and then you would never succeed, ever. At-Tabari explains falah as lasting life and abiding in the Gardens, and abadan as all the days of your lives. For al-Muyassar it is never winning what you seek, entry into the Garden. Ibn Kathir, ar-Razi, Ibn al-Jawzi and ash-Shawkani widen it: no success in this world or the next. Az-Zajjaj, in ar-Razi, hears a condition in idhan: if you go back. Ibn Ashur says abadan covers the whole future and firms up what lan has already denied.",
+            "bn": "ওয়া লান তুফলিহূ ইযান আবাদা: আর তখন তোমরা কখনোই সফল হবে না। তাবারীর কাছে ফালাহ মানে চিরস্থায়ী জীবন, জান্নাতে চিরকাল থাকা, আর আবাদান মানে তোমাদের জীবনের সবগুলো দিন। মুয়াসসারের কাছে, যা চাও সেই জান্নাতে ঢোকা কখনো পাবে না। ইবন কাসীর, রাযী, ইবনুল জাওযী ও শাওকানী পরিধি বাড়িয়ে দেন: সফলতা নেই দুনিয়ায়, নেই আখিরাতেও। রাযীর বর্ণনায় যাজ্জাজ ‘ইযান’ শব্দে একটা শর্ত পান: যদি ফিরে যাও। ইবন আশূর বলেন, আবাদান গোটা ভবিষ্যৎ জুড়ে, আর ‘লান’ যা নাকচ করেছে তাকে আরও পোক্ত করে।"
+          },
+          {
+            "en": "Two dangers were named, yet the commentators tie these last words to only one of them, the return. None of the commentaries read here says that a person who is stoned has failed. The observation is this article's own, and it shows how the youths ranked their losses: they feared for their lives, and still kept the word failure for their faith. As-Sa'di draws a method from it. They mentioned the harms an evil carries, which move a person to hate it and leave it, and he calls this the way of the believers, earlier and later.",
+            "bn": "দুটি বিপদের নাম এল, অথচ তাফসীরকারেরা শেষ কথাটা জুড়েছেন শুধু একটার সঙ্গে, ফিরে যাওয়ার সঙ্গে। পাথরের আঘাতে যে মারা যায় সে ব্যর্থ, এখানে পড়া কোনো তাফসীর এমন কথা বলে না। এটা এ লেখার নিজের পর্যবেক্ষণ। এতে বোঝা যায় কোন ক্ষতিকে তারা কত বড় ভাবত। প্রাণের ভয় তাদের ছিল, তবু ব্যর্থতা শব্দটা তারা তুলে রাখল ঈমানের জন্য। সা'দী এখান থেকে একটা পদ্ধতি পান। মন্দের ভেতরে কী কী ক্ষতি আছে তারা তা বলে দিল, যাতে মানুষ তা ঘৃণা করে ও ছেড়ে দেয়। তাঁর মতে, আগের ও পরের মুমিনদের পথ এটাই।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith to this warning. Those al-Qurtubi gathers under the verse concern agency, a topic he draws from the errand in 18:19. One general narration, not tied to the verse, comes close to its mood. In Sahih al-Bukhari (21), from Anas (RA), hating to go back to disbelief after Allah has brought one out of it is among three qualities by which a person tastes the sweetness of faith. The article on 29:10 gives the wording.",
+            "bn": "এখানে পড়া কোনো তাফসীর এই সতর্কবাণীর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। আয়াতটির নিচে কুরতুবী যেসব হাদীস এনেছেন, সেগুলো প্রতিনিধি নিয়োগ নিয়ে। বিষয়টা তিনি নিয়েছেন ১৮:১৯ আয়াতে খাবার আনতে পাঠানোর ঘটনা থেকে। একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, এর ভাবের কাছাকাছি। সহীহ বুখারীতে (২১) আনাস (রাঃ) থেকে এসেছে, যে তিনটি গুণ থাকলে মানুষ ঈমানের মিষ্টতা পায় তার একটি হলো, আল্লাহ কুফর থেকে বের করে আনার পর আবার সেখানে ফেরাকে ঘৃণা করা। কথাগুলো পুরো আছে ২৯:১০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Caution With Its Limits",
+          "bn": "সাবধানতা, তবে সীমা মেনে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi finds a fine point in the verse: the youths appointed their agent while taking precautions, for fear that anyone should notice them, because they were afraid for their lives. As-Sa'di counts among its lessons guarding oneself, staying out of sight, keeping away from places where one's religion is put to the trial, and discretion for one's own sake and for one's brothers. He also sees in it how strongly these youths wanted their religion: they fled every trial to it and left their homeland for Allah.",
+            "bn": "কুরতুবী এ আয়াতে সূক্ষ্ম একটা কথা পান। যুবকেরা প্রতিনিধি পাঠিয়েছিল সাবধানতার সঙ্গে, কেউ টের পেয়ে যাবে এই আশঙ্কায়, কারণ তাদের প্রাণের ভয় ছিল। সা'দী এর শিক্ষাগুলোর মধ্যে গোনেন নিজেকে বাঁচিয়ে চলা, আড়ালে থাকা, দ্বীন যেখানে পরীক্ষায় পড়ে সেসব জায়গা থেকে দূরে থাকা, আর নিজের ও ভাইদের স্বার্থে কথা গোপন রাখা। দ্বীনের প্রতি এই যুবকদের টান কত গভীর ছিল, তা-ও তিনি এখানে দেখেন। দ্বীনের উপর আসা প্রতিটি ফিতনা থেকে তারা পালিয়েছে, আল্লাহর জন্য ছেড়েছে জন্মভূমি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse reports what a few hunted believers feared from a people in the past. It licenses nothing against any living person or community, and the stoning it mentions is what those people held over the heads of the innocent. Nor does it ask readers to hide from their neighbours, to suspect people of another faith, or to withdraw from society; the limits the commentators set on withdrawal are told at 18:10. Their secrecy answered a real and particular danger.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। অতীতের এক জাতির কাছ থেকে তাড়া খাওয়া অল্প কজন মুমিন কীসের ভয় করত, আয়াত সেটুকুই জানায়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এখানে যে পাথর মারার কথা আছে, তা নিরপরাধদের মাথার উপর সেই লোকদের ঝুলিয়ে রাখা হুমকি। প্রতিবেশীর কাছ থেকে লুকাতে, অন্য ধর্মের মানুষকে সন্দেহ করতে বা সমাজ ছেড়ে যেতেও আয়াত বলে না। সরে থাকার যে সীমা তাফসীরকারেরা টেনেছেন, তা আছে ১৮:১০ আয়াতের লেখায়। তাদের গোপনীয়তা ছিল বাস্তব ও নির্দিষ্ট এক বিপদের জবাব।"
+          },
+          {
+            "en": "What remains is a way of weighing things. They were afraid and said so. They took the care that was in their power, soft steps and a closed mouth. And they were clear about which loss would be the real one. Then the next verse opens with Allah making them known after all, for a purpose that verse goes on to state. A reader can keep the same order: be sensible about danger, be honest about fear, and know beforehand what you would not give up to be safe.",
+            "bn": "থেকে যায় ওজন করার একটা ধরন। তারা ভয় পেয়েছিল, সে কথা বলেওছে। সাধ্যে যতটুকু ছিল ততটুকু সাবধান হয়েছে: নরম পা, বন্ধ মুখ। আর কোন ক্ষতিটা আসল ক্ষতি, তা নিয়ে তাদের মনে কোনো ধোঁয়াশা ছিল না। পরের আয়াতের শুরুতেই দেখা যায়, আল্লাহ শেষ পর্যন্ত তাদের কথা প্রকাশ করে দিলেন, আর কেন করলেন তা-ও সেই আয়াত জানিয়ে দেয়। পাঠকও এই ক্রমটা ধরে রাখতে পারেন। বিপদে বুঝেশুনে চলুন, ভয় থাকলে তা স্বীকার করুন, আর নিরাপদ থাকার জন্য কোন জিনিসটা কখনো ছাড়বেন না, তা আগেই জেনে রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "18:21": {
     "sections": [
       {

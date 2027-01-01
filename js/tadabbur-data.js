@@ -76821,6 +76821,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take Allah's warning as kindness. Notice what is slipping away from you little by little, turn back while there is time, and never read another person's loss as a verdict on them.",
     "lessonBn": "আল্লাহর সতর্কবাণীকে দয়া হিসেবে নিন। একটু একটু করে নিজের কী হারিয়ে যাচ্ছে খেয়াল করুন, সময় থাকতে ফিরে আসুন, আর অন্যের ক্ষতিকে কখনো তার বিরুদ্ধে রায় ভাববেন না।"
+  },
+  "18:20": {
+    "reflectionEn": "Hungry and just awake, they send one friend for food and tell him to let no one know. Then they say why: if those people find us, they will stone us or take us back into their religion, and then we would never succeed. Two dangers stand side by side. One could end their lives; the other would take away what their lives were for. They do not hide their fear, and they take sensible care. Yet the last word they leave us is about faith, not about stones. This was one threatened group, long ago, and no reason to fear the people around me. It asks something closer: of all I might lose, which loss do I call failure, and do I guard against that one first?",
+    "reflectionBn": "সবে ঘুম ভেঙেছে, পেটে ক্ষুধা। একজনকে খাবার আনতে পাঠিয়ে তারা বলে দিল, কেউ যেন টের না পায়। তারপর কারণটাও জানাল। ওরা আমাদের খোঁজ পেলে পাথর মারবে, নয়তো নিজেদের ধর্মে ফিরিয়ে নেবে, আর তখন আমরা কোনোদিন সফল হব না। পাশাপাশি দুটো বিপদ। একটায় প্রাণ যেতে পারে, অন্যটায় হারিয়ে যায় সেই জিনিস, যার জন্য বেঁচে থাকা। ভয় তারা লুকায়নি, সাবধানও হয়েছে। তবু তাদের শেষ কথাটা পাথর নিয়ে নয়, ঈমান নিয়ে। বহুকাল আগে একদল মানুষ এই হুমকির মুখে ছিল। আশপাশের মানুষকে ভয় পাওয়ার কারণ এখানে নেই। প্রশ্নটা আরও কাছের: যা কিছু হারাতে পারি, তার মধ্যে কোনটা হারানোকে আমি ব্যর্থতা বলি? আর সবার আগে কি সেটাকেই আগলে রাখি?",
+    "pointsEn": [
+      "What am I most afraid of losing, and would its loss harm my faith or only my comfort?",
+      "When I feel pressed to give up something Allah asks of me, who or what is doing the pressing, and how real is the danger?",
+      "Do I take sensible care in a hard situation and still leave the outcome to Allah, or do I drop one of the two?",
+      "Could I explain to a friend, as plainly as they did, why I am being careful?",
+      "Is there someone under heavy pressure whom I have judged, when I could have prayed for them or helped?"
+    ],
+    "pointsBn": [
+      "কী হারানোর ভয় আমার সবচেয়ে বেশি? সেটা হারালে আমার ঈমানের ক্ষতি হবে, নাকি শুধু আরামের?",
+      "আল্লাহর কোনো হুকুম ছেড়ে দেওয়ার চাপ যখন টের পাই, চাপটা আসছে কোথা থেকে? আর বিপদটা আসলে কতখানি?",
+      "কঠিন সময়ে আমি কি সাবধানও হই, আবার ফলটা আল্লাহর হাতেও ছেড়ে দিই? নাকি দুটোর একটা বাদ পড়ে যায়?",
+      "আমি কেন সাবধান হচ্ছি, তা কি কোনো বন্ধুকে তাদের মতো সোজা কথায় বুঝিয়ে বলতে পারব?",
+      "এমন কেউ কি আছে, যে প্রচণ্ড চাপের মধ্যে ছিল আর আমি তার বিচার করে বসেছি, অথচ তার জন্য দোয়া বা সাহায্য করতে পারতাম?"
+    ],
+    "lessonEn": "Take sensible care when you are in danger, and be clear with yourself about which loss matters most: guard your faith before everything else you could lose.",
+    "lessonBn": "বিপদে সাবধান হোন, আর কোনটা হারানো সবচেয়ে বড় ক্ষতি তা নিজের কাছে পরিষ্কার রাখুন। হারানোর মতো যা কিছু আছে, তার মধ্যে সবার আগে আগলে রাখুন ঈমান।"
   }
 };
 
