@@ -74443,6 +74443,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not walk away from a truth you have known and affirmed; keep asking Allah for guidance as one who needs it, and never declare another person beyond His guidance.",
     "lessonBn": "যে সত্য জেনেছেন আর স্বীকার করেছেন, তা থেকে সরে যাবেন না। অভাবীর মতো আল্লাহর কাছে হেদায়েত চাইতে থাকুন, আর কাউকে তাঁর হেদায়েতের বাইরে বলে ঘোষণা করবেন না।"
+  },
+  "3:20": {
+    "reflectionEn": "The argument has gone on long enough. The proofs have been set out, and some still want to quarrel. What is the Prophet ﷺ told to say now? Not a sharper line. A statement about himself: I have submitted my face to Allah, and so have those who follow me. Then a question for everyone, learned or unlettered: have you submitted? Then a limit: if they turn away, your part was only to convey. The verse lifts the weight of winning off the speaker and leaves another in its place, the weight of being what he says. Before I ask where anyone else stands with Allah, it asks which way my own face is turned, and whether the people who live with me could tell.",
+    "reflectionBn": "তর্ক অনেক দূর গড়িয়েছে। দলিল সামনে রাখা হয়েছে, তবু কেউ কেউ ঝগড়াই চায়। নবী ﷺ-কে এবার কী বলতে বলা হলো? আরও ধারালো কোনো জবাব নয়। নিজের সম্পর্কে একটা কথা: আমি আমার চেহারা আল্লাহর কাছে সঁপে দিয়েছি, আমার অনুসারীরাও দিয়েছে। তারপর সবার জন্য একটা প্রশ্ন, সে বিদ্বান হোক বা নিরক্ষর: তোমরা কি আত্মসমর্পণ করেছ? তারপর একটা সীমা: তারা মুখ ফিরিয়ে নিলে তোমার দায়িত্ব ছিল শুধু পৌঁছে দেওয়া। জেতার ভার এ আয়াত বক্তার কাঁধ থেকে নামিয়ে দেয়। তার জায়গায় রেখে যায় আরেক ভার: মুখে যা বলছি, নিজে তা হওয়া। আল্লাহর সঙ্গে অন্য কার সম্পর্ক কেমন, সে প্রশ্ন তোলার আগে আয়াতটি জানতে চায়, আমার নিজের মুখ কোন দিকে ফেরানো। যারা আমার সঙ্গে থাকে, তারা কি সেটা টের পায়?",
+    "pointsEn": [
+      "If I had to answer an argument about my faith with one true sentence about myself, what could I honestly say?",
+      "Which part of my life have I kept back while saying that I have submitted to Allah?",
+      "In my last disagreement, was I still explaining something, or only refusing to lose?",
+      "Whose refusal am I carrying as if it were my failure, when my part was only to tell them kindly and clearly?",
+      "Do I ask others the question in this verse more often than I ask it of myself?"
+    ],
+    "pointsBn": [
+      "দ্বীন নিয়ে তর্কের জবাবে নিজের সম্পর্কে একটা মাত্র সত্য কথা বলতে হলে আমি সততার সঙ্গে কী বলতে পারতাম?",
+      "আল্লাহর কাছে নিজেকে সঁপে দিয়েছি বলার পরও জীবনের কোন অংশটা আমি নিজের হাতে রেখে দিয়েছি?",
+      "শেষবার যখন কারও সঙ্গে মতের অমিল হলো, আমি কি তখনো কিছু বোঝাচ্ছিলাম, নাকি শুধু হার মানতে চাইছিলাম না?",
+      "কার মুখ ফিরিয়ে নেওয়াকে আমি নিজের ব্যর্থতা ভেবে বয়ে বেড়াচ্ছি, অথচ আমার কাজ ছিল শুধু নরম করে, পরিষ্কার করে কথাটা জানানো?",
+      "এ আয়াতের প্রশ্নটা কি আমি নিজেকে যতবার করি, তার চেয়ে বেশি করি অন্যকে?"
+    ],
+    "lessonEn": "When an argument has run its course, say where you yourself stand before Allah, keep the invitation open, and leave the outcome to the One who sees His servants.",
+    "lessonBn": "তর্ক যখন আর এগোয় না, তখন আল্লাহর সামনে আপনি নিজে কোথায় দাঁড়িয়ে তা বলুন, দাওয়াতের দরজা খোলা রাখুন, আর ফলাফল ছেড়ে দিন তাঁর হাতে, যিনি বান্দাদের দেখছেন।"
   }
 };
 

@@ -1531,6 +1531,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Answer to Keep Ready",
+          "bn": "হাতের কাছে রাখা জবাব"
+        },
+        "p": [
+          {
+            "en": "Fa-in hajjuka: so if they argue with you. The verse opens with a condition and then supplies the answer. It follows straight on from 3:19, which says that the religion with Allah is Islam, and that those given the Scripture differed only after knowledge had reached them. If they dispute it, the Prophet ﷺ is to say: I have submitted my face to Allah, and so have those who follow me. The testimony and the division behind these words are treated under 3:18 and 3:19. Here we stay with the reply.",
+            "bn": "ফা ইন হাজ্জূকা: অতঃপর তারা যদি তোমার সঙ্গে তর্ক করে। আয়াতটি শুরু হয় একটা শর্ত দিয়ে, তারপর নিজেই জবাব হাতে তুলে দেয়। ঠিক আগের ৩:১৯ আয়াত বলেছে, আল্লাহর কাছে দ্বীন হলো ইসলাম, আর যাদের কিতাব দেওয়া হয়েছিল তারা মতভেদ করেছে জ্ঞান আসার পরেই। এ কথা নিয়ে তারা তর্ক তুললে নবী ﷺ বলবেন: আমি আমার চেহারা আল্লাহর কাছে সঁপে দিয়েছি, আমার অনুসারীরাও দিয়েছে। এর পেছনের সাক্ষ্য আর মতভেদের কথা আছে ৩:১৮ ও ৩:১৯ আয়াতের আলোচনায়। এখানে আমরা থাকব শুধু জবাবটুকু নিয়ে।"
+          },
+          {
+            "en": "The commentators differ on who is arguing. At-Tabari names a group of Christians from Najran who disputed about 'Isa (AS). Ibn al-Jawzi passes on that view beside Muqatil's, that the Jews are meant, and adds that others named both. Abu Hayyan finds it plainest to refer the word back to those given the Scripture in 3:19, and records Abu Muslim's view that it covers all people, since the unlettered are addressed next. The story of the Najran visitors is told under 3:59 to 3:61.",
+            "bn": "তর্কটা করছে কারা, এ নিয়ে তাফসীরকারদের মত এক নয়। তাবারী বলেন, এরা নাজরানের একদল খ্রিষ্টান, যারা ঈসা (আঃ)-কে নিয়ে বিতর্ক করেছিল। ইবনুল জাওযী এ মতের পাশে মুকাতিলের মতও আনেন যে এখানে ইহুদিদের কথা বলা হচ্ছে, আর জানান যে অন্যেরা দুই দলের কথাই বলেছেন। আবু হাইয়ানের কাছে সবচেয়ে স্পষ্ট হলো, কথাটা ৩:১৯ আয়াতের কিতাবপ্রাপ্তদের দিকেই ফেরে। আবু মুসলিমের মতও তিনি উল্লেখ করেন: এতে সব মানুষ পড়ে, কারণ এর পরেই নিরক্ষরদের ডাকা হয়েছে। নাজরানের অতিথিদের ঘটনা আছে ৩:৫৯ থেকে ৩:৬১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why It Is the Face",
+          "bn": "চেহারার কথাই কেন এলো"
+        },
+        "p": [
+          {
+            "en": "Aslamtu wajhiya lillah. Why the face, and not the heart or the hand? At-Tabari first gives the sense of the whole: I have yielded to Allah alone with my tongue, my heart and all my limbs. Then he explains the choice. The face is the noblest of a person's limbs, and his beauty and dignity are in it. Once the face has bowed to something, whatever ranks below it has bowed too. Al-Qurtubi adds that the face, more than any other part, gathers the senses together.",
+            "bn": "আসলামতু ওয়াজহিয়া লিল্লাহ। অন্তর বা হাত নয়, চেহারার কথাই কেন? তাবারী আগে পুরো কথাটার মানে বলে দেন: আমি জিহ্বা, অন্তর আর সব অঙ্গ দিয়ে একমাত্র আল্লাহর অনুগত হয়েছি। তারপর শব্দটা বেছে নেওয়ার কারণ বলেন। মানুষের অঙ্গগুলোর মধ্যে চেহারাই সবচেয়ে সম্মানিত, তার সৌন্দর্য আর মর্যাদা সেখানেই। চেহারা কারও সামনে নত হলে মর্যাদায় তার নিচের সব অঙ্গও নত হয়ে যায়। কুরতুবী যোগ করেন, ইন্দ্রিয়গুলো সবচেয়ে বেশি একত্র হয়েছে চেহারাতেই।"
+          },
+          {
+            "en": "What, then, does the word stand for? Al-Qurtubi reads it as my very self and calls this the better view. He records another, that it means a person's aim, as people say a man set out in a certain direction. Ibn 'Atiyyah allows both and does not choose: I have made Allah my aim, or I have given Him my person, my self and the whole of me. Al-Farra', quoted by al-Baghawi, explains: I have made my deeds sincere for Allah. Az-Zajjaj explains: I have directed my worship to Allah.",
+            "bn": "তাহলে শব্দটা দিয়ে কী বোঝানো হচ্ছে? কুরতুবীর মতে এর মানে আমার নিজের সত্তা, আর এ মতকেই তিনি বেশি উপযুক্ত বলেন। আরেকটি মতও তিনি আনেন: এর মানে লক্ষ্য, যেমন বলা হয় অমুক লোক অমুক দিকে রওনা হয়েছে। ইবন আতিয়্যা দুটোরই অবকাশ রাখেন, কোনোটা বেছে নেন না: আমি আল্লাহকেই আমার লক্ষ্য বানিয়েছি, অথবা আমার ব্যক্তি, আমার সত্তা, আমার সবটুকু তাঁকে দিয়ে দিয়েছি। বাগাভীর উদ্ধৃতিতে ফাররা বলেন, মানে হলো আমি আমার আমল আল্লাহর জন্য খাঁটি করেছি। যাজ্জাজ বলেন, আমি আমার ইবাদত আল্লাহর দিকে ফিরিয়েছি।"
+          },
+          {
+            "en": "The first reading gives Allah the person, another the direction, another the work, and none of them leaves a part held back. Submitting the face is also described in 4:125 and 31:22, and the reflections there follow the phrase further. What 3:20 adds is a speaker. Those verses describe whoever does this. Here the Prophet ﷺ is told to say it about himself, in the middle of a dispute.",
+            "bn": "প্রথম ব্যাখ্যায় আল্লাহকে দেওয়া হচ্ছে মানুষটাকে, আরেক ব্যাখ্যায় তার লক্ষ্যকে, অন্য ব্যাখ্যায় তার আমলকে। কোনোটাতেই এক টুকরো নিজের কাছে রেখে দেওয়ার কথা নেই। চেহারা সঁপে দেওয়ার কথা ৪:১২৫ ও ৩১:২২ আয়াতেও আছে, সেখানকার আলোচনায় কথাটা আরও খোলা হয়েছে। ৩:২০ নতুন যা আনে, তা হলো একজন বক্তা। ওই দুই আয়াত বলে এমন যে কারও কথা। এখানে নবী ﷺ-কে বলা হচ্ছে তর্কের মাঝখানে দাঁড়িয়ে নিজের সম্পর্কে কথাটা বলতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Closing the Debate, or Winning It?",
+          "bn": "তর্কের ইতি, নাকি দলিল?"
+        },
+        "p": [
+          {
+            "en": "Is this reply a proof, or the point where proving stops? Ar-Razi lays out both. On the first way it is a turning aside from the dispute. The evidence had been given time after time, and someone in the right, tried by a stubborn opponent, may say at last: as for me and those who follow me, we yield to the truth. On the second way the sentence is itself an argument. The others already granted a Maker who deserves worship. He holds to that, and whoever claims more must prove it.",
+            "bn": "এ জবাব কি নিজেই দলিল, নাকি দলিল দেওয়া এখানেই শেষ? রাযী দুটো পথই খুলে দেখান। প্রথম পথে এটি তর্ক থেকে সরে আসা। প্রমাণ বারবার দেওয়া হয়ে গেছে। সত্যের উপর থাকা মানুষ যখন একগুঁয়ে প্রতিপক্ষের পাল্লায় পড়ে, তখন শেষে সে বলতে পারে: আমি আর আমার অনুসারীরা তো সত্যের কাছে নত হলাম। দ্বিতীয় পথে বাক্যটা নিজেই যুক্তি। একজন স্রষ্টা আছেন আর ইবাদত তাঁরই প্রাপ্য, এটুকু অন্যেরাও মানত। তিনি সেটুকুই ধরে আছেন। যে এর বেশি দাবি করে, প্রমাণ তাকেই দিতে হবে।"
+          },
+          {
+            "en": "Within the second way ar-Razi quotes Abu Muslim al-Isfahani. Jews, Christians and idol worshippers all honoured Ibrahim (AS), who had said: I have turned my face toward the One who created the heavens and the earth (6:79). Now the Prophet ﷺ is told to say something like it, as if to tell them: I hold to the way of a man you yourselves call right. The explanation counts this under 16:125, argue with them in the way that is best.",
+            "bn": "দ্বিতীয় পথের ভেতরে রাযী আবু মুসলিম আল-ইসফাহানীর একটি কথা আনেন। ইহুদি, খ্রিষ্টান আর মূর্তিপূজারি সবাই ইবরাহীম (আঃ)-কে সম্মান করত। তিনি বলেছিলেন: আমি আমার মুখ ফেরালাম তাঁর দিকে, যিনি আসমান ও যমীন সৃষ্টি করেছেন (৬:৭৯)। এখন নবী ﷺ-কে সে রকমই একটা কথা বলতে বলা হলো। যেন তিনি তাদের বলছেন: যে মানুষকে তোমরা নিজেরাই সঠিক বলে মানো, আমি তাঁরই পথ ধরে আছি। এ ব্যাখ্যায় একে ধরা হয়েছে ১৬:১২৫ আয়াতের আওতায়, তাদের সঙ্গে তর্ক করো সর্বোত্তম পন্থায়।"
+          },
+          {
+            "en": "Al-Mawardi asks whether this leaves the objections unanswered, and gives two replies. Being told to state his own belief does not forbid the Prophet ﷺ to answer them as well. Or else they were arguing out of stubbornness and not in search of the truth, so he was free to turn aside with these words. Ar-Raghib draws the same line between argument that seeks guidance and argument that is mere obstinacy. Ibn 'Ashur, explaining the first way, puts it briefly: stop arguing with them, but do not stop inviting them.",
+            "bn": "মাওয়ারদী প্রশ্ন তোলেন, তাহলে কি তাদের আপত্তির জবাব দেওয়া হলো না? তিনি দুটি উত্তর দেন। নিজের বিশ্বাস জানিয়ে দিতে বলা মানে এই নয় যে নবী ﷺ তাদের জবাব দিতে পারবেন না। অথবা তারা সত্য খুঁজতে তর্ক করছিল না, করছিল জেদ থেকে। তাই এটুকু বলে সরে আসার সুযোগ তাঁকে দেওয়া হলো। রাগিবও একই রেখা টানেন: এক তর্ক হেদায়েত খোঁজে, আরেক তর্ক নিছক একগুঁয়েমি। প্রথম পথের ব্যাখ্যায় ইবন আশূর অল্প কথায় বলেন: তাদের সঙ্গে তর্ক ছাড়ুন, তাদের ডাকা ছাড়বেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With a Scripture or Without",
+          "bn": "কিতাব থাকুক বা না থাকুক"
+        },
+        "p": [
+          {
+            "en": "A second command follows: say to those given the Scripture and to the ummiyyin, the unlettered. The first group, Ibn 'Atiyyah reports, is by agreement the Jews and the Christians. For the second, at-Tabari has the Arab idolaters who had no Scripture, and Ibn Kathir and al-Qurtubi also name the idolaters. Al-Baghawi says only: the Arabs. At-Tabari relays from Ibn 'Abbas (RA) that they are those who do not write. Abu Hayyan begins with the Arab idolaters and then widens it to everyone without a Scripture. The word itself is studied under 62:2.",
+            "bn": "এরপর আসে দ্বিতীয় আদেশ: যাদের কিতাব দেওয়া হয়েছে তাদের বলো, আর উম্মিয়্যীনকে, অর্থাৎ নিরক্ষরদেরও বলো। ইবন আতিয়্যা জানান, প্রথম দল বলতে এখানে ইহুদি ও খ্রিষ্টান দুই সম্প্রদায়ই, এতে সবাই একমত। দ্বিতীয় দল তাবারীর মতে আরবের সেই মুশরিকরা, যাদের কোনো কিতাব ছিল না। ইবন কাসীর ও কুরতুবীও মুশরিকদের কথাই বলেন। বাগাভী শুধু বলেন: আরবরা। তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এরা হলো যারা লিখতে জানে না। আবু হাইয়ান আরবের মুশরিকদের কথা বলে শুরু করেন, তারপর শব্দটিকে ছড়িয়ে দেন কিতাবহীন সব মানুষের উপর। শব্দটি নিয়ে আলাদা আলোচনা আছে ৬২:২ আয়াতে।"
+          },
+          {
+            "en": "Between them the two names leave nobody out. Ibn Kathir counts this verse among the clearest proofs that the Prophet ﷺ was sent to all creation, and he recalls the letters sent to kings and peoples, Arab and non-Arab, with a Scripture and without one. One such letter is described under 3:64, and the wider subject belongs to 7:158. What stands out here is that both groups hear the same question. Learning does not excuse the first from it, and the lack of it does not shut the second out.",
+            "bn": "দুটি নাম মিলে কাউকে বাদ রাখে না। নবী ﷺ যে সমস্ত সৃষ্টির কাছে প্রেরিত, ইবন কাসীরের মতে এ আয়াত তার সবচেয়ে স্পষ্ট প্রমাণগুলোর একটি। তিনি মনে করিয়ে দেন সেই চিঠিগুলোর কথা, যা পাঠানো হয়েছিল রাজা-বাদশাহ আর নানা জাতির কাছে, আরব ও অনারব, কিতাবধারী ও কিতাবহীন সবার কাছে। এমন একটি চিঠির বিবরণ আছে ৩:৬৪ আয়াতের আলোচনায়, আর মূল বিষয়টি ৭:১৫৮ আয়াতের। এখানে চোখে পড়ে, দুই দলই শুনছে একই প্রশ্ন। বিদ্যা আছে বলে প্রথম দল ছাড় পায় না, বিদ্যা নেই বলে দ্বিতীয় দলকেও বাইরে রাখা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Command Dressed as a Question",
+          "bn": "প্রশ্নের ভেতরে লুকানো আদেশ"
+        },
+        "p": [
+          {
+            "en": "A-aslamtum: have you submitted? At-Tabari says the form is a question and the meaning is a command, submit, just as so will you not desist at the end of 5:91 means desist. That is how a condition can follow it: so if they submit. Al-Qurtubi calls it a question that presses for an answer, with the command folded inside. Az-Zajjaj hears a warning in it, like saying after a firm instruction: have you accepted? If not, you know best. He grants that this too tells a person to act, and al-Qurtubi calls his view good.",
+            "bn": "আ আসলামতুম: তোমরা কি আত্মসমর্পণ করেছ? তাবারী বলেন, গড়নটা প্রশ্নের, কিন্তু মানে আদেশের: আত্মসমর্পণ করো। যেমন ৫:৯১ আয়াতের শেষে, তোমরা কি তবে বিরত হবে না, এ কথার মানে বিরত হও। এজন্যই এর পরে শর্ত আসতে পেরেছে: তারা যদি আত্মসমর্পণ করে। কুরতুবী একে বলেন জবাব আদায়ের প্রশ্ন, যার ভেতরে আদেশ ভাঁজ করা আছে। যাজ্জাজ এতে সতর্কবাণী শোনেন। যেন কাউকে জোর দিয়ে কিছু করতে বলার পর জিজ্ঞেস করা হচ্ছে: মেনে নিলে তো? না নিলে তুমিই ভালো জানো। এভাবেও যে কাজটা করতেই বলা হয়, তা তিনি মানেন। কুরতুবী তাঁর মতটিকে সুন্দর বলেছেন।"
+          },
+          {
+            "en": "Ibn 'Ashur notices the tense. The verse asks have you submitted, not will you, and he takes the past tense as a sign of hope, as though the thing wished for had already happened. The reply is in the past as well: fa-qadi-htadaw, then they have been guided. Al-Qurtubi says this stresses that guidance has truly reached them. As-Sa'di describes what comes next: they become your brothers, with the same rights as you and the same duties.",
+            "bn": "ইবন আশূরের চোখ যায় ক্রিয়ার কালের দিকে। আয়াতে বলা হয়নি তোমরা কি আত্মসমর্পণ করবে, বলা হয়েছে করেছ কি না। অতীত কালকে তিনি আশার চিহ্ন হিসেবে দেখেন, যেন যা চাওয়া হচ্ছে তা ঘটেই গেছে। উত্তরটাও অতীত কালে: ফাকাদিহতাদাও, তবে তারা হেদায়েত পেয়ে গেছে। কুরতুবী বলেন, হেদায়েত যে সত্যিই তাদের হাতে এসে গেছে, এ গড়ন সেটাই জোর দিয়ে জানায়। এরপর কী হয়, তা বলেন সা'দী: তারা তোমাদের ভাই হয়ে যায়, তোমাদের যা হক তাদেরও তা-ই, তোমাদের যা দায়িত্ব তাদেরও তা-ই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Messenger's Share, and Allah's",
+          "bn": "রাসূলের ভাগ, আল্লাহর ভাগ"
+        },
+        "p": [
+          {
+            "en": "Wa in tawallaw fa-innama 'alayka al-balagh: and if they turn away, then upon you is only to convey. At-Tabari explains: nothing is upon you except to deliver the message to those I sent you to, and to carry out the obedience I charged you with. Al-Baghawi adds that guiding them is not upon you. Az-Zajjaj says that once you have conveyed it, you have discharged what you owed. Ar-Razi and Ma'arif al-Qur'an both hear consolation for the Prophet ﷺ here.",
+            "bn": "ওয়া ইন তাওয়াল্লাও ফা ইন্নামা আলাইকাল বালাগ: আর তারা মুখ ফিরিয়ে নিলে তোমার উপর দায়িত্ব শুধু পৌঁছে দেওয়া। তাবারীর ব্যাখ্যা: যাদের কাছে আমি আপনাকে পাঠিয়েছি তাদের কাছে বার্তা পৌঁছানো আর আমার দেওয়া আনুগত্যের দায়িত্ব পালন করা ছাড়া আপনার উপর আর কিছু নেই। বাগাভী যোগ করেন, তাদের হেদায়েত দেওয়া আপনার দায়িত্ব নয়। যাজ্জাজ বলেন, পৌঁছে দিলেই আপনার যা দেওয়ার ছিল তা আদায় হয়ে গেল। রাযী ও মাআরিফুল কুরআন দুটোতেই আছে, এখানে নবী ﷺ-কে সান্ত্বনা দেওয়া হচ্ছে।"
+          },
+          {
+            "en": "Ibn 'Ashur puts the comfort into words: do not grieve, and do not think their refusal came from any shortfall on your part. Under this clause Ibn Abi Hatim places a narration from Ibn 'Umar (RA) about the sermon of the farewell pilgrimage. Al-Bukhari (1742) also records that sermon from Ibn 'Umar, and in it the Prophet ﷺ repeatedly asks Allah to be witness. Another account of that day is quoted under 16:35.",
+            "bn": "সান্ত্বনাটুকু ইবন আশূর ভাষায় ফুটিয়ে তোলেন: দুঃখ করবেন না, ভাববেন না যে আপনার কোনো কমতির কারণে তারা মুখ ফিরিয়েছে। ইবন আবী হাতিম এ অংশের নিচে বিদায় হজের খুতবা নিয়ে ইবন উমর (রাঃ)-এর একটি বর্ণনা রাখেন। বুখারীও (১৭৪২) ইবন উমর থেকে সে খুতবার বর্ণনা এনেছেন, যেখানে নবী ﷺ বারবার আল্লাহকে সাক্ষী থাকতে বলেন। সেই দিনের আরেকটি বর্ণনা উদ্ধৃত হয়েছে ১৬:৩৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse ends: and Allah is Seeing of the servants. At-Tabari explains that He knows who will accept the message and who will turn from it. Ibn 'Atiyyah hears both a promise to believers and a warning to those who refuse. The same closing words end 3:15, after the gardens promised to those who are mindful of Allah. In our own reading, there they stand beside a reward, and here they begin where the Messenger's ﷺ task stops.",
+            "bn": "আয়াতের শেষ কথা: আর আল্লাহ বান্দাদের দেখছেন। তাবারীর ব্যাখ্যায়, কে বার্তা কবুল করবে আর কে মুখ ফেরাবে, তা তিনি জানেন। ইবন আতিয়্যা এতে দুটোই শোনেন: মুমিনদের জন্য প্রতিশ্রুতি, আর যারা অস্বীকার করে তাদের জন্য সতর্কবাণী। ঠিক এ কথাতেই শেষ হয়েছে ৩:১৫ আয়াত, মুত্তাকিদের জন্য জান্নাতের প্রতিশ্রুতির পরে। আমাদের নিজেদের পাঠে, সেখানে কথাটা আছে পুরস্কারের পাশে, আর এখানে তা শুরু হয় ঠিক সেখানে, যেখানে রাসূল ﷺ-এর দায়িত্ব শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still Standing, or Later Replaced?",
+          "bn": "বিধানটি বহাল, নাকি রহিত?"
+        },
+        "p": [
+          {
+            "en": "Ibn al-Jawzi reports that scholars of abrogation divided over this verse. Some hold that it stands, and was meant to calm the Prophet ﷺ, who longed for people to believe and was pained when they would not. Others hold that it meant stopping at conveying, and that the verse of the sword replaced this. Al-Qurtubi also records the second view, unnamed, and sets beside it Ibn 'Atiyyah's remark that such a claim needs knowledge of when the verse came down. We report both and take neither side, as at 42:48.",
+            "bn": "ইবনুল জাওযী জানান, নাসিখ-মানসুখের আলেমরা এ আয়াত নিয়ে দুই ভাগ হয়েছেন। এক দলের মতে আয়াতটি বহাল। এর উদ্দেশ্য নবী ﷺ-এর মনকে শান্ত করা, কারণ তিনি মানুষের ঈমান খুব চাইতেন, তারা সাড়া না দিলে কষ্ট পেতেন। আরেক দলের মতে এর মানে ছিল শুধু পৌঁছে দেওয়াতেই থেমে থাকা, আর তরবারির আয়াত তা রহিত করেছে। কুরতুবীও দ্বিতীয় মতটি আনেন, কার মত তা না বলে। পাশেই রাখেন ইবন আতিয়্যার কথা: এমন দাবি করতে হলে আয়াতটি কখন নাযিল হয়েছে তা জানা চাই। আমরা দুটো মতই জানালাম, কোনো পক্ষ নিলাম না, যেমন নিইনি ৪২:৪৮ আয়াতেও।"
+          },
+          {
+            "en": "Whichever view is held, this must be said plainly. The verse records what the Prophet ﷺ was told to say to people who disputed with him in his own day, and it licenses nothing against any living person or community: no contempt, no pressure, no harm. Of the People of the Scripture, 3:113 says that they are not all the same. In 10:99 the Prophet ﷺ is asked whether he would compel people to believe. And 60:8 leaves the door open to kindness and justice toward those who do not fight believers or drive them out.",
+            "bn": "যে মতই কেউ ধরুক, একটা কথা সোজাসুজি বলা দরকার। নবী ﷺ-এর নিজের সময়ে যারা তাঁর সঙ্গে তর্ক করেছিল, তাদের কী বলতে হবে, এ আয়াত তারই বিবরণ। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না: অবজ্ঞার নয়, চাপের নয়, ক্ষতির নয়। আহলে কিতাব সম্পর্কে ৩:১১৩ বলে, তারা সবাই সমান নয়। ১০:৯৯ আয়াতে নবী ﷺ-কে জিজ্ঞেস করা হয়, তিনি কি মানুষকে ঈমান আনতে বাধ্য করবেন? আর যারা মুমিনদের সঙ্গে লড়াই করে না, তাদের ঘরছাড়া করে না, তাদের প্রতি সদাচার ও ইনসাফের দরজা ৬০:৮ খোলা রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By a Sickbed, and Before Sleep",
+          "bn": "রোগীর শিয়রে, ঘুমের আগে"
+        },
+        "p": [
+          {
+            "en": "How was such an invitation given? Ibn Kathir ends his comment on this verse with a Jewish boy who used to serve the Prophet ﷺ and fell ill. The Prophet ﷺ came to visit him and invited him; the boy looked to his father, his father told him to obey, and he accepted. Al-Bukhari records it (1356), and its wording is under 2:119. Al-Baghawi relays another exchange, with people of both Scriptures over 'Isa (AS). He gives no chain or grading, so only its topic is mentioned.",
+            "bn": "এমন দাওয়াত কীভাবে দেওয়া হতো? ইবন কাসীর এ আয়াতের আলোচনা শেষ করেন এক ইহুদি ছেলেকে দিয়ে, যে নবী ﷺ-এর খেদমত করত। সে অসুস্থ হলে নবী ﷺ তাকে দেখতে এলেন, তাকে দাওয়াত দিলেন। ছেলেটি বাবার দিকে তাকাল, বাবা তাকে মেনে নিতে বললেন, আর সে কবুল করল। বুখারী এটি বর্ণনা করেছেন (১৩৫৬), পুরো কথাগুলো আছে ২:১১৯ আয়াতের আলোচনায়। বাগাভী আরেকটি কথোপকথন আনেন, ঈসা (আঃ)-কে নিয়ে দুই কিতাবের লোকদের সঙ্গে। তিনি এর কোনো সনদ দেননি, মানও বলেননি। তাই এখানে শুধু বিষয়টুকু জানানো হলো।"
+          },
+          {
+            "en": "The verse's own phrase also belongs to bedtime. In a general narration, which no commentary read here attaches to 3:20, al-Bukhari (247) records from al-Bara' ibn 'Azib (RA) that the Prophet ﷺ taught him words to say on going to bed after wudu. They begin: Allahumma aslamtu wajhi ilayka, O Allah, I have submitted my face to You. A similar narration, naming both self and face, is quoted under 11:43. What was said aloud to opponents can be said at night to Allah alone.",
+            "bn": "আয়াতের এ কথাটা ঘুমের আগেও বলা যায়। একটি সাধারণ বর্ণনায়, যাকে এখানে পড়া কোনো তাফসীর ৩:২০ আয়াতের সঙ্গে জোড়েনি, বুখারী (২৪৭) বারা ইবন আযিব (রাঃ) থেকে আনেন যে নবী ﷺ তাঁকে ওযু করে বিছানায় যাওয়ার সময় বলার কিছু কথা শিখিয়েছিলেন। তার শুরু: আল্লাহুম্মা আসলামতু ওয়াজহী ইলাইকা, হে আল্লাহ, আমি আমার চেহারা আপনার কাছে সঁপে দিলাম। এর কাছাকাছি আরেকটি বর্ণনায় সত্তা আর চেহারা দুটোর কথাই আছে, সেটি উদ্ধৃত হয়েছে ১১:৪৩ আয়াতের আলোচনায়। প্রতিপক্ষের সামনে যে কথা জোরে বলা হয়েছিল, রাতে তা বলা যায় শুধু আল্লাহকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Asking Anyone Else",
+          "bn": "অন্যকে জিজ্ঞেস করার আগে"
+        },
+        "p": [
+          {
+            "en": "The order of the verse teaches something: first I have submitted, and only then have you? Most of us meet arguments about faith at a family table, in a class or under a post online. Before the next reply, ask which kind of argument this is. If the other person wants to understand, stay, and be patient. If both of you are only refusing to lose, a true and quiet sentence about where you stand may do more than a string of clever replies.",
+            "bn": "আয়াতের ক্রমটাই একটা শিক্ষা: আগে আমি আত্মসমর্পণ করেছি, তারপর তোমরা কি করেছ? দ্বীন নিয়ে তর্ক আমাদের সামনে আসে খাবার টেবিলে, ক্লাসে, কিংবা অনলাইনে কোনো পোস্টের নিচে। পরের জবাবটা লেখার আগে ভেবে দেখা ভালো, এ তর্ক কোন ধরনের। সামনের মানুষটা বুঝতে চাইলে থাকুন, ধৈর্য ধরুন। আর যদি দুই পক্ষই শুধু হার না মানার জন্য লড়ে, তবে আপনি কোথায় দাঁড়িয়ে আছেন, সে বিষয়ে একটা সত্য ও শান্ত বাক্য একগাদা চতুর জবাবের চেয়ে বেশি কাজ করতে পারে।"
+          },
+          {
+            "en": "There is relief here too, for a parent whose grown child no longer listens, or a friend whose advice was waved away. If it was conveyed clearly and kindly, your share is done, and Allah sees the rest. But the relief comes after the first sentence, not in place of it. Is there a corner of my day, my money or my temper that I have not handed over? Let me answer that myself tonight, before I ask anyone tomorrow.",
+            "bn": "এখানে স্বস্তিও আছে। যে মা-বাবার বড় হয়ে যাওয়া সন্তান আর কথা শোনে না, যে বন্ধুর উপদেশ উড়িয়ে দেওয়া হয়েছে, স্বস্তি তাদের জন্য। কথাটা পরিষ্কার করে, নরম করে পৌঁছে দিয়ে থাকলে আপনার ভাগের কাজ হয়ে গেছে, বাকিটা আল্লাহ দেখছেন। তবে এ স্বস্তি আসে প্রথম বাক্যটার পরে, তার বদলে নয়। আমার দিনের, আমার টাকাপয়সার, আমার মেজাজের কোনো কোণ কি এখনো সঁপে দেওয়া বাকি? কাল অন্য কাউকে প্রশ্নটা করার আগে আজ রাতে আমি নিজেই তার উত্তর দিই।"
+          }
+        ]
+      }
+    ]
+  },
   "3:21-22": {
     "sections": [
       {
