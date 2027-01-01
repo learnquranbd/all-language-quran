@@ -5771,6 +5771,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:53": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Ways to Hear Or",
+          "bn": "‘আম’ শব্দের তিন রকম পাঠ"
+        },
+        "p": [
+          {
+            "en": "Am lahum nasibun mina l-mulki fa-idhan la yu'tuna n-nasa naqira: or have they a share of dominion? Then they would not give people so much as a naqir. The verse is ten words long in Arabic. Before it, 4:49 and 4:51 each open with have you not seen, and 4:52 closes that matter; the reflection on 4:49 tells what had been said. Now the question no longer points at something people said or did. It asks what they own.",
+            "bn": "আম লাহুম নাসীবুম মিনাল মুলকি ফাইযাল লা ইউ'তূনান নাসা নাকীরা: নাকি রাজত্বে তাদের কোনো অংশ আছে? তাহলে তো তারা মানুষকে এক নাকীরও দিত না। আরবিতে আয়াতটি ১০ শব্দের। এর আগে ৪:৪৯ আর ৪:৫১ দুটোই শুরু হয়েছে 'তুমি কি দেখনি' দিয়ে, আর ৪:৫২ সে প্রসঙ্গ শেষ করেছে। সেখানে কী বলা হয়েছিল, তা আছে ৪:৪৯-এর আলোচনায়। এবার মানুষ কী বলেছে বা করেছে, সেদিকে আর আঙুল নেই। প্রশ্ন এখন, তাদের মালিকানায় আছে কী?"
+          },
+          {
+            "en": "Much hangs on the small word am, and al-Qurtubi records three ways to hear it. It may be a plain question, have they?, with the letter mim added; al-Baghawi reads it so. It may mean no, rather, have they?, turning from what came before to begin afresh, and al-Muyassar words it that way. Or, it is said, it joins this question to another left unspoken, because they had scorned to follow Muhammad ﷺ. The whole thought would then be: are they worthier of prophethood than him whom I sent, or have they a share of dominion?",
+            "bn": "ছোট্ট শব্দ 'আম'-এর ওপর অনেক কিছু নির্ভর করে। কুরতুবী একে বোঝার তিনটি পথ লিখে রাখেন। এক, এটি সাদামাটা প্রশ্ন, 'তাদের কি আছে?', মীম হরফটি বাড়তি। বাগাভীও এভাবেই পড়েন। দুই, এর মানে 'বরং তাদের কি আছে?' তখন আগের কথা ছেড়ে নতুন কথা শুরু হয়। মুয়াসসারের ভাষ্য এই ধাঁচের। তিন, বলা হয়, শব্দটি এ প্রশ্নকে জুড়ে দেয় এমন এক প্রশ্নের সঙ্গে যা মুখে বলা হয়নি, কারণ মুহাম্মাদ ﷺ-এর অনুসরণ করতে তাদের আত্মসম্মানে বেধেছিল। পুরো কথাটা তখন দাঁড়ায়: আমি যাঁকে পাঠিয়েছি, নবুওয়তের জন্য তারা কি তাঁর চেয়ে বেশি যোগ্য, নাকি রাজত্বে তাদের কোনো অংশ আছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Is the Only Answer",
+          "bn": "উত্তর একটাই হতে পারে"
+        },
+        "p": [
+          {
+            "en": "However am is heard, the commentators give the same answer. They have no share, says at-Tabari, and he carries the same from Ibn Jurayj. Ibn Kathir calls the form istifham inkar, a question that denies. Al-Qurtubi and al-Baghawi also say it is asked by way of denial: nothing of the dominion belongs to them. As-Sa'di adds that the verse is put as a question whose denial is settled with everyone.",
+            "bn": "'আম' যেভাবেই পড়া হোক, তাফসীরকারদের উত্তর একটাই। তাবারী বলেন, রাজত্বে তাদের কোনো অংশ নেই। ইবন জুরাইজ থেকেও তিনি একই কথা আনেন। ইবন কাসীর এ ধরনের প্রশ্নকে বলেন ইসতিফহাম ইনকার, অর্থাৎ যে প্রশ্ন আসলে অস্বীকার। কুরতুবী আর বাগাভীও বলেন, প্রশ্নটা করা হয়েছে অস্বীকারের সুরে: রাজত্বের কিছুই তাদের নয়। সা'দী যোগ করেন, আয়াতটি এমন প্রশ্নের ছাঁচে এসেছে, যার উত্তর যে 'না', তা সবার কাছেই স্থির হয়ে আছে।"
+          },
+          {
+            "en": "Why ask what nobody disputes? Perhaps, this page would suggest, because a question makes the hearer supply the answer himself. Nobody is told, you are not kings. They are asked, and the silence afterwards says it for them. The next verse, 4:54, asks again in the same form. What 4:53 has to itself is its second half. For a moment it grants them the share, and looks at what they would do with it.",
+            "bn": "যা নিয়ে কারও দ্বিমত নেই, তা জিজ্ঞেস করা কেন? এই লেখার ধারণা, হয়তো এ কারণে যে প্রশ্ন করলে উত্তরটা শ্রোতাকেই দিতে হয়। কেউ তাদের বলছে না, তোমরা তো রাজা নও। শুধু জিজ্ঞেস করা হচ্ছে, আর পরের নীরবতাই বাকিটা বলে দেয়। পরের আয়াত ৪:৫৪ একই ধাঁচে আবার প্রশ্ন তোলে। ৪:৫৩-এর নিজস্ব জিনিস হলো এর দ্বিতীয় অংশ। এক মুহূর্তের জন্য আয়াতটি ভাগটা তাদের হাতে তুলে দেয়, তারপর দেখে তা নিয়ে তারা কী করত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Seat in the Kingdom",
+          "bn": "রাজ্য চালানোয় কার ভাগ"
+        },
+        "p": [
+          {
+            "en": "Which dominion is meant? At-Tabari explains the share simply as a portion of al-mulk, and goes on to speak of these people as they would be if they were kings, with power over things of great worth. Ibn Kathir pairs the word with tasarruf, having the disposal of things. As-Sa'di goes further than either. To have a share, he says, would mean preferring whom they wished over whom they wished by nothing but their own whims, and so being partners with Allah in running the kingdom.",
+            "bn": "কোন রাজত্বের কথা হচ্ছে? তাবারী 'নাসীব'-এর অর্থ করেন সহজভাবে, মুলক বা রাজত্বের একটা ভাগ। পরে তিনি বলেন, তারা যদি রাজাও হতো, দামি দামি জিনিসের ওপর ক্ষমতাও রাখত, তবু কেমন হতো। ইবন কাসীর শব্দটির পাশে রাখেন তাসাররুফ, মানে ইচ্ছামতো পরিচালনার অধিকার। সা'দী এঁদের চেয়ে আরেকটু এগিয়ে যান। তাঁর কথায়, ভাগ থাকার মানে হতো নিছক নিজেদের খেয়ালে যাকে খুশি যার ওপর খুশি প্রাধান্য দেওয়া। তখন রাজ্য পরিচালনায় তারা আল্লাহর শরিক হয়ে যেত।"
+          },
+          {
+            "en": "As-Sa'di's reading helps show why the question stands where it does. In 4:51 some people had announced who was better guided than whom. To rank others like that, we might add, is to speak as if one had a seat in the government of the world, and the verse asks to see the share that gives such a right. 3:26 names Allah as the Owner of dominion, who gives it to whom He wills and takes it from whom He wills. Whoever holds some of it has been handed it. He has not become a partner.",
+            "bn": "প্রশ্নটা কেন ঠিক এখানে এল, সা'দীর ব্যাখ্যা তা বুঝতে সাহায্য করে। ৪:৫১ আয়াতে কিছু লোক ঘোষণা দিয়েছিল, কে কার চেয়ে বেশি সঠিক পথে। আমরা যোগ করতে পারি, এভাবে মানুষের স্থান ঠিক করে দেওয়া মানে এমনভাবে কথা বলা, যেন দুনিয়া চালানোর দরবারে নিজের একটা আসন আছে। আয়াতটি সেই ভাগটা দেখতে চায়, যা থাকলে এমন অধিকার জন্মায়। ৩:২৬ আয়াতে আল্লাহকে ডাকা হয় রাজত্বের মালিক বলে; যাকে চান তিনি তা দেন, যার কাছ থেকে চান নিয়ে নেন। কারও হাতে এর কিছু থাকলে তা তাকে দেওয়া হয়েছে। তাতে সে শরিক হয়ে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word Then Carries",
+          "bn": "‘তাহলে’ কথাটার ভার"
+        },
+        "p": [
+          {
+            "en": "Fa-idhan, then in that case, carries the supposition. As-Suddi, in at-Tabari, spells it out: if they had a share of dominion, they would not give Muhammad ﷺ a naqir. Ibn Jurayj, Ibn Kathir and al-Qurtubi supply the same if, and al-Muyassar says, even if they were given it. As-Sa'di calls it a description of them on the assumption that such a dominion of theirs existed. So this half of the verse reports no refusal that took place. It says what would have followed from something that never was.",
+            "bn": "'ফাইযান', মানে তাহলে বা সে ক্ষেত্রে। ধরে নেওয়ার ব্যাপারটা এই শব্দেই আছে। তাবারীর বর্ণনায় সুদ্দী তা খুলে বলেন: রাজত্বে তাদের কোনো অংশ থাকলে তারা মুহাম্মাদ ﷺ-কে এক নাকীরও দিত না। ইবন জুরাইজ, ইবন কাসীর আর কুরতুবীও একই 'যদি' বসিয়ে দেন। মুয়াসসার বলে, তাদের তা দেওয়া হলেও। সা'দীর ভাষায়, এমন রাজত্ব তাদের আছে ধরে নিয়ে এখানে তাদের বর্ণনা দেওয়া হয়েছে। কাজেই আয়াতের এ অংশ ঘটে যাওয়া কোনো ফিরিয়ে দেওয়ার খবর নয়। যা কখনো ছিলই না, তা থাকলে কী হতো, এ তারই কথা।"
+          },
+          {
+            "en": "Idhan, at-Tabari explains, changes the ending of a future verb when speech opens with it. Here it follows fa, and the verb yu'tuna keeps its ordinary ending, so he words the sense this way: or have they a share, so that they do not give people a naqir, then? Al-Qurtubi cites Sibawayh, who compared idhan, among the words that act on verbs, to azunnu, I think, among those that act on nouns. When the sentence does not rest on it, it stops acting.",
+            "bn": "তাবারী বোঝান, কথা যখন 'ইযান' দিয়ে শুরু হয়, তখন এটি পরের ভবিষ্যৎ ক্রিয়ার শেষটা বদলে দেয়। এখানে তার আগে 'ফা' আছে, তাই 'ইউ'তূনা' ক্রিয়ার শেষটা যেমন ছিল তেমনই রয়েছে। অর্থটা তিনি সাজান এভাবে: নাকি তাদের কোনো অংশ আছে, আর তাই তারা মানুষকে এক নাকীরও দেয় না? কুরতুবী সীবাওয়াইহের কথা আনেন। ক্রিয়ার ওপর যেসব শব্দ কাজ করে, তাদের মধ্যে 'ইযান'-এর অবস্থা তেমন, বিশেষ্যের বেলায় যেমন 'আযুন্নু' বা 'আমি মনে করি'। বাক্য তার ওপর ভর না করলে সে আর কাজ করে না।"
+          },
+          {
+            "en": "Who can speak with certainty about what someone would have done? Al-Qurtubi answers in a clause: Allah told of them by what He knows of them. This page would take that as a limit on the rest of us. We see what people do with what they have. What they would do with what they never had is hidden from us, and often hidden from them too. Saying what a man would become if he had the chance is a thing this verse leaves to Allah.",
+            "bn": "কেউ কী করত, তা নিশ্চিত করে কে বলতে পারে? কুরতুবী এক বাক্যাংশে জবাব দেন: তাদের সম্পর্কে আল্লাহ যা জানেন, তা থেকেই তিনি এ খবর দিয়েছেন। এই লেখা মনে করে, আমাদের বাকিদের সীমাটাও এখানেই। মানুষ হাতে যা পেয়েছে তা নিয়ে কী করে, আমরা সেটা দেখি। যা কখনো পায়নি, তা পেলে কী করত, সেটা আমাদের চোখের আড়ালে। অনেক সময় তাদের নিজেদেরও অজানা। সুযোগ পেলে কে কী হয়ে উঠত, সে কথা বলার ভার আয়াতটি আল্লাহর হাতেই রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Small Is a Naqir?",
+          "bn": "নাকীর কতটুকু জিনিস?"
+        },
+        "p": [
+          {
+            "en": "Most answers point to a date stone. In two of at-Tabari's reports Ibn 'Abbas (RA) places the naqir on the back of the stone, once calling it the speck there; 'Ata' ibn Abi Rabah and Abu Malik say the back too. Al-Qurtubi adds Qatada, and Ibn Kathir calls the speck on the stone the view of Ibn 'Abbas and of most. Other reports from Ibn 'Abbas put it in the middle, as does as-Suddi. Mujahid says it is the grain in the stone's middle. From ad-Dahhak at-Tabari carries both, back and middle.",
+            "bn": "বেশির ভাগ উত্তর খেজুরের আঁটির দিকে দেখায়। তাবারীর দুটি বর্ণনায় ইবন আব্বাস (রাঃ) নাকীরকে রাখেন আঁটির পিঠে, একটিতে তাকে বলেন সেখানকার বিন্দু। আতা ইবন আবী রাবাহ আর আবু মালিকও পিঠের কথা বলেন। কুরতুবী এ তালিকায় কাতাদার নাম যোগ করেন। ইবন কাসীর জানান, আঁটির এই বিন্দুই ইবন আব্বাস ও অধিকাংশের মত। ইবন আব্বাস থেকে আসা অন্য বর্ণনায় নাকীর আঁটির মাঝখানে, সুদ্দীও তা-ই বলেন। মুজাহিদের মতে এটি আঁটির মাঝখানের দানা। আর দাহহাক থেকে তাবারী দুটোই এনেছেন, পিঠ আর মাঝখান।"
+          },
+          {
+            "en": "One report leaves the date stone behind. Abu al-'Aliya tells that Ibn 'Abbas (RA) put the tip of his thumb to his forefinger, then raised them and said: this is the naqir. At-Tabari's version has the back of the forefinger, al-Qurtubi's the inner side. Al-Baghawi gives the view as Abu al-'Aliya's own: tapping a thing with the fingertip, as one taps a dirham.",
+            "bn": "একটি বর্ণনা খেজুরের আঁটি ছেড়ে অন্য দিকে যায়। আবুল আলিয়া জানান, ইবন আব্বাস (রাঃ) বুড়ো আঙুলের ডগা তর্জনীর ওপর রাখলেন, তারপর দুটো তুলে বললেন: এই হলো নাকীর। তাবারীর বর্ণনায় তর্জনীর পিঠ, কুরতুবীর বর্ণনায় ভেতরের দিক। বাগাভী এটিকে আবুল আলিয়ার নিজের মত হিসেবে দেন: আঙুলের ডগা দিয়ে কোনো কিছুতে টোকা দেওয়া, যেমন দিরহামে টোকা দেওয়া হয়।"
+          },
+          {
+            "en": "At-Tabari weighs the views by the point of the verse. Allah has described this group as tight with a trifle that counts for nothing, even if they were kings. So the word is best given the smallest of hollows, and the pit on the back of a date stone is one of the small ones; any hollow like it may be included. Al-Baghawi adds a detail about that speck: from it the palm sprouts. The same date stone serves as a measure of Allah's justice in 4:49, with the word fatil, and in 4:124, with naqir again.",
+            "bn": "তাবারী মতগুলো মাপেন আয়াতের উদ্দেশ্য দিয়ে। আল্লাহ এ দলটির বর্ণনা দিয়েছেন এভাবে যে, রাজা হলেও তারা এমন তুচ্ছ জিনিস নিয়ে কৃপণতা করত যার কোনো দামই নেই। তাই শব্দটির জন্য সবচেয়ে ছোট গর্তের অর্থটাই বেশি মানায়। আঁটির পিঠের গর্ত তেমনই ছোট একটি, আর এর মতো অন্য গর্তও এর মধ্যে পড়তে পারে। বাগাভী বিন্দুটি সম্পর্কে আরেকটি কথা জানান: ওখান থেকেই খেজুরগাছ গজায়। এই আঁটি দিয়েই আল্লাহর ইনসাফ মাপা হয়েছে ৪:৪৯ আয়াতে, ফাতীল শব্দে, আর ৪:১২৪ আয়াতে, আবার সেই নাকীর শব্দে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which People, and Why Nothing",
+          "bn": "কোন মানুষ, কেন কিছুই নয়"
+        },
+        "p": [
+          {
+            "en": "Who are an-nas, the people who would be given nothing? As-Suddi names one person, Muhammad ﷺ. Ibn Kathir keeps the word wide and still points: they would give nothing to anyone at all, and least of all to Muhammad ﷺ. Al-Muyassar says simply, anyone. Al-Qurtubi turns from the persons to what is due to them, and explains the clause as withholding al-huquq, rights. On his reading the thing kept back was owed.",
+            "bn": "'আন-নাস', যে মানুষেরা কিছুই পেত না, তারা কারা? সুদ্দী একজনের নাম নেন, মুহাম্মাদ ﷺ। ইবন কাসীর শব্দটির পরিধি বড়ই রাখেন, তবু আঙুল তোলেন: তারা কাউকেই কিছু দিত না, বিশেষ করে মুহাম্মাদ ﷺ-কে তো নয়ই। মুয়াসসার শুধু বলে, কাউকে নয়। কুরতুবী মানুষ থেকে চোখ সরান তাদের পাওনার দিকে। তাঁর ব্যাখ্যায় এ অংশের মানে, তারা হক আটকে রাখে। এভাবে পড়লে, আটকে রাখা জিনিসটা ছিল মানুষের পাওনা।"
+          },
+          {
+            "en": "As for the cause, Ibn Jurayj, Ibn Kathir and as-Sa'di speak of miserliness alone. Al-Qurtubi and al-Baghawi name two things, miserliness and envy; the second comes into the open in 4:54 and is left to its reflection. As-Sa'di says they would be miserly in the extreme. A poor man who holds back a date may need it, this page would add. In this picture the holder has a kingdom, and what he will not part with is a mark on a stone left over from eating.",
+            "bn": "কারণ হিসেবে ইবন জুরাইজ, ইবন কাসীর ও সা'দী শুধু কৃপণতার কথা বলেন। কুরতুবী ও বাগাভী বলেন দুটি জিনিসের কথা, কৃপণতা আর হিংসা। দ্বিতীয়টি খোলাখুলি সামনে আসে ৪:৫৪ আয়াতে, তাই তা সেখানকার আলোচনার জন্যই থাক। সা'দীর কথায়, তারা চরম কৃপণতা করত। এই লেখা একটু যোগ করতে চায়: গরিব মানুষ একটা খেজুর ধরে রাখলে হয়তো সেটা তার দরকার। কিন্তু এ ছবিতে যার হাত বন্ধ, তার আছে রাজ্য। আর যা সে ছাড়তে রাজি নয়, তা খাওয়ার পর পড়ে থাকা আঁটির গায়ে একটা দাগ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Group, and Nobody's Bloodline",
+          "bn": "একটি দল, কারও বংশ নয়"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. At-Tabari's phrase for those described is this group of the People of the Book: particular people, in the Prophet's ﷺ own time. The verse licenses nothing against Jewish people today, or against any other living person or community. The old slur that Jews are tight-fisted by nature finds no support in it. It tells what one group would have done with a power they did not have, and nobody inherits that description.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যাদের বর্ণনা এখানে এসেছে, তাবারী তাদের বলেন কিতাবধারীদের মধ্যকার 'এই দলটি'। তারা নবী ﷺ-এর নিজের যুগের নির্দিষ্ট কিছু মানুষ। আজকের ইহুদিদের বিরুদ্ধে, কিংবা বেঁচে থাকা অন্য কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, এ আয়াত কোনো কিছুর অনুমতি দেয় না। ইহুদিরা স্বভাবেই কৃপণ, এই পুরোনো অপবাদের কোনো সমর্থন এখানে নেই। একটি দলের হাতে যে ক্ষমতা ছিল না, তা পেলে তারা কী করত, আয়াতটি শুধু সেটুকু বলে। এ বর্ণনা কেউ উত্তরাধিকারে পায় না।"
+          },
+          {
+            "en": "Other verses stand in the way of that misuse. 3:75 puts first the man among the People of the Book who is trusted with a heap of wealth and gives it back. And Ibn Kathir sets 17:100 beside our verse as its like: if you owned the treasuries of my Lord's mercy, you would hold back for fear of spending, and man is ever tight-fisted. That line ends on al-insan, man; how it is explained is told at 17:100. Read next to it, 4:53 shows in one group a fault that any human hand can have.",
+            "bn": "এই অপব্যবহারের পথ আটকে দেয় অন্য আয়াতও। ৩:৭৫ আয়াতে সবার আগে আসে কিতাবধারীদের সেই মানুষটি, যার কাছে সম্পদের স্তূপ আমানত রাখলেও সে ফিরিয়ে দেয়। আর ইবন কাসীর আমাদের আয়াতের পাশে এরই মতো আরেকটি আয়াত রাখেন, ১৭:১০০: আমার রবের রহমতের ভান্ডারের মালিক যদি তোমরা হতে, তবু খরচের ভয়ে হাত গুটিয়ে রাখতে; মানুষ তো বড়ই কৃপণ। ওই বাক্যে নামটা আল-ইনসান, মানুষ। এর ব্যাখ্যা আছে ১৭:১০০-এর আলোচনায়। দুটি পাশাপাশি পড়লে বোঝা যায়, ৪:৫৩ একটি দলের মধ্যে এমন এক দোষ দেখাচ্ছে, যা যেকোনো মানুষের হাতেই থাকতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Uhud Were Gold",
+          "bn": "উহুদের সমান সোনা থাকলে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. This page sets two general narrations beside it, by its own choice, because each of them also supposes a great possession. Al-Bukhari records (6445) from Abu Hurayrah (RA) that the Messenger of Allah ﷺ said: \"If I had gold equal to the mountain of Uhud, it would not please me that anything of it should remain with me after three nights (i.e., I would spend all of it in Allah's Cause) except what I would keep for repaying debts.\"",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। এই লেখা নিজের সিদ্ধান্তে দুটি সাধারণ বর্ণনা এর পাশে রাখছে, কারণ দুটিতেই বিরাট কোনো সম্পদ হাতে আছে বলে ধরে নেওয়া হয়েছে। বুখারীতে (৬৪৪৫) আবু হুরায়রা (রাঃ) থেকে আছে, আল্লাহর রাসূল ﷺ বলেছেন: 'উহুদের সমান সোনা যদি আমার থাকত, আমি খুশি হতাম যদি তিনটি রাত পেরোনোর আগেই তার কিছু আমার কাছে না থাকে, শুধু ঋণ শোধের জন্য যেটুকু তুলে রাখি তা ছাড়া।' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The other is in al-Bukhari too (2821), and the reflection on 33:19 quotes it. On the road back from Hunayn people pressed him with requests until his cloak was snatched away, and he told them that if he had as many camels as the thorn trees there, he would share them out among them. Put the three suppositions together. In 4:53 a kingdom is granted, and not a speck leaves the hand. In the hadiths it is a mountain of gold and a vast herd, and the hand empties. The one thing he would keep back was money owed to others.",
+            "bn": "অন্যটিও বুখারীতে (২৮২১), ৩৩:১৯-এর আলোচনায় তা উদ্ধৃত আছে। হুনাইন থেকে ফেরার পথে লোকেরা চাইতে চাইতে তাঁকে এমন চেপে ধরল যে গায়ের চাদরটাও চলে গেল। তিনি তাদের জানালেন, সেখানকার কাঁটাগাছের সমান উট থাকলেও তিনি সব তাদের মধ্যে ভাগ করে দিতেন। এবার তিনটি 'যদি' পাশাপাশি রাখুন। ৪:৫৩ আয়াতে হাতে দেওয়া হলো রাজ্য, অথচ একটা কণাও বেরোল না। হাদীস দুটিতে সোনার পাহাড় আর উটের বিশাল পাল, আর হাত খালি হয়ে যায়। তিনি শুধু একটা জিনিস রেখে দিতেন, অন্যের পাওনা টাকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Little I Already Hold",
+          "bn": "যেটুকু এখনই আমার হাতে"
+        },
+        "p": [
+          {
+            "en": "In the same collection (1418) 'A'ishah (RA) tells of a woman who came to her asking, with her two daughters. 'A'ishah (RA) had nothing with her but one date, and she gave it. The woman divided it between the girls, ate none of it herself, and left. This narration is general too, tied to our verse by no commentary read here. Still, it sits well beside a verse about a date stone. Nobody there had a share of dominion, and the whole date was given away twice.",
+            "bn": "একই কিতাবে (১৪১৮) আয়েশা (রাঃ) এক মহিলার কথা বলেন। দুই মেয়েকে নিয়ে তিনি তাঁর কাছে কিছু চাইতে এসেছিলেন। আয়েশা (রাঃ)-এর কাছে একটি খেজুর ছাড়া আর কিছুই ছিল না, সেটাই তিনি দিয়ে দিলেন। মহিলা খেজুরটা দুই মেয়েকে ভাগ করে দিলেন, নিজে একটুও খেলেন না, তারপর চলে গেলেন। এ বর্ণনাও সাধারণ, এখানে পড়া কোনো তাফসীর একে আমাদের আয়াতের সঙ্গে জোড়েনি। তবু খেজুরের আঁটি নিয়ে যে আয়াত, তার পাশে ঘটনাটা বেশ মানায়। সেখানে রাজত্বের ভাগ কারও ছিল না, অথচ গোটা খেজুরটাই দুবার দান হয়ে গেল।"
+          },
+          {
+            "en": "Most of us do hold some small dominion: a household budget, a work rota, a signature someone is waiting for, a seat on a committee. 57:7 calls people to spend from what Allah has made them successors over, so even this much is a trust. Al-Qurtubi's word, rights, is a good place to begin. Is there a wage, an answer, an apology or a letter of reference that someone is owed by me, and that would cost me about a naqir to give?",
+            "bn": "আমাদের বেশির ভাগের হাতেই ছোটখাটো একটা রাজত্ব আছে: সংসারের খরচের হিসাব, কাজের পালা ঠিক করা, এমন একটা সই যার জন্য কেউ বসে আছে, কোনো কমিটির আসন। ৫৭:৭ আয়াত মানুষকে সেই সম্পদ থেকে খরচ করতে ডাকে, আল্লাহ যাতে তাদের উত্তরাধিকারী করেছেন। কাজেই এটুকুও আমানত। শুরু করার জন্য কুরতুবীর 'হক' শব্দটা ভালো। কারও মজুরি, কোনো প্রশ্নের জবাব, একবার মাফ চাওয়া, একটা সুপারিশপত্র: এমন কিছু কি আমার কাছে কারও পাওনা আছে, যা দিতে আমার খরচ বড়জোর এক নাকীর?"
+          },
+          {
+            "en": "It is easy to judge power from below. If that chair were mine, we say, people would be treated better. The verse gives a reason to test that on the smaller chair we already sit in. Someone who keeps others waiting for what costs him nothing has learned something about himself. So let one thing go today before it is asked for a second time. And ask Allah, the Owner of all dominion, for a hand that opens, however much or little He places in it.",
+            "bn": "নিচে দাঁড়িয়ে ক্ষমতার বিচার করা সহজ। আমরা বলি, ওই চেয়ারটা আমার হলে মানুষ আরও ভালো ব্যবহার পেত। যে ছোট চেয়ারে আমরা এখনই বসে আছি, কথাটা সেখানে যাচাই করার কারণ এ আয়াত দেয়। যা দিতে কিছুই খরচ হয় না, তার জন্যও যে মানুষকে বসিয়ে রাখে, সে নিজের সম্পর্কে একটা কথা জেনে গেছে। তাই আজ একটা জিনিস ছেড়ে দিন, কেউ দ্বিতীয়বার চাওয়ার আগেই। আর সব রাজত্বের মালিক আল্লাহর কাছে এমন হাত চান যা খুলতে জানে, তাতে তিনি কম রাখুন বা বেশি।"
+          }
+        ]
+      }
+    ]
+  },
   "4:54-55": {
     "sections": [
       {

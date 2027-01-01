@@ -75363,6 +75363,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When one support fails you, do not simply stand another beside it: ask what any of them can give by itself, and take your need to Allah alone.",
     "lessonBn": "একটি ভরসা ভেঙে গেলে শুধু আরেকটি এনে পাশে দাঁড় করাবেন না। ভেবে দেখুন নিজের ক্ষমতায় কে কী দিতে পারে, আর প্রয়োজন নিয়ে যান একমাত্র আল্লাহর কাছে।"
+  },
+  "4:53": {
+    "reflectionEn": "Have they a share of dominion? The question expects only one answer: none. Yet the verse goes on to imagine that they had it, and looks at what would happen next. People would not be given even a naqir, the tiny pit on the back of a date stone. A whole kingdom in the hand, and not a speck leaving it. Only Allah can say this of anyone, because only He knows what a person would do with what he has never held. So these words are no measure for my neighbour, or for any people. I can look at what I do hold: a wage, a key, a say in the house, an hour. If my hand stays closed over these, why would a kingdom open it?",
+    "reflectionBn": "রাজত্বে কি তাদের কোনো অংশ আছে? এ প্রশ্নের উত্তর একটাই: নেই। তবু আয়াতটি একবার ধরে নেয় যে আছে, তারপর দেখায় তখন কী হতো। মানুষ এক নাকীরও পেত না। খেজুরের আঁটির পিঠে যে ছোট্ট গর্ত, সেটুকুও না। হাতে গোটা রাজ্য, অথচ সেখান থেকে একটা কণাও বেরোচ্ছে না। কারও সম্পর্কে এমন কথা শুধু আল্লাহই বলতে পারেন। যে জিনিস মানুষ কখনো হাতে পায়নি, তা পেলে সে কী করত, জানেন কেবল তিনি। তাই এ কথা দিয়ে আমি প্রতিবেশীকে মাপতে পারি না, কোনো জাতিকেও না। আমি তাকাতে পারি নিজের হাতের দিকে: বেতনের টাকা, একটা চাবি, ঘরে আমার কথার ওজন, একটা ঘণ্টা সময়। এগুলোর ওপরই যদি মুঠো বন্ধ থাকে, রাজ্য পেলে তা খুলবে কেন?",
+    "pointsEn": [
+      "What small thing is someone waiting for from me, which would cost me almost nothing to give?",
+      "Where do I have the final say over other people, and do they find it easy or hard to get from me what they are owed?",
+      "What do I keep saying I would do if I had more money or a higher post, and what am I doing about it with what I have?",
+      "Have I lately declared what someone else would do if he had power, as though I could see it?",
+      "Do I treat what I hold as mine outright, or as something Allah handed me?"
+    ],
+    "pointsBn": [
+      "আমার কাছে কে কোন ছোট জিনিসের অপেক্ষায় আছে, যা দিতে আমার প্রায় কিছুই খরচ হবে না?",
+      "কোথায় অন্যদের ব্যাপারে শেষ কথাটা আমার? সেখানে নিজেদের পাওনাটা আমার কাছ থেকে তারা সহজে পায়, নাকি কষ্ট করে?",
+      "আরও টাকা বা বড় পদ পেলে কী করব বলে আমি বারবার বলি? এখন যা আছে, তা দিয়ে তার কতটুকু করছি?",
+      "ক্ষমতা পেলে অমুক কী করত, এমন রায় কি আমি সম্প্রতি দিয়েছি, যেন সব চোখে দেখতে পাচ্ছি?",
+      "হাতে যা আছে তাকে কি আমি পুরোপুরি নিজের ভাবি, নাকি আল্লাহর দেওয়া জিনিস ভাবি?"
+    ],
+    "lessonEn": "Do not wait for a greater share before you learn to give: open your hand with the little you hold now, and leave to Allah what others would do with more.",
+    "lessonBn": "দিতে শেখার জন্য বড় ভাগের অপেক্ষায় থাকবেন না। এখন হাতে যেটুকু আছে তা দিয়েই মুঠো খুলুন, আর বেশি পেলে অন্যরা কী করত, সে বিচার আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 
