@@ -5999,6 +5999,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:62": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Same Verb, Third Time",
+          "bn": "একই ক্রিয়া, তৃতীয়বার"
+        },
+        "p": [
+          {
+            "en": "Wa yaj'aluna lillahi ma yakrahun: and they assign to Allah what they dislike. The verb has already opened two verses of this passage. In 16:56 they assign a share of their provision to things they know nothing about. In 16:57 they assign daughters to Allah. Here the object is not named at all. The verse says only ma, what, and then the one fact about it that matters: they dislike it. The charge that was made in detail five verses earlier comes back reduced to its principle.",
+            "bn": "ওয়া ইয়াজআলূনা লিল্লাহি মা ইয়াকরাহূন: যা তারা অপছন্দ করে, তা-ই তারা আল্লাহর জন্য ঠিক করে। এই ক্রিয়া দিয়ে এ আলোচনার আরও দুটি আয়াত শুরু হয়েছে। ১৬:৫৬-এ তারা নিজেদের রিযকের একটা অংশ ঠিক করে এমন কিছুর জন্য, যার সম্পর্কে তারা কিছুই জানে না। ১৬:৫৭-এ তারা আল্লাহর জন্য ঠিক করে কন্যা। এখানে জিনিসটার নামই নেওয়া হলো না। আয়াত শুধু বলে 'মা', মানে 'যা', তারপর জানিয়ে দেয় আসল কথাটা: সেটা তাদের অপছন্দ। পাঁচ আয়াত আগে যে অভিযোগ খুলে বলা হয়েছিল, তা-ই ফিরে এল মূলনীতির আকারে।"
+          },
+          {
+            "en": "Set the two verses side by side and their endings answer each other. In 16:57 what they keep for themselves is ma yashtahun, what they desire; here what they give to Allah is ma yakrahun, what they dislike. At-Tabari explains this verse by quoting that one, and calls the two alike. Between them stands 16:61, where Allah defers people to a named term instead of taking them at once. The placing suggests, and this is our own observation, that respite did not make the charge go away.",
+            "bn": "আয়াত দুটি পাশাপাশি রাখলে একটির শেষ কথা অন্যটির জবাব হয়ে ওঠে। ১৬:৫৭-এ নিজেদের জন্য তারা রাখে মা ইয়াশতাহূন, যা তাদের মন চায়। এখানে আল্লাহকে দেয় মা ইয়াকরাহূন, যা তাদের অপছন্দ। তাবারী এ আয়াতের ব্যাখ্যায় ওই আয়াতটিই উদ্ধৃত করেন, বলেন দুটি একই রকম। মাঝখানে আছে ১৬:৬১, যেখানে আল্লাহ মানুষকে সঙ্গে সঙ্গে না ধরে নির্দিষ্ট মেয়াদ পর্যন্ত সময় দেন। এই সাজানো থেকে একটা কথা মনে আসে, কথাটা আমাদের নিজেদের: সময় দেওয়া হয়েছে বলে অভিযোগ মুছে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Daughters, and Partners Too",
+          "bn": "কন্যা, সঙ্গে অংশীদারও"
+        },
+        "p": [
+          {
+            "en": "What is the thing they dislike? At-Tabari says it is what they disliked for themselves, the daughters: they assigned them to Allah and claimed that the angels were His daughters. Al-Qurtubi, al-Baghawi and al-Muyassar give the same answer. At-Tabari also names the practice behind the words. They used to bury their female children alive and keep the males, and they would say: the males are ours and the daughters are Allah's. The reflections on 16:58 and 16:59 tell that story.",
+            "bn": "তাদের অপছন্দের জিনিসটা কী? তাবারী বলেন, নিজেদের জন্য যা তারা অপছন্দ করত, অর্থাৎ কন্যা। কন্যাদের তারা আল্লাহর ভাগে দিত, আর দাবি করত ফেরেশতারা তাঁর কন্যা। কুরতুবী, বাগাভী ও মুয়াসসারের উত্তরও একই। কথার পেছনে কোন কাজ ছিল, তাবারী তা-ও জানান। মেয়েশিশুদের তারা জীবন্ত পুঁতে ফেলত, ছেলেদের বাঁচিয়ে রাখত, আর বলত: ছেলেরা আমাদের, মেয়েরা আল্লাহর। সে কাহিনি আছে ১৬:৫৮ ও ১৬:৫৯-এর আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir makes the phrase wider. It covers the daughters, and also the partners they gave Him, who are His own servants, while each of them would scorn to have anyone share in his wealth. As-Sa'di builds the argument out. They would not accept their own slaves, creatures of the same kind as themselves, as partners in what Allah had provided them; so how do they assign Him partners from among His servants? That comparison has a verse of its own, 30:28, and the reflection there follows it step by step.",
+            "bn": "ইবন কাসীর কথাটাকে আরও ছড়িয়ে দেন। এর মধ্যে কন্যারা আছে, আবার সেই অংশীদাররাও আছে, যাদের তারা আল্লাহর সঙ্গে জুড়েছিল। অথচ তারা আল্লাহরই বান্দা, আর নিজের সম্পদে কেউ ভাগ বসাক, এটা তাদের কেউই সইতে পারত না। সা'দী যুক্তিটা খুলে বলেন। তাদের দাসেরা তাদেরই মতো সৃষ্টি, তবু আল্লাহর দেওয়া রিযকে সেই দাসদের তারা অংশীদার মানতে রাজি নয়। তাহলে আল্লাহর বান্দাদের মধ্য থেকে তাঁর অংশীদার বানায় কীভাবে? এ তুলনার নিজস্ব আয়াত আছে, ৩০:২৮, সেখানকার আলোচনা ধাপে ধাপে তা দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lie With Its Wording Given",
+          "bn": "মিথ্যাটা কী, আয়াতই বলে দেয়"
+        },
+        "p": [
+          {
+            "en": "Wa tasifu alsinatuhumu al-kadhib: and their tongues describe the lie. At-Tabari, al-Qurtubi and al-Baghawi all gloss the verb simply as say, and at-Tabari adds that they invent it. Then comes anna lahumu al-husna, that the best is theirs. The three agree that this clause unfolds the word lie. Al-Qurtubi and al-Baghawi call it a substitute for that word, and al-Qurtubi gives the reason: it makes the lie clear. So the lie is this very sentence.",
+            "bn": "ওয়া তাসিফু আলসিনাতুহুমুল কাযিব: আর তাদের জিহ্বা মিথ্যার বর্ণনা দেয়। তাবারী, কুরতুবী ও বাগাভী তিনজনই ক্রিয়াটির সোজা অর্থ করেন 'বলে'। তাবারী যোগ করেন, কথাটা তারা নিজেরাই বানায়। এরপর আসে আন্না লাহুমুল হুসনা, সেরাটা নাকি তাদেরই। তিনজনই একমত যে এ অংশটুকু 'মিথ্যা' শব্দটাকেই খুলে দেখায়। কুরতুবী ও বাগাভী একে বলেন ওই শব্দের বদলে বসা কথা, আর কুরতুবী কারণও দেন: এতে মিথ্যাটা স্পষ্ট হয়। ঠিক এই বাক্যটাই তাহলে সেই মিথ্যা।"
+          },
+          {
+            "en": "Notice what does the speaking. The verse does not say that they claim; it says that their tongues do. The commentators pass over this, so we offer it only as a reader's observation: a tongue can announce what nothing else in a life supports. The same three words, tongues, describe and lie, meet again in 16:116, where people are told not to call things lawful and unlawful by their own invention. Why a lie should be called a description is taken up in the reflection on 6:139.",
+            "bn": "কথাটা কে বলছে, খেয়াল করুন। আয়াত বলে না যে তারা দাবি করে, বলে তাদের জিহ্বা দাবি করে। তাফসীরকারেরা এ নিয়ে কিছু বলেননি, তাই এটা শুধু একজন পাঠকের নজরে পড়া কথা: জীবনের আর কোনো কিছু যার পক্ষে সাক্ষ্য দেয় না, জিহ্বা তা-ও ঘোষণা করে দিতে পারে। জিহ্বা, বর্ণনা আর মিথ্যা, এই তিনটি শব্দ আবার একসঙ্গে আসে ১৬:১১৬-এ। সেখানে মানুষকে নিষেধ করা হয়েছে মনগড়াভাবে কোনো কিছুকে হালাল বা হারাম বলতে। মিথ্যাকে কেন 'বর্ণনা' বলা হবে, সে আলোচনা আছে ৬:১৩৯-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Best Did They Claim?",
+          "bn": "কোন সেরাটা তারা দাবি করেছিল?"
+        },
+        "p": [
+          {
+            "en": "One early answer is sons. Mujahid, in at-Tabari, says this was the saying of Quraysh: we have the sons and Allah has the daughters. Qatada explains al-husna with a single word, the boys. At-Tabari takes the same view, that the best they gave themselves was the male children, and al-Baghawi opens with it too. Read this way, the verse is one complaint in two halves. What they did not want went to Allah, and what they prized they kept.",
+            "bn": "প্রথম যুগের একটা উত্তর হলো পুত্রসন্তান। তাবারীর বর্ণনায় মুজাহিদ বলেন, এ ছিল কুরাইশের কথা: আমাদের জন্য ছেলেরা, আল্লাহর জন্য মেয়েরা। কাতাদা আল-হুসনার ব্যাখ্যা দেন এক শব্দে: ছেলেরা। তাবারীর মতও তা-ই, নিজেদের জন্য যে সেরাটা তারা রেখেছিল তা হলো ছেলেসন্তান। বাগাভীও এ মত দিয়েই শুরু করেন। এভাবে পড়লে আয়াতে অভিযোগ একটাই, তার দিক দুটি। যা চায় না তা গেল আল্লাহর ভাগে, যা দামি মনে করে তা রইল নিজের কাছে।"
+          },
+          {
+            "en": "The other answer is a good outcome. Al-Qurtubi reports it from az-Zajjaj as the good recompense. Al-Baghawi cites Yaman: they meant Paradise, if Muhammad ﷺ was truthful about the resurrection. Al-Muyassar says a good end, and as-Sa'di a good state in this world and the next. Ibn Kathir also names both worlds, records the reading of Mujahid and Qatada, and calls the reading about the Day of Resurrection correct. At-Tabari, having explained the word as sons, goes on to speak of the best they gave themselves with Allah on that Day. Both readings remain on the page.",
+            "bn": "অন্য উত্তর হলো ভালো পরিণাম। কুরতুবী যাজ্জাজের সূত্রে বলেন, উত্তম প্রতিদান। বাগাভী আনেন ইয়ামানের কথা: তারা জান্নাত বুঝিয়েছিল, যদি পুনরুত্থানের ব্যাপারে মুহাম্মাদ ﷺ সত্যবাদী হন। মুয়াসসার বলেন ভালো পরিণতি, সা'দী বলেন দুনিয়া ও আখিরাতে ভালো অবস্থা। ইবন কাসীরও দুই জগতের কথাই বলেন। মুজাহিদ ও কাতাদার ব্যাখ্যা তিনি উল্লেখ করেন, তবে কিয়ামতের দিনের ব্যাখ্যাটাকে বলেন সঠিক। তাবারী শব্দটির অর্থ করেন ছেলেসন্তান, এরপর আবার বলেন সেই সেরাটার কথা, যা তারা কিয়ামতের দিন আল্লাহর কাছে নিজেদের জন্য ধরে রেখেছিল। দুটো ব্যাখ্যাই তাই রয়ে গেল।"
+          },
+          {
+            "en": "Ibn Kathir quotes 41:50, where a man returned to ease says the best awaits him with his Lord, and the owner of the garden in 18:35 and 18:36, and the man of 19:77 who was sure of wealth and children. They joined evil deeds to an empty wish for good in return, he says, and that is impossible. He adds a tale from Ibn Ishaq, given without a chain, of a stone in the Ka'ba's foundation that asked whether doers of evil should be repaid with good: yes, as grapes are picked from thorns.",
+            "bn": "ইবন কাসীর উদ্ধৃত করেন ৪১:৫০, যেখানে সুখ ফিরে পাওয়া মানুষ বলে, রবের কাছে তার জন্য সেরাটাই আছে। আনেন ১৮:৩৫ ও ১৮:৩৬-এর বাগানওয়ালাকে, আর ১৯:৭৭-এর সেই লোককে, যে সম্পদ ও সন্তান পাওয়ার ব্যাপারে নিশ্চিত ছিল। তাঁর কথায়, এরা মন্দ কাজের সঙ্গে জুড়েছিল ভালো প্রতিদানের মিছে আশা, আর তা অসম্ভব। ইবন ইসহাক থেকে সনদ ছাড়া একটা কাহিনিও তিনি আনেন। কাবার ভিত্তিতে পাওয়া এক পাথরে নাকি প্রশ্ন লেখা ছিল, মন্দ করে কি ভালো প্রতিদান মিলবে? হ্যাঁ, যেমন কাঁটাগাছ থেকে আঙুর তোলা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "La Jarama Answers Back",
+          "bn": "লা জারামা যখন জবাব"
+        },
+        "p": [
+          {
+            "en": "La jarama anna lahumu an-nar: assuredly, theirs is the Fire. At-Tabari explains la jarama as truly and necessarily, and reports Ibn Abbas (RA) saying it means yes indeed. Al-Qurtubi brings a remark from al-Khalil that fits this verse closely: it is a word of confirmation, and it is only ever used as an answer. Someone says, they did such a thing; the reply comes, la jarama, they will regret it. One grammarian in at-Tabari hears a refusal in the opening la: no, the matter is not so. The fuller history of the phrase is in the reflection on 11:22.",
+            "bn": "লা জারামা আন্না লাহুমুন নার: নিঃসন্দেহে তাদের জন্য আছে আগুন। তাবারী লা জারামার অর্থ করেন 'সত্যিই, অবধারিতভাবে'। ইবন আব্বাস (রাঃ) থেকে তিনি বর্ণনা করেন, এর অর্থ 'হ্যাঁ, অবশ্যই'। কুরতুবী খলীলের একটা কথা আনেন, যা এ আয়াতের সঙ্গে খুব মেলে: এটা নিশ্চিত করার শব্দ, আর তা আসে কেবল জবাব হিসেবেই। কেউ বলল, ওরা এমন কাজ করেছে। জবাব এল, লা জারামা, ওরা পস্তাবে। তাবারীর উল্লেখ করা এক ব্যাকরণবিদ শুরুর 'লা'-তে অস্বীকৃতি শোনেন: না, ব্যাপারটা এমন নয়। শব্দবন্ধটির পুরো ইতিহাস আছে ১১:২২-এর আলোচনায়।"
+          },
+          {
+            "en": "If it is an answer, we can hear what it answers. Their sentence was anna lahumu al-husna, that theirs is the best. The reply is anna lahumu an-nar, that theirs is the Fire. This is our observation from the wording: the opening is kept and only the last word is changed, as though their own sentence were handed back to them corrected. Ibn Kathir says as much about the purpose, that Allah is refuting them in what they wished for.",
+            "bn": "এটা যদি জবাব হয়, তাহলে কীসের জবাব, তা-ও শোনা যায়। তাদের বাক্য ছিল আন্না লাহুমুল হুসনা, সেরাটা তাদের। জবাব এল আন্না লাহুমুন নার, আগুন তাদের। শব্দগুলো দেখে আমাদের মনে হওয়া কথাটা এই: শুরুটা একই থাকল, বদলাল শুধু শেষ শব্দ, যেন তাদের বাক্যই শুধরে তাদের হাতে ফেরত দেওয়া হলো। উদ্দেশ্যের ব্যাপারে ইবন কাসীরও এমনটাই বলেন, তারা যা কামনা করেছিল আল্লাহ তা খণ্ডন করছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left Behind or Sent Ahead?",
+          "bn": "পেছনে ফেলে রাখা, না আগে পাঠানো?"
+        },
+        "p": [
+          {
+            "en": "Wa annahum mufratun: and that they are mufratun. At-Tabari explains it as left behind, abandoned in the Fire and forgotten there, and says most interpreters held something like this. Sa'id ibn Jubayr says forgotten and neglected, Mujahid forgotten, ad-Dahhak abandoned in the Fire. For proof at-Tabari turns to ordinary speech: the Arabs say ma afrattu wara'i ahadan, I left no one behind me. Ibn Kathir sets 7:51 beside it, where those who forgot the meeting of this Day are themselves forgotten; what forgetting means there is discussed in the reflection on that verse.",
+            "bn": "ওয়া আন্নাহুম মুফরাতূন: আর তারা হবে মুফরাতূন। তাবারী এর অর্থ করেন পেছনে ফেলে রাখা, আগুনে পরিত্যক্ত, সেখানে বিস্মৃত। তিনি জানান, বেশির ভাগ ব্যাখ্যাকারের কথা এ রকমই। সাঈদ ইবন জুবাইর বলেন বিস্মৃত ও অবহেলিত, মুজাহিদ বলেন বিস্মৃত, দাহহাক বলেন আগুনে পরিত্যক্ত। প্রমাণ হিসেবে তাবারী আনেন আরবদের সাধারণ কথা: মা আফরাততু ওয়ারাঈ আহাদান, আমি পেছনে কাউকে ফেলে আসিনি। ইবন কাসীর এর পাশে রাখেন ৭:৫১, যেখানে এই দিনের সাক্ষাৎ যারা ভুলে ছিল, তাদেরও ভুলে থাকা হয়। সেখানে ভুলে থাকার মানে কী, সে কথা আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Others heard the opposite movement: hurried to the Fire, sent on ahead to it. Qatada says so, al-Qurtubi adds al-Hasan, and as-Sa'di writes that they are sent forward to it and remain in it. The farit is the one who goes ahead of the travellers to the water. At-Tabari, al-Qurtubi and al-Baghawi all illustrate the word with a saying of the Prophet ﷺ. Al-Bukhari (6575) has it: Narrated `Abdullah: The Prophet (ﷺ) said, \"I am your predecessor at the Lake-Fount.\" It explains the word; it is not about the people of this verse.",
+            "bn": "অন্যরা শুনেছেন উল্টো দিকের গতি: তাদের তাড়াতাড়ি আগুনে নেওয়া হবে, আগেভাগে পাঠানো হবে। কাতাদা এ কথা বলেন, কুরতুবী সঙ্গে হাসানের নাম যোগ করেন। সা'দী লেখেন, তাদের আগুনের দিকে এগিয়ে দেওয়া হবে, আর সেখানেই তারা থাকবে। ফারিত সেই লোক, যে কাফেলার আগে পানির কাছে পৌঁছায়। শব্দটা বোঝাতে তাবারী, কুরতুবী ও বাগাভী তিনজনই নবী ﷺ-এর একটি বাণী আনেন। বুখারীতে (৬৫৭৫) তা এভাবে আছে: আবদুল্লাহ (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন, \"হাউযের কাছে আমি তোমাদের আগে পৌঁছে থাকব।\" হাদীসটি শব্দের অর্থ বোঝায়, এ আয়াতের লোকদের নিয়ে নয়।"
+          },
+          {
+            "en": "A third sense, driven far off, is reported from Sa'id ibn Jubayr. At-Tabari argues against the second: one sent ahead in that usage goes to get things ready for those behind him, and nobody is sent to the Fire for that. Ibn Kathir sees no conflict, since they are hurried to it on the Day and then forgotten in it, that is, they stay. The names cross as well. Al-Qurtubi has Ibn Abbas (RA) say driven off, al-Baghawi has him say forgotten; al-Farra' is cited by one for abandoned and by the other for sent ahead.",
+            "bn": "তৃতীয় একটা অর্থ সাঈদ ইবন জুবাইর থেকে বর্ণিত: দূরে তাড়িয়ে দেওয়া। দ্বিতীয় অর্থের বিরুদ্ধে তাবারীর যুক্তি আছে। ওই ব্যবহারে আগে যাকে পাঠানো হয়, সে যায় পেছনের লোকদের জন্য সব গুছিয়ে রাখতে, আর আগুনে কাউকে সে কাজে পাঠানো হয় না। ইবন কাসীর কোনো বিরোধ দেখেন না। কিয়ামতের দিন তাদের দ্রুত সেখানে নেওয়া হবে, তারপর সেখানে ভুলে থাকা হবে, মানে তারা থেকেই যাবে। নামগুলোও এদিক-ওদিক হয়। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন দূরে তাড়ানো, বাগাভীর বর্ণনায় বিস্মৃত। ফাররার নামে একজন আনেন পরিত্যক্ত, অন্যজন আগে পাঠানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vowel, Three Pictures",
+          "bn": "একটি হরকত, তিনটি ছবি"
+        },
+        "p": [
+          {
+            "en": "The reciters also differ on the last word, and the sense moves with the vowel. Most read mufratun, with a light ra and a fatha: something is done to them, and the meanings above belong here. Nafi' read mufritun, with a kasra: people who go to excess, who in at-Tabari's words overstep in sins and wrong themselves. Abu Ja'far read mufarritun, with a doubled ra: people who fell short in the duty they owed Allah. At-Tabari links that one to the cry of 39:56, alas for what I neglected in regard to Allah.",
+            "bn": "শেষ শব্দটি পড়া নিয়েও কারীদের মধ্যে ভিন্নতা আছে, আর হরকত বদলালে অর্থও সরে। বেশির ভাগ পড়েন মুফরাতূন, রা হালকা, তাতে ফাতহা: তাদের সঙ্গে কিছু একটা করা হচ্ছে। উপরের অর্থগুলো এই পাঠের। নাফি' পড়েছেন মুফরিতূন, কাসরা দিয়ে: যারা সীমা ছাড়ায়। তাবারীর ভাষায়, যারা গুনাহে বাড়াবাড়ি করে নিজেদের উপর জুলুম করে। আবু জা'ফর পড়েছেন মুফাররিতূন, রা-তে তাশদীদ দিয়ে: আল্লাহর যে হক তাদের উপর ছিল, তা আদায়ে যারা ত্রুটি করেছে। এই পাঠের সঙ্গে তাবারী মেলান ৩৯:৫৬-এর আক্ষেপ: হায়, আল্লাহর ব্যাপারে আমি কত অবহেলা করেছি!"
+          },
+          {
+            "en": "At-Tabari prefers the reading of Kufa and Basra, because it suits the explanations he has gathered from the early interpreters. Al-Qurtubi and al-Baghawi set the three down with their readers and choose none. Placed together they make a short account of a life, though the joining is ours and not theirs: what was overdone, what was left undone, and what then became of the one who did both. The first two can still be mended by anyone reading this today. Only the third is spoken of a Day when mending is over.",
+            "bn": "তাবারী কূফা ও বসরার পাঠকেই অগ্রাধিকার দেন, কারণ প্রথম যুগের ব্যাখ্যাকারদের যে কথাগুলো তিনি জড়ো করেছেন, এ পাঠ তার সঙ্গে মেলে। কুরতুবী ও বাগাভী কারীদের নামসহ তিনটি পাঠই লিখে দেন, কোনোটা বেছে নেন না। তিনটিকে এক করলে একটা জীবনের ছোট্ট হিসাব দাঁড়ায়, তবে এই জোড়াটা আমাদের, তাঁদের নয়: কোথায় বাড়াবাড়ি হলো, কোথায় কমতি থাকল, আর যে দুটোই করল তার শেষে কী হলো। প্রথম দুটি আজও শুধরে নেওয়া যায়, যে-ই এ লেখা পড়ুক। কেবল তৃতীয়টি এমন এক দিনের কথা, যেদিন শোধরানোর সময় শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Dislike Was Theirs",
+          "bn": "অপছন্দটা ছিল তাদেরই"
+        },
+        "p": [
+          {
+            "en": "Ma yakrahun, what they dislike: the dislike belongs to them. The verse argues from their own scale of values and does not adopt it, and 16:59 has already called their judgement evil. Ma'arif al-Qur'an, in a passage covering 16:60 to 16:65, draws the ruling: to take the birth of a girl as a disaster or a disgrace is not permissible in Islam, and a Muslim should be all the happier at it. It also relays two narrations about daughters from a later commentary, with no grading, so they are only mentioned here.",
+            "bn": "মা ইয়াকরাহূন, যা তারা অপছন্দ করে: অপছন্দটা তাদের। আয়াত তাদের নিজেদের মাপকাঠি ধরে তাদের সঙ্গে যুক্তি করে, সেই মাপকাঠি মেনে নেয় না। ১৬:৫৯ আগেই তাদের এ বিচারকে মন্দ বলে দিয়েছে। মাআরিফুল কুরআন ১৬:৬০ থেকে ১৬:৬৫ পর্যন্ত আয়াতের আলোচনায় বিধানটা জানায়: মেয়ের জন্মকে বিপদ বা লজ্জা মনে করা ইসলামে জায়েয নয়, বরং মুসলিমের এতে আরও বেশি খুশি হওয়া উচিত। পরবর্তী যুগের এক তাফসীর থেকে কন্যাদের নিয়ে দুটি বর্ণনাও সেখানে আছে, কিন্তু মান উল্লেখ নেই। তাই এখানে শুধু উল্লেখ থাকল।"
+          },
+          {
+            "en": "This too needs saying plainly. The verse describes what certain idolaters said about Allah and about themselves, and Mujahid names them as Quraysh of that time. It licenses nothing against any living person or community, and it gives no one the right to announce who today is bound for the Fire. None of the commentaries read here gives an occasion of revelation for it, or ties it to a single named man. What it leaves with a reader is a description to check against oneself: unfair in the giving, and sure of the reward.",
+            "bn": "এ কথাটাও সোজাসুজি বলা দরকার। কিছু মুশরিক আল্লাহ সম্পর্কে আর নিজেদের সম্পর্কে কী বলত, আয়াত তারই বর্ণনা দেয়। মুজাহিদ তাদের পরিচয় দেন সেই সময়ের কুরাইশ বলে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। আজ কে আগুনে যাবে, সে ঘোষণা দেওয়ার অধিকারও কাউকে দেয় না। এখানে পড়া কোনো তাফসীর এর নাযিলের উপলক্ষ জানায়নি, নির্দিষ্ট কারও নামের সঙ্গেও জোড়েনি। পাঠকের জন্য রইল একটা বর্ণনা, নিজের সঙ্গে মিলিয়ে দেখার জন্য: দেওয়ার বেলায় অন্যায্য, অথচ প্রতিদানের ব্যাপারে নিশ্চিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What I Set Aside for Him",
+          "bn": "তাঁর জন্য আমি কী তুলে রাখি"
+        },
+        "p": [
+          {
+            "en": "None of these commentaries speaks of poor gifts or tired worship here, so what follows is our own reflection and not the meaning of the verse. Still, the scale it exposes is easy to recognise. The prayer gets the minutes left after everything else. The charity box gets the note too torn to spend. A promise to a client is kept to the hour, and a promise to Allah waits for a better month. The reflection on 2:267 asks the same question about charity: would I accept this, if it were handed to me?",
+            "bn": "এ আয়াতে এই তাফসীরগুলোর কোনোটি নিম্নমানের দান বা ক্লান্ত ইবাদতের কথা বলেনি। তাই এরপরের কথাগুলো আমাদের নিজেদের ভাবনা, আয়াতের অর্থ নয়। তবু যে দাঁড়িপাল্লা আয়াত দেখিয়ে দেয়, তা চিনতে কষ্ট হয় না। সব কাজ সেরে যে কয় মিনিট বাঁচে, নামায পায় সেটুকু। যে ছেঁড়া নোট দোকানে চলে না, তা যায় দানবাক্সে। ক্রেতাকে দেওয়া কথা ঘড়ি ধরে রাখি, আল্লাহকে দেওয়া কথা পড়ে থাকে কোনো সুবিধার মাসের অপেক্ষায়। ২:২৬৭-এর আলোচনা দানের বেলায় এই প্রশ্নই তোলে: জিনিসটা কেউ আমাকে দিলে আমি কি নিতাম?"
+          },
+          {
+            "en": "The second half deserves the same honesty. Hoping for good from Allah is no fault. What Ibn Kathir finds fault with is the joining of two things: wrongdoing carried on, and a good reward assumed. So the remedy is not less hope but a truer offering beside it. Pick one thing this week and give Him the better part: the early hour, the clean note, the promise kept on its day. And if a daughter is born near you, be the first to say how good the news is.",
+            "bn": "আয়াতের দ্বিতীয় অংশের বেলায়ও একই সততা দরকার। আল্লাহর কাছে ভালো কিছুর আশা করা দোষ নয়। ইবন কাসীর দোষ ধরেন দুটি জিনিস একসঙ্গে জোড়ায়: অন্যায় চালিয়ে যাওয়া, আবার ভালো প্রতিদান ধরেই নেওয়া। তাই আশা কমানো এর চিকিৎসা নয়, দরকার আশার পাশে আরও খাঁটি কিছু রাখা। এ সপ্তাহে একটা জিনিস বেছে নিন, তার ভালো অংশটা তাঁকে দিন: ভোরের সময়টা, ঝকঝকে নোটটা, দিনমতো রাখা কথাটা। আর কাছের কারও ঘরে মেয়ে জন্মালে সবার আগে আপনিই বলুন, কী সুন্দর খবর!"
+          }
+        ]
+      }
+    ]
+  },
   "16:63": {
     "sections": [
       {

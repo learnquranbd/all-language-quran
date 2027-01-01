@@ -74183,6 +74183,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Say what is true clearly, then leave those who turn away to Allah's knowledge; and when truth comes to you, do not turn from it, for that turning spoils more than yourself.",
     "lessonBn": "সত্য কথাটা স্পষ্ট করে বলুন, তারপর যে মুখ ফিরিয়ে নেয় তাকে আল্লাহর জ্ঞানের হাতে ছেড়ে দিন। আর সত্য আপনার কাছে এলে মুখ ফেরাবেন না, কারণ তাতে শুধু আপনারই ক্ষতি হয় না।"
+  },
+  "16:62": {
+    "reflectionEn": "They handed Allah what they would have been ashamed to keep: daughters they did not want, partners they would never have accepted in their own property. Then, with the same tongues, they announced that the best was waiting for them. The verse sets the two side by side. Nothing is wrong with a daughter; the wrong lies in a scale with one side for me and another for my Lord. I may never say such words, yet I can live by that scale. He gets the tired minutes, the spare coins, the promise I plan to keep later, and still I assume all is well between us. Hope in Allah is a gift. But hope that never looks at what it offers can turn into a story I tell myself.",
+    "reflectionBn": "নিজের কাছে রাখতে যা তাদের লজ্জা লাগত, সেটাই তারা আল্লাহর ভাগে দিয়ে দিল: যে কন্যা তারা চাইত না, যে অংশীদার নিজের সম্পদে তারা কোনোদিন মেনে নিত না। তারপর সেই একই জিহ্বায় ঘোষণা করল, সেরাটা নাকি তাদের জন্যই রাখা আছে। আয়াত দুটো কথা পাশাপাশি বসিয়ে দেয়। কন্যার মধ্যে কোনো দোষ নেই। দোষ সেই দাঁড়িপাল্লায়, যার এক দিক আমার জন্য, আরেক দিক আমার রবের জন্য। এমন কথা হয়তো কখনো মুখে আনি না, কিন্তু ওই পাল্লায় মেপে জীবন চালাতে পারি। তাঁর ভাগে পড়ে ক্লান্ত কয়েকটা মিনিট, খুচরো কয়েকটা টাকা, পরে রাখব বলে ফেলে রাখা ওয়াদা। তবু ধরে নিই, তাঁর সঙ্গে আমার সব ঠিক আছে। আল্লাহর কাছে আশা রাখা এক নিয়ামত। কিন্তু যে আশা একবারও দেখে না সে কী দিচ্ছে, তা নিজেকে শোনানো গল্প হয়ে যেতে পারে।",
+    "pointsEn": [
+      "What do I give Allah that I would be embarrassed to give a guest, an employer or a friend?",
+      "Where do I tell myself that all will be well with Allah, without having looked at what I am actually doing?",
+      "Have I ever spoken of a daughter, mine or someone else's, as the lesser share? What would I say instead?",
+      "Is there something I call unfair when it is done to me, yet find easy to excuse when I do it?",
+      "Which one act of worship this week could get my best hour instead of my last one?"
+    ],
+    "pointsBn": [
+      "আল্লাহকে আমি এমন কী দিই, যা কোনো মেহমান, অফিসের কর্তা বা বন্ধুকে দিতে আমার লজ্জা লাগত?",
+      "নিজের কাজের দিকে একবারও না তাকিয়ে কোন জায়গায় আমি নিজেকে বলে চলেছি, আল্লাহর কাছে আমার সব ঠিক হয়ে যাবে?",
+      "নিজের হোক বা অন্যের, কোনো কন্যাকে কি আমি কখনো কম পাওয়া ভাগ বলে কথা বলেছি? তার বদলে কী বলতে পারতাম?",
+      "এমন কিছু কি আছে, যা আমার সঙ্গে হলে অন্যায় বলি, অথচ নিজে করলে সহজেই মাফ করে দিই?",
+      "এ সপ্তাহে কোন একটা ইবাদতকে আমার দিনের শেষ সময়ের বদলে সেরা সময়টা দিতে পারি?"
+    ],
+    "lessonEn": "Do not offer Allah what you would refuse for yourself. Give Him your best, honour every daughter as His gift, and let your hope in Him rest on honest effort.",
+    "lessonBn": "নিজের জন্য যা নিতে চাইবেন না, আল্লাহর জন্য তা রাখবেন না। তাঁকে দিন আপনার সেরাটা, প্রতিটি কন্যাকে তাঁর দান বলে সম্মান করুন, আর তাঁর প্রতি আশার সঙ্গে রাখুন সৎ চেষ্টা।"
   }
 };
 
