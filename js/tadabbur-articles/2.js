@@ -12275,6 +12275,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:112": {
+    "sections": [
+      {
+        "h": {
+          "en": "Bala, Said a Second Time",
+          "bn": "আবার সেই 'বালা'"
+        },
+        "p": [
+          {
+            "en": "Bala man aslama wajhahu lillahi wa huwa muhsin: yes, whoever submits his face to Allah while being a doer of good. The claim it answers stands in 2:111, that none will enter Paradise except a Jew or a Christian, and the reflection there follows that exchange. At-Tabari explains the reply: it is not as those claimants said. Whoever submits his face to Allah while doing good is the person who enters Paradise and is given its delights.",
+            "bn": "বালা মান আসলামা ওয়াজহাহূ লিল্লাহি ওয়া হুয়া মুহসিন: হ্যাঁ, যে সৎকর্মশীল হয়ে নিজের চেহারা আল্লাহর কাছে সঁপে দেয়। যে দাবির জবাব এটি, তা আছে ২:১১১-তে: ইহুদি বা খ্রিস্টান ছাড়া কেউ জান্নাতে ঢুকবে না। সেই কথোপকথন ওই আয়াতের আলোচনাতেই আছে। জবাবটা তাবারী এভাবে বুঝিয়ে দেন: দাবিদাররা যা বলেছে, ব্যাপার তা নয়। সৎকর্ম করতে করতে যে আল্লাহর কাছে চেহারা সঁপে দেয়, জান্নাতে ঢুকবে সে-ই, সেখানকার নিয়ামতও পাবে সে-ই।"
+          },
+          {
+            "en": "Al-Qurtubi gives the word two explanations. It may be a plain rebuttal: it is not as you say. Or, it is said, it rests on a question nobody voiced: does no one enter Paradise, then? Yes, whoever submits his face to Allah. Heard the first way, bala turns a claim back. Heard the second way, it lets people in. Al-Baghawi takes the first, adding that the ruling belongs to Islam.",
+            "bn": "কুরতুবী শব্দটার দুটি ব্যাখ্যা দেন। এটি সোজাসুজি খণ্ডন হতে পারে: তোমরা যা বলছ, তা নয়। আবার বলা হয়, এর পেছনে এমন এক প্রশ্ন আছে যা কেউ মুখে আনেনি: তাহলে কি কেউই জান্নাতে ঢুকবে না? ঢুকবে, যে আল্লাহর কাছে চেহারা সঁপে দেয়। প্রথমভাবে শুনলে 'বালা' একটা দাবিকে ফিরিয়ে দেয়। দ্বিতীয়ভাবে শুনলে সে মানুষকে ভেতরে ডাকে। বাগাভী প্রথমটিই নেন, সঙ্গে বলেন, ফয়সালা ইসলামের।"
+          },
+          {
+            "en": "This surah has used the word this way before. In 2:80 some said the Fire would touch them only for numbered days, and 2:81 began: bala, whoever earns evil and is surrounded by his sin. At-Tabari's explanation of bala is in the reflection on that verse. Set side by side, which is our own comparison, the two replies are built alike. One corrects a claim about the Fire, the other a claim about Paradise. Each goes on with man, whoever, and then with what a person does.",
+            "bn": "এ সূরায় শব্দটা আগেও এভাবে এসেছে। ২:৮০-তে একদল বলেছিল, আগুন তাদের ছোঁবে মাত্র গোনা কয়েকটা দিন। ২:৮১ শুরু হলো এভাবে: বালা, যে মন্দ কামাই করে আর যার গুনাহ তাকে ঘিরে ফেলে। তাবারীর করা 'বালা'র ব্যাখ্যা আছে সেই আয়াতের আলোচনায়। দুটি জবাব পাশাপাশি রাখলে গড়নটা একই দেখায়; তুলনাটা আমাদের নিজেদের। একটি শুধরে দেয় আগুন নিয়ে দাবি, অন্যটি জান্নাত নিয়ে। দুটোতেই এরপর আসে 'মান', যে কেউ, তারপর আসে মানুষটা কী করে সেই কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Name Muslim Comes From",
+          "bn": "মুসলিম নামটা যেখান থেকে এলো"
+        },
+        "p": [
+          {
+            "en": "What does it mean to submit a face? At-Tabari answers: to humble oneself in obeying Allah and to yield to His command. The root of islam, he says, is istislam, giving oneself up, and that is bowing to what He orders. Then he explains a name. A Muslim is called a Muslim because his limbs submit in obedience to his Lord. On this account the word describes what hands, feet and tongue are doing before it tells anyone which community a person belongs to.",
+            "bn": "চেহারা সঁপে দেওয়া মানে কী? তাবারীর জবাব: আল্লাহর আনুগত্যে নিজেকে নিচু করা, তাঁর হুকুম মেনে নেওয়া। তিনি বলেন, ইসলাম শব্দের মূলে আছে ইসতিসলাম, নিজেকে সমর্পণ করা, অর্থাৎ তাঁর আদেশের সামনে নত হওয়া। এরপর তিনি একটা নামের ব্যাখ্যা দেন। মুসলিমকে মুসলিম বলা হয়, কারণ তার অঙ্গপ্রত্যঙ্গ রবের আনুগত্যে নত থাকে। এ হিসাবে শব্দটা আগে বলে হাত, পা আর জিহ্বা কী করছে। কে কোন সমাজের লোক, সে কথা আসে পরে।"
+          },
+          {
+            "en": "He brings a line of poetry by Zayd ibn 'Amr ibn Nufayl, who said that he had submitted his face to the One to whom the rain clouds submit; the line is given in the reflection on 7:57. At-Tabari explains it: I have given myself up to obey the One whom the clouds have given themselves up to obey, and to whom they are led. A loaded cloud does not bargain over where it will be sent, and wherever it arrives it gives what it was carrying.",
+            "bn": "তিনি যায়েদ ইবন আমর ইবন নুফাইলের একটি কবিতার চরণ আনেন। যায়েদ বলেছিলেন, তিনি চেহারা সঁপেছেন তাঁরই কাছে, বৃষ্টির মেঘ যাঁর কাছে নিজেকে সঁপে দেয়। চরণটি আছে ৭:৫৭-এর আলোচনায়। তাবারী এর মানে করেন: মেঘ যাঁর আনুগত্যে নিজেকে ছেড়ে দিয়েছে, যাঁর টানে সে চলে, আমিও তাঁরই আনুগত্যে নিজেকে ছেড়ে দিলাম। পানিতে ভারী মেঘ কোথায় যাবে তা নিয়ে দরাদরি করে না। যেখানে পৌঁছায়, বয়ে আনা পানিটুকু সেখানেই ঢেলে দেয়।"
+          },
+          {
+            "en": "Other early voices put sincerity first. At-Tabari relays from ar-Rabi' that the phrase means he was sincere to Allah, and Ibn Kathir has the same from Abu l-'Aliyah. Sa'id ibn Jubayr, in Ibn Kathir, takes the verb as made sincere and the face as his religion. Al-Baghawi lists three: he made his religion sincere, or his worship, or he bowed and humbled himself. Al-Qurtubi has yielding, and then, as another view, making his work sincere. At-Tabari, who began with yielding, ends with sincerity too.",
+            "bn": "প্রথম যুগের অন্যরা আগে রাখেন ইখলাসকে। তাবারী রাবী থেকে আনেন, কথাটার মানে সে আল্লাহর জন্য খাঁটি হয়েছে। ইবন কাসীর আবুল আলিয়া থেকেও তা-ই আনেন। তাঁর বর্ণনায় সাঈদ ইবন জুবাইরের কাছে ক্রিয়াটির মানে খাঁটি করা, আর চেহারা মানে তার দ্বীন। বাগাভী তিনটি মত দেন: সে দ্বীন খাঁটি করেছে, অথবা ইবাদত খাঁটি করেছে, অথবা নত ও বিনয়ী হয়েছে। কুরতুবী বলেন সমর্পণের কথা, তারপর আরেক মত হিসেবে আমল খাঁটি করার কথা। তাবারী শুরু করেছিলেন সমর্পণ দিয়ে, শেষে তিনিও আসেন ইখলাসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Part Speaks for All",
+          "bn": "এক অঙ্গে গোটা মানুষ"
+        },
+        "p": [
+          {
+            "en": "Why the face? At-Tabari's first reason, that it is the noblest part of a person and the rest bows more readily once it has bowed, is also told under 3:20. Here he adds a reason from the way Arabs talk. They speak of a thing's face and mean the thing itself. He cites the poet al-A'sha: I refer the judgement to its face; my ruling is not by unjust desire (our translation). To its face, at-Tabari explains, means as it really is, sound and correct.",
+            "bn": "চেহারার কথাই কেন? তাবারীর প্রথম কারণ, এটি মানুষের সবচেয়ে সম্মানিত অঙ্গ, এটি নত হলে বাকিগুলোর নত হওয়া আরও সহজ। ৩:২০-এর আলোচনাতেও কথাটা আছে। এখানে তিনি আরেকটা কারণ যোগ করেন আরবদের কথা বলার ধরন থেকে। তারা কোনো জিনিসের চেহারার কথা বলে, আর বোঝায় খোদ জিনিসটাকেই। তিনি কবি আশার চরণ আনেন: আমি ফয়সালাকে ফিরিয়ে দিই তার চেহারার দিকে, আমার বিচার অন্যায় খেয়ালে চলে না (আমাদের অনুবাদ)। তাবারী বোঝান, 'তার চেহারার দিকে' মানে আসলে যা ঠিক ও শুদ্ধ, সেভাবে।"
+          },
+          {
+            "en": "A second poet, Dhu r-Rumma, speaks of the face of a hard matter clearing, and means that the matter itself became clear. At-Tabari gives the reason for the idiom: the beauty or ugliness of anything is in its face, so describing the face makes the thing itself plain. That, he says, is how our verse speaks. It means whoever submits his body to Allah, so that the whole of it bows in obedience. Naming the face was enough, because the sentence shows what was meant by it.",
+            "bn": "আরেক কবি যুর রুম্মা বলেন এক কঠিন বিষয়ের চেহারা খুলে যাওয়ার কথা, আর বোঝান বিষয়টা নিজেই পরিষ্কার হয়ে গেছে। এমন বাগধারার কারণও তাবারী বলে দেন: যেকোনো জিনিসের সৌন্দর্য বা কদর্যতা থাকে তার চেহারায়, তাই চেহারার বর্ণনা দিলে জিনিসটাই স্পষ্ট হয়ে যায়। তাঁর মতে আমাদের আয়াতও এভাবেই কথা বলছে। মানে হলো, যে নিজের শরীর আল্লাহর কাছে সঁপে দেয়, ফলে তার গোটা দেহ আনুগত্যে নত হয়। শুধু চেহারার নাম নেওয়াই যথেষ্ট ছিল, কারণ কথার ধরনেই উদ্দেশ্যটা বোঝা যায়।"
+          },
+          {
+            "en": "Al-Qurtubi gathers his reasons quickly: the face is the noblest thing seen of a person, it is the place of the senses, and honour and lowliness both show in it. He also allows that face here may mean aim, the thing a person is heading for. Al-Baghawi thinks of prayer. When someone gives his face freely in prostration, he will not be miserly with the rest of his limbs. The words the Prophet ﷺ said in prostration about his own face are in the reflection on 3:6.",
+            "bn": "কুরতুবী কারণগুলো অল্প কথায় গুছিয়ে দেন: মানুষের যা কিছু চোখে পড়ে, তার মধ্যে চেহারাই সবচেয়ে সম্মানিত; ইন্দ্রিয়গুলোর জায়গা এখানে; সম্মান আর হীনতা দুটোই এখানে ফোটে। এখানে চেহারা মানে লক্ষ্যও হতে পারে, মানুষ যেদিকে চলেছে, সে অবকাশও তিনি রাখেন। বাগাভীর মনে আসে নামাযের কথা। সেজদায় যে নিজের চেহারাটাই উদার হাতে দিয়ে দেয়, বাকি অঙ্গগুলোর বেলায় সে আর কৃপণতা করবে না। সেজদায় নবী ﷺ নিজের চেহারা নিয়ে যে কথা বলতেন, তা আছে ৩:৬-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes Him a Muhsin",
+          "bn": "মুহসিন বলা হবে কাকে"
+        },
+        "p": [
+          {
+            "en": "Wa huwa muhsin: while he is a doer of good. Al-Qurtubi notes that the clause describes a state, and at-Tabari explains it the same way: in the state of his doing good. So this is not a second errand to run once the first is finished. At-Tabari's paraphrase ties them together: whoever makes his obedience and worship purely for Allah, doing good in that very act.",
+            "bn": "ওয়া হুয়া মুহসিন: এমন অবস্থায় যে সে সৎকর্মশীল। কুরতুবী জানান, বাক্যাংশটা একটা অবস্থার বর্ণনা। তাবারীও তা-ই বলেন: সৎকর্ম করার অবস্থায়। কাজেই এটা এমন কোনো দ্বিতীয় কাজ নয়, যা প্রথমটা সেরে তারপর ধরতে হবে। তাবারীর ব্যাখ্যায় দুটো বাঁধা একসঙ্গে: যে নিজের আনুগত্য ও ইবাদত শুধু আল্লাহর জন্য খাঁটি করে, আর ঠিক সেই কাজটাই করে সুন্দরভাবে।"
+          },
+          {
+            "en": "What earns him the word? Sa'id ibn Jubayr, in Ibn Kathir, says: following the Messenger ﷺ. Al-Baghawi says good in his deeds, then adds two views introduced with it is said: a believer, and one who is sincere. Ma'arif al-Qur'an has one who performs good deeds according to the Shari'ah. These are different answers. One looks at whose example is followed, one at the work, one at faith and one at intention. The commentators read here set them down without arguing that any one of them rules out the rest.",
+            "bn": "কী থাকলে মানুষটা এ নাম পায়? ইবন কাসীরের বর্ণনায় সাঈদ ইবন জুবাইর বলেন: রাসূল ﷺ-এর অনুসরণ। বাগাভী বলেন, নিজের আমলে যে ভালো। তারপর 'বলা হয়' দিয়ে আরও দুটি মত আনেন: মুমিন, আর মুখলিস। মাআরিফুল কুরআনে আছে, যে শরীয়ত অনুযায়ী নেক আমল করে। জবাবগুলো এক নয়। একটি দেখে কার আদর্শ মানা হচ্ছে, একটি দেখে কাজ, একটি ঈমান, একটি নিয়ত। এখানে যে তাফসীরগুলো পড়া হয়েছে, সেগুলো মতগুলো শুধু তুলে ধরে। একটি মানলে অন্যগুলো বাদ, এমন দাবি কেউ করেননি।"
+          },
+          {
+            "en": "From Ibn Jubayr's gloss Ibn Kathir draws his two conditions for an accepted deed, that it be for Allah alone and that it be correct; the reflections on 2:111 and 4:125 set them out. Here he supports the second with a hadith of 'A'isha (RA) in Sahih Muslim (1718), on an act done without the Prophet's ﷺ sanction being turned back; its wording is under 3:31. For the first he recites 4:142 and 107:4 to 107:7, on prayer performed to be seen. Then he quotes 18:110, where one sentence asks for both: righteous work, and no partner in worship.",
+            "bn": "ইবন জুবাইরের ব্যাখ্যা থেকে ইবন কাসীর আমল কবুলের দুই শর্ত বের করেন: কাজটা শুধু আল্লাহর জন্য হবে, আর সঠিক হবে। ২:১১১ ও ৪:১২৫-এর আলোচনায় শর্ত দুটি খুলে বলা আছে। এখানে দ্বিতীয়টির পক্ষে তিনি আনেন সহীহ মুসলিমে (১৭১৮) আয়েশা (রাঃ)-এর একটি হাদীস। বিষয়: নবী ﷺ-এর অনুমোদন ছাড়া করা কাজ ফিরিয়ে দেওয়া হয়। শব্দগুলো আছে ৩:৩১-এ। প্রথমটির জন্য তিনি পড়েন ৪:১৪২ এবং ১০৭:৪ থেকে ১০৭:৭, লোক দেখানো নামাযের কথা। তারপর আনেন ১৮:১১০। সেখানে এক বাক্যেই দুটো চাওয়া হয়েছে: নেক আমল, আর ইবাদতে কাউকে শরীক না করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reward in Safe Keeping",
+          "bn": "প্রতিদান যাঁর কাছে জমা"
+        },
+        "p": [
+          {
+            "en": "Fa-lahu ajruhu 'inda rabbih: then his reward is for him with his Lord. At-Tabari explains it as the recompense for his submission and his obedience, with Allah, when he returns to Him. Al-Muyassar says it is the reward of his work in the Hereafter, and that this is entering Paradise. The claim in 2:111 was about a place and who would be let in. The reply does not use the place's name; the commentators supply it. What it names is a reward, and the One who is holding it.",
+            "bn": "ফালাহূ আজরুহূ ইনদা রাব্বিহ: তার প্রতিদান আছে তার রবের কাছে। তাবারীর ব্যাখ্যায় এ হলো তার সমর্পণ আর আনুগত্যের বদলা, যা সে আল্লাহর কাছে পাবে তাঁর কাছে ফিরে যাওয়ার দিন। মুয়াসসার বলে, এ তার আমলের আখিরাতের সওয়াব, আর তা হলো জান্নাতে প্রবেশ। ২:১১১-এর দাবিটা ছিল একটা জায়গা নিয়ে, সেখানে কাকে ঢুকতে দেওয়া হবে তা নিয়ে। জবাবে জায়গাটার নাম আসেনি, নামটা যোগ করেছেন তাফসীরকারেরা। আয়াত বলেছে প্রতিদানের কথা, আর তা কার কাছে রাখা আছে সেই কথা।"
+          },
+          {
+            "en": "Then the number changes. His face, his reward, his Lord are singular; upon them and they grieve are plural. At-Tabari answers the question this raises: man, whoever, is one word in form and many in meaning, so the first pronouns follow the form and the last ones the meaning. Al-Qurtubi says the same, and 2:62 makes the same turn. We may notice what it does here. The claim began with a group and had no room for the single person. The reply begins with one person, and ends with that person in company.",
+            "bn": "এরপর বচন বদলে যায়। তার চেহারা, তার প্রতিদান, তার রব, এগুলো একবচন। কিন্তু 'তাদের ভয় নেই' আর 'তারা দুঃখ করবে না' বহুবচন। এতে যে প্রশ্ন জাগে, তার জবাব তাবারী দেন: 'মান' শব্দটা রূপে এক, অর্থে অনেক। প্রথম সর্বনামগুলো চলেছে রূপ ধরে, শেষেরগুলো অর্থ ধরে। কুরতুবীও একই কথা বলেন, আর ২:৬২-তেও একই মোড় আছে। এখানে এর ফলটা আমরা খেয়াল করতে পারি। দাবিটা শুরু হয়েছিল দল দিয়ে, সেখানে একা মানুষের জায়গা ছিল না। জবাব শুরু হয় একজনকে দিয়ে, আর শেষে দেখা যায় সে একা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing to Dread, Nothing to Mourn",
+          "bn": "সামনেও নিরাপদ, পেছনেও নির্ভার"
+        },
+        "p": [
+          {
+            "en": "Wa la khawfun 'alayhim wa la hum yahzanun: no fear upon them, nor will they grieve. At-Tabari places the fear in the Hereafter: fear of Allah's punishment, of the torment of His Fire, and of what they bring with them of their deeds. The grief he reads in two directions. They will not grieve over what they left behind in this world, nor over being kept from the bliss they have come to. Ibn Kathir says it in fewer words: no fear about what lies ahead, no grief about what has passed.",
+            "bn": "ওয়ালা খাওফুন আলাইহিম ওয়ালা হুম ইয়াহযানূন: তাদের ওপর কোনো ভয় নেই, তারা দুঃখও করবে না। তাবারীর মতে ভয়টা আখিরাতের: আল্লাহর শাস্তির ভয়, জাহান্নামের আযাবের ভয়, আর যে আমল নিয়ে তারা হাজির হবে তার ভয়। দুঃখকে তিনি পড়েন দুই দিকে। দুনিয়ায় যা ফেলে এসেছে তার জন্য তারা দুঃখ করবে না, আর যে নিয়ামতে পৌঁছেছে তা থেকে বঞ্চিত হওয়ার দুঃখও তাদের থাকবে না। ইবন কাসীর বলেন আরও অল্প কথায়: সামনে যা আসছে তাতে ভয় নেই, যা পেরিয়ে গেছে তাতে দুঃখ নেই।"
+          },
+          {
+            "en": "Sa'id ibn Jubayr, in Ibn Kathir, divides the pair another way: no fear in the Hereafter, and no grief at death. Al-Muyassar keeps the grief to the shares of this world that passed them by. The same promise is followed further under 2:62 and 5:69. In this verse it is made to someone who has given himself up, and giving up always leaves something behind. He is told that he will not stand there missing it.",
+            "bn": "ইবন কাসীরের বর্ণনায় সাঈদ ইবন জুবাইর জোড়াটাকে ভাগ করেন অন্যভাবে: আখিরাতে ভয় নেই, আর মৃত্যুর সময় দুঃখ নেই। মুয়াসসার দুঃখ বলতে বোঝে দুনিয়ার সেসব ভাগ, যা তাদের হাতছাড়া হয়েছে। এ ওয়াদার আরও আলোচনা আছে ২:৬২ ও ৫:৬৯-এ। এ আয়াতে ওয়াদাটা পাচ্ছে এমন একজন, যে নিজেকে সঁপে দিয়েছে। আর সঁপে দিতে গেলে কিছু না কিছু ছেড়ে আসতেই হয়। তাকে জানিয়ে দেওয়া হলো, সেদিন দাঁড়িয়ে সেটার জন্য তার মন পুড়বে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Face Yields in the End",
+          "bn": "একদিন সব চেহারাই নত হবে"
+        },
+        "p": [
+          {
+            "en": "Two other verses bring the face back, and the link to them is made here, not by the commentaries on 2:112. In 20:111, on the Day of Resurrection, all faces are humbled before the Ever-Living, the Sustainer. At-Tabari, explaining that verse, says the faces of creation surrender, and the verb he uses is istaslamat, from the same root as aslama. The person in our verse is not waiting for that Day. He gives now, by choice, what will then be given by all.",
+            "bn": "আরও দুটি আয়াতে চেহারার কথা ফিরে আসে। এ যোগসূত্র আমাদের টানা, ২:১১২-এর তাফসীরগুলোর নয়। ২০:১১১-তে কিয়ামতের দিন সব চেহারা নত হবে চিরঞ্জীব, সবকিছুর ধারকের সামনে। সে আয়াতের ব্যাখ্যায় তাবারী বলেন, সৃষ্টির চেহারাগুলো আত্মসমর্পণ করবে। তাঁর ব্যবহার করা ক্রিয়া ইসতাসলামাত, আসলামা-র একই মূল থেকে। আমাদের আয়াতের মানুষটা সেদিনের অপেক্ষায় বসে নেই। সেদিন সবাই যা দেবে, সে তা আজই দিচ্ছে, নিজের ইচ্ছায়।"
+          },
+          {
+            "en": "The second is 10:26, about those who did good, ahsanu, the verb that lies behind muhsin. No darkness will cover their faces, nor humiliation, and they are the companions of Paradise. As-Sa'di remarks there that when something hateful befalls a person it shows in his face. Read together, a face lowered willingly before Allah, in a life of good work, is a face that will not be lowered in disgrace.",
+            "bn": "দ্বিতীয়টি ১০:২৬, যারা সৎকর্ম করেছে তাদের কথা। সেখানে শব্দটা আহসানূ, মুহসিন এসেছে এই ক্রিয়া থেকেই। কোনো মলিনতা বা হীনতা তাদের চেহারা ঢাকবে না, আর তারাই জান্নাতের অধিবাসী। সা'দী সেখানে বলেন, মানুষের ওপর অপ্রিয় কিছু এলে তার ছাপ পড়ে চেহারায়। দুটো একসঙ্গে পড়লে কথাটা দাঁড়ায় এমন: সৎকর্মের জীবনে যে চেহারা খুশিমনে আল্লাহর সামনে নিচু হয়, সে চেহারাকে অপমানে নিচু হতে হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Boast in Return",
+          "bn": "পাল্টা বড়াই নয়"
+        },
+        "p": [
+          {
+            "en": "It would be easy to turn the verse round and say: not you, then, but us. Its wording leaves no room for that, because it names no people at all. It answers a claim made in the time of the Prophet ﷺ, and it licenses nothing against any living person or community: no gloating, no insult, no harm, no list of who will be shut out. The next verse, 2:113, leaves the judging to Allah on the Day of Resurrection. Ma'arif al-Qur'an turns the warning on Muslims too, as the reflection on 2:111 tells.",
+            "bn": "আয়াতটাকে ঘুরিয়ে দিয়ে বলা সহজ: তোমরা নও, তাহলে আমরা। কিন্তু এর ভাষায় সে সুযোগ নেই, কারণ এখানে কোনো জাতির নামই নেই। আয়াতটি নবী ﷺ-এর সময়ের একটা দাবির জবাব দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই: উল্লাস নয়, অপমান নয়, ক্ষতি নয়, কারা বাদ পড়বে তার তালিকা বানানোও নয়। পরের আয়াত ২:১১৩ বিচারের ভার রাখে আল্লাহর হাতে, কিয়ামতের দিনের জন্য। মাআরিফুল কুরআন এ সতর্কবাণী মুসলমানদের দিকেও ফেরায়, তা বলা আছে ২:১১১-এর আলোচনায়।"
+          },
+          {
+            "en": "The measure itself stays exact. Al-Muyassar describes the one who enters as sincere to Allah alone and as following the Messenger Muhammad ﷺ in what he says and does. That can be tried on a single act. Take one thing done today: a prayer fitted between two calls, money sent to a relative, an hour spent teaching a child. Ask who it was for. Then ask whether it was done the way he taught, without hurry, without reminding anyone of the favour, without harshness.",
+            "bn": "তাই বলে মাপকাঠিটা ঝাপসা নয়। মুয়াসসারের বর্ণনায় জান্নাতে ঢুকবে সে, যে একমাত্র আল্লাহর জন্য খাঁটি, আর কথায় ও কাজে রাসূল মুহাম্মাদ ﷺ-এর অনুসারী। একটামাত্র কাজ দিয়েও এটা পরখ করা যায়। আজকের একটা কাজ ধরুন: দুই ফোনকলের ফাঁকে পড়া নামায, আত্মীয়কে পাঠানো টাকা, সন্তানকে পড়ানো এক ঘণ্টা। জিজ্ঞেস করুন, এটা কার জন্য ছিল? তারপর জিজ্ঞেস করুন, তিনি যেভাবে শিখিয়েছেন সেভাবে হয়েছে তো? তাড়াহুড়া ছাড়া, খোঁটা না দিয়ে, রূঢ় না হয়ে?"
+          },
+          {
+            "en": "And there is a place to begin. In the next prostration, stay a moment longer with your face on the ground and remember what al-Baghawi said about the other limbs. Which of them am I still holding back? It may be a tongue that cuts, an eye that wanders, a hand that closes when someone asks. Offer that one too, and then get up and use it well before the day ends. The bedtime words that begin with submitting oneself to Allah are under 3:20 and 11:43; they make a good close to such a day.",
+            "bn": "শুরু করার জায়গাও হাতের কাছে আছে। পরের সেজদায় মাটিতে চেহারা রেখে একটু বেশি সময় থাকুন, আর বাকি অঙ্গগুলো নিয়ে বাগাভীর কথাটা মনে করুন। কোনটাকে আমি এখনো আটকে রেখেছি? হতে পারে ধারালো জিহ্বা, এদিক-ওদিক ঘুরে বেড়ানো চোখ, কিংবা কেউ চাইলে মুঠো হয়ে যাওয়া হাত। সেটাও সঁপে দিন। তারপর উঠে দিন ফুরানোর আগেই সেটা দিয়ে একটা ভালো কাজ করুন। ঘুমের আগের যে দু'আ শুরু হয় নিজেকে আল্লাহর কাছে সঁপে দেওয়ার কথায়, তা আছে ৩:২০ ও ১১:৪৩-এ। এমন দিনের শেষটা তা দিয়েই সুন্দর হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "2:113-114": {
     "sections": [
       {

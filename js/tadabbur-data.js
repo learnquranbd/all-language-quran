@@ -77181,6 +77181,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah to bind your heart before you need to be brave, and let every 'never' you say to falsehood stand on knowing who your Lord is.",
     "lessonBn": "সাহসের দরকার পড়ার আগেই আল্লাহর কাছে চান, তিনি যেন আপনার অন্তর বেঁধে দেন। আর বাতিলকে যতবার 'কখনো না' বলবেন, তা যেন দাঁড়ায় আপনার রব কে, সেই চেনার উপর।"
+  },
+  "2:112": {
+    "reflectionEn": "Of everything a person could hand over to Allah, this verse names the face. It is the part others know us by, the part we wash, guard and lift up, where pride shows first and shame shows too. To submit it is to keep nothing back. Then a second thing is asked in the same breath: that it be done while doing good, so that a bowed head and careless hands do not count as the whole of it. No family is named here, no nation, no label, only whoever. And the promise is quiet and complete: a reward kept with his Lord, nothing to fear ahead, nothing to mourn behind. I put my face on the ground every day. What does the rest of me do when it rises?",
+    "reflectionBn": "আল্লাহর হাতে সঁপে দেওয়ার মতো কত কিছুই তো মানুষের আছে। এ আয়াত নাম নিল চেহারার। লোকে আমাদের চেনে চেহারা দিয়ে। এটাকেই আমরা ধুই, আগলে রাখি, উঁচু করে চলি। অহংকার আগে এখানেই ফোটে, লজ্জাও এখানেই। চেহারা সঁপে দেওয়া মানে নিজের জন্য আর কিছু আটকে না রাখা। একই নিঃশ্বাসে আরেকটি কথাও আছে: কাজটা হবে সৎকর্ম করতে করতে। মাথা নত, অথচ হাত বেপরোয়া, এতে পুরোটা হয় না। এখানে কোনো বংশের নাম নেই, জাতির নাম নেই, পরিচয়ের তকমাও নেই। আছে শুধু 'যে কেউ'। আর ওয়াদাটা শান্ত, কিন্তু পূর্ণ: রবের কাছে প্রতিদান রাখা আছে, সামনে ভয় নেই, পেছনের জন্য দুঃখও নেই। আমি তো রোজ মাটিতে চেহারা রাখি। সেই চেহারা যখন ওঠে, আমার বাকিটুকু তখন কী করে?",
+    "pointsEn": [
+      "When my forehead leaves the ground, which part of me goes back to doing as it likes: my tongue, my eyes, my spending?",
+      "Which good deed of mine this week would I still have done if nobody had ever come to know of it?",
+      "Is there something I do for Allah in my own way, without ever having checked how He asked for it to be done?",
+      "What am I afraid of losing if I hand this one matter over to Allah completely?",
+      "Do I ever speak about who will be kept out of Paradise, when this verse asks me to look at my own face and my own work?"
+    ],
+    "pointsBn": [
+      "কপাল মাটি থেকে ওঠার পর আমার কোন অংশটা আবার নিজের খেয়ালে চলতে শুরু করে: জিহ্বা, চোখ, না খরচের হাত?",
+      "এ সপ্তাহের কোন ভালো কাজটা আমি তখনো করতাম, যদি কেউ কোনোদিন তা জানতে না পারত?",
+      "এমন কিছু কি আছে, যা আল্লাহর জন্যই করি, কিন্তু নিজের মতো করে? তিনি কীভাবে চেয়েছেন, তা কখনো মিলিয়ে দেখিনি?",
+      "এই একটা বিষয় পুরোপুরি আল্লাহর হাতে ছেড়ে দিলে কী হারানোর ভয় পাই আমি?",
+      "আয়াত আমাকে দেখতে বলছে নিজের চেহারা আর নিজের কাজ। আমি কি তবু বলে বেড়াই, জান্নাত থেকে কারা বাদ পড়বে?"
+    ],
+    "lessonEn": "Give Allah your whole self and do good while you give it; the reward is kept with Him, and no name or group can stand in for either part.",
+    "lessonBn": "নিজের সবটুকু আল্লাহকে সঁপে দিন, আর সৎকর্ম করতে করতেই দিন। প্রতিদান তাঁর কাছেই রাখা আছে। কোনো নাম বা দলের পরিচয় এ দুটোর কোনোটারই জায়গা নিতে পারে না।"
   }
 };
 
