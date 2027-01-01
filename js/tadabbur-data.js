@@ -75043,6 +75043,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The love that kept you safe before you could earn it was given by Allah; thank Him for it, and trust His care when you must face what you fear.",
     "lessonBn": "যোগ্য হওয়ার আগেই যে ভালোবাসা আপনাকে আগলে রেখেছে, তা আল্লাহরই দেওয়া। তার জন্য শোকর করুন, আর ভয়ের মুখোমুখি হতে হলে তাঁর যত্নের উপর ভরসা রাখুন।"
+  },
+  "19:74": {
+    "reflectionEn": "Someone had looked at a fine house and a full gathering and said: surely this proves who is right. The answer does not argue about the house. It points behind them, to peoples who had better rooms and better looks, and who are gone. What they owned was real. It was simply never evidence. I know this way of thinking from the inside. A good year, and I feel approved of. A polished speaker, and I believe him sooner. A plain room, and I listen a little less. None of these things is wrong to have. The mistake is in what I let them prove. So let me thank Allah for what fills my house, and look for my standing with Him somewhere else.",
+    "reflectionBn": "কেউ একজন সুন্দর ঘর আর ভরা আসর দেখিয়ে বলেছিল, কে ঠিক পথে আছে তা তো এতেই বোঝা যায়। জবাবে ঘর নিয়ে কোনো তর্ক হলো না। শুধু পেছনের দিকে তাকাতে বলা হলো, এমন সব জাতির দিকে, যাদের ঘর ছিল আরও সাজানো, চেহারা আরও সুন্দর। আজ তারা নেই। তাদের যা ছিল, সত্যিই ছিল। কিন্তু তা কখনো কোনো কিছুর প্রমাণ ছিল না। এই ভাবনাটা আমি নিজের ভেতর থেকেই চিনি। একটা বছর ভালো গেলে মনে হয়, আল্লাহ বুঝি আমার উপর খুশি। পরিপাটি বক্তার কথা তাড়াতাড়ি বিশ্বাস করি, সাদামাটা ঘরে বসলে একটু কম মন দিই। এসব থাকা দোষের নয়। ভুল হয় তখন, যখন এগুলোকে প্রমাণ বানাই। তাই ঘরে যা আছে তার জন্য আল্লাহর শোকর করি, আর তাঁর কাছে আমার অবস্থান কী, তা খুঁজি অন্য জায়গায়।",
+    "pointsEn": [
+      "When my life is going well, what do I quietly conclude about how Allah sees me?",
+      "Whose words have I trusted more, or less, because of how they dress or where they live?",
+      "Which thing in my home would I find hardest to lose, and what have I been letting it say about me?",
+      "When I look at someone who has more than I do, do I also remember to look at someone who has less, and give thanks?",
+      "If everything people can see of me were taken away, what would I still have to bring to Allah?"
+    ],
+    "pointsBn": [
+      "জীবন যখন ভালো চলে, তখন আল্লাহ আমাকে কেমন দেখছেন, এ নিয়ে মনে মনে আমি কী ধরে নিই?",
+      "কার পোশাক বা ঘরবাড়ি দেখে তার কথা আমি বেশি বিশ্বাস করেছি, আর কার কথা কম?",
+      "ঘরের কোন জিনিসটা হারালে আমার সবচেয়ে কষ্ট হবে? সেই জিনিস দিয়ে আমি নিজের কী পরিচয় দাঁড় করাচ্ছি?",
+      "যার আমার চেয়ে বেশি আছে তার দিকে তাকানোর পর, যার কম আছে তার দিকেও কি তাকাই, আর শোকর করি?",
+      "মানুষ আমার যা কিছু দেখতে পায়, সব যদি চলে যায়, আল্লাহর কাছে নিয়ে যাওয়ার মতো কী থাকবে আমার?"
+    ],
+    "lessonEn": "Enjoy what Allah has given you and thank Him for it, but never take a fine home or a fine appearance as proof that He is pleased with you.",
+    "lessonBn": "আল্লাহ যা দিয়েছেন তা ভোগ করুন, তাঁর শোকর করুন। কিন্তু সুন্দর ঘর বা সুন্দর চেহারাকে কখনো তাঁর সন্তুষ্টির প্রমাণ ভাববেন না।"
   }
 };
 

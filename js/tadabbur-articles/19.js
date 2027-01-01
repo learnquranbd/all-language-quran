@@ -7063,6 +7063,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:74": {
+    "sections": [
+      {
+        "h": {
+          "en": "Answered by Those Already Gone",
+          "bn": "জবাব দিল যারা আর নেই"
+        },
+        "p": [
+          {
+            "en": "The disbelievers had asked which of the two parties was better in place and finer in company. The reflection on 19:73 tells who said it, to whom, and what they meant. 19:74 replies in nine Arabic words: and how many a generation We destroyed before them who were finer in furnishings and in appearance. Ibn Kathir introduces it as Allah's answer to their specious argument. At-Tabari keeps the speakers in view: before these very people, who say this to the believers when the verses of the Most Merciful are recited to them.",
+            "bn": "কাফিররা জানতে চেয়েছিল, দুই দলের মধ্যে কার ঘর ভালো, কার আসর বেশি জমকালো। কথাটা কে বলেছিল, কাকে বলেছিল, কী বোঝাতে চেয়েছিল, তা আছে ১৯:৭৩ আয়াতের আলোচনায়। ১৯:৭৪ জবাব দেয় আরবি নয়টি শব্দে: তাদের আগে আমি কত প্রজন্মকে ধ্বংস করেছি, যারা আসবাবে আর চেহারায় ছিল আরও সুন্দর। ইবন কাসীর বলেন, তাদের খোঁড়া যুক্তির জবাব হিসেবেই আল্লাহ এ কথা বলেছেন। তাবারী বক্তাদের চোখের সামনেই রাখেন। এই লোকগুলোরই আগে, যারা রহমানের আয়াত তিলাওয়াত হলে মুমিনদের এমন কথা শোনায়।"
+          },
+          {
+            "en": "The reply does not dispute the facts. It never says that Quraysh were poor. It takes up the boasters' own word. They had said ahsan, finer, of their gatherings; the verse says ahsan of people who are gone. That is our own observation on the wording. Its effect is to bring a third party into a contest that had only two. If fine living could settle the question, others had settled it long before, with more to show, and it did not save them.",
+            "bn": "তারা যা নিয়ে গর্ব করছিল, জবাবে তা অস্বীকার করা হয়নি। কুরাইশ গরিব ছিল, এমন কথা আয়াত বলে না। সে তুলে নেয় গর্বকারীদের নিজেদেরই শব্দ। নিজেদের আসরকে তারা বলেছিল আহসান, বেশি সুন্দর। আয়াত সেই আহসান শব্দটাই বলে এমন লোকদের বেলায়, যারা আর নেই। শব্দের এই মিলটা আমাদের নিজেদের চোখে পড়া। এতে দুই পক্ষের লড়াইয়ে এসে দাঁড়ায় তৃতীয় এক পক্ষ। ভালো থাকা দিয়েই যদি ফয়সালা হতো, তবে আরও বেশি জাঁকজমক নিয়ে অন্যরা তা বহু আগেই করে ফেলেছিল। তাতে তারা বাঁচেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Furnishings, Fresh and Worn",
+          "bn": "নতুন আসবাব, পুরোনো আসবাব"
+        },
+        "p": [
+          {
+            "en": "The first measure is athath. The reflection on 16:80 gathers the wider debate about this word. Here at-Tabari relays from Ibn 'Abbas (RA) goods and, through other chains, wealth; goods from Mujahid; and from al-Hasan the finest of goods. Al-Baghawi and al-Qurtubi add Muqatil's gloss, clothes. As-Sa'di furnishes the whole house: vessels, carpets, rooms and ornaments. Ibn Kathir lists wealth, goods and clothing, glosses the second word too, and ends with a short verdict: all of it is close in meaning, and sound.",
+            "bn": "প্রথম মাপকাঠি আছাছ। শব্দটা নিয়ে বড় আলোচনাটা আছে ১৬:৮০ আয়াতের আলোচনায়। এখানে তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন জিনিসপত্র, আর অন্য সনদে সম্পদ। মুজাহিদ থেকেও আনেন জিনিসপত্র, আর হাসান থেকে সবচেয়ে ভালো জিনিসপত্র। বাগাভী ও কুরতুবী যোগ করেন মুকাতিলের ব্যাখ্যা: কাপড়চোপড়। সা'দী যেন পুরো বাড়িটাই সাজিয়ে দেন: বাসনকোসন, বিছানাপত্র, ঘরদোর, সাজসজ্জা। ইবন কাসীর সম্পদ, জিনিসপত্র আর কাপড়, এই মতগুলো তুলে ধরেন, দ্বিতীয় শব্দটার ব্যাখ্যাও দেন। শেষে তাঁর ছোট্ট রায়: সবগুলোর অর্থ কাছাকাছি, আর সবই সঠিক।"
+          },
+          {
+            "en": "Al-Qurtubi hears abundance in the word and glosses it as many goods, quoting a line of poetry in which thick black hair is called athith, from the same root. Then he relays a finer distinction. Some say athath is furnishing while it is new, and khurthi is what has been worn by use. The verse quoted for it is a quiet one: so long an age has passed between us and Umm al-Walid that the furnishings of the house have turned to khurthi. On that view, we might add, the word boasted of describes a stage that does not last.",
+            "bn": "কুরতুবী শব্দটার মধ্যে প্রাচুর্যের সুর শোনেন, অর্থ করেন অনেক জিনিসপত্র। কবিতার একটা চরণও আনেন, যেখানে ঘন কালো চুলকে বলা হয়েছে আছীছ, একই ধাতুর শব্দ। তারপর আনেন আরেকটু সূক্ষ্ম এক পার্থক্য। কেউ কেউ বলেন, আসবাব যতদিন নতুন ততদিন তা আছাছ, আর ব্যবহারে জীর্ণ হলে তা খুরছী। এর পক্ষে যে কবিতা, তার সুরটা বিষণ্ন: উম্মুল ওয়ালিদের সঙ্গে আমাদের দেখা নেই কত যুগ হলো, ঘরের আছাছ এতদিনে খুরছী হয়ে গেছে। আমরা যোগ করতে পারি, এই মত ধরলে গর্বের শব্দটা এমন এক অবস্থার নাম, যা টেকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ri'y: What People See",
+          "bn": "রি'ইয়: মানুষ যা দেখে"
+        },
+        "p": [
+          {
+            "en": "The second measure is ri'y. Read with a hamza, it comes from seeing, and most of the early glosses go that way. Ibn 'Abbas (RA) said the ri'y is the look, and through another chain, a look in colour and beauty. Ibn Zayd said: finer goods and a finer look. Qatada put it as finer forms and more wealth. Mujahid's phrase is brief: in what people see. As-Sa'di widens it to the picture of a whole life: freshness of living, the joy of pleasures and beauty of form.",
+            "bn": "দ্বিতীয় মাপকাঠি রি'ইয়। হামযাসহ পড়লে শব্দটা আসে দেখা থেকে, আর প্রথম যুগের বেশির ভাগ ব্যাখ্যা সেদিকেই যায়। ইবন আব্বাস (রাঃ) বলেন, রি'ইয় মানে বাইরের রূপ। আরেক সনদে তাঁর কথা: রঙে আর সৌন্দর্যে দেখতে যেমন। ইবন যায়দ বলেন, আরও ভালো জিনিসপত্র, আরও ভালো চেহারা। কাতাদার ভাষায়, গড়নে আরও সুন্দর, সম্পদে আরও বেশি। মুজাহিদের কথাটা ছোট: মানুষ যা দেখে, তাতে। সা'দী একে ছড়িয়ে দেন গোটা জীবনের ছবিতে: সচ্ছল জীবনের সজীবতা, ভোগের আনন্দ আর গড়নের সৌন্দর্য।"
+          },
+          {
+            "en": "From al-Hasan two books carry different words. At-Tabari's report has him say that the ri'y is wealth; Ibn Kathir has him say it means forms. Both are kept here as they stand. Mujahid's gloss, though, suggests something about this second measure: its worth lies outside its owner, in the eyes of others. Furnishings serve even an empty house; a ri'y needs someone looking. The remark is ours, but it suits the scene, for the boast of 19:73 was spoken to people who were meant to look at the speakers, and then at themselves.",
+            "bn": "হাসানের কথা দুই কিতাবে দুই রকম এসেছে। তাবারীর বর্ণনায় তিনি বলেন, রি'ইয় মানে সম্পদ। ইবন কাসীরের কিতাবে তাঁর কথা: এর মানে গড়ন। দুটোই যেমন আছে তেমন রাখা হলো। তবে মুজাহিদের ব্যাখ্যা এই দ্বিতীয় মাপকাঠি সম্পর্কে একটা কথা ভাবায়। এর দাম মালিকের হাতে নেই, আছে অন্যের চোখে। ফাঁকা বাড়িতেও আসবাব কাজে লাগে, কিন্তু রি'ইয়ের জন্য একজন দর্শক চাই। কথাটা আমাদের, তবে দৃশ্যটার সঙ্গে মেলে। ১৯:৭৩ আয়াতের গর্বটা তো এমন লোকদেরই শোনানো হয়েছিল, যারা আগে বক্তাদের দিকে তাকাবে, তারপর নিজেদের দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Hamza, Three Pictures",
+          "bn": "এক হামযা, তিন ছবি"
+        },
+        "p": [
+          {
+            "en": "The reciters differ on the word. At-Tabari says most reciters of Iraq, Kufa and Basra read ri'yan with the hamza, and most reciters of Madinah riyyan, without it. Al-Baghawi says most reciters keep the hamza, and names for riyyan Ibn 'Amir, Abu Ja'far and Nafi', except in Warsh's transmission from Nafi'. This second form can simply be the first made lighter: the hamza becomes a ya and the two letters merge. At-Tabari, and an-Nahhas as al-Qurtubi quotes him, both note that the word then matches the endings of the verses around it.",
+            "bn": "শব্দটির পাঠে কারিদের মধ্যে ভিন্নতা আছে। তাবারী বলেন, ইরাক, কুফা ও বসরার বেশির ভাগ কারি হামযাসহ রি'ইয়ান পড়েন, আর মদিনার বেশির ভাগ কারি হামযা ছাড়া রিয়্যান। বাগাভী বলেন, অধিকাংশ কারি হামযা রাখেন। রিয়্যান পাঠে তিনি নাম নেন ইবন আমির, আবু জাফর আর নাফি'র, তবে নাফি' থেকে ওয়ারশের বর্ণনা বাদে। এই দ্বিতীয় রূপটা প্রথমটারই হালকা উচ্চারণ হতে পারে: হামযা ইয়া হয়ে যায়, তারপর দুই ইয়া মিলে যায়। তাবারী এবং কুরতুবীর উদ্ধৃতিতে নাহহাস, দুজনেই খেয়াল করেন, এতে আশপাশের আয়াতগুলোর শেষের সঙ্গে শব্দটার মিল হয়।"
+          },
+          {
+            "en": "It can also be a different word, and here the commentators part. Al-Baghawi and al-Qurtubi derive it from riyy, the quenching of thirst: people who have drunk their fill of comfort. Al-Qurtubi speaks of their skins as soaked in ease, and al-Baghawi says that this fullness shows on those who live in plenty, as poverty shows on the poor. At-Tabari's second sense is different. He hears judgement in it: finer in goods, and finer in looking after their wealth and knowing how to manage it, as the Arabs praise a man's good view of an affair.",
+            "bn": "আবার এটা আলাদা শব্দও হতে পারে, আর এখানে তাফসীরকারদের পথ ভাগ হয়ে যায়। বাগাভী ও কুরতুবী একে ধরেন রিয়্য থেকে, মানে তৃষ্ণা মেটা। যেন আরাম-আয়েশ পান করে তারা পরিতৃপ্ত। কুরতুবী বলেন, তাদের চামড়া যেন সুখে সিক্ত। বাগাভী বলেন, যে প্রাচুর্যে থাকে তার শরীরে এই পরিতৃপ্তি ফুটে ওঠে, যেমন গরিবের শরীরে ফুটে ওঠে অভাব। তাবারীর দ্বিতীয় অর্থটা অন্য। তিনি এতে শোনেন বিবেচনার কথা: জিনিসপত্রে ভালো, আবার নিজের সম্পদ দেখাশোনা আর সামলানোর জ্ঞানেও ভালো। কোনো বিষয়ে কারও ভালো বুঝ থাকলে আরবরা এভাবেই তার প্রশংসা করে।"
+          },
+          {
+            "en": "At-Tabari prefers the hamza, because the commentators whose word carries proof agree that the meaning is appearance, and that belongs to the sight of the eye. Whoever drops the hamza while intending the same sense, he adds, is not mistaken. Set side by side, and this is our own summary, the three pictures cover much of what comfortable people point to: how they look, how well nourished they are, how cleverly they run their money. The verse denies none of it. It says that peoples now gone had it in finer measure.",
+            "bn": "তাবারী হামযাসহ পাঠটাকেই বেশি পছন্দ করেন। কারণ যেসব তাফসীরকারের কথা দলিল হিসেবে গণ্য, তাঁরা একমত যে এর অর্থ বাইরের রূপ, আর তা চোখের দেখারই বিষয়। তবে একই অর্থ মনে রেখে কেউ হামযা ছেড়ে পড়লে তিনি ভুল করেন না, এ কথাও তাবারী বলে দেন। তিনটি ছবি পাশাপাশি রাখলে সচ্ছল মানুষের গর্বের অনেকটাই ধরা পড়ে: দেখতে কেমন, শরীর কত পুষ্ট, টাকাপয়সা কত বুদ্ধি করে সামলায়। এই সারকথাটা আমাদের। আয়াত এর কোনোটাই অস্বীকার করে না। শুধু বলে, আজ যারা নেই, তাদের এসব ছিল আরও সুন্দর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wealth Gone, Faces Changed",
+          "bn": "সম্পদ গেল, চেহারাও গেল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's paraphrase matches the loss to the boast, item by item. They had more goods than these people and were finer in look and fairer in form, so We destroyed their wealth and changed their forms. Qatada says nearly the same: Allah destroyed their wealth and spoiled their forms. The two things the verse counts are the two things taken. Al-Qurtubi gives the sum in one line, that none of it availed them anything against Allah's punishment. Then he turns to those still boasting: let them live as they please, for they too are heading to death and punishment.",
+            "bn": "তাবারীর ব্যাখ্যায় গর্বের প্রতিটি জিনিসের পাশে বসে তার ক্ষতি। এদের চেয়ে তাদের জিনিসপত্র ছিল বেশি, রূপ আর গড়ন ছিল আরও সুন্দর। তাই আমি তাদের সম্পদ ধ্বংস করেছি, তাদের চেহারা বদলে দিয়েছি। কাতাদাও প্রায় একই কথা বলেন: আল্লাহ তাদের সম্পদ ধ্বংস করলেন, চেহারা নষ্ট করে দিলেন। আয়াত যে দুটি জিনিস গোনে, নিয়ে নেওয়া হলো ঠিক সেই দুটিই। কুরতুবী এক কথায় হিসাব মেলান: আল্লাহর আযাবের সামনে এসব তাদের কোনো কাজে আসেনি। তারপর ফেরেন যারা তখনো গর্ব করছে তাদের দিকে: যেমন খুশি বাঁচুক, মৃত্যু আর আযাবের দিকেই তো তারা যাচ্ছে।"
+          },
+          {
+            "en": "The verse names no people and gives no cause. Ibn Kathir supplies the cause: many a nation and generation of deniers We destroyed for their disbelief. The furnishings are not accused of anything. They appear in the sentence only as something that gave no protection. His comment also recalls Pharaoh's people, who left behind gardens, springs, crops and a noble place; the reflection on 44:25 stays with them. What a qarn is, a people or a span of years, is set out at 17:17. Here al-Qurtubi says simply: a nation, a community.",
+            "bn": "আয়াত কোনো জাতির নাম নেয় না, কারণও বলে না। কারণটা যোগ করেন ইবন কাসীর: মিথ্যারোপকারী কত জাতি, কত প্রজন্মকে আমি তাদের কুফরির জন্য ধ্বংস করেছি। আসবাবের বিরুদ্ধে কোনো অভিযোগ নেই। বাক্যে তা এসেছে শুধু এমন জিনিস হিসেবে, যা বাঁচাতে পারেনি। তাঁর আলোচনায় ফেরাউনের লোকদের কথাও আসে, যারা ফেলে গিয়েছিল বাগান, ঝর্ণা, ফসলের মাঠ আর সম্মানের জায়গা। তাদের কথা আছে ৪৪:২৫ আয়াতের আলোচনায়। কারন বলতে একটা জাতি বোঝায়, নাকি কয়েক বছরের একটা কাল, তা পাবেন ১৭:১৭ আয়াতের আলোচনায়। এখানে কুরতুবী সোজা বলেন: এক জাতি, এক জনগোষ্ঠী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If They Were Not Spared",
+          "bn": "তারাই যখন রেহাই পায়নি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns this history into an argument. Those who were destroyed were finer than these in furnishings and in look, and that did not keep the punishment from coming down on them. How then could these, who have less and stand lower, be sheltered from it? He finishes with the question of 54:43, which asks the deniers whether they are better than those earlier peoples, or hold an immunity in the scriptures. Anyone who feels exempt, we might add, would have to show one of those two, and a well-furnished house is neither.",
+            "bn": "সা'দী এই ইতিহাস থেকে একটা যুক্তি দাঁড় করান। যারা ধ্বংস হয়েছে, আসবাবে আর চেহারায় তারা এদের চেয়ে এগিয়ে ছিল। তবু তাদের উপর আযাব আসা ঠেকেনি। তাহলে এরা, যাদের আছে আরও কম, মর্যাদাও নিচু, এরা কীভাবে সেই আযাব থেকে বাঁচবে? শেষে তিনি আনেন ৫৪:৪৩ আয়াতের প্রশ্ন। সেখানে অস্বীকারকারীদের জিজ্ঞেস করা হয়, তারা কি আগের ওই জাতিগুলোর চেয়ে ভালো, নাকি আসমানি কিতাবে তাদের জন্য কোনো ছাড়পত্র লেখা আছে? আমরা যোগ করতে পারি, যে নিজেকে নিরাপদ ভাবে তাকে এই দুটির একটা দেখাতে হবে। সাজানো ঘর তার কোনোটাই নয়।"
+          },
+          {
+            "en": "Then comes the rule he draws from the verse. To infer the good of the Hereafter from the good of this world is among the most corrupt of proofs, and it is one of the disbelievers' ways of arguing. Ma'arif al-Qur'an, commenting on 19:73 to 19:75 together, describes how the mistake grows. Wealth turns heads, until even sensible people take their prosperity as the reward of their own merit and effort and expect it to last for ever. History is full of rich nations that vanished without a trace, it says, and still they do not learn.",
+            "bn": "এরপর আসে আয়াত থেকে নেওয়া তাঁর নিয়মটা। দুনিয়ার ভালো দেখে আখিরাতের ভালো ধরে নেওয়া সবচেয়ে ভ্রান্ত দলিলগুলোর একটা, আর তা কাফিরদের যুক্তি দেওয়ার পথগুলোর একটা। মাআরিফুল কুরআন ১৯:৭৩ থেকে ১৯:৭৫ আয়াত একসঙ্গে আলোচনা করতে গিয়ে দেখায়, ভুলটা কীভাবে বাড়ে। সম্পদ মাথা ঘুরিয়ে দেয়। বুদ্ধিমান মানুষও তখন ভাবতে থাকে, এই সচ্ছলতা তার নিজের যোগ্যতা আর পরিশ্রমের ফল, আর তা চিরকাল থাকবে। ইতিহাসে কত ধনী জাতি কোনো চিহ্ন না রেখেই ধুলোয় মিশে গেছে। তবু সেই উদাহরণ থেকে এরা কিছু শেখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Opening Heard Three Times",
+          "bn": "একই সূচনা, তিন জায়গায়"
+        },
+        "p": [
+          {
+            "en": "The words that open this verse, and how many a generation We destroyed before them, also open 50:36 and 19:98. In 50:36 the destroyed are measured by force: they were stronger than these and had gone through the lands. At-Tabari asks there whether all that travelling gave them any way round death. In 19:98, the last verse of this surah, nothing is measured at all. Do you perceive a single one of them, or hear from them a whisper? In 19:74 they are finer to look at, in 50:36 stronger, and in 19:98 they cannot be found.",
+            "bn": "'তাদের আগে আমি কত প্রজন্মকে ধ্বংস করেছি', এই কথা দিয়ে শুরু হয় আরও দুটি আয়াত, ৫০:৩৬ ও ১৯:৯৮। ৫০:৩৬ আয়াতে মাপা হয় শক্তি: তারা ছিল এদের চেয়ে প্রবল, দেশে দেশে ঘুরে বেড়িয়েছে। সেখানে তাবারীর প্রশ্ন, এত ঘোরাঘুরি কি তাদের মৃত্যু এড়ানোর কোনো পথ দিয়েছিল? আর ১৯:৯৮ এই সূরার শেষ আয়াত, সেখানে কিছুই মাপা হয় না। তুমি কি তাদের একজনকেও টের পাও, কিংবা শোনো তাদের সামান্য ফিসফিস? ১৯:৭৪ আয়াতে তারা দেখতে বেশি সুন্দর, ৫০:৩৬ আয়াতে বেশি শক্তিশালী, আর ১৯:৯৮ আয়াতে তাদের খুঁজেই পাওয়া যায় না।"
+          },
+          {
+            "en": "Reading 19:74 beside 19:98 is our own step, but the two verses stand in one surah and seem to answer each other. The people of 19:74 had a ri'y, something for the eye to rest on. In 19:98 the eye is sent to look for them and meets no one. At-Tabari writes there that they perished, that their homes stood empty of them and their dwellings grew desolate, and that they went to an abode where only the righteous deeds they had sent ahead could benefit them. So it will be with your people, he adds, unless they hasten to repent.",
+            "bn": "১৯:৭৪ আর ১৯:৯৮ পাশাপাশি পড়াটা আমাদের নিজেদের কাজ। তবে একই সূরার এই দুই আয়াত যেন একে অন্যের জবাব দেয়। ১৯:৭৪ আয়াতের মানুষগুলোর ছিল রি'ইয়, চোখ জুড়ানোর মতো রূপ। ১৯:৯৮ আয়াতে চোখকে পাঠানো হয় তাদের খুঁজতে, কিন্তু কাউকে সে পায় না। সেখানে তাবারী লেখেন, তারা শেষ হয়ে গেছে, তাদের বাড়ি পড়ে আছে খালি, ঘরগুলো জনশূন্য। তারা চলে গেছে এমন এক ঠিকানায়, যেখানে আগে পাঠানো নেক আমল ছাড়া কিছুই কাজে আসে না। তিনি যোগ করেন, তোমার কওমেরও এই পরিণতি হবে, যদি না তারা তাড়াতাড়ি তওবা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Directions to Look",
+          "bn": "তাকানোর দুটো দিক"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings a hadith to explain this verse. One report, general and not attached to it, names almost the same pair of things. Al-Bukhari records in his Sahih (6490) from Abu Hurayra (RA) that the Messenger of Allah ﷺ said: \"If anyone of you looked at a person who was made superior to him in property and (in good) appearance, then he should also look at the one who is inferior to him.\" The Arabic pair is al-mal wa-l-khalq, wealth and bodily form. Another wording, from Sahih Muslim, is quoted in the reflection on 15:88.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াত বোঝাতে হাদিস আনে না। তবে একটি সাধারণ হাদিসে প্রায় এই দুটি জিনিসের কথাই আছে, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। বুখারী তাঁর সহীহ গ্রন্থে (৬৪৯০) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"তোমাদের কেউ যখন এমন কারও দিকে তাকায়, যাকে সম্পদে ও গড়নে তার চেয়ে বেশি দেওয়া হয়েছে, তখন সে যেন তার চেয়ে নিচে যে আছে তার দিকেও তাকায়।\" আরবিতে জোড়াটি হলো আল-মাল ওয়াল-খালক, সম্পদ আর শরীরের গড়ন। সহীহ মুসলিমের আরেকটি ভাষ্য উদ্ধৃত আছে ১৫:৮৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The hadith does not pretend the gap away. Someone really has been given more, in money or in looks, and the eye will go there. What it asks for is a second look. The comparison with our verse is our own. The boasters of 19:73 had also looked at people who had less, but they looked in order to rank them. Here the look downward belittles nobody. Muslim's wording gives its purpose, that Allah's favour should not seem small to us. Theirs fed a boast; this look feeds thankfulness.",
+            "bn": "ব্যবধানটা নেই, হাদিস এমন ভান করে না। কাউকে সত্যিই বেশি দেওয়া হয়েছে, টাকায় কিংবা চেহারায়, আর চোখ সেদিকে যাবেই। হাদিস চায় আরেকবার তাকানো। আমাদের আয়াতের সঙ্গে তুলনাটা আমরাই করছি। ১৯:৭৩ আয়াতের গর্বকারীরাও কম পাওয়া মানুষদের দিকে তাকিয়েছিল, কিন্তু তাকিয়েছিল কে বড় কে ছোট তা ঠিক করতে। হাদিসের এই নিচে তাকানোয় কাউকে ছোট করা নেই। উদ্দেশ্যটা আছে মুসলিমের ভাষ্যে: আল্লাহর নিয়ামত যেন আমাদের কাছে তুচ্ছ না লাগে। গরিবের দিকে এক রকম তাকানো অহংকার বাড়ায়, আরেক রকম তাকানো বাড়ায় শোকর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Inventory Cannot Say",
+          "bn": "জিনিসের তালিকা যা বলে না"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. The verse speaks of earlier peoples who denied the truth and were destroyed, and it answers particular deniers in Makkah. It licenses nothing against any living person or community. No flood, war or earthquake of our time may be read from it as a sentence on those who suffered. Nor does it blame honest wealth or a well-kept home. 7:32 asks who has forbidden the adornment Allah brought forth for His servants, and the reflection on 19:73 carries what Ma'arif al-Qur'an says of believers who hold wealth as a trust.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বলছে আগের যুগের এমন জাতিদের কথা, যারা সত্যকে অস্বীকার করে ধ্বংস হয়েছিল। আর জবাব দিচ্ছে মক্কার নির্দিষ্ট কিছু অস্বীকারকারীকে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আমাদের সময়ের কোনো বন্যা, যুদ্ধ বা ভূমিকম্পকে এ আয়াত দেখিয়ে ভুক্তভোগীদের শাস্তি বলা যাবে না। হালাল সম্পদ বা গোছানো ঘরকেও আয়াত দোষ দেয় না। ৭:৩২ জিজ্ঞেস করে, আল্লাহ বান্দাদের জন্য যে সাজসজ্জা বের করেছেন, তা হারাম করল কে? আর যে মুমিনরা সম্পদকে আমানত মনে করেন, তাঁদের নিয়ে মাআরিফুল কুরআনের কথা আছে ১৯:৭৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What follows is our own reading for today. The two measures are still in use: the room arranged for a photograph, the face made ready for the camera, the number of people who stop to look. None of that is wrong in itself. The verse presses on the conclusion we draw. Do I believe a speaker sooner because his house is beautiful? Do I feel surer of my standing with Allah after a prosperous year? Many before us had finer rooms and finer faces. What they lacked would not have shown in any list of their belongings.",
+            "bn": "এরপরের কথাগুলো আজকের জন্য আমাদের নিজেদের ভাবনা। দুটি মাপকাঠিই এখনো চালু আছে। ছবি তোলার জন্য সাজানো ঘর, ক্যামেরার জন্য তৈরি মুখ, কতজন থেমে দেখল তার হিসাব। এসবের কোনোটাই নিজে থেকে দোষের নয়। আয়াত ধরে সেই সিদ্ধান্তটাকে, যা আমরা এসব দেখে নিয়ে ফেলি। কারও বাড়ি সুন্দর বলে কি তার কথা আমি তাড়াতাড়ি মেনে নিই? একটা বছর ভালো কাটলে কি আল্লাহর কাছে নিজের অবস্থান নিয়ে বেশি নিশ্চিন্ত হয়ে যাই? আমাদের আগে কত মানুষের ঘর ছিল আরও সুন্দর, মুখও। তাদের যা ছিল না, জিনিসপত্রের কোনো তালিকায় তা ধরা পড়ত না।"
+          }
+        ]
+      }
+    ]
+  },
   "19:75": {
     "sections": [
       {
