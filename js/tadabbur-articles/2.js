@@ -15187,6 +15187,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:139": {
+    "sections": [
+      {
+        "h": {
+          "en": "Answering With a Question",
+          "bn": "প্রশ্ন দিয়েই জবাব"
+        },
+        "p": [
+          {
+            "en": "Qul a-tuhajjunana fi-llahi wa huwa rabbuna wa rabbukum: say, do you argue with us about Allah, when He is our Lord and your Lord? In 2:135 an invitation was made to the Muslims, be Jews or Christians and you will be guided, and the reflection on 2:135 to 2:138 follows the reply as far as the dye of Allah. Now the Prophet ﷺ is told to speak again, and this time the reply is a question. It asks the other side to look at what they are arguing over.",
+            "bn": "কুল আতুহাজ্জূনানা ফিল্লাহি ওয়া হুওয়া রব্বুনা ওয়া রব্বুকুম: বলুন, তোমরা কি আল্লাহকে নিয়ে আমাদের সঙ্গে তর্ক করছ, অথচ তিনি আমাদেরও রব, তোমাদেরও রব? ২:১৩৫ আয়াতে মুসলিমদের ডাকা হয়েছিল, ইয়াহূদী বা নাসারা হয়ে যাও, হিদায়াত পাবে। সে ডাকের জবাব আল্লাহর রঙ পর্যন্ত কীভাবে এগিয়েছে, তা আছে ২:১৩৫ থেকে ২:১৩৮ আয়াতের আলোচনায়। এবার নবী ﷺ-কে আবার বলতে বলা হচ্ছে, আর জবাবটা আসছে প্রশ্ন হয়ে। কী নিয়ে তর্ক হচ্ছে, অপর পক্ষকে সেদিকেই একবার তাকাতে বলা হচ্ছে।"
+          },
+          {
+            "en": "The early glosses on the verb are short. At-Tabari reports Mujahid and Ibn Zayd: do you quarrel with us? From Ibn 'Abbas (RA) he reports: do you dispute with us? Al-Qurtubi keeps the noun hujjah, proof, in view: do you pull the proof back and forth with us over your claim? About Allah, for at-Tabari and al-Baghawi, means about the religion of Allah. Al-Qurtubi adds being near to Him and being favoured by Him. Ibn Kathir and al-Muyassar say the subject is His oneness and sincerity to Him.",
+            "bn": "ক্রিয়াটির প্রাচীন ব্যাখ্যাগুলো ছোট ছোট। তাবারী মুজাহিদ ও ইবন যায়দ থেকে আনেন: তোমরা কি আমাদের সঙ্গে ঝগড়া করছ? ইবন আব্বাস (রাঃ) থেকে আনেন: তোমরা কি আমাদের সঙ্গে বিতর্ক করছ? কুরতুবী হুজ্জাহ অর্থাৎ প্রমাণ শব্দটা চোখের সামনে রাখেন: নিজেদের দাবি নিয়ে তোমরা কি আমাদের সঙ্গে প্রমাণের টানাটানি করছ? 'আল্লাহকে নিয়ে' মানে তাবারী ও বাগাভীর কাছে আল্লাহর দ্বীন নিয়ে। কুরতুবী এর সঙ্গে যোগ করেন তাঁর নৈকট্য আর তাঁর কাছে মর্যাদা পাওয়ার কথা। ইবন কাসীর ও মুয়াসসার বলেন, বিষয়টা তাঁর তাওহীদ আর তাঁর প্রতি ইখলাস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Was Doing the Arguing",
+          "bn": "তর্ক করছিল কারা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names the Jews and Christians who had told the Prophet ﷺ and his Companions to become Jews or Christians. Al-Qurtubi and al-Baghawi name the same two communities, and al-Muyassar and as-Sa'di say the People of the Book. Ibn Kathir opens differently. Allah, he writes, is guiding His Prophet to ward off the arguing of the idolaters. He does not explain the choice, and the others do not mention it. Both descriptions are left here as they stand.",
+            "bn": "তাবারী বলেন, এরা সেই ইয়াহূদী ও নাসারা, যারা নবী ﷺ ও তাঁর সাহাবীদের ইয়াহূদী বা নাসারা হতে বলেছিল। কুরতুবী ও বাগাভীও এই দুই সম্প্রদায়ের নাম নেন, আর মুয়াসসার ও সা'দী বলেন আহলে কিতাব। ইবন কাসীরের শুরুটা আলাদা। তিনি লেখেন, মুশরিকদের তর্ক কীভাবে ঠেকাতে হবে, আল্লাহ তাঁর নবীকে তা শিখিয়ে দিচ্ছেন। কেন মুশরিকদের কথা বললেন, তা তিনি খুলে বলেন না, আর অন্যরাও কথাটা তোলেন না। দুটি বর্ণনাই এখানে যেমন আছে তেমন রেখে দেওয়া হলো।"
+          },
+          {
+            "en": "The verses Ibn Kathir sets beside this one show how often such arguing was met. In 3:20 the Prophet ﷺ is told what to say if they argue with him, and that verse speaks both to those given the Scripture and to those without one. In 6:80 the people of Ibrahim (AS) argue with him, and he asks almost the same question: do you argue with me about Allah, when He has guided me? In 2:258 a man argues with him about his Lord. The Prophet ﷺ is being given words that stand in Ibrahim's line.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে যে আয়াতগুলো রাখেন, তাতে বোঝা যায় এমন তর্কের সামনে কতবার দাঁড়াতে হয়েছে। ৩:২০ আয়াতে নবী ﷺ-কে বলে দেওয়া হয়, তারা তর্ক করলে কী বলতে হবে। সে আয়াতের কথা দুই দলের প্রতিই, যাদের কিতাব দেওয়া হয়েছে আর যাদের কাছে কিতাব নেই। ৬:৮০ আয়াতে ইবরাহীম (আঃ)-এর সঙ্গে তর্ক করে তাঁর নিজের জাতি, আর তিনি প্রায় এই প্রশ্নটাই করেন: তোমরা কি আল্লাহকে নিয়ে আমার সঙ্গে তর্ক করছ, অথচ তিনি আমাকে পথ দেখিয়েছেন? ২:২৫৮ আয়াতে একজন তাঁর সঙ্গে তর্ক করে তাঁর রবকে নিয়ে। নবী ﷺ-কে যে কথা শেখানো হচ্ছে, তা ইবরাহীমেরই ধারার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearer to Allah, on What Ground?",
+          "bn": "কিসের জোরে বেশি আপন"
+        },
+        "p": [
+          {
+            "en": "What exactly did they argue? Al-Qurtubi gives al-Hasan's answer first: they said, we have more right to Allah than you, because we are the children of Allah and His beloved ones. That claim is quoted in 5:18 and has its own reflection there. Al-Qurtubi then records another view: they based it on their forefathers and books having come first, and on never having worshipped idols. At-Tabari describes the claim in similar terms. Their Prophet came before ours, their Book before our Book, so their religion was better and they were closer to Allah.",
+            "bn": "তারা ঠিক কী বলে তর্ক করছিল? কুরতুবী প্রথমে হাসানের উত্তর দেন: তারা বলত, তোমাদের চেয়ে আল্লাহর উপর আমাদের হক বেশি, কারণ আমরা আল্লাহর সন্তান ও তাঁর প্রিয়জন। দাবিটা ৫:১৮ আয়াতে উদ্ধৃত আছে, সেখানে এ নিয়ে আলাদা আলোচনাও আছে। এরপর কুরতুবী আরেকটি মত আনেন: তাদের ভরসা ছিল এই যে তাদের বাপ-দাদা ও কিতাব আগে এসেছে, আর তারা কখনো মূর্তিপূজা করেনি। তাবারীও দাবিটার কাছাকাছি বর্ণনা দেন। তাদের নবী আমাদের নবীর আগে, তাদের কিতাব আমাদের কিতাবের আগে, তাই তাদের দ্বীন উত্তম আর তারাই আল্লাহর বেশি আপন।"
+          },
+          {
+            "en": "Al-Baghawi words it through the prophets: they said that the prophets were from among us and on our religion, and that our religion is the more upright, so we have more right to Allah than you. The very next verse, 2:140, takes up that claim about the prophets. As-Sa'di weighs the claim itself and finds nothing underneath it. This is a bare assertion, he says, in need of evidence and proof. Age, ancestry and a famous name were all offered, and the verse will ask what any of them has to do with Allah.",
+            "bn": "বাগাভী কথাটা আনেন নবীদের সূত্র ধরে। তারা বলত, নবীরা আমাদের মধ্য থেকেই এসেছেন, আমাদের দ্বীনেই ছিলেন, আর আমাদের দ্বীনই বেশি সরল-সঠিক, তাই তোমাদের চেয়ে আল্লাহর উপর আমাদের হক বেশি। নবীদের নিয়ে এ দাবির জবাব আসে ঠিক পরের আয়াতে, ২:১৪০-এ। সা'দী খোদ দাবিটাই ওজন করেন, আর তার নিচে কোনো ভিত পান না। তিনি বলেন, এ নিছক মুখের দাবি, যার জন্য দলিল-প্রমাণ লাগে। প্রাচীনতা, বংশ, নামডাক সবই সামনে আনা হয়েছিল। আয়াত জানতে চায়, আল্লাহর সঙ্গে এসবের সম্পর্ক কী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No People's Private Lord",
+          "bn": "রব কারও একার নন"
+        },
+        "p": [
+          {
+            "en": "Wa huwa rabbuna wa rabbukum: and He is our Lord and your Lord. Al-Muyassar says He is the Lord of all the worlds, and belongs to no people apart from another. Ibn Kathir says it is He who governs us and you, and He alone deserves to be worshipped. At-Tabari says all good is in His hand, and with Him are reward, punishment and the repayment of deeds. He calls Him a single, just Lord who does no wrong. Ma'arif al-Qur'an, treating 2:139 to 2:141 together, concludes that He shows no special favour to any particular group.",
+            "bn": "ওয়া হুওয়া রব্বুনা ওয়া রব্বুকুম: অথচ তিনি আমাদেরও রব, তোমাদেরও রব। মুয়াসসার বলে, তিনি সমগ্র জগতের রব, এক জাতিকে বাদ দিয়ে আরেক জাতির একার নন। ইবন কাসীর বলেন, আমাদের আর তোমাদের সবকিছু চালান তিনিই, ইবাদত পাওয়ার হকও একা তাঁরই। তাবারী বলেন, সব কল্যাণ তাঁর হাতে, সওয়াব, শাস্তি আর আমলের প্রতিদান তাঁরই কাছে। তাঁর ভাষায় আল্লাহ এক ও ন্যায়পরায়ণ, তিনি জুলুম করেন না। মাআরিফুল কুরআন ২:১৩৯ থেকে ২:১৪১ আয়াত একসঙ্গে আলোচনা করে এই সিদ্ধান্তে আসে যে কোনো বিশেষ দলের প্রতি তাঁর আলাদা পক্ষপাত নেই।"
+          },
+          {
+            "en": "As-Sa'di turns the clause into an argument. If the Lord of all is one, and He is not your Lord to our exclusion, then in this we are equal, and it cannot make either party closer to Him. To separate two parties who share the same thing, without a difference that matters, is an empty claim. It parts what is alike. Al-Qurtubi asks the same in one line: the Lord is one and each is repaid for his deed, so what effect does the age of a religion have?",
+            "bn": "সা'দী এই বাক্যটিকে যুক্তিতে সাজান। সবার রব যদি একজনই হন, আর আমাদের বাদ দিয়ে তিনি শুধু তোমাদের রব না হন, তবে এখানে আমরা সমান। এ দিয়ে কোনো পক্ষ তাঁর বেশি কাছের হয়ে যায় না। দুই পক্ষ একই জিনিসের সমান ভাগীদার, অথচ কাজের কোনো তফাত না দেখিয়েই তাদের আলাদা করা হচ্ছে: এমন দাবি ফাঁকা। এতে একই রকম দুটি জিনিসকে জোর করে ভাগ করা হয়। কুরতুবী একই প্রশ্ন এক কথায় করেন: রব একজন, প্রত্যেকে পাবে নিজের আমলের প্রতিদান, তাহলে দ্বীন পুরোনো হলে তাতে কী আসে যায়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Accounts, Kept Apart",
+          "bn": "দুই হিসাব, আলাদা খাতা"
+        },
+        "p": [
+          {
+            "en": "Wa lana a'maluna wa lakum a'malukum: for us are our deeds, and for you are your deeds. Al-Baghawi reads it as repayment: each has the recompense of his own deed, so how can you claim to be closer to Allah? At-Tabari says each party has what it did and earned, good and bad, and will be rewarded or punished for that, and not for lineage or for how old its religion and Book are. The clause takes the two things they had leaned on and leaves both outside the account.",
+            "bn": "ওয়া লানা আ'মালুনা ওয়া লাকুম আ'মালুকুম: আমাদের আমল আমাদের, তোমাদের আমল তোমাদের। বাগাভী এখানে প্রতিদানের কথা শোনেন: প্রত্যেকে পাবে নিজের আমলের ফল, তাহলে তোমরা কীভাবে দাবি করো যে তোমরাই আল্লাহর বেশি আপন? তাবারী বলেন, প্রত্যেক পক্ষের আছে তার নিজের করা ভালো-মন্দ আমল। সওয়াব বা শাস্তি হবে তারই ভিত্তিতে, বংশ কিংবা দ্বীন ও কিতাবের বয়সের ভিত্তিতে নয়। যে দুটি জিনিসে তারা ভর দিয়ে ছিল, এই বাক্য সে দুটিকেই হিসাবের বাইরে রেখে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir hears a parting in it: we are clear of you, as you are clear of us. He sets 10:41 beside it, where the Prophet ﷺ is told to say, for me are my deeds and for you are your deeds. Nearly the same sentence stands in 42:15, where the commentators discuss whether a later ruling replaced part of that verse. None of the commentaries read here raises that question about 2:139. The same two-sided wording is used of people long dead in 2:134; here both sides are alive and speaking.",
+            "bn": "ইবন কাসীর এতে শোনেন সম্পর্কহীনতার ঘোষণা: তোমাদের থেকে আমরা মুক্ত, যেমন আমাদের থেকে তোমরা মুক্ত। পাশে তিনি ১০:৪১ আয়াত রাখেন, যেখানে নবী ﷺ-কে বলতে বলা হয়, আমার আমল আমার, তোমাদের আমল তোমাদের। প্রায় একই বাক্য আছে ৪২:১৫ আয়াতে। সেখানে তাফসীরকারেরা আলোচনা করেন, পরের কোনো বিধান ওই আয়াতের কোনো অংশকে রহিত করেছে কি না। ২:১৩৯ নিয়ে এখানে পড়া কোনো তাফসীর সে প্রশ্ন তোলে না। ২:১৩৪ আয়াতে এমন দুই দিকের কথা এসেছে বহু আগে গত হওয়া মানুষদের নিয়ে। এখানে দুই পক্ষই জীবিত, কথা চলছে সামনাসামনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sincerity Makes the Difference",
+          "bn": "ফারাক গড়ে দেয় ইখলাস"
+        },
+        "p": [
+          {
+            "en": "If the Lord is shared and deeds are counted one by one, what could set anyone apart? As-Sa'di finds the answer in the last clause, wa nahnu lahu mukhlisun: and we are sincere to Him. Preference comes only through making righteous deeds sincerely for Allah alone, he says, and he plays on the word: ikhlas, sincerity, is the road to khalas, deliverance. At-Tabari explains it as giving worship and obedience purely to Him and associating nothing with Him. Ibn Kathir says sincere in worship and in turning to Him.",
+            "bn": "রব যদি সবার হন আর আমল গোনা হয় আলাদা আলাদা করে, তাহলে কাউকে এগিয়ে দেবে কোন জিনিস? সা'দী উত্তর পান শেষ বাক্যে, ওয়া নাহনু লাহু মুখলিসূন: আর আমরা তাঁরই জন্য একনিষ্ঠ। তিনি বলেন, শ্রেষ্ঠত্ব আসে কেবল নেক আমলকে একমাত্র আল্লাহর জন্য খাঁটি করার মাধ্যমে। শব্দ মিলিয়ে তিনি বলেন, ইখলাসই খালাসের, অর্থাৎ নাজাতের পথ। তাবারীর ব্যাখ্যায় এর মানে ইবাদত ও আনুগত্য শুধু তাঁর জন্য খাঁটি রাখা, তাঁর সঙ্গে কিছু শরিক না করা। ইবন কাসীর বলেন, ইবাদতে একনিষ্ঠ, আর তাঁর দিকে মুখ ফেরানোতেও।"
+          },
+          {
+            "en": "Al-Qurtubi hears a reproach inside the clause: you have not been sincere, so how can you claim what we have more right to? Then he defines ikhlas as clearing a deed of any regard for created beings. Al-Baghawi brings Sa'id ibn Jubayr: a servant makes his religion and his deed purely for Allah, associates nothing with Him in his religion, and does not show off with his deed. He adds al-Fudayl's saying on leaving or doing deeds because of people, which the reflection on 4:38 to 4:40 gives.",
+            "bn": "বাক্যটির ভেতরে কুরতুবী একটা তিরস্কারও শোনেন: তোমরা তো একনিষ্ঠ হওনি, তাহলে যাতে আমাদের হক বেশি, তার দাবি করো কীভাবে? এরপর ইখলাসের সংজ্ঞা দেন তিনি: আমলকে সৃষ্টির দিকে তাকানো থেকে সাফ করে ফেলা। বাগাভী আনেন সাঈদ ইবন জুবায়রের কথা: বান্দা তার দ্বীন ও আমল আল্লাহর জন্য খাঁটি করবে, দ্বীনে তাঁর সঙ্গে কাউকে শরিক করবে না, আমল দিয়ে লোক দেখাবে না। মানুষের কারণে আমল ছাড়া বা করা নিয়ে ফুদাইলের উক্তিটিও তিনি আনেন। সেটি আছে ৪:৩৮ থেকে ৪:৪০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi also passes on al-Junayd's description: sincerity is a secret between the servant and Allah. No angel knows it, to write it down; no devil knows it, to spoil it; no desire knows it, to bend it. A claim of closeness is made out loud, before an audience. What the verse puts in its place cannot be displayed at all. Three endings in this passage also form a line: we submit to Him in 2:136, we worship Him in 2:138, we are sincere to Him here. That link is this article's own.",
+            "bn": "কুরতুবী জুনায়দের একটি বর্ণনাও শোনান: ইখলাস বান্দা আর আল্লাহর মাঝখানের গোপন কথা। ফেরেশতা তা জানে না যে লিখে রাখবে, শয়তান জানে না যে নষ্ট করবে, প্রবৃত্তিও জানে না যে বাঁকিয়ে দেবে। কাছের মানুষ হওয়ার দাবি করা হয় জোর গলায়, লোকের সামনে। আয়াত তার জায়গায় যা রাখে, তা দেখানোরই উপায় নেই। এ অংশের তিনটি সমাপ্তিও পাশাপাশি পড়া যায়: ২:১৩৬-এ আমরা তাঁর কাছে আত্মসমর্পিত, ২:১৩৮-এ আমরা তাঁর ইবাদতকারী, আর এখানে আমরা তাঁর জন্য একনিষ্ঠ। এই যোগসূত্র এ লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said From a Clear Heart",
+          "bn": "খাঁটি মনে বলা কালিমা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi brings two reports about sincerity to this clause. One he takes from ad-Daraqutni, through ad-Dahhak ibn Qays; the other he relays from al-Qushayri and others without a chain. He grades neither, so they are only mentioned here and nothing is built on them. On a deed shared between Allah and someone else, Muslim's Sahih has a hadith (2985), and its wording is in the reflection on 39:65. None of the other commentaries read here attaches a narration from the Prophet ﷺ to this verse.",
+            "bn": "এ বাক্যের আলোচনায় কুরতুবী ইখলাস নিয়ে দুটি বর্ণনা আনেন। একটি নেন দারাকুতনী থেকে, দাহহাক ইবন কায়সের সূত্রে। অন্যটি আনেন কুশায়রী ও অন্যদের বরাতে, কোনো সনদ ছাড়া। কোনোটিরই মান তিনি বলেন না, তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। যে আমলে আল্লাহর সঙ্গে অন্য কাউকে ভাগ দেওয়া হয়, তা নিয়ে সহীহ মুসলিমে একটি হাদীস আছে (২৯৮৫), তার ভাষ্য পাবেন ৩৯:৬৫ আয়াতের আলোচনায়। এখানে পড়া অন্য কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো বর্ণনা জোড়ে না।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, carries the same root as mukhlisun. In Sahih al-Bukhari (99) the Prophet ﷺ is asked who will be the luckiest to gain his intercession on the Day of Resurrection, and he tells Abu Hurayrah (RA): \"I have thought that none will ask me about it before you as I know your longing for the (learning of) Hadiths. The luckiest person who will have my intercession on the Day of Resurrection will be the one who said sincerely from the bottom of his heart 'None has the right to be worshipped but Allah.'\"",
+            "bn": "এ আয়াতের সঙ্গে জোড়া নয়, এমন একটি সাধারণ হাদীসে মুখলিসূন শব্দের একই ধাতু এসেছে। সহীহ বুখারীতে (৯৯) আছে, নবী ﷺ-কে জিজ্ঞেস করা হয়, কিয়ামতের দিন তাঁর শাফাআত পেয়ে সবচেয়ে সৌভাগ্যবান হবে কে। তিনি আবু হুরায়রা (রাঃ)-কে বলেন: \"আমার ধারণা ছিল, তোমার আগে এ বিষয়ে আমাকে আর কেউ জিজ্ঞেস করবে না, কারণ হাদীসের প্রতি তোমার আগ্রহ আমি দেখেছি। কিয়ামতের দিন আমার শাফাআত পেয়ে সবচেয়ে সৌভাগ্যবান হবে সেই ব্যক্তি, যে অন্তর থেকে খাঁটি মনে বলেছে, আল্লাহ ছাড়া কোনো ইলাহ নেই।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The word translated sincerely is khalisan. The good fortune is tied to what the heart holds when the tongue speaks, and the answer names no tribe, no family and no early generation. The claim answered in 2:139 had leaned on forefathers and on coming first. That reading of the two texts together belongs to this article and to none of the commentators.",
+            "bn": "'খাঁটি মনে' কথাটার আরবি হলো খালিসান। মুখ যখন কথাটা বলে, অন্তরে তখন কী আছে, সৌভাগ্য বাঁধা তারই সঙ্গে। উত্তরে কোনো গোত্র, কোনো পরিবার বা কোনো আগের প্রজন্মের নাম নেই। ২:১৩৯ আয়াতে যে দাবির জবাব, তা ভর দিয়ে ছিল বাপ-দাদা আর আগে আসার উপর। দুটি পাঠকে এভাবে মিলিয়ে পড়া এ লেখার নিজের, কোনো তাফসীরকারের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Debate Stops Being Good",
+          "bn": "তর্ক কখন কল্যাণ হারায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di opens his comment by defining the act itself. Muhajjah is an argument between two or more over matters in dispute, where each side wants its own view to win and the other's to fall. What is asked of it, he says, is that it be done in the way that is best: by the nearest road that brings someone astray back to the truth, establishes the proof against the stubborn, and makes truth and falsehood clear. Once it leaves these aims it becomes wrangling and quarrelling with no good in it, and it gives rise to harm.",
+            "bn": "সা'দী তাঁর আলোচনা শুরু করেন কাজটার সংজ্ঞা দিয়ে। মুহাজ্জাহ হলো মতভেদের বিষয়ে দুই বা ততোধিক জনের তর্ক, যেখানে প্রত্যেকে চায় নিজের কথা জিতুক আর অন্যের কথা খারিজ হোক। তিনি বলেন, এখানে কাম্য হলো সবচেয়ে সুন্দর পথে তর্ক করা। সে পথ হবে সবচেয়ে কাছের, যা পথহারাকে সত্যে ফিরিয়ে আনে, হঠকারীর সামনে প্রমাণ দাঁড় করায়, সত্য আর মিথ্যা স্পষ্ট করে দেয়। এসব লক্ষ্য থেকে সরে গেলে তা হয়ে যায় নিছক কথা-কাটাকাটি আর ঝগড়া। তাতে কোনো কল্যাণ থাকে না, জন্ম নেয় অনিষ্ট।"
+          },
+          {
+            "en": "He closes by calling the verse a gentle guidance to the way of arguing, since matters rest on joining what is alike and separating what differs. The order of the clauses shows it, in this article's reading. First comes what both sides accept, one Lord. Then comes what neither can take from the other, their deeds. Only then comes the difference, and it is stated as the speakers' own duty. A hadith on leaving a quarrel even when one is right is quoted in the reflection on 3:105.",
+            "bn": "শেষে তিনি আয়াতটিকে বলেন তর্কের পদ্ধতি শেখানোর এক কোমল নির্দেশনা। কারণ সব বিষয়ের ভিত্তি হলো একই রকম জিনিসকে এক করা আর ভিন্ন জিনিসকে আলাদা রাখা। এ লেখার পাঠে, বাক্যগুলোর ক্রমেই তা দেখা যায়। প্রথমে আসে যা দুই পক্ষই মানে, রব একজন। তারপর আসে যা কেউ কারও কাছ থেকে নিতে পারে না, যার যার আমল। তারপরই কেবল আসে তফাতের কথা, সেটাও বলা হয় বক্তাদের নিজেদের দায়িত্ব হিসেবে। নিজে ঠিক হয়েও ঝগড়া ছেড়ে দেওয়া নিয়ে একটি হাদীস উদ্ধৃত আছে ৩:১০৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Claim to Be Closer",
+          "bn": "নিজেকে বেশি আপন ভাবার আগে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse answers a claim made in one dispute, and it describes what the text describes. It licenses nothing against any Jew or Christian, or any other living person or community. Its own first words leave no room for contempt, since the One we worship is their Lord too. Nor does it hand Muslims a new title to boast of. We are sincere to Him is a sentence each speaker has to make true, and being born among those who recite it does not do that.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি নির্দিষ্ট বিতর্কে তোলা একটি দাবির জবাব দেয়, আর পাঠে যা আছে তারই বর্ণনা দেয়। কোনো ইয়াহূদী বা নাসারা, কিংবা জীবিত অন্য কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এর প্রথম কথাটাই তো কাউকে তুচ্ছ করার পথ বন্ধ করে দেয়, কারণ আমরা যাঁর ইবাদত করি, তিনি তাদেরও রব। মুসলিমদের হাতেও এ আয়াত গর্ব করার নতুন কোনো খেতাব তুলে দেয় না। 'আমরা তাঁর জন্য একনিষ্ঠ', এ কথা প্রত্যেককে নিজের জীবনে সত্য করতে হয়। যারা এটা তিলাওয়াত করে তাদের ঘরে জন্ম নিলেই তা সত্য হয়ে যায় না।"
+          },
+          {
+            "en": "So try it on something small this week. Choose one deed no one will hear about, and leave it unmentioned. When a talk about religion grows warm, ask whether you still want the other person to see the truth, or only to lose. And when you catch yourself feeling nearer to Allah than someone else, look at what the feeling rests on. A supplication on the verse's theme, composed here and not narrated: O Allah, our Lord and the Lord of all, make what we do for You truly Yours.",
+            "bn": "এ সপ্তাহে ছোট কিছু দিয়ে শুরু করুন। এমন একটা আমল বেছে নিন যার কথা কেউ শুনবে না, আর নিজেও তা কাউকে বলবেন না। দ্বীন নিয়ে আলাপ গরম হয়ে উঠলে নিজেকে জিজ্ঞেস করুন, আপনি কি এখনো চান মানুষটা সত্য দেখুক, নাকি শুধু চান সে হারুক? আর নিজেকে কারও চেয়ে আল্লাহর বেশি কাছের মনে হলে দেখুন, সে অনুভূতি কিসের উপর দাঁড়িয়ে। আয়াতের বিষয় ধরে একটি দোয়া, এটি এখানে রচিত, হাদীসে বর্ণিত নয়: হে আল্লাহ, আমাদের রব, সকলের রব, আপনার জন্য যা করি তা সত্যিই আপনার করে নিন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:140": {
     "sections": [
       {

@@ -78301,6 +78301,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah's promise does not run on our clock. Do not read His delay as a broken word or as approval; trust what He has said, and use the time He gives.",
     "lessonBn": "আল্লাহর ওয়াদা আমাদের ঘড়ি ধরে চলে না। দেরি দেখে ভাববেন না তিনি কথা রাখেননি, বা যা চলছে তাতে তিনি রাজি। তাঁর কথায় ভরসা রাখুন, আর যে সময় দিয়েছেন তা কাজে লাগান।"
+  },
+  "2:139": {
+    "reflectionEn": "They argued that they stood closer to Allah: their prophets came first, their Book was older. The answer does not trade one boast for another. It starts from what both sides share: He is our Lord and your Lord. Then it sets the accounts apart, our deeds for us and your deeds for you. After that, one thing is left to say, and it is about the speaker and not the opponent: we are sincere to Him. An old name, a long history, a good family, none of these brings anyone nearer. I can win an argument about Allah and still be far from Him. The question this leaves me with is quiet: the things I do for Him, are they really for Him?",
+    "reflectionBn": "তাদের যুক্তি ছিল, আল্লাহর কাছে তারাই বেশি আপন। তাদের নবীরা আগে এসেছেন, তাদের কিতাবও পুরোনো। জবাবে কিন্তু পাল্টা বড়াই নেই। কথা শুরু হয় দুই পক্ষের মিলের জায়গা থেকে: তিনি আমাদেরও রব, তোমাদেরও রব। তারপর হিসাব আলাদা হয়ে যায়, আমাদের আমল আমাদের, তোমাদের আমল তোমাদের। এরপর বলার থাকে একটাই কথা, আর সেটা প্রতিপক্ষকে নিয়ে নয়, নিজেকে নিয়ে: আমরা তাঁরই জন্য একনিষ্ঠ। পুরোনো নাম, লম্বা ইতিহাস, ভালো বংশ, এর কোনোটাই কাউকে কাছে টেনে নেয় না। আল্লাহকে নিয়ে তর্কে আমি জিতে যেতে পারি, অথচ তাঁর কাছ থেকে দূরেই থেকে যেতে পারি। আয়াতটি তাই আমার কাছে নিচু গলায় একটা প্রশ্ন রেখে যায়: তাঁর জন্য যা করি, তা কি সত্যিই তাঁর জন্য?",
+    "pointsEn": [
+      "When I feel closer to Allah than someone else, what is that feeling resting on: my deeds, or my name and background?",
+      "In my last argument about religion, did I want the truth to be seen, or did I want to win?",
+      "Which good deed of mine would I still do if nobody ever came to know of it?",
+      "Can I begin a hard conversation from what we share before I come to where we differ?",
+      "Whose deeds have I been counting lately, when only my own will be given to me?"
+    ],
+    "pointsBn": [
+      "নিজেকে যখন অন্য কারও চেয়ে আল্লাহর বেশি কাছের মনে হয়, সে অনুভূতি দাঁড়িয়ে থাকে কিসের উপর? আমার আমল, নাকি আমার নাম-পরিচয়?",
+      "দ্বীন নিয়ে শেষ যে তর্কটা করেছি, তাতে কি চেয়েছিলাম সত্যটা সামনে আসুক, নাকি চেয়েছিলাম নিজে জিতি?",
+      "আমার কোন নেক কাজটা কেউ কোনোদিন না জানলেও আমি করে যেতাম?",
+      "কঠিন কোনো আলাপে অমিলের কথায় যাওয়ার আগে আমি কি মিলের জায়গাটা থেকে শুরু করতে পারি?",
+      "ইদানীং কার আমল গুনে চলেছি, যেখানে আমার হাতে আসবে শুধু আমার নিজেরটাই?"
+    ],
+    "lessonEn": "Do not argue your way to a place near Allah; He is everyone's Lord, each carries his own deeds, and what you can offer Him is a sincere heart.",
+    "lessonBn": "তর্ক করে আল্লাহর কাছের মানুষ হওয়া যায় না; তিনি সবারই রব, আমল যার যার, আর তাঁর সামনে আপনি যা পেশ করতে পারেন তা হলো খাঁটি মন।"
   }
 };
 
