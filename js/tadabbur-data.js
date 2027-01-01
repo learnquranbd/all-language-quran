@@ -77721,6 +77721,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You will be taken to your Lord on a day you do not choose, so turn towards Him now, while going to Him is still something you can choose.",
     "lessonBn": "যে দিন আপনি বেছে নেবেন না, সে দিন আপনাকে আপনার রবের কাছে নেওয়া হবে। তাই এখনই তাঁর দিকে ফিরুন, যখন তাঁর দিকে যাওয়াটা আপনার নিজের ইচ্ছার ব্যাপার।"
+  },
+  "38:36": {
+    "reflectionEn": "A prophet asks for a kingdom, and the first answer he receives is the wind. It could have come as a storm. Instead it runs softly, goes where he means to go, and moves because Allah made it serve him. The verse puts great strength and great gentleness into one breath. I hold small strengths of my own: a voice, a wage, a position, a say in someone's day. None of them began with me. When they move, do the people near me feel carried, or blown about? And where am I sending them? Nobody else is promised that wind. Yet I can ask that whatever Allah has put in my hands travels gently, arrives where good is meant, and leaves no one hurt along its way.",
+    "reflectionBn": "এক নবী রাজত্ব চাইলেন, আর জবাবে সবার আগে পেলেন বাতাস। সে বাতাস ঝড় হয়েও আসতে পারত। অথচ তা বয় নরম হয়ে, যায় তিনি যেখানে যেতে চান, আর চলে এ জন্যই যে আল্লাহ তাকে তাঁর সেবায় লাগিয়েছেন। বিরাট শক্তি আর বিরাট কোমলতা, আয়াতটি দুটোকে এক নিঃশ্বাসে বলে দেয়। আমার হাতেও ছোটখাটো কিছু শক্তি আছে: গলার স্বর, রোজগার, পদ, কারও দিনটা ভালো বা মন্দ করে দেওয়ার ক্ষমতা। এর কোনোটার শুরু আমার থেকে নয়। এগুলো যখন চলে, কাছের মানুষেরা কি ভরসা পায়, নাকি ঝাপটা খায়? আর আমি এগুলো পাঠাচ্ছিই বা কোথায়? ওই বাতাসের প্রতিশ্রুতি আর কাউকে দেওয়া হয়নি। তবু আমি চাইতে পারি, আল্লাহ আমার হাতে যা দিয়েছেন তা যেন নরম হয়ে চলে, ভালোর জায়গায় গিয়ে পৌঁছায়, আর পথে কাউকে কষ্ট না দেয়।",
+    "pointsEn": [
+      "Which strength of mine do other people feel most, and do they feel it as ease or as a storm?",
+      "When I am in a hurry to do something good, who gets pushed aside on the way?",
+      "Where have I been sending my time, money and influence lately, and did I choose that direction or drift into it?",
+      "What works smoothly for me every day that I have stopped seeing as something Allah placed at my service?",
+      "If my authority over others were taken back tomorrow, what would they remember about how I used it?"
+    ],
+    "pointsBn": [
+      "আমার কোন শক্তিটা মানুষ সবচেয়ে বেশি টের পায়? সেটা কি তাদের কাছে স্বস্তি, নাকি ঝড়?",
+      "ভালো কোনো কাজে যখন তাড়াহুড়া করি, পথে কে ধাক্কা খেয়ে সরে যায়?",
+      "ইদানীং আমার সময়, টাকা আর প্রভাব কোন দিকে যাচ্ছে? দিকটা কি আমি বেছে নিয়েছি, নাকি ভেসে ভেসে সেখানে চলে গেছি?",
+      "রোজ কোন জিনিসটা আমার জন্য নির্বিঘ্নে কাজ করে যায়, অথচ আল্লাহই যে তা আমার সেবায় লাগিয়েছেন, সে কথা আর মনে পড়ে না?",
+      "অন্যদের উপর আমার যে কর্তৃত্ব, কাল তা ফিরিয়ে নেওয়া হলে মানুষ আমার আচরণের কোন কথাটা মনে রাখবে?"
+    ],
+    "lessonEn": "Whatever strength Allah has put at your service, let it run gently and send it only where good is meant, for it moves by His leave and not by your own power.",
+    "lessonBn": "আল্লাহ যে শক্তিই আপনার সেবায় লাগিয়েছেন, তা নরম হয়ে চলুক, আর শুধু ভালোর দিকেই তাকে পাঠান। কারণ তা চলে তাঁর অনুমতিতে, আপনার নিজের জোরে নয়।"
   }
 };
 

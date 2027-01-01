@@ -4243,6 +4243,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:36": {
+    "sections": [
+      {
+        "h": {
+          "en": "So, the Answer Begins",
+          "bn": "ফা দিয়ে শুরু হলো জবাব"
+        },
+        "p": [
+          {
+            "en": "Fa-sakhkharna lahu r-riha tajri bi-amrihi rukha'an haythu asab: so We subjected to him the wind, running by his command, softly, wherever he willed. The Arabic has eight words, and its opening fa, so, ties it to the prayer just made in 38:35. At-Tabari spells out the link: We answered his prayer for him and gave him a kingdom fit for no one after him. The Muyassar too begins with fa-stajabna lahu, so We answered him. What he asked, and why, is told at 38:35; here the giving starts.",
+            "bn": "ফাসাখখারনা লাহুর রীহা তাজরী বিআমরিহী রুখাআন হাইসু আসাব: অতঃপর আমি বাতাসকে তাঁর অধীন করে দিলাম, তা তাঁর আদেশে নরম হয়ে বইত, যেখানে তিনি চাইতেন। আরবিতে শব্দ আটটি। শুরুর ফা, অর্থাৎ অতঃপর, আয়াতটিকে বেঁধে দেয় ৩৮:৩৫ আয়াতের দোয়ার সঙ্গে। যোগসূত্রটা তাবারী খুলে বলেন: আমি তাঁর দোয়া কবুল করলাম, তাঁকে এমন রাজত্ব দিলাম যা তাঁর পরে আর কারও জন্য মানানসই নয়। মুয়াসসারও শুরু করে ফাসতাজাবনা লাহু দিয়ে, অতঃপর আমি তাঁর ডাকে সাড়া দিলাম। তিনি কী চেয়েছিলেন আর কেন, তা বলা আছে ৩৮:৩৫ আয়াতের আলোচনায়। এখান থেকে শুরু হলো দেওয়া।"
+          },
+          {
+            "en": "Ad-Dahhak, in at-Tabari, counts what was new. On the day Sulayman (AS) prayed, he says, the wind was not yet in his kingdom, nor was every builder and diver among the devils; he called on his Lord while turning to Him and asking forgiveness, Allah granted what he asked, and his kingdom was complete. The builders and divers belong to 38:37. The wind comes first, under the verb sakhkharna, We subjected, which this surah used in 38:18 when the mountains glorified with Dawud (AS). The father's mountains and the son's wind have one Giver.",
+            "bn": "নতুন কী যোগ হলো, তাবারীর বর্ণনায় দাহহাক তার হিসাব দেন। তিনি বলেন, সুলাইমান (আঃ) যেদিন দোয়া করেন, সেদিন বাতাস তাঁর রাজত্বে ছিল না, শয়তানদের মধ্যকার নির্মাতা আর ডুবুরিরাও ছিল না। তওবা আর ইস্তিগফারের সময় তিনি তাঁর রবকে ডাকলেন, তিনি যা চেয়েছিলেন আল্লাহ তা-ই তাঁকে দিলেন, আর তাঁর রাজত্ব পূর্ণ হলো। নির্মাতা ও ডুবুরিদের কথা ৩৮:৩৭ আয়াতে। বাতাস এসেছে সবার আগে, সাখখারনা ক্রিয়ার অধীনে: আমি অধীন করে দিলাম। এ সূরায় ৩৮:১৮ আয়াতেও এই ক্রিয়া এসেছে, যেখানে পাহাড় দাঊদ (আঃ)-এর সঙ্গে তাসবীহ পড়ত। বাবার পাহাড় আর ছেলের বাতাস, দুটোরই দাতা একজন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Cut From Softness",
+          "bn": "কোমলতা থেকে গড়া শব্দ"
+        },
+        "p": [
+          {
+            "en": "Rukha' is found nowhere else in the Qur'an, so its meaning has to be looked for with care. At-Tabari explains it as rikhwa, layyina, yielding and soft, and derives it from rakhawa, softness. He brings Ibn Zayd for the same: rukha' is the soft one. Al-Baghawi says soft, not storming, and al-Qurtubi also begins with soft. In the order of the Arabic the word arrives late. First we hear that the wind was made to serve, then that it ran at a man's command, and only then how it ran.",
+            "bn": "রুখাআ শব্দটি কুরআনে আর কোথাও নেই, তাই এর অর্থ খুঁজতে হয় যত্ন করে। তাবারী এর ব্যাখ্যা দেন রিখওয়া, লায়্যিনা বলে, মানে নমনীয় আর নরম। তাঁর মতে শব্দটি এসেছে রাখাওয়া থেকে, যার অর্থ কোমলতা। ইবন যায়দ থেকেও তিনি একই কথা আনেন: রুখাআ মানে নরম। বাগাভী বলেন, নরম, ঝোড়ো নয়। কুরতুবীও শুরু করেন নরম দিয়েই। আরবির বিন্যাসে শব্দটি আসে দেরিতে। আগে শুনি বাতাসকে সেবায় লাগানো হয়েছে, তারপর শুনি তা চলে একজন মানুষের আদেশে, আর সবশেষে জানা যায় তার চলার ধরন।"
+          },
+          {
+            "en": "Mujahid's gloss, which at-Tabari carries by two chains, is a single word, tayyiba, good or pleasant. The Qur'an itself puts that word beside the wind in 10:22, where passengers sail with a good wind, rih tayyiba, and rejoice in it until a storm wind, 'asif, comes upon them. The link between the two verses is our own observation. In 10:22 the good wind gives way, and those on board can do nothing about it. In 38:36 the wind has been placed under a prophet's word, and the verse speaks of no such change.",
+            "bn": "মুজাহিদের ব্যাখ্যা মাত্র এক শব্দের, তাবারী তা দুই সনদে এনেছেন: তায়্যিবা, ভালো বা মনোরম। কুরআন নিজেই ১০:২২ আয়াতে বাতাসের পাশে এ শব্দ বসিয়েছে। সেখানে যাত্রীরা ভালো বাতাসে, রীহ তায়্যিবা, জাহাজে চলছে আর তাতে খুশি। তারপর তাদের উপর এসে পড়ে ঝোড়ো বাতাস, আসিফ। দুই আয়াতের এই মিলটুকু আমাদের নিজেদের লক্ষ করা। ১০:২২ আয়াতে ভালো বাতাস সরে যায়, জাহাজের মানুষের কিছুই করার থাকে না। ৩৮:৩৬ আয়াতে বাতাস রাখা হয়েছে একজন নবীর কথার অধীনে, আর এমন কোনো বদলের কথা আয়াতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Gale Nor Crawl",
+          "bn": "ঝড়ও নয়, ঢিমে চালও নয়"
+        },
+        "p": [
+          {
+            "en": "Soft might suggest slow. Two early voices in at-Tabari answer that. Qatada says the wind was swift and pleasant, and adds that it was neither storming nor slow. Al-Hasan, through Qurra, describes a middle pace: not storming, and not slight either, but in between, and that is rukha'. For both of them the word does not mean a lack of power. It names a manner of moving in which pace and ease are found together, as anyone knows who has been driven a long way by a careful driver.",
+            "bn": "নরম শুনলে মনে হতে পারে ধীর। তাবারীর আনা প্রথম যুগের দুজনের কথায় তার জবাব আছে। কাতাদা বলেন, বাতাসটি ছিল দ্রুত ও মনোরম, ঝোড়ো নয়, আবার ধীরও নয়। কুররার সূত্রে হাসান বসরী বলেন মাঝামাঝি এক গতির কথা: ঝোড়ো নয়, একেবারে মৃদুও নয়, এ দুয়ের মাঝখানে যা, তা-ই রুখাআ। দুজনের কারও কাছেই শব্দটির মানে শক্তির অভাব নয়। এ এমন এক চলা, যেখানে গতি আর আরাম একসঙ্গে থাকে। সাবধানী চালকের গাড়িতে যিনি লম্বা পথ পাড়ি দিয়েছেন, তিনি জিনিসটা চেনেন।"
+          },
+          {
+            "en": "That matters, because the Qur'an gives this wind a great reach. In 34:12 its morning course was a month and its evening course a month, and the reflection there tells how the commentators measured it. A breeze too weak to stir a curtain would not fit that verse. Al-Hasan himself, as Ibn Kathir quotes him here, brings that measure to this verse: Allah gave Sulayman (AS) what was better than the horses and swifter, the wind whose morning was a month and whose evening was a month. On his account the softness took nothing from the distance.",
+            "bn": "কথাটা জরুরি, কারণ কুরআনে এ বাতাসের পাল্লা অনেক দূরের। ৩৪:১২ আয়াতে তার সকালের পথ এক মাসের, বিকেলের পথও এক মাসের। তাফসীরকারেরা তা কীভাবে মেপেছেন, সে কথা ওই আয়াতের আলোচনায় আছে। যে হাওয়ায় পর্দাও নড়ে না, তা ওই আয়াতের সঙ্গে মেলে না। ইবন কাসীর এখানে হাসান বসরীর যে কথা এনেছেন, তাতে ওই মাপটাই এ আয়াতে চলে আসে: আল্লাহ সুলাইমান (আঃ)-কে দিলেন ঘোড়ার চেয়ে ভালো ও দ্রুত কিছু, সেই বাতাস, যার সকাল এক মাসের আর বিকেল এক মাসের। তাঁর কথায় নরম হওয়ার কারণে দূরত্ব একটুও কমেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or, a Wind That Obeys",
+          "bn": "অথবা, যে বাতাস কথা শোনে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then records a second meaning under the words others said: rukha' means obedient to Sulayman (AS). He brings it from Ibn 'Abbas (RA) by two chains, once as muti'atan lahu, obedient to him, and once as al-muti'a, the obedient. Al-Hasan says it too, this time through Abu Raja', and so does ad-Dahhak. As-Suddi's word is taw'an, willingly. Al-Hasan therefore stands on both lists, and whoever quotes him on this word should say which report is meant.",
+            "bn": "এরপর 'অন্যরা বলেছেন' বলে তাবারী দ্বিতীয় অর্থটি লেখেন: রুখাআ মানে সুলাইমান (আঃ)-এর অনুগত। ইবন আব্বাস (রাঃ) থেকে তিনি এটি আনেন দুই সনদে, একবার মুতীআতান লাহু, তাঁর অনুগত, আরেকবার আল-মুতীআ, অনুগত। হাসান বসরীও এ কথা বলেছেন, এবার আবু রাজার সূত্রে। দাহহাকও তা-ই বলেন। সুদ্দীর শব্দ তাওআন, স্বেচ্ছায়। ফলে হাসান বসরীর নাম আছে দুই তালিকাতেই। এ শব্দের ব্যাখ্যায় কেউ তাঁর কথা আনলে কোন বর্ণনাটি আনছেন, সেটাও বলে দেওয়া উচিত।"
+          },
+          {
+            "en": "At-Tabari gives the soft wind first, in his own words, and so shows where he stands, but he adds no argument against the other side. The Muyassar builds its sentence on obedience: We made the wind submissive, running by his command, obedient for all its strength and force, wherever he wished. The two meanings lie close. One describes how the wind touched what it met, the other how it answered the one who commanded it. The difference is over what a single word says, and it is left open here.",
+            "bn": "তাবারী নরম বাতাসের অর্থটি আগে দেন, নিজের ভাষায়। তাঁর অবস্থান তাতেই বোঝা যায়, তবে অন্য পক্ষের বিরুদ্ধে তিনি কোনো যুক্তি দেননি। মুয়াসসার তার বাক্য গড়েছে আনুগত্যের উপর: আমি বাতাসকে বশ করে দিলাম, তা তাঁর আদেশে বইত, নিজের শক্তি ও তীব্রতা নিয়েও অনুগত হয়ে, যেখানে তিনি চাইতেন। দুই অর্থ কাছাকাছি। একটি বলে, বাতাস যা ছুঁত তাকে কেমন করে ছুঁত। অন্যটি বলে, যিনি আদেশ দিতেন তাঁকে কেমন করে মানত। মতভেদ শুধু এক শব্দের অর্থ নিয়ে, এখানে তা খোলাই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strong, Yet Harming No One",
+          "bn": "জোর আছে, ক্ষতি নেই"
+        },
+        "p": [
+          {
+            "en": "In 21:81 the wind given to Sulayman (AS) is 'asifa, storming. How can it be soft here? None of the Arabic commentaries read on this verse sets the two side by side, yet two of them word their gloss in a way that meets the question. Al-Qurtubi says it was soft, together with its strength and its force, so that it would harm no one, and it carried him with his army, his soldiers and his procession. The Muyassar, as quoted above, has obedient, with its strength and force. In both the power stays; al-Qurtubi adds that it was kept from doing harm.",
+            "bn": "২১:৮১ আয়াতে সুলাইমান (আঃ)-কে দেওয়া বাতাস আসিফা, ঝোড়ো। তাহলে এখানে তা নরম হয় কী করে? এ আয়াতের যেসব আরবি তাফসীর পড়া হয়েছে, তার কোনোটিই দুই আয়াতকে পাশাপাশি রাখেনি। তবে দুটির ভাষা এ প্রশ্নের জবাব হয়ে যায়। কুরতুবী বলেন, বাতাসটি ছিল নরম, সঙ্গে ছিল তার শক্তি ও তীব্রতা, যাতে কারও ক্ষতি না হয়। তা তাঁকে বয়ে নিত তাঁর বাহিনী, সৈন্য আর বহরসহ। মুয়াসসারের কথা উপরে এসেছে: শক্তি ও তীব্রতা নিয়েও অনুগত। দুজনের কথাতেই শক্তি অটুট থাকে। কুরতুবী এর সঙ্গে যোগ করেন, ক্ষতি করা থেকে তাকে ঠেকিয়ে রাখা হয়েছিল।"
+          },
+          {
+            "en": "The direct answers stand in the reflection on 21:81. There al-Baghawi says the wind blew hard or soft as Sulayman (AS) wished, a report from Wahb ibn Munabbih has a storming wind lift his company and a soft one carry it, and Ma'arif al-Qur'an describes great speed without turbulence. They are only named here. What this verse adds is its own word order: by his command comes before softly. In 14:32 the same phrase, bi-amrihi, is used of ships running on the sea by Allah's command, and it is He who placed this wind under His servant's.",
+            "bn": "সরাসরি জবাবগুলো আছে ২১:৮১ আয়াতের আলোচনায়। সেখানে বাগাভী বলেন, সুলাইমান (আঃ) যেমন চাইতেন, বাতাস তেমনই জোরে বা নরম হয়ে বইত। ওয়াহব ইবন মুনাব্বিহের বর্ণনায় ঝোড়ো বাতাস তাঁর দলবলকে উপরে তোলে, আর নরম বাতাস বয়ে নেয়। মাআরিফুল কুরআন বলে প্রচণ্ড গতির কথা, যাতে কোনো তোলপাড় নেই। এখানে শুধু নামটুকু নেওয়া হলো। এ আয়াত যোগ করে তার নিজের শব্দের ক্রম: 'তাঁর আদেশে' কথাটি আসে 'নরম হয়ে' কথাটির আগে। ১৪:৩২ আয়াতে এই একই কথা, বিআমরিহী, এসেছে সমুদ্রে আল্লাহর আদেশে চলা জাহাজের বেলায়। আর এ বাতাসকে নিজের বান্দার আদেশের অধীনে রেখেছেন তিনিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asaba, Where He Willed",
+          "bn": "আসাবা মানে যেখানে চাইলেন"
+        },
+        "p": [
+          {
+            "en": "Haythu asab: most of the commentators explain it in two words, haythu arad, where he willed. At-Tabari relays that from Ibn 'Abbas (RA), al-Hasan, Qatada, ad-Dahhak, Wahb ibn Munabbih, as-Suddi and Ibn Zayd, and from Mujahid in the form haythu sha', where he wished. Al-Baghawi and the Muyassar agree, and Ibn Kathir says: wherever he willed of the lands. On the meaning there is no dispute among them. What needs explaining is how asaba, a verb so often used for hitting or befalling, came to carry it.",
+            "bn": "হাইসু আসাব: বেশির ভাগ তাফসীরকার এর অর্থ করেন দুই শব্দে, হাইসু আরাদ, যেখানে তিনি চাইলেন। তাবারী এটি আনেন ইবন আব্বাস (রাঃ), হাসান বসরী, কাতাদা, দাহহাক, ওয়াহব ইবন মুনাব্বিহ, সুদ্দী আর ইবন যায়দ থেকে। মুজাহিদের শব্দ হাইসু শাআ, যেখানে তাঁর ইচ্ছা হলো। বাগাভী ও মুয়াসসারও একমত। ইবন কাসীর বলেন, যে দেশেই তিনি চাইতেন। অর্থ নিয়ে তাঁদের মধ্যে কোনো বিরোধ নেই। বোঝার বিষয় হলো, আসাবা ক্রিয়াটি তো প্রায়ই আসে আঘাত করা বা এসে পড়া বোঝাতে। তাহলে 'চাওয়া' অর্থটা এলো কোথা থেকে?"
+          },
+          {
+            "en": "The answer is taken from the way the Arabs spoke. At-Tabari cites the phrase asaba llahu bika khayran, meaning Allah willed good for you. Al-Baghawi and al-Qurtubi cite a saying, which al-Baghawi has as asaba s-sawab fa-akhta'a l-jawab: he meant to say what was right, and missed the answer. Al-Qurtubi has this explanation from Ibn al-A'rabi, and adds a line of poetry on a man who aimed at the words, was not able to, and missed the answer. In these examples asaba looks to what is intended, even where the attempt falls short.",
+            "bn": "জবাব খোঁজা হয়েছে আরবদের মুখের ভাষায়। তাবারী আনেন আসাবাল্লাহু বিকা খাইরান কথাটি, যার মানে আল্লাহ তোমার ভালো চেয়েছেন। বাগাভী ও কুরতুবী আনেন আরেকটি প্রচলিত কথা, বাগাভীর ভাষায় আসাবাস সাওয়াব ফাআখতাআল জাওয়াব: সে ঠিক কথাটাই বলতে চেয়েছিল, কিন্তু জবাবে ভুল করে ফেলল। কুরতুবী এ ব্যাখ্যা দেন ইবনুল আরাবী থেকে। সঙ্গে আনেন কবিতার একটি চরণ: একজন কথাটা বলতে চাইল, পারল না, জবাবে ভুল হয়ে গেল। এসব উদাহরণে আসাবা বোঝায় মনের লক্ষ্যটাকে, চেষ্টা সফল না হলেও।"
+          },
+          {
+            "en": "Al-Qurtubi then lists further notes. It is said that asaba means willed in the dialect of Himyar; Qatada says it is the tongue of Hajar; and it is said that the sense is wherever he headed, taken from the arrow that hits the target aimed at. The last keeps the familiar meaning of the verb in view. An arrow's hit begins with an aim, and on this picture the wind goes straight to the place Sulayman (AS) had in mind. Al-Qurtubi sets these beside each other and does not choose.",
+            "bn": "কুরতুবী এরপর আরও কয়েকটি কথা লেখেন। বলা হয়, হিময়ারের উপভাষায় আসাবা মানে চাওয়া। কাতাদা বলেন, এটি হাজারের ভাষা। আবার বলা হয়, এর অর্থ যেদিকেই তিনি রওনা হতেন, আর অর্থটি নেওয়া তীর থেকে, যে তীর নিশানায় গিয়ে লাগে। শেষ কথাটিতে ক্রিয়ার চেনা অর্থ হারায় না। তীর লাগার আগে থাকে তাক করা। এ ছবিতে সুলাইমান (আঃ)-এর মনে যে জায়গা, বাতাস সোজা সেখানেই যায়। কুরতুবী কথাগুলো পাশাপাশি রেখে দেন, কোনোটি বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In the Horses' Place",
+          "bn": "ঘোড়ার জায়গায় বাতাস"
+        },
+        "p": [
+          {
+            "en": "Why the wind, of all things? At-Tabari says it was given in place of the horses that had occupied Sulayman (AS) from the prayer, and he brings a report from al-Hasan, through 'Awf, that Allah gave him in exchange something swifter than they were. Ibn Kathir quotes al-Hasan to the same effect. What happened with the horses, and the different ways of reading it, is told at 38:32 and 38:33. The Qur'an does not itself say that one replaced the other; that link is al-Hasan's, and at-Tabari's after him.",
+            "bn": "এত কিছু থাকতে বাতাস কেন? তাবারী বলেন, যে ঘোড়াগুলো সুলাইমান (আঃ)-কে নামায থেকে ব্যস্ত রেখেছিল, বাতাস দেওয়া হয় সেগুলোর জায়গায়। আউফের সূত্রে হাসান বসরীর এক বর্ণনাও তিনি আনেন: আল্লাহ বদলে দিলেন ঘোড়ার চেয়েও দ্রুত কিছু। ইবন কাসীরও হাসান বসরী থেকে একই কথা আনেন। ঘোড়াগুলোর কী হয়েছিল, আর তা কত রকমে পড়া হয়েছে, সে আলোচনা আছে ৩৮:৩২ ও ৩৮:৩৩ আয়াতে। একটির বদলে অন্যটি দেওয়া হয়েছে, এ কথা কুরআন নিজে বলেনি। যোগসূত্রটি হাসান বসরীর, তাঁর পরে তাবারীর।"
+          },
+          {
+            "en": "The same report traces a day's travel: he would set out in the morning from Iliya', Jerusalem, rest at midday in Qazwin, leave again in the later part of the day and spend the night in Kabul. At 34:12 al-Hasan's route runs through Istakhr instead. Al-Qurtubi adds a description of the procession, a parasang by a parasang, in a hundred steps one above another, and marks it with fima ruwiya, as has been related. None of these accounts is traced to the Prophet ﷺ, and no grading comes with them. They are mentioned as reports, and nothing is built on them.",
+            "bn": "একই বর্ণনায় এক দিনের সফরের পথও আছে। সকালে তিনি রওনা হতেন ইলিয়া, অর্থাৎ জেরুজালেম থেকে, দুপুরে বিশ্রাম নিতেন কাজভিনে, বিকেলে আবার বেরিয়ে রাত কাটাতেন কাবুলে। ৩৪:১২ আয়াতের আলোচনায় হাসান বসরীর পথটি গেছে ইসতাখর হয়ে। কুরতুবী বহরের একটা বিবরণও দেন: লম্বায় এক ফারসাখ, চওড়ায় এক ফারসাখ, একটার উপর আরেকটা করে একশ ধাপ। সঙ্গে তিনি জুড়ে দেন ফীমা রুবিয়া, যেমনটা বর্ণিত হয়েছে। এসব বিবরণের কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায়নি, কোনো মানও বলা নেই। বর্ণনা হিসেবে উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ploughman Looks Up",
+          "bn": "হালচাষি মুখ তুলে তাকাল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi copies one more story, with Abu Nu'aim's chain to Wahb ibn Munabbih. The wind carries Sulayman (AS) over a ploughman, who remarks on the great kingdom given to the family of Dawud (AS). Sulayman (AS) comes down, walks to him, and tells him that one glorification accepted by Allah is better than all of it. No grading comes with the story, and it is Wahb's account, not a saying of the Prophet ﷺ. It is mentioned here for what it is, and the lesson does not rest on it.",
+            "bn": "কুরতুবী আরও একটি কাহিনি আনেন, আবু নুআইমের সনদে ওয়াহব ইবন মুনাব্বিহ থেকে। বাতাস সুলাইমান (আঃ)-কে নিয়ে যাচ্ছে এক হালচাষির উপর দিয়ে। দাঊদ (আঃ)-এর পরিবার কত বড় রাজত্ব পেয়েছে, চাষি সে কথা বলে ওঠে। সুলাইমান (আঃ) নেমে আসেন, হেঁটে তার কাছে যান, আর জানান যে আল্লাহ কবুল করলে একটিমাত্র তাসবীহ এ সবকিছুর চেয়ে ভালো। কাহিনিটির সঙ্গে কোনো মান বলা নেই। এটি ওয়াহবের বিবরণ, নবী ﷺ-এর কথা নয়। যা, সেটুকু হিসেবেই এখানে উল্লেখ করা হলো, শিক্ষাটা এর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "None of the commentaries read here brings a saying of the Prophet ﷺ on the words of this verse; the report about the 'ifrit belongs to the prayer of 38:35 and is told at 34:12. For the worth of glorification there is firmer ground than Wahb's story. A general hadith in Sahih Muslim (2695), not tied to this verse, has the Prophet ﷺ hold a short formula of glorification, praise, tawhid and takbir dearer than everything the sun rises over. Its wording is in the reflection on 18:46. A ploughman can say it in his own field, with no wind to carry him.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের শব্দগুলো নিয়ে নবী ﷺ-এর কোনো কথা আনেনি। ইফরিতের বর্ণনাটি ৩৮:৩৫ আয়াতের দোয়ার সঙ্গে যুক্ত, আর তা বলা হয়েছে ৩৪:১২ আয়াতের আলোচনায়। তবে তাসবীহের দাম জানতে ওয়াহবের কাহিনির চেয়ে মজবুত ভিত্তি আছে। সহীহ মুসলিমের (২৬৯৫) একটি সাধারণ হাদীসে, যা এ আয়াতের সঙ্গে যুক্ত নয়, তাসবীহ, হামদ, তাওহীদ আর তাকবীরের ছোট্ট একটি জিকির নবী ﷺ-এর কাছে সেই সবকিছুর চেয়ে প্রিয়, যার উপর সূর্য ওঠে। কথাগুলো আছে ১৮:৪৬ আয়াতের আলোচনায়। হালচাষি তা নিজের খেতে দাঁড়িয়েই পড়তে পারে, তাকে বয়ে নেওয়ার বাতাস লাগে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength That Travels Gently",
+          "bn": "যে শক্তি নরম হয়ে চলে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, writing on 38:35 to 38:37 together, calls the subjection of the wind and the command over the jinn exclusive traits of Sulayman's (AS) kingdom, which no kingdom after him has had. So no reader is being promised mastery of the weather, and nobody should claim it. When a storm takes the roof off a house, what is asked of us is prayer, shelter and help for the neighbour. What the verse leaves us is a description of power: given by Allah, running under orders, soft in its touch.",
+            "bn": "মাআরিফুল কুরআন ৩৮:৩৫ থেকে ৩৮:৩৭ আয়াত একসঙ্গে আলোচনা করে বলে, বাতাসকে বশে পাওয়া আর জিনদের উপর হুকুম চালানো ছিল শুধু সুলাইমান (আঃ)-এর রাজত্বের বৈশিষ্ট্য। তাঁর পরে কোনো রাজত্ব তা পায়নি। তাই আবহাওয়ার উপর কর্তৃত্বের প্রতিশ্রুতি কোনো পাঠককে দেওয়া হচ্ছে না, কারও তা দাবি করাও উচিত নয়। ঝড়ে কারও ঘরের চাল উড়ে গেলে আমাদের কাজ দোয়া করা, আশ্রয় দেওয়া, প্রতিবেশীর পাশে দাঁড়ানো। আয়াতটি আমাদের হাতে রেখে যায় শক্তির এক চেহারা: আল্লাহর দেওয়া, আদেশ মেনে চলা, ছোঁয়ায় নরম।"
+          },
+          {
+            "en": "Most of us hold some small power: a parent's voice, a manager's signature, a heavy lorry on a narrow road, a post that many people will read. The two meanings of rukha' make two good questions to put to it. Is it soft, so that those it passes over are not hurt? Is it obedient, so that it goes where it ought and stops when it should? Haythu asab adds a third: where do I mean it to go? That wind was given, and so is whatever moves when we speak.",
+            "bn": "আমাদের প্রায় সবার হাতেই ছোটখাটো কোনো শক্তি আছে: মা-বাবার গলার স্বর, ব্যবস্থাপকের সই, সরু রাস্তায় ভারী ট্রাক, বহু মানুষ পড়বে এমন এক পোস্ট। রুখাআর দুই অর্থ থেকে তাকে করার মতো দুটি ভালো প্রশ্ন পাওয়া যায়। তা কি নরম, যাতে যাদের উপর দিয়ে যায় তারা কষ্ট না পায়? তা কি অনুগত, যাতে যেখানে যাওয়ার কথা সেখানেই যায়, আর থামার সময় থামে? হাইসু আসাব যোগ করে তৃতীয় প্রশ্ন: আমি তাকে কোথায় পাঠাতে চাই? সে বাতাস ছিল আল্লাহর দান। আমরা কথা বললে যা নড়ে ওঠে, তা-ও তাঁরই দান।"
+          }
+        ]
+      }
+    ]
+  },
   "38:37": {
     "sections": [
       {
