@@ -73063,6 +73063,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "All of mankind will stand before the Lord of the worlds. Let each prayer rehearse that standing, and settle what you owe people before it comes.",
     "lessonBn": "সব মানুষ একদিন বিশ্বজগতের রবের সামনে দাঁড়াবে। প্রতিটি নামাজ হোক সেই দাঁড়ানোর মহড়া, আর সেদিন আসার আগেই মিটিয়ে দিন মানুষের পাওনা।"
+  },
+  "54:49": {
+    "reflectionEn": "Between a scene of the Fire and a command as quick as a glance stands one calm sentence: every thing, We created it by a measure. Not most things, and not only the ones I understand. The length of my fingers, the hour I was born, the door that closed last year: none of it slipped past Him. This does not tell me that I earned my pain, and it does not tell me to sit still. My effort lies inside the measure too. So before the matter I can work, ask and plan; after it I can stop wrestling with if only. What would change in me today if I truly believed that nothing about my life was careless?",
+    "reflectionBn": "এক পাশে আগুনের দৃশ্য, অন্য পাশে চোখের পলকের মতো দ্রুত এক আদেশ। মাঝখানে শান্ত একটি বাক্য: প্রতিটি জিনিস আমি সৃষ্টি করেছি নির্ধারিত পরিমাপে। বেশির ভাগ জিনিস নয়, কেবল আমার বোধগম্য জিনিসও নয়। আমার আঙুলের দৈর্ঘ্য, আমার জন্মের মুহূর্ত, গত বছর বন্ধ হয়ে যাওয়া সেই দরজা, কোনোটাই তাঁর নজর এড়ায়নি। এ কথা আমাকে বলে না যে কষ্টটা আমার প্রাপ্য ছিল। হাত গুটিয়ে বসে থাকতেও বলে না, কারণ আমার চেষ্টাও সেই পরিমাপের ভেতরে। তাই ঘটনার আগে আমি খাটতে পারি, চাইতে পারি, পরিকল্পনা করতে পারি। আর ঘটে যাওয়ার পরে 'ইশ, যদি' বলে নিজের সঙ্গে লড়াই থামাতে পারি। আমার জীবনের কিছুই যে হেলাফেলায় হয়নি, এ কথা মন থেকে মানলে আজ আমার ভেতরে কী বদলাত?",
+    "pointsEn": [
+      "Which part of my life do I still treat as an accident that Allah somehow did not measure?",
+      "Have I ever used what is written as an excuse for something I simply did not want to do?",
+      "Which if only do I keep going back to, and what would it take to lay it down?",
+      "When someone near me is suffering, do I offer explanations, or do I offer company and help?",
+      "What effort is in front of me this week that I should begin, asking Allah for help as I do it?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন অংশটাকে আমি এখনো নিছক দুর্ঘটনা ভাবি, যেন আল্লাহর পরিমাপ সেখানে পৌঁছায়নি?",
+      "যে কাজ আসলে করতে ইচ্ছে করেনি, তার অজুহাত হিসেবে আমি কি কখনো 'কপালে যা লেখা আছে' বলেছি?",
+      "কোন 'ইশ, যদি'-র কাছে আমি বারবার ফিরে যাই? সেটা নামিয়ে রাখতে আমার কী দরকার?",
+      "কাছের কেউ কষ্টে থাকলে আমি কি তাকে ব্যাখ্যা শোনাই, নাকি পাশে বসি আর সাহায্য করি?",
+      "এ সপ্তাহে কোন চেষ্টাটা আমার সামনে পড়ে আছে, যা আল্লাহর কাছে সাহায্য চাইতে চাইতে শুরু করা উচিত?"
+    ],
+    "lessonEn": "Everything was created by Allah's measure: work and ask for His help before a matter, rest in His decree after it, and never tell a suffering person that they deserved it.",
+    "lessonBn": "সব কিছু আল্লাহর পরিমাপে সৃষ্টি। তাই কোনো কিছুর আগে চেষ্টা করুন ও তাঁর সাহায্য চান, ঘটে গেলে তাঁর ফয়সালায় শান্ত হোন, আর কষ্টে থাকা কাউকে কখনো বলবেন না যে এটা তার প্রাপ্য ছিল।"
   }
 };
 

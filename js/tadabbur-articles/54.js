@@ -4039,6 +4039,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "54:49": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Calm Line After Saqar",
+          "bn": "সাকারের পরে শান্ত এক বাক্য"
+        },
+        "p": [
+          {
+            "en": "Inna kulla shay'in khalaqnahu bi-qadar: indeed, every thing, We created it by a measure. The verse is five Arabic words, and it stands in a severe place. In 54:48 the criminals are dragged in the Fire and told to taste the touch of Saqar. In 54:50 Allah's command is as quick as a glance, and 54:51 recalls the peoples already destroyed. Between them comes a sentence with no threat in its own words.",
+            "bn": "ইন্না কুল্লা শাইয়িন খালাকনাহু বিকাদার: নিশ্চয়ই প্রতিটি জিনিস আমি সৃষ্টি করেছি নির্ধারিত পরিমাপে। আরবিতে মাত্র পাঁচটি শব্দ, কিন্তু চারপাশটা কঠিন। ৫৪:৪৮ আয়াতে অপরাধীদের আগুনে টানা হয়, বলা হয় সাকারের ছোঁয়ার স্বাদ নিতে। ৫৪:৫০ আয়াতে আল্লাহর আদেশ চোখের পলকের মতো দ্রুত, আর ৫৪:৫১ মনে করিয়ে দেয় আগের ধ্বংস হওয়া জাতিগুলোর কথা। মাঝখানের এ বাক্যের নিজের শব্দে কোনো হুমকি নেই।"
+          },
+          {
+            "en": "How wide is every thing? As-Sa'di answers that it takes in all created beings and the worlds above and below. Allah alone created them; they have no creator but Him, and He has no partner in creating them. Al-Qurtubi carries the same width from things to events: nothing takes place in the upper world or the lower except that it comes from Allah's knowledge, His power and His will.",
+            "bn": "'প্রতিটি জিনিস' কথাটা কত বড়? সা'দী বলেন, এর মধ্যে পড়ে সমস্ত সৃষ্টি, উপরের জগৎ আর নিচের জগৎ। একা আল্লাহই এদের সৃষ্টি করেছেন। তিনি ছাড়া এদের কোনো স্রষ্টা নেই, সৃষ্টির কাজে তাঁর কোনো শরিকও নেই। কুরতুবী এই ব্যাপ্তিকে জিনিস থেকে নিয়ে যান ঘটনার দিকে: উপরের বা নিচের জগতে এমন কিছুই ঘটে না, যা আল্লাহর জ্ঞান, ক্ষমতা আর ইচ্ছা থেকে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Measure That Suits It",
+          "bn": "যার যেমন মাপ মানায়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains bi-qadar in a short phrase: bi-miqdarin qaddarnahu wa qadaynahu, by a measure that We measured out and decreed. The Muyassar uses the same words. Al-Baghawi adds a saying of al-Hasan that brings the sentence close to each creature: Allah measured for every thing of His creation the measure that is fitting for it. In al-Hasan's words the measure is not a bare limit laid on things from outside.",
+            "bn": "বিকাদার কথাটা তাবারী বোঝান ছোট একটি বাক্যাংশে: বিমিকদারিন কাদ্দারনাহু ওয়া কাদাইনাহু, এমন এক পরিমাপে, যা আমি মেপে দিয়েছি ও ফয়সালা করেছি। মুয়াসসারেও একই শব্দ। বাগাভী এর সঙ্গে হাসানের একটি উক্তি আনেন, যা কথাটাকে প্রতিটি সৃষ্টির কাছে নিয়ে আসে: আল্লাহ তাঁর সৃষ্টির প্রতিটি জিনিসের জন্য সেই মাপ ঠিক করেছেন, যা তার জন্য মানানসই। হাসানের কথায় এ মাপ বাইরে থেকে চাপানো নিছক সীমা নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an begins from this plain sense. Literally, it says, qadar means measure, and to create by it is to create with proper proportion; the verse can carry that meaning. Its example is the reader's own hand. The fingers are not equal in length. The length and breadth of arms and legs are wisely set, and bones, muscles and skin are made able to stretch and contract. Look at any part of any limb, it says, and wonders of divine wisdom open up.",
+            "bn": "মাআরিফুল কুরআন শুরু করে এই সোজা অর্থ থেকে। তার কথায়, কাদার শব্দের আক্ষরিক অর্থ পরিমাপ, আর পরিমাপে সৃষ্টি করা মানে ঠিকঠাক অনুপাতে সৃষ্টি করা। এ আয়াতে সে অর্থ নেওয়া যায়। উদাহরণটা পাঠকের নিজের হাত। আঙুলগুলো সমান লম্বা নয়। হাত-পায়ের দৈর্ঘ্য-প্রস্থ প্রজ্ঞার সঙ্গে বসানো, আর হাড়, পেশি ও চামড়া এমনভাবে গড়া যে টানলে বাড়ে, আবার গুটিয়ে আসে। যে কোনো অঙ্গের যে কোনো অংশে তাকালেই আল্লাহর প্রজ্ঞার বিস্ময় খুলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known, Written, Then Made",
+          "bn": "আগে জানা, লেখা, তারপর সৃষ্টি"
+        },
+        "p": [
+          {
+            "en": "Ma'arif then gives the second sense: qadar as taqdir, the divine decree. Most authorities on tafsir, it says, take the word this way here because of the hadith on the verse. Al-Baghawi's own gloss belongs to this side: what We created is decreed and written in the Preserved Tablet. As-Sa'di says Allah created things by a decree that His knowledge preceded and His pen wrote, with its time, its amount and every quality it contains. And that, he adds, is easy for Allah.",
+            "bn": "এরপর মাআরিফ দ্বিতীয় অর্থটি আনে: কাদার মানে তাকদীর, আল্লাহর নির্ধারণ। তার ভাষ্যে, এ আয়াত নিয়ে আসা হাদীসের কারণে তাফসীরের বেশির ভাগ ইমাম এখানে এ অর্থই নেন। বাগাভীর নিজের ব্যাখ্যাও এ দিকেই: আমি যা সৃষ্টি করেছি তা নির্ধারিত, আর লাওহে মাহফুযে লেখা। সা'দী বলেন, আল্লাহ সব কিছু সৃষ্টি করেছেন এমন এক ফয়সালায়, যার আগে থেকেই ছিল তাঁর জ্ঞান আর যা তাঁর কলম লিখে রেখেছে: তার সময়, তার পরিমাণ, তার ভেতরের প্রতিটি গুণসহ। আর তা আল্লাহর জন্য সহজ, এ কথাও তিনি জুড়ে দেন।"
+          },
+          {
+            "en": "Al-Qurtubi sets this out as an order. Allah knew the amounts of things, their states and their times before bringing them into being; then He brought into being what He already knew He would, in the way He already knew. Ibn Kathir defines the prior decree in a similar pair: His knowledge of things before they exist, and His writing of them before they are made. He and al-Baghawi both place here the narration in Sahih Muslim (2653) about the measures written before the heavens and the earth; its wording is in the reflection on 85:19.",
+            "bn": "কুরতুবী কথাটা সাজান ক্রম ধরে। জিনিসগুলো অস্তিত্বে আসার আগেই আল্লাহ জানতেন তাদের পরিমাণ, অবস্থা আর সময়। তারপর যা সৃষ্টি করবেন বলে তাঁর জানা ছিল, তা-ই সৃষ্টি করলেন, ঠিক যেভাবে জানা ছিল সেভাবে। ইবন কাসীরও আগাম নির্ধারণকে বোঝান দুটি কথায়: হওয়ার আগেই সব কিছু জানা, আর সৃষ্টির আগেই তা লিখে রাখা। আসমান-জমিনের আগে লেখা পরিমাপ নিয়ে সহীহ মুসলিমের বর্ণনাটি (২৬৫৩) তিনি ও বাগাভী দুজনেই এখানে আনেন। তার ভাষ্য আছে ৮৫:১৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Do the two senses compete? Ma'arif lays them side by side. At-Tabari's gloss already holds both verbs, We measured and We decreed. Ibn Kathir reads the verse with 25:2, where Allah created every thing and measured it out, and with 87:1 to 87:3, where He created and proportioned, measured and guided: He set a measure, and guided the creatures to it. The reflection on 25:2 follows a similar pair of meanings there, one about a thing's form and one about its course.",
+            "bn": "দুই অর্থ কি একে অন্যের বিরুদ্ধে? মাআরিফ দুটিকে পাশাপাশি রাখে। তাবারীর ব্যাখ্যায় দুটি ক্রিয়াই আছে: আমি মেপেছি, আমি ফয়সালা করেছি। ইবন কাসীর আয়াতটি পড়েন ২৫:২-এর সঙ্গে, যেখানে আল্লাহ সব কিছু সৃষ্টি করে তার মাপ ঠিক করেছেন। সঙ্গে রাখেন ৮৭:১ থেকে ৮৭:৩ আয়াতও, যেখানে তিনি সৃষ্টি করে সুঠাম করেছেন, মাপ দিয়েছেন আর পথ দেখিয়েছেন। অর্থাৎ তিনি মাপ ঠিক করেছেন, আর সৃষ্টিকে সেদিকে চালিয়েছেন। ২৫:২ আয়াতের আলোচনায় কাছাকাছি দুটি অর্থ আছে: একটি জিনিসের গড়ন নিয়ে, অন্যটি তার চলার পথ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Vowel, No Exceptions",
+          "bn": "এক হরকত, কোনো ব্যতিক্রম নেই"
+        },
+        "p": [
+          {
+            "en": "The word kulla, every, ends in a, the ending of an object. At-Tabari reports that the scholars of Arabic differed over why. Some grammarians of Basra compared it to the speech of those who say 'Abda-llahi darabtuhu, 'Abdullah, I struck him, which they called frequent among the Arabs. Others said that after inna, indeed We, the verb We created has a better claim to come next than its object does, so the object ending was preferred. At-Tabari judges the second explanation nearer to what is correct.",
+            "bn": "কুল্লা, অর্থাৎ 'প্রতিটি', শব্দটির শেষে যবর, যা কর্মের চিহ্ন। কেন যবর, তা নিয়ে আরবি ভাষাবিদদের মতভেদ তাবারী তুলে ধরেন। বসরার কোনো কোনো ব্যাকরণবিদ একে মিলিয়েছেন তাদের কথার সঙ্গে, যারা বলে 'আবদাল্লাহি দারাবতুহু', আবদুল্লাহ, তাকে আমি মেরেছি। তাঁদের মতে আরবদের মুখে এমন কথা অনেক। অন্যরা বলেন, ইন্না, 'নিশ্চয়ই আমি', বলার পর কর্মের চেয়ে 'সৃষ্টি করেছি' ক্রিয়াটিরই আগে আসার দাবি বেশি। তাই কর্মের চিহ্নটাই বেছে নেওয়া হয়েছে। তাবারীর বিচারে দ্বিতীয় ব্যাখ্যাটিই বেশি সঠিক।"
+          },
+          {
+            "en": "The point is more than grammar. Could khalaqnahu be only a description, every thing that We created? The explanation at-Tabari prefers calls that far-fetched, because the meaning is: We created every thing by a measure. Al-Qurtubi also rejects it, and says the a ending points more strongly to generality over all that Allah has created, since the sentence in full would read, We created every thing by a measure. Heard this way, the measure belongs to the making of every thing, not to one class of things.",
+            "bn": "ব্যাপারটা শুধু ব্যাকরণের নয়। খালাকনাহু কি কেবল একটা বিশেষণ হতে পারে, মানে 'আমার সৃষ্টি করা প্রতিটি জিনিস'? তাবারী যে ব্যাখ্যাকে এগিয়ে রাখেন, তাতে একে দূরের কথা বলা হয়েছে, কারণ অর্থ হলো: আমি প্রতিটি জিনিস সৃষ্টি করেছি পরিমাপে। কুরতুবীও এ সম্ভাবনা মানেন না। তাঁর মতে যবর থাকায় আল্লাহর সমস্ত সৃষ্টিকে শামিল করার অর্থ আরও জোরালো হয়, কেননা পুরো করে বললে বাক্যটি দাঁড়ায়: আমি সৃষ্টি করেছি প্রতিটি জিনিস, পরিমাপে। এভাবে শুনলে মাপ কেবল বিশেষ কোনো দলের জিনিসের জন্য নয়, সব কিছুর সৃষ্টির মধ্যেই মাপ আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measured Does Not Mean Deserved",
+          "bn": "মাপা মানেই প্রাপ্য শাস্তি নয়"
+        },
+        "p": [
+          {
+            "en": "Good and harm lie inside the word as well. At-Tabari relays from Ibn 'Abbas (RA) his explanation of this verse: Allah created all the creatures by a measure, and created good and evil for them by a measure; the best of good is happiness, and the worst of evil is wretchedness. The two words he ends on, sa'ada and shaqa', share their roots with the pair in 11:105, where on the Last Day some are wretched and some happy. His scale reaches past comfort and pain to where a life arrives.",
+            "bn": "ভালো আর মন্দও এ শব্দের ভেতরে পড়ে। তাবারী ইবন আব্বাস (রাঃ) থেকে এ আয়াতের ব্যাখ্যা আনেন: আল্লাহ সমস্ত সৃষ্টিকে পরিমাপে সৃষ্টি করেছেন, তাদের জন্য ভালো ও মন্দও সৃষ্টি করেছেন পরিমাপে। সবচেয়ে বড় ভালো হলো সৌভাগ্য, আর সবচেয়ে বড় মন্দ হলো দুর্ভাগ্য। শেষের দুটি শব্দ, সাআদা ও শাকা, এসেছে ১১:১০৫ আয়াতের জোড়া শব্দের একই ধাতু থেকে। সেখানে শেষ দিনে কেউ হতভাগা, কেউ সৌভাগ্যবান। তাঁর মাপকাঠি তাই আরাম আর কষ্টে থেমে থাকে না, জীবন শেষে কোথায় পৌঁছায় সে পর্যন্ত যায়।"
+          },
+          {
+            "en": "Something must be said here for anyone reading this in pain. The verse says that things are measured; it does not say that a hardship is a penalty. None of the commentaries read here uses it to explain why a particular person fell ill, lost a child or stayed poor, and no one should use it that way at a bedside. What it offers the sufferer is narrower and kinder: this did not escape Allah's knowledge. The reflections on 57:22 and 64:11 take up how a heart carries such a blow.",
+            "bn": "যিনি কষ্টের মধ্যে বসে এটা পড়ছেন, তাঁর জন্য একটা কথা বলা দরকার। আয়াত বলে সব কিছু মাপা। কোনো বিপদ যে শাস্তি, সে কথা বলে না। একজন মানুষ কেন অসুস্থ হলেন, কেন সন্তান হারালেন, কেন অভাব কাটল না, তার কারণ বোঝাতে এখানে পড়া কোনো তাফসীর এ আয়াত টানেনি। রোগীর বিছানার পাশে দাঁড়িয়ে কারও এভাবে আয়াতটি শোনানো উচিত নয়। কষ্টে থাকা মানুষকে আয়াত যা দেয় তা ছোট, কিন্তু কোমল: এ ঘটনা আল্লাহর জ্ঞানের বাইরে ঘটেনি। এমন আঘাত মন কীভাবে বহন করে, সে আলোচনা আছে ৫৭:২২ ও ৬৪:১১ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Argument Quraysh Brought",
+          "bn": "কুরাইশ যে তর্ক এনেছিল"
+        },
+        "p": [
+          {
+            "en": "The verse has an occasion. Sahih Muslim (2657) records from Abu Hurayra (RA) that polytheists of Quraysh came to argue with the Messenger of Allah ﷺ about qadar, and 54:48 and 54:49 were revealed; the reflection on 54:48 gives the wording. At-Tirmidhi records it too (2157 and 3290) and grades it hasan sahih. The versions differ over where the revealed passage begins: some in at-Tabari name 54:49 alone and another names 54:47, while al-Baghawi's runs from 54:47 to 54:49. At-Tabari concludes that Allah threatened these criminals for denying qadar along with their disbelief in Him.",
+            "bn": "আয়াতটি নাযিলের একটি উপলক্ষ আছে। সহীহ মুসলিমে (২৬৫৭) আবূ হুরায়রা (রাঃ) জানান, কুরাইশের মুশরিকরা তাকদীর নিয়ে রাসূলুল্লাহ ﷺ-এর সঙ্গে তর্ক করতে এসেছিল, তখন ৫৪:৪৮ ও ৫৪:৪৯ নাযিল হয়। ভাষ্য আছে ৫৪:৪৮ আয়াতের আলোচনায়। তিরমিযীও এটি এনেছেন (২১৫৭ ও ৩২৯০), আর একে হাসান সহীহ বলেছেন। নাযিল হওয়া অংশ কোথা থেকে শুরু, তা নিয়ে বর্ণনাগুলোতে ভিন্নতা আছে। তাবারীর কয়েকটি বর্ণনায় শুধু ৫৪:৪৯, আরেকটিতে ৫৪:৪৭। বাগাভীর বর্ণনায় ৫৪:৪৭ থেকে ৫৪:৪৯ পর্যন্ত। তাবারীর সিদ্ধান্ত: এই অপরাধীরা আল্লাহকে অস্বীকার করার সঙ্গে তাকদীরকেও মিথ্যা বলেছিল, সে জন্যই এ হুমকি।"
+          },
+          {
+            "en": "At-Tabari also relays a striking remark of Ibn 'Abbas (RA). He said he finds in the Book of Allah a people dragged on their faces because they denied qadar, yet he does not see them, and does not know whether they belonged to the time before or to what remains. Other reports, some of them set beside this verse, speak severely of later people who would deny the decree. They are only mentioned here, and nothing in this article rests on them.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ)-এর একটি চোখে পড়ার মতো কথাও আনেন। তিনি বলতেন, আল্লাহর কিতাবে তিনি এমন এক দলের কথা পান, যাদের তাকদীর অস্বীকারের কারণে মুখের ভরে আগুনে টানা হবে। অথচ তিনি তাদের দেখতে পান না, আর জানেনও না তারা আগে ছিল নাকি সামনে আসবে। পরের যুগে যারা তাকদীর অস্বীকার করবে, তাদের নিয়ে কড়া ভাষার আরও বর্ণনা আছে, কয়েকটি এ আয়াতের পাশেই আনা হয়েছে। এখানে সেগুলোর শুধু উল্লেখ করা হলো, এ লেখার কোনো কথা সেগুলোর উপর দাঁড়িয়ে নেই।"
+          },
+          {
+            "en": "So the limit should be plain. The occasion concerns polytheists of Quraysh who came to dispute with the Prophet ﷺ in his lifetime, and the passage describes what it describes. It licenses nothing against any living person or community. Someone who asks how the decree and human choice fit together, or who lies awake over it, is not the disputant in that report, and deserves patience and a good teacher.",
+            "bn": "সীমাটা তাই স্পষ্ট থাকা চাই। উপলক্ষটি কুরাইশের সেই মুশরিকদের নিয়ে, যারা নবী ﷺ-এর জীবদ্দশায় তাঁর সঙ্গে তর্ক করতে এসেছিল। আয়াতগুলো যা বর্ণনা করে, তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এখান থেকে কোনো কিছুর অনুমতি মেলে না। তাকদীর আর মানুষের ইচ্ছা কীভাবে মেলে, এ প্রশ্ন যে করে বা এ ভাবনায় যার ঘুম আসে না, সে ওই বর্ণনার লোক নয়। তার পাওনা ধৈর্য আর একজন ভালো শিক্ষক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Measured, Why Work?",
+          "bn": "সব মাপা হলে খাটব কেন?"
+        },
+        "p": [
+          {
+            "en": "The question came early. At-Tabari relays from Abu 'Abd ar-Rahman as-Sulami that when this verse was revealed a man asked the Prophet ﷺ what, then, deeds were for. The chain as at-Tabari gives it names no Companion, so the report is only mentioned. Al-Bukhari, however, records through the same as-Sulami, from 'Ali (RA), that people at a funeral asked whether to rely on what is written and leave deeds (4949). In gist, they were told to keep working, since each is eased towards what he was created for. The reflection on 80:19 gives the wording.",
+            "bn": "প্রশ্নটা শুরুতেই উঠেছিল। তাবারী আবু আবদুর রহমান আস-সুলামী থেকে আনেন, এ আয়াত নাযিল হলে এক ব্যক্তি নবী ﷺ-কে জিজ্ঞেস করেন, তাহলে আমল কিসের জন্য? তাবারীর দেওয়া সনদে কোনো সাহাবীর নাম নেই, তাই বর্ণনাটির শুধু উল্লেখ করা হলো। তবে একই সুলামীর সূত্রে আলী (রাঃ) থেকে বুখারী বর্ণনা করেন (৪৯৪৯), এক জানাযায় লোকেরা জানতে চেয়েছিলেন, লেখার উপর ভরসা করে আমল ছেড়ে দেবেন কি না। জবাবের সারকথা: আমল করে যাও, যাকে যে জন্য সৃষ্টি করা হয়েছে তার জন্য সেটাই সহজ করা হয়। ভাষ্য আছে ৮০:১৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi keeps both sides in one sentence. People have a kind of earning, endeavour and attribution in their deeds, and all of it comes to them by Allah's easing, His power, His granting of success and His inspiration; there is no creator other than Him. So effort is itself among the measured things. Al-Baghawi and Ibn Kathir add the report of Ibn 'Umar (RA), in Sahih Muslim (2656), that the measure covers even a person's being unable and being capable; its wording is in the reflection on 54:48.",
+            "bn": "কুরতুবী দুই দিককেই এক বাক্যে ধরে রাখেন। নিজেদের কাজে মানুষের এক ধরনের উপার্জন, চেষ্টা আর সম্পর্ক আছে। আর এর সবটাই তারা পায় আল্লাহর সহজ করে দেওয়া, তাঁর ক্ষমতা, তাওফীক আর ইলহামের মাধ্যমে। তিনি ছাড়া কোনো স্রষ্টা নেই। চেষ্টাও তাই মাপা জিনিসগুলোর মধ্যেই পড়ে। বাগাভী ও ইবন কাসীর এখানে সহীহ মুসলিমের (২৬৫৬) একটি বর্ণনা আনেন ইবন উমার (রাঃ) থেকে: মানুষের অক্ষম হওয়া আর দক্ষ হওয়াও এই পরিমাপের মধ্যে। ভাষ্য আছে ৫৪:৪৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir then sets down part of another sound hadith, and its order teaches. Muslim records it from Abu Hurayra (RA) (2664), and the reflection on 3:154 gives the wording. First comes effort: be keen on what benefits you, ask Allah's help, do not give up. Only afterwards, when something has struck, comes the decree, in place of the sentence that begins with if. Qadar is taught there as rest after a blow. It is not handed to anyone as a reason to skip the trying.",
+            "bn": "এরপর ইবন কাসীর আরেকটি সহীহ হাদীসের অংশ আনেন, যার ক্রমটাই শেখায়। মুসলিম এটি আবূ হুরায়রা (রাঃ) থেকে এনেছেন (২৬৬৪), ভাষ্য আছে ৩:১৫৪ আয়াতের আলোচনায়। আগে আসে চেষ্টা: যাতে উপকার তাতে আগ্রহী হওয়া, আল্লাহর সাহায্য চাওয়া, হাল না ছাড়া। তার পরে, যখন কিছু একটা ঘটে গেছে, তখন আসে তাকদীরের কথা, 'যদি' দিয়ে শুরু হওয়া বাক্যের জায়গায়। সেখানে তাকদীর শেখানো হয়েছে আঘাতের পরের আশ্রয় হিসেবে। চেষ্টা এড়ানোর অজুহাত হিসেবে তা কারও হাতে তুলে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Beliefs in One Sentence",
+          "bn": "এক বাক্যে চার বিশ্বাস"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi and Ibn Kathir also bring under this verse a hadith of 'Ali (RA). At-Tirmidhi records it (2145): \"A slave (of Allah) shall not believe until he believes in four: The testimony of La Ilaha Illallah, and that I am the Messenger of Allah whom He sent with the Truth, and he believes in the death, and he believes in the Resurrection after death, and he believes in Al-Qadar.\" He gives the hadith no grade of its own there; he says only that this chain is sounder, in his view, than one that puts an unnamed man before 'Ali.",
+            "bn": "বাগাভী ও ইবন কাসীর এ আয়াতের অধীনে আলী (রাঃ)-এর একটি হাদীসও আনেন। তিরমিযী এটি বর্ণনা করেছেন (২১৪৫): \"কোনো বান্দা ঈমানদার হবে না, যতক্ষণ না সে চারটি বিষয়ে ঈমান আনে: সে সাক্ষ্য দেবে যে আল্লাহ ছাড়া কোনো ইলাহ নেই, আর আমি আল্লাহর রাসূল, তিনি আমাকে সত্যসহ পাঠিয়েছেন; সে মৃত্যুতে ঈমান আনবে, মৃত্যুর পরে পুনরুত্থানে ঈমান আনবে, আর তাকদীরে ঈমান আনবে।\" সেখানে তিনি হাদীসটির আলাদা কোনো মান বলেননি। শুধু বলেছেন, যে সনদে আলী (রাঃ)-এর আগে নাম না-জানা এক ব্যক্তি আছেন, তার চেয়ে এ সনদ তাঁর কাছে বেশি সহীহ।"
+          },
+          {
+            "en": "Notice the company qadar keeps in that list. It stands last, after Allah's oneness, the Messenger ﷺ, death and the rising, among the things a believer lives by. The sentence tells me what to hold; it does not appoint me to examine anyone else's heart. Ibn Kathir adds the counsel given to the young Ibn 'Abbas (RA), graded hasan sahih by at-Tirmidhi (2516): in gist, no gathering of people can bring a benefit or a harm that Allah has not written. The reflection on 7:192 has the wording.",
+            "bn": "তালিকায় তাকদীর কাদের সঙ্গে দাঁড়িয়ে আছে, খেয়াল করার মতো। আল্লাহর একত্ব, রাসূল ﷺ, মৃত্যু আর পুনরুত্থানের পরে, সবার শেষে। এগুলো নিয়েই মুমিন বাঁচে। কথাটা আমাকে বলে দেয় আমি কী আঁকড়ে ধরব। অন্য কারও অন্তর পরীক্ষা করার দায়িত্ব আমাকে দেয় না। ইবন কাসীর সঙ্গে আনেন কিশোর ইবন আব্বাস (রাঃ)-কে দেওয়া উপদেশ, যাকে তিরমিযী (২৫১৬) হাসান সহীহ বলেছেন। তার সারকথা: আল্লাহ যা লেখেননি, সব মানুষ মিলেও তেমন কোনো উপকার বা ক্ষতি করতে পারবে না। ভাষ্য আছে ৭:১৯২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Matter, and After",
+          "bn": "ঘটার আগে, আর ঘটার পরে"
+        },
+        "p": [
+          {
+            "en": "How does a person live with a verse like this? The hadith about effort and the word if suggests two moments. Before a matter, the measure is hidden from me, so my work is clear: see the doctor, sit the exam, mend the quarrel, seek justice if I was wronged, and ask Allah for help in all of it. Saying it is written at that stage claims a knowledge I do not have.",
+            "bn": "এমন আয়াত নিয়ে মানুষ চলবে কীভাবে? চেষ্টা আর 'যদি' নিয়ে উপরের হাদীসটি দুটি সময়ের কথা মনে করায়। কিছু ঘটার আগে পরিমাপ আমার কাছে গোপন, তাই আমার কাজটা পরিষ্কার: ডাক্তার দেখানো, পরীক্ষায় বসা, ঝগড়া মেটানো, আমার উপর অন্যায় হলে বিচার চাওয়া, আর সব কিছুতে আল্লাহর সাহায্য চাওয়া। তখন 'কপালে যা আছে' বলা মানে এমন জ্ঞানের দাবি করা, যা আমার নেই।"
+          },
+          {
+            "en": "After the matter, the same verse becomes a place to rest. What happened was not careless, and going over it with if only will not reopen it. I may still grieve, still learn from my mistakes, still put right what I can. Al-Hasan's words help here: for each thing, the measure that is fitting for it. I may not see how it fits. But the One who set the lengths of my fingers before I could count them is the One who measured this day too, and I can ask Him for what comes next.",
+            "bn": "ঘটে যাওয়ার পরে এই একই আয়াত হয়ে যায় বিশ্রামের জায়গা। যা ঘটেছে তা হেলাফেলায় ঘটেনি, আর 'ইশ, যদি' বলে বারবার ঘাঁটলেও তা আর খুলবে না। তবু আমি কাঁদতে পারি, ভুল থেকে শিখতে পারি, যতটুকু শোধরানো যায় শোধরাতে পারি। হাসানের কথাটা এখানে কাজে লাগে: প্রতিটি জিনিসের জন্য তার মানানসই মাপ। কীভাবে মানায়, আমি হয়তো দেখতে পাই না। কিন্তু গুনতে শেখার আগেই যিনি আমার আঙুলের মাপ ঠিক করেছেন, আজকের দিনটাও তিনিই মেপেছেন। সামনে যা আসছে, তার জন্য তাঁর কাছেই চাইতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "54:50": {
     "sections": [
       {
