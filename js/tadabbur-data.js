@@ -76561,6 +76561,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not wait only for great rescues. Allah's kindness often comes as something small and near, like leaves over a weak man, so notice it, thank Him, and pass some on.",
     "lessonBn": "শুধু বড় উদ্ধারের অপেক্ষায় থাকবেন না। আল্লাহর দয়া অনেক সময় আসে ছোট আর কাছের কিছু হয়ে, দুর্বল মানুষের উপর পাতার ছায়ার মতো। তা চিনে নিন, তাঁর শোকর করুন, আর তার কিছুটা অন্যকেও দিন।"
+  },
+  "7:131": {
+    "reflectionEn": "The same people, in two seasons. When the fields were full they said: this is ours. When hardship came, they looked round for someone to blame, and their eyes settled on Musa and those with him. Nowhere in between did anyone say thank You, and nowhere did anyone ask, what have we done? Allah answers both sentences with one: what befalls them is with Him alone, but most of them do not know. I recognise the habit. A good month is my planning; a bad one is somebody's fault, or somebody's shadow. The verse takes the omen off the other person's face and turns me back towards my Lord, to thank Him in the one season and return to Him in the other.",
+    "reflectionBn": "মানুষ একই, শুধু সময় দুটি। ক্ষেত যখন ফসলে ভরা, তারা বলত: এ তো আমাদেরই। আর কষ্ট এলে দোষ দেওয়ার লোক খুঁজত, চোখ গিয়ে পড়ত মূসা আর তাঁর সঙ্গীদের উপর। মাঝখানে কেউ একবারও শুকরিয়া আদায় করল না, কেউ জিজ্ঞেসও করল না, আমরা কী করেছি? দুটি কথার জবাব আল্লাহ দেন এক কথায়: তাদের উপর যা আসে তা কেবল তাঁরই কাছে, কিন্তু তাদের বেশির ভাগ তা জানে না। অভ্যাসটা আমার চেনা। মাসটা ভালো গেলে সেটা আমার বুদ্ধির জোর। খারাপ গেলে কারও দোষ, নয়তো কারও অশুভ ছায়া। আয়াতটি অন্যের মুখ থেকে সেই অশুভ ছাপ মুছে দেয়, আর আমাকে ফিরিয়ে দেয় আমার রবের দিকে। সুদিনে যেন তাঁর শোকর করি, দুর্দিনে যেন তাঁর কাছেই ফিরি।",
+    "pointsEn": [
+      "What good thing in my life have I started to call mine by right, and when did I last thank Allah for it?",
+      "When something went wrong recently, whose name came to my mind first, and was that fair?",
+      "Is there a person, a day, a number or a place that I quietly treat as unlucky?",
+      "Have I ever let a bad feeling turn me back from something good that I had already decided to do?",
+      "If hardship is meant to remind me, what might I miss by spending it on blame?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন নিয়ামতকে আমি নিজের পাওনা বলে ধরে নিয়েছি? এর জন্য শেষ কবে আল্লাহর শোকর করেছি?",
+      "কিছুদিন আগে যখন একটা কাজ বিগড়ে গেল, সবার আগে কার নাম মনে এসেছিল? সেটা কি ইনসাফ ছিল?",
+      "এমন কোনো মানুষ, দিন, সংখ্যা বা জায়গা কি আছে, যাকে আমি মনে মনে অপয়া ভাবি?",
+      "ভালো একটা কাজ ঠিক করে ফেলার পরও মনের কোনো অশুভ আশঙ্কায় কি কখনো পিছিয়ে এসেছি?",
+      "কষ্ট যদি আমাকে মনে করিয়ে দেওয়ার জন্য আসে, তবে দোষারোপে সময় কাটিয়ে আমি কী হারাচ্ছি?"
+    ],
+    "lessonEn": "Thank Allah when things go well and turn back to Him when they do not; no person carries your bad luck, for all that reaches you is with Him.",
+    "lessonBn": "ভালো দিনে আল্লাহর শোকর করুন, খারাপ দিনে তাঁর দিকেই ফিরুন। কোনো মানুষ আপনার দুর্ভাগ্য বয়ে আনে না। আপনার কাছে যা পৌঁছায়, সবই তাঁর কাছ থেকে।"
   }
 };
 

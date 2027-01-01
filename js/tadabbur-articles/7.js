@@ -12311,6 +12311,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:131": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Seasons, Two Sentences",
+          "bn": "দুই মৌসুম, দুই কথা"
+        },
+        "p": [
+          {
+            "en": "In 7:130 Allah seized Pharaoh's people with years of drought and a shortfall of fruit, so that they might take heed. This verse, in twenty-two Arabic words, shows what they did instead. It reports two things they used to say. When good came: lana hadhihi, this is ours. When something bad struck: it is Musa (AS) and those with him. Then it answers both with a single sentence that opens on ala, an opening that calls for attention: their ta'ir is only with Allah, but most of them do not know.",
+            "bn": "৭:১৩০ আয়াতে আল্লাহ ফিরআউনের লোকদের ধরেছিলেন খরার বছর আর ফলের ঘাটতি দিয়ে, যাতে তারা শিক্ষা নেয়। তার বদলে তারা কী করল, বাইশটি আরবি শব্দে এ আয়াত তা দেখায়। তাদের মুখের দুটি কথা এখানে উঠে এসেছে। ভালো কিছু এলে তারা বলত লানা হাযিহি, এ তো আমাদের। আর মন্দ কিছু ঘটলে দায় পড়ত মূসা (আঃ) আর তাঁর সঙ্গীদের উপর। এরপর একটি বাক্যে দুটোরই জবাব আসে। শুরুতে আছে আলা, যা মনোযোগ দিতে ডাকে: শোনো, তাদের তাইর কেবল আল্লাহরই কাছে, কিন্তু তাদের বেশির ভাগ তা জানে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the verse as the sign of a lost faculty: a people who no longer tell right from wrong took no lesson from the warning and turned the calamity into an ill omen from Musa (AS) and his people. The drought itself has its own reflection at 7:130, and their flat refusal of every sign follows at 7:132. What belongs to this verse is the pair of explanations between the two: how a people accounted for its good years and its bad ones.",
+            "bn": "মাআরিফুল কুরআনের চোখে এ আয়াত এক হারানো বোধের চিহ্ন। ঠিক-ভুল আলাদা করার ক্ষমতা যাদের চলে গেছে, তারা সতর্কবার্তা থেকে কিছু শিখল না। উল্টো বিপদটাকে মূসা (আঃ) আর তাঁর কওমের অশুভ ছায়া বলে ধরে নিল। খরার কথা বলা হয়েছে ৭:১৩০ আয়াতের আলোচনায়। আর সব নিদর্শন সোজা ফিরিয়ে দেওয়ার কথা আসছে ৭:১৩২ আয়াতে। এ আয়াতের নিজের বিষয় হলো মাঝখানের দুটি ব্যাখ্যা। একটা জাতি তার ভালো বছর আর মন্দ বছরের কী কারণ দাঁড় করাল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Counted as Good",
+          "bn": "ভালো বলতে যা বুঝত"
+        },
+        "p": [
+          {
+            "en": "Al-hasana, the good, is explained by what a farming land hopes for. Ibn Kathir: fertility and provision. Al-Qurtubi: fertility and plenty. As-Sa'di: fertility and a steady flow of provision. Al-Baghawi adds well-being to fertility and plenty, and at-Tabari draws the widest picture: well-being, fertility, ease and abundant fruit, when they saw what they loved in their worldly life. Mujahid, whom at-Tabari cites, says well-being and ease. Ibn Zayd strips it to the feeling underneath: the good is whatever they like.",
+            "bn": "আল-হাসানা, অর্থাৎ ভালো। মুফাসসিরেরা এর ব্যাখ্যা দেন এমন সব জিনিস দিয়ে, চাষবাসের দেশ যার আশায় থাকে। ইবন কাসীর বলেন, ফলন আর রিজিক। কুরতুবী বলেন, ফলন আর সচ্ছলতা। সা'দীর কথায়, ফলন আর অঝোর রিজিক। বাগাভী ফলন ও সচ্ছলতার সঙ্গে যোগ করেন সুস্থতা ও নিরাপত্তা। সবচেয়ে বড় ছবিটা তাবারীর: নিরাপত্তা, ফলন, আরাম আর ফলের প্রাচুর্য, যখন তারা দুনিয়ার জীবনে নিজেদের পছন্দের জিনিস দেখতে পেত। তাবারী মুজাহিদের কথা আনেন: নিরাপত্তা আর আরাম। ইবন যায়দ নেমে যান মনের গোড়ায়: ভালো মানে তারা যা পছন্দ করে।"
+          },
+          {
+            "en": "Sayyi'a, something bad, is the other side. Ibn Kathir, as-Sa'di and al-Muyassar keep it to drought and failed rain, which ties it closely to the verse before. Al-Qurtubi says drought and illness, and so brings in the body as well as the field. At-Tabari has droughts, failures of rain and affliction; al-Baghawi, drought, affliction and the sight of what they disliked. Mujahid's gloss carries a judgement inside it: affliction and punishment. These are differences of width, not a dispute.",
+            "bn": "সায়্যিআ, অর্থাৎ মন্দ কিছু, এর উল্টো পিঠ। ইবন কাসীর, সা'দী আর মুয়াসসার একে খরা আর অনাবৃষ্টিতেই রাখেন, তাতে আগের আয়াতের সঙ্গে বাঁধনটা শক্ত থাকে। কুরতুবী বলেন খরা আর রোগ। ফলে মাঠের সঙ্গে শরীরের কষ্টও ঢুকে পড়ে। তাবারীর কথায় খরা, অনাবৃষ্টি আর বিপদ। বাগাভীর কথায় খরা, বিপদ আর অপছন্দের জিনিস চোখে দেখা। মুজাহিদের ব্যাখ্যার ভেতরে একটা রায়ও আছে: বিপদ আর শাস্তি। এখানে পার্থক্য শুধু পরিধির, কোনো বিরোধ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ours, and No Thanks Given",
+          "bn": "আমাদেরই, তাই শোকর নেই"
+        },
+        "p": [
+          {
+            "en": "Lana hadhihi: this is ours. Every commentator hears a claim of right in the two words. At-Tabari: we are more entitled to it. Mujahid: we have more right to it. Al-Qurtubi: we were given it because we deserve it. Al-Baghawi explains where the confidence came from: we are its people and deserve it, by the custom that has always run for us in the breadth of our provision. What had been given for a long time had come to look like something owed.",
+            "bn": "লানা হাযিহি: এ তো আমাদের। দুটি শব্দের ভেতরে সব মুফাসসিরই অধিকারের দাবি শুনতে পান। তাবারী বলেন, এর হকদার আমরাই বেশি। মুজাহিদের কথাও তা-ই, এতে আমাদের হকই বেশি। কুরতুবী বলেন, আমরা যোগ্য বলেই এটা পেয়েছি। এই আত্মবিশ্বাস কোথা থেকে এল, বাগাভী তা খুলে বলেন: আমরাই এর উপযুক্ত, এর হকদার, কারণ আমাদের রিজিকের সচ্ছলতা তো বরাবর এভাবেই চলে আসছে। বহুদিন ধরে যা দান হিসেবে আসছিল, একসময় তা পাওনা মনে হতে লাগল।"
+          },
+          {
+            "en": "Then al-Baghawi names what was missing: they did not see it as a favour from Allah, so as to thank Him for it. As-Sa'di agrees: they did not thank Allah for it. Al-Baghawi also passes on a report from Sa'id ibn Jubayr and Muhammad ibn al-Munkadir, that Pharaoh reigned four hundred years and lived six hundred and twenty without seeing anything he disliked; had he known one day's hunger, one night's fever or one hour's pain, he would never have claimed lordship. The figures remain their report. The same claim, this is mine, is weighed again at 41:50.",
+            "bn": "এরপর বাগাভী বলে দেন কোন জিনিসটা ছিল না। তারা একে আল্লাহর অনুগ্রহ হিসেবে দেখেনি যে তার শোকর করবে। সা'দীও সংক্ষেপে একই কথা বলেন: এর জন্য তারা আল্লাহর শোকর করেনি। সাঈদ ইবন জুবাইর আর মুহাম্মাদ ইবনুল মুনকাদির থেকে বাগাভী একটি বর্ণনাও আনেন। ফিরআউনের রাজত্ব ছিল চারশ বছরের, আর ছয়শ বিশ বছরের জীবনে অপছন্দের কিছু সে দেখেনি। একদিনের ক্ষুধা, এক রাতের জ্বর বা এক ঘণ্টার ব্যথাও যদি পেত, সে কখনো রব হওয়ার দাবি করত না। সংখ্যাগুলো তাঁদের বর্ণনা হিসেবেই থাকুক। 'এটা আমার' দাবিটি আবার এসেছে ৪১:৫০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Birds, Porters and Water Skins",
+          "bn": "পাখি, কুলি আর পানির মশক"
+        },
+        "p": [
+          {
+            "en": "Yattayyaru: they took him as an evil omen. Al-Qurtubi gives the older form as yatatayyaru, with the ta merged into the ta', and traces it to tiyara and the startling of birds; the word was then used so widely that anyone who saw bad luck in a thing was said to do it. How the bird gave its name to a person's lot is told at 17:13. Al-Qurtubi describes the practice: a man with an errand would go to a bird in its nest and scare it up. If it went right, he carried on; if left, he turned back.",
+            "bn": "ইয়াত্তাইয়ারূ: তারা তাঁকে অশুভ লক্ষণ ধরত। কুরতুবী জানান, শব্দটির মূল রূপ ইয়াতাতাইয়ারূ, পরে তা হরফটি ত্বার সঙ্গে মিশে গেছে। এর উৎস তিয়ারা, আর পাখি তাড়িয়ে উড়িয়ে দেওয়া। পরে শব্দটি এত ছড়িয়ে পড়ে যে কেউ কোনো কিছুকে অশুভ ভাবলেই এ শব্দ বলা হতো। পাখির নাম কীভাবে মানুষের ভাগের নাম হলো, তা বলা হয়েছে ১৭:১৩ আয়াতের আলোচনায়। রেওয়াজটা কেমন ছিল, কুরতুবী তা বলেন। কাজে বেরোনোর আগে লোকে পাখির বাসায় গিয়ে পাখিটাকে উড়িয়ে দিত। ডানে গেলে কাজে এগোত, বাঁয়ে গেলে ফিরে আসত।"
+          },
+          {
+            "en": "Nor was it only birds, or only Arabs. Al-Qurtubi lists the omens of other peoples: a boy being taken to his teacher in the morning was a bad sign, a boy coming home from him a good one; a water carrier with a full, tied skin was bad, one with an empty, open skin good; a porter bent under his load was bad, one who had set it down good. The people marked as unlucky were a child going to learn and workers in the middle of their work.",
+            "bn": "ব্যাপারটা শুধু পাখি নিয়ে ছিল না, শুধু আরবদেরও ছিল না। অন্য জাতির লক্ষণগুলোর একটা তালিকা কুরতুবী দেন। সকালে কোনো ছেলেকে শিক্ষকের কাছে নিয়ে যেতে দেখলে অশুভ, শিক্ষকের কাছ থেকে বাড়ি ফিরতে দেখলে শুভ। পিঠে ভরা, মুখবাঁধা মশক নিয়ে পানিওয়ালা অশুভ, খালি আর মুখখোলা মশক হলে শুভ। বোঝার ভারে নুয়ে পড়া কুলি অশুভ, বোঝা নামিয়ে রাখা কুলি শুভ। অপয়া বলে দাগ পড়ছে কাদের গায়ে? পড়তে যাওয়া এক শিশুর, আর কাজের মাঝখানে থাকা কিছু খেটে খাওয়া মানুষের।"
+          },
+          {
+            "en": "Some never believed it. Al-Qurtubi says there were Arabs who gave omens no weight and praised whoever called them false, and he quotes the poet al-Muraqqish, for whom the unlucky signs were just like the lucky ones. He also relays from 'Ikrima that a bird once passed by crying out while they sat with Ibn 'Abbas (RA). A man said: good, good. Ibn 'Abbas answered that there was neither good nor evil in it. Birds, al-Qurtubi's scholars add, have no knowledge of what is happening, let alone of what is to come.",
+            "bn": "সবাই যে এসব মানত, তা-ও নয়। কুরতুবী বলেন, আরবদের মধ্যে এমন লোকও ছিল যারা অশুভ লক্ষণকে পাত্তা দিত না, আর যে একে মিথ্যা বলত তার প্রশংসা করত। কবি মুরাক্কিশের কবিতা তিনি তুলে দেন, যাঁর কাছে অশুভ চিহ্ন আর শুভ চিহ্ন একই জিনিস। ইকরিমা থেকে তিনি আরও আনেন, একবার তাঁরা ইবন আব্বাস (রাঃ)-এর কাছে বসা, একটা পাখি ডাকতে ডাকতে উড়ে গেল। একজন বলল, ভালো, ভালো। ইবন আব্বাস বললেন, এর মধ্যে ভালোও নেই, মন্দও নেই। কুরতুবীর আলেমরা যোগ করেন, যা ঘটছে পাখি তা-ই জানে না, যা ঘটবে তা তো দূরের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Blame Gets a Name",
+          "bn": "দোষের গায়ে নাম বসল"
+        },
+        "p": [
+          {
+            "en": "Here the omen was not a bird but a man, and a prophet. At-Tabari gives their talk: our fortunes and our share of ease, fertility and well-being have gone, ever since Musa (AS) came to us. Ibn Zayd: this has struck us only through you, O Musa, and those with you; we saw no evil until we saw you. Al-Baghawi: no affliction reached us until we saw them, so this is the ill luck of Musa and his people. Each version leans on the same reasoning. He came, then it happened, so he is why.",
+            "bn": "এখানে অশুভ লক্ষণ কোনো পাখি নয়, একজন মানুষ, তাও আবার নবী। তাদের কথাবার্তা তাবারী এভাবে আনেন: মূসা (আঃ) আমাদের কাছে আসার পর থেকেই আমাদের কপাল গেছে, আরাম, ফলন আর নিরাপত্তায় আমাদের ভাগ চলে গেছে। ইবন যায়দের বর্ণনায়: হে মূসা, এসব আমাদের উপর এসেছে কেবল তোমার আর তোমার সঙ্গীদের কারণে। তোমাকে দেখার আগে আমরা কোনো অনিষ্ট দেখিনি। বাগাভীর বর্ণনায়: এদের দেখার আগে কোনো বিপদ আমাদের ছোঁয়নি, এ তো মূসা আর তার কওমের অশুভ ছায়া। সব কটি কথার যুক্তি এক। সে এল, তারপর এটা ঘটল, তাই সে-ই কারণ।"
+          },
+          {
+            "en": "And those with him: the charge spreads from one man to everyone beside him. As-Sa'di explains it as the coming of Musa (AS) and the Children of Israel's following him; Ibn Kathir, as something caused by them and by what they had brought. So the people under suspicion were the same people whose sons Pharaoh had just vowed, in 7:127, to kill. Other peoples spoke this way about their prophets, in 27:47 and 36:18, and the reflections on 36:19 and 4:78 set those replies beside this one.",
+            "bn": "আর তাঁর সঙ্গে যারা আছে। অভিযোগ একজনে থেমে থাকে না, তাঁর পাশের সবার গায়ে গিয়ে লাগে। সা'দীর ব্যাখ্যায় কারণটা হলো মূসা (আঃ)-এর আসা আর বনী ইসরাঈলের তাঁকে অনুসরণ করা। ইবন কাসীরের ব্যাখ্যায়, এটা ঘটেছে তাদের কারণে আর তারা যা নিয়ে এসেছে তার কারণে। তাহলে সন্দেহের আঙুল উঠল সেই মানুষগুলোর দিকেই, যাদের ছেলেদের হত্যা করার শপথ ফিরআউন এইমাত্র ৭:১২৭ আয়াতে করেছে। অন্য জাতিও তাদের নবীদের নিয়ে এভাবে কথা বলেছে, ২৭:৪৭ আর ৩৬:১৮ আয়াতে। সেসব জবাব এ আয়াতের পাশে রেখে দেখা হয়েছে ৩৬:১৯ আর ৪:৭৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly Is With Allah",
+          "bn": "আল্লাহর কাছে ঠিক কী আছে"
+        },
+        "p": [
+          {
+            "en": "Ala innama ta'iruhum 'inda Allah. What is the ta'ir that is with Allah? One answer is a share. At-Tabari: the portions of Pharaoh's people, and of others too, in ease and fertility and every other portion of good and evil, are with none but Allah. Al-Baghawi says the same: their portions of plenty and drought, good and evil, all of it from Allah. On this reading the sentence answers both of their sayings. The harvest they called theirs and the drought they pinned on Musa (AS) came from one source.",
+            "bn": "আলা ইন্নামা তাইরুহুম ইন্দাল্লাহ। আল্লাহর কাছে যে তাইর, সেটা কী? একটা উত্তর হলো হিস্যা। তাবারী বলেন, ফিরআউনের লোকদের হিস্যা, অন্যদেরও, আরামে আর ফলনে, ভালো-মন্দের যত হিস্যা আছে সবই কেবল আল্লাহর কাছে। বাগাভীও তা-ই বলেন: প্রাচুর্য আর খরা, ভালো আর মন্দে তাদের হিস্যা, সবটাই আল্লাহর পক্ষ থেকে। এভাবে পড়লে বাক্যটি তাদের দুটি কথারই জবাব। যে ফসলকে তারা নিজেদের বলেছিল, আর যে খরা মূসা (আঃ)-এর ঘাড়ে চাপিয়েছিল, দুটো এসেছে একই জায়গা থেকে।"
+          },
+          {
+            "en": "A second answer narrows it to the harm. 'Ali ibn Abi Talha reports from Ibn 'Abbas (RA), in at-Tabari and Ibn Kathir: their afflictions are with Allah. A third speaks of decree. Al-Baghawi has Ibn 'Abbas say that it is what Allah decreed and measured out for them, and al-Qurtubi words it as what was decreed for them and against them. Through Ibn Jurayj, at-Tabari has him say that the matter comes from Allah. None of these cancels another.",
+            "bn": "দ্বিতীয় উত্তরে অর্থটা শুধু বিপদের দিকে গুটিয়ে আসে। আলী ইবন আবী তালহা ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, তাবারী আর ইবন কাসীর দুজনেই তা এনেছেন: তাদের বিপদ-আপদ আল্লাহর কাছে। তৃতীয় উত্তরে আসে তাকদীরের কথা। বাগাভীর বর্ণনায় ইবন আব্বাস বলেন, আল্লাহ তাদের জন্য যা ফয়সালা করেছেন আর নির্ধারণ করেছেন, সেটাই। কুরতুবীর ভাষায়, তাদের পক্ষে আর বিপক্ষে যা নির্ধারিত। ইবন জুরাইজের সূত্রে তাবারী আনেন, বিষয়টা আল্লাহর পক্ষ থেকেই। এর একটি আরেকটিকে বাতিল করে না।"
+          },
+          {
+            "en": "A fourth group keeps the sense of ill luck and turns it round. In another report al-Baghawi gives from Ibn 'Abbas (RA), their ill luck is with Allah and from Him, which he explains: it came to them only through their disbelief. And under the words it is said, he adds that the great misfortune still waits for them with Allah, the punishment of the Fire. Here the word they threw at a prophet is kept and its direction changed. The misfortune was real, but he was not its carrier.",
+            "bn": "চতুর্থ ব্যাখ্যায় অশুভের অর্থটা থেকে যায়, শুধু ঘুরে যায় তার মুখ। ইবন আব্বাস (রাঃ) থেকে বাগাভী আরেকটি বর্ণনা আনেন: তাদের অশুভ আল্লাহর কাছে, আল্লাহর পক্ষ থেকে। ব্যাখ্যায় বলা হয়, এটা তাদের উপর এসেছে কেবল আল্লাহকে অস্বীকার করার কারণে। 'বলা হয়' কথাটি দিয়ে তিনি আরও যোগ করেন, আসল বড় দুর্ভাগ্য তো এখনো আল্লাহর কাছে তাদের জন্য রাখা আছে, সেটা আগুনের আযাব। নবীর দিকে ছুড়ে দেওয়া শব্দটা এখানে রয়ে গেল, বদলে গেল তার দিক। দুর্ভাগ্যটা সত্যি ছিল, কিন্তু তিনি তা বয়ে আনেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Most Did Not Know",
+          "bn": "বেশির ভাগ যা জানত না"
+        },
+        "p": [
+          {
+            "en": "But most of them do not know. Know what? Al-Baghawi: that what struck them was from Allah. Al-Qurtubi: that the drought and hardships came from Allah because of their sins, not from Musa (AS) and his people. Al-Muyassar joins the two halves: it was by Allah's decree, and because of their sins and disbelief. As-Sa'di does the same, and adds: that is why they said what they said. At-Tabari agrees: not knowing this, they kept reading Musa (AS) as an omen.",
+            "bn": "কিন্তু তাদের বেশির ভাগ জানে না। কী জানে না? বাগাভী বলেন, তাদের উপর যা এসেছে তা যে আল্লাহর পক্ষ থেকে, সেটা। কুরতুবী বলেন, খরা আর কষ্ট যে আল্লাহর পক্ষ থেকে এসেছে তাদের গুনাহের কারণে, মূসা (আঃ) আর তাঁর কওমের কাছ থেকে নয়, সেটা। মুয়াসসার দুটি দিক এক করে দেয়: এটা আল্লাহর ফয়সালা আর তাকদীরে, আবার তাদের গুনাহ আর কুফরির কারণেও। সা'দীও তা-ই করেন, আর যোগ করেন, এ কারণেই তারা যা বলার বলেছিল। তাবারীও তা-ই বলেন। জানত না বলেই তারা মূসা (আঃ)-কে অশুভ ধরে চলেছিল।"
+          },
+          {
+            "en": "This needs saying plainly. The verse tells us the cause of one people's hardship, because Allah told us. It licenses nothing against any living person or community, Egyptian or other, and it gives nobody the right to tell a sick, poor or grieving person that sins brought this on. To do that would repeat the mistake in the verse: seeing trouble and naming a culprit without knowledge. Nor is it a reason to mock people who grew up fearing certain days, sounds or numbers. Such fear is often inherited, and it is eased by kindness and knowledge.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। একটা জাতির কষ্টের কারণ এ আয়াত জানায়, কারণ আল্লাহ নিজে তা জানিয়েছেন। মিসরীয় হোক বা অন্য কেউ, আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অসুস্থ, গরিব বা শোকে থাকা কাউকে 'এ তোমার গুনাহের ফল' বলার অধিকারও কাউকে দেয় না। তা বললে আয়াতের ভুলটাই আবার করা হয়: বিপদ দেখে না জেনে কাউকে দোষী বানানো। কেউ হয়তো ছোটবেলা থেকে কোনো দিন, আওয়াজ বা সংখ্যাকে ভয় পেয়ে এসেছে। তাকে নিয়ে হাসাহাসির সুযোগও এখানে নেই। এমন ভয় অনেক সময় উত্তরাধিকারে পাওয়া, আর তা কাটে মমতায় আর জ্ঞানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thought That Trust Removes",
+          "bn": "তাওয়াক্কুলে যে ভাবনা কাটে"
+        },
+        "p": [
+          {
+            "en": "No hadith in the commentaries read here speaks of this verse itself, but al-Qurtubi brings several on omens in general. One is from 'Abdullah ibn Mas'ud (RA), which he takes from Abu Dawud (3910). At-Tirmidhi (1614) has it in this wording: \"At-Tiyarah is from Shirk, and none among us (it influences) except that Allah will remove it with Tawakkul (reliance).\" At-Tirmidhi grades it hasan sahih. He also relays, through al-Bukhari, the view of Sulayman ibn Harb that the second part, from \"none among us\", is Ibn Mas'ud's own.",
+            "bn": "এখানে দেখা কোনো তাফসীরে সরাসরি এ আয়াত নিয়ে কোনো হাদীস নেই। তবে কুলক্ষণ নিয়ে কয়েকটি সাধারণ হাদীস কুরতুবী এনেছেন। একটি আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর, কুরতুবী তা নিয়েছেন আবু দাউদ (৩৯১০) থেকে। তিরমিযীতে (১৬১৪) কথাগুলো এমন: \"তিয়ারা শিরকের মধ্যে পড়ে। আর আমাদের প্রত্যেকেরই এমন কিছু হয়, তবে আল্লাহ তাওয়াক্কুলের মাধ্যমে তা দূর করে দেন।\" (আমাদের অনুবাদ) তিরমিযী একে হাসান সহীহ বলেছেন। বুখারীর মাধ্যমে তিনি সুলাইমান ইবন হারবের একটি মতও আনেন: 'আমাদের প্রত্যেকেরই' থেকে শুরু দ্বিতীয় অংশটি ইবন মাসউদের নিজের কথা।"
+          },
+          {
+            "en": "So the report is severe about the practice and gentle about the flicker of fear. It names an act, and it is no tool for passing judgement on a person. In Sahih Muslim (537), when Mu'awiya ibn al-Hakam (RA) mentions men who take omens, the Prophet ﷺ answers that this is something they find in their hearts, and it should not hold them back. Two reports that deny omens outright, al-Bukhari 5757 and 5754, are quoted at 17:13 and 4:78; the second leaves room for a good word that lifts the heart.",
+            "bn": "তাহলে কাজটার ব্যাপারে হাদীসের ভাষা কঠিন, কিন্তু মনে হঠাৎ জেগে ওঠা ভয়ের ব্যাপারে কোমল। এখানে একটা কাজের নাম নেওয়া হয়েছে। কোনো মানুষের উপর রায় দেওয়ার হাতিয়ার এটা নয়। সহীহ মুসলিমে (৫৩৭) মুআবিয়া ইবনুল হাকাম (রাঃ) এমন লোকদের কথা তোলেন যারা কুলক্ষণ মানে। নবী ﷺ জবাব দেন, এটা তারা মনের ভেতরে টের পায়, তবে এটা যেন তাদের আটকে না রাখে। কুলক্ষণকে সরাসরি নাকচ করা দুটি হাদীস, বুখারীর ৫৭৫৭ আর ৫৭৫৪, তুলে দেওয়া হয়েছে ১৭:১৩ আর ৪:৭৮ আয়াতের আলোচনায়। দ্বিতীয়টিতে মন ভালো করা একটি ভালো কথার জায়গা রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rewriting Both Sentences",
+          "bn": "কথা দুটি নতুন করে বলা"
+        },
+        "p": [
+          {
+            "en": "The verse leaves two sentences to unlearn. The first is this is ours. It is rarely said aloud; it shows in how seldom we give thanks for what arrives every month. Al-Baghawi's phrase, the custom that has always run for us, describes it well: a salary, a healthy child, rain in its season. Pick one thing so regular that you have stopped noticing it, and thank Allah for it by name today. What is named as a favour is harder to mistake for a debt.",
+            "bn": "আয়াতটি দুটি কথা ভুলতে শেখায়। প্রথমটা হলো, এ তো আমাদের। মুখে আমরা তা কমই বলি। ধরা পড়ে এতে যে, মাসে মাসে যা আসে তার জন্য আমাদের শোকর কত কম। বাগাভীর কথাটা এখানে খুব মানায়: বরাবর এভাবেই চলে আসছে। মাসের বেতন, সুস্থ সন্তান, সময়মতো বৃষ্টি। এত নিয়মিত আসে বলে যা আর চোখে পড়ে না, তেমন একটা নিয়ামত বেছে নিন। আজই তার নাম ধরে আল্লাহর শোকর করুন। যাকে একবার অনুগ্রহ বলে ডাকা হলো, তাকে পাওনা ভাবা কঠিন।"
+          },
+          {
+            "en": "The second sentence is this is because of you. It finds a new daughter-in-law, a new colleague, a baby born in a hard year, and lays the year on them. When it rises in you, treat it as the thought that trust removes: do not say it, do not act on it, and go ahead with the good you had planned. If someone in your family carries such a label, take it off in front of the others. Then turn to Allah, with whom every portion lies, and ask Him for what comes next.",
+            "bn": "দ্বিতীয় কথাটা হলো, এসব তোমার কারণে। ঘরের নতুন বউ, অফিসের নতুন সহকর্মী, টানাটানির বছরে জন্ম নেওয়া শিশু, কথাটা এদের খুঁজে নেয় আর গোটা বছরের দায় এদের কাঁধে তুলে দেয়। আপনার মনে এমন কিছু জাগলে মনে রাখুন, এ সেই ভাবনা, তাওয়াক্কুল যা দূর করে। মুখে আনবেন না, সে অনুযায়ী কিছু করবেনও না। যে ভালো কাজের কথা ভেবেছিলেন, তা নিয়ে এগিয়ে যান। পরিবারের কারও গায়ে যদি অপয়া নাম লেগে থাকে, সবার সামনেই তা মুছে দিন। তারপর আল্লাহর দিকে ফিরুন, সব হিস্যা যাঁর কাছে, আর সামনে যা আসছে তা তাঁর কাছেই চান।"
+          }
+        ]
+      }
+    ]
+  },
   "7:132": {
     "sections": [
       {
