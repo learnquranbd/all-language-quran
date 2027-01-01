@@ -6899,6 +6899,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:64": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Promise, Then a Turned Back",
+          "bn": "কথা দিয়ে পিঠ ফেরানো"
+        },
+        "p": [
+          {
+            "en": "Thumma tawallaytum min ba'di dhalika, fa-lawla fadlu Allahi 'alaykum wa-rahmatuhu la-kuntum mina l-khasirin: then you turned away after that, and were it not for Allah's favour upon you and His mercy, you would have been among the losers. The verse before held a covenant, a raised mountain and a command to take the Book with strength; the reflection on 2:63 has that scene. These thirteen Arabic words tell what came next. They hold one wrong and one mercy.",
+            "bn": "ছুম্মা তাওয়াল্লাইতুম মিম বা'দি যালিকা, ফালাওলা ফাদলুল্লাহি আলাইকুম ওয়া রাহমাতুহু লাকুনতুম মিনাল খাসিরীন: এরপরও তোমরা মুখ ফিরিয়ে নিলে। তোমাদের উপর আল্লাহর অনুগ্রহ ও তাঁর রহমত না থাকলে তোমরা ক্ষতিগ্রস্তদের দলে পড়তে। আগের আয়াতে ছিল অঙ্গীকার, মাথার উপর তোলা পাহাড়, আর কিতাবকে শক্ত করে ধরার আদেশ। সে দৃশ্য আছে ২:৬৩ আয়াতের আলোচনায়। তারপর কী হলো, এ আয়াতের তেরোটি আরবি শব্দ তা জানায়। এখানে আছে একটি অন্যায় আর একটি রহমত।"
+          },
+          {
+            "en": "At-Tabari starts tawallaytum from a movement of the body. The Arabs say wallani fulanun duburahu, so-and-so gave me his back, when a man turns from another and puts him behind him. The word then came to be used, he says, for anyone who leaves an obedience he was commanded and turns his face from it. So the step away here is not taken with the feet. In his paraphrase, what We took your covenant to do, with earnestness and effort, you threw behind your backs. Al-Baghawi needs one word: a'radtum, you turned aside.",
+            "bn": "তাওয়াল্লাইতুম শব্দের ব্যাখ্যা তাবারী শুরু করেন শরীরের এক নড়াচড়া থেকে। কেউ কারও দিক থেকে ঘুরে তাকে পেছনে ফেললে আরবরা বলে 'ওয়াল্লানী ফুলানুন দুবুরাহু', অমুক আমার দিকে পিঠ দিল। তাবারী বলেন, পরে শব্দটি এমন সবার বেলায় চলতে থাকে, যে আদেশ পাওয়া আনুগত্য ছেড়ে দেয় আর তা থেকে মুখ ফেরায়। তাই এখানে সরে যাওয়াটা পায়ে হেঁটে নয়। তাঁর ব্যাখ্যায় কথাটা এই: যে কাজ মনপ্রাণ দিয়ে, চেষ্টা করে করার অঙ্গীকার নিয়েছিলাম, তোমরা তা পিঠের পেছনে ছুড়ে ফেললে। বাগাভীর কাছে একটা শব্দই যথেষ্ট: আ'রাদতুম, তোমরা মুখ ফেরালে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Should Have Held Them",
+          "bn": "যা তাদের ধরে রাখার কথা ছিল"
+        },
+        "p": [
+          {
+            "en": "After that: after what? At-Tabari says the word dhalika stands for everything in the verse before, the covenant and the mountain together. Al-Qurtubi calls it the proof, al-burhan, and means the same two things. Al-Baghawi says: after you had accepted the Torah. Ibn Kathir says: after this great and confirmed covenant you turned from it, bent away and broke it. As-Sa'di hears the force of it: after so eloquent an emphasis. These do not quarrel. A sign seen, a Book accepted, a word given: each names something that should have held them.",
+            "bn": "'এরপরও' মানে কিসের পরেও? তাবারী বলেন, যালিকা শব্দটি আগের আয়াতের সবটুকুর দিকে ইশারা করে, অঙ্গীকার আর পাহাড় দুটোই। কুরতুবী একে বলেন বুরহান, অর্থাৎ প্রমাণ, আর বোঝান এ দুটিকেই। বাগাভী বলেন, তাওরাত কবুল করে নেওয়ার পরেও। ইবন কাসীর বলেন, এত মজবুত ও মহান অঙ্গীকারের পরেও তোমরা তা থেকে মুখ ফেরালে, বেঁকে গেলে, আর তা ভেঙে ফেললে। সা'দী শোনেন কথাটার জোর: এমন জোরালো তাগিদের পরেও। এসব কথায় কোনো বিরোধ নেই। চোখে দেখা নিদর্শন, কবুল করা কিতাব, মুখে দেওয়া কথা, এর প্রতিটিরই তাদের ধরে রাখার কথা ছিল।"
+          },
+          {
+            "en": "The same little phrase, thumma and then min ba'di dhalika, comes three times in this part of al-Baqarah, and each time it carries something else. In 2:52 it carries pardon: then We pardoned you after that. Here it carries a turning away. In 2:74 it carries hardness: then your hearts hardened after that. Setting the three together is our own step. Pardon can follow a wrong, and a wrong can follow a sign. What a person has seen, however great, does not do their keeping for them.",
+            "bn": "'তারপর' আর 'এরপরও', ছুম্মা আর মিম বা'দি যালিকা, এই ছোট্ট জোড়াটি সূরা বাকারার এ অংশে তিনবার আসে। প্রতিবার সঙ্গে আনে আলাদা কিছু। ২:৫২ আয়াতে আনে ক্ষমা: তারপর আমি তোমাদের মাফ করলাম, এত কিছুর পরেও। এখানে আনে মুখ ফেরানো। ২:৭৪ আয়াতে আনে কঠিন হয়ে যাওয়া: তারপর তোমাদের অন্তর শক্ত হয়ে গেল, এত কিছুর পরেও। তিনটিকে পাশাপাশি রাখা আমাদের নিজেদের কাজ। অন্যায়ের পরে ক্ষমা আসতে পারে, আবার নিদর্শনের পরেও অন্যায় আসতে পারে। মানুষ যত বড় কিছুই দেখুক, কথা রাখার কাজটা তাকেই করতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had Favour Not Reached Them",
+          "bn": "অনুগ্রহ এসে না পৌঁছালে"
+        },
+        "p": [
+          {
+            "en": "Lawla fadlu Allahi, were it not for Allah's favour. Following Sibawayh, al-Qurtubi says that fadl is the subject and that its predicate is left out, because the Arabs do without it. Then he writes out what is understood: were it not that Allah's favour reached you, tadarakakum. The Qur'an uses that verb aloud of Yunus (AS) in 68:49: had a favour from his Lord not reached him. That link is ours. In al-Qurtubi's wording the favour is no distant goodwill. It comes after people who have turned their backs, and it gets to them.",
+            "bn": "লাওলা ফাদলুল্লাহ, আল্লাহর অনুগ্রহ না থাকলে। সীবাওয়াইহের মত ধরে কুরতুবী বলেন, ফাদল এখানে বাক্যের উদ্দেশ্য, আর তার বিধেয় অংশটি ঊহ্য, কারণ আরবরা তা না বলেই কাজ চালায়। এরপর ঊহ্য কথাটা তিনি লিখে দেন: আল্লাহর অনুগ্রহ যদি তোমাদের কাছে এসে না পৌঁছাত, তাদারাকাকুম। কুরআন ৬৮:৪৯ আয়াতে ইউনুস (আঃ)-এর বেলায় এ ক্রিয়াটি মুখেই বলে: তাঁর রবের নিয়ামত যদি তাঁর কাছে না পৌঁছাত। এ যোগসূত্র আমাদের টানা। কুরতুবীর ভাষায় অনুগ্রহ দূরে বসে থাকা কোনো শুভেচ্ছা নয়। যারা পিঠ ফিরিয়েছে, তাদের পিছু পিছু এসে সে তাদের নাগাল পায়।"
+          },
+          {
+            "en": "In 24:10 the same opening breaks off and the listener is left to finish it; the reflection on that verse gathers the answers. Here the sentence is finished. Al-Qurtubi marks la-kuntum, you would have been, as the reply to lawla. That turning away, says as-Sa'di, made it due that the greatest of punishments should come down on you, and then he writes but, and lets the verse finish his sentence. Between what was due and what came, there is only Allah's favour and His mercy.",
+            "bn": "২৪:১০ আয়াতে এই একই শুরু মাঝপথে থেমে যায়, বাকিটা শ্রোতাকে ভরে নিতে হয়। কে কীভাবে ভরেছেন, তা আছে ওই আয়াতের আলোচনায়। এখানে কিন্তু বাক্যটা পুরো। কুরতুবী দেখিয়ে দেন, লাকুনতুম, 'তোমরা হতে', এটাই লাওলার জবাব। সা'দী বলেন, এই মুখ ফেরানোর কারণে তোমাদের উপর সবচেয়ে বড় শাস্তি নেমে আসাই পাওনা ছিল। তারপর তিনি লেখেন 'কিন্তু', আর বাকি কথাটা আয়াতকেই বলতে দেন। যা পাওনা ছিল আর যা এল, এ দুয়ের মাঝখানে আছে শুধু আল্লাহর অনুগ্রহ আর তাঁর রহমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Way Back, Time, a Guide",
+          "bn": "ফেরার পথ, সময়, পথের দিশা"
+        },
+        "p": [
+          {
+            "en": "What were the favour and the mercy? Some answers point to the way back. At-Tabari: Allah was gracious to you with repentance after you broke the covenant, and passed over the sin you had committed, by your returning to obedience of your Lord. Ibn Kathir: His turning to you in forgiveness, and His sending the prophets and messengers to you. Al-Muyassar: repentance, and the overlooking of your sins. Al-Qurtubi relays, under it is said, a division of the two words: the favour is the accepting of repentance, and the mercy is the pardon.",
+            "bn": "সেই অনুগ্রহ আর রহমত কী ছিল? কিছু উত্তরে আছে ফিরে আসার পথ। তাবারী বলেন, অঙ্গীকার ভাঙার পরেও আল্লাহ তওবা দিয়ে তোমাদের উপর অনুগ্রহ করলেন, আর তোমরা রবের আনুগত্যে ফিরে আসায় তোমাদের করা গুনাহ তিনি মাফ করে দিলেন। ইবন কাসীর বলেন, তোমাদের তওবা কবুল করা, আর তোমাদের কাছে নবী ও রাসূলদের পাঠানো। মুয়াসসার বলে, তওবা, আর গুনাহ উপেক্ষা করা। কুরতুবী 'বলা হয়' কথাটি জুড়ে শব্দ দুটি ভাগ করে দেখান: অনুগ্রহ হলো তওবা কবুল করা, আর রহমত হলো মাফ করে দেওয়া।"
+          },
+          {
+            "en": "Others point to time. Al-Baghawi says the favour and mercy are respite, the punishment put off from you. Al-Qurtubi, in his own gloss, explains mercy as Allah's gentleness and His giving of time. Ma'arif al-Qur'an says the wrong was so grave that utter ruin could have been expected, and that Allah in His mercy spared them in this life; it does not say that this settles the account of the next. It separates a general mercy, reaching believers and disbelievers alike as worldly well-being, from a special mercy for believers, seen above all in the Hereafter.",
+            "bn": "অন্যরা উত্তর খোঁজেন সময়ের মধ্যে। বাগাভী বলেন, অনুগ্রহ ও রহমত মানে অবকাশ দেওয়া, তোমাদের উপর থেকে শাস্তি পিছিয়ে দেওয়া। কুরতুবী নিজের ভাষায় রহমতের অর্থ করেন আল্লাহর কোমলতা আর তাঁর দেওয়া অবকাশ। মাআরিফুল কুরআন বলে, অন্যায়টা এত গুরুতর ছিল যে পুরোপুরি ধ্বংস নেমে আসাই স্বাভাবিক ছিল, কিন্তু আল্লাহ রহমত করে এ জীবনে তাদের বাঁচিয়ে দিলেন। এতে আখিরাতের হিসাব চুকে গেল, এমন কথা সেখানে নেই। রহমতকে সেখানে দুই ভাগ করা হয়েছে। সাধারণ রহমত দুনিয়ার ভালো থাকা হয়ে মুমিন আর কাফির সবার কাছে পৌঁছায়। বিশেষ রহমত মুমিনদের জন্য, তার আসল প্রকাশ আখিরাতে।"
+          },
+          {
+            "en": "Others again point to guidance. At-Tabari narrates from Abu l-'Aliya that the favour of Allah is Islam and His mercy is the Qur'an, and he has the same from ar-Rabi'. He counts this as close to his own view, in which Allah blessed them with Islam. Ma'arif al-Qur'an mentions some commentators who take the favour and mercy to be the sending of Muhammad ﷺ. So the names gather around three things, a way back, time, and a guide. This article does not choose between them.",
+            "bn": "আরেক দল দেখেন হেদায়েত। তাবারী আবুল আলিয়া থেকে বর্ণনা করেন, আল্লাহর অনুগ্রহ হলো ইসলাম আর তাঁর রহমত হলো কুরআন। রবী' থেকেও তিনি একই কথা আনেন। এ কথাকে তিনি নিজের মতের কাছাকাছি ধরেন, কারণ তাঁর ব্যাখ্যাতেও আল্লাহ তাদের ইসলামের নিয়ামত দিয়েছেন। মাআরিফুল কুরআন এমন কিছু তাফসীরকারের কথা বলে, যাঁদের মতে এ অনুগ্রহ ও রহমত হলো মুহাম্মাদ ﷺ-কে পাঠানো। তাহলে মতগুলো জড়ো হয় তিনটি জিনিস ঘিরে: ফেরার পথ, সময়, আর পথের দিশা। এ লেখা কোনোটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Owed, and Nearly Lost",
+          "bn": "পাওনা ছিল না, হারাতে বসেছিল"
+        },
+        "p": [
+          {
+            "en": "Fadl has a plain meaning under all these glosses. Al-Qurtubi defines it as what is given over and above what is due, and quotes Ibn Faris that it is increase and good. Whatever the favour was, then, nobody had a claim to it. Against it stands khusran, loss, which al-Qurtubi explains as diminishing. At-Tabari describes the losers as people who short-change themselves of their own shares for ever, ruined by the covenant they broke. Al-Baghawi calls them al-maghbunin, those who come off badly in a bargain, losing this world and the next.",
+            "bn": "এত ব্যাখ্যার নিচে ফাদল শব্দের একটা সহজ অর্থ আছে। কুরতুবী বলেন, যতটুকু পাওনা তার চেয়ে বেশি যা দেওয়া হয়, তা-ই ফাদল। ইবন ফারিসের কথাও তিনি আনেন: ফাদল মানে বাড়তি আর কল্যাণ। অনুগ্রহটা তাই যা-ই হোক, তার উপর কারও দাবি ছিল না। এর উল্টো দিকে আছে খুসরান, ক্ষতি। কুরতুবীর কাছে এর অর্থ কমে যাওয়া। তাবারীর বর্ণনায় ক্ষতিগ্রস্তরা নিজেদের ভাগ থেকে নিজেদেরই চিরকালের জন্য বঞ্চিত করে, অঙ্গীকার ভেঙে নিজেরাই ধ্বংস হয়। বাগাভী তাদের বলেন মাগবূন, লেনদেনে যারা ঠকে যায়। তাদের দুনিয়াও যায়, আখিরাতও যায়।"
+          },
+          {
+            "en": "Others in the Qur'an had feared this very word. Adam (AS) and his wife say in 7:23 that unless Allah forgives them and has mercy on them, they will surely be among the losers. Nuh (AS) prays with the same fear in 11:47. And the people of Musa (AS) themselves, regretting the calf, say in 7:149: if our Lord does not have mercy on us and forgive us, we will surely be among the losers. Our verse reads like the other side of that prayer. The mercy came, and so the word was not spoken of them. This link is our own.",
+            "bn": "কুরআনে আরও অনেকে ঠিক এই শব্দটাকেই ভয় পেয়েছেন। ৭:২৩ আয়াতে আদম (আঃ) ও তাঁর স্ত্রী বলেন, আল্লাহ মাফ না করলে আর রহম না করলে তাঁরা অবশ্যই ক্ষতিগ্রস্তদের দলে পড়বেন। ১১:৪৭ আয়াতে একই ভয় নিয়ে দোয়া করেন নূহ (আঃ)। আর মূসা (আঃ)-এর জাতি নিজেরাই বাছুরের ব্যাপারে অনুতপ্ত হয়ে ৭:১৪৯ আয়াতে বলে, আমাদের রব যদি আমাদের রহম না করেন ও মাফ না করেন, তাহলে আমরা অবশ্যই ক্ষতিগ্রস্তদের দলে পড়ব। আমাদের আয়াত যেন সেই দোয়ার ওপাশ। রহমত এসেছিল, তাই শব্দটা তাদের উপর পড়েনি। এ যোগসূত্রও আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Living Are Called You",
+          "bn": "জীবিতদের কেন 'তোমরা' বলা হলো"
+        },
+        "p": [
+          {
+            "en": "The pledge belonged to the time of Musa (AS); the listeners were in Madinah. At-Tabari says that although the words address the People of the Book who lived around the Messenger ﷺ in his days, they are a report about their forebears, put in the form of an address. Arab tribes speak to each other like this when they boast, and at other times too: we did this to you, meaning that our forefathers did it to yours. This he prefers, as the usage widespread in the speech of the Arabs.",
+            "bn": "অঙ্গীকারটা ছিল মূসা (আঃ)-এর যুগের, আর শ্রোতারা ছিল মদীনায়। তাবারী বলেন, কথাগুলো বলা হচ্ছে রাসূল ﷺ-এর সময়ে তাঁর আশপাশে থাকা আহলে কিতাবকে, কিন্তু আসলে এ তাদের পূর্বপুরুষদের খবর, সম্বোধনের ঢঙে বলা। আরবের এক গোত্র আরেক গোত্রের সঙ্গে এভাবেই কথা বলে, গৌরব করার সময়, অন্য সময়ও। বলে, আমরা তোমাদের সঙ্গে এই করেছি। মানে, আমাদের বাপ-দাদারা করেছিল তোমাদের বাপ-দাদাদের সঙ্গে। এ ব্যাখ্যাই তাবারীর পছন্দ, কারণ আরবদের কথাবার্তায় এ রীতি ব্যাপকভাবে চালু।"
+          },
+          {
+            "en": "He records two other explanations without naming who held them. Some claimed that the listeners had taken those early ones as allies, and were counted with them. Others said the listeners already knew that the story was about their forebears, so there was no need to say so. The reflection on 2:91 follows this question further. Ma'arif al-Qur'an takes the last phrase another way, as said directly to the Jews who lived in the time of the Prophet ﷺ, since faith in him was also part of the covenant.",
+            "bn": "আরও দুটি ব্যাখ্যা তিনি আনেন, তবে কার মত তা বলেন না। কারও দাবি, শ্রোতারা আগের সেই লোকদের আপন বলে ধরেছিল, আর তাদের সঙ্গেই গণ্য হয়েছে। অন্যরা বলেন, কথাটা যে পূর্বপুরুষদের নিয়ে, শ্রোতারা তা আগে থেকেই জানত, তাই আলাদা করে বলার দরকার পড়েনি। ২:৯১ আয়াতের আলোচনায় এ প্রশ্ন নিয়ে আরও কথা আছে। মাআরিফুল কুরআন শেষ বাক্যটিকে দেখে অন্যভাবে। সেখানে কথাটা সরাসরি নবী ﷺ-এর যুগের ইহুদিদের বলা, কারণ তাঁর উপর ঈমান আনাও ছিল সেই অঙ্গীকারের অংশ।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse describes a turning away by people in the time of Musa (AS), recalled before some who lived in the time of the Prophet ﷺ. It licenses nothing against any Jewish person or community living today: no insult, no suspicion, no harm. Nobody is born carrying a broken covenant. And whoever quotes the first half of this verse owes the listener the second half, where Allah's favour and mercy keep the very people being reproached from loss. To use it for wishing loss on others is to read it backwards.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি মূসা (আঃ)-এর যুগের কিছু মানুষের মুখ ফেরানোর কথা বলে, আর তা মনে করিয়ে দেয় নবী ﷺ-এর যুগের কিছু মানুষের সামনে। আজকের কোনো ইহুদি মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। অপমান নয়, সন্দেহ নয়, ক্ষতি নয়। ভাঙা অঙ্গীকারের দায় কাঁধে নিয়ে কেউ জন্মায় না। আর যে এ আয়াতের প্রথম অর্ধেক শোনায়, বাকি অর্ধেকও শোনানো তার দায়িত্ব। সেখানে যাদের তিরস্কার করা হচ্ছে, আল্লাহর অনুগ্রহ ও রহমত তাদেরই ক্ষতি থেকে বাঁচিয়ে দেয়। এ আয়াত দিয়ে অন্যের ক্ষতি চাওয়া মানে আয়াতটা উল্টো করে পড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believers Are Told It Too",
+          "bn": "একই কথা মুমিনদেরও বলা"
+        },
+        "p": [
+          {
+            "en": "The sentence is not kept for one people. Lawla, then Allah's favour upon you and His mercy, returns in 4:83 and in four verses of Surah an-Nur: 24:10, 24:14, 24:20 and 24:21. The last opens with O you who believe, and says that without it not one of you would ever have been pure. In 4:113 it is said to the Prophet ﷺ himself: without it, a group would have set out to mislead him. This gathering is ours. It suggests that the words are less a label than an account of why anyone is still standing.",
+            "bn": "কথাটা কেবল এক জাতির জন্য তুলে রাখা নয়। লাওলা, তারপর তোমাদের উপর আল্লাহর অনুগ্রহ ও তাঁর রহমত, এ কথা আবার আসে ৪:৮৩ আয়াতে, আর সূরা নূরের চারটি আয়াতে: ২৪:১০, ২৪:১৪, ২৪:২০ ও ২৪:২১। শেষেরটি শুরু হয় 'হে ঈমানদারগণ' ডাক দিয়ে, আর বলে, এটুকু না থাকলে তোমাদের একজনও কখনো পবিত্র হতে পারত না। ৪:১১৩ আয়াতে কথাটা বলা হয় স্বয়ং নবী ﷺ-কে: এটুকু না থাকলে একদল লোক তাঁকে পথ ভোলাতে উদ্যোগী হতো। আয়াতগুলো এভাবে জড়ো করা আমাদের কাজ। এতে মনে হয়, কথাটা কারও গায়ে সাঁটা তকমা নয়। যে কেউ আজও কেন টিকে আছে, এ তারই হিসাব।"
+          },
+          {
+            "en": "Nor does the mercy turn the wrong into something small. The next verse, 2:65, recalls people who crossed the limit of the Sabbath and were not spared in the same way; Ma'arif al-Qur'an says it is told to bring out what our verse has said. The reflection on 2:65 and 2:66 has that account. If the mercy here is respite, as al-Baghawi says, then the quiet after a wrong is time, not approval.",
+            "bn": "রহমত এসেছে বলে অন্যায়টা আবার ছোট হয়ে যায় না। পরের আয়াত, ২:৬৫, মনে করিয়ে দেয় এমন লোকদের কথা, যারা শনিবারের সীমা পার হয়েছিল আর এভাবে রেহাই পায়নি। মাআরিফুল কুরআন বলে, আমাদের আয়াতের কথাটাই জোর দিয়ে বোঝাতে সেটি বলা। সে বিবরণ আছে ২:৬৫ ও ২:৬৬ আয়াতের আলোচনায়। বাগাভীর কথামতো এখানে রহমত যদি অবকাশ হয়, তাহলে অন্যায়ের পরের নীরবতাটুকু আসলে সময়, সম্মতি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Going In, Favour Coming Out",
+          "bn": "ঢোকার সময় রহমত, বেরোনোর সময় অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration, not tied to it, carries the same two words. Muslim records in his Sahih (713), from Abu Humayd or Abu Usayd (RA), that the Messenger of Allah ﷺ said: \"When one of you enters the mosque, let him say: O Allah, open for me the gates of Your mercy. And when he goes out, let him say: O Allah, I ask You of Your favour\" (our translation). The Arabic has rahmatika at the entrance and fadlika at the exit.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করে না। তবে একটি সাধারণ হাদীসে এই দুটি শব্দই আছে, যদিও তা এ আয়াত প্রসঙ্গে বলা নয়। মুসলিম তাঁর সহীহ গ্রন্থে (৭১৩) আবু হুমাইদ অথবা আবু উসাইদ (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"তোমাদের কেউ যখন মসজিদে ঢোকে, সে যেন বলে: হে আল্লাহ, আমার জন্য আপনার রহমতের দরজাগুলো খুলে দিন। আর যখন বের হয়, সে যেন বলে: হে আল্লাহ, আমি আপনার কাছে আপনার অনুগ্রহ চাই\" (আমাদের অনুবাদ)। আরবিতে ঢোকার সময়ের শব্দ রাহমাতিকা, আর বেরোনোর সময়ের শব্দ ফাদলিকা।"
+          },
+          {
+            "en": "The narration gives no reason for the pairing, and none is added here. What a reader can notice is simple. The two things that our verse says kept a people from loss are two things a Muslim is taught to ask for aloud, at a doorway, as often as he goes to pray. Nobody is told to walk in on the strength of his record.",
+            "bn": "জোড়াটা কেন এভাবে, হাদীসে তার কারণ বলা নেই, এখানেও বাড়তি কিছু বলা হচ্ছে না। পাঠকের চোখে যা পড়ে তা সহজ। আমাদের আয়াত বলছে, দুটি জিনিস এক জাতিকে ক্ষতি থেকে বাঁচিয়েছিল। ঠিক সেই দুটিই একজন মুসলিমকে মুখে উচ্চারণ করে চাইতে শেখানো হয়েছে, দরজায় দাঁড়িয়ে, যতবার সে নামাজে যায়। নিজের আমলের জোরে ভেতরে ঢুকতে কাউকে বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Word, Left Behind Me",
+          "bn": "পেছনে ফেলে আসা আমার কথা"
+        },
+        "p": [
+          {
+            "en": "I have had small mountains over my head too: a scan result, a debt falling due, a child's fever in the middle of the night. Under them I promised easily. I would pray on time, I would stop, I would be different. Then the fever broke, and within a month the promise was behind my back. I never announced it. I only turned to other things. What followed was not a blow. It was another ordinary morning, with food in the house and breath in my chest, and I did not ask why.",
+            "bn": "ছোটখাটো পাহাড় আমার মাথার উপরেও উঠেছে। হাসপাতালের রিপোর্ট, শোধ করার দিন চলে আসা ঋণ, মাঝরাতে সন্তানের জ্বর। তার নিচে দাঁড়িয়ে কথা দিতে একটুও দেরি হয়নি। সময়মতো নামাজ পড়ব, ওটা ছেড়ে দেব, বদলে যাব। তারপর জ্বর নামল, আর মাস না ঘুরতেই কথাটা চলে গেল পিঠের পেছনে। ছেড়ে দিচ্ছি, এমন ঘোষণা কখনো দিইনি। শুধু অন্য কাজে মন দিয়েছি। এরপর কোনো আঘাত আসেনি। এসেছে আরেকটা সাধারণ সকাল, ঘরে খাবার আছে, বুকে শ্বাস আছে। কেন আছে, সে প্রশ্ন আমি করিনি।"
+          },
+          {
+            "en": "This verse answers the question I did not ask. So I can do three things with it. Name the actual promise, in a sentence. Take up its smallest part today, since at-Tabari ties the pardon to people returning to obedience. And at the next mosque door, say both requests slowly and mean them. Then, in my own words: O Allah, I gave You my word and turned from it. Do not leave me to what I deserve. Let Your favour reach me, and bring me back. (That du'a is composed here, not narrated.)",
+            "bn": "যে প্রশ্ন আমি করিনি, এ আয়াত তার জবাব দেয়। তাই একে নিয়ে তিনটি কাজ করা যায়। যে কথাটা দিয়েছিলাম, ঠিক সেটাই এক বাক্যে বলা। তার সবচেয়ে ছোট অংশটুকু আজই আবার ধরা, কারণ তাবারী ক্ষমার কথা বলেছেন আনুগত্যে ফিরে আসার সঙ্গে মিলিয়ে। আর এরপর মসজিদের দরজায় দাঁড়িয়ে দুটি চাওয়াই ধীরে ধীরে, মন থেকে বলা। তারপর নিজের ভাষায়: হে আল্লাহ, আপনাকে কথা দিয়ে আমি মুখ ফিরিয়ে নিয়েছি। আমার যা প্রাপ্য, তার হাতে আমাকে ছেড়ে দেবেন না। আপনার অনুগ্রহ আমার কাছে পৌঁছে দিন, আমাকে ফিরিয়ে আনুন। (দোয়াটি এখানে রচিত, বর্ণিত নয়।)"
+          }
+        ]
+      }
+    ]
+  },
   "2:65-66": {
     "sections": [
       {

@@ -75703,6 +75703,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You are here because others were carried to safety. Take after Nuh: thank Allah for the meal, the drink and the shirt, not only for the great rescues.",
     "lessonBn": "অন্যদের নিরাপদে বহন করা হয়েছিল বলেই আজ আপনি আছেন। নূহ (আঃ)-এর মতো হোন: শুধু বড় বিপদ থেকে বাঁচলে নয়, খাবার, পানি আর গায়ের জামার জন্যও আল্লাহর শোকর করুন।"
+  },
+  "2:64": {
+    "reflectionEn": "The mountain had stood over their heads, and under it they had given their word. Then, says the verse, you turned away after that. I expect the next line to be the punishment. It is not. Were it not for Allah's favour upon you and His mercy, you would have been among the losers. They were not standing because they had kept their promise. They were standing because of a mercy. I know this from my own life: a promise made in fear, forgotten in comfort, and a morning that came all the same. My safety today is no proof that I did nothing wrong. It may be time I was given to come back. Will I use it, or only enjoy it?",
+    "reflectionBn": "পাহাড়টা ছিল মাথার উপর, তার নিচে দাঁড়িয়েই তারা কথা দিয়েছিল। তারপর আয়াত বলছে, এরপরও তোমরা মুখ ফিরিয়ে নিলে। মনে হয়, এবার বুঝি শাস্তির কথা আসবে। আসে না। তোমাদের উপর আল্লাহর অনুগ্রহ ও তাঁর রহমত না থাকলে তোমরা ক্ষতিগ্রস্তদের দলে পড়তে। কথা রেখেছিল বলে তারা টিকে ছিল না, টিকে ছিল রহমতের জোরে। নিজের জীবনেও তো এ দৃশ্য চেনা। ভয়ের সময় কথা দিই, স্বস্তি ফিরলে ভুলে যাই, তবু পরদিন সকাল ঠিকই আসে। আজ ভালো আছি মানেই যে আমি কোনো ভুল করিনি, তা নয়। হয়তো ফিরে আসার জন্য এ সময়টুকু আমাকে দেওয়া হয়েছে। আমি কি সময়টা কাজে লাগাব, নাকি শুধু উপভোগ করব?",
+    "pointsEn": [
+      "What did I promise Allah the last time I was truly frightened, and where is that promise now?",
+      "When nothing bad follows a wrong I did, do I take the quiet as approval or as time to return?",
+      "Which good thing in my life today did I do nothing to deserve?",
+      "When I hear of another people's failure, do I look for my own face in it, or only for theirs?",
+      "What is the smallest part of a broken promise that I could begin keeping again today?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন সত্যিই ভয় পেয়েছিলাম, আল্লাহকে কী কথা দিয়েছিলাম? সে কথা এখন কোথায়?",
+      "অন্যায় করার পরও যখন খারাপ কিছু ঘটে না, সেই নীরবতাকে আমি কি সম্মতি ভাবি, নাকি ফেরার সময়?",
+      "আজ আমার জীবনে এমন কোন ভালো জিনিস আছে, যা পাওয়ার মতো কিছুই আমি করিনি?",
+      "অন্য কোনো জাতির ব্যর্থতার কথা শুনলে আমি কি তাতে নিজের চেহারা খুঁজি, নাকি শুধু তাদেরটাই দেখি?",
+      "ভেঙে ফেলা কোনো ওয়াদার সবচেয়ে ছোট কোন অংশটুকু আমি আজই আবার রাখতে শুরু করতে পারি?"
+    ],
+    "lessonEn": "If you broke your word to Allah and are still standing, that is His favour and not your merit; use the time He has given you to come back.",
+    "lessonBn": "আল্লাহকে দেওয়া কথা ভেঙেও যদি আপনি টিকে থাকেন, তা আপনার যোগ্যতা নয়, তাঁর অনুগ্রহ। যে সময় তিনি দিয়েছেন, তা ফিরে আসার কাজে লাগান।"
   }
 };
 
