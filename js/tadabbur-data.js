@@ -77621,6 +77621,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the Qur'an as a warning and a blessing that was sent as far as your own door, and let belief in the Hereafter show in how you guard your next prayer.",
     "lessonBn": "কুরআনকে এমন সতর্কবার্তা ও বরকত হিসেবে নিন, যা আপনার দরজা পর্যন্ত পাঠানো হয়েছে। আর আখিরাতের প্রতি বিশ্বাস যেন ধরা পড়ে সামনের নামাযের হেফাজতে।"
+  },
+  "2:99": {
+    "reflectionEn": "Someone brings a lamp into a dark room, and one person in it still says: I see nothing. This verse asks us to look again at that answer. The signs sent down to the Prophet ﷺ are called clear, and those who deny them are called people who have stepped out, out of obedience and away from what they knew to be right. So the trouble is not always with the light. Sometimes I had already turned towards the door. The verse speaks of people who denied in its own time, and it gives me no name to pin on a neighbour. It leaves me a question for myself. When I say that a verse is hard to understand, is it hard to understand, or only hard to obey?",
+    "reflectionBn": "অন্ধকার ঘরে কেউ বাতি নিয়ে এল। তবু ঘরের একজন বলছে: আমি তো কিছুই দেখছি না। এ আয়াত সেই জবাবটার দিকে আরেকবার তাকাতে বলে। নবী ﷺ-এর উপর যে নিদর্শন নাযিল হয়েছে, আয়াত তাকে বলছে সুস্পষ্ট। আর যারা তা অস্বীকার করে, তাদের বলছে বেরিয়ে যাওয়া মানুষ: আনুগত্য ছেড়ে, সত্য বলে যা জানত তা ছেড়ে। তাই দোষটা সব সময় আলোর নয়। কখনো আমি নিজেই আগে থেকে দরজার দিকে মুখ ফিরিয়ে আছি। আয়াতটি তার নিজের সময়ের অস্বীকারকারীদের কথা বলে। প্রতিবেশীর গায়ে সেঁটে দেওয়ার মতো কোনো নাম আমার হাতে তুলে দেয় না। রেখে যায় নিজের জন্য এক প্রশ্ন। যখন বলি আয়াতটা বোঝা কঠিন, তখন সত্যিই কি বোঝা কঠিন, নাকি শুধু মানা কঠিন?",
+    "pointsEn": [
+      "Which command of Allah do I call unclear, although I understood it the first time I read it?",
+      "When a true word reaches me, do I look at it fairly, or does envy or pride answer before I do?",
+      "What small step away from obedience have I repeated until it stopped feeling like a step?",
+      "When someone asks an honest question about the Qur'an, do I answer with patience, or do I judge their heart?",
+      "If I share something true and it is turned down, can I leave the matter with Allah without bitterness?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন হুকুমকে আমি অস্পষ্ট বলি, অথচ প্রথমবার পড়েই তা বুঝেছিলাম?",
+      "সত্য কোনো কথা কানে এলে আমি কি ইনসাফের সঙ্গে তা দেখি, নাকি আমার আগেই জবাব দিয়ে দেয় হিংসা বা অহংকার?",
+      "আনুগত্য থেকে সরে যাওয়ার কোন ছোট কাজটা এতবার করেছি যে এখন আর সরে যাওয়া বলে মনেই হয় না?",
+      "কুরআন নিয়ে কেউ খাঁটি মনে প্রশ্ন করলে আমি কি ধৈর্য ধরে উত্তর দিই, নাকি তার অন্তরের বিচার করতে বসি?",
+      "সত্য কথা পৌঁছে দেওয়ার পর কেউ তা ফিরিয়ে দিলে আমি কি মনে তিক্ততা না রেখে বিষয়টা আল্লাহর হাতে ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "Allah's signs are clear enough to act on; before you call one unclear, ask whether it is your understanding that is missing or your willingness.",
+    "lessonBn": "আমল করার জন্য আল্লাহর নিদর্শন যথেষ্ট স্পষ্ট। কোনোটিকে অস্পষ্ট বলার আগে নিজেকে জিজ্ঞেস করুন, অভাবটা বোঝার, নাকি মানার ইচ্ছার।"
   }
 };
 

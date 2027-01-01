@@ -10615,6 +10615,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:99": {
+    "sections": [
+      {
+        "h": {
+          "en": "Comfort, Given Under Oath",
+          "bn": "কসমের সঙ্গে সান্ত্বনা"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad anzalna ilayka ayatin bayyinat, wa-ma yakfuru biha illa l-fasiqun: We have sent down to you clear signs, and none denies them except those who have left obedience. The two verses before this, 2:97 and 2:98, answered an objection about the angel who carried the revelation, and they have their own reflection. Al-Biqa'i, in Nazm ad-Durar, explains the order. After speaking of where the Qur'an comes from and who brings it, the surah praises the Qur'an itself: its matter is plain to anyone who wants the truth.",
+            "bn": "ওয়ালাকাদ আনযালনা ইলাইকা আয়াতিম বাইয়্যিনাত, ওয়ামা ইয়াকফুরু বিহা ইল্লাল ফাসিকূন: আমি আপনার উপর সুস্পষ্ট নিদর্শন নাযিল করেছি, আর আনুগত্য ছেড়ে যারা বেরিয়ে গেছে তারা ছাড়া কেউ তা অস্বীকার করে না। আগের দুই আয়াত, ২:৯৭ ও ২:৯৮, জবাব দিয়েছিল ওহির বাহক ফেরেশতাকে নিয়ে তোলা এক আপত্তির। সে কথা আছে সেখানকার আলোচনায়। বিকাঈ তাঁর নাযমুদ দুরার কিতাবে এই ক্রমটা বুঝিয়ে দেন। কুরআন কোথা থেকে আসে, কে নিয়ে আসেন, তা বলার পর সূরা এবার খোদ কুরআনের প্রশংসা করছে: যে সত্য চায়, তার কাছে এর বিষয় পরিষ্কার।"
+          },
+          {
+            "en": "It is the Prophet ﷺ who is addressed. Ibn 'Ashur reads the turn towards him as attention and comfort for what he had met from those who refused: what was sent down to him is denied only by people whose denial carries no weight. Tantawi says likewise that the Qur'an is steadying his heart here and consoling him. Ibn 'Ashur adds that the letter lam in la-qad points to an oath left unspoken, so the sentence is the answer to an oath. Before it says a word about the deniers, the verse has assured him about what he was given.",
+            "bn": "কথাটা বলা হচ্ছে নবী ﷺ-কে। তাঁর দিকে এই মুখ ফেরানোকে ইবন আশুর দেখেন মনোযোগ আর সান্ত্বনা হিসেবে। যারা মানেনি, তাদের কাছ থেকে তিনি যা পেয়েছিলেন, তার পরে এই সান্ত্বনা: আপনার উপর যা নাযিল হয়েছে তা মিথ্যা বলে কেবল এমন লোকেরাই, যাদের মিথ্যা বলায় কিছু আসে যায় না। তানতাবীও বলেন, কুরআন এখানে তাঁর অন্তরকে মজবুত করছে, তাঁকে সান্ত্বনা দিচ্ছে। ইবন আশুর আরও বলেন, লাকাদ শব্দের লাম এক অনুচ্চারিত কসমের ইশারা, বাক্যটি সেই কসমের জবাব। অস্বীকারকারীদের নিয়ে কিছু বলার আগেই আয়াত তাঁকে আশ্বস্ত করল, তিনি যা পেয়েছেন তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing We Recognise, He Said",
+          "bn": "‘চেনা কিছুই তো আনেননি’"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and Ibn Kathir carry a report from Ibn 'Abbas (RA), through Ibn Ishaq. Ibn Suriya said to the Messenger of Allah ﷺ: \"O Muhammad, you have not brought us anything we recognise, and Allah has not sent down to you any clear sign for which we should follow you\" (our translation). Then this verse came down. Al-Qurtubi calls it an answer to him, and the Jalalayn gives the same setting. In one of at-Tabari's two chains, and in Ibn Kathir, the narrator is unsure whether he had it from Sa'id ibn Jubayr or 'Ikrimah. None of these commentaries grades the report.",
+            "bn": "তাবারী ও ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন, ইবন ইসহাকের সূত্রে। ইবন সূরিয়া রাসূলুল্লাহ ﷺ-কে বলেছিল: “হে মুহাম্মাদ, আমরা চিনি এমন কিছুই আপনি আমাদের কাছে আনেননি। আর আল্লাহ আপনার উপর এমন কোনো সুস্পষ্ট নিদর্শনও নাযিল করেননি, যার জন্য আমরা আপনাকে অনুসরণ করব” (আমাদের অনুবাদ)। এরপর আয়াতটি নাযিল হয়। কুরতুবী একে তারই জবাব বলেন, জালালাইনেও একই প্রেক্ষাপট। তাবারীর দুই সনদের একটিতে এবং ইবন কাসীরে বর্ণনাকারী নিশ্চিত নন, কথাটা তিনি সাঈদ ইবন জুবাইরের কাছে পেয়েছেন নাকি ইকরিমার কাছে। এই তাফসীরগুলোর কোনোটিই বর্ণনাটির মান বলে না।"
+          },
+          {
+            "en": "The reply picks up the words of the complaint. He had spoken of a clear sign, in the singular, as something missing; the verse speaks of clear signs, in the plural, as something already sent. Ma'arif al-Qur'an tells it without a name. Some of the Jews used to say that no clear sign had come to him which they could recognise, and the answer is that many had come, which they knew and understood very well. Their denial, it says, did not rest on a lack of knowledge. Other reports that name Ibn Suriya are in the reflection on 4:47.",
+            "bn": "জবাবটা আপত্তির শব্দগুলোই তুলে নেয়। সে বলেছিল একটা সুস্পষ্ট নিদর্শনের কথা, যেন সেটাই নেই। আয়াত বলছে অনেক সুস্পষ্ট নিদর্শনের কথা, যা আগেই নাযিল হয়ে গেছে। মাআরিফুল কুরআন ঘটনাটা বলে কারও নাম না নিয়ে। ইহুদিদের কেউ কেউ বলত, এমন কোনো স্পষ্ট নিদর্শন তাঁর কাছে আসেনি যা তারা চিনতে পারে। জবাব হলো, এমন অনেক নিদর্শনই এসেছে, আর তারা তা জানে, ভালো করেই বোঝে। এই তাফসীরের মতে, তাদের অস্বীকার জ্ঞানের অভাব থেকে আসেনি। ইবন সূরিয়ার নাম আছে এমন অন্য বর্ণনা পাওয়া যাবে ৪:৪৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Those Signs Hold",
+          "bn": "নিদর্শনগুলোর ভেতরে কী আছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari calls the signs clear marks that point to his prophethood, and then says where they are: in what the Book of Allah contains. It holds hidden parts of the learning of the Jews, accounts of their forebears among the Children of Israel, news of what stood in their books and was known only to their rabbis and scholars, and the rulings of the Torah which, he says, had been altered. Ibn Kathir opens his own comment by quoting him. Tantawi follows the same line and cites 27:76, where this Qur'an tells the Children of Israel most of what they differ over.",
+            "bn": "তাবারীর কাছে এই নিদর্শন হলো স্পষ্ট চিহ্ন, যা তাঁর নবুয়তের দিকে ইশারা করে। চিহ্নগুলো কোথায়, তাও তিনি বলেন: আল্লাহর কিতাবে যা আছে, তাতেই। সেখানে আছে ইহুদিদের জ্ঞানের গোপন দিক, বনী ইসরাইলের পূর্বপুরুষদের খবর, তাদের কিতাবের এমন কথা যা কেবল তাদের রাব্বি ও আলিমেরা জানতেন। আর আছে তাওরাতের সেই সব বিধান, যা তাঁর ভাষায় বদলে ফেলা হয়েছিল। ইবন কাসীর নিজের আলোচনা শুরুই করেন তাঁর কথা তুলে ধরে। তানতাবীও একই পথে চলেন। তিনি আনেন ২৭:৭৬ আয়াত: বনী ইসরাইল যা নিয়ে মতভেদ করে, এই কুরআন তার বেশির ভাগই তাদের কাছে বর্ণনা করে।"
+          },
+          {
+            "en": "Others look elsewhere in the same Book. Al-Baghawi explains the signs as clear verses that set out in detail the lawful and the unlawful, the limits and the rulings. The Muyassar says they show that he is truly a messenger from Allah. Al-Biqa'i defines the word itself: a bayyina is the indication that separates a true account from a false one. So for at-Tabari the weight is on what the verses tell, for al-Baghawi on what they rule, and for al-Biqa'i on what they settle. This page leaves the three side by side.",
+            "bn": "অন্যরা একই কিতাবের অন্য দিকে তাকান। বাগাভীর ব্যাখ্যায় এগুলো স্পষ্ট আয়াত, যাতে হালাল-হারাম, সীমারেখা আর বিধান খুলে বলা আছে। মুয়াসসার বলে, এসব আয়াত দেখিয়ে দেয় যে তিনি সত্যিই আল্লাহর পাঠানো রাসূল। বিকাঈ শব্দটারই সংজ্ঞা দেন: বাইয়্যিনা হলো সেই প্রমাণ, যা সত্য বিবরণকে মিথ্যা বিবরণ থেকে আলাদা করে দেয়। তাহলে তাবারী জোর দেন আয়াত কী খবর দেয় তার উপর, বাগাভী কী বিধান দেয় তার উপর, আর বিকাঈ কীসের ফয়সালা করে তার উপর। এখানে তিনটি কথাই পাশাপাশি রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Morning, Evening and Between",
+          "bn": "সকালে, সন্ধ্যায়, মাঝখানেও"
+        },
+        "p": [
+          {
+            "en": "For his reading at-Tabari brings words of Ibn 'Abbas (RA), through ad-Dahhak: \"You recite it to them and tell them of it morning and evening and in between, and to them you are unlettered, you have not read a book, and you tell them what is in their hands as it truly is\" (our translation). In that, the comment goes on, there is a lesson and a clarification for them, and a proof against them, if only they knew. Ibn Kathir repeats the same words. They turn the complaint around: what he recited was the very thing they could recognise.",
+            "bn": "নিজের ব্যাখ্যার পক্ষে তাবারী আনেন ইবন আব্বাস (রাঃ)-এর কথা, দাহহাকের সূত্রে: “আপনি তাদের সামনে তা তিলাওয়াত করেন, সকালে, সন্ধ্যায় আর এর মাঝখানে তাদের তা জানান। অথচ তাদের কাছে আপনি উম্মী, কোনো কিতাব পড়েননি। তবু তাদের হাতে যা আছে, আপনি তা ঠিক ঠিক বলে দেন” (আমাদের অনুবাদ)। এরপর কথাটা এগোয় এভাবে: এতে তাদের জন্য শিক্ষা আছে, স্পষ্ট বর্ণনা আছে, আবার তাদের বিরুদ্ধে প্রমাণও আছে, যদি তারা জানত! ইবন কাসীরও একই কথা আনেন। এতে আপত্তিটাই উল্টে যায়। তিনি যা পড়ে শোনাতেন, চিনে নেওয়ার মতো জিনিস তো ছিল সেটাই।"
+          },
+          {
+            "en": "Notice how ordinary the scene is. Nobody had to climb a mountain or wait for the sea to part. The signs were recited aloud in their own town, at every hour of the day, by a man they could meet and question. And he had no library behind him. That he read no book before this one, nor wrote one with his hand, is the subject of 29:48, and its reflection follows the point further. Here it is enough to see the two facts together: a man who had not read, and a recitation that knew what readers knew.",
+            "bn": "দৃশ্যটা কত সাধারণ, খেয়াল করুন। কাউকে পাহাড়ে উঠতে হয়নি, সাগর ভাগ হওয়ার অপেক্ষাও করতে হয়নি। নিদর্শনগুলো পড়ে শোনানো হচ্ছিল তাদের নিজেদের শহরে, দিনের সব বেলায়। শোনাচ্ছিলেন এমন একজন, যাঁর সঙ্গে দেখা করা যায়, প্রশ্নও করা যায়। তাঁর পেছনে কোনো গ্রন্থাগার ছিল না। এর আগে তিনি কোনো কিতাব পড়েননি, নিজের হাতে লেখেনওনি। সেটা ২৯:৪৮ আয়াতের বিষয়, বিস্তারিত আছে সেখানকার আলোচনায়। এখানে দুটি কথা একসঙ্গে দেখাই যথেষ্ট: মানুষটি পড়েননি, অথচ যা তিলাওয়াত করছেন তাতে আছে পড়ুয়াদের জানা কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fair to One's Own Self",
+          "bn": "নিজের প্রতি ইনসাফ"
+        },
+        "p": [
+          {
+            "en": "If the signs were so clear, why were they refused? At-Tabari answers by describing who finds them clear: whoever is fair to himself, and is not drawn by envy and transgression into ruining himself. Every sound nature, he reasons, is made to affirm a man who brings the like of what Muhammad ﷺ brought, when he has not learned it from any human being. His wording is worth a second look. The person who refuses out of envy is unfair, and it is his own self that he wrongs before any other. What envy did in this story is told at 2:90.",
+            "bn": "নিদর্শন এত স্পষ্ট হলে তা ফিরিয়ে দেওয়া হলো কেন? তাবারী জবাব দেন এ কথা বলে যে কার কাছে তা স্পষ্ট: যে নিজের প্রতি ইনসাফ করে, আর হিংসা ও সীমালঙ্ঘন যাকে নিজের ধ্বংসের দিকে টেনে নেয় না। তাঁর যুক্তি হলো, প্রতিটি সুস্থ ফিতরাতই এমন মানুষকে সত্য বলে মেনে নেয়, যিনি মুহাম্মাদ ﷺ-এর আনা জিনিসের মতো কিছু আনেন, অথচ কোনো মানুষের কাছে তা শেখেননি। তাঁর শব্দগুলো আরেকবার দেখার মতো। হিংসায় যে সত্য ফিরিয়ে দেয়, সে বেইনসাফি করে, আর সবার আগে তার শিকার হয় সে নিজে। এ কাহিনিতে হিংসা কী করেছিল, তা আছে ২:৯০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di looks at what the signs do. Through them guidance comes to whoever seeks guidance, and the proof is established against whoever is obstinate. In clarity and in pointing to the truth, he says, they have reached so high a degree that nobody holds back from accepting them except one who has left Allah's command, gone out of His obedience, and grown arrogant in the extreme. Al-Biqa'i had put the condition in a phrase: plain to the one who wants the truth. The same verse is recited to both listeners. What differs is what each of them came for.",
+            "bn": "সা'দী দেখেন নিদর্শনগুলো কী কাজ করে। যে হিদায়াত খোঁজে, এগুলো দিয়ে সে হিদায়াত পায়। আর যে জেদ ধরে, তার বিরুদ্ধে প্রমাণ দাঁড়িয়ে যায়। তিনি বলেন, স্পষ্টতায় আর সত্যের দিকে পথ দেখানোয় এগুলো এত উঁচু স্তরে পৌঁছেছে যে তা কবুল করতে পিছিয়ে থাকে কেবল সে, যে আল্লাহর হুকুম ছেড়েছে, তাঁর আনুগত্য থেকে বেরিয়ে গেছে, আর অহংকারের শেষ সীমায় উঠেছে। বিকাঈ শর্তটা বলেছিলেন এক কথায়: যে সত্য চায়, তার কাছে স্পষ্ট। দুই শ্রোতার সামনে একই আয়াত পড়া হয়। তফাত শুধু এই, কে কী চাইতে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is the Fasiq Here?",
+          "bn": "এখানে ফাসিক কে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains yakfuru here as denying, and fisq as going out of a thing into something else; the image of the date leaving its skin is told at 2:26. Out of what, then? Al-Baghawi says out of Allah's command, the Muyassar out of His religion. Tantawi describes rebels who step over Allah's limits and violate what He made sacred. Al-Biqa'i says such a person goes out of what is known of the truth. Each answer names something that was there first. The word describes a person who left, not someone who never found the way in.",
+            "bn": "তাবারী এখানে ইয়াকফুরু শব্দের অর্থ করেন অস্বীকার করা, আর ফিসকের অর্থ এক জিনিস ছেড়ে অন্য জিনিসে বেরিয়ে যাওয়া। খোসা ছেড়ে খেজুর বেরিয়ে আসার ছবিটা আছে ২:২৬ আয়াতের আলোচনায়। তাহলে কী ছেড়ে বেরোনো? বাগাভী বলেন, আল্লাহর হুকুম। মুয়াসসার বলে, তাঁর দ্বীন। তানতাবীর বর্ণনায় এরা বিদ্রোহী, আল্লাহর সীমা ডিঙিয়ে যায়, তাঁর পবিত্র করা বিষয়ের মর্যাদা নষ্ট করে। বিকাঈ বলেন, সত্য বলে যা জানা আছে, এমন লোক তা থেকেই বেরিয়ে যায়। প্রতিটি উত্তরেই এমন কিছুর নাম আছে, যা আগে থেকে ছিল। শব্দটা তার কথা বলে যে ছেড়ে গেছে, যে কখনো পথই খুঁজে পায়নি তার কথা নয়।"
+          },
+          {
+            "en": "At-Tabari then applies it in a way a reader may not expect. Whoever among them denies these signs, he says, has left his own religion and abandoned the duties Allah laid on him in the very Book he professes to believe. Whoever among them holds fast to his religion and follows the ruling of his Book affirms what was sent down to Muhammad ﷺ. And there were such people, he adds: the Jews of the Children of Israel who believed in Allah and affirmed His Messenger. Some of their names are at 3:113 and 26:197.",
+            "bn": "এরপর তাবারী কথাটা এমনভাবে প্রয়োগ করেন, যা পাঠক হয়তো আশা করেন না। তিনি বলেন, এসব নিদর্শন অস্বীকার করে তাদের মধ্যে সেই লোক, যে নিজের দ্বীন ছেড়ে বেরিয়ে যায়। যে কিতাবে বিশ্বাস করে বলে সে দাবি করে, সেই কিতাবেই আল্লাহ যে ফরজ তার উপর রেখেছেন, সে তা ছেড়ে দেয়। আর তাদের যে নিজের দ্বীন আঁকড়ে থাকে, নিজের কিতাবের বিধান মেনে চলে, মুহাম্মাদ ﷺ-এর উপর যা নাযিল হয়েছে তা সে সত্য বলে মানে। এমন মানুষ ছিলেনও, তিনি যোগ করেন: বনী ইসরাইলের সেই ইহুদিরা, যাঁরা আল্লাহর উপর ঈমান এনেছিলেন, তাঁর রাসূলকে সত্য বলে মেনেছিলেন। তাঁদের কারও কারও নাম আছে ৩:১১৩ ও ২৬:১৯৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn 'Ashur adds how a person arrives there. These are people for whom fisq has become a way and a habit, and the habit prepares them to deny signs like these. He notes too that yakfuru is a present-tense verb, which shows the act being renewed. Al-Biqa'i agrees that fisq is a settled trait in them. On this reading the denial does not fall from a clear sky. A road of smaller departures runs up to it, and someone had been walking that road for a while.",
+            "bn": "মানুষ সেখানে পৌঁছায় কীভাবে, ইবন আশুর তা যোগ করেন। ফিসক যাদের চাল-চলন আর অভ্যাস হয়ে গেছে, এরা তারাই। সেই অভ্যাসই তাদের এমন সব নিদর্শন অস্বীকারের জন্য তৈরি করে তোলে। তিনি আরও বলেন, ইয়াকফুরু বর্তমান কালের ক্রিয়া, তাতে বোঝা যায় কাজটা বারবার ঘটছে। বিকাঈও বলেন, ফিসক এদের স্থায়ী স্বভাব। এভাবে পড়লে অস্বীকারটা হঠাৎ ঘটা কিছু নয়। ছোট ছোট সরে যাওয়ার একটা পথ সেখানে গিয়ে মেশে, আর মানুষটা সে পথে হাঁটছিল বেশ কিছুদিন ধরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verse Names No People",
+          "bn": "আয়াতে কোনো জাতির নাম নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people who denied clear signs in the time of the Prophet ﷺ. The commentators connect it with some of the Jews who argued with him then, and at-Tabari sets beside them the Jews who believed. It licenses nothing against any Jewish person or community, or against anyone else, living today: no insult, no suspicion, no harm. The wording itself names a deed and not a people, and al-Biqa'i says the denier may be from among them or from others.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে যা পাঠে আছে: নবী ﷺ-এর সময়ে যারা সুস্পষ্ট নিদর্শন অস্বীকার করেছিল, তাদের কথা। তাফসীরকারেরা একে মেলান তখন তাঁর সঙ্গে তর্ক করা কিছু ইহুদির সঙ্গে। আবার তাবারী তাদের পাশেই রাখেন সেই ইহুদিদের, যাঁরা ঈমান এনেছিলেন। আজ বেঁচে থাকা কোনো ইহুদি ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে, কিংবা অন্য কারও বিরুদ্ধে, এ আয়াত কিছুরই অনুমতি দেয় না: অপমানের নয়, সন্দেহের নয়, ক্ষতিরও নয়। আয়াতের শব্দে আছে কাজের নাম, কোনো জাতির নাম নয়। বিকাঈ বলেন, অস্বীকারকারী তাদের মধ্যেও হতে পারে, অন্যদের মধ্যেও।"
+          },
+          {
+            "en": "Nor is fasiq a word this verse hands me for the person next door. Ma'arif al-Qur'an speaks of evidence that people knew and understood very well, and then denied out of wilful disobedience. Whether someone today has truly heard, and truly understood, is known to Allah and not to me. Someone who asks because a verse puzzles him is doing something else altogether, and the reflections on 2:108 and 2:118 draw that line. An honest question deserves a patient answer, and no label at the end of it.",
+            "bn": "পাশের বাড়ির মানুষটাকে ডাকার জন্যও আয়াত আমার হাতে ‘ফাসিক’ শব্দটা তুলে দেয় না। মাআরিফুল কুরআন এমন প্রমাণের কথা বলে, যা মানুষ জানত, ভালো করে বুঝত, তারপরও জেনেশুনে অবাধ্য হয়ে অস্বীকার করেছে। আজ কেউ সত্যিই শুনেছে কি না, সত্যিই বুঝেছে কি না, তা আল্লাহ জানেন, আমি জানি না। আয়াত পড়ে ধাঁধায় পড়েছে বলে যে প্রশ্ন করে, তার ব্যাপার সম্পূর্ণ আলাদা। সেই সীমারেখা টানা আছে ২:১০৮ ও ২:১১৮ আয়াতের আলোচনায়। খাঁটি প্রশ্নের পাওনা ধৈর্য ধরে দেওয়া উত্তর, শেষে কোনো তকমা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hard to Grasp, or to Obey",
+          "bn": "বুঝতে কঠিন, না মানতে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse as its explanation. A general narration, not tied to it, sits close by. In Sahih al-Bukhari (4981), Abu Hurayrah (RA) reports the Prophet ﷺ saying that earlier prophets were given signs on which people believed, and that what he was given was revelation; its wording is in the reflection on 10:40. So the clear signs of this verse are not behind us. They are still being recited, and tonight they can be recited by me.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের ব্যাখ্যা হিসেবে নবী ﷺ-এর কোনো হাদীস আনে না। তবে একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে জুড়ে দেওয়া নয়, এর খুব কাছাকাছি। সহীহ বুখারীতে (৪৯৮১) আবু হুরায়রা (রাঃ) নবী ﷺ থেকে বর্ণনা করেন, আগের নবীদের এমন নিদর্শন দেওয়া হয়েছিল যা দেখে মানুষ ঈমান আনত, আর তাঁকে যা দেওয়া হয়েছে তা ওহি। পুরো কথাটা আছে ১০:৪০ আয়াতের আলোচনায়। তাই এ আয়াতের সুস্পষ্ট নিদর্শনগুলো অতীতের জিনিস নয়। সেগুলো আজও তিলাওয়াত হচ্ছে, আর আজ রাতে তিলাওয়াত করতে পারি আমিও।"
+          },
+          {
+            "en": "I have my own way of saying that nothing clear has reached me. The verse on backbiting is complicated, I say, or the matter of that loan has two sides. Some questions really are difficult, and for those there are people of knowledge to ask. But often I understood at the first reading, and what I called unclear was only unwelcome. Ibn 'Ashur's point about habit is useful here. If small departures prepare a person to deny, then a small return, today, prepares him to accept.",
+            "bn": "স্পষ্ট কিছু আমার কাছে আসেনি, এ কথা বলার আমারও নিজস্ব কায়দা আছে। বলি, গিবতের আয়াতটা বেশ জটিল। বলি, ওই ধারের ব্যাপারটায় দুই দিকেরই কথা আছে। কিছু প্রশ্ন সত্যিই কঠিন, তার জন্য জিজ্ঞেস করার মতো আলিম আছেন। কিন্তু অনেক সময় প্রথমবার পড়েই বুঝেছিলাম। যাকে অস্পষ্ট বলেছি, তা আসলে শুধু আমার অপছন্দের ছিল। অভ্যাস নিয়ে ইবন আশুরের কথাটা এখানে কাজে লাগে। ছোট ছোট সরে যাওয়া যদি মানুষকে অস্বীকারের জন্য তৈরি করে, তবে আজ ছোট্ট একটু ফিরে আসা তাকে তৈরি করবে মেনে নেওয়ার জন্য।"
+          }
+        ]
+      }
+    ]
+  },
   "2:100": {
     "sections": [
       {
