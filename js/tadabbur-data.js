@@ -74823,6 +74823,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No one is lost in a crowd before Allah: each share is measured by deeds, so leave what you would not want counted as yours, and turn back to Him now.",
     "lessonBn": "আল্লাহর সামনে কেউ ভিড়ে হারিয়ে যায় না, প্রত্যেকের ভাগ তার আমলের মাপে। তাই যে কাজ নিজের হিসাবে দেখতে চান না তা ছেড়ে দিন, আর এখনই তাঁর দিকে ফিরে আসুন।"
+  },
+  "8:38": {
+    "reflectionEn": "They had plotted against the Prophet ﷺ, driven him out and marched to fight him. Now a message is sent to them, and its first half is an offer: stop, and what has passed will be forgiven. No list of old wrongs is read out first. The second half is just as clear: go back to it, and the road you are on has been walked before, and its end is known. These words were said to particular people, and they are no tool for judging anyone today. For me they hold a hope and a question. Is there something I keep doing because I think it is too late to stop? The verse puts one small word at the door, if, and leaves it open to whoever turns.",
+    "reflectionBn": "তারা নবী ﷺ-এর বিরুদ্ধে ষড়যন্ত্র করেছিল, তাঁকে ঘরছাড়া করেছিল, তাঁর সঙ্গে লড়তেও বেরিয়েছিল। এবার তাদের কাছে একটা বার্তা যাচ্ছে, আর তার প্রথম অর্ধেকই এক প্রস্তাব: থেমে যাও, যা হয়ে গেছে মাফ হয়ে যাবে। পুরোনো অন্যায়ের কোনো ফর্দ আগে পড়ে শোনানো হয়নি। বাকি অর্ধেকও সমান পরিষ্কার: আবার ওদিকে ফিরলে মনে রেখো, এ পথে আগেও লোক হেঁটেছে, পথের শেষটা জানা। কথাগুলো বলা হয়েছিল নির্দিষ্ট কিছু মানুষকে। আজকের কাউকে বিচার করার হাতিয়ার এগুলো নয়। আমার জন্য এখানে আছে একটা আশা আর একটা প্রশ্ন। এমন কিছু কি আছে, যা আমি করেই যাচ্ছি শুধু এই ভেবে যে থামার সময় পেরিয়ে গেছে? আয়াতটি দরজায় ছোট্ট একটা শব্দ রেখেছে, 'যদি'। যে ফিরতে চায়, তার জন্য দরজা খোলা।",
+    "pointsEn": [
+      "What have I kept doing mainly because I believe it is too late for me to stop?",
+      "If Allah's offer begins with stopping, what would stopping look like for me before tonight?",
+      "Is there someone who has changed, whose old wrongs I still bring up as if nothing had passed?",
+      "When I call someone to good, do my words make turning back look possible, or hopeless?",
+      "Which road am I walking whose end I have already seen in the lives of others?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা আমি চালিয়ে যাচ্ছি মূলত এই ধারণায় যে আমার আর থামার সময় নেই?",
+      "আল্লাহর প্রস্তাব যদি থামা দিয়েই শুরু হয়, তাহলে আজ রাতের আগে আমার থামাটা কেমন হতে পারে?",
+      "এমন কেউ কি আছে যে বদলে গেছে, অথচ আমি এখনো তার পুরোনো দোষ তুলি, যেন কিছুই পার হয়নি?",
+      "কাউকে ভালোর দিকে ডাকার সময় আমার কথায় ফিরে আসাটা কি সম্ভব মনে হয়, নাকি আশাহীন?",
+      "কোন পথে আমি হাঁটছি, যার শেষটা অন্যদের জীবনে আমার আগেই দেখা হয়ে গেছে?"
+    ],
+    "lessonEn": "Stop first, and trust Allah with what has passed; do not tell yourself, or anyone else, that it is too late to turn back.",
+    "lessonBn": "আগে থামুন, আর যা পার হয়ে গেছে তা আল্লাহর ক্ষমার উপর ছেড়ে দিন। ফেরার সময় শেষ, এ কথা নিজেকেও বলবেন না, অন্য কাউকেও না।"
   }
 };
 

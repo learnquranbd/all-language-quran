@@ -3803,6 +3803,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Message for the Other Side",
+          "bn": "ওপারের লোকদের কাছে বার্তা"
+        },
+        "p": [
+          {
+            "en": "Qul lilladhina kafaru in yantahu yughfar lahum ma qad salaf: say to those who disbelieved that if they stop, what has already passed will be forgiven them. Wa-in ya'udu fa-qad madat sunnatu al-awwalin: and if they return, the way of the earlier peoples has already gone by. Just before this, 8:37 showed the bad heaped together and put into Hell. Straight after the heap comes a word to be carried to living people, and it opens with a way out.",
+            "bn": "কুল লিল্লাযীনা কাফারূ ইন ইয়ানতাহূ ইউগফার লাহুম মা কাদ সালাফ: যারা কুফরী করেছে তাদের বলুন, তারা থেমে গেলে যা আগে হয়ে গেছে তা তাদের মাফ করা হবে। ওয়া ইন ইয়াঊদূ ফাকাদ মাদাত সুন্নাতুল আওয়ালীন: আর যদি আবার ফিরে যায়, তবে আগের লোকদের বেলায় যে নিয়ম, তা তো পার হয়েই গেছে। ঠিক আগের আয়াত ৮:৩৭-এ মন্দকে স্তূপ করে জাহান্নামে ফেলার ছবি ছিল। সেই স্তূপের পরপরই জীবিত মানুষের কাছে পৌঁছানোর জন্য একটা কথা এলো, আর কথাটা শুরু হলো বাঁচার পথ দেখিয়ে।"
+          },
+          {
+            "en": "At-Tabari and al-Muyassar identify the people addressed as the idolaters of the Prophet's ﷺ own people. Al-Qurtubi notes that he was commanded to tell them this meaning, whether in this wording or in another. As-Sa'di looks at the One who sends the message. It is from Allah's gentleness to His servants, he writes, that neither their disbelief nor their persistence in stubbornness keeps Him from calling them to the path of right guidance, and from forbidding them what would destroy them.",
+            "bn": "কাদের বলা হচ্ছে? তাবারী ও মুয়াসসার বলেন, নবী ﷺ-এর নিজের কওমের মুশরিকদের। কুরতুবী একটা কথা খেয়াল করিয়ে দেন: নবী ﷺ-কে আদেশ করা হয়েছিল এই অর্থটা তাদের জানাতে, তা এই শব্দে হোক বা অন্য শব্দে। সা'দী তাকান বার্তা যিনি পাঠাচ্ছেন তাঁর দিকে। তিনি লেখেন, এ হলো বান্দাদের প্রতি আল্লাহর কোমলতা। তাদের কুফরী কিংবা জেদ ধরে থাকা, কোনোটাই তাঁকে বাধা দেয় না তাদের সঠিক পথে ডাকতে, আর যা তাদের ধ্বংস করবে তা থেকে নিষেধ করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stopping, but Stopping What",
+          "bn": "থামবে, কিন্তু কোন কাজ থেকে"
+        },
+        "p": [
+          {
+            "en": "The verse says if they stop and leaves the thing unnamed. Al-Baghawi fills it in with shirk, and as-Sa'di with their disbelief, which ends by surrendering to Allah alone without partner. Ibn Kathir names disbelief, opposition and stubbornness together, and describes the other side of stopping: entering Islam, obedience and turning back. At-Tabari joins two things, their disbelief in Allah and His Messenger ﷺ and their fighting him and the believers, until they return to faith. Al-Muyassar likewise has both the disbelief and the hostility.",
+            "bn": "আয়াতে আছে 'যদি তারা থামে', কিন্তু কী থেকে থামবে তার নাম নেই। বাগাভী বলেন, শিরক থেকে। সা'দী বলেন কুফরী থেকে, আর সেই থামা হয় শরিকহীন এক আল্লাহর কাছে নিজেকে সঁপে দিয়ে। ইবন কাসীর কুফরী, বিরোধিতা আর জেদ তিনটিরই নাম নেন। থামার উল্টো পিঠটাও তিনি বলেন: ইসলামে আসা, আনুগত্য করা, আল্লাহর দিকে ফেরা। তাবারী দুটি জিনিস জোড়েন: আল্লাহ ও তাঁর রাসূল ﷺ-কে অস্বীকার করা, আর তাঁর ও মুমিনদের সঙ্গে লড়াই করা। দুটোই ছেড়ে তারা ঈমানে ফিরবে। মুয়াসসারেও কুফরী আর শত্রুতা দুটোই আছে।"
+          },
+          {
+            "en": "Al-Qurtubi relays Ibn 'Atiyya's reasoning for reading disbelief here. What settles it is the answer to the condition: forgiveness of all that has passed comes only when a person has stopped disbelieving. Then he quotes two lines by a poet, Abu Sa'id az-Zubayri. The first says that a young man earns pardon when he admits his fault and then stops what he had been doing. The second gives the reason, and the reason is this verse itself, its own words set into the rhyme. In the poem admitting comes first, and stopping completes it.",
+            "bn": "এখানে কুফরীই কেন উদ্দেশ্য, তার যুক্তি কুরতুবী ইবন আতিয়্যার কাছ থেকে আনেন। ফয়সালা করে দেয় শর্তের জবাবটা: আগের সবকিছুর মাফ শুধু সে-ই পায়, যে কুফরী ছেড়ে দিয়েছে। এরপর তিনি কবি আবু সাঈদ যুবাইরীর দুটি লাইন শোনান। প্রথম লাইন বলে, যুবক ক্ষমার যোগ্য হয় যখন সে দোষ স্বীকার করে, তারপর যা করছিল তা থেকে থেমে যায়। দ্বিতীয় লাইনে আছে কারণ, আর সেই কারণ এ আয়াতই, এর নিজের শব্দগুলো ছন্দে বসানো। কবিতায় আগে স্বীকার, আর থামা দিয়ে তা পূর্ণ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everything Already Behind Them",
+          "bn": "পেছনে ফেলে আসা সবকিছু"
+        },
+        "p": [
+          {
+            "en": "Ma qad salaf, what has already passed, is left as wide as it sounds. At-Tabari explains it as the sins that went by before their faith and their turning to obedience, forgiven through that faith and repentance. Ibn Kathir lists their disbelief, their sins and their errors. As-Sa'di says crimes. The verb is passive, will be forgiven, and at-Tabari supplies the name it leaves unspoken: Allah will forgive them. The Prophet ﷺ carries the promise; the forgiving is Allah's.",
+            "bn": "মা কাদ সালাফ, মানে যা আগে হয়ে গেছে। কথাটা শুনতে যত চওড়া, তত চওড়াই রাখা হয়েছে। তাবারী বলেন, ঈমান আনা ও আনুগত্যে ফেরার আগে যত গুনাহ পার হয়েছে, সেই ঈমান ও তওবার কারণে সব মাফ। ইবন কাসীর গোনেন তাদের কুফরী, গুনাহ আর ভুলত্রুটি। সা'দী বলেন অপরাধ। আয়াতে শুধু আছে 'মাফ করা হবে', কে করবেন তা বলা নেই। তাবারী নামটা বসিয়ে দেন: আল্লাহ তাদের মাফ করবেন। নবী ﷺ ওয়াদাটা পৌঁছে দেন, মাফ করার মালিক আল্লাহ।"
+          },
+          {
+            "en": "The verb salafa, to have passed, is used this way in four other places. Two of them, 4:22 and 4:23, leave aside what had passed before a prohibition. The other two share this verse's pattern. In 2:275 whoever stops taking riba keeps what has passed, and then comes whoever returns. In 5:95 Allah has pardoned what has passed, and again comes whoever returns. The comparison is this article's own, and each verse has its own reflection. In all three, the past is released and the return is warned against.",
+            "bn": "সালাফা ক্রিয়াটি, অর্থাৎ 'পার হয়ে গেছে', এভাবে কুরআনে আরও চারটি জায়গায় আছে। ৪:২২ ও ৪:২৩ আয়াতে নিষেধ আসার আগে যা হয়ে গেছে, তা আলাদা রাখা হয়েছে। বাকি দুটির গড়ন হুবহু এ আয়াতের মতো। ২:২৭৫-এ যে সুদ নেওয়া থামায়, আগেরটা তারই থাকে। তারপরই আসে 'আর যে আবার ফিরে যায়'। ৫:৯৫-এ আল্লাহ আগেরটা মাফ করেছেন, তারপর আবার সেই 'যে ফিরে যায়'। তুলনাটা এ লেখার নিজের, আর প্রতিটি আয়াতের আলাদা আলোচনা আছে। তিনটি জায়গাতেই অতীত ছেড়ে দেওয়া হয়েছে, আর সাবধান করা হয়েছে ফিরে যাওয়া নিয়ে।"
+          },
+          {
+            "en": "One man who needed this promise said so aloud. Al-Qurtubi brings here the account in Sahih Muslim (121) of 'Amr ibn al-'As (RA), who wept for a long time as he was dying. When he had come to give his pledge, he had asked for one condition, that he be forgiven, and the Prophet ﷺ told him that Islam, migration and Hajj each bring down what was before them. The reflection on 20:73 gives the wording. In the same account 'Amr says that no one had once hated the Prophet ﷺ more than he did.",
+            "bn": "এই ওয়াদার দরকার যার ছিল, এমন একজন কথাটা মুখে বলেছিলেন। কুরতুবী এখানে সহীহ মুসলিমের (১২১) বর্ণনা আনেন আমর ইবনুল আস (রাঃ)-কে নিয়ে। মৃত্যুর সময় তিনি অনেকক্ষণ কেঁদেছিলেন। বাইআত দিতে এসে তিনি একটাই শর্ত চেয়েছিলেন, তাঁকে যেন মাফ করা হয়। নবী ﷺ তাঁকে জানান, ইসলাম, হিজরত আর হজ প্রতিটিই তার আগের সবকিছু ভেঙে দেয়। পুরো কথাটা আছে ২০:৭৩-এর আলোচনায়। একই বর্ণনায় আমর (রাঃ) বলেন, একসময় নবী ﷺ-কে তাঁর চেয়ে বেশি ঘৃণা আর কেউ করত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked About the Years Before",
+          "bn": "আগের বছরগুলো নিয়ে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings another report to the verse, from Abu Wa'il from Ibn Mas'ud (RA). In Sahih al-Bukhari (6921) it reads: \"A man said: Messenger of Allah, will we be taken to account for what we did in the Jahiliyya? He said: Whoever does well in Islam will not be taken to account for what he did in the Jahiliyya, and whoever does evil in Islam will be taken to account for the first and the last.\" (our translation) The Jahiliyya is the time before Islam.",
+            "bn": "ইবন কাসীর আয়াতটির সঙ্গে আরেকটি হাদীস আনেন, আবু ওয়াইলের সূত্রে ইবন মাসউদ (রাঃ) থেকে। সহীহ বুখারীতে (৬৯২১) কথাটা এমন: \"এক ব্যক্তি বলল: হে আল্লাহর রাসূল, জাহিলিয়াতে আমরা যা করেছি তার জন্য কি আমাদের ধরা হবে? তিনি বললেন: যে ইসলামে এসে ভালো করবে, জাহিলিয়াতে সে যা করেছে তার জন্য তাকে ধরা হবে না। আর যে ইসলামে এসে মন্দ করবে, তাকে আগেরটা ও পরেরটা দুটোর জন্যই ধরা হবে।\" (আমাদের অনুবাদ) জাহিলিয়াত মানে ইসলামের আগের সময়।"
+          },
+          {
+            "en": "The first half answers the question with the promise of this verse. The second half can frighten a believer who has slipped since, and the commentaries read here on 8:38 do not explain it. Al-Qurtubi does so elsewhere, under 4:137: doing evil here means disbelief, he says, and cannot mean committing a sin, or Islam would wipe out the past only for someone who never sinned again. The reflection on 4:137 tells the rest, with Muslim's wording. The report is then no reason for a believer who sins to think the old pages have been reopened.",
+            "bn": "হাদীসের প্রথম অর্ধেক প্রশ্নটার জবাব দেয় এ আয়াতের ওয়াদা দিয়েই। দ্বিতীয় অর্ধেক শুনে ভয় পেতে পারেন এমন মুমিন, যাঁর পরে পা পিছলেছে। এখানে পড়া তাফসীরগুলো ৮:৩৮-এর আলোচনায় এর ব্যাখ্যা দেয়নি। কুরতুবী দিয়েছেন অন্য জায়গায়, ৪:১৩৭-এ। তিনি বলেন, এখানে মন্দ করা মানে কুফরী করা, কোনো গুনাহ করে ফেলা নয়। নইলে ইসলাম শুধু তারই অতীত মুছত, যে আর কখনো গুনাহ করেনি। বাকি কথা আর মুসলিমের ভাষ্য আছে ৪:১৩৭-এর আলোচনায়। তাই কোনো মুমিন গুনাহ করে ফেললে এ হাদীস থেকে ভাবার কারণ নেই যে পুরোনো পাতা আবার খোলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Terms Are So Gentle",
+          "bn": "শর্ত এত সহজ কেন"
+        },
+        "p": [
+          {
+            "en": "Why forgive so much at once? Al-Qurtubi passes on an answer from Ibn al-'Arabi, who calls it a kindness Allah has granted to creation. People plunge into disbelief and crimes. If they were held to account for all of it, they would never make up for it by repenting, and no forgiveness would reach them. So Allah made repentance easy when they turn, and brought down everything before it, to bring them nearer to entering the religion. Had they known they would be held to it, they would not have repented.",
+            "bn": "একবারে এত কিছু মাফ কেন? কুরতুবী ইবনুল আরাবীর একটা উত্তর পৌঁছে দেন। তাঁর ভাষায় এ হলো সৃষ্টির উপর আল্লাহর এক সূক্ষ্ম অনুগ্রহ। মানুষ কুফরী আর অপরাধে ঝাঁপিয়ে পড়ে। সবকিছুর জন্য যদি তাদের ধরা হতো, তওবা করে তারা কোনোদিন তা পুষিয়ে উঠতে পারত না, ক্ষমাও তাদের নাগালে আসত না। তাই তারা ফিরলে তওবা কবুল হওয়া আল্লাহ সহজ করে দিলেন, আর আগের সবকিছু ভেঙে দিলেন, যাতে দ্বীনে ঢোকা তাদের জন্য কাছের হয়। পুরোনো হিসাব দিতে হবে জানলে তারা তওবাই করত না।"
+          },
+          {
+            "en": "The passage then recalls a story from Sahih Muslim (2766), of a man who had killed ninety-nine people and asked a man of worship whether he could repent. Told no, he killed him too. Look at that answer, the passage says: once the man knew he had been made to despair, he acted as one who despairs of mercy. It concludes that driving people away is ruin for them, and making things easy is for their good. How the man's story ended, with forgiveness, is told in the reflection on 39:53 from al-Bukhari's wording.",
+            "bn": "আলোচনাটি এরপর সহীহ মুসলিমের (২৭৬৬) একটা ঘটনা মনে করায়। এক লোক নিরানব্বইজনকে হত্যা করে এক ইবাদতকারীকে জিজ্ঞেস করেছিল, তার তওবার সুযোগ আছে কি না। 'না' শুনে সে তাকেও মেরে ফেলল। সেই জবাবটার দিকে তাকাতে বলা হয়েছে এখানে: লোকটা যখন বুঝল তাকে নিরাশ করে দেওয়া হয়েছে, সে রহমত থেকে নিরাশ মানুষের মতোই কাজ করল। শেষ কথা, মানুষকে দূরে ঠেলে দেওয়া তাদের জন্য সর্বনাশ, আর সহজ করে দেওয়ায় তাদের কল্যাণ। লোকটির পরিণতি ছিল ক্ষমা, সে কাহিনি বুখারীর ভাষ্যে আছে ৩৯:৫৩-এর আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi also turns to questions of law. What becomes of oaths sworn before Islam, of property taken, of what is owed to other people, of duties missed by someone who left the faith and came back? The jurists he names differ on several of these, and some of them separate what belongs to Allah from what belongs to people. This article only notes that the discussion exists and gives no ruling; a real case belongs with a qualified scholar.",
+            "bn": "কুরতুবী আইনের কিছু প্রশ্নেও যান। ইসলামের আগে করা কসমের কী হবে? নেওয়া সম্পদের, মানুষের কাছে বাকি থাকা হকের কী হবে? কেউ দ্বীন ছেড়ে আবার ফিরে এলে মাঝখানে ছুটে যাওয়া ফরজগুলোর কী হবে? তিনি যে ফকীহদের নাম নেন, এর কয়েকটিতে তাঁদের মত আলাদা। কেউ কেউ আল্লাহর হক আর মানুষের হককে আলাদা করে দেখেন। এই লেখা শুধু জানিয়ে রাখছে যে আলোচনাটা আছে, কোনো হুকুম দিচ্ছে না। নিজের জীবনে এমন প্রশ্ন এলে যোগ্য আলেমের কাছে যাওয়া দরকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Return: To War or Disbelief?",
+          "bn": "ফেরা: যুদ্ধে, নাকি কুফরীতে?"
+        },
+        "p": [
+          {
+            "en": "Wa-in ya'udu, and if they return: here the commentators part. At-Tabari reads it as returning to fight the Prophet ﷺ after what befell them at Badr, and he transmits the same from Ibn Ishaq and as-Suddi. Al-Muyassar follows this. Al-Qurtubi argues for it from the word, through Ibn 'Atiyya. To return, said without anything added, means going back to a state once held and then left. These people had left off fighting. They had never left disbelief, so it cannot be what they return to.",
+            "bn": "ওয়া ইন ইয়াঊদূ, আর যদি তারা আবার ফেরে। এখানে তাফসীরকারেরা আলাদা হয়ে যান। তাবারী বলেন, বদরে তাদের যা ঘটেছিল তারপর আবার নবী ﷺ-এর সঙ্গে লড়তে ফেরা। ইবন ইসহাক ও সুদ্দী থেকেও তিনি এটাই বর্ণনা করেন, মুয়াসসারও এ পথেই যায়। কুরতুবী ইবন আতিয়্যার মাধ্যমে শব্দটা থেকেই যুক্তি দেন। বাড়তি কিছু না জুড়ে 'ফেরা' বললে বোঝায় এমন অবস্থায় যাওয়া, যেখানে মানুষ আগে ছিল, তারপর ছেড়ে এসেছিল। লড়াই তারা ছেড়েছিল। কুফরী তারা কখনো ছাড়েইনি, তাই সেখানে 'ফেরার' কথা খাটে না।"
+          },
+          {
+            "en": "Others hear the word differently. Ibn Kathir explains it as carrying on with what they are already in, and as-Sa'di says: to their disbelief and their stubbornness. On this reading nothing needs to have been left first, and the warning covers the whole refusal and not the battlefield alone. Both readings stand in the books, and this article does not choose. The same pair of verbs was spoken to them directly in 8:19: if you stop, it is better for you, and if you return, We return. The reflection there takes it up.",
+            "bn": "অন্যরা শব্দটা শোনেন অন্যভাবে। ইবন কাসীরের ব্যাখ্যায় এর মানে তারা যাতে আছে তাতেই চলতে থাকা। সা'দী বলেন, তাদের কুফরী ও জেদের দিকে ফেরা। এভাবে পড়লে আগে কিছু ছেড়ে আসার শর্ত থাকে না, আর সতর্কবাণীটা শুধু যুদ্ধের মাঠে আটকে থাকে না, গোটা অস্বীকারকেই ধরে। কিতাবে দুটি পাঠই আছে, এ লেখা কোনোটা বেছে নিচ্ছে না। এই একই জোড়া ক্রিয়া ৮:১৯-এ সরাসরি তাদের উদ্দেশে এসেছিল: তোমরা থামলে তা তোমাদের জন্য ভালো, আর ফিরলে আমরাও ফিরব। সেই সম্বোধনের আলোচনা ওখানেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No New Law Was Needed",
+          "bn": "নতুন আইনের দরকার পড়েনি"
+        },
+        "p": [
+          {
+            "en": "Who are the earlier peoples? Mujahid, in at-Tabari, says: Quraysh on the day of Badr, and other nations before that. Ibn Ishaq says those of them killed at Badr, and as-Suddi too points to the people of Badr. At-Tabari's own paraphrase holds both, those among them at Badr and the generations long gone, who transgressed, denied the messengers and would not take their counsel. Al-Baghawi describes the way itself: Allah's helping His prophets and destroying His enemies. For Ibn Kathir it is that those who deny and persist are met with swift punishment.",
+            "bn": "আগের লোক কারা? তাবারীতে মুজাহিদ বলেন: বদরের দিনের কুরাইশ, আর তার আগের অন্যান্য জাতি। ইবন ইসহাক বলেন, বদরে তাদের যারা নিহত হয়েছিল। সুদ্দীও বদরের লোকদের কথাই বলেন। তাবারীর নিজের ব্যাখ্যায় দুটোই আছে: বদরে তাদের নিজেদের লোক, আর বহু আগে পার হওয়া সেসব প্রজন্ম, যারা সীমা ছাড়িয়েছিল, রাসূলদের মিথ্যা বলেছিল, তাঁদের উপদেশ নেয়নি। নিয়মটা কী, তা বলেন বাগাভী: আল্লাহ তাঁর নবীদের সাহায্য করেন, শত্রুদের ধ্বংস করেন। ইবন কাসীরের কাছে নিয়মটা হলো, যারা মিথ্যা বলে আর জেদ ধরে থাকে, তাদের উপর দ্রুত শাস্তি আসে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an hears in this clause that Allah would not have to make some new law for them: the law is already there, and was in force for those of earlier times. Al-Qurtubi says the phrase gathers threat and warning with the example of nations that perished. The same words, the way of the earlier peoples, stand in 15:13, 18:55 and 35:43, and the reflection on 15:13 weighs whose way is meant. What belongs to 8:38 is the order: the offer is made first, and only then the precedent.",
+            "bn": "মাআরিফুল কুরআন এ অংশে শোনে যে তাদের জন্য আল্লাহকে নতুন কোনো আইন বানাতে হবে না। আইন আগে থেকেই আছে, আগের যুগের লোকদের বেলায় তা কার্যকরও হয়েছে। কুরতুবী বলেন, কথাটায় হুমকি আর সতর্কবাণীর সঙ্গে মিশে আছে ধ্বংস হওয়া জাতিগুলোর দৃষ্টান্ত। 'সুন্নাতুল আওয়ালীন' কথাটা আরও আছে ১৫:১৩, ১৮:৫৫ ও ৩৫:৪৩ আয়াতে। নিয়মটা কার, সে প্রশ্ন নিয়ে আলোচনা আছে ১৫:১৩-এ। ৮:৩৮-এর নিজস্ব ব্যাপার হলো ক্রমটা: আগে প্রস্তাব, তারপর নজির।"
+          },
+          {
+            "en": "One more thing can be seen in the wording, and the observation is this article's own. Each half of the verse holds something that has already passed. At-Tabari explains salaf, the word for their sins, with the verb mada, and mada is the very verb the verse uses for the way of the earlier peoples. So two pasts face the listener. One is his own, and it can be forgiven. The other is the record of those who refused to stop, and it stays where it is, for him to learn from.",
+            "bn": "শব্দের ভেতর আরেকটা জিনিস চোখে পড়ে, আর এই লক্ষ করাটা এ লেখার নিজের। আয়াতের দুই অর্ধেকেই এমন কিছু আছে যা পার হয়ে গেছে। তাদের গুনাহের বেলায় শব্দটা সালাফ। তাবারী এর অর্থ দিতে গিয়ে মাদা ক্রিয়াটি আনেন, আর আগের লোকদের নিয়মের বেলায় আয়াত নিজে ঠিক সেই ক্রিয়াই ব্যবহার করে। তাই শ্রোতার সামনে দুটো অতীত। একটা তার নিজের, সেটা মাফ হতে পারে। অন্যটা তাদের ইতিহাস যারা থামতে রাজি হয়নি। সেটা যেখানে আছে সেখানেই থাকে, যেন সে শিখতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Too Late to Stop",
+          "bn": "থামার সময় ফুরায়নি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse was a message to particular people who had fought the Prophet ﷺ, and it describes what was offered to them and what they were warned of. It licenses nothing against any living person or community. No one may use its second half to threaten a neighbour, or announce that someone alive today is past forgiving. 8:39, on fighting, has its own reflection, which keeps it to its own time. Whoever quotes the warning of 8:38 owes the listener the offer that stands before it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াত ছিল নির্দিষ্ট কিছু মানুষের কাছে বার্তা, যারা নবী ﷺ-এর সঙ্গে লড়েছিল। তাদের কী দিতে চাওয়া হয়েছিল আর কী নিয়ে সাবধান করা হয়েছিল, আয়াত তারই বর্ণনা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এর দ্বিতীয় অর্ধেক দিয়ে কেউ প্রতিবেশীকে ভয় দেখাতে পারে না, আজকের কাউকে ক্ষমার বাইরে বলেও ঘোষণা করতে পারে না। লড়াইয়ের কথা আছে ৮:৩৯-এ, তার আলাদা আলোচনা আছে, আর সেখানে কথাটা তার নিজের সময়েই রাখা হয়েছে। যে ৮:৩৮-এর সতর্কবাণী শোনায়, তার আগে থাকা প্রস্তাবটাও শোনানো তার দায়িত্ব।"
+          },
+          {
+            "en": "For a believer, al-Baghawi adds a line from Yahya ibn Mu'adh ar-Razi: \"A tawhid that was not unable to bring down the disbelief before it, I hope it will not be unable to bring down the sin after it.\" (our translation) This is one man's hope, not a hadith or a guarantee, and no permission to sin on credit. It is for the person who believed long ago, has fallen since, and wonders whether the mercy that first let them in still has room for them.",
+            "bn": "মুমিনের জন্য বাগাভী ইয়াহইয়া ইবন মুআয রাযীর একটা কথা জুড়ে দেন: \"যে তাওহীদ তার আগের কুফরী ভেঙে দিতে অক্ষম হয়নি, আমি আশা করি তার পরের গুনাহ ভেঙে দিতেও সে অক্ষম হবে না।\" (আমাদের অনুবাদ) এ একজন মানুষের আশা, আশা হিসেবেই বলা। এটা হাদীস নয়, নিশ্চয়তাও নয়। সামনে মাফ পাবে ভেবে গুনাহ করার অনুমতিও এতে নেই। কথাটা তার জন্য, যে অনেক আগে ঈমান এনেছে, তারপর হোঁচট খেয়েছে, আর ভাবে, যে রহমত তাকে প্রথমবার ভেতরে নিয়েছিল সেখানে এখনো তার জায়গা আছে কি না।"
+          },
+          {
+            "en": "The verse asks for one thing before anything else, and it is to stop. What am I still doing only because I have done it for so long? Could I stop it today, before I have worked out how to repair the rest? And when someone I know turns back to Allah, do I let what has passed be past, or do I keep a copy? A person trying to change may be listening for one sentence from me. I would like it to sound like the first half of this verse.",
+            "bn": "সবকিছুর আগে এ আয়াত একটা জিনিসই চায়, থামা। কোন কাজটা আমি এখনো করছি শুধু এ জন্য যে বহুদিন ধরে করে আসছি? বাকিটা কীভাবে ঠিক করব তা ভেবে বের করার আগেই, আজই কি আমি তা থামাতে পারি? চেনা কেউ আল্লাহর দিকে ফিরলে আমি কি তার অতীতকে অতীত হতে দিই, নাকি একটা কপি নিজের কাছে রেখে দিই? যে বদলাতে চেষ্টা করছে, সে হয়তো আমার মুখের একটা কথার অপেক্ষায় আছে। আমি চাই, সে কথাটা যেন এ আয়াতের প্রথম অর্ধেকের মতো শোনায়।"
+          }
+        ]
+      }
+    ]
+  },
   "8:39": {
     "sections": [
       {
