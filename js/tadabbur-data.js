@@ -75143,6 +75143,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep calling gently even when only one or two answer, and if crowds ever come, remember that they are entering Allah's religion and not your following.",
     "lessonBn": "একজন-দুজন সাড়া দিলেও কোমলভাবে ডেকে যান। আর কখনো যদি দলে দলে মানুষ আসে, মনে রাখুন, তারা ঢুকছে আল্লাহর দীনে, আপনার দলে নয়।"
+  },
+  "17:8": {
+    "reflectionEn": "After two ruins, the first thing said is not a reproach. It is a hope: perhaps your Lord will have mercy on you. Only then comes the warning, three words long in Arabic: if you return, We return. One small verb is given to both sides. I know my side of it well. I put a fault down, feel lighter, and some weeks later I am holding it again, telling myself that this time is different. The verse was spoken about a people of the past, and it hands me no stone to throw at anyone living. It hands me a question, and it puts the hope before the fear. Which way am I turning today: back to the old thing, or back to Him?",
+    "reflectionBn": "দু-দুবার ধ্বংসের পর প্রথম যে কথাটা আসে, তা তিরস্কার নয়, আশা: হয়তো তোমাদের রব তোমাদের উপর রহম করবেন। সতর্কবাণী আসে তার পরে, আরবিতে মাত্র তিন শব্দে: তোমরা ফিরলে আমিও ফিরব। ছোট্ট একটা ক্রিয়া, দুই পক্ষের জন্যই। আমার দিকটা আমি ভালো করেই চিনি। একটা দোষ ছেড়ে দিই, মনটা হালকা লাগে, কয়েক সপ্তাহ পরে দেখি সেটাই আবার হাতে তুলে নিয়েছি, আর নিজেকে বোঝাচ্ছি এবারের ব্যাপারটা আলাদা। আয়াতটি অতীতের এক জাতির কথা বলে। আজকের কারও দিকে ছুড়ে মারার মতো কোনো পাথর এ আমার হাতে দেয় না। দেয় একটা প্রশ্ন, আর ভয়ের আগে রাখে আশা। আজ আমি কোন দিকে ফিরছি: পুরোনো সেই জিনিসের কাছে, নাকি তাঁর কাছে?",
+    "pointsEn": [
+      "Which fault that I once put down have I quietly picked up again, and what name do I give it now?",
+      "When I fail a second time, do I hear the hope that opens this verse, or only the warning?",
+      "What usually comes just before I go back: a place, an hour, a mood, a certain company?",
+      "When I read about the wrongs of a people long gone, do I look for myself in the story, or for someone to blame?",
+      "Is there someone who slipped again after saying sorry to me, and to whom I could speak of mercy first?"
+    ],
+    "pointsBn": [
+      "একবার ছেড়ে দেওয়া কোন দোষটা আমি চুপচাপ আবার তুলে নিয়েছি? এখন তাকে কী নামে ডাকি?",
+      "দ্বিতীয়বার হোঁচট খেলে আমি কি এ আয়াতের শুরুর আশার কথাটা শুনি, নাকি শুধু সতর্কবাণীটাই কানে বাজে?",
+      "পুরোনো ভুলে ফেরার ঠিক আগে সাধারণত কী থাকে: কোনো জায়গা, কোনো সময়, মনের কোনো অবস্থা, নাকি বিশেষ কারও সঙ্গ?",
+      "বহু আগের এক জাতির অন্যায়ের কথা পড়ার সময় আমি কি কাহিনির ভেতরে নিজেকে খুঁজি, নাকি দোষ দেওয়ার মতো কাউকে?",
+      "আমার কাছে মাফ চাওয়ার পর কেউ কি আবার ভুল করেছে, যাকে আমি আগে রহমতের কথাটা বলতে পারি?"
+    ],
+    "lessonEn": "Your Lord speaks of mercy before He warns; so when you have turned back from a wrong, do not return to it, and if you slip, return to Him.",
+    "lessonBn": "আপনার রব সতর্ক করার আগে রহমতের কথা বলেন। তাই যে অন্যায় ছেড়ে এসেছেন, তার কাছে আর ফিরবেন না। আর পা পিছলে গেলে তাঁর কাছেই ফিরে আসুন।"
   }
 };
 

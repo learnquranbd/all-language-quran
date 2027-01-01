@@ -903,6 +903,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "The First Word After Ruin",
+          "bn": "ধ্বংসের পরে প্রথম কথা"
+        },
+        "p": [
+          {
+            "en": "'Asa rabbukum an yarhamakum, wa-in 'udtum 'udna, wa-ja'alna jahannama lil-kafirina hasira: perhaps your Lord will have mercy on you; but if you return, We return; and We have made Hell a hasir for the disbelievers. In Arabic it is eleven words. They close the account that began in 17:4: two corruptions foretold, a first punishment, a turn given back in 17:6, and a second punishment in 17:7. That verse ends on a picture of utter destruction. The very next word is 'asa, perhaps, and what it hopes for is mercy.",
+            "bn": "'আসা রাব্বুকুম আন ইয়ারহামাকুম, ওয়া ইন 'উদতুম 'উদনা, ওয়া জা'আলনা জাহান্নামা লিলকাফিরীনা হাসীরা। অর্থ: হয়তো তোমাদের রব তোমাদের উপর রহম করবেন; কিন্তু তোমরা ফিরলে আমিও ফিরব; আর কাফিরদের জন্য জাহান্নামকে আমি বানিয়েছি হাসীর। আরবিতে ১১টি শব্দ। ১৭:৪ আয়াতে যে বিবরণ শুরু হয়েছিল, তা এখানে এসে শেষ হয়: আগাম জানানো দুই বিপর্যয়, প্রথম শাস্তি, ১৭:৬ আয়াতে পালা ফিরে পাওয়া, তারপর ১৭:৭ আয়াতে দ্বিতীয় শাস্তি। সে আয়াত থামে সম্পূর্ণ ধ্বংসের ছবিতে। ঠিক পরের শব্দটিই 'আসা, হয়তো। আর যে জিনিসের আশা সে দেয়, তা রহমত।"
+          },
+          {
+            "en": "At-Tabari, al-Baghawi and the Muyassar all name the listeners: O Children of Israel. Al-Qurtubi says this sentence too is part of what they had been told in their Book. On his reading, then, the hope was written down for them along with the warning of 17:4. Ma'arif al-Qur'an says that those addressed were the Children of Israel living in the time of the Prophet ﷺ, and that the words served them as a reminder of what had gone before.",
+            "bn": "তাবারী, বাগাভী আর মুয়াসসার শ্রোতাদের নাম ধরেই ডাকেন: হে বানী ইসরাঈল। কুরতুবী বলেন, তাদের কিতাবে তাদের যা জানানো হয়েছিল, এ বাক্যও তার অংশ। তাঁর পাঠে তাহলে ১৭:৪ আয়াতের সতর্কবাণীর সঙ্গে আশার কথাটাও তাদের জন্য লেখা ছিল। মাআরিফুল কুরআন বলে, কথাটা বলা হচ্ছে নবী ﷺ-এর সময়ে বেঁচে থাকা বানী ইসরাঈলকে, আগে যা ঘটে গেছে তা মনে করিয়ে দিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Hoped For, Then Given",
+          "bn": "যে রহমতের আশা, তা এসেছিলও"
+        },
+        "p": [
+          {
+            "en": "When people say perhaps, they leave room for doubt. At-Tabari paraphrases 'asa with another word of hope, la'alla, and then adds a short rule: 'asa from Allah is wajib, binding. Al-Qurtubi gives the same rule and calls the word a promise from Allah to lift from them what they were in. Both go on to say that it came about. Their numbers grew again afterwards, and He made kings among them; at-Tabari adds prophets as well. The reflection on 9:102 meets the same word and the same rule.",
+            "bn": "মানুষ যখন 'হয়তো' বলে, সন্দেহের জায়গা রেখেই বলে। তাবারী 'আসা শব্দটিকে আগে আশার আরেকটি শব্দ দিয়ে বোঝান, লা'আল্লা। তারপর ছোট্ট একটা নিয়ম জুড়ে দেন: আল্লাহর পক্ষ থেকে 'আসা মানে ওয়াজিব, অর্থাৎ তা হবেই। কুরতুবীও একই নিয়ম বলেন। তাঁর কাছে শব্দটি আল্লাহর ওয়াদা: যে অবস্থায় তারা পড়েছিল, তা তিনি সরিয়ে দেবেন। দুজনেই বলেন, হয়েছেও তা-ই। পরে তাদের সংখ্যা আবার বেড়েছে, তাদের মধ্যে তিনি রাজা বানিয়েছেন। তাবারী নবীদের কথাও যোগ করেন। ৯:১০২ আয়াতের আলোচনায় এই শব্দ আর এই নিয়ম আবার পাওয়া যাবে।"
+          },
+          {
+            "en": "What does mercy look like to a beaten people? At-Tabari answers at length: that He rescue you from their hands, pull you out of the humiliation that came upon you, raise you from obscurity and give you honour after it. Ibn Kathir needs only a few words: that He turn them away from you. Al-Baghawi has power returned to you, and as-Sa'di says that Allah did have mercy on them and gave them the upper hand. The Muyassar adds a condition that the verse leaves unspoken: if you repent and put things right.",
+            "bn": "পরাজিত এক জাতির কাছে রহমত দেখতে কেমন? তাবারী লম্বা করে বলেন: তাদের হাত থেকে তিনি তোমাদের উদ্ধার করবেন, যে লাঞ্ছনা নেমে এসেছে তা থেকে টেনে তুলবেন, অখ্যাতি থেকে উপরে ওঠাবেন, তারপর সম্মান দেবেন। ইবন কাসীরের লাগে কয়েকটি মাত্র শব্দ: তিনি তাদের তোমাদের কাছ থেকে সরিয়ে দেবেন। বাগাভী বলেন, ক্ষমতা তোমাদের কাছে ফিরিয়ে দেবেন। সা'দী বলেন, আল্লাহ তাদের উপর রহম করেছেনও, তাদের প্রাধান্য দিয়েছেন। মুয়াসসার একটা শর্ত যোগ করে, আয়াতে যা মুখে বলা হয়নি: যদি তোমরা তওবা কর আর নিজেদের শুধরে নাও।"
+          },
+          {
+            "en": "That silence is worth a pause. The verse ties its warning to an if, and states its hope with no if at all. This is our own observation about the wording, and it does not cancel what the Muyassar says; 17:7 has just taught that good and evil come home to whoever does them. But the order matters to anyone who is ashamed. The sentence does not open by asking for proof of change. It opens with rabbukum, your Lord, a Lord who is still called theirs after two ruins, and with what may be hoped for from Him.",
+            "bn": "এই না-বলাটুকুর কাছে একটু থামা যায়। সতর্কবাণীর সঙ্গে আয়াত 'যদি' জুড়েছে, আশার সঙ্গে জোড়েনি। শব্দগুলো দেখে এটা আমাদের নিজেদের পর্যবেক্ষণ, মুয়াসসারের কথাকে তা বাতিল করে না। ১৭:৭ আয়াত তো এইমাত্র শিখিয়েছে, ভালো-মন্দ যে করে, তার কাছেই তা ফেরে। তবু যে লজ্জায় মাথা নিচু করে আছে, তার কাছে কথার এই ক্রম অনেক কিছু। বদলে যাওয়ার প্রমাণ চেয়ে বাক্যটা শুরু হয় না। শুরু হয় রাব্বুকুম দিয়ে, তোমাদের রব। দুই ধ্বংসের পরেও তিনি তাদেরই রব। আর শুরু হয় তাঁর কাছে কী আশা করা যায়, তা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb on Both Sides",
+          "bn": "দুই পক্ষে একটাই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-in 'udtum 'udna: and if you return, We return. Three words in Arabic, two of them the same verb. Return to what? At-Tabari answers: to disobeying Me, opposing My command and killing My messengers; then We return upon you with killing, captivity and humiliation. Al-Baghawi is brief: you to disobedience, We to punishment. Ibn Kathir and as-Sa'di say a return to spreading corruption, the word of 17:4, and the Muyassar sets wrongdoing beside it. Ibn Kathir adds that this return is in the present world, along with what is kept for the Hereafter.",
+            "bn": "ওয়া ইন 'উদতুম 'উদনা: তোমরা ফিরলে আমিও ফিরব। আরবিতে তিনটি শব্দ, তার দুটিই একই ক্রিয়া। কীসের কাছে ফেরা? তাবারীর জবাব: আমার নাফরমানিতে, আমার আদেশের বিরোধিতায়, আমার রাসূলদের হত্যায়। তখন আমিও তোমাদের উপর ফিরব হত্যা, বন্দিত্ব আর লাঞ্ছনা নিয়ে। বাগাভী সংক্ষেপে বলেন: তোমরা নাফরমানিতে, আমি শাস্তিতে। ইবন কাসীর আর সা'দী বলেন ফাসাদ ছড়ানোয় ফেরার কথা, ১৭:৪ আয়াতের শব্দটাই। মুয়াসসার তার পাশে রাখে জুলুমকে। ইবন কাসীর আরও বলেন, এই ফেরা দুনিয়াতেই, আর আখিরাতের জন্য যা জমা রাখা আছে তা এর সঙ্গে আলাদা।"
+          },
+          {
+            "en": "The verse itself leaves both returns unfinished. It names no sin after you return and no penalty after We return; the commentators fill in each from what came before. Qatada, in at-Tabari, hears the same verb once more, and earlier. Before he comes to the warning he says of the hope: Allah returned to them with His kindness and His mercy. Only then did the people return to their worst, and the punishment followed. In his telling the first to return is Allah, and He returns with mercy.",
+            "bn": "আয়াত নিজে দুটি ফেরার কোনোটাই শেষ করে না। 'তোমরা ফিরলে' বলার পর কোনো গুনাহের নাম নেই, 'আমিও ফিরব' বলার পর কোনো শাস্তির নাম নেই। আগের কথা থেকে তাফসীরকারেরা দুই জায়গাই ভরে দেন। তাবারীর বর্ণনায় কাতাদা এই ক্রিয়াটা আরও একবার শোনেন, আরও আগে। সতর্কবাণীতে পৌঁছানোর আগেই আশার কথাটা নিয়ে তিনি বলেন: আল্লাহ তাদের দিকে ফিরলেন তাঁর অনুগ্রহ আর রহমত নিয়ে। এরপর লোকেরা ফিরে গেল তাদের ভেতরের সবচেয়ে মন্দটার কাছে, আর শাস্তি এল তারও পরে। তাঁর বলায় প্রথম যিনি ফেরেন তিনি আল্লাহ, আর যা নিয়ে ফেরেন তা রহমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did It Happen a Third Time?",
+          "bn": "তৃতীয়বারও কি ঘটেছিল?"
+        },
+        "p": [
+          {
+            "en": "The verse says if. Did they return? At-Tabari says that they did, and that Allah's punishment returned upon them; then he lists reports. By one chain Ibn 'Abbas (RA) says it happened three times over, they returned and He returned, and that three kings of Persia were given power over them. Two are named in the report and the third is not. By another chain Ibn 'Abbas (RA) says that Allah gave the believers power over them. So two different answers are handed down from one Companion.",
+            "bn": "আয়াত বলেছে 'যদি'। তারা কি ফিরেছিল? তাবারী বলেন, ফিরেছিল, আর আল্লাহর শাস্তিও তাদের উপর ফিরে এসেছিল। এরপর তিনি বর্ণনাগুলো আনেন। এক সূত্রে ইবন আব্বাস (রাঃ) বলেন, এমন হয়েছে তিনবার: তারা ফিরেছে, তিনিও ফিরেছেন, আর পারস্যের তিন রাজাকে তাদের উপর ক্ষমতা দেওয়া হয়েছে। বর্ণনায় দুজনের নাম আছে, তৃতীয়জনের নেই। আরেক সূত্রে ইবন আব্বাস (রাঃ) বলেন, আল্লাহ মু'মিনদের তাদের উপর ক্ষমতা দিয়েছেন। একই সাহাবী থেকে তাহলে দুই রকম জবাব এসেছে।"
+          },
+          {
+            "en": "Qatada, quoted by at-Tabari, al-Baghawi and Ibn Kathir, ties the return to the time of the Prophet ﷺ, and as-Sa'di and Ma'arif al-Qur'an say the same. Al-Qurtubi remarks that this differs from what he had related earlier. He then relays from al-Qushayri that punishment came twice at the hands of disbelievers and once at the hands of Muslims, and says that on this account Qatada's word holds. Ibn Zayd names no third event: if you return to the like of what you did, such as the killing of Yahya (AS) and other prophets, We return to you with the like of this.",
+            "bn": "তাবারী, বাগাভী আর ইবন কাসীর কাতাদার কথা আনেন। তিনি এই ফেরাকে যুক্ত করেন নবী ﷺ-এর সময়ের সঙ্গে। সা'দী আর মাআরিফুল কুরআনও তা-ই বলে। কুরতুবী মন্তব্য করেন, তিনি আগে যা বর্ণনা করেছেন তার সঙ্গে এ কথা মেলে না। তারপর কুশাইরী থেকে আনেন, শাস্তি এসেছে দুবার কাফিরদের হাতে, একবার মুসলিমদের হাতে। এ হিসাবে কাতাদার কথা ঠিক দাঁড়ায় বলে তিনি জানান। ইবন যায়দ তৃতীয় কোনো ঘটনার নাম নেন না: তোমরা যা করেছিলে, যেমন ইয়াহইয়া (আঃ) ও অন্য নবীদের হত্যা, তেমন কাজে ফিরলে আমিও এর মতো কিছু নিয়ে তোমাদের কাছে ফিরব।"
+          },
+          {
+            "en": "These are reports and readings, given here with their names and not as settled history. The verse gives no date and no name. No commentary read here attaches a sound hadith to this verse, and none gives an occasion for its revelation. Ma'arif al-Qur'an also carries the rule forward to events of what it calls our time. This reflection does not follow it there, because the verse does not speak of them.",
+            "bn": "এগুলো বর্ণনা আর ব্যাখ্যা। যাঁর কথা তাঁর নামেই দেওয়া হলো, মীমাংসিত ইতিহাস হিসেবে নয়। আয়াতে কোনো তারিখ নেই, কোনো নামও নেই। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও জানায়নি। মাআরিফুল কুরআন নিয়মটাকে টেনে আনে তার ভাষায় 'আমাদের সময়'-এর ঘটনা পর্যন্ত। এ লেখা সে পথে যায় না, কারণ আয়াত সেসবের কথা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Said to One People Only",
+          "bn": "কথাটা শুধু এক জাতির নয়"
+        },
+        "p": [
+          {
+            "en": "The same words are spoken elsewhere to others. 8:19 has wa-in ta'udu na'ud, if you return, We return, and there at-Tabari takes the listeners to be the idolaters who fought at Badr. 8:38 tells those who disbelieved that if they stop, what has passed will be forgiven them, and if they return, the example of earlier peoples has already gone before. In each place a way out stands next to the warning: mercy in our verse, stopping in the other two. The sentence follows deeds, not descent.",
+            "bn": "একই কথা অন্য জায়গায় অন্যদেরও বলা হয়েছে। ৮:১৯ আয়াতে আছে ওয়া ইন তা'উদূ না'উদ, তোমরা ফিরলে আমিও ফিরব। সেখানে তাবারীর মতে শ্রোতা বদরে লড়তে আসা মুশরিকরা। ৮:৩৮ আয়াত কাফিরদের জানায়, তারা থামলে আগের সবকিছু মাফ করা হবে, আর ফিরলে আগের লোকদের দৃষ্টান্ত তো পার হয়েই গেছে। প্রতিটি জায়গায় সতর্কবাণীর পাশে বেরোনোর একটা পথ রাখা: আমাদের আয়াতে রহমত, অন্য দুটিতে থেমে যাওয়া। বাক্যটা চলে কাজের পেছনে, বংশের পেছনে নয়।"
+          },
+          {
+            "en": "Several commentators then turn the warning toward their own community. Ma'arif al-Qur'an calls it a law that stays in force until the Last Day, and says these events are told so that Muslims may understand that they are no exception to it. The Muyassar and as-Sa'di write nearly the same sentence: these verses warn this ummah against acts of disobedience, so that what struck the Children of Israel does not strike it, for Allah's way is one and does not change. A Muslim who reads the verse while looking at somebody else has, on their account, missed the person it is warning.",
+            "bn": "কয়েকজন তাফসীরকার এরপর সতর্কবাণীটা নিজেদের উম্মতের দিকে ঘুরিয়ে দেন। মাআরিফুল কুরআন একে বলে এমন এক নিয়ম, যা শেষ দিন পর্যন্ত বহাল। এসব ঘটনা শোনানো হয়েছে যাতে মুসলিমরা বোঝে, তারাও এর বাইরে নয়। মুয়াসসার আর সা'দীর বাক্য প্রায় এক: এ আয়াতগুলো এই উম্মতকে নাফরমানির ব্যাপারে সাবধান করে, যাতে বানী ইসরাঈলের উপর যা এসেছিল তা তাদের উপরও না আসে। কারণ আল্লাহর নিয়ম একটাই, তা বদলায় না। যে মুসলিম অন্য কারও দিকে তাকিয়ে আয়াতটা পড়ে, এঁদের কথামতো সে আসল মানুষটাকেই দেখতে পায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One May Borrow This We",
+          "bn": "এই 'আমি' কারও ধার নেওয়ার নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of the past of the Children of Israel and gives a warning tied to deeds. It passes no judgement on Jewish people living today, or on any living person or community, and it licenses no hatred, contempt or harm against anyone. It says nothing of any state, land or war of our own day, and it foretells none. The We who returns is Allah. No reader, no crowd and no army may step into that pronoun and call its own violence His return.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বানী ইসরাঈলের অতীতের কথা বলে, আর যে সতর্কবাণী দেয় তা কাজের সঙ্গে বাঁধা। আজকের ইহুদিদের সম্পর্কে, কিংবা জীবিত কোনো মানুষ বা জনগোষ্ঠী সম্পর্কে এ কোনো রায় দেয় না। কারও প্রতি ঘৃণা, তাচ্ছিল্য বা ক্ষতির অনুমতিও দেয় না। আমাদের সময়ের কোনো রাষ্ট্র, ভূখণ্ড বা যুদ্ধের কথা এতে নেই, তেমন কিছুর ভবিষ্যদ্বাণীও নেই। যিনি বলছেন 'আমিও ফিরব', তিনি আল্লাহ। কোনো পাঠক, কোনো জনতা, কোনো বাহিনী সেই 'আমি'-র জায়গায় দাঁড়িয়ে নিজের হিংস্রতাকে তাঁর ফেরা বলে চালাতে পারে না।"
+          },
+          {
+            "en": "Nor does the Qur'an let a people be seen as a single face. 7:159 says that among the people of Musa (AS) is a community that guides by the truth and does justice by it, and 3:113 says of the People of the Book that they are not all the same. Our verse, too, changes its wording at the end. After speaking to you, it says Hell is for al-kafirin, the disbelievers: as we read it, a stance and not a lineage. The Muyassar extends the clause from those addressed to disbelievers in general. Who finally stands under that word is for Allah to judge, not for us.",
+            "bn": "গোটা একটা জাতিকে এক চেহারায় দেখতেও কুরআন দেয় না। ৭:১৫৯ বলে, মূসা (আঃ)-এর কওমের মধ্যে এমন দল আছে যারা সত্য দিয়ে পথ দেখায় আর তা দিয়েই ইনসাফ করে। ৩:১১৩ আহলে কিতাব সম্পর্কে বলে, তারা সবাই সমান নয়। আমাদের আয়াতও শেষে এসে শব্দ বদলায়। এতক্ষণ 'তোমরা' বলে এসে জাহান্নামের বেলায় বলে আল-কাফিরীন, কাফিরদের জন্য। আমাদের পাঠে এ নাম অবস্থানের, বংশের নয়। মুয়াসসার কথাটাকে সম্বোধিতদের থেকে ছড়িয়ে দেয় সব কাফির পর্যন্ত। শেষ বিচারে কে এ শব্দের নিচে পড়বে, তার ফয়সালা আল্লাহর, আমাদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hasir: A Cell or a Mat",
+          "bn": "হাসীর: কয়েদখানা, না চাটাই"
+        },
+        "p": [
+          {
+            "en": "The last word, hasir, was heard in two ways. Many heard a prison. At-Tabari relays sijn, prison, from Ibn 'Abbas (RA), Abu 'Imran, Qatada and Ibn Zayd, and from Mujahid: they are held in it. Al-Baghawi and al-Qurtubi derive the word from hasr, which is holding in. Ibn Kathir joins three words, a settled place, a confinement and a prison from which there is no turning aside. As-Sa'di gives the same end: they never come out of it.",
+            "bn": "শেষ শব্দ হাসীর। এর দুই রকম অর্থ করা হয়েছে। অনেকে বুঝেছেন কয়েদখানা। তাবারী ইবন আব্বাস (রাঃ), আবু ইমরান, কাতাদা আর ইবন যায়দ থেকে আনেন সিজন, অর্থাৎ জেলখানা। মুজাহিদ থেকে আনেন: সেখানে তাদের আটকে রাখা হবে। বাগাভী আর কুরতুবী শব্দটিকে আনেন হাসর থেকে, যার মানে আটকানো। ইবন কাসীর তিনটি শব্দ একসঙ্গে বলেন: থাকার জায়গা, আটকে রাখার জায়গা আর এমন জেল যা থেকে সরে যাওয়ার উপায় নেই। সা'দী একই পরিণতির কথা বলেন: তারা সেখান থেকে কখনো বেরোবে না।"
+          },
+          {
+            "en": "Al-Hasan heard something else: firash and mihad, a spread and a bed. At-Tabari explains that the Arabs call a small mat a hasir, and he compares 7:41, where the wrongdoers have a bed of Hell and coverings above them. Having reported both readings, he prefers al-Hasan's. Hasir is better known in Arabic as a mat than as a confinement, he argues, and the mat holds both meanings together, being kept in and being laid down. Al-Qurtubi relays that ath-Tha'labi also called it a good view.",
+            "bn": "হাসান বুঝেছেন অন্য কিছু: ফিরাশ আর মিহাদ, অর্থাৎ পাতা বিছানা। তাবারী বোঝান, আরবরা ছোট চাটাইকে হাসীর বলে। তিনি ৭:৪১ আয়াতের সঙ্গে মেলান, যেখানে জালিমদের জন্য জাহান্নামের বিছানা আছে, উপরে আছে ঢাকনা। দুটি মতই তুলে ধরার পর তিনি হাসানের মতকেই এগিয়ে রাখেন। তাঁর যুক্তি, আরবিতে হাসীর বলতে আটকের চেয়ে চাটাই বেশি পরিচিত। তা ছাড়া চাটাই অর্থে দুটো কথাই একসঙ্গে থাকে: আটকে থাকা আর বিছানা হওয়া। কুরতুবী জানান, সা'লাবীও এ মতকে ভালো বলেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi also relays from al-Qushayri why a mat should bear this name at all: its strands are held against one another by the weaving. A bed is where a tired person goes to rest, and this is a bed that no one can get up from. The clause is not there to satisfy curiosity about Hell. It is there so that the hope at the head of the verse is taken seriously while it can still be taken.",
+            "bn": "চাটাইয়ের এমন নাম কেন, কুরতুবী তা আনেন কুশাইরী থেকে: বুননের টানে এর একটা ফালি আরেকটাকে আটকে রাখে। ক্লান্ত মানুষ বিছানায় যায় একটু আরামের জন্য। আর এ এমন বিছানা, যা থেকে কেউ উঠতে পারে না। জাহান্নাম নিয়ে কৌতূহল মেটাতে কথাটা বলা হয়নি। বলা হয়েছে যাতে আয়াতের শুরুর আশাটুকুকে মানুষ গুরুত্ব দিয়ে ধরে, ধরার সময় থাকতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strand After Strand",
+          "bn": "একটার পর একটা কাঠি"
+        },
+        "p": [
+          {
+            "en": "A hadith in Sahih Muslim (144) uses the same word for something woven in this life. It is general and not tied to this verse, and setting it here is our own step. Hudhayfa (RA) relates from the Prophet ﷺ that trials are put before hearts the way a hasir is woven, and that what a heart drinks in leaves a dark mark on it; 26:200 gives the wording. Going back to a fault is often like that. A message answered, a prayer put off, a small untruth: each is one strand, until a person is lying on what he wove.",
+            "bn": "সহীহ মুসলিমের একটি হাদীসে (১৪৪) এই একই শব্দ এসেছে, এ জীবনেই বোনা হয় এমন এক জিনিসের জন্য। হাদীসটি সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। এখানে তাকে পাশে রাখা আমাদের নিজেদের কাজ। হুযাইফা (রাঃ) নবী ﷺ থেকে বর্ণনা করেন, হাসীর যেভাবে বোনা হয়, ফিতনা সেভাবেই অন্তরের সামনে আসে, আর অন্তর যা শুষে নেয় তা কালো দাগ রেখে যায়। কথাগুলো আছে ২৬:২০০ আয়াতের আলোচনায়। পুরোনো দোষে ফেরাও অনেক সময় এমন। একটা মেসেজের জবাব, একটু পিছিয়ে দেওয়া নামাজ, ছোট একটা মিথ্যা: প্রতিটি একেকটা কাঠি। শেষে মানুষ নিজের বোনা চাটাইয়েই শুয়ে থাকে।"
+          },
+          {
+            "en": "The other return stays open too. The reflection on 3:135 takes up the person who repents, means it, and falls again, and the answer there is to repent again. So a second fall is no reason to stop coming back. Someone who feels the old pull can hold on to the middle of this verse: if you return, We return. Someone who has already gone back can hold on to its beginning: perhaps your Lord will have mercy on you.",
+            "bn": "অন্য ফেরাটাও খোলা আছে। ৩:১৩৫ আয়াতের আলোচনায় সেই মানুষটার কথা আছে, যে মন থেকে তওবা করে, তারপর আবার পড়ে যায়। সেখানে জবাব হলো, আবার তওবা করা। দ্বিতীয়বার পড়ে যাওয়া তাই ফিরে আসা বন্ধ করার কারণ নয়। পুরোনো টান যে আবার টের পাচ্ছে, সে আয়াতের মাঝের কথাটা ধরুক: তোমরা ফিরলে আমিও ফিরব। যে ইতিমধ্যে ফিরে গেছে, সে ধরুক শুরুর কথাটা: হয়তো তোমাদের রব তোমাদের উপর রহম করবেন।"
+          },
+          {
+            "en": "So the questions are close to home. Which habit did I lay down last year and am now lifting again under a kinder name? What opened the way back to it, and could I close that door today? And when someone who hurt me and apologised slips again, do I remember which came first in this verse? Before I sleep I can say one honest sentence to my Lord: I have gone back to it again, so bring me back to You.",
+            "bn": "প্রশ্নগুলো তাই ঘরের ভেতরের। গত বছর কোন অভ্যাসটা নামিয়ে রেখেছিলাম, আর এখন নরম কোনো নাম দিয়ে আবার তুলে নিচ্ছি? সেদিকে ফেরার পথটা খুলল কী দিয়ে? সে দরজাটা কি আজই বন্ধ করা যায়? আর যে আমাকে কষ্ট দিয়ে মাফ চেয়েছিল, সে আবার ভুল করলে আমার কি মনে থাকে এ আয়াতে কোন কথাটা আগে এসেছে? ঘুমানোর আগে রবকে একটা সত্যি কথা বলা যায়: আমি আবার ওখানে ফিরে গেছি, আপনি আমাকে আপনার কাছে ফিরিয়ে নিন।"
+          }
+        ]
+      }
+    ]
+  },
   "17:9": {
     "sections": [
       {
