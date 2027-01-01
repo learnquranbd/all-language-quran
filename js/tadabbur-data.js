@@ -78501,6 +78501,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "An empty house is still someone else's, and a \"not now\" is not an insult; go back with a light heart, for that is purer for you, and Allah knows.",
     "lessonBn": "খালি ঘরও অন্যেরই ঘর, আর \"এখন নয়\" কথাটা অপমান নয়। হালকা মনে ফিরে যান, এটাই আপনার জন্য বেশি পবিত্র, আর আল্লাহ তা জানেন।"
+  },
+  "21:58": {
+    "reflectionEn": "He broke every idol but one. The fragments were only half of the plan. The other half was the figure left standing, and the last words of the verse: so that they might return. The deed belonged to a prophet, among his own people, and it gives nobody today permission to damage or insult what others hold sacred. What reaches me is the hope inside it. While he was bringing down their false gods, he was thinking of the people coming home, and leaving them something to think about. When I show someone a mistake, do I leave them a way back, or only the wreckage? And when something I leaned on breaks in front of me, do I hurry to mend it, or ask what it could ever do?",
+    "reflectionBn": "একটা ছাড়া সব মূর্তি তিনি ভেঙে দিলেন। তবে টুকরোগুলো ছিল পরিকল্পনার অর্ধেক। বাকি অর্ধেক হলো দাঁড়িয়ে থাকা ওই একটা মূর্তি, আর আয়াতের শেষ কথাটুকু: যাতে তারা ফিরে আসে। কাজটা ছিল একজন নবীর, তাঁর নিজের কওমের মাঝে। অন্যেরা যা পবিত্র মনে করে, তা ভাঙার বা অপমান করার অনুমতি আজ কেউ এখান থেকে পায় না। আমার কাছে পৌঁছায় এর ভেতরের আশাটা। মিথ্যা উপাস্যগুলো ভাঙার সময়ও তিনি ভাবছিলেন সেই মানুষগুলোর কথা, যারা একটু পরে ঘরে ফিরবে। তাদের ভাবার মতো কিছু একটা তিনি রেখে গেলেন। কারও ভুল ধরিয়ে দেওয়ার সময় আমি কি তার ফেরার পথ খোলা রাখি, নাকি শুধু ভাঙা টুকরো ফেলে আসি? আর আমার ভরসার কোনো জিনিস চোখের সামনে ভেঙে গেলে আমি কি তাড়াহুড়ো করে জোড়া লাগাই, নাকি একবার জিজ্ঞেস করি, ওটা আদৌ কী করতে পারত?",
+    "pointsEn": [
+      "What have I been treating as great only because the people around me call it great?",
+      "When I last corrected someone, did I leave them room to come back with dignity?",
+      "Which support in my life has already failed to protect itself, and why do I still lean on it?",
+      "Do I ever use a prophet's story to excuse harshness that is only my own?",
+      "If I want someone to return to Allah, what could I leave in front of them that would make them think?"
+    ],
+    "pointsBn": [
+      "চারপাশের মানুষ বড় বলে, শুধু এ কারণেই আমি কোন জিনিসটাকে বড় ভেবে আসছি?",
+      "শেষবার যখন কারও ভুল ধরিয়ে দিয়েছি, সম্মান নিয়ে ফিরে আসার জায়গাটুকু কি তার জন্য রেখেছিলাম?",
+      "আমার জীবনের কোন ভরসাটা নিজেকেই বাঁচাতে পারেনি, তবু আমি কেন এখনো সেটায় হেলান দিয়ে আছি?",
+      "নিজের রূঢ়তাকে ঢাকতে আমি কি কখনো কোনো নবীর কাহিনি টেনে আনি?",
+      "কাউকে যদি আল্লাহর দিকে ফিরতে দেখতে চাই, তার সামনে কী রেখে আসতে পারি, যা তাকে ভাবাবে?"
+    ],
+    "lessonEn": "What cannot protect itself cannot protect you. Let every support that breaks turn you back to Allah, and when you show others the truth, leave them a way to return.",
+    "lessonBn": "যে নিজেকে বাঁচাতে পারে না, সে আপনাকেও বাঁচাতে পারবে না। ভেঙে পড়া প্রতিটি ভরসা আপনাকে আল্লাহর দিকে ফেরাক, আর কাউকে সত্য দেখানোর সময় তার ফেরার পথটা খোলা রাখুন।"
   }
 };
 

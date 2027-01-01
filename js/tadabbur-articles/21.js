@@ -5155,6 +5155,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:58": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Oath Becomes a Deed",
+          "bn": "কসম এবার কাজে"
+        },
+        "p": [
+          {
+            "en": "One verse ago Ibrahim (AS) swore by Allah that he would plan against his people's idols once their backs were turned (21:57). Here it is done, in eight Arabic words: fa-ja'alahum judhadhan illa kabiran lahum la'allahum ilayhi yarji'un. So he made them into fragments, except a large one of theirs, that they might return to it, or to him. Al-Qurtubi joins the two verses in one line: this is the plan that he swore he would carry out against them.",
+            "bn": "এক আয়াত আগে ইবরাহীম (আঃ) আল্লাহর কসম খেয়েছিলেন, কওম পিঠ ফেরালেই তিনি তাদের মূর্তিগুলোর বিরুদ্ধে একটা কৌশল নেবেন (২১:৫৭)। এখানে সে কাজ সারা, আরবি আটটি শব্দে: ফাজাআলাহুম জুযাযান ইল্লা কাবীরান লাহুম লাআল্লাহুম ইলাইহি ইয়ারজিঊন। তিনি সেগুলোকে টুকরো টুকরো করে দিলেন, শুধু তাদের বড় একটা ছাড়া, যাতে তারা ওটার দিকে, কিংবা তাঁর দিকে, ফেরে। কুরতুবী এক কথায় দুই আয়াত জুড়ে দেন: এটাই সেই কৌশল, যা তিনি করবেন বলে কসম খেয়েছিলেন।"
+          },
+          {
+            "en": "The Qur'an spends no words on the hall or the blows. Ibn Kathir sends the reader to 37:93, where he turns upon them, striking with the right hand; what he first said to the idols is told in the reflections on 37:91 and 37:92. As-Sa'di fills in a little of the scene. When the people had gone, Ibrahim (AS) went to the idols unseen. They were gathered in a single house, and he broke them all, except the one the verse holds back.",
+            "bn": "ঘরটা কেমন ছিল, আঘাত কীভাবে পড়ল, কুরআন তা নিয়ে একটি শব্দও খরচ করে না। ইবন কাসীর পাঠককে পাঠান ৩৭:৯৩ আয়াতে, যেখানে তিনি সেগুলোর দিকে ঘুরে ডান হাতে আঘাত করেন। তার আগে মূর্তিগুলোকে তিনি কী বলেছিলেন, তা আছে ৩৭:৯১ ও ৩৭:৯২ আয়াতের আলোচনায়। সা'দী দৃশ্যটা একটু ভরে দেন। লোকেরা চলে গেলে ইবরাহীম (আঃ) চুপিসারে মূর্তিগুলোর কাছে গেলেন। সব এক ঘরেই জড়ো করা ছিল। তিনি সবগুলো ভাঙলেন, শুধু আয়াত যেটাকে বাদ রাখে সেটা ছাড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Judhadh, What Breaking Leaves",
+          "bn": "জুযায: ভাঙার পর যা থাকে"
+        },
+        "p": [
+          {
+            "en": "Judhadh is a word for what is left afterwards. Ibn 'Abbas (RA), through at-Tabari's chain, glosses it as hutam, broken debris, and Ibn Kathir uses the same word. Qatada says pieces. Mujahid says ka-s-sarim, like the sarim, the word that describes a ruined garden in 68:20. Al-Qurtubi has futat, crumbs, and explains the verb behind it as breaking and cutting. He adds from al-Kisa'i that gold-bearing stones are also called judhadh, because they get broken up. None of these words describes something that could be mended.",
+            "bn": "ভাঙার পর যা পড়ে থাকে, তার নাম জুযায। তাবারীর সনদে ইবন আব্বাস (রাঃ) এর অর্থ করেন হুতাম, ভাঙা চুরমার জিনিস। ইবন কাসীরও একই শব্দ আনেন। কাতাদা বলেন, টুকরো। মুজাহিদ বলেন কাস-সারীম, সারীমের মতো; ৬৮:২০ আয়াতে এক উজাড় বাগানের বর্ণনায় শব্দটি এসেছে। কুরতুবীর শব্দ ফুতাত, গুঁড়ো, আর মূল ক্রিয়ার অর্থ তিনি করেন ভাঙা ও কাটা। কিসাঈ থেকে তিনি আরও জানান, সোনা মেশানো পাথরকেও জুযায বলে, কারণ সেগুলো ভাঙা হয়। জোড়া লাগানো যায়, এমন কিছুর কথা এ শব্দগুলোর একটিও বলে না।"
+          },
+          {
+            "en": "The first letter is recited in two ways. Most read judhadhan, with u; al-Kisa'i, al-A'mash and others read jidhadhan, with i. Al-Baghawi and al-Qurtubi explain the second as the plural of jadhidh, a thing crushed, as khafif gives khifaf. At-Tabari prefers the u, because the reciters of the great cities agreed on it, and takes it as a word like rufat, remains, with no singular. Al-Qurtubi's entry does give it one, judhadha. The scene stays the same with either vowel.",
+            "bn": "শব্দটির প্রথম হরফ পড়া হয় দুই ভাবে। বেশির ভাগ কারী পড়েন জুযাযান, পেশ দিয়ে। কিসাঈ, আ'মাশ ও আরও কেউ কেউ পড়েন জিযাযান, যের দিয়ে। বাগাভী ও কুরতুবীর ব্যাখ্যায় দ্বিতীয়টি জাযীয শব্দের বহুবচন, মানে চূর্ণ জিনিস; যেমন খাফীফ থেকে খিফাফ। তাবারী পেশওয়ালা পাঠকে এগিয়ে রাখেন, কারণ বড় শহরগুলোর কারীরা এতে একমত। তাঁর মতে শব্দটি রুফাত বা ধ্বংসাবশেষের মতো, এর একবচন নেই। কুরতুবীর আলোচনায় অবশ্য একটা একবচন আছে, জুযাযা। যেভাবেই পড়া হোক, দৃশ্যটা বদলায় না।"
+          },
+          {
+            "en": "The root occurs in only one other verse of the Qur'an. In 11:108 the gift given to the people of the Garden is ghayra majdhudh, never cut off, and the reflection on that verse explains the word. Set side by side, the two verses make a contrast, which is this page's own observation. What people carved and called divine could be judhadh before a feast day was over. What Allah gives to those He makes happy is the thing that is not broken.",
+            "bn": "এই মূলধাতু কুরআনের আর একটিমাত্র আয়াতে এসেছে। ১১:১০৮ আয়াতে জান্নাতবাসীদের পাওয়া দানকে বলা হয়েছে গাইরা মাজযূয, যা কখনো কাটা পড়ে না। শব্দটির ব্যাখ্যা আছে সেই আয়াতের আলোচনায়। দুটি আয়াত পাশাপাশি রাখলে একটা বৈপরীত্য চোখে পড়ে; পর্যবেক্ষণটা এই লেখার নিজের। মানুষ যা খোদাই করে উপাস্য বলেছিল, উৎসবের দিন না ফুরোতেই তা জুযায হয়ে গেল। আর আল্লাহ যাদের সৌভাগ্যবান করেন, তাদের তিনি যা দেন, তা আর ভাঙে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling the Statues Them",
+          "bn": "মূর্তির জন্য 'হুম' কেন"
+        },
+        "p": [
+          {
+            "en": "The verse says he made them fragments, and the pronoun is hum, the one used for people. Al-Qurtubi stops to explain it: the verse says fa-ja'alahum because the people believed that their idols were divine. The grammar speaks for a moment from inside the worshippers' view, and then the next word, fragments, shows what became of it. He makes a similar remark about the questions Ibrahim (AS) put to the idols, and the reflection on 37:92 gives it.",
+            "bn": "আয়াতে আছে, তিনি 'তাদের' টুকরো করে দিলেন। সর্বনামটা হুম, যা মানুষের জন্য ব্যবহৃত হয়। কুরতুবী এখানে থেমে কারণটা বলেন: ফাজাআলাহুম বলা হয়েছে, কারণ কওমের বিশ্বাসে মূর্তিগুলো ছিল উপাস্য। ভাষা মুহূর্তের জন্য কথা বলে পূজারীদের চোখ দিয়ে। পরের শব্দটাই, টুকরো, দেখিয়ে দেয় সে বিশ্বাসের কী দশা হলো। মূর্তিগুলোকে ইবরাহীম (আঃ) যে প্রশ্ন করেছিলেন, তা নিয়েও কুরতুবীর কাছাকাছি একটা মন্তব্য আছে। সেটা পাওয়া যাবে ৩৭:৯২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The same hum comes three times in the first six words, and it does not stay with the statues. In fa-ja'alahum it is the idols. In la'allahum, that they might, it is the people. Between them stands lahum, a large one of theirs, and the glosses lean both ways: at-Tabari writes a great one of the gods, while as-Sa'di writes their big idol, the people's own. By the end of the sentence the stones have dropped out of the grammar. The human beings are the ones it is waiting for.",
+            "bn": "প্রথম ছয়টি শব্দে এই হুম এসেছে তিনবার, আর তা মূর্তিতেই আটকে থাকে না। ফাজাআলাহুম-এ হুম মানে মূর্তিগুলো। লাআল্লাহুম, যাতে তারা, সেখানে হুম মানে মানুষ। মাঝখানে আছে লাহুম, তাদের বড় একটা। এখানে ব্যাখ্যা দুদিকেই ঝোঁকে। তাবারী লেখেন, উপাস্যগুলোর মধ্যে বড়টি। সা'দী লেখেন, তাদের বড় মূর্তি, মানে কওমের। বাক্যের শেষে পৌঁছে পাথরগুলো কথা থেকেই খসে পড়ে। আয়াত তখন অপেক্ষা করছে মানুষগুলোর জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Great Only to Its Owners",
+          "bn": "বড়, তবে শুধু তাদের কাছে"
+        },
+        "p": [
+          {
+            "en": "In what way was the spared idol large? At-Tabari relays from Ibn 'Abbas (RA): a great one of theirs, the greatest of their gods. Al-Qurtubi takes it as size, great in its build. Ibn Kathir calls it the idol that was big in their eyes. Ma'arif al-Qur'an leaves both possible, bigger in body or higher in esteem. None of them lets the word kabir become praise. The greatness is measured by a craftsman's rule or by the worshippers' regard.",
+            "bn": "যে মূর্তিটা রেখে দেওয়া হলো, সেটা কোন হিসেবে বড়? তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন: তাদের বড় একটা, তাদের উপাস্যদের মধ্যে সবচেয়ে বড়। কুরতুবী বোঝেন আকার, গড়নে বড়। ইবন কাসীর বলেন, যে মূর্তি তাদের কাছে বড় ছিল। মাআরিফুল কুরআন দুটোই সম্ভব মনে করে, দেহে বড় অথবা মর্যাদায় উঁচু। কাবীর শব্দটাকে তাঁরা কেউ প্রশংসা হতে দেন না। এই বড়ত্বের মাপ হয় কারিগরের ফিতায়, নয়তো পূজারীর ভক্তিতে।"
+          },
+          {
+            "en": "As-Sa'di finds a remarkable precision in one small word. Consider this wonderful safeguard, he writes: something Allah detests is not given words of greatness except by ascribing them to the people who hold it great. So the verse says kabiran lahum, a large one of theirs. It does not say a large one of their idols. He draws a rule from it: be careful not to magnify what Allah has made low, unless you attach the greatness to those who gave it.",
+            "bn": "সা'দী ছোট্ট একটা শব্দে আশ্চর্য সতর্কতা খুঁজে পান। তিনি লেখেন, এই বিস্ময়কর সাবধানতা লক্ষ করুন: আল্লাহর কাছে যা ঘৃণিত, তার জন্য বড়ত্বের শব্দ ব্যবহার করা হয় না; করলে তা জুড়ে দেওয়া হয় তাদের সঙ্গে, যারা সেটাকে বড় মানে। তাই আয়াতে আছে কাবীরান লাহুম, তাদের বড় একটা। বলা হয়নি, তাদের মূর্তিগুলোর মধ্যে বড় একটা। এখান থেকে তিনি একটা নিয়ম টানেন: আল্লাহ যা তুচ্ছ করেছেন, তাকে বড় করে বলা থেকে সাবধান। বলতে হলে বড়ত্বটা জুড়ে দিন তাদের সঙ্গে, যারা তা দিয়েছে।"
+          },
+          {
+            "en": "He compares the way the Prophet ﷺ wrote to rulers. One such letter is in Sahih al-Bukhari (7), in the long account Ibn 'Abbas (RA) heard from Abu Sufyan (RA). It is addressed ila Hiraqla 'azimi r-Rum, to Heraclius, the great one of the Romans (our translation). As-Sa'di's point is that it does not say simply the great one. The narration is general and is not about this verse; the reflection on 27:31 gives more of its wording.",
+            "bn": "তিনি তুলনা টানেন শাসকদের কাছে নবী ﷺ-এর চিঠি লেখার ধরনের সঙ্গে। এমন একটা চিঠি আছে সহীহ বুখারীতে (৭), আবু সুফিয়ান (রাঃ) থেকে ইবন আব্বাস (রাঃ)-এর শোনা দীর্ঘ বিবরণে। চিঠির সম্বোধন ইলা হিরাকলা আযীমির রূম, রোমানদের বড়জন হিরাক্লিয়াসের প্রতি (আমাদের অনুবাদ)। সা'দীর কথা হলো, সেখানে শুধু 'বড়জন' বলা হয়নি। বর্ণনাটি সাধারণ, এ আয়াত নিয়ে নয়। এর আরও কিছু অংশ আছে ২৭:৩১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Axe, Several Accounts",
+          "bn": "এক কুড়াল, নানা বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "The verse names no tool, but the early reports do. At-Tabari says that Ibrahim (AS), as has been mentioned, hung the axe on the big idol's neck, and as-Suddi says the same. Mujahid, in at-Tabari's chains, has it leaning against the idol's chest; al-Qurtubi reports the neck from him. Ibn Ishaq has it tied to the hand. Al-Baghawi gives the neck first and the hand second. Ibn Kathir relays that an adze was placed in the hand. The version with the shoulder is in the reflection on 21:59.",
+            "bn": "আয়াতে কোনো হাতিয়ারের নাম নেই, তবে প্রথম যুগের বর্ণনায় আছে। তাবারী বলেন, যেমনটা উল্লেখ করা হয়েছে, ইবরাহীম (আঃ) কুড়ালটা বড় মূর্তির গলায় ঝুলিয়ে দেন। সুদ্দীও তা-ই বলেন। তাবারীর সনদে মুজাহিদের কথা হলো, কুড়াল হেলান দেওয়া ছিল মূর্তির বুকে; কুরতুবী তাঁর নামে আনেন গলার কথা। ইবন ইসহাকের বর্ণনায় সেটা হাতে বাঁধা। বাগাভী আগে বলেন গলা, তারপর হাত। ইবন কাসীর বর্ণনা করেন, হাতে রাখা হয়েছিল একটা বাইস। কাঁধের কথাটা আছে ২১:৫৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Baghawi also passes on an inventory: seventy-two idols, of gold, silver, iron, lead, brass, wood and stone, with the big one made of gold, crowned with jewels, two glowing rubies for its eyes. He names no source for it here. All of this is what early commentators handed down. None of it is raised to the Prophet ﷺ in the commentaries read here, and they do not settle which version is right. If the picture is even partly true, it was the costliest figure in the house that had nothing to say.",
+            "bn": "বাগাভী একটা তালিকাও শোনান: বাহাত্তরটি মূর্তি, সোনা, রুপা, লোহা, সিসা, পিতল, কাঠ আর পাথরের। বড়টা ছিল সোনার, রত্নের মুকুট পরানো, চোখে দুটি জ্বলজ্বলে ইয়াকুত। এর কোনো সূত্র তিনি এখানে দেননি। এসবই প্রথম যুগের মুফাসসিরদের কাছ থেকে আসা কথা। এখানে পড়া তাফসীরগুলোতে এর কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায় না, আর কোন বর্ণনা ঠিক, সে মীমাংসাও তাঁরা করেন না। ছবিটা আংশিক সত্য হলেও দাঁড়ায় এই: ঘরের সবচেয়ে দামি মূর্তিটারই বলার কিছু ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ilayhi: Return to Whom?",
+          "bn": "ইলাইহি: কার দিকে ফেরা"
+        },
+        "p": [
+          {
+            "en": "La'allahum ilayhi yarji'un: that they might return ilayhi, and the pronoun can be it or him. The first reading takes it to Ibrahim (AS) and his faith. At-Tabari says they would turn back from worshipping idols to what he was upon, his religion and the oneness of Allah. Al-Qurtubi puts this first as well: to Ibrahim and his religion, once the proof stands against them. Al-Baghawi opens with the same sense, when they learn how weak and helpless the gods are. Ma'arif lists it among three.",
+            "bn": "লাআল্লাহুম ইলাইহি ইয়ারজিঊন: যাতে তারা ইলাইহি ফেরে। সর্বনামটা মূর্তিকেও বোঝাতে পারে, মানুষকেও। প্রথম ব্যাখ্যায় ফেরাটা ইবরাহীম (আঃ) ও তাঁর দ্বীনের দিকে। তাবারী বলেন, তারা মূর্তিপূজা ছেড়ে ফিরবে সেই পথে, যে পথে তিনি আছেন: তাঁর দ্বীন ও আল্লাহর তাওহীদ। কুরতুবীও এটাকেই আগে রাখেন: ইবরাহীম ও তাঁর দ্বীনের দিকে, যখন তাদের বিরুদ্ধে দলিল দাঁড়িয়ে যাবে। বাগাভীর প্রথম কথাও এটাই, যখন তারা জানবে উপাস্যগুলো কত দুর্বল, কত অক্ষম। মাআরিফ তিনটি ব্যাখ্যার মধ্যে এটিও রাখে।"
+          },
+          {
+            "en": "A second reading keeps the return nearer: come back and ask. Ma'arif explains that he wanted them to question him, so that he could show them their gods could not look after themselves. As-Sa'di says he spared the idol so that they would return to him, listen to his argument and not turn away from it. Al-Muyassar and al-Baghawi's second view say only that they would return ilayhi and ask, and leave the pronoun as open as the verse does.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় ফেরাটা আরও কাছের: ফিরে এসে জিজ্ঞেস করা। মাআরিফ বলে, তিনি চেয়েছিলেন তারা তাঁকে প্রশ্ন করুক, যাতে তিনি দেখাতে পারেন যে তাদের উপাস্যরা নিজেদেরই সামলাতে পারে না। সা'দী বলেন, মূর্তিটা তিনি রেখে দেন যাতে তারা তাঁর কাছে ফেরে, তাঁর যুক্তি শোনে, মুখ ফিরিয়ে না নেয়। মুয়াসসার আর বাগাভীর দ্বিতীয় মত শুধু এটুকু বলে যে তারা ইলাইহি ফিরবে আর জিজ্ঞেস করবে। সর্বনামটা তাঁরা আয়াতের মতোই খোলা রাখেন।"
+          },
+          {
+            "en": "The third reading sends them to the statue. Al-Qurtubi gives it under it was said: perhaps they would turn to the biggest idol over the breaking of the rest. Ma'arif credits this to al-Kalbi. Ibn Kathir relays a related thought, that they might believe the big one had acted out of jealousy; the reflection on 21:63 follows that further. None of the commentaries read here makes the pronoun refer to Allah, though at-Tabari's explanation ends at His oneness. They set the readings out, and this page does not choose between them.",
+            "bn": "তৃতীয় ব্যাখ্যা তাদের পাঠায় মূর্তিটার দিকেই। কুরতুবী 'বলা হয়' বলে এটা আনেন: বাকিগুলো কীভাবে ভাঙল, তা জানতে তারা হয়তো সবচেয়ে বড়টার কাছেই ফিরবে। মাআরিফ এ মত কালবীর নামে দেয়। ইবন কাসীর কাছাকাছি একটা ভাবনা বর্ণনা করেন, তারা হয়তো বিশ্বাস করবে বড়টাই ঈর্ষায় এ কাজ করেছে। সে কথা আরও এগিয়েছে ২১:৬৩ আয়াতের আলোচনায়। এখানে পড়া কোনো তাফসীর সর্বনামটাকে আল্লাহর দিকে ফেরায় না, যদিও তাবারীর ব্যাখ্যা গিয়ে থামে তাঁর তাওহীদেই। তাঁরা মতগুলো সামনে রাখেন, এ লেখাও কোনোটা বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rubble Meant as an Argument",
+          "bn": "ভাঙা টুকরোই যখন যুক্তি"
+        },
+        "p": [
+          {
+            "en": "Whichever way the pronoun falls, la'alla states a purpose. At-Tabari spells it out. Ibrahim (AS) did this so that they would take heed and understand: if the idols could not keep off what he did to them, they were further still from keeping harm away from anyone else. Qatada says it in fewer words: he planned this against them so that they might remember, or might see. As-Sa'di notices the same verb a few lines on, when they returned to themselves, and the reflection on 21:64 takes up that moment.",
+            "bn": "সর্বনাম যেদিকেই যাক, লাআল্লা শব্দটা একটা উদ্দেশ্য জানায়। তাবারী তা খুলে বলেন। ইবরাহীম (আঃ) এটা করেছিলেন যাতে তারা শিক্ষা নেয় আর বোঝে: নিজেদের ওপর আসা আঘাতই যদি মূর্তিগুলো ঠেকাতে না পারে, তবে অন্যের বিপদ ঠেকানো তাদের পক্ষে আরও দূরের কথা। কাতাদা বলেন আরও অল্প কথায়: তিনি এ কৌশল করেছিলেন যাতে তারা স্মরণ করে, অথবা দেখতে পায়। সা'দী লক্ষ করেন, কয়েক আয়াত পরে একই ক্রিয়া আবার আসে, যখন তারা নিজেদের দিকে ফিরল। সে মুহূর্তের কথা আছে ২১:৬৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The Qur'an uses nearly the same ending once more in his story. In 43:28 a word of pure worship is made to last among his descendants, la'allahum yarji'un, that they might return. The commentators differ over who made it last, Ibrahim or Allah, and the reflection on 43:26 gives both answers. Placing the two together is this page's own step. Here ja'ala, he made, is followed by fragments; there it is followed by a word that remains. Both verses end in the same hope for people.",
+            "bn": "তাঁর কাহিনিতে কুরআন প্রায় একই সমাপ্তি আরেকবার এনেছে। ৪৩:২৮ আয়াতে খাঁটি ইবাদতের একটি কথাকে তাঁর বংশধরদের মধ্যে স্থায়ী করা হয়, লাআল্লাহুম ইয়ারজিঊন, যাতে তারা ফেরে। কে তা স্থায়ী করলেন, ইবরাহীম না আল্লাহ, তা নিয়ে মুফাসসিরদের মত আলাদা; দুটি মতই আছে ৪৩:২৬ আয়াতের আলোচনায়। দুটিকে পাশাপাশি রাখা এ লেখার নিজের কাজ। এখানে জাআলা, তিনি বানালেন, তার পরে আসে ভাঙা টুকরো। সেখানে তার পরে আসে টিকে থাকা একটি কথা। দুই আয়াতই শেষ হয় মানুষের জন্য একই আশায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Hammer in Our Hands",
+          "bn": "আমাদের হাতে হাতুড়ি নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what one prophet, Ibrahim (AS), did among his own people, in a story the Qur'an tells about the past. It licenses nothing against any living person or community. No one may take from it a permission to break, deface or insult what others hold sacred, whether an image, a building or a book. The Qur'an tells believers not even to revile what others call upon besides Allah (6:108), and the reflection on that verse explains why.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায়, একজন নবী, ইবরাহীম (আঃ), নিজের কওমের মাঝে কী করেছিলেন। এটা অতীতের কাহিনি, কুরআন তা শোনাচ্ছে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। অন্যেরা যা পবিত্র মনে করে, হোক তা মূর্তি, উপাসনালয় বা গ্রন্থ, তা ভাঙা, বিকৃত করা বা অপমান করার ছাড়পত্র এখান থেকে কেউ নিতে পারে না। আল্লাহকে ছেড়ে অন্যেরা যাদের ডাকে, তাদের গালি দিতেও কুরআন মুমিনদের নিষেধ করে (৬:১০৮)। কারণটা আছে সেই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "None of the commentaries read here explains this verse by a hadith of the Prophet ﷺ, and none gives an occasion for its revelation. The letter above is as-Sa'di's comparison for a point of wording. The well-known narration about three statements of Ibrahim (AS) belongs to his answer in 21:63, and it is told and explained there.",
+            "bn": "এখানে পড়া কোনো তাফসীর নবী ﷺ-এর হাদীস দিয়ে এ আয়াতের ব্যাখ্যা করেনি, কোনোটিতে শানে নুযূলও নেই। উপরের চিঠিটা শব্দচয়নের একটা কথা বোঝাতে সা'দীর আনা তুলনা। ইবরাহীম (আঃ)-এর তিনটি কথা নিয়ে যে পরিচিত বর্ণনা, তার জায়গা ২১:৬৩ আয়াতে তাঁর জবাবের সঙ্গে, সেখানেই তা বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room Left for Coming Back",
+          "bn": "ফিরে আসার জায়গাটুকু"
+        },
+        "p": [
+          {
+            "en": "A person who only wanted to win would have left nothing standing. Ibrahim (AS) left one figure, and with it a question his people would have to face together. That is worth borrowing, though the deed is not. When a child, a friend or a colleague has leaned on something false, I can be right in a way that shuts the door. Or I can show what is true and leave something in front of them to think over, then wait while they find the way themselves.",
+            "bn": "শুধু জিততে চাইলে কেউ কিছুই দাঁড় করিয়ে রাখত না। ইবরাহীম (আঃ) একটা মূর্তি রেখে দিলেন, আর তার সঙ্গে এমন এক প্রশ্ন, যার মুখোমুখি কওমকে একসঙ্গে হতে হবে। কাজটা আমাদের নকল করার নয়, কিন্তু এই মনটা ধার নেওয়ার মতো। সন্তান, বন্ধু বা সহকর্মী যখন ভুল কিছুর ওপর ভর করে আছে, তখন আমি এমনভাবে ঠিক কথা বলতে পারি যে দরজাটাই বন্ধ হয়ে যায়। আবার সত্যটা দেখিয়ে তার সামনে ভাবার মতো কিছু রেখেও আসতে পারি, তারপর অপেক্ষা করতে পারি, সে নিজেই পথটা খুঁজে নিক।"
+          },
+          {
+            "en": "The verse also asks about the big one I have spared. Small attachments are easy to give up, and giving them up can feel like enough. The largest usually stays in its place, with a good reason beside it: a position, an income, someone's approval. Kabiran lahum, large to them. I can ask who told me it was large, and whether it has ever once protected itself. Then the last word of the verse is there to use, yarji'un, they return, and the door it speaks of is still open.",
+            "bn": "যে বড়টাকে আমি রেখে দিয়েছি, আয়াত তার কথাও জিজ্ঞেস করে। ছোট ছোট আসক্তি ছাড়া সহজ, আর ছেড়ে মনে হয় যথেষ্ট হয়েছে। সবচেয়ে বড়টা সাধারণত নিজের জায়গায় থেকেই যায়, পাশে একটা ভালো অজুহাত নিয়ে: কোনো পদ, কোনো আয়, কারও বাহবা। কাবীরান লাহুম, তাদের কাছে বড়। নিজেকে জিজ্ঞেস করতে পারি, এটা যে বড়, সে কথা আমাকে কে বলল? এটা কি একবারও নিজেকে বাঁচাতে পেরেছে? তারপর হাতে থাকে আয়াতের শেষ শব্দটা, ইয়ারজিঊন, তারা ফেরে। সে ফেরার দরজা এখনো খোলা।"
+          }
+        ]
+      }
+    ]
+  },
   "21:59": {
     "sections": [
       {
