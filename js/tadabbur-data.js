@@ -76001,6 +76001,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Put down the talk that would set people against each other, and never help anyone in a wrong; each of us answers for what we carry, and the verse accuses no one living.",
     "lessonBn": "যে কথা মানুষে মানুষে আগুন লাগায়, তা আর বইবেন না, আর অন্যায়ে কারও সহায় হবেন না। যে যা বহন করে, জবাব তাকেই দিতে হবে। আয়াতটি আজকের কাউকে অভিযুক্ত করে না।"
+  },
+  "3:143": {
+    "reflectionEn": "They had missed the day at Badr, and they longed for another like it. The longing was real, and the verse reminds them of it. Then such a day came, to the edge of their own city, and they were told: now you have seen it, while you were looking on. A wish weighs little while its day is far away. Only when the day arrives do we learn what we were asking for. This is no call to want death or to look for a fight. It is a question about every brave sentence I have spoken over a future I had not yet met. When that future stands in front of me, will I still be the person who spoke?",
+    "reflectionBn": "বদরের দিনটা তাঁরা পাননি, তাই অমন আরেকটা দিনের জন্য মন পুড়ত। সে চাওয়ায় ভান ছিল না, আয়াত তাঁদের সেটাই মনে করিয়ে দেয়। তারপর তেমন দিন এল, একেবারে নিজেদের শহরের কিনারায়। তখন তাঁদের বলা হলো: এবার তো তোমরা তা দেখলে, চোখের সামনেই। দিনটা যতক্ষণ দূরে, চাওয়াটা ততক্ষণ হালকা। দিন এসে গেলে তবেই বোঝা যায়, আসলে কী চেয়েছিলাম। মৃত্যু চাইতে বা লড়াই খুঁজতে এ আয়াত কাউকে ডাকে না। প্রশ্নটা আমার সেই সব সাহসী কথা নিয়ে, যা বলেছি এমন এক আগামীকে নিয়ে যার দেখা তখনো পাইনি। সেই আগামী যেদিন সামনে এসে দাঁড়াবে, কথাটা যে বলেছিল, আমি কি সেই মানুষটাই থাকব?",
+    "pointsEn": [
+      "What good have I often said I would do if only the chance came, and has that chance already come?",
+      "When a hard day I had spoken bravely about finally arrived, what did I find in myself?",
+      "Do I make promises about my future self more easily than I ask Allah for the patience to keep them?",
+      "Is there someone whose weak moment I still bring up, though I have never stood where they stood?",
+      "Which small duty in front of me today is the real form of something big I once wished for?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটার কথা বহুবার বলেছি, সুযোগ পেলেই করব? সেই সুযোগ কি এর মধ্যেই এসে গেছে?",
+      "যে কঠিন দিন নিয়ে একসময় বড় গলায় কথা বলেছি, সে দিন যখন সত্যিই এল, নিজের ভেতরে কী পেলাম?",
+      "ভবিষ্যতে কী করব তা নিয়ে কথা দিতে আমি যত তৎপর, সে কথা রাখার সবর আল্লাহর কাছে চাইতেও কি ততটাই?",
+      "কারও দুর্বল মুহূর্তের কথা কি আমি এখনো তুলি, অথচ সে যেখানে দাঁড়িয়েছিল আমি কোনোদিন সেখানে দাঁড়াইনি?",
+      "একদিন বড় যা কিছু চেয়েছিলাম, আজ আমার সামনের কোন ছোট দায়িত্বটা আসলে তারই বাস্তব চেহারা?"
+    ],
+    "lessonEn": "Wish for good, but ask Allah for well-being and for patience along with it, and when the day you spoke about arrives, stand by what you said.",
+    "lessonBn": "ভালো কিছুর আশা রাখুন, তবে সঙ্গে আল্লাহর কাছে নিরাপত্তা আর সবরও চান। আর যে দিনের কথা বলেছিলেন, সে দিন এলে নিজের কথায় অটল থাকুন।"
   }
 };
 

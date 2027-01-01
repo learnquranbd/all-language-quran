@@ -12667,6 +12667,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:143": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Wish Read Back to Them",
+          "bn": "নিজেদের চাওয়াই আবার শোনানো"
+        },
+        "p": [
+          {
+            "en": "Wa-laqad kuntum tamannawna al-mawta min qabli an talqawhu: and you used to wish for death before you met it. Fa-qad ra'aytumuhu wa-antum tanzurun: now you have seen it, while you were looking on. The verse is twelve words long in Arabic. It comes straight after 3:142, which asked the believers whether they supposed they would enter Paradise untested. This verse is a reminder: it takes something the same people used to long for and sets it beside what they have just lived through at Uhud.",
+            "bn": "ওয়ালাকাদ কুনতুম তামান্নাওনাল মাওতা মিন কাবলি আন তালকাওহু: মৃত্যুর মুখোমুখি হওয়ার আগে তোমরা তো তা চাইতে। ফাকাদ রাআইতুমূহু ওয়া আনতুম তানযুরূন: এবার তোমরা তা দেখলে, তাকিয়ে থাকা অবস্থাতেই। আরবিতে আয়াতটিতে বারোটি শব্দ। ঠিক আগের আয়াত ৩:১৪২ মুমিনদের জিজ্ঞেস করেছিল, পরীক্ষা ছাড়াই জান্নাতে ঢুকে যাবে বলে কি তোমরা ভেবেছ? সেখানে ছিল প্রশ্ন, এখানে স্মরণ করানো। এই মানুষগুলো একসময় যা মনেপ্রাণে চাইতেন, আয়াত তা এনে রাখে উহুদে তাঁদের সদ্য পেরিয়ে আসা দিনটির পাশে।"
+          },
+          {
+            "en": "At-Tabari names those addressed: you, O company of the Companions of Muhammad ﷺ. Ibn Kathir and the Muyassar say O believers, and both date the wish to the time before that day. On what lay behind it, the commentaries read here agree. They part over three smaller things: what the word death stands for, why looking is mentioned when seeing has already been said, and in what voice the sentence is spoken.",
+            "bn": "কাদের বলা হচ্ছে, তাবারী তা খুলে বলেন: হে মুহাম্মাদ ﷺ-এর সাহাবীরা, তোমরা। ইবন কাসীর ও মুয়াসসারের ভাষায়, হে মুমিনেরা। দুজনেই জানান, চাওয়াটা ছিল সেই দিনের আগের। এর পেছনের ঘটনা নিয়ে এখানে পড়া তাফসীরগুলোর মধ্যে মতের অমিল নেই। অমিল ছোট তিনটি জায়গায়। মৃত্যু শব্দটা দিয়ে কী বোঝানো হলো? দেখার কথা বলার পরে আবার তাকানোর কথা কেন? আর কথাটা বলা হচ্ছে কোন সুরে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Day They Had Missed",
+          "bn": "যে দিনটি তাঁরা পাননি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the wish. Some of the Companions who had not been present at Badr used to hope, before Uhud, for a day like it, so that Allah might see good from them and they might earn a reward like that of the people of Badr. His report from Mujahid says the same. As-Suddi adds that they asked for it in prayer, when they saw the merit of those who had been there.",
+            "bn": "চাওয়াটা কোথা থেকে এল, তাবারী তা বুঝিয়ে দেন। সাহাবীদের কেউ কেউ বদরে হাজির থাকতে পারেননি। উহুদের আগে তাঁরা বদরের মতো একটা দিনের আশা করতেন, যাতে আল্লাহ তাঁদের কাছ থেকে ভালো কিছু দেখেন, আর বদরের মানুষদের মতো সওয়াব তাঁরাও পান। মুজাহিদ থেকে তাঁর আনা বর্ণনাও তা-ই বলে। সুদ্দী যোগ করেন, বদরের লোকদের মর্যাদা দেখে তাঁরা দোয়া করেও তা চেয়েছিলেন।"
+          },
+          {
+            "en": "Qatadah and ar-Rabi', in the same collection, describe how the wish was met. These were believers who had not witnessed Badr or shared in the merit Allah gave its people, and they hoped to be granted a fight of their own. Then, both say, the fighting was driven towards them until it stood at the side of Madinah on the day of Uhud. What they had asked for came to the edge of the city they lived in.",
+            "bn": "চাওয়াটা কীভাবে পূরণ হলো, সে ছবি আঁকেন কাতাদা ও রাবী', তাবারীর একই সংকলনে। এই মুমিনেরা বদর দেখেননি, আল্লাহ বদরের মানুষদের যে মর্যাদা দিয়েছেন তার ভাগও পাননি। তাঁদের আশা ছিল, লড়ার একটা সুযোগ তাঁদেরও মিলবে। দুজনেই বলেন, এরপর লড়াইকে হাঁকিয়ে তাঁদের দিকেই আনা হলো, উহুদের দিন তা এসে দাঁড়াল মদীনার পাশে। যা চেয়েছিলেন, তা চলে এল তাঁদের নিজেদের শহরের কিনারায়।"
+          },
+          {
+            "en": "Ibn Ishaq, whom at-Tabari also quotes, points to those who urged the Messenger ﷺ to march out to the enemy because they had missed the earlier day; that council is described at 3:121. From al-Hasan comes another detail. Word had reached him, he says, that some Companions used to declare: if we meet them alongside the Prophet ﷺ, we will surely do this and that. Then they were tried by it. Al-Qurtubi, al-Baghawi and as-Sa'di give the same background. None of at-Tabari's reports names the people who had wished.",
+            "bn": "তাবারী ইবন ইসহাকের কথাও আনেন। তাঁর ইঙ্গিত সেই মানুষদের দিকে, যাঁরা আগের দিনটি না পাওয়ায় শত্রুর দিকে এগিয়ে যেতে রাসূল ﷺ-কে তাগিদ দিয়েছিলেন। সেই পরামর্শের বিবরণ আছে ৩:১২১ আয়াতের আলোচনায়। হাসানের কাছ থেকে আসে আরেকটু খবর। তিনি বলেন, তাঁর কাছে পৌঁছেছে যে কয়েকজন সাহাবী বলতেন: নবী ﷺ-এর সঙ্গে থেকে ওদের মুখোমুখি হলে আমরা অবশ্যই এই করব, সেই করব। তারপর তা দিয়েই তাঁদের পরীক্ষা হলো। কুরতুবী, বাগাভী ও সা'দীও একই পটভূমি দেন। কারা চেয়েছিলেন, তাবারীর কোনো বর্ণনাই তাঁদের নাম বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wishing for Death, or for What?",
+          "bn": "মৃত্যু, নাকি অন্য কিছু?"
+        },
+        "p": [
+          {
+            "en": "Did they want to die? None of the commentators leaves the word standing bare. Al-Qurtubi first glosses death as martyrdom, and Ibn Ishaq says likewise: you used to wish for martyrdom upon the truth you hold. At-Tabari takes it as the causes of death, and says what he means by that: fighting. Al-Baghawi agrees, and al-Qurtubi carries this too as a second view. Ibn Kathir and the Muyassar speak of meeting the enemy, and the Muyassar adds the aim: to win the honour that their brothers had won at Badr.",
+            "bn": "তাঁরা কি তবে মরতে চাইতেন? কোনো তাফসীরকারই শব্দটাকে ব্যাখ্যা ছাড়া ফেলে রাখেননি। কুরতুবীর প্রথম ব্যাখ্যায় মৃত্যু মানে শাহাদাত। ইবন ইসহাকও তা-ই বলেন: যে সত্যের উপর তোমরা আছ, তার উপর থেকে শাহাদাত চাইতে। তাবারীর কাছে এর মানে মৃত্যুর কারণ, আর সে কারণ কী তা-ও তিনি বলে দেন: লড়াই। বাগাভী তাঁর সঙ্গে একমত, কুরতুবীও দ্বিতীয় মত হিসেবে এটি আনেন। ইবন কাসীর ও মুয়াসসার বলেন শত্রুর মুখোমুখি হওয়ার কথা। উদ্দেশ্যটাও মুয়াসসার জুড়ে দেয়: বদরে তাঁদের ভাইয়েরা যে সম্মান পেয়েছিলেন, তা পাওয়া।"
+          },
+          {
+            "en": "These answers stand close together. One names the end that was hoped for, another the road to it, a third the meeting where that road begins. In none of them is the wish a weariness of life. As-Sa'di describes people who hoped Allah would bring them to a field where they could spend their whole effort. That is a different thing from the wish for death demanded as proof of a claim in 2:94, and different again from wishing to die because of some misfortune, which the Prophet ﷺ forbade in a hadith quoted there.",
+            "bn": "উত্তরগুলো পরস্পরের খুব কাছাকাছি। একটিতে আছে আশার শেষ গন্তব্য, একটিতে সেখানে যাওয়ার পথ, আরেকটিতে সেই মুখোমুখি হওয়া, যেখান থেকে পথের শুরু। জীবনের উপর বিরক্তি এর কোনোটিতেই নেই। সা'দী এমন মানুষদের কথা বলেন, যাঁরা আশা করতেন আল্লাহ তাঁদের এমন এক ময়দানে হাজির করবেন, যেখানে সবটুকু চেষ্টা ঢেলে দেওয়া যায়। ২:৯৪ আয়াতে দাবির প্রমাণ হিসেবে যে মৃত্যুকামনা চাওয়া হয়েছে, এটি তা থেকে আলাদা। বিপদে পড়ে মরতে চাওয়া থেকেও আলাদা। নবী ﷺ সেটা নিষেধ করেছেন, হাদীসটি ২:৯৪ আয়াতের আলোচনাতেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Stood Before Their Eyes",
+          "bn": "চোখের সামনে যা ছিল"
+        },
+        "p": [
+          {
+            "en": "Death is not something an eye can rest on. What, then, had they seen? Ibn Kathir answers with the field itself: they witnessed it in the flashing of swords, the edges of spearheads, the locking together of lances and the rows of men drawn up to fight. Ibn Ishaq says it was death by the swords in the hands of men. At-Tabari and al-Baghawi keep to what they had said about the word. What you saw, at-Tabari writes, is what you used to wish for; its causes, says al-Baghawi.",
+            "bn": "মৃত্যু তো চোখে দেখার জিনিস নয়। তাহলে তাঁরা দেখলেন কী? ইবন কাসীর উত্তরে ময়দানটাই সামনে এনে ধরেন। তলোয়ারের ঝলকানি, বর্শার ফলার ধার, বল্লমে বল্লমে জড়িয়ে যাওয়া আর লড়াইয়ের জন্য দাঁড়ানো মানুষের সারি: এসবের মধ্যেই তাঁরা মৃত্যুকে দেখেছেন। ইবন ইসহাক বলেন, তা ছিল মানুষের হাতে ধরা তলোয়ারে মৃত্যু। তাবারী ও বাগাভী মৃত্যু শব্দের যে অর্থ করেছিলেন, এখানেও তাতেই থাকেন। তাবারী লেখেন, তোমরা যা চাইতে তা-ই দেখলে। বাগাভী বলেন, দেখলে তার কারণগুলো।"
+          },
+          {
+            "en": "Ibn Kathir then pauses over the expression. The theologians, he says, call this takhyil: to perceive what cannot be sensed as though it were sensed, the way a sheep pictures the friendship of the ram and the enmity of the wolf. Enmity has no colour or shape. The sheep sees a wolf, and it knows. So it was on that field: they saw blades and ranks, and they knew what was standing in front of them.",
+            "bn": "এরপর ইবন কাসীর কথাটার ধরন নিয়ে একটু থামেন। তিনি বলেন, কালামশাস্ত্রের আলেমরা একে তাখয়ীল বলেন। যা ইন্দ্রিয়ে ধরা পড়ে না, তাকে ধরা পড়া জিনিসের মতো করেই অনুভব করা। যেমন ভেড়া মনে মনে টের পায় মেষের বন্ধুত্ব আর নেকড়ের শত্রুতা। শত্রুতার তো রং নেই, আকারও নেই। ভেড়া দেখে একটা নেকড়ে, আর বুঝে যায়। সেদিনের ময়দানেও তেমনই হয়েছিল। তাঁরা দেখেছেন ধারালো অস্ত্র আর মানুষের সারি, আর বুঝেছেন সামনে কী দাঁড়িয়ে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen, and Then Looking On",
+          "bn": "দেখার পরে আবার তাকানো"
+        },
+        "p": [
+          {
+            "en": "Why add wa-antum tanzurun, while you were looking on, after saying that they had seen it? At-Tabari's own answer is nearness: you saw it where your eyes could reach it, close to you. He also reports that some scholars of Arabic took the words as emphasis, as people say I saw it with my own eye and heard it with my own ear. Al-Qurtubi brings the same answer from al-Akhfash, who compared it with 6:38, where a bird is said to fly with its two wings.",
+            "bn": "দেখার কথা তো বলা হয়েই গেছে। তাহলে আবার ওয়া আনতুম তানযুরূন, তোমরা তাকিয়ে ছিলে, কেন? তাবারীর নিজের উত্তর হলো নৈকট্য: তোমরা তা দেখেছ চোখের নাগালের মধ্যে, একেবারে কাছে। তিনি এ-ও জানান, আরবি ভাষার কোনো কোনো পণ্ডিত একে জোর দেওয়ার কথা বলে ধরেছেন। মানুষ যেমন বলে, আমি নিজের চোখে দেখেছি, নিজের কানে শুনেছি। একই উত্তর কুরতুবী আনেন আখফাশের কাছ থেকে। আখফাশ এর পাশে রাখেন ৬:৩৮ আয়াত, যেখানে পাখির কথা বলা হয়েছে, সে তার দুই ডানায় ওড়ে।"
+          },
+          {
+            "en": "Two further answers sit near that one. You were sighted, with no ailment in your eyes, so it was a true seeing: al-Qurtubi records this and says it comes back to emphasis. Or, in al-Baghawi, seeing can also mean knowing, and the looking is mentioned so that sight is understood. On either of them the clause shuts out a doubt. Nobody present could say afterwards that the day had been a rumour, or something he had only heard about from others.",
+            "bn": "এর কাছাকাছি আরও দুটি উত্তর আছে। একটি কুরতুবী উল্লেখ করেন: তোমাদের চোখ ভালোই ছিল, কোনো রোগ ছিল না, তাই দেখাটা ছিল সত্যিকারের দেখা। তাঁর মতে, এটিও শেষে জোর দেওয়ার অর্থেই ফেরে। অন্যটি বাগাভীর কাছে: দেখা বলতে কখনো জানাও বোঝায়, তাই তাকানোর কথা এসেছে যাতে চোখের দেখাই বোঝা যায়। যে উত্তরই ধরি, একটা সন্দেহের পথ বন্ধ হয়ে যায়। সেদিন যাঁরা ছিলেন, পরে তাঁদের কারও বলার উপায় ছিল না যে দিনটা ছিল গুজব, কিংবা অন্যের মুখে শোনা কথা।"
+          },
+          {
+            "en": "One more reading turns the gaze elsewhere: while you were looking at Muhammad ﷺ. Al-Baghawi and al-Qurtubi both pass it on, and neither says whose view it was. Al-Qurtubi also finds something left unsaid at the end: you have seen it while you were looking on, so why did you fall back? As-Sa'di completes the thought in a similar way: you saw with your own eyes what you had wished for, so how is it that patience was let go?",
+            "bn": "আরেকটি ব্যাখ্যায় দৃষ্টি ঘুরে যায় অন্য দিকে: তোমরা তাকিয়ে ছিলে মুহাম্মাদ ﷺ-এর দিকে। বাগাভী ও কুরতুবী দুজনেই কথাটা পৌঁছে দেন, কিন্তু মতটা কার তা কেউ বলেন না। কুরতুবীর মতে শেষে একটা কথা না বলা থেকে গেছে: তোমরা তাকিয়ে থেকেই তা দেখলে, তবে পিছু হটলে কেন? সা'দীও প্রায় একইভাবে কথাটা পুরো করেন: যা চেয়েছিলে তা তো নিজের চোখেই দেখলে, তাহলে সবর ছুটে গেল কেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reproach, Praise, and a Summons",
+          "bn": "অনুযোগ, প্রশংসা আর ডাক"
+        },
+        "p": [
+          {
+            "en": "In what voice is this said? At-Tabari hears two. On the day of Uhud some fell back, and some held firm until they had fulfilled what they had pledged to Allah. Allah reproached the first, he says, and praised those who were patient and kept their word. Al-Qurtubi calls the verse a reproach to those who fell back, the more so as some among them had pressed the Prophet ﷺ to leave Madinah. As-Sa'di also hears reproof, for a lack of patience over something they had themselves hoped would happen.",
+            "bn": "কথাটা কোন সুরে বলা? তাবারী শোনেন দুটি সুর। উহুদের দিন কেউ কেউ পিছু হটেছিলেন, আবার কেউ কেউ অটল থেকে আল্লাহকে দেওয়া কথা পুরো করেছিলেন। তাবারী বলেন, প্রথম দলের প্রতি আল্লাহ অনুযোগ করেছেন, আর যাঁরা সবর করেছেন ও কথা রেখেছেন তাঁদের প্রশংসা করেছেন। কুরতুবীর কাছে আয়াতটি পিছু হটে যাওয়া মানুষদের প্রতি অনুযোগ। বিশেষ করে এ কারণে যে মদীনা থেকে বেরোতে নবী ﷺ-কে যাঁরা তাগিদ দিয়েছিলেন, তাঁদের কেউ কেউ এঁদের মধ্যে ছিলেন। সা'দীও এতে তিরস্কার শোনেন: যা ঘটুক বলে নিজেরাই আশা করতেন, তাতে সবরের ঘাটতি হলো কেন?"
+          },
+          {
+            "en": "Ibn Kathir and the Muyassar hear something nearer to a summons. In almost the same words, both write that what you wished for and asked for has now come to you, so take it up: fight, and be patient. On this hearing, the thing they had asked for was still in their hands. The two hearings are left side by side here. They meet at patience, the quality 3:142 had just named.",
+            "bn": "ইবন কাসীর ও মুয়াসসার যা শোনেন, তা বরং ডাকের কাছাকাছি। প্রায় একই ভাষায় দুজনেই লেখেন: তোমরা যা চেয়েছিলে, যা খুঁজেছিলে, তা তো এসে গেছে। এবার হাতে নাও, লড়ো আর সবর করো। এভাবে শুনলে, তাঁরা যা চেয়েছিলেন তা তখনো তাঁদের হাতেই ছিল। দুটি সুর এখানে পাশাপাশি রাখা হলো। দুটি এসে মেলে সবরে, ঠিক আগের আয়াত ৩:১৪২ যে গুণের নাম নিয়েছে।"
+          },
+          {
+            "en": "Al-Qurtubi names one man among those who endured: Anas ibn an-Nadr (RA), who fought on at Uhud until he was martyred. His story is told at 3:146 to 3:148 and at 33:23. Nobody who fell back is named in this reflection, and 3:155 says that Allah has pardoned those who turned away that day. The verse describes believers at one battle, long past. It licenses nothing against any living person or community, and it gives no reader leave to speak ill of a Companion whom Allah has pardoned.",
+            "bn": "যাঁরা অটল ছিলেন, তাঁদের একজনের নাম কুরতুবী বলেন: আনাস ইবন আন-নাদর (রাঃ)। উহুদে তিনি লড়তে লড়তেই শহীদ হন। তাঁর ঘটনা আছে ৩:১৪৬ থেকে ৩:১৪৮ আয়াতের আলোচনায়, আর ৩৩:২৩ আয়াতেও। যাঁরা পিছু হটেছিলেন, তাঁদের কারও নাম এ লেখায় নেই। ৩:১৫৫ জানায়, সেদিন যাঁরা ফিরে গিয়েছিলেন, আল্লাহ তাঁদের মাফ করে দিয়েছেন। আয়াতটি বহু আগের এক যুদ্ধে মুমিনদের অবস্থা বলে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে তা কিছুরই অনুমতি দেয় না। আল্লাহ যে সাহাবীকে মাফ করেছেন, তাঁকে মন্দ বলার সুযোগও কোনো পাঠককে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "May One Ask for Martyrdom?",
+          "bn": "শাহাদাত কি চাওয়া যায়?"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a ruling from the verse: wishing for martyrdom is not disliked, because Allah let their wish stand and did not object to it. What He objected to was not acting on it. Al-Qurtubi defines what such a wish may hold. It comes down to wishing for a martyrdom built on firmness and patience, not for the killing itself, since that killing is a sin and a sin may not be willed. So when Muslims ask Allah for martyrdom, he says, they are asking for patience, even if it should lead to being killed.",
+            "bn": "সা'দী এ আয়াত থেকে একটি বিধান বের করেন: শাহাদাতের আশা করা অপছন্দনীয় নয়। কারণ তাঁদের চাওয়াটাকে আল্লাহ বহাল রেখেছেন, তাতে আপত্তি করেননি। আপত্তি ছিল সেই চাওয়া অনুযায়ী কাজ না করায়। এমন চাওয়ার ভেতরে কী থাকতে পারে, কুরতুবী তার সীমা টেনে দেন। এ হলো দৃঢ়তা আর সবরের উপর দাঁড়ানো শাহাদাতের আশা, হত্যাটা ঘটুক সেই আশা নয়। কেননা সেই হত্যা গুনাহ, আর গুনাহ চাওয়া জায়েয নয়। তাই তাঁর কথায়, মুসলিমরা আল্লাহর কাছে শাহাদাত চাইলে আসলে সবরই চান, তার পরিণতি নিহত হওয়া হলেও।"
+          },
+          {
+            "en": "Ibn Kathir sets a limit beside the wish. Under this verse he brings the hadith of the two Sahihs in which the Prophet ﷺ told people not to wish to meet the enemy, to ask Allah for well-being, and to be patient if the meeting came. Al-Bukhari's wording (3024) stands in full at 3:142. The two comments do not name the same object: as-Sa'di speaks of martyrdom, the hadith of an encounter with an enemy. None of the commentaries read here weighs one against the other.",
+            "bn": "চাওয়ার পাশে ইবন কাসীর একটা সীমাও রাখেন। এ আয়াতের আলোচনায় তিনি দুই সহীহ গ্রন্থের সেই হাদীসটি আনেন, যেখানে নবী ﷺ মানুষকে বলেছেন শত্রুর মুখোমুখি হওয়ার আশা না করতে, আল্লাহর কাছে নিরাপত্তা চাইতে, আর মুখোমুখি হয়েই গেলে সবর করতে। বুখারীর পুরো ভাষ্য (৩০২৪) আছে ৩:১৪২ আয়াতের আলোচনায়। দুটি কথার বিষয় ঠিক এক নয়। সা'দী বলছেন শাহাদাতের কথা, হাদীস বলছে শত্রুর মুখোমুখি হওয়ার কথা। এখানে পড়া কোনো তাফসীর একটিকে অন্যটির সঙ্গে মেপে দেখেনি।"
+          },
+          {
+            "en": "A prayer of 'Umar (RA) lets us hear how such asking can sound. None of these commentaries attaches it to the verse. Al-Bukhari records in his Sahih (1890), through Zayd ibn Aslam from his father, that 'Umar said: \"O Allah! Grant me martyrdom in Your cause, and let my death be in the city of Your Apostle.\" Two gifts are asked for in one breath, and the second is to die in Madinah. It is a request laid before Allah, who gives what He wills.",
+            "bn": "এমন চাওয়া মুখে কেমন শোনায়, উমর (রাঃ)-এর একটি দোয়ায় তা টের পাওয়া যায়। এ তাফসীরগুলোর কোনোটি দোয়াটিকে আয়াতের সঙ্গে জোড়েনি। বুখারী তাঁর সহীহ গ্রন্থে (১৮৯০) যায়েদ ইবন আসলামের সূত্রে, তাঁর পিতা থেকে বর্ণনা করেন, উমর (রাঃ) বলেছেন: \"হে আল্লাহ! আমাকে আপনার পথে শাহাদাত দান করুন, আর আমার মৃত্যু দিন আপনার রাসূলের শহরে।\" (আমাদের অনুবাদ) এক নিঃশ্বাসে দুটি নিয়ামত চাওয়া হলো, আর দ্বিতীয়টি মদীনায় মৃত্যু। এ আবেদন আল্লাহর দরবারে রাখা, তিনি যা চান তা-ই দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Wished Day Arrives",
+          "bn": "চাওয়া দিনটি যখন আসে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. Nothing in the verse tells anyone to want death, to court it, or to go and find a fight. It recalls a wish that certain people had already made, beside the Prophet ﷺ, and it asks them about patience. No one today can use it to send himself or anyone else towards harm. And if living has grown heavy for you, this verse is not speaking about that pain. Ask Allah for well-being, as the Prophet ﷺ taught, and tell someone near you who can help.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। মৃত্যু চাইতে, মৃত্যুকে ডেকে আনতে কিংবা লড়াই খুঁজে বেড়াতে এ আয়াত কাউকে বলে না। নবী ﷺ-এর পাশে থাকা কিছু মানুষ আগেই যা চেয়েছিলেন, আয়াত তা মনে করিয়ে দিয়ে সবরের কথা জিজ্ঞেস করে। এর দোহাই দিয়ে আজ কেউ নিজেকে বা অন্য কাউকে ক্ষতির দিকে ঠেলে দিতে পারে না। আর বেঁচে থাকাটাই যদি আপনার কাছে ভারী হয়ে ওঠে, জেনে রাখুন, এ আয়াত সেই কষ্ট নিয়ে কথা বলছে না। নবী ﷺ যেমন শিখিয়েছেন, আল্লাহর কাছে নিরাপত্তা চান। কাছের এমন কাউকে বলুন, যিনি সাহায্য করতে পারেন।"
+          },
+          {
+            "en": "For most of us the verse lands on ordinary wishes. If I had money I would give. If my parents needed me I would serve them. If someone wronged me I would forgive. Each of these is light while its day is far away. Then the day comes, near enough to touch, and it does not look like the wish at all. It looks like a bill, a broken night, a face I would rather not see. Now I have seen it, and I am looking on.",
+            "bn": "আমাদের বেশির ভাগের বেলায় আয়াতটি এসে লাগে রোজকার চাওয়াগুলোয়। টাকা থাকলে দান করতাম। মা-বাবার দরকার হলে সেবা করতাম। কেউ অন্যায় করলে মাফ করে দিতাম। দিনটা যতক্ষণ দূরে, কথাগুলো ততক্ষণ হালকা। তারপর দিন আসে, হাত বাড়ালেই ছোঁয়া যায় এত কাছে। তখন আর তাকে সেই চাওয়ার মতো দেখায় না। দেখায় একটা বিলের মতো, ঘুমহীন একটা রাতের মতো, কিংবা এমন এক মুখের মতো যা দেখতে মন চায় না। এবার তো দেখলাম, তাকিয়েও আছি।"
+          },
+          {
+            "en": "In Muslim's account (1903), told at 33:23, Anas ibn an-Nadr (RA) said only that Allah would see what he would do, and he was afraid to say more than that. It is a good measure for a promise. Hope for the good deed, keep the sentence short, and ask for patience in the same prayer. If the day has already come and I fell short, 3:155 shows that falling short was not the end for the people of Uhud. I can begin again with whatever is in front of me now.",
+            "bn": "মুসলিমের বর্ণনায় (১৯০৩), যা ৩৩:২৩ আয়াতের আলোচনায় আছে, আনাস ইবন আন-নাদর (রাঃ) শুধু এটুকু বলেছিলেন: আমি কী করি, আল্লাহ তা দেখবেন। এর বেশি বলতে তিনি ভয় পেয়েছিলেন। কথা দেওয়ার জন্য মাপটা ভালো। ভালো কাজের আশা রাখি, কথা ছোট রাখি, আর একই দোয়ায় সবরও চেয়ে নিই। সেই দিন যদি এসে চলে গিয়ে থাকে আর আমি না পেরে থাকি, ৩:১৫৫ দেখায়, না পারাটাই উহুদের মানুষদের শেষ কথা ছিল না। এখন আমার সামনে যা আছে, তা দিয়েই আবার শুরু করতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "3:144": {
     "sections": [
       {
