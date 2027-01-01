@@ -7203,6 +7203,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:72": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Waiting Ended",
+          "bn": "অপেক্ষা যেখানে ফুরাল"
+        },
+        "p": [
+          {
+            "en": "In 7:70 the chiefs of 'Ad dared Hud (AS) to bring what he had been promising them, and in 7:71 he told them to wait. The reflection on 7:71 follows that exchange. This verse opens with fa, so, and the waiting is over. It has thirteen Arabic words and two main verbs: anjayna, We saved, and qata'na, We cut off. Allah is the doer of both. Al-Muyassar supplies what the verse leaves unsaid: the punishment came down with the sending of a severe wind. Al-Baghawi places the rescue at that moment, when the punishment descended.",
+            "bn": "৭:৭০ আয়াতে আদ জাতির সর্দাররা হুদ (আঃ)-কে চ্যালেঞ্জ দিয়েছিল, যার ভয় দেখাচ্ছ তা নিয়ে এসো। ৭:৭১ আয়াতে তিনি বললেন, অপেক্ষা করো। সেই কথোপকথন আছে ৭:৭১ আয়াতের আলোচনায়। এ আয়াত শুরু হয় ফা দিয়ে, মানে অতঃপর, আর তাতেই অপেক্ষা শেষ। আরবিতে তেরোটি শব্দ, মূল ক্রিয়া দুটি: আনজাইনা, আমি বাঁচালাম, আর কাতা'না, আমি কেটে দিলাম। দুটি কাজই আল্লাহর। আয়াত যা মুখে বলে না, মুয়াসসার তা জানিয়ে দেয়: প্রচণ্ড বাতাস পাঠানোর মধ্য দিয়ে আযাব নেমে এসেছিল। বাগাভী বলেন, উদ্ধারটা ঘটেছিল ঠিক আযাব নামার সময়।"
+          },
+          {
+            "en": "One small word links the two verses. In 7:71 Hud (AS) had said inni ma'akum, I am with you, among those who wait. Now the people saved are alladhina ma'ahu, those with him. None of the commentaries read here points to this; it is our own observation on the wording. While there was still waiting to be done, he waited alongside the very people whose chiefs had called him a fool (7:66). When the outcome came, the word with belonged to someone else: to those who had taken his side before anyone could see how it would end.",
+            "bn": "ছোট একটা শব্দ দুই আয়াতকে জুড়ে দেয়। ৭:৭১ আয়াতে হুদ (আঃ) বলেছিলেন ইন্নী মাআকুম, আমি তোমাদের সঙ্গে অপেক্ষায় আছি। এখন যারা রক্ষা পেল তাদের পরিচয় আল্লাযীনা মাআহু, যারা তাঁর সঙ্গে। এখানে পড়া কোনো তাফসীর এদিকে আঙুল তোলে না, শব্দ দেখে কথাটা আমাদেরই বলা। যতক্ষণ অপেক্ষা চলছিল, তিনি তাদের পাশেই অপেক্ষা করেছেন, যাদের সর্দাররা তাঁকে নির্বোধ বলেছিল (৭:৬৬)। ফয়সালা যখন এল, সঙ্গে শব্দটা তখন অন্যদের হয়ে গেল। পরিণতি কী হবে তা কেউ দেখার আগেই যারা তাঁর পক্ষ নিয়েছিল, শব্দটা তাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Ship, Only Mercy",
+          "bn": "জাহাজ নেই, আছে রহমত"
+        },
+        "p": [
+          {
+            "en": "Eight verses earlier, the story of Nuh (AS) ends in almost the same words. 7:64 says fa-anjaynahu wa-lladhina ma'ahu, so We saved him and those with him, and then fi l-fulk, in the ship. Our verse repeats the first three words exactly, and where the ship stood it has bi-rahmatin minna, by mercy from Us. Again this is our own comparison, not a commentator's. A reader fresh from the flood may look for what carried Hud (AS) to safety. No vessel is named, only what stood behind the rescue.",
+            "bn": "আটটি আয়াত আগে নূহ (আঃ)-এর কাহিনি প্রায় একই শব্দে শেষ হয়েছে। ৭:৬৪ আয়াতে আছে ফাআনজাইনাহু ওয়াল্লাযীনা মাআহু, অতঃপর আমি তাঁকে ও তাঁর সঙ্গীদের বাঁচালাম, তারপর ফিল ফুলক, জাহাজে। আমাদের আয়াতে প্রথম তিনটি শব্দ হুবহু ফিরে আসে, আর জাহাজের জায়গায় আসে বিরাহমাতিম মিন্না, আমার পক্ষ থেকে রহমতে। এ তুলনাও আমাদের, কোনো তাফসীরকারের নয়। মহাপ্লাবনের কাহিনি যে সদ্য পড়ে এসেছে, সে হয়তো খুঁজবে হুদ (আঃ) কিসে চড়ে বাঁচলেন। কোনো বাহনের নাম নেই। উদ্ধারের পেছনে কী ছিল, আয়াত বলে সেটাই।"
+          },
+          {
+            "en": "What kind of mercy was it? As-Sa'di traces it back to before the punishment. It was Allah, he says, who guided them to faith, and He made their faith a means by which they would reach His mercy, and so He saved them by His mercy. In that sentence mercy stands at both ends. Their believing was real and it counted, yet it was itself something given. Al-Muyassar describes the size of it: a great mercy from Him. Neither treats the rescue as wages handed over for work done.",
+            "bn": "এ রহমত কেমন ছিল? সা'দী একে আযাবের আগের সময় পর্যন্ত টেনে নিয়ে যান। তিনি বলেন, আল্লাহই তাদের ঈমানের পথ দেখিয়েছেন, আর সেই ঈমানকে বানিয়েছেন তাঁর রহমত পাওয়ার উপায়, তারপর নিজের রহমতে তাদের বাঁচিয়েছেন। তাঁর বাক্যের শুরুতেও রহমত, শেষেও রহমত। তাদের ঈমান আনা সত্যিকারের কাজ ছিল, তার মূল্যও ছিল, তবু সেটাও ছিল পাওয়া জিনিস। মুয়াসসার বলে রহমতটা কত বড়: তাঁর পক্ষ থেকে এক মহান রহমত। দুজনের কেউই উদ্ধারকে কাজের মজুরি হিসেবে দেখেন না।"
+          },
+          {
+            "en": "The phrase returns when Surah Hud tells this rescue, in 11:58. There al-Baghawi glosses mercy as ni'mah, a blessing, and Ibn Kathir writes that Allah saved them by His mercy and His lutf, His gentle kindness. What at-Tabari and al-Qurtubi say on that verse, with the hadith al-Qurtubi attaches to the phrase, is told in the reflection on 11:94. In our verse mercy is joined to the saving. When the sentence turns to the cutting off, it gives a different ground: they denied Our signs.",
+            "bn": "সূরা হুদে এ উদ্ধারের কথা যখন আবার আসে, ১১:৫৮ আয়াতে, বাক্যাংশটিও ফিরে আসে। সেখানে বাগাভী রহমতের অর্থ করেন নিয়ামত। ইবন কাসীর লেখেন, আল্লাহ তাদের বাঁচিয়েছেন তাঁর রহমতে আর তাঁর লুতফে, মানে কোমল মেহেরবানিতে। ওই আয়াতে তাবারী ও কুরতুবী কী বলেন, আর কুরতুবী বাক্যাংশটির সঙ্গে কোন হাদিস জোড়েন, তা আছে ১১:৯৪ আয়াতের আলোচনায়। আমাদের আয়াতে রহমত জুড়ে আছে বাঁচানোর সঙ্গে। কেটে দেওয়ার কথায় এসে কারণটা বদলে যায়: তারা আমার নিদর্শন অস্বীকার করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Few, or the Thousands",
+          "bn": "অল্প কজন, নাকি কয়েক হাজার"
+        },
+        "p": [
+          {
+            "en": "Who were those with him? The verse gives no names and no number. At-Tabari describes them by what they held: his followers in believing in him, in affirming him, and in affirming what he called to, the oneness of Allah and the leaving of false gods and idols. So with him does not only mean near him. Ibn Kathir passes on an account from Muhammad ibn Ishaq that adds their situation. Some of 'Ad followed Hud (AS), it says, and they were few, and they kept their faith hidden.",
+            "bn": "তাঁর সঙ্গে কারা ছিল? আয়াত কোনো নাম বলে না, সংখ্যাও বলে না। তাবারী তাদের চেনান বিশ্বাস দিয়ে: তারা তাঁর অনুসারী, তাঁর উপর ঈমান এনেছে, তাঁকে সত্য বলে মেনেছে, আর মেনেছে তাঁর ডাককেও, অর্থাৎ আল্লাহর একত্ব আর মিথ্যা উপাস্য ও মূর্তি ছেড়ে দেওয়া। তাই সঙ্গে থাকা মানে শুধু কাছাকাছি থাকা নয়। ইবন কাসীর মুহাম্মাদ ইবন ইসহাকের একটা বিবরণ আনেন, যাতে তাদের অবস্থাও জানা যায়। আদ জাতির কিছু লোক হুদ (আঃ)-এর অনুসরণ করেছিল, তারা ছিল অল্প, আর নিজেদের ঈমান তারা গোপন রাখত।"
+          },
+          {
+            "en": "On 11:58 other commentators give figures. Al-Baghawi says they were 4,000. Al-Qurtubi gives 4,000 and then, under it is said, 3,000. Neither says where his number comes from. Set beside Ibn Ishaq's few, the figures leave a question open. A few thousand may be few in a great nation, but no commentator read here says so, and we do not settle it for them.",
+            "bn": "১১:৫৮ আয়াতে অন্য তাফসীরকারেরা সংখ্যা দেন। বাগাভী বলেন, তারা ছিল ৪,০০০ জন। কুরতুবীও ৪,০০০ বলেন, তারপর 'বলা হয়' কথাটি দিয়ে যোগ করেন ৩,০০০। সংখ্যাটা কোথা থেকে এল, দুজনের কেউ তা জানান না। ইবন ইসহাকের 'অল্প' কথাটির পাশে রাখলে প্রশ্ন একটা থেকেই যায়। বিশাল এক জাতির মধ্যে কয়েক হাজারও অল্প হতে পারে, কিন্তু এখানে পড়া কোনো তাফসীরকার তা বলেননি, তাঁদের হয়ে আমরাও মীমাংসা করছি না।"
+          },
+          {
+            "en": "On Ibn Ishaq's account, then, the believers came out of 'Ad itself, as Hud (AS) did, whom 7:65 calls their brother. The line between the two groups did not follow blood. The verse keeps to this in its choice of words, though the remark is ours. It does not say that Allah cut off 'Ad. It says He cut off those who denied Our signs. What parted the saved from the lost was the answer each gave to the same man.",
+            "bn": "ইবন ইসহাকের বিবরণ অনুযায়ী তাহলে মুমিনরাও উঠে এসেছিল আদ জাতির ভেতর থেকেই, যেমন হুদ (আঃ), যাঁকে ৭:৬৫ আয়াত তাদের ভাই বলে। দুই দলের মাঝখানের রেখাটা রক্তের রেখা ছিল না। আয়াতের শব্দ বাছাইও তাই বলে, যদিও মন্তব্যটা আমাদের। আয়াত বলেনি যে আল্লাহ আদকে কেটে দিয়েছেন। বলেছে, যারা আমার নিদর্শন অস্বীকার করেছিল তাদের। যারা বাঁচল আর যারা শেষ হলো, তাদের আলাদা করেছে একই মানুষের ডাকে কে কী জবাব দিল, সেটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Down to the Last Denier",
+          "bn": "শেষ অস্বীকারকারী পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Wa-qata'na dabira: and We cut off the dabir. Al-Qurtubi explains the word as the last, and the phrase as meaning that no remnant of them was left. At-Tabari writes that Allah destroyed those of Hud's people who denied, all of them to the last, and did not leave one. He supports it with Ibn Zayd's single word, We uprooted them, and al-Baghawi and as-Sa'di use the same verb. Both at-Tabari and al-Qurtubi say they have explained the phrase before; the reflection on 6:45 follows what they said there.",
+            "bn": "ওয়া কাতা'না দাবিরা: আর আমি দাবির কেটে দিলাম। কুরতুবী শব্দটির অর্থ করেন শেষ, আর পুরো কথাটির অর্থ, তাদের কোনো অবশিষ্ট রইল না। তাবারী লেখেন, হুদের জাতির যারা অস্বীকার করেছিল আল্লাহ তাদের সবাইকে শেষজন পর্যন্ত ধ্বংস করেছেন, একজনকেও রাখেননি। সমর্থনে তিনি আনেন ইবন যায়দের একটি শব্দ: আমি তাদের সমূলে উপড়ে ফেলেছি। বাগাভী ও সা'দীও একই ক্রিয়া ব্যবহার করেন। তাবারী ও কুরতুবী দুজনেই জানান, কথাটির ব্যাখ্যা তাঁরা আগে দিয়ে এসেছেন। সেখানে তাঁরা কী বলেছেন, তা আছে ৬:৪৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What had these people denied? Our signs, says the verse, and at-Tabari glosses signs as hujaj, Our proofs. As-Sa'di dwells on this. Look, he says, at the end of those who were warned: the proofs were set up before them and they would not yield to them, and they were told to believe and did not. In 11:53 they complain that Hud (AS) has brought them no clear evidence. This verse answers by calling what reached them signs.",
+            "bn": "এরা কী অস্বীকার করেছিল? আয়াত বলে, আমার নিদর্শন। তাবারী এর অর্থ করেন হুজাজ, আমার প্রমাণসমূহ। সা'দী এখানে একটু থামেন। তিনি বলেন, যাদের সতর্ক করা হয়েছিল তাদের পরিণাম দেখো: তাদের সামনে প্রমাণ দাঁড় করানো হয়েছিল, তারা মাথা নোয়ায়নি; ঈমান আনতে বলা হয়েছিল, তারা আনেনি। ১১:৫৩ আয়াতে তারা অভিযোগ করে, হুদ (আঃ) কোনো স্পষ্ট প্রমাণ আনেননি। এ আয়াত তাদের কাছে যা পৌঁছেছিল তাকে নিদর্শন বলেই তার জবাব দেয়।"
+          },
+          {
+            "en": "The verse does not say how they ended. Ibn Kathir notes that Allah has described it elsewhere in the Qur'an, and he points to the barren wind that left nothing it came upon whole (51:42) and to 69:6, 69:7 and 69:8. The last of these asks: do you see any remnant of them? Al-Qurtubi's gloss here, no remnant was left, sounds like the reply, though he does not draw the link himself. The wind has its own reflections, on 46:25, 51:41 and 69:7. Some commentaries add pictures of the bodies. This verse has none, and we add none.",
+            "bn": "তারা কীভাবে শেষ হলো, এ আয়াত তা বলে না। ইবন কাসীর জানান, কুরআনের অন্য জায়গায় আল্লাহ তার বর্ণনা দিয়েছেন। তিনি দেখান সেই বন্ধ্যা বাতাস, যা কোনো কিছুর উপর দিয়ে গিয়ে তাকে আস্ত রাখেনি (৫১:৪২), আর ৬৯:৬, ৬৯:৭ ও ৬৯:৮ আয়াত। এর শেষটিতে প্রশ্ন: তাদের কোনো অবশিষ্ট কি দেখতে পাও? কুরতুবীর এখানকার কথা, কোনো অবশিষ্ট রইল না, শুনতে সেই প্রশ্নের জবাবের মতো, যদিও তিনি নিজে দুটোকে জোড়েননি। বাতাসের কথা আছে ৪৬:২৫, ৫১:৪১ ও ৬৯:৭ আয়াতের আলোচনায়। কোনো কোনো তাফসীর লাশের বর্ণনাও দেয়। এ আয়াতে তা নেই, আমরাও যোগ করছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Add Another Sentence",
+          "bn": "আরেকটা বাক্য কেন"
+        },
+        "p": [
+          {
+            "en": "The verse could have stopped there. It has already said that they denied. Yet it goes on: wa-ma kanu mu'minin, and they were not believers. What does this add? At-Tabari takes it as naming the two they refused: they did not affirm Allah, nor His messenger Hud (AS). Al-Muyassar hears two faults in the two phrases. They were not believers, it says, because they joined the denial of Allah's signs to the abandoning of righteous deeds. On that reading the last clause covers how they lived as well as what they said.",
+            "bn": "আয়াত এখানেই থামতে পারত। তারা যে অস্বীকার করেছে, সে কথা তো বলা হয়েই গেছে। তবু আরেকটু এগোয়: ওয়ামা কানূ মু'মিনীন, আর তারা মুমিন ছিল না। এতে নতুন কী এল? তাবারীর ব্যাখ্যায় বাক্যটি জানায় তারা কাকে কাকে মানেনি: তারা আল্লাহকে সত্য বলে মানেনি, তাঁর রাসূল হুদ (আঃ)-কেও না। মুয়াসসার দুই কথায় দুটি দোষ শোনে। সেখানে আছে, তারা মুমিন ছিল না, কারণ আল্লাহর নিদর্শন অস্বীকারের সঙ্গে তারা নেক আমলও ছেড়ে দিয়েছিল। এ ব্যাখ্যায় শেষ কথাটির মধ্যে মুখের কথা যেমন আসে, তেমনি আসে জীবনযাপনও।"
+          },
+          {
+            "en": "As-Sa'di takes the clause as closing every door: they were not believers in any respect at all. What described them instead, he says, was denial and stubbornness, pride and corruption. He sets beside it 11:60, where the same story ends by saying that 'Ad disbelieved in their Lord. Ma'arif al-Qur'an turns the clause towards what might have been: they were not of those who would have believed. At-Tabari reads a like clause that way at 26:139, and the reflection there takes it up. Such knowledge is Allah's, who is speaking here. We cannot say it of anyone we know.",
+            "bn": "সা'দীর কাছে বাক্যটি সব দরজা বন্ধ করে দেয়: কোনো দিক থেকেই তারা মুমিন ছিল না। তিনি বলেন, তাদের পরিচয় ছিল বরং অস্বীকার আর জেদ, অহংকার আর ফাসাদ। পাশে তিনি রাখেন ১১:৬০ আয়াত, যেখানে এই কাহিনি শেষ হয় এ কথা বলে যে আদ তাদের রবকে অস্বীকার করেছিল। মাআরিফুল কুরআন বাক্যটিকে ঘুরিয়ে দেয় যা হতে পারত তার দিকে: তারা ঈমান আনার লোক ছিল না। ২৬:১৩৯ আয়াতে কাছাকাছি একটি বাক্য তাবারীও সেভাবে পড়েন। সে কথা আছে ওই আয়াতের আলোচনায়। এমন জ্ঞান আল্লাহর, আর এখানে কথা বলছেন তিনিই। চেনা কোনো মানুষ সম্পর্কে এ কথা আমরা বলতে পারি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man Sent for Rain",
+          "bn": "বৃষ্টির খোঁজে পাঠানো লোক"
+        },
+        "p": [
+          {
+            "en": "One narration in the collections tells of 'Ad's last days, and Ibn Kathir brings a version of it under this verse. At-Tirmidhi (3273) has it from a man of Rabi'ah, who told the Prophet ﷺ that he sought refuge in Allah from being like the emissary of 'Ad. Asked what that meant, he explained. In a drought 'Ad sent a man named Qayl. He lodged with a host who gave him wine and singing, then went out and prayed for water for himself and his host. He was offered clouds, chose the black one, and was told it was ash that would leave none of 'Ad.",
+            "bn": "আদ জাতির শেষ দিনগুলোর কথা হাদিসের কিতাবে একটি বর্ণনায় আসে, আর ইবন কাসীর এ আয়াতের নিচে তার একটা রূপ এনেছেন। তিরমিযীতে (৩২৭৩) এটি রাবীআ গোত্রের এক ব্যক্তির বর্ণনা। তিনি নবী ﷺ-কে বলেছিলেন, আদের দূতের মতো হওয়া থেকে আমি আল্লাহর আশ্রয় চাই। কথাটার মানে জানতে চাওয়া হলে তিনি খুলে বলেন। খরার সময় আদ কায়ল নামের একজনকে পাঠায়। সে এমন এক মেজবানের কাছে ওঠে, যে তাকে মদ আর গানে রাখে। তারপর সে বেরিয়ে নিজের আর মেজবানের জন্য পানি চেয়ে দোয়া করে। তাকে মেঘ বেছে নিতে বলা হয়, সে কালোটি নেয়। তখন বলা হয়, এ এমন ছাই যা আদের কাউকে বাকি রাখবে না।"
+          },
+          {
+            "en": "At-Tirmidhi gives no grading. He notes that several narrators carry it from al-Harith ibn Hassan, and his next entry (3274) is from him. The story itself is told by the man, not by the Prophet ﷺ, who asks the question. Before it Ibn Kathir copies a much longer account of the same journey from Ibn Ishaq, and calls it gharib, a strange telling, with many benefits in it. Both are passed on here as reports. The verse mentions no journey, no host and no choice of clouds.",
+            "bn": "তিরমিযী এর কোনো মান বলেননি। তিনি জানান, একাধিক বর্ণনাকারী এটি হারিস ইবন হাসসান থেকে বর্ণনা করেছেন, আর তাঁর পরের হাদিসটি (৩২৭৪) তাঁরই সূত্রে। কাহিনিটা বলছেন ওই ব্যক্তি, নবী ﷺ নন; তিনি করেছেন প্রশ্নটা। এর আগে ইবন কাসীর একই সফরের অনেক লম্বা এক বিবরণ তুলে দেন ইবন ইসহাক থেকে। তাকে তিনি বলেন গরীব, মানে অদ্ভুত ধরনের বর্ণনা, যাতে অনেক ফায়দা আছে। দুটোই এখানে বিবরণ হিসেবেই দেওয়া হলো। সফর, মেজবান বা মেঘ বাছাইয়ের কোনো কথা আয়াতে নেই।"
+          },
+          {
+            "en": "Al-Baghawi's telling, from Ibn Ishaq and others, adds another figure. Among the men sent was Marthad ibn Sa'd, who believed in Hud (AS) secretly. He told the others that their praying would not bring rain, but that if they obeyed their prophet and turned back to their Lord, rain would come. They asked their host to hold him back. It is a report, yet what he says is close to Hud's own words in the Qur'an, at 11:52: ask forgiveness, turn back, and He will send the sky upon you in abundance. They travelled far for what had been offered at home.",
+            "bn": "বাগাভী ইবন ইসহাক ও অন্যদের থেকে যে বিবরণ দেন, তাতে আরেকজন মানুষ আছেন। যাদের পাঠানো হয়েছিল তাদের মধ্যে ছিলেন মারসাদ ইবন সা'দ, গোপনে হুদ (আঃ)-এর উপর ঈমান এনেছিলেন। তিনি সঙ্গীদের বলেন, তোমাদের দোয়ায় বৃষ্টি আসবে না; তবে যদি তোমাদের নবীর কথা মানো আর রবের দিকে ফেরো, বৃষ্টি পাবে। তারা মেজবানকে বলে তাঁকে আটকে রাখতে। এটি বিবরণমাত্র, তবু কথাটা কুরআনে হুদের নিজের কথার খুব কাছাকাছি, ১১:৫২ আয়াতে: মাফ চাও, ফিরে এসো, তিনি তোমাদের উপর অঝোরে বৃষ্টি পাঠাবেন। যা ঘরেই দেওয়া হচ্ছিল, তার খোঁজে তারা গেল বহু দূরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Became of Hud Afterwards",
+          "bn": "এরপর হুদ কোথায় গেলেন"
+        },
+        "p": [
+          {
+            "en": "Where did Hud (AS) go once he was saved? Al-Baghawi gathers several answers under this verse, and they do not meet. In the long account, a rider says he left Hud and his companions on the sea shore. It is related from 'Ali (RA) that his grave is in Hadramawt, in a red sandhill. 'Abd ar-Rahman ibn Sabit places it in Makkah, near Zamzam. Al-Baghawi also passes on that a prophet whose people had perished would come to Makkah with the righteous and worship there until death. He grades none of these and does not choose.",
+            "bn": "রক্ষা পাওয়ার পর হুদ (আঃ) কোথায় গেলেন? বাগাভী এ আয়াতের নিচে কয়েকটা উত্তর জড়ো করেন, আর সেগুলো একে অন্যের সঙ্গে মেলে না। লম্বা বিবরণটিতে এক আরোহী বলে, হুদ ও তাঁর সঙ্গীদের সে সাগরতীরে রেখে এসেছে। আলী (রাঃ) থেকে বর্ণনা করা হয়, তাঁর কবর হাদরামাউতে, লাল এক বালুর টিলায়। আবদুর রহমান ইবন সাবিত বলেন মক্কায়, জমজমের কাছে। বাগাভী আরও আনেন, কোনো নবীর জাতি ধ্বংস হলে তিনি নেককারদের নিয়ে মক্কায় আসতেন, আর মৃত্যু পর্যন্ত সেখানে ইবাদত করতেন। এগুলোর কোনোটির মান তিনি বলেন না, কোনোটি বেছেও নেন না।"
+          },
+          {
+            "en": "We do not choose either, since nothing in the verse depends on knowing the shore, the hill or the grave. One thought of our own may be added. A man who spent himself warning his people drops out of the story at the moment of safety, with no scene of triumph and no speech over the ruins. The last thing this verse tells about him is what his Lord did for him.",
+            "bn": "আমরাও বেছে নিচ্ছি না। কোন তীর, কোন টিলা, কোন কবর, তা জানার উপর আয়াতের কিছুই দাঁড়িয়ে নেই। আমাদের নিজেদের একটা ভাবনা এখানে যোগ করা যায়। যে মানুষটি নিজেকে উজাড় করে জাতিকে সতর্ক করেছেন, নিরাপদ হওয়ার মুহূর্তেই তিনি কাহিনি থেকে সরে যান। বিজয়ের কোনো দৃশ্য নেই, ধ্বংসস্তূপের সামনে কোনো ভাষণও নেই। তাঁর সম্পর্কে এ আয়াতের শেষ কথা হলো, তাঁর রব তাঁর জন্য কী করলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Telling Our Own Escapes",
+          "bn": "নিজের বেঁচে যাওয়ার গল্প"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one people of the past, those of 'Ad who denied the prophet sent to them, and it describes only what the text describes. It licenses nothing against any living person or community. Saving and cutting off are both Allah's acts here, and no human hand is given a share in either. No storm or disaster of our time may be explained by this verse, and those who come through one have not been declared better than those who did not.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি অতীতের একটি জাতির কথা বলে, আদের সেই লোকদের কথা, যারা তাদের কাছে পাঠানো নবীকে অস্বীকার করেছিল; আর ততটুকুই বলে যতটুকু এর ভাষায় আছে। আজকের কোনো জীবিত মানুষ বা সমাজের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। বাঁচানো আর কেটে দেওয়া, দুটোই এখানে আল্লাহর কাজ, কোনো মানুষের হাতে এর কোনো ভাগ দেওয়া হয়নি। আমাদের সময়ের কোনো ঝড় বা দুর্যোগের ব্যাখ্যা এ আয়াত দিয়ে করা যায় না। আর দুর্যোগে যারা বেঁচে যায়, তারা যে বাকিদের চেয়ে ভালো, এমন ঘোষণাও এখানে নেই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws three lessons from the whole story of Hud (AS). It calls the heedless back to remembering and obeying Allah, it shows those who refuse honest advice where refusing leads, and it holds up to those who call others a mirror of how a prophet did it. To these we add one from the words by mercy from Us. Think of something you came through: an illness, a debt, a friendship that was pulling you down. Tell it once more, and this time put mercy where you usually put yourself.",
+            "bn": "হুদ (আঃ)-এর পুরো কাহিনি থেকে মাআরিফুল কুরআন তিনটি শিক্ষা নেয়। গাফেলকে সে আল্লাহর স্মরণ আর আনুগত্যে ফিরতে বলে। যারা ভালো উপদেশ ফিরিয়ে দেয়, তাদের দেখায় ফেরানোর শেষ কোথায়। আর যারা মানুষকে ডাকে, তাদের সামনে ধরে নবীর ডাকার পদ্ধতির আয়না। এর সঙ্গে আমরা একটা যোগ করি, আমার পক্ষ থেকে রহমতে, এই কথাটি থেকে। এমন কিছু মনে করুন যা পার হয়ে এসেছেন: অসুখ, ঋণ, কিংবা এমন বন্ধুত্ব যা আপনাকে নিচে টানছিল। গল্পটা আরেকবার বলুন। এবার যেখানে নিজেকে বসান, সেখানে রহমতকে বসান।"
+          }
+        ]
+      }
+    ]
+  },
   "7:73": {
     "sections": [
       {

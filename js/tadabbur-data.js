@@ -74763,6 +74763,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you put your strength behind a plan, ask whom it shuts out; feeling able is not the same as being right, and what you are sure of is still in Allah's hand.",
     "lessonBn": "কোনো পরিকল্পনার পেছনে শক্তি ঢালার আগে ভেবে দেখুন তাতে কে বাদ পড়ছে। নিজেকে সক্ষম মনে হওয়া আর সঠিক হওয়া এক নয়, আর যা নিয়ে আপনি নিশ্চিত, তাও আল্লাহরই হাতে।"
+  },
+  "7:72": {
+    "reflectionEn": "They had told him to bring on what he kept warning them about. He told them to wait, and said that he would wait with them. Then the waiting ends, and the first thing we hear is who was saved. The verse does not praise their courage, or say they had been right all along. It gives one reason: mercy from Us. Only after that does it speak of those who denied, and it closes plainly: they were not believers. I tend to remember my own escapes as good judgement. The illness caught early, the faith I still have: I tell these as things I managed. This verse gives me a truer way to tell them, and a question about who I am standing with today.",
+    "reflectionBn": "তারা বলেছিল, যার ভয় দেখাচ্ছ তা নিয়ে এসো। তিনি বলেছিলেন, অপেক্ষা করো, আমিও তোমাদের সঙ্গে অপেক্ষায় আছি। তারপর অপেক্ষা ফুরাল, আর প্রথমেই শোনা গেল কারা বেঁচে গেল। আয়াত তাদের সাহসের প্রশংসা করে না, এ কথাও বলে না যে তারা শুরু থেকেই ঠিক ছিল। কারণ বলে একটাই: আমার পক্ষ থেকে রহমত। এরপর আসে অস্বীকারকারীদের কথা, আর তাদের প্রসঙ্গ শেষ হয় একটা সাদামাটা বাক্যে: তারা মুমিন ছিল না। নিজের বেঁচে যাওয়াগুলোকে আমি সাধারণত নিজের বুদ্ধির ফল বলে মনে রাখি। সময়মতো ধরা পড়া অসুখ, যে ঈমান এখনো আছে, সব এমনভাবে বলি যেন আমিই সামলেছি। এ আয়াত সেই গল্প বলার আরও সত্য একটা ভাষা দেয়। সঙ্গে রাখে একটা প্রশ্ন: আজ আমি কার সঙ্গে দাঁড়িয়ে আছি?",
+    "pointsEn": [
+      "Which escape in my life do I still describe as my own cleverness, and how would it sound if I called it mercy?",
+      "If people were sorted today by who they stand with when it is unpopular to believe, where would I be found?",
+      "What relief am I searching for far away while the advice that would help me is already close by?",
+      "Have I grown so used to saying no to a certain reminder that I no longer notice I am refusing it?",
+      "When someone who wronged me falls, do I thank Allah for safety, or do I enjoy the fall?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন বেঁচে যাওয়াটাকে আমি এখনো নিজের চালাকি বলে বর্ণনা করি? সেটাকে রহমত বললে গল্পটা কেমন শোনাত?",
+      "ঈমানের পক্ষে থাকা যখন লোকের পছন্দ নয়, তখন কে কার সঙ্গে দাঁড়ায় তা দিয়ে আজ মানুষ ভাগ হলে আমাকে কোথায় পাওয়া যেত?",
+      "কোন স্বস্তি আমি দূরে দূরে খুঁজে বেড়াচ্ছি, অথচ কাজে লাগার মতো উপদেশটা হাতের কাছেই পড়ে আছে?",
+      "কোনো একটা উপদেশকে না বলতে বলতে কি এতটাই অভ্যস্ত হয়ে গেছি যে ফিরিয়ে দিচ্ছি, সেটাও আর টের পাই না?",
+      "যে আমার ক্ষতি করেছে তার পতন হলে আমি কি নিরাপত্তার জন্য আল্লাহর শোকর করি, নাকি পতনটা উপভোগ করি?"
+    ],
+    "lessonEn": "When you are brought safely out of something, call it mercy from Allah before you call it your own doing, and stay with those who believe while it is still hard.",
+    "lessonBn": "কোনো বিপদ থেকে নিরাপদে বেরিয়ে এলে নিজের কৃতিত্ব বলার আগে তাকে আল্লাহর রহমত বলুন, আর কঠিন সময়েই ঈমানদারদের সঙ্গে থাকুন।"
   }
 };
 
