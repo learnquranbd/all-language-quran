@@ -72723,6 +72723,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer your own soul while the wrong is still only a thought; what it calls easy today can leave you among the losers.",
     "lessonBn": "অন্যায় যখন শুধু ভাবনা, তখনই নিজের মনকে জবাব দিন। আজ সে যাকে সহজ বলছে, তা-ই আপনাকে ক্ষতিগ্রস্তদের দলে ফেলে দিতে পারে।"
+  },
+  "26:215": {
+    "reflectionEn": "A bird that means to settle lowers its wing. It could have stayed in the air; it comes down to where the others are. That is the picture given to the one who had just been told to warn his own family, and who would soon be told what to say if they refused. Between those two hard moments comes an order about the people who had already said yes: be soft with them. It is easy to spend my care on those I am trying to win, and to be short with the ones who are already beside me. They hear my tired voice. They get what is left of me. Who near me has stopped expecting a gentle word, and what would it cost me to come down?",
+    "reflectionBn": "পাখি যখন নেমে বসতে চায়, ডানা নিচু করে। চাইলে সে আকাশেই থাকতে পারত, তবু নেমে আসে যেখানে অন্যরা আছে। এই ছবিটাই দেওয়া হলো তাঁকে, যাঁকে একটু আগে বলা হয়েছে নিজের পরিবারকে সতর্ক করতে, আর একটু পরেই বলা হবে তারা না মানলে কী বলতে হবে। দুই কঠিন মুহূর্তের মাঝখানে এল সেই মানুষদের কথা, যারা আগেই সাড়া দিয়েছে: তাদের প্রতি নরম হও। যাদের মন জয় করতে চাই, সবটুকু যত্ন তাদের পেছনে ঢেলে দেওয়া সহজ। আর যারা আগে থেকেই পাশে আছে, তাদের সঙ্গে মেজাজ দেখানোও সহজ। আমার ক্লান্ত গলাটা তারাই শোনে, দিনশেষে যেটুকু বাকি থাকে সেটুকুই তারা পায়। আমার কাছের কে এখন আর একটা নরম কথার আশাও করে না? নেমে আসতে আমার কীই বা খরচ হবে?",
+    "pointsEn": [
+      "Who gets my patience, the people I want to impress or the people who are already with me?",
+      "When someone who looks up to me makes a mistake, what does my voice do before my words begin?",
+      "Is there anyone I have quietly stopped being gentle with because they let me down?",
+      "Have I ever called my harshness honesty, or taken someone else's gentleness for weakness?",
+      "Whom could I ask this week about the family or the worry they have not mentioned to me?"
+    ],
+    "pointsBn": [
+      "আমার ধৈর্যটুকু কারা পায়? যাদের চোখে ভালো হতে চাই তারা, নাকি যারা আগে থেকেই পাশে আছে?",
+      "যে আমাকে বড় মনে করে, সে ভুল করলে কথা শুরু হওয়ার আগেই আমার গলার সুর কেমন হয়ে যায়?",
+      "কেউ আমাকে হতাশ করেছে বলে কি চুপচাপ তার সঙ্গে নরম হওয়া ছেড়ে দিয়েছি?",
+      "নিজের রূঢ়তাকে কি কখনো সততা বলে চালিয়েছি? কিংবা অন্যের কোমলতাকে দুর্বলতা ভেবেছি?",
+      "কার পরিবার বা দুশ্চিন্তার কথা এ সপ্তাহে আমি জিজ্ঞেস করতে পারি, যে নিজে থেকে আমাকে কিছু বলেনি?"
+    ],
+    "lessonEn": "Come down to the people who already walk beside you: soften your manner and your voice with them first, and do not let your care for others leave them only what is left over.",
+    "lessonBn": "যারা আগে থেকেই আপনার পাশে হাঁটছে, তাদের কাছে নেমে আসুন। আচরণ আর গলার সুর আগে তাদের সঙ্গেই নরম করুন, অন্যদের যত্ন নিতে গিয়ে তাদের ভাগে যেন শুধু অবশিষ্টটুকু না পড়ে।"
   }
 };
 

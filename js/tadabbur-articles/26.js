@@ -16035,6 +16035,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:215": {
+    "sections": [
+      {
+        "h": {
+          "en": "Tenderness Between Two Hard Words",
+          "bn": "দুই কঠিন কথার মাঝে কোমলতা"
+        },
+        "p": [
+          {
+            "en": "Wa-khfid janahaka li-mani ttaba'aka mina al-mu'minin: and lower your wing to those who follow you of the believers. Six Arabic words, addressed to the Prophet ﷺ. Just before them, in 26:214, he is told to warn his nearest kin. Just after them, in 26:216, he is told what to say if he is disobeyed: I am free of what you do. Each of those verses has its own reflection, and the gathering of the clans is told at 26:214. The question here is what this softer order is doing between them.",
+            "bn": "ওয়াখফিদ জানাহাকা লিমানিত তাবাআকা মিনাল মু'মিনীন: আর মুমিনদের মধ্যে যারা তোমার অনুসরণ করে, তাদের জন্য তোমার ডানা নামিয়ে দাও। আরবিতে ৬টি শব্দ, বলা হচ্ছে নবী ﷺ-কে। ঠিক আগে, ২৬:২১৪ আয়াতে, তাঁকে বলা হয়েছে নিকটাত্মীয়দের সতর্ক করতে। ঠিক পরে, ২৬:২১৬ আয়াতে, শেখানো হয়েছে অবাধ্য হলে কী বলবেন: তোমরা যা করো তা থেকে আমি মুক্ত। ওই দুই আয়াতের আলাদা আলোচনা আছে, গোত্রগুলোকে জড়ো করার ঘটনাও আছে ২৬:২১৪ আয়াতের লেখায়। এখানে প্রশ্ন একটাই: দুটোর মাঝখানে এই নরম আদেশটা কী করছে?"
+          },
+          {
+            "en": "Ibn Ashur answers from the arrangement. He calls the verse a parenthesis, set between its two neighbours so that the believers are honoured without delay. It comes before the command to be clear of those who do not believe, he says, and after a command to warn, which does not fall on people without pain. One hard word has been given and another is on its way, and those who have already answered are not left between them with nothing said to them.",
+            "bn": "ইবন আশূর উত্তর খোঁজেন সাজানোর ভেতরে। তাঁর কথায়, আয়াতটি দুই পাশের দুই বাক্যের ফাঁকে বসানো আলাদা এক বাক্য, যাতে মুমিনদের সম্মান জানাতে দেরি না হয়। যারা ঈমান আনে না তাদের থেকে মুক্ত থাকার আদেশ আসার আগেই এটি এসেছে। আর এসেছে সতর্ক করার আদেশের পরে, যে সতর্কবাণী মানুষের মনে কষ্ট না দিয়ে পারে না। একটা কঠিন কথা বলা হয়ে গেছে, আরেকটা আসছে। যারা আগেই সাড়া দিয়েছে, মাঝখানে তাদের কিছু না বলে দাঁড় করিয়ে রাখা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Weight on the Believers",
+          "bn": "মুমিনদের মনে যে ভার"
+        },
+        "p": [
+          {
+            "en": "At-Tabari carries one report about why the words came down. His chain ends with Ibn Jurayj, who says that when this verse was revealed, the Prophet ﷺ began with the people of his house and his closest clan, and that was hard on the Muslims. So Allah sent down: and lower your wing to those who follow you of the believers. Al-Alusi relays the same report with the opening verse written out, and it is 26:214, the command to warn the nearest kin.",
+            "bn": "আয়াতটি কেন নাজিল হলো, তা নিয়ে তাবারী একটি বর্ণনা আনেন। তাঁর সনদ গিয়ে থামে ইবন জুরাইজের কাছে। তিনি বলেন, এই আয়াত নাজিল হলে নবী ﷺ নিজের ঘরের মানুষ আর সবচেয়ে কাছের গোষ্ঠী দিয়ে শুরু করলেন। মুসলিমদের কাছে ব্যাপারটা কঠিন লাগল। তখন আল্লাহ নাজিল করলেন: মুমিনদের মধ্যে যারা তোমার অনুসরণ করে, তাদের জন্য তোমার ডানা নামিয়ে দাও। আলূসীও ইবন জুরাইজ থেকে একই বর্ণনা এনেছেন। সেখানে প্রথম আয়াতটি পুরো লেখা আছে। সেটি ২৬:২১৪, নিকটাত্মীয়দের সতর্ক করার আদেশ।"
+          },
+          {
+            "en": "The report should be held at its true weight. In the text read here Ibn Jurayj does not say who told him, so it stands as his account of the occasion and not as an established cause of revelation. Nor does he say what exactly weighed on them. As he tells it, the warning had turned first to the Prophet's own house, and this verse is the answer the other Muslims were given.",
+            "bn": "বর্ণনাটির ওজন যতটুকু, ততটুকুই ধরা উচিত। এখানে পড়া পাঠে ইবন জুরাইজ বলেননি কথাটা তিনি কার কাছে শুনেছেন। তাই এ হলো ঘটনা সম্পর্কে তাঁর নিজের বিবরণ, প্রতিষ্ঠিত শানে নুযূল নয়। ঠিক কোন জিনিসটা তাদের কাছে কঠিন ঠেকেছিল, তা-ও তিনি বলেন না। তাঁর বিবরণে সতর্কবাণী প্রথমে গিয়েছিল নবী ﷺ-এর নিজের ঘরের দিকে। আর বাকি মুসলিমরা যে জবাব পেয়েছিল, সেটাই এ আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bird Coming In to Land",
+          "bn": "মাটিতে নামতে থাকা পাখি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi is brief here. The image has been explained, he says, in the surah of al-Hijr and in Subhan, the surah of the Night Journey, and he adds only that a man is said to have lowered his wing when he has become soft. The picture he gives in those places is of a bird with its young, drawing them in under its wing. The reflections on 15:88 and 17:24 tell it.",
+            "bn": "কুরতুবী এখানে খুব সংক্ষিপ্ত। তিনি বলেন, ছবিটার ব্যাখ্যা আগেই গেছে সূরা হিজরে আর সুবহান সূরায়, মানে সূরা ইসরায়। এখানে শুধু এটুকু যোগ করেন: কেউ নরম হলে বলা হয়, সে তার ডানা নামিয়েছে। ওই দুই জায়গায় তিনি যে ছবি আঁকেন, তা ছানাসহ এক পাখির, যে ডানার নিচে ছানাকে টেনে নেয়। সে কথা বলা আছে ১৫:৮৮ আর ১৭:২৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Az-Zamakhshari, on this verse, looks at a different moment in the bird's day. When it means to come down and settle, he writes, it folds its wing and lowers it; when it means to rise into flight, it lifts its wing. So the wing lowered in descent was made an image of humility and of a gentle side. Ar-Razi explains it in almost the same words. Az-Zamakhshari then brings a line of poetry. You are the one famed for lowering the wing, it says, so do not be a hawk in raising it. The poet, he explains, is forbidding him pride after humility.",
+            "bn": "এই আয়াতে এসে যামাখশারী তাকান পাখির জীবনের আরেক মুহূর্তে। পাখি যখন নেমে এসে বসতে চায়, তখন সে ডানা গুটিয়ে নিচু করে। আর যখন উড়াল দিতে চায়, তখন ডানা তোলে। নামার সময়ের সেই নিচু ডানাকেই বানানো হয়েছে বিনয় আর নরম আচরণের উপমা। রাযীও প্রায় একই শব্দে কথাটা বোঝান। এরপর যামাখশারী একটি কবিতার চরণ আনেন: ডানা নামানোর জন্যই তো তোমার খ্যাতি, কাজেই ডানা তুলে বাজপাখি হয়ে যেয়ো না। তাঁর ব্যাখ্যায় কবি এখানে বিনয়ের পর অহংকার করতে মানা করছেন।"
+          },
+          {
+            "en": "Put side by side, the two pictures light up different halves of the command; the comparison is ours, the images are theirs. The bird over its young is about shelter: someone small is drawn in close. The bird coming down is about height: someone who could stay above chooses to descend to where the others are. A person can protect people while still looking down on them, or sit among them as an equal and never notice who is cold.",
+            "bn": "দুই ছবি পাশাপাশি রাখলে আদেশের দুই দিক চোখে পড়ে। ছবিগুলো তাফসীরকারদের, পাশাপাশি রাখাটা আমাদের। ছানার উপর ঝুঁকে থাকা পাখির ছবিতে আছে আশ্রয়: ছোট কাউকে কাছে টেনে নেওয়া। নেমে আসা পাখির ছবিতে আছে উচ্চতা: যে উপরে থাকতে পারত, সে নিজের ইচ্ছায় নেমে আসে অন্যদের কাছে। মানুষকে আগলে রেখেও কেউ তাদের ছোট চোখে দেখতে পারে। আবার সমান হয়ে পাশে বসেও কেউ খেয়াল না করতে পারে, কে শীতে কাঁপছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Side, Speech and Affection",
+          "bn": "আচরণ, কথা আর ভালোবাসা"
+        },
+        "p": [
+          {
+            "en": "When the commentators put the image into plain words, they name things a person can do. At-Tabari glosses it: make your side gentle, and your speech. He supports this from Ibn Zayd, whose comment could hardly be shorter: be soft with them. The Muyassar keeps the same pair, side and speech, and names what they should come from, humility and mercy. The abridged English Ibn Kathir, in its note on the whole passage, has: kind and gentle.",
+            "bn": "ছবিটাকে সোজা কথায় আনতে গিয়ে তাফসীরকারেরা এমন সব জিনিসের নাম নেন, যা মানুষ করতে পারে। তাবারীর ব্যাখ্যা: তোমার আচরণ নরম করো, নরম করো তোমার কথাও। এর সমর্থনে তিনি ইবন যাইদের কথা আনেন, এর চেয়ে ছোট ব্যাখ্যা বোধহয় হয় না: তাদের প্রতি নরম হও। মুয়াসসার সেই জোড়াটাই রাখে, আচরণ আর কথা। সঙ্গে বলে দেয় এর উৎস কোথায়: বিনয় আর দয়ায়। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ পুরো অংশের আলোচনায় বলে: সদয় আর কোমল।"
+          },
+          {
+            "en": "As-Sa'di draws the list out furthest. The wing is lowered, he says, by a gentle manner, by kindness in the way you address them, by showing them love and making yourself dear to them, by good character, and by doing them good in full. Much of this is heard or felt before anything is handed over: a manner, a tone, a warmth that lets people know they are welcome.",
+            "bn": "তালিকাটা সবচেয়ে লম্বা করেন সা'দী। তাঁর কথায় ডানা নামে নরম আচরণে, তাদের সঙ্গে মিষ্টি করে কথা বলায়, তাদের ভালোবাসা দেখানোয় আর নিজেকে তাদের কাছে প্রিয় করে তোলায়, সুন্দর চরিত্রে, আর তাদের সঙ্গে পরিপূর্ণ সদাচরণে। হাতে কিছু তুলে দেওয়ার আগেই এর অনেকটা কানে শোনা যায়, মনে টের পাওয়া যায়। একটা ভঙ্গি, একটা সুর, একটু উষ্ণতা, যাতে মানুষ বোঝে এখানে তার জায়গা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Describe Them Twice?",
+          "bn": "একই মানুষের দুই পরিচয় কেন?"
+        },
+        "p": [
+          {
+            "en": "The wording invites a question, and az-Zamakhshari asks it outright. Those who follow the Messenger are the believers, and the believers are those who follow the Messenger, so why say both? He offers two answers. In the first, they are called believers before they have entered faith, because they are on the verge of it. Al-Alusi relays a form of this view, and adds its purpose: the humility shown to such people is there to win them over and bring their hearts near.",
+            "bn": "কথাটা শুনলে একটা প্রশ্ন জাগে, আর যামাখশারী সেটা সরাসরিই তোলেন। যারা রাসূলের অনুসরণ করে, তারাই তো মুমিন। আর যারা মুমিন, তারাই তো রাসূলের অনুসারী। তাহলে দুই কথাই বলা কেন? তিনি দুটি উত্তর দেন। প্রথম উত্তরে, ঈমানে ঢোকার আগেই তাদের মুমিন বলা হয়েছে, কারণ তারা ঈমানের একেবারে কিনারায় দাঁড়িয়ে। আলূসী এ মতেরই একটি রূপ তুলে ধরেন, সঙ্গে বলেন এর উদ্দেশ্য: এমন মানুষের প্রতি বিনয় দেখানো হয় তাদের মন জয় করতে, তাদের কাছে টানতে।"
+          },
+          {
+            "en": "In his second answer, believers means those who affirm the Messenger with their tongues. They are of two kinds: those who affirmed him and followed him in what he brought, and those from whom nothing but the affirming was found. The words who follow you pick out the first. Ar-Razi raises the same question and answers it from the other end. He does not grant that all who followed the Prophet ﷺ were believers, since many of them, he says, followed him for kinship and lineage and not for the religion.",
+            "bn": "দ্বিতীয় উত্তরে মুমিন বলতে বোঝানো হয়েছে তাদের, যারা মুখে রাসূলকে সত্য বলে মেনেছে। তারা দুই ধরনের। এক দল সত্য বলে মেনেছে, আবার তিনি যা এনেছেন তার অনুসরণও করেছে। অন্য দলের কাছে মুখের স্বীকৃতিটুকু ছাড়া আর কিছু পাওয়া যায়নি। 'যারা তোমার অনুসরণ করে' কথাটা বেছে নেয় প্রথম দলকে। রাযীও একই প্রশ্ন তোলেন, কিন্তু উত্তর দেন উল্টো দিক থেকে। নবী ﷺ-এর পেছনে যারা চলত তারা সবাই মুমিন, এ কথা তিনি মানেন না। তাঁর ভাষায়, তাদের অনেকেই চলত আত্মীয়তা আর বংশের টানে, দ্বীনের জন্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For the Sake of Their Faith",
+          "bn": "ঈমানের খাতিরেই এ সম্মান"
+        },
+        "p": [
+          {
+            "en": "Ibn Ashur takes the last words as explaining the ones before them: the following meant here is following in religion, and that is faith. They are added, he says, to raise the standing of faith itself, as though the verse said: lower your wing to them because of their faith. He compares 6:38, nor a bird that flies with its two wings, where the added words also name what was already understood.",
+            "bn": "ইবন আশূরের মতে শেষের শব্দগুলো আগের কথাটারই ব্যাখ্যা। এখানে অনুসরণ মানে দ্বীনের অনুসরণ, আর সেটাই ঈমান। তবু আলাদা করে বলা হলো কেন? তাঁর উত্তর, ঈমানের মর্যাদা উঁচু করে দেখাতে। যেন বলা হচ্ছে: তাদের জন্য ডানা নামাও, তাদের ঈমানের কারণে। তিনি তুলনা টানেন ৬:৩৮ আয়াতের সঙ্গে: এমন কোনো পাখিও নেই, যা তার দুই ডানায় ওড়ে। সেখানেও বাড়তি শব্দগুলো এমন কিছুই বলে, যা আগে থেকেই বোঝা যাচ্ছিল।"
+          },
+          {
+            "en": "Al-Alusi relays a related thought from at-Tibi. The sentence could have run: warn your nearest kin, and lower your wing to those of them who follow you. It says of the believers instead, so that it takes in everyone, and so that it announces which quality earns a person honour and humility: faith, whether he is from your clan or from others. Al-Alusi calls this not far-fetched, though he prefers the simpler reading, that the words explain who is meant.",
+            "bn": "আলূসী কাছাকাছি একটি ভাবনা আনেন তিবীর কাছ থেকে। বাক্যটা এমন হতে পারত: তোমার নিকটাত্মীয়দের সতর্ক করো, আর তাদের মধ্যে যারা তোমার অনুসরণ করে তাদের জন্য ডানা নামাও। তার বদলে বলা হলো 'মুমিনদের মধ্যে'। এতে কথাটা সবাইকে জড়িয়ে নেয়। সঙ্গে জানিয়ে দেয় কোন গুণের জন্য একজন মানুষ সম্মান আর বিনয় পাওয়ার যোগ্য হয়। সে গুণ ঈমান, মানুষটি আপনার বংশের হোক বা অন্য কারও। আলূসীর চোখে এ ব্যাখ্যা দূরের কিছু নয়। তবে তিনি নিজে বেছে নেন সহজ পাঠটা: কাদের কথা হচ্ছে, শব্দগুলো শুধু সেটাই বুঝিয়ে দেয়।"
+          },
+          {
+            "en": "Ibn Ashur adds that the words comfort the believers among the Prophet's own relatives. That is why, he says, when the Prophet ﷺ called out to his family he addressed Safiyya (RA) as his aunt and Fatima (RA) as his daughter, to put them at ease, and this is part of lowering the wing. The address itself is given at 26:214, with its warning that he could avail them nothing against Allah. The tender names and the grave message came in the same call.",
+            "bn": "ইবন আশূর আরও বলেন, কথাটা নবী ﷺ-এর আত্মীয়দের মধ্যে যাঁরা মুমিন, তাঁদের মনকে সান্ত্বনা দেয়। তাঁর মতে এ কারণেই নবী ﷺ পরিবারকে ডাক দেওয়ার সময় সাফিয়্যা (রাঃ)-কে ডেকেছেন নিজের ফুফু বলে, ফাতিমা (রাঃ)-কে নিজের মেয়ে বলে। তাঁদের মন হালকা করতেই এভাবে ডাকা, আর এটাও ডানা নামানোর অংশ। সেই ডাকের পুরো কথা আছে ২৬:২১৪ আয়াতের আলোচনায়, সঙ্গে এই সতর্কবাণীও যে আল্লাহর সামনে তিনি তাঁদের কোনো কাজে আসতে পারবেন না। আদরের সম্বোধন আর ভারী কথাটা এসেছিল একই ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Follower Falls Short",
+          "bn": "অনুসারী যখন পিছিয়ে পড়ে"
+        },
+        "p": [
+          {
+            "en": "On one point the commentators part. Of those from whom only the affirming was found, az-Zamakhshari says that they are either hypocrites or people who have gone outside obedience, and that the wing is not lowered to either. As-Sa'di goes the other way where believers are concerned. On 26:216 he says that if they disobey in some matter, the lowered wing is not to be withdrawn; it is the deed one stands clear of, while counselling them and labouring to bring them back. Both views are left here as they stand.",
+            "bn": "একটা জায়গায় তাফসীরকারদের পথ আলাদা। যাদের কাছে মুখের স্বীকৃতি ছাড়া কিছু পাওয়া যায়নি, যামাখশারী তাদের সম্পর্কে বলেন, তারা হয় মুনাফিক, নয়তো আনুগত্যের বাইরে চলে যাওয়া মানুষ। তাঁর মতে এ দুই দলের কারও জন্যই ডানা নামানো হয় না। মুমিনদের বেলায় সা'দী যান অন্য দিকে। ২৬:২১৬ আয়াতে তিনি বলেন, কোনো বিষয়ে তারা অবাধ্য হলেও নামানো ডানা তুলে নেওয়া যাবে না। মুক্ত থাকতে হবে তাদের কাজ থেকে, আর নসিহত করে তাদের ফিরিয়ে আনার চেষ্টা চালিয়ে যেতে হবে। দুটি মতই এখানে যেমন আছে তেমন রাখা হলো।"
+          },
+          {
+            "en": "Whichever is followed, this is an order about gentleness. The verse licenses nothing against any living person or community: no harshness toward people who do not share this faith, and no sorting of the people around us into those who deserve a kind word and those who do not. What another person carries in the heart was never handed to us to judge.",
+            "bn": "যে মতই নেওয়া হোক, আদেশটা কোমলতার। আয়াতটি জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। যারা এ দ্বীনের অনুসারী নয়, তাদের সঙ্গে রূঢ় হওয়ার অনুমতি এতে নেই। চারপাশের মানুষকে ভাগ করে কে ভালো কথার যোগ্য আর কে নয়, তা ঠিক করার অনুমতিও নেই। আরেকজনের অন্তরে কী আছে, তার বিচার কখনোই আমাদের হাতে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Had Already Done It",
+          "bn": "তিনি তা করেই দেখিয়েছেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not leave the order as an order. The Prophet ﷺ did this, he says, and he cites 3:159: it was by a mercy from Allah that you were gentle with them, and had you been rough and hard of heart they would have scattered from around you. These are his manners, as-Sa'di writes, the most complete of manners, and the great good they bring and the harm they keep away can be seen. The reflection on 3:159 takes that verse up in full.",
+            "bn": "সা'দী আদেশটাকে শুধু আদেশ হিসেবে রেখে দেন না। তিনি বলেন, নবী ﷺ তা করে দেখিয়েছেন। প্রমাণ হিসেবে আনেন ৩:১৫৯ আয়াত: আল্লাহর রহমতেই তুমি তাদের প্রতি কোমল হয়েছিলে, তুমি যদি রূঢ় আর কঠিন হৃদয়ের হতে, তারা তোমার চারপাশ থেকে সরে যেত। সা'দী লেখেন, এ-ই তাঁর চরিত্র, সবচেয়ে পরিপূর্ণ চরিত্র। এতে যে বিরাট কল্যাণ আসে আর যে ক্ষতি ঠেকে যায়, তা চোখেই দেখা যায়। ওই আয়াতের পুরো আলোচনা আছে ৩:১৫৯ আয়াতের লেখায়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse; the narrations they gather belong to 26:214. A general report, not attached to it, shows the manner from the side of those who received it. In Sahih al-Bukhari (6008) Malik ibn al-Huwayrith (RA) begins: \"We came to the Prophet (ﷺ) and we were (a few) young men of approximately equal age and stayed with him for twenty nights. Then he thought that we were anxious for our families, and he asked us whom we had left behind to look after our families, and we told him. He was kindhearted and merciful\".",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদিস জুড়ে দেয় না। তাদের আনা বর্ণনাগুলো ২৬:২১৪ আয়াতের। একটি সাধারণ হাদিস, যা এ আয়াতের সঙ্গে যুক্ত নয়, সেই আচরণটা দেখায় যারা তা পেয়েছিল তাদের চোখে। সহীহ বুখারীর ৬০০৮ নম্বরে মালিক ইবনুল হুয়াইরিস (রাঃ) শুরু করেন এভাবে: \"আমরা নবী ﷺ-এর কাছে এলাম। আমরা ছিলাম প্রায় সমবয়সী কয়েকজন তরুণ। আমরা তাঁর কাছে বিশ রাত থাকলাম। তারপর তিনি ভাবলেন, আমরা পরিবারের জন্য উতলা হয়ে উঠেছি। তিনি জানতে চাইলেন, পরিবারের দেখাশোনার জন্য আমরা কাদের রেখে এসেছি। আমরা তাঁকে জানালাম। তিনি ছিলেন কোমলহৃদয় ও দয়ালু\"।"
+          },
+          {
+            "en": "The report goes on: he sent them back to their families, to teach them and to pray as they had seen him pray. Nothing in it says the young men had asked to leave. He noticed, he asked who was at home, and he let them go with work to do. Here the lowered wing is a question about somebody's family.",
+            "bn": "বর্ণনা এগিয়ে চলে। তিনি তাদের ফেরত পাঠালেন পরিবারের কাছে, তাদের শেখাতে, আর তাঁকে যেভাবে নামাজ পড়তে দেখেছে সেভাবে নামাজ পড়তে। তরুণেরা ফিরে যেতে চেয়েছিল, এমন কথা বর্ণনায় কোথাও নেই। তিনি নিজেই খেয়াল করলেন, বাড়িতে কে আছে জিজ্ঞেস করলেন, তারপর কাজ বুঝিয়ে দিয়ে যেতে দিলেন। ডানা নামানো এখানে কারও পরিবারের খোঁজ নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Question Turned on Us",
+          "bn": "এবার প্রশ্নটা আমাদের দিকে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then puts a question to his reader. Does it befit someone who believes in Allah and His Messenger, and claims to follow him and take him as an example, to be a burden on the Muslims, bad-tempered and unbending with them, hard of heart and coarse in speech? When such a person sees a sin in them, or bad manners, he shuns them, loathes them and hates them. Much harm has come of this treatment, as-Sa'di says, and much good has been left undone.",
+            "bn": "এরপর সা'দী পাঠকের সামনে একটা প্রশ্ন রাখেন। যে আল্লাহ ও তাঁর রাসূলের উপর ঈমান রাখে, তাঁর অনুসরণ করার, তাঁকে আদর্শ মানার দাবি করে, তাকে কি মানায় মুসলিমদের উপর বোঝা হয়ে থাকা? তাদের সঙ্গে বদমেজাজি আর একরোখা হওয়া, কঠিন মন আর কর্কশ মুখ নিয়ে চলা? এমন মানুষ কারও মধ্যে গুনাহ বা বেয়াদবি দেখলে তাকে ছেড়ে দূরে সরে যায়, তাকে অপছন্দ করে, ঘৃণা করে। সা'দী বলেন, এমন আচরণে অনেক ক্ষতি হয়েছে, আর অনেক কল্যাণ আটকে গেছে।"
+          },
+          {
+            "en": "He saw something further. Such a person despises anyone who does carry the noble Messenger's qualities, and accuses him of hypocrisy and flattery, while he counts himself complete and admires his own deeds. As-Sa'di puts it down to ignorance, and to Satan making it look fair to him. It is a warning for religious people, and it reaches a place we may never think to check: a harshness that feels like loyalty to the truth.",
+            "bn": "তিনি আরও কিছু দেখেছিলেন। সম্মানিত রাসূলের গুণগুলো যার মধ্যে আছে, এমন মানুষ তাকেই তুচ্ছ করে, তার গায়ে মুনাফিকি আর তোষামোদের অপবাদ দেয়। ওদিকে নিজেকে ভাবে পরিপূর্ণ, নিজের আমল দেখে নিজেই মুগ্ধ হয়। সা'দীর মতে এর মূলে আছে অজ্ঞতা, আর শয়তান জিনিসটা তার চোখে সুন্দর করে সাজিয়ে রেখেছে। সতর্কবাণীটা দ্বীনদার মানুষের জন্যই। এটা পৌঁছায় এমন এক জায়গায়, যা যাচাই করার কথা আমাদের মাথায়ই হয়তো আসে না: যে রূঢ়তাকে সত্যের প্রতি ভালোবাসা বলে মনে হয়।"
+          },
+          {
+            "en": "The rest is our own reflection. Almost everyone has somebody a step behind them: a child learning to pray, a new Muslim, a student, a friend coming back after years away. The order was given to the one who stood highest among them, and it was an order to come down. That may mean answering the same question a third time in the same voice, or asking someone, as he asked, whom they have left at home.",
+            "bn": "বাকিটা আমাদের নিজেদের ভাবনা। প্রায় সবারই কেউ না কেউ আছে, যে এক কদম পেছনে। নামাজ শিখছে এমন শিশু, নতুন মুসলিম, ছাত্র, কিংবা বহু বছর পর ফিরে আসা বন্ধু। আদেশটা দেওয়া হয়েছিল তাঁকে, যিনি তাদের মধ্যে সবার উপরে। আর আদেশটা ছিল নেমে আসার। তার মানে হতে পারে একই প্রশ্নের জবাব তৃতীয়বারও একই গলায় দেওয়া। অথবা তিনি যেমন জানতে চেয়েছিলেন, তেমনি কাউকে জিজ্ঞেস করা, বাড়িতে সে কাকে রেখে এসেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "26:216": {
     "sections": [
       {
