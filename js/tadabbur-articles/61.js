@@ -159,6 +159,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "61:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words of Weight",
+          "bn": "চার শব্দে কথার ওজন"
+        },
+        "p": [
+          {
+            "en": "Kabura maqtan 'inda-llahi an taqulu ma la taf'alun: great is it in hatefulness with Allah that you say what you do not do. The verse has nine Arabic words, and its last three, ma la taf'alun, have just been heard at the end of 61:2. That verse asked why. Whom it first addressed is told in the reflection on 61:2. What is new here is the opening four words.",
+            "bn": "কাবুরা মাকতান ইনদাল্লাহি আন তাকূলূ মা লা তাফআলূন: তোমরা যা কর না তা বলা আল্লাহর কাছে বড়ই ঘৃণার। আয়াতে আরবি শব্দ নয়টি। শেষের তিনটি, মা লা তাফআলূন, একটু আগেই ৬১:২ আয়াতের শেষে শোনা গেছে। সেখানে ছিল প্রশ্ন, কেন। কাদের প্রথম এ কথা বলা হয়েছিল, তা ৬১:২ আয়াতের আলোচনায় আছে। এখানে নতুন হলো শুরুর চারটি শব্দ।"
+          },
+          {
+            "en": "Ibn Kathir explains how the two verses join. The question in 61:2 was already a disapproval, and with these words, he writes, Allah emphasised that disapproval. As-Sa'di hears a question still sounding under the statement and puts it in two parts. Does this blameworthy state befit the believers? Or is it not among the greatest hatefulness with Allah that a servant should say what he does not do? The first asks who they are, the second before whom they stand.",
+            "bn": "দুই আয়াতের যোগসূত্র ইবন কাসীর বুঝিয়ে দেন। ৬১:২ আয়াতের প্রশ্নটাই ছিল আপত্তি, আর এই কথাগুলো দিয়ে আল্লাহ সেই আপত্তিকে আরও জোরালো করেছেন। সা'দী এ ঘোষণার ভেতরেও প্রশ্নের সুর শোনেন, আর তা দুই ভাগে সাজান। এমন নিন্দনীয় অবস্থা কি মুমিনদের মানায়? বান্দা যা করে না তা বলবে, এটা কি আল্লাহর কাছে সবচেয়ে বড় ঘৃণার কাজগুলোর একটি নয়? প্রথম প্রশ্ন মনে করিয়ে দেয় তারা কারা, দ্বিতীয়টি মনে করিয়ে দেয় তারা কার সামনে দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for the Unloved",
+          "bn": "মাকত শব্দের ভেতরের কথা"
+        },
+        "p": [
+          {
+            "en": "What is maqt? The Muyassar answers with bughd, hatred: great in hatred with Allah is it that you say with your tongues what you do not do. Al-Baghawi sets the two words side by side, maqt and bughd, and then gives the sense in a full sentence: Allah hates it with a severe hatred. Al-Qurtubi looks at the word itself. Maqt and maqata are both verbal nouns, he says, and a man is called maqit or mamqut when people do not love him.",
+            "bn": "মাকত কী? মুয়াসসার উত্তর দেয় বুগদ শব্দ দিয়ে, অর্থাৎ ঘৃণা: তোমরা যা কর না তা মুখে বলা আল্লাহর কাছে ঘৃণার দিক থেকে গুরুতর। বাগাভী মাকত আর বুগদ শব্দ দুটি পাশাপাশি রাখেন, তারপর পুরো বাক্যে অর্থটা বলেন: আল্লাহ এটাকে কঠিনভাবে ঘৃণা করেন। কুরতুবী তাকান শব্দটির দিকে। তিনি বলেন, মাকত ও মাকাতাহ দুটিই ক্রিয়ামূল। মানুষ যাকে ভালোবাসে না, তাকে বলা হয় মাকীত বা মামকূত।"
+          },
+          {
+            "en": "So the word is at home among people. It fits someone others have turned cold towards. The verse keeps the word and adds 'inda-llah, with Allah, and that changes whose regard is being measured. Among people an empty claim often succeeds. It earns a little admiration and is seldom checked. Someone may even be loved for the very sentence this verse calls hateful. That last thought is ours, not al-Qurtubi's.",
+            "bn": "শব্দটি তাই মানুষের সমাজেরই শব্দ। অন্যদের মন যার দিক থেকে উঠে গেছে, তাকে এ শব্দে চেনানো যায়। আয়াত শব্দটি রেখে সঙ্গে জুড়ে দেয় ইনদাল্লাহ, আল্লাহর কাছে। তখন আর মানুষের চোখে মাপা হচ্ছে না। মানুষের কাছে ফাঁকা দাবি প্রায়ই কাজে দেয়। একটু বাহবা মেলে, যাচাই করে কমই কেউ। আয়াত যে কথাকে ঘৃণার বলছে, ঠিক সে কথার জন্যই কেউ হয়তো মানুষের ভালোবাসা পাচ্ছে। শেষের এ ভাবনা আমাদের, কুরতুবীর নয়।"
+          },
+          {
+            "en": "The noun appears in four other verses, each with its own page. At 4:22 it describes a forbidden marriage, at 35:39 what disbelief adds to the disbelievers, at 40:10 a hatred greater than people's loathing of themselves, and at 40:35 disputing about the signs of Allah without authority. Beside these, a sentence that was never carried out looks small. The Qur'an uses the same noun for it. And what it calls hateful here is the saying. The verse hands no one permission to hate a person or call anyone by this word.",
+            "bn": "শব্দটি আরও চারটি আয়াতে আছে, প্রতিটির আলাদা আলোচনাও আছে। ৪:২২ আয়াতে তা এক নিষিদ্ধ বিয়ের বর্ণনা। ৩৫:৩৯ আয়াতে কুফর কাফিরদের জন্য যা বাড়ায়, তার নাম। ৪০:১০ আয়াতে এমন ঘৃণা, যা নিজেদের প্রতি মানুষের ঘৃণার চেয়েও বড়। ৪০:৩৫ আয়াতে দলিল ছাড়া আল্লাহর আয়াত নিয়ে বিতর্কের পরিণাম। এসবের পাশে কাজে না আসা একটা কথাকে ছোটই দেখায়। অথচ কুরআন তার জন্যও একই শব্দ আনে। আর এখানে ঘৃণার জিনিসটা হলো ওই বলা। কোনো মানুষকে ঘৃণা করার বা কারও গায়ে এ শব্দ সেঁটে দেওয়ার অনুমতি আয়াতটি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Subject Arrives Last",
+          "bn": "কী সেই জিনিস, শেষে জানা যায়"
+        },
+        "p": [
+          {
+            "en": "What exactly is great? The Arabic makes the listener wait for it. Al-Kisa'i, quoted by al-Qurtubi, says the clause an taqulu, that you say, is in the nominative, because kabura works like the verb in bi'sa rajulan akhuka, what a bad man your brother is. Al-Baghawi uses the same example, and at-Tabari reports it from some grammarians of Kufa. Al-Qurtubi also allows the clause to be a subject placed after its predicate, as if it said: your saying what you do not do is blameworthy.",
+            "bn": "গুরুতর জিনিসটা আসলে কী? আরবি বাক্য শ্রোতাকে একটু অপেক্ষায় রাখে। কুরতুবীর উদ্ধৃতিতে কিসাঈ বলেন, আন তাকূলূ অর্থাৎ 'তোমাদের বলা' অংশটি পেশের অবস্থানে আছে। কারণ কাবুরা এখানে কাজ করে 'বি'সা রাজুলান আখূকা' বাক্যের ক্রিয়াটির মতো, যার অর্থ তোমার ভাই কত মন্দ লোক। বাগাভীও একই উদাহরণ দেন, আর তাবারী তা আনেন কুফার কিছু ব্যাকরণবিদ থেকে। কুরতুবী আরেকটি পথও খোলা রাখেন: অংশটি উদ্দেশ্য, এসেছে বিধেয়ের পরে। যেন বলা হলো, তোমরা যা কর না তা বলা নিন্দনীয়।"
+          },
+          {
+            "en": "Then why is maqtan in the accusative? At-Tabari says the Arabists differed. Some grammarians of Basra took it as kabura maqtukum maqtan, your hatefulness is great as hatefulness. At-Tabari's own judgement is that the word specifies, as when one says kabura qawlan hadha-l-qawl, great as a saying is this saying. Al-Qurtubi likewise calls it a specification, and adds that some have called it a description of state. The reflection on 18:5 goes through the same question.",
+            "bn": "তাহলে মাকতান শব্দে যবর কেন? তাবারী জানান, আরবি ভাষাবিদেরা এখানে একমত নন। বসরার কিছু ব্যাকরণবিদ বাক্যটি ধরেছেন এভাবে: কাবুরা মাকতুকুম মাকতান, তোমাদের ঘৃণ্যতা ঘৃণা হিসেবে বিরাট। তাবারীর নিজের রায়, শব্দটি নির্দিষ্ট করে দেয় কোন দিক থেকে গুরুতর। যেমন বলা হয় কাবুরা কাওলান হাযাল কাওল, কথা হিসেবে এ কথা গুরুতর। কুরতুবীও একে নির্দিষ্টকারী বলেন, সঙ্গে জানান কেউ কেউ একে অবস্থার বর্ণনা বলেছেন। একই প্রশ্নের বিস্তারিত আলোচনা আছে ১৮:৫ আয়াতে।"
+          },
+          {
+            "en": "At-Tabari passes on a comparison with 40:35, where kabura maqtan stands with its subject hidden inside the verb, and the listener must look back for it. Here the subject is spoken aloud. The sentence opens with the verdict, names the One whose verdict it is, and only then says what has been judged. A first hearer learns that a thing is greatly hateful to Allah before learning that he may have done it that morning.",
+            "bn": "তাবারী ৪০:৩৫ আয়াতের সঙ্গে একটি তুলনা তুলে ধরেন। সেখানেও আছে কাবুরা মাকতান, কিন্তু কর্তা লুকিয়ে আছে ক্রিয়ার ভেতরে। শ্রোতাকে তা খুঁজতে পেছনে তাকাতে হয়। এখানে কর্তা মুখে উচ্চারিত। বাক্য শুরু হয় রায় দিয়ে, তারপর জানায় রায়টা কার, সবশেষে বলে কিসের রায়। প্রথমবার যে শুনছে, সে আগে জানে একটা জিনিস আল্লাহর কাছে বড়ই ঘৃণার। তারপর টের পায়, সেদিন সকালে হয়তো সে নিজেই তা করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Report At-Tabari Preferred",
+          "bn": "তাবারীর বিচারে কোন বর্ণনা এগিয়ে"
+        },
+        "p": [
+          {
+            "en": "Three accounts of the first listeners are told at 61:2: believers who had wished to know the dearest deed, men who claimed feats in battle they had not done, and, in Ibn Zayd's report, hypocrites who promised help falsely. Having listed them, at-Tabari says under 61:3 which he finds most fitting. It is the first: those who said they would do the dearest deed if they knew it, and then fell short once they did.",
+            "bn": "প্রথম শ্রোতা কারা ছিলেন, তা নিয়ে তিনটি বিবরণ ৬১:২ আয়াতের আলোচনায় আছে। এক, কিছু মুমিন, যারা সবচেয়ে প্রিয় আমলটি জানতে চেয়েছিলেন। দুই, যারা যুদ্ধে এমন বীরত্বের দাবি করত যা তারা দেখায়নি। তিন, ইবন যায়দের বর্ণনায়, মুনাফিকরা, যারা সাহায্যের মিথ্যা ওয়াদা দিত। সব বলার পর ৬১:৩ আয়াতে এসে তাবারী জানান কোনটি তাঁর কাছে বেশি মানানসই। সেটি প্রথমটি: যারা বলেছিলেন আল্লাহর সবচেয়ে প্রিয় আমল জানলে তা করতেন, তারপর জানার পর তা করতে গিয়ে পিছিয়ে পড়েন।"
+          },
+          {
+            "en": "He argues from the text. Allah addressed these words to believers, O you who have believed; had they come down about hypocrites, he says, those people would not have been called by that name or described with faith. He answers the second account as well. Had the people addressed described themselves as doing what they had never done, they would have been telling a deliberate lie, and that, he writes, was not the character of these people.",
+            "bn": "তাঁর যুক্তি আয়াতের শব্দ থেকেই। আল্লাহ এখানে মুমিনদের ডেকেছেন, হে যারা ঈমান এনেছ। মুনাফিকদের নিয়ে নাযিল হলে তাদের এ নামে ডাকা হতো না, ঈমানের গুণেও চেনানো হতো না। দ্বিতীয় বিবরণের জবাবও তিনি দেন। যাদের বলা হচ্ছে, তারা যদি না করা কাজ করেছি বলে দাবি করতেন, তবে তা হতো জেনেশুনে মিথ্যা বলা। আর সেটা, তিনি লেখেন, এ মানুষগুলোর স্বভাব ছিল না।"
+          },
+          {
+            "en": "What were they doing, then, when they spoke? They were hoping, at-Tabari answers. They expected that if they knew the deed they would do it. When they came to know, the strength of some weakened before what they had hoped to carry out, while others were strong and carried it out, and theirs was the merit and the honour. Ibn Kathir notes that this is Ibn Jarir's choice, that is, at-Tabari's. The other accounts keep their own narrators, Qatada, ad-Dahhak and Ibn Zayd, and this page does not rule between them.",
+            "bn": "তাহলে কথাটা বলার সময় তারা কী করছিলেন? তাবারীর উত্তর, তারা আশা করছিলেন। ভেবেছিলেন আমলটা জানলে করে ফেলবেন। জানার পর কারও কারও শক্তি সেই আশা করা কাজের সামনে দুর্বল হয়ে পড়ল। অন্যরা শক্ত থেকে তা করে দেখালেন, আর মর্যাদা ও সম্মান হলো তাদেরই। ইবন কাসীর জানান, এটিই ইবন জারীরের অর্থাৎ তাবারীর পছন্দ করা মত। বাকি বিবরণগুলোরও নিজ নিজ বর্ণনাকারী আছেন, কাতাদা, দাহহাক ও ইবন যায়দ। কোনটি ঠিক, এ লেখা সে ফয়সালা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Easy to Wish From Afar",
+          "bn": "দূর থেকে চাওয়া সহজ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets two other passages beside this verse. Most scholars, he says, took the words to have come down when people wished that striving were made obligatory on them, and some drew back once it was. He compares 4:77, where people told to restrain their hands are then commanded to fight, and a party of them fears people. He also compares 47:20, where believers ask for a surah, and when it comes and mentions fighting, those with disease in their hearts stare like someone fainting at death.",
+            "bn": "ইবন কাসীর এ আয়াতের পাশে আরও দুটি জায়গা রাখেন। তিনি বলেন, অধিকাংশ আলিমের মতে লোকেরা চেয়েছিল তাদের উপর জিহাদ ফরয হোক, আর ফরয হওয়ার পর কেউ কেউ পিছিয়ে যায়। কথাগুলো তখনই নাযিল হয়। তুলনায় তিনি আনেন ৪:৭৭, যেখানে হাত গুটিয়ে রাখতে বলা লোকদের উপর পরে যুদ্ধ ফরয হলে তাদের একদল মানুষকে ভয় পেতে থাকে। আনেন ৪৭:২০ আয়াতও। সেখানে মুমিনরা চায় একটি সূরা নাযিল হোক। তারপর যুদ্ধের কথা নিয়ে তা এলে যাদের অন্তরে রোগ আছে তারা মৃত্যুর ঘোরে পড়া মানুষের মতো তাকিয়ে থাকে।"
+          },
+          {
+            "en": "The likeness should not be pressed too far. The commentators disagree about who the party in 4:77 was, as its own reflection shows, and 47:20 speaks of diseased hearts, which 61:3 does not. What they share is a thing asked for at a distance and felt differently up close. All three describe a community at its own hour. They call no reader to fight, and they license nothing against any living person or community.",
+            "bn": "মিলটাকে বেশি দূর টানা ঠিক নয়। ৪:৭৭ আয়াতের সেই দল কারা, তা নিয়ে তাফসীরকারদের মতভেদ আছে, সেখানকার আলোচনায় তা দেখা যাবে। আর ৪৭:২০ আয়াতে আছে রোগগ্রস্ত অন্তরের কথা, যা ৬১:৩ আয়াতে নেই। মিল শুধু এখানে: দূর থেকে যা চাওয়া হয়েছিল, কাছে এলে তা অন্য রকম লাগে। তিনটিই একটি সমাজের নিজস্ব এক সময়ের বর্ণনা। কোনো পাঠককে এগুলো যুদ্ধে ডাকে না, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mother, a Child, Some Dates",
+          "bn": "মা, শিশু আর কয়টি খেজুর"
+        },
+        "p": [
+          {
+            "en": "Under this verse Ibn Kathir also brings a scene from inside a home. Abu Dawud records it (4991) from 'Abdullah ibn 'Amir (RA): \"My mother called me one day when the Messenger of Allah (ﷺ) was sitting in our house. She said: Come here and I shall give you something. The Messenger of Allah (ﷺ) asked her: What did you intend to give him? She replied: I intended to give him some dates. The Messenger of Allah (ﷺ) said: If you were not to give him anything, a lie would be recorded against you.\"",
+            "bn": "এ আয়াতে ইবন কাসীর ঘরের ভেতরের একটি দৃশ্যও আনেন। আবূ দাউদ (৪৯৯১) তা বর্ণনা করেন আবদুল্লাহ ইবন আমির (রাঃ) থেকে: \"একদিন মা আমাকে ডাকলেন, রাসূলুল্লাহ ﷺ তখন আমাদের ঘরে বসা। মা বললেন, এদিকে এসো, তোমাকে একটা জিনিস দেব। রাসূলুল্লাহ ﷺ তাঁকে জিজ্ঞেস করলেন, তুমি তাকে কী দিতে চেয়েছিলে? মা বললেন, তাকে খেজুর দিতে চেয়েছিলাম। রাসূলুল্লাহ ﷺ তাঁকে বললেন, শোনো, তুমি যদি তাকে কিছু না দিতে, তবে তোমার নামে একটি মিথ্যা লেখা হতো।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Two limits should be stated. Abu Dawud gives no grading with it, and his chain passes through a man it leaves unnamed, a freedman of 'Abdullah ibn 'Amir. Nor does the narration mention 61:3; it is Ibn Kathir who places it here, citing Ahmad and Abu Dawud. His placing still tells us how he hears the verse. Beside battlefields and public pledges, he finds room under it for a few words said to a child at home.",
+            "bn": "দুটি সীমা বলে রাখা দরকার। আবূ দাউদ এর সঙ্গে কোনো মান উল্লেখ করেননি, আর তাঁর সনদে এমন একজন আছেন যার নাম বলা হয়নি, তিনি আবদুল্লাহ ইবন আমিরের এক আযাদকৃত ব্যক্তি। বর্ণনাটিতে ৬১:৩ আয়াতের কথাও নেই। আহমাদ ও আবূ দাউদের সূত্র দিয়ে ইবন কাসীরই একে এখানে এনেছেন। তবু এখানে আনা থেকে বোঝা যায় আয়াতটি তিনি কীভাবে শোনেন। যুদ্ধের ময়দান আর প্রকাশ্য অঙ্গীকারের পাশে তিনি জায়গা দেন ঘরে এক শিশুকে বলা কয়েকটি কথাকেও।"
+          },
+          {
+            "en": "She was asked what she had meant to give, and she had an answer ready: dates. There was a deed behind her words. Ma'arif al-Qur'an, in the ruling told at 61:2, applies 61:3 to a claim made with no intention of acting on it, and a parent's small promises are an easy place to lose the intention. A child can seldom hold us to what we said. That makes a child, as we read it, a fair test of our word.",
+            "bn": "মাকে জিজ্ঞেস করা হয়েছিল তিনি কী দেওয়ার কথা ভেবেছিলেন, আর উত্তর তাঁর তৈরিই ছিল: খেজুর। কথার পেছনে কাজ ছিল। ৬১:২ আয়াতের আলোচনায় মাআরিফুল কুরআনের যে বিধান এসেছে, তাতে ৬১:৩ সেই দাবির কথা বলে যার পেছনে করার নিয়তই নেই। সন্তানকে দেওয়া ছোট ছোট কথায় এ নিয়ত হারিয়ে ফেলা সহজ। শিশু তো আমাদের কথা ধরে বসে থাকতে পারে না। আমাদের মনে হয়, তাই শিশুকে দেওয়া কথাতেই আমাদের কথার আসল পরীক্ষা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Can a Promise Be Enforced?",
+          "bn": "ওয়াদা কি আদায় করা যায়?"
+        },
+        "p": [
+          {
+            "en": "The reflection on 61:2 reports early scholars who held every promise binding. Under 61:3 Ibn Kathir adds two other positions. Malik held that a promise must be kept when the other person takes on a cost because of it. If someone says, marry, and you will have so much from me each day, and the man marries, the payment is due for as long as he stays married, because a human being's right is now attached to it. The majority held that keeping a promise is not obligatory in any case, and read the verse as about the wish for striving.",
+            "bn": "৬১:২ আয়াতের আলোচনায় এমন আলিমদের কথা আছে, যাদের মতে সব ওয়াদাই পালন করা ওয়াজিব। ৬১:৩ আয়াতে ইবন কাসীর আরও দুটি মত জানান। মালিকের মতে, ওয়াদার কারণে অন্যজনের ঘাড়ে খরচ চাপলে তা পূরণ করা ওয়াজিব। কেউ বলল, বিয়ে কর, রোজ তোমাকে এত দেব। সে বিয়ে করল। যত দিন সে বিবাহিত, তত দিন তা দিতে হবে, কারণ এখন এর সঙ্গে মানুষের হক জড়িয়ে গেছে। অধিকাংশের মতে ওয়াদা পূরণ কোনো অবস্থাতেই ওয়াজিব নয়। আয়াতটিকে তারা ধরেছেন জিহাদ চাওয়ার সেই ঘটনা নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi adds one line from another corner of the law. The verse may be cited, he says, for the duty of fulfilling what a person binds on himself in stubbornness and anger, according to one of ash-Shafi'i's two statements. The jurists differ, then, over what may be required of someone who gave his word, and a person with a real case should ask a scholar. How the words stand with Allah is another question, and a reader can ask it of himself today.",
+            "bn": "কুরতুবী ফিকহের আরেক প্রান্ত থেকে একটি কথা যোগ করেন। জেদ আর রাগের মাথায় মানুষ নিজের উপর যা বাধ্যতামূলক করে নেয়, তা পূরণ করা যে ওয়াজিব, এর পক্ষে আয়াতটি দলিল হতে পারে। এটি শাফিঈর দুটি মতের একটি অনুযায়ী। কথা দেওয়া মানুষের কাছ থেকে কতটা দাবি করা যায়, তা নিয়ে ফকীহদের মতভেদ তাই আছে। কারও বাস্তব সমস্যা থাকলে আলিমের কাছে যাওয়া উচিত। আল্লাহর কাছে কথাটার অবস্থান কী, সেটা আলাদা প্রশ্ন। পাঠক আজই নিজেকে তা করতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First Towards the Good",
+          "bn": "উপদেশদাতা আগে নিজে এগোবেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws a duty out of the verse. Because of this, he writes, whoever commands good should be the first of people to hasten to it, and whoever forbids evil should be the furthest of people from it. He supports it with two verses. One is 2:44, do you order people to righteousness and forget yourselves. The other is the word of Shu'ayb (AS) to his people in 11:88, that he did not want to do behind them the very thing he was forbidding them.",
+            "bn": "সা'দী আয়াতটি থেকে একটি দায়িত্ব বের করেন। তিনি লেখেন, এ কারণেই যে ভালো কাজের আদেশ দেয়, সে কাজে তারই সবার আগে ছুটে যাওয়া উচিত। আর যে মন্দ থেকে নিষেধ করে, তা থেকে তারই সবচেয়ে দূরে থাকা উচিত। সমর্থনে তিনি দুটি আয়াত আনেন। একটি ২:৪৪: তোমরা কি মানুষকে নেক কাজের আদেশ দাও আর নিজেদের ভুলে যাও? অন্যটি ১১:৮৮, যেখানে শুআইব (আঃ) তাঁর জাতিকে বলেন, যা থেকে তিনি তাদের নিষেধ করছেন, নিজে তা করতে তিনি চান না।"
+          },
+          {
+            "en": "Should someone who falls short then keep quiet? As-Sa'di's sentence does not say so: it asks the adviser to move first, and leaves the advice standing. Ma'arif al-Qur'an holds that the verse concerns claims about oneself and not the call to good, and that a person lax in a good deed should not give up urging it. Early voices who felt this differently are at 61:2 and 2:44. A parent who struggles with the dawn prayer can still wake a child for it.",
+            "bn": "তাহলে যার নিজের ঘাটতি আছে, সে কি চুপ থাকবে? সা'দীর বাক্য তা বলে না। তিনি চান উপদেশদাতা আগে নিজে এগোন, উপদেশ বন্ধ করতে বলেন না। মাআরিফুল কুরআনের মতে আয়াতটি নিজের সম্পর্কে দাবি নিয়ে, ভালো কাজের দিকে ডাকা নিয়ে নয়। কোনো নেক কাজে কেউ ঢিলে হলেও অন্যকে তা করতে বলা তার ছেড়ে দেওয়া উচিত নয়। আগের যুগের যারা বিষয়টির ভার অন্যভাবে অনুভব করেছেন, তাদের কথা আছে ৬১:২ ও ২:৪৪ আয়াতের আলোচনায়। ফজরে উঠতে যে বাবা-মায়ের কষ্ট হয়, তারাও সন্তানকে নামাযের জন্য ডাকতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hated Here, Loved Next",
+          "bn": "ঘৃণার পরেই ভালোবাসার কথা"
+        },
+        "p": [
+          {
+            "en": "The next verse begins inna-llaha yuhibbu, indeed Allah loves. So the surah sets what He hates beside what He loves: words with no deed behind them, then a deed in which people hold their place together. The reflection on 61:4 takes up that picture. Read in order, the two verses do more than reproach: they move the listener from a sentence that came to nothing towards something that can be done.",
+            "bn": "পরের আয়াত শুরু হয় ইন্নাল্লাহা ইউহিব্বু দিয়ে: নিশ্চয়ই আল্লাহ ভালোবাসেন। সূরাটি তাই তাঁর কাছে যা ঘৃণার আর যা প্রিয়, দুটিকে পাশাপাশি রাখে। আগে এমন কথা, যার পেছনে কাজ নেই। তারপর এমন কাজ, যেখানে মানুষ একসঙ্গে নিজ নিজ জায়গায় অটল। সে ছবির আলোচনা ৬১:৪ আয়াতে আছে। পরপর পড়লে দেখা যায়, আয়াত দুটি শুধু ভর্ৎসনা করে না। কাজে না আসা কথা থেকে শ্রোতাকে নিয়ে যায় করার মতো কিছুর দিকে।"
+          },
+          {
+            "en": "For most of us the verse will be tested in small sentences. I will send it tonight. I have stopped doing that. Call me any time. Take the last few you said and ask whether an intention lay under each. Where it did, go and do the thing while it is still wanted. Where it did not, go back and say honestly that you will not manage it. That is hard to say, but your deeds will agree with it.",
+            "bn": "আমাদের বেশির ভাগের জন্য এ আয়াতের পরীক্ষা হবে ছোট ছোট কথায়। আজ রাতেই পাঠিয়ে দেব। ওটা আমি ছেড়ে দিয়েছি। যখন খুশি ফোন করবেন। শেষ কয়েকটা কথা মনে করুন, প্রতিটিকে জিজ্ঞেস করুন এর নিচে সত্যিই নিয়ত ছিল কি না। থাকলে দরকার ফুরানোর আগেই কাজটা করে ফেলুন। না থাকলে ফিরে গিয়ে সোজা বলে দিন, আমি পারব না। কথাটা বলা কঠিন। তবে এ কথার সঙ্গে আপনার কাজের অমিল থাকবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "61:4": {
     "sections": [
       {

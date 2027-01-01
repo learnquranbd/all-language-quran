@@ -76321,6 +76321,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nobody else's wrong can decide what you believe; ask Allah first for nearness to Him, and ask Him without shame to bring you out of harm.",
     "lessonBn": "অন্যের অন্যায় আপনার ঈমান ঠিক করে দিতে পারে না। আল্লাহর কাছে আগে তাঁর নৈকট্য চান, আর ক্ষতি থেকে মুক্তি চাইতে লজ্জা পাবেন না।"
+  },
+  "61:3": {
+    "reflectionEn": "The verse before this one asked a question. This one does not wait for our answer. It tells us what an empty claim weighs with Allah: great in hatefulness. It is not describing a crime that people would gather to condemn. It is describing a sentence, easily said, with no deed behind it. I will call you tomorrow. I always pray for you. I have given that up. People forget such sentences within the hour, and may even like us better for them. The verse weighs them somewhere else. There are two honest ways out: I can go and do what I said, or I can stop saying it. Which of my sentences from this week is still waiting for its deed?",
+    "reflectionBn": "আগের আয়াতে ছিল প্রশ্ন। এ আয়াত আমাদের উত্তরের জন্য বসে থাকে না। ফাঁকা দাবির ওজন আল্লাহর কাছে কত, সোজা জানিয়ে দেয়: বড়ই ঘৃণার। এমন কোনো অপরাধের কথা এখানে নেই, যা দেখে লোকে জড়ো হয়ে ছি ছি করবে। কথা হচ্ছে সহজে বলে ফেলা একটা বাক্য নিয়ে, যার পেছনে কোনো কাজ নেই। কাল ফোন করব। আপনার জন্য সব সময় দোয়া করি। ওটা আমি ছেড়ে দিয়েছি। মানুষ এসব কথা এক ঘণ্টায় ভুলে যায়, শুনে হয়তো আমাদের একটু বেশিই পছন্দ করে। আয়াতটি কথাগুলো মাপে অন্য এক পাল্লায়। সৎ পথ এখানে দুটি: যা বলেছি তা গিয়ে করে ফেলা, নয়তো বলা বন্ধ করা। এ সপ্তাহে বলা আমার কোন কথাটা এখনো কাজের অপেক্ষায় পড়ে আছে?",
+    "pointsEn": [
+      "What did I tell someone I would do this week, and have I done it or quietly hoped they would forget?",
+      "Which good habit do I speak of as mine, though I left it long ago?",
+      "When I say something to please people, do I stop to ask how it stands with Allah?",
+      "Do I keep my word to a child as carefully as I keep it to someone who can hold me to it?",
+      "Is there a promise I should withdraw honestly today, because I know I will not carry it out?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কাকে কী করে দেব বলেছিলাম? করেছি, নাকি মনে মনে চাইছি সে ভুলে যাক?",
+      "কোন ভালো অভ্যাসের কথা আমি এখনো নিজের বলে বলি, অথচ তা ছেড়ে দিয়েছি বহু আগে?",
+      "মানুষকে খুশি করতে যখন কিছু বলি, তখন কি একবার ভাবি আল্লাহর কাছে কথাটা কেমন?",
+      "যে আমাকে ধরতে পারবে তাকে দেওয়া কথা যতটা যত্নে রাখি, একটা শিশুকে দেওয়া কথা কি ততটা যত্নে রাখি?",
+      "এমন কোনো ওয়াদা কি আছে, যা রাখতে পারব না জানি, তাই আজই সৎভাবে ফিরিয়ে নেওয়া উচিত?"
+    ],
+    "lessonEn": "Weigh a sentence before you say it by what it is worth with Allah, then either do what you said or leave it unsaid.",
+    "lessonBn": "মুখ খোলার আগে ভাবুন আল্লাহর কাছে কথাটার ওজন কত। তারপর যা বলেছেন তা করুন, নয়তো কথাটা না বলাই থাক।"
   }
 };
 
