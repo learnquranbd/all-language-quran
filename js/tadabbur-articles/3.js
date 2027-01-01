@@ -6943,6 +6943,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:80": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nor Would He Send You Elsewhere",
+          "bn": "অন্য কারও দিকেও পাঠাবেন না"
+        },
+        "p": [
+          {
+            "en": "Wa la ya'murakum an tattakhidhu l-mala'ikata wa-n-nabiyyina arbaban: nor would he order you to take the angels and the prophets as lords. The reflection on 3:79 follows the first half of this thought: no human given the Book and prophethood would turn to people and say, be servants to me. But could he ask nothing for himself, and yet point people towards some other holy being? This verse, thirteen words in Arabic, answers that.",
+            "bn": "ওয়ালা ইয়া'মুরাকুম আন তাত্তাখিযুল মালাইকাতা ওয়ান নাবিয়্যীনা আরবাবা: আর তিনি তোমাদের এ আদেশও দেবেন না যে তোমরা ফেরেশতা ও নবীদের রব বানিয়ে নাও। কথাটার প্রথম অংশ ৩:৭৯ আয়াতের আলোচনায় আছে। যে মানুষ কিতাব ও নবুয়ত পেয়েছেন, তিনি মানুষকে বলবেন না, তোমরা আমার বান্দা হও। কিন্তু তিনি কি নিজের জন্য কিছু না চেয়ে মানুষকে অন্য কোনো পবিত্র সত্তার দিকে পাঠাতে পারেন? আরবিতে তেরো শব্দের এ আয়াত তারই জবাব।"
+          },
+          {
+            "en": "As-Sa'di names the step: ta'mim ba'da takhsis, a general statement after a particular one. First came the prophet's own self, and now everyone. He does not order you to worship him, as-Sa'di writes, nor to worship any creature, whether angels, prophets or others. Ibn Kathir says the same with two examples, neither a prophet who was sent nor an angel brought near. The verse names the most honoured of creation. If lordship is not theirs, it is hard to imagine whose it could be besides Allah's.",
+            "bn": "এই ধাপটির একটা নাম দেন সা'দী: তা'মীম বা'দা তাখসীস, বিশেষ কথার পর সাধারণ কথা। আগে এসেছে নবীর নিজের প্রসঙ্গ, এবার সবার। সা'দী লেখেন, তিনি তোমাদের নিজের ইবাদত করতে বলেন না, কোনো সৃষ্টির ইবাদত করতেও বলেন না, সে ফেরেশতা হোক, নবী হোক বা অন্য কেউ। ইবন কাসীরও একই কথা বলেন দুটি উদাহরণ দিয়ে: প্রেরিত কোনো নবীও নন, নৈকট্যপ্রাপ্ত কোনো ফেরেশতাও নন। সৃষ্টির মধ্যে সবচেয়ে সম্মানিতদের নামই আয়াতে এসেছে। রব হওয়া যদি তাঁদেরও না সাজে, তবে আল্লাহ ছাড়া আর কার সাজবে?"
+          },
+          {
+            "en": "Arbab is the plural of rabb, lord. At-Tabari explains it here as gods who are worshipped besides Allah, and al-Muyassar likewise has lords whom you worship besides Allah. So the word here concerns worship, not the respect owed to an angel or a prophet. The same plural stands in 3:64 and 9:31, where the commentators also speak of obeying people against Allah; the reflections on those two verses take up that side of it.",
+            "bn": "আরবাব শব্দটি রব-এর বহুবচন। তাবারী এখানে এর ব্যাখ্যা করেন: এমন উপাস্য, আল্লাহকে ছেড়ে যাদের ইবাদত করা হয়। মুয়াসসারও বলে, এমন রব, আল্লাহকে ছেড়ে তোমরা যাদের ইবাদত করবে। অর্থাৎ এখানে শব্দটির বিষয় ইবাদত, ফেরেশতা বা নবীর প্রাপ্য সম্মান নয়। একই বহুবচন আছে ৩:৬৪ ও ৯:৩১ আয়াতেও। সেখানে মুফাসসিররা আল্লাহর অবাধ্য হয়ে মানুষের কথা মানার প্রসঙ্গও এনেছেন। সে দিকটি ওই দুই আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fatha or Damma on the Ra",
+          "bn": "এক হরকতে বাক্য দুই রকম"
+        },
+        "p": [
+          {
+            "en": "The reciters differ over a single vowel at the end of the verb. Ibn 'Amir, 'Asim and Hamza read wa la ya'murakum, with a fatha on the ra; al-Qurtubi and al-Baghawi both list them, and al-Baghawi adds Ya'qub. The rest read wa la ya'murukum, with a damma. Al-Qurtubi names among these Abu 'Amr, al-Kisa'i and the people of the two sanctuaries. At-Tabari describes the same division by region: the damma for most of the Hijaz and Madinah, the fatha for some of Kufa and Basra.",
+            "bn": "ক্রিয়াটির শেষের একটিমাত্র হরকত নিয়ে কারীদের পাঠ আলাদা। ইবন আমির, আসিম ও হামযা পড়েন 'ওয়ালা ইয়া'মুরাকুম', রা অক্ষরে যবর দিয়ে। কুরতুবী ও বাগাভী দুজনেই এই নামগুলো দেন, আর বাগাভী যোগ করেন ইয়াকুবের নাম। বাকিরা পড়েন 'ওয়ালা ইয়া'মুরুকুম', রা অক্ষরে পেশ দিয়ে। এঁদের মধ্যে কুরতুবী আবু আমর, কিসাঈ এবং দুই হারামের অধিবাসীদের নাম নেন। তাবারী একই ভাগ দেখান এলাকা ধরে। পেশ পড়েন হিজায ও মদীনার বেশিরভাগ কারী, যবর পড়েন কুফা ও বসরার কেউ কেউ।"
+          },
+          {
+            "en": "With the fatha, the verb leans on the verse before. At-Tabari spells it out: it is not for a human whom Allah gives the Book to say to people, be my servants, nor is it for him to order you to take the angels and prophets as lords. With the damma, the earlier statement is complete and a new sentence begins: and he does not order you. The first says it could never be his place; the second reports that it does not happen.",
+            "bn": "যবর পড়লে ক্রিয়াটি আগের আয়াতের সঙ্গে জুড়ে যায়। তাবারী পুরোটা খুলে দেখান: আল্লাহ যে মানুষকে কিতাব দিয়েছেন, তাঁর জন্য শোভন নয় মানুষকে বলা যে আমার বান্দা হও, আর এটাও শোভন নয় যে তিনি তোমাদের ফেরেশতা ও নবীদের রব বানাতে আদেশ দেবেন। পেশ পড়লে আগের কথা শেষ, এবার নতুন কথা শুরু: আর তিনি তোমাদের আদেশ দেন না। প্রথম পাঠ বলে, এ কাজ তাঁর হতেই পারে না। দ্বিতীয় পাঠ জানায়, এমনটা ঘটে না।"
+          },
+          {
+            "en": "At-Tabari prefers the fatha, and his reason comes from the setting. The passage, he says, came down because of people who asked the Messenger of Allah ﷺ whether he wanted them to worship him, so both halves belong to one reply. Al-Qurtubi also mentions that question as support for the fatha, and then gives an argument for the damma as well. The occasion itself is told, with its chain, in the reflection on 3:79. Both readings are left side by side here.",
+            "bn": "তাবারী যবরের পাঠকে এগিয়ে রাখেন, আর কারণটা নেন প্রেক্ষাপট থেকে। তাঁর কথায়, কিছু লোক আল্লাহর রাসূল ﷺ-কে জিজ্ঞেস করেছিল, তিনি কি চান তারা তাঁর ইবাদত করুক? আয়াত এসেছে তাদের কারণে, তাই দুই অংশ মিলে একটিই জবাব। কুরতুবীও যবরের সমর্থনে এ প্রশ্নের কথা আনেন, তারপর পেশের পক্ষেও একটি যুক্তি দেন। ঘটনাটি সনদের কথাসহ ৩:৭৯ আয়াতের আলোচনায় বলা আছে। দুটি পাঠই এখানে পাশাপাশি থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is It That Never Orders?",
+          "bn": "কে এমন আদেশ দেন না?"
+        },
+        "p": [
+          {
+            "en": "The vowel also affects who the 'he' is. For those who read the damma, al-Qurtubi takes the pronoun back to Allah: and Allah does not order you to take them as lords. He reports this from Makki, and says that Sibawayh and az-Zajjaj held it too. Al-Baghawi explains the damma the same way. Both then record a second view from Ibn Jurayj and a group: Muhammad ﷺ does not order you. At-Tabari has Ibn Jurayj's words with a chain, and he too describes the damma reading as a report about the Prophet ﷺ.",
+            "bn": "এই 'তিনি' কে, হরকতের সঙ্গে সে উত্তরও বদলায়। যাঁরা পেশ পড়েন, তাঁদের পাঠে কুরতুবী সর্বনামটি ফেরান আল্লাহর দিকে: আল্লাহ তোমাদের আদেশ দেন না যে তাদের রব বানাও। কথাটি তিনি আনেন মাক্কী থেকে, আর বলেন সীবাওয়াইহ ও যাজ্জাজেরও এই মত। বাগাভীও পেশের ব্যাখ্যা এভাবেই করেন। এরপর দুজনেই ইবন জুরাইজ ও একদলের দ্বিতীয় মত আনেন: মুহাম্মাদ ﷺ তোমাদের এ আদেশ দেন না। ইবন জুরাইজের কথাটি তাবারীতে সনদসহ আছে। পেশের পাঠকে তিনিও নবী ﷺ সম্পর্কে একটি সংবাদ হিসেবে বোঝেন।"
+          },
+          {
+            "en": "With the fatha, the pronoun returns to the human of 3:79. Al-Qurtubi writes that this means 'Isa and 'Uzayr (AS), while at-Tabari applies it to the Prophet Muhammad ﷺ, and al-Muyassar keeps it open: it was not for any of them. On al-Qurtubi's reading the verse speaks in defence of two honoured servants. No such order ever came from them. Whichever name is chosen, this command has no sender, in heaven or among the prophets.",
+            "bn": "যবর পড়লে সর্বনামটি ফেরে ৩:৭৯ আয়াতের সেই মানুষটির দিকে। কুরতুবী লেখেন, এর অর্থ ঈসা ও উযাইর (আঃ)। তাবারী কথাটি প্রয়োগ করেন নবী মুহাম্মাদ ﷺ-এর উপর। মুয়াসসার খোলা রাখে: তাঁদের কারও জন্যই এ শোভন ছিল না। কুরতুবীর পাঠে আয়াতটি দুজন সম্মানিত বান্দার পক্ষে কথা বলে। এমন আদেশ তাঁদের কাছ থেকে কখনো আসেনি। নাম যেটাই ধরা হোক, এ আদেশের কোনো প্রেরক নেই, আসমানেও না, নবীদের মধ্যেও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Honour Crosses a Line",
+          "bn": "সম্মান যখন সীমা ছাড়ায়"
+        },
+        "p": [
+          {
+            "en": "Why name angels and prophets in particular? Al-Baghawi answers from history. He points to Quraysh and the Sabians, who said that the angels were daughters of Allah, and to what was said among Jews and Christians about 'Uzayr and the Messiah (AS). Al-Qurtubi mentions Christians who honour the prophets and the angels until they make them lords. His verb is yu'azzimun, they honour, they hold great. In his description the trouble starts with something good, reverence, which is then carried past its limit.",
+            "bn": "বিশেষ করে ফেরেশতা আর নবীদের নাম কেন? বাগাভী উত্তর দেন ইতিহাস থেকে। তিনি কুরাইশ ও সাবিয়ীদের কথা বলেন, যারা বলত ফেরেশতারা আল্লাহর কন্যা। আর বলেন উযাইর ও মাসীহ (আঃ) সম্পর্কে ইহুদি ও খ্রিস্টানদের মধ্যে যা বলা হয়েছিল তার কথা। কুরতুবী উল্লেখ করেন এমন খ্রিস্টানদের, যারা নবী ও ফেরেশতাদের সম্মান করতে করতে শেষে তাঁদের রব বানিয়ে ফেলে। তাঁর ক্রিয়াটি ইউআযযিমূন, তারা বড় করে দেখে। এ বর্ণনায় গোলমালের শুরু ভক্তির মতো ভালো একটা জিনিস থেকে, যা পরে সীমা ছাড়িয়ে যায়।"
+          },
+          {
+            "en": "These are the commentators' descriptions of certain beliefs, and the verse weighs the belief, not the worth of anyone's neighbour. It licenses nothing against any Jew, Christian or other person or community living today: no insult, no harm and no mockery of what they hold dear. It clears the angels and the prophets of all blame. And it says you, so the first people it asks to take care are those listening to it, ourselves included.",
+            "bn": "এগুলো কিছু বিশ্বাস সম্পর্কে তাফসীরকারদের বর্ণনা। আয়াতটি ওজন করে বিশ্বাসকে, কারও প্রতিবেশীর মর্যাদাকে নয়। আজকের কোনো ইহুদি, খ্রিস্টান বা অন্য কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। অপমান নয়, ক্ষতি নয়, তাদের প্রিয় জিনিস নিয়ে ঠাট্টাও নয়। ফেরেশতা ও নবীদের আয়াত নির্দোষ বলেই জানায়। আর কথাটা বলা হয়েছে 'তোমাদের' সম্বোধন করে। তাই সবার আগে সাবধান হতে বলা হচ্ছে তাদের, যারা এ আয়াত শুনছে। আমরাও তাদের মধ্যে আছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Expecting Only No",
+          "bn": "যে প্রশ্নের উত্তর শুধুই না"
+        },
+        "p": [
+          {
+            "en": "A-ya'murukum bi-l-kufri ba'da idh antum muslimun: would he order you to disbelief after you had submitted? Al-Qurtubi and al-Baghawi both hear denial and astonishment in the question, and al-Baghawi adds its plain sense: he does not say this. At-Tabari writes that such a thing will never come from him, and as-Sa'di that it cannot even be imagined of anyone whom Allah has favoured with prophethood. Ibn Kathir gives the reasoning: whoever calls to the worship of other than Allah has called to disbelief, and the prophets command only faith.",
+            "bn": "আ-ইয়া'মুরুকুম বিলকুফরি বা'দা ইয আনতুম মুসলিমূন: তোমরা আত্মসমর্পণ করার পর তিনি কি তোমাদের কুফরির আদেশ দেবেন? কুরতুবী ও বাগাভী দুজনেই এ প্রশ্নে অস্বীকার ও বিস্ময়ের সুর শোনেন। বাগাভী সোজা অর্থটাও বলে দেন: তিনি এ কথা বলেন না। তাবারী লেখেন, তাঁর কাছ থেকে এমন কিছু কখনোই আসবে না। সা'দী বলেন, আল্লাহ যাঁকে নবুয়ত দিয়ে অনুগ্রহ করেছেন, তাঁর বেলায় এ কথা কল্পনাও করা যায় না। যুক্তিটা দেন ইবন কাসীর: যে আল্লাহ ছাড়া অন্যের ইবাদতের দিকে ডাকে, সে কুফরির দিকেই ডাকল, আর নবীরা আদেশ দেন শুধু ঈমানের।"
+          },
+          {
+            "en": "Who are the muslimun of this question? At-Tabari and al-Muyassar hear a wide address, O people. At-Tabari explains the word by what it describes: you who yield to Him in obedience and humble yourselves to Him in servitude. Neither of them narrows it to a named group. Heard that way, the question reaches anyone who has said yes to Allah and is then invited, in the name of someone holy, to take it back.",
+            "bn": "এ প্রশ্নে মুসলিমূন কারা? তাবারী ও মুয়াসসার এখানে শোনেন এক ব্যাপক ডাক: হে মানুষ। শব্দটিকে তাবারী বোঝান তার অর্থ দিয়ে: তোমরা যারা আনুগত্যে তাঁর কাছে নত, দাসত্বে তাঁর সামনে বিনীত। দুজনের কেউই একে নির্দিষ্ট কোনো দলের নামে সীমিত করেননি। এভাবে শুনলে প্রশ্নটা তাদের সবার কাছে পৌঁছায়, যারা আল্লাহকে হ্যাঁ বলেছে, আর তারপর কোনো পবিত্র মানুষের নাম করে যাদের সেই হ্যাঁ ফিরিয়ে নিতে ডাকা হয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 3:79 to 3:84 together, argues from the way trust is given. A government choosing an envoy looks at whether he understands its policy and whether he will be loyal to it, and it may still misjudge him. With Allah no such misjudgement is possible. If He knows a man will keep within obedience and sends him, that man will not turn out otherwise. To think otherwise would be to find a fault in the knowledge that chose him.",
+            "bn": "মাআরিফুল কুরআন ৩:৭৯ থেকে ৩:৮৪ আয়াতের আলোচনা একসঙ্গে করেছে। সেখানে যুক্তি দেওয়া হয়েছে দায়িত্ব দেওয়ার নিয়ম থেকে। কোনো সরকার দূত বাছাই করার সময় দেখে, তিনি তার নীতি বোঝেন কি না আর তার প্রতি অনুগত থাকবেন কি না। তবু মানুষ চিনতে সরকারের ভুল হতে পারে। আল্লাহর বেলায় সে ভুলের কোনো অবকাশ নেই। তিনি যদি জানেন কেউ আনুগত্যের ভেতরেই থাকবেন, আর তাঁকে পাঠান, তবে সেই মানুষ পরে অন্য রকম হয়ে যান না। এর উল্টো ভাবলে ত্রুটি ধরতে হয় সেই জ্ঞানের, যে জ্ঞান তাঁকে বেছে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Kathir Gathers Four Verses",
+          "bn": "ইবন কাসীরের আনা চার আয়াত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir supports the denial with the Qur'an itself. Three of his verses concern the messengers. In 21:25 every messenger before the Prophet ﷺ received the same revelation: there is no god but Me, so worship Me. In 16:36 a messenger was raised in every nation with the call to worship Allah and keep away from taghut. In 43:45 the Prophet ﷺ is told to ask the earlier messengers whether any gods were ever appointed for worship besides the Most Merciful.",
+            "bn": "ইবন কাসীর এই অস্বীকৃতির সমর্থন খোঁজেন খোদ কুরআনে। তাঁর আনা তিনটি আয়াত রাসূলদের নিয়ে। ২১:২৫ আয়াতে নবী ﷺ-এর আগের প্রত্যেক রাসূলের কাছে একই ওহী এসেছে: আমি ছাড়া কোনো ইলাহ নেই, তাই আমারই ইবাদত করো। ১৬:৩৬ আয়াতে প্রত্যেক জাতির মধ্যে রাসূল পাঠানো হয়েছে এই ডাক দিয়ে যে আল্লাহর ইবাদত করো আর তাগূত থেকে দূরে থাকো। ৪৩:৪৫ আয়াতে নবী ﷺ-কে বলা হয়েছে আগের রাসূলদের জিজ্ঞেস করতে, পরম দয়াময় ছাড়া ইবাদতের জন্য আর কোনো উপাস্য কি কখনো ঠিক করা হয়েছিল?"
+          },
+          {
+            "en": "The fourth, 21:29, he brings as a statement about the angels: whoever of them should say, I am a god besides Him, would be recompensed with Hell. The reflection on that verse explains why this 'if' accuses no angel. Our verse names two groups, angels and prophets, and Ibn Kathir has found a witness for each.",
+            "bn": "চতুর্থটি ২১:২৯। ইবন কাসীর এটি আনেন ফেরেশতাদের সম্পর্কে: তাদের কেউ যদি বলত, তাঁকে ছাড়া আমিও ইলাহ, তবে তার প্রতিদান হতো জাহান্নাম। এই 'যদি' কেন কোনো ফেরেশতাকে দোষ দেয় না, তা ওই আয়াতের আলোচনায় আছে। আমাদের আয়াতে দুই দলের নাম এসেছে, ফেরেশতা ও নবী, আর ইবন কাসীর দুই দলের জন্যই সাক্ষী এনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'What Does He Order You?'",
+          "bn": "'তিনি তোমাদের কী আদেশ দেন?'"
+        },
+        "p": [
+          {
+            "en": "One scene shows the answer given by a man with no wish to praise. It is a general narration, and none of the commentaries read here attaches it to this verse. In al-Bukhari (7), Ibn 'Abbas (RA) relates from Abu Sufyan (RA), then still an opponent of the Prophet ﷺ: \"Heraclius said, 'What does he order you to do?' I said, 'He tells us to worship Allah and Allah alone and not to worship anything along with Him, and to renounce all that our ancestors had said. He orders us to pray, to speak the truth, to be chaste and to keep good relations with our Kith and kin.'\"",
+            "bn": "একটি দৃশ্যে এর উত্তর পাওয়া যায় এমন একজনের মুখে, যার প্রশংসা করার কোনো ইচ্ছাই ছিল না। বর্ণনাটি সাধারণ, এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। বুখারীতে (৭) ইবন আব্বাস (রাঃ) বর্ণনা করেন আবু সুফিয়ান (রাঃ) থেকে, যিনি তখনো নবী ﷺ-এর বিরোধী: \"হিরাক্লিয়াস বললেন, 'তিনি তোমাদের কী আদেশ দেন?' আমি বললাম, 'তিনি বলেন, তোমরা এক আল্লাহর ইবাদত করো, তাঁর সঙ্গে কোনো কিছুকে শরিক করো না, আর তোমাদের বাপ-দাদারা যা বলত তা ছেড়ে দাও। তিনি আমাদের আদেশ দেন নামাজের, সত্য বলার, পবিত্র থাকার ও আত্মীয়তার সম্পর্ক রক্ষার।'\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The emperor's question uses the same verb as our verse: ya'murukum, he orders you. Abu Sufyan names worship of Allah alone, and then prayer, truthfulness, chastity and ties of kinship. Nothing in the list returns to the man who gave the orders. Our verse says what a prophet would never command, and here someone from the opposing side reports what this Prophet ﷺ did command.",
+            "bn": "সম্রাটের প্রশ্নে ঠিক সেই ক্রিয়াটিই আছে, যা আমাদের আয়াতে আছে: ইয়া'মুরুকুম, তিনি তোমাদের আদেশ দেন। আবু সুফিয়ান বললেন শুধু আল্লাহর ইবাদতের কথা, তারপর নামাজ, সত্যবাদিতা, পবিত্রতা আর আত্মীয়তার কথা। তালিকার কোনো কিছুই আদেশদাতার নিজের লাভে ফেরে না। কোনো নবী কী আদেশ কখনো দেবেন না, আমাদের আয়াত তা বলে। আর এই নবী ﷺ কী আদেশ দিতেন, তা জানাচ্ছেন বিপক্ষের একজন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reverence Kept, Lordship Refused",
+          "bn": "সম্মান থাকে, রব বানানো নয়"
+        },
+        "p": [
+          {
+            "en": "Does this leave the prophets as ordinary men to be spoken of casually? Al-Qurtubi closes that road in one sentence: Allah forbade the prophets to take people as servants who worship them, but He bound people to honour them. He then recalls a sound saying of the Prophet ﷺ about everyday speech, that those who serve should not call a human master my lord, rabbi, and that masters should not say my slave. Al-Bukhari (2552) and Muslim (2249) both record it in close wordings; Muslim's is quoted in the reflection on 12:42.",
+            "bn": "তাহলে কি নবীরা সাধারণ মানুষের মতো, যাঁদের নিয়ে হালকাভাবে কথা বলা চলে? কুরতুবী এক বাক্যে সে পথ বন্ধ করেন: মানুষকে নিজেদের উপাসক বান্দা বানানো আল্লাহ নবীদের জন্য হারাম করেছেন, আবার নবীদের সম্মান করা মানুষের উপর বাধ্যতামূলক করেছেন। এরপর তিনি প্রতিদিনের কথাবার্তা নিয়ে নবী ﷺ-এর একটি প্রমাণিত বাণী মনে করিয়ে দেন। যে সেবা করে সে যেন মানুষ-মনিবকে 'রব্বী', আমার রব, না বলে, আর মনিবও যেন 'আমার দাস' না বলে। বুখারী (২৫৫২) ও মুসলিম (২২৪৯) কাছাকাছি শব্দে এটি এনেছেন। মুসলিমের শব্দ উদ্ধৃত আছে ১২:৪২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Another narration, also general and not attached to this verse, shows the Prophet ﷺ receiving praise. Abu Dawud (4806) records it from 'Abdullah ibn ash-Shikhkhir (RA) and states no grading: \"Narrated Abdullah ibn ash-Shikhkhir: I went with a deputation of Banu Amir to the apostle of Allah (ﷺ), and we said: You are our lord (sayyid). To this he replied: The lord is Allah, the Blessed and Exalted. Then we said: And the one of us most endowed with excellence and superiority. To this he replied: Say what you have to say, or part of what you have to say, and do not let the devil make you his agents.\"",
+            "bn": "আরেকটি বর্ণনাও সাধারণ, এ আয়াতের সঙ্গে যুক্ত নয়। প্রশংসা শুনে নবী ﷺ কী করতেন, এতে তা দেখা যায়। আবু দাউদ (৪৮০৬) এটি এনেছেন, কোনো মান উল্লেখ করেননি: \"আবদুল্লাহ ইবনুশ শিখখীর (রাঃ) বলেন, আমি বনু আমিরের প্রতিনিধিদলের সঙ্গে আল্লাহর রাসূল ﷺ-এর কাছে গেলাম। আমরা বললাম, আপনি আমাদের সাইয়্যিদ। তিনি বললেন, সাইয়্যিদ তো আল্লাহ, যিনি বরকতময় ও সুমহান। আমরা বললাম, আপনি আমাদের সেই একজন, মর্যাদায় যিনি সবার সেরা, দানে যিনি সবার চেয়ে বড়। তিনি বললেন, তোমরা তোমাদের কথা বলো, কিংবা তার কিছুটা বলো, তবে শয়তান যেন তোমাদের তার কাজে না লাগায়।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The word here is sayyid, master, and not the rabb of our verse. The narration of al-Bukhari just mentioned allows that title for people, so this is no basis for blaming anyone who uses it with respect. They praised him, and he turned the praise at once towards Allah. He let them speak, and asked them to watch where the words might lead.",
+            "bn": "এখানকার শব্দটি সাইয়্যিদ, নেতা বা মনিব, আমাদের আয়াতের রব নয়। একটু আগে বলা বুখারীর বর্ণনায় মানুষের জন্য এই উপাধির অনুমতি আছে। তাই সম্মান করে কেউ শব্দটি বললে তাকে দোষ দেওয়ার ভিত্তি এটি নয়। তারা তাঁর প্রশংসা করল, আর তিনি সঙ্গে সঙ্গে তা আল্লাহর দিকে ফিরিয়ে দিলেন। তাদের বলতে দিলেন, শুধু খেয়াল রাখতে বললেন কথা কোথায় গিয়ে ঠেকছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Following Where They Pointed",
+          "bn": "তাঁরা যেদিকে দেখিয়েছেন"
+        },
+        "p": [
+          {
+            "en": "Love of the prophets is part of faith, and this verse protects that love from losing its way. I can test my own with a simple question. After hearing about one of them, do I pray with more attention, or only feel moved? The short list Abu Sufyan (RA) gave is a fair guide for an ordinary week: worship Allah alone, pray, tell the truth, stay chaste, and call the relative I have been avoiding.",
+            "bn": "নবীদের ভালোবাসা ঈমানেরই অংশ, আর এ আয়াত সেই ভালোবাসাকে পথ হারাতে দেয় না। নিজের ভালোবাসা আমি একটা সহজ প্রশ্নে যাচাই করতে পারি। তাঁদের কারও কথা শোনার পর আমার নামাজে কি মনোযোগ বাড়ে, নাকি শুধু আবেগটুকু হয়? সাধারণ একটা সপ্তাহের জন্য আবু সুফিয়ান (রাঃ)-এর ছোট তালিকাটাই ভালো পথনির্দেশ। এক আল্লাহর ইবাদত করা, নামাজ পড়া, সত্য বলা, পবিত্র থাকা, আর যে আত্মীয়কে এড়িয়ে চলছি তাকে একটা ফোন করা।"
+          },
+          {
+            "en": "The verse has something for those who are looked up to as well. A parent, a teacher or a speaker can come to enjoy being the person others cannot manage without. No prophet accepted that place. When someone thanks me, I can pass the thanks upward. When someone leans on me too heavily, I can help, and then remind us both who hears every prayer. The next verses, 3:81 and 3:82, turn to the covenant the prophets themselves were asked to keep.",
+            "bn": "যাঁদের দিকে মানুষ তাকিয়ে থাকে, তাঁদের জন্যও আয়াতে কথা আছে। বাবা-মা, শিক্ষক বা বক্তা একসময় এটা উপভোগ করতে শুরু করতে পারেন যে তাঁকে ছাড়া অন্যদের চলে না। কোনো নবী সে জায়গা নেননি। কেউ আমাকে ধন্যবাদ দিলে আমি তা আল্লাহর দিকে পৌঁছে দিতে পারি। কেউ আমার উপর বেশি ভর করলে তাকে সাহায্য করতে পারি, তারপর দুজনকেই মনে করিয়ে দিতে পারি প্রতিটি দোয়া কে শোনেন। পরের দুই আয়াত, ৩:৮১ ও ৩:৮২, বলে সেই অঙ্গীকারের কথা, যা নবীদের নিজেদের কাছ থেকে নেওয়া হয়েছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "3:81-82": {
     "sections": [
       {

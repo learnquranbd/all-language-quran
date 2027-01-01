@@ -76161,6 +76161,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before you recite, ask Allah to let nothing stand between you and His words, and come to them ready to believe what they say about the Day you will meet Him.",
     "lessonBn": "পড়ার আগে আল্লাহর কাছে চান, তাঁর কালাম আর আপনার মাঝে যেন কিছুই না দাঁড়ায়। আর যে দিন তাঁর সঙ্গে দেখা হবে, সে দিনের কথা মেনে নেওয়ার মন নিয়ে পড়তে বসুন।"
+  },
+  "3:80": {
+    "reflectionEn": "No prophet ever asked people for a share of what belongs to Allah. The verse before this one says he would never tell them, be my servants. This one closes a quieter door: he would not send them to an angel or another prophet either. Then comes a question that hardly needs an answer: would he order you to disbelief after you had submitted? I read this as someone who loves the prophets, and the verse does not ask me to love them less. It asks me to let that love take me where they were pointing. Whom do I fear, hope in and obey as if my life were in their hands? A true guide is glad to be a road, and never asks to be the destination.",
+    "reflectionBn": "আল্লাহর যা হক, কোনো নবী কখনো তার ভাগ চাননি। আগের আয়াত জানিয়েছে, তিনি মানুষকে বলবেন না, তোমরা আমার বান্দা হও। এ আয়াত আরেকটা চাপা দরজাও বন্ধ করে দেয়। তিনি মানুষকে অন্য কারও দিকেও পাঠাবেন না, কোনো ফেরেশতার দিকে নয়, অন্য কোনো নবীর দিকেও নয়। তারপর আসে এমন এক প্রশ্ন, যার উত্তর প্রায় দিতেই হয় না: তোমরা আত্মসমর্পণ করার পর তিনি কি তোমাদের কুফরির আদেশ দেবেন? আমি নবীদের ভালোবাসি, আর সেই মন নিয়েই আয়াতটি পড়ি। ভালোবাসা কমাতে এ আয়াত বলে না। বলে, তাঁরা যেদিকে পথ দেখিয়েছেন, ভালোবাসা যেন আমাকে সেদিকেই নিয়ে যায়। আমার জীবন যেন তারই হাতে, এমন ভেবে আমি কাকে ভয় করি, কার কাছে আশা রাখি, কার কথা মানি? সত্যিকারের পথপ্রদর্শক পথ হতে পেরেই খুশি, নিজেকে তিনি কখনো গন্তব্য বানান না।",
+    "pointsEn": [
+      "Whom do I honour so much that I have stopped asking whether what they say leads me to Allah?",
+      "When I am afraid or in need, whose name comes to my heart first, and what does that tell me?",
+      "Does my love for the prophets show itself in doing what they called people to, or only in the way I speak of them?",
+      "Is there anyone who depends on me in a way that should belong to Allah alone, and have I quietly enjoyed it?",
+      "If I have submitted to Allah, which of my habits still answers to someone else?"
+    ],
+    "pointsBn": [
+      "কাকে আমি এত সম্মান করি যে তাঁর কথা আমাকে আল্লাহর দিকে নিচ্ছে কি না, সে প্রশ্ন করাই ছেড়ে দিয়েছি?",
+      "ভয়ে বা অভাবে পড়লে আমার মনে সবার আগে কার নাম আসে? তা থেকে নিজের সম্পর্কে কী বুঝি?",
+      "নবীদের প্রতি আমার ভালোবাসা কি তাঁদের ডাকা পথে চলায় ধরা পড়ে, নাকি শুধু তাঁদের নিয়ে কথা বলার ভঙ্গিতে?",
+      "এমন কেউ কি আছে যে আমার উপর এমনভাবে ভরসা করে, যে ভরসা শুধু আল্লাহর উপরই মানায়? আমি কি চুপচাপ তা উপভোগ করেছি?",
+      "আমি যদি আল্লাহর কাছে আত্মসমর্পণ করে থাকি, তবে আমার কোন অভ্যাস এখনো অন্য কারও হুকুমে চলে?"
+    ],
+    "lessonEn": "Honour the angels and the prophets with all your heart, and give worship to Allah alone, for that is the only place they ever called anyone to.",
+    "lessonBn": "ফেরেশতা ও নবীদের মন ভরে সম্মান করুন, আর ইবাদত করুন শুধু আল্লাহর। তাঁরা মানুষকে এই এক দিকেই ডেকেছেন।"
   }
 };
 
