@@ -78381,6 +78381,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take this warning as a kindness that reached you in time: leave the wrong you keep circling back to, and turn to Allah while turning still brings relief.",
     "lessonBn": "এই সতর্কবাণীকে সময়মতো পৌঁছানো এক দয়া হিসেবে নিন। যে গুনাহে ঘুরেফিরে ফিরে আসেন তা ছাড়ুন, আর ফিরলে যখন এখনো স্বস্তি মেলে, তখনই আল্লাহর দিকে ফিরুন।"
+  },
+  "39:38": {
+    "reflectionEn": "Ask me who made the sky and I answer at once: Allah. The verse takes that easy answer and asks what follows from it. If He wills hardship for me, can anything I lean on lift it? If He wills mercy for me, can anything I dread hold it back? I know what to say. Yet I lie awake over one person's mood, one message, one result. The Prophet ﷺ was told to put these questions about himself: harm to me, mercy to me. Then he was told to say that Allah is enough for him. I can still knock on doors and take the medicine. But I want my heart to remember, while I knock, who it is that opens.",
+    "reflectionBn": "আকাশ কে বানিয়েছেন, কেউ জিজ্ঞেস করলে আমার জবাব তৈরি: আল্লাহ। আয়াতটি এই সহজ জবাবটুকু হাতে নিয়ে জানতে চায়, এরপর কী? তিনি যদি আমার জন্য কষ্ট চান, যার উপর আমি ভর দিয়ে আছি সে কি তা সরাতে পারবে? তিনি যদি আমার জন্য রহমত চান, যাকে আমি ভয় পাই সে কি তা আটকে রাখতে পারবে? উত্তর আমার জানা। তবু একজনের মেজাজ, একটা খবর, একটা ফলাফলের চিন্তায় রাতে ঘুম আসে না। নবী ﷺ-কে প্রশ্নগুলো করতে বলা হয়েছিল নিজেকে নিয়েই: আমার কষ্ট, আমার রহমত। তারপর বলতে বলা হয়েছিল, আল্লাহই আমার জন্য যথেষ্ট। দরজায় কড়া আমি নাড়ব, ওষুধও খাব। শুধু চাই, কড়া নাড়ার সময় মন যেন মনে রাখে, দরজা খোলেন কে।",
+    "pointsEn": [
+      "Which fear kept me awake most recently, and did I take it to Allah before I took it to anyone else?",
+      "Whose approval do I treat as though it could open or close my provision?",
+      "When something good reached me this month, did I thank Allah for it first, or only the person who carried it?",
+      "If harm did come, would I still be able to say that Allah is enough for me, and what would make that hard?",
+      "When I speak about faith with someone who disagrees, do I begin from what we both accept, or from what will hurt?"
+    ],
+    "pointsBn": [
+      "সবশেষ কোন ভয়ে আমার ঘুম আসেনি? অন্য কাউকে বলার আগে কি তা আল্লাহকে বলেছি?",
+      "কার খুশি-অখুশিকে আমি এমন ভাবি, যেন আমার রিজিকের দরজা তার হাতেই খোলে আর বন্ধ হয়?",
+      "এ মাসে ভালো কিছু যখন পেয়েছি, আগে কি আল্লাহর শোকর করেছি, নাকি যার হাত দিয়ে এসেছে শুধু তাকেই ধন্যবাদ দিয়েছি?",
+      "সত্যিই যদি কষ্ট আসে, তখনও কি বলতে পারব আল্লাহই আমার জন্য যথেষ্ট? কোন জিনিস কথাটা কঠিন করে তুলবে?",
+      "দ্বীন নিয়ে যে আমার সঙ্গে একমত নয়, তার সঙ্গে কথা কি শুরু করি দুজনেই যা মানি তা দিয়ে, নাকি যা তাকে আঘাত দেবে তা দিয়ে?"
+    ],
+    "lessonEn": "You already say that Allah made everything: now rely on Him as the only One who can lift your harm or send you mercy, and say, Allah is enough for me.",
+    "lessonBn": "সবকিছু আল্লাহই বানিয়েছেন, এ কথা তো আপনি বলেনই। এবার ভরসাও করুন তাঁরই উপর, কারণ কষ্ট সরানো আর রহমত পাঠানো শুধু তাঁর হাতে। বলুন, আল্লাহই আমার জন্য যথেষ্ট।"
   }
 };
 

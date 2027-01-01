@@ -3815,6 +3815,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "Their Own Answer Comes First",
+          "bn": "আগে তাদের নিজেদের জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa la'in sa'altahum man khalaqa s-samawati wa l-arda la-yaqulunna Allah: and if you asked them who created the heavens and the earth, they would surely say, Allah. At-Tabari has Allah speaking here to His Prophet Muhammad ﷺ about the mushrikun who set idols beside Him. The same question and answer stand in 31:25, and the reflection there explains the emphasis in the wording; 43:9 and 43:87 bring similar questions. Here the answer is only a first step. In 36 Arabic words the verse moves from it to a question about harm and mercy, and then to a reply: Allah is enough for me.",
+            "bn": "ওয়া লাইন সাআলতাহুম মান খালাকাস সামাওয়াতি ওয়াল আরদা লাইয়াকূলুন্নাল্লাহ: তাদের যদি জিজ্ঞেস করেন, আসমান ও যমীন কে সৃষ্টি করেছেন, তারা অবশ্যই বলবে, আল্লাহ। তাবারীর ব্যাখ্যায় আল্লাহ এখানে তাঁর নবী মুহাম্মদ ﷺ-এর সঙ্গে কথা বলছেন সেই মুশরিকদের নিয়ে, যারা মূর্তিকে তাঁর সমান বানিয়েছিল। একই প্রশ্ন আর একই জবাব আছে ৩১:২৫ আয়াতে, কথাটায় এত জোর কেন তা সেখানকার আলোচনায় পাবেন। ৪৩:৯ ও ৪৩:৮৭ আয়াতেও কাছাকাছি প্রশ্ন এসেছে। এখানে জবাবটা কেবল প্রথম ধাপ। আরবিতে ৩৬ শব্দের এ আয়াত সেখান থেকে এগিয়ে যায় কষ্ট আর রহমতের প্রশ্নে, তারপর এই কথায়: আল্লাহই আমার জন্য যথেষ্ট।"
+          },
+          {
+            "en": "What does the admission amount to? Ibn Kathir says the mushrikun used to acknowledge that Allah is the Creator of all things, and still worshipped others beside Him who hold neither harm nor benefit for them. As-Sa'di says the proof is raised against them out of their own selves, for when they are asked, they do not credit their gods with creating any part of the heavens or the earth. The Muyassar is shortest: they affirm the Creator. So nobody here has to be told who made the sky. The question is what follows from knowing it.",
+            "bn": "এই স্বীকারোক্তির ওজন কতটুকু? ইবন কাসীর বলেন, মুশরিকরা মানত যে সবকিছুর স্রষ্টা আল্লাহ। তবু তাঁর সঙ্গে এমন অন্যদের ইবাদত করত, যাদের হাতে তাদের ক্ষতিও নেই, উপকারও নেই। সা'দী বলেন, দলিলটা আসছে তাদের নিজেদের ভেতর থেকেই। কারণ জিজ্ঞেস করলে আসমান-যমীনের কোনো অংশের সৃষ্টিই তারা নিজেদের দেবতাদের নামে লেখে না। মুয়াসসারের কথা সবচেয়ে ছোট: স্রষ্টাকে তারা স্বীকার করে। আকাশ কে বানিয়েছেন, এ দৃশ্যে তাই কাউকে তা শেখানোর দরকার নেই। প্রশ্ন হলো, জানার পর কী?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Measured Against the Maker",
+          "bn": "স্রষ্টার সামনে সৃষ্টির ভয়"
+        },
+        "p": [
+          {
+            "en": "In 39:36 they were trying to frighten the Prophet ﷺ with others besides Allah. Al-Qurtubi hears this verse as the answer to that fear. They worship idols, he says, yet they grant that the Creator is Allah. And if Allah is the Creator, how can they frighten you with their gods, which are themselves created by Allah, when you are the messenger of Allah, who created them and created the heavens and the earth? The reflection on 39:36 tells what the threat was. This verse shows that nothing stood behind it.",
+            "bn": "৩৯:৩৬ আয়াতে তারা নবী ﷺ-কে আল্লাহ ছাড়া অন্যদের ভয় দেখাচ্ছিল। কুরতুবী এ আয়াতকে শোনেন সেই ভয়েরই জবাব হিসেবে। তিনি বলেন, তারা মূর্তির পূজা করে, তবু মানে যে স্রষ্টা আল্লাহ। আর স্রষ্টা যদি আল্লাহই হন, তবে তারা আপনাকে নিজেদের দেবতাদের ভয় দেখায় কী করে? সেগুলো তো আল্লাহরই সৃষ্টি। আর আপনি তাঁর রাসূল, যিনি ওগুলোকেও সৃষ্টি করেছেন, আসমান-যমীনও সৃষ্টি করেছেন। হুমকিটা কী ছিল, তা আছে ৩৯:৩৬ আয়াতের আলোচনায়। সে হুমকির পেছনে যে কিছুই ছিল না, এ আয়াত তা দেখিয়ে দেয়।"
+          },
+          {
+            "en": "Al-Wasit quotes the author of al-Kashshaf on the order of the two steps. The Prophet ﷺ is told first to have them affirm that the Creator of the world is Allah alone. Only then does he say: if the Creator you have affirmed wills some harm for me, or some mercy, can these you frightened me with do anything about it? Al-Qurtubi marks the same order: say to them, after they have acknowledged this. As-Sa'di explains a-fa-ra'aytum, have you considered, as tell me. They are asked to speak, not only to listen.",
+            "bn": "দুটি ধাপের ক্রম নিয়ে আল-ওয়াসীত কাশশাফের লেখকের কথা তুলে আনে। নবী ﷺ-কে আগে বলা হলো তাদের মুখ থেকে স্বীকৃতি নিতে যে জগতের স্রষ্টা একমাত্র আল্লাহ। তারপরই তিনি বলবেন: যে স্রষ্টাকে তোমরা মেনে নিলে, তিনি যদি আমার জন্য কোনো কষ্ট চান, কিংবা কোনো রহমত, তবে যাদের ভয় আমাকে দেখালে তারা কি কিছু করতে পারবে? কুরতুবীও একই ক্রম ধরিয়ে দেন: তারা এটুকু মেনে নেওয়ার পর তাদের বলুন। আফারাআইতুম, তোমরা কি ভেবে দেখেছ, সা'দী এর মানে করেন: আমাকে বলো। তাদের শুধু শুনতে নয়, বলতেও ডাকা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why He Says 'Me'",
+          "bn": "প্রশ্নটা কেন নিজেকে নিয়ে"
+        },
+        "p": [
+          {
+            "en": "The question could have been about them: if Allah willed harm for you. Instead the Prophet ﷺ is told to say in aradaniya Allahu bi-durrin, if Allah willed some harm for me. Al-Kashshaf, as al-Wasit quotes it, asks exactly this: why is the case put about himself and not about them? Because, it answers, they had frightened him with the harm of the idols. Al-Wasit says the same: they had claimed that if he kept on belittling the idols, the idols would hurt him. So the reply is given in the person of the one who was threatened.",
+            "bn": "প্রশ্নটা তাদের নিয়েও হতে পারত: আল্লাহ যদি তোমাদের ক্ষতি চান। অথচ নবী ﷺ-কে বলতে বলা হলো, ইন আরাদানিয়াল্লাহু বিদুররিন, আল্লাহ যদি আমার কোনো ক্ষতি চান। আল-ওয়াসীতের উদ্ধৃতিতে কাশশাফ ঠিক এ প্রশ্নই তোলে: কথাটা তাদের নিয়ে না রেখে নিজেকে নিয়ে কেন? জবাবও দেয়: কারণ মূর্তির হাতে ক্ষতির ভয় তারা তাঁকেই দেখিয়েছিল। আল-ওয়াসীতও একই কথা বলে। তাদের দাবি ছিল, মূর্তিগুলোকে তুচ্ছ করা না থামালে ওগুলো তাঁর ক্ষতি করবে। হুমকি যাঁকে দেওয়া হয়েছিল, জবাবটাও তাই তাঁরই মুখে, তাঁকে নিয়েই।"
+          },
+          {
+            "en": "The next observation is ours. Even the Prophet ﷺ is told to speak of harm reaching him as something Allah could will. The sentence does not say that no harm will come. It says that no idol can lift the harm He wills or stop the mercy He wills. Someone who is ill, in debt or grieving can therefore say these words too. The Prophet ﷺ was taught to say them about his own life.",
+            "bn": "পরের কথাটা আমাদের নিজেদের পর্যবেক্ষণ। নিজের কষ্ট হতে পারে, আল্লাহ তা চাইতে পারেন, এ কথা স্বয়ং নবী ﷺ-কেও মুখে আনতে বলা হলো। কোনো কষ্ট আসবে না, বাক্যটি এমন বলে না। বলে, আল্লাহ যে কষ্ট চান তা কোনো মূর্তি সরাতে পারবে না, যে রহমত চান তা-ও ঠেকাতে পারবে না। তাই যিনি অসুস্থ, ঋণে ডুবে আছেন বা শোকে আছেন, তিনিও কথাটা বলতে পারেন। নবী ﷺ তো এ কথা শিখেছিলেন নিজের জীবন নিয়েই বলতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hardship and Ease, Spelled Out",
+          "bn": "কষ্ট কী, রহমত কী"
+        },
+        "p": [
+          {
+            "en": "What are the harm and the mercy? At-Tabari keeps them close to home. Harm is hardship in my livelihood; mercy is plenty in my livelihood, much wealth, and ease and health in my body. Al-Qurtubi and al-Baghawi gloss the harm as hardship and trial. For the mercy al-Qurtubi has favour and ease, al-Baghawi favour and blessing. Al-Kashshaf gives examples: illness, poverty or some other calamity for the harm; health, wealth and the like for the mercy. As-Sa'di leaves both open: any harm whatever, and any mercy that brings me a benefit in my religion or my worldly life.",
+            "bn": "ক্ষতি বলতে কী, আর রহমত বলতেই বা কী? তাবারী দুটোকেই রাখেন ঘরের কাছে। ক্ষতি মানে আমার রুজি-রোজগারে টানাটানি। রহমত মানে রুজিতে সচ্ছলতা, অনেক সম্পদ, আর শরীরে আরাম ও সুস্থতা। কুরতুবী ও বাগাভী ক্ষতির অর্থ করেন কষ্ট ও বিপদ। রহমতের অর্থ কুরতুবীর কাছে নেয়ামত ও সচ্ছলতা, বাগাভীর কাছে নেয়ামত ও বরকত। কাশশাফ উদাহরণ দেয়: ক্ষতি যেমন অসুখ, অভাব বা অন্য কোনো বিপদ, আর রহমত যেমন সুস্থতা, সচ্ছলতা ও এমন সব জিনিস। সা'দী দুটোকেই খোলা রাখেন: যেকোনো ক্ষতি, আর এমন যেকোনো রহমত, যা আমার দ্বীনে বা দুনিয়ায় উপকার পৌঁছায়।"
+          },
+          {
+            "en": "As-Sa'di also shows how much the verb asks. Kashifat, removers: by taking the harm away entirely, or by making it lighter. So the idols cannot even ease. The Muyassar divides the question by time: can they keep away a hurt Allah has decreed for me, or remove something hateful that has already reached me? Mumsikat, withholders, as-Sa'di glosses as those who keep the mercy from me. Al-Wasit adds why harm is mentioned before mercy: because warding it off matters more. 10:107 says the same as a plain statement, and the reflection there follows it.",
+            "bn": "ক্রিয়াটির ভেতরে কতখানি কথা, সা'দী তা-ও দেখান। কাশিফাত, যারা সরিয়ে দেয়: হয় কষ্ট পুরোপুরি দূর করে, নয়তো কিছুটা হালকা করে। মূর্তি তাই একটু আরামও দিতে পারে না। মুয়াসসার প্রশ্নটা ভাগ করে সময় দিয়ে: আল্লাহ আমার জন্য যে কষ্ট ঠিক করে রেখেছেন, ওরা কি তা দূরে রাখতে পারবে? কিংবা যে কষ্ট এসেই গেছে, তা সরাতে পারবে? মুমসিকাত, যারা আটকে রাখে, সা'দীর ব্যাখ্যায় তারা, যারা রহমত আমার কাছে আসতে দেয় না। ক্ষতির কথা রহমতের আগে কেন, আল-ওয়াসীত তা-ও বলে: ক্ষতি ঠেকানোটাই বেশি জরুরি। একই কথা ১০:১০৭ আয়াত সোজাসুজি জানিয়ে দেয়, তার আলোচনা সেখানেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hunna, and Two Recitations",
+          "bn": "হুন্না শব্দ, আর দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "Twice the verse asks hal hunna, are they. Qatada, in at-Tabari's chain, says who is meant: the idols; al-Qurtubi says the same. Hunna is the feminine they, and al-Wasit gives two reasons for it. It makes little of these claimed gods, and people used to call them by female names, such as al-Lat, al-'Uzza and Manat. Both reasons concern the idols and what they were called. Neither says anything about women, and the word should not be made to.",
+            "bn": "আয়াতে দুবার প্রশ্ন আসে হাল হুন্না, ওরা কি। ওরা কারা? তাবারীর বর্ণনাসূত্রে কাতাদা বলেন, মূর্তিগুলো। কুরতুবীও তা-ই বলেন। আরবিতে হুন্না মানে তারা, তবে শব্দটা স্ত্রীবাচক। এখানে তা কেন এল, আল-ওয়াসীত তার দুটি কারণ দেয়। এতে ওই কথিত দেবতাদের তুচ্ছতা ফুটে ওঠে। আর লোকেরা ওদের ডাকতও মেয়েদের নামে, যেমন লাত, উযযা, মানাত। দুটি কারণই মূর্তি আর মূর্তির নাম নিয়ে। নারীদের সম্পর্কে এখানে কিছুই বলা হয়নি, শব্দটা দিয়ে তেমন কিছু বোঝানোও ঠিক নয়।"
+          },
+          {
+            "en": "The words after it are recited in two ways. Some join them to what follows: kashifatu durrihi, mumsikatu rahmatihi. Others give them tanwin and put the next word in the accusative: kashifatun durrahu, mumsikatun rahmatahu. Al-Qurtubi names Nafi' and the reciter Ibn Kathir (not the commentator) among the first, Abu 'Amr and Shayba among the second. At-Tabari gives the tanwin to some readers of Madinah and most of Basra. Both, he says, are well-known readings close to each other in meaning, so whoever recites with either is right.",
+            "bn": "এর পরের শব্দগুলো পড়া হয় দুইভাবে। কেউ পরের শব্দের সঙ্গে জুড়ে পড়েন: কাশিফাতু দুররিহি, মুমসিকাতু রাহমাতিহি। কেউ পড়েন তানবীন দিয়ে, পরের শব্দে যবর রেখে: কাশিফাতুন দুররাহু, মুমসিকাতুন রাহমাতাহু। কুরতুবী প্রথম দলে নাম নেন নাফি' ও কারী ইবন কাসীরের, যিনি তাফসীরকার ইবন কাসীর নন। দ্বিতীয় দলে নেন আবু আমর ও শাইবার নাম। তাবারী বলেন, তানবীন দিয়ে পড়েছেন মদীনার কিছু কারী আর বসরার বেশির ভাগ কারী। তাঁর মতে দুটিই প্রসিদ্ধ কিরাআত, অর্থও কাছাকাছি। তাই যিনি যেটিতেই পড়েন, ঠিক পড়েন।"
+          },
+          {
+            "en": "Al-Qurtubi adds a grammarian's point. Abu 'Ubayd and Abu Hatim chose the tanwin, because the word is an active participle with a future sense, and then the tanwin is better. Leaving it off is also common and good in Arabic, he says, and he cites two joined phrases from the Qur'an, baligha l-ka'bah in 5:95 and mursilu n-naqah in 54:27. The future sense is worth hearing: the question is about a harm or a mercy still to come, and that is where most of our worrying is done.",
+            "bn": "কুরতুবী ব্যাকরণের একটা কথা যোগ করেন। আবু উবাইদ ও আবু হাতিম তানবীন বেছে নিয়েছেন। কারণ শব্দটি দিয়ে এখানে সামনের কাজ বোঝানো হচ্ছে, আর তখন তানবীনই বেশি ভালো। তানবীন ছেড়ে দেওয়াও আরবদের কথায় প্রচুর আছে, তা-ও সুন্দর। কুরআন থেকেই তিনি এমন দুটি জোড়া শব্দ দেখান: ৫:৯৫ আয়াতে বালিগাল কা'বাহ, আর ৫৪:২৭ আয়াতে মুরসিলুন নাকাহ। সামনের দিকে ইশারাটুকু খেয়াল করার মতো। প্রশ্নটা এমন কষ্ট বা রহমত নিয়ে, যা এখনো আসেনি। আমাদের বেশির ভাগ দুশ্চিন্তাও তো সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The No Left Unspoken",
+          "bn": "জবাব যেখানে শ্রোতার মুখে"
+        },
+        "p": [
+          {
+            "en": "After the two questions the verse gives no answer. At-Tabari says it was left out because the listener already knows it and the words point to it; the sense is that they will say no. Al-Qurtubi explains it in the same way: they will say no, they do not remove and do not withhold. As-Sa'di and the Muyassar supply the same reply. To the first question their answer was quoted. Here the listener has to say it for himself.",
+            "bn": "দুটি প্রশ্নের পর আয়াতে কোনো জবাব নেই। তাবারী বলেন, জবাবটা বাদ রাখা হয়েছে, কারণ শ্রোতা তা জানেনই, কথার ধরনও তা বুঝিয়ে দেয়। মানে হলো, তারা বলবে, না। কুরতুবীর ব্যাখ্যাও তা-ই: তারা বলবে, না, ওরা সরাতেও পারে না, আটকাতেও পারে না। সা'দী ও মুয়াসসারও একই জবাব বসিয়ে দেন। প্রথম প্রশ্নে তাদের জবাব তুলে দেওয়া হয়েছিল। এখানে জবাবটা শ্রোতাকে নিজেই দিতে হয়।"
+          },
+          {
+            "en": "Muqatil, in al-Qurtubi and al-Baghawi, describes the moment: the Prophet ﷺ asked them and they fell silent, and al-Baghawi continues that Allah then told His Messenger to say, Allah is enough for me. Al-Qurtubi reports from others that they did reply: these gods do not repel anything Allah has decreed, but they intercede; then these words came down. Neither commentary gives a chain for these accounts, so they stand here side by side as reports about the scene, not as an established occasion of revelation.",
+            "bn": "মুহূর্তটির বর্ণনা কুরতুবী ও বাগাভী আনেন মুকাতিল থেকে: নবী ﷺ তাদের জিজ্ঞেস করলেন, আর তারা চুপ হয়ে গেল। বাগাভীর বর্ণনায় এরপর আল্লাহ তাঁর রাসূলকে বলতে বললেন, আল্লাহই আমার জন্য যথেষ্ট। কুরতুবী অন্যদের কথাও আনেন, তাতে তারা জবাব দিয়েছিল: আল্লাহ যা ঠিক করে রেখেছেন, এই দেবতারা তার কিছুই ঠেকায় না, তবে সুপারিশ করে। তারপর এ কথা নাযিল হয়। দুই তাফসীরের কোনোটিই এসবের সনদ দেয় না। তাই এখানে এগুলো রইল সে দৃশ্যের বর্ণনা হিসেবে, নাযিলের প্রমাণিত প্রেক্ষাপট হিসেবে নয়। দুটিই পাশাপাশি রাখা হলো।"
+          },
+          {
+            "en": "The surah itself comes to intercession a few verses later. 39:43 asks whether they have taken intercessors besides Allah, and 39:44 answers that all intercession belongs to Allah; the reflection on 39:44 goes into it. Whatever was or was not said that day, the plea as it is reported already grants the point of our verse. What Allah has decreed, the idols do not repel.",
+            "bn": "কয়েক আয়াত পরে সূরা নিজেই সুপারিশের প্রসঙ্গে আসে। ৩৯:৪৩ আয়াত জিজ্ঞেস করে, তারা কি আল্লাহ ছাড়া অন্যদের সুপারিশকারী বানিয়ে নিয়েছে? ৩৯:৪৪ আয়াত জবাব দেয়, সব সুপারিশ আল্লাহরই। এর বিস্তারিত আছে ৩৯:৪৪ আয়াতের আলোচনায়। সেদিন কী বলা হয়েছিল বা হয়নি, সে যা-ই হোক, বর্ণনার ওই অজুহাতই আমাদের আয়াতের কথাটা মেনে নেয়। আল্লাহ যা ঠিক করেছেন, মূর্তি তা ঠেকায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Trust Reached by Asking",
+          "bn": "প্রশ্ন পেরিয়ে পাওয়া ভরসা"
+        },
+        "p": [
+          {
+            "en": "Qul hasbiya Allah: say, Allah is enough for me. The phrase is treated at 3:173 and 9:129, where the reflection on 9:129 gives what at-Tabari and as-Sa'di say of it here. Al-Baghawi is brief: my trust is in Him and my dependence is on Him. Here it follows the questions about harm and mercy, so it is a conclusion with reasons behind it. As-Sa'di describes him as seeking by it Allah's sufficiency, and seeking that their plotting be turned away.",
+            "bn": "কুল হাসবিয়াল্লাহ: বলুন, আল্লাহই আমার জন্য যথেষ্ট। কথাটির আলোচনা আছে ৩:১৭৩ ও ৯:১২৯ আয়াতে। ৯:১২৯ আয়াতের আলোচনায় পাবেন, আমাদের এ আয়াতে এসে তাবারী ও সা'দী এ নিয়ে কী বলেছেন। বাগাভী বলেন সংক্ষেপে: আমার আস্থা তাঁর উপর, আমার নির্ভরও তাঁর উপর। এখানে কথাটা এসেছে কষ্ট আর রহমতের প্রশ্নের পরে। তাই এ এক সিদ্ধান্ত, যার পেছনে বক্তার কাছে যুক্তি আছে। সা'দীর বর্ণনায়, এ কথা বলে তিনি আল্লাহর কাছে চাইছেন যেন আল্লাহই তাঁর জন্য যথেষ্ট হন, আর তাদের চক্রান্ত যেন সরে যায়।"
+          },
+          {
+            "en": "'Alayhi yatawakkalu l-mutawakkilun: upon Him the reliers rely. Al-Qurtubi puts the Prophet's ﷺ own reliance first, upon Him I have relied, and then that of all who rely. At-Tabari turns it into counsel: let whoever relies put his trust in Him and not in another. As-Sa'di and the Muyassar name what the reliance is for, bringing what benefits them and warding off what harms them, and those are the two halves of the question just asked. Al-Wasit gives the reason behind it: they know that everything besides Him is under His dominion and power.",
+            "bn": "আলাইহি ইয়াতাওয়াক্কালুল মুতাওয়াক্কিলূন: ভরসাকারীরা তাঁরই উপর ভরসা করে। কুরতুবী আগে রাখেন নবী ﷺ-এর নিজের ভরসা, তাঁর উপরই আমি ভরসা করেছি, তারপর বাকি সব ভরসাকারীর। তাবারী কথাটাকে উপদেশে নিয়ে যান: যে ভরসা করে, সে যেন তাঁরই উপর আস্থা রাখে, আর কারও উপর নয়। এ ভরসা কীসের জন্য, সা'দী ও মুয়াসসার তা বলেন: উপকার পাওয়া আর ক্ষতি ঠেকানো। একটু আগের প্রশ্নের দুটি অংশও ঠিক এ দুটোই। পেছনের কারণটা জানায় আল-ওয়াসীত: তারা জানে, তিনি ছাড়া আর সবকিছু তাঁরই রাজত্ব ও ক্ষমতার অধীন।"
+          },
+          {
+            "en": "Ibn Kathir sets Hud (AS) beside this sentence. Told that a god of theirs had struck him with evil, he answered that he relied on Allah, his Lord and theirs; the reflection on 11:56 stays with it. Ibn Kathir also relays, from Ibn Abi Hatim, the counsel to the young Ibn 'Abbas (RA). At-Tirmidhi records it (2516) and grades it hasan sahih: in gist, no gathering of people can bring a benefit or a harm that Allah has not written. The reflection on 7:192 has the wording. A second report he relays from Ibn 'Abbas (RA), on reliance, comes without a grading, so it is only mentioned.",
+            "bn": "ইবন কাসীর এ বাক্যের পাশে রাখেন হুদ (আঃ)-কে। তাঁর কওম বলেছিল, তাদের কোনো এক দেবতা তাঁর অনিষ্ট করেছে। জবাবে তিনি বলেছিলেন, তিনি ভরসা করেছেন আল্লাহর উপর, যিনি তাঁরও রব, তাদেরও রব। সে কথা আছে ১১:৫৬ আয়াতের আলোচনায়। ইবন আবী হাতিমের বরাতে ইবন কাসীর কিশোর ইবন আব্বাস (রাঃ)-কে দেওয়া উপদেশটিও আনেন। তিরমিযী তা বর্ণনা করেছেন (২৫১৬), মান বলেছেন হাসান সহীহ। সারকথা, সব মানুষ এক হয়েও এমন কোনো উপকার বা ক্ষতি করতে পারে না, যা আল্লাহ লিখে রাখেননি। পুরো কথাটা আছে ৭:১৯২ আয়াতের আলোচনায়। ইবন আব্বাস (রাঃ) থেকে তাওয়াক্কুল নিয়ে দ্বিতীয় একটি বর্ণনাও তিনি আনেন, কিন্তু তার মান বলেন না। তাই সেটি শুধু উল্লেখই করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Questions, Asked of Me",
+          "bn": "একই প্রশ্ন, এবার আমাকে"
+        },
+        "p": [
+          {
+            "en": "The verse describes idolaters of the Prophet's ﷺ time and the argument he was given in reply to their threats. It licenses nothing against any living person or community, and it is no script for mocking anyone. Its manner is worth learning from: it asks, it starts from what the other side already accepts, and it ends with the speaker's own trust in Allah. Nor is it a verdict on people who suffer. The harm in it is harm the Prophet ﷺ was told to speak of for himself.",
+            "bn": "আয়াতটি নবী ﷺ-এর সময়ের সেই মূর্তিপূজকদের কথা বলে, যারা তাঁকে মূর্তির ভয় দেখিয়েছিল, আর বলে জবাবে তাঁকে কী যুক্তি শেখানো হয়েছিল। আজকের কোনো জীবিত মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কাউকে বিদ্রূপ করার ভাষাও এখানে শেখানো হয়নি। শেখার আছে এর ধরনটা। আয়াতটি প্রশ্ন করে, কথা শুরু করে সামনের মানুষ যা মানে তা দিয়ে, আর শেষ করে আল্লাহর উপর বক্তার নিজের ভরসায়। যারা কষ্টে আছে, তাদের নিয়ে কোনো রায়ও এখানে নেই। যে ক্ষতির কথা এসেছে, নবী ﷺ-কে তা বলতে বলা হয়েছিল নিজেকে নিয়েই।"
+          },
+          {
+            "en": "I too can say without a pause who made the heavens and the earth, and then live the day as though an employer, a rumour or a bank balance could hold back what He sends. The verse does not tell me to drop the means: in 12:67 Ya'qub (AS) told his sons to enter by different gates and then said, upon Him I have relied, and the reflection on 9:51 speaks of a trust that still ties the camel. What the verse settles is where lifting and withholding belong.",
+            "bn": "আসমান-যমীন কে বানিয়েছেন, আমিও না থেমেই বলে দিতে পারি। তারপর দিনটা কাটাই এমনভাবে, যেন চাকরির মালিক, একটা গুজব বা ব্যাংকের হিসাব তাঁর পাঠানো জিনিস আটকে দিতে পারে। আয়াতটি আমাকে উপায়-উপকরণ ছাড়তে বলে না। ১২:৬৭ আয়াতে ইয়াকুব (আঃ) ছেলেদের আলাদা আলাদা দরজা দিয়ে ঢুকতে বলেন, তারপর বলেন, তাঁর উপরই আমি ভরসা করেছি। ৯:৫১ আয়াতের আলোচনাতেও আছে সেই ভরসার কথা, যা উটটাও বেঁধে রাখে। কষ্ট সরানো আর রহমত আটকানো কার হাতে, আয়াতটি শুধু সেটুকু পাকা করে দেয়।"
+          },
+          {
+            "en": "So when a fear comes, walk it through the verse. Who made the heavens and the earth? Allah. If He wills this harm for me, can what I lean on remove it? No. If He wills mercy for me, can what I dread hold it back? No. Then say hasbiya Allah, and mean it. Ask Him first, then see the doctor, send the application, make the difficult call. Let the way we meet the next worry agree with our first answer.",
+            "bn": "তাই কোনো ভয় এলে তাকে সঙ্গে নিয়ে আয়াতটির ভেতর দিয়ে হাঁটুন। আসমান-যমীন কে বানিয়েছেন? আল্লাহ। তিনি আমার জন্য এ কষ্ট চাইলে, যার উপর ভর দিয়ে আছি সে কি তা সরাতে পারবে? না। তিনি আমার জন্য রহমত চাইলে, যাকে ভয় পাচ্ছি সে কি তা আটকাতে পারবে? না। এবার বলুন হাসবিয়াল্লাহ, মন থেকে বলুন। আগে তাঁর কাছে চান, তারপর ডাক্তার দেখান, আবেদনপত্র পাঠান, কঠিন ফোনটা করে ফেলুন। পরের দুশ্চিন্তাটা যেভাবে সামলাব, তা যেন আমাদের প্রথম জবাবের সঙ্গে মেলে।"
+          }
+        ]
+      }
+    ]
+  },
   "39:39": {
     "sections": [
       {
