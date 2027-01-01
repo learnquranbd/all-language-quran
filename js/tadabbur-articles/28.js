@@ -595,6 +595,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Told to Nurse Him First",
+          "bn": "আগে দুধ খাওয়াও"
+        },
+        "p": [
+          {
+            "en": "Wa-awhayna ila ummi Musa an ardi'ih: and We inspired the mother of Musa (AS), nurse him. The surah has described a ruler slaughtering the sons of a weakened people (28:4) and what Allah willed for that people (28:5 and 28:6). Now it comes down to one house and one baby. As-Sa'di links the two scenes: it was in the time of that immense fear, when sons were being slaughtered, that Allah inspired Musa's mother to nurse him and to let him stay with her.",
+            "bn": "ওয়া আওহাইনা ইলা উম্মি মূসা আন আরদিঈহ: আর আমি মূসা (আঃ)-এর মায়ের কাছে ওহী পাঠালাম, তাকে দুধ খাওয়াও। এর আগে সূরাটি দেখিয়েছে এক শাসককে, যে দুর্বল করে রাখা এক জাতির ছেলেদের জবাই করছিল (২৮:৪)। জানিয়েছে, সেই জাতির জন্য আল্লাহ কী চেয়েছিলেন (২৮:৫ ও ২৮:৬)। এবার দৃশ্য নেমে আসে একটা ঘরে, একটা শিশুর কাছে। সা'দী দুই দৃশ্যকে জুড়ে দেন। ছেলেদের যখন জবাই করা হচ্ছে, সেই ভয়াবহ আতঙ্কের সময়েই আল্লাহ মূসার মায়ের কাছে ওহী পাঠালেন, তিনি যেন তাকে দুধ খাওয়ান আর নিজের কাছেই রাখেন।"
+          },
+          {
+            "en": "The first instruction is not about hiding or running. It is about milk. Al-Muyassar explains it with one added word: nurse him mutma'inna, at ease. In a year of killing, a mother is told to do the most ordinary thing a mother does, and to do it calmly. Years later Musa (AS) is reminded of this event, and the reflection on 20:38 follows that telling. Here the words themselves are in front of us.",
+            "bn": "প্রথম নির্দেশটা লুকানোর নয়, পালানোরও নয়। নির্দেশটা দুধ খাওয়ানোর। মুয়াসসার বোঝাতে গিয়ে একটা শব্দ যোগ করে: মুতমাইন্নাহ, নিশ্চিন্ত মনে। হত্যার এক বছরে এক মাকে বলা হচ্ছে মায়েদের সবচেয়ে চেনা কাজটা করতে, তাও শান্ত মনে। বহু বছর পরে মূসা (আঃ)-কে ঘটনাটা মনে করিয়ে দেওয়া হয়, সে বর্ণনা আছে ২০:৩৮ আয়াতের আলোচনায়। এখানে আমাদের সামনে আছে সেই কথাগুলোই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heart, Sleep or Angel",
+          "bn": "অন্তরে, ঘুমে, নাকি ফেরেশতার মুখে"
+        },
+        "p": [
+          {
+            "en": "How did the words reach her? At-Tabari carries one voice on the question, Qatada's, by more than one chain: We cast it into her heart. A fuller wording says it was a wahy that came to her from Allah, cast into her heart, and not the wahy of prophethood. Al-Baghawi opens with the same line, a wahy of inspiration and not of prophethood, and names Qatada too. Ibn Kathir says she was inspired in her inmost self, when her distress over the child had become too much for her.",
+            "bn": "কথাগুলো তাঁর কাছে পৌঁছাল কীভাবে? তাবারী এ প্রশ্নে একজনেরই কথা আনেন, কাতাদার, একাধিক সনদে: আমি তা তাঁর অন্তরে ঢেলে দিলাম। আরেকটু লম্বা ভাষ্যে আছে, এ ছিল আল্লাহর কাছ থেকে তাঁর কাছে আসা ওহী, যা তাঁর অন্তরে ঢেলে দেওয়া হয়েছিল, আর তা নবুওয়াতের ওহী ছিল না। বাগাভীও শুরু করেন একই কথায়: ইলহামের ওহী, নবুওয়াতের ওহী নয়। তিনিও কাতাদার নাম নেন। ইবন কাসীর বলেন, শিশুকে নিয়ে দুশ্চিন্তা যখন তাঁর সহ্যের বাইরে চলে গেল, তখন তাঁর মনের গভীরে এ কথা ইলহাম করা হলো।"
+          },
+          {
+            "en": "Al-Qurtubi sets out a wider disagreement. Some said it was speech in her dream. Qatada said it was inspiration. Others said it came through an angel who took a form before her, and Muqatil named him as Jibril (AS). On that last view, al-Qurtubi remarks, it was a wahy of informing and not of inspiring: words told to her, not only settled within her. He states no preference. Ma'arif al-Qur'an, commenting on 28:7 to 28:13 together, takes the word in its literal meaning and refers back to its discussion in Surah Taha; see the reflection on 20:38.",
+            "bn": "কুরতুবী মতভেদটা আরও বড় করে দেখান। এক দল বলেছেন, কথাটা তাঁকে বলা হয়েছিল স্বপ্নে। কাতাদা বলেছেন, এ ছিল ইলহাম। আরেক দল বলেছেন, এ এসেছিল এক ফেরেশতার মাধ্যমে, যিনি তাঁর সামনে রূপ ধরে এসেছিলেন। মুকাতিল সেই ফেরেশতার নাম বলেন, জিবরীল (আঃ)। কুরতুবীর মন্তব্য, এই শেষ মত ধরলে তা জানিয়ে দেওয়ার ওহী, ইলহামের ওহী নয়। মানে কথাটা তাঁকে বলা হয়েছে, শুধু মনের ভেতরে বসিয়ে দেওয়া হয়নি। কোন মতটা তাঁর পছন্দ, তা তিনি বলেন না। মাআরিফুল কুরআন ২৮:৭ থেকে ২৮:১৩ একসঙ্গে ব্যাখ্যা করতে গিয়ে শব্দটিকে আভিধানিক অর্থে নেয়, আর পাঠককে পাঠায় সূরা ত্বহার আলোচনায়। ২০:৩৮ আয়াতের আলোচনায় সেই ব্যাখ্যা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken To, Without the Title",
+          "bn": "কথা এসেছে, উপাধি আসেনি"
+        },
+        "p": [
+          {
+            "en": "If an angel came to her, was she a prophet? Al-Qurtubi answers that all agreed she was not. To show that an angel may speak to someone outside prophethood, he points to the well-known hadith of the leper, the bald man and the blind man, which al-Bukhari (3464) and Muslim (2964) both record: an angel came to each of the three and spoke with him. That hadith is about those men, not about this verse, and its story is told in the reflection on 2:263.",
+            "bn": "তাঁর কাছে যদি ফেরেশতা এসে থাকেন, তবে কি তিনি নবী ছিলেন? কুরতুবীর জবাব, তিনি যে নবী ছিলেন না, এ বিষয়ে সবাই একমত। নবী নন এমন মানুষের সঙ্গেও যে ফেরেশতা কথা বলতে পারেন, তা দেখাতে তিনি কুষ্ঠরোগী, টাকমাথা আর অন্ধ তিনজনের পরিচিত হাদীসটির কথা বলেন। বুখারী (৩৪৬৪) ও মুসলিম (২৯৬৪) দুজনেই হাদীসটি এনেছেন। তিনজনের প্রত্যেকের কাছে এক ফেরেশতা এসে কথা বলেছিলেন। হাদীসটি ওই তিনজনকে নিয়ে, এ আয়াত নিয়ে নয়। ঘটনাটা বলা আছে ২:২৬৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "He adds a Companion: the angels greeted 'Imran ibn Husayn (RA), and he was no prophet because of it. In Sahih Muslim (1226) 'Imran (RA) himself says that he used to be greeted, and that it stopped for a time; his words there do not say who greeted him. Yet the claim that all agreed has to be read beside other books. Ibn Kathir, writing on other verses, reports that some did count Musa's mother among women prophets, with this very verse as evidence, and that the majority did not. Both sides are set out in the reflections on 5:75 and 12:109, and no side is taken here.",
+            "bn": "তিনি এক সাহাবীর কথাও যোগ করেন: ফেরেশতারা ইমরান ইবন হুসাইন (রাঃ)-কে সালাম দিতেন, তাতে তিনি নবী হয়ে যাননি। সহীহ মুসলিমে (১২২৬) ইমরান (রাঃ) নিজেই বলেন যে তাঁকে সালাম দেওয়া হতো, মাঝে কিছুদিন তা বন্ধ ছিল। কে সালাম দিতেন, সেখানে তাঁর কথায় তা নেই। তবে সবাই একমত, এ দাবিটা অন্য কিতাবের পাশে রেখে পড়তে হয়। অন্য আয়াতের তাফসীরে ইবন কাসীর জানান, কেউ কেউ মূসার মাকে নারী নবীদের মধ্যে গণ্য করেছেন, আর তাঁদের দলিল ছিল এই আয়াতই। অধিকাংশ আলেম তা করেননি। দুই পক্ষের কথাই আছে ৫:৭৫ ও ১২:১০৯ আয়াতের আলোচনায়। এখানে কোনো পক্ষ নেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Long She Kept Him",
+          "bn": "কতদিন কাছে রেখেছিলেন"
+        },
+        "p": [
+          {
+            "en": "The verse gives no number of days or months, and the commentators differ. Al-Qurtubi reports from Mujahid that the inspiration about nursing came before the birth, and from others that it came after. Then, when was he to go to the river? As-Suddi says the fear came straight after the birth, so she nursed him and did what the verse describes. Ibn Jurayj, in at-Tabari, says it was when he had reached four months, cried out, and wanted more milk than before. Al-Baghawi lists eight months, four and three, without naming who held each.",
+            "bn": "আয়াতে দিন বা মাসের কোনো হিসাব নেই, আর তাফসীরকারেরা এখানে একমত নন। কুরতুবী মুজাহিদ থেকে আনেন, দুধ খাওয়ানোর ওহী এসেছিল জন্মের আগে। অন্যদের থেকে আনেন, জন্মের পরে। তাহলে নদীতে দেওয়ার সময়টা কখন? সুদ্দী বলেন, ভয়টা এসেছিল জন্মের ঠিক পরেই, তাই তিনি দুধ খাইয়ে আয়াতে যা আছে তা-ই করেন। তাবারীর কিতাবে ইবন জুরাইজ বলেন, শিশুর বয়স যখন চার মাস, যখন সে চিৎকার করে কাঁদে আর আগের চেয়ে বেশি দুধ চায়, তখন। বাগাভী ৮ মাস, ৪ মাস আর ৩ মাস, তিনটি মতই লেখেন, কোনটা কার মত তা বলেন না।"
+          },
+          {
+            "en": "At-Tabari also has a gentler picture, from Abu Bakr ibn 'Abdullah. She was not told to cast him in as soon as he was born, he says, but to nurse him, and to cast him in when she feared for him. So she put him in a garden, came to him every day and every night to nurse him, and that was enough for him. Al-Qurtubi finds as-Suddi's view the more apparent, yet grants that the other draws support from the wording, when you fear for him, since idha looks to a time still to come.",
+            "bn": "তাবারীর কিতাবে আবু বকর ইবন আবদুল্লাহ থেকে আরও কোমল একটা ছবি আছে। তিনি বলেন, জন্মালেই নদীতে ফেলে দাও, মাকে এমন বলা হয়নি। বলা হয়েছিল দুধ খাওয়াতে, আর ভয় হলে তবেই নদীতে দিতে। তাই তিনি শিশুকে একটা বাগানে রাখলেন। প্রতিদিন আর প্রতি রাতে এসে দুধ খাওয়াতেন, তাতেই তার চলে যেত। কুরতুবীর চোখে সুদ্দীর মতটাই বেশি স্পষ্ট। তবু তিনি মানেন, অন্য মতটি আয়াতের শব্দ থেকেই জোর পায়: যখন তার জন্য তোমার ভয় হবে। কারণ ইযা শব্দটি সামনের সময়ের কথা বলে।"
+          },
+          {
+            "en": "At-Tabari's own judgement is restrained. Allah commanded her to nurse him and, when she feared Pharaoh and his soldiers for him, to cast him into the river. That may have been some months after the birth. Whichever it was, she did what Allah had inspired to her. No report settles the matter, he says, and reason alone cannot show which it was, so the soundest course is to say it as Allah said it.",
+            "bn": "তাবারীর নিজের রায়টা সংযত। আল্লাহ তাঁকে বলেছিলেন দুধ খাওয়াতে, আর ফেরাউন ও তার সৈন্যদের দিক থেকে শিশুর জন্য ভয় হলে তাকে নদীতে দিতে। সেই ভয় জন্মের কয়েক মাস পরেও এসে থাকতে পারে। যেটাই হোক, আল্লাহ তাঁর কাছে যে ওহী পাঠিয়েছিলেন, তিনি তা পালন করেছেন। তাবারী বলেন, বিষয়টা মিটিয়ে দেওয়ার মতো কোনো বর্ণনা নেই, শুধু বুদ্ধি খাটিয়েও তা বের করা যায় না। তাই আল্লাহ যেভাবে বলেছেন, সেভাবে বলাই সবচেয়ে ঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fear as the Signal to Act",
+          "bn": "ভয়ই যখন কাজের সংকেত"
+        },
+        "p": [
+          {
+            "en": "Fa-idha khifti 'alayhi fa-alqihi fi l-yamm: and when you fear for him, cast him into the river. The verse does not treat her fear as a failing. It makes the fear a sign: when it comes, do this. As-Sa'di explains it as sensing someone she feared would hand the child over to them. Al-Baghawi says the fear is of slaughter, and al-Muyassar that his affair would become known. A mother's alertness to danger is given a place inside Allah's instruction.",
+            "bn": "ফা ইযা খিফতি আলাইহি ফাআলকীহি ফিল ইয়াম্ম: আর যখন তার জন্য তোমার ভয় হবে, তাকে নদীতে দিয়ে দিও। আয়াত তাঁর ভয়কে দুর্বলতা বলে না। ভয়টাকেই বানায় সংকেত: এটা এলে ওটা করবে। সা'দী বোঝান, এমন কারও উপস্থিতি টের পাওয়া, যে শিশুকে ওদের হাতে তুলে দেবে বলে তাঁর ভয়। বাগাভীর মতে ভয়টা জবাইয়ের। মুয়াসসারের মতে, শিশুর কথা জানাজানি হয়ে যাওয়ার। বিপদ আঁচ করার যে সতর্কতা মায়ের থাকে, আল্লাহর নির্দেশের ভেতরেই তার জায়গা হয়েছে।"
+          },
+          {
+            "en": "Al-yamm is the sea, al-Baghawi says, and here the Nile is meant; at-Tabari takes the same from as-Suddi. The word for the chest is not in this verse. It comes in 20:39, and the commentators bring it here: as-Sa'di speaks of a closed chest, al-Muyassar of a box. Ibn Kathir tells how she would set the chest on the water, tied by a rope, whenever someone she feared came in, until the day she forgot the rope. On his telling, she acted on the verse more than once.",
+            "bn": "বাগাভী বলেন, ইয়াম্ম মানে সাগর, তবে এখানে নীলনদ বোঝানো হয়েছে। তাবারীও সুদ্দী থেকে একই কথা আনেন। সিন্দুকের কথা এ আয়াতে নেই, আছে ২০:৩৯ আয়াতে। তাফসীরকারেরা সেখান থেকে কথাটা এখানে আনেন: সা'দী বলেন বন্ধ সিন্দুক, মুয়াসসার বলে বাক্স। ইবন কাসীরের বর্ণনায়, ভয়ের কোনো লোক ঘরে ঢুকলেই মা সিন্দুকটা দড়ি দিয়ে বেঁধে পানিতে ভাসিয়ে দিতেন। একদিন দড়ি বাঁধতে ভুলে গেলেন। তাঁর এই বর্ণনা ধরলে আয়াতের কথাটা মা একবার নয়, বারবার পালন করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Sorrows Set Down",
+          "bn": "দুটি ভার নামিয়ে রাখা"
+        },
+        "p": [
+          {
+            "en": "Wa-la takhafi wa-la tahzani: and do not fear, and do not grieve. She has just been told what to do when she fears, and now she is told not to fear. At-Tabari's reading shows that the two are not at odds. Before the river, she fears for him and acts. Once she has cast him in, do not fear that Pharaoh and his soldiers will kill your child, and do not grieve at parting from him. What is lifted from her is the fear of what comes after she has obeyed.",
+            "bn": "ওয়ালা তাখাফী ওয়ালা তাহযানী: আর ভয় কোরো না, দুঃখও কোরো না। একটু আগেই বলা হলো ভয় হলে কী করতে হবে, এখন বলা হচ্ছে ভয় না করতে। তাবারীর ব্যাখ্যায় বোঝা যায়, কথা দুটির মধ্যে কোনো বিরোধ নেই। নদীতে দেওয়ার আগে তিনি ভয় পাবেন, আর সেই ভয়ে কাজ করবেন। দেওয়ার পরে আর ভয় নয় যে ফেরাউন ও তার সৈন্যরা সন্তানকে মেরে ফেলবে, দুঃখও নয় তার বিচ্ছেদে। আদেশ মানার পরে কী হবে, সেই ভয়টাই তাঁর উপর থেকে তুলে নেওয়া হচ্ছে।"
+          },
+          {
+            "en": "Others name the two weights differently. Ibn Zayd, in at-Tabari, says: do not fear the river for him, and do not grieve at parting from him. Al-Qurtubi pairs him with Yahya ibn Sallam, who says: do not fear that he will be lost, and do not grieve that he will be killed. Drowning, loss, death, separation: most of a mother's dread is named here. The reflection on 19:24 sets her do not grieve beside what Maryam (AS) was told. Here it is no scolding, for the reason follows at once.",
+            "bn": "অন্যেরা ভার দুটির নাম দেন অন্যভাবে। তাবারীর কিতাবে ইবন যায়দ বলেন: নদী তার ক্ষতি করবে, এ ভয় কোরো না, আর তার বিচ্ছেদে দুঃখ কোরো না। কুরতুবী তাঁর পাশে রাখেন ইয়াহইয়া ইবন সাল্লামকে, যিনি বলেন: সে হারিয়ে যাবে, এ ভয় কোরো না, আর সে নিহত হবে ভেবে দুঃখ কোরো না। ডুবে যাওয়া, হারিয়ে যাওয়া, মৃত্যু, বিচ্ছেদ: তাঁর জায়গায় থাকা কোনো মা যা যা ভেবে কাঁপতেন, তার বেশির ভাগই এখানে এসে গেছে। মারইয়াম (আঃ)-কেও বলা হয়েছিল দুঃখ না করতে, দুটো কথা পাশাপাশি রাখা আছে ১৯:২৪ আয়াতের আলোচনায়। এখানে এ ধমক নয়, কেননা কারণটা সঙ্গে সঙ্গেই বলে দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Return First, Then a Mission",
+          "bn": "আগে ফেরা, তারপর রিসালাত"
+        },
+        "p": [
+          {
+            "en": "Inna radduhu ilayki wa-ja'iluhu mina l-mursalin: We will return him to you and make him one of the messengers. At-Tabari explains both halves by her situation. We will return your child to you for nursing, so that you are the one who nurses him, and We will send him as a messenger to the very one you fear will kill him. The verse began with her milk, and on this reading its promise comes back to it. The ruler she is hiding him from is the ruler he will one day be sent to.",
+            "bn": "ইন্না রাদ্দূহু ইলাইকি ওয়া জাইলূহু মিনাল মুরসালীন: আমি তাকে তোমার কাছে ফিরিয়ে দেব, আর তাকে রাসূলদের একজন করব। তাবারী দুটো অংশই বোঝান মায়ের অবস্থা দিয়ে। তোমার সন্তানকে দুধ খাওয়ানোর জন্যই তোমার কাছে ফিরিয়ে দেব, যাতে তুমিই তাকে দুধ খাওয়াও। আর যে তাকে মেরে ফেলবে বলে তোমার ভয়, তারই কাছে তাকে রাসূল করে পাঠাব। আয়াত শুরু হয়েছিল তাঁর দুধ খাওয়ানো দিয়ে, এ ব্যাখ্যায় ওয়াদাটাও সেখানেই ফিরে আসে। যে শাসকের কাছ থেকে তিনি ছেলেকে লুকাচ্ছেন, একদিন ছেলেকে পাঠানো হবে তারই কাছে।"
+          },
+          {
+            "en": "Ibn Ishaq, in at-Tabari, carries the second promise further: a messenger to this tyrant, with the tyrant's ruin and the rescue of the Children of Israel from their affliction brought about at his hands. As-Sa'di hears something nearer to a mother. He would be returned, he would grow up, he would be safe from their plotting, and Allah would make him a messenger. He calls this among the greatest of glad tidings, given to her early so that her heart would be at rest and her alarm would settle.",
+            "bn": "তাবারীর কিতাবে ইবন ইসহাক দ্বিতীয় ওয়াদাটাকে আরও দূর পর্যন্ত নিয়ে যান: এই অত্যাচারীর কাছে সে রাসূল হবে, আর তার হাতেই আসবে অত্যাচারীর ধ্বংস ও বনী ইসরাঈলের বিপদ থেকে মুক্তি। সা'দী এতে মায়ের মনের আরও কাছের কিছু শোনেন। ছেলে ফিরে আসবে, বড় হবে, ওদের চক্রান্ত থেকে বেঁচে থাকবে, আর আল্লাহ তাকে রাসূল বানাবেন। তাঁর চোখে এ অনেক বড় সুসংবাদগুলোর একটি। আগেভাগেই তা মাকে দেওয়া হলো, যাতে তাঁর অন্তর শান্ত হয়, আতঙ্ক থিতিয়ে আসে।"
+          },
+          {
+            "en": "The two promises were kept at very different speeds. The first is told within this same passage, in 28:13, where he is returned so that she would know that Allah's promise is true. The second waited until he was a grown man on the road with his family; the reflections on 28:29 and 28:31 tell of it. Between the two came 28:10, when her heart was empty. The promise did not make the waiting weightless, and the Qur'an does not hide that.",
+            "bn": "দুই ওয়াদা পূরণ হয়েছে দুই রকম সময়ে। প্রথমটার কথা এই অংশেই আছে, ২৮:১৩ আয়াতে: তাঁকে ফিরিয়ে দেওয়া হলো, যাতে মা জানেন আল্লাহর ওয়াদা সত্য। দ্বিতীয়টার জন্য অপেক্ষা করতে হয়েছে অনেক বছর, যখন তিনি পূর্ণ বয়সের মানুষ, পরিবার নিয়ে পথ চলছেন। সে কথা আছে ২৮:২৯ ও ২৮:৩১ আয়াতের আলোচনায়। দুইয়ের মাঝখানে আছে ২৮:১০, যখন মায়ের অন্তর খালি হয়ে গিয়েছিল। ওয়াদা পেলেই অপেক্ষার ভার উবে যায় না, আর কুরআন তা লুকায়ও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Desert Girl Counted",
+          "bn": "মরুভূমির এক মেয়ের হিসাব"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi closes with a story from al-Asma'i. He heard a Bedouin girl reciting poetry and exclaimed at her eloquence. She asked whether that could count as eloquence beside Allah's words in this verse, and then she counted: in one verse He has joined two commands, two prohibitions, two statements and two glad tidings. The commands, prohibitions and tidings are easy to find: nurse him and cast him; do not fear and do not grieve; he will return and he will be a messenger. Al-Qurtubi does not spell out the two statements.",
+            "bn": "কুরতুবী শেষ করেন আসমাঈর একটা ঘটনা দিয়ে। তিনি এক বেদুইন মেয়েকে কবিতা আবৃত্তি করতে শুনে তার ভাষার সৌন্দর্যে অবাক হয়ে যান। মেয়েটি পাল্টা জানতে চায়, এ আয়াতে আল্লাহর কথার পাশে এটাকে কি আর সুন্দর ভাষা বলা চলে? তারপর সে গুনে দেখায়: একটি আয়াতেই তিনি একসঙ্গে এনেছেন দুটি আদেশ, দুটি নিষেধ, দুটি খবর আর দুটি সুসংবাদ। আদেশ, নিষেধ আর সুসংবাদগুলো সহজেই চোখে পড়ে। দুধ খাওয়াও আর নদীতে দাও। ভয় কোরো না আর দুঃখ কোরো না। সে ফিরে আসবে আর রাসূল হবে। খবর দুটি কোনগুলো, কুরতুবী তা খুলে বলেন না।"
+          },
+          {
+            "en": "Much else is told around this verse: a midwife who meant to kill the child and loved him instead, an oven whose fire did not burn him, a carpenter who set out to inform and could not speak. Al-Baghawi gives them at length, naming Ibn 'Abbas (RA) for most and Wahb ibn Munabbih for some, and al-Qurtubi relays parts. None is traced there to the Prophet ﷺ, and the verse mentions none of them. They also disagree over her name, which the verse leaves as the mother of Musa. None of the commentaries read here brings a hadith about this verse itself.",
+            "bn": "এ আয়াত ঘিরে আরও অনেক কাহিনি আছে। এক ধাত্রী মারতে এসে ভালোবেসে ফেলল। এক চুলার আগুন শিশুকে পোড়াল না। এক কাঠমিস্ত্রি খবর দিতে গিয়ে কথাই বলতে পারল না। বাগাভী এগুলো লম্বা করে আনেন, বেশির ভাগ ইবন আব্বাস (রাঃ)-এর নামে, কিছু ওয়াহব ইবন মুনাব্বিহের নামে। কুরতুবীও কিছু অংশ আনেন। সেখানে কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায় না, আয়াতেও এগুলোর উল্লেখ নেই। মায়ের নাম নিয়েও তাঁদের মধ্যে মিল নেই। আয়াত তাঁকে শুধু মূসার মা বলেই ডাকে। এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াত নিয়েই কোনো হাদীস আনে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Made to Her",
+          "bn": "ওয়াদাটি ছিল তাঁরই"
+        },
+        "p": [
+          {
+            "en": "These words were given to one woman about one child. They give nobody else a reason to put a child in danger, and no inner voice, dream or strong feeling today can claim the authority this verse gives hers. Nor are they a general promise that every child will come back. If yours did not, this verse does not say that you trusted too little. Pharaoh's killing belongs to that history, and nothing here licenses harm or blame against any living person or community.",
+            "bn": "কথাগুলো দেওয়া হয়েছিল একজন নারীকে, একটি শিশুকে নিয়ে। কোনো শিশুকে বিপদে ফেলার নমুনা এ নয়। আজকের কোনো মনের ডাক, স্বপ্ন বা প্রবল অনুভূতি সেই অধিকার দাবি করতে পারে না, যা এ আয়াত তাঁর কাছে আসা কথাকে দিয়েছে। সব সন্তান ফিরে আসবে, এমন সাধারণ ওয়াদাও এ নয়। আপনার সন্তান যদি না ফিরে থাকে, এ আয়াত বলে না যে আপনার ভরসায় কমতি ছিল। ফেরাউনের হত্যাকাণ্ড সেই ইতিহাসের কথা। আজকের কোনো মানুষ বা জনগোষ্ঠীর ক্ষতি করার বা তাদের দোষ দেওয়ার অনুমতি এখানে নেই।"
+          },
+          {
+            "en": "What can be carried away is the order of the words, and this is our own reflection. Care came first, given calmly in a frightening year. Then came a step for the hour of danger, and after it the outcome, which stayed in Allah's hands. In fear for those we love, we often mix these together. Do today's care. Take the sound step that protects them, and ask for help in taking it. Then say to Him what is true: I have done what I could reach, and the rest was always Yours.",
+            "bn": "এখান থেকে যা সঙ্গে নেওয়া যায় তা হলো কথাগুলোর ক্রম, আর এটুকু আমাদের নিজেদের ভাবনা। সবার আগে যত্ন: ভয়ের এক বছরে শান্ত মনে দুধ খাওয়ানো। তারপর বিপদের মুহূর্তের জন্য একটা পদক্ষেপ। তারও পরে ফলাফল, যা থেকে গেছে আল্লাহর হাতে। প্রিয়জনদের নিয়ে ভয়ের সময় আমরা প্রায়ই এগুলো গুলিয়ে ফেলি। আজকের যত্নটুকু আজ করুন। তাদের নিরাপদ রাখার ঠিক পদক্ষেপটা নিন, দরকার হলে কারও সাহায্য চান। তারপর তাঁকে সত্যি কথাটাই বলুন: আমার নাগালে যা ছিল করেছি, বাকিটা তো সব সময় আপনারই ছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "28:8": {
     "sections": [
       {

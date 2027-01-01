@@ -74563,6 +74563,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for the sweet water He keeps from the salt, and ask Him to guard what is good in you while you live and mix among people.",
     "lessonBn": "লোনা পানি থেকে যে মিঠা পানি আল্লাহ আগলে রাখেন, তার জন্য শোকর করুন। আর মানুষের মাঝে মিলেমিশে চলতে চলতে নিজের ভেতরের ভালোটুকু হেফাজতে রাখার জন্য তাঁর কাছেই চান।"
+  },
+  "28:7": {
+    "reflectionEn": "A newborn is in danger, and his mother is given one verse of words. First comes something she can do at once: nurse him. Then something no mother would choose: when you fear for him, put him on the river. Then two things to lay down, fear and grief, and two promises to hold: We will return him to you, and We will make him a messenger. That promise was hers, about her son, and I cannot claim it as my own. Still, I can learn from its order. She was given the next step, and Allah kept the outcome with Himself. What is the next right step in my hands today, and what am I gripping that was never mine to hold?",
+    "reflectionBn": "এক নবজাতকের প্রাণ বিপদে, আর তার মাকে দেওয়া হলো এক আয়াতের কয়েকটা কথা। প্রথমে এমন কাজ, যা তিনি তখনই করতে পারেন: তাকে দুধ খাওয়াও। তারপর এমন কাজ, যা কোনো মা নিজে বেছে নেবেন না: ভয় হলে তাকে নদীতে ভাসিয়ে দাও। তারপর দুটো জিনিস নামিয়ে রাখতে বলা হলো, ভয় আর দুঃখ। আর আঁকড়ে ধরার জন্য দেওয়া হলো দুটো ওয়াদা: আমি তাকে তোমার কাছে ফিরিয়ে দেব, আর তাকে রাসূল বানাব। এ ওয়াদা ছিল তাঁর, তাঁর ছেলেকে নিয়ে। আমি একে নিজের বলে দাবি করতে পারি না। তবু এর ক্রম থেকে শিখতে পারি। তাঁকে দেওয়া হয়েছিল শুধু পরের ধাপটা, ফলাফল আল্লাহ রেখেছিলেন নিজের কাছে। আজ আমার হাতে পরের ঠিক কাজটা কী? আর কোন জিনিসটা আমি মুঠোয় চেপে রেখেছি, যা ধরে রাখার ভার কখনো আমার ছিলই না?",
+    "pointsEn": [
+      "What is the one right thing I can do today for someone in my care, even while I am afraid for them?",
+      "When has fear been a useful signal telling me to act, and when has it only kept me frozen?",
+      "Which outcome have I been trying to hold that I now need to place with Allah?",
+      "Do I notice the small, ordinary acts of care, a meal or a night's watching, as part of obeying Allah?",
+      "How can I stand beside a parent who is afraid for a child, or who has lost one, without making promises that are not mine to make?"
+    ],
+    "pointsBn": [
+      "যাদের দেখাশোনার ভার আমার, তাদের নিয়ে ভয়ের মধ্যেও আজ তাদের জন্য কোন একটা ঠিক কাজ আমি করতে পারি?",
+      "ভয় কবে আমাকে সময়মতো কাজে নামিয়েছে, আর কবে শুধু জমিয়ে রেখেছে?",
+      "কোন ফলাফলটা আমি নিজের হাতে ধরে রাখতে চাইছি, যা এখন আল্লাহর হাতে তুলে দেওয়া দরকার?",
+      "এক বেলা খাওয়ানো বা রাত জেগে পাশে থাকার মতো ছোট ছোট যত্নকে আমি কি আল্লাহর আনুগত্যের অংশ বলে দেখি?",
+      "সন্তানকে নিয়ে ভয়ে থাকা বা সন্তান হারানো কোনো মা-বাবার পাশে আমি কীভাবে দাঁড়াব, যাতে এমন কোনো আশ্বাস না দিই যা দেওয়ার অধিকার আমার নেই?"
+    ],
+    "lessonEn": "Do the next right thing Allah has placed in your hands, even while you are afraid, and leave with Him the outcome that no hand of yours can hold.",
+    "lessonBn": "ভয় থাকলেও আল্লাহ আপনার হাতে যে পরের ঠিক কাজটা দিয়েছেন, সেটা করুন। আর যে ফলাফল আপনার হাতে ধরে রাখার নয়, তা তাঁর কাছে ছেড়ে দিন।"
   }
 };
 
