@@ -3259,6 +3259,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "It Opens With His Knowing",
+          "bn": "শুরুতেই আল্লাহর জানা"
+        },
+        "p": [
+          {
+            "en": "The verses before this one let the deniers speak. In 6:29 they say there is nothing but our worldly life, and 6:32 weighs that life and asks, will you not reason? Then the address turns to one man: qad na'lamu innahu la-yahzunuka alladhi yaqulun, We know that what they say grieves you. Ibn Kathir reads the line as Allah consoling His Prophet ﷺ over his people's denial, and he opens out the verb: We have full knowledge of their denying you, and of your sadness and sorrow over them.",
+            "bn": "এর আগের আয়াতগুলোতে অস্বীকারকারীরা কথা বলছিল। ৬:২৯ আয়াতে তারা বলে, দুনিয়ার জীবন ছাড়া আর কিছু নেই। ৬:৩২ সেই জীবনকে মেপে দেখিয়ে জিজ্ঞেস করে, তোমরা কি বুঝবে না? তারপর কথা ঘুরে আসে একজন মানুষের দিকে: কাদ না'লামু ইন্নাহু লা-ইয়াহযুনুকাল্লাযী ইয়াকূলূন, আমি জানি, তারা যা বলে তা তোমাকে দুঃখ দেয়। ইবন কাসীরের মতে, কওমের অস্বীকারে আল্লাহ এখানে তাঁর নবী ﷺ-কে সান্ত্বনা দিচ্ছেন। 'জানি' কথাটা তিনি খুলে বলেন এভাবে: তারা যে তোমাকে অস্বীকার করছে, আর তাদের জন্য তোমার যে দুঃখ ও আফসোস, সবই আমার পুরোপুরি জানা।"
+          },
+          {
+            "en": "Two small words make the sentence firm. Al-Jalalayn says qad is here for confirmation, so the sense is that We do indeed know. Al-Qurtubi explains why the next word is innahu and not annahu: the inna takes a kasra because of the lam that follows it, in la-yahzunuka. That lam is itself a letter of emphasis. So the grief is not mentioned in passing. Before the Prophet ﷺ is told anything about the people who hurt him, he is told, with stress on both halves of the sentence, that his hurt is known.",
+            "bn": "ছোট দুটি শব্দ বাক্যটাকে মজবুত করেছে। জালালাইনের মতে এখানে 'কাদ' এসেছে নিশ্চয়তা বোঝাতে, অর্থাৎ আমি অবশ্যই জানি। পরের শব্দটি আন্নাহু না হয়ে ইন্নাহু কেন, কুরতুবী তার কারণ বলেন: পরে লা-ইয়াহযুনুকা শব্দে লাম এসেছে বলেই ইন্না যের নিয়েছে। সেই লামও জোর দেওয়ার হরফ। তাই দুঃখের কথাটা এখানে কথার ফাঁকে বলে যাওয়া হয়নি। যারা কষ্ট দিচ্ছে তাদের সম্পর্কে কিছু বলার আগে নবী ﷺ-কে জানানো হলো, তাঁর কষ্ট আল্লাহর জানা। আর বাক্যের দুই অংশেই রইল জোর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hurt by Them, Hurting for Them",
+          "bn": "তাদের কথায় কষ্ট, তাদের জন্যও কষ্ট"
+        },
+        "p": [
+          {
+            "en": "What was being said? At-Tabari answers in a few words: their saying to him that he was a liar. As-Sa'di keeps to the same wound. What the deniers say about you, he writes, saddens you and displeases you. The Muyassar adds the word outwardly: what brings grief into your heart is your people's denial of you as it appears on the surface. In these readings the pain comes from the charge itself, spoken against a man who had told them the truth.",
+            "bn": "তারা কী বলছিল? তাবারী অল্প কথায় জবাব দেন: তারা তাঁকে মিথ্যাবাদী বলত। সা'দীও এই আঘাতের কথাই বলেন। তাঁর ভাষায়, অস্বীকারকারীরা তোমার সম্পর্কে যা বলে তা তোমাকে দুঃখ দেয়, তোমার খারাপ লাগে। মুয়াসসার একটি কথা যোগ করে, 'বাহ্যত'। কওমের লোকেরা বাইরে বাইরে যে অস্বীকার দেখায়, সেটাই তোমার মনে দুঃখ ঢোকায়। এসব ব্যাখ্যায় কষ্টের উৎস ওই অপবাদ, আর তা দেওয়া হচ্ছিল এমন একজনকে যিনি তাদের সত্যই বলেছিলেন।"
+          },
+          {
+            "en": "Ibn Kathir's wording faces another way. The sorrow is over them, and he sets beside it 35:8, 26:3 and 18:6, verses about a heart close to wearing itself out because others will not believe. The two are not rivals. A person can be stung by a lie told about him and still ache for the one who tells it. The reflection on 26:3 follows that second sorrow. Here the verse says only what they say, and leaves room for both.",
+            "bn": "ইবন কাসীরের কথার মুখ অন্য দিকে। তাঁর বর্ণনায় দুঃখটা তাদের জন্য। পাশে তিনি রাখেন ৩৫:৮, ২৬:৩ ও ১৮:৬। অন্যেরা ঈমান আনছে না বলে একটি হৃদয় নিজেকে প্রায় শেষ করে ফেলছে, আয়াতগুলো সেই কথাই বলে। দুই ব্যাখ্যায় কোনো বিরোধ নেই। নিজের নামে মিথ্যা শুনে মানুষ আহত হয়, আবার যে মিথ্যা বলছে তার জন্যও তার মন পোড়ে। দ্বিতীয় দুঃখটির কথা আছে ২৬:৩ আয়াতের আলোচনায়। এখানে আয়াত শুধু বলে 'তারা যা বলে', তাতে দুটিরই জায়গা থাকে।"
+          },
+          {
+            "en": "None of the commentaries used here calls this grief a fault, and the verse does not either. As-Sa'di adds what the patience asked of him was for: We commanded you to be patient only so that you would reach the high stations and the precious states. Patience in his reading is not a cure for feeling too much. It is a road upward, given to someone whose pain has just been acknowledged. In 15:97 Allah speaks in much the same way of his chest growing tight at what they say.",
+            "bn": "এখানে যেসব তাফসীর থেকে নেওয়া হয়েছে তার কোনোটিই এই দুঃখকে দোষ বলে না, আয়াতও বলে না। তাঁর কাছে যে সবর চাওয়া হয়েছিল তা কিসের জন্য, সা'দী সেটা যোগ করেন: আমি তোমাকে সবরের আদেশ দিয়েছি কেবল এজন্য যে তুমি উঁচু মর্যাদা আর মূল্যবান অবস্থায় পৌঁছাবে। সবর এখানে বেশি কষ্ট পাওয়ার চিকিৎসা নয়। এ হলো উপরে ওঠার পথ, আর তা দেওয়া হচ্ছে এমন একজনকে যাঁর ব্যথা এইমাত্র স্বীকার করা হলো। ১৫:৯৭ আয়াতেও আল্লাহ প্রায় একইভাবে বলেন, তাদের কথায় তাঁর বুক সংকুচিত হয়ে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like Land Found Barren",
+          "bn": "যেন অনুর্বর পাওয়া জমি"
+        },
+        "p": [
+          {
+            "en": "Fa-innahum la yukadhdhibunaka: they do not call you a liar. Al-Baghawi names the readers. Nafi' and al-Kisa'i read the verb light, yukdhibunaka; the others read it with the doubled letter, yukadhdhibunaka. Doubled, he says, it means to ascribe lying to someone and tell him, you lied. Light, it means to find him a liar. His picture is from farming: Arabs use the same verb form of land, ajdabtu and akhsabtu, when they come upon it and find it barren or fertile.",
+            "bn": "ফা-ইন্নাহুম লা ইউকাযযিবূনাকা: তারা তোমাকে মিথ্যাবাদী বলে না। কারা কোনভাবে পড়েছেন, বাগাভী তাঁদের নাম দেন। নাফি' ও কিসাঈ পড়েছেন হালকা করে, ইউকযিবূনাকা। অন্যরা পড়েছেন দ্বিত্বসহ, ইউকাযযিবূনাকা। তাঁর ব্যাখ্যায় দ্বিত্বসহ অর্থ কারও গায়ে মিথ্যার দাগ দেওয়া, মুখের উপর বলা যে তুমি মিথ্যা বলেছ। হালকা পাঠের অর্থ কাউকে মিথ্যাবাদী হিসেবে পাওয়া। উদাহরণটা তিনি আনেন জমি থেকে। কোনো জমিতে গিয়ে তাকে অনুর্বর বা উর্বর পেলে আরবরা ক্রিয়ার এই রূপেই বলে আজদাবতু, আখসাবতু।"
+          },
+          {
+            "en": "Al-Qurtubi, whose discussion of the word stands under 6:34, draws two senses from the light form. In the first, they would not find you a liar if they reflected on what you have brought. In the second, they cannot establish against you that you lie, since the same verb is used when you argue against a man and show his falsehood. With the doubled letter he takes it as: they do not deny you with any argument or proof. The end of the verse, he says, points to this.",
+            "bn": "শব্দটি নিয়ে কুরতুবীর আলোচনা আছে ৬:৩৪ আয়াতের অধীনে। হালকা রূপ থেকে তিনি দুটি অর্থ বের করেন। প্রথম অর্থ, তুমি যা এনেছ তা নিয়ে ভাবলে তারা তোমাকে মিথ্যাবাদী পেত না। দ্বিতীয় অর্থ, তুমি মিথ্যাবাদী, এটা তারা তোমার বিরুদ্ধে প্রমাণ করতে পারে না। কারণ কারও সঙ্গে যুক্তি দিয়ে তার মিথ্যা দেখিয়ে দিলেও এই ক্রিয়া ব্যবহার হয়। আর দ্বিত্বসহ পাঠের অর্থ তিনি করেন: তারা কোনো দলিল বা প্রমাণ দিয়ে তোমাকে অস্বীকার করে না। তাঁর মতে আয়াতের শেষ অংশ এদিকেই ইঙ্গিত করে।"
+          },
+          {
+            "en": "At-Tabari accepts both readings as well known and sound, and the reflection on 6:34 sets out his reasons, so they are not repeated here. What the two share matters most for the listener. Neither reading says that no one ever called him a liar; the same verse has just said that their words grieve him. Each says the word liar had nothing under it: no discovery, no evidence, no honest finding.",
+            "bn": "তাবারী দুটি পাঠকেই প্রসিদ্ধ ও সঠিক বলে মেনে নেন। তাঁর যুক্তি ৬:৩৪ আয়াতের আলোচনায় আছে, তাই এখানে আর বলা হলো না। শ্রোতার জন্য বড় কথা হলো দুই পাঠের মিলটুকু। কেউ কখনো তাঁকে মিথ্যাবাদী বলেনি, এমন দাবি কোনো পাঠেই নেই। এই আয়াতই তো একটু আগে বলল, তাদের কথা তাঁকে দুঃখ দেয়। দুই পাঠেরই বক্তব্য, 'মিথ্যাবাদী' কথাটার নিচে কোনো ভিত্তি ছিল না। তারা তেমন কিছু খুঁজে পায়নি, কোনো প্রমাণও তাদের হাতে ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Accounts of Not Denying",
+          "bn": "অস্বীকার না করার তিন ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gathers the early explanations under three heads. In the first, they do not deny you because they know. Qatada puts it briefly: they know that you are the Messenger of Allah, and they reject. Abu Salih, as-Suddi and Sa'id ibn Jubayr are listed with him. In the second, they do not deny you but deny what you brought, which is how Najiyah ibn Ka'b tells it, from the mouth of Abu Jahl. In the third, from Muhammad ibn Ka'b, the meaning is that they do not nullify what is in your hands.",
+            "bn": "আগের যুগের ব্যাখ্যাগুলো তাবারী সাজান তিনটি ভাগে। প্রথম ভাগে, তারা তোমাকে অস্বীকার করে না, কারণ তারা জানে। কাতাদা সংক্ষেপে বলেন: তারা জানে তুমি আল্লাহর রাসূল, তবু প্রত্যাখ্যান করে। এ ভাগে আবু সালিহ, সুদ্দী ও সাঈদ ইবন জুবাইরের নামও আছে। দ্বিতীয় ভাগে, তারা তোমাকে নয়, তুমি যা এনেছ সেটাকে অস্বীকার করে। নাজিয়া ইবন কা'ব আবু জাহলের মুখের কথা দিয়ে এভাবেই বর্ণনা করেন। তৃতীয় ব্যাখ্যা মুহাম্মাদ ইবন কা'বের: তোমার হাতে যা আছে, তারা তা বাতিল করে দেয় না।"
+          },
+          {
+            "en": "How wide is the word they? As-Sa'di tells the Prophet ﷺ not to suppose that their talk came from any confusion or doubt about him, and the Muyassar says they believe in his truthfulness deep within themselves. At-Tabari is more measured. Among the idolaters, he says, were people who did deny him and called him poet, soothsayer or madman, and there were others to whom his truth had become clear and who resisted out of envy. On his account the verse fits those others. Both descriptions are left standing here.",
+            "bn": "'তারা' বলতে কতজন? সা'দী নবী ﷺ-কে বলেন, তাদের কথা তোমার ব্যাপারে কোনো বিভ্রান্তি বা সন্দেহ থেকে এসেছে বলে মনে কোরো না। মুয়াসসারের ভাষায়, মনের গভীরে তারা তাঁর সত্যতায় বিশ্বাস করে। তাবারীর কথা আরও মাপা। তিনি বলেন, মুশরিকদের মধ্যে এমন লোক ছিল যারা সত্যিই তাঁকে অস্বীকার করত, বলত কবি, গণক বা পাগল। আবার এমন লোকও ছিল যাদের কাছে তাঁর সত্যতা স্পষ্ট হয়ে গিয়েছিল, তবু হিংসায় তারা বাধা দিত। তাঁর হিসাবে আয়াতটি এই দ্বিতীয় দলের সঙ্গে মেলে। দুটি বর্ণনাই এখানে পাশাপাশি রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports About Abu Jahl",
+          "bn": "আবু জাহলকে নিয়ে বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Several reports tie the verse to Abu Jahl. At-Tirmidhi (3064) records from 'Ali (RA) that he told the Prophet ﷺ they did not deny him but denied what he came with, and that the verse then came down; the wording is given in the reflection on 6:34. At-Tirmidhi follows it with a second route that stops at Najiyah and does not mention 'Ali, and says of it: this is more correct. He gives no other grading there. At-Tabari's two routes also stop at Najiyah, and al-Baghawi too tells it from him.",
+            "bn": "আয়াতটিকে আবু জাহলের সঙ্গে জুড়ে দেয় কয়েকটি বর্ণনা। তিরমিযী (৩০৬৪) আলী (রাঃ) থেকে আনেন, সে নবী ﷺ-কে বলেছিল, তারা তাঁকে নয়, তিনি যা এনেছেন তাকে অস্বীকার করে। তখন আয়াতটি নাযিল হয়। বর্ণনার পুরো ভাষ্য আছে ৬:৩৪ আয়াতের আলোচনায়। এরপর তিরমিযী আরেকটি সূত্র আনেন, যা নাজিয়ায় গিয়ে থেমে যায়, আলী (রাঃ)-এর নাম তাতে নেই। এটি সম্পর্কেই তিনি বলেন: এটিই অধিকতর সঠিক। সেখানে আর কোনো মান তিনি জানাননি। তাবারীর দুটি সূত্রও নাজিয়ায় থামে, বাগাভীও তাঁর থেকেই বর্ণনা করেন।"
+          },
+          {
+            "en": "As-Suddi tells of a private talk in which al-Akhnas ibn Shariq asked Abu Jahl for the truth, and he swore that Muhammad ﷺ had never lied; 6:34 tells that story too. The commentaries attach it differently. In al-Baghawi it ends, so Allah sent down this verse. At-Tabari places the talk on the day of Badr and ends it, so that is His saying, which matches the story to the verse without saying that it caused it. Neither of them grades the report.",
+            "bn": "সুদ্দী এক গোপন আলাপের কথা বলেন। আখনাস ইবন শারীক আবু জাহলের কাছে সত্যটা জানতে চেয়েছিল, আর সে কসম করে বলেছিল মুহাম্মাদ ﷺ কখনো মিথ্যা বলেননি। এ কাহিনিও ৬:৩৪ আয়াতের আলোচনায় আছে। তবে আয়াতের সঙ্গে এর সম্পর্ক সবাই একভাবে দেখাননি। বাগাভীর বর্ণনা শেষ হয় এভাবে: তখন আল্লাহ এই আয়াত নাযিল করলেন। তাবারী আলাপটিকে রাখেন বদরের দিনে, আর শেষ করেন এই বলে: এটাই আল্লাহর সেই কথা। তাতে ঘটনা আয়াতের সঙ্গে মেলে, কিন্তু ঘটনার কারণেই আয়াত নাযিল হয়েছে, এমন কথা থাকে না। দুজনের কেউই বর্ণনাটির মান জানাননি।"
+          },
+          {
+            "en": "Two more are only noted. Al-Qurtubi brings from Abu Maysara a similar exchange with Abu Jahl and his companions, without a chain or a grading. At-Tabari also relays, by two routes ending at Abu Salih, a report about Jibril (AS) and the Prophet's ﷺ sorrow. No one is named above Abu Salih and at-Tabari does not grade it, so its words are not given here. The sense of the verse does not depend on any of these.",
+            "bn": "আরও দুটি বর্ণনার শুধু উল্লেখ থাকল। কুরতুবী আবু মাইসারা থেকে আনেন আবু জাহল ও তার সঙ্গীদের সঙ্গে প্রায় একই রকম কথাবার্তা, কোনো সনদ বা মান ছাড়া। তাবারী জিবরীল (আঃ) ও নবী ﷺ-এর দুঃখ নিয়ে একটি বর্ণনাও আনেন, দুটি সূত্রে, দুটিই থামে আবু সালিহের কাছে। আবু সালিহের উপরে কারও নাম নেই, তাবারীও মান বলেননি, তাই এর কথাগুলো এখানে দেওয়া হলো না। আয়াতের অর্থ এসব বর্ণনার কোনোটির উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named by What They Did",
+          "bn": "কাজ দিয়েই তাদের পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Wa-lakinna az-zalimina: but the wrongdoers. The sentence began with they, and could have gone on with they. Al-Jalalayn points out that a noun has taken the pronoun's place. So the people who were only they are now called by what they were doing. At-Tabari explains the word here as those who associate partners with Allah. The Muyassar ties it to the refusal itself: because of their wrongdoing and aggression they reject the clear proofs of your truthfulness.",
+            "bn": "ওয়া লাকিন্নায যালিমীনা: বরং যালিমরা। বাক্য শুরু হয়েছিল 'তারা' দিয়ে, 'তারা' দিয়েই চলতে পারত। জালালাইন ধরিয়ে দেন, সর্বনামের জায়গায় এখানে বিশেষ্য এসেছে। এতক্ষণ যারা ছিল শুধু 'তারা', এবার তাদের ডাকা হলো তাদের কাজের নামে। তাবারীর মতে এখানে যালিম মানে যারা আল্লাহর সঙ্গে শরীক করে। মুয়াসসার শব্দটিকে জুড়ে দেয় প্রত্যাখ্যানের সঙ্গেই: নিজেদের যুলুম আর সীমালঙ্ঘনের কারণে তারা তোমার সত্যতার স্পষ্ট প্রমাণগুলো মানে না।"
+          },
+          {
+            "en": "What they reject is bi-ayati Allah, the signs of Allah, and the phrase comes before its verb. At-Tabari takes it broadly: Allah's proofs, the verses of His Book, and His Messenger. As-Suddi narrows it to one: the signs here are Muhammad ﷺ himself. Al-Jalalayn says the Qur'an, and as-Sa'di the signs that Allah placed at the Prophet's ﷺ hands. Ma'arif al-Qur'an draws the consequence. On one reading they did deny him openly, yet to deny him is, in its outcome, to deny Allah and His signs.",
+            "bn": "তারা প্রত্যাখ্যান করে বিআয়াতিল্লাহ, আল্লাহর আয়াত ও নিদর্শন। আরবিতে কথাটা এসেছে ক্রিয়ার আগে। তাবারী একে ব্যাপক অর্থে নেন: আল্লাহর প্রমাণ, তাঁর কিতাবের আয়াত আর তাঁর রাসূল। সুদ্দী নামিয়ে আনেন একটিতে: এখানে আয়াত বলতে মুহাম্মাদ ﷺ নিজেই। জালালাইন বলেন কুরআন। সা'দী বলেন সেসব নিদর্শন, যা আল্লাহ নবী ﷺ-এর হাতে প্রকাশ করেছেন। এর ফল কী দাঁড়ায়, মাআরিফুল কুরআন তা বলে। এক ব্যাখ্যায় তারা প্রকাশ্যে তাঁকে অস্বীকার করতই, কিন্তু তাঁকে অস্বীকার করার পরিণাম আল্লাহ ও তাঁর নিদর্শনকেই অস্বীকার করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain Inside, Refusing Aloud",
+          "bn": "ভেতরে নিশ্চিত, মুখে প্রত্যাখ্যান"
+        },
+        "p": [
+          {
+            "en": "The last verb is yajhadun. Ibn Kathir describes it in motion: they oppose the truth stubbornly and push it away with their chests. Al-Baghawi says they do not deny you in secret, since they had known your truthfulness in the past; what they deny is revelation and signs. He then sets beside it 27:14, about Pharaoh and his people, who rejected the signs while their own selves were certain of them. Al-Qurtubi says on that verse that it shows they were being obstinate.",
+            "bn": "শেষ ক্রিয়াটি ইয়াজহাদূন। ইবন কাসীর একে আঁকেন চলমান ছবির মতো: তারা জেদ করে সত্যের বিরোধিতা করে, বুক দিয়ে ঠেলে তাকে সরিয়ে দেয়। বাগাভী বলেন, গোপনে তারা তোমাকে মিথ্যাবাদী ভাবে না, কারণ অতীতে তোমার সত্যবাদিতা তারা দেখেছে। তারা অস্বীকার করে ওহী আর নিদর্শনকে। এরপর তিনি পাশে রাখেন ২৭:১৪। সেখানে ফিরআউন ও তার কওম নিদর্শন প্রত্যাখ্যান করেছিল, অথচ তাদের নিজেদের মন তাতে নিশ্চিত ছিল। ওই আয়াতে কুরতুবীর কথা: এতে বোঝা যায় তারা জেদ করছিল।"
+          },
+          {
+            "en": "On 27:14 at-Tabari carries a question from Ibn Zayd that could be asked here too. They were certain that the signs from Allah were true, so why did they reject them? He answers with the verse's own words: zulman wa-'uluwwan, out of wrongdoing and haughtiness. Zulm is the root our verse uses when it calls these people az-zalimin. That link is drawn by this reflection, but it suggests where the trouble lay. More proof would not have mended it, because proof was not what was missing.",
+            "bn": "২৭:১৪ আয়াতে তাবারী ইবন যায়দের একটি প্রশ্ন আনেন, যা এখানেও করা যায়। আল্লাহর নিদর্শন যে সত্য, তাতে তারা নিশ্চিত ছিল। তাহলে প্রত্যাখ্যান করল কেন? জবাবটা তিনি আয়াতের শব্দ দিয়েই দেন: যুলমান ওয়া উলুওয়ান, যুলুম আর অহংকারের কারণে। আমাদের আয়াতও এই লোকদের যালিম বলে ডাকে একই যুলুম ধাতু থেকে। দুই আয়াতের এই মিল আমাদের নিজেদের লক্ষ করা, তবু সমস্যাটা কোথায় ছিল তার একটা আভাস এতে মেলে। আরও প্রমাণ এলেও তা সারত না, কারণ অভাবটা প্রমাণের ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What an Opponent Conceded",
+          "bn": "প্রতিপক্ষও যা মেনে নিল"
+        },
+        "p": [
+          {
+            "en": "Why would they know? As-Sa'di answers from daily life: they knew his truthfulness, his comings and goings and all his circumstances, so much so that before he was sent they used to call him al-Amin, the trustworthy. Al-Qurtubi relays the same reason from Ibn 'Abbas (RA). Trust like that is built in markets and homes, over years, before anyone needs it as evidence. When the message came, his life had already spoken for him.",
+            "bn": "তারা জানবে কীভাবে? সা'দী জবাব দেন রোজকার জীবন থেকে। তাঁর সত্যবাদিতা, আসা-যাওয়া, সব হাল-অবস্থা তাদের জানা ছিল। এতটাই যে নবুওয়াতের আগে তারা তাঁকে ডাকত আল-আমীন, বিশ্বস্ত। কুরতুবী ইবন আব্বাস (রাঃ) থেকে একই কারণ বর্ণনা করেন। এমন আস্থা গড়ে ওঠে বাজারে আর ঘরে, বছরের পর বছর ধরে, প্রমাণ হিসেবে কাজে লাগার অনেক আগে। বার্তা যখন এল, তাঁর জীবন তখন আগেই তাঁর হয়ে কথা বলে রেখেছে।"
+          },
+          {
+            "en": "A general narration, not attached to this verse by the commentaries here, shows the same thing. In al-Bukhari (7), Ibn 'Abbas relates from Abu Sufyan, then still an opponent, how Heraclius questioned him. Summing up the answers, Heraclius said: \"I further asked whether he was ever accused of telling lies before he said what he said, and your reply was in the negative. So I wondered how a person who does not tell a lie about others could ever tell a lie about Allah.\" The inference is the ruler's, not a saying of the Prophet ﷺ.",
+            "bn": "একটি সাধারণ বর্ণনায় একই জিনিস দেখা যায়, যদিও এখানকার তাফসীরগুলো সেটাকে এই আয়াতের সঙ্গে জোড়েনি। বুখারীতে (৭) ইবন আব্বাস (রাঃ) বর্ণনা করেন আবু সুফিয়ান থেকে, যিনি তখনো বিরোধী পক্ষে। হিরাক্লিয়াস তাঁকে নানা প্রশ্ন করেছিলেন। উত্তরগুলো গুছিয়ে হিরাক্লিয়াস বললেন: \"আমি আরও জিজ্ঞেস করেছিলাম, এ কথা বলার আগে তাঁর বিরুদ্ধে কখনো মিথ্যা বলার অভিযোগ উঠেছিল কি না। আপনি বলেছেন, না। তাই আমি ভাবলাম, যে মানুষ অন্যদের নিয়ে মিথ্যা বলে না, সে আল্লাহকে নিয়ে মিথ্যা বলবে কীভাবে!\" এ যুক্তি একজন শাসকের, নবী ﷺ-এর হাদীস নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Ours to Read Hearts",
+          "bn": "অন্তর পড়ার দায় আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "One thing needs saying plainly. The verse describes people who faced the Prophet ﷺ in his own time, and only Allah could say what was in their hearts. It licenses nothing against any living person or community: no contempt, no harm, and no claim that someone who disagrees with us secretly knows we are right. He may have a real question. And the comfort was given to a man whose truthfulness was beyond doubt. When my words are refused, the fault may well be in my manner or my facts.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি তাদের কথা বলে যারা নবী ﷺ-এর সময়ে তাঁর মুখোমুখি হয়েছিল। তাদের অন্তরে কী ছিল তা কেবল আল্লাহই বলতে পারেন। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অবজ্ঞা নয়, ক্ষতি নয়, এমন দাবিও নয় যে দ্বিমতকারী মনে মনে জানে আমরাই ঠিক। তার হয়তো সত্যিই একটা প্রশ্ন আছে। তাছাড়া এ সান্ত্বনা যাঁকে দেওয়া হয়েছিল, তাঁর সত্যবাদিতায় কোনো সন্দেহ ছিল না। আমার কথা কেউ না মানলে দোষটা আমার বলার ধরনে বা আমার তথ্যেও থাকতে পারে।"
+          },
+          {
+            "en": "What remains for us is a mirror and a comfort. The mirror: is there something I have recognised as true and still push away, because of who said it or what it would cost me? The comfort: whoever is hurt by words while trying to be honest can begin where the verse begins, with a Lord who already knows. The next verse, 6:34, goes on to the messengers who were denied before him and held firm.",
+            "bn": "আমাদের জন্য তাহলে থাকে এক আয়না আর এক সান্ত্বনা। আয়নাটা এই: এমন কিছু কি আছে যা সত্য বলে চিনেছি, তবু দূরে ঠেলে রাখছি, কে বলেছে তা দেখে, কিংবা মানলে কী হারাব সেই ভয়ে? আর সান্ত্বনা হলো, সৎ থাকতে গিয়ে কারও কথায় যে আহত হয়, সে শুরু করতে পারে আয়াতটি যেখানে শুরু, সেই রবের কাছে যিনি আগে থেকেই জানেন। পরের আয়াত ৬:৩৪ বলে তাঁর আগের রাসূলদের কথা, যাঁদের অস্বীকার করা হয়েছিল আর যাঁরা অটল ছিলেন।"
+          }
+        ]
+      }
+    ]
+  },
   "6:34": {
     "sections": [
       {

@@ -73523,6 +73523,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer a warning while it is still only words; being left alone for now is time to turn back to Allah, not proof that all is well.",
     "lessonBn": "সাবধানবাণী যখন শুধু কথা হয়ে আছে, তখনই সাড়া দিন। এখনো কিছু ঘটেনি মানে সব ঠিক আছে, তা নয়; এ হলো আল্লাহর দিকে ফেরার সময়।"
+  },
+  "6:33": {
+    "reflectionEn": "Before any advice, Allah says: We know. He knows what their words do to the heart of His Messenger, and He says so plainly, without blaming the grief. Then He lifts part of the weight. It is not you they find false; it is the signs of Allah that the wrongdoers refuse. Many had known this man as truthful for years, and pride, not want of proof, closed the door for them. I hear two things for myself. When words hurt me, the One who knows has known before I speak. And when a true word reaches me from someone I envy or dislike, I should ask what I am really refusing: the person, my own loss of face, or something that came from Allah.",
+    "reflectionBn": "কোনো উপদেশের আগে আল্লাহ বলেন: আমি জানি। মানুষের কথা তাঁর রাসূলের মনে কতটা লাগে তা তিনি জানেন, আর সে কথা তিনি খোলাখুলি বলেন, দুঃখটাকে দোষ না দিয়ে। তারপর বোঝার খানিকটা নামিয়ে দেন। তারা আপনাকে মিথ্যাবাদী মনে করে না, যালিমরা ফিরিয়ে দিচ্ছে আল্লাহর আয়াত। তাদের অনেকেই বছরের পর বছর এই মানুষটিকে সত্যবাদী বলে চিনত। তাদের দরজা বন্ধ করেছে অহংকার, প্রমাণের অভাব নয়। নিজের জন্য এখানে দুটি কথা শুনি। কারও কথায় যখন কষ্ট পাই, আমি মুখ খোলার আগেই একজন তা জানেন। আর যাকে হিংসা করি বা অপছন্দ করি, তার মুখে সত্য কথা শুনলে নিজেকে জিজ্ঞেস করা দরকার, আসলে কী ফিরিয়ে দিচ্ছি: মানুষটাকে, নিজের মান খোয়ানোর ভয়কে, নাকি আল্লাহর কাছ থেকে আসা কিছুকে?",
+    "pointsEn": [
+      "Which words have been hurting me lately, and have I told Allah about them, knowing that He already knows?",
+      "Is there a truth I accept in private but will not admit aloud, and what am I afraid of losing if I do?",
+      "When did I last turn down good advice because of who gave it?",
+      "If people refuse something true from me, is it the truth they mind, or the way I said it?",
+      "Would those who disagree with me still say that I do not lie?"
+    ],
+    "pointsBn": [
+      "ইদানীং কার কোন কথা আমাকে কষ্ট দিচ্ছে? আল্লাহ তো আগে থেকেই জানেন, তবু আমি কি তাঁর কাছে সে কথা বলেছি?",
+      "এমন কোনো সত্য কি আছে যা মনে মনে মানি, কিন্তু মুখে স্বীকার করি না? স্বীকার করলে কী হারানোর ভয় পাই?",
+      "কে বলছে তা দেখে ভালো পরামর্শ ফিরিয়ে দিয়েছি, এমনটা শেষ কবে হয়েছে?",
+      "আমার মুখের সত্য কথা কেউ না মানলে তার আপত্তি কোথায়, সত্যটায়, নাকি আমার বলার ধরনে?",
+      "যারা আমার সঙ্গে একমত নয়, তারাও কি বলবে যে আমি মিথ্যা বলি না?"
+    ],
+    "lessonEn": "Take your hurt to Allah, who already knows it, and never refuse a truth you recognise because of pride or because of who brought it.",
+    "lessonBn": "মনের কষ্ট আল্লাহর কাছে নিয়ে যান, তিনি তা আগে থেকেই জানেন। আর যে সত্য চিনতে পেরেছেন, অহংকারে বা কে এনেছে তা দেখে সেটা ফিরিয়ে দেবেন না।"
   }
 };
 
