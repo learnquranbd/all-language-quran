@@ -77861,6 +77861,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When hardship comes, remember that Allah told you it would, and that His help follows; say that He spoke the truth before you see the end, and keep obeying Him.",
     "lessonBn": "কষ্ট এলে মনে রাখুন, আল্লাহ এর কথা আগেই জানিয়েছেন, আর তাঁর সাহায্যও এর পরেই আসে। শেষটা দেখার আগেই বলুন তিনি সত্য বলেছেন, আর তাঁর আনুগত্যে লেগে থাকুন।"
+  },
+  "3:174": {
+    "reflectionEn": "They had gone out wounded, into news meant to stop them. Now they are on the way home. The verse says what they carried back: favour from Allah, bounty besides, and no harm from the danger they had been told to fear. Then it adds the one thing they had done themselves: they followed what pleases Allah. I usually notice the danger and forget the safe return. I brace for the meeting, the test result, the journey, and when nothing goes wrong I pick up the next worry without a word. This verse stops and counts, and it says whom the gifts came from. Safety and gain were given to them; His pleasure was what they walked after. When I come home safe today, whom will I thank first?",
+    "reflectionBn": "আহত শরীর নিয়েই তাঁরা বেরিয়েছিলেন, কানে ছিল এমন খবর যা তাঁদের থামাতে চেয়েছিল। এখন তাঁরা ঘরে ফিরছেন। কী নিয়ে ফিরছেন, আয়াত তা বলে: আল্লাহর নিয়ামত, তার সঙ্গে বাড়তি অনুগ্রহ, আর যে বিপদের ভয় দেখানো হয়েছিল তার কোনো আঁচড় নেই। এরপর আসে সেই কাজের কথা, যা তাঁরা নিজেরা করেছিলেন: আল্লাহ যাতে খুশি, তার পেছনে চলেছিলেন। আমি সাধারণত বিপদটা দেখি, নিরাপদে ফেরাটা ভুলে যাই। সাক্ষাৎকার, পরীক্ষার ফল বা সফর নিয়ে বুক ধুকপুক করে। সব ভালোয় ভালোয় মিটে গেলে একটা কথাও না বলে পরের দুশ্চিন্তাটা হাতে তুলে নিই। এ আয়াত থেমে হিসাব করে, আর বলে দেয় এসব কার দেওয়া। নিরাপত্তা আর লাভ তাঁরা পেয়েছিলেন, আর হেঁটেছিলেন তাঁর সন্তুষ্টির পেছনে। আজ নিরাপদে ঘরে ফিরে আমি সবার আগে কার শুকরিয়া আদায় করব?",
+    "pointsEn": [
+      "Which danger passed me by this month without my ever thanking Allah for it?",
+      "When something I feared turns out well, how long is it before I start worrying about the next thing?",
+      "Do I see my ordinary earnings as bounty from Allah, and do I earn them in a way that fits that name?",
+      "In a decision I face now, what would following Allah's pleasure look like if I left people's approval out of it?",
+      "If the day does not end the way I hope, which part of this verse can I still live by?"
+    ],
+    "pointsBn": [
+      "এ মাসে কোন বিপদ আমার পাশ কাটিয়ে গেছে, অথচ সেজন্য একবারও আল্লাহর শুকরিয়া আদায় করিনি?",
+      "যা নিয়ে ভয়ে ছিলাম তা ভালোয় ভালোয় মিটে গেলে পরের দুশ্চিন্তায় ঢুকতে আমার কতক্ষণ লাগে?",
+      "আমার রোজকার আয়কে কি আল্লাহর অনুগ্রহ বলে দেখি? যেভাবে আয় করি, তা কি এই নামের সঙ্গে মানায়?",
+      "সামনে যে সিদ্ধান্ত, তাতে লোকে কী বলবে সেই হিসাব সরিয়ে রাখলে আল্লাহর সন্তুষ্টির পথটা কেমন দেখায়?",
+      "দিনটা যদি আমার আশামতো শেষ না হয়, এ আয়াতের কোন অংশ তখনো আমার জীবনে খাটবে?"
+    ],
+    "lessonEn": "When a feared day ends safely, name it as Allah's favour and thank Him before moving on, and follow what pleases Him whether or not the gain comes.",
+    "lessonBn": "ভয়ের দিনটা নিরাপদে কেটে গেলে তাকে আল্লাহর নিয়ামত বলে চিনুন, সামনে এগোনোর আগে তাঁর শুকরিয়া আদায় করুন। আর লাভ আসুক বা না আসুক, তিনি যাতে খুশি তার পেছনেই চলুন।"
   }
 };
 

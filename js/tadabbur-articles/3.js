@@ -16539,6 +16539,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:174": {
+    "sections": [
+      {
+        "h": {
+          "en": "They Turned for Home",
+          "bn": "এবার ঘরের পথে"
+        },
+        "p": [
+          {
+            "en": "Fa-nqalabu bi-ni'matin mina Allahi wa fadlin lam yamsashum su', wa-ttaba'u ridwana Allah, wa-Allahu dhu fadlin 'azim: so they returned with favour from Allah and bounty, no harm having touched them, and they followed the pleasure of Allah, and Allah is the possessor of great bounty. The verse before left these Companions with a frightening report in their ears and one sentence of trust on their lips. How they came to be there is told at 3:172 and 3:173. This verse opens with so, and brings them back.",
+            "bn": "ফানকালাবূ বিনি'মাতিম মিনাল্লাহি ওয়া ফাদলিল লাম ইয়ামসাসহুম সূউন, ওয়াত্তাবাঊ রিদওয়ানাল্লাহ, ওয়াল্লাহু যূ ফাদলিন আযীম: ফলে তাঁরা ফিরে এলেন আল্লাহর নিয়ামত ও অনুগ্রহ নিয়ে, কোনো অনিষ্ট তাঁদের ছোঁয়নি। তাঁরা আল্লাহর সন্তুষ্টির অনুসরণ করেছিলেন, আর আল্লাহ মহা অনুগ্রহের মালিক। আগের আয়াতে এই সাহাবীদের কানে ছিল ভয় ধরানো খবর, মুখে ছিল ভরসার একটি বাক্য। সেখানে তাঁরা কীভাবে পৌঁছেছিলেন, তা বলা আছে ৩:১৭২ ও ৩:১৭৩-এর আলোচনায়। এ আয়াত শুরু হয় 'ফলে' দিয়ে, আর তাঁদের ঘরে ফেরায়।"
+          },
+          {
+            "en": "At-Tabari and al-Baghawi gloss the verb as insarafu, they left and went their way; as-Sa'di as raja'u, they went back. The surah has used this verb before, for worse returns. In 3:127 some of those who disbelieved turn back disappointed. 3:144 asks whether the believers would turn back on their heels if the Messenger ﷺ died or was killed, and 3:149 warns them of turning back as losers. Here the word carries no blame. What makes a return good or bad is what a person turned from, and what he brings with him.",
+            "bn": "তাবারী ও বাগাভী ক্রিয়াটির অর্থ করেন ইনসারাফূ, অর্থাৎ সেখান থেকে চলে এলেন। সা'দী বলেন রাজাঊ, ফিরে এলেন। এ সূরায় ক্রিয়াটি আগেও এসেছে, তবে মন্দ ফেরা বোঝাতে। ৩:১২৭ আয়াতে কাফিরদের একটা অংশ ফেরে হতাশ হয়ে। ৩:১৪৪ জিজ্ঞেস করে, রাসূল ﷺ মারা গেলে বা নিহত হলে মুমিনরা কি উল্টো পায়ে ফিরে যাবে? আর ৩:১৪৯ সাবধান করে ক্ষতিগ্রস্ত হয়ে ফেরা নিয়ে। এখানে শব্দটিতে কোনো নিন্দা নেই। ফেরা ভালো না মন্দ, তা ঠিক হয় মানুষ কী ছেড়ে এল আর সঙ্গে কী আনল, তা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Battle That Never Came",
+          "bn": "যে লড়াই আর হলোই না"
+        },
+        "p": [
+          {
+            "en": "What was the favour? At-Tabari answers: 'afiya, well-being, from their Lord, in that they met no enemy on that march. Al-Baghawi says almost the same. As-Suddi, in at-Tabari, gives the single word 'afiya, and Ibn Kathir relays from al-Bayhaqi a report in which Ibn 'Abbas (RA) says the favour was that they came through safe. For these readers the first gift in the verse is something that did not happen. They had set out ready for a battle, and it never came.",
+            "bn": "নিয়ামতটা কী ছিল? তাবারীর উত্তর: রবের পক্ষ থেকে আফিয়াত, অর্থাৎ নিরাপদ থাকা, কারণ সেই যাত্রায় কোনো শত্রুর মুখোমুখি তাঁদের হতে হয়নি। বাগাভীও প্রায় একই কথা বলেন। তাবারীর বর্ণনায় সুদ্দী এক শব্দেই সারেন: আফিয়াত। ইবন কাসীর বায়হাকী থেকে একটি বর্ণনা আনেন, যেখানে ইবন আব্বাস (রাঃ) বলেন, নিয়ামত হলো তাঁরা নিরাপদে রক্ষা পেয়েছিলেন। এঁদের চোখে আয়াতের প্রথম উপহার এমন কিছু, যা ঘটেইনি। তাঁরা লড়াইয়ের জন্য তৈরি হয়ে বেরিয়েছিলেন, সেই লড়াই আর আসেনি।"
+          },
+          {
+            "en": "Others look elsewhere. Al-Muyassar explains the favour as abundant reward. As-Sa'di places it before the outcome: Allah favoured them by enabling them to go out in the state they were in and to rely on their Lord. On his reading the gift had begun before anyone knew how the march would end, for the strength to obey was itself given. Ma'arif al-Qur'an returns to the safety: awe fell on the hearts of the other side, and the Companions were spared the battlefield.",
+            "bn": "অন্যরা তাকান অন্য দিকে। মুয়াসসার নিয়ামতের অর্থ করে বিপুল সওয়াব। সা'দী একে রাখেন ফলাফলেরও আগে: ওই অবস্থাতেই বেরিয়ে পড়ার আর রবের উপর ভরসা করার তাওফীক দিয়ে আল্লাহ তাঁদের উপর অনুগ্রহ করেছিলেন। তাঁর ব্যাখ্যায় উপহার শুরু হয়ে গিয়েছিল তখনই, যখন যাত্রার শেষ কেউ জানে না। আনুগত্যের শক্তিটুকুও তো দেওয়া জিনিস। মাআরিফুল কুরআন ফেরে নিরাপত্তার কথায়। প্রতিপক্ষের অন্তরে ভয় ঢেলে দেওয়া হয়েছিল, আর সাহাবীরা বেঁচে গিয়েছিলেন যুদ্ধের ময়দানের কষ্ট থেকে।"
+          },
+          {
+            "en": "Ibn Kathir ties the safety to the sentence spoken in 3:173. When they relied on Allah, he writes, He sufficed them in what worried them and turned back from them the force of those who meant to plot against them. In the hadith quoted at 3:142 the Prophet ﷺ tells people not to wish for a meeting with the enemy, and to ask Allah for al-'afiya, the very word at-Tabari uses here.",
+            "bn": "ইবন কাসীর এই নিরাপত্তাকে জোড়েন ৩:১৭৩ আয়াতে বলা বাক্যটির সঙ্গে। তিনি লেখেন, তাঁরা যখন আল্লাহর উপর ভরসা করলেন, তাঁদের দুশ্চিন্তার ব্যাপারে তিনিই যথেষ্ট হয়ে গেলেন। যারা তাঁদের বিরুদ্ধে চক্রান্ত করতে চেয়েছিল, তাদের আক্রমণ তিনি ফিরিয়ে দিলেন। ৩:১৪২-এর আলোচনায় উদ্ধৃত হাদীসে নবী ﷺ মানুষকে বলেন শত্রুর মুখোমুখি হওয়ার আকাঙ্ক্ষা না করতে, আর আল্লাহর কাছে আফিয়াত চাইতে। তাবারী এখানে ঠিক এই শব্দটিই ব্যবহার করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trade Counted as Bounty",
+          "bn": "বেচাকেনার লাভও অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "Then comes fadl, bounty, and the early voices in at-Tabari are plainly practical about it. Mujahid says the bounty is what they gained of trade and reward. As-Suddi says it is trade. Al-Baghawi writes: trade and profit, what they gained in the market. At-Tabari, in his own words, speaks of the profits of the trading they did and the reward they earned. Ibn Jurayj calls what they got by buying and selling a favour from Allah and a bounty, with no one there to compete with them.",
+            "bn": "এরপর ফাদল, অনুগ্রহ। তাবারী যেসব প্রাচীন মত জড়ো করেছেন, সেগুলো এ নিয়ে একেবারে বাস্তব কথা বলে। মুজাহিদ বলেন, অনুগ্রহ হলো ব্যবসা ও সওয়াব থেকে তাঁরা যা পেয়েছিলেন। সুদ্দী বলেন, ব্যবসা। বাগাভী লেখেন: ব্যবসা আর মুনাফা, বাজারে তাঁরা যা পেয়েছিলেন। তাবারী নিজের ভাষায় বলেন তাঁদের করা ব্যবসার লাভ আর অর্জিত সওয়াবের কথা। ইবন জুরাইজের কাছে কেনাবেচা থেকে পাওয়া সবটুকুই আল্লাহর নিয়ামত ও অনুগ্রহ, যেখানে তাঁদের সঙ্গে পাল্লা দেওয়ার কেউ ছিল না।"
+          },
+          {
+            "en": "The report Ibn Kathir relays from al-Bayhaqi adds a scene. In the days of the season a caravan passed by, Ibn 'Abbas (RA) says; the Messenger of Allah ﷺ bought it, made money on it, and divided that among his Companions. Ibn Kathir gives the chain and no grading. Al-Muyassar stands apart: for it the bounty is the high rank they won. So the one word is read as coins shared out on a journey and as a station with Allah.",
+            "bn": "ইবন কাসীর বায়হাকী থেকে যে বর্ণনা আনেন, তাতে একটি দৃশ্যও আছে। ইবন আব্বাস (রাঃ) বলেন, তখন মৌসুমের দিন, একটি কাফেলা পাশ দিয়ে যাচ্ছিল। রাসূলুল্লাহ ﷺ তা কিনে নিলেন, তাতে লাভ হলো, আর সেই লাভ তিনি সাহাবীদের মধ্যে ভাগ করে দিলেন। ইবন কাসীর সনদ উল্লেখ করেন, মান বলেন না। মুয়াসসারের কথা আলাদা: সেখানে অনুগ্রহ মানে তাঁদের পাওয়া উঁচু মর্যাদা। একই শব্দকে তাই কেউ পড়েন সফরে ভাগ করা টাকা হিসেবে, কেউ আল্লাহর কাছে মর্যাদা হিসেবে।"
+          },
+          {
+            "en": "Ordinary earnings carry this name elsewhere too. 2:198 tells pilgrims there is no blame in seeking bounty from their Lord, and the article there describes the fairs behind it; 62:10 sends people out after the prayer to seek Allah's bounty. Another report from Ibn 'Abbas (RA), in at-Tabari, sets the two halves of this journey side by side: they obeyed Allah and sought what they needed, and no one hurt them.",
+            "bn": "সাধারণ রুজিকে কুরআন অন্য জায়গাতেও এ নামে ডাকে। ২:১৯৮ হাজীদের বলে, রবের অনুগ্রহ খোঁজায় কোনো দোষ নেই। এর পেছনের মেলাগুলোর কথা আছে ওই আয়াতের আলোচনায়। ৬২:১০ নামাযের পর মানুষকে পাঠায় আল্লাহর অনুগ্রহ খুঁজতে। তাবারীতে ইবন আব্বাস (রাঃ) থেকে আরেকটি বর্ণনা এই সফরের দুই দিককে পাশাপাশি রাখে: তাঁরা আল্লাহর আনুগত্য করেছেন, নিজেদের প্রয়োজনও খুঁজেছেন, আর কেউ তাঁদের কষ্ট দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Market Was It?",
+          "bn": "কোথাকার বাজার ছিল সেটা?"
+        },
+        "p": [
+          {
+            "en": "Where did they trade? The disagreement set out at 3:173 returns here. At-Tabari reads this as the return from the march after the enemy to Hamra' al-Asad, and puts the profits on that journey. Al-Muyassar also brings them back from Hamra' al-Asad to Madinah, and Ma'arif al-Qur'an speaks of a market there. As-Suddi places the buying at the Lesser Badr, at Badr's seasonal fair. So does Mujahid, as Ibn Kathir quotes him: they reached Badr, found the market on, and bought.",
+            "bn": "তাঁরা ব্যবসা করলেন কোথায়? ৩:১৭৩-এর আলোচনায় যে মতভেদ আছে, তা এখানে ফিরে আসে। তাবারীর কাছে এ হলো শত্রুর পিছু নিয়ে হামরাউল আসাদ পর্যন্ত গিয়ে সেখান থেকে ফেরা, আর লাভটাও তিনি সেই সফরেই রাখেন। মুয়াসসারও তাঁদের হামরাউল আসাদ থেকে মদীনায় ফেরায়। মাআরিফুল কুরআন সেখানকার এক বাজারের কথা বলে। সুদ্দীর মতে কেনাকাটা হয়েছিল ছোট বদরে, বদরের মৌসুমি মেলায়। ইবন কাসীরের উদ্ধৃতিতে মুজাহিদও তা-ই বলেন: তাঁরা বদরে পৌঁছে দেখলেন বাজার বসেছে, আর কেনাকাটা করলেন।"
+          },
+          {
+            "en": "Al-Baghawi, under 3:172, tells this second account at length from Mujahid and 'Ikrima. Badr had been a market before Islam, held for 8 days every year. The Prophet ﷺ waited there for Abu Sufyan, who had already turned back to Makkah. The Companions had goods and money with them; they sold, gained 2 dirhams on every dirham, and went home to Madinah safe and with profit. Yet al-Baghawi calls Hamra' al-Asad the view of most commentators. The verse itself names neither place.",
+            "bn": "৩:১৭২-এর তাফসীরে বাগাভী দ্বিতীয় বিবরণটি মুজাহিদ ও ইকরিমা থেকে বিস্তারিত বলেন। ইসলামের আগে বদরে বাজার বসত, প্রতি বছর ৮ দিন ধরে। নবী ﷺ সেখানে আবু সুফিয়ানের অপেক্ষায় ছিলেন, আর আবু সুফিয়ান ততক্ষণে মক্কায় ফিরে গেছেন। সাহাবীদের সঙ্গে মালপত্র ও টাকা ছিল। তাঁরা বেচলেন, প্রতি দিরহামে ২ দিরহাম পেলেন, তারপর নিরাপদে লাভসহ মদীনায় ফিরলেন। তবে বাগাভী হামরাউল আসাদের মতটিকেই বলেন অধিকাংশ তাফসীরকারের মত। আয়াত নিজে দুই জায়গার কোনোটিরই নাম নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Did Not Reach Them",
+          "bn": "যা তাঁদের ছুঁতে পারেনি"
+        },
+        "p": [
+          {
+            "en": "Lam yamsashum su': no harm touched them. As-Suddi and Ibn Jurayj, in at-Tabari, both take the harm to be killing. At-Tabari is wider: on that march nothing hateful reached them from their enemy, and no hurt. Al-Baghawi has the same two words, and Ibn Kathir says they were safe from what their enemy had secretly intended. Ibn Zayd, whom at-Tabari quotes under 100:8, takes it as fighting, which people call harm though it is not so with Allah; the article there has his reasoning.",
+            "bn": "লাম ইয়ামসাসহুম সূউন: কোনো অনিষ্ট তাঁদের ছোঁয়নি। তাবারীর বর্ণনায় সুদ্দী ও ইবন জুরাইজ দুজনেই অনিষ্ট বলতে বোঝেন নিহত হওয়া। তাবারীর অর্থ আরও চওড়া: সেই যাত্রায় শত্রুর দিক থেকে অপছন্দের কিছু বা কোনো কষ্ট তাঁদের কাছে পৌঁছায়নি। বাগাভীও এ দুটি শব্দই আনেন। ইবন কাসীর বলেন, শত্রু মনে মনে যা এঁটেছিল তা থেকে তাঁরা নিরাপদ ছিলেন। ১০০:৮-এর তাফসীরে তাবারী ইবন যায়দের কথা আনেন। তাঁর মতে এর মানে লড়াই, যাকে মানুষ অনিষ্ট বলে, যদিও আল্লাহর কাছে তা অনিষ্ট নয়। তাঁর যুক্তি আছে ওই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Beside 3:172 the clause needs care. Two verses earlier the surah said that a wound had struck these same people. So no harm touched them cannot mean that they had never been hurt, or that they felt nothing as they walked. At-Tabari ties his gloss to that one march and to that one enemy. A person can still be carrying an old injury and be spared a new one, and the sparing is worth naming even while the injury aches.",
+            "bn": "৩:১৭২-এর পাশে রেখে কথাটা সাবধানে পড়া দরকার। দুই আয়াত আগেই সূরা বলেছে, এই মানুষগুলোর গায়ে আঘাত লেগেছিল। কাজেই 'কোনো অনিষ্ট ছোঁয়নি' মানে এ নয় যে তাঁরা কখনো আহত হননি, কিংবা পথ চলতে তাঁদের কোনো ব্যথা লাগেনি। তাবারী তাঁর ব্যাখ্যাকে বেঁধে রাখেন সেই একটি যাত্রা আর সেই একটি শত্রুর সঙ্গে। পুরোনো জখম বয়েও মানুষ নতুন জখম থেকে বেঁচে যেতে পারে। জখমটা টনটন করলেও সেই বেঁচে যাওয়ার কথা মুখে আনার মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given Three, Following a Fourth",
+          "bn": "তিনটি পাওয়া, একটি অনুসরণ"
+        },
+        "p": [
+          {
+            "en": "Favour, bounty and safety came to them. The next clause is something they did: wa-ttaba'u ridwana Allah, they followed the pleasure of Allah. At-Tabari explains that they pleased Allah by this deed of theirs, by following His Messenger ﷺ in what he called them to, and by obeying. Ibn Jurayj has it short: obedience to the Prophet ﷺ. Al-Baghawi and al-Muyassar say obedience to Allah and His Messenger. In 3:162 the same words describe one of two people who are not alike.",
+            "bn": "নিয়ামত, অনুগ্রহ আর নিরাপত্তা তাঁদের কাছে এসেছে। পরের কথাটা তাঁদের নিজেদের কাজ: ওয়াত্তাবাঊ রিদওয়ানাল্লাহ, তাঁরা আল্লাহর সন্তুষ্টির অনুসরণ করেছেন। তাবারীর ব্যাখ্যায়, তাঁরা এ কাজ দিয়ে আল্লাহকে সন্তুষ্ট করেছেন: রাসূল ﷺ যেদিকে ডেকেছেন সেদিকে তাঁর পিছু চলে, আর আনুগত্য করে। ইবন জুরাইজ সংক্ষেপে বলেন, নবী ﷺ-এর আনুগত্য। বাগাভী ও মুয়াসসার বলে আল্লাহ ও তাঁর রাসূলের আনুগত্য। ৩:১৬২ আয়াতে একই শব্দ আছে এমন দুজনের একজনের বেলায়, যারা সমান নয়।"
+          },
+          {
+            "en": "Al-Qurtubi counts it among the gifts. Our scholars said, he writes, that when they handed their affairs to Allah and leaned on Him with their hearts, He gave them four things in return: favour, bounty, the turning away of harm, and following His pleasure. He made them pleased with Him, and He was pleased with them. Ma'arif al-Qur'an counts three blessings and calls the last, the attainment of Allah's pleasure, the highest. In 9:72, after the gardens and the good dwellings, approval from Allah is greater.",
+            "bn": "কুরতুবী একেও উপহারের মধ্যে গোনেন। তিনি লেখেন, আমাদের আলেমরা বলেছেন: তাঁরা যখন নিজেদের সব ব্যাপার আল্লাহর হাতে ছেড়ে দিলেন আর অন্তর দিয়ে তাঁর উপর নির্ভর করলেন, তিনি প্রতিদানে চারটি জিনিস দিলেন। নিয়ামত, অনুগ্রহ, অনিষ্ট সরিয়ে দেওয়া, আর তাঁর সন্তুষ্টির অনুসরণ। তিনি তাঁদেরকে তাঁর প্রতি সন্তুষ্ট করলেন, নিজেও তাঁদের প্রতি সন্তুষ্ট হলেন। মাআরিফুল কুরআন নিয়ামত গোনে তিনটি, আর শেষেরটিকে, অর্থাৎ আল্লাহর সন্তুষ্টি লাভকে, বলে সবচেয়ে উঁচু। ৯:৭২ আয়াতেও জান্নাত ও উত্তম বাসস্থানের পরে আছে, আল্লাহর সন্তুষ্টি আরও বড়।"
+          },
+          {
+            "en": "Al-Baghawi keeps a question these Companions asked. They had marched and fought no one, so they wondered: will this be an expedition? Allah, he writes, gave them the reward of an expedition and was pleased with them. As-Sa'di likewise says that the reward of a complete expedition was written for them. They had gone where the Messenger ﷺ called them, and come back, and all of it was counted.",
+            "bn": "বাগাভী এই সাহাবীদের একটি প্রশ্ন ধরে রেখেছেন। তাঁরা পথ চলেছেন, কিন্তু কারও সঙ্গে লড়াই হয়নি। তাই জানতে চাইলেন, এটা কি অভিযান বলে ধরা হবে? বাগাভী লেখেন, আল্লাহ তাঁদের অভিযানের সওয়াবই দিলেন আর তাঁদের উপর সন্তুষ্ট হলেন। সা'দীও বলেন, তাঁদের জন্য পূর্ণ এক অভিযানের সওয়াব লেখা হয়েছে। রাসূল ﷺ যেখানে ডেকেছেন তাঁরা সেখানে গেছেন, আবার ফিরে এসেছেন। তার সবটুকুই হিসাবে উঠেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Short Letter From 'A'isha",
+          "bn": "আয়েশার ছোট্ট একটি চিঠি"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches to this verse a hadith that it grades as sound. A general narration in at-Tirmidhi (2414), not reported about the verse, speaks of two things found here, Allah's pleasure and His sufficing. Mu'awiya (RA) wrote asking 'A'isha (RA) for some advice, and not too much. She wrote back that she had heard the Messenger of Allah ﷺ say: \"Whoever seeks Allah's pleasure by the people's wrath, Allah will suffice him from the people. And who ever seeks the people's pleasure by Allah's wrath, Allah will entrust him to the people.\"",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে এমন হাদীস জোড়ে না, যাকে সে সহীহ বলেছে। তিরমিযীর (২৪১৪) একটি সাধারণ বর্ণনা আছে, এ আয়াত নিয়ে নয়। তবে এখানকার দুটি কথাই তাতে আছে: আল্লাহর সন্তুষ্টি, আর তাঁর যথেষ্ট হওয়া। মুয়াবিয়া (রাঃ) চিঠি লিখে আয়েশা (রাঃ)-এর কাছে কিছু উপদেশ চাইলেন, তবে খুব বেশি নয়। তিনি জবাবে লিখলেন, রাসূলুল্লাহ ﷺ-কে তিনি বলতে শুনেছেন: \"যে মানুষের অসন্তুষ্টির বিনিময়ে আল্লাহর সন্তুষ্টি খোঁজে, মানুষের ব্যাপারে আল্লাহই তার জন্য যথেষ্ট হয়ে যান। আর যে আল্লাহর অসন্তুষ্টির বিনিময়ে মানুষের সন্তুষ্টি খোঁজে, আল্লাহ তাকে মানুষের হাতেই ছেড়ে দেন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "At-Tirmidhi gives no grading. His first chain passes through a man of Madinah who is not named, and he adds a second in which the same meaning stands as 'A'isha's (RA) own writing, not raised to the Prophet ﷺ. The choice it describes is close to the one in this passage. People had tried to frighten these Companions out of a duty. They went after what pleases Allah, and Ibn Kathir says of them that Allah sufficed them in what worried them. The Arabic verb is the same in both, kafa.",
+            "bn": "তিরমিযী এর কোনো মান বলেননি। তাঁর প্রথম সনদে মদীনার এমন একজন আছেন, যাঁর নাম বলা হয়নি। এরপর তিনি আরেকটি সনদ আনেন, যেখানে একই অর্থের কথা আয়েশা (রাঃ)-এর নিজের লেখা হিসেবে এসেছে, নবী ﷺ-এর কথা হিসেবে নয়। যে বাছাইয়ের কথা এতে আছে, তা এই আয়াতগুলোর বাছাইয়ের কাছাকাছি। ভয় দেখিয়ে এই সাহাবীদের দায়িত্ব থেকে সরানোর চেষ্টা হয়েছিল। তাঁরা চললেন আল্লাহর সন্তুষ্টির পেছনে। ইবন কাসীর তাঁদের সম্পর্কে বলেন, তাঁদের দুশ্চিন্তার ব্যাপারে আল্লাহই যথেষ্ট হয়ে গেলেন। দুই জায়গাতেই আরবি ক্রিয়াটি এক: কাফা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fadl, Named a Second Time",
+          "bn": "দ্বিতীয়বার ফাদল"
+        },
+        "p": [
+          {
+            "en": "The verse says fadl twice. First it is something they brought home; at the end it is Allah's own: wa-Allahu dhu fadlin 'azim. At-Tabari explains that Allah is the possessor of kindness and generosity towards them, in turning away the enemy who had been set on coming back at them, and in His other favours to them and to others. Ibn Ishaq points to the same mercy, that He turned them from meeting their enemy.",
+            "bn": "আয়াতে ফাদল শব্দটি এসেছে দুবার। প্রথমবার তা এমন কিছু, যা তাঁরা ঘরে এনেছেন। শেষে তা আল্লাহর নিজের: ওয়াল্লাহু যূ ফাদলিন আযীম। তাবারীর ব্যাখ্যায়, আল্লাহ তাঁদের প্রতি দয়া ও দানের মালিক। যে শত্রু আবার ফিরে এসে আঘাত হানতে চেয়েছিল, তাকে তিনি ফিরিয়ে দিয়েছেন। তাঁদের ও অন্যদের প্রতি তাঁর আরও কত অনুগ্রহ আছে। ইবন ইসহাকও সেই রহমতের দিকেই ইশারা করেন: শত্রুর মুখোমুখি হওয়া থেকে তিনি তাঁদের সরিয়ে রেখেছেন।"
+          },
+          {
+            "en": "As-Sa'di ends with the reward: because they did good in obeying their Lord and guarded themselves from disobeying Him, theirs is a great reward, and this is Allah's bounty upon them. The pair favour and bounty was also heard in 3:171, in the good news given to those who had been killed. So one passage uses the same two words for believers who fell and for believers who walked home.",
+            "bn": "সা'দী শেষ করেন প্রতিদানের কথায়। রবের আনুগত্যে তাঁরা ভালো কাজ করেছেন, তাঁর নাফরমানি থেকে নিজেদের বাঁচিয়েছেন। তাই তাঁদের জন্য মহা প্রতিদান, আর এ হলো তাঁদের উপর আল্লাহর অনুগ্রহ। নিয়ামত ও অনুগ্রহের এই জোড়া ৩:১৭১ আয়াতেও শোনা গেছে, যাঁরা নিহত হয়েছিলেন তাঁদের সুসংবাদে। একই ধারার আয়াতে তাই একই দুটি শব্দ এসেছে শহীদদের জন্য, আবার হেঁটে ঘরে ফেরা মুমিনদের জন্যও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Next Worry Begins",
+          "bn": "পরের দুশ্চিন্তা শুরুর আগে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: Companions who answered a call from the Messenger ﷺ himself, in a war already under way, and came home without a battle. It licenses nothing against any living person or community, and it calls nobody to fight today. Nor does it promise that whoever trusts Allah will return with profit and unharmed. 3:169 honours believers who were killed. An easy outcome is no proof of Allah's pleasure, and a hard outcome is no proof of His anger.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে তা এই: সাহাবীরা সাড়া দিয়েছিলেন স্বয়ং রাসূল ﷺ-এর ডাকে, আগে থেকেই চলতে থাকা এক যুদ্ধের ভেতরে, আর লড়াই ছাড়াই ঘরে ফিরেছিলেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, আজ কাউকে লড়াইয়েও ডাকে না। আল্লাহর উপর ভরসা করলেই লাভসহ অক্ষত ফেরা যাবে, এমন ওয়াদাও এখানে নেই। ৩:১৬৯ সম্মান জানায় নিহত মুমিনদের। সহজ পরিণতি আল্লাহর সন্তুষ্টির প্রমাণ নয়, কঠিন পরিণতিও তাঁর অসন্তুষ্টির প্রমাণ নয়।"
+          },
+          {
+            "en": "Most of us know the frightening half of such days: a test result, a hard meeting, a night journey in the rain. We carry the dread for a week, and when it ends well we put it down and pick up the next. This verse pauses first. It names what was given and says from whom, and it counts even the thing that did not happen. For the road home from a journey the Prophet ﷺ had words of praise and repentance; they are quoted at 17:25.",
+            "bn": "এমন দিনের ভয়ের অর্ধেকটা আমাদের চেনা: পরীক্ষার ফল, কঠিন কোনো বৈঠক, বৃষ্টির রাতে সফর। সপ্তাহজুড়ে ভয়টা বয়ে বেড়াই। সব ভালোয় ভালোয় মিটলে সেটা নামিয়ে রেখে পরেরটা তুলে নিই। এ আয়াত আগে একটু থামে। কী পাওয়া গেল তার নাম নেয়, কে দিলেন তা বলে, এমনকি যা ঘটেনি তাকেও গোনে। সফর থেকে ফেরার পথে নবী ﷺ আল্লাহর প্রশংসা ও তওবার কিছু কথা বলতেন। সেগুলো উদ্ধৃত আছে ১৭:২৫-এর আলোচনায়।"
+          },
+          {
+            "en": "If your day did not end well, the clause about what they followed is still open to you. Bad days have room for it too. Keep the promise you made, earn honestly, pray what is due, and do the right thing even where it costs you someone's approval. Whether gain comes, and when, is not in your hands. It never was in theirs. It belongs to Allah, whose bounty is great.",
+            "bn": "আপনার দিনটা যদি ভালোভাবে শেষ না হয়, তাঁরা যার পেছনে চলেছিলেন সেই পথ তখনো আপনার জন্য খোলা। আল্লাহ যাতে খুশি, খারাপ দিনেও তার পেছনে চলা যায়। দেওয়া কথা রাখুন, সৎপথে রুজি করুন, সময়ের নামায পড়ুন। কারও সমর্থন হারাতে হলেও ঠিক কাজটাই করুন। লাভ আসবে কি না, এলে কবে, তা আপনার হাতে নেই। তাঁদের হাতেও ছিল না। তা আছে আল্লাহর হাতে, যাঁর অনুগ্রহ বিশাল।"
+          }
+        ]
+      }
+    ]
+  },
   "3:175": {
     "sections": [
       {
