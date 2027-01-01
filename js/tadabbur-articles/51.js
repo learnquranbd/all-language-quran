@@ -2295,6 +2295,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "51:23": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Oath, a Claim, a Likeness",
+          "bn": "শপথ, দাবি আর উপমা"
+        },
+        "p": [
+          {
+            "en": "Fa-wa-rabbis-sama'i wal-ardi innahu la-haqqun mithla ma annakum tantiqun: then by the Lord of the heaven and the earth, it is truth, just as it is that you speak. Nine Arabic words hold an oath, a claim and a comparison. Al-Muyassar joins them in one sentence: Allah swore by His own noble Self that what He has promised you is true, so do not doubt it, as you do not doubt your speaking.",
+            "bn": "ফাওয়া রাব্বিস সামাই ওয়াল আরদি ইন্নাহূ লাহাক্কুম মিসলা মা আন্নাকুম তানতিকূন: আসমান ও যমীনের রবের শপথ, এ সত্য, ঠিক যেমন সত্য যে তোমরা কথা বলো। নয়টি আরবি শব্দে ধরা আছে শপথ, দাবি আর উপমা। মুয়াসসার তিনটিকে একটি বাক্যে গেঁথে দেয়: আল্লাহ নিজের মহান সত্তার শপথ করে বলেছেন, তোমাদের যে ওয়াদা দিয়েছেন তা সত্য। তাই নিজেদের কথা বলা নিয়ে যেমন সন্দেহ করো না, এ নিয়েও সন্দেহ কোরো না।"
+          },
+          {
+            "en": "The surah has been moving towards this sentence. It opened with four oaths, and the first thing sworn to was that what you are promised is true (51:5). Then came the signs in the earth and in yourselves, and the provision in the heaven. As-Sa'di hears an order in it: once Allah had made the signs clear and drawn attention to them, in a way that wakes a person of understanding, He swore that His promise and His recompense are true.",
+            "bn": "সূরাটি শুরু থেকেই এ বাক্যের দিকে এগোচ্ছিল। শুরুতে ছিল চারটি শপথ, আর সেই শপথে প্রথম যে কথা বলা হয়েছে তা হলো, তোমাদের যার ওয়াদা দেওয়া হচ্ছে তা সত্য (৫১:৫)। তারপর এল যমীনের আর নিজেদের ভেতরের নিদর্শন, এল আসমানে থাকা রিযিকের কথা। সা'দী এর মধ্যে একটা ধারা দেখেন। আল্লাহ আগে নিদর্শনগুলো স্পষ্ট করলেন, এমনভাবে সেদিকে নজর ফেরালেন যাতে বুদ্ধিমান মানুষ জেগে ওঠে। তারপর শপথ করে বললেন, তাঁর ওয়াদা ও প্রতিদান সত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Winds to Their Lord",
+          "bn": "বাতাসের শপথ থেকে বাতাসের রবের শপথ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says that here Allah swears to His creatures by Himself, and Ibn Kathir says the same. The surah's first verse swore by the winds that scatter, and 51:7 swore by the sky. Now the oath goes past the sky and names its Lord. Heaven and earth also gather up the verses just before, with their signs in the earth (51:20) and provision in the heaven (51:22). Both of these links are our own, drawn from the surah's wording, not from the commentators.",
+            "bn": "তাবারী বলেন, আল্লাহ এখানে সৃষ্টির সামনে নিজেরই শপথ করছেন। ইবন কাসীরও একই কথা বলেন। সূরার প্রথম আয়াতে শপথ ছিল ধুলো ওড়ানো বাতাসের, ৫১:৭ আয়াতে আসমানের। এবার শপথ আসমান ছাড়িয়ে আসমানের রবের নাম নিল। আসমান ও যমীন শব্দ দুটি ঠিক আগের আয়াতগুলোকেও কুড়িয়ে আনে: যমীনের নিদর্শন (৫১:২০) আর আসমানের রিযিক (৫১:২২)। এই দুটি যোগসূত্র আমাদের নিজেদের, সূরার শব্দ থেকে নেওয়া, তাফসীরকারদের কথা নয়।"
+          },
+          {
+            "en": "Al-Qurtubi counts the weight laid on the sentence. Allah stressed what He had told them about the rising and about the provision created in the heaven, and swore that it is true. Then He stressed it again, by saying just as it is that you speak. So the comparison is not an ornament added after the oath has done its work. As al-Qurtubi describes it, it is a second confirmation laid on top of the first.",
+            "bn": "বাক্যটির উপর কতটা জোর পড়েছে, কুরতুবী তা ধাপে ধাপে দেখান। পুনরুত্থান আর আসমানে সৃষ্টি করা রিযিক সম্পর্কে আল্লাহ যা জানিয়েছিলেন, তা তিনি জোর দিয়ে বললেন, আর শপথ করলেন যে তা সত্য। তারপর আবার জোর দিলেন এই বলে: ঠিক যেমন তোমরা কথা বলো। উপমাটি তাই শপথের কাজ শেষ হওয়ার পর জুড়ে দেওয়া অলংকার নয়। কুরতুবীর বর্ণনায় এটি প্রথম নিশ্চয়তার উপর দ্বিতীয় নিশ্চয়তা।"
+          },
+          {
+            "en": "The claim itself, innahu la-haqq, it is indeed the truth, stands in the same words in 10:53. There people ask the Prophet ﷺ whether it is true, and he is told to answer: yes, by my Lord, it is indeed the truth. In that verse the Messenger ﷺ is commanded to swear; here his Lord swears. The reflection on 34:3 gathers the verses where he is told to swear that the Resurrection will come.",
+            "bn": "মূল দাবিটি হলো ইন্নাহূ লাহাক্ক, নিশ্চয়ই এ সত্য। হুবহু এই শব্দগুলো ১০:৫৩ আয়াতেও আছে। সেখানে লোকেরা নবী ﷺ-কে জিজ্ঞেস করে, এ কি সত্য? তাঁকে বলতে বলা হয়: হ্যাঁ, আমার রবের শপথ, নিশ্চয়ই এ সত্য। ওই আয়াতে শপথ করার আদেশ পান রাসূল ﷺ, আর এ আয়াতে শপথ করেন স্বয়ং তাঁর রব। কিয়ামত আসবেই, এ কথা তাঁকে কোথায় কোথায় শপথ করে বলতে বলা হয়েছে, ৩৪:৩ আয়াতের আলোচনায় তা একসঙ্গে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Exactly Is the Truth?",
+          "bn": "কোন কথাটি সত্য"
+        },
+        "p": [
+          {
+            "en": "Innahu means 'it is', and the commentators do not all fill in the 'it' alike. At-Tabari takes it back to the whole verse before: what I told you, O people, that in the heaven is your provision and what you are promised, is true. Al-Baghawi names half of that: what I have mentioned of the matter of provision. Al-Qurtubi names two things, the rising and the provision created in the heaven.",
+            "bn": "ইন্নাহূ মানে 'নিশ্চয়ই এ'। কিন্তু এই 'এ' বলতে কোনটা, তাফসীরকারেরা সবাই একভাবে বলেন না। তাবারী একে আগের পুরো আয়াতের দিকে ফেরান: হে মানুষ, আমি যে তোমাদের বলেছি আসমানে আছে তোমাদের রিযিক আর যার ওয়াদা তোমাদের দেওয়া হচ্ছে, তা সত্য। বাগাভী তার অর্ধেকটার নাম নেন: রিযিকের ব্যাপারে আমি যা উল্লেখ করেছি। কুরতুবী নাম নেন দুটি জিনিসের, পুনরুত্থান আর আসমানে সৃষ্টি করা রিযিক।"
+          },
+          {
+            "en": "Others look to the promise. Ibn Kathir says the oath covers what they were promised of the Resurrection, the raising and the recompense: it will be without fail, a truth with no doubt in it. Ma'arif al-Qur'an likewise names Judgment, Resurrection and Recompense. As-Sa'di speaks of the promise and the recompense, and ends with the raising after death. Al-Muyassar leaves it as wide as the words: what He has promised you.",
+            "bn": "অন্যদের নজর ওয়াদার দিকে। ইবন কাসীর বলেন, শপথটি কিয়ামত, পুনরুত্থান ও প্রতিদানের সেই ওয়াদা নিয়ে, যা তাদের দেওয়া হয়েছে। তা ঘটবেই, এমন সত্য যাতে কোনো সন্দেহ নেই। মাআরিফুল কুরআনও বিচার, পুনরুত্থান ও প্রতিদানের নাম নেয়। সা'দী বলেন ওয়াদা ও প্রতিদানের কথা, আর শেষ করেন মৃত্যুর পরে আবার ওঠা দিয়ে। মুয়াসসার কথাটাকে আয়াতের শব্দের মতোই খোলা রাখে: তিনি তোমাদের যে ওয়াদা দিয়েছেন।"
+          },
+          {
+            "en": "None of them argues against another here. Each names the part he has in view, and the difference can stay as it is. It does change where the verse lands. For some listeners the oath answers a worry about tomorrow's bread; for others, a doubt about what follows the grave. At-Tabari's wording holds both, because the verse before holds both. What provision and promise mean there is set out in the reflection on 51:22.",
+            "bn": "এখানে কেউ কারও কথা খণ্ডন করেননি। যাঁর চোখ যে অংশে, তিনি সেটার নাম নিয়েছেন। পার্থক্যটা যেমন আছে তেমনই থাকতে পারে। তবে এতে বদলে যায় আয়াতটি কার মনের কোথায় গিয়ে লাগে। কারও বেলায় শপথটি আগামীকালের রুটির চিন্তার জবাব, কারও বেলায় কবরের পরে কী আছে সেই সংশয়ের। তাবারীর কথায় দুটোই ধরে, কারণ আগের আয়াতেও দুটোই আছে। সেখানে রিযিক আর ওয়াদার অর্থ কী, তা ৫১:২২ আয়াতের আলোচনায় বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Speech Was Chosen",
+          "bn": "উপমায় কথা বলাই কেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi asks why speech was singled out from among the senses. The others, he answers, can be entered by a likeness. The eye sees a figure in a mirror; taste turns when bile or something similar gains the upper hand; the ear hears a humming or ringing of its own. Speech is free of that. He even meets an objection. An echo does not count against it, since an echo comes only after someone has actually spoken, with nothing mixed in to make that doubtful.",
+            "bn": "অন্য সব ইন্দ্রিয় রেখে কথা বলাকেই কেন বেছে নেওয়া হলো? কুরতুবীর উত্তর, বাকিগুলোতে একটার সঙ্গে আরেকটা গুলিয়ে যাওয়ার সুযোগ থাকে। চোখ আয়নায় ছবি দেখে। পিত্ত বা এমন কিছু বেড়ে গেলে জিভের স্বাদ পাল্টে যায়। কান নিজে নিজেই ভোঁ ভোঁ বা ঝিনঝিন শব্দ শোনে। কথা বলা এসব থেকে মুক্ত। একটা আপত্তির জবাবও তিনি দিয়ে রাখেন। প্রতিধ্বনি দিয়ে এর বিরুদ্ধে যুক্তি চলে না, কারণ কেউ সত্যি সত্যি কথা বলার পরেই প্রতিধ্বনি হয়, আর সেই কথা বলায় সন্দেহের কিছু মিশে থাকে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an passes on the point, crediting al-Qurtubi, and adds a 'probably': in sickness sweet things can taste bitter and bitter things sweet, while speech leaves no trace of illusion. As-Sa'di gives a shorter reason. Allah likened His promise to the most evident of things to us, and that is speech. Al-Baghawi describes the result: in its truth and its reality, the promise is like something you know of necessity, without having to be argued into it.",
+            "bn": "মাআরিফুল কুরআন কুরতুবীর নাম নিয়েই কথাটি জানায়, তবে সঙ্গে একটা 'সম্ভবত' রাখে। অসুখে মিষ্টি জিনিস তেতো লাগতে পারে, তেতো জিনিস মিষ্টি। কিন্তু কথা বলায় বিভ্রমের কোনো ছাপ থাকে না। সা'দীর কারণটা আরও ছোট: আমাদের কাছে যা সবচেয়ে স্পষ্ট, আল্লাহ তাঁর ওয়াদার উপমা দিয়েছেন তা-ই দিয়ে, আর তা হলো কথা বলা। ফল কী দাঁড়ায়, সেটা বলেন বাগাভী। সত্যতায় আর বাস্তবতায় এ ওয়াদা এমন জিনিসের মতো, যা আপনি আপনা থেকেই জানেন, যুক্তি দিয়ে যা আপনাকে মানাতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "That You Speak, Not What",
+          "bn": "বক্তব্য নয়, কথা বলাটাই"
+        },
+        "p": [
+          {
+            "en": "The Arabic has two small words where one might seem enough: ma, and then anna. At-Tabari passes on two explanations from the grammarian al-Farra'. The first is that Arabs do set side by side two words when either could do the work of the other, and he quotes lines of poetry to show it. The second is about meaning, and al-Farra' says it is the one that pleases him more.",
+            "bn": "আরবিতে এখানে পাশাপাশি দুটি ছোট শব্দ আছে, মা আর তারপর আন্না। মনে হতে পারে একটাতেই কাজ চলত। তাবারী ব্যাকরণবিদ ফাররার কাছ থেকে দুটি ব্যাখ্যা তুলে দেন। প্রথমটি হলো, যে দুই শব্দের একটিই অন্যটির কাজ চালাতে পারে, আরবরা তেমন দুটি শব্দও পাশাপাশি বসায়। এর নমুনা হিসেবে তিনি কবিতার চরণ আনেন। দ্বিতীয়টি অর্থ নিয়ে, আর ফাররা বলেন, এটিই তাঁর বেশি পছন্দ।"
+          },
+          {
+            "en": "Ask someone, 'Is your speech true?', and you are asking whether what he says is true or a lie. Ask, 'Is it true that you speak?', and you only want it confirmed that he does. Anna was brought in, al-Farra' says, to keep these two meanings apart. So the promise is not being compared with the content of human talk, some of which is false. It is compared with the bare fact that human beings talk.",
+            "bn": "কাউকে জিজ্ঞেস করুন, 'তোমার কথা কি সত্য?' তাহলে জানতে চাইছেন, সে যা বলছে তা সত্য না মিথ্যা। আর যদি জিজ্ঞেস করেন, 'তুমি যে কথা বলো, এটা কি সত্য?' তাহলে শুধু নিশ্চিত হতে চাইছেন যে সে কথা বলে। ফাররা বলেন, এই দুই অর্থ আলাদা রাখতেই আন্না আনা হয়েছে। মানুষ মুখে যা বলে, তার কিছু তো মিথ্যাও হয়। ওয়াদার তুলনা সেই বক্তব্যের সঙ্গে নয়। তুলনা শুধু এই ঘটনার সঙ্গে যে মানুষ কথা বলে।"
+          },
+          {
+            "en": "Al-Baghawi opens with a different gloss: just as you speak, and so say, there is no god but Allah. Then, under 'it is said', he gives the comparison with the fact of speech, and illustrates it with everyday phrases: it is as true as your being here, it is as true as your talking. Ibn Kathir reports the first kind of phrase from Mu'adh (RA), as the reflection on 51:22 tells. Al-Baghawi sets down both glosses and does not choose between them.",
+            "bn": "বাগাভী শুরু করেন আরেকটি ব্যাখ্যা দিয়ে: যেমন তোমরা কথা বলো, বলো লা ইলাহা ইল্লাল্লাহ। তারপর 'বলা হয়' কথাটির অধীনে আনেন কথা বলার ঘটনার সঙ্গে তুলনাটি। বোঝাতে তিনি রোজকার কথা টানেন: এ ততটাই সত্য যতটা তুমি এখানে আছ, এ ততটাই সত্য যতটা তুমি কথা বলছ। প্রথম ধরনের কথাটি ইবন কাসীর মুআয (রাঃ) থেকে বর্ণনা করেন, ৫১:২২ আয়াতের আলোচনায় তা আছে। বাগাভী দুটি ব্যাখ্যাই লিখে রাখেন, কোনোটি বেছে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mithla or Mithlu",
+          "bn": "মিসলা নাকি মিসলু"
+        },
+        "p": [
+          {
+            "en": "The word for 'just as' is recited in two ways. Al-Baghawi names the readers: Hamza, al-Kisa'i and Abu Bakr from 'Asim read mithlu, with a damma, and the others mithla, with a fatha. Al-Qurtubi gives the same three for the damma and adds al-A'mash. At-Tabari sorts the readings by city: the reciters of Madinah and Basra in general have mithla, while those of Kufa in general, and some of Basra, have mithlu.",
+            "bn": "'ঠিক যেমন' অর্থের শব্দটি পড়ার ধরন দুটি। বাগাভী কারীদের নাম দেন: হামযা, কিসাঈ এবং আসিম থেকে আবু বকর পড়েন মিসলু, পেশ দিয়ে। বাকিরা পড়েন মিসলা, যবর দিয়ে। কুরতুবী পেশের পক্ষে এই তিনজনের নামই দেন, সঙ্গে যোগ করেন আ'মাশের নাম। তাবারী ভাগ করেন শহর ধরে। মদিনা ও বসরার কারীরা সাধারণভাবে পড়েন মিসলা, আর কুফার কারীরা সাধারণভাবে, সঙ্গে বসরার কেউ কেউ, পড়েন মিসলু।"
+          },
+          {
+            "en": "With the damma, at-Tabari explains, mithlu describes the truth: a truth like your speaking. With the fatha he offers several accounts, the first being that it is true with a sure and certain truth; al-Qurtubi adds the views of several grammarians. At-Tabari's verdict is generous. Both are widespread readings among the reciters of the great cities, close in meaning, and whichever a reciter uses, he is right. Someone used to mithla who hears mithlu in prayer has not heard a mistake.",
+            "bn": "তাবারী বলেন, পেশ দিয়ে পড়লে মিসলু সত্য শব্দটির গুণ বোঝায়: এমন সত্য, যা তোমাদের কথা বলার মতো। যবরের বেলায় তিনি একাধিক ব্যাখ্যা দেন। প্রথমটি হলো, এ সত্য একেবারে নিশ্চিত সত্য। কুরতুবী কয়েকজন ব্যাকরণবিদের মতও যোগ করেন। তাবারীর রায়টি উদার। দুটি কিরাআতই বড় শহরগুলোর কারীদের মধ্যে ব্যাপকভাবে প্রচলিত, অর্থেও কাছাকাছি, আর কারী যেটিই পড়ুন, তিনি সঠিক। মিসলা শুনে অভ্যস্ত কেউ নামাজে মিসলু শুনলে তাই ভুল শোনেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Own Tongue, Your Own Share",
+          "bn": "নিজের জিভ, নিজের ভাগ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both pass on a saying from one of the wise, without giving a name. Just as every person speaks with his own tongue and cannot speak with another's, so every person eats his own provision and cannot eat another's. Al-Baghawi's version adds that it is the provision apportioned to him. The verse compares for the sake of certainty; the saying finds a second likeness in it, about what belongs to whom.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই এক জ্ঞানী ব্যক্তির একটি কথা আনেন, নাম বলেন না। প্রত্যেক মানুষ যেমন নিজের জিভ দিয়েই কথা বলে, অন্যের জিভ দিয়ে বলতে পারে না, তেমনি প্রত্যেকে নিজের রিযিকই খায়, অন্যের রিযিক খেতে পারে না। বাগাভীর বর্ণনায় বাড়তি আছে, এ সেই রিযিক যা তার জন্য ভাগ করে দেওয়া হয়েছে। আয়াতের উপমা নিশ্চয়তা বোঝাতে। জ্ঞানী মানুষটি তার ভেতরে আরেকটি মিল খুঁজে পান, কোনটা কার সেই মিল।"
+          },
+          {
+            "en": "It is a kind thought for anyone who keeps measuring his plate against someone else's. It must not be turned on the hungry, though, as if their want were nobody's business. Just four verses earlier, 51:19 praises people in whose wealth the petitioner and the deprived have a right. What reaches a person through my hand is still his own share, and I was only asked to carry it. This application is ours; the saying stops at the comparison.",
+            "bn": "যে মানুষ বারবার নিজের থালা অন্যের থালার সঙ্গে মেলায়, তার জন্য কথাটায় সান্ত্বনা আছে। তবে এ কথা ক্ষুধার্ত মানুষের দিকে ছুড়ে দেওয়া চলবে না, যেন তার অভাব নিয়ে কারও কিছু করার নেই। মাত্র চারটি আয়াত আগে, ৫১:১৯ আয়াতে এমন মানুষদের প্রশংসা আছে, যাদের সম্পদে হক আছে যে চায় তার, আর যে বঞ্চিত তারও। আমার হাত দিয়ে যা কারও কাছে পৌঁছায়, তা তারই ভাগ, আমি শুধু বয়ে নিয়ে গেলাম। এই প্রয়োগটুকু আমাদের, জ্ঞানী ব্যক্তির কথা উপমাতেই শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Bedouin Who Asked Why",
+          "bn": "যে বেদুইন প্রশ্ন তুলেছিল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi tells a story from al-Asma'i and gives no chain for it. Near the mosque of Basra a bedouin asked him to recite something of the speech of the Most Merciful. He recited this surah as far as 51:22, and the man told him that was enough. He slaughtered his camel and shared it out among the passers-by, broke his sword and his bow, and walked off towards the desert repeating the verse. Al-Asma'i was left blaming himself.",
+            "bn": "কুরতুবী আসমাঈর মুখে একটি ঘটনা শোনান, কোনো সনদ দেন না। বসরার মসজিদ থেকে ফেরার পথে এক বেদুইন তাঁকে বলল, দয়াময়ের কালাম থেকে কিছু শোনাও। তিনি এই সূরা পড়ে ৫১:২২ পর্যন্ত পৌঁছালেন। লোকটি বলল, যথেষ্ট। সে নিজের উট জবাই করে পথচারীদের মধ্যে বিলিয়ে দিল, তলোয়ার আর ধনুক ভেঙে ফেলল, তারপর আয়াতটি আওড়াতে আওড়াতে মরুভূমির দিকে চলে গেল। আসমাঈ পড়ে রইলেন নিজেকে ধিক্কার দিতে দিতে।"
+          },
+          {
+            "en": "Later, circling the Ka'bah on hajj, al-Asma'i met him again, thin and pale. The man asked for the same recitation, and at 51:22 said that they had found what their Lord promised to be true. Was there more? Al-Asma'i recited 51:23. The bedouin cried out: who angered the Majestic until He swore? Did they not believe what He said, until they drove Him to an oath? He said it three times, the story ends, and with it his life left him.",
+            "bn": "পরে হজে তাওয়াফ করতে করতে আসমাঈ আবার তার দেখা পেলেন, রোগা আর ফ্যাকাশে। লোকটি আবার সেই তিলাওয়াত শুনতে চাইল। ৫১:২২ শুনে বলল, রব আমাদের যে ওয়াদা দিয়েছিলেন, তা আমরা সত্য পেয়েছি। এরপর কি আরও আছে? আসমাঈ পড়লেন ৫১:২৩। বেদুইন চিৎকার করে উঠল: মহামহিমকে কে এত রাগাল যে তিনি শপথ করলেন? তারা কি তাঁর কথা বিশ্বাস করেনি, শেষে তাঁকে শপথ পর্যন্ত যেতে হলো? কথাটা সে তিনবার বলল, আর ঘটনার শেষে আছে, সেই সঙ্গেই তার প্রাণ বেরিয়ে গেল।"
+          },
+          {
+            "en": "This is a story, not a hadith, and no ruling rests on it. It does not tell anyone to give away a livelihood, and faith is not measured by who collapses. What stays is the man's question, and it is best put to oneself, never aimed at someone else's faith: how much assurance do I need before I take Allah at His word? The reflection on 37:4 mentions a shorter telling and takes up why He swears at all.",
+            "bn": "এ একটি ঘটনা, হাদিস নয়, এর উপর কোনো বিধান দাঁড়ায় না। রুজির উপায় বিলিয়ে দিতে এখানে কাউকে বলা হচ্ছে না। কে শুনে লুটিয়ে পড়ল, তা দিয়ে ঈমানও মাপা যায় না। থেকে যায় লোকটির প্রশ্ন। অন্যের ঈমানের দিকে তাক না করে প্রশ্নটা নিজেকে করাই ভালো: আল্লাহর কথা মেনে নিতে আমার আর কতটা নিশ্চয়তা লাগবে? ৩৭:৪ আয়াতের আলোচনায় ঘটনাটির ছোট একটি বর্ণনা আছে, আর আছে আল্লাহ আদৌ কেন শপথ করেন সেই কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Listening to Yourself Talk",
+          "bn": "নিজের কথা নিজে শোনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari, Ibn Kathir and al-Qurtubi bring a report from al-Hasan about people who did not believe their Lord's oath. Al-Hasan says only that it reached him from the Prophet ﷺ and names no one in between, so it is mentioned here, not quoted. Al-Qurtubi adds two on provision: one from Abu Sa'id al-Khudri (RA), which he credits to ath-Tha'labi without grading, and one from Ibn Majah, mentioned in the reflection on 30:40. No commentary read here attaches to this verse a narration it grades as sound.",
+            "bn": "তাবারী, ইবন কাসীর ও কুরতুবী হাসান থেকে একটি বর্ণনা আনেন, রবের শপথ শুনেও যারা বিশ্বাস করেনি তাদের নিয়ে। হাসান শুধু বলেন, কথাটি নবী ﷺ থেকে তাঁর কাছে পৌঁছেছে, মাঝখানের কারও নাম বলেন না। তাই এখানে শুধু উল্লেখ রইল, উদ্ধৃতি নয়। রিযিক নিয়ে কুরতুবী আরও দুটি বর্ণনা আনেন। একটি আবু সাঈদ খুদরী (রাঃ) থেকে, সূত্র হিসেবে সা'লাবীর নাম দেন, মান বলেন না। অন্যটি ইবন মাজাহর, ৩০:৪০ আয়াতের আলোচনায় তার উল্লেখ আছে। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে এমন বর্ণনা আনে না, যাকে তারা সহীহ বলেছে।"
+          },
+          {
+            "en": "The Qur'an speaks elsewhere of speech as something given. On the Day, people ask their skins why they testified, and the skins answer that Allah made them speak, He who made everything speak (41:21). And 77:35 tells of a Day on which they will not speak. Read beside those verses, the evidence in 51:23 is itself a gift, in use at the very moment the verse points to it. Joining these verses together is our own reflection.",
+            "bn": "কথা বলার ক্ষমতা যে দান, কুরআন তা অন্য জায়গাতেও বলে। সেদিন মানুষ নিজের চামড়াকে জিজ্ঞেস করবে, কেন সাক্ষ্য দিলে? চামড়া বলবে, আল্লাহ আমাদের কথা বলিয়েছেন, যিনি সবকিছুকে কথা বলিয়েছেন (৪১:২১)। আর ৭৭:৩৫ আয়াতে আছে এমন এক দিনের কথা, যেদিন তারা কথা বলবে না। এগুলোর পাশে রেখে পড়লে দেখা যায়, ৫১:২৩ যা প্রমাণ হিসেবে দেখায় তা নিজেই এক নেয়ামত, আর আয়াতটি যখন সেদিকে আঙুল তোলে তখনও আমরা তা ব্যবহার করছি। আয়াতগুলো এভাবে মেলানো আমাদের নিজেদের ভাবনা।"
+          },
+          {
+            "en": "One small practice follows. Say something aloud today, a greeting, a child's name, a line of the Qur'an, and notice that you never wondered whether you were speaking. Then set the promise next to it: as sure as that. If the heart does not feel it yet, there is no need to hide it or despair; ask Allah for certainty and keep listening. The next verse, 51:24, opens the door on Ibrahim (AS) and his guests, who carry a promise to his house.",
+            "bn": "এখান থেকে ছোট একটা অভ্যাস গড়া যায়। আজ মুখে কিছু একটা বলুন: একটা সালাম, সন্তানের নাম, কুরআনের একটি আয়াত। খেয়াল করুন, কথা বলছেন কি না তা নিয়ে আপনার মনে প্রশ্নই জাগেনি। এবার ওয়াদাটা তার পাশে রাখুন: ঠিক এতটাই নিশ্চিত। মন এখনো তা অনুভব না করলে লুকানোর কিছু নেই, হতাশ হওয়ারও কিছু নেই। আল্লাহর কাছে ইয়াকীন চান, আর শুনতে থাকুন। পরের আয়াত ৫১:২৪ ইবরাহীম (আঃ) ও তাঁর মেহমানদের দরজা খুলে দেয়, যাঁরা তাঁর ঘরে এক ওয়াদা বয়ে আনেন।"
+          }
+        ]
+      }
+    ]
+  },
   "51:24-25": {
     "sections": [
       {

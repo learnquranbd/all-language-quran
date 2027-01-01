@@ -74403,6 +74403,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold on to the whole of what Allah reminded you of; when a people lets a portion go, hatred can settle in the empty place. Leave the judging of others to Him.",
     "lessonBn": "আল্লাহ যা মনে করিয়ে দিয়েছেন তার সবটুকু ধরে রাখুন। একটা অংশ ছেড়ে দিলে সেই ফাঁকা জায়গায় ঘৃণা বাসা বাঁধতে পারে। আর অন্যের বিচার আল্লাহর হাতেই থাক।"
+  },
+  "51:23": {
+    "reflectionEn": "Say one word aloud, any word. You did not stop to wonder whether you were speaking; you simply knew. This verse takes that plain knowledge and sets the promise of Allah beside it. By the Lord of the heaven and the earth, it is true, just as it is true that you speak. He owed no one an oath, yet He gave one, and then He reached for the nearest certainty I own, my own voice. I spend a good part of my day talking: about money, about plans, about what might go wrong. Each sentence carries a quiet reminder that what He promised is at least as sure as the sound I am making. What would my worries sound like if I believed that while I was saying them?",
+    "reflectionBn": "মুখে একটা শব্দ বলুন, যেকোনো শব্দ। কথা বলছেন কি না, তা নিয়ে আপনাকে এক মুহূর্তও ভাবতে হয়নি, আপনি এমনিতেই জানতেন। এ আয়াত সেই সহজ জানাটুকু হাতে নেয়, আর তার পাশে রাখে আল্লাহর ওয়াদা। আসমান ও যমীনের রবের শপথ, এ সত্য, ঠিক যেমন সত্য যে তোমরা কথা বলো। কারও কাছে তাঁর শপথ করার দায় ছিল না, তবু তিনি শপথ করলেন। তারপর উপমা দিলেন আমার সবচেয়ে কাছের নিশ্চিত জিনিসটা দিয়ে, আমার নিজের কণ্ঠস্বর। দিনের অনেকটা সময় আমি কথা বলেই কাটাই: টাকার কথা, পরিকল্পনার কথা, কী কী বিগড়ে যেতে পারে সেই কথা। প্রতিটি বাক্য চুপচাপ মনে করিয়ে দেয়, আমার গলার আওয়াজ যতটা নিশ্চিত, তাঁর ওয়াদা অন্তত ততটাই নিশ্চিত। দুশ্চিন্তার কথাগুলো বলার সময় যদি এ বিশ্বাস মনে থাকত, তাহলে সেগুলো কেমন শোনাত?",
+    "pointsEn": [
+      "Which promise of Allah do I agree with in words but still treat as uncertain when I make my plans?",
+      "When I talk about money or the future, would someone listening guess that I trust what Allah has sworn to?",
+      "Whose share do I keep comparing with mine, and what has that comparing done to my gratitude?",
+      "If my voice is a gift I did not earn, what did I use it for today?",
+      "What one sentence could I say aloud each morning to remind my heart that His promise is true?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন ওয়াদাটা আমি মুখে মানি, অথচ পরিকল্পনা করতে বসলে অনিশ্চিত ধরে নিই?",
+      "টাকা-পয়সা বা ভবিষ্যৎ নিয়ে আমার কথা শুনে কেউ কি বুঝবে যে আল্লাহ যা শপথ করে বলেছেন, তাতে আমার ভরসা আছে?",
+      "কার ভাগের সঙ্গে আমি বারবার নিজের ভাগ মেলাই? এই মেলানো আমার শোকরের কী হাল করেছে?",
+      "আমার কণ্ঠ যদি এমন নেয়ামত হয় যা আমি কামাই করিনি, তাহলে আজ তা কোন কাজে লাগালাম?",
+      "প্রতিদিন সকালে কোন একটা বাক্য মুখে উচ্চারণ করলে আমার মনে পড়বে যে তাঁর ওয়াদা সত্য?"
+    ],
+    "lessonEn": "Let the sound of your own voice remind you: what Allah has promised is as certain as the fact that you are speaking, so plan, worry and hope accordingly.",
+    "lessonBn": "নিজের কণ্ঠস্বরই আপনাকে মনে করিয়ে দিক: আপনি যে কথা বলছেন তা যতটা নিশ্চিত, আল্লাহর ওয়াদাও ততটাই নিশ্চিত। আপনার পরিকল্পনা, চিন্তা আর আশা সেই বিশ্বাসের উপর দাঁড়াক।"
   }
 };
 
