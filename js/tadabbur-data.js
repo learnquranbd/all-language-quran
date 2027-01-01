@@ -75821,6 +75821,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your faith show in what you do and in what you leave alone; the gladness Allah gives in His Garden is wider than any joy you would give up for it.",
     "lessonBn": "যা করেন আর যা ছেড়ে দেন, দুটোতেই যেন ঈমানের ছাপ থাকে। এর জন্য যে আনন্দই ছাড়ুন, আল্লাহর জান্নাতে দেওয়া আনন্দ তার চেয়ে অনেক বড়।"
+  },
+  "10:22": {
+    "reflectionEn": "The sea is kind at first. The wind is right, the ship runs easily, and everyone on board is glad. Then waves come from every side, and the same people are certain that they are surrounded. Now they call on Allah alone and promise Him thanks. Yet the verse began before any storm: it is He who carries you over land and sea. He was carrying them in the good wind too, and there we hear only of their gladness. I have had months like that, when life ran so smoothly that I forgot who was moving it. Must a wave rise before I say His name? The wind I enjoy today is His, and I can tell Him so before it turns.",
+    "reflectionBn": "শুরুতে সাগর বড় শান্ত। বাতাস অনুকূল, জাহাজ তরতর করে চলছে, সবার মন খুশি। তারপর চারদিক থেকে ঢেউ ছুটে আসে, আর সেই মানুষগুলোই নিশ্চিত হয়ে যায় যে তারা ঘেরাও হয়ে পড়েছে। তখন তারা শুধু আল্লাহকে ডাকে, কথা দেয় যে শুকরিয়া আদায় করবে। অথচ আয়াতের শুরুটা ঝড়েরও আগে: জলে স্থলে তোমাদের চালিয়ে নেন তিনিই। অনুকূল বাতাসেও তো তিনিই তাদের বয়ে নিচ্ছিলেন, কিন্তু সেখানে শোনা যায় কেবল তাদের খুশির কথা। এমন মাস আমারও গেছে। জীবন এত মসৃণ চলছিল যে কে চালাচ্ছেন তা মনেই ছিল না। তাঁর নাম মুখে আনতে কি আমার একটা ঢেউ লাগবেই? আজ যে বাতাসে স্বস্তি পাচ্ছি, সেটাও তাঁর। বাতাস ঘুরে যাওয়ার আগেই কথাটা তাঁকে বলতে পারি।",
+    "pointsEn": [
+      "What is the good wind in my life right now, and when did I last thank Allah for it by name?",
+      "How does my prayer on a calm day compare with the prayer I make when I am frightened?",
+      "Which supports did I stop thinking about the last time things went badly wrong, and why do I lean on them again now?",
+      "On my next journey, by road, water or air, will I remember who is carrying me?",
+      "When I hear of people lost at sea, is my first response mercy and prayer for them?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে এখন অনুকূল বাতাস কোনটা? সেটার কথা মুখে এনে শেষ কবে আল্লাহর শুকরিয়া আদায় করেছি?",
+      "ভয় পেলে যেমন দোয়া করি, শান্ত দিনের দোয়া কি তার ধারেকাছেও যায়?",
+      "শেষবার যখন সব এলোমেলো হয়ে গিয়েছিল, কোন ভরসাগুলোর কথা আর মনেই আসেনি? এখন আবার কেন সেগুলোতেই হেলান দিচ্ছি?",
+      "সামনের সফরে, পথে, পানিতে বা আকাশে, কে আমাকে বয়ে নিচ্ছেন তা কি মনে রাখব?",
+      "সাগরে মানুষ হারিয়ে যাওয়ার খবর শুনলে আমার মনে কি সবার আগে দয়া আর তাদের জন্য দোয়া আসে?"
+    ],
+    "lessonEn": "He who hears you in the storm was carrying you in the good wind. Call on Him sincerely while things are calm, and thank Him before fear makes you promise to.",
+    "lessonBn": "ঝড়ে যিনি আপনার ডাক শোনেন, অনুকূল বাতাসেও তিনিই আপনাকে বয়ে নিচ্ছিলেন। দিন শান্ত থাকতেই খাঁটি মনে তাঁকে ডাকুন, ভয়ে পড়ে কথা দেওয়ার আগেই শুকরিয়া আদায় করুন।"
   }
 };
 

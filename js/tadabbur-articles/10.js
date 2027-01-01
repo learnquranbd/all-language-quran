@@ -2471,6 +2471,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Rule Shown on Water",
+          "bn": "সাগরের বুকে এক নিয়মের ছবি"
+        },
+        "p": [
+          {
+            "en": "Huwa alladhi yusayyirukum fi l-barri wa-l-bahr: it is He who carries you over land and sea. The verse before, 10:21, stated a rule about people, who are given a taste of mercy after hardship and at once plot against Allah's signs. As-Sa'di says that He now mentions one situation that supports the rule: people at sea when it grows violent and they fear what may come of it. A general statement becomes a scene, told in forty-one Arabic words.",
+            "bn": "হুওয়াল্লাযী ইউসাইয়্যিরুকুম ফিল বাররি ওয়াল বাহর: তিনিই তোমাদের স্থলে ও জলে চলাচল করান। আগের আয়াত ১০:২১ মানুষের এক সাধারণ নিয়মের কথা বলেছিল। কষ্টের পর রহমতের স্বাদ পেলেই তারা আল্লাহর নিদর্শন নিয়ে কূটচালে নামে। সা'দী বলেন, সেই নিয়মের পক্ষে আল্লাহ এবার একটি অবস্থার কথা তুলে ধরছেন: সাগর যখন উত্তাল, আর মানুষ পরিণাম ভেবে ভীত। সাধারণ কথাটা এভাবে চোখের সামনে দৃশ্য হয়ে ওঠে, আরবিতে একচল্লিশটি শব্দে।"
+          },
+          {
+            "en": "At-Tabari marks the two hinges on which the long sentence turns. The words until, when you are in the ships, wait for an answer, and the answer is: a storm wind comes upon them. The words they think that they are surrounded wait for one too, and it is: they call on Allah, sincere to Him in religion. So gladness is met by the gale, and fear is met by prayer. What the passengers did once saved is told at 10:23; this page stays on the water.",
+            "bn": "দীর্ঘ বাক্যটা কোন দুই জায়গায় মোড় নেয়, তাবারী তা দেখিয়ে দেন। 'অবশেষে তোমরা যখন নৌযানে থাকো' কথাটা একটা জবাবের অপেক্ষায় থাকে। সে জবাব হলো: তাতে এসে পড়ে ঝড়ো বাতাস। 'তারা মনে করে যে তারা ঘেরাও হয়ে গেছে' কথাটাও জবাব চায়। তার জবাব: তারা আল্লাহকে ডাকে, দ্বীনকে তাঁরই জন্য খাঁটি করে। অর্থাৎ খুশির পিছু পিছু আসে ঝড়, আর ভয়ের পিছু পিছু দোয়া। বেঁচে যাওয়ার পর যাত্রীরা কী করেছিল, তা আছে ১০:২৩ আয়াতে, সে আলোচনা সেখানেই। এ লেখা থাকছে মাঝসাগরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Moved, and Kept While Moving",
+          "bn": "চালান তিনি, আগলেও রাখেন"
+        },
+        "p": [
+          {
+            "en": "What does yusayyirukum give? At-Tabari explains it as travel on land on the backs of mounts and at sea in ships, and al-Baghawi and al-Qurtubi likewise say that He carries you, on animals there and on vessels here. Ibn Kathir hears protection in the same verb: He preserves you and watches over you with His guarding. Al-Qurtubi reports a gloss of that kind from al-Kalbi, He keeps you safe on the journey. So the word has been heard as two gifts: being moved, and being looked after on the way.",
+            "bn": "ইউসাইয়্যিরুকুম শব্দে কী দেওয়ার কথা আছে? তাবারীর ব্যাখ্যায়, স্থলে বাহনের পিঠে আর সাগরে নৌযানে চলাচল। বাগাভী আর কুরতুবীও বলেন, তিনি তোমাদের বহন করেন, ওখানে পশুর পিঠে, এখানে নৌযানে। ইবন কাসীর একই ক্রিয়ায় হেফাজতের কথা শোনেন: তিনি তোমাদের রক্ষা করেন, নিজের পাহারায় আগলে রাখেন। কালবী থেকে কুরতুবীও এমন অর্থ এনেছেন: সফরে তিনি তোমাদের হেফাজত করেন। শব্দটিতে তাই দুটি দানের কথা শোনা গেছে। এক জায়গা থেকে আরেক জায়গায় পৌঁছানো, আর পথে নিরাপদ থাকা।"
+          },
+          {
+            "en": "As-Sa'di says how He does it: through the means of travel that He made easy for you and guided you to. Al-Qurtubi notes that the verse is counting favours, in the ordinary business of people riding animals and crossing the sea. Trains and aircraft came long after al-Qurtubi, but as-Sa'di's phrase, the means He made easy, has room for them too.",
+            "bn": "কীভাবে চালান, তা বলেন সা'দী: চলাচলের যেসব উপায় তিনি তোমাদের জন্য সহজ করেছেন এবং যেগুলোর পথ দেখিয়েছেন, সেগুলো দিয়ে। কুরতুবী লক্ষ করেন, আয়াতটি নেয়ামত গুনে দেখাচ্ছে। মানুষ পশুর পিঠে চড়ে, সাগর পাড়ি দেয়, এই রোজকার ব্যাপারের ভেতরেই সেই নেয়ামত। রেলগাড়ি আর উড়োজাহাজ এসেছে কুরতুবীর বহু পরে। তবু সা'দীর ওই কথায়, তাঁর সহজ করে দেওয়া উপায়, এগুলোরও জায়গা হয়ে যায়।"
+          },
+          {
+            "en": "The verb was also recited another way. At-Tabari says that the readers of the Hijaz and Iraq in general read yusayyirukum, from sayr, travel, while Abu Ja'far read yanshurukum, from nashr, spreading, as in, I spread out the cloth. Al-Baghawi names Abu Ja'far and Ibn 'Amir for it, and al-Qurtubi names Ibn 'Amir, with the sense that He scatters and disperses you. At-Tabari explains it as Allah sending out His servants and spreading them over land and sea, and he finds that close in meaning to making them travel.",
+            "bn": "ক্রিয়াটির আরেকটি পাঠও আছে। তাবারী বলেন, হিজায ও ইরাকের কারীরা সাধারণভাবে পড়েছেন ইউসাইয়্যিরুকুম, সাইর অর্থাৎ চলা থেকে। আবু জা'ফর পড়েছেন ইয়ানশুরুকুম, নাশর অর্থাৎ ছড়িয়ে দেওয়া থেকে, যেমন বলা হয়, আমি কাপড়টা মেলে দিলাম। এ পাঠের জন্য বাগাভী নাম নেন আবু জা'ফর ও ইবন আমিরের। কুরতুবী নাম নেন ইবন আমিরের, আর অর্থ করেন: তিনি তোমাদের ছড়িয়ে ছিটিয়ে দেন। তাবারীর ব্যাখ্যায়, আল্লাহ তাঁর বান্দাদের পাঠিয়ে জলে স্থলে ছড়িয়ে দেন। তাঁর মতে এ অর্থ চলাচল করানোরই কাছাকাছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Embark, They Sail",
+          "bn": "উঠলে তোমরা, ভাসল তারা"
+        },
+        "p": [
+          {
+            "en": "Hatta idha kuntum fi l-fulki wa-jarayna bihim: until, when you are in the ships and they sail with them. In the middle of a sentence you has become them. Al-Baghawi says the speech returned from address to report. At-Tabari says that He addressed them and then went back to telling about people who are absent, as he has explained elsewhere. Al-Qurtubi calls it frequent in the Qur'an and in the poems of the Arabs, and quotes an-Nabigha, who calls out to the home of Mayya and then says that it stood empty.",
+            "bn": "হাত্তা ইযা কুনতুম ফিল ফুলকি ওয়া জারাইনা বিহিম: অবশেষে যখন তোমরা নৌযানে থাকো, আর সেগুলো তাদের নিয়ে চলে। বাক্যের মাঝখানেই 'তোমরা' হয়ে গেল 'তারা'। বাগাভী বলেন, কথা সম্বোধন থেকে বর্ণনায় ফিরে গেছে। তাবারী বলেন, আল্লাহ প্রথমে সম্বোধন করেছেন, তারপর অনুপস্থিতদের খবর দেওয়ায় ফিরেছেন। এমন মোড়ের ব্যাখ্যা তিনি নিজের কিতাবের অন্য জায়গায় দিয়েছেন। কুরতুবীর মতে কুরআনে আর আরবদের কবিতায় এমন অনেক আছে। তিনি নাবিগার কবিতা আনেন, যেখানে কবি মাইয়ার বাড়িকে ডাক দেন, আর পরক্ষণেই বলেন, বাড়িটা শূন্য পড়ে আছে।"
+          },
+          {
+            "en": "The turn works in the other direction too. Al-Qurtubi cites Ibn al-Anbari that the language allows a speaker to go from they back to you, and the example comes from Surat al-Insan: in 76:21 their Lord gives them a pure drink, and 76:22 goes straight on, this is a reward for you. It is a known way of speaking, and none of the commentaries read here gives a special reason for it at this point.",
+            "bn": "মোড়টা উল্টো দিকেও নেওয়া যায়। কুরতুবী ইবনুল আনবারীর কথা আনেন: আরবি ভাষায় 'তারা' থেকে আবার 'তোমরা'য় ফেরাও চলে। উদাহরণ সূরা ইনসান থেকে। ৭৬:২১ আয়াতে তাদের রব তাদের পান করান পবিত্র পানীয়, আর ৭৬:২২ সঙ্গে সঙ্গেই বলে, এ তোমাদের প্রতিদান। এ এক চেনা বাচনভঙ্গি। এখানে কেন এমন হলো, তার বিশেষ কোনো কারণ এ লেখার জন্য পড়া তাফসীরগুলো বলেনি।"
+          },
+          {
+            "en": "A reader may still notice what it does to the scene; this is an observation of ours, not theirs. The verse begins with you, so every listener is put on board. Through the good wind, the gale and the waves it says they, and the listener watches from a little way off. Then the passengers speak for themselves, and the word is we: save us, and we will surely be grateful. It is a sentence the listener may once have said himself.",
+            "bn": "তবু দৃশ্যটার উপর এর প্রভাব পাঠকের চোখে পড়তে পারে। এ আমাদের নিজেদের লক্ষ করা, তাফসীরকারদের কথা নয়। আয়াত শুরু হয় 'তোমরা' দিয়ে, তাই প্রত্যেক শ্রোতাই জাহাজে উঠে পড়ে। অনুকূল বাতাস, ঝড় আর ঢেউয়ের পুরোটা জুড়ে চলে 'তারা', শ্রোতা তখন একটু দূরে দাঁড়িয়ে দেখে। তারপর যাত্রীরা নিজেরাই মুখ খোলে, আর তখন শব্দটা 'আমরা': আমাদের বাঁচাও, আমরা অবশ্যই কৃতজ্ঞ হব। এ কথা শ্রোতা নিজেও হয়তো কোনো দিন বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Gentle Wind, Then the Gale",
+          "bn": "কোমল হাওয়ার পর ঝড়"
+        },
+        "p": [
+          {
+            "en": "Bi-rihin tayyibatin wa-farihu biha: with a good wind, and they rejoice in it. Al-Baghawi calls it a soft wind. Al-Qurtubi says that a good wind is neither violent nor slow. As-Sa'di describes it from the passengers' side: it agrees with what they want, with no alarm and no hardship. The gladness, at-Tabari says, is the gladness of the ship's riders at the good wind they are travelling by, and as-Sa'di adds that they settled into it and felt secure. None of them finds fault with being glad of a fair wind.",
+            "bn": "বিরীহিন তাইয়্যিবাতিন ওয়া ফারিহূ বিহা: ভালো এক বাতাসে, আর তারা তাতে খুশি। বাগাভী বলেন, কোমল বাতাস। কুরতুবীর কথায়, ভালো বাতাস মানে যা প্রচণ্ডও নয়, মন্থরও নয়। সা'দী যাত্রীদের দিক থেকে দেখেন: তাদের মনের মতো বাতাস, কোনো অস্থিরতা নেই, কষ্টও নেই। তাবারী বলেন, যে ভালো বাতাসে ভর করে তারা চলছিল, জাহাজের আরোহীদের খুশি সেটা নিয়েই। সা'দী যোগ করেন, তারা তাতে নিশ্চিন্ত হয়ে বসেছিল। অনুকূল বাতাসে খুশি হওয়াকে এঁদের কেউ দোষ বলেননি।"
+          },
+          {
+            "en": "Ja'atha rihun 'asif: then a storm wind comes upon it. Upon what? At-Tabari, al-Baghawi and Ibn Kathir say the ship or ships. Al-Qurtubi gives that first, then records another view, that it came upon the good wind. 'Asif is a fierce wind, and at-Tabari notes that the Arabs say both rih 'asif and rih 'asifa. The second form, with its feminine ending, describes the wind of Sulayman (AS) in 21:81.",
+            "bn": "জাআতহা রীহুন আসিফ: তাতে এসে পড়ে ঝড়ো বাতাস। কিসের উপর এসে পড়ে? তাবারী, বাগাভী ও ইবন কাসীর বলেন, জাহাজ বা জাহাজগুলোর উপর। কুরতুবীও এটাই আগে বলেন। তারপর আরেকটি মতও জানান: সেই ভালো বাতাসের উপর। আসিফ মানে প্রচণ্ড বাতাস। তাবারী বলেন, আরবরা রীহুন আসিফ আর রীহুন আসিফা দুটোই বলে। দ্বিতীয়টি স্ত্রীলিঙ্গ রূপ, ২১:৮১ আয়াতে সুলাইমান (আঃ)-এর বাতাসের বেলায় সেটিই এসেছে।"
+          },
+          {
+            "en": "No commentary read here brings a hadith about the storm itself. A general narration, not attached to this verse, shows how the Prophet ﷺ met such a wind. Al-Bukhari (1034) records from Anas (RA): \"When a strong wind blew, it could be recognised in the face of the Prophet ﷺ.\" (our translation) That is the whole report. What he used to say at such times is in Muslim (899), told in the reflection on 21:81. His concern showed as soon as the wind rose.",
+            "bn": "ঝড়টি নিয়ে এখানে পড়া কোনো তাফসীর হাদীস আনেনি। তবে সাধারণ এক বর্ণনায়, যা এ আয়াতের সঙ্গে যুক্ত নয়, দেখা যায় এমন বাতাসের সামনে নবী ﷺ কেমন থাকতেন। বুখারীতে (১০৩৪) আনাস (রাঃ) বলেন: \"প্রবল বাতাস বইলে নবী ﷺ-এর চেহারায় তা বোঝা যেত।\" (আমাদের অনুবাদ) পুরো বর্ণনা এটুকুই। এমন সময় তিনি কী বলতেন, তা আছে মুসলিমে (৮৯৯)। সে কথাগুলো ২১:৮১ আয়াতের আলোচনায় দেওয়া হয়েছে। বাতাসের জোর বাড়তেই তাঁর চেহারায় উদ্বেগ ফুটে উঠত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like a Town Under Siege",
+          "bn": "অবরুদ্ধ শহরের মতো"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'ahumu l-mawju min kulli makan: and the waves come to them from every place. Mawj, says al-Qurtubi, is what rises of the water; al-Baghawi says it is the water's movement and its churning together. Then, wa-zannu annahum uhita bihim: they think that they are surrounded. At-Tabari explains that destruction had encircled them and closed in. Uhita bihi, al-Qurtubi adds, is said of anyone who falls into a calamity, and its origin is a place ringed by an enemy, whose people are as good as lost.",
+            "bn": "ওয়া জাআহুমুল মাওজু মিন কুল্লি মাকান: আর ঢেউ তাদের দিকে আসে সব জায়গা থেকে। কুরতুবী বলেন, পানির যে অংশ ফুলে ওঠে সেটাই মাওজ। বাগাভীর কথায়, পানির নড়াচড়া আর একে অন্যের সঙ্গে মিশে যাওয়া। তারপর, ওয়া যান্নূ আন্নাহুম উহীতা বিহিম: তারা মনে করে, তারা ঘেরাও হয়ে গেছে। তাবারীর ব্যাখ্যায়, ধ্বংস তাদের চারপাশ থেকে ঘিরে ধরেছে। বাগধারাটার ভেতরের ছবি দেখান কুরতুবী। কেউ বিপদে পড়লে আরবরা বলে উহীতা বিহী। এর মূলে আছে শত্রুর ঘেরাওয়ে পড়া কোনো জায়গা, যার বাসিন্দাদের আর রক্ষা নেই বললেই চলে।"
+          },
+          {
+            "en": "Zannu often means they supposed, but here the commentators hear something firmer. Al-Baghawi, al-Qurtubi and the Muyassar say they were certain, and as-Sa'di says they knew that it was destruction. Yet the next verse opens with their rescue. On deck everything visible pointed to ruin, and they read it as anyone would; what they could not see was what Allah would do. That is worth remembering when a day of ours looks closed on every side.",
+            "bn": "যান্নূ শব্দের অর্থ অনেক সময় 'তারা ধারণা করল'। কিন্তু এখানে তাফসীরকারেরা আরও জোরালো কিছু শোনেন। বাগাভী, কুরতুবী ও মুয়াসসার বলেন, তারা নিশ্চিত হয়ে গেল। সা'দী বলেন, তারা বুঝে ফেলল যে এ-ই ধ্বংস। অথচ পরের আয়াত শুরুই হয় তাদের উদ্ধার দিয়ে। জাহাজ থেকে যা দেখা যাচ্ছিল সবই ধ্বংসের ইশারা করছিল, যে কেউ তা-ই বুঝত। দেখা যাচ্ছিল না শুধু এটুকু যে আল্লাহ কী করবেন। আমাদের কোনো দিন যখন চারদিক থেকে বন্ধ মনে হয়, কথাটা তখন মনে রাখার মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refuge With the Idols Left Out",
+          "bn": "যে আশ্রয়ে মূর্তির জায়গা নেই"
+        },
+        "p": [
+          {
+            "en": "Da'awu llaha mukhlisina lahu d-din: they call on Allah, sincere to Him in religion. At-Tabari says they made their prayer purely for Allah there, without their idols and gods, and that their refuge at that moment was with Him and not with them. Qatada puts it in a line: when harm touched them at sea, they made the prayer sincere for Him. Ibn Zayd, whom at-Tabari quotes here on the words of 10:21, says these are the idolaters, who call on others beside Allah and in harm call on none but Him.",
+            "bn": "দাআউল্লাহা মুখলিসীনা লাহুদ দীন: তারা আল্লাহকে ডাকে, দ্বীনকে তাঁরই জন্য খাঁটি করে। তাবারী বলেন, সেখানে তারা মূর্তি আর উপাস্যদের বাদ দিয়ে দোয়াকে শুধু আল্লাহর জন্য খাঁটি করেছিল। ওই মুহূর্তে তাদের আশ্রয় ছিল তাঁরই কাছে, ওগুলোর কাছে নয়। কাতাদা এক কথায় বলেন, সাগরে বিপদ ছুঁলে তারা তাঁর জন্য দোয়াকে খাঁটি করে নেয়। তাবারী এখানে ১০:২১ আয়াতের কথার উপর ইবন যায়দের বক্তব্যও আনেন: এরা মুশরিক, আল্লাহর সঙ্গে অন্যদেরও ডাকে, কিন্তু বিপদ এলে আল্লাহ ছাড়া কাউকে ডাকে না।"
+          },
+          {
+            "en": "What changed inside them? As-Sa'di says that their attachment to created beings was cut at that point, and they knew that only Allah could save them from this hardship. Al-Qurtubi draws two conclusions. People are made with a nature that returns to Allah in hardships, and the one in desperate need is answered even if he is a disbeliever, because his means have been cut off and he has gone back to his only Lord. The reflection on 27:62 takes this up.",
+            "bn": "তাদের ভেতরে কী বদলেছিল? সা'দী বলেন, সৃষ্টির সঙ্গে তাদের মনের বাঁধন তখন ছিঁড়ে যায়, আর তারা বুঝে ফেলে যে এ বিপদ থেকে বাঁচাতে পারেন কেবল আল্লাহ। কুরতুবী এখান থেকে দুটি কথা বের করেন। মানুষকে এমন স্বভাব দিয়েই গড়া হয়েছে যে বিপদে সে আল্লাহর দিকে ফেরে। আর নিরুপায় মানুষের দোয়া কবুল হয়, সে কাফির হলেও। কারণ তার সব উপায় শেষ হয়ে গেছে, আর সে ফিরে গেছে একমাত্র রবের কাছে। ২৭:৬২ আয়াতের আলোচনায় এ নিয়ে বিস্তারিত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Save Us From This",
+          "bn": "এ থেকে যদি বাঁচাও"
+        },
+        "p": [
+          {
+            "en": "La-in anjaytana min hadhihi la-nakunanna mina sh-shakirin: if You save us from this, we will surely be among the grateful. This is the hardship we are in, says at-Tabari; these terrors, says al-Qurtubi; this wind, say al-Kalbi and al-Baghawi. As-Sa'di notes that they bound themselves by the promise. And what did they mean by grateful? At-Tabari: thanking You by making our worship purely Yours. Al-Baghawi: by faith and obedience. Al-Qurtubi: acting in obedience to You for the favour of being saved. For all three, thanks is something done.",
+            "bn": "লাইন আনজাইতানা মিন হাযিহী লানাকূনান্না মিনাশ শাকিরীন: এ থেকে আমাদের বাঁচালে আমরা অবশ্যই কৃতজ্ঞদের দলে থাকব। 'এ' মানে কী? তাবারী বলেন, যে কষ্টে আমরা আছি। কুরতুবী বলেন, এসব ভয়াবহতা। কালবী ও বাগাভী বলেন, এই বাতাস। সা'দী লক্ষ করেন, কথাটা দিয়ে তারা নিজেদের দায়ে বেঁধেছিল। আর কৃতজ্ঞ বলতে তারা কী বুঝিয়েছিল? তাবারী: ইবাদতকে শুধু তোমার জন্য খাঁটি করে শুকরিয়া আদায়। বাগাভী: ঈমান ও আনুগত্য দিয়ে। কুরতুবী: বেঁচে যাওয়ার নেয়ামতের জন্য তোমার আনুগত্যে আমল করা। তিনজনের কাছেই এ শুকরিয়া করে দেখানোর জিনিস।"
+          },
+          {
+            "en": "A man is remembered for keeping such a promise. In a long narration about the conquest of Makkah, an-Nasa'i (4067) records from Mus'ab ibn Sa'd, from his father, that 'Ikrimah ibn Abi Jahl (RA) took to the sea and an 'asif struck, the very word of this verse. The people of the ship said: \"Be sincere, for your gods will avail you nothing here.\" (our translation) He vowed to go to Muhammad ﷺ if saved, and he came and accepted Islam. An-Nasa'i gives no grading, and no commentary read here ties the story to 10:22. The reflections on 29:64 and 31:32 tell it from other books.",
+            "bn": "এমন কথা দিয়ে কথা রেখেছিলেন, এমন একজনের নাম জানা যায়। মক্কা বিজয় নিয়ে দীর্ঘ এক বর্ণনায় নাসাঈ (৪০৬৭) মুসআব ইবন সা'দ থেকে, তিনি তাঁর পিতা থেকে আনেন: ইকরিমা ইবন আবি জাহল (রাঃ) সাগরে বেরিয়ে পড়েন, আর তাঁদের উপর এসে পড়ে আসিফ, ঠিক এ আয়াতের শব্দটিই। জাহাজের লোকেরা বলল: \"খাঁটি হও, কারণ তোমাদের উপাস্যরা এখানে তোমাদের কোনো কাজে আসবে না।\" (আমাদের অনুবাদ) তিনি কথা দিলেন, বেঁচে গেলে মুহাম্মাদ ﷺ-এর কাছে যাবেন। পরে তিনি এসে ইসলাম গ্রহণ করেন। নাসাঈ এর কোনো মান বলেননি, আর এখানে পড়া কোনো তাফসীর ঘটনাটিকে ১০:২২ আয়াতের সঙ্গে জোড়েনি। ২৯:৬৪ ও ৩১:৩২ আয়াতের আলোচনায় ঘটনাটি অন্য কিতাব থেকে বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Judgement on Those Lost",
+          "bn": "সাগরে হারানো মানুষের বিচার নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes certain passengers and what they said in danger; it licenses nothing against any living person or community. Nor is it a comment on real disasters. Ferries sink, and fishing boats do not come home. Nobody may call such a death a punishment, or guess at the last prayer of someone who drowned. A hadith in al-Bukhari (2829), given in the reflection on 3:169, counts a person who drowns among the martyrs. What the bereaved are owed is mercy, prayer and help.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কিছু যাত্রী আর বিপদে তাদের বলা কথার বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। বাস্তবের দুর্ঘটনা নিয়েও এ কোনো মন্তব্য নয়। লঞ্চ ডোবে, মাছধরা ট্রলার আর ফেরে না। এমন মৃত্যুকে শাস্তি বলার অধিকার কারও নেই। ডুবে যাওয়া মানুষটির শেষ দোয়া কেমন ছিল, তা অনুমান করার অধিকারও নেই। বুখারীর এক হাদীসে (২৮২৯) ডুবে মারা যাওয়া মানুষকে শহীদদের মধ্যে গোনা হয়েছে, হাদীসটি আছে ৩:১৬৯ আয়াতের আলোচনায়। স্বজনহারাদের প্রাপ্য হলো দয়া, দোয়া আর সাহায্য।"
+          },
+          {
+            "en": "Nor does the verse tell anyone to stay ashore. Al-Qurtubi takes it as evidence that travel by sea is allowed without restriction, and he mentions two hadiths in support: the people who sailed with only a little water, whose question is told in the reflection on 14:32, and the story of Umm Haram (RA), told at 22:58. The means of safety are favours too: a sound hull, a storm warning heeded, a life jacket for every passenger. Using them goes together with relying on Him who made them easy.",
+            "bn": "আয়াতটি কাউকে ডাঙায় বসে থাকতেও বলে না। কুরতুবী একে প্রমাণ ধরেন যে সাগরপথে সফর কোনো শর্ত ছাড়াই জায়েয। সমর্থনে তিনি দুটি হাদীসের কথা বলেন। একটি সেই মানুষদের, যারা অল্প পানি নিয়ে সাগরে যেত, তাদের প্রশ্নটা আছে ১৪:৩২ আয়াতের আলোচনায়। অন্যটি উম্মে হারাম (রাঃ)-এর ঘটনা, তা আছে ২২:৫৮ আয়াতে। নিরাপত্তার উপায়গুলোও নেয়ামত: মজবুত কাঠামো, ঝড়ের সতর্কবার্তা মেনে চলা, প্রত্যেক যাত্রীর জন্য লাইফ জ্যাকেট। এসব কাজে লাগানো আর যিনি এসব সহজ করেছেন তাঁর উপর ভরসা করা, দুটো একসঙ্গেই চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling Him in Fair Weather",
+          "bn": "শান্ত দিনেই তাঁকে ডাকা"
+        },
+        "p": [
+          {
+            "en": "Go back to the first words, it is He who carries you. They name who was moving the ship before any storm, so the good wind was His as well. Yet in the telling, the passengers are only glad while it is calm, and their first reported words to Allah come with the waves. The verse does not scold their gladness. It lets us hear how late the prayer was, and each listener can look at the order of things in his own days.",
+            "bn": "শুরুর কথাটায় ফিরে যাই: তিনিই তোমাদের চালান। ঝড় আসার আগেই বলে দেওয়া হলো জাহাজটা আসলে কে চালাচ্ছিলেন। ভালো বাতাসটাও তাই ছিল তাঁরই। অথচ বর্ণনায় দেখি, শান্ত সময়ে যাত্রীরা শুধু খুশি। আল্লাহর উদ্দেশে তাদের প্রথম যে কথা আমরা শুনি, তা আসে ঢেউ আসার পর। খুশি হওয়ার জন্য আয়াত তাদের বকে না। শুধু শুনিয়ে দেয়, দোয়াটা কত দেরিতে এল। নিজের দিনগুলোয় কোনটা আগে আর কোনটা পরে, তা দেখার ভার থাকে প্রত্যেক শ্রোতার উপর।"
+          },
+          {
+            "en": "So the work of this verse can begin on a quiet day. Name one thing that is going smoothly, a job, a recovery, a child doing well at school, and thank Allah for it as His doing. When you next set out, by bus or boat or plane, say before the engine starts that it is He who carries you. Then make one unhurried prayer, with the honesty that fear would give it. If a hard wind comes later, you will be calling on Him to whom you were already speaking.",
+            "bn": "এ আয়াতের কাজ তাই শুরু হতে পারে কোনো শান্ত দিনেই। যা মসৃণভাবে চলছে, এমন একটা কিছুর নাম নিন। চাকরি, সেরে ওঠা অসুখ, স্কুলে সন্তানের ভালো করা। তারপর সেটা আল্লাহর দান বলে তাঁর শুকরিয়া আদায় করুন। এরপর যেদিন বাসে, লঞ্চে বা প্লেনে রওনা দেবেন, ইঞ্জিন চালু হওয়ার আগেই বলুন যে আপনাকে বয়ে নিচ্ছেন তিনিই। আর একবার ধীরেসুস্থে দোয়া করুন, ভয় পেলে যতটা খাঁটি মনে করতেন ততটাই খাঁটি মনে। পরে কখনো ঝোড়ো বাতাস এলে আপনি ডাকবেন এমন একজনকে, যাঁর সঙ্গে আপনার কথা আগে থেকেই চলছিল।"
+          }
+        ]
+      }
+    ]
+  },
   "10:23": {
     "sections": [
       {
