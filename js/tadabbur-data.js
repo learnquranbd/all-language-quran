@@ -78121,6 +78121,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Invite people to good before you correct them: learn first, speak gently, stay within what you know and can do, and want for them the success you want for yourself.",
     "lessonBn": "ভুল ধরার আগে মানুষকে ভালোর দিকে ডাকুন। আগে শিখুন, নরম করে বলুন, নিজের জ্ঞান ও সাধ্যের সীমায় থাকুন, আর নিজের জন্য যে সফলতা চান, তাদের জন্যও তা-ই চান।"
+  },
+  "19:69": {
+    "reflectionEn": "A crowd kneels around Hell, and the sorting begins. From every group that stood together in wrong, the ones most insolent against the Most Merciful are drawn out first. In the world a group can hide a person: everyone was doing it, we were all in it together, someone else went further than I did. Here the group opens, and each one's own defiance is what counts. The Name in the verse is the Name of mercy, so the insolence was aimed at the One who had been kind. The verse names nobody living, and it gives me no one to point at. It asks about my own circle: what do we help each other to do, and would I still do it standing alone before Him?",
+    "reflectionBn": "জাহান্নামের চারপাশে নতজানু এক ভিড়, তারপর শুরু হয় বাছাই। অন্যায়ে যারা একজোট ছিল, তাদের প্রতিটি দল থেকে আগে বের করে আনা হবে তাদের, দয়াময়ের সামনে যাদের ঔদ্ধত্য ছিল সবচেয়ে বেশি। দুনিয়ায় দল মানুষকে আড়াল দেয়: সবাই তো করছিল, আমরা সবাই মিলেই করেছি, অমুক তো আমার চেয়েও বেশি করেছে। এখানে দলটা খুলে যায়, হিসাবে আসে প্রত্যেকের নিজের অবাধ্যতা। আয়াতে যে নামটি এসেছে তা রহমতের নাম। মানে ঔদ্ধত্যটা ছিল তাঁরই সামনে, যিনি দয়া করে এসেছেন। আয়াতটি জীবিত কারও নাম নেয় না, আঙুল তোলার মতো কাউকে আমার হাতে তুলেও দেয় না। প্রশ্নটা আমার নিজের সঙ্গীদের নিয়ে: আমরা একে অন্যকে কোন কাজে সাহায্য করি? তাঁর সামনে একা দাঁড়ালেও কি আমি কাজটা করতাম?",
+    "pointsEn": [
+      "What do the people I am closest to help each other do, and would I be content to have it weighed?",
+      "Where have I told myself that a wrong was smaller because everyone around me shared in it?",
+      "Is there a habit in which I have gone from slipping to being stubborn, and when did that change happen?",
+      "Who copies me at home, at work or among my friends, and what are they learning from me?",
+      "When I read of people being judged, does my mind run to someone else's name before my own?"
+    ],
+    "pointsBn": [
+      "আমার সবচেয়ে কাছের মানুষেরা একে অন্যকে কোন কাজে সাহায্য করে? সেই কাজ ওজন করা হলে আমি কি স্বস্তিতে থাকব?",
+      "চারপাশের সবাই করছে বলে কোন অন্যায়কে আমি নিজের কাছে ছোট করে দেখিয়েছি?",
+      "এমন কোনো অভ্যাস কি আছে, যেখানে আগে পা পিছলাত আর এখন জেদ ধরে করি? বদলটা কখন ঘটল?",
+      "ঘরে, কাজে বা বন্ধুদের মধ্যে কে আমাকে দেখে শেখে, আর আমার কাছ থেকে সে কী শিখছে?",
+      "মানুষের বিচারের কথা পড়লে আমার মনে কি নিজের নামের আগে অন্য কারও নাম আসে?"
+    ],
+    "lessonEn": "No group will hide what each person chose. Look at what your own circle helps you do, and give up any stubbornness toward the Most Merciful while you can.",
+    "lessonBn": "কে কী বেছে নিয়েছিল, কোনো দল তা আড়াল করতে পারবে না। আপনার সঙ্গীরা আপনাকে কোন কাজে সাহায্য করছে তা দেখুন, আর সময় থাকতে দয়াময়ের সামনে সব জেদ ছেড়ে দিন।"
   }
 };
 

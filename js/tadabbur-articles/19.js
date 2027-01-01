@@ -6923,6 +6923,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:69": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Crowd Is Opened",
+          "bn": "ভিড়ের ভেতর থেকে"
+        },
+        "p": [
+          {
+            "en": "Thumma la-nanzi'anna min kulli shi'atin ayyuhum ashaddu 'ala r-rahmani 'itiyya: then We will surely draw out, from every group, whichever of them was most insolent against the Most Merciful. The verse before, 19:68, left a crowd on its knees around Hell, and it has its own reflection. This verse goes inside it. No one new arrives. Out of the people already there, some are taken first. Then 19:70 speaks of who knows what each deserves, and 19:71 turns to the listeners themselves.",
+            "bn": "সুম্মা লানানযি'আন্না মিন কুল্লি শী'আতিন আইয়ুহুম আশাদ্দু 'আলার রাহমানি 'ইতিয়্যা: তারপর প্রত্যেক দল থেকে আমি অবশ্যই টেনে বের করব তাকে, দয়াময়ের সামনে যে সবচেয়ে উদ্ধত ছিল। আগের আয়াত ১৯:৬৮ জাহান্নামের চারপাশে এক ভিড়কে নতজানু রেখে থেমেছে, তার আলাদা আলোচনা আছে। এ আয়াত ঢোকে সেই ভিড়ের ভেতরে। নতুন কেউ আসে না। যারা আছে, তাদের মধ্য থেকেই কয়েকজনকে আগে নেওয়া হয়। এরপর ১৯:৭০ বলে কার কী পাওনা তা কে জানেন, আর ১৯:৭১ ফেরে খোদ শ্রোতাদের দিকে।"
+          },
+          {
+            "en": "The commentators keep the verb plain. Al-Qurtubi explains it as We will surely bring out, al-Baghawi likewise, and at-Tabari and the Muyassar as We will surely take. The same verb is used elsewhere of very different things. In 28:75 a witness is drawn from every nation, and in 15:47 Allah draws out whatever rancour was in the hearts of the people of the Garden. So the drawing out is not itself the disgrace. What matters is what is found when the group is opened, and here it is insolence.",
+            "bn": "ক্রিয়াটির অর্থ তাফসীরকারেরা সাদামাটা রাখেন। কুরতুবী বলেন, আমি অবশ্যই বের করে আনব। বাগাভীও তা-ই বলেন। তাবারী আর মুয়াসসার বলেন, আমি অবশ্যই নেব। একই ক্রিয়া কুরআনের অন্য জায়গায় একেবারে আলাদা জিনিসের বেলায় এসেছে। ২৮:৭৫ আয়াতে প্রত্যেক উম্মত থেকে একজন সাক্ষী বের করে আনা হয়। ১৫:৪৭ আয়াতে জান্নাতবাসীদের অন্তরে যে বিদ্বেষ ছিল, আল্লাহ তা বের করে দেন। তাই বের করে আনাটাই অপমান নয়। আসল কথা, দলটা খুললে ভেতরে কী পাওয়া যায়। এখানে পাওয়া যায় ঔদ্ধত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "People Who Back Each Other",
+          "bn": "যারা একে অন্যের পেছনে দাঁড়ায়"
+        },
+        "p": [
+          {
+            "en": "What is a shi'a here? At-Tabari defines it: a company of people who help each other in some matter. The Arabs said tashaya'a al-qawm when people cooperated, and called a brave man mushayya', meaning someone given support. So he reads the verse as: from every company that backed each other in disbelief in Allah. Elsewhere, he adds, the same verb can mean splitting apart, and he cites the words they became shiya'an, sects, which stand in 6:159 and 30:32.",
+            "bn": "এখানে শী'আ মানে কী? তাবারী সংজ্ঞা দেন: এমন একদল মানুষ, যারা কোনো এক কাজে পরস্পরকে সাহায্য করে। লোকেরা একে অন্যের সহযোগী হলে আরবরা বলত তাশাইয়া'আল কাওম। সাহসী মানুষকে বলত মুশাইয়া', মানে যাকে সাহায্য জোগানো হয়। তাই তাঁর কাছে আয়াতের অর্থ: আল্লাহকে অস্বীকার করায় যারা একে অন্যের পেছনে দাঁড়িয়েছিল, তাদের প্রতিটি দল থেকে। তিনি আরও বলেন, অন্য জায়গায় এ শব্দেরই অর্থ হয় ভাগ হয়ে যাওয়া। উদাহরণ দেন 'তারা শিয়া'আন, দলে দলে বিভক্ত হয়ে গেল' কথাটি দিয়ে, যা আছে ৬:১৫৯ ও ৩০:৩২ আয়াতে।"
+          },
+          {
+            "en": "Others measure the group by belief. Mujahid says it means a nation, umma, and Ibn Kathir passes that on. Al-Qurtubi writes every nation and people of a religion, and al-Baghawi adds of the disbelievers. As-Sa'di describes them by what they did: every party and faction of wrongdoers who shared in wrong, disbelief and insolence. Ma'arif al-Qur'an notes that the word can be used of the followers of a particular person or of a particular faith, and that it also means a sect.",
+            "bn": "অন্যরা দলটিকে মাপেন বিশ্বাস দিয়ে। মুজাহিদ বলেন, এর মানে উম্মত। ইবন কাসীর সেটাই তুলে ধরেন। কুরতুবী লেখেন, প্রত্যেক উম্মত ও প্রত্যেক ধর্মের অনুসারী। বাগাভী যোগ করেন, কাফিরদের মধ্য থেকে। সা'দী তাদের চেনান কাজ দিয়ে: জালিমদের প্রতিটি দল ও গোষ্ঠী, যারা জুলুম, কুফর আর ঔদ্ধত্যে শরিক ছিল। মাআরিফুল কুরআন জানায়, শব্দটি কোনো বিশেষ ব্যক্তির বা বিশেষ ধর্মের অনুসারীদের বেলায় ব্যবহার হতে পারে, আবার এর অর্থ উপদলও হয়।"
+          },
+          {
+            "en": "The word carries no blame of its own. In 37:83 Ibrahim (AS) is said to be of Nuh's (AS) shi'a, which at-Tabari explains as following his way and his religion, and in 28:15 a man who calls to Musa (AS) for help is of his shi'a. Al-Qurtubi, on 37:83, relays from al-Asma'i that it means helpers, from the small firewood lit with the large until it catches. Here it is simply the ordinary Arabic word for a group. It says nothing about any community of Muslims today, whatever name that community bears.",
+            "bn": "শব্দটিতে নিজে থেকে কোনো নিন্দা নেই। ৩৭:৮৩ আয়াতে ইবরাহীম (আঃ)-কে নূহ (আঃ)-এর শী'আর একজন বলা হয়েছে। তাবারীর ব্যাখ্যায় এর মানে, তিনি নূহের পথে ও তাঁর দ্বীনের উপর ছিলেন। ২৮:১৫ আয়াতে যে লোকটি মূসা (আঃ)-এর কাছে সাহায্য চায়, সেও তাঁর শী'আর। ৩৭:৮৩ আয়াতের আলোচনায় কুরতুবী আসমাঈর কথা আনেন: শী'আ মানে সাহায্যকারী। শব্দটি এসেছে সেই ছোট কাঠ থেকে, যা বড় কাঠের সঙ্গে জ্বালানো হয়, যতক্ষণ না বড়টা ধরে। এ আয়াতে এটি দল বোঝানোর সাধারণ আরবি শব্দ। আজকের মুসলিমদের কোনো সম্প্রদায় সম্পর্কে এতে কিছুই বলা নেই, তাদের নাম যা-ই হোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Insolence That Has Hardened",
+          "bn": "যে ঔদ্ধত্য শক্ত হয়ে গেছে"
+        },
+        "p": [
+          {
+            "en": "The quality that singles them out is 'itiyy. At-Tabari explains it with two words, insolence and rebellion, and then gives the early glosses. His first report from Ibn 'Abbas (RA) says most severe in disobedience to the Merciful, meaning the disobedience of associating partners with Him; the second says simply disobedience. Mujahid says disbelief. Al-Baghawi has a different word from each of them: audacity from Ibn 'Abbas, wickedness from Mujahid. The Muyassar joins rebellion and disobedience. The shades vary, and no one sets them against each other.",
+            "bn": "যে দোষ তাদের আলাদা করে, তার নাম 'ইতিয়্য। তাবারী দুটি শব্দে এর অর্থ দেন, ঔদ্ধত্য আর বিদ্রোহ। তারপর আনেন আগের যুগের ব্যাখ্যা। প্রথম বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, দয়াময়ের অবাধ্যতায় যে সবচেয়ে কঠোর, মানে শিরকের অবাধ্যতা। দ্বিতীয় বর্ণনায় তিনি শুধু বলেন, অবাধ্যতা। মুজাহিদ বলেন, কুফর। বাগাভী দুজনের কাছ থেকেই ভিন্ন শব্দ আনেন: ইবন আব্বাস থেকে দুঃসাহস, মুজাহিদ থেকে পাপাচার। মুয়াসসার বিদ্রোহ ও অবাধ্যতা একসঙ্গে বলে। অর্থের রং একটু একটু বদলায়, তবে কেউ এগুলোকে পরস্পরের বিরুদ্ধে দাঁড় করান না।"
+          },
+          {
+            "en": "The same word appeared near the start of this surah. In 19:8 Zakariyya (AS) says he has reached 'itiyy in old age, with no blame in it at all, and that reflection tells the image of dried wood behind it. At-Tabari gives a rule there: whatever has gone to its limit in age, corruption or disbelief is called 'atin. He does not repeat the rule here. Setting the two verses side by side is our own step, yet it helps: this is defiance that has gone as far as it goes, and stiffened there.",
+            "bn": "এ সূরার শুরুর দিকেও শব্দটি এসেছে। ১৯:৮ আয়াতে যাকারিয়্যা (আঃ) বলেন, তিনি বার্ধক্যের 'ইতিয়্যে পৌঁছে গেছেন। সেখানে দোষের কোনো ছোঁয়া নেই। শব্দটির পেছনে শুকনো কাঠের যে ছবি, তা সেই আয়াতের আলোচনায় আছে। সেখানে তাবারী একটা নিয়ম দেন: বয়সে, বিকৃতিতে বা কুফরে যা শেষ সীমায় পৌঁছে গেছে, তাকেই বলে 'আতিন। এ আয়াতে তিনি নিয়মটা আবার বলেন না। দুই আয়াত পাশাপাশি রাখা আমাদের নিজেদের কাজ, তবু তাতে বুঝতে সুবিধা হয়। এ এমন অবাধ্যতা, যা শেষ পর্যন্ত গেছে, আর সেখানেই শক্ত হয়ে জমে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Taken First",
+          "bn": "কাকে আগে নেওয়া হবে"
+        },
+        "p": [
+          {
+            "en": "One answer ranks them by what they did. At-Tabari writes that the most insolent of every company are taken and that the start is made with them, and he reports the same closing words from Ibn Jurayj. As-Sa'di uses three measures together, the most insolent, the greatest in wrong and the largest in disbelief, and says they are sent ahead to the punishment, then the next gravest in sin, and so on. Al-Qurtubi quotes the grammarian Abu Ishaq to the same effect: the most insolent, then the one who comes next.",
+            "bn": "একটি উত্তর তাদের সাজায় কাজের হিসাবে। তাবারী লেখেন, প্রতিটি দলের সবচেয়ে উদ্ধতদের নেওয়া হবে, আর শুরুটা হবে তাদের দিয়েই। ইবন জুরাইজ থেকেও তিনি শেষের এ কথাটুকু বর্ণনা করেন। সা'দী একসঙ্গে তিনটি মাপ ব্যবহার করেন: সবচেয়ে উদ্ধত, জুলুমে সবচেয়ে বড়, কুফরে সবচেয়ে এগিয়ে। তিনি বলেন, তাদের আগে শাস্তির দিকে পাঠানো হবে, তারপর গুনাহে যে পরের স্তরে, এভাবে একের পর এক। কুরতুবী ব্যাকরণবিদ আবু ইসহাকের যে কথা আনেন, তার মর্মও এক: আগে সবচেয়ে উদ্ধত জন, তারপর যে তার পরে।"
+          },
+          {
+            "en": "A second answer names a role. Qatada, in Ibn Kathir, says that from the people of every religion their leaders and chiefs in evil will be drawn out, and Ibn Kathir adds that Ibn Jurayj and several of the early Muslims said the same. Al-Kalbi, in al-Baghawi, says it is their leader and head in evil. Al-Baghawi then explains the point as putting forward whoever is greater in crime and stronger in disbelief. Both answers, then, keep the words in evil in view. Leading is not the charge; what they led people into is.",
+            "bn": "আরেকটি উত্তর একটা ভূমিকার নাম বলে। ইবন কাসীরের বর্ণনায় কাতাদা বলেন, প্রত্যেক ধর্মের লোকদের মধ্য থেকে বের করা হবে মন্দ কাজে তাদের নেতা ও সর্দারদের। ইবন কাসীর যোগ করেন, ইবন জুরাইজ ও সালাফের আরও কয়েকজন একই কথা বলেছেন। বাগাভীর বর্ণনায় কালবী বলেন, সে হলো মন্দ কাজে তাদের নেতা ও মাথা। এরপর বাগাভী বুঝিয়ে দেন, উদ্দেশ্য হলো যার অপরাধ বড় আর কুফর কঠিন, তাকে এগিয়ে দেওয়া। নেতৃত্বের কথা যেখানেই আসে, 'মন্দ কাজে' কথাটা তার সঙ্গেই থাকে। নেতা হওয়াটা অভিযোগ নয়। অভিযোগ হলো, মানুষকে সে কোথায় নিয়ে গেছে।"
+          },
+          {
+            "en": "Is this a selection, or the beginning of an order? Ma'arif al-Qur'an sets down both. The meaning it gives is that the most rebellious among the different sects of the disbelievers will be picked out. It then adds that some commentators see a sequence, with those whose sins are most intense entering first and the others following by degree. Al-Baghawi also mentions, from some reports he does not identify, that they are gathered in chains before the sorting. He gives no chain and no grading, so nothing is built on it here.",
+            "bn": "এটা কি শুধু বাছাই, নাকি এক ধারাবাহিকতার শুরু? মাআরিফুল কুরআন দুটোই লিখে রাখে। তার দেওয়া অর্থ হলো, কাফিরদের নানা দলের মধ্য থেকে সবচেয়ে বিদ্রোহীদের বেছে নেওয়া হবে। তারপর সে জানায়, কোনো কোনো তাফসীরকার এতে একটা ক্রম দেখেন: যাদের গুনাহ সবচেয়ে তীব্র তারা আগে ঢুকবে, বাকিরা স্তর অনুযায়ী পরে। বাগাভী আরও উল্লেখ করেন, কিছু বর্ণনায় আছে বাছাইয়ের আগে তাদের শিকলে বেঁধে একত্র করা হবে। বর্ণনাগুলো কার, তা তিনি বলেন না। সনদ বা মানও দেন না। তাই এখানে তার উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held Until the Count Is Full",
+          "bn": "সংখ্যা পূর্ণ হওয়া পর্যন্ত অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir relays a saying of Ibn Mas'ud (RA), through Sufyan ath-Thawri and Abu al-Ahwas. The first are held back for the last, until the number is complete; then, with all of them present, the start is made with the greatest in crime, and the next greatest after them. At-Tabari has only the closing part, we begin with the greatest in crime and then the next, and his chain stops at Abu al-Ahwas without naming Ibn Mas'ud. No commentary read here attaches a hadith of the Prophet ﷺ to this verse.",
+            "bn": "ইবন কাসীর সুফিয়ান সাওরী ও আবুল আহওয়াসের সূত্রে ইবন মাসউদ (রাঃ)-এর একটি কথা আনেন। প্রথমদের আটকে রাখা হবে শেষদের জন্য, যতক্ষণ না সংখ্যা পূর্ণ হয়। তারপর সবাই হাজির হলে শুরু হবে অপরাধে সবচেয়ে বড়দের দিয়ে, এরপর তাদের পরের জন। তাবারীর কাছে আছে শুধু শেষ অংশটুকু: আমরা শুরু করি অপরাধে সবচেয়ে বড়দের দিয়ে, তারপর তাদের পরের জন। তাঁর সনদ থেমে যায় আবুল আহওয়াসে, ইবন মাসউদের নাম সেখানে নেই। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি।"
+          },
+          {
+            "en": "The waiting in that saying deserves a thought. Those who came earliest in history are not dealt with simply because they came earliest. They are kept until the last has arrived, and then the order has nothing to do with birth, date or fame. It goes by the weight of what was done. People are used to queues in which the early, the well known or the well connected go to the front. In this one, the only thing that moves a person forward is the one thing nobody would want to be known for.",
+            "bn": "এ কথায় অপেক্ষার যে ছবি, তা নিয়ে একটু ভাবা যায়। ইতিহাসে যারা আগে এসেছে, শুধু আগে আসার কারণে তাদের পালা আগে আসে না। শেষ জন না পৌঁছানো পর্যন্ত তাদের রেখে দেওয়া হয়। তারপর যে ক্রম তৈরি হয়, তাতে জন্ম, সময় বা খ্যাতির কোনো হাত নেই। ক্রম চলে কাজের ওজন ধরে। আমরা যে সারি দেখে অভ্যস্ত, সেখানে সামনে যায় যে আগে এসেছে, যে নামী, বা যার চেনাজানা বেশি। এই সারিতে মানুষকে সামনে ঠেলে দেয় একটাই জিনিস, আর সে জিনিস দিয়ে পরিচিত হতে কেউ চাইবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ayyuhum and the Grammarians",
+          "bn": "আইয়ুহুম নিয়ে ব্যাকরণবিদেরা"
+        },
+        "p": [
+          {
+            "en": "An-Nahhas, in al-Qurtubi, calls this a difficult verse in its grammar, because of the ending on ayyuhum, which of them. Al-Khalil, as Sibawayh relays from him, hears a quotation in it: We will draw out the one of whom it is said, because of his insolence, which of them is most insolent against the Most Merciful? Abu Ishaq preferred this, since it matches what the commentators say, and al-Baghawi explains the word in nearly the same way. On this reading a man's defiance had become the talk about him.",
+            "bn": "কুরতুবীর বর্ণনায় নাহহাস বলেন, ব্যাকরণের দিক থেকে আয়াতটি কঠিন। জটিলতা আইয়ুহুম, 'তাদের মধ্যে কে', শব্দটির শেষের হরকত নিয়ে। সীবাওয়াইহ খলীলের যে মত বর্ণনা করেন, তাতে এখানে একটা উদ্ধৃতি শোনা যায়: আমি বের করব তাকে, যার ঔদ্ধত্যের কারণে বলা হয়, দয়াময়ের সামনে তাদের মধ্যে কে সবচেয়ে উদ্ধত? আবু ইসহাকের কাছে এ মতটাই পছন্দের, কারণ তাফসীরকারদের কথার সঙ্গে এটি মেলে। বাগাভীও শব্দটির ব্যাখ্যা দেন প্রায় একইভাবে। এভাবে পড়লে বোঝা যায়, লোকটার অবাধ্যতাই হয়ে উঠেছিল তাকে নিয়ে মানুষের আলাপ।"
+          },
+          {
+            "en": "Another explanation, from Muhammad ibn Yazid, ties ayyuhum to the word shi'a itself: We will draw out from those who banded together and looked to see which of them was most insolent. The note beside it in al-Qurtubi says this is a good view. He lists several more, from Sibawayh, Yunus, al-Kisa'i and al-Farra', and the discussion stays open. Taken this way, the sentence shows a group comparing its own members for defiance. Any circle that laughs loudest at whoever goes furthest will recognise the habit.",
+            "bn": "আরেকটি ব্যাখ্যা মুহাম্মাদ ইবন ইয়াযীদের। তিনি আইয়ুহুমকে জোড়েন শী'আ শব্দটির সঙ্গেই: আমি বের করব তাদের মধ্য থেকে, যারা একজোট হয়েছিল আর দেখছিল তাদের মধ্যে কে সবচেয়ে উদ্ধত। কুরতুবীতে এর পাশেই মন্তব্য আছে, মতটি সুন্দর। সীবাওয়াইহ, ইউনুস, কিসাঈ ও ফাররার আরও কয়েকটি মত তিনি আনেন, আলোচনা খোলাই থাকে। এভাবে পড়লে বাক্যে দেখা যায় এমন এক দল, যারা নিজেদের মধ্যে মাপছে কার অবাধ্যতা বেশি। যে আড্ডায় সবচেয়ে বাড়াবাড়ি করা লোকটা সবচেয়ে বেশি হাততালি পায়, সে আড্ডা অভ্যাসটা চিনবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Backing Gives Way",
+          "bn": "যখন পাশে দাঁড়ানো শেষ হয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir compares the verse to 7:38 and 7:39, where the last of the nations in the Fire ask for a double punishment for the first, who misled them, and the first answer that the last had no advantage over them. As-Sa'di brings the same passage into this very moment: while they are being sent forward in order, they are cursing one another. The reflection on 7:38 follows that quarrel closely. What this verse adds is where it started, in a shi'a, a company whose whole bond had been helping each other.",
+            "bn": "ইবন কাসীর আয়াতটির তুলনা করেন ৭:৩৮ ও ৭:৩৯ আয়াতের সঙ্গে। সেখানে আগুনের ভেতরে শেষের দল প্রথম দলের জন্য দ্বিগুণ শাস্তি চায়, কারণ তারাই এদের পথভ্রষ্ট করেছিল। প্রথম দল জবাব দেয়, আমাদের উপর তোমাদের কোনো শ্রেষ্ঠত্ব ছিল না। সা'দী একই কথোপকথন নিয়ে আসেন ঠিক এ মুহূর্তে: একে একে সামনে পাঠানোর সময় তারা পরস্পরকে লানত করছে। সেই ঝগড়ার বিস্তারিত আছে ৭:৩৮ আয়াতের আলোচনায়। এ আয়াত দেখায় তার শুরুটা কোথায়: এক শী'আর ভেতরে, যে দলের বন্ধনই ছিল পরস্পরকে সাহায্য করা।"
+          },
+          {
+            "en": "A general narration in Sahih Muslim (2674), from Abu Hurayra (RA), which no commentary read here attaches to this verse, says that whoever calls people to error carries a sin like that of those who follow him, and theirs is not lightened. The reflection on 16:88 quotes it whole. It fits both answers about who comes first: a leader's crime grows with every person he draws in. As-Sa'di ends his comment on the order with a reassurance. All of it follows from Allah's justice, His wisdom and His vast knowledge.",
+            "bn": "সহীহ মুসলিমে আবু হুরাইরা (রাঃ) থেকে একটি সাধারণ হাদীস আছে (২৬৭৪), এখানে পড়া কোনো তাফসীর যাকে এ আয়াতের সঙ্গে জোড়েনি। তার মর্ম: যে মানুষকে গোমরাহির দিকে ডাকে, অনুসারীদের মতো গুনাহ তার উপরও পড়ে, আর তাদের গুনাহও হালকা হয় না। পুরো হাদীসটি আছে ১৬:৮৮ আয়াতের আলোচনায়। কে আগে, সে প্রশ্নের দুই উত্তরের সঙ্গেই কথাটা মেলে: যত মানুষকে নেতা টেনে আনে, তার অপরাধ তত বাড়ে। এই ক্রমের আলোচনা সা'দী শেষ করেন আশ্বাস দিয়ে। এর সবটাই চলে আল্লাহর ইনসাফ, তাঁর হিকমত আর তাঁর বিস্তৃত জ্ঞান মেনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Defying the One Who Gives",
+          "bn": "যিনি দেন, তাঁরই সামনে জেদ"
+        },
+        "p": [
+          {
+            "en": "The insolence has a direction: against ar-Rahman. The commentaries read here do not pause over the choice of Name, and at-Tabari and the Muyassar simply say against Allah in their paraphrase. Still, a reader of Maryam will notice it, because the Name comes sixteen times in the verses of this surah. In 19:61 the Most Merciful promises gardens to His servants. Here the same Name marks what the insolent stood against. Read together, the two verses suggest that they were not resisting a harsh master. They hardened themselves against kindness.",
+            "bn": "এ ঔদ্ধত্যের একটা দিক আছে: আর-রাহমানের বিরুদ্ধে। এখানে পড়া তাফসীরগুলো এ নাম বেছে নেওয়া নিয়ে আলাদা করে থামে না। তাবারী ও মুয়াসসার নিজেদের ভাষায় বলার সময় শুধু বলেন, আল্লাহর বিরুদ্ধে। তবু সূরা মারইয়াম যিনি পড়ছেন, তাঁর চোখে এটি পড়বে, কারণ এ সূরার আয়াতগুলোতে নামটি এসেছে ষোলোবার। ১৯:৬১ আয়াতে দয়াময় তাঁর বান্দাদের জান্নাতের ওয়াদা দেন। এখানে সেই একই নাম জানিয়ে দেয়, উদ্ধতরা কার বিরুদ্ধে দাঁড়িয়েছিল। দুই আয়াত একসঙ্গে পড়লে মনে হয়, তারা কোনো কঠোর মনিবকে ঠেকাচ্ছিল না। তারা মন শক্ত করেছিল দয়ার বিরুদ্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Circle, Not Their Names",
+          "bn": "অন্যের নাম নয়, আমার সঙ্গীরা"
+        },
+        "p": [
+          {
+            "en": "This must be said clearly. The verse describes what it describes: a sorting on the Day of Judgement, done by Allah, among people who joined together in disbelief and wrong. It licenses nothing against any living person or community. It names no one, and the commentators quoted here name no one either. The word shi'a in it must never be turned into an insult against Muslims, and the word leaders is no permission to announce who in our own time will be drawn out first. That drawing out belongs to Him alone.",
+            "bn": "কথাটা পরিষ্কার করে বলা দরকার। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: কিয়ামতের দিনের এক বাছাই, যা করবেন আল্লাহ, এমন লোকদের মধ্যে যারা কুফর ও জুলুমে একজোট হয়েছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এখানে কারও নাম নেই, উদ্ধৃত তাফসীরকারেরাও কারও নাম নেননি। এর শী'আ শব্দটিকে কখনো মুসলিমদের বিরুদ্ধে গালি বানানো চলবে না। আর 'নেতা' কথাটি ধরে আমাদের যুগের কাকে আগে বের করা হবে, তা ঘোষণা করার অনুমতিও কারও নেই। বের করে আনার কাজ একমাত্র তাঁর।"
+          },
+          {
+            "en": "What is left for the reader is close to home. At-Tabari's definition, people who help each other in some matter, fits a family, an office, a group of friends, a chat on a phone. Each of these helps its members do something. It may help them pray on time and speak gently, or it may make a cruel joke or a small dishonesty feel normal. Today I can still ask which it is, and I can still step back, apologise, or be the first to stop clapping. Hardness that is noticed early can still soften.",
+            "bn": "পাঠকের জন্য যা থাকে, তা ঘরের কাছেরই কথা। তাবারীর সংজ্ঞা, কোনো কাজে পরস্পরকে সাহায্য করা মানুষ, খাটে পরিবারে, অফিসে, বন্ধুদের আড্ডায়, ফোনের চ্যাট গ্রুপেও। প্রতিটি দল তার লোকদের কিছু না কিছু করতে সাহায্য করে। হয়তো সময়মতো নামায পড়তে আর নরম করে কথা বলতে। আবার হয়তো নিষ্ঠুর ঠাট্টা বা ছোটখাটো অসততাকে স্বাভাবিক বানিয়ে দেয়। আমারটা কোন ধরনের, আজও আমি সে প্রশ্ন করতে পারি। সরে আসতে পারি, মাফ চাইতে পারি, হাততালি থামানো প্রথম মানুষটা হতে পারি। মন শক্ত হচ্ছে, এটা আগেভাগে টের পেলে তা আবার নরমও হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "19:70": {
     "sections": [
       {
