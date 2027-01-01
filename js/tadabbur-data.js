@@ -76481,6 +76481,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give your deepest loyalty only where hope in Allah and the Hereafter is alive, and live as someone who expects to meet Him.",
     "lessonBn": "মনের গভীরতম আনুগত্য সেখানেই রাখুন, যেখানে আল্লাহ ও আখিরাতের আশা বেঁচে আছে, আর এমনভাবে বাঁচুন যেন তাঁর সঙ্গে দেখা হবেই।"
+  },
+  "2:274": {
+    "reflectionEn": "Night and day, hidden and seen: between them, these words leave no corner of my life where giving does not belong. I like to give when it suits me, in the month I have chosen, in the way that feels comfortable. This verse describes people whose hand is simply open. In the dark they give, and nobody knows. At noon they give, and somebody may be watching, and it makes no difference to them, because the reward was never with the one who watches. It is with their Lord. Then come two promises for the two things money is usually kept for: no fear of what is ahead, no grief over what is gone. What am I holding on to, hoping it will give me what only He promises?",
+    "reflectionBn": "রাত আর দিন, গোপন আর প্রকাশ্য। এ কয়টা শব্দ আমার জীবনের এমন কোনো কোণ বাকি রাখে না, যেখানে দানের জায়গা নেই। আমি দিতে ভালোবাসি নিজের সুবিধামতো, নিজের বেছে নেওয়া মাসে, যেভাবে দিলে স্বস্তি লাগে সেভাবে। আয়াতটি এমন মানুষের কথা বলে, যাদের হাত খোলাই থাকে। অন্ধকারে তারা দেয়, কেউ জানে না। ভরদুপুরে দেয়, কেউ হয়তো দেখছে, তাতে তাদের কিছু আসে যায় না। কারণ যে দেখছে, প্রতিদান তো তার কাছে কখনো ছিলই না। তা আছে তাদের রবের কাছে। তারপর আসে দুটি প্রতিশ্রুতি, আর মানুষ সাধারণত টাকা জমায় এ দুটির জন্যই: সামনে যা আছে তার ভয় নেই, যা চলে গেছে তার দুঃখ নেই। যা দেওয়ার কথা শুধু তিনি দিয়েছেন, তা পাওয়ার আশায় আমি কী আঁকড়ে ধরে আছি?",
+    "pointsEn": [
+      "Is there an hour, a month or a mood outside which my hand stays closed?",
+      "When did I last give something that nobody but Allah knows about?",
+      "When people can see me give, what changes in me, and what would help me keep my eyes on my Lord?",
+      "Do I count what I spend on my own family as something I can offer to Allah, or only as a bill?",
+      "Which fear about tomorrow most often stops me from giving today?"
+    ],
+    "pointsBn": [
+      "এমন কোনো সময়, মাস বা মেজাজ কি আছে, যার বাইরে আমার হাত বন্ধই থাকে?",
+      "শেষ কবে এমন কিছু দিয়েছি, যার কথা আল্লাহ ছাড়া আর কেউ জানে না?",
+      "মানুষ যখন আমাকে দিতে দেখে, আমার ভেতরে কী বদলায়? কী করলে তখনও আমার নজর রবের দিকেই থাকবে?",
+      "নিজের পরিবারের জন্য যা খরচ করি, তা কি আল্লাহর কাছে পেশ করার মতো কিছু ভাবি, নাকি নিছক খরচের খাতা?",
+      "আগামীকালের কোন ভয়টা আজ আমাকে দেওয়া থেকে সবচেয়ে বেশি আটকায়?"
+    ],
+    "lessonEn": "Let giving belong to all your hours, seen and unseen, and leave the reward, the fear and the grief with your Lord.",
+    "lessonBn": "দান থাকুক আপনার সব সময়ে, কেউ দেখুক বা না দেখুক। আর প্রতিদান, ভয় আর দুঃখের ভার ছেড়ে দিন আপনার রবের কাছে।"
   }
 };
 

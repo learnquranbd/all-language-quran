@@ -31359,6 +31359,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:274": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Who Receives to How",
+          "bn": "কে পাবে থেকে কীভাবে দেবে"
+        },
+        "p": [
+          {
+            "en": "The verse just before looked at the person who should be helped, too restrained to ask (2:273). Now the gaze moves to the hand that gives. As-Sa'di marks the turn: then He mentioned the state of those who give charity at all times and in all conditions. Ibn Kathir hears praise in it, for people who spend in Allah's way, seeking His pleasure, whether it is night or day, whether it is hidden or open. No amount is named. What is described is a habit.",
+            "bn": "ঠিক আগের আয়াতের নজর ছিল যাকে সাহায্য করা দরকার তার দিকে, সেই অভাবী যে সংকোচে হাত পাতে না (২:২৭৩)। এবার নজর ঘোরে দানের হাতটির দিকে। সা'দী এই মোড়টা ধরিয়ে দেন: এরপর আল্লাহ তাদের অবস্থা বলেছেন, যারা সব সময়ে, সব অবস্থায় দান করে। ইবন কাসীর এখানে শোনেন প্রশংসা। এ প্রশংসা তাদের, যারা আল্লাহর সন্তুষ্টি চেয়ে তাঁর পথে খরচ করে, রাত হোক বা দিন, গোপনে হোক বা প্রকাশ্যে। কোনো পরিমাণের কথা আয়াতে নেই। যা আছে, তা এক অভ্যাসের ছবি।"
+          },
+          {
+            "en": "One phrase is missing, and the silence is worth noticing. Both 2:261 and 2:262 say fi sabili llah, in the way of Allah; here the Arabic says only that they spend their wealth. The commentators supply the aim. Al-Muyassar: to please Allah. As-Sa'di: in obedience to Him and on the road to His pleasure, not on what is forbidden or disliked, nor on the appetites of the self. The open hand praised here knows where it is giving, and for whom.",
+            "bn": "একটা কথা এখানে নেই, আর সেই না থাকাটা খেয়াল করার মতো। ২:২৬১ আর ২:২৬২ দুই আয়াতেই আছে ফী সাবীলিল্লাহ, আল্লাহর পথে। এখানে আরবিতে আছে শুধু এটুকু যে তারা নিজেদের সম্পদ খরচ করে। উদ্দেশ্যটা বলে দেন তাফসীরকারেরা। মুয়াসসার: আল্লাহকে সন্তুষ্ট করতে। সা'দী: তাঁর আনুগত্যে, তাঁর সন্তুষ্টির পথে; হারাম বা মাকরূহ কাজে নয়, নিজের খেয়ালখুশি মেটাতেও নয়। এখানে যে খোলা হাতের প্রশংসা, সে জানে কোথায় দিচ্ছে, কার জন্য দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Hour That Never Shuts",
+          "bn": "যে সময় কখনো ফুরায় না"
+        },
+        "p": [
+          {
+            "en": "Bi-l-layli wa-n-nahar: by night and by day. Al-Qurtubi explains the small particle simply: it means in the night and in the day. Ma'arif al-Qur'an draws the plain consequence. No time is fixed for charity; neither night nor day restricts it, and the people praised here keep giving under all conditions, in all sorts of ways. Need does not keep office hours either, we might add. A fever comes at two in the morning, and the rent falls due on an ordinary Tuesday, far from any season of giving.",
+            "bn": "বিল্লাইলি ওয়ান্নাহার: রাতে ও দিনে। ছোট্ট অব্যয়টির মানে কুরতুবী সোজা করে বলেন: রাতের মধ্যে, দিনের মধ্যে। মাআরিফুল কুরআন এর সরল ফলটা দেখায়। দানের কোনো বাঁধা সময় নেই, রাত বা দিনের কোনো শর্তও নেই। যাদের প্রশংসা হচ্ছে তারা সব অবস্থায়, নানাভাবে দিয়েই চলে। আমরা যোগ করতে পারি, অভাবও তো সময় দেখে আসে না। জ্বর আসে রাত দুইটায়। বাড়িভাড়ার দিন এসে পড়ে সাধারণ কোনো মঙ্গলবারে, দানের কোনো মৌসুম থেকে অনেক দূরে।"
+          },
+          {
+            "en": "The order of the words invites a second look, and what follows is our own observation. Night is named before day, and secret before open. 2:271 had begun from the other side, with the charity that is shown, and then moved to the one that is hidden. Here the hour nobody sees comes first, and the gift nobody sees comes first. A reader may take a quiet hint from it: let the unseen giving be there already, so that the seen giving has something true standing behind it.",
+            "bn": "শব্দের ক্রমটা আরেকবার দেখার মতো। এরপরের কথাটুকু আমাদের নিজেদের পর্যবেক্ষণ। দিনের আগে এসেছে রাত, প্রকাশ্যের আগে এসেছে গোপন। ২:২৭১ শুরু করেছিল উল্টো দিক থেকে: আগে দেখিয়ে দেওয়া দান, তারপর লুকানো দান। এখানে যে সময় কেউ দেখে না সেটাই আগে, যে দান কেউ দেখে না সেটাও আগে। পাঠক হয়তো এখান থেকে নীরব একটা ইশারা নিতে পারেন। চোখের আড়ালের দানটা আগে থেকেই থাকুক, যাতে চোখের সামনের দানের পেছনে সত্যি কিছু দাঁড়িয়ে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen or Unseen, Both Rewarded",
+          "bn": "দেখা-অদেখা দুটিতেই সওয়াব"
+        },
+        "p": [
+          {
+            "en": "Sirran wa-'alaniyatan: secretly and openly. Which of the two is better was weighed at 2:271; who preferred what, and why, is set out there. This verse does not weigh them again. It puts both in one sentence and gives them one reward. Ma'arif al-Qur'an says so directly: spending secretly and spending openly both earn reward, on one condition, that it is done with sincerity and not to win a name. The secret way is superior where nothing calls for openness; where something does, giving openly is better.",
+            "bn": "সিররান ওয়া আলানিয়াতান: গোপনে ও প্রকাশ্যে। দুটির মধ্যে কোনটা উত্তম, সে তুলনা হয়ে গেছে ২:২৭১ আয়াতে। কে কোনটাকে কেন এগিয়ে রেখেছেন, তা সেখানেই বলা আছে। এ আয়াত আবার দাঁড়িপাল্লা হাতে নেয় না। দুটিকেই এক বাক্যে রাখে, দুটির জন্য একই প্রতিদানের কথা বলে। মাআরিফুল কুরআন কথাটা সরাসরি বলে: গোপনে দিলেও সওয়াব, প্রকাশ্যে দিলেও সওয়াব। শর্ত একটাই, তা হবে ইখলাসের সঙ্গে, নাম কামানোর জন্য নয়। প্রকাশ্যে দেওয়ার দরকার না থাকলে গোপনটাই শ্রেষ্ঠ। আর যেখানে সে দরকার আছে, সেখানে প্রকাশ্যে দেওয়াই ভালো।"
+          },
+          {
+            "en": "That leaves an honest question with the giver, and these words are ours. Someone who gives only where it will be seen can ask who the gift was for. Someone who gives only in hiding, and stays silent when a neighbour's cause needs one person to go first, can ask whether modesty or comfort is doing the hiding. People who do both have stopped arranging their giving around who is looking. Their eyes are on Allah in an empty room, and still on Him in a full one.",
+            "bn": "এতে দাতার সামনে একটা সৎ প্রশ্ন থেকে যায়। কথাগুলো আমাদের। যে শুধু লোকে দেখবে এমন জায়গায় দেয়, সে নিজেকে জিজ্ঞেস করতে পারে, দানটা আসলে কার জন্য ছিল। আর যে কেবল লুকিয়েই দেয়, প্রতিবেশীর কোনো কাজে একজনের আগে এগিয়ে আসা দরকার হলেও চুপ থাকে, সে ভাবতে পারে, তাকে আড়ালে রাখছে বিনয়, নাকি আরাম। যারা দুভাবেই দেয়, কে দেখছে সেই হিসাবে তারা আর দান সাজায় না। খালি ঘরে তাদের নজর আল্লাহর দিকে, ভরা মজলিসেও তাঁরই দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Coins, or Two Givers",
+          "bn": "চার দিরহাম, না দুজন দাতা"
+        },
+        "p": [
+          {
+            "en": "Whose giving was it? The commentaries carry several answers, and none of them reports a collector's grading, so we set them side by side and settle on none. The most repeated concerns 'Ali (RA). Al-Baghawi relates from Ibn 'Abbas (RA), through Mujahid, that he had four dirhams and owned no others: he gave one by night, one by day, one in secret and one in the open. Al-Qurtubi and Ibn Kathir carry it too. Ibn Jurayj, in al-Qurtubi, tells of a man who did just that, and names neither 'Ali nor anyone else.",
+            "bn": "এ কার দানের কথা? তাফসীরগুলোতে উত্তর কয়েকটি। কোনোটির সঙ্গে কোনো সংকলকের মান নির্ণয় নেই, তাই আমরা এগুলো পাশাপাশি রাখছি, কোনোটিকে চূড়ান্ত বলছি না। সবচেয়ে বেশি এসেছে আলী (রাঃ)-এর কথা। বাগাভী মুজাহিদের সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন, তাঁর কাছে ছিল চারটি দিরহাম, এর বাইরে আর কিছু ছিল না। একটি দিলেন রাতে, একটি দিনে, একটি গোপনে, একটি প্রকাশ্যে। কুরতুবী ও ইবন কাসীরেও বর্ণনাটি আছে। কুরতুবীতে ইবন জুরাইজ বলেন এক ব্যক্তির কথা, যিনি ঠিক এমনই করেছিলেন। তিনি আলী বা অন্য কারও নাম নেন না।"
+          },
+          {
+            "en": "A second report in al-Baghawi, from Ibn 'Abbas (RA) through ad-Dahhak, ties the verse to 2:273. When the words about the poor who are held back came down, 'Abd ar-Rahman ibn 'Awf (RA) sent many dinars to the people of the Suffa, and 'Ali (RA) sent a load of dates in the depth of the night. On this telling, day and open belong together, and that is the gift of 'Abd ar-Rahman; night and secret belong together, and that is the gift of 'Ali. The four words become two pairs.",
+            "bn": "বাগাভীর দ্বিতীয় বর্ণনাটি দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে। এটি আয়াতকে জুড়ে দেয় ২:২৭৩ আয়াতের সঙ্গে। আটকে পড়া অভাবীদের কথা নাযিল হলে আবদুর রহমান ইবন আওফ (রাঃ) আসহাবে সুফফার কাছে অনেক দিনার পাঠালেন। আর আলী (রাঃ) গভীর রাতে পাঠালেন এক বোঝা খেজুর। এ বর্ণনায় দিন আর প্রকাশ্য এক জোড়া, সেটা আবদুর রহমানের দান। রাত আর গোপন আরেক জোড়া, সেটা আলীর দান। চারটি শব্দ তখন হয়ে যায় দুটি জোড়া।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds a third name. It takes from Ruh al-Ma'ani, on the authority of Ibn 'Asakir, that Abu Bakr (RA) spent 40,000 dinars, 10,000 in each of the four ways, and it says some commentators saw this as the background of the verse. The verse itself gives no figure and names no man. Whoever it came down about, its opening word is plural, those who, and the door it opens has not been closed behind anyone.",
+            "bn": "মাআরিফুল কুরআন যোগ করে তৃতীয় একটি নাম। ইবন আসাকিরের বরাতে রুহুল মাআনী থেকে সে আনে, আবু বকর (রাঃ) ৪০,০০০ দিনার খরচ করেছিলেন, চারটি উপায়ের প্রতিটিতে ১০,০০০ করে। কিছু তাফসীরকার একেই আয়াতের পটভূমি বলেছেন, সে কথাও জানায়। আয়াত নিজে কোনো অঙ্ক বলে না, কারও নামও নেয় না। যাঁকে নিয়েই নাযিল হোক, এর প্রথম শব্দটি বহুবচন: যারা। যে দরজা এটি খোলে, কারও পেছনে তা বন্ধ হয়ে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fodder Given in the Dark",
+          "bn": "অন্ধকারে দেওয়া ঘোড়ার খাবার"
+        },
+        "p": [
+          {
+            "en": "Another old reading hears the verse in a stable. Al-Qurtubi lists those from whom it is related that the verse came down about fodder for horses tethered in Allah's way: Ibn 'Abbas, Abu Dharr, Abu Umama and Abu d-Darda' (RA), with 'Abdullah ibn Bishr al-Ghafiqi and al-Awza'i. Ibn Kathir adds Sa'id ibn al-Musayyab and Makhul. Al-Baghawi gives the reason: such horses are fed by night and by day, secretly and openly. A report raised to the Prophet ﷺ on the same point is relayed from Ibn Abi Hatim and Ibn Sa'd with no grading, so we only mention it.",
+            "bn": "পুরোনো আরেকটি ব্যাখ্যা আয়াতটিকে শোনে ঘোড়ার আস্তাবলে। কুরতুবী তাঁদের নাম দেন, যাঁদের থেকে বর্ণিত হয়েছে যে আয়াতটি আল্লাহর পথে বেঁধে রাখা ঘোড়ার খাবার নিয়ে নাযিল: ইবন আব্বাস, আবু যর, আবু উমামা ও আবুদ দারদা (রাঃ), সঙ্গে আবদুল্লাহ ইবন বিশর আল-গাফিকী ও আওযাঈ। ইবন কাসীর যোগ করেন সাঈদ ইবনুল মুসাইয়িব ও মাকহুলকে। কারণটা বলেন বাগাভী: এমন ঘোড়াকে খাওয়াতে হয় রাতে ও দিনে, গোপনে ও প্রকাশ্যে। একই বিষয়ে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনা ইবন আবী হাতিম ও ইবন সা'দের সূত্রে এসেছে, তবে মান বলা নেই। তাই আমরা শুধু উল্লেখ করেই থামছি।"
+          },
+          {
+            "en": "Al-Baghawi then brings a hadith through al-Bukhari. It is about the horse and is not presented as the verse's occasion. In Sahih al-Bukhari (2853), from Abu Hurayrah (RA), the Prophet ﷺ said: \"If somebody keeps a horse in Allah's Cause motivated by his faith in Allah and his belief in His Promise, then he will be rewarded on the Day of Resurrection for what the horse has eaten or drunk and for its dung and urine.\" Nothing in the long chore is thrown away, not even what is swept out of the stall.",
+            "bn": "এরপর বাগাভী বুখারীর সূত্রে একটি হাদীস আনেন। হাদীসটি ঘোড়া নিয়ে, আয়াত নাযিলের কারণ হিসেবে তিনি এটি পেশ করেন না। সহীহ বুখারীতে (২৮৫৩) আবু হুরাইরা (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন: \"যে আল্লাহর প্রতি ঈমান রেখে, তাঁর ওয়াদাকে সত্য জেনে আল্লাহর পথে একটি ঘোড়া পালে, সেই ঘোড়ার পেট ভরে খাওয়া, তৃপ্তি ভরে পান করা, তার গোবর ও তার প্রস্রাব কিয়ামতের দিন ঐ ব্যক্তির পাল্লায় থাকবে।\" (আমাদের অনুবাদ) দীর্ঘ এ খাটুনির কিছুই ফেলা যায় না, আস্তাবল ঝাঁট দিয়ে যা বের করা হয় তা-ও না।"
+          },
+          {
+            "en": "At-Tabari has Abu d-Darda' (RA) looking at fine horses tethered among lesser breeds and saying that their owners are among those who spend by night and by day. Among them: his wording leaves room for others. The horses belonged to the campaigns of that age, and 8:60 is the place where that is discussed; nothing here licenses anything against any living person or community. What carries over, as we see it, is the kind of giving. It is upkeep. It has to be done again tonight, and nobody claps for it.",
+            "bn": "তাবারীর বর্ণনায় আবুদ দারদা (রাঃ) সাধারণ জাতের ঘোড়ার মাঝে বাঁধা ভালো জাতের ঘোড়াগুলো দেখে বলতেন, এগুলোর মালিকেরা তাদেরই মধ্যে, যারা রাতে ও দিনে খরচ করে। তাদেরই মধ্যে: এ কথায় অন্যদের জন্যও জায়গা থাকে। ঘোড়াগুলো ছিল সে যুগের অভিযানের, আর সে আলোচনার জায়গা ৮:৬০। এখানকার কোনো কথা আজকের কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। আমাদের চোখে যা আজও খাটে, তা হলো দানের ধরনটা। এ হলো দেখভাল। আজ রাতেও আবার করতে হবে, আর কেউ হাততালি দেবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Spilled Nor Clutched",
+          "bn": "ছড়ানোও নয়, আঁকড়ানোও নয়"
+        },
+        "p": [
+          {
+            "en": "Qatada looks past every name to a manner. In at-Tabari he calls these the people of the Garden, who spent in the way of Allah, as He required and was pleased with, without excess, waste or corruption. Al-Qurtubi has him say: without squandering and without stinginess. Qatada also mentions words of the Prophet ﷺ about people of great wealth. A sound narration on that theme is in Sahih al-Bukhari (6443), from Abu Dharr (RA); in brief, those with much will have little on the Day of Resurrection, except one who gives to his right and left, before him and behind, and does good with it.",
+            "bn": "কাতাদা সব নাম পেরিয়ে তাকান দেওয়ার ধরনের দিকে। তাবারীতে তিনি এদের বলেন জান্নাতের মানুষ। তারা আল্লাহর পথে খরচ করেছে যেমন তিনি ফরয করেছেন ও পছন্দ করেছেন, বাড়াবাড়ি, অপচয় বা ফাসাদ ছাড়া। কুরতুবীতে তাঁর কথাটা এমন: অপচয়ও নয়, কৃপণতাও নয়। কাতাদা বড় সম্পদশালীদের নিয়ে নবী ﷺ-এর একটি কথারও উল্লেখ করেন। এ বিষয়ে সহীহ বর্ণনা আছে সহীহ বুখারীতে (৬৪৪৩), আবু যর (রাঃ) থেকে। সংক্ষেপে: যাদের অনেক আছে, কিয়ামতের দিন তাদেরই থাকবে অল্প। ব্যতিক্রম সে, যে ডানে-বাঁয়ে, সামনে-পেছনে দেয় আর তা দিয়ে ভালো কাজ করে।"
+          },
+          {
+            "en": "At-Tabari closes with something introduced only as what has been said. The verses from 2:271 to this one were acted upon before surat Bara'a, the ninth, set out the details of zakah; once it came down, people were held to those. He reports this from Ibn 'Abbas (RA) and adds no remark of his own in the text read here. The other commentaries read here do not raise it on this verse, and Ma'arif al-Qur'an speaks of the praise in the present tense. We rule on nothing.",
+            "bn": "তাবারী শেষে এমন একটি কথা আনেন, যার শুরুতে শুধু আছে: বলা হয়েছে। ২:২৭১ থেকে এ আয়াত পর্যন্ত আয়াতগুলোর উপর আমল হতো নবম সূরা বারাআতে যাকাতের বিস্তারিত বিধান আসার আগে। সেটি নাযিল হলে মানুষকে ঐ বিধানেই সীমিত করা হয়। কথাটি তিনি আনেন ইবন আব্বাস (রাঃ) থেকে, আর এখানে পড়া পাঠে নিজের কোনো মন্তব্য জোড়েন না। এখানে পড়া অন্য তাফসীরগুলো এ আয়াতে প্রসঙ্গটি তোলে না, আর মাআরিফুল কুরআন এ প্রশংসার কথা বলে বর্তমান কালে। আমরা কোনো রায় দিচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting the Family's Bread",
+          "bn": "ঘরের রুটিও হিসাবে আসে"
+        },
+        "p": [
+          {
+            "en": "How wide is this spending? Ibn Kathir stretches it to the kitchen table: even what a person spends on his family enters into it. He supports this with two sound hadith. One is what the Prophet ﷺ told Sa'd ibn Abi Waqqas (RA) when he visited him in illness, about the food a man puts in his wife's mouth; its wording is at 11:3. The other, from Abu Mas'ud (RA), counts a Muslim's spending on his family as charity when he hopes for Allah's reward in it; its wording is at 24:38.",
+            "bn": "এই খরচের সীমা কত দূর? ইবন কাসীর তা টেনে আনেন খাবারের টেবিল পর্যন্ত: পরিবারের জন্য মানুষ যা খরচ করে, তা-ও এর ভেতরে পড়ে। পক্ষে আনেন দুটি সহীহ হাদীস। একটি সা'দ ইবন আবী ওয়াক্কাস (রাঃ)-কে বলা নবী ﷺ-এর কথা, অসুস্থ অবস্থায় তাঁকে দেখতে গিয়ে। সেখানে আছে স্ত্রীর মুখে তুলে দেওয়া খাবারের কথা; ভাষ্যটি আছে ১১:৩ আয়াতের আলোচনায়। অন্যটি আবু মাসঊদ (রাঃ) থেকে: আল্লাহর কাছে সওয়াবের আশায় মুসলিম পরিবারের জন্য যা খরচ করে, তা সদকা বলে গণ্য। এর ভাষ্য আছে ২৪:৩৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Read this way, the verse reaches people who think they have nothing to give. A mother who buys medicine at midnight is spending by night. A father who pays a school fee at the counter is spending by day and in the open. A son who tops up his parents' phone and says nothing is spending in secret. These examples are ours. What makes them charity, in the hadith Ibn Kathir cites, is the hope turned towards Allah while the money leaves the hand.",
+            "bn": "এভাবে পড়লে আয়াতটি তাদের কাছেও পৌঁছায়, যারা ভাবে তাদের দেওয়ার মতো কিছু নেই। যে মা মাঝরাতে ওষুধ কেনেন, তিনি রাতে খরচ করছেন। যে বাবা কাউন্টারে দাঁড়িয়ে স্কুলের বেতন দেন, তিনি খরচ করছেন দিনে, প্রকাশ্যে। যে ছেলে চুপচাপ মা-বাবার ফোনে টাকা ভরে দেয়, সে খরচ করছে গোপনে। উদাহরণগুলো আমাদের। ইবন কাসীরের আনা হাদীস অনুযায়ী এগুলোকে সদকা বানায় একটি জিনিস: টাকাটা হাত ছাড়ার সময় আল্লাহর দিকে ফেরানো আশা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Letter Before the Reward",
+          "bn": "প্রতিদানের আগে একটি হরফ"
+        },
+        "p": [
+          {
+            "en": "Fa-lahum ajruhum 'inda rabbihim: then theirs is their reward, with their Lord. At 2:262 the same promise came without the opening fa. Al-Qurtubi explains the letter here: the sentence carries the sense of requital. Al-Baghawi quotes al-Akhfash, that those who has the force of whoever, and whoever is answered with fa. The meaning, he says, is that whoever spends like this has his reward with his Lord. So the grammar itself leans outward, from a description of some people to an offer anyone may take up.",
+            "bn": "ফালাহুম আজরুহুম ইনদা রব্বিহিম: তবে তাদের প্রতিদান আছে তাদের রবের কাছে। ২:২৬২ আয়াতে একই প্রতিশ্রুতি এসেছিল শুরুর ফা হরফটি ছাড়া। হরফটির ব্যাখ্যা কুরতুবী দেন এভাবে: বাক্যটির মধ্যে প্রতিদানের অর্থ আছে। বাগাভী আখফাশের কথা আনেন: 'যারা' এখানে 'যে কেউ'-র অর্থ দেয়, আর 'যে কেউ' দিয়ে শুরু কথার জবাব আসে ফা দিয়ে। অর্থ দাঁড়ায়, যে এভাবে খরচ করবে, তার প্রতিদান তার রবের কাছে। ভাষার গড়নটাই তাই বাইরের দিকে হাত বাড়ায়। কিছু মানুষের বর্ণনা হয়ে ওঠে সবার জন্য খোলা প্রস্তাব।"
+          },
+          {
+            "en": "When is it paid? Ibn Kathir: on the Day of Resurrection, for what they spent in acts of obedience. As-Sa'di calls it a great reward of good from the Lord, the Merciful. Until then it is kept, and we may find rest in where it is kept. A gift given at night has no witness who could vouch for it, and a gift given by day can be forgotten by everyone who saw it. Neither loss matters, when the record is with Him for whom it was given.",
+            "bn": "কবে মিলবে তা? ইবন কাসীর: কিয়ামতের দিন, আনুগত্যের কাজে তারা যা খরচ করেছে তার বিনিময়ে। সা'দী একে বলেন দয়াময় রবের কাছ থেকে কল্যাণের এক মহা প্রতিদান। তার আগ পর্যন্ত তা জমা থাকে, আর কোথায় জমা আছে ভাবলে মনে শান্তি আসে। রাতের দানের এমন কোনো সাক্ষী নেই যে তার হয়ে কথা বলবে। দিনের দান যারা দেখেছিল, তারা সবাই ভুলে যেতে পারে। কোনোটাতেই ক্ষতি নেই, যখন হিসাব আছে তাঁরই কাছে যাঁর জন্য দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Others Are Afraid",
+          "bn": "অন্যরা যখন ভয়ে থাকবে"
+        },
+        "p": [
+          {
+            "en": "No fear upon them, nor will they grieve. Al-Muyassar puts the fear ahead, in what they will meet of the Hereafter, and the grief behind, over the worldly shares that passed them by. Other placings of the two are at 2:262. As-Sa'di adds a contrast: no fear on them when those who fell short are afraid, no grief when the negligent grieve; they have won what was sought and escaped what was dreaded. Money is often kept back for these very two reasons, and here the promise goes to those who let it go.",
+            "bn": "তাদের কোনো ভয় নেই, তারা দুঃখও পাবে না। মুয়াসসার ভয়কে রাখে সামনে, আখিরাতের যা কিছুর মুখোমুখি তারা হবে তা নিয়ে। দুঃখকে রাখে পেছনে, দুনিয়ার যে অংশ হাতছাড়া হয়েছে তা নিয়ে। ভয় ও দুঃখের অন্য ব্যাখ্যাগুলো আছে ২:২৬২ আয়াতের আলোচনায়। সা'দী যোগ করেন একটা তুলনা: যারা ত্রুটি করেছে তারা যখন ভয় পাবে, এদের ভয় নেই; যারা অবহেলা করেছে তারা যখন দুঃখ করবে, এদের দুঃখ নেই। যা চাওয়ার ছিল তা তারা পেয়েছে, যা ভয়ের ছিল তা থেকে বেঁচেছে। মানুষ টাকা আটকে রাখে প্রায়ই এ দুটি কারণে। অথচ প্রতিশ্রুতিটা পেল তারা, যারা ছেড়ে দিল।"
+          },
+          {
+            "en": "Al-Muyassar ends by looking at what such giving does among people: it meets the need of the poor with their dignity intact, it purifies the wealth of the rich, and it makes people help one another in goodness, for Allah's sake and without compulsion. The next verse turns to wealth that moves the other way, and is read at 2:275. Before turning the page, choose one small gift for tonight that no one will hear of, and one for tomorrow that may encourage somebody else. O Allah, accept both from us. (This du'a is composed here, not narrated.)",
+            "bn": "মুয়াসসার শেষ করে মানুষের মাঝে এমন দানের ফল দেখিয়ে। গরিবের অভাব মেটে তার সম্মান অটুট রেখে, ধনীর সম্পদ পবিত্র হয়, মানুষ নেকির কাজে একে অন্যের পাশে দাঁড়ায়, আল্লাহর সন্তুষ্টির জন্য, কোনো জোরজবরদস্তি ছাড়া। পরের আয়াত তাকায় এমন সম্পদের দিকে, যা চলে উল্টো পথে। সে কথা আছে ২:২৭৫ আয়াতের আলোচনায়। পাতা ওল্টানোর আগে একটা ছোট দান ঠিক করুন আজ রাতের জন্য, যার কথা কেউ জানবে না। আরেকটা আগামীকালের জন্য, যা দেখে অন্য কেউ হয়তো উৎসাহ পাবে। হে আল্লাহ, দুটিই আমাদের থেকে কবুল করুন। (দোয়াটি এখানে রচিত, বর্ণিত নয়।)"
+          }
+        ]
+      }
+    ]
+  },
   "2:275": {
     "sections": [
       {
