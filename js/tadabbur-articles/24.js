@@ -311,6 +311,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "Told From Both Sides",
+          "bn": "দুই দিক থেকেই বলা"
+        },
+        "p": [
+          {
+            "en": "Az-zani la yankihu illa zaniyatan aw mushrikah. The verse before, 24:2, belongs to a court and its proof. Here the subject is who joins with whom: the man given to zina with a woman like him or an idolatress, and the woman with a man like her or an idolater. It closes by saying that this has been forbidden to the believers. Al-Qurtubi remarks that the matter is told twice, for emphasis and to take it from both sides.",
+            "bn": "আয-যানী লা ইয়ানকিহু ইল্লা যানিয়াতান আও মুশরিকাহ। আগের আয়াত ২৪:২ আদালত আর তার প্রমাণের বিষয়। এ আয়াত বলছে কে কার সঙ্গে জোড়ে। যিনায় ডুবে থাকা পুরুষ জোড়ে তারই মতো নারী বা মুশরিক নারীর সঙ্গে, আর তেমন নারী জোড়ে তারই মতো পুরুষ বা মুশরিক পুরুষের সঙ্গে। শেষে বলা হয়েছে, মুমিনদের জন্য তা হারাম। কুরতুবী খেয়াল করিয়ে দেন, কথাটা দুবার এসেছে জোর দিতে, আর দুই দিক থেকেই বিষয়টা ধরতে।"
+          },
+          {
+            "en": "Al-Baghawi opens his comment by saying that the scholars differed over both the meaning of this verse and its ruling, and al-Qurtubi counts six ways of reading it. This page sets out the main readings with the names of those who held them. It chooses none of them and gives no ruling on anyone's marriage; a real case belongs with a qualified scholar who can hear all of it. The verse describes conduct. It is not a name to pin on a person.",
+            "bn": "বাগাভী আলোচনা শুরুই করেন এ কথা দিয়ে যে আয়াতটির অর্থ আর হুকুম, দুটো নিয়েই আলেমদের মতভেদ আছে। কুরতুবী একে বোঝার ছয়টি ধরন গুনেছেন। এ লেখায় প্রধান মতগুলো থাকছে, কে কোনটা বলেছেন তার নামসহ। কোনোটা বেছে নেওয়া হচ্ছে না, কারও বিয়ে নিয়ে ফতোয়াও দেওয়া হচ্ছে না। বাস্তব কোনো ঘটনা থাকলে তা যোগ্য আলেমের কাছে নেওয়া উচিত, যিনি পুরোটা শুনতে পারবেন। আয়াতটি আচরণের বর্ণনা দেয়। কারও গায়ে সেঁটে দেওয়ার নাম এটা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb, Two Senses",
+          "bn": "এক ক্রিয়া, দুই মানে"
+        },
+        "p": [
+          {
+            "en": "Much turns on the verb yankihu. It can mean to marry, and it can mean the physical union itself. At-Tabari relays the second sense here from Ibn 'Abbas (RA), Sa'id ibn Jubayr, 'Ikrima and ad-Dahhak: zina is committed only with someone who is also committing it, or with an idolater. Read this way, the sentence is not about weddings. Its aim, as al-Qurtubi describes this reading, is to show how ugly zina is. Ibn Kathir's gloss speaks of a partner who goes along with what the man wants. Someone who was forced does not fit that description.",
+            "bn": "অনেকটাই নির্ভর করছে ইয়ানকিহু ক্রিয়াটির উপর। এর মানে বিয়ে করা হতে পারে, আবার দৈহিক মিলনও হতে পারে। তাবারী এখানে দ্বিতীয় অর্থটি আনেন ইবন আব্বাস (রাঃ), সাঈদ ইবন জুবায়র, ইকরিমা ও দাহহাক থেকে: যিনা হয় কেবল এমন কারও সঙ্গে যে নিজেও যিনা করছে, কিংবা কোনো মুশরিকের সঙ্গে। এভাবে পড়লে বাক্যটি বিয়ে নিয়ে নয়। কুরতুবীর বর্ণনায় এ মতে আয়াতের উদ্দেশ্য যিনা কত কুৎসিত তা দেখানো। ইবন কাসীরের ব্যাখ্যায় সঙ্গীটি এমন কেউ, যে পুরুষটির চাওয়ায় সায় দেয়। যার উপর জোর করা হয়েছে, তার সঙ্গে এ বর্ণনা মেলে না।"
+          },
+          {
+            "en": "Az-Zajjaj objected: in the Book of Allah, he said, nikah is known only as marriage. Al-Qurtubi answers that this is not so, and points to 2:230, until she marries another husband, where the Prophet ﷺ explained that union is meant. At-Tabari also prefers the sense of union, and joins it to the occasion told in the next section. His reason: it was already settled that a Muslim may not marry an idolater, so the verse cannot be allowing that. Nor, he says, does it mean that a believer who fell into zina cannot contract a marriage with a chaste Muslim woman.",
+            "bn": "যাজ্জাজ এতে আপত্তি তোলেন। তাঁর কথা, আল্লাহর কিতাবে নিকাহ বলতে কেবল বিয়েই বোঝায়। কুরতুবী বলেন, তা ঠিক নয়। তিনি দেখান ২:২৩০ আয়াত, যেখানে আছে 'যতক্ষণ না সে অন্য স্বামীকে বিয়ে করে', আর নবী ﷺ সেখানে মিলনের অর্থই বুঝিয়ে দিয়েছেন। তাবারীও মিলনের অর্থটিই বেছে নেন, আর পরের অংশে বলা উপলক্ষের সঙ্গে তাকে মেলান। তাঁর কারণটা এই: মুসলিম আর মুশরিকের বিয়ে যে হারাম, তা আগে থেকেই স্থির। আয়াতটি তাই সেই অনুমতি দিতে পারে না। আবার যিনায় পড়ে যাওয়া মুমিন কোনো পবিত্র মুসলিম নারীকে বিয়ে করতে পারবে না, তাঁর মতে আয়াতের মানে তা-ও নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Doors Marked With Flags",
+          "bn": "দরজায় যাদের নিশান উড়ত"
+        },
+        "p": [
+          {
+            "en": "Another group tied the verse to people its first listeners could have pointed to. Mujahid, 'Ata', ash-Sha'bi, Qatada and az-Zuhri, in at-Tabari and al-Baghawi, speak of women known in the time before Islam for selling themselves. A report from Ibn 'Abbas (RA) mentions flags on their doors. In al-Baghawi's account, some of the emigrants reached Madina with no money and no clan, while these women were then the best provided for in the city. Some poor Muslims thought of marrying them so as to be supported. They asked the Messenger of Allah ﷺ, and the verse came down.",
+            "bn": "আরেক দল আয়াতটিকে জুড়েছেন এমন মানুষদের সঙ্গে, প্রথম শ্রোতারা যাদের চিনতেন। তাবারী ও বাগাভীর বর্ণনায় মুজাহিদ, আতা, শা'বী, কাতাদা ও যুহরী বলেন ইসলামের আগের যুগের সেই নারীদের কথা, দেহ বিক্রির জন্য যাদের পরিচিতি ছিল। ইবন আব্বাস (রাঃ) থেকে আসা এক বর্ণনায় আছে তাদের দরজার নিশানের কথা। বাগাভী জানান, মুহাজিরদের কেউ কেউ মদিনায় এসেছিলেন খালি হাতে, পাশে গোত্রও ছিল না। ওদিকে শহরে তখন সবচেয়ে সচ্ছল ছিল এই নারীরা। কয়েকজন গরিব মুসলিম ভাবলেন, এদের বিয়ে করলে খরচটা চলে যাবে। তাঁরা রাসূলুল্লাহ ﷺ-এর কাছে অনুমতি চাইলেন, তখন আয়াতটি নাযিল হয়।"
+          },
+          {
+            "en": "Read closely, these reports show more people than the women. A narration from Ibn 'Abbas (RA) in at-Tabari says that people used to hire out their slave girls in those houses, and the list 'Ikrima gives there names each woman as the slave girl of some named man. Their names are not repeated here. Later this same surah forbids masters to force slave women into that trade, and the reflection on 24:33 tells how Allah's forgiveness meets the woman who was compelled. Whoever speaks of them should remember who was hiring them out.",
+            "bn": "মন দিয়ে পড়লে এসব বর্ণনায় শুধু নারীদের দেখা যায় না। তাবারীতে ইবন আব্বাস (রাঃ)-এর এক বর্ণনায় আছে, লোকেরা ওই সব ঘরে নিজেদের দাসীদের ভাড়া খাটাত। সেখানেই ইকরিমা যে তালিকা দেন, তাতে প্রত্যেক নারীর পরিচয় কোনো না কোনো পুরুষের দাসী হিসেবে, পুরুষটির নামও আছে। নারীদের নামগুলো এখানে আর বলা হলো না। এ সূরাই পরে মনিবদের নিষেধ করেছে দাসীদের জোর করে এ কাজে নামাতে। যাকে বাধ্য করা হয়েছিল, আল্লাহর ক্ষমা তাকে কীভাবে আগলে নেয়, ২৪:৩৩ আয়াতের আলোচনায় তা আছে। এদের কথা বলতে গেলে ভাড়া খাটাত কারা, সেটাও মনে রাখা দরকার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Marthad Asks Before Acting",
+          "bn": "আগে জিজ্ঞেস করলেন মারসাদ"
+        },
+        "p": [
+          {
+            "en": "A second report is about one Companion. Abu Dawud (2051) and an-Nasa'i (3228) record that Marthad ibn Abi Marthad (RA), who used to bring captives out of Makkah, asked the Prophet ﷺ whether he might marry a woman he had known there. The Prophet ﷺ stayed silent until this verse came. Neither entry carries a grading. At-Tirmidhi (3177) tells it at greater length and calls it hasan gharib, so only its outline is given here. Some tell the same story for a different verse, as the reflection on 2:221 mentions.",
+            "bn": "দ্বিতীয় বর্ণনাটি একজন সাহাবীকে নিয়ে। আবু দাউদ (২০৫১) ও নাসাঈ (৩২২৮) বর্ণনা করেন, মারসাদ ইবন আবি মারসাদ (রাঃ) মক্কা থেকে বন্দীদের বের করে আনতেন। সেখানে তাঁর পরিচিত এক নারীকে বিয়ে করতে পারবেন কি না, তিনি নবী ﷺ-কে জিজ্ঞেস করেন। এ আয়াত নাযিল হওয়া পর্যন্ত নবী ﷺ চুপ ছিলেন। দুই বর্ণনার কোনোটিতেই হাদীসের মান উল্লেখ নেই। তিরমিযী (৩১৭৭) ঘটনাটি আরও বিস্তারিত এনে একে হাসান গরীব বলেছেন। তাই এখানে শুধু মূল রেখাটুকু দেওয়া হলো। কেউ কেউ একই ঘটনা অন্য আয়াতের সঙ্গেও বলেন, ২:২২১ আয়াতের আলোচনায় তার উল্লেখ আছে।"
+          },
+          {
+            "en": "In al-Baghawi's telling, the acquaintance belonged to the days before Islam. When she invited him, Marthad answered that Allah has forbidden zina, and when she spoke of marriage he said he would first ask the Messenger of Allah ﷺ. What the report shows is a man who asks before he acts. Al-Khattabi, quoted by al-Qurtubi, held that the answer was particular to that woman, who was not a believer. Al-Baghawi says the same of this whole group of reports: on their view the ban concerned those women only, and not people in general.",
+            "bn": "বাগাভীর বর্ণনায় সেই পরিচয় ছিল ইসলামের আগের দিনগুলোর। নারীটি তাঁকে ডাকলে মারসাদ জবাব দেন, আল্লাহ যিনা হারাম করেছেন। সে বিয়ের কথা তুললে তিনি বলেন, আগে রাসূলুল্লাহ ﷺ-কে জিজ্ঞেস করে নেবেন। বর্ণনাটিতে আমরা দেখি এমন একজনকে, যিনি কিছু করার আগে জিজ্ঞেস করে নেন। কুরতুবীর উদ্ধৃতিতে খাত্তাবীর মত, উত্তরটি ছিল শুধু ওই নারীর ব্যাপারে, যে ঈমান আনেনি। এ ধরনের সব বর্ণনা নিয়ে বাগাভীও একই কথা বলেন: এঁদের মতে নিষেধটা ছিল কেবল ওই নারীদের বেলায়, সাধারণভাবে সবার জন্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Repetition Does to Taste",
+          "bn": "বারবার করলে রুচি বদলায়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an prefers a reading it calls simple and safe: this part of the verse is not an injunction at all but describes a fact of life. Whoever keeps to zina loses character and taste, and is drawn to people of the same habit. The things marriage is for, being faithful, raising good children, taking charge of another person's needs for life, begin to feel like a burden. Al-Muyassar speaks in the same way of what such a person is content with. As-Sa'di adds that this sin stains the honour of the one who does it and of the one who joins in.",
+            "bn": "মাআরিফুল কুরআন যে অর্থটি বেছে নেয়, তাকে বলে সহজ ও নিরাপদ। আয়াতের এ অংশ কোনো হুকুম নয়, জীবনের এক বাস্তবতার বর্ণনা। যে যিনা আঁকড়ে থাকে, তার চরিত্র আর রুচি নষ্ট হয়ে যায়, একই অভ্যাসের মানুষ তাকে টানে। বিয়ে যেসবের জন্য, অর্থাৎ বিশ্বস্ত থাকা, নেক সন্তান গড়ে তোলা, সারা জীবন আরেকজনের দায়িত্ব নেওয়া, সেগুলোই তখন বোঝা মনে হয়। এমন মানুষ কিসে সন্তুষ্ট থাকে, মুয়াসসারও একইভাবে সে কথা বলে। সা'দী যোগ করেন, এ গুনাহ যে করে তার সম্মানে দাগ লাগায়, যে তাতে শরিক হয় তার সম্মানেও।"
+          },
+          {
+            "en": "Why is the idolater named beside them? Ibn Kathir explains that such a person does not see the act as forbidden. In Ma'arif's description, someone sunk in the habit stops caring whether a union is lawful or not, and so comes to stand close to one who never held it unlawful. The same commentary sets a limit to its reading. The verse, it says, puts no bar before such a man or woman who marries a chaste person to keep a home, to have children or to lead a pure life.",
+            "bn": "পাশে মুশরিকের নাম কেন? ইবন কাসীর বলেন, এমন মানুষ কাজটাকে হারামই মনে করে না। মাআরিফের বর্ণনায়, অভ্যাসে ডুবে যাওয়া মানুষ সম্পর্কটা হালাল না হারাম, তার পরোয়া করা ছেড়ে দেয়। ফলে সে গিয়ে দাঁড়ায় তার কাছাকাছি, যে কোনোদিন একে হারাম ভাবেইনি। নিজের এ ব্যাখ্যার একটা সীমাও তাফসীরটি টেনে দেয়। এমন কোনো পুরুষ বা নারী যদি সংসার করতে, সন্তান নিতে বা পবিত্র জীবন কাটাতে কোনো পবিত্র মানুষকে বিয়ে করে, আয়াতটি তাতে বাধা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Set Aside, or Still Standing",
+          "bn": "তুলে নেওয়া, নাকি বহাল"
+        },
+        "p": [
+          {
+            "en": "A third group read the verse as a general rule that was later lifted. Sa'id ibn al-Musayyib, in at-Tabari and through Malik in al-Qurtubi, said that it was abrogated by a verse further on in the surah, 24:32, which says to marry off the unmarried among you; such women, he said, are among the unmarried of the Muslims. Ash-Shafi'i agreed with him, and an-Nahhas said most scholars hold this. Al-Qurtubi also records early scholars who called the verse standing and not abrogated. Ma'arif al-Qur'an says that on its own reading there is no need to call it cancelled.",
+            "bn": "তৃতীয় দলের মতে আয়াতটি ছিল সাধারণ এক হুকুম, পরে তা তুলে নেওয়া হয়। সাঈদ ইবনুল মুসাইয়াবের কথা তাবারী এনেছেন, কুরতুবী এনেছেন মালিকের সূত্রে। তিনি বলেন, এ সূরারই পরের এক আয়াত একে রহিত করেছে, ২৪:৩২, যেখানে আছে তোমাদের মধ্যে যারা অবিবাহিত তাদের বিয়ে দাও। এমন নারীরাও মুসলিমদের অবিবাহিতদের মধ্যেই পড়ে। শাফিঈ তাঁর সঙ্গে একমত, আর নাহহাস বলেন, অধিকাংশ আলেমের মত এটাই। কুরতুবী আগের যুগের এমন আলেমদের কথাও আনেন, যাঁরা আয়াতটিকে বহাল বলেছেন, রহিত নয়। মাআরিফুল কুরআন বলে, তার ব্যাখ্যা ধরলে একে রহিত বলার দরকারই পড়ে না।"
+          },
+          {
+            "en": "On marriage itself the positions stand apart. Ibn Kathir reports from Ahmad ibn Hanbal that a contract between a chaste person and someone who continues in zina is not valid until that person repents, and is valid afterwards, for man and woman alike. As-Sa'di and al-Muyassar also read a prohibition that lasts until repentance. Ma'arif al-Qur'an reports that Abu Hanifa, Malik, ash-Shafi'i and the majority hold a marriage between such a person and a chaste spouse valid. About a couple who marry after zina between them, al-Qurtubi relays a stern saying from Ibn Mas'ud (RA), and from Ibn 'Abbas (RA) that its beginning was unlawful and its end is marriage.",
+            "bn": "বিয়ের প্রশ্নে মতগুলো আলাদাই থাকে। ইবন কাসীর জানান, আহমাদ ইবন হাম্বলের মতে পবিত্র কোনো মানুষের সঙ্গে যিনায় লেগে থাকা কারও বিয়ের চুক্তি তওবা না করা পর্যন্ত শুদ্ধ নয়, তওবার পরে শুদ্ধ। পুরুষ আর নারী, দুজনের বেলাতেই এক কথা। সা'দী ও মুয়াসসারও এখানে তওবা পর্যন্ত নিষেধই বোঝেন। মাআরিফুল কুরআন জানায়, আবু হানীফা, মালিক, শাফিঈ ও অধিকাংশের মতে তেমন কারও সঙ্গে পবিত্র কারও বিয়ে শুদ্ধ। নিজেদের মধ্যে যিনার পরে যারা বিয়ে করে, তাদের নিয়ে কুরতুবী ইবন মাসউদ (রাঃ)-এর এক কঠোর কথা আনেন। আবার ইবন আব্বাস (রাঃ) থেকে আনেন, এর শুরুটা ছিল হারাম আর শেষটা বিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forbidden: Which of the Two?",
+          "bn": "হারাম হলো কোনটি"
+        },
+        "p": [
+          {
+            "en": "Wa hurrima dhalika 'ala l-mu'minin: and that has been forbidden to the believers. What is 'that'? At-Tabari says zina, since zina is the nikah he takes the verse to be naming. Ibn Kathir relays the same from Ibn 'Abbas (RA): Allah has forbidden zina to the believers. Qatada and Muqatil ibn Hayyan took it as marrying women of that trade, and as-Sa'di as marrying a man or a woman who persists in zina. Ma'arif al-Qur'an finds the first view clear in itself but far-fetched in this setting, and refers the word to the marriages just mentioned.",
+            "bn": "ওয়া হুররিমা যালিকা আলাল মু'মিনীন: আর তা মুমিনদের জন্য হারাম করা হয়েছে। এই 'তা' কী? তাবারী বলেন যিনা, কারণ তাঁর মতে আয়াতে নিকাহ বলতে যিনাকেই বোঝানো হয়েছে। ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে একই কথা আনেন: আল্লাহ মুমিনদের উপর যিনা হারাম করেছেন। কাতাদা ও মুকাতিল ইবন হাইয়ান বুঝেছেন ওই পেশার নারীদের বিয়ে করা। সা'দী বুঝেছেন যিনায় লেগে থাকা পুরুষ বা নারীকে বিয়ে করা। মাআরিফুল কুরআনের মতে প্রথম অর্থে কোনো জটিলতা নেই, তবে এ প্রসঙ্গে তা দূরের। শব্দটিকে সে ফেরায় একটু আগে বলা বিয়েগুলোর দিকে।"
+          },
+          {
+            "en": "Ibn Kathir sets two other verses beside this one. In 4:25 the words are about women, chaste, not given to zina and not taking secret companions; in 5:5 nearly the same words are about men. What is asked of one is asked of the other. On this much the readings do not pull apart: zina is forbidden to the believers. The difference lies in what this one sentence rules about a contract, not in whether chastity matters.",
+            "bn": "ইবন কাসীর এর পাশে আরও দুটি আয়াত রাখেন। ৪:২৫ আয়াতে কথাটা নারীদের নিয়ে: তারা হবে পবিত্র, যিনায় জড়াবে না, গোপন সঙ্গীও রাখবে না। ৫:৫ আয়াতে প্রায় একই কথা পুরুষদের নিয়ে। একজনের কাছে যা চাওয়া হয়েছে, অন্যজনের কাছেও তা-ই। এটুকুতে মতগুলোর মধ্যে টানাটানি নেই: যিনা মুমিনের জন্য হারাম। মতভেদ হলো এই একটি বাক্য বিয়ের চুক্তি নিয়ে কী হুকুম দেয়, তা নিয়ে। পবিত্রতার দাম আছে কি না, তা নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Had Already Turned Back",
+          "bn": "সে তো ফিরেই এসেছিল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings a scene from Ibn Abi Hatim. A man told Ibn 'Abbas (RA) that he used to go to a woman for what Allah had forbidden him, that Allah then granted him repentance, and that he now wished to marry her. People had told him that such a man marries only a woman like that. Ibn 'Abbas answered: \"This is not about that. Marry her, and whatever sin there is in it is on me.\" (our translation) It is a Companion's answer to one man, and Ibn Kathir gives it no grading.",
+            "bn": "ইবন আবি হাতিমের সূত্রে ইবন কাসীর একটি ঘটনা আনেন। এক লোক ইবন আব্বাস (রাঃ)-কে বলল, আল্লাহ যা হারাম করেছেন সে কাজে সে এক নারীর কাছে যেত। তারপর আল্লাহ তাকে তওবার তাওফীক দিয়েছেন, এখন সে তাকে বিয়ে করতে চায়। লোকে তাকে বলেছে, এমন পুরুষ তো কেবল তেমন নারীকেই বিয়ে করে। ইবন আব্বাস বললেন: \"এ আয়াত ওই বিষয়ে নয়। তুমি তাকে বিয়ে করো, এতে কোনো গুনাহ থাকলে তা আমার উপর।\" (আমাদের অনুবাদ) এটি একজন মানুষকে দেওয়া একজন সাহাবীর জবাব। ইবন কাসীর এর মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "See what the people around him had done. They took this verse and held it over a man who had already turned back. Ma'arif al-Qur'an says the word in this verse is used for men and women who do not repent and who stick to the habit. The surah itself opens the way back two verses later, in 24:5, for those who wronged others with their tongues, and 25:70 opens it after zina by name. A past that someone has left with Allah is not ours to keep alive.",
+            "bn": "আশপাশের লোকেরা কী করেছিল, খেয়াল করুন। যে মানুষ আগেই ফিরে এসেছে, এ আয়াত তুলে তারা তাকেই আটকাচ্ছিল। মাআরিফুল কুরআন বলে, আয়াতের শব্দটি সেই নারী-পুরুষের জন্য, যারা তওবা করে না, অভ্যাসটা আঁকড়ে থাকে। জিহ্বা দিয়ে যারা অন্যের ক্ষতি করেছে, দুই আয়াত পরেই ২৪:৫ তাদের ফেরার পথ খুলে দেয়। আর ২৫:৭০ যিনার নাম নিয়েই তার পরের পথ খুলে দেয়। যে অতীত কেউ আল্লাহর কাছে ছেড়ে এসেছে, তা জিইয়ে রাখার অধিকার আমাদের নেই।"
+          },
+          {
+            "en": "As-Sa'di brings under this verse the opening of a hadith that Muslim records in several narrations. One of them, from Abu Hurayra (RA), reads: \"A fornicator who fornicates is not a believer as long as he commits fornication, and no one who steals is a believer as long as he commits theft, and no one who drinks wine is a believer as long as he drinks it, and repentance may be accepted after that.\" (Sahih Muslim 57) As-Sa'di explains that such a person is not thereby an idolater; what is withheld is the praise of full faith. This narration ends on repentance.",
+            "bn": "এ আয়াতের আলোচনায় সা'দী একটি হাদীসের শুরুর অংশ আনেন। মুসলিম হাদীসটি কয়েকভাবে বর্ণনা করেছেন। আবু হুরায়রা (রাঃ) থেকে তার একটি: \"যিনাকারী যখন যিনা করে তখন সে মুমিন থাকে না, চোর যখন চুরি করে তখন সে মুমিন থাকে না, মদ্যপায়ী যখন মদ পান করে তখন সে মুমিন থাকে না, আর এরপরও তওবার সুযোগ সামনে থাকে।\" (সহীহ মুসলিম ৫৭; আমাদের অনুবাদ) সা'দী বুঝিয়ে দেন, এতে মানুষটি মুশরিক হয়ে যায় না। পূর্ণ ঈমানের যে প্রশংসা, সেটুকু তার জন্য বলা হয় না। এ বর্ণনার শেষ কথা তওবা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Is Named Here",
+          "bn": "এ আয়াত কারও পরিচয় নয়"
+        },
+        "p": [
+          {
+            "en": "Some things need saying plainly. The verse describes a conduct that is chosen and kept to. It does not speak of people who were assaulted or forced; 24:33 answers compulsion with Allah's forgiveness and mercy for them. It does not invite guesses about a neighbour, a divorced woman, a convert or a suitor, for the very next verse, 24:4, punishes whoever accuses a chaste person without four witnesses. It licenses nothing against any living person or community: no insult, no exposure, no harm in the name of honour.",
+            "bn": "কিছু কথা সোজাসুজি বলা দরকার। আয়াতটি এমন আচরণের বর্ণনা, যা মানুষ নিজে বেছে নেয় আর আঁকড়ে থাকে। যে নির্যাতনের শিকার হয়েছে বা যার উপর জোর করা হয়েছে, এ কথা তাকে নিয়ে নয়। যাকে বাধ্য করা হয়েছে, ২৪:৩৩ তাকে শোনায় আল্লাহর ক্ষমা আর দয়ার কথা। প্রতিবেশী, তালাকপ্রাপ্ত নারী, নওমুসলিম বা বিয়ের পাত্র-পাত্রী নিয়ে আন্দাজ করার ডাকও এখানে নেই। ঠিক পরের আয়াত ২৪:৪ তাকেই শাস্তি দেয়, যে চারজন সাক্ষী ছাড়া পবিত্র কাউকে অপবাদ দেয়। জীবিত কোনো মানুষ বা সমাজের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না: অপমান নয়, গোপন কথা ফাঁস নয়, সম্মানের নামে ক্ষতিও নয়।"
+          },
+          {
+            "en": "What remains is for the reader alone. If I am looking for a spouse, I can ask about character as seriously as I ask about income, and offer the same chastity I hope to find. If I have fallen and come back, this verse is not my name, and I need not let anyone make it so. And if I know of someone's fall, the best I can do with that knowledge is to cover it and to pray for them.",
+            "bn": "বাকিটুকু শুধু পাঠকের নিজের জন্য। জীবনসঙ্গী খুঁজতে গেলে আয়-রোজগারের মতোই গুরুত্ব দিয়ে চরিত্রের খোঁজ নিতে পারি, আর যে পবিত্রতা আশা করি তা নিজেও দিতে পারি। পড়ে গিয়ে যদি ফিরে এসে থাকি, এ আয়াত আমার পরিচয় নয়, কাউকে তা বানাতেও দেব না। আর কারও পড়ে যাওয়ার কথা যদি জানি, সে জানা নিয়ে সবচেয়ে ভালো কাজ হলো তা ঢেকে রাখা, আর তার জন্য দোয়া করা।"
+          }
+        ]
+      }
+    ]
+  },
   "24:4": {
     "sections": [
       {

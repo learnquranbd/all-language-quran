@@ -73623,6 +73623,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not feed on what is not yours or on what is not true; and when people bring you their dispute, step back honestly or be fair to everyone in it.",
     "lessonBn": "যা আপনার নয় তা খাবেন না, যা সত্য নয় তাতে কান দেবেন না। আর মানুষ বিবাদ নিয়ে এলে হয় সৎভাবে সরে দাঁড়ান, নয়তো সবার সঙ্গেই ইনসাফ করুন।"
+  },
+  "24:3": {
+    "reflectionEn": "A hard sentence, and an easy one to misuse. It speaks of zina as something two people share, and it says plainly that this is not for the believers. Scholars have read its details in more than one way. What I can carry from it is nearer home: what I keep doing slowly teaches me what to like, and whom to feel at ease with. A wrong repeated stops feeling wrong, and a clean life begins to look heavy. But the surah leaves the way back open, and someone who has turned back is not their old deed. Someone who was forced did no wrong at all. So I do not hold this verse up against anyone. I ask where my own habits are leading me.",
+    "reflectionBn": "কঠিন এক বাক্য, আর ভুলভাবে ব্যবহার করাও সহজ। যিনার কথা এখানে এসেছে দুজনের ভাগ করা কাজ হিসেবে, আর সোজা বলে দেওয়া হয়েছে, মুমিনের জন্য এ পথ নয়। এর খুঁটিনাটি আলেমরা একাধিকভাবে বুঝেছেন। আমি যা সঙ্গে নিতে পারি তা আরও কাছের। যে কাজ বারবার করি, তা-ই ধীরে ধীরে শেখায় আমার কী ভালো লাগবে, কার পাশে স্বস্তি পাব। অন্যায় বারবার করলে আর অন্যায় মনে হয় না, পরিচ্ছন্ন জীবনটাই তখন ভারী লাগে। তবে এ সূরা ফেরার পথ খোলা রেখেছে। যে ফিরে এসেছে, পুরোনো কাজ তার পরিচয় নয়। আর যার উপর জোর করা হয়েছে, তার কোনো দোষই নেই। তাই আয়াতটি আমি কারও দিকে তাক করি না। নিজেকে জিজ্ঞেস করি, আমার অভ্যাস আমাকে কোথায় নিয়ে যাচ্ছে।",
+    "pointsEn": [
+      "Which habit of mine has begun to change what I enjoy, and not only what I do?",
+      "Whose company makes it easier for me to stay clean, and whose makes wrong feel ordinary?",
+      "Is there someone I still think of by an old fault, though they may have turned back long ago?",
+      "When I look for a spouse, or help someone else look, do I ask about character as carefully as I ask about income?",
+      "What is one door I could close this week, before it becomes a habit?"
+    ],
+    "pointsBn": [
+      "আমার কোন অভ্যাস শুধু কাজ নয়, আমার ভালো লাগাটাকেও বদলে দিতে শুরু করেছে?",
+      "কার সঙ্গে থাকলে পরিচ্ছন্ন থাকা সহজ হয়, আর কার সঙ্গে থাকলে অন্যায়ও স্বাভাবিক লাগে?",
+      "এমন কেউ কি আছে, যাকে আমি এখনো পুরোনো দোষ দিয়েই চিনি, অথচ সে হয়তো কবেই ফিরে এসেছে?",
+      "নিজের বা অন্য কারও জন্য পাত্র-পাত্রী খোঁজার সময় আয়-রোজগারের মতো যত্ন করে কি চরিত্রের খোঁজও নিই?",
+      "এ সপ্তাহে কোন দরজাটা বন্ধ করতে পারি, অভ্যাসে দাঁড়িয়ে যাওয়ার আগেই?"
+    ],
+    "lessonEn": "Guard your chastity and choose company that helps you keep it; if you have slipped, turn back to Allah, and never use this verse to name or shame anyone else.",
+    "lessonBn": "নিজের পবিত্রতা আগলে রাখুন, এমন সঙ্গ বেছে নিন যা তাতে সাহায্য করে। পা পিছলে গেলে আল্লাহর দিকে ফিরে আসুন, আর এ আয়াত দিয়ে কখনো কাউকে দাগাবেন না, লজ্জাও দেবেন না।"
   }
 };
 
