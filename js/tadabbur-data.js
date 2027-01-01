@@ -76641,6 +76641,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live so that your hidden hours and your open hours can stand side by side, and take comfort that your quietest word reaches Allah as fully as your loudest.",
     "lessonBn": "এমনভাবে চলুন, যাতে আপনার আড়ালের সময় আর প্রকাশ্য সময় পাশাপাশি রাখা যায়। আর ভরসা রাখুন, আপনার সবচেয়ে আস্তে বলা কথাও আল্লাহ জোরে বলা কথার মতোই পুরোপুরি শোনেন।"
+  },
+  "7:78": {
+    "reflectionEn": "They had asked for it out loud. Bring us what you promise, they told their prophet, if you are truly sent. Then comes this verse, and nobody in it speaks. A shaking seized them, and they were left in their own home, down and motionless, in the place where they had felt safest. They had been warned, and they had been given time. I cannot read this as news about other people. When the earth shakes somewhere today, I have no right to call it a sentence on those who suffer; I owe them help and prayer. I can only read it about myself. Which warning am I answering with noise? And what do I imagine my own walls can keep out?",
+    "reflectionBn": "মুখ ফুটেই তারা চেয়েছিল। নবীকে বলেছিল, সত্যিই যদি তুমি প্রেরিত হও, তবে যার ভয় দেখাচ্ছ তা নিয়ে এসো। তারপর এই আয়াত, আর এখানে কারও মুখে কোনো কথা নেই। এক কম্পন তাদের পাকড়াও করল। নিজেদের ঘরেই তারা পড়ে রইল নিথর হয়ে, যেখানে নিজেদের সবচেয়ে নিরাপদ ভাবত। সাবধান তাদের করা হয়েছিল, সময়ও দেওয়া হয়েছিল। একে অন্য মানুষের খবর হিসেবে পড়ার উপায় আমার নেই। আজ কোথাও মাটি কেঁপে উঠলে সেখানকার বিপন্ন মানুষের উপর একে শাস্তির রায় বলার কোনো অধিকার আমার নেই। তাদের প্রতি আমার দায়িত্ব সাহায্য আর দোয়া। এ আয়াত আমি পড়তে পারি কেবল নিজেকে নিয়ে। কোন সতর্কবাণীর জবাব আমি হইচই করে দিচ্ছি? আর আমার চার দেয়াল কী ঠেকাতে পারবে বলে ভেবে বসে আছি?",
+    "pointsEn": [
+      "Which warning have I lately answered with a joke or a dare, when it deserved a quiet hour of thought?",
+      "Where do I feel safest, and have I ever thanked Allah for that safety instead of crediting the walls?",
+      "When I hear of a disaster, is my first move to explain why it struck those people, or to ask what they need?",
+      "What have I already half finished that I know I should put down, and what makes me say it is too late to stop?",
+      "If today turned out to be part of the time I was given to change, what would I do before evening?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কোন সতর্কবাণী আমি ঠাট্টা বা চ্যালেঞ্জ ছুঁড়ে উড়িয়ে দিয়েছি, অথচ তা নিয়ে একটু নিরিবিলিতে ভাবা দরকার ছিল?",
+      "কোথায় আমি নিজেকে সবচেয়ে নিরাপদ মনে করি? সেই নিরাপত্তার জন্য কি কখনো আল্লাহর শোকর করেছি, নাকি কৃতিত্ব দিয়েছি দেয়ালকে?",
+      "কোনো দুর্যোগের খবর শুনলে আমি কি আগে ব্যাখ্যা করতে বসি কেন তাদের উপর এল, নাকি জানতে চাই তাদের কী দরকার?",
+      "কোন কাজ অর্ধেক করে ফেলেছি, অথচ জানি তা ছেড়ে দেওয়া উচিত? কেন ভাবছি যে এখন আর থামার সময় নেই?",
+      "আজকের দিনটা যদি আমার শোধরানোর জন্য দেওয়া সময়েরই অংশ হয়, তবে সন্ধ্যার আগে আমি কী করব?"
+    ],
+    "lessonEn": "Answer a warning while there is still time to answer it, and when disaster strikes others, bring help and prayer, never a verdict.",
+    "lessonBn": "সময় থাকতেই সতর্কবাণীতে সাড়া দিন। আর অন্যের উপর দুর্যোগ এলে সাহায্য ও দোয়া নিয়ে এগিয়ে যান, রায় নিয়ে নয়।"
   }
 };
 

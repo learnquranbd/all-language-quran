@@ -8115,6 +8115,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:78": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Words, and Nobody Speaks",
+          "bn": "ছয়টি শব্দ, কারও মুখে কথা নেই"
+        },
+        "p": [
+          {
+            "en": "Fa-akhadhat-humu ar-rajfatu fa-asbahu fi darihim jathimin: so the quake seized them, and they became, in their home, fallen and still. In Arabic the verse is six words. The one before it, 7:77, has fifteen and is full of noise: a she-camel is hamstrung, a command is defied, a prophet is dared to bring what he promised. Here nobody speaks. The dare gets no argument in reply, only an event and its result, each introduced by fa, 'so'. The three days that stood between the two verses are told in 11:65.",
+            "bn": "ফাআখাযাতহুমুর রাজফাতু ফাআসবাহূ ফী দারিহিম জাসিমীন: অতঃপর কম্পন তাদের পাকড়াও করল, আর তারা নিজেদের ঘরে নিথর হয়ে পড়ে রইল। আরবিতে আয়াতটি মাত্র ছয়টি শব্দের। আগের আয়াত ৭:৭৭ পনেরো শব্দের, আর তা কোলাহলে ভরা: উটনীর পায়ের রগ কাটা হচ্ছে, হুকুম অমান্য হচ্ছে, নবীকে বলা হচ্ছে ওয়াদার আযাব নিয়ে আসতে। এখানে কেউ কথা বলে না। চ্যালেঞ্জের জবাবে কোনো তর্ক নেই। আছে একটি ঘটনা আর তার ফল, দুটিরই শুরুতে 'ফা', মানে 'অতঃপর'। দুই আয়াতের মাঝখানে যে তিনটি দিন ছিল, তার কথা আছে ১১:৬৫ আয়াতে।"
+          },
+          {
+            "en": "Whom did it seize? At-Tabari takes the answer from the verse before: those of Thamud who had hamstrung the she-camel. The Muyassar says, those who disbelieved. The two can be read together, since 7:77 already gives the hamstringing a plural verb, and the article there explains how one man's blow came to be laid on all who agreed to it. Salih (AS) and the believers with him are not part of this 'them'; 11:66 says they were saved by mercy. His words to the town belong to 7:79.",
+            "bn": "কাদের পাকড়াও করল? তাবারী জবাব নেন আগের আয়াত থেকে: সামূদের যারা উটনীর পায়ের রগ কেটেছিল তাদের। মুয়াসসার বলে, যারা কুফরি করেছিল তাদের। দুটি কথা একসঙ্গেই পড়া যায়, কারণ ৭:৭৭ আয়াতে রগ কাটার ক্রিয়াটিই বহুবচন। একজনের আঘাত কীভাবে সায় দেওয়া সবার নামে লেখা হলো, সেখানকার আলোচনায় তা আছে। সালিহ (আঃ) ও তাঁর সঙ্গের মুমিনরা এই 'তাদের' মধ্যে নেই। ১১:৬৬ আয়াত জানায়, রহমতে তাঁরা রক্ষা পেয়েছিলেন। জনপদটির উদ্দেশে তাঁর কথাগুলো ৭:৭৯ আয়াতের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Movement With Sound Inside It",
+          "bn": "যে নড়ায় শব্দও মেশানো"
+        },
+        "p": [
+          {
+            "en": "Rajfa, at-Tabari explains, is built on the pattern fa'la, from the saying rajafa bi-fulan: something moved a person and shook him hard. He supports it with a line of the poet al-Akhtal, who pictures himself bent by grey old age and trembling like an eagle. So the word does not begin with the ground. It begins with anything that is made to shake, an old man's body included. What the verse adds is the verb in front of it, akhadhat, it took hold of them, as a hand takes hold.",
+            "bn": "তাবারী বুঝিয়ে দেন, রাজফা শব্দটি ফা'লা ছাঁচে গড়া। এর মূলে আছে আরবদের কথা 'রাজাফা বিফুলান': কিছু একটা অমুককে নাড়িয়ে দিল, জোরে ঝাঁকিয়ে দিল। প্রমাণ হিসেবে তিনি কবি আখতালের একটি পঙ্‌ক্তি আনেন। কবি সেখানে বার্ধক্যে নুয়ে পড়া নিজের ছবি আঁকেন, ঈগলের মতো কাঁপছেন। শব্দটির শুরু তাই মাটি দিয়ে নয়। যা কিছুকে কাঁপানো হয় তার সবই এর ভেতরে পড়ে, এক বৃদ্ধের শরীরও। আয়াত এর আগে বসিয়েছে 'আখাযাত' ক্রিয়াটি: তাদের ধরে ফেলল, হাত যেমন করে ধরে।"
+          },
+          {
+            "en": "Al-Qurtubi gives the verb its nouns, rajf and rajafan, and says of the wind that it arjafat the trees, set them moving. Its origin, he adds, is movement together with sound, and he cites 79:6, the day the quaking one quakes. That short remark is worth carrying forward. If the word already holds a sound inside its shaking, then the verse in Hud that names a cry and the verse here that names a quake stand closer than they look in translation. That last step is a reader's inference, not al-Qurtubi's own statement.",
+            "bn": "কুরতুবী ক্রিয়াটির দুটি বিশেষ্য দেন, রাজফ আর রাজাফান। বাতাস গাছপালা নাড়িয়ে দিলেও আরবরা এই ধাতুর ক্রিয়াই ব্যবহার করে, বলে আরজাফাত। তাঁর মতে শব্দটির আসল অর্থ আওয়াজসহ নড়াচড়া, আর সেখানে তিনি আনেন ৭৯:৬ আয়াত, যেদিন কাঁপার জিনিস কেঁপে উঠবে। ছোট এই মন্তব্য মনে রাখার মতো। কাঁপুনির ভেতরেই যদি আওয়াজ থাকে, তবে সূরা হূদের যে আয়াতে গর্জনের কথা আর এখানে যে কম্পনের কথা, দুটি অনুবাদে যত দূরের মনে হয় আসলে তত দূরের নয়। শেষ কথাটি একজন পাঠকের অনুমান, কুরতুবীর নিজের বক্তব্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quake, Cry, or Both Together",
+          "bn": "কম্পন, গর্জন, নাকি দুটোই"
+        },
+        "p": [
+          {
+            "en": "The Qur'an names Thamud's end with more than one word: the cry in 11:67 and 15:83, the sa'iqa, the blast, in 41:17, the quake here. At-Tabari joins the first and the last by making them one. The rajfa here is the cry, he says, the cry that shook them and moved them to their destruction, because Thamud perished by the cry, as the people of knowledge have mentioned. He brings the same gloss from Mujahid and as-Suddi. Yet on 7:91, where the same sentence is said of Madyan, he describes the rajfa as the quake that stirs for Allah's punishment.",
+            "bn": "সামূদের পরিণতিকে কুরআন একাধিক নামে ডাকে: ১১:৬৭ ও ১৫:৮৩ আয়াতে গর্জন, ৪১:১৭ আয়াতে সা'ইকা বা বজ্রাঘাত, আর এখানে কম্পন। প্রথম আর শেষটিকে তাবারী একই জিনিস ধরে মিলিয়ে দেন। তিনি বলেন, এখানকার রাজফা সেই গর্জনই, যা তাদের কাঁপিয়ে নাড়িয়ে ধ্বংসের দিকে নিয়ে গেছে। কারণ আলিমরা উল্লেখ করেছেন, সামূদ ধ্বংস হয়েছে গর্জনে। মুজাহিদ ও সুদ্দী থেকেও তিনি একই ব্যাখ্যা আনেন। অথচ ৭:৯১ আয়াতে, যেখানে একই বাক্য মাদইয়ান সম্পর্কে বলা, তিনি রাজফাকে বলেন সেই ভূকম্পন যা আল্লাহর আযাব নিয়ে নাড়া দেয়।"
+          },
+          {
+            "en": "Others keep two events. Al-Baghawi calls the rajfa the quaking and movement of the earth, and says they were destroyed by the cry and the quake. Ma'arif al-Qur'an reads this verse beside 15:83 and concludes that two punishments met upon them at once, the earthquake from below and the cry from above; Ibn Kathir's abridged English has the same pair, a cry from the sky and a severe tremor from below. Al-Qurtubi's own gloss is the severe quake. He then reports two sayings without naming who held them: that it was a severe cry which tore out their hearts, and that they were burned by the thunderbolt.",
+            "bn": "অন্যরা দুটিকে আলাদা রাখেন। বাগাভীর কাছে রাজফা হলো মাটির কেঁপে ওঠা ও নড়াচড়া, আর তিনি বলেন, তারা ধ্বংস হয়েছে গর্জন আর কম্পন দুইয়েই। মাআরিফুল কুরআন এ আয়াতকে ১৫:৮৩ আয়াতের পাশে রেখে সিদ্ধান্ত টানে, দুই আযাব একসঙ্গে নেমেছিল: নিচ থেকে ভূমিকম্প, উপর থেকে গর্জন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও আছে এই জোড়া: আকাশ থেকে গর্জন, নিচ থেকে প্রবল কাঁপুনি। কুরতুবীর নিজের ব্যাখ্যা প্রচণ্ড ভূকম্পন। এরপর তিনি কারও নাম না নিয়ে দুটি মত জানান: তা ছিল এক প্রচণ্ড গর্জন, যা তাদের হৃদয় উপড়ে ফেলেছিল; আর, তারা বজ্রে পুড়ে গিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word Chosen Men Met Too",
+          "bn": "সত্তরজনের বেলায়ও একই শব্দ"
+        },
+        "p": [
+          {
+            "en": "Ar-rajfa comes four times in the Qur'an. Two of the other three, 7:91 and 29:37, end the story of Madyan in the same words as ours, and the article on 7:91 sets them side by side. The fourth is unlike the rest. In 7:155 the rajfa seizes the seventy men whom Musa (AS) had chosen for the appointment with his Lord, and a prophet answers it with a prayer: You are our protector, so forgive us and have mercy on us, and You are the best of those who forgive.",
+            "bn": "আর-রাজফা শব্দটি কুরআনে এসেছে চারটি জায়গায়। বাকি তিনটির মধ্যে দুটি, ৭:৯১ ও ২৯:৩৭, হুবহু এই কথাতেই মাদইয়ানের কাহিনি শেষ করে, আর ৭:৯১ আয়াতের আলোচনায় সেগুলো পাশাপাশি রাখা আছে। চতুর্থটি আলাদা। ৭:১৫৫ আয়াতে রাজফা পাকড়াও করে সেই সত্তরজনকে, যাঁদের মূসা (আঃ) তাঁর রবের সঙ্গে নির্ধারিত সাক্ষাতের জন্য বেছে নিয়েছিলেন। সেখানে একজন নবী এর জবাব দেন দোয়ায়: আপনিই আমাদের অভিভাবক, তাই আমাদের ক্ষমা করুন, আমাদের উপর রহম করুন, আর ক্ষমাশীলদের মধ্যে আপনিই শ্রেষ্ঠ।"
+          },
+          {
+            "en": "So the word names a shaking. By itself it does not say who is being shaken, or how they stand with Allah. For Thamud, the verses around it say that. For the seventy, the commentators differ over the reason, and even over whether they died, as the article on 7:155 sets out. This comparison is a reader's, and none of the commentaries read here on 7:78 makes it. It does teach some caution. What made Thamud's quake a punishment was that Allah said so, and not the trembling of the ground.",
+            "bn": "শব্দটি তাহলে একটি কাঁপুনির নাম। কে কাঁপছে, আল্লাহর কাছে তার অবস্থান কী, শব্দটি একা তা বলে না। সামূদের বেলায় তা বলে দেয় আশপাশের আয়াত। সত্তরজনের বেলায় কারণ নিয়েই মুফাসসিরদের মতভেদ আছে, এমনকি তাঁরা মারা গিয়েছিলেন কি না তা নিয়েও। ৭:১৫৫ আয়াতের আলোচনায় সেসব মত আছে। তুলনাটি একজন পাঠকের; ৭:৭৮ নিয়ে এখানে পড়া কোনো তাফসীর তা করেনি। তবে এতে সাবধান হওয়ার শিক্ষা আছে। সামূদের কম্পন যে শাস্তি ছিল, তা জানা গেছে আল্লাহ বলেছেন বলে, মাটি কেঁপেছে বলে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Home for the Whole Town",
+          "bn": "গোটা জনপদ, একটিই ঘর"
+        },
+        "p": [
+          {
+            "en": "Fi darihim: in their home, a singular word for a whole people. At-Tabari explains it as the land in which they perished, and their town, and says this is why the word is single and not 'in their homes'. Then he allows the other possibility, that homes are meant and one word has been turned towards many, as 103:2 speaks of 'the human being' in loss. Al-Qurtubi gives the same two, their town first and then the singular as a name for the kind. Al-Baghawi lists both as things that were said, and chooses neither.",
+            "bn": "ফী দারিহিম: তাদের ঘরে। গোটা একটি জাতির জন্য শব্দটি একবচন। তাবারীর ব্যাখ্যায় এর মানে যে ভূমিতে তারা ধ্বংস হয়েছে সেই ভূমি, তাদের জনপদ; এজন্যই শব্দটি একবচন, 'তাদের ঘরগুলোতে' বলা হয়নি। এরপর তিনি অন্য সম্ভাবনাও খোলা রাখেন: ঘরগুলোই বোঝানো হয়েছে, তবে এক শব্দে অনেককে ধরা হয়েছে, যেমন ১০৩:২ আয়াতে 'মানুষ' ক্ষতির মধ্যে আছে। কুরতুবীও এ দুটিই দেন, আগে জনপদ, তারপর জাতিবাচক একবচন। বাগাভী দুটিকেই 'বলা হয়েছে' বলে তুলে ধরেন, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "Al-Qurtubi adds that in another place the Qur'an says fi diyarihim, in their dwellings; that is the wording of 11:67. The singular has an echo of its own. In 11:65 Salih (AS) tells them to enjoy themselves fi darikum, in your home, for three days, and the same singular word is where this verse finds them when the days have run out. These were people who took palaces from the plains and carved houses out of the mountains (7:74), and felt secure in them (15:82). The commentaries read here do not draw that line; it appears when the verses are laid together.",
+            "bn": "কুরতুবী যোগ করেন, অন্য জায়গায় কুরআন বলেছে ফী দিয়ারিহিম, তাদের ঘরগুলোতে; ১১:৬৭ আয়াতের শব্দ সেটিই। একবচনটির নিজেরও এক প্রতিধ্বনি আছে। ১১:৬৫ আয়াতে সালিহ (আঃ) তাদের বলেন, ফী দারিকুম, নিজেদের ঘরে তিনটি দিন ভোগ করে নাও। দিনগুলো ফুরোলে এ আয়াত তাদের খুঁজে পায় ঠিক সেই একবচন শব্দটির ভেতরেই। এরাই সমতলে প্রাসাদ গড়ত, পাহাড় কেটে ঘর বানাত (৭:৭৪), আর সেখানে নিজেদের নিরাপদ ভাবত (১৫:৮২)। এখানে পড়া তাফসীরগুলো এই যোগসূত্র টানেনি, আয়াতগুলো পাশাপাশি রাখলে তা চোখে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Down, as a Bird Settles",
+          "bn": "পাখি যেভাবে মাটিতে বসে"
+        },
+        "p": [
+          {
+            "en": "Jathimin comes from juthum, and the commentators explain it from the animal world. Al-Qurtubi: clinging to the ground on their knees and faces, the way a bird settles itself down. The word belongs at its root, he says, to the hare and creatures like it, and it has its own noun for the spot where they crouch. At-Tabari says the Arabs call one who is down on the knees jathim, and quotes a line of Jarir about crouching kites. Ma'arif al-Qur'an, from the dictionary al-Qamus, gives being senseless and motionless at one spot, or remaining seated.",
+            "bn": "জাসিমীন এসেছে জুসূম থেকে, আর মুফাসসিরগণ শব্দটি বোঝান পশুপাখির জগৎ থেকে। কুরতুবী বলেন: হাঁটু আর মুখ মাটিতে লাগিয়ে পড়ে থাকা, পাখি যেভাবে মাটিতে বসে। তাঁর মতে মূলে শব্দটি খরগোশ আর তার মতো প্রাণীর জন্য, আর যেখানে তারা গুটিয়ে বসে সে জায়গারও আলাদা নাম আছে। তাবারী বলেন, যে হাঁটু গেড়ে পড়ে আছে আরবরা তাকে জাসিম বলে; তিনি জারীরের একটি পঙ্‌ক্তি আনেন, যাতে গুটিয়ে বসা চিলের কথা আছে। মাআরিফুল কুরআন আল-কামূস অভিধান থেকে অর্থ দেয়: এক জায়গায় অচেতন ও নিশ্চল হয়ে পড়া, কিংবা বসেই থাকা।"
+          },
+          {
+            "en": "On the posture the voices vary. As-Sa'di has them on their knees, the Muyassar on knees and faces. Al-Baghawi says still and dead, and reports a saying that they fell on their faces. Ibn Zayd, in at-Tabari, needs one word: dead. Al-Qurtubi also quotes Zuhayr, in whose poem the gazelles' young rise up from every place where they had crouched. Set that beside the verse and the difference is plain, though the comparison is ours and not his: in the poem crouching is a rest before rising, and here no one rises. More on the word is under 11:67.",
+            "bn": "ভঙ্গি নিয়ে কথাগুলো এক নয়। সা'দী বলেন, তারা ছিল হাঁটুর উপর; মুয়াসসার বলে, হাঁটু আর মুখের উপর। বাগাভী বলেন নিস্তব্ধ ও মৃত, আর একটি মত জানান যে তারা মুখ থুবড়ে পড়েছিল। তাবারীতে ইবন যায়দের এক শব্দই যথেষ্ট: মৃত। কুরতুবী কবি যুহাইরের পঙ্‌ক্তিও আনেন, যেখানে হরিণের ছানারা গুটিয়ে বসার প্রতিটি জায়গা থেকে উঠে দাঁড়ায়। আয়াতের পাশে রাখলে তফাতটা স্পষ্ট, যদিও তুলনাটি আমাদের, তাঁর নয়: কবিতায় গুটিয়ে বসা মানে ওঠার আগে একটু জিরোনো, আর এখানে কেউ ওঠে না। শব্দটি নিয়ে আরও আলোচনা আছে ১১:৬৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "None Escaped, and the Tales Around",
+          "bn": "কেউ বাঁচেনি, আর চারপাশের গল্প"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir writes that not one of them escaped, small or great, male or female. The Muyassar says the same, al-Baghawi has to the last of them, and as-Sa'di says that Allah wiped them out and cut off their last remnant. Ibn Kathir adds, from the scholars of tafsir, that of Thamud's offspring none was left but Salih (AS) and those who followed him. How one blow can fall on a whole town while every person is still judged by his own deeds is a fair question, and the narration al-Bukhari records about it is given under 7:91.",
+            "bn": "ইবন কাসীর লেখেন, তাদের একজনও রেহাই পায়নি, ছোট বা বড়, পুরুষ বা নারী। মুয়াসসারও তা-ই বলে। বাগাভীর কথায় শেষজন পর্যন্ত। সা'দী বলেন, আল্লাহ তাদের নিশ্চিহ্ন করেছেন, তাদের শেষ চিহ্নটুকুও কেটে দিয়েছেন। তাফসীরের আলিমদের বরাতে ইবন কাসীর যোগ করেন, সামূদের বংশধরদের মধ্যে সালিহ (আঃ) ও তাঁর অনুসারীরা ছাড়া কেউ বাকি থাকেনি। এক আঘাত গোটা জনপদের উপর পড়ে, অথচ প্রত্যেকের বিচার হয় নিজের আমলে, এ কীভাবে হয়? প্রশ্নটি ন্যায্য। এ বিষয়ে বুখারীর বর্ণনাটি আছে ৭:৯১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Stories have gathered around that plain line. Al-Qurtubi reports, as something said, that one man was spared while he stayed in the Sanctuary and was struck when he left it. Ibn Kathir and Ma'arif al-Qur'an call him Abu Righal, and Abu Dawud records a narration about his grave (3088), with no grading in the text read here; it is mentioned and nothing is built on it. Ma'arif al-Qur'an says of the details commentators took from Israelite reports that the proof of the event does not depend on them. The verse gives six words and stops.",
+            "bn": "সাদামাটা এই কথার চারপাশে নানা গল্প জমেছে। কুরতুবী 'বলা হয়েছে' বলে জানান, এক লোক হারামের ভেতরে থাকায় তখন বেঁচে যায়, সেখান থেকে বেরোতেই আঘাত তাকেও ধরে। ইবন কাসীর ও মাআরিফুল কুরআন তার নাম বলে আবু রিগাল। তার কবর নিয়ে আবু দাউদ একটি বর্ণনা এনেছেন (৩০৮৮), এখানে পড়া পাঠে তার কোনো মান উল্লেখ নেই। এখানে তা কেবল উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হয়নি। মুফাসসিরগণ ইসরাঈলি বর্ণনা থেকে যেসব খুঁটিনাটি নিয়েছেন, সে সম্পর্কে মাআরিফুল কুরআন বলে, ঘটনার প্রমাণ সেগুলোর উপর নির্ভর করে না। আয়াত ছয়টি শব্দ বলে থেমে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Dough They Had Already Kneaded",
+          "bn": "যে আটা মাখা হয়ে গিয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an recalls here that the Prophet ﷺ passed by al-Hijr on the Tabuk journey and forbade the use of its wells. Al-Bukhari records it from Ibn 'Umar (RA) (3378): \"When Allah's Messenger (ﷺ) landed at Al-Hijr during the Ghazwa of Tabuk, he ordered his companions not to drink water from its well or reserve water from it. They said, 'We have already kneaded the dough with its water and also filled our bags with its water.' On that, the Prophet (ﷺ) ordered them to throw away the dough and pour out the water.\"",
+            "bn": "মাআরিফুল কুরআন এখানে মনে করিয়ে দেয়, তাবুকের সফরে নবী ﷺ হিজরের পাশ দিয়ে যান আর সেখানকার কূপের পানি ব্যবহার করতে মানা করেন। ইবন উমর (রাঃ) থেকে বুখারী তা বর্ণনা করেছেন (৩৩৭৮): \"তাবুক যুদ্ধের সময় রাসূলুল্লাহ ﷺ যখন হিজরে নামলেন, তখন সঙ্গীদের হুকুম দিলেন, তারা যেন সেখানকার কূপ থেকে পান না করে, সেখান থেকে পানিও না তোলে। তাঁরা বললেন, 'আমরা তো এই পানি দিয়ে আটা মেখে ফেলেছি, পানিও তুলে নিয়েছি।' তখন তিনি হুকুম দিলেন, সেই আটা ফেলে দিতে আর সেই পানি ঢেলে ফেলতে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The narration is about the place, not about the wording of this verse. Its companion, in which the dough goes to the camels, is under 11:67 with the instruction to enter only weeping. What this one keeps is a small human detail: the work was already half done. The dough was mixed and the bags were full when the order came, and it came to people who could have said it was too late. They were told to let it go. Thamud too had been given an order about water, a day for the camel and a day for them (26:155), and that order they would not bear.",
+            "bn": "বর্ণনাটি জায়গাটি নিয়ে, এ আয়াতের শব্দ নিয়ে নয়। এর সঙ্গী বর্ণনায় আটা উটকে খাওয়াতে বলা হয়েছে। সেটি আছে ১১:৬৭ আয়াতের আলোচনায়, কাঁদতে কাঁদতে ছাড়া না ঢোকার নির্দেশের সঙ্গে। এই বর্ণনা ধরে রেখেছে ছোট এক মানবিক খুঁটিনাটি: কাজ তখন অর্ধেক হয়ে গেছে। আটা মাখা, মশক ভরা, এমন সময় হুকুম এল। তাঁরা বলতে পারতেন, এখন তো দেরি হয়ে গেছে। তাঁদের বলা হলো ছেড়ে দিতে। পানি নিয়ে সামূদও একটি হুকুম পেয়েছিল, একদিন উটনীর, একদিন তাদের (২৬:১৫৫)। সেই হুকুম তাদের সহ্য হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Verdict on Today's Rubble",
+          "bn": "আজকের ধ্বংসস্তূপের উপর রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one people of the past, after a sign, a warning and a stated delay, and it is Allah who tells us why they were seized. It licenses nothing against any living person or community. People who die in an earthquake today are not judged by this verse, and no one may say they were seized as Thamud were. A general hadith, not tied to this verse, points the other way: in al-Bukhari (2829) the Prophet ﷺ counts the one who dies under a fallen building among the martyrs. Its wording is in the reflection on 3:169.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি অতীতের একটি জাতির কথা বলে, যাদের কাছে আগে নিদর্শন এসেছিল, সতর্কবাণী এসেছিল, সময়ও বেঁধে দেওয়া হয়েছিল। কেন তাদের পাকড়াও করা হলো, তা জানিয়েছেন আল্লাহ নিজে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। আজ ভূমিকম্পে যাঁরা মারা যান, এ আয়াত তাঁদের বিচার করে না, আর তাঁরা সামূদের মতো পাকড়াও হয়েছেন, এমন কথা বলার অধিকার কারও নেই। একটি সাধারণ হাদীস, যা এ আয়াতের সঙ্গে যুক্ত নয়, উল্টো দিকটাই দেখায়: বুখারীতে (২৮২৯) নবী ﷺ ধসে পড়া ভবনের নিচে মারা যাওয়া মানুষকে শহীদদের মধ্যে গণ্য করেছেন। কথাগুলো আছে ৩:১৬৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What is owed to the people under the rubble is rescue, shelter and prayer. What the verse asks of its reader is closer to home. Thamud answered a warning with a dare, and the next thing this surah records of them is silence. Which warning have I been answering that way, with a joke, a dare, or a busy week? What have I half kneaded already that I know should be poured out? And which walls do I trust so much that I have stopped asking Allah to keep what is inside them? The time to answer is while the three days are still running.",
+            "bn": "ধ্বংসস্তূপের নিচের মানুষের হক হলো উদ্ধার, আশ্রয় আর দোয়া। আয়াতটি তার পাঠকের কাছে যা চায়, তা আরও কাছের জিনিস। সামূদ সতর্কবাণীর জবাব দিয়েছিল চ্যালেঞ্জ ছুঁড়ে, আর এর পরে এ সূরায় তাদের সম্পর্কে যা আছে তা কেবল নীরবতা। কোন সতর্কবাণীর জবাব আমিও সেভাবে দিচ্ছি, ঠাট্টায়, চ্যালেঞ্জে, কিংবা ব্যস্ততার অজুহাতে? কোন আটা অর্ধেক মেখে ফেলেছি, অথচ জানি তা ফেলে দেওয়া দরকার? কোন দেয়ালের উপর এত ভরসা যে তার ভেতরের মানুষগুলোর হেফাজত আল্লাহর কাছে চাইতেই ভুলে গেছি? জবাব দেওয়ার সময় তখনই, যখন সেই তিনটি দিনের গোনা এখনো চলছে।"
+          }
+        ]
+      }
+    ]
+  },
   "7:79": {
     "sections": [
       {
