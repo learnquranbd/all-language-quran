@@ -11899,6 +11899,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:102": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words After a Pardon",
+          "bn": "ক্ষমার পরেই নয়টি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Qad sa'alaha qawmun min qablikum thumma asbahu biha kafirin: a people before you asked for such things, then they came to disbelieve in them. The verse is nine Arabic words long and holds no command of its own. The command came in 5:101, which told the believers not to ask about things whose answers would distress them, and which said that Allah had pardoned it. Now comes a piece of history, told in a single line: some people asked, and this is where their asking ended.",
+            "bn": "কাদ সাআলাহা কাওমুম মিন কাবলিকুম সুম্মা আসবাহূ বিহা কাফিরীন: তোমাদের আগেও এক সম্প্রদায় এমন জিনিস চেয়েছিল, তারপর তারা তা অস্বীকার করে বসল। আরবীতে আয়াতটি মাত্র নয়টি শব্দের। এতে নিজস্ব কোনো আদেশ নেই। আদেশটা এসেছিল ৫:১০১ আয়াতে। সেখানে মুমিনদের বলা হয়েছে এমন বিষয়ে প্রশ্ন না করতে যার উত্তর কষ্ট দেবে, আর বলা হয়েছে আল্লাহ তা ক্ষমা করেছেন। এবার এক লাইনে আসছে ইতিহাসের একটা টুকরো: কিছু মানুষ চেয়েছিল, আর তাদের চাওয়া শেষ পর্যন্ত এখানে এসে ঠেকেছিল।"
+          },
+          {
+            "en": "At-Tabari hears a warning in that history. Allah cautions those who believe in His Prophet ﷺ, he writes, against walking the road of earlier communities that perished for denying Allah's signs when the signs had come at their own request. Al-Qurtubi also calls the verse a warning against what earlier nations fell into, and al-Muyassar closes by telling the believers to beware of being like them. What the believers themselves had asked, and when, is told in the article on 5:101. Here the subject is the people before them.",
+            "bn": "এই ইতিহাসের ভেতরে তাবারী শোনেন সতর্কবাণী। তিনি লেখেন, নবী ﷺ-এর উপর যারা ঈমান এনেছে, আল্লাহ তাদের সাবধান করছেন আগের সেই সব জাতির পথে হাঁটা থেকে, যারা নিজেরা নিদর্শন চেয়ে নিয়ে, তা আসার পর অস্বীকার করে ধ্বংস হয়েছিল। কুরতুবীও বলেন, আগের জাতিগুলো যাতে পড়েছিল, আয়াতটি তা থেকে সতর্ক করছে। মুয়াসসার কথা শেষ করে মুমিনদের এই বলে: তাদের মতো হওয়া থেকে সাবধান থেকো। মুমিনেরা নিজেরা কী জিজ্ঞেস করেছিলেন, কোন উপলক্ষে, তা আছে ৫:১০১ আয়াতের প্রবন্ধে। এখানে কথা হচ্ছে তাঁদের আগের মানুষদের নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which People Asked Before",
+          "bn": "আগে কারা চেয়েছিল"
+        },
+        "p": [
+          {
+            "en": "The verse says qawm, a people, and gives no name. The commentators fill the space with examples. At-Tabari, al-Qurtubi and al-Baghawi all begin with Thamud, the people of Salih (AS), who asked for the she-camel. In 26:154 they tell him to bring a sign if he is truthful; in 7:77 they hamstring the camel that came. At-Tabari sets the two moments side by side: they asked for the sign, and when the she-camel came to them as a sign, they hamstrung her. Her story is followed in the articles on 7:73 and 26:155.",
+            "bn": "আয়াতে শুধু আছে কাওম, এক সম্প্রদায়। কোনো নাম নেই। তাফসীরকারেরা সেই ফাঁকা জায়গায় উদাহরণ বসান। তাবারী, কুরতুবী ও বাগাভী তিনজনই শুরু করেন সামূদকে দিয়ে। এরা সালিহ (আঃ)-এর সম্প্রদায়, যারা উটনী চেয়েছিল। ২৬:১৫৪ আয়াতে তারা তাঁকে বলে, সত্যবাদী হলে একটা নিদর্শন আনো। আর ৭:৭৭ আয়াতে তারা সেই উটনীরই পায়ের রগ কেটে দেয়। তাবারী দুটি মুহূর্তকে পাশাপাশি রাখেন: তারা নিদর্শন চাইল, আর উটনী যখন নিদর্শন হয়ে এল, তখন তার রগ কেটে দিল। উটনীর কাহিনি আছে ৭:৭৩ ও ২৬:১৫৫ আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "The second example, in the same commentaries, is the table asked of 'Isa (AS). At-Tabari says that those who asked for it denied it once they were given it. He also relays from Ibn 'Abbas (RA) that the believers were forbidden to ask for anything like the table the Christians had asked for. The Qur'an's own telling is more reserved. In 5:115 Allah warns whoever disbelieves afterwards, and the verse does not say that anyone did. Whether the table came down at all was disputed among the early authorities, as the article on 5:114 shows.",
+            "bn": "ওই তাফসীরগুলোতেই দ্বিতীয় উদাহরণ ঈসা (আঃ)-এর কাছে চাওয়া খাবারভরা দস্তরখান। তাবারী বলেন, যারা তা চেয়েছিল, পাওয়ার পর তারাই তা অস্বীকার করে। তিনি ইবন আব্বাস (রাঃ) থেকে আরও বর্ণনা করেন, খ্রিষ্টানরা যেমন দস্তরখান চেয়েছিল, তেমন কিছু চাইতে মুমিনদের নিষেধ করা হয়েছে। কুরআনের নিজের বর্ণনা আরও সংযত। ৫:১১৫ আয়াতে আল্লাহ সতর্ক করেন তাকে, যে এর পরে কুফরী করবে। কেউ করেছিল, এমন কথা আয়াতে নেই। দস্তরখান আদৌ নেমেছিল কি না, তা নিয়েও প্রথম যুগের আলিমদের মধ্যে মতভেদ ছিল। ৫:১১৪ আয়াতের প্রবন্ধে তা দেখানো হয়েছে।"
+          },
+          {
+            "en": "Other early voices look nearer home. As-Suddi, in at-Tabari, says that a people before you had asked for the signs, and ties the verse to the moment when the Prophet ﷺ was told: turn as-Safa into gold for us. 'Ikrimah, in Ibn Kathir, says that people used to ask him about the signs and were forbidden to. Ibn Kathir explains that this means asking for signs to happen, as Quraysh asked for rivers to flow and for a hill of gold, and as others asked for a book from the sky, a demand recorded in 4:153.",
+            "bn": "প্রথম যুগের আরও কেউ কেউ তাকান কাছের ঘটনার দিকে। তাবারীর বর্ণনায় সুদ্দী বলেন, তোমাদের আগে এক সম্প্রদায় নিদর্শন চেয়েছিল। আয়াতটিকে তিনি জোড়েন সেই মুহূর্তের সঙ্গে, যখন নবী ﷺ-কে বলা হলো: আমাদের জন্য সাফা পাহাড়কে সোনা বানিয়ে দাও। ইবন কাসীরের বর্ণনায় ইকরিমা বলেন, লোকে তাঁকে নিদর্শন নিয়ে প্রশ্ন করত, পরে তাদের তা নিষেধ করা হয়। ইবন কাসীর বুঝিয়ে দেন, এর মানে নিদর্শন ঘটিয়ে দেখানোর দাবি। যেমন কুরাইশ চেয়েছিল নদী বইয়ে দেওয়া হোক, পাহাড় সোনা হোক। আবার অন্যেরা চেয়েছিল আসমান থেকে একটা কিতাব, যে দাবির কথা আছে ৪:১৫৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sign or a Ruling",
+          "bn": "নিদর্শন, নাকি বিধান"
+        },
+        "p": [
+          {
+            "en": "What exactly was asked? The verse says only sa'alaha, they asked it, or asked for it, and the small ha leaves room. At-Tabari reads it as the signs. His paraphrase then joins two prohibitions: do not ask for the signs, and do not search into things that would distress you if they were shown to you. Put that way, the warning also reaches the other questions behind 5:101, such as the question about Hajj every year.",
+            "bn": "ঠিক কী চাওয়া হয়েছিল? আয়াতে আছে শুধু সাআলাহা, তারা তা জিজ্ঞেস করেছিল, বা তা চেয়েছিল। ছোট্ট হা সর্বনামটি কয়েক রকম অর্থের জায়গা রেখে দেয়। তাবারীর মতে এখানে উদ্দেশ্য নিদর্শন। তারপর নিজের ভাষায় তিনি দুটি নিষেধ এক সঙ্গে আনেন: নিদর্শন চেয়ো না, আর এমন বিষয় খুঁড়তে যেয়ো না যা প্রকাশ পেলে তোমাদের কষ্ট হবে। এভাবে দেখলে, এ সতর্কতা ৫:১০১ আয়াতের পেছনের অন্য প্রশ্নগুলোতেও পৌঁছায়, যেমন প্রতি বছর হজ করতে হবে কি না সেই প্রশ্ন।"
+          },
+          {
+            "en": "Al-Muyassar reads it as commands. Such questions, it says, were put by earlier people to their messengers, and when they were commanded accordingly, they rejected the commands and did not carry them out. Al-Qurtubi's sentence holds both sides: they asked for signs like these, and when they were given them and these were made obligatory upon them, they disbelieved. As-Sa'di keeps it general, saying that what was asked before was of the same kind as the forbidden questions and resembled them. The commentaries describe the request differently and agree about where it led.",
+            "bn": "মুয়াসসারের পাঠে এগুলো আদেশ। সেখানে বলা হয়েছে, আগের লোকেরা নিজেদের রাসূলদের এমন প্রশ্ন করেছিল। যখন সেই অনুযায়ী আদেশ এল, তারা তা অস্বীকার করল, পালনও করল না। কুরতুবীর বাক্যে দুটি দিকই আছে: তারা এমন নিদর্শন চেয়েছিল, আর যখন তা দেওয়া হলো এবং তাদের উপর ফরজ করা হলো, তখন তারা কুফরী করল। সা'দী কথাটা সাধারণ রাখেন। তাঁর মতে আগে যা চাওয়া হয়েছিল, তা এই নিষিদ্ধ প্রশ্নগুলোরই জাতের, এগুলোরই মতো। চাওয়াটা কী ছিল, তাফসীরগুলো তা ভিন্নভাবে বলে। কোথায় গিয়ে শেষ হয়েছিল, তাতে সবাই একমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked, Answered, Then Denied",
+          "bn": "চাওয়া, পাওয়া, তারপর অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "Between the asking and the disbelief stands one small word, thumma, then. Something happened in between that the verse leaves unsaid, and most of the commentaries read here supply it. At-Tabari writes: when Allah gave them the signs. Ibn Kathir writes that they were answered, and al-Qurtubi that they were given what they asked. As-Sa'di writes that the matters were made clear to them and came to them. So the people of this verse were not turned away. Their request was granted, and the turning away was theirs.",
+            "bn": "চাওয়া আর কুফরীর মাঝখানে দাঁড়িয়ে আছে ছোট্ট একটি শব্দ, সুম্মা, তারপর। ওই ফাঁকে কিছু একটা ঘটেছিল, আয়াত তা মুখে বলে না। এখানে পড়া বেশির ভাগ তাফসীর সেটুকু জুড়ে দেয়। তাবারী লেখেন, যখন আল্লাহ তাদের নিদর্শন দিলেন। ইবন কাসীর লেখেন, তাদের জবাব দেওয়া হয়েছিল। কুরতুবী লেখেন, যা চেয়েছিল তা তাদের দেওয়া হয়েছিল। সা'দী লেখেন, বিষয়গুলো তাদের কাছে স্পষ্ট করা হলো, তাদের কাছে এসেও গেল। তার মানে এ আয়াতের মানুষগুলোকে কেউ ফিরিয়ে দেয়নি। চাওয়া পূরণ হয়েছিল, মুখ ফিরিয়েছিল তারাই।"
+          },
+          {
+            "en": "That order matters to anyone who feels that only a missing answer keeps them from obeying. Sometimes it does; people learn, and a doubt lifts. Here the answer came and did nothing for the askers. Ibn Kathir says the matters were explained to them and they drew no benefit, because they had not asked in order to be guided; they had asked out of obstinacy and defiance. As-Sa'di says it in a phrase: a questioning of obstinacy, not of seeking guidance. On their reading, the fault was there before the answer arrived.",
+            "bn": "অনেকের মনে হয়, একটা উত্তর পাওয়া বাকি, পেলেই মেনে চলব। তাদের জন্য এই ক্রমটা জরুরি। কখনো কথাটা সত্যিই হয়, মানুষ শেখে, সন্দেহ কেটে যায়। কিন্তু এখানে উত্তর এসেছিল, অথচ যারা চেয়েছিল তাদের কোনো কাজে লাগেনি। ইবন কাসীর বলেন, বিষয়গুলো তাদের বুঝিয়ে দেওয়া হয়েছিল, তবু তারা উপকার নেয়নি। কারণ তারা পথ পাওয়ার জন্য জিজ্ঞেস করেনি, করেছিল জেদ আর একগুঁয়েমি থেকে। সা'দী অল্প কথায় বলেন: এ ছিল হঠকারিতার প্রশ্ন, পথ খোঁজার নয়। তাঁদের ব্যাখ্যায় দোষটা উত্তর আসার আগে থেকেই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disbelievers in It, Because of It",
+          "bn": "তা অস্বীকার, আবার তারই কারণে"
+        },
+        "p": [
+          {
+            "en": "Asbahu biha kafirin. The commentators take up different sides of the small word biha. At-Tabari glosses kafirin here as jahidin, people who reject. They denied that the signs pointed to the truth of what had been argued to them by means of them, and denied that they were a proof. The object of their disbelief was the very thing they had asked for. It stood in front of them, and they would not allow it to mean anything.",
+            "bn": "আসবাহূ বিহা কাফিরীন। ছোট্ট বিহা শব্দটির আলাদা আলাদা দিক তাফসীরকারেরা তুলে ধরেন। তাবারী এখানে কাফিরীন শব্দের অর্থ করেন জাহিদীন, যারা মানতে অস্বীকার করে। নিদর্শন দিয়ে যে সত্যটা তাদের বোঝানো হচ্ছিল, নিদর্শন যে সেদিকে ইঙ্গিত করে, তা তারা মানেনি। এগুলো যে প্রমাণ, তা-ও মানেনি। যে জিনিস তারা নিজেরাই চেয়েছিল, অস্বীকার করল ঠিক সেটাকেই। চোখের সামনে দাঁড়িয়ে ছিল, তবু তার কোনো অর্থ আছে বলে তারা স্বীকার করল না।"
+          },
+          {
+            "en": "Al-Qurtubi lets the denial speak a sentence of its own. They disbelieved in what they had been given, he says, and they said: it is not from Allah. Al-Muyassar describes a denial that shows in conduct, since they rejected what they were commanded and left it undone. Ibn Kathir takes the ba as giving the cause: biha means because of it, so that the matters they had asked about became the occasion of their disbelief. Al-Baghawi adds only how it ended for them: and so they were destroyed.",
+            "bn": "কুরতুবীর বর্ণনায় সেই অস্বীকার নিজেই কথা বলে ওঠে। যা দেওয়া হয়েছিল তারা তা অস্বীকার করল, আর বলল: এটা আল্লাহর কাছ থেকে নয়। মুয়াসসার যে অস্বীকারের কথা বলে, তা ধরা পড়ে কাজে। যে আদেশ এসেছিল তারা তা মানেনি, পালনও করেনি। ইবন কাসীর বা হরফটিকে নেন কারণ অর্থে: বিহা মানে এর কারণে। অর্থাৎ যা নিয়ে তারা প্রশ্ন করেছিল, সেটাই তাদের কুফরীর উপলক্ষ হয়ে দাঁড়াল। বাগাভী শুধু পরিণতিটুকু জুড়ে দেন: ফলে তারা ধ্বংস হয়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Would One More Sign Help?",
+          "bn": "আরেকটি নিদর্শনে কি কাজ হতো?"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment on this verse by placing two passages beside it. The first is 17:59: nothing kept Allah from sending the signs except that earlier peoples had denied them, and Thamud were given the she-camel as a clear sign and wronged her. It tells in the open what 5:102 tells in outline, with the people named. Why withholding a sign could be a mercy, and how the Prophet ﷺ answered the offer of a hill of gold, is told in the article on that verse.",
+            "bn": "এ আয়াতের আলোচনা শেষ করার সময় ইবন কাসীর এর পাশে দুটি জায়গার আয়াত রাখেন। প্রথমটি ১৭:৫৯। সেখানে বলা হয়েছে, আগের লোকেরা নিদর্শন অস্বীকার করেছিল বলেই আল্লাহ তা পাঠানো থেকে বিরত থেকেছেন। আর সামূদকে স্পষ্ট নিদর্শন হিসেবে উটনী দেওয়া হয়েছিল, তারা তার উপর জুলুম করেছিল। ৫:১০২ যা আভাসে বলে, ওই আয়াত তা খুলে বলে, নামও নেয়। নিদর্শন না পাঠানোটা কীভাবে রহমত হতে পারে, আর সোনার পাহাড়ের প্রস্তাবে নবী ﷺ কী জবাব দিয়েছিলেন, তা আছে ওই আয়াতের প্রবন্ধে।"
+          },
+          {
+            "en": "The second is 6:109 to 6:111. The deniers swear their strongest oaths that if a sign came they would believe, and they are told that the signs are with Allah. Then the passage goes further. Had the angels been sent down to them, had the dead spoken to them, had everything been gathered before their eyes, they still would not have believed unless Allah willed. Set beside 5:102, it explains why an answer could reach those earlier askers and change nothing. On this reading, evidence was not what they were short of.",
+            "bn": "দ্বিতীয়টি ৬:১০৯ থেকে ৬:১১১। অস্বীকারকারীরা সবচেয়ে কঠিন কসম খেয়ে বলে, একটা নিদর্শন এলে তারা ঈমান আনবেই। তাদের বলা হয়, নিদর্শন তো আল্লাহর কাছে। তারপর আয়াত আরও এগিয়ে যায়। তাদের কাছে ফেরেশতা নামানো হলেও, মৃতেরা তাদের সঙ্গে কথা বললেও, সবকিছু চোখের সামনে এনে জড়ো করা হলেও, আল্লাহ না চাইলে তারা ঈমান আনত না। ৫:১০২ আয়াতের পাশে রাখলে বোঝা যায়, আগের সেই মানুষদের কাছে জবাব পৌঁছেও কেন কিছু বদলায়নি। এভাবে পড়লে, প্রমাণের অভাব তাদের ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question That Wants to Obey",
+          "bn": "যে প্রশ্ন মানতে চায়"
+        },
+        "p": [
+          {
+            "en": "Does this verse make asking dangerous? Al-Qurtubi raises the objection himself. How can questions be disliked and forbidden when Allah also says, in 16:43, ask the people of the Reminder if you do not know? His answer separates two kinds. What Allah commands His servants to ask about is what is established as binding, which they must act upon. What He forbids is asking about what He did not make part of their worship and did not mention in His Book. Ibn Kathir and as-Sa'di draw the line at the asker's purpose.",
+            "bn": "তাহলে কি এ আয়াত প্রশ্ন করাকেই বিপজ্জনক বানিয়ে দিল? আপত্তিটা কুরতুবী নিজেই তোলেন। প্রশ্ন করা অপছন্দনীয় আর নিষিদ্ধ হয় কীভাবে, যখন আল্লাহ ১৬:৪৩ আয়াতে বলছেন, তোমরা না জানলে আহলে জিকিরকে জিজ্ঞেস করো? জবাবে তিনি দুই ধরনের প্রশ্ন আলাদা করেন। আল্লাহ জিজ্ঞেস করতে বলেছেন এমন বিষয়ে, যা ওয়াজিব বলে প্রমাণিত, যার উপর আমল করতেই হবে। আর নিষেধ করেছেন এমন বিষয়ে, যা তিনি বান্দার ইবাদতের অংশ করেননি, নিজের কিতাবে উল্লেখও করেননি। ইবন কাসীর ও সা'দী রেখাটা টানেন অন্য জায়গায়: যে জিজ্ঞেস করছে তার উদ্দেশ্য কী।"
+          },
+          {
+            "en": "The Qur'an has room for the sincere question. In 5:4 people ask what has been made lawful for them, and they are simply told. In 2:260 Ibrahim (AS) asks his Lord to show him how He gives life to the dead. Asked whether he does not believe, he says yes, but so that my heart may be at rest, and he is given a way to see it. The comparison with 5:102 is this article's own. Ibrahim (AS) asked from inside his faith, for a settled heart. The people of 5:102 were given what they asked for, and denied it.",
+            "bn": "আন্তরিক প্রশ্নের জন্য কুরআনে জায়গা আছে। ৫:৪ আয়াতে মানুষ জানতে চায় তাদের জন্য কী হালাল, আর সহজভাবেই তাদের জানিয়ে দেওয়া হয়। ২:২৬০ আয়াতে ইবরাহীম (আঃ) রবের কাছে দেখতে চান, তিনি মৃতকে কীভাবে জীবিত করেন। জিজ্ঞেস করা হয়, তুমি কি বিশ্বাস করো না? তিনি বলেন, অবশ্যই করি, তবে যেন আমার অন্তর প্রশান্ত হয়। তখন তাঁকে তা দেখার একটা উপায় বলে দেওয়া হয়। ৫:১০২ আয়াতের সঙ্গে এই তুলনাটা এ লেখার নিজের। ইবরাহীম (আঃ) চেয়েছিলেন ঈমানের ভেতরে দাঁড়িয়ে, অন্তরের প্রশান্তির জন্য। আর ৫:১০২ আয়াতের মানুষগুলো যা চেয়েছিল তা পেয়েও অস্বীকার করেছিল।"
+          },
+          {
+            "en": "The first Muslims knew this kind of question well. In a general narration, which none of the commentaries read here attaches to this verse, a woman asks the Prophet ﷺ how to wash after her period, and asks again when she has not understood. Sahih Muslim (332) records it, and one version ends with these words of 'A'ishah (RA): \"How good are the women of Ansar (helpers) that their shyness does not prevent them from learning religion.\" Their questions were about something they had to do.",
+            "bn": "এমন প্রশ্ন প্রথম যুগের মুসলিমদের খুব চেনা ছিল। একটি সাধারণ হাদীস আছে, এখানে পড়া কোনো তাফসীর যাকে এ আয়াতের সঙ্গে জোড়েনি। এক নারী নবী ﷺ-কে জিজ্ঞেস করেন, মাসিকের পর কীভাবে গোসল করতে হবে। না বুঝলে তিনি আবার জিজ্ঞেস করেন। সহীহ মুসলিমে (৩৩২) বর্ণনাটি আছে। এর একটি ভাষ্য শেষ হয় আয়েশা (রাঃ)-র এই কথায়: \"আনসারী নারীরা কত ভালো! লজ্জা তাঁদের দীনের জ্ঞান শেখা থেকে আটকে রাখে না।\" (আমাদের অনুবাদ) তাঁদের প্রশ্ন ছিল এমন কাজ নিয়ে, যা তাঁদের করতেই হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Others Must Carry",
+          "bn": "যে প্রশ্নের ভার অন্যেরা বয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also brings a hadith here from Sahih Muslim (2358), which 'Amir ibn Sa'd relates from his father, Sa'd ibn Abi Waqqas (RA). Its gist is that no Muslim wrongs the Muslims more gravely than one who asks about a thing that was not forbidden, so that it becomes forbidden to them because he asked. The article on 2:108 gives al-Bukhari's wording. Al-Qurtubi relays Ibn al-Jawzi's explanation: this is about someone who asks out of obstinacy and idle play, and is punished for his bad intention, while the prohibition falls on everyone.",
+            "bn": "কুরতুবী এখানে সহীহ মুসলিম (২৩৫৮) থেকে একটি হাদীসও আনেন, যা আমির ইবন সা'দ বর্ণনা করেছেন তাঁর পিতা সা'দ ইবন আবী ওয়াক্কাস (রাঃ) থেকে। সারকথা হলো, মুসলিমদের উপর সবচেয়ে বড় অন্যায় করে সেই মুসলিম, যে এমন জিনিস নিয়ে প্রশ্ন তোলে যা হারাম ছিল না, আর তার প্রশ্নের কারণে তা সবার জন্য হারাম হয়ে যায়। বুখারীর ভাষ্য আছে ২:১০৮ আয়াতের প্রবন্ধে। কুরতুবী ইবনুল জাওযীর ব্যাখ্যা তুলে দেন: কথাটা তার সম্পর্কে, যে জেদ করে আর খেলাচ্ছলে প্রশ্ন করে। খারাপ নিয়তের শাস্তি সে পায়, কিন্তু নিষেধাজ্ঞা নেমে আসে সবার উপর।"
+          },
+          {
+            "en": "Does a question, then, compel Allah to forbid something? Al-Qurtubi reports the scholars' answer: no. It had already been decreed that the thing would be forbidden once the question was asked; the asking neither compels the prohibition nor is its cause. As-Sa'di attaches another hadith to this verse, which he calls sahih. Its gist is that those before were ruined by their many questions and by differing with their prophets. Al-Bukhari (7288) has it from Abu Hurayrah (RA), and the article on 4:66 gives the wording.",
+            "bn": "তাহলে কি প্রশ্নই আল্লাহকে কিছু হারাম করতে বাধ্য করে? কুরতুবী আলিমদের জবাব জানান: না। আগেই নির্ধারিত ছিল যে প্রশ্নটা উঠলে জিনিসটা হারাম হবে। প্রশ্ন নিষেধাজ্ঞাকে বাধ্যতামূলক করে না, তার মূল কারণও নয়। সা'দী এ আয়াতের সঙ্গে আরেকটি হাদীস জোড়েন, যাকে তিনি সহীহ বলেন। সারকথা, আগের লোকেরা ধ্বংস হয়েছিল বেশি বেশি প্রশ্ন করে আর নিজেদের নবীদের সঙ্গে মতবিরোধ করে। বুখারী (৭২৮৮) এটি এনেছেন আবু হুরায়রা (রাঃ) থেকে, আর ভাষ্যটি আছে ৪:৬৬ আয়াতের প্রবন্ধে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Answer Has Come",
+          "bn": "জবাব এসে যাওয়ার পরে"
+        },
+        "p": [
+          {
+            "en": "One limit must be stated plainly. The verse speaks of some people of the past who asked, received and denied. The commentators' examples, from Thamud to the Quraysh who wanted gold, illustrate that conduct. They license nothing against any living person or community, of any faith. Nor does the verse let me call someone a disbeliever, or a mocker, for asking a hard question. Allah has told us how those askers ended. Nobody has told me what is in my neighbour's heart when he asks.",
+            "bn": "একটা সীমা সোজাসুজি বলে রাখা দরকার। আয়াতটি বলছে অতীতের কিছু মানুষের কথা, যারা চেয়েছিল, পেয়েছিল, তারপর অস্বীকার করেছিল। সামূদ থেকে শুরু করে সোনা চাওয়া কুরাইশ পর্যন্ত, তাফসীরকারদের উদাহরণগুলো সেই আচরণটাই বোঝায়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, তার ধর্ম যা-ই হোক, এগুলো কিছুর অনুমতি দেয় না। কঠিন প্রশ্ন করেছে বলে কাউকে কাফির বা বিদ্রূপকারী বলার সুযোগও এ আয়াত আমাকে দেয় না। ওই মানুষগুলোর পরিণতি আল্লাহ আমাদের জানিয়েছেন। আমার প্রতিবেশী যখন প্রশ্ন করে, তার মনে কী আছে তা কেউ আমাকে জানায়নি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, on 5:101 and 5:102 together, names a practical cost: falling for what is wasteful keeps a person from doing what is necessary. So the verse turns me from my next question to my last answer. What have I asked about and been told clearly, a prayer, a debt, an apology owed, and not yet done? Did I go on asking because I hoped for a different reply? A supplication in my own words: O Allah, when You make something clear to me, let me be among those who benefit from it.",
+            "bn": "৫:১০১ ও ৫:১০২ আয়াত এক সঙ্গে আলোচনা করে মাআরিফুল কুরআন একটা বাস্তব ক্ষতির কথা বলে: অকাজে জড়ালে মানুষ জরুরি কাজ থেকে বঞ্চিত হয়। তাই এ আয়াত আমার চোখ পরের প্রশ্ন থেকে সরিয়ে আনে শেষ পাওয়া জবাবের দিকে। কোন বিষয়ে জিজ্ঞেস করে পরিষ্কার জবাব পেয়েছি, অথচ এখনো করিনি? কোনো নামায, কোনো ঋণ, নাকি কারও কাছে বাকি থাকা ক্ষমা চাওয়া? অন্য রকম জবাবের আশাতেই কি বারবার জিজ্ঞেস করে গেছি? নিজের ভাষায় একটা দোয়া: হে আল্লাহ, আপনি যখন কোনো কিছু আমার কাছে স্পষ্ট করে দেন, আমাকে তাদের মধ্যে রাখুন যারা তা থেকে উপকার নেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "5:103": {
     "sections": [
       {

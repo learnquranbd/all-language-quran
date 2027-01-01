@@ -77801,6 +77801,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Speak of your faith as guidance your Lord gave you, stand straight on it as Ibrahim did, and let nothing share the place that belongs to Allah alone.",
     "lessonBn": "নিজের ঈমানকে রবের দেওয়া হিদায়াত বলে জানুন, ইবরাহীমের মতো তার উপর সোজা হয়ে দাঁড়ান, আর যে জায়গা শুধু আল্লাহর, সেখানে কিছুকেই ভাগ বসাতে দেবেন না।"
+  },
+  "5:102": {
+    "reflectionEn": "Some people before us asked, and they were answered. That is the part I tend to miss. They were not ignored or left in doubt. What they wanted was given to them, and then they refused it. So an answer does not rescue anyone by itself; it only makes the matter clear, and then it waits to see what I will do. I like to think that one more proof, one more explanation, would make me steady. Perhaps it would. But there are things I have already asked about and already been told, and they are still undone. This verse does not frighten me away from honest questions. It asks whether I came to be guided, or came to bargain, and whether I can live with a clear reply.",
+    "reflectionBn": "আমাদের আগে কিছু মানুষ চেয়েছিল, আর তাদের চাওয়ার জবাবও এসেছিল। এ জায়গাটাই আমার চোখ এড়িয়ে যায়। কেউ তাদের উপেক্ষা করেনি, সন্দেহের মধ্যে ফেলেও রাখেনি। যা চেয়েছিল তা হাতে পেয়েছে, তারপর ফিরিয়ে দিয়েছে। তার মানে উত্তর একা কাউকে বাঁচায় না। উত্তর শুধু বিষয়টা পরিষ্কার করে দেয়, তারপর দেখার পালা আমি কী করি। ভাবতে ভালো লাগে, আর একটা প্রমাণ, আর একটু ব্যাখ্যা পেলেই আমি স্থির হয়ে যাব। হয়তো হতামও। কিন্তু এমন অনেক কথা আছে যা আমি আগেই জিজ্ঞেস করেছি, জবাবও পেয়েছি, অথচ কাজটা আজও পড়ে আছে। সৎ প্রশ্ন থেকে এ আয়াত আমাকে ভয় দেখিয়ে সরায় না। শুধু জানতে চায়, আমি কি পথ খুঁজতে এসেছি, নাকি দরকষাকষি করতে? আর পরিষ্কার জবাব পেলে তা মেনে চলতে পারব তো?",
+    "pointsEn": [
+      "What have I already asked about and been told clearly, and still not done?",
+      "When I ask the same thing of a second and a third person, am I looking for the truth or for an easier reply?",
+      "Is there a condition I have quietly set for Allah: if He shows me this, then I will obey?",
+      "Which question do I need to ask out of real need, though shyness keeps holding me back?",
+      "When someone brings me a hard question about faith, do I hear a person looking for help, or do I rush to suspect them?"
+    ],
+    "pointsBn": [
+      "কোন বিষয়টা আমি আগেই জিজ্ঞেস করেছি, পরিষ্কার জবাবও পেয়েছি, অথচ এখনো করিনি?",
+      "একই কথা যখন দ্বিতীয়, তৃতীয় জনের কাছে জিজ্ঞেস করি, তখন কি সত্যটা খুঁজি, নাকি একটু সহজ জবাব?",
+      "আল্লাহর সঙ্গে মনে মনে কোনো শর্ত কি বেঁধে রেখেছি: এটা দেখালে তবেই মানব?",
+      "কোন প্রশ্নটা সত্যিকারের প্রয়োজনেই করা দরকার, অথচ লজ্জা আমাকে আটকে রাখছে?",
+      "কেউ যখন ঈমান নিয়ে কঠিন কোনো প্রশ্ন করে, আমি কি সাহায্য খুঁজছে এমন একজন মানুষকে দেখি, নাকি তাড়াহুড়ো করে তাকে সন্দেহ করি?"
+    ],
+    "lessonEn": "Ask in order to be guided, and be ready to live by the answer: a clear reply helps only the one who came meaning to accept it.",
+    "lessonBn": "পথ পাওয়ার জন্যই প্রশ্ন করুন, আর জবাব মেনে চলার জন্য তৈরি থাকুন। যে মানার নিয়ত নিয়ে আসে, পরিষ্কার জবাব শুধু তারই কাজে লাগে।"
   }
 };
 
