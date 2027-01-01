@@ -151,6 +151,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "Travel, and Know",
+          "bn": "ঘুরে বেড়াও, আর জেনে রাখো"
+        },
+        "p": [
+          {
+            "en": "Fa-sihu fil-ardi arba'ata ashhur: so travel in the land for four months. Wa'lamu annakum ghayru mu'jizi Allah: and know that you cannot escape Allah. The verse hangs on these two commands. The first was something the hearers' feet could do, and it came with a limit in months. The second was something only the mind could do, and it has no limit at all. Then a last clause is added: and that Allah will disgrace the disbelievers.",
+            "bn": "ফাসীহূ ফিল আরদি আরবাআতা আশহুর: তাই চারটি মাস দেশে ঘুরে বেড়াও। ওয়ালামূ আন্নাকুম গাইরু মুজিযিল্লাহ: আর জেনে রাখো, তোমরা আল্লাহর হাত থেকে পালাতে পারবে না। পুরো আয়াত এই দুই আদেশের উপর দাঁড়িয়ে। প্রথমটা পায়ের কাজ, আর তার সীমা মাস গুনে বেঁধে দেওয়া। দ্বিতীয়টা মনের কাজ, তার কোনো সীমা নেই। এরপর যা জানতে হবে, তার সঙ্গে শেষ একটা কথা জুড়ে যায়: আল্লাহ কাফিরদের লাঞ্ছিত করবেন।"
+          },
+          {
+            "en": "Someone new is being spoken to. In 9:1 the polytheists with treaties were spoken about, and the believers were the you. Here the you is theirs. Al-Qurtubi and al-Baghawi both say the speech has turned from report to direct address, and both supply the missing words: say to them, travel. So the people whose treaties were ending were told the terms to their faces, and the first thing those terms gave them was leave to move about.",
+            "bn": "এখানে শ্রোতা বদলে গেছে। ৯:১ আয়াতে চুক্তিবদ্ধ মুশরিকরা ছিল 'তারা', আর মুমিনরা ছিল 'তোমরা'। এ আয়াতে 'তোমরা' মানে সেই মুশরিকরাই। কুরতুবী ও বাগাভী দুজনেই বলেন, কথা এখানে সংবাদ থেকে সরাসরি সম্বোধনে ঘুরে গেছে। উহ্য কথাটুকুও দুজনে বসিয়ে দেন: তাদের বলো, ঘুরে বেড়াও। অর্থাৎ যাদের চুক্তি শেষ হচ্ছিল, শর্তগুলো তাদের সামনাসামনি বলা হয়েছে। আর সেই শর্তের প্রথম কথাই ছিল চলাফেরার অনুমতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word That Flows",
+          "bn": "পানির মতো বয়ে চলা শব্দ"
+        },
+        "p": [
+          {
+            "en": "The verb is saha, and at-Tabari lists its nouns: siyaha, suyuh and sayahan. He explains the command as: go about in it, coming and going, safe, with no fear of the Messenger of Allah ﷺ or his followers. Al-Qurtubi gives the same picture and adds a relative of the word, as-sayh, which is running water spread over the ground. It is an unhurried word; nobody is being marched anywhere.",
+            "bn": "ক্রিয়াটি সাহা। তাবারী এর বিশেষ্যগুলো গুনে দেন: সিয়াহা, সুয়ূহ ও সায়াহান। আদেশটির ব্যাখ্যা তিনি করেন এভাবে: জমিনে আসা-যাওয়া করো নিরাপদে, আল্লাহর রাসূল ﷺ বা তাঁর অনুসারীদের কোনো ভয় ছাড়া। কুরতুবীর ব্যাখ্যাও একই। সঙ্গে তিনি শব্দটির এক আত্মীয়কে আনেন, আস-সাইহ, মানে মাটির উপর ছড়িয়ে বয়ে চলা পানি। শব্দটায় তাড়াহুড়ো নেই। কাউকে এখানে ঠেলে কোথাও পাঠানো হচ্ছে না।"
+          },
+          {
+            "en": "How safe was this travel? Al-Qurtubi spells it out as four things they need not fear from any Muslim: war, plunder, killing and capture. At-Tabari, in his longer discussion under 9:1, says they could go wherever they wished during these months and no Muslim would trouble them with war, killing or plunder. As-Sa'di says they move by their own choice, secure from the believers. Before any disagreement begins, the commentaries read here agree that these were months of safety.",
+            "bn": "এই চলাফেরা কতটা নিরাপদ ছিল? কুরতুবী চারটি জিনিসের নাম করেন, কোনো মুসলিমের পক্ষ থেকে যার ভয় তাদের করতে হবে না: যুদ্ধ, লুটপাট, হত্যা আর বন্দিত্ব। তাবারী ৯:১ আয়াতের দীর্ঘ আলোচনায় বলেন, এই মাসগুলোতে তারা যেখানে খুশি যাবে, কোনো মুসলিম যুদ্ধ, হত্যা বা লুট নিয়ে তাদের সামনে দাঁড়াবে না। সা'দী বলেন, তারা চলবে নিজেদের ইচ্ছামতো, মুমিনদের দিক থেকে নিরাপদ থেকে। মতভেদ শুরু হওয়ার আগে এখানে দেখা তাফসীরগুলো একটা কথায় একমত: মাসগুলো ছিল নিরাপত্তার মাস।"
+          },
+          {
+            "en": "And what was the time for? At-Tabari answers that it let a man make himself ready and look out for himself, even a man whose own breach had earned him the return of his treaty. The view al-Qurtubi reports from Ibn Ishaq gives the same purpose. Ma'arif al-Qur'an says that acting without a suitable period was not thought proper, in view of Islam's justice, equity and humane dealing. The months were meant to be useful to the people who received them.",
+            "bn": "সময়টা দেওয়া হলো কেন? তাবারীর উত্তর, যাতে মানুষ নিজেকে গুছিয়ে নিতে পারে আর নিজের জন্য পথ খুঁজে নিতে পারে। এমনকি সে-ও, নিজের চুক্তিভঙ্গের কারণে যার চুক্তি ফিরিয়ে দেওয়াটাই প্রাপ্য ছিল। কুরতুবী ইবন ইসহাকের যে মত আনেন, তাতেও উদ্দেশ্য এটাই। মাআরিফুল কুরআন বলে, ইসলামের ইনসাফ, ন্যায্যতা ও মানবিক আচরণের বিবেচনায় উপযুক্ত সময় না দিয়ে কিছু করা সঙ্গত মনে করা হয়নি। মাসগুলো ছিল যারা পেয়েছে তাদেরই কাজে লাগার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Treaties Were Meant",
+          "bn": "কোন কোন চুক্তির কথা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir opens the verse by saying that the commentators differed over it a great deal. Al-Qurtubi gives Ibn Ishaq's answer first: two kinds of people were meant, those whose treaty had less than four months to run, who were given the full four, and those whose treaty had no end date, who were limited to four. Al-Baghawi reports a group who went further, and said that even a longer treaty was brought down to four months. He also quotes al-Hasan, for whom four months was the term of them all, with a treaty or without.",
+            "bn": "ইবন কাসীর আয়াতটি শুরুই করেন এ কথা বলে যে তাফসীরকারেরা এখানে অনেক মতভেদ করেছেন। কুরতুবী প্রথমে আনেন ইবন ইসহাকের উত্তর। তাঁর মতে দুই ধরনের লোক উদ্দেশ্য। এক দলের চুক্তির চার মাসেরও কম বাকি ছিল, তাদের পুরো চার মাস দেওয়া হলো। আরেক দলের চুক্তির কোনো শেষ তারিখ ছিল না, তাদের জন্য চার মাস বেঁধে দেওয়া হলো। বাগাভী এক দলের কথা বলেন, যাঁরা আরও এগিয়ে বলেছেন, লম্বা মেয়াদের চুক্তিও চার মাসে নামিয়ে আনা হয়। হাসানের কথাও তিনি আনেন। হাসানের মতে চুক্তি থাকুক বা না থাকুক, সবার মেয়াদ ছিল চারটি মাস।"
+          },
+          {
+            "en": "Al-Kalbi drew the opposite line. The four months filled up a treaty that had less than that to run, while a longer treaty was to be completed, because 9:4 says so. Ibn Kathir calls the view that fixed terms were honoured, however long, the best and strongest of these opinions. At-Tabari also protects the treaty that was kept. For him the four months belonged to those who had broken their treaty by backing others against the Messenger of Allah ﷺ, or whose treaty had no set end.",
+            "bn": "কালবী দাগ টানেন উল্টো দিকে। যে চুক্তির চার মাসের কম বাকি, চারটি মাস দিয়ে সেটা পূরণ করা হবে। আর যেটার মেয়াদ বেশি, সেটা শেষ পর্যন্ত পালন করতে হবে, কারণ ৯:৪ আয়াত তা-ই বলে। নির্দিষ্ট মেয়াদ যত লম্বাই হোক তা রক্ষা করা হয়েছে, এই মতকে ইবন কাসীর সবচেয়ে সুন্দর ও সবচেয়ে মজবুত বলেন। রক্ষা করা চুক্তিকে তাবারীও আগলে রাখেন। তাঁর মতে চার মাস ছিল তাদের জন্য, যারা আল্লাহর রাসূল ﷺ-এর বিরুদ্ধে অন্যদের পক্ষ নিয়ে চুক্তি ভেঙেছিল, অথবা যাদের চুক্তির কোনো নির্ধারিত শেষ ছিল না।"
+          },
+          {
+            "en": "The Muyassar names three groups: treaties with no term, treaties under four months, and treaties already broken. As-Sa'di applies the verse to treaties with no term or with four months or less, and says a longer treaty had to be completed, so long as no treachery was feared and its holders had not begun the breach. The people who kept faith are the subject of the reflection on 9:4.",
+            "bn": "মুয়াসসার তিনটি দলের কথা বলে: মেয়াদহীন চুক্তি, চার মাসের কম মেয়াদের চুক্তি, আর যে চুক্তি আগেই ভাঙা হয়েছে। সা'দী আয়াতটি প্রয়োগ করেন মেয়াদহীন চুক্তি এবং চারটি মাস বা তার কম মেয়াদের চুক্তির উপর। তাঁর মতে এর চেয়ে লম্বা চুক্তি পূর্ণ করা জরুরি ছিল, যদি বিশ্বাসঘাতকতার ভয় না থাকে আর তারা নিজেরা আগে চুক্তি না ভাঙে। যারা কথা রেখেছিল, তাদের কথা আছে ৯:৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Treaty, or No Term?",
+          "bn": "চুক্তি নেই, নাকি মেয়াদ নেই?"
+        },
+        "p": [
+          {
+            "en": "A second question is about people who had no treaty at all. At-Tabari and Ibn Kathir report from Ibn 'Abbas (RA) that their term was shorter: fifty nights, the last twenty of Dhu al-Hijja and the whole of Muharram, until the sacred months of 9:5 had passed. At-Tabari has the same from ad-Dahhak, and takes the fifty days into his own answer. Ma'arif al-Qur'an, like al-Hasan, lets the four months cover them too, along with those whose treaty was open-ended.",
+            "bn": "দ্বিতীয় প্রশ্ন তাদের নিয়ে, যাদের কোনো চুক্তিই ছিল না। তাবারী ও ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, তাদের মেয়াদ ছিল আরও কম: পঞ্চাশ রাত। যিলহজের শেষ বিশ দিন আর পুরো মুহাররম, অর্থাৎ ৯:৫ আয়াতের হারাম মাসগুলো শেষ হওয়া পর্যন্ত। তাবারী দাহহাক থেকেও একই কথা আনেন, আর নিজের জবাবেও এই পঞ্চাশ দিনের হিসাব নেন। মাআরিফুল কুরআন হাসানের মতোই মেয়াদহীন চুক্তিওয়ালাদের সঙ্গে এদেরও চারটি মাসের ভেতরে ধরে।"
+          },
+          {
+            "en": "The message 'Ali (RA) carried that year touches this very point. At-Tirmidhi (871), who grades it hasan, has him asked what he was sent with, and he says: \"With four things: None will be admitted into Paradise except for the soul that is a Muslim. None is to perform Tawaf around the House while naked. The Muslims and the idolaters will not be gathering (in Makkah) together after this year. And for whomever there is a covenant between him and the Prophet, then his covenant is (valid) until its term, and for that in which there was no term, then it shall be four months.\"",
+            "bn": "সে বছর আলী (রাঃ) যে বার্তা বয়ে নিয়ে গিয়েছিলেন, তা ঠিক এই জায়গাটাই ছুঁয়ে যায়। তিরমিযীর বর্ণনায় (৮৭১), যাকে তিনি হাসান বলেছেন, আলী (রাঃ)-কে জিজ্ঞেস করা হয় তাঁকে কী দিয়ে পাঠানো হয়েছিল। তিনি বলেন: \"চারটি কথা দিয়ে। মুসলিম প্রাণ ছাড়া কেউ জান্নাতে প্রবেশ করবে না। কেউ উলঙ্গ হয়ে বাইতুল্লাহর তাওয়াফ করবে না। এ বছরের পর মুসলিম ও মুশরিকরা একত্র হবে না। আর যার সঙ্গে নবী ﷺ-এর চুক্তি আছে, তার চুক্তি তার মেয়াদ পর্যন্ত। আর যার কোনো মেয়াদ নেই, তার জন্য চার মাস।\""
+          },
+          {
+            "en": "Here the four months go to a treaty that had no term. In the wording quoted in the reflection on 9:3, they go to whoever had no treaty. An-Nasa'i (2958), without a grading, has a third form, in which whoever had a treaty is given four months. At-Tabari relays that form as well, under 9:1, and says he fears its transmitter slipped over the term, because the other reports agree against it. So the scholars' disagreement has an echo in the wording of the reports themselves.",
+            "bn": "এই বর্ণনায় চারটি মাস পাচ্ছে মেয়াদহীন চুক্তি। ৯:৩ আয়াতের আলোচনায় যে বর্ণনা উদ্ধৃত আছে, সেখানে চার মাস পায় সে, যার কোনো চুক্তি নেই। নাসায়ীর বর্ণনায় (২৯৫৮), যেখানে তিনি কোনো মান উল্লেখ করেননি, আছে তৃতীয় এক রূপ: যার চুক্তি আছে, সে-ই পায় চার মাস। ৯:১ আয়াতের আলোচনায় তাবারীও এই রূপটি আনেন। তারপর বলেন, তাঁর আশঙ্কা মেয়াদের কথায় বর্ণনাকারীর ভুল হয়েছে, কারণ অন্য বর্ণনাগুলো একযোগে এর বিপরীত কথা বলে। আলেমদের মতভেদের ছায়া তাই বর্ণনার শব্দেও দেখা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From When Do You Count?",
+          "bn": "গোনা শুরু কোন দিন থেকে?"
+        },
+        "p": [
+          {
+            "en": "Which four months were they? Most of the commentators count from the day of the greater pilgrimage in the ninth year to the tenth of Rabi' al-Akhir: twenty days of Dhu al-Hijja, then Muharram, Safar and Rabi' al-Awwal, then ten days more. At-Tabari has this from as-Suddi, Qatada, Mujahid and Muhammad ibn Ka'b al-Qurazi. Az-Zuhri counted differently. He said the verse came down in Shawwal, and so the months were Shawwal, Dhu al-Qa'da, Dhu al-Hijja and Muharram.",
+            "bn": "কোন চারটি মাস? বেশির ভাগ তাফসীরকার গোনেন নবম হিজরির বড় হজ্জের দিন থেকে রবিউল আখিরের দশ তারিখ পর্যন্ত। যিলহজের বিশ দিন, তারপর মুহাররম, সফর ও রবিউল আউয়াল, তারপর আরও দশটি দিন। তাবারী এ কথা আনেন সুদ্দী, কাতাদা, মুজাহিদ ও মুহাম্মাদ ইবন কা'ব কুরাযী থেকে। যুহরীর হিসাব আলাদা। তিনি বলেন, আয়াতটি নাযিল হয়েছে শাওয়ালে। তাই মাসগুলো হলো শাওয়াল, যিলকদ, যিলহজ ও মুহাররম।"
+          },
+          {
+            "en": "The reply to az-Zuhri is worth more than the calendar. Ibn Kathir calls his view strange and asks how people could be held to a period whose ruling had not reached them, when the matter only became known to them on the Day of Sacrifice, as the Companions called it out. At-Tabari had argued the same: a man who does not know what he has been granted is like a man who was granted nothing. Al-Baghawi also says the count from the pilgrimage is sounder, and that most hold it.",
+            "bn": "যুহরীকে দেওয়া জবাবটার দাম তারিখের হিসাবের চেয়েও বেশি। ইবন কাসীর তাঁর মতকে অদ্ভুত বলেন, আর প্রশ্ন করেন: যে মেয়াদের হুকুম তাদের কাছে পৌঁছায়ইনি, সেই মেয়াদ তাদের উপর গোনা হবে কীভাবে? ব্যাপারটা তো তারা জানল কুরবানির দিনে, সাহাবীরা যখন ঘোষণা দিলেন। তাবারীও আগেই এ যুক্তি দিয়েছেন: যে জানেই না তাকে কী দেওয়া হয়েছে, সে তো এমন লোকের মতো যাকে কিছুই দেওয়া হয়নি। বাগাভীও বলেন, হজ্জের দিন থেকে গোনাটাই বেশি সঠিক, আর অধিকাংশের মত এটাই।"
+          },
+          {
+            "en": "Under the argument about dates lies a principle these scholars took for granted, that notice begins when it is heard. A deadline set in silence is no deadline. They reasoned this way even about people who had broken their word. A reader can carry the same rule home: an employee, a tenant, a relative or a friend cannot be late for something nobody told them.",
+            "bn": "তারিখের তর্কের নিচে একটা নীতি আছে, যা এই আলেমরা ধরেই নিয়েছেন: নোটিশ শুরু হয় শোনার পর থেকে। চুপচাপ ঠিক করা সময়সীমা কোনো সময়সীমা নয়। যারা কথা ভেঙেছিল, এমন লোকদের ব্যাপারেও তাঁরা এভাবেই ভেবেছেন। পাঠক এই নিয়ম নিজের ঘরেও আনতে পারেন। কর্মচারী, ভাড়াটে, আত্মীয় বা বন্ধু, যাকে কথাটা কেউ জানায়নি, সে দেরি করেছে বলা চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told in the Marketplaces",
+          "bn": "হাটে-বাজারে পৌঁছানো খবর"
+        },
+        "p": [
+          {
+            "en": "How did the news reach them? Mujahid, whose report at-Tabari and Ibn Kathir both carry, says Abu Bakr and 'Ali (RA) went round among the people at Dhu al-Majaz, in the places where they used to trade, and at the season's gatherings, telling those with treaties that they would be safe for four months. Muhammad ibn Ka'b says 'Ali read the verses to them where they were camped. Abu Hurayra's (RA) own account of the calling at Mina is in the reflection on 9:3.",
+            "bn": "খবরটা তাদের কাছে পৌঁছাল কীভাবে? মুজাহিদের বর্ণনা তাবারী ও ইবন কাসীর দুজনেই এনেছেন। আবু বকর ও আলী (রাঃ) মানুষের মাঝে ঘুরেছেন যুল মাজাযে, তাদের কেনাবেচার জায়গাগুলোতে, মৌসুমের সমাবেশে। চুক্তিবদ্ধদের জানিয়েছেন, চারটি মাস তারা নিরাপদ থাকবে। মুহাম্মাদ ইবন কা'ব বলেন, আলী তাদের তাঁবুর জায়গায় গিয়ে আয়াতগুলো পড়ে শুনিয়েছেন। মিনায় ঘোষণার যে বিবরণ আবু হুরায়রা (রাঃ) নিজে দিয়েছেন, তা আছে ৯:৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Care was also taken over who spoke. Al-Baghawi explains that among the Arabs a treaty was made or undone only by a people's chief or by a man of his own kin. 'Ali (RA) was sent so that no one could say, this is not how we know a treaty to be ended, while Abu Bakr (RA) remained the leader of that Hajj. Al-Qurtubi quotes Ibn al-'Arabi to the same effect. The notice took a form its hearers would themselves accept.",
+            "bn": "কথাটা কে বলবেন, সে ব্যাপারেও যত্ন নেওয়া হয়েছিল। বাগাভী বুঝিয়ে বলেন, আরবদের রীতিতে চুক্তি করা বা ভাঙার কাজ করত কেবল গোত্রের নেতা, অথবা তার নিজের বংশের কেউ। আলী (রাঃ)-কে পাঠানো হয় যাতে কেউ বলতে না পারে, চুক্তি শেষ করার এমন নিয়ম তো আমরা চিনি না। আর সেই হজ্জের আমীর আবু বকর (রাঃ)-ই ছিলেন। কুরতুবীও ইবনুল আরাবী থেকে একই অর্থের কথা আনেন। নোটিশটা দেওয়া হয়েছিল এমন রীতিতে, যা শ্রোতারা নিজেরাও বৈধ বলে মানত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Road Inside His Grasp",
+          "bn": "সব রাস্তাই তাঁর মুঠোয়"
+        },
+        "p": [
+          {
+            "en": "Then the second command. The commentators explain ghayru mu'jizi Allah as not slipping away from Him. At-Tabari says: you will not get away, because wherever you go and wherever you are on the earth, you are in His grasp and under His authority. No minister can shield you from Him, he says, and no stronghold or refuge can stand between you and Him if He wills to punish you. Al-Baghawi has two words for it: not escaping, not outrunning.",
+            "bn": "এবার দ্বিতীয় আদেশ। গাইরু মুজিযিল্লাহ কথাটার ব্যাখ্যায় তাফসীরকারেরা বলেন, তাঁর হাত ফসকে পালাতে না পারা। তাবারী বলেন, তোমরা তাঁর কাছ থেকে ছুটে যেতে পারবে না। কারণ জমিনের যেখানেই যাও, যেখানেই থাকো, তোমরা তাঁর মুঠোয়, তাঁর কর্তৃত্বের নিচে। তিনি শাস্তি দিতে চাইলে কোনো উজির তোমাদের বাঁচাতে পারবে না, কোনো দুর্গ বা আশ্রয় মাঝখানে দাঁড়াবে না। বাগাভী বলেন দুই শব্দে: পালিয়ে যেতে পারবে না, আগে ছুটেও পার পাবে না।"
+          },
+          {
+            "en": "As-Sa'di notices when this warning is given: during the very months of their safety. Though they were safe, he says, they would not escape Allah. The two commands are about two different things. The believers' hands were held back for four months. What lay between these people and their Lord was not suspended for a day. The next verse says the clause again, you cannot escape Allah, after offering repentance, and 29:22 says something close to it of earth and heaven together.",
+            "bn": "সতর্কবাণীটা কখন দেওয়া হচ্ছে, সা'দী সেটা খেয়াল করেন: ঠিক তাদের নিরাপত্তার মাসগুলোর ভেতরেই। তিনি বলেন, নিরাপদ থাকলেও তারা আল্লাহর হাত এড়াতে পারবে না। দুই আদেশ আসলে দুই আলাদা বিষয়ে। মুমিনদের হাত চারটি মাস গুটিয়ে রাখা হয়েছিল। কিন্তু এই মানুষগুলো আর তাদের রবের মাঝের ব্যাপারটা এক দিনের জন্যও থেমে থাকেনি। পরের আয়াতে তওবার ডাক দেওয়ার পর এই বাক্যটাই আবার আসে, তোমরা আল্লাহর হাত থেকে পালাতে পারবে না। আর ২৯:২২ আয়াত কাছাকাছি কথা বলে জমিন ও আসমান দুটো নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning With an Exit",
+          "bn": "যে সতর্কবাণীতে বেরোনোর পথ আছে"
+        },
+        "p": [
+          {
+            "en": "The verse ends: wa anna Allaha mukhzi al-kafirin, and that Allah will disgrace the disbelievers. At-Tabari explains it as humbling them and leaving them shame in this world and the Fire in the next. Notice that the sentence began with you and closes with a description. As-Sa'di shows what follows from that: disgrace is certain for whoever continues in his shirk. And this, he says, was among the things that drew them to enter Islam, except for those who were stubborn and cared nothing for the warning.",
+            "bn": "আয়াত শেষ হয় এভাবে: ওয়া আন্নাল্লাহা মুখযিল কাফিরীন, আর আল্লাহ কাফিরদের লাঞ্ছিত করবেন। তাবারীর ব্যাখ্যায় এর মানে তাদের অপদস্থ করা, দুনিয়ায় লজ্জা আর আখিরাতে আগুনের ভাগী করা। লক্ষ করুন, বাক্যটা শুরু হয়েছিল 'তোমরা' দিয়ে, শেষ হলো একটা পরিচয় দিয়ে। এর ফল কী, সা'দী তা দেখিয়ে দেন: যে তার শিরকে অটল থাকবে, লাঞ্ছনা তার জন্য অবধারিত। তিনি আরও বলেন, এই কথাটাই ছিল তাদের ইসলামের দিকে টেনে আনার একটা কারণ। বাদ পড়ে কেবল তারা, যারা জেদ ধরেছিল আর হুঁশিয়ারিকে পাত্তা দেয়নি।"
+          },
+          {
+            "en": "At-Tabari turns the whole verse into advice. Nothing will shield you from Him, he writes, except faith in Him and His Messenger and repentance from disobeying Him; so get ahead of His punishment by repenting, and leave the travelling that does you no good. In one of his reports Mujahid tells how it ended: the people all believed then, and nobody went travelling. On that one early report, the open months were used for something better than the road.",
+            "bn": "তাবারী পুরো আয়াতটাকে একটা উপদেশে বদলে দেন। তিনি লেখেন, তাঁর কাছ থেকে কিছুই তোমাদের বাঁচাবে না, শুধু তাঁর ও তাঁর রাসূলের উপর ঈমান আর নাফরমানি থেকে তওবা ছাড়া। তাই শাস্তি আসার আগেই তওবা করে এগিয়ে যাও, আর যে ঘোরাঘুরিতে তোমাদের কোনো লাভ নেই তা ছেড়ে দাও। তাঁর আনা এক বর্ণনায় মুজাহিদ জানান শেষটা কেমন হয়েছিল: তখন সব মানুষ ঈমান আনল, কেউ আর ঘুরতে বেরোল না। প্রথম যুগের এই একটি বর্ণনা অনুযায়ী খোলা মাসগুলো পথে পথে ঘোরার চেয়ে ভালো কাজে লেগেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Months Long Past",
+          "bn": "যে চার মাস কবেই শেষ"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: a respite given in the ninth year of the Hijra to particular people, about particular treaties, in the lifetime of the Prophet ﷺ. Its months began and ended then. It sets no deadline for anyone alive today, and it licenses nothing against any living person or community. No one may take up its words to threaten a neighbour, or to treat somebody's safety as something that runs out. What came after those months has its own reflection, at 9:5.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে যা এর শব্দে আছে: নবী ﷺ-এর জীবদ্দশায়, নবম হিজরিতে, নির্দিষ্ট কিছু মানুষকে নির্দিষ্ট কিছু চুক্তির ব্যাপারে দেওয়া একটা অবকাশ। সেই মাসগুলো তখনই শুরু হয়েছে, তখনই শেষ। আজ বেঁচে আছে এমন কারও জন্য এ আয়াত কোনো সময়সীমা বেঁধে দেয় না, আর জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না। এর শব্দ তুলে প্রতিবেশীকে ভয় দেখানোর অধিকার কারও নেই। কারও নিরাপত্তাকে ফুরিয়ে যাওয়ার জিনিস ভাবার অধিকারও নেই। সেই মাসগুলোর পরের কথা আছে ৯:৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What remains for the reader is the second command, which has no date on it. Know that you cannot escape Allah. Most of us have some stretch of open time in which nothing seems to be catching up with us, and it is easy to take that quiet for distance. The verse shows what such time really is: a respite, meant for preparing and turning back, and spent a day at a time whether we travel or stay.",
+            "bn": "পাঠকের জন্য থেকে যায় দ্বিতীয় আদেশটা, যার গায়ে কোনো তারিখ লেখা নেই। জেনে রাখো, আল্লাহর হাত থেকে পালাতে পারবে না। আমাদের প্রায় সবার জীবনেই এমন কিছু খোলা সময় আসে, যখন মনে হয় কোনো কিছুই আমাদের নাগাল পাচ্ছে না। সেই নীরবতাকে দূরত্ব ভেবে নেওয়া সহজ। আয়াতটি এমন সময়ের আসল নাম বলে দেয়: অবকাশ। এটা নিজেকে গুছিয়ে নেওয়ার জন্য, ফিরে আসার জন্য। আর আমরা পথে থাকি বা ঘরে বসে থাকি, দিন দিন তা খরচ হয়েই চলেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "9:3": {
     "sections": [
       {

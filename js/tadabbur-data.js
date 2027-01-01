@@ -73163,6 +73163,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for the harm that passed you by without your knowing, and ask Him to guide you in everything, for only the one He guides is rightly guided.",
     "lessonBn": "যে বিপদ আপনার অজান্তেই পাশ কাটিয়ে গেছে, তার জন্য আল্লাহর শোকর করুন। আর সব ব্যাপারে তাঁর কাছেই হিদায়াত চান, কারণ তিনি যাকে পথ দেখান সে-ই সঠিক পথ পায়।"
+  },
+  "9:2": {
+    "reflectionEn": "Two orders stand side by side. Travel the land freely, four months, safe wherever you go. And know that you cannot escape Allah. The first opens every road; the second says where no road leads. The people addressed had seen their treaties ended, yet they were given time, and they were told about it out loud. Nobody was to be caught unaware. But time is not distance. A person can spend four months going from place to place and still be exactly as near to Allah's grasp as on the first morning. I have open months too: health, a quiet year, a fault nobody has found. Do I use them to turn around, or only to go on moving?",
+    "reflectionBn": "পাশাপাশি দুটি আদেশ। চার মাস দেশে অবাধে ঘুরে বেড়াও, যেখানেই যাও নিরাপদ। আর জেনে রাখো, আল্লাহর হাত থেকে পালাতে পারবে না। প্রথম কথাটা সব রাস্তা খুলে দেয়। দ্বিতীয়টা বলে দেয়, কোন জায়গায় কোনো রাস্তাই পৌঁছায় না। যাদের বলা হচ্ছে, তাদের চুক্তি শেষ হয়ে গেছে। তবু তাদের সময় দেওয়া হলো, আর সে কথা জানানো হলো সবার সামনে, যাতে কেউ অজান্তে ধরা না পড়ে। কিন্তু সময় পাওয়া মানে দূরে সরে যাওয়া নয়। চার মাস এক জায়গা থেকে আরেক জায়গায় ঘুরেও মানুষ আল্লাহর নাগালের ঠিক ততটাই ভেতরে থাকে, যতটা ছিল প্রথম সকালে। আমারও এমন খোলা মাস আছে: সুস্থ শরীর, একটা নির্ঝঞ্ঝাট বছর, এমন দোষ যা এখনো কেউ টের পায়নি। এই সময়ে আমি কি ফিরে আসি, নাকি শুধু ছুটতেই থাকি?",
+    "pointsEn": [
+      "What have I been getting away with lately, and have I started to read the delay as permission?",
+      "If I knew I had exactly four open months, what would I put right in the first week?",
+      "When I end an arrangement with someone, do I count their notice from the day I decided, or from the day they actually heard?",
+      "Do I give a person I no longer trust a fair chance to look after themselves, or do I enjoy catching them unprepared?",
+      "Which journey, job or distraction am I using to avoid standing still before Allah?"
+    ],
+    "pointsBn": [
+      "ইদানীং কোন ভুলটা করে পার পেয়ে যাচ্ছি? ধরা পড়তে দেরি হচ্ছে বলে সেটাকে কি অনুমতি ভাবতে শুরু করেছি?",
+      "যদি জানতাম আমার হাতে ঠিক চারটি খোলা মাস আছে, প্রথম সপ্তাহেই কোন জিনিসটা ঠিক করতাম?",
+      "কারও সঙ্গে কোনো ব্যবস্থা শেষ করার সময় তার নোটিশের দিন আমি কবে থেকে গুনি? যেদিন আমি মনে মনে ঠিক করেছি, নাকি যেদিন সে কথাটা সত্যিই শুনেছে?",
+      "যাকে আর বিশ্বাস করি না, তাকেও কি নিজের ব্যবস্থা করে নেওয়ার ন্যায্য সুযোগ দিই? নাকি তাকে অপ্রস্তুত অবস্থায় ধরতে ভালো লাগে?",
+      "কোন সফর, কোন কাজ বা কোন ব্যস্ততার আড়ালে আমি আল্লাহর সামনে স্থির হয়ে দাঁড়ানো এড়িয়ে যাচ্ছি?"
+    ],
+    "lessonEn": "Open time is for turning back, not for getting away, since no road leads out of Allah's reach; and when you give others notice, let it begin when they hear it.",
+    "lessonBn": "হাতে পাওয়া সময় ফিরে আসার জন্য, পালানোর জন্য নয়, কারণ আল্লাহর নাগালের বাইরে কোনো রাস্তা যায় না। আর কাউকে নোটিশ দিলে তার মেয়াদ গুনুন সে শোনার দিন থেকে।"
   }
 };
 
