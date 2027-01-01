@@ -73283,6 +73283,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Make what Allah sent down stand straight in your life without fearing for your bread, never read wealth or want as a verdict on faith, and be fair when you speak of others.",
     "lessonBn": "রিযিকের ভয় না করে আল্লাহর নাযিল করা বিধানকে নিজের জীবনে সোজা দাঁড় করান, সচ্ছলতা বা অভাব দেখে কারও ঈমানের রায় দেবেন না, আর অন্যদের কথা বলার সময় ইনসাফ রাখুন।"
+  },
+  "3:90": {
+    "reflectionEn": "One verse ago the way back stood open: except for those who repent and set things right. Now the next verse speaks of a repentance that will never be accepted. Both are Allah's words, and neither cancels the other. The people described here left faith after holding it, and then kept adding to what they had left it for. Something was wrong with what they offered: the root stayed in place, or the hour had already closed. So this is not news about anyone I know, nor a door shut on anyone still breathing. It is a question about my own returning. Am I sorry for the branch while I water the root? Am I waiting for some later day to mean it?",
+    "reflectionBn": "ঠিক আগের আয়াতে ফেরার পথ খোলা ছিল: তবে যারা তওবা করে আর নিজেদের শুধরে নেয়, তাদের কথা আলাদা। পরের আয়াতেই এমন এক তওবার কথা, যা কখনো কবুল হবে না। দুটোই আল্লাহর কথা, একটি আরেকটিকে বাতিল করে না। এখানে যাদের কথা, তারা ঈমান পেয়ে তা ছেড়েছে, তারপর যার জন্য ছেড়েছে তা-ই বাড়িয়ে চলেছে। তাদের তওবায় গলদ ছিল। হয় গোড়াটা যেমন ছিল তেমনই রয়ে গেছে, নয়তো সময় ততক্ষণে ফুরিয়ে গেছে। তাই এ আয়াত আমার চেনা কারও সম্পর্কে কোনো খবর নয়, যার নিঃশ্বাস এখনো চলছে তার মুখের উপর বন্ধ করা দরজাও নয়। প্রশ্নটা আমার নিজের ফেরা নিয়ে। আমি কি ডাল নিয়ে আফসোস করছি, অথচ গোড়ায় পানি ঢালছি? মন থেকে ফিরব বলে আমি কি পরের কোনো দিনের অপেক্ষায় আছি?",
+    "pointsEn": [
+      "Which small fault do I keep apologising for while the larger habit that feeds it stays untouched?",
+      "What have I told myself I will return to Allah from later, and what exactly am I waiting to see first?",
+      "When I last repented, had I made up my mind, or was I only keeping my options open?",
+      "Is there something wrong in my life that has quietly grown since I first allowed it?",
+      "Do I ever speak of someone as beyond return, when Allah has left the living their way back?"
+    ],
+    "pointsBn": [
+      "কোন ছোট ভুলের জন্য আমি বারবার মাফ চাই, অথচ যে বড় অভ্যাস থেকে তার জন্ম, তাতে হাতই দিই না?",
+      "কোন কাজ থেকে পরে আল্লাহর দিকে ফিরব বলে নিজেকে বুঝিয়ে রেখেছি? তার আগে ঠিক কী দেখার অপেক্ষায় আছি?",
+      "শেষবার যখন তওবা করেছি, মন কি সত্যিই ঠিক করে ফেলেছিলাম, নাকি অন্য রাস্তাও খোলা রেখেছিলাম?",
+      "আমার জীবনে এমন কোনো অন্যায় কি আছে, যা একবার জায়গা দেওয়ার পর চুপচাপ বেড়েই চলেছে?",
+      "আল্লাহ জীবিতদের জন্য ফেরার পথ খোলা রেখেছেন। তবু আমি কি কাউকে এমনভাবে বলি, যেন তার আর ফেরার উপায় নেই?"
+    ],
+    "lessonEn": "While you live, the way back to Allah is open: turn back now and from the root of the wrong, not from its edges and not at the last breath.",
+    "lessonBn": "যতদিন বেঁচে আছেন, আল্লাহর দিকে ফেরার পথ খোলা। তাই এখনই ফিরুন, অন্যায়ের গোড়া ছেড়ে ফিরুন। শুধু ডালপালা ছেড়ে নয়, শেষ নিঃশ্বাসের অপেক্ষায় থেকেও নয়।"
   }
 };
 

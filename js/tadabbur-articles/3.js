@@ -7055,6 +7055,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:90": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Verse After the Exception",
+          "bn": "ব্যতিক্রমের ঠিক পরের আয়াত"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina kafaru ba'da imanihim thumma izdadu kufran lan tuqbala tawbatuhum, wa ula'ika humu d-dallun: those who disbelieved after their belief, then increased in disbelief, their repentance will never be accepted, and they are the ones astray. The verse has fourteen Arabic words. The one before it, 3:89, had just made an exception for those who repent after that and set things right, for Allah is Forgiving, Merciful.",
+            "bn": "ইন্নাল্লাযীনা কাফারূ বা'দা ঈমানিহিম সুম্মাযদাদূ কুফরান লান তুকবালা তাওবাতুহুম, ওয়া উলাইকা হুমুদ দ্বাল্লূন: যারা ঈমান আনার পর কুফরী করেছে, তারপর কুফরীতে আরও বেড়ে গেছে, তাদের তওবা কখনো কবুল হবে না, আর তারাই পথভ্রষ্ট। আরবিতে আয়াতটি চৌদ্দ শব্দের। ঠিক আগের আয়াত ৩:৮৯ একটা ব্যতিক্রম রেখেছিল: যারা এরপর তওবা করে আর শুধরে নেয়, তাদের জন্য আল্লাহ ক্ষমাশীল, পরম দয়ালু।"
+          },
+          {
+            "en": "The same verb of accepting stands in three verses of this passage, each time under lan, never. In 3:85 it is a religion other than Islam that will not be accepted, in 3:91 an earth full of gold, and here, between them, a repentance. Of the three, this is the refusal that needs explaining, because repentance is what the Qur'an elsewhere promises to accept. None of the commentators read here takes the verse as shutting out a living person who truly turns back.",
+            "bn": "কবুল করার একই ক্রিয়া এই অংশের তিনটি আয়াতে এসেছে, তিনবারই 'লান' দিয়ে, অর্থাৎ কখনো নয়। ৩:৮৫ আয়াতে কবুল হবে না ইসলাম ছাড়া অন্য দ্বীন, ৩:৯১ আয়াতে পৃথিবীভরা সোনা, আর মাঝখানে এখানে তওবা। তিনটির মধ্যে এই না-টাই ব্যাখ্যা চায়, কারণ তওবা কবুলের ওয়াদা কুরআন নিজেই অন্য জায়গায় দিয়েছে। তবে জীবিত যে মানুষ সত্যিই ফিরে আসে, এ আয়াত তার পথ বন্ধ করে, এখানে পড়া কোনো তাফসীরকার এমন কথা বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Names for One They",
+          "bn": "'তারা' কারা, নানা মত"
+        },
+        "p": [
+          {
+            "en": "Who are they? Al-Qurtubi and al-Baghawi relay from Qatada and al-Hasan that the verse came down about the Jews: they disbelieved in Isa (AS) and the Gospel, then increased by disbelieving in Muhammad ﷺ and the Qur'an. In at-Tabari's chain al-Hasan names the Jews and the Christians. So does Abu l-'Aliya: they had believed in the Prophet's description, then disbelieved in him. At-Tabari prefers the Jews of that time who knew of Muhammad ﷺ before he was sent, because he takes the verses on either side to be about them.",
+            "bn": "এরা কারা? কুরতুবী ও বাগাভী কাতাদা ও হাসান থেকে বর্ণনা করেন, আয়াতটি নেমেছে ইহুদিদের সম্পর্কে। তারা ঈসা (আঃ) ও ইনজীলকে অস্বীকার করেছিল, তারপর মুহাম্মাদ ﷺ ও কুরআনকে অস্বীকার করে কুফরী আরও বাড়িয়েছে। তাবারীর সনদে হাসান ইহুদি ও খ্রিস্টান দুই দলের কথাই বলেন। আবুল আলিয়াও তা-ই বলেন: নবী ﷺ-এর বিবরণে তাদের ঈমান ছিল, পরে তাঁকেই অস্বীকার করেছে। তাবারীর পছন্দ সে যুগের সেই ইহুদিরা, যারা মুহাম্মাদ ﷺ প্রেরিত হওয়ার আগেই তাঁর কথা জানত। কারণ আগে-পরের আয়াতগুলোও তাঁর মতে তাদের নিয়েই।"
+          },
+          {
+            "en": "Others looked elsewhere. Mujahid, in al-Baghawi, says it is about all the disbelievers: they associated partners with Allah after acknowledging that He is their Creator. Qutrub, in al-Qurtubi, places it among some people of Makkah. Al-Kalbi, in al-Baghawi, speaks of eleven companions of al-Harith ibn Suwayd. Ibn Kathir, as-Sa'di and the Muyassar tie their own explanation to no group at all. For them the verse speaks of whoever disbelieves after believing and then goes on in it.",
+            "bn": "অন্যরা তাকিয়েছেন অন্যদিকে। বাগাভীর বর্ণনায় মুজাহিদ বলেন, কথাটা সব কাফিরকে নিয়ে: আল্লাহকে স্রষ্টা বলে স্বীকার করার পরও তারা তাঁর সঙ্গে শরীক করেছে। কুরতুবীর বর্ণনায় কুতরুব বলেন মক্কার কিছু লোকের কথা। বাগাভীর বর্ণনায় কালবী বলেন হারিস ইবন সুওয়াইদের ১১ জন সঙ্গীর কথা। ইবন কাসীর, সা'দী ও মুয়াসসার নিজেদের ব্যাখ্যাকে কোনো দলের সঙ্গেই বাঁধেন না। তাঁদের কাছে আয়াতটি তার কথা বলে, যে ঈমান আনার পর কুফরী করে এবং তাতেই চলতে থাকে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people who believed, disbelieved, and went further into it, with an end that Allah knows. It licenses nothing against any living person or community, whether Jewish, Christian, or anyone who has left faith. The commentators' names belong to events of the Prophet's own time, and they did not agree on them. No reader is told here to decide whose repentance is refused. This article draws no legal ruling from the verse.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত ততটুকুই বলে, যতটুকু তার পাঠে আছে: কিছু মানুষ ঈমান এনেছিল, কুফরী করেছে, তারপর তার আরও গভীরে গেছে, আর তাদের পরিণতি আল্লাহ জানেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না, তিনি ইহুদি হোন, খ্রিস্টান হোন বা ঈমান ছেড়ে যাওয়া কেউ হোন। তাফসীরকারেরা যাদের নাম নিয়েছেন, তারা নবী ﷺ-এর যুগের ঘটনার মানুষ, আর সেখানেও তাঁরা একমত নন। কার তওবা কবুল হলো না, সে রায় দেওয়ার ভার কোনো পাঠককে দেওয়া হয়নি। এ প্রবন্ধও আয়াতটি থেকে কোনো ফিকহি বিধান টানে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Disbelief Increases",
+          "bn": "কুফরী বাড়ে কীভাবে"
+        },
+        "p": [
+          {
+            "en": "Thumma izdadu kufran: then they increased in disbelief. Qatada counts a second rejection on top of the first. Abu l-'Aliya says the increase is sins committed while in disbelief, and at-Tabari takes that view. 'Ikrima says they carried on in their disbelief; Mujahid, that they stayed in it until they perished. As-Suddi says simply that they died disbelievers. Al-Hasan, in al-Baghawi, hears a slow piling up: each time a verse came down they disbelieved in it, and so their disbelief grew.",
+            "bn": "সুম্মাযদাদূ কুফরান: তারপর তারা কুফরীতে আরও বেড়ে গেল। কাতাদার হিসাবে প্রথম অস্বীকারের উপর এ হলো দ্বিতীয় অস্বীকার। আবুল আলিয়া বলেন, বেড়ে যাওয়া মানে কুফরীর মধ্যে থেকে করা গুনাহ, আর তাবারীও এ মত নেন। ইকরিমা বলেন, তারা কুফরীতেই চলতে থাকল। মুজাহিদ বলেন, ধ্বংস হওয়া পর্যন্ত তাতেই রয়ে গেল। সুদ্দীর কথা সংক্ষিপ্ত: তারা কাফির অবস্থায় মারা গেছে। বাগাভীর বর্ণনায় হাসান দেখেন একটু একটু করে জমে ওঠা: যখনই কোনো আয়াত নেমেছে, তারা তা অস্বীকার করেছে, আর এভাবেই তাদের কুফরী বেড়েছে।"
+          },
+          {
+            "en": "The Qur'an uses this clause, word for word, in one other place. In 4:137 it closes a longer chain of believing and disbelieving, and what is withheld there is forgiveness and guidance; the reflection on that verse follows its story. As-Sa'di explains the growth by a rule that reaches past this verse: evil deeds give birth to one another. A wrong that is not left does not stay the size it was on the first day.",
+            "bn": "হুবহু এই বাক্যাংশ কুরআনে আর এক জায়গাতেই আছে। ৪:১৩৭ আয়াতে এটি আসে ঈমান ও কুফরীর এক লম্বা পালাবদলের শেষে, আর সেখানে যা মেলে না তা হলো ক্ষমা ও হেদায়েত। ওই আয়াতের আলোচনায় সে কথা আছে। সা'দী এই বেড়ে চলা বোঝান এমন এক নিয়ম দিয়ে, যা এ আয়াতের বাইরেও খাটে: মন্দ কাজ একটি আরেকটির জন্ম দেয়। যে অন্যায় ছাড়া হয় না, তা প্রথম দিনের মাপে থেমে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Weighs Two Promises",
+          "bn": "দুই কথার সামনে তাবারী"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi calls the words lan tuqbala tawbatuhum mushkil, a difficulty, and says why: in 42:25 Allah is the One who accepts repentance from His servants and pardons misdeeds. Al-Baghawi raises the same question. At-Tabari brings the same verse of Surat ash-Shura and presses the point hardest. It is impossible, he writes, that Allah should say I accept and I do not accept about one and the same thing.",
+            "bn": "'লান তুকবালা তাওবাতুহুম' কথাটিকে কুরতুবী বলেন মুশকিল, অর্থাৎ জটিল জায়গা। কারণটাও বলেন: ৪২:২৫ আয়াতে আল্লাহই তাঁর বান্দাদের তওবা কবুল করেন এবং গুনাহ মাফ করেন। বাগাভীও একই প্রশ্ন তোলেন। তাবারীও সূরা শূরার ওই আয়াতটিই আনেন, আর সবচেয়ে জোর দিয়ে ধরেন। তিনি লেখেন, একই জিনিস সম্পর্কে আল্লাহ 'কবুল করি' আবার 'কবুল করি না' বলবেন, এ অসম্ভব।"
+          },
+          {
+            "en": "So the two must concern different things. Disbelief after belief, he argues, is itself one of the sins whose repentance Allah promised to accept, and he quotes 3:89 as the promise. What is refused must then be something else: repentance from the sins they piled on top, offered while the disbelief itself is kept. Abu l-'Aliya, whom he cites, puts it in a line: they repented of some of it, and did not repent of the root.",
+            "bn": "তাহলে দুটো কথা দুই জিনিস নিয়ে। তাবারীর যুক্তি, ঈমানের পর কুফরীও সেই গুনাহগুলোর একটি, যার তওবা কবুল করার ওয়াদা আল্লাহ দিয়েছেন। ওয়াদার দলিল হিসেবে তিনি ৩:৮৯ উদ্ধৃত করেন। কাজেই যা কবুল হয় না, তা অন্য কিছু: কুফরী আঁকড়ে রেখে তার উপর জমানো গুনাহগুলো থেকে তওবা। তিনি আবুল আলিয়াকে উদ্ধৃত করেন, যাঁর এক লাইনে পুরো কথাটা ধরা পড়ে: তারা কিছু জিনিস থেকে তওবা করেছে, কিন্তু মূল থেকে তওবা করেনি।"
+          },
+          {
+            "en": "At-Tabari does not leave the refusal hanging. It lasts, he says, as long as the person stays in his disbelief, and he adds the other half at once: if he repents of his shirk and his disbelief and sets things right, then Allah is, as He has described Himself, Forgiving, Merciful. Those closing names are the ones that end 3:89. On his reading the two verses are a single teaching seen from two sides.",
+            "bn": "কবুল না হওয়ার কথাটা তাবারী ঝুলিয়ে রাখেন না। তিনি বলেন, এটা ততক্ষণই, যতক্ষণ মানুষটি কুফরীতে রয়ে যায়। সঙ্গে সঙ্গে বাকি অর্ধেকও বলে দেন: সে যদি শিরক ও কুফরী থেকে তওবা করে আর নিজেকে শুধরে নেয়, তবে আল্লাহ যেমন নিজের পরিচয় দিয়েছেন, তিনি ক্ষমাশীল, পরম দয়ালু। ৩:৮৯ শেষ হয়েছে এই দুই নামেই। তাঁর ব্যাখ্যায় দুই আয়াত মিলে একটাই শিক্ষা, শুধু দুই দিক থেকে দেখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refused at the Final Hour",
+          "bn": "অন্তিম মুহূর্তের তওবা"
+        },
+        "p": [
+          {
+            "en": "A larger number answer with time. Al-Hasan, Qatada, 'Ata' al-Khurasani and as-Suddi, all in at-Tabari, say the repentance refused is what is offered when death arrives. Ibn Kathir and the Muyassar explain the verse this way: they kept to disbelief until the end, and turned only then. The proof Ibn Kathir, al-Qurtubi and al-Baghawi bring is 4:18, where repentance is not for those who do evil until death comes to one of them and he says, I repent now. An-Nahhas, in al-Qurtubi, calls this a good view.",
+            "bn": "বেশির ভাগের জবাব সময় দিয়ে। তাবারীর বর্ণনায় হাসান, কাতাদা, আতা আল-খুরাসানী ও সুদ্দী বলেন, যে তওবা কবুল হয় না তা হলো মৃত্যু এসে পড়ার পরের তওবা। ইবন কাসীর ও মুয়াসসারও আয়াতটি এভাবেই বোঝান: তারা শেষ পর্যন্ত কুফরীতে ছিল, ফিরতে চেয়েছে কেবল তখন। দলিল হিসেবে ইবন কাসীর, কুরতুবী ও বাগাভী আনেন ৪:১৮ আয়াত: তওবা তাদের জন্য নয়, যারা মন্দ কাজ করতেই থাকে, আর তাদের একজনের সামনে মৃত্যু এসে গেলে বলে, এখন তওবা করলাম। কুরতুবীর বর্ণনায় নাহহাস একে ভালো মত বলেছেন।"
+          },
+          {
+            "en": "At-Tabari does not accept it as the meaning here. Repentance exists only while a person lives, he says, and Allah promised to accept it as long as souls are in bodies. If a disbeliever accepted Islam the blink of an eye before his soul left, no one, he says, disputes that he would be treated as a Muslim. The disagreement is real, and this article leaves it open. Yet both sides leave the days before that hour untouched, and the living stand in those days.",
+            "bn": "তাবারী এখানে এ অর্থ মানেন না। তিনি বলেন, তওবা হয় কেবল বেঁচে থাকতে, আর দেহে যতক্ষণ প্রাণ আছে ততক্ষণ তা কবুলের ওয়াদা আল্লাহ দিয়েছেন। প্রাণ বেরোনোর এক পলক আগেও কোনো কাফির ইসলাম গ্রহণ করলে তাকে মুসলিম হিসেবেই ধরা হবে, তাঁর কথায় এতে কারও দ্বিমত নেই। মতভেদটা সত্যিকারের, এ প্রবন্ধ তা খোলাই রাখছে। তবে সেই মুহূর্তের আগের দিনগুলো নিয়ে দুই পক্ষের কারও আপত্তি নেই, আর জীবিতরা আছে সেই দিনগুলোতেই।"
+          },
+          {
+            "en": "Al-Qurtubi supports the first view with a narration on how late a servant's repentance is accepted. At-Tirmidhi (3537) grades it hasan gharib, so it is only mentioned here; the reflection on 4:17 discusses it. A sound narration, which no commentary read here ties to this verse, shows hope at a sickbed. In Sahih al-Bukhari (1356) Anas (RA) tells of a sick boy whom the Prophet ﷺ visited and invited to Islam; the boy accepted, and the Prophet ﷺ came out praising Allah. Its wording is under 2:119.",
+            "bn": "প্রথম মতের পক্ষে কুরতুবী একটি বর্ণনা আনেন, বান্দার তওবা কতক্ষণ কবুল হয় সে বিষয়ে। তিরমিযী (৩৫৩৭) একে হাসান গরীব বলেছেন, তাই এখানে শুধু উল্লেখটুকু থাকল। ৪:১৭ আয়াতের আলোচনায় এর কথা আছে। আরেকটি সহীহ বর্ণনা রোগশয্যার পাশেও আশা দেখায়, যদিও এখানে পড়া কোনো তাফসীর তা এ আয়াতের সঙ্গে জোড়েনি। সহীহ বুখারীতে (১৩৫৬) আনাস (রাঃ) এক অসুস্থ বালকের কথা বলেন। নবী ﷺ তাকে দেখতে গিয়ে ইসলামের দাওয়াত দিলেন, সে গ্রহণ করল, আর নবী ﷺ আল্লাহর প্রশংসা করতে করতে বেরিয়ে এলেন। পুরো বর্ণনা আছে ২:১১৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Hand That Closed It",
+          "bn": "দরজাটা কে বন্ধ করল"
+        },
+        "p": [
+          {
+            "en": "Other answers look back instead of forward. Ibn Jurayj reads the refused repentance as their first faith: it will not benefit them, since they left it and died on what came after. Al-Qurtubi has a like view without a name, that disbelief cancelled the repentance they once had. At-Tabari says this has no meaning here, for the verse describes disbelief after belief and mentions no earlier disbelief they had repented of. Al-Qurtubi lists one more: moving from one disbelief to another is not accepted, and turning to Islam is.",
+            "bn": "আরও কিছু জবাব সামনে নয়, পেছনে তাকায়। ইবন জুরাইজের মতে, কবুল না হওয়া তওবাটি তাদের প্রথম ঈমান। তা আর কাজে আসবে না, কারণ তারা সেটা ছেড়ে দিয়ে পরের অবস্থায় মারা গেছে। কুরতুবীও নাম ছাড়া কাছাকাছি একটি মত আনেন: তাদের আগের তওবা কুফরী এসে বাতিল করে দিয়েছে। তাবারী বলেন, এখানে এ কথার কোনো অর্থ হয় না। আয়াত বলছে ঈমানের পরের কুফরীর কথা, তার আগে কোনো কুফরী থেকে তাদের তওবার কথা বলেনি। কুরতুবী আরও একটি মত দেন: এক কুফরী থেকে আরেক কুফরীতে যাওয়া কবুল হয় না, ইসলামে ফিরে এলে কবুল হয়।"
+          },
+          {
+            "en": "As-Sa'di turns from the repentance to the heart that should produce it. They are not given the success to make a repentance that would be accepted, he says, and he cites 6:110, on hearts and eyes being turned, and 61:5: when they swerved, Allah let their hearts swerve. He speaks of someone for whom the signs had been made clear and who left the straight path all the same. Such a person, in his words, worked to cut himself off from his Lord's mercy, and shut the door of repentance upon himself.",
+            "bn": "সা'দী তাকান তওবার দিকে নয়, যে অন্তর থেকে তওবা আসার কথা তার দিকে। তিনি বলেন, কবুল হওয়ার মতো তওবা করার তাওফীকই তাদের দেওয়া হয় না। দলিল আনেন ৬:১১০, যেখানে অন্তর ও দৃষ্টি ঘুরিয়ে দেওয়ার কথা আছে, আর ৬১:৫: তারা যখন বাঁকা পথ ধরল, আল্লাহ তাদের অন্তর বাঁকা করে দিলেন। তিনি বলছেন এমন একজনের কথা, যার সামনে নিদর্শনগুলো স্পষ্ট করে দেওয়া হয়েছিল, তবু সে সরল পথ ছেড়েছে। তাঁর কথায়, এমন মানুষ নিজেই রবের রহমত থেকে নিজেকে ছিন্ন করার চেষ্টা করেছে, আর নিজের উপর তওবার দরজা নিজেই বন্ধ করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eleven Who Chose to Wait",
+          "bn": "অপেক্ষায় থাকা এগারো জন"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi relays a story from al-Kalbi, without a chain. Al-Harith ibn Suwayd, whose return is told in the reflections on 3:87 and 3:89, had come back to Islam, and eleven of his companions stayed behind in Makkah. They said: we will remain in disbelief as long as it suits us, and whenever we want to return, what came down about al-Harith will come down about us. They had heard of the mercy shown to him, and they turned it into a reason to put off their own return.",
+            "bn": "বাগাভী কালবী থেকে একটি কাহিনি আনেন, সনদ ছাড়া। হারিস ইবন সুওয়াইদ ইসলামে ফিরে এসেছিলেন; তাঁর ফেরার কথা আছে ৩:৮৭ ও ৩:৮৯ আয়াতের আলোচনায়। তাঁর ১১ জন সঙ্গী কিন্তু মক্কাতেই রয়ে গেল। তারা বলল: যতদিন ভালো লাগে কুফরীতেই থাকব। যখন ফিরতে মন চাইবে, হারিসের ব্যাপারে যা নেমেছে, আমাদের ব্যাপারেও তা-ই নামবে। হারিসের উপর যে রহমত হয়েছে, তারা সে খবর পেয়েছিল। আর সেটাকেই তারা বানিয়ে নিল নিজেদের ফেরা পিছিয়ে দেওয়ার অজুহাত।"
+          },
+          {
+            "en": "When the Messenger of Allah ﷺ opened Makkah, al-Kalbi says, those of them who entered Islam had their repentance accepted, and 3:91 came down about those who died disbelieving. Qutrub's account, in al-Qurtubi, also has people waiting to see what time would do to Muhammad ﷺ. Theirs was called an unaccepted repentance, it explains, because no resolve in them was sound; and Allah accepts all repentance when the resolve is sound.",
+            "bn": "কালবী বলেন, রাসূলুল্লাহ ﷺ যখন মক্কা বিজয় করলেন, তাদের মধ্যে যারা ইসলামে ঢুকেছে, তাদের তওবা কবুল হয়েছে। আর যারা কাফির অবস্থায় মারা গেছে, তাদের ব্যাপারে নেমেছে ৩:৯১। কুরতুবীর বর্ণনায় কুতরুবের কথাতেও একদল লোক অপেক্ষায় আছে, সময় মুহাম্মাদ ﷺ-এর কী করে তা দেখবে বলে। সেখানে ব্যাখ্যা দেওয়া হয়েছে: তাদের তওবাকে কবুল-না-হওয়া তওবা বলা হলো, কারণ তাদের সংকল্প খাঁটি ছিল না। আর সংকল্প খাঁটি হলে আল্লাহ সব তওবাই কবুল করেন।"
+          },
+          {
+            "en": "Ibn Kathir brings a different occasion from al-Bazzar, through 'Ikrima from Ibn 'Abbas: some people accepted Islam and left it, twice over, then sent to ask about themselves, and this verse came down. An-Nasa'i (4068) has a report from Ibn 'Abbas, also through 'Ikrima, about one man who asked, but it ends at 3:89 and with his return to Islam. The occasions told for 3:90 do not agree with each other, and this article has not confirmed any of them in a hadith collection, so nothing is settled by them.",
+            "bn": "ইবন কাসীর অন্য এক উপলক্ষ আনেন বাযযার থেকে, ইকরিমার সূত্রে ইবন আব্বাসের বর্ণনা। কিছু লোক ইসলাম গ্রহণ করে তা ছেড়ে দেয়, দুবার এমন হয়। তারপর নিজেদের ব্যাপারে জানতে লোক পাঠায়, আর এ আয়াত নামে। নাসাঈতে (৪০৬৮) ইকরিমার সূত্রেই ইবন আব্বাসের আরেকটি বর্ণনা আছে, প্রশ্ন করা একজন মানুষের কথা। তবে সেটি শেষ হয় ৩:৮৯ আয়াতে, আর সেই মানুষটির ইসলামে ফেরায়। ৩:৯০ নিয়ে বলা উপলক্ষগুলো একটি আরেকটির সঙ্গে মেলে না, আর কোনো হাদীস সংকলন থেকে এর কোনোটি এখানে যাচাই করা যায়নি। তাই এ দিয়ে কোনো মীমাংসা হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Astray With Open Eyes",
+          "bn": "দেখে-শুনে পথ হারানো"
+        },
+        "p": [
+          {
+            "en": "The verse closes, wa ula'ika humu d-dallun: and they are the ones astray. At-Tabari explains it as losing a road: they strayed from the way of truth and missed it, in bewilderment and blindness to it. Ibn Kathir says they left the true course for the path of error. As-Sa'di asks what straying could be greater than that of someone who leaves the road with insight, after seeing it.",
+            "bn": "আয়াত শেষ হয় এ কথায়: ওয়া উলাইকা হুমুদ দ্বাল্লূন, আর তারাই পথভ্রষ্ট। তাবারী একে বোঝান রাস্তা হারানোর ছবিতে: দিশেহারা হয়ে, চোখ থাকতে না দেখে তারা সত্যের পথ থেকে সরে গেছে, সে পথ আর পায়নি। ইবন কাসীর বলেন, তারা সঠিক পথ ছেড়ে গোমরাহির রাস্তায় বেরিয়ে গেছে। সা'দী প্রশ্ন করেন, যে মানুষ দেখে-বুঝে রাস্তা ছেড়ে দেয়, তার চেয়ে বড় পথ হারানো আর কার?"
+          },
+          {
+            "en": "The same word, ad-dallun, is on the lips of Ibrahim (AS) in 15:56: who despairs of the mercy of his Lord except those astray? Set beside 3:90, his question guards against a wrong use of it. To read this verse and give up on Allah would be to walk toward the very word it ends on. And 39:53 tells those who have wronged themselves not to despair of Allah's mercy, for Allah forgives all sins. A warning about a false return is no reason to doubt a true one.",
+            "bn": "এই একই শব্দ, দ্বাল্লূন, ১৫:৫৬ আয়াতে ইবরাহীম (আঃ)-এর মুখে আসে: পথভ্রষ্টরা ছাড়া রবের রহমত থেকে আর কে নিরাশ হয়? ৩:৯০-এর পাশে রাখলে তাঁর এই প্রশ্ন আয়াতটিকে ভুলভাবে নেওয়া থেকে বাঁচায়। এ আয়াত পড়ে যে আল্লাহর ব্যাপারে আশা ছেড়ে দেয়, সে তো আয়াতের শেষ শব্দটির দিকেই হাঁটা ধরে। আর ৩৯:৫৩ নিজেদের উপর জুলুম করা বান্দাদের বলে, আল্লাহর রহমত থেকে নিরাশ হয়ো না, আল্লাহ সব গুনাহ মাফ করেন। মিথ্যা ফেরা সম্পর্কে সতর্কবাণী সত্যিকার ফেরা নিয়ে সন্দেহ করার কারণ হতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sorry for the Branches",
+          "bn": "শুধু ডালপালার জন্য আফসোস"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of disbelief, and a believer's sins are not that. Still, Abu l-'Aliya's line about the root can be turned on oneself. A man may ask forgiveness for a sharp word every evening and never look at the contempt it grew from. Someone may regret one dishonest invoice and keep the arrangement that needs it. What the regret has not yet reached is the thing that will produce the next one. Returning means going down to that.",
+            "bn": "আয়াতটি কুফরীর কথা বলছে, মুমিনের গুনাহ সে জিনিস নয়। তবু মূল নিয়ে আবুল আলিয়ার কথাটা নিজের দিকে ফেরানো যায়। কেউ হয়তো প্রতি রাতে একটা কড়া কথার জন্য মাফ চান, অথচ যে তাচ্ছিল্য থেকে কথাটা আসে, সেদিকে একবারও তাকান না। কেউ একটা মিথ্যা বিলের জন্য লজ্জা পান, কিন্তু যে বন্দোবস্ত টিকিয়ে রাখতে ওই বিল লাগে, সেটা রেখে দেন। পরের ভুলটা যেখান থেকে জন্ম নেবে, আফসোস এখনো সেখানে পৌঁছায়নি। ফেরা মানে সেই পর্যন্ত নামা।"
+          },
+          {
+            "en": "The eleven in al-Kalbi's story leave the other question. They were sure a way back would be there whenever they cared to use it, and some of them died before they did. The commentators disagreed about the last hour, but none of them advised waiting for it. With 3:89 a verse behind and breath still in the body, the sensible thing is to return today, with the mind made up, and to begin with whatever has been growing longest.",
+            "bn": "অন্য প্রশ্নটা রেখে যায় কালবীর কাহিনির সেই ১১ জন। তারা নিশ্চিত ছিল, যখন ইচ্ছা হবে ফেরার পথ তখনও থাকবে। তাদের কেউ কেউ ফেরার আগেই মারা গেছে। শেষ মুহূর্ত নিয়ে তাফসীরকারদের মতভেদ আছে, কিন্তু সেই মুহূর্তের জন্য বসে থাকতে কেউ বলেননি। ৩:৮৯ আছে ঠিক এক আয়াত আগে, দেহে নিঃশ্বাসও আছে। তাই বুদ্ধির কাজ হলো আজই ফেরা, মন স্থির করে ফেরা, আর সবচেয়ে বেশি দিন ধরে যা বেড়ে চলেছে তা দিয়েই শুরু করা।"
+          }
+        ]
+      }
+    ]
+  },
   "3:91": {
     "sections": [
       {
