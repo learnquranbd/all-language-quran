@@ -791,6 +791,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "39:8": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Generous Lord, Scant Thanks",
+          "bn": "রবের দান অঢেল, শোকর সামান্য"
+        },
+        "p": [
+          {
+            "en": "The verse before set two roads before people, disbelief and gratitude, and said which of them pleases Allah for His servants (39:7). This verse follows one man along the first. Its thirty-four words move in order: harm touches him, he calls, he is given a favour, he forgets, he sets up rivals to Allah, and he is answered. Everything up to the answer happens inside one life, and the change comes at a single point, when the harm is replaced by a gift.",
+            "bn": "আগের আয়াত মানুষের সামনে দুটি পথ রেখেছে, কুফর আর শোকর। বান্দার জন্য আল্লাহ কোনটিতে খুশি হন, তা-ও বলে দিয়েছে (৩৯:৭)। এ আয়াত প্রথম পথের এক পথিকের পিছু নেয়। ৩৪টি শব্দ এগোয় ধাপে ধাপে। কষ্ট তাকে ছোঁয়, সে ডাকে, নিয়ামত পায়, ভুলে যায়, আল্লাহর সমকক্ষ দাঁড় করায়, শেষে জবাব শোনে। জবাবের আগের সবটুকু ঘটে একটিমাত্র জীবনে। আর মোড় ঘোরে একটি জায়গায়, যখন কষ্টের বদলে তার হাতে আসে দান।"
+          },
+          {
+            "en": "As-Sa'di hears something before the blame. Allah is telling here, he writes, of His generosity to His servant, His kindness and His goodness, and of how little His servant thanks Him. Read that way, the first subject of the verse is the Giver. The man is heard when he calls and is given more than silence in return, although his Lord knows what he will do next. The abridged English Ibn Kathir gives the other half in its heading: remembering Allah in difficulty and then associating others with Him is an aspect of man's disbelief.",
+            "bn": "দোষের কথার আগে সা'দী এখানে আরেকটি কথা শোনেন। তিনি লেখেন, আল্লাহ এখানে জানাচ্ছেন বান্দার প্রতি তাঁর উদারতা, অনুগ্রহ আর সদয় আচরণের কথা, আর বান্দার শোকর কত কম সে কথা। এভাবে পড়লে আয়াতের প্রথম বিষয় দাতা নিজেই। মানুষটি ডাকলে তা শোনা হয়, খালি হাতে ফেরানো হয় না, অথচ এরপর সে কী করবে তার রব তা জানেন। বাকি অর্ধেকটা আছে ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণের শিরোনামে: কষ্টে আল্লাহকে স্মরণ করা, তারপর তাঁর সঙ্গে শরিক করা মানুষের কুফরেরই একটি দিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sickness, Want, or a Storm",
+          "bn": "অসুখ, অভাব, কিংবা ঝড়"
+        },
+        "p": [
+          {
+            "en": "Wa idha massa l-insana durrun: and when harm touches man. At-Tabari spells out the harm as a trial in the body, an illness or an infirmity, or else hardship in a man's living, with strain and tightness. Qatada, in his chain, says pain, trial and hardship. Al-Qurtubi says a hard time of poverty and trial. As-Sa'di lists sickness, poverty, or falling into distress at sea or elsewhere. Nothing in these lists is rare. They are the troubles for which people everywhere have raised their hands.",
+            "bn": "ওয়া ইযা মাসসাল ইনসানা দুররুন: আর যখন মানুষকে কষ্ট ছোঁয়। তাবারী কষ্টটা খুলে বলেন: শরীরের পরীক্ষা, যেমন রোগ বা পঙ্গুত্ব, অথবা জীবিকার টান, খাটুনি আর অনটন। তাঁর সনদে কাতাদা বলেন ব্যথা, পরীক্ষা ও কঠিন অবস্থা। কুরতুবী বলেন অভাব ও পরীক্ষার কঠিন সময়। সা'দী গোনেন রোগ, দারিদ্র্য, অথবা সাগরে বা অন্য কোথাও বিপদে পড়া। এ তালিকার কোনোটিই বিরল নয়। এসব কষ্টেই সব জায়গার মানুষ হাত তুলে এসেছে।"
+          },
+          {
+            "en": "Da'a rabbahu: he calls on his Lord. As-Sa'di gives the reason: the man knows that in this state none can save him but Allah, so he begs, turns to Him and presses his request. Ibn Kathir says he implores Allah alone, with no partner beside Him, and sets 17:67 next to the verse, where those in danger at sea lose sight of every other name they call upon. None of the commentaries read here faults this prayer. The blame falls on what he does after it is answered.",
+            "bn": "দা'আ রাব্বাহূ: সে তার রবকে ডাকে। কেন ডাকে, সা'দী তা বলেন। সে জানে, এ অবস্থায় আল্লাহ ছাড়া কেউ তাকে বাঁচাতে পারবে না। তাই সে মিনতি করে, তাঁর দিকে ফেরে, বারবার চাইতে থাকে। ইবন কাসীর বলেন, সে কাকুতি জানায় একা আল্লাহর কাছে, যাঁর কোনো শরিক নেই। পাশে তিনি রাখেন ১৭:৬৭ আয়াত, যেখানে সাগরে বিপন্ন মানুষের মন থেকে আর যত নাম তারা ডাকত, সব হারিয়ে যায়। এখানে পড়া কোনো তাফসীর এই দু'আকে দোষ দেয় না। দোষ তার পরের আচরণে, দু'আ কবুল হওয়ার পর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Munib: Calling While Returning",
+          "bn": "মুনীব: ডাকতে ডাকতে ফেরা"
+        },
+        "p": [
+          {
+            "en": "Muniban ilayh: turning back to Him. At-Tabari gives the word its full weight. The man repents of the disbelief he was upon before, and of giving gods and idols a share in his worship, and he goes back to obeying Allah. Al-Qurtubi describes him as returning, humbled and obedient, seeking His help to remove the hardship. Qatada and al-Baghawi bring out the cry for help. So by these glosses hardship did more than make him speak. It turned him round, and for that while he faced the right way.",
+            "bn": "মুনীবান ইলাইহি: তাঁর দিকে ফিরে এসে। তাবারী শব্দটির পুরো ওজন ধরেন। আগে সে যে কুফরে ছিল, ইবাদতে যে উপাস্য ও মূর্তিদের ভাগ দিত, তা থেকে তওবা করে সে আল্লাহর আনুগত্যে ফিরে আসে। কুরতুবীর বর্ণনায় সে ফিরছে বিনীত ও অনুগত হয়ে, কষ্ট সরাতে তাঁর সাহায্য চেয়ে। কাতাদা ও বাগাভী তুলে ধরেন সাহায্যের জন্য তার আর্তি। এসব ব্যাখ্যায় কষ্ট তাকে দিয়ে শুধু কথা বলায়নি, তার মুখটাই ঘুরিয়ে দিয়েছে। ওই সময়টুকু সে ঠিক দিকেই মুখ করে ছিল।"
+          },
+          {
+            "en": "The same verb of turning returns twice later in the surah, and there nobody is waiting for trouble. In 39:17 good news is given to those who kept away from false objects of worship and turned to Allah. In 39:54 the call goes out to everyone who has wronged himself: turn to your Lord and submit to Him before the punishment comes. Set beside them, the man of this verse is not blamed for having turned. He knew the way back and had walked it. He did not stay.",
+            "bn": "ফেরার এই একই ক্রিয়া সূরায় পরে আরও দুবার আসে, আর সেখানে কেউ বিপদের অপেক্ষায় বসে নেই। ৩৯:১৭ আয়াতে সুসংবাদ তাদের জন্য, যারা মিথ্যা উপাস্য থেকে দূরে থেকেছে আর আল্লাহর দিকে ফিরেছে। ৩৯:৫৪ আয়াতে ডাক আসে নিজের উপর জুলুম করা সব মানুষের কাছে: আযাব আসার আগেই রবের দিকে ফেরো, তাঁর কাছে নত হও। এ দুটির পাশে রাখলে বোঝা যায়, ফিরে আসার জন্য এ মানুষটিকে দোষ দেওয়া হয়নি। ফেরার পথ সে চিনত, সে পথে হেঁটেছেও। শুধু টিকে থাকেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Handed Over as His Own",
+          "bn": "নিজের করে হাতে তুলে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Thumma idha khawwalahu ni'matan minhu: then when He bestows on him a favour from Himself. At-Tabari says the Arabs use khawwala of anyone who gives another person wealth or anything else. Al-Qurtubi adds ownership to the giving: khawwalaka-llahu sh-shay'a means that Allah made you the owner of the thing. He sets beside it the noun khawal, a man's retinue, those who attend him. So the favour is no brief loan of relief. It is placed in the man's hand as something he may call his.",
+            "bn": "সুম্মা ইযা খাওওয়ালাহূ নি'মাতাম মিনহু: তারপর যখন তিনি নিজের পক্ষ থেকে তাকে কোনো নিয়ামত দান করেন। তাবারী বলেন, কেউ কাউকে সম্পদ বা অন্য কিছু দিলে আরবরা খাওওয়ালা বলে। কুরতুবী দেওয়ার সঙ্গে মালিকানাও যোগ করেন। আল্লাহ তোমাকে জিনিসটি খাওওয়ালা করেছেন মানে তিনি তোমাকে তার মালিক বানিয়েছেন। পাশে তিনি আনেন খাওয়াল শব্দটি, অর্থাৎ কারও পরিচারক ও সঙ্গী দল। তাই এ নিয়ামত দুদিনের ধার দেওয়া স্বস্তি নয়। মানুষটির হাতে তা এমনভাবে দেওয়া হয় যে সে একে নিজের বলতে পারে।"
+          },
+          {
+            "en": "What is the favour? At-Tabari says well-being: Allah removed the harm and gave him health in place of sickness and ease in place of hardship. As-Suddi, in his chain, says well-being or some good. As-Sa'di finds the gift in the removal of the harm and distress itself. Perhaps the danger lies here. A thing that has become mine stops looking like a thing that was given. The verse answers that with a single word, minhu, from Him, and the reflection on 39:49 follows what such a man says when he leaves that word out.",
+            "bn": "নিয়ামতটি কী? তাবারী বলেন আফিয়াত, অর্থাৎ ভালো থাকা। আল্লাহ কষ্ট সরিয়ে দিলেন, রোগের বদলে দিলেন স্বাস্থ্য, কঠিন অবস্থার বদলে সচ্ছলতা। তাঁর সনদে সুদ্দী বলেন আফিয়াত অথবা কোনো কল্যাণ। সা'দীর কাছে কষ্ট আর বিপদ সরে যাওয়াটাই সেই দান। বিপদ হয়তো এখানেই। যা আমার হয়ে গেছে, তাকে আর কারও দেওয়া জিনিস বলে মনে হয় না। আয়াত এর জবাব দেয় এক শব্দে: মিনহু, তাঁর পক্ষ থেকে। এই শব্দটি বাদ দিয়ে এমন মানুষ কী বলে, তা আছে ৩৯:৪৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgot What, Exactly?",
+          "bn": "আসলে কী ভুলল সে?"
+        },
+        "p": [
+          {
+            "en": "Nasiya ma kana yad'u ilayhi min qabl: he forgets what he used to call for, or Him on whom he used to call, before. Everything turns on ma. At-Tabari allows two constructions. In the first, ma means Him on whom, and the man has left Allah Himself; he compares the ma of 109:3, used of Allah, and that of 4:3, used of women. Al-Qurtubi gives this sense first: he forgot his Lord, on whom he used to call to remove the harm.",
+            "bn": "নাসিয়া মা কানা ইয়াদ'ঊ ইলাইহি মিন কাবল: আগে যার জন্য ডাকত, কিংবা যাঁকে ডাকত, তা সে ভুলে যায়। সবকিছু নির্ভর করে মা শব্দটির উপর। তাবারী দুটি গঠনের সুযোগ দেখান। প্রথমটিতে মা মানে যাঁকে, অর্থাৎ মানুষটি স্বয়ং আল্লাহকেই ছেড়ে দিয়েছে। নজির হিসেবে তিনি আনেন ১০৯:৩ আয়াতের মা, যা আল্লাহর জন্য এসেছে, আর ৪:৩ আয়াতের মা, যা নারীদের জন্য এসেছে। কুরতুবী এ অর্থটিই প্রথমে দেন: কষ্ট দূর করতে যে রবকে সে ডাকত, তাঁকেই ভুলে গেছে।"
+          },
+          {
+            "en": "In the second construction ma turns the verb into a noun, and what he left is the calling itself. That is how at-Tabari first paraphrases the clause: he gave up the prayer he used to make to Allah before his harm was removed. Al-Qurtubi reports it as another view, and Ibn Kathir and al-Muyassar explain the verse this way, that in comfort he forgets his supplication. A third answer comes from al-Baghawi and as-Sa'di: he forgot the harm, the very trouble for whose removal he had called on Allah.",
+            "bn": "দ্বিতীয় গঠনে মা ক্রিয়াকে বিশেষ্য বানিয়ে দেয়, তখন সে যা ছেড়েছে তা হলো ডাকাটাই। বাক্যটির ব্যাখ্যায় তাবারী প্রথমে এ কথাই বলেন: কষ্ট সরানোর আগে সে আল্লাহর কাছে যে দু'আ করত, তা ছেড়ে দিয়েছে। কুরতুবী এটি আনেন আরেকটি মত হিসেবে। ইবন কাসীর ও মুয়াসসারের ব্যাখ্যাও এ রকম, সুখের সময় সে নিজের দু'আ ভুলে যায়। তৃতীয় উত্তর বাগাভী ও সা'দীর: সে ভুলেছে কষ্টটাকেই, যে বিপদ সরাতে সে আল্লাহকে ডেকেছিল।"
+          },
+          {
+            "en": "His Lord, his prayer, or his pain: the commentators keep these apart, and this article does not choose between them. In a life they tend to go together. Someone who no longer remembers how bad the night was sees little reason to keep up the prayer he made in it, and where the prayer has stopped, the One it was addressed to is soon out of mind. That order is a reader's reflection and not a report. The verse names one forgetting and leaves room for all three.",
+            "bn": "রব, দু'আ, নাকি যন্ত্রণা? তাফসীরকারেরা তিনটিকে আলাদা রাখেন, আর এ প্রবন্ধ কোনোটিকে বেছে নেয় না। তবে জীবনে এগুলো প্রায়ই একসঙ্গে চলে। রাতটা কত কঠিন ছিল, যার আর মনে নেই, সে রাতের দু'আ ধরে রাখার তাগিদও তার থাকে না। আর দু'আ যেখানে থেমে গেছে, যাঁর কাছে দু'আ করা হতো তিনিও অল্প দিনেই মন থেকে সরে যান। এই ধারাক্রম একজন পাঠকের ভাবনা, কোনো বর্ণনা নয়। আয়াত ভুলে যাওয়ার কথা বলেছে একবার, আর তিনটি অর্থেরই জায়গা রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left, Not Lost From Memory",
+          "bn": "ভুলোমন নয়, ছেড়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Was it a lapse of memory? As-Suddi, in at-Tabari's chain, glosses nasiya as taraka, he left, and adds that this concerns the disbeliever in particular. Al-Baghawi gives the same one-word gloss. So the verb describes something put down. Ibn Kathir compares 10:12, where a man calls on Allah lying, sitting and standing, and once the harm is lifted passes on as though he had never called. As-Sa'di echoes that wording here, and adds that the man carried on with the shirk he had before.",
+            "bn": "এটা কি স্মৃতির ভুল? তাবারীর সনদে সুদ্দী নাসিয়া শব্দের অর্থ করেন তারাকা, সে ছেড়ে দিয়েছে। সঙ্গে বলেন, কথাটি বিশেষভাবে কাফিরের ব্যাপারে। বাগাভীও একই এক শব্দে অর্থ করেন। তাহলে ক্রিয়াটি এমন কিছুর কথা বলে, যা হাত থেকে নামিয়ে রাখা হয়েছে। ইবন কাসীর তুলনা টানেন ১০:১২ আয়াতের সঙ্গে। সেখানে মানুষ শুয়ে, বসে, দাঁড়িয়ে আল্লাহকে ডাকে, আর কষ্ট সরে গেলে এমনভাবে চলে যায় যেন কখনো ডাকেইনি। সা'দী এখানে সে কথারই প্রতিধ্বনি করেন, আর বলেন, লোকটি তার আগের শিরকেই চলতে থাকে।"
+          },
+          {
+            "en": "This matters for an anxious reader. A believer whose prayers grow shorter after a hard month, and who notices it with regret, has not done what this verse describes, for the man here leaves his Lord and sets up others beside Him. Still, the first step is one a believer can recognise and turn back from. At-Tirmidhi records a narration about supplicating in times of ease (3382) and grades it gharib, so it is only mentioned here. None of the commentaries read for this verse attaches a hadith to it.",
+            "bn": "দুশ্চিন্তায় ভোগা পাঠকের জন্য কথাটা জরুরি। কঠিন একটা মাস পেরিয়ে কোনো মুমিনের দু'আ ছোট হয়ে এল, আর তা টের পেয়ে তাঁর খারাপ লাগল। আয়াত যা বলছে, তিনি তা করেননি। কারণ এখানকার মানুষটি রবকে ছেড়ে তাঁর পাশে অন্যদের দাঁড় করায়। তবু প্রথম পা-টা মুমিনেরও চেনা, আর সেখান থেকে ফেরাও যায়। সুখের সময়ে দু'আ করা নিয়ে তিরমিযী একটি বর্ণনা এনেছেন (৩৩৮২) এবং তাকে গরীব বলেছেন, তাই এখানে শুধু উল্লেখ করা হলো। এ আয়াতের জন্য পড়া কোনো তাফসীর এর সঙ্গে কোনো হাদীস যুক্ত করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom He Put in That Place",
+          "bn": "সেই জায়গায় যাদের বসাল"
+        },
+        "p": [
+          {
+            "en": "Wa ja'ala lillahi andadan: and he sets up rivals to Allah. At-Tabari reports two views of who they are. As-Suddi says they are men, obeyed in disobedience to Allah; al-Qurtubi relays from him, men on whom they rely in all their affairs. Others say idols, and al-Baghawi and al-Qurtubi give that first. At-Tabari prefers it, since the passage reproaches them for worshipping idols: the man obeyed Satan in that worship, and so the idols became his rivals to Allah. The word itself is explained in the reflection on 2:22.",
+            "bn": "ওয়া জা'আলা লিল্লাহি আনদাদান: আর সে আল্লাহর সমকক্ষ দাঁড় করায়। তারা কারা, তা নিয়ে তাবারী দুটি মত আনেন। সুদ্দী বলেন, তারা মানুষ, আল্লাহর নাফরমানিতে যাদের কথা মানা হয়। কুরতুবী তাঁর থেকে আনেন, এমন মানুষ যাদের উপর তারা সব কাজে ভরসা করে। অন্যরা বলেন মূর্তি, বাগাভী ও কুরতুবী এ কথাই আগে বলেন। তাবারী একেই প্রাধান্য দেন, কারণ এখানে প্রসঙ্গ মূর্তিপূজার ভর্ৎসনা। লোকটি সে পূজায় শয়তানের কথা মেনেছে, তাই মূর্তিগুলো হয়ে গেছে তার দাঁড় করানো সমকক্ষ। শব্দটির ব্যাখ্যা আছে ২:২২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Li-yudilla 'an sabilihi: to lead astray from His way. At-Tabari says: to move away from Allah's oneness whoever wanted to affirm it and enter Islam. Al-Qurtubi says: so that the ignorant will follow his example. As-Sa'di hears both the man and his followers in it, because leading others astray grows out of being astray oneself. The two readings of this phrase are treated at 14:30. A sound narration in al-Bukhari (4497) warns against dying while calling on a rival to Allah; it is not tied to this verse, and its wording is at 28:64.",
+            "bn": "লিইউদিল্লা আন সাবীলিহি: তাঁর পথ থেকে সরিয়ে দিতে। তাবারী বলেন, যে আল্লাহকে এক বলে মানতে ও ইসলামে আসতে চায়, তাকে তা থেকে সরানোর জন্য। কুরতুবী বলেন, যাতে অজ্ঞ লোকেরা তার দেখাদেখি চলে। সা'দী এতে মানুষটি ও তার অনুসারী দুই পক্ষকেই শোনেন। কারণ অন্যকে পথ ভোলানো আসে নিজে পথ হারানো থেকেই। বাক্যাংশটির দুই পাঠ নিয়ে কথা আছে ১৪:৩০ আয়াতের আলোচনায়। বুখারীর একটি সহীহ বর্ণনা (৪৪৯৭) আল্লাহর সমকক্ষ কাউকে ডাকতে ডাকতে মারা যাওয়া থেকে সাবধান করে। সেটি এ আয়াতের সঙ্গে যুক্ত নয়, তার ভাষ্য আছে ২৮:৬৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enjoyment With an End Date",
+          "bn": "যে ভোগের শেষ তারিখ আছে"
+        },
+        "p": [
+          {
+            "en": "Qul tamatta' bi-kufrika qalilan: say, enjoy your disbelief a little. The form is a command, and no commentator read here takes it as permission. At-Tabari calls it a warning and a threat from Allah; al-Qurtubi, a command of threat, for the enjoyment of this world is little; Ibn Kathir, a severe threat and a firm warning, like 14:30 and 31:24. At-Tabari and al-Muyassar measure the little: until your term is complete and death comes to you. Innaka min ashabi n-nar: you are of the companions of the Fire.",
+            "bn": "কুল তামাত্তা' বিকুফরিকা কালীলান: বলো, তোমার কুফর নিয়ে অল্প কিছুদিন ভোগ করে নাও। বাক্যটি আদেশের, কিন্তু এখানে পড়া কোনো তাফসীরকার একে অনুমতি ধরেন না। তাবারী একে বলেন আল্লাহর পক্ষ থেকে হুঁশিয়ারি ও হুমকি। কুরতুবী বলেন হুমকির আদেশ, কারণ দুনিয়ার ভোগ অল্পই। ইবন কাসীর বলেন কঠোর হুমকি ও জোরালো সতর্কবাণী, ১৪:৩০ ও ৩১:২৪ আয়াতের মতো। সেই অল্পের মাপ দেন তাবারী ও মুয়াসসার: তোমার মেয়াদ পূর্ণ হয়ে মৃত্যু আসা পর্যন্ত। ইন্নাকা মিন আসহাবিন নার: তুমি আগুনের অধিবাসীদের একজন।"
+          },
+          {
+            "en": "As-Sa'di says that what he enjoys will not avail him when the end is the Fire, and sets beside it 26:205 to 26:207, on people given years of enjoyment. Yet the warning is spoken to a man who is still alive to hear it. The same surah later tells those who have wronged themselves not to despair of Allah's mercy (39:53), and calls them to turn to their Lord before the punishment comes (39:54). A threat delivered in time leaves the listener something to do about it.",
+            "bn": "সা'দী বলেন, পরিণাম যখন আগুন, তখন এ ভোগ তার কোনো কাজে আসবে না। পাশে তিনি আনেন ২৬:২০৫ থেকে ২৬:২০৭, যেখানে বছরের পর বছর ভোগ করতে দেওয়া মানুষের কথা আছে। তবু হুঁশিয়ারিটা যাকে শোনানো হচ্ছে, সে এখনো বেঁচে আছে, শুনতে পাচ্ছে। এই সূরাই পরে নিজের উপর জুলুম করা মানুষকে বলে আল্লাহর রহমত থেকে নিরাশ না হতে (৩৯:৫৩), আর আযাব আসার আগে রবের দিকে ফিরতে ডাকে (৩৯:৫৪)। সময় থাকতে যে হুমকি আসে, তা শ্রোতার হাতে কিছু করার সুযোগও রেখে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A State, Not a Surname",
+          "bn": "কারও নাম নয়, একটা অবস্থা"
+        },
+        "p": [
+          {
+            "en": "Who is this man? Al-Baghawi lists three answers. It is said the verse came down about 'Utba ibn Rabi'a; Muqatil said about Abu Hudhayfa ibn al-Mughira al-Makhzumi; and it is said to be general, for every disbeliever. He gives no chain for the names and does not choose. Al-Qurtubi says simply that man here means the disbeliever. Ibn Kathir has the words addressed to whoever has this state, this way and this course, and as-Sa'di speaks of Allah's servant and how little he thanks.",
+            "bn": "কে এই মানুষ? বাগাভী তিনটি উত্তর দেন। বলা হয়, আয়াতটি নাযিল হয়েছে উতবা ইবন রাবীআর ব্যাপারে। মুকাতিল বলেন, আবু হুযাইফা ইবনুল মুগীরা আল-মাখযূমীর ব্যাপারে। আবার বলা হয়, কথাটি প্রত্যেক কাফিরের জন্য সাধারণ। নামগুলোর কোনো সনদ তিনি দেন না, কোনোটি বেছেও নেন না। কুরতুবী শুধু বলেন, এখানে মানুষ মানে কাফির। ইবন কাসীরের মতে কথাটা তাকে বলা, যার অবস্থা, পথ ও চলন এ রকম। আর সা'দী বলেন আল্লাহর বান্দার কথা, তার শোকর কত কম সে কথা।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a man who leaves the Lord who rescued him and sets up rivals to Him. It licenses nothing against any living person or community. The sentence about the Fire is Allah's, given to His Prophet ﷺ to deliver, and nobody may aim it at a neighbour whose prayers seem to have stopped. We do not see what passes between another person and his Lord, and a stranger's good fortune tells us nothing about his end.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতে যা আছে, আয়াত তা-ই বর্ণনা করে: এমন একজন মানুষ, যে তার উদ্ধারকারী রবকে ছেড়ে তাঁর সমকক্ষ দাঁড় করায়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। আগুনের কথাটি আল্লাহর, তিনি তা পৌঁছে দিতে বলেছেন তাঁর নবী ﷺ-কে। যে প্রতিবেশীর দু'আ থেমে গেছে বলে মনে হয়, তার দিকে এ বাক্য ছুড়ে দেওয়ার অধিকার কারও নেই। অন্য মানুষ আর তার রবের মধ্যে কী চলে, আমরা তা দেখি না। কারও সচ্ছলতা দেখে তার পরিণামও জানা যায় না।"
+          },
+          {
+            "en": "The next verse sets someone else beside him, who stands and prostrates through the hours of the night, and 39:9 has its own reflection. Between the two the reader can look at one plain thing, the week after the relief. Write down what you asked for when it was hard. When it comes, keep the same prayer time and change only the words, from asking to thanking, and then ask for the next need as well. The voice that called in the dark is then still calling when it is light.",
+            "bn": "পরের আয়াত তার পাশে দাঁড় করায় আরেকজনকে, যে রাতের প্রহরে প্রহরে সিজদা করে আর দাঁড়িয়ে থাকে। ৩৯:৯ আয়াতের আলাদা আলোচনা আছে। এ দুজনের মাঝখানে দাঁড়িয়ে পাঠক একটা সাদামাটা জিনিস দেখতে পারেন: স্বস্তি আসার পরের সপ্তাহটা। কষ্টের সময় কী চেয়েছিলেন, লিখে রাখুন। তা পেয়ে গেলে দু'আর সময়টা একই রাখুন, বদলান শুধু কথা। চাওয়ার জায়গায় আসুক শোকর, তারপর পরের প্রয়োজনটাও তাঁকেই বলুন। তাহলে অন্ধকারে যে কণ্ঠ ডেকেছিল, আলো ফুটলেও তা থামবে না।"
+          }
+        ]
+      }
+    ]
+  },
   "39:9": {
     "sections": [
       {

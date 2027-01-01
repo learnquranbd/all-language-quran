@@ -76401,6 +76401,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A craving can make you as deaf as drink does. Let a sober voice reach you early, and when advice irritates you most, stop and listen to it first.",
     "lessonBn": "লালসাও মদের মতোই মানুষকে বধির করে দেয়। সময় থাকতে সুস্থ কণ্ঠের কথা কানে তুলুন, আর যে উপদেশে সবচেয়ে বেশি বিরক্তি লাগে, থেমে আগে সেটাই শুনুন।"
+  },
+  "39:8": {
+    "reflectionEn": "There is a voice I use only in trouble. When the test result is late or the money has run out, I call on my Lord, and I mean it. Then the result is clear, the money comes, and within days that voice is gone. This verse follows such a man past the point where most stories end. He is given a gift from Allah, he leaves behind the prayer he used to make, and he sets others in the place that belongs to Allah alone. What he is told is a severe warning, and deciding whom it fits is not my task. My task is nearer. What was I begging for last year, and how often have I called on Him since it came?",
+    "reflectionBn": "একটা কণ্ঠ আছে, যা আমার শুধু বিপদেই বের হয়। পরীক্ষার রিপোর্ট আসতে দেরি হচ্ছে, কিংবা হাতের টাকা ফুরিয়ে গেছে, তখন আমি রবকে ডাকি, মন থেকেই ডাকি। তারপর রিপোর্ট ভালো আসে, টাকাও আসে, আর কয়েক দিনের মধ্যে সেই কণ্ঠ থেমে যায়। বেশির ভাগ গল্প যেখানে শেষ, আয়াতটি এমন এক মানুষের পিছু নেয় তারও পরে। সে আল্লাহর কাছ থেকে নিয়ামত পায়, আগের সেই দু'আ ছেড়ে দেয়, আর যে জায়গা একা আল্লাহর, সেখানে অন্যদের বসায়। তাকে যা বলা হয়, তা কঠিন হুঁশিয়ারি। সে কথা কার বেলায় খাটে, তা ঠিক করা আমার কাজ নয়। আমার কাজ আরও কাছের। গত বছর আমি কী চেয়ে কাঁদছিলাম? আর তা পাওয়ার পর তাঁকে কতবার ডেকেছি?",
+    "pointsEn": [
+      "Which prayer did I make every day in a hard time and then stop making once the hardship passed?",
+      "What do I have today that I once begged Allah for, and when did I last thank Him for it?",
+      "When relief reached me, whom or what did I credit first?",
+      "Is there anyone whose approval I follow even when it takes me into what Allah has forbidden?",
+      "If someone copied the way I live in my easy months, would it bring them nearer to Allah or take them further away?"
+    ],
+    "pointsBn": [
+      "কঠিন সময়ে কোন দু'আটা আমি রোজ করতাম, আর কষ্ট কেটে যেতেই ছেড়ে দিয়েছি?",
+      "একদিন আল্লাহর কাছে কেঁদে চেয়েছিলাম, এমন কী কী আজ আমার হাতে আছে? শেষ কবে তার শোকর করেছি?",
+      "স্বস্তি আসার পর আমি প্রথম কৃতিত্ব দিয়েছি কাকে, বা কোন জিনিসকে?",
+      "এমন কেউ কি আছে, যাকে খুশি রাখতে আমি আল্লাহর নিষেধ করা কাজেও পা বাড়াই?",
+      "আমার সুখের দিনগুলোর চালচলন কেউ যদি অনুসরণ করে, সে কি আল্লাহর কাছে আসবে, নাকি আরও দূরে সরে যাবে?"
+    ],
+    "lessonEn": "When relief comes, keep calling on the One you called in hardship: name the gift as His, thank Him for it, and give no one else His place.",
+    "lessonBn": "স্বস্তি এলে তাঁকেই ডাকতে থাকুন, যাঁকে কষ্টের দিনে ডেকেছিলেন। নিয়ামতটি যে তাঁরই দেওয়া তা স্বীকার করুন, শোকর করুন, আর তাঁর জায়গায় কাউকে বসাবেন না।"
   }
 };
 
