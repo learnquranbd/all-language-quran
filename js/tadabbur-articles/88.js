@@ -311,6 +311,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "88:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "First the Drink, Then This",
+          "bn": "পানীয়ের পর এবার খাবার"
+        },
+        "p": [
+          {
+            "en": "Laysa lahum ta'amun illa min dari': they have no food except from dari'. Al-Qurtubi and al-Baghawi both notice the order. The drink of these people was mentioned in 88:5, a boiling spring, and now their food is mentioned. Al-Qurtubi takes lahum, for them, to mean the people of the Fire. At-Tabari ties the word to what came before it: the people of the humbled, labouring, weary faces of 88:2 and 88:3 will have no food on the Day of Resurrection except what they are given of dari'.",
+            "bn": "লাইসা লাহুম তাআমুন ইল্লা মিন দারী': দারী' ছাড়া তাদের কোনো খাবার নেই। কুরতুবী ও বাগাভী দুজনেই ক্রমটা খেয়াল করেছেন। ৮৮:৫ আয়াতে এসেছে এদের পানীয়ের কথা, ফুটন্ত এক ঝরনা। এবার এল খাবারের কথা। লাহুম, অর্থাৎ 'তাদের জন্য', বলতে কুরতুবী বোঝেন জাহান্নামবাসীদের। তাবারী শব্দটিকে জুড়ে দেন আগের কথার সঙ্গে। ৮৮:২ ও ৮৮:৩ আয়াতে যাদের মুখ অবনত, খেটে চলা আর ক্লান্ত, কিয়ামতের দিন তাদের খাবার বলতে থাকবে শুধু সেই দারী', যা তাদের খেতে দেওয়া হবে।"
+          },
+          {
+            "en": "The fire and the spring are followed in the reflection on 88:4, and the other faces, soft with bliss, in the one on 88:8. What is new here is one word, dari', which the Qur'an uses only in this verse. The next verse says only what the food fails to do: it neither nourishes nor avails against hunger. As-Sa'di reads the two verses together. Food is wanted for one of two things, he says, to still hunger and remove its pain, or to put flesh on a wasted body, and this food does neither.",
+            "bn": "আগুন আর ঝরনার কথা আছে ৮৮:৪ আয়াতের আলোচনায়, আর সুখে কোমল অন্য মুখগুলোর কথা ৮৮:৮ আয়াতের আলোচনায়। এখানে নতুন কেবল একটি শব্দ, দারী'। কুরআনে শব্দটি এসেছে শুধু এই আয়াতে। পরের আয়াত শুধু জানায়, এ খাবার কী পারে না: শরীর পুষ্ট করে না, ক্ষুধাও মেটায় না। সা'দী দুই আয়াত একসঙ্গে পড়েন। তাঁর কথায়, মানুষ খাবার চায় দুটির একটির জন্য। হয় ক্ষুধা মিটিয়ে তার কষ্ট দূর করতে, নয়তো শুকিয়ে যাওয়া শরীরে মাংস লাগাতে। এ খাবারে দুটির কোনোটিই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Bush, Two Seasons",
+          "bn": "এক ঝোপ, দুই মৌসুম"
+        },
+        "p": [
+          {
+            "en": "Dari' among the Arabs, at-Tabari says, is a plant called shibriq. The people of the Hijaz call it dari' once it dries, others go on calling it shibriq, and it is poison. He reports the answer shibriq from Ibn 'Abbas (RA), 'Ikrimah, Mujahid, Qatadah and Sharik ibn 'Abd Allah. 'Ikrimah describes it: a thorny bush that hugs the ground, named shibriq by Quraysh in spring and dari' when its stalk withers. Ibn Kathir has Qatadah give the same two seasons, spring and summer, and adds Abu al-Jawza' to those who said it.",
+            "bn": "তাবারী বলেন, আরবদের কাছে দারী' হলো শিবরিক নামের এক গাছ। শুকিয়ে গেলে হিজাযের লোকেরা একে বলে দারী', অন্যরা শিবরিকই বলে। আর তা বিষ। শিবরিক উত্তরটি তিনি বর্ণনা করেন ইবন আব্বাস (রাঃ), ইকরিমা, মুজাহিদ, কাতাদা ও শারীক ইবন আবদুল্লাহ থেকে। ইকরিমা গাছটির চেহারাও বলে দেন: মাটির গায়ে লেগে থাকা কাঁটাঝোপ। বসন্তে কুরাইশ একে ডাকত শিবরিক, আর ডাল শুকিয়ে এলে দারী'। ইবন কাসীরও কাতাদার মুখে একই দুই মৌসুমের কথা আনেন, বসন্ত আর গ্রীষ্ম। যাঁরা এ মত দিয়েছেন, তাঁদের মধ্যে তিনি আবুল জাওযার নামও যোগ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi, from 'Ikrimah and Mujahid, adds what the dried plant is like: no beast goes near it or grazes on it, it is a deadly poison, and it is the foulest of foods. Most commentators, he says, hold this view. He supports it with poetry. In a line of Abu Dhu'ayb the juicy shibriq is grazed until it withers and becomes dari'. A second line, from a poet he calls al-Hudhali, speaks of camels and the misery of their pasture, kept on broken dari' until all are gaunt. The first listeners, then, could have pictured it at once.",
+            "bn": "শুকনো গাছটি কেমন, কুরতুবী তা ইকরিমা ও মুজাহিদ থেকে জানান। কোনো পশু এর কাছে ঘেঁষে না, এতে চরেও না। এটি মারাত্মক বিষ, আর সবচেয়ে জঘন্য খাবার। তাঁর কথায়, অধিকাংশ তাফসীরকার এ মতই ধরেছেন। পক্ষে তিনি কবিতাও আনেন। আবু যুওয়াইবের এক পঙ্‌ক্তিতে রসালো শিবরিক চরে খাওয়া হয়, শেষে তা শুকিয়ে দারী' হয়ে যায়। আরেক কবি, যাঁকে তিনি হুযালী বলে উল্লেখ করেন, বলেন উট আর তাদের বেহাল চারণভূমির কথা। ভাঙাচোরা দারী'র মধ্যে আটকে থেকে সব কটি উট হাড্ডিসার। বোঝা যায়, নামটি শুনেই প্রথম শ্রোতাদের চোখে একটা চেনা ছবি ভেসে উঠতে পারত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fire, Stones or Sea Wrack",
+          "bn": "আগুন, পাথর, না সাগরের আগাছা"
+        },
+        "p": [
+          {
+            "en": "Not everyone stopped at the shibriq. Through 'Ali ibn Abi Talhah, at-Tabari and Ibn Kathir report another answer from Ibn 'Abbas (RA): trees of fire. Al-Qurtubi's version adds that if it were in this world it would burn the earth and all that is on it. Ibn Zayd, in at-Tabari, keeps both pictures and gives each its place. In this world dari' is the dry, leafless thorn that the Arabs call by that name. In the Hereafter it is thorns of fire.",
+            "bn": "সবাই শিবরিকে এসে থামেননি। আলী ইবন আবী তালহার সূত্রে তাবারী ও ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে আরেকটি উত্তর বর্ণনা করেন: আগুনের গাছ। কুরতুবীর বর্ণনায় বাড়তি একটি কথা আছে। এ গাছ দুনিয়ায় থাকলে জমিন আর তার উপরের সবকিছু পুড়িয়ে দিত। তাবারীর বর্ণনায় ইবন যায়দ দুটি ছবিই রাখেন, তবে দুই জায়গায়। দুনিয়ায় দারী' হলো পাতাহীন শুকনো কাঁটা, আরবরা যাকে এ নামেই ডাকে। আর আখিরাতে তা আগুনের কাঁটা।"
+          },
+          {
+            "en": "Other answers leave the bush behind. Sa'id ibn Jubayr said stones, and al-Qurtubi gives that from 'Ikrimah too. Ibn Kathir also has Sa'id say it is zaqqum, an answer al-Qurtubi reports from al-Hasan. Through ad-Dahhak, Ibn 'Abbas (RA) is said to have called it something the sea throws up, fodder for cattle and not for people, on which camels never fill themselves and waste away. Al-Khalil likewise describes a green, foul-smelling plant cast out by the sea. And it was said, with no name attached, that it is a valley in Hell.",
+            "bn": "অন্য কিছু উত্তরে কাঁটাঝোপের কথাই নেই। সাঈদ ইবন জুবাইর বলেছেন পাথর, আর কুরতুবী এ কথা ইকরিমা থেকেও আনেন। ইবন কাসীরের বর্ণনায় সাঈদ একে যাক্কুমও বলেছেন। কুরতুবী সে উত্তরটি আনেন হাসান থেকে। দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে বলা হয়, এটি সাগরের ছুড়ে ফেলা একটা জিনিস। তা গবাদি পশুর খাদ্য, মানুষের নয়। উট এতে পেট ভরাতে পারে না, শুকিয়ে মারা যায়। খলীলও এমন এক সবুজ, দুর্গন্ধ গাছের কথা বলেন, যা সাগর তীরে ছুড়ে ফেলে। আবার কারও নাম ছাড়াই বলা হয়েছে, এটি জাহান্নামের এক উপত্যকা।"
+          },
+          {
+            "en": "How are these weighed? At-Tabari puts the shibriq first, as what he himself has said, and then lists stones and trees of fire as the words of others, without arguing against them. Al-Qurtubi does judge: the sound view is that of the majority, that it is a plant, and the most evident is that it is a thorny growth like the one in this world. He also keeps a saying of al-Hasan that attempts no picture at all. Dari', al-Hasan said, is some of what Allah has kept hidden of the punishment.",
+            "bn": "এত উত্তরের ওজন কীভাবে মাপা হয়? তাবারী শিবরিককে সবার আগে রাখেন, নিজের কথা হিসেবে। তারপর পাথর আর আগুনের গাছের কথা আনেন অন্যদের মত বলে, কিন্তু কোনোটির জবাব দেন না। কুরতুবী রায় দেন। অধিকাংশের কথাই সঠিক, এটি গাছ। আর সবচেয়ে স্পষ্ট হলো, দুনিয়ার গাছটির মতোই তা কাঁটাওয়ালা। হাসানের একটি কথাও তিনি রেখে দিয়েছেন, যাতে ছবি আঁকার কোনো চেষ্টাই নেই। হাসান বলেন, আল্লাহ শাস্তির যা কিছু গোপন রেখেছেন, দারী' তারই একটা অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Can Both Exceptions Stand?",
+          "bn": "দুই 'ছাড়া' কি একসঙ্গে টেকে?"
+        },
+        "p": [
+          {
+            "en": "A careful reader meets a question here. This verse allows no food except dari'. In 69:36 there is no food except ghislin, and in 44:43 and 44:44 the tree of zaqqum is the food of the sinful. Ma'arif al-Qur'an raises the point and answers that the exception is set against pleasant food, the kind fit for a person to eat. None of that will be given, only the likes of dari'. The word is there as an example and not as a limit, and so, it says, dari' takes in zaqqum and ghislin as well.",
+            "bn": "মন দিয়ে পড়লে এখানে একটা প্রশ্ন জাগে। এ আয়াত বলছে, দারী' ছাড়া কোনো খাবার নেই। ৬৯:৩৬ আয়াত বলছে, গিসলীন ছাড়া কোনো খাবার নেই। আবার ৪৪:৪৩ ও ৪৪:৪৪ আয়াতে যাক্কুম গাছ পাপীর খাবার। মাআরিফুল কুরআন প্রশ্নটি তুলে জবাবও দেয়। 'ছাড়া' কথাটি এখানে রুচিকর খাবারের বিপরীতে, যে খাবার মানুষের খাওয়ার যোগ্য। তেমন কিছু মিলবে না, মিলবে কেবল দারী'র মতো জিনিস। শব্দটি এসেছে উদাহরণ হিসেবে, সীমা টানতে নয়। তাই এ তাফসীরের মতে যাক্কুম আর গিসলীনও দারী'র মধ্যেই পড়ে।"
+          },
+          {
+            "en": "Al-Qurtubi goes another way. Dari' is not ghislin, he says, and the verses are joined by the Fire having levels: the food of some is zaqqum, of some ghislin, of some dari', just as some are given scalding water to drink and others sadid, pus. Al-Kalbi even places dari' in a level that holds nothing else. Or, al-Qurtubi adds, the two verses may describe two different conditions, as 55:44 has them going back and forth between the Fire and water heated to its limit.",
+            "bn": "কুরতুবী যান অন্য পথে। তাঁর কথায়, দারী' আর গিসলীন এক জিনিস নয়। আয়াতগুলো মেলে এভাবে যে জাহান্নামের স্তর আছে। কারও খাবার যাক্কুম, কারও গিসলীন, কারও দারী'। পানীয়ও তেমনি, কারও জন্য ফুটন্ত পানি, কারও জন্য সাদীদ, অর্থাৎ পুঁজ। কালবী তো বলেন, দারী' যে স্তরে, সেখানে আর কোনো খাবারই নেই। কুরতুবী আরেকটি সম্ভাবনাও রাখেন। দুই আয়াত হয়তো দুই আলাদা অবস্থার কথা বলছে, যেমন ৫৫:৪৪ আয়াতে তারা আগুন আর চরম গরম পানির মধ্যে ঘুরতে থাকে।"
+          },
+          {
+            "en": "The first answer widens the word until it covers the others; the second keeps every word narrow and spreads them over places or times. Neither commentary sees the verses pulling against each other, and neither says which person would be where. What ghislin is has been gathered in the reflection on 69:37, zaqqum has its own at 44:43, and the food that chokes, which al-Qurtubi has Ibn 'Abbas (RA) explain by all three names, is followed at 73:13.",
+            "bn": "প্রথম জবাবে শব্দটির অর্থ এত চওড়া হয় যে বাকিগুলোও তাতে এঁটে যায়। দ্বিতীয় জবাবে প্রতিটি শব্দ নিজের অর্থেই থাকে, কেবল জায়গা বা সময় আলাদা হয়। আয়াতগুলোর মধ্যে বিরোধ দেখেনি কোনো তাফসীরই। কে কোথায় থাকবে, তা-ও কেউ বলেনি। গিসলীন কী, সে কথা জড়ো করা আছে ৬৯:৩৭ আয়াতের আলোচনায়, যাক্কুমের কথা ৪৪:৪৩ আয়াতে। আর গলায় আটকে যাওয়া খাবারের কথা আছে ৭৩:১৩ আয়াতে। কুরতুবীর বর্ণনায় ইবন আব্বাস (রাঃ) সে খাবারের ব্যাখ্যায় এই তিনটি নামই নিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Thorn the Flames Leave Standing",
+          "bn": "আগুনে যে কাঁটা পোড়ে না"
+        },
+        "p": [
+          {
+            "en": "How does a plant live in fire? Ma'arif al-Qur'an answers that the Creator who raised plants here on water and air is able to make the fire itself their nourishment. Al-Qutabi, quoted by al-Qurtubi, suggests that dari' and zaqqum are two plants made of fire, or of a substance that fire does not consume. Then he states a principle. Allah has shown us what is hidden with Him by means of what is present with us: the names agree, while the realities differ. He says the same of the Garden's trees and furnishings.",
+            "bn": "আগুনের মধ্যে গাছ বাঁচে কীভাবে? মাআরিফুল কুরআনের জবাব: যে স্রষ্টা দুনিয়ায় পানি আর বাতাস দিয়ে গাছ বড় করেন, তিনি আগুনকেই তার খাদ্য বানাতে পারেন। কুরতুবীর উদ্ধৃতিতে কুতাবী বলেন, দারী' আর যাক্কুম হতে পারে আগুনেরই দুই গাছ, কিংবা এমন উপাদানে গড়া যা আগুনে পোড়ে না। এরপর তিনি একটি মূলনীতি দেন। আমাদের সামনে যা আছে, তা দিয়েই আল্লাহ আমাদের চিনিয়েছেন তাঁর কাছে যা আড়ালে আছে। নামে মিল, কিন্তু আসল জিনিস আলাদা। জান্নাতের গাছ আর বিছানা নিয়েও তাঁর কথা একই।"
+          },
+          {
+            "en": "Al-Qushayri prefers something simpler: the One who keeps people alive in the Fire keeps the plant there as well. Al-Qurtubi also records some who claimed that no dari' grows there and none is eaten, and that the word is a likeness for hunger, the state of anyone who had to live on such fodder. Al-Hakim at-Tirmidhi rejects this firmly, since it sounds like bewilderment before the power of Allah. He points to 36:80, fire brought out of the green tree, where neither destroys the other. That verse has its own reflection.",
+            "bn": "কুশাইরীর পছন্দ আরও সোজা একটা কথা। যিনি আগুনের মধ্যে মানুষকে টিকিয়ে রাখেন, তিনি সেখানে গাছকেও টিকিয়ে রাখেন। কুরতুবী আরেক দলের দাবিও লিখেছেন। তাদের মতে সেখানে দারী' জন্মায় না, কেউ তা খায়ও না। শব্দটি ক্ষুধার উপমা, এমন পশুখাদ্য খেয়ে যাকে বাঁচতে হয় তার অবস্থা। হাকীম তিরমিযী জোরালোভাবে এ কথা নাকচ করেন, কারণ এতে মনে হয় আল্লাহর কুদরত নিয়ে মানুষ দিশাহারা। তিনি দেখান ৩৬:৮০ আয়াত, যেখানে সবুজ গাছ থেকে আগুন বের হয়, অথচ কেউ কাউকে শেষ করে না। সে আয়াতের আলোচনা আলাদা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Pleading Inside the Name",
+          "bn": "নামের ভেতরেই মিনতি"
+        },
+        "p": [
+          {
+            "en": "Two authorities in al-Qurtubi look at the word itself. Ibn Kaysan says it is a food at which they are brought low and abased, and from which they plead with Allah, seeking to be rid of it. Hence the name, for whoever eats it begs to be spared it, so loathsome and rough it is. An-Nahhas says the word may be derived from dari', lowly: whoever takes it is abased, and lowliness overtakes him. On these readings the name describes the person at the meal more than the plant.",
+            "bn": "কুরতুবীর তাফসীরে দুজন তাকান শব্দটির দিকেই। ইবন কাইসান বলেন, এ এমন খাবার যার সামনে তারা নত ও লাঞ্ছিত হয়, আর তা থেকে রেহাই চেয়ে আল্লাহর কাছে মিনতি করে। এ জন্যই এমন নাম। খাবারটা এতই জঘন্য আর খসখসে যে, যে খায় সে মাফ চেয়ে কাকুতি করে। নাহহাস বলেন, শব্দটি আসতে পারে দারি' থেকে, যার অর্থ নত, হীন। যে এটি মুখে নেয় সে লাঞ্ছিত, হীনতা তাকে পেয়ে বসে। এভাবে পড়লে নামটা গাছের চেয়ে বেশি বলে খাবারের সামনে বসা মানুষটির কথা।"
+          },
+          {
+            "en": "The pleading Ibn Kaysan hears in the name is tadarru', and the Qur'an speaks of it elsewhere. In 6:43 it is what people failed to offer when hardship reached them, and the reflection there opens up the root. In 7:55 it is asked of everyone: call upon your Lord in humility and privately. Setting these verses beside ours is this page's step, not the commentators'. It leaves a plain thought. The lowliness that is forced at that table can be offered freely today, as worship, by someone who still has a choice.",
+            "bn": "ইবন কাইসান নামের ভেতরে যে মিনতি শোনেন, আরবিতে তার নাম তাদাররু'। কুরআনে এর কথা অন্য জায়গাতেও আছে। ৬:৪৩ আয়াতে বিপদ আসার পরও মানুষ এই মিনতিটুকু করেনি। ধাতুটির আলোচনা আছে সেখানেই। ৭:৫৫ আয়াতে তা চাওয়া হয়েছে সবার কাছে: তোমাদের রবকে ডাকো বিনীত হয়ে, গোপনে। এ আয়াতগুলো পাশাপাশি রাখা এই লেখার নিজের কাজ, তাফসীরকারদের নয়। তবে তাতে সোজা একটা কথা বেরিয়ে আসে। ওই দস্তরখানে যে নতি বাধ্য হয়ে আসে, আজ তা নিজের ইচ্ছায় পেশ করা যায়, ইবাদত হিসেবে। সুযোগটা এখনো হাতে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Given Only a Mention",
+          "bn": "যা উল্লেখেই থেমে রইল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi and al-Baghawi both relay a description of dari' through Ibn 'Abbas (RA), which al-Qurtubi raises to the Prophet ﷺ. Neither gives a chain or a grading, so it is only mentioned here. At-Tirmidhi (2586) records, from Abu ad-Darda' (RA), a longer account of hunger and dari' among the people of the Fire, and al-Baghawi tells much the same from Abu ad-Darda' (RA) and al-Hasan. At-Tirmidhi himself remarks that it is known as Abu ad-Darda''s own saying and is not raised to the Prophet ﷺ. Its details are left there.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই ইবন আব্বাস (রাঃ)-এর সূত্রে দারী'র একটি বিবরণ এনেছেন। কুরতুবী সেটিকে নবী ﷺ পর্যন্ত পৌঁছে দেন। কেউই সনদ বা মান জানাননি, তাই এখানে কেবল উল্লেখটুকু থাকল। তিরমিযী (২৫৮৬) আবুদ দারদা (রাঃ) থেকে জাহান্নামবাসীদের ক্ষুধা আর দারী' নিয়ে লম্বা একটি বর্ণনা এনেছেন। বাগাভীও প্রায় একই কথা আনেন আবুদ দারদা (রাঃ) ও হাসান থেকে। তিরমিযী নিজেই জানান, এটি আবুদ দারদা (রাঃ)-এর নিজের কথা হিসেবে পরিচিত, নবী ﷺ পর্যন্ত পৌঁছানো নয়। তাই এর খুঁটিনাটি এখানে আনা হলো না।"
+          },
+          {
+            "en": "The commentaries read here attach no hadith with a stated grading to 88:6, and none of them gives an occasion for its revelation. Al-Qurtubi and al-Baghawi do tell of an exchange with the idolaters of Makkah about camels and dari', but they tell it about the words of 88:7, where it belongs. Qatadah, in at-Tabari and Ibn Kathir, sums up the food in a single line: it is among the worst of food, the ugliest and the foulest.",
+            "bn": "এখানে দেখা তাফসীরগুলো ৮৮:৬ আয়াতের সঙ্গে মান উল্লেখ করা কোনো হাদিস জোড়েনি। নাযিলের কোনো উপলক্ষও কেউ বলেনি। উট আর দারী' নিয়ে মক্কার মুশরিকদের সঙ্গে একটি কথোপকথনের কথা কুরতুবী ও বাগাভী বলেন বটে, তবে তা ৮৮:৭ আয়াতের প্রসঙ্গে, আলোচনাটা সেখানকারই। তাবারী ও ইবন কাসীরের বর্ণনায় কাতাদা এক লাইনেই সারকথা বলে দেন: এ হলো নিকৃষ্টতম, কুৎসিততম আর জঘন্যতম খাবারের একটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Leaves Were the Whole Meal",
+          "bn": "যখন পাতাই ছিল একমাত্র খাবার"
+        },
+        "p": [
+          {
+            "en": "One narration, not attached to this verse by any commentary read here, guards against a wrong turn. In Sahih Muslim (2967), Khalid ibn 'Umayr hears 'Utbah ibn Ghazwan (RA) say: \"I found myself as the seventh amongst the seven who had been along with Allah's Messenger (ﷺ). We had nothing to eat but the leaves of hubla (a wild tree) until the corners of our mouths were injured.\" His Arabic is built much like the verse: ma ta'amuna illa waraqu al-hubla, our food was nothing except the leaves of the hubla.",
+            "bn": "একটি বর্ণনা ভুল পথে যাওয়া থেকে বাঁচায়, যদিও এখানে দেখা কোনো তাফসীর তা এ আয়াতের সঙ্গে জোড়েনি। সহীহ মুসলিমে (২৯৬৭) আছে, খালিদ ইবন উমাইর উতবা ইবন গাযওয়ান (রাঃ)-কে বলতে শুনেছেন: “আমি নিজেকে দেখেছি রাসূলুল্লাহ ﷺ-এর সঙ্গে থাকা সাতজনের সপ্তম জন হিসেবে। হুবলা গাছের পাতা ছাড়া আমাদের কোনো খাবার ছিল না, শেষে আমাদের মুখের কোণে ঘা হয়ে গিয়েছিল।” (আমাদের অনুবাদ) তাঁর আরবি বাক্যের গড়ন অনেকটা আয়াতটির মতোই: মা তাআমুনা ইল্লা ওয়ারাকুল হুবলা, হুবলার পাতা ছাড়া আমাদের খাবার ছিল না।"
+          },
+          {
+            "en": "They were at the side of the Messenger of Allah ﷺ, and a wild plant was all they had. An empty or bitter table in this world is no sign of Allah's anger, and a full table is no proof of His pleasure; that conclusion is this page's. The Qur'an counts hunger among the trials in 2:155 and gives good news there to the patient. Nobody living through famine, poverty or illness should have 88:6 read over them. Its food belongs to the Day the surah is describing.",
+            "bn": "এঁরা ছিলেন রাসূলুল্লাহ ﷺ-এর পাশের মানুষ, অথচ বুনো গাছের পাতা ছাড়া তাঁদের কিছুই ছিল না। তাই দুনিয়ায় কারও থালা খালি বা খাবার তেতো হলে তা আল্লাহর অসন্তোষের আলামত নয়। ভরা থালাও তাঁর সন্তুষ্টির প্রমাণ নয়। সিদ্ধান্তটি এই লেখার নিজের। কুরআন নিজেই ২:১৫৫ আয়াতে ক্ষুধাকে পরীক্ষার মধ্যে গুনেছে, আর ধৈর্যশীলদের সেখানে সুসংবাদ দিয়েছে। দুর্ভিক্ষ, অভাব বা অসুখে যে মানুষ দিন কাটাচ্ছে, তার দিকে আঙুল তুলে ৮৮:৬ শোনানো চলে না। এ আয়াতের খাবার সেই দিনের, যে দিনের বর্ণনা সূরাটি দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody's Name on the Plate",
+          "bn": "থালায় কারও নাম লেখা নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text says awaits the people of those weary faces on that Day. It licenses nothing against any living person or any community, and it does not let a reader decide whose food this will be. Nor does it make anyone's hunger deserved. The Prophet's ﷺ command to feed the hungry, recorded by al-Bukhari, is given in the reflection on 4:74 to 4:76, and it stands for whoever is hungry near us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। ক্লান্ত সেই মুখগুলোর মানুষের জন্য সেদিন কী আছে, আয়াতটি কেবল তার বর্ণনা দেয়। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কার ভাগে এ খাবার পড়বে, পাঠক তা ঠিক করার কেউ নয়। কারও ক্ষুধাকেও এ আয়াত তার প্রাপ্য বলে না। ক্ষুধার্তকে খাওয়াতে নবী ﷺ-এর আদেশ বুখারী বর্ণনা করেছেন, তা আছে ৪:৭৪ থেকে ৪:৭৬ আয়াতের আলোচনায়। আমাদের আশপাশের যেকোনো ক্ষুধার্তের বেলায় সে আদেশ খাটে।"
+          },
+          {
+            "en": "As-Sa'di ends his note on this food with a short prayer: nas'alu Allaha al-'afiyah, we ask Allah for safety. It is a fitting way to leave the verse: asking for ourselves, sentencing nobody. Then comes the next meal. It will probably do both things as-Sa'di named, quiet the hunger and keep the body up, and it will go by without notice unless we stop. Say al-hamdu lillah over it slowly, and let someone hungry share in it this week.",
+            "bn": "এ খাবারের কথা বলে সা'দী শেষ করেন ছোট্ট এক দোয়ায়: নাসআলুল্লাহাল আফিয়াহ, আল্লাহর কাছে আমরা নিরাপত্তা চাই। আয়াতটি পড়ে ওঠার এটাই সুন্দর পথ। নিজের জন্য চাওয়া, অন্যের ব্যাপারে রায় না দেওয়া। এরপর আসে আমাদের পরের বেলার খাবার। সা'দী যে দুটি কাজের কথা বলেছেন, সে খাবার হয়তো দুটিই করবে। ক্ষুধা মেটাবে, শরীরও ধরে রাখবে। অথচ একটু না থামলে তা খেয়ালই হবে না। ধীরে ধীরে আলহামদুলিল্লাহ বলুন, আর এ সপ্তাহে ক্ষুধার্ত কাউকে সে খাবারে শরিক করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "88:8": {
     "sections": [
       {

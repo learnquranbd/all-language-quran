@@ -76221,6 +76221,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "An army that looked unstoppable ended as light as eaten straw; do not fear what only looks solid, and do not build your own life out of husk.",
     "lessonBn": "যে বাহিনীকে থামানো অসম্ভব মনে হচ্ছিল, তার শেষ হলো খেয়ে ফেলা খড়ের মতো। যা শুধু দেখতে মজবুত, তাকে ভয় পাবেন না, নিজের জীবনও খোসা দিয়ে গড়বেন না।"
+  },
+  "88:6": {
+    "reflectionEn": "A few words, and a whole table is empty. After the boiling spring comes the food, and there is only dari', a dry desert thorn that people of Arabia knew by sight and would not eat. The next verse adds that it neither nourishes nor quiets hunger. I read this and look at my own plate. Something is there, it goes down easily, and it does me good; I seldom notice any of that. The verse does not tell me whose food this will be, so I have no business guessing. It does tell me that food which feeds is a gift and never a thing I am owed. What did I eat today without a word of thanks, and who near me had nothing to eat at all?",
+    "reflectionBn": "অল্প কটি শব্দ, আর গোটা দস্তরখান খালি। ফুটন্ত ঝরনার পর এল খাবারের কথা। আছে কেবল দারী', মরুভূমির শুকনো কাঁটাগাছ, আরবের মানুষ যা চোখে দেখে চিনত, কিন্তু মুখে তুলত না। পরের আয়াত জানিয়ে দেয়, এতে শরীরও পুষ্ট হয় না, ক্ষুধাও মেটে না। পড়ে নিজের থালার দিকে তাকাই। সেখানে খাবার আছে, সহজে গলা দিয়ে নামে, শরীরের কাজেও লাগে। অথচ এর কোনোটাই তেমন খেয়াল করি না। কার ভাগে ওই খাবার পড়বে, আয়াত তা আমাকে বলেনি, তাই আন্দাজ করা আমার কাজ নয়। তবে এটুকু শেখায়, যে খাবার সত্যিই পুষ্টি দেয় তা আল্লাহর দান, আমার পাওনা নয়। আজ কোন খাবারটা শুকরিয়া ছাড়াই খেয়ে ফেললাম? আর আমার আশপাশে কে আজ কিছুই খেতে পায়নি?",
+    "pointsEn": [
+      "Which part of today's food did I eat without thanking Allah for it?",
+      "When I read of the food of the Fire, do I think first of myself or of someone else?",
+      "Is there something I keep feeding my heart that fills my time and leaves me as hungry as before?",
+      "Do I ask Allah humbly while life is easy, or only when I am cornered?",
+      "Who within my reach is hungry this week, and what can I actually put in front of them?"
+    ],
+    "pointsBn": [
+      "আজকের কোন খাবারটা আমি আল্লাহর শুকরিয়া আদায় না করেই খেয়েছি?",
+      "জাহান্নামের খাবারের কথা পড়লে আগে কার কথা মনে আসে, নিজের, না অন্য কারও?",
+      "এমন কিছু কি আছে, যা দিয়ে বারবার মন ভরাতে চাই, সময় ফুরায়, অথচ মন আগের মতোই খালি থাকে?",
+      "সুখের দিনে কি আল্লাহর কাছে মিনতি করে চাই, নাকি শুধু কোণঠাসা হলেই?",
+      "এ সপ্তাহে আমার নাগালের মধ্যে কে ক্ষুধার্ত? তার সামনে আমি সত্যি সত্যি কী তুলে দিতে পারি?"
+    ],
+    "lessonEn": "Thank Allah today for food that truly feeds you, share some of it with someone hungry, and ask Him humbly now for safety from the Fire.",
+    "lessonBn": "যে খাবার সত্যিই আপনাকে পুষ্টি দেয়, তার জন্য আজ আল্লাহর শুকরিয়া করুন, ক্ষুধার্ত কাউকে তা থেকে দিন, আর জাহান্নাম থেকে বাঁচার জন্য এখনই মিনতি করে দোয়া করুন।"
   }
 };
 
