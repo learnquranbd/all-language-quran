@@ -2499,6 +2499,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Listening to Barring",
+          "bn": "শোনা থেকে বাধা দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-hum yanhawna 'anhu wa-yan'awna 'anhu: and they keep others from him, and they keep away from him. In 6:25 these same people were listening. They came to the Prophet ﷺ, argued, and called what they heard the tales of earlier peoples; the reflection on that verse speaks of the coverings over their hearts. This verse follows them out of the door. It is eleven Arabic words, and it reports what they did next, what it cost, and what they failed to notice.",
+            "bn": "ওয়া হুম ইয়ানহাওনা আনহু ওয়া ইয়ানআওনা আনহু: আর তারা অন্যদের তাঁর কাছ থেকে ফিরিয়ে রাখে, নিজেরাও তাঁর কাছ থেকে দূরে থাকে। ৬:২৫ আয়াতে এই মানুষগুলোই শুনছিল। তারা নবী ﷺ-এর কাছে এসেছে, তর্ক করেছে, আর যা শুনেছে তাকে বলেছে আগের যুগের লোকদের গল্প। তাদের অন্তরের পর্দার কথা আছে ওই আয়াতের আলোচনায়। এ আয়াত তাদের পিছু পিছু দরজার বাইরে আসে। আরবিতে মাত্র ১১টি শব্দ। তাতেই বলা হয়ে যায় এরপর তারা কী করল, তার দাম কত, আর কী তাদের চোখ এড়িয়ে গেল।"
+          },
+          {
+            "en": "At-Tabari retells the two verses as one story. These idolaters, O Muhammad, do not believe in any sign they see; when they come to argue with you they say that what you brought is only the talk and reports of the ancients; and they forbid people to listen to the revelation, and draw far from you and from following you. Refusal comes first in his telling, and the barring of others grows out of it. After this, 6:27 moves straight to the Fire.",
+            "bn": "তাবারী দুটি আয়াতকে একটা কাহিনির মতো করে বলেন। হে মুহাম্মাদ, এই মুশরিকরা যে নিদর্শনই দেখুক, তাতে ঈমান আনে না। আপনার কাছে তর্ক করতে এসে বলে, আপনি যা এনেছেন তা কেবল আগের লোকদের কথা আর খবর। আর তারা মানুষকে নাযিল হওয়া বাণী শুনতে নিষেধ করে, নিজেরাও আপনার কাছ থেকে, আপনার অনুসরণ থেকে দূরে সরে যায়। তাঁর বর্ণনায় আগে আসে অস্বীকার, আর সেখান থেকেই জন্ম নেয় অন্যকে আটকানো। এর পরই ৬:২৭ সোজা চলে যায় আগুনের দৃশ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Verbs a Letter Apart",
+          "bn": "এক হরফের তফাতে দুই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi defines both verbs in four words: nahy is to check someone, na'y is distance. The first is done to other people, the second to oneself. At-Tabari adds how the Arabs use the second: of anyone who is far from a thing they say qad na'a 'anhu, he has drawn away from it. In Arabic the two roots, n-h-y and n-'-y, differ only in their middle letter, so the two halves of the sentence sound almost alike, and each ends in the same small word, 'anhu.",
+            "bn": "কুরতুবী চারটি শব্দে দুটি ক্রিয়ারই অর্থ বলে দেন: নাহি মানে বাধা দেওয়া, নাআই মানে দূরত্ব। প্রথমটা করা হয় অন্যের সঙ্গে, দ্বিতীয়টা নিজের সঙ্গে। দ্বিতীয় শব্দটা আরবরা কীভাবে বলে, তাবারী তা জানান। কেউ কোনো কিছু থেকে দূরে সরে গেলে তারা বলে কাদ নাআ আনহু, সে তা থেকে সরে গেছে। আরবিতে শব্দমূল দুটি ন-হ-ই আর ন-হামযা-ই, তফাত শুধু মাঝের হরফে। তাই বাক্যের দুই ভাগ কানে প্রায় একই রকম বাজে, আর দুটোই শেষ হয় একই ছোট্ট শব্দে: আনহু।"
+          },
+          {
+            "en": "The verb of distance is rare in the Qur'an. It comes here and in 17:83 and 41:51, where a person who has been given ease draws off with his side. The verb of forbidding is common, and it often does honourable work: in 3:104 and 3:110 it is the forbidding of what is wrong. Here the same verb is turned against guidance. Two verses later, in 6:28, it comes back on them: if they were returned to the world, they would go back to what they had been forbidden. People who could have checked one another from harm used that power to check one another from hearing the truth.",
+            "bn": "দূরে সরার ক্রিয়াটি কুরআনে কমই আসে। এখানে ছাড়া আছে ১৭:৮৩ ও ৪১:৫১ আয়াতে, যেখানে সুখ পেয়ে মানুষ পাশ কাটিয়ে সরে যায়। নিষেধ করার ক্রিয়াটি কিন্তু অনেকবার এসেছে, আর প্রায়ই তা সম্মানের কাজ করে। ৩:১০৪ ও ৩:১১০ আয়াতে এ ক্রিয়াতেই আছে অন্যায় থেকে নিষেধ করা। এখানে সেই একই ক্রিয়া ঘুরে দাঁড়িয়েছে হেদায়াতের বিরুদ্ধে। দুই আয়াত পরে, ৬:২৮ আয়াতে, ক্রিয়াটি ফিরে আসে তাদেরই দিকে: দুনিয়ায় ফেরত পাঠালেও তারা আবার তা-ই করত, যা তাদের নিষেধ করা হয়েছিল। যে মানুষেরা একে অন্যকে ক্ষতি থেকে ফেরাতে পারত, তারা সেই শক্তি খরচ করল সত্য শোনা থেকে ফেরাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Him, It, or Both",
+          "bn": "তিনি, কুরআন, নাকি দুটোই"
+        },
+        "p": [
+          {
+            "en": "Who or what stands behind 'anhu, from him or from it? At-Tabari gathers the early answers. Ibn al-Hanafiyya: they held back from the Prophet ﷺ, did not answer him, and kept people from him. Ibn 'Abbas, through 'Ali ibn Abi Talha: they kept people from believing in Muhammad ﷺ. Mujahid takes it another way: Quraysh kept people from the Reminder, adh-dhikr. Qatada names both at once: from the Qur'an and from the Prophet ﷺ.",
+            "bn": "আনহু শব্দের আড়ালে কে আছেন, বা কী আছে? তাঁর কাছ থেকে, নাকি তা থেকে? তাবারী প্রথম যুগের উত্তরগুলো একত্র করেন। ইবনুল হানাফিয়্যা বলেন, তারা নবী ﷺ থেকে পিছিয়ে থাকত, তাঁর ডাকে সাড়া দিত না, মানুষকেও তাঁর কাছ থেকে ফিরিয়ে রাখত। আলী ইবন আবি তালহার সূত্রে ইবন আব্বাস বলেন, তারা মানুষকে মুহাম্মাদ ﷺ-এর উপর ঈমান আনতে দিত না। মুজাহিদ অন্যভাবে নেন: কুরাইশ মানুষকে ফেরাত যিকর, অর্থাৎ উপদেশবাণী থেকে। আর কাতাদা দুটোই একসঙ্গে বলেন: কুরআন থেকে এবং নবী ﷺ থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi sorts the pronoun by opinion: in two of the views he lists it means the Prophet ﷺ, and in Qatada's it means the Qur'an. At-Tabari's own paraphrase lets each have a half: they forbid listening to the revelation, and they draw far from you. In practice the two are hard to part. Whoever was kept from the man was kept from what he recited, and whoever was kept from the recitation was kept from the man reciting it.",
+            "bn": "সর্বনামটি কোন মতে কার দিকে ফেরে, কুরতুবী তা ভাগ করে দেখান। তাঁর তোলা দুটি মতে তা নবী ﷺ-এর দিকে, আর কাতাদার মতে কুরআনের দিকে। তাবারী নিজের ভাষায় বলতে গিয়ে দুটোকেই জায়গা দেন: তারা নাযিল হওয়া বাণী শুনতে নিষেধ করে, আর আপনার কাছ থেকে দূরে সরে যায়। বাস্তবে দুটোকে আলাদা করা কঠিন। যাকে মানুষটির কাছে যেতে দেওয়া হলো না, সে তাঁর তিলাওয়াতও শুনতে পেল না। আর যাকে তিলাওয়াত শুনতে দেওয়া হলো না, সে তিলাওয়াতকারীর কাছেও পৌঁছাতে পারল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Uncle Who Kept Harm Away",
+          "bn": "যে চাচা কষ্ট ঠেকিয়ে রাখতেন"
+        },
+        "p": [
+          {
+            "en": "There is another reading, and it changes the sense of the first verb. At-Tabari relays it from someone who heard Ibn 'Abbas, whom the chain does not name: the verse came down about Abu Talib, who used to forbid the idolaters to hurt Muhammad ﷺ, and kept away from what he had brought. Al-Qasim ibn Mukhaymira, Habib ibn Abi Thabit and 'Ata' ibn Dinar say the same. Here the forbidding is a protection: he kept people from harming him.",
+            "bn": "আরেকটি ব্যাখ্যা আছে, আর তাতে প্রথম ক্রিয়াটির অর্থই বদলে যায়। তাবারী তা এনেছেন এমন একজনের কাছ থেকে যিনি ইবন আব্বাসকে বলতে শুনেছেন, তবে সনদে তাঁর নাম নেই। সে বর্ণনায় আয়াতটি নাযিল হয়েছে আবু তালিবের ব্যাপারে। তিনি মুশরিকদের নিষেধ করতেন মুহাম্মাদ ﷺ-কে কষ্ট দিতে, আর তিনি যা এনেছেন তা থেকে নিজে দূরে থাকতেন। কাসিম ইবন মুখাইমিরা, হাবীব ইবন আবি সাবিত আর আতা ইবন দীনারও তাই বলেন। এখানে নিষেধ মানে আগলে রাখা: তিনি মানুষকে তাঁর ক্ষতি করতে দিতেন না।"
+          },
+          {
+            "en": "Al-Baghawi gives this view to Ibn 'Abbas and Muqatil, and al-Qurtubi records it as also from Ibn 'Abbas, so both readings travel under his name. Ma'arif al-Qur'an notes that on this view 'anhu goes back to the Prophet ﷺ and not to the Qur'an, and it mentions other uncles along with Abu Talib. Al-Baghawi and al-Qurtubi also tell stories and verses of poetry about him, without a chain, and they are not retold here. This article passes no verdict on him. The reflection on 28:56 follows how the sources speak of him.",
+            "bn": "বাগাভী এ মত দেন ইবন আব্বাস ও মুকাতিলের নামে। কুরতুবীও লেখেন, এটিও ইবন আব্বাস থেকে। অর্থাৎ দুটি ব্যাখ্যাই তাঁর নামে বর্ণিত। মাআরিফুল কুরআন মনে করিয়ে দেয়, এ মত নিলে আনহু ফিরবে নবী ﷺ-এর দিকে, কুরআনের দিকে নয়। আবু তালিবের সঙ্গে অন্য চাচাদের কথাও সেখানে আছে। বাগাভী ও কুরতুবী তাঁকে নিয়ে কিছু ঘটনা আর কবিতাও আনেন, তবে সনদ ছাড়া, তাই সেগুলো এখানে বলা হলো না। এ লেখা তাঁর ব্যাপারে কোনো রায় দেয় না। সূত্রগুলো তাঁর কথা কীভাবে বলে, তা আছে ২৮:৫৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Verses Around It Say",
+          "bn": "আগে-পরের আয়াত যা বলে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari chooses between them, and his reason is the passage itself. The reading closest to the verse, he says, is that they kept other people from following Muhammad ﷺ and drew away from following him themselves. The verses before it speak of a whole group of idolaters, of their denying the Messenger ﷺ and turning from what Allah revealed. So this clause should be news about them too, since nothing has come to show that it turns from them to someone else.",
+            "bn": "তাবারী একটিকে বেছে নেন, আর তাঁর যুক্তি আসে আয়াতগুলোর ধারা থেকেই। তাঁর মতে আয়াতের সবচেয়ে উপযুক্ত ব্যাখ্যা হলো, তারা অন্যদের মুহাম্মাদ ﷺ-এর অনুসরণ করতে দিত না, নিজেরাও তাঁর অনুসরণ থেকে দূরে থাকত। আগের আয়াতগুলো মুশরিকদের গোটা একটা দলের কথা বলছে। বলছে কীভাবে তারা রাসূল ﷺ-কে অস্বীকার করেছে, আল্লাহর নাযিল করা বাণী থেকে মুখ ফিরিয়েছে। কাজেই এ কথাটিও তাদেরই খবর হওয়ার কথা। কারণ কথা যে তাদের ছেড়ে অন্য কারও দিকে ঘুরেছে, এমন কোনো প্রমাণ আসেনি।"
+          },
+          {
+            "en": "What comes before the verse and after it, he adds, both point to a group among the Prophet's people and not to one particular person. Ibn Kathir calls this view the more apparent one, adds \"and Allah knows best\", and notes that it was at-Tabari's choice. Al-Qurtubi puts the general reading first and brings in the other with \"it is said\". As-Sa'di and al-Muyassar explain the verse of the idolaters and do not mention Abu Talib. The second reading still stands in the books with its narrators' names, and it is reported here as theirs.",
+            "bn": "তিনি আরও বলেন, আয়াতের আগের কথা আর পরের কথা, দুটোই নবী ﷺ-এর কওমের একদল মানুষকে দেখায়, বিশেষ কোনো একজনকে নয়। ইবন কাসীরের কাছে এ মতই বেশি স্পষ্ট। সঙ্গে তিনি লেখেন 'আল্লাহই ভালো জানেন', আর জানান যে তাবারীও এটিই বেছে নিয়েছেন। কুরতুবী আগে আনেন ব্যাপক অর্থটি, তারপর 'বলা হয়' বলে অন্যটি। সাদী আর মুয়াসসার আয়াতটিকে মুশরিকদের কথা হিসেবেই ব্যাখ্যা করেন, আবু তালিবের নাম তোলেন না। তবু দ্বিতীয় ব্যাখ্যাটি বর্ণনাকারীদের নামসহ কিতাবে রয়ে গেছে। এখানেও তা তাঁদের কথা হিসেবেই জানানো হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lost, and Blocking the Road",
+          "bn": "নিজে পথহারা, অন্যের পথও বন্ধ"
+        },
+        "p": [
+          {
+            "en": "On the reading at-Tabari chose, the weight of the sentence lies in its \"and\". Qatada says it in a few words: they combined the forbidding and the keeping away. As-Sa'di names the pair as being astray and leading astray: they forbid people to follow the truth, warn them against it, and keep themselves far from it. Ibn Kathir adds that they left no one to benefit. A person may refuse something and still leave the way to it open. These people closed it behind them.",
+            "bn": "তাবারী যে ব্যাখ্যা বেছে নিলেন, তাতে বাক্যের আসল ভার 'আর' শব্দটিতে। কাতাদা অল্প কথায় বলেন, তারা নিষেধ করা আর দূরে থাকা, দুটোকেই এক করেছে। সাদী জোড়াটির নাম দেন নিজে পথভ্রষ্ট হওয়া আর অন্যকে পথভ্রষ্ট করা। তারা মানুষকে সত্য মানতে নিষেধ করে, সত্যের ব্যাপারে ভয় দেখায়, আবার নিজেরাও তা থেকে দূরে থাকে। ইবন কাসীর যোগ করেন, তারা কাউকেই উপকার নিতে দিত না। মানুষ নিজে কিছু না মেনেও অন্যের জন্য রাস্তাটা খোলা রাখতে পারে। এরা নিজেদের পেছনে রাস্তাটাও বন্ধ করে দিল।"
+          },
+          {
+            "en": "How was it done on the ground? On 6:123, later in this surah, al-Qurtubi relays a picture from Mujahid: four of them would sit at every mountain pass, driving people away from following the Prophet ﷺ, as earlier nations had done with their prophets. In 41:26 the plan is noise: do not listen to this Qur'an, and talk over it. A man at the pass and a man shouting over the recitation seem to share one fear: that someone might hear it and decide for himself.",
+            "bn": "বাস্তবে কাজটা কীভাবে হতো? এ সূরারই পরের দিকে, ৬:১২৩ আয়াতের আলোচনায়, কুরতুবী মুজাহিদের কাছ থেকে একটা ছবি আনেন। প্রতিটি গিরিপথে তাদের চারজন করে বসে থাকত, আর মানুষকে নবী ﷺ-এর অনুসরণ থেকে তাড়িয়ে দিত, যেমন আগের জাতিগুলো করেছিল তাদের নবীদের সঙ্গে। ৪১:২৬ আয়াতে কৌশলটা শোরগোল: এ কুরআন শুনো না, এর মাঝে হইচই করো। গিরিপথে বসা লোক আর তিলাওয়াতের উপর চেঁচানো লোক, দুজনের ভয় যেন একটাই: কেউ যদি শুনে ফেলে, তারপর নিজেই সিদ্ধান্ত নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Damage Lands",
+          "bn": "ক্ষতিটা গিয়ে পড়ে কোথায়"
+        },
+        "p": [
+          {
+            "en": "Wa-in yuhlikuna illa anfusahum: and they destroy none but themselves. Al-Qurtubi explains that in here is a negative, so the phrase means they do not destroy, except themselves. At-Tabari fills in the how: by barring people from the way of Allah, turning from His revelation and disbelieving in their Lord, they earn for their own souls Allah's anger and a painful punishment they have no power to face. As-Sa'di looks at the other side: by this they will do no harm at all to Allah, nor to His believing servants.",
+            "bn": "ওয়া ইন ইউহলিকূনা ইল্লা আনফুসাহুম: আর তারা নিজেদের ছাড়া কাউকে ধ্বংস করে না। কুরতুবী বলেন, এখানে ইন শব্দটি না-বোধক। মানে দাঁড়ায়, তারা ধ্বংস করে না, কেবল নিজেদের ছাড়া। কীভাবে, তা খুলে বলেন তাবারী। আল্লাহর পথ থেকে মানুষকে ফিরিয়ে, তাঁর নাযিল করা বাণী থেকে মুখ ঘুরিয়ে, আর নিজেদের রবকে অস্বীকার করে তারা নিজেদের জন্যই কামাই করে আল্লাহর ক্রোধ আর যন্ত্রণার শাস্তি, যা সামলানোর সাধ্য তাদের নেই। সাদী দেখান অন্য দিকটা: এ কাজে তারা আল্লাহর কোনো ক্ষতিই করতে পারবে না, তাঁর মুমিন বান্দাদেরও নয়।"
+          },
+          {
+            "en": "And those who were turned back at the pass? The commentators do not forget them. Al-Baghawi says the evil result of the deed returns only to its doers, and that the burdens of those they bar are upon them as well. Al-Qurtubi gives two causes of the ruin: persisting in disbelief, and carrying the burdens of those they turn away. So every person they stopped was added to their own load. The reflection on 16:25 explains that such a follower still keeps his own share.",
+            "bn": "আর গিরিপথ থেকে যাদের ফিরিয়ে দেওয়া হলো, তাদের কী হবে? তাফসীরকারেরা তাদের ভোলেন না। বাগাভী বলেন, কাজটার মন্দ ফল কেবল যারা করে তাদের কাছেই ফেরে, আর যাদের তারা আটকায় তাদের বোঝাও তাদের উপর চাপে। কুরতুবী ধ্বংসের দুটি কারণ দেখান: কুফরে অটল থাকা, আর যাদের ফিরিয়েছে তাদের বোঝা বওয়া। কাজেই যত জনকে তারা থামিয়েছে, তত ভারী হয়েছে তাদের নিজেদের বোঝা। এমন অনুসারীর নিজের ভাগটা যে তার কাছেই থেকে যায়, ১৬:২৫ আয়াতের আলোচনায় তা বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Verses, One Ending",
+          "bn": "চার আয়াতে একই সমাপ্তি"
+        },
+        "p": [
+          {
+            "en": "Wa-ma yash'urun: and they do not perceive. Four verses in the Qur'an join these words to people harming only themselves. In 2:9 some try to deceive Allah and the believers, in 3:69 some wish to lead the believers astray, here they bar others from the truth, and in 6:123 the leading wrongdoers of a town plot in it. Each time the deed is aimed outward, each time it lands on whoever did it, and each time he does not feel it.",
+            "bn": "ওয়া মা ইয়াশউরূন: আর তারা টের পায় না। কুরআনের চারটি আয়াতে এ কথাটি এসেছে এমন মানুষের সঙ্গে, যারা কেবল নিজেদেরই ক্ষতি করছে। ২:৯ আয়াতে কেউ আল্লাহ ও মুমিনদের ধোঁকা দিতে চায়। ৩:৬৯ আয়াতে কেউ চায় মুমিনদের পথ ভোলাতে। এখানে তারা অন্যদের সত্য থেকে আটকায়। আর ৬:১২৩ আয়াতে জনপদের বড় অপরাধীরা সেখানে চক্রান্ত করে। প্রতিবার তাক করা হয় বাইরের দিকে, প্রতিবার আঘাত ফেরে যে করেছে তার নিজের গায়ে, আর প্রতিবার সে তা টের পায় না।"
+          },
+          {
+            "en": "What exactly do they miss? At-Tabari answers: they do not know what ruin they are earning for themselves by what they do. Al-Muyassar's gloss is sharper: they do not sense that they are working for their own destruction. On 2:9 at-Tabari describes the same blindness from inside. The hypocrite supposes that he is doing his own soul a kindness, while he is leading it to its ruin. Nothing hurts yet, so nothing warns him. This verse is the warning, given while there is still time to hear it.",
+            "bn": "ঠিক কোন জিনিসটা তাদের চোখ এড়ায়? তাবারীর উত্তর, নিজেদের কাজে তারা নিজেদের জন্য কী ধ্বংস ডেকে আনছে, তা তারা জানে না। মুয়াসসারের কথা আরও ধারালো: তারা অনুভবই করে না যে নিজেদের ধ্বংসের জন্যই খেটে চলেছে। ২:৯ আয়াতের আলোচনায় তাবারী এই অন্ধতাকে দেখান ভেতর থেকে। মুনাফিক ভাবে, সে নিজের উপকার করছে, অথচ নিজেকে সে নিয়ে যাচ্ছে সর্বনাশের দিকে। এখনো কোথাও ব্যথা নেই, তাই কিছুই তাকে সাবধান করে না। এ আয়াতই সেই সাবধানবাণী, এসেছে শোনার সময় থাকতেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stepping Out of the Doorway",
+          "bn": "দরজা ছেড়ে দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "The verse describes idolaters of Makkah who knew the Prophet ﷺ and worked to keep people from him. It describes what the text describes, and licenses nothing against any living person or community. It is no label for a relative who does not pray, a friend with doubts, or someone who asks a hard question. Nor does it tell anyone to stay silent about real harm: in 3:104 forbidding wrong is a duty. What it condemns is keeping people from the truth.",
+            "bn": "আয়াতটি মক্কার সেই মুশরিকদের কথা বলে, যারা নবী ﷺ-কে চিনত, আর মানুষকে তাঁর কাছ থেকে দূরে রাখতে খাটত। এ আয়াত কেবল তা-ই বর্ণনা করে যা এর কথায় আছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। যে আত্মীয় নামাজ পড়েন না, যে বন্ধুর মনে সংশয়, কিংবা যে কঠিন প্রশ্ন করে, তাদের গায়ে সেঁটে দেওয়ার তকমা এটি নয়। সত্যিকারের ক্ষতি দেখেও চুপ থাকতে বলা হচ্ছে, তা-ও নয়। ৩:১০৪ আয়াতে অন্যায় থেকে নিষেধ করা দায়িত্ব। এখানে নিন্দা করা হয়েছে মানুষকে সত্য থেকে আটকে রাখার।"
+          },
+          {
+            "en": "The sound hadiths al-Qurtubi brings here concern Abu Talib and belong with 28:56; no commentary read here attaches one about barring others. A general narration, not tied to the verse, shows its opposite. In Sahih al-Bukhari (2518) Abu Dharr (RA) asks about the best deeds, and keeps asking what remains if he cannot do them. The last answer is: \"Refrain from harming others for this will be regarded as a charitable deed for your own good.\" Harm aimed at others comes home, and so does harm held back. Whoever cannot yet help someone towards good can at least leave the way clear.",
+            "bn": "কুরতুবী এখানে যে সহীহ হাদীসগুলো আনেন, সেগুলো আবু তালিবকে নিয়ে, সেগুলোর জায়গা ২৮:৫৬ আয়াতে। অন্যকে আটকানো নিয়ে কোনো হাদীস এখানে পড়া কোনো তাফসীর জুড়ে দেয় না। একটি সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে যুক্ত নয়, তবে এর উল্টো ছবিটা দেখায়। সহীহ বুখারীতে (২৫১৮) আবু যর (রাঃ) সবচেয়ে ভালো আমলের কথা জিজ্ঞেস করেন, আর বারবার জানতে চান, তা না পারলে কী করবেন। শেষ উত্তরটি এই: \"মানুষকে তোমার অনিষ্ট থেকে রেহাই দাও। কারণ এটা এমন সদকা, যা তুমি নিজেকেই করছ।\" (আমাদের অনুবাদ) অন্যের দিকে ছোড়া ক্ষতি নিজের ঘরে ফেরে, থামিয়ে রাখা ক্ষতিও তেমনি ফেরে সদকা হয়ে। কাউকে ভালোর দিকে এগিয়ে দিতে এখনো না পারলে অন্তত পথটা খোলা রাখা যায়।"
+          },
+          {
+            "en": "Today this rarely looks like a guard at a pass. It may be a laugh when a brother starts going to the mosque, a remark that the new study circle will not last, or a tired \"why bother?\" to a child who wants to learn a surah. Before such words come out, one question helps: is there a real harm here, or do I only want company in my own distance? And if I have already cooled someone's wish, a short message today can warm it again.",
+            "bn": "আজ এমনটা করতে কেউ সাধারণত গিরিপথে পাহারা বসায় না। ভাই মসজিদে যাওয়া শুরু করলে একটু হেসে ওঠা, নতুন হালাকাটা বেশিদিন টিকবে না বলে একটা মন্তব্য, কিংবা যে শিশু একটা সূরা শিখতে চায় তাকে ক্লান্ত গলায় বলা 'কী দরকার?'। এমন কথা মুখে আসার আগে একটা প্রশ্ন কাজে দেয়: এখানে কি সত্যিই কোনো ক্ষতি আছে, নাকি আমি নিজের দূরত্বে একজন সঙ্গী চাইছি? আর কারও ইচ্ছা যদি আগেই ঠান্ডা করে দিয়ে থাকি, আজকের একটা ছোট্ট বার্তাই তা আবার জাগিয়ে তুলতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:27": {
     "sections": [
       {

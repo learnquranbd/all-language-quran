@@ -72843,6 +72843,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When Allah lightens a duty, receive it as mercy from One who knew your weakness all along, and bring your whole patience to the part that remains.",
     "lessonBn": "আল্লাহ কোনো দায়িত্ব হালকা করলে তা গ্রহণ করুন রহমত হিসেবে। আপনার দুর্বলতা তিনি বরাবরই জানতেন। আর যেটুকু বাকি রইল, তাতে পুরো ধৈর্য নিয়ে লেগে থাকুন।"
+  },
+  "6:26": {
+    "reflectionEn": "They had listened, and called it old stories. That could have been the end of it: a man hears, refuses, and goes home. These went further. They kept other people from hearing, and they kept their own distance too. It must have felt like winning. Every listener turned back at the edge of town looked like one more loss for the Prophet ﷺ. Then the verse says where the harm was really landing: on themselves, and they did not notice. That last part unsettles me. I can cool someone's wish to pray with one tired joke, call it honesty, and feel nothing at all. If I cannot yet walk towards something good, can I at least step out of the doorway?",
+    "reflectionBn": "তারা শুনেছিল, শুনে বলেছিল পুরোনো দিনের গল্প। ব্যাপারটা সেখানেই থামতে পারত। মানুষ শোনে, মানে না, বাড়ি ফিরে যায়। এরা আরও এগিয়ে গেল। অন্যদের শুনতে দিল না, নিজেরাও দূরে সরে রইল। নিশ্চয়ই মনে হচ্ছিল তারা জিতছে। শহরের মুখ থেকে একজন শ্রোতাকে ফিরিয়ে দিলেই যেন নবী ﷺ-এর আরেকটা হার। অথচ আয়াত জানিয়ে দেয় ক্ষতিটা আসলে কোথায় গিয়ে পড়ছিল: তাদের নিজেদের উপর, আর তারা টেরও পায়নি। এই শেষ কথাটাই আমাকে অস্থির করে। কারও নামাজের ইচ্ছা আমি একটা ক্লান্ত ঠাট্টায় ঠান্ডা করে দিতে পারি, তাকে স্পষ্ট কথা বলে চালিয়ে দিতে পারি, আর কিছুই টের না পেতে পারি। কোনো ভালোর দিকে এখনো যদি হাঁটতে না পারি, অন্তত দরজাটা ছেড়ে কি দাঁড়াতে পারি?",
+    "pointsEn": [
+      "Whose step towards something good have I cooled lately, with a joke, a sigh or a warning nobody asked for?",
+      "What do I keep my distance from, and do I find myself wanting others to stay away from it too?",
+      "When I talk someone out of a good plan, am I protecting them, or protecting myself from being left behind?",
+      "What harm might I be doing to myself right now that I have simply stopped feeling?",
+      "Who once held a door open for me, and for whom could I do the same this week?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কার ভালো কাজের উৎসাহ আমি ঠান্ডা করে দিয়েছি, একটা ঠাট্টায়, একটা দীর্ঘশ্বাসে, কিংবা না চাইতেই দেওয়া কোনো সাবধানবাণীতে?",
+      "কোন জিনিস থেকে আমি দূরে থাকি, আর মনে মনে কি চাই যে অন্যরাও তা থেকে দূরে থাকুক?",
+      "কাউকে যখন ভালো কোনো পরিকল্পনা থেকে সরিয়ে আনি, তখন কি তাকে বাঁচাই, নাকি নিজে পিছিয়ে পড়ার অস্বস্তি থেকে নিজেকে বাঁচাই?",
+      "এই মুহূর্তে নিজের এমন কোন ক্ষতি হয়তো করে চলেছি, যা টের পাওয়াই বন্ধ হয়ে গেছে?",
+      "একদিন কে আমার জন্য দরজা খুলে ধরেছিল, আর এ সপ্তাহে আমি কার জন্য তা করতে পারি?"
+    ],
+    "lessonEn": "Never stand between a person and the truth; whoever bars others from good while staying away from it ruins only himself, often without feeling it.",
+    "lessonBn": "কোনো মানুষ আর সত্যের মাঝখানে কখনো দাঁড়াবেন না। যে নিজে ভালো থেকে দূরে থাকে আর অন্যকেও আটকায়, সে শুধু নিজেকেই ধ্বংস করে, অনেক সময় টেরও পায় না।"
   }
 };
 
