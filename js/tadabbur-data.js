@@ -78421,6 +78421,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Care for those who turn away, speak gently and pray for them, but do not let grief consume you: they cannot harm Allah, and their guidance is in His hand.",
     "lessonBn": "যারা মুখ ফিরিয়ে নেয় তাদের জন্য দরদ রাখুন, নরম করে বলুন, দোয়া করুন, কিন্তু দুঃখে নিজেকে শেষ করবেন না: তারা আল্লাহর কোনো ক্ষতি করতে পারে না, আর তাদের হিদায়াত তাঁরই হাতে।"
+  },
+  "16:5": {
+    "reflectionEn": "On a cold night I pull a blanket up to my chin and call it mine. This verse follows the warmth back to where it began, on the body of an animal that never knew me. Allah says He created the herds, and that in them is warmth for you, and benefits, and food. Warmth is named first. Before anyone asks what is for dinner, a shivering person has been covered. Then comes one wide word, benefits, left open, as if I were meant to fill it in. I have worn, drunk and eaten from this list all my life and seldom read it. What is on my shoulders today? Whose body grew it first? And when I felt warm, did I thank the One who put the warmth there?",
+    "reflectionBn": "শীতের রাতে কম্বলটা গলা পর্যন্ত টেনে নিয়ে ভাবি, এটা আমার। এ আয়াত সেই ওমের পিছু পিছু হেঁটে তার শুরুর জায়গায় পৌঁছে যায়, এমন এক পশুর গায়ে, যে আমাকে কোনোদিন চিনতও না। আল্লাহ বলছেন, গবাদিপশু তিনিই সৃষ্টি করেছেন, আর তাতে তোমাদের জন্য আছে উষ্ণতা, আছে নানা উপকার, আছে খাবার। সবার আগে এসেছে উষ্ণতার কথা। রাতে কী রান্না হবে, সে প্রশ্ন ওঠার আগেই কাঁপতে থাকা মানুষটির গায়ে কিছু একটা তুলে দেওয়া হয়েছে। এরপর আসে খোলা একটি শব্দ, উপকার। যেন বাকিটা আমাকেই ভেবে ভেবে পূরণ করতে হবে। সারা জীবন এই তালিকা থেকে পরেছি, পান করেছি, খেয়েছি, অথচ তালিকাটা পড়ে দেখেছি কমই। আজ আমার কাঁধে কী আছে? সবার আগে কার গায়ে তা গজিয়েছিল? আর গা যখন গরম হলো, এই ওম যিনি রেখেছেন তাঁর শুকরিয়া কি আদায় করেছি?",
+    "pointsEn": [
+      "What kept me warm the last time I was cold, and did I think of Allah when the shivering stopped?",
+      "If I had to fill in the word 'benefits' from my own home today, what would I write first?",
+      "Which gift have I used for so long that I now think of it as simply mine?",
+      "Is there something warm lying unused in my cupboard that someone else needs this winter?",
+      "When I sit down to eat, do I remember that a living creature stood between the field and my plate?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন শীতে কষ্ট পেয়েছি, কী আমাকে ওম দিয়েছিল? কাঁপুনি থামার পর কি আল্লাহর কথা মনে পড়েছিল?",
+      "'উপকার' শব্দটির ঘরে আজ যদি নিজের বাড়ি থেকে কিছু লিখতে হয়, সবার আগে কী লিখব?",
+      "কোন নিয়ামত এত দিন ধরে ব্যবহার করছি যে এখন সেটাকে স্রেফ নিজের জিনিস বলে মনে হয়?",
+      "আমার আলমারিতে কি এমন কোনো গরম কাপড় পড়ে আছে, যা এই শীতে অন্য কারও দরকার?",
+      "খেতে বসে কি মনে থাকে যে মাঠ আর আমার থালার মাঝখানে একটি জীবন্ত প্রাণী ছিল?"
+    ],
+    "lessonEn": "Trace the warmth you wear and the food you eat back to the One who created their source, thank Him by name, and pass some of that warmth on.",
+    "lessonBn": "গায়ের ওম আর পাতের খাবার কোথা থেকে এল, ভাবতে ভাবতে তার স্রষ্টা পর্যন্ত পৌঁছান। তাঁর নাম নিয়ে শুকরিয়া আদায় করুন, আর সেই উষ্ণতার কিছুটা অন্যের হাতেও তুলে দিন।"
   }
 };
 

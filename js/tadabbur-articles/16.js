@@ -475,6 +475,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Answer Made of Wool",
+          "bn": "পশমে লেখা জবাব"
+        },
+        "p": [
+          {
+            "en": "Wa-l-an'ama khalaqaha, lakum fiha dif'un wa-manafi'u wa-minha ta'kulun: and the grazing livestock, He created them; for you in them is warmth and benefits, and from them you eat. The verse just before ended with a man disputing his Lord, and the reflection on 16:4 stays with him. This verse turns to what he has been given. Al-Qurtubi states the link in a single line: when Allah had mentioned man, He mentioned what He had favoured him with.",
+            "bn": "ওয়াল আনআমা খালাকাহা, লাকুম ফীহা দিফউন ওয়া মানাফিউ ওয়া মিনহা তা'কুলূন: আর গবাদিপশু, তিনিই তাদের সৃষ্টি করেছেন। তাতে তোমাদের জন্য আছে উষ্ণতা আর নানা উপকার, আর তা থেকে তোমরা খাও। ঠিক আগের আয়াত শেষ হয়েছিল এমন এক মানুষকে দিয়ে, যে তার রবের সঙ্গে তর্ক জুড়েছে। তার কথা আছে ১৬:৪ আয়াতের আলোচনায়। এ আয়াত তাকায় সেই মানুষটি কী কী পেয়েছে, সেদিকে। দুই আয়াতের যোগটা কুরতুবী এক লাইনে বলে দেন: মানুষের কথা বলার পর আল্লাহ বললেন, তিনি তাকে কী অনুগ্রহ করেছেন।"
+          },
+          {
+            "en": "At-Tabari hears more than kindness in it. He opens his comment with the words: and among His proofs against you, O people, is the livestock He created for you and made to serve you. Ibn Kathir keeps to the other side and says that Allah is recounting His favour to His servants. So one sentence can be read as evidence and as gift. Set after 16:4, that is striking. The man who argues is not met here with a louder argument. He is reminded of what is keeping him warm.",
+            "bn": "তাবারী এতে দয়ার চেয়েও বেশি কিছু শোনেন। তাঁর আলোচনা শুরু এভাবে: হে মানুষ, তোমাদের বিপক্ষে তাঁর প্রমাণগুলোর একটি হলো সেই গবাদিপশু, যা তিনি তোমাদের জন্য সৃষ্টি করে তোমাদের কাজে লাগিয়ে দিয়েছেন। ইবন কাসীর থাকেন অন্য দিকটিতে। তিনি বলেন, আল্লাহ এখানে বান্দাদের প্রতি তাঁর অনুগ্রহের কথা মনে করিয়ে দিচ্ছেন। একই বাক্য তাই প্রমাণও, উপহারও। ১৬:৪ আয়াতের পরে রেখে পড়লে ব্যাপারটা মনে দাগ কাটে। যে মানুষ তর্ক করছে, তার সামনে এখানে আরও চড়া গলার কোনো তর্ক নেই। তাকে শুধু মনে করিয়ে দেওয়া হচ্ছে, কীসের ওমে সে আরামে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Wealth That Grazes",
+          "bn": "যে সম্পদ চরে বেড়ায়"
+        },
+        "p": [
+          {
+            "en": "Which animals are al-an'am? Ibn Kathir, al-Qurtubi, al-Baghawi and al-Muyassar give one answer: camels, cattle and ghanam, a word for the flocks of sheep and goats. Ibn Kathir adds that Surat al-An'am details them as eight mates, and that count belongs to 6:143. Al-Qurtubi passes on a definition from the lexicographer al-Jawhari that suits this verse well. The an'am are al-mal ar-ra'iya, wealth that grazes, and the name falls most often on camels.",
+            "bn": "আল-আনআম বলতে কোন পশু? ইবন কাসীর, কুরতুবী, বাগাভী আর মুয়াসসার একই উত্তর দেন: উট, গরু আর গানাম, অর্থাৎ ভেড়া ও ছাগলের পাল। ইবন কাসীর যোগ করেন, সূরা আনআমে এদের আটটি জোড়ার হিসাবে খুলে বলা হয়েছে। সে হিসাবের জায়গা ৬:১৪৩। ভাষাবিদ জাওহারীর একটি সংজ্ঞা কুরতুবী তুলে ধরেন, এ আয়াতের সঙ্গে তা দারুণ মানায়। আনআম হলো আল-মালুর রাইয়া, যে সম্পদ চরে বেড়ায়। আর নামটি সবচেয়ে বেশি খাটে উটের বেলায়।"
+          },
+          {
+            "en": "He then refines the usage. Na'am and an'am are said mostly of camels, and they are said of the three kinds together, but not of sheep and goats on their own. For proof he quotes Hassan (RA), who remembers a deserted camp where there had once been na'am and sheep among the meadows. Since the line names the sheep separately, al-Qurtubi says, na'am there means camels alone. He also notes that an'am may be masculine or feminine; that question is followed up at 16:66.",
+            "bn": "এরপর তিনি ব্যবহারটা আরেকটু খোলাসা করেন। নাআম আর আনআম বেশির ভাগ সময় বলা হয় উটকে। তিনটি জাতের পশু একসঙ্গে থাকলেও বলা হয়, কিন্তু শুধু ভেড়া-ছাগলকে বলা হয় না। প্রমাণ হিসেবে তিনি হাসসান (রাঃ)-এর কবিতা আনেন। কবি সেখানে এক জনশূন্য বসতির কথা মনে করছেন, যার চারণভূমিতে একদিন নাআম আর ভেড়া চরত। ভেড়ার নাম আলাদা করে এসেছে, তাই কুরতুবী বলেন, সেখানে নাআম মানে কেবল উট। আনআম শব্দটি পুংলিঙ্গও হয়, স্ত্রীলিঙ্গও হয়, এ কথাও তিনি জানান। সে আলোচনা আছে ১৬:৬৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Homes for 'For You'",
+          "bn": "'তোমাদের জন্য' বসবে কোথায়"
+        },
+        "p": [
+          {
+            "en": "The word lakum, for you, stands in the middle of the verse and can lean either way. Joined to what comes before, it says: He created them for you. Joined to what follows, it says: for you in them is warmth. The printed text read here sets a pause mark after khalaqaha, so that lakum opens the next clause. Al-Baghawi divides the words in the same way. He explains He created them, and only then quotes for you in them is warmth as a single piece.",
+            "bn": "লাকুম, তোমাদের জন্য, কথাটি আয়াতের মাঝখানে দাঁড়িয়ে আছে, আর দুদিকেই হেলতে পারে। আগের অংশের সঙ্গে জুড়লে অর্থ হয়: তিনি তাদের সৃষ্টি করেছেন তোমাদের জন্য। পরের অংশের সঙ্গে জুড়লে: তোমাদের জন্য তাতে আছে উষ্ণতা। এখানে যে মুদ্রিত পাঠ দেখা হয়েছে, তাতে থামার চিহ্নটি বসেছে খালাকাহার পরে। ফলে লাকুম দিয়ে শুরু হয় পরের অংশ। বাগাভীও কথাগুলো এভাবেই ভাগ করেন। আগে তিনি 'তিনি তাদের সৃষ্টি করেছেন' অংশের ব্যাখ্যা দেন, তারপর 'তোমাদের জন্য তাতে আছে উষ্ণতা' একসঙ্গে উদ্ধৃত করেন।"
+          },
+          {
+            "en": "Others quote it the first way. Al-Qurtubi opens his first point with khalaqaha lakum, and al-Muyassar writes that Allah created them for you, O people. As-Sa'di explains khalaqaha lakum as for your sake, for your benefits and your interests, and then says that among those benefits is that for you in them is warmth. His comment uses the word twice, once on each side. None of these commentaries argues the matter or faults the other division. One tells why the herds were made, and the other what is found in them.",
+            "bn": "অন্যরা উদ্ধৃত করেন প্রথমভাবে। কুরতুবীর প্রথম আলোচনাটাই শুরু হয় 'খালাকাহা লাকুম' দিয়ে। মুয়াসসারে আছে, হে মানুষ, আল্লাহ এগুলো তোমাদের জন্য সৃষ্টি করেছেন। সা'দী 'খালাকাহা লাকুম'-এর অর্থ করেন: তোমাদেরই কারণে, তোমাদের উপকার আর কল্যাণের জন্য। এরপর বলেন, সেসব উপকারের একটি হলো, তোমাদের জন্য তাতে আছে উষ্ণতা। তাঁর ব্যাখ্যায় কথাটি দুবার আসে, দুই পাশে একবার করে। এ নিয়ে এই তাফসীরগুলোর কেউ তর্ক তোলেননি, অন্য ভাগটিকে ভুলও বলেননি। এক পাঠে জানা যায় পশুগুলো কেন সৃষ্টি হলো, অন্য পাঠে জানা যায় তাদের মধ্যে কী আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Warmth You Can Put On",
+          "bn": "যে ওম গায়ে জড়ানো যায়"
+        },
+        "p": [
+          {
+            "en": "Dif' is the word the verse puts first. Al-Qurtubi glosses it as warmth, and as whatever people warm themselves with from the wool, fur and hair of these animals: garments, quilts and wraps. Dif' is the name of the thing that warms you, so Arabs say of a man that he has no dif' on him. They also say, sit in the dif' of this wall, meaning in its shelter. The word belongs to anyone who has ever come in from the cold.",
+            "bn": "আয়াতে সবার আগে এসেছে দিফ শব্দটি। কুরতুবী এর অর্থ করেন উষ্ণতা। আবার এসব পশুর পশম আর লোম দিয়ে মানুষ যা কিছু বানিয়ে গা গরম রাখে, তা-ও দিফ: পোশাক, লেপ, গায়ের চাদর। যা আপনাকে ওম দেয়, তারই নাম দিফ। আরবরা তাই কারও সম্পর্কে বলে, তার গায়ে কোনো দিফ নেই। আবার বলে, এই দেয়ালের দিফে বসো, মানে দেয়ালের আড়ালে। শীত থেকে এসে যে কখনো ঘরে ঢুকেছে, শব্দটি তার চেনা।"
+          },
+          {
+            "en": "The early glosses in at-Tabari stay close to cloth. Ibn 'Abbas (RA) says: clothes. Mujahid says: clothing that is woven. Qatada says that in them you have clothing, benefit and bulgha, enough to get by on. Ibn Zayd thinks of the night, and names the warmth of the quilts that Allah made from them. At-Tabari himself speaks of garments in which you keep warm, and al-Baghawi of garments and quilts. As-Sa'di counts hides along with wool and hair, and adds bedding and dwellings to the clothes.",
+            "bn": "তাবারীতে প্রথম যুগের যেসব ব্যাখ্যা আছে, সেগুলো কাপড়ের আশপাশেই থাকে। ইবন আব্বাস (রাঃ) বলেন: পোশাক। মুজাহিদ বলেন: বোনা পোশাক। কাতাদা বলেন, তাতে তোমাদের জন্য আছে পোশাক, উপকার আর বুলগা, মানে দিন চলে যাওয়ার মতো সম্বল। ইবন যায়দের মনে পড়ে রাতের কথা। তিনি বলেন সেই লেপের ওমের কথা, যা আল্লাহ এসব পশু থেকে দিয়েছেন। তাবারী নিজে বলেন এমন পোশাকের কথা, যা পরে তোমরা গা গরম রাখো। বাগাভী বলেন পোশাক আর লেপ। সা'দী পশম ও লোমের সঙ্গে চামড়াও ধরেন, আর পোশাকের সঙ্গে যোগ করেন বিছানা ও ঘর।"
+          },
+          {
+            "en": "Which animal gives which fibre, and how hides become tents, is told at 16:80. What can be noticed here is the choice of word, and the remark is ours. The verse could have said wool, or clothing. It says warmth, which is what a person feels when the clothing has done its work. The gift is named by its effect on whoever receives it. Later in the surah, 16:81 speaks of garments that guard against heat, and its reflection looks back to this verse for the cold.",
+            "bn": "কোন পশু থেকে কোন আঁশ আসে, চামড়া কীভাবে তাঁবু হয়, সে কথা আছে ১৬:৮০ আয়াতে। এখানে চোখে পড়ে শব্দের বাছাই, আর এ কথাটা আমাদের নিজেদের। আয়াতে পশম বলা যেত, পোশাকও বলা যেত। বলা হয়েছে উষ্ণতা। পোশাক তার কাজটা করার পর মানুষ যা টের পায়, এ তারই নাম। যে পেল, তার গায়ে কেমন লাগল, সেই অনুভূতি দিয়েই উপহারটির পরিচয়। এই সূরার ১৬:৮১ আয়াতে আছে গরম ঠেকানো পোশাকের কথা। সেখানকার আলোচনা শীতের প্রসঙ্গে এই আয়াতের দিকেই ফিরে তাকায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Herds That Warm Each Other",
+          "bn": "গায়ে গা লাগিয়ে থাকা পাল"
+        },
+        "p": [
+          {
+            "en": "There is a second reading of dif', and it is not about cloth. Al-Qurtubi writes that it is narrated from Ibn 'Abbas (RA) that their dif' is their offspring, and he adds: and Allah knows best. He then quotes al-Jawhari's dictionary, where dif' is the young of camels, their milk and whatever else is gained from them, with this verse as the example. On that reading the word points to the herd's increase, the calf and the lamb, and not to the coat on its back.",
+            "bn": "দিফ শব্দের আরেকটি অর্থও আছে, তাতে কাপড়ের কথা নেই। কুরতুবী লেখেন, ইবন আব্বাস (রাঃ) থেকে বর্ণিত আছে, এদের দিফ হলো এদের বাচ্চা। সঙ্গে জুড়ে দেন: আল্লাহই ভালো জানেন। এরপর তিনি আনেন জাওহারীর অভিধানের কথা। সেখানে দিফ মানে উটের বাচ্চা, তার দুধ আর তা থেকে আরও যা কিছু পাওয়া যায়। উদাহরণ হিসেবে দেওয়া আছে এই আয়াতটিই। এভাবে পড়লে শব্দটি পশুর গায়ের পশম বোঝায় না, বোঝায় পালের বেড়ে ওঠা, নতুন বাছুর আর ভেড়ার ছানা।"
+          },
+          {
+            "en": "At-Tabari has a report close to this, through 'Ikrima, but there Ibn 'Abbas is explaining two words at once, warmth and benefits, and says: the offspring of every beast. The report does not say which of the two he meant. Al-Qurtubi himself, a few lines further on, gives almost the same words from Ibn 'Abbas under benefits. Two other chains in at-Tabari have Ibn 'Abbas explain dif' as clothes. The commentators leave these reports side by side, and so does this reflection.",
+            "bn": "এর কাছাকাছি একটি বর্ণনা তাবারীতেও আছে, ইকরিমার সূত্রে। তবে সেখানে ইবন আব্বাস (রাঃ) উষ্ণতা আর উপকার, দুটি শব্দের ব্যাখ্যা দিচ্ছেন একসঙ্গে। তিনি বলেন: প্রতিটি পশুর বাচ্চা। দুটির মধ্যে ঠিক কোনটি বোঝাতে চেয়েছেন, বর্ণনায় তা নেই। কয়েক লাইন পরে কুরতুবী নিজেও ইবন আব্বাস থেকে প্রায় একই কথা আনেন, এবার উপকার শব্দের নিচে। আবার তাবারীর অন্য দুটি সূত্রে ইবন আব্বাস দিফ-এর অর্থ করেছেন পোশাক। তাফসীরকারেরা বর্ণনাগুলো পাশাপাশি রেখে দিয়েছেন। এ লেখাতেও সেভাবেই রইল।"
+          },
+          {
+            "en": "Al-Qurtubi's notes on the root hold one more picture. A large herd of camels is called mudfi'a, he says, because its animals warm one another with their breath. Camels thick with fur and fat are called mudfa'a, a usage he takes from al-Asma'i, and he quotes a line of ash-Shammakh about the frost and what such camels carry on their backs. The warmth was theirs before it was ours. What a person draws over his shoulders in winter was first given to a creature standing out in the cold.",
+            "bn": "শব্দটির মূল নিয়ে কুরতুবীর আলোচনায় আরেকটি ছবি আছে। তিনি বলেন, উটের বড় পালকে বলা হয় মুদফিআ, কারণ তারা নিঃশ্বাস দিয়ে একে অন্যকে গরম রাখে। আর যে উটের গায়ে ঘন লোম আর চর্বি, তাকে বলে মুদফাআ। এ ব্যবহারটি তিনি নিয়েছেন আসমাঈ থেকে। সঙ্গে আনেন শাম্মাখের একটি পঙক্তি, তাতে আছে তুষারের কথা আর এমন উট পিঠে যা বয়ে বেড়ায় তার কথা। ওমটা আমাদের হওয়ার আগে ছিল তাদের। শীতে মানুষ যা কাঁধে জড়ায়, তা প্রথমে দেওয়া হয়েছিল খোলা ঠান্ডায় দাঁড়িয়ে থাকা এক প্রাণীকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word for the Rest",
+          "bn": "বাকি সবকিছুর জন্য এক শব্দ"
+        },
+        "p": [
+          {
+            "en": "After warmth comes manafi', benefits, with no list attached, and the commentators supply lists of their own. Ibn 'Abbas (RA), in at-Tabari, says it is the food and drink people gain from them. Mujahid names a mount, milk and meat; in another report, which Ibn Jurayj says reached him from Mujahid, the offspring comes first, then riding, milk and meat. Al-Qurtubi's version of Mujahid has riding, carrying, milk, meat and ghee. The same man is remembered with slightly different lists, which suits a word that sets no limit.",
+            "bn": "উষ্ণতার পর আসে মানাফি, নানা উপকার। সঙ্গে কোনো তালিকা নেই, তাফসীরকারেরা তাই নিজেরাই তালিকা দেন। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, এ হলো পশু থেকে মানুষ যে খাবার আর পানীয় পায়। মুজাহিদ বলেন বাহন, দুধ আর গোশত। আরেকটি বর্ণনা মুজাহিদের কাছ থেকে তাঁর কাছে পৌঁছেছে বলে জানান ইবন জুরাইজ। তাতে সবার আগে বাচ্চা, তারপর চড়া, দুধ আর গোশত। কুরতুবীর আনা মুজাহিদের কথায় আছে চড়া, বোঝা বওয়া, দুধ, গোশত আর ঘি। একই মানুষের নামে তালিকা একটু একটু আলাদা। যে শব্দ কোনো সীমা টানে না, তার সঙ্গে এটা মানায়।"
+          },
+          {
+            "en": "Later writers do the same. At-Tabari gives milk, and backs to ride on. Al-Baghawi gives offspring, milk, riding, carrying and other things. Al-Muyassar adds hides. As-Sa'di simply says: benefits other than that. Ma'arif al-Qur'an, commenting on 16:5 to 16:7 together, remarks that one word was considered sufficient for countless benefits in the meat, skin, bone and hair of animals. In that brevity it finds a hint of every later use in food, dress, medicine and the home. That last step is its own reading.",
+            "bn": "পরের লেখকেরাও একই পথে হাঁটেন। তাবারী বলেন দুধ আর চড়ার মতো পিঠের কথা। বাগাভী বলেন বাচ্চা, দুধ, চড়া, বোঝা বওয়া আর আরও অনেক কিছু। মুয়াসসার যোগ করে চামড়া। সা'দী শুধু বলেন: এ ছাড়া অন্যান্য উপকার। মাআরিফুল কুরআন ১৬:৫ থেকে ১৬:৭ একসঙ্গে আলোচনা করতে গিয়ে বলে, পশুর গোশত, চামড়া, হাড় আর লোমের অগণিত উপকারের জন্য একটি শব্দই যথেষ্ট মনে করা হয়েছে। এই সংক্ষিপ্ত কথার ভেতরে সে খাবার, পোশাক, ওষুধ আর ঘরের জিনিসে পরের যুগের সব ব্যবহারেরও ইশারা পায়। শেষ কথাটি মাআরিফুল কুরআনের নিজস্ব পাঠ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Meal Stands Apart",
+          "bn": "খাবারের কথা আলাদা কেন"
+        },
+        "p": [
+          {
+            "en": "If benefits already covers everything, why does the verse go on to say, and from them you eat? Al-Qurtubi answers that eating is mentioned on its own because it is the greater part of the benefits. He also records another view, introduced only with it is said: the meaning is that from their meat you eat when they are slaughtered. At-Tabari attends to the grammar. The sense is, among the livestock is that whose meat you eat; the word for that which was dropped, because min, from, already points to it.",
+            "bn": "উপকার শব্দটিতেই যদি সব এসে যায়, তাহলে আলাদা করে 'আর তা থেকে তোমরা খাও' বলা কেন? কুরতুবীর উত্তর, খাওয়াটাই উপকারের বড় অংশ, তাই তার কথা আলাদা করে এসেছে। 'বলা হয়' কথাটুকু দিয়ে তিনি আরেকটি মতও আনেন: অর্থ হলো, জবাইয়ের সময় তোমরা তাদের গোশত থেকে খাও। তাবারী দেখেন বাক্যের গড়ন। তাঁর মতে অর্থ দাঁড়ায়, গবাদিপশুর মধ্যে এমনও আছে যার গোশত তোমরা খাও। 'যা' বোঝানোর শব্দটি বাদ পড়েছে, কারণ মিন, অর্থাৎ থেকে, শব্দটিই সেদিকে ইশারা করে দেয়।"
+          },
+          {
+            "en": "What is eaten is described a little differently too. Al-Baghawi says their meat. Ibn Kathir, who has already mentioned drinking their milk, says that people eat of their young. Ma'arif al-Qur'an brings the dairy foods in here as well: milk, butter, yogurt and butter-oil, taken while the animal lives. Some early scholars compared this clause with the wording of 16:8 when they discussed horse meat. That debate is set out at 16:8, and nothing is ruled on here. In this verse the clause stands as one more gift.",
+            "bn": "কী খাওয়া হয়, সে বর্ণনাতেও একটু তফাত আছে। বাগাভী বলেন, তাদের গোশত। ইবন কাসীর আগেই দুধ পানের কথা বলেছেন, এখানে বলেন, মানুষ তাদের বাচ্চা থেকে খায়। মাআরিফুল কুরআন দুধের খাবারগুলোও এখানেই আনে: দুধ, মাখন, দই, ঘি, যা পশু বেঁচে থাকতেই পাওয়া যায়। ঘোড়ার গোশত নিয়ে আলোচনায় প্রথম যুগের কোনো কোনো আলেম এই বাক্যকে ১৬:৮ আয়াতের কথার সঙ্গে মিলিয়ে দেখেছেন। সে বিতর্ক ১৬:৮ আয়াতের আলোচনায় আছে। এখানে কোনো বিধান দেওয়া হচ্ছে না। এ আয়াতে বাক্যটি আরও একটি নিয়ামতের কথা, এটুকুই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Narrow-Sleeved Travelling Cloak",
+          "bn": "সফরের সরু হাতার জুব্বা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's last point is about wearing wool. The verse, he says, indicates it, and the Messenger of Allah ﷺ wore it, as did prophets before him such as Musa (AS). His evidence is the report of al-Mughira (RA), found in Sahih Muslim (274) and Sahih al-Bukhari (5799). In outline, on a night journey al-Mughira poured water for the Prophet ﷺ to wash for prayer. He had on a woollen cloak whose sleeves were so narrow that he had to bring his arms out from beneath it.",
+            "bn": "কুরতুবীর শেষ আলোচনাটি পশমি কাপড় পরা নিয়ে। তিনি বলেন, এ আয়াত থেকে তার ইঙ্গিত মেলে। আল্লাহর রাসূল ﷺ তা পরেছেন, তাঁর আগে মূসা (আঃ)-এর মতো নবীরাও পরেছেন। তাঁর দলীল মুগীরা (রাঃ)-এর বর্ণনা, যা আছে সহীহ মুসলিম (২৭৪) আর সহীহ বুখারীতে (৫৭৯৯)। সংক্ষেপে ঘটনাটি এই: এক রাতের সফরে মুগীরা নবী ﷺ-এর ওযুর পানি ঢেলে দিচ্ছিলেন। তাঁর গায়ে ছিল পশমের এক জুব্বা। তার হাতা এত সরু ছিল যে জুব্বার নিচ দিয়ে তাঁকে হাত বের করে আনতে হয়েছিল।"
+          },
+          {
+            "en": "So the warmth this verse names once lay on his shoulders ﷺ, on a dark road, as an ordinary traveller's garment. Al-Qurtubi then quotes Ibn al-'Arabi, who praises wool as the dress of the righteous and notes that it is worn soft and rough, fine, middling and poor. The praise is Ibn al-'Arabi's. The verse itself ranks no one by what they wear. It says lakum, for you, and the coarse blanket and the fine shawl both come under that word.",
+            "bn": "এ আয়াত যে উষ্ণতার কথা বলছে, একদিন এক অন্ধকার পথে তা ছিল নবী ﷺ-এর কাঁধে, সাধারণ এক মুসাফিরের পোশাক হয়ে। কুরতুবী এরপর ইবনুল আরাবীর কথা আনেন। তিনি পশমকে নেককারদের পোশাক বলে প্রশংসা করেন, আর জানান যে তা নরমও পরা হয়, খসখসেও, ভালো, মাঝারি, মামুলি সব মানেরই। প্রশংসাটা ইবনুল আরাবীর। আয়াত নিজে কাউকে পোশাক দিয়ে মাপে না। আয়াত বলে লাকুম, তোমাদের জন্য। মোটা কম্বল আর মিহি শাল, দুটিই সেই এক শব্দের ভেতরে পড়ে।"
+          },
+          {
+            "en": "None of the commentaries read here reports an occasion of revelation. Apart from the report on wool, and a phrase in al-Jawhari's entry cited without source or grading, they bring no narration. A general one can stand beside the verse. In Sunan Ibn Majah (2304), Umm Hani' (RA) narrates that the Prophet ﷺ said to her: \"Keep sheep, for in them is blessing!\" Ibn Majah gives no grading with it. The Arabic word is ghanam, one of the three kinds named under al-an'am, and the advice is given to her personally.",
+            "bn": "এখানে যে তাফসীরগুলো পড়া হয়েছে, তার কোনোটিতে আয়াতটি নাযিলের কোনো উপলক্ষ নেই। পশমের ওই বর্ণনা আর জাওহারীর অভিধানে উৎস ও মান ছাড়া আসা একটি বাক্যাংশ বাদ দিলে আর কোনো হাদীসও তাঁরা আনেননি। তবে সাধারণ একটি বর্ণনা আয়াতের পাশে রাখা যায়। সুনান ইবন মাজাহতে (২৩০৪) উম্মু হানী (রাঃ) জানান, নবী ﷺ তাঁকে বলেছিলেন: \"গানাম পালো, কেননা তাতে বরকত আছে\" (আমাদের অনুবাদ)। ইবন মাজাহ এর সঙ্গে কোনো মান উল্লেখ করেননি। গানাম মানে ভেড়া ও ছাগল। তাফসীরকারেরা আনআমের যে তিনটি জাতের নাম নেন, এটি তার একটি। আর পরামর্শটি দেওয়া হয়েছে তাঁকেই, ব্যক্তিগতভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Blanket in the Cupboard",
+          "bn": "আলমারিতে তুলে রাখা কম্বল"
+        },
+        "p": [
+          {
+            "en": "Most people reading this verse now own no herd. The wool arrives folded, with a label in the collar, and the milk arrives in a carton. Nothing in either reminds us of an animal, so the verse has to do the reminding. It begins with khalaqaha, He created them, before it says a word about use. Every benefit that follows hangs on that verb. Farmers, weavers and shopkeepers all did their part, and deserve their thanks, but not one of them made the sheep.",
+            "bn": "আজ যারা এ আয়াত পড়েন, তাদের বেশির ভাগেরই কোনো পশুর পাল নেই। পশমি কাপড় আসে ভাঁজ করা, গলায় লেবেল লাগানো। দুধ আসে প্যাকেটে। কোনোটা দেখেই পশুর কথা মনে পড়ে না, মনে করিয়ে দেওয়ার কাজটা তাই আয়াতকেই করতে হয়। কাজে লাগানোর কোনো কথা বলার আগে সে বলে খালাকাহা, তিনিই তাদের সৃষ্টি করেছেন। পরের সব উপকার ঝুলে আছে এই একটি ক্রিয়ার উপর। খামারি, তাঁতি, দোকানি সবাই নিজের কাজটুকু করেছেন, তাঁরা ধন্যবাদ পাওয়ার যোগ্য। কিন্তু ভেড়াটি তাঁদের কেউ বানাননি।"
+          },
+          {
+            "en": "Two small habits can follow. The next time a coat or a blanket stops the shivering, say alhamdulillah at that moment, while the warmth is still noticeable. Then open the cupboard. If something warm has lain there unused for a winter or two, there is probably someone nearby whose nights are colder than yours. Passing it on is our suggestion, not a ruling taken from the verse. As for what is owed to the animals that gave it, the reflections on 16:7 and 36:72 take that up.",
+            "bn": "এখান থেকে দুটি ছোট অভ্যাস গড়ে তোলা যায়। এরপর যখন কোনো কোট বা কম্বলে কাঁপুনি থামবে, ঠিক তখনই আলহামদুলিল্লাহ বলুন, ওমটা টের পেতে পেতে। তারপর আলমারিটা খুলুন। গরম কিছু যদি এক-দুই শীত ধরে পড়ে থাকে, তাহলে আশপাশে হয়তো এমন কেউ আছে যার রাত আপনার রাতের চেয়ে ঠান্ডা। সেটা তাকে দিয়ে দেওয়ার কথা আমাদের পরামর্শ, আয়াত থেকে নেওয়া কোনো বিধান নয়। আর যে পশুরা এই ওম দিল, তাদের প্রতি আমাদের কী করণীয়, সে কথা আছে ১৬:৭ আর ৩৬:৭২ আয়াতের আলোচনায়।"
+          }
+        ]
+      }
+    ]
+  },
   "16:6": {
     "sections": [
       {
