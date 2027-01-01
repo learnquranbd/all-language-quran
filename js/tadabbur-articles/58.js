@@ -303,6 +303,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "58:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Debt Is His",
+          "bn": "দেনাটা স্বামীর"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina yuzahiruna min nisa'ihim: and those who pronounce zihar against their wives. The previous verse judged the words themselves, objectionable and false (58:2). Here the subject is what follows when the man who said them wants his marriage back. At-Tabari restates the formula in the plural: those who say to their wives, you are to us like our mothers' backs. Three things then come in a row: a going back, a freeing, and a wait. The wife whose complaint opened the surah is met in the reflection on 58:1.",
+            "bn": "ওয়াল্লাযীনা ইউযাহিরূনা মিন নিসাইহিম: আর যারা তাদের স্ত্রীদের সঙ্গে জিহার করে। কথাটা কেমন, আগের আয়াত তা বলে দিয়েছে: আপত্তিকর আর মিথ্যা (৫৮:২)। যে স্বামী কথাটা বলেছে সে এখন সংসারে ফিরতে চাইলে কী হবে, এই আয়াত সেদিকে মোড় নেয়। তাবারী কথাটা বহুবচনে আবার শোনান: যারা স্ত্রীদের বলে, তোমরা আমাদের কাছে আমাদের মায়েদের পিঠের মতো। এরপর পরপর তিনটি জিনিস আসে: ফিরে আসা, মুক্ত করা, আর অপেক্ষা। যে নারীর ফরিয়াদ দিয়ে সূরার শুরু, তাঁর কথা আছে ৫৮:১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi points to something left unsaid. The sentence opens with these men, its predicate is the freeing of a neck, and 'alayhim, upon them, has been dropped because the speech already points to it: upon them is the freeing of a neck. At-Tabari fills the gap the same way: so upon him. The words were the husband's, and the debt is his. Nothing in the verse is asked of the wife, and nothing hints that she earned what was said. A woman who has heard such words should find no blame for herself here.",
+            "bn": "একটা শব্দ এখানে উহ্য আছে, কুরতুবী সেটা ধরিয়ে দেন। বাক্যের শুরু এই লোকদের দিয়ে, আর তাদের সম্পর্কে খবরটা হলো একটি ঘাড় মুক্ত করা। মাঝের 'আলাইহিম', অর্থাৎ তাদের উপর, কথাটি বলা হয়নি, কারণ বাক্য থেকেই তা বোঝা যায়: তাদের উপর দায়িত্ব একজন দাস মুক্ত করা। তাবারীও ফাঁকটা একইভাবে পূরণ করেন: তার উপর দায়িত্ব। কথাটা ছিল স্বামীর, দেনাটাও তার। স্ত্রীর কাছে আয়াত কিছুই চায় না। কথাটা তার প্রাপ্য ছিল, এমন কোনো ইঙ্গিতও দেয় না। যে নারীকে এমন কথা শুনতে হয়েছে, তিনি যেন এখানে নিজের কোনো দোষ না খোঁজেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Answers to One Clause",
+          "bn": "এক বাক্যাংশে সাত মত"
+        },
+        "p": [
+          {
+            "en": "Thumma ya'uduna lima qalu: then they go back to, or on, what they said. Al-Qurtubi calls this a difficult expression and counts seven positions on it. Much hangs on the answer, for he infers from the clause that the expiation is not owed for speaking alone until the going back is joined to it. Al-Baghawi says likewise that going back makes it due. Yet he also reports a group, naming Mujahid and ath-Thawri, for whom the zihar itself makes it due; the going back, for them, is a return to what people did in the Jahiliyya.",
+            "bn": "সুম্মা ইয়াঊদূনা লিমা কালূ: তারপর তারা যা বলেছিল, সেদিকে বা তা থেকে ফিরে আসে। কুরতুবী একে কঠিন এক বাক্যাংশ বলেন, আর এ নিয়ে সাতটি মত গোনেন। উত্তরের উপর অনেক কিছু নির্ভর করে। কারণ তিনি এখান থেকে বোঝেন, শুধু মুখে বললেই কাফফারা আসে না, তার সঙ্গে ফিরে আসাটাও যোগ হতে হয়। বাগাভীও বলেন, ফিরে আসার কারণেই কাফফারা ওয়াজিব হয়। তবে তিনি আরেক দলের কথাও জানান, নাম নেন মুজাহিদ ও সাওরীর। তাঁদের মতে জিহার করলেই কাফফারা এসে যায়, আর ফিরে আসা মানে জাহিলি যুগে লোকে যা করত তাতে ফিরে যাওয়া।"
+          },
+          {
+            "en": "For many the going back is towards the wife, and they differ over when it happens. Al-Qurtubi gives the resolve to be intimate as the well-known view of Abu Hanifa and his companions. Al-Baghawi lists those who say it is intimacy itself: al-Hasan, Qatada, Tawus and az-Zuhri, though at-Tabari's own reports from Qatada speak of a man who wants to return to her. Ahmad ibn Hanbal, in Ibn Kathir, names either. Malik and Abu Hanifa are each reported in several ways; in Malik's Muwatta', al-Qurtubi says, it is resolving both to keep her and to be with her.",
+            "bn": "অনেকের মতে এ ফিরে আসা স্ত্রীর দিকে। কিন্তু ঠিক কখন তা ঘটে, তা নিয়ে তাঁরা একমত নন। কুরতুবী জানান, আবু হানীফা ও তাঁর সঙ্গীদের প্রসিদ্ধ মত হলো মিলনের দৃঢ় ইচ্ছা করা। আর মিলনটাই ফিরে আসা, এ কথা যাঁরা বলেন বাগাভী তাঁদের নাম দেন: হাসান, কাতাদা, তাউস ও যুহরী। অবশ্য তাবারী কাতাদা থেকে যে বর্ণনাগুলো আনেন, সেখানে কথাটা এমন স্বামীর, যে স্ত্রীর কাছে ফিরতে চায়। ইবন কাসীরের বর্ণনায় আহমাদ ইবন হাম্বল দুটির যেকোনোটির কথাই বলেন। মালিক ও আবু হানীফা দুজনের মতই কয়েকভাবে বর্ণিত। কুরতুবীর ভাষ্যে, মুওয়াত্তায় মালিকের কথা হলো স্ত্রীকে রাখা আর তার কাছে যাওয়া, দুটোরই দৃঢ় ইচ্ছা করা।"
+          },
+          {
+            "en": "As-Sa'di lays out the reasoning on both sides without choosing. For the resolve: Allah placed the expiation before the touching, and that can only be so if the resolve alone brings it due. For the act: they go back to what they said, and what they had spoken about was intimacy itself. Then he says that on either view, once the going back is there, the expiation for this prohibition is the freeing of a neck. The scholars part over the moment, and as-Sa'di shows them meeting again at the duty.",
+            "bn": "সা'দী দুই পক্ষের যুক্তিই তুলে ধরেন, কিন্তু কোনো পক্ষ বেছে নেন না। যাঁরা ইচ্ছার কথা বলেন তাঁদের যুক্তি: আল্লাহ কাফফারা রেখেছেন স্পর্শের আগে, আর শুধু ইচ্ছা করলেই তা ওয়াজিব না হলে এমনটা সম্ভব নয়। যাঁরা মিলনের কথা বলেন তাঁদের যুক্তি: তারা যা বলেছিল তাতেই ফিরছে, আর তাদের সেই কথা তো ছিল মিলন নিয়েই। এরপর সা'দী বলেন, যে মতই ধরা হোক, ফিরে আসা ঘটলে এই হারাম করে নেওয়ার কাফফারা হলো একজন দাস মুক্ত করা। মুহূর্তটা নিয়ে আলেমরা আলাদা হয়েছেন, আর সা'দী দেখান, দায়িত্বের জায়গায় এসে তাঁরা আবার মিলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Holding On, or Repeating It",
+          "bn": "ধরে রাখা, নাকি আবার বলা"
+        },
+        "p": [
+          {
+            "en": "Ash-Shafi'i looks at what the husband leaves undone. In Ibn Kathir's report, going back means he keeps her after the zihar for long enough to have divorced her, and does not. Al-Qurtubi gives the reasoning: by zihar he meant to make her forbidden, so if he holds back from divorce he has returned to where he was. Al-Qurtubi then objects, among other points, that thumma, then, suggests some delay, and that going back must be something the man does, while the passing of time is no act of his.",
+            "bn": "শাফিঈ দেখেন স্বামী কোন কাজটা করল না। ইবন কাসীরের বর্ণনায়, তাঁর মতে ফিরে আসা মানে জিহারের পর স্ত্রীকে এতটা সময় রেখে দেওয়া, যার মধ্যে তালাক দেওয়া যেত, অথচ সে দিল না। যুক্তিটা কুরতুবী জানান: জিহার করে সে স্ত্রীকে হারাম করতে চেয়েছিল, তাই তালাক থেকে বিরত থাকলে সে আগের অবস্থাতেই ফিরে এল। কুরতুবী এরপর কয়েকটি আপত্তি তোলেন। একটি হলো, 'সুম্মা' বা তারপর শব্দটি কিছুটা বিলম্ব বোঝায়। আরেকটি হলো, ফিরে আসা স্বামীর নিজের করা কোনো কাজ হতে হবে, আর সময় গড়িয়ে যাওয়া তার কোনো কাজ নয়।"
+          },
+          {
+            "en": "Another view takes the clause at its most literal: he goes back to the words by saying them a second time. Ibn Kathir names Dawud and Ibn Hazm for it and rejects it outright. Al-Qurtubi relays Ibn al-'Arabi's argument: Allah called this speech objectionable and false, so how could a man be told that he owes an expiation only once he repeats it? The accounts of those who pronounced zihar, he adds, mention no repetition. Al-Qurtubi still finds him too harsh on those who held the view, since others held it too.",
+            "bn": "আরেকটি মত বাক্যাংশটিকে একেবারে আক্ষরিক অর্থে নেয়: সে কথাটা দ্বিতীয়বার বলে কথাটাতেই ফিরে যায়। ইবন কাসীর এ মতে দাউদ ও ইবন হাযমের নাম নেন, আর মতটি সরাসরি নাকচ করেন। কুরতুবী ইবনুল আরাবীর যুক্তি শোনান: আল্লাহ এ কথাকে আপত্তিকর ও মিথ্যা বলেছেন। তাহলে কাউকে কীভাবে বলা যায় যে কথাটা আবার বললে তবেই তোমার উপর কাফফারা আসবে? তিনি আরও বলেন, যাঁরা জিহার করেছিলেন তাঁদের ঘটনায় দ্বিতীয়বার বলার কোনো উল্লেখ নেই। তবু কুরতুবীর চোখে, এ মতের লোকদের ব্যাপারে ইবনুল আরাবী বেশি কঠোর হয়েছেন, কারণ অন্যরাও এ মত পোষণ করেছেন।"
+          },
+          {
+            "en": "Even one man's view can arrive in two shapes. Al-Baghawi and al-Qurtubi count Abu al-'Aliya among those who speak of repeating the words. At-Tabari's report from him says only that lima qalu means fima qalu, in what they said: he goes back in it. So names should be held with some care here. This reflection weighs none of these positions against another and gives no ruling. Someone living with such words, on either side of them, needs a qualified scholar who can hear the whole case.",
+            "bn": "একজনের মতও দুই চেহারায় পৌঁছাতে পারে। বাগাভী ও কুরতুবী আবুল আলিয়াকে রাখেন তাঁদের দলে, যাঁরা কথাটা আবার বলার কথা বলেন। অথচ তাবারী তাঁর থেকে যে বর্ণনা আনেন, তাতে শুধু এটুকু আছে: 'লিমা কালূ' মানে 'ফীমা কালূ', অর্থাৎ যা বলেছে সে বিষয়ে; সে তাতে ফিরে আসে। তাই কোন মত কার, তা বলতে গিয়ে এখানে একটু সাবধান থাকা দরকার। এই আলোচনা কোনো মতকে অন্যটির উপরে রাখছে না, কোনো ফতোয়াও দিচ্ছে না। এমন কথা যিনি বলেছেন বা যাঁকে বলা হয়েছে, তাঁর দরকার একজন যোগ্য আলেম, যিনি পুরো ঘটনাটা শুনবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Against One's Own Word",
+          "bn": "নিজের কথার বিপক্ষে ফেরা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari settles the phrase through its smallest letter. The lam in lima qalu, he says, has the sense of ila, to, or fi, in: they go back to undo the prohibition they spoke, and make lawful what they had made forbidden. Al-Qurtubi reports al-Farra' reading it as 'an, from: they turn back from what they said. He also cites al-Akhfash, that lam and ila take each other's place, as guidance is joined to lam in 7:43 and to ila in 37:23. On these readings the man is turning against his own sentence.",
+            "bn": "তাবারী সবচেয়ে ছোট হরফটি দিয়ে বাক্যাংশের মীমাংসা করেন। তাঁর মতে 'লিমা কালূ'-র লাম এখানে 'ইলা' (দিকে) বা 'ফী' (মধ্যে) অর্থে এসেছে। অর্থাৎ মুখে যা হারাম করেছিল, সেই কথা ভেঙে তারা তা আবার হালাল করতে ফিরে আসে। কুরতুবী জানান, ফাররা একে পড়েন 'আন' (থেকে) অর্থে: যা বলেছিল তা থেকে তারা ফিরে আসে। আখফাশের কথাও তিনি আনেন, লাম আর ইলা একে অন্যের জায়গায় বসে। যেমন হেদায়েতের কথা ৭:৪৩ আয়াতে এসেছে লাম দিয়ে, আর ৩৭:২৩ আয়াতে ইলা দিয়ে। এসব পাঠে মানুষটি দাঁড়াচ্ছে তার নিজের বলা কথারই বিপক্ষে।"
+          },
+          {
+            "en": "Al-Baghawi also passes on a gloss from Ibn 'Abbas that reaches further inside. He explained the going back as regret: they regret it, and so they return to affection. Ma'arif al-Qur'an carries the same sense from him, that they regret what they said and wish to live with their wives again. The jurists have to ask when a duty begins, and their question is a real one. This gloss listens for what moves a man before any of that: he is sorry, and he wants the warmth back.",
+            "bn": "বাগাভী ইবন আব্বাস (রাঃ)-এর একটি ব্যাখ্যাও আনেন, যা আরও ভেতরে পৌঁছায়। তিনি এই ফিরে আসাকে বুঝিয়েছেন অনুতাপ দিয়ে: তারা অনুতপ্ত হয়, তাই আবার ভালোবাসার বন্ধনে ফিরে আসে। মাআরিফুল কুরআনও তাঁর থেকে একই অর্থ জানায়: যা বলেছে তার জন্য তারা অনুতপ্ত, আর স্ত্রীর সঙ্গে আবার সংসার করতে চায়। দায়িত্বটা ঠিক কখন শুরু হয়, ফকীহদের তা জিজ্ঞেস করতেই হয়, আর প্রশ্নটা জরুরি। এই ব্যাখ্যা কান পাতে তারও আগের জায়গায়, মানুষটাকে যা নাড়া দেয় সেখানে: সে অনুতপ্ত, আর হারানো উষ্ণতাটুকু সে ফেরত চায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Someone Else Walks Free",
+          "bn": "মুক্তি পায় আরেকজন মানুষ"
+        },
+        "p": [
+          {
+            "en": "Fa-tahriru raqabatin: then the freeing of a neck. Al-Qurtubi explains the verb simply: I made him hurr, free. At-Tabari says it means releasing a neck, whether a male or a female slave. Why a person in bondage is called a neck is told in the reflection on 90:13. What stands out here is where the act has been placed. A husband has spoken falsely inside his own house, and the first thing required of him reaches past that house, to a stranger to the quarrel whose whole life changes because of it.",
+            "bn": "ফাতাহরীরু রাকাবাহ: তাহলে একটি ঘাড় মুক্ত করা। কুরতুবী ক্রিয়াটি সহজ করে বোঝান: আমি তাকে হুর, অর্থাৎ স্বাধীন করে দিলাম। তাবারী বলেন, এর মানে একজন দাস বা দাসীকে মুক্ত করা। দাসত্বে থাকা মানুষকে কেন ঘাড় বলা হয়, সে কথা আছে ৯০:১৩ আয়াতের আলোচনায়। এখানে চোখে পড়ে কাজটা কোথায় রাখা হয়েছে। স্বামী মিথ্যা কথা বলেছে নিজের ঘরের ভেতরে। অথচ তার কাছে প্রথম যা চাওয়া হলো, তা সেই ঘর ছাড়িয়ে যায় এমন একজনের কাছে, এই ঝগড়ার সঙ্গে যার কোনো সম্পর্কই নেই, কিন্তু যার গোটা জীবন এতে বদলে যায়।"
+          },
+          {
+            "en": "This should be said plainly. The verse speaks to a world in which human beings were owned. It does not praise that state or invite anyone back to it. It takes a wrong done by the tongue and makes its first remedy a way out of bondage for someone. Each time a man of that world had to answer for these words and had the means, a person was to go free. For the one who does not find this, the passage does not stop: 58:4 gives what comes next, and its reflection follows those steps.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন এক সমাজের সঙ্গে কথা বলছে, যেখানে মানুষ মানুষের মালিক হতো। সেই অবস্থার প্রশংসা এখানে নেই, তাতে ফিরে যাওয়ার ডাকও নেই। বরং মুখের এক অন্যায়ের প্রথম প্রতিকার হিসেবে আয়াতটি কারও দাসত্ব থেকে বেরোনোর পথ খুলে দেয়। সেই সমাজে সামর্থ্য আছে এমন কাউকে যতবার এই কথার দায় মেটাতে হয়েছে, ততবার একজন মানুষের মুক্তি পাওয়ার কথা। যে তা পায় না, তার জন্যও কথা এখানে থামে না। এরপর কী, তা আছে ৫৮:৪ আয়াতে, আর সেই ধাপগুলো নিয়ে আলোচনাও সেখানে।"
+          },
+          {
+            "en": "Salama ibn Sakhr felt the weight of this first step. He had pronounced zihar until Ramadan should end, did not keep to it, and went to the Prophet ﷺ himself. Sunan Abu Dawud (2213) has this exchange: \"He said: Free a slave. I said: By Him Who sent you with truth, I do not possess a neck other than this: and I struck the surface of my neck.\" Abu Dawud gives no grading. At-Tirmidhi (3299) grades his version hasan, while recording a remark that Sulayman ibn Yasar, who narrates it, did not hear from Salama.",
+            "bn": "প্রথম ধাপটা কত ভারী, সালামা ইবন সাখর (রাঃ) তা টের পেয়েছিলেন। রমযান শেষ হওয়া পর্যন্ত তিনি জিহার করেছিলেন, কিন্তু তা ধরে রাখতে পারেননি। তারপর নিজেই নবী ﷺ-এর কাছে গেলেন। সুনান আবু দাউদে (২২১৩) কথাবার্তাটা এভাবে আছে: \"তিনি বললেন, একজন দাস মুক্ত করো। আমি বললাম, যিনি আপনাকে সত্যসহ পাঠিয়েছেন তাঁর কসম, এই ঘাড়টা ছাড়া আমার আর কোনো ঘাড় নেই। আর আমি নিজের ঘাড়ের উপর হাত মারলাম।\" আবু দাউদ কোনো মান উল্লেখ করেননি। তিরমিযী (৩২৯৯) তাঁর বর্ণনাটিকে হাসান বলেছেন। সেই সঙ্গে তিনি এ মন্তব্যও তুলে ধরেছেন যে, বর্ণনাকারী সুলাইমান ইবন ইয়াসার সালামা থেকে সরাসরি শোনেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First the Repair, Then the Nearness",
+          "bn": "আগে শোধরানো, পরে কাছে আসা"
+        },
+        "p": [
+          {
+            "en": "Min qabli an yatamassa: before they touch each other. At-Tabari spells it out both ways, before the man touches his wife or she touches him. He reports a disagreement over how much the word covers. Al-Hasan and Sufyan took it narrowly, as intimacy itself; others said the verse is general and takes in every touch, and a further report has al-Hasan himself disliking it. Al-Baghawi and al-Qurtubi give the narrower reading as that of most scholars, and al-Qurtubi names Malik for the wider, with ash-Shafi'i reported on both sides. The reflection on 58:4 names more of the early voices.",
+            "bn": "মিন কাবলি আই ইয়াতামাস্সা: তারা পরস্পরকে স্পর্শ করার আগে। তাবারী দুই দিক থেকেই কথাটা খুলে বলেন: স্বামী স্ত্রীকে ছোঁয়ার আগে, বা স্ত্রী স্বামীকে ছোঁয়ার আগে। শব্দটা কতদূর পর্যন্ত যায়, তা নিয়ে তিনি মতভেদের কথাও জানান। হাসান ও সুফিয়ান একে সীমিত অর্থে নিয়েছেন, অর্থাৎ শুধু মিলন। অন্যরা বলেছেন, আয়াতটি ব্যাপক, সব রকম স্পর্শই এর মধ্যে পড়ে। আরেক বর্ণনায় হাসান নিজেও স্পর্শ অপছন্দ করতেন। বাগাভী ও কুরতুবী সীমিত অর্থটিকে বেশির ভাগ আলেমের মত বলেন। ব্যাপক অর্থের পক্ষে কুরতুবী মালিকের নাম নেন, আর শাফিঈ থেকে দুটি মতই বর্ণিত। প্রথম যুগের আরও কয়েকজনের নাম আছে ৫৮:৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What if the order is broken? Al-Qurtubi says the man has sinned and the expiation still stands. He reports others who held that a second one is added, or that the first lapses because its time has gone, and answers the latter with a comparison: a prayer delayed past its hour is still owed. Al-Baghawi agrees that it remains on him, without a second. A man who had slipped in this very way came and told the Prophet ﷺ; the wording is in the reflection on 58:4. Failing at the order did not close the way.",
+            "bn": "এই ক্রম ভেঙে গেলে কী হবে? কুরতুবী বলেন, সে গুনাহ করল, তবে কাফফারা তার উপর রয়েই গেল। তিনি অন্যদের মতও জানান: কারও মতে আরেকটি কাফফারা যোগ হয়, কারও মতে সময় পেরিয়ে যাওয়ায় আগেরটাও আর থাকে না। শেষ মতটির জবাব তিনি দেন একটি তুলনা দিয়ে: নামাযের ওয়াক্ত পার হয়ে গেলেও নামায তো পড়তেই হয়। বাগাভীও বলেন, কাফফারা তার জিম্মায় থেকে যায়, দ্বিতীয় আরেকটি আসে না। ঠিক এভাবেই পা পিছলে যাওয়া একজন এসে নবী ﷺ-কে তা জানিয়েছিলেন। সেই বর্ণনা আছে ৫৮:৪ আয়াতের আলোচনায়। ক্রম রাখতে না পারায় ফেরার পথ বন্ধ হয়ে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counsel You Can Feel",
+          "bn": "যে উপদেশ মনে দাগ কাটে"
+        },
+        "p": [
+          {
+            "en": "Dhalikum tu'azuna bihi: that is what you are admonished with. The commentators hear different weights in the verb. Al-Qurtubi and al-Baghawi gloss it as you are commanded with it, Ibn Kathir as you are restrained by it. At-Tabari keeps the sense of counsel: your Lord made this binding as an admonition, so that you take heed and give up zihar and false speech. For as-Sa'di, admonition means stating a ruling together with encouragement and warning, so the ruling and the appeal to the heart arrive together.",
+            "bn": "যালিকুম তূআযূনা বিহী: এ দিয়েই তোমাদের উপদেশ দেওয়া হচ্ছে। ক্রিয়াটিতে তাফসীরকারেরা একেকজন একেক রকম জোর শোনেন। কুরতুবী ও বাগাভীর ব্যাখ্যা: এ দিয়ে তোমাদের আদেশ করা হচ্ছে। ইবন কাসীরের ব্যাখ্যা: এ দিয়ে তোমাদের বিরত রাখা হচ্ছে। তাবারী উপদেশের অর্থটাই ধরে রাখেন: তোমাদের রব এটা ওয়াজিব করেছেন নসিহত হিসেবে, যাতে তোমরা শিক্ষা নাও আর জিহার ও মিথ্যা কথা ছেড়ে দাও। সা'দীর মতে, উপদেশ মানে উৎসাহ ও ভয় দেখানোর সঙ্গে বিধান জানিয়ে দেওয়া। তাই বিধান আর অন্তরের প্রতি ডাক এখানে একসঙ্গেই আসে।"
+          },
+          {
+            "en": "As-Sa'di then pictures it working. A man is about to say the words; he remembers that he would have to free a slave, and he holds himself back. So the cost does its best work when it is never paid. The Muyassar counts the purposes one after another: that you do not fall into zihar and false speech, that you make expiation if you do, and that you do not go back to it. The same few words stand guard before the sentence is spoken and show the way home after it.",
+            "bn": "সা'দী এরপর দেখান, উপদেশটা কীভাবে কাজ করে। কেউ কথাটা বলতে যাচ্ছে, এমন সময় মনে পড়ল, বললে একজন দাস মুক্ত করতে হবে। অমনি সে নিজেকে সামলে নিল। দামটা তাই সবচেয়ে বেশি কাজে লাগে তখনই, যখন তা আর দিতেই হয় না। মুয়াসসার উদ্দেশ্যগুলো একে একে গোনে: তোমরা যেন জিহার ও মিথ্যা কথায় না পড়ো, পড়লে যেন কাফফারা দাও, আর যেন আবার তাতে ফিরে না যাও। অল্প এই কটি শব্দ মুখ খোলার আগে পাহারা দেয়, আর বলে ফেলার পরে ঘরে ফেরার পথ দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Knows What Comes After",
+          "bn": "এরপর কী করি, তিনি জানেন"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu bima ta'maluna khabir: and Allah is Aware of what you do. Al-Qurtubi ties this to the passage: aware of your expiation and of everything else. Ibn Kathir hears care in it, aware of what sets you right and knowing your condition; at-Tabari hears warning, for nothing is hidden and all will be repaid. Both matter in a home, where others see little. Ma'arif al-Qur'an adds that a husband may not simply leave his wife suspended: if she asks, he must return with the expiation or release her, and she may go to a judge.",
+            "bn": "ওয়াল্লাহু বিমা তা'মালূনা খাবীর: আর তোমরা যা করো আল্লাহ তার খবর রাখেন। কুরতুবী একে এই প্রসঙ্গের সঙ্গেই জুড়ে দেন: তোমাদের কাফফারার খবর, আর অন্য সবকিছুরও। ইবন কাসীর এতে যত্নের সুর শোনেন: কিসে তোমাদের ভালো হবে তিনি তা জানেন, তোমাদের অবস্থাও জানেন। তাবারী শোনেন সতর্কবাণী: কিছুই তাঁর কাছে লুকানো নয়, সবকিছুর প্রতিফল তিনি দেবেন। ঘরের ভেতরে দুটোই জরুরি, কারণ সেখানে বাইরের মানুষ কমই দেখে। মাআরিফুল কুরআন যোগ করে, স্বামী স্ত্রীকে ঝুলিয়ে রাখতে পারে না। স্ত্রী দাবি করলে হয় কাফফারা দিয়ে ফিরবে, নয়তো তাকে মুক্ত করে দেবে। স্ত্রী বিচারকের কাছেও যেতে পারেন।"
+          },
+          {
+            "en": "The verse licenses nothing against any living person or household; it speaks to the person whose own words did the harm. Most readers will never say this formula, yet most know the wish to slip back in without mending anything. The verse sets another order: be sorry, pay what is yours to pay, then come near. Salama went home from the Prophet ﷺ and told his people, in Abu Dawud's wording, \"I found with you poverty and bad opinion; and I found with the Prophet (ﷺ) prosperity and good opinion.\" Owning the wrong had led him to kindness.",
+            "bn": "কোনো জীবিত মানুষ বা কারও সংসারের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। যার নিজের কথায় ক্ষতি হয়েছে, কথাটা তাকেই বলা। বেশির ভাগ পাঠক হয়তো কখনোই এ কথা মুখে আনবেন না। কিন্তু কিছু না শুধরেই চুপচাপ আগের জায়গায় ফিরে যাওয়ার ইচ্ছেটা অনেকেরই চেনা। আয়াত অন্য এক ক্রম শেখায়: অনুতপ্ত হও, নিজের দেনা মেটাও, তারপর কাছে এসো। নবী ﷺ-এর কাছ থেকে ফিরে সালামা (রাঃ) তাঁর গোত্রের লোকদের যা বলেছিলেন, আবু দাউদের বর্ণনায় তা এই: \"তোমাদের কাছে পেয়েছি অভাব আর মন্দ ধারণা, আর নবী ﷺ-এর কাছে পেয়েছি সচ্ছলতা আর ভালো ধারণা।\" ভুলটা স্বীকার করেই তিনি দয়ার কাছে পৌঁছেছিলেন।"
+          }
+        ]
+      }
+    ]
+  },
   "58:4": {
     "sections": [
       {

@@ -72763,6 +72763,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before asking for another sign, act on what Allah has already made clear to you, and ask Him for a heart that is certain rather than one that keeps setting conditions.",
     "lessonBn": "আরেকটা নিদর্শন চাওয়ার আগে আল্লাহ যা স্পষ্ট করে দিয়েছেন তার উপর আমল করুন, আর তাঁর কাছে চান দৃঢ় বিশ্বাসের অন্তর, শর্ত জুড়ে দেওয়া অন্তর নয়।"
+  },
+  "58:3": {
+    "reflectionEn": "A man has said words that shut his wife out, and now he wants to come back. The verse does not let him walk in as if nothing was said. Something must happen first: a human being held in bondage goes free. Only then do the two draw near again. Notice who pays. The words were his, so the cost is his, and nothing at all is asked of her. I know the easier way, where I cool down, act normal, and hope nobody mentions what I said. This verse teaches a better order: put it right, then come close. And it ends by reminding me that Allah is aware of everything I do, including the repair I keep putting off.",
+    "reflectionBn": "স্বামীর মুখের কথায় স্ত্রী দূরে সরে গেছে, এখন সে আবার ফিরতে চায়। কিন্তু কিছুই হয়নি এমন ভাব করে ঘরে ঢুকে পড়ার সুযোগ আয়াতটি তাকে দেয় না। আগে একটা কাজ হতে হবে: দাসত্বে আটকে থাকা একজন মানুষ মুক্তি পাবে। তারপরই দুজন আবার কাছাকাছি আসবে। দামটা কে দিচ্ছে, সেটাও দেখার মতো। কথাটা ছিল স্বামীর, তাই দামও তার। স্ত্রীর কাছে কিছুই চাওয়া হয়নি। সহজ রাস্তাটা আমার ভালোই চেনা। রাগ পড়ে গেলে স্বাভাবিক হয়ে যাই, আর মনে মনে চাই, কী বলেছিলাম তা যেন কেউ না তোলে। এ আয়াত আরও ভালো একটা নিয়ম শেখায়: আগে শুধরে নাও, তারপর কাছে এসো। শেষে মনে করিয়ে দেয়, আমি যা করি আল্লাহ তার সবটুকুর খবর রাখেন। যে ভুল শোধরানোর কাজ আমি কেবলই পিছিয়ে দিচ্ছি, তার খবরও।",
+    "pointsEn": [
+      "After I have hurt someone at home, do I put it right first, or just wait for the mood to pass?",
+      "What did my last apology actually cost me, beyond the words?",
+      "Is there someone still carrying the weight of something I said, while I act as if it were settled?",
+      "Have I ever made the person I hurt do the work of bringing us back together?",
+      "Which repair am I putting off, knowing that Allah is aware of the delay?"
+    ],
+    "pointsBn": [
+      "ঘরের কাউকে কষ্ট দেওয়ার পর আমি কি আগে ভুলটা শুধরে নিই, নাকি শুধু মন ভালো হওয়ার অপেক্ষায় থাকি?",
+      "শেষবার যখন মাফ চেয়েছি, মুখের কথাটুকু ছাড়া আমার আর কী খরচ হয়েছিল?",
+      "আমার বলা কোনো কথার ভার কি কেউ এখনো বয়ে বেড়াচ্ছে, অথচ আমি ভাব করছি সব মিটে গেছে?",
+      "যাকে কষ্ট দিয়েছি, সম্পর্ক জোড়া লাগানোর খাটুনিটাও কি কখনো তার ঘাড়েই চাপিয়েছি?",
+      "কোন ভুল শোধরানোর কাজ আমি পিছিয়ে দিচ্ছি, যদিও জানি আল্লাহ এই দেরির খবরও রাখেন?"
+    ],
+    "lessonEn": "When your words have pushed someone away, put the wrong right before you ask for closeness again, and carry the cost yourself instead of leaving it to the one you hurt.",
+    "lessonBn": "আপনার কথায় কেউ দূরে সরে গেলে আবার কাছে আসার আগে ভুলটা শুধরে নিন। আর তার দাম নিজেই দিন, যাকে কষ্ট দিয়েছেন তার উপর চাপাবেন না।"
   }
 };
 
