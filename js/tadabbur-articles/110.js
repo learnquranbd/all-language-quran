@@ -151,6 +151,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "110:2": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sign He Would See",
+          "bn": "যে আলামত চোখে দেখার"
+        },
+        "p": [
+          {
+            "en": "Wa-ra'ayta n-nasa yadkhuluna fi dini Llahi afwaja: and you see the people entering the religion of Allah in crowds. Seven Arabic words stand between the victory of 110:1 and the command of 110:3. The first verse names what comes from Allah. The second turns to what the Prophet ﷺ will look at: people, in motion, going in. Those two neighbours have their own articles, on the help and the conquest before this verse and on the praise and forgiveness after it. These pages stay with the crowd.",
+            "bn": "ওয়ারাআইতান নাসা ইয়াদখুলূনা ফী দীনিল্লাহি আফওয়াজা: আর তুমি দেখবে, মানুষ দলে দলে আল্লাহর দীনে ঢুকছে। ১১০:১ আয়াতের বিজয় আর ১১০:৩ আয়াতের আদেশ, এ দুইয়ের মাঝখানে সাতটি আরবি শব্দ। প্রথম আয়াত বলেছে আল্লাহর কাছ থেকে কী আসে। এ আয়াত বলছে নবী ﷺ কী দেখবেন: মানুষ আসছে, ভেতরে ঢুকছে। আগের সাহায্য ও বিজয় আর পরের তাসবীহ ও ইস্তিগফার নিয়ে ওই দুই আয়াতের আলাদা প্রবন্ধ আছে। এ লেখা থাকবে মানুষের এই ঢল নিয়ে।"
+          },
+          {
+            "en": "The seeing matters, because it was a sign. Under this verse at-Tabari gathers several chains of a report from 'A'isha (RA), which Muslim also records (Muslim 484). Near the end of his life the Prophet ﷺ was often heard glorifying Allah and asking His forgiveness. When she asked him why, he told her of a sign set for him in his community, which he had now seen, and he recited this surah. The wording is in the article on 110:3. As-Sa'di notes that the verse was good news, and that what it announced did happen.",
+            "bn": "দেখার কথাটা গুরুত্বপূর্ণ, কারণ এটি ছিল একটি আলামত। এ আয়াতের অধীনে তাবারী আয়েশা (রাঃ)-এর একটি বর্ণনা কয়েকটি সনদে এনেছেন, মুসলিমও তা বর্ণনা করেছেন (মুসলিম ৪৮৪)। জীবনের শেষ দিকে নবী ﷺ-কে প্রায়ই আল্লাহর পবিত্রতা ঘোষণা করতে আর ক্ষমা চাইতে শোনা যেত। আয়েশা (রাঃ) কারণ জানতে চাইলে তিনি জানালেন, তাঁর উম্মতের মধ্যে তাঁর জন্য একটি আলামত ঠিক করা ছিল, সেটি তিনি দেখে ফেলেছেন। তারপর এ সূরা পড়লেন। পুরো ভাষ্য আছে ১১০:৩ আয়াতের প্রবন্ধে। সা'দী বলেন, আয়াতটি ছিল সুসংবাদ, আর যে সংবাদ দেওয়া হয়েছিল তা ঘটেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Religion They Entered",
+          "bn": "কার দীনে ঢুকল তারা"
+        },
+        "p": [
+          {
+            "en": "The verse could have said that they enter your religion, or that they join you. It says fi dini Llah, in the religion of Allah. At-Tabari, who explains the phrase while still commenting on 110:1, keeps both sides in view: it is the religion of Allah with which He sent you, and the obedience to you to which He called them. The Messenger ﷺ was sent with it, and following him is part of what people accept. The religion itself is named for Allah, who sent him.",
+            "bn": "আয়াত বলতে পারত, তারা তোমার দীনে ঢুকছে, কিংবা তোমার সঙ্গে যোগ দিচ্ছে। বলেছে ফী দীনিল্লাহ, আল্লাহর দীনে। তাবারী কথাটির ব্যাখ্যা দিয়েছেন ১১০:১ আয়াতের আলোচনাতেই, আর দুটি দিকই ধরে রেখেছেন। এ হলো আল্লাহর সেই দীন, যা দিয়ে তিনি তোমাকে পাঠিয়েছেন। আর তোমার সেই আনুগত্য, যার দিকে তিনি তাদের ডেকেছেন। রাসূল ﷺ প্রেরিত, তাঁকে মানা দীন গ্রহণেরই অংশ। কিন্তু দীনের নাম হয়েছে তাঁর নামে, যিনি তাঁকে পাঠিয়েছেন।"
+          },
+          {
+            "en": "The same two words, din and Allah, stand together in 3:83, which asks whether people desire something other than the religion of Allah. Here the question has its answer in a scene. What follows is our own reflection. Anyone who teaches, preaches or runs a good cause can slip into counting people as their own. This verse describes people coming in whole crowds to the Prophet ﷺ and leaves his own share unmentioned. The people are seen by him, and they are entering what belongs to Allah.",
+            "bn": "'দীন' আর 'আল্লাহ' শব্দ দুটি এভাবেই পাশাপাশি এসেছে ৩:৮৩ আয়াতে। সেখানে প্রশ্ন, তারা কি আল্লাহর দীন ছাড়া অন্য কিছু চায়? এখানে যেন সে প্রশ্নের জবাব একটি দৃশ্যে। এরপরের কথাটুকু আমাদের নিজেদের ভাবনা। যিনি পড়ান, দাওয়াত দেন বা কোনো ভালো কাজ চালান, তিনি অজান্তেই মানুষকে নিজের লোক বলে গুনতে শুরু করতে পারেন। এ আয়াতে নবী ﷺ-এর কাছে দলে দলে মানুষের আসার কথা আছে, অথচ তাঁর নিজের অংশের কথা তোলা হয়নি। তিনি মানুষগুলোকে দেখছেন, আর তারা ঢুকছে এমন কিছুতে যা আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Ones and Twos",
+          "bn": "একজন দুজন থেকে গোটা গোত্র"
+        },
+        "p": [
+          {
+            "en": "Afwaj is the plural of fawj, a band of people. At-Tabari glosses it as throngs, band after band, and reports from Mujahid the doubled word zumaran zumaran, throng upon throng. The Muyassar has groups upon groups. Al-Qurtubi says companies, one after another, and then nation by nation, adding ad-Dahhak's remark that a nation here is forty men. The same word describes the gathering on the Last Day in 78:18, and that article follows it there. Here the bands are walking into faith, in this life, while the door is open.",
+            "bn": "আফওয়াজ হলো ফাওজ শব্দের বহুবচন, মানে মানুষের দল। তাবারী অর্থ করেন ঝাঁকে ঝাঁকে, এক দলের পর আরেক দল। মুজাহিদ থেকে তিনি জোড়া শব্দটি আনেন: যুমারান যুমারা, ঝাঁকের পর ঝাঁক। মুয়াসসার বলে, দলের পর দল। কুরতুবী বলেন, একটির পেছনে আরেকটি জামাত, তারপর বলেন, এক এক উম্মত করে। সঙ্গে দাহহাকের কথাটি জুড়ে দেন, এখানে উম্মত মানে চল্লিশ জন পুরুষ। শেষ দিনের সমাবেশ বোঝাতে এ শব্দই এসেছে ৭৮:১৮ আয়াতে, সে আলোচনা ওই আয়াতের প্রবন্ধে। এখানে দলগুলো ঢুকছে ঈমানে, এই দুনিয়াতেই, দরজা খোলা থাকতে থাকতে।"
+          },
+          {
+            "en": "Al-Baghawi makes the size plainer: the whole tribe, and the whole people together, without fighting. He then carries a saying of al-Hasan that measures the change. After Makkah was opened they entered the religion of Allah in crowds, when before that they had been entering one by one and two by two. That line holds the years before this verse. Each of those ones and twos had come when there was no crowd to join. The verse shows the harvest, and al-Hasan remembers how slowly the field was planted.",
+            "bn": "বাগাভী দলের আকারটা আরও স্পষ্ট করেন: পুরো গোত্র একসঙ্গে, গোটা কওম একসঙ্গে, কোনো যুদ্ধ ছাড়াই। এরপর তিনি হাসানের একটি কথা আনেন, যাতে বদলটা মাপা যায়। মক্কা বিজয়ের পর তারা দলে দলে আল্লাহর দীনে ঢুকতে লাগল, অথচ এর আগে ঢুকত একজন একজন, দুজন দুজন করে। এ আয়াতের আগের বছরগুলো ওই এক বাক্যে ধরা আছে। সেই একজন-দুজনেরা এসেছিলেন এমন সময়ে, যখন যোগ দেওয়ার মতো কোনো ভিড়ই ছিল না। আয়াত দেখায় ফসল, আর হাসান মনে করিয়ে দেন, বীজ বোনা হয়েছিল কত ধীরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All Eyes on One City",
+          "bn": "সবার চোখ এক শহরের দিকে"
+        },
+        "p": [
+          {
+            "en": "Why did they wait? In al-Baghawi's report from al-Hasan, the Arabs reasoned with one another after the conquest. Allah had once protected the people of the Haram from the companions of the elephant, the event of Surah 105. If Muhammad ﷺ had now prevailed over those same people, no one had the power to resist him. Al-Qurtubi tells it in nearly the same words. The memory of a city that an army could not take became, for them, a reason to look again at the man who had entered it.",
+            "bn": "তারা অপেক্ষা করছিল কেন? বাগাভী হাসান থেকে বর্ণনা করেন, বিজয়ের পর আরবরা নিজেদের মধ্যে একটা হিসাব কষেছিল। আল্লাহ একবার হারামের বাসিন্দাদের হাতিওয়ালাদের হাত থেকে বাঁচিয়েছিলেন, যে ঘটনা ১০৫ নম্বর সূরায় আছে। এখন মুহাম্মাদ ﷺ যদি সেই হারামবাসীর উপরই জয়ী হন, তবে তাঁকে ঠেকানোর সাধ্য আর কারও নেই। কুরতুবীও প্রায় একই ভাষায় কথাটা এনেছেন। যে শহর এক বাহিনী নিতে পারেনি, সেই শহরের স্মৃতিই তাদের নতুন করে ভাবাল, কে এই মানুষ, যিনি সেখানে ঢুকলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds a quieter reason. Before the conquest many people were almost convinced that the Prophet ﷺ was true, but fear of the opposition of Quraysh, or some other hesitation, held them back. The conquest removed those obstacles. Read this way, the crowd had been forming unseen for years. Some of the people who seem far from faith may be standing nearer than they look, with a fear they have not told anyone. That last thought is ours, and it is a reason for patience with them.",
+            "bn": "মাআরিফুল কুরআন আরেকটি কারণ জানায়, যা চোখে পড়ে কম। বিজয়ের আগেই অনেকে প্রায় নিশ্চিত হয়ে গিয়েছিল যে নবী ﷺ সত্য। কিন্তু কুরাইশের বিরোধিতার ভয় কিংবা অন্য কোনো দ্বিধা তাদের আটকে রেখেছিল। বিজয় সেই বাধা সরিয়ে দিল। এভাবে দেখলে, ভিড়টা বহু বছর ধরেই চোখের আড়ালে জমছিল। ঈমান থেকে দূরে মনে হয় এমন কেউ কেউ হয়তো যতটা দেখায় তার চেয়ে কাছেই দাঁড়িয়ে আছে, মনে এমন এক ভয় নিয়ে যা কাউকে বলেনি। শেষ কথাটা আমাদের নিজেদের, আর তা তাদের সঙ্গে ধৈর্য ধরারই কারণ।"
+          },
+          {
+            "en": "One family's part in this is told by 'Amr ibn Salama in al-Bukhari (Bukhari 4302), which the 110:3 article cites for the waiting tribes. His people lived where caravans passed, and as a child he memorised the Qur'an he heard from travellers. After the conquest his father hurried to accept Islam and came home with the Prophet's ﷺ instruction that whoever knew the most Qur'an should lead them in prayer. They looked, and it was the boy, six or seven years old. A tribe had entered, and its first need was someone to stand in front and recite.",
+            "bn": "এর ভেতরে একটি পরিবারের গল্প আছে বুখারীতে, আমর ইবন সালামার মুখে (বুখারী ৪৩০২)। গোত্রগুলোর অপেক্ষার কথায় ১১০:৩ আয়াতের প্রবন্ধ এ বর্ণনা এনেছে। তাঁদের বাস ছিল কাফেলার চলার পথে। পথচারীদের মুখে কুরআন শুনে শুনে ছোট্ট আমর তা মুখস্থ করে ফেলতেন। বিজয়ের পর তাঁর বাবা ছুটে গিয়ে ইসলাম গ্রহণ করলেন। ফিরলেন নবী ﷺ-এর নির্দেশ নিয়ে: যে সবচেয়ে বেশি কুরআন জানে, সে-ই নামাজে ইমামতি করবে। খুঁজে দেখা গেল, সে ওই বালক, বয়স ৬ কি ৭ বছর। গোটা গোত্র দীনে ঢুকেছে, আর তাদের প্রথম দরকার এমন একজন, যে সামনে দাঁড়িয়ে তিলাওয়াত করবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which People Are Meant",
+          "bn": "কোন মানুষদের কথা"
+        },
+        "p": [
+          {
+            "en": "An-nas, the people, is a wide word, and the commentators do not fill it in alike. At-Tabari says the various kinds of Arabs and their tribes, the people of Yemen among them, and the tribes of Nizar. Al-Qurtubi opens wider still: the Arabs and others. The Muyassar says simply many people. Against these stands a narrower view that both al-Baghawi and al-Qurtubi report from 'Ikrima and Muqatil: by the people He meant the people of Yemen. Neither commentator rules between the wide reading and the narrow one.",
+            "bn": "আন-নাস, মানে মানুষ, শব্দটি বিস্তৃত। তাফসীরকারেরা একে একভাবে ভরাট করেননি। তাবারী বলেন, আরবদের নানা শ্রেণি ও গোত্র, তাদের মধ্যে ইয়ামানবাসী আছে, আছে নিযারের গোত্রগুলোও। কুরতুবী আরও বড় করে শুরু করেন: আরব ও অন্যরা। মুয়াসসার শুধু বলে, অনেক মানুষ। এর বিপরীতে আছে একটি সীমিত মত, যা বাগাভী ও কুরতুবী দুজনেই ইকরিমা ও মুকাতিল থেকে বর্ণনা করেন: এখানে মানুষ বলে ইয়ামানবাসীকে বোঝানো হয়েছে। বিস্তৃত আর সীমিত, এ দুই অর্থের মধ্যে দুজনের কেউই ফয়সালা দেননি।"
+          },
+          {
+            "en": "Al-Qurtubi explains the narrow view with an arrival, told without a chain. From Yemen came 700 people, believing and obedient. Some were giving the call to prayer, some reciting the Qur'an, and some saying that there is no god but Allah. The Prophet ﷺ was gladdened by it, while 'Umar and Ibn 'Abbas (RA) wept. Ma'arif al-Qur'an mentions the same 700, calling the adhan and reciting as they travelled. One scene held both gladness and tears, and al-Qurtubi does not say here why the two men wept.",
+            "bn": "সীমিত মতটির পেছনে কুরতুবী একটি আগমনের কথা বলেন, কোনো সনদ ছাড়া। ইয়ামান থেকে ৭০০ মানুষ এলেন, ঈমানদার ও অনুগত হয়ে। কেউ আযান দিচ্ছেন, কেউ কুরআন পড়ছেন, কেউ বলছেন লা ইলাহা ইল্লাল্লাহ। নবী ﷺ এতে খুশি হলেন, আর উমর ও ইবন আব্বাস (রাঃ) কাঁদলেন। মাআরিফুল কুরআনও এই ৭০০ জনের কথা বলে, যাঁরা পথ চলতে চলতে আযান দিচ্ছিলেন আর তিলাওয়াত করছিলেন। একই দৃশ্যে আনন্দও ছিল, চোখের পানিও ছিল। ওই দুজন কেন কেঁদেছিলেন, কুরতুবী এখানে তা বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Soft Hearts From Yemen",
+          "bn": "ইয়ামানের নরম হৃদয়গুলো"
+        },
+        "p": [
+          {
+            "en": "With that view al-Qurtubi cites a hadith from Sahih Muslim, through Abu Hurayra (RA). Muslim records it in several wordings under one number (Muslim 52). The one al-Qurtubi gives reads, in the published English: \"There came to you the people from Yemen; they are tender of hearts and mild of feelings, the understanding is Yemenite, the sagacity is Yemenite.\" Al-Baghawi brings a close wording through his own chain. The hadith does not mention this verse. The commentators place it here because it greets the people whom 'Ikrima and Muqatil saw in the crowd.",
+            "bn": "এ মতের সঙ্গে কুরতুবী সহীহ মুসলিমের একটি হাদীস আনেন, আবু হুরায়রা (রাঃ) থেকে। মুসলিম একই নম্বরে এর কয়েকটি ভাষ্য এনেছেন (মুসলিম ৫২)। কুরতুবী যেটি দেন, তার অনুবাদ: \"তোমাদের কাছে ইয়ামানবাসী এসেছে। তাদের হৃদয় বড় কোমল, অন্তর বড় নরম। দীনের বুঝ ইয়ামানী, প্রজ্ঞাও ইয়ামানী।\" (আমাদের অনুবাদ) বাগাভী নিজের সনদে এর কাছাকাছি একটি ভাষ্য আনেন। হাদীসে এ আয়াতের উল্লেখ নেই। তাফসীরকারেরা একে এখানে এনেছেন, কারণ ইকরিমা ও মুকাতিল যাদের এ ভিড়ে দেখেছেন, হাদীসটি তাদেরই স্বাগত জানায়।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir also relay reports in which the Prophet ﷺ himself joins the words of this surah to the coming of the people of Yemen. One of at-Tabari's chains stops at 'Ikrima, and Ibn Kathir notes that it is mursal, without the Companion's name. No collector's grading is given for these reports in the commentaries read here, so they are only mentioned. Muslim's narration is enough for the point. Tenderness is the first thing it says about the newcomers. Understanding and wisdom come after the soft heart.",
+            "bn": "তাবারী ও ইবন কাসীর এমন কিছু বর্ণনাও আনেন, যেখানে নবী ﷺ নিজেই এ সূরার কথাকে ইয়ামানবাসীর আগমনের সঙ্গে মিলিয়েছেন। তাবারীর একটি সনদ ইকরিমায় এসে থেমে যায়। ইবন কাসীর বলেন সেটি মুরসাল, মানে মাঝখানে সাহাবীর নাম নেই। এখানে পড়া তাফসীরগুলোতে এসব বর্ণনার ব্যাপারে কোনো সংকলকের মান উল্লেখ নেই, তাই শুধু উল্লেখ করা হলো। মূল কথার জন্য মুসলিমের বর্ণনাই যথেষ্ট। নতুন আসা মানুষগুলোর পরিচয়ে সেখানে সবার আগে এসেছে কোমলতা। বুঝ আর প্রজ্ঞার কথা এসেছে নরম হৃদয়ের পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Prayer Instead of a Curse",
+          "bn": "বদদোয়ার বদলে দোয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di looks at who these people had been. Many of them, he says, became people of this religion and its helpers after they had been among its enemies. A narration in al-Bukhari (4392), which none of the commentaries read here attaches to the verse, shows how the Prophet ﷺ treated a tribe still on the far side of that change. At-Tufayl ibn 'Amr (RA) told him that his tribe, Daws, had refused Islam, and asked him to pray against them. He prayed for their guidance instead. The reflection on 6:35 gives the wording.",
+            "bn": "এই মানুষগুলো আগে কী ছিল, সা'দীর নজর সেদিকে। তিনি বলেন, তাদের অনেকেই এ দীনের আপনজন ও সাহায্যকারী হয়েছে, অথচ আগে ছিল এর শত্রুদের দলে। বুখারীর একটি বর্ণনা (৪৩৯২) দেখায়, যে গোত্র তখনো বদলায়নি, তার সঙ্গে নবী ﷺ কেমন আচরণ করেছেন। এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। তুফাইল ইবন আমর (রাঃ) তাঁকে জানালেন, তাঁর গোত্র দাওস ইসলাম মানতে অস্বীকার করেছে। তিনি চাইলেন, নবী ﷺ তাদের বিরুদ্ধে দোয়া করুন। নবী ﷺ উল্টো তাদের হেদায়াতের জন্য দোয়া করলেন। পুরো ভাষ্য আছে ৬:৩৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Tufayl (RA) asked for an end to them, and the Prophet ﷺ asked for them to be brought. The verb in this verse fits that prayer: the people enter. Al-Baghawi's words, without fighting, describe how these tribes came in, and 2:256 says that there is no compulsion in the religion; its own article sets out how the scholars read that sentence. This verse reports people coming. It gives no one leave to force a neighbour, a relative or a stranger into faith, or to shame them for standing outside it.",
+            "bn": "তুফাইল (রাঃ) চেয়েছিলেন তাদের বিরুদ্ধে দোয়া, নবী ﷺ দোয়া করলেন তাদের আসার জন্য। এ আয়াতের ক্রিয়াটিও সে দোয়ার সঙ্গে মেলে: মানুষ ঢুকছে। গোত্রগুলো কীভাবে এসেছিল, বাগাভীর 'যুদ্ধ ছাড়াই' কথাটি তা জানিয়ে দেয়। আর ২:২৫৬ আয়াত বলে, দীনে কোনো জবরদস্তি নেই। আলিমরা সে বাক্য কীভাবে বুঝেছেন, তা আছে ওই আয়াতের প্রবন্ধে। এ আয়াত মানুষের আসার খবর দেয়। প্রতিবেশী, আত্মীয় বা অচেনা কাউকে জোর করে ঈমানে ঢোকানোর, কিংবা বাইরে আছে বলে অপমান করার অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Crowd Cannot Prove",
+          "bn": "ভিড় যা প্রমাণ করে না"
+        },
+        "p": [
+          {
+            "en": "The Arabs took victory as proof. Ibn Kathir reports their saying that if he prevailed over his people he was a prophet. That was their reasoning, and the verse describes the result without making it a rule. Elsewhere the Qur'an warns believers about size itself: in 9:25 their great number pleased them at Hunayn and availed them nothing. So the crowd here is a gift to be thanked for. It gives no nation or group today a claim of superiority, and it is no argument against any living community that is small or that has lost.",
+            "bn": "আরবরা বিজয়কেই প্রমাণ ধরেছিল। ইবন কাসীর তাদের কথা বর্ণনা করেন: নিজের কওমের উপর জয়ী হলে তিনি নবী। যুক্তিটা ছিল তাদের। আয়াত তার ফলাফল দেখিয়েছে, তাকে নিয়ম বানায়নি। সংখ্যার ব্যাপারে কুরআন অন্য জায়গায় মুমিনদেরই সাবধান করেছে: ৯:২৫ আয়াতে হুনাইনের দিন নিজেদের বিপুল সংখ্যা তাদের মুগ্ধ করেছিল, অথচ তা কোনো কাজে আসেনি। তাই এখানকার ভিড় শুকরিয়া আদায়ের মতো এক দান। আজকের কোনো জাতি বা দলকে তা শ্রেষ্ঠত্বের দাবি দেয় না। আজকের কোনো ছোট বা পরাজিত জনগোষ্ঠীর বিরুদ্ধেও এটি কোনো যুক্তি নয়।"
+          },
+          {
+            "en": "A shadow lies beside the gladness too. Ibn Kathir cites from Ahmad, through an unnamed neighbour of Jabir ibn 'Abdullah (RA), a report in which Jabir weeps over the divisions among people and recalls words of the Prophet ﷺ about these crowds. Al-Qurtubi has it as well. No grading is given in what was read here, so the words are left out. The Qur'an has its own sober line in 49:14, where some who had submitted are told that faith has not yet entered their hearts. That verse uses the same verb as this one, to enter.",
+            "bn": "আনন্দের পাশে একটু ছায়াও আছে। ইবন কাসীর আহমাদ থেকে একটি বর্ণনা আনেন, জাবির ইবন আবদুল্লাহ (রাঃ)-এর এক প্রতিবেশীর সূত্রে, যাঁর নাম বলা হয়নি। সেখানে মানুষের বিভেদের কথা শুনে জাবির (রাঃ) কাঁদেন, আর এই দলগুলো নিয়ে নবী ﷺ-এর একটি কথা স্মরণ করেন। কুরতুবীও তা এনেছেন। এখানে যা পড়া হয়েছে তাতে এর কোনো মান বলা নেই, তাই কথাগুলো দেওয়া হলো না। সতর্ক করার মতো কথা কুরআনেই আছে, ৪৯:১৪ আয়াতে। আত্মসমর্পণ করেছে এমন কিছু মানুষকে সেখানে বলা হয়েছে, ঈমান এখনো তাদের অন্তরে ঢোকেনি। সেখানেও ক্রিয়াটি এ আয়াতেরই, ঢোকা।"
+          },
+          {
+            "en": "So there are two entrances, and here we speak for ourselves. A person can walk into the religion with a family or a whole town, and that is a mercy. Then the faith has to walk into the person, and no crowd can do that for anyone. Most of us who were born among Muslims came in with the crowd. What remains is to ask for the second entrance, and to take up what 110:3 puts next: glorify your Lord with His praise, and ask His forgiveness.",
+            "bn": "তাহলে ঢোকা দুই রকম, আর এ কথা আমাদের নিজেদের। মানুষ পরিবারের সঙ্গে বা গোটা এলাকার সঙ্গে দীনে ঢুকতে পারে, সেটা রহমত। এরপর ঈমানকে ঢুকতে হয় মানুষটির ভেতরে, আর সে কাজ কোনো ভিড় কারও হয়ে করে দিতে পারে না। মুসলিম পরিবারে জন্ম নেওয়া আমাদের বেশির ভাগই এসেছি ভিড়ের সঙ্গে। বাকি থাকে দ্বিতীয় ঢোকাটা আল্লাহর কাছে চাওয়া। আর ১১০:৩ এরপর যা বলে, তা শুরু করা: রবের প্রশংসাসহ তাঁর পবিত্রতা ঘোষণা করা, তাঁর কাছে ক্ষমা চাওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "110:3": {
     "sections": [
       {

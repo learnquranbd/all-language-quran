@@ -75123,6 +75123,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave every people's reckoning to Allah, harm no one in its name, and turn back to Him yourself today: He is swift in penalty, and He is Forgiving, Merciful.",
     "lessonBn": "প্রতিটি জনগোষ্ঠীর হিসাব আল্লাহর হাতে ছেড়ে দিন, তার দোহাই দিয়ে কারও ক্ষতি করবেন না। আর নিজে আজই তাঁর দিকে ফিরে আসুন। তিনি দ্রুত শাস্তি দেন, আবার তিনি ক্ষমাশীল, দয়ালু।"
+  },
+  "110:2": {
+    "reflectionEn": "He had called them one at a time. For years a single person, or a pair, would come and believe, often at a cost. Then this verse describes a different sight: and you see the people entering the religion of Allah in crowds. Whole tribes now, walking in together. Look at what the verse calls the thing they enter. It is not your religion, though he had carried it, nor your following, though they came to him. It is the religion of Allah. A long labour reached its harvest, and the harvest was credited to its Owner. When something I worked for begins to grow, and people gather around it, do I see servants coming to their Lord, or do I see my own numbers rising?",
+    "reflectionBn": "এতদিন তিনি ডেকেছেন একজন একজন করে। বছরের পর বছর কখনো একজন এসেছে, কখনো দুজন। ঈমান এনেছে, অনেক সময় তার দামও দিয়েছে। তারপর এ আয়াতে ফুটে ওঠে অন্য এক দৃশ্য: আর তুমি দেখবে, মানুষ দলে দলে আল্লাহর দীনে ঢুকছে। এবার আসছে গোটা গোটা গোত্র, একসঙ্গে। তারা যেখানে ঢুকছে, আয়াত তার নাম কী দিল, খেয়াল করুন। 'তোমার দীন' বলা হয়নি, অথচ তিনিই তা বয়ে এনেছেন। 'তোমার অনুসারী' বলা হয়নি, অথচ তারা তাঁর কাছেই এসেছে। বলা হয়েছে আল্লাহর দীন। দীর্ঘ পরিশ্রমের ফসল উঠল, আর ফসল লেখা হলো আসল মালিকের নামে। আমার কোনো কাজ যখন বাড়তে থাকে, মানুষ জড়ো হয়, তখন আমি কী দেখি? বান্দারা তাদের রবের দিকে আসছে, নাকি আমার লোকসংখ্যা বাড়ছে?",
+    "pointsEn": [
+      "What good work have I nearly given up because only one or two people ever responded to it?",
+      "When people praise something I helped to build, do I speak of it as mine or as Allah's?",
+      "Is there someone I have written off as hopeless, for whom I could be asking guidance instead?",
+      "If everyone around me stopped practising tomorrow, which of my habits of worship would still be standing?",
+      "How do I welcome a person who is new to prayer or to the mosque: with patience, or with a list of corrections?"
+    ],
+    "pointsBn": [
+      "মাত্র একজন-দুজন সাড়া দিয়েছে বলে কোন ভালো কাজটা আমি প্রায় ছেড়ে দিতে বসেছি?",
+      "আমার হাত লেগেছে এমন কোনো কাজের প্রশংসা শুনলে আমি কি সেটাকে নিজের বলি, নাকি আল্লাহর দান বলি?",
+      "এমন কেউ কি আছে যার ব্যাপারে আমি আশা ছেড়ে দিয়েছি, অথচ তার জন্য হেদায়াতের দোয়া করতে পারতাম?",
+      "কাল যদি আশপাশের সবাই আমল ছেড়ে দেয়, আমার কোন কোন ইবাদত তখনো টিকে থাকবে?",
+      "নামাজে বা মসজিদে যে নতুন, তাকে আমি কীভাবে বরণ করি? ধৈর্য দিয়ে, নাকি ভুলের তালিকা ধরিয়ে দিয়ে?"
+    ],
+    "lessonEn": "Keep calling gently even when only one or two answer, and if crowds ever come, remember that they are entering Allah's religion and not your following.",
+    "lessonBn": "একজন-দুজন সাড়া দিলেও কোমলভাবে ডেকে যান। আর কখনো যদি দলে দলে মানুষ আসে, মনে রাখুন, তারা ঢুকছে আল্লাহর দীনে, আপনার দলে নয়।"
   }
 };
 
