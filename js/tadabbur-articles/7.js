@@ -3099,6 +3099,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "Returning as Two Groups",
+          "bn": "ফেরা হবে দুই দলে"
+        },
+        "p": [
+          {
+            "en": "Fariqan hada wa fariqan haqqa 'alayhimu d-dalala: a group He guided, and a group upon whom error became due. The verse opens in mid-thought. Just before it, 7:29 had closed with as He began you, you will return, and the commentators had asked what sort of return was meant; the reflection on 7:29 sets out their two readings. Here the people who return are divided. The word fariq, group, comes twice, and there is no third group between them.",
+            "bn": "ফারীকান হাদা ওয়া ফারীকান হাক্কা আলাইহিমুদ দালালাহ: একদলকে তিনি পথ দেখিয়েছেন, আর একদলের উপর গোমরাহি অবধারিত হয়েছে। আয়াতটি শুরু হয় কথার মাঝখান থেকে। ঠিক আগে ৭:২৯ শেষ হয়েছিল এই বলে: তিনি যেভাবে তোমাদের শুরু করেছেন, সেভাবেই তোমরা ফিরবে। সেই ফেরা কেমন, তা নিয়ে তাফসীরকারদের দুটি ব্যাখ্যা আছে ৭:২৯ আয়াতের আলোচনায়। এখানে এসে ফেরা মানুষগুলো ভাগ হয়ে যায়। ফারীক, অর্থাৎ দল, শব্দটি এসেছে দুবার। মাঝখানে তৃতীয় কোনো দলের কথা নেই।"
+          },
+          {
+            "en": "How tightly the two verses are joined depends on the grammar. Al-Qurtubi first takes fariqan as describing the people inside the verb you will return: you will return as two groups, the happy and the wretched. At-Tabari prefers to see a fresh statement. Having settled that 7:29 speaks of being raised alive, he says Allah then begins to tell of what had gone before in His knowledge of His creation, and of what His decree had carried out among them.",
+            "bn": "দুই আয়াতের বাঁধন কতটা শক্ত, তা নির্ভর করে ব্যাকরণের উপর। কুরতুবী প্রথমে ফারীকান শব্দটিকে ধরেন 'তোমরা ফিরবে' ক্রিয়ার ভেতরের মানুষগুলোর অবস্থা হিসেবে: তোমরা ফিরবে দুই দল হয়ে, একদল সৌভাগ্যবান, একদল দুর্ভাগা। তাবারীর পছন্দ এখানে নতুন কথার শুরু দেখা। তাঁর মতে ৭:২৯ বলছে জীবিত হয়ে ওঠার কথা। এরপর আল্লাহ জানাতে শুরু করেন, সৃষ্টি সম্পর্কে তাঁর জ্ঞানে আগে থেকে কী ছিল, আর তাদের মধ্যে তাঁর ফয়সালা কীভাবে কার্যকর হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Governs Each Fariqan",
+          "bn": "কোন ক্রিয়ায় কোন দল"
+        },
+        "p": [
+          {
+            "en": "On at-Tabari's reading the first fariqan is simply the object of hada: He guided a group. The second is drawn into the same case by the verb haqqa, which reaches back to the group through the pronoun in 'alayhim, upon them. He gives 76:31 as a verse built the same way: He admits whom He wills into His mercy, and the wrongdoers, He has prepared for them a painful punishment. There too the second party is named first and picked up afterwards by a pronoun.",
+            "bn": "তাবারীর ব্যাখ্যায় প্রথম ফারীকান সোজাসুজি হাদা ক্রিয়ার কর্ম: তিনি একদলকে পথ দেখিয়েছেন। দ্বিতীয়টিকে একই রূপে টেনে আনে হাক্কা ক্রিয়া, যা আলাইহিম, অর্থাৎ 'তাদের উপর' শব্দের সর্বনাম দিয়ে সেই দলের কাছে ফিরে যায়। একই গড়নের আয়াত হিসেবে তিনি আনেন ৭৬:৩১: তিনি যাকে চান নিজের রহমতে দাখিল করেন, আর জালিমেরা, তাদের জন্য তিনি প্রস্তুত রেখেছেন যন্ত্রণাদায়ক শাস্তি। সেখানেও দ্বিতীয় পক্ষের নাম আগে আসে, পরে সর্বনাম তাদের ধরে নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi reports a similar view and fills the gap with a verb: and He led a group astray. So some hear in the second half an act of Allah left unspoken, while the spoken words name only the error and those it fell on. The verse's own wording is uneven in this way, guidance with a doer and error without one. The reflection on 16:36 looks closely at the same unevenness, in nearly the same words, among nations to whom messengers had already come.",
+            "bn": "কুরতুবী এর কাছাকাছি একটি মত তুলে ধরেন, আর ফাঁকটা ভরেন একটি ক্রিয়া দিয়ে: আর তিনি একদলকে পথভ্রষ্ট করেছেন। অর্থাৎ কেউ কেউ দ্বিতীয় অংশে আল্লাহর একটি অনুক্ত কাজ শোনেন। কিন্তু উচ্চারিত শব্দে আছে শুধু গোমরাহি, আর যাদের উপর তা পড়েছে তাদের কথা। আয়াতের নিজের ভাষাই এখানে অসমান: হিদায়াতের কর্তা উল্লেখ করা আছে, গোমরাহির কর্তা নেই। ১৬:৩৬ আয়াতে প্রায় একই শব্দে এই অসমতা এসেছে, এমন জাতিদের প্রসঙ্গে যাদের কাছে রাসূল এসে গিয়েছিলেন। সেখানকার আলোচনায় বিষয়টি বিস্তারিত আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guidance Has One Giver",
+          "bn": "হিদায়াতের দাতা একজনই"
+        },
+        "p": [
+          {
+            "en": "What did He do for the first group? At-Tabari: He granted them success in righteous deeds, so they are guided. The Muyassar: He enabled them to be guided to the straight path. As-Sa'di opens the word further and finds three gifts in it. Allah gave them success towards guidance, made its means easy for them, and turned away from them the things that would have blocked it. The last of these is the easiest to miss.",
+            "bn": "প্রথম দলের জন্য তিনি কী করেছেন? তাবারী বলেন, তিনি তাদের নেক আমলের তাওফীক দিয়েছেন, তাই তারা হিদায়াতপ্রাপ্ত। মুয়াসসার বলে, তিনি তাদের সরল পথে চলার তাওফীক দিয়েছেন। সা'দী শব্দটিকে আরও খুলে তিনটি দান দেখান। আল্লাহ তাদের হিদায়াতের তাওফীক দিয়েছেন, তার উপায়গুলো সহজ করে দিয়েছেন, আর যা কিছু বাধা হতে পারত তা সরিয়ে দিয়েছেন। শেষের দানটিই মানুষের চোখে সবচেয়ে কম পড়ে।"
+          },
+          {
+            "en": "From this as-Sa'di draws a rule: guidance is by Allah's grace and His favour. The verse says nothing of the first group's cleverness, effort or family, though other verses speak of effort. It gives them one distinction, and that distinction is something done for them. Anyone who hopes to belong there therefore has a reason to thank and a reason to ask, and no reason to look down on someone who has not yet received what he himself was given.",
+            "bn": "এখান থেকে সা'দী একটি মূলনীতি টানেন: হিদায়াত আসে আল্লাহর অনুগ্রহ আর দয়ায়। প্রথম দলের বুদ্ধি, চেষ্টা বা বংশের কথা এ আয়াত কিছুই বলে না, যদিও চেষ্টার কথা অন্য আয়াতে আছে। তাদের একটাই পরিচয় দেওয়া হলো, আর সেটা এমন কিছু যা তাদের জন্য করা হয়েছে। তাই যে ওই দলে থাকার আশা রাখে, তার শোকর করার কারণ আছে, চাওয়ারও কারণ আছে। কিন্তু সে নিজে যা পেয়েছে তা যে এখনো পায়নি, তাকে ছোট করে দেখার কোনো কারণ তার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Became Due, and Why",
+          "bn": "কেন অবধারিত হলো"
+        },
+        "p": [
+          {
+            "en": "Haqqa is explained with one plain word, wajaba: it became binding. The question is on what ground. Al-Baghawi answers, by the prior will. As-Sa'di answers from the other side: error became binding on them through what they brought about for themselves, by acting on the causes of going astray. At-Tabari has both in a single passage. He begins with Allah's prior knowledge and decree, and then says error became due on them by their taking Satan as a patron instead of Allah.",
+            "bn": "হাক্কা শব্দের ব্যাখ্যা একটিই সোজা শব্দ, ওয়াজাবা: অবধারিত হলো। প্রশ্ন হলো, কিসের ভিত্তিতে। বাগাভীর উত্তর: আল্লাহর পূর্ব ইচ্ছায়। সা'দীর উত্তর আসে অন্য দিক থেকে: তারা নিজেরাই যা ডেকে এনেছে, গোমরাহির কারণগুলো নিজেরা কাজে লাগিয়েছে, তার ফলেই গোমরাহি তাদের উপর অবধারিত হয়েছে। তাবারীর একই আলোচনায় দুটোই আছে। তিনি শুরু করেন আল্লাহর পূর্বজ্ঞান আর ফয়সালা দিয়ে, তারপর বলেন, আল্লাহকে ছেড়ে শয়তানকে অভিভাবক বানানোর কারণেই গোমরাহি তাদের উপর অবধারিত হয়েছে।"
+          },
+          {
+            "en": "The verse itself moves straight to a reason. Innahumu ttakhadhu sh-shayatina awliya'a min duni llah: indeed they took the devils as allies instead of Allah. Ibn Kathir marks the turn: then He gave the cause of that. The verb ittakhadhu, they took, has the group itself as its subject. How Allah's decree and a person's own choice stand together is a question theologians have long argued over, and this page does not settle it. It only notes that the verse speaks of both.",
+            "bn": "আয়াত নিজেই সোজা চলে যায় কারণের দিকে। ইন্নাহুমুত তাখাযুশ শায়াতীনা আওলিয়াআ মিন দূনিল্লাহ: নিশ্চয়ই তারা আল্লাহকে ছেড়ে শয়তানদের বন্ধু বানিয়েছে। ইবন কাসীর এই মোড়টা ধরিয়ে দেন: এরপর তিনি এর কারণ বললেন। ইত্তাখাযু, অর্থাৎ 'তারা বানিয়েছে', এই কাজের কর্তা ওই দলটিই। আল্লাহর ফয়সালা আর মানুষের নিজের বাছাই কীভাবে একসাথে থাকে, তা নিয়ে কালামশাস্ত্রবিদদের তর্ক বহু পুরোনো। এ লেখা তার মীমাংসা করে না। শুধু এটুকু খেয়াল করায় যে আয়াতে দুটোর কথাই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Allies by Obedience",
+          "bn": "মানতে মানতেই বন্ধু"
+        },
+        "p": [
+          {
+            "en": "What does it mean to take devils as awliya'? At-Tabari glosses the word as helpers and backers. The Muyassar describes the bond by what it looks like in practice: so they obeyed them. Nobody in the verse need have announced such an alliance. As-Sa'di sets beside it the words of 4:119, whoever takes Satan as a patron instead of Allah has lost a manifest loss, and says that when they stripped themselves of the patronage of the Most Merciful, they were left to themselves.",
+            "bn": "শয়তানদের আওলিয়া বানানো মানে কী? তাবারী শব্দটির অর্থ করেন সাহায্যকারী আর পৃষ্ঠপোষক। মুয়াসসার সম্পর্কটা চেনায় কাজ দিয়ে: ফলে তারা শয়তানদের কথা মেনে চলেছে। এমন বন্ধুত্বের ঘোষণা মুখে দিতে হয়েছে, আয়াত তা বলে না। সা'দী এর পাশে রাখেন ৪:১১৯ আয়াতের কথা: যে আল্লাহকে ছেড়ে শয়তানকে অভিভাবক বানায়, সে স্পষ্ট ক্ষতিতে পড়ে। তিনি বলেন, দয়াময়ের অভিভাবকত্ব থেকে নিজেদের সরিয়ে নেওয়ার পর তাদের ছেড়ে দেওয়া হয়েছে নিজেদেরই হাতে।"
+          },
+          {
+            "en": "The surah has been preparing this word. Its third verse commands: follow what has been sent down to you from your Lord, and do not follow allies besides Him. In 7:27 Allah says He made the devils allies of those who do not believe, and here the people are said to have taken them. Read together, the three verses give the word a plain test. An ally, in this surah, is whoever is actually followed when the Lord's word points elsewhere.",
+            "bn": "সূরাটি এই শব্দের জন্য আগে থেকেই জমি তৈরি করে রেখেছে। তৃতীয় আয়াতে হুকুম এসেছে: তোমাদের রবের কাছ থেকে যা নাযিল হয়েছে তার অনুসরণ করো, তাঁকে ছেড়ে অন্য অভিভাবকদের অনুসরণ কোরো না। ৭:২৭ আয়াতে আল্লাহ বলেন, যারা ঈমান আনে না, শয়তানদের তিনি তাদের বন্ধু করে দিয়েছেন। আর এখানে বলা হলো, মানুষই তাদের বন্ধু বানিয়েছে। তিনটি আয়াত মিলিয়ে পড়লে শব্দটির সহজ এক পরীক্ষা পাওয়া যায়। রবের কথা যখন একদিকে ডাকে, তখন মানুষ অন্য যার পেছনে সত্যিই চলে, এ সূরায় সে-ই তার বন্ধু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lost Without Feeling Lost",
+          "bn": "হারিয়েও টের না পাওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa yahsabuna annahum muhtadun: and they think that they are guided. At-Tabari spells out the state of mind. They did this in ignorance of the error they were in, supposing that they were upon guidance and truth and that the right thing was what they had done. As-Sa'di explains how it could happen: realities were turned upside down for them, so they supposed falsehood to be truth and truth to be falsehood. Ma'arif al-Qur'an says they came to think their sickness was health.",
+            "bn": "ওয়া ইয়াহসাবূনা আন্নাহুম মুহতাদূন: আর তারা মনে করে, তারা হিদায়াতের উপর আছে। তাদের মনের অবস্থা তাবারী খুলে বলেন। নিজেদের ভুলটা না জেনেই তারা এসব করেছে। ভেবেছে তারা হিদায়াত আর সত্যের উপর আছে, যা করেছে সেটাই ঠিক। এমন কীভাবে হয়, সা'দী তা বোঝান: তাদের চোখে বাস্তবতা উল্টে গিয়েছিল, তাই বাতিলকে তারা হক ভেবেছে আর হককে বাতিল। মাআরিফুল কুরআন বলে, নিজের অসুখকেই তারা সুস্থতা ভাবতে শুরু করেছিল।"
+          },
+          {
+            "en": "The same closing words stand at the end of 43:37, where a devil companion turns people from the way, and the reflection there examines how that confidence is produced. What 7:30 adds is the order of events. First comes an alliance that people entered, and then the feeling of being guided inside it. In the passage before, some had defended an indecency by saying Allah had commanded it (7:28). Someone who believes his habit is Allah's command is hard to correct.",
+            "bn": "হুবহু এই শেষ কথাটিই আছে ৪৩:৩৭ আয়াতের শেষে, যেখানে সঙ্গী শয়তান মানুষকে পথ থেকে ফেরায়। এই আত্মবিশ্বাস কীভাবে তৈরি হয়, সেখানকার আলোচনায় তা আছে। ৭:৩০ এর সাথে যোগ করে ঘটনার ক্রম। আগে এসেছে এক বন্ধুত্ব, যাতে মানুষ নিজে ঢুকেছে। তারপর এসেছে তার ভেতরে বসে হিদায়াতের অনুভূতি। একটু আগেই কিছু লোক অশ্লীল কাজের পক্ষে বলেছিল, আল্লাহই এর হুকুম দিয়েছেন (৭:২৮)। নিজের অভ্যাসকেই যে আল্লাহর হুকুম ভাবে, তাকে শুধরে দেওয়া কঠিন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is a Mistaken Certainty Excused?",
+          "bn": "ভুল বিশ্বাস কি অজুহাত?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari draws an argument from the clause, and Ibn Kathir repeats it after him. Some claimed that Allah punishes no one for a sin or a false belief unless he knew what was right and then defied his Lord out of stubbornness. If that were so, at-Tabari answers, there would be no difference between the group that strayed while thinking itself guided and the group that was guided, yet Allah has separated the two in name and in ruling. Al-Baghawi reads the clause the same way: the disbeliever who thinks his religion is the truth, the denier and the stubborn opponent are all alike.",
+            "bn": "এই বাক্যাংশ থেকে তাবারী একটি যুক্তি দাঁড় করান, ইবন কাসীর তাঁর পরে সেটি উদ্ধৃত করেন। কেউ কেউ দাবি করত, সঠিক কোনটা তা জেনেও জেদ করে রবের বিরুদ্ধে না গেলে আল্লাহ কাউকে গুনাহ বা ভুল বিশ্বাসের জন্য শাস্তি দেন না। তাবারীর জবাব: তা-ই যদি হতো, তবে যে দল নিজেকে হিদায়াতপ্রাপ্ত ভেবে পথ হারিয়েছে আর যে দল সত্যিই হিদায়াত পেয়েছে, তাদের মধ্যে কোনো ফারাক থাকত না। অথচ আল্লাহ নামে আর হুকুমে দুই দলকে আলাদা করেছেন। বাগাভীও এভাবেই পড়েন: যে কাফির নিজের ধর্মকে সত্য ভাবে, যে অস্বীকার করে আর যে জেদ করে বিরোধিতা করে, সবাই সমান।"
+          },
+          {
+            "en": "As-Sa'di agrees that such a person has no excuse, and says why: he was able to reach guidance, and his false supposing came from his own wrong in leaving the road that leads there. Ma'arif al-Qur'an gives a similar reason. People were given minds, and then prophets and books, so a doubt or a question should have stirred; the fault lies in paying no attention to it. In both accounts the blame rests on the turning away that came before the mistake.",
+            "bn": "সা'দীও বলেন, এমন মানুষের অজুহাত নেই, আর কারণটাও জানান: হিদায়াতে পৌঁছানোর সামর্থ্য তার ছিল, আর তার ভুল ধারণা এসেছে তার নিজেরই জুলুম থেকে, হিদায়াতের পথ ছেড়ে দেওয়া থেকে। মাআরিফুল কুরআনের যুক্তি কাছাকাছি। মানুষকে বিবেকবুদ্ধি দেওয়া হয়েছে, তারপর নবী আর কিতাবও পাঠানো হয়েছে। তাই মনে কোথাও একটা খটকা বা প্রশ্ন জাগার কথা ছিল। দোষ হলো তাতে কান না দেওয়া। দুজনের কথাতেই দায়টা গিয়ে পড়ে ভুলের আগের সেই মুখ ফিরিয়ে নেওয়ার উপর।"
+          },
+          {
+            "en": "Ma'arif then adds a limit. Someone who has striven his utmost in search of the truth, and still failed to find the right path, may be found excusable before Allah; it cites al-Ghazali for this. What of people whom no messenger's call ever reached? That is a separate question with its own long discussion, and the reflection on 17:15 gives the positions. None of this hands the reader a verdict on any named person. How hard someone searched, and what reached him, is known to Allah.",
+            "bn": "এরপর মাআরিফ একটি সীমা টেনে দেয়। যে মানুষ সত্যের খোঁজে সাধ্যের সবটুকু দিয়েছে, তবু সঠিক পথ পায়নি, আল্লাহর কাছে তার ওজর গ্রহণযোগ্য হতে পারে। এ কথার জন্য মাআরিফ গাযালীর উদ্ধৃতি দেয়। আর যাদের কাছে কোনো রাসূলের দাওয়াত কখনো পৌঁছায়নি? সে প্রশ্ন আলাদা, তার আলোচনাও দীর্ঘ। ১৭:১৫ আয়াতের আলোচনায় মতগুলো আছে। এর কোনোটিই পাঠকের হাতে নির্দিষ্ট কারও ব্যাপারে রায় তুলে দেয় না। কে কতটা খুঁজেছে, কার কাছে কী পৌঁছেছে, তা আল্লাহ জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Reason to Stop Working",
+          "bn": "হাত গুটিয়ে থাকার কারণ নয়"
+        },
+        "p": [
+          {
+            "en": "A reader may slip into despair here: if the groups are already known to Allah, why try? Ibn Kathir, in his comment on 7:28 to 7:30, brings a hadith from the two Sahihs just before he returns to this verse. In al-Bukhari's narration (4949), from 'Ali (RA), people asked the Prophet ﷺ almost exactly that. In gist, he told them to keep working, since each is eased towards what he was created for. The reflection on 80:19 gives the wording.",
+            "bn": "এখানে এসে কারও মনে হতাশা ঢুকতে পারে: কে কোন দলে তা তো আল্লাহর জানাই আছে, তাহলে চেষ্টা করে কী হবে? ৭:২৮ থেকে ৭:৩০ আয়াতের আলোচনায় ইবন কাসীর এই আয়াতে ফেরার ঠিক আগে দুই সহীহ থেকে একটি হাদীস আনেন। বুখারীর বর্ণনায় (৪৯৪৯) আলী (রাঃ) জানান, লোকেরা নবী ﷺ-কে প্রায় এই প্রশ্নটাই করেছিল। সারকথা, তিনি তাদের আমল করে যেতে বলেন, কারণ যাকে যার জন্য সৃষ্টি করা হয়েছে, তার জন্য সেদিকে চলা সহজ করে দেওয়া হয়। কথাগুলো হুবহু আছে ৮০:১৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "This also needs saying plainly. The verse describes people who took devils as allies and thought themselves guided. It licenses nothing against any living person or community, and it names nobody for us. To point at a neighbour, a family member or another group of Muslims and say, they are the second group, is to claim a knowledge the verse never gives. Whoever does so should also notice that he is speaking with great confidence, and confidence is the very thing this verse has put in question.",
+            "bn": "আরেকটি কথা সোজাসুজি বলা দরকার। আয়াতটি তাদের কথা বলে, যারা শয়তানদের বন্ধু বানিয়েছিল আর নিজেদের হিদায়াতপ্রাপ্ত ভেবেছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না, আমাদের কাছে কারও নামও বলে না। প্রতিবেশী, পরিবারের কেউ বা মুসলিমদের অন্য কোনো দলকে দেখিয়ে 'ওরাই দ্বিতীয় দল' বলা মানে এমন জ্ঞানের দাবি করা, যা আয়াত কাউকে দেয়নি। যে এমন বলে, তার খেয়াল করা উচিত, সে-ও খুব নিশ্চিত হয়েই বলছে। আর এই নিশ্চয়তাকেই তো আয়াতটি প্রশ্নের মুখে দাঁড় করিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking as if Unsure",
+          "bn": "নিশ্চিত না হয়ে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "If feeling guided proves nothing, what is left? The surah's third verse gave the measure: what has been sent down to you from your Lord. An opinion, a habit or a teacher's word can be held up to it, and so can my own sense of being right. Pick one thing you are certain of this week, and look for what the Book says about it before looking for people who agree. If it stands, be thankful. If it does not, the correction is a mercy.",
+            "bn": "হিদায়াতের উপর আছি, এই অনুভূতি যদি কিছুই প্রমাণ না করে, তবে হাতে থাকে কী? মাপকাঠি দিয়ে রেখেছে এই সূরারই তৃতীয় আয়াত: তোমাদের রবের কাছ থেকে যা নাযিল হয়েছে। মতামত, অভ্যাস, শিক্ষকের কথা, সবই এর সাথে মিলিয়ে দেখা যায়। নিজেকে সঠিক ভাবার অনুভূতিটাও। এ সপ্তাহে এমন একটা বিষয় বেছে নিন, যা নিয়ে আপনি নিশ্চিত। একমত হবে এমন লোক খোঁজার আগে দেখুন, কিতাব এ নিয়ে কী বলে। মিলে গেলে শোকর করুন। না মিললে সংশোধনটাই রহমত।"
+          },
+          {
+            "en": "And since guidance is His to give, ask for it, even when you feel sure. A general narration in Sahih Muslim (2577), not tied to this verse, has Allah tell His servants that all are astray except those He has guided, and bid them seek guidance from Him; the reflection on 10:44 quotes that line. Every prayer already carries the request in 1:6, guide us to the straight path. The people of this verse thought they had already arrived. Say it today as someone who still needs the road.",
+            "bn": "আর হিদায়াত যেহেতু তাঁরই দান, তাই চান, নিশ্চিত বোধ করলেও চান। সহীহ মুসলিমের একটি সাধারণ হাদীসে (২৫৭৭), যা এ আয়াতের সাথে যুক্ত নয়, আল্লাহ বান্দাদের জানান, তিনি যাদের পথ দেখিয়েছেন তারা ছাড়া সবাই পথহারা, আর তাঁর কাছেই হিদায়াত চাইতে বলেন। লাইনটি উদ্ধৃত আছে ১০:৪৪ আয়াতের আলোচনায়। প্রতি নামাজে ১:৬ আয়াতে এই চাওয়া তো আছেই: আমাদের সরল পথ দেখান। এ আয়াতের মানুষগুলো ভেবেছিল, তাদের পথ পাওয়া হয়ে গেছে। আজ কথাটা এমনভাবে বলুন, যেন আপনার সত্যিই পথ দরকার।"
+          }
+        ]
+      }
+    ]
+  },
   "7:31": {
     "sections": [
       {

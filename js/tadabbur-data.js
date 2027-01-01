@@ -73243,6 +73243,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look at what each of your ties is fastened to, and hold on to the ones made for Allah, because every other cord will be cut.",
     "lessonBn": "আপনার প্রতিটি বাঁধন কিসের সঙ্গে বাঁধা, দেখে নিন। আল্লাহর জন্য যে বাঁধন, সেটাই ধরে রাখুন। বাকি সব রশি একদিন ছিঁড়ে যাবে।"
+  },
+  "7:30": {
+    "reflectionEn": "The last verse ended on a return to Allah. This one shows who is returning: two groups. Of the first it says only that He guided them, so nobody in it can boast of having found the way alone. Of the second it gives a reason: they took the devils as allies instead of Allah. Then comes the line that should slow every reader down: they thought they were guided. They did not feel lost. Being sure was part of being lost. So I cannot use this verse to sort other people, because I am shown no list. I can only ask about myself. Whose advice do I actually follow? When did I last check my certainty against what my Lord sent down, and ask Him again to guide me?",
+    "reflectionBn": "আগের আয়াত শেষ হয়েছিল আল্লাহর কাছে ফেরার কথায়। এই আয়াত দেখায় কারা ফিরছে: দুটি দল। প্রথম দলের ব্যাপারে শুধু এটুকু বলা, তিনি তাদের পথ দেখিয়েছেন। তাই সে দলের কেউ গর্ব করে বলতে পারে না, পথটা আমি নিজেই খুঁজে পেয়েছি। দ্বিতীয় দলের বেলায় কারণ বলে দেওয়া হলো: আল্লাহকে ছেড়ে তারা শয়তানদের বন্ধু বানিয়েছিল। তারপর আসে সেই কথা, যা পড়ে প্রত্যেকের থমকে যাওয়ার কথা: তারা ভাবত, তারা ঠিক পথেই আছে। পথ হারানোর কোনো অনুভূতি তাদের ছিল না। এত নিশ্চিত থাকাটাই ছিল তাদের পথ হারানোর অংশ। তাই এ আয়াত দিয়ে আমি অন্যদের ভাগ করতে পারি না, কোনো তালিকা আমাকে দেখানো হয়নি। প্রশ্ন করতে পারি শুধু নিজেকে। আমি আসলে কার কথা শুনে চলি? আমার রব যা নাযিল করেছেন, তার সাথে নিজের নিশ্চয়তাকে শেষ কবে মিলিয়ে দেখেছি, আর কবে আবার তাঁর কাছে পথ চেয়েছি?",
+    "pointsEn": [
+      "Which of my firm opinions have I never once checked against the Qur'an?",
+      "When a whisper and a command of Allah pull in two directions, which one do I usually obey, and what does that say about whom I have taken as an ally?",
+      "If I am on the right path in anything today, have I thanked Allah for it, or quietly taken the credit?",
+      "Who is allowed to tell me that I am wrong, and how did I treat that person last time?",
+      "Have I ever used the idea of what is written as a reason to put off a good deed?"
+    ],
+    "pointsBn": [
+      "আমার কোন কোন দৃঢ় মত আমি একবারও কুরআনের সাথে মিলিয়ে দেখিনি?",
+      "মনের কুমন্ত্রণা আর আল্লাহর হুকুম যখন দুদিকে টানে, আমি সাধারণত কোনটা মানি? কাকে বন্ধু বানিয়েছি, তা নিয়ে এটা কী বলে?",
+      "আজ কোনো ব্যাপারে যদি ঠিক পথে থাকি, সেজন্য কি আল্লাহর শোকর করেছি, নাকি চুপচাপ কৃতিত্বটা নিজেই নিয়ে নিয়েছি?",
+      "আমার ভুল ধরিয়ে দেওয়ার অধিকার আমি কাকে দিয়েছি? শেষবার সে ভুল ধরালে তার সাথে কেমন আচরণ করেছি?",
+      "তাকদীরে যা আছে তা-ই হবে, এ কথা বলে কি কখনো কোনো ভালো কাজ পিছিয়ে দিয়েছি?"
+    ],
+    "lessonEn": "Feeling sure is not the same as being guided: thank Allah for every right step, choose Him over every whisper, and keep checking your path against what He sent down.",
+    "lessonBn": "নিশ্চিত বোধ করা আর হিদায়াতের উপর থাকা এক কথা নয়: প্রতিটি সঠিক পদক্ষেপের জন্য আল্লাহর শোকর করুন, কুমন্ত্রণার বদলে তাঁকেই বেছে নিন, আর নিজের পথকে বারবার মিলিয়ে দেখুন তাঁর নাযিল করা বাণীর সাথে।"
   }
 };
 
