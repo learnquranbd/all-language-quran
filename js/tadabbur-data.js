@@ -73983,6 +73983,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you have to leave something to keep your faith, let Allah be where you are going; and when someone stands alone with the truth, be the one who believes them.",
     "lessonBn": "ঈমান বাঁচাতে কিছু ছাড়তে হলে আল্লাহকেই বানান আপনার গন্তব্য; আর সত্য নিয়ে কেউ একা দাঁড়ালে তাকে বিশ্বাস করার মানুষটি হোন আপনি।"
+  },
+  "15:75": {
+    "reflectionEn": "The cry has sounded, the towns are overturned, and the story stops to say who will gain from it: those who read marks. The word comes from a brand burned into a camel's hide, a sign that tells whoever looks closely what is not written in words. Anyone could see the ruins. Few would ask what they meant. That careful eye is a gift, and it is easily turned the wrong way. I can become quick at reading other people, sure of what they hide, and slow to read what is plain in my own days. The signs were left so that I would take warning, not so that I would hand out verdicts. What is Allah showing me that I have only glanced at?",
+    "reflectionBn": "বিকট আওয়াজ হয়ে গেছে, জনপদ উল্টে গেছে। কাহিনি এবার থেমে বলে দেয়, এ থেকে লাভ হবে কার: যারা চিহ্ন পড়তে জানে। শব্দটার গোড়ায় আছে উটের চামড়ায় পুড়িয়ে দেওয়া দাগ। সে দাগে কোনো কথা লেখা থাকে না, তবু মন দিয়ে দেখলে অনেক কিছু জানা যায়। ধ্বংসাবশেষ চোখে পড়ত সবার, কিন্তু তার মানে কী, সে প্রশ্ন করত অল্প কজন। এমন সজাগ চোখ বড় নিয়ামত, আবার সহজেই তা ভুল দিকে ঘুরে যায়। অন্যকে পড়তে আমি চটপটে হয়ে উঠি, কে কী লুকাচ্ছে তা নিয়ে নিশ্চিত থাকি, অথচ নিজের দিনগুলোতে যা স্পষ্ট তা পড়তে দেরি করি। নিদর্শন রাখা হয়েছে আমি সতর্ক হব বলে, রায় বিলিয়ে বেড়াব বলে নয়। আল্লাহ আমাকে কী দেখাচ্ছেন, যার দিকে আমি শুধু এক পলক তাকিয়েছি?",
+    "pointsEn": [
+      "What has happened in my own life this year that I noticed but never stopped to understand?",
+      "When did I last feel certain about what someone was hiding, and what did I really have to go on?",
+      "Do I read the story of a ruined people to learn about myself, or to feel better than someone else?",
+      "What crowds my heart so much that I no longer see plain signs clearly?",
+      "Which small mark of a bad habit is visible in me now, while it is still easy to change?"
+    ],
+    "pointsBn": [
+      "এ বছর আমার জীবনে এমন কী ঘটেছে, যা চোখে পড়েছে ঠিকই, কিন্তু থেমে বোঝার চেষ্টা করিনি?",
+      "কেউ কিছু লুকাচ্ছে বলে শেষ কবে নিশ্চিত হয়েছিলাম? আসলে আমার হাতে প্রমাণ কী ছিল?",
+      "ধ্বংস হয়ে যাওয়া কওমের কাহিনি কি নিজেকে চেনার জন্য পড়ি, নাকি নিজেকে অন্যের চেয়ে ভালো ভাবার জন্য?",
+      "কোন জিনিস আমার মনে এত ভিড় করে আছে যে স্পষ্ট নিদর্শনও আর পরিষ্কার দেখি না?",
+      "কোন বদভ্যাসের ছোট্ট দাগ এখনই আমার মধ্যে দেখা যাচ্ছে, যখন বদলানো এখনো সহজ?"
+    ],
+    "lessonEn": "Look closely at the signs Allah has left and take their warning to yourself first; never use a sharp eye to pass sentence on what another person hides.",
+    "lessonBn": "আল্লাহর রেখে যাওয়া নিদর্শনগুলো মন দিয়ে দেখুন, সতর্কবার্তাটা আগে নিজের জন্য নিন; তীক্ষ্ণ চোখ দিয়ে কখনো অন্যের গোপন বিষয়ে রায় দেবেন না।"
   }
 };
 

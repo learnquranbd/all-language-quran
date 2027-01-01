@@ -6387,6 +6387,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:75": {
+    "sections": [
+      {
+        "h": {
+          "en": "Addressed to Those Who Read",
+          "bn": "যারা পড়তে জানে, তাদের উদ্দেশে"
+        },
+        "p": [
+          {
+            "en": "Inna fi dhalika la-ayatin lil-mutawassimin: indeed in that are signs for those who discern. The verse is five Arabic words long. Four of them make a sentence the Qur'an uses often, and the fifth is a word it uses nowhere else. That, dhalika, points back to what has just been told: the cry at sunrise in 15:73 and the overturned towns in 15:74. The reflection on 15:74 compares this telling with Surah Hud's. Here the story is over, and the surah turns to whoever has been listening.",
+            "bn": "ইন্না ফী যালিকা লাআয়াতিল লিল-মুতাওয়াসসিমীন: নিশ্চয়ই এতে নিদর্শন আছে তাদের জন্য, যারা লক্ষণ দেখে বোঝে। আয়াতটি আরবিতে পাঁচ শব্দের। চারটি মিলে যে বাক্য, কুরআনে তা বারবার আসে। পঞ্চম শব্দটি আর কোথাও নেই। 'যালিকা', অর্থাৎ 'এতে', ফিরে তাকায় এইমাত্র বলা ঘটনার দিকে: ১৫:৭৩ আয়াতে সূর্যোদয়ের সেই আওয়াজ আর ১৫:৭৪ আয়াতে উল্টে যাওয়া জনপদ। সূরা হূদের বর্ণনার সঙ্গে এ বর্ণনার তুলনা আছে ১৫:৭৪-এর আলোচনায়। এখানে কাহিনি শেষ, সূরা এবার মুখ ফেরায় শ্রোতার দিকে।"
+          },
+          {
+            "en": "At-Tabari reads the sentence straight through: in what We did to the people of Lut, in destroying them and bringing the punishment down on them, there are marks and indications. Al-Muyassar says there are admonitions in what struck them. So the signs are the event itself, seen by someone who asks what it means. The next verse, 15:76, says where the ruins lie, and its own reflection follows that road. This verse is about the eye that looks at them.",
+            "bn": "তাবারী বাক্যটি একটানা পড়েন: লূতের কওমের সঙ্গে আমি যা করেছি, তাদের যে ধ্বংস করেছি আর তাদের উপর যে আযাব নামিয়েছি, তাতে আছে আলামত ও দলিল। মুয়াসসার বলে, তাদের উপর যা এসেছিল তাতে উপদেশ আছে। ঘটনাটাই তাই নিদর্শন, যদি কেউ তার মানে খোঁজে। ধ্বংসাবশেষ কোথায় পড়ে আছে, সে কথা পরের আয়াত ১৫:৭৬-এর, আর সেই পথের আলোচনাও সেখানে। এ আয়াতের বিষয় হলো সেই চোখ, যা ওগুলোর দিকে তাকায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Mark Burned Into Hide",
+          "bn": "চামড়ায় পুড়িয়ে দেওয়া দাগ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi takes the word back to its root. Tawassum, he reports from the scholars, is built on wasm, a mark that points beyond itself. Its source is physical: wasm is the print left by an iron on the skin of a camel or another animal. Whoever knows the brand does not stop at a scar; the scar tells him something that no one has said aloud. The same root appears only once more in the Qur'an, at 68:16, as the verb for branding.",
+            "bn": "কুরতুবী শব্দটিকে নিয়ে যান তার মূলে। আলেমদের বরাতে তিনি বলেন, 'তাওয়াসসুম' এসেছে 'ওয়াসম' থেকে। ওয়াসম মানে এমন চিহ্ন, যা ধরে চিহ্নের বাইরের অন্য কিছুর খোঁজ মেলে। গোড়ার অর্থটা চোখে দেখার মতো: উট বা অন্য পশুর চামড়ায় লোহা দিয়ে দেওয়া দাগ। যে ওই দাগ চেনে, সে পোড়া চামড়া দেখেই থামে না। কেউ মুখে বলেনি এমন কথাও দাগটা তাকে জানিয়ে দেয়। কুরআনে এই মূল আর মাত্র একবার এসেছে, ৬৮:১৬ আয়াতে, দাগ দেওয়ার ক্রিয়া হয়ে।"
+          },
+          {
+            "en": "From there the word moved to people. One says tawassamtu fihi al-khayr, al-Qurtubi explains, when one sees the mark of good in someone, and he cites a line of 'Abdullah ibn Rawaha to the Prophet ﷺ that uses that very verb. At-Tabari carries the same usage from Mujahid, who explained the word by the saying, I discerned good in you. It is worth noticing that the everyday example both of them reach for is a good one. In their examples, to discern is to have an eye for what is good in a person.",
+            "bn": "সেখান থেকে শব্দটি মানুষের বেলায়ও চলে এসেছে। কুরতুবী বুঝিয়ে দেন, কারও মধ্যে ভালোর ছাপ দেখলে বলা হয় 'তাওয়াসসামতু ফীহিল খাইর'। আবদুল্লাহ ইবন রাওয়াহার একটি পঙ্‌ক্তিও তিনি আনেন, নবী ﷺ-এর উদ্দেশে বলা, যাতে এই ক্রিয়াটিই আছে। তাবারী একই ব্যবহার আনেন মুজাহিদ থেকে, তিনি শব্দটি বুঝিয়েছেন এই কথা দিয়ে: তোমার মধ্যে আমি ভালোর লক্ষণ দেখেছি। খেয়াল করার মতো ব্যাপার, রোজকার উদাহরণ দিতে গিয়ে দুজনেই ভালো কিছুর কথা টেনেছেন। তাঁদের উদাহরণে এ গুণ মানে মানুষের ভেতরের ভালোটা চিনতে পারা।"
+          },
+          {
+            "en": "Al-Qurtubi adds what the act demands. Tha'lab says the wasim is the one who looks you over from the parting of your hair to your foot. The root of tawassum, al-Qurtubi goes on, is to make sure and to reflect, and it comes with a sound disposition, a keen mind and clear thought. Another voice he does not name adds a condition: the heart emptied of the stuffing of this world and cleansed of the filth of sins, of murky character and of worldly excess. On that account a clouded heart reads badly.",
+            "bn": "এ কাজে কী লাগে, কুরতুবী তা-ও বলেন। সা'লাবের মতে 'ওয়াসিম' সেই লোক, যে সিঁথি থেকে পা পর্যন্ত আপনাকে খুঁটিয়ে দেখে। কুরতুবী বলেন, তাওয়াসসুমের আসল কথা হলো যাচাই করে নিশ্চিত হওয়া আর ভেবে দেখা। এর জন্য চাই ভালো স্বভাব, ধারালো মন আর স্বচ্ছ চিন্তা। নাম না করে আরেকজনের একটি শর্তও তিনি যোগ করেন: মন থেকে দুনিয়ার ঠাসা জিনিস সরাতে হবে, আর গুনাহের ময়লা, স্বভাবের ঘোলাটে ভাব ও দুনিয়ার বাড়তি মোহ থেকে তাকে পরিষ্কার করতে হবে। সে হিসাবে মন ঘোলা থাকলে পড়াও ভুল হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Glosses and Their Owners",
+          "bn": "কোন ব্যাখ্যাটি কার"
+        },
+        "p": [
+          {
+            "en": "The early explanations are short, and each has its owner. Mujahid said al-mutafarrisin, those with insight, and at-Tabari brings this from him by several routes. Ibn 'Abbas (RA) said those who look; ad-Dahhak said the same. Qatadah said those who take a lesson. Al-Baghawi lists these three glosses and adds a fourth from Muqatil, those who reflect. Ibn Kathir has one more, which Malik passed on from some of the people of Madinah: those who contemplate. Al-Qurtubi adds Abu 'Ubaydah: those who see clearly.",
+            "bn": "প্রথম যুগের ব্যাখ্যাগুলো ছোট, আর প্রতিটির বক্তা জানা। মুজাহিদ বলেছেন 'আল-মুতাফাররিসীন', অন্তর্দৃষ্টির অধিকারীরা। তাবারী কথাটা তাঁর থেকে কয়েকটি সনদে এনেছেন। ইবন আব্বাস (রাঃ) বলেছেন, যারা তাকিয়ে দেখে। দাহহাকও তা-ই বলেছেন। কাতাদা বলেছেন, যারা শিক্ষা নেয়। বাগাভী এই তিনটি ব্যাখ্যা দিয়ে মুকাতিল থেকে চতুর্থটি যোগ করেন: যারা চিন্তা করে। ইবন কাসীরে আছে আরও একটি, মালিক যা মদীনার কিছু লোকের কাছ থেকে জানিয়েছেন: যারা গভীরভাবে ভেবে দেখে। কুরতুবী আনেন আবু উবাইদার কথা: যারা পরিষ্কার দেখতে পায়।"
+          },
+          {
+            "en": "Al-Qurtubi's own remark on this spread is that the meaning is close. Ibn Zayd, in at-Tabari, shows how close by putting several of them in one line: those who reflect and take a lesson, who look for the marks in things, think about them and take heed. Read that way the glosses are less a dispute than the steps of one act. Someone looks, then thinks, then sees what the thing points to, then lets it change him. Another report from Ibn 'Abbas (RA), through Nahshal in al-Qurtubi, differs: the people of righteousness and good.",
+            "bn": "এত রকম ব্যাখ্যা নিয়ে কুরতুবীর নিজের মন্তব্য, অর্থ কাছাকাছি। কতটা কাছাকাছি, তা দেখা যায় তাবারীর আনা ইবন যায়দের কথায়। কয়েকটিকে তিনি এক বাক্যে বসিয়ে দেন: যারা চিন্তা করে ও শিক্ষা নেয়, যারা জিনিসের মধ্যে চিহ্ন খোঁজে, তা নিয়ে ভাবে আর উপদেশ নেয়। এভাবে পড়লে ব্যাখ্যাগুলো ঝগড়া নয়, একই কাজের ধাপ। মানুষ প্রথমে তাকায়, তারপর ভাবে, তারপর বোঝে জিনিসটা কিসের দিকে ইশারা করছে, শেষে তা দিয়ে নিজেকে বদলায়। কুরতুবীতে নাহশালের সূত্রে ইবন আব্বাস (রাঃ)-এর আরেকটি কথা এর থেকে আলাদা: সততা ও কল্যাণের অধিকারী মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quraysh Were to Read First",
+          "bn": "প্রথমে পড়ার কথা কুরাইশের"
+        },
+        "p": [
+          {
+            "en": "At-Tabari names the first people these signs were meant for: the Prophet's ﷺ own people, Quraysh. He puts it as an address. For your people, Muhammad, there is a lesson in the people of Lut and in the punishment that came upon them when they denied their messenger and persisted in their error. The story in al-Hijr was therefore not told to them as old news about strangers. They too had a messenger among them, and they were being shown where the road of denying one had once led.",
+            "bn": "এ নিদর্শন প্রথমে কাদের জন্য, তাবারী তা নাম ধরে বলেন: নবী ﷺ-এর নিজের কওম কুরাইশ। কথাটা তিনি সাজান সম্বোধনের মতো করে। হে মুহাম্মদ, লূতের কওমের মধ্যে আপনার কওমের জন্য শিক্ষা আছে। তারা রাসূলকে মিথ্যা বলেছিল, ভুল পথে গোঁ ধরে ছিল, তখন তাদের উপর নেমে এসেছিল আযাব। তাই সূরা আল-হিজরের এ কাহিনি কুরাইশের কাছে অচেনা লোকের পুরোনো খবর ছিল না। তাদের মধ্যেও একজন রাসূল ছিলেন। রাসূলকে অস্বীকার করার পথ একবার কোথায় গিয়ে ঠেকেছিল, সেটাই তাদের দেখানো হচ্ছিল।"
+          },
+          {
+            "en": "Al-Hasan, quoted by al-Qurtubi, spells out the step the reader takes: those who discern know that He who destroyed the people of Lut is able to destroy those who disbelieve. Al-Qurtubi counts this among the plain proofs, open to anyone. Ibn Kathir says the traces of the punishment are visible on that land to whoever considers them with the eye of his sight and of his insight. As-Sa'di speaks of people with thought, deliberation and insight, who grasp what was meant: that Allah will punish those who dare to disobey Him, and he singles out this people's sin.",
+            "bn": "পাঠক কোন ধাপটা নেয়, কুরতুবীর আনা হাসানের কথায় তা খুলে বলা আছে: যারা লক্ষণ বোঝে তারা জানে, লূতের কওমকে যিনি ধ্বংস করেছেন, কাফিরদের ধ্বংস করতেও তিনি সক্ষম। কুরতুবী একে ধরেন স্পষ্ট দলিলের মধ্যে, যা সবার জন্যই খোলা। ইবন কাসীর বলেন, চোখের দৃষ্টি আর অন্তরের দৃষ্টি দিয়ে যে ভেবে দেখে, ওই জনপদে শাস্তির চিহ্ন তার কাছে প্রকাশ্য। সা'দী বলেন এমন মানুষের কথা, যাদের চিন্তা, ধীরস্থির বিবেচনা ও অন্তর্দৃষ্টি আছে। আসল কথাটা তারা ধরে ফেলে: আল্লাহর নাফরমানি করার দুঃসাহস যারা দেখায়, আল্লাহ তাদের শাস্তি দেবেন। এ কওমের গুনাহটির কথা তিনি আলাদা করে বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report Named, Not Leaned On",
+          "bn": "যে বর্ণনা শুধু উল্লেখের জন্য"
+        },
+        "p": [
+          {
+            "en": "One report is often attached to this verse. At-Tirmidhi records it in his Jami' (3127) from Abu Sa'id al-Khudri (RA). Its subject is the insight of a believer, and it ends with the recitation of this verse. At-Tirmidhi himself calls it a gharib hadith and says it is known to him only by this route. So it is named here, not quoted, and nothing here is built on it. He adds that some of the people of knowledge explained the verse's last word as those with insight, which is also Mujahid's gloss.",
+            "bn": "এ আয়াতের সঙ্গে প্রায়ই একটি বর্ণনা জুড়ে দেওয়া হয়। তিরমিযী তাঁর জামি' গ্রন্থে (৩১২৭) আবু সাঈদ আল-খুদরী (রাঃ) থেকে তা এনেছেন। বিষয় মুমিনের অন্তর্দৃষ্টি, আর শেষে আছে এ আয়াতের তিলাওয়াত। তিরমিযী নিজেই একে গরীব হাদীস বলেছেন, আর জানিয়েছেন, এই একটি সূত্র ছাড়া তিনি তা চেনেন না। তাই এখানে শুধু এর উল্লেখ থাকল, কথাগুলো উদ্ধৃত হলো না, এর উপর কিছু দাঁড় করানোও হলো না। এরপর তিরমিযী যোগ করেন, কিছু আলেম আয়াতের শেষ শব্দটির ব্যাখ্যা করেছেন 'অন্তর্দৃষ্টির অধিকারীরা'। মুজাহিদের ব্যাখ্যাও এটাই।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir bring that report too, along with others on the same subject through Ibn 'Umar, Thawban and Anas (RA). At-Tabari gives their chains and passes no judgement on them, and they too are only mentioned here. None of the commentaries read for this verse cites a narration on it from al-Bukhari or Muslim. That leaves the meaning where the early commentators put it, in looking, thinking and taking heed. Nobody's hunches about other people become certain knowledge through it.",
+            "bn": "তাবারী ও ইবন কাসীরও বর্ণনাটি এনেছেন। একই বিষয়ে ইবন উমার, সাওবান ও আনাস (রাঃ) থেকে আরও কয়েকটি বর্ণনাও তাঁরা দেন। তাবারী সেগুলোর সনদ দেন, মান নিয়ে কোনো রায় দেন না। এখানেও সেগুলোর কেবল উল্লেখই থাকল। এ আয়াতের জন্য পড়া তাফসীরগুলোর কোনোটিই বুখারী বা মুসলিম থেকে এর উপর কোনো বর্ণনা আনে না। অর্থ তাই সেখানেই থাকে, প্রথম যুগের তাফসীরকারেরা যেখানে রেখেছেন: দেখা, ভাবা আর উপদেশ নেওয়ায়। অন্যকে নিয়ে কারও অনুমান এ আয়াতের জোরে নিশ্চিত জ্ঞান হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carpenter Once, Blacksmith Now",
+          "bn": "আগে কাঠমিস্ত্রি, এখন কামার"
+        },
+        "p": [
+          {
+            "en": "What kind of knowledge is this? Al-Qurtubi reports two answers. Some claimed that it is a karama, a special favour granted to a person. Others said no, it is reasoning from signs. Of the signs, some are plain to everyone at the first look, and some are hidden, so that not everyone sees them and a first look does not reach them. He records both, and the disagreement is left as he leaves it. On the second answer, such reasoning can be practised, and it can also be mistaken.",
+            "bn": "এ কেমন জ্ঞান? কুরতুবী দুটি জবাব জানান। কেউ দাবি করেছেন, এটি কারামত, কাউকে দেওয়া বিশেষ দান। অন্যরা বলেছেন, না, এ হলো চিহ্ন দেখে যুক্তি দিয়ে বোঝা। চিহ্নের মধ্যে কিছু প্রথম দেখাতেই সবার কাছে স্পষ্ট। কিছু আবার লুকানো, সবাই তা দেখে না, প্রথম দেখায় ধরাও পড়ে না। জবাব দুটিই তিনি লিখে রাখেন, মতভেদটিও এখানে তাঁর মতোই খোলা থাকল। দ্বিতীয় জবাব ধরলে এমন বোঝার চর্চা করা যায়, আবার তাতে ভুলও হতে পারে।"
+          },
+          {
+            "en": "A story al-Qurtubi relays, without a chain, shows both halves. Ash-Shafi'i and Muhammad ibn al-Hasan were sitting in the courtyard of the Ka'ba when a man stood at the door of the mosque. One said, I think he is a carpenter; the other said, no, a blacksmith. Those present hurried to ask him. He replied that he used to be a carpenter and was now a blacksmith. Each had read a true mark, and neither had read the whole man. What settled it was not a better guess. Someone went and asked.",
+            "bn": "কুরতুবী সনদ ছাড়া একটি গল্প আনেন, তাতে দুটো দিকই দেখা যায়। শাফিঈ ও মুহাম্মদ ইবনুল হাসান কাবার আঙিনায় বসে ছিলেন, মসজিদের দরজায় তখন এক লোক। একজন বললেন, মনে হয় লোকটা কাঠমিস্ত্রি। অন্যজন বললেন, না, কামার। যারা সেখানে ছিল, তারা ছুটে গিয়ে লোকটাকেই জিজ্ঞেস করল। সে বলল, আগে কাঠমিস্ত্রি ছিলাম, এখন কামার। দুজনেই একটা করে সত্যি চিহ্ন পড়েছিলেন, কিন্তু পুরো মানুষটাকে কেউই পড়তে পারেননি। মীমাংসা হলো আরও ভালো অনুমানে নয়। কেউ একজন গিয়ে জিজ্ঞেস করেছিল বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Ruling Rests on Insight",
+          "bn": "অন্তর্দৃষ্টির জোরে রায় চলে না"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives the second half of his discussion to a limit, in the words of Abu Bakr ibn al-'Arabi. Granted that discerning marks is one of the ways meanings are grasped, Ibn al-'Arabi says, no ruling is built on it, and no one is taken to task because of it. He had known of a chief judge in Baghdad who decided cases by insight, following an earlier judge, Iyas ibn Mu'awiya. His own teacher, Abu Bakr ash-Shashi, wrote a booklet refuting this.",
+            "bn": "আলোচনার দ্বিতীয় ভাগে কুরতুবী একটি সীমা টানেন, আবু বকর ইবনুল আরাবীর ভাষায়। ইবনুল আরাবী বলেন, চিহ্ন দেখে বোঝা অর্থ ধরার একটা উপায়, এটুকু মানা গেল। কিন্তু এর উপর কোনো হুকুম দাঁড়ায় না, এর কারণে কাউকে পাকড়াও করাও যায় না। বাগদাদের এক প্রধান বিচারকের কথা তিনি জানতেন, যিনি অন্তর্দৃষ্টি দিয়ে মামলার ফয়সালা করতেন, আগের যুগের বিচারক ইয়াস ইবন মুআবিয়ার পথ ধরে। তাঁর নিজের শিক্ষক আবু বকর আশ-শাশী এর জবাবে একটি পুস্তিকা লেখেন।"
+          },
+          {
+            "en": "Ibn al-'Arabi calls the refutation correct and says why: the sources of rulings are known from the revealed law and grasped with certainty, and insight is not one of them. A general narration, not attached to this verse, runs the same way. In Sahih al-Bukhari (2641) 'Umar (RA) says that, since revelation has ceased, people are judged by the deeds they show, and their secrets are for Allah to reckon. Its wording is in the reflection on 9:101.",
+            "bn": "ইবনুল আরাবী এই জবাবকে সঠিক বলেন, কারণটাও দেন। হুকুমের উৎসগুলো শরীয়ত থেকে জানা, নিশ্চিতভাবে প্রমাণিত, আর অন্তর্দৃষ্টি তার মধ্যে পড়ে না। একটি সাধারণ বর্ণনাও একই দিকে যায়, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ বুখারীতে (২৬৪১) উমার (রাঃ) বলেন, ওহী বন্ধ হয়ে গেছে, তাই মানুষের বিচার হয় তাদের প্রকাশ্য কাজ দেখে, আর গোপন বিষয়ের হিসাব আল্লাহর কাছে। তাঁর পুরো কথা আছে ৯:১০১-এর আলোচনায়।"
+          },
+          {
+            "en": "This matters at home as much as in court. A parent or a friend may read a face rightly, and be moved to ask gently or to help. It becomes wrong when the guess is treated as proof, and a person is accused or shamed over something no one has seen. 49:12 tells believers to avoid much suspicion and not to spy. Nothing in our verse loosens that command. Its signs are the remains of an event the Qur'an has told, not the faces of the people around us.",
+            "bn": "কথাটা আদালতে যেমন খাটে, ঘরেও তেমনি। মা-বাবা বা বন্ধু কারও মুখ দেখে ঠিকই কিছু আঁচ করতে পারেন। তাতে তাঁরা নরম গলায় খোঁজ নিতে পারেন, সাহায্যে এগোতে পারেন। ভুল হয় তখন, যখন অনুমানকেই প্রমাণ ধরা হয়: কেউ দেখেনি এমন কিছুর জন্য মানুষটাকে দোষ দেওয়া হয়, লজ্জা দেওয়া হয়। ৪৯:১২ মুমিনদের বলে অনেক ধারণা থেকে দূরে থাকতে, গোয়েন্দাগিরি না করতে। আমাদের আয়াত সে হুকুম একটুও ঢিলে করে না। এর নিদর্শন হলো কুরআনে বলা এক ঘটনার চিহ্ন, আমাদের চারপাশের মানুষের মুখ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Signs, Then One",
+          "bn": "অনেক নিদর্শন, তারপর একটি"
+        },
+        "p": [
+          {
+            "en": "The Qur'an often ends a passage with this same opening and then names who will benefit. In 13:3 it is people who reflect, in 13:4 people who use reason, in 10:67 people who listen, in 20:54 those of understanding, and in 14:5 everyone deeply patient and grateful. Each time the signs lie open to all, and the closing word says what a person must bring to them. Here it is the habit of reading marks, which suits the setting: what is left of these towns is marks on the ground.",
+            "bn": "কুরআন প্রায়ই এই একই সূচনা দিয়ে কোনো প্রসঙ্গ শেষ করে, তারপর বলে দেয় উপকার পাবে কারা। ১৩:৩ আয়াতে যারা চিন্তা করে, ১৩:৪ আয়াতে যারা বুদ্ধি খাটায়, ১০:৬৭ আয়াতে যারা শোনে, ২০:৫৪ আয়াতে যাদের বিবেক আছে, আর ১৪:৫ আয়াতে প্রত্যেক ধৈর্যশীল ও কৃতজ্ঞ মানুষ। প্রতিবারই নিদর্শন সবার সামনে খোলা, আর শেষ শব্দ জানায় মানুষকে সঙ্গে কী আনতে হবে। এখানে তা চিহ্ন পড়ার অভ্যাস। প্রসঙ্গের সঙ্গে মানিয়েও যায়, কারণ এই জনপদের যা বাকি আছে তা মাটির বুকে কিছু চিহ্নই।"
+          },
+          {
+            "en": "Two verses later the sentence returns with two changes. 15:77 has a sign, in the singular, and it is for the believers. Al-Muyassar reads that as a clear proof for those who affirm the truth and act on the law of Allah. None of the commentaries read here explains the move from many signs to one, so what follows is our own reflection. Discernment gathers many details: the land, the hour, the road. Faith hears in all of them a single message, and answers it. A sharp observer may collect signs and miss the message.",
+            "bn": "দুই আয়াত পরে বাক্যটি ফিরে আসে, দুটি বদল নিয়ে। ১৫:৭৭ আয়াতে নিদর্শন একবচনে, আর তা মুমিনদের জন্য। মুয়াসসারের ভাষায়, এ হলো স্পষ্ট প্রমাণ তাদের জন্য, যারা সত্য বলে মানে আর আল্লাহর শরীয়ত অনুযায়ী আমল করে। বহুবচন কেন একবচন হলো, এখানে পড়া কোনো তাফসীর তা বলে না। তাই এরপরের কথাটুকু আমাদের নিজেদের ভাবনা। বিচক্ষণ চোখ অনেক খুঁটিনাটি জড়ো করে: ভূমি, সময়, পথ। ঈমান সবকিছুর মধ্যে একটিই বার্তা শোনে, আর তাতে সাড়া দেয়। চোখ যার ধারালো, সে হয়তো নিদর্শন কুড়িয়ে নেয়, অথচ বার্তাটা তার হাতছাড়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reading the Marks on Myself",
+          "bn": "নিজের গায়ের দাগগুলো পড়া"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. This verse speaks of a people of the past and of what Allah did to them. It licenses nothing against any living person or community: no insult, no threat, no harm, and no claim to recognise in someone's face or manner a people who deserve punishment. Nor does a disaster that strikes a town today become ours to explain as a sentence on those who lived there. The commentators say that the discerning take a lesson. None of them says that they hand down a verdict.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি অতীতের এক কওমের কথা বলে, আর আল্লাহ তাদের সঙ্গে কী করেছেন তার কথা। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: অপমান নয়, হুমকি নয়, ক্ষতি নয়। কারও চেহারা বা চালচলন দেখে তাকে শাস্তির যোগ্য বলে চিনে ফেলার দাবিও নয়। আজ কোনো শহরে বিপর্যয় নামলে সেখানকার মানুষের উপর তা শাস্তি ছিল, এমন ব্যাখ্যা দেওয়ার অধিকারও আমাদের নেই। তাফসীরকারেরা বলেন, বিচক্ষণ মানুষ শিক্ষা নেয়। তারা রায় শোনায়, এ কথা কেউ বলেননি।"
+          },
+          {
+            "en": "So the eye turns homeward. A brand on a hide is small, and it says whose the animal is. What do my own marks say? The prayer I keep moving later, the tone I use with those who cannot answer back, the apology I have owed for a year: each is a small sign, readable now, while it can still be changed. The people of this story had Lut (AS) speaking at their door and did not hear him. Discernment, for someone who reads about them today, may begin with one honest look at an ordinary day.",
+            "bn": "চোখ তাই ফেরে নিজের ঘরে। চামড়ার উপর দাগটা ছোট, কিন্তু পশুটা কার, তা সে বলে দেয়। আমার দাগগুলো কী বলে? যে নামাজ আমি বারবার পিছিয়ে দিই, যারা জবাব দিতে পারে না তাদের সঙ্গে যে সুরে কথা বলি, এক বছর ধরে যে ক্ষমা চাওয়া বাকি পড়ে আছে। প্রতিটিই ছোট নিদর্শন, পড়া যায় এখনই, বদলানোর সময় থাকতে। এ কাহিনির মানুষদের দরজায় দাঁড়িয়ে লূত (আঃ) কথা বলছিলেন, তারা শোনেনি। আজ যে তাদের কথা পড়ে, তার বিচক্ষণতা শুরু হতে পারে একটা সাধারণ দিনের দিকে সৎভাবে একবার তাকিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "15:76": {
     "sections": [
       {
