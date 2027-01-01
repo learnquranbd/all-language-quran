@@ -21354,5 +21354,145 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "7:206": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where Al-A'raf Comes to Rest",
+          "bn": "আ'রাফ যেখানে এসে থামে"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina 'inda rabbika la yastakbiruna 'an 'ibadatihi wa yusabbihunahu wa lahu yasjudun: those who are with your Lord are not too proud to worship Him, and they glorify Him, and to Him they prostrate. Nothing follows it. A surah of 206 verses, full of prophets and of peoples who were warned, closes on a picture of worship in which nobody is arguing. The verse before it, 7:205, told the listener to remember his Lord quietly, morning and evening, and not to be among the heedless. That command has its own reflection.",
+            "bn": "ইন্নাল্লাযীনা ইনদা রব্বিকা লা ইয়াসতাকবিরূনা আন ইবাদাতিহী ওয়া ইউসাব্বিহূনাহূ ওয়া লাহূ ইয়াসজুদূন। অর্থাৎ যারা তোমার রবের কাছে আছে, তাঁর ইবাদত করতে তারা অহংকার করে না, তারা তাঁর তাসবীহ করে, আর তাঁকেই সিজদা করে। এর পরে আর কিছু নেই। ২০৬ আয়াতের এ সূরা জুড়ে নবীদের কথা, সতর্ক করা জাতিদের কথা। অথচ শেষ হলো ইবাদতের এমন এক ছবিতে, যেখানে কেউ তর্ক করছে না। আগের আয়াত ৭:২০৫ শ্রোতাকে বলেছিল সকাল-বিকেল রবকে চুপচাপ স্মরণ করতে, গাফিলদের দলে না যেতে। সে হুকুম নিয়ে আলাদা লেখা আছে।"
+          },
+          {
+            "en": "At-Tabari hears the two verses as one address. Do not be too proud, he paraphrases, you who listen in silence to the Qur'an, to worship your Lord; remember Him when it is recited, humbly and in fear, for the angels who are with Him are not too proud to humble themselves to Him. Ibn Kathir gives the purpose in a line: Allah mentioned them so that they might be imitated in how much they obey and worship. So the angels are brought in as an example, and the verse is still speaking to the listener of 7:204.",
+            "bn": "তাবারীর কানে আয়াত দুটি একই সম্বোধন। তাঁর ব্যাখ্যায় কথাটা দাঁড়ায় এমন: চুপ করে যে কুরআন শুনছ, রবের ইবাদতে অহংকার কোরো না। কুরআন পড়া হলে বিনয়ে ও ভয়ে তাঁকে স্মরণ করো। কারণ তাঁর কাছে যে ফেরেশতারা আছে, তাঁর সামনে বিনয়ী হতে তারাও অহংকার করে না। উদ্দেশ্যটা ইবন কাসীর এক লাইনে বলেন: আল্লাহ তাদের কথা তুলেছেন, যাতে আনুগত্য আর ইবাদতের প্রাচুর্যে মানুষ তাদের মতো হতে চায়। ফেরেশতারা তাই এসেছে নমুনা হয়ে। আয়াতটি কথা বলছে ৭:২০৪-এর সেই শ্রোতার সঙ্গেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near, in Four Explanations",
+          "bn": "নিকটে থাকার চার ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The verse does not say who they are. Al-Qurtubi reports that by consensus it means the angels, and every other commentary read here says the same. As-Sa'di is more specific: the angels brought near, the bearers of the Throne, and the karubiyyun, a name for angels close to Allah that the reflection on 40:7 also meets. Al-Baghawi writes that they are the angels brought near by favour and honour. His phrase already answers the question the word 'inda, with, is bound to raise. In what sense is anyone with Allah?",
+            "bn": "এরা কারা, আয়াত তা খুলে বলেনি। কুরতুবী জানান, সবার ঐকমত্যে এরা ফেরেশতা। এখানে দেখা বাকি তাফসীরগুলোও তা-ই বলে। সা'দী আরেকটু নির্দিষ্ট করেন: নৈকট্যপ্রাপ্ত ফেরেশতা, আরশ বহনকারীরা আর কারূবিয়্যূন। শেষ নামটি আল্লাহর কাছের ফেরেশতাদের, ৪০:৭ আয়াতের আলোচনাতেও তা এসেছে। বাগাভী লেখেন, এরা সেই ফেরেশতা, যাদের কাছে আনা হয়েছে অনুগ্রহে ও সম্মানে। ইনদা, মানে কাছে, শব্দটি শুনলে যে প্রশ্ন উঠবেই, তার জবাব এ কথাতেই আছে। আল্লাহর কাছে থাকা মানে কী?"
+          },
+          {
+            "en": "Al-Qurtubi sets out four answers. The first he takes from az-Zajjaj: they are near to His mercy, and whoever is near to the mercy of Allah is with Him. Others said it is because they are in a place where no judgement but His takes effect. It was also said that they are His messengers, as people say that a caliph has a large army with him. And it was said that the word honours them: it expresses their closeness in honour, not in distance. He lists the four without ruling any of them out.",
+            "bn": "কুরতুবী চারটি উত্তর সাজিয়ে দেন। প্রথমটি যাজ্জাজের: তারা আল্লাহর রহমতের কাছাকাছি, আর যে তাঁর রহমতের কাছাকাছি, সে তাঁর কাছেই। অন্যরা বলেছেন, তারা এমন জায়গায় আছে, যেখানে তাঁর ফয়সালা ছাড়া আর কারও ফয়সালা চলে না। এ-ও বলা হয়েছে, তারা তাঁর দূত। লোকে যেমন বলে, খলীফার কাছে বিরাট সেনাদল আছে। আরেক মত হলো, শব্দটি তাদের সম্মান জানায়: এ নৈকট্য মর্যাদার, দূরত্বের মাপে নয়। চারটিই তিনি তুলে ধরেন, কোনোটি বাতিল করেন না।"
+          },
+          {
+            "en": "What they share is useful to a reader. No answer among the four makes the angels partners in anything; each describes servants who have been given something. The Qur'an says it in other places too. The reflection on 4:172 follows the angels brought near who do not disdain to be servants of Allah, and that on 21:19 follows those with Him who neither grow proud nor tire. Here the verse moves quickly past their rank. It spends four words on who they are and the rest on what they do.",
+            "bn": "চারটির মিল যেখানে, পাঠকের কাজে লাগে সেটাই। কোনো উত্তরই ফেরেশতাদের কোনো কিছুতে শরিক বানায় না। প্রতিটিতে তারা এমন বান্দা, যাদের কিছু দেওয়া হয়েছে। কুরআন অন্য জায়গাতেও এ কথা বলে। ৪:১৭২ আয়াতের আলোচনায় আছে সেই নৈকট্যপ্রাপ্ত ফেরেশতারা, আল্লাহর বান্দা হতে যাদের কোনো সংকোচ নেই। ২১:১৯ আয়াতের আলোচনায় আছে তাঁর কাছের তারা, যারা অহংকারও করে না, ক্লান্তও হয় না। এখানে আয়াতটি তাদের মর্যাদার কথা দ্রুত পার হয়ে যায়। তারা কারা, তাতে লাগে চারটি শব্দ, বাকিটা তারা কী করে তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Pride the Surah Kept Naming",
+          "bn": "সূরাজুড়ে যে অহংকারের কথা"
+        },
+        "p": [
+          {
+            "en": "First comes a denial: la yastakbirun, they are not too proud. At-Tabari explains what they are not too proud for, humbling themselves before Him and being lowly, and adds that this is what worship is. As-Sa'di turns the denial into its opposite: they submit to worship and yield to their Lord's commands. The Muyassar says nearly the same. On these readings pride is more than a feeling about oneself. It shows at the moment a command arrives, in whether a person yields to it or finds it beneath him.",
+            "bn": "প্রথমে আসে একটি না: লা ইয়াসতাকবিরূন, তারা অহংকার করে না। কোন কাজে অহংকার করে না, তাবারী তা বলেন: তাঁর সামনে বিনয়ী ও নত হতে। তিনি যোগ করেন, ইবাদত বলতে এটাই। সা'দী না-কথাটিকে হ্যাঁ করে দেখান: তারা ইবাদত মেনে নেয়, রবের হুকুমের সামনে নিজেকে সঁপে দেয়। মুয়াসসারের কথাও প্রায় একই। এভাবে পড়লে অহংকার শুধু নিজেকে নিয়ে একটা অনুভূতি থাকে না। হুকুম যখন আসে, তখনই তা ধরা পড়ে: মানুষটি মেনে নিল, নাকি ভাবল কাজটা তার মানের নিচে।"
+          },
+          {
+            "en": "A reader who has come through the whole surah has met this word before. What follows is our own tracing of it, not a commentator's. In 7:12 Iblis, told to prostrate, answered that he was better, and 7:13 told him it was not for him to be proud there. In 7:36 and 7:40 people are too proud for Allah's signs. In 7:75 and 7:88 the proud are the leaders who face Salih and Shu'ayb (AS), and in 7:133 they are Pharaoh's people. At the last verse the word returns with a not in front of it.",
+            "bn": "পুরো সূরা যিনি পড়ে এসেছেন, শব্দটি তাঁর চেনা। নিচের মিলগুলো আমরা নিজেরা খুঁজেছি, কোনো তাফসীরকারের কথা নয়। ৭:১২ আয়াতে সিজদার হুকুম পেয়ে ইবলীস বলেছিল সে-ই উত্তম। ৭:১৩ আয়াতে তাকে বলা হলো, সেখানে অহংকার করা তার সাজে না। ৭:৩৬ ও ৭:৪০ আয়াতে মানুষ অহংকার করে আল্লাহর আয়াতের সামনে। ৭:৭৫ ও ৭:৮৮ আয়াতে অহংকারী হলো সালিহ ও শুআইব (আঃ)-এর মুখোমুখি দাঁড়ানো নেতারা, ৭:১৩৩ আয়াতে ফিরআউনের লোকেরা। শেষ আয়াতে শব্দটি আবার এল, এবার সামনে একটি না নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glorifying by Word and Bearing",
+          "bn": "মুখের তাসবীহ, আচরণের তাসবীহ"
+        },
+        "p": [
+          {
+            "en": "Then two things they do. Wa yusabbihunahu: and they glorify Him. Al-Baghawi explains it as speech: they declare Him free of every fault and remember Him, saying subhan Allah. At-Tabari explains it as conduct: they magnify their Lord by their humility before Him and by their worship. Al-Qurtubi gives both halves, that they magnify Him and that they declare Him far above all evil. The Muyassar adds the time, by night and by day, and as-Sa'di adds that they do not slacken, which is how 21:20 puts it; that verse has its own reflection.",
+            "bn": "এরপর তাদের দুটি কাজ। ওয়া ইউসাব্বিহূনাহূ: আর তারা তাঁর তাসবীহ করে। বাগাভী একে নেন মুখের কথা হিসেবে। তারা আল্লাহকে সব ত্রুটি থেকে মুক্ত ঘোষণা করে, তাঁকে স্মরণ করে, বলে সুবহানাল্লাহ। তাবারী নেন আচরণ হিসেবে: তাঁর সামনে বিনয় আর ইবাদত দিয়ে তারা রবের মহত্ত্ব প্রকাশ করে। কুরতুবীর কথায় দুটি দিকই আছে, তারা তাঁকে মহান জানে, আবার সব মন্দ থেকে পবিত্রও ঘোষণা করে। মুয়াসসার সময়টা যোগ করে, রাতে ও দিনে। সা'দী যোগ করেন, তারা থামে না। ২১:২০ আয়াতও কথাটা এভাবেই বলে, তার আলোচনা আলাদা।"
+          },
+          {
+            "en": "The two explanations suit each other, and together they ask something of us. A tongue can say that Allah is above every fault while the person behind it still behaves as though he himself were above correction. At-Tabari's wording closes that gap, because in it the lowered self is already part of the praise. So when subhan Allah is said after the prayer, the words have a companion to look for in the next hour: how we take advice, how we speak to someone who can do nothing for us, how readily we get up when the adhan is called.",
+            "bn": "ব্যাখ্যা দুটি পাশাপাশি মানায়, আর একসঙ্গে আমাদের কাছে কিছু চায়ও। মুখ বলতে পারে আল্লাহ সব ত্রুটির ঊর্ধ্বে, অথচ মানুষটির চালচলনে মনে হয়, ভুল ধরার ঊর্ধ্বে সে নিজেই। তাবারীর কথায় এ ফাঁক থাকে না। সেখানে নিজেকে নত করাটাও প্রশংসার অংশ। তাই নামাজের পরে যখন সুবহানাল্লাহ বলি, পরের ঘণ্টাতেই তার সঙ্গী খোঁজা যায়। উপদেশ শুনে আমরা কেমন করি? যে আমাদের কোনো কাজে আসবে না, তার সঙ্গে কীভাবে কথা বলি? আজান হলে কত সহজে উঠে দাঁড়াই?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "And to Him, the Foreheads",
+          "bn": "কপাল নত হয় তাঁরই জন্য"
+        },
+        "p": [
+          {
+            "en": "Wa lahu yasjudun: and to Him they prostrate. The Arabic puts to Him before the verb, and both the Muyassar and as-Sa'di gloss it as to Him alone, with no partner. At-Tabari takes the prostration as prayer: they pray to Allah, so you too should pray to Him and magnify Him with worship, as the angels with Him do. Al-Qurtubi records that meaning and another beside it, that they lower themselves, unlike those who disobey. Prayer names the act, and lowliness names what the act is made of.",
+            "bn": "ওয়া লাহূ ইয়াসজুদূন: আর তাঁকেই তারা সিজদা করে। আরবিতে তাঁর জন্য কথাটি ক্রিয়ার আগে বসেছে। মুয়াসসার আর সা'দী দুজায়গাতেই এর অর্থ শুধু তাঁরই জন্য, যাঁর কোনো শরিক নেই। তাবারী সিজদাকে নেন নামাজ অর্থে: তারা আল্লাহর জন্য নামাজ পড়ে, তাই তোমরাও পড়ো, আর তাঁর কাছের ফেরেশতাদের মতো ইবাদত দিয়ে তাঁর মহত্ত্ব প্রকাশ করো। কুরতুবী এ অর্থের পাশে আরেকটি রাখেন: তারা নিজেদের নত করে, নাফরমানদের মতো নয়। নামাজ হলো কাজটির নাম, আর সে কাজ যা দিয়ে গড়া, তা হলো নত হওয়া।"
+          },
+          {
+            "en": "Ibn Kathir joins the verse to a report about prayer rows. The Prophet ﷺ asked his Companions why they did not form rows as the angels do before their Lord, and he described how the angels fill the front rows and stand close together. Muslim records it (430) from Jabir ibn Samura (RA), and the reflection on 37:1 gives the wording. It lets a very high scene touch an ordinary one. Closing a gap in the row at the mosque is a small thing, and by this report it is also a way of resembling those who are near.",
+            "bn": "ইবন কাসীর আয়াতটির সঙ্গে নামাজের কাতারের একটি বর্ণনা জুড়ে দেন। নবী ﷺ সাহাবীদের জিজ্ঞেস করেছিলেন, রবের সামনে ফেরেশতারা যেভাবে কাতার বাঁধে, তাঁরা সেভাবে বাঁধেন না কেন। তারপর জানিয়েছিলেন, ফেরেশতারা সামনের কাতার পুরো করে আর গায়ে গায়ে দাঁড়ায়। মুসলিম (৪৩০) এটি জাবির ইবন সামুরা (রাঃ) থেকে বর্ণনা করেন, পুরো কথাটি আছে ৩৭:১ আয়াতের আলোচনায়। এভাবে অনেক উঁচু এক দৃশ্য ছুঁয়ে যায় রোজকার জীবন। মসজিদের কাতারে ফাঁক বন্ধ করা ছোট কাজ। এ বর্ণনা অনুযায়ী তা আবার নিকটে থাকা ফেরেশতাদের মতো হওয়ারও একটি পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thawban Was Asked Three Times",
+          "bn": "সাওবানকে তিনবার জিজ্ঞেস করা হলো"
+        },
+        "p": [
+          {
+            "en": "Two commentaries bring Thawban (RA), the freed servant of the Prophet ﷺ, to this verse: al-Baghawi through a chain of his own, and Ma'arif al-Qur'an from Sahih Muslim. In Muslim's narration (488), Ma'dan ibn Talha asks him for a deed by which Allah would admit him to Paradise, or for the deed Allah loves most. Thawban stays silent. Asked again, he is silent again. At the third asking he says that he had put this same question to the Messenger of Allah ﷺ, and he passes on the answer he was given.",
+            "bn": "দুটি তাফসীর এ আয়াতে নবী ﷺ-এর মুক্ত করা খাদেম সাওবান (রাঃ)-এর কথা আনে। বাগাভী আনেন নিজের সনদে, মাআরিফুল কুরআন আনে সহীহ মুসলিম থেকে। মুসলিমের বর্ণনায় (৪৮৮) মা'দান ইবন তালহা তাঁর কাছে এমন এক আমলের কথা জানতে চান, যার কারণে আল্লাহ তাঁকে জান্নাতে নেবেন, অথবা যে আমল আল্লাহর সবচেয়ে প্রিয়। সাওবান চুপ করে থাকেন। আবার জিজ্ঞেস করলে আবারও চুপ। তৃতীয়বারে তিনি বলেন, ঠিক এ প্রশ্নই তিনি রাসূলুল্লাহ ﷺ-কে করেছিলেন। তারপর শোনান সেদিন পাওয়া উত্তরটি।"
+          },
+          {
+            "en": "In the published English it reads: \"Make frequent prostrations before Allah, for you will not make one prostration without raising you a degree because of it, and removing a sin from you, because of it.\" Ma'dan later met Abu al-Darda' (RA), put the question to him, and heard a similar reply. The direction of the sentence is worth noticing: the body goes down and the rank goes up. Ma'arif relates from Abu Hanifah that prostrating often here means praying many voluntary prayers, since more prayers bring more prostrations.",
+            "bn": "উত্তরটি এই: “তুমি আল্লাহর জন্য বেশি বেশি সিজদা করো। কারণ আল্লাহর জন্য তুমি যে সিজদাই করবে, তার বিনিময়ে আল্লাহ তোমার একটি মর্যাদা বাড়িয়ে দেবেন, আর তার বিনিময়ে তোমার একটি গুনাহ মুছে দেবেন।” (আমাদের অনুবাদ) পরে আবুদ দারদা (রাঃ)-এর সঙ্গে মা'দানের দেখা হয়। তাঁকেও একই প্রশ্ন করে তিনি কাছাকাছি উত্তরই পান। কথাটির দিকটা খেয়াল করার মতো: শরীর নামে নিচে, মর্যাদা ওঠে উপরে। মাআরিফুল কুরআন আবু হানীফা থেকে জানায়, এখানে বেশি সিজদা মানে বেশি নফল নামাজ, কারণ নামাজ বাড়লে সিজদাও বাড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Reciter Reaches This Sign",
+          "bn": "তিলাওয়াতে এ চিহ্নে পৌঁছালে"
+        },
+        "p": [
+          {
+            "en": "This is a verse of prostration, the first in the order of the mushaf. Ibn Kathir says that prostrating here is prescribed for reciter and listener by consensus; al-Qurtubi words it as the majority view. He also lists how many such places people have counted. The fullest counts, fifteen and sixteen, open with this verse; the shortest, four, leaves it out. Ibn Kathir mentions a report from Abu al-Darda' (RA) in Ibn Majah that includes al-A'raf. Abu Dawud says (1401) that the chain of the eleven prostrations reported from Abu al-Darda' is weak, so it is only named here.",
+            "bn": "এটি সিজদার আয়াত, মুসহাফের ক্রমে প্রথম। ইবন কাসীর বলেন, যে পড়ে আর যে শোনে, দুজনের জন্যই এখানে সিজদার বিধান আছে, আর এতে সবার ঐকমত্য। কুরতুবী একে বলেন অধিকাংশ আলেমের মত। কে কতটি সিজদার জায়গা গুনেছেন, কুরতুবী তা-ও জানান। সবচেয়ে বড় দুটি হিসাব, ১৫ ও ১৬, শুরু হয় এ আয়াত দিয়ে। সবচেয়ে ছোট হিসাবে জায়গা ৪টি, তাতে এটি নেই। ইবন কাসীর ইবন মাজাহ থেকে আবুদ দারদা (রাঃ)-এর একটি বর্ণনার কথা বলেন, যাতে আ'রাফ আছে। আবু দাউদ (১৪০১) বলেন, আবুদ দারদা থেকে বলা ১১ সিজদার বর্ণনাটির সনদ দুর্বল। তাই এখানে শুধু নামটুকু বলা হলো।"
+          },
+          {
+            "en": "Is that prostration obligatory? Al-Qurtubi reports that Malik and ash-Shafi'i said no and Abu Hanifah said yes. Abu Hanifah's side rests on the command to prostrate, on the Prophet's ﷺ steady practice, and on the report of Satan weeping when a son of Adam prostrates at such a verse. Muslim records that report (81); al-Baghawi and Ma'arif bring it here too, and the reflection on 7:11 gives it. Al-Qurtubi's side answers that the command in that report concerns the obligatory prostration, and that steady practice shows a thing is recommended.",
+            "bn": "সে সিজদা কি ওয়াজিব? কুরতুবী জানান, মালিক ও শাফিঈ বলেছেন না, আবু হানীফা বলেছেন হ্যাঁ। আবু হানীফার পক্ষের দলিল সিজদার হুকুম, নবী ﷺ-এর নিয়মিত আমল, আর সেই বর্ণনা, যেখানে আদম সন্তান সিজদার আয়াতে সিজদা করলে শয়তান কাঁদে। বর্ণনাটি মুসলিমের (৮১)। বাগাভী আর মাআরিফুল কুরআনও তা এখানে আনে, কথাগুলো আছে ৭:১১ আয়াতের আলোচনায়। কুরতুবীর পক্ষ জবাব দেয়, ঐ বর্ণনার হুকুমটি ফরজ সিজদা নিয়ে, আর নিয়মিত আমল থেকে বোঝা যায় কাজটি মুস্তাহাব।"
+          },
+          {
+            "en": "Al-Qurtubi's side leans on 'Umar (RA). In Sahih al-Bukhari (1077) he recited Surat an-Nahl on the pulpit one Friday, came down at the verse of prostration and prostrated, and the people with him. The next Friday he reached it again and said: \"O people! When we recite the verses of Sajda (during the sermon) whoever prostrates does the right thing, yet it is no sin for the one who does not prostrate.\" This article gives no ruling between the two views; how to act at the sign is a question for the reader's own scholars.",
+            "bn": "কুরতুবীর পক্ষের ভরসা উমর (রাঃ)-এর ঘটনা। সহীহ বুখারীতে (১০৭৭) আছে, একটি জুমায় তিনি মিম্বরে সূরা নাহল পড়লেন। সিজদার আয়াতে পৌঁছে নেমে সিজদা করলেন, লোকেরাও একই কাজ করল। পরের জুমায় আবার সেখানে পৌঁছে বললেন: “হে লোকসকল! আমরা সিজদার আয়াত পড়ে যাই। যে সিজদা করল, সে ঠিক কাজ করল। আর যে সিজদা করল না, তার কোনো গুনাহ নেই।” (আমাদের অনুবাদ) দুই মতের কোনটি ঠিক, এ লেখা সে ফয়সালা দেয় না। এ চিহ্নে পৌঁছে কী করবেন, পাঠক তা নিজের আলেমদের কাছে জেনে নেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Gains When I Bow",
+          "bn": "আমি নত হলে লাভ কার"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the lesson that keeps the verse from being misread. Allah has servants who never leave His worship, he writes, so know that He does not ask for yours to make up for being few, or to gain might out of weakness. He wants only your own benefit, and that you should earn from Him many times over what you did. Someone who prays as though doing a favour has the matter upside down. The heavens were never short of worshippers, and the invitation to join them is a gift to whoever is invited.",
+            "bn": "আয়াতটি ভুল বোঝার পথ সা'দী বন্ধ করে দেন। তিনি লেখেন, আল্লাহর এমন বান্দা আছে, যারা কখনো তাঁর ইবাদত ছাড়ে না। তাই জেনে রাখো, সংখ্যায় কম পড়েছে বলে তিনি তোমাদের ইবাদত চান না, দুর্বলতা কাটিয়ে শক্তি পেতেও চান না। তিনি চান শুধু তোমাদেরই উপকার, যেন যা করেছ তার বহু বহু গুণ তাঁর কাছ থেকে লাভ করো। নামাজ পড়ে কেউ যদি ভাবে উপকার করছে, হিসাবটা সে উল্টো ধরেছে। আসমানে ইবাদতকারীর অভাব কখনো ছিল না। তাদের সঙ্গে যোগ দেওয়ার ডাকটাই তো যাকে ডাকা হলো তার জন্য উপহার।"
+          },
+          {
+            "en": "The ending is also kind to people who tire. Nobody is asked to become an angel; as-Sa'di asks only that servants take these noble angels as their example and keep on worshipping. Nor is the verse a measure to hold against others. It praises the angels and describes what it describes, and it licenses no verdict on any living person's prayer or pride. The only forehead I can lower is mine. A place to begin is the next prostration: stay in it a breath longer than usual, and mean the words.",
+            "bn": "যারা ক্লান্ত হয়, তাদের জন্যও এ সমাপ্তি কোমল। কাউকে ফেরেশতা হতে বলা হয়নি। সা'দী শুধু চান, বান্দারা এই সম্মানিত ফেরেশতাদের অনুসরণ করুক, ইবাদতে লেগে থাকুক। আয়াতটি অন্যকে মাপার কাঠিও নয়। এটি ফেরেশতাদের প্রশংসা করে, যা বর্ণনা করার তা-ই করে। জীবিত কোনো মানুষের নামাজ বা অহংকার নিয়ে রায় দেওয়ার অনুমতি এতে নেই। যে কপাল আমি নত করতে পারি, তা কেবল আমারই। শুরুটা হোক পরের সিজদা থেকে। অন্য দিনের চেয়ে এক শ্বাস বেশি থাকুন, আর মুখের কথাগুলো মন থেকে বলুন।"
+          }
+        ]
+      }
+    ]
   }
 });

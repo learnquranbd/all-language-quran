@@ -75523,6 +75523,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Honour what Allah has made a sign of His religion, and give it better than the least that will do, for that care shows what your heart holds.",
     "lessonBn": "আল্লাহ যা তাঁর দ্বীনের নিদর্শন বানিয়েছেন তাকে সম্মান করুন, আর কোনোমতে দায় সারার চেয়ে ভালোটা দিন। এই যত্নেই ধরা পড়ে আপনার অন্তরে কী আছে।"
+  },
+  "7:206": {
+    "reflectionEn": "A long surah of warnings and stories comes to rest on eleven Arabic words about the angels. They are near their Lord, and three things are said of them: they are not too proud to worship Him, they declare His perfection, and to Him they prostrate. Among people, rising often means handing the lowly work to someone else. Here the nearest are the ones who bow. Early in this same surah someone was told to prostrate and would not, because he thought himself better. It ends with those who hold great honour and carry no such thought. Between the two comes my own forehead, several times a day. What have a little success, a little knowledge or years of practice done to how low I go?",
+    "reflectionBn": "সতর্কবাণী আর কাহিনিতে ভরা দীর্ঘ এক সূরা এসে থামল ফেরেশতাদের নিয়ে এগারোটি আরবি শব্দে। তারা রবের নিকটে আছে। তাদের সম্পর্কে বলা হলো তিনটি কথা: তাঁর ইবাদতে তাদের অহংকার নেই, তারা তাঁর পবিত্রতা ঘোষণা করে, আর তাঁকেই সিজদা করে। মানুষের মধ্যে কেউ উপরে উঠলে নিচু কাজটা প্রায়ই অন্যের হাতে ছেড়ে দেয়। এখানে উল্টো, সবচেয়ে কাছের যারা, নত হয় তারাই। এ সূরারই গোড়ার দিকে একজনকে সিজদা করতে বলা হয়েছিল। সে করেনি, কারণ নিজেকে সে বড় ভেবেছিল। আর শেষে এল তাদের কথা, যাদের সম্মান অনেক, অথচ মনে সে ভাবনা নেই। এ দুইয়ের মাঝখানে আছে আমার কপাল, দিনে কয়েকবার। একটু সাফল্য, একটু জ্ঞান কিংবা বহু বছরের অভ্যাস আমার নত হওয়াকে কি কমিয়ে দিয়েছে?",
+    "pointsEn": [
+      "Since I gained a position, a skill or some knowledge, have I bowed with more care or with less?",
+      "Is there an act of worship I quietly think is for people who need it more than I do?",
+      "When I say subhan Allah, does anything in the way I carry myself say it too?",
+      "Do I ever pray as though I were doing Allah a favour, and what would change if I remembered that the gain is mine?",
+      "What would one unhurried prostration today look like, with nobody there to see it?"
+    ],
+    "pointsBn": [
+      "পদ, দক্ষতা বা কিছু জ্ঞান পাওয়ার পর আমার সিজদায় যত্ন বেড়েছে, নাকি কমেছে?",
+      "এমন কোনো ইবাদত কি আছে, যা নিয়ে মনে মনে ভাবি, এটা আমার চেয়ে অন্যদের বেশি দরকার?",
+      "মুখে যখন সুবহানাল্লাহ বলি, আমার চলাফেরাও কি সে কথা বলে?",
+      "আমি কি কখনো এমনভাবে নামাজ পড়ি, যেন আল্লাহর উপকার করছি? লাভটা যে আমারই, তা মনে থাকলে কী বদলাত?",
+      "আজ তাড়াহুড়া ছাড়া একটি সিজদা, যা কেউ দেখবে না, কেমন হতে পারে?"
+    ],
+    "lessonEn": "Those nearest to Allah are not too proud to worship Him; let whatever honour you are given take your forehead lower, and remember that the gain is yours.",
+    "lessonBn": "আল্লাহর সবচেয়ে কাছের যারা, তাঁর ইবাদতে তাদের অহংকার নেই। আপনি যে সম্মানই পান, তা যেন আপনার কপালকে আরও নত করে। মনে রাখুন, এর লাভ আপনারই।"
   }
 };
 
