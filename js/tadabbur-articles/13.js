@@ -1831,6 +1831,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "Say, Five Times Over",
+          "bn": "পাঁচবার 'বলুন'"
+        },
+        "p": [
+          {
+            "en": "Qul, say, comes five times in the forty-five words of this verse. Three times it opens a question, twice it gives an answer, and both answers begin with the same name: Allah. Just before it, 13:14 showed hands stretched toward water that never arrives, and 13:15 showed all who are in the heavens and the earth bowing to Him. Now the Prophet ﷺ is told to turn to the people who make those empty calls and to reason with them, one question after another.",
+            "bn": "এ আয়াতে শব্দ পঁয়তাল্লিশটি, তার মধ্যে পাঁচবার এসেছে 'কুল', বলুন। তিনবার তা দিয়ে শুরু হয়েছে প্রশ্ন, দুবার উত্তর, আর দুটি উত্তরেরই প্রথম শব্দ এক: আল্লাহ। ঠিক আগে ১৩:১৪ আয়াতে দেখা গেছে পানির দিকে বাড়ানো হাত, যে পানি কখনো পৌঁছায় না। আর ১৩:১৫ আয়াতে আসমান ও জমিনের সবাই তাঁর সামনে সিজদায় নত। এবার নবী ﷺ-কে বলা হচ্ছে সেই নিষ্ফল ডাকের মানুষদের দিকে ফিরতে এবং একটার পর একটা প্রশ্ন তুলে তাদের সঙ্গে যুক্তি দিয়ে কথা বলতে।"
+          },
+          {
+            "en": "The commentators hear a single argument in the chain. Ibn Kathir says Allah is establishing that there is no god but He, and doing it from what these people themselves acknowledge. Al-Qurtubi calls the move from the first question to the second a sound way of holding someone to his own words, and when he reaches the clause about partners he says that it completes the proof.",
+            "bn": "তাফসীরকারেরা এই ধারাবাহিক প্রশ্নে একটাই যুক্তি শোনেন। ইবন কাসীর বলেন, আল্লাহ এখানে সাব্যস্ত করছেন যে তিনি ছাড়া কোনো ইলাহ নেই, আর তা করছেন এদের নিজেদের স্বীকারোক্তি থেকেই। প্রথম প্রশ্ন থেকে দ্বিতীয় প্রশ্নে যাওয়াকে কুরতুবী বলেন মানুষকে তার নিজের কথাতেই আটকে দেওয়ার সঠিক পথ। আর শরিকদের প্রসঙ্গে পৌঁছে বলেন, এখানে এসে প্রমাণ পূর্ণ হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Mouth Gives the Answer",
+          "bn": "উত্তরটা কার মুখে"
+        },
+        "p": [
+          {
+            "en": "Man rabbu s-samawati wa-l-ard, quli llah: who is Lord of the heavens and the earth? Say: Allah. Why does the asker also answer? At-Tabari says that they will reply Allah, and that Allah commanded His Prophet ﷺ to say it as well: its Lord, who created it and brought it into being, alone is fit to be worshipped, and He is Allah. Al-Baghawi agrees. They acknowledge Him as their Creator, so when they answer you, Muhammad, say it too. Al-Muyassar adds: and you affirm this.",
+            "bn": "মান রব্বুস সামাওয়াতি ওয়াল আরদ, কুলিল্লাহ: আসমান ও জমিনের রব কে? বলুন, আল্লাহ। যিনি প্রশ্ন করছেন, উত্তরও তিনিই দিচ্ছেন কেন? তাবারী বলেন, তারা বলবে আল্লাহ, আর আল্লাহ তাঁর নবী ﷺ-কেও তা বলার আদেশ দিয়েছেন: এসবের রব, যিনি এসব সৃষ্টি করে অস্তিত্বে এনেছেন, ইবাদত কেবল তাঁকেই মানায়, আর তিনিই আল্লাহ। বাগাভীও তা-ই বলেন। তারা তাঁকে নিজেদের স্রষ্টা মানে, তাই তারা উত্তর দিলে, হে মুহাম্মদ, আপনিও সেই কথা বলুন। মুয়াসসার যোগ করে: আর তোমরা তো এ কথা স্বীকারই করো।"
+          },
+          {
+            "en": "Two other explanations are given. Al-Baghawi passes on a report, naming no narrator, that the idolaters turned the question back and said: you answer. So he was told to answer. Al-Qurtubi says the command makes the proof binding in case they do not say it and do not know who He is. Yet he finds in the next question a sign that they did admit it, for otherwise arguing from it would have no point, and he cites the verse in which they are asked who created the heavens and the earth and surely say Allah (31:25).",
+            "bn": "আরও দুটি ব্যাখ্যা আছে। বাগাভী কোনো বর্ণনাকারীর নাম না নিয়ে একটা বর্ণনা আনেন: মুশরিকেরা প্রশ্নটা ফিরিয়ে দিয়ে বলেছিল, আপনিই উত্তর দিন। তখন তাঁকে উত্তর দিতে বলা হয়। কুরতুবী বলেন, তারা যদি না বলে এবং না জানে তিনি কে, তখনও যেন প্রমাণ তাদের উপর সাব্যস্ত হয়, আদেশটা সেজন্য। তবে পরের প্রশ্নেই তিনি তাদের স্বীকারোক্তির ইঙ্গিত পান, নইলে তা ধরে যুক্তি দেওয়ার কোনো মানে থাকত না। সেখানে তিনি সেই আয়াত আনেন, যেখানে আসমান ও জমিন কে সৃষ্টি করেছে জিজ্ঞেস করলে তারা অবশ্যই বলে আল্লাহ (৩১:২৫)।"
+          },
+          {
+            "en": "Al-Qurtubi also relays Abu Nasr al-Qushayri, who thinks it not far-fetched that the verse speaks to people who do not acknowledge a Maker at all. Ask them too, he says, because the proof is easy to set out: everyone knows that lifeless things, and indeed all creatures, are unable to create the heavens and the earth. Both readings are left standing here. The reflection on 6:12 looks at another question asked and answered in this way.",
+            "bn": "কুরতুবী আবূ নাসর কুশাইরীর কথাও আনেন। তাঁর মতে, যারা কোনো স্রষ্টাই মানে না, আয়াতটি তাদের সম্পর্কেও হতে পারে, তা দূরের কথা নয়। তাদেরও জিজ্ঞেস করুন, কারণ প্রমাণটা তুলে ধরা সহজ: প্রাণহীন জিনিস তো বটেই, কোনো সৃষ্টিই যে আসমান ও জমিন বানাতে অক্ষম, তা সবার জানা। দুটি মতই এখানে পাশাপাশি থাকল। ৬:১২ আয়াতেও এভাবে প্রশ্ন আর উত্তর একসঙ্গে এসেছে, সেখানকার আলোচনায় তা দেখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Powerless Even for Themselves",
+          "bn": "নিজের বেলাতেও অক্ষম"
+        },
+        "p": [
+          {
+            "en": "A-fattakhadhtum min dunihi awliya'a la yamlikuna li-anfusihim naf'an wa-la darra: have you then taken besides Him protectors who hold, even for themselves, neither benefit nor harm? The weight falls on li-anfusihim, for themselves. At-Tabari reasons from it: they can bring themselves no good and push no harm away, and since they do not hold that for themselves, they are further still from holding it for others. Al-Baghawi, who takes them to be the idols, asks: then how could they hold it for you? Ibn Kathir argues likewise.",
+            "bn": "আফাত্তাখাযতুম মিন দূনিহী আওলিয়াআ লা ইয়ামলিকূনা লিআনফুসিহিম নাফআও ওয়ালা দাররা: তবু কি তোমরা তাঁকে ছেড়ে এমন অভিভাবক ধরেছ, যারা নিজেদের জন্যও কোনো লাভ বা ক্ষতির মালিক নয়? জোরটা পড়েছে 'লিআনফুসিহিম' শব্দে, নিজেদের জন্য। তাবারী সেখান থেকে যুক্তি টানেন: তারা নিজের জন্য ভালো কিছু আনতে পারে না, ক্ষতিও ঠেকাতে পারে না। নিজের বেলায় যা নেই, অন্যের বেলায় তা আরও দূরের কথা। বাগাভী এদের মূর্তি বলে ধরেন আর জিজ্ঞেস করেন: তাহলে তোমাদের জন্য তারা কীভাবে পারবে? ইবন কাসীরের যুক্তিও এমনই।"
+          },
+          {
+            "en": "As-Sa'di hears a question about the mind: have your minds strayed, so that you gave your worship to allies who do not deserve it? Then he sets out what they walked away from, the care of the One whose names and attributes are perfect, who owns the living and the dead, and in whose hand are creation, command, benefit and harm. At-Tabari closes with a similar list. The reflection on 7:195 follows this pair, benefit and harm, through other verses.",
+            "bn": "সা'দী এখানে বিবেকের প্রতি প্রশ্ন শোনেন: তোমাদের বুদ্ধি কি পথ হারাল যে এমন অভিভাবকদের ইবাদত দিলে, যারা তার যোগ্য নয়? তারপর তিনি বলেন তারা কাকে ছেড়ে এসেছে: যাঁর নাম ও গুণ পরিপূর্ণ, জীবিত ও মৃত সবার যিনি মালিক, সৃষ্টি, পরিচালনা, লাভ ও ক্ষতি যাঁর হাতে, তাঁর অভিভাবকত্ব। তাবারীও শেষে প্রায় এমনই একটা তালিকা দেন। লাভ ও ক্ষতির এই জোড়া অন্য আয়াতে কীভাবে এসেছে, ৭:১৯৫ আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Partners They Said He Owned",
+          "bn": "যে শরিকের মালিকও তিনি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir shows how deep the contradiction ran. These people worshipped beside Allah gods that they themselves admitted were created by Him and were His servants. His evidence is their own pilgrim call. Muslim records it in his Sahih (1185) from Ibn 'Abbas (RA), without tying it to this verse: circling the House, they declared that Allah has no partner, and then made an exception for one whom, they said, He owns. The reflection on 30:28 gives the wording. Ibn Kathir adds 39:3, where they say that they worship these only to be brought near to Allah.",
+            "bn": "স্ববিরোধটা কত গভীর ছিল, ইবন কাসীর তা দেখান। এরা আল্লাহর পাশে এমন উপাস্যের ইবাদত করত, যাদের তারা নিজেরাই তাঁর সৃষ্টি ও তাঁর বান্দা বলে মানত। প্রমাণ তাদের নিজেদের হজের তালবিয়া। মুসলিম তাঁর সহীহ গ্রন্থে (১১৮৫) ইবন আব্বাস (রাঃ) থেকে তা বর্ণনা করেছেন, এ আয়াতের সঙ্গে না জুড়ে: কাবা ঘর ঘুরতে ঘুরতে তারা বলত আল্লাহর কোনো শরিক নেই, তারপর একজনকে বাদ রাখত, যার মালিকও নাকি তিনিই। কথাগুলো আছে ৩০:২৮ আয়াতের আলোচনায়। ইবন কাসীর ৩৯:৩ আয়াতও আনেন, যেখানে তারা বলে, এদের ইবাদত করে শুধু আল্লাহর কাছে পৌঁছানোর জন্য।"
+          },
+          {
+            "en": "He answers that hope with other verses. No one intercedes with Allah except by His leave (34:23), and the angels' intercession avails nothing until He permits it (53:26). Everyone in the heavens and the earth comes to the Most Merciful as a servant (19:93). If all are servants, Ibn Kathir asks, why should some of them worship others with no evidence, on mere opinion and invention? Allah sent His messengers, from the first to the last, to warn against exactly this.",
+            "bn": "সেই আশার জবাব তিনি দেন অন্য আয়াত দিয়ে। আল্লাহর অনুমতি ছাড়া তাঁর কাছে কেউ সুপারিশ করতে পারে না (৩৪:২৩)। তিনি অনুমতি না দিলে ফেরেশতাদের সুপারিশও কোনো কাজে আসে না (৫৩:২৬)। আসমান ও জমিনের প্রত্যেকে দয়াময়ের কাছে আসবে বান্দা হয়ে (১৯:৯৩)। ইবন কাসীরের প্রশ্ন, সবাই যদি বান্দাই হয়, তবে কোনো দলিল ছাড়া, নিছক ধারণা আর মনগড়া কথার উপর একে অন্যের ইবাদত করবে কেন? প্রথম থেকে শেষ পর্যন্ত সব রাসূলকে আল্লাহ পাঠিয়েছেন ঠিক এ থেকেই সাবধান করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Who Must Be Led",
+          "bn": "যাকে পথ দেখাতে হয়"
+        },
+        "p": [
+          {
+            "en": "Hal yastawi l-a'ma wa-l-basir: are the blind and the seeing equal? At-Tabari puts the two on a road. One sees nothing and cannot find the way he should take unless he is guided; the other is the one who guides him along it. No one doubts that they differ. In the same way, he says, the believer who sees the truth and follows it is not equal to the idolaters addressed here, who do not recognise it. Mujahid, in his report, gives the pair in two words, the disbeliever and the believer. Al-Baghawi and al-Muyassar read it so too.",
+            "bn": "হাল ইয়াসতাউইল আ'মা ওয়াল বাসীর: অন্ধ আর চক্ষুষ্মান কি সমান? তাবারী দুজনকে এক পথে দাঁড় করান। একজন কিছুই দেখে না, কেউ পথ না দেখালে কোন দিকে যাবে বুঝতে পারে না। অন্যজন তাকে পথ ধরে নিয়ে চলে। দুজন যে সমান নয়, তাতে কারও সন্দেহ নেই। তিনি বলেন, ঠিক তেমনি যে মুমিন সত্য দেখে তা মেনে চলে, সে আর এখানে যাদের সম্বোধন করা হয়েছে সেই মুশরিকেরা সমান নয়, যারা সত্য চেনে না। তাবারীর আনা বর্ণনায় মুজাহিদ জোড়াটা দুই শব্দে বলেন: কাফির ও মুমিন। বাগাভী ও মুয়াসসারও এভাবেই পড়েন।"
+          },
+          {
+            "en": "Others weigh something else. Al-Qurtubi gives the same reading first, then a second one that he introduces with it is said: the blind is a likeness for what they worshipped besides Allah, and the seeing is a likeness for Allah. As-Sa'di compares two acts, worshipping Allah alone and the worship of those who give Him partners. Ibn Kathir compares two worshippers, one who worships these gods alongside Allah and one who worships Him alone and stands on a light from his Lord. So the scales hold the worshipper, or the worship, or the one who is worshipped.",
+            "bn": "অন্যেরা তুলনা করেন অন্য কিছুর। কুরতুবী আগে এই মতটাই দেন, তারপর 'বলা হয়েছে' বলে আরেকটা আনেন: অন্ধ হলো আল্লাহ ছাড়া তারা যাদের ইবাদত করত তাদের উপমা, আর চক্ষুষ্মান আল্লাহর উপমা। সা'দী তুলনা করেন দুটি কাজের, শুধু আল্লাহর ইবাদত আর মুশরিকদের করা ইবাদত। ইবন কাসীর তুলনা করেন দুজন ইবাদতকারীর: একজন আল্লাহর সঙ্গে এসব উপাস্যেরও ইবাদত করে, অন্যজন শুধু তাঁরই ইবাদত করে এবং রবের দেওয়া আলোর উপর থাকে। তাহলে পাল্লায় উঠছে কখনো ইবাদতকারী, কখনো ইবাদত, কখনো যার ইবাদত করা হয় সে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Path Cannot Be Seen",
+          "bn": "যেখানে পথ চোখে পড়ে না"
+        },
+        "p": [
+          {
+            "en": "Am hal tastawi z-zulumatu wa-n-nur: or are the darknesses and the light equal? At-Tabari stays on the same road. In the darknesses no way can be seen to walk or ride; in the light things become visible and the dark is cleared. Disbelief, he says, keeps its holder bewildered, always striking out into a flood and never coming back to anything real. Faith gives its holder a brightness in which he acts with knowledge of his Lord, knowing that he has One who rewards his good, punishes his wrong, provides for him and benefits him.",
+            "bn": "আম হাল তাসতাউইয যুলুমাতু ওয়ান নূর: নাকি অন্ধকাররাশি আর আলো সমান? তাবারী সেই পথের ছবিতেই থাকেন। অন্ধকারে চলার বা সওয়ার হয়ে যাওয়ার কোনো পথ দেখা যায় না। আলোয় সব চোখে পড়ে, আঁধার কেটে যায়। তিনি বলেন, কুফর মানুষকে দিশাহারা রাখে, সে সবসময় অথই পানিতে হাতড়ায়, কোনো সত্যে ফিরে আসে না। আর ঈমান মানুষকে এমন আলোয় রাখে যে সে রবকে জেনে আমল করে। সে জানে, তার একজন আছেন যিনি ভালো কাজের পুরস্কার দেন, মন্দ কাজের শাস্তি দেন, রিজিক দেন, উপকার করেন।"
+          },
+          {
+            "en": "The short glosses nearly match. Mujahid: guidance and misguidance. Al-Baghawi and al-Muyassar: disbelief and faith. Al-Qurtubi: shirk and faith, and he adds a modest line, that we do not get to know how that is. On this pair, unlike the last, no one here reports a second view. Why the darknesses are plural and the light is one is taken up in the reflection on 35:20.",
+            "bn": "ছোট ব্যাখ্যাগুলো প্রায় মিলে যায়। মুজাহিদ: হেদায়েত ও গোমরাহি। বাগাভী ও মুয়াসসার: কুফর ও ঈমান। কুরতুবী: শিরক ও ঈমান, আর তিনি বিনয়ের সঙ্গে একটা কথা যোগ করেন, এর ধরন কেমন তা আমরা জানতে পারি না। আগের জোড়ার মতো এখানে কেউ দ্বিতীয় কোনো মত আনেননি। অন্ধকার কেন বহুবচনে আর আলো কেন একবচনে, সে কথা আছে ৩৫:২০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Show the Second Creation",
+          "bn": "দ্বিতীয় সৃষ্টিটা কোথায়"
+        },
+        "p": [
+          {
+            "en": "Am ja'alu li-llahi shuraka'a khalaqu ka-khalqihi fa-tashabaha l-khalqu 'alayhim: or have they given Allah partners who created as He creates, so that the creation looked alike to them? At-Tabari turns it into words for the Prophet ﷺ to say: did your idols create anything like Allah's creation, so that you could not tell them apart and made them partners for that reason? Or is it only ignorance, and straying from what is right? Ibn Kathir, al-Baghawi and al-Qurtubi describe the confusion alike.",
+            "bn": "আম জাআলূ লিল্লাহি শুরাকাআ খালাকূ কাখালকিহী ফাতাশাবাহাল খালকু আলাইহিম: নাকি তারা আল্লাহর এমন শরিক বানিয়েছে, যারা তাঁর সৃষ্টির মতো সৃষ্টি করেছে, ফলে সৃষ্টি তাদের কাছে একাকার হয়ে গেছে? তাবারী একে নবী ﷺ-এর মুখের কথা করে সাজান: তোমাদের মূর্তিরা কি আল্লাহর সৃষ্টির মতো কিছু বানিয়েছে, যে কারণে আলাদা করতে না পেরে তোমরা তাদের শরিক করেছ? নাকি এ শুধু অজ্ঞতা আর সঠিক পথ থেকে সরে যাওয়া? ইবন কাসীর, বাগাভী ও কুরতুবী বিভ্রান্তিটা একইভাবে বোঝান।"
+          },
+          {
+            "en": "The excuse is raised so that it can be seen to be empty. It is not so, Ibn Kathir answers, for nothing resembles Allah or equals Him. In al-Qurtubi, Abu Nasr al-Qushayri draws out the thought: if the world had two makers, creation would be confused and the act of one could not be told from the act of the other, so how would anyone know that there were two? The reflection on 21:22 takes the argument from two wills that would clash. Here it rests on the work itself, and no second maker's work can be pointed out.",
+            "bn": "অজুহাতটা তোলা হয়েছে যাতে তার শূন্যতা চোখে পড়ে। ইবন কাসীরের জবাব, ব্যাপারটা এমন নয়, কারণ কোনো কিছুই আল্লাহর মতো নয়, তাঁর সমানও নয়। কুরতুবীর কিতাবে আবূ নাসর কুশাইরী ভাবনাটা এগিয়ে নেন: জগতের যদি দুজন নির্মাতা থাকত, সৃষ্টি একাকার হয়ে যেত, একজনের কাজ অন্যজনের কাজ থেকে আলাদা করা যেত না। তাহলে নির্মাতা যে দুজন, সেটাই বা জানা যেত কীভাবে? ২১:২২ আয়াতের আলোচনায় যুক্তি এসেছে দুই ইচ্ছার সংঘাত থেকে। এখানে যুক্তি দাঁড়িয়ে আছে কাজের উপর, আর দ্বিতীয় কোনো নির্মাতার কাজ দেখানো যায় না।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this clause. A general narration, not connected with the verse, shares its phrase. In Sahih al-Bukhari (7559), Abu Hurayra (RA) relates a divine saying about those who set out to create ka-khalqi, like My creation, and it challenges them to make something very small. Its wording is in the reflection on 33:57, and 22:73 explains that it was recalled over the making of images.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ অংশের সঙ্গে নবী ﷺ-এর কোনো হাদিস জোড়েনি। আয়াতের সঙ্গে যুক্ত নয় এমন একটা সাধারণ বর্ণনায় অবশ্য একই শব্দ আছে। সহীহ বুখারীতে (৭৫৫৯) আবূ হুরায়রা (রাঃ) একটি হাদিসে কুদসী বর্ণনা করেন তাদের সম্পর্কে, যারা 'কাখালকী', আমার সৃষ্টির মতো, সৃষ্টি করতে যায়। সেখানে তাদের খুব ছোট কিছু বানিয়ে দেখাতে বলা হয়েছে। কথাগুলো আছে ৩৩:৫৭ আয়াতের আলোচনায়, আর ছবি বানানোর প্রসঙ্গে যে তা বলা হয়েছিল, সেটা আছে ২২:৭৩ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Made Itself",
+          "bn": "নিজেকে কেউ বানায়নি"
+        },
+        "p": [
+          {
+            "en": "Quli llahu khaliqu kulli shay': say, Allah is the Creator of everything. At-Tabari joins it to what came before. Once they admit to you that their idols create nothing, then Allah is your Creator, the Creator of your idols and of everything, so what sense is there in giving Him a partner that neither creates nor harms? Al-Muyassar says that He brings every being out of nothing. Al-Qurtubi draws one conclusion: it follows that everything should worship Him.",
+            "bn": "কুলিল্লাহু খালিকু কুল্লি শাইয়িন: বলুন, আল্লাহ সবকিছুর স্রষ্টা। তাবারী একে আগের কথার সঙ্গে জোড়েন। তারা যখন আপনার কাছে মেনে নেবে যে তাদের মূর্তি কিছুই সৃষ্টি করে না, তখন আল্লাহই তোমাদের স্রষ্টা, তোমাদের মূর্তিরও স্রষ্টা, সবকিছুর স্রষ্টা। তাহলে যে সৃষ্টিও করে না, ক্ষতিও করতে পারে না, তাকে শরিক করার মানে কী? মুয়াসসার বলে, প্রতিটি সত্তাকে তিনি অস্তিত্বহীনতা থেকে সৃষ্টি করেছেন। কুরতুবী একটাই সিদ্ধান্ত টানেন: তাহলে সবকিছুরই তাঁর ইবাদত করা কর্তব্য।"
+          },
+          {
+            "en": "As-Sa'di reads the clause as a cure. If they are in doubt, and claim that their partners created as Allah creates, then clear the doubt away with proof. It is impossible for a thing to create itself, and impossible too for it to exist without a creator. What remains is that all things have a God who made them, with no partner in His creating. The question in 52:35 works through the same possibilities, and its reflection sets them out.",
+            "bn": "সা'দী এ অংশকে পড়েন সন্দেহের চিকিৎসা হিসেবে। তাদের যদি সংশয় থাকে, যদি দাবি করে যে শরিকেরা আল্লাহর মতোই সৃষ্টি করেছে, তবে প্রমাণ দিয়ে তা দূর করুন। কোনো জিনিস নিজেকে নিজে সৃষ্টি করবে, তা অসম্ভব। স্রষ্টা ছাড়া অস্তিত্বে আসবে, তা-ও অসম্ভব। বাকি থাকে একটাই কথা: সবকিছুর একজন ইলাহ আছেন, তিনিই স্রষ্টা, সৃষ্টিতে তাঁর কোনো শরিক নেই। ৫২:৩৫ আয়াতের প্রশ্ন এই সম্ভাবনাগুলোই একে একে যাচাই করে, সেখানকার আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Until Overpowering Ends With Him",
+          "bn": "সব ক্ষমতার উপরে যিনি"
+        },
+        "p": [
+          {
+            "en": "Wa-huwa l-wahidu l-qahhar: and He is the One, the Prevailing. At-Tabari explains al-Wahid as the Single One who has no second, and says it is al-Qahhar who deserves worship, not idols that neither harm nor benefit. For al-Qurtubi, He is One before everything, and He overcomes everything, His will prevailing over the will of all who will. As-Sa'di climbs a ladder: above every creature is another that overpowers it, and above that one a stronger, until overpowering ends with the One. So oneness and prevailing belong together, and to Him alone. The reflections on 6:18 and 38:65 stay longer with these names.",
+            "bn": "ওয়া হুওয়াল ওয়াহিদুল কাহহার: আর তিনি এক, মহাপরাক্রমশালী। তাবারী 'আল-ওয়াহিদ' বোঝান এভাবে: তিনি একক, যাঁর কোনো দ্বিতীয় নেই। আর 'আল-কাহহার' তিনিই, যিনি ইবাদতের হকদার; যে মূর্তি ক্ষতিও করে না, উপকারও করে না, তা নয়। কুরতুবীর কথায়, তিনি সবকিছুর আগে এক, সবকিছুর উপর জয়ী, সবার ইচ্ছার উপর তাঁর ইচ্ছাই চলে। সা'দী যেন সিঁড়ি বেয়ে ওঠেন: প্রতিটি সৃষ্টির উপরে আছে তাকে কাবু করার মতো আরেক সৃষ্টি, তার উপরে আরও শক্তিশালী কেউ, এভাবে গিয়ে শেষ হয় সেই একজনে। তাই এক হওয়া আর পরাক্রমশালী হওয়া একসঙ্গে চলে, আর তা শুধু তাঁরই। ৬:১৮ ও ৩৮:৬৫ আয়াতের আলোচনায় এই নামগুলো নিয়ে আরও কথা আছে।"
+          },
+          {
+            "en": "One thing must be said plainly. The verse argues with people who worshipped idols beside Allah, as the text describes them, and it licenses nothing against any living person or community. Its blindness is a likeness for missing the truth; it is no slight on anyone whose eyes do not see, as the reflection on 11:24 explains. Nor is it a name to pin on a neighbour. The Prophet ﷺ was told to say, to ask and to reason.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। যারা আল্লাহর পাশে মূর্তির ইবাদত করত, আয়াত তাদের সঙ্গে যুক্তি দিয়ে কথা বলছে, যেমনটা আয়াতের ভাষায় আছে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এখানে অন্ধত্ব হলো সত্য দেখতে না পাওয়ার উপমা। যাঁদের চোখে দৃষ্টি নেই, তাঁদের ছোট করা এর উদ্দেশ্য নয়, ১১:২৪ আয়াতের আলোচনায় তা বলা আছে। প্রতিবেশীর গায়ে সেঁটে দেওয়ার নামও এটা নয়। নবী ﷺ-কে বলা হয়েছে বলতে, জিজ্ঞেস করতে, যুক্তি দিতে।"
+          },
+          {
+            "en": "The questions can also be asked at home. I say Allah when I am asked who is Lord; what do my worries say? If someone I depend on holds no benefit for himself except what Allah gives him, I can thank him, work beside him and love him without handing him my heart's worship. The next verse, 13:17, turns to rain and foam to show what lasts. O Allah, Creator of everything, give us light to see what we have already confessed, and let us live by it.",
+            "bn": "প্রশ্নগুলো নিজেকেও করা যায়। রব কে জিজ্ঞেস করলে আমি বলি আল্লাহ; আমার দুশ্চিন্তাগুলো কী বলে? যার উপর আমি নির্ভর করি, আল্লাহ যা দেন তা ছাড়া সে যদি নিজের জন্যও কোনো উপকারের মালিক না হয়, তবে আমি তাকে ধন্যবাদ দিতে পারি, তার পাশে কাজ করতে পারি, তাকে ভালোবাসতে পারি, কিন্তু অন্তরের ইবাদতটুকু তাকে দিতে পারি না। পরের আয়াত ১৩:১৭ বৃষ্টি আর ফেনার উপমায় দেখায় কী টিকে থাকে। হে আল্লাহ, সবকিছুর স্রষ্টা, যা আমরা মুখে মেনেছি তা দেখার মতো আলো আমাদের দিন, আর তা নিয়ে বাঁচার তাওফিক দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "13:17": {
     "sections": [
       {

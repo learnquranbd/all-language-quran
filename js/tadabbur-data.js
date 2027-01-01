@@ -75881,6 +75881,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Knowing that something is wrong is a trust: where people listen to you, say so kindly and in time, and ask this verse's question of your own silence first.",
     "lessonBn": "কোনটা অন্যায়, তা জানা একটা আমানত। যেখানে মানুষ আপনার কথা শোনে, সেখানে সময় থাকতে নরম করে বলুন। আর এ আয়াতের প্রশ্নটা আগে করুন নিজের নীরবতাকে।"
+  },
+  "13:16": {
+    "reflectionEn": "Who is Lord of the heavens and the earth? The answer is so plain that it is given in the same breath: Allah. The questions that follow are harder, because they ask what I did with that answer. If He alone made all this, why does my heart lean so heavily on those who cannot guard even themselves? I know the difference between light and dark when I cross a room at night. Do I know it when I choose whom to please, whom to fear, whom to thank? Nobody has ever shown me a second creation beside His. Everything I look at carries one Maker's work. So the gap in me is seldom knowledge. It lies between what I say about Him and where I turn first.",
+    "reflectionBn": "আসমান ও জমিনের রব কে? উত্তর এত পরিষ্কার যে প্রশ্নের সঙ্গে সঙ্গেই তা বলে দেওয়া হলো: আল্লাহ। কঠিন হলো পরের প্রশ্নগুলো, কারণ সেখানে জানতে চাওয়া হয়, এই উত্তর নিয়ে আমি কী করলাম। সব যদি একা তিনিই বানিয়ে থাকেন, তবে যারা নিজেদেরই রক্ষা করতে পারে না, তাদের উপর আমার মন এত ভর দিয়ে থাকে কেন? রাতে ঘর পার হতে গেলে আলো আর আঁধারের তফাত আমি ঠিকই বুঝি। কাকে খুশি করব, কাকে ভয় করব, কাকে শুকরিয়া জানাব, তা বেছে নেওয়ার সময়ও কি বুঝি? তাঁর সৃষ্টির পাশে দ্বিতীয় কোনো সৃষ্টি কেউ আমাকে কোনোদিন দেখায়নি। যেদিকে তাকাই, একজনেরই কাজ। তাই আমার ঘাটতি জানায় কমই থাকে। ঘাটতি থাকে তাঁর সম্পর্কে মুখে যা বলি আর বিপদে প্রথমে যেদিকে ফিরি, এই দুইয়ের মাঝখানে।",
+    "pointsEn": [
+      "If someone watched only my worries this week, whom would they think I take to be the Lord of the heavens and the earth?",
+      "What do I rely on that cannot protect even itself from loss, age or change?",
+      "Which true thing about Allah do I say easily and then leave behind when I have a decision to make?",
+      "Where in my life have I grown used to the dark, so that I no longer look for a light?",
+      "When did I last look at one created thing long enough to be led back to its Maker?"
+    ],
+    "pointsBn": [
+      "কেউ যদি এ সপ্তাহে শুধু আমার দুশ্চিন্তাগুলো দেখত, তবে আমি কাকে আসমান ও জমিনের রব মানি বলে তার মনে হতো?",
+      "আমি এমন কিসের উপর ভরসা করে আছি, যা ক্ষতি, বয়স বা বদল থেকে নিজেকেই বাঁচাতে পারে না?",
+      "আল্লাহ সম্পর্কে কোন সত্য কথাটা আমি সহজে মুখে বলি, অথচ সিদ্ধান্ত নেওয়ার সময় পেছনে ফেলে আসি?",
+      "জীবনের কোন জায়গায় আঁধার আমার এতটাই সয়ে গেছে যে আলো আর খুঁজি না?",
+      "কোনো একটা সৃষ্টির দিকে শেষ কবে এতক্ষণ তাকিয়েছি যে মন তার স্রষ্টার কাছে পৌঁছে গেছে?"
+    ],
+    "lessonEn": "Follow what you already admit about Allah to its end: if He alone made everything and rules it, give Him alone your worship, and stop leaning on what cannot help even itself.",
+    "lessonBn": "আল্লাহ সম্পর্কে যা মুখে মানেন, তা শেষ পর্যন্ত মেনে চলুন: সব যদি একা তিনিই বানান ও চালান, তবে ইবাদতও একা তাঁকেই দিন, আর যা নিজেরই উপকার করতে পারে না তার উপর ভর দেওয়া ছাড়ুন।"
   }
 };
 
