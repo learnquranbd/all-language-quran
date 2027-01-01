@@ -75941,6 +75941,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah has made the straight road clear. Ask Him to keep you on it, and look for the lean in your own steps before you look for it in anyone else's.",
     "lessonBn": "সরল পথ আল্লাহ স্পষ্ট করে দিয়েছেন। তাঁর কাছে চান যেন সে পথেই থাকতে পারেন, আর অন্যের পায়ে বাঁক খোঁজার আগে নিজের পা কোন দিকে হেলছে দেখে নিন।"
+  },
+  "56:20": {
+    "reflectionEn": "Think of the last time you stood in front of a fruit stall. You looked, you weighed the price, you wondered what was in season, and you took what you could manage. Some people never get that far; they eat what is handed to them. This verse gives the foremost a tray with none of those limits on it. Three short words: fruit, from whatever they choose. The Garden does not decide for them what they ought to enjoy. Their own liking is honoured. Yet they reached that freedom by the way they used an earlier one, in a life where choosing was harder. So I ask myself what I am choosing today, and whether it leads towards that tray or away from it.",
+    "reflectionBn": "শেষবার কবে ফলের দোকানের সামনে দাঁড়িয়েছিলেন, মনে করুন। দেখলেন, দাম হিসাব করলেন, কোনটার মৌসুম চলছে ভাবলেন, তারপর সাধ্যে যা কুলায় তা-ই নিলেন। অনেকের ভাগ্যে এটুকুও জোটে না, হাতে যা তুলে দেওয়া হয় তা-ই খান। এ আয়াতে অগ্রগামীদের সামনে যে ফল আসে, তাতে এসব বাধার একটিও নেই। ছোট তিনটি শব্দ: আর ফল, তাঁরা যা বেছে নেন। কী ভালো লাগা উচিত, জান্নাত তা তাঁদের উপর চাপিয়ে দেয় না। তাঁদের নিজেদের পছন্দই সেখানে সম্মান পায়। তবে এ স্বাধীনতায় তাঁরা পৌঁছেছেন আগের এক স্বাধীনতাকে কাজে লাগিয়ে, এমন এক জীবনে যেখানে বেছে নেওয়া অনেক কঠিন ছিল। তাই নিজেকে জিজ্ঞেস করি, আজ আমি কী বেছে নিচ্ছি? তা কি আমাকে সেই ফলের দিকে নিচ্ছে, নাকি দূরে সরাচ্ছে?",
+    "pointsEn": [
+      "What did I choose today without noticing that I had a choice at all?",
+      "When I can pick what I like to eat, do I remember to thank the One who put it within my reach?",
+      "Who around me rarely gets to choose, and how could I let them have the first pick?",
+      "Do I hope for the Garden while doing what leads there, or have I quietly promised it to myself?",
+      "Which harder, better choice have I been putting off this week?"
+    ],
+    "pointsBn": [
+      "আজ কোন জিনিসটা বেছে নিলাম, অথচ খেয়ালই করিনি যে বেছে নেওয়ার সুযোগ ছিল?",
+      "পছন্দের খাবার যখন নিজে বেছে নিতে পারি, তখন যিনি তা হাতের নাগালে এনে দিলেন, তাঁর শুকরিয়া কি মনে থাকে?",
+      "আমার আশপাশে কে বেছে নেওয়ার সুযোগ প্রায় পায়ই না? তাকে আগে বেছে নিতে দিতে পারি কীভাবে?",
+      "জান্নাতের আশা কি সেখানে পৌঁছানোর আমলের সঙ্গে করি, নাকি মনে মনে নিজেকেই তা দিয়ে রেখেছি?",
+      "কঠিন কিন্তু ভালো কোন সিদ্ধান্তটা এ সপ্তাহে বারবার পিছিয়ে দিচ্ছি?"
+    ],
+    "lessonEn": "In the Garden the foremost choose whatever fruit they like; give thanks for the choices you have today, and use them on what leads there.",
+    "lessonBn": "জান্নাতে অগ্রগামীরা যে ফল ভালো লাগে তা-ই বেছে নেবেন। আজ আপনার হাতে যতটুকু বেছে নেওয়ার সুযোগ আছে, তার শুকরিয়া করুন, আর তা খরচ করুন সেখানে পৌঁছানোর কাজে।"
   }
 };
 

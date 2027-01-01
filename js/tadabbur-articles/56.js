@@ -1795,6 +1795,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:20": {
+    "sections": [
+      {
+        "h": {
+          "en": "What Follows the Cup",
+          "bn": "পেয়ালার পরে যা আসে"
+        },
+        "p": [
+          {
+            "en": "Wa-fakihatin mimma yatakhayyarun: and fruit, from whatever they choose. Three Arabic words carry the verse. It belongs to the description of the foremost, those brought near, whom the surah has placed in the Gardens of Delight. They sit on woven couches facing each other (56:15 and 56:16), and youths who do not age go round among them (56:17) with vessels, pitchers and a cup (56:18). That drink brings no headache and takes away no mind (56:19). Now the surah turns from what they drink to what they eat, and it begins with fruit.",
+            "bn": "ওয়া ফাকিহাতিম মিম্মা ইয়াতাখাইয়ারূন: আর ফল, তাঁরা যা বেছে নেন তা থেকে। আয়াতে আরবি শব্দ মোটে তিনটি। কথা চলছে অগ্রগামীদের নিয়ে, যাঁদের কাছে টেনে নেওয়া হয়েছে, সূরা যাঁদের রেখেছে নিয়ামতের জান্নাতে। তাঁরা বসে আছেন বোনা আসনে, মুখোমুখি (৫৬:১৫ ও ৫৬:১৬)। চির কিশোররা তাঁদের মাঝে ঘুরছে (৫৬:১৭), হাতে পানপাত্র, কেটলি আর পেয়ালা (৫৬:১৮)। সে পানীয়ে মাথা ধরে না, বুদ্ধিও হারায় না (৫৬:১৯)। এবার সূরা পানীয় ছেড়ে খাবারের কথায় আসে, আর শুরু করে ফল দিয়ে।"
+          },
+          {
+            "en": "The reflection on 56:21 takes up the meat of birds and sets its verb, desiring, beside this verse's verb, choosing. The reflection on 56:33 follows the fruit of the people of the right, never cut off and never withheld. Here we stay with the three words. How does the fruit reach them? What is it to choose it? And what can a reader take from it who is still standing at a market stall?",
+            "bn": "আশপাশের আয়াতগুলোর আলাদা আলোচনা আছে। ৫৬:২১-এর আলোচনা পাখির গোশত নিয়ে; সেখানে মন চাওয়া আর বেছে নেওয়া, দুই ক্রিয়াকে পাশাপাশি রাখা হয়েছে। ৫৬:৩৩-এর আলোচনা ডান দিকের দলের ফল নিয়ে, যা ফুরায় না, যা থেকে আটকানোও হয় না। এখানে আমরা থাকব শুধু এই তিনটি শব্দের সঙ্গে। এরা নিজেরাই কিছু প্রশ্ন তোলে। ফলটা তাঁদের কাছে পৌঁছায় কীভাবে? বেছে নেওয়া মানে ঠিক কী? আর যে পাঠক এখনো বাজারের ফলের দোকানে দাঁড়িয়ে, তিনি এখান থেকে কী নিয়ে যাবেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Round, or Simply Theirs",
+          "bn": "ঘুরে ঘুরে আনা, না এমনিই তাঁদের"
+        },
+        "p": [
+          {
+            "en": "Fakiha, fruit, has no verb of its own here. At-Tabari supplies it from 56:17: these youths made eternal go round these foremost with fruit, of the fruits they choose for themselves from the Garden. Ibn Kathir says the same more briefly, that they go round them with what they choose of the fruits, and al-Muyassar calls the bearers al-ghilman, the boys. In grammar the word is in the genitive, like the vessels of 56:18, which follow the preposition bi, with. On this reading the fruit comes to them as the cup came.",
+            "bn": "ফাকিহা মানে ফল। আয়াতে এ শব্দের নিজের কোনো ক্রিয়া নেই। তাবারী ক্রিয়াটা আনেন ৫৬:১৭ থেকে: এই চির কিশোররা এই অগ্রগামীদের মাঝে ঘুরবে ফল নিয়ে, জান্নাতের যেসব ফল তাঁরা নিজেদের জন্য বেছে নেন, তা থেকে। ইবন কাসীর একই কথা আরও ছোট করে বলেন: তারা ঘুরবে তাঁদের বেছে নেওয়া ফল নিয়ে। মুয়াসসার বহনকারীদের বলে আল-গিলমান, কিশোরেরা। ব্যাকরণে শব্দটি যেরযুক্ত, ৫৬:১৮-এর পানপাত্রের মতো, যার আগে আছে বি, অর্থাৎ নিয়ে। এ ব্যাখ্যায় পেয়ালা যেভাবে এসেছিল, ফলও আসে সেভাবেই।"
+          },
+          {
+            "en": "Not everyone carries the service that far. In his note on 56:22, al-Qurtubi reports an argument in which al-Kisa'i says that fruit and meat are not carried round; only the wine is. Al-Qurtubi also reports az-Zajjaj, who allows the items in the list to be joined by their sense: they take their delight in cups, fruit, meat and the companions named next. There the link is enjoyment, not serving. The argument itself concerns the reading of 56:22, and the reflection on that verse sets it out. What matters here is what it says about the fruit.",
+            "bn": "পরিবেশনের কথাটা সবাই এত দূর টানেন না। ৫৬:২২-এর আলোচনায় কুরতুবী কিসাঈর একটি যুক্তি আনেন। তাতে কিসাঈ বলেন, ফল আর গোশত নিয়ে ঘোরা হয় না, ঘোরা হয় কেবল শরাব নিয়ে। কুরতুবী যাজ্জাজের কথাও আনেন। তাঁর মতে তালিকার জিনিসগুলো অর্থের দিক থেকে জোড়া যেতে পারে: তাঁরা আনন্দ পাবেন পানপাত্রে, ফলে, গোশতে আর এরপরে যাঁদের নাম আসে সেই সঙ্গিনীদের মাঝে। সেখানে জোড়াটা উপভোগের, পরিবেশনের নয়। মূল তর্কটা ৫৬:২২-এর পাঠ নিয়ে, সে আয়াতের আলোচনায় তা আছে। এখানে দরকার শুধু ফলের অংশটুকু।"
+          },
+          {
+            "en": "So there are two answers, side by side. At-Tabari, Ibn Kathir and al-Muyassar see the fruit being served; al-Kisa'i keeps the serving to the drink. The promise loses nothing either way. Whether a youth brings it or it is simply there for them, the fruit is theirs, and the verse gives its last word to them: yatakhayyarun, they choose. If someone carries it in, he does not decide what is on the tray.",
+            "bn": "তাহলে উত্তর দুটি, আর দুটিই পাশাপাশি থাকতে পারে। তাবারী, ইবন কাসীর ও মুয়াসসারের চোখে ফল পরিবেশন করা হচ্ছে। কিসাঈ পরিবেশনকে রাখেন শুধু পানীয়ের জন্য। কোনোটাতেই ওয়াদার কিছু কমে না। কিশোর এনে দিক বা ফল এমনিই তাঁদের সামনে থাকুক, ফল তাঁদেরই। আয়াতের শেষ শব্দটিও তাঁদের নিয়ে: ইয়াতাখাইয়ারূন, তাঁরা বেছে নেন। কেউ যদি তা বয়ে আনে, থালায় কী থাকবে সে সিদ্ধান্ত তার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Choosing, or Taking the Best",
+          "bn": "বেছে নেওয়া, না সেরাটা নেওয়া"
+        },
+        "p": [
+          {
+            "en": "What does yatakhayyarun say about them? Al-Qurtubi's gloss is plain: takhayyur is ikhtiyar, choosing, and his first explanation is that they choose whatever they wish. Al-Baghawi starts from the same place, they choose what they desire, and then adds a remark on how the Arabs use the verb: it is said takhayyartu ash-shay' when you have taken its khayr, the best of it. The first sense looks at the freedom of the person who picks. The second looks at the worth of what ends up in the hand. Al-Baghawi keeps both in a single line, so in his note they are not rivals.",
+            "bn": "ইয়াতাখাইয়ারূন শব্দটি তাঁদের সম্পর্কে কী বলে? কুরতুবীর ব্যাখ্যা সোজা: তাখাইয়ুর মানে ইখতিয়ার, বেছে নেওয়া। তাঁর প্রথম কথা, তাঁরা যা ইচ্ছা বেছে নেবেন। বাগাভীও শুরু করেন সেখান থেকে: তাঁরা যা চান তা-ই বেছে নেবেন। তারপর আরবি ব্যবহারের একটা কথা জুড়ে দেন। কেউ কোনো জিনিসের খাইর, মানে তার সেরা অংশটা নিলে বলা হয় তাখাইয়ারতুশ শাই। প্রথম অর্থ তাকায় যিনি বাছছেন তাঁর স্বাধীনতার দিকে। দ্বিতীয় অর্থ তাকায় হাতে যা উঠে এল তার মানের দিকে। বাগাভী দুটোকেই এক লাইনে রাখেন, কাজেই তাঁর কাছে এরা একে অন্যের বিরোধী নয়।"
+          },
+          {
+            "en": "Al-Qurtubi records a second explanation under the words wa-qila, and it is said: fakihatun mutakhayyaratun mardiyya, fruit that is choice and pleasing. Here the description moves from the people to what they are given. In the first explanation they do the picking; in this view the fruit is already of picked quality, and whoever receives it is content. He names nobody for the second view and does not say which he prefers. He only closes with the meaning of the word, that takhayyur is choosing, and leaves both on the page.",
+            "bn": "কুরতুবী 'বলা হয়' কথাটি দিয়ে আরেকটি ব্যাখ্যা আনেন: ফাকিহাতুন মুতাখাইয়ারাতুন মারদিয়্যাহ, বাছাই করা, মনে ধরার মতো ফল। এখানে বর্ণনাটা মানুষ থেকে সরে ফলের উপর আসে। প্রথম ব্যাখ্যায় বাছার কাজটা তাঁরা করেন। এ ব্যাখ্যায় ফল আগে থেকেই বাছাই করা মানের, যিনি পান তিনি তাতে খুশি। দ্বিতীয় মতটি কার, কুরতুবী তা বলেন না। কোনটা তাঁর পছন্দ, তা-ও জানান না। শেষে শুধু শব্দের অর্থটা বলে দেন, তাখাইয়ুর মানে বেছে নেওয়া, আর দুটো মতই রেখে দেন।"
+          },
+          {
+            "en": "As-Sa'di comes close to this second sense, though in his note on another verse. In 77:42 the mindful of Allah are promised fruits from whatever they desire, and he explains: from the choicest of fruits and the good among them. At-Tabari, on that same verse, looks at the eating instead. They eat of them whenever they desire, he says, fearing no harm from them and no unpleasant after-effect. Both notes belong to 77:42 and were not written about the foremost, but they show how naturally the commentators hear quality and safety in the Garden's fruit.",
+            "bn": "সা'দীর একটি কথা এই দ্বিতীয় অর্থের কাছাকাছি যায়, তবে তা অন্য আয়াতের আলোচনায়। ৭৭:৪২ আয়াতে মুত্তাকীদের ওয়াদা দেওয়া হয়েছে এমন ফলের, যা তাঁদের মন চায়। সা'দী ব্যাখ্যা করেন: ফলের মধ্যে যা সেরা ও উত্তম, তা থেকে। একই আয়াতে তাবারী তাকান খাওয়ার দিকে। তিনি বলেন, যখনই মন চাইবে তাঁরা তা খাবেন, কোনো ক্ষতির ভয় নেই, খারাপ পরিণতিরও ভয় নেই। দুটি কথাই ৭৭:৪২ নিয়ে, অগ্রগামীদের নিয়ে লেখা নয়। তবু বোঝা যায়, জান্নাতের ফলের কথা এলে তাফসীরকারদের কানে মান আর নিরাপত্তা কত সহজে ধরা দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So Much That They Choose",
+          "bn": "এত বেশি যে বেছে নিতে হয়"
+        },
+        "p": [
+          {
+            "en": "Why mention choosing at all? Al-Qurtubi gives a reason in a single Arabic word, li-kathratiha, because there is so much of it. Choice needs plenty. Someone handed the only piece of fruit in the house is fed, but has not chosen. Further on, 56:32 says it outright for the people of the right, abundant fruit, and there al-Qurtubi adds that it is not scarce and hard to come by, as it used to be in their lands. Here no word for abundance appears. It is heard inside the verb.",
+            "bn": "বেছে নেওয়ার কথাটা এল কেন? কুরতুবী একটি আরবি শব্দেই কারণ বলে দেন, লিকাসরাতিহা, কারণ ফল প্রচুর। বাছতে গেলে প্রাচুর্য লাগে। ঘরের শেষ ফলটা কারও হাতে তুলে দিলে তার পেট ভরে, কিন্তু তার বাছাই করা হয় না। সামনে ৫৬:৩২ আয়াতে ডান দিকের দলের জন্য কথাটা সরাসরি আসে: প্রচুর ফল। সেখানে কুরতুবী বলেন, তাদের দেশে ফল যেমন কম আর দুষ্প্রাপ্য ছিল, এ ফল তেমন নয়। এ আয়াতে প্রাচুর্যের আলাদা কোনো শব্দ নেই। ক্রিয়ার ভেতরেই তা শোনা যায়।"
+          },
+          {
+            "en": "As-Sa'di opens the phrase wide. Whatever they choose, he writes, and whatever pleases their eyes and their souls desire, of the kinds of appetising fruit and delicious produce, comes to them in the most complete and beautiful way. The choice, the eye and the appetite all have a place in his sentence. At-Tabari also joins choosing to wanting, the fruits they choose and their souls desire, and he adds li-anfusihim, for themselves. Nobody orders on their behalf.",
+            "bn": "সা'দী কথাটা অনেক খোলামেলা করে বলেন। সুস্বাদু ফল আর মজাদার ফসলের যত রকম আছে, তার মধ্যে তাঁরা যা-ই বেছে নেবেন, যা তাঁদের চোখে ভালো লাগবে, যা তাঁদের মন চাইবে, সবই তাঁরা পাবেন সবচেয়ে পূর্ণ ও সুন্দরভাবে। তাঁর বাক্যে বাছাই, চোখ আর রুচি, সবার জায়গা আছে। তাবারীও বেছে নেওয়ার সঙ্গে চাওয়াকে জোড়েন: যে ফল তাঁরা বেছে নেন আর তাঁদের মন চায়। সঙ্গে বলেন লিআনফুসিহিম, নিজেদের জন্য। তাঁদের হয়ে অন্য কেউ ফরমাশ দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Verb as Rebuke",
+          "bn": "একই ক্রিয়া, এবার তিরস্কারে"
+        },
+        "p": [
+          {
+            "en": "This form of the verb comes in only one other verse of the Qur'an, 68:38: inna lakum fihi lama takhayyarun, that in it you have whatever you choose. The setting is a run of questions. Shall We treat those who submit like the criminals (68:35)? What is the matter with you, how do you judge (68:36)? Or do you have a book in which you study (68:37)? Such a book would have to contain the line that follows: yours is whatever you choose. The same hope that is a promise in 56:20 is here put to people as a question.",
+            "bn": "ক্রিয়াটির এই রূপ কুরআনে আর মাত্র একটি আয়াতে আছে, ৬৮:৩৮: ইন্না লাকুম ফীহি লামা তাখাইয়ারূন, সেখানে তোমাদের জন্য আছে তোমরা যা বেছে নাও। জায়গাটা পরপর কয়েকটি প্রশ্নের। আমি কি মুসলিমদের অপরাধীদের মতো গণ্য করব (৬৮:৩৫)? তোমাদের কী হলো, কেমন ফয়সালা করছ (৬৮:৩৬)? নাকি তোমাদের কোনো কিতাব আছে, যাতে তোমরা পড়ো (৬৮:৩৭)? তেমন কিতাব থাকলে তাতে পরের কথাটা লেখা থাকতে হতো: যা বেছে নাও, তা-ই তোমাদের। ৫৬:২০-এ যা ওয়াদা, এখানে সেই একই আশা মানুষের সামনে আসে প্রশ্ন হয়ে।"
+          },
+          {
+            "en": "At-Tabari calls 68:38 a rebuke of those people for the falsehood they were saying and the false hopes they held. Al-Qurtubi includes the explanation that it means: you have no such thing. As-Sa'di says they have no support for the claim, no book in which they read that they are people of the Garden and will have what they sought and chose. That passage describes the people Surah al-Qalam is answering. It licenses nothing against any living person or community, and it gives no reader the right to say who is shut out.",
+            "bn": "তাবারীর মতে ৬৮:৩৮ সেই লোকদের প্রতি তিরস্কার, তাদের মিথ্যা কথা আর মিথ্যা আশার কারণে। কুরতুবী যে ব্যাখ্যাগুলো আনেন তার একটি হলো: তোমাদের জন্য এমন কিছু নেই। সা'দী বলেন, এ দাবির পক্ষে তাদের কোনো ভিত্তি নেই। এমন কোনো কিতাব নেই যাতে তারা পড়ে যে তারা জান্নাতবাসী, আর যা চেয়েছে ও বেছেছে তা-ই পাবে। সূরা আল-কলম যাদের জবাব দিচ্ছে, অংশটি তাদেরই বর্ণনা দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কে বাদ পড়বে, তা বলার অধিকারও কোনো পাঠককে দেয় না।"
+          },
+          {
+            "en": "Lay the two verses together and the wish is nearly the same: to have whatever one chooses. What differs is who grants it. In 68:38 people have awarded it to themselves. In 56:20 Allah promises it, and 56:24 calls the whole list a reward for what they used to do. Wanting the Garden is no fault; the surah describes it so that we will want it. The warning is against signing the promise on one's own behalf. Hope that keeps working, and leaves the verdict with Him, is on the right side of both verses.",
+            "bn": "দুটি আয়াত পাশাপাশি রাখলে ইচ্ছাটা প্রায় একই দেখায়: যা বেছে নিই তা-ই যেন পাই। তফাত হলো, দিচ্ছেন কে। ৬৮:৩৮-এ মানুষ নিজেই নিজেকে তা দিয়ে বসেছে। ৫৬:২০-এ ওয়াদা দিচ্ছেন আল্লাহ, আর ৫৬:২৪ পুরো তালিকাকে বলছে তাঁদের আমলের প্রতিদান। জান্নাত চাওয়ায় দোষ নেই। সূরা তো তার বর্ণনা দেয় আমাদের মনে চাওয়া জাগাতেই। সাবধান করা হচ্ছে নিজের নামে নিজেই ওয়াদা লিখে নেওয়া থেকে। যে আশা আমল চালিয়ে যায় আর ফয়সালা আল্লাহর হাতে রাখে, সে আশা দুই আয়াতেরই ঠিক দিকে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Ruling Drawn From Delight",
+          "bn": "নিয়ামতের আয়াত থেকে এক বিধান"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir takes a step that none of the other commentaries read here takes. From a scene in Paradise he draws a ruling for a table in this world. The verse, he says, is evidence that it is permitted to eat fruit by picking and choosing from it. The abridged English of his commentary keeps the point: \"This Ayah is a proof that we are allowed to choose the fruits that we prefer and wish to eat.\"",
+            "bn": "ইবন কাসীর এখানে এমন এক ধাপ এগোন, যা এখানে পড়া অন্য কোনো তাফসীর এগোয় না। জান্নাতের এক দৃশ্য থেকে তিনি দুনিয়ার খাবারের জন্য বিধান বের করেন। তাঁর কথায়, ফলের মধ্য থেকে বেছে বেছে খাওয়া যে জায়েয, এ আয়াত তার দলিল। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণেও কথাটা আছে: আমরা যে ফল পছন্দ করি ও খেতে চাই, তা বেছে নেওয়ার অনুমতি আমাদের আছে, এ আয়াত তার প্রমাণ।"
+          },
+          {
+            "en": "To support it he brings the hadith of 'Ikrash ibn Dhu'ayb (RA), about sharing a meal with the Prophet ﷺ, from the Musnad of Abu Ya'la, and notes that at-Tirmidhi and Ibn Majah have it too. At-Tirmidhi (1848) calls it gharib and says it is known only through al-'Ala' ibn al-Fadl. Ibn Majah (3274) gives a shorter form without grading it. For that reason it is mentioned here and not quoted, and the ruling is reported as Ibn Kathir's own inference.",
+            "bn": "সমর্থনে তিনি আনেন ইকরাশ ইবন যুআইব (রাঃ)-এর হাদীস, নবী ﷺ-এর সঙ্গে এক খাবারে শরিক হওয়ার কথা। তিনি তা নেন আবু ইয়ালার মুসনাদ থেকে, আর জানান যে তিরমিযী ও ইবন মাজাহও তা এনেছেন। তিরমিযী (১৮৪৮) একে গরীব বলেন। তিনি জানান, আলা ইবনুল ফাদলের সূত্র ছাড়া এটি জানা যায় না। ইবন মাজাহ (৩২৭৪) আনেন ছোট আকারে, কোনো মান না জানিয়ে। তাই হাদীসটির কথা এখানে শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না। আর বিধানটি রাখা হলো ইবন কাসীরের নিজের সিদ্ধান্ত হিসেবে।"
+          },
+          {
+            "en": "Two more reports stand beside the fruit in his Arabic text. One, from Anas (RA) by way of Ahmad and Abu Ya'la, tells of a woman's dream. The other, from Thawban (RA) by way of at-Tabarani, concerns fruit picked in the Garden. He passes on no grading from those collectors, so only the topics are given here. None of the commentaries read here attaches to these three words a hadith from al-Bukhari or Muslim, and the meaning of the verse does not wait on one.",
+            "bn": "তাঁর আরবি তাফসীরে ফলের প্রসঙ্গে আরও দুটি বর্ণনা আছে। একটি আনাস (রাঃ) থেকে, আহমাদ ও আবু ইয়ালার সূত্রে, এক নারীর স্বপ্ন নিয়ে। অন্যটি সাওবান (রাঃ) থেকে, তাবারানীর সূত্রে, জান্নাতে ফল ছেঁড়া নিয়ে। এই সংকলকদের দেওয়া কোনো মান তিনি জানান না, তাই এখানে শুধু বিষয়টুকু বলা হলো। এই তিনটি শব্দের সঙ্গে বুখারী বা মুসলিমের কোনো হাদীস এখানে পড়া কোনো তাফসীরকার জুড়ে দেননি। আয়াতের অর্থও তার অপেক্ষায় বসে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pick the Black Fruit",
+          "bn": "কালো ফলগুলো তোলো"
+        },
+        "p": [
+          {
+            "en": "A general narration, which the commentators do not attach to this verse, shows choosing among fruit in an ordinary day. Al-Bukhari (3406) records: Narrated Jabir bin `Abdullah: We were with Allah's Messenger (ﷺ) picking the fruits of the 'Arak trees, and Allah's Messenger (ﷺ) said, \"Pick the black fruit, for it is the best.\" The companions asked, \"Were you a shepherd?\" He replied, \"There was no prophet who was not a shepherd.\"",
+            "bn": "একটি সাধারণ হাদীসে দেখা যায়, একেবারে রোজকার দিনে ফলের মধ্যে বাছাই কেমন হয়। তাফসীরকারেরা হাদীসটিকে এ আয়াতের সঙ্গে জোড়েননি। বুখারী (৩৪০৬) জাবির ইবন আবদুল্লাহ (রাঃ) থেকে বর্ণনা করেন: 'আমরা রাসূলুল্লাহ ﷺ-এর সঙ্গে আরাক গাছের ফল তুলছিলাম। রাসূলুল্লাহ ﷺ বললেন, \"তোমরা কালোগুলো তোলো, কারণ সেগুলোই সবচেয়ে ভালো।\" সাহাবীরা জিজ্ঞেস করলেন, \"আপনি কি ছাগল-ভেড়া চরাতেন?\" তিনি বললেন, \"এমন কোনো নবী কি আছেন, যিনি তা চরাননি?\"' (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The Arabic calls the fruit al-kabath and gives the reason in two words, fa-innahu atyabuhu, for it is the best of it. Jabir (RA) and the others are out picking, and the Prophet ﷺ tells them which ones are worth reaching for. Their question turns the talk to shepherding, and the answer takes in every prophet. For our subject the opening is enough. Looking for the better fruit on the branch was something he advised, in the open, among friends. It shows, at the least, that care over what is good to eat is not a failing.",
+            "bn": "আরবিতে ফলটির নাম আল-কাবাস। কারণটা বলা হয়েছে দুটি শব্দে: ফাইন্নাহু আতইয়াবুহু, কারণ এর মধ্যে সেটাই সবচেয়ে ভালো। জাবির (রাঃ) ও অন্যরা বেরিয়েছেন ফল তুলতে, আর নবী ﷺ বলে দিচ্ছেন কোনগুলোর দিকে হাত বাড়ানো উচিত। সাহাবীদের প্রশ্নে কথা ঘুরে যায় পশু চরানোর দিকে, আর জবাবে চলে আসেন সব নবী। আমাদের আলোচনার জন্য শুরুর অংশটুকুই যথেষ্ট। ডালের ভালো ফলটা খুঁজে নেওয়ার পরামর্শ তিনি নিজেই দিয়েছেন, খোলা মাঠে, সঙ্গীদের মাঝে। অন্তত এটুকু বোঝা যায়, ভালো খাবার দেখে নেওয়া দোষের কিছু নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small Choices, Lasting Ones",
+          "bn": "ছোট বাছাই, স্থায়ী বাছাই"
+        },
+        "p": [
+          {
+            "en": "Our own choosing always has an edge to it. We choose from what is in season, from what the money will cover, from what the body can bear. Many people do not choose at all and eat what they are given. The verse does not scold anyone for liking one fruit more than another. It promises a place where the limits are gone. Whoever has a choice today can begin by thanking Allah for it, and can let someone who seldom gets one reach into the bowl first.",
+            "bn": "আমাদের বাছাইয়ের সব সময় একটা সীমা থাকে। মৌসুমে যা আছে, পয়সায় যা কুলায়, শরীরে যা সয়, বাছতে হয় তার মধ্য থেকেই। অনেক মানুষ তো বাছতেই পারেন না, যা দেওয়া হয় তা-ই খান। কারও একটা ফলের চেয়ে আরেকটা বেশি ভালো লাগলে আয়াত তাকে বকে না। বরং এমন জায়গার ওয়াদা দেয়, যেখানে এসব সীমা আর নেই। আজ যাঁর হাতে বেছে নেওয়ার সুযোগ আছে, তিনি আল্লাহর শুকরিয়া দিয়ে শুরু করতে পারেন। আর যে মানুষটা এমন সুযোগ কমই পায়, তাকে আগে বাটিতে হাত দিতে দিতে পারেন।"
+          },
+          {
+            "en": "The people of this verse were named for their own use of choice. The surah calls them as-sabiqun, those who go ahead (56:10), and it ties what they receive to what they used to do (56:24). The fruit is chosen there; the deeds are chosen here. Most of those choices look small: to pray now or after one more thing, to say what is true or what is easy, to give or to hold back. Each passes as quickly as picking a fruit from a stall. The verse lets us see, for the length of three words, where such choices can lead.",
+            "bn": "এ আয়াতের মানুষেরা নাম পেয়েছেন নিজেদের বাছাই দিয়েই। সূরা তাঁদের ডাকে আস-সাবিকূন, যাঁরা এগিয়ে যান (৫৬:১০), আর তাঁদের পাওয়াকে জুড়ে দেয় তাঁদের আমলের সঙ্গে (৫৬:২৪)। ফল বেছে নেওয়া হবে সেখানে, আমল বেছে নিতে হয় এখানে। এসব বাছাইয়ের বেশির ভাগই দেখতে ছোট। নামায এখনই পড়ব, নাকি আরেকটা কাজ সেরে? যা সত্য তা বলব, নাকি যা সহজ? দেব, নাকি ধরে রাখব? দোকান থেকে একটি ফল তুলে নিতে যতটুকু সময়, প্রতিটি বাছাইও ততটুকুতেই পার হয়ে যায়। এমন বাছাই মানুষকে কোথায় নিয়ে যেতে পারে, আয়াতটি তিনটি শব্দে তা দেখিয়ে দেয়।"
+          }
+        ]
+      }
+    ]
+  },
   "56:21": {
     "sections": [
       {
