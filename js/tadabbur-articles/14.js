@@ -3467,6 +3467,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eyes Lifted From the River",
+          "bn": "নদী থেকে চোখ উঠল আকাশে"
+        },
+        "p": [
+          {
+            "en": "14:32 left its listener by the water, with ships running on the sea by Allah's command and rivers set to use. Now the eyes are lifted: wa sakhkhara lakumu ash-shamsa wal-qamara da'ibayn, wa sakhkhara lakumu al-layla wan-nahar, and He made the sun and the moon subject to you, constant, and He made the night and the day subject to you. At-Tabari joins it to what came before: it is Allah who created the heavens and the earth, who did the acts already described, and who made these subject to you.",
+            "bn": "১৪:৩২ আয়াত শ্রোতাকে রেখে গিয়েছিল পানির ধারে। সেখানে আল্লাহর হুকুমে সাগরে জাহাজ চলে, নদী মানুষের কাজে লাগে। এবার চোখ ওঠে উপরে: ওয়া সাখখারা লাকুমুশ শামসা ওয়াল কামারা দাইবাইন, ওয়া সাখখারা লাকুমুল লাইলা ওয়ান নাহার। তিনি তোমাদের কাজে লাগিয়েছেন সূর্য ও চাঁদকে, যারা অবিরাম চলে, আর কাজে লাগিয়েছেন রাত ও দিনকে। তাবারী একে আগের কথার সঙ্গে জুড়ে পড়েন। আল্লাহই আসমানসমূহ ও যমীন সৃষ্টি করেছেন, এতক্ষণ বলা কাজগুলো তিনিই করেছেন, আর এগুলোকেও তোমাদের কাজে লাগিয়েছেন তিনিই।"
+          },
+          {
+            "en": "Why are they listed here? Ibn Ashur looks back to 14:30, where people set up equals to Allah. These verses, he says, are the argument against that: gifts that are general, seen and felt, which nobody is able to deny, named as a reminder that their Giver and Maker is Allah. Ar-Razi counts ten proofs of the Maker from 14:32 to 14:34. The sun and the moon are his sixth and seventh, the night and the day his eighth and ninth, and the tenth is the gift in 14:34 from all that was asked.",
+            "bn": "এখানে এদের কথা কেন? ইবন আশূর পেছনে তাকান ১৪:৩০ আয়াতের দিকে, যেখানে মানুষ আল্লাহর সমকক্ষ দাঁড় করিয়েছিল। তাঁর মতে, এ আয়াতগুলো তারই বিরুদ্ধে দলিল। এখানে এমন সব নিয়ামতের নাম আসে যা সবার জন্য, যা চোখে দেখা যায়, টের পাওয়া যায়, আর যা অস্বীকার করার সাধ্য কারও নেই। মনে করিয়ে দেওয়া হয়, এসবের দাতা ও স্রষ্টা আল্লাহ। রাযী ১৪:৩২ থেকে ১৪:৩৪ পর্যন্ত স্রষ্টার দশটি প্রমাণ গোনেন। সূর্য ও চাঁদ তাঁর ষষ্ঠ ও সপ্তম, রাত ও দিন অষ্টম ও নবম। দশমটি ১৪:৩৪ আয়াতের দান: মানুষ যা যা চেয়েছে, তার সব থেকে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for Keeping At It",
+          "bn": "লেগে থাকার এক শব্দ"
+        },
+        "p": [
+          {
+            "en": "This verse has a word of its own for the lights: da'ibayn, a dual, said of the sun and the moon together. Al-Qurtubi defines the noun behind it, du'ub, as a thing's going on in its work by a running habit, and ar-Razi gives almost the same words. Tantawi says the root means lasting, a habit that continues in one state, and that it is said of a person who keeps at something and is earnest in it. Ma'arif al-Qur'an says that moving at all times has been made the habit of these two.",
+            "bn": "এ আয়াতে দুই আলোর জন্য আছে নিজস্ব এক শব্দ: দাইবাইন। শব্দটি দ্বিবচন, সূর্য আর চাঁদের কথা একসঙ্গে বলে। এর মূলে আছে দুঊব। কুরতুবী তার সংজ্ঞা দেন: চালু অভ্যাস ধরে কোনো কিছুর নিজের কাজে এগিয়ে চলা। রাযীর কথাও প্রায় হুবহু এক। তানতাবী বলেন, মূল অর্থ স্থায়িত্ব, একই অবস্থায় চলতে থাকা অভ্যাস। কেউ কোনো কাজে লেগে থাকলে আর তাতে মন-প্রাণ দিলে আরবিতে এ শব্দ বলা হয়। মাআরিফুল কুরআন বলে, সব সময় চলাটাকেই এ দুটির অভ্যাস বানিয়ে দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The root comes six times in the Qur'an. In four of them, 3:11, 8:52, 8:54 and 40:31, it is the settled way of Pharaoh's people or of the people of Nuh (AS), and the reflection on 3:10 and 3:11 explains it there. So a habit is only as good as what it serves. At 3:11 al-Qurtubi adds a usage that reaches this verse: ad-da'iban, the two constant ones, are the night and the day. The word given here to the first pair is, in that usage, a name for the second.",
+            "bn": "কুরআনে এই ধাতু এসেছে ছয়টি জায়গায়। তার চারটিতে, ৩:১১, ৮:৫২, ৮:৫৪ আর ৪০:৩১ আয়াতে, এর মানে ফেরাউনের লোকদের বা নূহ (আঃ)-এর জাতির পুরোনো চালচলন। ৩:১০ ও ৩:১১ আয়াতের আলোচনায় সে ব্যাখ্যা আছে। অভ্যাস তাই ততটাই ভালো, যতটা ভালো তার উদ্দেশ্য। ৩:১১ আয়াতে কুরতুবী এমন এক ব্যবহারের কথাও বলেন, যা এ আয়াতকে ছুঁয়ে যায়: আদ-দাইবান, অর্থাৎ অবিরাম দুজন, হলো রাত ও দিন। এখানে যে শব্দ প্রথম জোড়ার জন্য, সেই ব্যবহারে তা দ্বিতীয় জোড়ার নাম।"
+          },
+          {
+            "en": "The remaining place is a field. In 12:47 Yusuf (AS) explains the king's dream: you will sow for seven years da'aban. Al-Qurtubi glosses this as years in unbroken succession, and records a parsing that makes it da'ibin, the word of our verse in the plural. Al-Baghawi gives habit, and then, as something said, seriousness and effort. Ar-Razi, explaining the sun and the moon here, sends his reader back to that verse. Farmers who keep sowing and lights that keep coming share a root.",
+            "bn": "বাকি জায়গাটি এক ফসলের মাঠ। ১২:৪৭ আয়াতে ইউসুফ (আঃ) বাদশাহর স্বপ্নের ব্যাখ্যা দেন: তোমরা সাতটি বছর দাআবান চাষ করবে। কুরতুবী এর অর্থ করেন, একটার পর একটা বছর, মাঝে কোনো ছেদ নেই। তিনি এমন এক বিশ্লেষণও আনেন, যাতে শব্দটি দাঁড়ায় দাইবীন, অর্থাৎ আমাদের আয়াতের শব্দটিরই বহুবচন। বাগাভী অর্থ করেন অভ্যাস, এরপর 'বলা হয়' বলে যোগ করেন নিষ্ঠা ও পরিশ্রম। রাযী এখানে সূর্য ও চাঁদের ব্যাখ্যা দিতে গিয়ে পাঠককে সেই আয়াতেই ফিরিয়ে নেন। যে চাষি বীজ বুনেই চলে আর যে আলো আসতেই থাকে, দুইয়ের কথা কুরআন বলে এক ধাতুতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Constant, but in What?",
+          "bn": "অবিরাম, কিন্তু কিসে?"
+        },
+        "p": [
+          {
+            "en": "The verse does not say what they are constant in, and the commentators answer differently. The first answer is the good they do. Al-Qurtubi opens with it: constant in putting right what they put right, plants and other things. Al-Baghawi says they run in what comes back to the good of the servants, and do not slacken. As-Sa'di says they neither slacken nor tire as they strive for your interests, and he lists them: the reckoning of your times, and the good of your bodies, your animals, your crops and your fruit.",
+            "bn": "কিসে তারা অবিরাম, আয়াত তা খুলে বলেনি। তাফসীরকারেরা এর উত্তর দিয়েছেন ভিন্ন ভিন্নভাবে। প্রথম উত্তর: যে উপকার তারা করে, তাতে। কুরতুবী এটিকেই আগে রাখেন। গাছপালা আর অন্য যা কিছু তারা ঠিক রাখে, তা ঠিক রাখার কাজেই তারা অবিরাম। বাগাভী বলেন, যা ঘুরে এসে বান্দাদের কল্যাণে লাগে তাতেই তারা চলে, ঢিলে দেয় না। সা'দীর কথায়, তারা থামে না, ক্লান্তও হয় না, তোমাদের কল্যাণের জন্য ছুটে চলে। সে কল্যাণের তালিকাও তিনি দেন: তোমাদের সময়ের হিসাব, আর তোমাদের শরীর, পশু, ফসল ও ফলের উপকার।"
+          },
+          {
+            "en": "A second answer is the movement itself. At-Tabari explains: constant in their alternation over you, people, by night and by day, for the good of your selves and your livelihood. Ibn Kathir says they travel and do not settle, by night or by day, and he lets other verses fill this out: 36:40, 7:54, 31:29 and 39:5, each with its own reflection. Tantawi allows both answers: constant in mending bodies, plants and the rest, or constant in the course measured out for them, with no disorder in it and no fault.",
+            "bn": "দ্বিতীয় উত্তর: খোদ চলাতেই। তাবারী বলেন, হে মানুষ, রাতে ও দিনে তারা তোমাদের উপর পালা করে আসে, তোমাদের নিজেদের আর তোমাদের রুজির কল্যাণে, আর সেই পালাবদলেই তারা অবিরাম। ইবন কাসীর বলেন, তারা চলে, রাতেও থামে না, দিনেও না। বাকিটা তিনি বলান অন্য আয়াত দিয়ে: ৩৬:৪০, ৭:৫৪, ৩১:২৯ আর ৩৯:৫, যার প্রতিটির আলাদা আলোচনা আছে। তানতাবী দুটি উত্তরই রাখেন। হয় তারা শরীর, গাছপালা ইত্যাদি ঠিক রাখার কাজে অবিরাম, নয়তো নিজেদের মাপা পথে অবিরাম, যেখানে কোনো গোলমাল নেই, ত্রুটিও নেই।"
+          },
+          {
+            "en": "Da'ibayn, says Ibn Ashur, means constant upon states that do not vary; had they varied, people could not have kept track of them, and would have fallen into confusion and doubt. So the favour is light that can be relied on. A fast, a harvest or the repayment of a debt can be planned for a day that has not yet come. The commentators read here leave these answers side by side, and none of them rejects another's.",
+            "bn": "ইবন আশূরের মতে দাইবাইন মানে এমন অবস্থায় অবিরাম থাকা, যা বদলায় না। বদলালে মানুষ তার হিসাব রাখতে পারত না, পড়ে যেত দিশাহারা অবস্থায় আর সন্দেহে। নিয়ামতটা তাই শুধু আলো নয়, এমন আলো যার উপর ভরসা করা যায়। যে দিন এখনো আসেনি, রোযা, ফসল কাটা বা ঋণ শোধের পরিকল্পনা সেই দিনের জন্যও করে রাখা যায়। এখানে পড়া তাফসীরকারেরা উত্তরগুলোকে পাশাপাশি রেখেছেন, কেউ অন্যেরটা বাতিল করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Toil Is Obedience",
+          "bn": "তাদের খাটুনিই আনুগত্য"
+        },
+        "p": [
+          {
+            "en": "A third reading turns from the people they serve to the One they serve. At-Tabari introduces it with it is said: the two are constant in obedience to Allah. He then reports it from Ibn 'Abbas (RA), who said of these words: their constancy is in obedience to Allah. The chain he gives passes through an unnamed man, so it is carried here only as his report. Al-Baghawi gives the same saying without a chain. Neither raises it to the Prophet ﷺ.",
+            "bn": "তৃতীয় ব্যাখ্যা চোখ ফেরায় অন্যদিকে। তারা কাদের উপকারে লাগে তা নয়, তারা কার হুকুম মানে সেটাই এখানে কথা। তাবারী 'বলা হয়' বলে কথাটা আনেন: দুটিই আল্লাহর আনুগত্যে অবিরাম। এরপর তিনি ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, এ শব্দ নিয়ে তিনি বলেছেন, তাদের অবিরাম লেগে থাকা আল্লাহর আনুগত্যে। তাবারীর সনদে এমন একজন আছেন যাঁর নাম বলা হয়নি, তাই এখানে তা কেবল তাবারীর বর্ণনা হিসেবেই রাখা হলো। বাগাভী একই কথা আনেন সনদ ছাড়া। দুজনের কেউই একে নবী ﷺ-এর কথা বলেননি।"
+          },
+          {
+            "en": "Al-Qurtubi has a longer form, also with it is said: constant in travelling, in compliance with the command of Allah. The meaning, he writes, is that they run until the Day of Resurrection without flagging, and the sense of this is narrated from Ibn 'Abbas (RA). So their constancy is long, but it has an end, and the term set for it is taken up at 13:2 and 39:5. How the sun and the moon bow to Allah is the subject of 22:18.",
+            "bn": "কুরতুবীর কাছে কথাটা আরেকটু লম্বা, তিনিও শুরু করেন 'বলা হয়' দিয়ে: আল্লাহর হুকুম মেনে তারা চলায় অবিরাম। তিনি লেখেন, এর মানে কিয়ামত পর্যন্ত তারা চলবে, ঢিলে দেবে না, আর এই অর্থ ইবন আব্বাস (রাঃ) থেকে বর্ণিত। তাদের এই লেগে থাকা তাই দীর্ঘ, তবে অনন্ত নয়। তার জন্য যে মেয়াদ বাঁধা, সে আলোচনা আছে ১৩:২ আর ৩৯:৫ আয়াতে। সূর্য ও চাঁদ আল্লাহকে কীভাবে সেজদা করে, সে কথা ২২:১৮ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For You, Not Under You",
+          "bn": "আপনার জন্য, আপনার হুকুমে নয়"
+        },
+        "p": [
+          {
+            "en": "Lakum, for you, is said twice here. At 13:2, 29:61, 31:29, 35:13 and 39:5 the Qur'an also says that Allah made the sun and the moon subject, and the clause stops there. Here and in 16:12 the words for you are added. The Muyassar explains the verb as dhallala, He made them tractable for you, so that benefits may be achieved through them. Ibn Ashur says their subjection is their being created in states suited to people's use of their light and the fixing of their times. Neither says that people were put in charge of them.",
+            "bn": "লাকুম, অর্থাৎ তোমাদের জন্য, কথাটা এ আয়াতে দুবার আছে। আল্লাহ সূর্য ও চাঁদকে কাজে লাগিয়েছেন, এ কথা কুরআন ১৩:২, ২৯:৬১, ৩১:২৯, ৩৫:১৩ আর ৩৯:৫ আয়াতেও বলে, তবে সেসব জায়গায় বাক্যাংশ সেখানেই থামে। এখানে আর ১৬:১২ আয়াতে যোগ হয়েছে 'তোমাদের জন্য'। মুয়াসসার ক্রিয়াটির অর্থ করে যাল্লালা: তিনি তাদের তোমাদের জন্য বশ করে দিয়েছেন, যাতে তাদের দিয়ে নানা কল্যাণ সাধিত হয়। ইবন আশূর বলেন, এর মানে তাদের এমন অবস্থায় সৃষ্টি করা, যা মানুষের আলো পাওয়া আর সময় ঠিক রাখার উপযোগী। মানুষকে তাদের কর্তা বানানো হয়েছে, এমন কথা কেউই বলেননি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes that point outright at this verse: for you does not mean at your command. Its example, of people who would each want the sun at a different hour, is told in the reflection on 14:32. Its conclusion is that the two serve human beings at all times, under a wise divine arrangement, while their rising and setting follow nobody's pleasure. There is a mercy in that too. Morning comes alike to those who give orders and those who only take them, and nobody can buy it early or keep it from another.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতে কথাটা সরাসরি বলে: তোমাদের জন্য মানে তোমাদের হুকুমে নয়। সূর্যকে একেকজন একেক সময়ে চাইত, এই উদাহরণটি ১৪:৩২ আয়াতের আলোচনায় বলা আছে। তার সিদ্ধান্ত হলো, আল্লাহর প্রজ্ঞাময় ব্যবস্থার অধীনে এ দুটি সব সময় মানুষের সেবায় আছে, কিন্তু তাদের ওঠা-ডোবা কারও মর্জিমতো হয় না। এর মধ্যেও রহমত আছে। যে হুকুম দেয় আর যে শুধু হুকুম খাটে, সকাল দুজনের কাছেই সমান আসে। টাকা দিয়ে কেউ তাকে আগে আনতে পারে না, অন্যের কাছ থেকে আটকেও রাখতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Second Pair, a Second Verb",
+          "bn": "দ্বিতীয় জোড়া, আবার সেই ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "The four gifts could have stood under one verb, as they do in 16:12. Here sakhkhara lakum is said again for the night and the day. None of the commentaries read here explains the repetition, so it is only pointed out. At-Tabari describes what this pair gives: they come to you by turns, and when this one goes that one comes, with what benefits you and keeps your affairs sound. One is for going about your livelihood and the other for rest, in which you grow still, as a mercy from Him to you.",
+            "bn": "চারটি নিয়ামত এক ক্রিয়ার নিচেই থাকতে পারত, যেমন আছে ১৬:১২ আয়াতে। এখানে রাত আর দিনের জন্য সাখখারা লাকুম আবার বলা হয়েছে। যে তাফসীরগুলো এখানে পড়া হয়েছে, তার কোনোটিই এই পুনরাবৃত্তির কারণ বলে না, তাই শুধু দেখিয়ে দেওয়া হলো। দ্বিতীয় জোড়া কী দেয়, তা বলেন তাবারী। তারা তোমাদের কাছে আসে পালা করে, এ গেলে ও আসে, সঙ্গে আনে তোমাদের উপকার আর কাজকর্ম ঠিক থাকার উপায়। একটি রুজির জন্য চলাফেরার, অন্যটি বিশ্রামের, যাতে তোমরা শান্ত হও। এ তোমাদের প্রতি তাঁর রহমত।"
+          },
+          {
+            "en": "Al-Baghawi says the two follow each other in light and darkness, and in decrease and increase. Ibn Kathir explains that second half: at times one takes from the other and grows long, and then the other takes back and the first grows short. The reflection on 31:29 follows those hours through the year. Ar-Razi passes on a remark of some theologians: night and day are qualities, and qualities are not put to work, so the wording is a figure of speech.",
+            "bn": "বাগাভী বলেন, এ দুটি একে অন্যের পেছনে আসে আলো আর অন্ধকারে, কমা আর বাড়ায়। কমা-বাড়ার কথাটা খুলে বলেন ইবন কাসীর। কখনো একটি অন্যটির কাছ থেকে নিয়ে লম্বা হয়, তারপর অন্যটি ফেরত নেয়, তখন প্রথমটি ছোট হয়ে আসে। বছরজুড়ে সেই ঘণ্টাগুলোর হিসাব আছে ৩১:২৯ আয়াতের আলোচনায়। রাযী কয়েকজন কালামশাস্ত্রবিদের একটি কথা শোনান: রাত ও দিন হলো গুণ, আর গুণকে কাজে লাগানো যায় না, তাই কথাটা এখানে রূপক।"
+          },
+          {
+            "en": "The two uses are named plainly. The Muyassar has the night for being still and resting, and the day for seeking His bounty and managing your living. As-Sa'di says much the same, and calls the day sight-giving. Al-Qurtubi supports this with 28:73, out of His mercy He made for you the night and the day, and Tantawi with 78:10 and 78:11, the night a garment and the day for livelihood. So a verse about two lights that never rest goes on to give people their rest.",
+            "bn": "দুটির কাজ তাফসীরকারেরা সোজাসুজি বলে দেন। মুয়াসসারে রাত শান্ত হওয়ার আর বিশ্রামের, দিন তাঁর অনুগ্রহ খোঁজার আর জীবিকার ব্যবস্থা করার। সা'দীর কথাও প্রায় তা-ই, দিনকে তিনি বলেন দৃষ্টি দানকারী। কুরতুবী সমর্থন আনেন ২৮:৭৩ আয়াত থেকে: তাঁর রহমতেই তিনি তোমাদের জন্য রাত ও দিন করেছেন। তানতাবী আনেন ৭৮:১০ ও ৭৮:১১ আয়াত, যেখানে রাত পোশাক আর দিন জীবিকার সময়। যে আয়াত দুটি বিরামহীন আলোর কথা বলে, সেই আয়াতই তাই মানুষকে দেয় বিরাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What to Say at Nightfall",
+          "bn": "সন্ধ্যা নামলে যা বলা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. The words of praise and the report about Dawud (AS) that Ibn Kathir brings in this passage belong to the counting of favours in 14:34. A general narration, which none of them ties to the verse, can still be set beside it. Sahih Muslim (2723) gives by three routes what the Prophet ﷺ used to say when evening came. The reflection on 36:37 introduces it; here is the third route, from 'Abdullah (RA), whom the first route names as Ibn Mas'ud:",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়ে না। এ অংশে ইবন কাসীর যে হামদের দোয়া আর দাঊদ (আঃ)-এর বর্ণনা আনেন, সেগুলো ১৪:৩৪ আয়াতের নিয়ামত গোনার প্রসঙ্গে। তবু সাধারণ একটি বর্ণনা আয়াতটির পাশে রাখা যায়, যদিও এঁদের কেউ তা এর সঙ্গে জোড়েননি। সন্ধ্যা হলে নবী ﷺ কী বলতেন, সহীহ মুসলিম (২৭২৩) তা তিনটি সূত্রে আনে। ৩৬:৩৭ আয়াতের আলোচনায় এর পরিচয় আছে। এখানে রইল তৃতীয় সূত্রের কথাগুলো। বর্ণনাকারী আবদুল্লাহ (রাঃ), প্রথম সূত্রে যাঁর নাম ইবন মাসঊদ:"
+          },
+          {
+            "en": "When evening came the Messenger of Allah ﷺ would say: \"We have entered the evening, and the dominion has entered the evening belonging to Allah. Praise is for Allah. There is no god but Allah, alone, with no partner. O Allah, I ask You for the good of this night and the good of what is in it, and I seek refuge in You from its evil and the evil of what is in it. O Allah, I seek refuge in You from laziness, decrepitude, the evil of old age, the trial of this world and the punishment of the grave.\" (our translation)",
+            "bn": "সন্ধ্যা হলে আল্লাহর রাসূল ﷺ বলতেন: \"আমরা সন্ধ্যায় প্রবেশ করলাম, আর রাজত্বও সন্ধ্যায় প্রবেশ করল আল্লাহরই হয়ে। সকল প্রশংসা আল্লাহর। আল্লাহ ছাড়া কোনো ইলাহ নেই, তিনি একক, তাঁর কোনো শরিক নেই। হে আল্লাহ, আমি তোমার কাছে চাই এ রাতের কল্যাণ আর এর মধ্যে যা আছে তার কল্যাণ। আর তোমার আশ্রয় চাই এর অনিষ্ট থেকে, আর এর মধ্যে যা আছে তার অনিষ্ট থেকে। হে আল্লাহ, আমি তোমার আশ্রয় চাই অলসতা, জরা, বার্ধক্যের অনিষ্ট, দুনিয়ার ফিতনা আর কবরের আযাব থেকে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "After the third route Muslim records an addition through Zubayd: the dominion and the praise are Allah's, and He has power over all things. The second route adds that in the morning he said the same, opening with we have entered the morning, and the dominion has entered the morning belonging to Allah. The words suit the hour this verse describes, when one of the pair gives way to the other. The light changes and the ownership does not. Whoever says them asks for the good of the night before knowing what it holds.",
+            "bn": "তৃতীয় সূত্রের পরে মুসলিম যুবাইদের মাধ্যমে একটি বাড়তি অংশ আনেন: রাজত্ব আল্লাহরই, প্রশংসাও তাঁরই, আর তিনি সবকিছুর উপর ক্ষমতাবান। দ্বিতীয় সূত্রে আরও আছে, সকাল হলেও তিনি এ কথাই বলতেন, শুরুটা হতো এভাবে: আমরা সকালে প্রবেশ করলাম, আর রাজত্বও সকালে প্রবেশ করল আল্লাহরই হয়ে। আয়াত যে সময়ের কথা বলে, জোড়ার একজন যখন অন্যজনকে জায়গা ছেড়ে দেয়, কথাগুলো সেই সময়েই মানায়। আলো বদলায়, মালিকানা বদলায় না। রাত কী নিয়ে এসেছে তা জানার আগেই বান্দা তার কল্যাণ চেয়ে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small Deeds on a Daily Course",
+          "bn": "ছোট আমল, রোজকার পথ"
+        },
+        "p": [
+          {
+            "en": "The first thing the verse asks for is notice. Gifts that come every day without fail are the easiest to overlook; we talk about a power cut and say nothing of the sunrise. So let an ordinary change of light this week be met with al-hamdu lillah. The thanks goes to Allah and never to the light itself, and 41:37 draws the same line for worship: do not prostrate to the sun or to the moon, and prostrate to Allah, who created them.",
+            "bn": "আয়াতের প্রথম দাবি, খেয়াল করা। যে নিয়ামত রোজ আসে, একদিনও বাদ যায় না, তাকেই ভুলে থাকা সবচেয়ে সহজ। বিদ্যুৎ গেলে আমরা কথা বলি, সূর্যোদয় নিয়ে কিছুই বলি না। এ সপ্তাহে তাই আলোর অন্তত একটি সাধারণ পালাবদলকে স্বাগত জানানো হোক আলহামদু লিল্লাহ বলে। শুকরিয়া আল্লাহর, আলোর নিজের নয়। ইবাদতের বেলায় ৪১:৩৭ আয়াত একই সীমা টানে: সূর্যকে সেজদা কোরো না, চাঁদকেও না, সেজদা করো আল্লাহকে, যিনি এদের সৃষ্টি করেছেন।"
+          },
+          {
+            "en": "The next thing lies in da'ibayn. Nobody is asked to be a sun, and the verse itself gives the night for rest. But a small act can be kept. 'A'ishah (RA) narrates that the deeds most beloved to Allah are the most constant, even if they are few, and al-Bukhari's wording (6465) is quoted in the reflection on 70:22 and 70:23. Two quiet rak'ahs, a page of the Qur'an, a call to a parent on the same evening each week: which of these could I keep when nobody is watching and nobody says thank you?",
+            "bn": "দ্বিতীয় শিক্ষা লুকিয়ে আছে দাইবাইন শব্দে। কাউকে সূর্য হতে বলা হয়নি, আয়াত নিজেই রাত দিয়েছে বিশ্রামের জন্য। তবে ছোট একটি আমল ধরে রাখা যায়। আয়েশা (রাঃ) বর্ণনা করেন, আল্লাহর কাছে সবচেয়ে প্রিয় আমল সেগুলো, যা সবচেয়ে নিয়মিত, পরিমাণে অল্প হলেও। বুখারীর শব্দে হাদীসটি (৬৪৬৫) আছে ৭০:২২ ও ৭০:২৩ আয়াতের আলোচনায়। নিরিবিলি দুই রাকাত নামায, কুরআনের এক পৃষ্ঠা, প্রতি সপ্তাহে একই সন্ধ্যায় মা বা বাবাকে একটা ফোন: কেউ না দেখলে, কেউ ধন্যবাদ না দিলেও এর কোনটা আমি ধরে রাখতে পারি?"
+          }
+        ]
+      }
+    ]
+  },
   "14:34": {
     "sections": [
       {

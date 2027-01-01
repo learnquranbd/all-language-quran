@@ -78861,6 +78861,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Calling a thing old settles nothing. When someone names what you do, answer whether it is right before you answer how long people have done it.",
     "lessonBn": "কোনো কিছুকে পুরোনো বললেই তার মীমাংসা হয় না। কেউ আপনার কাজ নিয়ে কথা তুললে মানুষ কত দিন ধরে তা করছে সে কথা পরে, আগে দেখুন কাজটা ঠিক কি না।"
+  },
+  "14:33": {
+    "reflectionEn": "The sun came up this morning and I did not remark on it. The verse gives it, and the moon, one describing word: constant. They keep at their work, the way a person keeps at a task long after anyone has stopped noticing. Then it names the night and the day, which come by turns so that I can earn and so that I can stop. All four are said to be for me, yet none of them waits for my order. They keep the command of the One who set them going. If such steady service reaches me every day, my thanks should not come only on rare days. And what do I do for Allah that is small, and regular, and carries on when nobody is looking?",
+    "reflectionBn": "আজ সকালেও সূর্য উঠেছে, আমি খেয়ালই করিনি। আয়াতটি সূর্য আর চাঁদের পরিচয় দেয় এক শব্দে: তারা অবিরাম। কাজ তারা করেই যায়, যেমন কেউ কেউ নিজের কাজে লেগে থাকে, লোকে তাকানো ছেড়ে দেওয়ার পরেও। এরপর আসে রাত আর দিনের কথা। তারা পালা করে আসে, যাতে আমি রুজি খুঁজতে পারি, আবার থামতেও পারি। চারটিই আমার জন্য, অথচ কোনোটাই আমার হুকুমের অপেক্ষায় থাকে না। যিনি তাদের চালিয়েছেন, তারা মানে শুধু তাঁর হুকুম। প্রতিদিন এমন নিয়মিত সেবা যার কাছে পৌঁছায়, তার শুকরিয়া কেবল বিশেষ দিনের জন্য তোলা থাকলে চলে না। আর আল্লাহর জন্য আমার এমন কোন ছোট আমল আছে, যা নিয়মিত, আর কেউ না দেখলেও যা চলতে থাকে?",
+    "pointsEn": [
+      "When did I last thank Allah for an ordinary sunrise, and not only for a day that went my way?",
+      "Which small act of worship could I keep up every day, even in a week when nothing else goes to plan?",
+      "Do I let the night be the rest it was given to be, or do I spend it on what leaves me empty by morning?",
+      "What good work have I dropped because nobody noticed it or thanked me for it?",
+      "Who around me serves as quietly and as regularly as the daylight, and have I ever told them that I see it?"
+    ],
+    "pointsBn": [
+      "আমার মনমতো কাটা দিনের জন্য নয়, একেবারে সাধারণ এক সূর্যোদয়ের জন্য শেষ কবে আল্লাহর শুকরিয়া আদায় করেছি?",
+      "কোন ছোট ইবাদতটি আমি প্রতিদিন ধরে রাখতে পারি, এমনকি যে সপ্তাহে আর কিছুই ঠিকমতো চলে না, তখনও?",
+      "রাত দেওয়া হয়েছে বিশ্রামের জন্য। আমি কি তাকে বিশ্রাম হতে দিই, নাকি এমন কিছুতে খরচ করি যা সকালে আমাকে শূন্য করে রাখে?",
+      "কেউ দেখেনি বা ধন্যবাদ দেয়নি বলে কোন ভালো কাজটা আমি ছেড়ে দিয়েছি?",
+      "আমার আশপাশে কে দিনের আলোর মতো চুপচাপ, নিয়ম করে সেবা দিয়ে যান? আমি যে তা দেখি, সে কথা কি কখনো তাঁকে বলেছি?"
+    ],
+    "lessonEn": "Thank Allah for the gifts that never miss a day, the sun, the moon, the night and the day, and keep one small good deed just as steadily for His sake.",
+    "lessonBn": "যে নিয়ামত একদিনও বাদ যায় না, সেই সূর্য, চাঁদ, রাত আর দিনের জন্য আল্লাহর শুকরিয়া আদায় করুন, আর তাঁরই জন্য ছোট একটি নেক আমল তেমনি নিয়ম করে ধরে রাখুন।"
   }
 };
 
