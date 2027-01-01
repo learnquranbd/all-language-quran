@@ -4119,6 +4119,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:45": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Being Asked to Asking",
+          "bn": "জবাবদিহির পরেই প্রশ্নের হুকুম"
+        },
+        "p": [
+          {
+            "en": "Verse 43:43 told the Prophet ﷺ to hold fast to what was revealed to him, and 43:44 ended with a warning to all who received it: you will be questioned. Then 43:45 begins with the same root in the imperative. Was'al: and ask. Ask those of Our messengers whom We sent before you, have We made, besides the Most Merciful, gods to be worshipped? The link through that root is our own observation. What the commentators say about the questioning in 43:44 is told in the reflection on that verse.",
+            "bn": "৪৩:৪৩ আয়াতে নবী ﷺ-কে বলা হয়েছিল, তাঁর কাছে যা ওহী করা হয়েছে তা শক্ত করে ধরে রাখতে। ৪৩:৪৪ শেষ হয়েছিল সেই ওহী যাদের কাছে পৌঁছেছে তাদের সতর্ক করে: তোমাদের জিজ্ঞেস করা হবে। ৪৩:৪৫ শুরু হয় ওই একই ধাতু দিয়ে, এবার আদেশের রূপে। ওয়াসআল: আর জিজ্ঞেস করুন। আপনার আগে আমার যে রাসূলদের পাঠিয়েছি তাঁদের জিজ্ঞেস করুন, দয়াময় ছাড়া ইবাদত করার মতো কোনো উপাস্য কি আমি ঠিক করে দিয়েছিলাম? একই ধাতুর এই যোগসূত্র আমাদের নিজেদের চোখে পড়া। ৪৩:৪৪-এর জিজ্ঞাসা নিয়ে মুফাসসিরেরা কী বলেন, তা ওই আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Al-Qurtubi gives a reason for the command. Objectors had told the Prophet ﷺ that what he brought went against those who came before him, so Allah told him to put the matter to those very prophets. He names no chain for this, so it is set down here as his explanation and not as an established occasion of revelation. It does show what is at stake. The charge was novelty, and the verse answers by calling on the whole line of messengers. But that line had already passed away. How does anyone ask them?",
+            "bn": "কুরতুবী এ হুকুমের একটা কারণ বলেন। আপত্তিকারীরা নবী ﷺ-কে বলেছিল, আপনি যা এনেছেন তা আপনার আগের নবীদের বিপরীত। তাই আল্লাহ তাঁকে বললেন, কথাটা সেই নবীদের সামনেই তুলুন। এর কোনো সনদ তিনি উল্লেখ করেননি। তাই এখানে এটা তাঁর ব্যাখ্যা হিসেবেই রাখা হলো, প্রমাণিত শানে নুযুল হিসেবে নয়। তবে আসল প্রশ্নটা এতে ধরা পড়ে। অভিযোগ ছিল, এ এক নতুন কথা। জবাবে আয়াত ডেকে আনে রাসূলদের গোটা কাফেলাকে। কিন্তু সে কাফেলা তো আগেই দুনিয়া ছেড়ে গেছে। তাঁদের জিজ্ঞেস করা যাবে কীভাবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Believers of the Two Books",
+          "bn": "দুই কিতাবের মুমিনদের কাছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari opens with the disagreement: who are the people the Prophet ﷺ was told to ask? Some said the believers among the people of the two Books, the Torah and the Injil. Under this view he lists reports from Mujahid, as-Suddi, Qatada and ad-Dahhak. Qatada puts the question in plain words: ask the people of the Torah and the Injil, did the messengers bring them anything but tawhid, that they should affirm the oneness of Allah? In a second report from him the sense is the same: did the messengers not come to them with tawhid, and with sincerity?",
+            "bn": "তাবারী শুরু করেন মতভেদ দিয়ে: নবী ﷺ-কে কাদের জিজ্ঞেস করতে বলা হলো? একদল বলেন, তাওরাত আর ইনজীল, এই দুই কিতাবের অনুসারীদের মধ্যে যারা মুমিন, তাদের। এ মতের নিচে তিনি মুজাহিদ, সুদ্দী, কাতাদা ও দাহহাকের বর্ণনা আনেন। কাতাদা প্রশ্নটা সোজা ভাষায় বলেন: তাওরাত ও ইনজীলের লোকদের জিজ্ঞেস করুন, রাসূলেরা কি তাদের কাছে তাওহীদ ছাড়া, আল্লাহকে এক বলে মানার কথা ছাড়া, অন্য কিছু এনেছিলেন? তাঁর আরেক বর্ণনার মর্মও এক: রাসূলেরা কি তাদের কাছে তাওহীদ আর ইখলাস নিয়ে আসতেন না?"
+          },
+          {
+            "en": "Al-Baghawi calls this the view of most commentators and adds al-Hasan and the two Muqatils to the names. He also gives it from Ibn 'Abbas (RA) in all the narrations except one, which goes with the other view. Al-Muyassar widens the circle slightly: ask the followers of the messengers and the bearers of their laws, and they will tell you that no messenger came with the worship of anyone but Allah. Ma'arif al-Qur'an, also speaking of most exegetes, says the verse does not mean asking the prophets by word of mouth. It means consulting their scriptures and asking the learned among their people.",
+            "bn": "বাগাভী বলেন, অধিকাংশ মুফাসসিরের মত এটাই। নামের তালিকায় তিনি হাসান আর দুই মুকাতিলকেও যোগ করেন। ইবন আব্বাস (রাঃ) থেকেও তিনি এ মত আনেন, একটি ছাড়া তাঁর বাকি সব বর্ণনায়। সেই একটি গেছে অন্য মতের পক্ষে। মুয়াসসার পরিধি একটু বাড়ায়: জিজ্ঞেস করুন রাসূলদের অনুসারীদের আর তাঁদের শরীয়তের বাহকদের। তারা জানাবে, আল্লাহ ছাড়া কারও ইবাদতের কথা নিয়ে কোনো রাসূল আসেননি। মাআরিফুল কুরআনও অধিকাংশ মুফাসসিরের বরাতে বলে, আয়াতের মানে নবীদের মুখোমুখি জিজ্ঞেস করা নয়। মানে হলো তাঁদের কিতাব দেখা আর তাঁদের উম্মতের আলিমদের কাছে জানতে চাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Name Messengers, Not Followers",
+          "bn": "বলা হলো রাসূল, বোঝানো হলো অনুসারী"
+        },
+        "p": [
+          {
+            "en": "At-Tabari prefers this first view, and then raises the objection himself. How can the verse say ask the messengers and mean ask those who believe in them and in their book? He answers that believers pass on what their messengers brought them from their Lord. When a report about the messengers is sound, it is as good as their own report. Asking about what they brought is as good as asking them, provided the one asked is a person of knowledge about them and truthful in what he says of them.",
+            "bn": "তাবারী এই প্রথম মতকেই বেশি সঠিক মনে করেন, তারপর আপত্তিটা নিজেই তোলেন। আয়াত বলছে রাসূলদের জিজ্ঞেস করুন, আর অর্থ হবে তাঁদের উপর ও তাঁদের কিতাবের উপর যারা ঈমান এনেছে তাদের জিজ্ঞেস করুন, এটা কীভাবে হয়? তাঁর জবাব, রাসূলেরা রবের কাছ থেকে যা এনেছেন, মুমিনেরা তা পৌঁছে দেয়। রাসূলদের সম্পর্কে কোনো খবর সহীহ হলে তা তাঁদের নিজেদের দেওয়া খবরের মতোই। তাঁরা কী এনেছেন তা জানতে চাওয়াও তাঁদেরই জিজ্ঞেস করার মতো। শর্ত একটাই: যাকে জিজ্ঞেস করা হচ্ছে, রাসূলদের ব্যাপারে তার জ্ঞান থাকতে হবে, আর তাঁদের নামে সে সত্য বলবে।"
+          },
+          {
+            "en": "His proof is another verse. In 4:59 the believers are told to refer what they dispute about to Allah and the Messenger, and it is known, he says, that this means the Book of Allah and the Sunnah of His Messenger; to go back to these is to go back to them. So here: ask the books of those We sent before you. The messengers are named and the books left unsaid because the meaning was clear. Al-Qurtubi records the same kind of ellipsis from al-Mubarrad and a group of scholars, as ask the nations of those We sent, and from others, as ask their followers.",
+            "bn": "তাঁর দলিল আরেকটি আয়াত। ৪:৫৯ আয়াতে মুমিনদের বলা হয়েছে, বিরোধের বিষয় আল্লাহ ও রাসূলের কাছে ফিরিয়ে নাও। তিনি বলেন, সবার জানা যে এর মানে আল্লাহর কিতাব আর তাঁর রাসূলের সুন্নাহ। এ দুটোর কাছে ফেরা মানেই তাঁদের কাছে ফেরা। এখানেও তেমন: আপনার আগে যাঁদের পাঠিয়েছি তাঁদের কিতাবকে জিজ্ঞেস করুন। অর্থ পরিষ্কার ছিল বলেই রাসূলদের নাম এল, কিতাবের কথা উহ্য রইল। কুরতুবীও এমন উহ্য শব্দের কথা লেখেন। মুবাররাদ ও একদল আলিমের মতে কথাটা হলো, যাঁদের পাঠিয়েছি তাঁদের উম্মতদের জিজ্ঞেস করুন। অন্যদের মতে, তাঁদের অনুসারীদের জিজ্ঞেস করুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Were They Met That Night?",
+          "bn": "নাকি সে রাতে দেখা হয়েছিল?"
+        },
+        "p": [
+          {
+            "en": "The other view takes the words as they stand. At-Tabari gives it from Ibn Zayd: the ones to be asked are the prophets, who were gathered for the Prophet ﷺ in Bayt al-Maqdis on the night he was taken there, and he led them in prayer. Al-Baghawi counts az-Zuhri and Sa'id ibn Jubayr with Ibn Zayd. Al-Qurtubi quotes Sa'id's short comment, that he met the messengers on the night of the journey, and after a further report gives his own verdict: this is the sound view in explaining this verse. At-Tabari and al-Qurtubi thus lean opposite ways, and both are left standing here.",
+            "bn": "অন্য মতটা শব্দগুলোকে সরাসরি অর্থেই নেয়। তাবারী এটি আনেন ইবন যায়দ থেকে: যাঁদের জিজ্ঞেস করতে বলা হয়েছে তাঁরা নবীরাই। নবী ﷺ-কে যে রাতে বাইতুল মাকদিসে নেওয়া হয়, সে রাতে তাঁদের সেখানে একত্র করা হয়েছিল, আর তিনি তাঁদের ইমাম হয়ে নামাজ পড়েছিলেন। বাগাভী ইবন যায়দের সঙ্গে যুহরী আর সাঈদ ইবন জুবাইরের নামও গোনেন। কুরতুবী সাঈদের ছোট মন্তব্যটি তুলে দেন, ইসরার রাতে তিনি রাসূলদের সাক্ষাৎ পেয়েছিলেন। আরেকটি বর্ণনার পর নিজের রায় দেন: এ আয়াতের তাফসীরে এটাই সহীহ মত। তাবারী আর কুরতুবীর ঝোঁক তাই দুই দিকে। এখানে দুটো মতই বহাল রইল।"
+          },
+          {
+            "en": "Longer reports describe that gathering: who stood in the rows, and what was said after the prayer. Al-Baghawi and al-Qurtubi relay them without naming a collection or giving any grading, and Ma'arif al-Qur'an says it could not discover the source of the narrations al-Qurtubi quotes. So they are only mentioned here, and nothing is built on them. Ma'arif still finds the meeting itself well established, and reports the view of some exegetes in a careful form: if Allah, by a miracle, lets the Prophet ﷺ meet the earlier prophets, he should ask them this.",
+            "bn": "সেই সমাবেশ নিয়ে লম্বা কিছু বর্ণনাও আছে: কোন কাতারে কে দাঁড়ালেন, নামাজের পরে কী কথা হলো। বাগাভী ও কুরতুবী সেগুলো আনেন, তবে কোনো হাদীসগ্রন্থের নাম বলেন না, মানও জানান না। কুরতুবীর আনা বর্ণনাগুলো সম্পর্কে মাআরিফুল কুরআন বলে, এগুলোর উৎস খুঁজে পাওয়া যায়নি। তাই এখানে শুধু উল্লেখ রইল, এর উপর কিছু দাঁড় করানো হলো না। তবে মাআরিফ সাক্ষাতের ঘটনাটিকে সুপ্রমাণিত বলেই মানে। কিছু মুফাসসিরের মত সে জানায় সাবধানী ভাষায়: মুজিযা হিসেবে আল্লাহ যদি নবী ﷺ-কে আগের নবীদের সঙ্গে মিলিয়ে দেন, তবে তিনি যেন তাঁদের এ কথা জিজ্ঞেস করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Prayer Recorded by Muslim",
+          "bn": "মুসলিমের বর্ণনায় সেই নামাজ"
+        },
+        "p": [
+          {
+            "en": "One sound report confirms the prayer. In Sahih Muslim (172), from Abu Hurayra (RA), the Prophet ﷺ tells how Quraysh questioned him about his night journey, and how he saw himself among a group of prophets, with Musa, 'Isa and Ibrahim (AS) each standing in prayer. It closes: \"When the time of prayer came I led them. When I completed the prayer, someone said: Here is Malik, the keeper of the Hell; pay him salutations. I turned to him, but he preceded me in salutation.\" Only these closing lines are quoted here.",
+            "bn": "নামাজের কথাটা একটি সহীহ বর্ণনায় পাওয়া যায়। সহীহ মুসলিমে (১৭২) আবু হুরায়রা (রাঃ) থেকে এসেছে, নবী ﷺ জানান, কুরাইশ তাঁকে রাতের সফর নিয়ে জেরা করছিল। তিনি নিজেকে দেখেছিলেন একদল নবীর মধ্যে, আর মূসা, ঈসা ও ইবরাহীম (আঃ) প্রত্যেকে দাঁড়িয়ে নামাজ পড়ছিলেন। বর্ণনাটি শেষ হয় এভাবে: \"তারপর নামাজের সময় হলো, আমি তাঁদের ইমামতি করলাম। নামাজ শেষ করলে একজন বললেন, হে মুহাম্মাদ, ইনি মালিক, জাহান্নামের রক্ষক, তাঁকে সালাম দিন। আমি তাঁর দিকে ফিরলাম, কিন্তু তিনিই আগে আমাকে সালাম দিলেন।\" (আমাদের অনুবাদ) এখানে শুধু শেষের এই অংশটুকু তুলে দেওয়া হলো।"
+          },
+          {
+            "en": "Notice what the report holds and what it does not. It tells of the meeting and of the prayer. It does not mention 43:45, and it says nothing of a question put to the prophets about other gods. So it supports the setting that the second view describes, without proving that this verse is about that night. None of the commentaries read here sets Muslim's report beside this verse; placing it here is our own step, and the choice between the two views stays where the commentators left it.",
+            "bn": "বর্ণনাটিতে কী আছে আর কী নেই, খেয়াল করুন। সাক্ষাতের কথা আছে, নামাজের কথা আছে। ৪৩:৪৫-এর উল্লেখ নেই। অন্য উপাস্য নিয়ে নবীদের কোনো প্রশ্ন করা হয়েছিল, সে কথাও নেই। দ্বিতীয় মত যে দৃশ্যের কথা বলে, বর্ণনাটি তাকে জোর দেয় ঠিকই। কিন্তু আয়াতটি যে ওই রাত নিয়েই, তা এতে প্রমাণ হয় না। এখানে পড়া কোনো তাফসীর মুসলিমের এ বর্ণনাকে এই আয়াতের পাশে রাখেনি। রাখাটা আমাদের নিজেদের কাজ। দুই মতের ফয়সালা মুফাসসিরেরা যেখানে রেখে গেছেন, সেখানেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain, So He Did Not Ask",
+          "bn": "ইয়াকীন ছিল, তাই জিজ্ঞেস করেননি"
+        },
+        "p": [
+          {
+            "en": "Did the Prophet ﷺ then put the question? Ibn Zayd's answer, in at-Tabari, is no: he was too strong in faith and certainty about Allah, and about what had come from Allah, to ask them. Ibn Zayd then recites 10:94, if you are in doubt about what We sent down to you, ask those who read the Book before you, and comments that he was not in doubt and asked neither the prophets nor the readers of the Book. Al-Baghawi reports it from az-Zuhri and Sa'id ibn Jubayr too: he did not doubt, and he did not ask.",
+            "bn": "নবী ﷺ কি তাহলে প্রশ্নটা করেছিলেন? তাবারীতে ইবন যায়দের জবাব, না। আল্লাহর উপর আর আল্লাহর কাছ থেকে যা এসেছে তার উপর তাঁর ঈমান ও ইয়াকীন এত মজবুত ছিল যে জিজ্ঞেস করার দরকারই পড়েনি। ইবন যায়দ এরপর ১০:৯৪ পড়েন: আপনার কাছে যা নাযিল করেছি তা নিয়ে সন্দেহে থাকলে আপনার আগে যারা কিতাব পড়ে তাদের জিজ্ঞেস করুন। তারপর বলেন, তাঁর কোনো সন্দেহ ছিল না। তিনি নবীদেরও জিজ্ঞেস করেননি, কিতাব পাঠকারীদেরও না। বাগাভী একই কথা যুহরী আর সাঈদ ইবন জুবাইর থেকেও আনেন: তিনি সন্দেহ করেননি, জিজ্ঞেসও করেননি।"
+          },
+          {
+            "en": "Al-Qurtubi sets out both sides. Al-Waqidi held that he did ask, and that the messengers said they had been sent with tawhid; a report from Qatada, whom at-Tabari lists under the first view, also says he asked them that night. Others held that he did not ask, because of his certainty. On one point al-Qurtubi leaves no opening: the command came to make the matter plain and have it acknowledged, not because the Prophet ﷺ was in any doubt. With one of the readings he lists, he adds that the address is to the Prophet ﷺ and his community is meant.",
+            "bn": "কুরতুবী দুই পক্ষই তুলে ধরেন। ওয়াকিদীর মতে তিনি জিজ্ঞেস করেছিলেন, আর রাসূলেরা বলেছিলেন তাঁরা তাওহীদ নিয়েই প্রেরিত হয়েছেন। কাতাদার নাম তাবারী এনেছেন প্রথম মতের নিচে, অথচ তাঁর থেকেও একটি বর্ণনায় আছে, সে রাতে তিনি জিজ্ঞেস করেছিলেন। অন্যদের মতে তিনি করেননি, কারণ তাঁর ইয়াকীন ছিল। একটা জায়গায় কুরতুবী কোনো ফাঁক রাখেন না: হুকুমটা এসেছে বিষয়টা পরিষ্কার করতে আর স্বীকার করিয়ে নিতে, নবী ﷺ কোনো সন্দেহে ছিলেন বলে নয়। তাঁর তালিকার একটি পাঠের সঙ্গে তিনি এটাও যোগ করেন যে সম্বোধন নবী ﷺ-কে, উদ্দেশ্য তাঁর উম্মত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Have We Ever Appointed Any?",
+          "bn": "আমি কি কখনো ঠিক করেছি?"
+        },
+        "p": [
+          {
+            "en": "Now the question itself. At-Tabari paraphrases it: did We command them to worship gods besides Allah, in what the messengers brought them, or did they come to them with such an order from Us? As-Suddi's version is shorter: did the messengers come to them commanding the worship of gods besides Allah? Al-Baghawi says the purpose is to make the idolaters of Quraysh admit that no messenger and no book ever came with the worship of anyone but Allah. It is a question whose answer is already known, asked so that the hearer has to face it.",
+            "bn": "এবার প্রশ্নটার দিকে তাকাই। তাবারী একে এভাবে খুলে বলেন: রাসূলেরা তাদের কাছে যা এনেছিলেন তাতে কি আমি আল্লাহ ছাড়া অন্য উপাস্যের ইবাদতের হুকুম দিয়েছিলাম? নাকি তাঁরা আমার পক্ষ থেকে এমন কোনো আদেশ নিয়ে এসেছিলেন? সুদ্দীর ভাষ্য আরও ছোট: রাসূলেরা কি আল্লাহ ছাড়া অন্য উপাস্যের ইবাদত করার আদেশ নিয়ে এসেছিলেন? বাগাভী বলেন, উদ্দেশ্য হলো কুরাইশের মুশরিকদের মুখ থেকে স্বীকার করানো যে, আল্লাহ ছাড়া কারও ইবাদতের কথা নিয়ে কোনো রাসূল আসেননি, কোনো কিতাবও না। জবাব আগে থেকেই জানা, তবু প্রশ্ন করা হয়, যাতে শ্রোতা সেই জবাবের মুখোমুখি হয়।"
+          },
+          {
+            "en": "Al-Qurtubi also records, under it is said, a different way of parsing the line: ask Us, O Muhammad, about the prophets We sent before you. The reader then stops after Our messengers, and have We made begins afresh as a question that rejects the idea. Both he and at-Tabari notice the verb yu'badun as well, a plural form used for people, though the gods in question were stones and lifeless things. At-Tabari's reason is that they were worshipped and honoured the way people honour their kings and nobles, so the wording follows how they were treated.",
+            "bn": "কুরতুবী 'বলা হয়েছে' কথাটির নিচে বাক্যটি পড়ার আরেকটা ধরনও লিখে রাখেন: হে মুহাম্মাদ, আপনার আগে যে নবীদের পাঠিয়েছি তাঁদের সম্পর্কে আমাকেই জিজ্ঞেস করুন। তখন পাঠক থামবেন 'আমার রাসূলগণ' শব্দে। এরপর 'আমি কি ঠিক করেছি' শুরু হবে নতুন করে, এমন প্রশ্ন হিসেবে যা কথাটাকে নাকচ করে। ইউবাদূন ক্রিয়াটিও তাঁর আর তাবারীর নজর এড়ায়নি। এটি মানুষের বেলায় ব্যবহৃত বহুবচন, অথচ সেসব উপাস্য ছিল পাথর আর জড় বস্তু। তাবারী কারণ বলেন, মানুষ রাজা আর সর্দারদের যেভাবে সম্মান করে, এগুলোর ইবাদত আর সম্মান হতো সেভাবেই। তাই আচরণ যেমন ছিল, শব্দও এসেছে তেমন।"
+          },
+          {
+            "en": "Ibn Kathir reads the whole verse through its answer: all the messengers called to what you call people to, the worship of Allah alone without partner, and they forbade the worship of idols and rivals. He and as-Sa'di both bring 16:36 as the parallel. As-Sa'di draws the conclusion. Had you asked them, you would not have found one who called to taking another god beside Allah, so those who associate partners with Him have nothing to lean on, neither from sound reason nor from anything handed down from the messengers. The reflections on 16:36 and 21:25 follow that single call further.",
+            "bn": "ইবন কাসীর গোটা আয়াতটা পড়েন তার জবাব দিয়ে: আপনি মানুষকে যেদিকে ডাকছেন, সব রাসূল সেদিকেই ডেকেছেন, শরীকহীন এক আল্লাহর ইবাদতের দিকে। আর তাঁরা নিষেধ করেছেন মূর্তি ও সমকক্ষদের ইবাদত। তিনি আর সা'দী দুজনেই পাশে রাখেন ১৬:৩৬। সা'দী সেখান থেকে সিদ্ধান্ত টানেন। তাঁদের জিজ্ঞেস করলে আপনি একজনকেও পেতেন না, যিনি আল্লাহর সঙ্গে আরেক উপাস্য ধরতে ডেকেছেন। কাজেই যারা শরীক করে, তাদের হেলান দেওয়ার মতো কিছু নেই। সুস্থ বিবেকেও নেই, রাসূলদের থেকে আসা কোনো বর্ণনাতেও নেই। সেই এক ডাকের কথা আরও আছে ১৬:৩৬ আর ২১:২৫-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called as Witnesses, Not Accused",
+          "bn": "ডাক সাক্ষ্যের জন্য, দোষের জন্য নয়"
+        },
+        "p": [
+          {
+            "en": "This should be said plainly. The verse denies one claim, that Allah ever appointed other gods, and it was pressed on the idolaters of Quraysh. On the view at-Tabari prefers, believing people of the Torah and the Injil are called as trusted witnesses. Nothing here licenses contempt, suspicion or harm against any Jewish or Christian person, or against the followers of any religion today. Ma'arif al-Qur'an, for its part, quotes passages from Deuteronomy, Isaiah and the Gospels to show that the call to one God can still be read there.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একটি দাবিই নাকচ করে: আল্লাহ কখনো অন্য উপাস্য ঠিক করে দিয়েছেন। আর সে প্রশ্ন রাখা হয়েছিল কুরাইশের মুশরিকদের সামনে। তাবারীর পছন্দের মতে তাওরাত ও ইনজীলের মুমিনদের এখানে ডাকা হয়েছে বিশ্বস্ত সাক্ষী হিসেবে। আজকের কোনো ইহুদি বা খ্রিস্টান মানুষকে, কিংবা কোনো ধর্মের অনুসারীকে তুচ্ছ করা, সন্দেহ করা বা কষ্ট দেওয়ার কোনো অনুমতি এ আয়াত দেয় না। মাআরিফুল কুরআন বরং দ্বিতীয় বিবরণ, যিশাইয় ও ইনজীলগুলো থেকে কিছু অংশ তুলে দেখায়, এক আল্লাহর ডাক সেখানে আজও পড়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tracing a Belief to Its Source",
+          "bn": "বিশ্বাসের গোড়া খুঁজে দেখা"
+        },
+        "p": [
+          {
+            "en": "The verse also gives me a way to test what I hold, and this part is our own reflection. Its question is not whether a belief is old, loved or widely shared. It asks whether Allah appointed it, and it sends the question to those who carried His message. I can do the same with a practice I grew up with, or a saying about religion that reached my phone this morning. Did this come from Him through His Messenger ﷺ? If I do not know, I can say so, and ask before I pass it on.",
+            "bn": "আমি যা বিশ্বাস করি তা যাচাই করার একটা পথও আয়াতটি দেখায়। এ অংশটুকু আমাদের নিজেদের ভাবনা। আয়াত জানতে চায় না বিশ্বাসটা পুরোনো কি না, প্রিয় কি না, কিংবা কত লোক তা মানে। জানতে চায়, আল্লাহ কি এটা ঠিক করে দিয়েছেন? আর প্রশ্নটা পাঠায় তাঁর বার্তা যাঁরা বয়ে এনেছেন তাঁদের কাছে। ছোটবেলা থেকে দেখে আসা কোনো আমল, কিংবা আজ সকালে ফোনে আসা দ্বীনের কোনো কথা, আমিও একইভাবে মিলিয়ে দেখতে পারি। এটা কি রাসূল ﷺ-এর মাধ্যমে তাঁর কাছ থেকে এসেছে? জানা না থাকলে সে কথা মুখে বলতে পারি, আর ছড়ানোর আগে জেনে নিতে পারি।"
+          },
+          {
+            "en": "At-Tabari's two conditions tell me whom to ask: someone who knows what the messengers brought, and who is truthful about it. Then the question turns inward. I may bow to no statue and still let money, a person's approval or my own standing decide what I dare to do. Have We made gods besides the Most Merciful? No messenger ever said yes. So tonight I can name one thing that has been taking the fear and hope that belong to Allah, and ask Him, in my own words, to make my worship His alone.",
+            "bn": "কাকে জিজ্ঞেস করব, তাবারীর দুই শর্ত তা বলে দেয়: যিনি জানেন রাসূলেরা কী এনেছেন, আর সে ব্যাপারে সত্য বলেন। এরপর প্রশ্নটা নিজের ভেতরে ফেরে। কোনো মূর্তির সামনে হয়তো মাথা নত করি না। তবু টাকা, কারও বাহবা বা নিজের মান-সম্মান হয়তো ঠিক করে দেয়, আমি কোন কাজে সাহস করব আর কোনটায় করব না। দয়াময় ছাড়া আর কোনো উপাস্য কি আমি ঠিক করে দিয়েছি? কোনো রাসূল কোনোদিন হ্যাঁ বলেননি। তাই আজ রাতে একটা জিনিসের নাম ধরতে পারি, যা আল্লাহর পাওনা ভয় আর আশায় ভাগ বসাচ্ছে। তারপর নিজের ভাষায় তাঁর কাছে চাইতে পারি, আমার ইবাদত যেন শুধু তাঁরই হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "43:47": {
     "sections": [
       {

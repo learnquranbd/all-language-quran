@@ -75583,6 +75583,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take your own account tonight and settle what you owe, because every soul will be repaid for what it earned, and nothing you did or suffered is lost with Allah.",
     "lessonBn": "আজ রাতেই নিজের হিসাব নিন, কারও পাওনা থাকলে মিটিয়ে দিন। প্রত্যেকে তার কামাইয়ের প্রতিদান পাবে, আর আপনি যা করেছেন বা সয়েছেন, তার কিছুই আল্লাহর কাছে হারায় না।"
+  },
+  "43:45": {
+    "reflectionEn": "Ask the messengers who came before you: did We ever set up gods besides the Most Merciful to be worshipped? The question goes out to every age before this one, and the answer is already known. No messenger ever brought such a thing. The Prophet ﷺ was not in doubt when he heard this; the question is there so that others may see where their own belief came from, and where it did not. It teaches me to trace things back. So much of what I hold dear about religion I simply heard somewhere. Which of it came from Allah through His messengers, and which only from habit? And when nobody is looking, what else gets a share of the hope and fear that belong to Him alone?",
+    "reflectionBn": "আপনার আগে যে রাসূলেরা এসেছিলেন তাঁদের জিজ্ঞেস করুন, দয়াময় ছাড়া ইবাদতের জন্য আর কোনো উপাস্য কি আমি কখনো ঠিক করে দিয়েছিলাম? প্রশ্নটা ছুটে যায় আগের প্রতিটি যুগের দিকে, অথচ জবাব আগে থেকেই জানা। এমন কিছু কোনো রাসূল কোনোদিন আনেননি। এ কথা শোনার সময় নবী ﷺ কোনো সন্দেহে ছিলেন না। প্রশ্নটা এসেছে যাতে অন্যরা দেখতে পায় তাদের বিশ্বাস কোথা থেকে এল, আর কোথা থেকে আসেনি। এখান থেকে আমি শিখি, কথার গোড়া খুঁজতে হয়। দ্বীনের নামে কত কিছু আঁকড়ে আছি, যা কেবল কোথাও শুনেছিলাম। এর কোনটা রাসূলদের হাত ধরে আল্লাহর কাছ থেকে এসেছে, আর কোনটা শুধুই অভ্যাস? আর কেউ যখন দেখছে না, তখন যে আশা আর ভয় কেবল তাঁরই পাওনা, তাতে আর কে ভাগ বসায়?",
+    "pointsEn": [
+      "Which belief or practice of mine have I never traced back to its source, and whom could I ask about it this week?",
+      "When I ask a question about religion, am I looking for the truth or for someone to agree with me?",
+      "What do I lean on, fear or hope in so heavily that it has begun to take what belongs to Allah alone?",
+      "When I pass on a saying about religion, do I check first whether it is true?",
+      "Every messenger carried the same call. How would my day look if I heard it as addressed to me?"
+    ],
+    "pointsBn": [
+      "আমার কোন বিশ্বাস বা আমলের উৎস আমি কোনোদিন খুঁজে দেখিনি? এ সপ্তাহে কার কাছে তা জেনে নিতে পারি?",
+      "দ্বীনের কোনো প্রশ্ন করার সময় আমি কি সত্যটা খুঁজি, নাকি এমন কাউকে খুঁজি যে আমার কথায় সায় দেবে?",
+      "কোন জিনিসের উপর আমার ভরসা, ভয় বা আশা এত বেড়ে গেছে যে তা আল্লাহর একার পাওনায় ভাগ বসাতে শুরু করেছে?",
+      "দ্বীনের নামে কোনো কথা অন্যকে বলার আগে আমি কি যাচাই করি কথাটা সত্য কি না?",
+      "সব রাসূল একই ডাক নিয়ে এসেছিলেন। সেই ডাক আমাকেই দেওয়া হচ্ছে ভেবে শুনলে আমার দিনটা কেমন হতো?"
+    ],
+    "lessonEn": "Every messenger called to the worship of Allah alone; trace what you believe back to what He actually sent, and give no one a share of what is His.",
+    "lessonBn": "সব রাসূল ডেকেছেন এক আল্লাহর ইবাদতের দিকে। তাই যা বিশ্বাস করেন, মিলিয়ে দেখুন আল্লাহ সত্যিই তা পাঠিয়েছেন কি না, আর তাঁর পাওনায় কাউকে ভাগ দেবেন না।"
   }
 };
 
