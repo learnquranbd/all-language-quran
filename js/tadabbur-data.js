@@ -77281,6 +77281,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What Allah forbade reaches the hidden heart, the harm done to others and the words spoken in His name; check yourself in all three before you measure anyone else.",
     "lessonBn": "আল্লাহর নিষেধ পৌঁছায় লুকানো অন্তর পর্যন্ত, মানুষের উপর করা জুলুম পর্যন্ত, তাঁর নামে বলা কথা পর্যন্ত। অন্য কাউকে মাপার আগে এই তিন জায়গায় নিজেকে যাচাই করুন।"
+  },
+  "17:92": {
+    "reflectionEn": "They ask for the sky itself to come down on them in pieces, and they hand the warning back to the one who brought it: as you claimed. Then they ask for Allah and the angels to be brought before them, as if such a thing could be ordered. I notice what they did with a warning. It was meant to turn them back, and they made it a dare. I do the same, more quietly. I hear of a Day when the sky will split, and because nothing has fallen yet, I let the words grow light. But the calm sky over me this morning does not mean the warning was empty. It means there is still time. What will I do with it before this evening?",
+    "reflectionBn": "তারা চায় আকাশটাই টুকরো টুকরো হয়ে তাদের উপর ভেঙে পড়ুক। আর যিনি সতর্ক করতে এসেছেন, তাঁর কথা তাঁকেই ফিরিয়ে দেয়: যেমন তুমি দাবি করেছ। তারপর চায় আল্লাহ আর ফেরেশতাদের তাদের সামনে হাজির করা হোক, যেন এ-ও ফরমাশ দিয়ে আনানো যায়। সতর্কবাণী নিয়ে তারা কী করল, সেটাই আমার চোখে পড়ে। কথাটা এসেছিল তাদের ফেরাতে, তারা সেটাকে বানিয়ে ফেলল চ্যালেঞ্জ। একই কাজ আমিও করি, তবে নীরবে। শুনি এমন এক দিনের কথা, যেদিন আকাশ ফেটে যাবে। এখনো কিছু পড়েনি দেখে কথাগুলোকে হালকা হতে দিই। অথচ আজ সকালের শান্ত আকাশ বলছে না যে সতর্কবাণীটা ফাঁকা ছিল। বলছে, এখনো সময় আছে। সন্ধ্যা নামার আগে সেই সময়টুকু নিয়ে আমি কী করব?",
+    "pointsEn": [
+      "Which warning in the Qur'an have I heard so often that it no longer makes me change anything?",
+      "When nothing bad follows a wrong I have done, do I read that as approval, or as time given to me to turn back?",
+      "Have I ever repeated someone's sincere advice back to them in a mocking tone, and do I owe them an apology?",
+      "When I ask a hard question about faith, what am I hoping will happen if I receive a good answer?",
+      "Who around me is asking honestly, and do I meet them with patience or with suspicion?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন সতর্কবাণী এতবার শুনেছি যে এখন আর তা আমার ভেতরে কিছুই বদলায় না?",
+      "কোনো অন্যায় করার পর যখন খারাপ কিছু ঘটে না, আমি কি সেটাকে অনুমোদন ভাবি, নাকি ফিরে আসার জন্য পাওয়া সময়?",
+      "কারও আন্তরিক উপদেশ কি কখনো ব্যঙ্গের সুরে তাকেই ফিরিয়ে দিয়েছি? তার কাছে কি আমার ক্ষমা চাওয়া বাকি?",
+      "ঈমান নিয়ে কঠিন কোনো প্রশ্ন যখন করি, ভালো একটা জবাব পেলে কী হবে বলে আশা রাখি?",
+      "আমার আশপাশে কে মন থেকে জানতে চাইছে? তাকে আমি ধৈর্য দিয়ে গ্রহণ করি, নাকি সন্দেহ দিয়ে?"
+    ],
+    "lessonEn": "A warning that has not yet come true is time, not proof that it was empty. Use the time to turn back to Allah, and ask your questions in order to follow the answer.",
+    "lessonBn": "সতর্কবাণী এখনো ফলেনি মানে তা মিথ্যা নয়, মানে হাতে সময় আছে। সেই সময়ে আল্লাহর দিকে ফিরুন, আর প্রশ্ন করুন জবাব মেনে চলার জন্য।"
   }
 };
 

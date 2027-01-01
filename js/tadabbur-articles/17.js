@@ -10035,6 +10035,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:92": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Sky Joins the Demands",
+          "bn": "দাবির তালিকায় এবার আকাশ"
+        },
+        "p": [
+          {
+            "en": "Aw tusqita as-sama'a kama za'amta 'alayna kisafan aw ta'tiya billahi wal-mala'ikati qabila: or you make the sky fall on us in pieces, as you claimed, or you bring Allah and the angels before us. Two more conditions join the list that opened at 17:90. The reflection on that verse tells of the spring and of the meeting behind the Ka'ba, 17:91 takes up the garden, and the answer to all of it comes in 17:93.",
+            "bn": "আও তুসকিতাস সামাআ কামা যাআমতা আলাইনা কিসাফান আও তা'তিয়া বিল্লাহি ওয়াল মালাইকাতি কাবীলা: অথবা তুমি আকাশকে টুকরো টুকরো করে আমাদের উপর ফেলবে, যেমন তুমি দাবি করেছ, কিংবা আল্লাহ আর ফেরেশতাদের আমাদের সামনে নিয়ে আসবে। ১৭:৯০ আয়াতে যে তালিকা শুরু হয়েছিল, তাতে যোগ হলো আরও দুটি শর্ত। ঝরনার কথা আর কাবার পেছনের সেই বৈঠকের কথা আছে ১৭:৯০-এর আলোচনায়, বাগানের কথা ১৭:৯১-এ। আর সবকিছুর জবাব আসে ১৭:৯৩ আয়াতে।"
+          },
+          {
+            "en": "Until now they had asked for things a dry town could use: water from the ground, palms, vines, rivers. These two are of another kind. The first would destroy the very people asking for it. The second speaks of bringing Allah, whom no one brings. And only here in the list do they quote the Prophet ﷺ back to himself: kama za'amta, as you claimed. The words are theirs; the Qur'an reports them and answers them.",
+            "bn": "এ পর্যন্ত তারা যা চেয়েছিল, শুকনো এক জনপদের তা কাজে লাগত: মাটির পানি, খেজুরগাছ, আঙুরলতা, নদী। এ দুটি দাবি অন্য জাতের। প্রথমটি পূরণ হলে যারা চাইছে তারাই ধ্বংস হতো। দ্বিতীয়টিতে আল্লাহকে এনে হাজির করার কথা, অথচ তাঁকে কেউ হাজির করে না। গোটা তালিকায় শুধু এখানেই তারা নবী ﷺ-এর কথা তাঁকে শুনিয়ে দেয়: কামা যাআমতা, যেমন তুমি দাবি করেছ। কথাগুলো তাদের। কুরআন তা শুনিয়েছে, জবাবও দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kisafan, or Kisfan",
+          "bn": "কিসাফান, নাকি কিসফান"
+        },
+        "p": [
+          {
+            "en": "The word for the pieces is read in two ways. Al-Qurtubi and al-Baghawi report that Nafi', Ibn 'Amir and 'Asim read kisafan, with a fatha on the sin, and that the others read kisfan, with no vowel there. Kisafan is the plural of kisfa, which al-Qurtubi, from al-Jawhari, explains as a piece of a thing. On kisfan the scholars differ. Al-Akhfash takes it as singular. Al-Mahdawi says it may be a plural of kisfa too, or it may be a verbal noun.",
+            "bn": "টুকরো বোঝাতে যে শব্দ, তা পড়া হয় দুই ভাবে। কুরতুবী ও বাগাভী জানান, নাফি, ইবন আমির ও আসিম পড়েছেন কিসাফান, সীনের উপর যবর দিয়ে। বাকিরা পড়েছেন কিসফান, সীনে সাকিন দিয়ে। কিসাফান হলো কিসফার বহুবচন। আর কিসফা মানে কোনো জিনিসের টুকরো, জাওহারী থেকে কুরতুবী এ ব্যাখ্যা আনেন। কিসফান নিয়ে মতভেদ আছে। আখফাশ একে একবচন ধরেন। মাহদাবী বলেন, এটিও কিসফার বহুবচন হতে পারে, আবার ক্রিয়ামূলও হতে পারে।"
+          },
+          {
+            "en": "At-Tabari hears a difference of number. Kisaf, he says, counts pieces from three up to ten, while kisf is the plural for a large, uncounted many, as sidr is for lote trees and tamr for dates. He prefers kisf here, and his reason comes from the speakers: those who asked this of the Messenger ﷺ had no fixed number of pieces in mind. They only wanted pieces of the sky dropped on them. That is his choice; both readings come from well-known reciters.",
+            "bn": "তাবারী এখানে সংখ্যার পার্থক্য দেখেন। তাঁর মতে কিসাফ বোঝায় তিনটি থেকে দশটি টুকরো। আর কিসফ হলো অগণিত অনেকের বহুবচন, যেমন কুলগাছের জন্য সিদর, খেজুরের জন্য তামর। এখানে তিনি কিসফ পাঠটিকেই এগিয়ে রাখেন। কারণটা নেন বক্তাদের দিক থেকে: রাসূল ﷺ-এর কাছে যারা এ দাবি করেছিল, তাদের মাথায় টুকরোর কোনো বাঁধা সংখ্যা ছিল না। তারা শুধু চেয়েছিল আকাশের টুকরো তাদের উপর পড়ুক। এটি তাঁর নিজের পছন্দ; দুই কিরাআতই এসেছে পরিচিত কারীদের মাধ্যমে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pieces, or the Whole Sky?",
+          "bn": "টুকরো, নাকি গোটা আকাশ?"
+        },
+        "p": [
+          {
+            "en": "How much of the sky did they mean? At-Tabari carries two chains from Ibn 'Abbas (RA) and two from Qatada in which the word simply means pieces, and the Muyassar says the same. As-Sa'di adds what the pieces are made of: pieces of the punishment. Mujahid hears something larger. In one report he explains the word here as the sky, all of it. In another he says: at one time. And he sets it apart from 30:48, where he takes kisaf, said of the clouds, to mean pieces.",
+            "bn": "আকাশের কতখানি তারা চেয়েছিল? তাবারী ইবন আব্বাস (রাঃ) থেকে দুটি আর কাতাদা থেকে দুটি সনদ আনেন, যেখানে শব্দটির সোজা অর্থ টুকরো। মুয়াসসারও তা-ই বলে। টুকরোগুলো কিসের, সা'দী সেটা যোগ করেন: আযাবের টুকরো। মুজাহিদ শোনেন আরও বড় কিছু। একটি বর্ণনায় তিনি এখানকার শব্দটির ব্যাখ্যা দেন, আকাশ, পুরোটাই। আরেক বর্ণনায় বলেন, একবারেই। ৩০:৪৮ আয়াত থেকে তিনি একে আলাদা রাখেন। সেখানে মেঘের প্রসঙ্গে কিসাফের অর্থ তাঁর কাছে টুকরো।"
+          },
+          {
+            "en": "Al-Mahdawi's verbal noun leads to a picture of its own. It would come from kasaftu ash-shay', I covered the thing, as though they had said: drop it on us in one layer. Al-Baghawi also speaks of a layer, and then, under the words it is said, another sense: one side of it. So the word can show fragments striking from above or a lid closing over the people beneath. This page leaves these side by side. Kisf in 52:44 has its own reflection.",
+            "bn": "মাহদাবী যে ক্রিয়ামূলের কথা বলেন, তা থেকে আলাদা এক ছবি ওঠে। সেটি আসে কাসাফতুশ শাইআ থেকে, অর্থাৎ আমি জিনিসটা ঢেকে দিলাম। তারা যেন বলছে, আকাশটা এক পরতে আমাদের উপর ফেলে দাও। বাগাভীও এক পরতে ঢেকে ফেলার কথা বলেন। এরপর 'বলা হয়' বলে আরেকটি অর্থ আনেন: আকাশের একটা পাশ। শব্দটিতে তাই দেখা যায় উপর থেকে টুকরোর আঘাত, আবার নিচের মানুষের উপর নেমে আসা এক ঢাকনাও। এ লেখা অর্থগুলো পাশাপাশিই রাখছে। ৫২:৪৪ আয়াতের কিসফ নিয়ে সেখানে আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Claim Do They Mean?",
+          "bn": "কোন দাবির কথা বলছে তারা?"
+        },
+        "p": [
+          {
+            "en": "As you claimed: claimed what? Ibn Kathir answers with the Last Day. You promised us, he has them say, that on the Day of Resurrection the sky will split and grow weak and its edges will hang down, so hurry that on in this world and drop it in pieces. The Qur'an does speak of the sky in this way. In 69:16 it splits and is frail on that Day, and 84:1 opens with its splitting.",
+            "bn": "যেমন তুমি দাবি করেছ। কোন দাবি? ইবন কাসীর জবাব খোঁজেন শেষ দিনে। তাঁর ব্যাখ্যায় তারা বলছে: তুমি তো আমাদের কথা দিয়েছ, কিয়ামতের দিন আকাশ ফেটে যাবে, দুর্বল হয়ে পড়বে, তার কিনারাগুলো ঝুলে পড়বে। তাহলে দুনিয়াতেই তা তাড়াতাড়ি ঘটাও, টুকরো করে ফেলো। কুরআনে আকাশের এমন বর্ণনা সত্যিই আছে। ৬৯:১৬ আয়াতে সেদিন আকাশ ফেটে যায়, দুর্বল হয়ে পড়ে। ৮৪:১ শুরুই হয় আকাশ ফাটার কথা দিয়ে।"
+          },
+          {
+            "en": "The long report from Ibn Ishaq words it differently. There the chiefs say: drop the sky on us in pieces, as you claimed that your Lord, if He wills, does. Now the claim is about Allah's power, with no day named. The report has an unnamed narrator in its chain, as the reflection on 17:91 explains, so it is background only. Its phrase sits close to 34:9: if We will, We make the earth swallow them or drop on them pieces of the sky. At-Tabari does relay that Ibn Jurayj explained the word kisaf here by that verse.",
+            "bn": "ইবন ইসহাকের দীর্ঘ বর্ণনায় কথাটা অন্যরকম। সেখানে নেতারা বলে: আকাশকে টুকরো করে আমাদের উপর ফেলো, যেমন তুমি দাবি করেছ যে তোমার রব চাইলে তা করেন। এবার দাবিটা আল্লাহর ক্ষমতা নিয়ে, কোনো দিনের উল্লেখ নেই। বর্ণনাটির সনদে একজনের নাম নেই, ১৭:৯১-এর আলোচনায় তা বলা আছে। তাই এটি শুধু পটভূমি। এর কথাটি ৩৪:৯ আয়াতের খুব কাছাকাছি: আমি চাইলে তাদেরসহ জমিন ধসিয়ে দিই, কিংবা তাদের উপর আকাশের টুকরো ফেলি। তাবারী এটুকু জানান যে ইবন জুরাইজ এখানকার কিসাফ শব্দটি ব্যাখ্যা করেছেন ওই আয়াত দিয়ে।"
+          },
+          {
+            "en": "On 34:9 itself Ibn Kathir writes that if Allah had willed He would have done this to them, for their wrongdoing and by His power over them, but He delays it out of His forbearance and pardon. That exposes the twist in their demand. They had been told that Allah is able, and that a Day is coming. Nobody had told them that the Messenger ﷺ would bring the sky down himself. Yet their verb is tusqita: you make it fall.",
+            "bn": "৩৪:৯ আয়াতের ব্যাখ্যায় ইবন কাসীর লেখেন, আল্লাহ চাইলে তাদের সঙ্গে তা-ই করতেন, কারণ তারা জালিম আর তিনি তাদের উপর ক্ষমতাবান। কিন্তু নিজের সহনশীলতা আর ক্ষমার কারণে তিনি তা পিছিয়ে দেন। তাদের দাবির প্যাঁচটা এখানেই ধরা পড়ে। তাদের বলা হয়েছিল, আল্লাহ পারেন, আর একটি দিন আসছে। রাসূল ﷺ নিজে আকাশ নামিয়ে আনবেন, এমন কথা কেউ বলেনি। অথচ তাদের ক্রিয়াটি হলো তুসকিতা: তুমি ফেলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking It Down Upon Themselves",
+          "bn": "নিজেদের মাথায় চেয়ে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "'Alayna, upon us. Ibn Kathir sets two other verses beside this one. In 8:32 they say that if this is the truth from Allah, let Him rain stones on them from the sky. In 26:187 the people of Shu'ayb (AS) tell him to drop pieces of the sky on them if he is truthful, and the word there is the same, kisafan. He recalls how that second demand ended, in the punishment of the day of the shadow, which 26:189 calls the punishment of a great day.",
+            "bn": "আলাইনা, আমাদের উপর। এ আয়াতের পাশে ইবন কাসীর আরও দুটি আয়াত রাখেন। ৮:৩২ আয়াতে তারা বলে, এ যদি আল্লাহর পক্ষ থেকে সত্য হয়, তবে তিনি যেন আকাশ থেকে তাদের উপর পাথর বর্ষণ করেন। ২৬:১৮৭ আয়াতে শুআইব (আঃ)-এর জাতি তাঁকে বলে, সত্যবাদী হলে আমাদের উপর আকাশের টুকরো ফেলো। সেখানেও শব্দটি একই, কিসাফান। দ্বিতীয় দাবিটির পরিণাম তিনি মনে করিয়ে দেন: ছায়ার দিনের আযাব, ২৬:১৮৯ যাকে বলেছে এক মহাদিবসের আযাব।"
+          },
+          {
+            "en": "Then he marks the difference. The Prophet of repentance and mercy ﷺ, sent as a mercy to the worlds, asked for these people to be given time, in the hope that Allah would bring from their descendants those who would worship Him alone. That is what happened, Ibn Kathir says: some of the very men named in the report later became good Muslims, among them 'Abdullah ibn Abi Umayya. The hadith of that hope is quoted in the reflections on 6:58 and 10:88. The sky they called for stayed in its place, and under it some of them came to believe.",
+            "bn": "এরপর তিনি তফাতটা দেখান। তওবা ও রহমতের নবী ﷺ, যাঁকে পাঠানো হয়েছে জগতসমূহের জন্য রহমত করে, এদের জন্য সময় চেয়েছিলেন। আশা ছিল, আল্লাহ এদের বংশধরদের মধ্য থেকে এমন মানুষ আনবেন যারা শুধু তাঁরই ইবাদত করবে। ইবন কাসীর বলেন, হয়েছেও তা-ই। বর্ণনায় যাদের নাম আছে, তাদেরই কেউ কেউ পরে ভালো মুসলিম হয়েছেন, তাঁদের একজন আবদুল্লাহ ইবন আবী উমাইয়া। সেই আশার হাদীসটি উদ্ধৃত আছে ৬:৫৮ ও ১০:৮৮ আয়াতের আলোচনায়। যে আকাশকে তারা ডেকেছিল, তা নিজের জায়গাতেই রইল। আর তার নিচেই তাদের কেউ কেউ ঈমান আনলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Face to Face, or Under Guarantee",
+          "bn": "মুখোমুখি, নাকি জামিনদার হয়ে?"
+        },
+        "p": [
+          {
+            "en": "Then the second demand, and its last word, qabila. At-Tabari sets out several meanings and prefers the one he has from Qatada, which Ibn Jurayj gives too: we see them with our own eyes. He connects it with qabaltu, I faced someone, and with the saying that one man is the qabil of another, meaning opposite him. The Muyassar follows the same line: bring us Allah and His angels so that we watch them face to face, openly.",
+            "bn": "এবার দ্বিতীয় দাবি, আর তার শেষ শব্দ কাবীলা। তাবারী কয়েকটি অর্থ তুলে ধরেন, আর বেছে নেন কাতাদার অর্থটি, ইবন জুরাইজও যা বলেছেন: আমরা নিজের চোখে তাঁদের দেখব। তিনি একে মেলান কাবালতু শব্দের সঙ্গে, অর্থাৎ আমি কারও মুখোমুখি হলাম। আরবরা একজনকে আরেকজনের কাবীল বলে যখন সে তার সামনাসামনি থাকে। মুয়াসসারও এ পথেই চলে: আল্লাহ ও তাঁর ফেরেশতাদের আমাদের কাছে আনো, যেন সামনাসামনি, খোলাখুলি দেখতে পাই।"
+          },
+          {
+            "en": "Others hear a guarantee. Al-Qurtubi reports kafil, a surety, from ad-Dahhak and Ibn 'Abbas (RA), and al-Baghawi explains Ibn 'Abbas's word: they would stand surety for what you say. Muqatil, in al-Qurtubi, says a witness. At-Tabari knows the surety reading from some scholars of Arabic, who compare the man who answers for another's debt, but he does not choose it. As-Sa'di offers two senses, all together or face to face, and adds the purpose: testifying for you to what you have brought.",
+            "bn": "অন্যরা শব্দটিতে জামিনের কথা শোনেন। কুরতুবী দাহহাক ও ইবন আব্বাস (রাঃ) থেকে আনেন কাফীল, অর্থাৎ জামিনদার। ইবন আব্বাসের কথাটি বাগাভী খুলে বলেন: তুমি যা বলছ, তাঁরা তার জামিন হবেন। কুরতুবীর বর্ণনায় মুকাতিল বলেন, সাক্ষী। জামিনের অর্থটি তাবারী জানেন আরবি ভাষার কোনো কোনো আলিমের কাছ থেকে। তাঁরা তুলনা দেন এমন লোকের, যে অন্যের দেনার দায় নেয়। তবে তাবারী এটি বেছে নেননি। সা'দী দুটি অর্থ দেন, সবাই একসঙ্গে অথবা মুখোমুখি। উদ্দেশ্যটাও বলেন: তুমি যা এনেছ, তাঁরা তার সাক্ষ্য দেবেন।"
+          },
+          {
+            "en": "Mujahid takes qabil from qabila, a tribe. Whose tribes? In at-Tabari's reports it is the askers' own: every tribe of ours visited separately. In al-Qurtubi and al-Baghawi it is the angels, kind by kind, group by group. The difference stays open. In most of these readings, though, the speakers want a hearing held on their terms, with proof brought before their eyes or a guarantor to answer for it. The verse reports that wish. It tells us nothing about Allah Himself, and the reply in 17:93 begins by declaring Him far above it.",
+            "bn": "মুজাহিদ কাবীলকে নেন কাবীলা থেকে, অর্থাৎ গোত্র। কার গোত্র? তাবারীর বর্ণনায় গোত্রগুলো দাবিদারদেরই: আমাদের প্রতিটি গোত্রের কাছে আলাদা করে আসা। কুরতুবী ও বাগাভীর বর্ণনায় তা ফেরেশতাদের কথা, এক এক শ্রেণি, এক এক দল করে। মতভেদটা খোলাই থাকল। তবে বেশির ভাগ ব্যাখ্যাতেই দেখা যায়, তারা চায় নিজেদের শর্তে বসানো এক শুনানি। সেখানে প্রমাণ আসবে চোখের সামনে, কিংবা কেউ জামিন হবে। আয়াতটি সেই চাওয়াটুকু জানায়, আল্লাহর নিজের সম্পর্কে এতে কিছু বলা হয়নি। ১৭:৯৩ আয়াতের জবাব শুরুই হয় এ থেকে তাঁর পবিত্রতা ঘোষণা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Halves Answered Elsewhere",
+          "bn": "দুই দাবির জবাব অন্য সূরায়"
+        },
+        "p": [
+          {
+            "en": "Elsewhere the Qur'an takes up each half and says what would follow if it were granted. For the sky there is 52:44: if they saw a piece of it falling, they would say, heaped-up clouds. At-Tabari explains that verse by this demand of Quraysh and quotes it there. For the angels there is 6:111: even if We sent the angels down to them, and the dead spoke to them, and We gathered everything before them, they would not believe unless Allah willed. Ibn Kathir recalls that verse in his comment on this passage.",
+            "bn": "দাবি দুটি মেনে নিলে কী হতো, কুরআন অন্য জায়গায় তা বলে দিয়েছে। আকাশের দাবির জন্য আছে ৫২:৪৪: আকাশের কোনো টুকরো পড়তে দেখলে তারা বলত, এ তো জমাট মেঘ। সে আয়াতের ব্যাখ্যায় তাবারী কুরাইশের এ দাবির কথাই তোলেন, আয়াতটি উদ্ধৃতও করেন। ফেরেশতাদের দাবির জন্য আছে ৬:১১১: আমি যদি তাদের কাছে ফেরেশতা নামাতাম, মৃতেরা তাদের সঙ্গে কথা বলত, আর সবকিছু তাদের সামনে জড়ো করে দিতাম, তবু আল্লাহ না চাইলে তারা ঈমান আনত না। এ অংশের ব্যাখ্যায় ইবন কাসীর সেই আয়াতটি মনে করিয়ে দেন।"
+          },
+          {
+            "en": "The two answers fit the two demands closely. The thing they wanted to fall would have been given a harmless name. The angels they wanted to see would have come, and the refusal would have stayed where it was. Seeing was not what these speakers lacked. The reflections on 52:44 and 6:111 take up those verses, including qubulan in 6:111, a near relative of qabila here.",
+            "bn": "জবাব দুটি দাবি দুটির সঙ্গে ঠিক মিলে যায়। যা পড়ুক বলে তারা চেয়েছিল, পড়লে তার একটা নিরীহ নাম দেওয়া হতো। যে ফেরেশতাদের তারা দেখতে চেয়েছিল, তাঁরা এলেও অস্বীকার থাকত আগের জায়গায়। এই বক্তাদের অভাবটা চোখে দেখার ছিল না। ৫২:৪৪ ও ৬:১১১ আয়াতের আলোচনায় সে দুটির কথা বিস্তারিত আছে। ৬:১১১-এর কুবুলান শব্দটির কথাও সেখানে পাবেন, যা এখানকার কাবীলার নিকটাত্মীয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Springs Between His Fingers",
+          "bn": "আঙুলের ফাঁকে ঝরনাধারা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi ends his comment by turning from what was refused to what had been given. Allah gave the Prophet ﷺ signs that leave no need for any of this, he writes, and he names three: the Qur'an, the splitting of the moon, and springs bursting from between the fingers. Most of those people were only being obstinate. They were not looking for proof so that they could believe, and so Allah turned their request back. The moon is the subject of 54:1. The third sign has a narration in Sahih al-Bukhari.",
+            "bn": "বাগাভী তাঁর আলোচনা শেষ করেন যা দেওয়া হয়নি তা থেকে যা দেওয়া হয়েছে তার দিকে ফিরে। তিনি লেখেন, আল্লাহ নবী ﷺ-কে এমন সব নিদর্শন দিয়েছেন, যার পরে এসবের কোনো দরকার থাকে না। তিনটির নাম করেন: কুরআন, চাঁদ দ্বিখণ্ডিত হওয়া, আর আঙুলের ফাঁক দিয়ে ঝরনা বয়ে যাওয়া। ওই লোকদের বেশির ভাগই স্রেফ জেদ করছিল। ঈমান আনার জন্য প্রমাণ খোঁজা তাদের উদ্দেশ্য ছিল না, তাই আল্লাহ তাদের দাবি ফিরিয়ে দেন। চাঁদের কথা আছে ৫৪:১ আয়াতের আলোচনায়। তৃতীয় নিদর্শনটির বর্ণনা আছে সহীহ বুখারীতে।"
+          },
+          {
+            "en": "It is a general narration; none of the commentaries read here attaches a hadith to this verse. Al-Bukhari (3576), from Jabir (RA): Narrated Salim bin Abi Aj-Jad: Jabir bin 'Abdullah said, \"The people became very thirsty on the day of Al-Hudaibiya (Treaty). A small pot containing some water was in front of the Prophet (ﷺ) and when he had finished the ablution, the people rushed towards him. He asked, 'What is wrong with you?' They replied, 'We have no water either for performing ablution or for drinking except what is present in front of you.'\"",
+            "bn": "বর্ণনাটি সাধারণ; এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। বুখারী (৩৫৭৬) আনেন সালিম ইবন আবুল জা'দের সূত্রে, জাবির ইবন আবদুল্লাহ (রাঃ) বলেন: \"হুদায়বিয়ার দিন মানুষ পিপাসায় কাতর হয়ে পড়ল। নবী ﷺ-এর সামনে ছিল ছোট একটি পানির পাত্র। তিনি অযু করলেন, আর লোকেরা ব্যাকুল হয়ে তাঁর দিকে ছুটে এল। তিনি বললেন, 'তোমাদের কী হয়েছে?' তারা বলল, 'আপনার সামনে যেটুকু আছে তা ছাড়া আমাদের কাছে অযু করার বা পান করার কোনো পানি নেই।'\""
+          },
+          {
+            "en": "The narration goes on: \"So he placed his hand in that pot and the water started flowing among his fingers like springs. We all drank and performed ablution (from it).\" I asked Jabir, \"How many were you?\" he replied, \"Even if we had been one-hundred-thousand, it would have been sufficient for us, but we were fifteen-hundred.\" Quraysh had named a spring as their price at 17:90. Here water came like springs to thirsty people who had set no price.",
+            "bn": "বর্ণনা এগিয়ে চলে: \"তখন তিনি পাত্রটিতে হাত রাখলেন, আর তাঁর আঙুলগুলোর ফাঁক দিয়ে ঝরনার মতো পানি উথলে উঠতে লাগল। আমরা পান করলাম, অযুও করলাম।\" সালিম বলেন, আমি জিজ্ঞেস করলাম, \"আপনারা কতজন ছিলেন?\" তিনি বললেন, \"এক লাখ হলেও আমাদের জন্য যথেষ্ট হতো। আমরা ছিলাম পনেরোশ।\" (আমাদের অনুবাদ) ১৭:৯০ আয়াতে কুরাইশ ঈমানের দাম হিসেবে একটি ঝরনা চেয়েছিল। এখানে ঝরনার মতো পানি এল এমন পিপাসার্ত মানুষের কাছে, যারা কোনো দাম হাঁকেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions That Are Welcome",
+          "bn": "যে প্রশ্নে কোনো দোষ নেই"
+        },
+        "p": [
+          {
+            "en": "The verse describes what it describes: a demand some leaders of Quraysh put to the Prophet ﷺ. It licenses nothing against any living person or community, and it is no stick for people who ask. The fault al-Baghawi names lies in the aim, and none of us can see the aim in another person's chest. Ibrahim (AS) asked to be shown how the dead are given life, so that his heart might be at rest, and he was answered (2:260). Someone who brings an honest question about Allah or about a hard verse is owed time and a careful reply.",
+            "bn": "আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে: কুরাইশের কয়েকজন নেতা নবী ﷺ-এর কাছে একটি দাবি রেখেছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। যারা প্রশ্ন করে, তাদের মারার লাঠিও এটি নয়। বাগাভী যে দোষের কথা বলেন, তা উদ্দেশ্যের দোষ। আর অন্যের বুকের ভেতরের উদ্দেশ্য আমরা কেউ দেখতে পাই না। ইবরাহীম (আঃ) দেখতে চেয়েছিলেন মৃতকে কীভাবে জীবন দেওয়া হয়, যেন তাঁর অন্তর প্রশান্ত হয়। তিনি জবাব পেয়েছিলেন (২:২৬০)। আল্লাহকে নিয়ে বা কঠিন কোনো আয়াত নিয়ে যে মন থেকে জানতে চায়, তার পাওনা হলো সময় আর যত্নের জবাব।"
+          },
+          {
+            "en": "As you claimed can also be said without words. A warning is heard, the day passes, nothing falls, and the warning grows lighter in the mind. Ibn Kathir's line on 34:9 gives that quiet another meaning: it is delay, out of forbearance and pardon. The sky over an ordinary morning is not evidence that nothing was meant. It is room to return a right, to mend a prayer, to ask forgiveness for something not yet put right.",
+            "bn": "যেমন তুমি দাবি করেছ, এ কথা মুখে না এনেও বলা যায়। একটি সতর্কবাণী শুনলাম, দিন পেরিয়ে গেল, কিছুই পড়ল না, আর মনের ভেতর কথাটা হালকা হয়ে এল। ৩৪:৯ আয়াতে ইবন কাসীরের কথাটি এই নীরবতার অন্য অর্থ দেয়: এ হলো সহনশীলতা আর ক্ষমা থেকে দেওয়া সময়। সাধারণ এক সকালের শান্ত আকাশ এ কথা প্রমাণ করে না যে সতর্কবাণীটা ফাঁকা ছিল। এ হলো কারও হক ফিরিয়ে দেওয়ার, নামায ঠিক করার, যা এখনো শোধরানো হয়নি তার জন্য মাফ চাওয়ার সুযোগ।"
+          }
+        ]
+      }
+    ]
+  },
   "17:93": {
     "sections": [
       {
