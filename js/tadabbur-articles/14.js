@@ -5087,6 +5087,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "14:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reason After the Scene",
+          "bn": "দৃশ্যের পরে কারণ"
+        },
+        "p": [
+          {
+            "en": "Li-yajziya llahu kulla nafsin ma kasabat, inna llaha sari'u l-hisab: so that Allah may repay every soul for what it earned; Allah is swift in reckoning. In Arabic it is ten words. Three verses have just shown the Day itself: the earth changed and everyone standing before Allah (14:48), the criminals bound together (14:49), the garments and the Fire (14:50). Each has its own reflection, and none of it is retold here. This verse adds no new picture. It says what the pictures were for.",
+            "bn": "লিয়াজযিয়াল্লাহু কুল্লা নাফসিম মা কাসাবাত, ইন্নাল্লাহা সারীউল হিসাব: যাতে আল্লাহ প্রত্যেককে তার কামাইয়ের প্রতিদান দেন; আল্লাহ দ্রুত হিসাব নেন। আরবিতে মোট দশটি শব্দ। আগের তিনটি আয়াতে সেই দিনটাই দেখানো হয়েছে: বদলে যাওয়া পৃথিবী আর আল্লাহর সামনে সবার দাঁড়ানো (১৪:৪৮), একসঙ্গে বাঁধা অপরাধীরা (১৪:৪৯), তাদের পোশাক আর আগুন (১৪:৫০)। প্রতিটির আলাদা আলোচনা আছে, এখানে তার পুনরাবৃত্তি নেই। এ আয়াত নতুন কোনো ছবি আঁকে না। ছবিগুলো কেন দেখানো হলো, সে কথাই বলে।"
+          },
+          {
+            "en": "Both halves of the verse are heard elsewhere. Every soul and what it earned, in these same words, also stand in 2:281, 3:25 and 3:161, where the soul is paid in full and no one is wronged. Eight verses of the Qur'an, this one among them, end on the words swift in reckoning. In 3:199 they follow a promise of reward, and in 24:39 a picture of deeds that came to nothing. Here they follow the Fire, and the next verse, 14:52, closes the surah.",
+            "bn": "আয়াতের দুটি অংশই কুরআনের অন্য জায়গায় শোনা যায়। প্রত্যেক প্রাণ আর তার কামাই, হুবহু এই শব্দে এসেছে ২:২৮১, ৩:২৫ আর ৩:১৬১ আয়াতেও। সেখানে প্রত্যেককে পুরোপুরি দিয়ে দেওয়া হয়, কারও উপর জুলুম হয় না। আর 'দ্রুত হিসাব গ্রহণকারী' কথাটি দিয়ে শেষ হয়েছে কুরআনের আটটি আয়াত, এটি তার একটি। ৩:১৯৯ আয়াতে কথাটি আসে পুরস্কারের ওয়াদার পরে, ২৪:৩৯ আয়াতে আসে নিষ্ফল আমলের ছবির পরে। এখানে এসেছে আগুনের কথার পরে। এর পরের আয়াত ১৪:৫২ দিয়েই সূরা শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the 'So That' Hangs On",
+          "bn": "'যাতে' কথাটি কার সঙ্গে জোড়া"
+        },
+        "p": [
+          {
+            "en": "The verse opens with li, so that, and a so that must belong to something already said. At-Tabari ties it to the punishment just described: Allah did that to them as a recompense for the sins they earned in the world, so as to repay every soul. The Muyassar begins in nearly the same words, and al-Baydawi supplies the same link: He does that to them in order to repay. The Jalalayn looks further back, to barazu in 14:48, they shall come forth. People come out of their graves so that each may be repaid.",
+            "bn": "আয়াতের শুরু 'লি' দিয়ে, মানে 'যাতে'। এমন কথা আগের কোনো কথার সঙ্গেই জোড়া থাকে। তাবারী একে জোড়েন সদ্য বলা শাস্তির সঙ্গে: দুনিয়ায় তারা যে গুনাহ কামাই করেছিল, তার বদলা হিসেবে আল্লাহ তাদের সঙ্গে এমন করলেন, যাতে প্রত্যেককে প্রতিদান দেন। মুয়াসসারের শুরুটাও প্রায় একই কথায়। বাইদাবীও একই সম্পর্ক দেখান: তাদের সঙ্গে তা করা হবে প্রতিদান দেওয়ার জন্য। জালালাইন তাকায় আরও পেছনে, ১৪:৪৮ আয়াতের 'বারাযূ' শব্দের দিকে, অর্থাৎ তারা বেরিয়ে আসবে। মানুষ কবর থেকে বেরিয়ে আসবে, যাতে প্রত্যেকে প্রতিদান পায়।"
+          },
+          {
+            "en": "Ibn 'Ashur works from the other end and asks what the Day in 14:48 belongs to. He allows several answers, and two of them lead here. The Day may belong to swift in reckoning, placed first because of the weight of what happens in it: on the Day the earth is changed, Allah is swift in reckoning. Or it may belong to an unspoken verb that this verse points to: Allah will repay every soul on that Day. Either way the passage that began with a changed earth finds its completion in these words.",
+            "bn": "ইবন আশূর শুরু করেন উল্টো দিক থেকে। তাঁর প্রশ্ন, ১৪:৪৮ আয়াতের 'যেদিন' কথাটি কার সঙ্গে যুক্ত? তিনি কয়েকটি উত্তর সম্ভব মনে করেন, তার দুটি এসে পৌঁছায় এখানে। একটি হলো, 'যেদিন' যুক্ত 'দ্রুত হিসাব গ্রহণকারী'-র সঙ্গে। সেদিনের ঘটনা এত গুরুতর বলেই কথাটি আগে এসেছে: যেদিন পৃথিবী বদলে যাবে, সেদিন আল্লাহ দ্রুত হিসাব নেবেন। অন্যটি হলো, এখানে একটি ক্রিয়া উহ্য আছে, আর এ আয়াতই তার ইশারা দেয়: সেদিন আল্লাহ প্রত্যেককে প্রতিদান দেবেন। যেভাবেই পড়ুন, বদলে যাওয়া পৃথিবীর কথা পূর্ণতা পায় এই আয়াতে এসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Soul, or Every Guilty One",
+          "bn": "প্রত্যেকে, নাকি প্রত্যেক অপরাধী"
+        },
+        "p": [
+          {
+            "en": "Who is every soul? The commentators differ. Ar-Razi reports al-Wahidi's view that the souls of the disbelievers are meant, because what was just described could not fittingly be the recompense of people of faith. Az-Zamakhshari and al-Baydawi give a narrow reading first, every guilty soul, and then a wider reading: every soul, guilty or obedient. The wide reading, they explain, still fits the scene. When it is made known that the guilty are punished for their guilt, it is also known that the obedient are rewarded for their obedience.",
+            "bn": "এই 'প্রত্যেকে' কারা? তাফসীরকারদের মত এখানে এক নয়। রাযী ওয়াহিদীর মত তুলে ধরেন: এখানে কাফিরদের প্রাণই উদ্দেশ্য, কারণ একটু আগে যা বলা হলো তা ঈমানদারদের প্রতিদান হিসেবে মানায় না। যামাখশারী আর বাইদাবী আগে দেন সংকীর্ণ অর্থটি, প্রত্যেক অপরাধী প্রাণ। তারপর দেন ব্যাপক অর্থ: অপরাধী হোক বা অনুগত, প্রত্যেক প্রাণ। তাঁদের ব্যাখ্যায় ব্যাপক অর্থটিও দৃশ্যের সঙ্গে মেলে। অপরাধীরা অপরাধের শাস্তি পায়, এটা জানা গেলে এটাও জানা হয়ে যায় যে অনুগতরা আনুগত্যের পুরস্কার পাবে।"
+          },
+          {
+            "en": "Ar-Razi answers al-Wahidi along the same line. The wording can be left general, he says, because it tells us that Allah repays each person with what suits his work and his earning: for those who earned disbelief and disobedience, the punishment just mentioned; for those who earned faith and obedience, reward. At-Tabari had already read it so: every soul for the good and the evil it earned, the doer of good for his good and the doer of evil for his evil. Al-Baghawi, as-Sa'di, the Muyassar and the Jalalayn all say of good and evil.",
+            "bn": "রাযী ওয়াহিদীকে জবাব দেন একই পথে। তিনি বলেন, শব্দটিকে ব্যাপক রাখা যায়। কারণ আয়াত জানাচ্ছে, আল্লাহ প্রত্যেককে তার আমল আর কামাইয়ের সঙ্গে মানানসই প্রতিদান দেন। যারা কুফর আর নাফরমানি কামাই করেছে, তাদের জন্য একটু আগে বলা শাস্তি। যারা ঈমান আর আনুগত্য কামাই করেছে, তাদের জন্য সওয়াব। তাবারী আগেই এভাবে পড়েছেন: ভালো হোক বা মন্দ, প্রত্যেকে নিজের কামাইয়ের প্রতিদান পাবে। যে ভালো করেছে সে ভালোর, যে মন্দ করেছে সে মন্দের। বাগাভী, সা'দী, মুয়াসসার আর জালালাইন, সবাই বলেন ভালো আর মন্দ দুটির কথাই।"
+          },
+          {
+            "en": "The two questions meet in one remark of al-Baydawi. If so that is tied to they shall come forth, he says, then the wide reading is the only one left. The reason is easy to see: everyone comes out on that Day. The Jalalayn, which makes that very link, does read good and evil. Ibn Kathir reaches the same breadth through another verse. He explains the words as on the Day of Resurrection and sets beside them 53:31, where Allah repays those who did evil for what they did and those who did good with the best.",
+            "bn": "বাইদাবীর একটি মন্তব্যে দুটি প্রশ্ন এসে মেলে। তিনি বলেন, 'যাতে' কথাটি যদি 'তারা বেরিয়ে আসবে'-র সঙ্গে জোড়া হয়, তবে ব্যাপক অর্থটিই কেবল বাকি থাকে। কারণটা বোঝা সহজ: সেদিন তো সবাই বেরিয়ে আসবে। জালালাইন ঠিক এই সম্পর্কটিই ধরে, আর অর্থও করে ভালো আর মন্দ দুটি মিলিয়ে। ইবন কাসীর একই ব্যাপকতায় পৌঁছান আরেক আয়াত ধরে। তাঁর ব্যাখ্যায় কথাটি কিয়ামতের দিনের। পাশে তিনি রাখেন ৫৩:৩১, যেখানে আল্লাহ মন্দকারীদের দেন তাদের কাজের প্রতিদান, আর যারা ভালো করেছে তাদের দেন সবচেয়ে ভালোটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Paid by One's Own Earning",
+          "bn": "নিজের কামাই, নিজের পাওনা"
+        },
+        "p": [
+          {
+            "en": "Ma kasabat is, word for word, what it earned. Al-Qurtubi fills in the small word that the sense needs: bima kasabat, for what it earned. As-Sa'di adds how the payment is made: with justice and fairness, in which there is no wrong of any kind. At-Tabari, at the end of his comment, adds how far it reaches. Allah will repay them for all of it, the small and the great. So the measure is the person's own work, and none of it is too slight to be counted.",
+            "bn": "'মা কাসাবাত'-এর আক্ষরিক অর্থ, যা সে কামাই করেছে। অর্থ পরিষ্কার করতে কুরতুবী ছোট একটি শব্দ বসিয়ে দেন: 'বিমা কাসাবাত', অর্থাৎ যা সে কামাই করেছে তার বদলে। প্রতিদান কীভাবে দেওয়া হবে, সা'দী সেটা যোগ করেন: পূর্ণ ইনসাফের সঙ্গে, যাতে কোনো দিক থেকেই কোনো জুলুম নেই। আর তা কতদূর পৌঁছাবে, তাবারী বলেন আলোচনার শেষে: ছোট হোক বা বড়, সব কিছুরই প্রতিদান আল্লাহ তাদের দেবেন। মাপকাঠি তাই মানুষের নিজের আমল। এতটুকু বলে কোনোটাই বাদ পড়ে না।"
+          },
+          {
+            "en": "Ar-Razi hears this justice in the closing words as well. He explains swift in reckoning to mean that Allah does not wrong them and does not add to the punishment they deserve. That is a striking thing to be told at this exact point. The reader has just seen chains and fire, and might fear that on such a Day anything could happen to anyone. The verse says otherwise. What comes to a soul is measured by what it earned, and it stops there.",
+            "bn": "আয়াতের শেষ কথাটিতেও রাযী এই ইনসাফ শুনতে পান। তাঁর ব্যাখ্যায়, দ্রুত হিসাব নেওয়ার মানে আল্লাহ তাদের উপর জুলুম করেন না, যতটুকু শাস্তি তাদের প্রাপ্য তার উপর কিছু বাড়ানও না। ঠিক এ জায়গায় কথাটা বিশেষভাবে মনে লাগে। পাঠক এইমাত্র শিকল আর আগুন দেখে এসেছেন। তাঁর ভয় হতে পারে, এমন দিনে যে কারও সঙ্গে যা খুশি ঘটে যেতে পারে। আয়াত বলছে, তা নয়। যার কাছে যা আসবে, তা তার কামাইয়ের মাপে আসবে, এর বেশি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Count Without Counting",
+          "bn": "না গুনেই হিসাব"
+        },
+        "p": [
+          {
+            "en": "Why is the reckoning swift? At-Tabari's answer is knowledge. Allah knows the work of everyone who works, so He needs no counting on the hand and no labour to tally their deeds; He has encompassed them in knowledge, and not one of them escapes Him. Al-Qurtubi draws the contrast with human reckoners: they count, they keep numbers on their fingers, they think it through, and Allah needs none of it. He quotes 21:47, We are sufficient as reckoners. Mujahid, in Ibn Kathir, explains the phrase with one word, ihsa', keeping count.",
+            "bn": "হিসাব দ্রুত কেন? তাবারীর উত্তর: জ্ঞান। প্রত্যেকের কাজ আল্লাহ জানেন। তাই তাদের আমল গুনতে তাঁর আঙুলে হিসাব রাখতে হয় না, কোনো কষ্টও করতে হয় না। সবকিছু তাঁর জ্ঞানের ঘেরে, একটি আমলও তাঁর আড়ালে যায় না। কুরতুবীও মানুষের সঙ্গে এই তফাতটা দেখান। মানুষ হিসাব করতে বসলে গোনে, আঙুলে ধরে রাখে, ভেবে দেখে। আল্লাহর এর কোনোটাই লাগে না। তিনি আনেন ২১:৪৭: হিসাব নিতে আমিই যথেষ্ট। ইবন কাসীরের বর্ণনায় মুজাহিদ কথাটির ব্যাখ্যা করেন এক শব্দে: ইহসা, গুনে রাখা।"
+          },
+          {
+            "en": "Al-Qurtubi then gives the reason behind the reason. The use of a reckoning is to know how a matter truly stands, and Allah already knows what is owed to His servants and what is owed by them. He has nothing to recall and nothing to work out. A human account is slow because whoever keeps it does not yet know the answer. Here the answer is known before the account opens. What is left is for the servant to be shown it, and al-Qurtubi takes that up as well.",
+            "bn": "কারণের পেছনের কারণটাও কুরতুবী বলে দেন। হিসাব করা হয় আসল অবস্থাটা জানার জন্য। আর বান্দার কী পাওনা, কী দেনা, আল্লাহ তা আগে থেকেই জানেন। তাঁকে কিছু মনে করতে হয় না, ভেবে বেরও করতে হয় না। মানুষের হিসাবে সময় লাগে, কারণ যে হিসাব করছে সে নিজেই তখনো উত্তর জানে না। এখানে খাতা খোলার আগেই উত্তর জানা। বাকি থাকে শুধু বান্দাকে তা দেখানো। সে কথাও কুরতুবী বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told What They Had Forgotten",
+          "bn": "ভুলে যাওয়া কাজের খবর"
+        },
+        "p": [
+          {
+            "en": "If Allah knows already, what is the reckoning for? Al-Qurtubi defines it from the servant's side. It is Allah making known to His servants the measures of the recompense for their deeds, and reminding them of what they had forgotten. His proof is 58:6: on the Day Allah raises them all and informs them of what they did; Allah has kept count of it, while they forgot it. That verse has its own reflection. Here it turns the reckoning into something told to a person, about himself.",
+            "bn": "আল্লাহ যদি আগে থেকেই জানেন, তবে হিসাব কেন? কুরতুবী হিসাবের সংজ্ঞা দেন বান্দার দিক থেকে। আমলের প্রতিদান কার কতটুকু, আল্লাহ বান্দাদের তা জানিয়ে দেবেন, আর তারা যা ভুলে গিয়েছিল তা মনে করিয়ে দেবেন। এটাই হিসাব। তাঁর দলিল ৫৮:৬: যেদিন আল্লাহ তাদের সবাইকে ওঠাবেন, তারপর জানিয়ে দেবেন তারা কী করেছিল; আল্লাহ তা গুনে রেখেছেন, আর তারা ভুলে গেছে। সে আয়াতের আলাদা আলোচনা আছে। এখানে তা বুঝিয়ে দেয়, হিসাব মানে মানুষকে তার নিজের কথাই শোনানো।"
+          },
+          {
+            "en": "This changes what a person might prepare for. We tend to picture an account as an argument, with two sides and a chance to explain. In al-Qurtubi's description nothing is argued. A life is given back to the person who lived it, with the missing parts restored. Some of what returns will be a harm he stopped thinking about long ago. Some may be a kindness he never counted. How gently this can be done is the subject of 84:8, the easy reckoning, and the reflection there gathers what the Prophet ﷺ said of it.",
+            "bn": "কথাটা ভাবলে প্রস্তুতির ধরনটাও বদলে যায়। হিসাব বলতে আমরা সাধারণত তর্ক-বিতর্ক ভাবি, যেখানে দুই পক্ষ থাকে, নিজের কথা বোঝানোর সুযোগ থাকে। কুরতুবীর বর্ণনায় কোনো তর্ক নেই। যার জীবন, তার হাতেই তা ফিরিয়ে দেওয়া হচ্ছে, হারানো অংশগুলোসহ। ফিরে আসবে এমন কোনো ক্ষতির কথা, যা নিয়ে ভাবা সে বহু আগেই ছেড়ে দিয়েছে। আসতে পারে এমন কোনো উপকারের কথাও, যা সে কখনো হিসাবেই ধরেনি। এ কাজ কত কোমলভাবে হতে পারে, সেটা ৮৪:৮ আয়াতের বিষয়, সহজ হিসাব। নবী ﷺ এ নিয়ে যা বলেছেন, তা সেখানকার আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quick, Near, or All at Once",
+          "bn": "দ্রুত, নিকট, নাকি একসঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Swift has been heard in other ways too, and the reflection on 40:17 sets out the main two. Ibn Kathir allows that it means near, as in 21:1, people's reckoning has drawn close while they turn away in heedlessness. He also allows that it means quickly done, since all creatures, before His power, are like one (31:28), and he says both may be intended. As-Sa'di gives the same pair: He reckons with creation in one hour, as He provides for them and manages their affairs in one moment, with no matter distracting Him from another. Al-Baydawi says briefly: no reckoning keeps Him from another.",
+            "bn": "'দ্রুত' কথাটি আরও কয়েকভাবে বোঝা হয়েছে। প্রধান দুটি অর্থ ৪০:১৭ আয়াতের আলোচনায় আছে। ইবন কাসীরের মতে এর মানে 'নিকট' হতে পারে, যেমন ২১:১ আয়াতে: মানুষের হিসাব কাছে এসে গেছে, অথচ তারা গাফলতিতে মুখ ফিরিয়ে আছে। আবার মানে হতে পারে, কাজটা দ্রুত শেষ হয়। কারণ তাঁর কুদরতের সামনে সব সৃষ্টি একজনেরই মতো (৩১:২৮)। তিনি বলেন, দুটি অর্থই উদ্দেশ্য হতে পারে। সা'দীও এই দুটি অর্থই দেন। আল্লাহ এক মুহূর্তে সবাইকে রিযিক দেন, তাদের সব কিছু চালান, এক কাজ তাঁকে আরেক কাজ থেকে ব্যস্ত রাখে না। তেমনি এক ঘণ্টায় তিনি সবার হিসাব নেবেন। বাইদাবী সংক্ষেপে বলেন: এক হিসাব তাঁকে আরেক হিসাব থেকে আটকে রাখে না।"
+          },
+          {
+            "en": "Al-Qurtubi collects more. Some said swift in repaying; some, that when He has reckoned with one He has reckoned with all. Al-Hasan said His reckoning is quicker than the blink of an eye. 'Ali ibn Abi Talib (RA) was asked how Allah would reckon with the servants in a single day, and he answered: as He provides for them in a single day. Al-Qurtubi and the Jalalayn also mention a report on how long it will take, without naming its source or grading it, so nothing is built on it here. His verdict on the meanings is that all are possible.",
+            "bn": "কুরতুবী আরও কিছু মত জড়ো করেন। কেউ বলেছেন, তিনি দ্রুত প্রতিদান দেন। কেউ বলেছেন, একজনের হিসাব নেওয়া মানেই তাঁর সবার হিসাব নেওয়া হয়ে যাওয়া। হাসান বলেছেন, তাঁর হিসাব চোখের পলকের চেয়েও দ্রুত। আলী ইবন আবী তালিব (রাঃ)-কে জিজ্ঞেস করা হয়েছিল, এক দিনে আল্লাহ সব বান্দার হিসাব কীভাবে নেবেন? তিনি বললেন, যেভাবে এক দিনে তাদের রিযিক দেন। হিসাবে কত সময় লাগবে, এ নিয়ে কুরতুবী আর জালালাইন একটি বর্ণনার কথাও বলেন। কিন্তু তার উৎস বা মান কেউ জানাননি, তাই এখানে তার উপর কিছু দাঁড় করানো হয়নি। অর্থগুলো নিয়ে কুরতুবীর রায়: সবগুলোই সম্ভব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Name Called at the Trench",
+          "bn": "খন্দকের দিনে এই নামে ডাকা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings a hadith with a named source to explain this verse. Al-Qurtubi does quote the opening of a supplication in which the Prophet ﷺ called on Allah by these very words, Revealer of the Book, swift in reckoning. Al-Bukhari records it (4115, and also 2933) from 'Abdullah ibn Abi Awfa (RA): it was said against the confederate clans, and it asks Allah to defeat them and shake them. It was not said about this verse. The reflection on 33:25 gives its wording.",
+            "bn": "এখানে পড়া কোনো তাফসীরেই এ আয়াতের ব্যাখ্যায় উৎসের নামসহ কোনো হাদীস আনা হয়নি। তবে কুরতুবী একটি দোয়ার শুরুটুকু উদ্ধৃত করেন, যেখানে নবী ﷺ আল্লাহকে ডেকেছিলেন ঠিক এই নামে: কিতাব নাযিলকারী, দ্রুত হিসাব গ্রহণকারী। বুখারী এটি বর্ণনা করেছেন (৪১১৫, আবার ২৯৩৩) আবদুল্লাহ ইবন আবী আওফা (রাঃ) থেকে। সম্মিলিত গোত্রগুলোর বিরুদ্ধে করা এ দোয়ায় চাওয়া হয়েছে, আল্লাহ যেন তাদের পরাজিত করেন আর কাঁপিয়ে দেন। দোয়াটি এ আয়াত প্রসঙ্গে বলা হয়নি। এর পুরো কথা আছে ৩৩:২৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What follows is this article's own thought. In the middle of a siege, Allah was called on as the One whose reckoning is swift, so the name is not only a warning. For whoever has been wronged and has no court to go to, it is somewhere to turn. The reflection on 14:42 tells how one sentence can threaten the wrongdoer and comfort the wronged, and this verse works in a similar way. Every soul includes the one who hurt you, and it includes you. Neither account depends on who was believed.",
+            "bn": "এরপরের ভাবনাটা এ লেখার নিজের। অবরোধের ভেতরে থেকে যখন আল্লাহকে দ্রুত হিসাব গ্রহণকারী বলে ডাকা হয়, তখন বোঝা যায়, নামটা শুধু ভয় দেখানোর নয়। যার উপর জুলুম হয়েছে, অথচ বিচার চাওয়ার কোনো জায়গা নেই, এ নাম তার আশ্রয়। একই বাক্য কীভাবে জালিমকে ভয় দেখায় আর মজলুমকে সান্ত্বনা দেয়, সে কথা আছে ১৪:৪২ আয়াতের আলোচনায়। এ আয়াতও অনেকটা তেমন। যে আপনাকে কষ্ট দিয়েছে, 'প্রত্যেকে'-র মধ্যে সে আছে, আপনিও আছেন। মানুষ কার কথা বিশ্বাস করেছিল, তার উপর কারও হিসাবই নির্ভর করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Making That Account Lighter",
+          "bn": "সেদিনের হিসাব হালকা করা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: Allah's own repayment, on a Day that belongs to Him. It licenses nothing against any living person or community. It gives nobody the right to punish in Allah's name, to call another's hardship his repayment, or to announce how someone's account will end. The verse names who repays, and it is Allah. A person who was wronged may still seek justice here by rightful means, and the verse takes nothing away from that.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বলছে তা-ই বলছে: আল্লাহর নিজের দেওয়া প্রতিদান, এমন এক দিনে যা কেবল তাঁর। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আল্লাহর নাম নিয়ে কাউকে শাস্তি দেওয়ার, কারও বিপদকে তার কর্মফল বলার, কিংবা কার হিসাবের শেষ কী হবে তা ঘোষণা করার অধিকার এ আয়াত কাউকে দেয় না। প্রতিদান কে দেবেন, আয়াতেই তাঁর নাম আছে: আল্লাহ। যার উপর অন্যায় হয়েছে, সে ন্যায্য পথে এখানে বিচার চাইতে পারে। এ আয়াত তার সেই পথ বন্ধ করে না।"
+          },
+          {
+            "en": "Al-Qurtubi ends with advice. Since all the meanings are possible, he writes, let the servant take himself in hand and lighten his reckoning by righteous deeds; the reckoning in the Hereafter is light only for whoever called himself to account in this world. That can be a few minutes at night. What did I earn today? Whom do I owe an apology, a debt or a thank-you? What did I do that I would rather not remember? Asked now, the questions still have answers we can change, and the day is not yet closed.",
+            "bn": "কুরতুবী শেষ করেন উপদেশ দিয়ে। তিনি লেখেন, সব অর্থই যখন সম্ভব, তখন বান্দা যেন নিজের ব্যাপারে সজাগ হয় আর নেক আমল দিয়ে নিজের হিসাব হালকা করে। আখিরাতে হিসাব হালকা হবে কেবল তারই, যে দুনিয়ায় নিজের হিসাব নিজে নিয়েছে। এর জন্য রাতের কয়েক মিনিটই যথেষ্ট হতে পারে। আজ আমি কী কামাই করলাম? কার কাছে মাফ চাওয়া বাকি, কার দেনা বাকি, কাকে ধন্যবাদ দেওয়া হয়নি? কোন কাজটার কথা মনে করতে চাই না? আজ প্রশ্নগুলো করলে উত্তর এখনো বদলানো যায়। দিনটা তো এখনো ফুরিয়ে যায়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "14:52": {
     "sections": [
       {

@@ -75563,6 +75563,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not stop at regret. Put a good deed where the wrong was, stay humble about what you did, and trust that Allah is Forgiving and Merciful to whoever makes that change.",
     "lessonBn": "শুধু আফসোসে থেমে থাকবেন না। যেখানে অন্যায় ছিল সেখানে ভালো কাজ আনুন, যা করেছেন তা নিয়ে বিনয়ী থাকুন, আর ভরসা রাখুন: যে এভাবে বদলায়, আল্লাহ তার প্রতি ক্ষমাশীল, দয়ালু।"
+  },
+  "14:51": {
+    "reflectionEn": "The scene before this verse is hard to look at: chains, garments of pitch, fire on the faces. Then comes the reason, in calm words. It was so that Allah might repay every soul for what it earned. Nothing in that Day is an accident, and no one is paid from another's work. The same words frighten and comfort. If I was wronged and no one believed me, every soul includes the one who did it. If I did the wrong, every soul includes me. And if I did some good that nobody noticed, that was earned too. Allah is swift in reckoning. Nothing needs to be looked up, and nothing is mislaid. So what would I like to find there, and what can I still put right today?",
+    "reflectionBn": "এ আয়াতের আগের দৃশ্যটার দিকে তাকানো কঠিন: শিকল, আলকাতরার জামা, মুখের উপর আগুন। তারপর শান্ত কয়েকটা শব্দে আসে কারণ। এসব এজন্য, যেন আল্লাহ প্রত্যেককে তার কামাইয়ের প্রতিদান দেন। সেদিনের কিছুই আচমকা ঘটবে না, আর একজনের কাজের প্রতিদান আরেকজন পাবে না। একই কথা ভয় দেখায়, আবার সান্ত্বনাও দেয়। আমার উপর যদি অন্যায় হয়ে থাকে আর কেউ তা বিশ্বাস না করে, তবে যে তা করেছে সে-ও এই প্রত্যেকের একজন। অন্যায়টা যদি আমার হয়, তবে আমিও তাদের একজন। আর যে ভালো কাজ কারও চোখে পড়েনি, সেটাও তো আমার কামাই। আল্লাহ দ্রুত হিসাব নেন। তাঁকে কিছু খুঁজে দেখতে হয় না, তাঁর কাছে কিছু হারায়ও না। তাহলে সেখানে আমি কী পেতে চাই? আর আজও কোনটা শুধরে নেওয়ার সময় আছে?",
+    "pointsEn": [
+      "If today alone were counted, what would I be glad to have earned, and what would I wish I had not?",
+      "Is there someone I wronged who has stopped asking me about it, though the matter was never settled?",
+      "When I think of every soul being repaid, whose face comes to mind first, mine or someone else's?",
+      "What hurt can I stop carrying alone, knowing that Allah has not lost count of it?",
+      "What have I done that I have half forgotten, and would rather remember now than be reminded of then?"
+    ],
+    "pointsBn": [
+      "শুধু আজকের দিনটার হিসাব হলে কোন কামাই দেখে আমি খুশি হতাম, আর কোনটা দেখে মনে হতো, না করলেই ভালো ছিল?",
+      "এমন কেউ কি আছে যার উপর আমি অন্যায় করেছি, সে এখন আর কিছু বলে না, কিন্তু ব্যাপারটা কখনো মেটানো হয়নি?",
+      "প্রত্যেকে প্রতিদান পাবে, কথাটা ভাবলে প্রথমে কার মুখ মনে আসে? আমার, না অন্য কারও?",
+      "কোন কষ্টটা আমি আর একা বয়ে না বেড়ালেও পারি, যেহেতু আল্লাহর হিসাব থেকে তা হারায়নি?",
+      "আমার কোন কাজটা আমি প্রায় ভুলেই গেছি, অথচ সেদিন মনে করিয়ে দেওয়ার চেয়ে আজ নিজে মনে করাই ভালো?"
+    ],
+    "lessonEn": "Take your own account tonight and settle what you owe, because every soul will be repaid for what it earned, and nothing you did or suffered is lost with Allah.",
+    "lessonBn": "আজ রাতেই নিজের হিসাব নিন, কারও পাওনা থাকলে মিটিয়ে দিন। প্রত্যেকে তার কামাইয়ের প্রতিদান পাবে, আর আপনি যা করেছেন বা সয়েছেন, তার কিছুই আল্লাহর কাছে হারায় না।"
   }
 };
 
