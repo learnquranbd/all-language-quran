@@ -18307,6 +18307,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:161": {
+    "sections": [
+      {
+        "h": {
+          "en": "Said Aloud, by Command",
+          "bn": "আদেশ পেয়ে বলা কথা"
+        },
+        "p": [
+          {
+            "en": "Qul innani hadani rabbi: say, indeed my Lord has guided me. At-Tabari names the listeners: Muhammad ﷺ is to say it to those who set up idols and images as equals to their Lord. Al-Muyassar hears the same audience, these idolaters. As-Sa'di puts the weight on the speaking itself. Allah commands His Prophet ﷺ to say and to make public what he stands on, guidance to the straight path. Ibn Kathir calls it news of a favour: he is to tell people how Allah blessed him with that guidance.",
+            "bn": "কুল ইন্নানী হাদানী রাব্বী: বলুন, আমার রব আমাকে পথ দেখিয়েছেন। কাদের বলতে হবে, তাবারী তা জানিয়ে দেন। যারা মূর্তি ও প্রতিমাকে নিজেদের রবের সমান বানায়, মুহাম্মাদ ﷺ কথাটা বলবেন তাদের। মুয়াসসারেও শ্রোতা এই মুশরিকরাই। সা'দী জোর দেন বলার কাজটার উপর। সরল পথের যে হিদায়াতের উপর নবী ﷺ আছেন, আল্লাহ তাঁকে তা বলতে ও প্রকাশ্যে ঘোষণা করতে আদেশ দিচ্ছেন। ইবন কাসীরের কাছে এ এক নিয়ামতের খবর: এই হিদায়াত দিয়ে আল্লাহ তাঁকে কী অনুগ্রহ করেছেন, মানুষকে তা জানাতে হবে।"
+          },
+          {
+            "en": "Why here? Al-Qurtubi links it to what came just before. Allah had made clear that the disbelievers split apart, and now He makes clear that He guided His Prophet ﷺ to the upright religion, the religion of Ibrahim (AS). Ma'arif al-Qur'an makes the same join on a wider scale: people had altered the true religion by adding and by taking away, and had broken into factions, and the three verses that begin here give its authentic profile. The splitting belongs to the reflection on 6:159. What follows it is one man, one Lord and one road.",
+            "bn": "কথাটা এখানে কেন? কুরতুবী একে জোড়েন ঠিক আগের আলোচনার সঙ্গে। কাফিররা ভাগ ভাগ হয়ে গেছে, আল্লাহ তা স্পষ্ট করেছেন। এবার স্পষ্ট করছেন, তাঁর নবী ﷺ-কে তিনি দেখিয়েছেন সোজা দ্বীন, ইবরাহীম (আঃ)-এর দ্বীন। মাআরিফুল কুরআন একই সম্পর্ক দেখায় আরও বড় পরিসরে। মানুষ বাড়িয়ে-কমিয়ে সত্য দ্বীনকে বদলে ফেলেছিল, ভাগ হয়েছিল দলে দলে। এখান থেকে তিনটি আয়াত সেই দ্বীনের আসল পরিচয় তুলে ধরে। ভাগ হওয়ার কথা ৬:১৫৯ আয়াতের আলোচনায় আছে। তার পরে আসে একজন মানুষ, একজন রব আর একটি পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Road He Built",
+          "bn": "নিজের বানানো পথ নয়"
+        },
+        "p": [
+          {
+            "en": "Look at who does the guiding. Ma'arif al-Qur'an finds a hint in the clause: the Prophet ﷺ has not taken this path as his opponents took theirs, prompted by their own ideas or under the weight of ancestral custom. His Lord directed him to it. It pauses on the word rabb too, Him who nurtures and cares in every condition, and hears in it that guiding is what His kindness calls for. It adds that those who look for guidance will have it from Him.",
+            "bn": "পথটা কে দেখালেন, সেদিকে তাকান। মাআরিফুল কুরআন বাক্যটিতে এক ইশারা পায়। বিরোধীরা চলত নিজেদের ধারণার টানে, কিংবা বাপ-দাদার প্রথার চাপে। নবী ﷺ এ পথ সেভাবে ধরেননি, তাঁর রব তাঁকে এ পথে এনেছেন। 'রব' শব্দটির সামনেও এ তাফসীর থামে। রব তিনি, যিনি সব অবস্থায় লালন করেন, যত্ন নেন। তাই পথ দেখানো তাঁর দয়ারই দাবি। এর সঙ্গে সে যোগ করে, যারা হিদায়াত খোঁজে, তারা তাঁর কাছ থেকে তা পাবে।"
+          },
+          {
+            "en": "At-Tabari's paraphrase has two verbs where the verse has one. My Lord directed me to the upright way, he writes, and then: fa-waffaqani lahu, so He granted me success in it. Being shown the road is one gift, and being carried along it is another. The way itself he describes as the religion of Allah with which He sent him, the submitting hanifiyya. Al-Muyassar says where such a road goes: it is the upright way that leads to His Garden, and it is the religion of Islam.",
+            "bn": "আয়াতে ক্রিয়া একটি, তাবারীর ব্যাখ্যায় দুটি। তিনি লেখেন, আমার রব আমাকে সোজা পথের দিশা দিয়েছেন। তারপর যোগ করেন: 'ফাওয়াফফাকানী লাহু', আর তিনি আমাকে তাতে চলার তাওফীক দিয়েছেন। পথ চিনিয়ে দেওয়া এক নিয়ামত, সেই পথে চালিয়ে নেওয়া আরেক নিয়ামত। পথটির পরিচয় তিনি দেন এভাবে: এ আল্লাহর সেই দ্বীন, যা দিয়ে তিনি নবীকে পাঠিয়েছেন, আত্মসমর্পণের হানীফিয়্যা। এ পথ কোথায় যায়, তা বলে মুয়াসসার: এ সেই সোজা পথ, যা তাঁর জান্নাতে পৌঁছে দেয়, আর তা ইসলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qiyam, Also Read Qayyim",
+          "bn": "কিয়াম, আবার কায়্যিম"
+        },
+        "p": [
+          {
+            "en": "Dinan qiyaman: an upright religion. The second word is recited in two ways. Al-Baghawi says the people of Kufa and of Sham read qiyaman, with a light ya, and the others qayyiman, with the ya doubled. At-Tabari gives qayyiman to most reciters of Madinah and some of Basra, who matched it to ad-din al-qayyim in 9:36, 12:40 and 30:30. He calls both readings well known and one in meaning, so whoever recites either is right, though he likes qayyiman more, as the purer and better known form.",
+            "bn": "দীনান কিয়ামান: সোজা, সুপ্রতিষ্ঠিত দ্বীন। দ্বিতীয় শব্দটি পড়া হয় দুইভাবে। বাগাভী জানান, কূফা ও শামের লোকেরা পড়েন 'কিয়ামান', হালকা ইয়া দিয়ে। বাকিরা পড়েন 'কায়্যিমান', ইয়াতে তাশদীদ দিয়ে। তাবারীর হিসাবে মদীনার অধিকাংশ কারী আর বসরার কেউ কেউ পড়েন 'কায়্যিমান'। তাঁরা একে মিলিয়েছেন ৯:৩৬, ১২:৪০ ও ৩০:৩০ আয়াতের 'আদ-দীনুল কায়্যিম'-এর সঙ্গে। তাবারীর মতে দুটি কিরাআতই প্রসিদ্ধ, অর্থও একই, তাই যিনি যেটিই পড়ুন, তিনি ঠিক। তবে তাঁর বেশি পছন্দ 'কায়্যিমান', কারণ সেটি বেশি বিশুদ্ধ ও বেশি পরিচিত রূপ।"
+          },
+          {
+            "en": "What does it say about the religion? At-Tabari glosses it as straight, and al-Qurtubi as straight with no crookedness in it. Ibn Kathir chooses standing and firm, qa'iman thabitan. Al-Qurtubi explains the lighter form as a verbal noun used to describe, as if the religion were uprightness itself. Ma'arif al-Qur'an follows that form to its root, standing established on a strong foundation: a religion on God-sent basics, and not a compendium of someone's personal ideas. Al-Muyassar turns the standing outward, calling it the religion that upholds the affairs of this world and the next.",
+            "bn": "শব্দটি দ্বীন সম্পর্কে কী বলে? তাবারীর অর্থ: সোজা। কুরতুবীর অর্থ: সোজা, যাতে কোনো বক্রতা নেই। ইবন কাসীর বেছে নেন 'কাইমান সাবিতান', দাঁড়ানো ও অটল। হালকা রূপটিকে কুরতুবী বলেন ক্রিয়ামূল, যা এখানে গুণ বোঝাতে এসেছে। যেন দ্বীনটা নিজেই সোজা হয়ে থাকার নাম। মাআরিফুল কুরআন এই রূপ ধরেই মূলে যায়: মজবুত ভিতের উপর দাঁড়িয়ে থাকা। এ দ্বীনের ভিত আল্লাহর দেওয়া, কারও ব্যক্তিগত ধারণার সংকলন এ নয়। মুয়াসসার দাঁড়ানোর অর্থকে বাইরের দিকে ছড়িয়ে দেয়: এ দ্বীন দুনিয়া ও আখিরাতের কাজকে দাঁড় করিয়ে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hunting for the Missing Verb",
+          "bn": "উহ্য ক্রিয়ার খোঁজে"
+        },
+        "p": [
+          {
+            "en": "Dinan stands in the accusative, and nothing on the page plainly puts it there, so the grammarians went looking for a verb. At-Tabari supplies one from the servant's side: my Lord guided me to an upright religion, and I was guided, ihtadaytu. Some Basran grammarians, he reports, supplied another. When the Prophet ﷺ said that his Lord had guided him, he had told us that he came to know something, so the sense runs on: I came to know an upright religion, the way of Ibrahim (AS).",
+            "bn": "'দীনান' শব্দটি যবর নিয়ে আছে, অথচ কে তাকে যবর দিল তা বাক্যে সোজাসুজি দেখা যায় না। তাই ব্যাকরণবিদেরা একটি ক্রিয়া খুঁজেছেন। তাবারী ক্রিয়াটি নেন বান্দার দিক থেকে: আমার রব আমাকে সোজা দ্বীনের পথ দেখালেন, আর আমি পথ পেলাম, 'ইহতাদাইতু'। তিনি জানান, বসরার কিছু ব্যাকরণবিদ অন্য ক্রিয়া ধরেছেন। রব পথ দেখিয়েছেন বলার মধ্যেই নবী ﷺ জানিয়ে দিলেন যে তিনি কিছু চিনেছেন। তাই অর্থটা এগোয় এভাবে: আমি চিনেছি সোজা এক দ্বীন, ইবরাহীম (আঃ)-এর পথ।"
+          },
+          {
+            "en": "Al-Qurtubi collects more. Qutrub takes dinan as a state, al-Akhfash as the object of guided me. Others read guided me as made me know. It may also stand in place of the path itself: He guided me to a straight path, a religion. Or a command is understood, follow a religion, know a religion. Al-Qurtubi chooses none of them. Laid side by side, and this remark is ours, they describe the whole traffic of guidance: a Lord who shows and teaches, a servant who knows and accepts, and a call for others to follow.",
+            "bn": "কুরতুবী আরও কয়েকটি মত জড়ো করেন। কুতরুব 'দীনান'-কে ধরেন অবস্থা হিসেবে, আখফাশ ধরেন 'পথ দেখিয়েছেন' ক্রিয়ার কর্ম হিসেবে। কেউ বলেন, এখানে পথ দেখানো মানে চিনিয়ে দেওয়া। আবার শব্দটি পথেরই জায়গায় বসতে পারে: তিনি আমাকে দেখিয়েছেন সরল পথ, মানে এক দ্বীন। কিংবা একটি আদেশ উহ্য আছে: এক দ্বীন অনুসরণ করো, এক দ্বীন চিনে নাও। কুরতুবী কোনোটিকে বেছে নেন না। পাশাপাশি রাখলে, আর এ কথাটা আমাদের, হিদায়াতের গোটা ছবি ফুটে ওঠে। রব দেখান ও শেখান, বান্দা চেনে ও মেনে নেয়, আর অন্যদেরও চলার ডাক আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Ibrahim Is Named",
+          "bn": "ইবরাহীমের নাম কেন"
+        },
+        "p": [
+          {
+            "en": "Millata Ibrahim: the way of Ibrahim (AS). Ma'arif al-Qur'an says this is no strange new religion; it has been the religion of all the past prophets. So why one name? Because, it answers, the groups of that time, however far apart, all honoured him: the Jews, the Christians and the idolaters of Arabia. It recalls 2:124, where Allah makes him an imam for the people. As-Sa'di says the same of the prophets and messengers, and singles out Ibrahim as the imam of the hunafa' and the father of the prophets sent after his death.",
+            "bn": "মিল্লাতা ইবরাহীম: ইবরাহীম (আঃ)-এর পথ। মাআরিফুল কুরআন বলে, এ কোনো অচেনা নতুন দ্বীন নয়। আগের সব নবীর দ্বীন এটাই ছিল। তবে একটিমাত্র নাম কেন? উত্তরে সে বলে, সে যুগের দলগুলোর মধ্যে যত দূরত্বই থাক, তাঁকে সম্মান করত সবাই: ইহুদি, খ্রিস্টান, আরবের মুশরিক। এ তাফসীর মনে করায় ২:১২৪ আয়াত, যেখানে আল্লাহ তাঁকে মানুষের ইমাম বানান। সা'দীও একে বলেন নবী-রাসূলদের দ্বীন। তাঁদের মধ্যে আলাদা করে নেন ইবরাহীমকে, যিনি হানীফদের ইমাম আর তাঁর মৃত্যুর পরে আসা নবীদের পিতা।"
+          },
+          {
+            "en": "Hanifan: at-Tabari here says straight, and refers the reader back to al-Baqarah for the rest. As-Sa'di takes the leaning side of the word: a religion that inclines away from every religion that is not straight. To whom does it belong? Az-Zajjaj, in al-Qurtubi, makes it the state of Ibrahim himself; 'Ali ibn Sulayman reads it with an unspoken I mean. The older readings of hanif, and how at-Tabari tested them, are told in the reflection on 2:135 to 2:138, and 16:120 has more on the word.",
+            "bn": "হানীফান: তাবারী এখানে অর্থ করেন সোজা, আর বাকি আলোচনার জন্য পাঠককে ফেরত পাঠান সূরা বাকারায়। সা'দী ধরেন শব্দটির ঝোঁকার দিক: এমন দ্বীন, যা সোজা নয় এমন সব দ্বীন থেকে সরে এসেছে। শব্দটি কার পরিচয়? কুরতুবীর বর্ণনায় যাজ্জাজ একে বলেন স্বয়ং ইবরাহীমের অবস্থা। আলী ইবন সুলাইমান এর আগে একটি উহ্য 'আমি বোঝাতে চাইছি' ধরেন। হানীফের পুরোনো ব্যাখ্যাগুলো আর তাবারী সেগুলো কীভাবে যাচাই করেছেন, তা আছে ২:১৩৫ থেকে ২:১৩৮ আয়াতের আলোচনায়। শব্দটি নিয়ে আরও কথা আছে ১৬:১২০ আয়াতে।"
+          },
+          {
+            "en": "In that earlier passage at-Tabari raises a question that fits this verse as well. Were the prophets before Ibrahim, and their followers, not upright too? Yes, he answers, every one of them was hanif, obedient to Allah. But Allah made none of them an imam for all who would come after until the Hour, as He made Ibrahim, in the rites of the Hajj, in circumcision and in other laws of Islam. So the name marks a road that was still to be walked, and this verse shows the last Messenger ﷺ saying that he walks it.",
+            "bn": "সূরা বাকারার সেই আলোচনায় তাবারী একটি প্রশ্ন তোলেন, যা এ আয়াতেও খাটে। ইবরাহীমের আগের নবীরা আর তাঁদের অনুসারীরাও কি সোজা পথে ছিলেন না? তিনি বলেন, ছিলেন। তাঁরা প্রত্যেকেই ছিলেন হানীফ, আল্লাহর অনুগত। তবে কিয়ামত পর্যন্ত পরের সব মানুষের জন্য ইমাম আল্লাহ তাঁদের কাউকে করেননি, যেমন করেছেন ইবরাহীমকে: হজের নিয়মে, খতনায়, ইসলামের আরও নানা বিধানে। তাই নামটি এমন এক পথের চিহ্ন, যে পথে চলা তখনো বাকি। আর এ আয়াতে শেষ রাসূল ﷺ বলছেন, তিনি সেই পথেই চলছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Following Without Ranking Lower",
+          "bn": "অনুসরণে মর্যাদা কমে না"
+        },
+        "p": [
+          {
+            "en": "If the Prophet ﷺ is on the way of Ibrahim (AS), is Ibrahim more complete in it? Ibn Kathir says that does not follow. He sets 2:130, 22:78 and 16:120 to 16:123 beside this verse, the last of them a plain command to follow that way. Then he explains: the Prophet ﷺ stood by it magnificently, and it was perfected for him as it had been for no one before. That is why he is the seal of the prophets and holds the praised station, for which all creation will turn to him, even Ibrahim, the close friend of Allah.",
+            "bn": "নবী ﷺ যদি ইবরাহীম (আঃ)-এর পথে থাকেন, তবে সে পথে ইবরাহীমই কি বেশি পূর্ণ? ইবন কাসীর বলেন, এমনটা মোটেই জরুরি নয়। এ আয়াতের পাশে তিনি রাখেন ২:১৩০, ২২:৭৮ আর ১৬:১২০ থেকে ১৬:১২৩। শেষেরটিতে সে পথ অনুসরণের সরাসরি আদেশ আছে। তারপর তিনি বুঝিয়ে দেন, নবী ﷺ এ দ্বীন কায়েম করেছেন অসাধারণভাবে। তাঁর জন্য তা এমনভাবে পূর্ণ করা হয়েছে, যেমনটা আগে কারও বেলায় হয়নি। এ জন্যই তিনি শেষ নবী, আর প্রশংসিত মর্যাদার অধিকারী। সেদিন সব সৃষ্টি তাঁর দিকে ছুটবে, এমনকি আল্লাহর খলীল ইবরাহীমও।"
+          },
+          {
+            "en": "In what does he follow him? On 16:123 al-Qurtubi lists the answers. Ibn 'Umar (RA): in the rites of the Hajj. At-Tabari: in disowning idols and being adorned with Islam. Some jurists: in his whole way, except what he was told to leave. Al-Qurtubi himself judges it sound that the following is in the beliefs of the religion and not in its branches, citing 5:48. He adds that the more excellent may follow the less excellent with no loss to himself, for the Prophet ﷺ is the best of the prophets and was told in 6:90 to follow their guidance.",
+            "bn": "তিনি কোন বিষয়ে ইবরাহীমের অনুসরণ করেন? ১৬:১২৩ আয়াতে কুরতুবী উত্তরগুলো সাজিয়ে দেন। ইবন উমর (রাঃ) বলেন, হজের নিয়মে। তাবারী বলেন, মূর্তি থেকে সম্পর্ক ছিন্ন করায় আর ইসলামে সজ্জিত হওয়ায়। কোনো কোনো ফকীহ বলেন, তাঁর গোটা পথেই, শুধু যা ছাড়তে বলা হয়েছে তা বাদে। কুরতুবী নিজে সঠিক বলেন এই মতকে: অনুসরণ দ্বীনের আকীদায়, শাখাগত বিধানে নয়। দলিল দেন ৫:৪৮ আয়াত। তিনি আরও বলেন, বেশি মর্যাদাবান কম মর্যাদাবানের অনুসরণ করলে তাঁর কোনো ক্ষতি নেই। কারণ নবী ﷺ নবীদের মধ্যে শ্রেষ্ঠ, তবু ৬:৯০ আয়াতে তাঁকে তাঁদের হিদায়াত অনুসরণ করতে বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room on a Straight Road",
+          "bn": "সোজা পথেও জায়গা আছে"
+        },
+        "p": [
+          {
+            "en": "Straight does not have to mean narrow. In 22:78, which Ibn Kathir quotes here, the way of father Ibrahim (AS) is named in the same breath as the promise that Allah placed no hardship in the religion. He then relays three narrations. One, through Ibn Mardawayh, is a morning remembrance that names this way; two, through Imam Ahmad, concern the ease of the hanifiyya. He gives no grading from either collector, so they are only mentioned here. The root of the last one, he notes, is in the two Sahihs.",
+            "bn": "সোজা মানেই সংকীর্ণ, এমন নয়। ইবন কাসীর এখানে ২২:৭৮ আয়াত আনেন। সেখানে পিতা ইবরাহীম (আঃ)-এর পথের নাম আসে এই কথার সঙ্গে সঙ্গেই যে, আল্লাহ দ্বীনে কোনো কষ্ট চাপাননি। এরপর তিনি তিনটি বর্ণনা আনেন। একটি ইবন মারদুওয়াইহের সূত্রে, সকালের এক যিকির, যাতে এ পথের নাম আছে। বাকি দুটি ইমাম আহমাদের সূত্রে, বিষয় হানীফিয়্যার সহজতা। দুই সংকলকের কারও কোনো মান তিনি উল্লেখ করেন না, তাই এখানে শুধু এটুকুই বলা হলো। শেষটির মূল ঘটনা, তিনি জানান, দুই সহীহ গ্রন্থে আছে।"
+          },
+          {
+            "en": "That root is a small scene between husband and wife. In Muslim (892), 'A'isha (RA) says: \"Some Abyssinians came, leaping in play, on a day of 'Id in the mosque. The Prophet ﷺ called me, and I put my head on his shoulder and began to watch their play, until it was I who turned away from looking at them\" (our translation). It is not a report about this verse. Yet the man told to announce a straight path called his wife to watch a feast-day game, and it was she who decided when she had seen enough.",
+            "bn": "মূল ঘটনাটি স্বামী-স্ত্রীর ছোট্ট এক দৃশ্য। মুসলিমে (৮৯২) আয়েশা (রাঃ) বলেন: \"এক ঈদের দিনে কিছু হাবশি মসজিদে এসে লাফিয়ে লাফিয়ে খেলা দেখাচ্ছিল। নবী ﷺ আমাকে ডাকলেন। আমি তাঁর কাঁধে মাথা রেখে তাদের খেলা দেখতে লাগলাম। শেষে আমিই তাদের দিক থেকে চোখ ফিরিয়ে নিলাম\" (আমাদের অনুবাদ)। বর্ণনাটি এ আয়াত সম্পর্কে নয়। তবু ভাবুন, সোজা পথের ঘোষণা দিতে যাঁকে বলা হলো, তিনিই ঈদের দিনের খেলা দেখতে স্ত্রীকে ডেকে নিলেন। আর কতক্ষণ দেখলে মন ভরবে, তা ঠিক করলেন স্ত্রী নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Was Never Part Of",
+          "bn": "যে দলে তিনি কখনো ছিলেন না"
+        },
+        "p": [
+          {
+            "en": "Wa-ma kana mina l-mushrikin: and he was not of those who associate others with Allah. At-Tabari says this is Ibrahim (AS), for he did not worship idols. Ma'arif al-Qur'an explains why the clause is needed. Each group tried to prove itself his loyal follower, and the verse reminds them what set him apart: he bowed to none but Allah. It calls this the greatest achievement of his life. Where else the Qur'an says this of him is gathered in the reflection on 16:120.",
+            "bn": "ওয়ামা কানা মিনাল মুশরিকীন: আর তিনি মুশরিকদের দলে ছিলেন না। তাবারী বলেন, কথাটা ইবরাহীম (আঃ)-কে নিয়ে, কারণ তিনি মূর্তিপূজারীদের কেউ ছিলেন না। বাক্যটির দরকার কেন, তা বোঝায় মাআরিফুল কুরআন। প্রতিটি দল প্রমাণ করতে চাইত, তারাই তাঁর খাঁটি অনুসারী। আয়াত মনে করিয়ে দেয়, কোন জিনিস তাঁকে আলাদা করেছিল: আল্লাহ ছাড়া কারও সামনে তিনি মাথা নত করেননি। এ তাফসীরের ভাষায় এটাই তাঁর জীবনের সবচেয়ে বড় অর্জন। কুরআন আর কোথায় কোথায় তাঁর সম্পর্কে এ কথা বলেছে, তা আছে ১৬:১২০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what one prophet was given and what another prophet was free of, and it was first said to the idolaters of Makkah. It licenses nothing against any living person or community, neither contempt nor harm, whether they are Jews, Christians or anyone else who honours Ibrahim. Nor does it let a Muslim rest on the name. At-Tabari's gloss turns on what Ibrahim did and did not worship, and that is a test each reader can only sit for himself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায় একজন নবী কী পেয়েছিলেন, আর আরেকজন নবী কী থেকে মুক্ত ছিলেন। প্রথমে তা বলা হয়েছিল মক্কার মুশরিকদের। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, না তাচ্ছিল্যের, না ক্ষতির। তারা ইহুদি হোক, খ্রিস্টান হোক, বা ইবরাহীমকে সম্মান করে এমন অন্য যে কেউ। শুধু নামের ভরসায় বসে থাকার সুযোগ মুসলিমকেও দেয় না। তাবারীর ব্যাখ্যা দাঁড়িয়ে আছে ইবরাহীম কার ইবাদত করেছেন আর কার করেননি, তার উপর। এ পরীক্ষা প্রত্যেক পাঠককে দিতে হয় নিজের হয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thanks Before Argument",
+          "bn": "তর্কের আগে শোকর"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di describes what the road holds: a balanced religion, with beliefs that benefit and deeds that are right, commanding all that is good and forbidding all that is ugly. A believer can begin where the verse begins. Before defending the way, say who showed it: my Lord has guided me. Then look for where I lean, in money, in temper, in wanting to be praised, and ask Him to set me straight. The next verse, 6:162, tells what such guidance asks for in return: prayer, sacrifice, living and dying, all for Allah.",
+            "bn": "এ পথে কী আছে, সা'দী তা বলেন: ভারসাম্যের দ্বীন, যাতে আছে উপকারী আকীদা ও নেক আমল, সব ভালো কাজের আদেশ আর সব মন্দ কাজের নিষেধ। আয়াত যেখানে শুরু, মুমিনও সেখান থেকেই শুরু করতে পারেন। পথের পক্ষে তর্ক করার আগে বলুন, পথটা কে দেখিয়েছেন: আমার রব আমাকে পথ দেখিয়েছেন। তারপর খুঁজে দেখুন, কোথায় হেলে আছি: টাকায়, রাগে, না প্রশংসার লোভে। তাঁর কাছেই চান, তিনি যেন সোজা করে দেন। এমন হিদায়াতের বিনিময়ে কী চাওয়া হয়, তা বলে পরের আয়াত ৬:১৬২: নামায, কুরবানি, জীবন ও মরণ, সবই আল্লাহর জন্য।"
+          }
+        ]
+      }
+    ]
+  },
   "6:162-163": {
     "sections": [
       {

@@ -77781,6 +77781,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah told us enough about the Fire to turn back from it, and left the rest unnamed; do not fill in what He left unsaid, but ask Him for shelter today.",
     "lessonBn": "জাহান্নাম থেকে ফিরে আসার জন্য যতটুকু জানা দরকার, আল্লাহ তা জানিয়েছেন, বাকিটার নাম বলেননি। তিনি যা বলেননি তা বানিয়ে ভরাট করবেন না, বরং আজই তাঁর কাছে আশ্রয় চান।"
+  },
+  "6:161": {
+    "reflectionEn": "The verse begins with say, and what the Prophet ﷺ is told to announce is something he was given: my Lord has guided me. He does not claim to have worked the road out for himself. Then he calls it by an old name, the way of Ibrahim, who leaned away from every false god and stood straight before one Lord. Many people were proud of that name. The verse meets them with one plain fact: he was never of those who gave Allah a partner. I may carry my religion as a family habit, or as an opinion I defend. Here it is a gift with a Giver. If I was guided, I have Someone to thank, and no reason to look down on anyone who is still searching.",
+    "reflectionBn": "আয়াতটি শুরু হয় 'বলুন' দিয়ে। নবী ﷺ-কে যা ঘোষণা করতে বলা হলো, তা তাঁকে দেওয়া এক নিয়ামতের কথা: আমার রব আমাকে পথ দেখিয়েছেন। পথটা নিজে খুঁজে বের করেছেন, এমন দাবি তিনি করেন না। তারপর পথটিকে তিনি ডাকেন পুরোনো এক নামে: ইবরাহীমের পথ। সব মিথ্যা উপাস্য থেকে মুখ ফিরিয়ে তিনি এক রবের সামনে সোজা হয়ে দাঁড়িয়েছিলেন। এ নাম নিয়ে গর্ব করত অনেকেই। আয়াত তাদের সামনে রাখে একটিমাত্র সোজা কথা: আল্লাহর সঙ্গে যারা শরিক করে, তিনি কখনো তাদের দলে ছিলেন না। আমার কাছে দ্বীন হয়তো পরিবারের অভ্যাস, কিংবা তর্কে জেতার মতো একটা মত। এখানে দ্বীন এক উপহার, যার একজন দাতা আছেন। আমি যদি পথ পেয়ে থাকি, তবে শোকর জানানোর একজন আছেন। আর যে এখনো খুঁজছে, তাকে ছোট করে দেখার কোনো কারণ নেই।",
+    "pointsEn": [
+      "When I speak about my faith, do I speak of something I was given, or of something I am proud to have chosen?",
+      "Which part of my religion do I keep only because my family kept it, and have never thanked Allah for?",
+      "Where in my life am I leaning a little, when I know which way is straight?",
+      "Is there anything, such as money, approval or a person, that I quietly treat as if it shared Allah's place?",
+      "How do I look at someone who is still searching for the way, with contempt or with a prayer?"
+    ],
+    "pointsBn": [
+      "নিজের ঈমানের কথা বলার সময় আমি কি পাওয়া উপহারের কথা বলি, নাকি নিজের বেছে নেওয়ার গর্ব করি?",
+      "দ্বীনের কোন অংশটা আমি মানি শুধু পরিবারে চলে আসছে বলে, অথচ তার জন্য আল্লাহর শোকর কখনো করিনি?",
+      "কোন পথটা সোজা তা জেনেও জীবনের কোন জায়গায় আমি একটু একটু করে হেলে পড়ছি?",
+      "টাকা, মানুষের বাহবা বা কোনো মানুষ, এমন কিছু কি আছে যাকে আমি চুপচাপ আল্লাহর জায়গায় ভাগ বসাতে দিই?",
+      "যে এখনো পথ খুঁজছে, তার দিকে আমি কীভাবে তাকাই: তাচ্ছিল্য নিয়ে, নাকি দোয়া নিয়ে?"
+    ],
+    "lessonEn": "Speak of your faith as guidance your Lord gave you, stand straight on it as Ibrahim did, and let nothing share the place that belongs to Allah alone.",
+    "lessonBn": "নিজের ঈমানকে রবের দেওয়া হিদায়াত বলে জানুন, ইবরাহীমের মতো তার উপর সোজা হয়ে দাঁড়ান, আর যে জায়গা শুধু আল্লাহর, সেখানে কিছুকেই ভাগ বসাতে দেবেন না।"
   }
 };
 
