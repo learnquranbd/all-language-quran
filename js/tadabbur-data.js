@@ -73923,6 +73923,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Having no strength of your own is not a disgrace. Say it honestly, turn to Allah, the strongest support, and be a support for someone who has none.",
     "lessonBn": "নিজের শক্তি না থাকা লজ্জার কিছু নয়। অকপটে তা স্বীকার করুন, সবচেয়ে মজবুত আশ্রয় আল্লাহর দিকে ফিরুন, আর যার কেউ নেই তার ভরসা হয়ে দাঁড়ান।"
+  },
+  "13:7": {
+    "reflectionEn": "They had just been shown the raised sky, the rivers, the fruit, the night drawn over the day. Then they asked why no sign had come down. The reply does not argue. It tells the Messenger ﷺ what his work is: you are only a warner, and for every people there is a guide. There is relief in that. Whoever speaks the truth has a task that can be finished, and opening a heart was never part of it. There is a question in it too. Every people walks behind someone. A voice, a teacher, a habit or a crowd is always a few steps ahead of me, and I go where it goes. Who is in front of me today? And who has begun to walk behind me?",
+    "reflectionBn": "একটু আগেই তাদের সামনে তুলে ধরা হয়েছে উঁচু আকাশ, নদী, ফল, দিনের উপর নেমে আসা রাত। তারপরও তাদের প্রশ্ন, কোনো নিদর্শন নামল না কেন? জবাবে কোনো তর্ক নেই। রাসূল ﷺ-কে শুধু জানিয়ে দেওয়া হল তাঁর কাজ কোনটা: আপনি তো কেবল সতর্ককারী, আর প্রত্যেক কওমেরই আছে পথ দেখানোর কেউ। কথাটায় স্বস্তি আছে। যে সত্য কথা বলে, তার কাজের একটা শেষ আছে। কারও অন্তর খুলে দেওয়া সে কাজের অংশ ছিল না কখনোই। আবার একটা প্রশ্নও আছে। প্রত্যেক কওমই কারও না কারও পেছনে হাঁটে। কোনো কণ্ঠ, কোনো শিক্ষক, কোনো অভ্যাস বা ভিড় সব সময় আমার কয়েক কদম আগে থাকে, আর সে যেদিকে যায় আমিও সেদিকে যাই। আজ আমার সামনে কে? আর আমার পেছনে কে হাঁটতে শুরু করেছে?",
+    "pointsEn": [
+      "Whose voice do I hear most in a week, and where has it been leading me?",
+      "When I ask for more proof, am I looking for the truth or for a reason to put off my answer?",
+      "Is there someone whose heart I have been trying to force open, when my part was only to tell them kindly and clearly?",
+      "Who walks a few steps behind me, and what would they learn if they copied my last seven days?",
+      "What good thing do I know the way to, that I could point someone towards today?"
+    ],
+    "pointsBn": [
+      "সপ্তাহজুড়ে কার কথা আমি সবচেয়ে বেশি শুনি? সে আমাকে কোন দিকে নিয়ে যাচ্ছে?",
+      "আরও প্রমাণ চাই যখন, তখন কি সত্যটা খুঁজি, নাকি সাড়া দেওয়াটা পিছিয়ে দেওয়ার অজুহাত খুঁজি?",
+      "এমন কেউ কি আছে, যার অন্তর আমি জোর করে খুলতে চাইছি, অথচ আমার কাজ ছিল শুধু নরম করে, পরিষ্কার করে কথাটা বলা?",
+      "আমার কয়েক কদম পেছনে কে হাঁটছে? আমার গত সাত দিন হুবহু নকল করলে সে কী শিখত?",
+      "কোন ভালো জিনিসের পথ আমার জানা আছে, যা আজই কাউকে দেখিয়ে দিতে পারি?"
+    ],
+    "lessonEn": "Tell the truth clearly and kindly and leave hearts to Allah; then look at who is walking in front of you, and at who is following behind.",
+    "lessonBn": "সত্য কথাটা পরিষ্কার করে, নরম করে বলুন, আর অন্তরের ভার আল্লাহর উপর ছেড়ে দিন। তারপর দেখুন আপনার সামনে কে হাঁটছে, আর পেছনে কে আসছে।"
   }
 };
 

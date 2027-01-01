@@ -923,6 +923,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Word They Had Just Heard",
+          "bn": "যে শব্দ কানে বাজছিল"
+        },
+        "p": [
+          {
+            "en": "In each of its first four verses the surah has already used the word aya, sign. 13:1 speaks of the ayat of the Book. 13:2 says that Allah details the signs. 13:3 closes on signs for people who reflect, and 13:4 on signs for people who reason. The sky, the rivers, the fruit and the nightfall have all been named. Then comes wa-yaqulu lladhina kafaru: and those who disbelieve say, why has a sign not been sent down to him from his Lord? That count is this reflection's own.",
+            "bn": "সূরার প্রথম চারটি আয়াতের প্রতিটিতেই আয়াত, অর্থাৎ নিদর্শন, শব্দটি এসে গেছে। ১৩:১-এ কিতাবের আয়াতের কথা। ১৩:২-এ আছে, আল্লাহ নিদর্শনগুলো খুলে খুলে বলেন। ১৩:৩ শেষ হয় চিন্তাশীলদের জন্য নিদর্শনের কথায়, আর ১৩:৪ বুদ্ধি খাটানো মানুষের জন্য নিদর্শনের কথায়। আকাশ, নদী, ফল, রাতের নেমে আসা, সবই বলা হয়ে গেছে। তারপর আসে ওয়া ইয়াকূলুল্লাযীনা কাফারূ: আর কাফিররা বলে, তার রবের কাছ থেকে তার উপর একটা নিদর্শন নামল না কেন? গোনাটা এ লেখার নিজের।"
+          },
+          {
+            "en": "It is also the third saying or demand of the deniers in a row. In 13:5 they asked whether dust could become a new creation. In 13:6 they wanted the punishment hurried. Now they want a wonder. Ma'arif al-Qur'an takes these three verses together as the answer to the doubts of those who denied prophethood, and says that 13:8 then returns to the surah's main theme, the oneness of Allah. In Arabic the verse is fifteen words long. The demand takes nine of them, and the reply needs only six.",
+            "bn": "অস্বীকারকারীদের কথা বা দাবি হিসেবে এটি পরপর তৃতীয়। ১৩:৫-এ তাদের প্রশ্ন ছিল, মাটি হয়ে যাওয়ার পর আবার কি নতুন সৃষ্টি হবে? ১৩:৬-এ তারা চেয়েছিল শাস্তি তাড়াতাড়ি আসুক। এবার চায় অলৌকিক কিছু। মাআরিফুল কুরআন এই তিনটি আয়াতকে একসঙ্গে ধরে নবুওয়াত অস্বীকারকারীদের সন্দেহের জবাব হিসেবে। তার কথায়, ১৩:৮ থেকে আলোচনা আবার ফেরে সূরার মূল বিষয়ে, আল্লাহর একত্বে। আরবিতে আয়াতটি পনেরো শব্দের। দাবিতেই গেছে নয়টি, জবাবে লেগেছে মাত্র ছয়টি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Treasure, a Staff, Green Meadows",
+          "bn": "ধনভাণ্ডার, লাঠি, সবুজ প্রান্তর"
+        },
+        "p": [
+          {
+            "en": "Lawla here means halla, why not, say at-Tabari, al-Qurtubi and the Muyassar. At-Tabari and al-Baghawi explain the sign they wanted in almost the same words: a mark and a proof of his prophethood. The speakers, for at-Tabari, are disbelievers from the Prophet's own people. Qatada, in his report, calls them the idolaters of the Arabs, and the Muyassar names the disbelievers of Makka.",
+            "bn": "তাবারী, কুরতুবী ও মুয়াসসারের মতে এখানে লাওলা মানে হাল্লা, অর্থাৎ কেন নয়। কেমন নিদর্শন তারা চেয়েছিল, তা বোঝাতে তাবারী ও বাগাভীর ভাষা প্রায় এক: তাঁর নবুওয়াতের পক্ষে চিহ্ন আর প্রমাণ। কথাটা কাদের? তাবারী বলেন, নবী ﷺ-এর নিজের কওমের কাফিরদের। তাঁর আনা বর্ণনায় কাতাদা বলেন আরবের মুশরিকদের কথা, আর মুয়াসসার নাম নেয় মক্কার কাফিরদের।"
+          },
+          {
+            "en": "What kind of sign did they have in mind? At-Tabari quotes 11:12, where they ask for a treasure sent down to him or an angel to come with him. Ibn Kathir says they wanted what the earlier messengers had been sent with, and recalls their demand that as-Safa be turned to gold and the mountains cleared away for meadows and rivers. The Muyassar names the staff of Musa (AS) and the she-camel of Salih (AS). Ibn Kathir then cites 17:59, that earlier peoples had denied the signs they were given. The reflection on that verse tells that story.",
+            "bn": "ঠিক কী ধরনের নিদর্শন তাদের মাথায় ছিল? তাবারী ১১:১২ আয়াত আনেন, যেখানে তারা চায় তাঁর উপর ধনভাণ্ডার নামুক, কিংবা সঙ্গে একজন ফেরেশতা আসুক। ইবন কাসীর বলেন, আগের রাসূলদের সঙ্গে যা পাঠানো হয়েছিল, তারা তেমন কিছু চাইছিল। তিনি মনে করিয়ে দেন তাদের আরেক দাবি: সাফা পাহাড় সোনা হয়ে যাক, আর পাহাড় সরে গিয়ে সেখানে হোক সবুজ প্রান্তর আর নদী। মুয়াসসার নাম নেয় মূসা (আঃ)-এর লাঠি আর সালিহ (আঃ)-এর উটনীর। এরপর ইবন কাসীর ১৭:৫৯ আয়াত উদ্ধৃত করেন: আগের লোকেরা পাওয়া নিদর্শনকেও অস্বীকার করেছিল। সে ঘটনা আছে ওই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked So as Not to Answer",
+          "bn": "সাড়া না দেওয়ার ওজর"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di looks at what the demand was for. They made this saying, he writes, an excuse for not responding to the Messenger ﷺ. Yet Allah had already supported him with clear proofs, not hidden from people of understanding, and through them whoever seeks the truth is guided. His judgement is severe, and he gives the reason. Had any sign at all come, whoever made it would not have believed or submitted, because what held him back was never a lack of evidence. It was the wish of his own self and the following of his desires.",
+            "bn": "সা'দী দেখেন, দাবিটা আসলে কোন কাজে লাগছিল। তিনি লেখেন, রাসূল ﷺ-এর ডাকে সাড়া না দেওয়ার ওজর হিসেবেই তারা কথাটা দাঁড় করিয়েছিল। অথচ আল্লাহ তাঁকে আগেই স্পষ্ট প্রমাণ দিয়ে শক্তিশালী করেছেন। বুদ্ধিমান কারও কাছে তা গোপন নয়, আর সত্য যে চায়, সে এসব প্রমাণেই পথ পায়। তাঁর রায় কঠোর, কারণটাও তিনি বলে দেন। যেকোনো নিদর্শন এলেও এ দাবিদার ঈমান আনত না, মেনেও নিত না। প্রমাণের অভাব তাকে আটকে রাখেনি। আটকে রেখেছিল নিজের খেয়াল আর প্রবৃত্তির পেছনে ছোটা।"
+          },
+          {
+            "en": "Ibn Kathir likewise says they spoke out of disbelief and obstinacy. These are judgements on particular people, the idolaters who made this demand, and Allah knew what was in them. The verse licenses nothing against any living person or community. A neighbour who doubts, a student who asks for proof, someone in grief who asks where Allah is: none of them should have this verse thrown at them. As-Sa'di's own sentence leaves room for them, since the proofs guide whoever seeks the truth. The same demand returns in 13:27, and the reply there speaks of Allah guiding whoever turns back to Him.",
+            "bn": "ইবন কাসীরও বলেন, কথাটা তারা বলেছিল কুফর আর জেদ থেকে। এ রায় নির্দিষ্ট কিছু মানুষের ব্যাপারে, যে মুশরিকরা এ দাবি তুলেছিল, আর তাদের ভেতরে কী ছিল তা আল্লাহ জানতেন। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। যে প্রতিবেশীর মনে সন্দেহ, যে ছাত্র প্রমাণ চায়, শোকের মধ্যে যে জিজ্ঞেস করে আল্লাহ কোথায়, তাদের কারও মুখের উপর এ আয়াত ছুড়ে দেওয়া চলে না। সা'দীর নিজের কথাতেই তাদের জন্য জায়গা আছে: সত্য যে চায়, প্রমাণ তাকে পথ দেখায়। একই দাবি ফিরে আসে ১৩:২৭ আয়াতে। সেখানকার জবাবে আছে, যে আল্লাহর দিকে ফেরে, তিনি তাকে নিজের দিকে পথ দেখান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Task With an Edge",
+          "bn": "যে কাজের সীমানা আছে"
+        },
+        "p": [
+          {
+            "en": "Innama anta mundhir: you are only a warner. At-Tabari fills in the warning: you warn them of Allah's might, that it may come down on them for their shirk. Al-Baghawi glosses the word as making afraid; the Muyassar, as conveying to them and making them fear Allah's might. Ibn Kathir: all that is upon you is to convey Allah's message as He commanded you. He adds 2:272, their guidance is not upon you, but Allah guides whom He wills. As-Sa'di puts it shortest: nothing of the matter is his, and it is Allah who sends down the signs.",
+            "bn": "ইন্নামা আনতা মুনযির: আপনি তো কেবল সতর্ককারী। কীসের সতর্কতা, তাবারী তা খুলে বলেন: শিরকের কারণে তাদের উপর আল্লাহর শাস্তি নেমে আসতে পারে, আপনি তাদের সে কথা জানিয়ে সতর্ক করেন। বাগাভীর কথায়, যিনি ভয় দেখান। মুয়াসসার বলে, যিনি তাদের কাছে পৌঁছে দেন আর আল্লাহর শাস্তির ভয় দেখান। ইবন কাসীর বলেন, আল্লাহ যে বার্তা পৌঁছাতে বলেছেন, তা পৌঁছে দেওয়াটুকুই আপনার কাজ। সঙ্গে আনেন ২:২৭২: তাদের হেদায়াতের দায় আপনার নয়, আল্লাহ যাকে চান হেদায়াত দেন। সবচেয়ে ছোট করে বলেন সা'দী: এ ব্যাপারের কিছুই তাঁর হাতে নেই, নিদর্শন নামান আল্লাহই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws out why that answers the demand. A miracle is directly an act of Allah, shown in the kind and at the time He chooses; no messenger controls it, and showing miracles is not his mission. Al-Qurtubi's gloss on warner is a single word, printed without vowels, which can be read as one who makes known or as one who teaches. Under 2:6 he defines warning as conveying and making known, hardly used except for a fear that still leaves time to take care. A warning, in that sense, is news given while something can yet be done.",
+            "bn": "দাবির জবাব এতে কীভাবে হয়, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। মুজিযা সরাসরি আল্লাহর কাজ। কোন মুজিযা, কখন, তা তিনিই ঠিক করেন। কোনো রাসূলের হাতে এর নিয়ন্ত্রণ নেই, আর মুজিযা দেখানো তাঁর দায়িত্বও নয়। সতর্ককারীর অর্থ কুরতুবী দেন একটিমাত্র শব্দে। হরকত ছাড়া ছাপা সেই শব্দ দুভাবে পড়া যায়: যিনি জানিয়ে দেন, অথবা যিনি শেখান। ২:৬ আয়াতের আলোচনায় তিনি সতর্ক করার সংজ্ঞা দেন পৌঁছে দেওয়া আর জানিয়ে দেওয়া বলে। তাঁর মতে শব্দটি সাধারণত এমন ভয়ের বেলাতেই খাটে, যেখানে সাবধান হওয়ার সময় হাতে থাকে। সে অর্থে সতর্কবাণী হল এমন খবর, যা কিছু করার সময় থাকতেই দেওয়া হয়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. A general narration in Sahih Muslim (1478) still shows how the Prophet ﷺ understood his task. At the end of a long report from Jabir ibn 'Abdullah (RA), about a hard moment in his own home, he tells 'A'isha (RA): \"God did not send me to be harsh, or cause harm, but He has sent me to teach and make things easy.\" The Arabic behind harsh and cause harm, mu'annitan wa-la muta'annitan, shares its root with the verb Ibn Kathir uses for the demand about as-Safa, ta'annatu.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করে না। তবে নিজের কাজটাকে নবী ﷺ কীভাবে দেখতেন, সহীহ মুসলিমের (১৪৭৮) একটি সাধারণ হাদীসে তা ধরা পড়ে। জাবির ইবন আব্দুল্লাহ (রাঃ)-এর লম্বা বর্ণনাটি তাঁর নিজের ঘরের এক কঠিন সময় নিয়ে। শেষে তিনি আয়েশা (রাঃ)-কে বলেন: \"আল্লাহ আমাকে কঠোর করে বা কষ্ট দেওয়ার জন্য পাঠাননি। তিনি আমাকে পাঠিয়েছেন শিক্ষা দিতে আর সহজ করে দিতে।\" কঠোর আর কষ্ট দেওয়ার জায়গায় আরবিতে আছে মু'আন্নিতান ওয়ালা মুতা'আন্নিতান। সাফা নিয়ে দাবির বেলায় ইবন কাসীর যে ক্রিয়াটি ব্যবহার করেন, তা'আন্নাতূ, তার ধাতুও একই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Neck of the Horse",
+          "bn": "ঘোড়ার ঘাড় যেদিকে ফেরে"
+        },
+        "p": [
+          {
+            "en": "Wa-li-kulli qawmin hadin: and for every people there is a guide. Before he comes to who that is, at-Tabari says what the word pictures. Its origin, he writes, is hadi al-faras, the neck of the horse, the part that leads the rest of its body. A guide, then, is what goes in front so that the rest follows. So he explains the clause: every people has an imam whom they follow, and a guide who goes ahead of them and leads them, either to good or to evil.",
+            "bn": "ওয়া লিকুল্লি কাওমিন হাদ: আর প্রত্যেক কওমেরই আছে একজন পথ দেখানো মানুষ। তিনি কে, সে কথায় যাওয়ার আগে তাবারী শব্দটার ছবি এঁকে দেন। তিনি লেখেন, এর মূল হল হাদিল ফারাস, ঘোড়ার ঘাড়, যা তার বাকি শরীরকে টেনে নিয়ে চলে। হাদী তাহলে সে-ই, যে সামনে থাকে আর বাকিরা পেছনে আসে। আয়াতাংশের ব্যাখ্যাও তিনি এভাবেই দেন: প্রত্যেক কওমের একজন ইমাম আছে যাকে তারা মেনে চলে, আর আছে একজন হাদী যে তাদের আগে আগে যায় এবং তাদের নিয়ে যায়, হয় ভালোর দিকে, নয়তো মন্দের দিকে।"
+          },
+          {
+            "en": "He is not alone in that last phrase. Al-Baghawi reports from al-Kalbi: a caller who calls them to the truth or to misguidance. Read this way, the word does not praise the one in front; it only says that someone is there. Others hear nothing but good in it. As-Sa'di says a caller to guidance, from the messengers and their followers, who carries proofs that what he brings is right. Malik, in Ibn Kathir, says one who calls them to Allah. The picture fits both, for a body goes where its neck turns.",
+            "bn": "শেষ কথাটা তিনি একা বলেননি। বাগাভী কালবী থেকে আনেন: এমন এক আহ্বানকারী, যে তাদের ডাকে হকের দিকে অথবা গোমরাহির দিকে। এভাবে পড়লে শব্দটা সামনের জনের প্রশংসা করে না, শুধু জানায় যে সামনে কেউ একজন আছে। অন্যরা এতে কেবল ভালোটাই শোনেন। সা'দীর কথায়, তিনি হেদায়াতের দিকে ডাকেন, তিনি রাসূলদের একজন বা তাঁদের অনুসারীদের একজন, আর তাঁর আনা পথ যে সঠিক তার প্রমাণ তাঁর সঙ্গেই থাকে। ইবন কাসীরের আনা বর্ণনায় মালিক বলেন, যিনি তাদের আল্লাহর দিকে ডাকেন। ছবিটা দুই অর্থেই মেলে, কারণ ঘাড় যেদিকে ফেরে শরীরও সেদিকেই যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Goes Ahead of Them",
+          "bn": "কে চলেন আগে আগে"
+        },
+        "p": [
+          {
+            "en": "So who is the guide here? The early authorities answered differently. One answer is Allah. Ibn Kathir relays from Ibn 'Abbas (RA), by way of al-'Awfi, that Allah is saying: you, Muhammad, are a warner, and I am the guide of every people. Sa'id ibn Jubayr, ad-Dahhak and, in one report, Mujahid say the same. Al-Qurtubi records this reading second, after the words it is said: the warning is upon you, and Allah is the guide of every people, if He wills their guidance.",
+            "bn": "তাহলে এখানে হাদী কে? আগের যুগের মনীষীরা ভিন্ন ভিন্ন উত্তর দিয়েছেন। একটি উত্তর: আল্লাহ। ইবন কাসীর আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে আনেন, আল্লাহ বলছেন: মুহাম্মাদ, আপনি সতর্ককারী, আর প্রত্যেক কওমের হাদী আমি। সাঈদ ইবন জুবাইর আর দাহহাকও তা-ই বলেন, এক বর্ণনায় মুজাহিদও। কুরতুবী এ মতটি আনেন দ্বিতীয় স্থানে, 'বলা হয়' কথাটি জুড়ে: সতর্ক করা আপনার কাজ, আর আল্লাহ প্রত্যেক কওমের হাদী, যদি তিনি তাদের হেদায়াত চান।"
+          },
+          {
+            "en": "A second answer is the Prophet ﷺ himself. 'Ikrima and Abu ad-Duha say that Muhammad ﷺ is both the warner and the guide. A third answer is that each people has a prophet of its own. It too is reported from Mujahid, from Qatada, and from Ibn Zayd, who recited 35:24, that no nation was without a warner. Al-Qurtubi and al-Baghawi place this one first, and the Muyassar says every nation has a messenger who guides it to Allah.",
+            "bn": "দ্বিতীয় উত্তর: নবী ﷺ নিজে। ইকরিমা ও আবুদ দুহা বলেন, মুহাম্মাদ ﷺ-ই সতর্ককারী, আবার তিনিই হাদী। তৃতীয় উত্তর: প্রত্যেক কওমের নিজের একজন নবী আছেন। এ মতও বর্ণিত হয়েছে মুজাহিদ থেকে, আর কাতাদা ও ইবন যায়দ থেকে। ইবন যায়দ সঙ্গে তিলাওয়াত করেন ৩৫:২৪, সতর্ককারী আসেননি এমন কোনো উম্মত নেই। কুরতুবী ও বাগাভী এ মতটিকেই আগে রাখেন। মুয়াসসার বলে, প্রত্যেক উম্মতের একজন রাসূল আছেন, যিনি তাদের আল্লাহর দিকে পথ দেখান।"
+          },
+          {
+            "en": "Others leave the word general. Abu Salih and Yahya ibn Rafi' say a leader. Abu al-'Aliya says the guide is the leader, the leader is the imam, and the imam is the deed. Ibn 'Abbas (RA), by way of 'Ali ibn Abi Talha, says a caller. At-Tabari, after the reports he has gathered, does not choose one person. It may be Allah, or a prophet whom his community follows, or an imam, or a caller, to good or to evil. The soundest course, he says, is to say what Allah said: Muhammad ﷺ is the warner, and every people has a guide whom they follow.",
+            "bn": "অন্যরা শব্দটাকে ব্যাপক রাখেন। আবু সালিহ ও ইয়াহইয়া ইবন রাফি বলেন, নেতা। আবুল আলিয়া বলেন, হাদী হল নেতা, নেতা হল ইমাম, আর ইমাম হল আমল। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন, আহ্বানকারী। নিজের জড়ো করা বর্ণনাগুলোর পর তাবারী নির্দিষ্ট কাউকে বেছে নেন না। হতে পারেন আল্লাহ, হতে পারেন কোনো নবী যাঁকে তাঁর উম্মত মেনে চলে, হতে পারে কোনো ইমাম, কিংবা ভালো বা মন্দের দিকে কোনো আহ্বানকারী। তাঁর মতে সবচেয়ে সঠিক হল আল্লাহ যা বলেছেন তা-ই বলা: মুহাম্মাদ ﷺ সতর্ককারী, আর প্রত্যেক কওমের একজন হাদী আছে যাকে তারা মেনে চলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guiding of Two Kinds",
+          "bn": "হেদায়াত দুই রকমের"
+        },
+        "p": [
+          {
+            "en": "Must these answers compete? Al-Qurtubi offers a way of holding some of them together, though he writes it under 2:2. Guidance, he says there, is of two kinds. One is pointing the way, calling and alerting, and it is what the messengers and their followers are able to do. His first proof for it is this very clause, for every people there is a guide. The other is support and the granting of success, and that belongs to Allah alone, who told His Prophet ﷺ in 28:56 that he does not guide whomever he loves.",
+            "bn": "উত্তরগুলোকে কি একে অন্যের বিরুদ্ধে দাঁড়াতেই হবে? কয়েকটিকে একসঙ্গে ধরে রাখার একটা পথ কুরতুবী দেখান, যদিও কথাটা তিনি লেখেন ২:২ আয়াতের আলোচনায়। সেখানে তিনি বলেন, হেদায়াত দুই রকমের। একটি হল পথ চিনিয়ে দেওয়া, ডাকা, সজাগ করা। রাসূলগণ ও তাঁদের অনুসারীরা এটুকু পারেন। এর পক্ষে তাঁর প্রথম দলিল ঠিক এই আয়াতাংশ: প্রত্যেক কওমেরই আছে একজন হাদী। অন্যটি হল সাহায্য করা আর তাওফীক দেওয়া। সেটা কেবল আল্লাহর। ২৮:৫৬ আয়াতে তিনি তাঁর নবী ﷺ-কে বলেছেন, আপনি যাকে ভালোবাসেন তাকেই হেদায়াত দিতে পারেন না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an stays with the first kind and asks how far it reaches. The clause proves, it says, that no people and no region can be left without those who call to Allah. The one who calls may be a prophet, or someone who carries a prophet's call as his deputy, so the verse does not require that a prophet himself appeared in every land. The reflection on 35:24 takes up the wider question of warners among the nations.",
+            "bn": "মাআরিফুল কুরআন প্রথম রকমটি নিয়েই থাকে, আর দেখে তা কত দূর পৌঁছায়। তার কথায়, আয়াতাংশটি প্রমাণ করে, আল্লাহর দিকে ডাকার মানুষ ছাড়া কোনো জাতি বা কোনো অঞ্চল থাকতে পারে না। যিনি ডাকেন তিনি নবী হতে পারেন, আবার নবীর প্রতিনিধি হয়ে তাঁর ডাক পৌঁছে দেওয়া কেউও হতে পারেন। তাই প্রত্যেক দেশে স্বয়ং একজন নবী এসেছিলেন, এ আয়াত থেকে তা জরুরি হয় না। উম্মতে উম্মতে সতর্ককারী আসার বড় প্রশ্নটি আছে ৩৫:২৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Knew Who Had a Camel",
+          "bn": "বাহন কার কাছে, তিনি জানতেন"
+        },
+        "p": [
+          {
+            "en": "If guiding can mean pointing, it is open to ordinary people. Muslim records in his Sahih (1893), in a narration not tied to this verse, that Abu Mas'ud al-Ansari (RA) said: \"A man came to the Messenger of Allah (ﷺ) and said: My riding beast has been killed, so give me some animal to ride upon. He (the Holy Prophet) said: I have none with me. A man said: Messenger of Allah, I can guide him to one who will provide him with a riding beast. The Messenger of Allah (ﷺ) said: One who guides to something good has a reward similar to that of its doer.\"",
+            "bn": "পথ দেখানো মানে যদি চিনিয়ে দেওয়াও হয়, তবে সাধারণ মানুষের জন্যও এ কাজ খোলা। মুসলিম তাঁর সহীহ গ্রন্থে (১৮৯৩) একটি হাদীস এনেছেন, যা এ আয়াতের সঙ্গে যুক্ত নয়। আবু মাসউদ আনসারী (রাঃ) বলেন: \"এক লোক আল্লাহর রাসূল ﷺ-এর কাছে এসে বলল, আমার বাহনটি মারা গেছে, আমাকে চড়ার মতো একটা বাহন দিন। তিনি বললেন, আমার কাছে তো নেই। তখন একজন বলল, আল্লাহর রাসূল, আমি তাকে এমন একজনের সন্ধান দিতে পারি যে তাকে বাহন দেবে। আল্লাহর রাসূল ﷺ বললেন, যে ভালো কিছুর পথ দেখায়, তার সওয়াব সেই কাজ যে করে তার সওয়াবের মতোই।\""
+          },
+          {
+            "en": "The second man had no mount to give. He knew who had one, and he said so. The Arabic verb is dalla, to point out, and al-Qurtubi's name for the first kind of guidance, huda dalala, comes from the same root. Much of what we can do for another person's faith is of that size: the name of a good teacher, a verse sent on a hard night, the way to the mosque on a first visit. What the other heart does with it lies outside the task, as it did for the one who was told: you are only a warner.",
+            "bn": "দ্বিতীয় লোকটির নিজের দেওয়ার মতো বাহন ছিল না। কার কাছে আছে তা জানতেন, আর সেটুকুই বলে দিলেন। আরবি ক্রিয়াটি হল দাল্লা, সন্ধান দেওয়া। প্রথম রকমের হেদায়াতকে কুরতুবী যে নাম দেন, হুদা দালালা, তা একই ধাতুর। অন্যের দ্বীনের জন্য আমরা যা পারি, তার অনেকটাই এই মাপের। ভালো একজন শিক্ষকের নাম বলে দেওয়া, কষ্টের রাতে একটা আয়াত পাঠানো, প্রথমবার যে আসছে তাকে মসজিদের পথটা চিনিয়ে দেওয়া। ওই অন্তর তা নিয়ে কী করবে, সেটা কাজের বাইরে। যাঁকে বলা হয়েছিল 'আপনি তো কেবল সতর্ককারী', তাঁর বেলায়ও তা-ই ছিল।"
+          },
+          {
+            "en": "Then at-Tabari's picture turns and looks at me. Someone is always in front, and his reading gives no promise that the one in front is leading well. I may never have chosen mine. It could be the voice I hear most on my phone, the friend whose opinion settles things, or a habit my whole day is arranged around. As-Sa'di's description gives me something to check by: the callers he means carry proof that what they bring is right. Where is mine taking me, and what shows that it is true? Behind me too there may be a child, or a younger friend, turning wherever I turn.",
+            "bn": "এরপর তাবারীর আঁকা ছবিটা ঘুরে আমার দিকেই তাকায়। সামনে কেউ না কেউ থাকেই, আর সে যে ভালো দিকে নিয়ে যাচ্ছে, তাবারীর ব্যাখ্যায় এমন কোনো নিশ্চয়তা নেই। আমার সামনের জনকে হয়তো আমি কোনোদিন বেছেই নিইনি। হতে পারে ফোনে সবচেয়ে বেশি শোনা কণ্ঠটা, হতে পারে সেই বন্ধু যার মতই শেষ কথা, কিংবা এমন এক অভ্যাস যাকে ঘিরে আমার সারা দিন সাজানো। যাচাই করার একটা উপায় মেলে সা'দীর বর্ণনায়: তিনি যাঁদের কথা বলেন, তাঁদের আনা পথ যে সঠিক তার প্রমাণ তাঁদের সঙ্গেই থাকে। আমারটা আমাকে কোথায় নিচ্ছে, আর তা যে সত্য তার প্রমাণ কী? আমার পেছনেও হয়তো আছে কোনো শিশু বা ছোট কোনো বন্ধু, আমি যেদিকে ফিরি সেও সেদিকে ফেরে।"
+          }
+        ]
+      }
+    ]
+  },
   "13:8": {
     "sections": [
       {
