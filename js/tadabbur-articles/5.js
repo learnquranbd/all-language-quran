@@ -3227,6 +3227,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "No Terms Left This Time",
+          "bn": "এবার আর শর্তও নেই"
+        },
+        "p": [
+          {
+            "en": "Qalu ya Musa inna lan nadkhulaha abadan ma damu fiha: they said, O Musa, we will never enter it as long as they are in it. Fa-dhhab anta wa-rabbuka fa-qatila, inna hahuna qa'idun: so go, you and your Lord, and fight; we are sitting right here. The camp has now answered twice. In 5:22 it named the strong people inside and ended with an offer. In 5:23 two men pointed to the gate and to reliance on Allah. This is what the crowd says after hearing them, and it says it to Musa (AS).",
+            "bn": "কালূ ইয়া মূসা ইন্না লান নাদখুলাহা আবাদান মা দামূ ফীহা: তারা বলল, হে মূসা, ওরা যতক্ষণ ভেতরে আছে, আমরা কখনো সেখানে ঢুকব না। ফাযহাব আনতা ওয়া রাব্বুকা ফাকাতিলা, ইন্না হাহুনা কাইদূন: কাজেই তুমি আর তোমার রব যাও, লড়াই করো, আমরা এখানেই বসে রইলাম। এ নিয়ে শিবির দুবার জবাব দিল। ৫:২২ আয়াতে তারা ভেতরের শক্তিশালী লোকদের কথা তুলেছিল, শেষে একটা প্রস্তাবও রেখেছিল। ৫:২৩ আয়াতে দুজন মানুষ দেখালেন ফটক, আর বললেন আল্লাহর উপর ভরসার কথা। তাঁদের কথা শোনার পর ভিড়ের জবাব এটা, আর জবাবটা দেওয়া হচ্ছে মূসা (আঃ)-কে।"
+          },
+          {
+            "en": "Put the two refusals side by side and the words themselves show the difference. The first closes with we will enter, if they leave. The second closes with we are sitting. As-Sa'di says the two men's speech had no effect on them and the reproach did them no good. The Muyassar calls the reply their persistence in opposing Musa (AS). Ma'arif al-Qur'an says they gave the same response as before, in a manner more uncouth. What had been an excuse in 5:22 is now an answer with nothing left to discuss.",
+            "bn": "দুটি জবাব পাশাপাশি রাখলে তফাতটা শব্দেই ধরা পড়ে। প্রথমটার শেষ কথা: ওরা বেরিয়ে গেলে আমরা ঢুকব। দ্বিতীয়টার শেষ কথা: আমরা বসে রইলাম। সা'দী বলেন, ওই দুজনের কথা তাদের উপর কোনো আছর করেনি, তিরস্কারেও কোনো ফল হয়নি। মুয়াসসার এ জবাবকে বলে মূসা (আঃ)-এর বিরোধিতায় তাদের অটল থাকা। মাআরিফুল কুরআন বলে, জবাব তারা আগেরটাই দিয়েছে, তবে আরও রূঢ়ভাবে। ৫:২২ আয়াতে যা ছিল অজুহাত, এখানে তা এমন জবাব, যার পরে আর আলোচনার কিছু থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Long Is Never",
+          "bn": "কখনো না মানে কতদিন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the sentence apart. It is Allah's report, he says, of what the assembly of Musa's people said when they were urged to struggle against their enemy and promised Allah's help if they rose against them and entered the gate of their city. The it in we will never enter it is that city. Abadan, never, means the days of our lives. Ma damu fiha means as long as the tyrants stay in the city which Allah had written for them and which they had been ordered to enter.",
+            "bn": "তাবারী বাক্যটা টুকরো টুকরো করে বোঝান। তিনি বলেন, এ হলো আল্লাহর দেওয়া খবর: মূসা (আঃ)-এর কওমের মজলিসকে যখন শত্রুর বিরুদ্ধে জিহাদে উৎসাহ দেওয়া হলো, আর ওয়াদা করা হলো যে রুখে দাঁড়িয়ে শহরের ফটক দিয়ে ঢুকলে আল্লাহ সাহায্য করবেন, তখন তারা কী বলেছিল। সেখানে কখনো ঢুকব না, এই সেখানে মানে ওই শহর। আবাদান, কখনো, মানে আমাদের জীবনের দিনগুলোতে। আর মা দামূ ফীহা মানে জাব্বাররা যতদিন সে শহরে থাকবে। সেই শহর, যা আল্লাহ তাদের জন্য লিখে রেখেছিলেন, যেখানে ঢোকার আদেশ তারা পেয়েছিল।"
+          },
+          {
+            "en": "Al-Qurtubi hears three things in this clause: stubbornness, a turning aside from the fighting, and despair of being helped. The last is worth a pause. At-Tabari has just said that help was promised to them. So on al-Qurtubi's reading they did not lack the promise; they no longer expected anything from it. This reflection adds a small observation of its own. Never shuts the door, while as long as they are in it leaves the key with the people inside. Neither half of the sentence leaves any room for what Allah might do.",
+            "bn": "কুরতুবী এ অংশে তিনটি জিনিস শোনেন: জেদ, লড়াই থেকে সরে যাওয়া, আর সাহায্য পাওয়ার আশা ছেড়ে দেওয়া। শেষেরটায় একটু থামা দরকার। তাবারী এইমাত্র বললেন, সাহায্যের ওয়াদা তাদের দেওয়া হয়েছিল। তাহলে কুরতুবীর পাঠে ওয়াদার অভাব তাদের ছিল না, ওয়াদার কাছে তারা আর কিছু আশা করত না। এর সঙ্গে আমাদের নিজেদের ছোট্ট একটা কথা যোগ করা যায়। কখনো না বলে তারা দরজা বন্ধ করল, আর ওরা যতক্ষণ আছে বলে চাবিটা রেখে দিল ভেতরের লোকদের হাতে। আল্লাহ কী করতে পারেন, বাক্যের কোনো অর্ধেকেই তার জন্য জায়গা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You and Your Lord: Four Readings",
+          "bn": "তুমি আর তোমার রব: চার ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "Go, you and your Lord. What did they mean? Al-Qurtubi sets out several answers. The first takes the words as they stand: they were ignorant of how the Lord is described, and spoke of Him as going and moving from place to place, and Allah is exalted above that. He connects this with what al-Hasan said of the words, that they were disbelief in Allah on their part, and he calls it the most apparent sense of the speech.",
+            "bn": "তুমি আর তোমার রব যাও। কী বোঝাতে চেয়েছিল তারা? কুরতুবী কয়েকটি উত্তর সাজান। প্রথমটি কথাটাকে যেমন আছে তেমনই নেয়। রবের গুণ কীভাবে বলতে হয় তা তারা জানত না, তাই তাঁর বেলায় যাওয়া আর এক জায়গা থেকে আরেক জায়গায় সরার কথা বলেছে। আল্লাহ এসবের বহু ঊর্ধ্বে। এর সঙ্গে তিনি মেলান হাসানের কথা, যিনি বলেছেন, এ ছিল তাদের পক্ষ থেকে আল্লাহর সঙ্গে কুফরি। কুরতুবীর মতে কথাটার সবচেয়ে স্পষ্ট অর্থ এটাই।"
+          },
+          {
+            "en": "Then come three more, each under it was said. Your Lord's help is worthier of you than ours, and His fighting beside you, if you are His messenger, comes before our fighting; al-Qurtubi remarks that this too would be disbelief, since it doubts the message. Or: go and fight, and let your Lord help you. Or: by lord they meant Harun (AS), who was older than Musa (AS) and whom Musa used to obey. In any case, he concludes, they stepped out of obedience by saying it, for 5:26 calls them fasiqin.",
+            "bn": "এরপর আরও তিনটি, প্রতিটির আগে তিনি লেখেন, বলা হয়েছে। এক, আমাদের সাহায্যের চেয়ে তোমার রবের সাহায্যই তোমার বেশি প্রাপ্য; তুমি যদি তাঁর রাসূল হও, তবে আমাদের লড়াইয়ের আগে তোমার পাশে তাঁর লড়াই আসে। কুরতুবীর মন্তব্য, এ অর্থেও কথাটা কুফরি, কারণ এতে রিসালাত নিয়ে সন্দেহ আছে। দুই, তুমি গিয়ে লড়ো, তোমার রব তোমাকে সাহায্য করুন। তিন, রব বলতে তারা হারূন (আঃ)-কে বুঝিয়েছিল; তিনি মূসা (আঃ)-এর বড় ছিলেন, মূসা (আঃ) তাঁর কথা মানতেন। শেষে তিনি বলেন, অর্থ যা-ই হোক, এ কথা বলে তারা আনুগত্য থেকে বেরিয়ে গেছে, কারণ ৫:২৬ আয়াত তাদের ফাসিকীন বলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Should the Words Be Softened?",
+          "bn": "কথাটা কি নরম করে নেওয়া যায়?"
+        },
+        "p": [
+          {
+            "en": "The milder sense has an argument behind it. At-Tabari relates that some used to say: the meaning is not, go, and let your Lord go with you; it is, go, Musa, and let your Lord help you, because going may not be said of Allah. At-Tabari sees no need for it. A way out of the wording would have to be sought, he says, only if the report were about believers. Where people were opposing Allah and His Messenger, he finds no reason to look for it.",
+            "bn": "নরম অর্থটার পেছনে যুক্তি আছে। তাবারী জানান, কেউ কেউ বলতেন: কথাটার মানে এ নয় যে তুমি যাও, তোমার রবও তোমার সঙ্গে যান। মানে হলো, হে মূসা, তুমি যাও, আর তোমার রব তোমাকে সাহায্য করুন, কারণ আল্লাহর বেলায় যাওয়ার কথা বলা চলে না। তাবারী এর দরকার দেখেন না। তাঁর কথা, খবরটা মুমিনদের নিয়ে হলে তবেই কথাটা থেকে বেরোনোর পথ খুঁজতে হতো। যেখানে মানুষ আল্লাহ ও তাঁর রাসূলের বিরোধিতা করছে, সেখানে এমন পথ খোঁজার কোনো কারণ তিনি পান না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reasons the other way. Had the remark been mockery, it says, it would have been open blasphemy, and then Musa (AS) would not have gone on living with them and praying for them in the wilderness. So it takes the sense it credits to leading commentators: you go and fight them, your Lord will help you, we cannot. On that sense the words cannot be counted as blasphemy, though they stay grotesque and hurtful. At-Tabari and Ma'arif thus part ways here, and this reflection sets down both without choosing.",
+            "bn": "মাআরিফুল কুরআনের যুক্তি চলে উল্টো দিকে। কথাটা বিদ্রূপ হলে তা হতো প্রকাশ্য কুফরি। তাহলে মূসা (আঃ) এরপরও প্রান্তরে তাদের সঙ্গে থাকতেন না, তাদের জন্য দোয়াও করতেন না। তাই এ তাফসীর সেই অর্থ নেয়, যাকে তারা বড় মুফাসসিরদের মত বলে: তুমি গিয়ে লড়ো, তোমার রব তোমাকে সাহায্য করবেন, আমরা পারব না। এ অর্থে কথাটাকে কুফরি ধরা যায় না, তবু তা কুৎসিত আর কষ্টদায়ক থেকেই যায়। তাবারী আর মাআরিফের পথ এখানে আলাদা। আমরা দুটিই তুলে ধরলাম, কোনোটা বেছে নিলাম না।"
+          },
+          {
+            "en": "Whatever the sense, one word is plain on the page: they say your Lord. They had spoken to Musa (AS) that way before, call upon your Lord for us, in 2:61 and 2:68. None of the commentaries read here builds anything on the pronoun, so no verdict is hung on it. But Musa's own next words, in 5:25, open with my Lord. A reader can quietly notice which of the two comes to the tongue when something is hard.",
+            "bn": "অর্থ যা-ই হোক, একটা শব্দ চোখের সামনেই আছে: তারা বলছে, তোমার রব। মূসা (আঃ)-এর সঙ্গে তারা অন্য জায়গাতেও এভাবে কথা বলেছে। ২:৬১ আর ২:৬৮ আয়াতে আছে, তোমার রবের কাছে আমাদের জন্য দোয়া করো। এখানে দেখা তাফসীরগুলোর কোনোটি এ সর্বনাম থেকে কিছু দাঁড় করায়নি, তাই আমরাও কোনো রায় টানছি না। তবে ৫:২৫ আয়াতে মূসা (আঃ)-এর ঠিক পরের কথাটা শুরু হয় হে আমার রব দিয়ে। কঠিন সময়ে এ দুটির কোনটা নিজের মুখে আসে, পাঠক চুপচাপ তা খেয়াল করতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ones Who Stayed Seated",
+          "bn": "যারা বসেই রইল"
+        },
+        "p": [
+          {
+            "en": "Inna hahuna qa'idun. At-Tabari fills the sentence in: we will not come with you, Musa, if you go to fight them; we will leave you to go, you alone and your Lord, and fight them. Al-Qurtubi gives it in two verbs: we will not move, and we will not fight. As-Sa'di looks at the moment. How dreadful these words are, he says, said to their prophet's face in so tight and difficult a place, when need itself called them to help their prophet and to win honour for themselves.",
+            "bn": "ইন্না হাহুনা কাইদূন। তাবারী বাক্যটা পুরো করে দেন: হে মূসা, তুমি ওদের সঙ্গে লড়তে গেলে আমরা তোমার সঙ্গে আসব না। তোমাকে একাই ছেড়ে দেব, তুমি আর তোমার রব গিয়ে ওদের সঙ্গে লড়ো। কুরতুবী বলেন দুটি ক্রিয়ায়: আমরা নড়ব না, লড়বও না। সা'দীর চোখ মুহূর্তটার দিকে। তিনি বলেন, কী জঘন্য এ কথা! এমন সংকীর্ণ আর কঠিন জায়গায় তারা নিজেদের নবীর মুখের উপর তা বলেছে, যখন প্রয়োজনটাই ডাকছিল নবীকে সাহায্য করতে, নিজেদের মর্যাদা উঁচু করতে।"
+          },
+          {
+            "en": "The Qur'an uses the same word, those who sit, for people who stay behind. In 9:86 some of the wealthy ask to be left with them. Yet 4:95 makes an exception in the same breath, other than those who have a disability, and it promises the best reward to the believers on both sides. So sitting is not the fault in itself, and no one who is ill or unable should hear this verse as aimed at them. What it shows is people who had been ordered to go, and who told a prophet to go without them.",
+            "bn": "যারা পেছনে থেকে যায়, কুরআন তাদের জন্যও এ শব্দটাই আনে: যারা বসে থাকে। ৯:৮৬ আয়াতে সচ্ছল কিছু লোক তাদের সঙ্গেই থেকে যেতে চায়। আবার ৪:৯৫ আয়াত একই নিঃশ্বাসে ব্যতিক্রম রাখে, যাদের অক্ষমতা আছে তারা ছাড়া, আর দুই দলের মুমিনকেই সর্বোত্তম প্রতিদানের ওয়াদা দেয়। তাই বসে থাকাটাই দোষ নয়। যিনি অসুস্থ বা অপারগ, তিনি যেন না ভাবেন এ আয়াত তাঁকে বলা। এখানে আছে সেসব লোক, যারা যাওয়ার আদেশ পেয়েছিল, আর একজন নবীকে বলে দিয়েছিল তাদের ছাড়াই যেতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports Around the Refusal",
+          "bn": "জবাবটা ঘিরে যেসব বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "When was this said? At-Tabari reports that Ibn 'Abbas (RA), ad-Dahhak and others placed it at the point when the state of the tyrants and the force of their assault had become clear to the people. In ad-Dahhak's account they refused near the city and sent twelve chiefs to look. These came back with a single fruit that was a full load for a man. Judge the strength of a people whose fruit is this, they said, and then came the words of our verse. Other scout stories are weighed in the reflection on 5:22.",
+            "bn": "কথাটা কখন বলা হয়েছিল? তাবারী জানান, ইবন আব্বাস (রাঃ), দাহহাক ও আরও কয়েকজনের মতে তা তখনকার, যখন জাব্বারদের অবস্থা আর তাদের আক্রমণের জোর লোকদের কাছে পরিষ্কার হয়ে গেছে। দাহহাকের বর্ণনায় তারা শহরের কাছে এসে ঢুকতে রাজি হলো না, দেখে আসতে পাঠাল ১২ জন নকীবকে। তাঁরা ফিরলেন একটামাত্র ফল নিয়ে, যা বইতে একজন মানুষের পুরো বোঝা লাগে। লোকেরা বলল, যাদের ফল এমন, তাদের শক্তি আন্দাজ করো। তারপরই এল আমাদের আয়াতের কথাটা। গুপ্তচরদের অন্য কাহিনিগুলোর যাচাই আছে ৫:২২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir calls the reply a drawing back from jihad and an opposing of their messenger, and then passes on an account with the words it is said. When the people resolved to turn back, Musa and Harun (AS) fell in prostration before the assembly, so grave did they find what was intended. Yusha' and Kalib tore their garments and reproached their people, who, it is said, stoned them. He gives no chain for this here, and the verse does not mention it. It is kept here as a report and nothing more.",
+            "bn": "ইবন কাসীরের ভাষায় এ জবাব জিহাদ থেকে পিছিয়ে যাওয়া আর নিজেদের রাসূলের বিরোধিতা। এরপর 'বলা হয়' কথাটি দিয়ে তিনি একটি বিবরণ আনেন। লোকেরা যখন ফিরে যাওয়ার সিদ্ধান্ত নিল, মূসা ও হারূন (আঃ) সবার সামনে সিজদায় পড়ে গেলেন। লোকেরা যা করতে যাচ্ছিল, তা তাঁদের কাছে এতটাই গুরুতর ছিল। ইউশা আর কালেব নিজেদের জামা ছিঁড়ে ফেললেন, কওমকে তিরস্কার করলেন। বলা হয়, লোকেরা তাঁদের পাথর মেরেছিল। এখানে তিনি এর কোনো সনদ দেন না, আয়াতেও এর উল্লেখ নেই। আমরা একে বর্ণনা হিসেবেই রাখলাম, তার বেশি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sentence Al-Miqdad Mended",
+          "bn": "মিকদাদ যেভাবে বাক্যটা শুধরে দিলেন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings a saying of the Prophet ﷺ that explains this verse. What they bring is a Companion's answer at Badr. In Sahih al-Bukhari, 3952 and 4609, Ibn Mas'ud (RA) tells how al-Miqdad (RA) told the Prophet ﷺ that they would not say to him what Musa's people had said, and offered to stand with him instead, and how this gladdened the Prophet ﷺ. The wording of 4609 is quoted in the reflection on 5:21, and that of 3952 in the reflection on 8:6.",
+            "bn": "এ আয়াতের ব্যাখ্যায় নবী ﷺ-এর কোনো হাদীস এখানে দেখা তাফসীরগুলোর কোনোটি আনেনি। তারা এনেছে বদরের দিনে একজন সাহাবীর জবাব। সহীহ বুখারীর ৩৯৫২ ও ৪৬০৯ নম্বরে ইবন মাসঊদ (রাঃ) জানান, মিকদাদ (রাঃ) নবী ﷺ-কে বলেছিলেন, মূসা (আঃ)-এর কওম যা বলেছিল তাঁরা তা বলবেন না, বরং তাঁর সঙ্গেই থাকবেন। কথাটা নবী ﷺ-কে আনন্দ দিয়েছিল। ৪৬০৯ নম্বরের পুরো কথাটা আছে ৫:২১ আয়াতের আলোচনায়, আর ৩৯৫২ নম্বরেরটা ৮:৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari has a report through Tariq, which he does not grade, where al-Miqdad keeps the old sentence and changes only its end: go, you and your Lord, and fight; we are fighting alongside you. As-Sa'di gives the Companions' reply in that form too. So the same opening stands in both answers. What follows it makes one a refusal and the other a pledge. At-Tabari introduces it as the opposite of what Musa's people said, and the whole opposition sits in the last few words.",
+            "bn": "তাবারীর একটি বর্ণনা আছে তারিকের সূত্রে, তিনি এর কোনো মান বলেননি। সেখানে মিকদাদ (রাঃ) পুরোনো বাক্যটা রেখে দেন, বদলান শুধু শেষটুকু: আপনি আর আপনার রব যান, লড়াই করুন, আমরাও আপনাদের সঙ্গে লড়ছি। সা'দীও সাহাবীদের জবাব এভাবেই আনেন। তাহলে দুই জবাবের শুরুটা একই। এরপর যা আসে, তাতেই একটা হয় অস্বীকৃতি, অন্যটা অঙ্গীকার। তাবারী একে পেশ করেন মূসা (আঃ)-এর কওমের কথার বিপরীত হিসেবে। আর সেই পুরো বৈপরীত্য ধরা আছে শেষের কয়েকটা শব্দে।"
+          },
+          {
+            "en": "As-Sa'di points out the setting: the Prophet ﷺ was consulting his Companions at Badr and had not made the fighting binding on them. At-Tabari, through Qatada, places similar words of al-Miqdad at al-Hudaybiya. Ibn Kathir comments that if this is soundly preserved, he may have repeated then what he had said at Badr. Ibn Kathir also relates a stirring reply from Sa'd ibn Mu'adh (RA); the reflection on 8:6 notes that the sources differ over which Sa'd spoke.",
+            "bn": "সা'দী পরিবেশটা মনে করিয়ে দেন: বদরে নবী ﷺ সাহাবীদের সঙ্গে পরামর্শ করছিলেন, লড়াই তাঁদের উপর বাধ্যতামূলক করে দেননি। তাবারী কাতাদার সূত্রে মিকদাদ (রাঃ)-এর এমন কথাই আনেন হুদাইবিয়ার দিনে। ইবন কাসীরের মন্তব্য, বর্ণনাটা যদি ঠিকভাবে সংরক্ষিত হয়ে থাকে, তবে হতে পারে বদরে যা বলেছিলেন, সেদিন তিনি তা আবার বলেছেন। সা'দ ইবন মুআয (রাঃ)-এর এক উদ্দীপ্ত জবাবও ইবন কাসীর আনেন। কোন সা'দ কথাটা বলেছিলেন, তা নিয়ে সূত্রগুলোর ভিন্নতার কথা আছে ৮:৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Assembly, Not a Nation",
+          "bn": "একটা মজলিস, গোটা জাতি নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: how an assembly answered its prophet on a single occasion. It licenses nothing against any living person or community, and no Jewish neighbour today answers for that sentence. Musa and Harun (AS) were of this people, and so, on the view at-Tabari prefers, were the two men of 5:23. In 7:159 the Qur'an says that among the people of Musa is a community that guides by the truth and does justice by it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতে যা বলা আছে, আয়াত তা-ই বলে: এক মজলিস এক উপলক্ষে তাদের নবীকে কী জবাব দিয়েছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই, আর আজকের কোনো ইহুদি প্রতিবেশী ওই কথার দায় বহন করেন না। মূসা ও হারূন (আঃ) এ কওমেরই মানুষ। তাবারী যে মত বেছে নেন, তাতে ৫:২৩ আয়াতের দুজনও তা-ই। ৭:১৫৯ আয়াতে কুরআন বলে, মূসা (আঃ)-এর কওমের মধ্যে এমন দল আছে, যারা সত্যের পথ দেখায় এবং সে অনুযায়ী ইনসাফ করে।"
+          },
+          {
+            "en": "Nor is it a call to take up arms. The order here came through a prophet standing among them, and the answer at Badr was given to the Prophet ﷺ himself. No one now may step into that place and brand a person who hesitates with this verse. And no fault falls on Musa (AS), who delivered what he was given. A general narration, not attached to this verse, has the Prophet ﷺ recall that Musa was hurt with worse and stayed patient; it is Sahih al-Bukhari 3405, quoted in the reflection on 33:69.",
+            "bn": "অস্ত্র হাতে নেওয়ার ডাকও এটা নয়। এখানে আদেশ এসেছিল তাদের মাঝে দাঁড়ানো এক নবীর মুখে, আর বদরের জবাব দেওয়া হয়েছিল স্বয়ং নবী ﷺ-কে। আজ কেউ সে জায়গায় নিজেকে বসিয়ে দ্বিধায় পড়া কোনো মানুষের গায়ে এ আয়াতের ছাপ মারতে পারে না। মূসা (আঃ)-এর উপরও কোনো দোষ পড়ে না, যা পেয়েছিলেন তা তিনি পৌঁছে দিয়েছেন। একটি সাধারণ হাদীসে, যা এ আয়াতের সঙ্গে যুক্ত নয়, নবী ﷺ স্মরণ করেন, মূসা (আঃ) এর চেয়েও বেশি কষ্ট পেয়ে সবর করেছিলেন। সেটি সহীহ বুখারী ৩৪০৫, পুরোটা আছে ৩৩:৬৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Fear Talks to Allah",
+          "bn": "ভয় যখন আল্লাহর সঙ্গে কথা বলে"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection. Trembling before a duty is not what this verse holds up to us. People tremble before a diagnosis, before an ageing parent's needs, before an apology, before the first prayer in years. The question is what the trembling says. It can go to Allah as, I cannot do this alone, so help me. Or it can harden into a sentence that hands Him the work and keeps the seat. The first is a prayer, even when the voice shakes.",
+            "bn": "এবারের কথাগুলো আমাদের নিজেদের ভাবনা। কোনো দায়িত্বের সামনে কেঁপে ওঠা এ আয়াতের অভিযোগ নয়। মানুষ কাঁপে রোগের রিপোর্ট হাতে নিয়ে, বৃদ্ধ মা-বাবার দেখাশোনার ভার দেখে, মাফ চাইতে গিয়ে, বহু বছর পর প্রথম নামাযে দাঁড়াতে গিয়ে। প্রশ্ন হলো, সেই কাঁপুনি কী বলে। তা আল্লাহর কাছে গিয়ে বলতে পারে, একা আমি পারব না, আমাকে সাহায্য করুন। আবার শক্ত হয়ে এমন কথাও হয়ে যেতে পারে, যা কাজটা তাঁর দিকে ঠেলে দিয়ে নিজের আসনটা আঁকড়ে থাকে। প্রথমটা দোয়া, গলা কাঁপলেও দোয়া।"
+          },
+          {
+            "en": "So listen this week for the small versions. You are the religious one, you pray for the family. She is your mother, you look after her. Allah will sort it out, said with folded hands. Take one such sentence and finish it as al-Miqdad (RA) did: keep the part that is true, change the last clause to I am with you, and do one piece of the work that same day. And if you are the one left standing almost alone, Musa's (AS) next words, in 5:25, are addressed to his Lord.",
+            "bn": "এ সপ্তাহে তাই ছোট ছোট রূপগুলোর দিকে কান পাতুন। আপনি তো দ্বীনদার, পরিবারের জন্য দোয়াটা আপনিই করুন। উনি তো আপনার মা, দেখাশোনা আপনিই করুন। আল্লাহই একটা ব্যবস্থা করবেন, অথচ নিজের হাত গুটানো। এমন একটা কথা বেছে নিয়ে মিকদাদ (রাঃ)-এর মতো করে শেষ করুন: যেটুকু সত্য তা থাক, শেষটুকু বদলে বলুন, আমি সঙ্গে আছি। আর সেদিনই কাজটার একটা অংশ করে ফেলুন। আর প্রায় একা দাঁড়িয়ে থাকা মানুষটা যদি আপনিই হন, তবে মনে রাখুন, ৫:২৫ আয়াতে মূসা (আঃ)-এর ঠিক পরের কথাগুলো তাঁর রবের কাছে।"
+          }
+        ]
+      }
+    ]
+  },
   "5:25-26": {
     "sections": [
       {

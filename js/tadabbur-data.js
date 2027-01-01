@@ -74363,6 +74363,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Harm often slips in with what pleases us. Look at what a pleasure carries before you take it in, and work for the Garden, where delight hides no injury to body or mind.",
     "lessonBn": "ভালো লাগার জিনিসের সঙ্গেই অনেক সময় ক্ষতি ঢুকে পড়ে। কোনো আনন্দ গ্রহণের আগে দেখে নিন তার ভেতরে কী আছে। আর সেই জান্নাতের জন্য আমল করুন, যেখানে আনন্দের আড়ালে শরীর বা মনের কোনো ক্ষতি নেই।"
+  },
+  "5:24": {
+    "reflectionEn": "They had heard the command, the promise, and two brave men pointing at the gate. Their answer: we will never enter it while they are inside. Go, you and your Lord, and fight; we are sitting right here. The fear I can understand. I have stood outside doors too. What stops me is how the fear speaks. It does not say, we are afraid, ask your Lord to help us. It hands the whole duty back, to a prophet and to his Lord, and sits down. This is one crowd on one day, not a measure for any people alive now. It is a question for my own mouth. When a duty frightens me, do I ask Allah for strength, or tell Him to manage without me?",
+    "reflectionBn": "আদেশ তারা শুনেছে, ওয়াদাও শুনেছে। দুজন সাহসী মানুষ ফটকটাও দেখিয়ে দিয়েছেন। তাদের জবাব: ওরা ভেতরে থাকতে আমরা কখনো ঢুকব না। তুমি আর তোমার রব গিয়ে লড়ো, আমরা এখানেই বসে রইলাম। ভয়টা আমি বুঝি। কত দরজার বাইরে আমিও তো দাঁড়িয়ে থেকেছি। আমাকে থামিয়ে দেয় ভয়ের ভাষাটা। সে ভাষা বলে না, আমরা ভয় পাচ্ছি, তোমার রবের কাছে আমাদের জন্য সাহায্য চাও। পুরো দায়িত্বটা একজন নবী আর তাঁর রবের দিকে ঠেলে দিয়ে সে বসে পড়ে। এ হলো এক দিনের এক ভিড়ের কথা, আজকের কোনো জাতিকে মাপার কাঠি নয়। প্রশ্নটা আমার নিজের মুখের জন্য। কোনো দায়িত্ব যখন ভয় ধরায়, আমি কি আল্লাহর কাছে শক্তি চাই, নাকি বলে দিই, আমাকে ছাড়াই হয়ে যাক?",
+    "pointsEn": [
+      "Which duty have I quietly handed back to Allah or to someone else, while I stayed in my seat?",
+      "When I am afraid, do my words to Allah sound like a request for help, or like a refusal?",
+      "Has someone who was trying to lead me to good been left standing alone because of my answer?",
+      "Where have I said never, when the honest word was I am scared?",
+      "To whom can I say this week: go ahead, and I am with you?"
+    ],
+    "pointsBn": [
+      "কোন দায়িত্বটা আমি চুপচাপ আল্লাহর উপর বা অন্য কারও উপর ছেড়ে দিয়ে নিজের জায়গায় বসে আছি?",
+      "ভয় পেলে আল্লাহর কাছে আমার কথাগুলো কেমন শোনায়: সাহায্য চাওয়ার মতো, নাকি মুখ ফিরিয়ে নেওয়ার মতো?",
+      "কেউ আমাকে ভালোর দিকে নিতে চেয়েছিল, আর আমার জবাবে সে একা দাঁড়িয়ে রইল, এমন কি হয়েছে?",
+      "কোথায় আমি বলেছি কখনো না, অথচ সত্যি কথাটা ছিল, আমার ভয় করছে?",
+      "এ সপ্তাহে কাকে বলতে পারি: আপনি এগিয়ে যান, আমি সঙ্গে আছি?"
+    ],
+    "lessonEn": "When a duty frightens you, bring the fear to Allah and ask for help; do not hand the duty back and sit down.",
+    "lessonBn": "কোনো দায়িত্ব ভয় ধরালে সে ভয় নিয়ে আল্লাহর কাছে যান, সাহায্য চান; দায়িত্বটা ফিরিয়ে দিয়ে বসে পড়বেন না।"
   }
 };
 
