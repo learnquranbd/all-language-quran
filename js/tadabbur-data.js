@@ -77581,6 +77581,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being among believers is a gift, but it cannot believe for you. Stop postponing, face your doubts, and turn back to Allah before His command comes.",
     "lessonBn": "মু'মিনদের সঙ্গে থাকা বড় নেয়ামত, কিন্তু সঙ্গ আপনার হয়ে ঈমান আনতে পারে না। আর দেরি নয়। সন্দেহের মুখোমুখি হোন, আর আল্লাহর হুকুম আসার আগেই তাঁর দিকে ফিরুন।"
+  },
+  "42:51": {
+    "reflectionEn": "No human being can summon a word from Allah. This verse names the ways His speech reaches those He chooses: placed in the heart, heard from behind a veil, or carried by a messenger who brings only what he was permitted to bring. Then it gives two names, Most High and Wise. I have never stood at a mountain or met an angel with a message, yet words that came by these ways are on a shelf in my home. I sometimes wish for a sign meant only for me, some clear voice to settle my question. Meanwhile the speech He did send waits to be opened. Perhaps the trouble was never that He was silent. Perhaps I had stopped listening to what had already arrived.",
+    "reflectionBn": "আল্লাহর কাছ থেকে একটা কথা দাবি করে আদায় করবে, এমন সাধ্য কোনো মানুষের নেই। তিনি যাঁদের বেছে নেন, তাঁদের কাছে তাঁর কথা কোন কোন পথে পৌঁছায়, এ আয়াত তা জানিয়ে দেয়: অন্তরে ঢেলে দেওয়া, পর্দার আড়াল থেকে শোনানো, অথবা এমন দূতের হাতে পাঠানো, যিনি অনুমতির বাইরে কিছুই আনেন না। শেষে আসে দুটি নাম: সুউচ্চ, প্রজ্ঞাময়। আমি কোনো পাহাড়ের সামনে দাঁড়াইনি, বার্তা নিয়ে কোনো ফেরেশতাও আমার কাছে আসেননি। অথচ এসব পথে আসা কথাই আমার ঘরের তাকে রাখা আছে। মাঝে মাঝে মন চায় শুধু আমার জন্য একটা ইশারা, এমন এক স্পষ্ট আওয়াজ যা আমার প্রশ্নের মীমাংসা করে দেবে। ওদিকে যে কথা তিনি সত্যিই পাঠিয়েছেন, তা খোলার অপেক্ষায় পড়ে থাকে। হয়তো তিনি কখনো নীরব ছিলেন না। যা এসে গেছে, আমিই হয়তো তা শোনা বন্ধ করে দিয়েছি।",
+    "pointsEn": [
+      "When did I last open the Qur'an as speech sent to me, and not as a page to finish?",
+      "What sign am I waiting for before I act on something the Qur'an has already made clear?",
+      "Do I ever treat a dream or a strong feeling as if it were a message from Allah that others must accept?",
+      "When I carry someone's words to another person, do I add anything of my own on the way?",
+      "What have I sent through a friend or a screen that I would not have said to the person's face?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কুরআন খুলেছি আমার কাছে পাঠানো কথা ভেবে, শুধু পৃষ্ঠা শেষ করার জন্য নয়?",
+      "কুরআন যা আগেই স্পষ্ট করে দিয়েছে, তা মানার আগে আমি আর কোন ইশারার অপেক্ষায় বসে আছি?",
+      "কোনো স্বপ্ন বা মনের প্রবল টানকে আমি কি কখনো আল্লাহর বার্তা বলে ধরে নিয়েছি, যেন অন্যদেরও তা মানতে হবে?",
+      "একজনের কথা আরেকজনের কাছে পৌঁছে দেওয়ার সময় আমি কি পথে নিজের কিছু জুড়ে দিই?",
+      "বন্ধুর মুখে বা মোবাইলের পর্দায় এমন কী কথা পাঠিয়েছি, যা মানুষটার সামনে দাঁড়িয়ে বলতে পারতাম না?"
+    ],
+    "lessonEn": "Do not wait for a private sign; open the Qur'an as speech Allah has already sent you, and carry any message entrusted to you without adding to it.",
+    "lessonBn": "নিজের জন্য আলাদা কোনো ইশারার অপেক্ষায় বসে থাকবেন না। কুরআন খুলুন আপনার কাছে আল্লাহর পাঠানো কথা হিসেবে, আর কারও বার্তা বহন করলে তাতে নিজের কিছু জুড়বেন না।"
   }
 };
 

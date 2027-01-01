@@ -4607,6 +4607,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:51": {
+    "sections": [
+      {
+        "h": {
+          "en": "Except by Three Ways",
+          "bn": "তিনটি পথ ছাড়া নয়"
+        },
+        "p": [
+          {
+            "en": "42:49 and 42:50 have just spoken of what Allah gives to households. Now the surah turns to another gift, His speech. Wa ma kana li-basharin an yukallimahu-llah: it is not for any human being that Allah should speak to him. At-Tabari and the Muyassar both gloss ma kana as ma yanbaghi, it is not fitting, for any human being among the children of Adam. Then comes illa, except, and three ways follow it: by wahy, from behind a veil, or by a messenger whom He sends.",
+            "bn": "৪২:৪৯ ও ৪২:৫০ আয়াতে ছিল সংসারে সংসারে আল্লাহর দানের কথা। এবার সূরা ফিরল আরেক দানের দিকে: তাঁর কথা। ওয়া মা কানা লিবাশারিন আইঁ ইউকাল্লিমাহুল্লাহ: আল্লাহ কোনো মানুষের সঙ্গে কথা বলবেন, এমনটা হওয়ার নয়। তাবারী ও মুয়াসসার দুজনেই মা কানা-র অর্থ করেন মা ইয়াম্বাগী, অর্থাৎ আদমসন্তানের কারও জন্যই তা সাজে না। এরপর ইল্লা, মানে তবে। তার পরে আসে তিনটি পথ: ওহি, পর্দার আড়াল, অথবা তাঁর পাঠানো কোনো দূত।"
+          },
+          {
+            "en": "As-Sa'di hears a reply in these words. Deniers had said, out of arrogance, why does Allah not speak to us, or a sign come to us? That demand stands in 2:118, and the reflection there asks who made it. The answer, he says, is that Allah speaks only to the select of His creation, the prophets and messengers and those He has chosen, and then only in one of these forms.",
+            "bn": "সা'দী এ কথার মধ্যে একটি জবাব শুনতে পান। অস্বীকারকারীরা অহংকার করে বলেছিল, আল্লাহ আমাদের সঙ্গে কথা বলেন না কেন, কিংবা আমাদের কাছে কোনো নিদর্শন আসে না কেন? দাবিটা আছে ২:১১৮ আয়াতে। কারা বলেছিল, সে আলোচনাও সেখানে। সা'দীর মতে জবাব হলো, আল্লাহ কথা বলেন কেবল তাঁর সৃষ্টির বিশিষ্টজনদের সঙ্গে: নবী, রাসূল ও তাঁর বাছাই করা বান্দাদের সঙ্গে। তা-ও এই কয়টি পথের কোনো একটিতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question That Invoked Musa",
+          "bn": "মূসার নজির টেনে এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Other commentators give a different setting. Al-Baghawi and al-Qurtubi relate that some Jews asked the Prophet ﷺ whether he did not speak to Allah and look at Him, if he was a prophet, as they said Musa (AS) had done, and that the verse came down in answer. Al-Qurtubi names his sources: an-Naqqash, al-Wahidi and ath-Tha'labi. Ma'arif al-Qur'an retells it from these two.",
+            "bn": "অন্য কয়েকজন তাফসীরকার ভিন্ন এক প্রেক্ষাপট বলেন। বাগাভী ও কুরতুবী বর্ণনা করেন, কিছু ইহুদি নবী ﷺ-কে জিজ্ঞেস করেছিল, আপনি নবী হলে আল্লাহর সঙ্গে কথা বলেন না কেন, তাঁর দিকে তাকান না কেন? তাদের দাবি ছিল, মূসা (আঃ) তা করেছিলেন। এরপরই নাকি আয়াতটি নাযিল হয়। কুরতুবী তাঁর সূত্রগুলোর নাম দেন: নাক্কাশ, ওয়াহিদী ও সা'লাবী। মাআরিফুল কুরআনও এ দুজনের বরাতে তা শোনায়।"
+          },
+          {
+            "en": "None of them gives a chain or a grading for it here, and at-Tabari and Ibn Kathir do not mention it under this verse. So the answer it ascribes to the Prophet ﷺ is not quoted, and nothing in this article is built on it. It concerns a question put by certain people on one occasion, and licenses nothing against any Jewish person or community, then or now. The verse itself is wider: li-basharin, for any human being.",
+            "bn": "এখানে যে পাঠগুলো দেখা হয়েছে, তাতে তাঁদের কেউ এর সনদ বা মান উল্লেখ করেননি। তাবারী ও ইবন কাসীর এ আয়াতের অধীনে বর্ণনাটি আনেনইনি। তাই নবী ﷺ-এর নামে যে জবাব এতে আছে তা উদ্ধৃত করা হলো না, আর এ লেখার কোনো কথা এর উপর দাঁড়িয়েও নেই। এতে আছে কোনো এক সময়ে কয়েকজন মানুষের করা একটি প্রশ্নের কথা। তখনকার বা আজকের কোনো ইহুদি ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। আয়াতের কথা এর চেয়ে ব্যাপক: লিবাশারিন, কোনো মানুষের জন্যই নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Breathed Into the Heart",
+          "bn": "অন্তরে ফুঁকে দেওয়া কথা"
+        },
+        "p": [
+          {
+            "en": "The first way is wahyan. Al-Qurtubi opens with Mujahid: a breath breathed into the heart, so that it becomes ilham, inspiration. As-Sa'di describes it by what is absent: Allah casts the revelation into the messenger's heart without sending an angel and without addressing him in direct speech. Ibn Kathir adds certainty: the Prophet ﷺ has no doubt that what is cast into him is from Allah. At-Tabari leaves the manner open: Allah reveals to him however He wills, or by inspiration.",
+            "bn": "প্রথম পথ ওয়াহইয়ান। কুরতুবী শুরু করেন মুজাহিদের কথা দিয়ে: অন্তরে একটা ফুঁক দেওয়া হয়, আর তা হয়ে যায় ইলহাম। সা'দী বোঝান কী কী সেখানে নেই তা বলে: আল্লাহ রাসূলের অন্তরে ওহি ঢেলে দেন, কোনো ফেরেশতা পাঠান না, সরাসরি সম্বোধন করেও বলেন না। ইবন কাসীর এর সঙ্গে জুড়ে দেন নিশ্চয়তার কথা। নবী ﷺ-এর অন্তরে যা ঢেলে দেওয়া হয়, তা যে আল্লাহর কাছ থেকে এসেছে, এ নিয়ে তাঁর কোনো সন্দেহ থাকে না। ধরনটা তাবারী খোলা রাখেন: আল্লাহ যেভাবে চান সেভাবে তাঁকে ওহি করেন, অথবা ইলহামের মাধ্যমে।"
+          },
+          {
+            "en": "Dreams are included too. Al-Baghawi says He reveals to him in sleep or by inspiration, and al-Qurtubi reports, from Muhammad ibn Zuhayr, that wahy here is a vision seen in sleep. Ma'arif al-Qur'an joins these: it may come awake or asleep, and the dreams of prophets are a form of wahy because Shaytan has no way into them. The reflection on 37:102 tells of such a dream.",
+            "bn": "কেউ কেউ স্বপ্নের কথাও আনেন। বাগাভী বলেন, তিনি তাঁকে ওহি করেন ঘুমের মধ্যে অথবা ইলহামের মাধ্যমে। কুরতুবী মুহাম্মাদ ইবন যুহাইরের মত উল্লেখ করেন: এখানে ওহি মানে ঘুমের মধ্যে দেখা স্বপ্ন। মাআরিফুল কুরআন দুটোকে মেলায়। জেগে থাকা অবস্থায়ও এটা আসতে পারে, ঘুমেও আসতে পারে। নবীদের স্বপ্নও ওহি, কারণ শয়তান সেখানে ঢোকার পথ পায় না। এমনই এক স্বপ্নের কথা আছে ৩৭:১০২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "All of this describes prophets, not the rest of us. 33:40 names Muhammad ﷺ the seal of the prophets, and the reflection there explains what that closes. A vivid dream or a sudden conviction may comfort a believer. It is not the wahy that brings a religion or a command, and no one may bind another person with it.",
+            "bn": "এসবই নবীদের কথা, আমাদের নয়। ৩৩:৪০ আয়াত মুহাম্মাদ ﷺ-কে নবীদের শেষ বলে ঘোষণা করেছে। এতে কোন দরজা বন্ধ হলো, তা সেখানকার আলোচনায় আছে। স্পষ্ট কোনো স্বপ্ন বা হঠাৎ জাগা বিশ্বাস মুমিনকে সান্ত্বনা দিতে পারে। কিন্তু যে ওহি দীন বা হুকুম নিয়ে আসে, এটা তা নয়। এ দিয়ে অন্য কাউকে বেঁধে ফেলার অধিকারও কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speech Heard, Speaker Unseen",
+          "bn": "কথা শোনা যায়, দেখা যায় না"
+        },
+        "p": [
+          {
+            "en": "The second way is min wara'i hijab, from behind a veil. At-Tabari explains: He speaks to him so that he hears His speech and does not see Him, as He spoke to His prophet Musa (AS). Al-Baghawi says the same, and as-Suddi, al-Qurtubi, as-Sa'di and the Muyassar all give Musa as the example. Ibn Kathir recalls that Musa asked to see Him after being spoken to, and that was withheld. The request is told under 7:143, the speech under 4:164.",
+            "bn": "দ্বিতীয় পথ মিন ওয়ারাই হিজাব, পর্দার আড়াল থেকে। তাবারী বোঝান: আল্লাহ এমনভাবে কথা বলেন যে বান্দা তাঁর কথা শোনে কিন্তু তাঁকে দেখে না, যেমন তিনি তাঁর নবী মূসা (আঃ)-এর সঙ্গে কথা বলেছিলেন। বাগাভীও তা-ই বলেন। সুদ্দী, কুরতুবী, সা'দী ও মুয়াসসার সবাই মূসার উদাহরণ দেন। ইবন কাসীর ঘটনার ক্রমটা মনে করিয়ে দেন। আগে মূসার সঙ্গে কথা বলা হয়েছিল, তারপর তিনি দেখতে চেয়েছিলেন, আর তা তাঁকে দেওয়া হয়নি। সেই চাওয়ার কথা আছে ৭:১৪৩ আয়াতের আলোচনায়, আর কথা বলার প্রসঙ্গ ৪:১৬৪ আয়াতে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an is careful about the veil. It is not something that could hide Allah, for nothing can hide Him; it is the weakness of human sight that stands as a curtain. In Paradise, it says, that sight will be strengthened and its people will see Him, as the reflection on 75:23 tells. The Muyassar finds in the verse an affirmation that Allah speaks, in the way that befits His majesty. None of them describes how, and nothing is added here.",
+            "bn": "পর্দাটা নিয়ে মাআরিফুল কুরআন সাবধানে কথা বলে। এ এমন কিছু নয় যা আল্লাহকে আড়াল করতে পারে, কারণ কোনো কিছুই তাঁকে আড়াল করতে পারে না। মানুষের দৃষ্টির দুর্বলতাই এখানে পর্দা। জান্নাতে সেই দৃষ্টিকে শক্তি দেওয়া হবে, আর জান্নাতবাসীরা তাঁকে দেখবে। এই আশার কথা আছে ৭৫:২৩ আয়াতের আলোচনায়। মুয়াসসার বলে, এ আয়াত প্রমাণ করে আল্লাহ কথা বলেন, তাঁর মহিমার সঙ্গে যেমন মানায় তেমনভাবে। কীভাবে, তা তাঁরা কেউ বর্ণনা করেননি। এখানেও কিছু যোগ করা হলো না।"
+          },
+          {
+            "en": "Where does the rule apply? Ibn Kathir cites a report about how Allah spoke to the father of Jabir ibn 'Abdullah (RA) after he was killed at Uhud, and answers that it belongs to the barzakh, while the verse is about this world. At-Tirmidhi grades that hadith hasan gharib, so it is only mentioned here, as it is under 3:169. Ma'arif al-Qur'an reasons alike about the Night of Ascension: if direct conversation then is established, as certain scholars say, it took place in the heavens. Allah knows best, it adds.",
+            "bn": "নিয়মটা কোথায় খাটে? জাবির ইবন আবদুল্লাহ (রাঃ)-এর বাবা উহুদে শহীদ হওয়ার পর আল্লাহ তাঁর সঙ্গে কীভাবে কথা বলেছিলেন, ইবন কাসীর সে বিষয়ের একটি বর্ণনা আনেন। তারপর জবাব দেন, সেটা বারযাখের কথা, আর আয়াতটি এই দুনিয়ার ব্যাপারে। তিরমিযী হাদীসটিকে হাসান গরীব বলেছেন, তাই ৩:১৬৯ আয়াতের আলোচনার মতো এখানেও শুধু উল্লেখ করা হলো। মিরাজের রাত নিয়ে মাআরিফুল কুরআনের যুক্তিও একই ধাঁচের। কোনো কোনো আলেম যেমন বলেন, সে রাতে সরাসরি কথা হওয়া যদি প্রমাণিত হয়, তবে তা হয়েছিল আসমানে। শেষে লেখে, আল্লাহই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'A'isha Recites It to Masruq",
+          "bn": "মাসরূককে আয়েশার তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "A hadith in both Sahihs, which the commentaries read here do not bring, uses this verse as an argument. Masruq asked 'A'isha (RA) whether Muhammad ﷺ had seen his Lord. Muslim's longer version (177), where she recites our verse to its end, is told in the reflection on 53:13, and the Prophet's ﷺ own reply in the one on 53:5. Al-Bukhari's shorter form, number 4855 in his Sahih, follows whole.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটি এ আয়াতের অধীনে হাদীসটি আনেনি। তবু দুই সহীহ গ্রন্থেই এমন একটি হাদীস আছে, যেখানে আয়াতটি দলিল হিসেবে ব্যবহার হয়েছে। মাসরূক আয়েশা (রাঃ)-কে জিজ্ঞেস করেছিলেন, মুহাম্মাদ ﷺ কি তাঁর রবকে দেখেছেন? মুসলিমের দীর্ঘ বর্ণনায় (১৭৭) তিনি আমাদের আয়াতটি শেষ পর্যন্ত পড়েন। সেই আলাপ আছে ৫৩:১৩ আয়াতের আলোচনায়, আর নবী ﷺ-এর নিজের জবাব ৫৩:৫ আয়াতে। বুখারীর সহীহ গ্রন্থে (৪৮৫৫) আছে সংক্ষিপ্ত একটি রূপ। নিচে তা পুরোটা দেওয়া হলো।"
+          },
+          {
+            "en": "Narrated Masruq: I said to `Aisha, \"O Mother! Did Prophet Muhammad see his Lord?\" Aisha said, \"What you have said makes my hair stand on end ! Know that if somebody tells you one of the following three things, he is a liar: Whoever tells you that Muhammad saw his Lord, is a liar.\" Then Aisha recited the Verse: 'No vision can grasp Him, but His grasp is over all vision. He is the Most Courteous Well-Acquainted with all things.' (6.103) 'It is not fitting for a human being that Allah should speak to him except by inspiration or from behind a veil.' (42.51)",
+            "bn": "\"মাসরূক থেকে বর্ণিত। তিনি বলেন, আমি আয়েশা (রাঃ)-কে বললাম, হে আম্মাজান, মুহাম্মাদ ﷺ কি তাঁর রবকে দেখেছেন? তিনি বললেন, তুমি যা বললে তাতে আমার গায়ের লোম দাঁড়িয়ে গেছে। তিনটি কথা কি তোমার খেয়ালে নেই? যে তোমাকে এগুলোর একটিও বলবে, সে মিথ্যা বলেছে। যে তোমাকে বলবে মুহাম্মাদ ﷺ তাঁর রবকে দেখেছেন, সে মিথ্যা বলেছে। তারপর তিনি পড়লেন: 'দৃষ্টি তাঁকে আয়ত্ত করতে পারে না, কিন্তু তিনি সব দৃষ্টিকে আয়ত্ত করেন। তিনি সূক্ষ্মদর্শী, সর্বজ্ঞ।' (৬.১০৩) 'কোনো মানুষের জন্য এমন নয় যে আল্লাহ তার সঙ্গে কথা বলবেন, তবে ওহির মাধ্যমে অথবা পর্দার আড়াল থেকে।' (৪২.৫১)\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "`Aisha further said, \"And whoever tells you that the Prophet knows what is going to happen tomorrow, is a liar.\" She then recited: 'No soul can know what it will earn tomorrow.' (31.34) She added: \"And whoever tell you that he concealed (some of Allah's orders), is a liar.\" Then she recited: 'O Apostle! Proclaim (the Message) which has been sent down to you from your Lord..' (5.67) `Aisha added. \"But the Prophet (ﷺ) saw Gabriel in his true form twice.\" The words are hers, a Companion answering with the Qur'an.",
+            "bn": "\"আর যে তোমাকে বলবে, আগামীকাল কী আছে তা তিনি জানেন, সে মিথ্যা বলেছে। তারপর তিনি পড়লেন: 'কোনো প্রাণ জানে না আগামীকাল সে কী অর্জন করবে।' (৩১.৩৪) আর যে তোমাকে বলবে তিনি কিছু গোপন করেছেন, সে মিথ্যা বলেছে। তারপর তিনি পড়লেন: 'হে রাসূল, আপনার রবের কাছ থেকে আপনার প্রতি যা নাযিল হয়েছে তা পৌঁছে দিন।' (৫.৬৭) তবে তিনি জিবরীল (আঃ)-কে তাঁর নিজ রূপে দুবার দেখেছেন।\" (আমাদের অনুবাদ) কথাগুলো আয়েশা (রাঃ)-এর নিজের: কুরআন দিয়ে জবাব দিচ্ছেন এক সাহাবী।"
+          },
+          {
+            "en": "She sets our verse beside 6:103 to answer a question about seeing Him. Not every Companion answered that question as she did. Muslim records from Ibn 'Abbas (RA) that the Prophet ﷺ saw Him with his heart. The reflection on 53:7 places the two reports side by side and leaves the difference standing, and so does this article.",
+            "bn": "তিনি আমাদের আয়াতটিকে ৬:১০৩ আয়াতের পাশে রেখেছেন। প্রশ্নটা ছিল আল্লাহকে দেখা নিয়ে। তবে সব সাহাবী তাঁর মতো উত্তর দেননি। মুসলিম ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ তাঁকে অন্তর দিয়ে দেখেছেন। ৫৩:৭ আয়াতের আলোচনা দুটি বর্ণনাকে পাশাপাশি রেখে মতভেদটা যেমন আছে তেমনই থাকতে দিয়েছে। এখানেও তা-ই করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Messenger Who Adds Nothing",
+          "bn": "যে দূত কিছুই জোড়েন না"
+        },
+        "p": [
+          {
+            "en": "The third way: or He sends a messenger, who then reveals by His leave what He wills. At-Tabari, al-Baghawi and as-Sa'di say this messenger is an angel, Jibril (AS) or another. Two limits are set on him: bi-idhnihi, by His leave, and ma yasha', what He wills. As-Sa'di and the Muyassar explain the first: by his Lord's permission, and not merely by his own desire.",
+            "bn": "তৃতীয় পথ: অথবা তিনি এক দূত পাঠান, যিনি তাঁর অনুমতিতে তিনি যা চান তা ওহি করেন। তাবারী, বাগাভী ও সা'দী বলেন, এই দূত একজন ফেরেশতা, জিবরীল (আঃ) বা অন্য কেউ। তাঁর জন্য দুটি সীমা টানা আছে: বিইযনিহি, তাঁর অনুমতিতে, আর মা ইয়াশাউ, তিনি যা চান। প্রথমটির ব্যাখ্যা দেন সা'দী ও মুয়াসসার: রবের অনুমতিতে, নিছক নিজের ইচ্ছায় নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an calls this the most common way, and the way the whole Qur'an came down. The angel came sometimes in his original form and sometimes in human form. Al-Qurtubi says that in this way the prophets hear the angel's speech and see him with their own eyes, and that Jibril (AS) came so to the Prophet ﷺ. Al-Bukhari's hadith on what receiving was like, at times a sound like a bell, at times an angel speaking as a man, is quoted under 42:3.",
+            "bn": "মাআরিফুল কুরআনের মতে এ পথেই ওহি সবচেয়ে বেশি এসেছে, আর গোটা কুরআন নাযিল হয়েছে এভাবেই। ফেরেশতা কখনো আসতেন নিজের আসল রূপে, কখনো মানুষের রূপে। কুরতুবী বলেন, এ পথে নবীরা ফেরেশতার কথা কানে শোনেন আর তাঁকে চোখে দেখেন। নবী ﷺ-এর কাছে জিবরীল (আঃ) এভাবেই আসতেন। গ্রহণ করার অভিজ্ঞতাটা কেমন ছিল, তা আছে বুখারীর একটি হাদীসে, যা ৪২:৩ আয়াতের আলোচনায় উদ্ধৃত হয়েছে: কখনো ঘণ্টার আওয়াজের মতো, কখনো মানুষের রূপে ফেরেশতার কথা বলা।"
+          },
+          {
+            "en": "Al-Qurtubi reports from Ibn 'Abbas (RA), without a chain: Jibril (AS) came down to every prophet, yet of them only Muhammad ﷺ, 'Isa, Musa and Zakariyya (AS) saw him, and for the rest it was inspiration in sleep. And under 'it is said', another reading of the three ways: wahy is the sending of Jibril, the veil is as with Musa, and the messenger is one sent to all people. On that reading the third way reaches us too, since Allah's words came to us through a human messenger.",
+            "bn": "কুরতুবী ইবন আব্বাস (রাঃ) থেকে সনদ ছাড়া বর্ণনা করেন: জিবরীল (আঃ) প্রত্যেক নবীর কাছেই নেমেছেন, তবে তাঁদের মধ্যে তাঁকে দেখেছেন কেবল মুহাম্মাদ ﷺ, ঈসা, মূসা ও যাকারিয়া (আঃ)। বাকিদের বেলায় তা ছিল ঘুমের মধ্যে ইলহাম। 'বলা হয়' বলে তিনি এই তিনটি পথের আরেকটি ব্যাখ্যাও আনেন। ওহি মানে জিবরীলকে পাঠানো, পর্দার আড়াল মানে মূসার ঘটনা, আর দূত মানে সব মানুষের কাছে পাঠানো রাসূল। এ ব্যাখ্যায় তৃতীয় পথটি আমাদের পর্যন্তও পৌঁছায়। আল্লাহর কথা তো আমরা একজন মানব রাসূলের মাধ্যমেই পেয়েছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Recitations of Yursil",
+          "bn": "ইউরসিলা, না ইউরসিলু"
+        },
+        "p": [
+          {
+            "en": "The reciters differ over two vowels. Nafi' reads aw yursilu rasulan fa-yuhi, with a damma on the first verb and a still ya' on the second; the others read yursila and fa-yuhiya. At-Tabari, al-Baghawi and al-Qurtubi explain both. In the second reading the verb is joined to the place of wahyan, as if to say: except that He reveals to him, or sends a messenger. In Nafi's reading a new statement begins: and He sends.",
+            "bn": "দুটি হরকত নিয়ে কারিদের পাঠে পার্থক্য আছে। নাফি' পড়েন আও ইউরসিলু রাসূলান ফাইউহী: প্রথম ক্রিয়ার শেষে পেশ, দ্বিতীয়টির ইয়া সাকিন। বাকিরা পড়েন ইউরসিলা ও ফাইউহিয়া। তাবারী, বাগাভী ও কুরতুবী দুটোই ব্যাখ্যা করেন। দ্বিতীয় পাঠে ক্রিয়াটি ওয়াহইয়ান শব্দের অবস্থানের সঙ্গে যুক্ত। অর্থ দাঁড়ায়: তবে তিনি তাকে ওহি করবেন, অথবা দূত পাঠাবেন। নাফি'র পাঠে এখান থেকে নতুন কথা শুরু হয়। মানে দাঁড়ায়: আর তিনি পাঠান।"
+          },
+          {
+            "en": "Al-Qurtubi then warns against one wrong joining. If yursila were tied back to an yukallimahu, that He should speak to him, the sentence would say that it is not for any human being to be sent as a messenger, or to have a messenger sent to him. That would ruin the meaning, he says, because Allah did send messengers from among human beings and did send messengers to them.",
+            "bn": "এরপর কুরতুবী একটা ভুল সংযোগের ব্যাপারে সাবধান করেন। ইউরসিলা শব্দটিকে যদি পেছনের আইঁ ইউকাল্লিমাহু, অর্থাৎ 'তিনি তার সঙ্গে কথা বলবেন'-এর সঙ্গে জোড়া হতো, তাহলে বাক্যের মানে হয়ে যেত: কোনো মানুষকে রাসূল করে পাঠানো হবে না, কোনো মানুষের কাছে রাসূল পাঠানোও হবে না। তাঁর মতে এতে অর্থটাই নষ্ট হয়ে যায়। আল্লাহ তো মানুষের মধ্য থেকেই রাসূল পাঠিয়েছেন, মানুষের কাছেও পাঠিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is a Sent Message Speech?",
+          "bn": "পাঠানো বার্তাও কি কথা বলা?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a practical question from the verse. A man swears not to speak to someone, then sends him a messenger. Has he broken his oath? Some argued from this verse that he has, unless he meant speaking face to face, since the one who sends is counted here as speaking to the one he sends to. Ibn al-Mundhir, whom he quotes, lists the disagreement: ath-Thawri said a messenger is not speech, and Ibn al-Mundhir himself saw no breach in a letter or a messenger. Al-Qurtubi holds with the argument from the verse. The reflection on 19:11 treats letters.",
+            "bn": "আয়াতটি থেকে কুরতুবী একটা বাস্তব প্রশ্ন তোলেন। একজন কসম করল অমুকের সঙ্গে কথা বলবে না, তারপর তার কাছে লোক পাঠাল। কসম কি ভাঙল? কেউ কেউ এ আয়াত দিয়ে যুক্তি দেন, ভেঙেছে, যদি না সে সামনাসামনি কথা বলার নিয়ত করে থাকে। কারণ যিনি দূত পাঠান, আয়াতে তাঁকেও কথা বলছেন বলে ধরা হয়েছে। কুরতুবী ইবনুল মুনযিরের উদ্ধৃতিতে মতভেদটা তুলে ধরেন। সাওরী বলেছেন, দূত পাঠানো কথা বলা নয়। ইবনুল মুনযিরের নিজের মতে চিঠি বা দূত কোনোটিতেই কসম ভাঙে না। কুরতুবী আয়াতের যুক্তিটাই নেন। চিঠির প্রসঙ্গ আছে ১৯:১১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "This is reported as their discussion and not as a ruling; anyone with an oath to settle should ask a scholar. But the thought behind it reaches further. What I send through another is still something I have said. A harsh line passed on by a cousin, a message typed and forwarded: each of these is my speech, and I answer for it. The one in the middle has a duty as well, to carry what was given and add nothing.",
+            "bn": "এটা তাঁদের আলোচনার বিবরণ, কোনো ফতোয়া নয়। কসম নিয়ে কারও সমস্যা থাকলে আলেমকে জিজ্ঞেস করা উচিত। তবে এর পেছনের ভাবনাটা আরও দূর পর্যন্ত যায়। অন্যের হাতে যা পাঠাই, তা আমারই বলা কথা। চাচাতো ভাইয়ের মুখে পাঠানো একটা কড়া কথা, টাইপ করে ফরওয়ার্ড করা একটা মেসেজ: সবই আমার কথা, জবাবও আমাকেই দিতে হবে। মাঝখানে যে থাকে, দায়িত্ব তারও আছে। যা দেওয়া হয়েছে তা-ই পৌঁছে দেওয়া, নিজের কিছু না জোড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Most High, Yet He Speaks",
+          "bn": "সুউচ্চ, তবু তিনি কথা বলেন"
+        },
+        "p": [
+          {
+            "en": "The verse closes, innahu 'aliyyun hakim: He is Most High, Wise. At-Tabari reads the first name as height over everything, and power, and the second as wisdom in His ordering of His creation. As-Sa'di says He is high in His essence, His attributes and His acts, and is wise in putting each thing in its place, among created things and among laws. No one climbs to Him to demand a word; He alone chooses who is addressed, and how.",
+            "bn": "আয়াত শেষ হয় ইন্নাহু আলিয়্যুন হাকীম দিয়ে: তিনি সুউচ্চ, প্রজ্ঞাময়। তাবারীর কাছে প্রথম নামের অর্থ সবকিছুর উপরে তাঁর উচ্চতা ও ক্ষমতা, আর দ্বিতীয়টির অর্থ সৃষ্টির পরিচালনায় তাঁর প্রজ্ঞা। সা'দী বলেন, তিনি সত্তায়, গুণে ও কাজে সুউচ্চ। আর তিনি প্রজ্ঞাময়, কারণ সৃষ্টি হোক বা বিধান, প্রতিটি জিনিস তিনি তার ঠিক জায়গায় রাখেন। কেউ উপরে উঠে গিয়ে তাঁর কাছ থেকে কথা আদায় করতে পারে না। কাকে সম্বোধন করবেন, কোন পথে করবেন, তা তিনিই ঠিক করেন।"
+          },
+          {
+            "en": "The next verse, 42:52, turns to what was revealed to the Prophet ﷺ. For a reader, this verse changes how a page of the Qur'an feels in the hand. These words were sent by the Most High, carried by an angel who added nothing, recited by a Prophet ﷺ who hid nothing, and they have reached my table. Before I ask for another word, have I listened to this one?",
+            "bn": "পরের আয়াত ৪২:৫২ চলে যায় নবী ﷺ-এর কাছে যা ওহি হয়েছে তার কথায়। পাঠকের হাতে কুরআনের একটা পৃষ্ঠা কেমন লাগে, এ আয়াত তা বদলে দেয়। এ কথা পাঠিয়েছেন সুউচ্চ আল্লাহ। বয়ে এনেছেন এক ফেরেশতা, যিনি কিছু জোড়েননি। পড়ে শুনিয়েছেন এক নবী ﷺ, যিনি কিছু লুকাননি। তারপর তা এসে পৌঁছেছে আমার টেবিলে। আরেকটা কথা চাওয়ার আগে, এই কথাটা কি আমি শুনেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "42:52": {
     "sections": [
       {
