@@ -75103,6 +75103,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you pray for those who will come after you, ask above all that your Lord be pleased with them; everything else they inherit matters less.",
     "lessonBn": "আপনার পরে যারা আসবে, তাদের জন্য দোয়া করলে সবার আগে চান আপনার রব যেন তাদের উপর সন্তুষ্ট থাকেন। উত্তরাধিকারে আর যা-ই পাক, এর চেয়ে বড় কিছু নেই।"
+  },
+  "7:167": {
+    "reflectionEn": "This is a hard verse to hear, and an easy one to misuse. It speaks of a people's reckoning, and says their Lord would send against them those who would make them suffer. The sending is His. Nothing in it hands me a task, or a right to scorn anyone alive today, Jews included. Then the verse ends with two truths in one breath: your Lord is swift in penalty, and He is Forgiving, Merciful. I need both. Without the first I grow careless, and without the second I give up. So when I read of someone else's reckoning, I want to stop looking sideways. What have I been putting off, and why wait, when mercy is named in the very same verse?",
+    "reflectionBn": "এ আয়াত শোনা কঠিন, আর এর অপব্যবহার করা সহজ। এখানে এক জনগোষ্ঠীর হিসাবের কথা আছে। তাদের রব তাদের বিরুদ্ধে এমন লোক পাঠাবেন, যারা তাদের কষ্ট দেবে। পাঠানোর কাজটা আল্লাহর। আমার হাতে এখানে কোনো দায়িত্ব তুলে দেওয়া হয়নি। আজকের জীবিত কাউকে, ইহুদিদেরও, হেয় করার অধিকার আমি এখান থেকে পাই না। তারপর আয়াতটি এক নিঃশ্বাসে দুটি সত্য বলে শেষ হয়: আপনার রব দ্রুত শাস্তি দেন, আর তিনি ক্ষমাশীল, দয়ালু। দুটোই আমার দরকার। প্রথমটা ভুলে গেলে আমি বেপরোয়া হয়ে যাই, দ্বিতীয়টা ভুলে গেলে হাল ছেড়ে দিই। তাই অন্যের হিসাবের কথা পড়ার সময় আমি আর আশেপাশে তাকাতে চাই না। আমি নিজে কোন কাজটা ফেলে রেখেছি? একই আয়াতে যখন রহমতের কথাও আছে, তখন আর দেরি কেন?",
+    "pointsEn": [
+      "When I read about a people being punished, do I look for myself in the verse, or for someone to blame?",
+      "Which of the two closing truths do I tend to forget, that He is swift in penalty or that He is Forgiving and Merciful?",
+      "What wrong have I kept going because nothing has happened to me yet?",
+      "Have I ever spoken of a whole people with contempt, and what would it take to put that right?",
+      "If I have authority over anyone, at home or at work, does anyone suffer needlessly because of me?"
+    ],
+    "pointsBn": [
+      "কোনো জনগোষ্ঠীর শাস্তির কথা পড়লে আমি কি আয়াতে নিজেকে খুঁজি, নাকি দোষ দেওয়ার মতো কাউকে খুঁজি?",
+      "শেষের দুটি সত্যের কোনটা আমি বেশি ভুলে যাই: তিনি দ্রুত শাস্তি দেন, নাকি তিনি ক্ষমাশীল ও দয়ালু?",
+      "এখনো কিছু হয়নি বলে কোন অন্যায়টা আমি চালিয়ে যাচ্ছি?",
+      "গোটা কোনো জনগোষ্ঠীকে নিয়ে আমি কি কখনো অবজ্ঞার সুরে কথা বলেছি? সেটা শুধরাতে আমাকে কী করতে হবে?",
+      "ঘরে বা কাজে কারও উপর যদি আমার কর্তৃত্ব থাকে, আমার কারণে কেউ কি অকারণে কষ্ট পাচ্ছে?"
+    ],
+    "lessonEn": "Leave every people's reckoning to Allah, harm no one in its name, and turn back to Him yourself today: He is swift in penalty, and He is Forgiving, Merciful.",
+    "lessonBn": "প্রতিটি জনগোষ্ঠীর হিসাব আল্লাহর হাতে ছেড়ে দিন, তার দোহাই দিয়ে কারও ক্ষতি করবেন না। আর নিজে আজই তাঁর দিকে ফিরে আসুন। তিনি দ্রুত শাস্তি দেন, আবার তিনি ক্ষমাশীল, দয়ালু।"
   }
 };
 

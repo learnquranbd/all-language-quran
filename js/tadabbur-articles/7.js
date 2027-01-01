@@ -16183,6 +16183,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:167": {
+    "sections": [
+      {
+        "h": {
+          "en": "First, What It Does Not Permit",
+          "bn": "শুরুতেই একটি সীমারেখা"
+        },
+        "p": [
+          {
+            "en": "The story of the town by the sea ended in 7:166. This verse begins again with wa idh, and when, and at-Tabari supplies the verb it leans on: remember, O Muhammad. What is to be remembered is an announcement: that your Lord would send upon them, until the Day of Resurrection, those who would afflict them with the worst torment. The verse then closes on two descriptions of Allah, swift in penalty, and Forgiving, Merciful. The next verse, 7:168, says that among the same people were the righteous.",
+            "bn": "সাগরপাড়ের জনপদের কাহিনি শেষ হয়েছে ৭:১৬৬ আয়াতে। এ আয়াত নতুন করে শুরু হয় ওয়া ইয দিয়ে, আর যখন। এর সঙ্গে যে ক্রিয়াটি ধরে নিতে হয়, তাবারী সেটি বলে দেন: হে মুহাম্মাদ, স্মরণ করুন। স্মরণ করার বিষয়টি এক ঘোষণা। আপনার রব কিয়ামতের দিন পর্যন্ত তাদের উপর এমন লোক পাঠাবেন, যারা তাদের নিকৃষ্ট শাস্তি দেবে। তারপর আল্লাহর দুটি পরিচয় দিয়ে আয়াত শেষ হয়: তিনি দ্রুত শাস্তি দেন, আর তিনি ক্ষমাশীল, দয়ালু। ঠিক পরের আয়াত ৭:১৬৮ বলে, এই একই মানুষদের মধ্যে সৎকর্মশীলরাও ছিল।"
+          },
+          {
+            "en": "This needs saying plainly, and before anything else. The verse reports an act of Allah; it gives no human being a task. It licenses nothing against any living person or community, Jews today included: no harm, no insult, no suspicion, no pleasure in their suffering. Who falls under such a sentence, and when, is known to the One who passed it, and 6:164 says that no bearer of burdens bears the burden of another. Nobody may appoint himself the one who is sent.",
+            "bn": "সবকিছুর আগে কথাটা সোজাসুজি বলা দরকার। আয়াতটি আল্লাহর একটি কাজের খবর দেয়, কোনো মানুষের হাতে কোনো দায়িত্ব দেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, আজকের ইহুদিদের বিরুদ্ধেও, এ আয়াত কোনো কিছুর অনুমতি দেয় না। ক্ষতি করা নয়, অপমান নয়, সন্দেহ নয়, তাদের কষ্টে খুশি হওয়াও নয়। এমন রায় কার উপর পড়ে, কখন পড়ে, তা জানেন সেই সত্তা যিনি রায় দিয়েছেন। আর ৬:১৬৪ আয়াত বলে, কেউ অন্যের বোঝা বইবে না। নিজেকে সেই পাঠানো লোক বলে দাবি করার অধিকার কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told, Commanded, or Decreed",
+          "bn": "জানালেন, আদেশ দিলেন, ফয়সালা করলেন"
+        },
+        "p": [
+          {
+            "en": "The opening verb is ta'adhdhana, met again in 14:7, where Allah announces increase for the grateful; the reflection there follows its form and root. Here it is heard in several ways. At-Tabari takes it as a'lama, He made known. From Mujahid he relays amara, He commanded. Al-Baghawi adds two more: Ibn 'Abbas (RA) said it means your Lord said, and 'Ata' said your Lord decreed. As-Sa'di and the Muyassar both call it an explicit announcement.",
+            "bn": "শুরুর ক্রিয়াটি তাআযযানা। এটি আবার এসেছে ১৪:৭ আয়াতে, যেখানে আল্লাহ শোকরগুজারদের বাড়িয়ে দেওয়ার ঘোষণা দেন। শব্দটির গঠন আর ধাতুর আলোচনা সেই আয়াতের লেখায় আছে। এখানে শব্দটিকে কয়েকভাবে বোঝা হয়েছে। তাবারীর কাছে এর মানে আ'লামা, জানিয়ে দিলেন। মুজাহিদ থেকে তিনি আনেন আমারা, আদেশ দিলেন। বাগাভী আরও দুটি অর্থ যোগ করেন। ইবন আব্বাস (রাঃ) বলেন, এর মানে আপনার রব বললেন। আতা বলেন, আপনার রব ফয়সালা করলেন। সা'দী আর মুয়াসসার দুজনেই একে বলেন সুস্পষ্ট ঘোষণা।"
+          },
+          {
+            "en": "Ibn Kathir hears something firmer underneath. The wording, he says, carries the sense of an oath, and that is why it is answered with the emphatic lam of la-yab'athanna, He will surely send. Al-Qurtubi asks a different question: who was told? He explains that Allah informed their forebears that if they altered things and did not believe in the unlettered Prophet ﷺ, He would send against them those who would punish them. On his reading the announcement comes with an if. It was a warning, given ahead of time to people who could still choose.",
+            "bn": "ইবন কাসীর এর নিচে আরও দৃঢ় একটা সুর শোনেন। তাঁর কথায়, শব্দটির ভেতরে কসমের অর্থ আছে। সে জন্যই এর জবাবে এসেছে জোর দেওয়ার লাম: লাইয়াবআসান্না, তিনি অবশ্যই পাঠাবেন। কুরতুবী অন্য একটি প্রশ্নের জবাব দেন: কাকে জানানো হয়েছিল? তিনি বলেন, আল্লাহ তাদের পূর্বপুরুষদের জানিয়েছিলেন, তারা যদি বদলে ফেলে আর উম্মী নবীর ﷺ উপর ঈমান না আনে, তবে তিনি তাদের বিরুদ্ধে এমন কাউকে পাঠাবেন, যে তাদের শাস্তি দেবে। তাঁর পাঠে ঘোষণাটির সঙ্গে একটা 'যদি' জুড়ে আছে। এটা ছিল আগাম সাবধানবাণী, আর যাদের বলা হয়েছিল তাদের সামনে তখনো বেছে নেওয়ার সুযোগ ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Upon Them: Conduct, Not Descent",
+          "bn": "তাদের উপর: বংশ নয়, আচরণ"
+        },
+        "p": [
+          {
+            "en": "The verse says only 'alayhim, upon them, and the commentators fill in the pronoun from the passage. At-Tabari, Ibn Kathir, al-Baghawi and the Muyassar say the Jews. As-Suddi, in at-Tabari, says the Children of Israel, and a report from Sa'id ibn Jubayr says the People of the Book. Those are their identifications, and a fair account has to record them. The passage they are reading, though, has just told of one town, in which 7:165 says that those who forbade evil were saved and those who did wrong were seized.",
+            "bn": "আয়াতে আছে শুধু আলাইহিম, তাদের উপর। এই সর্বনাম কাদের বোঝায়, তাফসীরকারেরা তা আগের আলোচনা থেকে ঠিক করেন। তাবারী, ইবন কাসীর, বাগাভী আর মুয়াসসার বলেন, ইহুদিরা। তাবারীতে সুদ্দী বলেন, বানী ইসরাঈল। সাঈদ ইবন জুবাইরের এক বর্ণনায় আছে, আহলে কিতাব। এগুলো তাঁদের দেওয়া পরিচয়, আর সৎভাবে লিখতে গেলে তা জানাতেই হয়। তবে যে আলোচনা তাঁরা পড়ছেন, সেখানে এইমাত্র একটি জনপদের কথা বলা হয়েছে। ৭:১৬৫ আয়াত বলে, সেখানে যারা মন্দ কাজে বাধা দিত তারা রক্ষা পেয়েছিল, আর যারা জুলুম করেছিল তারা ধরা পড়েছিল।"
+          },
+          {
+            "en": "Nor do they give ancestry as the reason. Ibn Kathir says it was because of their disobedience, their going against Allah's commands and law, and their use of devices to reach what was forbidden, which recalls the town and its sabbath in 7:163. At-Tabari explains the penalty as meant for whoever has earned it by disbelief and disobedience. As-Sa'di says simply: for whoever disobeys Him. Each of these reasons, we would add ourselves, is something a person does. Nobody is born into any of them, and all of them can be found in a reader of any community.",
+            "bn": "কারণ হিসেবে তাঁরা বংশের কথা বলেন না। ইবন কাসীর বলেন, এর কারণ তাদের নাফরমানি, আল্লাহর আদেশ ও শরীয়তের বিরোধিতা, আর কৌশল করে হারামে পৌঁছানো। এই শেষ কথাটা ৭:১৬৩ আয়াতের জনপদ আর তার শনিবারের কথা মনে করিয়ে দেয়। তাবারীর ব্যাখ্যায় শাস্তি তার জন্য, যে কুফরি আর নাফরমানি করে নিজেই তা পাওনা করে নিয়েছে। সা'দী সংক্ষেপে বলেন: যে তাঁর নাফরমানি করে তার জন্য। আমরা নিজেরা যোগ করি, কারণগুলোর প্রতিটিই মানুষের করা কাজ। এর কোনোটাই জন্মসূত্রে পাওয়া পরিচয় নয়। আর যেকোনো সম্প্রদায়ের পাঠকের মধ্যেই এগুলো থাকতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers About Who Came",
+          "bn": "কারা এসেছিল: তিনটি জবাব"
+        },
+        "p": [
+          {
+            "en": "Who are the ones sent? The verse does not name them, and al-Qurtubi lists three answers. The first is Nebuchadnezzar. The second is the Arabs, which at-Tabari relays from Sa'id ibn Jubayr, Qatada and as-Suddi. The third is the community of Muhammad ﷺ, which al-Qurtubi finds more apparent, because they remain until the Day of Resurrection, and then he adds, and Allah knows best. Ibn Kathir looks at a longer stretch of history and sees a series of rulers: Greek and Chaldean kings, then the Christians, and after them the rule of Islam.",
+            "bn": "যাদের পাঠানো হবে, তারা কারা? আয়াত নাম বলে না। কুরতুবী তিনটি জবাব সাজান। এক, বুখতে নসর। দুই, আরবরা। তাবারী এ কথা আনেন সাঈদ ইবন জুবাইর, কাতাদা আর সুদ্দী থেকে। তিন, মুহাম্মাদ ﷺ-এর উম্মত। কুরতুবীর কাছে এটাই বেশি স্পষ্ট, কারণ কিয়ামতের দিন পর্যন্ত তারাই টিকে থাকবে। তারপর তিনি বলেন, আর আল্লাহই ভালো জানেন। ইবন কাসীর ইতিহাসের আরও লম্বা পথ দেখেন। তাঁর চোখে পড়ে একের পর এক শাসক: গ্রিক আর কালদানি রাজারা, তারপর খ্রিষ্টানরা, তাদের পরে ইসলামের শাসন।"
+          },
+          {
+            "en": "And what is the torment? Most of the early reports in at-Tabari name a payment and a lowered standing. Ibn 'Abbas (RA) calls it the jizya by way of 'Ali ibn Abi Talha, and by another chain poverty together with the taking of jizya; Sa'id ibn Jubayr calls it the kharaj, a levy. These men seem to have explained the verse by the world around them, in which rulers took tribute from the ruled. Some of the commentaries go on to the end of time, or to states of our own day. Those remarks are not carried here, since the verse itself names no ruler, no state and no date.",
+            "bn": "আর শাস্তিটা কী? তাবারীর আনা প্রথম যুগের বেশির ভাগ বর্ণনায় আছে অর্থ আদায় আর মর্যাদা নেমে যাওয়ার কথা। ইবন আব্বাস (রাঃ) আলী ইবন আবী তালহার সূত্রে একে বলেন জিযিয়া, আরেক সূত্রে বলেন দারিদ্র্য আর জিযিয়া আদায়। সাঈদ ইবন জুবাইর বলেন খারাজ, এক ধরনের কর। মনে হয়, এঁরা আয়াতটি বুঝিয়েছেন নিজেদের চারপাশের দুনিয়া দিয়ে, যেখানে শাসক শাসিতের কাছ থেকে কর নিত। কোনো কোনো তাফসীর এখান থেকে শেষ যুগের কথায় বা আমাদের সময়ের রাষ্ট্রের কথায় চলে যায়। সেসব মন্তব্য এখানে আনা হয়নি, কারণ আয়াত নিজে কোনো শাসক, কোনো রাষ্ট্র বা কোনো তারিখের নাম বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Phrase Last Heard of Pharaoh",
+          "bn": "যে কথা ফিরআউনের বেলায় এসেছিল"
+        },
+        "p": [
+          {
+            "en": "Yasumuhum su'a al-'adhab: al-Qurtubi glosses the verb as making them taste it, and sends his reader back to al-Baqarah for the rest. There, in 2:49, the same wording is used of Pharaoh's people and what they did to the Children of Israel, and it stands in this very surah at 7:141, where Allah reminds them that He rescued them from it. Here is a thought of our own. A phrase used for Pharaoh's cruelty describes what the sufferers go through. It is hardly a word of praise for the hands that do it.",
+            "bn": "ইয়াসূমুহুম সূআল আযাব। কুরতুবী ক্রিয়াটির অর্থ করেন: তাদের স্বাদ নেওয়ায়। বাকি আলোচনার জন্য তিনি পাঠককে সূরা বাকারায় ফেরত পাঠান। সেখানে ২:৪৯ আয়াতে একই কথা এসেছে ফিরআউনের লোকদের নিয়ে, তারা বানী ইসরাঈলের সঙ্গে যা করেছিল তা নিয়ে। এই সূরাতেই ৭:১৪১ আয়াতে কথাটা আবার আছে। সেখানে আল্লাহ তাদের মনে করিয়ে দেন, তিনিই তাদের ওই শাস্তি থেকে উদ্ধার করেছিলেন। এখানে আমাদের নিজেদের একটা ভাবনা বলি। যে কথা ফিরআউনের নিষ্ঠুরতার জন্য এসেছে, তা জানায় ভুক্তভোগীর উপর দিয়ে কী যায়। যে হাত এ কাজ করে, এ কথা তার প্রশংসা নয়।"
+          },
+          {
+            "en": "The reflection on 17:5 makes a related point about other invaders: sent does not mean approved. And where the early reports speak of tax, a Companion has already spoken about its abuse. Hisham ibn Hakim (RA) came upon farmers in Syria made to stand in the sun over the jizya, and he bore witness to what he had heard from the Prophet ﷺ: that Allah torments those who torment people in this world. Muslim records it (2613), and the reflection on 9:29 gives the full wording. The commentaries read here do not attach it to this verse. It is enough to close the door on cruelty in the verse's name.",
+            "bn": "১৭:৫ আয়াতের লেখায় অন্য এক আক্রমণকারী দলকে নিয়ে কাছাকাছি একটা কথা আছে: পাঠানো হয়েছে মানেই অনুমোদন পেয়েছে, তা নয়। আর প্রথম যুগের বর্ণনা যেখানে করের কথা বলে, সেই কর আদায়ে জুলুম নিয়ে একজন সাহাবী আগেই মুখ খুলেছেন। হিশাম ইবন হাকীম (রাঃ) সিরিয়ায় দেখলেন, জিযিয়ার জন্য কৃষকদের রোদে দাঁড় করিয়ে রাখা হয়েছে। তিনি সাক্ষ্য দিলেন নবী ﷺ-এর কাছে শোনা কথার: দুনিয়ায় যারা মানুষকে আযাব দেয়, আল্লাহ তাদের আযাব দেন। ইমাম মুসলিম এটি সংকলন করেছেন (২৬১৩), পুরো বর্ণনা আছে ৯:২৯ আয়াতের লেখায়। এখানে পড়া তাফসীরগুলো হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি। তবে আয়াতের নামে নিষ্ঠুরতার দরজা বন্ধ করতে এটুকুই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Swift, and Then Two Names",
+          "bn": "দ্রুত শাস্তি, তারপর দুটি নাম"
+        },
+        "p": [
+          {
+            "en": "Inna rabbaka la-sari'u al-'iqab, wa innahu la-ghafurun rahim. The sentence does not stop at penalty. At-Tabari gives the second half its full measure: He pardons the sins of whoever repents, turns to Him and goes back to obeying Him, covering them with His forgiveness; and He is too merciful to punish a person for an offence after he has repented of it, because He accepts repentance and overlooks the stumble. As-Sa'di adds that He covers the faults of whoever returns, accepts his acts of obedience and rewards him for them.",
+            "bn": "ইন্না রাব্বাকা লাসারীউল ইকাব, ওয়া ইন্নাহু লাগাফূরুর রাহীম। বাক্যটি শাস্তিতে এসে থেমে যায় না। দ্বিতীয় অংশকে তাবারী তার পুরো হক দেন। যে তওবা করে, তাঁর দিকে ফেরে, আবার তাঁর আনুগত্যে আসে, আল্লাহ তার গুনাহ মাফ করেন, ক্ষমা দিয়ে তা ঢেকে দেন। আর তিনি দয়ালু, তাই তওবার পর সেই অপরাধের জন্য আর শাস্তি দেন না। কারণ তিনি তওবা কবুল করেন, পা পিছলে যাওয়াকে মাফ করে দেন। সা'দী যোগ করেন, যে ফিরে আসে তিনি তার দোষ ঢেকে রাখেন, তার নেক আমল কবুল করেন, আর তার প্রতিদানও দেন।"
+          },
+          {
+            "en": "Why set the two together? Ibn Kathir answers that mercy is joined to punishment so that despair does not take hold, and that Allah often pairs encouragement with warning so that souls stay between hope and fear. The same pair closes 6:165, where the address is wider. At-Tabari reads that verse as spoken to the Prophet ﷺ and his community, whom Allah made successors on the earth in order to test them in what He gave them. The warning given here about one people is given there to us, and so is the hope.",
+            "bn": "দুটি কথা পাশাপাশি কেন? ইবন কাসীরের জবাব, শাস্তির সঙ্গে রহমত জুড়ে দেওয়া হয়েছে যাতে হতাশা পেয়ে না বসে। আল্লাহ প্রায়ই উৎসাহ আর সাবধানবাণী একসঙ্গে আনেন, যাতে মানুষের মন আশা আর ভয়ের মাঝখানে থাকে। একই জোড়া কথা দিয়ে শেষ হয়েছে ৬:১৬৫ আয়াত, আর সেখানে সম্বোধনটা আরও বিস্তৃত। তাবারীর মতে সে আয়াত বলা হয়েছে নবী ﷺ আর তাঁর উম্মতকে। আল্লাহ তাদের পৃথিবীতে উত্তরসূরি বানিয়েছেন, যা দিয়েছেন তা দিয়ে পরীক্ষা করার জন্য। এখানে যে সাবধানবাণী এক জনগোষ্ঠীকে নিয়ে, সেখানে তা আমাদেরই জন্য। আশাটাও তাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Qur'an Says Beside It",
+          "bn": "কুরআন পাশাপাশি আর যা বলে"
+        },
+        "p": [
+          {
+            "en": "This sentence is not the whole of what the Qur'an says about this people, and the surah itself guards against reading it alone. A few verses earlier, 7:159 speaks of a community among the people of Musa (AS) that guides by the truth and does justice by it. The very next verse, 7:168, names the righteous among them and says that they were tested so that they might return. Then 7:170 promises that the reward of those who hold fast to the Book and establish prayer will not be lost. A reader who quotes 7:167 without its neighbours has cut it out of its own page.",
+            "bn": "এই জনগোষ্ঠী নিয়ে কুরআনের সব কথা এই এক বাক্যে নেই। একে একা পড়ার ভুল থেকে সূরাটি নিজেই পাঠককে বাঁচায়। কয়েক আয়াত আগে ৭:১৫৯ বলে মূসা (আঃ)-এর কওমের এমন এক দলের কথা, যারা সত্যের পথ দেখায় আর সত্য দিয়েই ইনসাফ করে। ঠিক পরের আয়াত ৭:১৬৮ তাদের মধ্যকার সৎকর্মশীলদের কথা বলে। আর বলে, তাদের পরীক্ষা করা হয়েছিল যাতে তারা ফিরে আসে। তারপর ৭:১৭০ কথা দেয়, যারা কিতাব আঁকড়ে ধরে আর সালাত কায়েম করে, তাদের প্রতিদান নষ্ট হবে না। প্রতিবেশী আয়াতগুলো বাদ দিয়ে যে শুধু ৭:১৬৭ শোনায়, সে আয়াতটিকে তার নিজের পাতা থেকেই কেটে নেয়।"
+          },
+          {
+            "en": "In 17:8 the Children of Israel are told that perhaps their Lord will have mercy on them, and that if they return to wrong, He will return to punishing. At-Tabari says that perhaps, from Allah, is a certainty, and that He did it: their numbers grew, He raised them up, and He made kings and prophets among them. So the same people are also shown receiving mercy after a blow. As-Sa'di finds in that passage a warning for this community, the Muslims, against sin, since Allah's way with people is one and does not change.",
+            "bn": "১৭:৮ আয়াতে বানী ইসরাঈলকে বলা হয়, হয়তো তাদের রব তাদের উপর রহম করবেন, আর তারা আবার অন্যায়ে ফিরলে তিনিও আবার শাস্তিতে ফিরবেন। তাবারী বলেন, আল্লাহর কাছ থেকে আসা 'হয়তো' মানে নিশ্চিত কথা। আর তিনি তা করেছেনও। তাদের সংখ্যা বেড়েছে, তিনি তাদের উপরে তুলেছেন, তাদের মধ্যে রাজা আর নবী বানিয়েছেন। অর্থাৎ আঘাতের পর রহমত পাওয়ার ছবিতেও কুরআন এই একই মানুষদের দেখায়। সা'দী ওই আয়াতগুলোতে এই উম্মতের জন্য, মানে মুসলমানদের জন্য, গুনাহ থেকে সাবধান হওয়ার কথা খুঁজে পান। কারণ মানুষের সঙ্গে আল্লাহর নিয়ম একটাই, তা বদলায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing for a Jewish Funeral",
+          "bn": "এক ইহুদির জানাজায় উঠে দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a sound hadith. On our own account we add al-Bukhari (1312): \"Narrated `Abdur Rahman bin Abi Laila: Sahl bin Hunaif and Qais bin Sa`d were sitting in the city of Al-Qadisiya. A funeral procession passed in front of them and they stood up. They were told that funeral procession was of one of the inhabitants of the land i.e. of a non-believer, under the protection of Muslims. They said, 'A funeral procession passed in front of the Prophet (ﷺ) and he stood up. When he was told that it was the coffin of a Jew, he said, 'Is it not a living being (soul)?'\"",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। এই বর্ণনাটি আমরা নিজেরাই পাশে রাখছি। ইমাম বুখারী (১৩১২) সংকলন করেছেন: \"আবদুর রহমান ইবন আবী লাইলা বর্ণনা করেন, সাহল ইবন হুনাইফ আর কাইস ইবন সা'দ কাদিসিয়ায় বসে ছিলেন। তাঁদের সামনে দিয়ে একটি জানাজা গেল, আর তাঁরা উঠে দাঁড়ালেন। তাঁদের বলা হলো, এ তো এ দেশেরই একজনের জানাজা, অর্থাৎ মুসলমানদের নিরাপত্তায় থাকা এক অমুসলিমের। তাঁরা বললেন, নবী ﷺ-এর সামনে দিয়ে একটি জানাজা গিয়েছিল, আর তিনি উঠে দাঁড়িয়েছিলেন। তাঁকে বলা হলো, এ এক ইহুদির জানাজা। তিনি বললেন, সে কি একটি প্রাণ নয়?\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Two commands stand on the same ground. In 60:8 Allah does not forbid kindness and justice toward those who have not fought the believers over religion or driven them from their homes. At-Tabari records other views, some calling it abrogated, and himself holds that it covers people of every creed who fit that description. In 5:8 hatred of a people must not push anyone into injustice, and at-Tabari explains: be just to everyone, friend or enemy. Whoever reads 7:167 is still bound by both.",
+            "bn": "একই ভিতের উপর দাঁড়িয়ে আছে দুটি আয়াত। ৬০:৮ আয়াতে আছে, যারা দ্বীন নিয়ে মুমিনদের সঙ্গে লড়াই করেনি, তাদের ঘর থেকে তাড়িয়েও দেয়নি, তাদের সঙ্গে ভালো ব্যবহার আর ইনসাফ করতে আল্লাহ নিষেধ করেন না। তাবারী অন্য মতগুলোও আনেন, কেউ কেউ একে মানসূখ বলেছেন। তাঁর নিজের মত, যেকোনো ধর্মের মানুষ এ বর্ণনার সঙ্গে মিললে সে-ও এর ভেতরে পড়ে। ৫:৮ আয়াতে আছে, কোনো জনগোষ্ঠীর প্রতি বিদ্বেষ যেন কাউকে বেইনসাফির দিকে ঠেলে না দেয়। তাবারী বুঝিয়ে বলেন: বন্ধু হোক বা শত্রু, সবার সঙ্গে ইনসাফ করো। যে ৭:১৬৭ পড়ে, এ দুটি আয়াত তার উপরও খাটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Own Name in the Warning",
+          "bn": "সাবধানবাণীতে নিজের নাম"
+        },
+        "p": [
+          {
+            "en": "What is left for the reader? These last thoughts are our own. The sins the commentators name are close to home: knowing a command and going against it, and finding a clever route to what was forbidden. It may be a contract worded to hide what it really is, or a promise kept in letter and broken in purpose. As-Sa'di says Allah's penalty is so swift that He may hasten it in this world. That is a reason to examine oneself. It is never a way to explain someone else's suffering.",
+            "bn": "তাহলে পাঠকের জন্য কী রইল? শেষের এই কথাগুলো আমাদের নিজেদের। তাফসীরকারেরা যে গুনাহগুলোর নাম নিয়েছেন, সেগুলো আমাদের খুব কাছের: আদেশ জেনেও তার উল্টো চলা, আর হারামে পৌঁছানোর চালাক কোনো পথ বের করা। হতে পারে এমন চুক্তি, যার ভাষা আসল ব্যাপারটা লুকিয়ে রাখে। হতে পারে এমন ওয়াদা, যা কথায় রাখা হয়েছে কিন্তু উদ্দেশ্যে ভাঙা হয়েছে। সা'দী বলেন, আল্লাহর শাস্তি এত দ্রুত যে তিনি দুনিয়াতেই তা এগিয়ে আনতে পারেন। এ কথা নিজের হিসাব নেওয়ার কারণ। অন্যের কষ্টের ব্যাখ্যা হিসেবে এ কথা কখনোই চলে না।"
+          },
+          {
+            "en": "So take something you have been excusing, and stop it today while the second half of the verse is still in your ears. Ask forgiveness for it by name. If you have spoken of a whole people with contempt, count that too, and speak fairly of them next time, where the same listeners can hear. If you hold any power over others, as a parent, an employer or an official, make sure nobody is suffering for your convenience. Then leave the reckoning of nations with the One who announced it. He is swift in penalty, and He is Forgiving, Merciful.",
+            "bn": "তাই এমন একটা কাজ বেছে নিন, যার জন্য এতদিন অজুহাত দিয়ে এসেছেন। আয়াতের দ্বিতীয় অংশ কানে থাকতে থাকতেই আজ তা বন্ধ করুন, আর কাজটার নাম ধরে মাফ চান। গোটা কোনো জনগোষ্ঠীকে নিয়ে অবজ্ঞার সুরে কথা বলে থাকলে সেটাও হিসাবে ধরুন। পরের বার ওই একই শ্রোতাদের সামনে তাদের নিয়ে ইনসাফের কথা বলুন। মা-বাবা, মালিক বা কর্মকর্তা হিসেবে কারও উপর আপনার ক্ষমতা থাকলে খেয়াল রাখুন, আপনার সুবিধার জন্য কেউ যেন কষ্ট না পায়। তারপর জাতিসমূহের হিসাব তাঁর হাতেই ছেড়ে দিন, যিনি এ ঘোষণা দিয়েছেন। তিনি দ্রুত শাস্তি দেন, আর তিনি ক্ষমাশীল, দয়ালু।"
+          }
+        ]
+      }
+    ]
+  },
   "7:168": {
     "sections": [
       {
