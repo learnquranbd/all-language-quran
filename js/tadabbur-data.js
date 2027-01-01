@@ -74283,6 +74283,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your loyalty be as true as your words: do not swear to what you do not mean, do your good deeds for Allah, and leave other people's hearts to Him.",
     "lessonBn": "মুখের কথা যতটা জোরালো, আনুগত্যও ততটাই খাঁটি হোক। মনে যা নেই তার উপর কসম খাবেন না, নেক আমল করুন আল্লাহর জন্য, আর অন্যের অন্তর ছেড়ে দিন তাঁর হাতে।"
+  },
+  "7:185": {
+    "reflectionEn": "The verse asks people to look, and it sends the look in three directions. First outward, into the vast dominion of the heavens and the earth. Then close up, at any single thing Allah has made. Then at something nobody can see: the time I have left, which may already have drawn near. Most days I manage none of the three. I pass under the sky with my head down, I use things without asking who made them, and I plan as if my own ending belonged to somebody else. The verse closes by asking: if not this message, then which one will they believe? It is a question with a clock in it. What have I looked at today, and did the looking take me anywhere?",
+    "reflectionBn": "আয়াতটি মানুষকে তাকাতে বলে, আর দৃষ্টিটাকে পাঠায় তিন দিকে। প্রথমে বাইরে, আসমান ও যমীনের বিশাল রাজত্বের দিকে। তারপর কাছে, আল্লাহর বানানো যেকোনো একটা জিনিসের দিকে। তারপর এমন কিছুর দিকে যা কেউ চোখে দেখে না: আমার হাতে থাকা সময়, যা হয়তো এরই মধ্যে ফুরিয়ে এসেছে। বেশির ভাগ দিন এই তিনটির একটিও আমার হয়ে ওঠে না। মাথা নিচু করে আকাশের নিচ দিয়ে চলে যাই। জিনিস ব্যবহার করি, কে বানিয়েছেন সে কথা মনে আসে না। আর এমনভাবে পরিকল্পনা করি, যেন শেষটা অন্য কারও জন্য। আয়াত শেষ হয় এক প্রশ্নে: এই বাণীতে না হলে আর কোন বাণীতে তারা ঈমান আনবে? প্রশ্নটার ভেতরে একটা ঘড়ি চলছে। আজ আমি কোন জিনিসটার দিকে তাকিয়েছি? সেই তাকানো কি আমাকে কোথাও নিয়ে গেছে?",
+    "pointsEn": [
+      "When did I last look at the sky, or at one small living thing, long enough for it to become a thought about Allah?",
+      "Which thing do I use every day without once asking who gave it its being?",
+      "If I knew my term had already drawn near, which apology, debt or prayer would I not leave until tomorrow?",
+      "What am I waiting to hear before I change, and has the Qur'an not already said it to me?",
+      "When I look at myself, do I remember how small and how cared for I once was?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আকাশের দিকে, কিংবা ছোট্ট কোনো প্রাণের দিকে এতক্ষণ তাকিয়েছি যে মনে আল্লাহর কথা এসে গেছে?",
+      "কোন জিনিসটা রোজ ব্যবহার করি, অথচ একবারও ভাবি না কে তাকে অস্তিত্ব দিয়েছেন?",
+      "যদি জানতাম আমার সময় ফুরিয়ে এসেছে, তাহলে কোন ক্ষমা চাওয়া, কোন দেনা বা কোন নামাজ কালকের জন্য ফেলে রাখতাম না?",
+      "নিজেকে বদলানোর আগে আমি আর কোন কথা শোনার অপেক্ষায় আছি? কুরআন কি সে কথা আমাকে আগেই বলে দেয়নি?",
+      "নিজের দিকে তাকালে কি মনে পড়ে, একদিন আমি কত ছোট ছিলাম আর কত যত্নে বড় হয়েছি?"
+    ],
+    "lessonEn": "Look at what Allah has made until the look becomes a thought about Him, and look at your own remaining time too, for it may already be near.",
+    "lessonBn": "আল্লাহর সৃষ্টির দিকে তাকান, যতক্ষণ না সেই দেখা তাঁর কথা মনে এনে দেয়। নিজের বাকি সময়টুকুর দিকেও তাকান, তা হয়তো এরই মধ্যে ফুরিয়ে এসেছে।"
   }
 };
 

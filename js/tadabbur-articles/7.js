@@ -17999,6 +17999,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:185": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Things to Look Into",
+          "bn": "যে তিন দিকে তাকাতে বলা"
+        },
+        "p": [
+          {
+            "en": "Awalam yanzuru fi malakuti s-samawati wa-l-ard: have they not looked into the dominion of the heavens and the earth? The verse before it opened in the same way, have they not reflected, and turned the mind to one man, their companion ﷺ; that question has its own reflection, on 7:184. Here the gaze goes out to everything there is. At-Tabari says who is being asked: these people who deny Allah's signs. Al-Qurtubi hears wonder in it, at their turning away from looking at His signs, by which they would come to know how complete His power is.",
+            "bn": "আওয়ালাম ইয়ানযুরূ ফী মালাকূতিস সামাওয়াতি ওয়াল আরদ: তারা কি আসমান ও যমীনের রাজত্বের দিকে তাকিয়ে দেখেনি? আগের আয়াতও শুরু হয়েছিল একইভাবে, তারা কি ভেবে দেখেনি। সেখানে ভাবনাটা ছিল একজন মানুষকে নিয়ে, তাদের সঙ্গী ﷺ। সে প্রশ্নের কথা আছে ৭:১৮৪ আয়াতের আলোচনায়। এখানে দৃষ্টি ছড়িয়ে পড়ে সবকিছুর দিকে। প্রশ্নটা কাদের, তাবারী তা বলে দেন: আল্লাহর নিদর্শন অস্বীকারকারী এই লোকেরা। কুরতুবী এতে শোনেন বিস্ময়। যে নিদর্শন দেখলে তারা আল্লাহর ক্ষমতার পূর্ণতা চিনতে পারত, তা থেকেই তারা মুখ ফিরিয়ে রেখেছে।"
+          },
+          {
+            "en": "One verb carries a long object. Al-Qurtubi explains the joins. And what Allah has created is attached to the words before it, so it means: and into the things Allah has created. And that perhaps their term has drawn near is attached in the same way: and into their terms, which may have drawn near. So the look has three places to go: the great dominion, each created thing, and the time the looker has left. Then comes the closing question.",
+            "bn": "একটিমাত্র ক্রিয়া, তার সঙ্গে জুড়ে আছে লম্বা এক তালিকা। জোড়গুলো কুরতুবী খুলে দেখান। 'আর আল্লাহ যা সৃষ্টি করেছেন' কথাটি আগের অংশের সঙ্গে যুক্ত, অর্থাৎ আল্লাহর সৃষ্টি করা জিনিসগুলোর দিকেও। 'আর হয়তো তাদের মেয়াদ কাছে এসে গেছে' কথাটিও একইভাবে যুক্ত, অর্থাৎ তাদের সেই মেয়াদের দিকেও, যা হয়তো কাছে চলে এসেছে। তাহলে তাকানোর জায়গা তিনটি: বিশাল রাজত্ব, সৃষ্টির প্রতিটি জিনিস, আর যে তাকাচ্ছে তার নিজের বাকি সময়। এরপরই আয়াত দেখানো থামিয়ে শেষ প্রশ্নটা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mulk, in Its Largest Form",
+          "bn": "মুলক শব্দের সবচেয়ে বড় রূপ"
+        },
+        "p": [
+          {
+            "en": "What is malakut? Al-Qurtubi says it is one of the word patterns built for intensity, and that it means the great mulk, the great kingship. Ma'arif al-Qur'an says the same in English: kingdom, indicating a superlative degree. At-Tabari explains it with a pair, Allah's mulk and His sultan, His kingship and His authority, in the heavens and in the earth. Al-Muyassar gives each of the two its own adjective: His great kingship and His overpowering authority. How the word is formed, and what Ibrahim (AS) was shown of it, is told in the reflection on 6:75.",
+            "bn": "মালাকূত কী? কুরতুবী বলেন, আরবিতে আধিক্য বোঝাতে শব্দের যেসব গড়ন আছে, এটি তার একটি। এর অর্থ বিশাল মুলক, বিশাল রাজত্ব। মাআরিফুল কুরআনও বলে, শব্দটি রাজত্বের চূড়ান্ত মাত্রা বোঝায়। তাবারী ব্যাখ্যা করেন জোড়া শব্দে: আসমানে ও যমীনে আল্লাহর মুলক ও তাঁর সুলতান, অর্থাৎ তাঁর রাজত্ব ও তাঁর কর্তৃত্ব। মুয়াসসার দুটির সঙ্গে আলাদা বিশেষণ বসায়: তাঁর মহান রাজত্ব আর তাঁর পরাক্রান্ত কর্তৃত্ব। শব্দটি কীভাবে গড়া, আর ইবরাহীম (আঃ)-কে এর কী দেখানো হয়েছিল, সে কথা আছে ৬:৭৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The choice of word shapes the looking. A visitor can admire the garden of a palace all afternoon and never ask whose palace it is. That picture is ours, but it fits at-Tabari's gloss, which speaks of authority, not scenery. The verse does not say, have they not looked at the heavens and the earth. It says, into the malakut of them, so the King is in the sentence from the start. To see the colour and miss the reign is, on this wording, not yet to have looked.",
+            "bn": "শব্দটা ঠিক করে দেয় তাকানোটা কেমন হবে। কোনো প্রাসাদের বাগানে কেউ সারা বিকেল মুগ্ধ হয়ে ঘুরতে পারে, অথচ একবারও জিজ্ঞেস না করতে পারে প্রাসাদটা কার। ছবিটা আমাদের নিজেদের, তবে তাবারীর ব্যাখ্যার সঙ্গে মেলে। তিনি কর্তৃত্বের কথা বলেন, দৃশ্যের কথা নয়। আয়াত বলেনি, তারা কি আসমান ও যমীন দেখেনি। বলেছে, আসমান ও যমীনের মালাকূতের দিকে। যিনি রাজত্ব করছেন, তিনি তাই শুরু থেকেই বাক্যের ভেতরে আছেন। রং চোখে পড়ল, রাজত্বটা চোখে পড়ল না, তাহলে এই শব্দের হিসাবে দেখা এখনো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Down to One Small Thing",
+          "bn": "ছোট্ট একটা জিনিস পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Then the verse narrows: wa-ma khalaqa llahu min shay', and any thing Allah has created. Al-Baghawi reads it as a second command to look, at what Allah has created in the heavens and the earth, so that they may find in it the proof of His oneness. As-Sa'di says every part of the world points, in the strongest way, to Allah: to His power, His wisdom, the breadth of His mercy, His kindness and the carrying out of His will.",
+            "bn": "এরপর আয়াত দৃষ্টিটাকে ছোট করে আনে: ওয়ামা খালাকাল্লাহু মিন শাইয়িন, আর আল্লাহ যা কিছু সৃষ্টি করেছেন। বাগাভী এখানে তাকানোর ডাকটাই আবার শোনেন: আসমান ও যমীনে আল্লাহ যা সৃষ্টি করেছেন তার দিকে তারা তাকাক, যাতে তাঁর একত্বের প্রমাণ পায়। সা'দী বলেন, জগতের প্রতিটি অংশ সবচেয়ে জোরালোভাবে আল্লাহকে চিনিয়ে দেয়। চিনিয়ে দেয় তাঁর ক্ষমতা, তাঁর হিকমত, তাঁর রহমতের বিস্তার, তাঁর অনুগ্রহ আর তাঁর ইচ্ছার কার্যকারিতা।"
+          },
+          {
+            "en": "This puts the verse within anyone's reach. It does not take a genius, Ma'arif al-Qur'an says, to perceive the signs of Allah's power and wisdom around us; a little serious thought is enough. None of the commentaries read here turns the verse into a lesson on how the sky or the earth is built. They are looking for the One whose kingdom it is. So a seedling on a windowsill, or an ant crossing a step, will do. The examples are ours; any thing is the verse's own wording.",
+            "bn": "এতে আয়াতটা সবার নাগালে চলে আসে। মাআরিফুল কুরআন বলে, চারপাশে আল্লাহর ক্ষমতা ও হিকমতের নিদর্শন টের পেতে অসাধারণ মেধা লাগে না, একটু মন দিয়ে ভাবলেই হয়। এখানে পড়া কোনো তাফসীর আয়াতটিকে আসমান-যমীনের গঠন শেখার পাঠ বানায়নি। তাঁরা খোঁজেন সেই সত্তাকে, রাজত্বটা যাঁর। তাই জানালার ধারের একটা চারাগাছ, কিংবা সিঁড়ি পেরোনো একটা পিঁপড়াই যথেষ্ট। উদাহরণ দুটি আমাদের, তবে 'যা কিছু' কথাটা আয়াতের নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Eye to Obedience",
+          "bn": "চোখ থেকে আনুগত্য পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Where should the look arrive? At-Tabari follows it step by step. They look, then ponder, then take a lesson. They come to know that all this belongs to One who has no equal and no likeness, and is the work of the One to whom alone worship and sincere religion are due. So they believe in Him, affirm His Messenger, turn back to obeying Him, cast off rivals and idols, and beware that their terms may have drawn near. Ibn Kathir repeats this almost word for word. The eye only begins it; what ends it is a changed life.",
+            "bn": "তাকানোটা কোথায় গিয়ে পৌঁছাবে? তাবারী ধাপে ধাপে দেখান। তারা তাকাবে, তারপর গভীরভাবে ভাববে, তারপর শিক্ষা নেবে। বুঝবে, এসব এমন একজনের, যাঁর সমকক্ষ নেই, যাঁর মতো কেউ নেই। বুঝবে, এসব তাঁরই কাজ, ইবাদত আর খাঁটি দ্বীন একমাত্র যাঁর প্রাপ্য। তখন তারা তাঁর উপর ঈমান আনবে, তাঁর রাসূলকে সত্য বলে মানবে, তাঁর আনুগত্যে ফিরবে, শরিক ও মূর্তি ছাড়বে, আর সতর্ক হবে যে তাদের মেয়াদ হয়তো কাছে এসে গেছে। ইবন কাসীর প্রায় হুবহু এ কথাই বলেন। চোখ কেবল শুরু করে। শেষটায় বদলে যায় জীবন।"
+          },
+          {
+            "en": "As-Sa'di ends the same look in worship. These attributes, he says, require that He be the One worshipped and praised, glorified, held to be one, and loved. Loved is his last word. Al-Qurtubi gathers verses of the same kind, 10:101, 50:6, 88:17 and 51:21, and says that those who hold looking at Allah's signs to be obligatory take their proof from them. They add that Allah blamed those who did not look, in 7:179, where hearts, eyes and ears bring their owners no benefit. In that sense, and the wording is ours, looking can itself be an act of worship.",
+            "bn": "একই তাকানোকে সা'দী নিয়ে যান ইবাদতে। তিনি বলেন, এসব গুণের দাবি হলো তিনিই হবেন সেই সত্তা যাঁর ইবাদত ও প্রশংসা করা হয়, যাঁর পবিত্রতা ঘোষণা করা হয়, যাঁকে এক বলে মানা হয়, যাঁকে ভালোবাসা হয়। ভালোবাসা তাঁর তালিকার শেষ শব্দ। কুরতুবী একই ধরনের আয়াত জড়ো করেন: ১০:১০১, ৫০:৬, ৮৮:১৭ ও ৫১:২১। যাঁরা আল্লাহর নিদর্শনের দিকে তাকানোকে ওয়াজিব বলেন, তাঁরা এসব আয়াত থেকে দলিল নেন। তাঁরা আরও বলেন, যারা তাকায়নি আল্লাহ তাদের নিন্দা করেছেন ৭:১৭৯ আয়াতে, যেখানে অন্তর, চোখ ও কান মালিকের কোনো কাজে আসে না। এ অর্থে, কথাটা আমাদের ভাষায়, তাকানোও ইবাদত হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not an Exam Before Faith",
+          "bn": "ঈমানের আগে কোনো পরীক্ষা নয়"
+        },
+        "p": [
+          {
+            "en": "Must a person reason all this out before his faith counts? Al-Qurtubi reports that scholars differed over the first duty: looking and reasoning from evidence, or faith itself, the assent that settles in the heart. Al-Qadi and others said looking, since Allah is known through the proofs He set up. Ibn Rushd answered that faith is sound with a certainty Allah may give someone through following others, or at the first moment of taking a lesson. Al-Baji pointed to the agreement of Muslims in every age on calling ordinary people believers, along with those who follow what they were taught.",
+            "bn": "এত সব যুক্তি দিয়ে না বোঝা পর্যন্ত কি কারও ঈমান গণ্য হবে না? কুরতুবী জানান, প্রথম ওয়াজিব কী, তা নিয়ে আলেমদের মতভেদ আছে। তা কি তাকানো ও দলিল দিয়ে বোঝা, নাকি ঈমান নিজেই, অর্থাৎ অন্তরে বসে যাওয়া বিশ্বাস? আল-কাদী ও আরও কেউ কেউ বলেছেন তাকানো, কারণ আল্লাহকে চেনা যায় তাঁর স্থাপিত প্রমাণ দিয়ে। ইবন রুশদ জবাবে বলেন, দৃঢ় বিশ্বাস থাকলেই ঈমান শুদ্ধ। আল্লাহ তা কাউকে দিতে পারেন অন্যের অনুসরণের মাধ্যমে, কিংবা শিক্ষা নেওয়ার প্রথম মুহূর্তেই। আল-বাজী দেখান, সব যুগের মুসলিমরা একমত হয়ে সাধারণ মানুষকে মুমিন বলে এসেছে, যারা শেখানো কথা মেনে চলে তাদেরও।"
+          },
+          {
+            "en": "Al-Qurtubi calls this the sound view. He also brings Abu Ja'far as-Simnani, for whom faith in Allah, His Messenger and all he brought comes first, and then the looking and reasoning that lead to knowing Allah. This order, the passage says, is nearer to what is right and gentler on people, most of whom do not know what such reasoning involves. Those who make their own methods a condition for everyone, al-Qurtubi says, narrow Allah's wide mercy to a small band, and he answers them with a bedouin's prayer.",
+            "bn": "কুরতুবী এই মতকেই সঠিক বলেন। তিনি আবু জাফর আস-সিমনানীর কথাও আনেন। তাঁর মতে আগে আসে আল্লাহ, তাঁর রাসূল ও রাসূলের আনা সবকিছুর উপর ঈমান। তারপর আসে সেই তাকানো ও যুক্তি, যা আল্লাহকে চেনার দিকে নিয়ে যায়। সেখানে বলা হয়েছে, এই ক্রম সঠিকের বেশি কাছাকাছি, মানুষের জন্যও বেশি কোমল। কারণ এমন যুক্তিচর্চা আসলে কী, বেশির ভাগ মানুষ তা জানে না। কেউ কেউ নিজেদের পদ্ধতিকে সবার জন্য শর্ত বানাতে চায়। কুরতুবী তাদের বলেন, তারা আল্লাহর প্রশস্ত রহমতকে ছোট্ট এক দলের মধ্যে আটকে ফেলেছে। তারপর তাদের সামনে রাখেন এক বেদুইনের দোয়া।"
+          },
+          {
+            "en": "He names al-Bukhari and at-Tirmidhi for it. In al-Bukhari (6010) Abu Hurayra (RA) narrates: \"Allah's Messenger (ﷺ) stood up for the prayer and we too stood up along with him. Then a bedouin shouted while offering prayer. 'O Allah! Bestow Your Mercy on me and Muhammad only and do not bestow it on anybody else along with us.' When the Prophet (ﷺ) had finished his prayer with Taslim, he said to the Bedouin, 'You have limited (narrowed) a very vast (thing),' meaning Allah's Mercy.\" Did this man, al-Qurtubi asks, know Allah by proof and argument?",
+            "bn": "এর জন্য তিনি বুখারী ও তিরমিযীর নাম নেন। বুখারীতে (৬০১০) আবু হুরায়রা (রাঃ) বর্ণনা করেন: \"আল্লাহর রাসূল ﷺ নামাজে দাঁড়ালেন, আমরাও তাঁর সঙ্গে দাঁড়ালাম। তখন এক বেদুইন নামাজের মধ্যেই বলে উঠল, 'হে আল্লাহ! আমার উপর আর মুহাম্মাদের উপর রহম করুন, আমাদের সঙ্গে আর কারও উপর রহম করবেন না।' নবী ﷺ সালাম ফিরিয়ে বেদুইনকে বললেন, 'তুমি তো এক প্রশস্ত জিনিসকে সংকীর্ণ করে ফেললে।' তিনি আল্লাহর রহমতের কথা বোঝাচ্ছিলেন।\" কুরতুবী জিজ্ঞেস করেন, এই মানুষটি কি দলিল আর যুক্তি দিয়ে আল্লাহকে চিনেছিল?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Small World Inside",
+          "bn": "ভেতরের ছোট জগৎ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then turns the look around. One of the wise, he says, held that everything in the large world has its counterpart in the small one, and cited 51:21: and in yourselves, then will you not see? So let a person think about his own making, from a gushing fluid to a sound and complete creation, helped along with food, raised with gentleness, guarded with tenderness, until he gains strength and comes of age. And then, al-Qurtubi writes, there he is saying I, and I, forgetting the time when he was not a thing mentioned.",
+            "bn": "কুরতুবী এরপর দৃষ্টিটাকে ঘুরিয়ে দেন নিজের দিকে। তিনি বলেন, জ্ঞানীদের একজনের মতে বড় জগতের প্রতিটি জিনিসের একটা জুড়ি আছে ছোট জগতে। দলিল হিসেবে সেই জ্ঞানী আনেন ৫১:২১ আয়াত: আর তোমাদের নিজেদের মধ্যেও, তোমরা কি দেখো না? তাই মানুষ ভাবুক নিজের সৃষ্টির কথা। সবেগে বের হওয়া তরল থেকে সে হয়ে উঠেছে সুঠাম, পূর্ণ এক সৃষ্টি। খাবার তাকে টিকিয়ে রেখেছে। কোমলতায় সে বড় হয়েছে, মমতায় আগলে রাখা হয়েছে তাকে, যতদিন না শক্তি এসেছে, বয়স পূর্ণ হয়েছে। আর তখন, কুরতুবী লেখেন, সে বলছে আমি, আর আমি। ভুলে গেছে সেই সময়, যখন সে উল্লেখ করার মতো কিছুই ছিল না।"
+          },
+          {
+            "en": "Whoever looks this way, he says, sees that he is a servant with a Lord, warned of punishment if he falls short and hoping for reward if he obeys. He turns to worshipping his Master, who sees him though he does not see Him, and is arrogant towards none of His servants. Al-Qurtubi also shuts a false door. Some claimed that gazing at attractive faces increased their faith. He relays from Ibn 'Aqil that the look Allah permits is a lesson with no desire mixed into it.",
+            "bn": "তিনি বলেন, যে এভাবে তাকায় সে দেখতে পায়, সে এক বান্দা, তার একজন রব আছেন। ত্রুটি করলে শাস্তির ভয়, মানলে সওয়াবের আশা। তখন সে তার মাওলার ইবাদতে মন দেয়। সে তাঁকে দেখে না, কিন্তু তিনি তাকে দেখেন। আল্লাহর কোনো বান্দার সঙ্গেই সে আর অহংকার করে না। কুরতুবী একটা মিথ্যা দরজাও বন্ধ করেন। কেউ কেউ দাবি করত, সুন্দর চেহারার দিকে চেয়ে থাকলে নাকি তাদের ঈমান বাড়ে। ইবন আকীল থেকে তিনি আনেন, আল্লাহ যে তাকানোর অনুমতি দিয়েছেন তা এমন শিক্ষা, যাতে কামনার কোনো মিশেল নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Perhaps It Is Already Near",
+          "bn": "হয়তো সময় ঘনিয়েই এসেছে"
+        },
+        "p": [
+          {
+            "en": "The third thing to look into cannot be seen. Al-Baghawi opens the word 'asa as perhaps: perhaps their term has drawn near, so that they die before they believe and come to the punishment. As-Sa'di makes it personal. Let them look into their own case, and look out for themselves, before their term draws near and death surprises them, heedless and turned away, unable then to make up for what slipped by. The perhaps, as we read it, is on our side only: 7:34 speaks of a term that does not shift by an hour.",
+            "bn": "তাকানোর তৃতীয় জিনিসটা চোখে দেখা যায় না। 'আসা শব্দটি বাগাভী খোলেন 'হয়তো' দিয়ে: হয়তো তাদের মেয়াদ কাছে এসে গেছে, ফলে ঈমান আনার আগেই তারা মারা যাবে আর শাস্তিতে গিয়ে পড়বে। সা'দী কথাটা একেবারে নিজের ঘরে নিয়ে আসেন। তারা নিজেদের অবস্থার দিকে তাকাক, নিজেদের কথা ভাবুক, মেয়াদ কাছে আসার আগেই। নইলে গাফেল হয়ে মুখ ফিরিয়ে থাকতে থাকতেই মৃত্যু হঠাৎ এসে পড়বে, হাতছাড়া হওয়া জিনিস আর ফেরানো যাবে না। আমরা যেভাবে পড়ি, এই 'হয়তো' শুধু আমাদের দিক থেকে। ৭:৩৪ আয়াত এমন মেয়াদের কথা বলে, যা এক মুহূর্তও এদিক-ওদিক হয় না।"
+          },
+          {
+            "en": "One reading is narrower. Al-Qurtubi relays from Ibn 'Abbas (RA) that the nearness of the term means the day of Badr and the day of Uhud. He gives no chain and does not weigh it against the general sense. Ma'arif al-Qur'an stays general: no one knows how much time he has, wrongs are set going by disregard for death, and those who keep the uncertainty in mind mostly hold back from them.",
+            "bn": "একটি ব্যাখ্যা আরও নির্দিষ্ট। কুরতুবী ইবন আব্বাস (রাঃ) থেকে আনেন, মেয়াদ কাছে আসা বলতে বদরের দিন ও উহুদের দিন বোঝানো হয়েছে। এর কোনো সনদ তিনি দেন না, সাধারণ অর্থের সঙ্গে তুলনাও করেন না। মাআরিফুল কুরআন সাধারণ অর্থেই থাকে, আর সেখান থেকে কাজের কথা বের করে। কার হাতে কত সময়, কেউ জানে না। মৃত্যুকে ভুলে থাকা থেকেই অন্যায়ের শুরু। আর এই অনিশ্চয়তা যাদের মনে থাকে, তারা বেশির ভাগ সময় অন্যায় থেকে হাত গুটিয়ে রাখে।"
+          },
+          {
+            "en": "Two reports are only named here. Ma'arif brings one about remembering death often; at-Tirmidhi (2307) records it and grades it hasan gharib. Ibn Kathir relays another from Ahmad, about the Night Journey, which touches on reflecting over the dominion of the heavens and the earth. Nothing in this article rests on either. For sound words on living with the end in view, see the reflections on 10:8 and 15:3.",
+            "bn": "দুটি বর্ণনার শুধু নাম নেওয়া হলো। একটি মাআরিফ আনে, বেশি বেশি মৃত্যুকে স্মরণ করা নিয়ে। তিরমিযী (২৩০৭) তা বর্ণনা করে হাসান গরীব বলেছেন। অন্যটি ইবন কাসীর আনেন আহমাদ থেকে, মিরাজের রাত প্রসঙ্গে। সেখানে আসমান-যমীনের রাজত্ব নিয়ে ভাবার কথা আছে। এই আলোচনার কিছুই এ দুটির উপর দাঁড়িয়ে নেই। শেষটা মনে রেখে বাঁচার বিষয়ে সহীহ বাণী আছে ১০:৮ ও ১৫:৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After It, or Too Late",
+          "bn": "এর পরে, নাকি সময়ের পরে"
+        },
+        "p": [
+          {
+            "en": "Fa-bi-ayyi hadithin ba'dahu yu'minun: then in what speech after it will they believe? Most take it as the Qur'an. By what book other than the one Muhammad ﷺ brought will they believe, asks al-Baghawi, when after him there is no prophet and no book? As-Sa'di asks whether it will be books of lies and misguidance, or the talk of some fabricating impostor. At-Tabari hears the warning inside the Book: by what caution will they be convinced, after the caution Muhammad ﷺ brought them from Allah in its verses? The same words close 77:50, and the reflection there follows them further.",
+            "bn": "ফাবিআইয়ি হাদীসিন বা'দাহূ ইউ'মিনূন: এরপর আর কোন কথায় তারা ঈমান আনবে? বেশির ভাগ তাফসীরকার 'এরপর' বলতে কুরআনের পর বোঝেন। বাগাভী জিজ্ঞেস করেন, মুহাম্মাদ ﷺ যা এনেছেন তা ছাড়া আর কোন কিতাবে তারা বিশ্বাস করবে, যখন তাঁর পরে কোনো নবীও নেই, কোনো কিতাবও নেই? সা'দীর প্রশ্ন, তবে কি মিথ্যা আর গোমরাহির বইপত্রে, নাকি কোনো মনগড়া কথার প্রতারকের বুলিতে? তাবারী শোনেন কিতাবের ভেতরের সতর্কবাণী: মুহাম্মাদ ﷺ আল্লাহর কাছ থেকে এর আয়াতে যে সতর্কবাণী এনেছেন, তার পর আর কোন সতর্কবাণী তারা সত্য বলে মানবে? একই কথায় শেষ হয়েছে ৭৭:৫০, সেখানকার আলোচনায় এ নিয়ে আরও আছে।"
+          },
+          {
+            "en": "Here, though, the pronoun has a second candidate. Al-Qurtubi records, with it is said, that it goes back to the term just mentioned: in what speech will they believe after their term has come, when believing no longer helps, because the Hereafter is not a place where duties are laid? He puts the Qur'an first and does not argue against this. As we hear them, the first reading asks what other speech is left, and the second asks when, if not now. He leaves both standing, and so do we.",
+            "bn": "তবে এখানে 'এর' বলতে দ্বিতীয় একটি জিনিসও বোঝাতে পারে। 'বলা হয়েছে' কথাটি জুড়ে কুরতুবী জানান, সর্বনামটি ফিরে যায় একটু আগে বলা মেয়াদের দিকে। মেয়াদ এসে যাওয়ার পর আর কোন কথায় তারা ঈমান আনবে, যখন ঈমান আর কাজে আসে না? কারণ আখিরাত দায়িত্ব পালনের জায়গা নয়। তিনি কুরআনের অর্থটি আগে রাখেন, এটির বিরুদ্ধে কোনো যুক্তি দেন না। আমাদের কানে প্রথম অর্থে প্রশ্নটা দাঁড়ায়, আর কোন বাণী বাকি আছে। দ্বিতীয় অর্থে, এখন না হলে কখন। তিনি দুটোই রেখে দেন, আমরাও রাখলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Look Out, One Within",
+          "bn": "একবার বাইরে, একবার ভেতরে"
+        },
+        "p": [
+          {
+            "en": "The people questioned here denied Allah's signs when the Prophet ﷺ brought them, and the verse describes them as the text describes them. It licenses nothing against any living person or community. No one may say of a neighbour or a relative that his term is near, or that no speech will ever reach him. The verse itself is still asking them to look.",
+            "bn": "এখানে যাদের প্রশ্ন করা হচ্ছে, নবী ﷺ আল্লাহর নিদর্শন নিয়ে এলে তারা তা অস্বীকার করেছিল। আয়াত তাদের যেমন বর্ণনা করেছে, বর্ণনাটা ততটুকুই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এতে কোনো অনুমতি নেই। কোনো প্রতিবেশী বা আত্মীয় সম্পর্কে কেউ বলতে পারে না যে তার সময় ঘনিয়ে এসেছে, কিংবা কোনো কথাই আর তার কাছে পৌঁছাবে না। আয়াত নিজেই তো এখনো তাদের তাকাতে বলছে।"
+          },
+          {
+            "en": "For today, two looks. Give one created thing a few quiet minutes, until you have thought of the One it belongs to. Then look at your own day as if the term were close, and do the one thing you would hate to leave undone. A prayer in our own words: O Allah, let me see whose kingdom I am living in, and wake me before my time runs out. What did I walk past this morning without seeing? And which word of Yours am I still putting off?",
+            "bn": "আজকের জন্য দুটি তাকানো। সৃষ্টির একটা জিনিসকে কয়েকটা নিরিবিলি মিনিট দিন, যতক্ষণ না মনে পড়ে জিনিসটা কার। তারপর নিজের দিনটার দিকে তাকান, যেন মেয়াদ কাছেই। যে একটা কাজ ফেলে গেলে সবচেয়ে বেশি আফসোস হবে, সেটা করে ফেলুন। আমাদের নিজেদের ভাষায় একটি দোয়া: হে আল্লাহ, কার রাজত্বে বাস করছি তা আমাকে দেখতে দিন, আর সময় ফুরোনোর আগেই আমাকে জাগিয়ে দিন। আজ সকালে কোন জিনিসটা না দেখেই পাশ কাটিয়ে এসেছি? আপনার কোন কথাটা মানতে আমি এখনো দেরি করছি?"
+          }
+        ]
+      }
+    ]
+  },
   "7:186": {
     "sections": [
       {
