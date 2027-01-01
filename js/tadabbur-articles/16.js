@@ -11831,6 +11831,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:126": {
+    "sections": [
+      {
+        "h": {
+          "en": "If, Then Only As Much",
+          "bn": "যদি নেন, তবে ততটুকুই"
+        },
+        "p": [
+          {
+            "en": "Wa in 'aqabtum fa-'aqibu bi-mithli ma 'uqibtum bihi: and if you punish, punish with the like of what you were punished with. The sentence opens on if. It does not send anyone out to strike back; it speaks to people who have been wronged and may choose to answer. At-Tabari keeps that condition in his own words. Allah commanded the believer who was punished to punish with the like of it, he says, in ikhtara 'uqubatahu, if he chooses to punish him.",
+            "bn": "ওয়া ইন আকাবতুম ফাআকিবূ বিমিসলি মা ঊকিবতুম বিহ: আর যদি তোমরা শাস্তি দাও, তবে ততটুকুই দাও যতটুকু তোমাদের দেওয়া হয়েছে। বাক্যের শুরুতেই আছে 'যদি'। পাল্টা আঘাত করতে এখানে কাউকে পাঠানো হচ্ছে না। কথা হচ্ছে সেই মানুষদের সঙ্গে, যাদের উপর জুলুম হয়েছে এবং যারা চাইলে জবাব দিতে পারে। তাবারীও শর্তটা নিজের ভাষায় ধরে রাখেন। তিনি বলেন, যে মুমিন শাস্তি পেয়েছে, আল্লাহ তাকে সমান শাস্তি দিতে বলেছেন, ইন ইখতারা উকূবাতাহু, অর্থাৎ যদি সে শাস্তি দেওয়াটাই বেছে নেয়।"
+          },
+          {
+            "en": "Then comes a second if, and it leads somewhere else: wa la-in sabartum la-huwa khayrun lis-sabirin, and if you are patient, that is better for the patient. So twelve Arabic words hold a permission, a ceiling and a preference. As-Sa'di names the pair briefly: Allah is allowing justice and encouraging grace and excellence. Al-Muyassar puts the ceiling plainly: if you want requital from those who attacked you, do not add to what they did to you.",
+            "bn": "এরপর আসে দ্বিতীয় 'যদি', আর সে নিয়ে যায় অন্য দিকে: ওয়া লাইন সাবারতুম লাহুওয়া খাইরুল লিস সাবিরীন, আর তোমরা যদি ধৈর্য ধরো, তবে ধৈর্যশীলদের জন্য সেটাই উত্তম। আরবি বারোটি শব্দে তাই ধরা আছে অনুমতি, সীমা আর উত্তম পথের ডাক। সা'দী জোড়াটা সংক্ষেপে বলে দেন: আল্লাহ এখানে ন্যায়ের অনুমতি দিচ্ছেন, আর উৎসাহ দিচ্ছেন অনুগ্রহ ও ইহসানে। মুয়াসসার সীমাটা বলেন সোজা কথায়: যারা তোমাদের উপর হামলা করেছে তাদের থেকে কিসাস নিতে চাইলে, তারা যা করেছে তার চেয়ে বেশি কোরো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called, Argued With, Repaid",
+          "bn": "ডাক, বিতর্ক, তারপর প্রতিদান"
+        },
+        "p": [
+          {
+            "en": "Just before this, 16:125 tells the Prophet ﷺ to call people with wisdom and good counsel, and to argue in the best way. Why does requital follow? Al-Qurtubi records an answer from an-Nahhas. He held this verse to be Makkan, like the Makkan verses before it, and found the join a beautiful one. The ranks rise step by step: first the person who is called and counselled, then the one who is argued with, then the one who is repaid for what he did.",
+            "bn": "ঠিক আগে ১৬:১২৫ নবী ﷺ-কে বলে হিকমত ও সুন্দর উপদেশ দিয়ে মানুষকে ডাকতে, আর বিতর্ক করতে সবচেয়ে ভালো পন্থায়। তার পরেই প্রতিশোধের কথা কেন? কুরতুবী এর একটি উত্তর আনেন নাহহাসের কাছ থেকে। তাঁর মতে আগের মাক্কী আয়াতগুলোর মতো এটিও মাক্কী, আর দুইয়ের জোড়টা চমৎকার। ধাপগুলো একে একে এগোয়: প্রথমে সে, যাকে ডাকা হয় ও উপদেশ দেওয়া হয়। তারপর সে, যার সঙ্গে বিতর্ক হয়। শেষে সে, যে নিজের কাজের প্রতিদান পায়।"
+          },
+          {
+            "en": "Al-Qurtubi himself says the great majority of commentators hold it to be Madinan, and that what they relate is firmer. Al-Baghawi likewise places these verses in Madinah, about the martyrs of Uhud. At-Tabari carries the detail from 'Ata' ibn Yasar, through a man who is not named: all of an-Nahl came down in Makkah except three verses at its end, which came in Madinah after Uhud. The dating is a real disagreement. An-Nahhas's ladder still describes how the verses read, one after another, in the order we recite them.",
+            "bn": "কুরতুবী নিজে বলেন, তাফসীরকারদের বিপুল সংখ্যাগরিষ্ঠের মতে আয়াতটি মাদানী, আর তাঁদের বর্ণনাই বেশি মজবুত। বাগাভীও বলেন, এ আয়াতগুলো মদীনায় নাযিল হয়েছে উহুদের শহীদদের প্রসঙ্গে। তাবারী আতা ইবন ইয়াসারের একটি কথা আনেন, যার সনদে একজনের নাম বলা নেই: সূরা নাহলের পুরোটা মক্কায় নাযিল, শুধু শেষের তিনটি আয়াত ছাড়া, সেগুলো এসেছে উহুদের পরে মদীনায়। সময় নিয়ে মতভেদটা তাই সত্যিকারের। তবু আমরা যে ক্রমে পড়ি, সেখানে আয়াতগুলো কীভাবে একটার পর একটা আসে, নাহহাসের ধাপগুলো তা ঠিকই দেখিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spoken After a Day of Loss",
+          "bn": "শোকের দিনের পর যে কথা"
+        },
+        "p": [
+          {
+            "en": "What the majority relate concerns the day of Uhud, when Hamzah (RA) and other Companions were killed and the bodies of the dead were dishonoured. Ash-Sha'bi and Ibn Jurayj, in Ibn Kathir, say the verse answered what the Muslims said when they saw it: that they would do the same to the other side. In a report at-Tabari carries from 'Amir, the story ends with the Muslims' reply once the verse had come. Bal nasbir, they said: no, we will be patient.",
+            "bn": "সংখ্যাগরিষ্ঠের বর্ণনা উহুদের দিনকে ঘিরে। সেদিন হামযা (রাঃ) ও আরও সাহাবী শহীদ হন, আর নিহতদের লাশের অমর্যাদা করা হয়। ইবন কাসীরের উদ্ধৃতিতে শা'বী ও ইবন জুরাইজ বলেন, তা দেখে মুসলিমরা বলেছিলেন, তাঁরাও প্রতিপক্ষের সঙ্গে একই কাজ করবেন। আয়াতটি সেই কথার জবাব। তাবারী আমিরের সূত্রে যে বর্ণনা আনেন, সেখানে ঘটনা শেষ হয় আয়াত নাযিলের পর মুসলিমদের উত্তরে। তাঁরা বললেন, বাল নাসবির: না, আমরা বরং ধৈর্য ধরব।"
+          },
+          {
+            "en": "Some of these reports also carry words ascribed to the Prophet ﷺ over his uncle's body. None of them was confirmed in a hadith collection for this reflection, so they are not repeated, and nothing here rests on them. At-Tirmidhi has a report from Ubayy ibn Ka'b (RA) that links the verse to Uhud and to the conquest of Makkah (3129), and he grades it hasan gharib, so it is only mentioned. The reflection on 16:127 sets out these reports and the ways their dates have been reconciled.",
+            "bn": "এসব বর্ণনার কয়েকটিতে চাচার লাশের পাশে নবী ﷺ-এর বলা কিছু কথাও আছে বলে উল্লেখ করা হয়। এই লেখার জন্য সেগুলো কোনো হাদীস সংকলনে মিলিয়ে নিশ্চিত করা যায়নি। তাই কথাগুলো এখানে বলা হলো না, আর এ লেখার কিছুই সেগুলোর উপর দাঁড়িয়ে নেই। তিরমিযীতে উবাই ইবন কা'ব (রাঃ)-এর একটি বর্ণনা আছে (৩১২৯), যা আয়াতটিকে উহুদ ও মক্কা বিজয়ের সঙ্গে যুক্ত করে। তিনি একে হাসান গারীব বলেছেন, তাই শুধু উল্লেখ করা হলো। এসব বর্ণনা আর তারিখ মেলানোর চেষ্টাগুলো আছে ১৬:১২৭-এর আলোচনায়।"
+          },
+          {
+            "en": "Where anger of that kind may not go is settled by a general report. Al-Bukhari records in his Sahih (2474): \"Narrated `Abdullah bin Yazid Al-Ansari: The Prophet (ﷺ) forbade robbery (taking away what belongs to others without their permission), and also forbade mutilation (or maiming) of bodies.\" No commentary read here attaches this hadith to the verse; it forbids in general terms. But it names two places where anger looks for more than its due, another person's property and another person's body, and it closes both.",
+            "bn": "এমন রাগ কোথায় যেতে পারবে না, একটি সাধারণ বর্ণনায় তা মীমাংসা হয়ে আছে। বুখারী তাঁর সহীহতে (২৪৭৪) আবদুল্লাহ ইবন ইয়াযীদ আনসারী (রাঃ) থেকে বর্ণনা করেন: \"নবী ﷺ লুটপাট করতে এবং অঙ্গচ্ছেদ করে দেহ বিকৃত করতে নিষেধ করেছেন।\" এখানে দেখা কোনো তাফসীর হাদীসটিকে এ আয়াতের সঙ্গে যুক্ত করেনি। এটি সাধারণ নিষেধাজ্ঞা। তবে রাগ যে দুই জায়গায় পাওনার চেয়ে বেশি আদায় করতে চায়, হাদীসটি ঠিক সেই দুটোর নাম নেয়: অন্যের সম্পদ আর অন্যের শরীর। দুটো দরজাই সে বন্ধ করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Set Aside, or Standing Firm",
+          "bn": "রহিত হলো, নাকি টিকে আছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lists four answers on whether the verse still stands. The first ties it to the dead of Uhud: an equal answer was allowed, and then 16:127, be patient, replaced that leave. The second, which he carries from Ibn 'Abbas, reads it as an instruction to fight only those who fight you, until Surah at-Tawbah came; al-Baghawi gives this view to Ibn 'Abbas and ad-Dahhak. On both, the verse belonged to a particular stage and was later abrogated.",
+            "bn": "আয়াতটি এখনো বহাল কি না, এ নিয়ে তাবারী চারটি উত্তর তুলে ধরেন। প্রথমটি একে উহুদের নিহতদের সঙ্গে বাঁধে: সমান জবাবের অনুমতি ছিল, তারপর ১৬:১২৭-এর 'ধৈর্য ধরুন' সেই অনুমতির জায়গা নেয়। দ্বিতীয়টি তিনি আনেন ইবন আব্বাস (রাঃ) থেকে: যারা লড়াই করে কেবল তাদের সঙ্গেই লড়তে বলা হয়েছিল, সূরা তাওবা আসা পর্যন্ত। বাগাভী এই মত ইবন আব্বাস (রাঃ) ও দাহহাকের বলে জানান। দুই মতেই আয়াতটি ছিল নির্দিষ্ট এক পর্যায়ের, পরে তা রহিত হয়েছে।"
+          },
+          {
+            "en": "The third is Ibn Zayd's. The believers had been told to pardon the idolaters; then men of strength entered Islam and asked for leave to defend themselves, and the verse came, with patience asked of the Prophet ﷺ himself. Later, he says, the command to fight replaced all of it. The fourth view reads no battlefield in it. Whoever is wronged may not take from the wrongdoer more than was taken from him, and the verse is muhkam, in force. Al-Baghawi lists an-Nakha'i, ath-Thawri, Mujahid and Ibn Sirin for it.",
+            "bn": "তৃতীয় মত ইবন যায়দের। মুমিনদের বলা হয়েছিল মুশরিকদের ক্ষমা করতে। এরপর শক্তিশালী কিছু মানুষ ইসলাম গ্রহণ করে আত্মরক্ষার অনুমতি চাইলেন। তখন আয়াতটি নাযিল হলো, আর নবী ﷺ-কে বলা হলো নিজে ধৈর্য ধরতে। তাঁর মতে পরে যুদ্ধের আদেশ এসে এর সবটুকুর জায়গা নেয়। চতুর্থ মতে এখানে যুদ্ধের ময়দানের কথা নেই। যার উপর জুলুম হয়েছে, সে জালিমের কাছ থেকে নিজের হারানোটুকুর বেশি নিতে পারবে না, আর আয়াতটি মুহকাম, অর্থাৎ বহাল। বাগাভী এ মতের পক্ষে নাখঈ, সাওরী, মুজাহিদ ও ইবন সীরীনের নাম দেন।"
+          },
+          {
+            "en": "At-Tabari weighs them and concludes that the verse is muhkam. Its words can carry every one of these explanations, he says, but nothing in it points to one of them alone, and there is no proof that it was abrogated. So he keeps it general: Allah commanded His servants not to go beyond the right that is theirs against others, whether in property or in life. Ibn Kathir notes that at-Tabari chose the view of Ibn Sirin and those with him. The others remain on record as readings held by early authorities.",
+            "bn": "তাবারী সব কটি মত ওজন করে বলেন, আয়াতটি মুহকাম। এর শব্দে এই ব্যাখ্যাগুলোর প্রতিটিই ধরে, কিন্তু শুধু একটিকে নির্দিষ্ট করে দেখানোর মতো কিছু আয়াতে নেই। রহিত হওয়ারও কোনো প্রমাণ নেই। তাই তিনি একে সাধারণ অর্থেই রাখেন: অন্যের কাছে বান্দার যা পাওনা, জান হোক বা মাল, আল্লাহ তাকে সে পাওনা ছাড়িয়ে যেতে নিষেধ করেছেন। ইবন কাসীরও জানান, তাবারী ইবন সীরীন ও তাঁর সঙ্গীদের মতটিই বেছে নিয়েছেন। বাকি মতগুলো রয়ে গেছে প্রথম যুগের আলিমদের পাঠ হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Dinar, and Only a Dinar",
+          "bn": "এক দীনারের বদলে এক দীনার"
+        },
+        "p": [
+          {
+            "en": "How did the early teachers explain the like? With small, countable things. Ibn Sirin, in at-Tabari: if a man takes something from you, take the like of it from him. Ibrahim said the same. Sufyan passes on a saying that could be taught to a child: if he takes a dinar from you, take nothing from him but a dinar. Mujahid needed only two words, la ta'tadu, do not transgress. Their examples come from the market, where anyone can see when the scale has tipped.",
+            "bn": "'সমান' কথাটা প্রথম যুগের শিক্ষকেরা বুঝিয়েছেন ছোট ছোট জিনিস দিয়ে, যা গোনা যায়। তাবারীতে ইবন সীরীন বলেন, কেউ তোমার কাছ থেকে কিছু নিলে তার কাছ থেকে ঠিক তার সমানটুকুই নাও। ইবরাহীমও তা-ই বলেছেন। সুফিয়ান এমন এক কথা শোনান যা শিশুকেও শেখানো যায়: সে তোমার এক দীনার নিলে তুমিও এক দীনারের বেশি নিয়ো না। মুজাহিদের লেগেছে মাত্র দুটি শব্দ, লা তা'তাদূ, সীমা ছাড়িয়ো না। উদাহরণগুলো বাজারের, যেখানে পাল্লা একদিকে ঝুঁকলে সবাই দেখতে পায়।"
+          },
+          {
+            "en": "Most hurts do not come in coins, and as-Sa'di widens the clause to cover them: whoever wronged you bi-l-qawl wa-l-fi'l, in word or in deed, answer without any addition to what he did. A sentence can be overpaid as easily as a debt. Whether a person may quietly recover his own property, above all from someone who has trusted him with something, is a question al-Qurtubi opens here and the jurists dispute; the reflection on 2:194 sets out the sides. It belongs with a scholar or a court.",
+            "bn": "বেশির ভাগ আঘাত অবশ্য মুদ্রায় আসে না। সা'দী তাই কথাটাকে আরও ছড়িয়ে দেন: যে তোমার সঙ্গে বিল কাওলি ওয়াল ফি'ল, কথায় বা কাজে, মন্দ করেছে, তার কাজের উপর কিছু না বাড়িয়ে জবাব দাও। ঋণ যেমন বেশি শোধ হয়ে যেতে পারে, একটা কথার জবাবও তেমনি বেশি হয়ে যায়। নিজের মাল কি কেউ চুপচাপ ফিরিয়ে নিতে পারে, বিশেষ করে এমন লোকের কাছ থেকে যে তার কাছে আমানত রেখেছে? কুরতুবী প্রশ্নটা এখানে তোলেন, আর ফকীহদের মধ্যে এ নিয়ে মতভেদ আছে। দুই পক্ষের কথা আছে ২:১৯৪-এর আলোচনায়। বাস্তব ঘটনা নিয়ে যেতে হবে আলিম বা আদালতের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Harm, Called Punishment",
+          "bn": "প্রথম আঘাতের নামও শাস্তি"
+        },
+        "p": [
+          {
+            "en": "There is something odd in the wording. Ma 'uqibtum bihi means what you were punished with, yet the people addressed had not been punished for anything; they had been harmed. Al-Qurtubi takes this up as his last point on the verse. Allah calls the injuries done to them 'uquba, punishment, although in the strict sense only the second act, the answer, is a punishment. It was put this way, he explains, so that the two expressions would match and the sentence would sit evenly.",
+            "bn": "শব্দচয়নে একটা অদ্ভুত ব্যাপার আছে। মা ঊকিবতুম বিহ মানে তোমাদের যে শাস্তি দেওয়া হয়েছে। অথচ যাদের বলা হচ্ছে, তারা কোনো অপরাধের শাস্তি পায়নি, তাদের ক্ষতি করা হয়েছিল। আয়াতটি নিয়ে কুরতুবীর শেষ কথা এটাই। তাদের উপর আসা আঘাতকে আল্লাহ বলেছেন উকূবা, শাস্তি, যদিও আসল অর্থে শাস্তি কেবল দ্বিতীয় কাজটা, অর্থাৎ জবাবটা। কুরতুবী বুঝিয়ে দেন, এমন করা হয়েছে যাতে দুটো শব্দ সমান হয় আর বাক্যের দুই দিক মিলে যায়।"
+          },
+          {
+            "en": "He credits the observation to Ibn 'Atiyya, who adds that in other verses, such as 3:54, the matching runs the opposite way. The reflections on 42:40 and 22:60 follow that pattern further. Here the effect is easy to hear. One verb stands on both sides of the sentence, 'aqibu and 'uqibtum, with mithl between them. The wording is itself level, and it asks the person who answers to be just as level.",
+            "bn": "কথাটি তিনি ইবন আতিয়্যার বলে জানান। ইবন আতিয়্যা যোগ করেন, অন্য কিছু আয়াতে, যেমন ৩:৫৪-তে, এই মিলটা উল্টো দিকে চলে। ৪২:৪০ ও ২২:৬০-এর আলোচনায় এই ধরনটা আরও খুলে বলা আছে। এখানে তার ফল কানেই ধরা পড়ে। বাক্যের দুই দিকে একই ক্রিয়া, আকিবূ আর ঊকিবতুম, মাঝখানে মিসল, সমান। কথাটা নিজেই সমান পাল্লায় মাপা, আর যে জবাব দেবে তার কাছেও সে চায় সেই একই সমতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Patient Receive Instead",
+          "bn": "বদলার বদলে ধৈর্যশীল যা পায়"
+        },
+        "p": [
+          {
+            "en": "La-huwa khayrun: it is better. What is it? At-Tabari answers that huwa refers to patience. The noun has not been spoken, but the verb sabartum, you were patient, already points to it. He also says what this patience is made of: holding back from punishing the wrongdoer, counting what you suffered with Allah in hope of His reward, and handing the man's affair over to Him, so that He Himself takes charge of his punishment. The wrong is not declared harmless. It changes hands.",
+            "bn": "লাহুওয়া খাইর: সেটাই উত্তম। কোনটা? তাবারী বলেন, 'হুওয়া' ফিরেছে ধৈর্যের দিকে। বিশেষ্যটা আগে উচ্চারিত হয়নি, কিন্তু সাবারতুম, তোমরা ধৈর্য ধরলে, এই ক্রিয়াই তার দিকে দেখিয়ে দেয়। এই ধৈর্য কী দিয়ে গড়া, তা-ও তিনি বলেন: জালিমকে শাস্তি দেওয়া থেকে হাত গুটিয়ে নেওয়া, যা সয়েছেন তার সওয়াব আল্লাহর কাছে আশা করা, আর লোকটার ব্যাপার তাঁর হাতে তুলে দেওয়া, যাতে শাস্তির ভার তিনিই নেন। জুলুমটাকে এখানে নির্দোষ বলা হচ্ছে না। হিসাবটা শুধু অন্য হাতে যাচ্ছে।"
+          },
+          {
+            "en": "Then at-Tabari gives a reason that knows the human heart. Revenge has a sweetness, ladhdhat al-intisar, the pleasure of getting one's own back, and the patient person gives that up. Allah, he says, compensates him for it. Al-Muyassar names what comes in its place: help in this world and an immense reward in the next. As-Sa'di says patience with pardon is better than taking the full due, because what is with Allah is better for you and ends better, and he quotes 42:40, his reward is upon Allah.",
+            "bn": "এরপর তাবারী এমন এক কারণ দেখান, যা মানুষের মন চেনে। প্রতিশোধের একটা স্বাদ আছে, লাযযাতুল ইনতিসার, শোধ তোলার তৃপ্তি। ধৈর্যশীল মানুষ সেটা ছেড়ে দেয়। তাবারী বলেন, এর বদলে আল্লাহ তাকে দেন। কী দেন, তার নাম বলেন মুয়াসসার: দুনিয়ায় সাহায্য আর আখিরাতে বিরাট প্রতিদান। সা'দী বলেন, পাওনা পুরোটা আদায়ের চেয়ে ধৈর্য ধরে ক্ষমা করা উত্তম, কারণ আল্লাহর কাছে যা আছে তা তোমাদের জন্য ভালো, তার পরিণামও সুন্দর। তিনি ৪২:৪০ উদ্ধৃত করেন: তার প্রতিদান আল্লাহর জিম্মায়।"
+          },
+          {
+            "en": "Al-Baghawi turns patience straight into pardon: if you pardon, that is better for those who pardon. Notice how the verse ends. It addresses you, and then says better for the patient, lis-sabirin, not simply better for you. At-Tabari reads it so: better for the people of patience. Whoever holds back for Allah's sake is given a name along with the promise. In Sahih al-Bukhari (3560) 'A'isha (RA) says the Prophet ﷺ never took revenge for his own sake; the reflection on 42:36 to 42:38 has the wording.",
+            "bn": "বাগাভী ধৈর্যকে সরাসরি ক্ষমা হিসেবেই পড়েন: তোমরা ক্ষমা করলে ক্ষমাকারীদের জন্য সেটাই উত্তম। আয়াতের শেষটা খেয়াল করুন। কথা চলছিল 'তোমরা' বলে, অথচ শেষে শুধু 'তোমাদের জন্য উত্তম' বলা হয়নি, বলা হয়েছে লিস সাবিরীন, ধৈর্যশীলদের জন্য। তাবারীও সেভাবেই পড়েন: ধৈর্যের মানুষদের জন্য উত্তম। আল্লাহর জন্য যে নিজেকে থামায়, সে প্রতিশ্রুতির সঙ্গে একটা পরিচয়ও পায়। সহীহ বুখারীতে (৩৫৬০) আয়িশা (রাঃ) বলেন, নবী ﷺ কখনো নিজের জন্য প্রতিশোধ নেননি। পুরো বর্ণনা আছে ৪২:৩৬ ও ৪২:৩৮-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better, Though Never Owed",
+          "bn": "উত্তম, তবে বাধ্যতামূলক নয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir says this verse has companions in the Qur'an, each holding the same two things, justice made lawful and excellence encouraged. He names 42:40, where the like for the like is followed by pardon, and 5:45, where wounds have their equal and giving it up is an expiation. Each time the right is stated first and the higher road after it. Patience here is offered to someone whose claim has already been recognised, and that is why it can be called better.",
+            "bn": "ইবন কাসীর বলেন, কুরআনে এ আয়াতের সঙ্গী আছে। প্রতিটিতে একই দুটি জিনিস থাকে: ন্যায়ের অনুমতি আর অনুগ্রহের উৎসাহ। তিনি আনেন ৪২:৪০, যেখানে সমানের বদলে সমানের পরেই আসে ক্ষমা। আর ৫:৪৫, যেখানে জখমের সমান বদলা আছে, আর তা ছেড়ে দিলে সেটা হয় কাফফারা। প্রতিবারই আগে হকের কথা, পরে উঁচু পথের কথা। ধৈর্যের ডাক এখানে এমন মানুষের কাছে আসে, যার দাবি আগেই মেনে নেওয়া হয়েছে। তাই তো একে বলা যায় উত্তম।"
+          },
+          {
+            "en": "So the verse should not be turned against the injured. It does not tell a victim to keep silent, to stay in danger, or to give up asking a court for justice; the first half of the sentence is theirs. Nor does it hand anyone a private warrant. It describes what its text describes, people who were wronged and the limit set on their answer, and it licenses nothing against any living person or community. Anyone who quotes it to justify revenge has read fa-'aqibu and stopped before bi-mithli.",
+            "bn": "তাই আয়াতটিকে আহত মানুষের বিরুদ্ধে দাঁড় করানো চলে না। মজলুমকে সে চুপ থাকতে বলে না, বিপদের মধ্যে পড়ে থাকতে বলে না, আদালতে বিচার চাওয়া ছাড়তেও বলে না। বাক্যের প্রথম অর্ধেক তো তারই। আবার নিজের হাতে প্রতিশোধ নেওয়ার পরোয়ানাও সে কাউকে দেয় না। আয়াতটি তা-ই বর্ণনা করে যা তার কথায় আছে: জুলুমের শিকার কিছু মানুষ, আর তাদের জবাবের বেঁধে দেওয়া সীমা। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। প্রতিশোধের পক্ষে যে এ আয়াত টানে, সে ফাআকিবূ পড়েই থেমে গেছে, বিমিসলি পর্যন্ত যায়নি।"
+          },
+          {
+            "en": "In ordinary life the verse works as two questions asked in order. First, what exactly was done to me, without my anger's additions? Write it down, and the answer I had planned often turns out larger than the wrong. Second, could I leave even the equal answer, for Allah, and trust Him with the rest? Some days the honest reply to the second is no, and the verse has not closed the door of justice. The next verse says where the strength for a yes comes from.",
+            "bn": "রোজকার জীবনে আয়াতটি কাজ করে পরপর দুটি প্রশ্ন হয়ে। প্রথমে: আমার রাগ যা যোগ করেছে তা বাদ দিলে, আমার সঙ্গে ঠিক কী হয়েছিল? লিখে ফেলুন। প্রায়ই দেখা যায়, যে জবাব ভেবে রেখেছিলাম তা মূল অন্যায়ের চেয়ে বড়। তারপর: সমান জবাবটুকুও কি আল্লাহর জন্য ছেড়ে দিয়ে বাকিটা তাঁর হাতে রাখতে পারি? কোনো কোনো দিন এর সৎ উত্তর হয় 'না', আর আয়াতও ন্যায়বিচারের দরজা বন্ধ করেনি। 'হ্যাঁ' বলার শক্তি কোথা থেকে আসে, পরের আয়াত সেটাই বলে।"
+          }
+        ]
+      }
+    ]
+  },
   "16:127": {
     "sections": [
       {

@@ -73083,6 +73083,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everything was created by Allah's measure: work and ask for His help before a matter, rest in His decree after it, and never tell a suffering person that they deserved it.",
     "lessonBn": "সব কিছু আল্লাহর পরিমাপে সৃষ্টি। তাই কোনো কিছুর আগে চেষ্টা করুন ও তাঁর সাহায্য চান, ঘটে গেলে তাঁর ফয়সালায় শান্ত হোন, আর কষ্টে থাকা কাউকে কখনো বলবেন না যে এটা তার প্রাপ্য ছিল।"
+  },
+  "16:126": {
+    "reflectionEn": "Someone hurt me, and I have been writing my answer in my head ever since. Each time, it grows. They said one sentence; I have prepared ten. This verse does not tell me my hurt is imaginary. It gives me a right, then puts a measure in my hand: the like of what was done, and nothing on top. That is hard, because pain is a poor judge of size. Then it shows me something above the right. To hold back, when I could have answered, is better for those who are patient. Nobody can demand that of me, and asking a fair court for justice is no failure. But before I send my ten sentences, I can ask which of the two I want to be found doing.",
+    "reflectionBn": "কেউ আমাকে কষ্ট দিয়েছে, আর তখন থেকে মনে মনে জবাব সাজিয়ে চলেছি। যতবার ভাবি, জবাবটা ততই লম্বা হয়। সে বলেছিল এক কথা, আমি তৈরি রেখেছি দশ কথা। আয়াতটি বলে না যে আমার কষ্ট মিথ্যা। সে আমাকে হক দেয়, তারপর হাতে ধরিয়ে দেয় মাপকাঠি: যতটুকু করা হয়েছে ঠিক ততটুকু, তার উপর একটুও নয়। এটা মানা কঠিন, কারণ ব্যথা মাপ বোঝে না। এরপর সে দেখায় হকেরও উপরের এক জায়গা। জবাব দেওয়ার সুযোগ থাকতেও যে নিজেকে থামায়, সেই ধৈর্যশীলদের জন্য সেটাই উত্তম। জোর করে এটা কেউ আমার কাছে দাবি করতে পারে না। আদালতে ন্যায়বিচার চাওয়াও কোনো ব্যর্থতা নয়। তবে দশ কথা পাঠানোর আগে ভেবে দেখতে পারি, দুটোর কোনটায় আমি নিজেকে দেখতে চাই।",
+    "pointsEn": [
+      "What answer have I been rehearsing this week, and is it the size of what was done to me or the size of my anger?",
+      "When did I last go past the like, and call it fairness?",
+      "Is there a wrong I could let go for Allah's sake, not because I am afraid but because I choose to?",
+      "If I need justice, have I taken it to people who can judge fairly, or am I trying to settle it alone?",
+      "When someone tells me they were wronged, do I use patience to comfort them or to silence them?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে মনে মনে কোন জবাবটা সাজাচ্ছি? সেটা কি আমার সঙ্গে যা হয়েছে তার সমান, নাকি আমার রাগের সমান?",
+      "শেষ কবে আমি সমানের সীমা পেরিয়ে গিয়ে সেটাকেই ন্যায্য বলে চালিয়েছি?",
+      "এমন কোনো অন্যায় কি আছে, যা আল্লাহর জন্য ছেড়ে দিতে পারি? ভয়ে নয়, নিজের ইচ্ছায়?",
+      "বিচার দরকার হলে আমি কি তা এমন মানুষের কাছে নিয়ে গেছি যারা ন্যায়বিচার করতে পারে, নাকি একাই হিসাব মেটাতে চাইছি?",
+      "কেউ যখন বলে তার উপর জুলুম হয়েছে, আমি কি ধৈর্যের কথা বলে তাকে সান্ত্বনা দিই, নাকি তার মুখ বন্ধ করি?"
+    ],
+    "lessonEn": "If you answer a wrong, never go past its measure; and when you can hold back for Allah's sake, know that patience is the better of the two.",
+    "lessonBn": "অন্যায়ের জবাব দিলে তার মাপ কখনো ছাড়িয়ে যাবেন না। আর আল্লাহর জন্য নিজেকে থামাতে পারলে জানবেন, দুটোর মধ্যে ধৈর্যই উত্তম।"
   }
 };
 
