@@ -76781,6 +76781,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When someone else is bearing the blame for what you did, say so plainly, even if it is late and costs you; and when asked about others, say only what you truly know.",
     "lessonBn": "আপনার কাজের দায় অন্য কেউ বইলে সোজাসুজি তা স্বীকার করুন, দেরি হয়ে গেলেও, দাম দিতে হলেও। আর অন্যের ব্যাপারে জিজ্ঞেস করা হলে শুধু সেটুকুই বলুন, যা সত্যিই জানেন।"
+  },
+  "12:111": {
+    "reflectionEn": "The well, the market, the prison and the throne are behind us. The family is together, the dream has come true, and the surah could simply stop. It adds one more verse, and that verse turns to face the one who has been listening. There was a lesson in their stories, it says, for people who use their minds. This was no tale that somebody made up. It confirms what came before, sets out what we need, and brings guidance and mercy to those who believe. So the story is finished, and my part is not. I can admire the patience of Yusuf (AS), feel sorry for his father and go back to my day unchanged. Or I can ask what these people have just shown me about myself.",
+    "reflectionBn": "কুয়া, বাজার, জেলখানা আর সিংহাসন, সব পেছনে পড়ে গেছে। পরিবার এক হয়েছে, স্বপ্ন সত্যি হয়েছে। সূরাটা এখানেই থেমে যেতে পারত। কিন্তু আরও একটি আয়াত আসে, আর সে আয়াত মুখ ফেরায় এতক্ষণ যে শুনছিল তার দিকে। বলে, যারা বুদ্ধি খাটায়, তাদের জন্য এঁদের কাহিনিতে শিক্ষা ছিল। এ কারও বানানো গল্প নয়। আগে যা এসেছে, এ তার সত্যতা জানায়। আমাদের যা দরকার তা খুলে বলে। আর যারা ঈমান আনে, তাদের পথ দেখায়, রহমত দেয়। কাহিনি তাহলে শেষ, কিন্তু আমার কাজ শেষ হয়নি। ইউসুফ (আঃ)-এর সবর দেখে মুগ্ধ হয়ে, তাঁর বাবার জন্য মন খারাপ করে আমি আগের মতোই দিনের কাজে ফিরে যেতে পারি। আবার নিজেকে জিজ্ঞেসও করতে পারি, এই মানুষগুলো এইমাত্র আমাকে আমার নিজের সম্পর্কে কী দেখিয়ে গেলেন?",
+    "pointsEn": [
+      "Which person in this surah am I most like today, and would I be glad to be told so?",
+      "When did a story from the Qur'an last change something I did, and not only something I felt?",
+      "Do I pass on stories about people without checking whether they were made up?",
+      "What do I need guidance in right now, and have I looked for it in the Qur'an yet?",
+      "Which hard stretch of my own life makes more sense when I set it beside the road from the well to the reunion?"
+    ],
+    "pointsBn": [
+      "এ সূরার কোন মানুষটির সঙ্গে আজ আমার সবচেয়ে বেশি মিল? কেউ সে কথা মুখের উপর বললে আমি কি খুশি হতাম?",
+      "কুরআনের কোনো কাহিনি শেষ কবে আমার মনকে শুধু নাড়া দেয়নি, আমার কোনো কাজও বদলে দিয়েছে?",
+      "মানুষের নামে শোনা গল্প কি আমি যাচাই না করেই ছড়িয়ে দিই, বানানো কি না তা না ভেবেই?",
+      "এই মুহূর্তে কোন ব্যাপারে আমার পথের দিশা দরকার? কুরআনে কি তা একবারও খুঁজে দেখেছি?",
+      "কুয়া থেকে মিলন পর্যন্ত সেই লম্বা পথের পাশে রাখলে আমার জীবনের কোন কঠিন সময়টার মানে একটু পরিষ্কার হয়?"
+    ],
+    "lessonEn": "Read the Qur'an's true stories as people who think and believe: look for yourself in them, and let what you find change something you do.",
+    "lessonBn": "কুরআনের সত্য কাহিনিগুলো পড়ুন বুদ্ধি আর ঈমান দুটো নিয়েই: সেখানে নিজেকে খুঁজুন, আর যা পান তা দিয়ে নিজের কোনো একটা কাজ বদলান।"
   }
 };
 

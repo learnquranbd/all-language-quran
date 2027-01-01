@@ -12906,5 +12906,161 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "12:111": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Last Scene",
+          "bn": "শেষ দৃশ্যের পর"
+        },
+        "p": [
+          {
+            "en": "Laqad kana fi qasasihim 'ibratun li-uli al-albab: there was certainly in their stories a lesson for people of understanding. With this verse, twenty-three Arabic words long, Surah Yusuf ends. The verse before it, 12:110, spoke of messengers whose help came when hope had run out, and it has its own reflection. Here the surah looks back and says two things: what those stories hold, and what kind of speech has told them. It also answers its own opening, the best of stories in 12:3 and the signs for those who ask in 12:7; the reflections on both follow that link.",
+            "bn": "লাকাদ কানা ফী কাসাসিহিম ইবরাতুল লি-উলিল আলবাব: তাঁদের কাহিনিতে বোধসম্পন্ন মানুষের জন্য অবশ্যই শিক্ষা ছিল। তেইশটি আরবি শব্দের এই আয়াতেই সূরা ইউসুফ শেষ হয়। ঠিক আগের আয়াত ১২:১১০ বলেছে সেই রাসূলদের কথা, আশা ফুরিয়ে আসার পর যাঁদের কাছে সাহায্য পৌঁছেছিল। সে আলোচনা ওই আয়াতের লেখায় আছে। এখানে সূরাটি পেছন ফিরে তাকায়, আর দুটি কথা জানায়: ওই কাহিনিতে কী আছে, আর কেমন বাণী তা শোনাল। সূরার শুরুর সঙ্গেও এর মিল আছে। ১২:৩ আয়াতে ছিল সবচেয়ে সুন্দর কাহিনির কথা, ১২:৭ আয়াতে ছিল যারা জানতে চায় তাদের জন্য নিদর্শনের কথা। ওই দুই আয়াতের আলোচনায় এই মিলটা ধরে দেখানো হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Stories, Meaning Whose?",
+          "bn": "কাদের কাহিনি?"
+        },
+        "p": [
+          {
+            "en": "Who are they, in their stories? At-Tabari answers from the surah itself: the stories of Yusuf (AS) and his brothers. Al-Baghawi says the same. Others look to all the messengers. Ibn Kathir: the report of the messengers with their peoples, and how We saved the believers and destroyed the disbelievers. Al-Muyassar: the news of the messengers that We told you, and what came upon those who denied. As-Sa'di: the stories of the prophets and messengers with their peoples.",
+            "bn": "আয়াতে বলা হয়েছে তাঁদের কাহিনি। এই তাঁরা কারা? তাবারী উত্তর নেন সূরার ভেতর থেকেই: ইউসুফ (আঃ) ও তাঁর ভাইদের কাহিনি। বাগাভীও তা-ই বলেন। অন্যরা তাকান সব রাসূলের দিকে। ইবন কাসীরের কথায়, রাসূলদের সঙ্গে তাঁদের জাতির খবর, আর কীভাবে আমি মুমিনদের বাঁচিয়েছি ও কাফিরদের ধ্বংস করেছি। মুয়াসসার বলে, রাসূলদের যে খবর আমি তোমাকে শুনিয়েছি, আর অস্বীকারকারীদের উপর যা নেমে এসেছিল। সা'দী বলেন, নবী-রাসূলদের সঙ্গে তাঁদের জাতির কাহিনি।"
+          },
+          {
+            "en": "Al-Qurtubi sets both down and does not choose: the story of Yusuf, his father and his brothers, or the stories of the nations. Ma'arif al-Qur'an also allows either, all the prophets' stories in the Qur'an or this story in particular. This reflection leaves the two standing. On the wider reading the verse recalls peoples who were destroyed. It describes what befell them in the past, and it licenses nothing against any living person or community. The brothers in this very surah are answered, in 12:92 and 12:98, with prayers for their forgiveness.",
+            "bn": "কুরতুবী দুটো মতই পাশাপাশি রাখেন, কোনোটা বেছে নেন না: ইউসুফ, তাঁর বাবা ও ভাইদের কাহিনি, অথবা বিভিন্ন জাতির কাহিনি। মাআরিফুল কুরআনও দুটোরই জায়গা রাখে। কুরআনে বলা সব নবীর কাহিনি হতে পারে, আবার বিশেষভাবে এই কাহিনিও হতে পারে। এ লেখাও দুটি মতই যেমন আছে তেমন রেখে দিচ্ছে। বড় অর্থটা নিলে আয়াতটি ধ্বংস হয়ে যাওয়া জাতিগুলোর কথাও মনে করায়। অতীতে তাদের যা হয়েছিল, এ তারই বর্ণনা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এই সূরার ভাইয়েরাও তো জবাবে পেয়েছে তাদের ক্ষমার জন্য দোয়া, ১২:৯২ ও ১২:৯৮ আয়াতে।"
+          },
+          {
+            "en": "A second question is who the lesson was for. At-Tabari reports from Mujahid, through Ibn Abi Najih: a lesson for Yusuf and his brothers. He grants that the wording can bear this, then prefers his own view and argues it. The verse follows news of our Prophet ﷺ and the idolaters of his people, and a warning to them, and stands apart from the account of Yusuf. It also speaks of all who have understanding, without singling anyone out. So the lesson, he says, is more likely for others than for the brothers themselves.",
+            "bn": "আরেকটি প্রশ্ন, শিক্ষাটা কার জন্য? তাবারী ইবন আবী নাজীহের সূত্রে মুজাহিদের কথা আনেন: ইউসুফ ও তাঁর ভাইদের জন্য শিক্ষা। তাবারী মানেন, শব্দে এ অর্থের জায়গা আছে। তবু নিজের মতকেই এগিয়ে রাখেন, যুক্তিও দেন। এ আয়াতের ঠিক আগে আছে আমাদের নবী ﷺ ও তাঁর কওমের মুশরিকদের কথা, আর তাদের প্রতি হুঁশিয়ারি। ইউসুফের ঘটনা থেকে আয়াতটি আলাদা হয়ে আছে। তাছাড়া এতে সব বোধসম্পন্ন মানুষের কথাই বলা হয়েছে, কাউকে আলাদা করা হয়নি। তাঁর মতে তাই শিক্ষাটা ভাইদের নিজেদের চেয়ে অন্যদের জন্য হওয়াই বেশি মানানসই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Ibra, a Way Across",
+          "bn": "ইবরাহ: ওপারে পৌঁছানো"
+        },
+        "p": [
+          {
+            "en": "The thing held in those stories is 'ibra. Al-Baghawi gives one word for it, 'iza, an admonition. Al-Qurtubi gives three: something to think over, a reminder and an admonition. This surah has used the same root once before, in 12:43, when the king asks his chiefs whether they can interpret, ta'burun, a dream. There al-Qurtubi links the verb to crossing a river and reaching its far bank; his account of 'ibra itself is with 16:66. Side by side, the two uses suggest a thought of our own: a story also asks to be crossed, from them to me.",
+            "bn": "ওই কাহিনিগুলোর ভেতরে যা আছে, তার নাম ইবরাহ। বাগাভী এক শব্দে এর অর্থ দেন, ইযাহ, মানে উপদেশ। কুরতুবী দেন তিনটি: ভাবার জিনিস, মনে করিয়ে দেওয়া আর উপদেশ। একই ধাতুর একটি শব্দ এ সূরায় আগেও একবার এসেছে, ১২:৪৩ আয়াতে। রাজা সেখানে সভাসদদের জিজ্ঞেস করেন, তোমরা কি স্বপ্নের ব্যাখ্যা করতে পারো, তা'বুরূন? কুরতুবী সেখানে ক্রিয়াটিকে মেলান নদী পেরিয়ে ওপারে পৌঁছানোর সঙ্গে। আর ইবরাহ শব্দটি নিয়ে তাঁর কথা আছে ১৬:৬৬ আয়াতের আলোচনায়। দুটি ব্যবহার পাশাপাশি রাখলে আমাদের মনে একটা ভাবনা আসে। কাহিনিও পার হতে হয়, তাঁদের পাড় থেকে নিজের পাড়ে।"
+          },
+          {
+            "en": "It is for uli al-albab. Al-albab are minds, say al-Qurtubi and Ibn Kathir; sound minds, says al-Muyassar. As-Sa'di explains what such people draw from the stories, and his lesson has two sides. One concerns deeds: whoever acts as those people acted will meet what they met, honour or disgrace. The other concerns Allah: His perfect attributes and His great wisdom, and that He alone, without partner, is to be worshipped.",
+            "bn": "এ শিক্ষা উলুল আলবাবের জন্য। কুরতুবী ও ইবন কাসীর বলেন, আলবাব মানে বুদ্ধি। মুয়াসসার বলে, সুস্থ বুদ্ধি। এমন মানুষ কাহিনি থেকে কী নেয়, সা'দী তা খুলে বলেন, আর তাঁর কথায় শিক্ষার দুটি দিক আছে। একটা দিক আমলের। ওই মানুষগুলো যা করেছিল, যে তেমন করবে সে তা-ই পাবে যা তারা পেয়েছিল, সম্মান হোক বা লাঞ্ছনা। অন্য দিকটা আল্লাহকে নিয়ে। তাঁর গুণগুলো পরিপূর্ণ, তাঁর হিকমত বিরাট, আর ইবাদতের হক একা তাঁরই, তাঁর কোনো শরিক নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Allah Did for Yusuf",
+          "bn": "আল্লাহ ইউসুফের জন্য যা করলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari spells the lesson out by retelling the surah in brief. Yusuf (AS) was thrown into the well to perish, then sold as slaves are sold, for a paltry price. After bondage and a long imprisonment, Allah gave him rule over Egypt and established him in the land. He raised him above the brothers who had wished him harm. By His power, and after all that time, He joined him with his parents and brothers, and brought them to him from a far and distant place.",
+            "bn": "শিক্ষাটা কী ছিল, তাবারী তা বোঝান গোটা সূরাটা সংক্ষেপে আবার শুনিয়ে। ইউসুফ (আঃ)-কে কুয়ায় ফেলা হলো, যেন তিনি শেষ হয়ে যান। এরপর তুচ্ছ দামে তাঁকে বেচা হলো, যেভাবে দাস বেচা হয়। বন্দিত্ব আর লম্বা কারাবাসের পর আল্লাহ তাঁকে মিসরের শাসন দিলেন, সে দেশে প্রতিষ্ঠিত করলেন। যে ভাইয়েরা তাঁর মন্দ চেয়েছিল, তাদের উপরে তাঁকে তুললেন। এত দীর্ঘ সময় পর নিজ কুদরতে মা-বাবা আর ভাইদের সঙ্গে তাঁকে মিলিয়ে দিলেন, দূর-দূরান্ত থেকে তাঁদের এনে দিলেন তাঁরই কাছে।"
+          },
+          {
+            "en": "Then he hears whom Allah is addressing: the idolaters of Quraysh. There was a lesson for you in their stories, if you had taken it. The Lord who did this for Yusuf and his brothers does not find it hard to do the like for Muhammad ﷺ: to bring him out from among you, then give him the upper hand over you, settle him in the land, and strengthen him with soldiers, followers and companions, even if hardships pass over him and days, nights and ages come first. Read this way, an old story carried news of what was coming.",
+            "bn": "এরপর তাবারী বলেন, আল্লাহ কথাটা কাদের শোনাচ্ছেন। শোনাচ্ছেন কুরাইশের মুশরিকদের। তাঁদের কাহিনিতে তোমাদের জন্য শিক্ষা ছিল, যদি তোমরা নিতে। ইউসুফ ও তাঁর ভাইদের জন্য যিনি এসব করেছেন, মুহাম্মাদ ﷺ-এর জন্য তেমনটা করা তাঁর কাছে কঠিন কিছু নয়। তিনি তাঁকে তোমাদের মাঝখান থেকে বের করে নেবেন। তারপর তোমাদের উপর তাঁকে জয়ী করবেন, দেশে প্রতিষ্ঠিত করবেন, সৈন্য, অনুসারী ও সঙ্গী দিয়ে শক্তি জোগাবেন। এর আগে তাঁর উপর দিয়ে কষ্ট গেলেও, দিন, রাত আর যুগ পেরিয়ে গেলেও তা হবে। এভাবে পড়লে পুরোনো এক কাহিনি আসলে সামনের দিনের খবর দিচ্ছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an ends on the same note, relaying from Shaykh Abu al-Mansur that the whole surah was meant to comfort the Prophet ﷺ: earlier prophets too had suffered at the hands of their people, and in the end Allah enabled them to overcome. The reflection on 11:120 follows that purpose through the Qur'an's other stories. None of the commentaries read here brings a hadith with a sound grading for this verse.",
+            "bn": "মাআরিফুল কুরআনও শেষ করে একই সুরে। শাইখ আবুল মানসূরের কথা এনে বলে, গোটা সূরাটির উদ্দেশ্য নবী ﷺ-কে সান্ত্বনা দেওয়া। আগের নবীরাও নিজেদের কওমের হাতে কষ্ট পেয়েছেন, আর শেষে আল্লাহ তাঁদের জয়ী করেছেন। কুরআনের অন্য কাহিনিতে এই উদ্দেশ্য কীভাবে কাজ করে, ১১:১২০ আয়াতের আলোচনায় তা আছে। এখানে পড়া তাফসীরগুলোর কোনোটি এ আয়াতের জন্য সহীহ বলে সাব্যস্ত কোনো হাদীস আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Invented Tale",
+          "bn": "বানানো গল্প নয়"
+        },
+        "p": [
+          {
+            "en": "Ma kana hadithan yuftara: it was never a tale invented. What is it? The Qur'an, say al-Baghawi, Ibn Kathir and al-Muyassar. Al-Qurtubi again gives two answers, the Qur'an or this story, and at-Tabari says this speech. As-Sa'di brings them close together: this Qur'an, in which Allah has told you news of the unseen, does not belong among made-up, fabricated tales. For yuftara at-Tabari offers three verbs, to be fabricated, lied about and guessed at, and quotes Qatada, who says that firya, the noun from this root, means lying.",
+            "bn": "মা কানা হাদীসান ইউফতারা: এটা কখনো বানানো কোনো কথা ছিল না। এটা মানে কোনটা? বাগাভী, ইবন কাসীর ও মুয়াসসার বলেন, কুরআন। কুরতুবী এখানেও দুটি উত্তর দেন, হয় কুরআন, নয়তো এই কাহিনি। তাবারীর কথায়, এই বাণী। সা'দীর ব্যাখ্যায় দুটো কাছাকাছি চলে আসে। যে কুরআনে আল্লাহ তোমাদের গায়েবের খবর শুনিয়েছেন, তা মনগড়া, সাজানো কথাবার্তার কোনোটা নয়। ইউফতারা বোঝাতে তাবারী তিনটি ক্রিয়া আনেন: বানিয়ে বলা, মিথ্যা বলা, আন্দাজে বলা। সঙ্গে কাতাদার কথাও দেন, এই ধাতুর বিশেষ্য ফিরইয়াহ মানে মিথ্যা।"
+          },
+          {
+            "en": "10:37 makes the same denial of the Qur'an in very close words, and there too a confirmation of what came before it follows at once. In this surah the denial has an extra edge, and the observation is ours. Surah Yusuf has already shown its listeners an invented tale: a wolf, in 12:17, and a shirt with false blood on it, in 12:18. At the end the surah says of its own telling what nobody could say of that one.",
+            "bn": "১০:৩৭ আয়াত প্রায় একই ভাষায় কুরআন সম্পর্কে একই কথা নাকচ করে, আর সেখানেও সঙ্গে সঙ্গেই আসে আগের কিতাবের সত্যায়নের কথা। তবে এ সূরায় কথাটার বাড়তি একটা ধার আছে। এ আমাদের নিজেদের লক্ষ করা বিষয়। বানানো গল্প কেমন হয়, সূরা ইউসুফ তা শ্রোতাকে আগেই দেখিয়েছে। ১২:১৭ আয়াতে এসেছে নেকড়ের কথা, ১২:১৮ আয়াতে মিথ্যা রক্ত লাগানো জামা। সূরাটি শেষে এসে নিজের বলা কাহিনি সম্পর্কে এমন কথা বলে, যা ওই গল্প সম্পর্কে কেউ বলতে পারত না।"
+          },
+          {
+            "en": "The word for tale here is hadith, a thing told. It is also the word in a saying that al-Bukhari (6098) records, where Tariq narrates that 'Abdullah (RA) said: \"The best talk is Allah's Book (Qur'an), and the best guidance is the guidance of Muhammad.\" These are a Companion's words, not a saying he attributes to the Prophet ﷺ, and the commentaries read here do not attach them to this verse. They still sit well beside it. Our verse says what this talk is not, and the Companion, echoing 39:23, says where it stands among all that people tell.",
+            "bn": "গল্প বা কথা বোঝাতে এখানে এসেছে হাদীস শব্দটি, মানে যা বলা হয়। সহীহ বুখারীর (৬০৯৮) একটি উক্তিতেও শব্দটি আছে। তারিক বর্ণনা করেন, আবদুল্লাহ (রাঃ) বলেছেন: \"নিশ্চয় সবচেয়ে সুন্দর কথা আল্লাহর কিতাব, আর সবচেয়ে সুন্দর পথনির্দেশ মুহাম্মাদ ﷺ-এর পথনির্দেশ।\" (আমাদের অনুবাদ) এ একজন সাহাবীর নিজের কথা, তিনি একে নবী ﷺ-এর উক্তি হিসেবে বলেননি। এখানে পড়া তাফসীরগুলোও একে এ আয়াতের সঙ্গে জোড়েনি। তবু পাশে রাখলে বেশ মানায়। এ বাণী কী নয়, আমাদের আয়াত তা বলে। আর মানুষের বলা সব কথার মধ্যে এর জায়গা কোথায়, ৩৯:২৩ আয়াতের সুরে সাহাবী তা বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Confirming the Books Before It",
+          "bn": "আগের কিতাবের সত্যায়ন"
+        },
+        "p": [
+          {
+            "en": "Wa-lakin tasdiqa alladhi bayna yadayhi: but a confirmation of what was before it. At-Tabari explains: of the Books Allah sent down to His prophets earlier, such as the Torah, the Gospel and the Psalms; it confirms all of that and bears witness that the whole of it is truth from Allah. Qatada says the same, that the Furqan confirms the Books before it and is a witness over them. As-Sa'di says it agrees with them and testifies that they are sound.",
+            "bn": "ওয়ালাকিন তাসদীকাল্লাযী বাইনা ইয়াদাইহ: বরং তার আগে যা ছিল, তার সত্যায়ন। তাবারী বুঝিয়ে বলেন, এর আগে আল্লাহ নবীদের উপর যেসব কিতাব নাযিল করেছেন, যেমন তাওরাত, ইনজীল ও যাবুর। কুরআন এর সবটাকে সত্য বলে, আর সাক্ষ্য দেয় যে সবই আল্লাহর কাছ থেকে আসা হক। কাতাদাও তা-ই বলেন: ফুরকান আগের কিতাবগুলোকে সত্যায়ন করে, সেগুলোর ব্যাপারে সাক্ষ্য দেয়। সা'দী বলেন, এ সেগুলোর সঙ্গে মিলে যায়, আর সেগুলো যে সহীহ তার সাক্ষ্য দেয়।"
+          },
+          {
+            "en": "Ibn Kathir adds a second half. The Qur'an confirms what is sound in those Books, rejects the alteration and change that entered them, and rules on them by abrogating or by leaving in force. At-Tabari is speaking of the Books as Allah sent them down, and Ibn Kathir also of what later happened to the text, so the two can be read together; the reflection on 5:48 weighs this at length. Ma'arif al-Qur'an applies the clause to our story, which it says the earlier scriptures also mention. The verse describes the Qur'an. It is no ground for scorning anyone who reads those scriptures today.",
+            "bn": "ইবন কাসীর এর সঙ্গে আরেকটি কথা যোগ করেন। ওই কিতাবগুলোতে যা সহীহ, কুরআন তা সত্য বলে মানে। যে বিকৃতি ও রদবদল ঢুকেছে, তা নাকচ করে। আর কোন বিধান রহিত, কোনটা বহাল, সে ফয়সালা দেয়। তাবারী বলছেন আল্লাহর নাযিল করা কিতাবের কথা, ইবন কাসীর বলছেন পরে তাতে যা ঘটেছে সে কথাও। তাই দুটি কথা একসঙ্গেই পড়া যায়। ৫:৪৮ আয়াতের আলোচনায় এ নিয়ে বিস্তারিত আছে। মাআরিফুল কুরআন কথাটা আমাদের কাহিনির সঙ্গে মেলায়, আর জানায় আগের কিতাবেও এ কাহিনির উল্লেখ আছে। আয়াতটি কুরআনের পরিচয় দিচ্ছে। আজ যারা ওই কিতাবগুলো পড়েন, তাঁদের তুচ্ছ করার কোনো কারণ এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All Things We Need",
+          "bn": "আমাদের যা যা দরকার"
+        },
+        "p": [
+          {
+            "en": "Wa-tafsila kulli shay': and a detailing of everything. Everything of what kind? Five of the commentaries answer with one idea, need. At-Tabari: all that the servants need, in the explaining of Allah's command and prohibition, the lawful and the unlawful, obedience and disobedience. Al-Baghawi, al-Qurtubi and al-Muyassar speak in similar terms of what the servants need. As-Sa'di says what they need of the roots of the religion and its branches, and of evidences and proofs. None of them treats the phrase as a claim that every fact in the world is listed inside.",
+            "bn": "ওয়া তাফসীলা কুল্লি শাই: আর সব কিছুর বিস্তারিত বিবরণ। কোন ধরনের সব কিছু? পাঁচটি তাফসীর একটি কথাতেই উত্তর দেয়: প্রয়োজন। তাবারী বলেন, বান্দাদের যা কিছু দরকার তার সবটা। অর্থাৎ আল্লাহর আদেশ-নিষেধ, হালাল-হারাম, আনুগত্য আর নাফরমানির বর্ণনা। বাগাভী, কুরতুবী ও মুয়াসসারও কাছাকাছি ভাষায় বান্দার প্রয়োজনের কথাই বলেন। সা'দী বলেন, দীনের মূল ও শাখা, আর দলিল-প্রমাণের যতটুকু তাদের দরকার। দুনিয়ার প্রতিটি তথ্য এর ভেতরে লেখা আছে, কথাটার এমন অর্থ তাঁদের কেউ করেননি।"
+          },
+          {
+            "en": "Ibn Kathir gives the longest list. He names the lawful and the unlawful, the loved and the disliked, news of things unseen and still to come, and, last, what Allah has told of Himself: His names and attributes, and that He is beyond any likeness to His creatures. Of what Musa (AS) was given, 6:154 and 7:145 use nearly the same phrase, and the commentators there also measure it by need.",
+            "bn": "সবচেয়ে লম্বা তালিকাটা ইবন কাসীরের। তাতে আছে হালাল-হারাম, পছন্দের ও অপছন্দের কাজ, গায়েবের খবর আর সামনে যা ঘটবে তার কথা। সবশেষে আছে আল্লাহ নিজের সম্পর্কে যা জানিয়েছেন: তাঁর নাম ও গুণ, আর এই কথা যে সৃষ্টির কোনো কিছুর সঙ্গে তাঁর মিল নেই। মূসা (আঃ)-কে যা দেওয়া হয়েছিল, তার বেলায়ও ৬:১৫৪ ও ৭:১৪৫ আয়াতে প্রায় একই কথা এসেছে। সেখানেও তাফসীরকারেরা প্রয়োজন দিয়েই তা মাপেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Understanding to Faith",
+          "bn": "বুদ্ধি থেকে ঈমানে"
+        },
+        "p": [
+          {
+            "en": "Wa-hudan wa-rahmatan: and guidance and mercy. As-Sa'di gives each its own cause. Guidance comes to believers through the knowledge of the truth they gain from the Qur'an and their choosing it; mercy comes through the reward they receive, soon and later. At-Tabari calls it guidance for whoever did not know the path of truth, once he follows it, and mercy for whoever believes and acts on it, since it rescues him from Allah's anger and gives him lasting Gardens.",
+            "bn": "ওয়া হুদাওঁ ওয়া রাহমাহ: আর হিদায়াত ও রহমত। সা'দী দুটোর আলাদা আলাদা কারণ বলেন। কুরআন থেকে মুমিনরা হককে চেনে আর তাকেই বেছে নেয়, এ থেকে আসে হিদায়াত। আর দুনিয়া ও আখিরাতে যে সওয়াব তারা পায়, তা থেকে আসে রহমত। তাবারী বলেন, হকের পথ যে চিনত না, সে কুরআনের অনুসরণ করলে এ তার জন্য হিদায়াত। আর যে এতে ঈমান আনে ও আমল করে, তার জন্য রহমত। কারণ এ তাকে আল্লাহর গজব থেকে বাঁচায়, চিরদিনের জান্নাতের মালিক বানায়।"
+          },
+          {
+            "en": "These two are for a people who believe. At-Tabari describes them by what they do: they accept the Qur'an and its promise and warning, act on what it commands and stop at what it forbids. Ma'arif al-Qur'an asks why they alone are named. The Qur'an is guidance and mercy for everyone, it answers, but only those who believe enjoy the benefit. The verse opens with people of understanding and closes with people who believe. The story asks me to think, and the Book that tells it asks me to trust and act.",
+            "bn": "এ দুটি জিনিস তাদের জন্য, যারা ঈমান আনে। তাবারী তাদের চেনান কাজ দিয়ে। তারা কুরআনকে সত্য বলে মানে, তার ওয়াদা ও হুঁশিয়ারিকেও। সে যা করতে বলে তা করে, যা থেকে মানা করে তা ছেড়ে দেয়। শুধু তাদের কথা কেন বলা হলো, মাআরিফুল কুরআন সে প্রশ্ন তোলে। উত্তরে বলে, কুরআন তো সবার জন্যই হিদায়াত ও রহমত, তবে উপকারটা পায় কেবল যারা ঈমান আনে। আয়াতের শুরুতে আছে বোধসম্পন্ন মানুষের কথা, শেষে ঈমানদারদের কথা। কাহিনি আমাকে ভাবতে বলে। আর যে কিতাব কাহিনিটা শোনায়, সে বলে ভরসা করতে, আমল করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A List Left Unfinished",
+          "bn": "যে তালিকা শেষ হয়নি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes the surah with a long list of its lessons. The story moves, he says, from trial to trial and from trial to gift, from humiliation to honour, slavery to rule, parting to reunion and grief to joy. What counts in a servant's life, and his word is 'ibra, is how complete the end is, not what was lacking at the start: the brothers did what they did, then came to sincere repentance and were fully pardoned. Worship is owed in hardship as in ease, for Yusuf (AS) went on calling people to Allah in prison. And relief comes with distress.",
+            "bn": "সা'দী সূরাটা শেষ করেন এর শিক্ষাগুলোর এক লম্বা তালিকা দিয়ে। তিনি বলেন, কাহিনিটা এগোয় এক পরীক্ষা থেকে আরেক পরীক্ষায়, পরীক্ষা থেকে নিয়ামতে। অপমান থেকে সম্মানে, দাসত্ব থেকে রাজত্বে, বিচ্ছেদ থেকে মিলনে, দুঃখ থেকে আনন্দে। বান্দার জীবনে আসল হিসাব শেষটা কতটা পূর্ণ হলো, শুরুতে কী কমতি ছিল তা নয়। তাঁর মুখে এখানেও সেই ইবরাহ শব্দ। ভাইয়েরা যা করার করেছিল, কিন্তু শেষে খাঁটি তওবা করেছে, পুরোপুরি ক্ষমাও পেয়েছে। সুখে যেমন, কষ্টেও তেমনি আল্লাহর বন্দেগি করতে হয়। ইউসুফ (আঃ) তো জেলে গিয়েও মানুষকে আল্লাহর দিকে ডেকেছেন। আর কষ্টের সঙ্গেই আসে স্বস্তি।"
+          },
+          {
+            "en": "He ends with a remark worth keeping: these are the lessons Allah made easy for him, and whoever ponders and reflects is sure to find others. So there is room for yours. Read the surah once more this week, write down one lesson that is not in the list above, and change one thing because of it. Ibn Kathir stops here to ask Allah to make us among those the Qur'an guides. This prayer is our own: O Allah, let us not finish Your stories unchanged. Guide us by Your Book, have mercy on us through it, and make our end better than our beginning.",
+            "bn": "সা'দী শেষ করেন একটা মনে রাখার মতো কথা দিয়ে। আল্লাহ তাঁর জন্য যে শিক্ষাগুলো সহজ করেছেন, এ হলো সেগুলো। যে ভাববে আর চিন্তা করবে, সে আরও পাবেই। আপনার পাওয়া শিক্ষার জায়গা তাই এখনো খালি। এ সপ্তাহে সূরাটা আরেকবার পড়ুন। উপরের তালিকায় নেই এমন একটা শিক্ষা লিখে রাখুন, আর তার জন্য একটা কিছু বদলান। ইবন কাসীর এখানে থেমে দোয়া করেন, কুরআন যাদের পথ দেখায় আল্লাহ যেন আমাদের তাদের মধ্যে রাখেন। নিচের দোয়াটি আমাদের নিজেদের কথায়: হে আল্লাহ, আপনার শোনানো কাহিনি শেষ করে আমরা যেন আগের মতোই থেকে না যাই। আপনার কিতাব দিয়ে আমাদের পথ দেখান, রহম করুন, আর আমাদের শেষটাকে শুরুর চেয়ে সুন্দর করুন।"
+          }
+        ]
+      }
+    ]
   }
 });
