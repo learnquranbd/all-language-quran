@@ -78561,6 +78561,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Coming first does not make you better: be glad when Allah honours someone who came after you, and keep your fear and trust for Him who made all that is seen and unseen.",
     "lessonBn": "আগে এসেছেন বলেই আপনি বড় নন। আপনার পরে আসা কাউকে আল্লাহ সম্মান দিলে খুশি হোন, আর ভয় ও ভরসা রাখুন তাঁরই উপর, যিনি দেখা-অদেখা সবকিছু বানিয়েছেন।"
+  },
+  "6:104": {
+    "reflectionEn": "Insights have come to you from your Lord. The verse does not say they are on their way, or that one more is needed. They have arrived, and what happens next is put in the hearer's hands. Whoever sees, sees for himself. Whoever stays blind, the loss is his own. Then the Prophet ﷺ is told to say that he is no guardian over them: he brings the proof, and he does not open anyone's eyes by force. This blindness is a heart that was shown and would not look; it is no word about people who cannot see. So I ask about myself before anyone else. What has Allah already made clear to me that I keep walking past as if it were still dark?",
+    "reflectionBn": "তোমাদের রবের কাছ থেকে অন্তর্দৃষ্টির আলো এসে গেছে। আয়াতটি বলছে না যে আলো আসছে, কিংবা আরও একটা দরকার। আলো পৌঁছে গেছে, এরপর কী হবে তা শ্রোতার হাতে। যে দেখে, সে নিজের জন্যই দেখে। যে অন্ধ হয়ে থাকে, ক্ষতিটা তার নিজের। তারপর নবী ﷺ-কে বলতে বলা হয়, তিনি তাদের পাহারাদার নন। তিনি দলিল এনে দেন, জোর করে কারও চোখ খুলে দেন না। এ অন্ধত্ব সেই অন্তরের, যাকে দেখানো হয়েছে অথচ সে তাকায়নি। যাঁরা চোখে দেখেন না, তাঁদের নিয়ে এখানে কোনো কথা নেই। তাই অন্যের আগে নিজেকেই জিজ্ঞেস করি: আল্লাহ আমার কাছে কোন কথাটা আগেই স্পষ্ট করে দিয়েছেন, অথচ আমি এমনভাবে পাশ কাটিয়ে যাচ্ছি যেন এখনো অন্ধকার?",
+    "pointsEn": [
+      "What has already been made clear to me that I am still treating as an open question?",
+      "When I understand a verse, does anything in my day change, or does the seeing stop at understanding?",
+      "Do I ever act as though my worship were a favour to Allah, when the good of it comes back to me?",
+      "Whose eyes am I trying to force open, and how could I bring the light nearer without forcing?",
+      "Do my words about sight and blindness ever hurt someone who lives without sight?"
+    ],
+    "pointsBn": [
+      "কোন কথাটা আমার কাছে আগেই স্পষ্ট হয়ে গেছে, অথচ আমি এখনো ভাব করছি যেন মীমাংসা হয়নি?",
+      "কোনো আয়াত বুঝলে আমার দিনটা কি একটুও বদলায়, নাকি দেখাটা বোঝা পর্যন্তই থেমে থাকে?",
+      "আমার ইবাদতের ভালোটা আমার কাছেই ফেরে। তবু কি কখনো এমন আচরণ করি, যেন আল্লাহর উপকার করছি?",
+      "কার চোখ আমি জোর করে খুলতে চাইছি? জোর না করে আলোটা তার আরও কাছে কীভাবে নিতে পারি?",
+      "দেখা আর অন্ধত্ব নিয়ে আমার কথাবার্তা কি কখনো দৃষ্টিহীন কোনো মানুষকে কষ্ট দেয়?"
+    ],
+    "lessonEn": "Act on what Allah has already let you see, because the gain is yours and so is the loss; show others the light gently, and leave their eyes to Him.",
+    "lessonBn": "আল্লাহ যা আপনাকে দেখিয়ে দিয়েছেন সে অনুযায়ী চলুন, কারণ লাভও আপনার, ক্ষতিও আপনার। অন্যকে আলোটা নরমভাবে দেখান, আর তাদের চোখ খোলার ভার আল্লাহর উপর ছেড়ে দিন।"
   }
 };
 

@@ -11463,6 +11463,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:104": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Voice Without the Word Say",
+          "bn": "'বলো' নেই, তবু কণ্ঠ তাঁর"
+        },
+        "p": [
+          {
+            "en": "Qad ja'akum basa'iru min rabbikum: insights have come to you from your Lord. The verse before, 6:103, says that sight does not reach Allah while He reaches all sight, and it has its own reflection. Here the same root, b-s-r, returns for something people can see by. In fifteen Arabic words the verse moves through three things: what has come, what seeing it or staying blind to it does to a person, and what its bringer is not.",
+            "bn": "কাদ জাআকুম বাসাইরু মির রাব্বিকুম: তোমাদের রবের কাছ থেকে তোমাদের কাছে অন্তর্দৃষ্টির আলো এসে গেছে। আগের আয়াত ৬:১০৩ বলে, দৃষ্টি আল্লাহর নাগাল পায় না, অথচ তিনি সব দৃষ্টির নাগাল পান। সে আয়াতের আলোচনা আলাদা আছে। এখানে ব-স-র ধাতুটিই ফিরে এসেছে, তবে এমন কিছুর জন্য যা দিয়ে মানুষ দেখতে পায়। পনেরোটি আরবি শব্দে আয়াতটি তিনটি কথা বলে: কী এসেছে, তা দেখলে বা না দেখে অন্ধ থাকলে মানুষের কী হয়, আর যিনি তা এনেছেন তিনি কী নন।"
+          },
+          {
+            "en": "Who is speaking? The closing clause says I: wa ma ana 'alaykum bi-hafiz, I am not a guardian over you. No qul, say, stands in the Arabic, yet the commentators hear one. At-Tabari calls the verse a command from Allah to His Prophet ﷺ to say these words to the idolaters whom the verses from 6:95 onward had alerted, and al-Muyassar opens with say, O Messenger. As-Sa'di explains ana, I, as the Messenger. Al-Baghawi and al-Qurtubi gloss it in his own voice: I am only a messenger, conveying to you the messages of my Lord.",
+            "bn": "কথাটা কে বলছেন? শেষ বাক্যে আছে 'আমি': ওয়া মা আনা আলাইকুম বিহাফীয, আমি তোমাদের পাহারাদার নই। আরবিতে 'কুল', অর্থাৎ 'বলো', শব্দটি নেই। তবু তাফসীরকারেরা তা শুনতে পান। তাবারী বলেন, এ আয়াত নবী ﷺ-এর প্রতি আল্লাহর আদেশ: ৬:৯৫ থেকে পরের আয়াতগুলোতে যে মুশরিকদের সজাগ করা হয়েছে, তিনি যেন তাদের কথাগুলো বলেন। মুয়াসসার শুরুই করে 'বলুন, হে রাসূল' দিয়ে। সা'দী 'আনা', অর্থাৎ 'আমি', শব্দের ব্যাখ্যায় লেখেন: রাসূল। বাগাভী ও কুরতুবী তাঁর জবানিতেই অর্থ করেন: আমি তো কেবল একজন রাসূল, আমার রবের বার্তা তোমাদের কাছে পৌঁছে দিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Proof, Guidance, or Means",
+          "bn": "দলিল, হিদায়াত, নাকি মাধ্যম"
+        },
+        "p": [
+          {
+            "en": "Basa'ir is the plural of basira. At-Tabari explains the plural by its work: that by which you see guidance apart from error, and faith apart from disbelief. For the singular he gives al-hujja al-bayyina az-zahira, the clear and evident proof, and al-Qurtubi uses the same phrase. Both bring a line of poetry in which men carry their basa'ir on their shoulders. Al-Baghawi has the clear proofs by which you tell truth from falsehood; Ibn Kathir, the evidences and proofs held in the Qur'an and in what the Messenger ﷺ brought.",
+            "bn": "বাসাইর হলো বাসীরার বহুবচন। তাবারী শব্দটি বোঝান তার কাজ দিয়ে: যা দিয়ে তোমরা গোমরাহি থেকে হিদায়াত আর কুফর থেকে ঈমান আলাদা করে দেখতে পাও। একবচনের অর্থে তিনি বলেন আল-হুজ্জাতুল বাইয়িনাতুয যাহিরা, স্পষ্ট ও প্রকাশ্য দলিল। কুরতুবীর কথাও হুবহু তা-ই। দুজনেই এমন এক কবিতার পঙ্‌ক্তি আনেন, যেখানে লোকেরা নিজেদের বাসাইর কাঁধে বয়ে নিচ্ছে। বাগাভী বলেন, সেই স্পষ্ট দলিল যা দিয়ে তোমরা হক ও বাতিল চিনতে পারো। ইবন কাসীর বলেন, কুরআনে আর রাসূল ﷺ যা এনেছেন তাতে যেসব প্রমাণ ও দলিল আছে, সেগুলোই বাসাইর।"
+          },
+          {
+            "en": "At-Tabari then relays two early voices. Qatada answers with one word, bayyina, clear evidence. Ibn Zayd says that basa'ir is guidance: insights in their hearts for their religion, and not the sight of heads. He recited 22:46, where it is not eyes that go blind but the hearts within the breasts, and said that in religion sight and hearing are in this heart. At-Tabari reports both and sets neither against the other.",
+            "bn": "এরপর তাবারী প্রথম যুগের দুজনের কথা আনেন। কাতাদা এক শব্দে জবাব দেন: বাইয়িনা, স্পষ্ট প্রমাণ। ইবন যায়দ বলেন, বাসাইর মানে হিদায়াত। এ হলো দ্বীনের জন্য তাদের অন্তরের দৃষ্টি, মাথার চোখের দৃষ্টি নয়। তিনি ২২:৪৬ আয়াত পড়েন, যেখানে চোখ অন্ধ হয় না, অন্ধ হয় বুকের ভেতরের অন্তর। তারপর বলেন, দ্বীনের বেলায় দেখা আর শোনা এই অন্তরেই। তাবারী দুটিই বর্ণনা করেন, একটিকে অন্যটির বিপরীতে দাঁড় করান না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an holds the two sides together. Basira, it says, is the power to know things the senses do not reach, and basa'ir in this verse means the evidences and sources through which truth can be known. Then it lists what had come: the Qur'an, the Prophet ﷺ himself, his miracles, and his morals, dealings and teachings, all openly observed. On this account a person could be shown the truth by watching how he dealt with people as well as by hearing what he recited.",
+            "bn": "মাআরিফুল কুরআনে দুটি দিকই একসঙ্গে আছে। সেখানে বলা হয়েছে, বাসীরা সেই শক্তি, যা দিয়ে মানুষ ইন্দ্রিয়ের নাগালের বাইরের বিষয় জানতে পারে। আর এ আয়াতে বাসাইর মানে সেসব প্রমাণ ও উৎস, যার মাধ্যমে সত্যকে জানা যায়। এরপর আসে কী কী এসেছিল তার তালিকা: কুরআন, স্বয়ং নবী ﷺ, তাঁর মুজিযা, আর সবার চোখের সামনে থাকা তাঁর চরিত্র, লেনদেন ও শিক্ষা। এ ব্যাখ্যায় তিনি যা তিলাওয়াত করতেন তা শুনে যেমন সত্য চেনা যেত, মানুষের সঙ্গে তাঁর আচরণ দেখেও তেমনি চেনা যেত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arriving the Way Health Arrives",
+          "bn": "সুস্থতা যেভাবে ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "The verb is ja'a, to come. We usually speak of proofs being brought or built, and al-Qurtubi pauses over the choice. Describing the proof as coming, he says, magnifies its standing, as though it were someone absent whose presence the soul was waiting for. He compares an ordinary way of speaking: health has come, and illness has gone. Taken that way, the opening words sound less like a charge being read out than like good news reaching a person who needed it.",
+            "bn": "ক্রিয়াটি 'জাআ', অর্থাৎ আসা। দলিলের বেলায় আমরা সাধারণত বলি দলিল আনা বা দাঁড় করানো। কুরতুবী তাই এই শব্দের কাছে একটু থামেন। তাঁর কথায়, দলিল 'এসেছে' বলার মধ্যে তার মর্যাদা বড় করে দেখানো হয়েছে। যেন সে দূরে থাকা কেউ, যার আসার পথ চেয়ে মন বসে ছিল। উদাহরণ দেন মুখের চলতি কথা থেকে: সুস্থতা এসেছে, অসুখ চলে গেছে। এভাবে শুনলে আয়াতের শুরুটা অভিযোগ পড়ে শোনানোর মতো লাগে না। মনে হয়, যার দরকার ছিল তার কাছে একটা সুখবর পৌঁছাল।"
+          },
+          {
+            "en": "As-Sa'di gives a different picture. These are verses that make the truth clear and make it to the heart what the sun is to the eyes. He credits their eloquent wording, their clarity, and their agreement with lofty meanings, and he traces all of it to the words min rabbikum, from your Lord. They come from the Lord who nurtured His creation with every kind of favour, outward and inward, and among the best of those favours is making the signs clear and the difficult things plain. The proof is itself part of His care.",
+            "bn": "সা'দীর ছবিটা অন্য রকম। এগুলো এমন আয়াত, যা হককে স্পষ্ট করে, আর চোখের জন্য সূর্য যেমন, অন্তরের জন্য হককে তেমন করে তোলে। এর পেছনে তিনি দেখেন ভাষার সৌন্দর্য, স্পষ্টতা আর উঁচু অর্থের সঙ্গে মিল। সবকিছুর গোড়া তিনি খুঁজে পান 'মির রাব্বিকুম', তোমাদের রবের কাছ থেকে, এই কথায়। যে রব প্রকাশ্য ও গোপন নানা নিয়ামতে তাঁর সৃষ্টিকে লালন করেন, এসব তাঁরই কাছ থেকে আসা। আর সেসব নিয়ামতের সেরাগুলোর মধ্যে আছে নিদর্শন স্পষ্ট করে দেওয়া, কঠিন বিষয় খুলে দেওয়া। দলিলটাও তাই তাঁর যত্নেরই অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Steps Inside One Verb",
+          "bn": "এক ক্রিয়ার ভেতরে চার ধাপ"
+        },
+        "p": [
+          {
+            "en": "Fa-man absara fa-li-nafsihi: whoever sees, it is for himself. Al-Qurtubi notes that ibsar is perception by the sense of sight, then says what it stands for here: whoever reasons from the proofs and comes to know has benefited himself. At-Tabari unpacks it into four acts. The person finds Allah's proofs clear, knows them, acknowledges them, and believes what they point to: the oneness of Allah and the truth of His Messenger ﷺ. As-Sa'di adds that he acts on what they call for. On these glosses, seeing begins with noticing and does not end there.",
+            "bn": "ফামান আবসারা ফালিনাফসিহি: যে দেখে, সে নিজের জন্যই দেখে। কুরতুবী জানান, ইবসার মানে চোখের ইন্দ্রিয় দিয়ে দেখা। এরপর বলেন এখানে তার অর্থ কী: যে দলিল ধরে ভাবল ও চিনে নিল, সে নিজেরই উপকার করল। তাবারী শব্দটির ভেতর থেকে চারটি কাজ বের করেন। মানুষটির কাছে আল্লাহর দলিল স্পষ্ট হয়, সে তা চেনে, তা স্বীকার করে, আর দলিল যা দেখায় তাতে ঈমান আনে: আল্লাহর একত্ব ও তাঁর রাসূল ﷺ-এর সত্যতা। সা'দী যোগ করেন, সে দলিলের দাবি অনুযায়ী আমল করে। এসব ব্যাখ্যায় দেখা শুরু হয় চোখে পড়া দিয়ে, কিন্তু সেখানে শেষ হয় না।"
+          },
+          {
+            "en": "And fa-li-nafsihi, for himself? At-Tabari says three things of such a person: he has gained his own soul's share, it is for his soul that he worked, and it is for his soul that he sought good. As-Sa'di gives the reason, for Allah is al-Ghani al-Hamid, the Free of need, the Praiseworthy. Nobody does Him a favour by opening their eyes. The pair of small words, for the soul and against it, is explained in the reflection on 41:46.",
+            "bn": "আর 'ফালিনাফসিহি', নিজের জন্য? এমন মানুষের ব্যাপারে তাবারী তিনটি কথা বলেন: সে নিজের প্রাপ্য অংশটা পেয়ে গেছে, সে কাজ করেছে নিজের জন্যই, আর কল্যাণ চেয়েছে নিজের জন্যই। সা'দী কারণটা বলে দেন: আল্লাহ আল-গানী আল-হামীদ, তিনি অভাবমুক্ত, প্রশংসিত। চোখ খুলে কেউ তাঁর কোনো উপকার করে না। 'নিজের জন্য' আর 'নিজের বিরুদ্ধে', এই ছোট্ট জোড়াটির ব্যাখ্যা আছে ৪১:৪৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir explains the clause by another: whoever is guided is guided for himself, and whoever strays strays against himself. Those words stand in 17:15, and his abridged English edition refers them to 10:108, where they also occur. Put 10:108 beside our verse, a comparison of our own, and they run step for step: the truth has come to you from your Lord; then whoever is guided and whoever strays; then, I am not a manager over you. There the command say is spoken aloud.",
+            "bn": "এ অংশটি ইবন কাসীর বোঝান আরেকটি বাক্য দিয়ে: যে হিদায়াত পায় সে নিজের জন্যই পায়, আর যে পথ হারায় সে নিজের বিরুদ্ধেই হারায়। কথাগুলো আছে ১৭:১৫ আয়াতে। তাঁর তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ নাম নেয় ১০:১০৮ আয়াতের, সেখানেও এগুলো আছে। ১০:১০৮ পাশে রাখলে দেখা যায়, দুটি আয়াত ধাপে ধাপে একসঙ্গে চলে। তুলনাটা আমাদের নিজেদের। তোমাদের রবের কাছ থেকে হক এসে গেছে। তারপর যে হিদায়াত পায় আর যে পথ হারায়। তারপর, আমি তোমাদের কর্মবিধায়ক নই। সেখানে 'বলো' আদেশটি মুখ ফুটে বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blind After Being Shown",
+          "bn": "দেখানোর পরেও অন্ধ"
+        },
+        "p": [
+          {
+            "en": "Wa-man 'amiya fa-'alayha: and whoever is blind, it is against himself. At-Tabari describes someone who does not reason from the proofs or believe what they point to, but stays blind to what they show. Such a person harms his own soul, he says, and does evil to it and to no one else. Al-Baghawi and Ibn Kathir both speak of wabal, the ill consequence that comes back on him. Ibn Kathir explains the blindness with 22:46, the verse Ibn Zayd recited, which has its own reflection.",
+            "bn": "ওয়ামান আমিয়া ফাআলাইহা: আর যে অন্ধ থাকে, তা তার নিজেরই বিরুদ্ধে। তাবারী এমন একজনের কথা বলেন, যে দলিল ধরে ভাবে না, দলিল যা দেখায় তাতে ঈমান আনে না, বরং সেদিকে অন্ধ হয়ে থাকে। তাঁর কথায়, সে নিজেরই ক্ষতি করে, মন্দটা করে নিজের সঙ্গে, আর কারও সঙ্গে নয়। বাগাভী ও ইবন কাসীর দুজনেই 'ওয়াবাল' শব্দটি আনেন, অর্থাৎ সেই মন্দ পরিণাম যা তার উপরেই ফিরে আসে। ইবন কাসীর এ অন্ধত্ব বোঝান ২২:৪৬ দিয়ে, যে আয়াত ইবন যায়দও পড়েছিলেন। সে আয়াতের আলোচনায় কথাটা আরও বিস্তারে আছে।"
+          },
+          {
+            "en": "As-Sa'di's description is the most searching, because each part of it begins with something given. He was made to see and did not look. He was restrained and did not hold back. The truth was made clear to him, and he neither yielded to it nor humbled himself. Al-Muyassar has the same order in a phrase: he did not see the guidance after the proof against him had become evident. So on these two readings the verse is not describing a person who was never told. The blindness comes after the showing.",
+            "bn": "সা'দীর বর্ণনা সবচেয়ে বেশি ভেতরে নাড়া দেয়, কারণ তার প্রতিটি অংশ শুরু হয় দেওয়া কোনো কিছু দিয়ে। তাকে দেখানো হয়েছে, সে দেখেনি। তাকে বারণ করা হয়েছে, সে থামেনি। তার সামনে হক স্পষ্ট করা হয়েছে, সে মেনে নেয়নি, বিনয়ীও হয়নি। মুয়াসসারও অল্প কথায় একই ক্রম রাখে: তার সামনে দলিল প্রকাশ হওয়ার পরও সে হিদায়াত দেখেনি। তাই এ দুই ব্যাখ্যায় আয়াতটি এমন কারও কথা বলছে না, যাকে কখনো জানানোই হয়নি। এ অন্ধত্ব আসে দেখানোর পরে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes people who heard the Prophet ﷺ himself and refused what he brought. It licenses nothing against any living person or community, and it gives no one the right to point at a neighbour and call him blind. We do not know what has truly reached another heart, or what it may yet see. The only eyes this sentence lets me examine are my own.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তাদের কথা বলছে, যারা স্বয়ং নবী ﷺ-এর মুখে শুনেও তাঁর আনা কথা মানেনি। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীর দিকে আঙুল তুলে তাকে অন্ধ বলার অধিকারও কাউকে দেয় না। অন্যের অন্তরে সত্যিই কতটুকু পৌঁছেছে, সামনে সে কী দেখতে পাবে, আমরা জানি না। এখানে পরখ করার মতো চোখ একজোড়াই, আমার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Here About Blind People",
+          "bn": "দৃষ্টিহীন মানুষের কথা এটা নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi's wording is careful: whoever did not reason from the proofs became bi-manzilat al-a'ma, in the position of a blind person. That is a comparison, and Ibn Zayd had already said the sight meant is not that of heads. A person whose eyes do not see may have all the insight this verse speaks of, and a person with perfect eyesight may have none. If you are blind or see poorly, no one may quote this line at you. The reflection on 2:18 says the same of deafness and of speech.",
+            "bn": "কুরতুবী শব্দ বেছেছেন সাবধানে: যে দলিল ধরে ভাবেনি, সে হয়ে গেছে 'বিমানযিলাতিল আমা', অর্থাৎ দৃষ্টিহীন মানুষের মতো। এ তো উপমা। আর ইবন যায়দ আগেই বলেছেন, এখানে মাথার চোখের দৃষ্টির কথা হচ্ছে না। যাঁর চোখে আলো নেই, এ আয়াতের অন্তর্দৃষ্টি তাঁর পুরোটাই থাকতে পারে। আবার নিখুঁত চোখের মানুষেরও তা একেবারে না থাকতে পারে। আপনি যদি চোখে না দেখেন বা কম দেখেন, এ আয়াত আপনার দিকে ছুড়ে দেওয়ার অধিকার কারও নেই। বধিরতা আর কথা বলতে না পারার বেলায় একই কথা আছে ২:১৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general one, not about it, shows how the Prophet ﷺ answered a Companion whose sight was failing. In Sahih al-Bukhari (425), 'Itban ibn Malik (RA), who had been at Badr and led his people in prayer, tells him that his eyesight is weak and that when it rains the valley floods between him and their mosque. He asks the Prophet ﷺ to come and pray in his house. The Prophet ﷺ agrees, if Allah wills, and comes the next day with Abu Bakr (RA).",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। তবে একটি সাধারণ হাদীস আছে, যা এ আয়াত নিয়ে নয়। দৃষ্টি ক্ষীণ হয়ে আসা এক সাহাবীকে নবী ﷺ কীভাবে সাড়া দিয়েছিলেন, তা সেখানে দেখা যায়। সহীহ বুখারীতে (৪২৫) ইতবান ইবন মালিক (রাঃ) আছেন, যিনি বদরে ছিলেন এবং নিজ গোত্রের নামাযে ইমামতি করতেন। তিনি নবী ﷺ-কে জানান, তাঁর দৃষ্টিশক্তি দুর্বল, আর বৃষ্টি হলে তাঁর ও তাদের মসজিদের মাঝের উপত্যকা পানিতে ভরে যায়। তিনি চান নবী ﷺ তাঁর ঘরে এসে নামায পড়ুন। নবী ﷺ ইনশাআল্লাহ বলে রাজি হন, আর পরদিন আবু বকর (রাঃ)-কে নিয়ে আসেন।"
+          },
+          {
+            "en": "Al-Bukhari's shorter narration (424) gives the visit in the words of 'Itban (RA): \"The Prophet (ﷺ) came to my house and said, 'Where do you like me to pray?' I pointed to a place. The Prophet then said, 'Allahu Akbar', and we aligned behind him and he offered a two-rak`at prayer.\" The man with weak eyes chose the spot, and the Prophet ﷺ prayed where he pointed.",
+            "bn": "বুখারীর সংক্ষিপ্ত বর্ণনায় (৪২৪) ইতবান (রাঃ) নিজেই সেই আগমনের কথা বলেন: \"নবী ﷺ আমার ঘরে এসে বললেন, 'তুমি কোথায় চাও যে আমি নামায পড়ি?' আমি একটা জায়গা দেখিয়ে দিলাম। তখন নবী ﷺ 'আল্লাহু আকবার' বললেন, আমরা তাঁর পেছনে কাতার বাঁধলাম, আর তিনি দুই রাকাত নামায পড়লেন।\" (আমাদের অনুবাদ) জায়গাটা বেছে দিলেন দুর্বল দৃষ্টির মানুষটি, আর তিনি যেখানে দেখালেন নবী ﷺ সেখানেই নামায পড়লেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Things He Was Not Given",
+          "bn": "যে তিন দায় তাঁকে দেওয়া হয়নি"
+        },
+        "p": [
+          {
+            "en": "Wa ma ana 'alaykum bi-hafiz. Most of the commentators here take hafiz as a watcher who keeps count. At-Tabari has the Prophet ﷺ say: I am no overseer tallying your deeds; I am only a messenger, and Allah is the Hafiz over you, from whom none of your deeds is hidden. Al-Baghawi, al-Muyassar, Ibn Kathir and as-Sa'di take the word the same way. In al-Qurtubi this sense comes third, under the words it is said.",
+            "bn": "ওয়া মা আনা আলাইকুম বিহাফীয। এখানকার বেশির ভাগ তাফসীরকার হাফীয বলতে বোঝেন এমন নজরদার, যে হিসাব গুনে রাখে। তাবারীর ব্যাখ্যায় নবী ﷺ বলছেন: আমি তোমাদের আমল গুনে রাখা পর্যবেক্ষক নই। আমি কেবল রাসূল, আর তোমাদের উপর হাফীয হলেন আল্লাহ, তোমাদের কোনো আমল তাঁর কাছে গোপন নয়। বাগাভী, মুয়াসসার, ইবন কাসীর ও সা'দীও শব্দটি এভাবেই নেন। কুরতুবীর কাছে এ অর্থ আসে তৃতীয় স্থানে, 'বলা হয়' কথাটির সঙ্গে।"
+          },
+          {
+            "en": "Al-Qurtubi puts another sense first: I was not commanded to keep you from destroying yourselves. His second, also under it is said, is that I do not guard you from Allah's punishment. Ma'arif al-Qur'an stands close to the first: he was not made responsible for forcing people to stop what was wrong, and a messenger's work is to convey and explain. The sources do not weigh these senses against each other. The word returns in 6:107, and in 11:86 Shu'ayb (AS) tells his people the very same four Arabic words.",
+            "bn": "কুরতুবী প্রথমে রাখেন অন্য একটি অর্থ: তোমরা নিজেদের ধ্বংস করবে আর আমি তা থেকে তোমাদের আগলে রাখব, এমন আদেশ আমাকে দেওয়া হয়নি। তাঁর দ্বিতীয় অর্থটিও 'বলা হয়' দিয়ে: আল্লাহর আযাব থেকে আমি তোমাদের রক্ষা করি না। মাআরিফুল কুরআন প্রথমটির কাছাকাছি। সেখানে আছে, জোর করে মানুষকে মন্দ থেকে থামানোর দায় তাঁকে দেওয়া হয়নি, রাসূলের কাজ পৌঁছে দেওয়া ও বুঝিয়ে দেওয়া। সূত্রগুলো এসব অর্থের কোনোটিকে অন্যটির চেয়ে এগিয়ে রাখে না। শব্দটি আবার এসেছে ৬:১০৭ আয়াতে। আর ১১:৮৬ আয়াতে শুআইব (আঃ) তাঁর জাতিকে হুবহু এই চারটি আরবি শব্দই বলেন।"
+          },
+          {
+            "en": "Al-Qurtubi closes with az-Zajjaj, who says this came down before fighting was made obligatory, and that a different command about those idolaters came later. He names no verse for it, and none of the other commentaries read here brings the remark. It places the verse within the course of the Prophet's ﷺ mission, as the reflection on 6:107 explains, and no ruling is drawn from it here. As-Sa'di hears in the clause a duty completed: upon me is only the clear conveying, and I have done it.",
+            "bn": "কুরতুবী শেষ করেন যাজ্জাজের কথা দিয়ে। যাজ্জাজ বলেন, এটি নাযিল হয়েছে যুদ্ধ ফরয হওয়ার আগে, আর সেই মুশরিকদের নিয়ে ভিন্ন আদেশ এসেছে পরে। সে আদেশ কোন আয়াতে, তা তিনি বলেননি। এখানে পড়া অন্য কোনো তাফসীরেও মন্তব্যটি নেই। কথাটা নবী ﷺ-এর রিসালাতের ধারায় আয়াতটির জায়গা জানায়, যেমনটা ৬:১০৭ আয়াতের আলোচনায় আছে। এখান থেকে কোনো বিধান টানা হচ্ছে না। সা'দী এ বাক্যে শোনেন শেষ করা এক দায়িত্বের কথা: আমার উপর কেবল স্পষ্টভাবে পৌঁছে দেওয়া, আর আমি তা করেছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Using the Light I Have",
+          "bn": "যে আলো পেয়েছি, তা কাজে লাগানো"
+        },
+        "p": [
+          {
+            "en": "Most of us are not waiting for more proof. A verse was understood years ago, a friend named a habit gently, a warning turned out to be true. Take one such thing and walk it through at-Tabari's steps and as-Sa'di's. Did I find it clear? Did I admit that it was true? Did I do what it asked? Where the answers stop is where I closed my eyes. Ask Allah for sight there, and take one small step today.",
+            "bn": "আমাদের বেশির ভাগের আরও দলিলের দরকার নেই। কোনো আয়াত হয়তো বহু বছর আগেই বুঝেছি, কোনো বন্ধু নরমভাবে একটা বদভ্যাস ধরিয়ে দিয়েছে, কোনো সতর্কবার্তা সত্যি হয়ে দেখা দিয়েছে। এমন একটা বিষয় নিয়ে তাবারী ও সা'দীর ধাপগুলো দিয়ে হেঁটে দেখুন। কথাটা কি আমার কাছে স্পষ্ট হয়েছিল? সত্য বলে কি মেনেছিলাম? যা করতে বলেছিল তা কি করেছি? উত্তর যেখানে থেমে যায়, চোখটা সেখানেই বন্ধ করেছিলাম। সেখানকার জন্য আল্লাহর কাছে দৃষ্টি চান, আর আজই ছোট একটা পা বাড়ান।"
+          },
+          {
+            "en": "With other people the verse sets both a task and a limit. A parent, a teacher or a friend can bring the proof near, make it plain, and live so that conduct is part of it, as Ma'arif counted the Prophet's ﷺ dealings among the basa'ir. Then the hand comes off the other person's eyelids. That is no coldness; you can keep explaining, keep the door open and keep praying. But if the Messenger ﷺ who brought the insights said he was no guardian, we can put that burden down too.",
+            "bn": "অন্যের বেলায় আয়াতটি কাজও ঠিক করে দেয়, সীমাও টেনে দেয়। মা-বাবা, শিক্ষক বা বন্ধু দলিলটা কাছে এনে দিতে পারেন, সহজ করে বোঝাতে পারেন। এমনভাবে চলতেও পারেন যাতে আচরণই দলিলের অংশ হয়ে যায়, যেমন মাআরিফ নবী ﷺ-এর লেনদেনকে বাসাইরের মধ্যে গুনেছে। এরপর অন্যের চোখের পাতা থেকে হাতটা সরিয়ে নিতে হয়। এর মানে মুখ ফিরিয়ে নেওয়া নয়। আপনি বোঝাতে থাকুন, দরজা খোলা রাখুন, দোয়া করতে থাকুন। তবে অন্তর্দৃষ্টির এই আলো এনেছিলেন যে রাসূল ﷺ, তিনিই যখন বলেছেন তিনি পাহারাদার নন, তখন সে বোঝা আমরাও নামিয়ে রাখতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "6:105": {
     "sections": [
       {
