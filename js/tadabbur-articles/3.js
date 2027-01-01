@@ -6027,6 +6027,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:72": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Plan in Seventeen Words",
+          "bn": "সতেরো শব্দের এক ফন্দি"
+        },
+        "p": [
+          {
+            "en": "The verse quotes a conversation that its speakers meant to keep among themselves. Wa-qalat ta'ifatun min ahli l-kitab: a faction of the People of the Book said. Two commands follow, aminu, believe, and wakfuru, disbelieve, one for each end of the same day, and then a hope: la'allahum yarji'un, perhaps they will turn back. Seventeen Arabic words hold all of it. In 3:69 a faction only wished to lead the believers astray. Here the wish has become a plan, and the speech runs on into 3:73, which has its own reflection.",
+            "bn": "আয়াতটি এমন এক আলাপ তুলে ধরে, যা বক্তারা নিজেদের মধ্যেই রাখতে চেয়েছিল। ওয়া কালাত তাইফাতুম মিন আহলিল কিতাব: আহলে কিতাবের এক দল বলল। তারপর আসে দুটি আদেশ। আমিনূ, ঈমান আনো। ওয়াকফুরূ, অস্বীকার করো। একই দিনের দুই মাথায় দুটি কাজ। শেষে তাদের আশা: লাআল্লাহুম ইয়ারজিঊন, হয়তো তারা ফিরে যাবে। সতেরোটি আরবি শব্দেই সব ধরে গেছে। ৩:৬৯ আয়াতে এক দল মুমিনদের পথভ্রষ্ট করতে চেয়েছিল মাত্র। এখানে সেই চাওয়া ফন্দি হয়ে উঠেছে। তাদের কথা গড়িয়েছে ৩:৭৩ পর্যন্ত, সে আয়াতের আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "Ibn Kathir calls it a makida, a scheme, meant to confuse the religion of people who were weak in it. They agreed, he says, to show faith at the start of the day and pray the dawn prayer with the Muslims, then go back to their own religion when the day ended. The uninformed would then say that they had gone back only because they had come upon some defect in the religion of the Muslims.",
+            "bn": "ইবন কাসীর একে বলেন মাকীদা, অর্থাৎ চক্রান্ত। উদ্দেশ্য ছিল দ্বীনে যারা দুর্বল, তাদের কাছে দ্বীনের ব্যাপারটা গুলিয়ে দেওয়া। তাঁর বর্ণনায়, তারা মিলে ঠিক করল, দিনের শুরুতে ঈমান দেখাবে আর মুসলিমদের সঙ্গে ফজরের নামাজ পড়বে। দিন ফুরালে ফিরে যাবে নিজেদের ধর্মে। তখন যারা জানে না তারা বলবে, মুসলিমদের দ্বীনে কোনো খুঁত চোখে পড়েছে বলেই ওরা ফিরে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaders, and Those They Sent",
+          "bn": "নেতারা, আর যাদের পাঠানো হলো"
+        },
+        "p": [
+          {
+            "en": "Who were they? At-Tabari reads the faction as some of the Jews who read the Torah, and the Muyassar also takes them to be Jews. Al-Qurtubi explains ta'ifa as a group, from tafa, to go round, and notes that the word can even be used of one person. He says the verse came down about Ka'b ibn al-Ashraf, Malik ibn as-Sayf and others, who said this to the lower ranks of their own people. He gives no chain or grading for the names.",
+            "bn": "এরা কারা? তাবারীর মতে দলটি তাওরাত পড়া ইহুদিদের একাংশ। মুয়াসসারও তাদের ইহুদি বলেই ধরেছে। কুরতুবী তাইফা শব্দের অর্থ করেন দল। শব্দটি এসেছে তাফা থেকে, মানে ঘোরা, আর একজনের বেলায়ও তা ব্যবহার হতে পারে। তিনি বলেন, আয়াতটি নাযিল হয়েছে কাব ইবনুল আশরাফ, মালিক ইবনুস সাইফ ও আরও কয়েকজনকে নিয়ে। নিজেদের সমাজের নিচের সারির লোকদের তারা কথাটা বলেছিল। নামগুলোর কোনো সনদ বা মান তিনি দেননি।"
+          },
+          {
+            "en": "As-Suddi, in at-Tabari's report, counts twelve rabbis and gives the plan a script. In the morning say: we bear witness that Muhammad is true and truthful. In the evening say that you went back to your scholars and they told you otherwise. Al-Baghawi has the same number from al-Hasan and as-Suddi, and places the men among the Jews of Khaybar and the villages of 'Uyayna. The reflection on 3:70 and 3:71 carries a different set of names, from Ibn 'Abbas (RA). The lists do not match, and the verse itself names nobody.",
+            "bn": "তাবারীর আনা বর্ণনায় সুদ্দী বলেন, তারা ছিল ১২ জন পণ্ডিত। ফন্দির সংলাপও তিনি শোনান। সকালে বলবে: আমরা সাক্ষ্য দিচ্ছি, মুহাম্মাদ সত্য ও সত্যবাদী। সন্ধ্যায় বলবে, আমাদের আলেমদের কাছে ফিরে গিয়েছিলাম, তাঁরা অন্য কথা বলেছেন। বাগাভীও হাসান ও সুদ্দী থেকে একই সংখ্যা আনেন, আর তাদের ঠিকানা দেন খায়বারের ইহুদি ও উয়াইনার জনপদগুলোতে। ৩:৭০ ও ৩:৭১ আয়াতের আলোচনায় ইবন আব্বাস (রাঃ) থেকে এসেছে অন্য কয়েকটি নাম। তালিকাগুলো মেলে না, আর আয়াত নিজে কারও নাম নেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Face of the Day",
+          "bn": "দিনের মুখ"
+        },
+        "p": [
+          {
+            "en": "Wajh an-nahar is, word for word, the face of the day. Qatada and ar-Rabi' explain it as the day's beginning. At-Tabari says why: the beginning is the best part of the day, and the first of it to meet the onlooker's eye, just as the front of a garment is called its face. Al-Qurtubi and al-Baghawi give much the same reason. At-Tabari supports the usage with a line by the poet Rabi' ibn Ziyad, where a visitor is told to come at the face of the day.",
+            "bn": "ওয়াজহান নাহার কথাটার শাব্দিক অর্থ দিনের মুখ। কাতাদা ও রাবী এর অর্থ করেন দিনের শুরু। কারণটা বলেন তাবারী: শুরুটাই দিনের সবচেয়ে সুন্দর অংশ, আর তাকালে সবার আগে সেটাই চোখে পড়ে। কাপড়ের সামনের দিককেও তো এভাবে তার মুখ বলা হয়। কুরতুবী ও বাগাভীর দেওয়া কারণও প্রায় একই। এই ব্যবহারের পক্ষে তাবারী কবি রাবী ইবন যিয়াদের একটা চরণ আনেন, যেখানে আগন্তুককে আসতে বলা হয়েছে দিনের মুখে।"
+          },
+          {
+            "en": "The phrase suits the plan, though this is our own observation and not the commentators'. The believers were to be shown a bright beginning, and then, within hours, its opposite. Ma'arif al-Qur'an points to that speed: the plotters thought so quick an about-turn would itself create doubts about the Qur'an and Islam. Yet nobody can examine a whole religion between dawn and sunset.",
+            "bn": "শব্দটা ফন্দির সঙ্গে মানিয়ে যায়, যদিও এ আমাদের নিজেদের ভাবনা, তাফসীরকারদের নয়। মুমিনদের দেখানো হবে ঝলমলে এক শুরু, আর কয়েক ঘণ্টার মধ্যে ঠিক তার উল্টোটা। এই তাড়াহুড়োর দিকটা মাআরিফুল কুরআন ধরিয়ে দেয়: তারা ভেবেছিল, এত দ্রুত উল্টে যাওয়াটাই কুরআন ও ইসলাম নিয়ে সন্দেহ জাগাবে। অথচ ভোর থেকে সূর্যাস্তের মধ্যে একটা গোটা দ্বীন কেউ যাচাই করতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tongue Only, or Dawn Prayer?",
+          "bn": "শুধু মুখে, নাকি ফজরের নামাজে?"
+        },
+        "p": [
+          {
+            "en": "What sort of believing was ordered? At-Tabari says the interpreters differed. On the first view they were to affirm the Prophet ﷺ outwardly, his prophethood and all he brought, without conviction of the heart, and then deny all of it. Here he places Qatada, Abu Malik and as-Suddi. Qatada's wording shows the calculation: please them about their religion early in the day, then disbelieve; they will be readier to believe you, and will think you have seen in them something you dislike. Al-Baghawi's phrase is shorter: with the tongue, without belief.",
+            "bn": "কী ধরনের ঈমান আনতে বলা হয়েছিল? তাবারী জানান, ব্যাখ্যাকারদের এখানে মতভেদ আছে। প্রথম মতে, তারা নবী ﷺ-কে বাইরে বাইরে সত্য বলে মেনে নেবে, তাঁর নবুয়ত আর তাঁর আনা সবকিছুসহ। অন্তরে বিশ্বাস থাকবে না। তারপর সবটাই অস্বীকার করবে। এই মতের পক্ষে তিনি আনেন কাতাদা, আবু মালিক ও সুদ্দীকে। হিসাবটা কাতাদার কথায় ধরা পড়ে: দিনের শুরুতে ওদের দ্বীনের ব্যাপারে ওদের খুশি করে দাও, পরে অস্বীকার করো। তাহলে ওরা তোমাদের কথা সহজে বিশ্বাস করবে, ভাববে তোমরা ওদের মধ্যে অপছন্দের কিছু দেখেছ। বাগাভীর কথা আরও ছোট: মুখে, বিশ্বাসে নয়।"
+          },
+          {
+            "en": "On the second view the believing meant the prayer: attend it with them early and leave it late. Mujahid says some Jews prayed the dawn prayer with the Prophet ﷺ and disbelieved at the day's end, as a plot, to make people think that error had come to light after they had followed him. Ibn 'Abbas (RA), in at-Tabari's report, has them say: when you meet the Companions of Muhammad at the start of the day, believe, and at its end pray your own prayer. Perhaps they will say, these are the People of the Book, and they know better than we do.",
+            "bn": "দ্বিতীয় মতে, ঈমান বলতে এখানে নামাজ: শুরুতে তাদের সঙ্গে নামাজে থাকো, শেষে ছেড়ে দাও। মুজাহিদ বলেন, ইহুদিদের কিছু লোক নবী ﷺ-এর সঙ্গে ফজরের নামাজ পড়েছিল আর দিনের শেষে অস্বীকার করেছিল। এ ছিল চক্রান্ত। মানুষ যেন ভাবে, অনুসরণ করার পর তাদের কাছে ভুলটা ধরা পড়ে গেছে। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) তাদের কথাটা এভাবে শোনান: দিনের শুরুতে মুহাম্মাদের সাহাবীদের সঙ্গে দেখা হলে ঈমান আনো, আর দিনের শেষে নিজেদের নামাজ পড়ো। হয়তো তারা বলবে, এরা আহলে কিতাব, আমাদের চেয়ে বেশি জানে।"
+          },
+          {
+            "en": "At-Tabari does not say here which view he prefers, and his own paraphrase is broad: affirm the true religion Muhammad ﷺ brought, with its laws and practices, then deny at the day's end what you affirmed. Was the plan carried out? Mujahid speaks of a prayer that was really prayed. Ibn Kathir calls it a scheme they wanted. The verse says only that they said it. Abu Malik adds what happened next: Allah disclosed their secret and sent down this verse.",
+            "bn": "কোন মতটা তাঁর পছন্দ, তাবারী এখানে তা বলেন না। তাঁর নিজের ভাষ্যটা চওড়া: মুহাম্মাদ ﷺ যে সত্য দ্বীন এনেছেন, তার বিধান ও রীতিসহ তা সত্য বলে মানো, তারপর দিনের শেষে যা মেনেছ তা অস্বীকার করো। ফন্দিটা কি কাজে লাগানো হয়েছিল? মুজাহিদ বলেন এমন এক নামাজের কথা, যা সত্যিই পড়া হয়েছিল। ইবন কাসীরের কথায়, এ এক চক্রান্ত যা তারা করতে চেয়েছিল। আয়াত শুধু বলে, তারা কথাটা বলেছিল। এরপর কী হলো, আবু মালিক তা জানান: আল্লাহ তাদের গোপন কথা প্রকাশ করে দিলেন আর এ আয়াত নাযিল করলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Qibla Was the Target",
+          "bn": "নিশানা যখন কিবলা"
+        },
+        "p": [
+          {
+            "en": "Another explanation ties the plan to one event. Al-Baghawi reports from Mujahid, Muqatil and al-Kalbi that this was about the qibla. When it was turned to the Ka'ba, that weighed on the Jews, and Ka'b ibn al-Ashraf told his companions: believe in what was sent down to Muhammad about the Ka'ba and pray towards it at the start of the day, then disbelieve and go back to your own qibla at its end. Perhaps they will say, these are the People of the Book and they know better, and so return to our qibla.",
+            "bn": "আরেক ব্যাখ্যা ফন্দিটাকে একটা নির্দিষ্ট ঘটনার সঙ্গে জুড়ে দেয়। বাগাভী মুজাহিদ, মুকাতিল ও কালবী থেকে বর্ণনা করেন, ব্যাপারটা ছিল কিবলা নিয়ে। কিবলা কাবার দিকে ফিরলে ইহুদিদের কাছে তা ভারী ঠেকল। কাব ইবনুল আশরাফ সঙ্গীদের বলল: কাবার ব্যাপারে মুহাম্মাদের উপর যা নাযিল হয়েছে তা মেনে নাও, দিনের শুরুতে সেদিকে ফিরে নামাজ পড়ো। দিনের শেষে তা অস্বীকার করে নিজেদের কিবলায় ফিরে এসো। হয়তো তারা বলবে, এরা আহলে কিতাব, এরা বেশি জানে। তখন তারা আমাদের কিবলায় ফিরে আসবে।"
+          },
+          {
+            "en": "Al-Qurtubi relays from Ibn 'Abbas (RA) and others a version that is arranged differently: believe in his prayer towards Bayt al-Maqdis at the start of the day, for that is the truth, and reject his prayer towards the Ka'ba at its end, so that they may return to your qibla. In al-Baghawi, prayer towards the Ka'ba is the morning's pretence; in al-Qurtubi, it is what the evening refuses. Neither gives a chain, and at-Tabari's reports from Mujahid and Ibn 'Abbas do not mention the qibla.",
+            "bn": "কুরতুবী ইবন আব্বাস (রাঃ) ও অন্যদের থেকে যে ভাষ্য আনেন, তার সাজানোটা আলাদা: দিনের শুরুতে বাইতুল মাকদিসের দিকে তাঁর নামাজকে মেনে নাও, কারণ সেটাই সত্য। আর দিনের শেষে কাবার দিকে তাঁর নামাজকে অস্বীকার করো, যাতে তারা তোমাদের কিবলায় ফিরে আসে। বাগাভীর বর্ণনায় কাবার দিকে নামাজ হলো সকালের ভান। কুরতুবীর বর্ণনায় সেটাই সন্ধ্যায় অস্বীকার করার জিনিস। দুজনের কেউ সনদ দেননি। আর মুজাহিদ ও ইবন আব্বাস থেকে তাবারীর আনা বর্ণনায় কিবলার কথা নেই।"
+          },
+          {
+            "en": "Muqatil too is reported in two ways. In al-Qurtubi he describes men who visited the Prophet ﷺ early in the day and told their own lower ranks that he was true, so follow him. Then they asked for time to look in the Torah, and came back at the day's end saying they had looked and he was not the one. In that account the people to be confused are their own. This page does not choose between the readings. The change of qibla itself is told at 2:142 and 2:143.",
+            "bn": "মুকাতিলের কথাও দুইভাবে এসেছে। কুরতুবীর কাছে তিনি এমন কিছু লোকের কথা বলেন, যারা দিনের শুরুতে নবী ﷺ-এর কাছে গিয়েছিল। ফিরে এসে নিজেদের নিচের সারির লোকদের বলল, তিনি সত্য, তাঁকে মেনে চলো। তারপর তাওরাত দেখার জন্য সময় চাইল। দিনের শেষে এসে জানাল, দেখেছি, তিনি সেই ব্যক্তি নন। এই বর্ণনায় যাদের বিভ্রান্ত করা হচ্ছে তারা নিজেদেরই লোক। এ লেখা কোনো একটা মত বেছে নিচ্ছে না। কিবলা বদলের ঘটনাটা আছে ২:১৪২ ও ২:১৪৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Borrowed Trust as a Weapon",
+          "bn": "মানুষের আস্থাই হাতিয়ার"
+        },
+        "p": [
+          {
+            "en": "How was the plan supposed to work? Not by argument. The reports from Ibn 'Abbas (RA), and al-Qurtubi and al-Baghawi in their own accounts, expect one sentence from the believers: they are the People of the Book, and they know better than we do. As-Sa'di words it as an inference: if it were sound, people of knowledge and scripture would not have left it. Ma'arif al-Qur'an adds why the early yes mattered. Learned people who had been open-minded enough to accept Islam first would seem to have found something wrong with it.",
+            "bn": "ফন্দিটা কাজ করবে কীভাবে? যুক্তি দিয়ে নয়। ইবন আব্বাস (রাঃ)-এর বর্ণনায়, আর কুরতুবী ও বাগাভীর নিজেদের ভাষ্যে, মুমিনদের মুখ থেকে একটা কথাই আশা করা হচ্ছে: এরা আহলে কিতাব, আমাদের চেয়ে বেশি জানে। সাদী কথাটাকে সাজান সিদ্ধান্তের মতো করে: এটা সঠিক হলে জ্ঞান ও কিতাবের লোকেরা এ থেকে বেরিয়ে যেত না। সকালের ‘হ্যাঁ’ কেন দরকার ছিল, তা বলে মাআরিফুল কুরআন। যে জ্ঞানীরা খোলা মনে আগে ইসলাম মেনে নিয়েছিল, মনে হবে তারাই এতে কোনো গলদ খুঁজে পেয়েছে।"
+          },
+          {
+            "en": "What they hoped for is in la'allahum yarji'un. Qatada explains: perhaps they will leave their religion and come back to what you are on. As-Suddi says, perhaps they will doubt. The Muyassar joins both, doubt first and then turning back. As-Sa'di names what fed the hope: they admired themselves, and supposed that people would think well of them and follow whatever they said and did. Then he answers them in the words of 9:32, that Allah refuses anything except to complete His light.",
+            "bn": "তাদের আশাটা আছে লাআল্লাহুম ইয়ারজিঊন কথায়। কাতাদা বলেন: হয়তো তারা নিজেদের দ্বীন ছেড়ে তোমরা যার উপর আছ সেদিকে ফিরে আসবে। সুদ্দী বলেন, হয়তো তারা সন্দেহে পড়বে। মুয়াসসার দুটোকে জুড়ে দেয়: আগে সন্দেহ, তারপর ফিরে যাওয়া। এই আশার খোরাক কী ছিল, সাদী তা বলে দেন: তারা নিজেদের নিয়ে মুগ্ধ ছিল। ভেবেছিল মানুষ তাদের ভালো জানবে, আর তারা যা বলে ও করে তার পিছু নেবে। এরপর তিনি জবাব দেন ৯:৩২ আয়াতের কথা দিয়ে: আল্লাহ তাঁর নূর পূর্ণ করা ছাড়া আর কিছুই মানেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Faction, Then and There",
+          "bn": "এক দল, সেই সময়ে"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse says ta'ifa, a faction, and reports what some people said in the time of the Prophet ﷺ. It licenses nothing against any living person or community: no suspicion, no contempt, no harm, and no verdict on Jews or Christians today. The surah guards the point itself. Soon after, 3:75 puts first the person among the People of the Book who returns a heap of wealth entrusted to him, and 3:113 says that they are not all the same.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতে শব্দটা তাইফা, এক দল। নবী ﷺ-এর যুগে কিছু লোক যা বলেছিল, আয়াত সেটাই জানায়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই: সন্দেহ নয়, ঘৃণা নয়, ক্ষতি নয়, আজকের ইহুদি বা খ্রিষ্টানদের উপর কোনো রায়ও নয়। সূরা নিজেই এ ব্যাপারে সতর্ক। একটু পরেই ৩:৭৫ আহলে কিতাবের সেই মানুষটির কথা আগে বলে, যার কাছে সম্পদের স্তূপ আমানত রাখলেও সে ফিরিয়ে দেয়। আর ৩:১১৩ বলে, তারা সবাই এক রকম নয়।"
+          },
+          {
+            "en": "Nor does it teach Muslims to doubt a person new to Islam, or anyone who comes with a real question. Here the pretence was made known by Allah; we have no such knowledge of anyone's heart. 4:94 forbids telling a person who offers peace that he is no believer. These people are faulted for arranging a belief they did not hold. Honest uncertainty arranges nothing, and it deserves patience and a good answer.",
+            "bn": "নতুন মুসলিমকে সন্দেহ করতেও এ আয়াত শেখায় না, সত্যিকারের প্রশ্ন নিয়ে আসা মানুষকেও নয়। এখানে ভানটা জানিয়ে দিয়েছেন আল্লাহ। কারও অন্তরের ব্যাপারে তেমন জ্ঞান আমাদের নেই। যে শান্তির সালাম দেয় তাকে ‘তুমি মুমিন নও’ বলতে ৪:৯৪ নিষেধ করে। এই লোকগুলোর দোষ ছিল, যে বিশ্বাস তাদের নেই সেটাই তারা সাজিয়ে দেখাতে চেয়েছিল। সৎ দ্বিধা কিছু সাজায় না। তার পাওনা ধৈর্য আর সুন্দর জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Emperor Asks Who Left",
+          "bn": "কে ছেড়ে গেছে, সম্রাটের প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse. A general narration in al-Bukhari's Sahih (51), not tied to the verse, touches its theme. Ibn 'Abbas (RA) relates it from Abu Sufyan (RA), who was questioned about the Prophet ﷺ by the emperor Heraclius before he became a Muslim. One of the questions was whether people were leaving the new religion because they had come to dislike it.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি। বুখারীর সহীহ গ্রন্থের (৫১) একটি সাধারণ বর্ণনা এ বিষয়টা ছুঁয়ে যায়, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। ইবন আব্বাস (রাঃ) তা শোনান আবু সুফিয়ান (রাঃ)-এর কাছ থেকে। মুসলিম হওয়ার আগে সম্রাট হিরাক্লিয়াস তাঁকে নবী ﷺ সম্পর্কে জিজ্ঞাসাবাদ করেছিলেন। একটা প্রশ্ন ছিল, নতুন দ্বীনটা অপছন্দ হওয়ায় মানুষ কি তা ছেড়ে যাচ্ছে?"
+          },
+          {
+            "en": "Going back over the answers, he said: \"I asked you whether they (followers of Muhammad) were increasing or decreasing. You replied that they were increasing. And in fact, this is the way of true Faith till it is complete in all respects. I further asked you whether there was anybody, who, after embracing his (the Prophets) religion (Islam) became displeased and discarded it. You replied in the negative, and in fact, this is (a sign of) true faith. When its delight enters the heart and mixes with them completely, nobody can be displeased with it.\"",
+            "bn": "উত্তরগুলো আবার তুলে তিনি বলেন: \"আমি তোমাকে জিজ্ঞেস করেছিলাম, তারা (মুহাম্মাদের অনুসারীরা) বাড়ছে না কমছে। তুমি বলেছ, বাড়ছে। সত্যিই, ঈমানের ধারা এমনই, যতক্ষণ না তা সব দিক থেকে পূর্ণ হয়। আমি আরও জিজ্ঞেস করেছিলাম, তাঁর দ্বীনে (ইসলামে) ঢোকার পর কেউ কি অসন্তুষ্ট হয়ে তা ছেড়ে দিয়েছে। তুমি বলেছ, না। সত্যিই, এ সত্য ঈমানের (একটি লক্ষণ)। এর আনন্দ যখন অন্তরে ঢোকে আর তার সঙ্গে পুরোপুরি মিশে যায়, তখন কেউ এর প্রতি অসন্তুষ্ট হতে পারে না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "These are a ruler's words, not a hadith of the Prophet ﷺ. Set beside the verse, they show what the staged exit was meant to look like: people who had come in, tasted, and left displeased. But on the first view at-Tabari records, nothing had entered their hearts in the morning, so there was nothing there to be displeased with by evening. That link is our own.",
+            "bn": "এ এক শাসকের কথা, নবী ﷺ-এর হাদীস নয়। আয়াতের পাশে রাখলে বোঝা যায়, সাজানো সেই বেরিয়ে যাওয়াকে কেমন দেখানোর কথা ছিল: মানুষ এল, স্বাদ নিল, তারপর অসন্তুষ্ট হয়ে চলে গেল। কিন্তু তাবারীর আনা প্রথম মত ধরলে, সকালে তাদের অন্তরে কিছুই ঢোকেনি। তাই সন্ধ্যায় অসন্তুষ্ট হওয়ার মতো কিছু সেখানে ছিলও না। এই যোগটা আমাদের নিজেদের ভাবনা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Doubt Made to Order",
+          "bn": "ফরমাশে বানানো সন্দেহ"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection. Doubt can be manufactured, and the recipe here is still in use. A glowing review is posted so that the later complaint will sound fair. I used to believe this, someone begins, and the listener relaxes before any reason has been given. Sometimes the speaker is sincere, and the verse does not ask us to guess. A better habit is this: when someone's leaving shakes me, ask what was actually shown to be false, and by what evidence.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের ভাবনা। সন্দেহ বানানো যায়, আর এখানকার রেসিপিটা আজও চলে। আগে উচ্ছ্বসিত প্রশংসা লেখা হয়, যাতে পরের অভিযোগটা নিরপেক্ষ শোনায়। কেউ শুরু করে, ‘আমিও একসময় এটা বিশ্বাস করতাম’, আর কোনো কারণ শোনার আগেই শ্রোতার মন নরম হয়ে যায়। কখনো বক্তা আন্তরিক, আর কোনটা কী তা আন্দাজ করতে আয়াত আমাদের বলে না। তার চেয়ে ভালো অভ্যাস হলো: কারও চলে যাওয়া আমাকে নাড়া দিলে জিজ্ঞেস করি, ঠিক কোন জিনিসটা মিথ্যা প্রমাণিত হলো, আর কোন প্রমাণে?"
+          },
+          {
+            "en": "The same question turns inward. Faith that rests only on who else holds it will rise and fall with them. So learn one reason for what you believe this week, and learn it well enough to explain. And watch your own mornings and evenings. Have I praised something I meant to undermine, or agreed in the room and disowned it outside? 2:14 and 63:1 dwell on that divided tongue. Ask Allah for a heart whose evening matches its morning, and let what you say at one end of the day still be true at the other.",
+            "bn": "একই প্রশ্ন নিজের দিকেও ফেরে। যে ঈমান শুধু অন্য কারা তা মানে তার উপর দাঁড়িয়ে, সে ঈমান তাদের সঙ্গেই উঠবে আর নামবে। তাই এ সপ্তাহে নিজের বিশ্বাসের একটা কারণ শিখুন, এতটা ভালো করে যেন অন্যকে বোঝাতে পারেন। নিজের সকাল-সন্ধ্যার দিকেও খেয়াল রাখুন। যাকে খাটো করতে চাই, আগে কি তার প্রশংসা করেছি? ঘরে বসে সায় দিয়ে বাইরে গিয়ে কি তা অস্বীকার করেছি? এই দুমুখো জিহ্বার কথা আছে ২:১৪ ও ৬৩:১ আয়াতের আলোচনায়। আল্লাহর কাছে এমন অন্তর চান, যার সন্ধ্যা তার সকালের সঙ্গে মেলে। দিনের এক মাথায় যা বলেন, অন্য মাথায়ও যেন তা সত্য থাকে।"
+          }
+        ]
+      }
+    ]
+  },
   "3:73": {
     "sections": [
       {

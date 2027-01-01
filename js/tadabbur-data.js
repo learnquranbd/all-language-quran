@@ -74943,6 +74943,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Judge a call to faith by its truth, not by who has answered it, and never let the fear of looking simple keep you from what is good for you.",
     "lessonBn": "ঈমানের ডাক কারা শুনেছে তা নয়, ডাকটা সত্য কি না তা-ই দেখুন। লোকে বোকা ভাববে, এই ভয়ে নিজের ভালোটা কখনো ছেড়ে দেবেন না।"
+  },
+  "3:72": {
+    "reflectionEn": "A few people lean close and agree on a timetable. In the morning, say you believe. By evening, say you have changed your mind. They do not plan to bring one argument. They count on something quieter: people trust those who seem to know, and when such people walk away, others begin to wonder. The verse lets everyone hear the whispered plan. It speaks of one group at one time, and it gives me no reason to suspect my neighbour or a person new to faith. It does ask what my own faith leans on. If someone I admire walked away tomorrow, what would I still have? And have I ever let my tone plant a doubt that I would not defend aloud?",
+    "reflectionBn": "কয়েকজন মানুষ কাছাকাছি বসে একটা সময়সূচি ঠিক করছে। সকালে বলবে, ঈমান এনেছি। সন্ধ্যায় বলবে, মত বদলে ফেলেছি। একটা যুক্তিও তারা আনবে না। তাদের ভরসা আরও নীরব একটা জিনিসে: যাদের জ্ঞানী মনে হয় মানুষ তাদের বিশ্বাস করে, আর তারা সরে গেলে অন্যদের মনেও খটকা লাগে। ফিসফিস করে আঁটা সেই ফন্দি এ আয়াত সবাইকে শুনিয়ে দেয়। কথাটা এক সময়ের এক দলকে নিয়ে। প্রতিবেশীকে বা ঈমানের পথে নতুন কাউকে সন্দেহ করার কারণ এখানে নেই। তবে আমার নিজের ঈমান কিসের উপর দাঁড়িয়ে আছে, সে প্রশ্নটা ওঠে। যাঁকে আমি শ্রদ্ধা করি তিনি যদি কাল সরে যান, আমার হাতে কী থাকবে? আর যে সন্দেহের পক্ষে আমি মুখ খুলে দাঁড়াব না, কথার সুরে কি কখনো তা কারও মনে ঢুকিয়ে দিয়েছি?",
+    "pointsEn": [
+      "Which of my beliefs could I explain to a friend, and which do I hold only because someone I admire holds them?",
+      "When a well-known person gives up something I value, do I look for their reasons or just feel the ground move?",
+      "Have I ever praised something first only so that my criticism of it would sound fair?",
+      "Is there a place where I show one face in the morning and another by evening?",
+      "When someone brings me an honest doubt, do I answer with patience or with suspicion?"
+    ],
+    "pointsBn": [
+      "আমার কোন বিশ্বাসগুলো আমি বন্ধুকে বুঝিয়ে বলতে পারব, আর কোনগুলো ধরে আছি শুধু পছন্দের কেউ ধরে আছেন বলে?",
+      "পরিচিত কেউ যখন আমার কাছে দামি কোনো কিছু ছেড়ে দেন, আমি কি তাঁর কারণটা খুঁজে দেখি, নাকি শুধু টের পাই পায়ের নিচের মাটি কাঁপছে?",
+      "পরের সমালোচনাটা নিরপেক্ষ শোনাবে বলে আমি কি কখনো আগে একটু প্রশংসা করে নিয়েছি?",
+      "এমন কোনো জায়গা কি আছে, যেখানে সকালে আমার এক চেহারা আর সন্ধ্যায় আরেক?",
+      "কেউ সত্যিকারের কোনো খটকা নিয়ে এলে আমি কি ধৈর্য নিয়ে জবাব দিই, নাকি তাকেই সন্দেহ করি?"
+    ],
+    "lessonEn": "Rest your faith on what Allah has made clear, not on who arrives or who leaves, and never stage a belief or a doubt to move other people.",
+    "lessonBn": "কে এল আর কে গেল তার উপর নয়, আল্লাহ যা স্পষ্ট করে দিয়েছেন তার উপর ঈমান দাঁড় করান। আর মানুষকে টলাতে কখনো বিশ্বাস বা সন্দেহের অভিনয় করবেন না।"
   }
 };
 
