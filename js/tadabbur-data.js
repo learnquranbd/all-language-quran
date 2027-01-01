@@ -77521,6 +77521,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let your own rash oath keep you from what is better; Allah has laid down a way to be released, so take it properly, and swear less.",
     "lessonBn": "ঝোঁকের মাথায় খাওয়া কসম যেন আপনাকে ভালো কাজ থেকে আটকে না রাখে। মুক্তির পথ আল্লাহই ঠিক করে দিয়েছেন, সে পথ ঠিকমতো ধরুন, আর কসম খান কম।"
+  },
+  "56:9": {
+    "reflectionEn": "Three groups, and the second is named with dread: the companions of the left, and what are the companions of the left? No fire is described yet. The question alone is left hanging, and it is meant to frighten. The word for left here is an old one, close to the word for ill omen. People look for bad luck in birds, in dates, in a stranger's face. This name points somewhere nearer: a life can become a misfortune to the one who lives it, one wrong deed after another. The verse gives me no names, so I have no list to sort others by. It gives me a question while there is still time. Which of my habits is quietly working against me?",
+    "reflectionBn": "তিন দলের দ্বিতীয়টির নাম আসে, আর সঙ্গে সঙ্গে বুকটা কেঁপে ওঠে: বাম দিকের দল, কী সেই বাম দিকের দল! আগুনের কোনো বর্ণনা এখনো আসেনি। শুধু প্রশ্নটা ঝুলে আছে, আর ভয় জাগানোই তার কাজ। বাম বোঝাতে এখানে এসেছে পুরোনো এক আরবি শব্দ, অশুভ বোঝানোর শব্দটির খুব কাছের। মানুষ অশুভ খোঁজে পাখিতে, তারিখে, অচেনা কারও মুখে। এ নাম আঙুল তোলে আরও কাছে। একটার পর একটা গুনাহ জমতে জমতে মানুষের জীবন তার নিজের জন্যই দুর্ভাগ্য হয়ে উঠতে পারে। আয়াত কারও নাম বলেনি, তাই অন্যদের ভাগ করার কোনো তালিকা আমার হাতে নেই। আছে একটা প্রশ্ন, আর এখনো কিছুটা সময়। আমার কোন অভ্যাসটা চুপচাপ আমারই ক্ষতি করে যাচ্ছে?",
+    "pointsEn": [
+      "Which habit of mine harms me more than anything I have ever blamed on bad luck?",
+      "When something goes wrong, do I look for an omen outside myself before I look at what I did?",
+      "If my record were closed tonight, which page would I most want to have put right first?",
+      "Have I ever placed a living person among the people of the left in my heart, and what would it take to undo that?",
+      "When I hear of people who lost their way, do I feel satisfaction, or grief and fear for myself?"
+    ],
+    "pointsBn": [
+      "যা কিছুকে আমি কপালের দোষ বলেছি, তার সবকিছুর চেয়ে বেশি ক্ষতি আমার কোন অভ্যাসটা করছে?",
+      "কিছু বিগড়ে গেলে আমি কি আগে বাইরে কোনো অশুভ লক্ষণ খুঁজি, নাকি নিজে কী করেছি তা দেখি?",
+      "আজ রাতেই যদি আমার আমলনামা বন্ধ হয়ে যায়, কোন পাতাটা তার আগে শুধরে নিতে চাইতাম?",
+      "জীবিত কোনো মানুষকে কি মনে মনে বাম দিকের দলে ফেলে রেখেছি? সেই রায় মন থেকে মুছতে আমার কী করা দরকার?",
+      "পথ হারানো মানুষের কথা শুনলে আমার কি তৃপ্তি লাগে, নাকি কষ্ট হয় আর নিজের জন্য ভয় জাগে?"
+    ],
+    "lessonEn": "Misfortune is not in a bird, a date or a hand but in the wrong we keep doing; leave one such deed today, and leave the sorting of people to Allah.",
+    "lessonBn": "দুর্ভাগ্য পাখিতে, তারিখে বা কোনো হাতে নেই, আছে সেই গুনাহে যা আমরা বারবার করি। আজই তার একটা ছাড়ুন, আর কে কোন দলে সে ফয়সালা আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 

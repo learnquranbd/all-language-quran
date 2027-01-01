@@ -759,6 +759,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Second Name Is Called",
+          "bn": "ডাকা হলো দ্বিতীয় নাম"
+        },
+        "p": [
+          {
+            "en": "Wa-ashabu l-mash'amati ma ashabu l-mash'amah: and the companions of the left, what are the companions of the left? The verse has five Arabic words, built exactly like the verse before it, with one name changed and the opening fa, then, replaced by wa, and. Surah al-Waqi'ah has told people that they will be three kinds (56:7). The right was named at 56:8, the forerunners come at 56:10, and this verse stands between them. It gives a name, asks about it, and stops. No punishment has been described yet.",
+            "bn": "ওয়া আসহাবুল মাশআমাতি মা আসহাবুল মাশআমাহ: আর বাম দিকের দল, কী সেই বাম দিকের দল! আরবিতে পাঁচটি শব্দ, গড়ন হুবহু আগের আয়াতের মতো। বদলেছে শুধু নামটি, আর শুরুর ফা (তখন) হয়ে গেছে ওয়া (আর)। সূরা ওয়াকিআ মানুষকে জানিয়েছে, তোমরা হবে তিনটি শ্রেণি (৫৬:৭)। ডান দিকের দলের নাম এসেছে ৫৬:৮ আয়াতে, অগ্রবর্তীরা আসবে ৫৬:১০ আয়াতে, মাঝখানে এই আয়াত। সে একটা নাম বলে, নামটি নিয়ে প্রশ্ন তোলে, তারপর থেমে যায়। শাস্তির কোনো বর্ণনা এখনো আসেনি।"
+          },
+          {
+            "en": "The name is rare. Mash'amah occurs three times in the Qur'an: twice in this verse, and once at 90:19, where it is given to those who disbelieved in Allah's signs. When the surah returns to this group at 56:41 it calls them ashab ash-shimal, with a different word for the left, and the scorching wind and scalding water follow from 56:42. This reflection stays with the rarer word: where it comes from, why the commentators think a people would carry it, and what the question after it does.",
+            "bn": "নামটি কুরআনে কমই এসেছে। মাশআমাহ শব্দটি আছে তিনবার: এ আয়াতেই দুবার, আর একবার ৯০:১৯ আয়াতে, যেখানে আল্লাহর আয়াত অস্বীকারকারীদের এই নাম দেওয়া হয়েছে। ৫৬:৪১ আয়াতে সূরা যখন এ দলের কাছে ফেরে, তখন তাদের ডাকে আসহাবুশ শিমাল বলে, বাম বোঝাতে অন্য শব্দে। ৫৬:৪২ থেকে আসে উত্তপ্ত হাওয়া আর ফুটন্ত পানির কথা। এ লেখা থাকবে কম চেনা শব্দটির সঙ্গে: তার উৎস কোথায়, তাফসীরকারদের মতে একদল মানুষ কেন এ নাম পায়, আর পরের প্রশ্নটি কী কাজ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Arabs Called a Hand",
+          "bn": "আরবরা যে হাতকে এ নামে ডাকত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari first says who they are: the companions of the shimal, the left. Then he gives the reason for the word. The Arabs, he says, call the left hand ash-shu'ma. For proof he brings a line by the poet al-A'sha of Banu Tha'labah, in which someone bears down on shu'ma yadayhi, the left of his two hands. So he hears in mash'amah an old piece of everyday speech. On 90:19 he says only that he has already explained why the left is called by this name; here the explanation itself is given.",
+            "bn": "তাবারী আগে বলেন এরা কারা: আসহাবুশ শিমাল, বাম দিকের দল। তারপর জানান শব্দটির কারণ। আরবরা বাম হাতকে বলে আশ-শু'মা। প্রমাণ হিসেবে তিনি আনেন বনু সা'লাবার কবি আ'শার একটি পঙ্‌ক্তি। সেখানে কেউ ভর দিয়েছে শু'মা ইয়াদাইহির উপর, অর্থাৎ দুই হাতের বাম হাতটিতে। মাশআমাহ শব্দে তিনি তাই শোনেন মানুষের মুখের পুরোনো এক বুলি। ৯০:১৯ আয়াতে তিনি শুধু বলেছিলেন, বাম দিককে কেন এ নামে ডাকা হয় তা আগেই বুঝিয়ে এসেছেন। সেই ব্যাখ্যাটি পাওয়া যায় এখানে।"
+          },
+          {
+            "en": "Al-Qurtubi opens the word wider. Al-mash'amah is al-maysarah, the left side, and ash-sha'mah means the same. People say that so-and-so sat sha'matan, to the left, and they tell a man leading others, sha'im bi-ashabik, take your companions leftward. The left hand is ash-shu'ma, and the left side is al-ash'am. As-Sa'di and al-Jalalayn need only one word for all this: ash-shimal, the left. Before any question of blame or omen, then, these commentators treat the name as a word of direction.",
+            "bn": "কুরতুবী শব্দটিকে আরও খুলে দেখান। আল-মাশআমাহ মানে আল-মাইসারাহ, অর্থাৎ বাম পাশ, আর আশ-শা'মাহ শব্দের অর্থও তা-ই। লোকে বলে, অমুক শা'মাতান বসেছে, মানে বাঁ দিকে বসেছে। যে অন্যদের নিয়ে চলছে তাকে বলে, শাইম বিআসহাবিক, তোমার সঙ্গীদের বাঁয়ে নিয়ে যাও। বাম হাত হলো আশ-শু'মা, বাম পাশ আল-আশআম। সা'দী ও জালালাইন একটি শব্দেই কাজ সারেন: আশ-শিমাল, বাম। দোষ বা অশুভের প্রশ্ন ওঠার আগে এই তাফসীরকারদের কাছে নামটি তাই দিক বোঝানোর শব্দ।"
+          },
+          {
+            "en": "These notes also answer something left open in the reflection on 56:41, where the commentaries did not say how the two names are related. On this verse at-Tabari, al-Baghawi and the Muyassar all explain ashab al-mash'amah as ashab ash-shimal, the very words the surah will use at 56:41. They treat the two as one group under two names. None of them says why the surah changes from one word to the other.",
+            "bn": "৫৬:৪১ আয়াতের আলোচনায় একটা কথা খোলা রয়ে গিয়েছিল। দুই নামের সম্পর্ক কী, সেখানকার তাফসীরে তা বলা ছিল না। এ আয়াতে তার উত্তর মেলে। তাবারী, বাগাভী আর মুয়াসসার, সবাই আসহাবুল মাশআমাহর ব্যাখ্যা দেন আসহাবুশ শিমাল বলে, আর ৫৬:৪১ আয়াতে সূরা ঠিক এই কথাটিই ব্যবহার করবে। অর্থাৎ তাঁদের কাছে দল একটিই, নাম দুটি। সূরা এক শব্দ ছেড়ে অন্য শব্দে কেন গেল, তা তাঁদের কেউ বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yemen, Sham and the Ka'bah",
+          "bn": "ইয়েমেন, শাম আর কাবা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi takes the word from the body to the map. From this usage, he says, come the names of Sham and Yemen, because Yemen lies to the right of the Ka'bah and Sham to its left. Al-Qurtubi notes a matching pair of nouns: what comes from the right is called al-yumn, and what comes from the left ash-shu'm. Those two nouns also came to carry the senses of good fortune and ill omen. One of the explanations below depends on that second sense.",
+            "bn": "বাগাভী শব্দটিকে শরীর থেকে নিয়ে যান মানচিত্রে। তাঁর কথায়, শাম ও ইয়েমেনের নামও এসেছে এই ব্যবহার থেকে, কারণ ইয়েমেন কাবার ডানে আর শাম তার বামে। কুরতুবী একই রকম আরেক জোড়া শব্দ দেখান: যা ডান দিক থেকে আসে তাকে বলে আল-ইউমন, আর যা বাম দিক থেকে আসে তাকে আশ-শু'ম। শব্দ দুটি সৌভাগ্য ও অশুভ অর্থেও চলে এসেছে। নিচের একটি ব্যাখ্যা দাঁড়িয়ে আছে এই দ্বিতীয় অর্থের উপর।"
+          },
+          {
+            "en": "A land named by its direction is not a land judged. Al-Baghawi says where Sham lies from the Ka'bah and says nothing against it or its people. Nor does any note read here draw a ruling about the left side from this verse, or say a word about people who are left-handed; the verse does not speak of them. As for omens, the Prophet ﷺ denied them in general narrations that are not tied to this verse. Their wording is given in the reflections on 17:13 and 4:78.",
+            "bn": "দিক দেখে কোনো দেশের নাম রাখা মানে সে দেশের বিচার করা নয়। কাবা থেকে শাম কোন দিকে, বাগাভী শুধু সেটুকু বলেন। শাম বা তার মানুষের বিরুদ্ধে একটি কথাও বলেন না। এখানে দেখা কোনো তাফসীর এ আয়াত থেকে বাম দিক নিয়ে কোনো বিধান বের করেনি। বাঁহাতি মানুষদের নিয়েও কিছু বলেনি, আয়াত তাদের কথা বলছেই না। আর অশুভ লক্ষণের ধারণা নবী ﷺ নাকচ করেছেন সাধারণ কিছু হাদীসে, যেগুলো এ আয়াতের সঙ্গে যুক্ত নয়। সেগুলোর ভাষ্য আছে ১৭:১৩ ও ৪:৭৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Led Left, Handed the Book Left",
+          "bn": "বাঁয়ের পথ, বাঁ হাতের আমলনামা"
+        },
+        "p": [
+          {
+            "en": "Why would a people be named for the left? The first answer is the way they are taken. Al-Qurtubi has it from as-Suddi: they are those who are taken along the left-hand side to the Fire. At-Tabari and al-Baghawi give the same definition in their own voices. Ibn Kathir, explaining the three kinds at 56:7, adds where they stand: on the left of the Throne, and then they are taken to the left. He calls them the general body of the people of the Fire, and breaks off to seek refuge in Allah from what they did.",
+            "bn": "একদল মানুষের নাম কেন হবে বাম দিয়ে? প্রথম উত্তর, যে পথে তাদের নেওয়া হয়। কুরতুবী সুদ্দী থেকে আনেন: এরা তারা, যাদের বাম দিক দিয়ে জাহান্নামের দিকে নিয়ে যাওয়া হবে। তাবারী ও বাগাভী নিজেদের কথা হিসেবে একই সংজ্ঞা দেন। ৫৬:৭ আয়াতে তিনটি শ্রেণির ব্যাখ্যায় ইবন কাসীর তাদের দাঁড়ানোর জায়গাটাও জানান: আরশের বাম পাশে, তারপর সেখান থেকে বাঁয়ে নিয়ে যাওয়া। তাঁর ভাষায় জাহান্নামবাসীদের সাধারণ দলটিই এরা। কথার মাঝখানে থেমে তিনি তাদের কৃতকর্ম থেকে আল্লাহর আশ্রয়ও চান।"
+          },
+          {
+            "en": "The second answer is a hand. 'Ata' and Muhammad ibn Ka'b, in al-Qurtubi, say that the companions of the left are those given their book in the left hand. Al-Baghawi has this from ad-Dahhak, al-Jalalayn takes it as the meaning, and Ibn Kathir joins it to the first answer in one description. The Qur'an lets such a person speak in 69:25: given his book in his left hand, he wishes he had never been given it. The book is the record of deeds, so this answer already leads back to the life that filled its pages.",
+            "bn": "দ্বিতীয় উত্তর একটা হাত। কুরতুবীর বর্ণনায় আতা ও মুহাম্মাদ ইবন কা'ব বলেন, বাম দিকের দল তারা, যাদের আমলনামা দেওয়া হবে বাম হাতে। বাগাভী একই কথা আনেন দাহহাক থেকে, জালালাইন এটিকেই অর্থ হিসেবে নেন, আর ইবন কাসীর একে প্রথম উত্তরের সঙ্গে এক বর্ণনায় জুড়ে দেন। ৬৯:২৫ আয়াতে কুরআন এমন একজনের মুখের কথা শোনায়। বাম হাতে আমলনামা পেয়ে সে বলে, হায়, এটা যদি আমাকে দেওয়াই না হতো! ওই কিতাব তো আমলেরই হিসাব। তাই এ উত্তর ঘুরেফিরে পৌঁছায় সেই জীবনের কাছে, যে জীবন তার পাতাগুলো ভরেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adam Looks Left and Weeps",
+          "bn": "বাঁয়ে তাকিয়ে আদমের কান্না"
+        },
+        "p": [
+          {
+            "en": "The third answer goes back before birth. Al-Baghawi reports from Ibn 'Abbas (RA) that they are those who were on the left of Adam (AS) when his offspring were brought out. Zayd ibn Aslam, in al-Qurtubi, says they were taken from Adam's left side, and Ibn Kathir includes this in his description. The reports in al-Baghawi and al-Qurtubi also carry words spoken by Allah about the two groups. Neither commentator grades them in these notes, so they are only mentioned here, and nothing is built on them. None of these notes turns this answer into an excuse for anyone's deeds.",
+            "bn": "তৃতীয় উত্তর চলে যায় জন্মেরও আগে। বাগাভী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, আদম (আঃ)-এর বংশধরদের যখন বের করে আনা হয়, তখন যারা তাঁর বাম পাশে ছিল, এরা তারাই। কুরতুবীর বর্ণনায় যায়দ ইবন আসলাম বলেন, এদের নেওয়া হয়েছিল আদম (আঃ)-এর বাম পাশ থেকে। ইবন কাসীরের বর্ণনাতেও কথাটি আছে। বাগাভী ও কুরতুবীর আনা বর্ণনায় দুই দল সম্পর্কে আল্লাহর বলা কিছু কথাও আছে। তাঁরা কেউ এখানে সেগুলোর মান জানাননি। তাই এ লেখা শুধু উল্লেখ করে থামল, এর উপর কিছু দাঁড় করাল না। এসব তাফসীরের কোনোটি এ উত্তরকে কারও আমলের অজুহাত বানায়নি।"
+          },
+          {
+            "en": "Beside these sayings al-Qurtubi places a narration from Sahih Muslim (163), which Abu Dharr (RA) relates from the Prophet ﷺ about his night ascent. In the nearest heaven the Prophet ﷺ saw Adam (AS) with the souls of his descendants on both sides of him: on his right the people of Paradise, on his left the people of the Fire. When he looked to the right he laughed, and when he looked to the left he wept. The reflection on 56:8 gives the wording from al-Bukhari. The narration itself does not mention this verse; the pairing is al-Qurtubi's.",
+            "bn": "এসব কথার পাশে কুরতুবী রাখেন সহীহ মুসলিমের (১৬৩) একটি হাদীস। মিরাজের রাতের কথা নবী ﷺ থেকে বর্ণনা করেছেন আবু যর (রাঃ)। প্রথম আসমানে নবী ﷺ আদম (আঃ)-কে দেখলেন, তাঁর দুই পাশে তাঁর সন্তানদের রূহ। ডানে জান্নাতবাসীরা, বামে জাহান্নামবাসীরা। ডানে তাকালে তিনি হাসেন, বামে তাকালে কাঁদেন। বুখারীর বর্ণনার ভাষ্য আছে ৫৬:৮ আয়াতের আলোচনায়। হাদীসটিতে এ আয়াতের উল্লেখ নেই। দুটিকে পাশাপাশি এনেছেন কুরতুবী।"
+          },
+          {
+            "en": "What stays with a reader is the weeping. The father of all people does not look at those on his left with scorn or satisfaction. They are his children, and he cries. This is a reader's reflection, not the commentaries' explanation of the name. Whoever recites this verse is speaking of human beings who were lost, and the right feeling for that is grief for them and fear for oneself, not the comfort of standing on the other side.",
+            "bn": "পাঠকের মনে থেকে যায় ওই কান্নাটুকু। সব মানুষের পিতা তাঁর বাম পাশের মানুষগুলোর দিকে ঘৃণা বা তৃপ্তি নিয়ে তাকান না। ওরা তাঁরই সন্তান, তাই তিনি কাঁদেন। এ কথা একজন পাঠকের ভাবনা, তাফসীরকারদের দেওয়া নামের ব্যাখ্যা নয়। এ আয়াত যিনি পড়েন, তিনি এমন মানুষদের কথা পড়ছেন যারা হারিয়ে গেছে। সেখানে মানায় তাদের জন্য দুঃখ আর নিজের জন্য ভয়। নিজেকে নিরাপদ দলে ভেবে স্বস্তি পাওয়া মানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Misfortune Made by One's Deeds",
+          "bn": "নিজের আমলে গড়া দুর্ভাগ্য"
+        },
+        "p": [
+          {
+            "en": "The next answers turn from place to conduct. Ibn Jurayj, in al-Qurtubi, says it in the plainest way: the companions of the right are the people of good deeds, and the companions of the left are the people of evil deeds. Al-Hasan and ar-Rabi' hear the other sense of the root. They are al-masha'im 'ala anfusihim, people of ill omen upon their own selves, through evil and ugly deeds. Al-Baghawi has the same phrase from al-Hasan and completes it with the whole of a life: their lifetimes were spent in acts of disobedience.",
+            "bn": "পরের উত্তরগুলো জায়গা ছেড়ে আসে আচরণের কথায়। কুরতুবীর বর্ণনায় ইবন জুরাইজ বলেন সবচেয়ে সোজা করে: ডান দিকের দল নেক আমলের মানুষ, বাম দিকের দল বদ আমলের মানুষ। হাসান ও রাবী' শব্দমূলের অন্য অর্থটি শোনেন। এরা আল-মাশাইম আলা আনফুসিহিম, মন্দ ও কুৎসিত আমলের কারণে নিজেরাই নিজেদের জন্য অশুভ। বাগাভী হাসানের এই কথাটিই আনেন, আর সঙ্গে জুড়ে দেন গোটা একটা জীবনের হিসাব: তাদের বয়স কেটেছে নাফরমানিতে।"
+          },
+          {
+            "en": "Those who believe in omens look for them outside: in a bird, a day, a person who crossed their path. Al-Hasan's phrase brings it home. The misfortune of these people is what they did, and it fell upon themselves. The Qur'an has messengers answer a town in a similar way when it calls them a bad omen: your omen is with you (36:19). Al-Qurtubi's note on 90:19 gives the same explanation of the name from Yahya ibn Sallam.",
+            "bn": "যারা অশুভ লক্ষণে বিশ্বাস করে, তারা তা খোঁজে বাইরে: কোনো পাখিতে, কোনো দিনে, পথে দেখা হওয়া কোনো মানুষে। হাসানের কথা তাকে ঘরে ফিরিয়ে আনে। এ মানুষগুলোর দুর্ভাগ্য তাদের নিজেদেরই কাজ, আর তা পড়েছে তাদের নিজেদেরই উপর। এক জনপদ যখন রাসূলদের অশুভ বলেছিল, কুরআনে তাঁদের জবাবও এ রকম: তোমাদের অশুভ তোমাদেরই সঙ্গে (৩৬:১৯)। ৯০:১৯ আয়াতে কুরতুবী নামটির একই ব্যাখ্যা আনেন ইয়াহইয়া ইবন সাল্লাম থেকে।"
+          },
+          {
+            "en": "Last comes al-Mubarrad, with an idiom. The companions of the right are those who are ahead, he says, and the companions of the left those who are behind. The Arabs say: put me on your right and do not put me on your left, meaning count me among those in front and not among those at the back. Al-Qurtubi lists all these answers on this verse without choosing. On 90:19 he says what gathers them: the one company is the people of Paradise, the other the people of the Fire. They differ over the name, not over whom it means.",
+            "bn": "সবশেষে মুবাররাদ আনেন একটি বাগধারা। তাঁর মতে ডান দিকের দল মানে যারা এগিয়ে, আর বাম দিকের দল মানে যারা পিছিয়ে। আরবরা বলে, আমাকে তোমার ডানে রেখো, বাঁয়ে রেখো না। অর্থাৎ আমাকে সামনের লোকদের মধ্যে গুনো, পেছনের লোকদের মধ্যে নয়। এ আয়াতে কুরতুবী সব কটি উত্তর পরপর সাজান, কোনোটি বেছে নেন না। ৯০:১৯ আয়াতে তিনি বলেন কোথায় এরা মেলে: এক দল জান্নাতবাসী, অন্য দল জাহান্নামবাসী। মতভেদ নামের কারণ নিয়ে, নামটি কাদের, তা নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Meant to Frighten",
+          "bn": "ভয় জাগানো এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Then the name is said again inside a question. Al-Qurtubi says the repetition magnifies and causes wonder, as in al-haqqah, ma al-haqqah (69:1 and 69:2) and al-qari'ah, ma al-qari'ah (101:1 and 101:2). He also recalls the story of Umm Zar', which al-Bukhari (5189) has from 'A'ishah (RA), where a wife says of her husband: Malik, and what is Malik! (our translation) There the form is pure praise. Here, al-Qurtubi says, the aim is to convey how much reward awaits the right and how much punishment the left.",
+            "bn": "এরপর নামটি আবার আসে, এবার প্রশ্নের ভেতরে। কুরতুবী বলেন, এই পুনরাবৃত্তি বিষয়টিকে বিরাট করে তোলে আর বিস্ময় জাগায়। যেমন আল-হাক্কাহ, মাল হাক্কাহ (৬৯:১ ও ৬৯:২) আর আল-কারিআহ, মাল কারিআহ (১০১:১ ও ১০১:২)। তিনি উম্মু যারের কাহিনিও মনে করান, যা বুখারীতে (৫১৮৯) আয়েশা (রাঃ) থেকে এসেছে। সেখানে এক স্ত্রী স্বামীর কথা বলেন: মালিক, আর কী যে মালিক! (আমাদের অনুবাদ) ওখানে এ গড়ন খাঁটি প্রশংসার। আর এখানে, কুরতুবীর কথায়, উদ্দেশ্য হলো ডান দিকের দলের সওয়াব আর বাম দিকের দলের শাস্তি কত বেশি, তা বোঝানো।"
+          },
+          {
+            "en": "The other commentators name the effect on the listener. As-Sa'di, who called the question of 56:8 a magnifying of the right, calls this one tahwil: it makes their state terrifying. The Muyassar turns it into a cry: the people of the low rank, how evil is their state! Al-Jalalayn hears contempt for their standing, because they enter the Fire. The grammar has not moved since the verse before. Only the name has changed, and with it a question that lifted one group now presses down on another.",
+            "bn": "শ্রোতার মনে প্রশ্নটি কী করে, অন্য তাফসীরকারেরা তা বলেন। ৫৬:৮ আয়াতের প্রশ্নকে সা'দী বলেছিলেন ডান দিকের দলের মর্যাদা বাড়ানো। এটিকে তিনি বলেন তাহবীল, অর্থাৎ তাদের অবস্থাকে ভয়ংকর করে তোলা। মুয়াসসারে তা হয়ে যায় এক আর্তি: নিচু মর্যাদার মানুষ এরা, কী যে খারাপ তাদের অবস্থা! জালালাইন শোনেন তাদের অবস্থানের প্রতি তাচ্ছিল্য, কারণ তারা জাহান্নামে যাবে। আগের আয়াত থেকে বাক্যের গড়ন একচুলও নড়েনি, বদলেছে শুধু নাম। যে প্রশ্ন একটি দলকে উপরে তুলেছিল, সেই প্রশ্নই এখন আরেক দলের উপর ভার হয়ে নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Reader Holds the List",
+          "bn": "তালিকা কোনো পাঠকের হাতে নেই"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. The verse describes a group on the Day of Resurrection, and it licenses nothing against any living person or community. It names no one. It gives no reader the right to count a neighbour, a people or a land among the left. The commentaries read here give no occasion of revelation for it and apply the name to no one in this world. Who stands on which side is known to Allah, and it will be shown on the Day the surah speaks of.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি কিয়ামতের দিনের একটি দলের বর্ণনা দেয়, কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। কারও নাম এখানে নেই। কোনো প্রতিবেশী, জাতি বা দেশকে বাম দলে গোনার অধিকার সে কোনো পাঠককে দেয়নি। এখানে দেখা তাফসীরগুলোতে এর নাযিলের কোনো উপলক্ষ নেই, এ নাম তারা দুনিয়ার কারও উপর বসায়ওনি। কে কোন পাশে দাঁড়াবে, তা আল্লাহ জানেন। সূরা যে দিনের কথা বলছে, সেদিনই তা দেখা যাবে।"
+          },
+          {
+            "en": "What the Qur'an does say of this group concerns belief and conduct. At 90:19 they are those who disbelieved in Allah's signs. At 56:45 and 56:46 they lived in luxury and persisted in the great wrong. Ibn Kathir notes that the surah divides people into the same three kinds again at its end, when death comes to them, and there the third kind are the deniers who went astray (56:92). None of these verses mentions a land, a family or the hand a person writes with.",
+            "bn": "এ দল সম্পর্কে কুরআন যা বলে, তা বিশ্বাস আর আচরণ নিয়ে। ৯০:১৯ আয়াতে এরা আল্লাহর আয়াত অস্বীকারকারী। ৫৬:৪৫ ও ৫৬:৪৬ আয়াতে এরা ডুবে ছিল ভোগবিলাসে, আর অটল ছিল মহাপাপে। ইবন কাসীর মনে করিয়ে দেন, সূরার শেষে মৃত্যুর মুহূর্তে মানুষকে আবার এই তিনটি শ্রেণিতেই ভাগ করা হয়েছে। সেখানে তৃতীয় শ্রেণি হলো পথহারা অস্বীকারকারীরা (৫৬:৯২)। এসব আয়াতের কোনোটিতে দেশ, বংশ বা মানুষ কোন হাতে লেখে, তার উল্লেখ নেই।"
+          },
+          {
+            "en": "So the question comes back to the one reading it. If the left is a road, I can ask which way my steps are tending. If it is a hand, the book that will be placed in it is still open. If it is an ill omen, al-Hasan has said where such an omen is made: in a person's own deeds. All three can still be changed by someone who is alive to hear the verse. A question that frightens is a mercy when it arrives before the Day it describes.",
+            "bn": "প্রশ্নটা তাই ফিরে আসে যে পড়ছে তারই কাছে। বাম যদি হয় একটা পথ, তবে দেখতে পারি আমার পা কোন দিকে যাচ্ছে। যদি হয় একটা হাত, তবে সে হাতে যে আমলনামা আসবে তার পাতা এখনো খোলা। আর যদি হয় অশুভ, তবে সে অশুভ কোথায় তৈরি হয় হাসান তা বলে দিয়েছেন: মানুষের নিজের আমলে। যে মানুষ বেঁচে আছে আর আয়াতটি শুনছে, তার জন্য এর তিনটিই এখনো বদলানো যায়। যে দিনের কথা বলে এ প্রশ্ন ভয় দেখায়, সেই দিন আসার আগেই প্রশ্নটা কানে পৌঁছানো এক রহমত।"
+          }
+        ]
+      }
+    ]
+  },
   "56:10": {
     "sections": [
       {
