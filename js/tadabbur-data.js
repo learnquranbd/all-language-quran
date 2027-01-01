@@ -72263,6 +72263,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everything and everyone belongs to Allah, so leave the question of who is forgiven to Him, and bring Him your own sins, knowing that the verse ends on forgiveness and mercy.",
     "lessonBn": "সবকিছু ও সবাই আল্লাহর। তাই কে ক্ষমা পাবে, সে প্রশ্ন তাঁর হাতেই থাক। আপনি নিজের গুনাহ নিয়ে তাঁর কাছে যান, আর মনে রাখুন, আয়াতটি শেষ হয়েছে ক্ষমা আর দয়ার কথায়।"
+  },
+  "11:5": {
+    "reflectionEn": "A person bends forward, folds the chest inward and pulls a cloth over the head. A body can hardly be more hidden than that. The verse points at people doing exactly this in order to hide, and then points again: at that very moment, under the cloth, He knows what they keep secret and what they show. Nobody had to lift the cloth. He knows what a breast holds before it becomes a word. I have my own ways of folding: a changed subject, a cheerful voice, a screen tilted away. They may work on people. They have never worked on Him. So why do I still come to Him as if something were hidden, instead of opening it and asking for help?",
+    "reflectionBn": "মানুষ সামনে ঝুঁকে বুকটা গুটিয়ে নেয়, তারপর মাথার উপর কাপড় টেনে দেয়। একটা শরীর এর চেয়ে বেশি আর কতটুকু আড়াল হতে পারে? যারা লুকানোর জন্য ঠিক এ কাজটাই করছে, আয়াত প্রথমে তাদের দেখিয়ে দেয়। তারপর আবার ডেকে বলে, ঠিক সেই মুহূর্তে, কাপড়ের নিচেও, তারা কী গোপন রাখছে আর কী প্রকাশ করছে, তিনি জানেন। কাউকে কাপড় সরাতে হয়নি। বুকের কথা মুখে আসার আগেই তাঁর জানা। গুটিয়ে যাওয়ার কায়দা আমারও আছে। কথা ঘুরিয়ে দিই, গলায় খুশি খুশি ভাব আনি, ফোনের পর্দাটা একটু কাত করে ধরি। মানুষের কাছে হয়তো এতে কাজ হয়। তাঁর কাছে কোনো দিন হয়নি। তাহলে এখনো কেন তাঁর সামনে এমনভাবে দাঁড়াই, যেন কিছু লুকানো আছে? কেন মনটা খুলে দিয়ে সাহায্য চাই না?",
+    "pointsEn": [
+      "What am I folding over at the moment, hoping that nobody will ask about it?",
+      "When I am alone and covered from every eye, what changes in me, and what does that change say?",
+      "Is there something I have never told Allah in my own words, though He already knows it?",
+      "Do I turn away from reminders I need, so that I will not have to hear them?",
+      "When I think I can tell what is in someone else's heart, whose knowledge am I claiming?"
+    ],
+    "pointsBn": [
+      "এ মুহূর্তে কোন জিনিসটা আমি গুটিয়ে আড়াল করে রেখেছি, আর মনে মনে চাইছি কেউ যেন জিজ্ঞেস না করে?",
+      "যখন একা থাকি, কারও চোখে পড়ি না, তখন আমার মধ্যে কী বদলে যায়? সেই বদলটা আমার সম্পর্কে কী বলে?",
+      "এমন কিছু কি আছে, যা আল্লাহ জানেন, অথচ আমি কোনো দিন নিজের ভাষায় তাঁকে বলিনি?",
+      "যে উপদেশটা আমার দরকার, শুনতে হবে বলে কি তা থেকেই মুখ ফিরিয়ে রাখি?",
+      "অন্যের মনে কী আছে বুঝে ফেলেছি, এ কথা যখন ভাবি, তখন আসলে কার জানাকে নিজের বলে দাবি করছি?"
+    ],
+    "lessonEn": "You can fold yourself away from every eye, but never from the One who knows what breasts hold. So stop hiding from Him, and bring Him what is there.",
+    "lessonBn": "সবার চোখ থেকে নিজেকে আড়াল করা যায়, কিন্তু বুকের ভেতরের কথা যিনি জানেন, তাঁর থেকে যায় না। তাই তাঁর কাছ থেকে লুকানো ছাড়ুন, মনে যা আছে তা নিয়ে তাঁর কাছেই আসুন।"
   }
 };
 

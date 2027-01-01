@@ -467,6 +467,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Return, the Hiding Place",
+          "bn": "ফেরার কথার পর লুকানোর কথা"
+        },
+        "p": [
+          {
+            "en": "The verse before this one closed a speech: to Allah is your return, and He is able over all things (11:4). Now the speech is over and a picture takes its place. Some people are bending over themselves in order to hide. Ma'arif al-Qur'an reads the verse as a refutation of what hypocrites and disbelievers were doing, people whose hearts burned with enmity while they kept a cool front and supposed that no one would find out.",
+            "bn": "আগের আয়াতে একটা ভাষণ শেষ হয়েছে এই কথায়: তোমাদের ফেরা আল্লাহরই কাছে, আর তিনি সব কিছুর উপর ক্ষমতাবান (১১:৪)। ভাষণ থামতেই সামনে আসে একটা দৃশ্য। কিছু মানুষ লুকানোর জন্য নিজের উপরেই ঝুঁকে পড়ছে। মাআরিফুল কুরআনের মতে, মুনাফিক ও কাফিররা যা করছিল, এ আয়াত তারই খণ্ডন। তাদের ভেতরে শত্রুতা জ্বলত, বাইরে তারা শান্ত ভাব ধরে রাখত, আর ভাবত কেউ টের পাবে না।"
+          },
+          {
+            "en": "The Arabic calls for attention twice. Ala innahum yathnuna sudurahum li-yastakhfu minhu: look, they fold their breasts to hide from Him. Then again, ala hina yastaghshuna thiyabahum: look, at the time they wrap themselves in their garments, He knows what they conceal and what they declare. The first call shows us the people. The second shows us what they left out of their plan. Nothing is said of anyone catching them; the answer to the hiding is simply that He knows.",
+            "bn": "আরবিতে দুইবার ডেকে মনোযোগ চাওয়া হয়েছে। আলা ইন্নাহুম ইয়াসনূনা সুদূরাহুম লিইয়াসতাখফূ মিনহু: দেখো, তারা তাঁর কাছ থেকে লুকাতে বুক ভাঁজ করে। তারপর আবার, আলা হীনা ইয়াসতাগশূনা সিয়াবাহুম: দেখো, যখন তারা কাপড়ে নিজেদের জড়িয়ে নেয়, তখনও তিনি জানেন তারা কী গোপন করে আর কী প্রকাশ করে। প্রথম ডাকে মানুষগুলোকে দেখা যায়। দ্বিতীয় ডাকে দেখা যায়, হিসাবে তারা কী বাদ দিয়েছিল। কেউ তাদের হাতেনাতে ধরেছে, এমন কোনো কথা মাঝখানে নেই। লুকানোর জবাব একটাই: তিনি জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cloth Folded, a Rein Turned",
+          "bn": "কাপড়ের ভাঁজ, লাগামের মোড়"
+        },
+        "p": [
+          {
+            "en": "What does it mean to fold a breast? Some of the explanations stay with the body. At-Tabari's own wording is that they bend their breasts and keep covered what is in them. As-Sa'di says they incline them, so that the breast itself might stand as a screen between Allah's knowledge and their condition. Al-Baghawi passes on, without a name, the sense of bending something over, and adds that the folding of a garment comes from the same word.",
+            "bn": "বুক ভাঁজ করা মানে কী? কিছু ব্যাখ্যা শরীরের ভঙ্গিতেই থাকে। তাবারীর নিজের কথায়, তারা বুক বাঁকিয়ে নেয় আর ভেতরে যা আছে তা ঢেকে রাখে। সা'দী বলেন, তারা বুক কাত করে, যাতে আল্লাহর জানা আর তাদের অবস্থার মাঝখানে বুকটাই পর্দা হয়ে দাঁড়ায়। বাগাভী কারও নাম না নিয়ে আরেকটি অর্থ আনেন: কোনো কিছু বাঁকিয়ে মুড়ে ফেলা। কাপড় ভাঁজ করার কথাটাও আসে এ শব্দ থেকেই।"
+          },
+          {
+            "en": "Others hear a movement of the heart. In al-Baghawi, as-Suddi explains it as turning away with their hearts, from the way an Arab says he has turned his horse's rein. Al-Qurtubi has them folding their breasts over enmity towards the Muslims, and he notes that the phrase leaves that last part unsaid. The Muyassar puts it without any image: they harbour disbelief in their breasts. So the same few words can describe a bent back, a heart steered elsewhere, or a grudge wrapped up and put away.",
+            "bn": "অন্যরা এতে মনের নড়াচড়া দেখেন। বাগাভীর কিতাবে সুদ্দীর ব্যাখ্যা হলো, তারা মন থেকে মুখ ফিরিয়ে নেয়। আরবরা যেমন বলে, আমি ঘোড়ার লাগাম ঘুরিয়ে দিলাম। কুরতুবীর মতে, মুসলিমদের প্রতি শত্রুতাকে ভেতরে রেখে তারা বুক ভাঁজ করে, আর এই শেষ কথাটা বাক্যে উহ্য আছে। মুয়াসসার কোনো ছবি না এঁকে সোজা বলে: তারা বুকের ভেতর কুফর পুষে রাখে। তাই অল্প কয়টি শব্দে কখনো দেখা যায় বাঁকানো পিঠ, কখনো অন্য দিকে ঘোরানো মন, কখনো মুড়িয়ে তুলে রাখা বিদ্বেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Several Answers to Who and Why",
+          "bn": "কারা, কেন: জবাব অনেক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says that the early interpreters differed over the meaning, and he lines up their answers. 'Abdullah ibn Shaddad speaks of the hypocrites: when one of them passed the Messenger of Allah ﷺ, he would fold his breast, lower his head and draw his garment over himself so that the Prophet ﷺ would not see him. Al-Qurtubi, passing on the same sense, adds the reason: so that he would not be seen and then called to faith.",
+            "bn": "তাবারী জানান, আয়াতটির অর্থ নিয়ে আগের যুগের ব্যাখ্যাকারদের মধ্যে মতভেদ আছে। তারপর জবাবগুলো একে একে সাজান। আবদুল্লাহ ইবন শাদ্দাদ বলেন মুনাফিকদের কথা। তাদের কেউ আল্লাহর রাসূল ﷺ-এর পাশ দিয়ে গেলে বুক গুটিয়ে, মাথা নিচু করে, গায়ের কাপড় টেনে নিজেকে ঢাকত, যেন নবী ﷺ তাকে দেখতে না পান। কুরতুবী একই অর্থের কথা এনে কারণটাও বলেন: দেখে ফেললে তিনি তাকে ঈমানের দিকে ডাকবেন, সে এটাই এড়াতে চাইত।"
+          },
+          {
+            "en": "Mujahid looks inward: they did it out of doubt and wavering about the truth, to hide from Allah if they could. Al-Hasan puts it down to their ignorance of Him. Qatada says they bent their breasts so as not to hear the Book of Allah. Ibn Zayd hears a whispered conversation: this is when they confide among themselves. Others, whom at-Tabari does not name, say Allah was telling His Prophet ﷺ about hypocrites who hid hatred of him and showed him love.",
+            "bn": "মুজাহিদ তাকান ভেতরের দিকে: সত্য নিয়ে সন্দেহ আর দোটানা থেকে তারা এমন করত, পারলে আল্লাহর কাছ থেকেই লুকাত। হাসান বসরীর মতে, আল্লাহকে না চেনাই এর কারণ। কাতাদা বলেন, আল্লাহর কিতাব যেন কানে না যায়, সেজন্য তারা বুক বাঁকাত। ইবন যায়েদ এখানে কানাকানি শোনেন: এটা তাদের নিজেদের মধ্যে গোপনে কথা বলার সময়। আরেক দলের নাম তাবারী বলেননি। তাদের মতে, আল্লাহ তাঁর নবী ﷺ-কে এমন মুনাফিকদের খবর দিচ্ছেন, যারা তাঁর প্রতি বিদ্বেষ লুকিয়ে ভালোবাসা দেখাত।"
+          },
+          {
+            "en": "Two more scenes come without a name attached. In al-Baghawi, a disbeliever goes into his house, lets down the curtain, bends his back, covers himself with his garment and says: does Allah know what is in my heart? In al-Qurtubi, hypocrites say that once they have locked their doors, wrapped themselves in their garments and folded their breasts over enmity to Muhammad ﷺ, who will know about them? At-Tabari himself prefers the view that they acted from ignorance of Allah.",
+            "bn": "আরও দুটি দৃশ্য আছে, কার বর্ণনা তা বলা নেই। বাগাভীর কিতাবে এক কাফির ঘরে ঢোকে, পর্দা নামায়, পিঠ বাঁকায়, কাপড়ে নিজেকে ঢাকে। তারপর বলে, আমার মনে কী আছে আল্লাহ কি জানেন? কুরতুবীর কিতাবে মুনাফিকেরা বলে, দরজায় তালা দিলাম, কাপড় মুড়ি দিলাম, মুহাম্মাদ ﷺ-এর প্রতি শত্রুতা নিয়ে বুক ভাঁজ করে রাখলাম, এবার আমাদের কথা জানবে কে? তাবারীর নিজের পছন্দ এই মত যে, আল্লাহকে না চেনার কারণেই তারা এমন করত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn 'Abbas, in Several Reports",
+          "bn": "ইবন আব্বাসের একাধিক বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "One name stands behind several more answers. In Sahih al-Bukhari (4681), Ibn 'Abbas (RA) is asked about the verse and speaks of people who were shy of being uncovered beneath the open sky when they relieved themselves or were with their wives. It came down, he says, about them. The next report (4682) says the same more briefly. Both give it with another way of reading the verb, so it is not offered here as a gloss on the exact words of the mushaf. These are the words of Ibn 'Abbas (RA), not of the Prophet ﷺ, and the commentaries read here attach no hadith of his to the verse.",
+            "bn": "আরও কয়েকটি জবাবের পেছনে আছে একটিই নাম। সহীহ বুখারীতে (৪৬৮১) ইবন আব্বাস (রাঃ)-কে আয়াতটির কথা জিজ্ঞেস করা হলে তিনি কিছু লাজুক মানুষের কথা বলেন। প্রাকৃতিক প্রয়োজনে বা স্ত্রীর কাছে থাকার সময় খোলা আকাশের নিচে অনাবৃত হতে তাঁদের লজ্জা লাগত। তিনি বলেন, আয়াতটি তাঁদের ব্যাপারেই নাজিল হয়েছে। পরের বর্ণনায় (৪৬৮২) একই ব্যাখ্যা আরও সংক্ষেপে আছে। দুটি বর্ণনাতেই ব্যাখ্যাটি এসেছে ক্রিয়াটির অন্য এক পাঠের সঙ্গে। তাই মুসহাফে শব্দগুলো ঠিক যেভাবে আছে, এখানে একে সেগুলোর ব্যাখ্যা বলে ধরা হচ্ছে না। কথাগুলো ইবন আব্বাস (রাঃ)-এর, নবী ﷺ-এর নয়। এখানে দেখা তাফসীরগুলো আয়াতটির সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি।"
+          },
+          {
+            "en": "Al-Baghawi reports something quite different from him: that the verse came down about al-Akhnas ibn Shariq. The report describes a man of pleasant speech who met the Messenger of Allah ﷺ with what he liked and kept in his heart what he disliked. Al-Baghawi gives no chain for it. The same man is named in reports about 2:204, and this page adds no judgement about him. Ibn Kathir brings yet another answer from Ibn 'Abbas (RA): what is meant is doubt about Allah and the doing of bad deeds. At-Tabari has this too, with that other reading.",
+            "bn": "বাগাভী তাঁর থেকে একেবারে অন্য কথা আনেন। আয়াতটি আখনাস ইবন শারীকের ব্যাপারে নাজিল হয়েছে। বর্ণনাটিতে এমন এক মিষ্টভাষী লোকের কথা আছে, যে আল্লাহর রাসূল ﷺ-এর সামনে তাঁর পছন্দের কথা বলত, আর মনে রাখত যা তিনি অপছন্দ করেন। বাগাভী এ কথার কোনো সনদ দেননি। ২:২০৪ আয়াতের বর্ণনাতেও এই লোকের নাম আসে, তার সম্পর্কে এ লেখা নিজে কোনো রায় দিচ্ছে না। ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে আরও একটি জবাব আনেন: এখানে উদ্দেশ্য আল্লাহ সম্পর্কে সন্দেহ আর মন্দ কাজ করা। তাবারীও এটি এনেছেন, সেই অন্য পাঠের সঙ্গেই।"
+          },
+          {
+            "en": "So shy people, a pleasant-spoken man and doubters all stand under one name, and the commentators pass the reports on without forcing them into one. Al-Qurtubi also relays, as something said, that some Muslims used to make it an act of devotion to keep their bodies covered beneath the sky, and that Allah made clear where devotion lies: in the belief their hearts hold, and in the word and deed they show. In that telling the people are believers, and the verse turns their care from the cloth to the heart.",
+            "bn": "তাহলে একই নামের নিচে আছে লাজুক মানুষ, মিষ্টভাষী এক লোক, আবার সন্দেহে ভোগা মানুষও। তাফসীরকারেরা বর্ণনাগুলো পৌঁছে দিয়েছেন, জোর করে এক করেননি। কুরতুবী আরেকটি কথা আনেন, কার কথা তা না বলে। কিছু মুসলিম আকাশের নিচে শরীর ঢেকে রাখাকেই ইবাদত মনে করতেন। আল্লাহ তখন পরিষ্কার করে দিলেন আসল ইবাদত কোথায়: অন্তরে রাখা বিশ্বাসে, আর প্রকাশ করা কথা ও কাজে। এ বর্ণনায় মানুষগুলো মুমিন। আয়াত তাঁদের মনোযোগ কাপড় থেকে অন্তরের দিকে ফিরিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Him, or From the Messenger",
+          "bn": "কার কাছ থেকে লুকানো"
+        },
+        "p": [
+          {
+            "en": "Everything turns on one small word, minhu, from him. From whom? Al-Baghawi explains it as from the Messenger of Allah ﷺ, which fits Ibn Shaddad's picture of a man bending low as he passes. He then gives Mujahid's reading beside it: from Allah, if they could. Al-Qurtubi also sets both down, from Muhammad ﷺ or from Allah. As-Sa'di takes the first meaning as hiding from Allah, then allows that the verse may describe people who bent over at the sight of the Messenger ﷺ.",
+            "bn": "সব কিছু ঘোরে একটা ছোট শব্দকে ঘিরে, মিনহু, মানে তাঁর কাছ থেকে। কার কাছ থেকে? বাগাভীর ব্যাখ্যা, আল্লাহর রাসূল ﷺ-এর কাছ থেকে। পাশ দিয়ে যাওয়ার সময় নিচু হয়ে যাওয়া লোকের যে ছবি ইবন শাদ্দাদ আঁকেন, তার সঙ্গে এটা মেলে। পাশেই তিনি মুজাহিদের মত রাখেন: পারলে আল্লাহর কাছ থেকে। কুরতুবীও দুটোই লেখেন, মুহাম্মাদ ﷺ-এর কাছ থেকে অথবা আল্লাহর কাছ থেকে। সা'দী প্রথমে আল্লাহর কাছ থেকে লুকানোর অর্থ নেন। তারপর বলেন, এমন লোকের কথাও হতে পারে, যারা রাসূল ﷺ-কে দেখলেই কুঁজো হয়ে যেত।"
+          },
+          {
+            "en": "Two commentators prefer to read it as Allah, and say why. At-Tabari says Muhammad ﷺ has not been mentioned before this point, while the sentence stands in the middle of speech about Allah, so the pronoun belongs more fittingly to Him. Ibn Kathir also calls Allah the more fitting reference, and his reason comes from what follows: when they wrap themselves in their garments, He knows what they conceal and what they declare. Whichever is followed, the second half of the verse is the same. A person who succeeded in hiding from the Messenger ﷺ was still in full view of Allah, who sent him.",
+            "bn": "দুজন তাফসীরকার আল্লাহর দিকটাকেই এগিয়ে রাখেন, কারণও বলেন। তাবারী বলেন, এর আগে মুহাম্মাদ ﷺ-এর উল্লেখ আসেনি, অথচ বাক্যটি আছে আল্লাহর আলোচনার মাঝখানে। তাই সর্বনামটি আল্লাহর দিকে ফেরাই বেশি মানানসই। ইবন কাসীরও আল্লাহর দিকে ফেরানোকে বেশি উপযুক্ত বলেন। তাঁর যুক্তি আসে পরের কথা থেকে: তারা যখন কাপড়ে নিজেদের জড়ায়, তখনও তিনি জানেন তারা কী গোপন করে আর কী প্রকাশ করে। যে মতই ধরা হোক, আয়াতের দ্বিতীয় অংশ বদলায় না। রাসূল ﷺ-এর চোখ যে এড়াতে পেরেছে, তাঁকে যিনি পাঠিয়েছেন তাঁর সামনে সে তখনও পুরোপুরি খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "As Hidden as a Person Gets",
+          "bn": "মানুষ যতটা আড়াল হতে পারে"
+        },
+        "p": [
+          {
+            "en": "Yastaghshuna thiyabahum: they wrap themselves in their garments. Al-Bukhari records from Ibn 'Abbas (RA) that they cover their heads (4683), and at-Tabari has the same from him. The Muyassar speaks of covering their bodies. Al-Hasan places the scene in the dark of night, deep inside their houses, and Ibn Kathir at the hour when they lie down to sleep. Each of these adds a layer: cloth, then walls, then darkness. At-Tabari points to the same verb in 71:7, where the people of Nuh (AS) cover themselves from his call.",
+            "bn": "ইয়াসতাগশূনা সিয়াবাহুম: তারা কাপড়ে নিজেদের জড়িয়ে নেয়। বুখারী ইবন আব্বাস (রাঃ) থেকে আনেন, এর মানে তারা মাথা ঢেকে নেয় (৪৬৮৩)। তাবারীও তাঁর থেকে একই কথা আনেন। মুয়াসসার বলে শরীর ঢাকার কথা। হাসান বসরীর ব্যাখ্যায় সময়টা রাতের অন্ধকার, জায়গাটা ঘরের একেবারে ভেতরে। ইবন কাসীরের মতে, এ হলো ঘুমাতে যাওয়ার সময়। একেকটা কথায় আড়াল একেক পরত বাড়ে: কাপড়, তারপর দেয়াল, তারপর অন্ধকার। তাবারী একই ক্রিয়া দেখান ৭১:৭ আয়াতে, যেখানে নূহ (আঃ)-এর জাতি তাঁর ডাক এড়াতে নিজেদের ঢেকে নেয়।"
+          },
+          {
+            "en": "Qatada draws the conclusion from the posture itself. A human being is never more hidden, he says, than when he bends his breast, wraps himself in his garment and keeps his concern inside himself, and even that is not hidden from Allah. At-Tabari adds the other side: whether they were wrapped in cloth or standing out in the open, their secret and public affairs were equally known to Him. The cloth changes what a neighbour can see, and nothing in what Allah knows. On the pair conceal and declare, see the reflection on 2:77.",
+            "bn": "কাতাদা ভঙ্গিটা থেকেই সিদ্ধান্তে পৌঁছান। তিনি বলেন, মানুষ সবচেয়ে বেশি আড়ালে থাকে তখন, যখন সে বুক বাঁকিয়ে নেয়, কাপড়ে নিজেকে জড়ায়, আর ভাবনাটা মনেই চেপে রাখে। সেটাও আল্লাহর কাছে গোপন থাকে না। তাবারী উল্টো দিকটাও বলেন: কাপড়ে জড়ানো থাকুক বা খোলা ময়দানে দাঁড়িয়ে থাকুক, তাদের গোপন আর প্রকাশ্য সবই তাঁর সমান জানা। কাপড় শুধু প্রতিবেশীর দেখাটা আটকায়। আল্লাহর জানায় তাতে কিছুই কমে না। গোপন করা আর প্রকাশ করা, এ দুটি শব্দের কথা আছে ২:৭৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Thought Is Spoken",
+          "bn": "কথাটা মুখে আসার আগেই"
+        },
+        "p": [
+          {
+            "en": "Innahu 'alimun bi-dhati s-sudur: He is fully knowing of what the breasts hold. The verse began with breasts being folded and it ends inside them. As-Sa'di sees a step upward here. Allah knows their hidden words and acts, and the open ones; and what goes further than that, He knows the intentions, whisperings and thoughts they have never uttered, neither secretly nor aloud. How then, he asks them, could your condition be hidden from Him when you fold your breasts to hide?",
+            "bn": "ইন্নাহূ আলীমুন বিযাতিস সুদূর: বুকের ভেতরে যা আছে, তিনি তা পুরোপুরি জানেন। আয়াত শুরু হয়েছিল বুক ভাঁজ করা দিয়ে, শেষ হলো সেই বুকের ভেতরে গিয়ে। সা'দী এখানে এক ধাপ উপরে ওঠা দেখেন। তাদের গোপন কথা ও কাজ আল্লাহ জানেন, প্রকাশ্যগুলোও জানেন। এর চেয়েও বড় কথা, যে ইচ্ছা, কুমন্ত্রণা আর ভাবনা তারা চুপিচুপি বা জোরে কোনোভাবেই মুখে আনেনি, তিনি তা-ও জানেন। সা'দী তাদের প্রশ্ন করেন, তাহলে লুকানোর জন্য বুক ভাঁজ করলে তোমাদের অবস্থা তাঁর কাছে গোপন থাকবে কীভাবে?"
+          },
+          {
+            "en": "At-Tabari widens the circle from these people to all creatures. Allah knows everything their breasts have hidden, he writes, faith and disbelief, truth and falsehood, good and evil, and also what they will come to hide but have not hidden yet. The list has good things in it as well as bad. The same closing words, knowing of what the breasts hold, come twelve times in the Qur'an, among them 3:119, 64:4 and 67:13. In 67:13 they answer people who are told to keep their speech secret or say it aloud, as they please.",
+            "bn": "তাবারী কথাটা এই লোকগুলো থেকে ছড়িয়ে দেন গোটা সৃষ্টির দিকে। তিনি লেখেন, তাদের বুক যা কিছু লুকিয়েছে, আল্লাহ সব জানেন: ঈমান ও কুফর, হক ও বাতিল, ভালো ও মন্দ। যা তারা এখনো লুকায়নি, পরে লুকাবে, তা-ও জানেন। এ তালিকায় শুধু মন্দ নেই, ভালোও আছে। বুকের ভেতরের কথা তিনি জানেন, এই শেষ কথাটুকু কুরআনে ১২ বার এসেছে। তার মধ্যে আছে ৩:১১৯, ৬৪:৪ ও ৬৭:১৩। ৬৭:১৩ আয়াতে এটি তাদের জবাব, যাদের বলা হয়েছে, তোমরা কথা গোপনে বলো বা জোরে বলো।"
+          },
+          {
+            "en": "Ibn Kathir pauses here over an old poem. Zuhayr ibn Abi Sulma, a poet from before Islam, had said: \"Do not conceal from Allah what is in your souls, so that it may stay hidden; whatever is concealed from Allah, He knows\" (our translation). The next line says it is put off, written in a book and stored for a day of reckoning, or else repaid early. Ibn Kathir remarks that this man of the age of ignorance acknowledged a Maker who knows every particular, and a return, a recompense and a written record of deeds.",
+            "bn": "এখানে ইবন কাসীর একটু থামেন পুরোনো এক কবিতার কাছে। ইসলাম আসার আগের কবি যুহাইর ইবন আবী সুলমা বলেছিলেন: \"তোমাদের মনে যা আছে, গোপন থাকবে ভেবে আল্লাহর কাছে তা লুকিয়ো না; আল্লাহর কাছে যা-ই লুকানো হোক, তিনি জানেন\" (আমাদের অনুবাদ)। পরের পঙ্‌ক্তিতে আছে, তা পিছিয়ে দেওয়া হয়, কিতাবে লিখে হিসাবের দিনের জন্য জমা রাখা হয়, নয়তো আগেই তার শোধ নেওয়া হয়। ইবন কাসীর বলেন, জাহেলি যুগের এই কবিও মেনেছিলেন, একজন স্রষ্টা আছেন যিনি প্রতিটি খুঁটিনাটি জানেন। মেনেছিলেন ফিরে যাওয়া, প্রতিদান আর আমল লিখে রাখার কথাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your Own Breast, Nobody Else's",
+          "bn": "নিজের বুক, অন্যের নয়"
+        },
+        "p": [
+          {
+            "en": "The verse describes what certain people did when the Qur'an was coming down, and the accounts differ even about who they were. It licenses nothing against any living person or community. A lowered head, a covered face, a silence or a shy manner proves nothing about what someone believes, and nobody may call a neighbour a hypocrite on the strength of it. The knowledge of what breasts hold is ascribed here to Allah. Anyone who claims it over another person has taken up something that was never given to him.",
+            "bn": "কুরআন নাজিলের সময় কিছু মানুষ যা করেছিল, আয়াতটি তারই বর্ণনা। তারা কারা ছিল, তা নিয়েও বর্ণনা এক নয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। নিচু করা মাথা, ঢাকা মুখ, চুপ থাকা বা লাজুক স্বভাব দেখে কারও বিশ্বাস সম্পর্কে কিছুই প্রমাণ হয় না। এসব দেখে প্রতিবেশীকে মুনাফিক বলার অধিকার কারও নেই। বুকের ভেতরের কথা জানার গুণ এখানে আল্লাহর। অন্যের বেলায় যে তা দাবি করে, সে এমন জিনিস হাতে নেয় যা তাকে কখনো দেওয়া হয়নি।"
+          },
+          {
+            "en": "At-Tabari ends by turning to his readers. Beware, he says, that your Lord should look upon you while you are harbouring in your breasts doubt about anything of His oneness, His command or His prohibition, and that you perish through holding to it. He does not ask them to search anyone else. His warning sends each reader back to one place only, and it is the place the people in the verse were trying to cover. A doubt that is folded away stays where it is. A doubt that is brought out can be asked about, studied and prayed over.",
+            "bn": "শেষে তাবারী ফেরেন তাঁর পাঠকদের দিকে। তিনি বলেন, সাবধান, তোমাদের রব যেন তোমাদের এমন অবস্থায় না দেখেন যে, তাঁর একত্ব, আদেশ বা নিষেধের কোনো কিছু নিয়ে বুকে সন্দেহ পুষে রেখেছ, আর তা আঁকড়ে থেকেই ধ্বংস হয়ে যাও। অন্য কারও ভেতরটা খুঁজে দেখতে তিনি বলেননি। এ সতর্কবাণী প্রত্যেক পাঠককে একটা জায়গাতেই ফেরত পাঠায়, আয়াতের মানুষগুলো যে জায়গাটা ঢাকতে চাইছিল। সন্দেহ ভাঁজ করে রাখলে যেখানে ছিল সেখানেই থাকে। বের করে আনলে তা নিয়ে প্রশ্ন করা যায়, পড়াশোনা করা যায়, দোয়াও করা যায়।"
+          },
+          {
+            "en": "There is relief in this too, because at-Tabari's list begins with faith. The good intention no one noticed and the grief that never found words are known as surely as the grudge. So a practical step follows. Tonight, when the lights are out and the blanket is pulled up, at the very hour Ibn Kathir describes, name to Allah the one thing you have been folding over. You will be telling Him nothing new. You will only have stopped hiding from the One who knew, and who in 11:3 had already invited His servants to seek forgiveness and turn back.",
+            "bn": "এতে স্বস্তিও আছে, কারণ তাবারীর তালিকা শুরু হয় ঈমান দিয়ে। মনের বিদ্বেষ যেমন জানা, তেমনি জানা সেই ভালো নিয়তও, যা কারও চোখে পড়েনি। জানা সেই কষ্টও, যার ভাষা খুঁজে পাওয়া যায়নি। তাই একটা কাজ করা যায়। আজ রাতে বাতি নিভিয়ে কাঁথা টেনে শোয়ার পর, ঠিক যে সময়টার কথা ইবন কাসীর বলেছেন, যে জিনিসটা এতদিন ভাঁজ করে রেখেছেন, আল্লাহকে সেটার নাম ধরে বলুন। তাঁকে নতুন কিছু জানানো হবে না। শুধু লুকানোটা বন্ধ হবে তাঁর কাছ থেকে, যিনি আগেই জানতেন, আর ১১:৩ আয়াতে বান্দাদের ক্ষমা চাইতে ও ফিরে আসতে আগেই ডেকেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "11:6": {
     "sections": [
       {
