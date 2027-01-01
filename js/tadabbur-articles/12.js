@@ -1675,6 +1675,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:15": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nine Words, Then Eight",
+          "bn": "নয় শব্দ, তারপর আট"
+        },
+        "p": [
+          {
+            "en": "The verse has seventeen Arabic words, and they fall into two parts. The first nine belong to the brothers: fa-lamma dhahabu bihi wa-ajma'u an yaj'aluhu fi ghayabati l-jubb, so when they took him away and agreed to put him in the depth of the well. The last eight belong to Allah: wa-awhayna ilayhi la-tunabbi'annahum bi-amrihim hadha wa-hum la yash'urun, and We revealed to him: you will surely tell them of this affair of theirs, while they do not perceive.",
+            "bn": "আয়াতে আরবি শব্দ সতেরোটি, আর তা দুই ভাগে পড়ে। প্রথম নয়টি ভাইদের কথা: ফালাম্মা যাহাবূ বিহী ওয়া আজমাঊ আইঁ ইয়াজআলূহু ফী গায়াবাতিল জুব্ব, অর্থাৎ যখন তারা তাকে নিয়ে গেল আর কূপের গভীরে ফেলতে একমত হলো। শেষ আটটি আল্লাহর কথা: ওয়া আওহাইনা ইলাইহি লাতুনাব্বিআন্নাহুম বিআমরিহিম হাযা ওয়া হুম লা ইয়াশউরূন। আর আমি তার কাছে ওহী পাঠালাম: তুমি অবশ্যই তাদেরকে তাদের এ কাজের কথা জানাবে, অথচ তারা টের পাবে না।"
+          },
+          {
+            "en": "Nothing stands between the two parts. The subject is they, and then it is We. What led here has its own reflections, at 12:10, 12:13 and 12:14, and so does what follows, the return at nightfall in 12:16 and the shirt in 12:18. Here the subject is the seventeen words themselves. No commentary read here gives an occasion of revelation for them.",
+            "bn": "দুই ভাগের মাঝখানে আর কিছু নেই। প্রথমে কর্তা 'তারা', তারপরই 'আমি'। এ পর্যন্ত যা ঘটেছে, তার আলাদা আলোচনা আছে ১২:১০, ১২:১৩ ও ১২:১৪ আয়াতে। পরের ঘটনারও আছে: ১২:১৬ আয়াতে রাতে ঘরে ফেরা, ১২:১৮ আয়াতে জামা। এখানে আলোচনা এই সতেরো শব্দ নিয়েই। এখানে পড়া কোনো তাফসীর এ আয়াত নাযিলের আলাদা কোনো উপলক্ষ জানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not One Brother Left Out",
+          "bn": "কোনো ভাই বাদ ছিল না"
+        },
+        "p": [
+          {
+            "en": "Ajma'u is the word for the brothers' decision. At-Tabari explains it as their view coming together and their resolving on it, and al-Baghawi as they resolved. Ibn Kathir hears weight in it. This, he says, magnifies what they did, for they agreed, all of them, on throwing him to the bottom of that well, when they had taken him from his father with a show of honour and good cheer. As-Sa'di adds that they had the power to do what they had agreed on, and they carried it out and threw him in.",
+            "bn": "ভাইদের সিদ্ধান্তের জন্য শব্দটি হলো আজমাঊ। তাবারী এর অর্থ করেন, তাদের মত এক হলো আর তারা তা করার সংকল্প করল। বাগাভীও বলেন, তারা সংকল্প করল। ইবন কাসীর শব্দটিতে ভার টের পান। তাঁর কথায়, এতে তাদের কাজটাকে গুরুতর করে দেখানো হয়েছে, কারণ তাঁকে কূপের তলায় ফেলতে তারা সবাই একমত হয়েছিল। অথচ বাবার কাছ থেকে তাঁকে নিয়েছিল সম্মান আর হাসিখুশি দেখিয়ে। সা'দী যোগ করেন, যা ঠিক করেছিল তা করার ক্ষমতা তাদের ছিল। তারা সেটাই করল, তাঁকে কূপে ফেলে দিল।"
+          },
+          {
+            "en": "The revelation then calls it amrihim hadha, this affair of theirs. At-Tabari glosses it: this deed of theirs which they did to you. No word of the verse lays any part of it on Yusuf (AS). On the brothers' own rank the scholars differ, as the reflection on 12:10 sets out, and no verdict is given here. They confess in 12:91 and ask for forgiveness in 12:97. The verse describes one act in one family, and it licenses nothing against any living person, family or people.",
+            "bn": "ওহী এরপর কাজটির নাম দেয় আমরিহিম হাযা, তাদের এই কাজ। তাবারীর ব্যাখ্যা: তাদের এই কাজ, যা তারা তোমার সঙ্গে করেছে। আয়াতের একটি শব্দও এর কোনো অংশ ইউসুফ (আঃ)-এর উপর চাপায় না। ভাইদের মর্যাদা নিয়ে আলেমদের মতভেদ আছে, ১২:১০ আয়াতের আলোচনায় তা বলা হয়েছে। এখানে কোনো রায় দেওয়া হচ্ছে না। ১২:৯১ আয়াতে তারা দোষ মেনে নেয়, ১২:৯৭ আয়াতে ক্ষমা চায়। আয়াতটি এক পরিবারের একটি ঘটনার বর্ণনা দেয়। আজকের কোনো মানুষ, পরিবার বা জাতির বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A 'When' Missing Its 'Then'",
+          "bn": "'যখন' আছে, 'তখন' কোথায়?"
+        },
+        "p": [
+          {
+            "en": "The verse opens with lamma, when, and a listener waits to hear what happened then. At-Tabari finds the answer at once, in wa-ajma'u: when they took him away, they agreed. The waw, he says, has entered the answer, as in a line of Imru' al-Qays. Al-Baghawi finds it later, in wa-awhayna. The waw is extra, he says, and the sense is: We revealed to him. His parallel is 37:103 and 37:104, where the call to Ibrahim (AS) comes after just such a when.",
+            "bn": "আয়াত শুরু হয় লাম্মা দিয়ে, মানে 'যখন'। শ্রোতা তাই অপেক্ষা করে, তখন কী হলো? তাবারী উত্তর পান সঙ্গে সঙ্গেই, ওয়া আজমাঊ শব্দে: যখন তাকে নিয়ে গেল, তখন তারা একমত হলো। তিনি বলেন, জবাবের শুরুতে এখানে একটা 'ওয়াও' ঢুকেছে, যেমন ইমরুল কায়েসের একটি পঙ্‌ক্তিতে। বাগাভী উত্তর পান আরও পরে, ওয়া আওহাইনা শব্দে। তাঁর মতে 'ওয়াও' এখানে অতিরিক্ত, অর্থ হলো: আমি তার কাছে ওহী পাঠালাম। তাঁর নজির ৩৭:১০৩ ও ৩৭:১০৪, যেখানে এমনই এক 'যখন'-এর পরে ইবরাহীম (আঃ)-কে ডাকা হয়।"
+          },
+          {
+            "en": "Al-Qurtubi lists more. The answer may be left unsaid: when they took him and agreed on casting him in, their trial became grave. It may be their own speech in 12:17. The Basran grammarians supply they put him in it; the Kufans, like al-Baghawi, take We revealed as the answer, and 11:40 and 39:73 are cited beside it. None is ruled out here. Whichever is chosen, the verse names the agreement and it names the revelation. The fall itself it never describes.",
+            "bn": "কুরতুবী আরও কয়েকটি মত জানান। উত্তরটা হয়তো উহ্য: যখন তারা তাকে নিয়ে গেল আর কূপে ফেলতে একমত হলো, তখন তাদের ফিতনা গুরুতর হয়ে উঠল। অথবা উত্তর হলো ১২:১৭ আয়াতে তাদের নিজেদের কথা। বসরার ব্যাকরণবিদেরা ধরে নেন 'তারা তাকে সেখানে ফেলল'। কুফার ব্যাকরণবিদেরা বাগাভীর মতোই 'আমি ওহী পাঠালাম' কথাটিকে জবাব ধরেন, আর পাশে আনা হয় ১১:৪০ ও ৩৯:৭৩। এখানে কোনোটিই বাতিল করা হচ্ছে না। তবে যেটিই নেওয়া হোক, আয়াতে একমত হওয়ার কথা আছে, ওহীর কথা আছে। পড়ে যাওয়ার মুহূর্তটার কোনো বর্ণনা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angel, Dream or Inspiration?",
+          "bn": "ফেরেশতা, স্বপ্ন, নাকি ইলহাম?"
+        },
+        "p": [
+          {
+            "en": "To whom was it revealed? At-Tabari, Ibn Kathir, al-Baghawi and al-Muyassar all say to Yusuf (AS). Al-Qurtubi also records, under it is said, that the pronoun means Ya'qub (AS), who was told what they had done to Yusuf; he places it last and adds that Allah knows best. On the common reading he calls the phrase a proof that Yusuf was a prophet at that time. He reports al-Hasan, Mujahid, ad-Dahhak and Qatada saying that Allah gave him prophethood while he was in the well, on a stone above the water.",
+            "bn": "ওহীটা কার কাছে এল? তাবারী, ইবন কাসীর, বাগাভী ও মুয়াসসার সবাই বলেন, ইউসুফ (আঃ)-এর কাছে। কুরতুবী 'বলা হয়' বলে আরেকটি কথাও লিখে রাখেন: সর্বনামটি ইয়াকুব (আঃ)-এর, ইউসুফের সঙ্গে তারা কী করেছে তা তাঁকে জানানো হয়েছিল। এ মত তিনি আনেন সবার শেষে, আর বলেন আল্লাহই ভালো জানেন। প্রচলিত অর্থ ধরে তিনি বলেন, ইউসুফ যে তখন নবী ছিলেন, এ কথা তার প্রমাণ। হাসান, মুজাহিদ, দাহহাক ও কাতাদা থেকে তিনি আনেন, কূপের ভেতরে পানির উপরে এক পাথরে থাকা অবস্থায় আল্লাহ তাঁকে নবুওয়াত দেন।"
+          },
+          {
+            "en": "How did it come? Al-Qurtubi records two other views, each under it is said: that it was inspiration, like the word given to the bee in 16:68, or that it was a dream. He finds the first view more apparent, with Jibril bringing the revelation, and Allah knows best. Al-Baghawi says that most hold the same: Allah revealed this to him and sent Jibril to keep him company, to give him the good news of coming out, and to tell him that he would inform them of what they had done.",
+            "bn": "কীভাবে এল? কুরতুবী 'বলা হয়' বলে আরও দুটি মত জানান। একটি মতে তা ছিল ইলহাম, যেমন ১৬:৬৮ আয়াতে মৌমাছির কাছে পাঠানো নির্দেশ। আরেক মতে তা ছিল স্বপ্ন। তাঁর কাছে প্রথম মতটিই বেশি স্পষ্ট, অর্থাৎ জিবরীল তাঁর কাছে ওহী নিয়ে এসেছিলেন। এখানেও তিনি বলেন, আল্লাহই ভালো জানেন। বাগাভী বলেন, অধিকাংশের মত এটাই: আল্লাহ তাঁর কাছে এ ওহী পাঠান, আর জিবরীলকে পাঠান তাঁকে সঙ্গ দিতে, বেরিয়ে আসার সুসংবাদ দিতে, আর এ কথা জানাতে যে তাদের কাজের কথা তিনি একদিন তাদের শোনাবেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an carries a different answer from Tafsir Mazhari. This was not the revelation prophets receive, which ordinarily comes at forty; it was like the word sent to the mother of Musa (AS), and prophetic revelation began after he had reached Egypt and matured, for which 12:22 is cited. It also notes that others took it as prophetic, by way of exception, as with 'Isa (AS) in his childhood. The reflection on 12:22 meets the same question, and the difference is left standing here too.",
+            "bn": "মাআরিফুল কুরআন তাফসীরে মাযহারী থেকে ভিন্ন এক উত্তর আনে। নবীদের কাছে যে ওহী সাধারণত চল্লিশ বছর বয়সে আসে, এটি তা ছিল না। এটি ছিল মূসা (আঃ)-এর মায়ের কাছে পাঠানো কথার মতো। নবুওয়াতের ওহী শুরু হয় তিনি মিসরে পৌঁছে পরিণত হওয়ার পর, আর এর পক্ষে আনা হয় ১২:২২ আয়াত। সেখানে এ-ও বলা আছে, অন্যরা একে নবুওয়াতের ওহীই মনে করেছেন, ব্যতিক্রম হিসেবে, যেমন ঈসা (আঃ)-এর বেলায় শৈশবে হয়েছিল। ১২:২২ আয়াতের আলোচনাতেও একই প্রশ্ন আছে। এখানেও মতভেদটা যেমন আছে তেমনই রাখা হলো।"
+          },
+          {
+            "en": "His age is a matter of report only. Al-Baghawi gives twelve, then, under it is said, eighteen. Al-Qurtubi quotes al-Kalbi for eighteen, and says of the view that he was small: reason does not rule out that a child should be made a prophet and receive revelation. A third figure, seven, is in the reflection on 12:10. The verse itself gives no number.",
+            "bn": "তাঁর বয়স নিয়ে যা আছে, সবই বর্ণনা মাত্র। বাগাভী বলেন ১২ বছর, তারপর 'বলা হয়' বলে জানান ১৮। কুরতুবী কালবী থেকে ১৮ উদ্ধৃত করেন। আর যাঁরা বলেন তিনি ছোট ছিলেন, তাঁদের প্রসঙ্গে কুরতুবী লেখেন, কোনো শিশু নবী হবে আর তার কাছে ওহী আসবে, বিবেকের কাছে এটা অসম্ভব নয়। তৃতীয় একটি সংখ্যা, ৭, আছে ১২:১০ আয়াতের আলোচনায়। আয়াত নিজে কোনো সংখ্যা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Fall, or After?",
+          "bn": "পড়ার আগে, না পরে?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets out two ways to read the message. In one, Yusuf (AS) is told that he will meet them and reproach them for what they did; then the revelation came after he was thrown in, to strengthen his heart and give him good news of safety. In the other, he is told what they are about to do to him; then it came before, as a warning. Qatada, in at-Tabari, places him already in the well.",
+            "bn": "কুরতুবী কথাটি পড়ার দুটি পথ দেখান। একটিতে ইউসুফ (আঃ)-কে জানানো হচ্ছে, তিনি একদিন তাদের দেখা পাবেন আর তাদের কাজের জন্য তিরস্কার করবেন। তাহলে ওহী এসেছে কূপে ফেলার পরে, তাঁর মন শক্ত করতে আর নিরাপত্তার সুসংবাদ দিতে। অন্যটিতে জানানো হচ্ছে, তারা তাঁর সঙ্গে কী করতে যাচ্ছে। তাহলে ওহী এসেছে আগে, সতর্কবার্তা হয়ে। তাবারীতে কাতাদার বর্ণনায় তিনি তখন কূপের ভেতরেই।"
+          },
+          {
+            "en": "Ibn Kathir reads the sentence as mercy. Allah, he says, is recalling His gentleness and His sending down of ease in a time of hardship: do not grieve over what you are in, for you will have relief and a good way out, and Allah will help you against them and raise your rank. As-Sa'di hears in it the good news that he would be saved and brought together with his family and brothers in honour. Al-Baghawi ties it to his dream: you will surely see it come true. The bucket comes only later, in 12:19.",
+            "bn": "ইবন কাসীর বাক্যটিকে রহমত হিসেবে পড়েন। তাঁর কথায়, আল্লাহ এখানে নিজের কোমলতার কথা বলছেন, কষ্টের সময়ে স্বস্তি পাঠানোর কথা বলছেন: যে অবস্থায় আছ তাতে দুঃখ কোরো না, তোমার জন্য মুক্তি আর সুন্দর বেরোনোর পথ আছে, আল্লাহ তাদের বিরুদ্ধে তোমাকে সাহায্য করবেন, তোমার মর্যাদা বাড়াবেন। সা'দী এতে শোনেন সুসংবাদ: তিনি রক্ষা পাবেন, আর সম্মানের সঙ্গে পরিবার ও ভাইদের সঙ্গে মিলবেন। বাগাভী একে জোড়েন তাঁর স্বপ্নের সঙ্গে: তোমার স্বপ্ন অবশ্যই সত্য হবে। বালতি নামে আরও পরে, ১২:১৯ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unaware of Which Thing?",
+          "bn": "কোন ব্যাপারটা তাদের অজানা?"
+        },
+        "p": [
+          {
+            "en": "The verse closes with wa-hum la yash'urun, while they do not perceive. What did they not perceive? The first answer is the revelation. Mujahid, in at-Tabari, says that Allah revealed to Yusuf in the well that he would tell them what they had done, while they were unaware of that revelation. Qatada says the same. At-Tabari sets beside it a near variant, also from Qatada: Allah let Yusuf know of their affair, unknown to them.",
+            "bn": "আয়াতের শেষ কথা ওয়া হুম লা ইয়াশউরূন, অথচ তারা টের পাবে না। ঠিক কোন জিনিসটা তারা টের পায়নি? প্রথম উত্তর: ওহীটা। তাবারীতে মুজাহিদ বলেন, কূপে থাকতেই আল্লাহ ইউসুফের কাছে ওহী পাঠান যে তিনি তাদের কাজের কথা তাদের জানাবেন, আর সেই ওহীর খবর তাদের ছিল না। কাতাদাও একই কথা বলেন। এর পাশে তাবারী কাছাকাছি আরেকটি ব্যাখ্যা রাখেন, সেটিও কাতাদার: আল্লাহ ইউসুফকে তাদের ব্যাপারটা জানিয়ে দেন, আর ভাইয়েরা জানত না যে তাঁকে জানানো হয়েছে।"
+          },
+          {
+            "en": "The second answer is his identity. Ibn Jurayj, in at-Tabari, says: they do not perceive that he is Yusuf. Ibn Kathir reports it from Ibn 'Abbas: you will tell them while they do not know you. Al-Baghawi gives it as another view and places it on the day they entered upon him and he knew them, the scene of 12:58. Al-Qurtubi gives a reason for it: once matters had brought Yusuf to Egypt, Allah commanded him not to tell his father and his brothers where he was.",
+            "bn": "দ্বিতীয় উত্তর: তাঁর পরিচয়। তাবারীতে ইবন জুরাইজ বলেন, তারা টের পাবে না যে ইনিই ইউসুফ। ইবন কাসীর কথাটি আনেন ইবন আব্বাস থেকে: তুমি তাদের জানাবে, অথচ তারা তোমাকে চিনবে না। বাগাভী একে আরেকটি মত হিসেবে দেন আর বলেন, এটা সেই দিনের কথা, যেদিন তারা তাঁর কাছে ঢুকল আর তিনি তাদের চিনলেন, অর্থাৎ ১২:৫৮ আয়াতের দৃশ্য। কুরতুবী এর একটা কারণও বলেন: ঘটনাক্রমে ইউসুফ মিসরে পৌঁছলে আল্লাহ তাঁকে আদেশ দেন, বাবা ও ভাইদের যেন নিজের অবস্থানের কথা না জানান।"
+          },
+          {
+            "en": "The names do not divide neatly. Al-Qurtubi lists Ibn 'Abbas beside Mujahid for the first answer, while at-Tabari and Ibn Kathir carry a report from him for the second. At-Tabari sets the views out and states no preference, and al-Muyassar and as-Sa'di say only that they were unaware of that matter. In the sentence, it comes down to where the last clause is joined: to We revealed, or to you will tell them. On the first, the secret is kept at the well. On the second, it is kept in Egypt.",
+            "bn": "নামগুলো দুই ভাগে পরিষ্কার ভাগ হয় না। কুরতুবী প্রথম উত্তরে মুজাহিদের পাশে ইবন আব্বাসের নাম রাখেন, অথচ তাবারী ও ইবন কাসীর দ্বিতীয় উত্তরের পক্ষে তাঁরই বর্ণনা আনেন। তাবারী মতগুলো সাজিয়ে দেন, নিজের পছন্দ জানান না। মুয়াসসার ও সা'দী শুধু বলেন, ব্যাপারটা তাদের অজানা ছিল। বাক্যের দিক থেকে প্রশ্নটা এই: শেষ অংশটা কার সঙ্গে জুড়বে, 'আমি ওহী পাঠালাম' নাকি 'তুমি তাদের জানাবে'? প্রথমটি ধরলে গোপন কথাটা কূপের কাছের। দ্বিতীয়টি ধরলে তা মিসরের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stories Gathered Around the Well",
+          "bn": "কূপ ঘিরে জমা কাহিনি"
+        },
+        "p": [
+          {
+            "en": "Around this verse the commentaries carry long accounts, from as-Suddi, Wahb and others, of the road, the lowering and what was said at the edge. Al-Qurtubi opens his with it is said in the story. No grading is given for them in the texts read here, and they do not agree on every detail. The Qur'an tells none of it, and they are left aside here. His suffering needs no added scenes to be taken seriously.",
+            "bn": "এ আয়াত ঘিরে তাফসীরগুলোতে সুদ্দী, ওয়াহব ও অন্যদের থেকে লম্বা লম্বা কাহিনি আছে: পথের কথা, কূপে নামানোর কথা, পাড়ে কী বলা হয়েছিল তার কথা। কুরতুবী তাঁর বর্ণনা শুরু করেন 'কাহিনিতে বলা হয়' বলে। এখানে পড়া পাঠে এসব বর্ণনার মান জানানো হয়নি, আর সব খুঁটিনাটিতে এদের মিলও নেই। কুরআন এর কিছুই বলে না, তাই এগুলো এখানে বাদ রাখা হলো। তাঁর কষ্টকে গুরুত্ব দিতে বাড়তি দৃশ্য লাগে না।"
+          },
+          {
+            "en": "The same care applies to the supplications said to have been taught to him there. Al-Qurtubi relays them from Wahb and ad-Dahhak, and he does not raise them to the Prophet ﷺ. Anyone may ask Allah for relief in words of their own, but these should not be passed on as established by this verse. Nor does any commentary read here attach a hadith of the Prophet ﷺ to it.",
+            "bn": "কূপে তাঁকে যেসব দোয়া শেখানো হয়েছিল বলে বর্ণনা আছে, সেগুলোর বেলায়ও একই সতর্কতা দরকার। কুরতুবী সেগুলো এনেছেন ওয়াহব ও দাহহাক থেকে, নবী ﷺ পর্যন্ত পৌঁছাননি। নিজের ভাষায় যে কেউ আল্লাহর কাছে মুক্তি চাইতে পারে, কিন্তু এ আয়াত দিয়ে প্রমাণিত বলে ওই দোয়াগুলো প্রচার করা ঠিক হবে না। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদিসও জুড়ে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Kept in One Question",
+          "bn": "এক প্রশ্নে পূরণ হওয়া ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "The telling comes in 12:89, and it is a question: do you know what you did with Yusuf and his brother, when you were ignorant? At-Tabari and Ibn Kathir also relay a longer account from Ibn 'Abbas, ungraded; the Qur'an's own is enough here. The recognition that followed is at 12:90. Notice the order. The deed is named in 12:89, they own it in 12:91, and only then, in 12:92, does he say that no blame is on them today. The pardon did not skip the truth.",
+            "bn": "জানানোর সেই মুহূর্ত আসে ১২:৮৯ আয়াতে, আর তা আসে প্রশ্ন হয়ে: তোমরা কি জানো, ইউসুফ ও তার ভাইয়ের সঙ্গে তোমরা কী করেছিলে, যখন তোমরা অজ্ঞ ছিলে? তাবারী ও ইবন কাসীর ইবন আব্বাস থেকে এর লম্বা একটি বিবরণও আনেন, মান না জানিয়ে। এখানে কুরআনের নিজের বিবরণই যথেষ্ট। এরপর চেনার মুহূর্তটির আলোচনা আছে ১২:৯০ আয়াতে। ক্রমটা খেয়াল করুন। ১২:৮৯ আয়াতে কাজটার নাম নেওয়া হয়, ১২:৯১ আয়াতে তারা তা মেনে নেয়, তারপরই ১২:৯২ আয়াতে তিনি বলেন, আজ তোমাদের উপর কোনো অভিযোগ নেই। ক্ষমা এখানে সত্যকে এড়িয়ে যায়নি।"
+          },
+          {
+            "en": "The verb of our verse, awhayna, returns in 28:7, where a mother is told to cast her baby into the river and neither fear nor grieve, for he will be returned to her; 28:13 says he was. In both places a child is parted from a parent, and a word from Allah arrives before the relief does. Setting the two side by side is our own pairing.",
+            "bn": "এ আয়াতের ক্রিয়া আওহাইনা আবার আসে ২৮:৭ আয়াতে। সেখানে এক মাকে বলা হয় শিশুকে নদীতে ভাসিয়ে দিতে, ভয় না পেতে, দুঃখ না করতে, কারণ তাকে তাঁর কাছে ফিরিয়ে দেওয়া হবে। ২৮:১৩ জানায়, ফিরিয়ে দেওয়া হয়েছিল। দুই জায়গাতেই সন্তান মা বা বাবার কাছ থেকে আলাদা হয়, আর মুক্তির আগে পৌঁছায় আল্লাহর কথা। আয়াত দুটি পাশাপাশি রাখা আমাদের নিজেদের মেলানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Hurt Came From Home",
+          "bn": "আঘাত যখন ঘর থেকেই আসে"
+        },
+        "p": [
+          {
+            "en": "Some who read this verse were themselves harmed when young, by their own family. The word at the well was given to Yusuf (AS), about his brothers. It is not a pledge that every harm will be explained, admitted or repaired in this life; for many people it never is. What the Qur'an says to everyone is different and firm: never think Allah unaware of what the wrongdoers do (14:42), and an atom's weight of good or evil will be seen (99:7 and 99:8).",
+            "bn": "এ আয়াত যাঁরা পড়েন, তাঁদের কেউ কেউ ছোটবেলায় নিজের পরিবারের হাতেই আঘাত পেয়েছেন। কূপের ওই বাণী দেওয়া হয়েছিল ইউসুফ (আঃ)-কে, তাঁর ভাইদের ব্যাপারে। সব অন্যায়ের ব্যাখ্যা, স্বীকারোক্তি বা প্রতিকার এ জীবনেই মিলবে, এমন কোনো ওয়াদা এটি নয়। অনেকের ভাগ্যে তা কখনোই জোটে না। কুরআন সবাইকে যা বলে তা আলাদা, আর তা অটল: জালিমরা যা করে, আল্লাহকে সে ব্যাপারে কখনো বেখবর ভেবো না (১৪:৪২)। আর অণু পরিমাণ ভালো বা মন্দও দেখা যাবে (৯৯:৭ ও ৯৯:৮)।"
+          },
+          {
+            "en": "Nor does the verse ask anyone for silence. Yusuf was told that he would tell them. To speak of a harm to someone who can protect you is no failure of patience, and a child who speaks should be heard and kept safe. This family's later pardon is not a tool for pressing a hurt person to forgive on demand. A general narration in Sahih al-Bukhari (2444), not attached to this verse, says that a brother who does wrong is helped by holding him back from it; its wording is in the reflection on 28:18.",
+            "bn": "আয়াতটি কাউকে চুপ থাকতেও বলে না। ইউসুফ (আঃ)-কে বলা হয়েছিল, তিনি তাদের জানাবেন। যে রক্ষা করতে পারে, তাকে নিজের উপর হওয়া অন্যায়ের কথা বললে সবর নষ্ট হয় না। আর কোনো শিশু মুখ খুললে তার কথা শুনতে হবে, তাকে নিরাপদ রাখতে হবে। এই পরিবারে পরে যে ক্ষমা এসেছিল, তা দেখিয়ে আহত কাউকে মাফ করে দিতে চাপ দেওয়া যায় না। সহীহ বুখারীর একটি সাধারণ বর্ণনা (২৪৪৪), যা এ আয়াতের সঙ্গে যুক্ত নয়, জানায়: যে ভাই অন্যায় করছে, তাকে তা থেকে ঠেকানোই তাকে সাহায্য করা। এর পুরো কথা আছে ২৮:১৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verse also looks at the ones who agreed. So ask: when a group I belong to settles on a wrong, does my voice go missing? Whom did I leave behind because everyone else did? And a prayer in our own words: O Allah, be near to whoever is alone tonight because of their own people. Send them ease, and someone safe to tell. Keep me from every agreement that harms the weak.",
+            "bn": "যারা একমত হয়েছিল, আয়াতটি তাদের দিকেও তাকায়। তাই নিজেকে জিজ্ঞেস করুন: আমার দল যখন কোনো অন্যায়ে একমত হয়, আমার গলা কি তখন শোনা যায় না? সবাই ছেড়ে গেছে বলে আমিও কাকে ছেড়ে এসেছি? আর আমাদের নিজেদের কথায় একটি দোয়া: হে আল্লাহ, আপন মানুষের কারণেই আজ রাতে যে একা, আপনি তার কাছে থাকুন। তাকে স্বস্তি দিন, মন খুলে বলার মতো নিরাপদ কাউকে দিন। দুর্বলের ক্ষতি হয় এমন সব ঐকমত্য থেকে আমাকে দূরে রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "12:16": {
     "sections": [
       {

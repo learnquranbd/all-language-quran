@@ -72643,6 +72643,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give Allah a share of your night that you can keep, however small, and when tiredness overtakes you, sleep with a quiet heart and wake mindful of Him.",
     "lessonBn": "রাতের একটা ভাগ আল্লাহকে দিন, যত ছোটই হোক, যা আপনি ধরে রাখতে পারবেন। আর ক্লান্তি চেপে ধরলে শান্ত মনে ঘুমান, জেগে উঠে তাঁকে মনে রাখুন।"
+  },
+  "12:15": {
+    "reflectionEn": "They take him away from his father, and together they agree on the bottom of the well. That is where their half of the verse ends. The next half belongs to Allah: We revealed to him. Yusuf (AS), with no one left on his side, is told that one day he will tell them of this deed, while they do not perceive. The well is not taken away at once; what the verse gives him first is a word. It does not promise that every hurt will be explained in this life, and it does not ask the one who was hurt to keep quiet. It shows Who is still near when people have agreed to let someone go. Whom have I left alone at the edge of something?",
+    "reflectionBn": "বাবার কাছ থেকে তারা তাঁকে নিয়ে গেল, তারপর সবাই মিলে ঠিক করল কূপের তলাটাই হবে তাঁর জায়গা। আয়াতে তাদের অংশ এখানেই শেষ। বাকি অংশটা আল্লাহর: আমি তার কাছে ওহী পাঠালাম। ইউসুফ (আঃ)-এর পাশে তখন কেউ নেই। তাঁকে জানানো হলো, একদিন তিনি নিজেই তাদের এ কাজের কথা তাদের শোনাবেন, অথচ তারা টের পাবে না। কূপটা সঙ্গে সঙ্গে সরে যায়নি। আয়াতে তাঁর কাছে সবার আগে পৌঁছেছে একটা কথা। সব আঘাতের ব্যাখ্যা এ জীবনেই মিলবে, এমন ওয়াদা আয়াতটি করে না। যে আঘাত পেয়েছে তাকে চুপ থাকতেও বলে না। মানুষ যখন একমত হয়ে কাউকে ছেড়ে দেয়, তখনো কে কাছে থাকেন, আয়াতটি সেটাই দেখায়। আমি কাকে কোন কিনারায় একা ফেলে এসেছি?",
+    "pointsEn": [
+      "When everyone around me agrees on something, do I still ask whether it is right, or does the agreement settle it for me?",
+      "Is there a hurt I have told Allah about but never told a person who could help me?",
+      "Who in my family or circle has been left alone with a wrong, and what could I do for them this week?",
+      "Have I put on kindness in front of someone while planning something they would be hurt to learn?",
+      "Can I leave with Allah the part of my story that nobody has explained to me yet?"
+    ],
+    "pointsBn": [
+      "চারপাশের সবাই কোনো বিষয়ে একমত হলে আমি কি তখনো ভাবি কাজটা ঠিক কি না, নাকি সবাই রাজি বলেই মেনে নিই?",
+      "এমন কোনো কষ্ট কি আছে, যা আল্লাহকে বলেছি, কিন্তু সাহায্য করতে পারে এমন কোনো মানুষকে আজও বলিনি?",
+      "আমার পরিবারে বা চেনাজানার মধ্যে কে অন্যায়ের বোঝা নিয়ে একা পড়ে আছে? এ সপ্তাহে তার জন্য আমি কী করতে পারি?",
+      "কারও সামনে মায়া দেখিয়ে মনে মনে কি এমন কিছু এঁটেছি, যা জানলে সে কষ্ট পেত?",
+      "আমার জীবনের যে অংশের ব্যাখ্যা আজও কেউ দেয়নি, সেটুকু কি আমি আল্লাহর হাতে ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "People may agree to abandon someone, but Allah does not lose sight of them. Hold on to Him in the dark place, and never be one of those who agree to a wrong.",
+    "lessonBn": "মানুষ একমত হয়ে কাউকে ছেড়ে দিতে পারে, কিন্তু সে আল্লাহর নজরের বাইরে যায় না। অন্ধকারে তাঁকেই আঁকড়ে থাকুন, আর অন্যায়ে একমত হওয়া দলের একজন কখনো হবেন না।"
   }
 };
 
