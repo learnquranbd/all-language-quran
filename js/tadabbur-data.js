@@ -78581,6 +78581,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Act on what Allah has already let you see, because the gain is yours and so is the loss; show others the light gently, and leave their eyes to Him.",
     "lessonBn": "আল্লাহ যা আপনাকে দেখিয়ে দিয়েছেন সে অনুযায়ী চলুন, কারণ লাভও আপনার, ক্ষতিও আপনার। অন্যকে আলোটা নরমভাবে দেখান, আর তাদের চোখ খোলার ভার আল্লাহর উপর ছেড়ে দিন।"
+  },
+  "50:45": {
+    "reflectionEn": "A surah full of graves, trumpets and the Fire ends quietly, with a word to the one who has to go out tomorrow and recite it again. What they say about you is known. You were not placed over them to force them. So remind, with the Qur'an, whoever fears the threat. I find my own work cut down to size here. I want to win, to be answered, to see the person in front of me change before I leave the room. None of that was put in my hands. What was put there is a Book, and a voice to read it with. And before I look for someone to remind, the verse has already asked me whether I am one of those who fear.",
+    "reflectionBn": "কবর, শিঙ্গা আর জাহান্নামের কথায় ভরা একটি সূরা শেষ হচ্ছে শান্ত গলায়। কথাটা তাঁকেই বলা, যাঁকে কাল আবার বেরিয়ে এ বাণী শোনাতে হবে। ওরা আপনাকে নিয়ে কী বলে, তা জানা আছে। জোর খাটানোর জন্য আপনাকে ওদের উপর বসানো হয়নি। তাই যে সতর্কবাণীকে ভয় করে, তাকে কুরআন দিয়ে মনে করিয়ে দিন। এখানে এসে নিজের কাজের আসল মাপটা বুঝতে পারি। আমি জিততে চাই, জবাব পেতে চাই, ঘর ছাড়ার আগেই সামনের মানুষটার বদলে যাওয়া দেখতে চাই। এর কিছুই আমার হাতে দেওয়া হয়নি। দেওয়া হয়েছে একটি কিতাব, আর তা পড়ে শোনানোর কণ্ঠ। আর কাকে মনে করিয়ে দেব তা খোঁজার আগেই আয়াতটি আমাকে জিজ্ঞেস করে ফেলেছে, যারা ভয় করে আমি কি তাদের একজন?",
+    "pointsEn": [
+      "Whose words about me have I been replaying this week, and what changes when I remember that Allah knows them better than I do?",
+      "With whom has my advice turned into pressure, and how would it sound if I put the pressure down?",
+      "When I remind someone, how much of what I say comes from the Qur'an, and how much from my own irritation?",
+      "When did a warning in the Qur'an last change something I did that same day?",
+      "Is there someone I stopped reminding gently because they never gave me the answer I wanted?"
+    ],
+    "pointsBn": [
+      "আমাকে নিয়ে কার বলা কথা এ সপ্তাহে বারবার মনে ঘুরছে? আল্লাহ সে কথা আমার চেয়েও ভালো জানেন, এটা মনে পড়লে কী বদলায়?",
+      "কার বেলায় আমার উপদেশ চাপাচাপি হয়ে গেছে? চাপটা সরিয়ে রাখলে কথাগুলো কেমন শোনাত?",
+      "কাউকে যখন মনে করিয়ে দিই, তার কতটুকু আসে কুরআন থেকে, আর কতটুকু আমার নিজের বিরক্তি থেকে?",
+      "কুরআনের কোনো সতর্কবাণী শুনে সেদিনই নিজের কোনো কাজ বদলেছি, এমন শেষ কবে হয়েছে?",
+      "এমন কেউ কি আছে, যাকে নরম করে মনে করিয়ে দেওয়া আমি ছেড়ে দিয়েছি, কারণ সে কখনো আমার মনমতো জবাব দেয়নি?"
+    ],
+    "lessonEn": "Leave what people say with Allah, force no one, and keep reminding with the Qur'an, beginning with your own heart.",
+    "lessonBn": "মানুষের কথা আল্লাহর কাছে ছেড়ে দিন, কারও উপর জোর খাটাবেন না, আর কুরআন দিয়ে মনে করিয়ে দিতে থাকুন, শুরুটা হোক নিজের অন্তর থেকে।"
   }
 };
 

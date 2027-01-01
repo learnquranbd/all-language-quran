@@ -4466,5 +4466,169 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "50:45": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Line of Qaf",
+          "bn": "সূরা কাফের শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Nahnu a'lamu bi-ma yaqulun, wa-ma anta 'alayhim bi-jabbar, fa-dhakkir bi-l-Qur'ani man yakhafu wa'id: We know best what they say, and you are not a compeller over them, so remind with the Qur'an whoever fears My threat. Thirteen Arabic words in three clauses end the surah. The first tells the Prophet ﷺ who knows, the second what he is not, and the third what he is to do.",
+            "bn": "নাহনু আ'লামু বিমা ইয়াকূলূন, ওয়া মা আনতা আলাইহিম বিজাব্বার, ফাযাক্কির বিল কুরআনি মান ইয়াখাফু ওয়াঈদ: তারা যা বলে আমি তা সবচেয়ে ভালো জানি, আপনি তাদের উপর জোর খাটানোর কেউ নন, তাই যে আমার সতর্কবাণীকে ভয় করে তাকে কুরআন দিয়ে মনে করিয়ে দিন। তেরোটি আরবি শব্দে, তিনটি বাক্যাংশে সূরা শেষ। প্রথমটি নবী ﷺ-কে জানায় কে জানেন, দ্বিতীয়টি জানায় তিনি কী নন, তৃতীয়টি জানায় তাঁর কাজ কী।"
+          },
+          {
+            "en": "Two threads of the surah are tied off here. In 50:39 he was told to be patient over what they say, 'ala ma yaqulun. The same words come back as bi-ma yaqulun, and now what he had to bear is something his Lord knows. And the surah that opened in 50:1 with an oath by the glorious Qur'an closes by naming the Qur'an as the means of reminding. Both links are this page's own reading of the surah's text.",
+            "bn": "সূরার দুটি সুতো এখানে এসে গিঁট খায়। ৫০:৩৯ আয়াতে তাঁকে বলা হয়েছিল, তারা যা বলে তাতে ধৈর্য ধরুন, আলা মা ইয়াকূলূন। সেই শব্দই ফিরে এসেছে বিমা ইয়াকূলূন হয়ে। যা তাঁকে সইতে হচ্ছিল, এবার জানানো হলো তাঁর রব তা জানেন। আর যে সূরা ৫০:১ আয়াতে মহিমান্বিত কুরআনের কসম দিয়ে শুরু হয়েছিল, তা শেষ হচ্ছে মনে করিয়ে দেওয়ার উপায় হিসেবে সেই কুরআনেরই নাম নিয়ে। দুটি মিলই সূরার পাঠ থেকে এ লেখার নিজস্ব পর্যবেক্ষণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Said Is Known",
+          "bn": "তাদের কথা তাঁর জানা"
+        },
+        "p": [
+          {
+            "en": "What were they saying? The verse does not repeat it, and the commentators supply it. At-Tabari lists three things: what they forge against Allah, their denial of His signs, and their refusal to accept that He has power to raise the dead. Al-Qurtubi looks at what was aimed at the Prophet ﷺ himself: their calling you a liar and their abuse of you. Al-Baghawi names the speakers as the disbelievers of Makkah, in their denial of you.",
+            "bn": "তারা কী বলছিল? আয়াত তা আর উচ্চারণ করে না, তাফসীরকারেরা বলে দেন। তাবারী তিনটি জিনিস গোনেন: আল্লাহর নামে তাদের বানানো কথা, তাঁর আয়াত অস্বীকার করা, আর মৃত্যুর পর জীবিত করার ক্ষমতা যে তাঁর আছে তা না মানা। কুরতুবীর চোখ সেই কথার দিকে, যা সরাসরি নবী ﷺ-কে লক্ষ্য করে বলা: আপনাকে মিথ্যাবাদী বলা আর আপনাকে গালমন্দ করা। বক্তা কারা, বাগাভী তা বলে দেন: মক্কার কাফিররা, আপনাকে অস্বীকার করার বেলায়।"
+          },
+          {
+            "en": "Ibn Kathir hears comfort in the clause. Our knowledge, he paraphrases, takes in all that the idolaters say to you in denial, so do not let it trouble you. Beside it he sets 15:97 to 15:99, where Allah says He knows that the Prophet's ﷺ chest grows tight at what they say, and then tells him to glorify, to prostrate and to worship until the certain end comes. The reflection on 15:97 stays with that tightness, so it is only pointed to here.",
+            "bn": "এ বাক্যে ইবন কাসীর সান্ত্বনা শুনতে পান। তাঁর ভাষায় কথাটা এ রকম: মুশরিকরা আপনাকে অস্বীকার করে যা কিছু বলে, আমার জ্ঞান তার সবটুকু ঘিরে আছে, তাই তা যেন আপনাকে বিচলিত না করে। পাশে তিনি রাখেন ১৫:৯৭ থেকে ১৫:৯৯। সেখানে আল্লাহ বলেন, তাদের কথায় নবী ﷺ-এর বুক যে সংকুচিত হয়ে আসে তা তিনি জানেন। তারপর তাঁকে বলেন তাসবীহ পড়তে, সিজদা করতে আর নিশ্চিত পরিণতি আসা পর্যন্ত ইবাদত করে যেতে। সেই সংকোচের কথা ১৫:৯৭-এর আলোচনায় আছে, এখানে শুধু ইশারা করা হলো।"
+          },
+          {
+            "en": "As-Sa'di draws the comfort out furthest. If We know best the hurtful things they say to you, he writes, then you have learned how We care for you, ease your affairs and help you. So let your heart be glad and your soul be at rest, and know that We are more merciful and tender to you than you are to yourself. What remains for you, he says, is to wait for Allah's promise and to follow the example of the messengers of firm resolve.",
+            "bn": "সান্ত্বনাটা সবচেয়ে বেশি খুলে বলেন সা'দী। তিনি লেখেন, আপনাকে কষ্ট দেওয়া তাদের কথাগুলো যখন আমিই সবচেয়ে ভালো জানি, তখন আপনি বুঝতেই পারছেন আমি আপনার কতটা যত্ন নিই, কীভাবে আপনার কাজ সহজ করি আর আপনাকে সাহায্য করি। তাই আপনার অন্তর খুশি হোক, মন শান্ত হোক। জেনে রাখুন, আপনার নিজের চেয়েও আমি আপনার প্রতি বেশি দয়ালু, বেশি কোমল। তাঁর মতে এখন শুধু বাকি আল্লাহর ওয়াদার অপেক্ষা করা আর দৃঢ়সংকল্প রাসূলদের পথ ধরে চলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Placed in Power",
+          "bn": "কর্তৃত্ব দিয়ে বসানো হয়নি"
+        },
+        "p": [
+          {
+            "en": "Wa-ma anta 'alayhim bi-jabbar. At-Tabari explains jabbar with one word, musallat: you are not someone given power over them. Al-Baghawi, al-Qurtubi and the Muyassar use the same word and complete the thought: so as to compel them to Islam. Al-Baghawi adds that you were sent only to remind, and the Muyassar that you were sent only to convey. As-Sa'di also says musallat, and continues in the words of 13:7: you are only a warner, and for every people there is a guide.",
+            "bn": "ওয়া মা আনতা আলাইহিম বিজাব্বার। তাবারী জাব্বার শব্দের ব্যাখ্যা দেন এক শব্দে, মুসাল্লাত: আপনি এমন কেউ নন যাকে তাদের উপর ক্ষমতা দেওয়া হয়েছে। বাগাভী, কুরতুবী আর মুয়াসসারও একই শব্দ নেন, তারপর কথাটা পুরো করেন: যাতে আপনি তাদের ইসলাম মানতে বাধ্য করেন। বাগাভী যোগ করেন, আপনাকে পাঠানো হয়েছে শুধু উপদেশদাতা করে। মুয়াসসার বলে, শুধু বাণী পৌঁছে দিতে। সা'দীও মুসাল্লাত বলেন, তারপর ১৩:৭ আয়াতের ভাষায় এগিয়ে যান: আপনি তো কেবল সতর্ককারী, আর প্রত্যেক জাতির জন্য আছে পথপ্রদর্শক।"
+          },
+          {
+            "en": "Ibn Kathir words it as a matter of assignment. It is not you who forces these people to guidance, he writes, and that is not what you were charged with. A little later he says it again: you are not their compeller to faith, you are only a conveyer. Read this way, the clause marks the edge of the work: whether the listeners believed was never the measure of whether the Messenger ﷺ had done it.",
+            "bn": "ইবন কাসীর কথাটা বলেন দায়িত্বের ভাষায়। তিনি লেখেন, এদের জোর করে হিদায়াতে আনার লোক আপনি নন, আর সে দায়িত্ব আপনাকে দেওয়াও হয়নি। একটু পরে আবার বলেন, তাদের ঈমান আনতে বাধ্য করা আপনার কাজ নয়, আপনি কেবল পৌঁছে দেবেন। এভাবে পড়লে বাক্যটি কাজের সীমানা এঁকে দেয়। রাসূল ﷺ নিজের কাজ করেছেন কি না, শ্রোতারা ঈমান আনল কি আনল না তা দিয়ে কখনোই সেটা মাপা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Statement or an Instruction",
+          "bn": "খবর, নাকি নির্দেশ"
+        },
+        "p": [
+          {
+            "en": "Some of the earliest readers heard the clause as an instruction. At-Tabari reports from Mujahid: la tatajabbar 'alayhim, do not be overbearing towards them. From Qatada he reports that Allah disliked al-jabriyya, domineering, and forbade it, and gave notice of that in advance. Ibn Kathir gives the same reading to Mujahid, Qatada and ad-Dahhak. In this sense the words are about manner.",
+            "bn": "একেবারে প্রথম যুগের কয়েকজন বাক্যটিকে নির্দেশ হিসেবে বুঝেছেন। তাবারী মুজাহিদ থেকে বর্ণনা করেন: লা তাতাজাব্বার আলাইহিম, তাদের উপর দাপট দেখাবেন না। কাতাদা থেকে তাঁর বর্ণনা: আল্লাহ জাবরিয়্যা অর্থাৎ দাপট খাটানো অপছন্দ করেছেন, তা নিষেধ করেছেন, আর এ বিষয়ে আগেই জানিয়ে রেখেছেন। ইবন কাসীর একই ব্যাখ্যা মুজাহিদ, কাতাদা ও দাহহাকের বলে উল্লেখ করেন। এ অর্থে কথাটা আচরণ নিয়ে।"
+          },
+          {
+            "en": "Ibn Kathir weighs the two and prefers the first. Had the meaning been what they said, he argues, the words would have been wa-la takun jabbaran 'alayhim, do not be a jabbar over them; but the verse says you are not. At-Tabari gives his own gloss and then the two reports, with no word about a conflict. This page does not choose: the first reading describes an authority he was not given, the second a manner he was told to keep away from.",
+            "bn": "ইবন কাসীর দুটি মত পাশাপাশি রেখে প্রথমটিকে এগিয়ে রাখেন। তাঁর যুক্তি: তাঁরা যা বলেছেন অর্থ যদি তা-ই হতো, তাহলে শব্দগুলো হতো ওয়া লা তাকুন জাব্বারান আলাইহিম, তাদের উপর জাব্বার হবেন না। অথচ আয়াত বলছে, আপনি তা নন। তাবারী আগে নিজের ব্যাখ্যা দেন, তারপর বর্ণনা দুটি আনেন, কোনো বিরোধের কথা বলেন না। এ লেখা কোনোটি বেছে নিচ্ছে না: এক ব্যাখ্যায় আছে সেই কর্তৃত্বের কথা যা তাঁকে দেওয়া হয়নি, অন্যটিতে সেই আচরণের কথা যা থেকে তাঁকে দূরে থাকতে বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Farra' Listens to the Arabs",
+          "bn": "আরবদের মুখে ফাররা যা শুনলেন"
+        },
+        "p": [
+          {
+            "en": "Can jabbar mean a person who compels others at all? At-Tabari quotes al-Farra' at length on this. The word stands here in the place of ruler, al-Farra' says, and he cites verses in which al-jabbar is a king, al-Mundhir. Arabs do not normally build this pattern from verbs shaped like ajbara, to compel. Yet he had heard some of them say jabarahu 'ala l-amr, he forced him to the matter, and from that usage, he says, the word is sound, in the sense of overpowering and compelling them.",
+            "bn": "জাব্বার শব্দের অর্থ কি আদৌ 'যে অন্যকে বাধ্য করে' হতে পারে? এ নিয়ে তাবারী ফাররার লম্বা বক্তব্য তুলে দেন। ফাররার মতে শব্দটি এখানে শাসকের জায়গায় বসেছে। প্রমাণ হিসেবে তিনি এমন কবিতা আনেন, যেখানে আল-জাব্বার মানে এক রাজা, আল-মুনযির। আজবারা (বাধ্য করা) ধাঁচের ক্রিয়া থেকে আরবরা সাধারণত এ গড়নের শব্দ বানায় না। তবে তিনি কিছু আরবকে বলতে শুনেছেন জাবারাহু আলাল আমর, সে তাকে কাজটিতে বাধ্য করল। তাঁর মতে এ ব্যবহার ধরলে শব্দটি ঠিকই আছে: যে তাদের কাবু করে আর বাধ্য করে।"
+          },
+          {
+            "en": "Al-Qurtubi carries the argument further. An-Nahhas records the meaning you do not compel them and calls it a mistake, because of the word's form. Tha'lab says that a few such words do exist, though they are irregular, and lists jabbar in the sense of compeller among them. Al-Qurtubi also gives, under it was said, the gloss musaytir, the controller of 88:22. The quarrel is over grammar, and nobody in it claims that he was given power to force belief. What the word says of tyrants is told at 26:130.",
+            "bn": "কুরতুবী তর্কটা আরও এগিয়ে নেন। নাহহাস 'আপনি তাদের বাধ্য করেন না' অর্থটি উল্লেখ করে একে ভুল বলেন, কারণ শব্দের গড়ন তা মানে না। সা'লাব বলেন, নিয়মের বাইরে হলেও এমন কয়েকটি শব্দ আছে, আর বাধ্যকারী অর্থে জাব্বারকে তিনি সেই তালিকায় রাখেন। 'বলা হয়েছে' বলে কুরতুবী আরেকটি অর্থও দেন, মুসাইতির, অর্থাৎ ৮৮:২২ আয়াতের সেই নিয়ন্ত্রণকারী। ঝগড়াটা ব্যাকরণের। ঈমান আনতে বাধ্য করার ক্ষমতা তাঁকে দেওয়া হয়েছিল, এমন দাবি এখানে কেউ করেননি। অত্যাচারীদের বেলায় শব্দটি কী বলে, তা ২৬:১৩০-এর আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lifted by a Later Command?",
+          "bn": "পরের আদেশে কি রহিত?"
+        },
+        "p": [
+          {
+            "en": "Straight after his gloss, al-Qurtubi adds a consequence: so the verse is abrogated by the command to fight. He gives it in his own voice and names no earlier authority for it here. At-Tabari, al-Baghawi, Ibn Kathir, as-Sa'di and the Muyassar say nothing of abrogation in their comments on this verse. His view is recorded as his, and this page does not rule on it. The same question over you are not a controller over them is set out at 88:23, and the wider one about compulsion in religion at 2:256.",
+            "bn": "নিজের ব্যাখ্যার ঠিক পরেই কুরতুবী একটি ফল টানেন: তাহলে যুদ্ধের আদেশ দিয়ে আয়াতটি মানসূখ বা রহিত। কথাটা তিনি নিজের ভাষায় বলেন, এখানে আগের কারও নাম নেন না। তাবারী, বাগাভী, ইবন কাসীর, সা'দী ও মুয়াসসার এ আয়াতের আলোচনায় রহিত হওয়ার কোনো কথা তোলেননি। মতটি তাই তাঁর মত হিসেবেই লেখা থাকল, এ লেখা কোনো রায় দিচ্ছে না। 'আপনি তাদের নিয়ন্ত্রণকারী নন' কথাটি নিয়ে একই প্রশ্ন ৮৮:২৩-এর আলোচনায় আছে, আর দ্বীনের ব্যাপারে জবরদস্তির বড় প্রশ্নটি আছে ২:২৫৬-এ।"
+          },
+          {
+            "en": "Ibn Kathir goes a different way and gathers the verse's companions. 13:40: your part is only to convey, and the reckoning is Ours. 88:21 and 88:22: remind, for you are only a reminder. 2:272: their guidance is not upon you; Allah guides whom He wills. 28:56: you do not guide whom you love; Allah guides whom He wills. That is why, he says, the words came here as they did. Across the set, the Messenger ﷺ delivers, while the guiding and the reckoning belong to Allah.",
+            "bn": "ইবন কাসীর যান অন্য পথে, তিনি আয়াতটির সঙ্গীদের জড়ো করেন। ১৩:৪০: আপনার কাজ কেবল পৌঁছে দেওয়া, হিসাব নেওয়া আমার কাজ। ৮৮:২১ ও ৮৮:২২: উপদেশ দিন, আপনি তো কেবল উপদেশদাতা। ২:২৭২: তাদের হিদায়াতের দায় আপনার নয়, আল্লাহ যাকে চান হিদায়াত দেন। ২৮:৫৬: আপনি যাকে ভালোবাসেন তাকে হিদায়াত দিতে পারেন না, আল্লাহ যাকে চান হিদায়াত দেন। তাঁর মতে এ কারণেই এখানে কথাটা এভাবে এসেছে। সব মিলিয়ে কথাটা এই: রাসূল ﷺ পৌঁছে দেন, হিদায়াত আর হিসাব আল্লাহর হাতে।"
+          },
+          {
+            "en": "One thing needs saying plainly. They, in this verse, are the people who denied the Prophet ﷺ in his own time, and the verse describes what they said and where his charge over them stopped. It licenses nothing against any living person or community: no contempt, no pressure, no harm over what someone believes. Nor does it let a speaker decide, from a listener's silence, that here is a heart without fear.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এ আয়াতে 'তারা' মানে সেই লোকেরা, যারা নবী ﷺ-কে তাঁর নিজের সময়ে অস্বীকার করেছিল। তারা কী বলত আর তাদের উপর তাঁর দায়িত্ব কোথায় গিয়ে থামত, আয়াত সেটুকুই জানায়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না: কারও বিশ্বাসের কারণে তাকে ঘৃণা করা নয়, চাপ দেওয়া নয়, ক্ষতি করাও নয়। শ্রোতা চুপ থাকল, আর তা দেখে বক্তা ধরে নিলেন এ অন্তরে কোনো ভয় নেই, সে সুযোগও আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remind, and With What",
+          "bn": "মনে করিয়ে দিন, কী দিয়ে"
+        },
+        "p": [
+          {
+            "en": "Fa-dhakkir bi-l-Qur'ani man yakhafu wa'id. At-Tabari: remind, O Muhammad, with this Qur'an that I sent down to you, whoever fears the threat I have made to those who disobey Me and go against My command. Al-Baghawi and al-Qurtubi say that what was threatened is the punishment, and al-Qurtubi adds the pair: wa'id is punishment, wa'd is reward. The same word closed 50:14 and 50:20.",
+            "bn": "ফাযাক্কির বিল কুরআনি মান ইয়াখাফু ওয়াঈদ। তাবারী বলেন: হে মুহাম্মাদ, আপনার উপর নাযিল করা এই কুরআন দিয়ে তাকে মনে করিয়ে দিন, যে আমার সেই সতর্কবাণীকে ভয় করে, যা আমি আমার অবাধ্য ও আমার আদেশ অমান্যকারীদের দিয়েছি। বাগাভী ও কুরতুবীর মতে যার ভয় দেখানো হয়েছে তা আযাব। কুরতুবী জোড়াটিও মিলিয়ে দেন: ওয়াঈদ মানে শাস্তি, ওয়াদ মানে পুরস্কার। এ শব্দেই শেষ হয়েছিল ৫০:১৪ ও ৫০:২০।"
+          },
+          {
+            "en": "Are the others left out? Ma'arif al-Qur'an says no: the message is to be conveyed to all humankind, but only those who fear Allah will remember and heed. Ibn Kathir has the same order: deliver your Lord's message, for the one who takes it to heart is the one who fears Allah and His threat and hopes for His promise. For a person who does not fear it, as-Sa'di writes, the reminder still does something. It establishes the proof, so that he cannot say, in the words of 5:19, no bringer of good news and no warner came to us.",
+            "bn": "বাকিরা কি তাহলে বাদ? মাআরিফুল কুরআন বলে, না। বাণী পৌঁছাতে হবে সব মানুষের কাছে, তবে মনে রাখবে আর মানবে কেবল তারাই, যারা আল্লাহকে ভয় করে। ইবন কাসীরের কথাও একই ধারায়: আপনার রবের বাণী পৌঁছে দিন, কারণ তা মনে নেয় সে-ই, যে আল্লাহকে ও তাঁর সতর্কবাণীকে ভয় করে আর তাঁর ওয়াদার আশা রাখে। যে ভয় করে না, সা'দীর মতে তার বেলায়ও উপদেশ বৃথা যায় না। তার সামনে দলিল দাঁড়িয়ে যায়, যাতে সে ৫:১৯ আয়াতের ভাষায় বলতে না পারে, আমাদের কাছে কোনো সুসংবাদদাতা আসেনি, কোনো সতর্ককারীও না।"
+          },
+          {
+            "en": "As-Sa'di also says what reminding is. It is to remind people of what is already settled in their minds and in the nature they were created with: to love good, prefer it and do it, and to hate evil and keep away from it. On that account the one who reminds is calling up what the listener, somewhere, already knows. 51:55 speaks of the same work from the side of its result: the reminder benefits the believers.",
+            "bn": "মনে করিয়ে দেওয়া জিনিসটা কী, সা'দী তা-ও বলেন। মানুষের বিবেকে আর যে ফিতরাতের উপর তাকে সৃষ্টি করা হয়েছে তাতে যা আগে থেকেই গাঁথা আছে, সেটাই মনে করিয়ে দেওয়া: ভালোকে ভালোবাসা, তাকে বেছে নেওয়া ও করা, আর মন্দকে ঘৃণা করা ও তা থেকে দূরে থাকা। তাহলে শ্রোতা মনের কোথাও যা আগে থেকেই জানে, উপদেশদাতা সেটাকেই জাগিয়ে তুলছেন। একই কাজের ফল কী, তা বলে ৫১:৫৫: উপদেশ মুমিনদের উপকারে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Who Knelt to Eat",
+          "bn": "হাঁটু গেড়ে খেতে বসা"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi and al-Qurtubi relay from Ibn 'Abbas (RA) that some people asked the Messenger of Allah ﷺ to put fear into them, and that this closing command then came down. At-Tabari has it through 'Amr al-Mula'i from Ibn 'Abbas, and again through a chain that stops at 'Amr ibn Qays and has them ask to be reminded. None of the three grades it, so it is mentioned here as what they relay, not as an established occasion.",
+            "bn": "বাগাভী ও কুরতুবী ইবন আব্বাস (রাঃ) থেকে উল্লেখ করেন, কিছু লোক রাসূলুল্লাহ ﷺ-এর কাছে চেয়েছিল তিনি যেন তাদের ভয় দেখান, আর তখন শেষের এ আদেশটি নাযিল হয়। তাবারী এটি আনেন আমর আল-মুলাঈর সূত্রে ইবন আব্বাস থেকে। আরেকটি সনদ গিয়ে থামে আমর ইবন কাইসের কাছে, সেখানে তারা মনে করিয়ে দিতে বলেছিল। তিনজনের কেউই এর মান বলেননি। তাই এখানে এটি উল্লেখ করা হলো শুধু তাঁদের বর্ণনা হিসেবে, প্রমাণিত শানে নুযূল হিসেবে নয়।"
+          },
+          {
+            "en": "No commentary read here attaches a saying of the Prophet ﷺ to this verse. One general narration uses its word jabbar, and it is not tied to 50:45. Ibn Majah (3263) gives it from 'Abdullah ibn Busr (RA), without a grading: \"I gave the Prophet (ﷺ) a gift of a sheep, and the Messenger of Allah (ﷺ) sat on his knees to eat. A Bedouin said: ‘What is this sitting?’ He said: ‘Allah has made me a humble and generous slave (of Allah) and has not made me arrogant and stubborn.’\"",
+            "bn": "এখানে পড়া কোনো তাফসীর নবী ﷺ-এর কোনো হাদীস এ আয়াতের সঙ্গে জোড়েনি। সাধারণ একটি বর্ণনায় আয়াতের জাব্বার শব্দটি আছে, তবে তা ৫০:৪৫-এর সঙ্গে যুক্ত নয়। ইবন মাজাহ (৩২৬৩) এটি আনেন আবদুল্লাহ ইবন বুসর (রাঃ) থেকে, কোনো মান উল্লেখ না করে: \"আমি নবী ﷺ-কে একটি ভেড়া হাদিয়া দিলাম। রাসূলুল্লাহ ﷺ হাঁটু গেড়ে বসে খেতে লাগলেন। এক বেদুইন বলল, এ আবার কেমন বসা? তিনি বললেন, আল্লাহ আমাকে উদার এক বান্দা বানিয়েছেন, দাপুটে ও একগুঁয়ে বানাননি।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Where the published English has arrogant and stubborn, the Arabic reads jabbaran 'anida, with the very noun of this verse. A man questions how he sits at a meal, and his answer names what he is before what he is not: a servant. Setting it beside the verse is this page's own step. The one who was told he was not a jabbar over people said of himself that Allah had not made him one, on his knees, over a meal.",
+            "bn": "বর্ণনাটির আরবিতে আছে জাব্বারান আনীদা, ঠিক এ আয়াতেরই শব্দ। একজন মানুষ তাঁর খেতে বসার ভঙ্গি নিয়ে প্রশ্ন তুলল। জবাবে তিনি কী নন তা বলার আগে বললেন তিনি কী: একজন বান্দা। আয়াতের পাশে কথাটা রাখার কাজটুকু এ লেখার নিজের। যাঁকে বলা হয়েছিল আপনি মানুষের উপর জাব্বার নন, তিনি নিজের সম্পর্কে বললেন, আল্লাহ তাঁকে তা বানাননি। বললেন খাবার সামনে নিয়ে, হাঁটু গেড়ে বসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada's Words After Qaf",
+          "bn": "সূরা কাফের পর কাতাদার দোয়া"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes the surah with a prayer that Qatada used to say: O Allah, make us among those who fear Your threat and hope for what You have promised, O Kind One, O Merciful (our translation). Ma'arif al-Qur'an relays it too, and al-Qurtubi in a shorter form. It is the prayer of an early scholar, not a narration from the Prophet ﷺ. Qatada did not ask who the fearful might be. He asked to be among them, and put hope beside the fear.",
+            "bn": "ইবন কাসীর সূরাটি শেষ করেন একটি দোয়া দিয়ে, যা কাতাদা করতেন: হে আল্লাহ, আমাদের তাদের মধ্যে রাখুন, যারা আপনার সতর্কবাণীকে ভয় করে আর আপনার ওয়াদার আশা রাখে, হে পরম সদয়, হে পরম দয়ালু (আমাদের অনুবাদ)। মাআরিফুল কুরআনও এটি উল্লেখ করে, কুরতুবী আনেন আরেকটু ছোট করে। এটি প্রথম যুগের একজন আলেমের দোয়া, নবী ﷺ-এর হাদীস নয়। কারা ভয় করে, কাতাদা সে খোঁজে যাননি। তিনি নিজেই তাদের একজন হতে চেয়েছেন, আর ভয়ের পাশে রেখেছেন আশা।"
+          },
+          {
+            "en": "So the verse leaves three things to practise. When words about you sting, leave them with the One who knows them best, and do not spend the evening drafting replies. When someone you love will not listen, check whether your care has turned into force, and let the force go without letting go of the person. And when you do remind, at a table or on a phone call, let a verse carry it, read kindly, and read first to yourself.",
+            "bn": "আয়াতটি তাই অভ্যাস করার মতো তিনটি জিনিস রেখে যায়। কারও কথা যখন বুকে বেঁধে, তা ছেড়ে দিন তাঁর কাছে, যিনি সে কথা সবচেয়ে ভালো জানেন। জবাব সাজাতে সাজাতে সন্ধ্যাটা পার করবেন না। আপনজন যখন কিছুতেই শুনছে না, দেখুন আপনার দরদ জোরাজুরি হয়ে গেছে কি না। জোরটা ছাড়ুন, মানুষটাকে ছাড়বেন না। আর যখন মনে করিয়ে দেবেন, খাবার টেবিলে হোক বা ফোনে, কথাটা বলুক কুরআনের একটি আয়াত। পড়ুন দরদ দিয়ে, আর সবার আগে পড়ুন নিজেকে শুনিয়ে।"
+          }
+        ]
+      }
+    ]
   }
 });
