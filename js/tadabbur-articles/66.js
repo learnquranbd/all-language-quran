@@ -439,6 +439,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "66:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Two Wives to All",
+          "bn": "দুজন থেকে সবার দিকে"
+        },
+        "p": [
+          {
+            "en": "'Asa rabbuhu in tallaqakunna an yubdilahu azwajan khayran minkunna: perhaps his Lord, if he divorced you all, would give him in your place wives better than you. In 66:4 the address was to two. Here the pronoun is plural, and at-Tabari spells out who is meant: O company of the wives of Muhammad ﷺ. As-Sa'di hears the warning as still meant for the two noble wives. Allah now puts before them, he says, a state that is hard on women in the extreme, and that state is divorce.",
+            "bn": "আসা রাব্বুহু ইন তাল্লাকাকুন্না আন ইয়ুবদিলাহু আযওয়াজান খাইরাম মিনকুন্না: তিনি যদি তোমাদের সবাইকে তালাক দেন, তবে সম্ভবত তাঁর রব তোমাদের বদলে তাঁকে দেবেন তোমাদের চেয়ে উত্তম স্ত্রী। ৬৬:৪ আয়াতে কথা ছিল দুজনের সঙ্গে। এখানে সর্বনামটি বহুবচন, আর তাবারী খুলে বলেন কারা উদ্দেশ্য: হে মুহাম্মাদ ﷺ-এর স্ত্রীগণ। সা'দীর মতে সতর্কবাণীটি তখনো সেই দুই সম্মানিত স্ত্রীর জন্যই। তিনি বলেন, আল্লাহ এবার তাঁদের সামনে এমন এক অবস্থা তুলে ধরলেন, যা নারীদের জন্য চরম কষ্টের। সেটা হলো তালাক।"
+          },
+          {
+            "en": "The reflections on 66:1, 66:3 and 66:4 tell the occasion. With the words it is said, at-Tabari gives the purpose: a warning from Allah to the Prophet's ﷺ wives when they had joined together in jealousy over him. As-Sa'di draws the sense out: had he parted from them, matters would not have become narrow for him, for he was not dependent on them.",
+            "bn": "প্রেক্ষাপটের কথা এসেছে ৬৬:১, ৬৬:৩ ও ৬৬:৪ আয়াতের আলোচনায়। 'বলা হয়' বলে তাবারী উদ্দেশ্যটা জানান: নবী ﷺ-এর স্ত্রীগণ যখন তাঁকে ঘিরে ঈর্ষায় একজোট হয়েছিলেন, তখন আল্লাহর পক্ষ থেকে এ ছিল তাঁদের প্রতি সতর্কবাণী। সা'দী অর্থটা খুলে দেন: তাঁদের ছেড়ে দিলেও নবী ﷺ-এর জন্য পথ সংকীর্ণ হয়ে যেত না, কারণ তিনি তাঁদের উপর নির্ভরশীল ছিলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Umar Had Said It First",
+          "bn": "কথাটা আগে বলেছিলেন উমর"
+        },
+        "p": [
+          {
+            "en": "Al-Bukhari (4916) records, through Anas: \"Narrated `Umar: The wives of the Prophet (ﷺ) out of their jealousy, backed each other against the Prophet, so I said to them, \"It may be, if he divorced you all, that Allah will give him, instead of you wives better than you.\" So this Verse was revealed.\" Al-Bukhari adds no separate grading. In the Arabic the jealousy is 'alayhi, over him; the abridged English of Ibn Kathir has jealous for his affection. Al-Qurtubi says the verse came down upon 'Umar's (RA) tongue.",
+            "bn": "আনাসের সূত্রে বুখারী (৪৯১৬) এনেছেন: \"উমর বলেন: নবী ﷺ-এর স্ত্রীগণ ঈর্ষার কারণে নবীর বিপক্ষে একে অপরের সহায় হলেন। তাই আমি তাঁদের বললাম, 'তিনি যদি তোমাদের সবাইকে তালাক দেন, তবে হতে পারে আল্লাহ তোমাদের বদলে তাঁকে তোমাদের চেয়ে উত্তম স্ত্রী দেবেন।' তখন এ আয়াত নাযিল হলো।\" বুখারী আলাদা কোনো মান উল্লেখ করেননি। আরবিতে আছে আলাইহি, অর্থাৎ ঈর্ষাটা ছিল তাঁকে ঘিরে। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আছে, তাঁর ভালোবাসা পাওয়ার ঈর্ষা। কুরতুবী বলেন, আয়াতটি নাযিল হয়েছে উমর (রাঃ)-এর মুখের কথা অনুযায়ী।"
+          },
+          {
+            "en": "A longer narration in al-Bukhari (4483) lists this among three matters in which 'Umar's words and the revelation met. 'Umar had heard that the Prophet ﷺ had reproached some of his wives, so he went in to them and warned them in much the same words. Then one of them answered him. Did the Messenger of Allah ﷺ not have what he needed to counsel his own wives, she asked, that 'Umar should be counselling them? In at-Tabari's versions 'Umar says that he held back, and that Allah then sent down this verse.",
+            "bn": "বুখারীর আরেকটি দীর্ঘ বর্ণনা (৪৪৮৩) তিনটি বিষয়ের কথা বলে, যেখানে উমরের কথা আর ওহি মিলে গিয়েছিল। এ আয়াত তার একটি। উমর শুনেছিলেন, নবী ﷺ তাঁর কোনো কোনো স্ত্রীকে তিরস্কার করেছেন। তিনি তাঁদের কাছে গিয়ে প্রায় একই ভাষায় সতর্ক করলেন। তখন একজন জবাব দিলেন। তিনি জানতে চাইলেন, নিজের স্ত্রীদের উপদেশ দেওয়ার মতো কিছু কি রাসূলুল্লাহ ﷺ-এর কাছে নেই যে উমরকে উপদেশ দিতে হবে? তাবারীর বর্ণনাগুলোতে উমর বলেন, এরপর তিনি থেমে গেলেন, আর আল্লাহ এ আয়াত নাযিল করলেন।"
+          },
+          {
+            "en": "Who was she? In one of at-Tabari's chains a narrator says he thinks it was Zaynab. Ibn Kathir says it was Umm Salama and refers to al-Bukhari, where a long account (4913) has Umm Salama (RA) tell 'Umar that he enters into everything, even what is between the Messenger of Allah ﷺ and his wives; and 'Umar admits that her words took away some of his anger. The reports that honour 'Umar also keep her reply. Her answer leads back to the Prophet ﷺ: the counsel of his home was his to give.",
+            "bn": "কে ছিলেন তিনি? তাবারীর এক সনদে একজন বর্ণনাকারী বলেন, তাঁর ধারণা তিনি যাইনাব। ইবন কাসীর বলেন, তিনি উম্মে সালামা, আর বুখারীর দিকে ইঙ্গিত করেন। সেখানে এক দীর্ঘ বর্ণনায় (৪৯১৩) উম্মে সালামা (রাঃ) উমরকে বলেন, তিনি সব ব্যাপারেই ঢুকে পড়েন, এমনকি রাসূলুল্লাহ ﷺ ও তাঁর স্ত্রীদের মাঝখানেও। উমর স্বীকার করেন, এ কথায় তাঁর রাগ কিছুটা পড়ে গিয়েছিল। যে বর্ণনাগুলো উমরকে সম্মানিত করে, সেগুলোই উম্মুল মু'মিনীনের জবাবটাও ধরে রেখেছে। সে জবাব ঘুরেফিরে নবী ﷺ-এর কাছেই পৌঁছায়: নিজের ঘরের উপদেশ দেওয়ার হক তাঁরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Firm Is Perhaps",
+          "bn": "সম্ভবত কথাটা কতটা নিশ্চিত"
+        },
+        "p": [
+          {
+            "en": "'Asa usually means perhaps, and the commentators ask what it carries when Allah is the speaker. Al-Qurtubi passes on two answers. One says that every 'asa in the Qur'an is binding except this one. The other says that this one is binding too, but that Allah hung it on a condition, the divorce, and he did not divorce them. Al-Baghawi reads it in that second way: it is binding from Allah, if His Messenger divorces you. The reflection on 2:216 follows the word more widely.",
+            "bn": "আসা মানে সাধারণত 'সম্ভবত'। কিন্তু আল্লাহ নিজে যখন কথাটা বলেন, তখন এর ওজন কতটুকু? কুরতুবী দুটি উত্তর তুলে ধরেন। এক মতে কুরআনের প্রতিটি আসা নিশ্চিত, শুধু এটি ছাড়া। অন্য মতে এটিও নিশ্চিত, তবে আল্লাহ একে একটি শর্তের সঙ্গে বেঁধে দিয়েছেন। সেই শর্ত তালাক, আর তিনি তাঁদের তালাক দেননি। বাগাভীর ব্যাখ্যা এই দ্বিতীয় মতের সঙ্গে মেলে: আল্লাহর পক্ষ থেকে এটি অবধারিত, যদি তাঁর রাসূল তোমাদের তালাক দেন। শব্দটি নিয়ে বিস্তারিত কথা আছে ২:২১৬ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The verb has two readings. At-Tabari says some reciters of Makkah, Madinah and Basra read yubaddilahu, with a doubled dal, and most of Kufa read yubdilahu, with a light one. Both are well known and sound, he says. Al-Qurtubi treats the two as one in sense, like tanzil and inzal. The same root returns in 33:52, where the Prophet ﷺ is told not to exchange his wives for others.",
+            "bn": "ক্রিয়াটির দুটি কিরাআত আছে। তাবারী বলেন, মক্কা, মদীনা ও বসরার কোনো কোনো কারী পড়েন ইয়ুবাদ্দিলাহু, দাল হরফে তাশদীদ দিয়ে। কুফার অধিকাংশ কারী পড়েন ইয়ুবদিলাহু, তাশদীদ ছাড়া। তাঁর মতে দুটোই পরিচিত, দুটোর অর্থই সঠিক। কুরতুবীও দুটিকে একই অর্থের ধরেন, যেমন তানযীল ও ইনযাল। একই ধাতু ফিরে আসে ৩৩:৫২ আয়াতে, যেখানে নবী ﷺ-কে বলা হয় স্ত্রীদের বদলে অন্য কাউকে গ্রহণ না করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An If That Stayed If",
+          "bn": "যে যদি আর ঘটেনি"
+        },
+        "p": [
+          {
+            "en": "Does the verse say that better women than these existed? Al-Baghawi and al-Qurtubi answer that it speaks of power, not of fact. Allah knew that he would not divorce them, al-Qurtubi writes, and told them what He is able to do. Both set beside it 47:38, if you turn away He will replace you with another people. That verse too, al-Qurtubi says, tells of power and gives warning; it does not mean that anyone in existence is better than the Companions of the Messenger of Allah ﷺ.",
+            "bn": "আয়াত কি বলছে যে এঁদের চেয়ে উত্তম নারী তখন ছিলেন? বাগাভী ও কুরতুবীর উত্তর, এখানে ক্ষমতার কথা বলা হচ্ছে, বাস্তবে কী আছে তার কথা নয়। কুরতুবী লেখেন, আল্লাহ জানতেন যে নবী ﷺ তাঁদের তালাক দেবেন না। তবু তিনি কী করতে সক্ষম তা জানালেন। দুজনেই পাশে রাখেন ৪৭:৩৮ আয়াত: তোমরা মুখ ফিরিয়ে নিলে তিনি তোমাদের বদলে অন্য এক জাতিকে আনবেন। কুরতুবীর মতে সে আয়াতেও আছে ক্ষমতার খবর আর সতর্কবাণী। তার মানে এ নয় যে রাসূলুল্লাহ ﷺ-এর সাহাবীদের চেয়ে উত্তম কেউ বাস্তবে আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an says the verse answers a thought the wives might have had, that if he divorced them he would probably not find women better than they. Nothing is beyond Allah's power. This does not necessarily imply that better women existed at that time; had the need arisen, He could have made others better. As-Suddi, in al-Qurtubi, ties the comparison to the condition itself: had you been better than they, the Messenger of Allah ﷺ would not have divorced you.",
+            "bn": "মাআরিফুল কুরআনের মতে, স্ত্রীদের মনে আসতে পারত এমন এক ভাবনার জবাব দেয় এ আয়াত: তিনি তালাক দিলে হয়তো তাঁদের চেয়ে উত্তম নারী আর পাবেন না। জবাব হলো, আল্লাহর ক্ষমতার বাইরে কিছু নেই। এতে এ কথা জরুরি হয় না যে তখন তাঁদের চেয়ে উত্তম নারী ছিলেন। প্রয়োজন হলে আল্লাহ অন্যদের তাঁদের চেয়ে উত্তম বানাতে পারতেন। কুরতুবীর বর্ণনায় সুদ্দী তুলনাটিকে শর্তের সঙ্গেই বেঁধে দেন: তোমরা তাদের চেয়ে উত্তম হলে রাসূলুল্লাহ ﷺ তোমাদের তালাক দিতেন না।"
+          },
+          {
+            "en": "As-Sa'di puts it most plainly: this hangs on a condition that did not occur and did not have to, for he did not divorce them. Muslim's long account (1479a), part of which the reflection on 66:4 tells, keeps the moment when that was learned. People in the mosque were saying that the Messenger of Allah ﷺ had divorced his wives. 'Umar (RA) went up and asked him, and he said no. Muslim gives no grading of his own.",
+            "bn": "সবচেয়ে সোজা করে বলেন সা'দী: কথাটি এমন শর্তে ঝোলানো, যা ঘটেনি, ঘটা জরুরিও ছিল না। কারণ তিনি তাঁদের তালাক দেননি। মুসলিমের দীর্ঘ বর্ণনায় (১৪৭৯a) ধরা আছে সেই মুহূর্ত, যখন তা জানা গেল। এর এক অংশ এসেছে ৬৬:৪ আয়াতের আলোচনায়। মসজিদে মানুষ বলাবলি করছিল, রাসূলুল্লাহ ﷺ তাঁর স্ত্রীদের তালাক দিয়েছেন। উমর (রাঃ) উপরে গিয়ে তাঁকে জিজ্ঞেস করলেন, আর তিনি বললেন, না। মুসলিম আলাদা কোনো মান উল্লেখ করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better, and Better in What",
+          "bn": "উত্তম, কিন্তু কোন গুণে"
+        },
+        "p": [
+          {
+            "en": "The verse explains better with a list. As-Sa'di glosses the word as better in religion and in beauty, yet the list itself names no beauty, wealth or family. It begins with muslimat: for at-Tabari, women who humble themselves to Allah in obedience, and for Sa'id ibn Jubayr, in al-Qurtubi, women who are sincere. Then mu'minat, which at-Tabari explains as affirming Allah and His Messenger ﷺ. As-Sa'di pairs the two: islam keeps the outward laws, and iman the inward ones, beliefs and the deeds of the heart.",
+            "bn": "উত্তম মানে কী, আয়াত তা একটি তালিকা দিয়ে বুঝিয়ে দেয়। সা'দী শব্দটির ব্যাখ্যা করেন দ্বীন ও সৌন্দর্যে উত্তম বলে। তবে তালিকায় রূপ, সম্পদ বা বংশের নাম নেই। শুরু মুসলিমাত দিয়ে। তাবারীর মতে, যাঁরা আনুগত্যে আল্লাহর সামনে বিনত। কুরতুবীর বর্ণনায় সাঈদ ইবন জুবাইরের মতে, যাঁরা একনিষ্ঠ। এরপর মু'মিনাত। তাবারী বলেন, যাঁরা আল্লাহ ও তাঁর রাসূল ﷺ-কে সত্য বলে মানেন। সা'দী দুটিকে জোড়া মেলান: ইসলাম হলো বাইরের বিধান পালন, আর ঈমান ভেতরের বিধান, অর্থাৎ আকীদা ও অন্তরের আমল।"
+          },
+          {
+            "en": "Qanitat follows. At-Tabari, with reports from Ibn Zayd and Qatada, explains it as obedient to Allah. Al-Baghawi says the same and adds two further views, women who supplicate and women who pray. As-Sa'di hears duration in the word: qunut is obedience that lasts and goes on without a break. The reflections on 33:31 and 66:12 follow the word in other verses.",
+            "bn": "এরপর কানিতাত। ইবন যাইদ ও কাতাদার বর্ণনা এনে তাবারী এর অর্থ করেন, যাঁরা আল্লাহর অনুগত। বাগাভীও তা-ই বলেন, সঙ্গে আরও দুটি মত যোগ করেন: যাঁরা দোয়া করেন, আর যাঁরা নামাজ পড়েন। সা'দী এ শব্দে স্থায়িত্বের সুর শোনেন: কুনূত হলো এমন আনুগত্য, যা টিকে থাকে এবং একটানা চলতে থাকে। অন্য আয়াতে শব্দটির কথা আছে ৩৩:৩১ ও ৬৬:১২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ta'ibat are the repentant: at-Tabari says they return from what Allah dislikes in them to the obedience He loves. As-Suddi, in al-Qurtubi, says from their sins. 'Abidat are those who humble themselves to Allah by obeying Him, says at-Tabari, and al-Qurtubi adds that they worship much. So the list of better women has the repentant in it. Right after 66:4 held open the door of repentance to two of the wives, going through that door is counted among the marks of excellence.",
+            "bn": "তাইবাত মানে তওবাকারিণী। তাবারী বলেন, নিজেদের মধ্যে আল্লাহ যা অপছন্দ করেন তা ছেড়ে তাঁরা ফিরে আসেন সেই আনুগত্যে, যা তিনি ভালোবাসেন। কুরতুবীর বর্ণনায় সুদ্দী বলেন, তাঁরা ফিরে আসেন গুনাহ থেকে। আবিদাত সম্পর্কে তাবারী বলেন, যাঁরা আনুগত্য দিয়ে আল্লাহর সামনে নত হন। কুরতুবী যোগ করেন, যাঁরা বেশি বেশি ইবাদত করেন। তাহলে উত্তম নারীদের তালিকায় তওবাকারিণীও আছেন। ৬৬:৪ আয়াত দুই স্ত্রীর জন্য তওবার দরজা খুলে রেখেছিল। ঠিক পরের আয়াতে সেই দরজা দিয়ে ঢোকাটাই গণ্য হলো উত্তম হওয়ার চিহ্ন হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fasting, Emigrating, or Travelling",
+          "bn": "রোজা, হিজরত, নাকি সফর"
+        },
+        "p": [
+          {
+            "en": "Sa'ihat divides the commentators. At-Tabari glosses it as women who fast and brings that from Ibn 'Abbas (RA), Qatada and ad-Dahhak. Ibn Kathir names many more who held it, among them Abu Hurayra and 'A'isha (RA), Mujahid, 'Ikrima and al-Hasan, and says this view is the more fitting one. The Muyassar and al-Baghawi also explain it as fasting. Ibn Kathir points as well to a report traced to the Prophet ﷺ, which he gives under 9:112. He names no collection or grading for it here, so it is only mentioned.",
+            "bn": "সাইহাত শব্দে এসে মুফাসসিরদের মত ভাগ হয়ে যায়। তাবারী এর অর্থ করেন রোজাদার নারী, আর এ কথা আনেন ইবন আব্বাস (রাঃ), কাতাদা ও দাহহাক থেকে। এ মতের আরও অনেকের নাম দেন ইবন কাসীর। তাঁদের মধ্যে আছেন আবু হুরায়রা ও আয়েশা (রাঃ), মুজাহিদ, ইকরিমা ও হাসান। তিনি বলেন, এ মতটিই বেশি উপযুক্ত। মুয়াসসার ও বাগাভীও একে রোজা হিসেবেই ব্যাখ্যা করেন। ইবন কাসীর নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনার দিকেও ইঙ্গিত করেন, যা তিনি এনেছেন ৯:১১২ আয়াতে। এখানে তিনি তার সংকলন বা মান জানান না, তাই শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Others keep closer to movement. Zayd ibn Aslam and his son 'Abd ar-Rahman say the word means women who emigrate. In at-Tabari the son explains that neither the Qur'an nor the community of Muhammad ﷺ knows any siyaha except hijra. Al-Baghawi adds a view that they travel with the Prophet ﷺ wherever he travels. Al-Qurtubi, who defines siyaha as roaming the earth, records one more: women who go forward in obedience to Allah, from the saying that water saha when it runs along.",
+            "bn": "অন্যরা চলার অর্থের কাছাকাছি থাকেন। যাইদ ইবন আসলাম ও তাঁর ছেলে আবদুর রহমান বলেন, এর মানে হিজরতকারিণী। তাবারীর বর্ণনায় ছেলে বুঝিয়ে বলেন, কুরআনে বা মুহাম্মাদ ﷺ-এর উম্মতে হিজরত ছাড়া কোনো সিয়াহা নেই। বাগাভী আরেকটি মত যোগ করেন: নবী ﷺ যেখানে সফর করেন, তাঁরাও তাঁর সঙ্গে সফর করেন। কুরতুবীর মতে সিয়াহা মানে জমিনে ঘুরে বেড়ানো। তিনি আরও একটি মত রাখেন: যাঁরা আল্লাহর আনুগত্যে এগিয়ে চলেন। পানি গড়িয়ে চললে আরবিতে বলা হয় সাহা, সেখান থেকেই এ অর্থ।"
+          },
+          {
+            "en": "How would a word for roaming come to mean a fast? At-Tabari reports the answer of some scholars of Arabic, and al-Qurtubi names al-Farra' and al-Qutabi among those who gave it. A roaming traveller carries no provisions and eats only when he finds food; a fasting person is likened to him. The masculine form of the word stands in 9:112, and the reflection on that verse sets out the wider debate, with as-Sa'di's different choice.",
+            "bn": "ঘুরে বেড়ানোর শব্দ রোজার অর্থে এলো কীভাবে? তাবারী কয়েকজন আরবি ভাষাবিদের উত্তর জানান। কুরতুবী সেই দলে ফাররা ও কুতাবীর নাম করেন। পথে ঘোরা মুসাফিরের সঙ্গে খাবার থাকে না, যেখানে পায় সেখানেই খায়। রোজাদারকে তার সঙ্গেই তুলনা করা হয়েছে। শব্দটির পুরুষবাচক রূপ আছে ৯:১১২ আয়াতে। সেখানকার আলোচনায় বিতর্কটা আরও বিস্তারিত এসেছে, সা'দীর ভিন্ন সিদ্ধান্তসহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One And, Two Histories",
+          "bn": "একটিমাত্র 'আর', দুই রকম জীবন"
+        },
+        "p": [
+          {
+            "en": "Listen to the Arabic and one small word stands out. Seven descriptions come one after another with nothing between them, and only before the eighth does wa, and, appear: thayyibatin wa-abkara. The first six can all meet in one woman. The last two cannot, and the commentators read them so: al-Qurtubi, Ibn Kathir and as-Sa'di all say that some would be previously married and some virgins. Whatever her history, each comes with the same six qualities before it. The verse does not rank the two, and it counts the woman who was married before among the better, with no apology.",
+            "bn": "আরবি শুনলে ছোট্ট একটা শব্দ কানে বাজে। সাতটি গুণ একের পর এক আসে, মাঝখানে কিছুই নেই। শুধু অষ্টমটির আগে আসে ওয়া, অর্থাৎ 'আর': সাইয়্যিবাতিন ওয়া আবকারা। প্রথম ছয়টি গুণ একই নারীর মধ্যে থাকতে পারে, শেষ দুটি পারে না। মুফাসসিররাও সেভাবেই পড়েন। কুরতুবী, ইবন কাসীর ও সা'দী সবাই বলেন, তাঁদের কেউ হতেন আগে বিবাহিতা, কেউ কুমারী। অতীত যা-ই হোক, দুজনের আগেই আছে সেই একই ছয়টি গুণ। আয়াত দুজনের মধ্যে কাউকে উপরে-নিচে রাখে না। আগে বিয়ে হয়েছিল যাঁর, তাঁকেও সে বিনা সংকোচে উত্তমদের মধ্যে গোনে।"
+          },
+          {
+            "en": "Al-Qurtubi looks into both names. Some say a woman is called thayyib because she returns, to her husband if he stays with her or to another if he parts from her. Others say it is because she has returned to her parents' house, and he calls this sounder, since not every such woman goes back to a husband. A bikr is so called because she is in the first state in which she was created. Neither name is a measure of her worth.",
+            "bn": "কুরতুবী দুটি নামেরই উৎস খোঁজেন। কেউ বলেন, সাইয়্যিব নামটা এসেছে ফিরে আসা থেকে। স্বামী সঙ্গে থাকলে তিনি স্বামীর কাছে ফেরেন, স্বামী ছেড়ে দিলে অন্য কারও কাছে। অন্যরা বলেন, তিনি মা-বাবার ঘরে ফিরে এসেছেন বলে এ নাম। কুরতুবী এ মতকে বেশি সঠিক বলেন, কারণ এমন সব নারী আবার স্বামীর ঘরে ফেরেন না। আর বিকর বলা হয়, কারণ যে প্রথম অবস্থায় তাঁর সৃষ্টি, তিনি এখনো সে অবস্থাতেই আছেন। দুটি নামের কোনোটাই তাঁর মর্যাদার মাপকাঠি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Description Settled on Them",
+          "bn": "বর্ণনাটি মিলে গেল তাঁদের সঙ্গেই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di tells how it ended. When the wives, may Allah be pleased with them, heard this warning, they hastened to please the Messenger of Allah ﷺ, and the description came to fit them; they became the best of the believing women. He finds a proof in their staying. Allah chooses for His Messenger ﷺ only the most complete of states, so when He chose that these wives remain with him, it showed that they were the best of women and the most complete. On his reading, the better wives of the verse were, in the end, the very women it addressed.",
+            "bn": "শেষটা কেমন হলো, সা'দী তা বলেন। স্ত্রীগণ, আল্লাহ তাঁদের উপর সন্তুষ্ট হোন, এ সতর্কবাণী শুনেই রাসূলুল্লাহ ﷺ-কে সন্তুষ্ট করতে ছুটে এলেন। ফলে বর্ণনাটি তাঁদের সঙ্গেই মিলে গেল, আর তাঁরা হলেন মু'মিন নারীদের মধ্যে সর্বোত্তম। তাঁদের রয়ে যাওয়াতেই তিনি প্রমাণ দেখেন। আল্লাহ তাঁর রাসূল ﷺ-এর জন্য সবচেয়ে পূর্ণ অবস্থাটিই বেছে নেন। তাই তিনি যখন এই স্ত্রীদের তাঁর সঙ্গে রেখে দিলেন, তখন বোঝা গেল তাঁরাই সর্বোত্তম ও পূর্ণতম নারী। এ পাঠে আয়াতের 'উত্তম স্ত্রী' শেষ পর্যন্ত তাঁরাই, যাঁদের উদ্দেশে কথাটা বলা হয়েছিল।"
+          },
+          {
+            "en": "So the limits need saying plainly. The verse records a warning from Allah to one household, and a condition that the commentators say was not met. It licenses nothing against any Mother of the Believers, whose honour 33:6 fixes, and nothing against any woman living. No husband may quote it at his wife, hold divorce over her, or tell her she can be replaced; the speaker here is Allah, and the household is His Messenger's ﷺ. Nor is it a scale for ranking women by their marriages.",
+            "bn": "তাই সীমাটা সোজাসুজি বলা দরকার। আয়াতে আছে একটি পরিবারের প্রতি আল্লাহর সতর্কবাণী, আর এমন এক শর্ত, যা মুফাসসিরদের কথায় পূরণ হয়নি। উম্মুল মু'মিনীনদের কারও বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না, তাঁদের সম্মান তো ৩৩:৬ আয়াতেই স্থির। জীবিত কোনো নারীর বিরুদ্ধেও দেয় না। কোনো স্বামী এ আয়াত স্ত্রীকে শুনিয়ে খোঁটা দিতে পারেন না, তালাকের ভয় দেখাতে পারেন না, বলতে পারেন না যে তার বদলে আরেকজন আনা যায়। এখানে কথা বলছেন আল্লাহ, আর ঘরটি তাঁর রাসূল ﷺ-এর। বিয়ের ইতিহাস দিয়ে নারীদের উঁচু-নিচু করার মাপকাঠিও এটি নয়।"
+          },
+          {
+            "en": "What a reader may take is the list, turned towards oneself. People build their sense of being needed on many things: looks, income, a family name, years of service. The verse names none of them. It names submission, faith, steady obedience, repentance, worship, and a word most commentators here read as fasting. 33:35 sets out a longer list of this kind for men and women together. All of it can be begun today. The women first addressed by these words answered them by becoming what they described.",
+            "bn": "পাঠক এখান থেকে নিতে পারেন তালিকাটা, নিজের দিকে ঘুরিয়ে। নিজেকে দরকারি ভাবার জন্য মানুষ কত কিছুর উপর ভর করে: চেহারা, আয়, বংশের নাম, বহু বছরের সেবা। আয়াত এর একটিরও নাম নেয় না। নাম নেয় আত্মসমর্পণ, ঈমান, অটল আনুগত্য, তওবা আর ইবাদতের, সঙ্গে এমন এক শব্দের, যাকে এখানকার অধিকাংশ মুফাসসির রোজা অর্থে পড়েন। ৩৩:৩৫ আয়াতে নারী-পুরুষ সবার জন্য এ ধরনের আরও লম্বা তালিকা আছে। এর সবই আজ থেকে শুরু করা যায়। যাঁদের প্রথম এ কথা শোনানো হয়েছিল, তাঁরা জবাব দিয়েছিলেন নিজেরাই সেই বর্ণনা হয়ে উঠে।"
+          }
+        ]
+      }
+    ]
+  },
   "66:6": {
     "sections": [
       {

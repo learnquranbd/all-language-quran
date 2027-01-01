@@ -73943,6 +73943,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Tell the truth clearly and kindly and leave hearts to Allah; then look at who is walking in front of you, and at who is following behind.",
     "lessonBn": "সত্য কথাটা পরিষ্কার করে, নরম করে বলুন, আর অন্তরের ভার আল্লাহর উপর ছেড়ে দিন। তারপর দেখুন আপনার সামনে কে হাঁটছে, আর পেছনে কে আসছে।"
+  },
+  "66:5": {
+    "reflectionEn": "The verse opens with perhaps, and it hangs on an if. If he parted from you all, his Lord could give him others. Then, where I expect beauty or family to be listed, it names other things: submitting, believing, devoutly obedient, repentant, worshipping, fasting as most explain it. Married before or never married comes last, the two side by side. These words were spoken to the honoured wives of the Prophet ﷺ, and they stayed his wives. I may not measure them by it, or frighten anyone in my own home with it. But I can let it question me. What do I think makes me hard to replace? Is any of it here? Repentant is there too, so the list has room for someone who has slipped.",
+    "reflectionBn": "আয়াতের শুরুতে 'সম্ভবত', আর পুরো কথাটা ঝুলে আছে এক 'যদি'-র উপর। তিনি যদি তোমাদের সবাইকে ছেড়ে দেন, তাঁর রব তাঁকে অন্যদের দিতে পারেন। এরপর ভেবেছিলাম রূপ বা বংশের কথা আসবে। এলো অন্য কিছু: আত্মসমর্পণ, ঈমান, একনিষ্ঠ আনুগত্য, তওবা, ইবাদত, আর অধিকাংশের ব্যাখ্যায় রোজা। আগে বিয়ে হয়েছিল কি হয়নি, সে কথা সবার শেষে, দুটোই পাশাপাশি। কথাগুলো বলা হয়েছিল নবী ﷺ-এর সম্মানিত স্ত্রীদের, আর তাঁরা তাঁর স্ত্রীই রয়ে গেছেন। এ আয়াত দিয়ে তাঁদের মাপার অধিকার আমার নেই, নিজের ঘরের কাউকে ভয় দেখানোরও নয়। তবে নিজেকে প্রশ্ন করতে পারি। কোন গুণের জোরে ভাবি যে আমার জায়গা কেউ নিতে পারবে না? তার কোনোটা কি এ তালিকায় আছে? তওবাকারীও তো এখানে আছেন। তাই যে পা পিছলেছে, তার জন্যও জায়গা আছে।",
+    "pointsEn": [
+      "If someone described me using only the qualities in this verse, which one could they say without hesitating?",
+      "What do I lean on to feel irreplaceable, and would it matter to Allah?",
+      "Have I ever used the fear of being left, in a marriage or a friendship, to win an argument?",
+      "Repentance is listed here as a strength. Do I treat my own turning back as a strength, or as something to hide?",
+      "Do I let a person's marital history change how much respect I give them?"
+    ],
+    "pointsBn": [
+      "শুধু এ আয়াতের গুণগুলো দিয়ে কেউ আমার পরিচয় দিতে চাইলে কোনটা সে বিনা দ্বিধায় বলতে পারবে?",
+      "কিসের ভরসায় আমি নিজেকে অপরিহার্য ভাবি? আল্লাহর কাছে কি তার কোনো দাম আছে?",
+      "সংসারে বা বন্ধুত্বে তর্কে জিততে আমি কি কখনো ছেড়ে যাওয়ার ভয় দেখিয়েছি?",
+      "তওবা এখানে গুণের তালিকায়। নিজের ফিরে আসাকে আমি কি গুণ মনে করি, নাকি লুকানোর জিনিস?",
+      "কারও আগে বিয়ে হয়েছিল কি না, তা জেনে তাকে সম্মান দেওয়ায় কি আমার কমবেশি হয়?"
+    ],
+    "lessonEn": "What makes a person better in Allah's words is faith, obedience, repentance and worship; grow in these, and never turn the fear of being replaced into a weapon.",
+    "lessonBn": "আল্লাহর কথায় মানুষ উত্তম হয় ঈমান, আনুগত্য, তওবা আর ইবাদতে। এগুলোতেই এগিয়ে যান, আর ছেড়ে যাওয়ার ভয়কে কখনো অস্ত্র বানাবেন না।"
   }
 };
 
