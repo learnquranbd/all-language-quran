@@ -76881,6 +76881,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "You are going back to the One who began you, and He rewards with justice. Do today one good deed you would be glad to find waiting there.",
     "lessonBn": "যিনি আপনাকে শুরু করেছেন, তাঁর কাছেই আপনি ফিরে যাচ্ছেন, আর তিনি প্রতিদান দেন ইনসাফের সঙ্গে। আজই এমন একটা ভালো কাজ করুন, যা সেখানে পেলে আপনি খুশি হবেন।"
+  },
+  "28:30": {
+    "reflectionEn": "He left his family in the cold and walked to a fire, hoping for directions or a burning stick. What he found was a call that knew his name. Before any task is mentioned, before the staff, the hand or Pharaoh, he is told who is speaking: I am Allah, Lord of the worlds. The place is described with care, a bank, a valley, a blessed spot, a tree, and yet none of these is what matters most. They are only where he was standing when his Lord called him. I am not called as he was. But His words have reached me too, often in the middle of some small errand. Do I stop for them, and do I remember first whose words they are?",
+    "reflectionBn": "পরিবারকে শীতের মধ্যে রেখে তিনি আগুনের দিকে হেঁটে গেলেন। আশা ছিল পথের খবর মিলবে, নয়তো একখণ্ড জ্বলন্ত কাঠ। গিয়ে পেলেন এমন এক ডাক, যে ডাক তাঁর নাম জানে। তখনো কোনো দায়িত্বের কথা ওঠেনি। লাঠি, হাত, ফেরাউন, কিছুই আসেনি। আগে জানানো হলো কে কথা বলছেন: আমিই আল্লাহ, জগৎসমূহের রব। জায়গাটার বর্ণনা এসেছে যত্ন করে: উপত্যকা, তার কিনারা, বরকতময় একখণ্ড জমি, একটি গাছ। তবু আসল কথা এগুলোর কোনোটি নয়। রব যখন ডাকলেন, তিনি তখন এখানে দাঁড়িয়ে ছিলেন, এটুকুই। তাঁকে যেভাবে ডাকা হয়েছিল, আমাকে সেভাবে ডাকা হয় না। কিন্তু আল্লাহর কথা আমার কাছেও পৌঁছেছে, অনেক সময় ছোটখাটো কাজের মাঝখানেই। আমি কি তার জন্য থামি? আর কথাগুলো কার, সেটা কি আগে মনে করি?",
+    "pointsEn": [
+      "When I open the Qur'an, do I remember who is speaking before I look for what I want from it?",
+      "What small errand was I busy with the last time something turned me back to Allah?",
+      "If Allah is Lord of all the worlds, whose approval am I still treating as if it ruled mine?",
+      "Is there a place where Allah showed me kindness, and do I thank Him for it when I remember that place?",
+      "When the call to prayer comes while my hands are full, what do I usually do next?"
+    ],
+    "pointsBn": [
+      "কুরআন খুলে নিজের দরকারি কথাটা খোঁজার আগে আমি কি মনে করি, কথা বলছেন কে?",
+      "শেষবার যখন কিছু একটা আমাকে আল্লাহর দিকে ফিরিয়েছিল, তখন আমি কোন ছোট কাজে ব্যস্ত ছিলাম?",
+      "আল্লাহ যদি সব জগতের রব হন, তবে কার সন্তুষ্টিকে আমি এখনো নিজের জগতের মালিক বানিয়ে রেখেছি?",
+      "এমন কোনো জায়গা কি আছে যেখানে আল্লাহ আমাকে দয়া করেছিলেন? জায়গাটা মনে পড়লে কি তাঁর শোকর করি?",
+      "হাতভরা কাজের মধ্যে আযান এলে আমি সাধারণত এরপর কী করি?"
+    ],
+    "lessonEn": "Before anything is asked of you, know who is asking. Let Allah, Lord of the worlds, be the first thing you remember when His words reach you.",
+    "lessonBn": "কী করতে বলা হচ্ছে তার আগে জানুন কে বলছেন। আল্লাহর কথা কানে এলে সবার আগে মনে করুন, তিনি জগৎসমূহের রব।"
   }
 };
 

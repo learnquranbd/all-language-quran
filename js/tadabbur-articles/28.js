@@ -3283,6 +3283,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "Coming Up to the Flame",
+          "bn": "আগুনের কাছে এসে"
+        },
+        "p": [
+          {
+            "en": "Fa-lamma ataha nudiya: so when he came to it, he was called. In 28:29 Musa (AS) had seen a fire by the Mount, told his family to wait, and gone for news of the road or a burning brand. Now he arrives. What is the it that he came to? At-Tabari answers: the fire he had perceived. Al-Qurtubi answers: the tree, with its pronoun placed ahead of it. On the ground the two answers meet, for Ibn Kathir says he found the fire blazing in a green tree on the side of the mountain, and stood astonished before it.",
+            "bn": "ফালাম্মা আতাহা নূদিয়া: যখন তিনি তার কাছে এলেন, তাঁকে ডাকা হলো। ২৮:২৯ আয়াতে মূসা (আঃ) তূরের পাশে আগুন দেখেছিলেন। পরিবারকে অপেক্ষা করতে বলে গিয়েছিলেন পথের খবর বা একখণ্ড জ্বলন্ত কাঠ আনতে। এবার তিনি পৌঁছালেন। কিন্তু 'তার' বলতে কীসের কাছে? তাবারীর উত্তর: যে আগুন তিনি দেখেছিলেন। কুরতুবীর উত্তর: গাছটির কাছে, শুধু সর্বনামটি গাছের আগে এসেছে। বাস্তবে দুই উত্তর এক জায়গাতেই মেলে। ইবন কাসীর বলেন, পাহাড়ের গায়ে এক সবুজ গাছে তিনি আগুনটি জ্বলতে দেখেন, আর তার সামনে বিস্ময়ে দাঁড়িয়ে পড়েন।"
+          },
+          {
+            "en": "The fire is not named in this verse at all. What the verse names is a bank, a valley, a spot of ground and a tree. The call at the fire is told with this same verb, nudiya, in 20:11 and 27:8 as well, and the reflection on 27:8 looks at the way it leaves the caller unstated for a moment. At-Tabari supplies Him here: Allah called Musa. What this telling adds is the place, in more detail than any other, and it is the only one that mentions the tree.",
+            "bn": "এই আয়াতে আগুনের নামটিও নেই। আছে উপত্যকা, তার কিনারা, একখণ্ড জমি আর একটি গাছ। আগুনের কাছের এই ডাকের কথা ২০:১১ ও ২৭:৮ আয়াতেও একই ক্রিয়া 'নূদিয়া' দিয়ে বলা হয়েছে। ক্রিয়াটি যে মুহূর্তের জন্য আহ্বানকারীর নাম উহ্য রাখে, ২৭:৮ আয়াতের আলোচনায় সে কথা আছে। এখানে তাবারী নামটি বলে দেন: আল্লাহ মূসাকে ডাকলেন। এই বর্ণনার বাড়তি দান হলো জায়গাটি। আর কোথাও তা এত খুলে বলা হয়নি, গাছের কথাও এসেছে শুধু এখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Bank on His Right",
+          "bn": "তাঁর ডান হাতের কিনারা"
+        },
+        "p": [
+          {
+            "en": "Min shati'i l-wadi l-ayman: from the right bank of the valley. The word shati' comes nowhere else in the Qur'an. At-Tabari explains it as the shatt, the side of the valley and its edge, and al-Qurtubi likewise says that shati' and shatt both mean its side. Al-ayman, the right, describes the bank, at-Tabari says, and it means the right of Musa (AS). He supports this with Mujahid, who in one report says: the side of the valley to the right of Musa, at the Tur.",
+            "bn": "মিন শাতিইল ওয়াদিল আইমান: উপত্যকার ডান কিনারা থেকে। 'শাতি' শব্দটি কুরআনে আর কোথাও আসেনি। তাবারী এর অর্থ বলেন শাত্ত, মানে উপত্যকার পাশ, তার ধার। কুরতুবীও বলেন, শাতি আর শাত্ত দুটিরই অর্থ উপত্যকার পাশ। 'আইমান' বা ডান কথাটি কিনারার বিশেষণ, বলেন তাবারী, আর তা মূসা (আঃ)-এর ডান দিক। সমর্থনে তিনি মুজাহিদের কথা আনেন। একটি বর্ণনায় মুজাহিদ বলেন: তূরের কাছে, উপত্যকার যে পাশ মূসার ডানে।"
+          },
+          {
+            "en": "Al-Baghawi says the same. Al-Qurtubi gives it first too, then adds that it has been said to mean the right of the mountain. Ibn Kathir draws the scene: the side of the valley next to the mountain, on his right, towards the west. He sets it beside 28:44, which speaks of the western side, and concludes that Musa (AS) was walking in the direction of the qibla with the western mountain on his right. The reflection on 19:52 tells why some commentators would not give a mountain a right hand, and how as-Sa'di also heard blessing in the word.",
+            "bn": "বাগাভীও একই কথা বলেন। কুরতুবীও আগে এই অর্থটিই দেন, তারপর জানান, কেউ কেউ বলেছেন পাহাড়ের ডান দিক। ইবন কাসীর দৃশ্যটা এঁকে দেখান: উপত্যকার যে পাশ পাহাড়ের লাগোয়া, তাঁর ডানে, পশ্চিম দিকে। পশ্চিম পাশের কথা আছে ২৮:৪৪ আয়াতে, সেটি তিনি পাশে রাখেন। তা থেকে তাঁর সিদ্ধান্ত, মূসা (আঃ) হাঁটছিলেন কিবলার দিকে, আর পশ্চিমের পাহাড়টি ছিল তাঁর ডানে। পাহাড়ের আবার ডান-বাম কী, কয়েকজন তাফসীরকারের এই আপত্তি ১৯:৫২ আয়াতের আলোচনায় আছে। সা'দী যে শব্দটিতে বরকতের অর্থও শুনেছেন, তা-ও সেখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Blessed the Ground",
+          "bn": "জমিটুকু বরকতময় হলো কেন"
+        },
+        "p": [
+          {
+            "en": "Fi l-buq'ati l-mubaraka: in the blessed spot. Buq'a too is found only in this verse. At-Tabari joins the phrase to the bank: Allah called Musa (AS) from the right bank of the valley, in the blessed spot of it. Why blessed? Al-Baghawi answers that it was blessed for Musa, and that Allah made it so because He spoke to him there and sent him as a prophet. He also quotes 'Ata', who takes the word to mean hallowed, which is how 20:12 and 79:16 describe the valley.",
+            "bn": "ফিল বুকআতিল মুবারাকা: বরকতময় জমিটুকুতে। 'বুকআ' শব্দটিও কুরআনে শুধু এই আয়াতে আছে। তাবারী কথাটিকে কিনারার সঙ্গে জোড়েন: আল্লাহ মূসা (আঃ)-কে ডাকলেন উপত্যকার ডান কিনারা থেকে, তারই বরকতময় অংশে। বরকতময় কেন? বাগাভীর উত্তর, তা বরকতময় ছিল মূসার জন্য। আল্লাহ সেখানে তাঁর সঙ্গে কথা বলেছেন, তাঁকে নবী করে পাঠিয়েছেন, তাই জায়গাটিকে বরকতময় করেছেন। বাগাভী আতার কথাও আনেন। আতার মতে এর মানে পবিত্র, আর ২০:১২ ও ৭৯:১৬ আয়াতে উপত্যকাটির বর্ণনা এভাবেই এসেছে।"
+          },
+          {
+            "en": "So al-Baghawi finds the reason in what Allah did there, and looks for nothing in the soil itself. Ma'arif al-Qur'an ties the blessing to the light shown there in the form of fire, and draws a general lesson: when something virtuous happens at a place, that place becomes blessed as well. That is its inference, and it is given here as such. None of the commentaries read here tells the reader to go looking for the spot. Elsewhere the Qur'an uses the same word, mubarak, for the House at Bakka (3:96), for the Book (38:29) and for a night (44:3). In each, the blessing is Allah's gift.",
+            "bn": "বাগাভী তাহলে কারণ খুঁজে পান সেখানে আল্লাহ যা করেছেন তার মধ্যে, মাটির ভেতরে আলাদা কিছু খোঁজেন না। মাআরিফুল কুরআন বরকতটিকে জোড়ে সেখানে আগুনের রূপে দেখানো আলোর সঙ্গে। তা থেকে সাধারণ এক শিক্ষাও টানে: কোনো জায়গায় ভালো কিছু ঘটলে জায়গাটিও বরকতময় হয়ে ওঠে। এটি ওই তাফসীরের নিজের সিদ্ধান্ত, এখানে সেভাবেই বলা হলো। এখানে পড়া কোনো তাফসীর পাঠককে জায়গাটি খুঁজতে যেতে বলে না। 'মুবারাক' শব্দটি কুরআন অন্যত্র বলেছে বাক্কার ঘরের জন্য (৩:৯৬), কিতাবের জন্য (৩৮:২৯), এক রাতের জন্য (৪৪:৩)। প্রতিবারই বরকত আল্লাহর দান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Tree, or Beside It",
+          "bn": "গাছ থেকে, নাকি গাছের কাছ থেকে"
+        },
+        "p": [
+          {
+            "en": "Mina sh-shajara: from the tree. The verse has now said from twice. Al-Qurtubi explains that both mark where the call began: it reached Musa (AS) from the bank of the valley, from the direction of the tree. The second phrase, he says, stands in place of the first and narrows it, because the tree was growing on that bank. Read in order, the words bring the listener closer step by step, as a traveller comes closer: a valley, its bank, a blessed spot, one tree.",
+            "bn": "মিনাশ শাজারা: গাছ থেকে। আয়াতে 'থেকে' কথাটি এ নিয়ে দুবার এল। কুরতুবী বোঝান, দুটিই বলে ডাকের শুরু কোথায়: মূসা (আঃ)-এর কাছে ডাক এসেছে উপত্যকার কিনারা থেকে, গাছটির দিক থেকে। তাঁর মতে দ্বিতীয় কথাটি প্রথমটির জায়গায় বসে তাকে আরও নির্দিষ্ট করে, কারণ গাছটি জন্মেছিল ওই কিনারাতেই। শব্দগুলো পরপর পড়লে শ্রোতাও পথিকের মতো ধাপে ধাপে কাছে আসে: উপত্যকা, তার কিনারা, বরকতময় জমিটুকু, তারপর একটি গাছ।"
+          },
+          {
+            "en": "At-Tabari records a view that from the tree means at the tree, and gives its chain to Qatada, who said: he was called from beside the tree. Al-Baghawi and al-Qurtubi both write, from the direction of the tree, and al-Muyassar, from the side of the tree. All these phrases tell where the call was heard. None of them makes the tree the speaker. The verse leaves no room for that in any case, since the One who says I in it gives His name at once: I am Allah.",
+            "bn": "তাবারী একটি মত আনেন যে 'গাছ থেকে' মানে গাছের কাছে। সনদসহ কাতাদার কথা দেন: তাঁকে ডাকা হয়েছিল গাছটির কাছ থেকে। বাগাভী ও কুরতুবী দুজনেই লেখেন, গাছের দিক থেকে। মুয়াসসার লেখে, গাছের পাশ থেকে। সব কটি কথাই জানায় ডাক কোথা থেকে শোনা গিয়েছিল। গাছকে বক্তা বানায় না কোনোটিই। আয়াতে অবশ্য সে সুযোগও নেই। যিনি 'আমি' বলছেন, তিনি সঙ্গে সঙ্গেই নিজের নাম বলে দিচ্ছেন: আমিই আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tree Nobody Could Settle",
+          "bn": "কোন গাছ, মীমাংসা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Which tree was it? The early reports give several names. At-Tabari has boxthorn, 'awsaj, from Qatada, who says the staff of Musa (AS) was of boxthorn too. Through Ibn Ishaq he has bramble, 'ullayq, from some of the people of knowledge, with a note that some of the People of the Book say boxthorn. Ibn Kathir carries the bramble report with Wahb ibn Munabbih's name on it. Al-Baghawi lists Muqatil and al-Kalbi beside Qatada for boxthorn, and gives from Ibn 'Abbas (RA) that it was a jujube, 'unnab.",
+            "bn": "গাছটি কী গাছ ছিল? প্রাচীন বর্ণনাগুলো কয়েকটি নাম দেয়। তাবারী কাতাদা থেকে আনেন আওসাজ, এক ধরনের কাঁটাঝোপ। কাতাদা বলেন, মূসা (আঃ)-এর লাঠিও ছিল আওসাজের। ইবন ইসহাকের সূত্রে তাবারী কয়েকজন আলেমের কথা আনেন যে সেটি উল্লাইক, আরেক কাঁটালতা। সঙ্গে টীকা, আহলে কিতাবের কেউ কেউ বলে আওসাজ। উল্লাইকের বর্ণনাটি ইবন কাসীর আনেন ওয়াহব ইবন মুনাব্বিহের নামে। বাগাভী আওসাজের পক্ষে কাতাদার পাশে মুকাতিল ও কালবীর নাম লেখেন, আর ইবন আব্বাস (রাঃ) থেকে আনেন যে গাছটি ছিল উন্নাব, মানে কুলজাতীয় গাছ।"
+          },
+          {
+            "en": "There is also a report from Ibn Mas'ud (RA), as al-Baghawi names him, that it was a green samura; at-Tabari has it from 'Abdullah, who says that he saw the tree. None of these is raised to the Prophet ﷺ, and the commentaries read here list them without choosing. The verse says only the tree, and goes on to what was said from it. A reader loses nothing by leaving the name open. Had it been needed for guidance, we may suppose it would have been given.",
+            "bn": "আরেকটি বর্ণনা আছে, বাগাভী যাঁর নাম দেন ইবন মাসউদ (রাঃ): গাছটি ছিল সবুজ সামুরা। তাবারী তা আনেন আবদুল্লাহ থেকে, যিনি বলেন গাছটি তিনি দেখেছেন। এগুলোর কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায় না। এখানে পড়া তাফসীরগুলোও নামগুলো সাজিয়ে দেয়, কোনো একটি বেছে নেয় না। আয়াত শুধু বলে গাছটি, তারপর চলে যায় সেখান থেকে যা বলা হলো তার দিকে। নামটা খোলা রেখে দিলে পাঠকের কোনো ক্ষতি নেই। হেদায়াতের জন্য দরকার হলে, ধরে নেওয়া যায়, নামটি বলা হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Name, Then the Lord's",
+          "bn": "আগে তাঁর নাম, তারপর রবের"
+        },
+        "p": [
+          {
+            "en": "An ya Musa inni ana Allahu rabbu l-'alamin: O Musa, I am Allah, Lord of the worlds. Ibn Kathir explains: He who is addressing you and speaking to you is the Lord of the worlds, who does what He wills; there is no god other than Him and no lord besides Him. Al-Qurtubi says the sentence denies lordship to anyone else. As-Sa'di hears two things told in it, that He is God and that He is Lord, and says it follows that He will command His worship, as 20:14 states openly.",
+            "bn": "আন ইয়া মূসা ইন্নী আনাল্লাহু রাব্বুল আলামীন: হে মূসা, আমিই আল্লাহ, জগৎসমূহের রব। ইবন কাসীর বোঝান: যিনি তোমাকে সম্বোধন করছেন, তোমার সঙ্গে কথা বলছেন, তিনি জগৎসমূহের রব। তিনি যা চান তা-ই করেন। তিনি ছাড়া কোনো ইলাহ নেই, কোনো রবও নেই। কুরতুবী বলেন, বাক্যটি আর কারও রব হওয়াকে নাকচ করে। সা'দী এতে দুটি খবর শোনেন: তিনি ইলাহ, আর তিনি রব। এ থেকেই আসে যে তিনি নিজের ইবাদতের আদেশ দেবেন, যা ২০:১৪ আয়াতে স্পষ্ট করে বলা আছে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets this wording beside 20:12 and 27:8 and says that the meanings are almost the same, each told in words that suit its setting. The reflection on 27:9 and 27:10 lines the wordings up. Here one may ask what suits this surah, and what follows is this article's own reading. Lord of the worlds appears in al-Qasas only in this verse. Further on, Pharaoh tells his chiefs that he knows of no god for them but himself (28:38), and in 79:24 he says, I am your lord, the most high.",
+            "bn": "মাআরিফুল কুরআন এই কথাগুলোকে ২০:১২ ও ২৭:৮ আয়াতের পাশে রাখে। বলে, অর্থ প্রায় একই, প্রতিটি এসেছে তার জায়গার সঙ্গে মানানসই শব্দে। ২৭:৯ ও ২৭:১০ আয়াতের আলোচনায় কথাগুলো পাশাপাশি সাজানো আছে। এই সূরার সঙ্গে মানানসই কোন দিক থেকে, সে প্রশ্ন করা যায়। এরপর যা বলা হচ্ছে তা এই লেখার নিজের পাঠ। সূরা কাসাসে 'জগৎসমূহের রব' কথাটি আছে শুধু এই আয়াতে। পরে ফেরাউন তার সভাসদদের বলে, নিজেকে ছাড়া তাদের আর কোনো ইলাহ সে জানে না (২৮:৩৮)। ৭৯:২৪ আয়াতে সে বলে, আমিই তোমাদের সবচেয়ে বড় রব।"
+          },
+          {
+            "en": "God and lord: he claims both words that as-Sa'di found in the call. So Musa (AS) was told at the tree to whom both belong, before he was sent to stand in front of the man who claimed them. He will carry this same title there (26:16), and Pharaoh will question it (26:23). The one who must face a great man's boast has first been told who is Lord of that man as well. This concerns Pharaoh in his own story, and it licenses nothing against any living person or community.",
+            "bn": "ইলাহ আর রব: সা'দী ডাকের মধ্যে যে দুটি কথা পেয়েছিলেন, ফেরাউন দুটিই নিজের জন্য দাবি করে। সেই দাবিদারের সামনে পাঠানোর আগেই মূসা (আঃ)-কে গাছের কাছে জানানো হলো, দুটিই আসলে কার। এই একই পরিচয় নিয়ে তিনি সেখানে যাবেন (২৬:১৬), আর ফেরাউন তা নিয়ে প্রশ্ন তুলবে (২৬:২৩)। এক প্রতাপশালীর দম্ভের সামনে যাঁকে দাঁড়াতে হবে, তাঁকে আগেই জানানো হলো সেই প্রতাপশালীরও রব কে। কথাটা ফেরাউনকে নিয়ে, তার নিজের কাহিনিতে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard, and Not Pictured",
+          "bn": "শোনা গেল, ছবি আঁকা গেল না"
+        },
+        "p": [
+          {
+            "en": "How did a man hear his Lord from beside a tree? The commentators affirm it and set a limit. Ibn Kathir closes his note by saying that Allah is exalted above any likeness to created things, in His essence and attributes, His words and His acts. Al-Qurtubi quotes al-Mahdawi: Allah spoke to Musa (AS) from above His Throne and let him hear His speech from the tree, in the way He willed, and He may not be described with moving from place to place or any such quality of created beings.",
+            "bn": "গাছের কাছ থেকে একজন মানুষ তাঁর রবের কথা শুনলেন কীভাবে? তাফসীরকারেরা কথাটি মেনে নেন, আর একটি সীমা টেনে দেন। ইবন কাসীর তাঁর আলোচনা শেষ করেন এই বলে যে সত্তায়, গুণে, কথায় ও কাজে আল্লাহ সৃষ্টির সঙ্গে সব রকম সাদৃশ্যের ঊর্ধ্বে। কুরতুবী মাহদাবীর কথা আনেন: আল্লাহ তাঁর আরশের উপর থেকে মূসা (আঃ)-এর সঙ্গে কথা বলেছেন, আর যেভাবে চেয়েছেন সেভাবে গাছের দিক থেকে তাঁকে নিজের কথা শুনিয়েছেন। এক জায়গা থেকে আরেক জায়গায় সরে যাওয়া বা সৃষ্টির এমন কোনো বৈশিষ্ট্য তাঁর বেলায় বলা চলে না।"
+          },
+          {
+            "en": "Al-Qurtubi goes on to record what some theologians said about the manner of that hearing. They did not agree, and this article neither follows the debate nor picks a side. One sentence he takes from Abu l-Ma'ali is enough here: Allah created in Musa (AS) a knowledge beyond doubt, so that he knew it was Allah's speech he heard and Allah who had called him. No commentary read here brings a hadith about this call. Al-Qurtubi cites one about a kind of tree, but it does not concern Musa, so it is left aside.",
+            "bn": "সেই শোনার ধরন নিয়ে কয়েকজন কালামবিদ কী বলেছেন, কুরতুবী এরপর তা লিখে রাখেন। তাঁরা একমত হননি। এই লেখা সে বিতর্কে ঢোকে না, কারও পক্ষও নেয় না। আবুল মাআলী থেকে নেওয়া তাঁর একটি কথাই এখানে যথেষ্ট: আল্লাহ মূসা (আঃ)-এর মধ্যে সন্দেহহীন এক জ্ঞান সৃষ্টি করে দেন। তাই তিনি জানতেন, যা শুনছেন তা আল্লাহর কথা, আর যিনি ডেকেছেন তিনি আল্লাহ। এই ডাক নিয়ে এখানে পড়া কোনো তাফসীর হাদীস আনে না। কুরতুবী এক জাতের গাছ নিয়ে একটি হাদীস আনেন, কিন্তু তা মূসার ঘটনা নিয়ে নয়, তাই সেটি এখানে রাখা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drawn Close Before Being Sent",
+          "bn": "পাঠানোর আগে কাছে টানা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends with a careful distinction. By these words, he says, Musa (AS) became one of Allah's chosen ones, and not yet one of His messengers, because a man becomes a messenger only once he is commanded with the message, and that command came after this speech. Al-Baghawi, explaining why the spot was blessed, names both together: Allah spoke to him there and sent him as a prophet. One is weighing a single sentence, the other looking at the whole night, so the two need not collide.",
+            "bn": "কুরতুবী শেষ করেন সূক্ষ্ম এক পার্থক্য টেনে। তাঁর কথায়, এই বাক্যের মধ্য দিয়ে মূসা (আঃ) আল্লাহর বাছাই করা বান্দাদের একজন হলেন, রাসূলদের একজন তখনো নন। কারণ রিসালাতের আদেশ পেলে তবেই কেউ রাসূল হন, আর সে আদেশ এসেছে এ কথার পরে। বাগাভী জায়গাটির বরকতের কারণ বলতে গিয়ে দুটি কথা একসঙ্গে বলেন: আল্লাহ সেখানে তাঁর সঙ্গে কথা বলেছেন, আর তাঁকে নবী করে পাঠিয়েছেন। একজন মাপছেন একটিমাত্র বাক্য, অন্যজন দেখছেন গোটা রাতটা। তাই দুই কথায় বিরোধ ধরার দরকার নেই।"
+          },
+          {
+            "en": "The surah lets the order be seen. First comes the name of his Lord, in this verse. Then the staff in 28:31, the hand in 28:32, and only there the mention of Pharaoh and his chiefs. An older promise is also being kept. In 28:7 his mother was told two things: We will return him to you, and We will make him one of the messengers. The first came true while he was still an infant (28:13). With this call, years later and far from her house, the second begins.",
+            "bn": "সূরাটি এই ক্রম চোখে দেখিয়ে দেয়। সবার আগে, এই আয়াতে, তাঁর রবের নাম। তারপর ২৮:৩১ আয়াতে লাঠি, ২৮:৩২ আয়াতে হাত। ফেরাউন ও তার সভাসদদের কথা আসে কেবল সেখানে গিয়ে। পুরোনো এক ওয়াদাও এখানে পূরণ হচ্ছে। ২৮:৭ আয়াতে তাঁর মাকে দুটি কথা বলা হয়েছিল: আমি তাকে তোমার কাছে ফিরিয়ে দেব, আর তাকে রাসূলদের একজন বানাব। প্রথমটি সত্যি হয়েছিল তাঁর শিশুকালেই (২৮:১৩)। বহু বছর পর, মায়ের ঘর থেকে অনেক দূরে, এই ডাক দিয়ে শুরু হলো দ্বিতীয়টি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Called in Mid-Errand",
+          "bn": "কাজের মাঝখানে ডাক"
+        },
+        "p": [
+          {
+            "en": "The form nudiya, was called, comes four times in the Qur'an. Three are for Musa (AS) at the fire. The fourth is in 62:9, when the call is made for the prayer on Friday, and those who believe are told to leave their trade and hasten to the remembrance of Allah. The two calls are not alike: his Lord spoke to Musa, and a human voice calls us. No one today may claim what was given to him. It is only an echo, but both calls find people busy with something they need.",
+            "bn": "'নূদিয়া', মানে ডাকা হলো, ঠিক এই রূপটি কুরআনে এসেছে চারটি জায়গায়। তিনবার আগুনের কাছে মূসা (আঃ)-এর জন্য। চতুর্থবার ৬২:৯ আয়াতে, যখন জুমার দিনে নামাযের জন্য ডাকা হয়। মুমিনদের তখন বলা হয় বেচাকেনা ছেড়ে আল্লাহর স্মরণের দিকে ছুটতে। দুই ডাক এক রকম নয়। মূসার সঙ্গে কথা বলেছেন তাঁর রব, আর আমাদের ডাকে মানুষের কণ্ঠ। তাঁকে যা দেওয়া হয়েছিল, আজ কেউ তা দাবি করতে পারে না। এ শুধু এক প্রতিধ্বনি। তবু দুই ডাকই মানুষকে পায় দরকারি কোনো কাজের মাঝখানে।"
+          },
+          {
+            "en": "So the next time the call to prayer finds you at the stove, in a queue or halfway through a message, think of a man who had gone out for a burning stick. Put down what can be put down. Then stand and recite, and listen for the title that Musa (AS) heard on the bank of the valley. It is in your own mouth in al-Fatiha, near the start of every prayer: praise belongs to Allah, Lord of the worlds (1:2). Say it slowly enough to know whom you are speaking to.",
+            "bn": "এরপর যেদিন চুলার পাশে, লাইনে দাঁড়িয়ে বা আধলেখা বার্তার মাঝখানে আযান আসবে, সেই মানুষটির কথা ভাবুন যিনি বেরিয়েছিলেন একখণ্ড জ্বলন্ত কাঠের খোঁজে। যা নামিয়ে রাখা যায়, নামিয়ে রাখুন। তারপর দাঁড়িয়ে পড়ুন, আর কান পেতে শুনুন সেই পরিচয়, যা মূসা (আঃ) শুনেছিলেন উপত্যকার কিনারায়। প্রতি নামাযের শুরুর দিকে, সূরা ফাতিহায়, তা আপনার নিজের মুখেই আছে: সব প্রশংসা আল্লাহর, যিনি জগৎসমূহের রব (১:২)। এমন ধীরে বলুন, যেন টের পান কার সঙ্গে কথা বলছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "28:31": {
     "sections": [
       {
