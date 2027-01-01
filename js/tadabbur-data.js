@@ -74703,6 +74703,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Care for people, call them clearly and pray for them by name, but do not break yourself trying to open a heart that only Allah can open.",
     "lessonBn": "মানুষের ভালো চান, পরিষ্কার করে ডাকুন, নাম ধরে তাদের জন্য দোয়া করুন। কিন্তু যে অন্তর কেবল আল্লাহই খুলতে পারেন, তা খুলতে গিয়ে নিজেকে ভেঙে ফেলবেন না।"
+  },
+  "8:59": {
+    "reflectionEn": "They were still alive, so they thought they had won something. The verse takes that thought and closes it in a few words: you have not got ahead, and you cannot put yourself beyond Allah's reach. It speaks of those who disbelieved in the time of the Prophet ﷺ, and it gives me no leave to pin their description on anyone today. But I know the thought. A lie was never found out. A debt was never asked for. Months passed, nothing happened, and I began to call the matter closed. Perhaps it was not closed. Perhaps I was being given time by One who could have stopped me at any moment. Time like that is no prize for running well. It is room to turn round.",
+    "reflectionBn": "তারা তখনো বেঁচে ছিল, তাই ভেবেছিল কিছু একটা জিতে গেছে। আয়াতটি অল্প কয়েকটি শব্দে সেই ভাবনার ইতি টেনে দেয়: তোমরা এগিয়ে যাওনি, আর আল্লাহর নাগালের বাইরে যাওয়ার সাধ্যও তোমাদের নেই। কথাটা নবীজি ﷺ-এর যুগে যারা কুফরী করেছিল তাদের নিয়ে। আজকের কারও গায়ে সেই পরিচয় সেঁটে দেওয়ার অনুমতি এতে আমি পাই না। তবে ভাবনাটা আমার চেনা। একটা মিথ্যা কখনো ধরা পড়েনি। একটা পাওনা কেউ চাইতে আসেনি। মাসের পর মাস গেল, কিছুই হলো না, আর আমিও ধরে নিলাম ব্যাপারটা চুকে গেছে। হয়তো চোকেনি। হয়তো আমাকে সময় দেওয়া হচ্ছিল, আর দিচ্ছিলেন তিনি, যিনি যেকোনো মুহূর্তে আমাকে থামিয়ে দিতে পারতেন। এমন সময় ভালো দৌড়ানোর পুরস্কার নয়। এ হলো ঘুরে দাঁড়ানোর সুযোগ।",
+    "pointsEn": [
+      "What have I filed away as over, only because nobody ever asked me about it?",
+      "When trouble passes me by, is my first thought thanks, or relief that I got away with something?",
+      "If the time I have now was given to me for one repair, which repair would it be?",
+      "When someone who did wrong seems to be doing well, what do I quietly conclude about Allah?",
+      "Is there a person I have written off, while Allah is still giving them time?"
+    ],
+    "pointsBn": [
+      "কোন ব্যাপারটা আমি চুকে গেছে বলে তুলে রেখেছি, শুধু এই কারণে যে কেউ কখনো জিজ্ঞেস করেনি?",
+      "বিপদ পাশ কাটিয়ে গেলে আমার মনে আগে কী আসে: শোকর, নাকি পার পেয়ে যাওয়ার স্বস্তি?",
+      "হাতের এই সময়টুকু যদি একটা ভুল শোধরানোর জন্যই পেয়ে থাকি, তবে সেটা কোন ভুল?",
+      "অন্যায় করেও কেউ ভালো আছে দেখলে আল্লাহর ব্যাপারে আমি মনে মনে কী ধরে নিই?",
+      "এমন কেউ কি আছে, যাকে আমি বাতিলের খাতায় ফেলে দিয়েছি, অথচ আল্লাহ তাকে এখনো সময় দিচ্ছেন?"
+    ],
+    "lessonEn": "Being spared is not the same as getting away; take the time you have been given as a chance to turn back, not as proof that the matter is closed.",
+    "lessonBn": "রেহাই পাওয়া আর পার পেয়ে যাওয়া এক কথা নয়। হাতে যে সময় পেয়েছেন, তাকে ফিরে আসার সুযোগ ভাবুন, হিসাব চুকে যাওয়ার প্রমাণ ভাববেন না।"
   }
 };
 

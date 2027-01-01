@@ -6071,6 +6071,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:59": {
+    "sections": [
+      {
+        "h": {
+          "en": "Home Alive From Badr",
+          "bn": "বদর থেকে প্রাণ নিয়ে ফেরা"
+        },
+        "p": [
+          {
+            "en": "Wa-la yahsabanna lladhina kafaru sabaqu, innahum la yu'jizun: and let not those who disbelieve think they have got ahead; they will not frustrate. It is a verse of eight Arabic words, standing between a rule about a pact whose betrayal is feared (8:58) and the order to prepare strength (8:60). Each of those has its own reflection. This verse commands no action at all. It takes hold of a thought in someone's mind, the thought of having got away, and says that it is wrong.",
+            "bn": "ওয়ালা ইয়াহসাবান্নাল্লাযীনা কাফারূ সাবাকূ, ইন্নাহুম লা ইউ'জিযূন: যারা কুফরী করেছে তারা যেন মনে না করে যে তারা এগিয়ে গেছে; তারা অপারগ করতে পারবে না। আরবীতে মাত্র আটটি শব্দ। আগে আছে এমন চুক্তির বিধান, যা ভাঙার আশঙ্কা দেখা দিয়েছে (৮:৫৮)। পরে আছে শক্তি প্রস্তুত রাখার আদেশ (৮:৬০)। দুটির আলোচনাই আলাদা জায়গায় আছে। এ আয়াত কোনো কাজের হুকুম দেয় না। মানুষের মনের একটা ভাবনা, 'পার পেয়ে গেছি', সেটাকে ধরে আর বলে দেয়: ভাবনাটা ভুল।"
+          },
+          {
+            "en": "Whose thought was it? Al-Baghawi says the verse came down about the idolaters who were routed on the day of Badr; he gives no chain and no names. Al-Qurtubi explains it of whoever slipped away from that battle. Ma'arif al-Qur'an counts two groups: those who had not taken part, and those who came and then fled the field. At-Tabari, Ibn Kathir, as-Sa'di and al-Muyassar mention no battle here and keep to the verse's wide wording. So the link with Badr stands as a report and an explanation, and no one is named.",
+            "bn": "ভাবনাটা কাদের? বাগাভী বলেন, বদরের দিন যে মুশরিকরা পরাজিত হয়ে পালিয়েছিল, আয়াতটি তাদের ব্যাপারে নাযিল হয়েছে। তিনি কোনো সনদ দেন না, কারও নামও বলেন না। কুরতুবীর ব্যাখ্যায় এরা সেই লোক, যারা ওই যুদ্ধ থেকে ফসকে গিয়েছিল। মাআরিফুল কুরআন দুটি দলের কথা বলে: যারা যুদ্ধে যায়ইনি, আর যারা গিয়েও ময়দান ছেড়ে পালিয়েছিল। তাবারী, ইবন কাসীর, সা'দী ও মুয়াসসার এখানে কোনো যুদ্ধের কথা তোলেন না, আয়াতের ব্যাপক শব্দেই থাকেন। বদরের সঙ্গে যোগটা তাই একটি বর্ণনা ও ব্যাখ্যা হিসেবেই রইল, নাম কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Race They Called Finished",
+          "bn": "যে দৌড় তারা শেষ ভেবেছিল"
+        },
+        "p": [
+          {
+            "en": "Sabaqu is from s-b-q, to get ahead. The commentators gloss it with fata, to slip out of reach. Ibn Kathir: they slipped past Us, so that We have no power over them. Al-Muyassar adds a second verb, they slipped away and were saved. Al-Qurtubi keeps the picture of a race and supplies its finish line: whoever escaped from Badr got ahead to life. They had run, in other words, and staying alive was the prize they thought they were holding.",
+            "bn": "সাবাকূ এসেছে স-ব-ক ধাতু থেকে, অর্থ এগিয়ে যাওয়া। তাফসীরকারেরা শব্দটি বোঝান ফাতা দিয়ে, মানে হাত ফসকে যাওয়া। ইবন কাসীরের ভাষায়: তারা আমাদের হাত ফসকে গেছে, ফলে তাদের উপর আমাদের কোনো ক্ষমতা নেই। মুয়াসসার আরেকটি ক্রিয়া জোড়ে: ফসকে গেছে ও বেঁচে গেছে। কুরতুবী দৌড়ের ছবিটা ধরে রাখেন, শেষ সীমাটাও দেখিয়ে দেন: বদর থেকে যে ছাড়া পেয়েছে, সে জীবনের দিকে এগিয়ে গেছে। মানে তারা দৌড়েছিল, আর বেঁচে থাকাটাকেই ভেবেছিল হাতে পাওয়া পুরস্কার।"
+          },
+          {
+            "en": "The verb is in the past tense. In 29:4, where those who do evil deeds think they will outrun Us, the running still lies ahead; here, in the runners' own minds, it is already over. The second half of the verse answers with another verb, a'jaza. Al-Qurtubi defines it: to outrun someone and slip from him until he has no power over you. The roots of these two verbs come together in no other verse of the Qur'an. One states the claim and the other refuses it, and the refusal is in a tense that also covers what is still to come.",
+            "bn": "ক্রিয়াটি অতীতকালের। ২৯:৪ আয়াতে মন্দ কাজ যারা করে তারা ভাবে আমাদের ছাড়িয়ে যাবে, সেখানে দৌড় তখনো সামনে। এখানে দৌড়বিদদের নিজেদের মনে দৌড় শেষ হয়ে গেছে। আয়াতের দ্বিতীয় অংশ জবাব দেয় আরেকটি ক্রিয়া দিয়ে: আ'জাযা। কুরতুবী এর অর্থ বলেন: কাউকে ছাড়িয়ে যাওয়া, তার হাত এমনভাবে ফসকে যাওয়া যে তোমার উপর তার আর কোনো ক্ষমতা থাকে না। এ দুই ক্রিয়ার ধাতু কুরআনের আর কোনো আয়াতে একসঙ্গে আসেনি। একটি দাবিটা বলে, অন্যটি তা নাকচ করে। আর নাকচের ক্রিয়াটি এমন কালের, যার ভেতর সামনের দিনগুলোও পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is Told Not to Suppose",
+          "bn": "ভাবতে নিষেধ করা হলো কাকে"
+        },
+        "p": [
+          {
+            "en": "The opening verb is recited in two ways. Al-Qurtubi lists Ibn 'Amir, Hafs and Hamza as reading yahsabanna, with ya, and the rest as reading tahsabanna, with ta; al-Baghawi adds Abu Ja'far to the first group. With the ya the disbelievers' own thinking is corrected: let them not suppose, al-Baghawi explains, that they themselves have got ahead and slipped out of Our punishment. The mistake sits inside the people the verse describes, and it is a mistake about themselves.",
+            "bn": "শুরুর ক্রিয়াটি দুই ভাবে তিলাওয়াত করা হয়। কুরতুবী জানান, ইবন আমির, হাফস ও হামযা পড়েছেন ইয়া দিয়ে, ইয়াহসাবান্না; বাকিরা তা দিয়ে, তাহসাবান্না। বাগাভী প্রথম দলে আবু জাফরের নামও যোগ করেন। ইয়া দিয়ে পড়লে শোধরানো হচ্ছে কাফিরদের নিজেদের ভাবনা। বাগাভীর ব্যাখ্যায়: তারা যেন নিজেদের এমন না ভাবে যে তারা এগিয়ে গেছে, আমাদের আযাব থেকে ফসকে গেছে। ভুলটা তাহলে যাদের কথা বলা হচ্ছে তাদেরই মনে, আর ভুলটা নিজেদের নিয়ে।"
+          },
+          {
+            "en": "With the ta one person is addressed. At-Tabari and Ibn Kathir both spell out who: do not suppose, O Muhammad, that those who disbelieve have slipped past Us. It is a prohibition, and none of the commentaries read here says that the Prophet ﷺ had supposed any such thing. The two readings guard two places where the same mistake can grow. One is the mind of the man who got away. The other is the mind of whoever watches him go and wonders what his going means.",
+            "bn": "তা দিয়ে পড়লে সম্বোধন একজনকে। কাকে, তাবারী ও ইবন কাসীর দুজনেই তা খুলে বলেন: হে মুহাম্মাদ, এমন ভেবো না যে যারা কুফরী করেছে তারা আমাদের হাত ফসকে গেছে। এটি নিষেধের বাক্য। নবীজি ﷺ এমন কিছু ভেবেছিলেন, এখানে পড়া কোনো তাফসীর সে কথা বলে না। একই ভুল দুই জায়গায় জন্মাতে পারে, আর দুই পাঠ সেই দুই জায়গা পাহারা দেয়। একটা হলো যে পালিয়ে বেঁচেছে তার মন। অন্যটা হলো যে তাকে চলে যেতে দেখল আর ভাবল এর মানে কী, তার মন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Missing Its Object",
+          "bn": "যে ক্রিয়ার কর্ম উহ্য"
+        },
+        "p": [
+          {
+            "en": "The ya raised a question of grammar. To suppose, in Arabic, wants two objects: whom you suppose, and what you suppose of him. With the ta both are there, those who disbelieve and they have got ahead. With the ya, if the disbelievers are the ones supposing, an object seems to be missing. At-Tabari preferred the ta for this reason, and because he counted the ya as outside what most readers recited. Al-Qurtubi reports that a group of grammarians, Abu Hatim among them, went as far as calling it a mistake.",
+            "bn": "ইয়া দিয়ে পড়লে ব্যাকরণের একটা প্রশ্ন ওঠে। আরবীতে 'মনে করা' ক্রিয়াটি দুটি কর্ম চায়: কাকে মনে করছ, আর তার সম্পর্কে কী মনে করছ। তা দিয়ে পড়লে দুটিই আছে: 'যারা কুফরী করেছে' আর 'তারা এগিয়ে গেছে'। ইয়া দিয়ে পড়লে ভাবনাটা যদি কাফিরদেরই হয়, তবে একটা কর্ম যেন কম পড়ে। এ কারণে তাবারী তা-কে অগ্রাধিকার দেন। তাঁর হিসেবে ইয়া বেশির ভাগ কারীর পাঠের বাইরেও ছিল। কুরতুবী জানান, আবু হাতিমসহ একদল ব্যাকরণবিদ একে ভুল পর্যন্ত বলেছেন।"
+          },
+          {
+            "en": "The same page of al-Qurtubi carries the defence. An-Nahhas calls that verdict a severe unfairness: the reading is allowed, its sense being let not those behind them suppose that the disbelievers have got ahead, though he finds the ta clearer. Al-Mahdawi offers two ways: the one told not to suppose may be the Prophet ﷺ, or the first object is left out, let them not suppose themselves ahead. Makki understands a hidden an, that, and compares 29:2. At-Tabari too had allowed such an omission as possible, though far from the best Arabic.",
+            "bn": "কুরতুবীর একই আলোচনায় জবাবও আছে। নাহহাস সেই রায়কে বলেন কঠিন অবিচার। তাঁর মতে এ পাঠ বৈধ, আর অর্থ হলো: তাদের পেছনে যারা আছে তারা যেন মনে না করে যে কাফিররা এগিয়ে গেছে। তবে তা-এর পাঠ তাঁর কাছে বেশি স্পষ্ট। মাহদাবী দুটি পথ দেখান। হয় ভাবতে নিষেধ করা হচ্ছে নবীজি ﷺ-কে, নয়তো প্রথম কর্মটি উহ্য: তারা যেন নিজেদের এগিয়ে গেছে মনে না করে। মাক্কী একটি উহ্য 'আন' (যে) ধরেন, আর ২৯:২ আয়াতের সঙ্গে মেলান। তাবারীও এমন উহ্য থাকাকে সম্ভব বলে মেনেছিলেন, যদিও তাঁর চোখে তা উঁচু মানের আরবী থেকে দূরে।"
+          },
+          {
+            "en": "The argument is about how the sentence is built, and the ya is the reading of Hafs, which many Muslims recite today. What the scholars did with it is worth seeing. Faced with a reading that was hard to parse, an-Nahhas, al-Mahdawi and Makki searched the language for its sense before giving it up, and they found more than one. On every one of their answers the verse says the same thing about the escape: it did not happen. The dispute is over who was imagining it.",
+            "bn": "বিতর্কটা বাক্যের গাঁথুনি নিয়ে। আর ইয়া হলো হাফসের পাঠ, আজ বহু মুসলিম যা তিলাওয়াত করেন। আলেমরা এ পাঠ নিয়ে কী করলেন, সেটা দেখার মতো। বাক্যের হিসাব মেলানো কঠিন ছিল। নাহহাস, মাহদাবী ও মাক্কী পাঠটি ছেড়ে না দিয়ে ভাষার ভেতরেই এর অর্থ খুঁজেছেন, আর একটি নয়, একের বেশি অর্থ পেয়েছেন। তাঁদের প্রতিটি জবাবেই পালানোর ব্যাপারে আয়াতের কথা এক: পালানো হয়নি। মতভেদ শুধু এই নিয়ে যে কল্পনাটা কার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Indeed, or Because",
+          "bn": "'নিশ্চয়ই', নাকি 'কারণ'"
+        },
+        "p": [
+          {
+            "en": "A second difference falls on one vowel. Most read innahum, with an i: indeed they will not frustrate. Al-Baghawi calls this a fresh start, and at-Tabari says the statement of Allah's power over them begins here. Ibn 'Amir read annahum, with an a, and al-Baghawi explains it as li-annahum: because they will not frustrate Me or slip from Me. On the first reading the thought is refused, and then a second sentence stands by itself. On the second, the refusal comes with its reason attached.",
+            "bn": "দ্বিতীয় পার্থক্য একটি হরকতে। বেশির ভাগ পড়েছেন ইন্নাহুম, যের দিয়ে: নিশ্চয়ই তারা অপারগ করতে পারবে না। বাগাভী একে বলেন নতুন বাক্যের শুরু। তাবারীর মতে তাদের উপর আল্লাহর ক্ষমতার খবরটা এখান থেকেই শুরু। ইবন আমির পড়েছেন আন্নাহুম, যবর দিয়ে। বাগাভী এর অর্থ করেন লিআন্নাহুম: কারণ তারা আমাকে অপারগ করতে পারবে না, আমার হাত ফসকে যেতেও পারবে না। প্রথম পাঠে ভাবনাটা নাকচ হলো, তারপর আরেকটি বাক্য নিজের পায়ে দাঁড়াল। দ্বিতীয় পাঠে নিষেধের সঙ্গেই জুড়ে দেওয়া হলো তার কারণ।"
+          },
+          {
+            "en": "This reading had its critics as well. Abu Hatim and Abu 'Ubayd thought it unlikely. At-Tabari, who reports it from some Syrian reciters joined to the ta, saw no sense in it unless the word la were treated as an extra, which he would not accept in Allah's Book without proof. An-Nahhas agrees that no word there may be called an extra without proof, yet he calls the reading good, on the meaning because. Al-Qurtubi himself leans to the i: it carries emphasis, and the majority are upon it. Between a firm statement and a reason, the verse's meaning is not in doubt.",
+            "bn": "এ পাঠেরও সমালোচক ছিলেন। আবু হাতিম ও আবু উবাইদ একে দূরবর্তী মনে করেন। তাবারী এটি উল্লেখ করেন শামের কিছু কারীর কাছ থেকে, শুরুর ক্রিয়ায় তা-এর সঙ্গে। তাঁর মতে 'লা' শব্দটিকে বাড়তি না ধরলে এর কোনো অর্থ দাঁড়ায় না, আর আল্লাহর কিতাবে প্রমাণ ছাড়া কোনো শব্দকে বাড়তি বলতে তিনি রাজি নন। প্রমাণ ছাড়া বাড়তি বলা যাবে না, এ কথায় নাহহাসও একমত। তবু 'কারণ' অর্থে পাঠটিকে তিনি ভালো বলেন। কুরতুবী নিজে ঝোঁকেন যেরের দিকে: তাতে জোর আছে, আর বেশির ভাগ কারী তার উপরেই। কথাটা জোরালো ঘোষণা হোক বা কারণ, আয়াতের অর্থে সন্দেহ থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reached Here, or Hereafter",
+          "bn": "নাগাল দুনিয়ায়, নাকি আখিরাতে"
+        },
+        "p": [
+          {
+            "en": "They will not frustrate: where, and when? Al-Qurtubi gives two answers. The first is in this world, until Allah gives the Prophet ﷺ victory over them. The second, introduced with it is said, is in the Hereafter, and he notes that this is the view of al-Hasan. Al-Muyassar names what they will not slip away from, the punishment of Allah, without naming a place. At-Tabari says only that they cannot escape their Lord when He seeks them, and he relays from as-Suddi a gloss of two words: la yafutun, they will not get away.",
+            "bn": "তারা অপারগ করতে পারবে না: কোথায়, কখন? কুরতুবী দুটি জবাব দেন। প্রথমটি দুনিয়ায়, যতক্ষণ না আল্লাহ নবীজি ﷺ-কে তাদের উপর বিজয়ী করেন। দ্বিতীয়টি আনেন 'বলা হয়' কথা দিয়ে: আখিরাতে। এটি হাসানের মত, তাও তিনি জানান। মুয়াসসার বলে তারা কী থেকে ফসকাতে পারবে না: আল্লাহর আযাব থেকে। কোথায়, তা বলে না। তাবারী শুধু বলেন, রব যখন তাদের ধরতে চাইবেন, তারা তাঁর হাত এড়াতে পারবে না। সুদ্দী থেকে তিনি দুই শব্দের একটি ব্যাখ্যাও আনেন: লা ইয়াফূতূন, তারা ফসকে যাবে না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an holds the two together. If Allah decides to seize them, it says, they would be unable to move even one step; perhaps they are seized here, in this mortal world, and if not, their detention in the Hereafter is plain. The verse itself sets no date. That silence matters for anyone who reads it while a wrong is still going unanswered. It promises that no one is out of reach. It does not promise that we will be standing there to watch.",
+            "bn": "মাআরিফুল কুরআন দুটি জবাবকে একসঙ্গে ধরে। আল্লাহ যদি তাদের পাকড়াও করার ফয়সালা করেন, তারা একটি কদমও নড়তে পারবে না। হয়তো এই নশ্বর দুনিয়াতেই ধরা পড়বে; না হলে আখিরাতে আটকা পড়া তো জানা কথা। আয়াত নিজে কোনো তারিখ দেয় না। কোনো অন্যায়ের জবাব এখনো মেলেনি, এমন সময়ে যে এ আয়াত পড়ে, তার জন্য এই নীরবতাটা জরুরি। কেউ নাগালের বাইরে নয়, এ কথা আয়াত দেয়। আমরা দাঁড়িয়ে থেকে তা দেখে যাব, এমন কথা দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Kathir's Three Companions",
+          "bn": "ইবন কাসীরের আনা তিন সঙ্গী"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir describes the disbelievers as being under the force of Our power and in the grip of Our will, and then lets the Qur'an explain itself from three places. In 29:4 those who do evil deeds think they will outrun Us, and evil is what they judge. In 24:57: do not think that those who disbelieve can frustrate Allah on the earth. In 3:196 and 3:197: do not be deceived by their moving freely about the lands, a brief enjoyment, and then their refuge is Hell.",
+            "bn": "ইবন কাসীর বলেন, কাফিররা আছে আমাদের ক্ষমতার দাপটের নিচে, আমাদের ইচ্ছার মুঠোয়। তারপর তিনি তিনটি জায়গা থেকে কুরআন দিয়েই কুরআনের ব্যাখ্যা করেন। ২৯:৪ আয়াতে মন্দ কাজ যারা করে তারা ভাবে আমাদের ছাড়িয়ে যাবে; কত মন্দ তাদের এই ফয়সালা। ২৪:৫৭ আয়াতে: এমন ভেবো না যে যারা কুফরী করেছে তারা পৃথিবীতে আল্লাহকে অপারগ করতে পারবে। ৩:১৯৬ ও ৩:১৯৭ আয়াতে: দেশে দেশে তাদের অবাধ চলাফেরা যেন তোমাকে ধোঁকা না দেয়; সামান্য ভোগ, তারপর তাদের ঠিকানা জাহান্নাম।"
+          },
+          {
+            "en": "Each of the three corrects a judgement made too early. What feeds the judgement differs: in 29:4 it is their own reckoning, in 24:57 the wide earth, in 3:196 the sight of people coming and going at ease. Our verse adds one more source, the danger already survived. The reflections on 29:4 and 3:196 follow those verses in full. Side by side they show a single habit of mind: to look at how things stand this evening and read it as the final result.",
+            "bn": "তিনটি আয়াতই এমন রায় শোধরায়, যা বড় আগেভাগে দিয়ে ফেলা হয়েছে। তবে রায়টা জন্মায় আলাদা আলাদা জায়গা থেকে। ২৯:৪ আয়াতে নিজেদের হিসাব থেকে, ২৪:৫৭ আয়াতে বিস্তীর্ণ পৃথিবী দেখে, ৩:১৯৬ আয়াতে মানুষকে আরামে ঘুরতে-ফিরতে দেখে। আমাদের আয়াত আরেকটি উৎস যোগ করে: যে বিপদ থেকে একবার বেঁচে ফেরা গেছে। ২৯:৪ ও ৩:১৯৬ আয়াতের আলোচনা আলাদা করে আছে। পাশাপাশি রাখলে মনের একটাই অভ্যাস চোখে পড়ে: আজ সন্ধ্যায় যা দেখছি, তাকেই শেষ ফল ধরে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why He Lets Time Run",
+          "bn": "তিনি কেন সময় দেন"
+        },
+        "p": [
+          {
+            "en": "If no one escapes, why is the seizing not immediate? As-Sa'di takes up that question here. Allah is watching over them, he writes, and He has far-reaching wisdom in giving them respite and not hurrying their punishment. Part of that wisdom concerns the believers: they are tested and tried, they lay up provision from obeying Him and doing what pleases Him, by which they reach high stations, and they take on traits of character which they would not have reached without it. The delay is doing work in people who may see only the delay.",
+            "bn": "কেউই যদি পালাতে না পারে, তবে পাকড়াও সঙ্গে সঙ্গে আসে না কেন? সা'দী এখানে প্রশ্নটার জবাব দেন। তিনি লেখেন, আল্লাহ তাদের উপর নজর রাখছেন। তাদের অবকাশ দেওয়ায়, শাস্তি দিতে তাড়াহুড়া না করায় তাঁর গভীর হিকমত আছে। সেই হিকমতের একটা অংশ মুমিনদের ঘিরে। তাদের পরীক্ষা হয়, যাচাই হয়। আল্লাহর আনুগত্য আর সন্তুষ্টির কাজ থেকে তারা পাথেয় জমায়, যা দিয়ে উঁচু মর্যাদায় পৌঁছে। এমন চরিত্র ও গুণ তারা পায়, যা এ ছাড়া তাদের নাগালে আসত না। দেরিটা মানুষের ভেতরে কাজ করে চলেছে, অথচ তারা হয়তো শুধু দেরিটাই দেখছে।"
+          },
+          {
+            "en": "None of the commentaries read for this verse attaches a hadith to it. A general narration, not tied to 8:59, does speak of the same respite: Sahih al-Bukhari (4686), from Abu Musa (RA), on the time an oppressor is given and the grip that ends it. The reflection on 11:20 gives its wording. Ma'arif al-Qur'an draws the lesson out of the verse itself. When a sinner is delivered from some hardship and still does not repent, that deliverance should never be taken as a sign of success or of lasting safety.",
+            "bn": "এ আয়াতের জন্য পড়া কোনো তাফসীরই এর সঙ্গে কোনো হাদীস জুড়ে দেয়নি। তবে একই অবকাশের কথা আছে একটি সাধারণ বর্ণনায়, যা ৮:৫৯ আয়াতের সঙ্গে বাঁধা নয়: সহীহ বুখারী (৪৬৮৬), আবু মূসা (রাঃ) থেকে। জালিম যে সময় পায় আর যে পাকড়াওয়ে তার শেষ হয়, কথা তা নিয়ে। শব্দগুলো আছে ১১:২০ আয়াতের আলোচনায়। মাআরিফুল কুরআন শিক্ষাটা তোলে আয়াত থেকেই। কোনো গুনাহগার কষ্ট থেকে রেহাই পেল, তবু তওবা করল না: সেই রেহাইকে কখনো সাফল্য বা চিরস্থায়ী নিরাপত্তার আলামত ভাবা যাবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Spared, and Still Invited",
+          "bn": "রেহাই মিলেছে, ডাকও খোলা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes those who disbelieved and thought they had got away, and the commentators who name an event name Badr. It licenses nothing against any living person or community. It tells no one to pursue anybody, and it gives no reader the right to announce who is being held for punishment and who is not. What it says about reach is said of Allah's power alone, and the keeping of that account stays with Him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তাদের বর্ণনা দেয় যারা কুফরী করেছিল আর ভেবেছিল পার পেয়ে গেছে। যে তাফসীরকারেরা কোনো ঘটনার নাম নেন, তাঁরা বদরের নামই নেন। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কাউকে তাড়া করতে বলে না। কে শাস্তির জন্য ধরা আছে আর কে নেই, সে ঘোষণা দেওয়ার অধিকারও কোনো পাঠককে দেয় না। নাগালের কথাটা শুধু আল্লাহর ক্ষমতা নিয়ে, আর সে হিসাব রাখাও তাঁরই কাজ।"
+          },
+          {
+            "en": "The same surah has already said something else to the same people. In 8:38 the Prophet ﷺ is told to say to those who disbelieve that if they cease, what has passed will be forgiven them. As-Sa'di calls that Allah's gentleness: their stubbornness does not stop Him inviting them. Read together, the two verses leave a survivor with one honest use for his survival. So I can ask what I have escaped so far, an illness, an exposure, a consequence I had earned, and whether I have used the time since then to turn back.",
+            "bn": "একই সূরা একই মানুষদের আগেই আরেকটি কথা বলে রেখেছে। ৮:৩৮ আয়াতে নবীজি ﷺ-কে বলা হয়েছে, যারা কুফরী করেছে তাদের জানিয়ে দিন: তারা বিরত হলে যা হয়ে গেছে তা মাফ করে দেওয়া হবে। সা'দী একে বলেন আল্লাহর দয়া: তাদের একগুঁয়েমিও তাঁকে ডাক দেওয়া থেকে ফেরায় না। আয়াত দুটি একসঙ্গে পড়লে যে বেঁচে গেছে তার সামনে বেঁচে থাকার একটাই সৎ ব্যবহার থাকে। তাই নিজেকে জিজ্ঞেস করতে পারি: এ পর্যন্ত আমি কী কী থেকে বেঁচে গেছি? কোনো অসুখ, কোনো গোপন কথা ফাঁস হওয়া, নিজের কামানো কোনো পরিণতি? আর তারপরের সময়টুকু কি ফিরে আসার কাজে লাগিয়েছি?"
+          }
+        ]
+      }
+    ]
+  },
   "8:60": {
     "sections": [
       {
