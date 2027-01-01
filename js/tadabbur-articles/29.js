@@ -1791,6 +1791,178 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "29:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Name Out of a Crowd",
+          "bn": "ভিড়ের মধ্যে একটি নাম"
+        },
+        "p": [
+          {
+            "en": "Fa-amana lahu Lut: and Lut believed him. The words come straight after the fire of 29:24 and the speech of 29:25. As-Sa'di looks back over the whole scene in one line: Ibrahim (AS) had not stopped calling his people, and they went on in their stubbornness, except that Lut (AS) believed at his call. A whole people had said kill him or burn him. Against that noise the Qur'an sets three Arabic words and one name.",
+            "bn": "ফাআমানা লাহু লূত: তখন লূত তাঁকে বিশ্বাস করলেন। কথাটি এসেছে ২৯:২৪-এর আগুন আর ২৯:২৫-এর ভাষণের ঠিক পরে। সা'দী এক লাইনে পুরো দৃশ্যটা ফিরে দেখেন: ইবরাহীম (আঃ) তাঁর জাতিকে ডেকেই যাচ্ছিলেন, আর তারা জেদ ধরে বসে ছিল। ব্যতিক্রম শুধু লূত (আঃ), তিনি সেই ডাকে ঈমান আনলেন। গোটা জাতি বলেছিল, মেরে ফেলো, নয়তো পুড়িয়ে দাও। সেই শোরগোলের সামনে কুরআন রাখে আরবি তিনটি শব্দ আর একটি নাম।"
+          },
+          {
+            "en": "When did he believe? Al-Qurtubi says Lut was the first to hold Ibrahim true, when he saw the fire turn cool and safe for him. Ma'arif al-Qur'an also places his faith after that miracle, and al-Baghawi too calls him the first. Ibn Kathir explains that no one of Ibrahim's people believed in him apart from Lut, and Sarah, Ibrahim's wife. Al-Qurtubi has Ibn Ishaq name her too, as the daughter of Ibrahim's uncle.",
+            "bn": "তিনি ঈমান আনলেন কখন? কুরতুবী বলেন, আগুন ইবরাহীমের জন্য শীতল ও নিরাপদ হয়ে গেছে দেখে লূতই সবার আগে তাঁকে সত্য বলে মেনে নেন। মাআরিফুল কুরআনও তাঁর ঈমানকে রাখে সেই মুজিযার পরে। বাগাভীও তাঁকেই প্রথম বলেন। ইবন কাসীরের ব্যাখ্যায়, ইবরাহীমের জাতির মধ্যে লূত আর ইবরাহীমের স্ত্রী সারাহ ছাড়া কেউ তাঁর উপর ঈমান আনেনি। কুরতুবীর আনা ইবন ইসহাকের বর্ণনাতেও সারাহর নাম আছে। সেখানে বলা হয়েছে, তিনি ছিলেন ইবরাহীমের চাচার মেয়ে।"
+          },
+          {
+            "en": "The two men were family, though the books differ on how. Al-Baghawi and Ma'arif al-Qur'an make Lut the son of Ibrahim's brother, and Ibn Kathir reports the same under the words it is said. Al-Qurtubi's page holds two accounts: from Ibn Ishaq, a sister's son; from Qatada, a brother's son. The verse itself mentions no kinship. What it records about Lut is not whose son he was but what he did when the truth reached him.",
+            "bn": "দুজন ছিলেন আত্মীয়, তবে সম্পর্কটা কী তা নিয়ে কিতাবগুলোতে মতভেদ আছে। বাগাভী ও মাআরিফুল কুরআনের মতে লূত ছিলেন ইবরাহীমের ভাইয়ের ছেলে। ইবন কাসীরও তা-ই আনেন, তবে 'বলা হয়' কথাটি জুড়ে। কুরতুবীর পাতায় আছে দুই রকম কথা: ইবন ইসহাক থেকে বোনের ছেলে, আর কাতাদা থেকে ভাইয়ের ছেলে। আয়াত নিজে কোনো আত্মীয়তার কথা তোলে না। লূত কার ছেলে ছিলেন, সে কথা সেখানে নেই। আছে সত্য সামনে আসার পর তিনি কী করলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Believing Him Meant",
+          "bn": "তাঁকে বিশ্বাস করার মানে"
+        },
+        "p": [
+          {
+            "en": "The verse says amana lahu, he believed him. At-Tabari explains it as saddaqa: Lut held Ibrahim, Allah's close friend, to be speaking the truth. He reports the same meaning from Ibn 'Abbas (RA) and Qatada. Al-Muyassar adds the step that follows: he believed him, and followed his religion. Ibn Zayd, also in at-Tabari, compares it to the believers of the Prophet's ﷺ own time: did they not believe the Messenger of Allah in what he brought?",
+            "bn": "আয়াতে আছে আমানা লাহু: তিনি তাঁকে বিশ্বাস করলেন। তাবারী এর ব্যাখ্যা দেন সাদ্দাকা শব্দে: আল্লাহর অন্তরঙ্গ বন্ধু ইবরাহীমকে লূত সত্যবাদী বলে মেনে নিলেন। একই অর্থ তিনি আনেন ইবন আব্বাস (রাঃ) ও কাতাদা থেকে। মুয়াসসার পরের ধাপটাও বলে দেয়: তিনি তাঁকে সত্য মানলেন, আর তাঁর দ্বীনের অনুসারী হলেন। তাবারীতে ইবন যায়দ মিলিয়ে দেখান নবী ﷺ-এর যুগের মুমিনদের সঙ্গে: আল্লাহর রাসূল যা নিয়ে এসেছিলেন, তাতে কি তারা তাঁকে বিশ্বাস করেনি?"
+          },
+          {
+            "en": "To show this use of the word, Ibn Zayd recalls the story of a wolf that spoke to a man. At-Tabari gives it from him in brief, without a chain. Al-Bukhari records the story in his Sahih (3690) from Abu Hurayra (RA), with a slightly different phrase, I believe in it. It is a general narration about trusting the Prophet's ﷺ word, and it was not spoken about this verse.",
+            "bn": "শব্দটির এই ব্যবহার বোঝাতে ইবন যায়দ মনে করিয়ে দেন এক নেকড়ের কাহিনি, যে একজন মানুষের সঙ্গে কথা বলেছিল। তাবারীতে তাঁর এই কথা এসেছে সংক্ষেপে, সনদ ছাড়া। বুখারী কাহিনিটি তাঁর সহীহ গ্রন্থে (৩৬৯০) এনেছেন আবু হুরাইরা (রাঃ) থেকে। সেখানে শব্দ একটু আলাদা: আমি এতে বিশ্বাস করি। নবী ﷺ-এর কথায় আস্থা রাখা নিয়ে এটি একটি সাধারণ হাদীস, এই আয়াত প্রসঙ্গে বলা হয়নি।"
+          },
+          {
+            "en": "The Messenger of Allah ﷺ said: \"While a shepherd was among his sheep, a wolf rushed in and took one of them. He went after it until he rescued it. The wolf turned to him and said: Who will there be for it on the day of wild beasts, when it has no shepherd but me? The people said: Glory be to Allah! The Prophet ﷺ said: I believe in it, and so do Abu Bakr and 'Umar. And Abu Bakr and 'Umar were not there\" (our translation).",
+            "bn": "আল্লাহর রাসূল ﷺ বলেন: \"এক রাখাল তার ভেড়ার পালের মধ্যে ছিল, এমন সময় এক নেকড়ে হানা দিয়ে একটা ভেড়া নিয়ে গেল। রাখাল পিছু নিয়ে সেটিকে উদ্ধার করল। নেকড়ে তার দিকে ফিরে বলল: হিংস্র জন্তুর দিনে এর জন্য কে থাকবে, যেদিন আমি ছাড়া এর কোনো রাখাল থাকবে না? লোকেরা বলল: সুবহানাল্লাহ! নবী ﷺ বললেন: আমি এতে বিশ্বাস করি, আবু বকর আর উমরও করে। অথচ আবু বকর ও উমর তখন সেখানে ছিলেন না\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "The last line matters most. Abu Bakr and 'Umar (RA) were absent, and the Prophet ﷺ could still answer for them, because he knew how they received what he told them. That is trust in a person who has never lied to you. Lut gave Ibrahim (AS) that kind of trust when almost nobody else would.",
+            "bn": "মনে রাখার কথাটা শেষ লাইনে। আবু বকর ও উমর (রাঃ) সেখানে নেই, তবু নবী ﷺ তাঁদের হয়ে বলতে পারলেন। কারণ তিনি জানতেন, তাঁর কথা তাঁরা কীভাবে গ্রহণ করেন। যে মানুষ কোনোদিন মিথ্যা বলেননি, তাঁর উপর আস্থা এমনই হয়। লূত ইবরাহীম (আঃ)-কে সেই আস্থাই দিয়েছিলেন, যখন দেওয়ার মতো প্রায় কেউ ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Me and You, and Lut?",
+          "bn": "আমি আর তুমি, তাহলে লূত?"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir stops here at a question a careful reader may raise. In a sound hadith, Ibrahim (AS) reaches the land of a tyrant with Sarah and tells her something that seems to leave Lut out. In al-Bukhari's wording (2217), from Abu Hurayra (RA), the sentence is: \"By Allah, there is no believer on the earth other than me and you\" (our translation). If Lut had believed, and had set out with them, how can both statements stand?",
+            "bn": "মনোযোগী পাঠকের মনে যে প্রশ্ন আসতে পারে, ইবন কাসীর এখানে সেটিই তোলেন। এক সহীহ হাদীসে আছে, ইবরাহীম (আঃ) সারাহকে নিয়ে এক অত্যাচারী শাসকের দেশে পৌঁছান। সেখানে তিনি সারাহকে এমন একটা কথা বলেন, যাতে মনে হয় লূত বাদ পড়ে গেলেন। আবু হুরাইরা (রাঃ) থেকে বুখারীর বর্ণনায় (২২১৭) বাক্যটি এই: \"আল্লাহর কসম, পৃথিবীতে আমি আর তুমি ছাড়া কোনো মুমিন নেই\" (আমাদের অনুবাদ)। লূত যদি ঈমান এনে তাঁদের সঙ্গেই বেরিয়ে থাকেন, তবে দুই কথা একসঙ্গে মেলে কী করে?"
+          },
+          {
+            "en": "His answer is modest in tone: it seems, and Allah knows best, that he meant that no other couple on earth were Muslims. Lut, he goes on, did believe, emigrated with Ibrahim to ash-Sham, and was then sent, while Ibrahim was still alive, to the people of Sodom and its region. So the believer of 29:26 speaks as a messenger in 29:28.",
+            "bn": "তাঁর জবাবের সুর বিনয়ী: মনে হয়, আর আল্লাহই ভালো জানেন, কথাটার অর্থ ছিল, পৃথিবীতে তখন আর কোনো দম্পতি ছিল না যারা দুজনেই মুসলিম। তিনি আরও বলেন, লূত ঈমান এনেছিলেন, ইবরাহীমের সঙ্গে শামে হিজরত করেছিলেন। তারপর ইবরাহীমের জীবদ্দশাতেই তাঁকে পাঠানো হয় সাদূম ও তার আশপাশের মানুষের কাছে। ২৯:২৬ আয়াতে যিনি ঈমান আনলেন, ২৯:২৮ আয়াতে তিনিই কথা বলেন রাসূল হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Sentence Is This",
+          "bn": "কথাটি কার মুখের"
+        },
+        "p": [
+          {
+            "en": "Wa-qala inni muhajirun ila Rabbi: and he said, I am emigrating to my Lord. The verse does not repeat a name, so who is he? Most answer Ibrahim (AS). At-Tabari says so himself and reports it from Ibn 'Abbas (RA), Ibn Jurayj and ad-Dahhak. Al-Qurtubi and Ma'arif al-Qur'an give it from an-Nakha'i and Qatada. Al-Baghawi, as-Sa'di and al-Muyassar read the verse that way without mentioning any other view.",
+            "bn": "ওয়া কালা ইন্নী মুহাজিরুন ইলা রাব্বী: আর তিনি বললেন, আমি আমার রবের দিকে হিজরত করছি। আয়াতে নতুন করে কোনো নাম নেই। তাহলে এই 'তিনি' কে? বেশির ভাগের জবাব: ইবরাহীম (আঃ)। তাবারী নিজে তা-ই বলেন, আর কথাটি আনেন ইবন আব্বাস (রাঃ), ইবন জুরাইজ ও দাহহাক থেকে। কুরতুবী ও মাআরিফুল কুরআন তা আনে নাখাঈ ও কাতাদা থেকে। বাগাভী, সা'দী ও মুয়াসসার এভাবেই পড়েন, অন্য কোনো মতের কথা তোলেন না।"
+          },
+          {
+            "en": "The other answer is Lut (AS). Al-Qurtubi records it under it was said, naming no one for it. Ibn Kathir explains why the wording allows it: of the two men mentioned, Lut is the nearer to the verb. He then gives the second possibility, Ibrahim, with Ibn 'Abbas and ad-Dahhak behind it. Al-Qurtubi also adds a report, through al-Bayhaqi, on 'Uthman (RA) leaving for Abyssinia with his wife; no grading comes with it, so it is only mentioned.",
+            "bn": "অন্য জবাবটি হলো লূত (আঃ)। কুরতুবী মতটি আনেন 'বলা হয়েছে' শব্দে, কার মত তা বলেন না। আয়াতের ভাষায় এর সুযোগ কোথায়, ইবন কাসীর তা বুঝিয়ে দেন: যে দুজনের কথা এসেছে, তাঁদের মধ্যে লূতের উল্লেখই ক্রিয়াটির বেশি কাছে। এরপর তিনি দ্বিতীয় সম্ভাবনাটি দেন, ইবরাহীম, যার পক্ষে আছেন ইবন আব্বাস ও দাহহাক। কুরতুবী বায়হাকীর সূত্রে আরেকটি বর্ণনা জুড়ে দেন, উসমান (রাঃ)-এর সস্ত্রীক হাবশা যাত্রা নিয়ে। সেটির কোনো মান বলা নেই, তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Both readings stay open here. But a line of Qatada's, in at-Tabari and Ibn Kathir, holds for either: they emigrated together. Whoever spoke the sentence, two men lived it. One had carried the message alone in front of a whole people, and the other had just joined him. When the time came to go, neither of them had to walk that road without a companion in faith.",
+            "bn": "দুই পাঠই এখানে খোলা রইল। তবে তাবারী ও ইবন কাসীরে কাতাদার একটি কথা আছে, যা দুই পাঠেই খাটে: তাঁরা দুজন একসঙ্গে হিজরত করেছিলেন। বাক্যটা যাঁর মুখেরই হোক, জীবনে তা করে দেখিয়েছেন দুজন। একজন গোটা জাতির সামনে একা দাঁড়িয়ে দাওয়াত দিয়েছেন, অন্যজন সবে তাঁর পাশে এসেছেন। যাওয়ার সময় যখন এল, ঈমানের সঙ্গী ছাড়া তাঁদের কাউকেই সে পথে হাঁটতে হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To a Lord Before a Land",
+          "bn": "দেশের আগে রবের দিকে"
+        },
+        "p": [
+          {
+            "en": "What does it mean to emigrate to one's Lord? Al-Qurtubi answers: to the pleasure of my Lord, and to where He has commanded me. At-Tabari fills in both ends of the road: I am leaving the home of my people for my Lord, to ash-Sham. As-Sa'di puts it as leaving a land of evil for the blessed land. So the commentators hear a real journey with a real destination, and above it the One for whose sake it was made.",
+            "bn": "রবের দিকে হিজরত করা মানে কী? কুরতুবীর জবাব: আমার রবের সন্তুষ্টির দিকে, আর যেখানে যেতে তিনি আমাকে আদেশ করেছেন সেখানে। তাবারী পথের দুই মাথাই দেখিয়ে দেন: আমি আমার জাতির আবাস ছেড়ে যাচ্ছি আমার রবের দিকে, শামে। সা'দীর ভাষায়, মন্দের ভূমি ছেড়ে বরকতময় ভূমির দিকে। তাফসীরকারেরা তাই এখানে সত্যিকারের একটা সফরের কথাই শোনেন, যার ঠিকানা আছে। আর সেই ঠিকানারও উপরে আছেন তিনি, যাঁর জন্য এ সফর।"
+          },
+          {
+            "en": "Why go at all? As-Sa'di: because he saw that calling his people was not benefiting them. Ibn Kathir: he chose to leave so that he could practise his religion openly. Ma'arif al-Qur'an: he wanted a place with no obstacle to worshipping Allah. On the sister verse, 37:99, I am going to my Lord, al-Qurtubi words it tenderly: from the land of my people and my birthplace, to where I am able to worship my Lord.",
+            "bn": "যেতে হলো কেন? সা'দী বলেন, তিনি দেখলেন জাতিকে ডেকে তাদের কোনো লাভ হচ্ছে না। ইবন কাসীর বলেন, দ্বীন যাতে প্রকাশ্যে পালন করতে পারেন, সে জন্য তিনি চলে যাওয়াকেই বেছে নিলেন। মাআরিফুল কুরআনের কথায়, তিনি চেয়েছিলেন এমন জায়গা, যেখানে আল্লাহর ইবাদতে বাধা নেই। কাছাকাছি আরেকটি আয়াত ৩৭:৯৯, আমি আমার রবের দিকে চললাম। সেখানে কুরতুবীর কথায় মায়া মিশে আছে: আমার জাতির দেশ আর আমার জন্মভূমি থেকে সেখানে, যেখানে আমি আমার রবের ইবাদত করতে পারি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Kutha, by Way of Harran",
+          "bn": "কূসা থেকে হাররান হয়ে"
+        },
+        "p": [
+          {
+            "en": "The reports name the stages. Al-Baghawi has them leave Kutha, in the farmland of Kufa, for Harran and then ash-Sham, with Lut and Sarah beside Ibrahim (AS); al-Qurtubi gives the same from Qatada. Ibn Jurayj says Harran first, and that the command to go on to ash-Sham came later. Al-Kalbi has the second stage end in Filastin. Muqatil puts Ibrahim's age at seventy-five. These are the early commentators' reports, and a fuller route is set out at 21:71.",
+            "bn": "পথের মনজিলগুলোর নাম আছে বর্ণনায়। বাগাভী বলেন, তাঁরা বেরোলেন কুফার গ্রামাঞ্চলের কূসা থেকে, গেলেন হাররানে, তারপর শামে। ইবরাহীম (আঃ)-এর সঙ্গে ছিলেন লূত ও সারাহ। কুরতুবী একই কথা আনেন কাতাদা থেকে। ইবন জুরাইজ বলেন, প্রথমে হাররান, শামে যাওয়ার আদেশ আসে পরে। কালবীর কথায় হাররানের পরের যাত্রা শেষ হয় ফিলিস্তিনে। মুকাতিলের হিসাবে ইবরাহীমের বয়স তখন পঁচাত্তর। এগুলো প্রথম যুগের মুফাসসিরদের বর্ণনা। পথের আরও বিস্তারিত বিবরণ আছে ২১:৭১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Jurayj and al-Baghawi add that he was the first to emigrate. At-Tabari and Ibn Kathir also relay here a narration on emigrations still to come, and Abu Dawud has it (2482). The published text shows no grading from him, so it is named and nothing is built on it. None of these commentaries reports an occasion for the verse's revelation.",
+            "bn": "ইবন জুরাইজ ও বাগাভী আরও বলেন, সবার আগে হিজরত করেছিলেন তিনিই। তাবারী ও ইবন কাসীর এখানে ভবিষ্যতের হিজরত নিয়ে একটি বর্ণনাও আনেন, যা আবু দাউদে আছে (২৪৮২)। প্রকাশিত পাঠে তাঁর দেওয়া কোনো মান পাওয়া যায় না। তাই শুধু নামটুকু বলা হলো, এর উপর কোনো কথা দাঁড় করানো হলো না। আয়াতটি কোন উপলক্ষে নাযিল হয়েছে, এসব তাফসীরের কোনোটিতে তার উল্লেখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Names for the Road",
+          "bn": "পথের সম্বল দুটি নাম"
+        },
+        "p": [
+          {
+            "en": "Innahu huwa l-'Azizu l-Hakim: He is the Mighty, the Wise. At-Tabari ties both names to the journey. My Lord is the Mighty, who does not let those He helps be humbled but guards them from whoever means them harm, and to Him he is emigrating. And He is the Wise in how He manages His creatures and turns them from state to state. For someone walking away from people who had lit a fire for him, this was no abstract praise.",
+            "bn": "ইন্নাহু হুওয়াল আযীযুল হাকীম: তিনিই মহাপরাক্রমশালী, প্রজ্ঞাময়। তাবারী দুটি নামকেই জুড়ে দেন সফরের সঙ্গে। আমার রব আযীয: তিনি যাদের সাহায্য করেন, তাদের অপমানিত হতে দেন না, বরং যারা তাদের ক্ষতি চায় তাদের হাত থেকে বাঁচান। হিজরত তাঁরই দিকে। আর তিনি হাকীম: সৃষ্টিকে পরিচালনায়, তাদের এক অবস্থা থেকে আরেক অবস্থায় নেওয়ায়। যারা আগুন জ্বালিয়েছিল, তাদের ছেড়ে যে মানুষ হেঁটে যাচ্ছেন, তাঁর কাছে এ শুধু কেতাবি প্রশংসা নয়।"
+          },
+          {
+            "en": "As-Sa'di hears the names turned toward the people left behind. Allah has all strength and is able to guide you, he writes, but He is Wise, and His wisdom did not require it. Al-Muyassar explains the Mighty as He who is never overcome. So the two names meet two worries of anyone who leaves. Will I be safe? He is Mighty. Why did the people I called not listen? He is Wise, and He knows what I do not.",
+            "bn": "সা'দী নাম দুটি শোনেন পেছনে রয়ে যাওয়া মানুষদের দিকে ফিরিয়ে। তিনি লেখেন, সব শক্তি আল্লাহর, তোমাদের হিদায়াত দিতে তিনি সক্ষম, কিন্তু তিনি প্রজ্ঞাময়, আর তাঁর প্রজ্ঞা তা দাবি করেনি। মুয়াসসার বলে, আযীয তিনি, যাঁকে কেউ হারাতে পারে না। যে ঘর ছাড়ে, তার দুটি চিন্তার জবাব আছে এই দুই নামে। আমি কি নিরাপদ থাকব? তিনি আযীয। যাদের ডাকলাম, তারা শুনল না কেন? তিনি হাকীম, আমি যা জানি না তিনি তা জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Left Without a Curse",
+          "bn": "বদদুআ না করেই বিদায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di notices something the Qur'an does not say here. When Ibrahim (AS) withdrew from his people, Allah mentions the withdrawal and the emigration, and does not mention destroying them by a punishment. A tale from Israelite reports describes how they perished, but as-Sa'di says it can be affirmed only with proof from revelation, and none has been found. At-Tabari's words on what did befall them, a lost blessing and a fallen king, are in the reflection on 9:70.",
+            "bn": "কুরআন এখানে যা বলেনি, সা'দীর চোখ যায় সেদিকে। ইবরাহীম (আঃ) যখন তাঁর জাতি থেকে সরে গেলেন, আল্লাহ সেই সরে যাওয়া আর হিজরতের কথাই বলেছেন। কোনো আযাবে তাদের ধ্বংস করার কথা বলেননি। তারা কীভাবে শেষ হলো, ইসরাঈলী বর্ণনায় তা নিয়ে একটা কাহিনি আছে। সা'দী বলেন, শরীয়তের দলিল ছাড়া তা নিশ্চিত করে বলা যায় না, আর তেমন দলিল পাওয়া যায়নি। তাদের কী হয়েছিল, তা নিয়ে তাবারীর কথা, হারানো নিয়ামত আর ধ্বংস হওয়া এক রাজা, আছে ৯:৭০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then he offers a reason, with a careful perhaps. Ibrahim was among the most merciful, most excellent and most forbearing of creation. He did not pray against his people, and Allah would not bring a general punishment on his account. As proof as-Sa'di recalls how Ibrahim later pleaded with the angels over the people of Lut, who were not even his own people; that scene is told at 11:74. He closes with: and Allah knows best.",
+            "bn": "এরপর তিনি একটা কারণ বলেন, সাবধানে, 'হয়তো' শব্দ দিয়ে। ইবরাহীম ছিলেন সৃষ্টির সবচেয়ে দয়ালু, সবচেয়ে উত্তম ও সবচেয়ে সহনশীল মানুষদের একজন। তিনি নিজের জাতির বিরুদ্ধে দুআ করেননি, আর তাঁর কারণে আল্লাহ সবার উপর আযাব নামানোর ছিলেন না। প্রমাণ হিসেবে সা'দী মনে করান, পরে লূতের জাতির জন্য ইবরাহীম ফেরেশতাদের কাছে কত মিনতি করেছিলেন, অথচ তারা তাঁর নিজের জাতিও ছিল না। সে দৃশ্য আছে ১১:৭৪ আয়াতের আলোচনায়। শেষে তিনি বলেন: আর আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "So this needs saying plainly. The verse describes one people of long ago, who had tried to kill a prophet, and one departure from among them. It licenses nothing against any living person or community: no hatred for a neighbour of another faith, and no contempt for a family or a country someone has left. The old place names mark the stages of one journey and settle no claim to any land today. Ibrahim (AS) went out with his faith, and he left the judging to Allah.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। আয়াতটি বহুকাল আগের একটি জাতির কথা বলে, যারা এক নবীকে মেরে ফেলতে চেয়েছিল, আর বলে তাদের মাঝখান থেকে একটি বিদায়ের কথা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। অন্য ধর্মের প্রতিবেশীকে ঘৃণা করার নয়, কেউ যে পরিবার বা দেশ ছেড়ে এসেছে তাকে তুচ্ছ করারও নয়। পুরোনো জায়গার নামগুলো এক সফরের মনজিল মাত্র, আজকের কোনো ভূমির দাবি এতে মেটে না। ইবরাহীম (আঃ) নিজের ঈমান নিয়ে বেরিয়ে গেলেন, বিচারের ভার রেখে গেলেন আল্লাহর হাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Have Had to Leave",
+          "bn": "যাঁকে ঘর ছাড়তে হয়েছে"
+        },
+        "p": [
+          {
+            "en": "This page tells no one to leave home. Whether emigration is ever a duty is a question for qualified scholars, and the reflection on 4:100 says more. But many people have already left: driven out by war or fear, or because their faith cost them a family's welcome. This sentence can be theirs. It does not say that leaving is painless. It says that whoever goes for Allah's sake is going to Someone, and the next verse, 29:27, tells what He gave.",
+            "bn": "এ লেখা কাউকে ঘর ছাড়তে বলে না। হিজরত কখন কার উপর ফরজ, সে প্রশ্ন যোগ্য আলেমদের, আর ৪:১০০ আয়াতের আলোচনায় এ নিয়ে আরও কথা আছে। তবে বহু মানুষ আগেই ঘর ছেড়েছেন। কাউকে তাড়িয়েছে যুদ্ধ বা ভয়, কেউ ঈমানের দাম দিয়েছেন আপনজনের দরজা হারিয়ে। এ বাক্য তাঁদেরও হতে পারে। ছেড়ে আসায় কষ্ট নেই, এমন কথা এখানে বলা হয়নি। বলা হয়েছে, আল্লাহর জন্য যে বের হয়, সে একজনের কাছেই যাচ্ছে। তিনি কী দিলেন, পরের আয়াত ২৯:২৭ তা জানায়।"
+          },
+          {
+            "en": "Those who never move have a share too. The hadith on intentions in al-Bukhari (54), quoted at 3:145, says an emigration counts for what it was made for. Another (10), quoted at 2:218, calls an emigrant the one who gives up what Allah has forbidden. Leaving a cruel joke unsaid, a dishonest income, a late-night habit: each can be a small step said in the same words, I am going to my Lord.",
+            "bn": "যাঁরা কোথাও যান না, তাঁদেরও অংশ আছে। নিয়ত নিয়ে বুখারীর হাদীসটি (৫৪) ৩:১৪৫ আয়াতের আলোচনায় তুলে ধরা হয়েছে। তার কথা, হিজরত যে উদ্দেশ্যে, তার ফলও সে অনুযায়ী। আরেকটি হাদীস (১০) আছে ২:২১৮ আয়াতের আলোচনায়। সেখানে মুহাজির বলা হয়েছে তাকে, যে আল্লাহর নিষেধ করা জিনিস ছেড়ে দেয়। জিভের ডগায় আসা নিষ্ঠুর ঠাট্টাটা গিলে ফেলা, অসৎ আয় ছাড়া, রাত জাগার কোনো বদভ্যাস ছাড়া: প্রতিটিই হতে পারে ছোট এক পা, একই কথা মুখে নিয়ে, আমি আমার রবের দিকে যাচ্ছি।"
+          },
+          {
+            "en": "And there is Lut's part, which comes first in the verse. Before anyone spoke of a road, someone believed. Near most of us is a person standing alone: a new Muslim at a silent dinner table, a colleague who refused to sign something false, a refugee whose story nobody has time to hear. We may not be able to fix what they face. We can believe them, and walk some of the way beside them.",
+            "bn": "আর আছে লূতের ভূমিকা, আয়াতে যা সবার আগে। পথের কথা ওঠার আগে একজন বিশ্বাস করেছিলেন। আমাদের প্রায় সবার কাছেই এমন কেউ আছে, যে একা দাঁড়িয়ে। নতুন মুসলিম, যার খাবার টেবিলে কেউ কথা বলে না। সহকর্মী, যে মিথ্যা কাগজে সই করতে রাজি হয়নি। শরণার্থী, যার কাহিনি শোনার সময় কারও নেই। তাদের সব সমস্যা হয়তো আমরা মেটাতে পারব না। কিন্তু তাদের বিশ্বাস করতে পারি, আর পথের খানিকটা হাঁটতে পারি তাদের পাশে।"
+          }
+        ]
+      }
+    ]
+  },
   "29:27": {
     "sections": [
       {

@@ -73963,6 +73963,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "What makes a person better in Allah's words is faith, obedience, repentance and worship; grow in these, and never turn the fear of being replaced into a weapon.",
     "lessonBn": "আল্লাহর কথায় মানুষ উত্তম হয় ঈমান, আনুগত্য, তওবা আর ইবাদতে। এগুলোতেই এগিয়ে যান, আর ছেড়ে যাওয়ার ভয়কে কখনো অস্ত্র বানাবেন না।"
+  },
+  "29:26": {
+    "reflectionEn": "A whole people had answered him with fire. Out of that crowd this verse names one man who believed him: Lut. Then comes a sentence from someone about to leave home: I am emigrating to my Lord. He does not say first how far it is, or what work and house are waiting. He says to Whom he is going, and then why that is enough: He is the Mighty, the Wise. Some of us have had to leave a place, a circle or a habit to keep our faith whole, and some still stand at the door. I want to ask where my own moves are really headed. And I want to be, for someone who stands alone with the truth, the one person who says: I believe you.",
+    "reflectionBn": "গোটা একটা জাতি তাঁকে জবাব দিয়েছিল আগুন দিয়ে। সেই ভিড় থেকে এ আয়াত একজনের নাম নেয়, যিনি তাঁকে বিশ্বাস করেছিলেন: লূত। তারপর শোনা যায় ঘর ছাড়তে তৈরি এক মানুষের কথা: আমি আমার রবের দিকে হিজরত করছি। পথ কত দূর, সামনে কী কাজ, কোন ঘর, সেসব তিনি আগে বলেন না। আগে বলেন কার কাছে যাচ্ছেন। তারপর বলেন, কেন সেটুকুই যথেষ্ট: তিনি মহাপরাক্রমশালী, প্রজ্ঞাময়। ঈমান বাঁচাতে আমাদের কাউকে কাউকে ছাড়তে হয়েছে কোনো জায়গা, কোনো আড্ডা, কোনো অভ্যাস। কেউ কেউ এখনো দরজায় দাঁড়িয়ে। আমি নিজেকে জিজ্ঞেস করতে চাই, আমার ছুটে চলা আসলে কার দিকে? আর সত্য নিয়ে যে মানুষটা একা দাঁড়িয়ে আছে, আমি হতে চাই সেই একজন, যে তাকে বলে: আমি আপনাকে বিশ্বাস করি।",
+    "pointsEn": [
+      "If someone asked where my last big move was really headed, could I honestly answer: towards my Lord?",
+      "Who near me is standing alone with something true, and have I told them that I believe them?",
+      "What have I left for Allah's sake that still hurts, and have I spoken to Him about that hurt?",
+      "Is there a place, a company or a habit in which my worship keeps shrinking, and what would one step away from it look like?",
+      "When a newcomer arrives in my street, my mosque or my workplace, what do I do to make the landing softer?"
+    ],
+    "pointsBn": [
+      "জীবনের শেষ বড় বদলটা আসলে কার দিকে ছিল, কেউ জানতে চাইলে আমি কি সৎভাবে বলতে পারব: আমার রবের দিকে?",
+      "আমার কাছের কে একটা সত্য কথা নিয়ে একা দাঁড়িয়ে আছে? আমি যে তাকে বিশ্বাস করি, সে কথা কি তাকে বলেছি?",
+      "আল্লাহর জন্য কী ছেড়ে এসেছি, যার কষ্ট এখনো যায়নি? সেই কষ্টের কথা কি তাঁকে বলেছি?",
+      "কোন জায়গায়, কোন সঙ্গে বা কোন অভ্যাসে আমার ইবাদত দিন দিন ছোট হয়ে আসছে? সেখান থেকে এক পা সরে আসা মানে কী?",
+      "আমার পাড়ায়, মসজিদে বা কাজের জায়গায় নতুন কেউ এলে তার শুরুটা সহজ করতে আমি কী করি?"
+    ],
+    "lessonEn": "When you have to leave something to keep your faith, let Allah be where you are going; and when someone stands alone with the truth, be the one who believes them.",
+    "lessonBn": "ঈমান বাঁচাতে কিছু ছাড়তে হলে আল্লাহকেই বানান আপনার গন্তব্য; আর সত্য নিয়ে কেউ একা দাঁড়ালে তাকে বিশ্বাস করার মানুষটি হোন আপনি।"
   }
 };
 
