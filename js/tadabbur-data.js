@@ -72243,6 +72243,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Before a hard duty, count what Allah has already given you, with your heart and your tongue; a remembered favour gives strength for the next step.",
     "lessonBn": "কঠিন দায়িত্বের আগে আল্লাহ যা দিয়ে রেখেছেন তা মনে মনে গুনুন, মুখেও বলুন। নিয়ামতের কথা মনে থাকলে পরের পদক্ষেপের শক্তি মেলে।"
+  },
+  "3:129": {
+    "reflectionEn": "The verse before this one said whose the matter is not. This one says whose it is. Everything in the heavens and on the earth belongs to Allah: the people who were hurt, the people who hurt them, and me. Then, side by side: He forgives whom He wills and He punishes whom He wills. No names are given. I notice how much I would like names. I would like to be told that I am safe and that someone else is not. Instead the verse gives me two names of His, Forgiving and Merciful, and stops there. It does not say that nobody is punished. It tells me whom I am dealing with when I turn back. What would I bring Him today if I believed that ending?",
+    "reflectionBn": "আগের আয়াত জানিয়েছে, বিষয়টি কার হাতে নয়। এ আয়াত জানায়, কার হাতে। আসমানে যা আছে, জমিনে যা আছে, সবই আল্লাহর। যারা কষ্ট পেয়েছে তারা, যারা কষ্ট দিয়েছে তারা, আর আমিও। তারপর পাশাপাশি দুটি কথা: যাকে চান তিনি ক্ষমা করেন, যাকে চান শাস্তি দেন। কারও নাম বলা হয়নি। অথচ নাম জানতে আমার কত ইচ্ছে করে! শুনতে ইচ্ছে করে যে আমি নিরাপদ, আর অমুক নিরাপদ নয়। আয়াতটি তার বদলে আমাকে দেয় আল্লাহরই দুটি নাম, ক্ষমাশীল ও দয়ালু, আর সেখানেই থামে। কেউ শাস্তি পাবে না, এমন কথা আয়াতে নেই। তবে ফিরে এলে কার কাছে ফিরছি, সেটা জানা হয়ে যায়। এই শেষটুকু সত্যিই বিশ্বাস করলে আজ আমি তাঁর কাছে কী নিয়ে যেতাম?",
+    "pointsEn": [
+      "What do I speak of as mine that I would hold differently if I remembered whose it is?",
+      "Whose name have I quietly placed under 'punished', and what do I actually know about that person's end?",
+      "When I think of my own sins, do I lean towards despair or towards feeling safe, and what does this verse say to each?",
+      "If the verse ends on forgiveness and mercy, why do my own thoughts about Allah so often end somewhere else?",
+      "What is one thing I can turn back from today, before the day closes?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসটাকে আমি 'আমার' বলি, অথচ আসল মালিকের কথা মনে থাকলে অন্যভাবে ধরে রাখতাম?",
+      "কার নাম আমি চুপচাপ 'শাস্তিপ্রাপ্ত'দের খাতায় তুলে রেখেছি? তার শেষটা সম্পর্কে আমি আসলে কতটুকু জানি?",
+      "নিজের গুনাহের কথা ভাবলে আমি কোন দিকে ঝুঁকি, নিরাশার দিকে, নাকি নিশ্চিন্তির দিকে? এ আয়াত দুজনকে কী বলে?",
+      "আয়াত শেষ হয় ক্ষমা আর দয়ায়। তাহলে আল্লাহকে নিয়ে আমার নিজের ভাবনা কেন এত বার অন্য কোথাও গিয়ে থামে?",
+      "আজ দিন ফুরানোর আগে কোন একটি কাজ থেকে আমি ফিরে আসতে পারি?"
+    ],
+    "lessonEn": "Everything and everyone belongs to Allah, so leave the question of who is forgiven to Him, and bring Him your own sins, knowing that the verse ends on forgiveness and mercy.",
+    "lessonBn": "সবকিছু ও সবাই আল্লাহর। তাই কে ক্ষমা পাবে, সে প্রশ্ন তাঁর হাতেই থাক। আপনি নিজের গুনাহ নিয়ে তাঁর কাছে যান, আর মনে রাখুন, আয়াতটি শেষ হয়েছে ক্ষমা আর দয়ার কথায়।"
   }
 };
 

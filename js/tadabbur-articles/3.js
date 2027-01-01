@@ -9887,6 +9887,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:129": {
+    "sections": [
+      {
+        "h": {
+          "en": "Whose the Matter Is",
+          "bn": "বিষয়টি তাহলে কার হাতে"
+        },
+        "p": [
+          {
+            "en": "3:128 told the Prophet ﷺ that nothing of the matter was his. A listener is left with a question: then whose is it? 3:129 answers in sixteen words. As-Sa'di describes exactly this step. Having denied that the matter belongs to His Messenger, he says, Allah established to whom it does belong, and said: wa lillahi ma fi s-samawati wa ma fi l-ard, to Allah belongs whatever is in the heavens and whatever is on the earth. The wound at Uhud, the prayers and the names behind 3:128 are told in the reflection on that verse.",
+            "bn": "৩:১২৮ নবী ﷺ-কে জানিয়েছিল, এ বিষয়ের কিছুই তাঁর হাতে নয়। শুনে মনে প্রশ্ন জাগে, তাহলে কার হাতে? ৩:১২৯ তার জবাব দেয় ষোলোটি শব্দে। সা'দী ঠিক এই ধাপটির কথাই বলেন। রাসূলের হাতে বিষয়টি নেই, এ কথা জানানোর পর আল্লাহ জানিয়ে দিলেন সেটি কার। বললেন: ওয়া লিল্লাহি মা ফিস সামাওয়াতি ওয়া মা ফিল আরদ, আসমানসমূহে যা আছে আর জমিনে যা আছে, সব আল্লাহর। উহুদের জখম, দোয়াগুলো আর ৩:১২৮-এর পেছনের নামগুলোর কথা আছে সেই আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari reads the two verses as one statement. Nothing of the matter is yours, Muhammad, and everything between the far ends of the heavens and the earth is Allah's, dunaka wa dunahum: not yours and not theirs. 'Them' is the other side, the people the previous verse called wrongdoers. They had done damage that day, yet they owned the outcome no more than anyone else did. The commentaries read here report no separate occasion for this verse, and none of them attaches a hadith to it.",
+            "bn": "তাবারী দুই আয়াতকে মিলিয়ে একটি কথা হিসেবে পড়েন। হে মুহাম্মাদ, এ বিষয়ের কিছুই তোমার নয়। আসমান ও জমিনের এক প্রান্ত থেকে আরেক প্রান্ত পর্যন্ত যা আছে সব আল্লাহর, দূনাকা ওয়া দূনাহুম: তোমারও নয়, তাদেরও নয়। 'তারা' মানে অপর পক্ষ, আগের আয়াত যাদের যালিম বলেছে। সেদিন তারা ক্ষতি করেছিল ঠিকই, কিন্তু পরিণতির মালিক অন্য কারও মতো তারাও ছিল না। এখানে পড়া তাফসীরগুলোতে এ আয়াত নাযিলের আলাদা কোনো উপলক্ষ নেই, আয়াতটির সঙ্গে কোনো হাদিসও তাঁরা জুড়ে দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels First on the List",
+          "bn": "তালিকার শুরুতে ফেরেশতা"
+        },
+        "p": [
+          {
+            "en": "What does 'whatever' take in? At-Tabari measures it by distance: from where the sun rises to where it sets. As-Sa'di measures it by kind. He lists the angels, human beings, the jinn, the animals, the heavenly spheres and lifeless things, all of them. All are Allah's property, he says, created and managed, and He deals with them as an owner deals with what he owns. Then he gives the other half of the thought: they do not hold so much as an atom's weight of ownership themselves.",
+            "bn": "'যা আছে' কথাটির মধ্যে কী কী পড়ে? তাবারী মাপেন দূরত্ব দিয়ে: সূর্য যেখানে ওঠে সেখান থেকে যেখানে ডোবে সে পর্যন্ত। সা'দী মাপেন ধরন দিয়ে। তাঁর তালিকায় আছে ফেরেশতা, মানুষ, জিন, জীবজন্তু, আকাশের কক্ষপথ আর প্রাণহীন সব বস্তু। তিনি বলেন, এরা সবাই আল্লাহর মালিকানায়, তাঁর সৃষ্টি, তাঁরই পরিচালনায় চলে। মালিক নিজের জিনিসে যেমন করেন, তিনি তাদের ব্যাপারে তেমনই করেন। এরপর কথাটির বাকি অর্ধেক: তাদের নিজেদের হাতে অণু পরিমাণ মালিকানাও নেই।"
+          },
+          {
+            "en": "That angels stand first on his list suits this passage. Five verses earlier the believers were promised angels, three thousand and then five thousand (3:124 and 3:125), and 3:126 closed the promise by saying that help comes only from Allah. Here, in as-Sa'di's reading, the helpers themselves are counted among what is owned. Ibn Kathir says it in a line: everything belongs to Him, and the inhabitants of both, heavens and earth, are servants before Him. Joining this to the angels of Badr is our observation, not theirs.",
+            "bn": "তালিকার শুরুতেই ফেরেশতা, এ অংশের সঙ্গে তা বেশ মেলে। পাঁচ আয়াত আগে মুমিনদের ফেরেশতা পাঠানোর ওয়াদা শোনানো হয়েছিল, প্রথমে ৩ হাজার, তারপর ৫ হাজার (৩:১২৪ ও ৩:১২৫)। ৩:১২৬ সে ওয়াদার শেষে বলেছিল, সাহায্য আসে কেবল আল্লাহর কাছ থেকে। সা'দীর পাঠে এখানে সেই সাহায্যকারীরাও মালিকানাধীনদের একজন। ইবন কাসীর এক লাইনে বলেন: সবই তাঁর, আর আসমান ও জমিন দুয়েরই বাসিন্দারা তাঁর সামনে বান্দা। বদরের ফেরেশতাদের সঙ্গে এই যোগসূত্র আমাদের দেখা, তাঁদের বলা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First He Turns, Then Forgives",
+          "bn": "আগে ফেরেন, তারপর ক্ষমা"
+        },
+        "p": [
+          {
+            "en": "Yaghfiru li-man yasha': He forgives whom He wills. At-Tabari fills in what happens inside the phrase. Allah judges among them as He wills and decrees for them what He loves; so He turns to whomever He loves among those of His creation who disobeyed His command and His prohibition, and then He forgives him. Two details stand out. The people spoken of are sinners, for they are the ones who need forgiving. And at-Tabari puts a step before the pardon: Allah turns to the person, and the forgiveness follows.",
+            "bn": "ইয়াগফিরু লিমাইঁ ইয়াশা: যাকে চান তিনি ক্ষমা করেন। এই কথাটির ভেতরে কী ঘটে, তাবারী তা খুলে বলেন। আল্লাহ তাদের মধ্যে নিজের ইচ্ছামতো ফয়সালা করেন, যা পছন্দ করেন তা-ই নির্ধারণ করেন। সৃষ্টির মধ্যে যারা তাঁর আদেশ ও নিষেধ অমান্য করেছে, তাদের যাকে তিনি পছন্দ করেন তার দিকে ফেরেন, তারপর তাকে ক্ষমা করেন। দুটি বিষয় এখানে চোখে পড়ে। কথাটি গুনাহগারদের নিয়েই, কারণ ক্ষমার দরকার তাদেরই। আর ক্ষমার আগে তাবারী আরেকটি ধাপ রাখেন: আল্লাহ আগে বান্দার দিকে ফেরেন, ক্ষমা আসে তার পরে।"
+          },
+          {
+            "en": "As-Sa'di describes the same movement in two steps. Allah guides a person to Islam, and so forgives him his shirk, the associating of partners with Allah. And He favours him with giving up disobedience, and so forgives him his sin. In both, a change in the life comes along with the pardon, and the change is itself a gift. On this reading 'whom He wills' is no reason to sit still and wait. Someone who finds the wish to stop a sin growing in him has a reason to hope, and a reason to act on it today. That last step is ours.",
+            "bn": "সা'দী একই কথা বলেন দুই ধাপে। আল্লাহ কাউকে ইসলামের পথ দেখান, আর এভাবে তার শিরক ক্ষমা করেন। আর তাকে নাফরমানি ছাড়ার তাওফিক দিয়ে অনুগ্রহ করেন, আর এভাবে তার গুনাহ মাফ করেন। দুই জায়গাতেই ক্ষমার সঙ্গে জীবনে একটা বদল আসে, আর সেই বদলটাও তাঁরই দান। এভাবে পড়লে 'যাকে চান' কথাটি হাত গুটিয়ে বসে থাকার অজুহাত হয় না। গুনাহ ছাড়ার ইচ্ছে যার মনে জাগছে, তার আশা করার কারণ আছে, আজই সে ইচ্ছে কাজে লাগানোরও কারণ আছে। শেষ কথাটি আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Alone With What I Want",
+          "bn": "নিজের চাওয়ার সঙ্গে একা"
+        },
+        "p": [
+          {
+            "en": "Wa yu'adhdhibu man yasha': and He punishes whom He wills. At-Tabari does not leave this hanging in the air either. Allah punishes whom He wills of them 'ala jurmihi, for his crime, and exacts retribution from him. There is a deed in the sentence before there is a penalty. Al-Muyassar sets the two halves side by side with one word each: He forgives whom He wills of His servants by His mercy, and He punishes whom He wills by His justice. Neither commentary describes a will that strikes without reason.",
+            "bn": "ওয়া ইয়ুআযযিবু মাইঁ ইয়াশা: আর যাকে চান তিনি শাস্তি দেন। তাবারী এ কথাটিও শূন্যে ঝুলিয়ে রাখেন না। আল্লাহ তাদের মধ্যে যাকে চান শাস্তি দেন আলা জুরমিহি, তার অপরাধের কারণে, আর তার কাছ থেকে প্রতিশোধ নেন। শাস্তির আগে তাই একটা কাজের কথা আছে। মুয়াসসার দুই অংশকে পাশাপাশি রাখে একটি করে শব্দ দিয়ে: বান্দাদের যাকে চান তিনি ক্ষমা করেন নিজের রহমতে, আর যাকে চান শাস্তি দেন নিজের ইনসাফে। বিনা কারণে আঘাত করে, এমন ইচ্ছার কথা দুই তাফসীরের কোনোটিই বলে না।"
+          },
+          {
+            "en": "As-Sa'di goes to the root of the deed. Allah leaves the person to his own self, he says, a self that is ignorant and unjust and inclines to doing evil; so he does the evil, and Allah punishes him for it. Nothing in this picture looks like a punishment at first. A person is simply left with what he himself wants. As-Sa'di's two cases mirror each other: one is helped out of his sin, the other is left alone with it.",
+            "bn": "সা'দী যান সেই কাজের গোড়ায়। তিনি বলেন, আল্লাহ মানুষটিকে তার নিজের নফসের হাতে ছেড়ে দেন। সে নফস অজ্ঞ, যালিম, মন্দ কাজের দিকেই তার টান। ফলে সে মন্দ কাজ করে, আর আল্লাহ তাকে সে জন্য শাস্তি দেন। শুরুতে একে শাস্তি বলে মনেই হয় না। মানুষটা শুধু পড়ে থাকে নিজের চাওয়াটুকু নিয়ে। সা'দীর দুটি উদাহরণ যেন একে অন্যের আয়না: একজনকে গুনাহ থেকে টেনে তোলা হয়, আরেকজনকে গুনাহর সঙ্গে একা রেখে দেওয়া হয়।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, asks for protection from just that. In Sunan Abi Dawud (5090), Abu Bakra (RA) reports the words the Prophet ﷺ gave for a person in distress: a prayer that hopes for Allah's mercy and begs not to be handed over to oneself even for an instant. Abu Dawud gives it no grading; the wording is in the reflection on 27:62.",
+            "bn": "একটি সাধারণ হাদিসে ঠিক এ থেকেই আশ্রয় চাওয়া হয়েছে, যদিও সেটি এ আয়াতের সঙ্গে যুক্ত নয়। সুনান আবু দাউদে (৫০৯০) আবু বাকরা (রাঃ) জানান, বিপদগ্রস্ত মানুষের জন্য নবী ﷺ কী দোয়া শিখিয়েছেন। সে দোয়ায় বান্দা আল্লাহর রহমতের আশা জানায়, আর মিনতি করে, তাকে যেন এক মুহূর্তের জন্যও নিজের হাতে ছেড়ে দেওয়া না হয়। আবু দাউদ হাদিসটির কোনো মান উল্লেখ করেননি। পুরো কথাটি আছে ২৭:৬২-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Pair, Five Settings",
+          "bn": "একই জোড়া, পাঁচ জায়গায়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's comment on the two clauses is about authority. It is He who disposes of things, he says; no one can reverse His judgement, and He is not asked about what He does, while they are asked. The second half is the wording of 21:23, and it settles which way the questions run. We may ask what the verse means, and the commentators do. But no creature sits above Allah to audit whom He forgave, and each of us will have to answer for what we did ourselves.",
+            "bn": "কথা দুটি নিয়ে ইবন কাসীরের ব্যাখ্যা কর্তৃত্বের দিক থেকে। তিনি বলেন, সবকিছু পরিচালনা করেন আল্লাহই। তাঁর ফয়সালা উল্টে দেওয়ার কেউ নেই। তিনি যা করেন সে বিষয়ে তাঁকে প্রশ্ন করা হয় না, প্রশ্ন করা হবে তাদেরই। শেষ কথাটি ২১:২৩-এর ভাষা। প্রশ্ন কোন দিক থেকে কোন দিকে যায়, তা এখানে পরিষ্কার। আয়াতের অর্থ কী, সে প্রশ্ন আমরা করতে পারি, তাফসীরকারেরাও করেন। কিন্তু আল্লাহ কাকে ক্ষমা করলেন, তার হিসাব নেওয়ার মতো কেউ তাঁর উপরে নেই। আর নিজের কাজের জবাব দিতে হবে আমাদের প্রত্যেককেই।"
+          },
+          {
+            "en": "The same pair of clauses stands in five verses: 2:284, 3:129, 5:18, 5:40 and 48:14. Each has its own setting. In 2:284 it follows the reckoning over what hearts show or hide. In 5:18 it answers people who claimed to be Allah's specially loved ones. In 5:40, where punishment is named first, it follows the penalty for theft and the promise to whoever repents. On 5:40 at-Tabari says that no kinship ties Allah to anything in the heavens or the earth, so that He would favour anyone for it. 'Whom He wills', then, does not mean a family or a nation with a private arrangement.",
+            "bn": "কথা দুটির এই জোড়া আছে পাঁচটি আয়াতে: ২:২৮৪, ৩:১২৯, ৫:১৮, ৫:৪০ ও ৪৮:১৪। প্রতিটির প্রসঙ্গ আলাদা। ২:২৮৪-এ তা আসে মনের প্রকাশ করা ও গোপন রাখা কথার হিসাবের পরে। ৫:১৮-তে তা এক দাবির জবাব, যেখানে কিছু লোক নিজেদের আল্লাহর বিশেষ প্রিয়জন বলেছিল। ৫:৪০-এ শাস্তির কথা আগে, আর তা এসেছে চুরির শাস্তি ও তওবাকারীর প্রতি ওয়াদার পরে। ৫:৪০-এর ব্যাখ্যায় তাবারী বলেন, আসমান-জমিনের কোনো কিছুর সঙ্গে আল্লাহর আত্মীয়তা নেই যে সে কারণে তিনি কাউকে বাড়তি সুবিধা দেবেন। 'যাকে চান' কথাটির মানে তাই এমন কোনো বংশ বা জাতি নয়, যাদের সঙ্গে তাঁর আলাদা বন্দোবস্ত আছে।"
+          },
+          {
+            "en": "The endings differ as well. 2:284 and 5:40 close on Allah's power over all things, and 5:18 on the return to Him. Only 3:129 and 48:14 close on forgiveness and mercy. The second of these was addressed to people who had stayed behind when the Prophet ﷺ set out, and at-Tabari hears in it an urging to repent: hurry to turn back, for Allah forgives those who repent. He says that of 48:14, not of our verse. Setting the five side by side is our own reading. In it, both endings come after people had done something gravely wrong, and both point to the way back.",
+            "bn": "শেষটাও সব জায়গায় এক নয়। ২:২৮৪ ও ৫:৪০ শেষ হয় সবকিছুর উপর আল্লাহর ক্ষমতার কথায়, ৫:১৮ তাঁর কাছে ফেরার কথায়। ক্ষমা ও দয়ার কথায় শেষ হয় কেবল ৩:১২৯ ও ৪৮:১৪। দ্বিতীয়টির প্রসঙ্গে ছিল সেই লোকেরা, নবী ﷺ রওনা হওয়ার সময় যারা পেছনে রয়ে গিয়েছিল। তাবারী সেখানে শোনেন তওবার তাগিদ: দ্রুত ফিরে এসো, কারণ যারা তওবা করে আল্লাহ তাদের ক্ষমা করেন। কথাটি তিনি ৪৮:১৪ নিয়ে বলেছেন, আমাদের আয়াত নিয়ে নয়। পাঁচটি আয়াত পাশাপাশি রাখা আমাদের নিজেদের পাঠ। তাতে দেখা যায়, দুই জায়গাতেই মানুষ বড় অন্যায় করার পর এই সমাপ্তি আসে, আর দুটিই ফেরার পথ দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Both Names Lean One Way",
+          "bn": "দুটি নামই এক দিকে"
+        },
+        "p": [
+          {
+            "en": "Wallahu ghafurun rahim: and Allah is Forgiving, Merciful. As-Sa'di stops here longest. The verse has just reported two conditions among creatures, he says: some whom Allah forgives and some whom He punishes. A reader might then expect two names to match, one pointing to mercy and one to retribution. Allah did not close it that way. He closed it with two names that both point to mercy. As-Sa'di calls this the greatest good news: His mercy has overcome His anger, and His forgiveness has overcome His taking people to task.",
+            "bn": "ওয়াল্লাহু গাফূরুর রাহীম: আর আল্লাহ ক্ষমাশীল, দয়ালু। সা'দী সবচেয়ে বেশি সময় থামেন এখানে। তিনি বলেন, আয়াতটি এইমাত্র সৃষ্টির দুই অবস্থার খবর দিল: কাউকে আল্লাহ ক্ষমা করেন, কাউকে শাস্তি দেন। পাঠক তাই আশা করতে পারেন, নামও আসবে দুই রকম, একটি রহমতের, একটি শাস্তির। আল্লাহ সেভাবে শেষ করেননি। শেষ করেছেন এমন দুটি নামে, যার দুটিই রহমতের কথা বলে। সা'দী একে বলেন সবচেয়ে বড় সুসংবাদ: তাঁর রহমত তাঁর রাগের উপর জয়ী, তাঁর ক্ষমা জয়ী তাঁর পাকড়াওয়ের উপর।"
+          },
+          {
+            "en": "The thought in that last line is also found in a hadith of Abu Hurayra (RA) in Sahih al-Bukhari (7554), a general narration whose wording is in the reflection on 10:19. At-Tabari tells us what each name does. Ghafur is the One who covers the sins of those He wishes to cover, out of His favour, by pardoning and overlooking. Rahim is merciful to them in not punishing them at once for the enormous wrongs they commit. So even the delay is mercy. Ibn Ishaq, whom at-Tabari quotes, is briefer: He forgives sins and has mercy on His servants, 'ala ma fihim, in spite of what is in them.",
+            "bn": "শেষ কথাটির ভাব সহীহ বুখারীর একটি হাদিসেও আছে (৭৫৫৪), বর্ণনা করেছেন আবু হুরায়রা (রাঃ)। হাদিসটি সাধারণ, পুরো কথাটি আছে ১০:১৯-এর আলোচনায়। কোন নামের কী কাজ, তাবারী তা বলে দেন। গাফূর তিনি, যিনি যাদের গুনাহ ঢাকতে চান তাদের গুনাহ নিজ অনুগ্রহে ঢেকে দেন, মাফ করে আর উপেক্ষা করে। রাহীম তিনি এই অর্থে যে, মানুষ এত ভয়ানক অন্যায় করার পরও তিনি সঙ্গে সঙ্গে শাস্তি দেন না। এই দেরিটুকুও তাই রহমত। তাবারী যাঁর কথা উদ্ধৃত করেন, সেই ইবন ইসহাক আরও সংক্ষেপে বলেন: তিনি গুনাহ মাফ করেন, বান্দাদের দয়া করেন, আলা মা ফীহিম, তাদের মধ্যে যা আছে তা সত্ত্বেও।"
+          },
+          {
+            "en": "Hope of this size can be misused, and the verse itself guards against that. 'He punishes whom He wills' is still there, just before the names, and as-Sa'di keeps it when he says that some are punished. The ending tells us what to expect of Allah when we turn to Him; it does not tell anyone that turning is unnecessary. As-Sa'di finishes with hope, saying that Allah has a mercy for His servants that has never crossed a human mind, and then with a request to be covered by it and brought in among His righteous servants. He asks for it. He does not assume it.",
+            "bn": "এত বড় আশার ভুল ব্যবহারও হতে পারে। আয়াতটি নিজেই সেদিকে খেয়াল রেখেছে। নাম দুটির ঠিক আগেই রয়ে গেছে 'যাকে চান তিনি শাস্তি দেন'। সা'দীও কথাটি বাদ দেননি, তিনি বলেছেন কেউ কেউ শাস্তি পাবে। আল্লাহর দিকে ফিরলে তাঁর কাছে কী আশা করা যায়, আয়াতের শেষটুকু তা জানায়। ফেরার দরকার নেই, এমন কথা কাউকে বলে না। সা'দী শেষ করেন আশা দিয়ে: বান্দাদের জন্য আল্লাহর এমন রহমত আছে যা কোনো মানুষের মনে কখনো আসেনি। তারপর দোয়া করেন, আল্লাহ যেন আমাদের সে রহমতে ঢেকে নেন, নেক বান্দাদের মধ্যে শামিল করেন। তিনি রহমত চেয়ে নেন, পেয়ে গেছেন বলে ধরে নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word the Passage Keeps",
+          "bn": "যে শব্দ সামনে বারবার ফেরে"
+        },
+        "p": [
+          {
+            "en": "The next verse turns to the believers and forbids them usury, and 3:131 warns them of the Fire. So the address after 'Forgiving, Merciful' is a command, and then a warning. Yet the word forgiveness does not leave the passage. 3:133 calls people to hurry towards forgiveness from their Lord. 3:135 describes those who ask forgiveness for their sins, and puts a question in the middle: who forgives sins except Allah? 3:136 names forgiveness as their reward. Following the word through these verses is a reader's exercise; the commentaries read here do not make the chain.",
+            "bn": "পরের আয়াত মুমিনদের দিকে ফিরে সুদ নিষেধ করে, আর ৩:১৩১ তাদের জাহান্নামের ব্যাপারে সাবধান করে। 'ক্ষমাশীল, দয়ালু' বলার পর তাই আসে এক আদেশ, তারপর এক সতর্কবাণী। তবু ক্ষমা শব্দটি এ অংশ ছেড়ে যায় না। ৩:১৩৩ ডাকে রবের ক্ষমার দিকে ছুটে যেতে। ৩:১৩৫ তাদের কথা বলে যারা নিজেদের গুনাহের জন্য ক্ষমা চায়, আর মাঝখানে প্রশ্ন রাখে: আল্লাহ ছাড়া গুনাহ মাফ করে কে? ৩:১৩৬ বলে, তাদের পুরস্কার ক্ষমা। আয়াতগুলোর ভেতর দিয়ে শব্দটির পিছু নেওয়া পাঠকের কাজ, এখানে পড়া তাফসীরগুলো এই সুতো গাঁথেনি।"
+          },
+          {
+            "en": "Read in order, these verses answer a worry that 3:129 can leave behind. If He forgives whom He wills, what is there for me to do? The passage does not reply with a theory. It gives instructions: leave the unlawful gain, obey, hurry, give, hold back anger, pardon people, and when you fall, remember Allah and ask. The choice is His in 3:129; the asking is ours in 3:135. Nobody in these verses is told to work out first whether he is among the forgiven. He is told where to run.",
+            "bn": "পরপর পড়লে এই আয়াতগুলো একটা দুশ্চিন্তার জবাব দেয়, যা ৩:১২৯ পড়ে মনে জাগতে পারে। তিনি যাকে চান ক্ষমা করেন, তাহলে আমার করার কী আছে? জবাবে কোনো তত্ত্বকথা আসে না, আসে কাজের তালিকা: হারাম লাভ ছাড়ো, আনুগত্য করো, ছুটে চলো, দান করো, রাগ সামলাও, মানুষকে মাফ করো, আর পা পিছলে গেলে আল্লাহকে মনে করে ক্ষমা চাও। ৩:১২৯-এ বেছে নেওয়া তাঁর হাতে, ৩:১৩৫-এ চাওয়াটা আমাদের হাতে। আমি ক্ষমাপ্রাপ্তদের একজন কি না, আগে সে হিসাব মেলাতে এখানে কাউকে বলা হয়নি। বলা হয়েছে কোন দিকে ছুটতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names I Cannot Fill In",
+          "bn": "যে নাম আমি বসাতে পারি না"
+        },
+        "p": [
+          {
+            "en": "The verse says 'whom He wills' twice and gives no name either time. The commentators leave the blank as it is. At-Tabari says only that Allah turns to whomever He loves among those who disobeyed, and punishes whom He wills of them for his crime. As-Sa'di says that some are forgiven and some are punished. Neither of them says who they are. So this verse licenses nothing against any living person or community. It hands nobody the right to say who will be punished, and nobody the right to promise forgiveness to himself or to his own group.",
+            "bn": "আয়াতটি দুবার বলে 'যাকে চান', একবারও নাম বলে না। তাফসীরকারেরাও জায়গাটা ফাঁকাই রাখেন। তাবারী শুধু বলেন, যারা অমান্য করেছে তাদের যাকে আল্লাহ পছন্দ করেন তার দিকে ফেরেন, আর তাদের যাকে চান তার অপরাধের কারণে শাস্তি দেন। সা'দী বলেন, কাউকে ক্ষমা করা হয়, কাউকে শাস্তি দেওয়া হয়। তারা কারা, দুজনের কেউই তা বলেন না। তাই আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কে শাস্তি পাবে তা বলার অধিকার এটি কাউকে দেয় না। নিজেকে বা নিজের দলকে ক্ষমার নিশ্চয়তা দেওয়ার অধিকারও কাউকে দেয় না।"
+          },
+          {
+            "en": "What remains is my own case, and there the verse is generous. Someone may come to it after years away from prayer, sure that the door has closed. Someone else may come sure that it could never close on him. Both have filled in a name the verse left blank. To the first it says that the last words are Forgiving and Merciful. To the second it says that punishment was mentioned too, and that no one has a claim on Allah. Each can then do the same thing: bring the sin, leave it, and ask.",
+            "bn": "বাকি থাকে আমার নিজের ব্যাপার, আর সেখানে আয়াতটি বড় উদার। কেউ হয়তো বহু বছর নামাজ থেকে দূরে থেকে এ আয়াতে আসে, ধরেই নিয়েছে দরজা বন্ধ। আরেকজন আসে এই ভেবে যে তার জন্য দরজা কখনো বন্ধ হতেই পারে না। আয়াত যে নাম ফাঁকা রেখেছে, দুজনেই তা নিজে বসিয়ে নিয়েছে। প্রথমজনকে আয়াতটি জানায়, শেষ কথা দুটি হলো ক্ষমাশীল আর দয়ালু। দ্বিতীয়জনকে মনে করায়, শাস্তির কথাও বলা হয়েছে, আর আল্লাহর উপর কারও কোনো দাবি নেই। এরপর দুজনের করার কাজ একটাই: গুনাহ নিয়ে তাঁর কাছে আসা, গুনাহ ছেড়ে দেওয়া, ক্ষমা চাওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "3:130-132": {
     "sections": [
       {
