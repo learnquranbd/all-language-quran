@@ -7523,6 +7523,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:66": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Second If, About Bread",
+          "bn": "দ্বিতীয় যদি, এবার রুটির কথা"
+        },
+        "p": [
+          {
+            "en": "Wa law annahum aqamu: and if only they had upheld. Verse 5:65 opened the same way, with something that did not happen: had the People of the Book believed and guarded themselves, their misdeeds would have been covered and the Gardens opened to them. Verse 5:66 gives a second if about the same people, and its answer is about food. Had they upheld the Torah, the Injil and what was sent down to them from their Lord, they would have eaten from above them and from beneath their feet.",
+            "bn": "ওয়া লাও আন্নাহুম আকামূ: আর যদি তারা প্রতিষ্ঠা করত। ৫:৬৫ আয়াতও শুরু হয়েছিল এভাবে, এমন এক কথা দিয়ে যা ঘটেনি: আহলে কিতাব ঈমান আনলে আর তাকওয়া অবলম্বন করলে তাদের গুনাহ ঢেকে দেওয়া হতো, জান্নাতে জায়গা হতো। ৫:৬৬ আয়াতে একই মানুষদের নিয়ে আসে দ্বিতীয় যদি, আর তার জবাব খাবারের কথা। তাওরাত, ইঞ্জিল আর রবের কাছ থেকে তাদের প্রতি যা নাযিল হয়েছে, তা প্রতিষ্ঠা করলে তারা খেতে পেত উপর থেকে, পায়ের নিচ থেকেও।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains how the two fit. The earlier verse promised blessings in the Hereafter only; here the promise reaches worldly comfort. It suggests a reason: some of those addressed feared that believing would cost them their leading position and the gifts that came with it, so they were told that nothing of their worldly ease would shrink. From the promise of rain al-Qurtubi infers that they were living in drought.",
+            "bn": "দুই আয়াত কীভাবে মেলে, মাআরিফুল কুরআন তা বুঝিয়ে দেয়। আগের আয়াতের ওয়াদা ছিল শুধু আখিরাতের নিয়ামতের, এ আয়াত তাকে দুনিয়ার স্বাচ্ছন্দ্য পর্যন্ত এগিয়ে আনে। সম্ভাব্য কারণও সেখানে বলা আছে। যাদের বলা হচ্ছিল, তাদের কেউ কেউ ভয় পেত, ঈমান আনলে নেতৃত্ব যাবে, সঙ্গে যাবে উপহার-উপঢৌকনও। তাই জানিয়ে দেওয়া হলো, দুনিয়ার সুখ তাদের একটুও কমবে না। আর বৃষ্টির ওয়াদা থেকে কুরতুবী বুঝে নেন, তারা তখন অনাবৃষ্টিতে ভুগছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Upright, Leaning Neither Way",
+          "bn": "সোজা, কোনো দিকে না হেলে"
+        },
+        "p": [
+          {
+            "en": "The condition rests on one verb, aqamu, they upheld, and most of the commentators begin with action. At-Tabari: had they acted on what is in the Torah and the Injil. Al-Baghawi: had they kept the rulings and limits of both. As-Sa'di: had they carried out their commands and prohibitions. Al-Qurtubi adds a second half: to uphold the two is to act by what they require and not to distort them.",
+            "bn": "শর্তটা দাঁড়িয়ে আছে একটি ক্রিয়ার উপর: আকামূ, তারা প্রতিষ্ঠা করত। বেশিরভাগ তাফসীরকার শুরু করেন আমল দিয়ে। তাবারী বলেন, যদি তারা তাওরাত ও ইঞ্জিলে যা আছে তা মেনে চলত। বাগাভী বলেন, যদি তারা দুই কিতাবের বিধান ও সীমা রক্ষা করত। সা'দী বলেন, যদি তারা সেগুলোর আদেশ-নিষেধ পালন করত। কুরতুবী আরেকটা কথা যোগ করেন: প্রতিষ্ঠা মানে কিতাব দুটির দাবি মেনে আমল করা, সেই সঙ্গে সেগুলো বিকৃত না করা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an presses the word further. The verse, it says, does not speak merely of acting in accordance with these books. Its word is iqama, making a thing stand upright and straight, and what should stand straight must not tilt. Ma'arif names both ways of leaning: failing to act properly, and going to excess by treating what people have invented as if it were established religion.",
+            "bn": "মাআরিফুল কুরআন শব্দটার আরও গভীরে যায়। সেখানে বলা হয়েছে, আয়াতটি কেবল কিতাব অনুযায়ী আমলের কথা বলছে না। শব্দটা হলো ইকামাহ, কোনো কিছুকে খাড়া ও সোজা করে দাঁড় করানো। যা সোজা দাঁড়ানোর কথা, তা হেলে থাকলে চলে না। হেলে পড়ার দুটি দিকই মাআরিফ ধরিয়ে দেয়: ঠিকমতো আমল না করা, আর মানুষের বানানো জিনিসকে দ্বীনের প্রতিষ্ঠিত অংশ ধরে নিয়ে বাড়াবাড়ি করা।"
+          },
+          {
+            "en": "Ibn Kathir follows the condition to where it leads. Had they acted on the books in their hands as these came from the prophets, without distortion or change, that would have led them to follow the truth and act on what Allah sent Muhammad ﷺ with, since their books affirm him and command that he be followed. As-Sa'di agrees: upholding the two includes believing in what they call to, Muhammad ﷺ and the Qur'an. The reflection on 5:68 takes this further.",
+            "bn": "শর্তটা মানলে কোথায় পৌঁছানো যেত, ইবন কাসীর তা দেখান। হাতের কিতাবগুলো নবীদের কাছ থেকে যেভাবে এসেছিল, বিকৃতি বা বদল ছাড়া সেভাবেই মানলে তারা সত্যের অনুসরণে পৌঁছে যেত, আমল করত মুহাম্মাদ ﷺ যা নিয়ে এসেছেন তার উপর। কারণ তাদের কিতাবই তাঁকে সত্য বলে আর তাঁকে মানতে আদেশ দেয়। সা'দীও একমত: কিতাব দুটি যেদিকে ডাকে, সেই মুহাম্মাদ ﷺ ও কুরআনের উপর ঈমান আনা এই প্রতিষ্ঠারই অংশ। ৫:৬৮ আয়াতের আলোচনায় কথাটা আরও এগিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent Down for Their Sake",
+          "bn": "নাযিল হয়েছিল তাদেরই জন্য"
+        },
+        "p": [
+          {
+            "en": "The third thing is not given a name: wa ma unzila ilayhim min rabbihim, and what was sent down to them from their Lord. Ibn Kathir reports from Ibn 'Abbas (RA) and others that it is the Qur'an. At-Tabari and al-Muyassar say the same. Al-Qurtubi and al-Baghawi put the Qur'an first and then record another view under it is said: the books of their own prophets, whom al-Baghawi calls the prophets of the Children of Israel. As-Sa'di hears kindness in the small word ilayhim, to them: sent for their sake, and out of care for them.",
+            "bn": "তৃতীয় জিনিসটার নাম আয়াতে নেই: ওয়া মা উনযিলা ইলাইহিম মির রাব্বিহিম, আর তাদের রবের কাছ থেকে তাদের প্রতি যা নাযিল হয়েছে। ইবন কাসীর ইবন আব্বাস (রাঃ) ও অন্যদের থেকে জানান, এ হলো কুরআন। তাবারী ও মুয়াসসারও একই কথা বলেন। কুরতুবী ও বাগাভী প্রথমে কুরআনের কথাই লেখেন, তারপর 'বলা হয়' কথাটি দিয়ে আরেকটা মত আনেন: তাদের নিজেদের নবীদের কিতাব। বাগাভীর ভাষায় তাঁরা বনী ইসরাঈলের নবী। সা'দী ছোট্ট শব্দ ইলাইহিম, তাদের প্রতি, এর মধ্যে মমতা শোনেন: তাদেরই জন্য নাযিল, তাদের প্রতি যত্ন থেকে।"
+          },
+          {
+            "en": "At-Tabari raises a fair question. How could they uphold all of these together, when the books differ and some abrogate others? He answers that they do differ in some rulings and laws, yet they agree in commanding belief in Allah's messengers and in what those messengers brought from Him. So to uphold them is to affirm what is in them, to act on what they agree upon, and to act on each one in the time for which acting on it was made obligatory.",
+            "bn": "তাবারী একটা সংগত প্রশ্ন তোলেন। কিতাবগুলোর মধ্যে তো পার্থক্য আছে, একটি আরেকটির কিছু বিধান রহিতও করেছে। তাহলে সবগুলো একসঙ্গে প্রতিষ্ঠা করা যায় কীভাবে? তাঁর জবাব: কিছু বিধান ও শরীয়তে পার্থক্য আছে ঠিকই, কিন্তু আল্লাহর রাসূলদের উপর আর তাঁরা আল্লাহর কাছ থেকে যা এনেছেন তার উপর ঈমান আনার আদেশে সব কিতাব একমত। তাই প্রতিষ্ঠা করা মানে সেগুলোকে সত্য বলে মানা, যেখানে সবাই একমত তার উপর আমল করা, আর যে সময়ে যেটির উপর আমল ফরজ ছিল সে সময়ে সেটি মানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rain Above, Grain Below",
+          "bn": "উপরে বৃষ্টি, নিচে শস্য"
+        },
+        "p": [
+          {
+            "en": "The answer is la-akalu min fawqihim wa min tahti arjulihim, they would have eaten from above them and from beneath their feet. At-Tabari explains it through sky and soil. Allah would have sent down rain on them, and with it the earth would have grown its grain and plants and brought out its fruits. He gives chains for this from Ibn 'Abbas (RA), Mujahid, Qatada and as-Suddi.",
+            "bn": "এবার জবাব: লা-আকালূ মিন ফাওকিহিম ওয়া মিন তাহতি আরজুলিহিম, তারা খেতে পেত তাদের উপর থেকে আর তাদের পায়ের নিচ থেকে। তাবারী একে বোঝান আকাশ আর মাটি দিয়ে। আল্লাহ তাদের উপর বৃষ্টি নামাতেন, তাতে জমিন শস্য ও গাছপালা জন্মাত, ফল বের করে দিত। এই ব্যাখ্যা তিনি সনদসহ আনেন ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা ও সুদ্দী থেকে।"
+          },
+          {
+            "en": "Others heard a figure of speech. Al-Baghawi names al-Farra': ample provision is meant, as people say that someone is in good from his head to his foot. Al-Qurtubi has something close under it is said: unbroken plenty, with above and below named for emphasis. Ibn Kathir reports from some that it means without toil or hardship. Ma'arif al-Qur'an, citing the Tafsir Kabir, says provision that comes easily and constantly.",
+            "bn": "অন্যরা এতে শুনেছেন রূপক। বাগাভী ফাররার নাম নেন: উদ্দেশ্য হলো প্রচুর রিযিক, যেমন লোকে বলে, অমুক মাথা থেকে পা পর্যন্ত সুখে ডুবে আছে। কুরতুবীও 'বলা হয়' বলে কাছাকাছি কথা আনেন: একটানা প্রাচুর্য, আর উপর-নিচ বলা হয়েছে কথাটায় জোর দিতে। ইবন কাসীর কারও কারও মত জানান, এর মানে খাটুনি আর কষ্ট ছাড়াই। মাআরিফুল কুরআন তাফসীরে কাবীরের সূত্রে বলে, এমন রিযিক যা সহজে আসে, একনাগাড়ে আসে।"
+          },
+          {
+            "en": "At-Tabari does not accept the figure. He reports it from some, without names, and says the early commentators explained the words differently, which is witness enough against it. Ibn Kathir notes his rejection. Al-Baghawi and al-Qurtubi leave both readings standing. A comparison of our own: the same phrase, from above them and from beneath their feet, returns in 29:55, where punishment covers people on that Day. Here it is a meal.",
+            "bn": "তাবারী রূপকের মতটি মানেন না। কারও নাম না নিয়ে তিনি মতটা জানান, তারপর বলেন, আগের যুগের তাফসীরকারেরা কথাটার অন্য ব্যাখ্যা দিয়েছেন, আর মতটি ভুল হওয়ার সাক্ষী হিসেবে সেটাই যথেষ্ট। ইবন কাসীর তাঁর এই আপত্তির কথা উল্লেখ করেন। বাগাভী ও কুরতুবী দুটি ব্যাখ্যাই রেখে দেন। আমাদের নিজেদের একটা তুলনা এখানে যোগ করা যায়। ২৯:৫৫ আয়াতে হুবহু এই কথাই ফিরে আসে, উপর থেকে আর পায়ের নিচ থেকে, কিন্তু সেখানে সেদিনের আযাব মানুষকে ঢেকে ফেলছে। এখানে তা খাবার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Promise Addressed",
+          "bn": "ওয়াদাটি কাদের দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Does faith then guarantee a full table? Ma'arif al-Qur'an takes up this doubt directly. The promise, it says, was made to a particular group under particular conditions, people of the Prophet's ﷺ own time whom he was addressing, and it is not a general rule. Someone who holds to faith and good deeds will not necessarily have wide provision, nor will someone who does not necessarily have it narrowed. Not all the prophets had plenty all the time, yet all of them had the purest of lives.",
+            "bn": "তাহলে কি ঈমান থাকলেই দস্তরখান ভরা থাকবে? মাআরিফুল কুরআন এই সংশয়ের জবাব সরাসরি দেয়। সেখানে বলা হয়েছে, ওয়াদাটি ছিল বিশেষ অবস্থায় বিশেষ একদল মানুষের জন্য, নবী ﷺ-এর যুগের যে মানুষদের তিনি সামনাসামনি ডাকছিলেন। এটি কোনো সাধারণ নিয়ম নয়। ঈমান ও নেক আমল থাকলেই রিযিক প্রশস্ত হবে, এমন জরুরি নয়। না থাকলেই তা সংকীর্ণ হবে, তা-ও নয়। সব নবীর হাতে সব সময় প্রাচুর্য ছিল না, অথচ তাঁদের সবার জীবন ছিল সবচেয়ে পবিত্র।"
+          },
+          {
+            "en": "What is general, Ma'arif continues, is the promise of a good and pure life, which may come with wide means or with narrow ones. The reflection on 16:97 discusses what makes a life good. Al-Qurtubi sets other verses beside this one, 65:2 and 65:3, 72:16 and 7:96, and concludes that Allah has made taqwa one of the causes of provision; he adds from 14:7 the promise of increase for the thankful. He does not say it is the only cause.",
+            "bn": "মাআরিফের মতে সাধারণ ওয়াদা যেটি, তা হলো উত্তম ও পবিত্র জীবনের। সে জীবন সচ্ছলতার মধ্যেও আসতে পারে, টানাটানির মধ্যেও। জীবন কিসে উত্তম হয়, সে আলোচনা আছে ১৬:৯৭ আয়াতের পাতায়। কুরতুবী এ আয়াতের পাশে রাখেন ৬৫:২ ও ৬৫:৩, ৭২:১৬ আর ৭:৯৬। তারপর সিদ্ধান্তে আসেন, আল্লাহ তাকওয়াকে রিযিকের কারণগুলোর মধ্যে রেখেছেন। ১৪:৭ থেকে তিনি যোগ করেন শোকরকারীর জন্য বাড়িয়ে দেওয়ার ওয়াদা। একমাত্র কারণ, এমন কথা তিনি বলেননি।"
+          },
+          {
+            "en": "So nobody may read a bank balance as a measure of faith. This verse does not expose a poor believer, pass judgement on a hungry town, or certify a rich man. Plenty carries a test of its own, and the reflection on 72:17 brings narrations in which the Prophet ﷺ feared what worldly wealth might do to his Companions. To the people it addressed, the verse says something simpler: obeying their Lord never stood between them and their bread.",
+            "bn": "তাই ব্যাংকের হিসাব দেখে কারও ঈমান মাপার সুযোগ নেই। আয়াতটি কোনো অভাবী মুমিনের দোষ ফাঁস করে না, কোনো ক্ষুধার্ত জনপদের বিরুদ্ধে রায় দেয় না, কোনো ধনীকে সনদও দেয় না। প্রাচুর্যের নিজেরও পরীক্ষা আছে। ৭২:১৭ আয়াতের আলোচনায় সেই হাদীসগুলো এসেছে, যেখানে দুনিয়ার সম্পদ সাহাবীদের কী করে ফেলতে পারে তা নিয়ে নবী ﷺ আশঙ্কা করেছেন। যাদের উদ্দেশে এ আয়াত, তাদের সে বলছে সোজা একটা কথা: রবের আনুগত্য কখনো তাদের রুটির পথে বাধা ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Reading Outlives Knowledge",
+          "bn": "পড়া থাকে, ইলম থাকে না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir brings a narration to this verse. In the form he takes from Ibn Abi Hatim, the opening words of 5:66 are recited at the end, but he points out that its chain is incomplete at both ends, so it is only mentioned here. He then turns to a connected narration on the subject, which Ibn Majah has too (4048). There the verse is not mentioned, and Ibn Majah gives no grading.",
+            "bn": "ইবন কাসীর এ আয়াতের আলোচনায় একটি হাদীস আনেন। ইবন আবি হাতিম থেকে নেওয়া রূপটিতে শেষে ৫:৬৬ আয়াতের প্রথম কথাগুলো পড়া হয়েছে। কিন্তু তিনি নিজেই জানান, এর সনদ শুরুতে আর শেষে দুই জায়গাতেই অসম্পূর্ণ। তাই এখানে শুধু তার উল্লেখ থাকল। এরপর তিনি একই বিষয়ে সংযুক্ত সনদের একটি বর্ণনা আনেন, যা ইবন মাজাহতেও আছে (৪০৪৮)। সেখানে আয়াতটির উল্লেখ নেই, ইবন মাজাহ কোনো মানও বলেননি।"
+          },
+          {
+            "en": "Only the gist is given here, since no grading comes with it and nothing in this reflection rests on it. Ziyad bin Labid (RA) asked how knowledge could ever disappear while the Qur'an is recited and taught from generation to generation. The answer pointed to earlier communities, who went on reading their scripture without acting on what was in it.",
+            "bn": "এর কোনো মান জানা নেই বলে এখানে শুধু সারকথাটুকু দেওয়া হলো, এ আলোচনার কিছুই এর উপর দাঁড়িয়ে নেই। যিয়াদ ইবন লাবীদ (রাঃ) জানতে চেয়েছিলেন, কুরআন যখন পড়া হচ্ছে আর এক প্রজন্ম থেকে আরেক প্রজন্মকে শেখানো হচ্ছে, তখন ইলম কীভাবে চলে যাবে। জবাবে আগের উম্মতদের কথা বলা হয়, যারা নিজেদের কিতাব পড়ে যেত, কিন্তু তাতে যা আছে তার উপর আমল করত না।"
+          },
+          {
+            "en": "The thought sits close to the verb of this verse, upheld, which most of the commentators explained as acting. Recitation handed from parent to child is a gift, and it can go on for generations while the acting quietly stops. A Muslim who reads 5:66 and thinks only of other communities has missed what it can teach the people who hold the Qur'an.",
+            "bn": "কথাটা এ আয়াতের আকামূ ক্রিয়ার খুব কাছাকাছি, যার ব্যাখ্যায় বেশিরভাগ তাফসীরকার আমলের কথাই বলেছেন। বাবা-মায়ের কাছ থেকে সন্তানের কাছে পৌঁছানো তিলাওয়াত একটা উপহার। প্রজন্মের পর প্রজন্ম তা চলতে পারে, অথচ আমল নীরবে থেমে যায়। কোনো মুসলিম ৫:৬৬ পড়ে শুধু অন্য উম্মতদের কথা ভাবলে, যাদের হাতে কুরআন আছে তাদের জন্য এতে যে শিক্ষা, সেটাই তার চোখ এড়িয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The People in the Middle",
+          "bn": "মাঝপথে চলা মানুষগুলো"
+        },
+        "p": [
+          {
+            "en": "Minhum ummatun muqtasida: among them is a moderate community. Al-Baghawi calls it just, and says iqtisad in the language is balance in action, without excess and without falling short. At-Tabari ties the balance to what they said about 'Isa (AS): that he is Allah's messenger, His word which He cast to Maryam, and a spirit from Him, neither raising him to a son of Allah nor speaking ill of him.",
+            "bn": "মিনহুম উম্মাতুম মুকতাসিদাহ: তাদের মধ্যে একদল আছে মধ্যপন্থী। বাগাভী তাদের বলেন ন্যায়পরায়ণ, আর জানান, ভাষায় ইকতিসাদ মানে আমলে ভারসাম্য, বাড়াবাড়িও নয়, ঘাটতিও নয়। তাবারী এই ভারসাম্যকে জুড়ে দেন ঈসা (আঃ) সম্পর্কে তাদের কথার সঙ্গে: তিনি আল্লাহর রাসূল, মারইয়ামের কাছে পাঠানো তাঁর কালিমা, তাঁর পক্ষ থেকে রূহ। তারা তাঁকে আল্লাহর পুত্রও বানায়নি, তাঁর নামে মন্দ কথাও বলেনি।"
+          },
+          {
+            "en": "Who were they? In at-Tabari, Mujahid says those of the People of the Book who became Muslims, as-Suddi says believers, and Ibn Zayd says people who obey Allah. Al-Baghawi names 'Abdullah ibn Salam (RA) and his companions; al-Qurtubi adds the Negus and Salman (RA). Al-Qurtubi also relays another view: people who did not believe, but were not among those who hurt and mocked. In as-Sa'di's view they acted on the Torah and the Injil, though without strength or energy, and the foremost were few.",
+            "bn": "তারা কারা? তাবারীর বর্ণনায় মুজাহিদ বলেন, আহলে কিতাবের যারা মুসলিম হয়েছিলেন। সুদ্দী বলেন, মুমিন। ইবন যায়দ বলেন, আল্লাহর অনুগত মানুষ। বাগাভী নাম নেন আবদুল্লাহ ইবন সালাম (রাঃ) ও তাঁর সঙ্গীদের। কুরতুবী যোগ করেন নাজাশী ও সালমান (রাঃ)-এর নাম। কুরতুবী আরেকটা মতও জানান: তারা ঈমান আনেনি, তবে যারা কষ্ট দিত আর ঠাট্টা করত তাদের দলেও ছিল না। সা'দীর কথা আবার আলাদা। তাঁর মতে এরা তাওরাত ও ইঞ্জিল অনুযায়ী আমল করত, তবে তাতে জোর বা উদ্যম ছিল না, আর অগ্রগামীরা ছিল অল্প।"
+          },
+          {
+            "en": "Ibn Kathir weighs the word itself. He compares 7:159, a community among the people of Musa (AS) who guide by the truth, and 57:27, where those who believed among the followers of 'Isa (AS) are given their reward. Then he notes that moderation is made the highest of their ranks, while for this community it is the middle rank, with the foremost above it, as in 35:32. So the word is praise, and it still leaves room to climb.",
+            "bn": "ইবন কাসীর শব্দটার ওজন মাপেন। তিনি পাশে রাখেন ৭:১৫৯, মূসা (আঃ)-এর কওমের সেই দল যারা সত্যের পথ দেখায়, আর ৫৭:২৭, যেখানে ঈসা (আঃ)-এর অনুসারীদের মধ্যে যারা ঈমান এনেছিল তারা প্রতিদান পেয়েছে। তারপর বলেন, মধ্যপন্থাকে তাদের সর্বোচ্চ স্তর করা হয়েছে, অথচ এই উম্মতের বেলায় তা মাঝের স্তর। তার উপরে আছে অগ্রগামীরা, যেমন ৩৫:৩২ আয়াতে। শব্দটা তাহলে প্রশংসার, আবার আরও উপরে ওঠার জায়গাও রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many Does Not Mean All",
+          "bn": "অনেকে বলা মানে সবাই নয়"
+        },
+        "p": [
+          {
+            "en": "The last clause is heavy: wa kathirun minhum sa'a ma ya'malun, and many of them, evil is what they do. Al-Qurtubi lists the deeds: they denied the messengers, altered the books and consumed unlawful gain. Yet the word is many. Ma'arif al-Qur'an says justice was served here, since the wrongdoing does not apply to all of them. What the verse calls evil is a deed, not a birth or a name.",
+            "bn": "শেষ কথাটা ভারী: ওয়া কাসীরুম মিনহুম সাআ মা ইয়া'মালূন, আর তাদের অনেকে, তারা যা করে তা মন্দ। কুরতুবী কাজগুলোর তালিকা দেন: তারা রাসূলদের অস্বীকার করেছে, কিতাব বিকৃত করেছে, হারাম খেয়েছে। তবু শব্দটা হলো অনেকে। মাআরিফুল কুরআন বলে, এখানে ইনসাফ করা হয়েছে, কারণ এসব অপকর্ম তাদের সবার উপর খাটে না। আয়াত যাকে মন্দ বলছে তা তাদের কাজ, কারও জন্ম বা নাম নয়।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes people who were given scripture and what many of them did with it. It licenses nothing against any living Jew or Christian, or against any person or community: no contempt, no harm, no guess about why a neighbour is rich or poor. In the middle of a rebuke the Qur'an stops to mention those who kept a fair course. Whoever condemns a whole people and leaves out its good ones is not speaking the way this verse speaks.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যাদের কিতাব দেওয়া হয়েছিল আর তাদের অনেকে তা নিয়ে যা করেছে, আয়াতটি তারই বর্ণনা। আজকের কোনো ইহুদি বা খ্রিস্টান, কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: ঘৃণার নয়, ক্ষতির নয়, প্রতিবেশী কেন ধনী বা গরিব তা নিয়ে আন্দাজেরও নয়। তিরস্কারের মাঝখানে কুরআন থেমে তাদের কথা বলে, যারা ন্যায়ের পথে ছিল। যে গোটা একটা জাতিকে দোষ দেয় আর তার ভালো মানুষদের কথা চেপে যায়, সে এ আয়াতের ভাষায় কথা বলছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Command, Set Straight",
+          "bn": "একটি আদেশ, সোজা করে দাঁড় করানো"
+        },
+        "p": [
+          {
+            "en": "Ma'arif's picture can be used at home. Take one command, such as honesty in trade or patience with parents, and ask whether it stands, leans or lies flat. If it leans, which way? Something may have been cut from it for comfort, or something may have been piled on it that Allah never asked for. Then set it straight this week in one place where it costs something: a bill, a promise, a phone call.",
+            "bn": "মাআরিফের ছবিটা ঘরেও কাজে লাগানো যায়। জানা একটা আদেশ বেছে নিন, যেমন লেনদেনে সততা বা বাবা-মায়ের সঙ্গে ধৈর্য। দেখুন, জীবনে তা দাঁড়িয়ে আছে, হেলে আছে, নাকি পড়ে আছে। হেলে থাকলে কোন দিকে? হয়তো আরামের জন্য তার কিছুটা কেটে ফেলা হয়েছে, কিংবা এমন কিছু চাপানো হয়েছে যা আল্লাহ চাননি। তারপর এ সপ্তাহে এক জায়গায় সেটাকে সোজা করুন, যেখানে করতে গেলে কিছু ছাড়তে হয়: একটা পাওনা, একটা কথা রাখা, একটা কঠিন ফোন।"
+          },
+          {
+            "en": "What obedience have I delayed because I feared for my income or my standing? When provision narrows, do I accuse myself, or someone else, of things Allah has not told me? If my children knew the Qur'an only by watching me, which of its commands would they have learned? And when I speak about people of another faith, do I remember 3:113, that they are not all the same?",
+            "bn": "আয় বা মর্যাদার ভয়ে আমি কোন আনুগত্যটা পিছিয়ে দিয়েছি? রিযিক কমে গেলে কি নিজেকে বা অন্য কাউকে এমন দোষ দিই, যা আল্লাহ আমাকে জানাননি? আমার সন্তানেরা যদি শুধু আমাকে দেখেই কুরআন চিনত, তাহলে এর কোন কোন আদেশ তারা শিখত? আর অন্য ধর্মের মানুষদের নিয়ে কথা বলার সময় কি ৩:১১৩ মনে রাখি, যেখানে বলা হয়েছে তারা সবাই সমান নয়?"
+          }
+        ]
+      }
+    ]
+  },
   "5:67": {
     "sections": [
       {

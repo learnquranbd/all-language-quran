@@ -73263,6 +73263,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Feeling sure is not the same as being guided: thank Allah for every right step, choose Him over every whisper, and keep checking your path against what He sent down.",
     "lessonBn": "নিশ্চিত বোধ করা আর হিদায়াতের উপর থাকা এক কথা নয়: প্রতিটি সঠিক পদক্ষেপের জন্য আল্লাহর শোকর করুন, কুমন্ত্রণার বদলে তাঁকেই বেছে নিন, আর নিজের পথকে বারবার মিলিয়ে দেখুন তাঁর নাযিল করা বাণীর সাথে।"
+  },
+  "5:66": {
+    "reflectionEn": "Some people held a book from their Lord and were afraid to live by it. Perhaps it would cost them their place, their income, their ease. This verse answers that fear with a picture: had they made the book stand, food would have come from over their heads and from under their feet. Obedience was never what stood between them and their bread. It is a promise made to them, not a price list for everyone, so I cannot measure anyone's faith by their table, or mine by my salary. Then, in the middle of a rebuke, the verse stops to say that some among them kept a fair and balanced course. What have I left lying flat because I feared what standing it up would cost me?",
+    "reflectionBn": "কিছু মানুষের হাতে তাদের রবের কিতাব ছিল, কিন্তু সে অনুযায়ী চলতে তারা ভয় পেত। মর্যাদা যদি চলে যায়, আয় যদি কমে, আরাম যদি না থাকে! আয়াতটি সেই ভয়ের জবাব দেয় একটা ছবি দিয়ে: কিতাবটাকে তারা দাঁড় করালে খাবার আসত মাথার উপর থেকে, আসত পায়ের নিচ থেকেও। তাদের আর তাদের রুটির মাঝখানে আল্লাহর আনুগত্য কখনো বাধা ছিল না। তবে ওয়াদাটা তাদেরকে দেওয়া, সবার জন্য লেখা কোনো দামের তালিকা নয়। তাই কারও দস্তরখান দেখে তার ঈমান মাপা যায় না, নিজের বেতন দেখে নিজেরটাও না। তারপর তিরস্কারের মাঝখানেই আয়াতটি থেমে জানায়, তাদের মধ্যে একদল ভারসাম্যের পথে ছিল। দাঁড় করাতে গেলে কী হারাব, সেই ভয়ে আমি কোন আদেশটা শুইয়ে রেখেছি?",
+    "pointsEn": [
+      "Which command of Allah do I keep postponing because I am afraid of what it will cost me in money or standing?",
+      "When my income grows, do I thank Allah for it, or quietly take it as proof that He is pleased with me?",
+      "Have I ever looked at someone's poverty and guessed at a sin behind it?",
+      "What have I added to the religion out of habit, or trimmed from it for comfort, until it no longer stands straight?",
+      "When I criticise a group of people, do I stop to mention the fair ones among them?"
+    ],
+    "pointsBn": [
+      "টাকা বা মান-মর্যাদার ক্ষতির ভয়ে আল্লাহর কোন আদেশটা আমি বারবার পিছিয়ে দিচ্ছি?",
+      "আয় বাড়লে কি আল্লাহর শোকর করি, নাকি মনে মনে ধরে নিই তিনি আমার উপর খুশি বলেই বেড়েছে?",
+      "কারও অভাব দেখে কি কখনো তার পেছনে কোনো গুনাহ আছে বলে আন্দাজ করেছি?",
+      "অভ্যাসের বশে দ্বীনের সঙ্গে কী জুড়েছি, বা আরামের জন্য কী ছেঁটে ফেলেছি, যার ফলে তা আর সোজা দাঁড়িয়ে নেই?",
+      "কোনো দলের সমালোচনা করার সময় তাদের ন্যায়পরায়ণ মানুষগুলোর কথা কি থেমে একবার বলি?"
+    ],
+    "lessonEn": "Make what Allah sent down stand straight in your life without fearing for your bread, never read wealth or want as a verdict on faith, and be fair when you speak of others.",
+    "lessonBn": "রিযিকের ভয় না করে আল্লাহর নাযিল করা বিধানকে নিজের জীবনে সোজা দাঁড় করান, সচ্ছলতা বা অভাব দেখে কারও ঈমানের রায় দেবেন না, আর অন্যদের কথা বলার সময় ইনসাফ রাখুন।"
   }
 };
 
