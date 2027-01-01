@@ -73503,6 +73503,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Notice who is missing, however small their place may seem, and ask about them before you decide what their absence means.",
     "lessonBn": "কে নেই, তা খেয়াল করুন, তার জায়গাটা যত ছোটই মনে হোক। আর তার না থাকার মানে ঠিক করে ফেলার আগে তার খোঁজ নিন।"
+  },
+  "17:5": {
+    "reflectionEn": "The warning had already been given. Then the first time came, and strong men were walking between the houses, going and coming as they liked. The verse calls them servants of Ours, which tells me whose they were, not that they were good. It gives no name and no date, and it hands me no one alive today to blame. What it leaves with me is the order of things: first the words, then the wrong, then the blow. Somewhere in my own life I am still at the stage of words. Someone has told me, or a verse has, and nothing has happened yet. That quiet is not proof that I am safe. It is time I have been given to turn back.",
+    "reflectionBn": "সাবধান করা হয়েছিল আগেই। তারপর প্রথম সময়টা এল। শক্তিশালী কিছু লোক ঘরবাড়ির ফাঁকে ফাঁকে হেঁটে বেড়াচ্ছে, যেমন খুশি আসছে আর যাচ্ছে। আয়াত তাদের বলে 'আমার বান্দা'। এতে বোঝা যায় তারা কার মালিকানায়, তারা ভালো ছিল কি না তা নয়। আয়াতে কোনো নাম নেই, সন-তারিখ নেই, আজ বেঁচে আছে এমন কাউকে দোষ দেওয়ার সুযোগও নেই। আমার জন্য থাকে শুধু ঘটনার ক্রমটা: আগে কথা, তারপর অন্যায়, তারপর আঘাত। নিজের জীবনের কোনো একটা জায়গায় আমি এখনো সেই কথার ধাপেই আছি। কেউ আমাকে বলেছে, কিংবা কোনো আয়াত বলেছে, আর এখনো কিছু ঘটেনি। এই চুপচাপ সময়টা আমার নিরাপদ থাকার প্রমাণ নয়। এ হলো ফিরে আসার জন্য পাওয়া সময়।",
+    "pointsEn": [
+      "What have I been clearly warned about, by a verse or by someone who loves me, and quietly carried on with?",
+      "Do I take the fact that nothing has happened yet as a sign that nothing is wrong?",
+      "When I hear of people losing their homes, is my first move to explain why, or to pray and help?",
+      "Where do I have strength over others, and would the word 'grateful' fit the way I use it?",
+      "Does everyone who lives under my roof feel safe there, even from my temper?"
+    ],
+    "pointsBn": [
+      "কোনো আয়াত, কিংবা আমাকে ভালোবাসে এমন কেউ, কোন বিষয়ে আমাকে পরিষ্কার সাবধান করেছে, অথচ আমি চুপচাপ আগের মতোই চলছি?",
+      "এখনো কিছু ঘটেনি বলে কি আমি ধরে নিচ্ছি যে কোথাও কোনো গোলমাল নেই?",
+      "মানুষের ঘর হারানোর খবর শুনলে আমি কি আগে কারণ খুঁজতে বসি, নাকি দোয়া করি আর সাহায্যের হাত বাড়াই?",
+      "কাদের উপর আমার জোর খাটে? সেই জোর যেভাবে খাটাই, তার সঙ্গে 'কৃতজ্ঞ' শব্দটা কি মানায়?",
+      "আমার ছাদের নিচে যারা থাকে, তারা সবাই কি সেখানে নিরাপদ বোধ করে, এমনকি আমার রাগ থেকেও?"
+    ],
+    "lessonEn": "Answer a warning while it is still only words; being left alone for now is time to turn back to Allah, not proof that all is well.",
+    "lessonBn": "সাবধানবাণী যখন শুধু কথা হয়ে আছে, তখনই সাড়া দিন। এখনো কিছু ঘটেনি মানে সব ঠিক আছে, তা নয়; এ হলো আল্লাহর দিকে ফেরার সময়।"
   }
 };
 

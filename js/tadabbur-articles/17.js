@@ -447,6 +447,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "When the First Fell Due",
+          "bn": "প্রথমটির সময় যখন এল"
+        },
+        "p": [
+          {
+            "en": "Fa-idha ja'a wa'du ulahuma: so when the promise of the first of the two came. In 17:4 the Children of Israel had been told that they would cause corruption in the land twice. Now the first of those two times arrives. At-Tabari explains the words as the promise of the first of the two times in which they would spread corruption, and he reports the same from Ibn Zayd. As-Sa'di adds: when that corruption had taken place from them.",
+            "bn": "ফাইযা জাআ ওয়া'দু ঊলাহুমা: অতঃপর যখন দুটির প্রথমটির প্রতিশ্রুতি এসে গেল। ১৭:৪ আয়াতে বনী ইসরাঈলকে জানানো হয়েছিল, পৃথিবীতে তারা দুবার বিপর্যয় ঘটাবে। এবার এল সেই দুবারের প্রথমবার। তাবারীর ব্যাখ্যায়, যে দুবার তারা বিপর্যয় ছড়াবে, তার প্রথমবারের প্রতিশ্রুতি। ইবন যায়দ থেকেও তিনি একই কথা আনেন। সা'দী যোগ করেন: যখন সেই বিপর্যয় তাদের হাতে ঘটে গেল।"
+          },
+          {
+            "en": "So the sending follows a deed. What was the deed? Al-Baghawi gives two answers. Qatada says they went against the rulings of the Torah and took to what was forbidden; Ibn Ishaq says they killed Sha'ya and committed sins. Al-Qurtubi relays from Ibn Abbas and Ibn Mas'ud (RA) that the first corruption was the killing of Zakariyya (AS). The verse itself says none of this. The reflection on 17:4 goes further into these reports; here it is enough that the warning came before the blow.",
+            "bn": "তার মানে আগে কাজ, পরে বাহিনী পাঠানো। কাজটা কী ছিল? বাগাভী দুটি উত্তর দেন। কাতাদা বলেন, তারা তাওরাতের বিধান অমান্য করেছিল আর হারাম কাজে জড়িয়ে পড়েছিল। ইবন ইসহাক বলেন, তারা শা'ইয়াকে হত্যা করেছিল এবং নানা গুনাহে লিপ্ত হয়েছিল। কুরতুবী ইবন আব্বাস ও ইবন মাসঊদ (রাঃ) থেকে আনেন, প্রথম বিপর্যয় ছিল যাকারিয়া (আঃ)-কে হত্যা। আয়াত নিজে এসবের কিছুই বলে না। বর্ণনাগুলো নিয়ে আরও কথা আছে ১৭:৪ আয়াতের আলোচনায়। এখানে এটুকুই যথেষ্ট যে আঘাতের আগে সাবধানবাণী এসেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sent, Yet Not Approved",
+          "bn": "পাঠানো মানেই অনুমোদন নয়"
+        },
+        "p": [
+          {
+            "en": "Ba'athna 'alaykum: We sent against you. At-Tabari says: We directed them to you. Ibn Kathir says: We gave them power over you. Could the word suggest that Allah was pleased with what these men did? As-Sa'di marks exactly what kind of sending it was. It was a sending by decree, and the power given was kawni, belonging to the way Allah governs His creation, and jaza'i, a recompense. In plain words, the verse tells what Allah decreed would happen. It does not say that He commanded it as an act of obedience.",
+            "bn": "বা'আছনা 'আলাইকুম: আমি তোমাদের বিরুদ্ধে পাঠালাম। তাবারী বলেন, তাদের তোমাদের দিকে চালিত করলাম। ইবন কাসীর বলেন, তাদের তোমাদের উপর ক্ষমতা দিলাম। তাহলে কি এই লোকগুলোর কাজে আল্লাহ সন্তুষ্ট ছিলেন? এ পাঠানো কোন ধরনের, সা'দী তা পরিষ্কার করে দেন। এ ছিল তাকদীরের ফয়সালা হিসেবে পাঠানো। যে ক্ষমতা তাদের দেওয়া হয়েছিল তা কাওনী, মানে আল্লাহ যেভাবে তাঁর সৃষ্টিজগৎ চালান তার অংশ। আর তা জাযাঈ, মানে কাজের প্রতিফল। সোজা কথায়, আল্লাহ কী ঘটার ফয়সালা করেছিলেন আয়াত তা-ই জানায়। তিনি এ কাজকে ইবাদত হিসেবে করার হুকুম দিয়েছিলেন, এমন কথা বলে না।"
+          },
+          {
+            "en": "The Muyassar's wording points the same way. It says the invaders roamed among the homes mufsidin, spreading corruption, and that is the root 17:4 used for the wrongdoing of the people they attacked. As-Sa'di lists what was done: they killed, took children captive, plundered wealth and violated the houses. Neither commentary presents them as righteous men on a holy errand. Our own conclusion from their words is this: that they were sent explains why the blow fell, and it does not excuse the hands that struck it.",
+            "bn": "মুয়াসসারের কথাও একই দিকে যায়। সেখানে আছে, আক্রমণকারীরা ঘরবাড়ির মাঝে ঘুরে বেড়িয়েছিল মুফসিদীন হয়ে, অর্থাৎ বিপর্যয় ছড়াতে ছড়াতে। যাদের উপর তারা চড়াও হয়েছিল, তাদের অন্যায়ের জন্যও ১৭:৪ এই একই ধাতুর শব্দ এনেছে। কী কী করা হয়েছিল, সা'দী তার তালিকা দেন: তারা হত্যা করেছে, সন্তানদের বন্দী করেছে, সম্পদ লুট করেছে, ঘরবাড়ির মর্যাদা নষ্ট করেছে। দুই তাফসীরের কোনোটিই তাদের পবিত্র কোনো কাজে বের হওয়া নেক লোক হিসেবে দেখায় না। তাঁদের কথা থেকে আমরা নিজেরা যা বুঝি: তাদের পাঠানো হয়েছিল, এতে জানা যায় আঘাতটা কেন এল। কিন্তু যে হাত আঘাত করেছে, তার দোষ এতে মাফ হয়ে যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Servants They Were",
+          "bn": "তারা কার বান্দা ছিল"
+        },
+        "p": [
+          {
+            "en": "'Ibadan lana: servants of Ours. A reader may well stop here. How can men who storm through homes be called Allah's servants? Ibn Kathir's gloss is brief: an army from among Our creation. The phrase says whose they are, not how good they are. As-Sa'di notes that the commentators differed over who they were but agreed that they were a disbelieving people, and al-Qurtubi relays from al-Hasan that they were the 'Amaliqa, who were disbelievers. In this wide sense no one is left out: 19:93 says that everyone in the heavens and the earth comes to the Most Merciful as a servant.",
+            "bn": "'ইবাদাল লানা: আমার কিছু বান্দা। পাঠক এখানে থমকে যেতেই পারেন। যারা মানুষের ঘরে ঘরে চড়াও হয়, তাদের আল্লাহর বান্দা বলা হয় কীভাবে? ইবন কাসীরের ব্যাখ্যা ছোট্ট: আমার সৃষ্টির মধ্য থেকে এক বাহিনী। কথাটা জানায় তারা কার, তারা কতটা ভালো তা নয়। সা'দী বলেন, তারা কারা ছিল তা নিয়ে তাফসীরকারদের মতভেদ আছে, তবে তারা যে কাফির ছিল তাতে সবাই একমত। কুরতুবী হাসান থেকে আনেন, তারা ছিল আমালিকা, আর তারা কাফির ছিল। এই ব্যাপক অর্থে কেউই বাদ পড়ে না। ১৯:৯৩ বলে, আসমান ও জমিনে যে-ই আছে, সে দয়াময়ের কাছে বান্দা হয়েই হাজির হবে।"
+          },
+          {
+            "en": "The surah has already used this word twice. In 17:1 the Prophet ﷺ is called His servant at the height of his honour, and in 17:3 Nuh (AS) is called a grateful servant. No comparison of persons is meant; the rank of the prophets is beyond question. But look at the word that follows each time. Nuh's servanthood is described by gratitude. These men are described only by their force in war. Every creature belongs to Allah without having chosen it, while gratitude has to be chosen. None of the commentaries read here links the verses in this way; it is our own reading.",
+            "bn": "সূরাটি এর আগে শব্দটি দুবার এনেছে। ১৭:১ আয়াতে সম্মানের চূড়ায় দাঁড়ানো নবী ﷺ-কে ডাকা হয়েছে তাঁর বান্দা বলে। ১৭:৩ আয়াতে নূহ (আঃ) কৃতজ্ঞ বান্দা। এখানে মানুষে মানুষে তুলনা করা হচ্ছে না, নবীদের মর্যাদা সব প্রশ্নের ঊর্ধ্বে। খেয়াল করার বিষয় হলো, বান্দা শব্দের সঙ্গে আর কী বলা হয়েছে। নূহ (আঃ)-এর বেলায় বলা হয়েছে কৃতজ্ঞতার কথা। এই লোকগুলোর বেলায় আছে শুধু যুদ্ধের জোরের কথা। প্রতিটি সৃষ্টিই আল্লাহর, তা কেউ বেছে নেয়নি। কৃতজ্ঞতা কিন্তু বেছে নিতে হয়। আয়াতগুলোকে এভাবে এক সুতায় গাঁথা আমাদের নিজেদের পাঠ, এখানে পড়া কোনো তাফসীরে তা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Force Is Not a Virtue",
+          "bn": "জোর থাকা কোনো গুণ নয়"
+        },
+        "p": [
+          {
+            "en": "Uli ba'sin shadid: possessors of severe might. At-Tabari explains it as men of fierce assault in wars, and al-Baghawi likewise takes ba's as assault and shadid as severe in war. Ibn Kathir speaks of strength, equipment and authority; as-Sa'di of courage, numbers and equipment. Every one of these tells what the men had, and none praises what they did with it. In 27:33 the chiefs of Saba say the same of themselves, strength and severe might, and then leave the decision to their queen. The pairing of the two verses is ours. Might is a fact about someone, and its worth depends on its use.",
+            "bn": "উলী বা'সিন শাদীদ: প্রচণ্ড শক্তির অধিকারী। তাবারীর ব্যাখ্যায়, যুদ্ধে যাদের আক্রমণ প্রচণ্ড। বাগাভীও বা'স শব্দের অর্থ করেন প্রবল আক্রমণ, আর শাদীদ মানে যুদ্ধে কঠোর। ইবন কাসীর বলেন শক্তি, সরঞ্জাম আর কর্তৃত্বের কথা। সা'দী বলেন সাহস, লোকবল আর সরঞ্জামের কথা। তাদের কী ছিল, প্রতিটি কথা তা-ই জানায়। তা দিয়ে তারা যা করেছে, তার প্রশংসা কোথাও নেই। ২৭:৩৩ আয়াতে সাবার নেতারা নিজেদের সম্পর্কে একই কথা বলে, আমাদের শক্তি আছে, প্রচণ্ড যুদ্ধবলও আছে। তারপর সিদ্ধান্ত ছেড়ে দেয় রানির হাতে। আয়াত দুটিকে পাশাপাশি রাখা আমাদের নিজেদের কাজ। জোর কারও থাকতেই পারে, তার দাম ঠিক হয় সে জোর কীভাবে খাটানো হলো তা দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb of Searching",
+          "bn": "খুঁজে ফেরার ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-jasu khilala d-diyar: so they went to and fro among the homes. The verb occurs nowhere else in the Qur'an. At-Tabari says they went back and forth between the houses and dwellings, going and coming, and he reports a single word for it from Ibn Abbas: mashaw, they walked. Khilal is the space in between. Ibn Kathir explains the phrase as passing between the houses and through the middle of them. On this reading the verse gives the picture of a town whose lanes and courtyards are no longer its own.",
+            "bn": "ফাজাসূ খিলালাদ দিয়ার: অতঃপর তারা ঘরবাড়ির মাঝে ঘুরে বেড়াল। কুরআনের আর কোথাও এ ক্রিয়াটি নেই। তাবারী বলেন, তারা ঘর আর বসতবাড়ির মাঝে বারবার চলাফেরা করেছে, গিয়েছে আর এসেছে। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন মাত্র একটি শব্দ: মাশাও, তারা হেঁটেছে। খিলাল মানে মাঝখানের ফাঁকা জায়গা। ইবন কাসীরের ব্যাখ্যায়, তারা বাড়িগুলোর ফাঁক দিয়ে, একেবারে মাঝখান দিয়ে চলেছে। এভাবে পড়লে চোখে ভাসে এমন এক জনপদ, যার গলি আর উঠান আর তার নিজের নেই।"
+          },
+          {
+            "en": "Others hear more than walking in it. Al-Baghawi says al-jaws is to seek a thing thoroughly, so they went round the homes looking for you and killing you. Al-Qurtubi quotes al-Jawhari: they passed through the homes and sought what was in them, as a man seeks out news. At-Tabari mentions a scholar of the Arabs' speech from Basra who said it means they killed, citing a line by Hassan, and al-Farra' says: they killed you between your houses.",
+            "bn": "অন্যরা এতে শুধু হাঁটার চেয়ে বেশি কিছু শোনেন। বাগাভী বলেন, জাওস মানে কোনো কিছু তন্নতন্ন করে খোঁজা। তাই অর্থ দাঁড়ায়, তারা তোমাদের খুঁজতে খুঁজতে আর হত্যা করতে করতে ঘরবাড়ির মাঝে ঘুরেছে। কুরতুবী জাওহারীর কথা আনেন: তারা ঘরগুলোর ভেতর দিয়ে গেছে, সেখানে যা আছে তা খুঁজেছে, মানুষ যেমন খবর খুঁজে বেড়ায়। তাবারী বসরার এক আরবি ভাষাবিদের কথা বলেন, যাঁর মতে এর অর্থ তারা হত্যা করেছে। প্রমাণ হিসেবে তিনি হাসসানের একটি পঙ্‌ক্তি আনেন। আর ফাররা বলেন, তারা তোমাদের ঘরবাড়ির মাঝেই তোমাদের হত্যা করেছে।"
+          },
+          {
+            "en": "At-Tabari sees no need to choose. It may be, he says, that they went among the homes and killed them as they went and came, so that both explanations are sound together. Ibn Kathir adds how complete the control was: they took hold of your land and walked between your houses, leaving and returning, afraid of no one. The verse mentions no battlefield and no city wall. It speaks of homes, the one place where a family expects to be safe, and of armed strangers moving between them.",
+            "bn": "তাবারী এর একটাকে বেছে নেওয়ার দরকার দেখেন না। তিনি বলেন, হতে পারে তারা ঘরবাড়ির মাঝে ঘুরেছে আর আসা-যাওয়ার পথে তাদের হত্যা করেছে। তাহলে দুটি ব্যাখ্যাই একসঙ্গে ঠিক থাকে। তাদের দখল কতটা পুরো ছিল, ইবন কাসীর তা যোগ করেন: তারা তোমাদের দেশ দখলে নিয়েছে, তোমাদের বাড়িগুলোর মাঝে চলেছে, গিয়েছে আর এসেছে, কাউকে ভয় করেনি। আয়াতে যুদ্ধের ময়দানের কথা নেই, শহরের প্রাচীরের কথাও নেই। আছে ঘরের কথা। পরিবার যে একটা জায়গায় নিরাপদ থাকার আশা করে, সেই ঘরের ফাঁকে ফাঁকে হাঁটছে সশস্ত্র অচেনা লোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names That Do Not Agree",
+          "bn": "যে নামগুলো মেলে না"
+        },
+        "p": [
+          {
+            "en": "Who were they? The verse does not say, and the names handed down differ. Ibn Abbas, by a chain in at-Tabari, and Qatada say Jalut, from al-Jazira. Sa'id ibn Jubayr says Sennacherib, of the people of Nineveh, which he took to be Mosul. Al-Qurtubi gives, from Ibn Abbas and others, the people of Babylon under Nebuchadnezzar. Ibn Ishaq names Nebuchadnezzar too in al-Baghawi, who finds that the more apparent. Ma'arif al-Qur'an lists six invasions of Bayt al-Maqdis and then says it is difficult to determine precisely which two the Qur'an means.",
+            "bn": "তারা কারা ছিল? আয়াত তা বলে না, আর যে নামগুলো বর্ণনায় এসেছে সেগুলো পরস্পর মেলে না। তাবারীর আনা এক সনদে ইবন আব্বাস (রাঃ), আর সেই সঙ্গে কাতাদা বলেন, জালূত, জাযীরা অঞ্চলের লোক। সাঈদ ইবন জুবাইর বলেন, নিনাওয়াবাসীদের সানহারীব। তাঁর মতে নিনাওয়া হলো মসুল। কুরতুবী ইবন আব্বাস (রাঃ) ও অন্যদের থেকে আনেন, তারা বুখতে নসরের অধীনে বাবিলের লোক। বাগাভীর বর্ণনায় ইবন ইসহাকও বুখতে নসরের নাম নেন, আর বাগাভীর কাছে এটাই বেশি স্পষ্ট। মাআরিফুল কুরআন বাইতুল মাকদিসের উপর ছয়টি আক্রমণের তালিকা দিয়ে বলে, কুরআন ঠিক কোন দুটির কথা বলছে তা নিশ্চিত করা কঠিন।"
+          },
+          {
+            "en": "Mujahid's account differs in kind, not only in name. A troop came from Persia to gather news of them, with Nebuchadnezzar among the men, listening and remembering what was said. Then they went back, and there was no fighting. Al-Qurtubi draws out what this does to the verb: on this account there was a searching among the homes and no killing. Yet al-Qurtubi also relays from Mujahid, by another route, that Nebuchadnezzar came and was defeated, then came a second time, killed them and brought utter ruin.",
+            "bn": "মুজাহিদের বর্ণনা শুধু নামে নয়, ধরনেও আলাদা। পারস্য থেকে একদল সৈন্য এসেছিল তাদের খবর জোগাড় করতে। দলে ছিল বুখতে নসর, সে কথাবার্তা শুনত আর মনে রাখত। তারপর তারা ফিরে যায়, কোনো যুদ্ধ হয়নি। এতে ক্রিয়াটির অর্থ কী দাঁড়ায়, কুরতুবী তা ধরিয়ে দেন: এই বর্ণনা অনুযায়ী ঘরবাড়ির মাঝে খোঁজাখুঁজি হয়েছে, হত্যা হয়নি। অথচ কুরতুবী অন্য সূত্রে মুজাহিদ থেকেই আনেন, বুখতে নসর একবার এসে হেরে যায়, তারপর দ্বিতীয়বার এসে তাদের হত্যা করে আর সব একেবারে ধ্বংস করে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi notices that Sa'id's account contradicts Ibn Ishaq's, and he stops there: Allah knows best. Ibn Kathir, in the abridged English of his commentary, says many Isra'iliyyat were narrated about these invaders, that some of them are fabricated and others may be true, and that what Allah has told us in His Book is sufficient. This reflection takes no side and offers no dates. No commentary read here attaches a sound hadith to this verse.",
+            "bn": "সাঈদের বর্ণনা ইবন ইসহাকের বর্ণনার সঙ্গে মেলে না, কুরতুবী তা খেয়াল করেন এবং সেখানেই থেমে যান: আল্লাহই ভালো জানেন। ইবন কাসীরের তাফসীরের সংক্ষিপ্ত ইংরেজি রূপে আছে, এই আক্রমণকারীদের নিয়ে বহু ইসরাঈলী বর্ণনা চলে এসেছে। তার কিছু বানোয়াট, কিছু হয়তো সত্য, আর আল্লাহ তাঁর কিতাবে আমাদের যা জানিয়েছেন তা-ই যথেষ্ট। এ লেখাও কোনো পক্ষ নেয় না, কোনো সন-তারিখও দেয় না। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word That Was Kept",
+          "bn": "যে কথা রাখা হলো"
+        },
+        "p": [
+          {
+            "en": "Wa-kana wa'dan maf'ula: and it was a promise fulfilled. At-Tabari explains that the going of these people among their homes was a promise from Allah, certain to be carried out, because He does not break what He has appointed. Al-Qurtubi and al-Baghawi use the same phrase: a decree that comes to be, with no failing in it. The Muyassar and as-Sa'di add a reason. It had to happen because its cause was present, and the cause came from them. So the certainty here is not blind. The blow was tied to a deed, and the people had been told of it in advance.",
+            "bn": "ওয়া কানা ওয়া'দাম মাফঊলা: আর তা ছিল এমন প্রতিশ্রুতি যা পূর্ণ হয়েই থাকে। তাবারী বলেন, তাদের ঘরবাড়ির মাঝে ওই লোকদের ঘুরে বেড়ানোটাই ছিল আল্লাহর দেওয়া প্রতিশ্রুতি, যা ঘটবেই, কারণ তিনি ওয়াদার খেলাফ করেন না। কুরতুবী আর বাগাভীর ভাষা একই: এমন ফয়সালা যা বাস্তবে ঘটে, যার কোনো ব্যতিক্রম নেই। মুয়াসসার ও সা'দী একটি কারণ যোগ করেন। এটা ঘটারই ছিল, কেননা এর কারণ উপস্থিত ছিল, আর সে কারণ এসেছিল তাদের দিক থেকেই। তাই এ নিশ্চয়তা অন্ধ নয়। আঘাতটা বাঁধা ছিল একটা কাজের সঙ্গে, আর সে কথা তাদের আগেই জানানো হয়েছিল।"
+          },
+          {
+            "en": "The surah brings the same two words together again near its end. In 17:107 to 17:109, people who were given knowledge before the Qur'an hear it recited, fall down in prostration and say that the promise of their Lord is surely fulfilled, la-maf'ula. In 17:5 the promise that was kept is a punishment; there, a kept promise moves people to praise and tears. The reflection on 17:107 tells who they may be, and most of the commentaries say believers among the People of the Book. Reading the two places together is our own step, and it is also a matter of fairness: one surah holds both pictures.",
+            "bn": "সূরার শেষ দিকে এই দুটি শব্দ আবার একসঙ্গে আসে। ১৭:১০৭ থেকে ১৭:১০৯ আয়াতে এমন মানুষের কথা আছে, যাদের কুরআনের আগেই জ্ঞান দেওয়া হয়েছিল। তিলাওয়াত শুনে তারা সিজদায় লুটিয়ে পড়ে আর বলে, আমাদের রবের প্রতিশ্রুতি অবশ্যই পূর্ণ হয়, লামাফঊলা। ১৭:৫ আয়াতে যে প্রতিশ্রুতি পূর্ণ হলো তা শাস্তি। আর সেখানে পূর্ণ হওয়া প্রতিশ্রুতি মানুষের মুখে আনে প্রশংসা, চোখে আনে পানি। তারা কারা হতে পারে, ১৭:১০৭ আয়াতের আলোচনায় তা আছে। বেশির ভাগ তাফসীরের মতে তারা আহলে কিতাবের মুমিন। দুই জায়গা মিলিয়ে পড়া আমাদের নিজেদের পদক্ষেপ, তবে এটা ইনসাফেরও কথা। একই সূরায় দুটি ছবিই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One Alive Stands Accused",
+          "bn": "আজকের কেউ এখানে আসামি নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes an event in a distant past, done by people of that time to people of that time. It passes no judgement on Jews living today, or on any living person or community, and it licenses no harm, contempt or suspicion against anyone. It says nothing about any state, land or conflict of our own day. No one may claim to be the servants named in it, or choose others to stand where the stricken people stood. Nor does it offer cruelty a model: the Muyassar's own word for what those men did among the homes is corruption.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বহু আগের এক ঘটনার কথা বলে, যা সে সময়ের মানুষ সে সময়ের মানুষের সঙ্গে করেছিল। আজকের ইহুদিদের উপর, কিংবা জীবিত কোনো মানুষ বা সম্প্রদায়ের উপর এ আয়াত কোনো রায় দেয় না। কারও ক্ষতি করার, কাউকে ঘৃণা বা সন্দেহ করার অনুমতিও দেয় না। আমাদের সময়ের কোনো রাষ্ট্র, ভূমি বা সংঘাত নিয়ে এতে কিছু বলা নেই। কেউ দাবি করতে পারে না যে আয়াতের সেই বান্দা সে নিজে। যাদের উপর আঘাত এসেছিল, তাদের জায়গায় অন্য কাউকে বসানোর অধিকারও কারও নেই। নিষ্ঠুরতার কোনো নমুনাও এখানে নেই। ঘরবাড়ির মাঝে ওই লোকেরা যা করেছিল, মুয়াসসার নিজেই তাকে বলেছে বিপর্যয়।"
+          },
+          {
+            "en": "Nor is it a ruler for measuring other people's pain. When a family is driven from its home, an onlooker may be tempted to ask what they did to deserve it. In this verse Allah Himself tells us the cause. About the family down the road, or the one in the news, He has told us nothing of the kind, and we have no right to guess. The reflection on 42:30 makes the same point about hardship in general: such words are said of oneself, never of another. What people in that state are owed is prayer, shelter and help.",
+            "bn": "অন্যের কষ্ট মাপার মাপকাঠিও এটি নয়। কোনো পরিবার ঘরছাড়া হলে দূর থেকে দেখা মানুষের মনে প্রশ্ন আসতে পারে, এরা কী এমন করেছিল? এই আয়াতে কারণটা আল্লাহ নিজেই জানিয়েছেন। কিন্তু পাশের রাস্তার পরিবারটি, কিংবা খবরে দেখা পরিবারটি সম্পর্কে তিনি আমাদের এমন কিছুই জানাননি। সেখানে অনুমান করার অধিকার আমাদের নেই। সাধারণভাবে বিপদ-আপদ নিয়ে একই কথা আছে ৪২:৩০ আয়াতের আলোচনায়: এমন কথা মানুষ নিজের সম্পর্কে বলে, অন্যের সম্পর্কে কখনো নয়। এ অবস্থায় পড়া মানুষের পাওনা হলো দোয়া, আশ্রয় আর সাহায্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While It Is Still Words",
+          "bn": "যখন তা শুধুই কথা"
+        },
+        "p": [
+          {
+            "en": "What remains for the reader is the order of events. The warning came first, the corruption after it, and only then the blow. As-Sa'di describes what had built up: acts of disobedience had multiplied among them, they had left much of their law, and they had overstepped all bounds in the land. So I can ask where I have been told something clearly and carried on. It may be a debt I keep putting off, a prayer I let slip, or a harshness at home that someone has gently pointed out. A warning can still be answered while it is only words.",
+            "bn": "পাঠকের জন্য থেকে যায় ঘটনার ক্রম। আগে এসেছে সাবধানবাণী, তারপর বিপর্যয়, আর আঘাত এসেছে সবার শেষে। ভেতরে ভেতরে কী জমে উঠেছিল, সা'দী তার বর্ণনা দেন: তাদের মধ্যে গুনাহ বেড়ে গিয়েছিল, শরীয়তের অনেক কিছু তারা ছেড়ে দিয়েছিল, পৃথিবীতে সীমা ছাড়িয়ে গিয়েছিল। তাই নিজেকে জিজ্ঞেস করতে পারি, কোন কথাটা আমাকে পরিষ্কার করে বলা হয়েছে, তবু আমি আগের মতোই চলছি? হয়তো কোনো ঋণ, যা শোধ করতে শুধু দেরি করছি। হয়তো কোনো নামায, যা ছুটে যাচ্ছে। হয়তো ঘরে আমার রুক্ষ ব্যবহার, যা কেউ নরম করে ধরিয়ে দিয়েছে। সাবধানবাণী যতক্ষণ শুধু কথা, ততক্ষণ সাড়া দেওয়ার সুযোগ থাকে।"
+          },
+          {
+            "en": "The passage does not leave its people among the searched homes either. In 17:6 the turn is given back to them, and in 17:8 mercy is held out. There is a quieter lesson too. If I slept last night in a home that no one broke into, that was a gift, and many people did not have it. I can thank Allah for it in words, and then in deeds: by making my own home a place where no one is afraid, beginning with the people who live with me, and by remembering in prayer those whose nights are not safe.",
+            "bn": "এই আয়াতগুলো মানুষগুলোকে তল্লাশি হওয়া ঘরবাড়ির মাঝে ফেলে রেখেও যায় না। ১৭:৬ আয়াতে পালা আবার তাদের দিকে ফেরে, আর ১৭:৮ আয়াতে রহমতের আশা দেখানো হয়। আরেকটি নীরব শিক্ষাও আছে। গত রাতে আমি যদি এমন ঘরে ঘুমিয়ে থাকি যেখানে কেউ জোর করে ঢোকেনি, তবে সেটা ছিল একটা নিয়ামত, যা বহু মানুষ পায়নি। এর শোকর মুখে আদায় করা যায়, তারপর কাজেও। নিজের ঘরটাকে এমন জায়গা বানাতে পারি যেখানে কেউ ভয়ে থাকে না, শুরুটা হোক যারা আমার সঙ্গে থাকে তাদের দিয়ে। আর যাদের রাত নিরাপদ নয়, দোয়ায় তাদের মনে রাখতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "17:6": {
     "sections": [
       {
