@@ -8999,6 +8999,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:83": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words After a Threat",
+          "bn": "হুমকির পরে সাতটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Fa-anjaynahu wa-ahlahu illa imra'atahu kanat mina l-ghabirin: so We saved him and his family, except his wife; she was of those who stayed behind. The line has seven Arabic words, and it opens with fa, so. Just before it, in 7:82, the town had settled on expelling Lut (AS) and those with him. At-Tabari fills in what the fa stands on: Lut had rebuked them and delivered his Lord's message, they refused everything except going further in their error, and then We saved him.",
+            "bn": "ফাআনজাইনাহু ওয়া আহলাহূ ইল্লামরাআতাহূ কানাত মিনাল গাবিরীন: অতঃপর আমি তাঁকে ও তাঁর পরিবারকে রক্ষা করলাম, তাঁর স্ত্রী ছাড়া; সে ছিল যারা রয়ে গেছে তাদের একজন। আরবিতে বাক্যটি সাতটি শব্দের, শুরু 'ফা' দিয়ে, মানে অতঃপর। ঠিক আগে ৭:৮২ আয়াতে জনপদের লোকেরা ঠিক করেছিল, লূত (আঃ) আর তাঁর সঙ্গীদের বের করে দেবে। এই 'ফা'র পেছনে কী আছে, তাবারী তা খুলে বলেন। লূত (আঃ) তাদের তিরস্কার করেছিলেন, রবের বার্তাও পৌঁছে দিয়েছিলেন। তারা কিছুই মানল না, ভ্রান্তিতে আরও এগিয়ে গেল। তখনই এল এই উদ্ধার।"
+          },
+          {
+            "en": "How were they saved? The verse gives the act and leaves the night untold. Al-Muyassar says Allah saved them by commanding Lut (AS) to leave that town. As-Sa'di adds the hour: he was told to travel with his family by night, because the punishment would reach his people in the morning, and he did so. The order itself, and the darkness it was given in, belong to 11:81 and 15:65, and the reflections on those verses follow them. Here the whole journey is folded into one verb whose doer is Allah.",
+            "bn": "কীভাবে রক্ষা পেলেন? আয়াত কাজটির কথা জানায়, রাতের বিবরণ দেয় না। মুয়াসসার বলে, লূত (আঃ)-কে ওই জনপদ ছেড়ে যাওয়ার হুকুম দিয়ে আল্লাহ তাঁদের রক্ষা করেছেন। সা'দী সময়টাও জানান: পরিবার নিয়ে রাতেই বেরিয়ে পড়ার আদেশ এসেছিল, কারণ তাঁর সম্প্রদায়ের উপর শাস্তি আসবে সকালে। তিনি তা-ই করলেন। আদেশটির ভাষা আর সেই অন্ধকার রাতের কথা আছে ১১:৮১ ও ১৫:৬৫ আয়াতে, ওই দুই আয়াতের আলোচনায় তা বলা হয়েছে। এখানে গোটা সফরটা ধরা আছে একটিমাত্র ক্রিয়ায়, আর সে কাজ আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Third Rescue in al-A'raf",
+          "bn": "আ'রাফের তৃতীয় উদ্ধার"
+        },
+        "p": [
+          {
+            "en": "A listener who has followed the surah has met this opening before. In 7:64 Allah says of Nuh (AS), fa-anjaynahu wa-lladhina ma'ahu, so We saved him and those with him, in the ship. In 7:72 He says the same of Hud (AS), by mercy from Us. By our own count, our verse is the third and last time al-A'raf uses fa-anjaynahu. The reflection on 7:72 sets the first two side by side; adding the third is likewise our own comparison, made from the wording, and the commentaries read here do not draw it.",
+            "bn": "যিনি সূরাটি শুরু থেকে শুনে আসছেন, এ সূচনা তাঁর চেনা। ৭:৬৪ আয়াতে নূহ (আঃ)-এর কথায় আল্লাহ বলেন, ফাআনজাইনাহু ওয়াল্লাযীনা মাআহূ, অতঃপর আমি তাঁকে ও তাঁর সঙ্গে যারা ছিল তাদের নৌকায় রক্ষা করলাম। ৭:৭২ আয়াতে হূদ (আঃ)-এর বেলায়ও একই কথা, আমার পক্ষ থেকে রহমত দিয়ে। আমাদের নিজেদের গণনায়, সূরা আ'রাফে 'ফাআনজাইনাহু' শব্দটি তৃতীয় ও শেষবার এল আমাদের আয়াতে। প্রথম দুটিকে পাশাপাশি রাখা হয়েছে ৭:৭২ আয়াতের আলোচনায়। তৃতীয়টি যোগ করে এই তুলনাও আমাদের নিজেদের, আয়াতের শব্দ মিলিয়ে করা। এখানে পড়া তাফসীরগুলো এ তুলনা করেনি।"
+          },
+          {
+            "en": "Two things change in the third telling. Nuh and Hud (AS) are saved with alladhina ma'ahu, those with him, a phrase about whose side people took. Lut (AS) is saved with ahlahu, his family, a word about a household. And only here does the sentence need the word illa, except. Those who stand with a prophet are already described by their standing. A family is described by marriage and birth, and so it can hold someone who lives in the house without standing with the man whose house it is.",
+            "bn": "তৃতীয়বারে এসে দুটি জিনিস বদলে যায়। নূহ ও হূদ (আঃ) রক্ষা পান 'আল্লাযীনা মাআহূ', অর্থাৎ যারা তাঁর সঙ্গে ছিল তাদের নিয়ে। কে কার পক্ষ নিয়েছিল, কথাটায় সেটাই ধরা পড়ে। লূত (আঃ) রক্ষা পান 'আহলাহূ', তাঁর পরিবার নিয়ে। এ শব্দ ঘরের কথা বলে। আর 'ইল্লা', মানে ছাড়া, শব্দটিও লাগে শুধু এখানেই। নবীর পাশে যারা দাঁড়ায়, দাঁড়ানোটাই তাদের পরিচয়। পরিবারের পরিচয় বিয়ে আর জন্ম দিয়ে। তাই একই ঘরে এমন কেউও থাকতে পারে, যে ঘরের মানুষটির পাশে দাঁড়ায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Family, Explained by Faith",
+          "bn": "পরিবারের ব্যাখ্যা ঈমান দিয়ে"
+        },
+        "p": [
+          {
+            "en": "Who was this family? The reflection on 7:80 gives the answers, from his two daughters to a household joined by a few others who believed. What matters here is how the commentators word it. At-Tabari does not leave the word ahl bare: he writes, his family who believed in him. Al-Baghawi sets one word beside it, the believers. Ibn Kathir begins from the same point, saying that none of them believed in Lut (AS) except the people of his own house. Al-Muyassar and as-Sa'di say only his family, and add no description.",
+            "bn": "এই পরিবার কারা? উত্তরগুলো আছে ৭:৮০ আয়াতের আলোচনায়: কারও মতে তাঁর দুই মেয়ে, কারও মতে ঘরের লোকদের সঙ্গে ঈমান আনা আরও অল্প কয়েকজন। এখানে দেখার বিষয়, মুফাসসিররা কথাটা কীভাবে লেখেন। তাবারী 'আহল' শব্দটি একা ছেড়ে দেন না, লেখেন: তাঁর পরিবারের যারা তাঁর উপর ঈমান এনেছিল। বাগাভী পাশে একটিমাত্র শব্দ বসান: মুমিনরা। ইবন কাসীরও শুরু করেন একই জায়গা থেকে। তিনি বলেন, নিজের ঘরের লোকেরা ছাড়া তাদের আর কেউ লূত (আঃ)-এর উপর ঈমান আনেনি। মুয়াসসার ও সা'দী শুধু 'তাঁর পরিবার' বলেন, আর কোনো পরিচয় জোড়েন না।"
+          },
+          {
+            "en": "How many there were is weighed further in the reflections on 51:35 and 26:170. At-Tabari, al-Baghawi and Ibn Kathir share something quieter. The verse says only his family, and all three explain it by faith. Yet the verse does not hide that she was family too. An exception is taken out of a group, and his wife is named by her tie to him, imra'atahu, in the same breath that leaves her out. The bond was real. It was not the thing by which the rescue was given.",
+            "bn": "তাঁরা কতজন ছিলেন, সে প্রশ্ন আরও দেখা হয়েছে ৫১:৩৫ ও ২৬:১৭০ আয়াতের আলোচনায়। তাবারী, বাগাভী ও ইবন কাসীরের মধ্যে একটা নীরব মিল আছে। আয়াতে আছে শুধু 'তাঁর পরিবার', আর তিনজনই তার ব্যাখ্যা করেন ঈমান দিয়ে। তবু তাঁর স্ত্রীও যে পরিবারেরই একজন, আয়াত তা লুকায় না। ব্যতিক্রম তো কোনো দলের ভেতর থেকেই করা হয়। যে বাক্য তাকে বাদ দিচ্ছে, সেখানেই তার পরিচয় 'ইমরাআতাহূ', তাঁর স্ত্রী। সম্পর্কটা সত্যি ছিল। কিন্তু উদ্ধার সেই সম্পর্কের হিসাবে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Sources Say She Did",
+          "bn": "সে কী করেছিল, সূত্র যা বলে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives her fault in two short phrases: she was treacherous to Lut, and a disbeliever in Allah. What Ibn Kathir says on our verse about her siding with her people, and about the signals, is told in the reflection on 7:80. Two parallel verses add to it. On 26:171 at-Tabari ties her end to the act itself: out of Lut's family she was destroyed, because she used to point her people to the guests. On 27:57 Ibn Kathir calls her a support to them in their religion. Whoever Lut (AS) received in trust was being reported from inside his own home.",
+            "bn": "তাবারী তার দোষ বলেন ছোট দুটি কথায়: সে ছিল লূতের প্রতি বিশ্বাসঘাতক, আর আল্লাহর প্রতি অবিশ্বাসী। নিজ সম্প্রদায়ের পক্ষ নেওয়া আর ইশারার কথা ইবন কাসীর আমাদের আয়াতে যা বলেন, তা আছে ৭:৮০ আয়াতের আলোচনায়। একই ঘটনার আরও দুটি আয়াতে বাড়তি কিছু পাওয়া যায়। ২৬:১৭১ আয়াতে তাবারী তার পরিণতিকে সরাসরি এ কাজের সঙ্গে জোড়েন: লূতের পরিবারের মধ্য থেকে সে ধ্বংস হয়েছে, কারণ সে নিজ সম্প্রদায়কে মেহমানদের খবর দিত। ২৭:৫৭ আয়াতে ইবন কাসীর বলেন, তাদের ধর্মে সে ছিল তাদের সহায়। লূত (আঃ) যাঁদের আমানত মনে করে আশ্রয় দিতেন, তাঁদের খবর বাইরে যেত তাঁর নিজের ঘর থেকেই।"
+          },
+          {
+            "en": "The commentaries read here stop there, and so should we. On this verse they report no words of hers. On 27:57, where nearly the same sentence returns, Ibn Kathir also sets a limit: she pointed out the guests and was content with what her people did, but she did not commit indecency herself, and the reason he gives is the honour of Allah's prophet. None of these texts holds Lut (AS) answerable for her choice. The Qur'an's own word for what she did, they betrayed them, comes in 66:10, and the reflection there gathers the early reports about it.",
+            "bn": "এখানে পড়া তাফসীরগুলো এখানেই থামে, আমাদেরও এখানে থামা উচিত। এ আয়াতে তার মুখের কোনো কথা তারা জানায় না। প্রায় একই বাক্য আবার এসেছে ২৭:৫৭ আয়াতে। সেখানে ইবন কাসীর একটি সীমাও টেনে দেন: সে মেহমানদের খবর দিত, নিজ সম্প্রদায়ের কাজে রাজিও ছিল, তবে নিজে কোনো অশ্লীল কাজ করেনি। কারণ হিসেবে তিনি বলেন আল্লাহর নবীর সম্মানের কথা। তার এই বেছে নেওয়ার দায় কোনো তাফসীরই লূত (আঃ)-এর উপর চাপায় না। তার কাজের জন্য কুরআনের নিজের শব্দ 'তারা দুজন খিয়ানত করেছিল' আছে ৬৬:১০ আয়াতে। এ নিয়ে প্রথম যুগের বর্ণনাগুলো সেখানকার আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Left in Town, or Lost Outside",
+          "bn": "শহরেই রইল, নাকি পথে হারাল"
+        },
+        "p": [
+          {
+            "en": "Did she ever leave the town? The reflection on 7:80 gives the two reports Ibn Kathir passes on: that she followed and looked back, or that she never went out, which he finds more apparent. Here it is his reasoning that counts. Lut (AS) did not tell her, he says, and had been ordered not to let her know. She stayed with them, and that is why our verse says she was of the ghabirin, those who remained. As-Sa'di also has him travel with his family except for her, and Ma'arif al-Qur'an records both reports without choosing.",
+            "bn": "সে কি আদৌ শহর ছেড়েছিল? ইবন কাসীরের জানানো দুটি বর্ণনা আছে ৭:৮০ আয়াতের আলোচনায়: সে পেছন পেছন গিয়ে ফিরে তাকিয়েছিল, কিংবা শহর থেকে বেরোয়ইনি। দ্বিতীয়টিই তাঁর কাছে বেশি স্পষ্ট। এখানে দেখার বিষয় তাঁর যুক্তি। তিনি বলেন, লূত (আঃ) তাকে জানাননি, তাকে না জানানোর আদেশও ছিল। সে তাদের সঙ্গেই রয়ে গিয়েছিল, তাই আমাদের আয়াতে তাকে বলা হয়েছে গাবিরীনের একজন, যারা রয়ে গেছে। সা'দীর বর্ণনাতেও লূত (আঃ) তাকে ছাড়া পরিবার নিয়ে বের হন। মাআরিফুল কুরআন দুই বর্ণনাই রাখে, কোনোটি বেছে নেয় না।"
+          },
+          {
+            "en": "At-Tabari, on 26:171, passes on a view that ties the same word to the other account. It has been said, he writes, that she is called one of the ghabirin because she did not perish with her people in their town. She had gone out with Lut and his two daughters, so she outlasted the town, and only then did a stone reach her. One word thus serves both tellings: remaining behind in the town, or remaining after it. How the two recitations of 11:81 bear on the question is explained in the reflection on that verse.",
+            "bn": "২৬:১৭১ আয়াতে তাবারী এমন একটি মত জানান, যা একই শব্দকে অন্য বিবরণটির সঙ্গে জোড়ে। তিনি লেখেন, বলা হয়েছে, তাকে গাবিরীনের একজন বলার কারণ সে নিজ সম্প্রদায়ের সঙ্গে তাদের জনপদে ধ্বংস হয়নি। লূত (আঃ) আর তাঁর দুই মেয়ের সঙ্গে সে বেরিয়ে এসেছিল। তাই জনপদ শেষ হওয়ার পরও সে বাকি ছিল, পাথর তার গায়ে লাগে এরপর। একই শব্দ তাহলে দুই বিবরণেই খাটে: জনপদের ভেতরে রয়ে যাওয়া, কিংবা জনপদ শেষ হওয়ার পরও রয়ে যাওয়া। ১১:৮১ আয়াতের দুই কিরাআত এ প্রশ্নে কী যোগ করে, তা ওই আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If She Remained, Was She Saved?",
+          "bn": "রয়ে গেলে কি বেঁচে গেল?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari stops to answer a reader who has been paying attention. If ghabir means one who remains, this reader asks, then was Lut's wife among those who survived? No, he replies, she was among those who perished. His first answer is that she had remained before the destruction, not after it: she was one of those given long lives, over whom many years had passed until they grew old, and then she perished with the people of Lut when the punishment came. His second is a view he passes on, with a report from Qatada behind it: she remained in the punishment of Allah.",
+            "bn": "মনোযোগী এক পাঠকের প্রশ্নের জবাব দিতে তাবারী একটু থামেন। প্রশ্নটি এই: গাবির মানে যদি হয় যে রয়ে গেছে, তাহলে লূতের স্ত্রী কি বেঁচে যাওয়াদের একজন? তাঁর জবাব: না, সে ধ্বংস হওয়াদের একজন। প্রথম ব্যাখ্যায় তিনি বলেন, এই রয়ে যাওয়া ধ্বংসের আগের কথা, পরের নয়। সে ছিল দীর্ঘ আয়ু পাওয়াদের একজন, বহু বছর পার করে যারা বুড়িয়ে গিয়েছিল। এরপর শাস্তি এলে লূতের সম্প্রদায়ের সঙ্গে সে-ও ধ্বংস হয়। দ্বিতীয়টি একটি মত, যা তিনি কাতাদার কথা দিয়ে তুলে ধরেন: সে রয়ে গেছে আল্লাহর শাস্তির মধ্যে।"
+          },
+          {
+            "en": "Several of the commentaries read here give that second sense. Al-Baghawi puts it first, as-Sa'di writes those who remained, the punished, and al-Muyassar joins two ideas: of those who perished, remaining in Allah's punishment. Some explained the word simply as those who perished. Ibn Kathir, who words it that way himself on 27:57, says here what kind of explanation it is: a gloss by consequence, tafsir bi-l-lazim. The word itself says she stayed; that she perished is what staying led to. The other senses of ghabir, with the names behind them, are in the reflection on 29:33.",
+            "bn": "এখানে পড়া কয়েকটি তাফসীরে এই দ্বিতীয় অর্থটি আছে। বাগাভী এটিই সবার আগে রাখেন। সা'দী লেখেন: যারা রয়ে গেছে, শাস্তি পেয়েছে। মুয়াসসার দুটি কথা একসঙ্গে জোড়ে: ধ্বংস হওয়াদের একজন, যারা আল্লাহর শাস্তিতে রয়ে গেছে। কেউ কেউ শব্দটির অর্থ সোজা করে দিয়েছেন: যারা ধ্বংস হয়েছে। ২৭:৫৭ আয়াতে ইবন কাসীর নিজেও এভাবেই লেখেন, আর এখানে বলে দেন এটি কী ধরনের ব্যাখ্যা। এ হলো 'তাফসীর বিল-লাযিম', মানে ফল দিয়ে অর্থ করা। শব্দটি শুধু বলে সে রয়ে গিয়েছিল, ধ্বংস হলো সেই রয়ে যাওয়ার পরিণতি। গাবির শব্দের অন্য অর্থগুলো, কে কোনটি বলেছেন তা-সহ, আছে ২৯:৩৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seven Mentions of One Woman",
+          "bn": "সাতবার, একজনেরই কথা"
+        },
+        "p": [
+          {
+            "en": "Ghabirin is a masculine plural, though it is said of one woman. At-Tabari raises the point: why not ghabirat, the feminine? Because, he says, she is meant as one of those who remained along with the men, and when her mention was joined to theirs the word took their form. Al-Baghawi gives the same reason. So the grammar itself places her in a crowd. The verse does not give her a word of her own; it counts her among the people she had stayed with.",
+            "bn": "গাবিরীন পুংলিঙ্গ বহুবচন, অথচ বলা হচ্ছে একজন নারীর কথা। তাবারী নিজেই প্রসঙ্গটি তোলেন: স্ত্রীলিঙ্গে 'গাবিরাত' বলা হলো না কেন? তাঁর উত্তর, এখানে বোঝানো হয়েছে যে সে পুরুষদের সঙ্গে রয়ে যাওয়াদের একজন। তাদের কথার সঙ্গে তার কথা মিলে যাওয়ায় শব্দটিও তাদের রূপ নিয়েছে। বাগাভীও একই কারণ দেন। তার মানে ব্যাকরণই তাকে এক ভিড়ের মধ্যে দাঁড় করায়। আয়াত তার জন্য আলাদা কোনো শব্দ রাখেনি, যাদের সঙ্গে সে থেকে গিয়েছিল তাদের মধ্যেই তাকে গুনেছে।"
+          },
+          {
+            "en": "By our count the Qur'an uses ghabirin seven times, and every time it speaks of her: here, 15:60, 26:171, 27:57, 29:32, 29:33 and 37:135. The words around it shift. In 15:60 and 27:57 her staying is spoken of as decreed; at-Tabari explains 27:57 as: We made her, by Our decree, one of those who remain. In 26:171 and 37:135 she is an old woman. Here, as in 29:32 and 29:33, the verb is plain kanat, she was. It reports where she stood and leaves the decree to those other verses.",
+            "bn": "আমাদের গণনায় কুরআনে গাবিরীন শব্দটি আছে সাতটি জায়গায়, আর প্রতিবারই তার কথা বলতে: এই আয়াতে, তারপর ১৫:৬০, ২৬:১৭১, ২৭:৫৭, ২৯:৩২, ২৯:৩৩ ও ৩৭:১৩৫ আয়াতে। আশপাশের শব্দ বদলায়। ১৫:৬০ ও ২৭:৫৭ আয়াতে তার রয়ে যাওয়ার কথা আসে নির্ধারিত ফয়সালা হিসেবে। ২৭:৫৭ আয়াতের অর্থ তাবারী করেন এভাবে: আমার নির্ধারণে আমি তাকে রয়ে যাওয়াদের একজন করেছি। ২৬:১৭১ ও ৩৭:১৩৫ আয়াতে সে এক বৃদ্ধা। আর এখানে, ২৯:৩২ ও ২৯:৩৩ আয়াতের মতোই, ক্রিয়াটি সাদামাটা 'কানাত', সে ছিল। সে কোথায় দাঁড়িয়ে ছিল শুধু তা-ই জানায়, ফয়সালার কথা রেখে দেয় ওই আয়াতগুলোর জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Word at a Deathbed",
+          "bn": "মৃত্যুশয্যার পাশে একই শব্দ"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. The word itself, though, is found in a prayer of the Prophet ﷺ that is not connected to it. In Sahih Muslim (920), Umm Salamah (RA) relates that he came to Abu Salamah (RA) as he died, closed his eyes, and, when the family wept, told them to ask only good for themselves, since the angels say Amen. The sentence he spoke about the eyes is quoted in the reflection on 39:42.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি। তবে শব্দটি পাওয়া যায় নবী ﷺ-এর এক দোয়ায়, যার সঙ্গে এ আয়াতের সরাসরি কোনো সম্পর্ক নেই। সহীহ মুসলিমে (৯২০) উম্মু সালামা (রাঃ) জানান, আবু সালামা (রাঃ)-এর মৃত্যুর সময় তিনি এলেন, তাঁর চোখ দুটি বন্ধ করে দিলেন। পরিবারের লোকেরা কেঁদে উঠলে তিনি বললেন, নিজেদের জন্য শুধু ভালোটাই চাইতে, কারণ ফেরেশতারা আমীন বলেন। চোখ নিয়ে তিনি যে বাক্যটি বলেছিলেন, তা আছে ৩৯:৪২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then he prayed: \"O Allah, forgive Abu Salama, raise his degree among those who are rightly guided, grant him a successor in his descendants who remain. Forgive us and him, O Lord of the Universe, and make his grave spacious, and grant him light in it.\" Where the English has who remain, the Arabic has fi l-ghabirin, the very word of our verse. Here it means the living descendants a man leaves behind him, and it is wrapped in mercy. To remain is no disgrace in itself. What matters is what you remain with.",
+            "bn": "তারপর তিনি দোয়া করলেন: \"হে আল্লাহ, আবু সালামাকে ক্ষমা করুন, হিদায়াতপ্রাপ্তদের মধ্যে তাঁর মর্যাদা উঁচু করুন, আর তাঁর যে বংশধরেরা রয়ে গেল, তাদের মধ্যে তাঁর জায়গাটি পূরণ করে দিন। হে জগতসমূহের রব, আমাদের ও তাঁকে ক্ষমা করুন, তাঁর কবর প্রশস্ত করুন, আর সেখানে তাঁর জন্য আলো দিন।\" (আমাদের অনুবাদ) 'রয়ে গেল' কথাটির আরবি 'ফিল গাবিরীন', হুবহু আমাদের আয়াতের শব্দ। এখানে তার মানে একজন মানুষের রেখে যাওয়া জীবিত বংশধর, আর শব্দটিকে ঘিরে আছে রহমত। রয়ে যাওয়া নিজে কোনো লজ্জার কথা নয়। কিসের সঙ্গে রয়ে গেলাম, আসল কথা সেটাই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking What I Stay With",
+          "bn": "আমি কিসের সঙ্গে থেকে যাই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: one prophet saved, one household, one woman who took her people's side, and a punishment that was Allah's alone to send. It licenses nothing against any living person or community. It is no verdict on women, nor on anyone's wife, husband or parent, and it gives no one leave to call a relative one of the ghabirin. Who is saved and who is not was decided here by the One who knew her heart. That knowledge has not been handed to us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতে যা আছে, আয়াত শুধু তা-ই বলে: একজন নবীর রক্ষা পাওয়া, একটি পরিবার, একজন নারী যে নিজ সম্প্রদায়ের পক্ষ নিয়েছিল, আর এমন শাস্তি যা পাঠানোর অধিকার কেবল আল্লাহর। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। নারীদের সম্পর্কে এটি কোনো রায় নয়, কারও স্ত্রী, স্বামী বা মা-বাবা সম্পর্কেও নয়। কোনো আত্মীয়কে গাবিরীনের একজন বলে ডাকার অধিকারও কাউকে দেয় না। কে রক্ষা পাবে আর কে পাবে না, এখানে সে ফয়সালা করেছেন তিনি, যিনি তার অন্তর জানতেন। সেই জ্ঞান আমাদের দেওয়া হয়নি।"
+          },
+          {
+            "en": "What is left for me is my own staying. I can live for years beside people whose prayer I admire and quietly keep my loyalty elsewhere, in a habit, a grudge, or a circle whose approval I want more than I want what is right. I can also betray a trust in small ways, with a signal rather than a shout. So let me look at the places I keep going back to, thank Allah for the good people He has put near me, and ask Him to make me one who leaves when it is time to leave.",
+            "bn": "আমার জন্য যা থাকে, তা আমার নিজের রয়ে যাওয়ার হিসাব। যাঁদের নামায দেখে মুগ্ধ হই, তাঁদের পাশে বছরের পর বছর থেকেও মনটা চুপচাপ অন্য কোথাও বাঁধা রাখতে পারি: কোনো অভ্যাসে, কোনো পুরোনো রাগে, কিংবা এমন কোনো মহলে যাদের বাহবা আমার কাছে ন্যায়ের চেয়েও দামি। আমানতের খেয়ানতও ছোট ছোট করে হয়, চিৎকারে নয়, ইশারায়। তাই বারবার কোথায় ফিরে যাই, একটু দেখে নিই। কাছে যে ভালো মানুষগুলোকে আল্লাহ রেখেছেন, তাঁদের জন্য শোকর করি। আর তাঁর কাছেই চাই, বেরিয়ে আসার সময় হলে আমি যেন বেরিয়ে আসাদের একজন হই।"
+          }
+        ]
+      }
+    ]
+  },
   "7:84": {
     "sections": [
       {

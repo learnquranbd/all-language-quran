@@ -78901,6 +78901,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never treat an enmity as final: Allah is able to turn hearts and ready to forgive, so leave room for the person against you to become dear.",
     "lessonBn": "কোনো শত্রুতাকেই শেষ কথা ভাববেন না। অন্তর ঘোরানোর ক্ষমতা আল্লাহর, ক্ষমাও তাঁরই কাছে। তাই আজ যে বিপক্ষে, কাল সে আপন হতে পারে, সেই জায়গাটুকু রেখে দিন।"
+  },
+  "7:83": {
+    "reflectionEn": "Seven words carry a rescue and an exception. A prophet is saved, his family is saved, and one person who lived in that house is not. The verse does not raise its voice about her. It only says where she belonged: she was of those who stayed. Before that night she had already settled which side was hers. I think of how much of my own life is spent near good things: a parent who prays, a friend who is honest, a mosque down the road. Nearness is a gift, and I can thank Allah for it, but it cannot believe on my behalf. So I ask about no one but myself: when it is time to leave something wrong, what in me still wants to stay?",
+    "reflectionBn": "সাতটি শব্দে এক উদ্ধারের খবর, সঙ্গে এক ব্যতিক্রম। একজন নবী রক্ষা পেলেন, তাঁর পরিবার রক্ষা পেল, অথচ সেই ঘরেরই একজন পেল না। তাকে নিয়ে আয়াত গলা চড়ায় না। শুধু জানিয়ে দেয় সে কাদের একজন ছিল: যারা রয়ে গেছে, তাদের। সে কোন পক্ষের, সেই রাতের আগেই তা ঠিক হয়ে গিয়েছিল। ভাবি, আমার জীবনেরও কত সময় কাটে ভালো কিছুর কাছাকাছি: নামাযি মা-বাবা, সৎ কোনো বন্ধু, রাস্তার মাথার মসজিদ। কাছে থাকতে পারা এক নেয়ামত, এর জন্য আল্লাহর শোকর করি। কিন্তু সেই নৈকট্য আমার হয়ে ঈমান আনতে পারে না। তাই প্রশ্নটা আর কাউকে নয়, নিজেকেই করি: কোনো মন্দ ছেড়ে বেরিয়ে আসার সময় হলে আমার ভেতরের কোন জিনিসটা তখনো থেকে যেতে চায়?",
+    "pointsEn": [
+      "What wrong thing do I already know I should leave, and what is keeping me there?",
+      "Which good people am I close to, and have I let their faith stand in for work I should be doing on my own?",
+      "Whose trust am I holding at home, and have I ever passed on something that was told or shown to me in confidence?",
+      "When I love someone who does not share my faith, do I keep praying and caring for them, and leave the judging to Allah?",
+      "If I were described only by what I stayed with this year, what would that be?"
+    ],
+    "pointsBn": [
+      "কোন মন্দ জিনিসটা ছেড়ে আসা উচিত বলে আমি আগে থেকেই জানি, আর কী আমাকে সেখানে আটকে রাখছে?",
+      "কোন ভালো মানুষদের কাছে আমি থাকি? যে কাজ আমার নিজের করার কথা, তাঁদের ঈমানকে কি তার বদলি বানিয়ে ফেলেছি?",
+      "ঘরে কার কার আমানত আমার কাছে আছে? বিশ্বাস করে আমাকে বলা বা দেখানো কোনো কথা কি কখনো বাইরে বলে দিয়েছি?",
+      "যাকে ভালোবাসি, অথচ যার সঙ্গে আমার ঈমানের মিল নেই, তার জন্য কি দোয়া ও যত্ন চালিয়ে যাই, আর বিচারটা আল্লাহর হাতে ছেড়ে দিই?",
+      "এ বছর আমি কিসের সঙ্গে রয়ে গেলাম, শুধু তা দিয়েই যদি আমার পরিচয় দেওয়া হতো, পরিচয়টা কী দাঁড়াত?"
+    ],
+    "lessonEn": "Living close to faith is a gift, but it is not faith itself; when it is time to leave what is wrong, be among those who go, not those who stay.",
+    "lessonBn": "ঈমানদারদের কাছে থাকা নেয়ামত, তবে সেটাই ঈমান নয়। মন্দ ছেড়ে আসার সময় হলে যারা বেরিয়ে আসে তাদের একজন হোন, যারা রয়ে যায় তাদের নয়।"
   }
 };
 
