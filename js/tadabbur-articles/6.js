@@ -2351,6 +2351,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Told to Look With the Heart",
+          "bn": "মন দিয়ে দেখার ডাক"
+        },
+        "p": [
+          {
+            "en": "Unzur kayfa kadhabu 'ala anfusihim, wa-dalla 'anhum ma kanu yaftarun: look how they lied against themselves, and what they used to invent was lost from them. The oath itself, by Allah, our Lord, we were not associators, belongs to 6:23, and its own reflection treats it. Here the speakers have finished, and the verse turns to someone else. At-Tabari says the one addressed is the Prophet ﷺ: look, O Muhammad, and know how these people lied in the Hereafter, when they met Allah.",
+            "bn": "উনযুর কাইফা কাযাবূ আলা আনফুসিহিম, ওয়া দাল্লা আনহুম মা কানূ ইয়াফতারূন: দেখো, তারা নিজেদের বিরুদ্ধে কেমন মিথ্যা বলল, আর যা তারা বানিয়ে বলত তা তাদের কাছ থেকে হারিয়ে গেল। আমাদের রব আল্লাহর কসম, আমরা মুশরিক ছিলাম না, এই কসমটি ৬:২৩ আয়াতের, সেখানেই তার আলোচনা আছে। এখানে তাদের কথা শেষ, আয়াত এবার মুখ ফেরায় অন্য একজনের দিকে। তাবারী বলেন, সম্বোধন নবী ﷺ-কে: হে মুহাম্মাদ, দেখুন আর জেনে নিন, আখিরাতে আল্লাহর সঙ্গে সাক্ষাতের সময় এরা কেমন মিথ্যা বলল।"
+          },
+          {
+            "en": "What kind of looking is it, when the scene has not yet come? At-Tabari answers that it is looking with the heart, not with the eye; its meaning is, be clear about this and know it. Al-Qurtubi calls it the look of someone who takes a lesson. Al-Muyassar puts one verb in its place: reflect. As-Sa'di hears a tone in the command as well, one of wonder at these people and their condition. So the verse does more than report a lie. It asks for attention to it.",
+            "bn": "দৃশ্যটা তো এখনো আসেইনি, তাহলে দেখা কীভাবে? তাবারীর জবাব, এ দেখা অন্তরের, চোখের নয়। এর মানে: ব্যাপারটা স্পষ্ট করে বুঝে নিন, জেনে নিন। কুরতুবী একে বলেন শিক্ষা নেওয়ার দৃষ্টি। মুয়াসসার এক কথায় সারে: ভেবে দেখুন। সা'দী এ আদেশে একটা সুরও শুনতে পান। এদের আর এদের অবস্থা দেখে বিস্ময়ের সুর। আয়াতটি তাই মিথ্যার খবর দিয়েই থামে না, সেদিকে মন দিতেও বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Future Told as Past",
+          "bn": "যা ঘটবে, বলা হলো ঘটে গেছে"
+        },
+        "p": [
+          {
+            "en": "The verse says they lied, not they will lie. At-Tabari explains that the meaning is the future, they will be lying. The report had already been given in the verse before, so it became like a thing that has been and is found. Al-Qurtubi passes on the same point under the words it was said: the past tense is used here for what is still ahead. On this reading, 6:24 speaks of the Day of Gathering as if the reader were already looking back at it.",
+            "bn": "আয়াতে আছে, তারা মিথ্যা বলল। বলবে, এমন নয়। তাবারীর ব্যাখ্যায় অর্থটা ভবিষ্যতেরই: তারা মিথ্যা বলবে। আগের আয়াতে খবরটা বলা হয়ে গেছে, তাই এখন তা যেন এমন জিনিস যা ঘটে গেছে, যা সামনে হাজির। কুরতুবীও 'বলা হয়েছে' কথাটি জুড়ে একই কথা জানান: যা এখনো সামনে, তার জন্য এখানে অতীতের ক্রিয়া এসেছে। এভাবে পড়লে ৬:২৪ আয়াত হাশরের দিনের কথা এমনভাবে বলে, যেন পাঠক পেছন ফিরে সেই দিনটা দেখছেন।"
+          },
+          {
+            "en": "One early report gives the words a moment of their own. At-Tabari carries it from Sa'id ibn Jubayr, a Successor, with no grading. When men of tawhid are ordered out of the Fire, the associators still in it say to each other: come, let us say there is no god but Allah, so that we may leave with them. They are not believed. So they swear the oath of 6:23, and Allah answers with the words of this verse. In that telling, the verse is the reply to their oath.",
+            "bn": "পুরোনো একটি বর্ণনায় কথাগুলোর জন্য আলাদা একটা মুহূর্তও পাওয়া যায়। তাবারী সেটি আনেন তাবেয়ি সাঈদ ইবন জুবাইরের সূত্রে, কোনো মান উল্লেখ না করে। তাওহিদের কিছু মানুষকে যখন আগুন থেকে বের করার হুকুম হবে, তখন সেখানে থাকা মুশরিকরা একে অন্যকে বলবে: এসো, আমরাও লা ইলাহা ইল্লাল্লাহ বলি, হয়তো এদের সঙ্গে বেরোতে পারব। তাদের কথা বিশ্বাস করা হবে না। তখন তারা খাবে ৬:২৩ আয়াতের সেই কসম, আর আল্লাহ জবাব দেবেন এ আয়াতের কথাগুলো দিয়ে। এই বর্ণনায় আয়াতটি তাদের কসমেরই জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Oath, or the Creed",
+          "bn": "কসম, নাকি বিশ্বাস"
+        },
+        "p": [
+          {
+            "en": "Most of the commentaries read here take the lie to be the oath. At-Tabari says they lied against themselves by their saying, by Allah, our Lord, we were not associators. Al-Baghawi says it was by excusing themselves with falsehood and declaring themselves clear of shirk, and al-Muyassar says much the same. Mujahid, in at-Tabari's report, looks at it from the other end. When they see sins being forgiven and shirk not forgiven, they swear; and how they lied against themselves is shown by Allah's declaring them liars.",
+            "bn": "এখানে পড়া বেশির ভাগ তাফসীরে মিথ্যা বলতে সেই কসমকেই বোঝানো হয়েছে। তাবারী বলেন, আমাদের রব আল্লাহর কসম, আমরা মুশরিক ছিলাম না, এ কথা বলেই তারা নিজেদের বিরুদ্ধে মিথ্যা বলেছে। বাগাভীর কথায়, তারা বাতিল অজুহাত দিয়েছে আর নিজেদের শিরক থেকে মুক্ত বলে দাবি করেছে। মুয়াসসারের কথাও প্রায় তাই। তাবারীর আনা বর্ণনায় মুজাহিদ দেখেন অন্য প্রান্ত থেকে। গুনাহ মাফ হচ্ছে, কিন্তু শিরক মাফ হচ্ছে না, এ দেখে তারা কসম খায়। আর তারা যে নিজেদের বিরুদ্ধে মিথ্যা বলল, তা প্রকাশ পায় আল্লাহ তাদের মিথ্যাবাদী সাব্যস্ত করায়।"
+          },
+          {
+            "en": "Al-Qurtubi begins somewhere else. The lie of the associators, he says, was their claim that worshipping idols brings them nearer to Allah, the claim quoted in 39:3. Then he adds a sentence worth keeping: they really supposed it, but a mistaken supposition does not excuse them, nor does it take the name of lying away from what they said. The lie of the hypocrites, he goes on, was to excuse themselves with falsehood and deny their hypocrisy. So on his account a person can lie against himself while believing every word.",
+            "bn": "কুরতুবী শুরু করেন অন্য জায়গা থেকে। তাঁর মতে মুশরিকদের মিথ্যা ছিল এই দাবি যে মূর্তির ইবাদত তাদের আল্লাহর কাছে নিয়ে যায়। দাবিটি ৩৯:৩ আয়াতে উদ্ধৃত আছে। এরপর তিনি মনে রাখার মতো একটা কথা বলেন: তারা সত্যিই এমন ধারণা করত, কিন্তু ভুল ধারণা তাদের ওজর হয় না, আর তাদের কথা থেকে মিথ্যা নামটাও মুছে দেয় না। আর মুনাফিকদের মিথ্যা ছিল বাতিল অজুহাত দেওয়া, নিজেদের নিফাক অস্বীকার করা। তাঁর হিসাবে তাই মানুষ প্রতিটি কথা বিশ্বাস করেও নিজের বিরুদ্ধে মিথ্যা বলতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Against Themselves, Not Him",
+          "bn": "তাঁর নয়, নিজেদেরই ক্ষতি"
+        },
+        "p": [
+          {
+            "en": "Why against themselves, when the oath was sworn to Allah? As-Sa'di answers in terms of harm: they told a lie whose loss came back on their own selves, and it harmed them to the utmost. Ma'arif al-Qur'an says the expression means that the curse of this lie will fall on their own selves. Neither says that Allah was deceived, even for a moment. As-Sa'di, writing on 58:18, where people swear to Him as they swear to others, says that a lie does not pass with the Knower of the unseen and the seen.",
+            "bn": "কসম তো আল্লাহর সামনে, তাহলে মিথ্যাটা নিজেদের বিরুদ্ধে কেন? সা'দী উত্তর দেন ক্ষতির হিসাবে: এ এমন মিথ্যা, যার লোকসান ফিরে এসেছে তাদেরই উপর, আর তাদের চরম ক্ষতি করেছে। মাআরিফুল কুরআন বলে, কথাটার অর্থ এই মিথ্যার অভিশাপ পড়বে তাদের নিজেদেরই উপর। আল্লাহ এক মুহূর্তের জন্যও ধোঁকা খেয়েছেন, এমন কথা দুজনের কেউ বলেন না। ৫৮:১৮ আয়াতে আছে, কিছু মানুষ অন্যদের সামনে যেমন কসম খায়, আল্লাহর সামনেও তেমনই খাবে। সেখানে সা'দী লেখেন, গায়েব আর প্রকাশ্য সবই যিনি জানেন, তাঁর কাছে মিথ্যা চলে না।"
+          },
+          {
+            "en": "The Qur'an's own wording sharpens this. In 11:18 the witnesses say of certain people that they lied against their Lord, and 39:60 speaks of those who lied against Allah. The verb and the preposition are the same as here; only here is the object themselves. Later in this surah, in 6:130, the phrase against themselves returns with a different verb: they bear witness against themselves that they were disbelievers. Here they lie against themselves; there they testify against themselves. The commentaries read here do not draw this comparison; it is this article's own.",
+            "bn": "কুরআনের নিজের শব্দেই ব্যাপারটা আরও পরিষ্কার হয়। ১১:১৮ আয়াতে সাক্ষীরা কিছু মানুষ সম্পর্কে বলে, এরা তাদের রবের বিরুদ্ধে মিথ্যা বলেছিল। ৩৯:৬০ আয়াতে আছে তাদের কথা, যারা আল্লাহর বিরুদ্ধে মিথ্যা বলেছে। আরবিতে ক্রিয়া আর অব্যয় এখানেও একই, শুধু এখানেই মিথ্যাটা নিজেদের বিরুদ্ধে। এ সূরারই ৬:১৩০ আয়াতে 'নিজেদের বিরুদ্ধে' কথাটি ফিরে আসে অন্য ক্রিয়ার সঙ্গে: তারা নিজেদের বিরুদ্ধে সাক্ষ্য দেবে যে তারা কাফির ছিল। এখানে নিজেদের বিরুদ্ধে মিথ্যা, ওখানে নিজেদের বিরুদ্ধে সাক্ষ্য। এই তুলনা এখানে পড়া তাফসীরগুলোতে নেই, এটি এ লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Day, Several Stations",
+          "bn": "এক দিনের অনেক মনজিল"
+        },
+        "p": [
+          {
+            "en": "4:42 says that on that Day they will not conceal a single statement from Allah. How, then, do they lie? The reflection on 6:21 gives the answer of Ibn 'Abbas (RA) about sealed mouths, and the two sides al-Qurtubi records on whether a lie is possible there at all. Al-Baghawi, on 4:42, relays a fuller answer from al-Hasan: that Day has stations. In one they do not speak. In one they speak and lie. In one they confess against themselves. In one they ask to go back. In the last, their mouths are sealed and their limbs speak, and that is when nothing is concealed.",
+            "bn": "৪:৪২ আয়াতে আছে, সেদিন তারা আল্লাহর কাছে একটা কথাও গোপন করবে না। তাহলে মিথ্যা বলে কীভাবে? মুখে মোহর পড়ার যে জবাব ইবন আব্বাস (রাঃ) দিয়েছেন, তা আছে ৬:২১ আয়াতের আলোচনায়। সেখানে মিথ্যা বলা আদৌ সম্ভব কি না, কুরতুবীর জানানো সেই দুই মতও সেখানেই আছে। ৪:৪২ আয়াতে বাগাভী আল-হাসানের কাছ থেকে আরও বিস্তারিত একটি জবাব আনেন: সেদিন অনেকগুলো মনজিল থাকবে। কোথাও তারা কথাই বলবে না। কোথাও কথা বলবে, মিথ্যাও বলবে। কোথাও নিজেদের দোষ স্বীকার করবে। কোথাও ফিরে যেতে চাইবে। সবশেষে মুখে মোহর পড়বে, কথা বলবে অঙ্গপ্রত্যঙ্গ। আর তখনই কিছু গোপন থাকবে না।"
+          },
+          {
+            "en": "Others read 4:42 itself more closely. Al-Qurtubi quotes az-Zajjaj for two ways of joining its last clause. Some take it as a new sentence: what they did is plain to Allah, and they have no power to hide it. Others join it to the wish before it: they wish the earth had been levelled over them and that they had not concealed anything from Allah, because their lie has come to light. On the second reading, we may add, the two verses do not pull against each other at all. 4:42 would then be regret for the very lie that 6:24 points at.",
+            "bn": "অন্যরা ৪:৪২ আয়াতটাকেই আরও কাছ থেকে পড়েছেন। এর শেষ অংশ আগের কথার সঙ্গে কীভাবে জোড়া লাগে, কুরতুবী সে ব্যাপারে যাজ্জাজের কাছ থেকে দুটি মত আনেন। কারও কাছে এটা নতুন বাক্য: তারা যা করেছে তা আল্লাহর সামনে খোলা, লুকানোর ক্ষমতা তাদের নেই। কারও কাছে এটা আগের আকাঙ্ক্ষারই অংশ: মাটি যদি তাদের উপর সমান হয়ে যেত, আর আল্লাহর কাছে তারা যদি কিছু গোপন না করত! কারণ মিথ্যাটা তখন ধরা পড়ে গেছে। আমরা যোগ করতে পারি, দ্বিতীয়ভাবে পড়লে দুই আয়াতে কোনো টানাপোড়েনই থাকে না। ৬:২৪ যে মিথ্যা দেখায়, ৪:৪২ তখন তারই আফসোস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Slipped Away From Them",
+          "bn": "হাত ফসকে যা গেল"
+        },
+        "p": [
+          {
+            "en": "Wa-dalla 'anhum ma kanu yaftarun: what was it that was lost? For at-Tabari it is the idols themselves. The rivals and idols parted from them, and they in turn disowned the idols and went another way, because the idols had perished. Al-Qurtubi relays a similar sense from al-Hasan: what they worshipped besides Allah parted from them and was of no use to them. As-Sa'di names the partners they claimed beside Allah. Al-Baghawi says the idols went away from them, and gives the reason it hurt: they had been hoping for their intercession and their help, and all of that came to nothing on that Day.",
+            "bn": "ওয়া দাল্লা আনহুম মা কানূ ইয়াফতারূন: কী হারিয়ে গেল? তাবারীর কাছে খোদ মূর্তিগুলোই। সেই সমকক্ষ আর মূর্তিরা তাদের ছেড়ে গেল। তারাও মূর্তিগুলোর সঙ্গে সম্পর্ক অস্বীকার করে অন্য পথ ধরল, কারণ সেগুলো ধ্বংস হয়ে গেছে। কুরতুবী আল-হাসানের কাছ থেকে কাছাকাছি অর্থ আনেন: আল্লাহকে ছাড়া যাদের ইবাদত করত, তারা ছেড়ে গেল, কোনো কাজেই এল না। সা'দী বলেন সেই শরিকদের কথা, আল্লাহর সঙ্গে যাদের তারা দাবি করত। বাগাভীও বলেন মূর্তিগুলো উধাও হয়ে গেল। কষ্টটা কোথায়, তাও জানান: এদের সুপারিশ আর সাহায্যের আশা ছিল, সেদিন সবটাই শূন্য হয়ে গেল।"
+          },
+          {
+            "en": "Others say what was lost was not a thing but a hope or a power. Al-Qurtubi's first reading is that their invention itself was lost: what they used to suppose about their gods interceding dwindled and came to nothing. Al-Muyassar ends in the same place. Al-Qurtubi then records another view, without an owner: their inventing slipped away from them, because they were stunned and their minds had left them. On that view the tongue that had always found a story finds none. Qatada, in at-Tabari's report, explains they used to invent simply as they used to associate partners.",
+            "bn": "অন্যদের মতে যা হারাল তা কোনো বস্তু নয়, বরং একটা আশা বা একটা ক্ষমতা। কুরতুবীর প্রথম ব্যাখ্যায় হারিয়েছে তাদের বানানো কথাটাই: উপাস্যদের সুপারিশ নিয়ে যে ধারণা ছিল, তা মিলিয়ে গিয়ে বাতিল হয়ে গেল। মুয়াসসারের কথাও শেষ হয় এখানেই। এরপর কুরতুবী নাম না বলে আরেকটি মত জানান: হতভম্ব হয়ে আর জ্ঞান হারিয়ে তাদের বানিয়ে বলার ব্যাপারটাই হাতছাড়া হয়ে গেল। এ মতে যে জিভ সব সময় একটা গল্প খুঁজে পেত, সে আর কিছুই খুঁজে পায় না। তাবারীর আনা বর্ণনায় কাতাদা 'বানিয়ে বলত' কথাটির অর্থ করেন সোজাসুজি: শিরক করত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "There, Yet No Help",
+          "bn": "সামনে আছে, কাজে নেই"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an raises a question here. This verse suggests the false gods are absent, but 37:22 orders that the wrongdoers be gathered along with what they used to worship. It gives two answers. Their absence means they are not available as partners or intercessors: they can be present and still unable to help. Or all are gathered together at one point and then separated, and the question is asked after the separation. Ibn Kathir sets 40:73 and 40:74 beside this verse, where the people themselves say of their partners, they have gone from us. The reflection on 40:74 follows that answer.",
+            "bn": "মাআরিফুল কুরআন এখানে একটা প্রশ্ন তোলে। এ আয়াত পড়লে মনে হয় মিথ্যা উপাস্যরা সেখানে নেই। অথচ ৩৭:২২ আয়াতে হুকুম হচ্ছে, জালিমদের সঙ্গে তারা যাদের ইবাদত করত তাদেরও একত্র করতে। সে দুটি উত্তর দেয়। এক, না থাকা মানে শরিক বা সুপারিশকারী হিসেবে না পাওয়া: সামনে থেকেও তারা সাহায্য করতে পারবে না। দুই, এক পর্যায়ে সবাইকে একত্র করা হবে, পরে আলাদা করা হবে, আর প্রশ্নটা হবে আলাদা করার পর। ইবন কাসীর এ আয়াতের পাশে রাখেন ৪০:৭৩ ও ৪০:৭৪। সেখানে লোকগুলো নিজেরাই শরিকদের সম্পর্কে বলে, তারা আমাদের কাছ থেকে হারিয়ে গেছে। ৪০:৭৪ আয়াতের আলোচনায় সেই জবাবের কথা আছে।"
+          },
+          {
+            "en": "The closing clause is one the Qur'an repeats. The same words, and what they used to invent was lost from them, also end 7:53, 10:30, 11:21, 16:87 and 28:75. In 7:53 and 11:21 they follow directly on a statement that these people have lost themselves. Our verse joins the clause to another wrong done to the self, the lie. In each place, whatever had been made up fails at the moment it is needed. The reflections on 10:30 and 28:75 give the commentators' words for this loss.",
+            "bn": "আয়াতের শেষ অংশটা কুরআনে বারবার আসে। 'আর যা তারা বানিয়ে বলত তা তাদের কাছ থেকে হারিয়ে গেল', আরবিতে এই একই কথা দিয়ে শেষ হয় ৭:৫৩, ১০:৩০, ১১:২১, ১৬:৮৭ আর ২৮:৭৫ আয়াতও। ৭:৫৩ আর ১১:২১ আয়াতে এর ঠিক আগেই আছে, এরা নিজেদেরই হারিয়ে ফেলেছে। আমাদের আয়াতে কথাটা জুড়েছে নিজের উপর করা আরেক অন্যায়ের সঙ্গে, আর তা হলো মিথ্যা। প্রতিটি জায়গায় বানানো জিনিসটা ব্যর্থ হয় ঠিক দরকারের মুহূর্তে। এই হারানো নিয়ে তাফসীরকারদের কথা আছে ১০:৩০ আর ২৮:৭৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lies That Outlive the Liar",
+          "bn": "মিথ্যা যখন ছড়িয়ে পড়ে"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an finds a hint in this scene. Telling lies is a habit that is never easy to shake off, so much so that people who swore falsely in the world could not stop even there, and were disgraced before all creation. It then lists several narrations against lying, some of them from Ahmad and Ibn Hibban, which are only mentioned here. One is the sight of a man whose mouth is slit from its corners again and again. Ma'arif places it on the night of the Mi'raj; in al-Bukhari (1386) the Prophet ﷺ tells it as a dream.",
+            "bn": "এ দৃশ্যে মাআরিফুল কুরআন একটা ইশারা দেখে। মিথ্যা বলা এমন অভ্যাস, যা সহজে ছাড়ে না। দুনিয়ায় যারা মিথ্যা কসম খেত, তারা সেখানেও থামতে পারেনি, আর গোটা সৃষ্টির সামনে অপমানিত হয়েছে। এরপর সে মিথ্যার বিরুদ্ধে কয়েকটি বর্ণনা আনে। তার কিছু আহমাদ আর ইবন হিব্বানের, এখানে সেগুলো শুধু উল্লেখ করা হলো। একটিতে আছে এমন এক লোকের দৃশ্য, যার মুখের কোণ বারবার চিরে ফেলা হচ্ছে। মাআরিফ একে মিরাজের রাতের ঘটনা বলে। বুখারীতে (১৩৮৬) নবী ﷺ এটি বলেন স্বপ্নের বিবরণ হিসেবে।"
+          },
+          {
+            "en": "The short version is in Sahih al-Bukhari (6096), from Samura ibn Jundub (RA): \"I saw (in a dream), two men came to me.\" Then the Prophet (ﷺ) narrated the story (saying), \"They said, 'The person, the one whose cheek you saw being torn away (from the mouth to the ear) was a liar and used to tell lies and the people would report those lies on his authority till they spread all over the world. So he will be punished like that till the Day of Resurrection.\"' It is a general narration. The Prophet ﷺ does not tie it to this verse.",
+            "bn": "এর ছোট রূপটি আছে সহীহ বুখারীতে (৬০৯৬), সামুরা ইবন জুনদুব (রাঃ) থেকে। নবী ﷺ বলেন: \"আমি দেখলাম, দুজন লোক আমার কাছে এল। তারা বলল, 'আপনি যাকে দেখলেন, যার গাল চিরে ফেলা হচ্ছে, সে বড় মিথ্যাবাদী। সে একটা মিথ্যা বলত, আর তার কাছ থেকে তা বয়ে নেওয়া হতো, শেষে তা দুনিয়ার প্রান্তে প্রান্তে পৌঁছে যেত। কিয়ামতের দিন পর্যন্ত তার সঙ্গে এমনই করা হবে।'\" (আমাদের অনুবাদ) এটি সাধারণ একটি হাদিস। নবী ﷺ একে এ আয়াতের সঙ্গে যুক্ত করেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Person I Deceive",
+          "bn": "সবার আগে ঠকি নিজে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what those who set partners beside Allah will say when He gathers them, and it licenses nothing against any living person or community. It does not let anyone point at a neighbour, or at another Muslim, and say that his faith is a lie he tells himself. What is inside a person is known to Allah. The command is to look and take a lesson, and the nearest place to take it is the reader's own heart.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যারা আল্লাহর সঙ্গে শরিক করেছে, তিনি যখন তাদের একত্র করবেন তখন তারা কী বলবে, আয়াতটি তারই বর্ণনা। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশী বা অন্য কোনো মুসলিমের দিকে আঙুল তুলে বলা যাবে না যে তার ঈমান আসলে নিজেকে বলা মিথ্যা। কার ভেতরে কী আছে, তা আল্লাহ জানেন। আদেশটা হলো দেখা আর শিক্ষা নেওয়া, আর তা নেওয়ার সবচেয়ে কাছের জায়গা নিজের অন্তর।"
+          },
+          {
+            "en": "What follows is our own reflection, not a commentator's. As-Sa'di, on 58:18, describes false beliefs settling in people's minds little by little until they were deceived by them. Smaller untruths can settle the same way. I will pray properly once this month is over. I only shouted because he provoked me. Everyone does it. Said often enough, such a sentence stops sounding like an excuse and starts to feel like a fact. Al-Qurtubi's remark comes back here: sincerely supposing a thing does not make it true.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের ভাবনা, কোনো তাফসীরকারের নয়। ৫৮:১৮ আয়াতে সা'দী বলেন, বাতিল বিশ্বাস মানুষের মনে একটু একটু করে গেঁথে যায়, শেষে সেটাই তাদের ধোঁকা দেয়। ছোট মিথ্যাও এভাবেই গেঁথে যেতে পারে। এই মাসটা যাক, তারপর ঠিকমতো নামাজ পড়ব। ও খেপিয়েছে বলেই তো চিৎকার করেছি। সবাই তো করে। বারবার বলতে বলতে কথাটা আর অজুহাত মনে হয় না, সত্যি বলেই মনে হতে থাকে। কুরতুবীর কথাটা এখানে আবার মনে পড়ে: মন থেকে ধরে নিলেই কোনো কিছু সত্য হয়ে যায় না।"
+          },
+          {
+            "en": "So the work is simple, though not easy. Take one sentence I keep repeating about myself and say it in sujud to the One who knows whether it is true. If it cannot be said there, it should not be believed elsewhere. Then ask what I am leaning on that He never promised. The people in this verse found out on the last Day what would stay with them and what would not. The same question can be asked tonight, while the answer can still change what I do tomorrow.",
+            "bn": "কাজটা তাই জটিল নয়, যদিও সহজও নয়। নিজের সম্পর্কে যে কথাটা বারবার বলি, তার একটা বেছে নিয়ে সিজদায় গিয়ে বলি তাঁর কাছে, যিনি জানেন কথাটা সত্য কি না। সেখানে যা বলা যায় না, অন্য কোথাও তা বিশ্বাস করাও ঠিক নয়। তারপর নিজেকে জিজ্ঞেস করি, কিসের উপর ভর করে আছি, যার কথা তিনি কখনো দেননি? আয়াতের মানুষগুলো শেষ দিনে জানতে পেরেছে, কোনটা সঙ্গে থাকবে আর কোনটা থাকবে না। একই প্রশ্ন আজ রাতেও করা যায়, যখন উত্তরটা আগামীকালের কাজ বদলে দিতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:25": {
     "sections": [
       {

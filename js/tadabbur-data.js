@@ -74503,6 +74503,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Knowing the truth is not yet accepting it. When your heart has recognised what is right, say so and follow it before pride teaches you another name for it.",
     "lessonBn": "সত্য জানা আর সত্য মেনে নেওয়া এক কথা নয়। মন যখন ঠিকটা চিনে ফেলে, তখনই তা স্বীকার করুন ও মেনে চলুন, অহংকার তার অন্য কোনো নাম শিখিয়ে দেওয়ার আগেই।"
+  },
+  "6:24": {
+    "reflectionEn": "Look, the verse says, at how they lied against themselves. They had just sworn that they never set up partners beside Allah. The One they swore to was not deceived for a moment, and no other person was harmed by it. The whole weight of that lie came down on the people who told it. And the gods they had made up, the ones they had counted on to speak for them, were nowhere to be found. I am told to look at this now, while I still have time. Most of my own untruths are small, and the first person to believe them is often me. It was not really my fault. I will change soon. Who is hurt most when I go on believing that?",
+    "reflectionBn": "আয়াতটি বলছে, তাকিয়ে দেখো, নিজেদেরই বিরুদ্ধে তারা কেমন মিথ্যা বলল। একটু আগেই তারা কসম খেয়েছে, আল্লাহর সঙ্গে কখনো শরিক করেনি। যাঁর সামনে কসম, তিনি এক মুহূর্তের জন্যও ধোঁকা খাননি। অন্য কারও ক্ষতিও তাতে হয়নি। মিথ্যার পুরো বোঝাটা এসে পড়েছে যারা বলেছে তাদেরই ঘাড়ে। আর যে মনগড়া উপাস্যরা তাদের হয়ে কথা বলবে বলে ভরসা ছিল, তাদের কোথাও খুঁজে পাওয়া গেল না। আমাকে এ দৃশ্য দেখতে বলা হচ্ছে এখনই, হাতে সময় থাকতে। আমার নিজের মিথ্যাগুলো বেশির ভাগই ছোট, আর সেগুলো সবার আগে বিশ্বাস করি প্রায়ই আমি নিজে। দোষটা আসলে আমার ছিল না। শিগগিরই বদলে যাব। এসব বিশ্বাস করে চললে সবচেয়ে বেশি ক্ষতি কার?",
+    "pointsEn": [
+      "What have I been telling myself about my prayer, my anger or my debts that I would not dare to say to Allah?",
+      "Which excuse have I repeated so often that I no longer notice it is not true?",
+      "What am I quietly counting on to save me that Allah never promised would?",
+      "When I last told a small lie to protect myself, what did it actually cost me?",
+      "Who in my life is allowed to tell me the truth about myself, and do I make it easy for them?"
+    ],
+    "pointsBn": [
+      "নিজের নামাজ, রাগ বা দেনা নিয়ে মনকে আমি এমন কী বুঝ দিয়ে রেখেছি, যা আল্লাহর সামনে বলার সাহস আমার হবে না?",
+      "কোন অজুহাতটা এতবার বলেছি যে, সেটা যে সত্য নয় তা আর খেয়ালই হয় না?",
+      "মনে মনে কিসের ভরসায় বসে আছি যে সেটা আমাকে বাঁচাবে, অথচ আল্লাহ তেমন কোনো কথা দেননি?",
+      "শেষবার নিজেকে বাঁচাতে যে ছোট মিথ্যাটা বলেছিলাম, তার দাম আসলে কীভাবে দিতে হয়েছে?",
+      "আমার সম্পর্কে সত্য কথাটা আমাকে বলার সুযোগ কার আছে? আমি কি তার জন্য কাজটা সহজ করে রাখি?"
+    ],
+    "lessonEn": "A lie told to escape the truth lands on the one who tells it, so be honest with Allah and with yourself while honesty can still change something.",
+    "lessonBn": "সত্য এড়াতে যে মিথ্যা বলা হয়, তা এসে পড়ে যে বলে তারই উপর। তাই আল্লাহর কাছে আর নিজের কাছে সৎ হোন এখনই, যখন সততা কিছু বদলাতে পারে।"
   }
 };
 
