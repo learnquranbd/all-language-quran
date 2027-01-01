@@ -72743,6 +72743,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Come down to the people who already walk beside you: soften your manner and your voice with them first, and do not let your care for others leave them only what is left over.",
     "lessonBn": "যারা আগে থেকেই আপনার পাশে হাঁটছে, তাদের কাছে নেমে আসুন। আচরণ আর গলার সুর আগে তাদের সঙ্গেই নরম করুন, অন্যদের যত্ন নিতে গিয়ে তাদের ভাগে যেন শুধু অবশিষ্টটুকু না পড়ে।"
+  },
+  "2:118": {
+    "reflectionEn": "Some people who do not know ask why Allah does not speak to them Himself, or why no sign comes. Allah answers that others asked the same before them, and that their hearts are alike. Then He says the signs have already been made clear, for people who are certain. Nothing new is promised. The reply points back to what is already there. I may never have made that demand aloud, yet I know its quieter form: I will change when something happens, when I feel it, when it is made plain to me. Often it has been plain for years. So I ask Allah for a heart that recognises what He has shown, and for the honesty to stop calling my delay a search.",
+    "reflectionBn": "কিছু মানুষ, যারা জানে না, বলে বসল: আল্লাহ নিজে আমাদের সঙ্গে কথা বলেন না কেন, কিংবা কোনো নিদর্শন আসে না কেন? আল্লাহ জানিয়ে দিলেন, এদের আগেও লোকে ঠিক এ কথাই বলেছে, এদের সবার অন্তর একই রকম। তারপর বললেন, যারা দৃঢ় বিশ্বাস রাখে তাদের জন্য নিদর্শন আগেই স্পষ্ট করে দেওয়া হয়েছে। নতুন কিছুর প্রতিশ্রুতি নেই, জবাবটা ফিরিয়ে নেয় যা সামনে আছে তার দিকে। এমন দাবি আমি হয়তো মুখে কখনো করিনি। কিন্তু তার নিচু গলার রূপটা চিনি: কিছু একটা ঘটলে বদলাব, মন টানলে বদলাব, আরও পরিষ্কার হলে বদলাব। অথচ বিষয়টা হয়তো বহু বছর ধরেই পরিষ্কার। তাই আল্লাহর কাছে এমন অন্তর চাই, যা তাঁর দেখানো জিনিস চিনতে পারে। আর চাই সেই সততা, যাতে নিজের গড়িমসিকে আর সত্যের খোঁজ বলে না চালাই।",
+    "pointsEn": [
+      "What am I waiting for a sign about, when I already know what Allah has asked of me?",
+      "When I ask a question about my religion, do I want to act on the answer, or to put off acting?",
+      "If Allah gave me exactly the sign I have in mind, what would I do differently the next morning?",
+      "Whose way of answering Allah is my heart growing to resemble?",
+      "Which verse have I understood for years and still not lived by?"
+    ],
+    "pointsBn": [
+      "আল্লাহ আমার কাছে কী চান তা জানা থাকার পরও কোন ব্যাপারে আমি নিদর্শনের অপেক্ষায় বসে আছি?",
+      "দ্বীনের কোনো বিষয়ে যখন প্রশ্ন করি, উত্তর পেলে কি আমল করতে চাই, নাকি আমলটা পিছিয়ে দিতে চাই?",
+      "মনে মনে যে নিদর্শন চাইছি, আল্লাহ যদি হুবহু সেটাই দেন, পরদিন সকালে আমি কী বদলাব?",
+      "আল্লাহর ডাকে সাড়া দেওয়ার বেলায় আমার অন্তর দিন দিন কাদের মতো হয়ে উঠছে?",
+      "কোন আয়াতটা বহু বছর ধরে বুঝি, অথচ আজও সেই মতো চলি না?"
+    ],
+    "lessonEn": "Before asking for another sign, act on what Allah has already made clear to you, and ask Him for a heart that is certain rather than one that keeps setting conditions.",
+    "lessonBn": "আরেকটা নিদর্শন চাওয়ার আগে আল্লাহ যা স্পষ্ট করে দিয়েছেন তার উপর আমল করুন, আর তাঁর কাছে চান দৃঢ় বিশ্বাসের অন্তর, শর্ত জুড়ে দেওয়া অন্তর নয়।"
   }
 };
 

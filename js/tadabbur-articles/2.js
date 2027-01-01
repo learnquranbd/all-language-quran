@@ -12251,6 +12251,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:118": {
+    "sections": [
+      {
+        "h": {
+          "en": "Those Who Do Not Know, Again",
+          "bn": "আবার সেই না-জানা মানুষেরা"
+        },
+        "p": [
+          {
+            "en": "Wa qala alladhina la ya'lamuna: and those who do not know said. The surah has used this description once already, in 2:113, where those who do not know repeat what Jews and Christians were saying of each other. Here they have their own demand: why does Allah not speak to us, or a sign come to us? Just before it, 2:117 has said that when Allah decrees a matter He only says to it, Be, and it is.",
+            "bn": "ওয়া কালাল্লাযীনা লা ইয়ালামূনা: আর যারা জানে না তারা বলল। এ পরিচয় সূরায় একবার আগেই এসেছে, ২:১১৩ আয়াতে। সেখানে ইহুদি ও খ্রিস্টানরা একে অন্যের সম্পর্কে যা বলছিল, যারা জানে না তারাও সে কথাই আওড়েছিল। এখানে তাদের নিজেদের একটা দাবি আছে: আল্লাহ আমাদের সঙ্গে কথা বলেন না কেন, কিংবা আমাদের কাছে কোনো নিদর্শন আসে না কেন? ঠিক আগে ২:১১৭ বলেছে, আল্লাহ কোনো বিষয়ের ফয়সালা করলে শুধু বলেন 'হও', আর তা হয়ে যায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an notices that the two halves of the demand are not treated alike. The first, that Allah Himself should speak to them, is passed over as unworthy of a reply. The second is answered: not one sign but many have already been given. Then 2:119 turns to the Prophet ﷺ and tells him where his task ends.",
+            "bn": "মাআরিফুল কুরআন খেয়াল করে, দাবির দুই অংশের সঙ্গে একই আচরণ করা হয়নি। প্রথম অংশ, আল্লাহ নিজে তাদের সঙ্গে কথা বলুন, জবাবের যোগ্যই নয়, তাই সেটা এড়িয়ে যাওয়া হয়েছে। দ্বিতীয় অংশের জবাব এসেছে: নিদর্শন একটা নয়, বহু আগেই দেওয়া হয়ে গেছে। এরপর ২:১১৯ ফেরে নবী ﷺ-এর দিকে। বলে দেয় তাঁর দায়িত্ব কোথায় শেষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lawla, a Word That Presses",
+          "bn": "লাওলা, যে শব্দ চাপ দেয়"
+        },
+        "p": [
+          {
+            "en": "Lawla here means halla, why not. At-Tabari, al-Qurtubi and al-Baghawi all gloss it so, and al-Qurtubi calls it tahdid, urging. What did they want Him to say? For al-Qurtubi the sense is: why does Allah not speak to us of the prophethood of Muhammad ﷺ, so that we know he is a prophet and believe in him? Al-Baghawi adds that they wanted it openly, before their eyes, and the Muyassar that they wanted it directly. As-Sa'di hears them asking to be spoken to as the messengers were.",
+            "bn": "লাওলা এখানে 'হাল্লা' অর্থে, মানে 'কেন নয়'। তাবারী, কুরতুবী ও বাগাভী তিনজনই এ অর্থ করেন, আর কুরতুবী একে বলেন তাহদীদ, অর্থাৎ তাগাদা। তারা ঠিক কী শুনতে চেয়েছিল? কুরতুবীর মতে কথাটার মানে: আল্লাহ কেন আমাদের মুহাম্মাদ ﷺ-এর নবুওয়াতের কথা বলে দেন না, তাহলে তো জানতাম তিনি নবী, তাঁর উপর ঈমান আনতাম? বাগাভী যোগ করেন, তারা চেয়েছিল প্রকাশ্যে, চোখের সামনে। মুয়াসসার বলে, সরাসরি। সা'দীর কাছে দাবিটা হলো, রাসূলদের সঙ্গে যেভাবে কথা বলা হয়েছে, তাদের সঙ্গেও সেভাবে বলা হোক।"
+          },
+          {
+            "en": "The sign divides the commentators more. An ayah is a mark, at-Tabari recalls, but a mark of what? Al-Qurtubi, al-Baghawi and the Muyassar take it as proof that the Prophet ﷺ was truthful. At-Tabari, in his closing paraphrase, has the speakers ask for a mark by which they would know the truth of what they themselves were upon, given as they asked and wished. And Allah, he says, grants no miracle except to a person truthful in his claim, who calls to Him and to His oneness.",
+            "bn": "নিদর্শনের প্রশ্নে তাফসীরকারদের ফারাক আরও বেশি। তাবারী মনে করিয়ে দেন, আয়াত মানে চিহ্ন। কিন্তু কিসের চিহ্ন? কুরতুবী, বাগাভী ও মুয়াসসারের কাছে তা নবী ﷺ-এর সত্যবাদিতার প্রমাণ। তাবারী শেষে আয়াতের যে ভাবার্থ দেন, তাতে তারা চাইছে এমন এক চিহ্ন, যা দেখে তারা বুঝবে যে তারা নিজেরা যে পথে আছে সেটাই সত্য, আর তা আসতে হবে তাদের ইচ্ছামতো। তাবারীর কথা হলো, আল্লাহ মুজিযা দেন কেবল তাকে, যে নিজের দাবিতে সত্যবাদী এবং আল্লাহ ও তাঁর তাওহীদের দিকে ডাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Christians, Jews, or Arab Idolaters?",
+          "bn": "খ্রিস্টান, ইহুদি, নাকি আরবের মুশরিক?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lists three answers. Mujahid said the Christians. A report from Ibn 'Abbas (RA) points to Jews who lived in the Prophet's ﷺ time. Qatadah and ar-Rabi' said the disbelievers of the Arabs, and as-Suddi said simply the Arabs. Al-Qurtubi and al-Baghawi set out the same three sides and add no choice of their own, though al-Qurtubi mentions at-Tabari's.",
+            "bn": "তাবারী তিনটি উত্তর সাজিয়ে দেন। মুজাহিদ বলেছেন, খ্রিস্টানরা। ইবন আব্বাস (রাঃ) থেকে আসা একটি বর্ণনা ইঙ্গিত করে নবী ﷺ-এর যুগের ইহুদিদের দিকে। কাতাদা ও রাবী বলেছেন, আরবের কাফিররা। সুদ্দী শুধু বলেছেন, আরবরা। কুরতুবী ও বাগাভী এই তিন পক্ষই তুলে ধরেন, নিজেদের কোনো পছন্দ জানান না। কুরতুবী কেবল তাবারীর পছন্দটা উল্লেখ করেন।"
+          },
+          {
+            "en": "At-Tabari prefers the first answer, the Christians and no others. His ground is context: the passage is reporting what they said of Allah and their claim that He had a son. As for the Arabs, he says, that view has no report to establish it and no proof in the plain wording of the Book. Yet over the very same phrase in 2:113 he refused to choose, as the reflection on 2:113 and 2:114 tells. Here he finds a context that decides.",
+            "bn": "তাবারী প্রথম উত্তরটিই বেছে নেন: খ্রিস্টানরা, অন্য কেউ নয়। তাঁর ভিত্তি প্রসঙ্গ। কথা চলছে তারা আল্লাহ সম্পর্কে কী বলেছে তা নিয়ে, আর তাঁর সন্তান আছে বলে তাদের দাবি নিয়ে। আরবদের মতটি সম্পর্কে তাঁর বক্তব্য, এর পক্ষে প্রতিষ্ঠিত কোনো বর্ণনা নেই, কিতাবের সোজা শব্দেও কোনো প্রমাণ নেই। অথচ ২:১১৩ আয়াতে হুবহু একই শব্দবন্ধে তিনি কাউকে বেছে নেননি। সে কথা আছে ২:১১৩ ও ২:১১৪ আয়াতের আলোচনায়। এখানে তাঁর চোখে প্রসঙ্গই ফয়সালা করে দেয়।"
+          },
+          {
+            "en": "Ibn Kathir quotes that choice and answers it briefly: wa fi dhalika nazar, there is room to question it. He then brings verses in support of the view that the speakers were the idolaters of the Arabs. Others decline to settle on one group. The Muyassar and as-Sa'di both say the ignorant among the People of the Book and others besides them, and Ma'arif al-Qur'an names Jews, Christians and idolaters together. The disagreement is left standing here.",
+            "bn": "ইবন কাসীর এ পছন্দের কথা উদ্ধৃত করে ছোট্ট এক জবাব দেন: ওয়া ফী যালিকা নাযার, এতে ভেবে দেখার অবকাশ আছে। এরপর তিনি আয়াত আনেন এ মতের সমর্থনে যে কথাটা বলেছিল আরবের মুশরিকরা। অন্যরা একটিমাত্র দলে থামেন না। মুয়াসসার ও সা'দী দুজনেরই কথা, আহলে কিতাব ও অন্যদের মধ্যে যারা অজ্ঞ তারা। মাআরিফুল কুরআন ইহুদি, খ্রিস্টান ও মুশরিক সবার নাম একসঙ্গে নেয়। মতভেদটা এখানে যেমন আছে তেমনই রাখা হলো।"
+          },
+          {
+            "en": "One report gives a name. Ibn Ishaq relates from Ibn 'Abbas (RA), through a transmitter unsure whether he had it from 'Ikrimah or from Sa'id ibn Jubayr, that Rafi' ibn Huraymila said to the Prophet ﷺ: \"O Muhammad, if you are a messenger from Allah as you say, then tell Allah to speak to us, so that we hear His speech.\" (our translation) The verse, it says, came down about that. At-Tabari and Ibn Kathir both carry it, and neither grades it. It stands here as the basis of the second answer, not as a settled occasion.",
+            "bn": "একটি বর্ণনায় নাম পাওয়া যায়। ইবন ইসহাক তা ইবন আব্বাস (রাঃ) থেকে এনেছেন। মাঝের এক বর্ণনাকারী নিশ্চিত নন, কথাটা তিনি ইকরিমার কাছে পেয়েছেন, নাকি সাঈদ ইবন জুবাইরের কাছে। বর্ণনাটি হলো, রাফি ইবন হুরাইমিলা নবী ﷺ-কে বলল: \"হে মুহাম্মাদ, আপনি যেমন বলেন, সত্যিই যদি আল্লাহর রাসূল হন, তবে আল্লাহকে বলুন আমাদের সঙ্গে কথা বলতে, যাতে আমরা তাঁর কথা শুনতে পাই।\" (আমাদের অনুবাদ) বর্ণনায় আছে, এ নিয়েই আল্লাহ আয়াতটি নাযিল করেন। তাবারী ও ইবন কাসীর দুজনেই তা এনেছেন, কেউই মান বলেননি। এখানে তা রইল দ্বিতীয় উত্তরের ভিত্তি হিসেবে, চূড়ান্ত শানে নুযূল হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Reading Has Its Own Forerunners",
+          "bn": "যেমন উত্তর, তেমন পূর্বসূরি"
+        },
+        "p": [
+          {
+            "en": "Kadhalika qala alladhina min qablihim: so too said those before them. Before whom? That depends on the answer just given, and al-Qurtubi lays out the pairs. If those who do not know are the Arab disbelievers, those before them are the Jews and the Christians. If they are the Jews and the Christians, those before them are the earlier nations. If they are the Christians, those before them are the Jews. The second half of the verse moves with the first.",
+            "bn": "কাযালিকা কালাল্লাযীনা মিন কাবলিহিম: এদের আগের লোকেরাও এভাবেই বলেছিল। কাদের আগের? তা নির্ভর করে একটু আগের উত্তরের উপর। কুরতুবী জোড়াগুলো মিলিয়ে দেন। যারা জানে না তারা যদি আরবের কাফির হয়, তবে আগের লোকেরা ইহুদি ও খ্রিস্টান। তারা যদি ইহুদি ও খ্রিস্টান হয়, তবে আগের লোকেরা হলো অতীতের জাতিগুলো। আর তারা যদি খ্রিস্টান হয়, তবে আগের লোকেরা ইহুদি। আয়াতের প্রথম ভাগের অর্থ বদলালে দ্বিতীয় ভাগেরও বদলায়।"
+          },
+          {
+            "en": "Mujahid, who said the Christians, says the Jews came before them. As-Suddi and ar-Rabi', who said the Arabs, name the Jews and the Christians, and Qatadah adds others besides. At-Tabari goes with Mujahid: he points to those who asked Musa (AS) to show them their Lord openly and to let them hear His speech. For al-Baghawi they are simply the disbelievers of past nations.",
+            "bn": "মুজাহিদ বলেছিলেন খ্রিস্টানরা, তাই তাঁর কাছে আগের লোকেরা ইহুদি। সুদ্দী ও রাবী বলেছিলেন আরবরা, তাই তাঁরা নাম নেন ইহুদি ও খ্রিস্টানদের। কাতাদা তাদের সঙ্গে অন্যদেরও যোগ করেন। তাবারী মুজাহিদের সঙ্গে থাকেন। তিনি দেখান তাদের, যারা মূসা (আঃ)-এর কাছে চেয়েছিল তাদের রবকে প্রকাশ্যে দেখতে আর তাঁর কথা শুনতে। বাগাভীর কাছে এরা স্রেফ বিগত জাতিগুলোর কাফির।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Springs, Angels and Opened Pages",
+          "bn": "ঝরনা, ফেরেশতা আর খোলা পাতা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's case rests on how often the Qur'an reports such demands from the Arab idolaters. In 6:124 they will not believe until they are given what Allah's messengers were given. In 17:90 to 17:93 they want a spring, a garden, the sky in pieces, Allah and the angels before them, and a book to read. In 25:21 they ask why angels are not sent down, or why they do not see their Lord. In 74:52 every man wants pages spread open for himself.",
+            "bn": "আরবের মুশরিকদের মুখে এমন দাবি কুরআন বারবার শুনিয়েছে, ইবন কাসীরের যুক্তি দাঁড়িয়ে আছে এর উপর। ৬:১২৪ আয়াতে তারা বলে, আল্লাহর রাসূলদের যা দেওয়া হয়েছে তা না পেলে ঈমান আনবে না। ১৭:৯০ থেকে ১৭:৯৩ আয়াতে তারা চায় ঝরনা, বাগান, টুকরো টুকরো আকাশ, সামনে হাজির আল্লাহ ও ফেরেশতা, আর পড়ার মতো এক কিতাব। ২৫:২১ আয়াতে তাদের প্রশ্ন, ফেরেশতা নামানো হয় না কেন, কিংবা আমরা আমাদের রবকে দেখি না কেন? ৭৪:৫২ আয়াতে প্রত্যেকে চায় নিজের জন্য খোলা পাতা।"
+          },
+          {
+            "en": "For the older askers he brings 4:153 and 2:55, where Musa (AS) hears the demand to see Allah openly. As-Sa'di quotes the same two verses, but as examples of what these speakers say, beside 17:90 and the call in 25:7 and 25:8 for an angel, a treasure or a garden. This page adds 6:37, where people again ask why no sign has been sent down. Allah is able to send one, the answer runs, but most of them do not know: the same lawla, the same not knowing.",
+            "bn": "আরও আগের দাবিদারদের জন্য তিনি আনেন ৪:১৫৩ ও ২:৫৫, যেখানে মূসা (আঃ)-কে শুনতে হয়েছে আল্লাহকে প্রকাশ্যে দেখার দাবি। সা'দীও এ দুটি আয়াত আনেন, তবে এই বক্তাদেরই কথার নমুনা হিসেবে। সঙ্গে রাখেন ১৭:৯০, আর ২৫:৭ ও ২৫:৮ আয়াতের সেই আবদার: ফেরেশতা চাই, ধনভান্ডার চাই, বাগান চাই। এ পাতা নিজে থেকে যোগ করছে ৬:৩৭। সেখানেও মানুষ জিজ্ঞেস করে, কোনো নিদর্শন নামানো হয়নি কেন? জবাব আসে, আল্লাহ তা নামাতে সক্ষম, কিন্তু তাদের বেশির ভাগই জানে না। সেই একই লাওলা, সেই একই না-জানা।"
+          },
+          {
+            "en": "As-Sa'di then names what was wrong with the asking. These were ayat al-iqtirah, signs the askers proposed out of their own minds. It was their habit with their messengers, he says, to seek signs of ta'annut, meant to make things hard, and not signs of istirshad, sought for guidance. Someone who asks because they want to know is not the person described here, and the reflection on 2:108 draws that line at more length.",
+            "bn": "চাওয়ার মধ্যে দোষটা কোথায় ছিল, সা'দী এরপর তা বলে দেন। এগুলো ছিল আয়াতুল ইকতিরাহ, মানে দাবিদারদের নিজেদের মাথা থেকে বানানো ফরমায়েশি নিদর্শন। তাঁর কথায়, রাসূলদের সঙ্গে এটাই ছিল তাদের অভ্যাস। তারা চাইত তাআন্নুতের নিদর্শন, যার উদ্দেশ্য কঠিন করে তোলা। ইসতিরশাদের নিদর্শন, মানে পথ পাওয়ার জন্য চাওয়া নিদর্শন, তারা চাইত না। যে জানতে চায় বলেই প্রশ্ন করে, তার কথা এখানে বলা হয়নি। এ ফারাক আরও বিস্তারে আছে ২:১০৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Words Because of Same Hearts",
+          "bn": "অন্তর এক, তাই কথাও এক"
+        },
+        "p": [
+          {
+            "en": "Tashabahat qulubuhum: their hearts are alike. At-Tabari reads this as the cause of what came just before: these people said what the others said because their hearts resemble each other. They may differ in what they hold, he adds, and still be alike in heart, in disbelief, in little knowledge of Allah's greatness and in boldness toward His prophets. The Muyassar also gives the likeness of hearts as the reason.",
+            "bn": "তাশাবাহাত কুলূবুহুম: তাদের অন্তরগুলো একই রকম। তাবারী অন্তরের মিলকে দেখেন কথার মিলের কারণ হিসেবে। এদের কথা ওদের কথার মতো, কারণ এদের অন্তর ওদের অন্তরের মতো। তিনি আরও বলেন, বিশ্বাসে তারা আলাদা হতে পারে, তবু অন্তরে এক: কুফরিতে, আল্লাহর মহত্ত্ব কম জানায়, আর তাঁর নবীদের সঙ্গে দুঃসাহস দেখানোয়। মুয়াসসারও কারণ হিসেবে অন্তরের মিলের কথাই বলে।"
+          },
+          {
+            "en": "Alike in what, exactly? Al-Qurtubi gives one view without a name: in making things difficult, in proposing demands and in leaving faith; and from al-Farra': in agreeing on disbelief. Al-Baghawi: in disbelief, hardness and asking for the impossible. Ibn Kathir: in disbelief, stubbornness and insolence, and he sets 51:52 and 51:53 beside it, where messenger after messenger is called a magician or a madman. Whose hearts? Mujahid says the Christians' and the Jews'; Qatadah and ar-Rabi' say the Arabs', the Jews', the Christians' and others'.",
+            "bn": "ঠিক কিসে মিল? কুরতুবী নাম না বলে একটি মত দেন: ব্যাপার কঠিন করে তোলায়, ফরমায়েশ করায় আর ঈমান ছেড়ে দেওয়ায়। আর ফাররা থেকে আনেন: কুফরিতে একমত হওয়ায়। বাগাভী বলেন, কুফরিতে, অন্তরের কঠোরতায় আর অসম্ভব চাওয়ায়। ইবন কাসীর বলেন, কুফরি, জেদ ও অবাধ্যতায়। পাশে রাখেন ৫১:৫২ ও ৫১:৫৩, যেখানে একের পর এক রাসূলকে বলা হয়েছে জাদুকর কিংবা পাগল। কাদের অন্তর? মুজাহিদ বলেন, খ্রিস্টান ও ইহুদিদের। কাতাদা ও রাবী বলেন, আরব, ইহুদি, খ্রিস্টান ও অন্যদের।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: people who made this demand in the Prophet's ﷺ time and people who made it before them. It licenses nothing against any living person or community, whether Jewish, Christian, Arab or any other. The commentators themselves did not agree on who was meant, which is reason enough not to point at anyone. And the likeness of hearts is something Allah declares here. None of us can look inside a neighbour's chest and announce whom that heart resembles.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যাদের কথা বলে, শুধু তাদের কথাই বলে: নবী ﷺ-এর যুগে যারা এ দাবি করেছিল, আর তাদের আগে যারা করেছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না, সে ইহুদি হোক, খ্রিস্টান হোক, আরব হোক বা অন্য কেউ। কাদের কথা বলা হয়েছে, তা নিয়ে তাফসীরকারেরাই একমত নন। কারও দিকে আঙুল না তোলার জন্য এটুকুই যথেষ্ট কারণ। আর অন্তরের মিলের খবর এখানে দিচ্ছেন আল্লাহ। প্রতিবেশীর বুকের ভেতর তাকিয়ে তার অন্তর কার মতো, সে ঘোষণা আমরা কেউ দিতে পারি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clear Already, for the Certain",
+          "bn": "দৃঢ় বিশ্বাসীর কাছে আগেই স্পষ্ট"
+        },
+        "p": [
+          {
+            "en": "Qad bayyanna al-ayati li-qawmin yuqinun: We have made the signs clear for people who are certain. Ibn Kathir explains that the proofs of the messengers' truthfulness have been laid out so fully that no further question and no addition is needed, for whoever is certain, affirms, follows the messengers and understands what they brought from Allah. The demand was for a sign still to come; the reply is that the signs are already clear.",
+            "bn": "কাদ বাইয়্যান্নাল আয়াতি লিকাওমিই ইউকিনূন: যারা দৃঢ় বিশ্বাস রাখে, তাদের জন্য আমি নিদর্শন স্পষ্ট করে দিয়েছি। ইবন কাসীর বলেন, রাসূলদের সত্যতার প্রমাণ এমনভাবে খুলে দেওয়া হয়েছে যে আর কোনো প্রশ্ন বা বাড়তি কিছুর দরকার নেই। তবে তা তার জন্য, যে দৃঢ় বিশ্বাস রাখে, সত্য বলে মানে, রাসূলদের অনুসরণ করে, আর তাঁরা আল্লাহর কাছ থেকে যা এনেছেন তা বোঝে। দাবি ছিল এমন নিদর্শনের, যা এখনো আসেনি। জবাব বলছে, নিদর্শন আগেই স্পষ্ট হয়ে আছে।"
+          },
+          {
+            "en": "What is certainty doing here? At-Tabari says these people are singled out because they verify matters and want to know things as they really are, with certainty. What Allah made clear removes their doubt, since a report from Him leaves its hearer no excuse for doubting it. For as-Sa'di, everyone who is certain has come to know, from Allah's dazzling signs and evident proofs, enough for certainty to arrive and every doubt to be driven off. In this page's words, for at-Tabari certainty is how these people look; for as-Sa'di it is what the looking gave them.",
+            "bn": "দৃঢ় বিশ্বাসের কথা এখানে কেন? তাবারী বলেন, এদের আলাদা করে বলা হয়েছে কারণ এরা সবকিছু যাচাই করে নেয়, আর জিনিসের আসল সত্যটা নিশ্চিতভাবে জানতে চায়। আল্লাহ যা স্পষ্ট করেছেন তা এদের সন্দেহ দূর করে। কারণ তাঁর দেওয়া খবরে সন্দেহ করার কোনো ওজর শ্রোতার থাকে না। সা'দীর কথায়, যার অন্তরে দৃঢ় বিশ্বাস আছে, সে আল্লাহর উজ্জ্বল নিদর্শন আর প্রকাশ্য দলিল থেকে এতটা জেনেছে যে বিশ্বাস পাকা হয়েছে, সব সন্দেহ সরে গেছে। এ পাতার ভাষায়, তাবারীর কাছে এ দৃঢ়তা তাদের দেখার ধরন, আর সা'দীর কাছে তা সেই দেখার ফল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an raises a question: some of the People of the Book were learned, so why are they called ignorant? Because, it answers, so many clear signs had been given, and to persist in denial after them is the conduct of the ignorant. Ibn Kathir closes with 10:96 and 10:97, on those who would not believe though every sign came to them. Who they are is known to Allah, as the reflection on 10:97 says, and no reader may name them.",
+            "bn": "মাআরিফুল কুরআন একটা প্রশ্ন তোলে: আহলে কিতাবের কেউ কেউ তো আলিম ছিলেন, তবু তাঁদের অজ্ঞ বলা হলো কেন? উত্তর হলো, এত স্পষ্ট নিদর্শন আসার পরও অস্বীকার আঁকড়ে থাকা অজ্ঞদেরই আচরণ। ইবন কাসীর শেষ করেন ১০:৯৬ ও ১০:৯৭ দিয়ে, যেখানে এমন লোকের কথা আছে, সব নিদর্শন এলেও যারা ঈমান আনবে না। তারা কারা, তা আল্লাহই জানেন। ১০:৯৭ আয়াতের আলোচনায় সে কথা আছে। কোনো পাঠক তাদের নাম ঠিক করে দিতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom My Heart Takes After",
+          "bn": "আমার অন্তর কাদের মতো"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. A general narration touches its subject. In Sahih al-Bukhari (7443), from 'Adi ibn Hatim (RA), the Prophet ﷺ told his listeners that each of them will be spoken to by his Lord, with no interpreter in between; its wording is in the reflection on 7:7. Some asked for Allah's speech as a condition for believing. The narration says that the conversation is coming for every one of us, and what we can still choose is what we will have done before it begins.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। তবে সাধারণ একটি বর্ণনা বিষয়টাকে ছুঁয়ে যায়। সহীহ বুখারীতে (৭৪৪৩) তা এসেছে আদী ইবন হাতিম (রাঃ) থেকে। নবী ﷺ শ্রোতাদের জানান, তাদের প্রত্যেকের সঙ্গে তার রব কথা বলবেন, মাঝখানে কোনো দোভাষী থাকবে না। হাদীসের ভাষ্য আছে ৭:৭ আয়াতের আলোচনায়। কিছু লোক আল্লাহর কথা শুনতে চেয়েছিল ঈমান আনার শর্ত হিসেবে। হাদীসটি বলছে, সেই কথা আমাদের প্রত্যেকের সঙ্গেই হবে। তার আগে আমরা কী করে রাখব, এখনো শুধু সেটুকু বেছে নেওয়ার সুযোগ আছে।"
+          },
+          {
+            "en": "Few of us would say that we will not believe until Allah speaks to us. But we say smaller things. I will start praying properly when something moves me. I will return that money once I get a sign. Often the matter was clear on the day it was first read or heard, and what we are really asking for is more time. So the verse hands me a question: is there something already made clear to me that I am waiting to be told again?",
+            "bn": "আল্লাহ আমাদের সঙ্গে কথা না বললে ঈমান আনব না, এমন কথা আমাদের প্রায় কেউই বলবে না। কিন্তু ছোট ছোট কথা আমরা ঠিকই বলি। মনটা একটু নরম হোক, তারপর ঠিকমতো নামাজ ধরব। একটা ইশারা পেলেই ওই টাকাটা ফেরত দেব। অথচ বিষয়টা হয়তো প্রথম যেদিন পড়েছি বা শুনেছি, সেদিনই পরিষ্কার ছিল। আমরা আসলে চাইছি আরেকটু সময়। আয়াতটি তাই আমার হাতে একটা প্রশ্ন তুলে দেয়: আমার কাছে আগেই স্পষ্ট হয়ে গেছে এমন কিছু কি আছে, যা আবার শোনার অপেক্ষায় আমি বসে আছি?"
+          },
+          {
+            "en": "It leaves a second thought, and this one is the page's own. If hearts can resemble each other across centuries in refusing, they can resemble each other in accepting too. 2:4 praises people who are certain of the Hereafter, using the verb that closes this verse, yuqinun. Whoever takes one clear command today and acts on it has taken a step toward a heart like theirs. Ask Allah for that likeness, and for a certainty that shows in what you do next.",
+            "bn": "আরেকটা ভাবনা থেকে যায়, সেটা এ পাতার নিজের। শত শত বছরের ব্যবধানেও অন্তর যদি প্রত্যাখ্যানে একে অন্যের মতো হতে পারে, তবে মেনে নেওয়াতেও পারে। ২:৪ আয়াত প্রশংসা করে সেই মানুষদের, আখিরাতে যাদের দৃঢ় বিশ্বাস। সেখানেও সেই ক্রিয়া, যা দিয়ে এ আয়াত শেষ হয়েছে: ইউকিনূন। আজ যে একটা স্পষ্ট হুকুম হাতে নিয়ে সে অনুযায়ী আমল করে, সে তাঁদের মতো অন্তরের দিকে এক পা এগোল। আল্লাহর কাছে সেই মিলটুকু চান। আর চান এমন দৃঢ় বিশ্বাস, যা আপনার পরের কাজেই ধরা পড়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:119": {
     "sections": [
       {
