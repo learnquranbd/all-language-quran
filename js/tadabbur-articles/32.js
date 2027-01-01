@@ -1783,6 +1783,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "32:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Taste Comes First",
+          "bn": "আগে আসে একটু স্বাদ"
+        },
+        "p": [
+          {
+            "en": "Wa-la-nudhiqannahum mina l-'adhabi l-adna duna l-'adhabi l-akbari la'allahum yarji'un: and We will surely let them taste the nearer punishment, short of the greater punishment, that perhaps they will return. In 32:20 the defiantly disobedient were in the Fire, sent back each time they wished to leave it, and told to taste the punishment they used to deny. This verse keeps the word taste and carries it back to an earlier time. Before that Day there is another tasting, and it comes with a hope attached.",
+            "bn": "ওয়া লানুযীকান্নাহুম মিনাল আযাবিল আদনা দূনাল আযাবিল আকবারি লাআল্লাহুম ইয়ারজিঊন: বড় শাস্তির আগে আমি অবশ্যই তাদের কাছের শাস্তির স্বাদ দেব, যাতে তারা ফিরে আসে। ৩২:২০ আয়াতে অবাধ্যরা ছিল আগুনের ভেতর। যতবার বের হতে চাইছিল, ততবার ফেরত যাচ্ছিল। তাদের বলা হচ্ছিল, যে শাস্তিকে মিথ্যা বলতে, এখন তার স্বাদ নাও। এ আয়াতেও সেই স্বাদের কথা, তবে সময়টা আরও আগের। ওই দিনের আগে আরেক রকম স্বাদ আছে, আর তার সঙ্গে জুড়ে আছে এক আশা।"
+          },
+          {
+            "en": "Who are they? At-Tabari calls them these defiantly disobedient people who denied Allah's threat, and al-Muyassar and as-Sa'di describe them in almost the same words. The pronoun reaches back to the people of 32:20, so the verse is not addressed to everyone who has ever been ill or poor. Some of the early explanations speak more widely, of how Allah tries His servants, and that difference will matter further on. The reflection on 32:22 picks up the passage from there; this one stays with the nearer punishment and with what it is for.",
+            "bn": "এই 'তারা' কারা? তাবারীর কথায়, এরা সেই অবাধ্য লোক, যারা আল্লাহর সতর্কবাণীকে মিথ্যা বলেছিল। মুয়াসসার আর সা'দীর বর্ণনাও প্রায় একই। সর্বনামটা ফিরে যায় ৩২:২০ আয়াতের মানুষগুলোর দিকে। তাই জীবনে যে-ই কখনো অসুস্থ হয়েছে বা অভাবে পড়েছে, আয়াতটি তাকে নিয়ে নয়। প্রথম যুগের কিছু ব্যাখ্যা অবশ্য আরও ছড়ানো; সেখানে আছে আল্লাহ তাঁর বান্দাদের কীভাবে পরীক্ষা করেন। এই তফাত সামনে কাজে লাগবে। ৩২:২২ আয়াতের আলোচনা এর পরের অংশ নিয়ে। এখানে কথা হবে কাছের শাস্তি আর তার উদ্দেশ্য নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near Measured Against Great",
+          "bn": "একটি কাছের, অন্যটি বড়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an takes adna here in the sense of nearer. On that reading the two adjectives do not mirror each other: one says how close a thing is, the other how large. At-Tabari reports from 'Abdullah (RA), Mujahid, Qatada and Ibn Zayd that the greater punishment belongs to the Day of Resurrection and the Hereafter. Al-Qurtubi says there is no disagreement that it is the punishment of Hell, and then notes one exception, a report from Ja'far ibn Muhammad that explains both terms through events of this world.",
+            "bn": "মাআরিফুল কুরআন এখানে আদনা শব্দের অর্থ নিয়েছে 'অধিক কাছের'। তাহলে দুটি বিশেষণ ঠিক পরস্পরের উল্টো নয়। একটি বলে জিনিসটা কত কাছে, অন্যটি বলে কত বড়। আবদুল্লাহ (রাঃ), মুজাহিদ, কাতাদা ও ইবন যায়দ থেকে তাবারী বর্ণনা করেন, বড় শাস্তি হলো কিয়ামতের দিনের, আখিরাতের। কুরতুবী বলেন, বড় শাস্তি যে জাহান্নামের শাস্তি, তাতে কোনো মতভেদ নেই। তারপর একটি ব্যতিক্রমও জানান: জাফর ইবন মুহাম্মাদ থেকে আসা এক বর্ণনা, যা দুটোকেই দুনিয়ার ঘটনা দিয়ে ব্যাখ্যা করে।"
+          },
+          {
+            "en": "Between the two stands duna. Al-Muyassar explains it as before, and so does the sense at-Tabari gives; al-Baghawi has siwa, other than. The first puts the punishments in order of time, the second marks them as separate things. The reflection on 52:47 weighs the same word at greater length. As-Sa'di draws attention to a smaller one, min, which he explains as some of it, a part of it. So what is promised here is a taste, and a taste of only a portion of the nearer punishment.",
+            "bn": "দুইয়ের মাঝখানে আছে দূনা শব্দটি। মুয়াসসার এর অর্থ করেছে 'আগে', তাবারীর ব্যাখ্যার মর্মও তা-ই। বাগাভী বলেন সিওয়া, অর্থাৎ 'ছাড়া অন্য'। প্রথম অর্থে শাস্তি দুটি সময়ের ক্রমে সাজানো, দ্বিতীয় অর্থে দুটি আলাদা জিনিস। ৫২:৪৭ আয়াতের আলোচনায় এই শব্দ নিয়ে আরও বিস্তারিত কথা আছে। সা'দী চোখ ফেরান আরও ছোট একটি শব্দে: মিন। তাঁর ব্যাখ্যায় এর অর্থ তার কিছুটা, তার একটা অংশ। অর্থাৎ এখানে যার কথা বলা হলো তা কেবল স্বাদ, আর সে স্বাদও কাছের শাস্তির এক অংশের মাত্র।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ubayy's Answer in Sahih Muslim",
+          "bn": "সহীহ মুসলিমে উবাইয়ের উত্তর"
+        },
+        "p": [
+          {
+            "en": "One explanation of this verse stands in a canonical collection. Sahih Muslim (2799) has: “Ubayy b. Ka'b reported that the words of Allah, the Exalted and Glorious: \" We will, surely, make them taste the lesser punishment before the severer punishment (that haply they may return)\" (xxxii. 21) imply the torments of the world. (victory of) Rome, seizing (of the Meccans), or smoke.” The entry ends by noting that one of its narrators, Shu'ba, was unsure whether the word was seizing or smoke.",
+            "bn": "এ আয়াতের একটি ব্যাখ্যা হাদীসের মূল সংকলনেই আছে। সহীহ মুসলিমে (২৭৯৯) উবাই ইবন কা'ব (রাঃ) থেকে বর্ণিত, এ সূরার ২১ নম্বর আয়াতে মহান আল্লাহর বাণী 'বড় শাস্তির আগে আমি অবশ্যই তাদের কাছের শাস্তির স্বাদ দেব' সম্পর্কে তিনি বলেন: “দুনিয়ার বিপদ-আপদ, রোম, পাকড়াও অথবা ধোঁয়া।” (আমাদের অনুবাদ) বর্ণনার শেষে জানানো হয়েছে, শব্দটি পাকড়াও ছিল নাকি ধোঁয়া, তা নিয়ে এর এক বর্ণনাকারী শু'বার সন্দেহ ছিল।"
+          },
+          {
+            "en": "These are the words of a Companion, Ubayy (RA), and Ibn Kathir notes that the report stops with him. None of the commentaries read here attaches to this verse an explanation from the Prophet ﷺ himself. What is striking is the mixture. Ubayy sets the ordinary calamities of life beside great public events that the people of Makkah lived through. In one of at-Tabari's versions he adds that the smoke has already passed. Those events have their own pages, in the reflections on 44:10, 44:16 and 25:77.",
+            "bn": "কথাটি একজন সাহাবীর, উবাই (রাঃ)-এর। ইবন কাসীরও জানান, বর্ণনাটি তাঁর পর্যন্ত গিয়েই থেমেছে। এ আয়াতের ব্যাখ্যায় স্বয়ং নবী ﷺ-এর কোনো কথা এখানে পড়া তাফসীরগুলোর কোনোটিই আনেনি। চোখে পড়ে মিশ্রণটা। জীবনের সাধারণ বিপদ-আপদের পাশেই উবাই রেখেছেন বড় বড় ঘটনা, যা মক্কার মানুষ নিজেরা পার করেছে। তাবারীর এক বর্ণনায় তিনি আরও বলেন, ধোঁয়ার ঘটনা ঘটে গেছে। সেসব ঘটনার কথা আছে ৪৪:১০, ৪৪:১৬ ও ২৫:৭৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Illness, Penalties, Swords, Hunger",
+          "bn": "রোগ, দণ্ড, তলোয়ার, ক্ষুধা"
+        },
+        "p": [
+          {
+            "en": "The widest answer is the calamities of this world. At-Tabari carries it from Ibn 'Abbas (RA): its misfortunes, illnesses and trials, by which Allah tries His servants until they repent. He has it too from Abu al-'Aliya, ad-Dahhak and al-Hasan, and from Ibrahim, who says simply: things that strike them in this world. Through 'Ikrima, however, Ibn 'Abbas gives a different answer in one word, al-hudud, the legal penalties. Al-Qurtubi and al-Baghawi both record the two explanations from him, and neither says which should be preferred.",
+            "bn": "সবচেয়ে ছড়ানো উত্তর হলো দুনিয়ার বিপদ-আপদ। তাবারী তা আনেন ইবন আব্বাস (রাঃ) থেকে: দুনিয়ার মুসিবত, রোগ আর পরীক্ষা, যা দিয়ে আল্লাহ বান্দাদের যাচাই করেন, যতক্ষণ না তারা তওবা করে। আবুল আলিয়া, দাহহাক ও হাসান থেকেও তিনি একই কথা আনেন। ইবরাহীমের কথাটা আরও সাদামাটা: দুনিয়ায় তাদের উপর যা কিছু এসে পড়ে। তবে ইকরিমার সূত্রে ইবন আব্বাসের উত্তর ভিন্ন, আর তা এক শব্দের: হুদুদ, অর্থাৎ শরীয়তের নির্ধারিত দণ্ড। কুরতুবী ও বাগাভী তাঁর দুটি ব্যাখ্যাই রেখেছেন। কোনটি এগিয়ে, তা কেউ বলেননি।"
+          },
+          {
+            "en": "Others point to particular events. 'Abdullah, whom al-Qurtubi and al-Baghawi name as Ibn Mas'ud (RA), says the day of Badr. Ibn Kathir adds from as-Suddi that no house in Makkah was left without grief for someone killed or captured. Mujahid says killing and hunger for Quraysh. Muqatil, in al-Baghawi and al-Qurtubi, says seven years of hunger in Makkah, until people ate carrion. At-Tabari gives years of want as a separate answer, from Ibrahim. A last answer, the punishment of the grave, is taken up below.",
+            "bn": "অন্যরা আঙুল তোলেন নির্দিষ্ট ঘটনার দিকে। আবদুল্লাহর উত্তর, বদরের দিন। কুরতুবী ও বাগাভী তাঁর পরিচয় দেন ইবন মাসঊদ (রাঃ) বলে। সুদ্দী থেকে ইবন কাসীর যোগ করেন, মক্কার এমন কোনো ঘর বাকি ছিল না যেখানে নিহত বা বন্দী কারও জন্য শোক ঢোকেনি। মুজাহিদ বলেন, কুরাইশের উপর নেমে আসা হত্যা আর ক্ষুধা। বাগাভী ও কুরতুবীতে মুকাতিলের কথা: মক্কায় সাতটি বছর ধরে ক্ষুধা, মানুষ শেষে মরা পশুও খেয়েছে। অভাবের বছরগুলোকে তাবারী আলাদা মত হিসেবে আনেন ইবরাহীম থেকে। শেষ উত্তরটি কবরের আযাব, তার কথা একটু পরে।"
+          },
+          {
+            "en": "Look at the names and a pattern appears. Ibn 'Abbas (RA) stands under calamities and under penalties. Ibrahim stands under calamities and under years of want. Mujahid stands under hunger and killing, and under the grave. It may be, and this is our own observation, that they were often giving examples of the nearer punishment rather than shutting out every other answer. The commentators do not say so in those words. At-Tabari's conclusion, though, leaves room for it, because he declines to single out one kind.",
+            "bn": "নামগুলো পাশাপাশি রাখলে একটা ব্যাপার চোখে পড়ে। ইবন আব্বাস (রাঃ)-এর নাম আছে বিপদ-আপদের মতে, আবার দণ্ডের মতেও। ইবরাহীম আছেন বিপদ-আপদে, আবার অভাবের বছরেও। মুজাহিদ আছেন ক্ষুধা ও হত্যায়, আবার কবরেও। হতে পারে তাঁরা অনেক সময় কাছের শাস্তির উদাহরণ দিচ্ছিলেন, বাকি সব উত্তর নাকচ করছিলেন না। এ আমাদের নিজেদের পর্যবেক্ষণ, তাফসীরকারেরা কথাটা এভাবে বলেননি। তবে তাবারীর সিদ্ধান্তে এর জায়গা আছে। কোনো একটি ধরনকে আলাদা করে বেছে নিতে তিনি রাজি হননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Left Broad",
+          "bn": "ওয়াদাটি খোলাই রইল"
+        },
+        "p": [
+          {
+            "en": "After the reports he gives what he holds to be the best of the views. Allah promised these people, who denied His threat, that they would taste the nearer punishment before the greater. That punishment is whatever affliction struck them in this world: the severity of famine, or killing, or calamities that befell them. All of it belongs to the nearer punishment, he says, because when Allah made the promise He did not single out one kind and leave another.",
+            "bn": "বর্ণনাগুলোর পর তাবারী জানান, কোন কথাটি তাঁর কাছে সবচেয়ে উপযুক্ত। আল্লাহর সতর্কবাণী যারা মিথ্যা বলেছিল, তাদের তিনি ওয়াদা দিয়েছিলেন যে বড় শাস্তির আগে তারা কাছের শাস্তির স্বাদ পাবে। সে শাস্তি হলো দুনিয়ায় তাদের উপর আসা যেকোনো দুর্ভোগ: দুর্ভিক্ষের কষ্ট, হত্যা, কিংবা নেমে আসা অন্য বিপদ। তাঁর মতে এর সবই কাছের শাস্তির মধ্যে পড়ে। কারণ ওয়াদা দেওয়ার সময় আল্লাহ কোনো একটি ধরনকে আলাদা করে অন্যটিকে বাদ দেননি।"
+          },
+          {
+            "en": "Then he speaks of it as something already done. Allah did punish them with all of that in this world, he writes, with killing, hunger, hardships and losses of wealth, and so fulfilled to them what He had promised. Two limits are worth noticing. His conclusion speaks of this world and names neither the penalties nor the grave, though he has just recorded both views; on 52:47 he does count the grave. And it concerns particular people whose denial the Qur'an itself reports. He is explaining what happened to them, not giving a rule for reading every famine since.",
+            "bn": "এরপর তিনি কথা বলেন ঘটে যাওয়া বিষয় হিসেবে। তিনি লেখেন, হত্যা, ক্ষুধা, দুঃখকষ্ট আর সম্পদের ক্ষতি, এ সব দিয়েই আল্লাহ দুনিয়ায় তাদের শাস্তি দিয়েছেন, আর এভাবে তাদের দেওয়া ওয়াদা পূর্ণ করেছেন। দুটি সীমা এখানে খেয়াল করার মতো। তাঁর সিদ্ধান্ত দুনিয়া নিয়ে। সেখানে দণ্ডের নামও নেই, কবরের নামও নেই, যদিও একটু আগেই তিনি দুটি মতই এনেছেন। ৫২:৪৭ আয়াতে অবশ্য কবরকে তিনি গোনায় ধরেন। আর কথাটা নির্দিষ্ট কিছু মানুষকে নিয়ে, যাদের অস্বীকারের খবর কুরআনই দিয়েছে। তাদের কী হয়েছিল, তিনি সেটাই বোঝাচ্ছেন। পরের যুগের প্রতিটি দুর্ভিক্ষ পড়ার নিয়ম তিনি দিচ্ছেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Can the Grave Send Anyone Back?",
+          "bn": "কবর থেকে কি কেউ ফেরে?"
+        },
+        "p": [
+          {
+            "en": "The grave is the answer of al-Bara' ibn 'Azib (RA) and, in one report, of Mujahid. Al-Qurtubi passes on al-Qushayri's objection: this needs a second look, because the verse says perhaps they will return. He also records a reply, that on this view the words mean perhaps they will wish to return and ask for it, as the guilty do in 32:12: return us, we will work righteousness. Wanting an act can be called by the name of the act, just as 5:6 says when you rise to prayer and means when you intend to.",
+            "bn": "কবরের আযাব, এ উত্তর বারা ইবন আযিব (রাঃ)-এর, আর এক বর্ণনায় মুজাহিদেরও। কুরতুবী এখানে কুশাইরীর আপত্তি তুলে ধরেন: মতটি ভেবে দেখার মতো, কারণ আয়াতে আছে 'যাতে তারা ফিরে আসে'। একটি জবাবও তিনি এনেছেন। এ মত অনুযায়ী অর্থ হবে, হয়তো তারা ফিরতে চাইবে, ফেরার আবেদন করবে। ৩২:১২ আয়াতে অপরাধীরা যেমন বলে, আমাদের ফেরত পাঠান, আমরা নেক আমল করব। কোনো কাজ করতে চাওয়াকে সেই কাজের নামেই ডাকা যায়। ৫:৬ আয়াতে যেমন আছে 'যখন তোমরা নামাজে দাঁড়াও', অর্থাৎ যখন দাঁড়াতে চাও।"
+          },
+          {
+            "en": "As-Sa'di reaches the grave by another road. For him the nearer punishment is that of the barzakh, the state between death and resurrection, and he counts this verse among the proofs of it. But he leans on min, a part of it. A portion reaches such people before they die, by killing and the like, as happened to the idolaters at Badr, or at the moment of death, as in 6:93; the rest is completed in the barzakh. And since a taste in this life may not end in death, there is still time to return and repent.",
+            "bn": "সা'দী কবরের কথায় পৌঁছান অন্য পথে। তাঁর কাছে কাছের শাস্তি হলো বারযাখের শাস্তি, অর্থাৎ মৃত্যু আর পুনরুত্থানের মাঝের অবস্থার। এ আয়াতকে তিনি তার দলিলের মধ্যে গোনেন। তবে তাঁর ভর ওই মিন শব্দে: তার একটা অংশ। সে অংশ এমন লোকদের কাছে পৌঁছায় মৃত্যুর আগেই, হত্যা বা তেমন কিছুর মাধ্যমে, বদরে মুশরিকদের যা হয়েছিল। অথবা পৌঁছায় মৃত্যুর মুহূর্তে, ৬:৯৩ আয়াতে যেমন আছে। বাকিটা পূর্ণ হয় বারযাখে। আর দুনিয়ার এই স্বাদের সঙ্গে সব সময় মৃত্যু আসে না। তাই ফিরে আসার, তওবা করার সময় থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Still Here to Return",
+          "bn": "ফেরার জন্য যারা বেঁচে রইল"
+        },
+        "p": [
+          {
+            "en": "La'allahum yarji'un. At-Tabari reads it as purpose: so that they return and repent through being punished with the nearer punishment. From 'Abdullah (RA), Abu al-'Aliya and Qatada he gives a single word for the return, repentance. But how does a man killed at Badr repent? Al-Baghawi answers that it means those who remained after Badr and after the famine, and that what they return to is faith. Al-Qurtubi has the same from al-Qushayri: whoever explains the punishment as killing takes the return to be that of the ones left behind.",
+            "bn": "লাআল্লাহুম ইয়ারজিঊন। তাবারী একে উদ্দেশ্য হিসেবে পড়েন: কাছের শাস্তি পেয়ে তারা যেন ফিরে আসে, তওবা করে। আবদুল্লাহ (রাঃ), আবুল আলিয়া ও কাতাদা থেকে এই ফেরার অর্থ তিনি আনেন এক কথায়: তওবা। কিন্তু বদরে যে নিহত হলো, সে তওবা করবে কীভাবে? বাগাভীর উত্তর, এখানে উদ্দেশ্য তারা, যারা বদরের পরে আর দুর্ভিক্ষের পরে বেঁচে ছিল। আর তাদের ফেরা মানে ঈমানের দিকে ফেরা। কুশাইরী থেকে কুরতুবীও একই কথা আনেন: শাস্তি বলতে যিনি হত্যা বোঝেন, তাঁর কাছে ফিরবে তারা, যারা পেছনে রয়ে গেছে।"
+          },
+          {
+            "en": "As-Sa'di sets 30:41 beside this verse, where people are made to taste some of what they did, with the same closing words. The phrase returns in 7:168 and 43:48 as well. Ma'arif al-Qur'an draws out what the purpose implies: for those who sin, such troubles are really a sort of mercy, since they shake a person out of heedlessness before something far worse. But whoever takes no lesson from them, it adds, meets both punishments, the near and the great. The next verse, 32:22, speaks of someone who was reminded and turned away.",
+            "bn": "সা'দী এর পাশে রাখেন ৩০:৪১ আয়াত। সেখানেও মানুষকে তাদের কিছু কাজের স্বাদ দেওয়ার কথা, আর শেষটা একই শব্দে। ৭:১৬৮ ও ৪৩:৪৮ আয়াতেও কথাটি ফিরে এসেছে। এ উদ্দেশ্য থেকে মাআরিফুল কুরআন একটা কথা বের করে আনে: যারা গুনাহ করে, তাদের জন্য এসব কষ্ট আসলে এক রকম রহমত। এর চেয়ে বহু গুণ কঠিন কিছু আসার আগেই তা গাফলতের ঘুম ভাঙিয়ে দেয়। উল্টো দিকটাও সেখানে আছে। যে এ থেকে কোনো শিক্ষা নেয় না, সে কাছের আর বড় দুই শাস্তিই পায়। পরের আয়াত ৩২:২২ এমন একজনের কথা বলে, যাকে মনে করিয়ে দেওয়ার পরও সে মুখ ফিরিয়ে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Never Say It at a Bedside",
+          "bn": "রোগীর পাশে বসে এ কথা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what Allah promised to people who defied Him and denied His warning. It licenses nothing against any living person or community. No one may tell the sick, the bereaved, the hungry or the survivors of a war or a flood that their pain is this nearer punishment, and no one should hold back help because he suspects it. Allah knows why each hardship came. We have been told about the people in the verse, and nothing of the kind about the person in front of us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যারা আল্লাহর অবাধ্য হয়েছিল, তাঁর সতর্কবাণীকে মিথ্যা বলেছিল, তাদের জন্য তাঁর যে ওয়াদা, আয়াতটি তারই বর্ণনা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অসুস্থ, শোকার্ত, ক্ষুধার্ত, যুদ্ধ বা বন্যা থেকে বেঁচে ফেরা মানুষকে কেউ বলতে পারে না যে তার কষ্টই সেই কাছের শাস্তি। এমন সন্দেহে কারও সাহায্য আটকে রাখাও চলে না। কোন কষ্ট কেন এল, তা আল্লাহ জানেন। আয়াতের মানুষগুলোর কথা আমাদের জানানো হয়েছে। সামনের মানুষটির ব্যাপারে তেমন কিছুই জানানো হয়নি।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an makes the separation itself. The many hardships that come upon prophets and people close to Allah are, it says, another matter: a trial for them, through which their ranks are raised. It adds that a kind of peace can be seen in such people, from their trust in Allah. That is a description, not a test to apply to someone in pain. Grief is no sign of failure. Ya'qub (AS) grieved until his eyes turned white, as 12:84 tells us, and he was a prophet.",
+            "bn": "মাআরিফুল কুরআন নিজেই এই পার্থক্য করে দেয়। নবীদের আর আল্লাহর নেক বান্দাদের উপর যে নানা রকম কষ্ট আসে, তা আলাদা বিষয়। তাঁদের জন্য তা পরীক্ষা, যা দিয়ে তাঁদের মর্যাদা বাড়ে। সেখানে আরও আছে, আল্লাহর উপর ভরসার কারণে এমন মানুষের মধ্যে এক রকম প্রশান্তি দেখা যায়। এ কেবল বর্ণনা, কষ্টে থাকা কাউকে মেপে দেখার মাপকাঠি নয়। দুঃখ পাওয়া ব্যর্থতার চিহ্ন নয়। শোকে ইয়াকূব (আঃ)-এর চোখ সাদা হয়ে গিয়েছিল, ১২:৮৪ আয়াতেই তা আছে। অথচ তিনি ছিলেন নবী।"
+          },
+          {
+            "en": "A general narration, which no commentary read here attaches to this verse, belongs at the bedside instead. In Sahih al-Bukhari (5645), Abu Hurayra (RA) reports that the Messenger of Allah ﷺ said: \"If Allah wants to do good to somebody, He afflicts him with trials.\" The same collection has the promise that a Muslim's tiredness, illness and sorrow wipe away some of his sins; the reflection on 42:30 gives its wording. Someone in pain who hears these is given hope, not a charge to answer.",
+            "bn": "রোগীর পাশে বসে বলার মতো কথা বরং আরেকটি। হাদীসটি সাধারণ, এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। সহীহ বুখারীতে (৫৬৪৫) আবু হুরায়রা (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"আল্লাহ যার কল্যাণ চান, তাকে তিনি বিপদে ফেলে পরীক্ষা করেন।\" (আমাদের অনুবাদ) একই সংকলনে এই সুসংবাদও আছে যে মুসলিমের ক্লান্তি, রোগ আর দুঃখ তার কিছু গুনাহ মুছে দেয়। তার ভাষ্য আছে ৪২:৩০ আয়াতের আলোচনায়। কষ্টে থাকা মানুষ এসব শুনে আশা পায়। তার কাঁধে কোনো অভিযোগ চাপে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Coming Home Without Being Driven",
+          "bn": "ধাক্কা ছাড়াই ঘরে ফেরা"
+        },
+        "p": [
+          {
+            "en": "What may I do with this verse, then? I may turn it on myself, and gently. When something bitter comes, I need not decide what it is. I can see a doctor, look for work, ask a friend for help, and alongside all of that ask whether there is something I have been meaning to come back from: a prayer I let slip, money I owe, a person I wronged. The verse names a direction, return. It does not ask me to solve the riddle of why before I take a step.",
+            "bn": "তাহলে এ আয়াত নিয়ে আমি কী করতে পারি? নিজের দিকে ফেরাতে পারি, নরম হাতে। তেতো কিছু এলে সেটা আসলে কী, তা আমাকে ঠিক করতে হবে না। ডাক্তার দেখাব, কাজ খুঁজব, বন্ধুর সাহায্য চাইব। আর তার পাশাপাশি নিজেকে জিজ্ঞেস করব, এমন কিছু কি আছে যেখান থেকে ফিরব ফিরব করেও ফেরা হয়নি? ছেড়ে দেওয়া কোনো নামাজ, বাকি পড়ে থাকা কোনো ঋণ, কষ্ট দেওয়া কোনো মানুষ? আয়াত একটা দিক দেখায়: ফেরা। পা বাড়ানোর আগে 'কেন এমন হলো' সেই ধাঁধার জবাব সে চায় না।"
+          },
+          {
+            "en": "And there is no need to wait for the bitter taste. In 32:12 the guilty ask to be sent back when it is too late, and in 32:20 they try to leave and cannot. We are still on this side of both scenes, where the same wish is worth something. A quiet evening with nothing wrong in it is a good time. Two rak'as, an honest apology, a habit put down tonight: each is a small return, made by someone who was not driven to it.",
+            "bn": "তেতো স্বাদের জন্য বসে থাকারও দরকার নেই। ৩২:১২ আয়াতে অপরাধীরা ফেরত যেতে চায়, কিন্তু তখন দেরি হয়ে গেছে। ৩২:২০ আয়াতে তারা বের হতে চায়, পারে না। আমরা এখনো ওই দুই দৃশ্যের এপারে, এই জীবনে। এখানে একই ইচ্ছার দাম আছে। কোনো ঝামেলা নেই এমন এক শান্ত সন্ধ্যাও ফেরার জন্য ভালো সময়। দুই রাকাত নামাজ, মন থেকে চাওয়া একটা ক্ষমা, আজ রাতেই ছেড়ে দেওয়া কোনো অভ্যাস। প্রতিটিই ছোট একেকটা ফেরা, আর সে ফেরায় কেউ ধাক্কা দেয়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "32:22": {
     "sections": [
       {

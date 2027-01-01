@@ -74983,6 +74983,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A heavy heart does not make a right road wrong: check that the thing is true, then set out, and let the liking come later.",
     "lessonBn": "মন ভারী বলেই ঠিক পথ ভুল হয়ে যায় না। কাজটা সত্য কি না যাচাই করুন, তারপর বেরিয়ে পড়ুন; ভালো লাগাটা পরে আসুক।"
+  },
+  "32:21": {
+    "reflectionEn": "The verse before this one is set in the Fire, where the wish to leave comes too late. This one steps back to a time when leaving is still possible. Those who defy Allah will taste something nearer first, and the reason is given in the same breath: perhaps they will return. I notice that the sentence ends on a hope. It does not tell me why my neighbour is ill or why a town was flooded, and I have no right to say that I know. It leaves me a question for my own heart. When something bitter reaches me, do I only wait for it to pass, or do I also turn towards the One who can lift it?",
+    "reflectionBn": "আগের আয়াতের দৃশ্য আগুনের ভেতরের। সেখানে বের হওয়ার ইচ্ছা জাগে, কিন্তু তখন আর সময় নেই। এ আয়াত ফিরে আসে সেই সময়ে, যখন ফেরার পথ এখনো খোলা। যারা আল্লাহর অবাধ্য, তারা আগে কাছের কিছুর স্বাদ পাবে। কেন পাবে, তা-ও একই নিঃশ্বাসে বলা: হয়তো তারা ফিরে আসবে। লক্ষ করি, কথাটা শেষ হয়েছে আশা দিয়ে। এ-ও লক্ষ করি, কোন কথা আয়াতটি আমাকে বলেনি। আমার প্রতিবেশী কেন অসুস্থ, কোনো জনপদ কেন বন্যায় ভাসল, তা এখানে নেই। জানি বলে দাবি করার অধিকারও আমার নেই। আমার জন্য আছে শুধু নিজের মনকে করার মতো এক প্রশ্ন। তেতো কিছু যখন আমার কাছে আসে, আমি কি শুধু তা কেটে যাওয়ার অপেক্ষায় থাকি, নাকি যিনি তা সরাতে পারেন তাঁর দিকেও ফিরি?",
+    "pointsEn": [
+      "What have I been meaning to return from, and what am I still waiting for before I begin?",
+      "When my last hard season ended, what did I keep from it, and what did I let go within a week?",
+      "Have I ever explained someone's illness or loss as a punishment, aloud or only in my thoughts?",
+      "Who near me is suffering now and needs my help more than my opinion?",
+      "Can I turn back to Allah on an easy day, without needing something bitter to send me?"
+    ],
+    "pointsBn": [
+      "কোন জিনিস থেকে ফিরে আসব বলে অনেক দিন ধরে ভাবছি? শুরু করতে এখনো কিসের অপেক্ষা?",
+      "শেষ কঠিন সময়টা কেটে যাওয়ার পর তার কোন শিক্ষা ধরে রেখেছি, আর কোনটা এক সপ্তাহেই হারিয়ে ফেলেছি?",
+      "কারও অসুখ বা ক্ষতিকে কি কখনো শাস্তি বলে ব্যাখ্যা করেছি, মুখে কিংবা মনে মনে?",
+      "আমার কাছের কে এখন কষ্টে আছে, যার আমার মতামতের চেয়ে সাহায্য বেশি দরকার?",
+      "তেতো কিছুর ধাক্কা ছাড়াই, সহজ একটা দিনে, আমি কি আল্লাহর দিকে ফিরতে পারি?"
+    ],
+    "lessonEn": "Turn back to Allah while turning back is still open; let your own hardship call you home to Him, and never read another person's pain as a verdict on them.",
+    "lessonBn": "ফেরার পথ খোলা থাকতেই আল্লাহর দিকে ফিরুন। নিজের কষ্টকে তাঁর কাছে ফেরার ডাক হিসেবে নিন, কিন্তু অন্যের কষ্ট দেখে কখনো তার ব্যাপারে রায় দেবেন না।"
   }
 };
 
