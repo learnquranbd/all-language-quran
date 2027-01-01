@@ -5835,6 +5835,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:53": {
+    "sections": [
+      {
+        "h": {
+          "en": "Behind the Request, a Trial",
+          "bn": "দাবির আড়ালে এক পরীক্ষা"
+        },
+        "p": [
+          {
+            "en": "The preceding verse, 6:52, forbids sending away those who call upon their Lord morning and evening; the reflection there tells who asked for it and how. This verse goes behind the request and says what was happening to the people who made it. Wa-kadhalika fatanna ba'dahum bi-ba'd: and thus We have tried some of them by others. They thought they were setting a condition. In fact they were being examined, by the sight of who had come in before them.",
+            "bn": "আগের আয়াত ৬:৫২ সকাল-সন্ধ্যায় রবকে ডাকা মানুষদের সরিয়ে দিতে নিষেধ করে। সে দাবি কারা তুলেছিল, কীভাবে তুলেছিল, তা ওই আয়াতের আলোচনায় আছে। এ আয়াত দাবির পেছনে গিয়ে বলে, যারা দাবি তুলেছিল তাদের নিজেদের বেলায় কী ঘটছিল। ওয়া কাযালিকা ফাতান্না বা'দাহুম বিবা'দ: আর এভাবেই আমি তাদের একদলকে আরেকদল দিয়ে পরীক্ষা করেছি। তারা ভেবেছিল, শর্ত দিচ্ছে তারাই। অথচ পরীক্ষা চলছিল তাদেরই, আর সে পরীক্ষা ছিল এই দৃশ্য: তাদের আগে কারা ভেতরে এসে বসেছে।"
+          },
+          {
+            "en": "To what does thus point? Al-Qurtubi points it back in time: as We tried those before you, so We have tried these. On the verb the commentators agree. Fitna here is testing, say at-Tabari and al-Qurtubi, and al-Qurtubi adds a careful phrase: We dealt with them as people under test are dealt with. At-Tabari relays the same sense from Qatada, and Ibn Kathir sets three verbs of testing side by side for it.",
+            "bn": "‘এভাবেই’ বলে কোন দিকে ইশারা? কুরতুবী ইশারাটা নেন অতীতের দিকে: তোমার আগের লোকদের যেমন পরীক্ষা করেছি, এদেরও তেমনি করেছি। ক্রিয়াটির অর্থে তাফসীরকারেরা একমত। তাবারী ও কুরতুবী বলেন, এখানে ফিতনা মানে যাচাই। কুরতুবী সতর্ক একটি কথা জুড়ে দেন: পরীক্ষার্থীর সঙ্গে যেমন আচরণ করা হয়, আমি তাদের সঙ্গে তেমন আচরণ করেছি। তাবারী কাতাদা থেকেও একই অর্থ আনেন, আর ইবন কাসীর এর জন্য যাচাই বোঝানো তিনটি ক্রিয়া পাশাপাশি বসান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Unlike, Made to Need",
+          "bn": "ভিন্ন করে গড়া, তাই পরস্পরের দরকার"
+        },
+        "p": [
+          {
+            "en": "What is the test made of? At-Tabari answers that Allah tries some of His creation by others by making them differ in what He has apportioned to them of provision and of character. He made some rich and some poor, some strong and some weak, and so made them need one another, as a test from Him. Al-Muyassar says it in nearly the same words. On this reading the gap between two people is no verdict on either of them; both are examined in it.",
+            "bn": "পরীক্ষাটা কী দিয়ে তৈরি? তাবারীর জবাব, আল্লাহ তাঁর সৃষ্টির কতককে কতক দিয়ে পরীক্ষা করেন রিজিক ও স্বভাবের ভাগে তাদের ভিন্ন ভিন্ন করে। কাউকে ধনী করেছেন, কাউকে গরিব; কাউকে সবল, কাউকে দুর্বল। এভাবে একজনকে আরেকজনের মুখাপেক্ষী করেছেন, তাদের যাচাই করতে। মুয়াসসার প্রায় একই ভাষায় কথাটি বলে। এ ব্যাখ্যায় দুজন মানুষের মাঝের ফারাক তাদের কারও ব্যাপারে রায় নয়। ওই ফারাকের ভেতরেই দুজনের পরীক্ষা চলে।"
+          },
+          {
+            "en": "At-Tabari then lengthens the list: We tested people with wealth and poverty, honour and lowliness, strength and weakness, guidance and misguidance. The last pair is what stung. He relays from Ibn 'Abbas (RA) that Allah made some rich and some poor, and the rich said to the poor, are these the ones Allah has favoured from among us, meaning that Allah had guided them; and they said it only in mockery and ridicule. The wider thought, that each of us is a trial for someone else, is taken up at 25:20.",
+            "bn": "এরপর তাবারী তালিকাটা লম্বা করেন: আমি মানুষকে পরীক্ষা করেছি প্রাচুর্য ও অভাব দিয়ে, সম্মান ও হীনতা দিয়ে, শক্তি ও দুর্বলতা দিয়ে, হেদায়েত ও গোমরাহি দিয়ে। শেষের জোড়াটাই তাদের গায়ে বিঁধেছিল। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন, আল্লাহ কাউকে ধনী করেছেন, কাউকে গরিব। তখন ধনীরা গরিবদের বলল, আমাদের মধ্য থেকে আল্লাহ কি এদেরই অনুগ্রহ করলেন? অর্থাৎ আল্লাহ এদের হেদায়েত দিয়েছেন। কথাটা তারা বলেছিল নিছক ঠাট্টা ও বিদ্রূপ করে। আমরা প্রত্যেকেই যে অন্য কারও জন্য পরীক্ষা, সেই বড় কথাটি আছে ২৫:২০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Poor Arrived First",
+          "bn": "গরিবেরা যখন আগে পৌঁছাল"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi reads the clause in one direction. What is meant, he says, is the trial of the rich by the poor and of the noble by the lowly. When a man of rank looked at a man without rank and saw that he had gone ahead of him in faith, he held back from Islam because of him, and that was a trial for him. In this account the nobleman does not find a fault in the message. He finds someone already standing beside it.",
+            "bn": "বাগাভী বাক্যটি পড়েন এক দিক থেকে। তাঁর মতে, এখানে উদ্দেশ্য গরিবকে দিয়ে ধনীর আর নিচু ঘরের মানুষকে দিয়ে অভিজাতের পরীক্ষা। অভিজাত লোকটি যখন দেখত, মর্যাদাহীন একজন ঈমানে তাকে ছাড়িয়ে গেছে, তখন সেই মানুষটির কারণেই সে ইসলাম থেকে সরে থাকত। এটাই ছিল তার পরীক্ষা। এ বর্ণনায় অভিজাত লোকটি দাওয়াতের মধ্যে কোনো খুঁত পায়নি। সে শুধু দেখেছে, সেখানে আগে থেকেই কেউ দাঁড়িয়ে আছে।"
+          },
+          {
+            "en": "As-Sa'di shows that the same sight can end in two ways. When Allah favours a poor or low-ranking person with faith, it becomes a place of testing for the rich and the noble. If such a man's aim is the truth, he believes and submits, and sharing it with someone he considers beneath him does not stop him. If he is not truthful in seeking it, this is the steep place that turns him back. So wealth does not decide the result. Two rich men may look at one poor believer, and one of them walks in.",
+            "bn": "সা'দী দেখান, একই দৃশ্যের পরিণতি দুই রকম হতে পারে। আল্লাহ যখন গরিব বা সাধারণ ঘরের কাউকে ঈমানের নিয়ামত দেন, তখন ধনী ও অভিজাতের জন্য সেটা পরীক্ষার জায়গা হয়ে দাঁড়ায়। তার লক্ষ্য যদি সত্য হয়, তবে সে ঈমান আনে, আত্মসমর্পণ করে। যাকে সে নিজের চেয়ে নিচু মনে করে, তার সঙ্গে একই কাতারে থাকা তাকে আটকায় না। আর সত্য খোঁজায় সে যদি খাঁটি না হয়, তবে এই চড়াইটাই তাকে ফিরিয়ে দেয়। ফল তাই সম্পদে ঠিক হয় না। একজন গরিব মুমিনের দিকে দুজন ধনী তাকাতে পারে, আর তাদের একজন ভেতরে ঢুকে পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tested So They Would Say It?",
+          "bn": "পরীক্ষা কি এ কথা বলানোর জন্য?"
+        },
+        "p": [
+          {
+            "en": "Li-yaqulu: so that they say. Al-Qurtubi calls this the lam of purpose, and then relays from an-Nahhas that the verse is one of the difficult ones. How could people be tried in order that they should say this, when saying it in denial is disbelief on their part? Al-Qurtubi sets down two answers. In the first, the rich were tested by the poor being given one and the same rank with the Prophet ﷺ, so that they would say it as a question and not as a denial: are these the ones Allah has favoured from among us?",
+            "bn": "লিইয়াকূলূ: যাতে তারা বলে। কুরতুবী একে বলেন উদ্দেশ্য বোঝানোর লাম। তারপর নাহহাস থেকে জানান, আয়াতটি কঠিন আয়াতগুলোর একটি। অস্বীকার করে এ কথা বলা তো তাদের পক্ষে কুফর, তাহলে এটা বলানোর জন্যই মানুষকে পরীক্ষা করা হলো কীভাবে? কুরতুবী দুটি জবাব লেখেন। প্রথমটি এই: ধনীদের পরীক্ষা ছিল, নবী ﷺ-এর কাছে গরিবদের মর্যাদা আর তাদের মর্যাদা এক। উদ্দেশ্য, তারা যেন অস্বীকার করে নয়, জানতে চেয়ে বলে: আমাদের মধ্য থেকে আল্লাহ কি এদেরই অনুগ্রহ করলেন?"
+          },
+          {
+            "en": "In the second answer the clause names where things ended. Once they were tested by this, the outcome was that they said it in denial, and al-Qurtubi compares 28:8, where Pharaoh's household picked up the child so that he would become an enemy and a grief to them. The reflection on 28:8 explains that kind of sentence. At-Tabari simply paraphrases it as purpose, so that those whom Allah led astray would say this to those whom He guided. Al-Qurtubi prefers neither answer, and no choice is made here.",
+            "bn": "দ্বিতীয় জবাবে বাক্যটি জানায়, ব্যাপারটা শেষে কোথায় গিয়ে দাঁড়াল। এ দিয়ে পরীক্ষায় পড়ার পর পরিণতি হলো এই যে, তারা কথাটা বলল অস্বীকার করে। কুরতুবী তুলনা দেন ২৮:৮ আয়াতের সঙ্গে, যেখানে ফিরআউনের লোকজন শিশুটিকে তুলে নিল, যাতে সে তাদের শত্রু ও দুঃখের কারণ হয়। এ ধরনের বাক্যের ব্যাখ্যা ২৮:৮ আয়াতের আলোচনায় আছে। তাবারী একে সোজা উদ্দেশ্য হিসেবেই বুঝিয়ে বলেন: আল্লাহ যাদের পথহারা করেছেন, তারা যেন এ কথা বলে তাদের, যাদের তিনি পথ দেখিয়েছেন। কুরতুবী নিজের দুই জবাবের কোনোটিকে এগিয়ে রাখেন না, এখানেও বাছাই করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Him, Out of All of Us",
+          "bn": "আমরা থাকতে এরা?"
+        },
+        "p": [
+          {
+            "en": "A-ha'ula'i manna llahu 'alayhim min baynina: are these the ones Allah has favoured from among us? At-Tabari fills in what the words leave out: favoured with guidance and right direction, while they are poor, weak and lowly, and we are rich and strong? He hears in it mockery of the believers and enmity to Islam and its people. As-Sa'di says they spoke in contempt of those they saw as beneath them, and that this kept them from following the truth. Under the jibe he finds something graver, an objection to Allah for guiding these and not guiding them.",
+            "bn": "আহাউলাই মান্নাল্লাহু আলাইহিম মিম বাইনিনা: আমাদের মধ্য থেকে আল্লাহ কি এদেরই অনুগ্রহ করলেন? কথায় যা উহ্য, তাবারী তা খুলে দেন: অনুগ্রহ করলেন হেদায়েত ও সঠিক পথ দিয়ে, অথচ এরা গরিব, দুর্বল, হীন, আর আমরা ধনী ও শক্তিমান? এতে তিনি শোনেন মুমিনদের প্রতি ঠাট্টা আর ইসলাম ও মুসলিমদের প্রতি শত্রুতা। সা'দী বলেন, যাদের তারা নিজেদের নিচে দেখত, তাদের তুচ্ছ করেই কথাটা বলেছিল, আর এটাই তাদের সত্য মানতে দেয়নি। বিদ্রূপের নিচে তিনি আরও গুরুতর কিছু পান: এদের হেদায়েত দিয়ে তাদের কেন দেওয়া হলো না, আল্লাহর উপর এই আপত্তি।"
+          },
+          {
+            "en": "Ibn Kathir draws out the reasoning: Allah would not have guided these people to good and left us, if what they have come to were good. He then gathers the same argument from other mouths. In 46:11 the disbelievers say that had it been good, they would not have reached it before us. In 19:73 they ask which party has the better house and gathering, and 19:74 answers with generations destroyed before them who had finer goods. The people of Nuh (AS), in 11:27, saw only the lowliest following him. The reflections on 11:27 and 19:73 tell those scenes.",
+            "bn": "ইবন কাসীর ভেতরের যুক্তিটা বের করে আনেন: এরা যে পথ ধরেছে তা যদি ভালো হতো, তবে আল্লাহ আমাদের ফেলে এদের সে ভালোর দিশা দিতেন না। এরপর একই যুক্তি তিনি অন্যদের মুখ থেকেও জড়ো করেন। ৪৬:১১ আয়াতে কাফিররা বলে, এটা ভালো হলে এরা আমাদের আগে সেখানে পৌঁছাত না। ১৯:৭৩ আয়াতে তারা জিজ্ঞেস করে, কোন দলের ঘরবাড়ি আর মজলিস উত্তম। ১৯:৭৪ জবাব দেয়, তাদের আগে কত প্রজন্ম ধ্বংস হয়েছে, যাদের সাজসরঞ্জাম ছিল আরও সুন্দর। নূহ (আঃ)-এর কওমও (১১:২৭) তাঁর পেছনে দেখেছিল শুধু নিচু লোকদের। সে দৃশ্যগুলো আছে ১১:২৭ ও ১৯:৭৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Slaves, Clients, a Few Nobles",
+          "bn": "দাস, আশ্রিত, হাতেগোনা অভিজাত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir describes the setting. At the start of the mission most of those who followed the Prophet ﷺ were the weak among the people, men and women, male and female slaves, and only a few of the nobles. The idolaters of Quraysh used to mock the weak who believed and torment those they had power over. He recalls the question Heraclius put to Abu Sufyan, whether the nobles or the weak followed this man. Al-Bukhari records that long conversation (7); the reflection on 7:75 gives its words on this point. It is set beside the verse as a parallel, not as its occasion.",
+            "bn": "ইবন কাসীর প্রেক্ষাপটটা আঁকেন। নবুওয়তের শুরুতে নবী ﷺ-এর অনুসারীদের বেশির ভাগই ছিলেন সমাজের দুর্বল মানুষ: পুরুষ ও নারী, দাস ও দাসী। অভিজাতদের মধ্য থেকে এসেছিলেন অল্প কজন। কুরাইশের মুশরিকরা ঈমান আনা দুর্বলদের নিয়ে ঠাট্টা করত, আর যাদের উপর জোর খাটত তাদের নির্যাতন করত। হিরাক্লিয়াস আবু সুফিয়ানকে যে প্রশ্ন করেছিলেন, অভিজাতরা এঁকে মানে নাকি দুর্বলরা, সেটিও তিনি মনে করিয়ে দেন। দীর্ঘ সেই আলাপ বুখারীতে আছে (৭), আর এ প্রসঙ্গের কথাগুলো আছে ৭:৭৫ আয়াতের আলোচনায়। আয়াতের পাশে এটি রাখা হয়েছে মিল দেখাতে, নাযিলের কারণ হিসেবে নয়।"
+          },
+          {
+            "en": "A report from 'Ikrimah, which Ibn Kathir copies here from at-Tabari, attaches names. It says this verse came down about the leaders of disbelief among Quraysh on one side and the freed clients and allies on the other. Among them it counts Bilal, 'Ammar ibn Yasir, Salim the client of Abu Hudhayfah, Ibn Mas'ud and al-Miqdad ibn 'Amr (RA). Ibn Kathir gives it no grading here, so it is mentioned and nothing is built on it.",
+            "bn": "ইকরিমার একটি বর্ণনা ইবন কাসীর এখানে তাবারী থেকে তুলে আনেন। তাতে নামও আছে। সেখানে বলা হয়, আয়াতটি নাযিল হয়েছে এক দিকে কুরাইশের কুফরের নেতাদের, অন্য দিকে মুক্ত করা আশ্রিত ও মিত্রদের ব্যাপারে। তাঁদের মধ্যে গোনা হয়েছে বিলাল, আম্মার ইবন ইয়াসির, আবু হুযাইফার আশ্রিত সালিম, ইবন মাসউদ ও মিকদাদ ইবন আমর (রাঃ)-কে। ইবন কাসীর এখানে এর কোনো মান জানান না। তাই কথাটা শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Sat Down Among Them",
+          "bn": "তিনি বসলেন তাঁদের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi ends his comment on this verse with a narration from Abu Sa'id al-Khudri (RA). Abu Dawud records it in his Sunan (3666) with the same chain from Musaddad onward, and gives no grading with it. Neither calls it the occasion of the verse. It shows where the Prophet ﷺ himself sat when the company was poor. Abu Dawud's wording follows in two parts, with nothing left out between them. At-Tirmidhi's short narration on its closing promise is at 22:48.",
+            "bn": "এ আয়াতের ব্যাখ্যা বাগাভী শেষ করেন আবু সাঈদ খুদরী (রাঃ)-এর একটি বর্ণনা দিয়ে। আবু দাউদ তাঁর সুনানে (৩৬৬৬) মুসাদ্দাদ থেকে শুরু করে একই সনদে এটি এনেছেন, সঙ্গে কোনো মান জানাননি। দুজনের কেউই একে আয়াত নাযিলের কারণ বলেন না। মজলিস যখন গরিবদের, নবী ﷺ নিজে তখন কোথায় বসতেন, তা এতে দেখা যায়। আবু দাউদের ভাষ্য নিচে দুই ভাগে দেওয়া হলো, মাঝখানে কিছুই বাদ যায়নি। এর শেষের সুসংবাদটি নিয়ে তিরমিযীর ছোট বর্ণনাটি আছে ২২:৪৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "\"I sat among a group of the weak ones of the Emigrants, some screening themselves behind others for lack of clothing, while a reciter was reciting to us. Then the Messenger of Allah ﷺ came and stood over us. When the Messenger of Allah ﷺ stood, the reciter fell silent. He gave the greeting, then said: What were you doing? We said: Messenger of Allah, our reciter was reciting to us, and we were listening to the Book of Allah. The Messenger of Allah ﷺ said: Praise be to Allah, who has placed in my community those with whom I have been commanded to keep myself patiently.\" (our translation)",
+            "bn": "\"আমি দুর্বল মুহাজিরদের একটি দলে বসেছিলাম। কাপড়ের অভাবে তাদের কেউ কেউ অন্যের আড়ালে নিজেকে ঢাকছিল, আর একজন কারী আমাদের তিলাওয়াত শোনাচ্ছিলেন। এমন সময় রাসূলুল্লাহ ﷺ এসে আমাদের কাছে দাঁড়ালেন। রাসূলুল্লাহ ﷺ দাঁড়াতেই কারী চুপ হয়ে গেলেন। তিনি সালাম দিলেন, তারপর বললেন: তোমরা কী করছিলে? আমরা বললাম: ইয়া রাসূলাল্লাহ, আমাদের একজন কারী আমাদের তিলাওয়াত শোনাচ্ছিলেন, আর আমরা আল্লাহর কিতাব শুনছিলাম। রাসূলুল্লাহ ﷺ বললেন: সব প্রশংসা আল্লাহর, যিনি আমার উম্মতের মধ্যে এমন মানুষ রেখেছেন, যাদের সঙ্গে নিজেকে ধৈর্য ধরে রাখতে আমাকে আদেশ করা হয়েছে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "\"Then the Messenger of Allah ﷺ sat down in our midst, to make himself equal among us. Then he gestured with his hand, like this, and they formed a circle, and their faces turned to him. I did not see the Messenger of Allah ﷺ recognise any of them except me. The Messenger of Allah ﷺ said: Rejoice, you company of destitute Emigrants, in complete light on the Day of Resurrection. You will enter the Garden before the rich among the people by half a day, and that is five hundred years.\" (our translation)",
+            "bn": "\"তারপর রাসূলুল্লাহ ﷺ আমাদের মাঝখানে বসলেন, নিজেকে আমাদের সমান করে নিতে। এরপর তিনি হাত দিয়ে এভাবে ইশারা করলেন। তারা গোল হয়ে বসল, তাদের মুখ তাঁর দিকে ফিরল। আমি দেখিনি যে রাসূলুল্লাহ ﷺ তাদের মধ্যে আমাকে ছাড়া আর কাউকে চিনেছেন। রাসূলুল্লাহ ﷺ বললেন: হে নিঃস্ব মুহাজিরের দল, কিয়ামতের দিন পরিপূর্ণ নূরের সুসংবাদ নাও। তোমরা মানুষের মধ্যে ধনীদের আধা দিন আগে জান্নাতে ঢুকবে, আর তা হলো পাঁচশ বছর।\" (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer That Speaks of Thanks",
+          "bn": "জবাবে এল শোকরের কথা"
+        },
+        "p": [
+          {
+            "en": "A-laysa llahu bi-a'lama bi-sh-shakirin: is not Allah most knowing of the grateful? A question is met with a question. Al-Qurtubi and al-Baghawi both call it an asking that affirms, and a reply to are these the ones. At-Tabari hears Allah bringing the idolaters to admit it: I know best who among My creation is thankful for My favour and who is ungrateful for it. They had spoken of rich and poor; the reply speaks of thanks.",
+            "bn": "আলাইসাল্লাহু বিআ'লামা বিশ্শাকিরীন: শোকরগুজারদের কথা আল্লাহই কি সবচেয়ে ভালো জানেন না? প্রশ্নের জবাব এল প্রশ্নে। কুরতুবী ও বাগাভী দুজনেই বলেন, এ প্রশ্ন কথাটাকে সাব্যস্ত করার জন্য, আর এটি ‘এদেরই কি’ কথার জবাব। তাবারীর ব্যাখ্যায় আল্লাহ এখানে মুশরিকদের মুখ থেকে স্বীকৃতি আদায় করেন: আমার সৃষ্টির মধ্যে কে আমার নিয়ামতের শোকর করে আর কে তা অস্বীকার করে, আমিই ভালো জানি। তারা তুলেছিল ধনী-গরিবের কথা, জবাবে এল শোকরের কথা।"
+          },
+          {
+            "en": "At-Tabari draws the principle out. My favouring with guidance those I favoured, he has Allah say, is a return for their thanks, and leaving the others without it is a penalty for ingratitude, not for the wealth of the wealthy or the poverty of the poor. Reward and punishment are earned only by the deeds a person has done, since wealth and poverty, weakness and strength, are not the doing of His creatures. A full purse earns nothing by being full, and an empty purse earns nothing by being empty.",
+            "bn": "এখান থেকে তাবারী মূলনীতিটা বের করেন। তাঁর ব্যাখ্যায় আল্লাহ বলছেন: যাদের হেদায়েত দিয়ে অনুগ্রহ করেছি, তা তাদের শোকরের প্রতিদান; আর অন্যদের তা থেকে বঞ্চিত রাখা নাশোকরির শাস্তি। ধনীর ধন বা গরিবের অভাব এর কারণ নয়। মানুষ সওয়াব বা শাস্তি পায় কেবল নিজের করা আমলের জন্য, কারণ প্রাচুর্য ও অভাব, দুর্বলতা ও শক্তি সৃষ্টির নিজের কাজ নয়। কথাটা দুই দিকেই খাটে। ভরা থলে ভরা বলেই কিছু অর্জন করে না, খালি থলেও খালি বলেই কিছু অর্জন করে না।"
+          },
+          {
+            "en": "Who, then, are the grateful? Al-Baghawi says those who gave thanks for Islam when Allah guided them to it. Al-Qurtubi has Allah favouring them with faith rather than the chiefs, whose disbelief He knew, and adds, as it is said, those who will be thankful for Islam once guided to it. Ibn Kathir looks at their words, their deeds and their inmost thoughts, and cites 29:69 on the guidance that follows. As-Sa'di gives three marks: they recognise the favour, they acknowledge it, and they carry out the righteous action it calls for.",
+            "bn": "তাহলে শোকরগুজার কারা? বাগাভী বলেন, আল্লাহ ইসলামের পথ দেখানোর পর যারা তার শোকর করেছে। কুরতুবীর ব্যাখ্যায়, আল্লাহ ঈমান দিয়ে অনুগ্রহ করেছেন এদের, নেতাদের নয়, কারণ নেতাদের কুফর তাঁর জানা ছিল। ‘বলা হয়’ বলে তিনি আরেকটি মত জুড়ে দেন: পথ দেখানো হলে যারা ইসলামের শোকর করবে। ইবন কাসীর তাকান তাদের কথা, কাজ আর মনের গভীরের দিকে, আর এর পরে যে হেদায়েত আসে তার জন্য আনেন ২৯:৬৯। সা'দী দেন তিনটি চিহ্ন: তারা নিয়ামত চেনে, তা স্বীকার করে, আর নিয়ামত যে নেক আমল দাবি করে তা করে দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ranking No One by This Verse",
+          "bn": "এ আয়াত দিয়ে কাউকে মাপা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what certain men of Quraysh said about certain believers. It licenses nothing against any living person or community. It does not make the wealthy into deniers or the poor grateful by default, and it gives no one the right to call a neighbour ungrateful, because the knowing is left to Allah. Ibn Kathir adds here a hadith on where Allah looks, at hearts and deeds and not at outward form. Muslim records one close to it (2564), and its wording is in the reflection on 34:37.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কুরাইশের কিছু লোক কিছু মুমিনকে নিয়ে যা বলেছিল, আয়াতটি তারই বর্ণনা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এতে ধনী মাত্রই অস্বীকারকারী হয়ে যায় না, গরিব মাত্রই শোকরগুজারও হয় না। প্রতিবেশীকে নাশোকর বলার অধিকারও কেউ পায় না, কারণ সে জানাটা আল্লাহর জন্য রাখা। ইবন কাসীর এখানে একটি হাদীস আনেন: আল্লাহ বাইরের চেহারা নয়, দেখেন অন্তর ও আমল। এর কাছাকাছি একটি হাদীস মুসলিমে আছে (২৫৬৪), তার ভাষ্য আছে ৩৪:৩৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What remains is the sentence itself, which is easy to think without ever saying. It comes when someone with less schooling understands the Quran better than I do. Ma'arif al-Qur'an takes two counsels from these verses: no one may look down on a person for torn clothes or a broken state, and Allah's favours grow with thanks given in word and in deed. So when the question rises, am I still asking why them, or have I begun to thank Him for what is already mine?",
+            "bn": "বাকি থাকে বাক্যটি, যা মুখে না এনেও মনে মনে বলা খুব সহজ। কম পড়াশোনা জানা কেউ যখন কুরআন আমার চেয়ে ভালো বোঝে, তখন এটি মনে আসে। মাআরিফুল কুরআন এ আয়াতগুলো থেকে দুটি উপদেশ নেয়। ছেঁড়া কাপড় বা ভাঙা অবস্থা দেখে কাউকে তুচ্ছ করা যাবে না। আর কথায় ও কাজে শোকর করলে আল্লাহর নিয়ামত বাড়তে থাকে। প্রশ্নটা যখন মনে ওঠে, আমি কি তখনও বলছি ‘ও কেন’, নাকি যা আমার হাতে আছে তার শোকর শুরু করেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "6:54": {
     "sections": [
       {

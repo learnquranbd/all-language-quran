@@ -76681,6 +76681,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Falsehood leaves when truth truly arrives. Learn the truth, live by it and say it clearly, and begin with the untruths in your own life before anyone else's.",
     "lessonBn": "সত্য সত্যিই এসে পৌঁছালে মিথ্যা চলে যায়। সত্যকে শিখুন, মেনে চলুন, পরিষ্কার করে বলুন। আর শুরু করুন অন্যের নয়, নিজের জীবনের অসত্য দিয়ে।"
+  },
+  "6:53": {
+    "reflectionEn": "It stings when a good thing reaches someone I had placed below me. The new colleague is praised, the quiet neighbour is given a love of prayer, the one without my schooling understands first. Something in me asks: him, out of all of us? This verse lets me hear that question from outside. Allah tells us that He tests people through one another, and that the proud failed when they saw the poor walk ahead of them into faith. They measured the gift by the standing of those who received it. The answer does not mention standing at all. It asks about thanks. So the matter is no longer who deserves to be ahead of me, but what I have done with what I already hold.",
+    "reflectionBn": "যাকে নিজের নিচে বসিয়ে রেখেছি, ভালো কিছু তার হাতে পৌঁছালে বুকে বিঁধে। নতুন সহকর্মী প্রশংসা পায়, চুপচাপ প্রতিবেশীর মনে নামাজের টান জাগে, আমার মতো পড়াশোনা যার নেই সে-ই আগে বুঝে ফেলে। ভেতর থেকে কেউ বলে ওঠে: এত মানুষ থাকতে ও? এ আয়াত প্রশ্নটা আমাকে বাইরে থেকে শুনিয়ে দেয়। আল্লাহ জানাচ্ছেন, মানুষকে তিনি মানুষ দিয়েই পরীক্ষা করেন। গরিবদের ঈমানের পথে এগিয়ে যেতে দেখে অহংকারীরা সে পরীক্ষায় আটকে গেল। তারা নিয়ামত মাপল যে পেয়েছে তার মর্যাদা দিয়ে। জবাবে মর্যাদার কথাই নেই, আছে শোকরের কথা। তাই আমার আগে থাকার যোগ্য কে, সে হিসাব আর থাকে না। হিসাব এখন এটুকু: যা হাতে আছে, তা নিয়ে আমি কী করেছি?",
+    "pointsEn": [
+      "Whose good fortune has lately made me ask, even silently, why them and not me?",
+      "Have I ever turned away from something true because of the person who brought it or the people who had already accepted it?",
+      "Who in my life have I quietly ranked below me, and what might Allah be testing in me through that person?",
+      "If gratitude were the only thing measured today, what would I have to show for it in words and in deeds?",
+      "Which gift of faith do I treat as something I earned rather than something I was given?"
+    ],
+    "pointsBn": [
+      "ইদানীং কার ভালো কিছু দেখে মনে মনে হলেও বলেছি, ও কেন, আমি কেন নই?",
+      "কথাটা কে এনেছে বা আগে কারা মেনে নিয়েছে, শুধু সেটা দেখে কি কখনো সত্য থেকে মুখ ফিরিয়েছি?",
+      "কাকে আমি চুপচাপ নিজের নিচে বসিয়ে রেখেছি? সেই মানুষটিকে দিয়ে আল্লাহ আমার ভেতরের কী পরীক্ষা করছেন?",
+      "আজ যদি শুধু শোকরটাই মাপা হতো, কথায় আর কাজে দেখানোর মতো আমার কী থাকত?",
+      "ঈমানের কোন নিয়ামতকে আমি নিজের অর্জন ভাবি, অথচ তা আমাকে দেওয়া হয়েছে?"
+    ],
+    "lessonEn": "When good reaches someone you had ranked below you, do not question the gift; accept the truth whoever holds it, and answer what you have been given with thanks.",
+    "lessonBn": "যাকে নিজের নিচে ভাবতেন, ভালো কিছু তার কাছে পৌঁছালে সে দান নিয়ে প্রশ্ন তুলবেন না। সত্য যার হাতেই থাক মেনে নিন, আর নিজে যা পেয়েছেন তার জবাব দিন শোকর দিয়ে।"
   }
 };
 
