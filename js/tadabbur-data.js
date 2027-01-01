@@ -72043,6 +72043,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take the prayer with you on every journey, and accept the ease Allah gives in it as a gift, without guilt and without letting the prayer go.",
     "lessonBn": "প্রতিটি সফরে নামাজকে সঙ্গে রাখুন। আল্লাহ তাতে যে সহজ করে দিয়েছেন, তা উপহার হিসেবে নিন: মনে অপরাধবোধ না রেখে, আবার নামাজ ছেড়ে না দিয়ে।"
+  },
+  "5:89": {
+    "reflectionEn": "By Allah, I say, and the words are out before I have weighed them. This verse knows that about people. What is idle in our oaths is not held against us; what the heart has tied itself to is. And if I break such an oath, the way back runs through other people: ten who are fed from the middle of what my own family eats, or ten who are clothed, or someone set free. If I have none of that to give, there are three days of fasting. For a real case I ask a scholar. Only then comes the short command: guard your oaths. So before His name reaches my lips again, I can ask: do I mean this, and will I still stand by it tomorrow?",
+    "reflectionBn": "আল্লাহর কসম, বলে ফেলি, আর কথাটা মেপে দেখার আগেই মুখ থেকে বেরিয়ে যায়। মানুষের এই স্বভাব আয়াতটি জানে। কসমের অনর্থক কথার জন্য পাকড়াও নেই। পাকড়াও আছে সেই কসমে, যার সঙ্গে অন্তর নিজেকে বেঁধেছে। তেমন কসম ভাঙলে ফেরার পথটা যায় অন্য মানুষের ঘর হয়ে: নিজের পরিবারকে যা খাওয়াই তার মাঝারি মানের খাবার দশজনকে, অথবা দশজনকে কাপড়, অথবা একজন মানুষের মুক্তি। এর কিছুই দেওয়ার সামর্থ্য না থাকলে তিন দিন রোজা। বাস্তব কোনো ঘটনায় আলেমের কাছে জেনে নেব। এত কিছুর পরে আসে ছোট্ট আদেশটা: তোমাদের কসম রক্ষা করো। তাই তাঁর নাম আবার মুখে আনার আগে থেমে নিজেকে জিজ্ঞেস করতে পারি: কথাটা কি মন থেকে বলছি? কাল সকালেও কি এতে অটল থাকব?",
+    "pointsEn": [
+      "How often do I say by Allah in a day, and how many of those times did it need saying?",
+      "Is there an oath or a solemn promise I broke and then quietly stopped thinking about?",
+      "Have I sworn in anger to stay away from something good, and am I still hiding behind it?",
+      "If I had to feed ten people from what my family ate this week, what would be on the plate?",
+      "Would people believe my plain yes or no, or have I taught them to wait for an oath?"
+    ],
+    "pointsBn": [
+      "দিনে কতবার 'আল্লাহর কসম' বলি? তার মধ্যে কতবার সত্যিই বলার দরকার ছিল?",
+      "এমন কোনো কসম বা পাকা কথা কি আছে, যা ভেঙেছি, তারপর চুপচাপ ভুলে থেকেছি?",
+      "রাগের মাথায় কোনো ভালো কাজ না করার কসম খেয়েছি কি? আজও কি তার আড়ালে লুকিয়ে আছি?",
+      "এ সপ্তাহে আমার পরিবার যা খেয়েছে, তা থেকে দশজনকে খাওয়াতে হলে তাদের পাতে কী উঠত?",
+      "আমার সাদামাটা হ্যাঁ বা না শুনে লোকে কি বিশ্বাস করে, নাকি আমিই তাদের কসমের অপেক্ষায় থাকতে শিখিয়েছি?"
+    ],
+    "lessonEn": "Keep Allah's name for what you truly mean, stand by what you swear, and if you break an oath, mend it by the way He has shown.",
+    "lessonBn": "আল্লাহর নাম মুখে আনুন যখন কথাটা সত্যিই মন থেকে বলছেন। কসম খেলে তা রাখুন, আর ভেঙে ফেললে তাঁর দেখানো পথেই তা শুধরে নিন।"
   }
 };
 

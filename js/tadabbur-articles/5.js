@@ -8839,6 +8839,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:89": {
+    "sections": [
+      {
+        "h": {
+          "en": "What About Our Oaths?",
+          "bn": "আমাদের কসমগুলোর কী হবে?"
+        },
+        "p": [
+          {
+            "en": "In 5:87 the believers were told not to forbid themselves the good things Allah has made lawful. But some of them had already sworn. At-Tabari carries from Ibn 'Abbas (RA) that when that verse came down about the people who had denied themselves women and meat, they asked: Messenger of Allah, what shall we do with the oaths we have sworn? Then Allah sent down this verse. At-Tabari takes the report to show that they had sealed their resolve with oaths, and he gives no grading for it. Who those Companions were is told at 5:87.",
+            "bn": "৫:৮৭ আয়াতে মুমিনদের বলা হয়েছিল, আল্লাহ যে ভালো জিনিস হালাল করেছেন তা নিজেদের উপর হারাম কোরো না। কিন্তু কেউ কেউ তো আগেই কসম খেয়ে বসেছেন। তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: যাঁরা নিজেদের জন্য স্ত্রীসঙ্গ ও গোশত বন্ধ করেছিলেন, তাঁদের নিয়ে সেই আয়াত নাযিল হলে তাঁরা জিজ্ঞেস করলেন, হে আল্লাহর রাসূল, আমরা যে কসম খেয়েছি, সেগুলোর কী করব? তখন আল্লাহ এ আয়াত নাযিল করেন। তাবারীর কাছে এ বর্ণনা দেখায়, তাঁরা নিজেদের সিদ্ধান্ত কসম দিয়ে পাকা করেছিলেন। বর্ণনাটির মান তিনি জানান না। ওই সাহাবীরা কারা, তা আছে ৫:৮৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Many people still carry their question: I swore, and now I see I should not have. The verse answers in forty-five words. It sets aside the idle oath, holds people to what they meant, opens a way out through feeding, clothing or freeing, with a fast for whoever can do none of these, and then says, guard your oaths. The commentators differ on several details; their views are reported here by name, with no choice made among them. Anyone with a real oath to settle should ask a qualified scholar.",
+            "bn": "প্রশ্নটা আজও অনেকের মনে: কসম তো খেয়েছি, এখন বুঝছি খাওয়া ঠিক হয়নি। আয়াতটি জবাব দেয় ৪৫টি শব্দে। অনর্থক কসমকে সে একপাশে রাখে, আর মন থেকে খাওয়া কসমের জন্য দায়ী করে। বেরোনোর পথও খুলে দেয়: খাওয়ানো, কাপড় দেওয়া বা মুক্ত করা, আর যার এসবের সামর্থ্য নেই তার জন্য রোজা। তারপর বলে, তোমাদের কসম রক্ষা করো। কয়েকটি খুঁটিনাটিতে তাফসীরকারদের মত আলাদা। এ লেখা নাম ধরে মতগুলো জানায়, কোনোটা বেছে দেয় না। যাঁর সামনে সত্যিকারের কোনো কসমের মাসআলা আছে, তিনি যোগ্য আলেমের কাছে জেনে নেবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Oaths the Heart Never Tied",
+          "bn": "যে কসমে মনের সায় ছিল না"
+        },
+        "p": [
+          {
+            "en": "La yu'akhidhukumu-llahu bi-l-laghwi fi aymanikum: Allah does not take you to task for the laghw, the idle part, in your oaths. What counts as laghw? Al-Bukhari (4613) records from 'A'isha (RA): \"This verse, 'Allah does not take you to task for the laghw in your oaths', was revealed about a man's saying: No, by Allah, and, Yes, by Allah.\" (our translation) Such phrases slip out while people talk. In at-Tabari she puts it another way: the laghw of an oath is what the swearer has not tied his heart to.",
+            "bn": "লা ইউআখিযুকুমুল্লাহু বিল-লাগবি ফী আইমানিকুম: তোমাদের কসমের মধ্যে যা লাগব, যা অনর্থক, তার জন্য আল্লাহ তোমাদের পাকড়াও করেন না। লাগব তাহলে কোনটা? বুখারীতে (৪৬১৩) আয়িশা (রাঃ) থেকে এসেছে: \"'তোমাদের কসমের লাগবের জন্য আল্লাহ তোমাদের পাকড়াও করেন না', এ আয়াত নাযিল হয়েছে মানুষের এমন কথা নিয়ে: না, আল্লাহর কসম; হ্যাঁ, আল্লাহর কসম।\" (আমাদের অনুবাদ) কথা বলতে বলতে এমন কসম মুখ ফসকে বেরিয়ে যায়। তাবারীতে তাঁর আরেকটি কথা আছে: কসমের লাগব হলো তা, যার সঙ্গে কসমকারী নিজের অন্তরকে বাঁধেনি।"
+          },
+          {
+            "en": "Others looked elsewhere. Al-Hasan and Abu Malik, in at-Tabari, describe a person who swears that a thing is so, believing it, when it is not. Sa'id ibn Jubayr says it is an oath to do something sinful: Allah does not take the man to task for giving the sin up, and he expiates his oath. Ibn Kathir lists still more: an oath in jest, in anger, in forgetfulness, or to give up food, drink or clothing. He links swearing on a strong presumption to Abu Hanifa and Ahmad, and the unintended oath to ash-Shafi'i.",
+            "bn": "অন্যরা লাগব খুঁজেছেন অন্য জায়গায়। তাবারীতে হাসান ও আবু মালিক এমন লোকের কথা বলেন, যে কোনো বিষয়কে সত্য ভেবেই কসম খায়, অথচ আসলে তা সত্য নয়। সাঈদ ইবন জুবাইরের কাছে এ হলো গুনাহের কাজ করার কসম। সে গুনাহ ছেড়ে দিলে আল্লাহ তাকে পাকড়াও করেন না, আর সে কসমের কাফফারা দেয়। ইবন কাসীরের তালিকা আরও লম্বা: ঠাট্টায়, রাগে বা ভুলে খাওয়া কসম, কিংবা খাবার, পানীয় বা কাপড় ছাড়ার কসম। প্রবল ধারণার উপর খাওয়া কসমের মতটি তিনি দেন আবু হানীফা ও আহমাদের নামে, আর অনিচ্ছায় মুখে আসা কসমের মতটি শাফিঈর নামে।"
+          },
+          {
+            "en": "Ibn Kathir himself calls the unintended oath the correct meaning, because the verse goes on to speak of what you have bound. As-Sa'di keeps two senses together: an oath with no intention behind it, and an oath sworn by somebody who thinks he is truthful and turns out not to be. The question touches what is owed: at-Tabari reports that some early voices, Sa'id ibn Jubayr among them, attached the expiation to the laghw itself. He prefers the other reading: its expiation belongs to the oaths that people have bound.",
+            "bn": "ইবন কাসীর নিজে অনিচ্ছায় মুখে আসা কসমকেই সঠিক অর্থ বলেন, কারণ আয়াতটি এরপরই বলে তোমরা যা বেঁধে নিয়েছ তার কথা। সা'দী দুটি অর্থ একসঙ্গে রাখেন: যে কসমের পেছনে কোনো নিয়ত নেই, আর যে কসম খেয়ে মানুষ নিজেকে সত্যবাদী ভাবে, পরে দেখা যায় কথাটা ঠিক ছিল না। প্রশ্নটা কাফফারার সঙ্গেও জড়িত। তাবারী জানান, প্রথম যুগের কেউ কেউ কাফফারাকে লাগবের সঙ্গেই জুড়েছিলেন, তাঁদের মধ্যে সাঈদ ইবন জুবাইরও আছেন। তাঁর নিজের পছন্দ অন্য মতটি: কাফফারা সেই কসমের, যা মানুষ মন থেকে বেঁধেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like the Tying of a Rope",
+          "bn": "দড়িতে গিঁট দেওয়ার মতো"
+        },
+        "p": [
+          {
+            "en": "Wa-lakin yu'akhidhukum bima 'aqqadtumu-l-ayman: but He takes you to task for the oaths you have bound. Al-Qurtubi says binding is of two kinds: physical, like the tying of a rope, and by rule, like the concluding of a sale. The reciters carry the verb in more than one form. With the doubled qaf, at-Tabari explains, it means you confirmed the oaths and repeated them; with the single qaf, you made them binding on yourselves and your hearts resolved on them. Mujahid explains it as what you did on purpose.",
+            "bn": "ওয়া লাকিন ইউআখিযুকুম বিমা আক্কাদতুমুল আইমান: কিন্তু তিনি তোমাদের পাকড়াও করেন সেই কসমের জন্য, যা তোমরা বেঁধে নিয়েছ। কুরতুবী বলেন, বাঁধন দুই রকম। একটা হাতে ছোঁয়া যায়, যেমন দড়ি বাঁধা। অন্যটা বিধানের, যেমন বেচাকেনা পাকা করা। কারীরা ক্রিয়াটি একাধিক রূপে পড়েন। তাবারীর ব্যাখ্যায়, কাফে তাশদীদ থাকলে অর্থ: তোমরা কসম জোরদার করেছ, বারবার বলেছ। তাশদীদ না থাকলে অর্থ: তোমরা তা নিজেদের উপর আবশ্যক করেছ, আর তোমাদের অন্তর তাতে স্থির হয়েছে। মুজাহিদের ব্যাখ্যা: যা তোমরা ইচ্ছা করে করেছ।"
+          },
+          {
+            "en": "Most of what follows concerns an oath about the future: I will do this, or I will not, and then the opposite happens. An oath that knowingly lies about the past is another matter. Ma'arif al-Qur'an calls it a grave major sin that needs repentance, and says no expiation is due for it. Al-Qurtubi gives this as the majority view and calls it sound, while ash-Shafi'i held that such an oath does need expiation. The first view is no comfort to a liar: the oath that seizes another's wealth, al-Qurtubi relays, is too great for this expiation to cover.",
+            "bn": "এরপরের বেশির ভাগ কথা ভবিষ্যতের কসম নিয়ে: এটা করব, বা করব না, তারপর ঘটে উল্টোটা। জেনেশুনে অতীত নিয়ে মিথ্যা কসম আলাদা ব্যাপার। মাআরিফুল কুরআন একে গুরুতর কবীরা গুনাহ বলে। এর জন্য তওবা লাগে, আর এ মতে এর কোনো কাফফারা নেই। কুরতুবী জানান, এটাই অধিকাংশের মত, আর তিনি নিজেও একেই সঠিক বলেন। শাফিঈর মতে এমন কসমেও কাফফারা লাগে। প্রথম মতটি শুনে মিথ্যাবাদীর স্বস্তি পাওয়ার কিছু নেই। কুরতুবী উদ্ধৃত করেন, যে কসম দিয়ে অন্যের সম্পদ কেড়ে নেওয়া হয়, তা এত বড় যে কসমের কাফফারা দিয়ে তা ঢাকা পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Plates From Your Kitchen",
+          "bn": "নিজের হাঁড়ি থেকে দশজনের খাবার"
+        },
+        "p": [
+          {
+            "en": "Fa-kaffaratuhu it'amu 'asharati masakin: its expiation is feeding ten needy people, min awsati ma tut'imuna ahlikum, from the middle of what you feed your families. 'Ata', in at-Tabari, explains the middle as the most balanced of it, and al-Qurtubi as a place between two places; the view that it means the best is mentioned at 5:87. Ibn Majah (2113) records, giving no grading, Ibn 'Abbas (RA) saying that some men fed their families in plenty and others in hardship, and then these words came down.",
+            "bn": "ফাকাফফারাতুহূ ইতআমু আশারাতি মাসাকীন: এর কাফফারা দশজন মিসকীনকে খাওয়ানো, মিন আওসাতি মা তুতইমূনা আহলীকুম, তোমরা নিজেদের পরিবারকে যা খাওয়াও তার মাঝারি মান থেকে। তাবারীতে আতার ব্যাখ্যা: মাঝারি মানে সবচেয়ে ভারসাম্যপূর্ণ খাবার। কুরতুবীর কথায়, দুই অবস্থানের মাঝের অবস্থান। শব্দটির অর্থ সবচেয়ে ভালো, এ মতটি আছে ৫:৮৭ আয়াতের আলোচনায়। ইবন মাজাহ (২১১৩) মান না জানিয়ে ইবন আব্বাস (রাঃ)-এর কথা আনেন: কেউ পরিবারকে খাওয়াত সচ্ছলভাবে, কেউ খাওয়াত টানাটানির মধ্যে, তখন এ কথাগুলো নাযিল হয়।"
+          },
+          {
+            "en": "The early answers sound like a kitchen. Ibn 'Umar (RA), in at-Tabari, names bread with dates, bread with ghee and bread with oil, and calls bread with meat the best. A man told Shurayh that he had sworn and fallen into sin over it, and asked what the middle of his family's food was. Bread, oil and vinegar are good, said Shurayh. The man kept asking, and three times got nothing more. And if I fed them bread and meat? That, said Shurayh, is the highest of your family's food and of people's food.",
+            "bn": "প্রথম যুগের জবাবগুলো শুনলে রান্নাঘরের কথা মনে হয়। তাবারীতে ইবন উমর (রাঃ) নাম করেন রুটি আর খেজুর, রুটি আর ঘি, রুটি আর তেলের। রুটি আর গোশতকে তিনি বলেন সবচেয়ে ভালো। এক লোক শুরাইহকে জানাল, সে কসম খেয়ে গুনাহে পড়েছে, আর জিজ্ঞেস করল তার পরিবারের মাঝারি খাবার কোনটা। শুরাইহ বললেন, রুটি, তেল আর সিরকা, বেশ ভালো। লোকটি আবার জিজ্ঞেস করল। তিনবারই শুরাইহ এর বেশি কিছু বললেন না। যদি রুটি আর গোশত খাওয়াই? শুরাইহ বললেন, সে তো তোমার পরিবারের আর সব মানুষের সেরা খাবার।"
+          },
+          {
+            "en": "On quantity they differ. Zayd ibn Thabit, Ibn 'Abbas and Ibn 'Umar are reported as saying one mudd, a small dry measure, for each person, and ash-Shafi'i held this. 'Umar and 'Ali are reported as saying half a sa', which is two mudds; Abu Hanifa said half a sa' of wheat or a full sa' of anything else. 'Ali is also reported as saying a midday and an evening meal, while al-Hasan and Ibn Sirin thought one meal enough. At-Tabari ties the amount to the home: two mudds from a household at ease, one from a household in straits.",
+            "bn": "পরিমাণ নিয়ে মতভেদ আছে। যায়দ ইবন সাবিত, ইবন আব্বাস ও ইবন উমর (রাঃ) থেকে বর্ণিত, প্রত্যেকের জন্য এক মুদ, শস্য মাপার ছোট একটি মাপ। শাফিঈর মতও তা-ই। উমর ও আলী (রাঃ) থেকে বর্ণিত আধা সা', অর্থাৎ দুই মুদ। আবু হানীফা বলেন, গম হলে আধা সা', অন্য কিছু হলে পুরো এক সা'। আলী (রাঃ) থেকে দুপুর ও রাতের খাবারের কথাও এসেছে। হাসান ও ইবন সীরীনের মতে এক বেলাই যথেষ্ট। তাবারী পরিমাণটা বাঁধেন ঘরের অবস্থার সঙ্গে: সচ্ছল ঘর থেকে দুই মুদ, টানাটানির ঘর থেকে এক মুদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Garment for Each",
+          "bn": "প্রত্যেকের গায়ে একটি কাপড়"
+        },
+        "p": [
+          {
+            "en": "Aw kiswatuhum: or clothing them. Here too the answers vary. Mujahid says the least is one garment and the most is whatever you wish. Ash-Shafi'i accepted anything called clothing, such as a shirt, a waist-wrap or a turban. Malik and Ahmad, in Ibn Kathir, asked for what a person may pray in, man or woman, each accordingly; as-Sa'di says the same. Sa'id ibn al-Musayyab described a turban to wind round the head and a cloak to wrap up in. Abu Musa (RA), after an oath of his own, gave two garments.",
+            "bn": "আও কিসওয়াতুহুম: অথবা তাদের কাপড় দেওয়া। এখানেও জবাব নানা রকম। মুজাহিদ বলেন, কমপক্ষে একটি কাপড়, আর বেশি যত ইচ্ছা। শাফিঈর মতে যাকে পোশাক বলা যায় তা-ই চলে, যেমন জামা, লুঙ্গি বা পাগড়ি। ইবন কাসীরের বর্ণনায় মালিক ও আহমাদ চান এমন কাপড়, যাতে নামাজ পড়া যায়, পুরুষ বা নারী যার যেমন দরকার। সা'দীও তা-ই বলেন। সাঈদ ইবনুল মুসাইয়িবের কথায়, মাথায় জড়ানোর পাগড়ি আর গায়ে জড়ানোর চাদর। আবু মূসা (রাঃ) নিজের এক কসমের পর দুটি কাপড় দিয়েছিলেন।"
+          },
+          {
+            "en": "At-Tabari holds that the word covers whatever is called clothing, from one garment upwards. Ibn al-'Arabi, quoted by al-Qurtubi, longed to hear someone say that only clothing which shields from the harm of heat and cold will do, just as the food must fill a person. The Muyassar leaves the amount to what custom counts as enough. Behind all these answers, as this article sees it, stands a person who will walk home wearing what was given.",
+            "bn": "তাবারীর মতে, একটি কাপড় থেকে শুরু করে যা কিছুকে পোশাক বলা যায়, শব্দটি তার সবই ধরে। কুরতুবীর উদ্ধৃতিতে ইবনুল আরাবীর বড় সাধ ছিল, কেউ বলুক: গরম আর শীতের কষ্ট থেকে বাঁচায় এমন পোশাক ছাড়া চলবে না, যেমন খাবারেও পেট ভরা চাই। মুয়াসসার পরিমাণটা ছেড়ে দেয় প্রচলিত রীতির উপর, লোকে যাকে যথেষ্ট বলে। এ লেখার চোখে, সব জবাবের পেছনে দাঁড়িয়ে আছে একই মানুষ: উপহারের কাপড়টা গায়ে দিয়ে যে বাড়ি ফিরবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hands Untied From the Neck",
+          "bn": "ঘাড় থেকে খুলে দেওয়া হাত"
+        },
+        "p": [
+          {
+            "en": "Aw tahriru raqabah: or the freeing of a neck. These words speak into a world where people were held in slavery. They are explained here in that setting, and give no leave to hold anyone. At-Tabari says they mean releasing a slave from the bondage of servitude and its humiliation. Why a neck? When the Arabs took a captive, he explains, they tied his hands to his neck with a fetter or a rope, and when they let him go they untied them. So the neck came to stand for the whole person.",
+            "bn": "আও তাহরীরু রাকাবাহ: অথবা একটি ঘাড় মুক্ত করা। কথাগুলো এসেছে এমন এক সমাজে, যেখানে মানুষকে দাস করে রাখা হতো। এখানে সেই প্রেক্ষাপটেই এর ব্যাখ্যা, কাউকে দাস বানানোর অনুমতি এতে নেই। তাবারী বলেন, এর অর্থ দাসকে দাসত্বের বন্দিত্ব আর তার অপমান থেকে ছাড়িয়ে আনা। ঘাড় কেন? তাঁর ব্যাখ্যা: আরবরা কাউকে বন্দি করলে বেড়ি বা দড়ি দিয়ে তার হাত ঘাড়ের সঙ্গে বাঁধত, আর ছেড়ে দিলে সেই বাঁধন খুলে দিত। এভাবেই ঘাড় বলতে গোটা মানুষটাকে বোঝানো হলো।"
+          },
+          {
+            "en": "Ash-Shafi'i, al-Qurtubi and as-Sa'di say the person freed should be a believer, since another verse states that condition (4:92, on killing by mistake). Abu Hanifa and at-Tabari say this verse left it open. All agree, at-Tabari reports, that any of the three may be chosen. Ibn Kathir notes that they climb from the easier to the harder. Al-Qurtubi thinks food came first because need was so widespread in the Hijaz, and Ibn al-'Arabi weighs the case at hand: if you know people in need, feeding is better.",
+            "bn": "শাফিঈ, কুরতুবী ও সা'দী বলেন, যাকে মুক্ত করা হবে সে মুমিন হওয়া চাই, কারণ অন্য আয়াতে সেই শর্ত আছে (৪:৯২, ভুলে হত্যার প্রসঙ্গে)। আবু হানীফা ও তাবারী বলেন, এ আয়াত বিষয়টি খোলা রেখেছে। যার উপর কাফফারা, সে তিনটির যেকোনোটি বেছে নিতে পারে, তাবারীর কথায় এতে সবাই একমত। ইবন কাসীর দেখান, তিনটি সাজানো সহজ থেকে কঠিনের দিকে। কুরতুবীর মতে খাবার আগে এসেছে, কারণ হিজাজে অভাব ছিল ব্যাপক। ইবনুল আরাবী দেখেন সামনের অবস্থা: অভাবী মানুষের খোঁজ জানা থাকলে খাওয়ানোই উত্তম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If There Is Nothing to Give",
+          "bn": "দেওয়ার মতো কিছু না থাকলে"
+        },
+        "p": [
+          {
+            "en": "Fa-man lam yajid fa-siyamu thalathati ayyam: whoever does not find the means, a fast of three days. The fast is for those who can do none of the three. Who are they? At-Tabari says: whoever, when he broke the oath, had only that day and night's food for himself and his dependants, with nothing over; he reports a similar view from ash-Shafi'i. Sa'id ibn Jubayr said that even a person with only three dirhams should feed others. Abu Hanifa, in al-Qurtubi, counted as unable whoever did not own the amount that makes zakat due.",
+            "bn": "ফামান লাম ইয়াজিদ ফাসিয়ামু সালাসাতি আইয়াম: যে সামর্থ্য পায় না, তার জন্য তিন দিনের রোজা। তিনটির একটিও যে পারে না, রোজা তার জন্য। সে কে? তাবারী বলেন, কসম ভাঙার সময় যার কাছে নিজের ও পরিবারের সেই দিন আর রাতের খাবারটুকু ছাড়া বাড়তি কিছু নেই। শাফিঈ থেকেও তিনি কাছাকাছি মত জানান। সাঈদ ইবন জুবাইর বলেন, যার কাছে মাত্র তিন দিরহাম আছে সেও খাওয়াবে। কুরতুবীর বর্ণনায় আবু হানীফার মতে, যাকাত ফরজ হওয়ার মতো সম্পদ যার নেই, সে-ই অসমর্থ।"
+          },
+          {
+            "en": "Must the days run together? Abu Hanifa and ath-Thawri said yes. Their grounds are a wording related from some Companions that is not in our copies of the Qur'an, mentioned at 5:87, and comparison with the fasts of other expiations. Malik, and ash-Shafi'i in one of his two views, accepted them apart, since the verse says only three days. At-Tabari agrees that either way is enough, yet he prefers to join them, because nobody disputes that this suffices.",
+            "bn": "দিনগুলো কি একটানা হতে হবে? আবু হানীফা ও সাওরী বলেন, হ্যাঁ। তাঁদের দলিল কয়েকজন সাহাবী থেকে বর্ণিত এমন শব্দরূপ, যা আমাদের মুসহাফে নেই; তার উল্লেখ আছে ৫:৮৭ আয়াতের আলোচনায়। সঙ্গে আছে অন্য কাফফারার রোজার সঙ্গে তুলনা। মালিক, আর দুই মতের একটিতে শাফিঈ, আলাদা আলাদা দিনেও রাখা চলে বলেন, কারণ আয়াতে আছে শুধু ৩ দিনের কথা। তাবারীও বলেন, দুভাবেই হয়। তবু একটানা রাখাই তাঁর পছন্দ, কারণ তা যে যথেষ্ট, এ নিয়ে কারও দ্বিমত নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before and After You Swear",
+          "bn": "কসমের আগে, কসমের পরে"
+        },
+        "p": [
+          {
+            "en": "Wa-hfazu aymanakum: and guard your oaths. Having shown how to mend an oath, the verse asks for it to be kept. Al-Baghawi reports two senses: do not swear; or, once you have sworn, do not break it, and he calls the second sounder. Ibn Kathir quotes at-Tabari's sense, do not leave them without expiation, and al-Qurtubi says to hasten to it. The Muyassar gathers all three: avoid swearing, or keep the oath if you swear, or expiate if you do not keep it.",
+            "bn": "ওয়াহফাযূ আইমানাকুম: আর তোমাদের কসম রক্ষা করো। ভাঙা কসম শুধরানোর পথ দেখিয়ে আয়াতটি এবার চায়, কসম যেন অটুট থাকে। বাগাভী দুটি অর্থ জানান: কসমই খেয়ো না; অথবা কসম খেলে তা ভেঙো না। দ্বিতীয়টিকে তিনি বেশি সঠিক বলেন। ইবন কাসীর তাবারীর অর্থটি আনেন: কাফফারা ছাড়া ফেলে রেখো না। কুরতুবী বলেন, কাফফারা দিতে দেরি কোরো না। মুয়াসসার তিনটিকেই এক জায়গায় আনে: কসম এড়িয়ে চলো, খেলে তা পূর্ণ করো, পূর্ণ না করলে কাফফারা দাও।"
+          },
+          {
+            "en": "As-Sa'di adds an exception: if breaking the oath is better, then guarding it fully means doing the good. Al-Bukhari (6621) records from 'A'isha (RA): \"Abu Bakr As-Siddiq had never broken his oaths till Allah revealed the expiation for the oaths. Then he said, 'If I take an oath to do something and later on I find something else better than the first one, then I do what is better and make expiation for my oath.'\" The report does not name this verse, though it speaks of the expiation being revealed.",
+            "bn": "সা'দী একটি ব্যতিক্রম যোগ করেন: কসম ভাঙাটাই যদি উত্তম হয়, তবে ভালো কাজটি করাই কসমের পূর্ণ রক্ষা। বুখারীতে (৬৬২১) আয়িশা (রাঃ) থেকে বর্ণিত: \"আল্লাহ কসমের কাফফারা নাযিল করার আগে আবু বকর সিদ্দীক কখনো কসম ভাঙেননি। এরপর তিনি বললেন, 'আমি যদি কোনো কিছুর কসম খাই, আর পরে দেখি অন্য কিছু তার চেয়ে উত্তম, তবে উত্তমটিই করি এবং আমার কসমের কাফফারা দিই।'\" বর্ণনাটি এ আয়াতের নাম নেয় না, তবে কাফফারা নাযিল হওয়ার কথা বলে।"
+          },
+          {
+            "en": "'Umar (RA) did likewise. In at-Tabari he says: I swear not to give to certain people, then it seems right to me to give to them; when you see that I have done so, feed ten needy people on my behalf. May the expiation come before the oath is broken? Al-Baghawi names Malik and ash-Shafi'i among those who allow it, the latter not for the fast, and Abu Hanifa among those who do not. Ma'arif al-Qur'an passes on some scholars' advice: keep an oath in reserve, and do not swear casually.",
+            "bn": "উমর (রাঃ)-ও তা-ই করতেন। তাবারীতে তিনি বলেন: আমি কসম খাই যে কিছু লোককে দেব না, পরে মনে হয় দেওয়াই ভালো। যখন দেখবে আমি তা করেছি, আমার পক্ষ থেকে দশজন মিসকীনকে খাইয়ে দিয়ো। কসম ভাঙার আগেই কি কাফফারা দেওয়া যায়? যাঁরা অনুমতি দেন, তাঁদের মধ্যে বাগাভী মালিক ও শাফিঈর নাম করেন, তবে শাফিঈ রোজার বেলায় তা মানেন না। যাঁরা অনুমতি দেন না, তাঁদের মধ্যে আবু হানীফা। মাআরিফুল কুরআন কয়েকজন আলেমের পরামর্শ জানায়: কসমকে তুলে রাখুন সঞ্চয়ের মতো, কথায় কথায় খাবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Thankful for Being Taught",
+          "bn": "শিখিয়ে দেওয়ার শুকরিয়া"
+        },
+        "p": [
+          {
+            "en": "So Allah makes His verses clear to you, la'allakum tashkurun, that you may be grateful. Grateful for what? As-Sa'di answers: He taught you what you did not know. Al-Qurtubi explains kaffara as a covering, so the broken oath is covered over. This article adds an observation. The first three ways all end at someone else: ten people fed, ten people clothed, one person set free. A broken word is mended by care for others. And the simpler help is to keep Allah's name for what we truly mean.",
+            "bn": "এভাবে আল্লাহ তোমাদের জন্য তাঁর আয়াত স্পষ্ট করেন, লাআল্লাকুম তাশকুরূন, যাতে তোমরা শুকরিয়া আদায় করো। কিসের শুকরিয়া? সা'দীর জবাব: তোমরা যা জানতে না, তিনি তা শিখিয়েছেন। কুরতুবীর ব্যাখ্যায় কাফফারা মানে ঢেকে দেওয়া, ভাঙা কসমটা তাতে ঢাকা পড়ে। এ লেখার নিজের একটা কথা যোগ করা যায়। প্রথম তিনটি পথই গিয়ে থামে অন্য মানুষের কাছে: দশজন খাবার পায়, দশজন কাপড় পায়, একজন মুক্তি পায়। ভাঙা কথার ক্ষতি সারে অন্যের যত্ন নিয়ে। আর তার চেয়ে সহজ উপায়: আল্লাহর নাম তুলে রাখা সেই কথার জন্য, যা আমরা সত্যিই মন থেকে বলি।"
+          }
+        ]
+      }
+    ]
+  },
   "5:90-91": {
     "sections": [
       {
