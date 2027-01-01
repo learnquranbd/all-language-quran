@@ -467,6 +467,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Third Kind of Ruling",
+          "bn": "তৃতীয় ধরনের ফয়সালা"
+        },
+        "p": [
+          {
+            "en": "Ilayhi marji'ukum jami'an: to Him is your return, all of you. The verse has twenty-eight Arabic words and leans on the previous verse. 10:3 named the Lord who created the heavens and the earth, arranges every matter and is alone to be worshipped; its own reflection covers that. At-Tabari makes the join explicit. The return, he writes, is to your Lord, who is as He has just described Himself in the verse before.",
+            "bn": "ইলাইহি মারজিউকুম জামীআ: তাঁর কাছেই তোমাদের সবার ফিরে যাওয়া। আয়াতে আরবি শব্দ আটাশটি, আর তা দাঁড়িয়ে আছে আগের আয়াতের উপর ভর করে। ১০:৩ আয়াত সেই রবের পরিচয় দিয়েছে, যিনি আকাশমণ্ডলী ও পৃথিবী সৃষ্টি করেছেন, সব বিষয় পরিচালনা করেন, ইবাদত পাওয়ার হক একা তাঁরই। সে আলোচনা ওই আয়াতের লেখায় আছে। দুই আয়াতের জোড়টা তাবারী খুলে দেখান। তাঁর কথায়, ফিরে যাওয়াটা তোমাদের সেই রবের কাছে, আগের আয়াতে যিনি এইমাত্র নিজের পরিচয় দিলেন।"
+          },
+          {
+            "en": "As-Sa'di finds an order in the sequence. First, he says, Allah mentioned His ruling of decree, which is His arranging of all things. Then came His ruling of religion, His law, whose whole aim is that He alone be worshipped without partner. Now comes the ruling of recompense: repaying deeds after death. On this reading the verse finishes a thought. The One who runs the world and tells people how to live in it is also the One who will answer what they did.",
+            "bn": "এই ধারাবাহিকতায় সা'দী একটা বিন্যাস দেখতে পান। তিনি বলেন, আল্লাহ প্রথমে জানিয়েছেন তাঁর তাকদীরের ফয়সালা, অর্থাৎ সব কিছুর পরিচালনা। এরপর এসেছে দ্বীনের ফয়সালা, তাঁর শরীআত, যার পুরো উদ্দেশ্য হলো শরিক ছাড়া একমাত্র তাঁরই ইবাদত। এবার এল প্রতিদানের ফয়সালা: মৃত্যুর পর আমলের বদলা। এভাবে পড়লে আয়াতটি একটা কথাকে পূর্ণ করে। যিনি জগৎ চালান, জগতে কীভাবে চলতে হবে তা-ও বলে দেন, মানুষ কী করল তার প্রতিদানও দেবেন তিনিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Going Back, With None Missing",
+          "bn": "ফিরবে সবাই, বাদ কেউ নয়"
+        },
+        "p": [
+          {
+            "en": "What does it mean to return to Allah? At-Tabari and the Muyassar both gloss the word as ma'ad, the coming back on the Day of Resurrection. Al-Qurtubi explains the phrase by what is met there: returning to Allah means returning to His recompense. Tantawi, in al-Tafsir al-Wasit, joins these senses. To Allah alone is your return after death, he says, so that He may call you to account for your deeds.",
+            "bn": "আল্লাহর কাছে ফিরে যাওয়া মানে কী? তাবারী ও মুয়াসসার দুজায়গাতেই শব্দটির ব্যাখ্যা মাআদ, অর্থাৎ কিয়ামতের দিনে ফিরে আসা। কুরতুবী কথাটা বোঝান সেখানে যা মিলবে তা দিয়ে: আল্লাহর কাছে ফেরা মানে তাঁর প্রতিদানের কাছে ফেরা। তানতাবী তাঁর আত-তাফসীরুল ওয়াসীতে দুটো কথাকে এক করেন। তিনি বলেন, মৃত্যুর পর তোমাদের ফিরে যাওয়া একমাত্র আল্লাহর কাছেই, যাতে তিনি তোমাদের আমলের হিসাব নেন।"
+          },
+          {
+            "en": "Then jami'an, all together. Ibn Kathir spends his first lines on this word: the return of all creatures on that Day is to Him, and He leaves not one of them out, but brings each back as He began it. As-Sa'di hears a gathering in it: He will assemble you after your death for the appointed time of a known day. Nobody is too forgotten to be included, and nobody is too important to be excused.",
+            "bn": "তারপর জামীআন, সবাই একসঙ্গে। ইবন কাসীর তাঁর প্রথম কথাগুলো খরচ করেন এই শব্দের পেছনেই: কিয়ামতের দিন গোটা সৃষ্টির ফিরে যাওয়া তাঁরই কাছে। একজনকেও তিনি ছেড়ে দেবেন না, যেভাবে শুরু করেছিলেন সেভাবেই প্রত্যেককে ফিরিয়ে আনবেন। সা'দী এতে শোনেন একত্র করার কথা: মৃত্যুর পর তিনি তোমাদের জড়ো করবেন এক জানা দিনের নির্ধারিত সময়ে। কেউ এত বিস্মৃত নয় যে বাদ পড়ে যাবে, কেউ এত বড়ও নয় যে রেহাই পাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise Folded Into the Return",
+          "bn": "ফেরার কথাতেই লুকানো ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "Wa'da Allahi haqqan: the promise of Allah, in truth. No verb of promising appears, and the commentators explain why none is needed. At-Tabari says the words to Him is your return already carry the sense of a promise, so wa'd is drawn out of them: Allah promises you, truly, that He will give you life after your death. Al-Baghawi reads it the same way, He promised you a true promise, and glosses it as truth with no breaking of it.",
+            "bn": "ওয়া'দাল্লাহি হাক্কা: আল্লাহর ওয়াদা, সত্য ওয়াদা। এখানে ওয়াদা করার কোনো ক্রিয়া নেই। কেন তার দরকার পড়েনি, তাফসীরকারেরা তা বুঝিয়ে দেন। তাবারী বলেন, 'তাঁর কাছেই তোমাদের ফিরে যাওয়া' কথাটার ভেতরেই ওয়াদার অর্থ রয়েছে, ওয়া'দ শব্দটি সেখান থেকেই বেরিয়ে এসেছে: আল্লাহ তোমাদের সত্য ওয়াদা দিচ্ছেন যে মৃত্যুর পর তোমাদের জীবিত করবেন। বাগাভীও এভাবেই পড়েন, তিনি তোমাদের সত্য ওয়াদা দিয়েছেন, আর ব্যাখ্যা করেন: এমন সত্য, যার খেলাফ হয় না।"
+          },
+          {
+            "en": "The next words, innahu yabda'u al-khalqa, are recited in two ways. Most reciters read innahu, and at-Tabari and al-Baghawi call this a fresh start: indeed He begins creation. Abu Ja'far read annahu. Al-Baghawi explains that as by the fact that He begins it. Al-Qurtubi, who calls the reciter Yazid ibn al-Qa'qa', offers two senses among others: He promised you that He begins creation and repeats it, or your return is to Him because He does.",
+            "bn": "পরের শব্দগুলো, ইন্নাহু ইয়াবদাউল খালক, দুভাবে পড়া হয়। অধিকাংশ কারী পড়েন ইন্নাহু। তাবারী ও বাগাভী বলেন, এতে নতুন বাক্য শুরু হয়: নিশ্চয়ই তিনি সৃষ্টির সূচনা করেন। আবু জা'ফর পড়েছেন আন্নাহু। বাগাভী এর অর্থ করেন, এই কারণে যে তিনি সূচনা করেন। কুরতুবী এই কারীকে ডাকেন ইয়াযীদ ইবনুল কা'কা' নামে, আর অন্য অর্থের সঙ্গে এ দুটিও সামনে রাখেন: তিনি তোমাদের ওয়াদা দিয়েছেন যে সৃষ্টির সূচনা করেন ও তা ফিরিয়ে আনেন, অথবা তোমাদের ফিরে যাওয়া তাঁর কাছে, কারণ তিনিই তা করেন।"
+          },
+          {
+            "en": "Tantawi arrives at a reason even with the common reading. The sentence, he says, works like an explanation of to Him is your return, because the goal of beginning and repeating is a recompense that fits what people did in this world. So the readings differ in how the clauses are joined. In each of them the promise and the two acts of creation stand side by side, and the hearer is meant to take them together.",
+            "bn": "প্রচলিত কিরাআত ধরেও তানতাবী কারণের অর্থে পৌঁছান। তিনি বলেন, 'তাঁর কাছেই তোমাদের ফিরে যাওয়া' কথাটার যেন কারণ জানায় এই বাক্য। কেননা সূচনা করা আর ফিরিয়ে আনার লক্ষ্যই হলো দুনিয়ার আমলের উপযুক্ত প্রতিদান। কাজেই দুই কিরাআতের তফাত বাক্যের অংশগুলো কীভাবে জোড়া লাগে, সেখানে। দুটিতেই ওয়াদা আর সৃষ্টির দুই কাজ পাশাপাশি দাঁড়িয়ে থাকে, শ্রোতাও যেন সেগুলো একসঙ্গেই শোনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Verbs, Three Moments",
+          "bn": "দুই ক্রিয়া, তিন মুহূর্ত"
+        },
+        "p": [
+          {
+            "en": "He begins creation, then repeats it. At-Tabari explains the first verb as bringing creation into existence, and the second as bringing it back alive, in the form it had on the day He began it, after it has perished and decayed. Between the two verbs lies a death the verse does not mention. Mujahid names it. In one of at-Tabari's reports from him, the clause means: He gives life, then causes death, then gives life. Al-Baghawi explains it in the same three steps.",
+            "bn": "তিনি সৃষ্টির সূচনা করেন, তারপর তা ফিরিয়ে আনেন। তাবারীর ব্যাখ্যায় প্রথম ক্রিয়ার মানে সৃষ্টিকে অস্তিত্বে আনা। দ্বিতীয়টির মানে, বিলীন হয়ে ক্ষয়ে যাওয়ার পর তাকে আবার জীবিত করে আনা, ঠিক যে গড়নে শুরুর দিনে ছিল। দুই ক্রিয়ার মাঝখানে আছে মৃত্যু, আয়াত যার কথা মুখে আনেনি। মুজাহিদ তার নাম নেন। তাবারী তাঁর থেকে যেসব বর্ণনা এনেছেন, তার একটিতে কথাটার মানে: তিনি জীবন দেন, তারপর মৃত্যু দেন, তারপর জীবন দেন। বাগাভীও এই তিনটি ধাপেই ব্যাখ্যা করেন।"
+          },
+          {
+            "en": "Al-Qurtubi keeps other possibilities open. His first gloss follows the material: He begins creation from dust, then returns it to dust. He then gives Mujahid's view, ending with life for the resurrection. After that comes another: He brings a person into being from water, then moves him from state to state. Two of these three keep the repeating within what people already see, in burial and in growth. Al-Qurtubi lists them without choosing, though his closing argument concerns the raising of the dead.",
+            "bn": "কুরতুবী আরও কয়েকটি সম্ভাবনা খোলা রাখেন। তাঁর প্রথম ব্যাখ্যা চলে উপাদান ধরে: তিনি মাটি থেকে সৃষ্টির সূচনা করেন, তারপর মাটিতেই ফিরিয়ে দেন। এরপর আনেন মুজাহিদের মত, যার শেষে আছে পুনরুত্থানের জন্য জীবন দেওয়া। তারপর আরেকটি: তিনি মানুষকে পানি থেকে সৃষ্টি করেন, এরপর এক অবস্থা থেকে আরেক অবস্থায় নিয়ে যান। এই তিনটির দুটিতে ফিরিয়ে আনার কাজটা মানুষের চেনা জগতেই থাকে, দাফনে আর বেড়ে ওঠায়। কুরতুবী কোনোটি বেছে নেন না, তবে তাঁর শেষের যুক্তিটা মৃতকে জীবিত করা নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arguing From What They Granted",
+          "bn": "তাদের মেনে নেওয়া কথা থেকেই"
+        },
+        "p": [
+          {
+            "en": "That argument begins with the first listeners. Most of Quraysh, al-Qurtubi says, acknowledged that Allah was their Creator, so the verse reasons with them from there: whoever is able to begin is able to bring back, after things have perished or their parts have been scattered. Ma'arif al-Qur'an calls this simple logic. He who made everything the first time, with no existing matter and no model to copy, should hardly find it difficult to make it again.",
+            "bn": "সে যুক্তির শুরু প্রথম শ্রোতাদের দিয়ে। কুরতুবী বলেন, কুরাইশের বেশির ভাগ লোক মানত যে আল্লাহই তাদের স্রষ্টা। আয়াত তাই সেখান থেকেই তাদের সঙ্গে যুক্তি করে: যিনি শুরু করতে পারেন, তিনি ফিরিয়েও আনতে পারেন, সব বিলীন হওয়ার পরে হোক বা অংশগুলো ছড়িয়ে পড়ার পরে। মাআরিফুল কুরআন একে বলে সহজ যুক্তি। কোনো উপাদান ছিল না, অনুকরণ করার মতো নমুনাও ছিল না, তবু যিনি সব কিছু প্রথমবার বানিয়েছেন, আবার বানানো তাঁর জন্য কঠিন হওয়ার কথা নয়।"
+          },
+          {
+            "en": "As-Sa'di counts two kinds of proof in the verse. The beginning of creation is a clear proof from reason. The true promise is the proof from revelation. Ibn Kathir sets 30:27 beside the verse, where repeating is called easier for Him; what easier can mean there is weighed in the reflection on that verse, which also carries a hadith about the son of Adam who denies being made again. 21:104 joins the same two ideas, a first creation repeated and a promise, and has its own reflection.",
+            "bn": "সা'দী আয়াতটিতে দুই রকম দলিল গোনেন। সৃষ্টির সূচনা হলো বুদ্ধির স্পষ্ট দলিল। আর সত্য ওয়াদা হলো ওহীর দলিল। ইবন কাসীর আয়াতটির পাশে রাখেন ৩০:২৭, যেখানে ফিরিয়ে আনাকে তাঁর জন্য সহজতর বলা হয়েছে। সেখানে 'সহজতর' কথাটার মানে কী হতে পারে, তা ওই আয়াতের লেখায় আলোচনা করা হয়েছে। আবার সৃষ্টি হওয়াকে যে আদমসন্তান অস্বীকার করে, তার বিষয়ে একটি হাদীসও আছে সেখানে। ২১:১০৪ আয়াতেও এই দুটি কথা একসঙ্গে এসেছে, প্রথম সৃষ্টির পুনরাবৃত্তি আর ওয়াদা। তারও আলাদা লেখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Justice Is Meant",
+          "bn": "ইনসাফ এখানে কার"
+        },
+        "p": [
+          {
+            "en": "Li-yajziya: so that He may reward those who believed and did righteous deeds, bil-qist, with justice. The word itself is not in dispute. At-Tabari gives Mujahid's gloss, al-'adl, justice, and adds fairness; al-Qurtubi and al-Baghawi also say justice, and Ibn Kathir says justice and the fullest recompense. Tantawi points to a nearby verb that can mislead: aqsata is to be just, as in 49:9, while qasata is to be unjust, as in 72:15.",
+            "bn": "লিয়াজযিয়া: যারা ঈমান এনেছে ও নেক আমল করেছে তাদের যেন তিনি প্রতিদান দেন, বিল কিসত, ইনসাফের সঙ্গে। শব্দটির অর্থ নিয়ে কোনো বিরোধ নেই। তাবারী মুজাহিদের ব্যাখ্যা আনেন, আল-আদল, অর্থাৎ ন্যায়বিচার, আর নিজে যোগ করেন ইনসাফ। কুরতুবী ও বাগাভীও বলেন ন্যায়বিচার, ইবন কাসীর বলেন ন্যায়বিচার ও পরিপূর্ণ প্রতিদান। কাছাকাছি একটি ক্রিয়ায় যে ভুল হতে পারে, তানতাবী তা ধরিয়ে দেন: আকসাতা মানে ইনসাফ করা, যেমন ৪৯:৯ আয়াতে, আর কাসাতা মানে যুলুম করা, যেমন ৭২:১৫ আয়াতে।"
+          },
+          {
+            "en": "But whose justice? Tantawi sets out two readings. In the first, the phrase describes Him who rewards: He repays them with His justice. At-Tabari's paraphrase runs this way too. He repays the good of what they did in this world with good reward in the next, and that, he says, is the qist. Read so, the phrase is an assurance about the Judge. Nothing a believer did will be misread or mislaid.",
+            "bn": "কিন্তু ইনসাফটা কার? তানতাবী দুটি পাঠ তুলে ধরেন। প্রথমটিতে কথাটা প্রতিদানদাতার বর্ণনা: তিনি তাদের প্রতিদান দেন তাঁর নিজের ইনসাফ দিয়ে। তাবারীর ব্যাখ্যাও এ পথেই চলে। তিনি বলেন, দুনিয়ায় করা তাদের ভালো আমলের বদলে আখিরাতে আল্লাহ দেবেন ভালো প্রতিদান, আর সেটাই কিসত। এভাবে পড়লে কথাটা বিচারকের ব্যাপারে এক আশ্বাস। মুমিনের কোনো আমল ভুল বোঝা হবে না, হারিয়েও যাবে না।"
+          },
+          {
+            "en": "In the second, which Tantawi calls also sound, the justice belongs to the believers: He rewards them well because of their own justice and their holding to the duties of their religion. As-Sa'di's gloss likewise looks to what they bring, by their faith and their deeds, and he recalls that no soul knows what delight is hidden for them, the words of 32:17. Neither writer argues against the other reading. One sentence can console the wronged and still ask the worshipper to be fair.",
+            "bn": "দ্বিতীয় পাঠকেও তানতাবী সঠিক বলেন। এখানে ইনসাফ মুমিনদের নিজেদের: তারা ইনসাফ করেছে, দ্বীনের দায়িত্ব আঁকড়ে থেকেছে, তাই তিনি তাদের উত্তম প্রতিদান দেন। সা'দীর ব্যাখ্যাও তাকায় তারা কী নিয়ে এল সেদিকে, তাদের ঈমান ও আমলের কারণে। তিনি মনে করিয়ে দেন, তাদের জন্য চোখজুড়ানো কী লুকিয়ে রাখা হয়েছে তা কেউ জানে না, যা ৩২:১৭ আয়াতের কথা। দুজনের কেউই অন্য পাঠটিকে খণ্ডন করেন না। একই বাক্য মযলুমকে সান্ত্বনা দিতে পারে, আবার ইবাদতকারীকেও বলতে পারে ইনসাফ করতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sentence Starts Afresh",
+          "bn": "বাক্য যেখানে নতুন করে শুরু"
+        },
+        "p": [
+          {
+            "en": "The verse does not continue, and that He may punish those who disbelieved. It opens a new statement: and those who disbelieved, for them is a drink. At-Tabari hears a join in the meaning all the same. The return of everyone had been announced, believers and disbelievers alike, and its purpose was that each party be repaid for what it did, the doer of good with good and the doer of evil with evil. The new sentence was enough to show a listener that sense.",
+            "bn": "আয়াত এভাবে এগোয়নি যে, 'আর যারা কুফরি করেছে তাদের যেন শাস্তি দেন'। বরং নতুন কথা শুরু হয়েছে: আর যারা কুফরি করেছে, তাদের জন্য আছে পানীয়। তবু তাবারী অর্থের দিক থেকে এতে সংযোগ শোনেন। মুমিন-কাফির সবার ফিরে যাওয়ার কথা আগেই বলা হয়েছে, আর তার উদ্দেশ্য ছিল প্রতিটি দলকে তার কাজের বদলা দেওয়া, যে ভালো করেছে তাকে ভালো, যে মন্দ করেছে তাকে মন্দ। নতুন বাক্যটিই শ্রোতাকে সে অর্থ বুঝিয়ে দিতে যথেষ্ট ছিল।"
+          },
+          {
+            "en": "Tantawi passes on, in summary, what al-Jamal saw in the change. It stresses how fully the punishment was earned. It also shows that rewarding is the real aim of beginning and repeating, while punishment comes in only incidentally. Allah takes the believers' reward upon Himself, as befits His kindness and generosity, and so leaves it unspecified. The punishment is like an illness that their own bad belief and bad deeds brought to them.",
+            "bn": "এই পরিবর্তনে আল-জামাল কী দেখেছেন, তানতাবী তার সারকথা জানান। এতে জোর দিয়ে বলা হয় যে শাস্তিটা তাদের পুরোপুরি প্রাপ্য। এতে আরও বোঝা যায়, সূচনা করা আর ফিরিয়ে আনার আসল লক্ষ্য পুরস্কার দেওয়া, শাস্তি আসে কেবল আনুষঙ্গিকভাবে। মুমিনদের প্রতিদান আল্লাহ নিজেই দেন, যেমনটা তাঁর দয়া ও উদারতার সঙ্গে মানায়। তাই সেটা কী, তা খুলে বলেননি। আর শাস্তিটা যেন এক রোগ, তাদের নিজেদের মন্দ বিশ্বাস আর মন্দ কাজই যা তাদের কাছে টেনে এনেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Drink Named in Warning",
+          "bn": "সতর্ক করতে যে পানীয়ের নাম"
+        },
+        "p": [
+          {
+            "en": "Sharabun min hamim: a drink of scalding water. Hamim, at-Tabari says, is in origin mahmum, heated, and among the Arabs anything heated is hamim; he quotes a line of the poet al-Muraqqish where it is simply heated water. Here it has been boiled until its heat is fierce. Al-Qurtubi and al-Baghawi say its heat has reached its limit. At-Tabari also passes on, without a chain, something mentioned from the Prophet ﷺ about that heat; he gives no grading, so it is only noted here.",
+            "bn": "শারাবুম মিন হামীম: ফুটন্ত পানির পানীয়। তাবারী বলেন, হামীম শব্দটি মূলে মাহমূম, অর্থাৎ গরম করা, আর আরবদের কাছে গরম করা যেকোনো কিছুই হামীম। কবি আল-মুরাক্কিশের একটি পঙ্‌ক্তি তিনি আনেন, যেখানে শব্দটির মানে নিছক গরম পানি। এখানে সে পানি এমনভাবে ফোটানো যে তার তাপ প্রচণ্ড। কুরতুবী ও বাগাভী বলেন, এর তাপ শেষ সীমায় পৌঁছে গেছে। সেই তাপ নিয়ে নবী ﷺ থেকে উল্লেখ করা একটি কথাও তাবারী সনদ ছাড়া এনেছেন। তিনি এর কোনো মান জানাননি, তাই এখানে শুধু উল্লেখটুকুই রইল।"
+          },
+          {
+            "en": "For the rest, the commentators let the Qur'an explain itself. At-Tabari turns to 18:29, where the water scorches faces, and Tantawi to 47:15, where it cuts the bowels. Ibn Kathir lists 56:42, 38:57 and 55:44. Each of 18:29, 47:15 and 38:57 has its own reflection, so the details stay there. And a painful punishment, the verse adds: at-Tabari takes this as something besides the drink, and as-Sa'di as the other kinds of punishment.",
+            "bn": "বাকিটুকু তাফসীরকারেরা কুরআন দিয়েই কুরআনকে বোঝান। তাবারী যান ১৮:২৯ আয়াতে, যেখানে পানি মুখ ঝলসে দেয়। তানতাবী যান ৪৭:১৫ আয়াতে, যেখানে তা নাড়িভুঁড়ি কেটে ফেলে। ইবন কাসীর আনেন ৫৬:৪২, ৩৮:৫৭ ও ৫৫:৪৪। ১৮:২৯, ৪৭:১৫ আর ৩৮:৫৭ আয়াতের আলাদা লেখা আছে, খুঁটিনাটি তাই সেখানেই থাক। আয়াত এরপর যোগ করে, আর যন্ত্রণাদায়ক শাস্তি। তাবারী একে ধরেন ওই পানীয়ের বাইরের কিছু, সা'দী ধরেন অন্য সব রকমের শাস্তি।"
+          },
+          {
+            "en": "The verse gives the cause in its last words: for what they used to deny. As-Sa'di adds that Allah did not wrong them; they wronged themselves. This describes what the text describes, people who denied Allah and His messengers, as He alone knows them. It licenses nothing against any living person or community, and it tells no reader who will meet that end. The warning reaches us while the return is still ahead and the denial can still be given up.",
+            "bn": "কারণটা আয়াত জানায় শেষ কথায়: তারা যে কুফরি করত, সেজন্য। সা'দী যোগ করেন, আল্লাহ তাদের উপর যুলুম করেননি, তারা নিজেরাই নিজেদের উপর যুলুম করেছে। আয়াত যাদের কথা বলে, বর্ণনাটা তাদেরই: যারা আল্লাহকে ও তাঁর রাসূলদের অস্বীকার করেছে, যাদের একমাত্র তিনিই চেনেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। কার পরিণতি এমন হবে, কোনো পাঠককে তা বলেও দেয় না। সতর্কবাণীটা আমাদের কাছে এসেছে এমন সময়ে, যখন ফিরে যাওয়া এখনো সামনে, আর অস্বীকার ছেড়ে দেওয়ার সুযোগও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Travelling Toward a Fair Judge",
+          "bn": "ন্যায়বিচারকের দিকে পথচলা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse, so none is quoted. The verse's own sentence is enough to carry through a day. My existence is the part of the promise I can already see; the return is the part still to come. When being raised seems hard to picture, I can go back to the easier question the verse asks me to settle first: who began me, when I was nothing?",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি, তাই কোনো হাদীস উদ্ধৃত করা হলো না। সারা দিন সঙ্গে রাখার জন্য আয়াতের নিজের কথাই যথেষ্ট। আমার বেঁচে থাকাটা ওয়াদার সেই অংশ, যা আমি এখনই দেখতে পাচ্ছি। ফিরে যাওয়াটা সেই অংশ, যা এখনো বাকি। আবার জীবিত হওয়ার কথা কল্পনা করতে যখন কষ্ট হয়, তখন ফিরে যেতে পারি সহজ প্রশ্নটিতে, আয়াত যার মীমাংসা আগে করতে বলে: আমি যখন কিছুই ছিলাম না, তখন কে আমাকে শুরু করেছিলেন?"
+          },
+          {
+            "en": "Then there is the justice at the end of the road. If it is His, I can stop counting who failed to thank me, and leave a wrong I could not put right with the One who will. If it is mine, I have work to do before I arrive: a debt to pay, a worker to treat fairly, a child to hear out. 10:5 goes on to the sun and the moon. This verse leaves me on a road whose end I have been told.",
+            "bn": "তারপর আছে পথের শেষের ইনসাফ। সে ইনসাফ যদি তাঁর হয়, তবে কে আমাকে ধন্যবাদ দেয়নি তার হিসাব রাখা আমি ছেড়ে দিতে পারি। যে অন্যায়ের প্রতিকার আমি করতে পারিনি, তা-ও তুলে দিতে পারি তাঁর হাতে, যিনি প্রতিকার করবেন। আর ইনসাফ যদি আমার করার হয়, তবে পৌঁছানোর আগে আমার কাজ বাকি: একটা ঋণ শোধ করা, কর্মচারীর সঙ্গে ন্যায্য আচরণ করা, সন্তানের কথাটা মন দিয়ে শোনা। ১০:৫ আয়াত এরপর চলে যায় সূর্য ও চাঁদের কথায়। আর এ আয়াত আমাকে রেখে যায় এমন এক পথে, যার শেষ কোথায় তা আমাকে জানিয়ে দেওয়া হয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "10:5": {
     "sections": [
       {

@@ -76861,6 +76861,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Use whatever influence you have to open the way to what is true, because a plot against others is a plot against yourself, even while you feel nothing.",
     "lessonBn": "আপনার যতটুকু প্রভাব আছে, তা দিয়ে সত্যের পথ খুলে দিন। অন্যের বিরুদ্ধে চক্রান্ত আসলে নিজের বিরুদ্ধেই চক্রান্ত, টের না পেলেও।"
+  },
+  "10:4": {
+    "reflectionEn": "Every road I take today ends somewhere, and this verse names the place: to Him is your return, all of you. It calls that a promise, and a true one. Then it gives me something I can check. I am here. I did not make myself, and there was a time when I was not. The One who began me can surely bring me back. And the return has a purpose: that faith and good deeds be rewarded with justice. So the kindness nobody noticed is not lost, and the prayer I nearly skipped was worth getting up for. The verse also warns, without softening it, those who kept denying. I leave their case with Allah and ask about my own: what am I bringing back to Him?",
+    "reflectionBn": "আজ যে পথেই হাঁটি, পথটা কোথাও গিয়ে শেষ হবে। আয়াতটি সেই জায়গার নাম বলে দেয়: তাঁর কাছেই তোমাদের সবার ফিরে যাওয়া। একে বলে ওয়াদা, আর সে ওয়াদা সত্য। তারপর এমন একটা কথা সামনে রাখে, যা আমি নিজেই মিলিয়ে দেখতে পারি। আমি আছি। নিজেকে আমি বানাইনি, একসময় আমি ছিলামই না। যিনি আমাকে শুরু করেছেন, তিনি আমাকে ফিরিয়েও আনতে পারেন। এই ফেরার একটা উদ্দেশ্যও আছে: ঈমান আর নেক আমলের প্রতিদান দেওয়া হবে ইনসাফের সঙ্গে। তাই যে ভালো কাজ কারও চোখে পড়েনি, তা হারায়নি। যে নামাজ প্রায় ছেড়েই দিচ্ছিলাম, তার জন্য ওঠাটাও বৃথা যায়নি। যারা অস্বীকার করেই গেছে, আয়াত তাদের সতর্কও করে, কথাটা নরম না করেই। তাদের ব্যাপার আমি আল্লাহর হাতে ছেড়ে দিই, আর নিজেকে জিজ্ঞেস করি: তাঁর কাছে আমি কী নিয়ে ফিরছি?",
+    "pointsEn": [
+      "If I were to return to Allah tonight, which deed of this week would I be glad to find there?",
+      "Which good act have I stopped doing because nobody seemed to notice it?",
+      "When the thought of being raised again feels far away, do I ever stop to consider how I came to exist at all?",
+      "Do I treat Allah's promise as more certain than the plans already written in my calendar?",
+      "Is there someone I have been unfair to, whom I should put right before the day when everything is settled with justice?"
+    ],
+    "pointsBn": [
+      "আজ রাতেই যদি আল্লাহর কাছে ফিরে যেতে হয়, এ সপ্তাহের কোন কাজটা সেখানে পেলে আমি খুশি হব?",
+      "কেউ খেয়াল করে না বলে কোন ভালো কাজটা আমি করা ছেড়ে দিয়েছি?",
+      "আবার জীবিত হওয়ার কথাটা যখন দূরের মনে হয়, তখন কি একবারও ভাবি, আমি প্রথমবার এলাম কীভাবে?",
+      "আমার ক্যালেন্ডারে লেখা পরিকল্পনার চেয়ে আল্লাহর ওয়াদাকে কি আমি বেশি নিশ্চিত ধরে চলি?",
+      "এমন কেউ কি আছে, যার প্রতি আমি অন্যায় করেছি, আর সব কিছুর ইনসাফ হওয়ার দিনটির আগেই যার সঙ্গে ব্যাপারটা মিটিয়ে নেওয়া দরকার?"
+    ],
+    "lessonEn": "You are going back to the One who began you, and He rewards with justice. Do today one good deed you would be glad to find waiting there.",
+    "lessonBn": "যিনি আপনাকে শুরু করেছেন, তাঁর কাছেই আপনি ফিরে যাচ্ছেন, আর তিনি প্রতিদান দেন ইনসাফের সঙ্গে। আজই এমন একটা ভালো কাজ করুন, যা সেখানে পেলে আপনি খুশি হবেন।"
   }
 };
 
