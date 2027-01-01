@@ -2347,6 +2347,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Lament After the Shout",
+          "bn": "আওয়াজের পরে এক আক্ষেপ"
+        },
+        "p": [
+          {
+            "en": "The town in Ya Sin has just fallen silent. One shout, and its people were extinguished; the reflection on 36:29 tells that scene. A listener might expect the next words to be a verdict, or a sigh of relief that a wrong has been answered. The next words are a cry of sorrow: ya hasratan 'ala al-'ibad, alas for the servants. No messenger ever came to them but they used to mock him. The surah looks at people who brought ruin on themselves, and what it voices first is grief.",
+            "bn": "সূরা ইয়াসীনের জনপদটি সবে স্তব্ধ হয়েছে। একটিমাত্র আওয়াজে সেখানকার মানুষ নিভে গেল; সে দৃশ্যের কথা আছে ৩৬:২৯ আয়াতের আলোচনায়। শ্রোতা হয়তো ভাববেন, এবার আসবে রায়, কিংবা অন্যায়ের জবাব মিলেছে বলে স্বস্তির নিঃশ্বাস। অথচ আসে দুঃখের এক আর্তি: ইয়া হাসরাতান আলাল ইবাদ, হায় আফসোস বান্দাদের জন্য! তাদের কাছে এমন কোনো রাসূল আসেননি, যাঁকে নিয়ে তারা ঠাট্টা করত না। নিজেদের সর্বনাশ যারা নিজেরাই ডেকে এনেছে, তাদের দিকে তাকিয়ে সূরাটি সবার আগে দুঃখের কথাই বলে।"
+          },
+          {
+            "en": "The verse has eleven Arabic words in two uneven parts. Three words carry the cry, and eight give its reason. Al-Qurtubi marks the join: the speech is complete at al-'ibad, he says, and then a new sentence begins, ma ya'tihim min rasulin, no messenger comes to them. The cry can stand alone for a moment before anything is explained. The next verse, 36:31, turns to the generations that never came back, and it has its own reflection. Between that shout and that question, this verse stops to lament.",
+            "bn": "আয়াতে আরবি শব্দ ১১টি, দুই ভাগে, তবে ভাগ দুটি সমান নয়। তিনটি শব্দে আক্ষেপ, বাকি আটটি শব্দে তার কারণ। জোড়ের জায়গাটা কুরতুবী দেখিয়ে দেন: আল-ইবাদ শব্দে কথা পূর্ণ হয়ে যায়, তারপর শুরু হয় নতুন বাক্য, মা ইয়া'তীহিম মিন রাসূলিন, তাদের কাছে কোনো রাসূল আসেন না। তাই কিছু বুঝিয়ে বলার আগে আক্ষেপটা একটু সময় একাই দাঁড়িয়ে থাকতে পারে। পরের আয়াত ৩৬:৩১ সেই প্রজন্মগুলোর কথা তোলে, যারা আর ফিরে আসেনি; তার আলোচনা আলাদা। ওই আওয়াজ আর এই প্রশ্নের মাঝখানে একটি আয়াত শুধু আফসোস করতে থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling Out to Regret",
+          "bn": "আফসোসকে ডাক দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Hasra is heavier than being sorry. Al-Baghawi defines it as shiddat an-nadama, remorse at its most intense. Al-Qurtubi describes what it does to a person: so much remorse overtakes him that he is left hasir, worn out and spent. The Muyassar sets hasra and nadama, regret and remorse, side by side in its gloss, and at-Tabari adds talahhuf, sighing over what is lost. The reflections on 2:167 and 6:31 follow the word further. What matters here is its weight. This is sorrow that uses up whoever carries it.",
+            "bn": "হাসরা মানে শুধু মন খারাপ নয়, তার চেয়ে অনেক ভারী কিছু। বাগাভীর সংজ্ঞায় তা শিদ্দাতুন নাদামা, অনুতাপের সবচেয়ে তীব্র রূপ। মানুষের উপর এর কী প্রভাব পড়ে, কুরতুবী তা বলেন: অনুতাপ এতটাই চেপে বসে যে মানুষটি হাসীর হয়ে যায়, ক্লান্ত আর নিঃশেষ। মুয়াসসার হাসরা আর নাদামা, আফসোস আর অনুতাপ, পাশাপাশি রাখে। তাবারী যোগ করেন তালাহহুফ, হারানো জিনিসের জন্য হা-হুতাশ। শব্দটির আরও আলোচনা আছে ২:১৬৭ ও ৬:৩১ আয়াতে। এখানে লক্ষ করার বিষয় এর ভার। এ দুঃখ যে বয়ে বেড়ায়, তাকেই ফুরিয়ে দেয়।"
+          },
+          {
+            "en": "Why would anyone call out to a feeling? Al-Azhari, quoted by al-Baghawi, answers that regret is not something a person summons; calling it is a way of alerting those who hear. Al-Baghawi adds, under it is said, that the Arabs say ya hasrata and ya 'ajaba, O regret and O wonder, for emphasis, as though to say: O regret, this is your moment. The real meaning, the passage ends, is that this is a time for regret and wonder. Al-Qurtubi is close to it: this is a place for regret to be present.",
+            "bn": "অনুভূতিকে আবার কেউ ডাকে নাকি? বাগাভী আযহারীর জবাব তুলে ধরেন: আফসোসকে আসলে ডেকে আনা যায় না, তাকে ডাকার অর্থ শ্রোতাদের সজাগ করা। এরপর 'বলা হয়' বলে বাগাভী জানান, আরবরা জোর দিতে বলে ইয়া হাসরাতা, ইয়া আযাবা, হায় আফসোস, হায় বিস্ময়। যেন বলা হচ্ছে: হে আফসোস, এটাই তোমার সময়। আলোচনাটি শেষ হয় এই কথায়: আসল অর্থ হলো, এখন আফসোস আর বিস্ময়েরই সময়। কুরতুবীর কথাও কাছাকাছি: এ এমন জায়গা, যেখানে আফসোসের হাজির থাকার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Regret With No Pronoun",
+          "bn": "কার আফসোস, বলা নেই"
+        },
+        "p": [
+          {
+            "en": "The wording leaves something open, and the commentators fill it. Al-Qurtubi explains that hasratan is in the accusative because it is a call to an indefinite noun. Elsewhere in the Qur'an the same cry has an owner. In 6:31 people say ya hasratana, O our regret; in 39:56 a soul says ya hasrata, O my regret. Here no such pronoun is attached. The comparison is ours, but it leads to the question that the early scholars answered in different ways: whose regret is this?",
+            "bn": "আয়াতের শব্দে একটা জায়গা খোলা থেকে যায়, তাফসীরকারেরা সেটা পূরণ করেন। কুরতুবী বলেন, হাসরাতান শব্দের শেষে যবর এসেছে, কারণ এখানে ডাকা হচ্ছে অনির্দিষ্ট এক বিশেষ্যকে। কুরআনের অন্য জায়গায় একই আর্তির মালিক আছে। ৬:৩১ আয়াতে লোকেরা বলে ইয়া হাসরাতানা, হায় আমাদের আফসোস! ৩৯:৫৬ আয়াতে একজন বলে ইয়া হাসরাতা, হায় আমার আফসোস! এখানে তেমন 'আমার' বা 'আমাদের' কিছুই জোড়া নেই। তুলনাটা আমাদের নিজেদের। তবে এ থেকেই সেই প্রশ্নটা ওঠে, প্রথম যুগের আলিমরা যার ভিন্ন ভিন্ন জবাব দিয়েছেন: আফসোসটা কার?"
+          },
+          {
+            "en": "Most of the commentaries read here hear the servants' own regret. At-Tabari: O what regret from the servants over themselves, what remorse and sighing, for their mocking of Allah's messengers. He relays the like from Qatada with a chain: over what they wasted of Allah's command and neglected in regard to Allah. 'Ikrima, in al-Baghawi, says it briefly: their regret over themselves. Ibn Kathir and the Muyassar name the hour. It is the Day of Resurrection, when they see the punishment with their own eyes.",
+            "bn": "এখানে দেখা বেশির ভাগ তাফসীরে আফসোসটা বান্দাদের নিজেদেরই। তাবারীর কথায়: আল্লাহর রাসূলদের নিয়ে ঠাট্টা করার কারণে নিজেদের উপর বান্দাদের কী আফসোস, কী অনুতাপ আর হা-হুতাশ! কাতাদা থেকেও তিনি সনদসহ কাছাকাছি কথা আনেন: আল্লাহর যে হুকুম তারা নষ্ট করেছে, আল্লাহর হকে যে অবহেলা করেছে, তার জন্য আফসোস। বাগাভীর বর্ণনায় ইকরিমা বলেন ছোট করে: নিজেদের উপর তাদের আফসোস। সময়টা বলে দেন ইবন কাসীর ও মুয়াসসার: কিয়ামতের দিন, যখন তারা নিজের চোখে আযাব দেখবে।"
+          },
+          {
+            "en": "Qatada's words, farratat fi janbi Allah, are close to what the soul itself says in 39:56: O my regret over what I neglected in regard to Allah, and that I was among the mockers. Mockery stands in both verses. The link is our own observation, and it is a sobering one. What this verse laments from outside, that verse puts in the mouth of someone who finally says I. Mujahid, in at-Tabari's chain, ties the act to the feeling in one line: their mocking of the messengers was a regret upon them.",
+            "bn": "কাতাদার শব্দগুলো হলো ফাররাতাত ফী জামবিল্লাহ। ৩৯:৫৬ আয়াতে মানুষটি নিজের মুখে প্রায় এ কথাই বলে: হায় আমার আফসোস, আল্লাহর হকে আমি কত অবহেলা করেছি, আর আমি তো ছিলাম ঠাট্টাকারীদের একজন! দুই আয়াতেই ঠাট্টার কথা আছে। মিলটা আমাদের নিজেদের চোখে পড়া, তবে ভাবিয়ে তোলার মতো। এ আয়াতে যে আক্ষেপ বাইরে থেকে শোনা যায়, ওই আয়াতে তা এমন একজনের মুখে, যে শেষমেশ 'আমি' বলতে পেরেছে। তাবারীর সনদে মুজাহিদ কাজ আর অনুভূতিকে এক লাইনে বাঁধেন: রাসূলদের নিয়ে তাদের ঠাট্টাই ছিল তাদের উপর আফসোস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Voice Is Grieving?",
+          "bn": "আক্ষেপটা কার কণ্ঠে?"
+        },
+        "p": [
+          {
+            "en": "Who, then, is speaking? Al-Baghawi sets out two views. In the first, Allah says it: regret, remorse and gloom upon the servants on the Day of Resurrection, because they did not believe in the messengers. In the second, it is the cry of those who perished. As-Sa'di too takes the words as Allah's. In al-Baghawi's wording, the regret is something that falls on the servants.",
+            "bn": "তাহলে কথাটা বলছেন কে? বাগাভী দুটি মত দেন। প্রথম মতে কথাটা আল্লাহর: কিয়ামতের দিন বান্দাদের উপর আফসোস, অনুতাপ আর বিষাদ, কারণ তারা রাসূলদের উপর ঈমান আনেনি। দ্বিতীয় মতে এ হলো ধ্বংস হয়ে যাওয়া মানুষদের চিৎকার। সা'দীও কথাটাকে আল্লাহর কথা ধরেন। বাগাভীর ভাষায় আফসোসটা এসে পড়ে বান্দাদেরই উপর।"
+          },
+          {
+            "en": "Al-Qurtubi gathers other voices. Ad-Dahhak said it is the angels' regret over the disbelievers when they denied the messengers. Others, each under it is said, hear people from the story itself: the man who came running from the far end of the city, when his people leapt up to kill him; or the three messengers, after he was killed and the punishment came down; or the townspeople, wishing they had believed while belief could still help them. The reflection on 36:20 tells of that man. Al-Qurtubi does not choose between these, and neither do we.",
+            "bn": "কুরতুবী আরও কয়েকটি কণ্ঠ একত্র করেন। দাহহাক বলেছেন, এ হলো ফেরেশতাদের আফসোস, কাফিররা যখন রাসূলদের অস্বীকার করল তখনকার। 'বলা হয়' বলে আনা অন্য মতগুলোতে কথা বলছে কাহিনির মানুষেরাই। হয়তো শহরের দূর প্রান্ত থেকে ছুটে আসা সেই লোক, যখন তার জাতি তাকে মারতে ঝাঁপিয়ে পড়ল। অথবা রাসূল তিনজন, লোকটি নিহত হওয়ার পর যখন আযাব নেমে এল। অথবা জনপদের লোকেরাই, যারা চাইছিল ঈমান যখন কাজে লাগত তখনই যদি ঈমান আনত। লোকটির কথা আছে ৩৬:২০ আয়াতের আলোচনায়। কুরতুবী এগুলোর কোনোটি বেছে নেন না, আমরাও নিই না।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA) is reported with two explanations. One, in at-Tabari, Ibn Kathir and al-Qurtubi, is woe to the servants. The other, in al-Qurtubi, is softer: these people have come to where others would grieve over them. Al-Qurtubi returns to that thought at the end of his note. The servants may be the ones grieved over, by someone who feels for them, and he says the wording ya hasratan 'ala al-'ibad strengthens this sense. Heard so, the cry belongs to anyone who looks at the mockers and cares.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে দুটি ব্যাখ্যা এসেছে। একটি আছে তাবারী, ইবন কাসীর ও কুরতুবীতে: বান্দাদের জন্য দুর্ভোগ! অন্যটি আছে কুরতুবীতে, তার সুর নরম: এরা এমন অবস্থায় পৌঁছেছে, যেখানে মানুষকে দেখে অন্যের আফসোস হয়। আলোচনার শেষে কুরতুবী এই ভাবনায় ফিরে আসেন। হতে পারে বান্দাদের জন্যই আফসোস করা হচ্ছে, করছে এমন কেউ যার মনে তাদের জন্য দরদ আছে। তাঁর মতে ইয়া হাসরাতান আলাল ইবাদ, এই শব্দবিন্যাস সে অর্থকেই জোরালো করে। এভাবে শুনলে আক্ষেপটা এমন যে কারও, যে ঠাট্টাকারীদের দিকে তাকিয়ে কষ্ট পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Servants: Mockers or Messengers?",
+          "bn": "বান্দা এখানে কারা?"
+        },
+        "p": [
+          {
+            "en": "The word al-'ibad has also been heard in two ways. For most, the servants are the people who mocked. The Qur'an, we may notice, still calls them that: not criminals here, nor liars, but servants. They belonged to Allah even while they were laughing at His messengers. That remark is ours and not the commentators'. It fits the tone of the cry all the same, since regret is felt over someone who was shown a better way to go.",
+            "bn": "আল-ইবাদ, অর্থাৎ বান্দারা, শব্দটিও দুই ভাবে বোঝা হয়েছে। বেশির ভাগের মতে বান্দা মানে সেই লোকেরা, যারা ঠাট্টা করেছিল। লক্ষ করার মতো ব্যাপার, কুরআন তখনো তাদের এ নামেই ডাকছে। এখানে অপরাধী বলেনি, মিথ্যুকও বলেনি, বলেছে বান্দা। রাসূলদের নিয়ে যখন তারা হাসছিল, তখনো তারা আল্লাহরই ছিল। কথাটা আমাদের, তাফসীরকারদের নয়। তবু আক্ষেপের সুরের সঙ্গে তা মানায়। যাকে ভালো একটা পথ দেখানো হয়েছিল, আফসোস তো তার জন্যই হয়।"
+          },
+          {
+            "en": "Abu al-'Aliya heard something different. In al-Baghawi and al-Qurtubi he takes the servants to be the messengers. When the deniers saw the punishment, they cried out in regret over them for not having believed in them, and, al-Qurtubi's version adds, for having killed them. They wished for faith when faith could no longer help. Al-Qurtubi says Mujahid held this too, while at-Tabari's chain from Mujahid gives the other line quoted above. Both reports are kept here as they stand. On this reading the mockers at last grieve over the men they had laughed at, and it is too late.",
+            "bn": "আবুল আলিয়া বুঝেছেন অন্যভাবে। বাগাভী ও কুরতুবীর বর্ণনায় তাঁর মতে বান্দা মানে রাসূলগণ। আযাব দেখে অস্বীকারকারীরা তাঁদের জন্য আফসোসে চিৎকার করে উঠল, কারণ তারা তাঁদের উপর ঈমান আনেনি। কুরতুবীর বর্ণনায় আরও আছে, কারণ তারা তাঁদের হত্যা করেছিল। তারা এমন সময় ঈমান চাইল, যখন ঈমান আর কাজে আসে না। কুরতুবী বলেন, মুজাহিদেরও একই মত। অথচ তাবারীর সনদে মুজাহিদের যে কথা এসেছে, তা আগে বলা ওই অন্য লাইনটি। দুটি বর্ণনাই যেমন আছে তেমন রাখা হলো। এই পাঠে ঠাট্টাকারীরা শেষমেশ সেই মানুষদের জন্যই আফসোস করছে, যাঁদের নিয়ে হেসেছিল, কিন্তু তখন বড় দেরি হয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reason Follows at Once",
+          "bn": "কারণটা আসে সঙ্গে সঙ্গেই"
+        },
+        "p": [
+          {
+            "en": "Then comes the reason. Al-Baghawi leads into the second half by saying that Allah now makes plain the cause of the regret and remorse: no messenger comes to them but they used to mock him. At-Tabari adds two words after messenger, min Allah, from Allah, and they show whose message was being laughed at. Ibn Kathir unfolds the mocking into three acts: they called him a liar, they ridiculed him, and they rejected the truth he was sent with. In that list ridicule stands between refusing the man and refusing the message.",
+            "bn": "এবার আসে কারণ। বাগাভী আয়াতের দ্বিতীয় অংশে ঢোকেন এই বলে যে, আল্লাহ এখন আফসোস আর অনুতাপের কারণটা স্পষ্ট করছেন: তাদের কাছে যে রাসূলই আসেন, তাঁকে নিয়ে তারা ঠাট্টা করত। রাসূল শব্দের পরে তাবারী দুটি শব্দ যোগ করেন, মিনাল্লাহ, আল্লাহর পক্ষ থেকে। তাতে বোঝা যায়, হাসাহাসিটা চলছিল কার বার্তা নিয়ে। ইবন কাসীর এই ঠাট্টাকে তিনটি কাজে খুলে দেখান: তারা তাঁকে মিথ্যাবাদী বলত, তাঁকে নিয়ে বিদ্রূপ করত, আর যে সত্য দিয়ে তাঁকে পাঠানো হয়েছে তা অস্বীকার করত। এই তালিকায় বিদ্রূপের জায়গা মানুষটিকে না মানা আর বার্তাটিকে না মানার ঠিক মাঝখানে।"
+          },
+          {
+            "en": "As-Sa'di measures the cost: how great is their wretchedness, how long their hardship, how deep their ignorance, since they had this ugly trait, which is a cause of every misery, punishment and chastisement. He looks for the cause in a trait of character, not in the shout from the sky. A joke at a messenger's expense seems to cost nothing when it is made. In his description the harm is already there, long before any punishment arrives.",
+            "bn": "ক্ষতিটা কত বড়, সা'দী তা মেপে দেখান: কী ভীষণ তাদের দুর্ভাগ্য, কত দীর্ঘ তাদের কষ্ট, কত গভীর তাদের মূর্খতা! কারণ তাদের মধ্যে ছিল এই কুৎসিত স্বভাব, যা সব দুর্ভাগ্য, আযাব আর শাস্তির কারণ। কারণটা তিনি খোঁজেন মানুষের স্বভাবে, আকাশ থেকে আসা আওয়াজে নয়। রাসূলকে নিয়ে তামাশা করার সময় মনে হয়, এতে তো কোনো খরচ নেই। তাঁর বর্ণনায় ক্ষতিটা কিন্তু তখনই শুরু হয়ে গেছে, শাস্তি আসার অনেক আগে।"
+          },
+          {
+            "en": "The Qur'an says this sentence elsewhere almost word for word: in 15:11, and in 43:7 with prophet in place of messenger. Those passages comfort the Prophet ﷺ when he was mocked, and the reflections on them follow that thread. There the mocked are consoled; here, after the cry, those who laughed are mourned. Did every single person in those nations join in? The reflection on 23:44 takes up that question, where Ibn Kathir, citing this verse, understands the denial of most of them.",
+            "bn": "কুরআনে এই বাক্য প্রায় হুবহু আরও আছে: ১৫:১১ আয়াতে, আর ৪৩:৭ আয়াতে, সেখানে রাসূলের জায়গায় নবী। ওই জায়গাগুলোতে সান্ত্বনা দেওয়া হয়েছে নবী ﷺ-কে, যখন তাঁকে নিয়ে ঠাট্টা চলছিল; সেগুলোর আলোচনাও সেই সূত্র ধরে এগোয়। সেখানে সান্ত্বনা পান যাঁকে নিয়ে হাসা হলো তিনি, আর এখানে দুঃখ করা হয় যারা হেসেছিল তাদের জন্য। ওই জাতিগুলোর প্রতিটি মানুষই কি এতে যোগ দিয়েছিল? প্রশ্নটা তোলা হয়েছে ২৩:৪৪ আয়াতের আলোচনায়। সেখানে ইবন কাসীর এই আয়াত এনে বোঝান, অস্বীকার করেছিল তাদের বেশির ভাগ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Noun, Nearer Home",
+          "bn": "একই শব্দ, ঘরের কাছে"
+        },
+        "p": [
+          {
+            "en": "A general narration, not told about this verse, uses the same noun. In Sahih Muslim (804), Abu Umama (RA) heard the Prophet ﷺ say: \"Recite the Qur'an, for on the Day of Resurrection it will come as an intercessor for those who recite It. Recite the two bright ones, al-Baqara and Surah Al 'Imran, for on the Day of Resurrection they will come as two clouds or two shades, or two flocks of birds in ranks, pleading for those who recite them. Recite Surah al-Baqara, for to take recourse to it is a blessing and to give it up is a cause of grief, and the magicians cannot confront it.\"",
+            "bn": "সাধারণ একটি বর্ণনায় একই শব্দ আছে, যদিও তা এ আয়াত প্রসঙ্গে বলা নয়। সহীহ মুসলিমে (৮০৪) আবু উমামা (রাঃ) নবী ﷺ-কে বলতে শুনেছেন: \"তোমরা কুরআন পড়ো, কারণ কিয়ামতের দিন তা তার পাঠকদের জন্য সুপারিশকারী হয়ে আসবে। দুই উজ্জ্বল সূরা আল-বাকারা ও সূরা আলে ইমরান পড়ো, কারণ কিয়ামতের দিন এ দুটি আসবে যেন দুটি মেঘ, অথবা দুটি ছায়া, অথবা ডানা মেলে সারি বেঁধে থাকা দুই ঝাঁক পাখি; তারা তাদের পাঠকদের পক্ষে কথা বলবে। সূরা আল-বাকারা পড়ো, কারণ তা আঁকড়ে ধরা বরকত, আর তা ছেড়ে দেওয়া আফসোস। জাদুকরেরা এর সঙ্গে পেরে ওঠে না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Where the published English has a cause of grief, the Arabic has one word, hasra, the word of our verse. None of the commentaries read here attaches to the verse a hadith about its meaning, so setting the two side by side is our own step. In Ya Sin the regret is tied to people who laughed a messenger away. In the hadith no one laughs; a surah is simply left unread. Both times something sent for people's good was within reach and went unused. A Muslim who would never mock a messenger can still ask which parts of the Book have gone quiet at home.",
+            "bn": "হাদীসে আফসোস কথাটার আরবি শব্দ হাসরা, আমাদের আয়াতেরই শব্দ। এখানে দেখা কোনো তাফসীরই এ আয়াতের অর্থ নিয়ে কোনো হাদীস এর সঙ্গে যুক্ত করেনি। তাই দুটিকে পাশাপাশি রাখার কাজটা আমাদের নিজেদের। সূরা ইয়াসীনে আফসোসটা জড়িয়ে আছে এমন লোকদের সঙ্গে, যারা রাসূলকে হেসে উড়িয়ে দিয়েছিল। হাদীসে কেউ হাসছে না, শুধু একটা সূরা না পড়া পড়ে আছে। দুই জায়গাতেই মানুষের ভালোর জন্য পাঠানো জিনিস হাতের নাগালে ছিল, অথচ কাজে লাগানো হয়নি। যে মুসলিম কখনো কোনো রাসূলকে নিয়ে ঠাট্টা করবেন না, তিনিও নিজেকে জিজ্ঞেস করতে পারেন: আমার ঘরে এই কিতাবের কোন কোন অংশ চুপ হয়ে গেছে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sorrow Leaves No Room for Relish",
+          "bn": "দুঃখের আয়াতে উল্লাস নেই"
+        },
+        "p": [
+          {
+            "en": "Say it plainly. The verse describes people who mocked the messengers sent to them, and it licenses nothing against any living person or community. It names no one alive today, and it gives no one the right to treat a neighbour of another faith, a critic or a doubter as already lost. Nor is it a permission to mock in return. Whoever quotes it with relish has missed its first word, for it begins in sorrow over the very people it describes.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তাদের বর্ণনা দেয়, যারা তাদের কাছে পাঠানো রাসূলদের নিয়ে ঠাট্টা করেছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এ আয়াত দেয় না। আজ বেঁচে আছে এমন কারও নাম এতে নেই। ভিন্ন ধর্মের প্রতিবেশী, কোনো সমালোচক বা সংশয়ে থাকা কাউকে শেষ হয়ে যাওয়া মানুষ ধরে নেওয়ার অধিকারও এতে নেই। পাল্টা ঠাট্টা করার অনুমতিও নয়। যে মজা নিয়ে আয়াতটি শোনায়, সে এর প্রথম শব্দটাই ধরতে পারেনি। আয়াতটি যাদের কথা বলছে, তাদের জন্য দুঃখ দিয়েই তো এর শুরু।"
+          },
+          {
+            "en": "Sorrow has its measure too. In 35:8 Allah tells the Prophet ﷺ not to let himself perish over such people in hasarat, the plural of this same word, and the reflection there explains it. So a believer may ache for a brother who scoffs or a friend who has stopped listening. Caring is right. Being crushed by it is not asked of us, and neither is letting the ache sour into contempt. Our own suggestion is small: a prayer for them by name, and a kind word the next time you meet.",
+            "bn": "দুঃখেরও একটা মাত্রা আছে। ৩৫:৮ আয়াতে আল্লাহ নবী ﷺ-কে বলেন, এমন লোকদের জন্য হাসারাতে নিজেকে শেষ করে না দিতে। হাসারাত এই শব্দেরই বহুবচন; বিস্তারিত আছে সেখানকার আলোচনায়। তাই যে ভাই বিদ্রূপ করে, যে বন্ধু আর কথা শোনে না, তার জন্য মুমিনের বুকে ব্যথা থাকতেই পারে। দরদ থাকা ভালো। সেই দরদে ভেঙে পড়তে আমাদের বলা হয়নি, ব্যথাটাকে ঘৃণায় বদলে ফেলতেও নয়। আমাদের নিজেদের পরামর্শটা ছোট: নাম ধরে তাদের জন্য দোয়া করুন, আর পরের বার দেখা হলে একটা ভালো কথা বলুন।"
+          },
+          {
+            "en": "There is mercy in hearing this cry now. Several of the commentators place the regret on a Day when nothing can be repaired, and the verse lets us hear it while everything still can. Think of the last true word that reached you from someone easy to smile at: a younger sister, a plain-spoken preacher, a child repeating a lesson. Did the smile come before the thought? Then go back to that word today and weigh it. Regret felt in time, and acted on, is where tawba begins.",
+            "bn": "এই আক্ষেপ এখনই শুনতে পাওয়ার মধ্যে রহমত আছে। কয়েকজন তাফসীরকার আফসোসটাকে রাখেন এমন এক দিনে, যেদিন আর কিছুই শুধরানো যাবে না। আয়াতটি তা শোনায় এমন সময়ে, যখন সবই এখনো শুধরানো যায়। ভেবে দেখুন, শেষ কবে এমন কারও মুখে সত্য কথা শুনেছেন, যাকে দেখে সহজেই হাসি আসে: ছোট বোন, সাদাসিধে কোনো বক্তা, কিংবা পড়া মুখস্থ বলতে থাকা কোনো শিশু। ভাবার আগেই কি হাসিটা এসে গিয়েছিল? তাহলে আজই কথাটার কাছে ফিরে যান, যাচাই করে দেখুন। সময় থাকতে যে আফসোস মানুষকে নড়িয়ে দেয়, তওবার শুরু সেখানেই।"
+          }
+        ]
+      }
+    ]
+  },
   "36:31": {
     "sections": [
       {

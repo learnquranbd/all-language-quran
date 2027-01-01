@@ -78621,6 +78621,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When your Lord has settled your heart, walk towards what you feared; and when someone brings you what you cannot explain, ask before you judge.",
     "lessonBn": "রব যখন মনে ভরসা দিয়েছেন, তখন ভয়ের জায়গাটার দিকেও হেঁটে যান। আর কেউ যদি এমন কিছু নিয়ে আসে যা আপনি বোঝেন না, রায় দেওয়ার আগে জিজ্ঞেস করুন।"
+  },
+  "36:30": {
+    "reflectionEn": "A town has just gone silent under a single shout, and the next words are not a cheer. They are a cry of sorrow: alas for the servants, no messenger ever came to them but they mocked him. The people who laughed are still called servants, and their ruin is mourned. That tone teaches me something. I am not given this verse to enjoy anyone's loss, or to decide who is lost today. I am given it so that I can hear regret while there is still time to act on it. A true word may come to me from someone I find easy to smile at. If I laugh first and think later, what will I wish I had heard?",
+    "reflectionBn": "একটিমাত্র আওয়াজে একটা জনপদ সবে স্তব্ধ হয়েছে। এরপরের কথাগুলো কিন্তু উল্লাসের নয়, আক্ষেপের: হায় আফসোস বান্দাদের জন্য! তাদের কাছে এমন কোনো রাসূল আসেননি, যাঁকে নিয়ে তারা ঠাট্টা করেনি। যারা হেসেছিল, তাদের এখনো বান্দা বলেই ডাকা হচ্ছে, তাদের সর্বনাশে দুঃখ করা হচ্ছে। এই সুর আমাকে কিছু শেখায়। কারও ক্ষতি দেখে খুশি হওয়ার জন্য এ আয়াত আমাকে দেওয়া হয়নি, আজ কে পথহারা তা ঠিক করার জন্যও নয়। দেওয়া হয়েছে যেন সময় থাকতেই আফসোসের আওয়াজটা শুনে নিতে পারি। সত্য কথা এমন কারও মুখ থেকেও আসতে পারে, যাকে দেখে আমার সহজেই হাসি পায়। আগে হেসে পরে যদি ভাবি, তাহলে কোন কথাটা না শোনার জন্য একদিন আফসোস করব?",
+    "pointsEn": [
+      "Whose advice do I smile at before I have weighed it, and what is it about them that makes me smile?",
+      "When I hear of people who came to a bad end, is my first feeling sorrow or satisfaction?",
+      "Which regret would I carry if my life closed this week, and what can I still do about it today?",
+      "Is there a part of the Qur'an I have left untouched for so long that I no longer notice its absence?",
+      "For whom do I grieve because they will not listen, and have I prayed for them as often as I have complained about them?"
+    ],
+    "pointsBn": [
+      "কার উপদেশ যাচাই করার আগেই আমি হেসে ফেলি? তার কোন জিনিসটা আমার হাসি পাওয়ায়?",
+      "কারও খারাপ পরিণতির খবর শুনলে আমার মনে আগে কী আসে, দুঃখ নাকি তৃপ্তি?",
+      "এ সপ্তাহেই যদি আমার জীবন ফুরিয়ে যায়, কোন আফসোস নিয়ে যাব? আজ তার জন্য এখনো কী করতে পারি?",
+      "কুরআনের কোন অংশ এত দিন ধরে ছুঁয়ে দেখিনি যে, তার না থাকাটাও আর চোখে পড়ে না?",
+      "কথা শোনে না বলে কার জন্য আমার কষ্ট হয়? তাকে নিয়ে যত অভিযোগ করেছি, তার জন্য তত দোয়া কি করেছি?"
+    ],
+    "lessonEn": "Regret for a truth laughed away comes too late for many. Hear it now, weigh the reminder before you smile at the one who brings it, and grieve for those who turn away.",
+    "lessonBn": "সত্যকে হেসে উড়িয়ে দেওয়ার আফসোস অনেকের কাছে আসে বড় দেরিতে। তা এখনই শুনুন, উপদেশদাতাকে দেখে হাসার আগে উপদেশটা যাচাই করুন, আর যারা মুখ ফিরিয়ে নেয় তাদের জন্য দুঃখ করুন।"
   }
 };
 
