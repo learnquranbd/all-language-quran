@@ -15279,6 +15279,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:159": {
+    "sections": [
+      {
+        "h": {
+          "en": "Good News Between Two Failures",
+          "bn": "দুই ব্যর্থতার মাঝে সুসংবাদ"
+        },
+        "p": [
+          {
+            "en": "Wa min qawmi Musa ummatun yahduna bil-haqqi wa bihi ya'dilun: and among the people of Musa (AS) is a community that guides by the truth and does justice by it. The surah has been telling hard things about this people. In 7:138 they asked for a god like the gods of others; in 7:148 they took a calf. More is coming: a word changed in 7:162, a sabbath broken in 7:163. Between the two stands this one sentence of praise, eight Arabic words long.",
+            "bn": "ওয়া মিন কাওমি মূসা উম্মাতুন ইয়াহদূনা বিল হাক্কি ওয়া বিহী ইয়া'দিলূন: আর মূসা (আঃ)-এর জাতির মধ্যে এমন একদল আছে, যারা সত্য দিয়ে পথ দেখায় আর তা দিয়েই ইনসাফ করে। এই জাতি সম্পর্কে সূরাটি এতক্ষণ কঠিন কথাই বলে আসছিল। ৭:১৩৮ আয়াতে তারা অন্যদের উপাস্যের মতো এক উপাস্য চেয়েছিল, ৭:১৪৮ আয়াতে বাছুরকে গ্রহণ করেছিল। সামনে আরও আছে: ৭:১৬২ আয়াতে কথা বদলে ফেলা, ৭:১৬৩ আয়াতে শনিবারের সীমা লঙ্ঘন। এই দুইয়ের মাঝখানে দাঁড়িয়ে আছে প্রশংসার এই একটি বাক্য, আরবিতে মাত্র আটটি শব্দের।"
+          },
+          {
+            "en": "As-Sa'di asks what the sentence is doing here. It seems, he says, to be a kind of safeguard against what came before. Allah had mentioned a number of the faults of the Children of Israel, faults at odds with guidance, and someone might have imagined that they covered every one of them. So He mentioned that among them is a group that is upright, guiding and guided. On this reading the verse corrects a conclusion the listener may already have begun to draw.",
+            "bn": "বাক্যটি এখানে কী কাজ করছে, সা'দী তা ব্যাখ্যা করেন। তাঁর কথায়, এটি যেন আগের আলোচনার ব্যাপারে এক ধরনের সতর্কতা। আল্লাহ বনী ইসরাঈলের বেশ কিছু দোষের কথা বলেছেন, যেগুলো হেদায়েতের সঙ্গে খাপ খায় না। শুনে কেউ ধরে নিতে পারত, দোষগুলো তাদের প্রত্যেকের। তাই তিনি জানিয়ে দিলেন, তাদের মধ্যে একটি দল আছে যারা সোজা পথে অটল, নিজেরা হেদায়েতপ্রাপ্ত, অন্যদেরও পথ দেখায়। এভাবে পড়লে আয়াতটি শ্রোতার মনে গড়ে উঠতে থাকা একটা ভুল সিদ্ধান্ত শুধরে দেয়।"
+          },
+          {
+            "en": "He sees an honour in it as well. In this, he writes, is a merit for the community of Musa (AS): Allah placed among them guides who guide by His command. So the praise does not lift a few good people out of their nation and leave the nation with nothing. Their goodness is counted to the credit of the people they came from. The faults told before and after remain as the surah tells them, and this remains too.",
+            "bn": "এতে তিনি একটা সম্মানও দেখতে পান। তিনি লেখেন, এখানে মূসা (আঃ)-এর উম্মতের জন্য মর্যাদা রয়েছে, কারণ আল্লাহ তাদের মধ্যে এমন পথপ্রদর্শক রেখেছেন যারা তাঁর নির্দেশে পথ দেখায়। কয়েকজন ভালো মানুষকে জাতি থেকে আলাদা করে নিয়ে জাতিটাকে খালি হাতে ফেলে রাখা তাই এ প্রশংসার কাজ নয়। যে জাতি থেকে তারা এসেছে, তাদের ভালোটা সে জাতিরও সম্মান। আগে-পরে বলা দোষগুলো সূরায় যেমন আছে তেমনই থাকে, আর এই কথাটাও থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Group Within the Nation",
+          "bn": "জাতির ভেতরে এক জামাআত"
+        },
+        "p": [
+          {
+            "en": "The people of Musa, at-Tabari explains, are the Children of Israel, and umma here means jama'a, a group. Al-Baghawi and as-Sa'di give the same one-word gloss, and the Muyassar says: from the Children of Israel, of the people of Musa, a group. Ibn Kathir uses ta'ifa, a party among them. None of these glosses gives a number, and neither does the verse. It does not say most of them, and it does not say only a handful. It says that they are there.",
+            "bn": "তাবারীর ব্যাখ্যায় মূসার জাতি মানে বনী ইসরাঈল, আর এখানে উম্মাহ মানে জামাআত, একদল মানুষ। বাগাভী ও সা'দীও এক শব্দে একই অর্থ দেন। মুয়াসসার বলে: মূসার জাতি বনী ইসরাঈলের মধ্য থেকে একটি জামাআত। ইবন কাসীরের শব্দটি তায়িফা, তাদের একটি অংশ। এসব ব্যাখ্যায় কোনো সংখ্যা নেই, আয়াতেও নেই। বেশির ভাগ লোক, এমন কথা আয়াত বলে না। হাতে গোনা কয়েকজন, তা-ও বলে না। শুধু জানায়, তারা আছে।"
+          },
+          {
+            "en": "The same word keeps returning in the next few verses. In 7:160 the twelve tribes are called umam, communities, each with its own spring. In 7:164 an umma among the people of the town by the sea asks why anyone bothers to warn the rest. So the surah has one word for a tribe, for the people who asked that question and for this group. What sets this umma apart is the pair of verbs that follows: they guide, and they do justice.",
+            "bn": "পরের কয়েকটি আয়াতে একই শব্দ বারবার ফিরে আসে। ৭:১৬০ আয়াতে বারোটি গোত্রকে বলা হয়েছে উমাম, অর্থাৎ নানা দল, যাদের প্রত্যেকের নিজের ঝরনা ছিল। ৭:১৬৪ আয়াতে সমুদ্রপাড়ের জনপদের এক উম্মাহ জিজ্ঞেস করে, বাকিদের উপদেশ দিয়ে লাভ কী। তাহলে গোত্র, প্রশ্ন তোলা একদল লোক আর আমাদের আয়াতের এই দল, সবার জন্যই সূরাটি একই শব্দ এনেছে। এই উম্মাহকে আলাদা করে পরের দুটি ক্রিয়া: তারা পথ দেখায়, আর তারা ইনসাফ করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking by It, Showing It",
+          "bn": "সত্যে চলা, সত্য দেখানো"
+        },
+        "p": [
+          {
+            "en": "Yahduna bil-haqq can look inward or outward. At-Tabari looks inward: they are guided by the truth, that is, they stay straight upon it and act. Al-Qurtubi looks outward: they call people to guidance. Al-Baghawi puts the outward sense first, they direct and call to the truth, and then records the other as something also said. The Muyassar joins them: a group that stays upright on the truth and guides people by it. The twin verse, 7:181, raises the same question about its own community.",
+            "bn": "ইয়াহদূনা বিল হাক্ক কথাটা নিজের দিকেও ফেরানো যায়, অন্যের দিকেও। তাবারী নেন নিজের দিকে: তারা সত্য দিয়ে পথ পায়, মানে সত্যের উপর সোজা থাকে এবং আমল করে। কুরতুবী নেন অন্যের দিকে: তারা মানুষকে হেদায়েতের দিকে ডাকে। বাগাভী আগে আনেন বাইরের অর্থটি, তারা সত্যের পথ দেখায় ও সেদিকে ডাকে। এরপর অন্য অর্থটিও উল্লেখ করেন, এমনও বলা হয়েছে বলে। মুয়াসসার দুটোকে মিলিয়ে দেয়: এ দল সত্যের উপর অটল থাকে, মানুষকেও তা দিয়ে পথ দেখায়। এর জোড়া আয়াত ৭:১৮১-তেও নিজের দলটিকে নিয়ে একই প্রশ্ন ওঠে।"
+          },
+          {
+            "en": "As-Sa'di shows what the outward sense looked like in daily life. They guided people by the truth in teaching them and in the rulings they gave them. He then quotes 32:24, where Allah made from among them leaders guiding by His command when they were patient and certain of His signs. Commenting on that verse, he describes them as scholars guided in themselves who guide others by that same guidance. There the two readings meet in one person: the one showing the road is already walking it.",
+            "bn": "বাইরের অর্থটা রোজকার জীবনে কেমন ছিল, সা'দী তা দেখান। তারা সত্য দিয়ে মানুষকে পথ দেখাত শিক্ষা দিয়ে, আর ফতোয়া দিয়ে। এরপর তিনি আনেন ৩২:২৪ আয়াত: তারা যখন সবর করল আর আল্লাহর নিদর্শনে দৃঢ় বিশ্বাস রাখল, তখন তিনি তাদের মধ্য থেকে এমন নেতা বানালেন যারা তাঁর নির্দেশে পথ দেখাত। ওই আয়াতের তাফসীরে তিনি তাদের পরিচয় দেন এভাবে: তারা আলেম, নিজেরা হেদায়েতের উপর আছে, সেই হেদায়েত দিয়েই অন্যকে পথ দেখায়। সেখানে দুই অর্থ একজন মানুষের মধ্যে মিলে যায়। যে পথ দেখাচ্ছে, সে নিজেই সে পথে হাঁটছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Giving and Taking by Truth",
+          "bn": "দেওয়া-নেওয়া সত্যের মাপে"
+        },
+        "p": [
+          {
+            "en": "Wa bihi ya'dilun: and by it they do justice. At-Tabari's gloss here is unusually practical. By the truth, he says, they give and they take, and they yield what is due from their own selves, so they do no wrong. The picture is not a courtroom. It is two people with something between them, a price, a share, a debt, and the truth deciding for both. Justice begins with what I hand over, even before it reaches what I am owed.",
+            "bn": "ওয়া বিহী ইয়া'দিলূন: আর তা দিয়েই তারা ইনসাফ করে। এখানে তাবারীর ব্যাখ্যা একেবারে হাতে-কলমে। তিনি বলেন, সত্য দিয়েই তারা দেয় এবং নেয়, নিজেদের কাছে অন্যের যা পাওনা তা বুঝিয়ে দেয়, তাই জুলুম করে না। এ ছবি আদালতের নয়। দুজন মানুষ, মাঝখানে কোনো একটা দাম, একটা ভাগ, একটা দেনা, আর দুজনের হয়েই ফয়সালা করছে সত্য। আমার পাওনার কথা আসার আগেই ইনসাফ শুরু হয় আমি যা বুঝিয়ে দিই সেখান থেকে।"
+          },
+          {
+            "en": "The others place the word where people bring their disputes. Al-Qurtubi says that it means in judgement. As-Sa'di says they do justice by the truth between people when they judge their cases, and the Muyassar agrees. Al-Baghawi has both halves: by the truth they judge, and they uphold justice. Put beside at-Tabari, this widens the verse without changing it. The same truth rules when I stand between two others and when I am one of the two.",
+            "bn": "অন্যরা শব্দটিকে রাখেন বিচারের জায়গায়, মানুষ যেখানে বিবাদ নিয়ে আসে। কুরতুবী বলেন, এর অর্থ ফয়সালার ক্ষেত্রে ইনসাফ। সা'দী বলেন, মানুষের মামলার বিচার করতে গিয়ে তারা সত্য দিয়ে তাদের মধ্যে ইনসাফ করে। মুয়াসসারও তা-ই বলে। বাগাভীর কথায় দুটো দিক: তারা সত্য দিয়ে ফয়সালা করে, আর ন্যায় প্রতিষ্ঠা করে। তাবারীর পাশে রাখলে আয়াতের অর্থ বদলায় না, আরও ছড়িয়ে যায়। আমি যখন দুজনের মাঝে দাঁড়াই, আর যখন আমি নিজেই সেই দুজনের একজন, দুই সময়েই ফয়সালা করে একই সত্য।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. A general one can stand near it. Muslim (1827) records from 'Abdullah ibn 'Amr (RA) the promise of a near and luminous place with Allah for the just, and it describes them with this verse's own verb, ya'dilun: just in their rulings, with their families and in whatever they are put in charge of. Its wording is in the reflection on 38:26. It is not about this community in particular, but it shows how far the verb can reach.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। তবে একটি সাধারণ হাদীস এর কাছাকাছি রাখা যায়। মুসলিম (১৮২৭) আবদুল্লাহ ইবন আমর (রাঃ) থেকে বর্ণনা করেন, ইনসাফকারীদের জন্য আল্লাহর কাছে রয়েছে নৈকট্য ও নূরের আসন। তাদের পরিচয়ে এসেছে এ আয়াতেরই ক্রিয়া, ইয়া'দিলূন: ফয়সালায়, পরিবারে এবং যা কিছুর দায়িত্ব পায় তাতে তারা ইনসাফ করে। হাদীসটির ভাষ্য আছে ৩৮:২৬ আয়াতের আলোচনায়। এ হাদীস বিশেষভাবে এই দলটিকে নিয়ে নয়। তবে ক্রিয়াটি কত দূর পৌঁছাতে পারে, তা এখানে বোঝা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Group, and When",
+          "bn": "কোন দল, কোন সময়ের"
+        },
+        "p": [
+          {
+            "en": "Who were they? One answer looks to the time before the Prophet Muhammad ﷺ. Al-Qurtubi records it without naming who said it: a people of the Children of Israel who held to the law of Musa (AS) before it was abrogated, and did not alter it. A second looks to the Prophet's own time. Al-Qurtubi gives it as those of the People of the Book who believed in Muhammad ﷺ, and al-Baghawi as those of the Jews who embraced Islam in his day.",
+            "bn": "তারা কারা ছিল? একটি উত্তর তাকায় নবী মুহাম্মাদ ﷺ-এর আগের সময়ের দিকে। কে বলেছেন তা না জানিয়ে কুরতুবী সেটি উল্লেখ করেন: তারা বনী ইসরাঈলের এমন একদল, যারা মূসা (আঃ)-এর শরীয়ত রহিত হওয়ার আগে তা আঁকড়ে ধরেছিল, তাতে কোনো বদল আনেনি। দ্বিতীয় উত্তর তাকায় নবী ﷺ-এর নিজের যুগের দিকে। কুরতুবীর ভাষায় তারা আহলে কিতাবের সেই মানুষ যারা মুহাম্মাদ ﷺ-এর উপর ঈমান এনেছিল। বাগাভীর ভাষায় তারা সেই ইহুদিরা, যারা তাঁর যুগে ইসলাম গ্রহণ করেছিল।"
+          },
+          {
+            "en": "A third answer places them in a land out of reach. Al-Baghawi gives it from al-Kalbi, ad-Dahhak and ar-Rabi': a people beyond China, in the farthest east. He puts it first, sets the Jews who embraced Islam second, and says that the first is sounder. Al-Qurtubi also opens with the distant people, then adds the other two after the words it is said, and states no preference. So the readings are not equal in every book, and al-Baghawi's choice should be reported as his.",
+            "bn": "তৃতীয় উত্তর তাদের রাখে এমন এক দেশে, যেখানে পৌঁছানো যায় না। বাগাভী এটি আনেন কালবী, দাহহাক ও রাবী' থেকে: তারা চীনের ওপারে, একেবারে পূর্ব প্রান্তের এক জাতি। তিনি এ মতটি রাখেন প্রথমে, ইসলাম গ্রহণকারী ইহুদিদের মতটি দ্বিতীয়তে, আর বলেন, প্রথমটিই বেশি সঠিক। কুরতুবীও দূরদেশের জাতির কথা দিয়ে শুরু করেন, পরে 'বলা হয়েছে' বলে অন্য দুটি মত যোগ করেন। কোনোটিকে তিনি এগিয়ে রাখেন না। সব কিতাবে মতগুলোর ওজন তাই সমান নয়, আর বাগাভীর পছন্দকে বাগাভীর বলেই জানাতে হবে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an does not make the first two compete. For it the verse refers both to those who faithfully followed the Torah and the Injil in the time when each was revealed, and to those who accepted Islam when the Prophet ﷺ appeared, as their scriptures had foretold. Whether the distant people are meant or the ones who embraced Islam, it concludes, the verse lets us understand that there has always been a group among the Israelites who followed the truth.",
+            "bn": "মাআরিফুল কুরআন প্রথম দুই মতকে মুখোমুখি দাঁড় করায় না। তার মতে আয়াতে দুই দলই আছে। একদল তাওরাত ও ইনজীল নাযিলের সময়ে নিষ্ঠার সঙ্গে তা মেনে চলেছে। আরেক দল নবী ﷺ-এর আগমনের পর নিজেদের কিতাবের ভবিষ্যদ্বাণী অনুযায়ী ইসলাম গ্রহণ করেছে। দূরদেশের সেই জাতিই উদ্দেশ্য হোক বা ইসলাম গ্রহণকারীরা, এ তাফসীরের শেষ কথা হলো, আয়াতটি থেকে বোঝা যায় যে বনী ইসরাঈলের মধ্যে সত্যের অনুসারী একটি দল সব সময়ই ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report From Far Away",
+          "bn": "দূরদেশের এক বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Behind the third answer lies a report that several books carry. At-Tabari has it in two short forms. As-Suddi says only that they are a people with a river between you and them. Ibn Jurayj says balaghani, it has reached me, and tells of one tribe that disowned the wrongs of the others and was led away to a land beyond China; he adds remarks from Ibn 'Abbas (RA). He does not say who told him. At-Tabari passes both on and adds no verdict of his own.",
+            "bn": "তৃতীয় উত্তরের পেছনে আছে এক বর্ণনা, যা কয়েকটি কিতাবে এসেছে। তাবারী এটি আনেন ছোট দুটি রূপে। সুদ্দী শুধু বলেন, তারা এমন এক জাতি যাদের ও তোমাদের মাঝে একটি নদী আছে। ইবন জুরাইজ বলেন, বালাগানী, আমার কাছে পৌঁছেছে। তারপর তিনি এক গোত্রের কথা বলেন, যারা অন্যদের অন্যায় থেকে নিজেদের আলাদা করে নিয়েছিল, আর তাদের সরিয়ে নেওয়া হয়েছিল চীনের ওপারের এক দেশে। ইবন আব্বাস (রাঃ)-এর নামেও তিনি কিছু কথা যোগ করেন। কে তাঁকে এসব জানিয়েছে, তা বলেন না। তাবারী দুটোই পৌঁছে দেন, নিজের কোনো রায় দেন না।"
+          },
+          {
+            "en": "Ibn Kathir repeats at-Tabari's report and introduces it as khabaran 'ajiban, a strange report, and leaves it there. Al-Qurtubi, al-Baghawi and Ma'arif al-Qur'an add a longer story of the Prophet ﷺ meeting these people on the night of the Ascension. Al-Qurtubi opens his account with it has been related, al-Baghawi with it has been mentioned, and neither gives a chain. It is therefore named here and not retold, and nothing is built on it. As-Sa'di and the Muyassar explain the whole verse without it.",
+            "bn": "ইবন কাসীর তাবারীর বর্ণনাটি তুলে ধরেন, পরিচয় দেন খাবারান আজীবান বলে, মানে এক বিস্ময়কর খবর, আর সেখানেই থামেন। কুরতুবী, বাগাভী ও মাআরিফুল কুরআন আরও লম্বা এক কাহিনি যোগ করে, মি'রাজের রাতে এই জাতির সঙ্গে নবী ﷺ-এর সাক্ষাৎ নিয়ে। কুরতুবী শুরু করেন 'বর্ণিত হয়েছে' বলে, বাগাভী 'উল্লেখ করা হয়েছে' বলে, কেউই সনদ দেন না। তাই এখানে কাহিনিটির শুধু নাম নেওয়া হলো, শোনানো হলো না, আর এর উপর কোনো কথাও দাঁড় করানো হলো না। সা'দী ও মুয়াসসার এটি ছাড়াই পুরো আয়াতের ব্যাখ্যা করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Passages Ibn Kathir Gathers",
+          "bn": "ইবন কাসীরের আনা পাঁচ জায়গা"
+        },
+        "p": [
+          {
+            "en": "Before he comes to that report, Ibn Kathir explains this verse by the Qur'an. He sets five passages beside it: 3:113, a community upright among the People of the Book; 3:199, those who believe and do not sell Allah's signs for a small price; 28:52 to 28:54, those promised their reward twice; 2:121, those who recite the Book as it deserves; and 17:107 to 17:109, those who fall down weeping. Each has its own story, told in its own place. Together they show that this praise is no stray remark.",
+            "bn": "ওই বর্ণনায় যাওয়ার আগে ইবন কাসীর আয়াতটির ব্যাখ্যা করেন কুরআন দিয়েই। পাশে রাখেন পাঁচটি জায়গা। ৩:১১৩ আয়াতে আহলে কিতাবের এক অটল দল। ৩:১৯৯ আয়াতে তারা, যারা ঈমান আনে আর সামান্য দামে আল্লাহর আয়াত বেচে দেয় না। ২৮:৫২ থেকে ২৮:৫৪ আয়াতে তারা, যাদের প্রতিদান দুবার দেওয়ার ওয়াদা আছে। ২:১২১ আয়াতে তারা, যারা কিতাবের হক আদায় করে তিলাওয়াত করে। আর ১৭:১০৭ থেকে ১৭:১০৯ আয়াতে তারা, যারা কাঁদতে কাঁদতে লুটিয়ে পড়ে। প্রতিটির নিজের কথা আছে, নিজের জায়গায় বলা। একসঙ্গে রাখলে বোঝা যায়, এ প্রশংসা হঠাৎ বলে ফেলা কোনো কথা নয়।"
+          },
+          {
+            "en": "Read side by side, four of the five have a recitation in them. In 3:113 and 2:121 they recite; in 28:53 and 17:107 the Qur'an is recited to them, and they believe or fall in prostration. Our verse mentions no recitation, no night and no tears. It tells what such people are like among others: someone is shown the way, and someone receives their due. As we read it, the passages belong together as the inside and the outside of one life, and each is a test of the other.",
+            "bn": "পাশাপাশি পড়লে দেখা যায়, পাঁচটির চারটিতেই তিলাওয়াত আছে। ৩:১১৩ ও ২:১২১ আয়াতে তারা নিজেরা তিলাওয়াত করে। ২৮:৫৩ ও ১৭:১০৭ আয়াতে কুরআন তিলাওয়াত করা হয় তাদের সামনে, আর তারা ঈমান আনে কিংবা সিজদায় লুটিয়ে পড়ে। আমাদের আয়াতে তিলাওয়াতের কথা নেই, রাতের কথা নেই, কান্নার কথাও নেই। এখানে দেখা যায় এমন মানুষ অন্যদের মাঝে কেমন: কেউ তাদের কাছে পথ পায়, কেউ পায় নিজের হক। আমাদের পাঠে এগুলো একই জীবনের ভেতর আর বাহির, আর একটি দিয়ে অন্যটিকে যাচাই করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fair Speech About a People",
+          "bn": "একটি জাতি নিয়ে ন্যায্য কথা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The faults told around this verse belong to particular people at particular moments. They license nothing against any living person or community, and no Jewish neighbour or stranger today answers for them. The verse itself forbids the shortcut: in the middle of the account, Allah names a community of this very people who guide and are just. Whoever retells 7:148 or 7:163 and leaves 7:159 out has told the story less fairly than the Qur'an tells it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াতের আগে-পরে যেসব দোষের কথা আছে, তা নির্দিষ্ট কিছু মানুষের, নির্দিষ্ট কিছু সময়ের। সেগুলো আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। আজকের কোনো ইহুদি প্রতিবেশী বা অচেনা মানুষকে তার জবাব দিতে হবে না। আয়াতটিই সেই সহজ রাস্তা বন্ধ করে দেয়। বর্ণনার মাঝখানেই আল্লাহ এই জাতিরই একদলের কথা বলেন, যারা পথ দেখায় ও ইনসাফ করে। যে ৭:১৪৮ বা ৭:১৬৩ শোনায় কিন্তু ৭:১৫৯ বাদ দেয়, সে কাহিনিটা কুরআনের মতো ন্যায্যভাবে বলল না।"
+          },
+          {
+            "en": "Notice how the fairness is done. The surah does not soften the calf or the broken sabbath to make room for praise, and it does not hold the praise back until the faults are forgotten. It says both, and it says some. That small word is open to anyone who speaks about a nation, a town, a family or a rival group. The verse describes justice by the truth, and speaking justly about its people is one way of learning from them.",
+            "bn": "ন্যায্যতাটা কীভাবে এসেছে, খেয়াল করুন। প্রশংসার জায়গা করতে গিয়ে সূরাটি বাছুরের ঘটনা বা শনিবারের সীমা লঙ্ঘনকে হালকা করে না। আবার দোষগুলো ভুলে যাওয়া পর্যন্ত প্রশংসাটা আটকেও রাখে না। দুটোই বলে, আর বলে 'তাদের মধ্যে একদল'। ছোট্ট এই কথাটুকু যে কেউ কাজে লাগাতে পারে, সে কোনো জাতি, শহর, পরিবার বা প্রতিপক্ষ দল, যা নিয়েই কথা বলুক। আয়াতটি সত্য দিয়ে ইনসাফ করার বর্ণনা দেয়। এই মানুষগুলোকে নিয়ে ইনসাফের সঙ্গে কথা বলাও তাদের কাছ থেকে শেখার একটা পথ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Truth Costs Me",
+          "bn": "সত্য যখন আমার বিপক্ষে যায়"
+        },
+        "p": [
+          {
+            "en": "It is easier to like the first verb than the second. Guiding by the truth can be done with words, and it often earns respect. Doing justice by it, in at-Tabari's sense, means handing over what I owe when nobody has asked. The Qur'an asks for the same thing in 4:135, where people are told to stand for justice even against themselves. A teacher, a parent or a manager who explains honesty well has half of this verse. The other half is settled when the bill arrives.",
+            "bn": "দ্বিতীয় ক্রিয়ার চেয়ে প্রথমটিকে ভালোবাসা সহজ। সত্য দিয়ে পথ দেখানো মুখের কথাতেও হয়, আর তাতে অনেক সময় সম্মানও মেলে। কিন্তু তাবারীর অর্থে সত্য দিয়ে ইনসাফ করা মানে, কেউ না চাইতেই নিজের কাছে অন্যের যা পাওনা তা বুঝিয়ে দেওয়া। ৪:১৩৫ আয়াতেও কুরআন এটাই চায়, সেখানে নিজের বিরুদ্ধে গেলেও ইনসাফের উপর দাঁড়াতে বলা হয়েছে। যে শিক্ষক, অভিভাবক বা কর্মকর্তা সততার কথা সুন্দর করে বোঝান, তিনি এ আয়াতের অর্ধেকটা পেয়েছেন। বাকি অর্ধেকের পরীক্ষা হয় দেনা শোধের সময়।"
+          },
+          {
+            "en": "So let the verse ask its questions. Whose share is still in my hands because they have not noticed? When I last settled a quarrel between two people, did the truth decide, or my fondness for one of them? Which community do I speak of without ever saying some? And when those around me go wrong, can I be one of the few who stay straight without coming to despise the rest? The Qur'an does not cut this group off from its nation; it counts them among the people of Musa (AS).",
+            "bn": "এবার আয়াতটিকে প্রশ্ন করতে দিন। কার হক এখনো আমার হাতে রয়ে গেছে, শুধু সে খেয়াল করেনি বলে? শেষবার যখন দুজনের ঝগড়া মিটিয়েছি, ফয়সালা করেছিল সত্য, নাকি একজনের প্রতি আমার টান? কোন সম্প্রদায়ের কথা বলতে গিয়ে আমি কখনো 'তাদের কেউ কেউ' বলি না? আর চারপাশের মানুষ ভুল পথে গেলে আমি কি সোজা পথের অল্প কজনের একজন হয়ে থাকতে পারি, বাকিদের ঘৃণা না করে? এই দলটিকে কুরআন তাদের জাতি থেকে আলাদা করে দেয়নি, মূসা (আঃ)-এর জাতির মানুষ বলেই তাদের পরিচয় দিয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "7:160": {
     "sections": [
       {

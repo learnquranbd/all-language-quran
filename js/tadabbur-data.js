@@ -75741,6 +75741,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whether the dark is closing in or about to lift, it moves by Allah's command. Meet the start of the night and its end with His remembrance.",
     "lessonBn": "অন্ধকার ঘনিয়ে আসুক বা সরে যাওয়ার মুখে থাকুক, তা চলে আল্লাহরই হুকুমে। রাতের শুরু আর শেষ, দুই সময়কেই বরণ করুন তাঁর জিকিরে।"
+  },
+  "7:159": {
+    "reflectionEn": "The surah has just told how some of this people asked for an idol and how a calf was worshipped. More failures are about to follow. Right here, Allah stops to say that among the people of Musa is a community that guides by the truth and does justice by it. He does not let the faults of many erase the good of some. I think of how I talk about whole peoples, families and groups, and how quickly one bad story becomes everyone's name. Then I look at the two things they are praised for. They let the truth lead, and they let the same truth decide what they owed others. Do I use the truth only to correct people, or does it also settle my own dealings?",
+    "reflectionBn": "সূরাটি একটু আগেই বলেছে, এই জাতির কেউ কেউ মূর্তি চেয়েছিল, আর বাছুরের পূজাও হয়েছিল। সামনে আরও ব্যর্থতার কথা আসছে। ঠিক এই জায়গায় আল্লাহ থেমে জানিয়ে দেন, মূসার জাতির মধ্যে এমন একদল আছে যারা সত্য দিয়ে পথ দেখায় আর তা দিয়েই ইনসাফ করে। অনেকের দোষে তিনি কিছু মানুষের ভালোটুকু মুছে যেতে দেন না। আমি ভাবি, গোটা একটা জাতি, পরিবার বা দল নিয়ে আমি কীভাবে কথা বলি। একটা খারাপ ঘটনা কত সহজে সবার পরিচয় হয়ে যায়! তারপর দেখি, কোন দুটি গুণে তাদের প্রশংসা। সত্যকে তারা পথ দেখাতে দিয়েছে, আর অন্যের পাওনা কতটুকু, সেটাও ঠিক করতে দিয়েছে সেই সত্যকেই। সত্য কি আমার কাছে শুধু অন্যকে শোধরানোর জিনিস, নাকি আমার নিজের লেনদেনের ফয়সালাও সে-ই করে?",
+    "pointsEn": [
+      "Which people or group do I describe by its worst members, and whom among them have I left out?",
+      "When did I last say something good, and true, about people I usually criticise?",
+      "In my latest disagreement, did I give the other person their due even where it cost me?",
+      "Is there a truth I am quick to teach others but slow to apply to my own money, work or family?",
+      "If most people around me were doing wrong, what would help me stay with the few who do right?"
+    ],
+    "pointsBn": [
+      "কোন জাতি বা দলকে আমি তাদের সবচেয়ে খারাপ লোকদের দিয়ে চিনি? তাদের মধ্যে কাদের কথা আমি বাদ দিয়ে গেছি?",
+      "যাদের আমি সাধারণত সমালোচনা করি, তাদের নিয়ে শেষ কবে একটা ভালো ও সত্য কথা বলেছি?",
+      "সর্বশেষ মতবিরোধে নিজের ক্ষতি হলেও কি অন্যজনকে তার হকটুকু দিয়েছি?",
+      "এমন কোনো সত্য কি আছে, যা অন্যকে শেখাতে আমি তৎপর, কিন্তু নিজের টাকাপয়সা, কাজ বা পরিবারে মানতে ঢিলেমি করি?",
+      "চারপাশের বেশির ভাগ মানুষ ভুল পথে চললে কী আমাকে সঠিক পথের অল্প কজনের সঙ্গে থাকতে সাহায্য করবে?"
+    ],
+    "lessonEn": "Never let the faults of many hide the good of some; and let the truth you teach others also decide what you owe them.",
+    "lessonBn": "অনেকের দোষে কিছু মানুষের ভালো যেন চাপা না পড়ে। আর যে সত্য অন্যকে শেখান, অন্যের হক কতটুকু তা-ও ঠিক হোক সেই সত্য দিয়েই।"
   }
 };
 
