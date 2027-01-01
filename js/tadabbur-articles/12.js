@@ -5211,6 +5211,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Dreams Get Their Answer",
+          "bn": "অবশেষে স্বপ্নের জবাব"
+        },
+        "p": [
+          {
+            "en": "Ya sahibayi s-sijn: O my two companions of the prison. Yusuf (AS) has used this address once before, in 12:39, to open a question about Allah. Now he uses it to open the answer the two young men came for in 12:36. He had promised it in 12:37, and the reasons the commentators give for the wait are told under 12:37 and 12:40. At-Tabari introduces the verse simply, as Allah's report of what Yusuf said to the two who had entered the prison with him.",
+            "bn": "ইয়া সাহিবায়িস সিজন: হে আমার কারাগারের দুই সঙ্গী। এই ডাক ইউসুফ (আঃ) এর আগেও একবার দিয়েছেন, ১২:৩৯ আয়াতে, আল্লাহকে নিয়ে একটি প্রশ্ন তোলার জন্য। এবার একই ডাকে শুরু হচ্ছে সেই উত্তর, যার জন্য দুই যুবক ১২:৩৬ আয়াতে তাঁর কাছে এসেছিল। উত্তর দেবেন বলে তিনি কথা দিয়েছিলেন ১২:৩৭ আয়াতে। মাঝখানের দেরির কারণ নিয়ে তাফসীরকারেরা যা বলেন, তা আছে ১২:৩৭ ও ১২:৪০ আয়াতের আলোচনায়। তাবারী আয়াতটির পরিচয় দেন সাদা কথায়: কারাগারে যে দুজন ইউসুফের সঙ্গে ঢুকেছিল, তাদের তিনি কী বলেছিলেন, আল্লাহ এখানে সে সংবাদ দিচ্ছেন।"
+          },
+          {
+            "en": "The whole reply takes nineteen Arabic words, and it falls into three parts. Amma ahadukuma, as for one of you, brings the first man's future. Wa-amma l-akhar, and as for the other, brings the second man's. Then a short sentence closes the subject: the matter about which you both inquire has been decreed. After a long and patient conversation about faith, the interpretation itself is brief, and each man receives exactly one line.",
+            "bn": "পুরো জবাবটা আরবিতে উনিশ শব্দের, আর তার তিনটি ভাগ। আম্মা আহাদুকুমা, তোমাদের একজনের কথা হলো, এখানে আছে প্রথম জনের ভবিষ্যৎ। ওয়া আম্মাল আখার, আর অন্যজনের কথা হলো, এখানে দ্বিতীয় জনের। তারপর ছোট একটি বাক্যে প্রসঙ্গ শেষ: তোমরা দুজন যা জানতে চাইছ, তার ফায়সালা হয়ে গেছে। ঈমান নিয়ে দীর্ঘ ধৈর্যভরা আলাপের পর ব্যাখ্যাটা এলো সংক্ষেপে। প্রত্যেকের ভাগে পড়ল ঠিক এক লাইন করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Back to the King's Cup",
+          "bn": "আবার রাজার পেয়ালার কাছে"
+        },
+        "p": [
+          {
+            "en": "Fa-yasqi rabbahu khamra: he will give his master wine to drink. At-Tabari says this is the man who had seen himself pressing wine, that rabbahu means his master, who was their king, and that the sense is: he will be in charge of his drink. He supports the gloss from Ibn Zayd: his master. Why a human master can be called rabb in this story is taken up under 12:42. As-Sa'di notices what the line leaves unsaid. To pour for his master again, the man must first leave the prison, so his release is contained in the job.",
+            "bn": "ফাইয়াসকী রাব্বাহূ খামরা: সে তার মনিবকে মদ পান করাবে। তাবারী বলেন, এ সেই লোক যে স্বপ্নে নিজেকে মদ নিংড়াতে দেখেছিল। রাব্বাহূ মানে তার মনিব, আর তিনি ছিলেন তাদের রাজা। কথাটার অর্থ, সে রাজার পানীয়ের দায়িত্বে থাকবে। এর পক্ষে তিনি ইবন যায়দের কথাও আনেন: তার মনিব। এ কাহিনিতে মানুষ মনিবকে কেন রব বলা গেল, সে আলোচনা আছে ১২:৪২ আয়াতে। যে কথাটা মুখে বলা হয়নি, সা'দী সেটা ধরেন। মনিবের পেয়ালায় আবার ঢালতে হলে লোকটিকে আগে জেল থেকে বেরোতে হবে। তাই কাজ ফিরে পাওয়ার খবরের ভেতরেই মুক্তির খবর রয়ে গেছে।"
+          },
+          {
+            "en": "Two commentators add a timetable that the verse does not give. Al-Baghawi reads the three clusters of grapes, a detail from the fuller reports of the dream, as three days the man will stay in prison before the king calls him and restores his rank. Al-Qurtubi also has Yusuf (AS) tell the cupbearer that he will return to his work after three days. Al-Qurtubi then stops on the verb. Linguists report saqa and asqa as two forms with one meaning, yet an-Nahhas says most of them separate the two: saqa is to hand someone a drink, asqa to provide him with a supply.",
+            "bn": "দুজন তাফসীরকার এমন একটা সময়সীমা যোগ করেন, যা আয়াতে নেই। স্বপ্নের বিস্তারিত বর্ণনায় আঙুরের তিনটি থোকার কথা আসে। বাগাভীর ব্যাখ্যায় তিন থোকা মানে তিন দিন। এ কদিন লোকটি জেলে থাকবে, তারপর রাজা তাকে ডেকে আগের মর্যাদা ফিরিয়ে দেবেন। কুরতুবীর বর্ণনাতেও ইউসুফ (আঃ) সাকিকে বলেন, তিন দিন পর তুমি নিজের কাজে ফিরবে। এরপর কুরতুবী ক্রিয়াটির দিকে তাকান। ভাষাবিদেরা সাকা আর আসকা, দুটি রূপকে একই অর্থের বলে বর্ণনা করেছেন। তবে নাহহাস বলেন, তাদের অধিকাংশ দুটিকে আলাদা করেন: সাকা মানে কারও হাতে পানীয় তুলে দেওয়া, আর আসকা মানে তার জন্য পানির ব্যবস্থা করে দেওয়া।"
+          },
+          {
+            "en": "The wine in this line belongs to the court of a king in an old story. The verse tells us what the man's work was and that he would return to it. It neither praises the drink nor gives a ruling on it, and the Qur'an's own word to the believers about khamr is in 5:90. What the first man hears is plain good news: the door will open, and the life he lost will be given back to him.",
+            "bn": "এ লাইনের মদ পুরোনো এক কাহিনির রাজদরবারের জিনিস। লোকটির কাজ কী ছিল আর সে যে তাতে ফিরবে, আয়াত শুধু সেটুকু জানায়। পানীয়টির প্রশংসা এখানে নেই, তা নিয়ে কোনো বিধানও নেই। মুমিনদের জন্য খামর নিয়ে কুরআনের কথা আছে ৫:৯০ আয়াতে। প্রথম লোকটি যা শুনল তা নিখাদ সুসংবাদ: দরজা খুলবে, হারানো জীবনটা সে ফিরে পাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Line Nobody Wanted",
+          "bn": "যে খবর কেউ চায়নি"
+        },
+        "p": [
+          {
+            "en": "Wa-amma l-akharu fa-yuslab: as for the other, he will be crucified, and the birds will eat from his head. At-Tabari identifies him as the man who had seen bread on his head with birds eating from it. As-Sa'di explains how the dream was read: the bread that the birds were eating stood for the man himself. He adds the saddest part of the sentence, that the man would not be buried or covered. The Muyassar says only that he will be crucified and left.",
+            "bn": "ওয়া আম্মাল আখারু ফাইউসলাব: আর অন্যজনকে শূলে চড়ানো হবে, পাখি তার মাথা থেকে খাবে। তাবারী চিনিয়ে দেন, এ সেই লোক যে স্বপ্নে মাথায় রুটি দেখেছিল, আর পাখি তা থেকে খাচ্ছিল। স্বপ্নটা কীভাবে পড়া হলো, সা'দী তা বুঝিয়ে বলেন। পাখি যে রুটি খাচ্ছিল, তা আসলে লোকটি নিজেই। বাক্যের সবচেয়ে করুণ দিকটাও তিনি জানান: লোকটিকে কবর দেওয়া হবে না, ঢেকেও রাখা হবে না। মুয়াসসার শুধু বলে, তাকে শূলে চড়িয়ে ফেলে রাখা হবে।"
+          },
+          {
+            "en": "The verb yuslabu is passive. The verse does not say who will give the order, and it does not say what the man had done. Ma'arif al-Qur'an writes that the crime against him would stand proved, and the reports about the charge are set out under 12:36. They are reports. The Qur'an states a death and passes no comment on its justice. The verse describes what one king's court would do to one prisoner long ago. It licenses no punishment, no cruelty and no suspicion against anyone living, in prison or out of it.",
+            "bn": "ইউসলাবু ক্রিয়াটি কর্মবাচ্যের। হুকুমটা কে দেবে আয়াত তা বলে না, লোকটি কী করেছিল তাও বলে না। মাআরিফুল কুরআন লেখে, তার বিরুদ্ধে অভিযোগ প্রমাণিত হবে। সেই অভিযোগ নিয়ে যেসব বর্ণনা আছে, তা ১২:৩৬ আয়াতের আলোচনায় পাওয়া যাবে। সেগুলো বর্ণনা মাত্র। কুরআন একটি মৃত্যুর কথা জানায়, তা ন্যায্য ছিল কি না সে বিষয়ে কিছু বলে না। বহুকাল আগে এক রাজার দরবার এক বন্দির সঙ্গে কী করবে, আয়াতে সেটুকুরই বিবরণ। আজ জেলের ভেতরে বা বাইরে জীবিত কারও বিরুদ্ধে কোনো শাস্তি, নিষ্ঠুরতা বা সন্দেহের অনুমতি এ আয়াত দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Did Not Point",
+          "bn": "তিনি আঙুল তুলে দেখাননি"
+        },
+        "p": [
+          {
+            "en": "One of you, and the other: the words do not say which man is which. Ibn Kathir stops on this. Yusuf (AS) did not specify, he says, li'alla yahzana dhaka, so that the man would not be grieved, and for that reason he left it vague in the words as for the other. In the reality of the matter, Ibn Kathir adds, it was the one who had seen himself carrying bread.",
+            "bn": "তোমাদের একজন, আর অন্যজন: কে কোনজন, কথায় তা বলা নেই। ইবন কাসীর এখানে থামেন। তিনি বলেন, ইউসুফ (আঃ) নির্দিষ্ট করে বলেননি, লিআল্লা ইয়াহযানা যাকা, যাতে লোকটি দুঃখ না পায়। এ কারণেই আর অন্যজন বলে তিনি কথাটা অস্পষ্ট রেখেছেন। ইবন কাসীর এটাও জানান, আসলে সে ছিল ওই লোক, যে স্বপ্নে নিজেকে রুটি বইতে দেখেছিল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes the remark from Ibn Kathir and gives it a heading of its own, an example of prophetic compassion. Each dream had its own fixed meaning, it says, and each man's fate was fixed as well. Yet out of compassion Yusuf (AS) did not state which of the two would die, so that the man concerned would not be seized by the thought of it from that moment. He made a general statement instead: one of them will be released and the other will be crucified.",
+            "bn": "মাআরিফুল কুরআন ইবন কাসীরের এই কথাটি নিয়ে আলাদা শিরোনাম দেয়: নবীসুলভ মমতার দৃষ্টান্ত। সেখানে বলা হয়েছে, দুই স্বপ্নের অর্থ আলাদা আলাদা ঠিক হয়ে ছিল, দুজনের পরিণতিও ঠিক হয়ে ছিল। তবু মমতা থেকেই ইউসুফ (আঃ) খুলে বলেননি দুজনের মধ্যে কে মারা যাবে। নইলে সেই মুহূর্ত থেকেই লোকটির মন ওই চিন্তায় আটকে যেত। তার বদলে তিনি সাধারণভাবে বললেন: একজন ছাড়া পাবে, অন্যজনকে শূলে চড়ানো হবে।"
+          },
+          {
+            "en": "Other reports tell the scene more directly. At-Tabari relays from Ibn Ishaq that Yusuf (AS) spoke to each by name, telling Mujlith that he would be crucified and Nabu that he would be returned to his work and his master would be pleased with him; the report ends, or as he said. Al-Qurtubi likewise has him address the cupbearer and then the other, as for you. So the sources differ on how it was said. The observation of Ibn Kathir rests on the Qur'an's own wording, which names neither man.",
+            "bn": "অন্য কিছু বর্ণনায় দৃশ্যটা আরও সরাসরি। তাবারী ইবন ইসহাক থেকে আনেন, ইউসুফ (আঃ) দুজনকে নাম ধরে বলেছিলেন। মুজলিসকে বললেন, তোমাকে শূলে চড়ানো হবে। নাবুকে বললেন, তুমি কাজে ফিরবে, মনিব তোমার উপর খুশি হবেন। বর্ণনাটি শেষ হয় 'অথবা যেমন তিনি বলেছেন' কথা দিয়ে। কুরতুবীর বর্ণনাতেও তিনি আগে সাকিকে, পরে অন্যজনকে সম্বোধন করেন: আর তুমি। কথাটা ঠিক কীভাবে বলা হয়েছিল, তা নিয়ে তাই সূত্রগুলোর মধ্যে পার্থক্য আছে। ইবন কাসীরের কথাটা দাঁড়িয়ে আছে কুরআনের নিজের শব্দের উপর, যেখানে দুজনের কারও নাম নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Saw Nothing, They Said",
+          "bn": "আমরা তো কিছুই দেখিনি"
+        },
+        "p": [
+          {
+            "en": "Why does the verse end by declaring the matter closed? Several early reports answer with a scene. At-Tabari relays from 'Abdullah, whom al-Baghawi and the abridged Ibn Kathir name as Ibn Mas'ud (RA), that when the two heard the interpretation they said: we saw nothing. In one of his chains they add: we were only playing. It was then that Yusuf (AS) said, the matter about which you both inquire has been decreed. Mujahid tells it the same way, and has him answer that the dream has fallen out as he interpreted it.",
+            "bn": "আয়াতের শেষে কেন বলা হলো যে বিষয়টা চুকে গেছে? প্রথম যুগের কয়েকটি বর্ণনা একটি দৃশ্য দিয়ে এর জবাব দেয়। তাবারী আবদুল্লাহ থেকে বর্ণনা করেন, বাগাভী ও ইবন কাসীরের সংক্ষিপ্ত সংস্করণ যাঁর নাম বলে ইবন মাসঊদ (রাঃ)। ব্যাখ্যা শুনে দুজনেই বলে উঠল: আমরা তো কিছুই দেখিনি। তাঁর একটি সনদে আরও আছে: আমরা শুধু খেলছিলাম। তখনই ইউসুফ (আঃ) বললেন, তোমরা যা জানতে চাইছ তার ফায়সালা হয়ে গেছে। মুজাহিদও ঘটনাটা এভাবেই বলেন। তাঁর বর্ণনায় ইউসুফের জবাব: আমি যে ব্যাখ্যা করেছি, স্বপ্ন সেভাবেই ঘটে গেছে।"
+          },
+          {
+            "en": "In al-Qurtubi's telling only one man protests, the one who has just heard that he will die: by Allah, I saw nothing. The answer he receives is, whether you saw it or not, the matter is decreed. Al-Baghawi words the reply to both men in nearly the same way. Whether there were real dreams at all is an older disagreement among the commentators, with Companions named on each side, and it is set out under 12:36. The verse itself records no protest, only the closing sentence.",
+            "bn": "কুরতুবীর বর্ণনায় আপত্তি তোলে শুধু একজন, যে এইমাত্র নিজের মৃত্যুর কথা শুনেছে: আল্লাহর কসম, আমি কিছুই দেখিনি। সে জবাব পায়: তুমি দেখো বা না দেখো, ফায়সালা হয়ে গেছে। বাগাভী প্রায় একই জবাব আনেন দুজনের উদ্দেশে। স্বপ্ন আদৌ সত্যি ছিল কি না, তা নিয়ে তাফসীরকারদের মতভেদ পুরোনো। দুই পক্ষেই সাহাবীদের নাম আছে, আর সে আলোচনা আছে ১২:৩৬ আয়াতে। আয়াত নিজে কোনো আপত্তির কথা বলে না। সেখানে আছে শুধু শেষ বাক্যটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Decreed, and Already Finished",
+          "bn": "ফায়সালা শেষ, কথাও শেষ"
+        },
+        "p": [
+          {
+            "en": "Qudiya l-amr: at-Tabari glosses it as furigha, the matter is finished with, and adds that Allah's judgement has become binding on you both, in what I have told you. Al-Baghawi repeats this almost word for word. As-Sa'di says Yusuf (AS) was informing them that the interpretation must come to pass. Ma'arif al-Qur'an adds the ground for such certainty: he was not guessing, it was a divine decree that cannot be averted. The verb is passive here too, and the same two words, qudiya l-amr, stand in six other verses, among them 11:44, where the flood ends.",
+            "bn": "কুদিয়াল আমর: তাবারী এর অর্থ করেন ফুরিগা, বিষয়টা চুকে গেছে। সঙ্গে যোগ করেন, আমি তোমাদের যা জানালাম, তাতে তোমাদের দুজনের উপর আল্লাহর ফায়সালা অবধারিত হয়ে গেছে। বাগাভী প্রায় হুবহু একই কথা বলেন। সা'দীর ভাষায়, ইউসুফ (আঃ) তাদের জানিয়ে দিচ্ছিলেন যে এ ব্যাখ্যা ঘটবেই। এত নিশ্চয়তা কোথা থেকে, মাআরিফুল কুরআন তা বলে: তিনি অনুমান করছিলেন না, এ ছিল আল্লাহর ফায়সালা, যা ফেরানো যায় না। এখানেও ক্রিয়াটি কর্মবাচ্যের। কুদিয়াল আমর, এই শব্দ দুটি আরও ছয়টি আয়াতে আছে। তার একটি ১১:৪৪, যেখানে মহাপ্লাবন শেষ হয়।"
+          },
+          {
+            "en": "The last word, tastaftiyan, is a dual: you two are asking for a fatwa, an answer. As-Sa'di explains it as asking about its interpretation and explanation. The surah will use the same root again when the king tells his council, aftuni, answer me about my vision, in 12:43, and when the freed man comes back with aftina, answer us, in 12:46. So the word treats a dream as a serious question put to someone who knows. If the two really had been playing, as some reports say, the answer did not treat it as play.",
+            "bn": "শেষ শব্দ তাসতাফতিয়ান দ্বিবচন: তোমরা দুজন ফতোয়া চাইছ, অর্থাৎ একটা জবাব। সা'দী এর অর্থ করেন, তোমরা এর ব্যাখ্যা ও তাৎপর্য জানতে চাইছ। একই ধাতু এ সূরায় আবার আসবে। ১২:৪৩ আয়াতে রাজা সভাসদদের বলবেন আফতূনী, আমার স্বপ্নের জবাব দাও। ১২:৪৬ আয়াতে মুক্তি পাওয়া লোকটি ফিরে এসে বলবে আফতিনা, আমাদের জবাব দিন। শব্দটা তাই স্বপ্নকে ধরে গুরুতর প্রশ্ন হিসেবে, যা করা হয় এমন কাউকে যিনি জানেন। কিছু বর্ণনা যেমন বলে, দুজন যদি সত্যিই খেলছিল, জবাবটা কিন্তু খেলা হিসেবে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does an Interpretation Bind the Dreamer?",
+          "bn": "ব্যাখ্যা করলেই কি তা ঘটবে?"
+        },
+        "p": [
+          {
+            "en": "From the story of the denial, two commentators draw different conclusions. Ibn Kathir says the upshot is that whoever pretends to a false dream and has it interpreted is held to its interpretation, and Allah knows best. Ma'arif al-Qur'an reports a similar view from those who call the dreams invented: the outcome was the penalty for making one up. Al-Qurtubi, speaking for the scholars he follows, asks whether a man who lied about his dream is bound by the reading, and answers no. That was so only with Yusuf (AS), because he was a prophet, and Allah brought about what he had said to confirm his prophethood.",
+            "bn": "অস্বীকারের এই কাহিনি থেকে দুই তাফসীরকার দুই সিদ্ধান্তে পৌঁছান। ইবন কাসীর বলেন, সারকথা হলো, যে মিথ্যা স্বপ্নের ভান করে আর তার ব্যাখ্যা দেওয়া হয়, সে ওই ব্যাখ্যায় আটকে যায়, আর আল্লাহই ভালো জানেন। যাঁরা স্বপ্ন দুটিকে বানানো বলেন, মাআরিফুল কুরআন তাঁদের কাছ থেকে কাছাকাছি একটা মত আনে: পরিণতিটা ছিল স্বপ্ন বানানোর শাস্তি। কুরতুবীও প্রশ্নটা তোলেন, স্বপ্ন নিয়ে যে মিথ্যা বলেছে, ব্যাখ্যা কি তার উপর বর্তাবে? নিজের অনুসৃত আলেমদের পক্ষ থেকে তাঁর উত্তর, না। ইউসুফ (আঃ)-এর বেলায় তা হয়েছিল কেবল তিনি নবী ছিলেন বলে। তাঁর নবুওয়াতকে সত্য প্রমাণ করতে আল্লাহ তাঁর কথামতোই ঘটিয়েছেন।"
+          },
+          {
+            "en": "Al-Qurtubi then meets an objection. In a report he cites from 'Abd ar-Razzaq, through Qatada, a man told 'Umar ibn al-Khattab (RA) a dream, heard a grave reading of it and said he had seen nothing. 'Umar answered that it had been decreed for him as it was for the companion of Yusuf. Al-Qurtubi replies that this belongs to no one after 'Umar, whose hunches came true. Al-Bukhari (3689) records the Prophet ﷺ saying that if anyone in his community is inspired without being a prophet, it is 'Umar.",
+            "bn": "এরপর কুরতুবী একটা আপত্তির জবাব দেন। আবদুর রাযযাকের বরাতে, কাতাদার সূত্রে তিনি একটি বর্ণনা আনেন। এক লোক উমর ইবনুল খাত্তাব (রাঃ)-কে একটা স্বপ্ন শোনাল। কঠিন ব্যাখ্যা শুনে সে বলল, আমি কিছুই দেখিনি। উমর জবাব দিলেন, ইউসুফের সঙ্গীর জন্য যেমন ফায়সালা হয়েছিল, তোমার জন্যও তেমনি হয়ে গেছে। কুরতুবী বলেন, উমরের পরে আর কারও জন্য এ কথা খাটে না, কারণ উমরের ধারণা সত্যি হয়ে যেত। বুখারীতে (৩৬৮৯) আছে, নবী না হয়েও অন্তরে সত্য কথা ঢেলে দেওয়া হয় এমন কেউ এই উম্মতে থাকলে তিনি উমর, এ কথা নবী ﷺ জানিয়েছেন।"
+          },
+          {
+            "en": "Ibn Kathir supports his side with a hadith he takes from Ahmad, about a dream settling once it is interpreted. A close narration is in at-Tirmidhi (2279), who grades it hasan sahih. Abu Razin (RA) narrates that the Prophet ﷺ said: \"The Muslim's dreams are a portion of the forty-six portions of Prophet-hood. And it is (as if it is) on the leg of a bird, as long as it is not spoken of. But when it is spoken of it falls.\" It is a general saying about dreams. It does not mention Yusuf (AS), the two prisoners or this verse.",
+            "bn": "ইবন কাসীর নিজের কথার পক্ষে আহমাদ থেকে একটি হাদীস আনেন, যার বিষয় ব্যাখ্যার পর স্বপ্নের ঘটে যাওয়া। কাছাকাছি একটি বর্ণনা আছে তিরমিযীতে (২২৭৯), তিনি একে হাসান সহীহ বলেছেন। আবু রাযীন (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"মুসলিমের স্বপ্ন নবুওয়াতের ছেচল্লিশ ভাগের এক ভাগ। আর তা থাকে পাখির পায়ে, যতক্ষণ না সে তা কাউকে বলে। যখন সে তা বলে ফেলে, তখন তা পড়ে যায়।\" (আমাদের অনুবাদ) এটা স্বপ্ন নিয়ে সাধারণ কথা। ইউসুফ (আঃ), দুই বন্দি বা এ আয়াতের উল্লেখ এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Honest Words, Gently Carried",
+          "bn": "সত্য কথা, নরম হাতে"
+        },
+        "p": [
+          {
+            "en": "This verse is no manual for reading dreams. Yusuf (AS) spoke from what his Lord had taught him, and nobody today can say of a dream, the matter is decreed. In al-Bukhari (7046) even Abu Bakr (RA), interpreting a dream before the Prophet ﷺ, was told that he was right in part and mistaken in part. A troubling dream is therefore no sentence passed on anyone, and this article explains no reader's dream.",
+            "bn": "এ আয়াত স্বপ্ন ব্যাখ্যার নিয়মকানুন শেখায় না। ইউসুফ (আঃ) বলেছিলেন তাঁর রব তাঁকে যা শিখিয়েছিলেন তা থেকে। আজ কেউ কোনো স্বপ্ন নিয়ে বলতে পারে না, এর ফায়সালা হয়ে গেছে। বুখারীতে (৭০৪৬) আছে, নবী ﷺ-এর সামনে আবু বকর (রাঃ) একটি স্বপ্নের ব্যাখ্যা করলে তাঁকেও বলা হয়েছিল, কিছুটা ঠিক হয়েছে, কিছুটা ভুল। তাই দুশ্চিন্তার কোনো স্বপ্ন কারও বিরুদ্ধে রায় নয়। এ লেখাও কোনো পাঠকের স্বপ্নের ব্যাখ্যা দেয় না।"
+          },
+          {
+            "en": "What a reader can carry away is the manner of the telling. Doctors, parents and friends all come to a day when they hold news that someone will not want. Yusuf (AS) did not hide it, did not dress it up as hope, and, on the reading of Ibn Kathir, did not turn to the man and point. Before speaking, we can ask: is this true, does the person need to know it, and which words will hurt least while staying honest?",
+            "bn": "পাঠক যা সঙ্গে নিতে পারেন তা হলো বলার ধরন। ডাক্তার, মা-বাবা, বন্ধু, সবার জীবনেই এমন দিন আসে যখন হাতে থাকে এমন খবর, যা অন্যজন শুনতে চাইবে না। ইউসুফ (আঃ) খবরটা লুকাননি, মিথ্যা আশার মোড়কেও দেননি। আর ইবন কাসীরের ব্যাখ্যা অনুযায়ী লোকটির দিকে ফিরে আঙুলও তোলেননি। মুখ খোলার আগে আমরাও নিজেকে জিজ্ঞেস করতে পারি: কথাটা কি সত্য? মানুষটির কি তা জানা দরকার? কোন শব্দে বললে সত্যও থাকবে, আবার কষ্টও সবচেয়ে কম হবে?"
+          },
+          {
+            "en": "There is a word here for the one who listens, too. Two men shared a cell and asked the same kind of question, and one answer opened a door while the other closed a life. Neither could choose which line would be his. Each had just been called, in 12:39 and 12:40, to the One God who decides, and that invitation reached both of them before the news did. We do not know our own line either. What we can do is answer that call while there is still time.",
+            "bn": "যে শোনে, তার জন্যও এখানে কথা আছে। দুজন মানুষ একই কারাকক্ষে থেকে একই ধরনের প্রশ্ন করেছিল। এক উত্তরে দরজা খুলে গেল, আরেক উত্তরে একটা জীবন ফুরিয়ে এলো। কোন লাইনটা কার ভাগে পড়বে, তা বেছে নেওয়ার উপায় কারও ছিল না। তার একটু আগেই, ১২:৩৯ ও ১২:৪০ আয়াতে, দুজনকেই ডাকা হয়েছিল সেই এক আল্লাহর দিকে, যাঁর হাতে সব ফায়সালা। খবরের আগে ডাকটাই পৌঁছেছিল দুজনের কাছে। আমাদের ভাগের লাইনটাও আমরা জানি না। যা পারি তা হলো, সময় থাকতে সেই ডাকে সাড়া দেওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "12:42": {
     "sections": [
       {

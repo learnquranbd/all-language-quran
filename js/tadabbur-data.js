@@ -77141,6 +77141,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Everything above you, around you and beneath your feet belongs to Allah; use what He has put in your hands as something entrusted, and trust Him with what you cannot see.",
     "lessonBn": "আপনার উপরে, চারপাশে আর পায়ের নিচে যা আছে সবই আল্লাহর। তিনি যা আপনার হাতে দিয়েছেন, আমানত ভেবে ব্যবহার করুন; আর যা চোখে দেখেন না, তার ভার তাঁর উপরই ছেড়ে দিন।"
+  },
+  "12:41": {
+    "reflectionEn": "Two men have been waiting for an answer. One will pour drink for his master again. The other will lose his life. Yusuf knows which is which, and he cannot make the second answer any softer than it is. So he tells the whole truth, and still takes care: as for one of you, he says, and as for the other. He points at nobody. The news is complete, yet a frightened man is not singled out in front of his friend. Then he closes the matter, because false hope would be no kindness. When I have something hard to say, do I hide it, or do I throw it? And have I looked for the words that stay true and still spare the one who must hear them?",
+    "reflectionBn": "দুজন মানুষ উত্তরের অপেক্ষায় আছে। একজন আবার তার মনিবের পেয়ালায় পানীয় ঢালবে। অন্যজনের জীবন শেষ হয়ে যাবে। কে কোনজন, ইউসুফ (আঃ) তা জানেন। দ্বিতীয় উত্তরটা যত কঠিন, তাকে তার চেয়ে হালকা করার উপায় তাঁর হাতে নেই। তাই তিনি পুরো সত্যটাই বলেন, তবু বলার সময় যত্ন নেন: তোমাদের একজন এই করবে, আর অন্যজনের এই হবে। কারও দিকে আঙুল তোলেন না। খবরে কোনো ফাঁক থাকে না, অথচ ভয়ে কাঁপা মানুষটিকে সঙ্গীর সামনে আলাদা করে চিনিয়েও দেওয়া হয় না। তারপর তিনি কথাটা শেষ করে দেন, কারণ মিথ্যা আশা দেওয়া দয়া নয়। কঠিন কিছু বলার থাকলে আমি কি তা লুকিয়ে ফেলি, নাকি মুখের উপর ছুড়ে মারি? যে শুনবে তাকে একটু বাঁচিয়ে সত্যটা বলা যায়, এমন শব্দ কি আমি খুঁজে দেখেছি?",
+    "pointsEn": [
+      "What hard truth have I been putting off, and who is still waiting to hear it from me?",
+      "The last time I gave someone bad news, did I think about who else was in the room?",
+      "Have I ever offered false hope because it was easier for me than honesty?",
+      "Do I ask questions only to test people, and then step back when the answer turns serious?",
+      "If I were given news I could not change, what would I want to have settled with Allah already?"
+    ],
+    "pointsBn": [
+      "কোন কঠিন সত্যটা বলব বলব করেও বলছি না? আমার মুখ থেকে তা শোনার জন্য কে এখনো অপেক্ষা করছে?",
+      "শেষবার কাউকে খারাপ খবর দেওয়ার সময় আমি কি খেয়াল করেছিলাম, আশপাশে আর কে আছে?",
+      "সত্য বলার চেয়ে সহজ মনে হয়েছে বলে আমি কি কখনো কাউকে মিথ্যা আশা দিয়েছি?",
+      "আমি কি শুধু মানুষকে যাচাই করতে প্রশ্ন করি, আর উত্তরটা গুরুতর হয়ে উঠলে পিছিয়ে যাই?",
+      "এমন খবর যদি আমার কাছে আসে যা বদলানোর সাধ্য আমার নেই, তার আগে আল্লাহর সঙ্গে কোন হিসাবটা মিটিয়ে রাখতে চাইব?"
+    ],
+    "lessonEn": "When you must give hard news, tell the whole truth, but choose words that spare the person as much as truth allows, and never ask in play what you are not ready to hear.",
+    "lessonBn": "কঠিন খবর দিতে হলে পুরো সত্যটাই বলুন, তবে এমন শব্দে বলুন যাতে মানুষটি যতটা সম্ভব কম আঘাত পায়। আর যে উত্তর শোনার জন্য আপনি তৈরি নন, খেলার ছলে সে প্রশ্ন করবেন না।"
   }
 };
 
