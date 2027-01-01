@@ -1531,6 +1531,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Sentence From the Trench",
+          "bn": "পরিখার ধারে বলা একটি বাক্য"
+        },
+        "p": [
+          {
+            "en": "Wa idh yaqulu al-munafiquna wa-lladhina fi qulubihim maradun: and when the hypocrites and those in whose hearts is a disease were saying. The verse keeps one sentence of theirs: ma wa'adana Allahu wa rasuluhu illa ghurura, Allah and His Messenger promised us nothing but delusion. Verse 33:10 has told of eyes that swerved and hearts that reached the throats, and 33:11 of the believers being tested and shaken. Here, for the first time in the account of the siege, someone speaks. Two more voices follow in 33:13, which has its own reflection.",
+            "bn": "ওয়া ইয ইয়াকূলুল মুনাফিকূনা ওয়াল্লাযীনা ফী কুলূবিহিম মারাদ: আর যখন মুনাফিকরা ও যাদের অন্তরে রোগ আছে তারা বলছিল। তাদের একটি বাক্য আয়াত ধরে রেখেছে: মা ওয়াআদানাল্লাহু ওয়া রাসূলুহু ইল্লা গুরূরা, আল্লাহ ও তাঁর রাসূল আমাদের যে ওয়াদা দিয়েছেন তা ধোঁকা ছাড়া কিছু নয়। ৩৩:১০ আয়াতে এসেছে চোখ ঘুরে যাওয়ার কথা, প্রাণ গলায় উঠে আসার কথা। ৩৩:১১ আয়াতে মু’মিনদের পরীক্ষা আর কেঁপে ওঠা। অবরোধের বর্ণনায় এই প্রথম কেউ মুখ খুলল। ৩৩:১৩ আয়াতে আসে আরও দুটি কণ্ঠ, তার আলোচনা আলাদা।"
+          },
+          {
+            "en": "Later in the surah the sentence meets its opposite. In 33:22 the believers see the armies and say: this is what Allah and His Messenger promised us, and Allah and His Messenger spoke the truth. Mujahid, in at-Tabari, already brings those words in when he explains this verse: the hypocrites spoke their hypocrisy that day, and the believers spoke truth and faith. The reflection on 33:21 follows the contrast.",
+            "bn": "সূরার একটু পরেই এ বাক্যের ঠিক উল্টো কথাটা শোনা যায়। ৩৩:২২ আয়াতে মু’মিনেরা বাহিনীগুলো দেখে বলেন: এ তো তা-ই, যার ওয়াদা আল্লাহ ও তাঁর রাসূল আমাদের দিয়েছিলেন, আর আল্লাহ ও তাঁর রাসূল সত্য বলেছেন। তাবারীতে মুজাহিদ এ আয়াতের ব্যাখ্যাতেই সেই কথা টেনে আনেন: সেদিন মুনাফিকরা বলেছিল নিফাকের কথা, আর মু’মিনেরা বলেছিলেন সত্য ও ঈমানের কথা। দুটোকে পাশাপাশি রেখে দেখা হয়েছে ৩৩:২১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Promise Did They Mean?",
+          "bn": "কোন ওয়াদার কথা?"
+        },
+        "p": [
+          {
+            "en": "The verse does not say which promise was being mocked. The Muyassar answers in general terms: victory and a firm footing. The others are more exact. For Qatada it was the conquest of Persia and Rome. Al-Baghawi has the palaces of Syria and Persia, al-Qurtubi the treasures of Khosrau and Caesar, and Ma'arif al-Qur'an the palaces of al-Hira and al-Mada'in. The places differ, but the shape is the same in all of them. People hemmed in by an army had been told of lands far beyond it.",
+            "bn": "কোন ওয়াদা নিয়ে বিদ্রূপ চলছিল, আয়াত তা বলে না। মুয়াসসার উত্তর দেয় সাধারণ ভাষায়: বিজয় আর মজবুত অবস্থান। অন্যরা আরও নির্দিষ্ট। কাতাদার কাছে সেটা পারস্য ও রোম জয়। বাগাভীতে শাম ও পারস্যের প্রাসাদ, কুরতুবীতে কিসরা ও কায়সারের ধনভান্ডার, মাআরিফুল কুরআনে হীরা ও মাদায়েনের প্রাসাদ। জায়গার নাম আলাদা, কিন্তু ছবিটা সবখানেই এক। শত্রুবাহিনীর হাতে আটকে পড়া মানুষকে শোনানো হয়েছিল সেই বাহিনী ছাড়িয়ে বহু দূরের দেশের কথা।"
+          },
+          {
+            "en": "Al-Qurtubi says where the talk came from. The Prophet ﷺ had spoken while striking a rock in the trench, his words spread among the Companions, and al-Qurtubi refers to the hadith of an-Nasa'i for them. That narration (3176) comes from a Companion who is not named. Three blows broke the rock, each with words of 6:115, and Salman al-Farisi (RA) saw a flash with each. The Prophet ﷺ said that the cities of Khosrau, and then those of Caesar, had been shown to him. An-Nasa'i's entry carries no grading of his, and only its gist is given.",
+            "bn": "কথাটা কোথা থেকে ছড়াল, কুরতুবী তা বলেন। পরিখার একটি পাথরে আঘাত করার সময় নবী ﷺ যা বলেছিলেন, সাহাবীদের মধ্যে তা ছড়িয়ে পড়েছিল। সে কথার জন্য কুরতুবী নাসাঈর হাদীসের দিকে ইশারা করেন। বর্ণনাটি (৩১৭৬) এসেছে একজন সাহাবীর কাছ থেকে, যাঁর নাম বলা হয়নি। তিনটি আঘাতে পাথর ভাঙে, প্রতিবার নবী ﷺ পড়েন ৬:১১৫ আয়াতের কথা, আর প্রতিবার সালমান ফারসী (রাঃ) আলোর ঝলক দেখেন। নবী ﷺ জানান, কিসরার শহরগুলো, তারপর কায়সারের শহরগুলো তাঁকে দেখানো হয়েছে। এখানে শুধু সারকথা দেওয়া হলো। নাসাঈর বর্ণনার সঙ্গে তাঁর কোনো মান-নির্ণয় নেই।"
+          },
+          {
+            "en": "At-Tabari has a longer account of the rock and the flashes, from 'Amr ibn 'Awf al-Muzani (RA) through his family. He does not grade it, so it is only mentioned here. It closes with the two responses side by side, the believers' words of 33:22 and the scorn of the hypocrites, and then this verse. The reflection on 3:26 tells how some reports attach such a promise to that verse.",
+            "bn": "পাথর আর আলোর ঝলকের আরও লম্বা এক বর্ণনা আছে তাবারীতে, আমর ইবন আওফ মুযানী (রাঃ) থেকে, তাঁর পরিবারের সূত্রে। তাবারী এর মান বলেননি, তাই এখানে শুধু উল্লেখটুকু থাকল। বর্ণনাটি শেষ হয় দুই রকম সাড়া পাশাপাশি রেখে: মু’মিনদের মুখে ৩৩:২২ আয়াতের কথা, আর মুনাফিকদের বিদ্রূপ। তারপর আসে এ আয়াত। এ রকম এক ওয়াদাকে কিছু বর্ণনা কীভাবে ৩:২৬ আয়াতের সঙ্গে জোড়ে, তা আছে সে আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Treasures Meant for Spending",
+          "bn": "যে ধনভান্ডার খরচ করার জন্য"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays one more setting, from Ibn Zayd. On the day of the confederates a man reminded a Companion of what the Prophet ﷺ had said about Khosrau, Caesar and their treasures. Where is that, he asked, from this, when none of us can step outside for fear? Then he spoke the words of the verse. The Companion told him he was lying and reported him, and the man denied ever having said it. Ibn Zayd connects the denial with 9:74, on those who swear by Allah that they said nothing. His chain stops with himself, and he names neither man.",
+            "bn": "তাবারী আরেকটি প্রেক্ষাপট আনেন ইবন যায়দ থেকে। আহযাবের দিন এক লোক একজন সাহাবীকে মনে করিয়ে দিল, কিসরা, কায়সার আর তাদের ধনভান্ডার নিয়ে নবী ﷺ কী বলেছিলেন। তারপর বলল, কোথায় সেই কথা আর কোথায় এই অবস্থা, ভয়ে আমাদের কেউ তো বাইরে পা-ও রাখতে পারে না! এরপর সে আয়াতের কথাটাই বলল। সাহাবী তাকে বললেন, তুমি মিথ্যা বলছ, আর ব্যাপারটা জানিয়ে দিলেন। লোকটি তখন সাফ অস্বীকার করল। যারা আল্লাহর কসম করে বলে ‘আমরা বলিনি’, তাদের নিয়ে ৯:৭৪ আয়াত। ইবন যায়দ এই অস্বীকারকে তার সঙ্গে মেলান। তাঁর সনদ তাঁর কাছেই থেমে যায়, দুজনের কারও নামও তিনি বলেন না।"
+          },
+          {
+            "en": "The saying that man held up to doubt is itself in al-Bukhari (3120). Abu Hurairah (RA) narrates that Allah's Messenger ﷺ said, \"When Khosrau is ruined, there will be no Khosrau after him; and when Caesar is ruined, there will be no Caesar after him. By Him in Whose Hands my life is, you will spend their treasures in Allah's Cause.\" Al-Bukhari's narration mentions neither the trench nor this verse; the link is Ibn Zayd's. And what it promises is wealth to be given away.",
+            "bn": "লোকটি যে কথাকে সন্দেহের মুখে দাঁড় করিয়েছিল, তা আছে বুখারীতে (৩১২০)। আবু হুরায়রা (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"কিসরা যখন ধ্বংস হবে, তার পরে আর কোনো কিসরা থাকবে না। আর কায়সার যখন ধ্বংস হবে, তার পরে আর কোনো কায়সার থাকবে না। যাঁর হাতে আমার প্রাণ তাঁর কসম, তোমরা অবশ্যই তাদের দুজনের ধনভান্ডার আল্লাহর পথে ব্যয় করবে।\" (আমাদের অনুবাদ) বুখারীর বর্ণনায় পরিখার কথা নেই, এ আয়াতের কথাও নেই। যোগসূত্রটা ইবন যায়দের। আর যে সম্পদের ওয়াদা এতে আছে, তা বিলিয়ে দেওয়ার সম্পদ।"
+          },
+          {
+            "en": "The speaker weighed these words against one day's fear. 'Adiyy ibn Hatim (RA) lived long enough to weigh them against what happened. In al-Bukhari (3595) he says that he was among those who opened the treasures of Khosrau; his wording is in the reflection on 24:55. The siege itself ended as 33:25 tells, with the confederates turned back in their rage. None of this could be seen from the trench on the day the sentence was spoken.",
+            "bn": "লোকটি এ কথা মেপেছিল একদিনের ভয় দিয়ে। আদী ইবন হাতিম (রাঃ) এতদিন বেঁচে ছিলেন যে তা মাপতে পেরেছেন বাস্তবে যা ঘটেছে তা দিয়ে। বুখারীতে (৩৫৯৫) তিনি বলেন, কিসরার ধনভান্ডার যারা জয় করেছিল তিনি তাদেরই একজন। তাঁর ভাষ্য আছে ২৪:৫৫ আয়াতের আলোচনায়। আর অবরোধটা কীভাবে শেষ হলো তা বলে ৩৩:২৫: সম্মিলিত বাহিনী ফিরে গেল নিজেদের ক্রোধ নিয়েই। বাক্যটা যেদিন বলা হয়েছিল, পরিখার ধারে দাঁড়িয়ে এর কিছুই দেখা যাচ্ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names the Verse Withholds",
+          "bn": "যে নামগুলো আয়াত বলে না"
+        },
+        "p": [
+          {
+            "en": "Who said it? Through Ibn Ishaq, at-Tabari reports from Yazid ibn Ruman that it was Mu'attib ibn Qushayr, for what he said on the day of the trench. Al-Baghawi names him too, then adds, with it is said, 'Abdullah ibn Ubayy and his companions. Al-Qurtubi names Tu'mah ibn Ubayriq and Mu'attib, with a group of about seventy men. Qatada gives no name, only some people among the hypocrites. Ibn Zayd speaks of one unnamed man. Ibn Kathir, under this verse, names nobody.",
+            "bn": "কথাটা কে বলেছিল? তাবারী ইবন ইসহাকের সূত্রে ইয়াযীদ ইবন রূমান থেকে আনেন, সে ছিল মু'আত্তিব ইবন কুশাইর, খন্দকের দিন সে যা বলেছিল তার জন্য। বাগাভীও তার নাম নেন, তারপর ‘বলা হয়’ কথাটি দিয়ে যোগ করেন আবদুল্লাহ ইবন উবাই ও তার সঙ্গীদের। কুরতুবী নাম নেন তু'মা ইবন উবাইরিক ও মু'আত্তিবের, সঙ্গে প্রায় সত্তরজনের একটি দল। কাতাদা কোনো নাম দেন না, শুধু বলেন মুনাফিকদের কিছু লোক। ইবন যায়দের বর্ণনায় নাম না জানা একজন। আর ইবন কাসীর এ আয়াতের নিচে কারও নামই নেন না।"
+          },
+          {
+            "en": "So the answers run from one man to about seventy. The commentators pass these names on as reports, and none of them grades what he passes on. The verse itself offers no name, no clan and no number. It keeps what was said, and what was wrong in the hearts that said it, and leaves the speakers unnamed. A reader loses nothing by doing the same.",
+            "bn": "উত্তরগুলো তাই একজন থেকে প্রায় সত্তরজন পর্যন্ত ছড়ানো। তাফসীরকারেরা নামগুলো পৌঁছে দেন বর্ণনা হিসেবে, আর যা পৌঁছান তার মান কেউ বলেন না। আয়াত নিজে কোনো নাম দেয় না, গোত্র বলে না, সংখ্যাও না। কী বলা হয়েছিল আর যে অন্তর থেকে বলা হয়েছিল তার রোগ কী, এটুকু সে ধরে রাখে। বক্তাদের রেখে দেয় নামহীন। পাঠকও তা-ই করলে তার কোনো ক্ষতি নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hypocrisy, and a Weaker Heart",
+          "bn": "নিফাক, আর দুর্বল এক অন্তর"
+        },
+        "p": [
+          {
+            "en": "What is the disease? At-Tabari explains it as doubt about faith and weakness in their belief in it, and al-Baghawi as doubt and weakness of conviction. The Muyassar says doubt, and adds that these are people weak in faith. Al-Qurtubi says doubt and hypocrisy. None of them means an illness of the body. Nor does anyone here bring in the desire that some commentators find in the same words at 33:32; the reflections on 33:32 and 33:60 take up that question.",
+            "bn": "রোগটা কী? তাবারীর ব্যাখ্যায় ঈমান নিয়ে সংশয় আর তাতে বিশ্বাসের দুর্বলতা। বাগাভীর ব্যাখ্যায় সংশয় ও আকীদার দুর্বলতা। মুয়াসসার বলে সংশয়, সঙ্গে জানায় এরা দুর্বল ঈমানের লোক। কুরতুবী বলেন সংশয় ও নিফাক। শরীরের অসুখের কথা কেউ বলেন না। ৩৩:৩২ আয়াতে একই শব্দে কোনো কোনো তাফসীরকার যে লালসার অর্থ পান, এখানে কেউ তা-ও আনেন না। সে প্রশ্নের আলোচনা আছে ৩৩:৩২ ও ৩৩:৬০ আয়াতে।"
+          },
+          {
+            "en": "Are the hypocrites and the sick of heart two groups, or one described twice? Ma'arif al-Qur'an says one: the second phrase points to the state of the same hypocrites, in whose hearts that disease lay hidden. Ibn Kathir treats them apart. As for the hypocrite, he says, his hypocrisy came to the surface. As for the one with a doubt or a grudge in his heart, his condition weakened, and he let out the whispering he found within himself, because his faith was weak and the strain he was under was severe.",
+            "bn": "মুনাফিক আর অন্তরে রোগ থাকা লোকেরা কি আলাদা দুই দল, নাকি একই দলের দুই পরিচয়? মাআরিফুল কুরআনের মতে এক দল: দ্বিতীয় কথাটি সেই মুনাফিকদেরই অবস্থা জানায়, যাদের অন্তরে রোগটা লুকিয়ে ছিল। ইবন কাসীর দুজনকে আলাদা করে দেখেন। তিনি বলেন, মুনাফিকের নিফাক বেরিয়ে পড়ল। আর যার অন্তরে সংশয় বা আক্রোশ ছিল, তার অবস্থা দুর্বল হয়ে গেল। মনের ভেতর যে ওয়াসওয়াসা সে টের পাচ্ছিল, তা মুখ দিয়ে বের করে দিল। কারণ তার ঈমান ছিল দুর্বল, আর যে সংকটে সে পড়েছিল তা ছিল কঠিন।"
+          },
+          {
+            "en": "Of the second figure Ibn Kathir names the weakness, and the pressure as well. Al-Qurtubi meets the same pair of phrases in 8:49 and there prefers one group described twice; the reflection on 8:49 gives his reason. The commentators leave the matter open between them. On either reading the sentence was wrong. What differs is the road that led to it, a disbelief kept hidden in the one case, and in the other a faith that had never grown firm.",
+            "bn": "দ্বিতীয় লোকটির বেলায় ইবন কাসীর দুর্বলতার কথা বলেন, চাপের কথাও বলেন। একই জোড়া শব্দ কুরতুবী পান ৮:৪৯ আয়াতে, আর সেখানে একই দলের দুই পরিচয়, এ মতটিকেই এগিয়ে রাখেন। তাঁর যুক্তি আছে ৮:৪৯ আয়াতের আলোচনায়। তাফসীরকারদের মধ্যে প্রশ্নটা খোলাই থাকে। যেভাবেই পড়ুন, বাক্যটা ভুল ছিল। তফাত শুধু সে পর্যন্ত পৌঁছানোর পথে। একজনের বেলায় লুকিয়ে রাখা কুফর, আরেকজনের বেলায় এমন ঈমান যা কখনো মজবুত হয়ে ওঠেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A True Fact, a False Step",
+          "bn": "সত্য ঘটনা, ভুল সিদ্ধান্ত"
+        },
+        "p": [
+          {
+            "en": "The taunt took its strength from a plain fact. In Qatada's report they say that they used to be promised Persia and Rome, and now they are so besieged that one of them cannot go out to relieve himself. Al-Qurtubi has almost the same complaint. In al-Baghawi, none of them can go beyond his own camping place. The fact was true: the siege was real, and so was the fear. The error lay in the step after it, that since we cannot leave the camp today, the promise must be false.",
+            "bn": "বিদ্রূপটা জোর পেয়েছিল একটা সত্য ঘটনা থেকে। কাতাদার বর্ণনায় তারা বলে, আমাদের তো পারস্য ও রোমের ওয়াদা দেওয়া হতো, অথচ এখন এমন আটকা পড়েছি যে কেউ প্রয়োজন সারতেও বেরোতে পারে না। কুরতুবীতে অভিযোগটা প্রায় একই। বাগাভীতে কেউ নিজের থাকার জায়গাটুকুও পেরোতে পারে না। ঘটনা সত্য। অবরোধ সত্যিই ছিল, ভয়ও সত্যিই ছিল। ভুলটা হলো এর পরের ধাপে: আজ ঘাঁটি ছেড়ে বেরোতে পারছি না, অতএব ওয়াদাটাই মিথ্যা।"
+          },
+          {
+            "en": "As-Sa'di's whole comment is about that step. This is the habit of the hypocrite in hardship and trial, he says: his faith does not hold firm, he looks with his limited mind at the limited situation, and he believes his own guess. He uses one adjective twice, qasir, falling short. The mind falls short, and so does the moment it is looking at. What he faults is a judgement that goes no further than the present hour.",
+            "bn": "সা’দীর পুরো মন্তব্যটাই এই ধাপ নিয়ে। তিনি বলেন, কষ্ট ও পরীক্ষার সময় এটাই মুনাফিকের অভ্যাস: তার ঈমান টিকে থাকে না, সে নিজের খাটো বুদ্ধি দিয়ে খাটো পরিস্থিতিটার দিকে তাকায়, আর নিজের ধারণাকেই সত্য বলে মেনে নেয়। একই বিশেষণ তিনি দুবার আনেন, কাসির, যা নাগাল পায় না। বুদ্ধি নাগাল পায় না, যে মুহূর্তের দিকে সে তাকিয়ে আছে সেটাও পায় না। তিনি দোষ ধরেন এমন বিচারের, যা বর্তমান মুহূর্তটুকু ছাড়িয়ে আর এগোয় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sets the taunts in the digging itself, when hypocrites among the diggers asked other Muslims how they could believe such promises from the depth of a trench. Qatada's wording puts the complaint inside the siege. The two are not reconciled. Ma'arif adds what everyone there shared: lashing winter, no servants to dig for them, an enemy approaching, fear all around. With every visible cause against them, it says, the believers had not the least doubt about what the Prophet ﷺ had told them.",
+            "bn": "মাআরিফুল কুরআন বিদ্রূপটাকে বসায় খোঁড়াখুঁড়ির সময়েই। খননকারীদের মধ্যে থাকা মুনাফিকরা অন্য মুসলিমদের বলছিল, পরিখার গভীরে দাঁড়িয়ে দেওয়া এমন ওয়াদা তোমরা বিশ্বাস করো কী করে? কাতাদার কথায় অভিযোগটা অবরোধের ভেতরের। দুটিকে কেউ মেলান না। সবাই মিলে যা সয়েছিলেন, মাআরিফ তা-ও বলে: হাড়কাঁপানো শীত, খুঁড়ে দেওয়ার মতো কোনো খাদেম নেই, শত্রু এগিয়ে আসছে, চারদিকে ভয়। চোখে দেখা সব কারণ ছিল বিপক্ষে, তবু নবী ﷺ যা বলেছিলেন তা নিয়ে মু’মিনদের মনে এতটুকু সন্দেহ ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling a Promise a Trick",
+          "bn": "ওয়াদাকে যখন ধোঁকা বলা হয়"
+        },
+        "p": [
+          {
+            "en": "Illa ghurura: nothing but delusion. Al-Qurtubi glosses the word as false speech. The Muyassar says false speech and ghurur together, and in al-Baghawi the speakers put an oath on it: this, by Allah, is the delusion. To say that a promise is slow in coming would be impatience. Ghurur says it was never going to come, and that those who trusted it had been taken in. Fuller definitions of the word are in the reflection on 3:185.",
+            "bn": "ইল্লা গুরূরা: ধোঁকা ছাড়া কিছু নয়। কুরতুবী শব্দটির অর্থ করেন বাতিল কথা। মুয়াসসার বাতিল কথা আর গুরূর দুটোই একসঙ্গে বলে। বাগাভীতে বক্তারা এর উপর কসমও খায়: আল্লাহর কসম, এটাই তো ধোঁকা। ওয়াদা আসতে দেরি হচ্ছে বললে সেটা হতো অধৈর্য। গুরূর বলে, ওটা কখনো আসারই ছিল না, যারা ভরসা করেছিল তারা ঠকেছে। শব্দটির বিস্তারিত সংজ্ঞা আছে ৩:১৮৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The words were also meant for other ears. The Muyassar ends the speakers' sentence with a clause of its own: so do not believe him. In Ibn Zayd's report the remark is made to a Companion, and in Ma'arif to fellow diggers. A doubt kept inside troubles one person. Thrown as a taunt at people who are cold, tired and afraid, it goes to work on their courage. The verses that follow show where such talk was heading: in 33:13 a call to go back home, and in 33:18 the hinderers who say, come to us.",
+            "bn": "কথাটা বলা হচ্ছিল অন্যের কানে তোলার জন্যও। মুয়াসসার তাদের বাক্যের শেষে নিজের ভাষায় জুড়ে দেয়: কাজেই তাকে বিশ্বাস করো না। ইবন যায়দের বর্ণনায় কথাটা বলা হয় একজন সাহাবীকে, মাআরিফে সঙ্গের খননকারীদের। মনের ভেতরে রাখা সংশয় একজনকে কষ্ট দেয়। কিন্তু ঠান্ডায় কাঁপা, ক্লান্ত, ভীত মানুষের দিকে তা খোঁচা হিসেবে ছুড়ে দিলে সেটা তাদের সাহস খেতে শুরু করে। এমন কথা কোন দিকে গড়াচ্ছিল, পরের আয়াতগুলো দেখায়। ৩৩:১৩ আয়াতে বাড়ি ফিরে যাওয়ার ডাক, আর ৩৩:১৮ আয়াতে বাধাদানকারীরা বলে, আমাদের কাছে এসো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Else's Heart to Name",
+          "bn": "অন্যের অন্তরের নাম দেওয়া নয়"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes words spoken by certain people in one siege of Madinah, and it was Allah, who knows the hearts, who disclosed what was in theirs. It licenses nothing against any living person or community. No one today may use it to call another person a hypocrite or sick of heart, whether for asking a hard question, admitting a doubt, losing hope in a bad season or thinking a plan unwise. No clan or family of the men named in the reports carries any of it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মদীনার একটি অবরোধে কিছু লোকের বলা কথার বর্ণনা। তাদের অন্তরে কী ছিল তা জানিয়েছেন আল্লাহ, যিনি অন্তরের খবর রাখেন। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কেউ কঠিন প্রশ্ন করল, সংশয়ের কথা স্বীকার করল, খারাপ সময়ে আশা হারাল, কিংবা কোনো পরিকল্পনাকে ভুল মনে করল, তাই বলে এ আয়াত টেনে তাকে মুনাফিক বা অন্তরের রোগী বলার অধিকার আজ কারও নেই। বর্ণনায় যাদের নাম এসেছে, তাদের গোত্র বা পরিবারের উপরও এর কোনো দায় পড়ে না।"
+          },
+          {
+            "en": "Nor does an unwanted thought make anyone one of these speakers. Some Companions once told the Prophet ﷺ of thoughts they found too grave to say aloud, and he told them that this was plain faith; the reflection on 7:200 has Muslim's wording (132) and al-Qurtubi's explanation, that what is meant is their alarm and their refusal to accept such thoughts. They took the thought to the one who could help. The speakers of this verse made theirs into a taunt. A person in doubt can do as the Companions did: refuse the thought, and ask.",
+            "bn": "না চাইতেই মনে আসা কোনো ভাবনাও কাউকে এই বক্তাদের একজন বানায় না। কিছু সাহাবী একবার নবী ﷺ-কে এমন ভাবনার কথা জানান, যা মুখে আনাও তাঁদের কাছে ভয়ানক মনে হতো। তিনি বলেন, এটাই স্পষ্ট ঈমান। মুসলিমের ভাষ্য (১৩২) আছে ৭:২০০ আয়াতের আলোচনায়, সঙ্গে কুরতুবীর ব্যাখ্যা: উদ্দেশ্য হলো তাঁদের অস্থিরতা, আর এমন ভাবনা মেনে না নেওয়া। ভাবনাটা তাঁরা নিয়ে গেলেন তাঁর কাছে, যিনি সাহায্য করতে পারেন। এ আয়াতের বক্তারা নিজেদের সংশয়কে বানাল বিদ্রূপ। সংশয়ে পড়া মানুষ সাহাবীদের পথ ধরতে পারে: ভাবনাটা মেনে না নেওয়া, আর জিজ্ঞেস করা।"
+          },
+          {
+            "en": "What is left is a question about my own tongue. Allah's promises often reach me in easy hours: that with hardship comes ease (94:5), that He is enough for whoever relies on Him (65:3). Then a hard month comes, and from where I stand they look unlikely. As-Sa'di's phrase is worth remembering then, a limited mind looking at a limited situation. I can say honestly that I do not see the way out. I do not have to say that there is none.",
+            "bn": "বাকি থাকে নিজের জিভ নিয়ে একটা প্রশ্ন। আল্লাহর ওয়াদাগুলো আমি বেশির ভাগ সময় শুনি সহজ দিনে: কষ্টের সঙ্গেই স্বস্তি আছে (৯৪:৫), যে তাঁর উপর ভরসা করে তার জন্য তিনিই যথেষ্ট (৬৫:৩)। তারপর একটা কঠিন মাস আসে, আর যেখানে দাঁড়িয়ে আছি সেখান থেকে এসব অসম্ভব লাগে। তখন সা’দীর কথাটা মনে রাখার মতো: খাটো বুদ্ধি তাকিয়ে আছে খাটো পরিস্থিতির দিকে। ‘পথ দেখতে পাচ্ছি না’, এটুকু আমি সততার সঙ্গেই বলতে পারি। ‘পথ নেই’ বলার দরকার নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "33:13": {
     "sections": [
       {

@@ -77741,6 +77741,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whatever strength Allah has put at your service, let it run gently and send it only where good is meant, for it moves by His leave and not by your own power.",
     "lessonBn": "আল্লাহ যে শক্তিই আপনার সেবায় লাগিয়েছেন, তা নরম হয়ে চলুক, আর শুধু ভালোর দিকেই তাকে পাঠান। কারণ তা চলে তাঁর অনুমতিতে, আপনার নিজের জোরে নয়।"
+  },
+  "33:12": {
+    "reflectionEn": "A promise is often heard in a quiet hour and tested in a loud one. At the trench, with an army at the gate, some people looked at how things stood and said that Allah and His Messenger had promised them nothing but delusion. They could see the danger. They could not see the end, so they let that one view decide what was true. I know that short sight. When an answer is slow, when money or health runs out, I too begin to treat the present hour as the whole story. This verse gives me no one to accuse. It asks what I say about Allah's promise when nothing around me looks like it yet, and who is listening when I say it.",
+    "reflectionBn": "ওয়াদার কথা আমরা শুনি শান্ত সময়ে, আর তার পরীক্ষা হয় ঝড়ের মধ্যে। পরিখার ধারে, দরজায় যখন শত্রুবাহিনী, কিছু লোক চারপাশের অবস্থা দেখে বলে বসল, আল্লাহ ও তাঁর রাসূল আমাদের যে ওয়াদা দিয়েছেন তা ধোঁকা ছাড়া কিছু নয়। বিপদটা তারা দেখতে পাচ্ছিল, শেষটা পাচ্ছিল না। তাই চোখের সামনের ওই একটা দৃশ্য দিয়েই তারা ঠিক করে ফেলল কোনটা সত্য। এই খাটো নজর আমার চেনা। দোয়ার জবাব আসতে দেরি হলে, টাকা বা শরীর ফুরিয়ে এলে আমিও এখনকার সময়টাকেই পুরো গল্প ভেবে বসি। এ আয়াত আমার হাতে দোষ দেওয়ার মতো কাউকে তুলে দেয় না। শুধু জানতে চায়, চারপাশে যখন আল্লাহর ওয়াদার কোনো চিহ্ন দেখি না, তখন তা নিয়ে আমি কী বলি, আর আমার সে কথা কে শুনছে।",
+    "pointsEn": [
+      "Which promise of Allah did I find easy to believe until my own hard month arrived?",
+      "When things look closed on every side, do I say that I cannot see a way, or that there is none?",
+      "Who heard me the last time I spoke out of despair, and what did my words do to their courage?",
+      "Is there a doubt I keep repeating to others but have never taken to Allah, or to someone who could help me with it?",
+      "What has Allah already brought me through that looked impossible from where I stood then?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন ওয়াদাটা বিশ্বাস করা আমার কাছে সহজ ছিল, যতদিন না নিজের কঠিন সময়টা এসে গেল?",
+      "চারদিক বন্ধ মনে হলে আমি কি বলি ‘পথ দেখতে পাচ্ছি না’, নাকি বলে দিই ‘পথ নেই’?",
+      "শেষবার হতাশ হয়ে যখন মুখ খুলেছিলাম, কে শুনছিল? আমার কথায় তার সাহস বেড়েছিল, নাকি কমেছিল?",
+      "এমন কোনো সংশয় কি আছে, যা আমি বারবার অন্যকে শোনাই, অথচ আল্লাহর কাছে বা সাহায্য করতে পারে এমন কারও কাছে কখনো নিয়ে যাইনি?",
+      "আল্লাহ আমাকে এমন কোন বিপদ পার করিয়ে এনেছেন, যা তখন অসম্ভব মনে হয়েছিল?"
+    ],
+    "lessonEn": "Do not let one hard hour decide whether Allah's promise is true; guard what you say of Him then, and take your doubts to Him instead of spreading them.",
+    "lessonBn": "একটা কঠিন সময় দেখে আল্লাহর ওয়াদা সত্য কি না তার রায় দেবেন না। তখন তাঁকে নিয়ে কী বলছেন খেয়াল রাখুন, আর সংশয় ছড়িয়ে না দিয়ে তাঁর কাছেই নিয়ে যান।"
   }
 };
 
