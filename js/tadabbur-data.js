@@ -74623,6 +74623,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The beauty above you has a Maker who says He placed it there. Let every look at the stars carry you past them to the One God who adorned the sky.",
     "lessonBn": "মাথার ওপরের এই সৌন্দর্যের একজন স্রষ্টা আছেন, আর তিনি নিজেই বলছেন এ সাজ তাঁর দেওয়া। তারকার দিকে প্রতিটি দৃষ্টি যেন তারকা পেরিয়ে সেই এক আল্লাহর কাছে পৌঁছায়, যিনি আকাশকে সাজিয়েছেন।"
+  },
+  "8:75": {
+    "reflectionEn": "The surah has just praised the people who gave up their homes and the people who opened theirs. It could have closed the list there. Instead its last verse turns to whoever came later, believed, left home and strove beside them, and says: they are of you. Nobody is asked to stand at the edge because of a late start. Then, in the same breath, it turns to relatives: in Allah's decree, those joined by blood are nearer to one another. New brothers are welcomed, and old family is not pushed aside to make room for them. I notice how easily I get one of these wrong. I guard my circle from newcomers, or I give my warmth to friends and leave my own relatives with what remains.",
+    "reflectionBn": "যারা ঘর ছেড়েছেন আর যারা ঘর খুলে দিয়েছেন, সূরা এইমাত্র তাদের প্রশংসা করল। তালিকাটা সেখানেই শেষ হতে পারত। কিন্তু শেষ আয়াতে এসে কথা ঘুরে গেল তাদের দিকে, যারা পরে এসেছে, ঈমান এনেছে, ঘর ছেড়েছে, পাশে থেকে সংগ্রাম করেছে। বলা হলো: তারা তোমাদেরই লোক। দেরিতে এসেছে বলে কাউকে এক কোণে দাঁড়িয়ে থাকতে হলো না। এরপরই এল আত্মীয়ের কথা: আল্লাহর বিধানে রক্তের সম্পর্কের মানুষেরা একে অপরের বেশি কাছের। নতুন ভাইকে বরণ করা হলো, কিন্তু তার জায়গা করতে পুরোনো আপনজনকে সরানো হলো না। আমি দেখি, এ দুইয়ের একটায় আমার ভুল হয়েই যায়। কখনো নিজের গণ্ডিতে নতুন কাউকে ঢুকতে দিই না। কখনো সব আন্তরিকতা বন্ধুদের দিয়ে ফেলি, আত্মীয়ের জন্য থাকে শুধু বাকিটুকু।",
+    "pointsEn": [
+      "Who joined my circle late, and have I ever let them feel that they came after the real members?",
+      "When I was the newcomer somewhere, who treated me as one of their own, and have I passed that on?",
+      "Which relative gets only what is left of my time after friends and work have had theirs?",
+      "Is there a family right, in money or in care, that I have been calling a favour?",
+      "Where do I find Allah's arrangement hard to accept, and what changes if I remember that He knows all of it?"
+    ],
+    "pointsBn": [
+      "আমার পরিচিত গণ্ডিতে কে পরে এসে যোগ দিয়েছে? তাকে কি কখনো বুঝতে দিয়েছি যে আসল লোকেরা আগে থেকেই ছিল?",
+      "কোথাও যখন আমি নতুন ছিলাম, কে আমাকে আপন করে নিয়েছিল? আমি কি সেই ব্যবহার আর কাউকে ফিরিয়ে দিয়েছি?",
+      "বন্ধু আর কাজের পরে যেটুকু সময় বাঁচে, শুধু সেটুকুই পায় এমন আত্মীয় আমার কে আছে?",
+      "পরিবারের কারও এমন কোনো হক কি আছে, টাকার বা যত্নের, যেটাকে আমি এতদিন অনুগ্রহ বলে এসেছি?",
+      "আল্লাহর কোন ব্যবস্থাটা মেনে নিতে আমার কষ্ট হয়? তিনি সবই জানেন, এ কথা মনে রাখলে কী বদলায়?"
+    ],
+    "lessonEn": "Make room for those who come late as if they had always been yours, and do not let new friendships take what belongs to your own relatives.",
+    "lessonBn": "যারা দেরিতে আসে তাদের এমনভাবে জায়গা দিন যেন তারা বরাবরই আপনার লোক, আর নতুন বন্ধুত্ব যেন নিজের আত্মীয়ের হক নিয়ে না নেয়।"
   }
 };
 

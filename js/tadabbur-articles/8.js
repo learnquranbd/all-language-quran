@@ -8170,5 +8170,161 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "8:75": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Surah Ends by Making Room",
+          "bn": "শেষ আয়াতে নতুনদের জায়গা"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina amanu min ba'du wa-hajaru wa-jahadu ma'akum fa-ula'ika minkum: and those who believed afterwards, and emigrated, and strove with you, they are of you. Al-Anfal has just bound the Emigrants and the Helpers to each other in 8:72 and praised them in 8:74. Its last verse opens that circle. As-Sa'di joins it to what came before with one word, likewise: so too whoever came after these Emigrants and Helpers, followed them in goodness, believed, emigrated and strove in the path of Allah.",
+            "bn": "ওয়াল্লাযীনা আমানূ মিম বা'দু ওয়া হাজারূ ওয়া জাহাদূ মাআকুম ফাউলাইকা মিনকুম: আর যারা পরে ঈমান এনেছে, হিজরত করেছে এবং তোমাদের সঙ্গে জিহাদ করেছে, তারা তোমাদেরই। সূরা আনফাল এইমাত্র ৮:৭২ আয়াতে মুহাজির ও আনসারকে একসূত্রে বেঁধেছে, ৮:৭৪ আয়াতে তাদের প্রশংসা করেছে। শেষ আয়াতে এসে সেই বৃত্তটা খুলে গেল। সা'দী একটি শব্দে একে আগের কথার সঙ্গে জুড়ে দেন: 'তেমনি'। এই মুহাজির ও আনসারদের পরে যে এসেছে, সুন্দরভাবে তাদের অনুসরণ করেছে, ঈমান এনেছে, হিজরত করেছে আর আল্লাহর পথে জিহাদ করেছে, তার কথাও তেমনি।"
+          },
+          {
+            "en": "At-Tabari fills in each verb. They believed in Allah and His Messenger; they left the land of disbelief for the land of Islam; and they strove with you, O believers. That small phrase, with you, is new. In 8:72 and 8:74 the striving is in the path of Allah; here the verse says ma'akum, beside the people being addressed. The commentaries read here do not remark on the change; it is only something a reader can see.",
+            "bn": "তাবারী প্রতিটি ক্রিয়া খুলে বলেন। তারা ঈমান এনেছে আল্লাহ ও তাঁর রাসূলের উপর। কুফরের ভূমি ছেড়ে এসেছে ইসলামের ভূমিতে। আর হে মুমিনগণ, তারা জিহাদ করেছে তোমাদের সঙ্গে। 'তোমাদের সঙ্গে' কথাটুকু এখানে নতুন। ৮:৭২ ও ৮:৭৪ আয়াতে জিহাদের কথা এসেছে 'আল্লাহর পথে' বলে, এখানে এসেছে মাআকুম, অর্থাৎ যাদের সম্বোধন করা হচ্ছে তাদের পাশে থেকে। এখানে পড়া তাফসীরগুলো এই পার্থক্য নিয়ে কিছু বলে না। তাই এটুকু শুধু পাঠকের চোখে পড়ার মতো একটা বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting From Which Day?",
+          "bn": "কোন দিন থেকে গোনা?"
+        },
+        "p": [
+          {
+            "en": "Min ba'd means afterwards, and the verse does not say after what. At-Tabari answers from the passage itself: after I made clear the alliance of the Emigrants and the Helpers with one another, and the break in their alliance with those who believed and did not emigrate. His line is drawn by an announcement, not by a date. As-Sa'di and the Muyassar say simply, after these Emigrants and Helpers. Al-Qurtubi gives an event: after al-Hudaybiya and the Pledge of Ridwan. Ma'arif al-Qur'an dates it by the same treaty.",
+            "bn": "মিম বা'দু মানে 'পরে'। কিসের পরে, আয়াত তা বলে না। তাবারী উত্তর খোঁজেন এই অংশের ভেতরেই: মুহাজির ও আনসার যে একে অপরের অভিভাবক, আর যারা ঈমান এনেও হিজরত করেনি তাদের সঙ্গে সেই সম্পর্ক যে ছিন্ন, আমি তা স্পষ্ট করে দেওয়ার পরে। তাঁর কাছে সীমারেখা একটি ঘোষণা, কোনো তারিখ নয়। সা'দী ও মুয়াসসার শুধু বলেন, এই মুহাজির ও আনসারদের পরে। কুরতুবী একটি ঘটনার নাম নেন: হুদায়বিয়া ও বাইআতে রিদওয়ানের পরে। মাআরিফুল কুরআনও সেই সন্ধি দিয়েই সময়টা ঠিক করে।"
+          },
+          {
+            "en": "Al-Qurtubi explains why the treaty matters. Emigration after it ranked below the first emigration. This second emigration, he says, belongs to the time of the truce, when war laid down its burdens for about two years, and then came the conquest of Makkah. He adds the Prophet's ﷺ saying that there is no emigration after the conquest, which al-Bukhari records from Ibn 'Abbas (RA) (2783); it is a general statement, not a comment on this verse. So, he concludes, whoever believed and emigrated later is joined to those before.",
+            "bn": "সন্ধিটা কেন গুরুত্বপূর্ণ, কুরতুবী তা বুঝিয়ে দেন। এর পরের হিজরত মর্যাদায় প্রথম হিজরতের নিচে। তাঁর কথায়, দ্বিতীয় হিজরত সেই সময়ের, যখন সন্ধি হলো, প্রায় দুই বছর যুদ্ধ থেমে রইল, তারপর এল মক্কা বিজয়। সঙ্গে তিনি আনেন নবী ﷺ-এর এই কথা যে বিজয়ের পর আর হিজরত নেই। বুখারী তা ইবন আব্বাস (রাঃ) থেকে এনেছেন (২৭৮৩)। কথাটা সাধারণ, এই আয়াতের ব্যাখ্যা হিসেবে বলা নয়। এসব থেকে কুরতুবীর সিদ্ধান্ত: যে পরে ঈমান এনে হিজরত করেছে, সে আগের লোকদের সঙ্গেই যুক্ত হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Minkum, Said of Latecomers",
+          "bn": "পরে এসেও 'তোমাদেরই'"
+        },
+        "p": [
+          {
+            "en": "What does of you give them? Al-Qurtubi: they are like you in support and alliance. At-Tabari spells out a debt that runs both ways: you owe them the right, the help in religion and the inheritance that they owe you, and that you owe each other. As-Sa'di and the Muyassar use the plain formula of full membership: they have what you have, and they bear what you bear. Al-Baghawi turns the phrase around so that it holds from either end: you are of them, and they are of you.",
+            "bn": "'তোমাদেরই' কথাটা তাদের কী দেয়? কুরতুবী বলেন, সাহায্য ও বন্ধুত্বে তারা তোমাদেরই মতো। তাবারী দেখান, দেনাটা দুই দিকেই চলে: হক, দ্বীনের কাজে সাহায্য আর উত্তরাধিকারে তারা তোমাদের কাছে যতটা দায়বদ্ধ, তোমরাও তাদের কাছে ততটাই, যেমন তোমরা নিজেরা একে অপরের কাছে। সা'দী ও মুয়াসসার বলেন পূর্ণ শরিক হওয়ার সোজা কথাটা: তোমাদের যা প্রাপ্য তাদেরও তা প্রাপ্য, তোমাদের উপর যা দায় তাদের উপরও তা দায়। বাগাভী কথাটা দুই দিক থেকেই বলেন: তোমরা তাদের, তারাও তোমাদের।"
+          },
+          {
+            "en": "Being counted in is not the same as being ranked equal, and Ma'arif al-Qur'an keeps them apart: the later emigrants will differ in rank in the Hereafter, but in this world they stand under the same law. Ibn Kathir looks at the same people from the far end: those who follow the believers in faith and good deeds will be with them in the Hereafter. He cites 9:100 and 59:10, and the hadith about being with those you love, worded in full in the reflection on 8:74.",
+            "bn": "দলে গণ্য হওয়া আর মর্যাদায় সমান হওয়া এক কথা নয়। মাআরিফুল কুরআন দুটোকে আলাদা রাখে। আখিরাতের মর্যাদায় পরের মুহাজিররা প্রথম মুহাজিরদের চেয়ে আলাদা হবেন, কিন্তু দুনিয়ার বিধানে তারা একই নিয়মের অধীন। ইবন কাসীর একই মানুষদের দেখেন শেষ প্রান্ত থেকে: ঈমান ও নেক আমলে যারা মুমিনদের পথে চলে, আখিরাতে তারা তাদের সঙ্গেই থাকবে। আয়াতটির পাশে তিনি রাখেন ৯:১০০ ও ৫৯:১০, আর সেই হাদীস, যেখানে মানুষ যাকে ভালোবাসে তার সঙ্গে থাকার কথা আছে। হাদীসটির পুরো ভাষ্য আছে ৮:৭৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Older Ties Give Way",
+          "bn": "সরে গেল পুরোনো তিন বন্ধন"
+        },
+        "p": [
+          {
+            "en": "Then the verse turns: wa-ulu al-arhami ba'duhum awla bi-ba'd, and those joined by kinship are nearer to one another. Before this, the reports say, estates could follow ties that were not blood. One was migration. Qatada says in at-Tabari that the Bedouin did not inherit from the emigrant until Allah sent this down. Abu Dawud records the like from Ibn 'Abbas (RA), that neither inherited from the other until these words abrogated it (2924), and gives no grading. Al-Baghawi says the same briefly: inheriting by emigration was abrogated, and the estate went back to kin.",
+            "bn": "এরপর আয়াতের কথা ঘুরে যায়: ওয়া উলুল আরহামি বা'দুহুম আওলা বিবা'দ, আর যারা আত্মীয়তার সূত্রে বাঁধা তারা একে অপরের বেশি কাছের। বর্ণনাগুলো বলে, এর আগে মীরাস এমন সূত্রেও যেতে পারত যা রক্তের নয়। এক সূত্র ছিল হিজরত। তাবারীর গ্রন্থে কাতাদা বলেন, আল্লাহ এটি নাযিল করার আগে বেদুঈন মুহাজিরের ওয়ারিশ হতো না। আবু দাউদ ইবন আব্বাস (রাঃ) থেকে কাছাকাছি কথা এনেছেন: এ কথায় রহিত হওয়ার আগে দুজনের কেউ কারও ওয়ারিশ হতো না (২৯২৪)। তিনি কোনো মান উল্লেখ করেননি। বাগাভী সংক্ষেপে একই কথা বলেন: হিজরতের সূত্রে ওয়ারিশ হওয়া রহিত হলো, মীরাস ফিরে গেল আত্মীয়দের কাছে।"
+          },
+          {
+            "en": "The second tie was brotherhood. As-Sa'di recalls that the Prophet ﷺ made a special brotherhood between the Emigrants and the Helpers, beyond the general brotherhood of faith, and that they inherited by it until this was sent down. The third was the pact between two men. Ibn Kathir names pact and brotherhood together, and reports from Ibn 'Abbas (RA), Mujahid, 'Ikrima, al-Hasan, Qatada and others that this verse abrogated both as grounds for inheriting. Other reports credit a different verse with the change; the reflections on 4:33 and 33:6 set those out. At-Tabari's view that 8:72 spoke of support, not inheritance, is told under 8:74.",
+            "bn": "দ্বিতীয় সূত্র ভ্রাতৃত্ব। সা'দী মনে করিয়ে দেন, ঈমানের সাধারণ ভ্রাতৃত্বের বাইরেও নবী ﷺ মুহাজির ও আনসারের মধ্যে বিশেষ এক ভ্রাতৃত্ব গড়ে দিয়েছিলেন। এটি নাযিল হওয়া পর্যন্ত সেই সূত্রে তারা একে অপরের ওয়ারিশ হতেন। তৃতীয় সূত্র দুজন মানুষের চুক্তি। ইবন কাসীর চুক্তি ও ভ্রাতৃত্বের কথা একসঙ্গে বলেন। ইবন আব্বাস (রাঃ), মুজাহিদ, ইকরিমা, হাসান, কাতাদা ও আরও অনেকের সূত্রে তিনি জানান, উত্তরাধিকারের ভিত্তি হিসেবে এ আয়াত দুটোকেই রহিত করেছে। অন্য কিছু বর্ণনায় এই পরিবর্তনের কৃতিত্ব অন্য আয়াতের। সেগুলো আছে ৪:৩৩ ও ৩৩:৬ আয়াতের আলোচনায়। তাবারীর মতে ৮:৭২ আয়াতে সাহায্যের কথা ছিল, মীরাসের নয়; সে আলোচনা আছে ৮:৭৪ আয়াতে।"
+          },
+          {
+            "en": "What ended was a claim on the estate, not the affection behind it. Ma'arif al-Qur'an calls the earlier rule interim, given for the emergency of the early days of emigration. It also says that a universal brotherhood still binds all Muslims, so helping each other in need remains a duty, while relatives come first. That early bond, as-Sa'di says, had great weight and high standing.",
+            "bn": "শেষ হলো মীরাসের দাবি, তার পেছনের ভালোবাসা নয়। মাআরিফুল কুরআনের ভাষায় আগের বিধানটা ছিল সাময়িক, হিজরতের শুরুর দিনগুলোর জরুরি অবস্থার জন্য। সেখানে এ কথাও আছে যে সব মুসলমান এখনো এক সর্বজনীন ভ্রাতৃত্বে বাঁধা, তাই প্রয়োজনে একে অপরকে সাহায্য করা কর্তব্যই থাকে। তবে আত্মীয়ের স্থান আগে। ঈমানের সেই শুরুর দিনের বন্ধন নিয়ে সা'দী বলেন, তার প্রভাব ছিল গভীর, মর্যাদা ছিল অনেক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arham: Which Relatives?",
+          "bn": "আরহাম বলতে কোন আত্মীয়?"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an takes the phrase apart. Ulu means the people of something. Arham is the plural of rahim, the womb, where a human child is formed; since kinship is established through it, people of the wombs came to mean relatives. At-Tabari glosses the phrase as those linked to each other by kinship, and sets them, when they are among those to whom Allah has allotted a share, ahead of the sworn ally and the patron. On that basic sense there is no quarrel. They part over how wide the word reaches.",
+            "bn": "মাআরিফুল কুরআন শব্দদুটো ভেঙে দেখায়। উলু মানে কোনো কিছুর অধিকারী লোকজন। আরহাম হলো রাহিম শব্দের বহুবচন, অর্থাৎ মায়ের গর্ভ, যেখানে মানবশিশু গড়ে ওঠে। আত্মীয়তা গর্ভের সূত্রেই তৈরি হয়, তাই 'গর্ভের লোকজন' বলতে আত্মীয় বোঝানো হয়। তাবারীর ব্যাখ্যায় এরা আত্মীয়তার সূত্রে পরস্পরের সঙ্গে যুক্ত মানুষ। আল্লাহ যাদের জন্য অংশ রেখেছেন তাদের মধ্যে হলে, চুক্তিবদ্ধ মিত্র ও অভিভাবকের চেয়ে এদের হক আগে। এই মূল অর্থ নিয়ে বিবাদ নেই। মতভেদ শুরু হয় শব্দটা কত দূর পৌঁছায় তা নিয়ে।"
+          },
+          {
+            "en": "Al-Qurtubi holds that the agnates are meant here, the relatives on the father's side, and not those related through the womb. His evidence is a saying of the Arabs, may kinship keep its tie with you, by which, he says, they do not intend the mother's relatives. Ibn Kathir answers a different narrowing: some take the phrase to mean only relatives with no fixed share, such as aunts, maternal uncles and daughters' children. The truth, he says, is that the verse is general and takes in all kin. Ma'arif agrees, and notes that the narrower technical term came into use later.",
+            "bn": "কুরতুবীর মতে এখানে উদ্দেশ্য আসাবা, অর্থাৎ পিতার দিকের আত্মীয়, গর্ভের সূত্রে যারা আত্মীয় তারা নয়। তাঁর প্রমাণ আরবদের একটি কথা, 'আত্মীয়তা তোমার সঙ্গে জুড়ে থাকুক'। তিনি বলেন, এ কথায় তারা মায়ের দিকের আত্মীয় বোঝায় না। ইবন কাসীর জবাব দেন অন্য এক সংকীর্ণ ব্যাখ্যার। কেউ কেউ মনে করে, এখানে শুধু সেই আত্মীয়রা উদ্দেশ্য যাদের নির্দিষ্ট অংশ নেই, যেমন খালা, ফুফু, মামা ও মেয়ের সন্তান। তিনি বলেন, সঠিক কথা হলো আয়াতটি ব্যাপক, সব আত্মীয়ই এর ভেতরে। মাআরিফুল কুরআনও তা-ই বলে, আর জানায় যে সংকীর্ণ পারিভাষিক অর্থটা চালু হয়েছে পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Boy, a Judge, a Letter",
+          "bn": "এক বালক, এক কাজী, এক চিঠি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari preserves a case argued over this verse. 'Isa ibn al-Harith tells of his brother, Shurayh ibn al-Harith, whose concubine bore him a daughter. The daughter grew up, married and had a son. Then the concubine died, and Shurayh ibn al-Harith and the boy, her daughter's son, brought their dispute over what she left before Shurayh the judge. The man insisted: he has no inheritance in the Book of Allah. The judge gave the estate to the boy, and recited: those of kinship are nearer to one another in the Book of Allah.",
+            "bn": "তাবারী এমন এক মামলার কথা রেখে গেছেন, যেখানে আয়াতটি নিয়ে সামনাসামনি তর্ক হয়েছিল। ঈসা ইবনুল হারিস তাঁর ভাই শুরাইহ ইবনুল হারিসের কথা বলেন। শুরাইহের দাসীর গর্ভে তাঁর এক মেয়ে হয়। মেয়েটি বড় হলো, বিয়ে হলো, তার একটি ছেলে হলো। পরে সেই দাসী মারা গেলেন। তাঁর রেখে যাওয়া সম্পদ নিয়ে শুরাইহ ইবনুল হারিস আর মেয়ের ঘরের সেই বালক গেলেন কাজী শুরাইহের কাছে। লোকটি জোর দিয়ে বলতে থাকলেন, আল্লাহর কিতাবে বালকটির কোনো মীরাস নেই। কাজী মীরাস দিলেন বালককেই, আর পড়লেন: আত্মীয়রা আল্লাহর কিতাবে একে অপরের বেশি কাছের।"
+          },
+          {
+            "en": "Maysara ibn Yazid rode to Ibn az-Zubayr (RA) with the news, and a letter came back. It is not so, he wrote: the verse came down because a man would make a pact with another, saying, you inherit from me and I inherit from you. Shurayh read the letter and refused to withdraw his judgment. At-Tabari passes on the report and adds no comment on the boy's claim. One man heard a rule wide enough for a daughter's son; the other heard an answer to one old custom.",
+            "bn": "মাইসারা ইবন ইয়াযীদ খবরটা নিয়ে ছুটলেন ইবনুয যুবাইর (রাঃ)-এর কাছে। সেখান থেকে চিঠি এল। তিনি লিখলেন, ব্যাপারটা এমন নয়। এক লোক আরেক লোকের সঙ্গে চুক্তি করে বলত, তুমি আমার ওয়ারিশ হবে, আমি তোমার ওয়ারিশ হব। আয়াতটি নাযিল হয়েছে সেই প্রসঙ্গে। শুরাইহ চিঠি পড়লেন, কিন্তু নিজের রায় ফিরিয়ে নিতে রাজি হলেন না। তাবারী বর্ণনাটি এনেছেন, বালকের দাবি নিয়ে নিজে কোনো মন্তব্য করেননি। একজন আয়াতে শুনলেন এমন নিয়ম, যাতে মেয়ের ছেলেরও জায়গা হয়। আরেকজন শুনলেন পুরোনো এক প্রথার জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Without a Named Share",
+          "bn": "যাদের অংশের কথা বলা নেই"
+        },
+        "p": [
+          {
+            "en": "Do relatives with no fixed share, who are not agnates either, inherit at all? Al-Qurtubi says the early generations differed. That they do not is reported from Abu Bakr, Zayd ibn Thabit, Ibn 'Umar and, in a report, 'Ali (RA); it is the view of the people of Madina and of ash-Shafi'i. That they do was said by 'Umar, Ibn Mas'ud, Mu'adh, Abu ad-Darda', 'A'isha and, in another report, 'Ali (RA); it is the view of the Kufans, Ahmad and Ishaq. 'Ali's name stands in both lists.",
+            "bn": "যে আত্মীয়ের নির্দিষ্ট অংশ নেই, আবার আসাবাও নয়, সে কি আদৌ ওয়ারিশ হয়? কুরতুবী জানান, সালাফদের মধ্যেই এ নিয়ে মতভেদ ছিল। ওয়ারিশ হয় না, এ মত বর্ণিত হয়েছে আবু বকর, যায়েদ ইবন সাবিত, ইবন উমর এবং এক বর্ণনায় আলী (রাঃ) থেকে। মদীনাবাসী ও শাফিঈর মতও এটি। ওয়ারিশ হয়, এ কথা বলেছেন উমর, ইবন মাসউদ, মুআয, আবুদ দারদা, আয়েশা এবং আরেক বর্ণনায় আলী (রাঃ)। কুফাবাসী, আহমাদ ও ইসহাকের মতও এটি। আলীর নাম আছে দুই তালিকাতেই।"
+          },
+          {
+            "en": "Those who include them argue from this verse: such relatives hold two ties, kinship and Islam, and so come before people who hold only one. The others reply that the verse is general and the verses of shares explain it. Ibn Kathir adds one of their strongest proofs, the hadith that Allah has given everyone with a right his right, so there is no bequest to an heir; at-Tirmidhi grades it hasan sahih (2120). The first group has its own hadith, that a maternal uncle inherits from one who has no heir, which at-Tirmidhi also grades hasan sahih (2103).",
+            "bn": "যারা তাদের ওয়ারিশ মানেন, তাদের দলিল এই আয়াত: এমন আত্মীয়ের সূত্র দুটি, আত্মীয়তা ও ইসলাম, তাই যার সূত্র শুধু একটি তার চেয়ে এরা এগিয়ে। অন্যরা জবাব দেন, আয়াতটি সংক্ষিপ্ত ও ব্যাপক, আর অংশের আয়াতগুলো তার ব্যাখ্যা। ইবন কাসীর তাদের সবচেয়ে শক্ত দলিলের একটি জানান। হাদীসটির কথা হলো, আল্লাহ প্রত্যেক হকদারকে তার হক দিয়েছেন, তাই ওয়ারিশের জন্য অসিয়ত নেই। তিরমিযী একে হাসান সহীহ বলেছেন (২১২০)। প্রথম দলেরও হাদীস আছে: যার কোনো ওয়ারিশ নেই, মামা তার ওয়ারিশ। তিরমিযী এটিকেও হাসান সহীহ বলেছেন (২১০৩)।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an brings in a narration on the order of division. In al-Bukhari (6732), from Ibn 'Abbas (RA), the Prophet ﷺ said, \"Give the Fara'id (the shares of the inheritance that are prescribed in the Qur'an) to those who are entitled to receive it. Then whatever remains, should be given to the closest male relative of the deceased.\" As-Sa'di and Ma'arif both place the remaining relatives after these two groups. No position is taken here. An actual estate belongs before a qualified scholar, not before an article.",
+            "bn": "বণ্টনের ক্রম নিয়ে মাআরিফুল কুরআন একটি হাদীস আনে। বুখারীতে (৬৭৩২) ইবন আব্বাস (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন: \"ফারায়েয (কুরআনে নির্ধারিত মীরাসের অংশ) তার হকদারদের দিয়ে দাও। এরপর যা বাকি থাকে, তা মৃত ব্যক্তির সবচেয়ে কাছের পুরুষ আত্মীয়ের।\" সা'দী ও মাআরিফ দুজনেই বাকি আত্মীয়দের রাখেন এই দুই দলের পরে। এখানে কোনো পক্ষ নেওয়া হচ্ছে না। সত্যিকারের কোনো মীরাসের মীমাংসা যোগ্য আলেমের কাছেই নিতে হবে, কোনো প্রবন্ধ থেকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "In His Book, Within His Knowledge",
+          "bn": "তাঁর কিতাবে, তাঁর জ্ঞানে"
+        },
+        "p": [
+          {
+            "en": "Fi kitabi-llah, in the Book of Allah. Most of the commentators hear a decree in the phrase. Ibn Kathir and al-Baghawi say, in Allah's ruling; as-Sa'di, in His ruling and His law. At-Tabari goes further back: the ruling Allah wrote in the Preserved Tablet, in the decree that came before. Al-Baghawi also relays a second view, without naming who held it, that the Book here is the Qur'an, meaning the division set out in Surah an-Nisa. On that view this last line of Al-Anfal points forward to the verses of shares.",
+            "bn": "ফী কিতাবিল্লাহ, আল্লাহর কিতাবে। বেশিরভাগ তাফসীরকার এ কথায় বিধান বোঝেন। ইবন কাসীর ও বাগাভী বলেন, আল্লাহর হুকুমে। সা'দী বলেন, তাঁর হুকুম ও শরীয়তে। তাবারী যান আরও পেছনে: সেই হুকুম, যা আল্লাহ লাওহে মাহফুযে, আগে থেকে স্থির করা ফয়সালায় লিখে রেখেছেন। বাগাভী কারও নাম না নিয়ে আরেকটি মতও জানান: এখানে কিতাব মানে কুরআন, অর্থাৎ সূরা নিসায় বলে দেওয়া বণ্টন। সে মত ধরলে আনফালের এই শেষ কথা মীরাসের আয়াতগুলোর দিকেই ইশারা করে।"
+          },
+          {
+            "en": "Then the surah closes: indeed Allah is Knowing of all things. At-Tabari ties the name to the ruling beside it. Allah knows what is good for His servants in making them inherit from one another by kinship and lineage rather than by sworn pact, and in every other matter, and nothing of it is hidden from Him. As-Sa'di puts the weight on people's circumstances: part of what He knows is your conditions, and the laws He sends run in the way that suits them. A rule came, served its days, and was changed by One who knew it all.",
+            "bn": "তারপর সূরা শেষ হয়: নিশ্চয়ই আল্লাহ সবকিছু জানেন। তাবারী এই গুণের সঙ্গে জোড়েন পাশের বিধানটিকে। চুক্তির সূত্রে নয়, আত্মীয়তা ও বংশের সূত্রে একে অপরের ওয়ারিশ হওয়ার মধ্যে বান্দাদের কী কল্যাণ, আল্লাহ তা জানেন। অন্য সব বিষয়ও জানেন, কিছুই তাঁর কাছে গোপন নয়। সা'দী জোর দেন মানুষের অবস্থার উপর: তিনি যা জানেন তার মধ্যে তোমাদের অবস্থাও আছে, আর সে অবস্থার সঙ্গে মানিয়েই তাঁর বিধান চলে। একটি বিধান এল, তার সময়টুকু কাজ করল, তারপর বদলে গেল। যিনি বদলালেন, তিনি সবই জানতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "New Brothers, Old Family",
+          "bn": "নতুন ভাই, পুরোনো পরিবার"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection, not a commentator's. The surah opened in 8:1 with a question about the gains of battle, and answered with an order to set right what is between you. It ends with the wealth a person leaves behind, and again the concern is what lies between people. Latecomers are brought all the way in, and relatives are not made to pay for the welcome. A full heart toward new friends is no excuse for coldness at home.",
+            "bn": "এবার যা বলা হচ্ছে তা আমাদের নিজেদের ভাবনা, কোনো তাফসীরকারের কথা নয়। ৮:১ আয়াতে সূরা শুরু হয়েছিল যুদ্ধে পাওয়া সম্পদের প্রশ্ন দিয়ে। উত্তরে এসেছিল নিজেদের মধ্যকার সম্পর্ক ঠিক করে নেওয়ার নির্দেশ। শেষে এল মানুষের রেখে যাওয়া সম্পদের কথা। এবারও আসল চিন্তা মানুষে মানুষে সম্পর্ক। পরে আসা মানুষকে পুরোপুরি ভেতরে নেওয়া হলো, আর সে আপ্যায়নের দাম আত্মীয়দের দিতে হলো না। নতুন বন্ধুর জন্য মন উজাড় করা ঘরের মানুষের প্রতি শীতল হওয়ার অজুহাত হতে পারে না।"
+          },
+          {
+            "en": "The verse speaks of a community in war and migration, and of its estates. It licenses nothing against any living person or community: nobody may use it to shame a believer who has not moved house, to rank other people's faith, or to press a relative over money. Its everyday use is gentler. Think of the person who came late to your mosque, your work or your family, and of the relative you have not called. One may be waiting to hear that they belong, the other that they still do.",
+            "bn": "আয়াতটি যুদ্ধ আর হিজরতের মধ্যে থাকা এক সমাজের কথা বলে, আর বলে তার মীরাসের কথা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। ঘর ছাড়েনি বলে কোনো মুমিনকে লজ্জা দেওয়া, অন্যের ঈমানের মান ঠিক করা বা টাকা নিয়ে আত্মীয়কে চাপ দেওয়া, কোনোটাতেই একে কাজে লাগানো যায় না। রোজকার জীবনে এর ব্যবহার অনেক কোমল। ভাবুন সেই মানুষটির কথা, যে আপনার মসজিদে, কাজে বা পরিবারে দেরিতে এসেছে। ভাবুন সেই আত্মীয়ের কথা, যাকে অনেক দিন ফোন করা হয়নি। একজন হয়তো শুনতে চায় যে সে আপনাদেরই একজন। অন্যজন শুনতে চায় যে সে এখনো তা-ই আছে।"
+          }
+        ]
+      }
+    ]
   }
 });
