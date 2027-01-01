@@ -77981,6 +77981,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give as someone who holds Allah's promise to be true; what you are sure of in your heart is part of the gift, even though no one else can see it.",
     "lessonBn": "আল্লাহর ওয়াদাকে সত্য জেনে দিন। মনে যে বিশ্বাস নিয়ে দিচ্ছেন, সেটাও দানের অংশ, যদিও আর কেউ তা দেখতে পায় না।"
+  },
+  "83:3": {
+    "reflectionEn": "The surah has just shown people receiving, and they take every grain. Now the same hands are giving, and something goes missing. Five Arabic words hold the whole scene: they measure for people, or weigh for them, and they cause loss. Nobody shouts and nobody is robbed on the road. The customer may walk home content, not knowing. Only the one who filled the vessel knows how full it was. That is what makes this verse so close to ordinary life. I also hand things over: hours, wages, praise, an account of what someone said. I know how carefully I count when it is coming to me. Do I count with the same care when it is leaving my hand and belongs to somebody else?",
+    "reflectionBn": "সূরাটি একটু আগে দেখিয়েছে মানুষ নিচ্ছে, আর নেওয়ার সময় একটা দানাও ছাড়ছে না। এবার সেই একই হাত দিচ্ছে, আর কোথায় যেন কিছু কমে যাচ্ছে। আরবি পাঁচটি শব্দে পুরো দৃশ্য: লোকদের মেপে দেয়, বা ওজন করে দেয়, আর তাদের ক্ষতি করে। কোনো চিৎকার নেই, পথে কারও মাল ছিনতাইও হয়নি। ক্রেতা হয়তো কিছু না জেনেই খুশিমনে বাড়ি ফিরছে। পাত্রটা কতটা ভরা ছিল, জানে শুধু যে ভরেছে। এ কারণেই আয়াতটি রোজকার জীবনের এত কাছের। আমিও তো কত কিছু অন্যের হাতে তুলে দিই: কাজের সময়, মজুরি, প্রশংসা, কারও বলা কথার বিবরণ। নিজের পাওনা এলে কত যত্নে গুনি, তা আমার জানা। জিনিসটা যখন অন্যের হক, আর আমার হাত থেকে বেরিয়ে যাচ্ছে, তখনও কি ততটা যত্নে গুনি?",
+    "pointsEn": [
+      "What did I hand over this week that was slightly less than I had agreed to give?",
+      "Who trusts my count without checking it, and have I earned that trust?",
+      "When I retell a disagreement, do I give the other person's reasons their full weight?",
+      "Is there someone I have already given short, and what would it take to make it up to them?",
+      "Where could I give what is due first, and then add a little more simply out of kindness?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে এমন কী দিয়েছি, যা কথা দেওয়ার চেয়ে একটু কম ছিল?",
+      "কে আমার হিসাব যাচাই না করেই মেনে নেয়? সেই ভরসার মর্যাদা কি আমি রেখেছি?",
+      "কোনো মতবিরোধের কথা অন্যকে শোনানোর সময় অপর পক্ষের যুক্তিগুলো কি পুরো ওজনে তুলে ধরি?",
+      "এমন কেউ কি আছে যাকে আগেই কম দিয়ে ফেলেছি? তার ঘাটতিটা পূরণ করতে আমার কী করা লাগবে?",
+      "কোথায় আমি আগে পাওনাটা পুরো দিয়ে, তারপর নিছক ভালোবাসা থেকে একটু বাড়িয়ে দিতে পারি?"
+    ],
+    "lessonEn": "What you measure out already belongs to someone else. Give it with the care you use when you are the one receiving, and let any extra come after the full due.",
+    "lessonBn": "যা মেপে দিচ্ছেন, তা আগে থেকেই অন্যের হক। নিজে নেওয়ার সময় যতটা যত্ন করেন, দেওয়ার সময়ও ততটাই করুন। আগে পাওনা পুরো দিন, বাড়তিটা তার পরে।"
   }
 };
 

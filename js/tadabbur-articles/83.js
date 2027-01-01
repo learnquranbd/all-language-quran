@@ -167,6 +167,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "83:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "When the Hand Turns to Give",
+          "bn": "যখন দেওয়ার পালা"
+        },
+        "p": [
+          {
+            "en": "Wa-idha kaluhum aw wazanuhum yukhsirun: and when they measure for them or weigh for them, they cause loss. The verse is five Arabic words. It completes a picture begun in 83:2, where the same people take from others and take in full. Both verses open their scene with idha, when, and both close it on a single verb. There the verb is yastawfun, they take in full; here it is yukhsirun, they give short.",
+            "bn": "ওয়া ইযা কালূহুম আও ওয়াযানূহুম ইউখসিরূন: আর যখন তাদের মেপে দেয় বা ওজন করে দেয়, তখন কম দেয়। আরবিতে পাঁচটি শব্দ। ৮৩:২ আয়াতে যে ছবি শুরু হয়েছিল, এখানে তা পূর্ণ হলো। সেখানে এই লোকেরাই অন্যের কাছ থেকে নিচ্ছিল, আর নিচ্ছিল পুরোটা। দুই আয়াতেই দৃশ্য খোলে ইযা, অর্থাৎ যখন, শব্দে। দুটোই শেষ হয় একটি ক্রিয়ায়। ওখানে ইয়াসতাওফূন, পুরো বুঝে নেয়; এখানে ইউখসিরূন, কম দেয়।"
+          },
+          {
+            "en": "The woe itself and the name mutaffifin belong to 83:1, and the question about being raised belongs to 83:4; each has its own reflection. What is left for this verse is the moment of giving. As-Sa'di describes it in a clause: when they give people the right that people hold against them, by measure or by weight. So the goods in the vessel are already owed. Whoever pours them is not being generous. He is returning something that has become another person's.",
+            "bn": "দুর্ভোগের ঘোষণা আর মুতাফফিফীন নামটি ৮৩:১ আয়াতের কথা, আবার ওঠানোর প্রশ্নটি ৮৩:৪ আয়াতের। দুটির আলোচনা আলাদা। এ আয়াতের জন্য থাকে দেওয়ার মুহূর্তটুকু। সা'দী এক বাক্যে তা বুঝিয়ে দেন: মানুষের যে হক তাদের কাছে পাওনা, মেপে বা ওজন করে যখন তা মানুষকে দেয়। তার মানে পাত্রের জিনিসটা আগে থেকেই পাওনা। যে ঢালছে সে দয়া করছে না। যা অন্যের হয়ে গেছে, তা-ই সে ফিরিয়ে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Missing Little Lam",
+          "bn": "ছোট্ট একটি লাম নেই"
+        },
+        "p": [
+          {
+            "en": "Taken word for word, kaluhum could sound like they measured them, as if people were the thing being poured. The commentators remove the puzzle at once. At-Tabari, al-Baghawi and al-Qurtubi all explain it as kalu lahum, they measured for them, and wazanu lahum, they weighed for them. At-Tabari calls this the language of the people of the Hijaz, who say wazantuka haqqaka, I weighed you your due, and kiltuka ta'amaka, I measured you your food.",
+            "bn": "শব্দ ধরে ধরে পড়লে কালূহুম শোনাতে পারে 'তাদেরকে মাপল', যেন মানুষকেই পাত্রে ঢালা হচ্ছে। তাফসীরকারেরা ধাঁধাটা শুরুতেই মিটিয়ে দেন। তাবারী, বাগাভী ও কুরতুবী তিনজনই বলেন, মানে কালূ লাহুম, তাদের জন্য মাপল, আর ওয়াযানূ লাহুম, তাদের জন্য ওজন করল। তাবারী জানান, এটা হিজাযের মানুষের ভাষা। তারা বলে ওয়াযানতুকা হাক্কাকা, তোমার পাওনা তোমাকে ওজন করে দিলাম, আর কিলতুকা তাআমাকা, তোমার খাবার তোমাকে মেপে দিলাম।"
+          },
+          {
+            "en": "Al-Qurtubi credits the explanation to al-Akhfash and al-Farra': the letter lam, for, was dropped, and the verb then reached straight to its object. He compares nasahtuka and nasahtu laka, two ways of saying I advised you. Al-Farra' even supplies a voice from daily life. He heard a Bedouin woman say that when the people head home, we go to the merchant and he measures us the mudd and the two mudds until the next season. She too left the lam out.",
+            "bn": "কুরতুবী ব্যাখ্যাটির সূত্র দেন আখফাশ ও ফাররার নামে। লাম অক্ষরটি, যার অর্থ 'জন্য', বাদ পড়েছে, আর ক্রিয়া সোজা গিয়ে পৌঁছেছে কর্মের কাছে। তুলনা দেন নাসাহতুকা আর নাসাহতু লাকা দিয়ে, দুটোরই অর্থ তোমাকে উপদেশ দিলাম। ফাররা রোজকার জীবন থেকে একটি কণ্ঠও শোনান। এক বেদুইন নারীকে তিনি বলতে শুনেছেন, লোকেরা ফিরে গেলে আমরা ব্যবসায়ীর কাছে যাই, সে পরের মৌসুম পর্যন্ত আমাদের এক মুদ্দ, দুই মুদ্দ মেপে দেয়। তাঁর কথাতেও লামটি নেই।"
+          },
+          {
+            "en": "Al-Qurtubi then sets out two ways to account for the grammar while keeping hum, them, as the object and referring it to people. One is the dropped preposition just described, for which he quotes a line of verse that says I gathered you truffles for I gathered for you. The other is a dropped noun: what is really measured is their goods, and the word for the goods has been left out, so that them stands in its place. Either way, the people are those who receive.",
+            "bn": "এরপর কুরতুবী ব্যাকরণটা বোঝানোর দুটি পথ দেখান। দুটিতেই হুম, অর্থাৎ 'তাদেরকে', কর্ম, আর তা ফেরে মানুষের দিকে। প্রথমটি ওই বাদ পড়া অব্যয়। এর নমুনা হিসেবে তিনি কবিতার একটি চরণ আনেন, যেখানে কবি 'তোমার জন্য তুললাম' বোঝাতে সোজা বলেন 'তোমাকে মাশরুম তুললাম'। দ্বিতীয়টি বাদ পড়া বিশেষ্য: আসলে মাপা হচ্ছে তাদের মালটুকু, মালের শব্দটা উহ্য, তার জায়গায় বসেছে 'তাদের'। যেভাবেই ধরা হোক, এখানে মানুষ হলো যারা পাচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Ways to Draw Breath",
+          "bn": "কোথায় থামবে কণ্ঠ"
+        },
+        "p": [
+          {
+            "en": "There is another way to hear the line. At-Tabari says it was mentioned of 'Isa ibn 'Umar that he treated each phrase as two words. He would pause at kalu and at wazanu, then begin again: hum yukhsirun, they give short. Here hum is no longer the people who receive. It is the subject, the ones holding the scale, and the two verbs stand complete by themselves: when they measure, or weigh, it is they who cause the loss.",
+            "bn": "বাক্যটি শোনার আরেকটি ধরনও আছে। তাবারী বলেন, ঈসা ইবন উমর সম্পর্কে উল্লেখ করা হয়েছে যে তিনি প্রতিটি অংশকে দুই শব্দ ধরতেন। কালূ আর ওয়াযানূ বলে থামতেন, তারপর নতুন করে শুরু করতেন: হুম ইউখসিরূন, তারা কম দেয়। এভাবে পড়লে হুম আর গ্রহীতাদের বোঝায় না। তা হয়ে যায় কর্তা, পাল্লা যাদের হাতে। ক্রিয়া দুটিও নিজে নিজেই পূর্ণ: যখন তারা মাপে বা ওজন করে, তারাই ক্ষতি ঘটায়।"
+          },
+          {
+            "en": "Ibn Kathir describes a neighbouring view. Some, he writes, make hum a pronoun that stresses the subject hidden in kalu and wazanu, they themselves measured, with the object left out because the context shows it. He prefers the first explanation, in which the verbs carry hum as their object, and calls that better. But he adds a calm remark: the two views are close. Al-Qurtubi reports from az-Zajjaj as well that some people take hum as emphasis.",
+            "bn": "কাছাকাছি আরেকটি মত শোনান ইবন কাসীর। তিনি লেখেন, কেউ কেউ হুমকে ধরেন জোর দেওয়ার সর্বনাম। কালূ আর ওয়াযানূর ভেতরে যে কর্তা লুকিয়ে আছে, হুম তাকেই জোরালো করে: তারা নিজেরাই মাপল। কর্মটি উহ্য, কারণ কথার ধারা থেকেই তা বোঝা যায়। তাঁর কাছে প্রথম ব্যাখ্যাটিই উত্তম, যেখানে হুম ক্রিয়ার কর্ম। তবে শান্ত গলায় জুড়ে দেন, দুটি মত কাছাকাছি। কিছু লোক যে হুমকে জোর দেওয়ার শব্দ ধরেন, কুরতুবীও তা যাজ্জাজ থেকে জানান।"
+          },
+          {
+            "en": "Az-Zajjaj himself, in al-Qurtubi's account, does not allow a pause at kalu or wazanu until hum is joined to it, and says the first view is the one to choose. Al-Qurtubi adds that al-Kisa'i held this too. So the difference has names on it, and it is real: object for most of these authorities, subject for 'Isa ibn 'Umar, emphasis for some who are left unnamed. On every one of these readings somebody gives short, and somebody else goes home with less.",
+            "bn": "কুরতুবীর বর্ণনায় যাজ্জাজ নিজে হুম না জুড়ে কালূ বা ওয়াযানূতে থামার অনুমতি দেন না। তাঁর মতে প্রথম মতটিই বেছে নেওয়ার মতো। কুরতুবী যোগ করেন, কিসাঈর কথাও এটাই। কাজেই মতভেদটি সত্যিকারের, নামও জানা। এঁদের বেশির ভাগের কাছে হুম কর্ম, ঈসা ইবন উমরের কাছে কর্তা, আর নাম না বলা কিছু লোকের কাছে জোর দেওয়ার শব্দ। তবে যে পাঠই ধরি, একজন কম দিচ্ছে, আর আরেকজন কম নিয়ে বাড়ি ফিরছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Evidence From an Absent Alif",
+          "bn": "যে আলিফ লেখা হয়নি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari settles the matter for himself by looking at the page. Had kalu and wazanu been complete, with hum beginning something new, each verb would have been written with an alif after it, separating it from hum, because that is how such verbs are written when no object pronoun is attached. Here there is no alif. He calls this the clearest proof that hum is the pronoun of those to whom the act is done, and he says the right place to pause is after it.",
+            "bn": "তাবারী নিজের সিদ্ধান্তে পৌঁছান লেখার দিকে তাকিয়ে। কালূ আর ওয়াযানূ যদি নিজেরাই পূর্ণ হতো আর হুম দিয়ে নতুন কথা শুরু হতো, তাহলে প্রতিটি ক্রিয়ার শেষে আলিফ লেখা থাকত, হুম থেকে তাকে আলাদা করে। কর্মের সর্বনাম জোড়া না থাকলে এ ধরনের ক্রিয়া এভাবেই লেখা হয়। এখানে আলিফ নেই। তাঁর মতে এটাই সবচেয়ে স্পষ্ট দলিল যে হুম বোঝাচ্ছে যাদের উপর কাজটি ঘটছে তাদের। থামার সঠিক জায়গাও তিনি বলেন হুমের পরে।"
+          },
+          {
+            "en": "Al-Qurtubi relays the same argument from Abu 'Ubayd, who rests it on two supports: the writing without alif, and the usage, since Arabs do say kiltuka for I measured for you. Al-Baghawi gives both supports and adds that the written copies of the Qur'an agree in dropping the alif. Al-Qurtubi has an objection from the sentence too. If hum began afresh, he says, the first verb would be left hanging with nothing to complete it. One unwritten letter thus keeps the wronged person inside the verse.",
+            "bn": "একই যুক্তি কুরতুবী আনেন আবু উবায়দ থেকে। তাঁর ভরসা দুটি: আলিফ ছাড়া লেখা, আর ভাষার ব্যবহার, কারণ আরবেরা 'তোমার জন্য মাপলাম' বোঝাতে কিলতুকা বলেই থাকে। বাগাভীও দুটি কথাই আনেন, সঙ্গে জানান যে আলিফ বাদ দেওয়ায় কুরআনের লিখিত কপিগুলো একমত। বাক্যের গঠন নিয়েও কুরতুবীর আপত্তি আছে। হুম দিয়ে নতুন কথা শুরু হলে প্রথম ক্রিয়াটি ঝুলে থাকে, তাকে পূর্ণ করার কিছু থাকে না। না-লেখা একটি অক্ষর এভাবে বঞ্চিত মানুষটিকে আয়াতের ভেতরেই ধরে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loss, and How It Happens",
+          "bn": "ক্ষতিটা যেভাবে ঘটে"
+        },
+        "p": [
+          {
+            "en": "On yukhsirun the commentators are brief and agree. At-Tabari: they give them less. Ibn Kathir, al-Baghawi and al-Qurtubi: they reduce. Al-Qurtubi notes that the Arabs say both akhsartu l-mizan and khasartuhu, I made the scale fall short. The same root stands in 55:9, do not make the balance deficient, which Ibn Kathir cites here beside 17:35 and 6:152. Those three are commands, and each has its own reflection; 83:3 shows the command being broken.",
+            "bn": "ইউখসিরূন নিয়ে তাফসীরকারেরা অল্প কথা বলেন, আর একমত। তাবারী: তাদের কম দেয়। ইবন কাসীর, বাগাভী ও কুরতুবী: কমিয়ে দেয়। কুরতুবী জানান, পাল্লায় কম দিলাম বোঝাতে আরবেরা আখসারতুল মীযান আর খাসারতুহু দুটোই বলে। একই ধাতু আছে ৫৫:৯ আয়াতে, ওজনে কম দিয়ো না। ইবন কাসীর এখানে সেটি আনেন ১৭:৩৫ ও ৬:১৫২ আয়াতের পাশে। ওই তিনটি হলো হুকুম, প্রতিটির আলাদা আলোচনা আছে। ৮৩:৩ দেখায় সেই হুকুম কীভাবে ভাঙা হয়।"
+          },
+          {
+            "en": "As-Sa'di looks at the method. They reduce it, he says, either by a measure and a scale that are themselves deficient, or by not filling the measure and the scale, or in some similar way. So the tool may be false, or the tool may be true and the hand dishonest. He then names the act without softening it: this is stealing from people, and a failure to be fair to them. If the threat falls on this, he reasons, whoever takes by force or by theft deserves it more.",
+            "bn": "সা'দী তাকান কৌশলের দিকে। তিনি বলেন, তারা কমায় হয় এমন মাপ ও পাল্লা দিয়ে যা নিজেই ঘাটতিওয়ালা, নয়তো মাপ ও পাল্লা পুরো না ভরে, কিংবা এ ধরনের অন্য কোনো উপায়ে। মানে যন্ত্রটা মিথ্যা হতে পারে, আবার যন্ত্র ঠিক থেকেও হাতটা অসৎ হতে পারে। তারপর কাজটার নাম তিনি রাখঢাক না করেই বলেন: এ হলো মানুষের জিনিস চুরি, তাদের প্রতি বেইনসাফি। তাঁর যুক্তি, এর উপরই যদি এমন হুমকি আসে, তবে যে জোর করে বা চুরি করে নেয়, সে এর আরও বেশি উপযুক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Case You Argue Against",
+          "bn": "প্রতিপক্ষের যুক্তিরও হক আছে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then takes the verse somewhere unexpected. It shows, he writes, that just as a person takes from people what is his, he must give them all that is theirs, in wealth and in dealings. And he brings arguments and statements under the same rule. Two people in a debate are each eager for the points on their own side. Fairness requires each also to set out the points that belong to his opponent, and to look into the opponent's evidence as he looks into his own.",
+            "bn": "এরপর সা'দী আয়াতটিকে নিয়ে যান এমন জায়গায়, যা আগে থেকে মাথায় আসে না। তিনি লেখেন, আয়াতটি দেখায়, মানুষ যেমন অন্যের কাছ থেকে নিজের পাওনা নেয়, তেমনি সম্পদে ও লেনদেনে অন্যের যা কিছু পাওনা সবটুকু দেওয়াও তার কর্তব্য। যুক্তি আর কথাবার্তাকেও তিনি এ নিয়মে আনেন। বিতর্কে দুজনেই নিজের পক্ষের কথাগুলো নিয়ে আগ্রহী থাকে। ইনসাফ চায়, প্রতিপক্ষের পক্ষে যা বলার আছে সেটাও সে তুলে ধরুক, আর নিজের দলিল যেভাবে দেখে, প্রতিপক্ষের দলিলও সেভাবে দেখুক।"
+          },
+          {
+            "en": "This, he says, is the place where a person's fairness is told apart from his partisanship, his humility from his pride, and his good sense from his folly. Then he asks Allah for success in every good. The picture is easy to recognise. I can state my own view at full weight and the other view at half, and nobody listening will know what I left in the sack. By as-Sa'di's reading, that too is a short measure, even if every word I did say was true.",
+            "bn": "তাঁর কথায়, এই জায়গাতেই চেনা যায় মানুষ ইনসাফ করছে নাকি পক্ষপাত, সে বিনয়ী নাকি অহংকারী, বিবেচক নাকি নির্বোধ। এরপর তিনি সব কল্যাণের জন্য আল্লাহর কাছে তাওফীক চান। ছবিটা চিনতে কষ্ট হয় না। নিজের মত আমি বলতে পারি পুরো ওজনে, আর অন্যের মত অর্ধেক ওজনে। থলিতে কী রেখে দিলাম, শ্রোতারা টেরও পাবে না। সা'দীর পাঠ অনুযায়ী এটাও মাপে কম দেওয়া, মুখে যা বলেছি তার প্রতিটি শব্দ সত্য হলেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Level First, Then Generous",
+          "bn": "আগে সমান, তারপর বাড়তি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi tells of 'Ali (RA), through 'Abd Khayr, passing a man who was weighing saffron and had let the pan tip in the buyer's favour. 'Ali (RA) emptied the scale and told him to make the weight even, with justice, and after that to add as much as he liked. Al-Qurtubi explains: it is as though he ordered him to level it first so that he would grow used to that, and so that what is owed would be kept distinct from what is extra.",
+            "bn": "আলী (রাঃ)-এর একটি ঘটনা কুরতুবী আনেন আবদ খায়র থেকে। এক লোক জাফরান ওজন করছিল, পাল্লাটা সে একটু ঝুঁকিয়ে বেশি দিচ্ছিল। পাশ দিয়ে যেতে যেতে আলী (রাঃ) পাল্লা খালি করে দিলেন। বললেন, আগে ইনসাফের সঙ্গে ওজন সমান করো, এরপর যত খুশি বাড়িয়ে দাও। কুরতুবীর ব্যাখ্যা: তিনি যেন তাকে আগে সমান করতে বললেন, যাতে সেটাই তার অভ্যাস হয়, আর পাওনাটুকু বাড়তি থেকে আলাদা থাকে।"
+          },
+          {
+            "en": "No commentary read here attaches a confirmed hadith of the Prophet ﷺ to the words of this verse. Al-Qurtubi does relay a narration that pairs five sins with five outcomes, short measure among them; the reflection on 83:1 mentions it, and it is left unquoted here as well. A general report, not tied to the verse, shows the opposite of giving short. In Sahih al-Bukhari 2603, Jabir (RA) says: \"I went to the Prophet (ﷺ) in the mosque and he paid me my right and gave me more than he owed me.\"",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের কথার সঙ্গে নবী ﷺ-এর কোনো নিশ্চিত হাদীস জোড়ে না। কুরতুবী অবশ্য একটি বর্ণনা আনেন, যাতে পাঁচটি গুনাহের সঙ্গে পাঁচটি পরিণতির কথা আছে, মাপে কম দেওয়াও তার একটি। ৮৩:১ আয়াতের আলোচনায় সেটির উল্লেখ আছে, এখানেও তা উদ্ধৃত করা হলো না। একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, কম দেওয়ার উল্টো ছবিটা দেখায়। সহীহ বুখারী ২৬০৩-এ জাবির (রাঃ) বলেন: \"আমি মসজিদে নবী ﷺ-এর কাছে গেলাম। তিনি আমার পাওনা শোধ করলেন এবং পাওনার চেয়েও আমাকে বেশি দিলেন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The order in Jabir's (RA) sentence is the order 'Ali (RA) asked for: first the right, then the more. A gift laid over an unpaid debt can hide the debt, even from the giver. An employer may hand out sweets and hold back wages; a friend may be lavish with presents and careless with what he borrowed. Settling the exact amount first keeps kindness honest. After that, as the man with the saffron was told, the pan may tip as far as the giver wishes.",
+            "bn": "জাবির (রাঃ)-এর বাক্যে যে ক্রম, আলী (রাঃ)-ও সেটাই চেয়েছিলেন: আগে হক, তারপর বাড়তি। বাকি পাওনার উপর উপহার চাপালে পাওনাটা ঢাকা পড়ে যেতে পারে, এমনকি দাতার নিজের চোখেও। কোনো মালিক মিষ্টি বিলান, অথচ মজুরি আটকে রাখেন। কোনো বন্ধু উপহারে দরাজ, অথচ ধার নেওয়া জিনিসের খেয়াল রাখেন না। আগে ঠিক পাওনাটুকু মিটিয়ে দিলে দয়াটা খাঁটি থাকে। তারপর জাফরানওয়ালা লোকটিকে যেমন বলা হয়েছিল, পাল্লা যত খুশি ঝুঁকুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said to Those Who Sell",
+          "bn": "বিক্রেতার কানে বলা কথা"
+        },
+        "p": [
+          {
+            "en": "Nafi' recalls, in both al-Baghawi and al-Qurtubi, that Ibn 'Umar (RA) used to pass by a seller and tell him to fear Allah and give full measure and weight, because those who give short will be made to stand on the Day of Resurrection until sweat reaches the middle of their ears. These are his own words to the man; the hadith he narrates about that standing is quoted under 83:5. He spoke to the seller face to face, as advice, and the report mentions no fault found in the man.",
+            "bn": "বাগাভী ও কুরতুবী দুজনেই নাফি'র স্মৃতি আনেন। ইবন উমর (রাঃ) কোনো বিক্রেতার পাশ দিয়ে গেলে বলতেন, আল্লাহকে ভয় করো, মাপ ও ওজন পুরো দাও। কারণ যারা কম দেয়, কিয়ামতের দিন তাদের দাঁড় করিয়ে রাখা হবে, শেষে ঘাম পৌঁছাবে তাদের কানের মাঝ পর্যন্ত। কথাগুলো বিক্রেতাকে বলা তাঁর নিজের। সেই দাঁড়ানো নিয়ে তিনি যে হাদীস বর্ণনা করেন, তা ৮৩:৫ আয়াতের আলোচনায় উদ্ধৃত আছে। তিনি কথা বলতেন সামনাসামনি, নসিহত হিসেবে। বিক্রেতার কোনো দোষ ধরা পড়েছিল, এমন কথা বর্ণনায় নেই।"
+          },
+          {
+            "en": "Al-Qurtubi also carries a story from Malik ibn Dinar, without a chain. He visited a dying neighbour who kept crying out about two mountains of fire. The man explained that he had owned two measures, one for giving and one for taking. Malik struck them together until they broke, but the neighbour said that each blow only made the thing greater. It is a story about one man's fear at the end, not a report on where he went, which Allah alone knows.",
+            "bn": "মালিক ইবন দীনারের একটি কাহিনিও কুরতুবী আনেন, সনদ ছাড়া। তিনি গিয়েছিলেন এক মুমূর্ষু প্রতিবেশীকে দেখতে। লোকটি বারবার আগুনের দুটি পাহাড়ের কথা বলে চিৎকার করছিল। সে জানাল, তার দুটি মাপার পাত্র ছিল, একটি দেওয়ার, আরেকটি নেওয়ার। মালিক পাত্র দুটি একটার সঙ্গে আরেকটা ঠুকে ভেঙে ফেললেন। কিন্তু প্রতিবেশী বলল, প্রতিটি আঘাতে ব্যাপারটা কেবল আরও বড় হচ্ছে। এ একজন মানুষের শেষ সময়ের ভয়ের কাহিনি। তার ঠিকানা কোথায় হলো, সে খবর এতে নেই, তা একমাত্র আল্লাহই জানেন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes people who take in full and give short, and it licenses nothing against any living person or community. Ibn Kathir recalls here that the people of Shu'ayb (AS) were destroyed for cheating in measure and scale; that is told of them, and of nobody today. No trade is accused, and no seller becomes a suspect. What remains is small and close: the next thing I measure out, in goods, in hours or in words, will have somebody else's name on it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি এমন লোকদের বর্ণনা দেয় যারা পুরো নেয় আর কম দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। ইবন কাসীর এখানে মনে করিয়ে দেন, মাপ ও পাল্লায় ঠকানোর কারণে শুআইব (আঃ)-এর কওম ধ্বংস হয়েছিল। সে কথা তাদের নিয়েই, আজকের কাউকে নিয়ে নয়। কোনো পেশাকে এখানে দোষী করা হয়নি, কোনো বিক্রেতাও সন্দেহের পাত্র হয়ে যান না। যা থাকে তা ছোট আর খুব কাছের: এরপর আমি যা মেপে দেব, পণ্যে, সময়ে বা কথায়, তার গায়ে অন্য কারও নাম লেখা।"
+          }
+        ]
+      }
+    ]
+  },
   "83:4": {
     "sections": [
       {
