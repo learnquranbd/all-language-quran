@@ -315,6 +315,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "59:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "Palms Between Houses and Wealth",
+          "bn": "ঘর আর সম্পদের মাঝখানে খেজুর গাছ"
+        },
+        "p": [
+          {
+            "en": "Ma qata'tum min linatin aw taraktumuha qa'imatan 'ala usuliha fa-bi-idhni Allah: whatever palm you cut, or left standing on its roots, it was by Allah's permission. Al-Qurtubi reads ma as the object of the verb, as if to say, whatever thing you cut. The passage has just spoken of houses pulled apart, in 59:2, and will next speak of wealth that came back, in 59:6. Between them stand the trees. The pact, the siege and the terms of departure are told in the reflection on 59:2.",
+            "bn": "মা কাতা'তুম মিন লীনাতিন আও তারাকতুমূহা কায়িমাতান আলা উসূলিহা ফাবিইযনিল্লাহ: তোমরা যে খেজুর গাছ কেটেছ, কিংবা যেগুলো শিকড়ের উপর দাঁড়িয়ে থাকতে দিয়েছ, তা আল্লাহর অনুমতিতেই। কুরতুবী 'মা' শব্দটিকে ধরেন ক্রিয়ার কর্ম হিসেবে, যেন বলা হচ্ছে: যা কিছুই তোমরা কেটেছ। এর আগে ৫৯:২ আয়াতে এসেছে ঘরবাড়ি ভাঙার কথা, এর পরে ৫৯:৬ আয়াতে আসছে ফিরে আসা সম্পদের কথা। মাঝখানে দাঁড়িয়ে আছে গাছগুলো। চুক্তি, অবরোধ আর চলে যাওয়ার শর্তের কথা বলা আছে ৫৯:২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The sentence is built on a pair. You cut, or you left: the first verb is an act, the second is holding back from one. Al-Muyassar fills in the second half: you left them standing on their trunks without interfering with them. Then one answer is given to both. The verse does not say who did which, or how many trees fell, or which group had judged better. For those we have only the reports, and they do not all agree.",
+            "bn": "বাক্যটি দাঁড়িয়ে আছে একটা জোড়ার উপর। কেটেছ, কিংবা রেখে দিয়েছ। প্রথমটি কাজ করা, দ্বিতীয়টি কাজ থেকে হাত গুটিয়ে রাখা। মুয়াসসার দ্বিতীয় অংশটা খুলে বলে: তোমরা সেগুলোতে হাত না দিয়ে কাণ্ডের উপর দাঁড়িয়ে থাকতে দিয়েছ। তারপর দুটোরই জবাব আসে এক কথায়। কে কাটল আর কে রাখল, কয়টা গাছ পড়ল, কোন দলের বিচার ভালো ছিল, আয়াত তা বলে না। এসব প্রশ্নে আমাদের হাতে আছে শুধু বর্ণনা, আর সব বর্ণনা এক কথা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Happened at al-Buwayra",
+          "bn": "বুওয়াইরায় যা ঘটেছিল"
+        },
+        "p": [
+          {
+            "en": "The firmest report is short. Al-Baghawi brings it through al-Bukhari's chain, and Ibn Kathir says both Sahihs carry it. In al-Bukhari (4031): Narrated Ibn `Umar: “Allah's Messenger (ﷺ) had the date-palm trees of Bani Al-Nadir burnt and cut down at a place called Al- Buwaira. Allah then revealed: \"What you cut down of the date-palm trees (of the enemy) Or you left them standing on their stems. It was by Allah's Permission.\" (59.5)” It names the people, the place and the verse. It gives no number and mentions no argument.",
+            "bn": "সবচেয়ে মজবুত বর্ণনাটি ছোট। বাগাভী তা আনেন বুখারীর সনদে, আর ইবন কাসীর জানান, দুই সহীহ গ্রন্থেই এটি আছে। বুখারীতে (৪০৩১) ইবন উমর (রাঃ) বলেন: “আল্লাহর রাসূল ﷺ বনু নাযীরের খেজুর গাছ পুড়িয়েছিলেন ও কেটেছিলেন, জায়গাটির নাম বুওয়াইরা। তখন নাযিল হলো: 'তোমরা যে খেজুর গাছ কেটেছ কিংবা শিকড়ের উপর দাঁড়িয়ে থাকতে দিয়েছ, তা আল্লাহর অনুমতিতেই।' (৫৯.৫)” (আমাদের অনুবাদ)। এখানে মানুষগুলোর নাম আছে, জায়গার নাম আছে, আয়াতও আছে। কোনো সংখ্যা নেই, কোনো তর্কের কথাও নেই।"
+          },
+          {
+            "en": "How many trees? Al-Qurtubi records two answers, and both are small. Qatada and ad-Dahhak say six palms were cut and burned. Muhammad ibn Ishaq says one palm was cut and one was burned. Al-Qurtubi first says the Messenger ﷺ ordered it, then words it as done with his approval or by his order, and gives two possible aims: to weaken the besieged, or to clear space. At-Tabari, al-Baghawi and Ibn Kathir speak of an order. Ibn Kathir gives its aim as humbling them and putting fear into their hearts.",
+            "bn": "কয়টা গাছ? কুরতুবী দুটি উত্তর আনেন, দুটি সংখ্যাই ছোট। কাতাদা ও দাহহাক বলেন, ছয়টি খেজুর গাছ কাটা ও পোড়ানো হয়েছিল। মুহাম্মাদ ইবন ইসহাক বলেন, একটি কাটা হয়েছিল, একটি পোড়ানো হয়েছিল। কুরতুবী প্রথমে বলেন, রাসূল ﷺ এর আদেশ দিয়েছিলেন। পরে লেখেন, তা হয়েছিল তাঁর সম্মতিতে অথবা তাঁর আদেশে। সম্ভাব্য উদ্দেশ্যও বলেন দুটি: অবরুদ্ধদের দুর্বল করা, অথবা জায়গা ফাঁকা করা। তাবারী, বাগাভী ও ইবন কাসীর আদেশের কথাই বলেন। ইবন কাসীরের ভাষায় উদ্দেশ্য ছিল তাদের হেয় করা আর অন্তরে ভয় ঢোকানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Answers About Linah",
+          "bn": "লীনা নিয়ে দশটি মত"
+        },
+        "p": [
+          {
+            "en": "The verse does not use the common word for a palm, nakhla, but linah, and its meaning is disputed. At-Tabari lists four views. 'Ikrima, Yazid ibn Ruman, Qatada and az-Zuhri say it is every palm except the 'ajwa. Mujahid, 'Amr ibn Maymun and Ibn Zayd say it is any palm, and Ibn Zayd adds, 'ajwa or otherwise. A report from Ibn 'Abbas calls it one kind of palm. Sufyan says it means their choice palms. At-Tabari himself prefers the first: a palm of any kind, so long as it is not 'ajwa.",
+            "bn": "খেজুর গাছের পরিচিত শব্দ নাখলা। আয়াতে সেটি আসেনি, এসেছে লীনা, আর এর অর্থ নিয়ে মতভেদ আছে। তাবারী চারটি মত আনেন। ইকরিমা, ইয়াযীদ ইবন রূমান, কাতাদা ও যুহরী বলেন, আজওয়া ছাড়া সব খেজুর গাছই লীনা। মুজাহিদ, আমর ইবন মাইমূন ও ইবন যায়দ বলেন, যেকোনো খেজুর গাছ। ইবন যায়দ যোগ করেন, আজওয়া হোক বা অন্য কিছু। ইবন আব্বাস (রাঃ)-এর এক বর্ণনায় এটি খেজুর গাছের একটি জাত। সুফিয়ান বলেন, তাদের সেরা খেজুর গাছ। তাবারী নিজে প্রথম মতটিই বেছে নেন: যেকোনো জাতের খেজুর গাছ, যদি তা আজওয়া না হয়।"
+          },
+          {
+            "en": "Al-Qurtubi counts ten views and carries the word further. Abu 'Ubayda leaves out the barni as well as the 'ajwa. Ja'far ibn Muhammad says the reverse of the first view: linah is the 'ajwa alone. Others say a palm close to the ground, or a young shoot, softer than a grown palm, or all trees, since life makes them supple. Al-Asma'i says it is the daqal. The name of Ibn 'Abbas stands behind several of these, through different reports: in at-Tabari the palm other than 'ajwa, in al-Qurtubi all palms.",
+            "bn": "কুরতুবী গুনে দেখান দশটি মত, আর শব্দটি তাঁর তালিকায় আরও ছড়িয়ে যায়। আবু উবাইদা আজওয়ার সঙ্গে বারনীকেও বাদ দেন। জাফর ইবন মুহাম্মাদ বলেন প্রথম মতের ঠিক উল্টো: লীনা মানে কেবল আজওয়া। কেউ বলেন মাটির কাছাকাছি খেজুর গাছ। কেউ বলেন চারাগাছ, যা বড় গাছের চেয়ে নরম। কেউ বলেন সব গাছই, কারণ প্রাণ থাকায় তা নমনীয়। আসমাঈর মতে এটি দাকাল। ইবন আব্বাস (রাঃ)-এর নাম আলাদা আলাদা বর্ণনায় একাধিক মতের সঙ্গে এসেছে: তাবারীতে আজওয়া ছাড়া খেজুর গাছ, কুরতুবীতে সব খেজুর গাছ।"
+          },
+          {
+            "en": "Two roots are offered. In the first, linah comes from lawn, a colour or kind, the w turning to y after the i before it; al-Akhfash insists on this and rejects the other. Al-Mahdawi records both, the second being lana, to be soft. Ibn al-'Arabi sides with az-Zuhri and Malik, who except the 'ajwa, because they knew their own town and its trees best and the derivation supports them. As-Sa'di judges it soundest that the name covers all palms. The verse's point does not wait on the answer.",
+            "bn": "শব্দটির মূল নিয়েও দুটি কথা আছে। প্রথমটিতে লীনা এসেছে লাওন থেকে, মানে রং বা জাত। আগের ই-ধ্বনির কারণে ওয়াও বদলে ইয়া হয়েছে। আখফাশ এটাই জোর দিয়ে বলেন, অন্যটি মানেন না। মাহদাবী দুটোই আনেন, দ্বিতীয়টি লানা, মানে নরম হওয়া। ইবনুল আরাবী যুহরী ও মালিকের পক্ষে, যাঁরা আজওয়াকে বাদ রাখেন। তাঁর যুক্তি, নিজেদের শহর আর তার গাছপালা তাঁরাই ভালো চিনতেন, শব্দের মূলও তাঁদের পক্ষে। সা'দীর কাছে সবচেয়ে সঠিক হলো, নামটি সব খেজুর গাছকেই বোঝায়। আয়াতের মূল কথা অবশ্য এ উত্তরের অপেক্ষায় থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dearer Than a Servant",
+          "bn": "সেবকের চেয়েও প্রিয় গাছ"
+        },
+        "p": [
+          {
+            "en": "Why would a few trees matter so much? Al-Baghawi passes on Muqatil's description. Linah, he says, was a palm whose dates were deep yellow, so clear that the stone showed from outside, and so soft that the tooth sank in. They were among their finest dates and the ones they liked most. One such palm cost as much as a servant, and was dearer to them. When they saw the trees being cut, it was hard on them.",
+            "bn": "কয়েকটা গাছে এত কী আসে যায়? বাগাভী মুকাতিলের একটি বিবরণ আনেন। তাঁর মতে লীনা এমন খেজুর গাছ, যার ফল গাঢ় হলুদ। এত স্বচ্ছ যে বাইরে থেকে আঁটি দেখা যায়, এত নরম যে দাঁত বসে যায়। তাদের সেরা খেজুরগুলোর একটি ছিল এটি, পছন্দেরও শীর্ষে। এমন একটি গাছের দাম ছিল একজন সেবকের দামের সমান, আর তাদের কাছে গাছটি ছিল সেবকের চেয়েও প্রিয়। সেই গাছ কাটা পড়তে দেখে তাদের খুব কষ্ট হয়েছিল।"
+          },
+          {
+            "en": "As-Sa'di looks at the same trees as a matter of strength. The palms, he writes, were the substance of their power, and their being unable to save them made their complete helplessness known. This sits close to what 59:2 says about walls: there the fortresses they counted on did not hold; here the orchard was not saved.",
+            "bn": "সা'দী গাছগুলোকে দেখেন শক্তির দিক থেকে। তিনি লেখেন, খেজুর গাছই ছিল তাদের শক্তির মূল উপাদান। সেগুলো বাঁচাতে না পারায় তাদের পুরো অসহায়ত্ব প্রকাশ হয়ে পড়ে। ৫৯:২ আয়াতে দেয়াল নিয়ে যা বলা হয়েছে, এ কথা তার খুব কাছাকাছি। সেখানে ভরসা ছিল দুর্গের উপর, দুর্গ টেকেনি। এখানে খেজুর বাগান, তাও রক্ষা পায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Charge Called From the Walls",
+          "bn": "দুর্গ থেকে ছোড়া অভিযোগ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives two accounts of why the verse came. The first is from Yazid ibn Ruman, through Ibn Ishaq. When the palms were cut and burned, the besieged called out to the Prophet ﷺ that he used to forbid corruption and blame whoever did it; what then of cutting palms and burning them? Ibn Kathir relates the same from Yazid, Qatada and Muqatil ibn Hayyan. In al-Qurtubi's telling they ask whether he had found, in what Allah sent down to him, leave for corruption in the land.",
+            "bn": "আয়াতটি কেন নাযিল হলো, তাবারী তার দুটি বিবরণ দেন। প্রথমটি ইবন ইসহাকের মাধ্যমে ইয়াযীদ ইবন রূমানের। গাছ কাটা ও পোড়ানো শুরু হলে অবরুদ্ধরা নবী ﷺ-কে ডেকে বলল, আপনি তো ফাসাদ করতে নিষেধ করতেন, যে করত তাকে দোষ দিতেন। তাহলে খেজুর গাছ কাটা আর পোড়ানো কেন? ইবন কাসীর একই কথা আনেন ইয়াযীদ, কাতাদা ও মুকাতিল ইবন হাইয়ান থেকে। কুরতুবীর বর্ণনায় তারা জানতে চায়, আল্লাহ যা নাযিল করেছেন তাতে তিনি কি জমিনে ফাসাদের অনুমতি পেয়েছেন?"
+          },
+          {
+            "en": "The commentaries read here do not bring in 2:205 at this point; setting it beside the charge is this article's own observation. There a man is condemned for striving to destroy crops and living things, and the verse ends: Allah does not love corruption. So the charge leaned on a principle the Qur'an itself holds, and the reply does not call spoiling orchards a small matter. At-Tabari's words are that it was by Allah's command, and it was not corruption. In Qatada's report the taunt itself is, did Allah permit you corruption? The verse answers with the same word, permission.",
+            "bn": "এখানে পড়া তাফসীরগুলো এ জায়গায় ২:২০৫ আয়াতের কথা তোলে না। অভিযোগটির পাশে আয়াতটি রাখা এ লেখার নিজের পর্যবেক্ষণ। সেখানে এক লোকের নিন্দা করা হয়েছে, সে শস্য আর প্রাণ ধ্বংস করতে ছোটে। আয়াতটি শেষ হয় এভাবে: আল্লাহ ফাসাদ পছন্দ করেন না। অর্থাৎ অভিযোগটি যে নীতির উপর ভর করেছিল, কুরআন নিজেই তা মানে। জবাবেও বাগান নষ্ট করাকে মামুলি ব্যাপার বলা হয়নি। তাবারীর কথায়, তা ছিল আল্লাহর আদেশে, আর তা ফাসাদ ছিল না। কাতাদার বর্ণনায় খোঁচাটাই ছিল এ রকম: আল্লাহ কি তোমাদের ফাসাদের অনুমতি দিয়েছেন? আয়াতও জবাব দেয় সেই একই শব্দে, অনুমতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some Cut, Some Held Back",
+          "bn": "কেউ কাটলেন, কেউ থামলেন"
+        },
+        "p": [
+          {
+            "en": "The second account looks inside the Muslim camp. Qatada says that some cut the palms that day while others held back, disliking that it should be corruption. Mujahid says some of the Emigrants forbade others to cut, saying these were only spoils that would come to the Muslims. Al-Baghawi and al-Qurtubi give both voices. Some said, do not cut, for it is from what Allah has returned to us; others said, rather, let us anger them by cutting. The verb in the first saying, afa'a, also opens 59:6.",
+            "bn": "দ্বিতীয় বিবরণটি তাকায় মুসলিমদের নিজেদের ভেতরে। কাতাদা বলেন, সেদিন মুসলিমদের কেউ গাছ কাটলেন, আর কেউ হাত গুটিয়ে রাখলেন, কারণ কাজটা ফাসাদ হয়ে যাক, তা তাঁরা চাননি। মুজাহিদ বলেন, মুহাজিরদের কেউ কেউ অন্যদের কাটতে মানা করলেন। তাঁদের কথা, এ তো মুসলিমদেরই গনীমত হবে। বাগাভী ও কুরতুবী দুই পক্ষের কথাই আনেন। এক পক্ষ বলল, কেটো না, এ তো আল্লাহ আমাদের যা ফিরিয়ে দিয়েছেন তারই অংশ। অন্য পক্ষ বলল, বরং কেটে ওদের জ্বালা ধরাই। প্রথম কথাটির ক্রিয়া আফাআ, ৫৯:৬ আয়াতের শুরুতেও আছে সেটিই।"
+          },
+          {
+            "en": "Notice that those who held back did so for different reasons: some feared it would be corruption, others did not want to lose what would come to the Muslims. Ma'arif al-Qur'an says that it was those who had cut who later felt guilty and asked the Messenger ﷺ whether they had sinned. At-Tirmidhi (3303) has a report from Ibn 'Abbas on the Muslims' questions about their cutting and their leaving; he grades it hasan gharib and notes that some relate it without Ibn 'Abbas, so it is only mentioned here.",
+            "bn": "খেয়াল করুন, যাঁরা থেমেছিলেন তাঁদের কারণও এক ছিল না। কারও ভয় ছিল কাজটা ফাসাদ হয়ে যাবে, কেউ চাননি মুসলিমদের হাতে আসতে যাওয়া সম্পদ নষ্ট হোক। মাআরিফুল কুরআন বলে, যাঁরা কেটেছিলেন তাঁরাই পরে অপরাধবোধে ভুগলেন আর রাসূল ﷺ-কে জিজ্ঞেস করলেন তাঁদের গুনাহ হয়েছে কি না। কাটা আর রেখে দেওয়া নিয়ে মুসলিমদের প্রশ্নের একটি বর্ণনা ইবন আব্বাস (রাঃ) থেকে তিরমিযীতে (৩৩০৩) আছে। তিনি একে হাসান গরীব বলেছেন এবং জানিয়েছেন, কেউ কেউ তা ইবন আব্বাসের নাম ছাড়াই বর্ণনা করেন। তাই এখানে শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Permission Over Two Acts",
+          "bn": "দুই কাজের উপর এক অনুমতি"
+        },
+        "p": [
+          {
+            "en": "Fa-bi-idhni Allah. At-Tabari: by Allah's command you cut what you cut and left what you left. Al-Qurtubi also glosses idhn as command, and al-Muyassar says permission and command. Ibn Kathir spreads the word wider: all of it, the cut and the left, was by Allah's permission, His will, His power and His pleasure. Mujahid states the effect on the two groups. The Qur'an came confirming those who had forbidden the cutting and clearing those who had cut of sin. On his telling, neither group is left with blame.",
+            "bn": "ফাবিইযনিল্লাহ। তাবারী বলেন, তোমরা যা কেটেছ আর যা রেখেছ, আল্লাহর আদেশেই কেটেছ আর রেখেছ। কুরতুবীও ইযন শব্দের অর্থ করেন আদেশ, আর মুয়াসসার বলে অনুমতি ও আদেশ। ইবন কাসীর শব্দটিকে আরও ছড়িয়ে দেন: কাটা আর রেখে দেওয়া, সবই আল্লাহর অনুমতি, ইচ্ছা, কুদরত ও সন্তুষ্টিতে। দুই দলের জন্য এর ফল কী, মুজাহিদ তা বলে দেন। যাঁরা কাটতে মানা করেছিলেন, কুরআন তাঁদের কথাকে সত্য বলল। আর যাঁরা কেটেছিলেন, তাঁদের গুনাহ থেকে মুক্ত জানাল। তাঁর বর্ণনায় কোনো দলের উপরই দোষ থাকে না।"
+          },
+          {
+            "en": "Where had the permission come from? Ma'arif al-Qur'an observes that neither act had been an explicit command of Allah, though other reports mention an order from the Prophet ﷺ. At most, it says, they may have asked the Prophet's ﷺ leave, and the Qur'an then calls his permission Allah's permission. It takes this as a sign of the authority Allah gave His Messenger ﷺ, and points ahead to 59:7, where the believers are told to take what he gives them. That clause is taken up in the reflection on 59:7.",
+            "bn": "অনুমতিটা এল কোথা থেকে? মাআরিফুল কুরআন লক্ষ করে, দুই কাজের কোনোটিই আল্লাহর স্পষ্ট আদেশ হিসেবে আগে আসেনি, যদিও উপরে দেখা অন্য বর্ণনায় নবী ﷺ-এর আদেশের কথা আছে। বড়জোর তাঁরা নবী ﷺ-এর অনুমতি নিয়ে থাকতে পারেন, আর কুরআন তাঁর সেই অনুমতিকেই বলছে আল্লাহর অনুমতি। আল্লাহ তাঁর রাসূলকে ﷺ যে কর্তৃত্ব দিয়েছেন, কিতাবটি একে তারই নিদর্শন ধরে। সঙ্গে ইশারা করে সামনের ৫৯:৭ আয়াতের দিকে, যেখানে মুমিনদের বলা হয়েছে রাসূল যা দেন তা নিতে। ওই কথাটি নিয়ে আলোচনা আছে ৫৯:৭ আয়াতে।"
+          },
+          {
+            "en": "Scholars also asked what the verse says about honest disagreement. Al-Qurtubi reports al-Mawardi finding in it evidence that everyone who strives to reach a ruling is right, and al-Kiya at-Tabari saying so too, though he adds that they took the ruling from the Prophet's ﷺ silence on seeing it. Ibn al-'Arabi calls that inference void: there is no independent reasoning while the Messenger ﷺ is present. Ma'arif words it differently: where qualified people differ, neither side is counted sinful. No side is taken here.",
+            "bn": "সৎ মতভেদ নিয়ে আয়াতটি কী বলে, আলিমরা সে প্রশ্নও তুলেছেন। কুরতুবী জানান, মাওয়ার্দী এতে প্রমাণ দেখেন যে প্রত্যেক মুজতাহিদই সঠিক। আলকিয়া তাবারীও তা বলেন, তবে যোগ করেন, নবী ﷺ দেখে চুপ থেকেছিলেন, আর তাঁরা বিধানটা নিয়েছিলেন সেই সম্মতি থেকেই। ইবনুল আরাবীর মতে এ সিদ্ধান্ত বাতিল, কারণ রাসূল ﷺ উপস্থিত থাকতে ইজতিহাদ চলে না। মাআরিফুল কুরআন বলে অন্যভাবে: যোগ্য লোকেরা ভিন্ন মত দিলে কোনো পক্ষই গুনাহগার নয়। এখানে কোনো পক্ষ নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Named for Conduct, Not Descent",
+          "bn": "নামটা কাজের, বংশের নয়"
+        },
+        "p": [
+          {
+            "en": "The verse adds a purpose: wa li-yukhziya al-fasiqin, and so that He might disgrace the defiant. At-Tabari explains the verb as bringing low, and the people as those who go out from obedience to Allah and oppose His command and His prohibition; he says they are Banu an-Nadir. Yazid ibn Ruman puts the two halves together: by Allah's command it was cut, and it was not corruption but a retribution from Allah. As-Sa'di ties the disgrace to this world, in the loss they could not prevent.",
+            "bn": "আয়াত এবার একটা উদ্দেশ্য যোগ করে: ওয়া লিইউখযিয়াল ফাসিকীন, আর যাতে তিনি ফাসিকদের লাঞ্ছিত করেন। তাবারী ক্রিয়াটির অর্থ করেন হীন করা। ফাসিক তাঁর ব্যাখ্যায় তারা, যারা আল্লাহর আনুগত্য থেকে বেরিয়ে যায়, তাঁর আদেশ ও নিষেধের বিরোধিতা করে। তিনি বলেন, এখানে তারা বনু নাযীর। ইয়াযীদ ইবন রূমান দুই অংশ জুড়ে দেন: গাছ কাটা হয়েছিল আল্লাহর আদেশে, আর তা ফাসাদ ছিল না, ছিল আল্লাহর পক্ষ থেকে শাস্তি। সা'দী লাঞ্ছনাটিকে যুক্ত করেন এ দুনিয়ার সঙ্গে, যে ক্ষতি তারা ঠেকাতে পারেনি তার মধ্যে।"
+          },
+          {
+            "en": "The word chosen describes conduct. Fisq is a going out, and at-Tabari's gloss says what was gone out from: obedience. The sentence does not name a people or a descent. In 59:19 the same word is given to those who forgot Allah, and it is the believers who are warned not to become like them.",
+            "bn": "যে শব্দটি এসেছে, তা আচরণের বিবরণ। ফিসক মানে বেরিয়ে যাওয়া। কী থেকে বেরিয়ে যাওয়া, তাবারীর ব্যাখ্যা তা বলে দেয়: আনুগত্য থেকে। বাক্যটিতে কোনো জাতি বা বংশের নাম নেই। এ সূরাতেই পরে ৫৯:১৯ আয়াতে একই শব্দ এসেছে তাদের জন্য, যারা আল্লাহকে ভুলে গিয়েছিল। সেখানে সতর্ক করা হচ্ছে মুমিনদেরই, তারা যেন ওদের মতো না হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Siege, Not a Charter",
+          "bn": "এক অবরোধের কথা, ঢালাও ছাড়পত্র নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of one siege, of one tribe in Madinah, under the Messenger's ﷺ own eyes, and of a handful of trees as the reports count them. It licenses nothing against Jews as a people, or against any living person or community. Nor does this page draw from it any rule about destroying trees, crops or property in war. This act was cleared by revelation, and no one today can claim a verse sent down to clear his own.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে একটি অবরোধের কথা, মদীনার একটি গোত্রের কথা, যা ঘটেছিল স্বয়ং রাসূল ﷺ-এর চোখের সামনে। বর্ণনার হিসাবে গাছও হাতে গোনা কয়েকটি। ইহুদি জাতি কিংবা আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। যুদ্ধে গাছ, ফসল বা সম্পদ নষ্ট করার কোনো বিধানও এ লেখা এখান থেকে টানছে না। কাজটি যে ফাসাদ ছিল না, সে ঘোষণা এসেছিল ওহীতে। নিজের কাজকে নির্দোষ বলতে আয়াত নেমেছে, আজ কেউ এমন দাবি করতে পারে না।"
+          },
+          {
+            "en": "On that wider question the jurists differed, and the books read here show it. At-Tirmidhi adds a note after his version of Ibn 'Umar's report (1552), paraphrased here from the Arabic: some scholars saw no harm in cutting trees and pulling down forts, while others disliked it, and that is al-Awza'i's view. He also gives the views of ash-Shafi'i, Ahmad and Ishaq. Al-Qurtubi reports two positions from the books of Malik's school, and Ma'arif those of Abu Hanifa and Ibn al-Humam, who restricts it. That is reported, not settled, here; it belongs to qualified scholars.",
+            "bn": "বড় প্রশ্নটিতে ফকীহরা একমত নন, এখানে পড়া কিতাবগুলোতেই তা দেখা যায়। তিরমিযী ইবন উমর (রাঃ)-এর বর্ণনাটির নিজস্ব পাঠ (১৫৫২) আনার পর একটি মন্তব্য যোগ করেন। আরবি থেকে তার সারকথা আমাদের ভাষায় এই: কিছু আলিম গাছ কাটা ও দুর্গ ভাঙায় দোষ দেখেননি, আর কেউ কেউ তা অপছন্দ করেছেন, আওযাঈর মতও তা-ই। শাফিঈ, আহমাদ ও ইসহাকের মতও জানান। কুরতুবী মালিকের মাযহাবের কিতাব থেকে দুটি মত আনেন। মাআরিফুল কুরআন আনে আবু হানীফার মত, আর ইবনুল হুমামের মত, যিনি একে শর্তে বেঁধে দেন। মতভেদটা এখানে শুধু জানানো হলো, মীমাংসা করা হলো না। সে কাজ যোগ্য আলিমদের।"
+          },
+          {
+            "en": "What a reader can carry is smaller and nearer. Two groups of believers stood before the same trees and could not agree. Each had a reason, and by these reports neither was at ease: some feared doing wrong, and some asked afterwards whether they had. Revelation named what each had done and gave both one answer. No verse will come for our disputes. But we can borrow the unease, asking whether Allah permits what we are about to do, and the restraint, not calling a sincere believer sinful for leaving standing what we cut down.",
+            "bn": "পাঠক যা সঙ্গে নিতে পারেন, তা আরও ছোট, আরও কাছের। একই গাছের সামনে দাঁড়িয়ে মুমিনদের দুই দল একমত হতে পারেননি। প্রত্যেকের কারণ ছিল। এসব বর্ণনায় কেউই নিশ্চিন্ত ছিলেন না। কেউ ভয় পেয়েছেন অন্যায় হয়ে যাবে বলে, কেউ পরে জানতে চেয়েছেন অন্যায় হয়ে গেল কি না। ওহী দুই দলের কাজেরই নাম নিল, আর দুটোরই জবাব দিল এক। আমাদের মতবিরোধে কোনো আয়াত নামবে না। তবু সেই অস্বস্তিটা আমরা ধার নিতে পারি: যা করতে যাচ্ছি, আল্লাহ কি তার অনুমতি দেন? আর নিতে পারি সেই সংযম: আমি যা কেটেছি, কোনো আন্তরিক মুমিন তা দাঁড় করিয়ে রাখলে তাকে গুনাহগার না বলা।"
+          }
+        ]
+      }
+    ]
+  },
   "59:6": {
     "sections": [
       {

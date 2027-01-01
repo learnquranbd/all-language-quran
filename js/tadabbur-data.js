@@ -72003,6 +72003,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah for what you need and work for it, ask Him to keep you within His limits when it comes, and never explain another person's need to them; help with it.",
     "lessonBn": "যা দরকার আল্লাহর কাছে চান, তার জন্য খাটুন, আর পেলে যেন তাঁর সীমার ভেতরে থাকতে পারেন সেই দোয়াও করুন। অন্যের অভাবের ব্যাখ্যা তাকে শোনাতে যাবেন না, পাশে দাঁড়ান।"
+  },
+  "59:5": {
+    "reflectionEn": "During one siege, some palm trees were cut down and others were left standing on their roots. The verse names both in a single sentence and gives both the same ending: it was by Allah's permission. Two opposite acts, and neither is blamed. The words belong to that one event; they give me no leave to spoil what grows, or to think ill of any people living today. What they do give me is a way to look at difference. Someone who also loves Allah has weighed the same matter and done the other thing. Do I need them to be wrong before I can be at peace? Or can I ask whether what I did, and what I held back from, stayed within what Allah allows?",
+    "reflectionBn": "এক অবরোধের সময় কিছু খেজুর গাছ কাটা পড়ল, কিছু রয়ে গেল নিজের শিকড়ের উপর দাঁড়িয়ে। আয়াত দুটোর কথাই বলে এক বাক্যে, আর দুটোরই শেষ কথা এক: তা ছিল আল্লাহর অনুমতিতে। কাজ দুটি উল্টো, তবু কাউকেই দোষ দেওয়া হলো না। কথাগুলো সেই একটি ঘটনার। গাছপালা নষ্ট করার কিংবা আজকের কোনো জাতিকে খারাপ ভাবার অনুমতি আমি এখান থেকে পাই না। যা পাই, তা হলো মতের অমিলকে দেখার একটা চোখ। আল্লাহকে ভালোবাসে এমন আরেকজন একই বিষয় ভেবে দেখেছে, তারপর করেছে উল্টোটা। সে ভুল প্রমাণিত না হলে কি আমার মনে শান্তি আসে না? নাকি আমি নিজেকে জিজ্ঞেস করতে পারি, আমি যা করেছি আর যা থেকে হাত গুটিয়েছি, তা আল্লাহর অনুমতির ভেতরে ছিল তো?",
+    "pointsEn": [
+      "Whose different choice, made in good faith, have I been treating as a fault?",
+      "Before I act on something that affects others, do I ask whether Allah allows it, or only whether it will work?",
+      "When someone accuses me of doing harm, do I stop to examine what I did before I defend it?",
+      "What have I left undone for a good reason, and can I be at peace with it without blaming those who did it?",
+      "What do I own that I lean on so heavily that losing it would leave me helpless?"
+    ],
+    "pointsBn": [
+      "কার ভিন্ন সিদ্ধান্তকে আমি দোষ ধরে বসে আছি, অথচ সে তা নিয়েছিল সৎ নিয়তে?",
+      "অন্যের উপর প্রভাব পড়ে এমন কাজে নামার আগে আমি কি ভাবি আল্লাহ এর অনুমতি দেন কি না, নাকি শুধু দেখি কাজটা হাসিল হবে কি না?",
+      "কেউ যখন বলে আমি ক্ষতি করেছি, সাফাই গাওয়ার আগে আমি কি একবার থেমে নিজের কাজটা যাচাই করি?",
+      "ভালো কারণে কোন কাজটা আমি করিনি? যারা করেছে তাদের দোষ না দিয়ে আমি কি তা নিয়ে শান্ত থাকতে পারি?",
+      "আমার কোন সম্পদের উপর ভরসা এত বেশি যে সেটা হারালে নিজেকে একেবারে অসহায় মনে হবে?"
+    ],
+    "lessonEn": "Ask first whether an act is within what Allah permits, and do not count it a sin when a sincere believer, within that same permission, chooses differently from you.",
+    "lessonBn": "কাজটা আল্লাহর অনুমতির ভেতরে কি না, আগে সেটা দেখুন। আর সেই অনুমতির ভেতরে থেকে কোনো আন্তরিক মুমিন আপনার চেয়ে ভিন্ন পথ নিলে তাকে গুনাহগার ভাববেন না।"
   }
 };
 
