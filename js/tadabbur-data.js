@@ -74523,6 +74523,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A lie told to escape the truth lands on the one who tells it, so be honest with Allah and with yourself while honesty can still change something.",
     "lessonBn": "সত্য এড়াতে যে মিথ্যা বলা হয়, তা এসে পড়ে যে বলে তারই উপর। তাই আল্লাহর কাছে আর নিজের কাছে সৎ হোন এখনই, যখন সততা কিছু বদলাতে পারে।"
+  },
+  "30:53": {
+    "reflectionEn": "A person whose eyes have never seen light can find the way to Allah, and a person with perfect eyes can walk past it every day. So the blind in this verse are not people whose eyes do not work. They are people who were shown the road and would not look. Even the Prophet ﷺ is told that he cannot pull such a heart off its wrong road; that belongs to Allah. Then comes the other half: those who truly hear are those who believe in His signs, and their hearing does not stop at the ear. It ends in giving way to Him. I have heard so many verses. Which of them has changed what I did next, and which did I only admire?",
+    "reflectionBn": "যে চোখ কোনোদিন আলো দেখেনি, সেই মানুষও আল্লাহর পথ খুঁজে পেতে পারেন। আবার নিখুঁত দৃষ্টির মানুষও প্রতিদিন সেই পথের পাশ দিয়ে হেঁটে চলে যেতে পারে। তাই এ আয়াতের অন্ধ মানে দৃষ্টিহীন মানুষ নন। এরা তারা, যাদের পথ দেখানো হয়েছিল, কিন্তু তারা তাকাতে চায়নি। স্বয়ং নবী ﷺ-কেও বলা হচ্ছে, এমন অন্তরকে ভুল পথ থেকে টেনে আনা তাঁর হাতে নেই, সে ক্ষমতা আল্লাহর। এরপর আসে আয়াতের বাকি অর্ধেক। সত্যিকারের শোনা তারাই শোনে, যারা তাঁর নিদর্শনে ঈমান রাখে। তাদের শোনা কানে এসে থেমে যায় না, গিয়ে পৌঁছায় আল্লাহর সামনে নত হওয়ায়। কত আয়াতই তো শুনলাম। তার কোনটি আমার পরের কাজটা বদলে দিয়েছে, আর কোনটি শুধু ভালো লেগেই রয়ে গেছে?",
+    "pointsEn": [
+      "What have I been shown clearly, more than once, and still walked past as if I had not seen it?",
+      "After the last verse that moved me, what did I actually do differently that day?",
+      "Is there a command of Allah I decided not to hear before anyone had finished reading it to me?",
+      "Whom am I trying to drag to the truth, when my part is to show the way kindly and pray for them?",
+      "Do I ever treat a person's disability as if it said something about their heart or their worth?"
+    ],
+    "pointsBn": [
+      "কোন জিনিস আমাকে একাধিকবার স্পষ্ট করে দেখানো হয়েছে, তবু আমি না দেখার ভান করে পাশ কাটিয়ে গেছি?",
+      "শেষ যে আয়াতটি আমার মন ছুঁয়েছিল, সেদিন তার কারণে আমি আসলে কোন কাজটা অন্যভাবে করেছি?",
+      "আল্লাহর এমন কোনো হুকুম কি আছে, যা পড়ে শোনানো শেষ হওয়ার আগেই আমি না শোনার সিদ্ধান্ত নিয়ে ফেলেছি?",
+      "কাকে আমি জোর করে সত্যের দিকে টানছি, অথচ আমার কাজ ছিল মমতা নিয়ে পথটা দেখানো আর তার জন্য দোয়া করা?",
+      "কারও শারীরিক অক্ষমতা দেখে আমি কি কখনো তার অন্তর বা মর্যাদা নিয়ে কিছু ধরে নিই?"
+    ],
+    "lessonEn": "Show the way and leave the guiding to Allah; and come to His words ready to obey, because the hearing that counts is the kind that ends in doing.",
+    "lessonBn": "পথটা দেখিয়ে দিন, হেদায়েত ছেড়ে দিন আল্লাহর হাতে। আর তাঁর কথার কাছে আসুন মানার প্রস্তুতি নিয়ে, কারণ যে শোনা আমলে গিয়ে পৌঁছায়, দাম সেই শোনারই।"
   }
 };
 

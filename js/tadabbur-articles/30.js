@@ -4919,6 +4919,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "30:53": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Third Likeness",
+          "bn": "তৃতীয় উপমা"
+        },
+        "p": [
+          {
+            "en": "Wa ma anta bi-hadi-l-'umyi 'an dalalatihim: and you cannot guide the blind away from their error. The verse before it told the Prophet ﷺ that he cannot make the dead hear, nor the deaf who turn their backs. This verse adds a third likeness, the blind, and then does something 30:52 did not do. It names someone who does hear. In tusmi'u illa man yu'minu bi-ayatina fa-hum muslimun: you make none hear except those who believe in Our signs, and so they submit.",
+            "bn": "ওয়া মা আনতা বিহাদিল উমই আন দালালাতিহিম: আর তুমি অন্ধদের তাদের পথভ্রষ্টতা থেকে ফিরিয়ে আনতে পারো না। আগের আয়াত নবী ﷺ-কে জানিয়েছিল, মৃতকে তিনি শোনাতে পারবেন না, পিঠ ফিরিয়ে চলে যাওয়া বধিরকেও না। এ আয়াত যোগ করে তৃতীয় উপমা, অন্ধ। তারপর এমন কিছু বলে, যা ৩০:৫২ বলেনি: কে শোনে, তার পরিচয়। ইন তুসমিউ ইল্লা মাই ইউমিনু বিআয়াতিনা ফাহুম মুসলিমূন: তুমি শোনাতে পারো কেবল তাদের, যারা আমার নিদর্শনে ঈমান রাখে, ফলে তারা আত্মসমর্পণকারী।"
+          },
+          {
+            "en": "Ibn Kathir's abridged English, covering the two verses together, joins the likenesses in a single sentence: just as the Prophet ﷺ cannot make the dead hear in their graves, or make his words reach the deaf, so too he cannot guide the blind to the truth. The dead, the deaf and the Companions' discussion of whether the dead hear are treated in the reflection on 30:52. What follows stays with what is new here. Of the verse's fourteen Arabic words, six are about the blind and eight about those who hear.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীরে দুই আয়াতের আলোচনা একসঙ্গে। সেখানে উপমাগুলো এক বাক্যে গাঁথা: নবী ﷺ যেমন কবরের মৃতকে শোনাতে পারেন না, বধিরের কাছে কথা পৌঁছাতে পারেন না, তেমনি অন্ধকেও সত্যের পথ দেখাতে পারেন না। মৃত ও বধিরের কথা, আর মৃতেরা শোনে কি না তা নিয়ে সাহাবীদের আলোচনা আছে ৩০:৫২ আয়াতের লেখায়। এখানে থাকছে এ আয়াতের নতুন কথাটুকু। আয়াতের চৌদ্দটি আরবি শব্দের ছয়টি অন্ধদের নিয়ে, আটটি যারা শোনে তাদের নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not in Your Hand",
+          "bn": "তোমার হাতে নয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari unfolds the first clause as Allah's address to His Prophet ﷺ. You, Muhammad, do not set straight a person whom Allah has blinded to uprightness and to the high road of truth, and has not granted success in reaching right guidance, so as to turn him from the error he is in, and from riding the crooked roads, to the path of right conduct. Then he adds: that is not in your hand, nor is it up to you, and nobody is able to do it except Me, for I have power over everything.",
+            "bn": "প্রথম অংশটি তাবারী খুলে বলেন নবী ﷺ-এর প্রতি আল্লাহর সম্বোধন হিসেবে। হে মুহাম্মাদ, আল্লাহ যাকে সোজা পথ আর সত্যের রাজপথ থেকে অন্ধ করে দিয়েছেন, সঠিক দিশা পাওয়ার তাওফীক যাকে দেননি, তুমি তাকে সোজা করে দিতে পারো না। সে যে ভুলে আছে, যে বাঁকা পথে চলছে, সেখান থেকে তাকে হেদায়েতের পথে ঘুরিয়ে আনা তোমার কাজ নয়। এরপর তিনি যোগ করেন: এটা তোমার হাতে নেই, তোমার উপর ছেড়েও দেওয়া হয়নি। আমি ছাড়া আর কেউ তা পারে না, কারণ সবকিছুর উপর ক্ষমতা আমারই।"
+          },
+          {
+            "en": "As-Sa'di comes at the same clause from the other end. They are not guided, he writes, because they do not accept being made to see, on account of their blindness; there is no receptiveness to it in them. At-Tabari speaks of the success Allah did not grant, as-Sa'di of the readiness that is not there. Neither answers the other, and this reflection leaves the two side by side. What kind of guiding a prophet does do, showing the road and calling to it, is set out in the reflection on 28:56.",
+            "bn": "একই অংশে সা'দী আসেন অন্য দিক থেকে। তিনি লেখেন, তারা পথ পায় না, কারণ নিজেদের অন্ধত্বের দরুন তারা দেখতে পাওয়াটাই গ্রহণ করে না। গ্রহণ করার যোগ্যতা তাদের ভেতরে নেই। তাবারী বলছেন সেই তাওফীকের কথা, যা আল্লাহ দেননি। সা'দী বলছেন সেই প্রস্তুতির কথা, যা তাদের মধ্যে অনুপস্থিত। কেউ কারও জবাব দিচ্ছেন না, এ লেখাও দুটি কথা পাশাপাশিই রাখছে। নবী যে পথ দেখান, অর্থাৎ রাস্তা চিনিয়ে দেওয়া আর সেদিকে ডাকা, তার কথা আছে ২৮:৫৬ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Preposition Is 'An",
+          "bn": "'আন' শব্দটি কেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then stops at a small word. The verse says 'an dalalatihim, away from their error, where a listener might have expected min, from. He explains that the sentence carries the sense he has just described: you do not turn them away from it. The verb of guiding has been given the meaning of turning someone aside, and the preposition follows that meaning. In Arabic, he says, min would also have been correct, with the sense: you do not hold them back from their error.",
+            "bn": "এরপর তাবারী থামেন ছোট্ট একটি শব্দে। আয়াতে আছে আন দালালাতিহিম, তাদের ভ্রষ্টতা থেকে সরিয়ে। শ্রোতা হয়তো এখানে মিন শব্দটি আশা করতেন, যার সাধারণ অর্থ 'থেকে'। তাঁর ব্যাখ্যা, বাক্যটি সেই অর্থই বহন করছে যা তিনি একটু আগে বলেছেন: তুমি তাদের ওখান থেকে ঘুরিয়ে দেওয়ার কেউ নও। পথ দেখানোর ভেতরে ঘুরিয়ে দেওয়ার অর্থ ঢুকেছে, আর অব্যয়টি এসেছে সেই অর্থ ধরে। তিনি বলেন, আরবি ভাষায় মিন হলেও ঠিক হতো। তখন অর্থ দাঁড়াত: তুমি তাদের ভ্রষ্টতা থেকে আটকে রাখার কেউ নও।"
+          },
+          {
+            "en": "He is speaking there about how Arabic works, not reporting another reading of the verse. His point helps the picture. The people described are not standing at a fork, waiting for someone to tell them which way to go. They are already on a road, and at-Tabari has just called it crooked. To guide them would mean turning them round in the middle of it. That is why, in our reading, the verse speaks of their error as a place they would have to be brought away from, and why showing them a map does not do it.",
+            "bn": "এখানে তিনি আরবি ভাষার নিয়মের কথা বলছেন, আয়াতের অন্য কোনো পাঠের কথা নয়। তবে তাঁর কথায় ছবিটা পরিষ্কার হয়। যাদের কথা বলা হচ্ছে, তারা কোনো মোড়ে দাঁড়িয়ে নেই যে কেউ এসে বলে দেবে কোন দিকে যেতে হবে। তারা পথে নেমে গেছে, আর সে পথকে তাবারী একটু আগেই বাঁকা বলেছেন। তাদের হেদায়েত মানে মাঝপথ থেকে ঘুরিয়ে আনা। আমাদের পাঠে তাই আয়াতটি তাদের ভ্রষ্টতাকে এমন এক জায়গা হিসেবে দেখায়, যেখান থেকে তাদের সরিয়ে আনতে হবে। শুধু মানচিত্র হাতে দিলে সে কাজ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Letter Apart From an-Naml",
+          "bn": "আন-নামলের সঙ্গে এক হরফের ফারাক"
+        },
+        "p": [
+          {
+            "en": "Surat an-Naml has the same sentence. Set 27:81 beside 30:53 and the words match from beginning to end; in the written text the difference is a single letter. There bi-hadi is written with its final ya, and here, al-Qurtubi notes, it comes without one. On 27:81 he says what reciters do with that when they stop on the word. All of them stop with the ya in an-Naml and without it in ar-Rum, following the written mushaf, except Ya'qub, who stops with the ya in both places.",
+            "bn": "সূরা আন-নামলেও এই একই বাক্য আছে। ২৭:৮১ আর ৩০:৫৩ পাশাপাশি রাখলে শুরু থেকে শেষ পর্যন্ত শব্দগুলো মিলে যায়, লেখায় ফারাক কেবল একটি হরফের। ওখানে বিহাদী শব্দের শেষে ইয়া লেখা আছে। এখানে শব্দটি এসেছে ইয়া ছাড়া, কুরতুবী তা লক্ষ করেন। শব্দটিতে থামলে কারীরা কী করেন, তা তিনি বলেছেন ২৭:৮১ আয়াতে। মুসহাফের লেখা অনুসরণ করে সবাই আন-নামলে থামেন ইয়াসহ, আর আর-রূমে ইয়া ছাড়া। ব্যতিক্রম ইয়াকুব, তিনি দুই জায়গাতেই ইয়াসহ থামেন।"
+          },
+          {
+            "en": "There is also a second reading, and al-Baghawi says it applies in both surahs. Hamza reads tahdi-l-'umya, with a verb: you do not guide the blind. The others read bi-hadi-l-'umyi, with a noun: you are not a guide of the blind. At-Tabari, on 27:81, gives the sense of the verb form as: you do not guide them, but Allah guides them if He wills. He judges the two close in meaning and both well known among the reciters of the great cities, so that whoever recites either is right.",
+            "bn": "আরেকটি কিরাআতও আছে, আর বাগাভী বলেন তা দুই সূরাতেই প্রযোজ্য। হামযা পড়েন তাহদিল উমইয়া, ক্রিয়াপদ দিয়ে: তুমি অন্ধদের পথ দেখাও না। অন্যরা পড়েন বিহাদিল উমই, বিশেষ্য দিয়ে: তুমি অন্ধদের পথপ্রদর্শক নও। ২৭:৮১ আয়াতে তাবারী ক্রিয়াপদের পাঠটির অর্থ বলেন এভাবে: তুমি তাদের হেদায়েত দাও না, আল্লাহ চাইলে তিনিই দেন। তাঁর বিচারে দুটি পাঠ অর্থে কাছাকাছি, আর বড় বড় শহরের কারীদের মধ্যে দুটিই সুপরিচিত। যে যেটিই পড়ুক, সে ঠিক পড়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "People Who Could See Him",
+          "bn": "যারা তাঁকে দেখতে পেত"
+        },
+        "p": [
+          {
+            "en": "Who are the blind? Al-Baghawi leaves 30:53 without comment, but on 27:81 he writes: you are not a guide for a person whom Allah has blinded to guidance, and whose heart He has blinded to faith. On 10:43, where the Prophet ﷺ is asked whether he could guide the blind, he says it in three words: He means blindness of the heart. That verse opens with people who look at the Prophet ﷺ, and al-Baghawi says they look with their outward eyes. The eyes work. The reflection on 22:46 follows this thought further.",
+            "bn": "এই অন্ধ কারা? ৩০:৫৩ আয়াতে বাগাভী কোনো মন্তব্য করেননি। তবে ২৭:৮১ আয়াতে তিনি লেখেন, আল্লাহ যাকে হেদায়েত থেকে অন্ধ করেছেন, যার অন্তরকে ঈমান থেকে অন্ধ করেছেন, তুমি তার পথপ্রদর্শক নও। ১০:৪৩ আয়াতে নবী ﷺ-কে প্রশ্ন করা হয়, তিনি কি অন্ধদের পথ দেখাতে পারবেন? সেখানে বাগাভী তিনটি শব্দে বলে দেন, উদ্দেশ্য অন্তরের অন্ধত্ব। সে আয়াত শুরুই হয় এমন লোকদের দিয়ে, যারা নবী ﷺ-এর দিকে তাকিয়ে থাকে। বাগাভী বলেন, তারা তাকায় বাইরের চোখ দিয়ে। চোখ তাদের ঠিকই আছে। ২২:৪৬ আয়াতের লেখায় এ কথাটি আরও এগিয়েছে।"
+          },
+          {
+            "en": "What were they looking at? At-Tabari, on 10:43, says they saw the signs and proofs of his prophethood. As-Sa'di draws a lesson from it: to look at the state of the Prophet ﷺ, his guidance, his character, his deeds and what he called to, is among the greatest proofs of his truthfulness, and is enough for a person of insight without any other. So the blindness in these verses is not a lack of light or of something to see. The clearest sight was in front of them, and it did them no good.",
+            "bn": "তারা কী দেখছিল? ১০:৪৩ আয়াতে তাবারী বলেন, তারা দেখছিল তাঁর নবুয়তের নিদর্শন আর প্রমাণ। সা'দী সেখান থেকে একটি শিক্ষা নেন। নবী ﷺ-এর অবস্থা, তাঁর আদর্শ, চরিত্র, কাজ আর তিনি যেদিকে ডাকেন, সেদিকে তাকানো তাঁর সত্যতার সবচেয়ে বড় প্রমাণগুলোর একটি। অন্তর্দৃষ্টি যার আছে, তার জন্য এটুকুই যথেষ্ট, অন্য প্রমাণ লাগে না। তাহলে এসব আয়াতের অন্ধত্ব আলোর অভাব নয়, দেখার মতো কিছুর অভাবও নয়। সবচেয়ে স্পষ্ট দৃশ্যটি তাদের সামনেই ছিল, অথচ তাতে তাদের কোনো উপকার হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Blind Man's Call to Prayer",
+          "bn": "এক অন্ধ সাহাবীর আযান"
+        },
+        "p": [
+          {
+            "en": "So the verse says nothing about people who live without eyesight, and it should never be read in their hearing as if it did. Ibn Kathir brings the Badr report here, but for the words about the dead; no commentary read here attaches a hadith to the words about the blind. A general narration, not tied to the verse, shows how little the eyes decide. 'A'isha (RA) says in Sahih Muslim (381): \"Ibn Umm Maktum used to pronounce Adhan at the behest of the Messenger of Allah ﷺ (despite the fact) that he was blind.\" The bracketed words are the translator's; the Arabic says simply, and he was blind.",
+            "bn": "কাজেই যাঁরা দৃষ্টিশক্তি ছাড়া জীবন কাটান, আয়াতটি তাঁদের নিয়ে কিছুই বলছে না। তাঁদের সামনে এমনভাবে এটি পড়াও উচিত নয়, যেন কথাটা তাঁদের। ইবন কাসীর এখানে বদরের বর্ণনাটি আনেন ঠিকই, তবে তা মৃতদের নিয়ে বলা কথাটির সূত্রে। অন্ধদের নিয়ে বলা কথার সঙ্গে এখানে দেখা কোনো তাফসীরই হাদীস যুক্ত করেনি। আয়াতের সঙ্গে সম্পর্ক নেই, এমন একটি সাধারণ বর্ণনা দেখিয়ে দেয় চোখ কত কম জিনিসের ফয়সালা করে। সহীহ মুসলিমে (৩৮১) আয়েশা (রাঃ) বলেন: \"ইবন উম্মে মাকতুম রাসূলুল্লাহ ﷺ-এর নির্দেশে আযান দিতেন, আর তিনি ছিলেন অন্ধ।\" ছাপা ইংরেজি অনুবাদে বন্ধনীর ভেতরে 'তা সত্ত্বেও' ধরনের কথা আছে, সেটি অনুবাদকের। আরবিতে শুধু আছে, আর তিনি ছিলেন অন্ধ।"
+          },
+          {
+            "en": "Put that beside the verse. There were people in Makka with sound eyes and ears who looked at the Prophet ﷺ and listened to him, and nothing reached their hearts. And there was Ibn Umm Maktum (RA), who could not see the sky lighten, and whose voice told a whole town that it was time to stand before Allah. The comparison is ours, not a commentator's. The reflection on 80:10 tells how someone would let him know that dawn had come. Losing one's sight closes nothing between a person and Allah.",
+            "bn": "এবার বর্ণনাটি আয়াতের পাশে রাখুন। মক্কায় এমন লোক ছিল, যাদের চোখ-কান দুটোই ভালো। তারা নবী ﷺ-কে দেখত, তাঁর কথা শুনত, অথচ অন্তরে কিছুই পৌঁছাত না। আবার ছিলেন ইবন উম্মে মাকতুম (রাঃ), যিনি আকাশ ফর্সা হতে দেখতে পেতেন না, কিন্তু তাঁর কণ্ঠেই গোটা শহর জানত আল্লাহর সামনে দাঁড়ানোর সময় হয়েছে। এ তুলনা আমাদের, কোনো তাফসীরকারের নয়। ভোর হলে কেউ একজন তাঁকে জানিয়ে দিত, সে কথা আছে ৮০:১০ আয়াতের লেখায়। চোখের আলো হারালে বান্দা আর আল্লাহর মাঝখানে কোনো দরজা বন্ধ হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From the Ear to the Limits",
+          "bn": "কান থেকে আমল পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "In tusmi'u illa man yu'minu bi-ayatina: you make none hear except those who believe in Our signs. Yet those who refused had heard the words too. Ma'arif al-Qur'an, on 27:81, takes this as proof that sound is not the subject: the disbelievers listened and even answered in order to reject, so if plain hearing were meant, the statement would contradict what everyone could observe. What is meant, it says, is hearing that benefits. The Muyassar puts that into its gloss here: you do not give a hearing of benefit except to those who believe.",
+            "bn": "ইন তুসমিউ ইল্লা মাই ইউমিনু বিআয়াতিনা: তুমি শোনাতে পারো কেবল তাদের, যারা আমার নিদর্শনে ঈমান রাখে। অথচ যারা প্রত্যাখ্যান করেছিল, কথা তো তারাও শুনেছিল। ২৭:৮১ আয়াতে মাআরিফুল কুরআন এ থেকেই প্রমাণ নেয় যে আওয়াজ শোনা এখানে আলোচ্য নয়। কাফিররা শুনেছে, এমনকি প্রত্যাখ্যান করতে গিয়ে জবাবও দিয়েছে। কেবল শোনাই উদ্দেশ্য হলে কথাটা সবার চোখে দেখা বাস্তবের উল্টো হতো। মাআরিফ বলে, উদ্দেশ্য সেই শোনা, যা উপকারে আসে। মুয়াসসারও এ আয়াতের ব্যাখ্যায় কথাটা বসিয়ে দেয়: উপকারের শোনা তুমি শোনাতে পারো কেবল তাদের, যারা ঈমান রাখে।"
+          },
+          {
+            "en": "At-Tabari describes that hearing from the inside. You do not give the hearing by which a hearer benefits, so that he grasps it, except to a person who believes in Our signs. The reason is what such a person does next. When he hears the Book of Allah he ponders it, understands it, grasps it with his mind, acts on what is in it, and stops at the limits Allah has set in it. He, at-Tabari concludes, is the hearer whose hearing benefits. His list starts at the ear and finishes with a person standing still at a boundary.",
+            "bn": "সেই শোনাকে তাবারী ভেতর থেকে দেখান। যে শোনায় শ্রোতার উপকার হয়, যা সে বুঝে নেয়, তা তুমি শোনাতে পারো কেবল তাকে, যে আমার নিদর্শনে ঈমান রাখে। কারণটা লুকিয়ে আছে শোনার পরে সে কী করে, তার মধ্যে। আল্লাহর কিতাব শুনলে সে তা নিয়ে ভাবে, অর্থ বোঝে, বুদ্ধি দিয়ে ধরে, তাতে যা আছে সেই অনুযায়ী আমল করে, আর আল্লাহ যে সীমা বেঁধে দিয়েছেন সেখানে এসে থেমে যায়। তাবারীর শেষ কথা, উপকারের শোনা সে-ই শোনে। তাঁর তালিকা শুরু হয় কান দিয়ে, আর শেষ হয় সীমারেখায় থেমে দাঁড়ানো এক মানুষকে দিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Strong Caller Within",
+          "bn": "ভেতরের জোরালো আহ্বায়ক"
+        },
+        "p": [
+          {
+            "en": "A reader may ask how this works in order. People come to believe by hearing, so how can it be that only those who believe are made to hear? The question is ours, and the commentators do not put it in those words, but what they say bears on it. As-Sa'di says these people have with them the strong caller to accepting advice and admonition, and he says what that caller is: their readiness to believe in each of Allah's signs, and their readiness to carry out what they are able to of His commands and prohibitions.",
+            "bn": "পাঠকের মনে প্রশ্ন জাগতে পারে, কোনটা আগে? মানুষ তো শুনেই ঈমান আনে। তাহলে কেবল ঈমানদারকেই শোনানো যায়, এ কেমন কথা? প্রশ্নটি আমাদের। তাফসীরকারেরা এভাবে তোলেননি, তবে তাঁদের কথায় এর উপর আলো পড়ে। সা'দী বলেন, নসিহত আর উপদেশ কবুল করার এক জোরালো আহ্বায়ক এই মানুষদের সঙ্গেই থাকে। সেই আহ্বায়ক কী, তা-ও তিনি বলেন: আল্লাহর প্রতিটি আয়াতে ঈমান আনার প্রস্তুতি, আর তাঁর আদেশ-নিষেধের যতটুকু সাধ্যে কুলায়, ততটুকু পালন করার প্রস্তুতি।"
+          },
+          {
+            "en": "Al-Qurtubi adds something prior to that readiness. You make none hear the admonitions of Allah, he writes, except the believers, who lend their ears to the proofs of His oneness, and for whom guidance was created. On 27:81 he relays a gloss from Ibn 'Abbas (RA), without giving a chain: except those whom I created for happiness. So as-Sa'di names what the hearer brings, and al-Qurtubi also names what Allah gave. Both are said about this same clause, and how the two meet in a heart is not something the verse explains here.",
+            "bn": "কুরতুবী যোগ করেন এমন কিছু, যা সেই প্রস্তুতিরও আগের। তিনি লেখেন, আল্লাহর উপদেশ তুমি শোনাতে পারো কেবল মুমিনদের, যারা তাওহীদের প্রমাণের দিকে কান পাতে, আর যাদের জন্য হেদায়েত সৃষ্টি করা হয়েছে। ২৭:৮১ আয়াতে তিনি ইবন আব্বাস (রাঃ) থেকে একটি ব্যাখ্যা আনেন, সনদ উল্লেখ না করে: কেবল সে, যাকে আমি সৌভাগ্যের জন্য সৃষ্টি করেছি। সা'দী তাহলে বলছেন শ্রোতা কী নিয়ে আসে, আর কুরতুবী সেই সঙ্গে বলছেন আল্লাহ কী দিয়েছেন। দুটি কথাই এসেছে এই বাক্যের ব্যাখ্যায়। অন্তরে দুটি কীভাবে মেলে, আয়াত এখানে তা খুলে বলে না।"
+          },
+          {
+            "en": "The verse ends with what such hearing turns into: fa-hum muslimun, and so they submit. At-Tabari: they are humble before Allah in obeying Him, lowly before the admonitions of His Book. Ibn Kathir uses three words, humble, responding, obeying, and adds that these are the ones who listen to the truth and follow it. The sentence began with one person, man yu'minu, whoever believes, and it closes in the plural, they. Each one hears alone, and they end up standing together.",
+            "bn": "এমন শোনা শেষে কী হয়ে দাঁড়ায়, আয়াত শেষ হয় তা দিয়ে: ফাহুম মুসলিমূন, ফলে তারা আত্মসমর্পণকারী। তাবারী বলেন, তারা আনুগত্য করে আল্লাহর সামনে বিনীত হয়, তাঁর কিতাবের উপদেশের সামনে নত হয়। ইবন কাসীর তিনটি শব্দ ব্যবহার করেন: বিনীত, সাড়া দেয়, মেনে চলে। তিনি যোগ করেন, এরাই সত্য শোনে আর তার অনুসরণ করে। বাক্যটি শুরু হয়েছিল একজনকে দিয়ে, মাই ইউমিনু, যে ঈমান রাখে। শেষ হলো বহুবচনে, তারা। শোনে প্রত্যেকে একা একা, আর শেষে দাঁড়ায় সবাই একসঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Heart Diagnosed From Outside",
+          "bn": "বাইরে থেকে কারও অন্তরের রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people who were shown the truth by the Prophet ﷺ himself and would not take it. It licenses nothing against any living person or community. Nobody may point at a named man or woman and call them blind of heart, or stop speaking kindly to them on the strength of this verse. At-Tabari places the power to turn a heart with Allah alone, and a person who seems far off today may be the one who hears tomorrow.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যাদের বর্ণনা দেয়, কেবল তাদেরই বর্ণনা দেয়: স্বয়ং নবী ﷺ যাদের সত্য দেখিয়েছিলেন, অথচ তারা নেয়নি। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। কোনো নির্দিষ্ট নারী বা পুরুষের দিকে আঙুল তুলে তাকে অন্তরের অন্ধ বলার অধিকার কারও নেই। এ আয়াতের দোহাই দিয়ে তার সঙ্গে নরম সুরে কথা বলা ছেড়ে দেওয়ারও অধিকার নেই। তাবারীর কথায় অন্তর ঘোরানোর ক্ষমতা একমাত্র আল্লাহর। আজ যাকে অনেক দূরের মনে হয়, কাল হয়তো সে-ই শুনবে।"
+          },
+          {
+            "en": "For the Prophet ﷺ the words are a comfort. At-Tabari says so of the twin verse, 10:43: it is a consolation from Allah to His Prophet over those of his people who turned away and denied him. Parents, teachers and friends can take a share of it, in our reading. If the best of guides was told that turning hearts was not his work, it is not ours either. What remains ours is to show the road clearly and gently, to pray, and to come to Allah's words ourselves as people who mean to obey them.",
+            "bn": "নবী ﷺ-এর জন্য এ কথা সান্ত্বনা। এর জোড়া আয়াত ১০:৪৩ নিয়ে তাবারী তা-ই বলেন: তাঁর জাতির যারা মুখ ফিরিয়ে নিয়েছিল আর তাঁকে মিথ্যাবাদী বলেছিল, তাদের ব্যাপারে এটি আল্লাহর পক্ষ থেকে তাঁর নবীর জন্য সান্ত্বনা। আমাদের পাঠে মা-বাবা, শিক্ষক, বন্ধুরাও এর একটু ভাগ নিতে পারেন। সবচেয়ে উত্তম পথপ্রদর্শককেই যখন বলা হলো অন্তর ঘোরানো তাঁর কাজ নয়, তখন তা আমাদেরও কাজ নয়। আমাদের কাজ পথটা স্পষ্ট করে, কোমলভাবে দেখানো, দোয়া করা, আর আল্লাহর কথার কাছে নিজেরা আসা মানার নিয়ত নিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "30:54": {
     "sections": [
       {
