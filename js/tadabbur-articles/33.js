@@ -3447,6 +3447,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:34": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Same Houses, Now Filled",
+          "bn": "সেই ঘর, এবার ভেতরের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-dhkurna ma yutla fi buyutikunna min ayati Allahi wa-l-hikma: and remember what is recited in your houses of Allah's verses and wisdom. Just before this, 33:33 told the wives of the Prophet ﷺ to settle in their houses. Now the houses are named again, and the verse says what fills them: words recited. As-Sa'di marks the step taken here. Having commanded them to action, which is both doing and leaving, Allah commanded them to knowledge, and showed them the way to it.",
+            "bn": "ওয়াযকুরনা মা ইউতলা ফী বুয়ূতিকুন্না মিন আয়াতিল্লাহি ওয়াল হিকমাহ: তোমাদের ঘরে আল্লাহর আয়াত ও হিকমত থেকে যা তিলাওয়াত করা হয়, তা মনে রেখো। ঠিক আগে ৩৩:৩৩ আয়াতে নবী ﷺ-এর স্ত্রীদের নিজ নিজ ঘরে থাকতে বলা হয়েছিল। এবার সেই ঘরের কথাই আবার উঠল, আর আয়াত জানিয়ে দিল ঘরগুলো কী দিয়ে ভরা: তিলাওয়াত করা কালাম। এক আয়াত থেকে আরেক আয়াতে যাওয়ার ধাপটা সা'দী ধরিয়ে দেন। আমল মানে কিছু করা, কিছু ছাড়া। আল্লাহ আগে তাঁদের আমলের আদেশ দিলেন, তারপর দিলেন ইলমের আদেশ, আর সেই ইলমের পথও দেখিয়ে দিলেন।"
+          },
+          {
+            "en": "The address is to the wives. Ma'arif al-Qur'an points to the feminine form of the verb and to the mention of their homes, where the middle of 33:33 had used the masculine. That shift belongs to the question of who the people of the House are, and the reflection on 33:33 sets out its sides; no position is taken here. This verse has a part in that discussion, since Ma'arif relays that Ibn 'Abbas (RA), who said the wives were meant there, cited this verse as his proof.",
+            "bn": "কথাটা বলা হচ্ছে নবীপত্নীদের। মাআরিফুল কুরআন দেখায়, এখানে ক্রিয়াপদ স্ত্রীবাচক, আর উল্লেখ আছে তাঁদের ঘরের। অথচ ৩৩:৩৩ আয়াতের মাঝখানে এসেছিল পুরুষবাচক রূপ। এই বদলের সঙ্গে জড়িয়ে আছে একটা প্রশ্ন: আহলে বাইত কারা? ৩৩:৩৩ আয়াতের আলোচনায় সব পক্ষের কথা আছে, এখানে কোনো পক্ষ নেওয়া হচ্ছে না। তবে সেই আলোচনায় এ আয়াতেরও ভূমিকা আছে। মাআরিফ জানায়, ইবন আব্বাস (রাঃ) বলেছেন সেখানে নবীপত্নীরাই উদ্দেশ্য, আর দলিল হিসেবে তিনি এ আয়াতটিই এনেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi records two ways of joining the verse to what precedes it. On one, \"remember\" opens a fresh address to the wives, by way of counsel and of counting Allah's favours. On the other, which he calls the correct one, it is strung onto the words before it, so that everything from 33:28 to the end of this verse is one connected speech.",
+            "bn": "আগের কথার সঙ্গে এ আয়াতের যোগ কীভাবে, কুরতুবী তার দুটি ব্যাখ্যা দেন। এক ব্যাখ্যায় \"মনে রেখো\" থেকে নবীপত্নীদের উদ্দেশে নতুন করে কথা শুরু হয়েছে, নসিহত হিসেবে, আল্লাহর নিয়ামত গুনে দেখানোর জন্য। অন্য ব্যাখ্যাকে তিনি সঠিক বলেন: কথাটা আগের কথার সঙ্গেই গাঁথা। ফলে ৩৩:২৮ থেকে এ আয়াতের শেষ পর্যন্ত পুরোটা একটানা বক্তব্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Senses of Remember",
+          "bn": "মনে রাখার তিন অর্থ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi says the word can carry three meanings here. First, remember the favour: Allah has placed you in houses where His verses and the wisdom are recited. Second, remember the verses themselves, give them their worth, and think about them until they stay on your mind and you take their counsel. Third, memorise them, recite them and keep the tongue to them, as though the verse said: guard Allah's commands and prohibitions.",
+            "bn": "কুরতুবী বলেন, শব্দটি এখানে তিনটি অর্থ বহন করতে পারে। প্রথমত, নিয়ামতের কথা মনে রেখো: আল্লাহ তোমাদের এমন ঘরে রেখেছেন, যেখানে তাঁর আয়াত ও হিকমত তিলাওয়াত হয়। দ্বিতীয়ত, আয়াতগুলোকেই মনে রেখো, তার কদর বোঝো, তা নিয়ে এত ভাবো যেন সব সময় মনে থাকে আর তার উপদেশ কাজে লাগে। তৃতীয়ত, মুখস্থ করো, পড়ো, জিহ্বায় লাগিয়ে রাখো। আয়াত যেন বলছে: আল্লাহর আদেশ ও নিষেধ হেফাজত করো।"
+          },
+          {
+            "en": "The others each begin somewhere different. At-Tabari begins with the favour: remember Allah's blessing in placing you in such houses, so thank Him and praise Him for it. He supports it with Qatada, who said Allah is counting this as a favour to them. Ibn Kathir begins with practice: act on what Allah sends down to His Messenger in your houses, of the Book and the Sunna; then he adds the favour. Al-Muyassar gathers it all: remember, act, and value it as it deserves.",
+            "bn": "অন্যরা শুরু করেন আলাদা আলাদা জায়গা থেকে। তাবারী শুরু করেন নিয়ামত দিয়ে: আল্লাহ তোমাদের এমন ঘরে রেখেছেন, সেই অনুগ্রহ মনে রেখো, তাই তাঁর শোকর করো, তাঁর প্রশংসা করো। সমর্থনে তিনি আনেন কাতাদার কথা: আল্লাহ এটিকে তাঁদের উপর নিজের অনুগ্রহ হিসেবে জানাচ্ছেন। ইবন কাসীর শুরু করেন আমল দিয়ে: তোমাদের ঘরে আল্লাহ তাঁর রাসূলের উপর কিতাব ও সুন্নাহর যা নাযিল করেন, সে অনুযায়ী আমল করো। এরপর তিনি নিয়ামতের কথা যোগ করেন। মুয়াসসার সব এক করে: মনে রাখো, আমল করো, যথাযথ কদর করো।"
+          },
+          {
+            "en": "As-Sa'di opens the word widest. The command covers remembering the wording, by reciting it; remembering the meaning, by pondering it, reflecting on it and drawing out its rulings and wisdoms; and remembering to act on it. Ma'arif al-Qur'an names two senses: to keep the verses in mind oneself, so that action follows, and to mention them to others. The readings support each other.",
+            "bn": "শব্দটির পরিসর সবচেয়ে বড় করে দেখান সা'দী। এ আদেশের মধ্যে আছে শব্দ মনে রাখা, অর্থাৎ তিলাওয়াত। আছে অর্থ মনে রাখা, অর্থাৎ তা নিয়ে তাদাব্বুর ও চিন্তা করা, তার বিধান ও হিকমত বের করে আনা। আর আছে আমলের কথা মনে রাখা। মাআরিফুল কুরআন দুটি অর্থ বলে: আয়াতগুলো নিজে মনে রাখা, যাতে আমল আসে, আর অন্যদের কাছে তার কথা বলা। ব্যাখ্যাগুলো পরস্পরকে জোরালো করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Verses, and Wisdom Beside Them",
+          "bn": "আয়াতের পাশে হিকমত"
+        },
+        "p": [
+          {
+            "en": "Allah's verses, the commentators say, are the Qur'an. The second word, al-hikma, most of them give to the Sunna. At-Tabari defines it: what was revealed to the Messenger of Allah ﷺ of the rulings of Allah's religion without any Qur'an being sent down for it, and that is the Sunna. Qatada says the same, in at-Tabari and in al-Baghawi. Al-Qurtubi gives the same, al-Muyassar writes \"the hadith of the Messenger\" ﷺ, and Ma'arif al-Qur'an says the commentators at large explain it this way.",
+            "bn": "মুফাসসিরগণ বলেন, আল্লাহর আয়াত মানে কুরআন। দ্বিতীয় শব্দ আল-হিকমাহ। তাঁদের বেশির ভাগের মতে এর অর্থ সুন্নাহ। তাবারী সংজ্ঞা দেন: আল্লাহর দ্বীনের যেসব বিধান রাসূলুল্লাহ ﷺ-এর কাছে ওহি করা হয়েছে, অথচ তা নিয়ে কুরআন নাযিল হয়নি, সেটাই সুন্নাহ। কাতাদাও একই কথা বলেন, তাবারী ও বাগাভী দুজনেই তা এনেছেন। কুরতুবীও তা-ই দেন। মুয়াসসার লেখে \"রাসূল ﷺ-এর হাদীস\"। মাআরিফুল কুরআন বলে, মুফাসসিরগণ সাধারণভাবে এ ব্যাখ্যাই দিয়েছেন।"
+          },
+          {
+            "en": "Two voices add something. Muqatil, in al-Baghawi, takes the wisdom as the rulings of the Qur'an and its admonitions, which would place it inside the Book and not beside it. As-Sa'di joins two things: the Qur'an's deeper secrets, and the Sunna of His Messenger. The reflections on 3:48 and 62:2 follow the word through other verses. In these houses, we may add, the two were never far apart. The verses were recited in the room, and the man who showed how to live them lived there too.",
+            "bn": "দুজনের কথায় বাড়তি কিছু আছে। বাগাভী মুকাতিলের মত আনেন: হিকমত হলো কুরআনের বিধান ও উপদেশ। তাহলে হিকমত কিতাবের পাশের কিছু নয়, কিতাবের ভেতরেরই জিনিস। সা'দী দুটি জিনিস একসঙ্গে রাখেন: কুরআনের গভীর রহস্য আর তাঁর রাসূলের সুন্নাহ। অন্য আয়াতে শব্দটির ব্যবহার নিয়ে কথা আছে ৩:৪৮ ও ৬২:২ আয়াতের আলোচনায়। আমরা শুধু এটুকু যোগ করি: এ ঘরগুলোতে দুটি কখনো দূরে ছিল না। আয়াত তিলাওয়াত হতো ঘরের ভেতরেই, আর সেই আয়াত নিয়ে কীভাবে বাঁচতে হয় যিনি দেখাতেন, তিনিও থাকতেন সেই ঘরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Under Roofs Where Revelation Came",
+          "bn": "যে ছাদের নিচে ওহি নামত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir stays longest with the favour. Remember this blessing, he writes, by which you were singled out among all people: the revelation comes down in your houses and not in those of others. Of all the wives he calls 'A'isha (RA) the foremost in this blessing, with the largest share of it. His reason is that revelation did not come to the Messenger of Allah ﷺ in the bed of any woman but her, as he himself had stated.",
+            "bn": "নিয়ামতের কথায় সবচেয়ে বেশি সময় দেন ইবন কাসীর। তিনি লেখেন, এ নিয়ামতের কথা মনে রেখো, যা দিয়ে সব মানুষের মধ্য থেকে তোমাদের আলাদা করা হয়েছে: ওহি নামে তোমাদের ঘরে, অন্য মানুষের ঘরে নয়। নবীপত্নীদের মধ্যে আয়েশা (রাঃ)-কে তিনি বলেন এ নিয়ামতে সবার আগে, এর সবচেয়ে বড় অংশের অধিকারী। কারণ, তিনি ছাড়া আর কোনো স্ত্রীর বিছানায় রাসূলুল্লাহ ﷺ-এর কাছে ওহি আসেনি, যেমন তিনি নিজেই জানিয়েছেন।"
+          },
+          {
+            "en": "Al-Bukhari (3775) has that statement. The other wives had asked Umm Salama (RA) to speak to him about the gifts people sent on 'A'isha's day, and she did, more than once. He told her that revelation had never come to him under the same cover with any of them except 'A'isha. In a longer telling (2581) Umm Salama (RA) turns to Allah in repentance at once for having hurt him. The narration is about gifts. No commentary read here brings a hadith that explains this verse's own words.",
+            "bn": "কথাটি আছে বুখারীতে (৩৭৭৫)। আয়েশা (রাঃ)-এর পালার দিনে মানুষ যে হাদিয়া পাঠাত, তা নিয়ে কথা বলতে অন্য স্ত্রীরা উম্মে সালামা (রাঃ)-কে অনুরোধ করেছিলেন, আর তিনি একাধিকবার কথাটা তোলেন। নবী ﷺ তাঁকে জানান, আয়েশা ছাড়া তাঁদের আর কারও সঙ্গে এক চাদরের নিচে থাকা অবস্থায় তাঁর কাছে ওহি আসেনি। আরেকটি দীর্ঘ বর্ণনায় (২৫৮১) উম্মে সালামা (রাঃ) তাঁকে কষ্ট দেওয়ার জন্য সঙ্গে সঙ্গে আল্লাহর কাছে তওবা করেন। বর্ণনাটি হাদিয়া নিয়ে। এখানে পড়া কোনো তাফসীর এমন হাদীস আনে না, যা এ আয়াতের নিজের শব্দের ব্যাখ্যা দেয়।"
+          },
+          {
+            "en": "Her distinction does not empty the other rooms. Ibn Kathir keeps the blessing with all the wives and calls her first among them, and adds at once that if the wives belong to the household, the Prophet's ﷺ own relatives have a still better claim to the name. Notice too whose houses these are called. In 33:53 they are the houses of the Prophet; here they are \"your houses\". The reflection on 65:1 looks at that word of belonging.",
+            "bn": "তাঁর এই বিশেষত্বে অন্য ঘরগুলো খালি হয়ে যায় না। ইবন কাসীর নিয়ামতটি সব নবীপত্নীর জন্যই রাখেন, আয়েশা (রাঃ)-কে বলেন তাঁদের মধ্যে প্রথম। এরপরই তিনি বলেন, স্ত্রীরা যদি আহলে বাইত হন, তবে এ নামে নবী ﷺ-এর আত্মীয়দের হক আরও বেশি। ঘরগুলোকে কার ঘর বলা হচ্ছে, তাও দেখুন। ৩৩:৫৩ আয়াতে এগুলো নবীর ঘর, আর এখানে \"তোমাদের ঘর\"। এই সম্পর্কবাচক শব্দটি নিয়ে কথা আছে ৬৫:১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard Indoors, Owed Outdoors",
+          "bn": "ঘরে শোনা, বাইরে পৌঁছানো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a duty from the third meaning. Allah commanded the wives to tell people what came down of the Qur'an in their houses, what they saw of the Prophet's ﷺ actions and what they heard of his words, so that it would reach others, who would act on it and follow. He adds a principle: the verse shows that a report carried by a single person, man or woman, may be accepted in matters of religion.",
+            "bn": "তৃতীয় অর্থ থেকে কুরতুবী একটা দায়িত্ব বের করেন। আল্লাহ নবীপত্নীদের আদেশ দিয়েছেন মানুষকে জানাতে: তাঁদের ঘরে কুরআনের কী নাযিল হলো, নবী ﷺ-কে তাঁরা কী করতে দেখলেন, তাঁর মুখে কী শুনলেন। তাহলে তা মানুষের কাছে পৌঁছাবে, তারা আমল করবে, অনুসরণ করবে। এখান থেকে তিনি একটি মূলনীতিও টানেন: দ্বীনের ব্যাপারে একজনের দেওয়া খবরও গ্রহণ করা যায়, তিনি পুরুষ হোন বা নারী।"
+          },
+          {
+            "en": "He then quotes Ibn al-'Arabi, who finds a fine point here. The Prophet ﷺ was commanded to convey the Qur'an and teach the religion. When he recited to one person, or to whoever was present, his duty was discharged, and the hearer had to pass it on. So when he taught his wives something, he was not obliged to go out and announce to everyone that such a thing had come down. A lesson given in a private room was already on its way to the people, as long as those who heard it spoke.",
+            "bn": "এরপর তিনি ইবনুল আরাবীর কথা আনেন, যিনি এখানে চমৎকার এক বিষয় খুঁজে পান। নবী ﷺ-এর উপর আদেশ ছিল কুরআন পৌঁছে দেওয়ার, দ্বীন শেখানোর। তিনি একজনকে বা উপস্থিত যে কাউকে পড়ে শোনালেই তাঁর দায়িত্ব আদায় হয়ে যেত। এরপর শ্রোতার দায়িত্ব অন্যকে পৌঁছে দেওয়া। তাই স্ত্রীদের কিছু শেখালে তাঁকে আবার বাইরে গিয়ে সবার কাছে ঘোষণা করতে হতো না যে অমুক কথা নাযিল হয়েছে। নিভৃত ঘরে দেওয়া শিক্ষাও তখনই মানুষের দিকে রওনা হয়ে যেত, যদি যাঁরা শুনেছেন তাঁরা মুখ খোলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an brings the same scholar to widen the circle: whoever hears a verse or a hadith is bound to convey it, so much so that even the Prophet's ﷺ wives were bound by it. Both, it says, were a trust Allah had placed in their hands for others. This is worth weighing beside 33:33. The verse before speaks of staying in the house; this one makes what is learned in the house something owed to people outside it. Those who kept to their rooms were also made teachers.",
+            "bn": "একই আলেমের কথা এনে মাআরিফুল কুরআন পরিধিটা আরও বড় করে: যে-ই কোনো আয়াত বা হাদীস শোনে, তা পৌঁছে দেওয়া তার দায়িত্ব, এমনকি নবীপত্নীদের উপরও এ দায়িত্ব ছিল। মাআরিফ বলে, দুটিই ছিল আমানত, যা আল্লাহ অন্যদের জন্য তাঁদের হাতে রেখেছিলেন। ৩৩:৩৩ আয়াতের পাশে রেখে কথাটা ভাবার মতো। আগের আয়াত বলছে ঘরে থাকার কথা। আর এ আয়াতে ঘরে যা শেখা হলো, তা বাইরের মানুষের পাওনা হয়ে গেল। যাঁরা ঘরে থাকলেন, তাঁদেরই শিক্ষকও বানানো হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Questions Brought to Her Door",
+          "bn": "তাঁর দরজায় আসা প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Sound reports show this work being done, though they are general and not attached to the verse. In Muslim's Sahih (746), Sa'd b. Hisham asks Ibn 'Abbas (RA) about the Prophet's ﷺ witr and is sent to 'A'isha (RA), since she knows it best. He also asks her about the Prophet's ﷺ character, and she answers by sending him back to the Qur'an; the reflection on 68:4 gives her words. A single visit, and he leaves with both the verses and the wisdom.",
+            "bn": "এ দায়িত্ব কীভাবে পালিত হয়েছে, সহীহ বর্ণনায় তা দেখা যায়। বর্ণনাগুলো সাধারণ, এ আয়াতের সঙ্গে জুড়ে দেওয়া নয়। সহীহ মুসলিমে (৭৪৬) আছে, সা'দ ইবন হিশাম নবী ﷺ-এর বিতর নিয়ে ইবন আব্বাস (রাঃ)-কে জিজ্ঞেস করেন। তিনি তাঁকে পাঠিয়ে দেন আয়েশা (রাঃ)-এর কাছে, কারণ বিষয়টি তিনিই সবচেয়ে ভালো জানেন। সা'দ নবী ﷺ-এর চরিত্র নিয়েও জানতে চান, আর আয়েশা (রাঃ) তাঁকে ফিরিয়ে দেন কুরআনের দিকেই। তাঁর কথাটি আছে ৬৮:৪ আয়াতের আলোচনায়। একবার গিয়েই তিনি ফিরলেন আয়াত ও হিকমত দুটোই নিয়ে।"
+          },
+          {
+            "en": "She could teach because she had been a careful listener. Al-Bukhari (103) has Ibn Abi Mulayka say that when 'A'isha (RA) heard something she did not understand, she would go back over it until she did; the reflection on 84:8 tells what she once asked. Ma'arif al-Qur'an adds Mu'adh (RA), who told a hadith he had held back only when death was near, fearing the sin of hiding it (al-Bukhari 128, told at 5:67). Understanding first, then the right moment, but never burying it.",
+            "bn": "তিনি শেখাতে পেরেছিলেন, কারণ শুনতেন মন দিয়ে। বুখারীতে (১০৩) ইবন আবী মুলাইকা বলেন, আয়েশা (রাঃ) না-বোঝা কিছু শুনলে বুঝে না ওঠা পর্যন্ত বারবার জিজ্ঞেস করতেন। একবার তিনি কী জানতে চেয়েছিলেন, তা আছে ৮৪:৮ আয়াতের আলোচনায়। মাআরিফুল কুরআন মু'আয (রাঃ)-এর কথাও আনে। একটি হাদীস তিনি বলেননি, শেষে মৃত্যু কাছে এলে তা জানিয়ে যান, গোপন করার গুনাহের ভয়ে (বুখারী ১২৮, বিবরণ ৫:৬৭ আয়াতের আলোচনায়)। আগে বোঝা, তারপর ঠিক সময় বেছে নেওয়া, কিন্তু চাপা দিয়ে রাখা কখনোই নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kind in Placing, Aware in Choosing",
+          "bn": "রাখায় দয়া, বাছাইয়ে জ্ঞান"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha kana latifan khabira: Allah is ever Subtle and Aware. Why these two names? At-Tabari ties each to the wives. He was kind to you, in that He placed you in houses where His verses and the wisdom are recited; and He was aware of you, when He chose you as wives for His Messenger. Al-Muyassar says the same. Ibn Kathir writes that by His kindness they reached this station, and by His knowledge of them, and that they were worthy of it, He gave it to them.",
+            "bn": "ইন্নাল্লাহা কানা লাতীফান খাবীরা: আল্লাহ সূক্ষ্মদর্শী, সব খবর রাখেন। এখানে এ দুটি নাম কেন? তাবারী দুটিকেই নবীপত্নীদের সঙ্গে মেলান। তিনি তোমাদের প্রতি দয়াময়, তাই এমন ঘরে তোমাদের রেখেছেন যেখানে তাঁর আয়াত ও হিকমত তিলাওয়াত হয়। আর তিনি তোমাদের খবর রাখেন, তাই তাঁর রাসূলের স্ত্রী হিসেবে তোমাদের বেছে নিয়েছেন। মুয়াসসারও তা-ই বলে। ইবন কাসীর লেখেন, তাঁর দয়াতেই তাঁরা এ মর্যাদায় পৌঁছেছেন। আর তিনি তাঁদের জানতেন, জানতেন তাঁরা এর যোগ্য, তাই তাঁদের এ মর্যাদা দিয়েছেন।"
+          },
+          {
+            "en": "Others read the names more widely. Al-Baghawi: kind to His friends, aware of all His creation. As-Sa'di turns to what is hidden: Allah perceives the secrets of things and what hearts conceal, so the names urge the wives to sincerity and to keeping their good deeds private. For a verse set indoors, away from any audience, that is a fitting close.",
+            "bn": "অন্যরা নাম দুটিকে আরও বড় করে পড়েন। বাগাভী বলেন, তিনি তাঁর বন্ধুদের প্রতি দয়াময়, গোটা সৃষ্টির খবর রাখেন। সা'দী তাকান গোপন বিষয়ের দিকে: আল্লাহ সবকিছুর রহস্য জানেন, অন্তর যা লুকায় তাও জানেন। তাই নাম দুটি নবীপত্নীদের উৎসাহ দেয় ইখলাসে, আর নেক আমল গোপন রাখতে। আয়াতের দৃশ্য ঘরের ভেতরে, দর্শকের চোখের আড়ালে। তার শেষে এ কথাই মানায়।"
+          },
+          {
+            "en": "As-Sa'di gives Latif a second sense: He leads His servant to good and guards him from harm by hidden ways the servant does not feel, and shows him things the soul dislikes that turn out to be his road to the highest ranks. The reflections on 6:103, 22:63 and 67:14 study the name. One link is ours and not his. In 33:28 these women were offered an easier life elsewhere, and they stayed. The houses they chose to stay in were the houses where the verses were recited.",
+            "bn": "লাতীফ নামের আরেকটি অর্থও দেন সা'দী: আল্লাহ বান্দাকে এমন গোপন পথে কল্যাণের দিকে নিয়ে যান আর অনিষ্ট থেকে বাঁচান, যা বান্দা টেরই পায় না। মন যা অপছন্দ করে, এমন জিনিসও তাকে দেখান, পরে সেটাই হয়ে যায় উঁচু মর্যাদার পথ। নামটির আলোচনা আছে ৬:১০৩, ২২:৬৩ ও ৬৭:১৪ আয়াতে। একটা যোগসূত্র আমাদের, তাঁর নয়। ৩৩:২৮ আয়াতে এই নারীদের সামনে ছিল অন্য কোথাও আরামের জীবন। তাঁরা থেকে গেলেন। যে ঘরে থেকে যাওয়া তাঁরা বেছে নিলেন, আয়াত তিলাওয়াত হতো সেই ঘরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Your Own Walls Hear",
+          "bn": "আপনার দেয়াল যা শোনে"
+        },
+        "p": [
+          {
+            "en": "First, the limits. This honour belonged to the household of the Prophet ﷺ, and no home today can claim that revelation comes down in it. The verse licenses no one to belittle any of his wives or any of his family. Nor can it be used to keep a woman from learning her religion or teaching it, since the commentators find in it a command to learn and to pass on. What follows is our own reflection, not taken from a commentary.",
+            "bn": "আগে সীমাটা বলে নিই। এ সম্মান ছিল নবী ﷺ-এর ঘরের। আজ কোনো ঘর দাবি করতে পারে না যে সেখানে ওহি নামে। তাঁর কোনো স্ত্রীকে বা পরিবারের কাউকে ছোট করার অনুমতি এ আয়াত কাউকে দেয় না। কোনো নারীকে দ্বীন শেখা বা শেখানো থেকে আটকে রাখতেও একে ব্যবহার করা চলে না, কারণ মুফাসসিরগণ এখানে শেখার ও পৌঁছে দেওয়ার আদেশই খুঁজে পেয়েছেন। এর পরের কথাগুলো আমাদের নিজেদের ভাবনা, কোনো তাফসীর থেকে নেওয়া নয়।"
+          },
+          {
+            "en": "Every house has something recited in it, even if nobody planned it: the news, the price of things, an old quarrel told again. Muslim records (777) a general narration about homes: \"Ibn 'Umar reported Allah's Apostle (ﷺ) as saying: Observe some of your prayers in your houses and do not make them graves.\" Another in the same collection (780), quoted in the reflection on 2:1, speaks of the house in which Surah al-Baqara is recited. A home comes alive by what is prayed and read in it.",
+            "bn": "প্রতিটি ঘরেই কিছু না কিছু পাঠ হয়, কেউ ঠিক না করলেও: খবর, জিনিসপত্রের দাম, পুরোনো ঝগড়ার কাহিনি আরেকবার। ঘর নিয়ে মুসলিমে (৭৭৭) একটি সাধারণ বর্ণনা আছে: \"ইবন উমর (রাঃ) বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: তোমাদের কিছু নামায ঘরে পড়ো, আর ঘরগুলোকে কবর বানিয়ো না\" (আমাদের অনুবাদ)। একই গ্রন্থের আরেকটি বর্ণনায় (৭৮০) আছে সেই ঘরের কথা, যেখানে সূরা বাকারা তিলাওয়াত হয়। সেটি উদ্ধৃত হয়েছে ২:১ আয়াতের আলোচনায়। ঘর প্রাণ পায় সেখানকার নামাযে আর তিলাওয়াতে।"
+          },
+          {
+            "en": "So begin small. Once a day, read one verse aloud where others can hear it, with its meaning in the language you speak at home. Let the youngest ask the first question. Choose one thing from it to do before the week ends, and tell one person outside the house what you learned. If you live alone, read aloud anyway. The One who is Subtle and Aware knows what is recited there.",
+            "bn": "তাই শুরু হোক অল্প দিয়ে। দিনে একবার একটি আয়াত শব্দ করে পড়ুন, যেন অন্যরা শোনে, সঙ্গে ঘরের ভাষায় তার অর্থ। প্রথম প্রশ্নটা করুক সবচেয়ে ছোটজন। সপ্তাহ শেষ হওয়ার আগে করবেন, এমন একটা কাজ সেখান থেকে বেছে নিন। আর যা শিখলেন, ঘরের বাইরের একজনকে বলুন। একা থাকলেও শব্দ করেই পড়ুন। সেখানে কী তিলাওয়াত হচ্ছে, তা তিনি জানেন, যিনি সূক্ষ্মদর্শী, সব খবর রাখেন।"
+          }
+        ]
+      }
+    ]
+  },
   "33:35": {
     "sections": [
       {

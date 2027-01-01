@@ -75063,6 +75063,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Enjoy what Allah has given you and thank Him for it, but never take a fine home or a fine appearance as proof that He is pleased with you.",
     "lessonBn": "আল্লাহ যা দিয়েছেন তা ভোগ করুন, তাঁর শোকর করুন। কিন্তু সুন্দর ঘর বা সুন্দর চেহারাকে কখনো তাঁর সন্তুষ্টির প্রমাণ ভাববেন না।"
+  },
+  "33:34": {
+    "reflectionEn": "In these rooms words from Allah were recited. The women who lived there are told to remember what they heard: to value it, think about it, live by it and pass it on. That honour was theirs, and no home after them will have revelation come down in it. Yet the same words have reached my home too, on a shelf or in a phone. Something is recited under every roof: news, worries, old complaints, songs. What do the people who live with me hear most often from me? Allah is Subtle and Aware. He knows what is said when the door is closed, and He can bring good into a house by ways nobody in it notices.",
+    "reflectionBn": "এই ঘরগুলোতে তিলাওয়াত হতো আল্লাহর কালাম। সেই ঘরের বাসিন্দাদের বলা হচ্ছে, যা শুনছ তা মনে রেখো: তার কদর করো, তা নিয়ে ভাবো, সে অনুযায়ী চলো, অন্যের কাছে পৌঁছে দাও। ওই সম্মান তাঁদেরই। তাঁদের পরে আর কোনো ঘরে ওহি নামবে না। তবু সেই একই কালাম আমার ঘরেও এসে পৌঁছেছে, হয়তো তাকে তোলা আছে, হয়তো ফোনের ভেতরে। প্রতিটি ছাদের নিচেই কিছু না কিছু উচ্চারিত হয়: খবর, দুশ্চিন্তা, পুরোনো অভিযোগ, গান। আমার সঙ্গে যারা থাকে, তারা আমার মুখে সবচেয়ে বেশি কী শোনে? আল্লাহ সূক্ষ্মদর্শী, সব খবর রাখেন। দরজা বন্ধ হলে কী বলা হয় তিনি জানেন। আর তিনি এমন পথেও ঘরে কল্যাণ আনতে পারেন, যা ঘরের কেউ টের পায় না।",
+    "pointsEn": [
+      "If someone listened at my home for one week, what would they say is recited there?",
+      "Which verse have I heard many times at home without ever stopping to ask what it means?",
+      "Who first taught me the Qur'an under a family roof, and have I thanked them or prayed for them?",
+      "What useful thing have I learned about my religion and kept to myself when someone near me needed it?",
+      "Is there a good deed I could do at home this week that only Allah would know about?"
+    ],
+    "pointsBn": [
+      "কেউ যদি এক সপ্তাহ আমার ঘরে কান পেতে থাকে, সে কী বলবে, এ ঘরে কী পড়া হয়?",
+      "কোন আয়াত ঘরে বহুবার শুনেছি, অথচ একবারও থেমে জানতে চাইনি তার মানে কী?",
+      "পরিবারের ছাদের নিচে কে আমাকে প্রথম কুরআন শিখিয়েছিলেন? আমি কি তাঁকে ধন্যবাদ দিয়েছি, বা তাঁর জন্য দোয়া করেছি?",
+      "দ্বীনের কোন উপকারী কথা শিখে নিজের কাছেই রেখে দিয়েছি, যখন কাছের কারও তা দরকার ছিল?",
+      "এ সপ্তাহে ঘরে এমন কোন নেক কাজ করতে পারি, যার খবর শুধু আল্লাহ জানবেন?"
+    ],
+    "lessonEn": "Let Allah's words be heard in your home, stay with them until you understand and act on them, and then pass on to someone else what you have learned.",
+    "lessonBn": "আপনার ঘরে আল্লাহর কালাম শোনা যাক। বোঝা ও আমল করা পর্যন্ত তার সঙ্গে লেগে থাকুন, তারপর যা শিখলেন তা আরেকজনের কাছে পৌঁছে দিন।"
   }
 };
 
