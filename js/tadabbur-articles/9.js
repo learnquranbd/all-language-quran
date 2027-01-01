@@ -12171,6 +12171,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:110": {
+    "sections": [
+      {
+        "h": {
+          "en": "Still Standing Inside Them",
+          "bn": "ভেতরে দাঁড়িয়ে থাকা ঘর"
+        },
+        "p": [
+          {
+            "en": "La yazalu bunyanuhumu lladhi banaw: the building they built will not cease to be. The story behind it is told at 9:107: who put up this mosque, why, and how it was brought down. 9:108 turns the Prophet ﷺ towards another mosque, and 9:109 asks about two foundations. This verse leaves the ground and goes inside the builders. What was raised in Madinah remains somewhere: riba fi qulubihim, a doubt in their hearts. At-Tabari begins by naming the subject, the building of those who took a mosque for harm and disbelief.",
+            "bn": "লা ইয়াযালু বুনইয়ানুহুমুল্লাযী বানাও: তাদের গড়া ঘর থেকেই যাবে। পেছনের কাহিনি ৯:১০৭-এর আলোচনায় আছে: কারা এ মসজিদ তুলেছিল, কেন তুলেছিল, কীভাবে তা ভেঙে ফেলা হলো। ৯:১০৮ নবী ﷺ-কে অন্য এক মসজিদের দিকে ফেরায়, আর ৯:১০৯ প্রশ্ন তোলে দুই ভিত্তি নিয়ে। এ আয়াত মাটি ছেড়ে ঢুকে পড়ে নির্মাতাদের ভেতরে। মদীনায় যা তোলা হয়েছিল, তা এক জায়গায় রয়ে গেছে: রীবাতান ফী কুলূবিহিম, তাদের অন্তরে সন্দেহ হয়ে। তাবারী শুরুতেই বলে দেন কাদের ঘরের কথা হচ্ছে: যারা ক্ষতি আর কুফরির জন্য মসজিদ বানিয়েছিল।"
+          },
+          {
+            "en": "The wording keeps the deed close to its doers. Their building would have been enough, yet the verse adds lladhi banaw, which they built. At-Tabari, al-Qurtubi and the Muyassar take the building itself to be what stays in them as doubt. As-Suddi, as al-Baghawi reports him, hears something else: it is the tearing down of their building that remains as doubt, rankling and rage. In the first reading the walls trouble them; in his, the loss of the walls. They agree on where the trouble lives, and it is not a plot of land.",
+            "bn": "কাজটাকে আয়াত তার কর্তাদের গায়ে লাগিয়ে রাখে। 'তাদের ঘর' বললেই চলত, তবু যোগ হলো আল্লাযী বানাও, যা তারা বানিয়েছে। তাবারী, কুরতুবী আর মুয়াসসারের কথায়, ঘরটা নিজেই সন্দেহ হয়ে তাদের মধ্যে থেকে যায়। বাগাভীর বর্ণনায় সুদ্দী শোনেন অন্য কিছু: ঘরটা ভেঙে ফেলাই তাদের মনে সন্দেহ, জ্বালা আর ক্রোধ হয়ে রয়ে গেছে। প্রথম ব্যাখ্যায় তাদের অস্থির করে দেয়াল, সুদ্দীর ব্যাখ্যায় দেয়াল হারানোর কষ্ট। তবে অস্থিরতার ঠিকানা নিয়ে সবাই একমত, আর সে ঠিকানা কোনো জমি নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Doubt That Settles In",
+          "bn": "যে সন্দেহ গেড়ে বসে"
+        },
+        "p": [
+          {
+            "en": "What is riba? The answer given most often is shakk, doubt. At-Tabari carries it from Ibn 'Abbas (RA), Qatada and al-Hasan, and words his own gloss as doubt and hypocrisy in their hearts. Al-Qurtubi has that same pair from Ibn 'Abbas (RA), Qatada and ad-Dahhak, and brings a line of the poet an-Nabigha to show the word at work: I swore, and so left no riba in your soul. There, riba is the thing an oath is meant to remove. In 9:107 these builders swear as well, and the doubt stays with the swearers.",
+            "bn": "রীবা কী? সবচেয়ে বেশি যে উত্তর আসে তা হলো শাক্ক, সন্দেহ। তাবারী এটি এনেছেন ইবন আব্বাস (রাঃ), কাতাদা ও হাসান থেকে। তাঁর নিজের ভাষায়, তাদের অন্তরে সন্দেহ ও নিফাক। কুরতুবী এ জোড়া কথাটিই আনেন ইবন আব্বাস (রাঃ), কাতাদা ও দাহহাক থেকে। শব্দটির ব্যবহার দেখাতে তিনি কবি নাবিগার এক পঙ্‌ক্তি তোলেন: আমি কসম করেছি, তাই তোমার মনে কোনো রীবা বাকি রাখিনি। সেখানে রীবা দূর করার জন্যই কসম। ৯:১০৭ আয়াতে এ নির্মাতারাও কসম করে, অথচ সন্দেহ থেকে যায় কসমকারীদেরই ভেতরে।"
+          },
+          {
+            "en": "As a noun in this form, riba appears in the Qur'an only here, though its root, r-y-b, runs through many verses. One of them stands earlier in this surah: 9:45 speaks of people whose hearts have doubted, and who waver in their doubt. As-Sa'di adds the idea of staying. This is a doubt makithan, one that remains, in their hearts, and the Muyassar uses the same word. So the verse is not describing a question that comes, is asked, and is answered. It describes something that has taken up residence.",
+            "bn": "ঠিক এ রূপে রীবা শব্দটি কুরআনে শুধু এখানেই এসেছে, যদিও এর মূল র-ই-ব ছড়িয়ে আছে অনেক আয়াতে। তার একটি এ সূরারই আগের দিকে: ৯:৪৫ বলছে এমন লোকদের কথা, যাদের অন্তর সন্দেহে পড়েছে আর সেই সন্দেহেই তারা দুলছে। সা'দী যোগ করেন টিকে থাকার কথা। তাঁর ভাষায় এ সন্দেহ মাকিস, অর্থাৎ অন্তরে থেকে যাওয়া; মুয়াসসারও একই শব্দ নেয়। যে প্রশ্ন মনে আসে, জিজ্ঞেস করা হয়, তারপর জবাব পেয়ে মিটে যায়, এখানে তার কথা হচ্ছে না। কথা হচ্ছে এমন কিছুর, যা ঘর বেঁধে বসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rage at Others, or Regret",
+          "bn": "অন্যের উপর রাগ, নাকি আফসোস"
+        },
+        "p": [
+          {
+            "en": "Others hear a feeling in the word. Habib, in at-Tabari, says ghayz, rage in their hearts. As-Suddi says hazaza, a rankling. Al-Qurtubi groups the two of them with al-Mubarrad and gives the sense as rankling and rage together. Al-Kalbi goes another way: riba is sorrow and regret, because they came to regret having built it. Rage looks for someone else to blame; regret looks at its own hands. Al-Qurtubi and al-Baghawi set these readings down beside doubt and do not choose between them, and neither does this reflection.",
+            "bn": "কেউ কেউ এ শব্দে শোনেন এক অনুভূতির কথা। তাবারীর বর্ণনায় হাবীব বলেন গাইয, অন্তরের ক্রোধ। সুদ্দী বলেন হাযাযা, মনের ভেতরের জ্বালা। কুরতুবী এ দুজনের সঙ্গে মুবাররাদের নাম জুড়ে অর্থ দেন জ্বালা ও ক্রোধ। কালবী যান অন্য পথে: রীবা মানে দুঃখ ও অনুশোচনা, কারণ ঘরটা বানিয়ে পরে তারা পস্তেছিল। রাগ দোষ দেওয়ার জন্য অন্য কাউকে খোঁজে, আফসোস তাকায় নিজের হাতের দিকে। কুরতুবী ও বাগাভী সন্দেহের পাশে এ ব্যাখ্যাগুলোও রেখে দেন, কোনোটি বেছে নেন না। এ আলোচনাও বেছে নিচ্ছে না।"
+          },
+          {
+            "en": "At-Tabari preserves two short exchanges about how heavy the word is. As-Suddi once explained riba here as unbelief. Asked whether a certain man had then become an unbeliever, he answered: no, it is a rankling. Ibrahim explained it as doubt, and his questioner pressed him: do you say this, when you have read the Qur'an? He answered that it was only a rankling. Both gave the weightier word first and the lighter when questioned. The person named to as-Suddi is the man whose excuse 'Umar (RA) accepted, as 9:107 tells.",
+            "bn": "শব্দটির ওজন কত, তা নিয়ে তাবারী দুটি ছোট কথোপকথন ধরে রেখেছেন। সুদ্দী একবার এখানকার রীবার অর্থ বললেন কুফর। জিজ্ঞেস করা হলো, তাহলে অমুক ব্যক্তি কি কাফির হয়ে গিয়েছিলেন? তিনি বললেন, না, এ হলো মনের জ্বালা। ইবরাহীম অর্থ বললেন সন্দেহ। প্রশ্নকারী চেপে ধরলেন: আপনি কুরআন পড়েছেন, তবু এ কথা বলছেন? তিনি জবাব দিলেন, এ কেবল মনের জ্বালা। দুজনেই আগে ভারী শব্দটি বলেছেন, প্রশ্নের মুখে বলেছেন হালকাটি। সুদ্দীর কাছে যাঁর নাম তোলা হয়েছিল, তাঁরই ওজর উমর (রাঃ) মেনে নিয়েছিলেন; সে কথা আছে ৯:১০৭-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Content With What They Made",
+          "bn": "নিজের গড়া জিনিসে খুশি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari adds a clause that changes the picture: doubt and hypocrisy were in their hearts while they reckoned that they had done well in building it. Al-Baghawi has this from Ibn 'Abbas (RA) with a comparison, as the calf was made dear to the people of Musa (AS). Ibn Zayd, in at-Tabari, says it stays in their hearts, they being pleased with what they did, as love of the calf was put into the hearts of the companions of Musa (AS). Then he recites from 2:93, where the calf is drunk into their hearts because of their disbelief.",
+            "bn": "তাবারী একটি কথা যোগ করেন, তাতে ছবিটা বদলে যায়: অন্তরে সন্দেহ ও নিফাক, অথচ তারা ভাবছিল ঘরটা বানিয়ে ভালো কাজই করেছে। বাগাভী কথাটি আনেন ইবন আব্বাস (রাঃ) থেকে, একটি তুলনাসহ: যেমন মূসা (আঃ)-এর কওমের কাছে বাছুরকে প্রিয় করে দেওয়া হয়েছিল। তাবারীর বর্ণনায় ইবন যায়দ বলেন, এটি তাদের অন্তরে থেকে যায় আর তারা নিজেদের কাজে খুশি থাকে, যেমন মূসা (আঃ)-এর সঙ্গীদের অন্তরে বাছুরের ভালোবাসা বসিয়ে দেওয়া হয়েছিল। এরপর তিনি পড়েন ২:৯৩-এর অংশ, যেখানে কুফরির কারণে বাছুর তাদের অন্তরে গিয়ে মিশেছে।"
+          },
+          {
+            "en": "On this reading the danger is not that the builders feel uneasy. It is that they feel fine. Ibn Kathir says this act left them hypocrisy in their hearts, as those who worshipped the calf were made to love it. 18:104 speaks in general terms of people whose effort is lost while they think they are doing good work. Ibn Zayd's contented builders and al-Kalbi's regretful ones are hard to picture as the same people at the same moment, so the two readings remain apart. Between them they cover two things a wrong deed can leave behind: an ache, or no ache at all.",
+            "bn": "এ ব্যাখ্যায় বিপদটা অস্বস্তিতে নয়, বিপদ হলো তাদের কোনো অস্বস্তিই নেই। ইবন কাসীর বলেন, এ কাজ তাদের অন্তরে নিফাক রেখে গেছে, যেমন বাছুরপূজারিদের মনে বাছুরের ভালোবাসা ঢেলে দেওয়া হয়েছিল। ১৮:১০৪ আয়াতে সাধারণভাবে এমন লোকদের কথা আছে, যাদের চেষ্টা বরবাদ হয়ে যায় অথচ তারা ভাবে ভালো কাজই করছে। ইবন যায়দের খুশি নির্মাতা আর কালবীর অনুতপ্ত নির্মাতা একই সময়ে একই লোক, এ কথা ভাবা কঠিন। তাই ব্যাখ্যা দুটি আলাদাই থাকল। অন্যায় কাজ পেছনে যা রেখে যেতে পারে, তার দুটি চেহারাই এতে ধরা পড়ে: হয় একটা ব্যথা, নয়তো ব্যথার অনুভূতিটুকুও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Until the Heart Itself Stops",
+          "bn": "অন্তর থেমে যাওয়া পর্যন্ত"
+        },
+        "p": [
+          {
+            "en": "Illa an taqatta'a qulubuhum: unless their hearts are cut to pieces. Most of the early voices hear death in this. Ibn Kathir names Ibn 'Abbas (RA), Mujahid, Qatada, Zayd ibn Aslam, as-Suddi, Habib ibn Abi Thabit, ad-Dahhak and 'Abd ar-Rahman ibn Zayd ibn Aslam, and says there were others. At-Tabari's own wording is that their hearts split and they die. Al-Qurtubi compares 69:46, where al-watin, the great vessel of the heart, is cut, because life is cut off when it is cut.",
+            "bn": "ইল্লা আন তাকাত্তাআ কুলূবুহুম: যদি না তাদের অন্তর টুকরো টুকরো হয়ে যায়। প্রথম যুগের বেশির ভাগ আলিম এতে মৃত্যুর কথা শোনেন। ইবন কাসীর নাম নেন ইবন আব্বাস (রাঃ), মুজাহিদ, কাতাদা, যায়দ ইবন আসলাম, সুদ্দী, হাবীব ইবন আবী সাবিত, দাহহাক ও আবদুর রহমান ইবন যায়দ ইবন আসলামের, আর বলেন আরও অনেকে আছেন। তাবারীর নিজের ভাষায়, তাদের অন্তর ফেটে যাবে আর তারা মারা যাবে। কুরতুবী তুলনা টানেন ৬৯:৪৬-এর সঙ্গে। সেখানে ওয়াতীন, অর্থাৎ হৃদয়ের প্রধান শিরা, কেটে দেওয়ার কথা আছে, কারণ তা কাটলে জীবনও কেটে যায়।"
+          },
+          {
+            "en": "Two reports look past the moment of dying. 'Ikrima, in al-Qurtubi, places the cutting in the grave: unless their hearts are cut to pieces in their graves. Al-Baghawi passes on an explanation from ad-Dahhak and Qatada: they remain in doubt about it until they die, and then they are certain. The doubt does end, then, but it ends in a certainty that arrives when nothing more can be built. Ma'arif al-Qur'an describes the years before that: their doubt, hypocrisy, envy and chagrin would go on increasing right to the end of their life.",
+            "bn": "দুটি বর্ণনা মৃত্যুর মুহূর্ত পেরিয়ে আরও দূরে তাকায়। কুরতুবীর বর্ণনায় ইকরিমা টুকরো হওয়ার জায়গা বলেন কবর: যদি না কবরে তাদের অন্তর টুকরো টুকরো হয়। বাগাভী দাহহাক ও কাতাদার ব্যাখ্যা আনেন: মরণ পর্যন্ত তারা এ নিয়ে সন্দেহে থাকবে, তারপর নিশ্চিত হবে। অর্থাৎ সন্দেহ একদিন শেষ হয় ঠিকই, তবে নিশ্চয়তা আসে এমন সময়ে যখন নতুন করে গড়ার আর কিছু নেই। তার আগের বছরগুলোর কথা বলে মাআরিফুল কুরআন: তাদের সন্দেহ, নিফাক, হিংসা আর মনের জ্বালা জীবনের শেষ পর্যন্ত বেড়েই চলবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cut, or Coming Apart",
+          "bn": "এক হরকতে দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The verb is recited in two well-known ways. With a fatha on the ta', taqatta'a, the hearts come apart, and at-Tabari explains that one of two ta's has been dropped. Al-Baghawi names Ibn 'Amir, Abu Ja'far, Hamza and Hafs for this. The others read tuqatta'a, with a damma: unless their hearts are cut, and at-Tabari supplies the One who cuts them, Allah. He finds the two close in meaning, since hearts do not come apart unless Allah cuts them, and when He cuts them they come apart. Whichever of the two a reciter follows, he says, he is right.",
+            "bn": "ক্রিয়াটি দুটি সুপরিচিত কিরাআতে পড়া হয়। তা-এর উপর যবর দিয়ে তাকাত্তাআ পড়লে অর্থ দাঁড়ায়, অন্তর নিজেই টুকরো হয়ে যায়। তাবারী জানান, এতে মূলত দুটি তা ছিল, একটি পড়ে গেছে। বাগাভী এ কিরাআতে নাম নেন ইবন আমির, আবু জাফর, হামযা ও হাফসের। বাকিরা পেশ দিয়ে পড়েন তুকাত্তাআ: যদি না তাদের অন্তর টুকরো করা হয়। কে করবেন, তাবারী তা বলে দেন: আল্লাহ। তাঁর চোখে দুই কিরাআতের অর্থ কাছাকাছি। আল্লাহ টুকরো না করলে অন্তর টুকরো হয় না, আর তিনি করলে তা হয়েই যায়। কারি এ দুটির যেটিই পড়ুন, তাবারীর মতে তিনি সঠিক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Torn by Remorse Instead",
+          "bn": "অনুতাপেও অন্তর ছিঁড়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Not everyone hears death. Sufyan, in al-Qurtubi, reads the clause in a few words: unless they repent. As-Sa'di explains it the same way. Their hearts are cut when they regret to the utmost, turn back to their Lord and fear Him to the utmost, and by that Allah pardons them; otherwise their building only adds doubt to their doubt and hypocrisy to their hypocrisy. The Muyassar leaves room for both: until their hearts are cut by their being killed or dying, or by their deepest remorse, their repentance and their fear of Him.",
+            "bn": "সবাই মৃত্যুর কথা শোনেন না। কুরতুবীর বর্ণনায় সুফিয়ান অল্প কথায় সেরে দেন: যদি না তারা তওবা করে। সা'দীর ব্যাখ্যাও তাই। যখন তারা চূড়ান্ত অনুতপ্ত হবে, রবের দিকে ফিরবে আর তাঁকে চূড়ান্ত ভয় করবে, তখনই তাদের অন্তর টুকরো হবে, আর তাতেই আল্লাহ তাদের মাফ করবেন। তা না হলে সে ঘর তাদের সন্দেহের উপর সন্দেহ আর নিফাকের উপর নিফাকই বাড়াবে। মুয়াসসার দুই অর্থেরই জায়গা রাখে: নিহত হয়ে বা মারা গিয়ে তাদের অন্তর টুকরো হবে, অথবা গভীরতম অনুতাপ, তওবা ও আল্লাহর ভয়ে।"
+          },
+          {
+            "en": "The distance between these readings is large. In one, only the end of life ends the doubt; in the other, a way out stands open for as long as they live. This reflection leaves them side by side. As-Sa'di goes on to draw a rule from the passage: visible works that grew out of disobedience keep pushing their doer away from Allah, as persisting in a sin does, until he removes them and repents completely, so that his heart is cut with remorse and sorrow. He names two steps. The thing itself comes down, and the heart turns.",
+            "bn": "দুই ব্যাখ্যার মাঝে দূরত্ব অনেক। একটিতে সন্দেহ ফুরায় কেবল জীবন ফুরালে। অন্যটিতে বেঁচে থাকা পর্যন্ত বেরোনোর পথ খোলা। এ আলোচনা দুটিকেই পাশাপাশি রাখছে। সা'দী এরপর আয়াতগুলো থেকে একটি নিয়ম বের করেন। নাফরমানি থেকে জন্মানো দৃশ্যমান কাজ তার কর্তাকে আল্লাহ থেকে দূরে সরাতেই থাকে, গুনাহে অটল থাকার মতোই। এ অবস্থা চলে যতক্ষণ না সে কাজটা সরিয়ে দেয় আর এমন পূর্ণ তওবা করে যে অনুতাপ ও আফসোসে তার অন্তর টুকরো হয়ে যায়। ধাপ এখানে দুটি: জিনিসটা নামিয়ে ফেলা, আর অন্তরের ফিরে আসা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lying Is Called Riba Too",
+          "bn": "মিথ্যারও আরেক নাম রীবা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. A general narration, not about it, uses the same word. At-Tirmidhi (2518) records from al-Hasan ibn 'Ali (RA), and grades hasan sahih: \"I remember that the Messenger of Allah (s.a.w) said: 'Leave what makes you in doubt for what does not make you in doubt. The truth brings tranquility while falsehood sows doubt.'\" In the Arabic the last sentence sets two nouns against each other: truthfulness is tuma'nina, calm, and lying is riba, the very noun of this verse.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে সহীহ হাদীস জুড়ে দেয়নি। তবে একটি সাধারণ বর্ণনায় একই শব্দ আছে, যদিও তা এ আয়াত নিয়ে নয়। তিরমিযী (২৫১৮) হাসান ইবন আলী (রাঃ) থেকে এটি এনেছেন এবং বলেছেন হাসান সহীহ: \"আমি আল্লাহর রাসূল ﷺ থেকে মনে রেখেছি: 'যা তোমাকে সন্দেহে ফেলে তা ছেড়ে এমন কিছু ধরো যা তোমাকে সন্দেহে ফেলে না। কারণ সত্যবাদিতা হলো প্রশান্তি, আর মিথ্যা হলো সন্দেহ।'\" (আমাদের অনুবাদ)। আরবিতে শেষ কথাটি দুটি শব্দকে মুখোমুখি দাঁড় করায়: সত্য হলো তুমা'নীনা, প্রশান্তি; আর মিথ্যা হলো রীবা, হুবহু এ আয়াতের শব্দ।"
+          },
+          {
+            "en": "Setting the two side by side is this reflection's own step, not a commentator's. In 9:107 Allah testifies that the builders' oath was a lie, and here riba is what lives in them. 9:77 has the same shape: hypocrisy is left in certain hearts after a broken promise and a habit of lying. In both places something done outwardly comes home to the heart. 13:28 names the opposite state, hearts that find rest in the remembrance of Allah. A truthful deed may cost more at the start, but its owner can sit quietly beside it afterwards.",
+            "bn": "দুটি কথাকে পাশাপাশি রাখা এ আলোচনার নিজের কাজ, কোনো মুফাসসিরের নয়। ৯:১০৭ আয়াতে আল্লাহ সাক্ষ্য দেন, নির্মাতাদের কসম ছিল মিথ্যা; আর এখানে তাদের ভেতরে বাস করছে রীবা। ৯:৭৭ আয়াতের গড়নও এমন: ওয়াদা ভাঙা আর মিথ্যা বলার অভ্যাসের পর কিছু অন্তরে নিফাক থেকে গেল। দুই জায়গাতেই বাইরের কাজ ঘুরে এসে অন্তরে ঢোকে। উল্টো অবস্থার কথা আছে ১৩:২৮ আয়াতে, যেখানে আল্লাহর জিকিরে অন্তর শান্ত হয়। সত্যের কাজে শুরুতে খরচ হয়তো বেশি, তবে পরে তার পাশে নিশ্চিন্তে বসা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hearts He Knows, Works I Check",
+          "bn": "অন্তর জানেন তিনি, কাজ দেখব আমি"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu 'alimun hakim: and Allah is Knowing, Wise. At-Tabari ties the knowledge to these very builders: Allah knows their doubt about their religion, what they aimed at in building, and where their affair is heading; and He is wise in how He manages them and all His creation. Ibn Kathir reads it as knowledge of His creatures' deeds and wisdom in repaying them, good or bad. As-Sa'di widens it to all things outward and inward, what servants hide and what they show, and says He does and commands only what wisdom requires.",
+            "bn": "ওয়াল্লাহু আলীমুন হাকীম: আর আল্লাহ সর্বজ্ঞ, প্রজ্ঞাময়। তাবারী এ জ্ঞানকে এ নির্মাতাদের সঙ্গেই মেলান: দ্বীন নিয়ে তাদের সন্দেহ, ঘর তোলার পেছনের উদ্দেশ্য আর তাদের পরিণতি, সবই আল্লাহ জানেন। আর তাদের ও সমস্ত সৃষ্টির পরিচালনায় তিনি প্রজ্ঞাময়। ইবন কাসীরের কথায়, তিনি সৃষ্টির আমল জানেন, আর ভালো-মন্দের প্রতিদান দেন প্রজ্ঞার সঙ্গে। সা'দী কথাটি ছড়িয়ে দেন সব কিছুর উপর: বাইরের ও ভেতরের, বান্দা যা লুকায় আর যা দেখায়। তিনি আরও বলেন, আল্লাহ যা করেন আর যা আদেশ দেন, সবই প্রজ্ঞার দাবিতে।"
+          },
+          {
+            "en": "So this must be said plainly. The verse describes the builders of one mosque in Madinah, whose hearts revelation itself disclosed. It licenses nothing against any living person, mosque or community. Nobody today can look at a building, or at another person's unease, and announce that doubt or hypocrisy sits in the heart behind it; that knowledge the verse gives to Allah. Nor is a passing worry in a sincere believer the settled doubt described here. Such a worry can be brought to prayer and to people of knowledge without fear of this verse.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। আয়াতটি মদীনার একটিমাত্র মসজিদের নির্মাতাদের কথা বলে, যাদের অন্তরের খবর ওহী নিজেই খুলে দিয়েছে। জীবিত কোনো মানুষ, কোনো মসজিদ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কোনো ঘর দেখে, বা কারও অস্থিরতা দেখে, আজ কেউ বলতে পারে না যে তার অন্তরে সন্দেহ বা নিফাক আছে। সে জ্ঞান আয়াতটি রেখেছে আল্লাহর কাছে। আন্তরিক মুমিনের মনে হঠাৎ আসা দুশ্চিন্তাও এখানকার গেড়ে বসা সন্দেহ নয়। এ আয়াতের ভয় না করে তা নিয়ে দোয়ায় বসা যায়, আলিমের কাছেও যাওয়া যায়।"
+          },
+          {
+            "en": "What it leaves me with is a question about my own works. As-Sa'di notes from these verses that intention can turn even a good deed into a forbidden one. So I look at what I have put up: a project begun to outdo someone, a kindness with a hidden price, a good name resting on half a truth. Others may have forgotten it, and it may still be at work in me. I can undo what can be undone, return what is owed, and ask forgiveness with a heart that truly hurts, while that hurt can still mend something.",
+            "bn": "আমার জন্য যা থাকে, তা নিজের কাজ নিয়ে একটা প্রশ্ন। সা'দী এ আয়াতগুলো থেকে দেখান, নিয়ত ভালো কাজকেও নিষিদ্ধ কাজে বদলে দিতে পারে। তাই দেখি আমি কী কী গড়েছি: কাউকে হারাতে শুরু করা উদ্যোগ, গোপন দাম লেখা কোনো উপকার, আধা সত্যের উপর দাঁড়ানো সুনাম। অন্যরা হয়তো ভুলে গেছে, আমার ভেতরে তার কাজ হয়তো এখনো চলছে। যা ফেরানো যায় তা ফেরাতে পারি, যার যা পাওনা তা দিতে পারি। আর সত্যিকার ব্যথা নিয়ে মাফ চাইতে পারি, যতদিন সে ব্যথায় কিছু জোড়া লাগে।"
+          }
+        ]
+      }
+    ]
+  },
   "9:111-112": {
     "sections": [
       {

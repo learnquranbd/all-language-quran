@@ -77401,6 +77401,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are opposed for doing right, keep to your prayer and leave the reckoning to Allah; the call that settles it is His, never yours.",
     "lessonBn": "ভালো কাজে বাধা এলে নামাজ আঁকড়ে থাকুন, হিসাবটা আল্লাহর হাতে ছেড়ে দিন। শেষ ফয়সালার ডাক তাঁর, আপনার নয়।"
+  },
+  "9:110": {
+    "reflectionEn": "They put up a building to harm others and swore they meant well. Long after the walls, the verse says, something of it still stands: a doubt in their hearts that will not leave until those hearts are cut to pieces. What we build does not stay outside us. A plan made to outdo someone, a success resting on a lie, may be finished and forgotten by everyone else, and still be at work within. Some hear in the last words only death. Others hear a heart broken by remorse, turning back to its Lord. What lives in another's heart, Allah alone knows. But I can look at my own works, take down what was wrongly raised, and let my heart break now, while breaking can still heal it.",
+    "reflectionBn": "অন্যের ক্ষতি করতে তারা একটা ঘর তুলেছিল, আবার কসম করে বলেছিল উদ্দেশ্য ভালো। আয়াত বলছে, দেয়ালের হিসাব চুকে গেলেও সে ঘরের কিছু একটা রয়ে গেছে: অন্তরের ভেতরে এক সন্দেহ, অন্তর টুকরো টুকরো না হওয়া পর্যন্ত যা যাবে না। আমরা যা গড়ি, তা শুধু বাইরে থাকে না। কাউকে টেক্কা দিতে নেওয়া উদ্যোগ, মিথ্যার উপর দাঁড়ানো সাফল্য হয়তো কবেই শেষ, সবাই ভুলেও গেছে, অথচ ভেতরে তার কাজ চলছেই। শেষ কথাটিতে কেউ শোনেন শুধু মৃত্যু। কেউ শোনেন অনুতাপে ভেঙে পড়া এক অন্তরের কথা, যে তার রবের দিকে ফিরছে। অন্যের অন্তরে কী আছে আমি দেখি না, তা জানেন কেবল আল্লাহ। তবে নিজের কাজগুলোর দিকে তাকাতে পারি। অন্যায়ভাবে যা তুলেছি তা নামিয়ে ফেলতে পারি। আর অন্তরটাকে ভাঙতে দিতে পারি এখনই, যখন ভাঙলে তা সেরেও ওঠে।",
+    "pointsEn": [
+      "What have I built, at work, at home or online, that still leaves me uneasy when I think about why I began it?",
+      "When something I made is criticised or undone, do I feel regret for my part in it, or only anger at whoever undid it?",
+      "Is there a deed I keep calling good mainly because I have never let myself question it?",
+      "What would taking it down look like in practice: an apology, money returned, a claim corrected?",
+      "When did my heart last truly hurt over a wrong I had done, and what did I do with that hurt?"
+    ],
+    "pointsBn": [
+      "কাজে, ঘরে বা অনলাইনে আমি এমন কী গড়েছি, যা কেন শুরু করেছিলাম ভাবলে আজও মনে খচখচ করে?",
+      "আমার গড়া কিছুর সমালোচনা হলে বা তা ভেঙে গেলে আমি কি নিজের দোষের জন্য অনুতপ্ত হই, নাকি যে ভাঙল শুধু তার উপর রাগ করি?",
+      "এমন কোনো কাজ কি আছে, যাকে ভালো বলে যাচ্ছি মূলত এ কারণে যে কখনো নিজেকে তা নিয়ে প্রশ্ন করতে দিইনি?",
+      "সেটা নামিয়ে ফেলা মানে বাস্তবে কী: মাফ চাওয়া, টাকা ফেরত দেওয়া, নাকি ভুল দাবি শুধরে নেওয়া?",
+      "নিজের করা কোনো অন্যায়ের জন্য শেষ কবে আমার অন্তর সত্যিই কেঁদেছে? সেই কষ্ট নিয়ে আমি কী করেছি?"
+    ],
+    "lessonEn": "A wrong you build goes on living in your heart. Take it down and turn back to Allah with real remorse while you still can, and leave other people's hearts to Him.",
+    "lessonBn": "অন্যায় দিয়ে যা গড়বেন, তা আপনার অন্তরেই বাসা বেঁধে থাকবে। সময় থাকতে তা নামিয়ে ফেলুন, সত্যিকার অনুতাপ নিয়ে আল্লাহর দিকে ফিরুন, আর অন্যের অন্তরের হিসাব তাঁর হাতেই ছেড়ে দিন।"
   }
 };
 
