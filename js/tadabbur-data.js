@@ -78201,6 +78201,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Following Allah's guidance is not what puts you in danger. Remember who has kept you safe and fed until now, and take the right step with trust in Him.",
     "lessonBn": "আল্লাহর হিদায়াত মেনে চলা আপনাকে বিপদে ফেলে না। এতদিন কে আপনাকে নিরাপদে রেখেছেন আর খাইয়েছেন, তা মনে করুন, আর তাঁর উপর ভরসা রেখে সঠিক পা-টা বাড়ান।"
+  },
+  "18:93": {
+    "reflectionEn": "On his third journey he comes to a gap between two mountains, and beside it lives a people who can hardly follow a word he says. By another way of reciting the verse, others can hardly follow them. It would have been easy to ride on. A people you cannot understand are easy to call simple, or to leave out of the reckoning. Yet in the very next verse they are speaking, and he is listening, and what they say is clear, urgent and sensible. They had a need all along; it was only waiting for someone patient enough to hear it. Who stands near me whose words come slowly, or in an accent, or in another language? Have I taken their silence for having nothing to say?",
+    "reflectionBn": "তৃতীয় সফরে তিনি এসে পৌঁছান দুই পাহাড়ের মাঝের এক ফাঁকে। পাশেই থাকে এমন এক জাতি, যারা তাঁর কথা প্রায় বোঝেই না। আয়াতটির আরেক পাঠে দেখা যায়, তাদের কথাও অন্যেরা বোঝে না বললেই চলে। পাশ কাটিয়ে চলে যাওয়া সহজ ছিল। যাদের কথা বুঝি না, তাদের বোকা ভাবা সহজ, হিসাবের বাইরে রাখাও সহজ। অথচ ঠিক পরের আয়াতেই তারা কথা বলছে, তিনি শুনছেন, আর তাদের কথা স্পষ্ট, জরুরি, যুক্তিসঙ্গত। প্রয়োজনটা তাদের আগে থেকেই ছিল। অপেক্ষা ছিল শুধু এমন একজনের, যিনি ধৈর্য ধরে শুনবেন। আমার আশপাশে কে আছে, যার কথা আসে ধীরে, ভিন্ন টানে বা অন্য ভাষায়? তার চুপ থাকাকে আমি কি ধরে নিয়েছি, তার বলার কিছু নেই?",
+    "pointsEn": [
+      "Whom do I speak past, or speak over, because understanding them takes longer?",
+      "When someone did not follow me, did I say it again more clearly, or did I decide the fault was theirs?",
+      "Have I ever laughed at an accent or a mistake in someone's speech, and what did it cost them to go on talking?",
+      "Is there a need close to me that I have not heard, because the person who has it cannot put it into my words?",
+      "What knowledge or skill has Allah given me that could help two people understand each other this week?"
+    ],
+    "pointsBn": [
+      "কার কথা বুঝতে একটু বেশি সময় লাগে বলে আমি তাকে এড়িয়ে যাই, বা তার কথার উপর কথা বলি?",
+      "কেউ আমার কথা না বুঝলে আমি কি আরও পরিষ্কার করে আবার বলেছি, নাকি ধরে নিয়েছি দোষটা তারই?",
+      "কারও উচ্চারণ বা কথার ভুল নিয়ে আমি কি কখনো হেসেছি? তারপর মুখ খুলতে তার কতটা কষ্ট হয়েছে?",
+      "আমার খুব কাছে কি এমন কোনো প্রয়োজন আছে, যা আমি শুনিনি, কারণ মানুষটি তা আমার ভাষায় বুঝিয়ে বলতে পারে না?",
+      "আল্লাহ আমাকে এমন কোন জ্ঞান বা দক্ষতা দিয়েছেন, যা দিয়ে এ সপ্তাহে দুজন মানুষকে একে অন্যের কথা বুঝতে সাহায্য করতে পারি?"
+    ],
+    "lessonEn": "Never take a person you cannot understand for a person with nothing to say: slow down, make yourself clear, and listen until their need reaches you.",
+    "lessonBn": "যার কথা বুঝতে পারছেন না, তার বলার কিছু নেই ভাববেন না। একটু থামুন, নিজের কথা পরিষ্কার করুন, আর তার প্রয়োজনটা আপনার কাছে পৌঁছানো পর্যন্ত শুনুন।"
   }
 };
 

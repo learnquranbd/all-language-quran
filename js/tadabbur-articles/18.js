@@ -10007,6 +10007,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:93": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Third Arrival",
+          "bn": "তৃতীয়বার পৌঁছানো"
+        },
+        "p": [
+          {
+            "en": "Hatta idha balagha bayna as-saddayn: until, when he reached the place between the two barriers, he found beside them a people who could hardly understand speech. It is thirteen words in Arabic, and it opens as two earlier verses opened: until, when he reached. In 18:86 he reached the setting of the sun and found a people near it. In 18:90 he reached its rising and found a people without shelter from it. Here there is no sun in the sentence. There are mountains, a gap, and a people described only by their speech.",
+            "bn": "হাত্তা ইযা বালাগা বাইনাস সাদ্দাইন: অবশেষে যখন তিনি দুই প্রাচীরের মাঝখানে পৌঁছলেন, সেখানে পেলেন এমন এক জাতি, যারা কথা প্রায় বোঝেই না। আরবিতে তেরোটি শব্দ। শুরুটা আগের দুটি আয়াতের মতোই: অবশেষে যখন তিনি পৌঁছলেন। ১৮:৮৬ আয়াতে তিনি পৌঁছেছিলেন সূর্যাস্তের জায়গায়, কাছে পেয়েছিলেন এক জাতি। ১৮:৯০ আয়াতে পৌঁছেছিলেন সূর্যোদয়ের জায়গায়, পেয়েছিলেন এমন এক জাতি যাদের রোদ থেকে আড়াল ছিল না। এবারের বাক্যে সূর্য নেই। আছে পাহাড়, একটা ফাঁক, আর এমন এক জাতি যাদের পরিচয় শুধু তাদের কথা দিয়ে।"
+          },
+          {
+            "en": "At-Tabari fills in the road briefly: then he travelled roads and stations and followed paths, until he arrived. As-Sa'di relays from the commentators that he set out from the east, making for the north. The verse gives no direction, so that stays their report. The short sentence that launches each journey, then he followed a way, belongs to the reflections on 18:85 and 18:89. This reflection begins where the road ends, with what stood there and who was living beside it.",
+            "bn": "পথের কথাটা তাবারী সংক্ষেপে জানান: তারপর তিনি নানা পথ ও মনজিল পার হলেন, রাস্তা ধরে চললেন, শেষে পৌঁছলেন। সা'দী তাফসীরকারদের কথা হিসেবে জানান, তিনি পূর্ব দিক থেকে রওনা হয়ে উত্তরের দিকে যাচ্ছিলেন। আয়াত কোনো দিকের কথা বলে না, তাই এটি তাঁদের বর্ণনা হিসেবেই থাকে। প্রতিটি সফরের শুরুতে যে ছোট বাক্য, তারপর তিনি এক পথ ধরলেন, তার আলোচনা আছে ১৮:৮৫ ও ১৮:৮৯ আয়াতে। এ লেখার শুরু পথ যেখানে শেষ: সেখানে কী দাঁড়িয়ে ছিল, আর তার পাশে কারা থাকত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Mountains and One Gap",
+          "bn": "দুই পাহাড়, মাঝে এক ফাঁক"
+        },
+        "p": [
+          {
+            "en": "What were the two barriers? At-Tabari relays the answer through chains to Ibn 'Abbas (RA), Qatada and ad-Dahhak: two mountains. Al-Qurtubi, Ibn Kathir and al-Baghawi say the same, and as-Sa'di speaks of chains of mountains. Ma'arif al-Qur'an explains the word itself: a sadd is whatever becomes a barrier against something, a wall or a mountain, natural or made by hand. Ibn Kathir describes the two as facing each other with an opening between them, and through it Ya'juj and Ma'juj came out to ruin crops and lives.",
+            "bn": "দুই প্রাচীর কী ছিল? তাবারী সনদসহ ইবন আব্বাস (রাঃ), কাতাদা ও দাহহাকের জবাব আনেন: দুটি পাহাড়। কুরতুবী, ইবন কাসীর ও বাগাভীও তা-ই বলেন, আর সা'দী বলেন পর্বতমালার কথা। মাআরিফুল কুরআন শব্দটির অর্থ খুলে দেয়: কোনো কিছুর সামনে যা বাধা হয়ে দাঁড়ায়, তা-ই সাদ্দ। তা দেয়াল হতে পারে, পাহাড়ও হতে পারে; প্রাকৃতিক হতে পারে, মানুষের গড়াও হতে পারে। ইবন কাসীরের বর্ণনায় পাহাড় দুটি মুখোমুখি, মাঝে একটা ফাঁক। সেই ফাঁক দিয়েই ইয়াজূজ ও মাজূজ বেরিয়ে এসে ফসল ও প্রাণ নষ্ট করত।"
+          },
+          {
+            "en": "So the small word bayna, between, holds the whole trouble. Ma'arif al-Qur'an says the mountains stood as a barrier against the raiders, yet they still attacked through the pass. Most of this people's defence was already standing, and they had not built any of it; the harm came by the one place left open. When they speak in 18:94 they ask for a sadd, the same word the verse has just used for the mountains. That link is an observation from the wording, not a commentator's point: they ask for the rest of what the mountains had begun.",
+            "bn": "তাই 'বাইনা', মানে মাঝখানে, এই ছোট শব্দেই পুরো বিপদটা ধরা আছে। মাআরিফুল কুরআন বলে, পাহাড় দুটি হানাদারদের সামনে বাধা হয়ে দাঁড়িয়ে ছিল, তবু তারা মাঝের পথ দিয়ে হামলা করত। এ জাতির সুরক্ষার বেশির ভাগ আগে থেকেই দাঁড়িয়ে ছিল, আর তার কিছুই তাদের গড়া নয়। ক্ষতি আসত খোলা থাকা একটিমাত্র জায়গা দিয়ে। ১৮:৯৪ আয়াতে তারা যা চায়, তা-ও এক সাদ্দ, পাহাড়ের জন্য এ আয়াতে যে শব্দ এসেছে ঠিক সেটিই। এই মিল শব্দ দেখে পাওয়া, কোনো তাফসীরকারের কথা নয়: পাহাড় যা শুরু করেছিল, তারা চেয়েছে তার বাকিটুকু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saddayn or Suddayn",
+          "bn": "সাদ্দাইন, না সুদ্দাইন"
+        },
+        "p": [
+          {
+            "en": "The word is recited in two ways. Al-Baghawi lists the reciter Ibn Kathir (not the commentator), Abu 'Amr and Hafs for as-saddayn, with fatha, which is the text printed here, and the others for as-suddayn, with damma. Is there a difference in sense? 'Ikrima is reported to have said that what people make is sadd and what Allah makes is sudd. Al-Baghawi credits Abu 'Amr with that view too, while at-Tabari has him say that sadd is a barrier between you and a thing, and sudd a film over the eye. Al-Kisa'i held them to be two dialects with one meaning.",
+            "bn": "শব্দটি দুইভাবে তিলাওয়াত হয়। বাগাভীর তালিকায় যবর দিয়ে সাদ্দাইন পড়েন কারী ইবন কাসীর (তাফসীরকার নন), আবু আমর ও হাফস; এখানে ছাপা পাঠও এটিই। বাকিরা পড়েন পেশ দিয়ে, সুদ্দাইন। অর্থে কি তফাত আছে? ইকরিমার নামে বর্ণিত কথা হলো, মানুষ যা বানায় তা সাদ্দ, আর আল্লাহ যা বানান তা সুদ্দ। বাগাভী বলেন, আবু আমরেরও এই মত। তাবারীর বর্ণনায় আবু আমর বলেন অন্য কথা: আপনার আর কোনো জিনিসের মাঝের আড়াল হলো সাদ্দ, আর চোখের উপরের পর্দা হলো সুদ্দ। কিসাঈর মতে দুটি একই অর্থের দুই আঞ্চলিক রূপ।"
+          },
+          {
+            "en": "At-Tabari weighs all this and sides with the last. Both readings are widespread among the reciters of the great cities, he says, and whoever recites either is right. He finds no evidence in the language for the distinction, notes that the early interpreters explained the word without ever separating the two forms, and questions the route by which 'Ikrima's saying came down. In the reflection on 36:9 he gives that same distinction in passing. Here, where he stops to examine it, he sets it aside: both forms mean the barrier between two things.",
+            "bn": "তাবারী সব মত যাচাই করে শেষেরটির পক্ষ নেন। তাঁর কথা, দুটি পাঠই বড় শহরগুলোর কারীদের মধ্যে সুপ্রচলিত, যে যেটিই পড়ুক ঠিক পড়বে। এই পার্থক্যের পক্ষে ভাষা থেকে তিনি কোনো সাক্ষ্য পাননি। আগের যুগের ব্যাখ্যাকারেরাও শব্দটি বোঝাতে গিয়ে দুই রূপকে কখনো আলাদা করেননি। ইকরিমার কথাটি যে পথে এসেছে, তা নিয়েও তিনি প্রশ্ন তোলেন। ৩৬:৯ আয়াতের আলোচনায় দেখা যায়, ঠিক এই পার্থক্যটিই তিনি সেখানে চলতি কথায় উল্লেখ করেছেন। আর এখানে থেমে পরখ করার পর তা সরিয়ে রাখেন: দুই রূপেরই অর্থ দুটি জিনিসের মাঝের আড়াল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Place Names, Lightly Held",
+          "bn": "জায়গার নাম, শুধু বর্ণনা হিসেবে"
+        },
+        "p": [
+          {
+            "en": "Where was this? At-Tabari relays from 'Ata' al-Khurasani, from Ibn 'Abbas (RA), that the two mountains were Armenia and Azerbaijan. Al-Qurtubi repeats the report and says in his own words that they lie in the direction of those two lands. Ibn Kathir does not give those names here; he mentions instead the country of a people known in his own age, which is left out of this reflection. As-Sa'di says only that the ranges were well known in that time, and the Muyassar names no place at all.",
+            "bn": "জায়গাটা কোথায়? তাবারী আতা খুরাসানীর সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, পাহাড় দুটি আরমেনিয়া ও আজারবাইজান। কুরতুবী বর্ণনাটি আবার আনেন, আর নিজের ভাষায় বলেন, পাহাড় দুটি ওই দুই দেশের দিকে। ইবন কাসীর এখানে এই নামগুলো দেন না। তিনি বলেন তাঁর নিজের যুগে পরিচিত এক জাতির দেশের কথা, যা এ আলোচনায় বাদ রাখা হলো। সা'দী শুধু বলেন, পর্বতমালা দুটি সে যুগে সুপরিচিত ছিল। মুয়াসসার কোনো জায়গারই নাম নেয় না।"
+          },
+          {
+            "en": "None of these texts traces a location to the Prophet ﷺ. The names are therefore given here as what they are, the commentators' reports, and this reflection makes no claim of its own about where the gap lies. How Ma'arif al-Qur'an handles the search for the wall is told in the reflection on 18:96. The verse keeps what its listener needs: two heights, an opening, and people living beside it in danger. Nobody has to find the pass on a map to understand what it was like to live there.",
+            "bn": "এসব লেখার কোনোটিতেই জায়গার কথা নবী ﷺ পর্যন্ত পৌঁছায় না। তাই নামগুলো এখানে যা, সেভাবেই দেওয়া হলো: তাফসীরকারদের বর্ণনা। ফাঁকটা কোথায়, সে বিষয়ে এ আলোচনার নিজের কোনো দাবি নেই। প্রাচীরটি খোঁজার প্রশ্নে মাআরিফুল কুরআনের অবস্থান আছে ১৮:৯৬ আয়াতের আলোচনায়। শ্রোতার যা দরকার, আয়াত তা-ই রেখেছে: দুটি উঁচু পাহাড়, একটা খোলা পথ, আর তার পাশে বিপদের মধ্যে থাকা মানুষ। সেখানে থাকা কেমন ছিল, তা বুঝতে মানচিত্রে গিরিপথটা খুঁজে পেতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On Which Side Did They Live",
+          "bn": "তারা থাকত কোন পাশে"
+        },
+        "p": [
+          {
+            "en": "Min dunihima, beside the two of them, is explained in opposite ways. Al-Qurtubi writes: that is, behind them. Al-Baghawi writes: meaning, in front of the two barriers. At-Tabari repeats the verse's own phrase and does not choose a side. The abridged English of Ibn Kathir has before them. No one here argues the case, so both glosses stand. Front and behind also depend on where a person is standing, though none of these commentaries offers that as a way to join them.",
+            "bn": "মিন দূনিহিমা, মানে ওই দুটির পাশে। এর ব্যাখ্যা এসেছে উল্টো দুই দিকে। কুরতুবী লেখেন: অর্থাৎ ও দুটির পেছনে। বাগাভী লেখেন: মানে দুই প্রাচীরের সামনে। তাবারী আয়াতের শব্দটিই আবার বলেন, কোনো পাশ বেছে নেন না। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আছে, সামনে। এ নিয়ে এখানে কেউ যুক্তিতর্কে যাননি, তাই দুটি ব্যাখ্যাই থাকল। সামনে আর পেছনে কথাটা অবশ্য কে কোথায় দাঁড়িয়ে আছে তার উপরও নির্ভর করে। তবে দুই মত মেলাতে এসব তাফসীরের কেউ সে কথা বলেননি।"
+          },
+          {
+            "en": "What is not in doubt is who was exposed. At-Tabari says Dhul-Qarnayn later closed the space between the mountains as a barrier between Ya'juj and Ma'juj and the people on the other side of them, to cut off their harm. The people themselves will ask for a barrier between us and them (18:94). Whichever gloss is taken, they lived within reach of the opening, where whatever came through it would come upon them.",
+            "bn": "কারা বিপদের মুখে ছিল, তাতে সন্দেহ নেই। তাবারী বলেন, যুলকারনাইন পরে দুই পাহাড়ের মাঝখানটা বন্ধ করে দেন। সেটা আড়াল হয়ে দাঁড়ায় একদিকে ইয়াজূজ ও মাজূজ আর অন্যদিকে ওপাশের মানুষদের মধ্যে, যাতে তাদের অনিষ্ট আর না পৌঁছায়। এ জাতি নিজেরাও চাইবে এমন আড়াল, যা থাকবে আমাদের ও তাদের মাঝে (১৮:৯৪)। যে ব্যাখ্যাই ধরা হোক, তারা থাকত খোলা পথটার নাগালে। ওখান দিয়ে যা আসত, তাদের উপরেই এসে পড়ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Understanding, and Being Understood",
+          "bn": "বোঝা, আর বোঝাতে পারা"
+        },
+        "p": [
+          {
+            "en": "The verb too is recited in two ways. Yafqahuna, from faqiha, means they understand: they could hardly understand speech. At-Tabari gives it to most reciters of Medina and Basra and some of Kufa, and it is the text printed here. Yufqihuna, from afqaha, means they make someone understand: they could hardly make speech understood. At-Tabari gives that to most of the Kufans; al-Qurtubi and al-Baghawi name Hamza and al-Kisa'i. In the first reading the words of others do not reach this people. In the second, their words do not reach others.",
+            "bn": "ক্রিয়াটিও দুইভাবে তিলাওয়াত হয়। ইয়াফকাহূনা এসেছে ফাকিহা থেকে, মানে তারা বোঝে। তখন অর্থ: তারা কথা প্রায় বোঝেই না। তাবারীর হিসাবে মদিনা ও বসরার বেশির ভাগ আর কুফার কিছু কারী এভাবে পড়েন, এখানে ছাপা পাঠও এটিই। ইউফকিহূনা এসেছে আফকাহা থেকে, মানে তারা অন্যকে বোঝায়। তখন অর্থ: তারা নিজেদের কথা প্রায় বোঝাতেই পারে না। তাবারী বলেন, কুফার বেশির ভাগ কারী এভাবে পড়েন। কুরতুবী ও বাগাভী নাম করেন হামযা ও কিসাঈর। প্রথম পাঠে অন্যের কথা এ জাতির কাছে পৌঁছায় না। দ্বিতীয় পাঠে তাদের কথা অন্যের কাছে পৌঁছায় না।"
+          },
+          {
+            "en": "The commentators do not make them compete. At-Tabari says neither reading pushes the other away, since the people could well have been both: slow to grasp what others said, and hardly able to make others grasp what they said. Al-Qurtubi calls both readings sound and joins them in one line: they do not understand from others, and they do not make others understand. Al-Baghawi brings the same two-sided sense from Ibn 'Abbas (RA): they understand no one's speech, and people do not understand theirs.",
+            "bn": "তাফসীরকারেরা দুই পাঠকে প্রতিদ্বন্দ্বী বানান না। তাবারী বলেন, একটি পাঠ অন্যটিকে হটিয়ে দেয় না। এ জাতির মধ্যে দুটিই থাকা সম্ভব: অন্যের কথা বুঝতে কষ্ট, আবার নিজের কথা বোঝাতেও কষ্ট। কুরতুবীর মতে দুটি পাঠই সহীহ, আর তিনি এক বাক্যে দুটিকে মেলান: তারা অন্যের কথা বোঝে না, অন্যকে বোঝাতেও পারে না। বাগাভী ইবন আব্বাস (রাঃ) থেকে একই রকম দুমুখী অর্থ আনেন: তারা কারও কথা বোঝে না, মানুষও তাদের কথা বোঝে না।"
+          },
+          {
+            "en": "Nearly the same wording comes in 4:78, la yakaduna yafqahuna hadithan, and there it is a rebuke: people were told something plain and would not take it in. The reflection on 4:78 tells that story. Here the commentators look mostly to language and distance. The same verb can name a refusal in one place and a barrier in another, so it is worth asking which one is in front of us before we blame a person for not understanding.",
+            "bn": "প্রায় একই শব্দ এসেছে ৪:৭৮ আয়াতে, লা ইয়াকাদূনা ইয়াফকাহূনা হাদীসা। সেখানে কথাটা তিরস্কার: তাদের সোজা কথা বলা হয়েছিল, তারা তা নিতে চায়নি। সে আলোচনা আছে ৪:৭৮ আয়াতে। এখানে তাফসীরকারেরা কারণ খোঁজেন মূলত ভাষায় আর দূরত্বে। একই ক্রিয়া এক জায়গায় বোঝায় বুঝতে না চাওয়া, আরেক জায়গায় বোঝার পথে বাধা। তাই কেউ কথা না বুঝলে তাকে দোষ দেওয়ার আগে ভেবে দেখা ভালো, সামনে আসলে কোনটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Language of Their Own",
+          "bn": "তাদের নিজেদের ভাষা ছিল"
+        },
+        "p": [
+          {
+            "en": "They were not a people without speech. At-Tabari's gloss is exact: they could hardly understand the words of any speaker except their own speech. The Muyassar agrees: they hardly knew the speech of others. Ibn Kathir gives two causes, that their language was foreign and that they lived far from other people. At-Tabari leaves the cause open, in their tongues or in their manner of speaking. As-Sa'di names the foreignness of their tongues, and adds that their minds and hearts were closed to it as well.",
+            "bn": "তারা ভাষাহীন জাতি ছিল না। তাবারীর ব্যাখ্যা এখানে মাপা: নিজেদের কথা ছাড়া অন্য কোনো বক্তার কথা তারা প্রায় বুঝত না। মুয়াসসারও তা-ই বলে: অন্যদের কথা তারা প্রায় জানতই না। ইবন কাসীর দুটি কারণ বলেন: তাদের ভাষা ছিল অচেনা, আর তারা থাকত মানুষজন থেকে দূরে। তাবারী কারণটা খোলা রাখেন: হয় তাদের জিহ্বায়, নয় তাদের কথা বলার ধরনে। সা'দী বলেন তাদের ভাষা অচেনা হওয়ার কথা, সঙ্গে যোগ করেন, তাদের মন ও অন্তরও অন্যের কথার কাছে বন্ধ ছিল।"
+          },
+          {
+            "en": "Whatever the cause, it did not empty them of sense. In the next verse the same people name their danger, propose a remedy and offer to pay for it. So this must be said plainly: the verse describes one people in one story, and it licenses nothing against any living person or community. It gives no one leave to mock an accent, a dialect, a stammer or a foreign tongue, and no living nation is to be identified with this people. The Qur'an counts the difference of tongues among Allah's signs (30:22), and forbids one people to ridicule another (49:11).",
+            "bn": "কারণ যা-ই হোক, বিচারবুদ্ধি তাদের ঠিকই ছিল। পরের আয়াতে এই মানুষেরাই নিজেদের বিপদের নাম বলে, প্রতিকারের প্রস্তাব দেয়, খরচ দিতেও চায়। তাই কথাটা সোজাসুজি বলা দরকার: আয়াতটি একটি কাহিনির একটি জাতির বর্ণনা দেয়, আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। কারও উচ্চারণ, আঞ্চলিক টান, তোতলামি বা ভিন্ন ভাষা নিয়ে ঠাট্টা করার সুযোগ এখানে নেই। আজকের কোনো জাতিকে এই জাতি বলে চিহ্নিত করারও সুযোগ নেই। কুরআন ভাষার ভিন্নতাকে আল্লাহর নিদর্শনের মধ্যে গোনে (৩০:২২), আর এক জাতিকে আরেক জাতি নিয়ে উপহাস করতে নিষেধ করে (৪৯:১১)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Words Crossed the Gap",
+          "bn": "কথা যেভাবে পৌঁছল"
+        },
+        "p": [
+          {
+            "en": "If they could hardly understand, how does 18:94 open with they said? Al-Baghawi raises the question there and answers with an interpreter, as the reflection on 18:94 tells. As-Sa'di answers it here. Among the means Allah had given Dhul-Qarnayn, he says, were means of knowledge by which he understood the tongues of that people and made himself understood to them; he spoke with them and they spoke with him. In as-Sa'di's telling, the gift reaches them as understanding before it reaches them as a wall.",
+            "bn": "তারা যদি কথা প্রায় না-ই বোঝে, তাহলে ১৮:৯৪ আয়াত 'তারা বলল' দিয়ে শুরু হয় কীভাবে? বাগাভী সেখানে প্রশ্নটি তোলেন, জবাব দেন দোভাষীর কথা বলে; তা আছে ১৮:৯৪ আয়াতের আলোচনায়। সা'দী জবাব দেন এখানেই। তাঁর কথা, আল্লাহ যুলকারনাইনকে যেসব উপায় দিয়েছিলেন, তার মধ্যে জ্ঞানের উপায়ও ছিল। তা দিয়ে তিনি ওই জাতির ভাষা বুঝেছেন, তাদেরও বুঝিয়েছেন। তিনি তাদের সঙ্গে কথা বলেছেন, তারাও তাঁর সঙ্গে বলেছে। সা'দীর বর্ণনায় আল্লাহর সেই দান তাদের কাছে আগে আসে বোঝাপড়া হয়ে, প্রাচীর হয়ে আসে পরে।"
+          },
+          {
+            "en": "None of these commentaries attaches a hadith about this people to the verse. The sound narration Ibn Kathir brings concerns Ya'juj and Ma'juj, and its subject is treated at 18:94. Two general narrations, not tied to this verse, show the care the Prophet ﷺ took to be understood. Al-Bukhari (95) has from Anas (RA): \"Whenever the Prophet (ﷺ) spoke a sentence (said a thing), he used to repeat it thrice so that the people could understand it properly from him and whenever he asked permission to enter, (he knocked the door) thrice with greeting.\"",
+            "bn": "এ জাতিকে নিয়ে কোনো হাদীস এসব তাফসীরের কেউ এ আয়াতের সঙ্গে জোড়েননি। ইবন কাসীর যে সহীহ বর্ণনা আনেন, তা ইয়াজূজ ও মাজূজকে নিয়ে; সে বিষয় আছে ১৮:৯৪ আয়াতে। তবে দুটি সাধারণ বর্ণনা আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়। মানুষ যেন বোঝে, সেদিকে নবী ﷺ কতটা যত্ন নিতেন, তা সেখানে দেখা যায়। বুখারী (৯৫) আনাস (রাঃ) থেকে বর্ণনা করেন: \"নবী ﷺ যখন কোনো কথা বলতেন, তা তিনবার ফিরিয়ে বলতেন, যাতে তাঁর কথা বোঝা যায়। আর যখন কোনো লোকজনের কাছে এসে তাদের সালাম দিতেন, তিনবার সালাম দিতেন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Abu Dawud (4839), who gives no grading with it, has from 'A'isha (RA): \"The Messenger of Allah (ﷺ) spoke in a distinct manner so that anyone who listened to him could understand it.\" Musa (AS) had asked for the same thing before he went to Pharaoh, that they might understand his speech (20:28). Being understood was something a prophet prayed for, and something our Prophet ﷺ worked at, sentence by sentence.",
+            "bn": "আবু দাউদ (৪৮৩৯) উম্মুল মুমিনীন আয়েশা (রাঃ) থেকে বর্ণনা করেন, সঙ্গে কোনো মান উল্লেখ করেননি: \"রাসূলুল্লাহ ﷺ-এর কথা ছিল স্পষ্ট ও আলাদা আলাদা, যে-ই শুনত সে-ই বুঝত।\" (আমাদের অনুবাদ) ফিরআউনের কাছে যাওয়ার আগে মূসা (আঃ)-ও এটাই চেয়েছিলেন, যেন তারা তাঁর কথা বোঝে (২০:২৮)। মানুষ যেন কথা বোঝে, এর জন্য এক নবী দোয়া করেছেন। আর আমাদের নবী ﷺ প্রতিটি কথায় সেই যত্ন নিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Wall, a Conversation",
+          "bn": "প্রাচীরের আগে কথাবার্তা"
+        },
+        "p": [
+          {
+            "en": "The order of the story is worth keeping. The first thing found at the gap is a difficulty with words; iron and copper come later. Had the traveller judged these people by how little they could follow, he would never have learned what threatened them, and no barrier would have risen. Many needs near us stay hidden the same way: with the new neighbour, the worker from another country, the parent whose hearing is going, the child who cannot yet explain. The verse leaves us a plain task, to slow down, say it again, and stay until we have understood.",
+            "bn": "কাহিনির ক্রমটা মনে রাখার মতো। ফাঁকটার কাছে এসে প্রথম যা সামনে পড়ে, তা কথা বোঝার অসুবিধা। লোহা আর তামা আসে পরে। মানুষগুলো কত কম বোঝে, তা দেখেই যদি মুসাফির তাদের বিচার করে ফেলতেন, তাহলে তাদের বিপদের কথা জানাই হতো না, প্রাচীরও উঠত না। আমাদের আশপাশের অনেক প্রয়োজন এভাবেই আড়ালে থেকে যায়: নতুন প্রতিবেশীর, ভিনদেশি শ্রমিকের, কানে কম শোনা মা-বাবার, যে শিশু এখনো গুছিয়ে বলতে পারে না তার। আয়াত আমাদের হাতে সহজ একটা কাজ দিয়ে যায়: একটু থামা, আবার বলা, আর না বোঝা পর্যন্ত পাশে থাকা।"
+          }
+        ]
+      }
+    ]
+  },
   "18:94": {
     "sections": [
       {
