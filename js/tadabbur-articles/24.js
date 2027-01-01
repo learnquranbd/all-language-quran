@@ -2983,6 +2983,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "24:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "When the Knock Goes Unanswered",
+          "bn": "কড়া নাড়লাম, সাড়া নেই"
+        },
+        "p": [
+          {
+            "en": "The verse just before, 24:27, taught how to come to a door: seek leave, and greet. The present verse takes up what may happen next. Fa-in lam tajidu fiha ahadan: if you find no one in them, do not enter until you are given leave. And if you are told irji'u, go back, then go back. Two outcomes, and neither of them is the welcome the visitor hoped for. Twenty-two words are given to the person left standing outside.",
+            "bn": "দরজায় কীভাবে আসতে হয়, আগের আয়াত ২৪:২৭ তা শিখিয়েছে: অনুমতি চাইতে হবে, সালাম দিতে হবে। তারপর কী হতে পারে, এ আয়াত সে কথা ধরে। ফাইন লাম তাজিদূ ফীহা আহাদান: সেখানে কাউকে না পেলে ঢুকবে না, যতক্ষণ না তোমাদের অনুমতি দেওয়া হয়। আর যদি বলা হয় ইরজিঊ, ফিরে যাও, তবে ফিরে যাবে। পরিণতি দুটি, আর কোনোটিই সেই অভ্যর্থনা নয় যার আশায় মানুষটি এসেছিল। বাইরে দাঁড়িয়ে থাকা মানুষটির জন্যই আয়াতের বাইশটি শব্দ।"
+          },
+          {
+            "en": "At-Tabari fills out the first clause: if you find no one in them who gives you leave to come in, do not go in, because they are not yours, and entering them is not lawful for you except by the leave of their owners. Al-Baghawi words it almost the same way. The Muyassar says to wait until there is someone who can give leave. Al-Qurtubi adds that leave is valid from the young as well as the old; his example is Anas ibn Malik (RA), who used to seek leave of the Prophet ﷺ before he came of age.",
+            "bn": "প্রথম কথাটির অর্থ তাবারী খুলে বলেন: ভেতরে ঢোকার অনুমতি দেবে এমন কাউকে না পেলে ঢুকবে না। কারণ ঘরগুলো তোমাদের নয়, মালিকের অনুমতি ছাড়া সেখানে ঢোকা তোমাদের জন্য হালাল নয়। বাগাভীর কথাও প্রায় একই। মুয়াসসার বলে, অনুমতি দেওয়ার মতো কাউকে পাওয়া পর্যন্ত ঢোকা যাবে না। কুরতুবী যোগ করেন, অনুমতির ব্যাপারটা ছোট-বড় সবার বেলায়ই খাটে। তাঁর উদাহরণ আনাস ইবন মালিক (রাঃ), যিনি বালেগ হওয়ার আগেই নবী ﷺ-এর কাছে অনুমতি চাইতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One, or No Belongings",
+          "bn": "কেউ নেই, নাকি মাল নেই"
+        },
+        "p": [
+          {
+            "en": "The first clause sounds plain, yet one early voice heard something else in it. At-Tabari reports through several chains that Mujahid explained 'if you find no one in them' as: if you have no mata', no belongings, in them, then do not enter except with leave. On that reading the clause is less about who is at home than about whether the visitor has anything of his own inside. The word mata' itself comes in the next verse, 24:29, where houses that nobody lives in are discussed.",
+            "bn": "প্রথম কথাটি শুনতে সোজা। তবু প্রথম যুগের একজন এতে অন্য কিছু শুনেছেন। তাবারী কয়েকটি সনদে বর্ণনা করেন, 'সেখানে কাউকে না পেলে' কথাটির ব্যাখ্যা মুজাহিদ করেছেন এভাবে: সেখানে তোমাদের কোনো মাতা', মানে মালপত্র, না থাকলে অনুমতি ছাড়া ঢুকবে না। এ অর্থে প্রশ্নটা ঘরে কে আছে তা নিয়ে ততটা নয়, যতটা আগন্তুকের নিজের কিছু ভেতরে আছে কি না তা নিয়ে। মাতা' শব্দটি এসেছে পরের আয়াত ২৪:২৯-এ, যেখানে এমন ঘরের কথা আছে যাতে কেউ বাস করে না।"
+          },
+          {
+            "en": "At-Tabari calls this far from what Arab speech conveys. The Arabs hardly ever say 'there is no one in such a place' unless they mean that no human being is there; of goods and other things they do not say it. Al-Qurtubi agrees that the reading is very weak, and guesses at how Mujahid came to it: perhaps he held that an unlived-in house is entered without leave only when the one entering has goods there. For al-Qurtubi the sound view is that this verse is tied to the one before it.",
+            "bn": "তাবারীর মতে, আরবদের কথা থেকে যা বোঝা যায়, এ ব্যাখ্যা তা থেকে দূরে। আরবরা যখন বলে 'অমুক জায়গায় কেউ নেই', তখন প্রায় সব সময়ই বোঝায় সেখানে কোনো মানুষ নেই। মালপত্র বা অন্য জিনিসের বেলায় তারা এভাবে বলে না। কুরতুবীও ব্যাখ্যাটিকে খুবই দুর্বল বলেন। মুজাহিদ কীভাবে এ কথায় পৌঁছালেন, তা নিয়ে তিনি একটা অনুমানও করেন: হয়তো মুজাহিদ মনে করতেন, যে ঘরে কেউ থাকে না, সেখানে অনুমতি ছাড়া ঢোকা যায় কেবল নিজের মাল থাকলে। কুরতুবীর কাছে সঠিক কথা হলো, এ আয়াত আগের আয়াতের সঙ্গেই বাঁধা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lock You Cannot See",
+          "bn": "চোখে দেখা যায় না যে তালা"
+        },
+        "p": [
+          {
+            "en": "What if the door is standing open? Al-Qurtubi answers in a striking line. It makes no difference whether the door is shut or open, he says, because the law has already shut it by forbidding entry, until leave from its owner opens it. Ibn Kathir gives the reason as property: to walk in is to make use of what belongs to another without his leave, and he may give it or not, as he wishes. By that reasoning an open door, a low wall or a key left under a mat is not an answer.",
+            "bn": "দরজা যদি খোলাই থাকে? কুরতুবীর জবাব মনে রাখার মতো। তিনি বলেন, দরজা বন্ধ হোক বা খোলা, একই কথা। ঢোকা নিষেধ করে শরীয়ত নিজেই তা বন্ধ করে রেখেছে, মালিকের অনুমতিতেই কেবল তা খোলে। ইবন কাসীর কারণ হিসেবে মালিকানার কথা বলেন। ঢুকে পড়া মানে অন্যের জিনিস তার অনুমতি ছাড়া ব্যবহার করা, আর সে চাইলে অনুমতি দেবে, না চাইলে দেবে না। সে হিসেবে খোলা দরজা, নিচু দেয়াল বা পাপোশের নিচে রাখা চাবি, এর কোনোটিই অনুমতি নয়।"
+          },
+          {
+            "en": "The eyes are held back as well as the feet. Al-Qurtubi says the visitor should come to the door and seek leave in a way that gives him no view of the house, either as he arrives or as he turns away. He and al-Baghawi both recall here the hadith of Sahl ibn Sa'd (RA), which ties the asking of leave to sight; its wording is in the reflection on 24:27. Al-Baghawi's advice fits beside it: whoever stands waiting does not look through the crack of a closed door.",
+            "bn": "শুধু পা নয়, চোখকেও থামতে হয়। কুরতুবী বলেন, আগন্তুক দরজায় আসবেন আর অনুমতি চাইবেন এমনভাবে, যাতে ঘরের ভেতরটা তাঁর চোখে না পড়ে। আসার সময়ও না, ফেরার সময়ও না। তিনি ও বাগাভী দুজনেই এখানে সাহল ইবন সা'দ (রাঃ)-এর হাদীস স্মরণ করেন, যেখানে অনুমতি চাওয়ার কারণ বলা হয়েছে দৃষ্টি। হাদীসটির ভাষা আছে ২৪:২৭ আয়াতের আলোচনায়। বাগাভীর উপদেশও এর পাশে মানায়: দাঁড়িয়ে অপেক্ষা করার সময় বন্ধ দরজার ফাঁক দিয়ে ভেতরে তাকাবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Do Not Camp on the Doorstep",
+          "bn": "দোরগোড়ায় গেড়ে বসা নয়"
+        },
+        "p": [
+          {
+            "en": "Then the second case: wa-in qila lakumu rji'u, and if it is said to you, go back. Ibn Kathir takes it to cover being turned away from the door before leave was given or even after it. What does going back rule out? Sa'id ibn Jubayr, in Ibn Kathir, says: do not stand at people's doors. Qatada, in al-Baghawi, says that whoever is not given leave should not sit down at the door, for people have needs. The Muyassar adds a word about manner: do not press them.",
+            "bn": "এবার দ্বিতীয় অবস্থা: ওয়া ইন কীলা লাকুমু-রজিঊ, আর যদি তোমাদের বলা হয়, ফিরে যাও। ইবন কাসীরের মতে দরজা থেকে ফিরিয়ে দেওয়াটা অনুমতির আগেও হতে পারে, এমনকি পরেও হতে পারে। ফিরে যাওয়া বলতে তাহলে কোন কাজ বাদ পড়ে? ইবন কাসীরের উদ্ধৃতিতে সাঈদ ইবন জুবাইর বলেন, মানুষের দরজায় দাঁড়িয়ে থেকো না। বাগাভীর উদ্ধৃতিতে কাতাদা বলেন, অনুমতি না পেলে কেউ যেন দরজায় বসে না থাকে, কারণ মানুষের নানা প্রয়োজন থাকে। মুয়াসসার আচরণের কথাটাও যোগ করে: পীড়াপীড়ি কোরো না।"
+          },
+          {
+            "en": "Waiting is not always wrong, though. Al-Baghawi's note goes on: if someone comes, does not ask for leave, and sits at the door to wait, that is allowed. He tells of Ibn 'Abbas (RA), who would come to the door of the Ansar in search of hadith and sit there without asking, until the man came out. Told that he should have let him know, he would say that this is how we were ordered to seek knowledge. Al-Baghawi gives no chain for it. Ma'arif al-Qur'an relates a similar account and sees in it respect for the scholar.",
+            "bn": "তবে অপেক্ষা মানেই দোষ নয়। বাগাভীর আলোচনায় এরপরই আছে: কেউ এসে অনুমতি না চেয়ে দরজায় বসে অপেক্ষা করলে তা জায়েয। তিনি ইবন আব্বাস (রাঃ)-এর কথা বলেন। হাদীসের খোঁজে তিনি আনসারদের দরজায় আসতেন, আর অনুমতি না চেয়ে বসে থাকতেন, যতক্ষণ না মানুষটি নিজে বের হন। আমাকে জানালেন না কেন, এমন কথা শুনলে তিনি বলতেন, এভাবেই আমাদের ইলম খুঁজতে বলা হয়েছে। বাগাভী এর কোনো সনদ দেননি। মাআরিফুল কুরআনও কাছাকাছি একটি বর্ণনা আনে, আর তাতে দেখে আলেমের প্রতি সম্মান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Even He Turned Back",
+          "bn": "তিনিও ফিরে গিয়েছিলেন"
+        },
+        "p": [
+          {
+            "en": "Who was ever sent away from a door? Al-Qurtubi, explaining this verse, answers with two names: the Prophet ﷺ at the door of Sa'd (RA), and Abu Musa (RA) at the door of 'Umar (RA). Abu Dawud (5185) tells the first through Qays, the son of Sa'd ibn 'Ubadah (RA). The Prophet ﷺ greeted them from outside three times. Each time Sa'd (RA) answered in a low voice, and when his son asked why he did not give leave, he said to let him greet them more. After the third greeting the Prophet ﷺ went away.",
+            "bn": "দরজা থেকে কে কবে ফিরে গেছেন? এ আয়াতের ব্যাখ্যায় কুরতুবী দুটি নাম বলেন: সা'দ (রাঃ)-এর দরজায় নবী ﷺ, আর উমর (রাঃ)-এর দরজায় আবু মূসা (রাঃ)। প্রথম ঘটনাটি আবু দাউদ (৫১৮৫) বর্ণনা করেন সা'দ ইবন উবাদা (রাঃ)-এর ছেলে কাইসের সূত্রে। নবী ﷺ বাইরে থেকে তিনবার সালাম দিলেন। প্রতিবারই সা'দ (রাঃ) নিচু গলায় জবাব দিলেন। ছেলে জিজ্ঞেস করলেন, অনুমতি দিচ্ছেন না কেন? তিনি বললেন, থাক, তিনি আমাদের আরও সালাম দিন। তৃতীয় সালামের পর নবী ﷺ ফিরে চললেন।"
+          },
+          {
+            "en": "Sa'd (RA) ran after him and explained: 'I heard your greetings and responded in a lower tone so that you might give us many greetings.' The Prophet ﷺ went back with him and shared their meal. Abu Dawud gives no grading, and notes that two narrators passed it on without naming Qays. Of Abu Musa (RA) the reflection on 24:27 tells: three times unanswered, then home, on the Prophet's own word. Ma'arif al-Qur'an says that whoever is silent after three knocks may be praying or washing, or may not wish to meet just then.",
+            "bn": "সা'দ (রাঃ) পেছন পেছন গিয়ে বুঝিয়ে বললেন: 'আমি আপনার সালাম শুনেছি, আর নিচু স্বরে জবাব দিয়েছি, যাতে আপনি আমাদের বেশি বেশি সালাম দেন' (আমাদের অনুবাদ)। নবী ﷺ তাঁর সঙ্গে ফিরে এলেন আর তাঁদের সঙ্গে খাবার খেলেন। আবু দাউদ কোনো মান বলেননি, শুধু জানিয়েছেন দুজন বর্ণনাকারী কাইসের নাম ছাড়াই এটি বর্ণনা করেছেন। আবু মূসা (রাঃ)-এর কথা আছে ২৪:২৭ আয়াতের আলোচনায়: তিনবার সাড়া না পেয়ে নবী ﷺ-এরই কথা মেনে তিনি ফিরে যান। মাআরিফুল কুরআন বলে, তিনবার কড়া নাড়ার পরও যিনি চুপ, তিনি হয়তো নামাযে বা গোসলে আছেন, কিংবা তখন দেখা করতে চাইছেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Hoped to Be Refused",
+          "bn": "ফিরিয়ে দিক, এই ছিল আশা"
+        },
+        "p": [
+          {
+            "en": "One early Muslim heard this verse and wanted to be turned away. At-Tabari, al-Qurtubi and Ibn Kathir all carry it from Qatada, who names him only as a man of the Muhajirun, the emigrants. In at-Tabari's text he says: 'All my life I have sought this verse and have not attained it: that I should ask leave of one of my brothers and he should say to me, go back, and I should go back rejoicing' (our translation). He gave the verse itself as his reason: it is purer for you.",
+            "bn": "প্রথম যুগের একজন মুসলিম এ আয়াত শুনে চাইতেন, কেউ তাঁকে দরজা থেকে ফিরিয়ে দিক। তাবারী, কুরতুবী ও ইবন কাসীর তিনজনই কাতাদা থেকে কথাটি এনেছেন। কাতাদা তাঁর নাম বলেননি, শুধু বলেছেন মুহাজিরদের একজন। তাবারীর বর্ণনায় তিনি বলেন: 'সারা জীবন আমি এই আয়াতটি খুঁজেছি, কিন্তু পাইনি: আমি আমার কোনো ভাইয়ের কাছে অনুমতি চাইব, সে আমাকে বলবে ফিরে যাও, আর আমি খুশিমনে ফিরে যাব' (আমাদের অনুবাদ)। কারণ হিসেবে তিনি আয়াতের কথাটিই বলেছেন: এটাই তোমাদের জন্য বেশি পবিত্র।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an passes on the same longing as one found among people of past ages, and explains that they hoped for the reward of acting on this command. It is worth pausing over what he had noticed. Most commands can be looked for and carried out. This one can only be obeyed on the day somebody says no to you. He kept asking leave of his brothers, none of them sent him back, and he felt he had missed something. The refusal most of us dread was, for him, a verse still waiting to be lived.",
+            "bn": "মাআরিফুল কুরআন একই আকাঙ্ক্ষার কথা আনে আগের যুগের মানুষদের নামে। তার ব্যাখ্যা, এ হুকুমের উপর আমল করার সওয়াবটুকু তাঁরা পেতে চাইতেন। মানুষটি কী ধরতে পেরেছিলেন, একটু থেমে ভাবার মতো। বেশির ভাগ হুকুম নিজে এগিয়ে গিয়ে পালন করা যায়। এটি পালন করা যায় কেবল সেদিন, যেদিন কেউ আপনাকে 'না' বলে দেয়। তিনি ভাইদের কাছে বারবার অনুমতি চেয়েছেন, কেউ তাঁকে ফিরিয়ে দেননি, আর তাঁর মনে হয়েছে কী যেন বাদ রয়ে গেল। যে ফিরিয়ে দেওয়াকে আমরা ভয় পাই, তাঁর কাছে তা ছিল আমলের অপেক্ষায় থাকা এক আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Walk Home Cleans",
+          "bn": "ফেরার পথে যা ধুয়ে যায়"
+        },
+        "p": [
+          {
+            "en": "Huwa azka lakum: it is purer for you. At-Tabari asks what huwa, it, points to, and answers: the act contained in go back. Your going back, when you are told to and not let in, is purer for you with Allah. Al-Baghawi glosses it as purer and better for you. As-Sa'di hears two things in azka: it does more to cleanse you of bad deeds, and more to make you grow through good ones. The same word returns two verses later, in 24:30, for the lowered gaze.",
+            "bn": "হুয়া আযকা লাকুম: এটাই তোমাদের জন্য বেশি পবিত্র। 'হুয়া', মানে 'এটা', কীসের দিকে ইশারা করছে? তাবারীর জবাব, 'ফিরে যাও' কথার ভেতরে যে কাজটি আছে তার দিকে। ভেতরে আসতে না দিয়ে ফিরে যেতে বললে তোমাদের ফিরে যাওয়াটাই আল্লাহর কাছে তোমাদের জন্য বেশি পবিত্র। বাগাভী অর্থ করেন, বেশি পবিত্র ও বেশি কল্যাণকর। সা'দী আযকা শব্দে দুটি কথা শোনেন: এতে গুনাহ থেকে বেশি পরিষ্কার হওয়া যায়, আবার নেকিতেও বেশি বেড়ে ওঠা যায়। দুই আয়াত পরে ২৪:৩০-এ শব্দটি আবার এসেছে, চোখ নিচু রাখার প্রসঙ্গে।"
+          },
+          {
+            "en": "What is there to clean? As-Sa'di names it. Do not refuse to go back, he says, and do not be angry about it. The owner of the house has not withheld a right that was due to you; he is giving something freely, and he may allow or decline. So let no one be seized by pride and distaste at this. The Muyassar gives the host's side of the same purity: a person has states in which he would hate for anyone to see him. The visitor who leaves is spared a grudge, and the one inside is spared exposure.",
+            "bn": "কী পরিষ্কার হওয়ার কথা? সা'দী তা নাম ধরে বলেন। ফিরে যেতে অস্বীকার কোরো না, রাগও কোরো না। ঘরের মালিক তোমার কোনো পাওনা হক আটকে রাখেননি। তিনি যা দেন তা নিজের খুশিতে দেন, চাইলে অনুমতি দেবেন, চাইলে মানা করবেন। তাই এ অবস্থায় কাউকে যেন অহংকার আর বিরক্তি পেয়ে না বসে। একই পবিত্রতার অন্য দিকটা, ঘরের মানুষের দিকটা, বলে মুয়াসসার: মানুষের এমন অনেক অবস্থা থাকে, যা অন্য কেউ দেখুক তা সে চায় না। যিনি ফিরে গেলেন তিনি মনের ক্ষোভ থেকে বাঁচলেন, আর যিনি ভেতরে তিনি বাঁচলেন অপ্রস্তুত হওয়া থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The One Inside Owes Something Too",
+          "bn": "ঘরের মানুষেরও দায় আছে"
+        },
+        "p": [
+          {
+            "en": "Could a host hide behind this verse and turn everyone away? Ma'arif al-Qur'an sets a second teaching beside it. The visitor is told not to take offence, and the host is told that visitors have a right over him: to call them in, show them respect and listen to them, and not to refuse without a serious excuse or a genuine reason. For this it cites a saying of the Prophet ﷺ. So the verse speaks to the one at the door, and the hadith speaks to the one behind it.",
+            "bn": "এ আয়াতের আড়ালে বসে কেউ কি সবাইকে ফিরিয়ে দিতে পারে? মাআরিফুল কুরআন এর পাশে দ্বিতীয় একটি শিক্ষা রাখে। আগন্তুককে বলা হয়েছে মনে কষ্ট না নিতে। আর গৃহকর্তাকে বলা হয়েছে, যারা দেখা করতে আসে তাঁর উপর তাদের হক আছে: তাদের ভেতরে ডাকা, সম্মান করা, কথা শোনা, আর বড় কোনো ওজর বা সত্যিকারের কারণ ছাড়া ফিরিয়ে না দেওয়া। এর দলিল হিসেবে নবী ﷺ-এর একটি কথা আনা হয়েছে। দরজার এপাশের মানুষটির সঙ্গে কথা বলছে আয়াত, ওপাশের মানুষটির সঙ্গে হাদীস।"
+          },
+          {
+            "en": "The saying is in Sahih al-Bukhari (1974), in a short narration from 'Abdullah ibn 'Amr ibn al-'As (RA), whom the Prophet ﷺ had come to see: 'your guest has a right on you, and your wife has a right on you.' Its setting there is not doors but worship: 'Abdullah (RA) then asked about the fasting of Dawud (AS), and was told it was half of the year. Even voluntary fasting is to leave room for the people who come to us. The hadith is general, and it was not said about this verse.",
+            "bn": "কথাটি আছে সহীহ বুখারীতে (১৯৭৪), আবদুল্লাহ ইবন আমর ইবনুল আস (রাঃ)-এর একটি ছোট বর্ণনায়। নবী ﷺ তাঁর কাছে এসেছিলেন। তিনি বলেন: 'তোমার কাছে যারা দেখা করতে আসে, তোমার উপর তাদের হক আছে, আর তোমার উপর তোমার স্ত্রীরও হক আছে' (আমাদের অনুবাদ)। সেখানে প্রসঙ্গ দরজা নয়, ইবাদত। এরপর আবদুল্লাহ (রাঃ) দাঊদ (আঃ)-এর রোযার কথা জিজ্ঞেস করেন, আর জবাব পান, বছরের অর্ধেক। যাঁরা আমাদের কাছে আসেন, নফল রোযাও তাঁদের জন্য জায়গা রাখবে। হাদীসটি সাধারণ, এ আয়াত প্রসঙ্গে বলা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Witness on the Pavement",
+          "bn": "রাস্তায় কোনো সাক্ষী নেই"
+        },
+        "p": [
+          {
+            "en": "The verse ends: wa-llahu bima ta'maluna 'alim, and Allah knows well what you do. At-Tabari keeps it at the door: He knows whether you went back after asking or did not, He keeps count of it all, and He will repay you for it. Al-Baghawi reads it as entering with leave and without it. Al-Qurtubi hears a warning to those who spy on houses, who try to get in while people are off their guard, or who look at what they may not. No commentary read here gives a separate occasion for this verse.",
+            "bn": "আয়াত শেষ হয় এভাবে: ওয়াল্লাহু বিমা তা'মালূনা আলীম, তোমরা যা করো আল্লাহ তা ভালোভাবেই জানেন। তাবারী কথাটিকে দরজাতেই রাখেন। অনুমতি চাওয়ার পর তোমরা ফিরলে কি ফিরলে না, তিনি জানেন, সব গুনে রাখেন, আর তার প্রতিদান দেবেন। বাগাভীর মতে এর মধ্যে আছে অনুমতি নিয়ে ঢোকা আর অনুমতি ছাড়া ঢোকা। কুরতুবী এতে সতর্কবাণী শোনেন তাদের জন্য, যারা অন্যের ঘরে গোয়েন্দাগিরি করে, মানুষের অসতর্কতার সুযোগে ঢুকতে চায়, কিংবা যা দেখা জায়েয নয় তা দেখে। এখানে পড়া কোনো তাফসীরে এ আয়াতের আলাদা কোনো শানে নুযূল নেই।"
+          },
+          {
+            "en": "What follows is our own reflection, not a ruling. A phone that rings out is a door nobody opened; a message left unread may be someone asleep, or worn out. We can call again later without adding it to a list of injuries. And an unlocked phone on a table is an empty house whose owner has gone out. The verse gives no one a reason to shame the person who said no, or to ignore somebody in danger. It asks for something small and hard: to turn round kindly, and go.",
+            "bn": "এবারের কথাগুলো আমাদের নিজেদের ভাবনা, কোনো ফতোয়া নয়। যে ফোন বেজে বেজে থেমে যায়, সে-ও এক না-খোলা দরজা। যে বার্তা পড়া হয়নি, তার ওপাশে হয়তো কেউ ঘুমিয়ে আছে, হয়তো ক্লান্ত। মনে মনে কষ্টের তালিকা লম্বা না করেও পরে আবার ফোন করা যায়। আর টেবিলে খোলা পড়ে থাকা ফোন যেন মালিক বাইরে গেছে এমন এক খালি ঘর। যে 'না' বলেছে তাকে লজ্জা দেওয়ার, কিংবা বিপদে পড়া কাউকে এড়িয়ে যাওয়ার অজুহাত এ আয়াত কাউকে দেয় না। আয়াতটি চায় ছোট একটি কাজ, তবে সহজ নয়: হাসিমুখে ঘুরে দাঁড়ানো, তারপর চলে যাওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "24:29": {
     "sections": [
       {

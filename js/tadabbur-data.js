@@ -78481,6 +78481,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When one good work ends, let the free moment after it carry some effort for Allah: a prayer, a supplication, a little of the night.",
     "lessonBn": "একটা ভালো কাজ শেষ হলে তার পরের খালি সময়টুকুতে আল্লাহর জন্য কিছু চেষ্টা রাখুন: একটু নামায, একটু দোয়া, রাতের সামান্য অংশ।"
+  },
+  "24:28": {
+    "reflectionEn": "I knock and nobody comes. Or somebody comes and says, not now. Allah speaks to me in both moments. If no one is there, the house is still not mine to enter. If I am told to go back, I go back, and He calls that purer for me. He does not ask the person inside to explain. There may be illness behind that door, or tiredness, or a quarrel, or only a wish to be alone. What stings in me then is mostly my pride, and the verse asks me to let it go on the walk home. I came with a greeting, and I can leave with one. Nobody may notice whether I left with a frown or without one. He knows what I do.",
+    "reflectionBn": "দরজায় কড়া নাড়লাম, কেউ এলো না। কিংবা কেউ এসে বলল, এখন নয়। দুই মুহূর্তেই আল্লাহ আমার সঙ্গে কথা বলছেন। ভেতরে কেউ না থাকলেও ঘরটা আমার হয়ে যায় না, ঢুকে পড়া চলে না। ফিরে যেতে বললে ফিরে যাব, আর তিনি বলছেন, এটাই আমার জন্য বেশি পবিত্র। ভেতরের মানুষটির কাছে তিনি কোনো কৈফিয়ত চান না। দরজার ওপাশে অসুখ থাকতে পারে, ক্লান্তি থাকতে পারে, মন কষাকষি চলতে পারে, কিংবা শুধু একটু একা থাকার ইচ্ছা। তখন আমার ভেতরে যা খচখচ করে, তার বেশির ভাগই অহংকার। আয়াতটি চায়, ফেরার পথেই সেটা ঝেড়ে ফেলি। সালাম নিয়ে এসেছিলাম, সালাম দিয়েই ফিরতে পারি। মুখ কালো করে ফিরলাম নাকি হাসিমুখে, কেউ হয়তো খেয়াল করবে না। আমি কী করি, তিনি তা জানেন।",
+    "pointsEn": [
+      "When someone last told me \"not now\", what did I feel first, and what did I do with that feeling?",
+      "Whose unanswered call or message am I still counting against them, without knowing what their day was like?",
+      "Do I leave people an easy way to say no to me, or do I keep knocking until they give in?",
+      "When I am the one inside, do I turn people away kindly, and make time for them when I am able?",
+      "Is there a room, a phone or a drawer I have opened only because its owner was not there?"
+    ],
+    "pointsBn": [
+      "শেষবার কেউ যখন আমাকে বলেছিল \"এখন নয়\", প্রথমে মনে কী এসেছিল? সেই অনুভূতি নিয়ে আমি কী করেছিলাম?",
+      "কার না-ধরা ফোন বা জবাব না-দেওয়া বার্তা আমি এখনো মনে পুষে রেখেছি, অথচ তার দিনটা কেমন গেছে জানিই না?",
+      "মানুষ যাতে আমাকে সহজে \"না\" বলতে পারে, সে সুযোগ কি রাখি? নাকি রাজি না হওয়া পর্যন্ত কড়া নাড়তেই থাকি?",
+      "আমি যখন ঘরের ভেতরে, তখন কি মানুষকে নরম কথায় ফেরাই, আর পারলে তাদের জন্য সময় বের করি?",
+      "মালিক সামনে নেই, শুধু এই সুযোগে কি কারও ঘর, ফোন বা ড্রয়ার খুলে দেখেছি?"
+    ],
+    "lessonEn": "An empty house is still someone else's, and a \"not now\" is not an insult; go back with a light heart, for that is purer for you, and Allah knows.",
+    "lessonBn": "খালি ঘরও অন্যেরই ঘর, আর \"এখন নয়\" কথাটা অপমান নয়। হালকা মনে ফিরে যান, এটাই আপনার জন্য বেশি পবিত্র, আর আল্লাহ তা জানেন।"
   }
 };
 
