@@ -77821,6 +77821,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask in order to be guided, and be ready to live by the answer: a clear reply helps only the one who came meaning to accept it.",
     "lessonBn": "পথ পাওয়ার জন্যই প্রশ্ন করুন, আর জবাব মেনে চলার জন্য তৈরি থাকুন। যে মানার নিয়ত নিয়ে আসে, পরিষ্কার জবাব শুধু তারই কাজে লাগে।"
+  },
+  "40:16": {
+    "reflectionEn": "Most of us keep a few things out of sight: a habit, a motive, a message we deleted. We also keep a small list of things we call mine. This verse takes both away in one scene. People come out onto open ground, and nothing about them is hidden from Allah. It never was; only the hiding places are gone. Then comes a question: whose is the sovereignty this Day? And the answer: Allah's, the One, the Prevailing. No one else makes a claim. I do not have to wait for that Day to hear the question. It fits over my work, my home, my name, and the few people who have to listen to me. What would change this week if I gave the answer now, willingly?",
+    "reflectionBn": "আমরা প্রায় সবাই কিছু না কিছু আড়ালে রাখি: কোনো অভ্যাস, কোনো মতলব, মুছে ফেলা কোনো মেসেজ। আবার 'আমার' বলে একটা ছোট তালিকাও বয়ে বেড়াই। এই আয়াত একটি দৃশ্যেই দুটোকে সরিয়ে দেয়। মানুষ বেরিয়ে আসবে খোলা ময়দানে, আর তাদের কোনো কিছুই আল্লাহর কাছে গোপন থাকবে না। গোপন কখনো ছিলও না, শুধু লুকানোর জায়গাগুলো আর নেই। তারপর প্রশ্ন আসে: আজ রাজত্ব কার? জবাব: আল্লাহর, যিনি এক, মহাপরাক্রমশালী। আর কেউ কোনো দাবি তোলে না। প্রশ্নটা শোনার জন্য সেদিন পর্যন্ত বসে থাকতে হয় না। আমার কাজ, আমার ঘর, আমার সুনাম, আর যে কয়জন মানুষকে আমার কথা শুনতে হয়, সবখানেই প্রশ্নটা খাটে। জবাবটা যদি এখনই খুশি মনে দিই, এ সপ্তাহে আমার কী কী বদলাবে?",
+    "pointsEn": [
+      "What am I hiding from people right now that I have quietly begun to treat as hidden from Allah too?",
+      "If someone asked today who really owns what I call mine, would the way I use it match the answer I would give?",
+      "Whom do I have some power over, and how would I treat them if I kept in mind that the power is only lent?",
+      "Whose approval or anger do I treat as though it ruled my life?",
+      "Is there something I could put right in private this week, so that I would not dread it being in the open?"
+    ],
+    "pointsBn": [
+      "মানুষের কাছ থেকে এখন আমি কী লুকাচ্ছি, যেটাকে চুপিচুপি আল্লাহর কাছেও গোপন ভাবতে শুরু করেছি?",
+      "যা কিছুকে আমার বলি, তার আসল মালিক কে, আজ কেউ জিজ্ঞেস করলে আমি যে জবাব দেব, আমার ব্যবহার কি তার সঙ্গে মেলে?",
+      "কাদের উপর আমার কিছুটা ক্ষমতা আছে? ক্ষমতাটা যে ধার দেওয়া, সে কথা মনে রাখলে তাদের সঙ্গে আমার আচরণ কেমন হতো?",
+      "কার খুশি বা কার রাগকে আমি এমন গুরুত্ব দিই, যেন আমার জীবন সে-ই চালায়?",
+      "এমন কিছু কি আছে, যা এ সপ্তাহে নিরিবিলিতে শুধরে নিতে পারি, যাতে একদিন তা সবার সামনে এলে ভয় পেতে না হয়?"
+    ],
+    "lessonEn": "Nothing about you is hidden from Allah, and nothing you hold is finally yours. Live openly before Him now, and hold what you have as His.",
+    "lessonBn": "আপনার কিছুই আল্লাহর কাছে গোপন নয়, আর আপনার হাতে যা আছে তার কিছুই শেষ পর্যন্ত আপনার নয়। এখনই তাঁর সামনে খোলা মনে চলুন, আর যা পেয়েছেন তা তাঁর জিনিস জেনে ব্যবহার করুন।"
   }
 };
 

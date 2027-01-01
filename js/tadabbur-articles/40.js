@@ -1495,6 +1495,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "40:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "What That Meeting Looks Like",
+          "bn": "সেই সাক্ষাতের চেহারা"
+        },
+        "p": [
+          {
+            "en": "The verse before this one closed on a name, the Day of Meeting, and 40:16 opens by saying what that Day looks like: yawma hum barizun, the Day they come forth. Al-Qurtubi explains the join. The second 'day' stands in place of the first, so the warning of 40:15 runs straight on into this scene. He also records another view, under 'it is said', that the phrase depends on the words after it: nothing of them is hidden from Allah on the Day they come forth. Either way, the Meeting is no longer only a name.",
+            "bn": "আগের আয়াত শেষ হয়েছিল একটি নামে: সাক্ষাতের দিন। ৪০:১৬ শুরুই হয় সেই দিনের চেহারা দেখিয়ে। ইয়াওমা হুম বারিযূন, যেদিন তারা বেরিয়ে আসবে। দুই আয়াতের জোড়টা কুরতুবী বুঝিয়ে দেন। এখানকার 'দিন' শব্দটি আগের 'দিন' শব্দের জায়গায় বসেছে, তাই ৪০:১৫ আয়াতের সতর্কবাণী সোজা এই দৃশ্যে এসে মেশে। 'বলা হয়' বলে তিনি আরেকটি মতও আনেন। সে মতে কথাটি পরের অংশের সঙ্গে বাঁধা: যেদিন তারা বেরিয়ে আসবে, সেদিন তাদের কিছুই আল্লাহর কাছে গোপন থাকবে না। যেভাবেই পড়া হোক, সাক্ষাৎ আর শুধু একটা নাম হয়ে থাকে না।"
+          },
+          {
+            "en": "Who are 'they'? At-Tabari answers from the same thread: those who were warned, the people to whom Allah sent His messengers to warn them. Al-Muyassar speaks more widely of the creatures appearing before their Lord, and Ibn Kathir says all of them. The verse itself is short and falls into two halves. The first is a statement: they are out in the open, and nothing about them is hidden. The second is a question with its answer: whose is the sovereignty this Day? Allah's, the One, the Prevailing. This reflection follows that order.",
+            "bn": "এই 'তারা' কারা? তাবারী একই সূত্র ধরে জবাব দেন: যাদের সতর্ক করা হয়েছিল, যাদের কাছে আল্লাহ সতর্ক করতে রাসূল পাঠিয়েছিলেন। মুয়াসসার আরও ব্যাপক করে বলে, সৃষ্টিকুল তাদের রবের সামনে হাজির হবে। ইবন কাসীরও বলেন, তাদের সবাই। আয়াতটি ছোট, আর এর দুটি ভাগ। প্রথম ভাগে একটি খবর: তারা খোলা জায়গায় এসে গেছে, তাদের কিছুই গোপন নেই। দ্বিতীয় ভাগে একটি প্রশ্ন আর তার জবাব: আজ রাজত্ব কার? আল্লাহর, যিনি এক, মহাপরাক্রমশালী। এই আলোচনাও সেই ক্রম ধরেই এগোবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Left to Stand Behind",
+          "bn": "আড়াল নেওয়ার কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "The commentators gloss barizun from two sides. Al-Qurtubi and al-Baghawi begin with where the people come from: they are coming out of their graves, with nothing covering them. At-Tabari begins with what an onlooker would see: they are visible, no mountain or tree stands in the way, and no screen hides one of them from another. He adds from Qatada that they come out before Allah on the Day of Resurrection and cannot hide behind mountain or clay. Ibn Kathir has all of them plainly in view, with nothing to shelter, shade or cover them.",
+            "bn": "বারিযূন শব্দটি তাফসীরকারেরা দুই দিক থেকে বোঝান। কুরতুবী ও বাগাভী শুরু করেন মানুষ কোথা থেকে আসছে তা দিয়ে: তারা কবর থেকে বেরিয়ে আসছে, কোনো কিছু তাদের ঢেকে রাখছে না। তাবারী শুরু করেন যে দেখছে তার চোখ দিয়ে: তারা চোখের সামনে, মাঝখানে পাহাড় বা গাছের বাধা নেই, একজনকে আরেকজনের কাছ থেকে আড়াল করার মতো পর্দাও নেই। কাতাদা থেকে তিনি আনেন, কিয়ামতের দিন তারা আল্লাহর সামনে বেরিয়ে আসবে, পাহাড় বা মাটির আড়ালে লুকাতে পারবে না। ইবন কাসীরের কথায়, তারা সবাই একেবারে প্রকাশ্যে, আশ্রয়, ছায়া বা আবরণ বলতে কিছু নেই।"
+          },
+          {
+            "en": "The reason is the ground. At-Tabari and al-Qurtubi describe it in the words of 20:106 and 20:107: a bare, level plain with no dip and no rise. As-Sa'di says people will have been gathered on one such plain, where the caller can make them all hear and sight can take them all in. Ma'arif al-Qur'an lists what will be missing: mountains, caves, trees and buildings. The reflections on 20:106 and 14:48 describe that ground more fully. What this verse brings out is its effect on people. Whatever a person might step behind in this life is gone.",
+            "bn": "কারণটা জমিনে। তাবারী ও কুরতুবী সেই জমিনের বর্ণনা দেন ২০:১০৬ ও ২০:১০৭ আয়াতের শব্দে: খালি, সমতল ময়দান, কোথাও নিচু নেই, উঁচুও নেই। সা'দী বলেন, মানুষ তখন এমনই একটি ময়দানে জড়ো হয়ে গেছে, যেখানে আহ্বানকারীর ডাক সবার কানে পৌঁছায়, আর এক নজরেই সবাইকে দেখা যায়। সেখানে কী কী থাকবে না, মাআরিফুল কুরআন তার তালিকা দেয়: পাহাড়, গুহা, গাছ, দালানকোঠা। ওই জমিনের কথা ২০:১০৬ ও ১৪:৪৮ আয়াতের আলোচনায় বিস্তারিত আছে। এ আয়াত দেখায়, মানুষের উপর তার ফল কী। দুনিয়ায় যা কিছুর পেছনে গিয়ে দাঁড়ানো যেত, তার কিছুই আর নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hidden From Whom, and What",
+          "bn": "কী গোপন, কার কাছে"
+        },
+        "p": [
+          {
+            "en": "La yakhfa 'ala llahi minhum shay': nothing of them is hidden from Allah. How much does 'nothing of them' take in? At-Tabari includes the deeds they did in the world. Al-Baghawi says their deeds and their states, and al-Muyassar says they themselves and their deeds. As-Sa'di's list is the longest and has three parts: nothing of their persons, nothing of their deeds, and nothing of the recompense for those deeds. So the open plain is only the outer half of the scene. What a person did, and what it has earned, lies in the open as well.",
+            "bn": "লা ইয়াখফা আলাল্লাহি মিনহুম শাইউন: তাদের কিছুই আল্লাহর কাছে গোপন থাকবে না। এই 'কিছুই' কতখানি জায়গা জুড়ে? তাবারী এর মধ্যে ধরেন দুনিয়ায় করা তাদের আমলও। বাগাভী বলেন তাদের আমল আর তাদের অবস্থা। মুয়াসসার বলে তারা নিজেরা আর তাদের আমল। সা'দীর তালিকা সবচেয়ে লম্বা, তাতে তিনটি জিনিস: তাদের সত্তা, তাদের আমল, আর সেই আমলের প্রতিফল, কোনোটিই গোপন নয়। খোলা ময়দান তাই দৃশ্যের বাইরের অর্ধেক মাত্র। মানুষ কী করেছে আর তাতে কী কামিয়েছে, সেটাও সেখানে খোলা পড়ে আছে।"
+          },
+          {
+            "en": "Ibn Kathir puts the clause in one line: all of them are equally within His knowledge. That line guards against a misreading. The verse does not say that Allah learns on that Day what He did not know before; three verses on, 40:19 says He knows the treachery of the eyes and what the breasts conceal. What changes is on the people's side. In this life someone can be seen by one neighbour and hidden from another, and can grow used to the difference. On that plain the difference ends, and no one can go on imagining that hiding ever worked with Allah.",
+            "bn": "ইবন কাসীর এক বাক্যে কথাটা গুছিয়ে দেন: সবাই তাঁর জ্ঞানে সমান। এতে একটা ভুল বোঝার পথ বন্ধ হয়। আল্লাহ আগে জানতেন না, সেদিন জানবেন, আয়াত এমন কথা বলে না। তিনটি আয়াত পরেই ৪০:১৯ বলছে, চোখের খেয়ানত আর বুকের ভেতর লুকানো কথা, সবই তিনি জানেন। বদলটা আসে মানুষের দিকে। দুনিয়ায় একজন প্রতিবেশী যা দেখে, আরেকজন তা দেখে না, আর মানুষ এই ফারাকে অভ্যস্ত হয়ে যায়। সেই ময়দানে ফারাকটা মুছে যাবে। আল্লাহর কাছে লুকানো কোনোদিন সম্ভব ছিল, এ কল্পনা নিয়ে তখন আর কেউ থাকতে পারবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Without 'He Says'",
+          "bn": "প্রশ্ন আছে, 'বলেন' নেই"
+        },
+        "p": [
+          {
+            "en": "Then comes speech: li-mani l-mulku l-yawm, whose is the sovereignty this Day? The Arabic names no speaker. At-Tabari supplies one: the Lord says it, and the word 'says' was left out because the sentence makes it plain without it. He gives the sense as, whose is the authority today, meaning the Day of Resurrection? Then He answers Himself: Allah's, the One, the Prevailing. At-Tabari adds only that he has already cited the report on this earlier in his book. Al-Muyassar agrees: Allah asks whose are the dominion and the disposal of affairs this Day, and answers Himself.",
+            "bn": "এরপর কথা শোনা যায়: লিমানিল মুলকুল ইয়াওম, আজ রাজত্ব কার? আরবিতে বক্তার নাম নেই। তাবারী তা জানিয়ে দেন: কথাটা বলছেন রব। 'বলেন' শব্দটি বাদ পড়েছে, কারণ বাক্য থেকেই তা বোঝা যায়। তাঁর ব্যাখ্যায় অর্থ দাঁড়ায়, আজ কর্তৃত্ব কার? আজ মানে কিয়ামতের দিন। তারপর তিনি নিজেই নিজের জবাব দেন: আল্লাহর, যিনি এক, মহাপরাক্রমশালী। এ বিষয়ের বর্ণনাটি নিজের কিতাবে আগেই এনেছেন, তাবারী এখানে শুধু সেটুকু জানান। মুয়াসসারও একই কথা বলে: আল্লাহ জিজ্ঞেস করবেন, আজ রাজত্ব আর সবকিছু চালানোর ক্ষমতা কার, তারপর নিজেই জবাব দেবেন।"
+          },
+          {
+            "en": "Al-Hasan al-Basri, in al-Qurtubi, says it most directly: He is the asker and He is the answerer, because He says it when there is no one to answer Him. As-Sa'di leaves speaker and moment aside and opens up the question itself: who owns that immense Day, which gathers the first and the last, the people of the heavens and the people of the earth? Others hear created voices in the reply. So two things are asked about this line: who answers, and at what moment.",
+            "bn": "সবচেয়ে সোজা কথাটি কুরতুবীর কিতাবে হাসান বসরীর: প্রশ্ন করেন তিনিই, জবাবও দেন তিনিই। কারণ কথাটা তিনি বলেন এমন সময়, যখন জবাব দেওয়ার কেউ নেই। সা'দী বক্তা বা সময়ের আলোচনায় যান না, প্রশ্নটাকেই খুলে ধরেন: সেই বিরাট দিনের মালিক কে, যেদিন আগের-পরের সবাই, আসমানের বাসিন্দা আর জমিনের বাসিন্দা, এক জায়গায় জড়ো হবে? আবার কেউ কেউ জবাবটা শোনেন সৃষ্টির মুখে। এই বাক্য নিয়ে তাই জিজ্ঞাসা দুটি: জবাব দেয় কে, আর সেটা কোন মুহূর্তে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Nobody Is Left to Reply",
+          "bn": "যখন জবাব দেওয়ার কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "One view places the exchange when no creature is alive. Al-Qurtubi opens with it: this is at the passing away of creation. Al-Baghawi says the same, and adds that no one answers, so Allah answers Himself. Muhammad ibn Ka'b al-Qurazi, in al-Qurtubi, is more exact. It falls between the two blasts of the Horn, when creatures have perished and the Creator remains, with no owner to be seen but Him. He asks, and no one replies, because creation is dead; so He replies to Himself, for He alone is left and has subdued His creation.",
+            "bn": "একটি মত বলে, এ কথা হবে যখন কোনো সৃষ্টি বেঁচে নেই। কুরতুবী এই মত দিয়েই শুরু করেন: সৃষ্টি বিলীন হওয়ার সময়। বাগাভীও তা-ই বলেন, সঙ্গে যোগ করেন, কেউ জবাব দেয় না, তাই আল্লাহ নিজেই নিজের জবাব দেন। কুরতুবীর কিতাবে মুহাম্মাদ ইবন কা'ব আল-কুরাযী সময়টা আরও নির্দিষ্ট করেন। তা শিঙ্গার দুই ফুঁয়ের মাঝখানে। সৃষ্টি তখন শেষ, আছেন শুধু স্রষ্টা, তিনি ছাড়া আর কোনো মালিক চোখে পড়ে না। তিনি প্রশ্ন করেন, কেউ সাড়া দেয় না, কারণ সবাই মৃত। তখন তিনি নিজেই জবাব দেন, কেননা একা তিনিই আছেন, আর সৃষ্টিকে তিনি বশ করেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi calls this view very clear and gives his reason: the purpose is to show Allah alone in sovereignty once the claims of claimants are cut off, when every king and every proud person has gone, and what they owned with them. Ibn Kathir also brings a narration he calls the hadith of the Horn, which sets the words after all souls have been taken. He gives no grading for it here, so it is only noted. So is a saying of Ibn Abbas (RA) about the approach of the Hour, which he cites from Ibn Abi Hatim.",
+            "bn": "কুরতুবীর কাছে এই মত খুবই স্পষ্ট, কারণটাও তিনি বলেন। এখানে উদ্দেশ্য হলো দেখানো যে রাজত্বে আল্লাহ একা। তখন দাবিদারদের সব দাবি শেষ। প্রতিটি রাজা, প্রতিটি অহংকারী চলে গেছে, সঙ্গে গেছে তাদের মালিকানাও। ইবন কাসীরও একটি বর্ণনা আনেন, যাকে তিনি শিঙ্গার হাদীস বলেন। তাতে কথাটা আসে সব প্রাণ কবজ হয়ে যাওয়ার পর। এখানে তিনি এর কোনো মান বলেননি, তাই শুধু উল্লেখ করা হলো। কিয়ামত ঘনিয়ে আসা নিয়ে ইবন আব্বাস (রাঃ)-এর একটি কথাও তিনি ইবন আবী হাতিমের সূত্রে আনেন। সেটিও এখানে উল্লেখ পর্যন্তই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Reply From Every Mouth",
+          "bn": "সবার মুখে এক জবাব"
+        },
+        "p": [
+          {
+            "en": "Another view places it after everyone has been raised. Al-Qurtubi quotes an-Nahhas, who prefers a report through Abu Wa'il from Ibn Mas'ud (RA). People are gathered on a white earth like silver, on which Allah was never disobeyed. A herald is told to call out the question, and the servants, believer and disbeliever alike, reply: Allah's, the One, the Prevailing. Believers say it with joy and delight, disbelievers in grief and submission. Ma'arif al-Qur'an calls this a hadith, but in al-Qurtubi the words stop at Ibn Mas'ud (RA) and are not raised to the Prophet ﷺ.",
+            "bn": "আরেকটি মত বলে, এ কথা হবে সবাইকে আবার জীবিত করার পর। কুরতুবী এখানে নাহহাসের কথা আনেন। নাহহাস প্রাধান্য দেন আবু ওয়াইলের সূত্রে ইবন মাসউদ (রাঃ)-এর একটি বর্ণনাকে। মানুষকে জড়ো করা হবে রুপার মতো সাদা এক জমিনে, যেখানে কখনো আল্লাহর নাফরমানি হয়নি। এক ঘোষককে প্রশ্নটি হাঁক দিয়ে বলতে হুকুম করা হবে। মুমিন-কাফির সব বান্দা জবাব দেবে: আল্লাহর, যিনি এক, মহাপরাক্রমশালী। মুমিনরা বলবে আনন্দে, তৃপ্তিতে। কাফিররা বলবে দুঃখে, নত হয়ে। মাআরিফুল কুরআন একে হাদীস বলেছে। তবে কুরতুবীর কিতাবে কথাটা ইবন মাসউদ (রাঃ) পর্যন্তই থামে, নবী ﷺ পর্যন্ত পৌঁছায় না।"
+          },
+          {
+            "en": "An-Nahhas also objects to the first view: to ask while no creatures exist is far-fetched, since it would serve no purpose. Ma'arif al-Qur'an argues from the order of the passage. The Day of Meeting and the Day they come forth both belong after the second blast, so the question that follows them appears to belong there too. Al-Qurtubi records one more version under 'it is said': a herald calls, and the people of Paradise answer. He credits it to az-Zamakhshari and adds that Allah knows best.",
+            "bn": "প্রথম মতটির উপর নাহহাসের আপত্তিও আছে। সৃষ্টি যখন নেই, তখন প্রশ্ন করা তাঁর কাছে দূরের কথা, কারণ তাতে কোনো ফায়দা থাকে না। মাআরিফুল কুরআন যুক্তি দেয় আয়াতের ক্রম থেকে। সাক্ষাতের দিন আর বেরিয়ে আসার দিন, দুটোই দ্বিতীয় ফুঁয়ের পরের ঘটনা। প্রশ্নটা এসেছে এ দুটোর পরে, তাই তার জায়গাও সেখানেই মনে হয়। 'বলা হয়' বলে কুরতুবী আরও একটি রূপ আনেন: এক ঘোষক ডাক দেবে, আর জবাব দেবে জান্নাতবাসীরা। এটি তিনি যামাখশারীর বরাতে এনেছেন, আর শেষে বলেছেন, আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "Can the two be held together? Ma'arif al-Qur'an passes on two suggestions. Ad-Durr al-Manthur allows that the words may be said twice, once after each blast. Ashraf Ali Thanawi says the verse need not rest on that; it may be recalling the earlier moment while it describes the later. Ma'arif ends with 'Allah knows best', and this reflection leaves the question there. The views differ over who replies and when. None of them differs over the reply, three words in Arabic: lillahi l-wahidi l-qahhar.",
+            "bn": "দুটি মতকে কি একসঙ্গে রাখা যায়? মাআরিফুল কুরআন দুটি সম্ভাবনার কথা জানায়। আদ-দুররুল মানসূরে আছে, কথাটা হয়তো দুবার বলা হবে, দুই ফুঁয়ের পরে একবার করে। আশরাফ আলী থানভী বলেন, আয়াতের ব্যাখ্যা কেবল এর উপর দাঁড়িয়ে নেই। পরের ঘটনার বর্ণনার ভেতরেই হয়তো আগের মুহূর্তটি মনে করিয়ে দেওয়া হচ্ছে। মাআরিফ শেষ করে 'আল্লাহই ভালো জানেন' বলে, এই আলোচনাও প্রশ্নটা সেখানেই রাখছে। মতভেদ শুধু জবাব কে দেয় আর কখন দেয়, তা নিয়ে। জবাবটা নিয়ে কোনো মতভেদ নেই। আরবিতে তা মাত্র তিনটি শব্দ: লিল্লাহিল ওয়াহিদিল কাহহার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Every Claim Runs Out",
+          "bn": "যেখানে সব দাবি ফুরায়"
+        },
+        "p": [
+          {
+            "en": "Sovereignty is Allah's now as well, so why ask about that Day? As-Sa'di describes what is different about it: sharing in ownership is cut off, ties are severed, and nothing remains but deeds, good or bad. Al-Qurtubi speaks of claims ending, and the lineages people traced themselves to. In this life people say 'mine' of land, office and name, and others accept it. On that Day nobody does. Al-Fatiha calls Him Master of that same Day (1:4), and 82:19 says no soul will then have power to do anything for another.",
+            "bn": "রাজত্ব তো এখনো আল্লাহরই, তাহলে সেই দিনের কথা আলাদা করে কেন? সেদিন কী বদলে যাবে, সা'দী তা বলেন: মালিকানায় ভাগাভাগি শেষ, সব সম্পর্কের সূত্র ছিন্ন, বাকি শুধু আমল, ভালো হোক বা মন্দ। কুরতুবী বলেন দাবি শেষ হওয়ার কথা, আর যে বংশের পরিচয়ে মানুষ নিজেকে চেনাত, তা-ও শেষ হওয়ার কথা। দুনিয়ায় মানুষ জমি, পদ আর নাম নিয়ে বলে 'আমার', অন্যরা মেনেও নেয়। সেদিন কেউ তা বলবে না। সূরা ফাতিহা তাঁকে এই দিনেরই মালিক বলে (১:৪), আর ৮২:১৯ বলে, সেদিন কেউ কারও জন্য কিছু করার ক্ষমতা রাখবে না।"
+          },
+          {
+            "en": "Al-Qurtubi supports this with two hadiths, and Ibn Kathir cites a version of the second. One is Abu Hurayra's (RA), in Sahih al-Bukhari (4812); the other is Ibn Umar's (RA), in Sahih Muslim (2788). In both, Allah takes hold of the earth and the heavens, declares Himself the King, and asks: in the first, where the kings of the earth are; in the second, where the tyrants and the proud are. Their wording is in the reflections on 39:67 and 25:25. Neither, as those two books have it, contains this verse's own question. What they share with it is the meaning.",
+            "bn": "এর সমর্থনে কুরতুবী দুটি হাদীস আনেন, দ্বিতীয়টির একটি রূপ ইবন কাসীরও উল্লেখ করেন। একটি আবু হুরায়রা (রাঃ)-এর, সহীহ বুখারীতে (৪৮১২)। অন্যটি ইবন উমর (রাঃ)-এর, সহীহ মুসলিমে (২৭৮৮)। দুটিতেই আল্লাহ জমিন ও আসমান নিজের হাতে নেন, ঘোষণা করেন যে তিনিই বাদশাহ, তারপর জিজ্ঞেস করেন। প্রথমটিতে প্রশ্ন, পৃথিবীর রাজারা কোথায়। দ্বিতীয়টিতে প্রশ্ন, স্বৈরাচারী আর অহংকারীরা কোথায়। পুরো কথাগুলো আছে ৩৯:৬৭ ও ২৫:২৫ আয়াতের আলোচনায়। এই দুই কিতাবের বর্ণনায় এ আয়াতের নিজের প্রশ্নটি নেই। আয়াতের সঙ্গে এগুলোর মিল অর্থে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Names for an Answer",
+          "bn": "জবাবে দুটি নাম"
+        },
+        "p": [
+          {
+            "en": "The answer comes with two names. Al-Wahid, the One: at-Tabari says He has no like and no equal; as-Sa'di, that He is alone in His Essence, names, attributes and acts. Al-Qahhar, the Prevailing: at-Tabari says He subdues everything besides Himself by His power and overcomes by His might. Ibn Kathir joins the two: He alone has subdued everything and overcome it. Al-Baghawi ties the name to the moment he described: He subdued creation by death. As-Sa'di ties it to a Day when faces are humbled and no soul speaks except by His leave.",
+            "bn": "জবাবটি আসে দুটি নাম নিয়ে। আল-ওয়াহিদ, এক। তাবারী বলেন, তাঁর মতো কেউ নেই, তাঁর সমান কেউ নেই। সা'দী বলেন, নিজের সত্তায়, নামে, গুণে ও কাজে তিনি একক। আল-কাহহার, মহাপরাক্রমশালী। তাবারীর ব্যাখ্যায়, তিনি ছাড়া যা কিছু আছে, সবই তাঁর ক্ষমতার বশে, আর নিজের প্রতাপে তিনি জয়ী। ইবন কাসীর দুটিকে মিলিয়ে বলেন, একমাত্র তিনিই সবকিছুকে বশ করেছেন, সবকিছুর উপর জয়ী হয়েছেন। বাগাভী নামটিকে বাঁধেন তাঁর বলা মুহূর্তটির সঙ্গে: মৃত্যু দিয়ে তিনি সৃষ্টিকে বশ করেছেন। সা'দী বাঁধেন সেই দিনের সঙ্গে, যেদিন সব মুখ নত, তাঁর অনুমতি ছাড়া কেউ কথা বলে না।"
+          },
+          {
+            "en": "14:48 also has people come out before Allah and closes with these two names; its reflection, and the one on 38:65, stay longer with them. What 40:16 adds is the question placed in front. There the names describe the One before whom people stand. Here they are a reply, and read as a reply each name settles something. Because He is One, there is no second owner with whom the sovereignty could be shared. Because He prevails over everything, there is no one who could contest it.",
+            "bn": "১৪:৪৮ আয়াতেও মানুষ আল্লাহর সামনে বেরিয়ে আসে, আর আয়াত শেষ হয় এই দুই নামেই। সে আয়াতের আর ৩৮:৬৫ আয়াতের আলোচনায় নাম দুটি নিয়ে আরও কথা আছে। ৪০:১৬ যা যোগ করে, তা হলো সামনে বসানো প্রশ্নটি। সেখানে নাম দুটি জানায়, মানুষ কার সামনে দাঁড়িয়ে আছে। এখানে নাম দুটি জবাব, আর জবাব হিসেবে পড়লে প্রতিটি নাম একটা করে কথার মীমাংসা করে। তিনি এক, তাই রাজত্বে ভাগ বসানোর মতো দ্বিতীয় কোনো মালিক নেই। সবকিছু তাঁর বশে, তাই তা নিয়ে তাঁর সঙ্গে লড়ার মতোও কেউ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering It Ahead of Time",
+          "bn": "সময়ের আগেই জবাব দেওয়া"
+        },
+        "p": [
+          {
+            "en": "The verse describes that Day and hands no one a verdict to pass today. It does not say which living person will answer in joy and which in grief, and it licenses nothing against any person or community. What it leaves is a question each reader can put to himself before it is put to everyone. What do I call mine, and how would I hold it if I remembered whose it is?",
+            "bn": "আয়াতটি সেই দিনের বর্ণনা দেয়, আজ কারও উপর রায় দেওয়ার ভার কাউকে দেয় না। আজ বেঁচে থাকা কোন মানুষ আনন্দে জবাব দেবে আর কে দুঃখে, আয়াত তা বলে না। কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এতে নেই। আয়াত রেখে যায় একটি প্রশ্ন, যা সবাইকে জিজ্ঞেস করার আগে প্রত্যেক পাঠক নিজেকে করতে পারেন। আমি কোন জিনিসকে 'আমার' বলি? তা আসলে কার, মনে রাখলে সেটা আমি কীভাবে ধরে রাখতাম?"
+          },
+          {
+            "en": "Both halves of the verse can be practised now. Nothing is hidden, so a person can start to live with one face, and put right in private what he would not want found in the open. Sovereignty is Allah's, so whoever has charge of a home, a class or an office can treat it as something lent, to be answered for. In the report from Ibn Mas'ud (RA) everyone gives the right answer in the end. The gain is in giving it early, gladly, while it can still change how a day is spent.",
+            "bn": "আয়াতের দুটি ভাগই এখন থেকে আমল করা যায়। কিছুই গোপন নয়, তাই মানুষ ভেতরে-বাইরে এক হয়ে চলা শুরু করতে পারে। যা সবার সামনে ধরা পড়ুক বলে চায় না, তা নিরিবিলিতেই শুধরে নিতে পারে। রাজত্ব আল্লাহর, তাই ঘর, ক্লাস বা অফিসের দায়িত্ব যার হাতে, সে তাকে ধার পাওয়া জিনিস ভাবতে পারে, যার জবাব দিতে হবে। ইবন মাসউদ (রাঃ)-এর বর্ণনায় শেষ পর্যন্ত সবাই ঠিক জবাবটাই দেয়। লাভ হলো জবাবটা আগেভাগে, খুশি মনে দেওয়ায়, যখন তা দিয়ে একটা দিনের চেহারা এখনো বদলানো যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "40:17": {
     "sections": [
       {
