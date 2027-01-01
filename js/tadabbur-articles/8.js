@@ -6823,6 +6823,146 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:66": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Verse That Opens With Now",
+          "bn": "'এখন' দিয়ে যে আয়াতের শুরু"
+        },
+        "p": [
+          {
+            "en": "Al-ana khaffafa Allahu 'ankum: now Allah has lightened it for you. The verse opens on a change. In 8:65 twenty who are steadfast were told that they would overcome two hundred, and a hundred that they would overcome a thousand. Here a hundred who are steadfast will overcome two hundred, and a thousand will overcome two thousand. Ten for each one has become two for each one. The article on 8:65 explains the first measure and how a duty was read in it. This page stays with what the second verse brings: the lightening, the weakness, Allah's permission and His company.",
+            "bn": "আল-আনা খাফফাফাল্লাহু আনকুম: এখন আল্লাহ তোমাদের বোঝা হালকা করে দিয়েছেন। আয়াতটা শুরুই হয় একটা বদল দিয়ে। ৮:৬৫ আয়াতে বলা হয়েছিল, অটল বিশজন দুশো জনের উপর জয়ী হবে, আর একশো জন এক হাজারের উপর। এখানে অটল একশো জন জয়ী হবে দুশো জনের উপর, আর এক হাজার জন দুই হাজারের উপর। একজনের বিপরীতে দশজন ছিল, এখন হলো দুজন। প্রথম মাপটা কী ছিল আর তার ভেতরে কীভাবে একটা দায়িত্ব বোঝা হয়েছে, তা আছে ৮:৬৫ আয়াতের আলোচনায়। এ লেখা থাকবে দ্বিতীয় আয়াতের নিজের কথাগুলো নিয়ে: হালকা করা, দুর্বলতা, আল্লাহর অনুমতি আর তাঁর সঙ্গ।"
+          },
+          {
+            "en": "At-Tabari introduces it in one line: then Allah lightened it for the believers, since He knew their weakness. The Muyassar turns the same thought into an address: now Allah has lightened it for you, O believers, because of the weakness in you. None of the commentaries read here says how long passed between the two verses. They do describe the time before the change. In a report at-Tabari carries from Ibn 'Abbas (RA) through 'Ali, each man had ten whom he was not to flee from, and they remained like that until Allah sent this verse down.",
+            "bn": "তাবারী এক লাইনে আয়াতটির পরিচয় দেন: তারপর আল্লাহ মু'মিনদের বোঝা হালকা করলেন, কারণ তিনি তাদের দুর্বলতা জানতেন। মুয়াসসার একই কথা বলে সরাসরি সম্বোধনে: হে মু'মিনগণ, তোমাদের মধ্যে দুর্বলতা আছে বলে আল্লাহ এখন তোমাদের বোঝা হালকা করে দিয়েছেন। দুই আয়াতের মাঝে কতটা সময় গেছে, এখানে পড়া তাফসীরগুলোর কোনোটিই তা বলে না। তবে বদলের আগের সময়টার কথা আছে। আলীর সূত্রে ইবন আব্বাস (রাঃ) থেকে তাবারী যে বর্ণনা আনেন, তাতে একজনের ভাগে ছিল দশজন, যাদের সামনে থেকে তার পালানো চলবে না। আল্লাহ এ আয়াত নাজিল করা পর্যন্ত তারা সেভাবেই ছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Weak for What, Exactly?",
+          "bn": "দুর্বলতা ঠিক কিসের সামনে?"
+        },
+        "p": [
+          {
+            "en": "Wa-'alima anna fikum da'fan: and He knew that there is weakness in you. The verse does not say of what kind. At-Tabari measures it against the task: in one of them there was weakness for meeting ten of the enemy. Al-Baghawi says the same and adds, and in a hundred for fighting a thousand. As-Suddi, in at-Tabari, says of the first measure that they were weaker than that. On these readings the word is no general verdict on the believers. It names a shortfall before one particular load, and none of the commentaries read here says whether it lay in the body or in the resolve.",
+            "bn": "ওয়া আলিমা আন্না ফীকুম দা'ফা: আর তিনি জেনেছেন যে তোমাদের মধ্যে দুর্বলতা আছে। কী ধরনের দুর্বলতা, আয়াত তা বলে না। তাবারী একে মাপেন কাজটার সঙ্গে মিলিয়ে: তাদের একজনের মধ্যে দশজন শত্রুর মুখোমুখি হওয়ার মতো শক্তির ঘাটতি ছিল। বাগাভীও তাই বলেন, সঙ্গে যোগ করেন, একশো জনের মধ্যে এক হাজারের সঙ্গে লড়ার ঘাটতি। তাবারীর বর্ণনায় সুদ্দী প্রথম মাপটা নিয়ে বলেন, তারা এর তুলনায় দুর্বল ছিলেন। এসব ব্যাখ্যায় শব্দটা মু'মিনদের উপর কোনো ঢালাও রায় নয়, বিশেষ এক বোঝার সামনে শক্তির কমতি মাত্র। সে কমতি শরীরে ছিল নাকি মনোবলে, এখানে পড়া কোনো তাফসীর তা বলে না।"
+          },
+          {
+            "en": "One report adds a detail a reader may not expect. Ibn 'Abbas, through 'Amr ibn Dinar and Abu Ma'bad in at-Tabari, says that a man was ordered to hold himself patient before ten, and ten before a hundred, while the Muslims were few; when the Muslims became many, Allah lightened it for them. In this telling the easing came with growth, not with loss. The report does not explain why, and no reason is supplied for it here. It does warn against assuming that the weakness in the verse simply means small numbers.",
+            "bn": "একটা বর্ণনায় এমন এক কথা আছে, যা পাঠক হয়তো আশা করেন না। আমর ইবন দীনার ও আবু মা'বাদের সূত্রে তাবারী ইবন আব্বাস (রাঃ)-এর কথা আনেন: মুসলমানরা যখন অল্প, তখন একজনকে আদেশ করা হয়েছিল দশজনের সামনে নিজেকে ধরে রাখতে, আর দশজনকে একশো জনের সামনে। মুসলমানরা যখন সংখ্যায় বাড়লেন, আল্লাহ তাদের বোঝা হালকা করলেন। এ বর্ণনায় সহজ করাটা এসেছে সংখ্যা বাড়ার সময়, কমার সময় নয়। কেন, বর্ণনাটি তা বলে না, আমরাও কোনো কারণ বসিয়ে দিচ্ছি না। তবে এটুকু বোঝা যায়, আয়াতের দুর্বলতা মানেই লোকবল কম, এমন ধরে নেওয়া ঠিক হবে না।"
+          },
+          {
+            "en": "The word itself is recited in two ways, da'f with an a and du'f with a u. At-Tabari calls both well known and eloquent in the speech of the Arabs, with one meaning, and says that whoever recites either of them is right. Al-Baghawi mentions the same difference here and in Surat ar-Rum. There, in 30:54, weakness is where every human life begins and what a long life comes back to, and the article on that verse follows the word through its stages. To be told of weakness, then, is to be told of something human.",
+            "bn": "শব্দটা পড়ার ধরন দুটি: দা'ফ আর দু'ফ। তাবারী বলেন, আরবদের ভাষায় দুটোই সুপরিচিত ও বিশুদ্ধ, অর্থও এক। যিনি যেটাই পড়ুন, তিনি ঠিক পড়েছেন। বাগাভী পাঠের এই পার্থক্যের কথা বলেন এখানে এবং সূরা রূমে। সেই সূরার ৩০:৫৪ আয়াতে দুর্বলতা দিয়েই প্রতিটি মানুষের জীবন শুরু, আর দীর্ঘ জীবন আবার সেখানেই ফিরে যায়। ধাপে ধাপে শব্দটির সেই পথচলা আছে ওই আয়াতের আলোচনায়। কাজেই কারও দুর্বলতার কথা বলা মানে মানুষ হওয়ারই একটা কথা বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Knew, and He Eased",
+          "bn": "তিনি জানলেন, আর সহজ করলেন"
+        },
+        "p": [
+          {
+            "en": "What does the knowing do in this sentence? It stands beside the lightening, joined to it by and, and as-Sa'di draws out the link: because of that, he writes, His mercy and His wisdom called for the lightening. The reports speak the same way. In a report that at-Tabari carries through 'Ali, Ibn 'Abbas says the order was hard on the believers and Allah had mercy on them. In another he gives the purpose: so that the believers would know that Allah is merciful to them. The verse names a weakness and attaches no rebuke to it.",
+            "bn": "এ বাক্যে জানার কথাটা কী কাজ করছে? তা আছে হালকা করার ঠিক পাশে, 'আর' দিয়ে জোড়া। সা'দী সম্পর্কটা খুলে দেন: এ কারণেই তাঁর রহমত আর হিকমত হালকা করা চেয়েছে। বর্ণনাগুলোর সুরও এমনই। আলীর সূত্রে তাবারীর আনা এক বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, আদেশটা মু'মিনদের জন্য কঠিন হয়েছিল, আর আল্লাহ তাদের উপর রহম করলেন। আরেক বর্ণনায় তিনি উদ্দেশ্যটা বলেন: যাতে মু'মিনরা জানতে পারে, আল্লাহ তাদের প্রতি দয়ালু। আয়াতে দুর্বলতার নাম নেওয়া হয়েছে, কিন্তু তার সঙ্গে কোনো তিরস্কার জুড়ে দেওয়া হয়নি।"
+          },
+          {
+            "en": "The same movement appears in 73:20, on a very different duty, standing in prayer at night. He knew that you would not be able to keep count of it, that verse says, so He turned to you; and He knew that some of you would be sick. At-Tabari explains there that Allah brought them back to a lightening when they were unable and too weak for it, and as-Sa'di writes: so He lightened it for you. And 4:28 puts both of our words into one general statement: Allah wants to lighten things for you, and the human being was created weak. Its article studies that weakness closely.",
+            "bn": "একই ধারা দেখা যায় ৭৩:২০ আয়াতে, একেবারে ভিন্ন এক দায়িত্ব নিয়ে: রাতের নামাজে দাঁড়ানো। সেখানে বলা হয়েছে, তিনি জানেন তোমরা এর হিসাব ঠিকমতো রাখতে পারবে না, তাই তিনি তোমাদের প্রতি সদয় হলেন। আর তিনি জানেন তোমাদের কেউ কেউ অসুস্থ হবে। তাবারী সেখানে বোঝান, তারা যখন অক্ষম ও দুর্বল হয়ে পড়লেন, আল্লাহ তাদের হালকা বিধানে ফিরিয়ে আনলেন। সা'দীও সেখানে লেখেন, তাই তিনি তোমাদের জন্য হালকা করলেন। আর ৪:২৮ আমাদের আয়াতের দুটি কথাকে এক সাধারণ ঘোষণায় মেলায়: আল্লাহ তোমাদের বোঝা হালকা করতে চান, আর মানুষকে সৃষ্টি করা হয়েছে দুর্বল করে। সেই দুর্বলতা নিয়ে বিস্তারিত কথা আছে ওই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Order, or Encouragement?",
+          "bn": "আদেশ ছিল, নাকি উৎসাহ?"
+        },
+        "p": [
+          {
+            "en": "Had the first measure been binding? At-Tabari says yes, and our verse is his evidence: a thing can only be lightened if it was heavy before. The article on 8:65 gives his argument. As-Sa'di puts an objection to this view himself. The sentences have the form of news, and news is normally taken as news, so perhaps they only tell the believers of a favour. He answers from our verse too. The words now Allah has lightened it for you, he says, show that this was a required and settled order, which Allah then eased to that number.",
+            "bn": "প্রথম মাপটা কি বাধ্যতামূলক ছিল? তাবারী বলেন, হ্যাঁ, আর তাঁর প্রমাণ আমাদের এই আয়াত: আগে ভারী না থাকলে কোনো কিছু হালকা করা যায় না। তাঁর যুক্তি আছে ৮:৬৫ আয়াতের আলোচনায়। সা'দী এ মতের বিপক্ষে একটা আপত্তি নিজেই তোলেন। বাক্যগুলো এসেছে খবরের আকারে, আর খবরকে সাধারণত খবর হিসেবেই নিতে হয়। তাহলে হয়তো এখানে মু'মিনদের কেবল একটা অনুগ্রহের কথা জানানো হচ্ছে। জবাবও তিনি দেন আমাদের আয়াত থেকে। 'এখন আল্লাহ তোমাদের বোঝা হালকা করেছেন', এ কথাই দেখায় যে আদেশটা ছিল অবধারিত ও চূড়ান্ত, পরে আল্লাহ তা হালকা করে ওই সংখ্যায় আনেন।"
+          },
+          {
+            "en": "At-Tabari also preserves the other side. In a report he has from Muhammad ibn Sa'd, through that man's own family, Ibn 'Abbas says the first measure was not a matter Allah had made binding on them. It was an urging and a counsel which Allah ordered His Prophet ﷺ to give, so that they would prepare themselves, knowing that Allah would help them. Then He lightened it. So the same Companion is reported on both sides, for the two reports in Sahih al-Bukhari have him calling it an obligation. At-Tabari records this one and still concludes that it was a duty.",
+            "bn": "অন্য পক্ষের কথাও তাবারী সংরক্ষণ করেছেন। মুহাম্মাদ ইবন সা'দ থেকে, তাঁর নিজের পরিবারের সূত্রে পাওয়া এক বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, প্রথম মাপটা এমন কিছু ছিল না যা আল্লাহ তাদের উপর বাধ্যতামূলক করেছিলেন। তা ছিল উৎসাহ আর উপদেশ, যা দিতে আল্লাহ তাঁর নবী ﷺ-কে আদেশ করেছিলেন। উদ্দেশ্য, তারা যেন নিজেদের তৈরি করে নেয় আর জানে যে আল্লাহ তাদের সাহায্য করবেন। তারপর তিনি তা হালকা করেন। একই সাহাবি থেকে তাই দুই দিকের কথাই বর্ণিত, কারণ সহীহ বুখারীর দুই বর্ণনায় তিনি একে ফরজ বলেছেন। তাবারী এ বর্ণনাটি উল্লেখ করেও সিদ্ধান্ত দেন যে তা কর্তব্যই ছিল।"
+          },
+          {
+            "en": "What should the change be called? For at-Tabari the ruling of 8:66 abrogates the ruling of 8:65, and Ma'arif al-Qur'an also speaks of abrogating. Al-Qurtubi, after citing Ibn 'Abbas, says that on this account it is a lightening and not an abrogation, and he calls that good. He then relays from al-Qadi Ibn at-Tayyib that a ruling whose number has changed may be called abrogated, and notes a disagreement. As-Sa'di, writing on this verse, says only that Allah lightened it. The article on 8:65 lays out the sides; no choice is made between them here.",
+            "bn": "বদলটাকে কী নামে ডাকা হবে? তাবারীর কাছে ৮:৬৬ আয়াতের বিধান ৮:৬৫ আয়াতের বিধানকে রহিত করেছে, মাআরিফুল কুরআনও রহিত করার কথা বলে। কুরতুবী ইবন আব্বাস (রাঃ)-এর হাদিস এনে বলেন, এ কথা অনুযায়ী এটা হালকা করা, রহিত করা নয়, আর এ মতকে তিনি ভালো বলেন। এরপর তিনি কাযী ইবনুত তায়্যিবের কথা আনেন: কোনো বিধানের সংখ্যা বদলে গেলে তাকে রহিত বলা চলে। সঙ্গে জানান, এতে মতভেদ আছে। সা'দী এ আয়াতে শুধু এটুকুই বলেন যে আল্লাহ তা হালকা করেছেন। দুই পক্ষের কথা ৮:৬৫ আয়াতের আলোচনায় আছে, এখানে কোনোটিকে বেছে নেওয়া হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Load Went Down",
+          "bn": "বোঝা যখন কমল"
+        },
+        "p": [
+          {
+            "en": "Sahih al-Bukhari carries the change from Ibn 'Abbas (RA) in two reports. The article on 8:65 quotes 4653; the other, 4652, comes through 'Amr ibn Dinar: \"When the Verse:-- \"If there are twenty steadfast amongst you, they will overcome two hundred.\" (8.65) was revealed, then it became obligatory for the Muslims that one (Muslim) should not flee from ten (non-Muslims). Sufyan (the sub-narrator) once said, \"Twenty (Muslims) should not flee before two hundred (non Muslims).\" Then there was revealed: 'But now Allah has lightened your (task)..' (8.66) So it became obligatory that one-hundred (Muslims) should not flee before two hundred (nonmuslims).\"",
+            "bn": "সহীহ বুখারীতে এই বদলের কথা ইবন আব্বাস (রাঃ) থেকে দুটি বর্ণনায় এসেছে। ৪৬৫৩ উদ্ধৃত আছে ৮:৬৫ আয়াতের আলোচনায়। অন্যটি, ৪৬৫২, এসেছে আমর ইবন দীনারের সূত্রে: \"যখন নাজিল হলো, 'তোমাদের মধ্যে অটল বিশজন থাকলে তারা দুশো জনের উপর জয়ী হবে' (৮.৬৫), তখন মুসলিমদের উপর ফরজ হলো যে একজন দশজনের সামনে থেকে পালাবে না। সুফিয়ান (উপ-বর্ণনাকারী) একাধিকবার বলেছেন, 'বিশজন দুশো জনের সামনে থেকে পালাবে না।' তারপর নাজিল হলো: 'এখন আল্লাহ তোমাদের বোঝা হালকা করেছেন...' (৮.৬৬)। ফলে ফরজ হলো যে একশো জন দুশো জনের সামনে থেকে পালাবে না।\""
+          },
+          {
+            "en": "The published English then closes with two additions from Sufyan: \"(Once Sufyan said extra, \"The Verse: 'Urge the believers to the fight. If there are twenty steadfast amongst you (Muslims)..' was revealed.) Sufyan said, \"Ibn Shabrama said, \"I see that this order is applicable to the obligation of enjoining good and forbidding evil.\"\" Where the English above has Sufyan saying \"once\" that twenty should not flee, the Arabic has him saying it more than once. Ibn Shubruma's remark (the English spells him Shabrama) is his own opinion, not part of what Ibn 'Abbas said, and al-Baghawi repeats it under our verse. He does not spell out the likeness.",
+            "bn": "এরপর বর্ণনাটি শেষ হয় সুফিয়ানের দুটি বাড়তি কথা দিয়ে: \"(একবার সুফিয়ান বাড়িয়ে বলেছেন, নাজিল হয়েছিল এই আয়াত: 'মু'মিনদের লড়াইয়ে উদ্বুদ্ধ করুন। তোমাদের মধ্যে অটল বিশজন থাকলে...') সুফিয়ান বলেন, ইবন শুবরুমা বলেছেন, 'আমার মতে সৎকাজের আদেশ আর অসৎকাজে নিষেধের দায়িত্বেও এ বিধান এমনই।'\" বিশজনের কথাটা সুফিয়ান একাধিকবার বলেছেন, আরবিতে তা-ই আছে; ছাপা ইংরেজি অনুবাদে আছে একবার। ইবন শুবরুমার মন্তব্যটা তাঁর নিজের মত, ইবন আব্বাস (রাঃ)-এর কথার অংশ নয়। বাগাভীও আমাদের আয়াতে মন্তব্যটি আনেন। মিলটা ঠিক কোথায়, ইবন শুবরুমা তা খুলে বলেননি।"
+          },
+          {
+            "en": "Report 4653 ends on a sobering note: as the number was lightened, patience went down by the same measure. At-Tabari has a further sentence from Ibn 'Abbas, again through 'Amr ibn Dinar: \"I do not like people to know of that being lightened for them\" (our translation). He gives no reason, and the commentaries read here offer none. Both sayings accept the lightening as real. Set side by side, they leave the reader with a question: when something is made easier for me, does it turn into thanks, or into a habit of giving less?",
+            "bn": "৪৬৫৩ নম্বর বর্ণনার শেষ কথাটা ভাবিয়ে তোলে: সংখ্যা যতটা হালকা হলো, ধৈর্যও ততটা কমে গেল। আমর ইবন দীনারের সূত্রেই ইবন আব্বাস (রাঃ)-এর আরেকটি কথা আনেন তাবারী: \"তাদের জন্য তা যে হালকা করা হয়েছে, মানুষ সে কথা জানুক, এটা আমার পছন্দ নয়\" (আমাদের অনুবাদ)। কারণ তিনি বলেননি, এখানে পড়া তাফসীরগুলোও বলে না। হালকা করাটা যে সত্যি ঘটেছে, দুটি কথাই তা মেনে নেয়। পাশাপাশি রাখলে কথা দুটি পাঠকের সামনে একটা প্রশ্ন রেখে যায়: আমার জন্য কিছু সহজ হলে তা কি শুকরিয়ায় রূপ নেয়, নাকি কম দেওয়ার অভ্যাসে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Larger Numbers, the Same Condition",
+          "bn": "সংখ্যা বড়, শর্ত আগেরটাই"
+        },
+        "p": [
+          {
+            "en": "Set side by side, the two verses show something else. The groups named in 8:65 are twenty and a hundred; here they are a hundred and a thousand. Each person's share falls while the companies grow, though no commentary read here draws a lesson from that. The condition stays. The hundred must be sabira, steadfast, which at-Tabari explains as standing firm when they meet the enemy. Mujahid, in at-Tabari, says of the thousand before two thousand that if they are patient they will overcome them. What was lowered was the number, and the call to patience was left where it stood.",
+            "bn": "দুই আয়াত পাশাপাশি রাখলে আরেকটা জিনিস চোখে পড়ে। ৮:৬৫ আয়াতে যে দলগুলোর কথা আছে, তারা বিশজন আর একশো জন। এখানে একশো জন আর এক হাজার। একেকজনের ভাগ কমছে, অথচ দল বড় হচ্ছে। এখানে পড়া কোনো তাফসীর অবশ্য এ থেকে কোনো শিক্ষা টানে না। শর্তটা রয়ে গেছে। একশো জনকে হতে হবে সাবিরা, অটল। তাবারী এর অর্থ করেন, শত্রুর মুখোমুখি হলে দৃঢ় থাকা। তাবারীর বর্ণনায় মুজাহিদ দুই হাজারের সামনে এক হাজারের কথা বলেন: তারা ধৈর্য ধরলে ওদের উপর জয়ী হবে। কমানো হয়েছে সংখ্যা, ধৈর্যের ডাক রয়ে গেছে নিজের জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "By His Leave, in His Company",
+          "bn": "তাঁর অনুমতিতে, তাঁর সঙ্গে"
+        },
+        "p": [
+          {
+            "en": "Bi-idhni Allah, by permission of Allah: these words are not in 8:65. At-Tabari explains them as Allah leaving the way open for them to overcome, and His helping them to do it. So the numbers are not a formula that works by itself. In 2:249, among those who crossed the river with Talut, the ones certain of meeting Allah say the same: how many a small company has overcome a large company by permission of Allah. Their sentence ends as ours does, with Allah and the steadfast.",
+            "bn": "বিইযনিল্লাহ, আল্লাহর অনুমতিতে: এ কথাটা ৮:৬৫ আয়াতে নেই। তাবারী এর ব্যাখ্যা করেন এভাবে: আল্লাহ তাদের জয়ের পথ খোলা রাখেন, আর জয়ী হতে তাদের সাহায্য করেন। সংখ্যাগুলো তাই এমন কোনো সূত্র নয় যা আপনা-আপনি ফল দেয়। তালুতের সঙ্গে নদী পার হওয়া মানুষদের মধ্যে যারা আল্লাহর সঙ্গে সাক্ষাতে নিশ্চিত ছিলেন, ২:২৪৯ আয়াতে তাদের মুখেও একই কথা: আল্লাহর অনুমতিতে কত ছোট দল কত বড় দলের উপর জয়ী হয়েছে! তাদের বাক্যও আমাদের আয়াতের মতোই শেষ হয় আল্লাহ আর অটল মানুষদের কথায়।"
+          },
+          {
+            "en": "Wallahu ma'a as-sabirin: and Allah is with the steadfast. At-Tabari reads this of those who are patient before their enemy, reckoning it with Allah and seeking His generous reward; He is with them by His help. As-Sa'di says, by His aid and His support. Ma'arif al-Qur'an calls the clause a general principle, and includes both those who stand firm in the field and those who keep carefully to the ordinary duties of the Shari'ah. The article on 8:46 studies the same closing words.",
+            "bn": "ওয়াল্লাহু মাআস সাবিরীন: আর আল্লাহ অটলদের সঙ্গে আছেন। তাবারীর ব্যাখ্যায় এরা সেই মানুষ, যারা শত্রুর সামনে ধৈর্য ধরে আল্লাহর কাছে প্রতিদানের আশায়, তাঁর বিপুল সওয়াব চেয়ে। আল্লাহ তাদের সঙ্গে থাকেন সাহায্য দিয়ে। সা'দী বলেন, তাঁর সহায়তা আর সমর্থন দিয়ে। মাআরিফুল কুরআন কথাটাকে বলে সাধারণ এক মূলনীতি। এর মধ্যে ময়দানে যারা অটল থাকে তারা আছে, আবার শরিয়তের রোজকার বিধান যারা যত্ন করে মেনে চলে তারাও আছে। একই সমাপ্তি-বাক্য নিয়ে কথা আছে ৮:৪৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Battle, Our Smaller Loads",
+          "bn": "তাদের যুদ্ধ, আমাদের ছোট বোঝা"
+        },
+        "p": [
+          {
+            "en": "The verse speaks to the community around the Prophet ﷺ, in the battles of its own time, and eases what each of them had to face. It is read here as their history and as a lesson in Allah's mercy. It licenses no violence today by any person or group, it hands no reader a ratio to act on, and it describes no living person or community. This page gives no ruling on war or on withdrawing from it.",
+            "bn": "আয়াতটি কথা বলছে নবী ﷺ-কে ঘিরে থাকা সমাজের সঙ্গে, তাদের নিজেদের সময়ের যুদ্ধ নিয়ে। তাদের একেকজনকে যতটা সামলাতে হতো, তা এখানে সহজ করা হয়েছে। এ লেখায় আয়াতটি পড়া হয়েছে তাদের ইতিহাস হিসেবে, আর আল্লাহর রহমতের শিক্ষা হিসেবে। আজ কোনো ব্যক্তি বা দলকে এটি কোনো সহিংসতার অনুমতি দেয় না, কোনো পাঠকের হাতে কাজে লাগানোর মতো অনুপাতও তুলে দেয় না। কোনো জীবিত মানুষ বা সম্প্রদায়ের বর্ণনাও এতে নেই। যুদ্ধ বা যুদ্ধ থেকে সরে আসা নিয়ে এ লেখা কোনো বিধান দিচ্ছে না।"
+          },
+          {
+            "en": "What reaches us is the order of things: He knew, and He made it light. Whoever prays sitting because of illness can take that ease without shame, and then pray those same rak'ahs with full attention. Whoever leads a family or a team can learn to ask what people are able to carry before asking why they failed. And a prayer from 2:286 fits here: our Lord, do not burden us with what we have no strength to bear. Which ease have I been given, and what have I done with the strength it left me?",
+            "bn": "আমাদের কাছে যা পৌঁছায় তা এই ক্রমটা: তিনি জানলেন, আর হালকা করলেন। অসুস্থতার কারণে যিনি বসে নামাজ পড়েন, তিনি লজ্জা না পেয়ে সেই সহজতা নিতে পারেন, তারপর ওই রাকাতগুলোই পড়তে পারেন পুরো মন দিয়ে। পরিবার বা কোনো দলের দায়িত্ব যাঁর কাঁধে, তিনি শিখতে পারেন, মানুষ কেন পারল না তা জিজ্ঞেস করার আগে তারা কতটা বইতে পারে তা জেনে নিতে। ২:২৮৬ আয়াতের একটি দোয়া এখানে মানায়: হে আমাদের রব, যা বইবার শক্তি আমাদের নেই, তা আমাদের উপর চাপাবেন না। কোন সহজতা আমি পেয়েছি, আর তাতে যে শক্তিটুকু বেঁচে গেল, তা দিয়ে কী করেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "8:67": {
     "sections": [
       {

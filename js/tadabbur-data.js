@@ -72823,6 +72823,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what you know take root: believe the truth wherever it reaches you, keep the prayer, give what is due, and never speak of a whole people as if none among them were good.",
     "lessonBn": "জ্ঞানকে শিকড় গাড়তে দিন। সত্য যেখান থেকেই আসুক, মেনে নিন, নামায কায়েম করুন, যা দেওয়ার তা দিন। আর কোনো জাতির কথা এমনভাবে বলবেন না, যেন তাদের মধ্যে ভালো কেউ নেই।"
+  },
+  "8:66": {
+    "reflectionEn": "One small word opens this verse: now. A heavy measure had been set, and now it is made light. He knew that there was weakness in them, the verse says, and there is no scolding in the sentence. The knowing comes with the easing. I usually hide my weakness, as if being found out must end in blame. Here the One who knows it fully answers it with a smaller load. Yet the verse does not end at the easing. The hundred must still be steadfast, they overcome only by His permission, and He is with those who hold on. The load came down; the company did not go away. When Allah makes something lighter for me, do I thank Him and give my heart to what remains?",
+    "reflectionBn": "আয়াতটা খোলে ছোট্ট একটা শব্দে: এখন। ভারী একটা মাপ ঠিক করা ছিল, এখন তা হালকা করা হলো। আয়াত বলছে, তিনি জানতেন তাদের মধ্যে দুর্বলতা আছে, অথচ বাক্যটিতে কোনো বকুনি নেই। জানার সঙ্গেই এসেছে সহজ করা। আমি সাধারণত নিজের দুর্বলতা লুকাই, যেন ধরা পড়লেই দোষ শুনতে হবে। আর এখানে যিনি তা পুরোপুরি জানেন, তিনি জবাব দিচ্ছেন বোঝা কমিয়ে। তবে আয়াতটা সহজ করাতেই থেমে যায় না। একশো জনকে এখনো অটল থাকতে হবে, তারা জয়ী হবে কেবল তাঁর অনুমতিতে, আর যারা টিকে থাকে তিনি তাদের সঙ্গে। বোঝা কমেছে, তাঁর সঙ্গ সরে যায়নি। আল্লাহ যখন আমার জন্য কিছু হালকা করেন, আমি কি শুকরিয়া করি, আর যেটুকু বাকি থাকে তাতে মন ঢেলে দিই?",
+    "pointsEn": [
+      "Which ease from Allah have I accepted without ever thanking Him for it?",
+      "What weakness of mine do I hide from people, and have I ever spoken of it plainly to the One who already knows it?",
+      "When a duty became lighter for me, what happened to my patience: did it stay, or did it shrink with the load?",
+      "Who around me is carrying more than they can bear, and could I be the one who makes it lighter?",
+      "When something I worked for succeeds, do I remember by whose permission it happened?"
+    ],
+    "pointsBn": [
+      "আল্লাহর দেওয়া কোন সহজতা আমি নিয়ে নিয়েছি, অথচ তার জন্য কখনো শুকরিয়া করিনি?",
+      "নিজের কোন দুর্বলতা আমি মানুষের কাছে লুকাই? যিনি তা আগে থেকেই জানেন, তাঁর কাছে কি কখনো খোলাখুলি বলেছি?",
+      "কোনো দায়িত্ব যখন আমার জন্য হালকা হলো, আমার ধৈর্যের কী হলো? আগের মতোই রইল, নাকি বোঝার সঙ্গে সঙ্গে সেও কমে গেল?",
+      "আমার আশেপাশে কে সাধ্যের বেশি বইছে? তার বোঝাটা হালকা করার মানুষ কি আমি হতে পারি?",
+      "পরিশ্রমের কোনো কাজ সফল হলে আমি কি মনে রাখি, কার অনুমতিতে তা হলো?"
+    ],
+    "lessonEn": "When Allah lightens a duty, receive it as mercy from One who knew your weakness all along, and bring your whole patience to the part that remains.",
+    "lessonBn": "আল্লাহ কোনো দায়িত্ব হালকা করলে তা গ্রহণ করুন রহমত হিসেবে। আপনার দুর্বলতা তিনি বরাবরই জানতেন। আর যেটুকু বাকি রইল, তাতে পুরো ধৈর্য নিয়ে লেগে থাকুন।"
   }
 };
 
