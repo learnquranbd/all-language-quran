@@ -9363,6 +9363,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:104": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Order Addressed to Believers",
+          "bn": "মুমিনদের প্রতি এক নির্দেশ"
+        },
+        "p": [
+          {
+            "en": "Wa-l-takun minkum ummatun: and let there be from among you a community. Al-Baghawi calls the lam in the opening verb the lam of command, so the sentence gives an order. At-Tabari hears it spoken to the believers, and explains ummah here as jama'ah, a group. In 3:110 ummah will name the whole community; here the commentators picture a body of people gathered for a task.",
+            "bn": "ওয়ালতাকুন মিনকুম উম্মাহ: আর তোমাদের মধ্য থেকে যেন থাকে এক উম্মত। বাগাভী বলেন, প্রথম ক্রিয়াটির লাম হলো আদেশের লাম। তাই বাক্যটি এক নির্দেশ। তাবারীর মতে কথাটা মুমিনদের উদ্দেশে বলা, আর এখানে উম্মাহ মানে জামাআত, অর্থাৎ একদল মানুষ। ৩:১১০ আয়াতে উম্মাহ বলতে বোঝাবে গোটা উম্মতকে। এখানে তাফসীরকারদের চোখে তা একটা কাজের জন্য জড়ো হওয়া একদল মানুষ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an explains why the order comes at this point. In 3:102 and 3:103 the believers were told to have taqwa and to hold the rope of Allah together, and by these a person puts himself right. Now they are told not to rest there, but to be affectionately concerned for the good of their brothers and sisters. The well-being of Muslims together, it says, depends on both. It finds the same pairing in 103:3, where people believe, do good, and then counsel one another to truth and patience.",
+            "bn": "নির্দেশটা ঠিক এখানে কেন এল, মাআরিফুল কুরআন তা বুঝিয়ে বলে। ৩:১০২ ও ৩:১০৩ আয়াতে মুমিনদের বলা হয়েছিল তাকওয়া অবলম্বন করতে আর একসঙ্গে আল্লাহর রশি ধরতে। এতে মানুষ নিজেকে ঠিক করে। এবার বলা হচ্ছে, সেখানেই থেমে গেলে চলবে না, দ্বীনি ভাই-বোনদের ভালোর জন্যও মমতা নিয়ে ভাবতে হবে। মুসলমানদের সামষ্টিক কল্যাণ এ দুটোর উপরই দাঁড়িয়ে আছে। একই জোড়া সে দেখে ১০৩:৩ আয়াতে। সেখানে মানুষ ঈমান আনে, নেক আমল করে, তারপর একে অন্যকে সত্য ও সবরের উপদেশ দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From You: Some, or All?",
+          "bn": "কিছু মানুষ, নাকি সবাই?"
+        },
+        "p": [
+          {
+            "en": "The commentators part over one small word, the min in minkum. Al-Qurtubi first gives it as partitive: some of you. The sense, he writes, is that those who command must be people of knowledge, and not everyone is learned. Then he reports another answer, that min marks the kind, so the meaning is: let all of you be like this. That view is called the right one in his text, on the strength of the Prophet's ﷺ instruction to convey from him even a single verse. The reflection on 72:23 quotes that hadith.",
+            "bn": "তাফসীরকারদের মত ভাগ হয়েছে ছোট্ট একটা শব্দে, মিনকুমের মিন। কুরতুবী প্রথমে একে ধরেন আংশিক অর্থে: তোমাদের মধ্যে কিছু মানুষ। তিনি লেখেন, এর অর্থ হলো আদেশদাতাদের আলেম হতে হবে, আর সব মানুষ আলেম নয়। এরপর আরেকটা জবাব আনেন। মিন এখানে জাত বা ধরন বোঝায়, তাই অর্থ দাঁড়ায়: তোমরা সবাই এমন হও। তাঁর কিতাবে এ মতকেই সঠিক বলা হয়েছে। দলিল নবী ﷺ-এর সেই নির্দেশ, যাতে তাঁর পক্ষ থেকে একটি আয়াত হলেও পৌঁছে দিতে বলা হয়েছে। হাদীসটির পাঠ আছে ৭২:২৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then he answers in his own voice: the first view is sounder. It shows that commanding right and forbidding wrong is a communal duty, which some people carry out for all. Allah has pointed these people out, he says, in 22:41: those who, when given authority in the land, keep up the prayer, give zakah, command right and forbid wrong. Not all people have been given authority.",
+            "bn": "তারপর তিনি নিজের কথায় জবাব দেন: প্রথম মতটিই বেশি সহীহ। কারণ এতে বোঝা যায়, সৎকাজের আদেশ ও অসৎকাজে নিষেধ ফরজে কিফায়া, অর্থাৎ সবার পক্ষ থেকে কিছু মানুষ তা আদায় করেন। তাঁর মতে আল্লাহ এই মানুষদের চিনিয়ে দিয়েছেন ২২:৪১ আয়াতে: যমীনে কর্তৃত্ব পেলে যারা নামায কায়েম করে, যাকাত দেয়, সৎকাজের আদেশ দেয় আর অসৎকাজে নিষেধ করে। আর সব মানুষকে তো কর্তৃত্ব দেওয়া হয়নি।"
+          },
+          {
+            "en": "Al-Baghawi takes the other side. For him min is a connective and not partitive, and the verse means: be a community. His parallel is 22:30, shun the filth of idols, which does not tell anyone to shun only some idols. Ibn Kathir keeps both halves. The verse wants a party of this community to take up the work, he says, even though it is also obligatory on every individual according to his measure. Ma'arif agrees: each person is liable in proportion to ability, and beyond that there should be a group devoted to it.",
+            "bn": "বাগাভী অন্য পক্ষে। তাঁর মতে মিন এখানে সংযোগের শব্দ, আংশিক অর্থের নয়। আয়াতের মানে: তোমরা এক উম্মত হও। নজির হিসেবে আনেন ২২:৩০, মূর্তির অপবিত্রতা থেকে বেঁচে থাকো। সেখানে তো শুধু কিছু মূর্তি থেকে বাঁচতে বলা হয়নি। ইবন কাসীর দুটো দিকই ধরে রাখেন। তিনি বলেন, আয়াতের উদ্দেশ্য হলো উম্মতের একটি দল এ কাজে নিয়োজিত থাকবে, যদিও নিজ নিজ সাধ্য অনুযায়ী এটা প্রত্যেকের উপরও ওয়াজিব। মাআরিফও একমত: প্রত্যেকের দায় তার সামর্থ্য অনুপাতে, আর তার উপরে থাকা চাই এ কাজে নিবেদিত একটি দল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Companions, Teachers and Market Scales",
+          "bn": "সাহাবী, শিক্ষক, বাজারের দাঁড়িপাল্লা"
+        },
+        "p": [
+          {
+            "en": "Who makes up this group? At-Tabari ends his discussion with ad-Dahhak's answer: they are in particular the Companions of the Messenger of Allah ﷺ, and they are in particular the transmitters. Ibn Kathir carries the saying and explains it: he means those who strove in Allah's cause, and the scholars. Ma'arif also says that the praise at the end of the verse belongs first of all to the Companions, who rose to call people to good.",
+            "bn": "এ দলে কারা আছেন? তাবারী আলোচনা শেষ করেন দাহহাকের জবাব দিয়ে: তাঁরা বিশেষভাবে রাসূলুল্লাহ ﷺ-এর সাহাবীগণ, আর তাঁরা বিশেষভাবে বর্ণনাকারীগণ। ইবন কাসীর কথাটা এনে ব্যাখ্যা করেন: তিনি বোঝাচ্ছেন আল্লাহর পথের মুজাহিদ আর আলেমদের। মাআরিফও বলে, আয়াতের শেষের প্রশংসা সবার আগে সাহাবীদের প্রাপ্য, যাঁরা মানুষকে কল্যাণের দিকে ডাকতে উঠে দাঁড়িয়েছিলেন।"
+          },
+          {
+            "en": "As-Sa'di draws the group widely. Among his examples are scholars who teach the religion, preachers, those who strive in Allah's cause, those who look into people's affairs and hold them to the duties of the Law, and those who check measures and scales and keep traders from cheating. He calls all of this communal duty. He then adds whatever the work depends on, such as learning and building schools.",
+            "bn": "সা'দী দলটাকে অনেক বড় করে আঁকেন। তাঁর উদাহরণে আছেন দ্বীন শেখানো আলেম, ওয়ায়েজ, আল্লাহর পথের মুজাহিদ, মানুষের অবস্থার খোঁজ রেখে শরীয়তের ফরজগুলোতে তাদের বাধ্য রাখার দায়িত্বে যাঁরা, আর মাপ ও দাঁড়িপাল্লা যাচাই করে ব্যবসায়ীদের ঠকানো থেকে ফেরান যাঁরা। এ সবকেই তিনি বলেন ফরজে কিফায়া। এরপর যোগ করেন, কাজটা যা কিছুর উপর নির্ভর করে তা-ও এর মধ্যে, যেমন ইলম শেখা আর মাদ্রাসা গড়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Inviting Comes Before Correcting",
+          "bn": "আগে ডাকা, তারপর শোধরানো"
+        },
+        "p": [
+          {
+            "en": "Three verbs describe the work: yad'una ila al-khayr, they call to good; ya'muruna bi-l-ma'ruf, they command what is right; yanhawna 'ani al-munkar, they forbid what is wrong. At-Tabari and al-Baghawi gloss al-khayr as Islam, and at-Tabari adds the laws Allah set down for His servants. As-Sa'di calls it a name that gathers everything that brings a person near to Allah and away from His displeasure. Ibn Kathir relays from Ibn Mardawayh a report in which the Prophet ﷺ explains this word. He gives no grading, so it is only mentioned here.",
+            "bn": "কাজটার বর্ণনা তিনটি ক্রিয়ায়। ইয়াদউনা ইলাল খাইর, তারা কল্যাণের দিকে ডাকে। ইয়ামুরূনা বিল মা'রূফ, তারা সৎকাজের আদেশ দেয়। ইয়ানহাওনা আনিল মুনকার, তারা অসৎকাজে নিষেধ করে। তাবারী ও বাগাভী আল-খাইরের অর্থ করেন ইসলাম। তাবারী সঙ্গে যোগ করেন বান্দাদের জন্য আল্লাহর দেওয়া বিধানগুলো। সা'দীর মতে এ এমন এক নাম, যাতে আল্লাহর কাছে নিয়ে যায় আর তাঁর অসন্তুষ্টি থেকে দূরে রাখে এমন সবকিছু এসে যায়। ইবন কাসীর ইবন মারদুওয়াইহ থেকে এমন এক বর্ণনা আনেন, যাতে নবী ﷺ শব্দটির ব্যাখ্যা দেন। তিনি এর মান জানাননি, তাই এখানে শুধু উল্লেখটুকু থাকল।"
+          },
+          {
+            "en": "What does the first clause add to those that follow? Ma'arif answers that without it, a reader might think the group has work only when some wrong is being done. Calling to good makes the work constant. Its examples are simple ones. Between sunrise and midday no prayer is due, yet people can still be encouraged towards the next. Ramadan may be far away, yet they can be reminded that it is coming.",
+            "bn": "প্রথম কথাটা বাকি দুটোর সঙ্গে নতুন কী যোগ করে? মাআরিফের জবাব: এটা না থাকলে মনে হতে পারত, কোথাও অন্যায় হলে তবেই এ দলের কাজ শুরু। কল্যাণের দিকে ডাকা কাজটাকে সব সময়ের করে দেয়। তার উদাহরণগুলো সহজ। সূর্য ওঠা থেকে দুপুর পর্যন্ত কোনো ফরজ নামায নেই, তবু পরের নামাযের জন্য মানুষকে উৎসাহ দেওয়া যায়। রমজান হয়তো অনেক দূরে, তবু মনে করিয়ে দেওয়া যায় যে তা আসছে।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar define al-ma'ruf as what is known to be good by both the Law and reason, and al-munkar as what both know to be ugly. At-Tabari names the heart of each: following Muhammad ﷺ and his religion, and rejecting Allah and His Prophet. Ma'arif begins from the literal sense, the recognised and the unrecognised, and asks why the Qur'an did not say duties and sins. The choice may hint, it says, that this work concerns what the whole community recognises, not questions on which capable jurists differ.",
+            "bn": "সা'দী ও মুয়াসসারের সংজ্ঞায় মা'রূফ হলো যার সৌন্দর্য শরীয়ত ও বিবেক দুটো দিয়েই জানা, আর মুনকার হলো যার কদর্যতা দুটো দিয়েই জানা। তাবারী বলেন দুটোর মূল কথা: মুহাম্মাদ ﷺ ও তাঁর দ্বীনের অনুসরণ, আর আল্লাহকে ও তাঁর নবীকে অস্বীকার করা। মাআরিফ শুরু করে শাব্দিক অর্থ থেকে, চেনা আর অচেনা। তারপর প্রশ্ন তোলে, কুরআন কেন ‘ফরজ’ আর ‘গুনাহ’ বলল না। হয়তো এ শব্দচয়নে ইশারা আছে যে কাজটা এমন বিষয়ে, যা গোটা উম্মতের কাছে চেনা। যোগ্য ফকীহদের মতভেদের প্রশ্নগুলো এর বিষয় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Narrations Kept Close By",
+          "bn": "পাশে রাখা চারটি হাদীস"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi and Ibn Kathir both set beside this verse the hadith of the hand, the tongue and the heart, which Muslim records (49) from Abu Sa'id al-Khudri (RA). It steps down from each to the next for whoever is unable, and calls the last the weakest of faith; the reflection on 3:21 and 3:22 quotes it. For Ibn Kathir it shows that the duty reaches every person in his own measure. Ma'arif leans on two of its words: a wrong that someone sees, and a person who is able.",
+            "bn": "বাগাভী ও ইবন কাসীর দুজনই এ আয়াতের পাশে রাখেন হাত, মুখ আর অন্তরের হাদীসটি। মুসলিম এটি বর্ণনা করেছেন (৪৯) আবু সাঈদ খুদরী (রাঃ) থেকে। যে পারে না, তার জন্য হাদীসটি এক ধাপ থেকে পরের ধাপে নামে, আর শেষ ধাপকে বলে ঈমানের সবচেয়ে দুর্বল স্তর। এর পাঠ আছে ৩:২১ ও ৩:২২ আয়াতের আলোচনায়। ইবন কাসীরের কাছে এটি দেখায়, দায়িত্বটা নিজ নিজ সাধ্য অনুযায়ী প্রত্যেকের কাছে পৌঁছায়। মাআরিফ জোর দেয় এর দুটি কথায়: যে অন্যায় কেউ চোখে দেখে, আর যার সামর্থ্য আছে।"
+          },
+          {
+            "en": "Both also bring a warning from Hudhayfa ibn al-Yaman (RA), which at-Tirmidhi (2169) grades hasan: if this work is dropped, a punishment may come and prayers may go unanswered. It is quoted at 8:25. Al-Baghawi adds two more. In one, Abu Bakr (RA) corrects a misreading of 5:105, and the reflection there tells it. In the other, people share a ship and some want to bore through its bottom; 7:166 gives it from al-Bukhari. None of these commentators says that any of the four was spoken about 3:104.",
+            "bn": "দুজনেই হুযাইফা ইবনুল ইয়ামান (রাঃ) থেকে এক সতর্কবাণীও আনেন, যাকে তিরমিযী (২১৬৯) হাসান বলেছেন। এ কাজ ছেড়ে দিলে শাস্তি আসতে পারে, দু'আও কবুল না হতে পারে। এর পাঠ আছে ৮:২৫ আয়াতের আলোচনায়। বাগাভী যোগ করেন আরও দুটি। একটিতে আবু বকর (রাঃ) ৫:১০৫ আয়াতের ভুল বোঝা শুধরে দেন, সেখানকার আলোচনায় তা বলা হয়েছে। অন্যটিতে কিছু মানুষ এক জাহাজের যাত্রী, আর কয়েকজন তার তলা ফুটো করতে চায়। ৭:১৬৬ আয়াতের আলোচনা তা বুখারী থেকে এনেছে। এ তাফসীরকারদের কেউ বলেন না যে চারটির কোনোটি ৩:১০৪ আয়াত প্রসঙ্গে বলা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Conditions Before the First Word",
+          "bn": "মুখ খোলার আগের শর্ত"
+        },
+        "p": [
+          {
+            "en": "Ma'arif sets out conditions at length, and they belong to the teaching as much as the command does. Knowledge comes first. Someone who cannot tell right from wrong may forbid what is right or command what is wrong, and the result is disorder; he has to learn before he stands up for this service. It speaks with regret of people who preach without knowing the Qur'an or the hadith, or argue with others from hearsay. That does not mend a society, it says, but brings more disputes.",
+            "bn": "মাআরিফ শর্তগুলো লম্বা করে বলে। নির্দেশটা যেমন শিক্ষার অংশ, শর্তগুলোও তেমনি। সবার আগে জ্ঞান। ন্যায়-অন্যায়ের তফাত যে জানে না, সে হয়তো ভালো কাজে নিষেধ করে বসবে, কিংবা মন্দ কাজের আদেশ দেবে। ফল হবে বিশৃঙ্খলা। তাই এ খেদমতে দাঁড়ানোর আগে তাকে শিখতে হবে। আফসোস করে সে বলে সেই মানুষদের কথা, যারা কুরআন-হাদীস না জেনেই ওয়াজ করে, কিংবা শোনা কথা নিয়ে অন্যের সঙ্গে তর্কে নামে। তার মতে এতে সমাজ শোধরায় না, ঝগড়াই বাড়ে।"
+          },
+          {
+            "en": "Ability is next. A person who strongly fears death, serious injury or loss if he speaks is not counted able, Ma'arif says, and does not sin by leaving it. Those who spoke at such a cost did something of great merit, but it was not obligatory on them. And the duty falls on an individual for a wrong done before his own eyes. Looking into crimes, investigating them and dealing with offenders is the government's work, not his. Read this way, the hadith's word sees is also a limit.",
+            "bn": "এরপর সামর্থ্য। মুখ খুললে প্রাণ যাওয়ার, গুরুতর আঘাতের বা ক্ষতির প্রবল আশঙ্কা যার আছে, মাআরিফের মতে সে সামর্থ্যবান গণ্য নয়, আর কাজটা ছেড়ে দিলে তার গুনাহও হয় না। এমন মূল্য দিয়েও যাঁরা বলেছেন, তাঁদের কাজ বড় ফজিলতের, তবে তা তাঁদের উপর ফরজ ছিল না। আর ব্যক্তির উপর দায়িত্ব আসে তখন, যখন অন্যায়টা তার নিজের চোখের সামনে ঘটে। অপরাধের খোঁজ নেওয়া, তদন্ত করা আর অপরাধীর ব্যবস্থা নেওয়া সরকারের কাজ, তার নয়। এভাবে পড়লে হাদীসের ‘দেখে’ শব্দটা একটা সীমাও।"
+          },
+          {
+            "en": "Then manner. Counsel about an obligation is obligatory, and about something recommended only recommended. Both begin softly; with what is recommended the softness must stay, and firmness has a place only when a gentle call to an obligation is refused outright. Ma'arif notices people doing the reverse, loud over optional things and silent when duties are dropped. Questions open to juristic difference should not be made an issue at all. The reflection on 3:105 follows that last point, and those on 16:125 and 20:44 speak about tone.",
+            "bn": "তারপর ধরন। ফরজ বিষয়ে উপদেশ দেওয়া ফরজ, মুস্তাহাব বিষয়ে মুস্তাহাব। দুটোরই শুরু নরম কথায়। মুস্তাহাবের বেলায় সেই নরম ভাব শেষ পর্যন্ত রাখতে হবে। কিছুটা শক্ত হওয়ার জায়গা আছে কেবল তখন, যখন ফরজের দিকে নরম ডাক কেউ সোজা ফিরিয়ে দেয়। মাআরিফ দেখে, মানুষ করে উল্টোটা। ঐচ্ছিক বিষয়ে গলা চড়ায়, আর ফরজ ছুটে গেলে চুপ থাকে। ফকীহদের মতভেদের বিষয়গুলো নিয়ে তো আপত্তিই তোলা উচিত নয়। শেষ কথাটা নিয়ে আরও আলোচনা আছে ৩:১০৫ আয়াতে, আর বলার সুর নিয়ে ১৬:১২৫ ও ২০:৪৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Charity Within Everyone's Reach",
+          "bn": "সবার নাগালের সদকা"
+        },
+        "p": [
+          {
+            "en": "A general narration, not attached to this verse in the commentaries read here, uses its vocabulary. Al-Bukhari (6022) records from Abu Musa al-Ash'ari (RA) that the Prophet ﷺ said: 'Charity is due from every Muslim.' They said: And if he finds nothing? He said: 'He works with his hands, benefits himself and gives charity.' They said: If he cannot, or does not? He said: 'He helps a needy person in distress.' They said: If he does not? He said: 'He commands al-khayr,' or he said, 'al-ma'ruf.' One said: If he does not? He said: 'He holds back from evil, for that is charity for him.' (our translation)",
+            "bn": "একটি সাধারণ হাদীসে এ আয়াতের শব্দই এসেছে, যদিও এখানে পড়া তাফসীরগুলো একে আয়াতটির সঙ্গে জোড়েনি। বুখারী (৬০২২) আবু মূসা আশআরী (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: ‘প্রত্যেক মুসলিমের উপর সদকা আছে।’ তাঁরা বললেন, যদি কিছু না পায়? তিনি বললেন: ‘সে নিজের দুই হাতে কাজ করবে, নিজের উপকার করবে, সদকাও করবে।’ তাঁরা বললেন, যদি না পারে, বা না করে? তিনি বললেন: ‘বিপদে পড়া অভাবী মানুষকে সাহায্য করবে।’ তাঁরা বললেন, যদি না করে? তিনি বললেন: ‘আল-খাইরের আদেশ দেবে,’ অথবা বললেন, ‘আল-মা'রূফের।’ একজন বললেন, যদি না করে? তিনি বললেন: ‘মন্দ থেকে বিরত থাকবে, কারণ সেটাই তার জন্য সদকা।’ (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The narration hesitates between two words, al-khayr and al-ma'ruf, and 3:104 uses both, side by side. Here enjoining good is a gift to the person who hears it, so it should feel like one. Below it stands a step open to anybody: my own harm can stop with me. A short saying in Muslim (1005), quoted in the reflection on 107:7, goes further and counts every ma'ruf as charity. Before it is a word I say to others, it can be something I have done for them.",
+            "bn": "হাদীসটি দুটি শব্দের মাঝে দ্বিধায় থাকে, আল-খাইর আর আল-মা'রূফ। ৩:১০৪ আয়াতে দুটিই আছে, পাশাপাশি। এ হাদীসে ভালোর আদেশ দেওয়া শ্রোতার জন্য এক দান, তাই শুনতেও তা দানের মতোই লাগা উচিত। তার নিচে এমন এক ধাপ, যা সবার জন্য খোলা: আমার দিক থেকে মন্দটা অন্তত আমার কাছেই থেমে যাক। মুসলিমের (১০০৫) একটি ছোট হাদীস আরও এগিয়ে প্রতিটি মা'রূফকেই সদকা গণ্য করে। এর পাঠ আছে ১০৭:৭ আয়াতের আলোচনায়। মা'রূফ অন্যকে বলার কথা হওয়ার আগে তাদের জন্য আমার করা একটা কাজ হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One's Warden",
+          "bn": "কেউ কারও পাহারাদার নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse asks for people who call to good, and it makes no reader a warden over others. It gives no licence to force, threaten, shame or spy on anyone, and none against any living person or community, Muslim or not. At-Tabari's comment on forbidding wrong speaks of jihad, and as-Sa'di's list names those who strive. That subject is not opened here, and neither remark gives a private person authority over his neighbour. This article reports what the commentators wrote and gives no ruling.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত চায় কল্যাণের দিকে ডাকার মানুষ, কোনো পাঠককে সে অন্যের পাহারাদার বানায় না। কাউকে জোর করার, ভয় দেখানোর, লজ্জা দেওয়ার বা কারও উপর গোয়েন্দাগিরি করার অনুমতি এতে নেই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধেও কোনো অনুমতি নেই, সে মুসলিম হোক বা না হোক। অসৎকাজে নিষেধের ব্যাখ্যায় তাবারী জিহাদের কথা বলেন, সা'দীর তালিকাতেও মুজাহিদদের নাম আছে। সে প্রসঙ্গ এখানে খোলা হয়নি, আর দুটির কোনোটিই সাধারণ মানুষকে প্রতিবেশীর উপর কর্তৃত্ব দেয় না। এ লেখা তাফসীরকারদের কথা জানায়, কোনো ফতোয়া দেয় না।"
+          },
+          {
+            "en": "Al-Qurtubi points back to what he had already said of this duty, and at 3:21 he says that it does not suit everyone. It is the ruler who carries it, and he appoints in each town a man who is righteous, strong, learned and trustworthy. He also passes on a saying of the scholars about the steps of the hadith: the hand is for those who govern, the tongue for the scholars, and the heart for the weak, meaning ordinary people.",
+            "bn": "কুরতুবী এখানে তাঁর আগের আলোচনার দিকে ফিরে তাকাতে বলেন। ৩:২১ আয়াতে তিনি বলেছিলেন, এ কাজ সবার জন্য মানানসই নয়। এর ভার শাসকের, আর তিনি প্রতিটি শহরে এমন একজনকে নিয়োগ দেবেন, যিনি নেককার, শক্তিমান, আলেম ও আমানতদার। হাদীসের ধাপগুলো নিয়ে আলেমদের একটা কথাও তিনি আনেন: হাতের কাজ শাসকদের, মুখের কাজ আলেমদের, আর অন্তরের কাজ দুর্বলদের, অর্থাৎ সাধারণ মানুষের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Success as Allah Counts It",
+          "bn": "আল্লাহর হিসাবে যারা সফল"
+        },
+        "p": [
+          {
+            "en": "Wa ula'ika humu al-muflihun: and it is they who are the successful. At-Tabari explains: those who succeed with Allah and remain in His gardens and His bliss. Al-Muyassar says they win the gardens of bliss. As-Sa'di says they gain what they sought and are saved from what they feared, and he calls them the elect among the believers. At-Tabari's words with Allah matter to anyone whose advice was ignored: the verse does not mention how many listened. The same clause closes 2:5, where the article explains its root.",
+            "bn": "ওয়া উলাইকা হুমুল মুফলিহূন: আর তারাই সফল। তাবারীর ব্যাখ্যা: যারা আল্লাহর কাছে সফল, আর তাঁর জান্নাতে ও নেয়ামতে স্থায়ী। মুয়াসসার বলে, তারা নেয়ামতভরা জান্নাত লাভ করবে। সা'দী বলেন, তারা যা চেয়েছিল তা পেয়েছে, যা ভয় করত তা থেকে বেঁচেছে। তিনি তাদের বলেন মুমিনদের মধ্যে বাছাই করা মানুষ। যার উপদেশ কেউ শোনেনি, তাবারীর ‘আল্লাহর কাছে’ কথাটা তার জন্য দামি। কতজন শুনল, আয়াত সে কথা তোলেইনি। একই বাক্য দিয়ে শেষ হয়েছে ২:৫, শব্দমূলের ব্যাখ্যা আছে সেখানকার প্রবন্ধে।"
+          },
+          {
+            "en": "So I can begin at the near end. Is there someone I have corrected often and invited seldom? What would I need to learn before my next piece of advice? Could I support a teacher, a class or a school whose work I cannot do myself? When I saw something wrong, did I speak to the person, or only about him? And on a day when I can manage none of this, can I at least keep my own harm away from people? O Allah, make us callers to good who first take hold of it ourselves.",
+            "bn": "তাই আমি কাছের দিক থেকেই শুরু করতে পারি। এমন কেউ কি আছে, যার ভুল ধরেছি অনেকবার, ভালোর দিকে ডেকেছি কদাচিৎ? পরের উপদেশটা দেওয়ার আগে আমার কী শেখা দরকার? যে কাজ নিজে পারি না, তা যিনি করছেন, এমন কোনো শিক্ষক, দরস বা মাদ্রাসার পাশে কি দাঁড়াতে পারি? অন্যায় দেখে কি মানুষটাকে বলেছি, নাকি শুধু তার কথা অন্যকে বলেছি? আর যেদিন এর কিছুই পারি না, সেদিন অন্তত নিজের ক্ষতি থেকে মানুষকে কি বাঁচাতে পারি? হে আল্লাহ, আমাদের কল্যাণের দিকে ডাকার মানুষ বানান, আর সবার আগে নিজেরা যেন তা আঁকড়ে ধরি।"
+          }
+        ]
+      }
+    ]
+  },
   "3:105": {
     "sections": [
       {

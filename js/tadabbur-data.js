@@ -78101,6 +78101,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Watch what your heart leans towards, because listening grows into liking and liking into deeds; keep the Hereafter in view and weigh what is said, not how well it is said.",
     "lessonBn": "অন্তর কোন দিকে হেলছে, খেয়াল রাখুন। শোনা থেকে ভালো লাগা আসে, আর ভালো লাগা থেকে আমল। আখিরাত সামনে রেখে কথার সাজ নয়, কথাটা ওজন করুন।"
+  },
+  "3:104": {
+    "reflectionEn": "The rope was held out to everyone. Now the verse asks for something more: people who are not content that their own hands are on it. Listen to the order of the verbs. First they invite to good. Only then do they speak of what is right and what is wrong. I often turn that around: I notice the fault first and forget to offer the good. This is no badge that lets me watch, shame or force anyone. It asks me to learn before I speak, to begin softly, and to leave to those in charge what belongs to them. And it ends with a promise: these are the successful. Whose good am I quietly working for today?",
+    "reflectionBn": "রশিটা বাড়িয়ে দেওয়া হয়েছিল সবার দিকে। এবার আয়াত চাইছে আরও কিছু: এমন মানুষ, যারা শুধু নিজের হাতে রশিটা আছে দেখেই নিশ্চিন্ত হয় না। ক্রিয়াগুলোর ক্রমটা খেয়াল করুন। আগে তারা ভালোর দিকে ডাকে। ন্যায়-অন্যায়ের কথা আসে তার পরে। আমি প্রায়ই উল্টোটা করি। আগে দোষটা চোখে পড়ে, ভালোটা এগিয়ে দিতে ভুলে যাই। এ আয়াত আমাকে কারও উপর নজরদারি করার, কাউকে লজ্জা দেওয়ার বা জোর করার কোনো পদ দেয় না। এ চায়, বলার আগে আমি শিখি, নরম কথায় শুরু করি, আর যে কাজ দায়িত্বশীলদের, তা তাঁদের হাতেই ছেড়ে দিই। শেষে আছে এক সুসংবাদ: এরাই সফল। আজ আমি চুপচাপ কার ভালোর জন্য কাজ করছি?",
+    "pointsEn": [
+      "Who in my life have I corrected more often than I have invited to something good?",
+      "What do I tell others to do that I have never properly learned myself?",
+      "When I last pointed out a wrong, did I want the person to be better, or did I want to be right?",
+      "Which small, agreed good could I make easier for my family or neighbours this week?",
+      "Is there a harm of my own that I could stop today, before I speak about anyone else's?"
+    ],
+    "pointsBn": [
+      "আমার জীবনে এমন কে আছে, যাকে ভালোর দিকে যতবার ডেকেছি, তার চেয়ে বেশিবার ভুল ধরেছি?",
+      "কোন কাজটা অন্যদের করতে বলি, অথচ নিজে কখনো ঠিকমতো শিখিনি?",
+      "শেষবার যখন কারও অন্যায় ধরিয়ে দিলাম, আমি কি তার ভালো চেয়েছিলাম, নাকি নিজেকে সঠিক প্রমাণ করতে চেয়েছিলাম?",
+      "এ সপ্তাহে পরিবার বা প্রতিবেশীর জন্য সর্বজনস্বীকৃত কোন ছোট ভালো কাজটা আমি সহজ করে দিতে পারি?",
+      "অন্যের কথা তোলার আগে, আমার নিজের কোন ক্ষতিকর আচরণ আজই থামাতে পারি?"
+    ],
+    "lessonEn": "Invite people to good before you correct them: learn first, speak gently, stay within what you know and can do, and want for them the success you want for yourself.",
+    "lessonBn": "ভুল ধরার আগে মানুষকে ভালোর দিকে ডাকুন। আগে শিখুন, নরম করে বলুন, নিজের জ্ঞান ও সাধ্যের সীমায় থাকুন, আর নিজের জন্য যে সফলতা চান, তাদের জন্যও তা-ই চান।"
   }
 };
 
