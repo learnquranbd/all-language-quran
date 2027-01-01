@@ -74903,6 +74903,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being rescued is a beginning, not a guarantee. Step into the safety Allah gives you with gratitude and faith, and do not mistake a season of enjoyment for His blessing.",
     "lessonBn": "বেঁচে ফেরা মানে নতুন শুরু, চিরদিনের নিশ্চয়তা নয়। আল্লাহর দেওয়া নিরাপত্তায় পা রাখুন শোকর আর ঈমান নিয়ে, আর কিছুদিনের ভোগকে তাঁর বরকত ভেবে ভুল করবেন না।"
+  },
+  "4:42": {
+    "reflectionEn": "I can hide a great deal. I can close a door, clear a screen, tell half a story, and go on being thought well of. This verse shows the Day when that ends. Those who disbelieved and disobeyed the Messenger ﷺ wish the ground would take them and close over them. It does not, and not one word of theirs stays hidden from Allah. The description is of them. What it gives me is a question about today. What have I buried so well that I have almost stopped seeing it? He knows it already. I can still say it to Him myself, with shame and with hope, while owning up is a way back to Him.",
+    "reflectionBn": "আমি অনেক কিছুই লুকাতে পারি। দরজা বন্ধ করি, ফোনের পর্দা মুছে ফেলি, গল্পের অর্ধেকটা বলি, আর লোকে আমাকে ভালোই ভাবতে থাকে। এ আয়াত সেই দিনটা দেখায়, যেদিন এসব শেষ। যারা কুফরি করেছে আর রাসূল ﷺ-এর নাফরমানি করেছে, তারা চাইবে মাটি তাদের টেনে নিক, উপরটা বুজে যাক। তা হবে না। তাদের একটা কথাও আল্লাহর কাছে গোপন থাকবে না। বর্ণনাটা তাদের। আমার জন্য এতে আছে আজকের দিনের একটা প্রশ্ন। কোন জিনিসটা আমি এত ভালো করে চাপা দিয়েছি যে নিজেও প্রায় আর দেখি না? তিনি তো জানেনই। এখনো নিজের মুখে তাঁকে বলতে পারি, লজ্জা নিয়ে, আশা নিয়ে। আজ স্বীকার করাটাই তাঁর কাছে ফেরার পথ।",
+    "pointsEn": [
+      "What am I working hardest to keep others from finding out, and have I spoken to Allah about it yet?",
+      "When I ask forgiveness, do I call the wrong by its real name, or by a softer one that I can live with?",
+      "Which instruction of the Messenger ﷺ do I know well and keep putting off?",
+      "If nothing I said this week could be hidden, which sentence would I want to take back or put right today?",
+      "When two verses seem to disagree, do I take the question to someone who knows, or carry it around as a quiet complaint?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসটা মানুষের চোখ থেকে আড়াল রাখতে আমি সবচেয়ে বেশি খাটি? আল্লাহর কাছে কি সে কথা তুলেছি?",
+      "মাফ চাওয়ার সময় অন্যায়টাকে কি তার আসল নামে ডাকি, নাকি এমন নরম নামে, যা শুনতে আমার কষ্ট হয় না?",
+      "রাসূল ﷺ-এর কোন নির্দেশটা আমি ভালো করেই জানি, অথচ বারবার পিছিয়ে দিই?",
+      "এ সপ্তাহে বলা একটা কথাও যদি গোপন রাখা না যেত, কোন কথাটা আজই ফিরিয়ে নিতে বা শুধরে নিতে চাইতাম?",
+      "দুটো আয়াতে অমিল মনে হলে আমি কি যিনি জানেন তাঁর কাছে যাই, নাকি মনে মনে খটকা নিয়ে ঘুরি?"
+    ],
+    "lessonEn": "Nothing can be hidden from Allah on that Day, so tell Him the truth about yourself now, and obey His Messenger ﷺ in what you already know.",
+    "lessonBn": "সেদিন আল্লাহর কাছে কিছুই গোপন রাখা যাবে না। তাই নিজের সত্যটা তাঁকে এখনই বলুন, আর রাসূল ﷺ-এর যে নির্দেশ জানা আছে তা মেনে চলুন।"
   }
 };
 

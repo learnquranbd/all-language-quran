@@ -4719,6 +4719,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:42": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Wish for an Answer",
+          "bn": "জবাব এল আকাঙ্ক্ষা হয়ে"
+        },
+        "p": [
+          {
+            "en": "4:41 asks how it will be when a witness is brought from every nation, and it leaves the question open. This verse begins with yawma'idhin, on that Day, and at-Tabari ties the word straight back: on the Day We bring a witness from every nation, and bring you, Muhammad, as a witness over yours. What comes next is a wish. Those who disbelieved and disobeyed the Messenger will wish the earth were levelled over them, and they will hide no statement from Allah.",
+            "bn": "প্রত্যেক উম্মত থেকে যখন সাক্ষী আনা হবে, তখন কেমন হবে? ৪:৪১ প্রশ্নটা করে খোলাই রেখে দেয়। এ আয়াতের শুরু ইয়াওমাইযিন দিয়ে, মানে সেদিন। তাবারী শব্দটিকে সোজা আগের আয়াতের সঙ্গে বাঁধেন: যেদিন আমি প্রত্যেক উম্মত থেকে সাক্ষী আনব, আর হে মুহাম্মাদ, আপনাকে আনব আপনার উম্মতের উপর সাক্ষী করে। এরপর যা আসে তা এক আকাঙ্ক্ষা। যারা কুফরি করেছে আর রাসূলের নাফরমানি করেছে, তারা চাইবে মাটি যদি তাদের উপর সমান করে দেওয়া হতো। আল্লাহর কাছে তারা একটা কথাও গোপন রাখতে পারবে না।"
+          },
+          {
+            "en": "The verse is fourteen Arabic words in two halves. In the first, people want something they do not get: to be out of sight, in the ground. In the second they stand fully open before Allah. Whether that second half also belongs to the wish is discussed below. The English abridgement of Ibn Kathir names what drives the wish: the horror of the place of gathering, and the disgrace and humiliation they meet there. There is fear in it, and there is shame.",
+            "bn": "আয়াতটি আরবিতে চোদ্দটি শব্দ, ভাগ দুটি। প্রথম ভাগে মানুষ এমন কিছু চায় যা পায় না: মাটির নিচে, চোখের আড়ালে চলে যেতে। দ্বিতীয় ভাগে তারা আল্লাহর সামনে পুরোপুরি খোলা। এই দ্বিতীয় ভাগও আকাঙ্ক্ষারই অংশ কি না, সে আলোচনা নিচে আসছে। ইবন কাসীরের তাফসীরের সংক্ষিপ্ত ইংরেজি সংস্করণে আকাঙ্ক্ষার কারণটা বলা আছে: হাশরের ময়দানের বিভীষিকা, আর সেখানে তাদের লাঞ্ছনা ও অপমান। এতে ভয় আছে, লজ্জাও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Disbelief, With Disobedience Beside It",
+          "bn": "কুফরি, সঙ্গে রাসূলের নাফরমানি"
+        },
+        "p": [
+          {
+            "en": "Two things are said of these people. As-Sa'di reads them together: they combined disbelief in Allah and His Messenger with disobedience to the Messenger. At-Tabari explains the first as denying the oneness of Allah, and keeps the second as it is. Al-Muyassar says they opposed the Messenger and did not obey him. Coming after 4:41, the word ar-rasul, the Messenger, catches the ear. He who was brought there as a witness is named here as the Messenger who was not obeyed. That last link is our own observation.",
+            "bn": "এ মানুষগুলোর ব্যাপারে দুটি কথা বলা হয়েছে। সা'দী দুটোকে একসঙ্গে পড়েন: তারা আল্লাহ ও তাঁর রাসূলের প্রতি কুফরির সঙ্গে রাসূলের নাফরমানিও জড়ো করেছে। তাবারীর ব্যাখ্যায় প্রথমটি হলো আল্লাহর একত্ব অস্বীকার করা। দ্বিতীয়টি তিনি যেমন আছে তেমনই রাখেন। মুয়াসসার বলে, তারা রাসূলের বিরোধিতা করেছে, তাঁর আনুগত্য করেনি। ৪:৪১-এর ঠিক পরে আর-রাসূল শব্দটা কানে লাগে। ওখানে যাঁকে সাক্ষী করে আনা হলো, এখানে তাঁরই কথা এল এভাবে যে তাঁকে মানা হয়নি। শেষ যোগসূত্রটা আমাদের নিজেদের লক্ষ করা।"
+          },
+          {
+            "en": "Obeying the Messenger ﷺ runs through this surah. 4:59 commands it, and 4:64 says no messenger was sent except to be obeyed. A general narration, which no commentary read here attaches to this verse, says the same: in al-Bukhari (7280), from Abu Hurayrah (RA), all of his community will enter Paradise except those who refuse, and to disobey him is to refuse. The wording is in the reflection on 24:52. Still, the wish here is told of people who disbelieved as well as disobeyed. A believer who slips and is sorry for it is not the one being described.",
+            "bn": "রাসূল ﷺ-এর আনুগত্যের কথা এ সূরায় বারবার আসে। ৪:৫৯ তার আদেশ দেয়। ৪:৬৪ বলে, প্রত্যেক রাসূলকে পাঠানোই হয়েছে মানার জন্য। একটি সাধারণ বর্ণনাতেও একই কথা আছে, যদিও এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। বুখারীতে (৭২৮০) আবু হুরায়রা (রাঃ) থেকে এসেছে, তাঁর উম্মতের সবাই জান্নাতে যাবে, যারা অস্বীকার করে তারা ছাড়া। আর তাঁর নাফরমানি করাই অস্বীকার করা। পুরো ভাষ্য আছে ২৪:৫২-এর আলোচনায়। তবে এ আয়াতের আকাঙ্ক্ষা তাদের, যারা নাফরমানির সঙ্গে কুফরিও করেছে। যে মুমিন পা পিছলে পড়ে আর তাতে অনুতপ্ত হয়, বর্ণনাটা তার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tusawwa, Tassawwa, Tasawwa",
+          "bn": "তুসাওওয়া, তাসসাওওয়া, তাসাওওয়া"
+        },
+        "p": [
+          {
+            "en": "The verb is recited in three ways. Al-Qurtubi names the reciters. Nafi' and Ibn 'Amir read tassawwa, with the s doubled. Hamza and al-Kisa'i read tasawwa, with a single s. The rest read tusawwa, with a u on the first letter and the doer left unnamed. In the first two, he says, the earth itself acts. In the third the meaning is: if only Allah would level the earth with them, that is, make them and the earth the same.",
+            "bn": "ক্রিয়াটির কিরাআত তিনটি। কারা কোনটি পড়েছেন, কুরতুবী তা বলে দেন। নাফি ও ইবন আমির পড়েন তাসসাওওয়া, সীন দ্বিত্ব করে। হামযা ও কিসাঈ পড়েন তাসাওওয়া, এক সীনে। বাকিরা পড়েন তুসাওওয়া, প্রথম অক্ষরে পেশ দিয়ে, কাজটা কে করছেন তা না বলে। কুরতুবী বলেন, প্রথম দুই পাঠে কাজটা করছে মাটি নিজে। তৃতীয় পাঠে অর্থ দাঁড়ায়: আল্লাহ যদি মাটিকে তাদের সঙ্গে সমান করে দিতেন, মানে তাদের আর মাটিকে এক করে দিতেন।"
+          },
+          {
+            "en": "At-Tabari sorts the same three by place. He gives the doubled s to most reciters of the Hijaz, Makka and Madina, and the single s to most of Kufa, who argued that Arabs hardly ever join two doublings in a single word. The meanings are close, he says, and whoever recites any of them is right. His own preference is tasawwa. He wants to avoid that double stress, and he wants agreement with 78:40, where the disbeliever says, would that I were dust.",
+            "bn": "তাবারী এই তিনটিকেই সাজান এলাকা ধরে। দ্বিত্ব সীনের পাঠ তিনি দেন হিজায, মক্কা ও মদীনার অধিকাংশ কারীকে। এক সীনের পাঠ কুফার অধিকাংশের। তাঁদের যুক্তি, আরবরা একই শব্দে দুটি দ্বিত্ব প্রায় কখনোই আনে না। তাবারী বলেন, অর্থগুলো কাছাকাছি, যে যেটাই পড়ুক, ঠিক পড়েছে। তাঁর নিজের পছন্দ তাসাওওয়া। তিনি ওই জোড়া দ্বিত্ব এড়াতে চান, আর চান ৭৮:৪০-এর সঙ্গে মিল থাকুক, যেখানে কাফির বলে, হায়, আমি যদি মাটি হতাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Sink, or Never Rise",
+          "bn": "তলিয়ে যাওয়া, নাকি না-ওঠা"
+        },
+        "p": [
+          {
+            "en": "What exactly do they wish for? Several commentators picture the ground opening. In al-Baghawi, Qatada and Abu 'Ubayda say they wish the earth would split so that they sink into it and go back to it, and that it were then levelled over them. Al-Qurtubi relays from al-Hasan that bihim, with them, here means over them: the earth splits, then closes above them. As-Sa'di says it swallows them and they become dust and nothing. At-Tabari's own words speak only of becoming dust, they and the earth alike.",
+            "bn": "তারা ঠিক কী চায়? কয়েকজন তাফসীরকার দেখান, মাটি ফেটে যাচ্ছে। বাগাভীর বর্ণনায় কাতাদা ও আবু উবায়দা বলেন, তারা চায় মাটি ফেটে যাক, তারা তাতে তলিয়ে গিয়ে মাটিতেই ফিরে যাক, তারপর উপরটা সমান করে দেওয়া হোক। কুরতুবী হাসানের কাছ থেকে আনেন, বিহিম মানে এখানে তাদের উপর: মাটি ফাটবে, তারপর তাদের উপর বুজে যাবে। সা'দী বলেন, মাটি তাদের গিলে ফেলবে, তারা মাটি হয়ে যাবে, নিশ্চিহ্ন হয়ে যাবে। তাবারী নিজের কথায় বলেন শুধু মাটি হয়ে যাওয়ার কথা, যাতে তারা আর মাটি সমান হয়ে যায়।"
+          },
+          {
+            "en": "Others hear a wish about the rising itself. Al-Qurtubi records as another meaning that they wish Allah had not raised them and the earth had stayed level over them, since it was from dust that they were moved. Al-Baghawi has the same, with the words it was said. Al-Muyassar joins both senses: they wish to become dust so that they are not raised. Some hear them wanting to go back into the ground, others wanting never to have left it.",
+            "bn": "অন্যরা এতে শোনেন ওঠা নিয়েই এক আকাঙ্ক্ষা। কুরতুবী আরেকটি অর্থ লেখেন: তারা চায়, আল্লাহ যদি তাদের না ওঠাতেন, মাটি যদি তাদের উপর সমানই থেকে যেত, কারণ মাটি থেকেই তো তাদের তুলে আনা হয়েছে। বাগাভীও 'বলা হয়েছে' কথাটি জুড়ে এটিই আনেন। মুয়াসসার দুই অর্থকেই মিলিয়ে দেয়: তারা মাটি হয়ে যেতে চায়, যাতে আর ওঠানো না হয়। কারও ব্যাখ্যায় তারা মাটির ভেতরে ফিরে যেতে চায়, কারও ব্যাখ্যায় চায় সেখান থেকে কখনো না বেরোতে।"
+          },
+          {
+            "en": "The Qur'an tells elsewhere of a man whom the earth did swallow. In 28:81 Allah makes the earth sink with Qarun and his house, and no one could help him against Allah. There it is a punishment. Here people wish for something very like it as a way out. No commentary read here makes this comparison; it is ours. What once was a ruin to be feared now looks to them like shelter, and even that is not given.",
+            "bn": "মাটি সত্যিই গিলে নিয়েছিল, এমন একজনের কথা কুরআন অন্য জায়গায় বলে। ২৮:৮১ আয়াতে আল্লাহ কারূন আর তার ঘর মাটিতে ধসিয়ে দেন, আর আল্লাহর মোকাবিলায় তাকে সাহায্য করার কেউ ছিল না। সেখানে তা শাস্তি। এখানে মানুষ প্রায় সেই জিনিসটাই চাইছে পালানোর পথ হিসেবে। এখানে পড়া কোনো তাফসীর এ তুলনা করে না, তুলনাটা আমাদের। যে ধ্বংসকে একদিন ভয় পাওয়ার কথা ছিল, তাদের চোখে সেটাই এখন আশ্রয়। সেটুকুও তারা পায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Brings the Wish On",
+          "bn": "কখন জাগে এই সাধ"
+        },
+        "p": [
+          {
+            "en": "When does the wish come? Al-Baghawi relays from al-Kalbi that Allah tells the cattle, wild beasts, birds and predators to be dust, and the earth is made level with them; at that, the disbeliever wishes he were dust as well. Al-Qurtubi records this setting too, naming no one, and adds what they know by then: that they will remain in the Fire for ever. Both of them connect it with 78:40. The reflection on that verse goes through the reports about the animals.",
+            "bn": "আকাঙ্ক্ষাটা কখন জাগে? বাগাভী কালবীর কাছ থেকে আনেন, আল্লাহ গবাদি পশু, বন্য প্রাণী, পাখি আর হিংস্র জন্তুদের বলবেন মাটি হয়ে যেতে, তখন মাটি তাদের সঙ্গে সমান হয়ে যাবে। তা দেখে কাফির চাইবে, সে-ও যদি মাটি হতো। কুরতুবীও কারও নাম না নিয়ে এ কথা লেখেন। সঙ্গে জানান, ততক্ষণে তারা জেনে গেছে যে জাহান্নামে তাদের চিরকাল থাকতে হবে। দুজনেই একে ৭৮:৪০ আয়াতের সঙ্গে মেলান। পশুদের নিয়ে বর্ণনাগুলো ওই আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Al-Qurtubi has a second setting, again as something that was said, and it sits close to 4:41. This community testifies for the prophets. The earlier nations object that there are adulterers and thieves among such witnesses, and the Prophet ﷺ vouches for them. Then the idolaters swear they never were idolaters, their mouths are sealed, and their feet and hands testify. That is when they wish the earth would sink with them. He gives this report no chain and no grading. The community's testimony has its own reflection, on 2:143.",
+            "bn": "কুরতুবী আরেকটি মুহূর্তের কথা আনেন, এটাও 'বলা হয়েছে' বলে। এটি ৪:৪১-এর খুব কাছাকাছি। এই উম্মত নবীদের পক্ষে সাক্ষ্য দেবে। আগের উম্মতেরা আপত্তি করবে, এদের মধ্যে তো ব্যভিচারী আছে, চোর আছে। তখন নবী ﷺ তাদের পক্ষে সত্যায়ন করবেন। এরপর মুশরিকরা কসম খাবে যে তারা মুশরিক ছিল না। তাদের মুখে মোহর পড়বে, সাক্ষ্য দেবে তাদের পা ও হাত। তখনই তারা চাইবে, মাটি যদি তাদের নিয়ে ধসে যেত। এ বর্ণনার কোনো সনদ বা মান তিনি দেননি। উম্মতের সাক্ষ্যের কথা আলাদা করে আছে ২:১৪৩-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Keeps Nothing Back",
+          "bn": "কে কিছুই চেপে রাখে না"
+        },
+        "p": [
+          {
+            "en": "Wa la yaktumuna Allaha hadithan: and they will not hide from Allah a statement. The explanation at-Tabari gives first moves the verb to other speakers: their limbs hide nothing from Allah, even if their mouths deny it. Others, he says, take it as a statement about Allah's knowledge. They may hide a thing with their tongues and deny it, but none of their talk is concealed from Him, because He knows all of it. As-Sa'di hears an admission: they own before Him what they did, and their tongues, hands and feet testify against them.",
+            "bn": "ওয়া লা ইয়াকতুমূনাল্লাহা হাদীসা: আর তারা আল্লাহর কাছে কোনো কথা গোপন করবে না। তাবারী প্রথমে যে ব্যাখ্যা দেন, তাতে কথাটা চলে যায় অন্য বক্তার কাছে: মুখ অস্বীকার করলেও তাদের অঙ্গপ্রত্যঙ্গ আল্লাহর কাছে কিছুই লুকাবে না। তিনি জানান, অন্যরা একে আল্লাহর জ্ঞানের কথা বলে ধরেন। তারা জিভ দিয়ে লুকাতে পারে, অস্বীকারও করতে পারে, কিন্তু তাদের কোনো কথাই তাঁর কাছে গোপন নয়, কারণ তিনি সবটাই জানেন। সা'দী এতে শোনেন স্বীকারোক্তি: যা করেছে তারা তাঁর সামনে মেনে নেবে, আর তাদের জিভ, হাত ও পা তাদের বিরুদ্ধে সাক্ষ্য দেবে।"
+          },
+          {
+            "en": "Or does the clause still belong to the wish? The reflection on 6:24 gives the two ways of joining it that az-Zajjaj recorded. Two names can be added here. At-Tabari draws the joined reading out of a report from Ibn 'Abbas (RA): they wish they had been made level with the earth and had not hidden any statement from Allah. In al-Baghawi, 'Ata' says what they wish they had not hidden is the matter of Muhammad ﷺ and his description. 2:146 speaks of some who hid the truth knowingly, and its own reflection deals with it.",
+            "bn": "নাকি কথাটা এখনো আকাঙ্ক্ষারই অংশ? যাজ্জাজ বাক্য জোড়ার যে দুটি উপায় লিখে রেখেছেন, ৬:২৪-এর আলোচনায় তা আছে। এখানে দুটো নাম যোগ করা যায়। ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা থেকে তাবারী একসঙ্গে জোড়া অর্থটা বের করেন: তারা চায়, যদি মাটির সঙ্গে সমান হয়ে যেত, আর যদি আল্লাহর কাছে কোনো কথা গোপন না করত। বাগাভীতে আতা বলেন, যা গোপন না করলে ভালো হতো বলে তারা ভাবে, তা হলো মুহাম্মাদ ﷺ-এর বিষয় ও তাঁর বিবরণ। জেনেশুনে সত্য গোপন করেছিল এমন কিছু লোকের কথা আছে ২:১৪৬ আয়াতে, তার নিজের আলোচনাতেই সে কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "It Is Not Doubt, He Said",
+          "bn": "সন্দেহ নয়, বললেন লোকটি"
+        },
+        "p": [
+          {
+            "en": "How does this fit with 6:23, where the idolaters swear they were never idolaters? A man brought that to Ibn 'Abbas (RA), and at-Tabari relays the exchange through Sa'id ibn Jubayr. Some things in the Qur'an seem to me to differ, he said. Is it doubt about the Qur'an? Not doubt, he answered, but difference. Then bring me what seems to you to differ. The reply is told in the reflection on 6:21: they deny, and then their limbs speak. This version adds the moment of our verse. It is then, he says, that they wish the earth were levelled over them.",
+            "bn": "৬:২৩ আয়াতে মুশরিকরা কসম খেয়ে বলে, তারা মুশরিক ছিল না। তার সঙ্গে এ কথা মেলে কীভাবে? এক লোক প্রশ্নটা নিয়ে এলেন ইবন আব্বাস (রাঃ)-এর কাছে। সাঈদ ইবন জুবাইরের সূত্রে তাবারী কথাবার্তাটা আনেন। তিনি বললেন, কুরআনের কিছু জিনিস আমার কাছে অমিল মনে হয়। কুরআন নিয়ে সন্দেহ? সন্দেহ নয়, তিনি বললেন, অমিল। তাহলে বলো, কোথায় তোমার অমিল লাগে। জবাবটা ৬:২১-এর আলোচনায় আছে: তারা অস্বীকার করবে, তারপর তাদের অঙ্গপ্রত্যঙ্গ কথা বলবে। এ বর্ণনা তাতে যোগ করে আমাদের আয়াতের মুহূর্তটা। ইবন আব্বাস বলেন, তখনই তারা চাইবে মাটি যদি তাদের উপর সমান করে দেওয়া হতো।"
+          },
+          {
+            "en": "Another version is sharper. Ad-Dahhak relates that Nafi' ibn al-Azraq came with the same two verses. I suppose, Ibn 'Abbas (RA) told him, that you got up from among your companions saying: I will put the ambiguous parts of the Qur'an to Ibn 'Abbas. When you go back to them, tell them this; and he gave the whole answer. He suspected the motive and still answered the question. In al-Baghawi the questioner brings several such pairs, and Ibn 'Abbas ends by telling him not to let the Qur'an seem at odds to him, for all of it is from Allah.",
+            "bn": "আরেকটি বর্ণনার সুর একটু কড়া। দাহহাক জানান, নাফি ইবনুল আযরাক এই দুই আয়াত নিয়েই এসেছিলেন। ইবন আব্বাস (রাঃ) তাঁকে বললেন, আমার মনে হয় তুমি সঙ্গীদের কাছ থেকে এই বলে উঠে এসেছ যে, ইবন আব্বাসের সামনে কুরআনের মুতাশাবিহ অংশগুলো ফেলব। ফিরে গিয়ে তাদের এ কথা জানিয়ে দিয়ো। এরপর তিনি পুরো জবাবটাই দিলেন। উদ্দেশ্য নিয়ে তাঁর খটকা ছিল, তবু প্রশ্নের জবাব দিতে ছাড়েননি। বাগাভীর বর্ণনায় প্রশ্নকারী এমন কয়েক জোড়া আয়াত আনেন। শেষে ইবন আব্বাস তাঁকে বলেন, কুরআন যেন তোমার কাছে অমিল মনে না হয়, এর সবটাই আল্লাহর কাছ থেকে।"
+          },
+          {
+            "en": "As-Sa'di gives his own short answer. What is reported of the disbelievers hiding their disbelief belongs to some of the places of the Resurrection, when they think denial will help them against Allah's punishment. Once they know how things really are and their limbs have testified, the matter comes clear, and hiding has no place left and no use. Al-Qurtubi relays from al-Hasan and Qatada that the Hereafter has different stations. The reflection on 6:24 lists them as al-Hasan described them.",
+            "bn": "সা'দীর নিজের জবাব ছোট। কাফিররা কুফরি গোপন করবে বলে যা এসেছে, তা কিয়ামতের কোনো কোনো জায়গার কথা, যখন তারা ভাববে অস্বীকার করলে আল্লাহর শাস্তি থেকে বাঁচা যাবে। আসল অবস্থা জানার পর, অঙ্গপ্রত্যঙ্গ সাক্ষ্য দেওয়ার পর, সব পরিষ্কার হয়ে যাবে। তখন লুকানোর আর জায়গা থাকবে না, লাভও থাকবে না। কুরতুবী হাসান ও কাতাদার কাছ থেকে আনেন, আখিরাতে আলাদা আলাদা স্থান আছে। হাসান সেগুলোর যে বিবরণ দিয়েছেন, তা ৬:২৪-এর আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Man Who Became Dust",
+          "bn": "যে লোকটি ধুলো হয়েছিল"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse itself. One general narration comes to mind beside it, and the link is ours. In al-Bukhari (3481), from Abu Hurayrah (RA), a sinful man near death tells his sons to burn him, crush him and scatter him in the air, fearing his Lord's punishment. They do. Allah orders the earth to gather him, and he stands there. Asked why he did it, he says it was fear of his Lord, and he is forgiven. The wording is in the reflection on 79:10.",
+            "bn": "এখানে পড়া কোনো তাফসীর খোদ এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি। তবে এর পাশে একটি সাধারণ বর্ণনার কথা মনে পড়ে, যোগসূত্রটা আমাদের। বুখারীতে (৩৪৮১) আবু হুরায়রা (রাঃ) থেকে এসেছে, এক গুনাহগার মানুষ মৃত্যুর সময় রবের শাস্তির ভয়ে ছেলেদের বলে গেল, তাকে পুড়িয়ে গুঁড়ো করে বাতাসে উড়িয়ে দিতে। তারা তা-ই করল। আল্লাহ মাটিকে আদেশ দিলেন তাকে জড়ো করতে, আর সে দাঁড়িয়ে গেল। কেন এমন করেছিলে, এ প্রশ্নে সে বলল, রবের ভয়ে। তাকে মাফ করে দেওয়া হলো। পুরো ভাষ্য আছে ৭৯:১০-এর আলোচনায়।"
+          },
+          {
+            "en": "He too had wanted to be dust, and he got it, and it hid him from nothing. What he had when he stood there was a fear of his Lord that he had carried while he lived, and a true answer. In another narration, al-Bukhari (2441), from Ibn 'Umar (RA), a believer is asked about his sins under Allah's cover, admits them, and is forgiven; the wording is in the reflection on 69:19. In both accounts everything comes out, and it ends in mercy.",
+            "bn": "সে-ও ধুলো হতে চেয়েছিল, হয়েওছিল, কিন্তু তাতে কিছুই আড়াল হয়নি। দাঁড়ানোর সময় তার কাছে ছিল রবের সেই ভয়, যা সে বেঁচে থাকতেই বয়ে বেড়িয়েছে, আর ছিল একটা সত্যি জবাব। আরেকটি বর্ণনায়, বুখারীতে (২৪৪১) ইবন উমার (রাঃ) থেকে, এক মুমিনকে আল্লাহর আড়ালে রেখে তার গুনাহের কথা জিজ্ঞেস করা হয়। সে মেনে নেয়, আর মাফ পেয়ে যায়। ভাষ্যটা ৬৯:১৯-এর আলোচনায় আছে। দুই বর্ণনাতেই সব কথা বেরিয়ে আসে, আর শেষটা হয় রহমতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Tonight, Not Dragged Out",
+          "bn": "আজ রাতেই নিজের মুখে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes those who disbelieved and disobeyed the Messenger, on a Day that has not come. It licenses nothing against any living person or community, and how anyone's life will end is known to Allah alone. It is also not about someone who, in grief or illness, wishes they were gone. That pain is a different thing. It deserves gentleness, company and real help, and nobody should use this verse to add to it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যারা কুফরি করেছে আর রাসূলের নাফরমানি করেছে, আয়াতটি তাদের বর্ণনা দেয়, এমন এক দিনে যা এখনো আসেনি। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। কার জীবন কীভাবে শেষ হবে, তা শুধু আল্লাহই জানেন। শোকে বা অসুখে পড়ে যে মানুষটা ভাবে, আমি না থাকলেই ভালো হতো, এ আয়াত তার কথাও নয়। সে কষ্ট আলাদা। তার দরকার নরম কথা, সঙ্গ আর সত্যিকারের সাহায্য। এ আয়াত শুনিয়ে কেউ যেন সেই কষ্ট না বাড়ায়।"
+          },
+          {
+            "en": "What follows is our own reflection. On that Day nothing is hidden because nothing can be. Today telling the truth is still a choice. Most of us have one thing we have arranged for others not to see. People need not hear of it, unless someone is owed something. Allah can be told tonight, in its real name and not the softer one I usually give it, and asked to forgive it. Then there is the verse's other half: one instruction of the Messenger ﷺ that I know and keep postponing. That can begin tomorrow morning.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের ভাবনা। সেদিন কিছু গোপন থাকবে না, কারণ গোপন রাখার উপায়ই থাকবে না। আজ সত্য বলাটা এখনো নিজের ইচ্ছার ব্যাপার। আমাদের প্রায় সবারই এমন একটা জিনিস আছে, যা অন্যদের চোখে যেন না পড়ে সে ব্যবস্থা করে রেখেছি। কারও পাওনা না থাকলে মানুষকে তা জানানোর দরকার নেই। আল্লাহকে আজ রাতেই বলা যায়, যে নরম নামে ডাকি সে নামে নয়, আসল নামে, আর মাফ চাওয়া যায়। আয়াতের বাকি অর্ধেকও আছে: রাসূল ﷺ-এর একটা নির্দেশ, যা জানি অথচ বারবার পিছিয়ে দিই। সেটা কাল সকালেই শুরু হতে পারে।"
+          }
+        ]
+      }
+    ]
+  },
   "4:43": {
     "sections": [
       {
