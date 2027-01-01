@@ -1379,6 +1379,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Request Built on His Joy",
+          "bn": "আবদারের ভিত তাঁরই আনন্দ"
+        },
+        "p": [
+          {
+            "en": "Arsilhu ma'ana ghadan yarta' wa-yal'ab, wa-inna lahu la-hafizun: send him with us tomorrow, to enjoy himself and play, and we will surely guard him. The verse has eight Arabic words. In 12:11 the brothers had asked their father why he did not trust them with Yusuf (AS), and the reflection there tells what lay behind that question. Now the request itself is spoken. It names a day, offers the boy a pleasure, and closes with a promise.",
+            "bn": "আরসিলহু মাআনা গাদান ইয়ারতা' ওয়া ইয়ালআব, ওয়া ইন্না লাহূ লাহাফিযূন: কাল ওকে আমাদের সঙ্গে পাঠিয়ে দিন, সে আনন্দ করবে, খেলবে, আর আমরা অবশ্যই ওকে দেখে রাখব। আয়াতে আরবি শব্দ আটটি। ইউসুফ (আঃ)-এর ব্যাপারে বাবা কেন তাদের বিশ্বাস করেন না, ভাইয়েরা সে প্রশ্ন তুলেছিল ১২:১১ আয়াতে। প্রশ্নটার পেছনে কী ছিল, তা সেখানকার আলোচনায় আছে। এবার আসল আবদারটা মুখে এল। তাতে দিন ঠিক করা আছে, ছেলেটির জন্য আনন্দের কথা আছে, শেষে আছে প্রতিশ্রুতি।"
+          },
+          {
+            "en": "As-Sa'di notices how it is put together. Once they had cleared themselves of the suspicion that kept him from sending Yusuf, they spoke of what was good for the boy, and of the enjoyment his father loved for him, so that he would be moved to agree. At-Tabari puts it more sharply. They deceived him, khada'uhu, by telling him of the joy and liveliness Yusuf would find in going out to the wide open country and playing there. The request leans on something true: this father was glad when his son was glad.",
+            "bn": "কথাটা কীভাবে সাজানো, সা'দী তা লক্ষ করেন। যে সন্দেহের কারণে বাবা ইউসুফকে পাঠাচ্ছিলেন না, আগে তারা সেটা নিজেদের উপর থেকে সরাল। তারপর তুলল ছেলেটির ভালোর কথা, আর সেই আনন্দের কথা যা বাবা তার জন্য ভালোবাসতেন, যাতে তিনি রাজি হয়ে যান। তাবারীর কথা আরও ধারালো। তিনি বলেন, খাদাঊহু, তারা বাবাকে ধোঁকা দিল। খোলা প্রান্তরে বেরিয়ে খেলতে পেলে ইউসুফ কত খুশি আর চনমনে হবে, সেই খবর শুনিয়েই ধোঁকা। আবদারটা ভর দিয়েছে একটা সত্যের উপর: ছেলে খুশি হলে এই বাবাও খুশি হতেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Will, or We Will",
+          "bn": "সে খেলবে, নাকি আমরা"
+        },
+        "p": [
+          {
+            "en": "The two verbs in the middle are recited in different ways, and you hear it in their first letter. The text printed here has ya: yarta' wa-yal'ab, he will enjoy himself and play. At-Tabari, al-Qurtubi and al-Baghawi all give this to the readers of Kufa. With nun it becomes narta' wa-nal'ab, we will enjoy ourselves and play. At-Tabari gives that to some of the people of Basra, al-Qurtubi to the people of Basra, and al-Baghawi to Abu 'Amr and Ibn 'Amir.",
+            "bn": "মাঝের ক্রিয়া দুটি একাধিকভাবে পড়া হয়, আর তফাতটা ধরা পড়ে প্রথম হরফে। এখানে ছাপা পাঠে আছে ইয়া: ইয়ারতা' ওয়া ইয়ালআব, সে আনন্দ করবে ও খেলবে। তাবারী, কুরতুবী ও বাগাভী তিনজনই একে কূফার কারীদের পাঠ বলেন। নূন দিয়ে পড়লে হয় নারতা' ওয়া নালআব, আমরা আনন্দ করব ও খেলব। তাবারী এ পাঠ দেন বসরার কিছু লোকের নামে, কুরতুবী বসরাবাসীর নামে, আর বাগাভী আবূ আমর ও ইবন আমিরের নামে।"
+          },
+          {
+            "en": "Al-Baghawi adds a mixed form from a reader named Ya'qub, not the prophet of the story: narta' with nun, then yal'ab with ya, so that we enjoy ourselves and he plays. Ibn Kathir quotes the verse with nun and notes that some read ya. At-Tabari prefers ya in both words, and his reason is the request itself. They were asking only for Yusuf to be sent, and they coaxed their father with what Yusuf would gain from it, not with news about themselves. One reading keeps the boy alone in view; the other pictures a day out together.",
+            "bn": "ইয়াকূব নামের এক কারী থেকে বাগাভী একটি মিশ্র পাঠও আনেন। ইনি কারী, কাহিনির নবী নন। তাঁর পাঠে প্রথমটি নূন দিয়ে, নারতা', পরেরটি ইয়া দিয়ে, ইয়ালআব: আমরা আনন্দ করব, আর সে খেলবে। ইবন কাসীর আয়াতটি নূন দিয়ে উদ্ধৃত করেন, সঙ্গে জানান যে কেউ কেউ ইয়া দিয়ে পড়েছেন। তাবারীর পছন্দ দুটিতেই ইয়া, আর তাঁর যুক্তি আবদারটাই। তারা চাইছিল শুধু ইউসুফকে পাঠানো হোক। বাবাকে তারা ভোলাচ্ছিল ইউসুফের কী লাভ হবে তা বলে, নিজেদের খবর দিয়ে নয়। এক পাঠে চোখের সামনে শুধু ছেলেটি, অন্য পাঠে সবাই মিলে বেড়ানোর ছবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Let Loose in Good Grazing",
+          "bn": "সবুজ চারণভূমির মতো ছাড়া পাওয়া"
+        },
+        "p": [
+          {
+            "en": "The root of yarta' appears nowhere else in the Qur'an. Al-Qurtubi explains it from Arab usage: a person or a camel does it when they eat however they wish, and anyone who has come upon plenty is called rati'. Al-Baghawi defines it as ranging widely among pleasures. At-Tabari says that a man does it with his wealth when he amuses himself, lives in comfort and spends on what he desires. The brothers hold that kind of ease up before a father, like an animal turned out on good grass.",
+            "bn": "ইয়ারতা' শব্দের ধাতু কুরআনে আর কোথাও নেই। কুরতুবী আরবদের ব্যবহার থেকে এর অর্থ বোঝান: মানুষ বা উট যখন যেমন খুশি খায়, তখন এ শব্দ বলা হয়, আর যে প্রাচুর্যের মধ্যে আছে, তাকে বলে রাতি'। বাগাভীর সংজ্ঞায় এর মানে ভোগ-আনন্দে অবাধে বিচরণ। তাবারী বলেন, কেউ নিজের সম্পদ নিয়ে আমোদে মাতলে, আরামে থাকলে আর মনের সাধ মিটিয়ে খরচ করলে তার বেলায় শব্দটা খাটে। বাবার সামনে ভাইয়েরা তুলে ধরছে এমনই এক স্বাচ্ছন্দ্যের ছবি, যেন ভালো ঘাসের মাঠে ছেড়ে দেওয়া একটা পশু।"
+          },
+          {
+            "en": "The early explanations hear movement as much as food. Ibn 'Abbas (RA), in at-Tabari and Ibn Kathir, says: he will run about and be lively. Qatada, in at-Tabari, says he will be lively and amuse himself; ad-Dahhak, that he will amuse himself and play; as-Suddi, that he will be lively and play. As-Sa'di has him take the air in the open country and feel at ease. Together they describe a child with a free day and room to use it.",
+            "bn": "প্রাচীন ব্যাখ্যাগুলোতে খাওয়ার পাশাপাশি সমান জোরে শোনা যায় ছোটাছুটি। তাবারী ও ইবন কাসীরে ইবন আব্বাস (রাঃ) বলেন: সে দৌড়ঝাঁপ করবে, চনমনে থাকবে। তাবারীতে কাতাদা বলেন, সে চনমনে থাকবে, আমোদ করবে। দাহহাক বলেন, আমোদ করবে আর খেলবে। সুদ্দী বলেন, চনমনে থাকবে আর খেলবে। সা'দীর ভাষ্যে সে খোলা প্রান্তরে হাওয়া খাবে, মন হালকা হবে। সব মিলিয়ে ছবিটা এমন এক শিশুর, যার হাতে ছুটির একটা দিন আর ছোটার মতো জায়গা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If He Went to Tend Sheep",
+          "bn": "যদি মেষ চরাতেই যেতেন"
+        },
+        "p": [
+          {
+            "en": "Other readers put a kasra under the 'ayn, and the word then comes from ra'y, pasturing. At-Tabari and al-Qurtubi give yarta'i, with ya, to the people of Madinah; al-Baghawi names Abu Ja'far and Nafi'. Now there is work in the day as well as play. Ibn Zayd, in at-Tabari, says he will pasture his sheep, look about him and use his mind, and so come to know what a man knows. Al-Baghawi has him pasture the livestock as his brothers do. Al-Qurtubi hears training in it: at times he would pasture and at times play, because he was small.",
+            "bn": "অন্য কারীরা আইন হরফে যের দিয়ে পড়েন। তখন শব্দটি আসে রা'ই থেকে, যার অর্থ পশু চরানো। ইয়া দিয়ে ইয়ারতা'ই পাঠটি তাবারী ও কুরতুবী দেন মদীনাবাসীর নামে, আর বাগাভী নাম নেন আবূ জা'ফর ও নাফি'র। এবার দিনটায় খেলার সঙ্গে কাজও আছে। তাবারীতে ইবন যায়দ বলেন, সে নিজের মেষ চরাবে, চারপাশ দেখবে, বুদ্ধি খাটাবে, আর এভাবে একজন পুরুষ যা জানে তা শিখে নেবে। বাগাভীর ভাষ্যে ভাইদের মতো সেও পশু চরাবে। কুরতুবী এতে হাতেকলমে শেখার কথা শোনেন: বয়সে ছোট বলে সে কখনো চরাবে, কখনো খেলবে।"
+          },
+          {
+            "en": "With nun the same word is narta'i. Al-Qurtubi calls it the known reading of the people of Makkah, and al-Baghawi gives it to Ibn Kathir, meaning the reader and not the commentator. Mujahid, in at-Tabari, explains it as we will guard one another and keep watch over one another. Al-Qurtubi has the same sense from al-Qutabi, who compares the saying ra'aka Allah, may Allah look after you. On this reading, we may add, the sentence speaks of guarding twice: inside the outing, and in its last word.",
+            "bn": "নূন দিয়ে পড়লে একই শব্দ হয় নারতা'ই। কুরতুবীর মতে মক্কাবাসীর পরিচিত পাঠ এটাই। বাগাভী এটি দেন ইবন কাসীরের নামে, অর্থাৎ কারী ইবন কাসীর, তাফসীরকার নন। তাবারীতে মুজাহিদ এর অর্থ করেন: আমরা একে অন্যকে আগলে রাখব, পরস্পরকে পাহারা দেব। কুরতুবী একই অর্থ আনেন কুতাবী থেকে। তিনি মিল দেখান রাআকাল্লাহ কথাটির সঙ্গে, যার মানে আল্লাহ তোমাকে দেখে রাখুন। আমাদের নিজেদের একটা কথা যোগ করি: এ পাঠে বাক্যটিতে আগলে রাখার কথা আসে দুবার, বেড়ানোর ভেতরে আর শেষ শব্দে।"
+          },
+          {
+            "en": "A general narration sits well beside Ibn Zayd's words, though no commentary read here attaches it to this verse. In Sahih al-Bukhari (2262), from Abu Hurayra (RA), the Prophet ﷺ says that every prophet Allah sent had herded sheep, and that he had done so himself for the people of Makkah; the reflection on 23:51 gives the wording. It does not tell us that Yusuf (AS) went out to graze that day. It does show that the work is an honourable one.",
+            "bn": "ইবন যায়দের কথার পাশে একটি সাধারণ বর্ণনা ভালো মানায়, যদিও এখানে দেখা কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে জোড়ে না। সহীহ বুখারীতে (২২৬২) আবূ হুরায়রা (রাঃ) থেকে এসেছে, নবী ﷺ জানান যে আল্লাহর পাঠানো প্রত্যেক নবীই মেষ চরিয়েছেন, আর তিনি নিজেও মক্কাবাসীর জন্য এ কাজ করেছেন। পুরো কথাটা আছে ২৩:৫১ আয়াতের আলোচনায়। সেদিন ইউসুফ (আঃ) মেষ চরাতে গিয়েছিলেন, এ বর্ণনা তা বলে না। তবে কাজটা যে সম্মানের, তা বোঝা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Could Such Men Talk of Play?",
+          "bn": "এমন মানুষের মুখে খেলার কথা?"
+        },
+        "p": [
+          {
+            "en": "On the reading with nun the brothers themselves will play, and this raised a question early on. At-Tabari relays from Harun that he asked Abu 'Amr, who recited it so: how can they say we will play, when they are prophets? He answered: they were not prophets at that time. Al-Qurtubi reports the same question and answer. Whether the brothers were ever prophets is disputed; the reflection on 12:10 sets out the views, and no side is taken here.",
+            "bn": "নূনের পাঠে ভাইয়েরা নিজেরাই খেলবে, আর এ নিয়ে প্রশ্ন উঠেছিল সেই শুরুর যুগেই। তাবারী হারূনের বর্ণনা আনেন। আবূ আমর এভাবেই পড়তেন, তাই হারূন তাঁকে জিজ্ঞেস করেন: তাঁরা তো নবী, তাহলে 'আমরা খেলব' বলেন কী করে? তিনি জবাব দেন: তখন তাঁরা নবী ছিলেন না। একই প্রশ্নোত্তর কুরতুবীও জানান। ভাইয়েরা আদৌ কখনো নবী ছিলেন কি না, তা নিয়ে আলেমদের মতভেদ আছে। ১২:১০ আয়াতের আলোচনায় মতগুলো রয়েছে, এখানে কোনো পক্ষ নেওয়া হচ্ছে না।"
+          },
+          {
+            "en": "Al-Qurtubi then gives a second answer, under the words it is said, and it does not depend on their rank. The play meant here is permitted relaxation, not the forbidden play that is the opposite of truth, and for that reason Ya'qub (AS) did not object when they said we will play. As support al-Qurtubi cites words of the Prophet ﷺ to a newly married man about a husband and wife being playful together. Al-Bukhari records that hadith (5247) from Jabir ibn 'Abdullah (RA). It is about marriage and not about this verse, but its verb comes from the same root.",
+            "bn": "এরপর কুরতুবী 'বলা হয়' কথাটি দিয়ে দ্বিতীয় একটি জবাব আনেন, যা তাঁদের মর্যাদার প্রশ্নের উপর দাঁড়িয়ে নেই। এখানে খেলা মানে মনকে একটু হালকা করার বৈধ আনন্দ। যে খেলা সত্যের বিপরীত, সেই নিষিদ্ধ খেলা নয়। তাই 'আমরা খেলব' শুনে ইয়াকূব (আঃ) আপত্তি করেননি। এর সমর্থনে কুরতুবী সদ্য বিবাহিত একজনকে বলা নবী ﷺ-এর একটি কথা আনেন, যার বিষয় স্বামী-স্ত্রীর পরস্পরের সঙ্গে হাসিখেলা। বুখারী হাদিসটি (৫২৪৭) এনেছেন জাবির ইবন আবদুল্লাহ (রাঃ) থেকে। হাদিসটি দাম্পত্য নিয়ে, এ আয়াত নিয়ে নয়, তবে তার ক্রিয়াটি এসেছে একই ধাতু থেকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the father's reply in the same way. He did not disallow an outing with the freedom to eat and play; he showed reluctance only about sending Yusuf (AS) with them, as 12:13 tells. From this it concludes that going out for enjoyment is allowed within limits: nothing in it may overstep what the Shari'ah sets, or be mixed with what is not permitted. The Muyassar too speaks of permitted play and gives racing as its example. What the commentators say about races is told at 12:17.",
+            "bn": "বাবার জবাবকে মাআরিফুল কুরআনও এভাবেই পড়ে। ঘুরতে যাওয়া, স্বাধীনভাবে খাওয়া আর খেলা, এর কোনোটিই তিনি নিষেধ করেননি। তাঁর দ্বিধা ছিল কেবল ইউসুফ (আঃ)-কে তাদের সঙ্গে পাঠানো নিয়ে, যা ১২:১৩ আয়াতে আছে। এ থেকে মাআরিফ সিদ্ধান্তে আসে, আনন্দের জন্য বেরোনো সীমার ভেতরে জায়েজ। শর্ত হলো, তাতে শরীয়তের সীমা পেরোনো যাবে না, নাজায়েজ কিছুও মেশানো যাবে না। মুয়াসসারও বৈধ খেলার কথা বলে, উদাহরণ দেয় পাল্লা দেওয়ার। পাল্লা নিয়ে তাফসীরকারদের কথা আছে ১২:১৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question About a Small Bird",
+          "bn": "ছোট্ট এক পাখির খোঁজ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an adds that authentic hadith seem to support this, without naming one. Here is one about a child, from Sahih al-Bukhari (6129); it is general, and not attached to this verse: \"Narrated Anas bin Malik: The Prophet (ﷺ) used to mix with us to the extent that he would say to a younger brother of mine, 'O Aba `Umair! What did the Nughair (a kind of bird) do?\" Another narration in al-Bukhari (6203) says it was a bird the boy used to play with, and that Anas (RA) thought he was newly weaned.",
+            "bn": "মাআরিফুল কুরআন আরও বলে, সহীহ হাদিসও এর পক্ষে ইঙ্গিত দেয় বলে মনে হয়, তবে কোনো হাদিসের নাম করে না। একটি শিশুকে নিয়ে সহীহ বুখারীর (৬১২৯) একটি হাদিস এখানে দেওয়া হলো। এটি সাধারণ বর্ণনা, এ আয়াতের সঙ্গে যুক্ত নয়। আনাস ইবন মালিক (রাঃ) বলেন: \"নবী ﷺ আমাদের সঙ্গে এতটাই মিশতেন যে আমার ছোট এক ভাইকে বলতেন, 'ও আবূ উমায়র, নুগায়রের কী খবর?'\" (আমাদের অনুবাদ) বুখারীরই আরেক বর্ণনায় (৬২০৩) আছে, নুগায়র ছিল একটি পাখি, ছেলেটি তাকে নিয়ে খেলত। আনাস (রাঃ)-এর ধারণা, সে তখন সবে দুধ ছেড়েছে।"
+          },
+          {
+            "en": "What follows is our own reflection. The brothers were right about what a child needs: open air, room to run, someone older close by, and a day that nobody hurries. They used a true thing for a bad purpose, and it stays true. Play is not time stolen from something better. In it a child finds out what his legs can do, how to lose and begin again, and how to be with others. The adult who asks after the bird has stepped into the child's world and taken it seriously.",
+            "bn": "এর পরের কথাগুলো আমাদের নিজেদের ভাবনা। শিশুর কী দরকার, ভাইয়েরা তা ঠিকই বলেছিল: খোলা হাওয়া, দৌড়ানোর জায়গা, কাছে বড় কেউ, আর এমন একটা দিন যেখানে কারও তাড়া নেই। সত্য কথাকে তারা মন্দ কাজে লাগিয়েছে, তাতে কথাটা মিথ্যা হয়ে যায় না। খেলা মানে ভালো কিছু থেকে চুরি করা সময় নয়। খেলতে খেলতেই শিশু বোঝে তার পা দুটো কত কী পারে, হেরে গিয়ে আবার শুরু করতে হয় কীভাবে, অন্যদের সঙ্গে কীভাবে মিশতে হয়। যে বড় মানুষটি পাখির খবর নেন, তিনি শিশুর জগতে ঢুকে সেটাকে গুরুত্ব দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promised Before Any Fear Was Named",
+          "bn": "ভয়ের কথা ওঠার আগেই কথা দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Wa-inna lahu la-hafizun: and we will surely guard him. The commentators fill in what guarding would mean. At-Tabari: we will keep him from being touched by anything he dislikes or that harms him. As-Sa'di: we will look after him, and guard him from any harm that comes at him. Ibn Kathir has them say that they will guard him and keep him safe on every side for your sake.",
+            "bn": "ওয়া ইন্না লাহূ লাহাফিযূন: আর আমরা অবশ্যই তাকে দেখে রাখব। দেখে রাখা বলতে কী বোঝায়, তাফসীরকারেরা তা খুলে বলেন। তাবারী: তার অপছন্দের কিছু বা কষ্টের কিছু যেন তাকে ছুঁতে না পারে, আমরা সেভাবে আগলে রাখব। সা'দী: আমরা তার খেয়াল রাখব, কোনো অনিষ্ট তার দিকে এলে তা থেকে বাঁচাব। ইবন কাসীর তাদের মুখে বলেন, আপনার খাতিরে আমরা ওকে হেফাজত করব, চারপাশ থেকে ঘিরে রাখব।"
+          },
+          {
+            "en": "Al-Qurtubi and the Muyassar word it alike: from everything you fear for him. Yet at this point in the surah the father has not named a fear. He names it in the next verse, and the reflection on 12:13 tells of it. So on their gloss the brothers promise safety from a danger that nobody in the conversation has mentioned, while the listener, who has heard 12:9 and 12:10, already knows what had been planned. The gloss is theirs; noticing the order is ours. An assurance that arrives before the worry deserves a second look, most of all when it is my own.",
+            "bn": "কুরতুবী ও মুয়াসসারের ভাষা প্রায় এক: তার ব্যাপারে আপনি যা কিছু ভয় করেন, সব থেকে। অথচ সূরার এই জায়গা পর্যন্ত বাবা কোনো ভয়ের কথা বলেননি। বলবেন পরের আয়াতে, ১২:১৩ আয়াতের আলোচনায় তা আছে। তাঁদের এ ব্যাখ্যা ধরলে ভাইয়েরা এমন এক বিপদ থেকে বাঁচানোর কথা দিচ্ছে, যার কথা আলাপে কেউ তোলেইনি। শ্রোতা অবশ্য ১২:৯ ও ১২:১০ শুনে এসেছেন, কী পরিকল্পনা হয়েছিল তা তাঁর জানা। ব্যাখ্যাটা তাঁদের, ক্রমটা খেয়াল করা আমাদের। দুশ্চিন্তার আগেই যে আশ্বাস এসে হাজির হয়, তাকে আরেকবার দেখে নেওয়া ভালো, বিশেষ করে আশ্বাসটা যখন আমার নিজের।"
+          },
+          {
+            "en": "The same clause comes back word for word in 12:63, about another brother, and the father's answer is told at 12:64. The word returns once more in 12:81, in what the brothers are to say when they cannot bring him home: wa-ma kunna lil-ghaybi hafizin, we were not keepers of the unseen. Its commentators mostly explain that as, we did not know he would steal. Setting it beside our verse is our own pairing. It shows how little any guardian controls, and why a promise of care needs humility.",
+            "bn": "হুবহু একই বাক্যাংশ ফিরে আসে ১২:৬৩ আয়াতে, আরেক ভাইকে নিয়ে। বাবার জবাব আছে ১২:৬৪ আয়াতের আলোচনায়। শব্দটি আরও একবার আসে ১২:৮১ আয়াতে। সেই ভাইকে যখন ঘরে ফেরানো গেল না, তখন বাবাকে কী বলতে হবে তা ঠিক করে দেওয়া হচ্ছে: ওয়া মা কুন্না লিলগাইবি হাফিযীন, গায়েবের রক্ষক তো আমরা ছিলাম না। বেশির ভাগ তাফসীরকার এর অর্থ করেন, সে যে চুরি করবে তা আমরা জানতাম না। এ আয়াতের পাশে সেটিকে রাখা আমাদের নিজেদের কাজ। তাতে দেখা যায়, কোনো রক্ষকের হাতেই আসলে কত কম ক্ষমতা। তাই দেখে রাখার কথা দিতে বিনয় লাগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Child Is Handed Over",
+          "bn": "শিশুকে যখন কারও হাতে দিই"
+        },
+        "p": [
+          {
+            "en": "The verse describes what these brothers said about one boy, in one family's story. It licenses nothing against any living person or community: not against brothers or step-relatives, and not against any people who trace their descent to Ya'qub (AS). It is no reason to suspect every relative who offers a child a day out. Nor does it invite contempt for the brothers, who in 12:97 own their sins and ask their father to seek forgiveness for them. None of the commentaries read here blames the father at this verse, and none gives an occasion for its revelation.",
+            "bn": "আয়াতটি একটি পরিবারের কাহিনিতে একটি ছেলেকে নিয়ে এই ভাইদের বলা কথার বর্ণনা দেয়। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। ভাইদের বিরুদ্ধে নয়, সৎ-আত্মীয়দের বিরুদ্ধে নয়, ইয়াকূব (আঃ)-এর বংশধর বলে পরিচিত কোনো জনগোষ্ঠীর বিরুদ্ধেও নয়। কোনো আত্মীয় শিশুকে বেড়াতে নিতে চাইলেই তাকে সন্দেহ করার কারণ এতে নেই। ভাইদের তুচ্ছ করার ডাকও নেই, ১২:৯৭ আয়াতে তারা নিজেদের গুনাহ মেনে নিয়ে বাবাকে বলে তাদের জন্য মাগফিরাত চাইতে। এখানে দেখা কোনো তাফসীর এ আয়াতে বাবাকে দোষ দেয় না, নাযিলের কোনো উপলক্ষও জানায় না।"
+          },
+          {
+            "en": "It can still teach care in both directions. Whoever takes charge of a child can give facts along with warmth: where we are going, who will be there, when we will be back. Whoever hands a child over can ask for those facts without shame, and can ask the child as well. The verse tells us what the brothers said Yusuf (AS) would enjoy. It does not say whether anyone asked him. A child who goes quiet, or who says he would rather stay, has told us something worth hearing.",
+            "bn": "তবু দুই পক্ষই এখান থেকে যত্ন শিখতে পারে। শিশুর দায়িত্ব যিনি নিচ্ছেন, তিনি আদরের সঙ্গে খবরগুলোও দিতে পারেন: কোথায় যাচ্ছি, কে কে থাকবে, কখন ফিরব। যিনি শিশুকে হাতে তুলে দিচ্ছেন, তিনি সংকোচ না করে এসব জেনে নিতে পারেন, শিশুটিকেও জিজ্ঞেস করতে পারেন। ইউসুফ (আঃ) কী উপভোগ করবেন, তা নিয়ে ভাইয়েরা কী বলেছিল আয়াতে আছে। তাঁকে কেউ জিজ্ঞেস করেছিল কি না, তা নেই। যে শিশু চুপ হয়ে যায়, বা বলে যে সে থাকতেই চায়, সে আমাদের এমন কিছু জানিয়েছে যা শোনা দরকার।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a supplication to this verse, so these words are our own. O Allah, You are the best of guardians. Watch over the children we can see and the ones we cannot. Make us safe people to be left with, and make our promises match what is in our hearts. Give our homes clean laughter and time for play, and do not let us use anyone's love to lead them where they would not have gone. Ameen.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো দোয়া যুক্ত করে না, তাই কথাগুলো আমাদের নিজেদের। হে আল্লাহ, আপনিই সর্বোত্তম রক্ষক। যে শিশুরা আমাদের চোখের সামনে আছে আর যারা চোখের আড়ালে, সবাইকে আপনি দেখে রাখুন। আমাদের এমন মানুষ বানান, যাদের কাছে কাউকে রেখে নিশ্চিন্ত থাকা যায়। আমাদের দেওয়া কথা আর মনের কথা এক করে দিন। আমাদের ঘরে নির্মল হাসি আর খেলার সময় দিন। কারও ভালোবাসাকে কাজে লাগিয়ে তাকে যেন এমন পথে না নিই, যে পথে সে নিজে যেত না। আমীন।"
+          }
+        ]
+      }
+    ]
+  },
   "12:13": {
     "sections": [
       {

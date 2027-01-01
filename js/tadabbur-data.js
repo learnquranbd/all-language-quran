@@ -75463,6 +75463,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Treat whatever you have more of as a question from Allah and not as a compliment, and answer it by giving what is due while it is still in your hands.",
     "lessonBn": "যা আপনার বেশি আছে, তাকে প্রশংসা ভাববেন না, আল্লাহর করা প্রশ্ন ভাবুন। জিনিসটা হাতে থাকতে থাকতেই তার হক আদায় করে জবাব দিন।"
+  },
+  "12:12": {
+    "reflectionEn": "Send him with us tomorrow, they say; let him run free and play, and we will surely guard him. Every word sounds like care. A boy does need open ground, an unhurried day and someone older close by. The brothers knew that, and they used it to open a door that love had kept shut. What they said about play was right. What they meant by it was not. So I look at my own promises. When I offer someone's child, or someone's work, or someone's secret a safe place with me, have I thought about what guarding it will take? And when a child asks me for an hour of play, do I hear a small request, or a real need I am able to meet today?",
+    "reflectionBn": "কাল ওকে আমাদের সঙ্গে পাঠিয়ে দিন, তারা বলছে। মন খুলে ঘুরবে, খেলবে, আর আমরা ওকে দেখে রাখবই। প্রতিটি কথায় যেন যত্ন ঝরে পড়ছে। ছোট একটা ছেলের সত্যিই দরকার খোলা মাঠ, তাড়াহীন একটা দিন আর কাছে বড় কেউ। ভাইয়েরা তা জানত, আর ভালোবাসা যে দরজা আগলে রেখেছিল, সেটা খুলতে তারা এই কথাটাই কাজে লাগাল। খেলা নিয়ে যা বলেছিল, তা ঠিক। মনে যা ছিল, তা ঠিক নয়। তাই নিজের দেওয়া কথাগুলোর দিকে তাকাই। কারও সন্তান, কারও কাজ বা কারও গোপন কথা আমার কাছে নিরাপদ থাকবে, এ কথা বলার আগে কি ভেবে দেখি, আগলে রাখতে আসলে কী কী লাগবে? আর কোনো শিশু এক ঘণ্টা খেলার সময় চাইলে আমি কি ছোট একটা আবদার শুনি, নাকি সত্যিকারের একটা দরকার, যা আজই মেটাতে পারি?",
+    "pointsEn": [
+      "What have I promised to look after this month, and what am I actually doing each day to keep it safe?",
+      "Have I ever used something a person loves to get a yes from them, without telling them what I really wanted?",
+      "When did I last give a child my time for play, without a phone in my hand or one eye on the clock?",
+      "Before I hand someone in my care to another person, which plain questions do I need to ask, and have I asked the child too?",
+      "Which of my own pleasures are clean and restful, and which have begun to cross a line I know is there?"
+    ],
+    "pointsBn": [
+      "এ মাসে কী কী দেখে রাখার কথা দিয়েছি? সেগুলো নিরাপদ রাখতে প্রতিদিন আমি আসলে কী করছি?",
+      "কারও প্রিয় কোনো জিনিসের কথা তুলে আমি কি কখনো তার কাছ থেকে হ্যাঁ আদায় করেছি, অথচ নিজের আসল উদ্দেশ্যটা বলিনি?",
+      "হাতে ফোন না নিয়ে, ঘড়ির দিকে না তাকিয়ে শেষ কবে কোনো শিশুর সঙ্গে খেলার জন্য সময় দিয়েছি?",
+      "আমার দায়িত্বে থাকা কাউকে অন্যের হাতে দেওয়ার আগে কোন সোজা প্রশ্নগুলো করা দরকার? শিশুটিকেও কি জিজ্ঞেস করেছি?",
+      "আমার কোন আনন্দগুলো নির্মল, মনকে বিশ্রাম দেয়? আর কোনগুলো এমন এক সীমা পেরোতে শুরু করেছে, যা আমার জানা?"
+    ],
+    "lessonEn": "Promise to guard only what you truly intend to guard. Give children room to play, and never turn someone's love into a tool for getting what you want.",
+    "lessonBn": "যা সত্যিই আগলে রাখার ইচ্ছা আছে, শুধু তারই দায়িত্ব নেওয়ার কথা দিন। শিশুদের খেলার জায়গা দিন, আর নিজের উদ্দেশ্য হাসিল করতে কারও ভালোবাসাকে কখনো হাতিয়ার বানাবেন না।"
   }
 };
 
