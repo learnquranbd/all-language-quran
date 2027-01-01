@@ -73663,6 +73663,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let what Allah has told you about the unseen outweigh what your eyes report, leave the naming of martyrs to Him, and meet loss with patience and hope.",
     "lessonBn": "চোখ যা দেখায় তার চেয়ে গায়েব সম্পর্কে আল্লাহর জানানো কথাকে বড় জানুন, কে শহীদ সে রায় তাঁর হাতে ছেড়ে দিন, আর বিচ্ছেদের কষ্ট বহন করুন সবর ও আশা নিয়ে।"
+  },
+  "9:129": {
+    "reflectionEn": "The surah has just told how much he cared for them. Now it allows for the worst answer care can get: they may turn away. What is he given to say? Not a complaint, not a word about them at all. Allah is enough for me. There is no god but He. On Him I have relied, and He is the Lord of the Great Throne. I know the sting of being refused, of advice waved off and kindness left unanswered. I usually reach for a sharp remark, or I stop trying. This sentence offers me a third way. It lets me keep caring without needing to be thanked, because what holds me up was never in their hands. Can I say it tonight, and mean it?",
+    "reflectionBn": "তাদের জন্য তাঁর দরদ কত গভীর, সূরা এইমাত্র তা বলেছে। এবার আসে সেই দরদের সবচেয়ে কষ্টের জবাব: তারা মুখ ফিরিয়ে নিতে পারে। তখন তিনি কী বলবেন? কোনো নালিশ নয়, তাদের নিয়ে একটা কথাও নয়। আল্লাহই আমার জন্য যথেষ্ট। তিনি ছাড়া কোনো ইলাহ নেই। তাঁর উপরই আমি ভরসা করেছি, আর তিনি মহান আরশের রব। ফিরিয়ে দেওয়ার জ্বালা আমিও চিনি। ভালো পরামর্শ কেউ উড়িয়ে দেয়, ভালোবাসার জবাব আসে না। তখন আমি হয় কড়া একটা কথা শোনাই, নয়তো চেষ্টাই ছেড়ে দিই। এ বাক্য আমাকে তৃতীয় একটা পথ দেখায়। ধন্যবাদ না পেলেও আমি দরদ ধরে রাখতে পারি, কারণ যা আমাকে দাঁড় করিয়ে রাখে তা কখনো তাদের হাতে ছিল না। আজ রাতে কি কথাটা মন থেকে বলতে পারব?",
+    "pointsEn": [
+      "Who has turned away from something good I offered, and what have I been saying about them since?",
+      "If no one thanked me or agreed with me this month, which of my good deeds would I still carry on with?",
+      "What am I treating as enough for me right now: a person, a salary, an opinion, or Allah?",
+      "Before I say that Allah is enough for me, have I honestly done the caring and the explaining that were my part?",
+      "Which worry looks smaller when I remember who is Lord of the Great Throne?"
+    ],
+    "pointsBn": [
+      "আমার দেওয়া ভালো কিছু থেকে কে মুখ ফিরিয়ে নিয়েছে? তারপর থেকে তাকে নিয়ে আমি কী বলে বেড়াচ্ছি?",
+      "এ মাসে কেউ যদি আমাকে ধন্যবাদ না দিত, আমার সঙ্গে একমতও না হতো, তবু কোন ভালো কাজগুলো আমি চালিয়ে যেতাম?",
+      "এ মুহূর্তে কাকে বা কোন জিনিসকে আমি নিজের জন্য যথেষ্ট ভাবছি: কোনো মানুষ, বেতন, লোকের মতামত, নাকি আল্লাহ?",
+      "আল্লাহই আমার জন্য যথেষ্ট, এ কথা বলার আগে দরদ দেখানো আর বুঝিয়ে বলার যে ভাগটা আমার ছিল, তা কি সততার সঙ্গে করেছি?",
+      "মহান আরশের রব কে, সে কথা মনে পড়লে আমার কোন দুশ্চিন্তাটা ছোট হয়ে আসে?"
+    ],
+    "lessonEn": "When people turn away from the good you bring, do not turn bitter and do not stop. Say that Allah is enough for you, rely on Him, and carry on.",
+    "lessonBn": "আপনার আনা ভালো থেকে মানুষ মুখ ফিরিয়ে নিলে মন তেতো করবেন না, থেমেও যাবেন না। বলুন, আল্লাহই আমার জন্য যথেষ্ট; তাঁর উপর ভরসা করে এগিয়ে চলুন।"
   }
 };
 

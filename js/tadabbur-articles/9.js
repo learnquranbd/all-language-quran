@@ -13834,5 +13834,165 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "9:129": {
+    "sections": [
+      {
+        "h": {
+          "en": "Care Met With Turned Backs",
+          "bn": "দরদের জবাবে ফেরানো পিঠ"
+        },
+        "p": [
+          {
+            "en": "The verse before this one described the Messenger ﷺ: what burdens you is heavy on him, he is eager for your good, and to the believers he is gentle and merciful. The reflection on 9:128 tells that at length. Now the last verse of at-Tawba looks at the other possibility: fa-in tawallaw, but if they turn away. It gives him one thing to do, fa-qul, then say, and with the sentence he is given to say, the surah ends.",
+            "bn": "আগের আয়াতে ছিল রাসূল ﷺ-এর পরিচয়: তোমাদের কষ্ট তাঁর কাছে ভারী, তোমাদের কল্যাণের জন্য তিনি ব্যাকুল, আর মু'মিনদের প্রতি কোমল ও দয়ালু। ৯:১২৮ আয়াতের আলোচনায় সে কথা বিস্তারিত আছে। সূরা তাওবার শেষ আয়াত এবার উল্টো দিকটা দেখে: ফাইন তাওয়াল্লাও, কিন্তু তারা যদি মুখ ফিরিয়ে নেয়। তখন তাঁর কাজ একটাই, ফাকুল, আপনি বলুন। যে বাক্যটি তাঁকে বলতে দেওয়া হলো, তা দিয়েই সূরা শেষ।"
+          },
+          {
+            "en": "Who might turn away? At-Tabari paraphrases: those of your people to whom you brought the truth, if they turn their backs on you and do not accept your sincere counsel, or the light and guidance you called them to. He relays from Ibn 'Abbas (RA) that the disbelievers are meant. Al-Qurtubi says the same, adding that they would be turning away after these favours from Allah. The Muyassar names the idolaters and the hypocrites. None of the commentaries read here gives an occasion for the verse.",
+            "bn": "কারা মুখ ফেরাতে পারে? তাবারী কথাটা খুলে বলেন এভাবে: আপনার কওমের যাদের কাছে আপনি সত্য নিয়ে এসেছেন, তারা যদি পিঠ ফেরায়, আপনার আন্তরিক নসিহত আর যে আলো ও হেদায়াতের দিকে ডেকেছেন তা যদি কবুল না করে। ইবন আব্বাস (রাঃ) থেকে তিনি বর্ণনা করেন, এখানে কাফিরদের কথা বলা হয়েছে। কুরতুবীও তা-ই বলেন, সঙ্গে যোগ করেন: আল্লাহর এত অনুগ্রহের পরও তারা মুখ ফেরালে। মুয়াসসার নাম নেয় মুশরিক আর মুনাফিকদের। এখানে পড়া কোনো তাফসীরেই আয়াতটি নাযিলের আলাদা কোনো উপলক্ষ নেই।"
+          },
+          {
+            "en": "Turn away from what? Ibn Kathir answers: from the great, pure and complete Law you brought them. As-Sa'di: from faith and from action. Al-Baghawi: from faith, and they set up war against you. So the same reply serves for a shrug and for open hostility. These glosses speak of people who had the Messenger ﷺ before them. The verse licenses nothing against any living person or community, and it does not entitle us to count a neighbour among those who turned away.",
+            "bn": "মুখ ফেরাবে কী থেকে? ইবন কাসীরের জবাব: আপনার আনা মহান, পবিত্র ও পূর্ণাঙ্গ শরীয়ত থেকে। সা'দী বলেন, ঈমান ও আমল থেকে। বাগাভী বলেন, ঈমান থেকে, আর তার সঙ্গে তারা আপনার বিরুদ্ধে যুদ্ধও দাঁড় করায়। কাজেই নীরব উপেক্ষা হোক বা খোলা শত্রুতা, জবাব সেই একটাই। এসব ব্যাখ্যা তাদের নিয়ে, যাদের সামনে রাসূল ﷺ নিজে ছিলেন। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। পাশের মানুষটিকে মুখ-ফেরানোদের দলে গুনে ফেলার অধিকারও দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Clauses, None About Them",
+          "bn": "চারটি কথা, কারও নিন্দা নেই"
+        },
+        "p": [
+          {
+            "en": "Read what follows the word say. Allah is enough for me. There is no god but He. On Him I have relied. He is Lord of the Great Throne. Every clause speaks of Allah, or of the speaker's tie to Him. Those who turned away are not mentioned again: no insult, no complaint, no curse. This is our observation on the wording, not a commentator's remark.",
+            "bn": "'বলুন' শব্দের পরে কী আছে, পড়ে দেখুন। আল্লাহই আমার জন্য যথেষ্ট। তিনি ছাড়া কোনো ইলাহ নেই। তাঁর উপরই আমি ভরসা করেছি। তিনি মহান আরশের রব। প্রতিটি কথা আল্লাহকে নিয়ে, অথবা তাঁর সঙ্গে বক্তার সম্পর্ক নিয়ে। যারা মুখ ফিরিয়ে নিল, তাদের কথা আর একবারও আসে না। গালি নেই, নালিশ নেই, বদদোয়াও নেই। এ কোনো তাফসীরকারের মন্তব্য নয়, আয়াতের শব্দের দিকে তাকিয়ে বলা।"
+          },
+          {
+            "en": "As-Sa'di hears a whole way of working in it. He first supplies the other half of the condition: if they believe, that is their good share and the success granted them. If they turn away from faith and action, then go on along your way, do not cease in your calling, and say: Allah is enough for me. On his reading the sentence does not close the door on people. It is said by someone who means to keep calling them.",
+            "bn": "সা'দী এর ভেতরে কাজ করার পুরো একটা ধরন শুনতে পান। শর্তের অন্য দিকটা তিনি আগে বলে নেন: তারা ঈমান আনলে সেটা তাদেরই সৌভাগ্য, তাদের পাওয়া তাওফীক। আর ঈমান ও আমল থেকে মুখ ফিরিয়ে নিলে আপনি নিজের পথে চলতে থাকুন, দাওয়াত থামাবেন না, আর বলুন, আল্লাহই আমার জন্য যথেষ্ট। তাঁর ব্যাখ্যায় এ বাক্য মানুষের মুখের উপর দরজা বন্ধ করে না। যিনি ডাকতেই থাকবেন, কথাটা তাঁরই মুখের।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, shows the same temper in his life. In Sahih al-Bukhari (3231) 'A'isha (RA) relates how the Prophet ﷺ was refused on the day he named as the worst he met from her people. When the destruction of those people was offered to him, he declined, hoping that their children would worship Allah alone. The reflection on 10:88 gives his words. He had been turned away, and he was still wishing them good.",
+            "bn": "এ আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ হাদীসে তাঁর জীবনেও একই মেজাজ দেখা যায়। সহীহ বুখারীতে (৩২৩১) আয়েশা (রাঃ) জানান, এক দিন নবী ﷺ প্রত্যাখ্যাত হয়েছিলেন, আর তাঁর কওমের কাছ থেকে পাওয়া কষ্টের মধ্যে সে দিনটিকেই তিনি সবচেয়ে কঠিন বলেছেন। সেই লোকদের ধ্বংস করে দেওয়ার প্রস্তাব এলে তিনি রাজি হননি। তাঁর আশা ছিল, তাদের সন্তানেরা একদিন শুধু আল্লাহর ইবাদত করবে। তাঁর কথাগুলো ১০:৮৮ আয়াতের আলোচনায় আছে। মানুষ তাঁকে ফিরিয়ে দিয়েছে, তবু তিনি তাদের ভালোই চেয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Enough, Said in the Singular",
+          "bn": "একবচনে বলা 'যথেষ্ট'"
+        },
+        "p": [
+          {
+            "en": "Hasbiya Allah: Allah is enough for me. At-Tabari glosses it, my Lord suffices me. Ibn Kathir and al-Qurtubi say that it is Allah who suffices me. As-Sa'di adds how far it reaches, in everything that concerns me, and the Muyassar says nearly the same. None of them makes it a boast about the speaker's own strength. What is enough is Allah, and whoever says so is admitting that he needs Him.",
+            "bn": "হাসবিয়াল্লাহ: আল্লাহই আমার জন্য যথেষ্ট। তাবারীর ব্যাখ্যা, আমার রবই আমার জন্য যথেষ্ট হবেন। ইবন কাসীর ও কুরতুবী বলেন, আল্লাহই আমার প্রয়োজন পূরণকারী। কথাটা কত দূর পৌঁছায়, সা'দী তা-ও বলেন: যা কিছু আমাকে ভাবায়, তার সবকিছুতে। মুয়াসসারের কথাও প্রায় তা-ই। বক্তা নিজের শক্তির বড়াই করছেন, এমন কথা কেউ বলেন না। যথেষ্ট হলেন আল্লাহ, আর যিনি এ কথা বলেন, তিনি মেনে নিচ্ছেন যে তাঁকে ছাড়া তাঁর চলে না।"
+          },
+          {
+            "en": "The Qur'an puts this word on several tongues. In 3:173 believers say hasbuna, enough for us, and the reflection there traces the word itself. In 8:62 and 8:64 Allah tells the Prophet ﷺ hasbuka, enough for you. Here, and again in 39:38, he is told to say it of himself: hasbiya, enough for me. It fits the scene this verse imagines. People have turned away, and one man is left to say it for himself.",
+            "bn": "কুরআনে কথাটা এসেছে নানা মুখে। ৩:১৭৩ আয়াতে মু'মিনরা বলেন হাসবুনা, আমাদের জন্য যথেষ্ট। শব্দটির মূল অর্থের আলোচনা সেখানেই আছে। ৮:৬২ ও ৮:৬৪ আয়াতে আল্লাহ নবী ﷺ-কে বলেন হাসবুকা, আপনার জন্য যথেষ্ট। এখানে, আর আবার ৩৯:৩৮ আয়াতে, তাঁকে নিজের কথা নিজেকেই বলতে বলা হয়: হাসবিয়া, আমার জন্য যথেষ্ট। এ আয়াত যে দৃশ্য আঁকে, তার সঙ্গে কথাটা মানায়। লোকেরা মুখ ফিরিয়ে নিয়েছে, একজন মানুষ নিজের হয়ে নিজেই কথাটা বলছেন।"
+          },
+          {
+            "en": "On 39:38 at-Tabari fills the words out: Allah is enough for me, apart from everything else there is; Him I worship, and to Him I hurry in my affairs. As-Sa'di says there that He will suffice me in all that concerns me, and also in what I give no thought to. That last phrase is worth keeping. We can only list the worries we know about, and this sufficiency covers the ones we never saw coming.",
+            "bn": "৩৯:৩৮ আয়াতে এসে তাবারী কথাটা ভরাট করে দেন: আর সবকিছু বাদ দিয়ে আল্লাহই আমার জন্য যথেষ্ট; আমি তাঁরই ইবাদত করি, আর নিজের সব ব্যাপারে তাঁরই কাছে ছুটে যাই। সেখানে সা'দী বলেন, যা আমাকে ভাবায় তাতে তিনি আমার জন্য যথেষ্ট হবেন, আর যা নিয়ে আমি ভাবিই না তাতেও। শেষ কথাটুকু মনে রাখার মতো। আমরা তো শুধু জানা দুশ্চিন্তাগুলোই গুনতে পারি। যে বিপদ আসছে বলে টেরই পাইনি, আল্লাহর যথেষ্ট হওয়া সেখানেও পৌঁছায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaning With Your Full Weight",
+          "bn": "সবটুকু ভার তাঁর উপর"
+        },
+        "p": [
+          {
+            "en": "Between enough for me and on Him I have relied stands la ilaha illa huwa. At-Tabari glosses it, no object of worship besides Him; as-Sa'di and the Muyassar, none rightly worshipped besides Him. Ibn Kathir sets 73:9 beside our verse: the Lord of the east and the west, there is no god but He, so take Him as your guardian. There too oneness comes first and trust follows, and the reflection on 73:9 explains why.",
+            "bn": "'আমার জন্য যথেষ্ট' আর 'তাঁর উপরই ভরসা করেছি', এ দুইয়ের মাঝখানে আছে লা ইলাহা ইল্লা হুয়া। তাবারীর ব্যাখ্যা, তিনি ছাড়া কোনো মাবুদ নেই। সা'দী ও মুয়াসসার বলেন, তিনি ছাড়া সত্যিকারের কোনো মাবুদ নেই। ইবন কাসীর এ আয়াতের পাশে ৭৩:৯ রাখেন: পূর্ব ও পশ্চিমের রব, তিনি ছাড়া কোনো ইলাহ নেই, তাই তাঁকেই নিজের অভিভাবক বানিয়ে নিন। সেখানেও আগে তাওহীদ, পরে ভরসা। কেন এ ক্রম, ৭৩:৯ আয়াতের আলোচনায় তা আছে।"
+          },
+          {
+            "en": "'Alayhi tawakkaltu, on Him I have relied. At-Tabari unfolds it: in Him I have put my trust, on His aid I have leaned, and on Him and His support I have rested my back, for He is my helper against whoever opposes me and turns from me. Al-Qurtubi: I have depended on Him, and to Him I have handed over all my affairs. As-Sa'di names what the reliance is for: bringing what benefits and warding off what harms.",
+            "bn": "আলাইহি তাওয়াক্কালতু, তাঁর উপরই আমি ভরসা করেছি। তাবারী কথাটা খুলে বলেন: তাঁর উপর আস্থা রেখেছি, তাঁর সাহায্যের উপর ভর দিয়েছি, আর তাঁর দিকে ও তাঁর সহায়তার দিকে পিঠ ঠেকিয়েছি। কারণ যে আমার বিরোধিতা করে ও মুখ ফেরায়, তার মোকাবিলায় তিনিই আমার সাহায্যকারী। কুরতুবী বলেন, তাঁর উপর নির্ভর করেছি আর আমার সব ব্যাপার তাঁর হাতে সঁপে দিয়েছি। এ ভরসা কীসের জন্য, সা'দী তা জানান: উপকার পাওয়া আর ক্ষতি ঠেকানো।"
+          },
+          {
+            "en": "The same two words, 'alayhi tawakkaltu, stand also in 11:88, 12:67, 13:30 and 42:10. In 11:88 Shu'ayb (AS) says them after saying that he wants only to set things right as far as he is able. In 12:67 Ya'qub (AS) says them after telling his sons to enter by different gates. Reliance there keeps company with effort. So it does here, if we hear as-Sa'di: go on, and do not cease in your calling.",
+            "bn": "আলাইহি তাওয়াক্কালতু, হুবহু এ দুটি শব্দ ১১:৮৮, ১২:৬৭, ১৩:৩০ ও ৪২:১০ আয়াতেও আছে। ১১:৮৮ আয়াতে শুআইব (আঃ) আগে বলেন, সাধ্যমতো সংশোধন করাই তাঁর একমাত্র চাওয়া, তারপর উচ্চারণ করেন এ কথা। ১২:৬৭ আয়াতে ইয়াকুব (আঃ) ছেলেদের আলাদা আলাদা দরজা দিয়ে ঢুকতে বলেন, তারপর বলেন এ কথা। ভরসা সেখানে চেষ্টার হাত ধরে আছে। সা'দীর কথা শুনলে এখানেও তা-ই: এগিয়ে চলুন, দাওয়াত থামাবেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why End on the Throne",
+          "bn": "শেষ কথায় আরশ কেন"
+        },
+        "p": [
+          {
+            "en": "Wa huwa rabbu al-'arshi al-'azim: and He is the Lord of the Great Throne. At-Tabari explains what the naming is for. A great throne belongs only to kings, so by calling Himself its Lord, Allah tells us that He is the great King and no one else is. Everything below Him is in His ownership and authority, and His judgement and decree run through it. Kings too, at-Tabari says, are all His property and His slaves.",
+            "bn": "ওয়া হুয়া রাব্বুল আরশিল আযীম: আর তিনি মহান আরশের রব। আরশের নাম কেন নেওয়া হলো, তাবারী তা বুঝিয়ে বলেন। বিরাট সিংহাসন শুধু রাজাদেরই থাকে। তাই নিজেকে মহান আরশের রব বলে আল্লাহ জানিয়ে দেন, মহান বাদশাহ একমাত্র তিনিই, আর কেউ নয়। তাঁর নিচে যা কিছু আছে, সব তাঁর মালিকানা ও কর্তৃত্বে, সবার উপর চলে তাঁরই হুকুম ও ফয়সালা। তাবারী বলেন, রাজারাও সবাই তাঁর মালিকানাধীন, তাঁরই গোলাম।"
+          },
+          {
+            "en": "Al-Qurtubi asks why the Throne is singled out, and answers: it is the greatest of created things, so when it is mentioned everything less than it is included. As-Sa'di argues the same way: if He is Lord of the Throne that spans all creatures, He is all the more Lord of what is beneath it. Ibn Kathir calls it the roof of creation, with the heavens, the earths and all they hold beneath it, subdued by Allah's power.",
+            "bn": "আরশের কথাই আলাদা করে কেন? কুরতুবীর জবাব: সৃষ্টির মধ্যে আরশ সবচেয়ে বড়, তাই তার নাম নিলে তার চেয়ে ছোট সবকিছু এসে যায়। সা'দীর যুক্তিও এমন: যে আরশ সব সৃষ্টিকে ঘিরে আছে, তিনি যখন তার রব, তখন তার নিচের সবকিছুর রব তো আরও বেশি করে। ইবন কাসীর একে বলেন সৃষ্টির ছাদ। আসমান, জমিন আর তাতে যা আছে সব এর নিচে, আল্লাহর ক্ষমতার কাছে নত।"
+          },
+          {
+            "en": "In the common recitation, al-Qurtubi notes, al-'azim, great, describes the Throne; the reading he records in which it describes the Lord is set out under 27:26. The phrase the Great Throne comes here, in 23:86 and in 27:26. None of the commentators read here says what the Throne looks like, and neither do we. What they say is enough for the speaker: nothing that could frighten him lies outside his Lord's rule.",
+            "bn": "কুরতুবী জানান, সাধারণ কিরাআতে 'আযীম' শব্দটি আরশের গুণ। আরেকটি পাঠের কথাও তিনি আনেন, যেখানে শব্দটি রবের গুণ। সে আলোচনা আছে ২৭:২৬ আয়াতে। 'মহান আরশ' কথাটি এসেছে এখানে, ২৩:৮৬ আয়াতে আর ২৭:২৬ আয়াতে। আরশ দেখতে কেমন, এখানে পড়া কোনো তাফসীরকার তা বলেন না, আমরাও বলছি না। তাঁরা যা বলেছেন, বক্তার জন্য তা-ই যথেষ্ট: তাঁকে ভয় দেখাতে পারে এমন কিছুই তাঁর রবের রাজত্বের বাইরে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was This Revealed Last?",
+          "bn": "সবার শেষে কি এটিই নাযিল?"
+        },
+        "p": [
+          {
+            "en": "Several commentaries carry a report that this pair closed the whole revelation. At-Tabari, Ibn Kathir, al-Baghawi and al-Qurtubi relay it from Ubayy ibn Ka'b (RA), in slightly different words: the last to come down, or the newest of the Qur'an from Allah. Al-Qurtubi adds that Yusuf ibn Mihran related the same from Ibn 'Abbas (RA). Ma'arif al-Qur'an repeats it from both men. These are Companions speaking of what they knew, not a saying of the Prophet ﷺ.",
+            "bn": "কয়েকটি তাফসীরে একটি বর্ণনা আছে, এ জোড়া আয়াত দিয়েই গোটা ওহী শেষ হয়েছে। তাবারী, ইবন কাসীর, বাগাভী ও কুরতুবী তা আনেন উবাই ইবন কা'ব (রাঃ) থেকে, শব্দে সামান্য তফাত রেখে: সবার শেষে নাযিল হওয়া, অথবা আল্লাহর কাছ থেকে আসা কুরআনের সবচেয়ে নতুন অংশ। কুরতুবী যোগ করেন, ইউসুফ ইবন মিহরান একই কথা বর্ণনা করেছেন ইবন আব্বাস (রাঃ) থেকে। মাআরিফুল কুরআন দুজনের নামেই কথাটা আনে। সাহাবীরা এখানে নিজেদের জানা কথা বলছেন, এ নবী ﷺ-এর বাণী নয়।"
+          },
+          {
+            "en": "Other reports point elsewhere. Al-Qurtubi himself says that something different is related from Ibn 'Abbas (RA), and calls it sounder; under 2:281 he prefers the report that names that verse. Al-Bukhari records from Ibn 'Abbas that the last was the verse of riba (4544), and from al-Bara' (RA) that it was the verse on kalala, while the last surah was Bara'a (4654). The reflection on 2:281 lays these side by side. We leave the difference standing, as they do.",
+            "bn": "অন্য বর্ণনা অন্য দিকে যায়। কুরতুবী নিজেই বলেন, ইবন আব্বাস (রাঃ) থেকে এর বিপরীত কথাও এসেছে, আর সেটাকে তিনি বেশি সহীহ বলেন। ২:২৮১ আয়াতে তিনি সেই আয়াতকেই শেষ বলা বর্ণনাটি বেছে নেন। বুখারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, শেষ আয়াত ছিল রিবার আয়াত (৪৫৪৪)। আর বারা (রাঃ) থেকে আনেন, শেষ আয়াত কালালার আয়াত, শেষ সূরা বারাআত (৪৬৫৪)। ২:২৮১ আয়াতের আলোচনায় এগুলো পাশাপাশি আছে। মতভেদটা আমরাও সেভাবেই রেখে দিচ্ছি।"
+          },
+          {
+            "en": "One view goes the opposite way. Al-Qurtubi reports from Muqatil that these verses had come down earlier, in Makkah, and answers that this is far-fetched, because the surah is Madinan. Whatever the order was, the meaning does not hang on it. If the pair was last, then the revelation's closing words to the Messenger ﷺ were about Allah being enough. If it was not, they still close this surah, and they say the same thing.",
+            "bn": "একটি মত আবার একেবারে উল্টো। কুরতুবী মুকাতিলের কথা আনেন যে আয়াত দুটি আগেই মক্কায় নাযিল হয়েছিল। তারপর জবাব দেন, কথাটা দূরের, কারণ সূরাটি মাদানী। নাযিলের ক্রম যা-ই হোক, অর্থ তার উপর ঝুলে নেই। এ জোড়া যদি সবার শেষে এসে থাকে, তবে রাসূল ﷺ-এর কাছে ওহীর শেষ কথা ছিল, আল্লাহই যথেষ্ট। আর তা না হলেও এ সূরার শেষ কথা এটিই, এবং কথাটা একই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Testimony 'Umar Accepted",
+          "bn": "উমরের মেনে নেওয়া সাক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "How Zayd ibn Thabit (RA), gathering the Qur'an for Abu Bakr (RA), found this pair with Khuzayma or Abu Khuzayma and with no one else is told under 9:128, from al-Bukhari (4679). At-Tabari adds another report here, from 'Ubayd ibn 'Umayr. 'Umar (RA) would not enter a verse in the mushaf until two men bore witness to it. A man of the Ansar brought these two verses, and 'Umar said he would never ask him for proof of them, for so the Messenger of Allah ﷺ was.",
+            "bn": "আবূ বকর (রাঃ)-এর নির্দেশে কুরআন জমা করতে গিয়ে যায়দ ইবন সাবিত (রাঃ) এ জোড়া আয়াত পান খুযাইমা বা আবূ খুযাইমার কাছে, আর কারও কাছে নয়। বুখারীর (৪৬৭৯) সে বর্ণনা ৯:১২৮ আয়াতের আলোচনায় আছে। তাবারী এখানে উবাইদ ইবন উমাইর থেকে আরেকটি বর্ণনা যোগ করেন। দুজন সাক্ষ্য না দিলে উমর (রাঃ) মুসহাফে কোনো আয়াত বসাতেন না। আনসারদের একজন এ দুটি আয়াত নিয়ে এলেন। উমর বললেন, এ দুটির জন্য তিনি কখনো তাঁর কাছে প্রমাণ চাইবেন না, কারণ আল্লাহর রাসূল ﷺ এমনই ছিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi carries a like report from Yahya ibn Ja'da and gives his scholars' explanation. The man was Khuzayma ibn Thabit (RA), and his word alone was enough because the verses' description of the Prophet ﷺ was itself evidence that they were sound, which made a second witness unnecessary. He contrasts 33:23, which was established by the testimony of Zayd and Khuzayma together, since both had heard it from the Prophet ﷺ. Those who had lived beside him recognised him in the words.",
+            "bn": "কুরতুবী ইয়াহইয়া ইবন জা'দা থেকে এমনই একটি বর্ণনা আনেন, সঙ্গে দেন তাঁর আলেমদের ব্যাখ্যা। লোকটি ছিলেন খুযাইমা ইবন সাবিত (রাঃ)। তাঁর একার কথাই যথেষ্ট হয়েছিল, কারণ নবী ﷺ-এর যে বর্ণনা আয়াতে আছে, সেটাই ছিল এর সত্যতার দলীল। তাই দ্বিতীয় সাক্ষীর দরকার পড়েনি। এর সঙ্গে তিনি ৩৩:২৩ আয়াতের তফাত দেখান। সেটি সাব্যস্ত হয়েছিল যায়দ ও খুযাইমা দুজনের সাক্ষ্যে, কারণ দুজনেই তা নবী ﷺ-এর মুখে শুনেছিলেন। যাঁরা তাঁর পাশে থেকেছেন, তাঁরা এ কথাগুলোর মধ্যে তাঁকে চিনতে পেরেছিলেন।"
+          },
+          {
+            "en": "Found with one man does not have to mean known to one man. Ibn Kathir recalls that a group of the Companions remembered these verses from the Messenger of Allah ﷺ once Khuzayma had begun them. He also relays from Ahmad a telling in which the man is named al-Harith ibn Khazma; he gives it no grading here, so it is only mentioned. These reports differ over a name, not over the verses.",
+            "bn": "একজনের কাছে পাওয়া মানেই যে শুধু একজন জানতেন, তা নয়। ইবন কাসীর মনে করিয়ে দেন, খুযাইমা আয়াত দুটি শুরু করতেই সাহাবীদের একটি দলের মনে পড়ে যায়, তাঁরাও তা আল্লাহর রাসূল ﷺ-এর কাছ থেকে পেয়েছেন। আহমাদ থেকে তিনি আরেকটি বর্ণনা আনেন, যেখানে লোকটির নাম হারিস ইবন খাযমা। এখানে তিনি তার কোনো মান বলেননি, তাই শুধু উল্লেখ করা হলো। এসব বর্ণনার তফাত নাম নিয়ে, আয়াত নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sentence to Live By",
+          "bn": "যে বাক্য সঙ্গে রাখা যায়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches to this verse a saying of the Prophet ﷺ that we could confirm as sound. Abu Dawud (5081) records words of Abu ad-Darda' (RA), the Companion, about repeating this sentence morning and evening. He gives no grading, and it is mentioned only. Al-Bukhari (6346) has a general narration, quoted under 27:26: in distress the Prophet ﷺ used to call on Allah with words that include there is no god but He and Lord of the Great Throne.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর এমন কোনো বাণী আনেনি, যা আমরা সহীহ বলে নিশ্চিত করতে পেরেছি। সকাল-সন্ধ্যায় এ বাক্য বারবার পড়া নিয়ে সাহাবী আবুদ দারদা (রাঃ)-এর একটি কথা আবূ দাউদ (৫০৮১) এনেছেন। তিনি এর কোনো মান বলেননি, তাই শুধু উল্লেখ করা হলো। বুখারীতে (৬৩৪৬) একটি সাধারণ হাদীস আছে, যা ২৭:২৬ আয়াতের আলোচনায় উদ্ধৃত। কষ্টের সময় নবী ﷺ যে কথায় আল্লাহকে ডাকতেন, তাতে আছে আল্লাহ ছাড়া কোনো ইলাহ নেই, আর আছে মহান আরশের রব।"
+          },
+          {
+            "en": "So the sentence can be taken into an ordinary week. A parent's advice is waved away, a friend stops answering, honest work goes unthanked. The order of the two verses is a guide: first the care of 9:128, then the words of 9:129. Saying Allah is enough for me before we have cared would only be coldness. Saying it afterwards keeps the heart from bitterness, and leaves the door open for the one who walked off.",
+            "bn": "এ বাক্য তাই সাধারণ একটা সপ্তাহেও সঙ্গে নেওয়া যায়। সন্তান মা-বাবার পরামর্শ উড়িয়ে দেয়, বন্ধু আর জবাব দেয় না, সৎভাবে করা কাজের জন্য কেউ ধন্যবাদও বলে না। আয়াত দুটির ক্রম এখানে পথ দেখায়: আগে ৯:১২৮ আয়াতের দরদ, তারপর ৯:১২৯ আয়াতের কথা। দরদ না দেখিয়েই 'আল্লাহই আমার জন্য যথেষ্ট' বললে সেটা নিছক শীতলতা। দরদের পরে বললে মন তেতো হয় না, আর যে চলে গেছে তার জন্য দরজাটাও খোলা থাকে।"
+          }
+        ]
+      }
+    ]
   }
 });
