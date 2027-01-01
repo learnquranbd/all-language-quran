@@ -72163,6 +72163,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Where Allah has given you room to choose, use it so that the people near you rest easier, and keep your heart honest, because He knows what is in it.",
     "lessonBn": "আল্লাহ যেখানে আপনাকে বেছে নেওয়ার সুযোগ দিয়েছেন, সেখানে এমনভাবে বেছে নিন যাতে কাছের মানুষেরা স্বস্তি পান। মনটাকে সৎ রাখুন, কারণ তাতে কী আছে আল্লাহ জানেন।"
+  },
+  "2:96": {
+    "reflectionEn": "They had said that the home of the Hereafter was theirs alone. Yet when it came to life in this world, no one was found holding on to it harder. One of them would love to be given a thousand years. The verse does not stop to say he cannot have them. It says what they would be worth: living that long would not move him away from the punishment. More time puts off a meeting; it does not change what waits there. These words describe one group in the Prophet's ﷺ own day, and they are no stick to beat anyone with now. But the wish itself I know. I ask for more time too. What am I asking for it to do?",
+    "reflectionBn": "তারা বলেছিল, আখিরাতের ঘর শুধু তাদেরই। অথচ দুনিয়ার জীবনের বেলায় দেখা গেল, তাদের চেয়ে শক্ত করে কেউ তা আঁকড়ে নেই। তাদের একেকজন চায়, হাজার বছর আয়ু যদি পেত! এত বছর সে পাবে না, আয়াতটি সে কথা বলতে থামে না। বলে দেয়, পেলে তার দাম কত হতো: অত দিন বাঁচলেও তা তাকে শাস্তি থেকে সরাত না। বাড়তি সময় সাক্ষাৎটা পিছিয়ে দেয়, সেখানে যা অপেক্ষা করছে তা বদলায় না। কথাগুলো নবী ﷺ-এর নিজের সময়ের একদল মানুষকে নিয়ে, আজ কাউকে আঘাত করার লাঠি নয়। তবে চাওয়াটা আমার চেনা। আমিও তো আরও সময় চাই। সেই সময় দিয়ে আমি কী করতে চাই?",
+    "pointsEn": [
+      "When I ask Allah for a longer life, what do I picture myself doing with it?",
+      "Is there something I keep putting off to a later year, as though the later year were already mine?",
+      "What do I hold on to so tightly that I would accept a smaller, lower life rather than let it go?",
+      "Which habit of mine makes the thought of meeting Allah heavier, and could I begin to leave it this week?",
+      "If Allah showed me the past year exactly as He saw it, which days would I be glad of?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কাছে যখন লম্বা আয়ু চাই, সেই সময়ে নিজেকে কী করতে দেখি?",
+      "এমন কোনো কাজ কি আছে, যা বারবার সামনের কোনো বছরের জন্য তুলে রাখছি, যেন সেই বছরটা আমার পাওয়া হয়েই গেছে?",
+      "কোন জিনিস আমি এত শক্ত করে ধরে আছি যে তা ছাড়ার চেয়ে ছোট, নিচু এক জীবনও মেনে নেব?",
+      "আমার কোন অভ্যাস আল্লাহর সঙ্গে সাক্ষাতের ভাবনাকে ভারী করে তোলে? এ সপ্তাহেই কি তা ছাড়তে শুরু করা যায়?",
+      "গত এক বছর আল্লাহ যেমন দেখেছেন, ঠিক তেমন করে যদি আমাকে দেখানো হতো, কোন দিনগুলো দেখে আমি খুশি হতাম?"
+    ],
+    "lessonEn": "Length of life alone moves no one away from Allah's punishment; when you ask for more time, ask for it in order to turn back to Him and do good.",
+    "lessonBn": "শুধু লম্বা আয়ু কাউকে আল্লাহর শাস্তি থেকে সরায় না। তাই সময় চাইলে চান তাঁর দিকে ফিরে আসার জন্য, আর ভালো কাজ করার জন্য।"
   }
 };
 

@@ -9699,6 +9699,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:96": {
+    "sections": [
+      {
+        "h": {
+          "en": "Found Holding On to Life",
+          "bn": "জীবন আঁকড়ে থাকা একদল"
+        },
+        "p": [
+          {
+            "en": "Wa-la-tajidannahum ahrasa n-nasi 'ala hayatin: and you will surely find them the most eager of people for life. In 2:94, those who said that the home of the Hereafter was theirs alone were told to wish for death. In 2:95 the answer was given for them: never, because of what their hands have sent ahead. This verse turns the refusal over and shows its other side. Al-Baghawi hears an oath in the opening letter, with the n at the end of the verb confirming it: by Allah, O Muhammad, you will find them so.",
+            "bn": "ওয়া লাতাজিদান্নাহুম আহরাসান নাসি আলা হায়াহ: আর আপনি অবশ্যই তাদের পাবেন জীবনের প্রতি মানুষের মধ্যে সবচেয়ে বেশি আকাঙ্ক্ষী। ২:৯৪ আয়াতে একদল লোককে মৃত্যু কামনা করতে বলা হয়েছিল, কারণ তারা বলত আখিরাতের ঘর শুধু তাদেরই। ২:৯৫ আয়াতে তাদের হয়ে জবাবও এসে গেল: কখনো না, নিজেদের হাতে আগে পাঠানো আমলের কারণে। এ আয়াত সেই অস্বীকারের উল্টো পিঠটা দেখায়। বাগাভী শুরুর লাম অক্ষরে কসমের সুর শোনেন, আর ক্রিয়ার শেষের নূন সেই কসমকে আরও জোরালো করে: আল্লাহর কসম, হে মুহাম্মাদ, আপনি তাদের এমনই পাবেন।"
+          },
+          {
+            "en": "Who are they? The people of this passage: Jews living around the Prophet ﷺ who had made that claim to him, and it is he who is told that he will find them so. Ma'arif al-Qur'an sets the limit in its comment on 2:94 and 2:95: the challenge was put to his contemporaries, not to all the Jews of all ages. The verse speaks about that group, in that setting. It licenses nothing against any living person or community. It is no verdict on Jews today, and it says nothing about the character of any people.",
+            "bn": "এরা কারা? এ আলোচনার মধ্যেই যাদের কথা চলছে: নবী ﷺ-এর আশপাশে বসবাসকারী সেই ইহুদিরা, যারা তাঁর সামনে ওই দাবি করেছিল। তাদের এমন পাবেন, এ কথা বলাও হয়েছে তাঁকেই। মাআরিফুল কুরআন সীমাটা টেনে দেয় ২:৯৪ ও ২:৯৫ আয়াতের ব্যাখ্যায়: চ্যালেঞ্জটা ছিল তাঁর সমসাময়িকদের প্রতি, সব যুগের সব ইহুদির প্রতি নয়। আয়াতটি সেই সময়ের সেই দলটির কথাই বলে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আজকের ইহুদিদের ব্যাপারে এটি কোনো রায় নয়, কোনো জাতির স্বভাব নিয়েও এতে কিছু বলা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Any Life, However Low",
+          "bn": "যেমনই হোক, জীবনটা চাই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the eagerness with its opposite: of all people, they had the strongest desire for life in this world and the strongest dislike of death. The word for life is indefinite, 'ala hayatin, for a life. Al-Muyassar draws out what that leaves open: they longed to live long whatever that life might be, even a life of lowliness and humiliation. Ibn Kathir takes it as length, eager for a long lifetime. Together they picture a group that wanted more of a thing and had stopped asking what it was like.",
+            "bn": "তাবারী এই আকাঙ্ক্ষার ব্যাখ্যা দেন তার বিপরীতটা পাশে রেখে: মানুষের মধ্যে দুনিয়ার জীবনের প্রতি তাদের টান ছিল সবচেয়ে বেশি, আর মৃত্যুর প্রতি অপছন্দও ছিল সবচেয়ে বেশি। জীবন শব্দটি এসেছে অনির্দিষ্টভাবে, আলা হায়াহ, অর্থাৎ যেকোনো এক জীবন। এতে যে জায়গাটা খোলা থাকে, মুয়াসসার তা ধরিয়ে দেয়: জীবন যেমনই হোক, হীনতা আর লাঞ্ছনার হলেও, তারা লম্বা সময় বাঁচতে চাইত। ইবন কাসীর শব্দটিকে নেন দৈর্ঘ্যের অর্থে, দীর্ঘ আয়ুর আকাঙ্ক্ষা। দুটো মিলিয়ে যে ছবি দাঁড়ায়, তাতে দলটি জিনিসটা আরও বেশি করে চাইত, অথচ জিনিসটা কেমন সে প্রশ্ন করা ছেড়ে দিয়েছিল।"
+          },
+          {
+            "en": "Why such eagerness? Ibn Kathir answers from the verse before: they knew of their bad end and their losing outcome with Allah, so they would have loved to put off the Hereafter by any means they could, while the thing they were wary of was going to reach them all the same. He recalls here the saying that this world is the believer's prison and the disbeliever's Paradise, whose wording is in the reflection on 43:35. Ma'arif al-Qur'an puts it as shelter: physical life, for as long as it lasted, was a kind of protection against their final fate.",
+            "bn": "এত আকাঙ্ক্ষা কেন? ইবন কাসীর জবাব নেন আগের আয়াত থেকে। নিজেদের মন্দ পরিণতি আর আল্লাহর কাছে লোকসানের কথা তারা জানত। তাই যেভাবে পারা যায়, আখিরাত থেকে পিছিয়ে থাকতে পারলেই তারা খুশি হতো। অথচ যার ভয়ে তারা সতর্ক, তা তাদের কাছে পৌঁছাবেই। দুনিয়া মুমিনের কারাগার আর কাফিরের জান্নাত, এ কথাটিও তিনি এখানে মনে করিয়ে দেন, যার পুরো বর্ণনা আছে ৪৩:৩৫ আয়াতের আলোচনায়। মাআরিফুল কুরআন ব্যাপারটা দেখায় আশ্রয়ের মতো করে: দেহের জীবন যত দিন টিকে ছিল, তত দিন তা ছিল শেষ পরিণতির সামনে একরকম আড়াল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Joined, or Starting Afresh",
+          "bn": "আগের সঙ্গে, নাকি নতুন করে"
+        },
+        "p": [
+          {
+            "en": "Next comes wa mina lladhina ashraku, a phrase about those who associate others with Allah. Where does it belong? One reading joins it to what came before: more eager than people, and than those who associate. At-Tabari compares the way one says that a man is the bravest of people and than 'Antarah. Ibn Kathir joins it too, as a particular group added to the general word people. So do al-Muyassar and as-Sa'di, and as-Sa'di marks the surprise: more eager even than those who believe in none of the messengers and Books.",
+            "bn": "এরপর আসে ওয়া মিনাল্লাযীনা আশরাকূ, যারা আল্লাহর সঙ্গে শরীক করে তাদের নিয়ে একটি বাক্যাংশ। এর জায়গা কোথায়? এক পাঠে এটি আগের কথার সঙ্গে জোড়া: মানুষের চেয়ে বেশি আকাঙ্ক্ষী, আর মুশরিকদের চেয়েও। তাবারী তুলনা দেন এমন কথার সঙ্গে: অমুক সব মানুষের চেয়ে সাহসী, আর আনতারার চেয়েও। ইবন কাসীরও একে আগের সঙ্গে জোড়েন। তাঁর ভাষায়, মানুষ এই সাধারণ শব্দের সঙ্গে বিশেষ একটি দল যোগ হয়েছে। মুয়াসসার আর সা'দীও এভাবেই পড়েন। বিস্ময়ের জায়গাটা সা'দী দেখিয়ে দেন: যারা কোনো রাসূল বা কিতাবেই বিশ্বাস করে না, আকাঙ্ক্ষায় এরা তাদেরও ছাড়িয়ে গেছে।"
+          },
+          {
+            "en": "The other reading stops after life and starts afresh: and some of those who associate would love to be given a thousand years. Al-Baghawi sets the two side by side, each with the words it is said, and under the new beginning he names Abu al-'Aliyah and ar-Rabi' for the view that the Magians are meant. Al-Qurtubi records both as well, and then a third, in which the words are to be understood in another order: you will find them, and a group of those who associate, the most eager of people for life. He does not say which he prefers.",
+            "bn": "অন্য পাঠে কথা থামে জীবন শব্দে, তারপর নতুন করে শুরু হয়: আর মুশরিকদের মধ্যে একেকজন চায়, হাজার বছর আয়ু যদি পেত। বাগাভী দুটি পাঠই পাশাপাশি রাখেন, দুটোর আগেই বলেন 'বলা হয়'। দ্বিতীয়টির নিচে তিনি আবুল আলিয়া ও রাবী'র নাম নেন, যাঁদের মতে এখানে অগ্নিপূজকদের কথা বলা হচ্ছে। কুরতুবীও দুটোই উল্লেখ করেন, তারপর আনেন তৃতীয় একটি মত, যেখানে শব্দগুলো বুঝতে হয় আগে-পরে করে: আপনি তাদের, আর মুশরিকদের একটি দলকে, পাবেন জীবনের প্রতি মানুষের মধ্যে সবচেয়ে বেশি আকাঙ্ক্ষী। কোনটি তাঁর পছন্দ, তা তিনি বলেন না।"
+          },
+          {
+            "en": "A second question hangs on the first: whose is the wish? Ibn Kathir says it is one of the Jews of the passage, as the flow of the verse shows, and al-Qurtubi draws the same from the joined reading. At-Tabari joins the phrase, yet gives the wish to those who associate, the people just used for comparison. Nor do the reports agree on who these are: the Magians for Abu al-'Aliyah and ar-Rabi', the Arab idolaters for al-Hasan as al-Qurtubi has it, the non-Arabs for Ibn 'Abbas as Ibn Kathir has it. The differences are left standing.",
+            "bn": "প্রথম প্রশ্নের সঙ্গে আরেকটি প্রশ্ন ঝুলে আছে: চাওয়াটা কার? ইবন কাসীর বলেন, এ আলোচনার ইহুদিদেরই একজনের, কারণ আয়াতের ধারা সেদিকেই যায়। জোড়া পাঠ ধরলে কুরতুবীও একই কথা বলেন। তাবারী বাক্যাংশটি আগের সঙ্গে জোড়েন, তবু চাওয়াটা দেন মুশরিকদের মুখে, একটু আগে যাদের সঙ্গে তুলনা করা হলো। এই মুশরিক কারা, তাতেও বর্ণনাগুলো এক নয়। আবুল আলিয়া ও রাবী'র মতে অগ্নিপূজকেরা। কুরতুবীর বর্ণনায় হাসান বসরীর মতে আরবের মুশরিকেরা। ইবন কাসীরের বর্ণনায় ইবন আব্বাস (রাঃ)-এর মতে অনারবেরা। মতভেদগুলো এখানে যেমন আছে তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Wish, Two Different Fears",
+          "bn": "চাওয়া এক, কারণ আলাদা"
+        },
+        "p": [
+          {
+            "en": "Two groups clung to this life, and for opposite reasons. At-Tabari relays from Ibn 'Abbas, through Ibn Ishaq, that the one who associates hopes for no raising after death, so he loves a long life; the other, from the group challenged here, had come to know the disgrace awaiting him in the Hereafter, for having wasted the knowledge he had. At-Tabari reasons the same way himself: those who deny the raising deny the punishment with it, while the people challenged here believed in both, and so they disliked death more. One feared that nothing came after. The other feared what did.",
+            "bn": "দুটি দলই এ জীবন আঁকড়ে ছিল, অথচ কারণ একেবারে উল্টো। ইবন ইসহাকের সূত্রে তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন: মুশরিক মৃত্যুর পর আবার ওঠার আশা রাখে না, তাই সে লম্বা জীবন ভালোবাসে। অন্যজন, যে এখানে চ্যালেঞ্জ পাওয়া দলের, জেনে গিয়েছিল আখিরাতে কী লাঞ্ছনা তার জন্য আছে, কারণ নিজের কাছে থাকা ইলম সে নষ্ট করেছিল। তাবারী নিজেও এভাবেই যুক্তি দেন। যারা পুনরুত্থান মানে না, তারা শাস্তিও মানে না। আর যাদের এখানে চ্যালেঞ্জ করা হয়েছিল, তারা দুটোই মানত, তাই মৃত্যুকে তারা আরও বেশি অপছন্দ করত। একজনের ভয় ছিল, এরপর আর কিছু নেই। অন্যজনের ভয় ছিল এরপর যা আছে তা নিয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an finds the force of the verse there. Love of this life was no surprise in people for whom it was the whole of existence. But these affirmed the other world, even believed that they alone deserved its joys, and still wished to stay here as long as possible; the wish itself showed the claim to be hollow. One short saying goes further back, to the cause. At-Tabari has it from Qatadah and Ibn Kathir from Mujahid: sin made long life dear to them. That names no people's nature, only something that can work on anyone.",
+            "bn": "আয়াতের জোরটা মাআরিফুল কুরআন খুঁজে পায় ঠিক এখানে। যাদের কাছে এ জীবনই সব, জীবনের প্রতি তাদের টান দেখে অবাক হওয়ার কিছু নেই। কিন্তু এরা তো পরকাল মানত, এমনকি ভাবত তার সুখ শুধু তাদেরই পাওনা। তবু তারা চাইত যত দিন পারা যায় এখানেই থাকতে। চাওয়াটাই দেখিয়ে দিল, দাবিটা ফাঁপা। ছোট্ট একটি উক্তি আরও পেছনে, কারণের কাছে নিয়ে যায়। তাবারী সেটি আনেন কাতাদা থেকে, ইবন কাসীর মুজাহিদ থেকে: গুনাহই তাদের কাছে লম্বা আয়ুকে প্রিয় করে তুলেছে। এ কথায় কোনো জাতির স্বভাবের নাম নেই। আছে এমন একটা জিনিসের নাম, যা যেকোনো মানুষের ভেতরে কাজ করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "May You Live a Thousand",
+          "bn": "হাজার বছর বেঁচে থাকো"
+        },
+        "p": [
+          {
+            "en": "Yawaddu ahaduhum law yu'ammaru alfa sanah: one of them would love to be given a life of a thousand years. Several reports hear an everyday greeting behind the number. Al-Baghawi says it was how the Magians saluted one another: live a thousand years. Al-Qurtubi calls it their good wish for a person who sneezes, and at-Tabari relays the same occasion from Sa'id ibn Jubayr. Eagerness for life, at-Tabari adds, went so far that some made the greeting ten thousand years. None of these commentators turns the report into a ruling on wishing people a long life.",
+            "bn": "ইয়াওয়াদ্দু আহাদুহুম লাও ইউআম্মারু আলফা সানাহ: তাদের যেকোনো একজন চায়, হাজার বছর আয়ু যদি পেত। সংখ্যাটির পেছনে কয়েকটি বর্ণনা প্রতিদিনের এক সম্ভাষণ শুনতে পায়। বাগাভী বলেন, অগ্নিপূজকেরা একে অপরকে এভাবেই অভিবাদন জানাত: হাজার বছর বেঁচে থাকো। কুরতুবীর মতে, কেউ হাঁচি দিলে এটি ছিল তাদের শুভকামনা। সাঈদ ইবন জুবাইর থেকে তাবারীও হাঁচির কথাই বর্ণনা করেন। তাবারী যোগ করেন, জীবনের আকাঙ্ক্ষা এত দূর গিয়েছিল যে কেউ কেউ সম্ভাষণে বলত ১০ হাজার বছরের কথা। তবে কাউকে দীর্ঘ জীবনের শুভকামনা জানানো চলবে কি না, এ বর্ণনা থেকে এই মুফাসসিরদের কেউ তেমন কোনো বিধান টানেননি।"
+          },
+          {
+            "en": "Why a thousand? Al-Qurtubi says it was singled out because it is where the named steps of counting come to an end. As-Sa'di calls this the furthest that eagerness can reach, since they wished for a state that is among the impossible things. And even if they were given that lifetime, he goes on, it would not avail them at all, nor push any of the punishment away. The verse lets the wish stand at its largest, then asks what it would buy.",
+            "bn": "হাজারই কেন? কুরতুবী বলেন, গণনার নামওয়ালা ধাপগুলো এখানে এসে শেষ হয়, তাই এ সংখ্যাটিই বেছে নেওয়া হয়েছে। সা'দীর মতে আকাঙ্ক্ষা এর চেয়ে দূরে যেতে পারে না, কারণ তারা এমন এক অবস্থা চেয়েছে যা অসম্ভব জিনিসগুলোর একটি। তিনি আরও বলেন, ওই আয়ু তাদের দেওয়া হলেও তা কোনো কাজে আসত না, শাস্তির কিছুই ঠেকাত না। আয়াতটি চাওয়াটাকে তার সবচেয়ে বড় মাপেই থাকতে দেয়, তারপর হিসাব করে, এতে কী কেনা যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "It Would Not Shift Him",
+          "bn": "এতে সে একটুও সরবে না"
+        },
+        "p": [
+          {
+            "en": "Wa ma huwa bi-muzahzihihi mina l-'adhabi an yu'ammar: and being given such a life would not move him away from the punishment. At-Tabari glosses muzahzih as what puts someone at a distance and sets him aside, and al-Qurtubi gives the same two senses. Then at-Tabari adds the reason: a life must come to its end, and its course is towards Allah. However far the end is pushed back, it is still an end, and the road runs to the same meeting. Al-Baghawi is briefer: his long life will not rescue him.",
+            "bn": "ওয়া মা হুওয়া বিমুযাহযিহিহী মিনাল আযাবি আইঁ ইউআম্মার: অত আয়ু পেলেও তা তাকে শাস্তি থেকে সরাবে না। তাবারী মুযাহযিহ শব্দের অর্থ করেন, যা কাউকে দূরে নেয় আর একপাশে সরিয়ে দেয়। কুরতুবীও এই দুটি অর্থই দেন। তারপর তাবারী কারণটা বলেন: আয়ুকে ফুরাতেই হবে, আর তার গন্তব্য আল্লাহর দিকে। শেষটাকে যত দূরেই ঠেলে দেওয়া হোক, সেটা শেষই থাকে, আর পথটা গিয়ে পৌঁছায় সেই একই সাক্ষাতে। বাগাভীর কথা আরও ছোট: লম্বা আয়ু তাকে উদ্ধার করবে না।"
+          },
+          {
+            "en": "Ibn Zayd, in at-Tabari and Ibn Kathir alike, offers an example. Were such a person given the long life that Iblis was given, it would be of no use to him, just as it was of no use to Iblis, since he was a disbeliever. The Qur'an tells of that request in 7:14 and 7:15: he asked for respite until the Day people are raised, and was told that he was among those given respite. He got the years, and they brought him no nearer to safety.",
+            "bn": "তাবারী ও ইবন কাসীর দুজনেই ইবন যাইদের একটি উদাহরণ আনেন। ইবলিস যত লম্বা আয়ু পেয়েছে, এমন কাউকে তত আয়ু দেওয়া হলেও তার কোনো লাভ হতো না, যেমন ইবলিসের হয়নি, কারণ সে ছিল কাফির। সেই চাওয়ার কথা কুরআনে আছে ৭:১৪ ও ৭:১৫ আয়াতে। মানুষকে যেদিন আবার ওঠানো হবে, সেদিন পর্যন্ত সে অবকাশ চেয়েছিল। তাকে বলা হলো, সে অবকাশপ্রাপ্তদের একজন। বছরগুলো সে পেয়েছে, তবু নিরাপত্তার একটুও কাছে যায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Verb in a Prayer",
+          "bn": "একই ক্রিয়া, এবার দোয়ায়"
+        },
+        "p": [
+          {
+            "en": "If long life does not move a person away, what does? Al-Qurtubi's notes on the word lead there. He quotes a poet who uses this very verb to pray: \"You who take the spirit from a soul when death comes to it, You who forgive sin, move me away from the Fire\" (our translation), and he says Dhu ar-Rumma recited a version of it. The line asks for no more days, only that the Forgiver of sin do the moving. In 3:185 the same verb returns as a promise, for whoever is moved away from the Fire and admitted to the Garden; that verse has its own article.",
+            "bn": "লম্বা আয়ু যদি মানুষকে না সরায়, তাহলে সরায় কী? শব্দটি নিয়ে কুরতুবীর আলোচনা সেদিকেই নিয়ে যায়। তিনি এক কবির পঙ্‌ক্তি আনেন, যেখানে এই ক্রিয়া দিয়েই দোয়া করা হয়েছে: \"মৃত্যু হাজির হলে যিনি প্রাণ থেকে রূহ তুলে নেন, যিনি গুনাহ মাফ করেন, আমাকে আগুন থেকে সরিয়ে দিন\" (আমাদের অনুবাদ)। তিনি বলেন, যুর রুম্মা এর আরেকটি রূপ আবৃত্তি করেছেন। কবি আরও কিছু দিন চাননি। গুনাহ মাফ করেন যিনি, সরানোর কাজটা চেয়েছেন তাঁর কাছেই। ৩:১৮৫ আয়াতে একই ক্রিয়া ফিরে আসে প্রতিশ্রুতি হয়ে: যাকে আগুন থেকে সরিয়ে জান্নাতে ঢোকানো হলো। সে আয়াতের আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "Then he brings a hadith for the verb, a general one about fasting. An-Nasa'i (2244) records from Abu Hurayrah (RA) that the Messenger of Allah ﷺ said: \"Whoever fasts one day in the cause of Allah, the Mighty and sublime, Allah will remove his face away from the fire in return for the day (the distance of) seventy autumns.\" An-Nasa'i gives no grading beside it. The Arabic for remove is zahzaha, the verb of our verse. The comparison is ours: in the verse, a thousand years would not move that man from the punishment; here it is Allah who moves a face from the Fire.",
+            "bn": "এরপর ক্রিয়াটির জন্য তিনি একটি হাদীস আনেন। হাদীসটি রোজা নিয়ে, একটি সাধারণ বর্ণনা। নাসাঈ (২২৪৪) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"যে ব্যক্তি মহান আল্লাহর পথে একদিন রোজা রাখে, সেই দিনের বিনিময়ে আল্লাহ তার চেহারাকে আগুন থেকে সত্তর শরৎ দূরে সরিয়ে দেন।\" নাসাঈ এর পাশে কোনো মান উল্লেখ করেননি। সরিয়ে দেওয়ার আরবি শব্দটি এখানে যাহযাহা, আমাদের আয়াতেরই ক্রিয়া। তুলনাটা আমাদের নিজের: আয়াতে হাজার বছরের আয়ুও লোকটিকে শাস্তি থেকে সরাত না, আর এখানে চেহারাকে আগুন থেকে সরিয়ে দেন আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Added Years Can Do",
+          "bn": "বাড়তি বছর কী করতে পারে"
+        },
+        "p": [
+          {
+            "en": "None of this makes the love of life a fault peculiar to a single group. Al-Bukhari (6421) records from Anas ibn Malik (RA) that Allah's Messenger ﷺ said: \"The son of Adam (i.e. man) grows old and so also two (desires) grow old with him, i.e., love for wealth and (a wish for) a long life.\" It is a general narration; no commentary read here attaches it to this verse. Its subject, the son of Adam, leaves nobody out. So the verse is poorly read as news about others.",
+            "bn": "এর মানে এই নয় যে জীবনকে ভালোবাসা কোনো একটি দলের আলাদা দোষ। বুখারী (৬৪২১) আনাস ইবন মালিক (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"আদমসন্তান বুড়ো হয়, আর তার সঙ্গে বড় হতে থাকে দুটি জিনিস: সম্পদের ভালোবাসা আর লম্বা আয়ু।\" এটি সাধারণ বর্ণনা, এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। কথাটা আদমসন্তানকে নিয়ে, তাই কেউ এর বাইরে নেই। আয়াতটিকে দূর থেকে, অন্যদের খবর হিসেবে পড়লে তাই ঠিকমতো পড়া হয় না।"
+          },
+          {
+            "en": "What can added years do, then? They can carry what is put into them. The reflection on 2:95 quotes the narration in which the best of people is the one whose life is long and whose deeds are good, and the worst is the one whose life is long and whose deeds are bad. The length is the same; only the filling differs. In 3:178 respite lets sin increase, and 26:205 to 26:207 ask what years of enjoyment will avail once the promised thing arrives. Time lengthens whatever a person is already doing with it.",
+            "bn": "তাহলে বাড়তি বছর কী করতে পারে? তার ভেতরে যা রাখা হয়, তা বয়ে নিতে পারে। ২:৯৫ আয়াতের আলোচনায় একটি বর্ণনা আছে, যেখানে সবচেয়ে ভালো মানুষ সে, যার আয়ু লম্বা আর আমল ভালো। আর সবচেয়ে মন্দ সে, যার আয়ু লম্বা আর আমল মন্দ। দৈর্ঘ্য দুজনেরই এক, তফাত শুধু ভেতরে কী ভরা হলো তাতে। ৩:১৭৮ আয়াতে অবকাশ পেয়ে গুনাহ বাড়তে থাকে। ২৬:২০৫ থেকে ২৬:২০৭ প্রশ্ন করে, ওয়াদা করা জিনিসটা এসে পড়লে এত বছরের ভোগ কী কাজে আসবে। মানুষ সময় দিয়ে যা করছে, সময় সেটাকেই লম্বা করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen, Every Year of It",
+          "bn": "প্রতিটি বছরই তাঁর দেখা"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu basirun bima ya'malun: and Allah sees what they do. At-Tabari says nothing of their deeds is hidden from Him; He encompasses them all, keeps them and remembers them, until He repays them. Al-Qurtubi notes that Arabs also call a person basir who knows a thing well, as in basir in medicine, and he cites al-Khattabi for both senses, the Knower and the Seer. As-Sa'di hears a warning of repayment. Ibn Kathir widens it to all His servants, good and evil alike, each to be repaid for his own deed.",
+            "bn": "ওয়াল্লাহু বাসীরুম বিমা ইয়া'মালূন: তারা যা করে, আল্লাহ তা দেখেন। তাবারী বলেন, তাদের কোনো কাজই তাঁর কাছে লুকানো নেই। সবই তাঁর আয়ত্তে, সবই তিনি সংরক্ষণ করেন আর মনে রাখেন, প্রতিফল দেওয়া পর্যন্ত। কুরতুবী জানান, কোনো বিষয় যে ভালো জানে, আরবরা তাকেও বাসীর বলে, যেমন চিকিৎসায় বাসীর। দুই অর্থের জন্যই তিনি খাত্তাবীর কথা আনেন: যিনি জানেন, আর যিনি দেখেন। সা'দী এতে শোনেন প্রতিফলের হুঁশিয়ারি। ইবন কাসীর কথাটা ছড়িয়ে দেন তাঁর সব বান্দার ওপর, ভালো হোক বা মন্দ, প্রত্যেকে নিজের আমলের প্রতিদান পাবে।"
+          },
+          {
+            "en": "So the last word of the verse is about what is done, and how long it took is left aside. Asking Allah for more time is not the wish exposed here; asking for time as a hiding place is. A person might look at one thing he keeps moving to a later year, a debt, an apology, a prayer he lets slip, and do it inside the year he already has. Then a long life, if it is given, has something good to make longer.",
+            "bn": "আয়াতের শেষ কথা তাই কী করা হলো তা নিয়ে, কত দিন ধরে হলো সে হিসাব একপাশে থাকে। আল্লাহর কাছে আরও সময় চাওয়ার দোষ এ আয়াত ধরেনি, ধরেছে সময়কে লুকানোর জায়গা বানানোর দোষ। কেউ চাইলে এমন একটা জিনিসের দিকে তাকাতে পারে, যা সে বারবার সামনের বছরে ঠেলে দিচ্ছে: একটা ঋণ, একটা ক্ষমা চাওয়া, ছুটে যাওয়া কোনো নামাজ। যে বছরটা হাতে আছে, কাজটা তার ভেতরেই সেরে ফেলা যায়। তাহলে লম্বা আয়ু যদি মেলে, লম্বা করার মতো ভালো কিছু তার হাতে থাকবে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:97-98": {
     "sections": [
       {
