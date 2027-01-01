@@ -755,6 +755,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "53:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "Measured Down to a Bow",
+          "bn": "কাছে মানে কতটা কাছে"
+        },
+        "p": [
+          {
+            "en": "Fa-kana qaba qawsayni aw adna: and he was at a distance of two bow lengths, or nearer. In Arabic it is five words. The surah has been bringing someone closer with each short verse: he is intense in strength (53:5), he rose (53:6) while he was on the higher horizon (53:7), then he drew near and came down (53:8). Our verse says how near. The next verse goes straight on to the revelation that was given (53:10).",
+            "bn": "ফাকানা কাবা কাওসাইনি আও আদনা: ফলে ব্যবধান রইল দুই ধনুকের, কিংবা তার চেয়েও কম। আরবিতে পাঁচটি শব্দ। সূরাটি ছোট ছোট আয়াতে কাউকে ক্রমে কাছে নিয়ে আসছে। তিনি প্রবল শক্তির অধিকারী (৫৩:৫), তিনি স্থির হয়ে দাঁড়ালেন (৫৩:৬), তখন তিনি ঊর্ধ্ব দিগন্তে (৫৩:৭), তারপর কাছে এলেন ও নেমে এলেন (৫৩:৮)। কতটা কাছে, সেটা বলে আমাদের আয়াত। এর পরের আয়াত সোজা চলে যায় সেই ওয়াহীর কথায়, যা তখন দেওয়া হলো (৫৩:১০)।"
+          },
+          {
+            "en": "Two things are left for the commentators to work on. The verse says he was, and names neither him nor the person he was near to. And it measures the distance by a bow, without saying how the bow is to be counted; as-Sa'di remarks only that the bow is well known. None of the commentaries read here gives an occasion of revelation. The reflections on 53:7, 53:10, 53:11 and 53:13 take up the horizon, the gift and the seeing. This article stays with the measure, and with why such a nearness is told.",
+            "bn": "দুটি জায়গায় তাফসীরকারদের কাজ রয়ে গেছে। আয়াত বলছে 'তিনি ছিলেন', কিন্তু তিনি কে, কার কাছে ছিলেন, কারও নাম নেয়নি। আবার দূরত্ব মেপেছে ধনুক দিয়ে, অথচ ধনুকের হিসাবটা কীভাবে হবে তা বলেনি। সা'দী শুধু এটুকু বলেন যে ধনুক সবার চেনা জিনিস। এখানে পড়া কোনো তাফসীরই আয়াতটি নাজিলের আলাদা উপলক্ষ জানায় না। দিগন্ত, দান আর দেখার কথা আছে ৫৩:৭, ৫৩:১০, ৫৩:১১ ও ৫৩:১৩ আয়াতের আলোচনায়। এ লেখা থাকবে মাপটুকু নিয়ে, আর এত কাছে আসার কথা কেন জানানো হলো তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qab, a Word for Measure",
+          "bn": "কাব: মাপ বোঝানোর শব্দ"
+        },
+        "p": [
+          {
+            "en": "Qab means measure. At-Tabari says that a thing may be called qab, qib, qid, qad or qada two bows from another, and that all of these mean the measure of two bows. Al-Baghawi lists four of the same words and calls them expressions for an amount. Al-Qurtubi finds the family in the lexicon as-Sihah, and gives the sense of our verse as the measure of two Arab bows, naming Ibn 'Abbas (RA), 'Ata' and al-Farra' for it.",
+            "bn": "কাব মানে পরিমাণ। তাবারী বলেন, একটা জিনিস আরেকটা থেকে দুই ধনুক দূরে থাকলে আরবরা বলে কাব, কীব, কীদ, কাদ বা কাদা কাওসাইন। সবগুলোরই অর্থ দুই ধনুকের পরিমাণ। বাগাভী এর চারটি শব্দ উল্লেখ করে বলেন, এগুলো দিয়ে পরিমাণ বোঝানো হয়। কুরতুবী শব্দগুলো পেয়েছেন আস-সিহাহ অভিধানে। আমাদের আয়াতের অর্থ তিনি লেখেন দুটি আরবি ধনুকের পরিমাণ, আর এ অর্থে নাম নেন ইবন আব্বাস (রাঃ), আতা ও ফাররার।"
+          },
+          {
+            "en": "Others ask which part of the bow the word named. Al-Qurtubi says that the qab is what lies between the grip and the curved end, so that every bow has two. Some therefore took the phrase as turned around: the two qabs of one bow. Sa'id ibn al-Musayyib, he reports, gave each bow only one, its chest, where the strap is tied by which the owner carries it on his shoulder. Al-Kisa'i held that a single bow is meant, and a line of poetry is quoted for it that says two and means one. The measure shifts a little with each answer; the nearness stays.",
+            "bn": "কেউ কেউ আবার জানতে চান, শব্দটি ধনুকের কোন অংশের নাম। কুরতুবী বলেন, মুঠোয় ধরার জায়গা থেকে বাঁকানো মাথা পর্যন্ত অংশটুকু হলো কাব, তাই প্রতিটি ধনুকে কাব দুটি। এ কারণে কারও কারও মতে কথাটা উল্টে বলা হয়েছে, আসলে বোঝানো হয়েছে এক ধনুকের দুই কাব। সাঈদ ইবনুল মুসাইয়িব থেকে কুরতুবী আনেন, প্রতি ধনুকে কাব একটিই: তার বুক, যেখানে কাঁধে ঝোলানোর ফিতা বাঁধা হয়। কিসাঈর মতে এখানে একটি ধনুকই উদ্দেশ্য। এর পক্ষে কবিতার একটি চরণও আনা হয়েছে, যেখানে দুই বলে এক বোঝানো হয়েছে। একেক উত্তরে মাপ একটু বাড়ে বা কমে, কিন্তু কাছে থাকার কথাটা একই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Archer's Bow or a Forearm",
+          "bn": "তিরন্দাজের ধনুক, না হাতের মাপ"
+        },
+        "p": [
+          {
+            "en": "Is it the archer's bow at all? Al-Baghawi gives two answers. The first is that the qaws is what arrows are shot with, a view he gives from ad-Dahhak, Mujahid, 'Ikrimah and 'Ata', from Ibn 'Abbas (RA). Ibn Kathir reports from Mujahid and Qatadah the measure of two bows when they are stretched out. Mujahid is also quoted, by at-Tabari and al-Baghawi, with a shorter picture: where the string is from the bow. Ma'arif al-Qur'an explains qab in a like way, as the space between the curved handle and the string.",
+            "bn": "এটা কি আদৌ তির ছোড়ার ধনুক? বাগাভী দুটি উত্তর দেন। প্রথম উত্তরে কাওস মানে যা দিয়ে তির ছোড়া হয়। এ মত তিনি এনেছেন দাহহাক, মুজাহিদ, ইকরিমা ও আতার সূত্রে, ইবন আব্বাস (রাঃ) থেকে। ইবন কাসীর মুজাহিদ ও কাতাদা থেকে জানান, মাপটা টেনে মেলে ধরা দুই ধনুকের। মুজাহিদের আরেকটি কথা তাবারী ও বাগাভী দুজনেই এনেছেন, সেখানে ছবিটা আরও ছোট: ধনুক থেকে তার ছিলা যতটুকু দূরে। মাআরিফুল কুরআনও কাব শব্দের ব্যাখ্যা করে এর কাছাকাছি, ধনুকের বাঁকানো হাতল আর ছিলার মাঝের ফাঁকটুকু।"
+          },
+          {
+            "en": "The second answer is that the qaws here is the forearm, dhira', by which things are measured. At-Tabari reports from 'Abdullah that Jibril (AS) drew near until he was a forearm's length away, or two. Abu Razin said it outright: not this bow, but the measure of two forearms or nearer. Al-Baghawi names Ibn Mas'ud (RA), Sa'id ibn Jubayr and Shaqiq ibn Salamah. Al-Qurtubi calls it a usage of some people of the Hijaz and counts 'Ata' among those who held it, though he had also named him for the two Arab bows.",
+            "bn": "দ্বিতীয় উত্তরে কাওস মানে যিরা, কনুইয়ের নিচের হাত, যা দিয়ে জিনিস মাপা হয়। তাবারী আবদুল্লাহ থেকে বর্ণনা করেন, জিবরাঈল (আঃ) কাছে এলেন, শেষে দূরত্ব রইল এক হাত কিংবা দুই হাত। আবু রাযীন কথাটা সোজাসুজি বলেন: এ ধনুক সেই ধনুক নয়, বরং দুই হাতের পরিমাণ বা তারও কম। বাগাভী এ মতে নাম নেন ইবন মাসউদ (রাঃ), সাঈদ ইবন জুবাইর ও শাকীক ইবন সালামার। কুরতুবী বলেন, হিজাজের কিছু লোক শব্দটি এ অর্থে ব্যবহার করত। এ মতের লোকদের মধ্যে তিনি আতাকেও ধরেছেন, অথচ দুই আরবি ধনুকের মতেও তাঁর নাম নিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bow's Space in Paradise",
+          "bn": "জান্নাতে এক ধনুক জায়গা"
+        },
+        "p": [
+          {
+            "en": "None of these commentaries brings a hadith that explains the two bows themselves. But on the word qab al-Qurtubi recalls a general one from the Sahih, through Abu Hurayrah (RA). Al-Bukhari (2793) has it in these words: The Prophet (ﷺ) said, \"A place in Paradise as small as a bow is better than all that on which the sun rises and sets (i.e. all the world).\" He also said, \"A single endeavor in Allah's Cause in the afternoon or in the forenoon is better than all that on which the sun rises and sets.\" The words in brackets are the translator's.",
+            "bn": "দুই ধনুকের মাপটা বুঝিয়ে দেয়, এমন কোনো হাদিস এ তাফসীরগুলোতে নেই। তবে কাব শব্দটির আলোচনায় কুরতুবী সহীহ থেকে আবু হুরাইরা (রাঃ)-এর সূত্রে একটি সাধারণ হাদিস মনে করিয়ে দেন। বুখারীতে (২৭৯৩) তার ভাষ্য এমন, নবী ﷺ বলেছেন: \"জান্নাতে এক ধনুক পরিমাণ জায়গা সেই সবকিছুর চেয়ে উত্তম, যার উপর সূর্য ওঠে ও ডোবে।\" তিনি আরও বলেছেন: \"আল্লাহর পথে এক সকাল বা এক বিকালের পথচলা সেই সবকিছুর চেয়ে উত্তম, যার উপর সূর্য ওঠে ও ডোবে।\" প্রকাশিত ইংরেজি অনুবাদে বন্ধনীর ভেতরে যে ব্যাখ্যা আছে, তা অনুবাদকের।"
+          },
+          {
+            "en": "Where the English says a place as small as a bow, the Arabic says qab qaws, the very pair of words in our verse, with one bow there and two here. The hadith does not mention the verse, and it speaks of Paradise, not of this meeting. It only lets us hear the phrase at work. Al-Qurtubi adds why a bow is chosen for such a comparison: bows do not differ in their qab. It is a small, steady measure, and the hadith sets even that much of Paradise above everything under the sun.",
+            "bn": "ইংরেজিতে যেখানে এক ধনুকের মতো ছোট জায়গা, আরবিতে সেখানে আছে 'কাবু কাওস'। আমাদের আয়াতেরই সেই জোড়া শব্দ, কেবল ওখানে ধনুক একটি, এখানে দুটি। হাদিসটি এ আয়াতের কথা তোলে না। তার বিষয় জান্নাত, এই সাক্ষাৎ নয়। শব্দ দুটি মানুষের মুখে কীভাবে চলত, আমরা শুধু সেটুকু শুনতে পাই। উপমায় ধনুক কেন বেছে নেওয়া হলো, কুরতুবী তাও বলেন: কাবের মাপে এক ধনুক আরেক ধনুক থেকে আলাদা হয় না। মাপটা ছোট আর স্থির। জান্নাতের ওইটুকু জায়গাকেই হাদিস দুনিয়ার সবকিছুর উপরে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Two Allies Joined Bows",
+          "bn": "দুই মিত্র যখন ধনুক মেলাত"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi traces the picture back to a custom. When two allies among the Arabs wished to seal a pact of sincerity, they went out with their bows and placed them together, meaning by this that they now supported each other, each one defending his companion. Ma'arif al-Qur'an tells it with more detail: each turned the wood of his bow towards himself and the string towards the other, and when the strings met, this was taken as a declaration of closeness and affection.",
+            "bn": "বাগাভী ছবিটার শিকড় খুঁজে পান আরবদের এক রীতিতে। দুই মিত্র যখন আন্তরিকতার চুক্তি পাকা করতে চাইত, তারা নিজের নিজের ধনুক নিয়ে বেরিয়ে এসে দুটোকে একসঙ্গে মিলিয়ে ধরত। বোঝাত, এখন থেকে তারা একে অন্যের সহায়, একজন আরেকজনকে রক্ষা করবে। মাআরিফুল কুরআন আরেকটু খুলে বলে: প্রত্যেকে ধনুকের কাঠের দিকটা রাখত নিজের দিকে, ছিলার দিকটা অন্যজনের দিকে। দুই ছিলা যখন মিলে যেত, সেটাকে ধরা হতো ঘনিষ্ঠতা আর ভালোবাসার ঘোষণা।"
+          },
+          {
+            "en": "Neither book names a source for the custom, and the other commentaries read here do not mention it, so it is passed on as their explanation and no more. If it does lie behind the words, the phrase measures more than space: two people at that distance had given each other their word. Al-Baghawi says that Mujahid's picture of the string and the bow points to emphasis on the nearness, and Ma'arif hears in or nearer a closeness out of the ordinary. A thing made for fighting becomes, in this telling, a sign of trust.",
+            "bn": "রীতিটির কোনো সূত্র দুই কিতাবের কেউই জানায় না, এখানে পড়া অন্য তাফসীরগুলোতেও এর উল্লেখ নেই। তাই কথাটা তাদের ব্যাখ্যা হিসেবেই রাখা হলো, এর বেশি কিছু নয়। শব্দ দুটির পেছনে সত্যিই এ রীতি থাকলে মাপটা কেবল জায়গার থাকে না। ওই দূরত্বে দাঁড়ানো দুজন মানুষ একে অন্যকে কথা দিয়েছে। মুজাহিদের ধনুক আর ছিলার ছবি নিয়ে বাগাভী বলেন, এতে কাছে থাকার কথাটায় জোর পড়ে। মাআরিফ 'কিংবা আরও কাছে' কথাটিতে শোনে এমন এক ঘনিষ্ঠতা, যা সাধারণ নয়। লড়াইয়ের জন্য বানানো জিনিস এ বর্ণনায় হয়ে ওঠে বিশ্বাসের চিহ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Nearer Still",
+          "bn": "কিংবা আরও কাছে"
+        },
+        "p": [
+          {
+            "en": "Aw adna: or nearer. Is the verse hesitating between two figures? Ibn Kathir says no. This form of speech, he explains, affirms what is being told and denies anything beyond it; doubt and wavering are impossible here. So the distance was no more than two bows. He compares the hearts like stones or harder in 2:74, the fear of people in 4:77, and the hundred thousand or more of 37:147. The reflections on 2:200 and 37:147 look at this kind of or more closely, so only its sense here is given.",
+            "bn": "আও আদনা: কিংবা আরও কাছে। আয়াত কি দুই মাপের মধ্যে দোটানায় আছে? ইবন কাসীর বলেন, না। তাঁর ব্যাখ্যায়, এভাবে বললে যা জানানো হচ্ছে তা সাব্যস্ত হয়, আর তার অতিরিক্তটা নাকচ হয়। সন্দেহ বা দ্বিধার কোনো জায়গা এখানে নেই। অর্থাৎ দূরত্ব দুই ধনুকের বেশি ছিল না। তিনি তুলনা দেন ২:৭৪ আয়াতের পাথরের মতো বা আরও শক্ত অন্তরের, ৪:৭৭ আয়াতের মানুষকে ভয়ের, আর ৩৭:১৪৭ আয়াতের এক লাখ বা তার বেশি মানুষের। এ ধরনের 'কিংবা' নিয়ে বিস্তারিত আছে ২:২০০ ও ৩৭:১৪৭ আয়াতের আলোচনায়, তাই এখানে শুধু এর অর্থটুকু বলা হলো।"
+          },
+          {
+            "en": "Al-Qurtubi passes on other routes. In one, the or belongs to the listeners: two bows or nearer, by your own reckoning, and 37:147 is again the parallel. In two more, each given with it was said, aw means and, or it means rather: rather nearer. Al-Baghawi takes that last sense in his own gloss. At-Tabari and as-Sa'di simply explain the words as closer than that. However the particle is read, the verse ends on adna, nearer. It names a very short distance and then moves inside it.",
+            "bn": "কুরতুবী আরও কয়েকটি পথ জানান। একটিতে 'কিংবা' কথাটা শ্রোতাদের হিসাবে: তোমাদের আন্দাজে দুই ধনুক বা তার কম। এখানেও নজির ৩৭:১৪৭। আরও দুটি মত তিনি আনেন 'বলা হয়েছে' বলে। একটিতে 'আও' মানে 'এবং', অন্যটিতে 'বরং': বরং আরও কাছে। বাগাভী নিজের ব্যাখ্যায় এই শেষ অর্থটিই নেন। তাবারী ও সা'দী সোজা ভাষায় বলেন, তার চেয়েও কাছে। অব্যয়টি যেভাবেই পড়া হোক, আয়াত শেষ হয় 'আদনা' শব্দে, আরও কাছে। খুব ছোট একটা দূরত্বের নাম নিয়ে আয়াত তারও ভেতরে ঢুকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stood That Near",
+          "bn": "এত কাছে ছিলেন কে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out three answers. The first is his own: Jibril was at that distance from Muhammad ﷺ. Ibn Kathir says the same and names 'A'ishah, Ibn Mas'ud, Abu Dharr and Abu Hurayrah (RA) for it. Al-Baghawi explains it as Jibril coming down to him after rising on the horizon, and names Ibn 'Abbas (RA), al-Hasan and Qatadah. The Muyassar words the verse this way, and as-Sa'di and Ma'arif al-Qur'an also have Jibril in view.",
+            "bn": "তাবারী তিনটি উত্তর সাজিয়ে দেন। প্রথমটি তাঁর নিজের: মুহাম্মাদ ﷺ থেকে ওই দূরত্বে ছিলেন জিবরাঈল। ইবন কাসীরও তা-ই বলেন, আর এ মতে নাম নেন আয়েশা, ইবন মাসউদ, আবু যার ও আবু হুরাইরা (রাঃ)-এর। বাগাভীর ব্যাখ্যায়, দিগন্তে স্থির হওয়ার পর জিবরাঈল তাঁর কাছে নেমে এলেন। তিনি নাম নেন ইবন আব্বাস (রাঃ), হাসান ও কাতাদার। মুয়াসসার আয়াতের অর্থ এভাবেই লেখে, সা'দী ও মাআরিফুল কুরআনের কথাতেও জিবরাঈলই উদ্দেশ্য।"
+          },
+          {
+            "en": "Two early questions stand behind this answer. Al-Bukhari (3235) records that Masruq put 53:8 and 53:9 to 'A'ishah and that she told him it was Jibril; the same exchange, in Muslim's wording, is quoted in the reflection on 53:7. Zirr ibn Hubaysh was asked about 53:9 and 53:10, and he answered with what 'Abdullah ibn Mas'ud had told them, that Jibril had been seen. That report, also in al-Bukhari (4857), is quoted in the reflection on 53:10.",
+            "bn": "এ উত্তরের পেছনে আছে শুরুর যুগের দুটি প্রশ্ন। বুখারীতে (৩২৩৫) আছে, মাসরূক আয়েশা (রাঃ)-এর সামনে ৫৩:৮ ও ৫৩:৯ আয়াত তুলে ধরেছিলেন, আর তিনি জানিয়েছিলেন, ইনি জিবরাঈল। একই কথোপকথন মুসলিমের ভাষ্যে উদ্ধৃত হয়েছে ৫৩:৭ আয়াতের আলোচনায়। যির ইবন হুবাইশকেও জিজ্ঞেস করা হয়েছিল ৫৩:৯ ও ৫৩:১০ আয়াত নিয়ে। তিনি জবাব দেন আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর কাছে শোনা কথা দিয়ে: জিবরাঈলকে দেখা গিয়েছিল। সেই বর্ণনাও বুখারীর (৪৮৫৭), উদ্ধৃত হয়েছে ৫৩:১০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The second answer in at-Tabari is Mujahid's: the nearness was between Jibril and his Lord. The third is that it was between Muhammad ﷺ and his Lord. Al-Baghawi has this last view in two forms: that the Lord drew near, which he also relates from Ibn 'Abbas, and, from ad-Dahhak, that Muhammad ﷺ drew near to his Lord and went down in prostration. Al-Qurtubi opens with both possibilities, from his Lord or from Jibril. Ibn 'Abbas is thus named on two sides. This article reports the three answers and chooses none.",
+            "bn": "তাবারীর দ্বিতীয় উত্তর মুজাহিদের: এ নৈকট্য ছিল জিবরাঈল ও তাঁর রবের মধ্যে। তৃতীয় উত্তরে তা মুহাম্মাদ ﷺ ও তাঁর রবের মধ্যে। শেষ মতটি বাগাভীর কাছে আছে দুই রূপে। একটিতে রব কাছে এলেন, এ কথা তিনি ইবন আব্বাস থেকেও আনেন। অন্যটি দাহহাকের: মুহাম্মাদ ﷺ তাঁর রবের কাছে এলেন এবং সিজদায় নত হলেন। কুরতুবী শুরুতেই দুটি সম্ভাবনা রাখেন, তাঁর রব থেকে অথবা জিবরাঈল থেকে। ইবন আব্বাসের নাম তাই দুই দিকেই আছে। এ লেখা তিনটি উত্তরই জানাল, কোনোটিকে বেছে নিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearness Is Not a Map",
+          "bn": "নৈকট্য কোনো মানচিত্র নয়"
+        },
+        "p": [
+          {
+            "en": "One narration stands close to the third answer. In al-Bukhari (7517) the long account of the night journey from Anas (RA) has words much like 53:8 and 53:9, said of the Lord of Might, and al-Baghawi brings them here. Ibn Kathir notes that many people have discussed that wording, and says that, if it is sound, it refers to another time and another event and does not explain this verse. In his view our verse tells of a nearness on earth, not of the night of the Lote Tree. The wording is not quoted here, and nothing is built on it.",
+            "bn": "তৃতীয় উত্তরের কাছাকাছি একটি বর্ণনা আছে। বুখারীতে (৭৫১৭) আনাস (রাঃ) থেকে রাতের সফরের দীর্ঘ বিবরণে ৫৩:৮ ও ৫৩:৯ আয়াতের মতো কিছু কথা এসেছে মহাপরাক্রমশালী রব সম্পর্কে, আর বাগাভী এখানে তা উল্লেখ করেন। ইবন কাসীর জানান, কথাগুলো নিয়ে অনেকে আলোচনা করেছেন। তিনি বলেন, বর্ণনাটি সহীহ হলে তা অন্য সময়ের, অন্য ঘটনার কথা, এ আয়াতের ব্যাখ্যা নয়। তাঁর মতে আমাদের আয়াতের নৈকট্য ছিল জমিনে, সিদরাতুল মুনতাহার সেই রাতে নয়। বর্ণনার ভাষ্য এখানে উদ্ধৃত হলো না, এর উপর কোনো কথাও দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "For those who do refer the nearness to Allah, al-Qurtubi quotes a caution from al-Qadi 'Iyad. Nearness to Allah or from Him, he says, is not nearness of place or closeness of extent. The Prophet's drawing near ﷺ shows the greatness of his standing and the honour of his rank, and from Allah towards him it is kindness, comfort and generosity. That is his explanation, given under his name. A reader of any view can keep the restraint in it: the verse gives us a measure in words, and no scene to draw.",
+            "bn": "যাঁরা এ নৈকট্যকে আল্লাহর সঙ্গে সম্পর্কিত করেন, তাঁদের জন্য কুরতুবী কাযী ইয়াযের একটি সতর্কবাণী তুলে দেন। তিনি বলেন, আল্লাহর কাছে যাওয়া বা আল্লাহর পক্ষ থেকে কাছে আসা মানে জায়গার নৈকট্য নয়, দূরত্বের মাপও নয়। নবী ﷺ-এর কাছে যাওয়া প্রকাশ করে তাঁর মর্যাদার উচ্চতা আর সম্মান। আর আল্লাহর পক্ষ থেকে তা তাঁর প্রতি অনুগ্রহ, সান্ত্বনা ও দান। এ ব্যাখ্যা তাঁর, তাঁর নামেই রাখা হলো। তবে এর ভেতরের সংযমটুকু যেকোনো মতের পাঠক ধরে রাখতে পারেন। আয়াত আমাদের কথায় একটা মাপ দিয়েছে, আঁকার জন্য কোনো দৃশ্য দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Distance Is Told",
+          "bn": "দূরত্বটা কেন জানানো হলো"
+        },
+        "p": [
+          {
+            "en": "Why tell us how near he was? As-Sa'di says it shows how completely direct the Prophet's ﷺ receiving of the message was, with no intermediary between him and Jibril. Ma'arif al-Qur'an says the closeness is mentioned to confirm that the revelation is truly from Allah and that he heard it accurately in every detail. It also removes, it says, any suspicion that he had not recognised Jibril or that a devil might have interfered. The surah had already said that he does not speak from his own inclination (53:3).",
+            "bn": "কতটা কাছে ছিলেন, তা আমাদের জানানো হলো কেন? সা'দী বলেন, এতে বোঝা যায় নবী ﷺ রিসালাত গ্রহণ করেছেন পুরোপুরি সরাসরি, তাঁর আর জিবরাঈলের মাঝে কোনো মাধ্যম ছিল না। মাআরিফুল কুরআন বলে, এ ঘনিষ্ঠতার কথা আনা হয়েছে এটা নিশ্চিত করতে যে ওয়াহী সত্যিই আল্লাহর কাছ থেকে এসেছে, আর তিনি তার প্রতিটি খুঁটিনাটি নির্ভুল শুনেছেন। জিবরাঈলকে তিনি চিনতে পারেননি, কিংবা মাঝখানে শয়তান ঢুকে পড়েছে, এমন সন্দেহও এতে দূর হয়। সূরা আগেই বলে দিয়েছে, তিনি নিজের খেয়ালখুশি থেকে কথা বলেন না (৫৩:৩)।"
+          },
+          {
+            "en": "We stand a long way from that meeting. Yet the Qur'an he received is in our homes, and it can still be kept at a distance: on a high shelf, quoted by other people, known in pieces. Or it can be brought near. Read one page slowly. Look up one verse instead of guessing at it. Ask about one doubtful saying before sharing it. Much of what goes wrong when we pass things on begins with having heard them from too far away.",
+            "bn": "সেই সাক্ষাৎ থেকে আমরা অনেক দূরে। তবু যে কুরআন তিনি পেয়েছিলেন, তা আমাদের ঘরেই আছে। ঘরে থেকেও তা দূরের হয়ে থাকতে পারে: উঁচু তাকে তোলা, অন্যের মুখে শোনা, টুকরো টুকরো জানা। আবার তাকে কাছেও আনা যায়। এক পৃষ্ঠা ধীরে পড়ুন। একটা আয়াতের অর্থ আন্দাজ না করে খুলে দেখুন। সন্দেহ হয় এমন একটা কথা ছড়ানোর আগে কাউকে জিজ্ঞেস করুন। কথা পৌঁছাতে গিয়ে আমরা যত ভুল করি, তার অনেকটাই শুরু হয় বেশি দূর থেকে শোনার কারণে।"
+          },
+          {
+            "en": "The two allies in al-Baghawi's picture leave a question as well. Whom have I promised to stand beside, and how near have I stayed? A short supplication, composed for this article and not a transmitted du'a: O Allah, You brought Your word to Your Prophet ﷺ from close by, without error or confusion. Bring it near to my heart, keep me from repeating what I have only half heard, and make me faithful to those I have promised to stand by.",
+            "bn": "বাগাভীর ছবির সেই দুই মিত্রও একটা প্রশ্ন রেখে যায়। কার পাশে থাকার কথা আমি দিয়েছি, আর কতটা কাছে থেকেছি? ছোট একটি দোয়া, এ লেখার জন্য রচিত, বর্ণিত কোনো দোয়া নয়: হে আল্লাহ, আপনি আপনার বাণী আপনার নবী ﷺ-এর কাছে পৌঁছে দিয়েছেন একেবারে কাছ থেকে, কোনো ভুল বা বিভ্রান্তি ছাড়া। সেই বাণী আমার অন্তরের কাছে এনে দিন। আধো শোনা কথা বলে বেড়ানো থেকে আমাকে বাঁচান। আর যাদের পাশে থাকার কথা দিয়েছি, তাদের প্রতি আমাকে বিশ্বস্ত রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "53:10": {
     "sections": [
       {

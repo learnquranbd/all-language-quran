@@ -74043,6 +74043,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Bring Allah your ordinary needs and notice the blessing He gives first. When your mind reaches for a picture of Him, put it down and say subhan Allah.",
     "lessonBn": "রোজকার প্রয়োজন নিয়েই আল্লাহর দিকে আসুন, আর তিনি আগে যে বরকত দেন তা খেয়াল করুন। মন তাঁর কোনো ছবি আঁকতে চাইলে তা সরিয়ে রেখে বলুন সুবহানাল্লাহ।"
+  },
+  "53:9": {
+    "reflectionEn": "Two bow lengths, or nearer. The surah has been bringing someone closer verse by verse, and here it tells us how close. Many scholars understand the angel Jibril (AS), come down from the horizon to the Prophet ﷺ. The measure is a small and homely one, a thing people held in their hands, and then the verse moves inside even that: or nearer. Revelation did not reach him as a rumour from far away. I live a long way from that meeting, yet the words he brought are within reach of my hand. Do I come near them, or do I know them mostly from what others say about them? And when I repeat something about my religion, how close did I stand to where it came from?",
+    "reflectionBn": "দুই ধনুকের ব্যবধান, কিংবা তার চেয়েও কাছে। সূরাটি আয়াতের পর আয়াতে কাউকে কাছে নিয়ে আসছিল, এখানে এসে জানিয়ে দিল কতটা কাছে। অনেক আলেম বুঝেছেন, ইনি ফেরেশতা জিবরাঈল (আঃ), দিগন্ত থেকে নবী ﷺ-এর কাছে নেমে এসেছেন। মাপটা ছোট আর চেনা, মানুষের হাতে ধরা জিনিস দিয়ে নেওয়া। তারপর আয়াত সেই মাপেরও ভেতরে ঢুকে যায়: কিংবা আরও কাছে। ওয়াহী তাঁর কাছে দূর থেকে ভেসে আসা গুজবের মতো পৌঁছেনি। সেই সাক্ষাৎ থেকে আমি বহু দূরে। তবু তিনি যে বাণী এনেছেন, তা আমার হাতের নাগালেই আছে। আমি কি তার কাছে যাই, নাকি তাকে চিনি কেবল অন্যের মুখে শুনে? আর দ্বীনের কোনো কথা যখন বলি, কথাটা যেখান থেকে এসেছে তার কতটা কাছে আমি দাঁড়িয়েছিলাম?",
+    "pointsEn": [
+      "How much of what I know of the Qur'an comes from opening it myself, and how much from hearing others talk about it?",
+      "Which saying did I pass on lately without standing anywhere near its source?",
+      "Is there a verse I have recited for years and never once stopped to understand?",
+      "When a text about the unseen is brief, can I leave it brief, or do I start drawing pictures in my mind?",
+      "Whom have I promised to stand beside, and how near have I really stayed?"
+    ],
+    "pointsBn": [
+      "কুরআনের যতটুকু আমি জানি, তার কতটা নিজে খুলে পড়ে জেনেছি, আর কতটা অন্যের আলোচনা শুনে?",
+      "সম্প্রতি কোন কথাটা আমি ছড়িয়েছি, অথচ তার উৎসের ধারেকাছেও যাইনি?",
+      "এমন কোনো আয়াত কি আছে, যা বছরের পর বছর তিলাওয়াত করছি, কিন্তু একবারও থেমে বোঝার চেষ্টা করিনি?",
+      "গায়েবের কথা যেখানে সংক্ষেপে বলা হয়েছে, আমি কি তা সংক্ষেপেই রাখতে পারি, নাকি মনে মনে ছবি আঁকতে বসে যাই?",
+      "কার পাশে থাকার কথা আমি দিয়েছি, আর সত্যি সত্যি কতটা কাছে থেকেছি?"
+    ],
+    "lessonEn": "The revelation was received from close by, not from hearsay; so come near to the Qur'an yourself, and do not repeat about it what you have only caught from a distance.",
+    "lessonBn": "ওয়াহী গ্রহণ করা হয়েছে একেবারে কাছ থেকে, লোকমুখে শুনে নয়। তাই আপনি নিজেও কুরআনের কাছে আসুন, আর দূর থেকে আধো শোনা কথা তার নামে বলে বেড়াবেন না।"
   }
 };
 
