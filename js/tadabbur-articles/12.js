@@ -315,6 +315,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:3": {
+    "sections": [
+      {
+        "h": {
+          "en": "We, Before Any Character Speaks",
+          "bn": "কোনো চরিত্রের আগে স্বয়ং আল্লাহ"
+        },
+        "p": [
+          {
+            "en": "Nahnu naqussu 'alayka ahsana l-qasas: We relate to you the best of stories. In 12:1 the surah named its Book, and in 12:2 its language. Now, in sixteen Arabic words, it names its speaker, its listener and its subject. The sentence has three parts: what is being done, We relate; how it is done, by Our revealing to you this Qur'an; and what came before it, though you were, before it, among the unaware. Yusuf (AS) does not speak until 12:4.",
+            "bn": "নাহনু নাকুসসু আলাইকা আহসানাল কাসাস: আমি তোমাকে শোনাচ্ছি সর্বোত্তম কাহিনি। ১২:১ আয়াতে সূরাটি তার কিতাবের কথা বলেছে, ১২:২ আয়াতে বলেছে তার ভাষার কথা। এবার ষোলোটি আরবি শব্দে জানা গেল কে বলছেন, কাকে বলছেন, কী বলছেন। বাক্যটির তিনটি ভাগ। প্রথমে কাজটি: আমি শোনাচ্ছি। তারপর কীভাবে: তোমার কাছে এই কুরআন ওয়াহী করে। সবশেষে আগের অবস্থা: যদিও এর আগে তুমি ছিলে অনবহিতদের একজন। ইউসুফ (আঃ)-এর মুখে কথা আসবে ১২:৪ আয়াতে।"
+          },
+          {
+            "en": "The pronoun nahnu stands first, before the verb, though the verb already carries its own we. Al-Qurtubi notes only the grammar, a subject and its predicate. The same three words, nahnu naqussu 'alayka, open 18:13, where Allah tells of the youths of the cave. In both places a long account is about to begin, and in both the listener first learns who is telling it. What follows is not offered as a tale that has passed from mouth to mouth.",
+            "bn": "নাহনু, অর্থাৎ আমি, এসেছে ক্রিয়ারও আগে। অথচ ক্রিয়ার ভেতরেই 'আমি' কথাটা আছে। কুরতুবী এখানে শুধু ব্যাকরণটুকু বলেন: একটি উদ্দেশ্য, আর তার বিধেয়। ঠিক এই তিনটি শব্দে, নাহনু নাকুসসু আলাইকা, শুরু হয়েছে ১৮:১৩ আয়াতও, যেখানে আল্লাহ গুহার যুবকদের কথা শোনান। দুই জায়গাতেই লম্বা এক ঘটনা শুরু হতে যাচ্ছে। দুই জায়গাতেই শ্রোতা আগে জেনে নেয়, শোনাচ্ছেন কে। এরপর যা আসছে, তা লোকমুখে ঘুরে বেড়ানো গল্প নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Footprints Inside the Word Qasas",
+          "bn": "কাসাস শব্দে পায়ের ছাপ"
+        },
+        "p": [
+          {
+            "en": "What does it mean to relate? Al-Qurtubi goes back to the root: the origin of qasas is following a thing up, and he cites 28:11, where the mother of Musa (AS) tells his sister qussihi, follow his trail. So the qass, the storyteller, is one who follows the traces and then reports them. Al-Baghawi says the same and adds a condition: he brings the report 'ala wajhihi, as it really was. In this word a story is a trail followed faithfully to its end.",
+            "bn": "কাহিনি শোনানো মানে কী? কুরতুবী শব্দের মূলে ফিরে যান। কাসাসের আদি অর্থ কোনো কিছুর পিছু পিছু যাওয়া। প্রমাণ হিসেবে তিনি আনেন ২৮:১১, যেখানে মা মূসা (আঃ)-এর বোনকে বলেন কুসসীহি, ওর চিহ্ন ধরে যাও। কাস বা কাহিনিকার তাই সেই লোক, যে চিহ্ন ধরে এগোয়, তারপর খবর দেয়। বাগাভীও একই কথা বলেন, সঙ্গে জুড়ে দেন একটি শর্ত: সে খবরটা আনে আলা ওয়াজহিহি, ঠিক যেমন ছিল তেমন। এ শব্দে কাহিনি মানে এমন এক পথরেখা, যা বিশ্বস্তভাবে শেষ পর্যন্ত অনুসরণ করা হয়েছে।"
+          },
+          {
+            "en": "That makes the word a strict one. A teller who decorates has stepped off the trail. Elsewhere the Qur'an calls its account of 'Isa (AS) al-qasas al-haqq, the true account (3:62), and 12:111 closes this surah by saying it was never a tale invented. When as-Sa'di lists why these stories are the best, truthfulness comes first. The same root returns two verses later, in 12:5, when a father asks his son not to relate a dream: a true thing, and still not for every ear.",
+            "bn": "শব্দটি তাই বেশ কড়া। যে বর্ণনাকারী রং চড়ায়, সে পথরেখা ছেড়ে সরে গেছে। অন্যত্র কুরআন ঈসা (আঃ)-এর বিবরণকে বলে আল-কাসাসুল হাক্ক, সত্য কাহিনি (৩:৬২)। আর ১২:১১১ আয়াত এ সূরা শেষ করে এই বলে যে, এটি কোনো বানানো কথা নয়। এ কাহিনিগুলো কেন সর্বোত্তম, সা'দী যখন তার কারণ গোনেন, সবার আগে রাখেন সত্যতাকে। দুই আয়াত পরে ১২:৫-এ একই ধাতু ফিরে আসে। বাবা ছেলেকে বলেন স্বপ্নটা না শোনাতে। কথাটা সত্য, তবু সব কানের জন্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is the Beauty in the Telling?",
+          "bn": "সৌন্দর্য কি বলার ভঙ্গিতে?"
+        },
+        "p": [
+          {
+            "en": "Ahsana l-qasas can be heard in two ways, and al-Qurtubi gives both. In the first, qasas is a verbal noun, and the sense is: We relate to you with the best relating. Beauty then belongs to the telling, he says, not to the tale, as people call a man hasan al-iqtisas, good at setting out an account. In the second, opened with it is said, qasas means the thing told, and the sense is: We inform you of the best of reports.",
+            "bn": "আহসানাল কাসাস দুভাবে শোনা যায়, কুরতুবী দুটিই বলেন। প্রথম মতে কাসাস মানে শোনানোর কাজ। অর্থ দাঁড়ায়: আমি তোমাকে শোনাচ্ছি সবচেয়ে সুন্দর করে। তাঁর কথায়, সৌন্দর্যটা তখন বলার, ঘটনার নয়। যেমন লোকে কাউকে বলে হাসানুল ইকতিসাস, মানে সে গুছিয়ে সুন্দর করে বলতে পারে। দ্বিতীয় মতটি তিনি আনেন 'বলা হয়' বলে। সে মতে কাসাস মানে যা শোনানো হয়, সেই ঘটনা। তখন অর্থ: আমি তোমাকে জানাচ্ছি সবচেয়ে সুন্দর খবর।"
+          },
+          {
+            "en": "Al-Baghawi's first explanation sits with the telling: We make clear to you the news of earlier nations and past ages with the best making-clear, ahsan al-bayan. As-Sa'di finds the excellence in several places at once. These are the best of stories, he says, for their truthfulness, the ease of their wording and the splendour of their meanings. The first is about the facts, the second about the language, the third about what a listener carries away. His list leaves room for both of al-Qurtubi's readings.",
+            "bn": "বাগাভীর প্রথম ব্যাখ্যাটি বলার দিকেই যায়: আগের জাতি আর পেছনের যুগের খবর আমি তোমার কাছে স্পষ্ট করি সবচেয়ে সুন্দর স্পষ্টতায়, আহসানাল বায়ান। সা'দী সৌন্দর্য খুঁজে পান একসঙ্গে কয়েক জায়গায়। তাঁর মতে এগুলো সর্বোত্তম কাহিনি, কারণ এগুলো সত্য, এর ভাষা সাবলীল, আর অর্থ উজ্জ্বল। প্রথমটি ঘটনা নিয়ে, দ্বিতীয়টি ভাষা নিয়ে, তৃতীয়টি শ্রোতা যা সঙ্গে নিয়ে যায় তা নিয়ে। কুরতুবীর দুই পাঠেরই জায়গা তাঁর এই তালিকায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Story, or Only Yusuf's",
+          "bn": "সব কাহিনি, নাকি শুধু ইউসুফের"
+        },
+        "p": [
+          {
+            "en": "How much does the phrase cover? At-Tabari takes it widely. By revealing this Qur'an, he explains, We tell you in it of past reports, the news of earlier nations and the Books We sent down in ages gone by. He supports this with Qatada, who reads the best of stories as coming from the past Books and from Allah's dealings with the nations of old. As-Sa'di is as wide: these are the best stories without exception, and no book holds any like those of this Qur'an.",
+            "bn": "কথাটার পরিধি কতটুকু? তাবারী একে বড় করে ধরেন। তাঁর ব্যাখ্যায়, এই কুরআন ওয়াহী করে আমি তোমাকে জানাই অতীতের খবর, আগের জাতিগুলোর সংবাদ, আর পেছনের যুগে যেসব কিতাব নাযিল করেছি তার কথা। এর পক্ষে তিনি আনেন কাতাদাকে। কাতাদার মতে সর্বোত্তম কাহিনি মানে আগের কিতাবগুলোর কথা, আর জাতিগুলোর সঙ্গে আল্লাহর অতীত আচরণের কথা। সা'দীর পরিধিও ততটাই বড়: কোনো ব্যতিক্রম ছাড়াই এগুলো সর্বোত্তম কাহিনি। এই কুরআনের কাহিনির মতো কাহিনি আর কোনো কিতাবে নেই।"
+          },
+          {
+            "en": "The narrower view is that the phrase means this surah's story in particular. Al-Baghawi records it second, with it is said, and al-Qurtubi builds a whole question on it: why was this surah, among all the accounts, called the best of stories? As-Sa'di's wording shows how the two can meet. Having praised all the Qur'an's stories, he writes, Allah then mentioned the story of Yusuf, his father and his brothers, wondrous and beautiful. This reflection leaves both readings standing.",
+            "bn": "ছোট পরিধির মতটি হলো, কথাটা বিশেষভাবে এই সূরার কাহিনি নিয়ে। বাগাভী এটি আনেন দ্বিতীয় স্থানে, 'বলা হয়' বলে। কুরতুবী এর উপর দাঁড় করান গোটা একটি প্রশ্ন: এত কাহিনির মধ্যে এ সূরাকেই কেন সর্বোত্তম কাহিনি বলা হলো? দুই মত কোথায় মিলতে পারে, সা'দীর কথায় তার আভাস আছে। তিনি লেখেন, কুরআনের সব কাহিনির প্রশংসা করার পর আল্লাহ শোনালেন ইউসুফ, তাঁর বাবা আর ভাইদের কাহিনি, যা বিস্ময়কর ও সুন্দর। এ লেখা দুটি মতকেই পাশাপাশি রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Six Answers Al-Qurtubi Collected",
+          "bn": "কুরতুবীর জমানো ছয়টি উত্তর"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gathers six answers to that question and chooses none. The first: no story in the Qur'an holds as many lessons and wisdoms as this, and he points to 12:111, in their stories there is a lesson for people of understanding. The second looks at character: how well Yusuf (AS) passed over what his brothers did, his patience under their harm, and his generosity in pardoning them when they met, until he said, no blame is upon you today (12:92).",
+            "bn": "ঐ প্রশ্নের ছয়টি উত্তর কুরতুবী জমা করেছেন, বেছে নেননি কোনোটি। প্রথম উত্তর: কুরআনের আর কোনো কাহিনিতে এত শিক্ষা আর এত হিকমত নেই। এখানে তিনি দেখান ১২:১১১ আয়াত, তাদের কাহিনিতে বুদ্ধিমানদের জন্য শিক্ষা আছে। দ্বিতীয় উত্তর চরিত্রের দিকে তাকায়। ভাইদের কাজ ইউসুফ (আঃ) কী সুন্দরভাবে এড়িয়ে গেলেন, তাদের দেওয়া কষ্টে কেমন সবর করলেন, আর দেখা হলে কত উদার হয়ে মাফ করলেন। শেষে বললেন, আজ তোমাদের উপর কোনো অভিযোগ নেই (১২:৯২)।"
+          },
+          {
+            "en": "The third answer is its breadth. The surah speaks of prophets and righteous people, angels and devils, kings and merchants, the learned and the ignorant, men and women; of Allah's oneness, the reading of dreams, government, living with others and managing a livelihood. Al-Baghawi gives a shorter list in the same spirit. Both lists also name the scheming of women in the story. That describes persons in one account and says nothing about women as such; the reflection on 12:28 takes this up.",
+            "bn": "তৃতীয় উত্তর এর বিস্তার। সূরাটিতে আছেন নবী আর নেককার মানুষ, ফেরেশতা আর শয়তান, রাজা আর ব্যবসায়ী, আলেম আর অজ্ঞ, পুরুষ আর নারী। আছে তাওহীদ, স্বপ্নের ব্যাখ্যা, রাষ্ট্র চালানো, মানুষের সঙ্গে মিলেমিশে থাকা আর জীবিকার হিসাব। বাগাভী একই সুরে ছোট একটি তালিকা দেন। দুই তালিকাতেই কাহিনির নারীদের চক্রান্তের কথাও আছে। সেটি একটি ঘটনার কয়েকজন মানুষের বর্ণনা, নারীজাতি নিয়ে কোনো রায় নয়। এ নিয়ে কথা আছে ১২:২৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Three shorter answers follow. The story tells of someone who loves and someone who is loved, and how each behaved. Or best here means most wondrous. Or, as some scholars of meanings said, it is best because everyone mentioned in it came to happiness in the end: Yusuf (AS), his father, his brothers, the wife of the 'Aziz. Al-Qurtubi adds the king, the cupbearer and the witness only as something that is said. The surah itself does not tell us how those three ended.",
+            "bn": "এরপর ছোট তিনটি উত্তর। এ কাহিনিতে আছে যে ভালোবাসে আর যাকে ভালোবাসা হয় তাদের কথা, আর কে কেমন আচরণ করল তার কথা। অথবা সর্বোত্তম মানে এখানে সবচেয়ে বিস্ময়কর। অথবা, অর্থবিদদের কেউ কেউ যেমন বলেছেন, এটি সর্বোত্তম কারণ এতে যাদের কথা এসেছে সবার শেষটা হয়েছে সুখের: ইউসুফ (আঃ), তাঁর বাবা, তাঁর ভাইয়েরা, আযীযের স্ত্রী। রাজা, পানীয় পরিবেশনকারী আর সাক্ষীর নাম কুরতুবী জুড়েছেন শুধু 'বলা হয়' বলে। এ তিনজনের শেষ কী হয়েছিল, সূরা নিজে তা জানায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told by Being Revealed",
+          "bn": "ওয়াহী করাটাই শোনানো"
+        },
+        "p": [
+          {
+            "en": "Bima awhayna ilayka hadha l-Qur'an: by Our revealing to you this Qur'an. At-Tabari, al-Baghawi, al-Qurtubi and the Muyassar all take ma with its verb as a single idea, Our revealing. Ibn Kathir says, because of Our revealing it to you. So the telling and the revealing are one act, and the Prophet ﷺ received this account in no other way. As-Sa'di turns to the contents instead: by what this Qur'an, which We revealed to you, contains.",
+            "bn": "বিমা আওহাইনা ইলাইকা হাযাল কুরআন: তোমার কাছে এই কুরআন ওয়াহী করার মাধ্যমে। তাবারী, বাগাভী, কুরতুবী আর মুয়াসসার সবাই মা শব্দটিকে ক্রিয়ার সঙ্গে মিলিয়ে এক অর্থে ধরেন: আমার ওয়াহী করা। ইবন কাসীর বলেন, তোমার কাছে এ কুরআন ওয়াহী করার কারণে। শোনানো আর ওয়াহী করা তাই একই কাজ। নবী ﷺ এ ঘটনা আর কোনো পথে পাননি। সা'দী তাকান ভেতরের জিনিসের দিকে: তোমার কাছে যে কুরআন ওয়াহী করেছি, তাতে যা আছে তা দিয়ে।"
+          },
+          {
+            "en": "As-Sa'di then adds what the clause means for the one addressed: by this Qur'an We favoured you above the rest of the prophets, and that is pure grace and kindness from Allah. Ibn Kathir hears praise of the Book as well. The verse, he says, contains praise of the Qur'an and shows that it is enough, without any other book. A surah about one family is thus introduced by way of the whole revelation it belongs to. The story is a gift inside a larger gift.",
+            "bn": "যাঁকে বলা হচ্ছে তাঁর জন্য কথাটার মানে কী, সা'দী এরপর তা বলেন। এই কুরআন দিয়ে আমি তোমাকে অন্য নবীদের উপর মর্যাদা দিয়েছি, আর এ নিছক আল্লাহর দয়া ও অনুগ্রহ। ইবন কাসীর এখানে কিতাবের প্রশংসাও শোনেন। তাঁর মতে আয়াতটিতে কুরআনের প্রশংসা আছে, আর আছে এ কথা যে কুরআনই যথেষ্ট, অন্য কোনো কিতাবের দরকার নেই। একটি পরিবারের কাহিনি তাই শুরু হচ্ছে গোটা ওয়াহীর পরিচয় দিয়ে। বড় এক উপহারের ভেতরে এ কাহিনি আরেক উপহার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unaware Means Not Yet Told",
+          "bn": "অনবহিত, কারণ তখনো জানানো হয়নি"
+        },
+        "p": [
+          {
+            "en": "Wa in kunta min qablihi la-mina l-ghafilin: and before it you were among the unaware. Every commentary read here explains this as not having been told. At-Tabari: you did not know it, nor anything of it. The Muyassar: you knew nothing of these reports. Al-Baghawi: unaware of this story, not knowing it. Al-Qurtubi: unaware of what We have made known to you. They differ over how much was unknown, one story or all the past. None of them voices a reproach.",
+            "bn": "ওয়া ইন কুনতা মিন কাবলিহি লামিনাল গাফিলীন: আর এর আগে তুমি ছিলে অনবহিতদের একজন। এখানে দেখা প্রতিটি তাফসীর এর অর্থ করে, তাঁকে তখনো জানানো হয়নি। তাবারী: তুমি তা জানতে না, তার কিছুই না। মুয়াসসার: এসব খবরের কিছুই তুমি জানতে না। বাগাভী: এ কাহিনি থেকে অনবহিত, তা জানতে না। কুরতুবী: আমি তোমাকে যা জানিয়েছি, তা থেকে অনবহিত। কতটুকু অজানা ছিল, একটি কাহিনি নাকি গোটা অতীত, তা নিয়ে তাঁদের কথা আলাদা। কিন্তু তিরস্কারের কথা কেউই বলেননি।"
+          },
+          {
+            "en": "As-Sa'di explains the clause with the words of 42:52: you did not know what the Book was, nor the faith, before Allah revealed to you, but We made it a light by which We guide whom We will. The reflection on 42:52 shows how the commentators understand that line, and that it does not mean he ﷺ lacked belief in Allah. Of the news of Nuh (AS), 11:49 says much the same: neither you nor your people knew it before this. He was one among many who had not yet been told.",
+            "bn": "সা'দী কথাটা বোঝান ৪২:৫২ আয়াতের শব্দ দিয়ে। আল্লাহ ওয়াহী করার আগে তুমি জানতে না কিতাব কী, ঈমান কী। কিন্তু আমি একে করেছি এক আলো, যা দিয়ে আমি যাকে চাই পথ দেখাই। তাফসীরকারেরা ঐ কথাকে কীভাবে বোঝেন, তা আছে ৪২:৫২ আয়াতের আলোচনায়। সেখানে এটাও আছে যে, এর মানে এই নয় যে আল্লাহর প্রতি তাঁর ﷺ ঈমান ছিল না। নূহ (আঃ)-এর খবর নিয়ে ১১:৪৯ প্রায় একই কথা বলে: এর আগে তুমিও জানতে না, তোমার কওমও না। যাদের তখনো জানানো হয়নি এমন অনেকের মধ্যে তিনিও ছিলেন একজন।"
+          },
+          {
+            "en": "The same phrase, mina l-ghafilin, comes in 7:205 as a warning: do not be among the heedless. There the matter is remembrance of Allah, which a person can neglect. Here it is news that had not yet arrived, and nobody neglects what has not reached him. Ma'arif al-Qur'an even finds honour in the clause. He was ummi, untaught in letters, with no knowledge of world history, and then he told this account; nothing explains that except revelation. The not knowing became part of the proof.",
+            "bn": "একই কথা, মিনাল গাফিলীন, ৭:২০৫ আয়াতে এসেছে সতর্কবাণী হয়ে: গাফিলদের একজন হয়ো না। সেখানে বিষয় আল্লাহর জিকির, মানুষ যাতে অবহেলা করতে পারে। এখানে বিষয় এমন খবর, যা তখনো এসে পৌঁছায়নি। যা পৌঁছায়নি, তাতে অবহেলার প্রশ্নই ওঠে না। মাআরিফুল কুরআন বরং এতে সম্মান খুঁজে পায়। তিনি ছিলেন উম্মী, কারও কাছে লেখাপড়া শেখেননি, পৃথিবীর ইতিহাসও জানতেন না। তারপর তিনিই এ ঘটনা শোনালেন। ওয়াহী ছাড়া এর আর কোনো ব্যাখ্যা নেই। না-জানাটাই হয়ে গেল প্রমাণের অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was There a Request First?",
+          "bn": "আগে কি কেউ শুনতে চেয়েছিল?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says it is mentioned that this verse came because the Companions asked the Prophet ﷺ to tell them stories. He relays this from Ibn 'Abbas and Sa'd (RA) and from 'Awn ibn 'Abdillah. The order of events is not fixed: in at-Tabari's wording of Sa'd's report the request for stories comes before 39:23, and in al-Baghawi's it comes after. Neither gives a grading, so nothing is built on them here. The reflections on 12:2 and 39:23 tell what they contain.",
+            "bn": "তাবারী জানান, বলা হয়ে থাকে যে সাহাবীরা নবী ﷺ-এর কাছে কাহিনি শুনতে চেয়েছিলেন, তাই এ আয়াত নাযিল হয়। তিনি এটি বর্ণনা করেন ইবন আব্বাস ও সা'দ (রাঃ) থেকে, আর আউন ইবন আবদুল্লাহ থেকে। ঘটনার ক্রম এক রকম নয়। সা'দের বর্ণনা তাবারীর ভাষ্যে বলে, কাহিনি শোনার আবদার ৩৯:২৩ আয়াতের আগে। বাগাভীর ভাষ্যে তা পরে। দুজনের কেউই কোনো মান জানাননি, তাই এর উপর এখানে কিছু দাঁড় করানো হলো না। বর্ণনাগুলোতে কী আছে, তা বলা হয়েছে ১২:২ ও ৩৯:২৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir also brings narrations here about 'Umar (RA) and writings taken from earlier scriptures, from Ahmad and others. He reports no collector's own grading for them, so only the topic is named. Ma'arif al-Qur'an connects the verse to some Jews of that time who had put a question to the Prophet ﷺ; 12:2 and 12:7 deal with that. None of this licenses anything against any living person or community. No commentary read here attaches a hadith with a sound grading to this verse.",
+            "bn": "ইবন কাসীর এখানে আহমাদ ও অন্যদের সূত্রে আরও কিছু বর্ণনা আনেন, উমর (রাঃ) আর আগের কিতাব থেকে নেওয়া লেখা নিয়ে। কোনো সংকলকের নিজের দেওয়া মান তিনি উল্লেখ করেননি। তাই শুধু বিষয়টুকু বলা হলো। মাআরিফুল কুরআন আয়াতটিকে জুড়ে দেয় সে সময়ের কিছু ইহুদির সঙ্গে, যারা নবী ﷺ-এর কাছে একটি প্রশ্ন রেখেছিল। সে কথা আছে ১২:২ ও ১২:৭ আয়াতের আলোচনায়। এর কিছুই আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে সহীহ মানের কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sitting Down to Be Told",
+          "bn": "শুনতে বসা"
+        },
+        "p": [
+          {
+            "en": "The verse is addressed to one man, and everyone who recites it now overhears it. It puts a reader in a good place to begin. If the best of creation could be told, you did not know this before, then a reader can open the surah without pretending to know it already. Al-Baghawi passes on a remark of Ibn 'Ata': no grieving person hears Surat Yusuf without finding rest in it. It is one man's observation, not a promise in the text, and many readers may recognise it.",
+            "bn": "আয়াতটি বলা হয়েছে একজন মানুষকে। আজ যে-ই তা পড়ে, সে পাশে বসে সেই কথা শোনে। শুরু করার জন্য এ ভালো জায়গা। সৃষ্টির সেরা মানুষটিকে যদি বলা যায়, তুমি আগে এটা জানতে না, তাহলে পাঠকও সব জানার ভান না করেই সূরাটা খুলতে পারে। বাগাভী ইবন আতার একটি কথা শোনান: দুঃখী কেউ সূরা ইউসুফ শুনলে তাতে আরাম না পেয়ে পারে না। এ একজন মানুষের অভিজ্ঞতার কথা, আয়াতের দেওয়া প্রতিশ্রুতি নয়। তবু অনেক পাঠকই হয়তো কথাটা নিজের সঙ্গে মেলাতে পারবেন।"
+          },
+          {
+            "en": "One way to act on it: read the surah once this week from 12:4 to 12:101 in a language you understand, at one sitting, as an account told to you. Add nothing to it, and note one line that seems to speak to your own life. This closing is a plain prayer, not a narration: O Allah, You told Your Messenger what he had not known, and through him You told us. Teach us what we do not know, and make us truthful when we tell others.",
+            "bn": "আমলের একটা উপায় হতে পারে এমন। এ সপ্তাহে একবার, এক বসায়, নিজের বোঝা ভাষায় ১২:৪ থেকে ১২:১০১ পর্যন্ত পড়ুন। পড়ুন এভাবে, যেন আপনাকেই শোনানো হচ্ছে। নিজে থেকে কিছু জুড়বেন না। যে কথাটা আপনার জীবনের সঙ্গে মেলে, তা টুকে রাখুন। শেষের এ কথাগুলো সাধারণ দোয়া, কোনো বর্ণনা নয়: হে আল্লাহ, আপনার রাসূল যা জানতেন না, আপনি তাঁকে তা শুনিয়েছেন, আর তাঁর মাধ্যমে শুনিয়েছেন আমাদের। আমরা যা জানি না তা আমাদের শেখান, আর অন্যকে বলার সময় আমাদের সত্যবাদী রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "12:4": {
     "sections": [
       {

@@ -72463,6 +72463,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Having people in your power is a test of you, not only of them. When you are free to hurt or to do good, remember who gave you the choice.",
     "lessonBn": "মানুষ আপনার হাতে এলে পরীক্ষা শুধু তাদের নয়, আপনারও। কষ্ট দেওয়া আর ভালো করা, দুটোরই সুযোগ যখন থাকে, তখন মনে রাখুন এ সুযোগ কে দিয়েছেন।"
+  },
+  "12:3": {
+    "reflectionEn": "Before Yusuf says a single word, Allah tells His Messenger who is speaking: We relate to you the best of stories. Then comes a quiet reminder that he had not known it before. There is no blame in that. The most honoured of people was told something new, and what he was told became a light for everyone after him. I often hide what I do not know. I nod, I guess, I fill the gap with something I half heard. This verse lets me put that down. It also asks what I do with a true story once it reaches me. Do I listen for what it is saying to me, or only for what happens next?",
+    "reflectionBn": "ইউসুফ (আঃ) তখনো একটি কথাও বলেননি। তার আগেই আল্লাহ তাঁর রাসূলকে জানিয়ে দেন, কথা বলছেন কে: আমি তোমাকে শোনাচ্ছি সর্বোত্তম কাহিনি। তারপর নরম করে মনে করিয়ে দেন, এর আগে এ কথা তাঁর জানা ছিল না। এতে কোনো দোষারোপ নেই। সবচেয়ে সম্মানিত মানুষটিকেও নতুন কিছু জানানো হলো। আর তাঁকে যা শোনানো হলো, পরের সবার জন্য তা আলো হয়ে রইল। আমি কিন্তু না-জানাটা প্রায়ই লুকাই। মাথা নাড়ি, আন্দাজ করি, আধশোনা কথা দিয়ে ফাঁক ভরি। এ আয়াত আমাকে সেই বোঝা নামিয়ে রাখতে দেয়। আরেকটা প্রশ্নও করে। সত্য কাহিনি যখন আমার কাছে পৌঁছায়, আমি কি শুনি তা আমাকে কী বলছে, নাকি শুধু জানতে চাই এরপর কী হলো?",
+    "pointsEn": [
+      "What do I not know about the Qur'an that I have been too embarrassed to ask anyone?",
+      "When I pass on a story, do I follow it back to where it came from, or do I tell it the way it sounds best?",
+      "Which story in the Qur'an have I heard so often that I no longer listen to it?",
+      "Which stories fill most of my evenings, and what do they leave behind in me?",
+      "When someone near me does not know something, do I tell them gently, or make them feel it?"
+    ],
+    "pointsBn": [
+      "কুরআনের কোন বিষয়টা আমি জানি না, অথচ লজ্জায় কাউকে জিজ্ঞেসও করিনি?",
+      "কোনো ঘটনা অন্যকে বলার সময় আমি কি তার উৎস পর্যন্ত খোঁজ নিই, নাকি যেভাবে শুনতে ভালো লাগে সেভাবেই বলি?",
+      "কুরআনের কোন কাহিনি এতবার শুনেছি যে এখন আর মন দিয়ে শুনি না?",
+      "আমার বেশিরভাগ সন্ধ্যা কোন গল্প নিয়ে কাটে, আর সেগুলো আমার ভেতরে কী রেখে যায়?",
+      "কাছের কেউ কিছু না জানলে আমি কি নরম করে জানিয়ে দিই, নাকি তাকে ছোট মনে করাই?"
+    ],
+    "lessonEn": "Receive the Qur'an's stories as Allah told them, true and meant for you. Not knowing is no shame; it is where being taught begins.",
+    "lessonBn": "কুরআনের কাহিনি গ্রহণ করুন আল্লাহ যেভাবে শুনিয়েছেন সেভাবেই: সত্য, আর আপনারই জন্য। না জানায় লজ্জা নেই, শেখার শুরু তো সেখান থেকেই।"
   }
 };
 
