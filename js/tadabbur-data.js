@@ -76621,6 +76621,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Leave the sins people can see and the ones only Allah sees, begin with your own heart, and leave other people's secrets alone.",
     "lessonBn": "মানুষ যে গুনাহ দেখে আর যে গুনাহ শুধু আল্লাহ দেখেন, দুটোই ছাড়ুন। শুরু করুন নিজের অন্তর থেকে, আর অন্যের গোপন বিষয় ঘাঁটতে যাবেন না।"
+  },
+  "13:10": {
+    "reflectionEn": "Four people stand in this short verse: one who whispers, one who speaks out, one tucked away in the dark, one walking in the sun. To us they are very different. We hear one and miss another; we see one and lose sight of the next. To Allah they are level, and none is further from His knowledge than the others. That can trouble me, because the person I am at night, with the door shut, is as plain to Him as the one people greet by day. It can also settle me. The prayer I could not say aloud was heard. The good that nobody noticed was seen. Would I be content to have my hidden hour and my open hour set side by side?",
+    "reflectionBn": "ছোট এই আয়াতে চারজন মানুষ। একজন ফিসফিস করে, একজন জোরে বলে। একজন অন্ধকারে আড়ালে, একজন রোদে হাঁটছে। আমাদের চোখে চারজন একেবারে আলাদা। কারও কথা কানে আসে, কারওটা আসে না। কাউকে দেখি, কাউকে হারিয়ে ফেলি। আল্লাহর কাছে চারজনই সমান, কেউ তাঁর জ্ঞান থেকে অন্যের চেয়ে দূরে নয়। এ কথায় বুক কাঁপতে পারে। দিনের বেলা মানুষ যাকে সালাম দেয়, সে তাঁর কাছে যত স্পষ্ট, রাতে দরজা বন্ধ করা আমিও ঠিক তত স্পষ্ট। আবার এ কথাতেই মন শান্ত হয়। যে দোয়া মুখ ফুটে বলতে পারিনি, তা শোনা হয়েছে। যে ভালো কাজ কারও চোখে পড়েনি, তা দেখা হয়েছে। আমার আড়ালের সময় আর প্রকাশ্য সময় পাশাপাশি রাখা হলে আমি কি খুশি থাকব?",
+    "pointsEn": [
+      "What do I do when the door is shut that I would not want placed beside what I do in front of people?",
+      "Which worry have I never managed to say aloud, and have I brought it to the One who already hears it?",
+      "When a good deed of mine goes unnoticed, is it enough for me that Allah saw it?",
+      "Do I guess at what other people do in private, when this knowledge belongs to Allah and not to me?",
+      "What one change would bring my nights and my days closer together this week?"
+    ],
+    "pointsBn": [
+      "দরজা বন্ধ হলে আমি এমন কী করি, যা মানুষের সামনে করা কাজের পাশে রাখতে চাইব না?",
+      "কোন দুশ্চিন্তার কথা আমি কখনো মুখ ফুটে বলতে পারিনি? যিনি তা আগে থেকেই শুনছেন, তাঁর কাছে কি তা নিয়ে গেছি?",
+      "আমার কোনো ভালো কাজ কারও চোখে না পড়লে, আল্লাহ দেখেছেন, এটুকুই কি আমার জন্য যথেষ্ট হয়?",
+      "আড়ালে অন্যেরা কী করে, আমি কি তা নিয়ে আন্দাজ করি? অথচ সে জ্ঞান তো আল্লাহর, আমার নয়।",
+      "কোন একটা বদল আনলে এ সপ্তাহে আমার রাত আর দিন একে অন্যের আরও কাছে আসবে?"
+    ],
+    "lessonEn": "Live so that your hidden hours and your open hours can stand side by side, and take comfort that your quietest word reaches Allah as fully as your loudest.",
+    "lessonBn": "এমনভাবে চলুন, যাতে আপনার আড়ালের সময় আর প্রকাশ্য সময় পাশাপাশি রাখা যায়। আর ভরসা রাখুন, আপনার সবচেয়ে আস্তে বলা কথাও আল্লাহ জোরে বলা কথার মতোই পুরোপুরি শোনেন।"
   }
 };
 

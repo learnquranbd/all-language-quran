@@ -1211,6 +1211,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "13:10": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four People in One Line",
+          "bn": "এক বাক্যে চারজন মানুষ"
+        },
+        "p": [
+          {
+            "en": "After 13:8 and 13:9 have spoken of what every womb carries and of all that is unseen and witnessed, the next verse turns to its listeners with one small word, minkum, of you. Sawa'un minkum: alike, of you, are the one who keeps his words secret and the one who says them aloud, the one who hides by night and the one who goes about by day. Four people fit into fourteen Arabic words. Two are known by how they speak, two by how they move.",
+            "bn": "১৩:৮ বলেছে প্রতিটি গর্ভ কী বহন করে, ১৩:৯ বলেছে সব অদেখা আর দেখা জিনিসের কথা। এবার আয়াত ফিরে তাকায় শ্রোতাদের দিকে, ছোট্ট একটা শব্দে: মিনকুম, তোমাদের মধ্যে। সাওয়াউম মিনকুম: তোমাদের মধ্যে যে কথা গোপন রাখে আর যে জোরে বলে, যে রাতে লুকিয়ে থাকে আর যে দিনে চলাফেরা করে, সবাই সমান। চৌদ্দটি আরবি শব্দে চারজন মানুষ। দুজনকে চেনা যায় কথা বলার ধরনে, দুজনকে চলাফেরায়।"
+          },
+          {
+            "en": "At-Tabari hears everyone addressed. He explains sawa' as mu'tadil, level, and writes: level before Allah, of you, O people, are all four, and nothing of it is hidden from Him. His reason follows in a single clause: nothing can keep itself secret with Him. Ibn Kathir opens in the same way, saying that Allah tells of His knowledge encompassing all His creation. The womb has its own reflection at 13:8. Here the same knowledge reaches our conversations and our comings and goings.",
+            "bn": "তাবারীর কানে এ সম্বোধন সবার জন্য। সাওয়া শব্দের অর্থ তিনি করেন মু'তাদিল, অর্থাৎ সমান সমান। তিনি লেখেন: হে মানুষ, তোমাদের মধ্যে এই চারজনই আল্লাহর কাছে সমান, এর কিছুই তাঁর কাছে গোপন নয়। কারণটাও বলেন এক কথায়: তাঁর কাছে কোনো কিছুই নিজেকে লুকিয়ে রাখতে পারে না। ইবন কাসীরও শুরু করেন একইভাবে: আল্লাহ জানাচ্ছেন, তাঁর জ্ঞান গোটা সৃষ্টিকে ঘিরে আছে। গর্ভের কথা ১৩:৮ আয়াতের আলোচনায় আছে। এখানে সেই একই জ্ঞান এসে পৌঁছায় আমাদের কথাবার্তায়, আমাদের আসা-যাওয়ায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Level in Knowledge, Not Worth",
+          "bn": "জ্ঞানে সমান, মর্যাদায় নয়"
+        },
+        "p": [
+          {
+            "en": "Equal in what? The commentaries read here answer together. Al-Baghawi says: in Allah's knowledge. As-Sa'di says: in His knowledge, His hearing and His sight. Ma'arif al-Qur'an adds power, since no one stands outside either His knowledge or His control. Al-Muyassar takes the second pair as the one who screens his deeds in the dark of night and the one who does them openly in broad daylight. None of them says that the four are equal in goodness. What is level is how fully each of them is known.",
+            "bn": "সমান কোন দিক থেকে? এখানে দেখা তাফসীরগুলোর উত্তর একই দিকে যায়। বাগাভী বলেন, আল্লাহর জ্ঞানে। সা'দী বলেন, তাঁর জ্ঞানে, শোনায় আর দেখায়। মাআরিফুল কুরআন এর সঙ্গে ক্ষমতার কথাও জুড়ে দেয়, কারণ তাঁর জ্ঞান বা নিয়ন্ত্রণ, কোনোটার বাইরেই কেউ নেই। মুয়াসসার দ্বিতীয় জোড়ার অর্থ করে এভাবে: একজন রাতের আঁধারে নিজের কাজ ঢেকে রাখে, আরেকজন দিনের আলোয় প্রকাশ্যে করে। চারজন ভালোত্বে সমান, এ কথা কেউ বলেননি। সমান শুধু এটুকু যে প্রত্যেককেই পুরোপুরি জানা আছে।"
+          },
+          {
+            "en": "Al-Qurtubi makes the point plainly. What is meant, he says, is that Allah knows the good and evil a person keeps secret just as He knows the good and evil he says aloud. Good and evil stay as different as they ever were. He also lists several ways to parse the sentence. Some supply an unspoken word, so that it is the secrecy of one and the openness of the other that are equal; another takes sawa' simply as mustawi, equal, and needs nothing supplied. The sense does not move.",
+            "bn": "কুরতুবী কথাটা সোজাসুজি বলেন। এর উদ্দেশ্য হলো, মানুষ ভালো-মন্দ যা গোপন রাখে আল্লাহ তা জানেন, যেমন জানেন সে ভালো-মন্দ যা প্রকাশ করে। ভালো আর মন্দের ফারাক তাতে একটুও কমে না। বাক্যটির গঠন নিয়েও তিনি কয়েকটি ব্যাখ্যা দেন। কোনোটিতে একটা উহ্য শব্দ ধরতে হয়, তখন সমান হয় একজনের গোপন করা আর অন্যজনের প্রকাশ করা। আরেকটিতে সাওয়া মানে সোজাসুজি মুসতাওয়ী, সমান, আলাদা কিছু ধরে নিতে হয় না। তাতে মূল কথা বদলায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Secret Speech Begins",
+          "bn": "গোপন কথার শুরু কোথায়"
+        },
+        "p": [
+          {
+            "en": "Asarra al-qawl, he kept the word secret; jahara bihi, he said it aloud. Where does the line fall between them? Al-Qurtubi draws it around the person: israr is what someone tells himself, and jahr is what he tells another. Ma'arif al-Qur'an draws it by the ear: jahr is speech meant to be heard by others, and sirr is what is said for the speaker's own hearing. On the first account a secret may never reach the lips. On the second it may be a whisper.",
+            "bn": "আসাররাল কাওল মানে কথাটা গোপন রাখল, আর জাহারা বিহী মানে তা জোরে বলল। দুইয়ের মাঝে সীমারেখা কোথায়? কুরতুবী রেখাটা টানেন মানুষটিকে ঘিরে: নিজেকে নিজে যা বলা হয় তা ইসরার, অন্যকে যা বলা হয় তা জাহর। মাআরিফুল কুরআন রেখা টানে কান দিয়ে: অন্যে শুনুক বলে যা বলা হয় তা জাহর, শুধু নিজে শোনার মতো করে যা বলা হয় তা সির্র। প্রথম হিসাবে গোপন কথা হয়তো ঠোঁট পর্যন্তই আসে না। দ্বিতীয় হিসাবে তা ফিসফিসও হতে পারে।"
+          },
+          {
+            "en": "Either way the answer is one. Qatada, in at-Tabari, puts it most sharply: all of that is equal with Him, and the secret, with Him, is open. Mujahid says there that the secret and the loud are the same to Him. Ibn Kathir joins two verses to this one: 20:7, that He knows the secret and what is more hidden, and 27:25, that He knows what you conceal and what you declare. What could be more hidden than a secret is taken up in the reflection on 20:7 and 20:8, and the address of 67:13, keep your speech secret or say it aloud, in the one on 67:14.",
+            "bn": "যেভাবেই ধরা হোক, উত্তর একটাই। তাবারীতে কাতাদার কথাটা সবচেয়ে ধারালো: এ সবই তাঁর কাছে সমান, তাঁর কাছে গোপনও প্রকাশ্য। সেখানে মুজাহিদও বলেন, গোপন আর প্রকাশ্য তাঁর কাছে একই। ইবন কাসীর এ আয়াতের সঙ্গে দুটি আয়াত মেলান। ২০:৭ বলে, তিনি গোপন জানেন, আর জানেন যা আরও গোপন। ২৭:২৫ বলে, তোমরা যা লুকাও আর যা প্রকাশ করো, তিনি তা জানেন। গোপনের চেয়েও গোপন কী হতে পারে, তা আছে ২০:৭ ও ২০:৮ আয়াতের আলোচনায়। আর ৬৭:১৩ আয়াতের সম্বোধন, কথা গোপন রাখো বা জোরে বলো, তার কথা আছে ৬৭:১৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Words 'A'isha Missed",
+          "bn": "যে কথা আয়েশা (রাঃ) শুনতে পাননি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir then brings in a memory from the Prophet's ﷺ own home. A woman came to him with a complaint about her husband. 'A'isha (RA) was close by, at the side of the house, and she swears that some of the woman's words escaped her. Then Allah revealed the opening of surah 58, saying that He had heard. She begins her account by glorifying the One whose hearing takes in all voices. A fuller narration of it, from Ibn Majah, is given in the reflection on 58:1, so only the outline is here.",
+            "bn": "এরপর ইবন কাসীর নবী ﷺ-এর নিজের ঘরের একটি স্মৃতি আনেন। এক নারী স্বামীর ব্যাপারে অভিযোগ নিয়ে তাঁর কাছে এসেছিলেন। আয়েশা (রাঃ) কাছেই ছিলেন, ঘরের এক পাশে। তিনি কসম করে বলেন, সেই নারীর কিছু কথা তাঁর কানে আসেনি। তারপর আল্লাহ নাযিল করলেন সূরা ৫৮-এর শুরুটা, যেখানে বলা হলো, তিনি শুনেছেন। আয়েশা (রাঃ) কথা শুরুই করেন সেই সত্তার পবিত্রতা ঘোষণা করে, যাঁর শোনা সব আওয়াজকে ঘিরে আছে। ইবন মাজাহর আরও বিস্তারিত বর্ণনাটি আছে ৫৮:১ আয়াতের আলোচনায়, তাই এখানে শুধু রূপরেখা।"
+          },
+          {
+            "en": "Her words are not an occasion of revelation for 13:10, and none of the commentaries read here reports one. They show the verse at work in a real room. A few steps were enough to make a voice faint to someone standing near, while nothing of it was faint to Allah. Anyone who has had to lower their voice to say something painful, or who had nobody to say it to, can find comfort in that. A low voice loses nothing on its way to Him.",
+            "bn": "তাঁর এ কথা ১৩:১০ আয়াত নাযিলের কারণ নয়, আর এখানে দেখা কোনো তাফসীরে তেমন কারণের উল্লেখও নেই। এটি বরং দেখায়, একটা সত্যিকারের ঘরে আয়াতটি কেমন অর্থ নিয়ে দাঁড়ায়। মাত্র কয়েক কদমের দূরত্বে কাছের মানুষের কানেও আওয়াজ ঝাপসা হয়ে গেছে, অথচ আল্লাহর কাছে তার কিছুই ঝাপসা ছিল না। কষ্টের কথা বলতে গিয়ে যাকে গলা নামাতে হয়েছে, কিংবা যার বলার মতো কেউই ছিল না, সে এখানে সান্ত্বনা পেতে পারে। আস্তে বলা কথা তাঁর কাছে পৌঁছাতে গিয়ে কিছুই হারায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Indoors at Night, Out by Day",
+          "bn": "রাতে ঘরে, দিনে পথে"
+        },
+        "p": [
+          {
+            "en": "Now the second pair. Mustakhfin bil-layl is one who hides in the night; sarib bin-nahar is one who is out in the day. The early voices at-Tabari gathers take the words this way. From Ibn 'Abbas (RA), and from Qatada, Mujahid and 'Ikrima, comes the gloss zahir, in plain view, for sarib. Mujahid puts the hidden one in his house and the other outdoors by day, wherever he may be. Abu Raja' says that one hides in his house and another goes off on his way, and that Allah's knowledge of them is one.",
+            "bn": "এবার দ্বিতীয় জোড়া। মুসতাখফিম বিল্লাইল মানে যে রাতে লুকিয়ে থাকে, সারিবুম বিন্নাহার মানে যে দিনে বাইরে থাকে। তাবারী আগের যুগের যাঁদের কথা জড়ো করেছেন, তাঁরা শব্দ দুটি এভাবেই বোঝেন। সারিব-এর অর্থ যাহির, অর্থাৎ যাকে স্পষ্ট দেখা যায়: এ ব্যাখ্যা এসেছে ইবন আব্বাস (রাঃ) থেকে, আবার কাতাদা, মুজাহিদ ও ইকরিমা থেকেও। মুজাহিদের কথায় লুকানো মানুষটি নিজের ঘরে, অন্যজন দিনের বেলা বাইরে, যেখানেই থাকুক। আবু রাজা বলেন, একজন ঘরে লুকিয়ে আছে, আরেকজন নিজের পথে চলেছে, আর তাদের ব্যাপারে আল্লাহর জ্ঞান একই।"
+          },
+          {
+            "en": "Ibn Kathir paints the scene most fully: one is concealed in the depth of his house in the dark of night, the other walks in view in the white light of day, and both are in Allah's knowledge alike. Darkness and walls are the covers people trust most, and neither makes any difference here. He then quotes 11:5, about people who wrap themselves in their garments, and 10:61, about the speck's weight that does not escape your Lord. Each of those verses has its own reflection.",
+            "bn": "দৃশ্যটা সবচেয়ে খুলে আঁকেন ইবন কাসীর। একজন রাতের অন্ধকারে ঘরের একেবারে ভেতরে আড়াল হয়ে আছে, আরেকজন দিনের সাদা আলোয় সবার সামনে হাঁটছে। আল্লাহর জ্ঞানে দুজনই সমান। মানুষ সবচেয়ে বেশি ভরসা করে অন্ধকার আর দেয়ালের আড়ালের উপর, অথচ এখানে কোনোটাই কোনো তফাত গড়ে না। এরপর তিনি আনেন ১১:৫, যেখানে কিছু মানুষ নিজেদের কাপড়ে জড়িয়ে নেয়, আর ১০:৬১, যেখানে অণু পরিমাণ জিনিসও আপনার রবের কাছ থেকে হারায় না। দুটি আয়াতেরই আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Words Turned Around",
+          "bn": "উল্টো দিক থেকে দুটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Some scholars of the language read the pair the other way round. Al-Qurtubi names al-Akhfash and Qutrub: for them mustakhfin by night is the one who is visible, and sarib is the one out of sight, gone into a sarab, a burrow. They lean on Arabic usage, in which khafaytu ash-shay' can mean I brought the thing out, and insaraba al-wahshi is said when a wild animal enters its lair. Al-Baghawi passes on the same view without naming anyone, under the words it is said.",
+            "bn": "ভাষাবিদদের কেউ কেউ জোড়াটা পড়েন উল্টো দিক থেকে। কুরতুবী নাম নেন আখফাশ ও কুতরুবের। তাঁদের কাছে রাতের মুসতাখফী হলো যাকে দেখা যায়, আর সারিব হলো যে চোখের আড়ালে, সারাব অর্থাৎ গর্তে ঢুকে গেছে। তাঁদের ভরসা আরবি ভাষার ব্যবহার। সেখানে খাফাইতুশ শাই বলে বোঝানো যায় জিনিসটা বের করে আনলাম, আর বুনো প্রাণী নিজের আস্তানায় ঢুকলে বলা হয় ইনসারাবাল ওয়াহশী। বাগাভী কারও নাম না নিয়ে একই মত আনেন, 'বলা হয়' কথাটি দিয়ে।"
+          },
+          {
+            "en": "As-Sa'di's gloss stands apart from both. For him mustakhfin is someone settled in a hidden place, and sarib is someone inside his sarab by day, which he explains as whatever a person hides in: the inside of a house, a cave, a grotto or the like. On his wording both people are out of sight, one by night and one by day. So there are three pictures, and this reflection chooses none of them. Whoever is hidden, and at whatever hour, the sentence ends in the same place: alike to Him.",
+            "bn": "সা'দীর ব্যাখ্যা দুটো থেকেই আলাদা। তাঁর কাছে মুসতাখফী হলো যে কোনো গোপন জায়গায় অবস্থান করছে, আর সারিব হলো যে দিনের বেলা নিজের সারাবে ঢুকে আছে। সারাব মানে মানুষ যেখানে আড়াল নেয়: ঘরের ভেতর, গুহা, গহ্বর বা এ রকম কিছু। তাঁর কথায় দুজনই চোখের আড়ালে, একজন রাতে, আরেকজন দিনে। তাহলে ছবি দাঁড়াল তিনটি, আর এ আলোচনা তার কোনোটিকে বেছে নেয় না। যে-ই লুকিয়ে থাকুক, যখনই থাকুক, বাক্য শেষ হয় একই জায়গায়: তাঁর কাছে সবাই সমান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Roads, Water, a Beast Untied",
+          "bn": "পথ, পানি আর বাঁধনছাড়া পশু"
+        },
+        "p": [
+          {
+            "en": "Sarib belongs to a wide family of words, and the commentators draw on different members of it. At-Tabari says that saraba, yasrubu, suruban is used of a person who comes into view. Al-Kisa'i, in al-Qurtubi, says it means he went. Al-Qutabi hears quickness in it, someone going off about his needs by day, as in the phrase for water running away. Al-Asma'i points to sarb as a person's road, and al-Baghawi combines two such senses: going along his road, in view.",
+            "bn": "সারিব শব্দটির আত্মীয়স্বজন অনেক, আর তাফসীরকারেরা একেকজন একেক আত্মীয়ের কাছে যান। তাবারী বলেন, সারাবা, ইয়াসরুবু, সুরূবান বলা হয় যে সামনে বেরিয়ে আসে তার বেলায়। কুরতুবীতে কিসাঈ বলেন, এর অর্থ সে চলে গেল। কুতাবী এতে শোনেন দ্রুততা: দিনের বেলা যে তাড়াতাড়ি নিজের কাজে বেরিয়ে পড়ে, যেমন পানি বয়ে যাওয়ার বেলায় বলা হয়। আসমাঈ দেখান, সার্ব মানে মানুষের চলার পথ। বাগাভী দুটি অর্থ মিলিয়ে দেন: নিজের পথে চলেছে, সবার চোখের সামনে।"
+          },
+          {
+            "en": "Poetry carries the same double use. At-Tabari quotes Qays ibn al-Khatim asking a woman how she travelled so far by night, when she was not one to go out and be seen. Al-Qurtubi cites half of that line, without the poet's name, for the sense of going. He adds another line, about people who took the tether off the male of their herd, so that it is sarib, going where it likes. That last picture suits the day well: a creature untied, moving freely, and in the verse's own terms known at every step.",
+            "bn": "কবিতাতেও শব্দটির এই দুই ব্যবহার দেখা যায়। তাবারী কায়স ইবনুল খাতীমের একটি পঙ্‌ক্তি আনেন। সেখানে এক নারীকে জিজ্ঞেস করা হচ্ছে, যে বাইরে বেরিয়ে মানুষের সামনে আসত না, সে রাতে এত পথ পাড়ি দিল কী করে। কুরতুবী কবির নাম না নিয়ে ওই পঙ্‌ক্তির অর্ধেক আনেন চলে যাওয়ার অর্থে। তিনি আরেকটি পঙ্‌ক্তি যোগ করেন। সেখানে কিছু লোক তাদের পালের মদ্দা পশুর বাঁধন খুলে দিয়েছে, তাই সে সারিব, যেখানে খুশি যায়। শেষ ছবিটা দিনের সঙ্গে বেশ মানায়: বাঁধন নেই, চলাফেরা অবাধ, অথচ আয়াতের কথায় প্রতিটি কদম জানা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Innocent by Day, Doubtful by Night",
+          "bn": "দিনে নির্দোষ, রাতে সন্দেহজনক"
+        },
+        "p": [
+          {
+            "en": "One report from Ibn 'Abbas (RA), in at-Tabari and al-Baghawi, joins the two halves into a single person: a man of doubtful conduct who hides by night, and when he comes out by day shows people that he is innocent of sin. At-Tabari's own wording has the hidden one disobeying Allah in the dark, and Khusayf describes someone riding headlong into sins. Abu Raja' and Ibn Kathir mention no sin; their man is simply at home. So the verse can warn a double life without making a suspect of everyone who stays indoors at night.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আছে তাবারী ও বাগাভীতে। সেখানে দুই অর্ধেক মিলে একজন মানুষ হয়ে যায়: সন্দেহজনক চালচলনের এক লোক, রাতে লুকিয়ে থাকে, আর দিনে বেরিয়ে মানুষকে দেখায় সে গুনাহ থেকে মুক্ত। তাবারীর নিজের ভাষাতেও লুকানো মানুষটি অন্ধকারে আল্লাহর নাফরমানি করছে। খুসাইফ বলেন এমন একজনের কথা, যে গুনাহের দিকে বেপরোয়া ছুটছে। আবু রাজা ও ইবন কাসীর কোনো গুনাহের কথা তোলেন না, তাঁদের মানুষটি কেবল ঘরে আছে। তাই আয়াতটি দ্বিমুখী জীবনকে সতর্ক করতে পারে, কিন্তু রাতে ঘরে থাকা প্রত্যেককে সন্দেহের পাত্র বানায় না।"
+          },
+          {
+            "en": "None of the commentaries read here ties a hadith of the Prophet ﷺ to this verse. A general narration, not attached to it, speaks of what happens when a person is alone. Ibn Majah records it in his Sunan (4245) and gives no grading. It is a hard text to read. What opens it to us is the question in the middle: Thawban (RA) does not ask for anyone's name. He asks how he and his companions can avoid becoming such people without knowing it.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। তবে একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়, মানুষ একা থাকলে কী করে তা নিয়ে কথা বলে। ইবন মাজাহ তাঁর সুনানে (৪২৪৫) এটি এনেছেন, কোনো মান উল্লেখ করেননি। বর্ণনাটি পড়া কঠিন। মাঝখানের প্রশ্নটাই আমাদের জন্য দরজা খুলে দেয়। সাওবান (রাঃ) কারও নাম জানতে চান না। তিনি জানতে চান, নিজেদের অজান্তে তাঁরা যেন অমন মানুষ হয়ে না যান, তার উপায় কী।"
+          },
+          {
+            "en": "It was narrated from Thawban that the Prophet (ﷺ) said: \"I certainly know people of my nation who will come on the Day of Resurrection with good deeds like the mountains of Tihamah, but Allah will make them like scattered dust.\" Thawban said: \"O Messenger of Allah, describe them to us and tell us more, so that we will not become of them unknowingly.\" He said: \"They are your brothers and from your race, worshipping at night as you do, but they will be people who, when they are alone, transgress the sacred limits of Allah.\"",
+            "bn": "সাওবান (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন: \"আমি আমার উম্মতের এমন কিছু লোককে অবশ্যই জানি, যারা কিয়ামতের দিন তিহামার সাদা পাহাড়ের মতো নেক আমল নিয়ে আসবে, আর আল্লাহ তাআলা সেগুলোকে বিক্ষিপ্ত ধুলা বানিয়ে দেবেন।\" সাওবান বললেন: \"হে আল্লাহর রাসূল, আমাদের কাছে তাদের বর্ণনা দিন, তাদের কথা স্পষ্ট করে বলুন, যাতে অজান্তে আমরা তাদের দলে পড়ে না যাই।\" তিনি বললেন: \"শোনো, তারা তোমাদেরই ভাই, তোমাদেরই জাতের মানুষ। তোমরা যেমন রাত থেকে অংশ নাও, তারাও তেমনি নেয়। কিন্তু তারা এমন লোক, আল্লাহর হারাম করা বিষয়ের সঙ্গে একা হলে তা লঙ্ঘন করে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "That question is for oneself. The verse says what Allah knows; it gives nobody else a right to pry, to guess at what a neighbour does after dark, or to pass judgement on any living person or community. Nor is the cure to announce one's faults. The hadith from Abu Hurayra (RA) quoted at 31:12 warns the person who sinned at night under Allah's screen and then told of it in the morning. What remains is quieter: to stop, and to say so to the One who already knows.",
+            "bn": "প্রশ্নটা নিজের জন্য। আয়াত বলছে আল্লাহ কী জানেন। এতে আর কারও উঁকি দেওয়ার অধিকার জন্মায় না, অন্ধকার নামলে প্রতিবেশী কী করে তা আন্দাজ করার অধিকারও না, জীবিত কোনো মানুষ বা সম্প্রদায়ের উপর রায় দেওয়ার অধিকারও না। আবার নিজের দোষ সবাইকে জানিয়ে দেওয়াও এর চিকিৎসা নয়। ৩১:১২ আয়াতের আলোচনায় আবু হুরায়রা (রাঃ)-এর যে হাদীস আছে, তা সেই মানুষকে সতর্ক করে যে রাতে আল্লাহর পর্দার আড়ালে গুনাহ করল, আর সকালে নিজেই তা বলে বেড়াল। বাকি থাকে নীরব একটা পথ: থেমে যাওয়া, আর যিনি আগে থেকেই জানেন তাঁকেই সে কথা বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard Either Way, Then Guarded",
+          "bn": "দুভাবেই শোনা, তারপর পাহারা"
+        },
+        "p": [
+          {
+            "en": "For a believer this levelness is also a relief. A du'a said under the breath is at no disadvantage. In the report from Abu Dawud quoted at 7:205, the Prophet ﷺ asks Abu Bakr (RA) about praying in a low voice, and he answers that the One he was speaking to had heard him. That report is not about this verse, yet one man's night prayer shows what the verse says of everyone. The loud voice is heard, and so is the one that hardly leaves the chest.",
+            "bn": "মুমিনের জন্য এই সমান হওয়াটা স্বস্তিরও। নিচু গলার দোয়া কোনো দিক থেকে পিছিয়ে থাকে না। আবু দাউদের একটি বর্ণনা আছে ৭:২০৫ আয়াতের আলোচনায়। সেখানে নবী ﷺ আবু বকর (রাঃ)-কে নিচু গলায় নামাজ পড়ার কথা জিজ্ঞেস করেন। তিনি জবাব দেন, যাঁর সঙ্গে কথা বলছিলেন, তাঁকে তো শুনিয়েছেন। বর্ণনাটি এ আয়াত নিয়ে নয়, তবু আয়াত যা সবার ব্যাপারে বলে, একজন মানুষের রাতের নামাজে তা-ই দেখা যায়। জোরালো গলা শোনা হয়, আর যে আওয়াজ বুক ছেড়ে প্রায় বেরোয়ই না, তা-ও শোনা হয়।"
+          },
+          {
+            "en": "The next verse continues at once: for him are angels who come in turns, before him and behind him. Ma'arif al-Qur'an calls it an elaboration of this point, and the reflection on 13:11 follows the move from being known to being kept. A small practice fits tonight. Do one good deed that nobody will see, and leave one habit that depends on nobody seeing. Then let tomorrow's daylight find the same person the darkness did.",
+            "bn": "পরের আয়াত সঙ্গে সঙ্গেই কথাটা এগিয়ে নেয়: তার জন্য আছে পালা করে আসা ফেরেশতা, তার সামনে আর পেছনে। মাআরিফুল কুরআন একে বলে এ কথারই বিস্তার। জানা থেকে পাহারায় যাওয়ার এই পথটুকু ধরে এগোয় ১৩:১১ আয়াতের আলোচনা। আজ রাতের জন্য ছোট একটা আমল হতে পারে। এমন একটা ভালো কাজ করুন যা কেউ দেখবে না। আর এমন একটা অভ্যাস ছাড়ুন, যা টিকে আছে কেউ দেখছে না বলেই। তারপর অন্ধকার যে মানুষটাকে পেয়েছিল, কালকের দিনের আলোও যেন তাকেই পায়।"
+          }
+        ]
+      }
+    ]
+  },
   "13:11": {
     "sections": [
       {
