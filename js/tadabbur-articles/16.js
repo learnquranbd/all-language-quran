@@ -4955,6 +4955,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:47": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Last Limb of the Question",
+          "bn": "প্রশ্নের শেষ অংশ"
+        },
+        "p": [
+          {
+            "en": "Aw ya'khudhahum 'ala takhawwuf: or that He seize them upon takhawwuf. This is the fourth and last thing held up before those who plotted evil deeds, after the sinking earth and the unseen approach of 16:45 and the seizing amid their movements in 16:46. The sentence still hangs on the question asked there: do they feel secure? At-Tabari, on 16:45, takes the plotters to be the idolaters of Quraysh who wronged the Companions and tried to turn them from their religion. He also relays Mujahid's view that they were Nimrod and his people.",
+            "bn": "আও ইয়া'খুযাহুম 'আলা তাখাওউফ: অথবা তিনি তাদের ধরবেন তাখাওউফের উপর। মন্দ চক্রান্তকারীদের সামনে তুলে ধরা চারটি কথার এটি চতুর্থ ও শেষ। ১৬:৪৫ আয়াতে ছিল মাটিতে ধসে যাওয়া আর অজানা দিক থেকে আসা শাস্তি, ১৬:৪৬ আয়াতে চলাফেরার মধ্যে ধরা পড়া। বাক্যটা এখনো সেখানকার প্রশ্নেই ঝুলে আছে: তারা কি নির্ভয় হয়ে গেছে? ১৬:৪৫-এর আলোচনায় তাবারীর মতে এই চক্রান্তকারীরা কুরাইশের মুশরিক, যারা সাহাবীদের উপর জুলুম করেছিল আর তাঁদের দ্বীন থেকে সরাতে চেয়েছিল। মুজাহিদের মতটিও তিনি জানান: এরা নমরূদ ও তার সম্প্রদায়।"
+          },
+          {
+            "en": "What is new here rests on one word. Takhawwuf appears nowhere else in the Qur'an, and the commentators hear two different things in it: a wearing down, loss after loss, or fear. Each sense has early names behind it, and Ibn 'Abbas (RA) is cited for both. Then, where a reader braces for the heaviest line, the verse turns: fa-inna rabbakum la-ra'ufun rahim, for your Lord is Kind, Merciful.",
+            "bn": "এ আয়াতের নতুন কথাটা একটা শব্দের উপর দাঁড়িয়ে। তাখাওউফ কুরআনের আর কোথাও আসেনি। তাফসীরকারেরা এতে দুই রকম অর্থ শোনেন: একের পর এক ক্ষতিতে ক্ষয়ে যাওয়া, অথবা ভয়। দুই অর্থের পেছনেই প্রথম যুগের মানুষদের নাম আছে, আর ইবন আব্বাস (রাঃ)-এর নাম আছে দুটিতেই। তারপর পাঠক যখন সবচেয়ে ভারী কথাটার জন্য তৈরি, আয়াত মোড় নেয়: ফাইন্না রাব্বাকুম লারাঊফুর রাহীম, কেননা তোমাদের রব বড়ই দয়ার্দ্র, পরম দয়ালু।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Worn Away From the Edges",
+          "bn": "কিনারা থেকে ক্ষয়"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives the first sense as his own: or that He destroy them by takhawwuf, which is by diminishing them at their edges and sides, one thing after another, until all of them perish. He supports it from ordinary speech, where spending is said to takhawwafa a man's wealth when it eats into it. Al-Baghawi explains the word in nearly the same phrases. At-Tabari then relays Mujahid, through several chains, glossing it as tanaqqus, diminishing, and Ibn Zayd, who passes on an older saying: He diminishes them in their lands, from the outskirts.",
+            "bn": "প্রথম অর্থটি তাবারী নিজের মত হিসেবেই দেন: অথবা তিনি তাদের ধ্বংস করবেন তাখাওউফ দিয়ে। মানে তাদের প্রান্ত আর আশপাশ থেকে একটার পর একটা কমিয়ে আনবেন, শেষে সবাই শেষ হয়ে যাবে। প্রমাণ দেন রোজকার কথা থেকে: খরচ যখন কারও সম্পদ খেয়ে ফেলে, আরবরা বলে খরচ তার সম্পদকে 'তাখাওয়াফা' করেছে। বাগাভীর ব্যাখ্যাও প্রায় একই ভাষায়। এরপর তাবারী কয়েকটি সনদে মুজাহিদের কথা আনেন: এর মানে তানাক্কুস, কমিয়ে আনা। ইবন যায়দ শোনান আগের লোকদের একটি কথা: তিনি তাদের কমিয়ে আনেন জনপদ থেকে, প্রান্তের দিক থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi says what is worn away. He gives Ibn 'Abbas (RA), Mujahid and others the reading: a diminishing of their wealth, their livestock and their crops. From Ibn al-A'rabi he adds wealth, lives and fruits, until He has destroyed them all. The Muyassar names the same three as one of its two meanings. Heard this way, the fourth threat is the reverse of the first. The earth swallows in a moment; this takes a little here and a little there, and each loss is small enough to be explained away.",
+            "bn": "কী কমে, তা বলে দেন কুরতুবী। ইবন আব্বাস (রাঃ), মুজাহিদ ও অন্যদের নামে তিনি জানান: তাদের সম্পদ, গবাদি পশু আর ফসল কমতে থাকা। ইবনুল আ'রাবী থেকে যোগ করেন সম্পদ, প্রাণ আর ফলের কথা, শেষ পর্যন্ত যখন তিনি তাদের সবাইকে ধ্বংস করে দেন। মুয়াসসার যে দুটি অর্থ দেয়, তার একটিতে এ তিনটিই আছে। এভাবে শুনলে চতুর্থ হুমকিটা প্রথমটার ঠিক উল্টো। মাটি গিলে নেয় এক মুহূর্তে। আর এখানে একটু এদিক থেকে যায়, একটু ওদিক থেকে। প্রতিটি ক্ষতি এত ছোট যে একটা না একটা অজুহাত দাঁড় করানো যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Umar Puts It to the People",
+          "bn": "মিম্বার থেকে উমরের জিজ্ঞাসা"
+        },
+        "p": [
+          {
+            "en": "A report is told about this word. Al-Qurtubi gives it from Sa'id ibn al-Musayyab, without a chain: 'Umar ibn al-Khattab (RA), on the minbar, asked the people what they said about these words of Allah. They fell silent. Then an old man of Banu Hudhayl said: it is our dialect, Commander of the Faithful; takhawwuf is diminishing. A man stepped out, heard the word used that way in ordinary talk, and came back to say so. 'Umar asked whether the Arabs knew it in their poems. Yes, he was told, and a line by Abu Kabir al-Hudhali was recited.",
+            "bn": "শব্দটি নিয়ে একটি বর্ণনা আছে। কুরতুবী সনদ ছাড়াই সাঈদ ইবনুল মুসাইয়িব থেকে এটি আনেন। উমর ইবনুল খাত্তাব (রাঃ) মিম্বারে দাঁড়িয়ে লোকদের জিজ্ঞেস করলেন, আল্লাহর এ কথা সম্পর্কে তারা কী বলে। সবাই চুপ। তখন বনু হুযাইলের এক বৃদ্ধ বললেন: আমীরুল মুমিনীন, এ আমাদের ভাষা, তাখাওউফ মানে কমিয়ে আনা। একজন বাইরে গিয়ে সাধারণ কথাবার্তায় শব্দটির এমন ব্যবহার শুনে এসে জানালেন। উমর জানতে চাইলেন, আরবরা কি তাদের কবিতায় এ অর্থ চেনে? জবাব এল: হ্যাঁ। তারপর আবূ কাবীর আল-হুযালীর একটি পঙক্তি শোনানো হলো।"
+          },
+          {
+            "en": "At-Tabari carries a different account, and the two should not be blended. His chain reaches 'Umar through \"a man\" who is not named. There 'Umar asks those around him about 16:46 and 16:47 together; they answer with a diminishing of some kind, and he offers a view of his own. One of them goes out, meets a Bedouin whose word, takhayyafa, the report explains as diminishing, and returns to tell him. There is no elder of Hudhayl and no poem. Neither commentator grades what he relays, so both stand here simply as reports.",
+            "bn": "তাবারীর বর্ণনাটি আলাদা, দুটিকে মিশিয়ে ফেলা ঠিক নয়। তাঁর সনদ উমর (রাঃ) পর্যন্ত পৌঁছেছে 'এক ব্যক্তি'র মাধ্যমে, যার নাম নেই। সেখানে উমর পাশের লোকদের ১৬:৪৬ ও ১৬:৪৭ একসঙ্গে জিজ্ঞেস করেন। তারা এক ধরনের কমে যাওয়ার কথা বলে, আর তিনি নিজের একটি মত দেন। তাদের একজন বাইরে গিয়ে এক বেদুইনের দেখা পান। বেদুইনের মুখের শব্দটি তাখাইয়াফা, বর্ণনাতেই যার অর্থ দেওয়া আছে কমিয়ে ফেলা। লোকটি ফিরে এসে উমরকে তা জানান। এখানে হুযাইলের বৃদ্ধও নেই, কবিতাও নেই। দুই তাফসীরকারের কেউই মান বলেননি, তাই দুটিই এখানে শুধু বর্ণনা হিসেবে রইল।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, in its section on 16:45 and 16:46, learns from Sa'id's account that speaking and writing Arabic is not enough for understanding the Qur'an. In al-Qurtubi's telling 'Umar (RA) ends with that advice himself, sending people to the old poetry because it holds the explanation of their Book. A caliph asks about a word in public, and the one who knows is an old man in the crowd.",
+            "bn": "মাআরিফুল কুরআন ১৬:৪৫ ও ১৬:৪৬ আয়াতের আলোচনায় সাঈদের বর্ণনা থেকে একটি শিক্ষা নেয়: আরবি বলতে আর লিখতে পারলেই কুরআন বোঝা হয়ে যায় না। কুরতুবীর বর্ণনায় উমর (রাঃ) নিজেই শেষে এ পরামর্শ দেন। তিনি লোকদের পুরোনো কবিতার দিকে পাঠান, কারণ তাতে তাদের কিতাবের ব্যাখ্যা আছে। খলীফা সবার সামনে একটা শব্দের মানে জানতে চাইছেন, আর যিনি জানেন তিনি ভিড়ের মধ্যে বসা এক বৃদ্ধ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Saddle Did",
+          "bn": "হাওদা যা ক্ষয় করেছে"
+        },
+        "p": [
+          {
+            "en": "The line is worth slowing down for. In al-Qurtubi's text it runs: takhawwafa r-rahlu minha tamikan qaridan, kama takhawwafa 'uda n-nab'ati s-safanu. The saddle has worn down her tall, packed hump, as the plane wears down a stick of nab' wood (our translation). Al-Qurtubi explains that the poet describes a she-camel whose hump has been reduced by travel after standing high and full, and that safan is a tool for shaving wood. At-Tabari quotes the line too, with the journey where al-Qurtubi has the saddle, and names no poet.",
+            "bn": "পঙক্তিটার কাছে একটু থামা দরকার। কুরতুবীর পাঠে আছে: তাখাওয়াফার রাহলু মিনহা তামিকান কারিদান, কামা তাখাওয়াফা 'ঊদান নাব'আতিস সাফানু। হাওদা ক্ষয় করে দিয়েছে তার উঁচু, জমাট কুঁজ, যেমন রেঁদা ক্ষয় করে নাব' গাছের ডাল (আমাদের অনুবাদ)। কুরতুবী বুঝিয়ে দেন, কবি এক উটনীর কথা বলছেন। তার কুঁজ ছিল উঁচু আর ভরাট, সফরে সফরে তা কমে গেছে। আর সাফান হলো কাঠ চাঁছার হাতিয়ার। তাবারীও পঙক্তিটি আনেন, তবে হাওদার জায়গায় তাঁর পাঠে আছে সফর, আর কবির নাম তিনি বলেন না।"
+          },
+          {
+            "en": "A second line, found in both books, moves from flesh to money. Their treachery has whittled away my wealth, says al-Qurtubi's wording, where at-Tabari's has their hostility. As for whose word it was, al-Baghawi notes that it is called the dialect of Hudhayl, while al-Haytham ibn 'Adi, in at-Tabari and al-Qurtubi, gives it to Azd Shanu'a. A plane lifts only a thin curl at each stroke, and no single stroke looks like the end of the stick.",
+            "bn": "দুই কিতাবেই আরেকটি পঙক্তি আছে, সেখানে কথা শরীর থেকে সরে আসে টাকাপয়সায়। কুরতুবীর পাঠে: তাদের বিশ্বাসঘাতকতা আমার সম্পদ ক্ষয় করে দিয়েছে। তাবারীর পাঠে বিশ্বাসঘাতকতার জায়গায় আছে শত্রুতা। শব্দটি আসলে কাদের? বাগাভী জানান, একে হুযাইলের ভাষা বলা হয়। তাবারী ও কুরতুবীতে হাইসাম ইবন আদী একে বলেন আযদ শানূআ গোত্রের ভাষা। রেঁদার এক টানে ওঠে কেবল পাতলা একটা ছিলকা। কোনো একটা টান দেখে মনে হয় না যে ডালটা শেষ হয়ে আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seized While Already Afraid",
+          "bn": "ভয়ের মধ্যেই পাকড়াও"
+        },
+        "p": [
+          {
+            "en": "The other reading takes the word from khawf, fear. Ibn Kathir leads with it: or that Allah seize them while they are in fear of His seizing them. That, he says, is the more severe way to be seized, because it is hard when the expected thing arrives on top of the dread. As-Sa'di reads it likewise and sets it beside the limb before: some are taken while busy, with punishment nowhere in their minds, and some while fearing it. Neither forgetting nor worrying puts anyone out of reach.",
+            "bn": "অন্য ব্যাখ্যায় শব্দটি এসেছে খাওফ থেকে, মানে ভয়। ইবন কাসীর এটি দিয়েই শুরু করেন: অথবা আল্লাহ তাদের ধরবেন এমন অবস্থায়, যখন তারা তাঁর পাকড়াওয়ের ভয়ে আছে। তাঁর মতে এভাবে ধরা পড়া আরও কঠিন, কারণ ভয়ের উপর যখন সেই আশঙ্কার জিনিসটাই এসে পড়ে, তা সহ্য করা শক্ত। সা'দীও এভাবে পড়েন, আর আগের অংশটার পাশে একে রাখেন। কেউ ধরা পড়ে ব্যস্ততার মধ্যে, যখন শাস্তির কথা মনেই নেই। কেউ ধরা পড়ে শাস্তির ভয়ে থাকা অবস্থায়। ভুলে থাকা বা দুশ্চিন্তা করা, কোনোটাই কাউকে নাগালের বাইরে নেয় না।"
+          },
+          {
+            "en": "Others place the fear in those who are left. Ad-Dahhak, in al-Qurtubi, says He takes one group and leaves another, and the one that remains fears that what came down on its companion will come down on it. Al-Hasan says the same of towns: He takes one, and the other is afraid of it. Al-Baghawi names al-Kalbi alongside ad-Dahhak for this view.",
+            "bn": "অন্যরা ভয়টা দেখেন যারা বেঁচে গেল তাদের মধ্যে। কুরতুবীতে দাহহাকের কথা: তিনি এক দলকে ধরেন, আরেক দলকে ছেড়ে দেন। যারা রয়ে গেল তারা ভয় পায়, সঙ্গীদের উপর যা নেমেছে তা তাদের উপরও নামবে। হাসান একই কথা বলেন জনপদ নিয়ে: তিনি একটি জনপদকে ধরেন, আর অন্যটি তা দেখে ভয়ে থাকে। এ মতের জন্য বাগাভী দাহহাকের সঙ্গে কালবীর নামও বলেন।"
+          },
+          {
+            "en": "A report from Ibn 'Abbas (RA), in at-Tabari and Ibn Kathir, brings it down to one person. Allah, if He wishes, takes a man on the heels of his companion's death, when that death has already frightened him. Ibn Kathir, who names al-'Awfi as its narrator, says the like is related from Mujahid, ad-Dahhak and Qatada. Many people know something of that moment: the burial of a friend, and the walk home with a thought that is no longer about the friend.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা তাবারী ও ইবন কাসীর দুজনেই এনেছেন। সেখানে কথাটা নেমে আসে একজন মানুষে। আল্লাহ চাইলে কাউকে ধরেন তার সঙ্গীর মৃত্যুর পরপরই, যখন সেই মৃত্যু তাকে আগেই ভয় পাইয়ে দিয়েছে। ইবন কাসীর বর্ণনাকারী হিসেবে আওফীর নাম নেন, আর বলেন মুজাহিদ, দাহহাক ও কাতাদা থেকেও এমন কথা বর্ণিত আছে। মুহূর্তটা অনেকেরই কিছুটা চেনা। বন্ধুকে দাফন করে বাড়ি ফেরার পথ, আর মাথায় এমন এক চিন্তা যা আর বন্ধুকে নিয়ে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Must a Reader Choose?",
+          "bn": "একটিই কি বেছে নিতে হবে?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi tries to bring the readings together. Al-Hasan's statement, he says, is exactly the one before it, and both go back to the first meaning, diminishing. At-Tabari has a report from Ibn 'Abbas (RA), through 'Ata' al-Khurasani, that sets the two side by side in two words: tanaqqus and tafzi', diminishing and frightening. The Muyassar also gives both, joined by \"or\". Ibn Kathir mentions only the fear. The senses can meet: when one is taken and the next is spared, the whole has shrunk and the rest are afraid.",
+            "bn": "কুরতুবী দুই ব্যাখ্যাকে এক জায়গায় আনতে চান। তাঁর কথায়, হাসানের উক্তি হুবহু তার আগের উক্তিটিই, আর দুটিই ফিরে যায় প্রথম অর্থে, কমিয়ে আনায়। তাবারী আতা আল-খুরাসানীর সূত্রে ইবন আব্বাস (রাঃ) থেকে এমন বর্ণনা আনেন, যেখানে দুই শব্দে দুটিই পাশাপাশি: তানাক্কুস ও তাফযী', কমিয়ে আনা আর ভয় দেখানো। মুয়াসসারও দুটিই দেয়, মাঝে 'অথবা' রেখে। ইবন কাসীর বলেন শুধু ভয়ের কথা। দুই অর্থ মিলতেও পারে। একজনকে নেওয়া হলো, পাশের জন রয়ে গেল: দলটাও ছোট হলো, বাকিরাও ভয় পেল।"
+          },
+          {
+            "en": "Other explanations stand apart. Al-Qurtubi relays from al-Layth ibn Sa'd 'ala 'ajal, in haste, which pulls against the idea of a slow loss. He relays another, a rebuke for the sins they had sent ahead, and says it is also narrated from Ibn 'Abbas (RA). Qatada, in at-Tabari, says only: so He punishes, or He passes over. None of the commentaries read here settles the word with a hadith, so the readings are left standing.",
+            "bn": "আরও কয়েকটি ব্যাখ্যা আলাদা দাঁড়িয়ে আছে। কুরতুবী লাইস ইবন সা'দ থেকে আনেন 'আলা 'আজাল, মানে তাড়াতাড়ি। ধীরে ধীরে কমার ধারণার সঙ্গে এটি মেলে না। আরেকটি ব্যাখ্যা আনেন: আগে করা গুনাহের জন্য তিরস্কার। তিনি বলেন, এটি ইবন আব্বাস (রাঃ) থেকেও বর্ণিত। তাবারীতে কাতাদার কথা এটুকুই: ফলে তিনি শাস্তি দেন, অথবা মাফ করে দেন। এখানে দেখা কোনো তাফসীর হাদীস দিয়ে শব্দটির মীমাংসা করেনি। তাই ব্যাখ্যাগুলো যেমন আছে তেমনই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why It Ends on Kindness",
+          "bn": "শেষটা কেন দয়ার কথায়"
+        },
+        "p": [
+          {
+            "en": "The last clause is joined by fa, for, so it reads as a reason. A reason for what? Al-Baghawi, al-Qurtubi and Ibn Kathir answer alike: for the delay. He does not hasten the punishment; rather, says al-Qurtubi, He gives time. The pronoun has turned as well. The threats spoke of them, and the ending says your Lord. Ibn Kathir's gloss follows it: in that He did not hasten the punishment upon you. The same description of your Lord closes 16:7, after the animals that carry people's loads.",
+            "bn": "শেষ বাক্যটি জুড়েছে 'ফা' দিয়ে, মানে কেননা। তাই এটি কারণের মতো শোনায়। কিসের কারণ? বাগাভী, কুরতুবী ও ইবন কাসীরের জবাব একই: দেরির। তিনি শাস্তি দিতে তাড়াহুড়া করেন না, বরং সময় দেন, বলেন কুরতুবী। সর্বনামও বদলে গেছে। হুমকিতে ছিল 'তাদের', সমাপ্তিতে এল 'তোমাদের রব'। ইবন কাসীরের ব্যাখ্যাও সেই সুরে: তিনি তোমাদের উপর তাড়াতাড়ি শাস্তি আনেননি। তোমাদের রবের ঠিক এ পরিচয় দিয়েই শেষ হয়েছে ১৬:৭, যেখানে মানুষের বোঝা বয়ে নেওয়া পশুর কথা আছে।"
+          },
+          {
+            "en": "At-Tabari goes further and finds kindness inside the fourth threat itself. If your Lord does not take these plotters with a punishment brought forward, but with death and the lessening of some after others, He is kind to His creation and merciful to them. Out of that mercy He did not make the earth swallow them; He frightens them and lessens them instead. Ma'arif al-Qur'an hears the point in the word Rabb, Lord: warnings in this life come from mercy, so that the heedless may learn and put their deeds right.",
+            "bn": "তাবারী আরও এগিয়ে যান, চতুর্থ হুমকির ভেতরেই দয়া খুঁজে পান। তোমাদের রব যদি এই চক্রান্তকারীদের তাড়াতাড়ি শাস্তি দিয়ে না ধরে মৃত্যু দিয়ে ধরেন, একের পর এক কমিয়ে আনেন, তবে তিনি তাঁর সৃষ্টির প্রতি দয়ার্দ্র, তাদের প্রতি দয়ালু। সেই দয়াতেই তিনি তাদের মাটিতে ধসিয়ে দেননি, বরং ভয় দেখান আর কমিয়ে আনেন। মাআরিফুল কুরআন কথাটা শোনে 'রব' শব্দে: দুনিয়ার জীবনে সতর্কবার্তা আসে রহমত থেকেই, যাতে গাফেল মানুষ শিক্ষা নেয় আর আমল শুধরে নেয়।"
+          },
+          {
+            "en": "Ibn Kathir sets two narrations beside the clause, both from Abu Musa (RA) and both in al-Bukhari and Muslim. One is about Allah's patience with people who ascribe a child to Him, whom He still keeps in health and provides for (al-Bukhari 6099, Muslim 2804); the page on 6:101 has its wording. The other, about the wrongdoer whose respite ends in a grip he cannot slip (al-Bukhari 4686, Muslim 2583), is quoted at 16:46. Neither was said about this verse. Together they keep both its halves: time is given, and time runs out.",
+            "bn": "এ বাক্যের পাশে ইবন কাসীর দুটি হাদীস রাখেন। দুটিই আবূ মূসা (রাঃ) থেকে, দুটিই বুখারী ও মুসলিমে আছে। একটির বিষয় আল্লাহর ধৈর্য: মানুষ তাঁর সন্তান আছে বলে, তবু তিনি তাদের সুস্থ রাখেন, রিযিক দেন (বুখারী ৬০৯৯, মুসলিম ২৮০৪)। এর ভাষা আছে ৬:১০১-এর লেখায়। অন্যটির বিষয় সেই জালিম, যার অবকাশ শেষ হয় এমন পাকড়াওয়ে যা থেকে সে ছুটতে পারে না (বুখারী ৪৬৮৬, মুসলিম ২৫৮৩)। সেটি উদ্ধৃত আছে ১৬:৪৬-এর লেখায়। কোনোটিই এ আয়াত সম্পর্কে বলা নয়। তবে দুটি মিলে আয়াতের দুই দিকই ধরে রাখে: সময় দেওয়া হয়, আবার সময় ফুরিয়েও যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loss Is Not a Verdict",
+          "bn": "ক্ষতি মানেই রায় নয়"
+        },
+        "p": [
+          {
+            "en": "One thing must be said plainly. The verse describes a threat held over people who plotted evil against the message, and it licenses nothing against any living person or community. Nobody may look at a family losing its income, a town emptied by flood or a people worn down by illness and say: this is takhawwuf. The commentators explain the threat to those plotters; they give no reader the right to find it in someone else's life.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি এমন লোকদের উপর ঝুলে থাকা হুমকির কথা বলে, যারা সত্যের বার্তার বিরুদ্ধে মন্দ চক্রান্ত করেছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। কোনো পরিবারের আয় বন্ধ হয়ে গেছে, কোনো শহর বন্যায় খালি হয়ে গেছে, কোনো জনগোষ্ঠী রোগে ক্ষয়ে যাচ্ছে: এসব দেখিয়ে কেউ বলতে পারে না, এই তো তাখাওউফ। তাফসীরকারেরা বুঝিয়েছেন ওই চক্রান্তকারীদের উপর হুমকির কথা। অন্যের জীবনে সেটা খুঁজে বের করার অধিকার তাঁরা কোনো পাঠককে দেননি।"
+          },
+          {
+            "en": "The Qur'an itself guards against that misuse. In 2:155 Allah tells the believers that He will surely test them with something of fear and hunger, and a diminishing of wealth, lives and fruits, and the verse ends with good news for the patient. Fear and diminishing, the two senses heard in takhawwuf, stand together there in the lives of people being promised good. The link is this page's own, not the commentaries'. It is enough to show that a loss cannot tell an onlooker why it came.",
+            "bn": "এ ভুল ব্যবহার থেকে কুরআন নিজেই আমাদের ফেরায়। ২:১৫৫ আয়াতে আল্লাহ মুমিনদের বলেন, তিনি অবশ্যই তাদের পরীক্ষা করবেন কিছু ভয় আর ক্ষুধা দিয়ে, আর সম্পদ, প্রাণ ও ফল কমিয়ে দিয়ে। আয়াতটি শেষ হয় ধৈর্যশীলদের সুসংবাদে। তাখাওউফে যে দুই অর্থ শোনা যায়, ভয় আর কমে যাওয়া, সেখানে দুটিই একসঙ্গে আছে এমন মানুষের জীবনে, যাদের কল্যাণের কথা দেওয়া হচ্ছে। এ যোগসূত্র কোনো তাফসীর থেকে নেওয়া নয়, এ লেখার নিজের। তবু এটুকু বোঝার জন্য তা যথেষ্ট: ক্ষতি কেন এল, বাইরে থেকে দেখে তা বলা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Own Slow Losses",
+          "bn": "আমার নিজের ধীর ক্ষয়"
+        },
+        "p": [
+          {
+            "en": "What the verse leaves open is a question turned inward. Some things go so gradually that no day is marked as the day they went: the time once given to prayer, patience at home, the unease that used to follow a lie. These are not the punishment the verse speaks of, but its picture of the plane and the stick helps a person notice them. And when news of a death brings a moment of fear, that fear can be put to use before it fades.",
+            "bn": "আয়াতটি যে প্রশ্ন খোলা রাখে, তার মুখ নিজের দিকে। কিছু জিনিস এত ধীরে চলে যায় যে ঠিক কোন দিন গেল, তার কোনো চিহ্ন থাকে না। নামাজে আগে যে সময়টা দিতাম, ঘরের মানুষের সঙ্গে ধৈর্য, মিথ্যা বলার পর মনের যে খচখচানি। আয়াত যে শাস্তির কথা বলছে, এগুলো তা নয়। তবে রেঁদা আর ডালের ছবিটা মনে থাকলে এগুলো চোখে পড়ে। আর কারও মৃত্যুর খবরে যখন এক মুহূর্তের ভয় আসে, মিলিয়ে যাওয়ার আগেই সেই ভয়কে কাজে লাগানো যায়।"
+          },
+          {
+            "en": "As-Sa'di shows what to use it for. Allah opens the doors of repentance to those who disobey Him, he says, and promises to forgive what they have done; so let the wrongdoer repent and return to Him in all his affairs, for He is Kind, Merciful. That is a good order in which to hear the verse: first the warning that wakes a person, then the Lord he is being woken to meet. One neglected thing taken up again today is a fair beginning.",
+            "bn": "কী কাজে লাগাতে হবে, তা দেখিয়ে দেন সা'দী। তাঁর কথায়, যারা আল্লাহর নাফরমানি করে তাদের জন্যও তিনি তওবার দরজা খুলে দেন, আর তাদের করা গুনাহ মাফ করার ওয়াদা দেন। তাই গুনাহগার যেন তওবা করে, সব ব্যাপারে তাঁর দিকেই ফেরে, কারণ তিনি দয়ার্দ্র, দয়ালু। আয়াতটি এ ক্রমেই শোনা ভালো: আগে সেই সতর্কবাণী যা ঘুম ভাঙায়, তারপর সেই রব যাঁর কাছে ফেরার জন্য ঘুম ভাঙানো হলো। ফেলে রাখা একটা আমল আজ আবার ধরা যাক, শুরু হিসেবে তা মন্দ নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "16:48-49": {
     "sections": [
       {

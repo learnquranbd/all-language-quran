@@ -76801,6 +76801,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Read the Qur'an's true stories as people who think and believe: look for yourself in them, and let what you find change something you do.",
     "lessonBn": "কুরআনের সত্য কাহিনিগুলো পড়ুন বুদ্ধি আর ঈমান দুটো নিয়েই: সেখানে নিজেকে খুঁজুন, আর যা পান তা দিয়ে নিজের কোনো একটা কাজ বদলান।"
+  },
+  "16:47": {
+    "reflectionEn": "After the earth that swallows and the blow that lands on a busy day, the last threat is a quiet one. The word used for it can mean loss, a little at a time, or it can mean fear. Either way, those who plotted evil are asked whether they truly feel safe. Then, just where the harshest line might be expected, comes this: your Lord is Kind, Merciful. The warning is itself part of the kindness, because someone who is warned still has time. It is no tool for explaining another person's losses; believers too are tested with fear and with loss. The question is for me: what has been slipping away from me so slowly that I have not noticed, and will I turn back while I can?",
+    "reflectionBn": "মাটি গিলে নেওয়ার কথা হলো, ব্যস্ত দিনের মাঝখানে ধরা পড়ার কথাও হলো। শেষ হুমকিটা নিঃশব্দ। এর জন্য যে শব্দ এসেছে, তার মানে হতে পারে একটু একটু করে কমে যাওয়া, আবার হতে পারে ভয়। যে মানেই ধরি, মন্দ চক্রান্তকারীদের সামনে প্রশ্ন একটাই: তোমরা কি সত্যিই নিরাপদ? এরপর যেখানে সবচেয়ে কঠিন কথাটা আসবে বলে মনে হয়, সেখানে আসে: তোমাদের রব বড়ই দয়ার্দ্র, পরম দয়ালু। সতর্ক করাটাও সেই দয়ার অংশ, কারণ যাকে সতর্ক করা হয় তার হাতে এখনো সময় আছে। অন্যের ক্ষতির ব্যাখ্যা খোঁজার জন্য এ আয়াত নয়। ভয় আর ক্ষতি দিয়ে মুমিনদেরও পরীক্ষা করা হয়। প্রশ্নটা আমার জন্য। এত ধীরে কী সরে যাচ্ছে যে আমি টেরই পাইনি? সময় থাকতে আমি কি ফিরব?",
+    "pointsEn": [
+      "What good habit have I lost so gradually that I cannot name the day it went?",
+      "When someone's death last frightened me, what did I change, and how long did the change last?",
+      "Do I take the fact that nothing has happened to me as approval, or as time given to put things right?",
+      "When I hear of another person's losses, is my first thought to explain them or to help?",
+      "Which one thing could I return to today because my Lord is Kind, and not only because I am afraid?"
+    ],
+    "pointsBn": [
+      "কোন ভালো অভ্যাসটা এত ধীরে হারিয়েছি যে ঠিক কবে গেল, তা-ও বলতে পারি না?",
+      "শেষ যেবার কারও মৃত্যু আমাকে ভয় পাইয়ে দিয়েছিল, তখন নিজের মধ্যে কী বদলেছিলাম? সেই বদল কত দিন টিকেছিল?",
+      "আমার কিছু হয়নি, এটাকে কি আমি আল্লাহর সন্তুষ্টি ধরে নিই, নাকি শুধরে নেওয়ার সময় হিসেবে দেখি?",
+      "অন্যের ক্ষতির খবর শুনলে আমার মনে আগে কী আসে, কারণ খোঁজা নাকি পাশে দাঁড়ানো?",
+      "শুধু ভয়ে নয়, আমার রব দয়ার্দ্র বলেই আজ কোন একটা কাজে আমি ফিরে যেতে পারি?"
+    ],
+    "lessonEn": "Take Allah's warning as kindness. Notice what is slipping away from you little by little, turn back while there is time, and never read another person's loss as a verdict on them.",
+    "lessonBn": "আল্লাহর সতর্কবাণীকে দয়া হিসেবে নিন। একটু একটু করে নিজের কী হারিয়ে যাচ্ছে খেয়াল করুন, সময় থাকতে ফিরে আসুন, আর অন্যের ক্ষতিকে কখনো তার বিরুদ্ধে রায় ভাববেন না।"
   }
 };
 
