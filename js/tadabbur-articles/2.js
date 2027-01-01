@@ -23195,6 +23195,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:211": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Question Turns to History",
+          "bn": "প্রশ্ন ঘুরে যায় ইতিহাসের দিকে"
+        },
+        "p": [
+          {
+            "en": "Sal bani Isra'ila: ask the Children of Israel. 2:208 and 2:209 called the believers in wholly and warned whoever slips after the clear proofs; 2:210 asked what those who hold back are waiting for. Now the listener is sent to a people who had already been given their proofs. Ma'arif al-Qur'an explains the link: it had just been said that opposing the truth after clear signs deserves punishment, and this verse brings the case.",
+            "bn": "সাল বানী ইসরাঈল: বনী ইসরাঈলকে জিজ্ঞেস করুন। ২:২০৮ আর ২:২০৯ মুমিনদের পুরোপুরি ভেতরে আসতে ডেকেছে, আর স্পষ্ট প্রমাণ আসার পর যার পা পিছলায় তাকে সাবধান করেছে। ২:২১০ জানতে চেয়েছে, যারা এখনো থমকে আছে তারা কীসের অপেক্ষায়। এবার শ্রোতাকে পাঠানো হচ্ছে এমন এক জাতির কাছে, প্রমাণ যাদের হাতে আগেই এসেছিল। যোগসূত্রটা মাআরিফুল কুরআন এভাবে দেখায়: একটু আগেই বলা হয়েছে, স্পষ্ট নিদর্শনের পর সত্যের বিরোধিতা শাস্তি ডেকে আনে। এ আয়াত তারই নজির হাজির করে।"
+          },
+          {
+            "en": "Who asks, and who is asked? At-Tabari and al-Baghawi both hear the Prophet ﷺ addressed: ask, O Muhammad. Those asked, al-Baghawi says, are the Jews of Madinah, and We gave them means We gave their fathers and forebears. The Muyassar speaks of those among the Children of Israel who stubbornly opposed him. At-Tabari, joining this verse to 2:210, describes people who would not turn to Allah unless He came to them in canopies of cloud with His angels. So the sons are questioned about gifts that reached their fathers.",
+            "bn": "প্রশ্ন করবেন কে, আর কাকে? তাবারী ও বাগাভী দুজনেই শোনেন নবী ﷺ-কে বলা হচ্ছে: হে মুহাম্মাদ, জিজ্ঞেস করুন। বাগাভীর মতে যাদের জিজ্ঞেস করা হবে তারা মদীনার ইহুদি, আর 'তাদের দিয়েছি' মানে তাদের বাপ-দাদা ও পূর্বপুরুষদের দিয়েছি। মুয়াসসার বলে বনী ইসরাঈলের সেই লোকদের কথা, যারা জেদ করে তাঁর বিরোধিতা করছিল। তাবারী আয়াতটিকে ২:২১০ আয়াতের সঙ্গে জুড়ে পড়েন। তাঁর বর্ণনায় এরা এমন লোক, মেঘের ছায়ায় ফেরেশতাদের নিয়ে আল্লাহ না এলে যারা তাঁর দিকে ফিরবে না। দান পেয়েছিল বাপ-দাদারা, জিজ্ঞাসা করা হচ্ছে সন্তানদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked, Though the Answer Is Known",
+          "bn": "উত্তর জানা, তবু জিজ্ঞাসা"
+        },
+        "p": [
+          {
+            "en": "Is this a request for information? Al-Qurtubi says that Allah commanded His Prophet ﷺ to ask them by way of reproach and rebuke. As-Sa'di says they had recognised these signs and been certain of them, so nothing unknown was being looked for. Compare 17:101, where the Prophet ﷺ is again told to ask the Children of Israel. There al-Qurtubi speaks of a question of inquiry, and the Muyassar of a question of confirmation; the reflection on that verse sets them out.",
+            "bn": "এ কি তথ্য জানার জন্য প্রশ্ন? কুরতুবী বলেন, আল্লাহ তাঁর নবী ﷺ-কে এ প্রশ্ন করতে বলেছেন তিরস্কার ও ভর্ৎসনা হিসেবে। সা'দী বলেন, নিদর্শনগুলো তারা চিনেছিল, সে বিষয়ে তাদের মনে নিশ্চয়তাও ছিল। কাজেই অজানা কিছু এখানে খোঁজা হচ্ছে না। ১৭:১০১ আয়াতের সঙ্গে মিলিয়ে দেখুন, সেখানেও নবী ﷺ-কে বলা হয়েছে বনী ইসরাঈলকে জিজ্ঞেস করতে। সেখানে কুরতুবী বলেন জানতে চাওয়ার প্রশ্ন, আর মুয়াসসার বলে স্বীকৃতি আদায়ের প্রশ্ন। ওই আয়াতের আলোচনায় তা খুলে বলা আছে।"
+          },
+          {
+            "en": "At-Tabari hears a call to patience in it as well. Allah told His Prophet ﷺ about these signs, he writes, and so commanded him to be patient with those who called him a liar and were too proud before their Lord. Earlier communities had done the same with their prophets, although Allah had set proof upon proof before them. Read this way, the question has two listeners. Those who are asked are reproached, and the Prophet ﷺ is shown that being refused does not mean his message was unclear.",
+            "bn": "তাবারী এর ভেতরে সবরের ডাকও শুনতে পান। তিনি লেখেন, আল্লাহ তাঁর নবী ﷺ-কে এসব নিদর্শনের খবর দিয়ে সবর করতে বলেছেন তাদের ব্যাপারে, যারা তাঁকে মিথ্যাবাদী বলেছে আর নিজেদের রবের সামনে অহংকার করেছে। আগের উম্মতগুলোও তাদের নবীদের সঙ্গে এমনই করেছিল, অথচ আল্লাহ তাদের সামনে প্রমাণের পর প্রমাণ রেখেছিলেন। এভাবে পড়লে প্রশ্নটার শ্রোতা দুই পক্ষ। যাদের জিজ্ঞেস করা হচ্ছে, তারা পায় ভর্ৎসনা। আর নবী ﷺ-কে দেখানো হয়, কেউ মানল না বলেই তাঁর বার্তা অস্পষ্ট ছিল, তা নয়।"
+          },
+          {
+            "en": "Why sal here, when other verses have the longer is'al? Al-Qurtubi gives two answers. One is simply that the Arabs use both forms and the Qur'an came with both. The other he takes from 'Ali ibn 'Isa: the short form opens a fresh statement, as here and in 68:40, and the longer one follows a joining word, as in 12:82 and 4:32. Then comes kam, how many, which he says must stand at the head of its sentence. The verse itself supplies no figure.",
+            "bn": "অন্য আয়াতে লম্বা রূপ ইসআল আছে, এখানে ছোট্ট সাল কেন? কুরতুবী দুটি জবাব দেন। একটি সোজা: আরবেরা দুটোই বলে, কুরআনেও দুটোই এসেছে। অন্যটি তিনি নেন আলী ইবন ঈসা থেকে। নতুন কথা শুরু হলে ছোট রূপটি আসে, যেমন এখানে আর ৬৮:৪০ আয়াতে। আগের কথার সঙ্গে জোড়া লাগলে আসে লম্বাটি, যেমন ১২:৮২ আর ৪:৩২ আয়াতে। এরপর আসে কাম, মানে কত। কুরতুবী বলেন, শব্দটি বাক্যের মাথাতেই বসতে হয়। আয়াত নিজে কোনো সংখ্যা বলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Before Their Eyes",
+          "bn": "চোখের সামনে যে নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "Ayatin bayyinah: a clear sign. Several answers look to Musa (AS). Al-Baghawi: a plain indication of his prophethood, like the staff, the white hand and the parting of the sea. Al-Qurtubi has the same from Mujahid, al-Hasan and others, with the canopies of cloud. In at-Tabari, ar-Rabi' also names the enemy drowned while they looked on, and the manna and quails, and says there were many signs besides. Ibn Kathir adds the striking of the rock, and explains a clear sign as a decisive proof that Musa (AS) was truthful.",
+            "bn": "আয়াতিম বাইয়িনাহ: স্পষ্ট নিদর্শন। কয়েকটি ব্যাখ্যা মূসা (আঃ)-এর দিকে তাকায়। বাগাভী বলেন, তাঁর নবুওতের পরিষ্কার প্রমাণ, যেমন লাঠি, উজ্জ্বল সাদা হাত আর সাগর ফাঁক হওয়া। কুরতুবী মুজাহিদ, হাসান ও অন্যদের থেকে একই কথা আনেন, সঙ্গে মেঘের ছায়া। তাবারীর বর্ণনায় রাবী' আরও বলেন, তাদের চোখের সামনে শত্রুর ডুবে যাওয়া, মান্না আর সালওয়ার কথা, আর জানান, এর বাইরেও নিদর্শন ছিল অনেক। ইবন কাসীর যোগ করেন পাথরে আঘাতের ঘটনা। তাঁর ব্যাখ্যায় স্পষ্ট নিদর্শন মানে মূসা (আঃ)-এর সত্যতার অকাট্য দলিল।"
+          },
+          {
+            "en": "Mujahid, in at-Tabari, leaves the list open: what Allah mentioned in the Qur'an and what He did not mention. At-Tabari's own paraphrase has Allah say that He sent them His proofs in succession, by the hands of His prophets and messengers. The stories are told elsewhere: 2:57 has the cloud, the manna and the quails, 7:138 the far shore of the sea, and 17:101 the nine signs. What this verse brings forward is their number. Kam asks about sign after sign.",
+            "bn": "তাবারীতে মুজাহিদ তালিকাটা খোলা রাখেন: আল্লাহ কুরআনে যা বলেছেন, আর যা বলেননি, সবই। তাবারীর নিজের ভাষ্যে আল্লাহ বলছেন, তিনি নবী ও রাসূলদের হাতে একের পর এক প্রমাণ তাদের কাছে পাঠিয়েছেন। ঘটনাগুলো বলা আছে অন্য জায়গায়। মেঘ, মান্না আর সালওয়ার কথা ২:৫৭ আয়াতে, সাগরের ওপারের কথা ৭:১৩৮ আয়াতে, নয়টি নিদর্শনের কথা ১৭:১০১ আয়াতে। এ আয়াত সামনে আনে তাদের সংখ্যাটা। কাম শব্দটি জিজ্ঞেস করে নিদর্শনের পর নিদর্শনের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Read in Their Books",
+          "bn": "কিতাবের পাতায় যে নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "There is another answer. Al-Qurtubi puts it first, as what the verse intends: how many a sign came to them about Muhammad ﷺ, making him known and pointing to him. Al-Baghawi records it second, under it is said: the indications of his prophethood that Allah gave them in the Torah and the Injil. The Muyassar also looks to scripture, clear signs in their books that would guide them to the truth. On this reading the signs were not only things once seen by a shore; they were still there to be read.",
+            "bn": "আরেকটি জবাবও আছে। কুরতুবী সেটিকেই আগে রাখেন, আয়াতের উদ্দেশ্য হিসেবে: মুহাম্মাদ ﷺ-এর ব্যাপারে কত নিদর্শন তাদের কাছে এসেছে, যা দিয়ে তাঁকে চেনা যায়, যা তাঁর দিকে ইশারা করে। বাগাভী কথাটি আনেন পরে, 'বলা হয়' বলে: তাওরাত ও ইঞ্জিলে আল্লাহ তাঁর নবুওতের যেসব প্রমাণ তাদের দিয়েছিলেন। মুয়াসসারও তাকায় কিতাবের দিকে: তাদের কিতাবে থাকা স্পষ্ট নিদর্শন, যা তাদের সত্যের পথ দেখাত। এভাবে পড়লে নিদর্শন কেবল সাগরপাড়ে একদিন দেখা ঘটনা নয়। তা তখনো পড়ার জন্য খোলা ছিল।"
+          },
+          {
+            "en": "As-Sa'di's wording has room for both: signs that point to the truth and to the truthfulness of the messengers. At-Tabari too speaks of the earlier messengers and of the Prophet ﷺ together, as those whom the Children of Israel were commanded to believe. So the two answers are left side by side here. In both of them the thing given was clear. What went wrong, as these commentators tell it, was not a shortage of evidence. Ibn Kathir says that in spite of all this, many of them turned away.",
+            "bn": "সা'দীর কথায় দুটোরই জায়গা আছে: এমন নিদর্শন, যা সত্যের দিকে আর রাসূলদের সত্যবাদিতার দিকে ইশারা করে। তাবারীও আগের রাসূলদের কথা আর নবী ﷺ-এর কথা একসঙ্গেই বলেন। বনী ইসরাঈলকে তাঁদের সবাইকে সত্য বলে মানতে বলা হয়েছিল। তাই দুটি জবাব এখানে পাশাপাশিই থাকল। দুটোতেই, যা দেওয়া হয়েছিল তা ছিল স্পষ্ট। এই তাফসীরকারদের বর্ণনায় গোলমালটা প্রমাণের অভাবে হয়নি। ইবন কাসীর বলেন, এত কিছুর পরও তাদের অনেকে মুখ ফিরিয়ে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Word Becomes Favour",
+          "bn": "নিদর্শন থেকে নিয়ামত"
+        },
+        "p": [
+          {
+            "en": "Then the word changes. The verse asked about signs, and it warns about a favour: wa-man yubaddil ni'mata Allahi, whoever changes the favour of Allah. As-Sa'di makes the join. The clear signs were themselves the favour, one that called for thanks, and the thanks it called for were not given. A proof that reaches me is something I was given, like food or health, and it can be received with gratitude or left lying where it fell.",
+            "bn": "এবার শব্দটা বদলে যায়। আয়াত জিজ্ঞেস করেছিল নিদর্শনের কথা, সাবধান করছে নিয়ামতের কথা বলে: ওয়া মাই ইউবাদ্দিল নি'মাতাল্লাহ, যে কেউ আল্লাহর নিয়ামত বদলে ফেলে। দুটোকে জুড়ে দেন সা'দী। স্পষ্ট নিদর্শনগুলোই ছিল সেই নিয়ামত, যার জন্য শোকর পাওনা ছিল, অথচ সে শোকর আদায় হয়নি। যে দলিল আমার কাছে পৌঁছায়, সেটাও খাবার বা সুস্থতার মতোই একটা দান। শোকর করে হাতে নেওয়া যায়, আবার যেখানে পড়েছে সেখানে ফেলেও রাখা যায়।"
+          },
+          {
+            "en": "Which favour does the warning mean? At-Tabari: Islam, and the laws of His religion that He made binding. The Muyassar: His religion. Al-Baghawi lists the Book of Allah, then the covenant of Allah, then a third view, that it means whoever denies the evidence of Muhammad's ﷺ prophethood. Al-Qurtubi quotes at-Tabari and calls his view close to the explanation he had already given, that they changed what was in their books and denied the Prophet ﷺ. The names differ, and each stays with its owner. All of them speak of guidance, not of wealth.",
+            "bn": "কোন নিয়ামতের কথা বলা হচ্ছে? তাবারী বলেন, ইসলাম, আর আল্লাহ তাঁর দ্বীনের যেসব বিধান ফরজ করেছেন। মুয়াসসার বলে, তাঁর দ্বীন। বাগাভী প্রথমে বলেন আল্লাহর কিতাব, তারপর আল্লাহর অঙ্গীকার। তৃতীয় মতে, এখানে সেই লোকের কথা, যে মুহাম্মাদ ﷺ-এর নবুওতের প্রমাণ অস্বীকার করে। কুরতুবী তাবারীর মতটি এনে বলেন, তা তাঁর আগের ব্যাখ্যার কাছাকাছি। সেই ব্যাখ্যা হলো, তারা নিজেদের কিতাবে যা ছিল তা বদলেছে আর নবী ﷺ-কে অস্বীকার করেছে। নামগুলো আলাদা, যার কথা তার নামেই থাকল। তবে সবাই বলছেন হেদায়েতের কথা, ধন-সম্পদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Thing in Another's Place",
+          "bn": "একটার জায়গায় আরেকটা"
+        },
+        "p": [
+          {
+            "en": "What is it to change a favour? At-Tabari glosses the verb with yughayyir, to alter: a person alters what he pledged to Allah about Islam, entering it and acting on it, and disbelieves in it. The early voices he gathers are brief. Mujahid: he disbelieves in it. As-Suddi: he exchanges it for disbelief. Ar-Rabi': he is ungrateful for His favour. Ibn Kathir reads it as an exchange, disbelief in the signs taken in place of faith in them. 14:28 uses the same verb, and the reflection there follows it further.",
+            "bn": "নিয়ামত বদলানো মানে কী? তাবারী ক্রিয়াটির অর্থ করেন ইউগায়্যির, পাল্টে ফেলা। ইসলামে ঢোকা আর সে অনুযায়ী চলার যে অঙ্গীকার আল্লাহর সঙ্গে, মানুষ তা পাল্টে ফেলে আর তাকে অস্বীকার করে। আগের যুগের যাঁদের কথা তিনি জড়ো করেন, তাঁদের কথা ছোট। মুজাহিদ: সে তা অস্বীকার করে। সুদ্দী: সে তা কুফর দিয়ে বদলে নেয়। রাবী': সে তাঁর নিয়ামতের নাশোকরি করে। ইবন কাসীর এখানে দেখেন এক বিনিময়, নিদর্শনে ঈমানের বদলে নিদর্শনকে অস্বীকার। ১৪:২৮ আয়াতেও এই একই ক্রিয়া আছে, সেখানকার আলোচনা একে আরও দূর পর্যন্ত অনুসরণ করে।"
+          },
+          {
+            "en": "As-Sa'di explains why ingratitude is called changing at all. When Allah gives someone a favour, religious or worldly, and he does not thank Him for it or do what it requires, it fades and leaves him, and disbelief and sins come into its place. So the exchange has happened. Whoever thanks Allah and gives the favour its right finds that it stays and continues, and Allah gives him more of it. 14:7 makes that promise in its own words, and 13:11 speaks of how the good a people enjoy is changed.",
+            "bn": "নাশোকরিকে বদলানো বলা হলো কেন, সা'দী তা বুঝিয়ে দেন। আল্লাহ কাউকে দ্বীনের বা দুনিয়ার কোনো নিয়ামত দিলেন। সে শোকর করল না, নিয়ামতের যা দাবি তা-ও পূরণ করল না। তখন নিয়ামতটা ক্ষয়ে যায়, হাতছাড়া হয়, আর তার জায়গায় এসে বসে কুফর ও গুনাহ। অদলবদলটা এভাবেই ঘটে যায়। আর যে আল্লাহর শোকর করে, নিয়ামতের হক আদায় করে, তার নিয়ামত টিকে থাকে, চলতে থাকে, আল্লাহ তা আরও বাড়িয়ে দেন। ১৪:৭ আয়াত এই ওয়াদা নিজের ভাষায় দেয়, আর কোনো জাতির ভালো অবস্থা কীভাবে বদলায় তা বলে ১৩:১১।"
+          },
+          {
+            "en": "The verse sets a condition: min ba'di ma ja'at-hu, after it has come to him. The Muyassar spells it out: after he has known it, and the proof has been established against him by it. So the warning concerns what a person does with something that truly reached him. Whom it has reached, and how clearly, is known to Allah. The verse does not hand that judgement to us.",
+            "bn": "আয়াত একটা শর্ত রাখে: মিম বা'দি মা জাআতহু, তার কাছে এসে যাওয়ার পর। মুয়াসসার তা খুলে বলে: নিয়ামতটা চেনার পর, আর তা দিয়ে তার বিরুদ্ধে প্রমাণ দাঁড়িয়ে যাওয়ার পর। অর্থাৎ সাবধানবাণীটা সেই জিনিস নিয়ে, যা সত্যিই মানুষের কাছে পৌঁছেছে, তারপর সে তা দিয়ে কী করল। কার কাছে পৌঁছেছে, কতটা স্পষ্টভাবে পৌঁছেছে, তা আল্লাহ জানেন। সে বিচারের ভার আয়াত আমাদের হাতে দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whoever, With No Name Given",
+          "bn": "যে কেউ, কারও নাম নেই"
+        },
+        "p": [
+          {
+            "en": "The warning does not say if they change it. It says wa-man, whoever. Al-Qurtubi calls this a general wording that covers everyone, though those pointed to are the Children of Israel. He brings the disbelievers of Quraysh under it too: the sending of Muhammad ﷺ among them was a favour, and they put disbelief where acceptance and thanks belonged. Ibn Kathir likewise sets 14:28 and 14:29 beside this verse. At-Tabari's closing paraphrase stays nearer the first hearers, calling those who believed in the Torah to enter Islam wholly.",
+            "bn": "সাবধানবাণীতে বলা হয়নি, তারা যদি বদলায়। বলা হয়েছে ওয়া মান, যে কেউ। কুরতুবীর মতে শব্দটি ব্যাপক, সবাইকে ধরে, যদিও ইশারাটা বনী ইসরাঈলের দিকে। কুরাইশের কাফেরদেরও তিনি এর ভেতরে আনেন। তাদের মাঝে মুহাম্মাদ ﷺ-কে পাঠানো ছিল এক নিয়ামত, আর যেখানে কবুল করা ও শোকর করার কথা, সেখানে তারা বসিয়েছে কুফর। ইবন কাসীরও এ আয়াতের পাশে রাখেন ১৪:২৮ আর ১৪:২৯। তাবারীর শেষ কথাটি প্রথম শ্রোতাদের কাছাকাছি থাকে: তাওরাতে যারা ঈমান এনেছে, তাদের তিনি পুরোপুরি ইসলামে ঢোকার ডাক শোনান।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what certain people did with what they were given, and Ibn Kathir's word for them is many, not all. It licenses nothing against any living person or community, Jews today included, and it says nothing about any present-day state. Nor does it place its reader above the people who were asked. Their history is put before Muslims with the word whoever attached to it. A reader who hears only their name in this verse has missed the word that was meant for him as well.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কিছু মানুষ যা পেয়েছিল তা দিয়ে কী করেছিল, আয়াত তার বর্ণনা দেয়। ইবন কাসীর তাদের বেলায় বলেন 'অনেকে', সবাই নয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, আজকের ইহুদিদের বিরুদ্ধেও না। এখনকার কোনো রাষ্ট্র নিয়েও এখানে কোনো কথা নেই। যাদের জিজ্ঞেস করা হয়েছিল, পাঠককেও আয়াত তাদের উপরে তুলে বসায় না। মুসলমানের সামনে তাদের ইতিহাস এসেছে 'যে কেউ' শব্দটি সঙ্গে নিয়ে। এ আয়াতে যে শুধু তাদের নামটাই শোনে, তার নিজের জন্য বলা শব্দটা কান এড়িয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walking in the Heel's Track",
+          "bn": "গোড়ালির দাগ ধরে"
+        },
+        "p": [
+          {
+            "en": "Fa-inna Allaha shadidu al-'iqab: then Allah is severe in punishment. Al-Qurtubi calls it a statement that carries a threat. He traces 'iqab to 'aqib, the heel, as if the punisher walks after a person in the tracks of his heel, and he concludes that punishment is what comes behind the sin. At-Tabari ties it to the penalty Allah warned of for disbelieving in the favour. The verse names no time for it and no form. That is a reason to turn round early.",
+            "bn": "ফাইন্নাল্লাহা শাদীদুল ইকাব: তবে আল্লাহ শাস্তিদানে কঠোর। কুরতুবী বলেন, এ এমন এক খবর, যার ভেতরে হুঁশিয়ারি আছে। ইকাব শব্দটি তিনি মেলান আকিব, অর্থাৎ গোড়ালির সঙ্গে। যে শাস্তি দেয়, সে যেন মানুষের গোড়ালির দাগ ধরে পেছনে পেছনে চলে। তাই তাঁর কথায়, শাস্তি হলো গুনাহের পিছু পিছু আসা জিনিস। তাবারী একে জোড়েন সেই সাজার সঙ্গে, নিয়ামত অস্বীকারের জন্য আল্লাহ যার ভয় দেখিয়েছেন। আয়াত এর কোনো সময় বলে না, ধরনও বলে না। আগেভাগে ফিরে আসার কারণ এটাই।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an gives the history behind the threat: the Torah, the rescue from Pharaoh, the manna and quails, a line of prophets, each met with refusal or thanklessness, and consequences that followed. What it draws from them is a law that stops at no single people. Anyone who changes Allah's blessings or clear signs after they have come to him, when he should have followed their guidance, is punished severely.",
+            "bn": "এই হুঁশিয়ারির পেছনের ইতিহাস মাআরিফুল কুরআন তুলে ধরে: তাওরাত, ফেরাউনের হাত থেকে মুক্তি, মান্না আর সালওয়া, একের পর এক নবী। প্রতিটির জবাবে এসেছে অস্বীকার বা নাশোকরি, আর তার পরিণামও এসেছে। এগুলো থেকে মাআরিফ যে নিয়ম বের করে, তা কোনো একটা জাতিতে আটকে থাকে না। আল্লাহর নিয়ামত বা স্পষ্ট নিদর্শন কাছে আসার পর যার উচিত ছিল তার দেখানো পথে চলা, অথচ সে তা বদলে ফেলল, তার শাস্তি কঠোর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Many Was I Given?",
+          "bn": "আমাকে কত দেওয়া হয়েছে?"
+        },
+        "p": [
+          {
+            "en": "The commentaries read here name no occasion for this verse and attach no saying of the Prophet ﷺ to it. Two general narrations, not tied to it, stand close to its meaning. In Sahih Muslim (2739), Ibn 'Umar (RA) passes on a supplication of the Prophet ﷺ seeking refuge from the loss of Allah's favour; its wording is in the reflection on 7:91. In Sahih al-Bukhari (3464), three men of the Children of Israel are healed and enriched, and one, who had been blind, remembers Who gave it. 2:263 tells their story.",
+            "bn": "এখানে পড়া তাফসীরগুলো এ আয়াত নাজিলের কোনো উপলক্ষ বলে না, নবী ﷺ-এর কোনো হাদীসও এর সঙ্গে জোড়ে না। দুটি সাধারণ হাদীস এর অর্থের কাছাকাছি দাঁড়ায়, যদিও এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ মুসলিমে (২৭৩৯) ইবন উমর (রাঃ) নবী ﷺ-এর একটি দু'আ পৌঁছে দেন, যাতে আল্লাহর নিয়ামত হারানো থেকে আশ্রয় চাওয়া হয়েছে। এর শব্দগুলো আছে ৭:৯১ আয়াতের আলোচনায়। সহীহ বুখারীতে (৩৪৬৪) বনী ইসরাঈলের তিনজন মানুষ সুস্থতা আর সম্পদ পায়। তাদের একজন, যে আগে অন্ধ ছিল, মনে রাখে কে তাকে দিয়েছেন। ঘটনাটা আছে ২:২৬৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So the people questioned here also gave us a man who answered well. Now the question comes to me. How many was I given? A Qur'an I can open and understand, a parent who taught me al-Fatihah, a warning that came in time. Then the harder half: what stands today where the thanks should be? Perhaps only a screen, or the habit of saying later. That is not the denial these commentators describe, yet a favour left unused is worth noticing early.",
+            "bn": "অর্থাৎ যে জাতিকে এখানে প্রশ্ন করা হচ্ছে, সুন্দর জবাব দেওয়া একজন মানুষও আমরা তাদের মধ্যেই পাই। এবার প্রশ্নটা আমার কাছে। আমাকে কত দেওয়া হয়েছে? খুলে পড়া আর বোঝার মতো কুরআন, সূরা ফাতিহা শিখিয়ে দেওয়া মা কিংবা বাবা, ঠিক সময়ে আসা একটা সাবধানবাণী। তারপর কঠিন অংশটা: যেখানে শোকর থাকার কথা, আজ সেখানে কী বসে আছে? হয়তো শুধু একটা মোবাইলের পর্দা, কিংবা 'পরে করব' বলার অভ্যাস। তাফসীরকারেরা যে অস্বীকারের কথা বলেন, এ তা নয়। তবু পড়ে থাকা নিয়ামতের দিকে আগেভাগেই চোখ যাওয়া ভালো।"
+          },
+          {
+            "en": "One thing can be done tonight. Take a single favour of guidance, one prayer, one page, one piece of advice that was true, and thank Allah for it by name. Then do what it asks. Those are as-Sa'di's two halves, thanking the Giver and giving the gift its right, and he says that a favour treated so remains and grows. The Children of Israel were asked how many signs they had been given. I can ask myself the same, and then ask what I did next.",
+            "bn": "আজ রাতেই একটা কাজ করা যায়। হেদায়েতের একটিমাত্র নিয়ামত বেছে নিন: এক ওয়াক্ত নামাজ, কুরআনের একটা পাতা, কিংবা কারও দেওয়া একটা খাঁটি উপদেশ। নাম ধরে তার জন্য আল্লাহর শোকর করুন। তারপর সেটা যা চায়, তা করুন। সা'দীর কথার দুই ভাগ এটাই: দাতার শোকর, আর দানের হক আদায়। তিনি বলেন, এভাবে রাখা নিয়ামত টিকে থাকে, বাড়েও। বনী ইসরাঈলকে জিজ্ঞেস করা হয়েছিল, কত নিদর্শন তারা পেয়েছে। নিজেকেও আমি সেটা জিজ্ঞেস করতে পারি। তারপর জিজ্ঞেস করতে পারি, পাওয়ার পর আমি কী করেছি।"
+          }
+        ]
+      }
+    ]
+  },
   "2:212": {
     "sections": [
       {

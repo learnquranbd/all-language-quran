@@ -76241,6 +76241,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah today for food that truly feeds you, share some of it with someone hungry, and ask Him humbly now for safety from the Fire.",
     "lessonBn": "যে খাবার সত্যিই আপনাকে পুষ্টি দেয়, তার জন্য আজ আল্লাহর শুকরিয়া করুন, ক্ষুধার্ত কাউকে তা থেকে দিন, আর জাহান্নাম থেকে বাঁচার জন্য এখনই মিনতি করে দোয়া করুন।"
+  },
+  "2:211": {
+    "reflectionEn": "A question is sent to a people with a long memory: how many clear signs were you given? The verse gives no figure. A sea had opened, food had come down, prophets had followed one another, and still many turned away. Then the verse stops naming anyone and says whoever. Whoever changes the favour of Allah after it has come to him. That word reaches my own door. I have been given faith, a Book I can open tonight, people who taught me to pray. A favour is seldom thrown away in one day. It goes unthanked, then unused, and something else quietly takes its place. So before I study anyone else's history, let me ask about mine: how many was I given, and what did I do with them?",
+    "reflectionBn": "লম্বা স্মৃতির এক জাতির কাছে প্রশ্ন যাচ্ছে: কত স্পষ্ট নিদর্শন তোমাদের দেওয়া হয়েছিল? আয়াত নিজে কোনো সংখ্যা বলে না। সাগর ফাঁক হয়েছিল, খাবার নেমেছিল, একের পর এক নবী এসেছিলেন, তবু অনেকেই মুখ ফিরিয়ে নিয়েছে। এরপর আয়াত আর কারও নাম নেয় না, বলে: যে কেউ। আল্লাহর নিয়ামত কাছে আসার পর যে কেউ তা বদলে ফেলে। এই শব্দটা আমার দরজাতেও এসে দাঁড়ায়। আমি ঈমান পেয়েছি, আজ রাতেই খুলে পড়া যায় এমন কিতাব পেয়েছি, নামাজ শেখানোর মানুষ পেয়েছি। নিয়ামত কেউ সাধারণত এক দিনে ছুড়ে ফেলে না। আগে শোকর বাদ পড়ে, তারপর ব্যবহার, তারপর চুপচাপ অন্য কিছু এসে তার জায়গা নেয়। তাই অন্যের ইতিহাস ঘাঁটার আগে নিজেকেই জিজ্ঞেস করি: আমি কত পেয়েছি, আর তা দিয়ে কী করেছি?",
+    "pointsEn": [
+      "If I were asked tonight how many clear signs of Allah's care I have been given, which three would I name first?",
+      "Which gift of guidance have I stopped thanking Him for because I have had it so long?",
+      "What has slowly taken the place of something good that I used to do?",
+      "When I read about the failings of an earlier people, do I look for myself in the verse, or only for them?",
+      "What true advice reached me this year that I understood and still have not acted on?"
+    ],
+    "pointsBn": [
+      "আজ রাতে যদি জিজ্ঞেস করা হয়, আল্লাহর যত্নের কত স্পষ্ট নিদর্শন আমি পেয়েছি, প্রথমে কোন তিনটির কথা বলব?",
+      "হেদায়েতের কোন দানটা এত দিন ধরে হাতে আছে যে তার শোকর করাই ছেড়ে দিয়েছি?",
+      "আগে যে ভালো কাজটা করতাম, ধীরে ধীরে কোন জিনিস তার জায়গা নিয়ে নিয়েছে?",
+      "আগের কোনো জাতির ভুলের কথা পড়ার সময় আমি কি আয়াতের ভেতরে নিজেকে খুঁজি, নাকি শুধু তাদেরই দেখি?",
+      "এ বছর কোন সত্য উপদেশটা আমার কাছে এসেছিল, যা বুঝেছি, অথচ এখনো মানিনি?"
+    ],
+    "lessonEn": "Treat every clear sign and every piece of guidance as a favour from Allah: thank Him for it and act on it, before something else takes its place.",
+    "lessonBn": "প্রতিটি স্পষ্ট নিদর্শন আর হেদায়েতের প্রতিটি কথাকে আল্লাহর নিয়ামত জানুন; অন্য কিছু তার জায়গা নেওয়ার আগেই শোকর করুন আর সে অনুযায়ী চলুন।"
   }
 };
 
