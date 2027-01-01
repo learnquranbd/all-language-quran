@@ -3727,6 +3727,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Words on Two Gardens",
+          "bn": "দুই বাগান নিয়ে দুই শব্দ"
+        },
+        "p": [
+          {
+            "en": "Dhawata afnan. That is the whole verse, two Arabic words. At 55:46 two gardens were promised to whoever feared the standing before his Lord, and at 55:47 the refrain asked its question. Now, Ibn Kathir says, Allah describes those two gardens. The description comes in steps, with the refrain between them: afnan here, flowing springs at 55:50, fruit in pairs at 55:52. Who receives the gardens, and what the two might be, is discussed in the reflection on 55:46 and 55:47. This article stays with the first thing the surah says about them.",
+            "bn": "যাওয়াতা আফনান। আরবিতে এই দুটি শব্দেই গোটা আয়াত। ৫৫:৪৬ আয়াতে দুটি বাগানের ওয়াদা এসেছে তার জন্য, যে তার রবের সামনে দাঁড়ানোকে ভয় করেছে। ৫৫:৪৭ আয়াতে এসেছে সেই বারবার ফিরে আসা প্রশ্ন। ইবন কাসীর বলেন, এবার আল্লাহ ওই দুই বাগানের বর্ণনা দিচ্ছেন। বর্ণনা এগোয় ধাপে ধাপে, মাঝে মাঝে প্রশ্নটি ফিরে আসে: এখানে আফনান, ৫৫:৫০ আয়াতে বয়ে চলা ঝরনা, ৫৫:৫২ আয়াতে জোড়ায় জোড়ায় ফল। বাগান দুটি কারা পাবে আর সেগুলো কী হতে পারে, সে আলোচনা আছে ৫৫:৪৬ ও ৫৫:৪৭ আয়াতের লেখায়। এখানে আমরা থাকছি বাগান দুটি সম্পর্কে সূরার প্রথম কথাটি নিয়ে।"
+          },
+          {
+            "en": "The first word is simple: having, or possessing. The second carries the weight, and the early commentators did not all hear it in the same way. Some heard colours and kinds. Some heard branches. Others heard tips that touch, shade falling on a wall, open space, or merit above other gardens. In at-Tabari alone there are four answers, each under the names of those who gave it. A verse of two words has a longer discussion behind it than its length suggests, and nearly all of it turns on the single word afnan.",
+            "bn": "প্রথম শব্দটি সহজ, মানে যার আছে। আসল ভার দ্বিতীয় শব্দে, আর প্রথম যুগের মুফাসসিরগণ সবাই সেটাকে একইভাবে শোনেননি। কেউ শুনেছেন রং আর রকমের কথা, কেউ ডালের কথা। অন্যরা শুনেছেন একে অন্যকে ছুঁয়ে থাকা ডগা, দেয়ালে পড়া ছায়া, খোলা জায়গা, কিংবা অন্য বাগানের উপর শ্রেষ্ঠত্ব। শুধু তাবারীতেই আছে চারটি উত্তর, প্রতিটির সঙ্গে যাঁরা তা বলেছেন তাঁদের নাম। দুই শব্দের আয়াত, অথচ পেছনের আলোচনা তার তুলনায় অনেক লম্বা। আর তার প্রায় সবটাই ঘোরে একটি শব্দকে ঘিরে: আফনান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Plural, Two Singulars",
+          "bn": "বহুবচন এক, একবচন দুই"
+        },
+        "p": [
+          {
+            "en": "The reason lies in the word itself. Afnan is a plural, and the commentators trace it to two different singulars. At-Tabari says its singular is fann, a kind or a sort. He explains it from how people speak: iftanna fulan fi hadithihi is said of a man who, in his talk, takes up several kinds and varieties of it. Al-Baghawi gives the same explanation in nearly the same words. On this path the gardens are described by their variety. What they hold is not of one sort but of many.",
+            "bn": "কারণটা শব্দের ভেতরেই। আফনান বহুবচন, আর মুফাসসিরগণ এর একবচন দেখান দুটি আলাদা শব্দে। তাবারীর মতে একবচন হলো ফান্ন, মানে রকম বা প্রকার। মানুষের মুখের কথা দিয়ে তিনি তা বোঝান: কেউ কথা বলতে বলতে নানা রকম ও নানা ধরনের প্রসঙ্গে গেলে বলা হয়, ইফতান্না ফুলানুন ফী হাদীসিহী। বাগাভীও প্রায় একই ভাষায় এ ব্যাখ্যা দেন। এ পথে হাঁটলে বাগান দুটির পরিচয় তাদের বৈচিত্র্যে। সেখানে যা আছে তা এক রকমের নয়, বহু রকমের।"
+          },
+          {
+            "en": "The other singular is fanan, a branch. Al-Qurtubi gives both side by side: for colours of fruit the singular is fann, and for branches, which is Mujahid's reading, it is fanan. Al-Baghawi is more exact about the shape, calling the fanan a branch that is straight along its length. Al-Qurtubi adds that a tree called fanna' is one that has such branches, and that afnan can be made plural once more, as afanin. One written word in the verse therefore answers to two singulars, and the verse does not stop to say which.",
+            "bn": "অন্য একবচনটি হলো ফানান, মানে ডাল। কুরতুবী দুটোকে পাশাপাশি রাখেন। অর্থ ফলের নানা রং হলে একবচন ফান্ন। আর অর্থ ডাল হলে, যা মুজাহিদের মত, একবচন ফানান। ডালটা কেমন, বাগাভী তা আরও নির্দিষ্ট করে বলেন: লম্বালম্বি সোজা ডাল। কুরতুবী যোগ করেন, যে গাছের এমন ডাল আছে তাকে বলে ফান্না, আর আফনানকে আবার বহুবচন করলে হয় আফানীন। তাই আয়াতে লেখা শব্দ একটাই, কিন্তু তার একবচন দুটি। কোনটি উদ্দেশ্য, আয়াত থেমে তা বলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Colours and Kinds of Delight",
+          "bn": "নানা রং, নানা স্বাদের সুখ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari puts his own choice first: dhawata alwan, having colours. He brings it from Ibn 'Abbas (RA) through Sa'id ibn Jubayr, from Mujahid, and from Abu Sinan. Ad-Dahhak makes it more particular: colours of fruit. Al-Qurtubi gives that fuller wording to Ibn 'Abbas (RA) and others, and al-Baghawi gives it to Sa'id ibn Jubayr and ad-Dahhak. Ibn Kathir adds further names who said the like, among them al-Hasan, as-Suddi and Khusayf. In the commentaries read here, no other reading has so long a list of early voices behind it.",
+            "bn": "তাবারী নিজের পছন্দের অর্থটি আগে দেন: যাওয়াতা আলওয়ান, নানা রঙের। এ কথা তিনি আনেন সাঈদ ইবন জুবায়রের সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর মুজাহিদ ও আবু সিনান থেকে। দাহহাক একে আরও নির্দিষ্ট করেন: ফলের নানা রং। কুরতুবী এই পূর্ণতর কথাটি দেন ইবন আব্বাস (রাঃ) ও অন্যদের নামে, আর বাগাভী দেন সাঈদ ইবন জুবায়র ও দাহহাকের নামে। একই কথা যাঁরা বলেছেন, ইবন কাসীর তাঁদের তালিকায় আরও নাম যোগ করেন, যেমন হাসান, সুদ্দী ও খুসাইফ। এখানে পড়া তাফসীরগুলোতে আর কোনো অর্থের পেছনে প্রথম যুগের এত মানুষের নাম নেই।"
+          },
+          {
+            "en": "Because at-Tabari ties these colours to fann, a kind, the reading reaches beyond what the eye sees. Ibn Kathir explains it in that wider sense: the meaning of this saying is that the two gardens hold many sorts of pleasures, and he notes that at-Tabari chose it. As-Sa'di gives it as one of two possible meanings: having kinds and varieties from every class of delight. Heard this way, the two words can serve as a heading. The springs, the fruit and the couches of the coming verses are then some of the kinds already announced.",
+            "bn": "তাবারী এই রংকে জুড়ে দেন ফান্ন, অর্থাৎ রকমের সঙ্গে। তাই অর্থটা চোখে দেখা রঙে আটকে থাকে না। ইবন কাসীর একে এই বড় অর্থেই বোঝান: এ কথার মানে, দুই বাগানে আছে নানা রকমের সুখ ও স্বাদ। তিনি এও জানান যে তাবারী এটিই বেছে নিয়েছেন। সা'দী একে রাখেন সম্ভাব্য দুই অর্থের একটি হিসেবে: সব শ্রেণির নিয়ামতের নানা প্রকার ও ধরন সেখানে আছে। এভাবে শুনলে শব্দ দুটিকে একটা শিরোনাম বলে ধরা যায়। সামনের আয়াতগুলোর ঝরনা, ফল আর শয্যা তখন সেই আগে বলে দেওয়া রকমগুলোরই কয়েকটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Branch a Dove Sings On",
+          "bn": "যে ডালে ঘুঘু গায়"
+        },
+        "p": [
+          {
+            "en": "The second reading is plainer: aghsan, branches. At-Tabari has it from Mujahid, by a chain that includes an unnamed man of Basra. Al-Baghawi gives it as the view of Mujahid, 'Ikrima and al-Kalbi. Ibn Kathir's own gloss begins here: fresh, beautiful branches that carry every ripe and excellent fruit. Al-Muyassar likewise speaks of fresh branches of fruits, and as-Sa'di of many flourishing trees with soft boughs, bearing ripe, plentiful and delicious fruit. These glosses praise the branches for their freshness and for what they bear.",
+            "bn": "দ্বিতীয় অর্থটি আরও সাদামাটা: আগসান, মানে ডালপালা। তাবারী এটি এনেছেন মুজাহিদ থেকে, এমন সনদে যেখানে বসরার এক ব্যক্তির নাম বলা হয়নি। বাগাভীর কাছে এটি মুজাহিদ, ইকরিমা ও কালবীর মত। ইবন কাসীরের নিজের ব্যাখ্যাও এখান থেকেই শুরু: সতেজ সুন্দর ডাল, যা সব রকমের পাকা ও উৎকৃষ্ট ফল বহন করে। মুয়াসসারও বলে ফলফলাদির সতেজ ডালের কথা। সা'দী বলেন অনেক ঝলমলে গাছের কথা, যার শাখা কোমল, আর তাতে আছে পাকা, প্রচুর ও সুস্বাদু ফল। এসব ব্যাখ্যায় ডালের প্রশংসা দুই কারণে: তার সতেজতা আর তার ফল।"
+          },
+          {
+            "en": "To show the word in use, al-Qurtubi turns to poetry. An-Nabigha has a dove weeping and singing upon a fanan. Another poet describes two birds that spent the night at the top of a fanan, repeating tunes dhat alwan, of many kinds. Al-Qurtubi explains that by tunes the poet meant languages. He does not remark on it, but the line happens to hold both sides of this discussion: a fanan for the birds to sit on, and alwan in what they sing. In these lines a fanan is the place where a bird settles and is heard.",
+            "bn": "শব্দটির ব্যবহার দেখাতে কুরতুবী কবিতার কাছে যান। নাবিগার কবিতায় এক ঘুঘু ফানানের উপর বসে কাঁদে আর গায়। আরেক কবি বলেন দুটি পাখির কথা, যারা রাত কাটিয়েছে এক ফানানের চূড়ায়, আর বারবার গেয়েছে যাতা আলওয়ান, অর্থাৎ নানা রকমের সুর। কুরতুবী বুঝিয়ে দেন, সুর বলতে কবি বুঝিয়েছেন ভাষা। তিনি আলাদা করে বলেননি, তবে এই এক লাইনেই আলোচনার দুটো দিক এসে গেছে: পাখির বসার জন্য ফানান, আর তাদের গানে আলওয়ান। এসব কবিতায় ফানান সেই জায়গা, যেখানে পাখি এসে বসে আর তার ডাক শোনা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Tips Touch",
+          "bn": "যেখানে ডগায় ডগা ছোঁয়"
+        },
+        "p": [
+          {
+            "en": "Some looked at what branches do together. In another report in at-Tabari, by a different chain, Ibn 'Abbas (RA) says: in what lies between the tips of their trees, meaning that they touch one another like trellised plants. Ibn Kathir records from 'Ata' al-Khurasani and a number of others that afnan are the branches of trees, touching one another. Ma'arif al-Qur'an draws out the result: trees abounding in branches, and so dense shade and abundant fruit. What is praised here is closeness, boughs grown so full that they meet.",
+            "bn": "কেউ কেউ দেখেছেন, ডালগুলো একসঙ্গে মিলে কী করে। তাবারীতে ভিন্ন সনদে আরেকটি বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, কথাটা গাছগুলোর ডগার মাঝখানের জায়গা নিয়ে। মানে, মাচায় তোলা লতার মতো তারা একে অন্যকে ছুঁয়ে থাকে। ইবন কাসীর আতা আল-খুরাসানী ও আরও কয়েকজন থেকে আনেন, আফনান হলো গাছের এমন ডাল যা পরস্পরকে ছোঁয়। এর ফল কী, তা বলে মাআরিফুল কুরআন: গাছে ডালপালা প্রচুর, তাই ছায়া ঘন আর ফলও অঢেল। এখানে প্রশংসা ঘনিষ্ঠতার। ডালগুলো এত ভরা যে একটা গিয়ে আরেকটায় মেশে।"
+          },
+          {
+            "en": "'Ikrima followed the branches to the wall. Afnan, he said, is the shade of the branches on the walls, and he cited a couplet about a dove calling from a branch. Al-Qurtubi reports the same meaning from Mujahid as well. Al-Hasan, in al-Baghawi, says simply: having shades. The shade of Paradise has a firm narration of its own, about a tree in whose shade a rider could travel for a hundred years. It points to 56:30 and is quoted in the reflection there; none of the commentaries read here brings it to this verse.",
+            "bn": "ইকরিমা ডাল থেকে চোখ নিয়ে গেছেন দেয়ালে। তাঁর কথায় আফনান হলো দেয়ালের উপর ডালপালার ছায়া। প্রমাণ হিসেবে তিনি শোনান দুই লাইনের কবিতা, যেখানে ডালে বসে এক ঘুঘু ডাকছে। কুরতুবী একই অর্থ মুজাহিদ থেকেও বর্ণনা করেন। বাগাভীতে হাসানের কথা আরও ছোট: ছায়াময়। জান্নাতের ছায়া নিয়ে আলাদা একটি মজবুত হাদীস আছে, এমন এক গাছের কথা যার ছায়ায় আরোহী একশ বছর চলতে পারে। সেটি ৫৬:৩০ আয়াতের দিকে ইশারা করে, আর সেখানকার লেখাতেই তা উদ্ধৃত হয়েছে। এখানে পড়া কোনো তাফসীর হাদীসটিকে এই আয়াতে আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Courtyards, Room and Merit",
+          "bn": "আঙিনা, প্রশস্ততা ও মর্যাদা"
+        },
+        "p": [
+          {
+            "en": "Qatada took the word in another direction. At-Tabari has two reports from him: that it means the merit and spaciousness of the two gardens over whatever is besides them, and, more briefly, that they have merit over whatever is besides them. Al-Baghawi and al-Qurtubi carry his view too. Ar-Rabi' ibn Anas, in Ibn Kathir, says wasi'ata al-fina', wide in their courtyards. At-Tabari also passes on, without naming anyone, a saying that they have a surplus beyond everything. Here the word is heard as room and rank, not as leaf or fruit.",
+            "bn": "কাতাদা শব্দটিকে নিয়ে গেছেন অন্য দিকে। তাবারীতে তাঁর দুটি বর্ণনা আছে। একটিতে অর্থ হলো, বাকি সব কিছুর উপর এই দুই বাগানের শ্রেষ্ঠত্ব ও প্রশস্ততা। অন্যটি আরও ছোট: বাকি সব কিছুর উপর এ দুটির শ্রেষ্ঠত্ব আছে। বাগাভী ও কুরতুবীও তাঁর মতটি এনেছেন। ইবন কাসীরে রাবী ইবন আনাস বলেন, ওয়াসিআতাল ফিনা, মানে যার আঙিনা প্রশস্ত। কারও নাম না নিয়ে তাবারী আরেকটি কথাও জানান: সব কিছুর চেয়ে বাড়তি কিছু এ দুটির আছে। এখানে শব্দটি পাতা বা ফলের কথা বলছে না, বলছে জায়গা আর মর্যাদার কথা।"
+          },
+          {
+            "en": "Above which gardens, then? Ma'arif al-Qur'an points to the two described later in the surah. No such quality is mentioned for them, it says, and this may imply that they have less of it. The word may matters. The reflection on 55:64 sets out that comparison in full, with Ibn Kathir's argument for the higher grade of the first pair and the caution that silence about a quality does not prove it is missing. Qatada himself, in these reports, names no other pair. His words are wider than that: whatever is besides them.",
+            "bn": "তাহলে কোন বাগানের উপর এই শ্রেষ্ঠত্ব? মাআরিফুল কুরআন সূরার পরের দিকে বর্ণিত দুটি বাগানের কথা তোলে। সেগুলোর বেলায় এমন গুণের উল্লেখ নেই, আর এ থেকে হয়তো বোঝা যায় যে গুণটি সেখানে কিছু কম। এখানে হয়তো শব্দটা খেয়াল করার মতো। পুরো তুলনাটি আছে ৫৫:৬৪ আয়াতের লেখায়। প্রথম জোড়ার মর্যাদা বেশি, ইবন কাসীরের এই যুক্তি সেখানে আছে। সঙ্গে আছে এই সতর্কতাও যে কোনো গুণের উল্লেখ না থাকলেই প্রমাণ হয় না গুণটি নেই। এসব বর্ণনায় কাতাদা নিজে অন্য কোনো জোড়ার নাম নেননি। তাঁর কথা আরও ব্যাপক: এ দুটি ছাড়া আর যা কিছু আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Ata' Joins the Two",
+          "bn": "আতা মেলালেন দুই অর্থ"
+        },
+        "p": [
+          {
+            "en": "Must a reader choose? 'Ata' did not. Al-Baghawi says that he joined the two sayings: on every branch are kinds of fruit. Ibn Kathir has the same from him, every branch gathering kinds of fruit. The fanan is there and the fann is there, and the one carries the other. As-Sa'di sets down both meanings with a simple or between them. And Ibn Kathir, after reporting branches, shade, colours and wide courtyards, gives his own judgement: all these sayings are sound, and there is no contradiction between them, and Allah knows best.",
+            "bn": "পাঠককে কি একটা বেছে নিতেই হবে? আতা তা করেননি। বাগাভী বলেন, তিনি দুটি মতকে এক করেছেন: প্রতিটি ডালে আছে নানা রকমের ফল। ইবন কাসীরও তাঁর থেকে একই কথা আনেন, প্রতিটি ডাল নানা রকমের ফল জড়ো করে রাখে। এতে ফানানও রইল, ফান্নও রইল, একটি বহন করছে অন্যটিকে। সা'দী দুটো অর্থই লেখেন, মাঝে শুধু একটা অথবা বসিয়ে। আর ডাল, ছায়া, রং ও প্রশস্ত আঙিনার কথা বর্ণনা করার পর ইবন কাসীর নিজের রায় দেন: এসব কথার সবই সঠিক, এগুলোর মধ্যে কোনো বিরোধ নেই, আর আল্লাহই ভালো জানেন।"
+          },
+          {
+            "en": "At-Tabari works differently. He states one meaning as his own and places the rest under the words others said. That is a real difference in method, and it can be left standing. Yet the names themselves warn against drawing the lines too hard. Ibn 'Abbas (RA) is reported for colours and for tips that touch. Mujahid is reported for colours, for branches and for shade on the walls. 'Ikrima is reported for branches and for their shade. The same early teachers appear in more than one place, and Ibn Kathir's sentence leaves room for that.",
+            "bn": "তাবারীর পদ্ধতি আলাদা। একটি অর্থ তিনি নিজের মত হিসেবে বলেন, বাকিগুলো রাখেন 'অন্যরা বলেছেন' কথাটির নিচে। পদ্ধতির এই ফারাক সত্যিই আছে, একে যেমন আছে তেমনই থাকতে দেওয়া যায়। তবে নামগুলোই সাবধান করে দেয়, দাগ যেন খুব শক্ত করে টানা না হয়। ইবন আব্বাস (রাঃ) থেকে রঙের কথাও এসেছে, ছুঁয়ে থাকা ডগার কথাও এসেছে। মুজাহিদ থেকে এসেছে রং, ডাল আর দেয়ালের ছায়া। ইকরিমা থেকে এসেছে ডাল আর ডালের ছায়া। প্রথম যুগের একই শিক্ষকের নাম একাধিক জায়গায় আছে, আর ইবন কাসীরের কথাটি তার জন্য জায়গা রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports That Share the Word",
+          "bn": "যেসব বর্ণনায় শব্দটি আছে"
+        },
+        "p": [
+          {
+            "en": "No commentary read here brings a hadith that explains this verse, and none gives an occasion for its revelation. Two reports are mentioned because they contain the word. Ibn Kathir cites one from Asma' (RA) about the Lote Tree of the Utmost Boundary, in which fanan appears. At-Tirmidhi records it (2541) from Asma' bint Abi Bakr and grades it hasan gharib, so it is named here and not quoted. It speaks of that tree, not of these two gardens, and the tree has its own reflection at 53:14.",
+            "bn": "এখানে পড়া কোনো তাফসীর এমন হাদীস আনেনি যা এই আয়াতের ব্যাখ্যা করে, আর নাযিলের কোনো উপলক্ষও কেউ উল্লেখ করেনি। দুটি বর্ণনার কথা এসেছে কেবল শব্দটি সেগুলোতে আছে বলে। ইবন কাসীর আসমা (রাঃ) থেকে সিদরাতুল মুনতাহা নিয়ে একটি বর্ণনা আনেন, যাতে ফানান শব্দটি আছে। তিরমিযী (২৫৪১) এটি আসমা বিনত আবী বকর থেকে এনেছেন এবং হাসান গরীব বলেছেন। তাই এখানে শুধু নামটুকু বলা হলো, উদ্ধৃত করা হলো না। বর্ণনাটি ওই গাছ নিয়ে, এই দুই বাগান নিয়ে নয়। গাছটির আলোচনা আছে ৫৩:১৪ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi mentions the other, in which afanin is used of hair. He explains that a lock of hair was likened to a branch, and says that al-Harawi mentioned it. He gives neither a chain nor a grading, so nothing is built on it here. It shows only how far the word could travel, from a tree to a lock of hair. What can be said about this verse rests on the language and on the early teachers, and none of their explanations should be passed on as words of the Prophet ﷺ.",
+            "bn": "অন্য বর্ণনাটির কথা বলেন কুরতুবী, যেখানে আফানীন শব্দটি এসেছে চুলের বেলায়। তিনি বুঝিয়ে দেন, চুলের গোছাকে ডালের সঙ্গে তুলনা করা হয়েছে, আর জানান যে হারাবী এটি উল্লেখ করেছেন। সনদ বা মান কোনোটাই তিনি দেননি, তাই এর উপর এখানে কিছু দাঁড় করানো হচ্ছে না। এতে শুধু বোঝা যায় শব্দটি কত দূর যেতে পারে, গাছ থেকে চুলের গোছা পর্যন্ত। এই আয়াত নিয়ে যা বলা যায় তার ভিত্তি ভাষা আর প্রথম যুগের শিক্ষকদের কথা। তাঁদের কোনো ব্যাখ্যাকেই নবী ﷺ-এর কথা বলে চালানো উচিত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked After Two Words",
+          "bn": "দুই শব্দের পরেই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Straight after these two words comes 55:49: so which of the favours of your Lord would you two deny? Ibn Kathir, too, moves from his gloss on the branches directly to the refrain. In this description the listener has not yet been told of a spring or a couch. He has one word, afnan, and already he is asked. Whatever he understands by it, variety, fruit, shade or room, the question covers it. He does not have to settle which reading is meant before he can answer that he denies none of it.",
+            "bn": "এই দুই শব্দের ঠিক পরেই আসে ৫৫:৪৯: তাহলে তোমরা দুই দল তোমাদের রবের কোন নিয়ামত অস্বীকার করবে? ইবন কাসীরও ডালপালার ব্যাখ্যা দিয়েই সোজা চলে যান এই প্রশ্নে। এ বর্ণনায় শ্রোতা এখনো কোনো ঝরনার কথা শোনেনি, শয্যার কথাও নয়। তার হাতে আছে একটি শব্দ, আফনান, আর এরই মধ্যে প্রশ্ন এসে গেছে। সে শব্দটি থেকে যা-ই বুঝুক, বৈচিত্র্য, ফল, ছায়া কিংবা প্রশস্ততা, প্রশ্নটা সবগুলোকেই ধরে। কোন অর্থটি উদ্দেশ্য তা ঠিক না করেও সে জবাব দিতে পারে: এর কোনোটাই আমি অস্বীকার করি না।"
+          },
+          {
+            "en": "The readings also suggest a way of giving thanks now. This world has its own kinds: different foods on one plate, a branch in leaf, shade across a wall in the afternoon, a room with space in it. They are not the Garden, and the verse does not say they are. But each can be thanked for by name. And the gardens were promised at 55:46 to the one who feared the standing before his Lord. The road to those branches is a duty kept today, or a wrong left alone today, because that standing will come.",
+            "bn": "এসব অর্থ থেকে এখনই শুকরিয়া আদায়ের একটা পথও পাওয়া যায়। এই দুনিয়াতেও নানা রকম আছে: এক থালায় কয়েক পদের খাবার, পাতায় ভরা একটা ডাল, বিকেলে দেয়ালে পড়া ছায়া, হাত-পা ছড়ানোর মতো একটু জায়গা। এগুলো জান্নাত নয়, আয়াতও সে কথা বলে না। তবে প্রতিটির নাম ধরে শুকরিয়া আদায় করা যায়। আর ৫৫:৪৬ আয়াতে বাগান দুটির ওয়াদা এসেছে তার জন্য, যে রবের সামনে দাঁড়ানোকে ভয় করেছে। ওই ডালপালার কাছে পৌঁছানোর পথ হলো আজকের একটা ফরজ আদায় করা, কিংবা আজ একটা গুনাহ ছেড়ে দেওয়া, কারণ সেই দাঁড়ানোর দিন আসবেই।"
+          }
+        ]
+      }
+    ]
+  },
   "55:50": {
     "sections": [
       {

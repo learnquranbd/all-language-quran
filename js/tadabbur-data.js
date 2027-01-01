@@ -78221,6 +78221,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never take a person you cannot understand for a person with nothing to say: slow down, make yourself clear, and listen until their need reaches you.",
     "lessonBn": "যার কথা বুঝতে পারছেন না, তার বলার কিছু নেই ভাববেন না। একটু থামুন, নিজের কথা পরিষ্কার করুন, আর তার প্রয়োজনটা আপনার কাছে পৌঁছানো পর্যন্ত শুনুন।"
+  },
+  "55:48": {
+    "reflectionEn": "Two gardens have been promised, and now come the first two words about them: dhawata afnan. Those who explained the verse heard many things in that one word. Branches, fresh and full of fruit. Colours and kinds. Boughs so close that they touch. Shade lying on a wall. Room to spare. One of them put it together: on every branch, many kinds. I notice how little it took to say all this, and how quickly the question follows: which of your Lord's favours would you deny? I walk past branches most days. I eat more than one kind of food and rest in shade I did not plant. If I cannot name these gifts, what will I say when I am asked about greater ones?",
+    "reflectionBn": "দুটি বাগানের ওয়াদা আগেই এসেছে। এবার সেগুলো নিয়ে প্রথম দুটি শব্দ: যাওয়াতা আফনান। যাঁরা আয়াতটির ব্যাখ্যা করেছেন, তাঁরা ওই এক শব্দে অনেক কিছু শুনেছেন। ফলে ভরা সতেজ ডাল। নানা রং, নানা রকম। এত ঘন শাখা যে একটা আরেকটাকে ছুঁয়ে থাকে। দেয়ালে পড়ে থাকা ছায়া। অঢেল জায়গা। একজন সব মিলিয়ে বললেন, প্রতিটি ডালেই নানা রকমের ফল। ভাবি, কত অল্প কথায় এত কিছু বলা হলো, আর প্রশ্নটাও কত তাড়াতাড়ি এল: রবের কোন নিয়ামত অস্বীকার করবে? প্রায় রোজই আমি গাছের ডালের পাশ দিয়ে হাঁটি। পাতে থাকে একাধিক খাবার, জিরিয়ে নিই এমন ছায়ায় যার গাছ আমি লাগাইনি। এসব নিয়ামতের নামই যদি বলতে না পারি, আরও বড় নিয়ামতের কথা জিজ্ঞেস করা হলে কী বলব?",
+    "pointsEn": [
+      "Which kinds of good have I been given this week that I have lumped together and never thanked Allah for one by one?",
+      "Whose shade am I resting in, something planted or built by another person, and have I thanked them and prayed for them?",
+      "These gardens were promised to one who feared standing before his Lord. What did that fear make me do, or leave, today?",
+      "When good people understand a verse in different ways, can I hold their answers side by side without needing one to defeat the rest?",
+      "If I were asked right now which of my Lord's favours I deny, what would my complaints of the past few days answer for me?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কত রকমের ভালো জিনিস পেয়েছি, যেগুলোকে একসঙ্গে গুলিয়ে ফেলেছি, একটা একটা করে আল্লাহর শুকরিয়া আদায় করিনি?",
+      "আমি এখন কার ছায়ায় জিরোচ্ছি? অন্য কেউ যে গাছ লাগিয়েছেন বা যা গড়ে দিয়েছেন, তার জন্য কি তাঁকে ধন্যবাদ দিয়েছি, তাঁর জন্য দোয়া করেছি?",
+      "এই দুই বাগানের ওয়াদা তার জন্য, যে রবের সামনে দাঁড়ানোকে ভয় করেছে। সেই ভয় আজ আমাকে দিয়ে কোন কাজ করিয়েছে, কিংবা কোন কাজ ছাড়িয়েছে?",
+      "একই আয়াত ভালো মানুষেরা যখন ভিন্ন ভিন্নভাবে বোঝেন, আমি কি কথাগুলো পাশাপাশি রাখতে পারি, নাকি একটাকে জিতিয়ে বাকিগুলোকে হারাতেই হবে?",
+      "এই মুহূর্তে যদি জিজ্ঞেস করা হয় রবের কোন নিয়ামত আমি অস্বীকার করি, গত কয়েক দিনের অভিযোগগুলো আমার হয়ে কী জবাব দেবে?"
+    ],
+    "lessonEn": "Thank Allah for the many kinds of good He gives, naming them one by one, and seek His gardens by living as someone who will stand before Him.",
+    "lessonBn": "আল্লাহর দেওয়া নানা রকমের নিয়ামতের নাম ধরে ধরে শুকরিয়া আদায় করুন, আর তাঁর সামনে দাঁড়াতে হবে এ কথা মনে রেখে চলে তাঁর বাগানের পথ ধরুন।"
   }
 };
 
