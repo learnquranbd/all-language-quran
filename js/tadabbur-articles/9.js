@@ -7799,6 +7799,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:75": {
+    "sections": [
+      {
+        "h": {
+          "en": "Overheard Before the Money Came",
+          "bn": "সম্পদ আসার আগের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-minhum man 'ahada Allaha la-in atana min fadlihi la-nassaddaqanna wa-la-nakunanna mina as-salihin: and among them are those who made a covenant with Allah, if He gives us from His bounty, we will surely give in charity, and we will surely be among the righteous. In these twelve Arabic words nothing has gone wrong yet. No wealth has come and no promise has been broken. The verse stops at the promise and lets us hear it.",
+            "bn": "ওয়া মিনহুম মান 'আহাদাল্লাহা লাইন আতানা মিন ফাদলিহী লানাসসাদ্দাকান্না ওয়া লানাকূনান্না মিনাস সালিহীন: তাদের মধ্যে এমন লোকও আছে যারা আল্লাহর সঙ্গে অঙ্গীকার করেছিল, তিনি যদি তাঁর অনুগ্রহ থেকে আমাদের দেন, আমরা অবশ্যই সদকা করব, অবশ্যই নেককারদের দলে থাকব। আরবিতে বারোটি শব্দ, আর এর ভেতরে এখনো কিছুই বিগড়ায়নি। সম্পদ আসেনি, ওয়াদাও ভাঙেনি। আয়াতটি থেমে আছে ওয়াদার মুহূর্তে। কথাটা প্রথম যেভাবে বলা হয়েছিল, সেভাবেই আমাদের শোনায়।"
+          },
+          {
+            "en": "Who are they? At-Tabari reads minhum as: among these hypocrites whose description I have given you, Muhammad. The Muyassar narrows it to the poor among the hypocrites. The surah has opened portraits this way before. In 9:49 among them is one who asks to be excused, and in 9:58 among them is one who finds fault over the charities. Each time the conduct is shown and the name is withheld. There the complaint is about what was given; here the promise is about what will be.",
+            "bn": "এরা কারা? তাবারী মিনহুম কথাটার অর্থ করেন: হে মুহাম্মাদ, যে মুনাফিকদের বিবরণ আপনাকে দিলাম, তাদের মধ্যে। মুয়াসসার আরও নির্দিষ্ট করে বলে, মুনাফিকদের গরিব লোকদের মধ্যে। সূরাটি আগেও এভাবে ছবি এঁকেছে। ৯:৪৯ আয়াতে তাদের একজন অব্যাহতি চায়, ৯:৫৮ আয়াতে তাদের একজন সদকার বণ্টন নিয়ে দোষ ধরে। প্রতিবারই আচরণটা দেখানো হয়, নামটা চেপে রাখা হয়। সেখানে নালিশ কী পাওয়া গেল তা নিয়ে, এখানে ওয়াদা কী দেওয়া হবে তা নিয়ে।"
+          },
+          {
+            "en": "The commentaries do pass on reports about who was meant, and they disagree. One of them is a long and well-known story. This reflection does not rely on it and does not retell it; the reports are weighed at 9:76. The verse itself moves from man, one who or those who, to a plural we: give us, we will give, we will be. Whoever first said it, the sentence has been left without a name attached, and that makes it easier to try on.",
+            "bn": "কার কথা বলা হচ্ছে, তা নিয়ে তাফসীরে কিছু বর্ণনা আছে, আর সেগুলো পরস্পর মেলে না। তার একটি দীর্ঘ ও বহুল প্রচলিত কাহিনি। এখানে সেটির ওপর নির্ভর করা হয়নি, কাহিনিটি বলাও হয়নি। বর্ণনাগুলোর বিচার আছে ৯:৭৬-এর আলোচনায়। আয়াত নিজে 'মান', অর্থাৎ যে বা যারা, বলে শুরু করে, তারপর চলে যায় 'আমরা'-তে: আমাদের দেন, আমরা দেব, আমরা হব। প্রথমে যে-ই বলে থাকুক, কথাটার গায়ে কোনো নাম লেখা নেই। তাই নিজের মুখে বসিয়ে দেখা সহজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Covenant or Oath?",
+          "bn": "অঙ্গীকার, নাকি কসম?"
+        },
+        "p": [
+          {
+            "en": "The verb is 'ahada. At-Tabari explains it simply: he gave Allah a covenant. As-Sa'di and Ibn Kathir add a second noun, his covenant and his binding pact. So before the speaker had received anything, he had already handed something over, his word. The Qur'an says elsewhere what such a word requires: fulfil the covenant of Allah when you have made one (16:91). Here we are shown the moment in which somebody places himself under that command.",
+            "bn": "ক্রিয়াটি হলো 'আহাদা। তাবারী সোজা কথায় বলেন: সে আল্লাহকে অঙ্গীকার দিল। সা'দী ও ইবন কাসীর আরেকটি শব্দ জুড়ে দেন: তার অঙ্গীকার ও দৃঢ় চুক্তি। মানে, কিছু পাওয়ার আগেই লোকটি একটা জিনিস দিয়ে ফেলেছে, নিজের কথা। এমন কথার দাবি কী, কুরআন অন্য জায়গায় বলেছে: আল্লাহর সঙ্গে অঙ্গীকার করলে তা পূর্ণ করো (১৬:৯১)। এখানে দেখা যাচ্ছে সেই মুহূর্তটা, যখন একজন মানুষ নিজেই নিজেকে আদেশটির আওতায় এনে দাঁড় করায়।"
+          },
+          {
+            "en": "Was it an oath as well? Ibn Kathir in the abridged English speaks of their strongest oaths, and al-Baghawi relays from al-Hasan and Mujahid a report in which the speakers swear by Allah. Al-Qurtubi is more exact about the text. The wording of an oath is found in the report, he says, while the outward wording of the Qur'an has no oath, only a tying of oneself and a commitment. In meaning, though, he grants that it takes the form of an oath, for a reason of grammar explained at 9:76.",
+            "bn": "এটা কি কসমও ছিল? ইবন কাসীরের ইংরেজি সংক্ষেপে আছে, তারা সবচেয়ে জোরালো কসম খেয়েছিল। আল-হাসান ও মুজাহিদ থেকে বাগাভী যে বর্ণনা আনেন, তাতেও বক্তারা আল্লাহর নামে কসম করে। কুরতুবী আয়াতের শব্দ নিয়ে বেশি সতর্ক। তিনি বলেন, কসমের শব্দ এসেছে বর্ণনায়। কুরআনের বাহ্যিক শব্দে কসম নেই, আছে শুধু নিজেকে বেঁধে ফেলা আর দায় নেওয়া। তবে অর্থের দিক থেকে এটি যে কসমের ছাঁচে গড়া, তা তিনি মানেন। এর ব্যাকরণগত কারণটি ৯:৭৬-এর আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking From His Bounty",
+          "bn": "তাঁর অনুগ্রহ থেকে চাওয়া"
+        },
+        "p": [
+          {
+            "en": "La-in atana min fadlihi: if He gives us from His bounty. What were they hoping for? At-Tabari says: if Allah gives us of His bounty, provides us with wealth and makes things ample for us from Himself. As-Sa'di says it means the things of this world, spread out and widened for us. Ibn Kathir says simply, if He enriches him. None of them reads the bounty here as guidance or forgiveness. The request is about money, and it is honest about that.",
+            "bn": "লাইন আতানা মিন ফাদলিহী: তিনি যদি তাঁর অনুগ্রহ থেকে আমাদের দেন। তারা কী আশা করছিল? তাবারীর ব্যাখ্যা: আল্লাহ যদি নিজ অনুগ্রহ থেকে আমাদের দেন, সম্পদ দেন, নিজের পক্ষ থেকে আমাদের সচ্ছল করেন। সা'দীর মতে এখানে দুনিয়ার জিনিসের কথা, যা আমাদের জন্য ছড়িয়ে ও প্রশস্ত করে দেওয়া হবে। ইবন কাসীর সোজা বলেন: তিনি যদি তাকে ধনী করেন। হিদায়াত বা মাগফিরাতের অর্থ এঁরা কেউ এখানে নেননি। চাওয়াটা টাকা-পয়সার, আর সে কথা তারা লুকায়ওনি।"
+          },
+          {
+            "en": "There is nothing wrong in the asking. In 4:32 Allah tells people to ask Him min fadlihi, the very phrase used here. That is what makes the sentence sobering: every belief in it is correct. They know who gives, they know that the gift is undeserved, and they know what it ought to be used for. Knowing all this before the money comes is the easier part.",
+            "bn": "চাওয়াতে দোষ নেই। ৪:৩২ আয়াতে আল্লাহ নিজেই মানুষকে বলেন মিন ফাদলিহী, তাঁর অনুগ্রহ থেকে চাইতে, ঠিক এখানকার শব্দে। ভাবনার কারণ এখানেই: বাক্যটির প্রতিটি বিশ্বাস সঠিক। কে দেন তারা জানে, এ দান যে পাওনা নয় তা জানে, কোন কাজে তা লাগানো উচিত তা-ও জানে। টাকা আসার আগে এসব জানা তুলনামূলক সহজ।"
+          },
+          {
+            "en": "A few verses earlier the surah showed another way of hoping for the same bounty. In 9:59 it says what the complainers should have said: Allah is enough for us; Allah will give us from His bounty, and His Messenger; to Allah we turn in hope. There, min fadlihi stands with no if in front of it and no offer behind it. First comes Allah is enough for us, and only then the hope for more. Setting the two sentences side by side is this reflection's own step, not a commentator's.",
+            "bn": "একই অনুগ্রহের আশা করার আরেকটা ধরন সূরাটি কয়েক আয়াত আগেই দেখিয়েছে। যারা নালিশ করছিল তাদের কী বলা উচিত ছিল, ৯:৫৯ তা বলে দেয়: আল্লাহই আমাদের জন্য যথেষ্ট, আল্লাহ তাঁর অনুগ্রহ থেকে আমাদের দেবেন, তাঁর রসূলও দেবেন, আমরা আল্লাহরই দিকে আশা নিয়ে ফিরি। সেখানে মিন ফাদলিহীর আগে কোনো 'যদি' নেই, পরেও কোনো প্রস্তাব নেই। আগে আসে আল্লাহই যথেষ্ট, তারপর আরও পাওয়ার আশা। দুটি বাক্য পাশাপাশি রাখা এই লেখার নিজের কাজ, কোনো তাফসীরকারের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Righteousness Put on Hold",
+          "bn": "নেককার হওয়া যখন মুলতবি"
+        },
+        "p": [
+          {
+            "en": "Two promises follow. La-nassaddaqanna, at-Tabari says, means we will bring out charity from that wealth which our Lord has provided us; al-Baghawi adds, and we will pay what is due to Allah from it. Then wa-la-nakunanna mina as-salihin. At-Tabari keeps this tied to the money: we will do with it what righteous people do with their wealth, joining family ties and spending in the way of Allah. Al-Baghawi says nearly the same. As-Sa'di's longer list, which brings in the guest, is given at 9:76.",
+            "bn": "এরপর দুটি ওয়াদা। লানাসসাদ্দাকান্না মানে, তাবারীর ভাষায়, আমাদের রব যে সম্পদ দিয়েছেন তা থেকে আমরা সদকা বের করব। বাগাভী যোগ করেন, আর তাতে আল্লাহর যে হক আছে তা আদায় করব। তারপর ওয়া লানাকূনান্না মিনাস সালিহীন। তাবারী এটাকেও সম্পদের সঙ্গে বেঁধে রাখেন: নেককার লোকেরা নিজেদের সম্পদ দিয়ে যা করেন আমরাও তা-ই করব, আত্মীয়তা রক্ষা করব, আল্লাহর পথে খরচ করব। বাগাভীর কথাও প্রায় একই। সা'দীর দীর্ঘ তালিকায় মেহমানের কথাও আছে, সেটি ৯:৭৬-এর আলোচনায় দেওয়া হয়েছে।"
+          },
+          {
+            "en": "The Muyassar hears two things in the second promise: he will do what the righteous do with their wealth, and he will walk the path of righteousness. That second half raises a question the speakers do not seem to ask. Why should walking that path wait for wealth? A relative can be visited by someone with an empty pocket. Truthfulness and a kind word cost nothing. Their sentence treats goodness as something that becomes possible later, when it had been possible all along.",
+            "bn": "দ্বিতীয় ওয়াদায় মুয়াসসার দুটি কথা দেখে: নেককাররা সম্পদ দিয়ে যা করেন সে তা করবে, আর সে নেকির পথে চলবে। শেষ অংশটা একটা প্রশ্ন তোলে, যা বক্তারা নিজেদের করেছে বলে মনে হয় না। নেকির পথে চলতে সম্পদের জন্য বসে থাকতে হবে কেন? খালি পকেটেও আত্মীয়ের খোঁজ নিতে যাওয়া যায়। সত্য কথা, একটু ভালো ব্যবহার, এসবে টাকা লাগে না। তাদের কথায় ভালো হওয়াটা যেন ভবিষ্যতের ব্যাপার, অথচ সে সুযোগ শুরু থেকেই ছিল।"
+          },
+          {
+            "en": "The same pair of promises is heard once more in the Qur'an, from a person at the edge of death: my Lord, if only You would delay me for a short term, so that I would give charity and be among the righteous (63:10). Here the speaker is waiting for wealth; there he is begging for time. Charity and righteousness are promised in both places, and in both they lie on the far side of something he does not have. The link is this reflection's own.",
+            "bn": "এই জোড়া ওয়াদা কুরআনে আরও একবার শোনা যায়, মৃত্যুর কিনারায় দাঁড়ানো এক মানুষের মুখে: হে আমার রব, আমাকে যদি অল্প কিছুদিন সময় দিতেন, তাহলে আমি সদকা করতাম, নেককারদের একজন হতাম (৬৩:১০)। এখানে বক্তা সম্পদের অপেক্ষায়, ওখানে সে সময় ভিক্ষা চাইছে। দুই জায়গাতেই ওয়াদা সদকা আর নেককার হওয়ার, আর দুই জায়গাতেই সেগুলো এমন কিছুর ওপারে যা তার হাতে নেই। যোগসূত্রটা এই লেখার নিজের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Voices Saying If",
+          "bn": "আরও যারা 'যদি' বলেছিল"
+        },
+        "p": [
+          {
+            "en": "The shape of this pledge is one the Qur'an lets us hear several times. Travellers in a storm say: if You save us from this, we will surely be among the thankful (10:22), and 6:63 has nearly the same words from people in the darkness of land and sea. In 7:189 two people expecting a child say: if You give us a sound one, we will surely be among the thankful. Each opens with la-in, if, and answers with la-nakunanna, we will surely be. What followed each gift is told at 10:23, 7:190 and 9:76. Our verse has no storm in it, only a wish for more.",
+            "bn": "এই ছাঁচের ওয়াদা কুরআন আমাদের কয়েকবার শোনায়। ঝড়ে পড়া যাত্রীরা বলে: আপনি যদি এ থেকে আমাদের বাঁচান, আমরা অবশ্যই কৃতজ্ঞদের দলে থাকব (১০:২২)। স্থল ও সাগরের অন্ধকারে পড়া মানুষের মুখে প্রায় একই কথা আছে ৬:৬৩ আয়াতে। ৭:১৮৯ আয়াতে সন্তানের অপেক্ষায় থাকা দুজন বলে: আপনি যদি আমাদের সুস্থ সন্তান দেন, আমরা অবশ্যই কৃতজ্ঞদের দলে থাকব। প্রতিটি শুরু হয় লাইন, 'যদি' দিয়ে, আর জবাবে আসে লানাকূনান্না, আমরা অবশ্যই হব। পাওয়ার পর কী হলো, তা আছে ১০:২৩, ৭:১৯০ ও ৯:৭৬-এর আলোচনায়। আমাদের আয়াতে কোনো ঝড় নেই, আছে শুধু আরও পাওয়ার ইচ্ছা।"
+          },
+          {
+            "en": "Al-Qurtubi pauses over the wish. He brings in a saying about watching what one wishes for, without giving its source or its grading, so its words are not repeated here. His own comment is plain. Many a wish becomes a trial for a person, or leads him to overstep, and so turns into a cause of ruin, because in worldly matters the outcomes are hidden and the harm is dangerous. Wishing for the things of religion and the next life is different: its outcome is praised, and it is encouraged.",
+            "bn": "কুরতুবী এই আকাঙ্ক্ষার কাছে একটু থামেন। কী কামনা করছি তা খেয়াল রাখা নিয়ে তিনি একটি উক্তি আনেন। তার উৎস বা মান তিনি বলেননি, তাই কথাগুলো এখানে দেওয়া হলো না। তাঁর নিজের মন্তব্য পরিষ্কার। কত আকাঙ্ক্ষা মানুষকে পরীক্ষায় ফেলে, সীমা ছাড়াতে শেখায়, শেষে ধ্বংসের কারণ হয়। কারণ দুনিয়ার ব্যাপারে পরিণাম থাকে অজানা, আর তার ক্ষতি বিপজ্জনক। দ্বীন ও আখিরাতের জিনিস কামনা করা আলাদা: তার পরিণাম প্রশংসনীয়, আর তাতে উৎসাহ দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Lips Stay Closed",
+          "bn": "ঠোঁট যখন নড়েনি"
+        },
+        "p": [
+          {
+            "en": "What if the promise was never spoken, only settled in the heart? Al-Qurtubi opens the question under this verse. Scholars of his own school said that whatever a person can take on alone, without needing another party, binds him by his intention even if he does not utter it. Ash-Shafi'i and Abu Hanifa said that no ruling binds anyone until he has pronounced it, and al-Qurtubi notes that this is also a second view within his school. The case they mostly argue over is divorce.",
+            "bn": "ওয়াদাটা যদি মুখে বলাই না হয়, শুধু মনে মনে ঠিক করা হয়? এই আয়াতের অধীনেই কুরতুবী প্রশ্নটি তোলেন। তাঁর নিজের মাযহাবের আলেমরা বলেছেন, অন্য কোনো পক্ষ ছাড়া মানুষ একাই যে দায় নিতে পারে, মুখে না বললেও নিয়তের কারণে তা তার ওপর বর্তায়। শাফিঈ ও আবু হানীফার মত হলো, মুখে উচ্চারণ না করা পর্যন্ত কোনো হুকুম কারও ওপর বর্তায় না। কুরতুবী জানান, তাঁর মাযহাবেও এটি দ্বিতীয় একটি মত। তাঁদের তর্কের মূল উদাহরণ তালাক।"
+          },
+          {
+            "en": "For the second view he cites the hadith in Muslim's Sahih, from Abu Hurayrah (RA), that Allah has pardoned this community for what passes through the mind until it is said or done; its wording is given at 50:16. He also quotes Abu 'Umar ibn 'Abd al-Barr, who finds that view sounder in reasoning and in transmission. At-Tabari's material on an unspoken vow is at 9:77. None of this is a ruling for a reader's own case. Someone unsure about a pledge should ask a person of knowledge.",
+            "bn": "দ্বিতীয় মতের পক্ষে তিনি মুসলিমের সহীহ থেকে আবু হুরায়রা (রাঃ)-এর হাদীস আনেন: মনে যা আসে, তা বলা বা করা না হওয়া পর্যন্ত আল্লাহ এই উম্মতকে মাফ করে দিয়েছেন। হাদীসটির পুরো শব্দ আছে ৫০:১৬-এর আলোচনায়। আবু উমর ইবন আবদুল বারের কথাও তিনি তুলে ধরেন, যাঁর কাছে যুক্তি ও বর্ণনা দুই দিক থেকেই এ মত বেশি সঠিক। মনে মনে করা মানত নিয়ে তাবারীর বর্ণনা ৯:৭৭-এ আছে। এর কিছুই পাঠকের নিজের ব্যাপারে ফতোয়া নয়। কোনো ওয়াদা নিয়ে সংশয় থাকলে জ্ঞানী কারও কাছে জিজ্ঞেস করা উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What a Bargain Cannot Buy",
+          "bn": "শর্ত দিয়ে যা কেনা যায় না"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches the following hadith to this verse; it is a general narration about vows. In Sahih al-Bukhari (6608) Ibn 'Umar (RA) narrates: The Prophet (ﷺ) forbade vowing and said, \"In fact, vowing does not prevent anything, but it makes a miser to spend his property.\" A condition put before Allah changes nothing that He has decreed. What it reveals is its maker, who would not have parted with the money otherwise. A vow of obedience, once made, must still be kept, as 76:7 shows.",
+            "bn": "নিচের হাদীসটিকে এখানে পড়া কোনো তাফসীর এই আয়াতের সঙ্গে জোড়েনি। এটি মানত নিয়ে সাধারণ এক বর্ণনা। সহীহ বুখারীতে (৬৬০৮) ইবন উমর (রাঃ) বর্ণনা করেন: নবী ﷺ মানত করতে নিষেধ করেছেন এবং বলেছেন, \"মানত কোনো কিছুই ফেরাতে পারে না, এর মাধ্যমে শুধু কৃপণের কাছ থেকে কিছু বের করা হয়।\" আল্লাহর সামনে শর্ত রাখলে তাঁর ফয়সালার কিছুই বদলায় না। বরং শর্তটা চিনিয়ে দেয় শর্তদাতাকে, যে এমনিতে টাকাটা হাতছাড়া করত না। তবে নেক কাজের মানত একবার করলে তা পূরণ করতেই হয়, যেমন ৭৬:৭-এর আলোচনায় আছে।"
+          },
+          {
+            "en": "Wishing for wealth in order to do good can also be sincere. At-Tirmidhi (2325) records, and grades hasan sahih, a long hadith from Abu Kabshah al-Anmari (RA). One person in it has knowledge but no wealth, and says with a truthful intention that if he had it he would do as a certain good man does. He and that man are equal in reward. It too is general, and 4:95 mentions it. And 9:92 clears of blame those who wept because they found nothing to spend.",
+            "bn": "ভালো কাজ করার জন্য সম্পদ চাওয়া খাঁটিও হতে পারে। তিরমিযী (২৩২৫) আবু কাবশা আল-আনমারী (রাঃ) থেকে দীর্ঘ একটি হাদীস এনেছেন এবং একে হাসান সহীহ বলেছেন। তাতে একজনের কথা আছে, যার ইলম আছে, সম্পদ নেই। সে সত্যিকারের নিয়তে বলে, সম্পদ থাকলে অমুক নেক লোকের মতো কাজ করতাম। সওয়াবে দুজন সমান। এটিও সাধারণ বর্ণনা, ৪:৯৫-এর আলোচনায় এর উল্লেখ আছে। আর খরচ করার মতো কিছু না পেয়ে যারা কেঁদেছিল, ৯:৯২ জানায় তাদের কোনো দোষ নেই।"
+          },
+          {
+            "en": "From the outside the two sentences sound alike: if I had wealth, I would give. What separates them is hidden in the heart, and a listener cannot tell which one he is hearing. The speaker may find a clue in himself. Does he give anything now? In a hadith worded at 76:8, the charity greatest in reward is given while a person is healthy, holding tight to money, afraid of poverty and hoping to be rich. That is a description of someone who is still waiting for wealth, and giving anyway.",
+            "bn": "বাইরে থেকে দুটি কথা একই রকম শোনায়: সম্পদ থাকলে দিতাম। তফাতটা লুকিয়ে থাকে মনে, শ্রোতা বুঝতে পারে না কোনটা শুনছে। বক্তা নিজে হয়তো একটা আভাস পেতে পারে। সে কি এখন কিছু দেয়? ৭৬:৮-এর আলোচনায় পুরো শব্দে দেওয়া একটি হাদীসে সবচেয়ে বেশি সওয়াবের সদকা সেটি, যা মানুষ দেয় সুস্থ অবস্থায়, টাকার টান নিয়ে, অভাবের ভয় আর ধনী হওয়ার আশা বুকে রেখে। এ তো সেই মানুষেরই ছবি, যে এখনো সম্পদের অপেক্ষায় আছে, তবু দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trying the Sentence On",
+          "bn": "কথাটা নিজের মুখে বসিয়ে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes certain people of the Prophet's ﷺ time whose hearts Allah knew. It licenses nothing against any living person or community. A friend who says he will give when business improves has not shown us what is in his heart, and a poor man who hopes for wealth is not under suspicion for hoping. Nobody may take this verse and call another person a hypocrite. Its plain use is for the reader, who knows what he himself has promised.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর সময়ের এমন কিছু লোকের কথা বলে যাদের অন্তর আল্লাহ জানতেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। যে বন্ধু বলে ব্যবসা ভালো হলে দান করবে, তার মনে কী আছে তা সে আমাদের দেখায়নি। যে গরিব মানুষ সচ্ছলতার আশা করে, আশা করার জন্য সে সন্দেহের পাত্র নয়। এ আয়াত হাতে নিয়ে কাউকে মুনাফিক বলার অধিকার কারও নেই। আয়াতটি কাজে লাগে পাঠকের নিজের জন্য, কারণ নিজে কী ওয়াদা করেছে তা সে জানে।"
+          },
+          {
+            "en": "So I can finish the sentence differently. Let the asking stay: O Allah, give me from Your bounty. Then let the promise come forward from the future into today: and from what You have already given me, here is something. It may be a small coin, an hour, or a call to a relative I have neglected. If more comes, the habit will be there to receive it. If it does not come, I will have lost nothing, because my giving was never waiting for it.",
+            "bn": "তাই বাক্যটা আমি অন্যভাবে শেষ করতে পারি। চাওয়াটা থাকুক: হে আল্লাহ, আপনার অনুগ্রহ থেকে আমাকে দিন। এরপর ওয়াদাটা ভবিষ্যৎ থেকে টেনে আনি আজকের দিনে: আর আপনি যা আগেই দিয়েছেন, তা থেকে এই সামান্যটুকু দিলাম। হতে পারে তা অল্প কটা টাকা, এক ঘণ্টা সময়, কিংবা অনেকদিন খোঁজ না নেওয়া কোনো আত্মীয়কে একটা ফোন। বেশি এলে দেওয়ার অভ্যাসটা তৈরি থাকবে। না এলেও কিছু হারাব না, কারণ আমার দেওয়া কখনো তার অপেক্ষায় ছিল না।"
+          },
+          {
+            "en": "The Qur'an also shows the other ending. It speaks of men among the believers who were true to what they had covenanted with Allah (33:23), and the verb there is this same 'ahadu. So a pledge to Allah is not a thing to be frightened of. Believers made theirs and kept it. What our verse invites is that we listen to ourselves while we are still speaking, before the gift and the test, when the words can still be made smaller and truer.",
+            "bn": "কুরআন অন্য পরিণতিটাও দেখায়। মুমিনদের মধ্যে এমন মানুষের কথা বলে যারা আল্লাহর সঙ্গে করা অঙ্গীকার সত্য করে দেখিয়েছে (৩৩:২৩)। সেখানেও ক্রিয়াটি এই একই, 'আহাদূ। কাজেই আল্লাহকে কথা দেওয়া ভয় পাওয়ার জিনিস নয়। মুমিনরা কথা দিয়েছে, রেখেছেও। আমাদের আয়াত ডাকছে, মুখ থেকে কথা বের হওয়ার সময়েই যেন নিজের কথাটা শুনি। তখনো কিছু হাতে আসেনি, পরীক্ষাও শুরু হয়নি। চাইলে কথাটাকে আরও ছোট আর আরও সত্য করে নেওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "9:76": {
     "sections": [
       {

@@ -73423,6 +73423,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do today's duty while you wait for the larger one, and when it comes, weigh the comfort you fear to lose against a Hereafter that is better and lasts.",
     "lessonBn": "বড় দায়িত্বের অপেক্ষায় থেকে আজকের দায়িত্বটা পালন করুন। আর সেটা এসে গেলে যে আরাম হারানোর ভয় পাচ্ছেন, তাকে মেপে দেখুন আখিরাতের পাশে, যা এর চেয়ে ভালো আর চিরকাল থাকবে।"
+  },
+  "9:75": {
+    "reflectionEn": "If He gives us from His bounty, we will surely give in charity, and we will surely be among the righteous. I know how that sentence sounds, because I have said versions of it. When the salary rises, when the debt clears, when the business settles, then I will give, then I will be better. The words are beautiful, and they are spoken to Allah Himself. What they leave out is today. Nothing in the promise says what the speaker will do with the little already in hand, or whether goodness needs a full purse before it can begin. I may ask Allah for more; He told us to ask. But let me not hang my giving, or my character, on an if.",
+    "reflectionBn": "তিনি যদি তাঁর অনুগ্রহ থেকে আমাদের দেন, আমরা অবশ্যই সদকা করব, অবশ্যই নেককারদের দলে থাকব। কথাটা আমার চেনা, কারণ এমন কথা আমিও বলেছি। বেতন বাড়ুক, ঋণটা শোধ হোক, ব্যবসাটা দাঁড়াক, তখন দেব, তখন ভালো হয়ে যাব। কথাগুলো সুন্দর, আর বলাও হচ্ছে স্বয়ং আল্লাহকে। শুধু আজকের দিনটা তাতে নেই। হাতে এখন যে সামান্যটুকু আছে তা দিয়ে কী করব, ভালো মানুষ হতে আগে পকেট ভরা লাগে কি না, ওয়াদায় তার কোনো কথা নেই। আল্লাহর কাছে বেশি চাইতে বাধা নেই, তিনিই চাইতে বলেছেন। কিন্তু আমার দান আর আমার চরিত্র যেন কোনো 'যদি'র সঙ্গে ঝুলে না থাকে।",
+    "pointsEn": [
+      "What have I told Allah I will do once I have more, and do I still remember the exact words?",
+      "Which part of being righteous am I postponing until my money, time or health improves?",
+      "If nothing I am asking for arrives this year, what will I still give?",
+      "When I ask Allah for something, am I asking Him or bargaining with Him?",
+      "Which promise made in a hard hour have I let fade now that the hour has passed?"
+    ],
+    "pointsBn": [
+      "হাতে বেশি এলে কী করব বলে আল্লাহকে কথা দিয়েছি? ঠিক কোন কথাটা বলেছিলাম, এখনো মনে আছে কি?",
+      "নেককার হওয়ার কোন অংশটা আমি টাকা, সময় বা স্বাস্থ্য ভালো হওয়ার অপেক্ষায় ফেলে রেখেছি?",
+      "এ বছর যা চাইছি তার কিছুই যদি না আসে, তবু আমি কী দেব?",
+      "আল্লাহর কাছে যখন কিছু চাই, তখন কি সত্যিই চাই, নাকি দর-কষাকষি করি?",
+      "কঠিন সময়ে করা কোন ওয়াদা সময়টা পার হতেই ঝাপসা হয়ে গেছে?"
+    ],
+    "lessonEn": "Ask Allah for more, but do not wait for it: give from what you hold today, be good with what you have, and promise Him only what you have already begun.",
+    "lessonBn": "আল্লাহর কাছে বেশি চান, তবে তার অপেক্ষায় বসে থাকবেন না। আজ হাতে যা আছে তা থেকেই দিন, যা আছে তা নিয়েই ভালো হোন, আর তাঁকে সেই কথাই দিন যা আপনি এরই মধ্যে শুরু করেছেন।"
   }
 };
 
