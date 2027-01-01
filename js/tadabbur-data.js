@@ -75003,6 +75003,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Turn back to Allah while turning back is still open; let your own hardship call you home to Him, and never read another person's pain as a verdict on them.",
     "lessonBn": "ফেরার পথ খোলা থাকতেই আল্লাহর দিকে ফিরুন। নিজের কষ্টকে তাঁর কাছে ফেরার ডাক হিসেবে নিন, কিন্তু অন্যের কষ্ট দেখে কখনো তার ব্যাপারে রায় দেবেন না।"
+  },
+  "2:174": {
+    "reflectionEn": "The verses just before this one were about food: eat what is good, leave the little that is forbidden. Now comes a meal nobody would recognise as one. People held something Allah had sent down, kept it back from those who needed it, and were paid for keeping it back. Whatever they bought with that money, the verse says, they were eating fire. Then it tells what the payment cost: on the Day when a kind word from Allah is worth more than everything, no such word will come, and no cleansing. The price is called small. It may have looked large that day. I think of the times I knew what was right, saw what saying it would cost, and said nothing. What was I paid?",
+    "reflectionBn": "ঠিক আগের আয়াতগুলো ছিল খাবার নিয়ে: ভালো জিনিস খাও, অল্প যে কটা হারাম তা ছেড়ে দাও। এবার এল এমন এক খাওয়ার কথা, যাকে দেখে কেউ খাওয়া বলে চিনবে না। কিছু মানুষের হাতে ছিল আল্লাহর নাযিল করা কথা। যাদের তা জানা দরকার ছিল, তাদের কাছ থেকে ওরা তা চেপে রাখল, আর চেপে রাখার জন্য দাম নিল। সে টাকায় যা-ই কিনে থাকুক, আয়াত বলছে, ওরা আগুন খাচ্ছিল। তারপর জানা গেল, দামটা নিতে গিয়ে কী হারাতে হলো। যেদিন আল্লাহর একটা সদয় কথা সবকিছুর চেয়ে দামি, সেদিন সে কথা আসবে না, পবিত্র হওয়াও জুটবে না। আয়াত দামটাকে বলেছে সামান্য। যেদিন হাতে এসেছিল, সেদিন হয়তো অনেক মনে হয়েছিল। আমার মনে পড়ে সেসব মুহূর্ত, যখন জানতাম কোনটা ঠিক, বুঝতাম বললে কী হারাব, তাই চুপ থেকেছি। বিনিময়ে কী পেয়েছিলাম?",
+    "pointsEn": [
+      "When did I last stay silent about something true because speaking would have cost me money, favour or comfort?",
+      "Is there anything in what I earn or eat that came to me because I hid a fact from someone?",
+      "When I share a verse or a ruling, do I also mention the part that goes against me?",
+      "If I long to hear a kind word from Allah on that Day, which of my words today am I most uneasy about?",
+      "Who was left without something they needed to know because of me, and how can I still tell them?"
+    ],
+    "pointsBn": [
+      "শেষ কবে সত্য জেনেও চুপ থেকেছি, কারণ বললে টাকা, কারও সুনজর বা নিজের আরাম হারাতে হতো?",
+      "আমার রোজগারে বা খাবারে এমন কিছু কি আছে, যা এসেছে কারও কাছে কোনো তথ্য লুকিয়ে?",
+      "কাউকে আয়াত বা মাসআলা শোনানোর সময় যে অংশটা আমার নিজের বিপক্ষে যায়, সেটাও কি বলি?",
+      "সেদিন আল্লাহর কাছ থেকে একটা সদয় কথা শুনতে চাইলে, আজকের কোন কথাগুলো নিয়ে আমার সবচেয়ে বেশি অস্বস্তি হয়?",
+      "আমার কারণে কে একটা দরকারি কথা জানতে পারেনি? তাকে এখনো কীভাবে জানানো যায়?"
+    ],
+    "lessonEn": "Do not take a price, in money or in favour, for hiding what Allah has made known; what it buys burns, and what it costs is His kind word.",
+    "lessonBn": "আল্লাহ যা জানিয়ে দিয়েছেন তা লুকানোর দাম নেবেন না, টাকায়ও না, কারও সুনজরেও না। সে দামে যা কেনা হয় তা আগুন, আর যা হারাতে হয় তা আল্লাহর সদয় কথা।"
   }
 };
 

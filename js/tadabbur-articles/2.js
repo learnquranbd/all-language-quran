@@ -18415,6 +18415,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:174": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Meal Under Another Name",
+          "bn": "অন্য নামে এক খাওয়া"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina yaktumuna ma anzala Allahu mina l-kitab: those who conceal what Allah has sent down of the Book. The sentence runs to twenty-nine words in Arabic. It names two deeds, hiding and taking a small price for it, and then four consequences: they eat nothing but fire into their bellies, Allah will not speak to them on the Day of Resurrection, He will not purify them, and a painful punishment is theirs. 2:172 and 2:173 were about food, and this verse keeps the verb of eating.",
+            "bn": "ইন্নাল্লাযীনা ইয়াকতুমূনা মা আনযালাল্লাহু মিনাল কিতাব: আল্লাহ কিতাবের যা নাযিল করেছেন, যারা তা গোপন করে। আরবিতে বাক্যটি ঊনত্রিশ শব্দের। এখানে দুটি কাজ: লুকানো, আর তার বিনিময়ে সামান্য দাম নেওয়া। তারপর আসে চারটি পরিণাম। তারা পেটে আগুন ছাড়া কিছু খায় না, কিয়ামতের দিন আল্লাহ তাদের সঙ্গে কথা বলবেন না, তিনি তাদের পবিত্র করবেন না, আর তাদের জন্য আছে যন্ত্রণাদায়ক শাস্তি। ২:১৭২ ও ২:১৭৩ ছিল খাবার নিয়ে। এই আয়াত খাওয়ার ক্রিয়াটা ধরে রেখেছে।"
+          },
+          {
+            "en": "Concealment was already condemned in 2:159, and the reflection on that verse and 2:160 gathers what the commentators say of the duty to speak and the way back. There the thing hidden was called clear proofs and guidance, and no payment was mentioned. Here the payment comes into view, and almost everything that is particular to this verse follows from it: what was bought, what it turned into, and what the sellers will miss on the Day they need it most. 2:175 then sums up the trade.",
+            "bn": "লুকানোর নিন্দা ২:১৫৯ আয়াতে আগেই এসেছে। কথা খুলে বলার দায় আর ফিরে আসার পথ নিয়ে তাফসীরকারেরা যা বলেন, তা আছে ২:১৫৯ ও ২:১৬০ নিয়ে লেখায়। সেখানে লুকানো জিনিসের নাম ছিল স্পষ্ট প্রমাণ আর হিদায়াত, দাম নেওয়ার কথা ছিল না। এখানে দামটা সামনে এল। এই আয়াতের নিজস্ব প্রায় সব কথা সেখান থেকেই বেরোয়: কী কেনা হলো, তা কিসে বদলে গেল, আর সবচেয়ে দরকারের দিনে বিক্রেতারা কী পাবে না। এরপর ২:১৭৫ গোটা বেচাকেনার সারকথা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Silence, and Who Paid",
+          "bn": "কার নীরবতা, দাম দিল কে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the verse means rabbis of the Jews who hid from people the matter of Muhammad ﷺ and his prophethood, though they found it written with them in the Torah, for bribes they were given. His reports vary in width. Qatada and ar-Rabi' say the People of the Book, who hid the truth that had been made clear to them. As-Suddi says these Jews, who hid the name of Muhammad ﷺ. 'Ikrima says this verse and 3:77 both came down about Jews.",
+            "bn": "তাবারী বলেন, উদ্দেশ্য সেই ইহুদি পণ্ডিতেরা, যারা মুহাম্মাদ ﷺ ও তাঁর নবুওয়াতের কথা মানুষের কাছে গোপন করেছিল, অথচ নিজেদের তাওরাতে তা লেখা পেত। এর জন্য তাদের ঘুষ দেওয়া হতো। তাঁর আনা বর্ণনাগুলোর পরিধি সমান নয়। কাতাদা ও রাবী বলেন আহলে কিতাব, যারা নিজেদের কাছে স্পষ্ট হওয়া সত্য গোপন করেছিল। সুদ্দী বলেন এই ইহুদিরা, যারা মুহাম্মাদ ﷺ-এর নাম লুকিয়েছিল। ইকরিমার কথা, এই আয়াত আর ৩:৭৭ দুটোই ইহুদিদের ব্যাপারে নাযিল হয়েছে।"
+          },
+          {
+            "en": "Al-Baghawi tells it as a story, without a chain. Certain leaders and scholars lived on gifts and food from their own followers, and hoped the awaited prophet would be one of them. When he came from another people they feared for their income and rank, so they altered his description and showed the altered text. Ibn Kathir has the gifts come from the Arabs, who held them in honour. The two accounts differ over who paid. They agree on the fear: that people would follow the Prophet ﷺ and leave them.",
+            "bn": "বাগাভী একে কাহিনির মতো বলেন, কোনো সনদ দেন না। কিছু নেতা ও আলেম নিজেদের অনুসারীদের দেওয়া হাদিয়া আর খাবারে চলত। তাদের আশা ছিল, প্রতীক্ষিত নবী তাদেরই একজন হবেন। তিনি অন্য জাতি থেকে এলে আয় আর পদ হারানোর ভয় ধরল। তখন তারা তাঁর বিবরণ বদলে দিয়ে বদলানো লেখাটাই দেখাল। ইবন কাসীরের কথায় হাদিয়া আসত আরবদের কাছ থেকে, যারা তাদের সম্মান করত। দাম কে দিত, তা নিয়ে দুই বর্ণনা আলাদা। ভয়টা কিন্তু এক: মানুষ নবী ﷺ-এর পেছনে চলে যাবে, তাদের ছেড়ে দেবে।"
+          },
+          {
+            "en": "One thing must be said at once. These are reports about particular men in a particular time. The verse licenses nothing against any Jew living today, or against any other person or community. As-Sa'di does not name a people here at all: it is a severe threat, he writes, to whoever conceals the knowledge Allah sent down to His messengers. The Muyassar names the description of Muhammad ﷺ and then adds: and other than that of the truth.",
+            "bn": "একটা কথা এখনই বলে রাখা দরকার। এগুলো নির্দিষ্ট এক সময়ের নির্দিষ্ট কিছু লোকের বিবরণ। আজকের কোনো ইহুদির বিরুদ্ধে, কিংবা অন্য কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। সা'দী এখানে কোনো জাতির নামই নেন না। তিনি লেখেন, রাসূলদের কাছে আল্লাহ যে ইলম নাযিল করেছেন তা যে-ই গোপন করে, তার জন্য এ এক কঠিন হুমকি। মুয়াসসার মুহাম্মাদ ﷺ-এর বিবরণের কথা বলে যোগ করে: এবং এ ছাড়া অন্য সত্যও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Down, Brought to Light",
+          "bn": "নাযিল করা মানে প্রকাশ করা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi pauses over the word anzala, sent down. Its meaning here, he says, is made manifest, and he hears the same sense in 6:93, where a man boasts that he will send down the like of what Allah has sent down, that is, he will bring it out. Then he records another view: the word keeps its ordinary sense of descent, and means what Allah sent His angels down with to His messengers. On the first reading the contrast is sharp. Allah brought something into the open, and they put it back out of sight.",
+            "bn": "কুরতুবী আনযালা, অর্থাৎ নাযিল করেছেন, শব্দটির কাছে থামেন। তাঁর কথায় এখানে এর মানে প্রকাশ করেছেন। একই অর্থ তিনি শোনেন ৬:৯৩ আয়াতে, যেখানে একজন বড়াই করে বলে, আল্লাহ যা নাযিল করেছেন আমিও তেমন নাযিল করব, মানে বের করে দেখাব। এরপর তিনি আরেকটি মত আনেন: শব্দটি নেমে আসার সাধারণ অর্থেই আছে, অর্থাৎ যা দিয়ে আল্লাহ ফেরেশতাদের রাসূলদের কাছে নামিয়েছেন। প্রথম অর্থ ধরলে বৈপরীত্যটা চোখে লাগে। আল্লাহ একটা জিনিস সামনে আনলেন, আর তারা তা আবার আড়ালে সরিয়ে দিল।"
+          },
+          {
+            "en": "Hiding need not mean that the page was locked away. At-Tabari's account of what they were paid for has three parts: altering Allah's Book, explaining it in a way other than its true sense, and concealing the truth in it. A text can be read aloud and still be hidden, if the reader changes its meaning on the way to the listener. As-Sa'di adds why it was not theirs to hide: Allah had taken a pledge from those who hold this knowledge that they make it clear. That pledge is the subject of 3:187.",
+            "bn": "লুকানো মানে যে পাতাটা তালাবদ্ধ করে রাখা, তা নয়। তারা কিসের জন্য দাম পেত, তাবারীর বিবরণে তার তিনটি অংশ: আল্লাহর কিতাব বদলানো, সঠিক অর্থের বাইরে তার ব্যাখ্যা দেওয়া, আর তার ভেতরের সত্য গোপন করা। লেখা জোরে পড়েও লুকানো যায়, যদি শ্রোতার কানে পৌঁছানোর আগে পাঠক তার অর্থ পাল্টে দেয়। এ জিনিস লুকানোর এখতিয়ার তাদের কেন ছিল না, সা'দী তা বলেন: এ ইলম যাদের কাছে আছে, আল্লাহ তাদের কাছ থেকে তা খুলে বলার অঙ্গীকার নিয়েছেন। সেই অঙ্গীকারের কথা ৩:১৮৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Did They Sell?",
+          "bn": "তারা বেচল কোন জিনিস?"
+        },
+        "p": [
+          {
+            "en": "Wa yashtaruna bihi thamanan qalila: and they take for it a small price. For what, exactly? At-Tabari says the pronoun in bihi goes back to the concealing: by their hiding they bought a small price. Al-Qurtubi and al-Baghawi refer it to the thing concealed. The two come close, yet each shows something. On the first, what was sold was a silence. On the second, it was the truth itself, treated as goods that a man may keep off the shelf if he is paid enough.",
+            "bn": "ওয়া ইয়াশতারূনা বিহী সামানান কালীলা: আর এর বিনিময়ে তারা নেয় সামান্য দাম। কিসের বিনিময়ে? তাবারী বলেন, বিহী-র সর্বনাম ফিরছে লুকানোর কাজটির দিকে: লুকিয়ে তারা সামান্য দাম কিনেছে। কুরতুবী ও বাগাভী সর্বনামটি ফেরান লুকানো জিনিসটির দিকে। দুই কথা কাছাকাছি, তবু প্রত্যেকটি কিছু একটা দেখায়। প্রথমটিতে বিক্রি হয়েছে চুপ থাকা। দ্বিতীয়টিতে খোদ সত্য, যেন তা দোকানের মাল, ভালো দাম পেলে তাক থেকে সরিয়ে রাখা যায়।"
+          },
+          {
+            "en": "Why small? Al-Qurtubi gives two reasons. It is called small because its time runs out and its end is evil, or, as was also said, because the bribes really were small. As-Suddi has them taking a little of what greed wanted. Ibn Kathir sets the price against what went out for it: guidance, following the truth, believing the Messenger. They sold their own selves for it, he says. And the silence failed even in this world, he adds, for Allah showed His Messenger's truth by clear signs. More on the small price is at 2:41.",
+            "bn": "সামান্য কেন? কুরতুবী দুটি কারণ দেন। এর মেয়াদ ফুরিয়ে যায় আর পরিণাম মন্দ, তাই সামান্য। অথবা, যেমন বলা হয়েছে, ঘুষের পরিমাণটাই ছিল অল্প। সুদ্দীর কথায়, তারা নিয়েছিল লোভের সামান্য একটু জিনিস। ইবন কাসীর দামটা রাখেন যা দিয়ে দেওয়া হলো তার পাশে: হিদায়াত, সত্যের অনুসরণ, রাসূলকে বিশ্বাস করা। তিনি বলেন, এর বদলে তারা নিজেদেরই বেচে দিয়েছে। আর দুনিয়াতেও চুপ থাকাটা কাজে আসেনি, কারণ আল্লাহ স্পষ্ট নিদর্শন দিয়ে তাঁর রাসূলের সত্যতা দেখিয়ে দিয়েছেন। সামান্য দাম নিয়ে আরও কথা আছে ২:৪১ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hungry Somewhere Besides the Belly",
+          "bn": "পেট ছাড়াও কি খিদে পায়?"
+        },
+        "p": [
+          {
+            "en": "Ma ya'kuluna fi butunihim illa n-nar: they eat nothing into their bellies but the Fire. At-Tabari takes up a reader's question: can anyone eat anywhere but in the belly? He answers from usage. Arabs may say, I was hungry in a belly other than mine, and I was full in a belly other than mine, so the words in their bellies fix whose eating this is, as people say, so-and-so did this himself. Nobody else can be handed the meal.",
+            "bn": "মা ইয়া'কুলূনা ফী বুতূনিহিম ইল্লান নার: তারা পেটে আগুন ছাড়া কিছুই খায় না। পাঠকের মনে যে প্রশ্ন জাগতে পারে, তাবারী সেটাই তোলেন: পেট ছাড়া অন্য কোথাও কি খাওয়া যায়? তিনি জবাব দেন ভাষার ব্যবহার থেকে। আরবেরা বলতে পারে, আমার খিদে পেল অন্যের পেটে, আমার পেট ভরল অন্যের পেটে। তাই 'তাদের পেটে' কথাটা ঠিক করে দেয় খাওয়াটা কার, যেমন বলা হয়, অমুক নিজেই এটা করেছে। এ খাবার আর কারও পাতে তুলে দেওয়ার উপায় নেই।"
+          },
+          {
+            "en": "Al-Qurtubi answers differently. Eating can be a figure of speech, as when someone says that so-and-so ate my land, and naming the bellies stresses that real eating is meant. He also hears a rebuke in the word. It points to their greed, and to people who sold their Hereafter for their share of a food that has no worth. The same phrase about fire and bellies falls on those who consume the property of orphans in 4:10, and both at-Tabari and Ibn Kathir bring that verse here as its parallel.",
+            "bn": "কুরতুবীর জবাব অন্য রকম। খাওয়া কথাটা রূপক হতে পারে, যেমন কেউ বলে, অমুক আমার জমি খেয়ে ফেলেছে। পেটের উল্লেখ জোর দিয়ে বলে, এখানে সত্যিকারের খাওয়াই উদ্দেশ্য। শব্দটিতে তিনি তিরস্কারও শোনেন। এতে তাদের লোভ ধরা পড়ে, আর ধরা পড়ে যে তারা আখিরাত বেচেছে এমন খাবারের ভাগ পেতে, যার কোনো দাম নেই। পেট আর আগুনের এই একই কথা ৪:১০ আয়াতে এসেছে এতিমের সম্পদ যারা খায় তাদের নিয়ে। তাবারী ও ইবন কাসীর দুজনেই সে আয়াতটি এখানে নজির হিসেবে আনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Is the Fire Already There?",
+          "bn": "আগুন কি তখনই ছিল?"
+        },
+        "p": [
+          {
+            "en": "How is a bribe fire? At-Tabari says: they eat nothing but what will bring them to the Fire. The words for bringing are left out because the hearers understand. Al-Qurtubi reports this as the view of most commentators, and al-Baghawi says it is as though they ate fire, since the food led them there. To show the habit of naming a thing by its end, al-Qurtubi quotes a line of verse: lidu lil-mawti wa-bnu lil-kharab, bear children for death, and build for ruin.",
+            "bn": "ঘুষ আগুন হয় কী করে? তাবারী বলেন, তারা যা খায় তা তাদের আগুনে নিয়ে পৌঁছাবে, এ ছাড়া কিছু নয়। নিয়ে পৌঁছানোর কথাটা উহ্য আছে, কারণ শ্রোতা তা বোঝে। কুরতুবী জানান, অধিকাংশ তাফসীরকারের মত এটাই। বাগাভী বলেন, খাবারটা যেহেতু তাদের আগুনে নিয়ে গেছে, তাই যেন তারা আগুনই খেয়েছে। পরিণাম দিয়ে জিনিসের নাম রাখার এই রীতি দেখাতে কুরতুবী কবিতার একটি চরণ আনেন: লিদূ লিল মাওতি ওয়াবনূ লিল খারাব, জন্ম দাও মৃত্যুর জন্য, আর ঘর তোলো ধ্বংসের জন্য।"
+          },
+          {
+            "en": "A second view, in al-Qurtubi, takes the words as they stand: for their hiding they will be punished by really eating fire in Jahannam. Ibn Kathir says that what they ate in return for hiding the truth will blaze in their bellies on the Day of Resurrection, and he sets beside it the hadith on gold and silver vessels, one wording of which is in the reflection on 43:71. Ma'arif al-Qur'an, commenting on 2:174 to 2:176 together, passes on a saying of some scholars: unlawful wealth is in reality fire already, though we do not feel it in this life.",
+            "bn": "কুরতুবীর আনা দ্বিতীয় মতটি কথাটাকে যেমন আছে তেমনই নেয়: লুকানোর শাস্তি হিসেবে জাহান্নামে তারা সত্যিই আগুন খাবে। ইবন কাসীর বলেন, সত্য লুকানোর বিনিময়ে যা খেয়েছে তা কিয়ামতের দিন তাদের পেটে দাউদাউ করে জ্বলবে। পাশে তিনি রাখেন সোনা-রুপার পাত্রের হাদীসটি, যার একটি ভাষ্য আছে ৪৩:৭১ আয়াতের লেখায়। মাআরিফুল কুরআন ২:১৭৪ থেকে ২:১৭৬ একসঙ্গে আলোচনা করতে গিয়ে কিছু আলেমের একটি কথা শোনায়: হারাম সম্পদ আসলে এখনই আগুন, শুধু এই জীবনে আমরা তা টের পাই না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Word They Would Welcome",
+          "bn": "যে কথা তারা শুনতে চাইবে"
+        },
+        "p": [
+          {
+            "en": "Wa la yukallimuhumu Allahu yawma l-qiyamah. Yet elsewhere He does address such people: 15:92 swears that they will all be questioned. At-Tabari answers that Allah will not speak to them with anything they love or long for. As for what grieves them, He will, and he cites 23:107 and 23:108, where those who beg to be let out of the Fire are told to stay in it and not to speak to Him. Al-Baghawi agrees: not with mercy or what would gladden them, only with reproach. Ma'arif al-Qur'an says, not affectionately.",
+            "bn": "ওয়ালা ইউকাল্লিমুহুমুল্লাহু ইয়াওমাল কিয়ামাহ: কিয়ামতের দিন আল্লাহ তাদের সঙ্গে কথা বলবেন না। অথচ অন্য জায়গায় এমন লোকদের তিনি সম্বোধন করেন। ১৫:৯২ কসম করে বলে, সবাইকে প্রশ্ন করা হবে। তাবারীর জবাব, তারা যা ভালোবাসে বা শুনতে চায় এমন কোনো কথা আল্লাহ বলবেন না। যা তাদের কষ্ট দেবে তা বলবেন। তিনি আনেন ২৩:১০৭ ও ২৩:১০৮, যেখানে আগুন থেকে বেরোনোর আকুতি জানালে বলা হয়, এখানেই থাকো, আমার সঙ্গে কথা বোলো না। বাগাভী একমত: রহমতের বা খুশির কথা নয়, শুধু ভর্ৎসনা। মাআরিফুল কুরআন বলে, স্নেহের সঙ্গে নয়।"
+          },
+          {
+            "en": "Others hear the phrase as an expression for anger. People say that so-and-so does not speak to so-and-so when he is angry with him; al-Qurtubi puts this first, and al-Baghawi records it second. Al-Qurtubi adds a third view: Allah will not send the angels to them with a greeting. As-Sa'di weighs the loss. That He is displeased with them and has turned away from them is, he says, heavier on them than the punishment of the Fire. A further answer, that the Day has several stations, is told at 15:92.",
+            "bn": "অন্যরা কথাটিকে শোনেন রাগের প্রকাশ হিসেবে। কেউ কারও উপর রেগে থাকলে লোকে বলে, অমুক অমুকের সঙ্গে কথা বলে না। কুরতুবী এ অর্থটি আগে রাখেন, বাগাভী আনেন দ্বিতীয় মত হিসেবে। কুরতুবী তৃতীয় একটি মতও যোগ করেন: আল্লাহ তাদের কাছে সালাম দিয়ে ফেরেশতা পাঠাবেন না। সা'দী ক্ষতিটা মেপে দেখেন। তিনি বলেন, আল্লাহ তাদের উপর অসন্তুষ্ট, তাদের দিক থেকে মুখ ফিরিয়েছেন, এটা তাদের জন্য আগুনের শাস্তির চেয়েও ভারী। সেদিনের কয়েকটি পর্যায় আছে, এই আরেকটি জবাব বলা হয়েছে ১৫:৯২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cleansing They Had in Hand",
+          "bn": "পবিত্র হওয়ার উপায় হাতেই ছিল"
+        },
+        "p": [
+          {
+            "en": "Wa la yuzakkihim: nor will He purify them. At-Tabari explains it as cleansing them from the filth of their sins and their unbelief, and al-Baghawi says much the same. Az-Zajjaj, in al-Qurtubi, takes it as a matter of speech: He will not praise them with any good or name them pure. Ibn Kathir also reads it as praise. As-Sa'di asks why it is withheld. The greatest means of being purified, he says, is to act by Allah's Book, be guided by it and call to it, and that is the very thing they threw aside.",
+            "bn": "ওয়ালা ইউযাক্কীহিম: আর তিনি তাদের পবিত্র করবেন না। তাবারীর ব্যাখ্যায় এর মানে গুনাহ আর কুফরের ময়লা থেকে তাদের পরিষ্কার করবেন না। বাগাভীর কথাও প্রায় তা-ই। কুরতুবীতে যাজ্জাজ একে কথার ব্যাপার হিসেবে নেন: আল্লাহ তাদের কোনো ভালো প্রশংসা করবেন না, পবিত্র বলে নামও দেবেন না। ইবন কাসীরও প্রশংসার অর্থই নেন। কেন তা জুটবে না, সা'দী সেটা বলেন। পবিত্র হওয়ার সবচেয়ে বড় উপায় আল্লাহর কিতাব মেনে আমল করা, তা থেকে হিদায়াত নেওয়া আর তার দিকে ডাকা। ঠিক সেটাই তারা ছুড়ে ফেলেছিল।"
+          },
+          {
+            "en": "Al-Qurtubi and Ibn Kathir place here a hadith that shares the verse's wording. Muslim records from Abu Hurayra (RA) that the Messenger of Allah ﷺ said: \"Three (are the persons) with whom Allah would neither speak, nor would He absolve them on the Day of Resurrection. Abu Mu'awiya added: He would not look at them and there is grievous torment for them: the aged adulterer, the liar king and the proud destitute.\" (Sahih Muslim 107) Abu Mu'awiya is one of its narrators. Other hadiths with this opening are at 2:264 and 3:77.",
+            "bn": "কুরতুবী ও ইবন কাসীর এখানে একটি হাদীস আনেন, যার ভাষা আয়াতের সঙ্গে মেলে। মুসলিম আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"তিনজনের সঙ্গে আল্লাহ কিয়ামতের দিন কথা বলবেন না এবং তাদের পবিত্র করবেন না। আবু মুআবিয়া যোগ করেছেন: তাদের দিকে তাকাবেনও না। আর তাদের জন্য আছে যন্ত্রণাদায়ক শাস্তি: বৃদ্ধ ব্যভিচারী, মিথ্যুক বাদশাহ আর অহংকারী নিঃস্ব।\" (সহীহ মুসলিম ১০৭; আমাদের অনুবাদ) আবু মুআবিয়া এর একজন বর্ণনাকারী। এভাবে শুরু হওয়া অন্য হাদীস আছে ২:২৬৪ ও ৩:৭৭ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The hadith does not mention concealment, so it widens the company of the warned without explaining this verse's own case. Al-Qurtubi says why these three are singled out: no need drove them and no necessity called them to it, as it might call others, so what remained was sheer defiance and making light of the sin. That is a useful question to bring back to the verse. How much of what I keep quiet do I keep quiet from real need, and how much only because honesty is inconvenient?",
+            "bn": "হাদীসটিতে লুকানোর কথা নেই। তাই এতে সতর্ক করা মানুষের তালিকা বড় হয়, এই আয়াতের নিজের বিষয়টির ব্যাখ্যা হয় না। এই তিনজনকে আলাদা করে বলার কারণ কুরতুবী জানান: কোনো অভাব তাদের ঠেলে দেয়নি, কোনো ঠেকাও ডাকেনি, যেমন অন্যদের বেলায় হতে পারে। বাকি থাকে নিছক জেদ আর গুনাহকে হালকা করে দেখা। প্রশ্নটা আয়াতের কাছে ফিরিয়ে আনলে কাজে লাগে। যা আমি চেপে রাখি, তার কতটা সত্যিকারের ঠেকায়, আর কতটা শুধু সত্য বলা ঝামেলার বলে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chosen for Gain, Muslims Included",
+          "bn": "লাভের জন্য লুকালে মুসলিমও"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi will not let a Muslim read this as somebody else's verse. Even if it concerns the rabbis, he says, it takes in any Muslim who conceals the truth by his own choice for a worldly gain he gets from it. Both conditions matter: it was his choice, and there was a gain. It gives no one a charge to pin on a living scholar or preacher, because motives and payments of that kind are rarely ours to see. It gives each of us two questions to put to ourselves.",
+            "bn": "কোনো মুসলিম এ আয়াত অন্যের আয়াত ভেবে পড়ে যাবে, কুরতুবী সে সুযোগ রাখেন না। তিনি বলেন, আয়াতটি ইহুদি পণ্ডিতদের নিয়ে হলেও এর ভেতরে পড়ে সেই মুসলিমও, যে নিজের ইচ্ছায় সত্য লুকায় দুনিয়ার কোনো লাভ পেতে। শর্ত দুটোই জরুরি: কাজটা ছিল তার ইচ্ছায়, আর লাভও ছিল। জীবিত কোনো আলেম বা বক্তার গায়ে সেঁটে দেওয়ার মতো অভিযোগ এতে নেই, কারণ এমন নিয়ত আর লেনদেন আমরা কমই দেখতে পাই। এতে আছে দুটি প্রশ্ন, যা প্রত্যেকে নিজেকে করবে।"
+          },
+          {
+            "en": "What follows is our own application. Whoever teaches, even one child at a kitchen table, can watch for the moment when a true answer would lose a student, a donor or a friend, and give it anyway, kindly. Whoever sells can tell the buyer the fault he has not noticed. And whoever has already taken the small price still has the road of 2:160: turn back, repair, and say plainly what was hidden. The warning in this verse speaks of a Day that has not come, and today the words can still be said.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের প্রয়োগ। যিনি শেখান, হোক তা ঘরে বসে একটি শিশুকে, তিনি খেয়াল রাখতে পারেন কখন সত্য জবাব দিলে ছাত্র, দাতা বা বন্ধু হারাতে হবে। তারপরও জবাবটা দেবেন, নরম গলায়। যিনি বেচেন, তিনি ক্রেতাকে সেই খুঁতটা জানাতে পারেন যা তার চোখে পড়েনি। আর সামান্য দামটা যে নিয়েই ফেলেছে, তার জন্য ২:১৬০ আয়াতের পথ খোলা আছে: ফিরে আসা, শুধরে নেওয়া, লুকানো কথা খুলে বলা। এ আয়াতের হুঁশিয়ারি এমন এক দিনের, যা এখনো আসেনি। কথাটা আজও বলা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "2:175": {
     "sections": [
       {
