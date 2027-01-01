@@ -1407,6 +1407,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Favour With Nothing to Show",
+          "bn": "যে নিয়ামত চোখে দেখা যায় না"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha alladhina amanu udhkuru ni'mata Allahi 'alaykum: O you who have believed, remember the favour of Allah upon you. The verse has 23 words in Arabic. Four verses earlier, 5:7 asked the believers to remember what Allah had given them and what they had promised Him. Here the call comes again, and the favour is of another kind. Nothing was handed over. At-Tabari says Allah Himself describes it: He held back from you the hands of a people who meant to strike you, turned them away, and came between them and what they wanted to do to you.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা আমানুযকুরূ নি'মাতাল্লাহি আলাইকুম: হে মুমিনগণ, তোমাদের উপর আল্লাহর নিয়ামতের কথা মনে করো। আরবিতে আয়াতটি ২৩ শব্দের। চারটি আয়াত আগে ৫:৭ মুমিনদের মনে করতে বলেছিল আল্লাহ তাদের কী দিয়েছেন আর তারা তাঁকে কী কথা দিয়েছে। এখানে ডাক আবার এলো, তবে নিয়ামতটা অন্য রকম। হাতে তুলে দেওয়া হয়নি কিছুই। তাবারী বলেন, নিয়ামতটা কী তা আল্লাহ নিজেই জানিয়ে দিয়েছেন: যারা তোমাদের উপর চড়াও হতে চেয়েছিল, তিনি তাদের হাত তোমাদের থেকে থামিয়ে দিয়েছেন, তাদের ফিরিয়ে দিয়েছেন, আর তারা যা করতে চেয়েছিল তার মাঝখানে আড়াল হয়ে দাঁড়িয়েছেন।"
+          },
+          {
+            "en": "He also says how such a favour is thanked: by being loyal to the covenant Allah bound them to, and to the agreements they made with their Prophet ﷺ. So the verse leans back on 5:7, and the thanks he has in mind is conduct as well as speech. One other verse opens with these very words, 33:9, where the favour was a wind and armies nobody saw. There the danger had camped at the edge of the city. Here it was an intention, and it was stopped while it was still one.",
+            "bn": "এমন নিয়ামতের শোকর কীভাবে হয়, তাবারী সেটাও বলেন: আল্লাহ যে অঙ্গীকারে তাদের বেঁধেছেন তা পূরণ করে, আর নবী ﷺ-এর সঙ্গে করা চুক্তিগুলো রক্ষা করে। আয়াতটি তাই ৫:৭-এর গায়ে হেলান দিয়ে আছে। তাঁর চোখে শোকর শুধু মুখের কথা নয়, আচরণও। ঠিক এই শব্দগুলো দিয়ে শুরু হয়েছে আর একটিমাত্র আয়াত, ৩৩:৯। সেখানে নিয়ামত ছিল এক ঝড়ো হাওয়া আর অদেখা বাহিনী। সেবার বিপদ তাঁবু ফেলেছিল শহরের সীমানায়। এখানে বিপদ ছিল কেবল এক অভিপ্রায়, আর অভিপ্রায় থাকতেই তা থেমে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verb Between the Hands",
+          "bn": "দুই হাতের মাঝে এক ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Idh hamma qawmun an yabsutu ilaykum aydiyahum fa-kaffa aydiyahum 'ankum: when a people meant to stretch out their hands towards you, and He held their hands back from you. What does stretching out the hands stand for? Al-Qurtubi says: with harm. Al-Baghawi says: with killing. At-Tabari speaks of a violent assault. For kaffa al-Qurtubi gives one plain word, He prevented them. In the Arabic, aydiyahum, their hands, is said twice, and the only thing standing between the two is fa-kaffa, so He held back. The same hands that were about to move are the hands that were stopped.",
+            "bn": "ইয হাম্মা কাওমুন আন ইয়াবসুতূ ইলাইকুম আইদিয়াহুম ফাকাফ্ফা আইদিয়াহুম আনকুম: যখন এক সম্প্রদায় তোমাদের দিকে হাত বাড়াতে মনস্থ করেছিল, আর তিনি তোমাদের থেকে তাদের হাত থামিয়ে দিলেন। হাত বাড়ানো বলতে কী বোঝায়? কুরতুবী বলেন, অনিষ্ট নিয়ে। বাগাভী বলেন, হত্যার জন্য। তাবারী বলেন প্রচণ্ড আক্রমণের কথা। কাফ্ফা শব্দের অর্থ কুরতুবী দেন একটি কথাতেই: তিনি তাদের বাধা দিলেন। আরবিতে আইদিয়াহুম, অর্থাৎ 'তাদের হাত', এসেছে দুবার। দুইয়ের মাঝখানে আছে শুধু ফাকাফ্ফা, 'তখন তিনি থামিয়ে দিলেন'। যে হাত উঠতে যাচ্ছিল, থেমে গেল সেই হাতই।"
+          },
+          {
+            "en": "Notice what the verse leaves out. It says qawm, a people, and gives no name, no place and no date. Al-Muyassar stays close to that silence: the favour is safety, and the terror Allah cast into the hearts of enemies who wanted to strike. The names come from reports, and the reports do not agree. At-Tabari says the interpreters differed over what this favour was, and sets out their answers in turn. Apart from one story that is also in al-Bukhari, the commentaries read here pass them on without grading them. Here too each is given with the person who told it, and this page does not choose.",
+            "bn": "আয়াত কী বলেনি, সেটাও লক্ষ করার মতো। বলা হয়েছে কাওম, এক সম্প্রদায়। নাম নেই, জায়গা নেই, তারিখও নেই। মুয়াসসার এই নীরবতার কাছাকাছি থাকে: নিয়ামতটা হলো নিরাপত্তা, আর যে শত্রুরা আঘাত করতে চেয়েছিল তাদের অন্তরে আল্লাহর ঢেলে দেওয়া ভয়। নামগুলো এসেছে বর্ণনা থেকে, আর বর্ণনাগুলো একমত নয়। তাবারী বলেন, নিয়ামতটা কী ছিল তা নিয়ে ব্যাখ্যাকারদের মতভেদ আছে। এরপর একের পর এক তাদের উত্তর তুলে ধরেন। একটি ঘটনা বুখারীতেও আছে। সেটি ছাড়া বাকিগুলো এখানে পড়া তাফসীরগুলোতে এসেছে কোনো মান উল্লেখ ছাড়াই। এখানেও সেভাবেই দেওয়া হলো, যিনি বলেছেন তাঁর নামসহ। এ লেখা তার কোনোটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beneath a Wall, Over Blood-Money",
+          "bn": "দেয়ালের নিচে, রক্তপণের কাজে"
+        },
+        "p": [
+          {
+            "en": "The first account is about Banu an-Nadir, a Jewish clan of Madinah. At-Tabari brings it from Ibn Ishaq. The Prophet ﷺ went to ask their help with the blood-money for two men of Banu 'Amir, whom 'Amr ibn Umayya ad-Damri had killed. Some of them drew aside and said they would never find him closer than this; who would climb the house and drop a rock on him? 'Amr ibn Jihash said that he would. Word of it reached the Prophet ﷺ and he left. Ibn Kathir names Mujahid, 'Ikrima and several others for this occasion, and al-Qurtubi names Qatada and Mujahid.",
+            "bn": "প্রথম বিবরণ মদীনার ইহুদি গোত্র বনু নাযীরকে নিয়ে। তাবারী এটি আনেন ইবন ইসহাক থেকে। বনু আমিরের দুজন লোককে আমর ইবন উমাইয়া দামরী হত্যা করেছিলেন। নবী ﷺ তাদের রক্তপণ পরিশোধে সাহায্য চাইতে বনু নাযীরের কাছে গেলেন। তাদের কয়েকজন আড়ালে গিয়ে বলল, তাঁকে এর চেয়ে কাছে আর কখনো পাওয়া যাবে না। কে এই ঘরের উপরে উঠে তাঁর উপর পাথর ফেলবে? আমর ইবন জিহাশ বলল, সে করবে। খবরটা নবী ﷺ-এর কাছে পৌঁছে গেল, আর তিনি চলে এলেন। ইবন কাসীর এ উপলক্ষের পক্ষে মুজাহিদ, ইকরিমা ও আরও কয়েকজনের নাম নেন, আর কুরতুবী নেন কাতাদা ও মুজাহিদের নাম।"
+          },
+          {
+            "en": "The tellings differ in detail. In Mujahid's, the Prophet ﷺ was in a walled grove with his Companions behind the wall; he walked out watching those inside, then called his Companions one by one. In Yazid ibn Abi Ziyad's, they went to a great millstone to throw it on him, and Allah held their hands from it until Jibril (AS) came and made him rise. Abu Malik says the verse came down about Ka'b ibn al-Ashraf and his companions. The errand itself is easy to miss: he had come to see a debt paid for two lives. What followed for the clan is told at 59:2.",
+            "bn": "খুঁটিনাটিতে বর্ণনাগুলো আলাদা। মুজাহিদের বর্ণনায় নবী ﷺ ছিলেন দেয়ালঘেরা এক বাগানে, সাহাবীরা দেয়ালের ওপাশে। ভেতরের লোকদের দিকে চোখ রেখে তিনি বেরিয়ে এলেন, তারপর একজন একজন করে সাহাবীদের ডাকলেন। ইয়াযীদ ইবন আবী যিয়াদের বর্ণনায় তারা তাঁর উপর ফেলার জন্য বিশাল এক জাঁতার কাছে গেল, আর আল্লাহ তা থেকে তাদের হাত আটকে রাখলেন, যতক্ষণ না জিবরীল (আঃ) এসে তাঁকে সেখান থেকে উঠালেন। আবু মালিক বলেন, আয়াতটি নাযিল হয়েছে কা'ব ইবন আশরাফ ও তার সঙ্গীদের ব্যাপারে। তিনি কী কাজে গিয়েছিলেন, তা সহজেই চোখ এড়িয়ে যায়: দুটি প্রাণের দেনা শোধ করাতে। গোত্রটির এরপর কী হলো, তা আছে ৫৯:২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Meal, Then a Prayer",
+          "bn": "দাওয়াতের খাবার, আর সালাতের সময়"
+        },
+        "p": [
+          {
+            "en": "The second account comes from Ibn 'Abbas (RA), through al-'Awfi. Some Jews prepared food for the Prophet ﷺ and his Companions, intending to kill him when he came to it. Allah revealed the matter to him, so he did not go to the meal, and he told his Companions and they did not go either. Ibn Kathir cites the same report from Ibn Abi Hatim. In this telling no one lifts a hand and nobody runs. The whole rescue is an invitation not taken up. To an onlooker it would have looked like a day on which nothing happened.",
+            "bn": "দ্বিতীয় বিবরণ ইবন আব্বাস (রাঃ)-এর, আওফীর সূত্রে। কিছু ইহুদি নবী ﷺ ও তাঁর সাহাবীদের জন্য খাবার তৈরি করেছিল। উদ্দেশ্য ছিল, তিনি খেতে এলে তাঁকে হত্যা করা। আল্লাহ ওহীর মাধ্যমে তাঁকে বিষয়টা জানিয়ে দিলেন। তাই তিনি খাবারে গেলেন না, সাহাবীদেরও বলে দিলেন, তাঁরাও গেলেন না। একই বর্ণনা ইবন কাসীর আনেন ইবন আবী হাতিম থেকে। এ বিবরণে কেউ হাত তোলে না, কেউ দৌড়ে পালায়ও না। পুরো উদ্ধারটা কেবল এক দাওয়াতে না যাওয়া। বাইরে থেকে কেউ দেখলে মনে করত, সেদিন কিছুই ঘটেনি।"
+          },
+          {
+            "en": "The third account moves out to Batn Nakhl. Qatada, in al-Baghawi, says that Banu Tha'laba and Banu Muharib meant to fall upon the Prophet ﷺ and his Companions by surprise once they were busy with the prayer. Allah let His Prophet ﷺ know, and sent down the prayer of fear. At-Tabari, describing this view, counts two gifts in it: the enemy's plan was made known, and the believers were taught how to stay on guard while praying. How that prayer is performed is the subject of 4:102 and 4:103.",
+            "bn": "তৃতীয় বিবরণের জায়গা বাতনে নাখল। বাগাভীর উদ্ধৃতিতে কাতাদা বলেন, বনু সা'লাবা ও বনু মুহারিব চেয়েছিল, নবী ﷺ ও তাঁর সাহাবীরা সালাতে মগ্ন হলে অতর্কিতে তাঁদের উপর ঝাঁপিয়ে পড়বে। আল্লাহ তাঁর নবী ﷺ-কে তা জানিয়ে দিলেন, আর নাযিল করলেন সালাতুল খাওফ, ভয়ের সময়ের সালাত। এ মতের বিবরণ দিতে গিয়ে তাবারী এর ভেতরে দুটি দান গোনেন: শত্রুর পরিকল্পনা জানিয়ে দেওয়া হলো, আর সালাতের ভেতরেও কীভাবে সতর্ক থাকতে হয় তা শেখানো হলো। সে সালাতের নিয়ম ৪:১০২ ও ৪:১০৩ আয়াতের বিষয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Sword Goes Back In",
+          "bn": "তলোয়ার ফিরে গেল খাপে"
+        },
+        "p": [
+          {
+            "en": "Beside these stands the story of one man and a sword. At-Tabari and Ibn Kathir bring it under this verse from Jabir (RA), through 'Abd ar-Razzaq. Ma'mar, its narrator, adds that Qatada used to tell something similar, saying that some Arabs had sent this bedouin to kill the Prophet ﷺ, and would apply our verse to it. Al-Qurtubi says a group held that it came down because of him, on the expedition of Dhat ar-Riqa'. Al-Hasan, in al-Baghawi, tells it otherwise: the man asked to look at the sword, and the Prophet ﷺ gave it to him.",
+            "bn": "এগুলোর পাশে আছে একজন মানুষ আর এক তলোয়ারের ঘটনা। তাবারী ও ইবন কাসীর এ আয়াতের আলোচনায় তা আনেন জাবির (রাঃ) থেকে, আবদুর রাযযাকের সূত্রে। বর্ণনাকারী মা'মার যোগ করেন, কাতাদা এর কাছাকাছি একটি ঘটনা বলতেন: আরবের কিছু লোক নবী ﷺ-কে হত্যা করতে এই বেদুইনকে পাঠিয়েছিল। কাতাদা আমাদের আয়াতটি এর উপর প্রয়োগ করতেন। কুরতুবী বলেন, একদলের মতে আয়াতটি তার কারণেই নাযিল হয়েছে, যাতুর রিকা অভিযানে। বাগাভীর উদ্ধৃতিতে হাসান বলেন অন্যভাবে: লোকটি তলোয়ারটা দেখতে চেয়েছিল, আর নবী ﷺ তা তার হাতে দিয়েছিলেন।"
+          },
+          {
+            "en": "Ibn Kathir says the bedouin's story is established in the Sahih. Al-Bukhari's narrations of it do not mention this verse; the reflection on 5:67 gives the setting. In one (4139), quoted here in part, the Prophet ﷺ calls his Companions and tells them himself: \"This (Bedouin) came to me while I was asleep, and he took my sword stealthily. I woke up while he was standing by my head, holding my sword without its sheath. He said, 'Who will save you from me?' I replied, 'Allah.' So he sheathed it (i.e. the sword) and sat down, and here he is.\" Jabir (RA) adds that he did not punish him.",
+            "bn": "ইবন কাসীর বলেন, বেদুইনের ঘটনাটি সহীহ গ্রন্থে প্রমাণিত। বুখারীতে এর কয়েকটি বর্ণনা আছে, সেগুলোতে এ আয়াতের উল্লেখ নেই। ঘটনার পটভূমি আছে ৫:৬৭ আয়াতের আলোচনায়। একটি বর্ণনায় (৪১৩৯), যার কেবল একটি অংশ এখানে দেওয়া হলো, নবী ﷺ সাহাবীদের ডেকে নিজেই বলেন: \"আমি ঘুমিয়ে ছিলাম, এ লোক আমার কাছে এসে চুপিসারে আমার তলোয়ার খাপ থেকে বের করে নিল। জেগে দেখি, সে খোলা তলোয়ার হাতে আমার মাথার কাছে দাঁড়িয়ে। সে বলল, 'আমার হাত থেকে তোমাকে কে বাঁচাবে?' আমি বললাম, 'আল্লাহ।' তখন সে তলোয়ার খাপে ভরে বসে পড়ল। এই তো সে।\" জাবির (রাঃ) যোগ করেন, তিনি তাকে কোনো শাস্তি দেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Does It Need One Occasion?",
+          "bn": "একটিই কি উপলক্ষ হতে হবে?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does state a preference, for the account of Banu an-Nadir, and his reason comes from the verses that follow. The surah goes on to speak of betrayal and broken covenants among the Children of Israel, and then tells the Prophet ﷺ to pardon them and overlook (5:13). Had the people who meant to stretch out their hands been others, he argues, both the pardon and the charge of betrayal would more fittingly have been about those others. The preference is his. Notice one of the two supports he leans on: a command to forgive.",
+            "bn": "তাবারী একটি মতকে এগিয়ে রাখেন, বনু নাযীরের বিবরণটিকে। তাঁর যুক্তি আসে পরের আয়াতগুলো থেকে। সূরাটি এরপর বনী ইসরাঈলের মধ্যে খিয়ানত ও অঙ্গীকার ভাঙার কথা বলে, তারপর নবী ﷺ-কে বলে তাদের ক্ষমা করতে ও উপেক্ষা করতে (৫:১৩)। তাঁর কথা হলো, হাত বাড়াতে চাওয়া লোকেরা যদি অন্য কেউ হতো, তাহলে ক্ষমার হুকুম আর খিয়ানতের অভিযোগ দুটোই সেই অন্যদের ব্যাপারে হওয়া বেশি মানানসই হতো। এ পছন্দ তাঁর নিজের। তিনি যে দুটি বিষয়ের উপর ভর দেন, তার একটি লক্ষ করার মতো: ক্ষমা করে দেওয়ার এক হুকুম।"
+          },
+          {
+            "en": "Others leave more room. Al-Qurtubi quotes al-Qushayri: a verse may come down about one event, and then be brought up again on another occasion so that what went before is called to mind. Ibn Kathir sets the accounts out without saying which he prefers. As-Sa'di names no occasion at all. The verse, he says, takes in everyone who meant harm to the believers, whether disbeliever, hypocrite or aggressor, and whose harm Allah kept from them. On his reading it was never only about one wall or one sword.",
+            "bn": "অন্যরা জায়গা রাখেন আরও বেশি। কুরতুবী উদ্ধৃত করেন কুশাইরীর কথা: একটি আয়াত এক ঘটনায় নাযিল হতে পারে, পরে অন্য সময়ে আবার তার উল্লেখ আসতে পারে, যাতে আগের কথা মনে পড়ে। ইবন কাসীর বিবরণগুলো পরপর তুলে ধরেন, কোনটি তাঁর পছন্দ তা বলেন না। সা'দী কোনো উপলক্ষের নামই নেন না। তাঁর মতে, কাফির, মুনাফিক বা সীমালঙ্ঘনকারী, যে-ই মুমিনদের ক্ষতি চেয়েছে আর আল্লাহ যার অনিষ্ট ঠেকিয়ে দিয়েছেন, সে-ই এ আয়াতের ভেতরে পড়ে। তাঁর ব্যাখ্যায় কথাটা কখনোই শুধু এক দেয়াল বা এক তলোয়ারের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Remember the Favour, Not the Foe",
+          "bn": "মনে রাখুন নিয়ামত, শত্রুতা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The reports name a clan of Madinah, some tribes and one bedouin, and they tell what certain people meant to do at a certain moment. The verse itself names nobody. It licenses nothing against any living person or community, Jewish, Arab or any other: no suspicion, no revenge, no reading of a present conflict into its words. What it orders believers to remember is the favour. Three verses earlier, 5:8 forbids them to let hatred of a people push them into injustice; two verses later comes the pardon of 5:13; and the man who drew the sword went unpunished.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। বর্ণনাগুলোতে নাম এসেছে মদীনার এক গোত্রের, আরও কয়েকটি গোত্রের আর একজন বেদুইনের। নির্দিষ্ট কিছু মানুষ নির্দিষ্ট এক মুহূর্তে কী করতে চেয়েছিল, সেগুলো কেবল তা-ই বলে। আয়াত নিজে কারও নাম নেয়নি। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইহুদি হোক, আরব হোক বা অন্য কেউ, এ আয়াত কিছুরই অনুমতি দেয় না: না সন্দেহের, না প্রতিশোধের, না বর্তমানের কোনো সংঘাত এর শব্দে বসিয়ে দেওয়ার। মুমিনদের মনে রাখতে বলা হয়েছে নিয়ামতের কথা। তিনটি আয়াত আগে ৫:৮ নিষেধ করেছে, কোনো সম্প্রদায়ের প্রতি বিদ্বেষ যেন তাদের বেইনসাফির দিকে ঠেলে না দেয়। দুই আয়াত পরে আসে ৫:১৩-এর ক্ষমা। আর যে লোক তলোয়ার বের করেছিল, সে শাস্তি পায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reins Given to Allah",
+          "bn": "লাগাম তুলে দেওয়া আল্লাহর হাতে"
+        },
+        "p": [
+          {
+            "en": "Wa-ttaqu Allaha wa 'ala Allahi fal-yatawakkali al-mu'minun: and fear Allah, and upon Allah let the believers rely. At-Tabari explains the first order as a warning to people who have just been rescued: beware of going against Him in what He commands and forbids, and of breaking the covenant He bound you by. Then he pictures reliance. Let them throw the reins of their affairs to Allah, surrender to His decree, and trust in His help. No one else, he says, is able to push away a harm your Lord intends for you, or to bring you a benefit He has not decreed.",
+            "bn": "ওয়াত্তাকুল্লাহা ওয়া আলাল্লাহি ফালইয়াতাওয়াক্কালিল মু'মিনূন: আর আল্লাহকে ভয় করো, মুমিনরা যেন আল্লাহর উপরই ভরসা করে। প্রথম হুকুমকে তাবারী ব্যাখ্যা করেন সদ্য রক্ষা পাওয়া মানুষের প্রতি এক সতর্কবাণী হিসেবে: তাঁর আদেশ ও নিষেধের বিরুদ্ধে যেয়ো না, যে অঙ্গীকারে তিনি তোমাদের বেঁধেছেন তা ভেঙো না। তারপর তিনি তাওয়াক্কুলের একটা ছবি আঁকেন। তারা যেন নিজেদের সব বিষয়ের লাগাম আল্লাহর দিকে ছেড়ে দেয়, তাঁর ফয়সালার সামনে নত হয়, তাঁর সাহায্যে আস্থা রাখে। তিনি বলেন, তোমাদের রব কোনো ক্ষতি চাইলে তা ঠেকানোর সাধ্য আর কারও নেই, আর তিনি যে উপকার লেখেননি তা এনে দেওয়ার সাধ্যও কারও নেই।"
+          },
+          {
+            "en": "As-Sa'di describes the same thing from inside the heart: leaning on Him for what is good in religion and in worldly life, disowning one's own power and strength, and trusting Him for what one loves. A servant's reliance, he adds, is in proportion to his faith. Yet nobody in these accounts sits still. The Prophet ﷺ gets up and leaves, gathers his Companions, and in 'Ikrima's telling posts 'Ali (RA) to send the others after him. The steps were taken, and the trust was not placed in the steps. The same closing sentence is read at 3:122.",
+            "bn": "একই কথা সা'দী বলেন অন্তরের ভেতর থেকে: দ্বীন ও দুনিয়ার কল্যাণের জন্য তাঁর উপর নির্ভর করা, নিজের শক্তি ও সামর্থ্যের দাবি ছেড়ে দেওয়া, আর যা মন চায় তা পাওয়ার ব্যাপারে তাঁর উপর আস্থা রাখা। তিনি যোগ করেন, বান্দার ঈমান যতটুকু, তার তাওয়াক্কুলও ততটুকু। অথচ এসব বিবরণে কেউ হাত গুটিয়ে বসে নেই। নবী ﷺ উঠে চলে আসেন, সাহাবীদের জড়ো করেন। ইকরিমার বর্ণনায় তিনি আলী (রাঃ)-কে দাঁড় করিয়ে রাখেন, যাতে তিনি বাকিদের তাঁর পেছনে পাঠিয়ে দেন। পদক্ষেপ নেওয়া হয়েছে, কিন্তু ভরসা পদক্ষেপের উপর রাখা হয়নি। সমাপ্তির এই একই বাক্যের কথা আছে ৩:১২২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir hears a promise in these closing words: whoever relies on Allah, Allah suffices him in what weighs on him and guards him from people's harm. The thought that follows is this page's own. 'Ikrima's account, which at-Tabari passes on without grading, opens before the visit, with thirty riders sent out. At the well of Ma'una all but three were killed. (A report at 3:128 counts seventy men.) One account holds both a loss and a rescue. So the promise is no bargain that a believer will never be hurt. The verse tells the spared what to do with being spared; it does not judge those who were not.",
+            "bn": "সমাপ্তির এই কথায় ইবন কাসীর একটি প্রতিশ্রুতি শোনেন: যে আল্লাহর উপর ভরসা করে, তার দুশ্চিন্তার বিষয়ে আল্লাহই তার জন্য যথেষ্ট হন, আর মানুষের অনিষ্ট থেকে তাকে রক্ষা করেন। এর পরের কথাগুলো এ লেখার নিজের ভাবনা, তাঁর নয়। ইকরিমার বিবরণ তাবারী এনেছেন কোনো মান উল্লেখ না করে। সেটি শুরু হয় ওই সাক্ষাতের আগে, ত্রিশজন আরোহী পাঠানো দিয়ে। মাঊনা কূপের কাছে তিনজন ছাড়া সবাই নিহত হন। (৩:১২৮ আয়াতের আলোচনায় আসা এক বর্ণনায় সংখ্যাটি সত্তর।) অর্থাৎ একই বিবরণে হারানোও আছে, উদ্ধারও আছে। প্রতিশ্রুতিটা এমন কোনো চুক্তি নয় যে মুমিনের গায়ে কখনো আঘাত লাগবে না। যারা বেঁচে গেছে, বেঁচে যাওয়া নিয়ে তাদের কী করণীয়, আয়াত সেটুকুই বলে। যারা বাঁচেনি, তাদের ব্যাপারে কোনো রায় দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counting What Never Came",
+          "bn": "যা আসেনি, তার হিসাব"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di says Allah urges His servants to recall His favours with heart and tongue. People readily count a victory as a blessing, he notes, so let them count this too: that the enemy's hands were kept from them. It takes practice, because a harm that stops leaves no trace. I remember the illness I had and forget the illness I was spared. The car that braked in time, the anger that cooled before it reached my door, the plan that someone quietly dropped: most of these I will never hear about. I can still give thanks for a list I cannot see.",
+            "bn": "সা'দী বলেন, আল্লাহ বান্দাদের উৎসাহ দেন তাঁর নিয়ামত অন্তরে ও মুখে স্মরণ করতে। তিনি মনে করিয়ে দেন, মানুষ বিজয়কে সহজেই নিয়ামত ধরে। তাহলে এটাকেও ধরুক যে শত্রুর হাত তাদের থেকে সরিয়ে রাখা হয়েছে। এর জন্য অভ্যাস লাগে, কারণ থেমে যাওয়া বিপদ কোনো দাগ রেখে যায় না। যে অসুখ হয়েছিল তা আমার মনে আছে, যেটা থেকে বেঁচে গেছি তা মনে নেই। সময়মতো ব্রেক কষা গাড়ি, আমার দরজায় পৌঁছানোর আগেই ঠান্ডা হয়ে যাওয়া কারও রাগ, চুপচাপ বাদ দেওয়া কোনো মতলব: এর বেশির ভাগের খবর আমি কোনোদিন পাব না। যে তালিকা চোখে দেখি না, তার জন্যও শোকর করা যায়।"
+          },
+          {
+            "en": "So tonight I can name one harm that came near and went no further, and say alhamdulillah for it without spending the evening on whoever meant it. Tomorrow I can lock the door, keep the doctor's appointment, speak to the person I am worried about, and leave the outcome with Him. And the picture of a raised hand can be turned around. Is there someone towards whom my own hand, or my tongue, is half stretched out? If Allah holds it back before it lands, that too is a favour upon me, and perhaps the one I most need to remember.",
+            "bn": "তাই আজ রাতে আমি এমন একটা বিপদের নাম নিতে পারি, যা কাছে এসেও আর এগোয়নি। তার জন্য বলতে পারি আলহামদুলিল্লাহ, আর যে ক্ষতি চেয়েছিল তার কথা ভেবে সন্ধ্যাটা নষ্ট না-ই করলাম। কাল দরজায় তালা দেব, ডাক্তারের কাছে সময়মতো যাব, যাকে নিয়ে দুশ্চিন্তা তার সঙ্গে কথা বলব, আর ফলাফল ছেড়ে দেব তাঁর হাতে। উদ্যত হাতের ছবিটা নিজের দিকেও ঘোরানো যায়। এমন কেউ কি আছে, যার দিকে আমার নিজের হাত বা জিহ্বা অর্ধেক বাড়ানো? আঘাত লাগার আগেই আল্লাহ যদি তা থামিয়ে দেন, সেটাও আমার উপর এক নিয়ামত। হয়তো এটাই আমার সবচেয়ে বেশি মনে রাখা দরকার।"
+          }
+        ]
+      }
+    ]
+  },
   "5:12": {
     "sections": [
       {

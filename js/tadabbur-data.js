@@ -72303,6 +72303,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give up any special place you have kept for yourself in worship, stand where everyone stands, and when a great deed is done, ask forgiveness instead of counting it.",
     "lessonBn": "ইবাদতে নিজের জন্য আগলে রাখা বিশেষ জায়গাটা ছেড়ে দিন, সবার সঙ্গে দাঁড়ান, আর বড় কোনো আমল শেষ হলে তার হিসাব না কষে আল্লাহর কাছে মাফ চান।"
+  },
+  "5:11": {
+    "reflectionEn": "Most favours I can point to: the meal, the child, the job that came through. This verse asks the believers to remember a favour of another kind. A people had made up their minds to stretch out their hands against them, and Allah held those hands back. Nothing arrived. There was no wound to show and no prize to carry home, only a harm that stopped on its way. How many of those are in my own life, known and unknown? The verse does not tell me to remember the people who meant it. It tells me to remember the favour, then to be mindful of Allah, then to lean on Him. He was guarding me before I knew there was anything to fear.",
+    "reflectionBn": "বেশির ভাগ নিয়ামত আঙুল তুলে দেখানো যায়: খাবার, সন্তান, হয়ে যাওয়া চাকরি। এ আয়াত মুমিনদের মনে করতে বলে অন্য রকম এক নিয়ামতের কথা। কিছু লোক মনস্থির করেছিল তাদের দিকে হাত বাড়াবে, আর আল্লাহ সে হাত থামিয়ে দিলেন। কিছুই এসে পৌঁছাল না। দেখানোর মতো ক্ষত নেই, ঘরে আনার মতো পুরস্কারও নেই। আছে শুধু মাঝপথে থেমে যাওয়া এক বিপদ। আমার জীবনে এমন কতগুলো আছে, জানা আর অজানা? কারা ক্ষতি চেয়েছিল, আয়াত আমাকে তাদের মনে রাখতে বলে না। বলে নিয়ামতটা মনে রাখতে, তারপর আল্লাহকে ভয় করতে, তারপর তাঁর উপর ভরসা করতে। ভয়ের কিছু আছে, এটা জানার আগেই তিনি আমাকে আগলে রাখছিলেন।",
+    "pointsEn": [
+      "Which harm came close to me and then stopped, and have I ever thanked Allah for it by name?",
+      "When I retell a narrow escape, do I speak more about the person who meant it or about the One who stopped it?",
+      "After a danger passes, do I become more mindful of Allah, or more careless?",
+      "What sensible step should I take today, and what part of the outcome do I still need to leave with Him?",
+      "Is there anyone my own hand or tongue is half raised against, and can I lower it?"
+    ],
+    "pointsBn": [
+      "কোন বিপদ আমার খুব কাছে এসেও থেমে গেছে? সেটির কথা আলাদা করে মনে করে কি কখনো আল্লাহর শোকর করেছি?",
+      "অল্পের জন্য বেঁচে যাওয়ার গল্প বলার সময় আমি কার কথা বেশি বলি: যে ক্ষতি চেয়েছিল তার, নাকি যিনি তা থামিয়েছেন তাঁর?",
+      "বিপদ কেটে গেলে আমার মনে আল্লাহর ভয় বাড়ে, নাকি আমি আরও গাফেল হয়ে পড়ি?",
+      "আজ কোন সতর্কতাটুকু আমার নেওয়া উচিত, আর ফলাফলের কোন অংশ এখনো তাঁর হাতে ছেড়ে দেওয়া বাকি?",
+      "এমন কেউ কি আছে, যার দিকে আমার নিজের হাত বা জিহ্বা অর্ধেক উঠে আছে? আমি কি তা নামিয়ে নিতে পারি?"
+    ],
+    "lessonEn": "Count among your blessings the harm that never reached you: remember who held it back, stay mindful of Him, do your part, and lean on Him for the rest.",
+    "lessonBn": "যে ক্ষতি আপনার কাছে পৌঁছাতেই পারেনি, তাকেও নিয়ামতের হিসাবে রাখুন। কে তা থামিয়েছেন মনে রাখুন, তাঁকে ভয় করুন, নিজের কাজটুকু করুন, বাকিটা তাঁর উপর ছেড়ে দিন।"
   }
 };
 
