@@ -2223,6 +2223,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "Every Hand Held Out",
+          "bn": "সবার হাত তাঁর দিকে"
+        },
+        "p": [
+          {
+            "en": "Yas'aluhu man fi s-samawati wal-ard, kulla yawmin huwa fi sha'n: whoever is in the heavens and the earth asks of Him; every day He is about some matter. The verse is ten words in the Arabic, in two halves. In the first, everyone asks. In the second, He acts, every day. It comes after 55:26 and 55:27, where everyone on the earth is passing away and the Face of your Lord remains. Those who pass away are seen here doing what they do for as long as they last: asking Him who remains.",
+            "bn": "ইয়াসআলুহু মান ফিস সামাওয়াতি ওয়াল আরদ, কুল্লা ইয়াওমিন হুয়া ফী শান: আসমান ও জমিনে যারা আছে সবাই তাঁর কাছে চায়, প্রতিদিন তিনি কোনো না কোনো কাজে আছেন। আরবিতে আয়াতটিতে ১০টি শব্দ, ভাগ দুটি। প্রথম ভাগে সবাই চাইছে। দ্বিতীয় ভাগে তিনি কাজ করছেন, প্রতিদিন। এর আগে ৫৫:২৬ ও ৫৫:২৭ আয়াতে বলা হয়েছে, জমিনের উপর যারা আছে সবাই শেষ হয়ে যাবে, থেকে যাবে আপনার রবের চেহারা। যারা শেষ হয়ে যাবে, যতদিন আছে ততদিন তারা কী করে, এখানে সেটাই দেখা যায়। যিনি থেকে যাবেন, তাঁর কাছেই তারা চায়।"
+          },
+          {
+            "en": "At-Tabari explains the asking with a strong verb, yafza'u. It is to Him that everyone in the heavens and the earth runs with the needs they ask for, angel, human, jinn and others besides, since none of them can do without Him. The Muyassar says it in a line: they ask Him for their needs, and not one of them is free of need of Him. What the refrain makes of all this is told in the article on 55:30; this one stays with the ten words themselves.",
+            "bn": "চাওয়ার কথাটা তাবারী বোঝান একটা জোরালো ক্রিয়া দিয়ে, ইয়াফযাউ। আসমান ও জমিনের সবাই নিজের প্রয়োজন নিয়ে তাঁর কাছেই ছুটে যায়, ফেরেশতা, মানুষ, জিন এবং আরও যারা আছে। কারণ তাঁকে ছাড়া তাদের কারোরই চলে না। মুয়াসসার এক লাইনে বলে দেয়, তারা তাঁর কাছে নিজেদের প্রয়োজন চায়, তাদের একজনও তাঁর মুখাপেক্ষী না হয়ে পারে না। এরপর ফিরে আসা প্রশ্নটি এ নিয়ে কী বলে, তা আছে ৫৫:৩০ আয়াতের প্রবন্ধে। এ প্রবন্ধ থাকছে এই ১০টি শব্দ নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking Without Words",
+          "bn": "না বলেও চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Does everyone really ask? Many people never pray, and some deny that there is anyone to ask. As-Sa'di answers with a pair of words that Ibn Kathir uses too: creatures ask by their state and by their speech. All of them are in need of Him, he says; they ask Him for all their needs in both ways, and cannot do without Him for the blink of an eye or less. To put it in our own terms, an empty stomach asks, and so does a sick body, whether or not the tongue ever says it.",
+            "bn": "সত্যিই কি সবাই চায়? কত মানুষ কখনো দোয়া করে না, কেউ কেউ তো মানেই না যে চাওয়ার মতো কেউ আছেন। সা'দী এর জবাব দেন দুটি শব্দে, ইবন কাসীরও শব্দ দুটি ব্যবহার করেছেন: সৃষ্টি চায় নিজের অবস্থা দিয়ে, আর চায় মুখের কথায়। সা'দী বলেন, সবাই তাঁর মুখাপেক্ষী। প্রতিটি প্রয়োজন তারা এই দুই ভাবেই তাঁর কাছে চায়, চোখের এক পলক বা তার চেয়েও কম সময় তাঁকে ছাড়া তাদের চলে না। আমাদের ভাষায় বললে, খালি পেট চায়, অসুস্থ শরীরও চায়, মুখে কথাটা আসুক বা না আসুক।"
+          },
+          {
+            "en": "As-Sa'di then turns to the One who is asked. Requests do not confuse Him, he writes. The persistence of those who press Him does not weary Him, nor does the length of what they ask. And two things do not hold back His giving: the disobedience of those who disobey, and the self-sufficiency of poor people who know neither Him nor His generosity. Anyone who has stayed away for years, and now feels too ashamed to ask, may find in that sentence a reason to begin.",
+            "bn": "এরপর সা'দী বলেন তাঁর কথা, যাঁর কাছে চাওয়া হয়। এত চাওয়ার ভিড়ে তাঁর ভুল হয় না। যারা বারবার চেয়ে জোর করে, তাদের জোরাজুরিতে তিনি বিরক্ত হন না, চাওয়ার ফর্দ লম্বা হলেও না। দুটি জিনিস তাঁর দেওয়াকে আটকায় না। একটি নাফরমানদের নাফরমানি। অন্যটি সেই অভাবীদের বেপরোয়া ভাব, যারা তাঁকেও চেনে না, তাঁর দানশীলতাও চেনে না। বহু বছর দূরে থেকে যে এখন চাইতে লজ্জা পাচ্ছে, সে এ কথায় শুরু করার একটা কারণ খুঁজে পেতে পারে।"
+          },
+          {
+            "en": "In at-Tabari, a report from Ibn 'Abbas (RA) joins the two halves of the verse. It means His servants' asking Him for provision, death and life, he says; every day He is in that. The asking and the daily matter become one subject seen from two sides. Death stands in his list between provision and life, and he does not explain why. At the least, creatures depend on Him for more than they would think to request.",
+            "bn": "তাবারীর আনা ইবন আব্বাস (রাঃ)-এর এক বর্ণনা আয়াতের দুই ভাগকে জুড়ে দেয়। তিনি বলেন, এর মানে বান্দারা তাঁর কাছে রিযিক, মৃত্যু ও জীবন চায়, আর প্রতিদিন তিনি সেসবেই আছেন। তাহলে চাওয়া আর প্রতিদিনের কাজ একই বিষয়, দেখা হচ্ছে দুই দিক থেকে। তাঁর তালিকায় রিযিক আর জীবনের মাঝখানে আছে মৃত্যু, কেন আছে তা তিনি বলেননি। অন্তত এটুকু বোঝা যায়, সৃষ্টি যা চাওয়ার কথা ভাবে, তার চেয়ে অনেক বেশি কিছুর জন্য সে তাঁর উপর নির্ভর করে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Heavens Ask For",
+          "bn": "আসমানবাসীরা কী চান"
+        },
+        "p": [
+          {
+            "en": "On the earth the needs are easy to name. What do those in the heavens ask for? Al-Qurtubi collects several answers. The first has no name attached: those in the heavens ask Him for mercy, and those on the earth for provision. The next is from Ibn 'Abbas and Abu Salih: the people of the heavens ask for forgiveness and not for provision, while the people of the earth ask for both. Al-Baghawi's wording from Ibn 'Abbas differs a little: the first ask for forgiveness, the second for mercy. And Ibn 'Ata', in al-Qurtubi, says they asked Him for strength to worship.",
+            "bn": "জমিনের মানুষের কী দরকার, তা বলা সহজ। আসমানে যারা আছেন, তাঁরা কী চান? কুরতুবী কয়েকটি জবাব জড়ো করেছেন। প্রথমটির সঙ্গে কারও নাম নেই: আসমানবাসীরা তাঁর কাছে চান রহমত, আর জমিনবাসীরা রিযিক। পরেরটি ইবন আব্বাস ও আবু সালিহের: আসমানবাসীরা মাগফিরাত চান, রিযিক চান না, আর জমিনবাসীরা চায় দুটোই। বাগাভীর কিতাবে ইবন আব্বাসের কথাটা একটু অন্য রকম: প্রথম দল চান মাগফিরাত, দ্বিতীয় দল চায় রহমত। আর কুরতুবীর কিতাবে ইবন আতা বলেন, তারা তাঁর কাছে চেয়েছে ইবাদতের শক্তি।"
+          },
+          {
+            "en": "Others hear the angels asking on our behalf. Ibn Jurayj, in al-Qurtubi, says that the angels ask for provision for the people of the earth, so both askings, from heaven and from earth, are for the earth's people. Muqatil, in al-Baghawi, adds forgiveness: the angels ask for provision and forgiveness for them, as they ask for themselves. The Qur'an speaks of the second in 42:5, where the angels ask forgiveness for those on the earth. Al-Qurtubi also cites a hadith about an angel's asking, with no chain and no grading, so it is only mentioned here.",
+            "bn": "অন্যরা বলেন, ফেরেশতারা চান আমাদের জন্য। কুরতুবীর কিতাবে ইবন জুরাইজ বলেন, ফেরেশতারা জমিনবাসীদের জন্য রিযিক চান। ফলে আসমানের চাওয়া আর জমিনের চাওয়া, দুটোই জমিনের মানুষের জন্য। বাগাভীর কিতাবে মুকাতিল এর সঙ্গে মাগফিরাতও যোগ করেন: জমিনবাসীরা নিজেদের জন্য রিযিক ও মাগফিরাত চায়, ফেরেশতারাও তাদের জন্য এ দুটোই চান। মাগফিরাত চাওয়ার কথা কুরআনেই আছে, ৪২:৫ আয়াতে, সেখানে ফেরেশতারা জমিনে যারা আছে তাদের জন্য ক্ষমা চান। এক ফেরেশতার চাওয়া নিয়ে একটি হাদীসও কুরতুবী এনেছেন। তার সনদ বা মান কিছুই তিনি দেননি, তাই এখানে শুধু উল্লেখটুকু থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for Weighty Matters",
+          "bn": "শান শব্দের ওজন"
+        },
+        "p": [
+          {
+            "en": "The second half rests on the word sha'n. In the language, says al-Qurtubi, it is a great and weighty matter, and its plural is shu'un. The verse has the singular, but he takes it here in the sense of the plural, and compares the word for child in 40:67: then He brings you out as a child, said to all of you. So a matter here means matters.",
+            "bn": "আয়াতের দ্বিতীয় ভাগ দাঁড়িয়ে আছে শান শব্দের উপর। কুরতুবী বলেন, ভাষায় এর মানে বড় ও ভারী কোনো ব্যাপার, বহুবচনে শুঊন। আয়াতে শব্দটি একবচন, তবে তিনি এখানে একে বহুবচনের অর্থে নেন। তুলনা দেন ৪০:৬৭ আয়াতের শিশু শব্দটির সঙ্গে: তারপর তিনি তোমাদের বের করে আনেন শিশু হিসেবে, অথচ কথাটা বলা হয়েছে সবাইকে। তাই শান মানে এখানে অনেক কাজ।"
+          },
+          {
+            "en": "Where does every day belong? Al-Qurtubi allows two places for it. It may go with what follows: every day He is about some matter. Or it may go with the asking, they ask Him every day, and a new sentence then begins: He is about some matter. The article on 55:30 gives Ma'arif al-Qur'an's account of the same two constructions. Ma'arif also takes day here to mean time in general, not the day of common speech, so no hour of the night or day is left out.",
+            "bn": "প্রতিদিন কথাটা বসবে কোথায়? কুরতুবী দুটি জায়গা দেখান। পরের অংশের সঙ্গে বসতে পারে: প্রতিদিন তিনি কোনো না কোনো কাজে আছেন। আবার চাওয়ার সঙ্গেও বসতে পারে: তারা প্রতিদিন তাঁর কাছে চায়। তখন নতুন বাক্য শুরু হয়: তিনি কোনো না কোনো কাজে আছেন। এ দুই গঠন নিয়ে মাআরিফুল কুরআন কী বলে, তা আছে ৫৫:৩০ আয়াতের প্রবন্ধে। মাআরিফ আরও বলে, দিন বলতে এখানে সাধারণভাবে সময় বোঝানো হয়েছে, মুখের কথায় আমরা যাকে দিন বলি তা নয়। তাই রাত বা দিনের একটি প্রহরও এর বাইরে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Affairs Are",
+          "bn": "কী সেই কাজগুলো"
+        },
+        "p": [
+          {
+            "en": "What are these matters? One answer is raised to the Prophet ﷺ. In Sunan Ibn Majah (202), Abu ad-Darda' (RA) narrates that the Prophet ﷺ said about the words every day He is about some matter: \"His affairs include forgiving sins, relieving distress, raising some people and bringing others low.\" Ibn Majah gives no grading of his own. The report speaks of this verse directly and explains its last word. Its Arabic opens with min sha'nihi, among His affairs, so the four it names are examples and not the whole.",
+            "bn": "কী সেই কাজগুলো? একটি জবাব বর্ণিত হয়েছে নবী ﷺ থেকে। সুনান ইবন মাজাহতে (২০২) আবুদ দারদা (রাঃ) বর্ণনা করেন, প্রতিদিন তিনি কোনো না কোনো কাজে আছেন, এ কথা সম্পর্কে নবী ﷺ বলেছেন: \"তাঁর কাজের মধ্যে আছে গুনাহ মাফ করা, কষ্ট দূর করা, কিছু মানুষকে উপরে তোলা আর অন্যদের নিচে নামানো।\" ইবন মাজাহ নিজে এর কোনো মান উল্লেখ করেননি। বর্ণনাটি সরাসরি এ আয়াত নিয়েই, এর শেষ শব্দটির ব্যাখ্যা। আরবিতে কথাটা শুরু হয়েছে মিন শানিহী দিয়ে, মানে তাঁর কাজের মধ্য থেকে। তাই যে চারটির নাম এসেছে সেগুলো উদাহরণ, পুরো তালিকা নয়।"
+          },
+          {
+            "en": "Ibn Kathir brings the same report from another source and adds a note. It has also been narrated as Abu ad-Darda's own words, he says, and al-Bukhari cites it in that form, without a full chain. Allah knows best, he writes, and leaves it there. At-Tabari has a similar report from Munib ibn 'Abdullah al-Azdi, from his father, and al-Qurtubi and Ibn Kathir mention one from Ibn 'Umar (RA). Neither comes with a grading, so they are only noted.",
+            "bn": "ইবন কাসীর একই বর্ণনা আনেন অন্য এক উৎস থেকে, সঙ্গে একটা কথা যোগ করেন। এটি আবুদ দারদার নিজের কথা হিসেবেও বর্ণিত হয়েছে, আর বুখারী পূর্ণ সনদ ছাড়া সেভাবেই এটি উল্লেখ করেছেন। তারপর তিনি লেখেন, আল্লাহই ভালো জানেন, এবং সেখানেই থামেন। কাছাকাছি একটি বর্ণনা তাবারী এনেছেন মুনীব ইবন আবদুল্লাহ আল-আযদী থেকে, তাঁর পিতার সূত্রে। ইবন উমার (রাঃ) থেকে আরেকটির উল্লেখ করেছেন কুরতুবী ও ইবন কাসীর। কোনোটির সঙ্গেই মান বলা নেই, তাই শুধু উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raised, Lowered, Born, Buried",
+          "bn": "ওঠা, নামা, জন্ম, কবর"
+        },
+        "p": [
+          {
+            "en": "The lists of 'Ubayd ibn 'Umayr, Mujahid and Qatada are told in the articles on 55:26 and 55:30. Others can be added. 'Amr ibn Maymun, in al-Qurtubi, says He gives death to one who is living, settles in the wombs what He wills, honours one who was lowly and humbles one who was mighty. As-Sa'di's list begins with the poor made rich and the broken mended. Al-Baghawi passes on, without a name, a picture of three armies setting out every day and night: from fathers to wombs, from wombs to the world, and from the world to the graves. Then all travel on to Allah.",
+            "bn": "উবাইদ ইবন উমাইর, মুজাহিদ ও কাতাদার তালিকা আছে ৫৫:২৬ ও ৫৫:৩০ আয়াতের প্রবন্ধে। আরও কিছু যোগ করা যায়। কুরতুবীর কিতাবে আমর ইবন মাইমুন বলেন, তিনি জীবিতকে মৃত্যু দেন, যা চান গর্ভে স্থির রাখেন, হীনকে সম্মান দেন, প্রতাপশালীকে নিচু করেন। সা'দীর তালিকা শুরু হয় গরিবকে সচ্ছল করা আর ভাঙা মানুষকে জোড়া লাগানো দিয়ে। বাগাভী কারও নাম না নিয়ে একটা ছবি আনেন। প্রতি দিনে-রাতে তিনটি বাহিনী রওনা হয়: একটি পিতাদের থেকে মায়েদের গর্ভে, একটি গর্ভ থেকে দুনিয়ায়, একটি দুনিয়া থেকে কবরে। তারপর সবাই মিলে চলে আল্লাহর দিকে।"
+          },
+          {
+            "en": "Raising and lowering stand in several of these lists, and they are easily misused. The texts say what Allah does. They do not tell us why one particular person lost his health, his money or his post. A neighbour's fall is no proof that he is worthless, and our own rise is no proof that we are approved. The verse describes the One who is asked, and it licenses nothing against any living person or community.",
+            "bn": "ওপরে তোলা আর নিচে নামানোর কথা এসব তালিকার কয়েকটিতে আছে, আর এর ভুল ব্যবহার খুব সহজ। আল্লাহ কী করেন, বর্ণনাগুলো সেটা বলে। নির্দিষ্ট একজন মানুষ কেন তার স্বাস্থ্য, টাকা বা পদ হারাল, তা বলে না। প্রতিবেশীর পড়ে যাওয়া প্রমাণ করে না যে সে তুচ্ছ। আমাদের উঠে যাওয়াও প্রমাণ করে না যে আল্লাহ আমাদের উপর খুশি। যাঁর কাছে সবাই চায়, আয়াতটি তাঁর কথা বলছে। জীবিত কোনো মানুষ বা সমাজের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shown, Not Begun",
+          "bn": "প্রকাশ করেন, শুরু নয়"
+        },
+        "p": [
+          {
+            "en": "If everything was decreed long ago, what is left to happen every day? Al-Qurtubi tells how 'Abdullah ibn Tahir put this to al-Husayn ibn al-Fadl, as one of three verses that puzzled him. Every day He is about some matter, he said, yet it is established that the Pen has dried with all that will be until the Day of Resurrection. The answer is one line, built on two verbs that sound alike, yubdiha and yabtadiha. They are matters He brings to light, not matters He begins.",
+            "bn": "সবকিছু যদি বহু আগেই নির্ধারিত হয়ে থাকে, তাহলে প্রতিদিন নতুন করে কী ঘটে? কুরতুবী বলেন, আবদুল্লাহ ইবন তাহির প্রশ্নটা করেছিলেন হুসাইন ইবনুল ফাদলকে। তিনটি আয়াত তাঁকে ভাবনায় ফেলেছিল, এটি তার একটি। তিনি বললেন, প্রতিদিন তিনি কোনো না কোনো কাজে আছেন, অথচ এ কথা তো প্রতিষ্ঠিত যে কিয়ামত পর্যন্ত যা হবে তা লিখে কলম শুকিয়ে গেছে। জবাব এল এক লাইনে, কাছাকাছি উচ্চারণের দুটি ক্রিয়া দিয়ে, ইউবদীহা আর ইয়াবতাদীহা। এগুলো এমন কাজ যা তিনি প্রকাশ করেন, এমন নয় যা তিনি নতুন করে শুরু করেন।"
+          },
+          {
+            "en": "As-Sa'di says it at more length. These matters are His decrees and His arranging, settled in eternity, and He goes on carrying them out at the times His wisdom requires. On this account the newness is on our side. Nothing is added to what He knows, and no matter, as-Sa'di writes, keeps Him from another; the article on 55:31 takes that up. A shorter phrase carries the same thought: His matter is driving what is decreed to its appointed times. Al-Qurtubi has it from al-Kalbi, al-Baghawi from al-Husayn ibn al-Fadl.",
+            "bn": "সা'দী কথাটা আরও খুলে বলেন। এসব কাজ হলো তাঁর তাকদীর ও তাঁর ব্যবস্থাপনা, যা তিনি অনাদিকালেই স্থির করে রেখেছেন। তাঁর হিকমত যে সময়টা চায়, ঠিক সে সময়ে তিনি তা কার্যকর করে চলেছেন। এ হিসাবে নতুন যা, তা শুধু আমাদের কাছে নতুন। তাঁর জ্ঞানে কিছু যোগ হয় না। আর সা'দীর ভাষায়, এক কাজ তাঁকে আরেক কাজ থেকে ব্যস্ত রাখে না। সে কথা আছে ৫৫:৩১ আয়াতের প্রবন্ধে। একই ভাবনা আছে আরও ছোট এক কথায়: তাঁর কাজ হলো নির্ধারিত বিষয়গুলোকে তাদের নির্দিষ্ট সময়ের দিকে চালিয়ে নেওয়া। কুরতুবী কথাটা এনেছেন কালবীর নামে, বাগাভী হুসাইন ইবনুল ফাদলের নামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Days, or Every Day",
+          "bn": "দুই দিন, নাকি প্রতিদিন"
+        },
+        "p": [
+          {
+            "en": "How long is every day? Sufyan ibn 'Uyayna, in al-Baghawi, counts two: all of time, with Allah, is two days, the length of this world and the Day of Resurrection. His matter in the first is command and prohibition, giving life and death, giving and withholding; in the second it is recompense and reckoning, reward and punishment. Al-Qurtubi has nearly the same from Ibn Bahr, who adds that His matter in this world is trial and testing. Then he records another view, that the verse tells of His matter on each of the days of this world, and he calls that the apparent meaning.",
+            "bn": "প্রতিদিন বলতে কতটা সময়? বাগাভীর কিতাবে সুফইয়ান ইবন উয়াইনা গোনেন দুই দিন। আল্লাহর কাছে পুরো কালটাই দুই দিন, একটি এই দুনিয়ার পুরো মেয়াদ, অন্যটি কিয়ামতের দিন। প্রথম দিনে তাঁর কাজ আদেশ ও নিষেধ, জীবন ও মৃত্যু দেওয়া, দান করা ও আটকে রাখা। দ্বিতীয় দিনে প্রতিদান ও হিসাব, সওয়াব ও শাস্তি। কুরতুবী প্রায় একই কথা আনেন ইবন বাহর থেকে, তিনি যোগ করেন, এই দুনিয়ায় তাঁর কাজ হলো পরীক্ষা করা ও যাচাই করা। এরপর কুরতুবী আরেকটি মত লেখেন: দুনিয়ার দিনগুলোর প্রতিটিতে তাঁর কাজের খবর দেওয়াই আয়াতের উদ্দেশ্য। এটিকেই তিনি বলেন প্রকাশ্য অর্থ।"
+          },
+          {
+            "en": "Al-Baghawi also has a line from Muqatil that makes the verse a reply to people who said that Allah decrees nothing on Saturday. He gives no chain for it here, and none of the other commentaries read for this verse repeats it, so it is passed on only as a report. It settles no occasion of revelation, and it is no ground for holding anything against any community. The words stand without it: every day leaves no day out.",
+            "bn": "বাগাভী মুকাতিলের একটি কথাও এনেছেন। সে কথামতো আয়াতটি এমন কিছু লোকের জবাব, যারা বলেছিল আল্লাহ শনিবারে কোনো ফয়সালা করেন না। এখানে তিনি এর কোনো সনদ দেননি, আর এ আয়াতের জন্য পড়া অন্য কোনো তাফসীরে কথাটা নেই। তাই এটি শুধু একটি বর্ণনা হিসেবেই থাকল। এ দিয়ে নাযিলের কারণ সাব্যস্ত হয় না, কোনো সম্প্রদায়ের বিরুদ্ধে কিছু ধরে রাখারও সুযোগ নেই। এটি ছাড়াই আয়াতের কথা পূর্ণ: প্রতিদিন মানে একটা দিনও বাদ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Vizier and the Servant",
+          "bn": "উজির আর তাঁর খাদেম"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi tells a story, with no names and no chain. A ruler asked his vizier what this verse means. The vizier did not know, asked for time until the next day and went home downcast. What is your matter? asked a servant of his, using the verse's own word, and he offered to explain it to the ruler himself. His matter, he told him, is that He makes the night enter the day and the day enter the night, brings the living out of the dead and the dead out of the living, heals the sick, and makes the rich poor and the poor rich.",
+            "bn": "কুরতুবী একটা গল্প বলেন, কারও নাম নেই, সনদও নেই। এক শাসক তাঁর উজিরকে জিজ্ঞেস করলেন, এ আয়াতের মানে কী? উজির জানতেন না। পরদিন পর্যন্ত সময় চেয়ে মন খারাপ করে বাড়ি ফিরলেন। তাঁর এক খাদেম জিজ্ঞেস করল, আপনার শান কী? মানে, কী হয়েছে আপনার? আয়াতের শব্দটাই তার মুখে। শুনে সে বলল, শাসককে সে নিজেই বুঝিয়ে দেবে। সে গিয়ে বলল, তাঁর শান এই যে তিনি রাতকে দিনে ঢোকান আর দিনকে রাতে, মৃত থেকে জীবিতকে বের করেন আর জীবিত থেকে মৃতকে, অসুস্থকে সুস্থ করেন, ধনীকে গরিব করেন আর গরিবকে ধনী।"
+          },
+          {
+            "en": "You have relieved me, said the ruler, may Allah relieve you. He ordered the vizier's robes to be taken off and put on the servant. And the servant said: my master, this is among Allah's matters. He had just finished describing how the low are raised, and now it was happening to him, and he named Him who did it while the robes were still new. A story proves nothing about the verse, but it can show what recognising it looks like.",
+            "bn": "শাসক বললেন, তুমি আমার দুশ্চিন্তা দূর করলে, আল্লাহ তোমার দুশ্চিন্তা দূর করুন। তিনি হুকুম দিলেন, উজিরের পোশাক খুলে খাদেমকে পরানো হোক। খাদেম তখন বলল, হে আমার মনিব, এ তো আল্লাহরই শান। নিচের মানুষ কীভাবে উপরে ওঠে, এইমাত্র সে তা বলে শেষ করেছে, আর এখন সেটা ঘটছে তার নিজের জীবনে। নতুন পোশাক গায়ে উঠতেই সে তাঁর নাম নিল, যিনি আসলে এটা করলেন। এমন গল্প দিয়ে আয়াতের কোনো অর্থ প্রমাণ হয় না। তবে আয়াতটিকে জীবনে চিনতে পারা কেমন, তা দেখা যায়।"
+          },
+          {
+            "en": "Al-Baghawi closes with Abu Sulayman ad-Darani's words on this verse: every day He has a new kindness for the servants. That suggests a small practice. In the morning, ask Him for one thing by name, with the tongue and not only by your state. In the evening, look for the kindness that came, whether or not it was the one you asked for. And if the day took something from you, bring Him that as well.",
+            "bn": "বাগাভী শেষ করেন এ আয়াত নিয়ে আবু সুলাইমান দারানীর কথা দিয়ে: প্রতিদিন বান্দাদের জন্য তাঁর নতুন এক অনুগ্রহ আছে। এখান থেকে ছোট একটা অভ্যাস গড়া যায়। সকালে একটা জিনিস নাম ধরে তাঁর কাছে চান, শুধু অবস্থা দিয়ে নয়, মুখ ফুটে। সন্ধ্যায় খুঁজে দেখুন কোন অনুগ্রহটা এল, যা চেয়েছিলেন সেটাই হোক বা অন্য কিছু। আর দিনটা যদি আপনার কাছ থেকে কিছু নিয়ে গিয়ে থাকে, সেটাও তাঁর কাছেই নিয়ে যান।"
+          }
+        ]
+      }
+    ]
+  },
   "55:30": {
     "sections": [
       {

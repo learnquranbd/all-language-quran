@@ -73723,6 +73723,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Call on Allah by the names of this verse when doubt, debt or fear keeps you awake: nothing came before Him, nothing outlasts Him, and nothing about you is hidden from Him.",
     "lessonBn": "সন্দেহ, ঋণ বা ভয়ে ঘুম না এলে এ আয়াতের নাম ধরে আল্লাহকে ডাকুন। তাঁর আগে কিছু ছিল না, তাঁর পরে কিছু থাকবে না, আর আপনার কোনো কিছুই তাঁর কাছে গোপন নয়।"
+  },
+  "55:29": {
+    "reflectionEn": "There is no one in the heavens or on the earth who does not ask of Him. The angel asks, and the child asks. So does the person who has never said a prayer, because hunger, illness and the next breath are a kind of asking too. And the answer does not come once and stop. Every day He is about some matter: a sin forgiven, a sorrow lifted, someone raised, someone brought low. None of it is new to Him; I only meet it one day at a time. So why do I carry my need to everyone else first, and come to Him last? What do I want from Him today, and have I said it to Him yet?",
+    "reflectionBn": "আসমান ও জমিনে এমন কেউ নেই যে তাঁর কাছে চায় না। ফেরেশতা চান, শিশুও চায়। যে মানুষ জীবনে কোনোদিন দোয়া করেনি, সেও চায়। কারণ ক্ষুধা, অসুখ আর পরের নিঃশ্বাসটুকুও তো এক রকম চাওয়া। তাঁর দেওয়াও একবার এসে থেমে যায় না। প্রতিদিন তিনি কোনো না কোনো কাজে আছেন: কারও গুনাহ মাফ হচ্ছে, কারও কষ্ট সরে যাচ্ছে, কেউ উপরে উঠছে, কেউ নিচে নামছে। এর কিছুই তাঁর কাছে নতুন নয়, আমিই শুধু এক এক দিন করে তার দেখা পাই। তাহলে নিজের দরকারটা নিয়ে আমি আগে সবার দুয়ারে ঘুরি কেন, আর তাঁর কাছে আসি সবার শেষে? আজ তাঁর কাছে আমি কী চাই? কথাটা কি তাঁকে বলেছি?",
+    "pointsEn": [
+      "What is the one thing I need most today, and who did I tell about it before I told Allah?",
+      "Which need of mine is He meeting right now that I have never once asked Him for?",
+      "Is there something I stopped asking for because I felt ashamed, or because I had already asked so many times?",
+      "When someone I know rises or falls, do I turn to Allah for them, or do I start passing judgement on them?",
+      "Looking back over yesterday, what reached me that I could not have arranged for myself?"
+    ],
+    "pointsBn": [
+      "আজ আমার সবচেয়ে বেশি দরকার কোন জিনিসটা? আল্লাহকে বলার আগে কথাটা আমি কাকে কাকে বলেছি?",
+      "আমার কোন প্রয়োজন তিনি এই মুহূর্তেও মিটিয়ে যাচ্ছেন, অথচ আমি তা একবারও তাঁর কাছে চাইনি?",
+      "এমন কিছু কি আছে যা চাওয়া আমি ছেড়ে দিয়েছি, লজ্জায়, কিংবা বহুবার চেয়ে ফেলেছি ভেবে?",
+      "চেনা কেউ উপরে উঠলে বা পড়ে গেলে আমি কি তার জন্য আল্লাহর কাছে চাই, নাকি তার বিচার করতে বসে যাই?",
+      "গতকালের দিকে ফিরে তাকালে কী দেখি, যা আমার কাছে পৌঁছেছে অথচ আমি নিজে তার ব্যবস্থা করতে পারতাম না?"
+    ],
+    "lessonEn": "Take today's need to Allah first and in your own words, for everyone in the heavens and the earth asks of Him, and no day passes without His care.",
+    "lessonBn": "আজকের প্রয়োজনটা সবার আগে আল্লাহর কাছে নিজের ভাষায় বলুন। আসমান ও জমিনের সবাই তাঁরই কাছে চায়, আর তাঁর যত্ন ছাড়া একটা দিনও কাটে না।"
   }
 };
 
