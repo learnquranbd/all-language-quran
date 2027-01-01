@@ -77321,6 +77321,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold what you have promised Allah as a firm bond: the more you are given, the more you are bound, so keep your word and support whoever carries the same truth.",
     "lessonBn": "আল্লাহকে দেওয়া কথাকে মজবুত বাঁধন মনে করে ধরে রাখুন। যে যত বেশি পায়, তার দায়ও তত বেশি। তাই কথা রাখুন, আর একই সত্য যে বয়ে চলে তার পাশে দাঁড়ান।"
+  },
+  "42:41": {
+    "reflectionEn": "Someone was wronged, and then took back what was due. Afterwards the voices come, from outside or from within: you should have kept quiet, you made it worse. Allah answers them in one line: against such people there is no way. He does not say that the hurt was small, or that they owed anyone their silence. He says they are clear. The line has an order, though. The wrong comes first and the answer after it, and what clears the answer is that it takes only a right. So I look at both sides of myself. Have I blamed a person for speaking up? And when I called something my due, was it that, or my anger?",
+    "reflectionBn": "কারও উপর জুলুম হলো, তারপর সে নিজের পাওনাটা বুঝে নিল। এরপর শুরু হয় নানা কথা, কখনো বাইরে থেকে, কখনো নিজের মনের ভেতর থেকে: চুপ থাকলেই পারতে, ব্যাপারটা তুমিই বাড়ালে। আল্লাহ এক বাক্যে জবাব দিয়ে দেন: এমন মানুষের বিরুদ্ধে কোনো পথ নেই। তিনি বলেননি আঘাতটা সামান্য ছিল, কিংবা চুপ থাকাটা তাদের কর্তব্য ছিল। বলেছেন, তারা দায়মুক্ত। তবে বাক্যটির একটা ক্রম আছে। আগে জুলুম, পরে জবাব। আর জবাবটা নির্দোষ এ কারণে যে, তাতে শুধু হকটুকুই নেওয়া হয়। তাই নিজের দুটো দিকই দেখি। মুখ খোলার জন্য আমি কি কাউকে দোষ দিয়েছি? আর যেটাকে নিজের হক বলেছি, সেটা কি সত্যিই হক ছিল, নাকি আমার রাগ?",
+    "pointsEn": [
+      "Is there a time I rightly stood up for myself and still carry guilt that Allah never placed on me?",
+      "When someone tells me they were hurt, do I ask first what they did to cause it?",
+      "Have I ever answered a wrong that had not happened, only one I suspected?",
+      "The last time I took my due, where did the right end and the anger begin?",
+      "If I am being harmed now, who is one safe person or office I could tell this week?"
+    ],
+    "pointsBn": [
+      "এমন কি কোনো সময় ছিল, যখন ন্যায্যভাবেই নিজের পক্ষে দাঁড়িয়েছি, অথচ আজও এমন এক অপরাধবোধ বয়ে বেড়াচ্ছি যা আল্লাহ আমার উপর চাপাননি?",
+      "কেউ আঘাত পাওয়ার কথা জানালে আমি কি আগে জিজ্ঞেস করি, 'তুমি কী করেছিলে?'",
+      "যে অন্যায় ঘটেইনি, শুধু সন্দেহ করেছি, এমন কিছুর জবাব কি কখনো দিয়ে বসেছি?",
+      "শেষবার নিজের হক আদায় করতে গিয়ে হক কোথায় শেষ হয়েছিল, আর রাগ কোথায় শুরু?",
+      "এখন যদি আমার কোনো ক্ষতি হতে থাকে, এ সপ্তাহে কোন নিরাপদ মানুষ বা দপ্তরকে তা জানাতে পারি?"
+    ],
+    "lessonEn": "If you were wronged and took only your right, carry no guilt for it; and never lay blame on a person for answering a wrong that someone else began.",
+    "lessonBn": "জুলুমের শিকার হয়ে শুধু নিজের হকটুকু নিয়ে থাকলে মনে অপরাধবোধ রাখবেন না। আর যে অন্যায় অন্য কেউ শুরু করেছে, তার জবাব দেওয়ার জন্য কাউকে দোষ দেবেন না।"
   }
 };
 

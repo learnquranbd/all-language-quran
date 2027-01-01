@@ -3555,6 +3555,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "42:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "Cleared in Nine Words",
+          "bn": "নয় শব্দে দায়মুক্তি"
+        },
+        "p": [
+          {
+            "en": "Wa la-mani-ntasara ba'da zulmihi fa-ula'ika ma 'alayhim min sabil: and whoever takes his due after being wronged, against those there is no way. Nine Arabic words, set between two others that do different work. 42:40 fixes the measure of an answer and holds out a reward for pardon. 42:42 says where the blame does belong. This verse speaks only about the person in the middle, the one who was hurt and did not let it pass, and it has one thing to say about that person: nothing stands against them.",
+            "bn": "ওয়া লামানিনতাসারা বা'দা যুলমিহী ফাউলাইকা মা আলাইহিম মিন সাবীল: জুলুমের শিকার হওয়ার পর যে নিজের হক বুঝে নেয়, তাদের বিরুদ্ধে কোনো পথ নেই। আরবিতে মোটে নয়টি শব্দ। এর দুপাশের দুই আয়াতের কাজ আলাদা। ৪২:৪০ জবাবের মাপ ঠিক করে দেয়, ক্ষমার জন্য প্রতিদানের আশাও দেখায়। ৪২:৪২ জানায় দোষটা আসলে কার। মাঝের এই আয়াত কথা বলে শুধু মাঝখানের মানুষটিকে নিয়ে, যে আঘাত পেয়েছে এবং তা ছেড়ে দেয়নি। তার ব্যাপারে আয়াতের কথা একটাই: তার বিরুদ্ধে কিছুই দাঁড়ায় না।"
+          },
+          {
+            "en": "The sentence opens on one person and closes on many. Intasara, he took his due, is singular; ula'ika and 'alayhim, those and against them, are plural. Al-Baghawi tells us who the plural is: those who take their due. That shift is in the wording itself, and what follows is this article's reflection on it. A person who stands up after being wronged often stands alone. The verse starts with that single person and, before it ends, has placed them in a company that Allah has cleared.",
+            "bn": "বাক্যটি শুরু হয় একজনকে দিয়ে, শেষ হয় অনেককে নিয়ে। ইনতাসারা, সে নিজের হক বুঝে নিল, একবচন। উলাইকা আর আলাইহিম, 'তারা' আর 'তাদের বিরুদ্ধে', বহুবচন। এই 'তারা' কারা, বাগাভী বলে দেন: যারা নিজেদের হক আদায় করে নেয়। বচনের এই বদল আয়াতের শব্দেই আছে। এর পরের ভাবনাটুকু এ লেখার নিজের। জুলুমের পর যে উঠে দাঁড়ায়, সে প্রায়ই একা। আয়াত শুরু করে সেই একা মানুষটিকে দিয়ে, আর শেষ হওয়ার আগেই তাকে বসিয়ে দেয় এমন এক দলের মধ্যে, আল্লাহ যাদের দায়মুক্ত করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wrong First, Answer After",
+          "bn": "আগে জুলুম, পরে জবাব"
+        },
+        "p": [
+          {
+            "en": "Ba'da zulmihi is, word for word, after his wrong. Whose wrong? At-Tabari answers: after the other man's wronging him. Al-Baghawi says the same, after the wrongdoer has wronged him. So the phrase describes something done to this person, not something he did. As-Sa'di puts weight on the word after. The due is taken once the wrong has actually fallen, and he joins this verse to 42:39, when aggression strikes them. Both, he says, show that the aggression and the wrong must really have taken place.",
+            "bn": "বা'দা যুলমিহী কথাটার শাব্দিক অর্থ 'তার জুলুমের পরে'। কার জুলুম? তাবারীর উত্তর: অন্যজন তার উপর জুলুম করার পরে। বাগাভীও তা-ই বলেন, জালিম তার উপর জুলুম করার পরে। অর্থাৎ কাজটা এই মানুষটির সঙ্গে করা হয়েছে, সে নিজে করেনি। সা'দী জোর দেন 'পরে' শব্দটিতে। জুলুম সত্যিই ঘটে যাওয়ার পর সে জালিমের কাছ থেকে নিজের হক নেয়। তিনি এর সঙ্গে মেলান ৪২:৩৯ আয়াত: যখন তাদের উপর বাড়াবাড়ি আপতিত হয়। তাঁর মতে দুটি আয়াতই দেখায়, বাড়াবাড়ি ও জুলুম কারও উপর এসে পড়তে হবে, বাস্তবে ঘটতে হবে।"
+          },
+          {
+            "en": "Then he draws the line that follows. Someone may want to wrong another, and nothing of it has happened yet. Such a person, as-Sa'di writes, is not repaid in kind; he is only disciplined, in a way that holds him back, for a word or an act that did come from him. So the verse gives no cover for striking first on a suspicion. One caution, in this article's own words: as-Sa'di is speaking of repayment, not of safety. A person under threat does not have to wait for the blow before leaving, calling for help or reporting it.",
+            "bn": "এরপর তিনি এর ফলাফলটা বলেন। কেউ হয়তো অন্যের উপর জুলুম করতে চায়, কিন্তু তার কিছুই এখনো ঘটেনি। সা'দী লেখেন, এমন লোককে সমান বদলা দেওয়া হয় না। যে কথা বা কাজ তার থেকে সত্যিই প্রকাশ পেয়েছে, তার জন্য তাকে শুধু এমন শাসন করা হয়, যা তাকে থামায়। কাজেই নিছক সন্দেহে আগেভাগে আঘাত করার কোনো আড়াল এ আয়াত দেয় না। এখানে এ লেখার নিজের একটা সতর্কতা আছে। সা'দীর কথা বদলা নিয়ে, নিরাপত্তা নিয়ে নয়। যে হুমকির মুখে আছে, সরে যেতে, সাহায্য চাইতে বা অভিযোগ জানাতে তাকে আঘাত পাওয়া পর্যন্ত অপেক্ষা করতে হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Road Leads to Them",
+          "bn": "তাদের দিকে কোনো রাস্তা যায় না"
+        },
+        "p": [
+          {
+            "en": "Ma 'alayhim min sabil: what exactly is being ruled out? The commentators answer from several sides. At-Tabari says that those from whom the due was taken have no way to punish or hurt whoever took it. Al-Baghawi has punishment and being taken to task, and al-Muyassar being taken to task alone. Ibn Kathir reads it as no sin upon them in taking their due from whoever wronged them, and as-Sa'di as no blame in doing so. Al-Qurtubi, speaking of a Muslim who answers a disbeliever's wrong, says there is no way to reproach him.",
+            "bn": "মা আলাইহিম মিন সাবীল: ঠিক কোন জিনিসটা এখানে নাকচ হলো? তাফসীরকারেরা কয়েক দিক থেকে উত্তর দেন। তাবারী বলেন, যাদের কাছ থেকে হক আদায় করা হয়েছে, আদায়কারীকে শাস্তি বা কষ্ট দেওয়ার কোনো পথ তাদের নেই। বাগাভী বলেন, শাস্তি ও পাকড়াও। মুয়াসসার বলে শুধু পাকড়াওয়ের কথা। ইবন কাসীরের ব্যাখ্যায়, যে জুলুম করেছে তার কাছ থেকে হক নেওয়ায় তাদের কোনো গুনাহ নেই। সা'দীর ভাষায়, এতে তাদের কোনো দোষ নেই। কুরতুবী বলছিলেন কাফিরের জুলুমের জবাব দেওয়া মুসলিমের কথা। তার ব্যাপারে তিনি বলেন, তাকে তিরস্কার করার কোনো পথ নেই।"
+          },
+          {
+            "en": "Punishment, sin and reproach are three different burdens: one from other people's hands, one before Allah, one from tongues. Among them the commentaries take all three off the same shoulders. At-Tabari also gives the reason. They took their due with right, he says, and whoever takes what is his from the one who owes it to him, and does not go beyond it, has done no wrong for which there could be a way against him. The clearing rests on the answer being a right, and it lasts as long as the answer stays one.",
+            "bn": "শাস্তি, গুনাহ আর তিরস্কার তিন রকমের বোঝা। একটা আসে মানুষের হাত থেকে, একটা আল্লাহর কাছে, একটা মানুষের জিভ থেকে। তাফসীরগুলো মিলিয়ে দেখলে একই কাঁধ থেকে তিনটি বোঝাই নেমে যায়। কারণটাও তাবারী বলে দেন। তারা হক অনুযায়ীই আদায় করেছে। যার কাছে পাওনা, তার কাছ থেকে যে নিজের হক নেয় আর সীমা ছাড়ায় না, সে কোনো জুলুম করেনি যে তার বিরুদ্ধে পথ থাকবে। জবাবটা হক বলেই দায়মুক্তি, আর যতক্ষণ তা হকের ভেতরে থাকে, ততক্ষণই দায়মুক্তি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Victim, or One Group?",
+          "bn": "সব মজলুম, নাকি এক দল?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari records that the people of interpretation differed over who is meant. Some said: everyone who takes his due from whoever did him ill, Muslim or disbeliever alike. Others said it means the believers taking their due from the idolaters, and that it was abrogated. He gives the second view from Ibn Zayd, who says that this is not for dealings among the people of Islam. For them, he says, there is what Allah said in 41:34: repel with what is better, and your enemy becomes like a close friend.",
+            "bn": "কাদের কথা বলা হচ্ছে, তা নিয়ে তাফসীরবিদদের মতভেদ ছিল বলে তাবারী জানান। একদল বলেছেন, যে-ই তার সঙ্গে মন্দ করা লোকের কাছ থেকে নিজের হক নেয়, সে-ই উদ্দেশ্য। মন্দ যে করেছে সে মুসলিম হোক বা কাফির। আরেক দল বলেছেন, এখানে মুশরিকদের কাছ থেকে মুমিনদের হক আদায়ের কথা, আর এটি রহিত। দ্বিতীয় মতটি তিনি আনেন ইবন যায়দ থেকে। ইবন যায়দ বলেন, মুসলিমদের নিজেদের মধ্যে এ বিধান নয়। তাদের জন্য আছে ৪১:৩৪ আয়াতে আল্লাহর কথা: যা উত্তম তা দিয়ে প্রতিহত করো, তাহলে যার সঙ্গে তোমার শত্রুতা, সে হয়ে যাবে অন্তরঙ্গ বন্ধুর মতো।"
+          },
+          {
+            "en": "At-Tabari himself holds that it means everyone who takes his due from his wrongdoer, and that the verse stands and is not abrogated, for the reason he gave on the verse before; the reflection on 42:40 sets that reason out. Al-Qurtubi sorts the cases by who did the wrong. Where it was a Muslim, he calls answering permitted and pardon recommended; where it was a disbeliever, he speaks of it more firmly and says it is praised. These are the commentators' positions, and this reflection reports them without choosing.",
+            "bn": "তাবারীর নিজের মত: জালিমের কাছ থেকে যে-ই নিজের হক নেয়, আয়াতে সে-ই উদ্দেশ্য। আয়াতটি বহাল আছে, রহিত নয়। কারণ হিসেবে তিনি আগের আয়াতে দেওয়া যুক্তির দিকে ফেরেন, যা ৪২:৪০ আয়াতের লেখায় খুলে বলা আছে। কুরতুবী ভাগ করেন জুলুমটা কে করেছে তা দেখে। জুলুমকারী মুসলিম হলে জবাব দেওয়াকে তিনি বলেন জায়েয, আর ক্ষমাকে মুস্তাহাব। জুলুমকারী কাফির হলে তিনি আরও জোর দিয়ে বলেন, আর জানান যে তা প্রশংসনীয়। এগুলো তাফসীরকারদের মত। এ লেখা সেগুলো জানাচ্ছে, কোনোটি বেছে নিচ্ছে না।"
+          },
+          {
+            "en": "On every one of these readings, one thing stays fixed: the person answered is someone who did a wrong. The verse describes what it describes, a victim and the one who harmed that victim. It licenses nothing against any living person or community, and nobody becomes answerable under it for a faith, a people or a family. Whoever lifts the verse out of its own condition, after being wronged, and carries it against people who have done him no wrong has left its words behind.",
+            "bn": "এসব ব্যাখ্যার যেটাই ধরা হোক, একটা কথা নড়ে না: জবাবটা দেওয়া হচ্ছে তাকেই, যে জুলুম করেছে। আয়াতে আছে একজন মজলুম আর তার উপর জুলুমকারীর বর্ণনা, এর বেশি নয়। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুরই অনুমতি দেয় না। ধর্ম, জাতি বা পরিবারের কারণে কেউ এর আওতায় জবাবদিহির মুখে পড়ে না। আয়াতের নিজের শর্ত হলো 'জুলুমের শিকার হওয়ার পর'। সেই শর্ত ফেলে যে একে এমন মানুষের উপর খাটায়, যারা তার উপর জুলুম করেনি, সে আয়াতের শব্দই পেছনে ফেলে এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Lines From Qatada",
+          "bn": "কাতাদার দুটি কথা"
+        },
+        "p": [
+          {
+            "en": "For the first view at-Tabari brings two short reports from Qatada. In one, Qatada says of the verse: this is about the khamsh that happens between people, literally the scratching of skin. In the other he says: this is about the qisas, the like for like, that arises between people. Both keep the verse close to daily life, with no mention of an enemy or a battlefield. They have in view people who live near enough to one another to leave a mark, and who then need to know where a hurt person stands.",
+            "bn": "প্রথম মতের পক্ষে তাবারী কাতাদার দুটি ছোট বর্ণনা আনেন। একটিতে কাতাদা বলেন, এ আয়াত মানুষের মধ্যে ঘটে যাওয়া খামশ নিয়ে। শব্দটির আক্ষরিক অর্থ চামড়ায় আঁচড় কাটা। অন্যটিতে বলেন, এটা মানুষের মধ্যেকার কিসাস নিয়ে, অর্থাৎ সমানে সমান। দুটি কথাই আয়াতটিকে রোজকার জীবনের কাছে রাখে, শত্রু বা যুদ্ধের ময়দানের কোনো উল্লেখ নেই। আছে এমন মানুষের কথা, যারা একে অন্যের এত কাছে থাকে যে গায়ে দাগ বসে যায়। তখন জানা দরকার হয়, আঘাত পাওয়া মানুষটির অবস্থান কোথায়।"
+          },
+          {
+            "en": "The second report goes on with a sentence worth keeping: but if a man wrongs you, it is not lawful for you to wrong him. The verse has just cleared the one who answers, and Qatada says that wronging him back is forbidden. The two fit, because taking a due and doing a wrong are different acts, even when the same hand does them to the same man. Someone else's wrong gives a person a claim, not a licence to do wrong himself. The measure itself is the subject of 42:40.",
+            "bn": "দ্বিতীয় বর্ণনায় এরপর মনে রাখার মতো একটা কথা আছে: তবে কেউ তোমার উপর জুলুম করলেও তার উপর জুলুম করা তোমার জন্য হালাল নয়। আয়াত এইমাত্র জবাবদাতাকে দায়মুক্ত করল, আর কাতাদা বলছেন পাল্টা জুলুম হারাম। দুটি কথা আসলে মিলে যায়। হক নেওয়া আর জুলুম করা আলাদা কাজ, একই হাত একই মানুষের সঙ্গে করলেও। অন্যের জুলুম মানুষকে একটা দাবি দেয়। নিজে জুলুম করার ছাড়পত্র দেয় না। মাপটা কতটুকু, সে আলোচনা ৪২:৪০ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Permitted, Yet Not Commanded",
+          "bn": "অনুমতি আছে, আদেশ নেই"
+        },
+        "p": [
+          {
+            "en": "Does the verse tell a wronged person to answer? On 42:39 al-Qurtubi quotes a jurist, Ilkiya at-Tabari, not the commentator at-Tabari, who looks at exactly this wording. That there is no way against them, he says, entails that taking one's due is allowed, not that it is commanded. He notices that 42:39 sounds warmer, since it sets self-defence beside answering Allah and establishing prayer, and he takes that to concern someone who transgresses and persists in it. Where the offender is sorry and has stopped, he says, pardon is what is called for.",
+            "bn": "আয়াতটি কি মজলুমকে জবাব দিতে আদেশ করে? ৪২:৩৯ আয়াতের আলোচনায় কুরতুবী একজন ফকীহের কথা আনেন। তাঁর নাম ইলকিয়া তাবারী, তিনি তাফসীরকার তাবারী নন। ঠিক এই শব্দগুলো দেখেই তিনি বলেন, 'তাদের বিরুদ্ধে কোনো পথ নেই' কথাটি থেকে হক নেওয়ার অনুমতি আসে, আদেশ আসে না। ৪২:৩৯ আয়াতের সুর যে আরও জোরালো, তা-ও তাঁর চোখে পড়ে। সেখানে আত্মরক্ষার কথা এসেছে আল্লাহর ডাকে সাড়া দেওয়া আর নামায কায়েম করার পাশে। তাঁর মতে সেটা এমন লোকের বেলায়, যে সীমা ছাড়ায় এবং তাতেই অটল থাকে। অপরাধী অনুতপ্ত হয়ে থেমে গেলে সেখানে চাওয়া হয় ক্ষমা।"
+          },
+          {
+            "en": "So the verse leaves the choice with the person who was hurt. It does not push that person to answer, and it does not lean on them to forgive. Nor is answering treated as shameful. At-Tabari, on 42:39, asks what there is to praise in taking a due, and replies that bringing the wrongdoer onto the path of right, with the penalty he deserves, is a way of setting him straight. The pardon praised in 42:40 and 42:43 is a further good, offered to someone who already stands in the clear.",
+            "bn": "কাজেই সিদ্ধান্তটা আয়াত ছেড়ে দেয় যে আঘাত পেয়েছে তার হাতে। জবাব দিতে তাকে ঠেলে না, ক্ষমা করতেও চাপ দেয় না। আবার জবাব দেওয়াকে লজ্জার কাজ হিসেবেও দেখে না। ৪২:৩৯ আয়াতে তাবারী প্রশ্ন তোলেন, হক আদায় করায় প্রশংসার কী আছে? তাঁর উত্তর: জালিমকে তার প্রাপ্য শাস্তি দিয়ে হকের পথে দাঁড় করানো মানে তাকে সোজা করা। ৪২:৪০ ও ৪২:৪৩ আয়াতে যে ক্ষমার প্রশংসা, তা বাড়তি এক কল্যাণ। সে প্রস্তাব আসে এমন মানুষের সামনে, যে আগে থেকেই দায়মুক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "May He Collect It Himself?",
+          "bn": "নিজের হাতেই কি আদায়?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi finds in the verse a proof that a person may recover his right himself, and then he sets conditions around it. Over an injury to the body, he says, even where the right has been established before the judges, the ruler rebukes a man who goes ahead alone with retaliation, because of the boldness in shedding blood that it holds. Where it has not been established, the man is pursued for what he did and penalised. A reader who takes this verse as leave for private vengeance will not find al-Qurtubi beside him.",
+            "bn": "কুরতুবী এ আয়াতে দলিল পান যে মানুষ নিজের হক নিজেই আদায় করতে পারে। এরপর তিনি তার চারপাশে শর্ত বসান। শরীরের আঘাতের বেলায় তিনি বলেন, বিচারকের কাছে হক প্রমাণিত হয়ে গেলেও কেউ একা একা কিসাস নিয়ে ফেললে শাসক তাকে ধমকাবেন, কারণ এতে রক্ত ঝরানোর দুঃসাহস আছে। আর হক প্রমাণিত না হলে সে কাজের জন্য তাকে ধরা হবে, শাস্তিও পেতে হবে। এ আয়াতকে যে ব্যক্তিগত প্রতিশোধের ছাড়পত্র ভাবে, সে কুরতুবীকে নিজের পাশে পাবে না।"
+          },
+          {
+            "en": "With property he allows more room. The owner may press for what is his until he reaches it. But what if the other man denies the debt, there is no witness, and asking has failed? May the owner quietly take its worth? Al-Qurtubi reports two positions and leaves them standing: Malik and ash-Shafi'i allowed it, and Abu Hanifa did not. This reflection gives no ruling, and anyone with a real claim should take it to a qualified scholar and to the courts of the land where they live.",
+            "bn": "সম্পদের বেলায় তিনি জায়গা রাখেন একটু বেশি। মালিক নিজের জিনিস হাতে না পাওয়া পর্যন্ত তার জন্য চাপ দিয়ে যেতে পারে। কিন্তু অন্যজন যদি পাওনা অস্বীকার করে, কোনো সাক্ষী না থাকে, চেয়েও কাজ না হয়? মালিক কি তখন চুপচাপ সমপরিমাণ নিয়ে নিতে পারে? কুরতুবী দুটি মত জানান, কোনোটি বেছে নেন না। ইমাম মালিক ও শাফেয়ী অনুমতি দিয়েছেন, আবূ হানীফা দেননি। এ লেখা কোনো ফতোয়া দিচ্ছে না। যার সত্যিকারের দাবি আছে, সে যেন যোগ্য আলেমের কাছে এবং নিজ দেশের আদালতে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Answer Made of Words",
+          "bn": "যে জবাব শুধু কথায়"
+        },
+        "p": [
+          {
+            "en": "A due can also be taken with the tongue. Ibn 'Awn used to ask about this verse, and what he was told, in at-Tabari and Ibn Kathir, was a story of sharp words in the Prophet's ﷺ own house. Ibn Kathir faults that telling and sets a sounder one beside it, found in Ibn Majah (1981), who states no grading. There 'A'ishah (RA) says that another wife spoke to her in anger and she turned away, until the Prophet ﷺ told her to speak up for herself, using this verse's verb. Both women are Mothers of the Believers, and the rest is left to their house.",
+            "bn": "হক মুখ দিয়েও আদায় করা যায়। ইবন আওন এ আয়াত নিয়ে মানুষকে জিজ্ঞেস করতেন। তাবারী ও ইবন কাসীরে আছে, উত্তরে তাঁকে শোনানো হয়েছিল নবীজি ﷺ-এর নিজের ঘরে কড়া কথা বিনিময়ের একটি ঘটনা। ইবন কাসীর সেই বর্ণনায় ত্রুটি দেখেন, আর সহীহ হিসেবে পাশে রাখেন ভিন্ন একটি বর্ণনা, যা ইবন মাজাহতে আছে (১৯৮১)। ইবন মাজাহ এর কোনো মান উল্লেখ করেননি। সেখানে আয়েশা (রাঃ) জানান, আরেক স্ত্রী রেগে তাঁকে কিছু কথা বলেন, আর তিনি মুখ ফিরিয়ে থাকেন। শেষে নবীজি ﷺ এ আয়াতেরই ক্রিয়া ব্যবহার করে তাঁকে নিজের পক্ষে কথা বলতে বলেন। দুজনই মুমিনদের মা। বাকি কথা তাঁদের ঘরেই থাক।"
+          },
+          {
+            "en": "Ibn Kathir also brings a narration on praying against one's wrongdoer. At-Tirmidhi (3552) grades it gharib and notes criticism of a narrator's memory, so only its topic is named here. A general narration, not attached to this verse, is in al-Bukhari (2448), from Ibn 'Abbas (RA): \"The Prophet (ﷺ) sent Mu`adh to Yemen and said, 'Be afraid, from the curse of the oppressed as there is no screen between his invocation and Allah.'\" It warns whoever holds power. It also tells someone who can do nothing else that their call is heard. What the wronged may say aloud is taken up at 4:148.",
+            "bn": "জালিমের বিরুদ্ধে দু'আ করা নিয়েও ইবন কাসীর একটি বর্ণনা আনেন। তিরমিযী (৩৫৫২) একে গরীব বলেছেন, এক বর্ণনাকারীর স্মৃতিশক্তি নিয়ে সমালোচনার কথাও জানিয়েছেন। তাই এখানে শুধু বিষয়টুকুই বলা হলো। বুখারীতে (২৪৪৮) ইবন আব্বাস (রাঃ) থেকে একটি সাধারণ বর্ণনা আছে, যা এ আয়াতের সঙ্গে যুক্ত নয়: \"নবীজি ﷺ মু'আযকে ইয়েমেনে পাঠালেন এবং বললেন, 'মজলুমের দু'আকে ভয় করো, কারণ তার দু'আ আর আল্লাহর মাঝে কোনো পর্দা নেই।'\" (আমাদের অনুবাদ) যার হাতে ক্ষমতা, এ তার জন্য সতর্কবাণী। আর যার আর কিছুই করার নেই, তাকে এ জানায় যে তার ডাক শোনা হয়। মজলুম মুখে কতটুকু বলতে পারে, সে কথা আছে ৪:১৪৮ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If You Are the One Hurt",
+          "bn": "আঘাতটা যদি আপনার হয়"
+        },
+        "p": [
+          {
+            "en": "What follows is this article's own plain speech. People who have been hurt at home, at work or in the street are often asked what they did to bring it on, or why they made trouble by speaking. This verse is on their side of that conversation. Telling the truth about what happened, leaving, asking for protection, going to the police or a court: none of these puts a person in the wrong. And someone who could not answer, out of fear or for the sake of a child, is not blamed here either. 42:42 puts the blame only on those who wrong people.",
+            "bn": "এবার এ লেখার নিজের সোজা কিছু কথা। ঘরে, কাজে বা পথে যারা আঘাত পেয়েছে, তাদের প্রায়ই জিজ্ঞেস করা হয়, তুমি কী করেছিলে যে এমন হলো? কিংবা বলা হয়, মুখ খুলে ঝামেলা বাড়ালে কেন? এ কথোপকথনে আয়াতটি আঘাত পাওয়া মানুষের পাশে। যা ঘটেছে তা সত্য করে বলা, সরে যাওয়া, নিরাপত্তা চাওয়া, পুলিশ বা আদালতে যাওয়া, এর কোনোটাই কাউকে দোষী বানায় না। আর ভয়ে কিংবা সন্তানের কথা ভেবে যে জবাব দিতে পারেনি, এখানে তারও কোনো দোষ ধরা হয়নি। ৪২:৪২ দোষ রাখে কেবল তাদের উপর, যারা মানুষের উপর জুলুম করে।"
+          },
+          {
+            "en": "Nor is this a call to hit back. The passage praises pardon before this verse and after it, and the one cleared here is the one who took a right and stopped. For a person who is safe and is weighing an answer, Qatada's line is a good test to hold against it: is this my due, or is it a wrong of my own? For everyone else, the verse asks for a change of habit. When somebody says they were wronged, the first question need not be about their conduct. Allah has already said where they stand.",
+            "bn": "আবার এ আয়াত পাল্টা আঘাতের ডাকও নয়। এর আগে ও পরে দুই জায়গাতেই ক্ষমার প্রশংসা আছে। আর এখানে দায়মুক্ত সে-ই, যে নিজের হকটুকু নিয়ে থেমে গেছে। যে নিরাপদে আছে আর জবাব দেবে কি না ভাবছে, কাতাদার কথাটা তার জন্য ভালো একটা পরীক্ষা: এটা কি আমার হক, নাকি আমার নিজের একটা জুলুম? বাকি সবার কাছে আয়াতটি চায় অভ্যাসের বদল। কেউ যখন বলে তার উপর জুলুম হয়েছে, প্রথম প্রশ্নটা তার আচরণ নিয়ে না হলেও চলে। সে কোথায় দাঁড়িয়ে আছে, আল্লাহ তা আগেই বলে দিয়েছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "42:42": {
     "sections": [
       {
