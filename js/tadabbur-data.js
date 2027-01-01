@@ -76381,6 +76381,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Remember the time you were weak, name the One who sheltered you, and let the memory make you grateful to Him and gentle with whoever is weak now.",
     "lessonBn": "নিজের দুর্বল সময়টা মনে রাখুন, কে আশ্রয় দিয়েছিলেন তাঁর নাম নিন। সে স্মৃতি আপনাকে তাঁর প্রতি কৃতজ্ঞ করুক, আর আজ যে দুর্বল তার প্রতি কোমল করুক।"
+  },
+  "15:72": {
+    "reflectionEn": "A crowd stands at a prophet's door by night. He has pleaded with them, reminded them of Allah and shown them the lawful way, and nothing reaches them. Then the story pauses and Allah speaks to His Prophet ﷺ: by your life, they were wandering blindly in their intoxication. No drink is mentioned. A craving had done to them what drink does: it shut out advice and kept them moving without arriving anywhere. I think of the wants that make me deaf. While they hold me I do not feel drunk; I feel busy, and sure of myself. Whose voice have I stopped hearing because of something I want? And would I rather be woken by advice tonight, or by consequences in the morning?",
+    "reflectionBn": "রাতের বেলা এক নবীর দরজায় ভিড় জমেছে। তিনি মিনতি করেছেন, আল্লাহর কথা মনে করিয়ে দিয়েছেন, হালাল পথটাও দেখিয়েছেন। কিছুই তাদের কানে ঢুকছে না। হঠাৎ কাহিনি থেমে যায়, আর আল্লাহ তাঁর নবী ﷺ-কে বলেন: আপনার জীবনের শপথ, তারা নিজেদের নেশায় অন্ধের মতো ঘুরপাক খাচ্ছিল। কোনো মদের কথা এখানে নেই। মদ যা করে, একটা লালসাই তাদের তা করেছিল। উপদেশের পথ বন্ধ করে দিয়েছিল, আর এমনভাবে ছুটিয়েছিল যে কোথাও পৌঁছানো হয়নি। আমার যেসব চাওয়া আমাকে বধির করে দেয়, সেগুলোর কথা ভাবি। তখন নিজেকে নেশাগ্রস্ত মনে হয় না, মনে হয় আমি ব্যস্ত, আর আমিই ঠিক। কোনো কিছু চাইতে গিয়ে কার কথা শোনা আমি ছেড়ে দিয়েছি? আজ রাতে উপদেশে জেগে ওঠা ভালো, নাকি সকালে পরিণতির ধাক্কায়?",
+    "pointsEn": [
+      "What do I want so much right now that advice about it irritates me before I have even heard it out?",
+      "Who has warned me more than once about the same thing, and what did I do with their words?",
+      "Where in my life am I always moving, yet never getting any nearer to where I meant to go?",
+      "When I give my word, do I lean on Allah's name lightly, or only when I am sure that I am telling the truth?",
+      "If my own life were held up as evidence of something, what would it be evidence of?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে কোন জিনিসটা আমি এত বেশি চাই যে, তা নিয়ে কেউ কিছু বললে পুরোটা শোনার আগেই বিরক্ত হয়ে উঠি?",
+      "একই ব্যাপারে কে আমাকে বারবার সাবধান করেছেন, আর তাঁর কথাগুলো নিয়ে আমি কী করেছি?",
+      "জীবনের কোন জায়গায় আমি কেবল ছুটছি, অথচ যেখানে যেতে চেয়েছিলাম তার একটুও কাছে যাচ্ছি না?",
+      "কথা দেওয়ার সময় আমি কি হালকাভাবে আল্লাহর নাম টেনে আনি, নাকি সত্য বলছি জেনে তবেই তাঁর নাম নিই?",
+      "আমার জীবনটাকে যদি কোনো কিছুর সাক্ষ্য হিসেবে তুলে ধরা হতো, তা কিসের সাক্ষ্য দিত?"
+    ],
+    "lessonEn": "A craving can make you as deaf as drink does. Let a sober voice reach you early, and when advice irritates you most, stop and listen to it first.",
+    "lessonBn": "লালসাও মদের মতোই মানুষকে বধির করে দেয়। সময় থাকতে সুস্থ কণ্ঠের কথা কানে তুলুন, আর যে উপদেশে সবচেয়ে বেশি বিরক্তি লাগে, থেমে আগে সেটাই শুনুন।"
   }
 };
 

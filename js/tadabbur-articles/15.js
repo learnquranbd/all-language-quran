@@ -6243,6 +6243,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "15:72": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Story Stops to Swear",
+          "bn": "কাহিনি থামিয়ে এক শপথ"
+        },
+        "p": [
+          {
+            "en": "La-'amruka innahum la-fi sakratihim ya'mahun: by your life, they were wandering blindly in their intoxication. The verse is five Arabic words. Until now the scene at the house of Lut (AS) has been told in speech. He pleaded for his guests, the crowd rebuked him, and in 15:71 he pointed them to lawful marriage. That last answer has its own page. A reader expects the crowd to reply next. No reply comes. The voice changes, someone is addressed as you, and an oath is sworn about the people at the door.",
+            "bn": "লাআমরুকা ইন্নাহুম লাফী সাকরাতিহিম ইয়ামাহূন: আপনার জীবনের শপথ, তারা নিজেদের নেশায় অন্ধের মতো ঘুরপাক খাচ্ছিল। আরবিতে আয়াতটি পাঁচ শব্দের। লূত (আঃ)-এর ঘরের দৃশ্যটা এতক্ষণ এগিয়েছে কথাবার্তায়। তিনি মেহমানদের জন্য মিনতি করলেন, ভিড় তাঁকে ধমক দিল, আর ১৫:৭১ আয়াতে তিনি হালাল বিয়ের পথ দেখালেন। সেই শেষ জবাবের আলোচনা তার নিজের পাতায় আছে। পাঠক ভাবেন, এবার ভিড় কিছু বলবে। কিন্তু কোনো জবাব আসে না। কণ্ঠ বদলে যায়, কাউকে 'আপনি' বলে ডাকা হয়, আর দরজার লোকগুলোকে নিয়ে উচ্চারিত হয় এক শপথ।"
+          },
+          {
+            "en": "As-Sa'di, who comments on 15:71 and 15:72 together, explains the turn. The people paid no heed to what Lut (AS) said, and for this reason, wa li-hadha, Allah said these words to His Messenger ﷺ. Ibn Kathir's abridged English commentary links the oath to what was coming: all this happened while they were unaware of the calamity due to fall on them the next morning. So the oath stands between a refusal and its end, which 15:73 tells. None of the commentaries read here gives the verse an occasion of revelation.",
+            "bn": "সা'দী ১৫:৭১ ও ১৫:৭২ আয়াতের ব্যাখ্যা একসঙ্গে করেছেন, আর এই মোড় ঘোরার কারণটা তিনিই বলে দেন। লূত (আঃ)-এর কথায় লোকেরা কান দিল না, ওয়া লিহাযা, আর এ কারণেই আল্লাহ তাঁর রাসূল ﷺ-কে কথাটি বললেন। ইবন কাসীরের সংক্ষিপ্ত ইংরেজি তাফসীর শপথটিকে জুড়ে দেয় সামনের ঘটনার সঙ্গে: এসব যখন ঘটছিল, পরদিন সকালে কী বিপদ নামবে তারা তার কিছুই জানত না। শপথটি তাই দাঁড়িয়ে আছে এক প্রত্যাখ্যান আর তার পরিণতির মাঝখানে। সেই পরিণতির কথা ১৫:৭৩ আয়াতে। এখানে পড়া কোনো তাফসীরই আয়াতটির আলাদা কোনো শানে নুযূল দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word for a Lifetime",
+          "bn": "এক শব্দে গোটা জীবনকাল"
+        },
+        "p": [
+          {
+            "en": "The oath is carried by one word. At-Tabari and al-Baghawi gloss la-'amruka as wa hayatika, by your life. Ibn 'Abbas (RA), through 'Ali ibn Abi Talha, says la-'ayshuka, by your living. A longer gloss, which at-Tabari also traces to Ibn 'Abbas (RA), runs: by your life, your age and your remaining in this world. Al-Qurtubi puts the remaining first: the meaning is by your continuance, O Muhammad, and it is also said, by your life. What is sworn by is a whole span of living, every day of it included.",
+            "bn": "গোটা শপথটা বহন করছে একটিমাত্র শব্দ। তাবারী ও বাগাভী লাআমরুকার অর্থ করেন ওয়া হায়াতিকা, আপনার জীবনের শপথ। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) বলেন লাআইশুকা, আপনার বেঁচে থাকার শপথ। আরও লম্বা একটি ব্যাখ্যাও তাবারী ইবন আব্বাস (রাঃ) থেকে এনেছেন: আপনার জীবনের, আপনার আয়ুর আর দুনিয়ায় আপনার থাকার শপথ। কুরতুবী আগে বলেন থাকার কথাটা: অর্থ হলো, হে মুহাম্মাদ, আপনার টিকে থাকার শপথ; আবার 'আপনার জীবনের শপথ'ও বলা হয়েছে। শপথ তাহলে পুরো এক জীবনকালের, তার প্রতিটি দিন সমেত।"
+          },
+          {
+            "en": "Al-Qurtubi explains the form as well. 'Umr and 'amr are two ways of saying the same word, he writes, but in an oath only 'amr is used, because of how often the phrase was used. The sentence is also cut short. La-'amruka opens it, and its other half is left unsaid; filled out, it would be: your life is among the things I swear by. Qatada, in at-Tabari, calls it simply a phrase from the speech of the Arabs. The words were already at home on their tongues; what is new here is who says them, and about whom.",
+            "bn": "শব্দটির গড়নও কুরতুবী বুঝিয়ে দেন। তিনি লেখেন, উমর আর আমর একই শব্দের দুই উচ্চারণ, অর্থও এক। তবে শপথে চলে কেবল আমর, কারণ কথাটা মানুষের মুখে খুব বেশি ব্যবহার হতো। বাক্যটিও সংক্ষিপ্ত। লাআমরুকা দিয়ে শুরু, বাকি অর্ধেক উহ্য। পুরোটা বললে দাঁড়ায়: যা কিছুর শপথ আমি করি, আপনার জীবন তার মধ্যে আছে। তাবারীর বর্ণনায় কাতাদা শুধু এটুকু বলেন, এ আরবদেরই কথার একটি বুলি। কথাটা তাদের মুখে আগে থেকেই ছিল। এখানে নতুন হলো কে বলছেন, আর কার জীবন নিয়ে বলছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Life Is Sworn By",
+          "bn": "কার জীবনের শপথ"
+        },
+        "p": [
+          {
+            "en": "The common answer is the Prophet ﷺ. At-Tabari, al-Baghawi, Ibn Kathir, al-Muyassar and as-Sa'di all take the address as his. Al-Qurtubi quotes two judges, Ibn al-'Arabi and 'Iyad, each saying that the commentators are agreed: Allah swears here by the life of Muhammad ﷺ, to honour him. Ma'arif al-Qur'an, citing Ruh al-Ma'ani, speaks more carefully of a majority. Ibn Kathir calls the oath an immense honour that shows his high rank. Al-Qurtubi calls it the utmost in reverence, kindness and honour.",
+            "bn": "সাধারণ উত্তর হলো, নবী ﷺ-এর জীবনের। তাবারী, বাগাভী, ইবন কাসীর, মুয়াসসার আর সা'দী সবাই ধরেন, সম্বোধনটা তাঁকেই। কুরতুবী দুজন কাযীর কথা আনেন, ইবনুল আরাবী ও ইয়ায। দুজনেই বলেন, এ ব্যাপারে মুফাসসিরগণ একমত: আল্লাহ এখানে মুহাম্মাদ ﷺ-এর জীবনের শপথ করেছেন, তাঁকে সম্মান দিতে। মাআরিফুল কুরআন রূহুল মাআনীর বরাতে একটু সাবধানে বলে, অধিকাংশের মত এটাই। ইবন কাসীর একে বলেন বিরাট সম্মান, যাতে তাঁর উঁচু মর্যাদা প্রকাশ পায়। কুরতুবীর ভাষায় এ হলো শ্রদ্ধা, মমতা ও সম্মানের শেষ সীমা।"
+          },
+          {
+            "en": "At-Tabari carries the best-known comment, from Ibn 'Abbas (RA) through Abu al-Jawza': Allah has created no soul more honoured in His sight than Muhammad ﷺ, and I have not heard Allah swear by the life of anyone else. Al-Baghawi and Ibn Kathir repeat it. These are a Companion's words about the verse, not a saying of the Prophet ﷺ, and the commentaries read here attach no grading to the report. Al-Qurtubi adds a principle: whatever Allah swears by, the oath points to its excellence over others of its kind.",
+            "bn": "সবচেয়ে পরিচিত মন্তব্যটি তাবারী এনেছেন আবুল জাওযার সূত্রে ইবন আব্বাস (রাঃ) থেকে: আল্লাহ এমন কোনো প্রাণ সৃষ্টি করেননি, যা তাঁর কাছে মুহাম্মাদ ﷺ-এর চেয়ে বেশি সম্মানিত; আর তিনি ছাড়া অন্য কারও জীবনের শপথ আল্লাহকে করতে আমি শুনিনি। বাগাভী ও ইবন কাসীরও কথাটি এনেছেন। এগুলো আয়াত নিয়ে একজন সাহাবীর কথা, নবী ﷺ-এর হাদীস নয়। বর্ণনাটির মান কী, এখানে পড়া তাফসীরগুলো তা বলে না। কুরতুবী একটি মূলনীতি যোগ করেন: আল্লাহ যা কিছুর শপথ করেন, সেই শপথ নিজের শ্রেণির অন্যদের উপর তার শ্রেষ্ঠত্বের ইশারা।"
+          },
+          {
+            "en": "Another voice is kept beside this. Al-Qurtubi relays, under the words it is said, that when Lut (AS) had admonished his people, the angels told him: O Lut, by your life, they are wandering blindly in their intoxication, and do not know what will befall them in the morning. Ibn al-'Arabi, for all his talk of agreement, asks what would prevent Allah from swearing by the life of Lut (AS), since one does not leave a story for someone it has not mentioned without need. Al-Qurtubi calls that well said: otherwise the oath would be an aside within Lut's story.",
+            "bn": "এর পাশে আরেকটি কথাও টিকে আছে। কুরতুবী 'বলা হয়' বলে উল্লেখ করেন, লূত (আঃ) যখন তাঁর জাতিকে উপদেশ দিলেন, তখন ফেরেশতারা তাঁকে বললেন: হে লূত, আপনার জীবনের শপথ, এরা নিজেদের নেশায় অন্ধের মতো ঘুরছে, সকালে এদের উপর কী নামবে তা জানে না। ইবনুল আরাবী একমত হওয়ার কথা বলেছেন ঠিকই, তবু প্রশ্ন তোলেন: আল্লাহ লূত (আঃ)-এর জীবনের শপথ করলে বাধা কোথায়? যাঁর উল্লেখ কাহিনিতে নেই, প্রয়োজন ছাড়া তো তাঁর দিকে কথা ঘোরানো হয় না। কুরতুবী বলেন, কথাটা সুন্দর; নইলে শপথটি হয়ে যায় লূতের কাহিনির মাঝখানে ঢুকে পড়া আলাদা একটি কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lut's Crowd, or Quraysh",
+          "bn": "লূতের শহর, নাকি কুরাইশ"
+        },
+        "p": [
+          {
+            "en": "If the you is mostly agreed, the they is not. At-Tabari reads it as the Prophet's ﷺ own contemporaries: by your life, O Muhammad, your people of Quraysh are going back and forth in their misguidance and ignorance. The agreement al-Qurtubi quotes from Ibn al-'Arabi is worded the same way, his people of Quraysh. On this reading the oath lifts its eyes from the old story to Makkah. The one who is being refused now is told, in the middle of another prophet's night, that Allah sees the state of those who refuse him.",
+            "bn": "'আপনি' কে, তা নিয়ে মোটামুটি মিল আছে। কিন্তু 'তারা' কারা, তা নিয়ে নেই। তাবারী পড়েন নবী ﷺ-এর নিজের যুগের লোকদের কথা হিসেবে: আপনার জীবনের শপথ, হে মুহাম্মাদ, আপনার জাতি কুরাইশ নিজেদের গোমরাহি আর অজ্ঞতার মধ্যে এদিক-ওদিক করছে। কুরতুবী ইবনুল আরাবীর যে ঐকমত্যের কথা এনেছেন, তার ভাষাও একই, তাঁর জাতি কুরাইশ। এভাবে পড়লে শপথটি পুরোনো কাহিনি থেকে চোখ তুলে তাকায় মক্কার দিকে। যাঁকে এখন প্রত্যাখ্যান করা হচ্ছে, অন্য এক নবীর রাতের মাঝখানে তাঁকে জানানো হচ্ছে, প্রত্যাখ্যানকারীদের অবস্থা আল্লাহ দেখছেন।"
+          },
+          {
+            "en": "Others keep the pronoun inside the story. Al-Muyassar says outright that the people of Lut were in deep heedlessness. Ibn Kathir's abridged commentary runs the oath straight on from the scene at the door, and as-Sa'di ties it to the crowd's refusal. Al-Qurtubi records the same from al-Qushayri as something that may be said: it goes back to the people of Lut. Each reading has its strength. One follows the person addressed, the other follows the verses on either side, where they and them are the people of the city. This page leaves both standing.",
+            "bn": "অন্যরা সর্বনামটিকে কাহিনির ভেতরেই রাখেন। মুয়াসসার সোজাসুজি বলে, লূতের জাতি গভীর গাফলতিতে ডুবে ছিল। ইবন কাসীরের সংক্ষিপ্ত তাফসীর দরজার দৃশ্য থেকে সরাসরি শপথে চলে আসে, আর সা'দী একে জুড়ে দেন ভিড়ের কান না দেওয়ার সঙ্গে। কুরতুবী কুশাইরীর কাছ থেকে এই মতটিই আনেন, এমনও বলা যেতে পারে হিসেবে: কথাটা লূতের জাতির দিকেই ফেরে। দুই পাঠেরই জোর আছে। একটি চলে যাঁকে সম্বোধন করা হচ্ছে তাঁর সূত্র ধরে। অন্যটি চলে আগের ও পরের আয়াত ধরে, যেখানে 'তারা' মানে শহরের লোকেরাই। এই পাতা দুটিকেই রেখে দিচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Drunk Without a Cup",
+          "bn": "পেয়ালা ছাড়াই মাতাল"
+        },
+        "p": [
+          {
+            "en": "Sakra is drunkenness, yet no commentator read here puts wine in the scene. They name what had taken its place. Qatada says dalala, misguidance. At-Tabari says misguidance and ignorance. Al-Baghawi says hayra, bewilderment, together with misguidance. Al-A'mash, when Sufyan asked him about the verse, answered with ghafla, heedlessness, and al-Muyassar makes it a deep heedlessness. These are not rival claims about an event. Each names a way the mind can be covered while the body goes on walking and talking.",
+            "bn": "সাকরা মানে নেশা, মাতলামি। অথচ এখানে পড়া কোনো মুফাসসিরই দৃশ্যটিতে মদ আনেন না। মদের জায়গাটা কী দখল করেছিল, তাঁরা সেটাই বলেন। কাতাদা বলেন দালালা, গোমরাহি। তাবারী বলেন গোমরাহি আর অজ্ঞতা। বাগাভী গোমরাহির সঙ্গে যোগ করেন হাইরা, দিশাহারা ভাব। সুফিয়ান আয়াতটি নিয়ে জিজ্ঞেস করলে আমাশ জবাব দেন গাফলা, গাফলতি; মুয়াসসারের ভাষায় তা গভীর গাফলতি। কথাগুলো কোনো ঘটনা নিয়ে পরস্পরবিরোধী দাবি নয়। শরীর যখন দিব্যি হাঁটছে, কথা বলছে, তখনো মন কীভাবে ঢাকা পড়ে যেতে পারে, প্রতিটি শব্দ তার একেকটি নাম।"
+          },
+          {
+            "en": "As-Sa'di is the most specific. This intoxication, he writes, is the intoxication of loving indecency, in which they cared for neither reproach nor blame. His mark of being drunk is not stumbling; it is that correction no longer registers. The surah has used these root letters once before. In 15:15 people shown a gate in heaven would say that their eyes had been sukkirat, a word one early reader tied to drink. Here is a reader's note, not a commentator's: those people plead a clouded sense as an excuse, while these have one and do not know it.",
+            "bn": "সবচেয়ে নির্দিষ্ট করে বলেন সা'দী। তিনি লেখেন, এ নেশা অশ্লীলতাকে ভালোবাসার নেশা, যার ঘোরে তিরস্কার বা নিন্দা কিছুই তারা গায়ে মাখত না। তাঁর কাছে মাতাল হওয়ার চিহ্ন টলে পড়া নয়; চিহ্ন হলো, শুধরে দেওয়ার কথা আর মনে দাগ কাটে না। এই ধাতুর অক্ষরগুলো সূরাটিতে আগে একবার এসেছে। ১৫:১৫ আয়াতে আকাশের দরজা দেখানো হলেও লোকেরা বলত, তাদের চোখ 'সুক্কিরাত' হয়েছে; প্রাচীন কারীদের একজন শব্দটিকে মদের নেশার সঙ্গে জুড়েছেন। এবার যা বলছি তা পাঠকের নিজের কথা, কোনো মুফাসসিরের নয়: ওরা আচ্ছন্ন চোখকে অজুহাত বানায়, আর এরা সত্যিই আচ্ছন্ন, কিন্তু তা টের পায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pacing, Playing, Pressing On",
+          "bn": "পায়চারি, খেলা, বাড়াবাড়ি"
+        },
+        "p": [
+          {
+            "en": "The last word, ya'mahun, says what people do in that state. Mujahid, al-A'mash and at-Tabari himself give yataraddadun, they go back and forth. Qatada gives yal'abun, they play. From Ibn 'Abbas (RA), by the same route through 'Ali ibn Abi Talha, two words have come down: in at-Tabari's text it is yatamadawn, they press on and on, while in Ibn Kathir's it is yatahayyarun, they are bewildered. Al-Muyassar joins two of these, wavering and pressing on, in one sentence. A similar set of glosses is read at 27:4.",
+            "bn": "শেষ শব্দ ইয়ামাহূন। ওই অবস্থায় মানুষ কী করে, শব্দটি তা-ই বলে। মুজাহিদ, আমাশ আর তাবারী নিজে অর্থ করেন ইয়াতারাদ্দাদূন, তারা একবার এদিকে যায়, একবার ওদিকে। কাতাদা বলেন ইয়ালআবূন, তারা খেলছে। আলী ইবন আবী তালহার একই সূত্রে ইবন আব্বাস (রাঃ) থেকে দুটি শব্দ এসেছে। তাবারীর পাঠে তা ইয়াতামাদাওন, তারা বাড়াবাড়ি করেই চলে। ইবন কাসীরের পাঠে তা ইয়াতাহাইয়ারূন, তারা দিশাহারা। মুয়াসসার এর দুটিকে, দোলাচল আর বাড়াবাড়িকে, এক বাক্যে মিলিয়ে দেয়। প্রায় একই রকম কয়েকটি ব্যাখ্যা ২৭:৪ আয়াতের পাতায় পড়া হয়েছে।"
+          },
+          {
+            "en": "The word closes seven verses of the Qur'an, and its company is worth noticing. In five of them, 2:15, 6:110, 7:186, 10:11 and 23:75, people wander blindly in their tughyan, their transgression. In 27:4 they do so after their deeds have been made to look fair to them. Only here is the place of their wandering called a sakra. This is an observation from the wording alone. Transgression names what they did to a limit; intoxication names what the wanting did to them, and why no one at the door could reason with it.",
+            "bn": "কুরআনের সাতটি আয়াত এই শব্দে শেষ হয়েছে, আর কোথায় কোন শব্দ এর পাশে বসেছে তা খেয়াল করার মতো। পাঁচটিতে, অর্থাৎ ২:১৫, ৬:১১০, ৭:১৮৬, ১০:১১ ও ২৩:৭৫ আয়াতে, মানুষ অন্ধের মতো ঘোরে তাদের তুগইয়ানে, সীমালঙ্ঘনে। ২৭:৪ আয়াতে ঘোরে নিজেদের কাজ নিজেদের চোখে সুন্দর করে দেখানোর পর। কেবল এখানেই ঘোরার জায়গাটির নাম সাকরা। এ পর্যবেক্ষণ শুধু শব্দ দেখে করা। সীমালঙ্ঘন বলে, তারা সীমার সঙ্গে কী করেছে। নেশা বলে, চাওয়াটা তাদের সঙ্গে কী করেছে, আর দরজায় দাঁড়িয়ে কেন কেউ তাদের বোঝাতে পারেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "May We Say It Too?",
+          "bn": "আমরাও কি বলতে পারি?"
+        },
+        "p": [
+          {
+            "en": "If Allah says by your life, may a person? Al-Muyassar answers at the head of its comment: the Creator swears by whomever and whatever He wills, but a created being may swear only by Allah. Ma'arif al-Qur'an gives a reason. People swear by what they hold highest, and the highest is Allah alone; in His own speech there is no danger of a creature being taken for that. Ibrahim an-Nakha'i, in at-Tabari, reports an early dislike even of la-'amri, because to them it was the same as saying wa hayati, by my life.",
+            "bn": "আল্লাহ যখন বলেন 'আপনার জীবনের শপথ', মানুষও কি তা বলতে পারে? মুয়াসসার ব্যাখ্যার শুরুতেই উত্তর দেয়: স্রষ্টা যাঁর ইচ্ছা, যা কিছুর ইচ্ছা শপথ করেন, কিন্তু সৃষ্টির জন্য আল্লাহ ছাড়া কারও নামে শপথ জায়েয নয়। মাআরিফুল কুরআন কারণটা বলে। মানুষ শপথ করে তার নামে, যাকে সে সবচেয়ে বড় মনে করে, আর সবচেয়ে বড় কেবল আল্লাহ। আল্লাহর নিজের কথায় কোনো সৃষ্টিকে সেই আসনে বসানোর আশঙ্কা নেই। তাবারীর বর্ণনায় ইবরাহীম নাখাঈ জানান, আগের যুগের লোকেরা লাআমরী, 'আমার জীবনের শপথ', কথাটাও অপছন্দ করতেন, কারণ তাঁদের কাছে তা ছিল 'ওয়া হায়াতী' বলারই সমান।"
+          },
+          {
+            "en": "Al-Qurtubi shows the matter was discussed at length. Old Arabic poetry, he notes, is full of the phrase. Ibn al-'Arabi grants that it is Arab speech but says the sacred law cut off its use and turned oaths back to Allah. Malik held that the oath here shows the Prophet's ﷺ high rank and is not to be carried over to anyone else. Al-Qurtubi also records, through Ibn Khuwayz Mindad, the argument of some who did allow swearing by the Prophet's ﷺ life, from this very verse. The discussion is reported here; this page gives no ruling.",
+            "bn": "আলোচনাটা যে লম্বা ছিল, কুরতুবী তা দেখিয়ে দেন। তিনি বলেন, পুরোনো আরবি কবিতা এ কথায় ভরা। ইবনুল আরাবী মানেন যে এ আরবদেরই ভাষা, তবে তাঁর কথা হলো, শরীয়ত এর ব্যবহার বন্ধ করে শপথকে আল্লাহর দিকে ফিরিয়ে দিয়েছে। মালিকের মতে, এখানকার শপথ নবী ﷺ-এর উঁচু মর্যাদা প্রকাশ করে, অন্য কারও বেলায় তা টেনে নেওয়া যাবে না। কেউ কেউ আবার এই আয়াত থেকেই নবী ﷺ-এর জীবনের শপথ জায়েয হওয়ার যুক্তি দিয়েছেন। ইবন খুওয়াইয মিনদাদের সূত্রে কুরতুবী সেই যুক্তিও তুলে ধরেন। এখানে শুধু আলোচনাটা জানানো হলো, এই পাতা কোনো ফতোয়া দেয় না।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith about this verse from the Prophet ﷺ himself. Ma'arif al-Qur'an brings one on oaths in general, and Abu Dawud (3248) has it from Abu Hurayrah (RA), with no grading from him: \"Do not swear by your fathers, or by your mothers, or by rivals to Allah; and swear by Allah only, and swear by Allah only when you are speaking the truth.\" Its last clause guards the other side: His name is not for covering a lie. The report of 'Umar (RA) swearing by his father is quoted at 93:1.",
+            "bn": "এই আয়াত সম্পর্কে স্বয়ং নবী ﷺ-এর কোনো হাদীস এখানে পড়া কোনো তাফসীর আনে না। মাআরিফুল কুরআন শপথ নিয়ে একটি সাধারণ হাদীস আনে। আবূ দাঊদ (৩২৪৮) তা বর্ণনা করেছেন আবূ হুরায়রা (রাঃ) থেকে, নিজে কোনো মান উল্লেখ করেননি: \"তোমরা শপথ করো না তোমাদের বাবাদের নামে, মায়েদের নামে, কিংবা আল্লাহর সমকক্ষ বানানো কারও নামে। শপথ করো কেবল আল্লাহর নামে। আর আল্লাহর নামেও শপথ করো কেবল তখনই, যখন তোমরা সত্য বলছ।\" (আমাদের অনুবাদ) শেষ কথাটি অন্য দিকটাও পাহারা দেয়: তাঁর নাম মিথ্যা ঢাকার জন্য নয়। উমর (রাঃ)-এর বাবার নামে শপথ করার বর্ণনাটি উদ্ধৃত আছে ৯৩:১ আয়াতের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A State, Not a Nickname",
+          "bn": "একটি অবস্থা, কারও উপাধি নয়"
+        },
+        "p": [
+          {
+            "en": "A limit has to be said plainly. The verse describes what the text describes: a people of the past, or on at-Tabari's reading those of Quraysh who were refusing their Prophet ﷺ, in the state they were in then. It licenses nothing against any living person or community. Nobody today may be named, mocked or harmed on the strength of it, and nobody may use the word drunk from this verse to avoid hearing what another person has to say. The commentators describe a condition of the heart, and a condition can come to any of us.",
+            "bn": "একটা সীমা সোজাসুজি বলে রাখা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা তার ভাষায় আছে: অতীতের এক জাতি, কিংবা তাবারীর পাঠে কুরাইশের সেইসব লোক যারা তাদের নবী ﷺ-কে প্রত্যাখ্যান করছিল, আর তাদের তখনকার অবস্থা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। এর জোরে কাউকে চিহ্নিত করা, উপহাস করা বা কারও ক্ষতি করা চলে না। অন্যের কথা শোনা এড়াতে এ আয়াতের 'নেশা' শব্দটা তার গায়ে সেঁটে দেওয়াও চলে না। মুফাসসিরগণ বলছেন অন্তরের একটা অবস্থার কথা, আর অবস্থা যে কারও হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While Advice Still Registers",
+          "bn": "উপদেশ যখনো কানে ঢোকে"
+        },
+        "p": [
+          {
+            "en": "Two lives meet in these five words. One is a life so honoured that, on the reading most commentators give, Allah swears by it. The other is a life spent going back and forth inside a want. In 10:16 the Prophet ﷺ is told to remind his people that he had lived among them a lifetime, 'umur, before the Qur'an came; the word shares its letters with this oath. That link is the reader's own. A life is made of ordinary days, and they can be lived so that they bear witness, or be lost in circles.",
+            "bn": "এই পাঁচ শব্দে দুই রকম জীবন মুখোমুখি হয়। একটি এত সম্মানিত যে, অধিকাংশ মুফাসসিরের পাঠে আল্লাহ নিজে তার শপথ করেন। অন্যটি কেটে যায় একটা চাওয়ার ভেতরে এদিক-ওদিক করে। ১০:১৬ আয়াতে নবী ﷺ-কে বলা হয়েছে, তিনি যেন তাঁর জাতিকে মনে করিয়ে দেন, কুরআন আসার আগে তাদের মধ্যেই তিনি এক জীবনকাল, 'উমুর', কাটিয়েছেন। শব্দটির অক্ষর আর এই শপথের অক্ষর একই। এই যোগসূত্র অবশ্য পাঠকের নিজের। জীবন তো সাধারণ দিন দিয়েই গড়া। সেই দিনগুলো এমনভাবে কাটানো যায় যে তা সাক্ষ্য হয়ে দাঁড়ায়, আবার ঘুরপাক খেতে খেতে হারিয়েও ফেলা যায়।"
+          },
+          {
+            "en": "We can turn as-Sa'di's test on ourselves: does reproach still reach me? A habit, a screen, a grudge, a purchase or a person can fill the mind until every caution sounds like noise. The sign is rarely that I feel unwell. It is that I am irritated by whoever speaks. So the time to ask for advice is early, before the wanting is strong, and the person to ask is someone who has no share in it. Then, when they answer, let me hear them to the end before I defend myself.",
+            "bn": "সা'দীর কষ্টিপাথরটা আমরা নিজেদের উপরেই ব্যবহার করতে পারি: তিরস্কার কি এখনো আমার গায়ে লাগে? কোনো অভ্যাস, ফোনের পর্দা, পুষে রাখা রাগ, কিছু কেনার ঝোঁক কিংবা কোনো মানুষ মনকে এমন ভরে ফেলতে পারে যে, সাবধান করার সব কথাই তখন কোলাহল মনে হয়। তখন যে খারাপ লাগে, তা কিন্তু নয়। চিহ্নটা হলো, যে-ই কিছু বলে তার উপরেই বিরক্তি আসে। তাই পরামর্শ চাওয়ার সময়টা শুরুতেই, চাওয়াটা প্রবল হয়ে ওঠার আগে। আর চাইতে হয় এমন কারও কাছে, এতে যাঁর নিজের কোনো স্বার্থ নেই। তিনি যখন উত্তর দেবেন, নিজের সাফাই গাওয়ার আগে কথাটা যেন শেষ পর্যন্ত শুনি।"
+          }
+        ]
+      }
+    ]
+  },
   "15:73": {
     "sections": [
       {
