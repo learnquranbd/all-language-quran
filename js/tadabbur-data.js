@@ -73823,6 +73823,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When someone who differs from you asks to be safe and to listen, give both, and see them safely home even if they leave unconvinced.",
     "lessonBn": "আপনার সঙ্গে যার মত মেলে না, সে নিরাপত্তা চাইলে আর শুনতে চাইলে দুটোই দিন। না মেনে ফিরে গেলেও তাকে নিরাপদে ঘরে পৌঁছে দিন।"
+  },
+  "28:82": {
+    "reflectionEn": "Yesterday they stood at the roadside and wished aloud for a man's place. Today that place is closed ground, and the same mouths say something else. They do not laugh at him. They look at themselves: had Allah not been kind to us, we would have gone down too. What was that kindness? Part of it, surely, was that He did not hand them what they wished for. I think of the wishes I still file away as refusals, and of how quickly I read a person's worth from what they own. Allah opens provision and narrows it as He wills, and neither one tells me who is dear to Him. Can I learn that today, before anything has to fall?",
+    "reflectionBn": "গতকাল তারা রাস্তার ধারে দাঁড়িয়ে একজন মানুষের জায়গাটা চেয়ে আক্ষেপ করছিল। আজ সেই জায়গার ওপর মাটি বুজে গেছে, আর সেই মুখগুলোই বলছে অন্য কথা। তারা লোকটাকে নিয়ে হাসছে না। তাকাচ্ছে নিজেদের দিকে: আল্লাহ দয়া না করলে আমরাও তো তলিয়ে যেতাম। কী ছিল সেই দয়া? একটা দিক নিশ্চয়ই এই যে, তারা যা চেয়েছিল তিনি তা তাদের হাতে তুলে দেননি। আমার মনে পড়ে নিজের সেই চাওয়াগুলোর কথা, যেগুলোকে আজও না-পাওয়ার খাতায় লিখে রেখেছি। মনে পড়ে, কার কী আছে তা দেখে কত তাড়াতাড়ি আমি মানুষের দাম ঠিক করে ফেলি। আল্লাহ নিজের ইচ্ছায় রিজিক বাড়ান, নিজের ইচ্ছায় কমান। কে তাঁর প্রিয়, এর কোনোটা দেখেই তা বলা যায় না। কোনো কিছু ধসে পড়ার আগে, আজই কি কথাটা শিখতে পারি?",
+    "pointsEn": [
+      "Which wish of mine, once refused, can I now see as a kindness?",
+      "Whose place have I wished for lately, and how much of that person's life do I really know?",
+      "When my own means are tight, do I take it as a sign that Allah is displeased with me?",
+      "When someone I envied loses what they had, what is the first thing I feel?",
+      "What have I said about success that I ought to take back, as these people took back their words?"
+    ],
+    "pointsBn": [
+      "আমার কোন চাওয়াটা একসময় পূরণ হয়নি, অথচ আজ বুঝি সেটা ছিল দয়া?",
+      "সম্প্রতি কার জায়গায় নিজেকে দেখতে চেয়েছি? সেই মানুষটার জীবনের কতটুকুই বা আমি জানি?",
+      "নিজের হাতে টান পড়লে কি ধরে নিই, আল্লাহ আমার ওপর নারাজ?",
+      "যাকে দেখে মনে মনে ঈর্ষা করতাম, সে যখন সব হারায়, আমার মনে প্রথমে কী আসে?",
+      "সফলতা নিয়ে এমন কী বলেছি, যা এই মানুষগুলোর মতো আমারও ফিরিয়ে নেওয়া উচিত?"
+    ],
+    "lessonEn": "What a person owns does not show how they stand with Allah. Thank Him for the wishes He turned away, and let another's fall send you back to yourself, never to gloating.",
+    "lessonBn": "কার কত আছে, তা দিয়ে আল্লাহর কাছে তার মর্যাদা বোঝা যায় না। যে চাওয়াগুলো তিনি ফিরিয়ে দিয়েছেন, তার জন্যও শোকর করুন। আর অন্যের পতন দেখে খুশি না হয়ে নিজের দিকে তাকান।"
   }
 };
 

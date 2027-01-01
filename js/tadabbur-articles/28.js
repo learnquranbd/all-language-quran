@@ -7779,6 +7779,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:82": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Same Mouths, a Day Later",
+          "bn": "এক দিন পরে সেই মুখগুলোই"
+        },
+        "p": [
+          {
+            "en": "Wa-asbaha lladhina tamannaw makanahu bi-l-amsi yaquluna: and those who had wished for his place the day before began to say. Ibn Kathir and as-Sa'di identify the speakers by their own earlier sentence. They are the people who said, in 28:79, if only we had the like of what Qarun was given. The reflections on 28:79, 28:80 and 28:81 tell of the procession, the answer of the people of knowledge, and the ground that closed.",
+            "bn": "'ওয়া আসবাহাল্লাযীনা তামান্নাও মাকানাহূ বিল আমসি ইয়াকূলূন': গতকাল যারা তার জায়গাটা চেয়েছিল, তারা বলতে লাগল। এরা কারা, ইবন কাসীর ও সা'দী তা চিনিয়ে দেন এদেরই আগের কথা দিয়ে। ২৮:৭৯ আয়াতে এরাই বলেছিল, কারূনকে যা দেওয়া হয়েছে, আমাদেরও যদি তেমন থাকত! সেই শোভাযাত্রা, জ্ঞানীদের জবাব আর মাটি বুজে যাওয়ার কথা আছে ২৮:৭৯, ২৮:৮০ ও ২৮:৮১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Baghawi pauses at asbaha. The Arabs, he says, express becoming with verbs of the forenoon, the evening and the morning: a man asbaha learned, adha penniless, amsa sad. Al-Qurtubi and the Muyassar also gloss the word as they became. So the verse tells us what these people turned into. Yesterday, says at-Tabari, means before Allah's displeasure and punishment came down on Qarun. Al-Baghawi and al-Qurtubi both say that they were now regretting that wish.",
+            "bn": "'আসবাহা' শব্দে এসে বাগাভী একটু থামেন। তিনি বলেন, কোনো কিছু হয়ে যাওয়া বোঝাতে আরবরা পূর্বাহ্ন, সন্ধ্যা আর সকালের ক্রিয়া ব্যবহার করে: অমুক 'আসবাহা' জ্ঞানী, 'আদহা' নিঃস্ব, 'আমসা' বিষণ্ন। কুরতুবী আর মুয়াসসারও শব্দটার অর্থ করেন 'তারা হয়ে গেল'। মানুষগুলো কী হয়ে গেল, আয়াতটি তা-ই জানায়। 'গতকাল' মানে, তাবারী বলেন, কারূনের ওপর আল্লাহর অসন্তোষ ও শাস্তি নামার আগে। বাগাভী ও কুরতুবী দুজনেই বলেন, সেই চাওয়া নিয়ে তারা তখন অনুতপ্ত।"
+          },
+          {
+            "en": "What had they wished for? At-Tabari says his position in this world, his riches and the abundance of his wealth; al-Baghawi says the wealth and adornment Allah had provided him. One observation here is this article's own. In 28:79 they asked for the like of what he had. This verse calls it wishing for his place. Possessions can be pictured apart from the life they belong to, but a place cannot. Whoever steps into it stands wherever it leads.",
+            "bn": "তারা কী চেয়েছিল? তাবারী বলেন, দুনিয়ায় কারূনের অবস্থান, তার সচ্ছলতা আর সম্পদের প্রাচুর্য। বাগাভী বলেন, আল্লাহ তাকে যে সম্পদ ও সাজসজ্জা দিয়েছিলেন, তা। এখানে একটা পর্যবেক্ষণ এ লেখার নিজের। ২৮:৭৯ আয়াতে তারা চেয়েছিল তার যা আছে তার মতো কিছু। আর এ আয়াত সেটাকে বলছে তার জায়গাটাই চাওয়া। জিনিসপত্রকে তার মালিকের জীবন থেকে আলাদা করে ভাবা যায়, জায়গাকে যায় না। যে সেখানে পা রাখে, জায়গাটা যেখানে নিয়ে যায় তাকেও সেখানেই যেতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Cry the Grammarians Weighed",
+          "bn": "একটি আক্ষেপ, ব্যাকরণবিদদের নানা মত"
+        },
+        "p": [
+          {
+            "en": "Their first word, wayka'anna, comes twice in this verse, and its meaning is disputed. Some hear one expression. Qatada, in at-Tabari, explains it as do you not see that; another report from him has does he not know that. Al-Baghawi gives do you not know from Mujahid. Al-Farra', whom al-Baghawi and al-Qurtubi name, calls it a word that makes the listener admit what is plain. A Bedouin woman asked her husband where their son was, and he replied: wayka'annahu behind the house, meaning, don't you see him there?",
+            "bn": "তাদের প্রথম শব্দ 'ওয়াইকাআন্না', এ আয়াতে দুবার এসেছে, আর এর অর্থ নিয়ে তাফসীরকারদের মধ্যে মতভেদ আছে। কেউ একে একটাই শব্দ ধরেন। তাবারীতে কাতাদার ব্যাখ্যা: তুমি কি দেখো না যে। তাঁর থেকে আরেক বর্ণনায় আছে: সে কি জানে না যে। বাগাভী মুজাহিদ থেকে আনেন: তুমি কি জানো না। বাগাভী ও কুরতুবী ফাররার নাম করে বলেন, চোখের সামনের কথা শ্রোতাকে দিয়ে মানিয়ে নিতে শব্দটা বলা হয়। এক বেদুইন নারী স্বামীকে জিজ্ঞেস করেছিল, আমাদের ছেলে কোথায়? সে বলল, 'ওয়াইকাআন্নাহূ' ঘরের পেছনে। মানে, দেখছ না, ও তো ঘরের পেছনেই?"
+          },
+          {
+            "en": "Others hear two. Way is a cry, and ka'anna begins a new sentence. That is al-Khalil's view, and al-Qurtubi quotes an-Nahhas that the best thing said here is the view of al-Khalil, Sibawayh, Yunus and al-Kisa'i: the people woke up, or were woken, and said way. An Arab full of regret, the passage goes on, says way in the middle of regretting. In al-Baghawi, al-Khalil gives way the sense of wonder, and takes ka'anna as I think and reckon that it is so.",
+            "bn": "অন্যরা শোনেন দুটি শব্দ। 'ওয়াই' একটা আক্ষেপধ্বনি, আর 'কাআন্না' থেকে নতুন বাক্য শুরু। এটি খলীলের মত। কুরতুবী নাহহাসের কথা আনেন: এ নিয়ে সবচেয়ে সুন্দর কথা খলীল, সীবাওয়াইহ, ইউনুস ও কিসাঈর। লোকগুলোর হুঁশ ফিরল, কিংবা কেউ হুঁশ ফেরাল, আর তারা বলে উঠল 'ওয়াই'। কুরতুবীতে আরও আছে, অনুতপ্ত আরব আফসোস করতে করতে 'ওয়াই' বলে ওঠে। বাগাভীর বর্ণনায় খলীল 'ওয়াই' শব্দে বিস্ময় শোনেন, আর 'কাআন্না'র অর্থ ধরেন: আমার মনে হয়, ব্যাপারটা এমনই।"
+          },
+          {
+            "en": "A third answer, Qutrub's, is that wayka is waylaka, woe to you, with its lam dropped; a line of 'Antara is cited for it, and a hidden verb is supplied: woe to you, know that. Al-Qurtubi reports that an-Nahhas and others rejected this, since the people were not addressing anyone to whom it could be said. He lists more besides. Ibn 'Abbas (RA) and al-Hasan took the word as one that opens and confirms a statement, and al-Qutabi as mercy to you, in the speech of Himyar.",
+            "bn": "তৃতীয় উত্তর কুতরুবের। তাঁর মতে 'ওয়াইকা' আসলে 'ওয়াইলাকা', তোমার দুর্ভোগ, মাঝের লামটা পড়ে গেছে। এর পক্ষে আনতারার একটি চরণ আনা হয়, আর একটা উহ্য ক্রিয়া ধরা হয়: তোমার দুর্ভোগ, জেনে রাখো যে। কুরতুবী জানান, নাহহাস ও অন্যরা এটা মানেননি। কারণ লোকগুলো এমন কাউকে সম্বোধন করছিল না, যাকে এ কথা বলা যায়। কুরতুবীর তালিকায় আরও মত আছে। ইবন আব্বাস (রাঃ) ও হাসানের কাছে শব্দটা কথা শুরু করে আর তাকে জোরালো করে। কুতাবীর মতে হিময়ারের ভাষায় এর অর্থ: তোমার প্রতি রহমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word on the Page",
+          "bn": "মুসহাফে লেখা এক শব্দে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari prefers Qatada's answer. He rests it on a line of poetry, on usage handed down from the Arabs, and on the script: in the mushaf it is written as one word, and every other explanation would split it in two. Ibn Kathir reports this and still finds the woe to you view apparently strong. Writing, he says, is a matter of convention, and the spoken Arabic is what one goes back to. The question stays open here.",
+            "bn": "তাবারীর পছন্দ কাতাদার উত্তর। তাঁর ভরসা একটি কবিতার চরণ, আরবদের মুখ থেকে পাওয়া ব্যবহার, আর লেখার রীতি। মুসহাফে শব্দটা একসঙ্গে লেখা, অথচ অন্য যেকোনো ব্যাখ্যা ধরলে তাকে দুই ভাগ করতে হয়। ইবন কাসীর এ কথা জানিয়েও বলেন, 'তোমার দুর্ভোগ' মতটাই বাহ্যত শক্তিশালী। তাঁর যুক্তি, লেখা হলো মানুষের ঠিক করা রীতি, আসল ভরসা মুখের আরবি। প্রশ্নটা এখানে খোলাই থাকল।"
+          },
+          {
+            "en": "At-Tabari's unnamed poet complains that two women asked him for divorce when they saw his wealth had shrunk. Then he says: wayka'an, whoever has property is loved, and whoever is poor lives a life of hardship. Al-Qurtubi and Ibn Kathir cite the same lines, all three for the grammar alone. This article adds only that the one word opens two very different sentences. The poet sighs that people love by property. The crowd in this verse has just stopped measuring that way.",
+            "bn": "তাবারীর নাম-না-বলা কবির অভিযোগ, তার সম্পদ কমে গেছে দেখে দুই নারী তার কাছে তালাক চেয়েছে। তারপর সে বলে: 'ওয়াইকাআন', যার সম্পদ আছে সে ভালোবাসা পায়, আর যে গরিব তার জীবন কাটে কষ্টে। কুরতুবী আর ইবন কাসীরও একই চরণ আনেন, তিনজনই শুধু ব্যাকরণের প্রয়োজনে। এ লেখার যোগ এটুকুই: একই শব্দ দিয়ে শুরু হয়েছে একেবারে আলাদা দুটি কথা। কবির আক্ষেপ, মানুষ সম্পদ দেখে ভালোবাসে। আর এ আয়াতের লোকগুলো সবেমাত্র সেই মাপে মাপা ছেড়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Opened or Narrowed, Not a Grade",
+          "bn": "রিজিক দিয়ে মর্যাদা মাপা যায় না"
+        },
+        "p": [
+          {
+            "en": "What they now say is this: Allah yabsutu r-rizqa, opens provision, for whom He wills of His servants, wa-yaqdiru, and narrows it. At-Tabari guards both halves from a wrong conclusion. Allah widens it for someone, but not for any superior rank or honour that person holds with Him, just as He had widened it for Qarun for neither reason. And He narrows it for someone, but not because that person is worthless, nor because He is displeased with what that person does.",
+            "bn": "এবার তারা বলছে: আল্লাহ তাঁর বান্দাদের যার জন্য চান রিজিক 'ইয়াবসুতু', প্রশস্ত করেন, 'ওয়া ইয়াকদিরু', আবার সংকীর্ণও করেন। দুদিকেই ভুল সিদ্ধান্তের পথ তাবারী বন্ধ করে দেন। আল্লাহ কারও রিজিক বাড়ান, তবে তাঁর কাছে সে বেশি মর্যাদার বা বেশি সম্মানের বলে নয়। কারূনকেও তিনি এর কোনোটার জন্য দেননি। আবার কারও রিজিক কমান, তবে সে তুচ্ছ বলে নয়, তার আমলে তিনি অসন্তুষ্ট বলেও নয়।"
+          },
+          {
+            "en": "Ibn Kathir says it in one line: wealth is no proof that Allah is pleased with its owner. He gives and withholds, narrows and widens, lowers and raises, and complete wisdom is His. As-Sa'di puts the lesson in the crowd's own mouth: now we know that the opening of provision for Qarun was no evidence of good in him, and that we were mistaken when we said, he is one of great fortune. They are correcting their own sentence; 89:16 voices a like mistake.",
+            "bn": "ইবন কাসীর এক বাক্যে বলেন, সম্পদ থাকা মানেই মালিকের ওপর আল্লাহ সন্তুষ্ট, এমন নয়। তিনি দেন, আটকান, সংকীর্ণ করেন, প্রশস্ত করেন, নামান, ওঠান, আর পূর্ণ হিকমত তাঁরই। সা'দী শিক্ষাটা বসান লোকগুলোর নিজের মুখে: এবার বুঝলাম, কারূনের রিজিক প্রশস্ত হওয়া তার ভেতরে ভালো কিছু থাকার দলিল নয়। 'সে তো মহা ভাগ্যবান' বলে আমরা ভুল করেছিলাম। তারা শুধরে নিচ্ছে নিজেদেরই কথা। কাছাকাছি একটা ভুল আছে ৮৯:১৬ আয়াতেও।"
+          },
+          {
+            "en": "One small phrase is easy to pass over: min 'ibadihi, of His servants. This is the article's own remark. The one whose provision is wide and the one whose provision is tight are called by the same name here. Ibn Kathir also sets beside the verse a report from Ibn Mas'ud (RA), raised to the Prophet ﷺ, about how Allah shares out character and provision. He names no collector and gives no grading here, so it is only mentioned.",
+            "bn": "ছোট একটা কথা সহজেই চোখ এড়িয়ে যায়: 'মিন ইবাদিহী', তাঁর বান্দাদের মধ্যে। মন্তব্যটা এ লেখার নিজের। যার রিজিক প্রশস্ত আর যার রিজিকে টান, দুজনেরই এখানে এক পরিচয়। ইবন কাসীর আয়াতটির পাশে ইবন মাসউদ (রাঃ) থেকে নবী ﷺ-এর নামে একটি বর্ণনাও রাখেন। তার বিষয়, আল্লাহ কীভাবে স্বভাব-চরিত্র ও রিজিক ভাগ করে দেন। এখানে তিনি কোনো সংকলকের নাম বা মান বলেননি, তাই বর্ণনাটির শুধু উল্লেখ রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given Less, Loved More",
+          "bn": "কম পেলেন, অথচ বেশি প্রিয়"
+        },
+        "p": [
+          {
+            "en": "A general narration in Sahih al-Bukhari (923) shows a gift that was no measure of love. The Prophet ﷺ shared out some property, and those left out were unhappy. He said: \"By Allah, I may give to a man and ignore another, although the one whom I ignore is more beloved to me than the one whom I give. But I give to some people as I feel that they have no patience and no contentment in their hearts and I leave those who are patient and self-content with the goodness and wealth which Allah has put into their hearts and `Amr bin Taghlib is one of them.\"",
+            "bn": "কাউকে দেওয়া মানেই তাকে বেশি ভালোবাসা নয়, সহীহ বুখারীর একটি সাধারণ বর্ণনায় (৯২৩) তা দেখা যায়। নবী ﷺ কিছু সম্পদ ভাগ করে দিয়েছিলেন, যাঁরা পাননি তাঁরা মনঃক্ষুণ্ন হলেন। তিনি বললেন: \"আল্লাহর কসম, আমি কাউকে দিই, কাউকে দিই না। অথচ যাকে দিই না, সে আমার কাছে যাকে দিই তার চেয়ে বেশি প্রিয়। তবে কিছু মানুষকে দিই, কারণ তাদের অন্তরে অধৈর্য ও অস্থিরতা দেখি। আর কিছু মানুষকে ছেড়ে দিই সেই সচ্ছলতা ও কল্যাণের ওপর, যা আল্লাহ তাদের অন্তরে রেখেছেন। আমর ইবন তাগলিব তাদেরই একজন।\""
+          },
+          {
+            "en": "'Amr (RA), who tells the story, says those words were dearer to him than the best red camels. No commentary read here attaches this narration to the verse, and it concerns a gift from the Prophet ﷺ, not the story of Qarun. Nor does it let us guess why someone else was given more. It simply shows that a smaller share can come from a hand that loves more.",
+            "bn": "ঘটনাটা বলেছেন আমর (রাঃ) নিজে। তিনি বলেন, সেরা লাল উটের চেয়েও কথাটা তাঁর কাছে প্রিয়। যে তাফসীরগুলো এখানে পড়া হয়েছে, তার কোনোটা বর্ণনাটিকে এ আয়াতের সঙ্গে জোড়েনি। এতে আছে নবী ﷺ-এর দেওয়া সম্পদের কথা, কারূনের কাহিনি নয়। অন্য কেউ কেন বেশি পেল, তা আন্দাজ করার সুযোগও এতে নেই। শুধু এটুকু দেখা যায়, যিনি বেশি ভালোবাসেন তাঁর হাত থেকেও ভাগটা কম আসতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Kindness of a Wish Refused",
+          "bn": "যে চাওয়া পূরণ না হওয়াই দয়া"
+        },
+        "p": [
+          {
+            "en": "Lawla an manna llahu 'alayna la-khasafa bina: had Allah not been gracious to us, He would have made the earth swallow us. What was the grace? At-Tabari answers: that He favoured us and turned away from us what we were wishing for yesterday. On his reading, the kindness was the refusal itself. Ibn Kathir speaks of Allah's gentleness and good treatment of them; otherwise they would have been swallowed as Qarun was, because, they say, we wished to be like him.",
+            "bn": "'লাওলা আম মান্নাল্লাহু আলাইনা লাখাসাফা বিনা': আল্লাহ আমাদের প্রতি অনুগ্রহ না করলে আমাদেরও মাটিতে ধসিয়ে দিতেন। অনুগ্রহটা কী ছিল? তাবারীর উত্তর: তিনি দয়া করে আমাদের থেকে সেই জিনিসটাই ফিরিয়ে দিয়েছেন, গতকাল আমরা যা চাইছিলাম। তাঁর পাঠে না-দেওয়াটাই দয়া। ইবন কাসীর বলেন তাদের প্রতি আল্লাহর কোমলতা ও সদয় আচরণের কথা। তা না হলে কারূনের মতো তারাও তলিয়ে যেত। কারণটা তারাই বলে: আমরা যে তার মতো হতে চেয়েছিলাম।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar place the grace elsewhere: Allah did not punish them for what they had said. Al-Qurtubi goes further back. Allah favoured them with faith and mercy, and kept them from being like Qarun in his tyranny and insolence. So there are three answers: a wish not granted, a sentence not held against them, a character protected. In none of them does the crowd say, we were spared because we were better.",
+            "bn": "সা'দী ও মুয়াসসার অনুগ্রহটা দেখেন অন্য জায়গায়: তারা যা বলেছিল, আল্লাহ তার জন্য তাদের শাস্তি দেননি। কুরতুবী যান আরও পেছনে। আল্লাহ তাদের ঈমান ও রহমত দিয়েছেন, আর কারূনের মতো জুলুম ও দম্ভ থেকে তাদের বাঁচিয়ে রেখেছেন। তাহলে উত্তর তিনটি: একটা চাওয়া পূরণ হয়নি, একটা কথার জন্য পাকড়াও হয়নি, একটা স্বভাব রক্ষা পেয়েছে। কোনোটাতেই লোকগুলো বলে না, আমরা ভালো ছিলাম বলে বেঁচে গেছি।"
+          },
+          {
+            "en": "Can a wish weigh so much? A narration at-Tirmidhi records (2325) and grades hasan sahih tells of four people. The last has neither wealth nor knowledge, and says that with wealth he would do as a certain reckless spender does; the two are equal in sin. The articles on 4:95 and 9:75 mention its brighter half, where a good wish earns an equal reward. It is not attached to this verse, and the crowd's case differs: 28:79 records them wishing for Qarun's wealth, not his wrongs.",
+            "bn": "একটা চাওয়ার কি এত ওজন? তিরমিযী একটি হাদীস এনেছেন (২৩২৫), তাঁর ভাষায় হাসান সহীহ, যেখানে চারজন মানুষের কথা আছে। শেষজনের সম্পদও নেই, জ্ঞানও নেই। সে বলে, সম্পদ থাকলে অমুক বেহিসাবি লোকটার মতোই করতাম। গুনাহে দুজন সমান। এর উজ্জ্বল দিকটা, যেখানে ভালো চাওয়ায় সমান সওয়াব, আছে ৪:৯৫ ও ৯:৭৫ আয়াতের আলোচনায়। হাদীসটি এ আয়াতের সঙ্গে যুক্ত নয়, আর এ লোকগুলোর ব্যাপারও আলাদা: ২৮:৭৯ আয়াতে তারা চেয়েছিল কারূনের সম্পদ, তার অন্যায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Fortune to Falah",
+          "bn": "ভাগ্যের কথা থেকে সফলতার কথায়"
+        },
+        "p": [
+          {
+            "en": "Then the cry comes again: wayka'annahu la yuflihu l-kafirun, the disbelievers do not succeed. At-Tabari: do you not know that they do not succeed, so as to have what they seek granted? Ibn Kathir says the speakers mean that Qarun had been a disbeliever, and that a disbeliever does not succeed with Allah, in this world or the Hereafter. As-Sa'di and the Muyassar also name both worlds, and al-Qurtubi adds the words with Allah.",
+            "bn": "তারপর সেই আক্ষেপ আবার: 'ওয়াইকাআন্নাহূ লা ইউফলিহুল কাফিরূন', কাফিররা সফল হয় না। তাবারীর ব্যাখ্যা: তুমি কি জানো না, তারা সফল হয় না, তাদের চাওয়া পূর্ণতা পায় না? ইবন কাসীর বলেন, তারা বোঝাচ্ছে কারূন কাফির ছিল, আর আল্লাহর কাছে কাফির সফল হয় না, দুনিয়াতেও না, আখিরাতেও না। সা'দী ও মুয়াসসারও দুই জগতের কথাই বলেন। কুরতুবী যোগ করেন 'আল্লাহর কাছে' কথাটা।"
+          },
+          {
+            "en": "Their vocabulary has moved; this too is the article's own note. In 28:79 their word was hazz, a share of fortune, and it was enough to dazzle them. Now they speak of falah, success, and they ask how a life turns out. A person may have the first without the second. The next verse, 28:83, says for whom the good outcome is kept.",
+            "bn": "তাদের শব্দ কীভাবে বদলে গেল, খেয়াল করুন। এ কথাটাও এ লেখার নিজের। ২৮:৭৯ আয়াতে তাদের শব্দ ছিল 'হায্য', ভাগ্যের ভাগ, আর তাতেই তাদের চোখ ধাঁধিয়ে গিয়েছিল। এখন তারা বলছে 'ফালাহ', সফলতার কথা, জীবনটা শেষে কোথায় দাঁড়ায় সেই কথা। প্রথমটা থাকলেও দ্বিতীয়টা না থাকতে পারে। শুভ পরিণাম কাদের, পরের আয়াত ২৮:৮৩ তা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Regret That Looked Inward",
+          "bn": "যে আফসোস নিজের দিকে তাকায়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di draws the scene together. Qarun's ruin was a punishment for him and a lesson for others, so that even those who had envied him came to regret it, and their first way of thinking changed. He and the Muyassar describe how they spoke: in pain, taking the lesson, and afraid that punishment might reach them. Nothing in that list resembles triumph. What they talked about was Allah's giving, Allah's favour to them, and their own narrow escape.",
+            "bn": "সা'দী দৃশ্যটা গুছিয়ে বলেন। কারূনের ধ্বংস তার জন্য ছিল শাস্তি, অন্যদের জন্য শিক্ষা। যারা তাকে দেখে আক্ষেপ করেছিল, তারাও অনুতপ্ত হলো, তাদের আগের ভাবনা বদলে গেল। তারা কীভাবে কথাগুলো বলেছিল, সা'দী ও মুয়াসসার তা-ও জানান: ব্যথিত হয়ে, শিক্ষা নিয়ে, নিজেদের ওপরও শাস্তি আসে কি না সেই ভয়ে। এ তালিকার কোথাও উল্লাস নেই। তারা বলছে আল্লাহর দেওয়ার কথা, নিজেদের ওপর তাঁর অনুগ্রহের কথা, অল্পের জন্য বেঁচে যাওয়ার কথা।"
+          },
+          {
+            "en": "Set their words beside those of 28:80, a comparison this article makes for itself. The people given knowledge said Allah's reward is better while the procession was still in view. The crowd came to its senses only after the ground had closed. Yet the Qur'an keeps the late words too, and reports them without mockery. People who had said something foolish in public came back and said something true, and it is recited to this day.",
+            "bn": "কথাগুলো ২৮:৮০ আয়াতের কথার পাশে রাখুন। তুলনাটা এ লেখার নিজের। যাদের জ্ঞান দেওয়া হয়েছিল, শোভাযাত্রা চোখের সামনে থাকতেই তারা বলেছিল, আল্লাহর প্রতিদান উত্তম। ভিড়ের হুঁশ ফিরল মাটি বুজে যাওয়ার পর। তবু কুরআন দেরিতে বলা কথাটাও রেখে দিয়েছে, কোনো বিদ্রূপ ছাড়াই। সবার সামনে যারা একটা অবুঝ কথা বলেছিল, ফিরে এসে তারাই সত্য কথাটা বলল, আর তা আজও তিলাওয়াত হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One's Loss Is Our Verdict",
+          "bn": "কারও ক্ষতি দেখে রায় নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one crowd's words after one man's end, an end Allah Himself explained. It licenses nothing against any living person, rich or poor, or any community. When a business fails, a house is lost or illness comes, no one may call it Allah's punishment, for no revelation has told us so. At-Tabari's words forbid the guess: a narrowed provision is no sign of being worthless to Allah. Nor is the closing line a label for a neighbour. How a living person's story ends is known to Allah alone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একজন মানুষের পরিণতির পর একদল লোকের কথা জানায়, আর সেই পরিণতির কারণ আল্লাহ নিজেই বলেছেন। ধনী হোক বা গরিব, জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কারও ব্যবসা ডুবলে, ঘর হারালে বা অসুখ হলে কেউ তাকে আল্লাহর শাস্তি বলতে পারে না, কারণ কোনো ওহী আমাদের তা জানায়নি। তাবারীর কথাই সেই আন্দাজ আটকে দেয়: রিজিকে টান পড়া মানে আল্লাহর কাছে তুচ্ছ হওয়া নয়। শেষ কথাটাও প্রতিবেশীর গায়ে সেঁটে দেওয়ার তকমা নয়। জীবিত মানুষের শেষ কী হবে, তা জানেন কেবল আল্লাহ।"
+          },
+          {
+            "en": "What remains is a small practice in two steps. When someone's life looks enviable, say the first half: Allah opens provision for whom He wills and narrows it, and neither tells me who is dear to Him. When an old wish of mine has gone unanswered, say the second: had Allah not been gracious to us. I may never learn what that wish would have brought with it. These people were shown, once. The rest of us can thank Him without being shown.",
+            "bn": "বাকি থাকে দুই ধাপের ছোট একটা অভ্যাস। কারও জীবন দেখে যখন লোভ জাগে, তখন প্রথম কথাটা বলুন: আল্লাহ যার জন্য চান রিজিক বাড়ান, আবার কমান, আর কে তাঁর প্রিয়, এর কোনোটা দেখে তা বোঝা যায় না। নিজের পুরোনো কোনো চাওয়া যখন অপূর্ণ পড়ে থাকে, তখন বলুন দ্বিতীয়টা: আল্লাহ আমাদের প্রতি অনুগ্রহ না করলে। সেই চাওয়া সঙ্গে করে কী নিয়ে আসত, হয়তো কোনোদিন জানা হবে না। এদের একবার দেখানো হয়েছিল। আমরা না দেখেও তাঁর শোকর করতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "28:83": {
     "sections": [
       {
