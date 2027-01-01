@@ -72543,6 +72543,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take your stand before the result is known, say the same words to both sides, and leave the judging of other hearts to Allah.",
     "lessonBn": "ফল জানার আগেই নিজের অবস্থান ঠিক করুন, দুই পক্ষকে একই কথা বলুন, আর অন্যের মনের বিচার আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "3:44": {
+    "reflectionEn": "A group of men are arguing over a child, and in most accounts each one wants to be the one who raises her. Each believes he has the better claim. In the end they let their pens settle it. Then the verse turns to the Prophet ﷺ and tells him twice: you were not with them. He knew the story because Allah revealed it to him. I take two questions from this. When someone needs care, do I step forward for the duty, or look around for someone else to take it? And when I talk about something I never saw, do I say how I know it, or do I speak as if I had been standing there?",
+    "reflectionBn": "একটি শিশুকে ঘিরে কয়েকজন মানুষের মধ্যে বিতর্ক চলছে। বেশির ভাগ বর্ণনায় প্রত্যেকেই চান, শিশুটিকে তিনিই লালন-পালন করবেন। প্রত্যেকের বিশ্বাস, তাঁর হকই বেশি। শেষে তাঁরা ফয়সালাটা ছেড়ে দিলেন কলমের ওপর। এরপর আয়াত নবী ﷺ-এর দিকে ফিরে দুবার বলে: তুমি তাদের কাছে ছিলে না। এ ঘটনা তিনি জেনেছেন আল্লাহ ওয়াহী করেছেন বলেই। এখান থেকে আমি দুটি প্রশ্ন নিই। কারও যখন যত্নের দরকার হয়, আমি কি দায়িত্ব নিতে এগিয়ে যাই, নাকি তাকিয়ে থাকি আর কেউ নেয় কি না? আর যা নিজে দেখিনি তা নিয়ে কথা বলার সময় কি জানাই কোথা থেকে জেনেছি, নাকি এমনভাবে বলি যেন সেখানে দাঁড়িয়ে ছিলাম?",
+    "pointsEn": [
+      "Who around me needs looking after right now, and have I offered, or only hoped that someone else would?",
+      "When was the last time I competed with others over a good deed instead of over money, credit or attention?",
+      "In a disagreement where both sides have a fair claim, am I willing to accept a fair way of settling it, even if it goes against me?",
+      "What have I repeated this week as if I had seen it, when I had only heard it?",
+      "Does knowing that this story came by revelation change how I listen when it is recited?"
+    ],
+    "pointsBn": [
+      "আমার আশপাশে এখন কার দেখাশোনার দরকার? আমি কি নিজে এগিয়ে গেছি, নাকি শুধু আশা করেছি অন্য কেউ যাবে?",
+      "টাকা, কৃতিত্ব বা মানুষের নজর নিয়ে নয়, কোনো নেক কাজ নিয়ে অন্যদের সঙ্গে শেষ কবে পাল্লা দিয়েছি?",
+      "যে মতবিরোধে দুই পক্ষেরই ন্যায্য দাবি আছে, সেখানে ন্যায্য কোনো মীমাংসা আমার বিপক্ষে গেলেও কি মেনে নিতে রাজি আছি?",
+      "এ সপ্তাহে কোন কথাটা এমনভাবে বলেছি যেন নিজে দেখেছি, অথচ শুধু শুনেছিলাম?",
+      "এ কাহিনি ওয়াহীর মাধ্যমে এসেছে, এটা জানার পর তিলাওয়াত শোনার সময় আমার মনোযোগ কি বদলায়?"
+    ],
+    "lessonEn": "Be eager for the duty of caring for others, settle rival claims fairly, and speak of what you did not see only from a source you can trust.",
+    "lessonBn": "অন্যের যত্ন নেওয়ার দায়িত্ব আগ্রহ নিয়ে চান, পাল্টাপাল্টি দাবি ন্যায্যভাবে মেটান, আর যা নিজে দেখেননি তা বলুন কেবল ভরসা করার মতো সূত্র থেকে।"
   }
 };
 

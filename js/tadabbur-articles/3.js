@@ -3347,6 +3347,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Her Story to Its Source",
+          "bn": "কাহিনি থেকে তার উৎসে"
+        },
+        "p": [
+          {
+            "en": "Dhalika min anba'i al-ghaybi nuhihi ilayk: that is from the news of the unseen, which We reveal to you. In 3:42 and 3:43 the angels were speaking to Maryam, and in 3:45 they will speak to her again. In between, the address turns to the Prophet ﷺ. In twenty Arabic words he is told where this account came from, and then, twice, that he was not there: not when they cast their pens over who would take charge of Maryam, and not when they disputed.",
+            "bn": "যালিকা মিন আম্বাইল গাইবি নূহীহি ইলাইক: এ হলো গায়েবের সংবাদ, যা আমি তোমার কাছে ওয়াহী করি। ৩:৪২ ও ৩:৪৩ আয়াতে ফেরেশতারা কথা বলছিলেন মারইয়ামের সঙ্গে, ৩:৪৫ আয়াতে আবার বলবেন। মাঝখানে সম্বোধন ঘুরে যায় নবী ﷺ-এর দিকে। আরবি বিশটি শব্দে তাঁকে জানানো হয় এ বিবরণ কোথা থেকে এল। তারপর দুবার বলা হয়, তিনি সেখানে ছিলেন না। কে মারইয়ামের দায়িত্ব নেবে তা ঠিক করতে যখন তারা কলম ফেলছিল, তখনও না। যখন তারা বিতর্ক করছিল, তখনও না।"
+          },
+          {
+            "en": "How far back does that reach? At-Tabari takes it to 3:33: the reports of 'Imran's wife and her daughter Maryam, of Zakariyya and his son Yahya (AS), and everything told since Allah chose Adam and Nuh (AS), all gathered into one word. Al-Qurtubi names Zakariyya, Yahya and Maryam; al-Baghawi adds 'Isa (AS). Both also note that the pronoun in nuhihi, We reveal it, is masculine because it goes back to dhalika. On that reading what was revealed is the whole account, and the scene of the pens is one part of it.",
+            "bn": "'যালিকা' শব্দটি পেছনে কতদূর পৌঁছায়? তাবারী একে নিয়ে যান ৩:৩৩ পর্যন্ত। ইমরানের স্ত্রী ও তাঁর মেয়ে মারইয়ামের সংবাদ, যাকারিয়া ও তাঁর ছেলে ইয়াহইয়া (আঃ)-এর সংবাদ, আর আল্লাহ আদম ও নূহ (আঃ)-কে বেছে নিলেন বলার পর থেকে যা কিছু বলা হয়েছে, সব এই এক শব্দে জড়ো হয়েছে। কুরতুবী নাম নেন যাকারিয়া, ইয়াহইয়া ও মারইয়ামের। বাগাভী এর সঙ্গে ঈসা (আঃ)-এর নামও নেন। দুজনেই বলেন, 'নূহীহি' শব্দের সর্বনামটি পুংলিঙ্গ, কারণ তা 'যালিকা'-র দিকে ফেরে। এভাবে পড়লে ওয়াহী করা হয়েছে গোটা বিবরণটাই, আর কলমের দৃশ্য তার একটি অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Had Been Left Out",
+          "bn": "যাদের জানা ছিল না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari explains the unseen here by asking who had been left out. These were hidden reports about that people. Neither Muhammad ﷺ nor his own people had come upon them, and only a few of the rabbis and monks of the two Books knew them. So the unseen of this verse is something that once happened in front of everyone present, and was later lost to nearly everyone else. The reflection on 12:102 takes up the same sense of the word in the story of Yusuf (AS).",
+            "bn": "এখানে গায়েব মানে কী, তাবারী তা বোঝান কারা জানত না সেই দিক থেকে। এগুলো ছিল ওই সম্প্রদায়ের গোপন খবর। মুহাম্মাদ ﷺ এসবের খোঁজ পাননি, তাঁর কওমও পায়নি। জানতেন কেবল দুই কিতাবের অনুসারীদের অল্প কয়েকজন আলেম ও সন্ন্যাসী। তাহলে এ আয়াতের গায়েব এমন এক ঘটনা, যা একদিন উপস্থিত সবার চোখের সামনেই ঘটেছিল, পরে প্রায় সবার কাছেই হারিয়ে গেছে। ইউসুফ (আঃ)-এর কাহিনিতে শব্দটির এই একই অর্থ নিয়ে কথা আছে ১২:১০২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then the verb. Revealing, says at-Tabari, is at root ilqa', casting: the one who reveals casts something to the one who receives it. It can come by writing, by a sign, by inspiration or in a message. Al-Qurtubi gives the root as informing in secrecy. One remark of our own: at-Tabari's word shares its root with yulquna, they cast, later in this verse. They cast pens to find out one thing, and the knowledge of it was sent to the Prophet ﷺ.",
+            "bn": "এবার ক্রিয়াটি। তাবারীর মতে ওয়াহী করার মূল অর্থ ইলকা, মানে কারও দিকে কিছু পৌঁছে দেওয়া বা ফেলা। তা হতে পারে লেখায়, ইশারায়, ইলহামে বা বার্তায়। কুরতুবী মূল অর্থ বলেন গোপনে জানানো। একটি কথা আমাদের নিজেদের: তাবারীর এই শব্দ আর আয়াতের 'ইউলকূনা', অর্থাৎ তারা ফেলছিল, একই ধাতু থেকে এসেছে। তারা কলম ফেলেছিল একটি বিষয় জানতে, আর সেই ঘটনার জ্ঞান পাঠানো হলো নবী ﷺ-এর কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Arrows, Pens or Staffs",
+          "bn": "তীর, কলম নাকি লাঠি"
+        },
+        "p": [
+          {
+            "en": "Aqlam is the plural of qalam, which al-Qurtubi derives from a verb meaning to cut. What did these men throw? At-Tabari says their arrows, the ones with which they drew lots for Maryam's care, and al-Baghawi says the same. In at-Tabari's comment on 3:37, ar-Rabi' ibn Anas says staffs, while as-Suddi says the pens they wrote with, and 'Ikrimah the pens with which they wrote the Torah. On our verse itself, a report he gives from Ibn 'Abbas (RA) describes them as men who wrote the revelation and drew lots with their pens.",
+            "bn": "আকলাম হলো কলম শব্দের বহুবচন। কুরতুবী শব্দটিকে বের করেন কাটা অর্থের একটি ক্রিয়া থেকে। এই মানুষগুলো আসলে কী ফেলেছিলেন? তাবারী বলেন তীর, যা দিয়ে তাঁরা মারইয়ামের দায়িত্বের জন্য লটারি করেছিলেন। বাগাভীও তা-ই বলেন। ৩:৩৭ আয়াতের ব্যাখ্যায় তাবারী আনেন আরও মত। রবী ইবন আনাস বলেন লাঠি। সুদ্দী বলেন লেখার কলম, আর ইকরিমা বলেন সেই কলম যা দিয়ে তাঁরা তাওরাত লিখতেন। আর এ আয়াতেই তাবারীর আনা ইবন আব্বাস (রাঃ)-এর একটি বর্ণনায় তাঁরা ওয়াহী লিখতেন, আর নিজেদের কলম দিয়েই লটারি করেছিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi sets arrows and writing pens side by side and calls the second the better view. His reason is that Allah has forbidden azlam, the arrows of divination, and called that practice grave disobedience; the reflection on 5:3 describes it. He still leaves the first view open, since these men may have used arrows in some way other than the way of the Jahiliyyah. As-Sa'di and al-Muyassar simply keep the verse's word, pens. The verse names the object and does not describe it, so the difference stays where the commentators left it.",
+            "bn": "কুরতুবী তীর আর লেখার কলম, দুটি মতই পাশাপাশি রাখেন এবং দ্বিতীয়টিকে বেশি ভালো বলেন। তাঁর যুক্তি, আল্লাহ আযলাম অর্থাৎ ভাগ্য জানার তীর নিষেধ করেছেন, আর সে কাজকে বলেছেন ফিসক। ৫:৩ আয়াতের আলোচনায় এ প্রথার বিবরণ আছে। তবু প্রথম মতটির পথ তিনি বন্ধ করেন না। হতে পারে, জাহিলিয়াতে যেভাবে তীর ব্যবহার হতো, এঁরা সেভাবে করেননি। সা'দী ও মুয়াসসার আয়াতের শব্দটিই রেখে দেন: কলম। আয়াত জিনিসটির নাম বলেছে, বর্ণনা দেয়নি। তাই তাফসীরকারেরা মতভেদটি যেখানে রেখেছেন, তা সেখানেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Claimed the Greater Right",
+          "bn": "প্রত্যেকের দাবি, হক আমার বেশি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir gives the scene from 'Ikrimah. Maryam's mother carried her, wrapped in her cloths, to the descendants of Harun (AS) who then had charge of Bayt al-Maqdis, and said: take this child of my vow, for I have dedicated her. They said: this is the daughter of our imam, for 'Imran used to lead them in prayer. Zakariyya (AS) said: give her to me, for her maternal aunt is my wife. They said: our hearts would not be content; she is our imam's daughter. That was when they drew lots.",
+            "bn": "দৃশ্যটি ইবন কাসীর আনেন ইকরিমার বর্ণনায়। মারইয়ামের মা তাঁকে কাপড়ে জড়িয়ে নিয়ে গেলেন হারূন (আঃ)-এর বংশধরদের কাছে। বাইতুল মাকদিসের দেখাশোনা তখন তাঁদের হাতে। তিনি বললেন: আমার মানতের এই সন্তানকে নিন, আমি তাকে উৎসর্গ করেছি। তাঁরা বললেন: এ তো আমাদের ইমামের মেয়ে। ইমরান তাঁদের সালাতে ইমামতি করতেন। যাকারিয়া (আঃ) বললেন: তাকে আমার হাতে দিন, তার খালা আমার স্ত্রী। তাঁরা বললেন: আমাদের মন তাতে মানবে না, সে আমাদের ইমামের মেয়ে। তখনই তাঁরা লটারি করলেন।"
+          },
+          {
+            "en": "Al-Qurtubi tells it with a claim on each side: I have more right to her, said Zakariyya (AS), and we have more right, said the others, for she is our scholar's daughter. What were they after? Ibn Kathir answers in a phrase: they wanted the reward. In these accounts nobody is trying to be rid of a child. The quarrel is over who will be allowed to look after Maryam, a girl vowed to Allah before her birth.",
+            "bn": "কুরতুবীর বর্ণনায় দুই পক্ষেরই দাবি আছে। যাকারিয়া (আঃ) বললেন, তার ওপর আমার হক বেশি। অন্যরা বললেন, আমাদের হক বেশি, সে আমাদের আলেমের মেয়ে। তাঁরা আসলে কী চাইছিলেন? ইবন কাসীরের ছোট্ট জবাব: তাঁরা সওয়াব চাইছিলেন। এসব বর্ণনায় কেউ শিশুটির দায় ঝেড়ে ফেলতে চাইছেন না। বিতর্ক হলো, জন্মের আগেই আল্লাহর নামে মানত করা মারইয়ামের দেখাশোনার সুযোগ কে পাবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Running Water Showed",
+          "bn": "বহমান পানি যা দেখাল"
+        },
+        "p": [
+          {
+            "en": "How did the lot fall? Al-Qurtubi and as-Sa'di give the test: the pens go into running water, and the one whose pen is not carried away will raise her. The finer details stand in at-Tabari's comment on 3:37. There as-Suddi names the Jordan and says Zakariyya's (AS) pen stood as though set in clay while the others were swept off; 'Ikrimah says it climbed upstream, and ar-Rabi' that his staff met the current. There too at-Tabari leaves standing still and climbing side by side: whichever it was, it was Allah's judgement in his favour. Al-Qurtubi, on our verse, calls it a sign given to a prophet.",
+            "bn": "লটারির ফয়সালা হলো কীভাবে? কুরতুবী ও সা'দী শর্তটি বলেন: কলমগুলো ফেলা হবে বহমান পানিতে, যাঁর কলম ভেসে যাবে না তিনিই মারইয়ামকে লালন-পালন করবেন। আরও খুঁটিনাটি আছে ৩:৩৭ আয়াতের ব্যাখ্যায়, তাবারীর আনা বর্ণনাগুলোতে। সেখানে সুদ্দী জর্ডান নদীর নাম বলেন। তাঁর ভাষায়, যাকারিয়া (আঃ)-এর কলম যেন কাদায় গাঁথা, এমনভাবে দাঁড়িয়ে রইল, আর বাকিগুলো ভেসে গেল। ইকরিমা বলেন, কলমটি উজানে উঠে গেল। রবী বলেন, তাঁর লাঠি স্রোতের মুখোমুখি হলো। দাঁড়িয়ে থাকা আর উজানে ওঠা, তাবারী সেখানেই দুটি পাশাপাশি রাখেন, কোনোটি বেছে নেন না। যা-ই ঘটে থাকুক, তা ছিল তাঁর পক্ষে আল্লাহর ফয়সালা। এ আয়াতের ব্যাখ্যায় কুরতুবী বলেন, এ ছিল একজন নবীকে দেওয়া নিদর্শন।"
+          },
+          {
+            "en": "It matters how these details reach us. At-Tabari's reports carry chains, but each stops at a Companion or at someone from the generations after, among them Ibn 'Abbas, Mujahid, 'Ikrimah, Qatada, as-Suddi. In al-Qurtubi and as-Sa'di the river scene comes with no chain. Al-Qurtubi also brings one sentence about the pens as the Prophet's ﷺ own words, naming neither chain nor collector. It could not be confirmed for this reflection, so it is mentioned and not quoted. What the verse itself settles is brief: pens were cast, the question was who would take charge of Maryam, and there was a dispute.",
+            "bn": "এসব খুঁটিনাটি আমাদের কাছে কীভাবে পৌঁছেছে, সেটাও জানা দরকার। তাবারীর বর্ণনাগুলোর সনদ আছে, তবে প্রতিটি গিয়ে থামে কোনো সাহাবী বা পরের প্রজন্মের কারও কাছে। তাঁদের মধ্যে আছেন ইবন আব্বাস, মুজাহিদ, ইকরিমা, কাতাদা ও সুদ্দী। কুরতুবী ও সা'দীর লেখায় নদীর দৃশ্যটি এসেছে সনদ ছাড়া। কলম নিয়ে একটি বাক্য কুরতুবী নবী ﷺ-এর নিজের কথা হিসেবেও আনেন, কিন্তু সনদ বা সংকলকের নাম বলেন না। এ আলোচনার জন্য সেটি যাচাই করা যায়নি, তাই শুধু উল্লেখ করা হলো, উদ্ধৃত করা হলো না। আয়াত নিজে যা নিশ্চিত করে তা অল্প: কলম ফেলা হয়েছিল, প্রশ্ন ছিল মারইয়ামের দায়িত্ব কে নেবে, আর বিতর্ক হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Her Care, or Long After?",
+          "bn": "দায়িত্বের আগে, নাকি বহু পরে?"
+        },
+        "p": [
+          {
+            "en": "Most reports put the lots at the start. On 3:37 at-Tabari also records another order of events, through Ibn Ishaq. Zakariyya (AS) took Maryam in with no lots and no rival, because both her parents had died while she was small and her aunt was in his home. The pens came much later, in a hard year, when he had grown too weak to carry the cost. This time the men kept pushing the duty onto each other until the lot settled it on one of them. Al-Baghawi, also on 3:37, relates the same hard year from Ibn Ishaq. Neither commentary names a source for it beyond him.",
+            "bn": "বেশির ভাগ বর্ণনায় লটারি হয়েছে শুরুতেই। তবে ৩:৩৭ আয়াতের ব্যাখ্যায় তাবারী ইবন ইসহাকের সূত্রে ঘটনার আরেকটি ক্রমও আনেন। তাতে যাকারিয়া (আঃ) মারইয়ামকে ঘরে নিয়েছিলেন লটারি ছাড়াই, কোনো প্রতিদ্বন্দ্বীও ছিল না। কারণ ছোট থাকতেই মারইয়ামের বাবা-মা দুজনেই মারা যান, আর তাঁর খালা ছিলেন যাকারিয়া (আঃ)-এর ঘরে। কলম ফেলার ঘটনা এর অনেক পরে, এক অভাবের বছরে, যখন খরচ বহনের শক্তি তাঁর আর ছিল না। এবার লোকেরা দায়িত্বটি একে অন্যের দিকে ঠেলতে লাগল, শেষে লটারিতে তা পড়ল তাদের একজনের ওপর। বাগাভীও ৩:৩৭ আয়াতের ব্যাখ্যায় ইবন ইসহাকের সূত্রে সেই অভাবের বছরের কথা আনেন। ইবন ইসহাকের আগের কোনো সূত্র দুই তাফসীরের কোনোটিই জানায় না।"
+          },
+          {
+            "en": "At-Tabari does not accept that order. The interpreters, he says on 3:37, support one another in the first account: the lots came before Zakariyya (AS) took charge of her, and he took charge because he won. Set side by side (the comparison is ours), the two accounts give the last word of our verse, yakhtasimun, they were disputing, two different colours. In one, rivals each want her. In the other, tired people each hope the duty will pass them by. At-Tabari's own comment on the word follows the first: they were disputing over which of them had the greater right to her and the better claim.",
+            "bn": "তাবারী এ ক্রম মেনে নেন না। ৩:৩৭ আয়াতের ব্যাখ্যায় তিনি বলেন, তাফসীরকারদের কথা পরস্পরকে জোর দেয় প্রথম বর্ণনাটির পক্ষে। যাকারিয়া (আঃ) দায়িত্ব নেওয়ার আগেই লটারি হয়েছিল, আর জিতেছিলেন বলেই তিনি দায়িত্ব পান। আয়াতের শেষ শব্দ 'ইয়াখতাসিমূন', অর্থাৎ তারা বিতর্ক করছিল, দুই বর্ণনায় দুই রকম রং পায়; তুলনাটি আমাদের। একটিতে প্রতিদ্বন্দ্বীরা প্রত্যেকেই মারইয়ামকে চান। অন্যটিতে ক্লান্ত মানুষেরা প্রত্যেকে আশা করেন, দায়িত্বটা যেন তাঁর ঘাড়ে না পড়ে। শব্দটির ব্যাখ্যায় তাবারীর নিজের কথা প্রথমটির সঙ্গেই মেলে: তাদের বিতর্ক ছিল, মারইয়ামের ব্যাপারে কার হক বেশি, কার দাবি জোরালো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Absence Stated Twice",
+          "bn": "দুবার বলা এক অনুপস্থিতি"
+        },
+        "p": [
+          {
+            "en": "Wa ma kunta ladayhim, you were not with them, comes twice in one verse. In the second, at-Tabari hears both an address to the Prophet ﷺ and a rebuke to those of the two Books who denied him: how can they doubt you, when you tell them this and were not there, had not read the books, and had not sat with their people to hear it? As-Sa'di draws the same conclusion, that he is truthful and truly the Messenger of Allah, and points to 28:44. The reflections on 3:58, 11:49 and 12:102 follow the argument through other stories.",
+            "bn": "ওয়া মা কুনতা লাদাইহিম, তুমি তাদের কাছে ছিলে না, এক আয়াতেই কথাটা এসেছে দুবার। তাবারীর মতে দ্বিতীয়টিতে নবী ﷺ-কে সম্বোধনও আছে, আবার দুই কিতাবের অনুসারীদের মধ্যে যারা তাঁকে অস্বীকার করেছিল তাদের প্রতি তিরস্কারও আছে। তারা তোমাকে সন্দেহ করে কীভাবে? তুমি তাদের এসব খবর দিচ্ছ, অথচ তুমি সেখানে ছিলে না, কিতাবও পড়োনি, কিতাবওয়ালাদের সঙ্গে বসেও শোনোনি। সা'দীও একই সিদ্ধান্তে পৌঁছান: তিনি সত্যবাদী, সত্যিই আল্লাহর রাসূল। সা'দী এর সঙ্গে ২৮:৪৪ আয়াতের দিকেও ইঙ্গিত করেন। অন্য কাহিনিতে এ যুক্তি কীভাবে এগোয়, তা আছে ৩:৫৮, ১১:৪৯ ও ১২:১০২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir puts it gently: Allah let you know of it as if you had been present and had seen what they did. The rebuke at-Tabari describes belongs to an argument of that time, with people who knew he had no ordinary way to these reports and still denied him. The verse describes what it describes and licenses nothing against any living person or community. Nor does it blame the men with the pens. It records that they disputed and passes no verdict on them, and the Prophet ﷺ is told their story as news from his Lord.",
+            "bn": "ইবন কাসীর কথাটা বলেন কোমলভাবে: আল্লাহ তোমাকে এ ঘটনা এমনভাবে জানিয়েছেন যেন তুমি উপস্থিত ছিলে, তাদের কাজ নিজে দেখেছ। তাবারী যে তিরস্কারের কথা বলেন, তা সে সময়ের এক বিতর্কের অংশ। সেখানে ছিল এমন লোক, যারা জানত সাধারণ কোনো পথে এসব খবর তাঁর কাছে পৌঁছানোর কথা নয়, তবু তাঁকে অস্বীকার করেছিল। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। যাঁরা কলম ফেলেছিলেন, আয়াত তাঁদেরও দোষ দেয় না। তাঁরা বিতর্ক করেছিলেন, এটুকু জানিয়েই থামে, কোনো রায় দেয় না। আর নবী ﷺ-কে সে কাহিনি শোনানো হয় তাঁর রবের পাঠানো সংবাদ হিসেবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Jurists Said of Lots",
+          "bn": "লটারি নিয়ে ফকীহদের কথা"
+        },
+        "p": [
+          {
+            "en": "Some scholars of his own circle, al-Qurtubi writes, took this verse as evidence for drawing lots. He says most jurists count it a sunnah between people whose claims are equal, so that hearts are at ease and no suspicion falls on whoever divides. He reports that Abu Hanifa and his companions rejected acting on it, and also that Ibn al-Mundhir relates from Abu Hanifa that he allowed it, leaving analogy for the reports and the Sunnah. Abu 'Ubayd, he adds, counted three prophets who used lots: Yunus, Zakariyya (AS) and our Prophet Muhammad ﷺ.",
+            "bn": "কুরতুবী লেখেন, তাঁর নিজের ধারার কোনো কোনো আলেম এ আয়াতকে লটারির পক্ষে দলীল ধরেছেন। তাঁর ভাষ্যে, বেশির ভাগ ফকীহের মতে সমান দাবিদারদের মধ্যে লটারি করা সুন্নাহ। এতে মন শান্ত থাকে, আর যিনি ভাগ করেন তাঁর ওপর সন্দেহ আসে না। তিনি জানান, আবু হানীফা ও তাঁর সঙ্গীরা এর ওপর আমল করা মানেননি। আবার এটাও জানান, ইবনুল মুনযিরের বর্ণনায় আবু হানীফা একে জায়েয বলেছেন, আর এ ক্ষেত্রে কিয়াস ছেড়ে হাদীস ও সুন্নাহ ধরেছেন। আবু উবাইদের হিসাবে তিনজন নবী লটারি করেছেন: ইউনুস ও যাকারিয়া (আঃ), আর আমাদের নবী মুহাম্মাদ ﷺ।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, giving the rule of the Hanafi jurists, says lots cannot decide a right the law has already fixed, such as who a child's father is, but may allot portions among people whose rights are equal. Al-Qurtubi also finds in the verse that a maternal aunt has a stronger claim to raise a child than other relatives, the grandmother excepted, and he cites the case of Hamza's daughter, which the reflection on 33:5 tells. These are the commentators' discussions, reported here without a ruling and not as guidance for any family's case. A real dispute belongs with a qualified scholar.",
+            "bn": "মাআরিফুল কুরআন হানাফী ফকীহদের নিয়মটি জানায়। শরীয়ত যে হক আগেই ঠিক করে দিয়েছে, যেমন কোনো শিশুর বাবা কে, তা লটারিতে মীমাংসা করা যায় না। তবে যাদের হক সমান, তাদের মধ্যে কে কোন অংশ পাবে তা লটারিতে ঠিক করা চলে। কুরতুবী আয়াত থেকে আরও একটি কথা বের করেন: শিশু লালন-পালনে নানি-দাদি ছাড়া অন্য আত্মীয়দের চেয়ে খালার হক বেশি। এর সঙ্গে তিনি আনেন হামযার মেয়ের ঘটনা, যা বলা আছে ৩৩:৫ আয়াতের আলোচনায়। এগুলো তাফসীরকারদের আলোচনা, এখানে শুধু জানানো হলো। কোনো রায় দেওয়া হলো না, কোনো পরিবারের জন্য পরামর্শও নয়। বাস্তব কোনো বিরোধ নিয়ে যেতে হবে যোগ্য আলেমের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Duty Worth Competing For",
+          "bn": "যে দায়িত্ব নিয়ে পাল্লা চলে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi notes that al-Bukhari has a chapter on drawing lots in difficult matters, with this verse's words, when they cast their pens, in its title. None of the narrations al-Qurtubi lists from it tells Maryam's story, and none is an occasion for this verse. One of them, though, speaks of the same eagerness that the commentators saw in the men with the pens: people who would draw lots for the chance to do something good.",
+            "bn": "কুরতুবী জানান, কঠিন ব্যাপারে লটারি করা নিয়ে বুখারীর একটি অধ্যায় আছে, আর তার শিরোনামে আছে এ আয়াতের কথা: যখন তারা কলম ফেলছিল। সেখান থেকে কুরতুবী যেসব হাদীসের নাম করেন, তার কোনোটিতে মারইয়ামের কাহিনি নেই, কোনোটি এ আয়াত নাযিলের উপলক্ষও নয়। তবে একটি হাদীসে সেই একই আগ্রহের কথা আছে, যা তাফসীরকারেরা কলম হাতে মানুষগুলোর মধ্যে দেখেছেন: ভালো একটি কাজের সুযোগ পেতে মানুষ লটারি পর্যন্ত করবে।"
+          },
+          {
+            "en": "In Sahih al-Bukhari (2689), Abu Hurayra (RA) reports that Allah's Messenger ﷺ said: \"If the people knew what is the reward of making the call (for the prayer) and (of being in) the first row (in the prayer), and if they found no other way to get this privilege except by casting lots, they would certainly cast lots for it. If they knew the reward of the noon prayer, they would race for it, and if they knew the reward of the morning (i.e. Fajr) and `Isha prayers, they would present themselves for the prayer even if they had to crawl to reach there.\"",
+            "bn": "সহীহ বুখারীতে (২৬৮৯) আবু হুরাইরা (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"মানুষ যদি জানত আযান দেওয়া ও প্রথম কাতারে কী সওয়াব আছে, আর লটারি করা ছাড়া তা পাওয়ার আর কোনো উপায় না পেত, তবে তারা অবশ্যই এর জন্য লটারি করত। তারা যদি জানত যোহরের সালাতে কী সওয়াব আছে, তবে তার জন্য পাল্লা দিয়ে ছুটত। আর যদি জানত ফজর ও ইশার সালাতে কী সওয়াব আছে, তবে হামাগুড়ি দিয়ে হলেও তাতে হাজির হতো।\""
+          },
+          {
+            "en": "That is the lesson this reflection takes, and it is ours, not a commentator's. Most of what people quarrel over is a share of something: money, credit, the last word. Here, in most of the accounts, men quarrelled over a duty. When an ageing parent, an orphaned relative or a sick neighbour needs someone, a family can argue about who is free of it or about who may have it. And when the story is retold later, the verse's other half, which the reflection on 12:102 takes up, still applies: say what you know, and say how you know it.",
+            "bn": "এ আলোচনা শিক্ষা নেয় এখান থেকেই। কথাটা আমাদের, কোনো তাফসীরকারের নয়। মানুষের বেশির ভাগ ঝগড়া কিছু একটা পাওয়া নিয়ে: টাকা, কৃতিত্ব, শেষ কথাটা বলার সুযোগ। আর এখানে, বেশির ভাগ বর্ণনায়, কিছু মানুষ বিতর্ক করেছেন একটি দায়িত্ব নিয়ে। বৃদ্ধ বাবা-মা, এতিম কোনো আত্মীয় বা অসুস্থ প্রতিবেশীর যখন কাউকে দরকার হয়, পরিবার তর্ক করতে পারে কে দায় এড়াবে তা নিয়ে, আবার কে সুযোগটা পাবে তা নিয়েও। পরে সে গল্প বলার সময় আয়াতের বাকি অর্ধেকটাও মনে রাখা চাই, যা নিয়ে কথা আছে ১২:১০২ আয়াতের আলোচনায়: যা জানেন তা বলুন, আর কীভাবে জানেন সেটাও বলুন।"
+          }
+        ]
+      }
+    ]
+  },
   "3:45": {
     "sections": [
       {
