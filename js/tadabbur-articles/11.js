@@ -4283,6 +4283,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:41": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Word at the Gangway",
+          "bn": "নৌকায় পা রাখার মুহূর্তে"
+        },
+        "p": [
+          {
+            "en": "The previous verse ended with a command to load and a company that was only a few (11:40). The next will show the ship already running through waves like mountains (11:42). Between the loading and the sailing stands one sentence of eleven Arabic words: and he said, Embark in it; in the name of Allah is its course and its anchorage; my Lord is Forgiving, Merciful. Nothing moves in the verse. It is the pause in which people are told what they are about to trust.",
+            "bn": "আগের আয়াত শেষ হয়েছিল বোঝাই করার হুকুমে, আর জানা গিয়েছিল সঙ্গী মাত্র অল্প কয়েকজন (১১:৪০)। পরের আয়াতে দেখা যাবে, পাহাড়ের মতো ঢেউ কেটে নৌকা চলছে (১১:৪২)। বোঝাই আর যাত্রার মাঝখানে এই একটি বাক্য, আরবিতে ১১ শব্দের: তিনি বললেন, এতে ওঠো; আল্লাহর নামেই এর চলা ও এর থামা; আমার রব ক্ষমাশীল, দয়ালু। এ আয়াতে কিছুই নড়ে না। মানুষগুলো কিসের উপর ভরসা করতে যাচ্ছে, থেমে সেটুকুই আগে জানিয়ে দেওয়া হচ্ছে।"
+          },
+          {
+            "en": "At-Tabari notices that something has been left unsaid. The command in 11:40 was to load the pairs, the family and the believers; this verse opens with Nuh (AS) already speaking to them. In between, he says, the listener is meant to supply the missing step: so Nuh loaded them in it, and said to them, Embark. The words he spoke make the loading obvious, and so the loading is not told. The Qur'an skips the labour and keeps the sentence.",
+            "bn": "তাবারী খেয়াল করেন, এখানে একটা কথা বলা হয়নি। ১১:৪০ আয়াতে হুকুম ছিল জোড়াগুলো, পরিবার আর ঈমানদারদের তুলে নেওয়ার। অথচ এ আয়াত শুরুই হচ্ছে নূহ (আঃ)-এর কথা দিয়ে। তাবারীর মতে মাঝের ধাপটা শ্রোতা নিজেই বুঝে নেবে: নূহ তাদের তুলে নিলেন, আর তাদের বললেন, ওঠো। তাঁর মুখের কথা থেকেই বোঝা যায় যে তোলার কাজটা হয়ে গেছে, তাই আলাদা করে বলার দরকার পড়েনি। কুরআন খাটুনির বিবরণ বাদ দিয়ে বাক্যটা রেখে দিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Voice Says Embark",
+          "bn": "ওঠো, কথাটি কার মুখের"
+        },
+        "p": [
+          {
+            "en": "The verb is simply qala, he said, with no name beside it. At-Tabari, al-Baghawi, Ibn Kathir, as-Sa'di and the Muyassar all take the speaker to be Nuh (AS), addressing those he had been ordered to carry. Al-Qurtubi leaves the question wider. The order to board, he writes, may be from Allah Most High, and it may be from Nuh to his people. He sets the two possibilities side by side and does not say which he prefers.",
+            "bn": "ক্রিয়াটি শুধু কালা, তিনি বললেন; পাশে কোনো নাম নেই। তাবারী, বাগাভী, ইবন কাসীর, সা'দী ও মুয়াসসার সবাই ধরেছেন বক্তা নূহ (আঃ), আর শ্রোতা তারাই, যাদের তুলে নেওয়ার হুকুম তিনি পেয়েছিলেন। কুরতুবী প্রশ্নটা খোলা রাখেন। তাঁর কথায়, ওঠার এ হুকুম আল্লাহ তাআলার পক্ষ থেকে হতে পারে, আবার নূহের পক্ষ থেকে তাঁর লোকদের প্রতিও হতে পারে। দুটি সম্ভাবনাই তিনি পাশাপাশি রাখেন, কোনটি তাঁর পছন্দ তা বলেন না।"
+          },
+          {
+            "en": "On the first reading the words are a prophet's, and the close of the verse sounds like one man's witness: inna rabbi, truly my Lord. He does not say your Lord, or the Lord of the ship. He tells them what he himself knows of the One he has served. If the order to board came from Allah, as al-Qurtubi allows, then the prophet and his company step on at their Lord's own word. Either way, nobody boards on a private guess that the vessel will hold.",
+            "bn": "প্রথম মতে কথাগুলো একজন নবীর। তখন আয়াতের শেষটুকু শোনায় একজন মানুষের নিজের সাক্ষ্যের মতো: ইন্না রাব্বী, নিশ্চয়ই আমার রব। তিনি বলেন না তোমাদের রব, বলেন না এই নৌকার রব। যাঁর ইবাদতে জীবন কেটেছে তাঁকে তিনি যেমন জানেন, সঙ্গীদের সেটাই জানান। আর কুরতুবীর বলা অন্য সম্ভাবনাটি নিলে, ওঠার হুকুম এসেছে আল্লাহর কাছ থেকে; নবী ও তাঁর সঙ্গীরা তখন পা রাখছেন রবের কথাতেই। যেভাবেই ধরা হোক, নৌকা টিকবে এমন আন্দাজের উপর ভরসা করে কেউ উঠছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Inside the Hull, Not on Top",
+          "bn": "পিঠে নয়, পেটের ভেতরে"
+        },
+        "p": [
+          {
+            "en": "Irkabu fiha: embark in it. Al-Qurtubi defines rukub as rising onto the back of a thing, and adds that Arabs even say debt has ridden a man. So why does the verse say in it, when one rides on things? He records two answers. Something may be left out, so that the sense is: ride the water, in the ship. Or the meaning is simply ride it, and the preposition is there for emphasis, as he finds in the king's words about interpreting a dream (12:43).",
+            "bn": "ইরকাবূ ফীহা: এর ভেতরে ওঠো। কুরতুবী রুকূব শব্দের অর্থ দেন কোনো কিছুর পিঠের উপর চড়া। আরবরা এমনকি বলে, ঋণ লোকটার ঘাড়ে চড়ে বসেছে। মানুষ তো চড়ে কিছুর উপরে, তাহলে আয়াতে এর ভেতরে বলা হলো কেন? তিনি দুটি জবাব আনেন। হয়তো একটা শব্দ উহ্য আছে, পুরো কথাটা হবে: নৌকার ভেতরে থেকে পানির উপর চড়ো। অথবা অর্থ শুধুই এতে চড়ো, আর ফী এসেছে জোর দিতে; স্বপ্নের ব্যাখ্যা নিয়ে বাদশাহর কথায় (১২:৪৩) তিনি তেমন নমুনা পান।"
+          },
+          {
+            "en": "He then says what the small word gives us: they were ordered to be in the belly of the ship and not on its back. The remark changes the picture. A rider on a horse sits above it and holds the reins. These people go down inside, with walls around them and waves they will hear more than they see. The place of safety in this verse is enclosed, and a person enters it by obeying.",
+            "bn": "এরপর তিনি বলেন, ছোট্ট ফী শব্দটি থেকে আমরা কী পাই: তাদের হুকুম ছিল নৌকার পেটের ভেতরে থাকার, পিঠের উপরে নয়। এই এক কথাতেই ছবিটা বদলে যায়। ঘোড়সওয়ার বসে ঘোড়ার উপরে, লাগাম থাকে তার হাতে। আর এই মানুষগুলো নামছে ভেতরে, চারপাশে দেয়াল, ঢেউ যত না চোখে দেখবে তার চেয়ে বেশি কানে শুনবে। এ আয়াতে নিরাপদ জায়গাটি চারদিক থেকে ঘেরা, আর সেখানে ঢুকতে হয় হুকুম মেনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Majraha, Heard Two Ways",
+          "bn": "মাজরাহা, দুই পাঠে"
+        },
+        "p": [
+          {
+            "en": "The first of the two nouns is recited in two well-known ways. Al-Qurtubi gives mujraha, with a damma on the mim, to the readers of Makkah and Madinah and of Basra, apart from a few. Al-Baghawi names Hamza, al-Kisa'i and Hafs for majraha, with a fatha, and leaves the damma to the rest. On the second noun, mursaha, these two groups agree. Anyone who recites from a Hafs copy today is reading the fatha, and Ma'arif al-Qur'an adds that its ra is inclined towards the sound of ray.",
+            "bn": "দুটি বিশেষ্যের প্রথমটি দুইভাবে পড়া হয়, আর দুটিই সুপরিচিত। মীমে পেশ দিয়ে মুজরাহা পড়েন মক্কা-মদীনা ও বসরার কারীগণ, অল্প কয়েকজন বাদে; জানাচ্ছেন কুরতুবী। যবর দিয়ে মাজরাহা পড়ার ক্ষেত্রে বাগাভী নাম নেন হামযা, কিসাঈ ও হাফসের, বাকিদের জন্য রাখেন পেশ। দ্বিতীয় শব্দ মুরসাহা নিয়ে এই দুই দলে মতভেদ নেই। হাফসের রেওয়ায়াতের মুসহাফ দেখে আজ যিনি পড়েন, তিনি যবরই পড়েন। মাআরিফুল কুরআন যোগ করে, এখানে রা-এর উচ্চারণ রে-র দিকে ঝুঁকে যায়।"
+          },
+          {
+            "en": "The vowel moves the meaning slightly. Al-Baghawi explains that majra comes from the ship's own running, so the phrase says: in the name of Allah is its running. Mujra comes from ajra, to make something run, so it says: in the name of Allah is the making of it run. With the fatha the ship sails; with the damma it is sailed. Both nouns, he says, are verbal nouns, and he compares the blessed landing that Nuh (AS) is taught to ask for in 23:29.",
+            "bn": "স্বরচিহ্ন বদলালে অর্থও একটু সরে। বাগাভী বোঝান, মাজরা এসেছে নৌকার নিজের চলা থেকে, তাই কথাটা দাঁড়ায়: আল্লাহর নামে এর চলা। মুজরা এসেছে আজরা থেকে, মানে কোনো কিছুকে চালানো; তখন কথাটা হয়: আল্লাহর নামে একে চালানো। এক পাঠে নৌকা চলে, অন্য পাঠে নৌকাকে চালানো হয়। তাঁর মতে দুটিই ক্রিয়ামূল। তুলনা হিসেবে তিনি আনেন ২৩:২৯ আয়াতের সেই বরকতময় অবতরণ, যা চাইতে নূহ (আঃ)-কে শেখানো হয়েছিল।"
+          },
+          {
+            "en": "At-Tabari reports both readings and chooses the fatha, and his reason is the verse that follows. 11:42 says wa hiya tajri bihim, and it was running with them, not that it was being run with them; since the readers agree on that verb, he takes it as clear proof for majraha here. For the damma on mursaha he relies on the agreement of the readers. This is his preference, given after explaining both in full; the damma remains the reading of the rest whom al-Baghawi mentions.",
+            "bn": "তাবারী দুই পাঠই উল্লেখ করেন, তারপর বেছে নেন যবর। যুক্তিটা পান পরের আয়াতে। ১১:৪২ আয়াতে আছে ওয়া হিয়া তাজরী বিহিম, নৌকা তাদের নিয়ে চলছিল; চালানো হচ্ছিল, এ কথা সেখানে নেই। ওই ক্রিয়ার পাঠে কারীগণ একমত, তাই একে তিনি এখানে মাজরাহা পড়ার স্পষ্ট দলিল ধরেন। মুরসাহার পেশের বেলায় তাঁর ভরসা কারীদের ঐকমত্য। দুই পাঠ পুরোপুরি ব্যাখ্যা করার পর এ তাঁর অগ্রাধিকার। বাগাভী যে বাকি কারীদের কথা বলেছেন, পেশের পাঠ তাঁদেরই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Name for Both Ends",
+          "bn": "শুরুতেও তাঁর নাম, শেষেও"
+        },
+        "p": [
+          {
+            "en": "How do the words join together? At-Tabari offers two constructions, whichever vowel is read. In the first the whole is one statement: its running and its anchoring are by the name of Allah. In the second, bismillah is complete on its own, like the word of a person who says in the name of Allah when starting a task, and the two nouns tell the time: when it runs and when it anchors. The first describes the ship. The second gives the passengers something to say.",
+            "bn": "শব্দগুলো জোড়া লাগে কীভাবে? যে স্বরেই পড়া হোক, তাবারী দুটি গঠন দেখান। প্রথমটিতে পুরোটা মিলে এক বিবৃতি: এর চলা আর এর নোঙর ফেলা আল্লাহর নামেই। দ্বিতীয়টিতে বিসমিল্লাহ নিজেই পূর্ণ কথা, কাজ শুরু করার সময় মানুষ যেমন বিসমিল্লাহ বলে। বিশেষ্য দুটি তখন জানায় সময়: যখন চলবে, যখন থামবে। প্রথম গঠন নৌকার অবস্থা জানায়। দ্বিতীয়টি যাত্রীদের মুখে তুলে দেয় একটা বলার কথা।"
+          },
+          {
+            "en": "The early voices lean to the second. At-Tabari relays from Mujahid: in the name of Allah when they board, and when they run, and when they anchor. From ad-Dahhak comes a fuller picture, which al-Baghawi and al-Qurtubi also carry: when Nuh (AS) wanted the ship to run he said bismillah and it ran, and when he wanted it to anchor he said bismillah and it anchored. That is an early commentator's report, not a saying of the Prophet ﷺ.",
+            "bn": "প্রথম যুগের মুফাসসিরদের কথা দ্বিতীয় গঠনের দিকে ঝোঁকে। মুজাহিদ থেকে তাবারী বর্ণনা করেন: আল্লাহর নামে, যখন তারা উঠবে, যখন চলবে, আর যখন নোঙর ফেলবে। দাহহাকের কথায় ছবিটা আরও ভরাট, বাগাভী ও কুরতুবীও তা এনেছেন: নূহ (আঃ) নৌকা চালাতে চাইলে বিসমিল্লাহ বলতেন, নৌকা চলত; থামাতে চাইলে বিসমিল্লাহ বলতেন, নৌকা থামত। মনে রাখা দরকার, এটি প্রথম যুগের এক মুফাসসিরের বর্ণনা, নবী ﷺ-এর হাদীস নয়।"
+          },
+          {
+            "en": "Mursaha carries weight elsewhere too. The same form occurs three times in the Qur'an, and the other two are one question about the Last Hour: when is its arrival, ayyana mursaha (7:187 and 79:42). There the answer is that its knowledge is with Allah alone. At-Tabari glosses the word here as the ship's halting, from Allah having halted and anchored it. People usually ask for His name at the start. This verse places it at the stop as well, where nobody aboard could have named the day or the shore.",
+            "bn": "মুরসাহা শব্দটির ভার অন্যখানেও টের পাওয়া যায়। কুরআনে এই রূপটি এসেছে তিনবার। বাকি দুটি জায়গায় কিয়ামত নিয়ে একই প্রশ্ন: আইয়ানা মুরসাহা, কখন তা এসে থামবে (৭:১৮৭ ও ৭৯:৪২)। সেখানে জবাব হলো, তার জ্ঞান একমাত্র আল্লাহর কাছে। আর এখানে তাবারী শব্দটির অর্থ করেন নৌকার থামা, আল্লাহ যাকে থামিয়েছেন ও নোঙর ফেলিয়েছেন। মানুষ সাধারণত শুরুতেই আল্লাহর নাম নেয়। এ আয়াত সেই নাম থামার জায়গাতেও রাখে, অথচ কোন দিন কোন কূলে থামা হবে, নৌকার কেউ তা বলতে পারত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Planks Could Not Do",
+          "bn": "কাঠের তক্তার সাধ্য যেটুকু"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di keeps the explanation to a few words: it runs upon the name of Allah and anchors upon the name of Allah, and it runs by His subjecting it and by His command. Ibn Kathir says that in Allah's name is its running over the face of the water, and in His name is the end of its voyage. Nuh (AS) had built this ship himself, under instruction (11:37). On the day it was needed, he gave the builder no mention at all.",
+            "bn": "সা'দী ব্যাখ্যা সারেন অল্প কথায়: নৌকা চলে আল্লাহর নামে, থামে আল্লাহর নামে; চলে তিনি তাকে বশ করে দিয়েছেন বলে, তাঁরই হুকুমে। ইবন কাসীর বলেন, পানির বুকে এর চলা হবে আল্লাহর নামে, যাত্রার শেষও হবে তাঁর নামে। এই নৌকা নূহ (আঃ) নিজের হাতে গড়েছিলেন, আল্লাহর শেখানো মতো (১১:৩৭)। কিন্তু যেদিন সত্যিই এর দরকার পড়ল, সেদিন তিনি কারিগরের কথা একবারও তুললেন না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an brings this to engines and aircraft. People, it says, did not create the iron and wood a vehicle is made of, nor the fuel that moves it, nor the intelligence that designed it; and inventors can be so taken with their work that they lose sight of this. So every conveyance moves and stops by the power of Allah. A believer and a disbeliever both ride, it concludes, but for the believer the ride does more than shorten the distance: it introduces him to something higher.",
+            "bn": "মাআরিফুল কুরআন কথাটাকে নিয়ে আসে ইঞ্জিন আর উড়োজাহাজের যুগে। যে লোহা-কাঠে বাহন তৈরি, মানুষ তা সৃষ্টি করেনি। যে জ্বালানিতে তা চলে তা-ও না, যে বুদ্ধি দিয়ে নকশা হলো তা-ও না। অথচ উদ্ভাবক নিজের কাজে এমন মুগ্ধ হয়ে যায় যে এ কথাটা আর চোখে পড়ে না। তাই প্রতিটি বাহন চলে ও থামে আল্লাহর কুদরতে। শেষে বলা হয়, মুমিন ও কাফির দুজনেই বাহনে চড়ে। তবে মুমিনের বেলায় সফর শুধু পথ কমায় না, তাকে আরও উঁচু কিছুর সঙ্গে পরিচয় করিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgiveness Named in a Flood",
+          "bn": "বন্যার মুখে ক্ষমার কথা"
+        },
+        "p": [
+          {
+            "en": "Why end on Forgiving, Merciful at such an hour? At-Tabari answers from the side of those who turn back: my Lord covers the sins of whoever repents and returns to Him, and is merciful to them, so that He does not punish them after repentance. The Muyassar says almost the same. Al-Qurtubi applies the two names to the people of the ship. As-Sa'di hears the passengers' own gratitude: He forgave us, had mercy on us, and saved us from the wrongdoing people.",
+            "bn": "এমন সময়ে আয়াত ক্ষমাশীল, দয়ালু বলে শেষ হলো কেন? তাবারী জবাব দেন তওবাকারীদের দিক থেকে: যে তওবা করে তাঁর দিকে ফেরে, আমার রব তার গুনাহ ঢেকে দেন; আর তাদের প্রতি তিনি দয়ালু, তওবার পর আর শাস্তি দেন না। মুয়াসসারের কথাও প্রায় একই। কুরতুবী নাম দুটিকে নৌকার আরোহীদের সঙ্গে জুড়ে দেন। সা'দী এখানে শোনেন যাত্রীদের শোকর: তিনি আমাদের মাফ করেছেন, দয়া করেছেন, যালিম সম্প্রদায় থেকে বাঁচিয়েছেন।"
+          },
+          {
+            "en": "Ibn Kathir looks at the other side of the water. These names fit, he writes, where the punishment of the disbelievers by drowning is being mentioned, and he cites other verses that join the two: your Lord is swift in penalty, and He is Forgiving, Merciful (7:167); your Lord is full of forgiveness for people despite their wrongdoing, and severe in penalty (13:6). These answers do not conflict. Mercy is heard by those inside while justice falls outside.",
+            "bn": "ইবন কাসীর তাকান পানির অন্য পাশে। তাঁর কথা, কাফিরদের ডুবিয়ে শাস্তি দেওয়ার প্রসঙ্গে এই দুই নাম মানানসই। যেসব আয়াতে শাস্তি আর রহমত পাশাপাশি এসেছে, তার নমুনাও তিনি দেন: তোমার রব দ্রুত শাস্তি দেন, আবার তিনি ক্ষমাশীল, দয়ালু (৭:১৬৭); মানুষের যুলুম সত্ত্বেও তোমার রব তাদের প্রতি ক্ষমাশীল, আবার তাঁর শাস্তিও কঠোর (১৩:৬)। এই জবাবগুলোর মধ্যে কোনো বিরোধ নেই। বাইরে যখন ইনসাফ নেমে আসছে, ভেতরের মানুষগুলো তখন শুনছে রহমতের কথা।"
+          },
+          {
+            "en": "One thing needs saying plainly. The verse belongs to one people, long gone, whom the Qur'an itself describes, and it licenses nothing against any living person or community. No one today may count himself among the saved and point at a neighbour as the drowned, or read a modern flood as a sentence on its victims. The words Nuh (AS) spoke on boarding carry no boast over those outside. They ask nothing of the passengers except trust, and tell them only about their Lord.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এ আয়াত বহু আগে বিলীন হয়ে যাওয়া এক জাতির, যাদের কথা কুরআন নিজেই জানিয়েছে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। নিজেকে নাজাত পাওয়াদের দলে ধরে প্রতিবেশীকে ডুবন্ত বলে আঙুল তোলা যাবে না, এখনকার কোনো বন্যাকে দুর্গত মানুষের উপর রায় বলেও পড়া যাবে না। ওঠার সময় নূহ (আঃ) যা বলেছিলেন, তাতে বাইরের মানুষদের নিয়ে কোনো বড়াই নেই। যাত্রীদের কাছে তিনি চান শুধু ভরসা, আর জানান কেবল তাদের রবের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bismillah Before Every Beginning",
+          "bn": "সব শুরুর আগে বিসমিল্লাহ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi finds in this verse evidence for saying the basmala at the start of every act. Ibn Kathir calls it recommended when beginning things, on boarding a ship and on mounting an animal, and joins to it the riders' words in 43:12 to 43:14; the reflection on 43:13 gives the narration about 'Ali (RA) in the stirrup. Both also relay a report raised to the Prophet ﷺ about words for safety at sea, from different Companions. Neither states a grading for it, so its wording is not repeated here.",
+            "bn": "কুরতুবী এ আয়াতে দলিল পান যে প্রতিটি কাজের শুরুতে বিসমিল্লাহ বলতে হয়। ইবন কাসীর বলেন, কাজের শুরুতে, নৌকায় ওঠার সময়, বাহনে চড়ার সময় বিসমিল্লাহ বলা মুস্তাহাব। এর সঙ্গে তিনি আনেন ৪৩:১২ থেকে ৪৩:১৪ আয়াতে আরোহীদের শেখানো কথা; রেকাবে পা রেখে আলী (রাঃ) যা বলেছিলেন, সে বর্ণনা আছে ৪৩:১৩ আয়াতের আলোচনায়। সমুদ্রে নিরাপত্তার কিছু কথা নিয়ে নবী ﷺ-এর নামে একটি বর্ণনাও দুজনে এনেছেন, ভিন্ন ভিন্ন সাহাবী থেকে। কেউই তার মান বলেননি, তাই কথাগুলো এখানে তোলা হলো না।"
+          },
+          {
+            "en": "A narration about a humbler moment has the same shape, a start and an end under one name. It is about food, and none of these commentators attaches it to this verse. In Jami' at-Tirmidhi (1858), 'Aishah (RA) reports that the Messenger of Allah ﷺ said: \"When one of you eats food, then let him say: 'Bismillah.' If he forgets in the beginning, then let him say: 'Bismillah Fi Awwalihi Wa Akhirih' (In the Name of Allah in its beginning and its end.)\" At-Tirmidhi closes the entry with the grading hasan sahih.",
+            "bn": "আরও সাধারণ এক মুহূর্ত নিয়ে একটি বর্ণনায় একই গড়ন মেলে: এক নামের নিচে শুরু আর শেষ। বর্ণনাটি খাবার নিয়ে, আর এই মুফাসসিরদের কেউ একে এ আয়াতের সঙ্গে জোড়েননি। জামে তিরমিযীতে (১৮৫৮) আয়েশা (রাঃ) জানান, রাসূলুল্লাহ ﷺ বলেছেন: \"তোমাদের কেউ যখন খাবার খায়, সে যেন বলে: বিসমিল্লাহ। শুরুতে বলতে ভুলে গেলে সে যেন বলে: বিসমিল্লাহি ফী আওয়ালিহি ওয়া আখিরিহি (আল্লাহর নামে, এর শুরুতে ও এর শেষে)।\" (আমাদের অনুবাদ) বর্ণনার শেষে তিরমিযী এর মান দেন হাসান সহীহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stepping Aboard Your Own Day",
+          "bn": "নিজের দিনটিতে পা রাখা"
+        },
+        "p": [
+          {
+            "en": "Most of what we step into is less dramatic than a flood: a bus, a marriage, a course of treatment, the first morning of a job. The verse suggests a way of entering. Do the building you were told to do, as carefully as Nuh (AS) did. Then, at the door, take your hand off the credit. Say His name over the moving, and say it over the stopping too, because the ending you picture may not be the one He has chosen for you.",
+            "bn": "আমরা রোজ যেসবে পা রাখি, তার বেশির ভাগই বন্যার মতো নাটকীয় নয়: একটা বাস, একটা বিয়ে, লম্বা কোনো চিকিৎসা, চাকরির প্রথম সকাল। কীভাবে পা রাখতে হয়, আয়াতটি তা দেখিয়ে দেয়। যা গড়তে বলা হয়েছে, নূহ (আঃ)-এর মতো যত্ন করে গড়ুন। তারপর দরজায় এসে কৃতিত্বটা ছেড়ে দিন। চলার উপর আল্লাহর নাম নিন, থামার উপরও নিন। কারণ আপনি যে শেষটা ভেবে রেখেছেন, তিনি হয়তো আপনার জন্য অন্য কোনো শেষ বেছে রেখেছেন।"
+          },
+          {
+            "en": "And take the last words with you. A frightened mind counts the waves; this verse gives it two names to count instead. Before the next thing you board, try saying the verse slowly, in Arabic if you can, and stop at inna rabbi. Who is He to you, when you call Him my Lord? If you are leading others into something hard, a family, a class, a team, what will they hear from you at the gangway: your plans, or His mercy?",
+            "bn": "শেষ কথাটুকুও সঙ্গে নিয়ে যান। ভয় পাওয়া মন ঢেউ গোনে; এ আয়াত তাকে গোনার জন্য দেয় দুটি নাম। এর পর যা-তেই পা রাখবেন, তার আগে আয়াতটি ধীরে ধীরে পড়ে দেখুন, পারলে আরবিতে, আর ইন্না রাব্বী-তে এসে একটু থামুন। যখন বলেন আমার রব, তখন তিনি আপনার কাছে কে? আর যদি পরিবার, ক্লাস বা কোনো দলকে নিয়ে কঠিন কিছুতে নামেন, পা রাখার আগে তারা আপনার মুখে কী শুনবে: আপনার পরিকল্পনা, নাকি তাঁর রহমতের কথা?"
+          }
+        ]
+      }
+    ]
+  },
   "11:42": {
     "sections": [
       {

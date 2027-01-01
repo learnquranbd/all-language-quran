@@ -73383,6 +73383,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not judge a deed by how good someone makes it look; ask what Allah says about it, and guard the children and dependants who would pay for your mistake.",
     "lessonBn": "কেউ একটা কাজকে কত সুন্দর করে দেখাল, তা দিয়ে কাজটা বিচার করবেন না। দেখুন আল্লাহ সে বিষয়ে কী বলেছেন, আর আপনার ভুলের দাম যাদের দিতে হবে, সেই সন্তান ও নির্ভরশীলদের আগলে রাখুন।"
+  },
+  "11:41": {
+    "reflectionEn": "The water is already rising. The people who laughed are still outside, and a ship that has never been tested stands waiting. At this moment Nuh (AS) does not talk about the timber, the labour behind it or his own skill. He says: come aboard; in the name of Allah is its course and its anchorage. The moving is Allah's, and so is the stopping. Then, with a flood closing in, the last thing he names is not anger. My Lord is Forgiving, Merciful. Those who stepped on were being carried by mercy, not by planks. I board something every day: a road, a job, a new plan. Do I know in whose name it moves, and do I trust Him with where it stops?",
+    "reflectionBn": "পানি বাড়তে শুরু করেছে। যারা হাসাহাসি করত তারা তখনো বাইরে, আর সামনে দাঁড়িয়ে এমন এক নৌকা যা কোনো দিন পানিতে নামেনি। এই মুহূর্তে নূহ (আঃ) কাঠের কথা বলেন না, পেছনের খাটুনির কথাও না, নিজের হাতের কাজের কথাও না। তিনি বলেন: উঠে এসো, আল্লাহর নামেই এর চলা, আল্লাহর নামেই এর থামা। চলাটা আল্লাহর হাতে, থামাটাও তাঁরই হাতে। চারদিক থেকে বন্যা ধেয়ে আসছে, তবু তাঁর শেষ কথায় রাগ নেই। আমার রব ক্ষমাশীল, দয়ালু। যারা উঠল, তাদের বয়ে নিচ্ছিল রহমত, কাঠের তক্তা নয়। আমিও রোজ কিছু না কিছুতে চড়ে বসি: কোনো পথে, কোনো কাজে, নতুন কোনো পরিকল্পনায়। কার নামে তা চলছে, আমি কি জানি? আর কোথায় গিয়ে থামবে, সেটুকু কি তাঁর হাতে ছাড়তে পারি?",
+    "pointsEn": [
+      "What did I begin this week without once mentioning Allah's name, and what would change if I had started with it?",
+      "I ask Allah to get things moving. Do I also leave it to Him to decide where and when they stop?",
+      "When something I built works well, whose name comes to my tongue first?",
+      "In a frightening hour, do I remember that my Lord is Forgiving and Merciful, or only that the water is high?",
+      "Who is boarding something hard with me right now, and have I given them words that steady the heart?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন কাজটা আল্লাহর নাম একবারও না নিয়ে শুরু করে ফেলেছি? তাঁর নামে শুরু করলে কী বদলাত?",
+      "কাজ যেন চলতে শুরু করে, সে দোয়া আমি করি। কোথায় আর কখন তা থামবে, সেই ফয়সালাও কি তাঁর হাতে ছেড়ে দিই?",
+      "নিজের হাতে গড়া কিছু যখন ভালো চলে, তখন সবার আগে কার নাম আমার মুখে আসে?",
+      "ভয়ের সময়ে কি মনে থাকে যে আমার রব ক্ষমাশীল ও দয়ালু, নাকি চোখে শুধু উঁচু পানিটাই পড়ে?",
+      "এই মুহূর্তে কে আমার সঙ্গে কঠিন কোনো পথে পা রাখছে? তার মন শান্ত হয়, এমন কোনো কথা কি আমি তাকে বলেছি?"
+    ],
+    "lessonEn": "Begin in Allah's name and leave the ending in His hands too. What carries you is His power and His mercy, never the vessel alone.",
+    "lessonBn": "আল্লাহর নামে শুরু করুন, শেষটাও তাঁরই হাতে ছেড়ে দিন। আপনাকে বয়ে নেয় তাঁর কুদরত ও রহমত, শুধু বাহনটি নয়।"
   }
 };
 
