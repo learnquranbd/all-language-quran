@@ -75223,6 +75223,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Own your effort, but name the Giver first. Wealth and skill are gifts from Allah, not proof that He is pleased with you, so meet them with thanks and hear advice openly.",
     "lessonBn": "পরিশ্রমের কথা বলুন, তবে আগে বলুন দাতার নাম। সম্পদ ও দক্ষতা আল্লাহর দান, তাঁর সন্তুষ্টির প্রমাণ নয়। তাই এগুলো পেয়ে শোকর করুন, আর কেউ নসিহত করলে মন দিয়ে শুনুন।"
+  },
+  "4:155": {
+    "reflectionEn": "Their hearts, they said, were wrapped. Nothing could get in, so there was no use talking. The verse does not accept it. It says a seal was set there because of their disbelief, and it says so after a list: a covenant broken, signs refused, prophets killed. The refusing came first. I know smaller versions of that sentence. I'm not the religious type. I've heard all this before. That's just how I am. They sound like descriptions, and often they are decisions. Yet even this verse ends with an exception, a little, or a few. So before I describe my heart to anyone again, which promise to Allah could I go back and keep today?",
+    "reflectionBn": "তারা বলেছিল, তাদের হৃদয় মোড়ানো। ভেতরে কিছুই ঢোকে না, কাজেই বলে লাভ নেই। আয়াতটি এ কথা মেনে নেয় না। বলে, মোহর পড়েছে তাদের কুফরের কারণে। আর কথাটা আসে একটা তালিকার পরে: অঙ্গীকার ভাঙা, নিদর্শন অস্বীকার করা, নবীদের হত্যা করা। আগে এসেছে ফিরিয়ে দেওয়া। ওই বাক্যের ছোট ছোট রূপ আমিও চিনি। আমি ঠিক ধার্মিক ধরনের মানুষ নই। এসব আগেও শুনেছি। আমি তো এমনই। শুনলে মনে হয় নিজের বর্ণনা দিচ্ছি, অথচ অনেক সময় ওটা আমার সিদ্ধান্ত। তবু এ আয়াতও শেষ হয় একটা ব্যতিক্রম রেখে: সামান্য, কিংবা অল্প কজন। তাই নিজের হৃদয়ের বর্ণনা আবার কাউকে দেওয়ার আগে ভাবি, আল্লাহর সঙ্গে করা কোন ওয়াদাটা আজই ফিরে গিয়ে রাখতে পারি?",
+    "pointsEn": [
+      "What sentence do I use about myself when a reminder comes too close, and is it a fact or a refusal?",
+      "Which promise to Allah did I make in a hard moment and quietly drop once things were easy?",
+      "Is there a verse I understood well, and then avoided because of what it would ask of me?",
+      "When someone tells me a truth I don't like, do I weigh the words or go after the person?",
+      "Whose heart have I written off as closed, when only Allah knows what is in it?"
+    ],
+    "pointsBn": [
+      "কোনো উপদেশ যখন একেবারে গায়ে এসে লাগে, নিজের সম্পর্কে কোন কথাটা বলে আমি পাশ কাটাই? সেটা কি সত্যি, নাকি না মানার অজুহাত?",
+      "কঠিন সময়ে আল্লাহর সঙ্গে কোন ওয়াদা করেছিলাম, আর দিন ভালো হতেই চুপচাপ ছেড়ে দিয়েছি?",
+      "এমন কোনো আয়াত কি আছে, যার অর্থ ভালোই বুঝেছি, কিন্তু মানতে গেলে কী করতে হবে ভেবে এড়িয়ে গেছি?",
+      "অপছন্দের কোনো সত্য কেউ মুখের ওপর বললে আমি কি কথাটা ওজন করি, নাকি মানুষটার পেছনে লাগি?",
+      "কার হৃদয়কে আমি বন্ধ বলে ধরে নিয়েছি, অথচ তার ভেতরে কী আছে জানেন শুধু আল্লাহ?"
+    ],
+    "lessonEn": "A heart can close one refusal at a time: keep your promises to Allah, take in the truth when it first reaches you, and never call your own unwillingness a covering.",
+    "lessonBn": "বারবার ফিরিয়ে দিতে দিতেই হৃদয় বন্ধ হয়ে যেতে পারে। আল্লাহর সঙ্গে করা ওয়াদা রাখুন, সত্য প্রথম যখন কানে আসে তখনই তা গ্রহণ করুন, আর নিজের অনিচ্ছাকে কখনো হৃদয়ের পর্দা বলে চালাবেন না।"
   }
 };
 

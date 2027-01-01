@@ -15307,6 +15307,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:155": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Causes, No Outcome Spoken",
+          "bn": "কারণ চারটি, ফল অনুক্ত"
+        },
+        "p": [
+          {
+            "en": "Fa-bima naqdihim mithaqahum: so, for their breaking of their covenant. The verse goes on to name three more things, each tied on with wa, and: their disbelief in the signs of Allah, their killing of the prophets without right, and their saying, our hearts are wrapped. Four causes stand in a row, and a listener waits to hear what they led to. The sentence does not say it outright. It turns aside at bal, rather, to answer the fourth item, and 4:156 and 4:157 go on adding to the list.",
+            "bn": "ফাবিমা নাকদিহিম মীসাকাহুম: অতএব তাদের অঙ্গীকার ভাঙার কারণে। এরপর আয়াতটি আরও তিনটি জিনিসের নাম নেয়, প্রতিটির আগে ওয়া, অর্থাৎ আর: আল্লাহর নিদর্শনের প্রতি তাদের কুফর, অন্যায়ভাবে নবীদের হত্যা, আর তাদের এই কথা যে আমাদের হৃদয় মোড়ানো। চারটি কারণ পরপর দাঁড়িয়ে আছে। শ্রোতা অপেক্ষা করে, এসবের ফল কী হলো? বাক্যটি তা সরাসরি বলে না। চতুর্থ কথাটির জবাব দিতে সে বাল, অর্থাৎ বরং, বলে মোড় নেয়। তারপর ৪:১৫৬ ও ৪:১৫৭ আয়াতে তালিকা আরও লম্বা হতে থাকে।"
+          },
+          {
+            "en": "The small ma in fa-bima brings no meaning of its own. Al-Baghawi and al-Qurtubi both compare it with fa-bima rahmatin in 3:159, and al-Qurtubi says it is there for emphasis. What is missing is larger: the verb that all four causes lean on. Al-Qurtubi says it was left out because the listener knows it. In 5:13 it is spoken. That verse opens with the very same three words and completes the thought at once: We cursed them and made their hearts hard.",
+            "bn": "ফাবিমা শব্দের ছোট্ট মা আলাদা কোনো অর্থ যোগ করে না। বাগাভী ও কুরতুবী দুজনেই এর তুলনা দেন ৩:১৫৯ আয়াতের ফাবিমা রাহমাতিন দিয়ে, আর কুরতুবী বলেন, এটি এসেছে জোর দিতে। আসল যা নেই তা আরও বড়: সেই ক্রিয়া, যার ওপর চারটি কারণই ভর করে আছে। কুরতুবীর মতে, শ্রোতা জানে বলেই তা উহ্য রাখা হয়েছে। ৫:১৩ আয়াতে কিন্তু কথাটা মুখে বলা হয়েছে। সে আয়াতও শুরু হয় ঠিক এই তিনটি শব্দে, আর সঙ্গে সঙ্গে কথা শেষ করে: আমি তাদের লানত করেছি, তাদের হৃদয় কঠিন করে দিয়েছি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Does the Sentence Land?",
+          "bn": "বাক্যটি কোথায় গিয়ে থামে"
+        },
+        "p": [
+          {
+            "en": "The commentators looked for the missing half in different places. Qatada, in at-Tabari, reads: for their breaking of their covenant We cursed them, and al-Qurtubi gives this from Qatada and others. Al-Muyassar builds the same verb into its paraphrase. At-Tabari chooses it too, and words it: We cursed them and were angry with them. The verb could go unspoken, he argues, because the sealing points to it: anyone whose heart has been sealed has been cursed and has come under that anger.",
+            "bn": "বাক্যের হারানো অর্ধেক মুফাসসিররা খুঁজেছেন নানা জায়গায়। তাবারীর বর্ণনায় কাতাদার পাঠ হলো: তাদের অঙ্গীকার ভাঙার কারণে আমি তাদের লানত করেছি। কুরতুবীও কাতাদা ও অন্যদের কাছ থেকে এ কথাই আনেন। আল-মুয়াসসার তার ব্যাখ্যায় একই ক্রিয়া বসিয়ে দেয়। তাবারীও এটিই বেছে নেন, তাঁর ভাষায়: আমি তাদের লানত করেছি, তাদের ওপর রাগান্বিত হয়েছি। তাঁর যুক্তি, ক্রিয়াটি না বললেও চলে, কারণ মোহরের কথাই সেদিকে ইশারা করে। যার হৃদয়ে মোহর পড়েছে, তার ওপর লানত ও ক্রোধ তো নেমেই এসেছে।"
+          },
+          {
+            "en": "Others found the ending inside the passage. Some, and at-Tabari cites a second report from Qatada for it, take the sealing as the outcome: when they had done all this, Allah sealed their hearts for their disbelief and cursed them. Az-Zajjaj, in al-Qurtubi, looks further ahead, to 4:160: for their breaking of their covenant We forbade them good things that had been lawful to them, since the account runs on that far. Another view, which al-Qurtubi leaves unnamed, stops at this verse's last words: for their breaking it, they do not believe except a little.",
+            "bn": "অন্যরা শেষটা পেয়েছেন আলোচনার ভেতরেই। এক মতে মোহরটাই ফল। এর পক্ষে তাবারী কাতাদার আরেকটি বর্ণনা আনেন: তারা যখন এসব করল, আল্লাহ তাদের কুফরের কারণে তাদের হৃদয়ে মোহর মেরে দিলেন, আর তাদের লানত করলেন। কুরতুবীর বর্ণনায় যাজ্জাজ তাকান আরও সামনে, ৪:১৬০ আয়াতের দিকে: অঙ্গীকার ভাঙার কারণে আমি তাদের জন্য হারাম করেছি এমন ভালো জিনিস, যা আগে হালাল ছিল। তাঁর মতে, কাহিনিটা ওই পর্যন্তই গড়িয়েছে। আরেকটি মত কুরতুবী কারও নাম ছাড়াই আনেন। সে মতে কথা শেষ হয় এ আয়াতেরই শেষ শব্দে: অঙ্গীকার ভাঙার কারণে তারা সামান্য ছাড়া ঈমান আনে না।"
+          },
+          {
+            "en": "The last view turns back instead of forward. Al-Qurtubi names al-Kisa'i for it, and at-Tabari reports it without a name. It joins our verse to 4:153, where the thunderbolt seized them for their wrongdoing. What was that wrongdoing? On this reading 4:155 is the answer: breaking the covenant, killing the prophets and the rest explain the wrong for which they were struck.",
+            "bn": "শেষ মতটি সামনে নয়, পেছনে ফেরে। কুরতুবী এর প্রবক্তা হিসেবে কিসাঈর নাম নেন, তাবারী কারও নাম ছাড়াই মতটি আনেন। এতে আমাদের আয়াত জুড়ে যায় ৪:১৫৩ আয়াতের সঙ্গে, যেখানে যুলুমের কারণে বজ্র তাদের পাকড়াও করেছিল। যুলুমটা কী ছিল? এই পাঠে ৪:১৫৫ আয়াতই তার জবাব: অঙ্গীকার ভাঙা, নবীদের হত্যা আর বাকি কাজগুলোই সেই যুলুমের ব্যাখ্যা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Checks the Timeline",
+          "bn": "তাবারী মেলান সময়ের হিসাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari rejects the link to the thunderbolt, and his reason is history. Those whom the thunderbolt took lived in the time of Musa (AS). Those who killed the prophets, who slandered Maryam and who said, we killed the Messiah, came after Musa by a long age. So the thunderbolt cannot have been a penalty for words that nobody had yet spoken, and 4:155 must begin a meaning separate from 4:153.",
+            "bn": "বজ্রের সঙ্গে এই যোগসূত্র তাবারী মানেন না, আর তাঁর যুক্তি ইতিহাস থেকে। বজ্র যাদের ধরেছিল, তারা ছিল মূসা (আঃ)-এর যুগের মানুষ। যারা নবীদের হত্যা করেছে, যারা মারইয়ামকে অপবাদ দিয়েছে, যারা বলেছে আমরা মাসীহকে হত্যা করেছি, তারা এসেছে মূসা (আঃ)-এর বহু কাল পরে। যে কথা তখনো কেউ বলেইনি, বজ্র তার শাস্তি হতে পারে না। কাজেই ৪:১৫৫ আয়াতের কথা ৪:১৫৩ আয়াতের কথা থেকে আলাদা।"
+          },
+          {
+            "en": "Al-Qurtubi records an answer from al-Mahdawi and others: the objection is not binding, because a statement may be made about a people while their forefathers are meant. Both views stand in the commentaries. Still, at-Tabari's care is worth noticing, and this remark is ours, not his. Even inside a single list he would not let the words of a later generation be charged to an earlier one. The deeds are named together; the doers lived a long age apart.",
+            "bn": "কুরতুবী এর একটা জবাব আনেন মাহদাভী ও অন্যদের কাছ থেকে: এই আপত্তি অনিবার্য নয়, কারণ এক দলের কথা বলে তাদের পূর্বপুরুষদের বোঝানো যেতে পারে। তাফসীরে দুটি মতই আছে। তবু তাবারীর সতর্কতাটুকু খেয়াল করার মতো। এ কথা আমাদের, তাঁর নয়। একই তালিকার ভেতরেও তিনি পরের প্রজন্মের কথার দায় আগের প্রজন্মের ঘাড়ে চাপতে দেননি। কাজগুলোর নাম এসেছে একসঙ্গে, কিন্তু যারা করেছিল তাদের মাঝে দীর্ঘ কালের ব্যবধান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pledge, Proofs and Prophets",
+          "bn": "অঙ্গীকার, প্রমাণ আর নবীগণ"
+        },
+        "p": [
+          {
+            "en": "What was the covenant? At-Tabari says it was the pledges they had given Allah to act on what is in the Torah. Al-Qurtubi describes it by one duty: they had been bound to make plain the description of the Prophet ﷺ. As-Sa'di ties it to the solemn covenant of the verse before, 4:154, and says they threw it behind their backs.",
+            "bn": "অঙ্গীকারটা কী ছিল? তাবারী বলেন, তাওরাতে যা আছে সে অনুযায়ী চলার যে প্রতিশ্রুতি তারা আল্লাহকে দিয়েছিল, সেটাই। কুরতুবী এর পরিচয় দেন একটা দায়িত্ব দিয়ে: নবী ﷺ-এর বর্ণনা মানুষের কাছে খুলে বলার অঙ্গীকার তাদের থেকে নেওয়া হয়েছিল। সা'দী একে মেলান আগের আয়াতের, অর্থাৎ ৪:১৫৪-এর, সেই দৃঢ় অঙ্গীকারের সঙ্গে। তাঁর ভাষায়, তারা তা পিঠের পেছনে ছুড়ে ফেলেছিল।"
+          },
+          {
+            "en": "Then comes their disbelief in the ayat of Allah. At-Tabari takes these as His signs and proofs, by which He had argued to them the truth of His prophets and of what they brought. Ibn Kathir says much the same, proofs and evidences, and adds the miracles they had witnessed at the prophets' hands. Al-Qurtubi thinks instead of something written: their own books, which he says they altered. Either way, what they refused had already reached them.",
+            "bn": "এরপর আল্লাহর আয়াতের প্রতি তাদের কুফর। তাবারীর কাছে এগুলো আল্লাহর নিদর্শন ও দলিল। তাঁর নবীরা সত্য, তাঁদের আনা বার্তাও সত্য, এসব দিয়েই আল্লাহ তাদের সামনে তা প্রমাণ করেছিলেন। ইবন কাসীরের কথাও প্রায় এক, দলিল ও প্রমাণ। সঙ্গে তিনি যোগ করেন সেসব মু'জিযা, যা তারা নবীদের হাতে নিজের চোখে দেখেছিল। কুরতুবী ভাবেন লিখিত জিনিসের কথা: তাদের নিজেদের কিতাব, যা তাঁর মতে তারা বদলে ফেলেছিল। যেটাই ধরি, যা তারা ফিরিয়ে দিয়েছে তা আগেই তাদের কাছে পৌঁছেছিল।"
+          },
+          {
+            "en": "Wa-qatlihimu l-anbiya'a bi-ghayri haqq: and their killing of the prophets without right. At-Tabari says this was done after the proof of their prophethood had been established against the killers. Without right, he explains, means that the prophets had not deserved it, by any grave sin they committed or any fault that called for death. So the phrase leaves no room for a killing that was right; it declares the victims innocent. The reflection on 3:21 and 3:22 says more about these killings.",
+            "bn": "ওয়া কাতলিহিমুল আম্বিয়াআ বিগাইরি হাক্ক: আর অন্যায়ভাবে তাদের নবীদের হত্যা করা। তাবারী বলেন, এটা ঘটেছে নবীদের নবুওয়াতের প্রমাণ হত্যাকারীদের সামনে প্রতিষ্ঠিত হয়ে যাওয়ার পর। অন্যায়ভাবে কথাটার ব্যাখ্যায় তিনি বলেন, নবীরা এর যোগ্য ছিলেন না। তাঁরা এমন কোনো কবীরা গুনাহ বা অপরাধ করেননি, যার জন্য হত্যা প্রাপ্য হয়। তাই কথাটা এমন ইঙ্গিত দেয় না যে কোনো কোনো হত্যা ন্যায্য ছিল, বরং নিহতদের নির্দোষ ঘোষণা করে। এসব হত্যার কথা আরও আছে ৩:২১ ও ৩:২২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Excuse Meets Its Answer",
+          "bn": "অজুহাতের মুখোমুখি জবাব"
+        },
+        "p": [
+          {
+            "en": "Qulubuna ghulf: our hearts are wrapped. For the sense in a covering, Ibn Kathir names Ibn 'Abbas (RA), Mujahid, Sa'id ibn Jubayr, 'Ikrimah, as-Suddi and Qatada, and he likens it to what the idolaters say in 41:5: our hearts are in coverings from what you call us to. Al-Qurtubi puts another sense first: our hearts are vessels of knowledge, so we need none beyond what we have. The same two words stand in 2:88, and the reflection there sets out both senses and who held them.",
+            "bn": "কুলূবুনা গুলফ: আমাদের হৃদয় মোড়ানো। গুলফ মানে পর্দার ভেতরে, এই অর্থের পক্ষে ইবন কাসীর নাম নেন ইবন আব্বাস (রাঃ), মুজাহিদ, সাঈদ ইবন জুবাইর, ইকরিমা, সুদ্দী ও কাতাদার। তিনি একে মেলান ৪১:৫ আয়াতে মুশরিকদের কথার সঙ্গে: তুমি যেদিকে আমাদের ডাকছ, তা থেকে আমাদের হৃদয় পর্দায় ঢাকা। কুরতুবী আগে আনেন অন্য একটা অর্থ: আমাদের হৃদয় জ্ঞানের পাত্র, আমাদের যা আছে তার বাইরে আর কোনো জ্ঞানের দরকার নেই। এই একই দুটি শব্দ আছে ২:৮৮ আয়াতে। দুই অর্থ আর কে কোনটির পক্ষে, তা সেখানকার আলোচনায় আছে।"
+          },
+          {
+            "en": "What 4:155 adds is the reply. In at-Tabari's paraphrase, they lied in saying it: the hearts are not wrapped and no coverings lie over them, but Allah has put a seal on them for their disbelief. Ibn Kathir tests the reply against each sense. If they meant covered hearts, they were as good as offering an excuse, that they could not take in what the Prophet ﷺ said, and they are told that the hearts are sealed by their disbelief. If they meant full hearts, the answer turns their claim around from every side.",
+            "bn": "৪:১৫৫ আয়াত যা যোগ করে, তা হলো জবাব। তাবারীর ব্যাখ্যায়, কথাটা তারা মিথ্যা বলেছে। হৃদয়গুলো মোড়ানো নয়, তার ওপর কোনো পর্দাও নেই। বরং আল্লাহ তাদের কুফরের কারণে তাতে মোহর মেরে দিয়েছেন। ইবন কাসীর জবাবটা মিলিয়ে দেখেন দুই অর্থের সঙ্গেই। যদি তারা ঢাকা হৃদয় বুঝিয়ে থাকে, তবে যেন ওজর দিচ্ছিল যে নবী ﷺ-এর কথা তাদের মাথায় ঢোকে না। জবাবে বলা হলো, হৃদয়ে মোহর পড়েছে তাদেরই কুফরের কারণে। আর যদি ভরা হৃদয় বুঝিয়ে থাকে, তবে তাদের দাবিটা সব দিক থেকে উল্টে দেওয়া হলো।"
+          },
+          {
+            "en": "Al-Qurtubi says what the sentence was for: their aim was to ward off the argument of the messengers. If nothing can get in, nobody has to weigh what is being said. We may add a thought of our own. A covering is something a person can claim to have found there, with no one to blame. A seal is set for a reason, and the verse gives the reason.",
+            "bn": "কথাটা তারা কেন বলত, কুরতুবী তা জানিয়ে দেন: উদ্দেশ্য ছিল রাসূলদের যুক্তি ঠেকিয়ে রাখা। ভেতরে যদি কিছু না-ই ঢোকে, তাহলে কী বলা হচ্ছে তা ভেবে দেখার দায়ও থাকে না। এখানে আমাদের নিজেদের একটা ভাবনা যোগ করা যায়। পর্দার কথা তুলে মানুষ বলতে পারে, ওটা তো আগে থেকেই ছিল, এতে আমার দোষ কী? কিন্তু মোহর পড়ে কোনো কারণে, আর আয়াতটি সেই কারণ বলে দেয়।"
+          },
+          {
+            "en": "Bal taba'a Allahu 'alayha bi-kufrihim: rather, Allah has sealed them because of their disbelief. Al-Qurtubi and al-Baghawi explain the verb by khatm, the word used in 2:7, and al-Qurtubi reads bi-kufrihim as a recompense for their disbelief. So disbelief is named both among the causes and as the reason for the seal. In the verse's own order the refusing comes first and the closing follows. The reflection on 2:7 gives the views on the seal itself and shows why none of them makes it an excuse.",
+            "bn": "বাল তাবাআল্লাহু আলাইহা বিকুফরিহিম: বরং তাদের কুফরের কারণে আল্লাহ সেগুলোতে মোহর মেরে দিয়েছেন। কুরতুবী ও বাগাভী ক্রিয়াটির ব্যাখ্যা দেন খাতম শব্দ দিয়ে, ২:৭ আয়াতে যে শব্দ এসেছে। আর বিকুফরিহিম কথাটা কুরতুবীর কাছে তাদের কুফরের প্রতিফল। ফলে কুফরের নাম এসেছে কারণের তালিকায়, আবার মোহরের কারণ হিসেবেও। আয়াতের নিজের ক্রমে আগে আসে ফিরিয়ে দেওয়া, পরে আসে বন্ধ হওয়া। মোহর জিনিসটা কী, তা নিয়ে মতগুলো আছে ২:৭ আয়াতের আলোচনায়। কেন কোনো মতেই তা অজুহাত হয়ে দাঁড়ায় না, তাও সেখানে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Small, or How Few",
+          "bn": "কতটুকু ঈমান, নাকি কতজন"
+        },
+        "p": [
+          {
+            "en": "Fa-la yu'minuna illa qalila: so they do not believe, except a little. Or is it, except a few? At-Tabari measures the faith. It is a small affirmation, he says, because they accepted some of the prophets and some of the books and denied others. Yet Allah's messengers confirm one another, every prophet commanded his community to do the same, and Allah's books confirm one another too. Whoever denies one of them denies them all, since he rejects what the book he accepts has vouched for.",
+            "bn": "ফালা ইউ'মিনূনা ইল্লা কালীলা: তাই তারা ঈমান আনে না, সামান্য ছাড়া। নাকি, অল্প কজন ছাড়া? তাবারী মাপেন ঈমানের পরিমাণ। তাঁর মতে এ এক সামান্য স্বীকৃতি, কারণ তারা কোনো কোনো নবী ও কোনো কোনো কিতাব মেনেছে, বাকিগুলো অস্বীকার করেছে। অথচ আল্লাহর রাসূলরা একে অন্যকে সত্য বলেন, প্রত্যেক নবী নিজের উম্মতকে সেই আদেশই দিয়েছেন, আল্লাহর কিতাবগুলোও একে অন্যকে সমর্থন করে। তাই একটিকে যে অস্বীকার করে, সে সবগুলোকেই অস্বীকার করে। যে কিতাব সে মানে, সেই কিতাব যাকে সত্য বলেছে, তাকেই তো সে ফিরিয়ে দিচ্ছে।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Muyassar read it the same way, a little faith, and both say that it does not benefit them. Ibn Kathir says their hearts had grown used to disbelief, transgression and littleness of faith. The thought reaches back to 4:150, where some people say, we believe in some and disbelieve in others. By contrast, 4:152 praises those who make no distinction between any of them.",
+            "bn": "কুরতুবী ও আল-মুয়াসসারও একইভাবে পড়েন, সামান্য ঈমান, আর দুজায়গাতেই আছে যে এ ঈমান তাদের কোনো উপকারে আসে না। ইবন কাসীর বলেন, তাদের হৃদয় কুফর, সীমালঙ্ঘন আর ঈমানের স্বল্পতায় অভ্যস্ত হয়ে গিয়েছিল। কথাটা ফিরিয়ে নেয় ৪:১৫০ আয়াতে, যেখানে কিছু মানুষ বলে, আমরা কতককে মানি, কতককে মানি না। এর বিপরীতে ৪:১৫২ আয়াত প্রশংসা করে তাদের, যারা রাসূলদের কারও মধ্যে পার্থক্য করে না।"
+          },
+          {
+            "en": "Al-Baghawi counts people instead. The few, he says, are 'Abdullah ibn Salam (RA) and his companions. He adds a careful distinction: the exception is drawn from those who had denied the messengers, not from those whose hearts were sealed, because someone whose heart Allah has sealed never believes. Then, under the words it is said, he records a third sense: they believe neither a little nor a lot. The same clause closes 4:46, where the commentators divide as well, and the difference is left standing here too.",
+            "bn": "বাগাভী গোনেন মানুষ। তাঁর মতে এই অল্প কজন হলেন আবদুল্লাহ ইবন সালাম (রাঃ) ও তাঁর সঙ্গীরা। এরপর তিনি সাবধানে একটা পার্থক্য টানেন। ব্যতিক্রমটা তাদের মধ্য থেকে যারা রাসূলদের অস্বীকার করেছিল, তাদের মধ্য থেকে নয় যাদের হৃদয়ে মোহর পড়েছে। কারণ আল্লাহ যার হৃদয়ে মোহর মেরে দেন, সে কখনো ঈমান আনে না। তারপর 'বলা হয়' কথাটি দিয়ে তিনি তৃতীয় একটা অর্থ আনেন: তারা অল্পও ঈমান আনে না, বেশিও না। একই বাক্যাংশ দিয়ে শেষ হয় ৪:৪৬ আয়াত, সেখানেও মুফাসসিররা ভাগ হয়ে যান। তাঁরা মতভেদটা যেভাবে রেখেছেন, আমরাও সেভাবেই রাখলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deeds of Then, Not Now",
+          "bn": "সেদিনের কাজ, আজকের মানুষ নয়"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes what it describes: particular deeds by particular people, in a past that the Qur'an recounts. It is not a verdict on Jews as a people, and it licenses nothing against any Jew, or any other person or community, living today: no insult, no suspicion, no harm. A little further on, 4:162 praises those among them who are firm in knowledge and believe, and 3:113 says outright that they are not all the same.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ততটুকুই বর্ণনা করে যতটুকু তার শব্দে আছে: কুরআনে বলা এক অতীতে নির্দিষ্ট কিছু মানুষের নির্দিষ্ট কিছু কাজ। এটা গোটা ইহুদি জাতির ওপর কোনো রায় নয়। আজকের কোনো ইহুদি, কিংবা জীবিত অন্য কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অপমানের নয়, সন্দেহের নয়, ক্ষতিরও নয়। একটু পরেই ৪:১৬২ আয়াত তাদেরই মধ্যকার জ্ঞানে পাকা মুমিনদের প্রশংসা করে, আর ৩:১১৩ স্পষ্ট বলে দেয়, তারা সবাই এক রকম নয়।"
+          },
+          {
+            "en": "Nor does the verse hand us a way to read hearts. It is Allah who says that these hearts were sealed. None of us can look at a neighbour who stays away from the mosque, or a relative who argues about religion, and announce that Allah has closed that heart. On al-Baghawi's reading, people who became Companions came out of the very group being rebuked. What we owe someone who is not listening is the truth, said clearly, and a door left open.",
+            "bn": "মানুষের হৃদয় পড়ে ফেলার কোনো উপায়ও এ আয়াত আমাদের হাতে দেয় না। এই হৃদয়গুলোতে মোহর পড়েছে, কথাটা বলছেন আল্লাহ। যে প্রতিবেশী মসজিদে আসে না, যে আত্মীয় দ্বীন নিয়ে তর্ক করে, তাকে দেখে আমরা কেউ ঘোষণা দিতে পারি না যে আল্লাহ তার হৃদয় বন্ধ করে দিয়েছেন। বাগাভীর পাঠে তো যাদের তিরস্কার করা হচ্ছে, তাদের ভেতর থেকেই বেরিয়ে এসেছেন এমন মানুষ, যাঁরা সাহাবী হয়েছেন। যে শুনছে না, তার প্রতি আমাদের দায় এটুকু: সত্যটা পরিষ্কার করে বলা, আর দরজা খোলা রাখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Seal Muslims Are Warned Of",
+          "bn": "যে মোহরের সতর্কবাণী মুসলিমদেরও"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general one, not tied to it, uses the same image in a warning to Muslims. In Sahih Muslim (865), 'Abdullah ibn 'Umar (RA) and Abu Hurayra (RA) say that they heard the Messenger of Allah ﷺ say on the planks of his pulpit: \"People must cease to neglect the Friday prayer or Allah will seal their hearts and then they will be among the negligent.\" The Arabic verb there is from khatm, the word al-Qurtubi and al-Baghawi use to explain the seal here.",
+            "bn": "এখানে যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জুড়ে দেয়নি। তবে সাধারণ একটি হাদীস আছে, এ আয়াতের সঙ্গে যুক্ত নয়, যেখানে একই ছবি এসেছে মুসলিমদের সতর্ক করতে। সহীহ মুসলিমে (৮৬৫) আবদুল্লাহ ইবন উমর (রাঃ) ও আবূ হুরায়রা (রাঃ) জানান, তাঁরা রাসূলুল্লাহ ﷺ-কে তাঁর মিম্বরের কাঠের ওপর দাঁড়িয়ে বলতে শুনেছেন: \"লোকেরা যেন জুমার নামায ছেড়ে দেওয়া থেকে অবশ্যই বিরত হয়, নইলে আল্লাহ তাদের হৃদয়ে মোহর মেরে দেবেন, তারপর তারা গাফিলদের অন্তর্ভুক্ত হয়ে যাবে।\" (আমাদের অনুবাদ) সেখানকার আরবি ক্রিয়াটি এসেছে খাতম থেকে, যে শব্দ দিয়ে কুরতুবী ও বাগাভী এখানকার মোহরের ব্যাখ্যা দিয়েছেন।"
+          },
+          {
+            "en": "The people in that warning have only neglected something. So the four items of our verse can be turned into questions, and the turning is ours. Which promise to Allah have I let slip? Which verse have I understood and then set aside? When a person reminds me of something true, do I make them pay for it? And what is my own way of saying that my heart is wrapped: I'm just not like that, or, I know all this already?",
+            "bn": "ওই সতর্কবাণী যাদের জন্য, তারা শুধু অবহেলা করেছে। তাই আমাদের আয়াতের চারটি বিষয়কে নিজের দিকে ঘুরিয়ে প্রশ্ন বানানো যায়। ঘোরানোটা আমাদের নিজেদের। আল্লাহর সঙ্গে করা কোন ওয়াদা আমার হাত ফসকে গেছে? কোন আয়াত বুঝেও সরিয়ে রেখেছি? কেউ সত্য কোনো কথা মনে করিয়ে দিলে আমি কি তাকে তার মাশুল গুনতে বাধ্য করি? আর আমার হৃদয় মোড়ানো, এ কথা আমি কোন ভাষায় বলি: আমি ঠিক ওরকম মানুষ নই, নাকি, এসব তো আমার জানাই আছে?"
+          },
+          {
+            "en": "The verse begins with a broken promise, and that is a place where a person can begin again. Take up one that has lapsed, a prayer kept on time, a debt paid, a Friday no longer skipped, and do it before explaining why it was late. For the heart itself the Qur'an gives words in 3:8: our Lord, let not our hearts deviate after You have guided us, and grant us mercy from Yourself. Say it, and then go and keep the promise.",
+            "bn": "আয়াতটি শুরু হয় একটা ভাঙা অঙ্গীকার দিয়ে। মানুষ নতুন করে শুরুও করতে পারে ঠিক ওখান থেকেই। পড়ে থাকা একটা ওয়াদা আবার তুলে নিন: সময়মতো একটা নামায, শোধ করা একটা ঋণ, আর বাদ না পড়া একটা জুমা। দেরি কেন হলো, সে ব্যাখ্যা দেওয়ার আগেই কাজটা করে ফেলুন। আর হৃদয়ের জন্য কুরআন দুআ শিখিয়েছে ৩:৮ আয়াতে: হে আমাদের রব, হিদায়াত দেওয়ার পর আমাদের হৃদয়কে বাঁকিয়ে দেবেন না, আর আপনার কাছ থেকে আমাদের রহমত দিন। দুআটা পড়ুন, তারপর উঠে গিয়ে ওয়াদাটা রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:156": {
     "sections": [
       {
