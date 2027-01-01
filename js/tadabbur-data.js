@@ -73103,6 +73103,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "If you answer a wrong, never go past its measure; and when you can hold back for Allah's sake, know that patience is the better of the two.",
     "lessonBn": "অন্যায়ের জবাব দিলে তার মাপ কখনো ছাড়িয়ে যাবেন না। আর আল্লাহর জন্য নিজেকে থামাতে পারলে জানবেন, দুটোর মধ্যে ধৈর্যই উত্তম।"
+  },
+  "3:165": {
+    "reflectionEn": "They had been hurt, and they asked what hurt people ask: where did this come from? They were believers and the Messenger was among them, so how could it happen? The answer first reminds them that they had once dealt the other side twice such a blow. Then it turns them towards themselves. It does not say that Allah had left them, or that the other side was too strong. Only He could tell them this, and He told them in the same passage that pardons them. So I may not say it to anyone who is grieving or ill. I may only ask it of myself: when something breaks, do I look everywhere except at my own part in it?",
+    "reflectionBn": "তাঁরা আঘাত পেয়েছিলেন, আর আঘাত পেলে মানুষ যা জিজ্ঞেস করে তা-ই করেছিলেন: এটা এল কোথা থেকে? তাঁরা ঈমানদার, রাসূল ﷺ তাঁদের মাঝেই আছেন, তাহলে এমন হলো কী করে? জবাব শুরুতেই মনে করিয়ে দেয়, একদিন তাঁরাই ওপক্ষকে এর দ্বিগুণ আঘাত করেছিলেন। তারপর মুখটা ঘুরিয়ে দেয় নিজেদের দিকে। আল্লাহ তাঁদের ছেড়ে গেছেন, এমন কথা বলে না। ওপক্ষ বেশি শক্তিশালী ছিল, তা-ও বলে না। এ কথা তাঁদের বলতে পারতেন শুধু আল্লাহ, আর তিনি বলেছেন সেই আলোচনার ভেতরেই, যেখানে তাঁদের ক্ষমাও করেছেন। তাই শোকে বা অসুখে থাকা কাউকে এ কথা বলার অধিকার আমার নেই। আমি শুধু নিজেকে জিজ্ঞেস করতে পারি: কিছু ভেঙে গেলে আমি কি সবদিকে তাকাই, কেবল নিজের অংশটুকু বাদ দিয়ে?",
+    "pointsEn": [
+      "Which recent loss have I explained by everyone's fault except mine, and what was my own part in it?",
+      "When I am hurt, do I remember what Allah gave me before, or only what has been taken now?",
+      "Have I ever told or hinted to a person in pain that they brought it on themselves, and do I owe them an apology?",
+      "Which clear instruction did I let go of once things seemed to be going well?",
+      "When I find a fault of my own, do I turn back and mend it, or only sit and blame myself?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কোন ক্ষতির জন্য আমি নিজেকে বাদ দিয়ে বাকি সবাইকে দায়ী করেছি? সেখানে আমার নিজের অংশ কতটুকু ছিল?",
+      "কষ্ট পেলে আমার কি মনে পড়ে আল্লাহ আগে কী দিয়েছিলেন, নাকি শুধু যা এখন চলে গেছে তা-ই চোখে ভাসে?",
+      "কষ্টে থাকা কাউকে কি কখনো বলেছি, বা ইশারায় বুঝিয়েছি, যে দোষটা তারই? তার কাছে কি আমার ক্ষমা চাওয়া বাকি আছে?",
+      "সব ভালো চলছে মনে হতেই কোন স্পষ্ট নির্দেশটা আমি হাতছাড়া করেছি?",
+      "নিজের ভুল চোখে পড়লে আমি কি ফিরে এসে তা শুধরে নিই, নাকি শুধু বসে নিজেকে দোষ দিই?"
+    ],
+    "lessonEn": "When something goes wrong, look honestly for your own part, turn back and mend it, trust Allah's wisdom, and never tell a person in pain that it came from them.",
+    "lessonBn": "কিছু বিগড়ে গেলে সৎভাবে নিজের অংশটুকু খুঁজুন, ফিরে আসুন, শুধরে নিন, আল্লাহর হিকমতে ভরসা রাখুন। আর কষ্টে থাকা কাউকে কখনো বলবেন না যে এটা তার নিজের কারণেই হয়েছে।"
   }
 };
 

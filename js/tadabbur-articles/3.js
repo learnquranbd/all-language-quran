@@ -14351,6 +14351,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:165": {
+    "sections": [
+      {
+        "h": {
+          "en": "Asked While Still Hurting",
+          "bn": "ব্যথা থাকতেই যে প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Awalamma asabatkum musibah: is it that, when a disaster struck you? The verse opens with a question and carries another inside it. Al-Qurtubi takes its first letters apart: the alif asks, and the waw joins the sentence to what came before. At-Tabari and al-Baghawi both explain lamma here as when. What came before was a gift, for 3:164 had just named the sending of the Messenger ﷺ as Allah's favour to the believers.",
+            "bn": "আওয়ালাম্মা আসাবাতকুম মুসীবাহ: তবে কি যখন তোমাদের উপর বিপদ এল? আয়াত শুরু হয় প্রশ্ন দিয়ে, আর তার ভেতরে থাকে আরেকটা প্রশ্ন। কুরতুবী শুরুর অক্ষরগুলো আলাদা করে দেখান: আলিফ প্রশ্ন করছে, আর ওয়াও বাক্যটিকে আগের কথার সঙ্গে জুড়ছে। তাবারী ও বাগাভী দুজনেই বলেন, লাম্মা এখানে 'যখন' অর্থে। আগের কথাটা ছিল এক দানের কথা। ৩:১৬৪ আয়াতে রাসূল ﷺ-কে পাঠানোকে মুমিনদের উপর আল্লাহর অনুগ্রহ বলা হয়েছে।"
+          },
+          {
+            "en": "One root runs through the opening. Asabatkum, it struck you; musibah, a thing that strikes; asabtum, you struck. Three of the first five words carry it, so the blow received and the blow given are told in the same vocabulary. At-Tabari takes the musibah to be those killed at Uhud and those wounded there. Al-Qurtubi explains the word as ghalabah, being overcome.",
+            "bn": "শুরুর কথাগুলোর মধ্যে একটাই ধাতু ঘুরছে। আসাবাতকুম, তোমাদের আঘাত করল; মুসীবাহ, যা আঘাত করে; আসাবতুম, তোমরা আঘাত করেছ। প্রথম পাঁচটি শব্দের তিনটিতেই এই ধাতু। তাই যে আঘাত পেয়েছেন আর যে আঘাত দিয়েছেন, দুটোই বলা হলো একই ভাষায়। তাবারীর মতে মুসীবাহ হলো উহুদে যাঁরা নিহত হয়েছেন আর যাঁরা আহত হয়েছেন। কুরতুবী শব্দটির ব্যাখ্যা দেন গালাবাহ, অর্থাৎ পরাস্ত হওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Half of What Badr Held",
+          "bn": "বদরের হিসাবের অর্ধেক"
+        },
+        "p": [
+          {
+            "en": "Qad asabtum mithlayha: you had already struck twice its like. All the commentaries read here point to Badr, and most of them count. Seventy Muslims were killed at Uhud; at Badr seventy of the idolaters had been killed and seventy taken captive. At-Tabari, al-Baghawi, Ibn Kathir and Ma'arif al-Qur'an give those figures, and at-Tabari brings them also from Qatadah, 'Ikrimah and as-Suddi. As-Sa'di says about seventy for Uhud.",
+            "bn": "কাদ আসাবতুম মিসলাইহা: তোমরা তো আগেই এর দ্বিগুণ আঘাত করেছিলে। এখানে যাঁদের তাফসীর দেখা হয়েছে, সবাই বলেন বদরের কথা, আর বেশির ভাগই সংখ্যা গুনে দেখান। উহুদে নিহত হন সত্তর জন মুসলিম। আর বদরে মুশরিকদের সত্তর জন নিহত হয়েছিল, সত্তর জন বন্দী। তাবারী, বাগাভী, ইবন কাসীর ও মাআরিফুল কুরআন এই হিসাবই দেন। তাবারী একই সংখ্যা আনেন কাতাদাহ, ইকরিমা ও সুদ্দী থেকেও। সা'দী উহুদের বেলায় বলেন প্রায় সত্তর।"
+          },
+          {
+            "en": "A Companion gives the same sum. In Sahih al-Bukhari (3986), al-Bara' ibn 'Azib (RA) says: \"The Prophet ﷺ put 'Abdullah ibn Jubayr over the archers on the day of Uhud, and they struck seventy of us. The Prophet ﷺ and his Companions had struck a hundred and forty of the idolaters on the day of Badr: seventy captives and seventy killed. Abu Sufyan said: A day for the day of Badr, and war goes by turns\" (our translation). None of these commentaries cites it here, but its Arabic uses the verse's own verb for both days. Abu Sufyan's sentence is discussed at 3:140.",
+            "bn": "একজন সাহাবীর মুখেও একই হিসাব। সহীহ বুখারীতে (৩৯৮৬) বারা ইবন আযিব (রাঃ) বলেন: \"উহুদের দিন নবী ﷺ তীরন্দাজদের উপর আবদুল্লাহ ইবন জুবাইরকে নিযুক্ত করেন। আর তারা আমাদের সত্তর জনকে আঘাত করে। বদরের দিন নবী ﷺ ও তাঁর সাহাবীরা মুশরিকদের একশ চল্লিশ জনকে আঘাত করেছিলেন: সত্তর জন বন্দী, সত্তর জন নিহত। আবু সুফিয়ান বলেন: বদরের দিনের বদলে একদিন, আর যুদ্ধ চলে পালা করে\" (আমাদের অনুবাদ)। এই তাফসীরগুলোর কোনোটি এ আয়াতে হাদীসটি আনেনি। তবে এর আরবিতে দুই দিনের জন্যই এসেছে আয়াতের সেই একই ক্রিয়া। আবু সুফিয়ানের কথাটার আলোচনা আছে ৩:১৪০ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Why count a captive beside the slain? Al-Qurtubi answers that a captive's life lay in his captor's hands, so he is reckoned with them. He also reaches twice by another road: the believers had routed the other side at Badr and again at Uhud in its opening stage, killing nearly twenty, so they had struck on two days and been struck on a single day. The verse describes two battles of its own time and licenses nothing against any living person or community.",
+            "bn": "বন্দীকে নিহতের পাশে গোনা হলো কেন? কুরতুবীর জবাব: বন্দীর জীবন ছিল যে তাকে ধরেছে তার হাতে, তাই তাকে নিহতদের সঙ্গেই ধরা হয়। দ্বিগুণের হিসাব তিনি আরেক পথেও মেলান। মুমিনরা ওপক্ষকে হারিয়েছিলেন বদরে, আবার উহুদের শুরুর দিকেও, সেখানে প্রায় বিশ জন নিহত হয়। তাহলে তাঁরা আঘাত করেছেন দুই দিন, আর আঘাত পেয়েছেন মাত্র একদিন। আয়াতটি সে সময়ের দুটি যুদ্ধের কথা বলে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Where Is This?",
+          "bn": "এ এল কোথা থেকে?"
+        },
+        "p": [
+          {
+            "en": "Qultum anna hadha: you said, from where is this? At-Tabari opens the two words out: in what way did this come, and from where did it reach us, when we are Muslims and they are idolaters, and among us is the Prophet of Allah ﷺ, to whom revelation comes from heaven? Al-Baghawi and al-Qurtubi fill in the thought in much the same terms, and al-Qurtubi adds that they were fighting in the way of Allah. The Muyassar says they spoke in wonder.",
+            "bn": "কুলতুম আন্না হাযা: তোমরা বললে, এ এল কোথা থেকে? তাবারী শব্দ দুটি খুলে বলেন: এটা কীভাবে হলো, কোন দিক থেকে এল আমাদের উপর? আমরা তো মুসলিম আর ওরা মুশরিক। আমাদের মাঝে আছেন আল্লাহর নবী ﷺ, তাঁর কাছে আসমান থেকে ওহী আসে। বাগাভী ও কুরতুবী মনের কথাটা প্রায় একইভাবে পূরণ করেন। কুরতুবী যোগ করেন, তাঁরা তো লড়ছিলেন আল্লাহর পথে। মুয়াসসার বলে, কথাটা তাঁরা বলেছিলেন অবাক হয়ে।"
+          },
+          {
+            "en": "No commentary read here treats the question as a denial. It came from people who had added everything up and could not make it fit: the right faith, the right cause, the Messenger ﷺ himself beside them, and still so many dead to bury. Ma'arif al-Qur'an says the event had disturbed them so much that some could not help wondering why they should suffer like this in his company. The verse does not forbid the question. It answers it.",
+            "bn": "এখানে দেখা কোনো তাফসীরই প্রশ্নটাকে অস্বীকার বলে ধরেনি। যাঁরা প্রশ্নটা করেছিলেন, তাঁরা সব যোগ করেও হিসাব মেলাতে পারছিলেন না। ঈমান ঠিক, উদ্দেশ্য ঠিক, পাশে স্বয়ং রাসূল ﷺ, তবু এত মানুষকে দাফন করতে হচ্ছে। মাআরিফুল কুরআন বলে, ঘটনাটা তাঁদের এতটাই নাড়া দিয়েছিল যে কেউ কেউ না ভেবে পারেননি, তাঁর সঙ্গে থেকেও এমন কষ্ট কেন। আয়াত প্রশ্নটা করতে মানা করে না। জবাব দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not From Anyone Else",
+          "bn": "অন্য কারও দিক থেকে নয়"
+        },
+        "p": [
+          {
+            "en": "Qul huwa min 'indi anfusikum: say, it is from yourselves. They had spoken, qultum; now the Prophet ﷺ is told to speak, qul. At-Tabari notes to whom: the believers among his Companions. Then he gives the sense. What struck you came from yourselves, through your going against My command and leaving obedience to Me, and from no one else. Ibn Ishaq, in at-Tabari's report, says they had forgotten their own going against what their Prophet ﷺ had ordered.",
+            "bn": "কুল হুয়া মিন ইনদি আনফুসিকুম: বলো, এটা তোমাদের নিজেদের কাছ থেকেই। তাঁরা কথা বলেছিলেন, কুলতুম। এবার নবী ﷺ-কে বলতে বলা হলো, কুল। কাকে বলবেন, তাবারী তা জানিয়ে দেন: তাঁর সাহাবীদের মধ্যে যাঁরা মুমিন, তাঁদের। তারপর অর্থটা বলেন। তোমাদের উপর যা এসেছে তা এসেছে তোমাদের নিজেদের কাছ থেকে, আমার আদেশের বিপরীতে যাওয়ায় আর আমার আনুগত্য ছেড়ে দেওয়ায়। অন্য কারও কাছ থেকে নয়। তাবারীর বর্ণনায় ইবন ইসহাক বলেন, নবী ﷺ যে আদেশ দিয়েছিলেন, নিজেরা যে তার বিপরীতে গিয়েছিলেন, সে কথা তাঁরা ভুলে গিয়েছিলেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws out what this answer rules out. The hardship did not come because the enemy was stronger or his forces overwhelming; it came through shortcomings of their own. That is severe, and it is also a relief. If the cause had been the enemy's strength, they could only have feared him. A cause in themselves could be named, repented of and mended.",
+            "bn": "এ জবাব কোন ব্যাখ্যাটা বাতিল করে দেয়, মাআরিফুল কুরআন তা খুলে বলে। শত্রু বেশি শক্তিশালী ছিল বা তার বাহিনী অপ্রতিরোধ্য ছিল, এ জন্য কষ্টটা আসেনি। এসেছে তাঁদের নিজেদের ঘাটতি থেকে। কথাটা কঠিন, আবার স্বস্তিরও। কারণটা শত্রুর শক্তি হলে তাকে ভয় পাওয়া ছাড়া আর কিছু করার থাকত না। কারণ যদি নিজের ভেতরে থাকে, তবে তা চেনা যায়, তা থেকে তওবা করা যায়, তা শুধরে নেওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers, Kept Apart",
+          "bn": "তিনটি জবাব, আলাদা আলাদা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the interpreters agree on the rest of the verse and differ over this one clause. The first answer looks back to before the march. They had gone against the Prophet's ﷺ advice to stay in Madinah and let the enemy come to them. In Qatadah's telling, some of the Ansar asked to go out, then blamed one another and sent word that their wish would follow his. Al-Qurtubi gives this view from Qatadah and ar-Rabi' ibn Anas. The council itself is told at 3:121.",
+            "bn": "তাবারী বলেন, আয়াতের বাকি অংশে ব্যাখ্যাকারেরা একমত, মতভেদ শুধু এই একটি কথায়। প্রথম জবাব তাকায় রওনা হওয়ার আগের দিকে। নবী ﷺ পরামর্শ দিয়েছিলেন মদীনায় থেকে শত্রুকে আসতে দিতে, তাঁরা তার বিপরীতে গিয়েছিলেন। কাতাদাহর বর্ণনায়, আনসারদের কেউ কেউ বাইরে যেতে চেয়েছিলেন। পরে তাঁরা একে অন্যকে দোষ দেন, আর খবর পাঠান যে তাঁদের ইচ্ছা তাঁর ইচ্ছারই অনুগামী। কুরতুবী মতটি আনেন কাতাদাহ ও রাবী ইবন আনাস থেকে। পরামর্শের সেই বৈঠকের কথা আছে ৩:১২১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The second answer looks at the field. Al-Qurtubi says it means the archers' going against their order, and Ibn Kathir gives this from Ibn Ishaq, Ibn Jurayj, ar-Rabi' and as-Suddi. The Muyassar adds their turning to gather the spoils. At-Tabari also carries from al-Hasan and Ibn Jurayj that the fault was pursuing the enemy after being told not to. Ar-Rabi' is thus named for two views. How the post was left is told at 3:152.",
+            "bn": "দ্বিতীয় জবাব তাকায় ময়দানের দিকে। কুরতুবী বলেন, উদ্দেশ্য তীরন্দাজদের আদেশের বিপরীতে যাওয়া। ইবন কাসীর এ মত আনেন ইবন ইসহাক, ইবন জুরাইজ, রাবী ও সুদ্দী থেকে। মুয়াসসার এর সঙ্গে যোগ করে গনীমত কুড়াতে এগিয়ে যাওয়ার কথা। তাবারী হাসান ও ইবন জুরাইজ থেকে এ-ও বর্ণনা করেন যে ভুলটা ছিল মানা করার পরও শত্রুর পিছু নেওয়া। রাবীর নাম তাই এসেছে দুই মতেই। জায়গাটা কীভাবে ছাড়া হয়েছিল, তা আছে ৩:১৫২ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The third answer reaches back to Badr: their taking captives and accepting ransom for them instead of killing them. At-Tabari reports it through 'Abidah as the reading of some; al-Baghawi gives it alone; al-Qurtubi has it from 'Ali (RA), and Ibn Kathir from 'Umar (RA) and al-Hasan. It rests on reports that tie that choice to the number lost at Uhud. At-Tirmidhi (1567) records one from 'Ali and grades it hasan gharib, so only its topic is noted here. The ransom is treated at 8:67; 8:69 then made it lawful.",
+            "bn": "তৃতীয় জবাব ফিরে যায় বদরে: বন্দী করা, আর হত্যা না করে তাদের মুক্তিপণ নেওয়া। তাবারী এটি উবাইদাহর সূত্রে কিছু ব্যাখ্যাকারের মত হিসেবে আনেন। বাগাভী শুধু এটিই দেন। কুরতুবী আনেন আলী (রাঃ) থেকে, আর ইবন কাসীর উমর (রাঃ) ও হাসান থেকে। মতটি দাঁড়িয়ে আছে এমন কিছু বর্ণনার উপর, যেগুলো ওই সিদ্ধান্তকে উহুদে নিহতদের সংখ্যার সঙ্গে জোড়ে। তিরমিযী (১৫৬৭) আলী (রাঃ) থেকে তার একটি এনে মান দিয়েছেন হাসান গরীব। তাই এখানে শুধু বিষয়টুকু বলা হলো। মুক্তিপণের আলোচনা আছে ৮:৬৭ আয়াতের লেখায়, আর ৮:৬৯ আয়াত তাঁদের নেওয়া জিনিস হালাল করে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi closes by showing what hangs on the difference. If the archers or the going out is meant, from yourselves means through your sins; if the ransom is meant, it means through your own choosing. At-Tabari lists the reports and adds no verdict between them here. This reflection leaves the three where they stand. One thing they share: each finds the cause in something the believers had done, and none says that Allah had abandoned them.",
+            "bn": "মতভেদে কী আসে যায়, শেষে কুরতুবী তা দেখিয়ে দেন। উদ্দেশ্য যদি তীরন্দাজদের কাজ বা বাইরে যাওয়া হয়, তবে 'তোমাদের নিজেদের কাছ থেকে' মানে তোমাদের গুনাহের কারণে। আর উদ্দেশ্য যদি মুক্তিপণ হয়, তবে মানে তোমাদের নিজেদের বেছে নেওয়ার কারণে। তাবারী বর্ণনাগুলো সাজিয়ে দেন, এখানে কোনোটির পক্ষে রায় দেন না। এ লেখাও তিনটিকে তাদের জায়গায় রেখে দিচ্ছে। একটা জায়গায় তিনটিই এক: প্রতিটি কারণ খুঁজে পায় মুমিনদের নিজেদের কোনো কাজে, আর কোনোটিই বলে না যে আল্লাহ তাঁদের ছেড়ে দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told by the One Who Pardoned",
+          "bn": "যিনি ক্ষমা করেছেন, তাঁরই কথা"
+        },
+        "p": [
+          {
+            "en": "These are the Companions, and the verse has to be read with two that come before it. 3:152 recounts the disputing and disobeying and then says that Allah has pardoned them; 3:155 says it again of those who turned back that day. So it is from yourselves was said to people whose pardon the same passage had already announced. Whoever repeats it and leaves out the pardon has told half of what the Qur'an told, and no one after them has a charge left to bring.",
+            "bn": "এঁরা সাহাবী। তাই আয়াতটি পড়তে হবে আগের দুটি আয়াতের সঙ্গে মিলিয়ে। ৩:১৫২ বিবাদ আর নাফরমানির কথা বলে, তারপর জানায় আল্লাহ তাঁদের ক্ষমা করে দিয়েছেন। সেদিন যাঁরা পিঠ ফিরিয়েছিলেন, তাঁদের বেলায় ৩:১৫৫ আবারও একই কথা বলে। 'তোমাদের নিজেদের কাছ থেকে' কথাটা তাই এমন মানুষদের বলা, যাঁদের ক্ষমার ঘোষণা এই আলোচনায় আগেই এসে গেছে। যে ক্ষমার কথা বাদ দিয়ে শুধু এটুকু শোনায়, সে কুরআনের কথার অর্ধেক শোনাল। তাঁদের বিরুদ্ধে অভিযোগ তোলার কিছু পরের কারও হাতে বাকি নেই।"
+          },
+          {
+            "en": "At-Tabari preserves from al-Hasan how they took it. They said that this had struck them only because they accepted the ransom at Badr and disobeyed the Prophet ﷺ at Uhud; that whoever of them was killed was a martyr, and whoever was left had been purified; and that they were pleased with their Lord. It is al-Hasan's telling, and it names no Companion. Still, it shows one way to receive correction: the fault owned in plain words, the dead honoured, the living hopeful, and no complaint against Allah.",
+            "bn": "কথাটা তাঁরা কীভাবে নিয়েছিলেন, হাসানের সূত্রে তাবারী তা ধরে রেখেছেন। তাঁরা বলেছিলেন, এটা আমাদের উপর এসেছে শুধু এ কারণে যে বদরে আমরা মুক্তিপণ নিয়েছি আর উহুদে নবী ﷺ-এর নাফরমানি করেছি। আমাদের যিনি নিহত হয়েছেন তিনি শহীদ, যিনি বেঁচে আছেন তিনি পবিত্র হয়েছেন। আমরা আমাদের রবের উপর সন্তুষ্ট। বর্ণনাটা হাসানের, কোনো সাহাবীর নাম এতে নেই। তবু ভুল ধরিয়ে দিলে কীভাবে তা নিতে হয়, তার একটা নমুনা এখানে মেলে। সোজা কথায় দোষ স্বীকার, নিহতদের সম্মান, জীবিতদের আশা, আর আল্লাহর বিরুদ্ধে কোনো নালিশ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Comfort Inside the Answer",
+          "bn": "জবাবের ভেতরেই সান্ত্বনা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di calls the verse a tasliyah, a consoling, from Allah to His believing servants after what struck them at Uhud. He reads the count in that light: you had struck twice as much, so let the matter ease and the calamity weigh less on you, and your slain are in Paradise. Ma'arif al-Qur'an hears the same intention. People who had already won once, and had inflicted twice what they now suffered, need not give way to sorrow when a single defeat comes.",
+            "bn": "সা'দী এ আয়াতকে বলেন তাসলিয়াহ, সান্ত্বনা। উহুদে যা ঘটেছে তার পর মুমিন বান্দাদের প্রতি আল্লাহর সান্ত্বনা। সংখ্যার কথাটাও তিনি সেভাবেই পড়েন: তোমরা তো এর দ্বিগুণ আঘাত করেছিলে, তাই ব্যাপারটা সহজ হোক, বিপদের ভার তোমাদের উপর হালকা হোক। আর তোমাদের নিহতরা তো জান্নাতে। মাআরিফুল কুরআনও একই উদ্দেশ্য দেখতে পায়। যাঁরা আগে একবার জিতেছেন, আর আজ যা সইছেন তার দ্বিগুণ ক্ষতি ওপক্ষের করেছেন, একবার হারলে তাঁদের দুঃখে ভেঙে পড়ার দরকার নেই।"
+          },
+          {
+            "en": "The order of the sentence carries that kindness: the wound is acknowledged first, the earlier victory recalled second, and only then is the cause named. A sound narration adds what lay ahead, though no commentary read here cites it on this verse. In al-Bukhari (4081), Abu Musa (RA) relates the Prophet's ﷺ dream of a sword. Its blade broke, and that was what struck the believers at Uhud; he moved it again and it became better than before, and that was the victory and the gathering of the believers that Allah brought.",
+            "bn": "বাক্যের সাজানোতেও সেই মমতা আছে। আগে আঘাতটা মেনে নেওয়া হলো, তারপর মনে করিয়ে দেওয়া হলো আগের বিজয়, কারণটা বলা হলো সবশেষে। সামনে কী ছিল, তার খবর দেয় এক সহীহ হাদীস, যদিও এখানে দেখা কোনো তাফসীর এ আয়াতে তা আনেনি। বুখারীতে (৪০৮১) আবু মূসা (রাঃ) নবী ﷺ-এর এক স্বপ্নের কথা বর্ণনা করেন। স্বপ্নে একটা তলোয়ারের ফলা ভেঙে যায়, সেটা ছিল উহুদে মুমিনদের উপর যা এসেছিল। তিনি আবার নাড়া দিতেই তলোয়ারটা আগের চেয়েও ভালো হয়ে যায়। সেটা ছিল আল্লাহর দেওয়া বিজয় আর মুমিনদের একত্র হওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Could Have Helped You",
+          "bn": "সাহায্য করার ক্ষমতা তাঁর ছিল"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha 'ala kulli shay'in qadir: Allah is over all things competent. At-Tabari reads it as power over all that He wills for His creation, pardon and punishment, favour and requital. Ibn Kathir and the Muyassar say that He does what He wills and decides what He intends, and none can overturn His judgement. Their fault was real, but the day never slipped out of His hand, and 3:166 says outright that what struck them came by His permission.",
+            "bn": "ইন্নাল্লাহা আলা কুল্লি শাইইন কাদীর: আল্লাহ সবকিছুর উপর ক্ষমতাবান। তাবারী বলেন, সৃষ্টির জন্য তিনি যা চান তার সবকিছুর উপরই তাঁর ক্ষমতা: ক্ষমা ও শাস্তি, অনুগ্রহ ও প্রতিফল। ইবন কাসীর ও মুয়াসসার বলেন, তিনি যা চান করেন, যা ইচ্ছা ফয়সালা দেন, তাঁর ফয়সালা উল্টে দেওয়ার কেউ নেই। তাঁদের ভুলটা সত্যি ছিল, কিন্তু দিনটা কখনো আল্লাহর হাতছাড়া হয়নি। ৩:১৬৬ সোজাসুজি বলে, তাঁদের উপর যা এসেছিল তা এসেছিল আল্লাহর অনুমতিতেই।"
+          },
+          {
+            "en": "As-Sa'di hears in it a warning against thinking ill of Allah. He was able to help you, he says, but His is the most complete wisdom in trying you and in what struck you. He quotes 47:4: had Allah willed, He could have taken vengeance on them Himself, but He tests some of you by means of others. So two thoughts that a hurt person may slide into are both closed off: that Allah could not prevent it, and that He had no purpose in it.",
+            "bn": "সা'দী এতে একটা সতর্কবার্তা শোনেন: আল্লাহ সম্পর্কে মন্দ ধারণা কোরো না। তিনি বলেন, আল্লাহ তোমাদের সাহায্য করতে পারতেন, কিন্তু তোমাদের পরীক্ষায় আর তোমাদের বিপদে আছে তাঁর পরিপূর্ণ হিকমত। এখানে তিনি ৪৭:৪ আয়াত আনেন: আল্লাহ চাইলে নিজেই তাদের কাছ থেকে প্রতিশোধ নিতে পারতেন, কিন্তু তিনি তোমাদের একজনকে দিয়ে আরেকজনকে পরীক্ষা করেন। কষ্টে থাকা মানুষের মন যে দুই দিকে গড়িয়ে যেতে পারে, দুটোই এতে বন্ধ হয়ে যায়: আল্লাহ এটা ঠেকাতে পারেননি, আর এতে তাঁর কোনো উদ্দেশ্য ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For My Mirror, Not Their Bedside",
+          "bn": "নিজের আয়নায়, অন্যের শিয়রে নয়"
+        },
+        "p": [
+          {
+            "en": "A boundary belongs here. This answer came by revelation, about one day, to people whose deeds Allah knew. No one today has such knowledge of another person's calamity. It may not be said to someone grieving, ill or in want that it is from yourself, and it may not be hinted either. In 3:146 the same surah uses the same verb for those who fought beside earlier prophets. They were struck in Allah's way, and the verse praises their steadfastness without naming any fault. 2:155 speaks of loss as a test.",
+            "bn": "এখানে একটা সীমারেখা টানা দরকার। এ জবাব এসেছিল ওহীর মাধ্যমে, একটিমাত্র দিন নিয়ে, এমন মানুষদের কাছে যাঁদের কাজ আল্লাহ জানতেন। অন্যের বিপদ সম্পর্কে এমন জ্ঞান আজ কারও নেই। যে শোকে আছে, অসুখে আছে বা অভাবে আছে, তাকে বলা যাবে না যে এটা তোমার নিজের কারণে। ইশারাতেও না। ৩:১৪৬ আয়াতে এই সূরাই একই ক্রিয়া ব্যবহার করে আগের নবীদের পাশে যাঁরা লড়েছিলেন তাঁদের জন্য। আল্লাহর পথে তাঁরা আঘাত পেয়েছিলেন, আর আয়াত তাঁদের অটল থাকার প্রশংসা করে, কোনো দোষের কথা তোলে না। ২:১৫৫ ক্ষতিকে বলে পরীক্ষা।"
+          },
+          {
+            "en": "What the verse leaves me is a question for my own use. As-Sa'di words it as an instruction: turn back on yourselves with the blame, and beware of the causes that bring ruin. So when something of mine fails, I can look for my part in it: a warning I waved away, or an agreed rule I dropped once things went well. Some losses will show me nothing of the kind, and then I need not invent a guilt. 42:30, which ends by saying that He pardons much, belongs beside this verse.",
+            "bn": "আমার জন্য আয়াতটি রেখে যায় একটা প্রশ্ন, নিজেকেই করার জন্য। সা'দী কথাটা বলেন নির্দেশের ভাষায়: দোষটা নিজেদের দিকেই ফেরাও, আর যেসব কারণ ধ্বংস ডেকে আনে তা থেকে সাবধান থাকো। তাই আমার কিছু ভেস্তে গেলে আমি নিজের অংশটুকু খুঁজতে পারি। কোনো সতর্কবাণী কি উড়িয়ে দিয়েছিলাম? সব ভালো চলছে দেখে ঠিক করা কোনো নিয়ম কি ছেড়ে দিয়েছিলাম? কিছু ক্ষতিতে এমন কিছুই পাওয়া যাবে না। তখন জোর করে অপরাধবোধ বানানোর দরকার নেই। ৪২:৩০ শেষ হয় এ কথা বলে যে তিনি অনেক কিছু ক্ষমা করে দেন। এ আয়াতের পাশে সেটিও থাকা চাই।"
+          },
+          {
+            "en": "And the looking inward is meant to lead somewhere. 3:172 finds believers of Uhud answering Allah and the Messenger ﷺ after injury had struck them. The verse gives no prayer of its own, but 3:147 keeps the words of believers before them, who asked forgiveness for their sins and their excess, and then for firm feet. Which loss am I still explaining by everyone's fault but mine? And whom have I hurt by explaining theirs to them?",
+            "bn": "নিজের ভেতরে তাকানোটা এখানেই শেষ নয়, সামনে এগোনোর জন্যই। ৩:১৭২ আয়াতে দেখি, আঘাত পাওয়ার পরও উহুদের মুমিনরা আল্লাহ ও রাসূল ﷺ-এর ডাকে সাড়া দিচ্ছেন। এ আয়াতে আলাদা কোনো দোয়া নেই। তবে ৩:১৪৭ ধরে রেখেছে আগের মুমিনদের কথা। তাঁরা মাফ চেয়েছিলেন নিজেদের গুনাহ আর বাড়াবাড়ির জন্য, তারপর চেয়েছিলেন পায়ের দৃঢ়তা। কোন ক্ষতির জন্য আমি এখনো নিজেকে বাদ দিয়ে সবাইকে দায়ী করছি? আর কার বিপদের কারণ তাকেই বোঝাতে গিয়ে আমি তাকে কষ্ট দিয়েছি?"
+          }
+        ]
+      }
+    ]
+  },
   "3:166-168": {
     "sections": [
       {
