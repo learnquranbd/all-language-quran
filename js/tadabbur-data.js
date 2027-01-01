@@ -77101,6 +77101,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh what is said before you weigh who says it, because a heart set on doubting would find a reason to doubt even an angel.",
     "lessonBn": "কে বলছে তা মাপার আগে কী বলা হচ্ছে তা মাপুন। যে মন সন্দেহ করবে বলেই ঠিক করেছে, সে ফেরেশতাকেও সন্দেহ করার অজুহাত খুঁজে পাবে।"
+  },
+  "3:192": {
+    "reflectionEn": "They have been looking at the sky, and the looking has turned into prayer. Protect us from the Fire, they say, and then they tell their Lord why it frightens them. They do not speak of heat. They speak of disgrace: to be uncovered, turned away, with no one able to step in. I know a small form of that fear. I have felt my face burn when something I hid came to light. Yet they bring this fear to the very One who could shame them, and they call Him our Lord. That is where the hope is. The cover I need is His to give, and the time to ask for it is now, while I can still ask.",
+    "reflectionBn": "তাঁরা আকাশের দিকে তাকিয়ে ছিলেন, আর সেই তাকানোই দোয়া হয়ে গেছে। আমাদের আগুন থেকে বাঁচান, এ কথা বলেই তাঁরা রবকে জানান আগুনকে কেন এত ভয়। উত্তাপের কথা তাঁরা বলেন না। বলেন লাঞ্ছনার কথা: সব ঢাকনা সরে যাওয়া, দূরে সরিয়ে দেওয়া, আর পাশে দাঁড়ানোর মতো কেউ না থাকা। এ ভয়ের ছোট একটা চেহারা আমি চিনি। লুকিয়ে রাখা কিছু ফাঁস হয়ে গেলে লজ্জায় আমারও মুখ পুড়েছে। অথচ যিনি লজ্জায় ফেলতে পারেন, তাঁরা ভয়টা নিয়ে গেছেন তাঁরই কাছে, আর তাঁকে ডেকেছেন আমাদের রব বলে। আশাটা এখানেই। যে আড়াল আমার দরকার, তা দেওয়ার মালিক তিনি। আর চাওয়ার সময় এখনই, যতক্ষণ চাইতে পারছি।",
+    "pointsEn": [
+      "What am I hiding from people that I have not yet spoken about honestly with Allah?",
+      "Do I fear being embarrassed in front of others more than I fear being disgraced before my Lord?",
+      "When I read about the Fire, do I think first of other people, or do I ask for my own safety?",
+      "Whose help am I quietly counting on to get me out of a wrong I should simply leave?",
+      "Is there someone whose fault I know, and whom I could protect from shame this week?"
+    ],
+    "pointsBn": [
+      "মানুষের কাছে এমন কী লুকিয়ে রেখেছি, যা নিয়ে আল্লাহর সঙ্গেও এখনো খোলাখুলি কথা বলিনি?",
+      "রবের সামনে লাঞ্ছিত হওয়ার চেয়ে মানুষের সামনে বিব্রত হওয়াকেই কি আমি বেশি ভয় পাই?",
+      "আগুনের কথা পড়লে আমার কি আগে অন্যদের কথা মনে আসে, নাকি নিজের নিরাপত্তা চাই?",
+      "যে অন্যায়টা সোজা ছেড়ে দিলেই হয়, তা থেকে বাঁচতে মনে মনে কার সাহায্যের ভরসায় বসে আছি?",
+      "কারও কোনো দোষ কি আমার জানা আছে, এ সপ্তাহে যাকে আমি লজ্জা থেকে বাঁচাতে পারি?"
+    ],
+    "lessonEn": "Let the fear of being disgraced before Allah send you to Him and not away from Him: ask Him now for His cover, and leave the wrong that would need it.",
+    "lessonBn": "আল্লাহর সামনে লাঞ্ছিত হওয়ার ভয় যেন আপনাকে তাঁর দিকেই নেয়, তাঁর থেকে দূরে নয়। এখনই তাঁর কাছে আড়াল চান, আর যে অন্যায়ের জন্য আড়াল লাগে তা ছেড়ে দিন।"
   }
 };
 

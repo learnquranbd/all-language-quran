@@ -18503,6 +18503,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:192": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Fear Behind the Plea",
+          "bn": "যে ভয় থেকে এই মিনতি"
+        },
+        "p": [
+          {
+            "en": "Rabbana innaka man tudkhili n-nara fa-qad akhzaytah, wa ma li-z-zalimina min ansar: our Lord, whoever You admit to the Fire, You have disgraced him, and for the wrongdoers there are no helpers. In 3:191 the people of understanding asked for something: protect us from the punishment of the Fire. These eleven Arabic words that follow contain no request. They tell Allah what He already knows, and the telling shows why the request was made.",
+            "bn": "রাব্বানা ইন্নাকা মান তুদখিলিন নারা ফাকাদ আখযাইতাহ, ওয়া মা লিয যালিমীনা মিন আনসার: হে আমাদের রব, আপনি যাকে আগুনে ঢোকান তাকে তো লাঞ্ছিতই করলেন, আর যালিমদের কোনো সাহায্যকারী নেই। ৩:১৯১ আয়াতে বোধসম্পন্ন মানুষেরা একটা জিনিস চেয়েছিলেন: আগুনের শাস্তি থেকে আমাদের বাঁচান। তার পরের এই ১১টি আরবি শব্দে কোনো চাওয়া নেই। আল্লাহ যা জানেন, তাঁরা তাঁকে তা-ই বলছেন। আর তাতেই বোঝা যায়, চাওয়াটা কেন এসেছিল।"
+          },
+          {
+            "en": "The Muyassar puts the request back into the sentence: our Lord, save us from the Fire, for whoever You admit to it because of his sins, You have exposed and humiliated. Ma'arif al-Qur'an counts the verse as a plea of its own, to be saved from the disgrace of the Hereafter, the second in a series of four; the reflection on 3:193 gives the count. So a sentence shaped like a statement was heard by both as a prayer. These people are not explaining the Fire. They are asking to be kept out of it.",
+            "bn": "মুয়াসসার চাওয়াটাকে বাক্যের ভেতর ফিরিয়ে আনে: হে আমাদের রব, আমাদের আগুন থেকে বাঁচান, কারণ গুনাহের দরুন যাকে আপনি সেখানে ঢোকান, তাকে তো উন্মোচিত ও অপমানিতই করলেন। মাআরিফুল কুরআন আয়াতটিকে আলাদা এক মিনতি হিসেবেই গোনে: আখিরাতের লাঞ্ছনা থেকে রক্ষা চাওয়া। চারটি চাওয়ার মধ্যে এটি দ্বিতীয়, পুরো হিসাব আছে ৩:১৯৩-এর আলোচনায়। বাক্যের গড়ন বিবৃতির মতো, তবু দুই তাফসীরই এতে দোয়া শুনেছে। এ মানুষেরা আগুনের ব্যাখ্যা দিচ্ছেন না। সেখান থেকে দূরে থাকতে চাইছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lowered, Ruined, or Laid Bare",
+          "bn": "অপমান, ধ্বংস, না উন্মোচন"
+        },
+        "p": [
+          {
+            "en": "What does akhzaytahu say? Al-Qurtubi begins with: You have abased him and humiliated him. From al-Mufaddal he adds: You have destroyed him. Then, as something said, he gives: You have exposed him and put him far away, for people say akhzahu Allah when Allah has distanced and detested someone. Al-Baghawi lists three senses, humiliated, destroyed and exposed. For the last he cites the plea of Lut (AS) in 11:78, do not disgrace me concerning my guests.",
+            "bn": "আখযাইতাহু শব্দে কী বলা হলো? কুরতুবী শুরু করেন এভাবে: আপনি তাকে হেয় করেছেন, অপমানিত করেছেন। মুফাদ্দাল থেকে তিনি যোগ করেন: আপনি তাকে ধ্বংস করেছেন। এরপর 'বলা হয়' বলে আনেন আরেকটি অর্থ: আপনি তাকে উন্মোচিত করেছেন, দূরে সরিয়ে দিয়েছেন। কারণ আল্লাহ যাকে দূর করে দেন ও ঘৃণা করেন, তার বেলায় লোকে বলে আখযাহুল্লাহ। বাগাভী তিনটি অর্থ দেন: অপমান, ধ্বংস ও উন্মোচন। শেষটির পক্ষে তিনি আনেন ১১:৭৮ আয়াতে লূত (আঃ)-এর অনুরোধ: আমার মেহমানদের ব্যাপারে আমাকে লাঞ্ছিত কোরো না।"
+          },
+          {
+            "en": "Others say before whom it happens. Ibn Kathir: You have humiliated him and made his disgrace visible to the people of the Gathering. Ma'arif al-Qur'an: he stands humiliated before the whole world. As-Sa'di looks at whose regard has been lost. Such a person has met with displeasure from Allah, from His angels and from His close friends, and has fallen into an exposure from which there is no escape. In these readings the pain this verse names is the pain of being seen, and of being turned away by those whose welcome mattered most.",
+            "bn": "ঘটনাটা কাদের সামনে ঘটে, অন্যরা সেটা বলেন। ইবন কাসীর: আপনি তাকে অপমানিত করেছেন, আর হাশরে সমবেত সবার সামনে তার লাঞ্ছনা প্রকাশ করে দিয়েছেন। মাআরিফুল কুরআন: গোটা দুনিয়ার সামনে সে অপদস্থ হয়ে দাঁড়ায়। সা'দী দেখেন, কাদের সন্তুষ্টি হারাল। এমন মানুষ আল্লাহর, তাঁর ফেরেশতাদের ও তাঁর প্রিয় বান্দাদের অসন্তুষ্টির মুখে পড়েছে। সে এমনভাবে উন্মোচিত হয়েছে, যা থেকে রেহাই নেই। এসব ব্যাখ্যায় আয়াতের কষ্টটা সবার চোখে ধরা পড়ার কষ্ট। যাঁদের কাছে ঠাঁই পাওয়া সবচেয়ে জরুরি ছিল, তাঁদের কাছ থেকে ফিরে আসার কষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Admitted, or Admitted for Ever",
+          "bn": "ঢোকা, নাকি চিরকাল থাকা"
+        },
+        "p": [
+          {
+            "en": "Does the sentence cover everyone who enters the Fire, even for a time? At-Tabari says the people of interpretation differed. The first group read it as: whoever You admit and cause to abide there for ever. A believer whose end is the Garden, they said, is not disgraced, even if he is punished with some of the punishment. At-Tabari relays this from Anas (RA), by way of Qatada: whoever You cause to abide. Ibn al-Musayyib said it is particular to those who do not come out. Ibn Jurayj said it is whoever abides in it.",
+            "bn": "কিছুকালের জন্য হলেও যে আগুনে ঢোকে, তার কথাও কি এ বাক্যে আছে? তাবারী বলেন, ব্যাখ্যাকারদের মধ্যে এ নিয়ে মতভেদ হয়েছে। একদল পড়েছেন এভাবে: যাকে আপনি সেখানে ঢুকিয়ে চিরকাল রাখেন। তাঁদের কথা, যে মুমিনের শেষ ঠিকানা জান্নাত, কিছুটা শাস্তি পেলেও সে লাঞ্ছিত নয়। কাতাদার সূত্রে আনাস (রাঃ) থেকে তাবারী এটি বর্ণনা করেন: যাকে আপনি চিরকাল রাখেন। ইবনুল মুসায়্যিব বলেছেন, কথাটি বিশেষভাবে তাদের নিয়ে, যারা সেখান থেকে বের হবে না। ইবন জুরাইজ বলেছেন, যে সেখানে চিরকাল থাকে, এ সে-ই।"
+          },
+          {
+            "en": "Al-Baghawi reports this reading from Anas (RA), Qatada and Ibn al-Musayyib. Al-Qurtubi states it as the intended meaning and names Anas (RA) for it. From Qatada he also passes on a remark about the letters: tudkhil, You admit, is tukhlid, You cause to abide, turned around. After Ibn al-Musayyib's view his text continues: and this is why the verse says that the wrongdoers have no helpers, meaning the disbelievers. On this reading the two halves of the verse speak about the same people, and the second half shows who the first one meant.",
+            "bn": "বাগাভী এই পাঠ আনেন আনাস (রাঃ), কাতাদা ও ইবনুল মুসায়্যিব থেকে। কুরতুবী একেই আয়াতের উদ্দেশ্য বলে জানান, আর নাম নেন আনাস (রাঃ)-এর। কাতাদা থেকে তিনি অক্ষর নিয়ে একটি মন্তব্যও শোনান: তুদখিল, অর্থাৎ আপনি ঢোকান, আসলে তুখলিদ শব্দের উল্টানো রূপ, যার অর্থ আপনি চিরকাল রাখেন। ইবনুল মুসায়্যিবের মতের পর তাঁর লেখা এগোয় এভাবে: এ কারণেই আয়াত বলেছে যালিমদের কোনো সাহায্যকারী নেই, অর্থাৎ কাফিরদের। এ পাঠে আয়াতের দুই অংশ একই মানুষদের কথা বলে। প্রথম অংশে কারা উদ্দেশ্য, দ্বিতীয় অংশ তা দেখিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question During Jabir's Umrah",
+          "bn": "জাবিরের উমরার সময় এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Others, at-Tabari continues, read the words as they stand: whoever enters, whether he abides there or not, has been disgraced by the punishment. For them he brings a visit. 'Amr ibn Dinar says that Jabir ibn 'Abdullah (RA) came to them for 'umrah, and that he and 'Ata' went to him. 'Amr recited this verse to him. The gist of Jabir's answer is that being burned by the Fire is disgrace indeed, and that something less than that is already disgrace.",
+            "bn": "তাবারী এরপর জানান, অন্যরা শব্দগুলো যেমন আছে তেমনই পড়েছেন: যে-ই ঢুকুক, চিরকাল থাকুক বা না থাকুক, শাস্তির কারণেই সে লাঞ্ছিত। তাঁদের পক্ষে তিনি এক সাক্ষাতের কথা আনেন। আমর ইবন দীনার বলেন, জাবির ইবন আবদুল্লাহ (রাঃ) উমরা করতে তাঁদের কাছে এসেছিলেন। তিনি আর আতা তাঁর কাছে গেলেন, আর আমর তাঁকে এ আয়াত শোনালেন। জাবিরের জবাবের সারকথা: আগুনে পোড়াটা লাঞ্ছনা তো বটেই, তার চেয়ে কম কিছুও লাঞ্ছনা।"
+          },
+          {
+            "en": "At-Tabari prefers this view, and his reason lies in the word itself. Khizy, he says, is nothing other than tearing away a person's cover and exposing him. Whoever is punished by his Lord in the Hereafter for his sins has been exposed by that very punishment, even if he is later brought out. The preference is at-Tabari's. Al-Qurtubi, as we saw, gives the other reading as the one intended. Both stand here with their names, and this reflection does not choose between them.",
+            "bn": "তাবারী এ মতটিকেই বেশি সঠিক মনে করেন, আর তাঁর যুক্তি শব্দটির ভেতরেই। তিনি বলেন, খিযয় মানে মানুষের পর্দা ছিঁড়ে ফেলা আর তাকে উন্মোচিত করা, এ ছাড়া কিছু নয়। আখিরাতে রব যাকে গুনাহের জন্য শাস্তি দেন, সেই শাস্তিই তাকে উন্মোচিত করে দেয়, পরে তাকে বের করে আনা হলেও। এ পছন্দ তাবারীর। কুরতুবী, যেমন দেখা গেল, অন্য পাঠটিকেই উদ্দেশ্য বলেন। দুটি মতই এখানে নিজ নিজ নামে রইল। এ আলোচনা কোনো একটিকে বেছে নেয় না।"
+          },
+          {
+            "en": "It helps to see how narrow the disagreement is. The first group speaks of a believer who is punished for a while and whose end is the Garden. The second speaks of one who does not abide there, and at-Tabari of one who is brought out. Neither side says that everyone who enters must stay. They differ over one word, whether disgrace is the right name for a punishment that ends. And under either reading, nobody has made that punishment sound small.",
+            "bn": "মতভেদটা কত ছোট জায়গায়, তা দেখে নেওয়া ভালো। প্রথম দল বলেন এমন মুমিনের কথা, যে কিছুকাল শাস্তি পায় আর যার শেষ ঠিকানা জান্নাত। দ্বিতীয় দল বলেন তার কথা, যে সেখানে চিরকাল থাকে না। তাবারী বলেন তার কথা, যাকে বের করে আনা হয়। যে ঢুকবে তাকে থেকেই যেতে হবে, এমন কথা কোনো পক্ষই বলে না। তাঁদের ভিন্নতা একটি শব্দ নিয়ে: যে শাস্তি একদিন শেষ হয়, তাকে লাঞ্ছনা বলা চলে কি না। আর দুই পাঠের কোনোটিতেই কেউ সেই শাস্তিকে হালকা করে দেখাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Set Beside Surah at-Tahrim",
+          "bn": "সূরা তাহরীমের পাশে রেখে"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi raises a question. In 66:8 there is a Day on which Allah will not disgrace the Prophet ﷺ and those who believed with him. Yet some people of faith enter the Fire, and this verse says that whoever enters it has been disgraced. How do the two fit? He answers with the first reading, that the disgrace meant here is for those who abide. Al-Qurtubi adds that some used the two verses to argue that anyone who enters the Fire could not have been a believer. He rejects this: the proofs stand that a grave sin does not remove the name of faith.",
+            "bn": "বাগাভী একটি প্রশ্ন তোলেন। ৬৬:৮ আয়াতে এমন এক দিনের কথা আছে, যেদিন আল্লাহ নবী ﷺ ও তাঁর সঙ্গের ঈমানদারদের লাঞ্ছিত করবেন না। অথচ ঈমানদারদের কেউ কেউ আগুনে ঢুকবে, আর এ আয়াত বলছে, যে ঢুকল সে লাঞ্ছিত। দুটো মেলে কীভাবে? তিনি প্রথম পাঠ দিয়ে জবাব দেন: এখানকার লাঞ্ছনা তাদের, যারা চিরকাল থাকবে। কুরতুবী জানান, কেউ কেউ আয়াত দুটি দিয়ে দাবি করেছে, আগুনে যে ঢোকে সে মুমিন হতেই পারে না। তিনি এ দাবি মানেন না। তাঁর কথা, বড় গুনাহ করলেও ঈমানের নাম মুছে যায় না, এর দলিল প্রতিষ্ঠিত।"
+          },
+          {
+            "en": "Al-Qurtubi then records another way through, from scholars of the Qur'an's meanings. Khizy can carry the sense of shame: khaziya is said of someone who felt ashamed, and he quotes a line of Dhu ar-Rummah for it. A believer's khizy on that Day would then be his shame at having entered, lasting until he comes out. For the disbelievers it is ruin in the Fire without death. He rests the difference on a narration of Abu Sa'id al-Khudri (RA) in Sahih Muslim (185), whose gist is in the reflection on 4:10.",
+            "bn": "কুরতুবী এরপর আরেকটি পথ দেখান, কুরআনের অর্থ নিয়ে যাঁরা কাজ করেছেন তাঁদের থেকে। খিযয় শব্দে লজ্জার অর্থও থাকতে পারে। কেউ লজ্জা পেলে বলা হয় খাযিয়া, এর প্রমাণে তিনি যুর রুম্মার একটি পঙ্‌ক্তি আনেন। তাহলে সেদিন মুমিনের খিযয় হলো আগুনে ঢোকার লজ্জা, যা বের হওয়া পর্যন্ত থাকবে। আর কাফিরদের বেলায় তা আগুনে এমন ধ্বংস, যাতে মৃত্যু নেই। এই তফাতের ভিত্তি তিনি রাখেন সহীহ মুসলিমে (১৮৫) আবু সাঈদ খুদরী (রাঃ)-এর একটি বর্ণনার উপর। তার সারকথা আছে ৪:১০-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Knows in Their Hearts",
+          "bn": "তাদের অন্তরে যা আছে, তিনি জানেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari preserves a conversation with al-Hasan, questioned by a man named al-Ash'ath. The intercession you speak of, he asked, is it true? Yes, said al-Hasan, it is true. The man then put to him this verse and 5:37, about those who want to leave the Fire and do not. Al-Hasan answered that the Fire has people who will not leave it, as Allah said. And those who entered and then came out? They had committed sins in the world, he said, and Allah admitted them for those sins. Then He brought them out because of the faith and the affirming of Him that He knows in their hearts.",
+            "bn": "তাবারী হাসানের সঙ্গে একটি কথোপকথন ধরে রেখেছেন। প্রশ্নকারীর নাম আশআস। তিনি জানতে চাইলেন, আপনি যে শাফাআতের কথা বলেন, তা কি সত্য? হাসান বললেন, হ্যাঁ, সত্য। লোকটি তখন এ আয়াত আর ৫:৩৭ তুলে ধরলেন, যেখানে আগুন থেকে বের হতে চেয়েও না পারার কথা আছে। হাসান বললেন, আগুনের এমন অধিবাসী আছে যারা বের হবে না, যেমন আল্লাহ বলেছেন। আর যারা ঢুকে পরে বের হলো? তিনি বললেন, তারা দুনিয়ায় গুনাহ করেছিল, সে কারণে আল্লাহ তাদের ঢুকিয়েছেন। তারপর তাদের অন্তরে যে ঈমান ও তাঁকে সত্য বলে মানা আছে বলে তিনি জানেন, তার কারণে বের করে এনেছেন।"
+          },
+          {
+            "en": "Al-Baghawi ends with a short report from Anas (RA), from the Prophet ﷺ, to the same effect, and names no collection. In Sahih al-Bukhari (7450), Anas (RA) narrates that the Prophet ﷺ said: \"Some people will be scorched by Hell (Fire) as a punishment for sins they have committed, and then Allah will admit them into Paradise by the grant of His Mercy. These people will be called, 'Al-Jahannamiyyin' (the people of Hell).\" The narration does not mention our verse; placing it here is our choice. It keeps the punishment real, and it ends in mercy.",
+            "bn": "বাগাভী শেষ করেন নবী ﷺ থেকে আনাস (রাঃ)-এর একই মর্মের ছোট একটি বর্ণনা দিয়ে, কোনো সংকলনের নাম নেন না। সহীহ বুখারীতে (৭৪৫০) আনাস (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"কিছু মানুষকে তাদের করা গুনাহের শাস্তি হিসেবে আগুনের আঁচ অবশ্যই লাগবে। তারপর আল্লাহ তাঁর রহমতের অনুগ্রহে তাদের জান্নাতে দাখিল করবেন। তাদের বলা হবে জাহান্নামিয়্যূন।\" (আমাদের অনুবাদ) বর্ণনাটিতে আমাদের আয়াতের উল্লেখ নেই, এখানে আনা আমাদের সিদ্ধান্ত। এতে শাস্তি সত্যিই শাস্তি, আর শেষটা রহমতে।"
+          },
+          {
+            "en": "One sound narration does have this verse recited in it. In Sahih Muslim (191), Yazid al-Faqir puts 3:192 to Jabir (RA) as an objection, on hearing him narrate that some people will come out of the Fire. Jabir does not argue over the verse. He asks whether Yazid has heard of the station of Muhammad ﷺ, and says that it is the praised station by which Allah brings out those He brings out. The reflection on 5:37 follows that meeting, and what it changed in Yazid.",
+            "bn": "একটি সহীহ বর্ণনায় অবশ্য এ আয়াতই পড়া হয়েছে। সহীহ মুসলিমে (১৯১) জাবির (রাঃ) বলছিলেন, কিছু মানুষ আগুন থেকে বের হবে। তা শুনে ইয়াযীদ আল-ফাকীর আপত্তি হিসেবে ৩:১৯২ তুলে ধরেন। জাবির আয়াতটি নিয়ে তর্কে যান না। তিনি জানতে চান, ইয়াযীদ মুহাম্মদ ﷺ-এর মাকামের কথা শুনেছেন কি না। তারপর বলেন, এ-ই সেই প্রশংসিত মাকাম, যার মাধ্যমে আল্লাহ যাদের বের করার তাদের বের করে আনেন। সেই সাক্ষাৎ আর ইয়াযীদের বদলে যাওয়ার কথা আছে ৫:৩৭-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No One Against Him",
+          "bn": "তাঁর বিরুদ্ধে কেউ নেই"
+        },
+        "p": [
+          {
+            "en": "Wa ma li-z-zalimina min ansar: and for the wrongdoers there are no helpers. At-Tabari explains: whoever went against Allah's command and disobeyed Him has no one able to help him against Allah, to push His punishment away or to rescue him from it. Ibn Kathir places it on the Day of Resurrection: no one can shelter them from You, and they cannot turn aside from what You have willed for them. The same words close 2:270 and 5:72, and the reflection on 2:270 explains the noun ansar.",
+            "bn": "ওয়া মা লিয যালিমীনা মিন আনসার: আর যালিমদের কোনো সাহায্যকারী নেই। তাবারীর ব্যাখ্যা: যে আল্লাহর হুকুমের বিরুদ্ধে গেল ও তাঁর নাফরমানি করল, তার এমন কেউ নেই যে আল্লাহর বিরুদ্ধে তাকে সাহায্য করবে, তাঁর শাস্তি ঠেকাবে বা তা থেকে উদ্ধার করবে। ইবন কাসীর কথাটাকে কিয়ামতের দিনে রাখেন: আপনার হাত থেকে তাদের আশ্রয় দেওয়ার কেউ নেই, আর আপনি তাদের জন্য যা চেয়েছেন তা এড়ানোর পথও নেই। একই কথায় শেষ হয়েছে ২:২৭০ আর ৫:৭২। আনসার শব্দটির ব্যাখ্যা আছে ২:২৭০-এর আলোচনায়।"
+          },
+          {
+            "en": "Who are the wrongdoers? Al-Qurtubi's text has the disbelievers. At-Tabari's wording takes in whoever disobeyed, and the Muyassar says the sinners who wronged themselves. As-Sa'di hears a cause in the word: they entered the Fire through their own wrongdoing. Nor does the clause cancel intercession, since al-Hasan, asked with this verse in front of him, called it true. At-Tabari's phrase is help against Allah. Intercession is something else, and 2:255 says that no one intercedes with Him except by His permission. That comparison is ours.",
+            "bn": "যালিম কারা? কুরতুবীর লেখায় আছে কাফিররা। তাবারীর কথায় যে-ই নাফরমানি করেছে সে-ই পড়ে, আর মুয়াসসার বলে সেই গুনাহগারদের কথা, যারা নিজেদের উপর যুলুম করেছে। সা'দী শব্দটিতে কারণ শুনতে পান: নিজেদের যুলুমের কারণেই তারা আগুনে ঢুকেছে। এ কথায় শাফাআত বাতিলও হয় না, কারণ এ আয়াত সামনে রেখেই হাসানকে জিজ্ঞেস করা হয়েছিল, আর তিনি শাফাআতকে সত্য বলেছেন। তাবারী বলেছেন আল্লাহর বিরুদ্ধে সাহায্যের কথা। শাফাআত অন্য জিনিস। ২:২৫৫ বলছে, তাঁর অনুমতি ছাড়া কেউ তাঁর কাছে সুপারিশ করে না। এ তুলনা আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said About No One Else",
+          "bn": "অন্য কারও নামে বলা নয়"
+        },
+        "p": [
+          {
+            "en": "The verse says whoever, and leaves it there. None of the commentaries read here puts a name to it. It describes what the text describes, and it licenses nothing against any living person or community. No reader can point at someone, alive or dead, and say that Allah has disgraced this person. The speakers do not point either. They are people who remember Allah standing, sitting and lying down, and they have just asked to be saved from this very danger themselves.",
+            "bn": "আয়াতটি বলে 'যাকে', আর সেখানেই থামে। এখানে পড়া কোনো তাফসীরই তাতে কারও নাম বসায়নি। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। জীবিত বা মৃত কারও দিকে আঙুল তুলে কোনো পাঠক বলতে পারেন না, একেই আল্লাহ লাঞ্ছিত করেছেন। যাঁরা কথাটা বলছেন, তাঁরাও কারও দিকে আঙুল তোলেন না। তাঁরা দাঁড়িয়ে, বসে ও শুয়ে আল্লাহকে স্মরণ করা মানুষ। যে বিপদের কথা বলছেন, একটু আগেই তা থেকে নিজেদের জন্য রক্ষা চেয়েছেন।"
+          },
+          {
+            "en": "And the prayer was answered. In 3:194 the word of their fear becomes a request, do not disgrace us on the Day of Resurrection, and 3:195 opens with their Lord answering them. In that answer stands la-udkhilannahum, I will surely admit them, to gardens beneath which rivers flow. It is the verb of our verse, tudkhil, with another destination. They had said, whoever You admit to the Fire; they heard, I will admit them to gardens. The link is our own reading of the words, but the promise is in the text.",
+            "bn": "আর সে দোয়া কবুল হয়েছে। তাঁদের ভয়ের শব্দটিই ৩:১৯৪-এ চাওয়া হয়ে যায়: কিয়ামতের দিন আমাদের লাঞ্ছিত করবেন না। ৩:১৯৫ শুরু হয় তাঁদের রবের সাড়া দিয়ে। সেই জবাবে আছে লাউদখিলান্নাহুম, আমি অবশ্যই তাদের দাখিল করব, এমন জান্নাতে যার নিচ দিয়ে নদী বয়ে যায়। আমাদের আয়াতের তুদখিল ক্রিয়াটিই ফিরে এসেছে, শুধু গন্তব্য আলাদা। তাঁরা বলেছিলেন, আপনি যাকে আগুনে ঢোকান। শুনলেন, আমি তাদের জান্নাতে ঢোকাব। শব্দের এই যোগসূত্র আমাদের নিজেদের পাঠ, তবে প্রতিশ্রুতিটা আয়াতেই আছে।"
+          },
+          {
+            "en": "In Sahih al-Bukhari (1198) Ibn 'Abbas (RA) tells of a night when the Prophet ﷺ woke, wiped the sleep from his face and recited the last ten verses of Al 'Imran, this one among them, before he prayed. The reflection on 3:190 and 3:191 has an account of that night. So the sentence can be said in the dark by anyone who cannot sleep for shame. Name to Allah what you would hate to have uncovered, ask Him to forgive it, and leave it. Then, if you know another person's fault, keep it covered.",
+            "bn": "সহীহ বুখারীতে (১১৯৮) ইবন আব্বাস (রাঃ) এক রাতের কথা বলেন। নবী ﷺ জেগে উঠে মুখ থেকে ঘুমের রেশ মুছলেন, আলে ইমরানের শেষ দশ আয়াত পড়লেন, তারপর নামাজে দাঁড়ালেন। এ আয়াতও সেই দশটির একটি। সে রাতের একটি বিবরণ আছে ৩:১৯০ ও ৩:১৯১-এর আলোচনায়। লজ্জায় যার ঘুম আসে না, সে-ও তাই অন্ধকারে এ কথাটা বলতে পারে। যা ফাঁস হলে আপনার সহ্য হবে না, তা আল্লাহর কাছে খুলে বলুন, মাফ চান, আর ছেড়ে দিন। তারপর অন্য কারও দোষ জানা থাকলে সেটাও ঢেকে রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "3:193": {
     "sections": [
       {
