@@ -78341,6 +78341,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Every cover over you, from roof to sleeve, was given before you noticed it. Thank Allah for it, and share some shade with those who have none, without looking down on them.",
     "lessonBn": "মাথার ছাদ থেকে গায়ের জামা, আপনার প্রতিটি আড়াল আপনি খেয়াল করার আগেই দেওয়া হয়েছে। এর জন্য আল্লাহর শোকর করুন, আর যার আড়াল নেই তাকে ছোট না ভেবে নিজের ছায়ার ভাগ দিন।"
+  },
+  "17:38": {
+    "reflectionEn": "A long list has just ended: worship, parents, kin, spending, children, chastity, life, the orphan, promises, measure, knowledge, the way I walk. Now one short sentence looks back over it and says how the evil in it stands with my Lord: detested. I usually sort my wrongs by how they look to me, or to people. Some are shameful, some are only habits, some nobody noticed. This verse moves the scale out of my hands. A harsh word to my mother, a promise quietly dropped, a proud step: each is weighed with Him, not by my mood. Good commands have a bad side too, the side where I leave them undone. So before asking who saw it, I can ask what He thinks of it.",
+    "reflectionBn": "লম্বা একটা তালিকা এইমাত্র শেষ হলো: ইবাদত, মা-বাবা, আত্মীয়, খরচ, সন্তান, সতীত্ব, মানুষের জীবন, এতিম, ওয়াদা, মাপজোখ, জ্ঞান, এমনকি হাঁটার ভঙ্গি। এবার ছোট্ট একটা বাক্য পেছন ফিরে তাকায়, আর বলে দেয় এর মন্দ দিকটা আমার রবের কাছে কেমন: ঘৃণিত। আমি সাধারণত নিজের ভুলগুলো সাজাই আমার চোখে বা মানুষের চোখে কেমন লাগে তা দেখে। কোনোটা লজ্জার, কোনোটা নিছক অভ্যাস, কোনোটা কেউ টেরই পায়নি। এ আয়াত দাঁড়িপাল্লাটা আমার হাত থেকে সরিয়ে নেয়। মায়ের সঙ্গে একটা কড়া কথা, চুপচাপ ভুলে যাওয়া একটা ওয়াদা, অহংকারের একটা পদক্ষেপ: সবই মাপা হয় তাঁর কাছে, আমার মেজাজ দিয়ে নয়। ভালো কাজের আদেশেরও একটা মন্দ দিক আছে, সেটা হলো কাজটা না করে ফেলে রাখা। তাই কে দেখল, সে প্রশ্নের আগে আমি জিজ্ঞেস করতে পারি, তিনি একে কেমন দেখেন।",
+    "pointsEn": [
+      "Which wrong have I filed under 'just a habit' because nobody around me minds it?",
+      "Reading back from 17:22 to 17:37, which one line makes me want to hurry past it?",
+      "Is there a good command I am breaking simply by leaving it undone: a parent not called, a promise not kept?",
+      "When I give something up, is it because people might find out, or because my Lord detests it?",
+      "What would I drop this week if I cared about it as much as He does?"
+    ],
+    "pointsBn": [
+      "আশপাশের কেউ কিছু মনে করে না বলে কোন অন্যায়টাকে আমি 'ও তো অভ্যাস' বলে পাশে সরিয়ে রেখেছি?",
+      "১৭:২২ থেকে ১৭:৩৭ পর্যন্ত আবার পড়লে কোন কথাটার কাছে এসে তাড়াতাড়ি পার হয়ে যেতে ইচ্ছা করে?",
+      "এমন কোনো ভালো আদেশ কি আছে, যা আমি শুধু ফেলে রেখেই ভাঙছি: মা-বাবার খোঁজ না নেওয়া, কথা দিয়ে কথা না রাখা?",
+      "কোনো কিছু ছাড়লে কেন ছাড়ি: মানুষ জেনে ফেলবে বলে, নাকি আমার রব তা ঘৃণা করেন বলে?",
+      "তিনি যতটা অপছন্দ করেন, আমিও ততটা গুরুত্ব দিলে এ সপ্তাহে কোন জিনিসটা ছেড়ে দিতাম?"
+    ],
+    "lessonEn": "Judge a wrong by how it stands with your Lord, not by how small it feels or who noticed it; leave it because He detests it.",
+    "lessonBn": "কোনো অন্যায় কত ছোট মনে হলো বা কে দেখল, তা দিয়ে তাকে মাপবেন না; আপনার রবের কাছে তা কেমন, সেটা দেখুন, আর তিনি ঘৃণা করেন বলেই তা ছেড়ে দিন।"
   }
 };
 

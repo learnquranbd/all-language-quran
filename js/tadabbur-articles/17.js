@@ -4479,6 +4479,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:38": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words Look Back",
+          "bn": "সাত শব্দে পেছন ফিরে দেখা"
+        },
+        "p": [
+          {
+            "en": "Kullu dhalika kana sayyi'uhu 'inda rabbika makruha: all of that, its evil is detested in the sight of your Lord. The sentence has seven Arabic words and adds no new command. It turns round and looks at what has been said: worship, parents, kin, spending, children, chastity, life, the orphan, promises, measure, knowledge, and last, in 17:37, the proud walk. Then 17:39 gives the whole passage its name, wisdom. Both of those verses have reflections of their own; here we stay with the verdict that stands between them.",
+            "bn": "কুল্লু যালিকা কানা সাইয়িউহু ইনদা রাব্বিকা মাকরুহা: এ সবকিছুর যা মন্দ, তা আপনার রবের কাছে ঘৃণিত। আরবিতে মাত্র সাতটি শব্দ, নতুন কোনো আদেশ নেই। বাক্যটি ঘুরে দাঁড়িয়ে আগের কথাগুলোর দিকে তাকায়: ইবাদত, মা-বাবা, আত্মীয়, খরচ, সন্তান, সতীত্ব, জীবন, এতিম, ওয়াদা, মাপ, জ্ঞান, আর সবশেষে ১৭:৩৭ আয়াতের অহংকারী হাঁটা। এরপর ১৭:৩৯ পুরো অংশটার নাম দেয় হিকমাহ, প্রজ্ঞা। ওই দুই আয়াতের আলাদা আলোচনা আছে। এখানে আমরা থাকছি মাঝখানের রায়টির সঙ্গে।"
+          },
+          {
+            "en": "Everything in the verse hangs on a small pointing word. Dhalika, that, is singular, yet many matters lie behind it. Al-Qurtubi explains that the word serves for one thing or many, for feminine or masculine, and that here it points to the sum of what came before, what was commanded and what was forbidden. That last phrase raises the question the commentators spend most of their effort on. If the list contains good deeds as well as bad ones, what exactly is being called evil?",
+            "bn": "আয়াতের সবকিছু ঝুলে আছে ছোট্ট একটা ইশারার শব্দে। যালিকা, 'ওটা', একবচন। অথচ তার পেছনে রয়েছে অনেকগুলো বিষয়। কুরতুবী বলেন, শব্দটি এক বা বহু, স্ত্রী বা পুরুষ, সবকিছুর জন্যই চলে। এখানে তা ইশারা করছে আগের সব কথার দিকে, যা আদেশ করা হয়েছে আর যা নিষেধ করা হয়েছে, দুটোর দিকেই। এখান থেকেই উঠে আসে সেই প্রশ্ন, যার পেছনে তাফসীরকারেরা সবচেয়ে বেশি শ্রম দিয়েছেন। তালিকায় যদি মন্দের সঙ্গে ভালো কাজও থাকে, তাহলে মন্দ বলা হচ্ছে ঠিক কোনটাকে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Its Evil, or Simply Evil",
+          "bn": "তার মন্দটুকু, নাকি পুরোটাই মন্দ"
+        },
+        "p": [
+          {
+            "en": "The answer depends first on how one word is recited, and two readings have come down. One is sayyi'uhu, with the word joined to a pronoun: its evil, the bad part of all that. Al-Qurtubi names its readers: 'Asim, Ibn 'Amir, Hamzah, al-Kisa'i and Masruq. The other is sayyi'atan, with a final n and no pronoun: all of that is an evil. He gives this one to Ibn Kathir, Nafi' and Abu 'Amr. That Ibn Kathir is the early reciter, not the commentator quoted below.",
+            "bn": "উত্তরটা প্রথমে নির্ভর করে একটা শব্দ কীভাবে পড়া হয় তার উপর। দুটি কিরাআত চলে এসেছে। একটি সাইয়িউহু, শব্দের সঙ্গে সর্বনাম জোড়া: তার মন্দটুকু, অর্থাৎ ওই সবকিছুর খারাপ অংশ। কুরতুবী এর পাঠকদের নাম দেন: আসিম, ইবন আমির, হামযা, কিসাঈ ও মাসরূক। অন্যটি সাইয়িআতান, শেষে তানবীন, সর্বনাম নেই: ওই সবকিছুই মন্দ কাজ। এটি তিনি দেন ইবন কাসীর, নাফি ও আবু আমরের নামে। এই ইবন কাসীর প্রাচীন যুগের কারী, নিচে যে তাফসীরকারের কথা আসবে তিনি নন।"
+          },
+          {
+            "en": "At-Tabari maps the same split by city instead of by name. Some readers of Madinah and most of Kufah read its evil; most readers of Madinah and Basrah, and some of Kufah, read an evil. Al-Baghawi credits the first to Ibn 'Amir and the people of Kufah, and the second to the rest. So neither reading is a curiosity from the margins. Most of the readers of a great city stood behind each of them, and each side could say what it understood by the word all.",
+            "bn": "একই ভাগটা তাবারী দেখান নাম দিয়ে নয়, শহর দিয়ে। মদীনার কিছু কারী আর কুফার অধিকাংশ পড়েন 'তার মন্দটুকু'। মদীনা ও বসরার অধিকাংশ কারী আর কুফার কেউ কেউ পড়েন 'মন্দ কাজ'। বাগাভী প্রথমটি দেন ইবন আমির ও কুফাবাসীর নামে, দ্বিতীয়টি বাকিদের নামে। কাজেই কোনো কিরাআতই প্রান্তের অচেনা কিছু নয়। দুটোরই পেছনে দাঁড়িয়ে আছেন বড় বড় শহরের অধিকাংশ কারী, আর 'সবকিছু' বলতে কী বোঝায়, দুই দলই তা বুঝিয়ে বলতে পেরেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Does 'All' Begin?",
+          "bn": "'সবকিছু' শুরু কোথা থেকে?"
+        },
+        "p": [
+          {
+            "en": "With its evil, the net is cast widest. At-Tabari, al-Baghawi and Ibn Kathir all say that on this reading the word all reaches back to 17:23, your Lord has decreed that you worship none but Him. Goodness to parents is in there, and the relative's right, and the wing lowered in mercy. None of these is evil, so the verse says only that whatever is bad in the whole collection is detested. Al-Muyassar explains it in the same spirit: of all the commands and prohibitions mentioned, Allah detests what is evil.",
+            "bn": "'তার মন্দটুকু' পড়লে জাল পড়ে সবচেয়ে বড় জায়গা জুড়ে। তাবারী, বাগাভী ও ইবন কাসীর তিনজনই বলেন, এই কিরাআতে 'সবকিছু' পেছনে গিয়ে ঠেকে ১৭:২৩ আয়াতে: আপনার রব ফয়সালা দিয়েছেন, তাঁকে ছাড়া কারও ইবাদত করবে না। সেখানে মা-বাবার সঙ্গে ভালো ব্যবহার আছে, আত্মীয়ের হক আছে, মমতায় নামিয়ে দেওয়া ডানা আছে। এর কোনোটাই মন্দ নয়। তাই আয়াত বলছে শুধু এটুকু: পুরো সংগ্রহের মধ্যে যা মন্দ, তা ঘৃণিত। মুয়াসসারের ব্যাখ্যাও একই সুরের: যত আদেশ-নিষেধ এসেছে, তার মন্দ দিকটা আল্লাহ অপছন্দ করেন।"
+          },
+          {
+            "en": "With an evil, the net must be smaller, because everything inside it has to be bad. Those same commentators say its readers started from 17:31, do not kill your children for fear of want, and held that from there to here there is evil with no good in it. Al-Qurtubi relates that view too, but first gives a narrower reach: the speech paused at the end of 17:35, finer in outcome, and began again with do not follow what you do not know and do not walk in pride. All of that then means these last prohibitions.",
+            "bn": "'মন্দ কাজ' পড়লে জালটা ছোট হতেই হয়, কারণ ভেতরের সবকিছুকেই তখন মন্দ হতে হবে। ওই তাফসীরকারেরাই বলেন, এই কিরাআতের পাঠকেরা শুরু ধরেছেন ১৭:৩১ থেকে: অভাবের ভয়ে সন্তানদের হত্যা করো না। তাঁদের কথা, সেখান থেকে এ পর্যন্ত যা আছে তা মন্দ, তাতে ভালো কিছু নেই। কুরতুবী এ মতটিও আনেন, তবে তার আগে আনেন আরও ছোট এক পরিধি: ১৭:৩৫ আয়াতের শেষে, 'পরিণামে উত্তম' কথাটিতে, বক্তব্য থেমে গেছে। তারপর নতুন করে শুরু হয়েছে: যা জানো না তার পিছু নিয়ো না, আর অহংকারে হেঁটো না। 'সবকিছু' তখন শেষের এই নিষেধগুলো।"
+          },
+          {
+            "en": "As-Sa'di does not discuss the recitation, but he draws the circle in his own way. All that, he says, means what Allah forbade in the preceding verses, starting from the ban on setting up another god beside Him, which is 17:22, then undutifulness to parents and whatever is joined to it. Notice how he names the parents: not the kindness that was commanded, but the undutifulness that it rules out. Read like that, even the positive commands in the list have something in them to be detested.",
+            "bn": "সা'দী কিরাআত নিয়ে কথা বলেন না, তবে বৃত্তটা আঁকেন নিজের মতো করে। তাঁর কথায়, 'সবকিছু' মানে আগের আয়াতগুলোতে আল্লাহ যা নিষেধ করেছেন। শুরু আল্লাহর সঙ্গে অন্য ইলাহ দাঁড় করানোর নিষেধ থেকে, অর্থাৎ ১৭:২২; তারপর মা-বাবার অবাধ্যতা, আর তার সঙ্গে যা কিছু যুক্ত। মা-বাবার কথাটা তিনি কীভাবে বলেন, খেয়াল করুন। যে সদাচরণের আদেশ এসেছে তার নাম নেননি, নিয়েছেন যে অবাধ্যতা নিষিদ্ধ হলো তার নাম। এভাবে পড়লে তালিকার ভালো আদেশগুলোর ভেতরেও ঘৃণা করার মতো কিছু পাওয়া যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Gives His Reasons",
+          "bn": "তাবারী কেন একটি বেছে নিলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out both sides before he chooses. Those who read its evil argued from the contents: the passage orders fine things, such as goodness to parents and giving the relative his right, so not everything in it is a prohibition of something bad. Those who read an evil argued from their starting point: from 17:31 onwards, they said, there is only evil. He then prefers the first, as the closer of the two, in his view, to what is right, and he gives two grounds for it.",
+            "bn": "বেছে নেওয়ার আগে তাবারী দুই পক্ষের কথাই সামনে রাখেন। যাঁরা 'তার মন্দটুকু' পড়েন, তাঁদের যুক্তি বিষয়বস্তু থেকে। এ অংশে সুন্দর কাজের আদেশ আছে, যেমন মা-বাবার সঙ্গে সদাচরণ আর আত্মীয়কে তার হক দেওয়া। তাই এর সবটা মন্দ থেকে নিষেধ নয়। যাঁরা 'মন্দ কাজ' পড়েন, তাঁদের যুক্তি শুরুর জায়গা থেকে: ১৭:৩১ থেকে পরের অংশে কেবল মন্দই আছে। এরপর তাবারী প্রথমটিকে এগিয়ে রাখেন, বলেন তাঁর কাছে দুটির মধ্যে এটিই সঠিকের বেশি কাছাকাছি, আর এর পক্ষে দুটি কারণ দেন।"
+          },
+          {
+            "en": "The first is that the list holds both things commanded and things forbidden. The second is where the list starts: the charge and covenant open at your Lord has decreed, he says, and do not kill your children is only joined on to what went before it, so nobody should begin counting there. Al-Qurtubi reports that Abu 'Ubayd chose this reading too, and explains that the whole cannot be called evil without sweeping what was commanded in with what was forbidden. Their preference is theirs; the other reading still has its readers and its own sense.",
+            "bn": "প্রথম কারণ, তালিকায় আদেশ ও নিষেধ দুটোই আছে। দ্বিতীয় কারণ, তালিকার শুরু। তাঁর কথায়, এই অসিয়ত ও অঙ্গীকার শুরু হয়েছে 'আপনার রব ফয়সালা দিয়েছেন' থেকে। 'সন্তানদের হত্যা করো না' তো কেবল আগের কথার সঙ্গে জুড়ে দেওয়া, কাজেই গোনা সেখান থেকে শুরু হয় না। কুরতুবী জানান, আবু উবাইদও এই কিরাআত বেছে নিয়েছেন। তিনি বুঝিয়ে দেন, সবটাকে মন্দ বললে আদেশ করা কাজও নিষিদ্ধ কাজের দলে ঢুকে পড়ে। পছন্দটা তাঁদের। অন্য কিরাআতেরও পাঠক আছেন, নিজস্ব অর্থও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Masculine Word at the End",
+          "bn": "শেষ শব্দটি কেন পুংলিঙ্গ"
+        },
+        "p": [
+          {
+            "en": "The second reading leaves a puzzle for the grammarians. Sayyi'ah is feminine, so if makruh simply described it, one would expect makruhah. At-Tabari says that wording would go against the written copies of the Muslims, so whoever reads an evil must take detested as placed first in meaning: all of that was detested, an evil. Al-Baghawi repeats this and offers two more ways out. The sentence may be saying two things, that it was an evil and that it was detested; or sayyi'ah carries the sense of dhanb, sin, which is masculine.",
+            "bn": "দ্বিতীয় কিরাআতে একটা ধাঁধা থেকে যায়, ব্যাকরণবিদেরা তা নিয়ে মন দিয়ে ভেবেছেন। সাইয়িআহ স্ত্রীলিঙ্গ। মাকরূহ যদি সরাসরি তার বিশেষণ হতো, তাহলে শব্দটা হওয়ার কথা মাকরূহাহ। তাবারী বলেন, তেমন পাঠ মুসলমানদের মুসহাফের বিপরীত। তাই যিনি 'মন্দ কাজ' পড়বেন, তাঁকে 'ঘৃণিত' কথাটা অর্থের দিক থেকে আগে ধরতে হবে: ওই সবকিছু ছিল ঘৃণিত, মন্দ কাজ। বাগাভীও এ কথা বলেন, সঙ্গে আরও দুটি পথ দেখান। হয় বাক্যে দুটি কথা আছে: তা মন্দ ছিল, আর তা ঘৃণিত ছিল। নয়তো সাইয়িআহ এখানে যান্‌ব, গুনাহ, অর্থে এসেছে, আর সে শব্দ পুংলিঙ্গ।"
+          },
+          {
+            "en": "Al-Qurtubi lays out a longer menu. Detested may be a substitute for evil and not its adjective, or a second predicate that follows the wording of all. Some did call it an adjective, since the feminine here is not a natural one; Abu 'Ali al-Farisi judged that weak, and allowed instead a substitute or a description of circumstance. With the first reading, its evil, the knot never forms, because both words are masculine. Whichever road is taken, the sentence lands in the same place: with your Lord, this is hated.",
+            "bn": "কুরতুবী আরও লম্বা তালিকা দেন। 'ঘৃণিত' শব্দটি 'মন্দ'-এর বিশেষণ না হয়ে তার বদলি হতে পারে। আবার 'সবকিছু' শব্দের রূপ ধরে দ্বিতীয় বিধেয়ও হতে পারে। কেউ কেউ একে বিশেষণই বলেছেন, কারণ এখানকার স্ত্রীলিঙ্গ প্রকৃত স্ত্রীলিঙ্গ নয়। আবু আলী ফারিসী সে মতকে দুর্বল বলেন, আর তার জায়গায় বদলি বা অবস্থার বর্ণনা হওয়ার সুযোগ রাখেন। প্রথম কিরাআতে, 'তার মন্দটুকু' পড়লে, এ গিঁট পড়েই না, কারণ দুটি শব্দই পুংলিঙ্গ। যে পথেই যান, বাক্যটি পৌঁছায় একই জায়গায়: আপনার রবের কাছে এটা ঘৃণিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Good Command's Other Side",
+          "bn": "ভালো আদেশের উল্টো পিঠ"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an takes up the same difficulty from the side of practice. What was forbidden in these verses is plainly repugnant, it says. But what of the commands to honour the rights of parents and relatives and to keep promises? There too, it answers, the aim is to avoid doing the opposite: hurting parents, breaking off from relatives, going back on solemn promises. Every good command in the list has a reverse side, and the word detested falls on that side.",
+            "bn": "মাআরিফুল কুরআন একই প্রশ্ন তোলে আমলের দিক থেকে। এ আয়াতগুলোতে যা নিষেধ করা হয়েছে, তার কদর্যতা তো স্পষ্ট। কিন্তু মা-বাবা ও আত্মীয়ের হক আদায় আর ওয়াদা পূরণের যে আদেশ, তার বেলায় কী হবে? জবাব হলো, সেখানেও উদ্দেশ্য উল্টো কাজটা থেকে বাঁচা: মা-বাবাকে কষ্ট দেওয়া, আত্মীয়তা ছিন্ন করা, পাকা কথা দিয়ে ফিরে যাওয়া। তালিকার প্রতিটি ভালো আদেশেরই একটা উল্টো পিঠ আছে। 'ঘৃণিত' কথাটা গিয়ে পড়ে সেই পিঠে।"
+          },
+          {
+            "en": "That is worth carrying home, because most of us search ourselves only for the things we did. I did not kill, I did not steal, I cheated nobody. Yet a parent can be hurt by a phone that never rings, and a promise can be broken without a single word being said. On this explanation the verse also looks at the empty places, the good that was asked for and left lying there. Leaving is an act too, and it has a standing with my Lord.",
+            "bn": "কথাটা মনে গেঁথে নেওয়ার মতো, কারণ আমরা বেশির ভাগ সময় নিজের হিসাব নিই শুধু যা করেছি তা দিয়ে। খুন করিনি, চুরি করিনি, কাউকে ঠকাইনি। অথচ যে ফোনটা কখনো বাজে না, তাতেও মা-বাবা কষ্ট পান। একটা শব্দ না বলেও ওয়াদা ভেঙে যায়। এই ব্যাখ্যা মানলে আয়াতটি ফাঁকা জায়গাগুলোর দিকেও তাকায়, যেখানে ভালো কিছু চাওয়া হয়েছিল আর আমরা ফেলে রেখেছি। ফেলে রাখাও একটা কাজ, আর আমার রবের কাছে তারও একটা মূল্যায়ন আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Detested Is Not a Mild Word",
+          "bn": "'ঘৃণিত' কোনো হালকা শব্দ নয়"
+        },
+        "p": [
+          {
+            "en": "Readers who know the language of law may hear makruh as the milder label, below the forbidden. Ma'arif al-Qur'an heads that off: here the word has its general sense, detestable, and covers both what is haram and what is makruh. The list itself includes killing and zina. The commentators gloss the word with their Lord's displeasure. Ibn Kathir: He does not love it and is not pleased with it. Al-Qurtubi: evil is what Allah is not pleased with and does not command. At-Tabari: He dislikes it, forbids it and is not pleased with it, so beware of falling into it.",
+            "bn": "ফিকহের ভাষা যাঁরা জানেন, মাকরূহ শুনলে তাঁদের মনে হতে পারে হারামের চেয়ে হালকা কিছুর কথা। মাআরিফুল কুরআন সে ভুলের পথ বন্ধ করে দেয়। এখানে শব্দটি সাধারণ অর্থে এসেছে, অপছন্দনীয়, আর হারাম ও মাকরূহ দুটোই তার ভেতরে পড়ে। তালিকায় তো হত্যা আর যিনাও আছে। তাফসীরকারেরা শব্দটি বোঝান রবের অসন্তুষ্টি দিয়ে। ইবন কাসীর: তিনি তা ভালোবাসেন না, তাতে সন্তুষ্টও নন। কুরতুবী: মন্দ সেটাই, যাতে আল্লাহ সন্তুষ্ট নন আর যার আদেশ তিনি দেন না। তাবারী: তিনি তা অপছন্দ করেন, তা থেকে নিষেধ করেন, তাতে সন্তুষ্ট নন; তাই তাতে পড়া থেকে বেঁচে থাকো।"
+          },
+          {
+            "en": "How something Allah detests can still happen under His decree is a question people ask here. None of the commentaries read for this verse opens it. They stay with love, pleasure and command, and this reflection stops where they stop. None of them attaches a hadith to the verse either. A general narration, not tied to it, does put forbidding and disliking side by side: al-Bukhari (5975) relates from al-Mughirah (RA) that Allah forbade, among other things, undutifulness to mothers and the burying of daughters, and disliked idle talk, endless questions and wasted wealth. Its full wording is at the reflection on 6:140.",
+            "bn": "আল্লাহ যা ঘৃণা করেন, তা তাঁরই ফয়সালার অধীনে কীভাবে ঘটে, এ প্রশ্ন এখানে কারও মনে আসতে পারে। এ আয়াতের যে তাফসীরগুলো এখানে পড়া হয়েছে, কোনোটিই সে আলোচনা খোলে না। সেগুলো থাকে ভালোবাসা, সন্তুষ্টি ও আদেশের কথায়। তাঁরা যেখানে থামেন, আমরাও সেখানে থামি। আয়াতটির সঙ্গে কোনো হাদীসও তাঁরা জুড়ে দেন না। তবে একটি সাধারণ বর্ণনায়, যা এ আয়াতের সঙ্গে বাঁধা নয়, হারাম করা আর অপছন্দ করা পাশাপাশি এসেছে। বুখারী (৫৯৭৫) মুগীরাহ (রাঃ) থেকে আনেন: আল্লাহ অন্য কিছু বিষয়ের সঙ্গে হারাম করেছেন মায়েদের অবাধ্যতা ও কন্যাদের জীবন্ত পুঁতে ফেলা, আর অপছন্দ করেছেন বাজে কথা, অতিরিক্ত প্রশ্ন ও সম্পদ নষ্ট করা। পুরো ভাষ্য আছে ৬:১৪০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Harm Lands on the Doer",
+          "bn": "ক্ষতিটা গিয়ে পড়ে কর্তার উপর"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di hears two things in the sentence, not one. All of that, he says, grieves those who do it and harms them, and Allah detests it and refuses it. His verb for grieves, yasu'u, comes from the same root as sayyi', evil, so in his gloss evil is also what turns bad for the one who does it. The surah said as much near its opening: if you do evil, it is to yourselves (17:7). The displeasure of the Lord and the good of the servant point the same way.",
+            "bn": "সা'দী এ বাক্যে একটি নয়, দুটি কথা শোনেন। তাঁর কথায়, ওই সবকিছু যারা করে তাদেরই খারাপ করে, তাদেরই ক্ষতি করে; আর আল্লাহ তা অপছন্দ করেন, প্রত্যাখ্যান করেন। 'খারাপ করে' বোঝাতে তাঁর ক্রিয়া ইয়াসূউ, এর ধাতু আর সাইয়ি, মন্দ, শব্দের ধাতু একই। তাই তাঁর ব্যাখ্যায় মন্দ সেটাও, যা শেষে কর্তার নিজের জন্যই খারাপ হয়ে দাঁড়ায়। সূরার শুরুর দিকেও এ কথা এসেছে: মন্দ করলে তা তোমাদের নিজেদেরই জন্য (১৭:৭)। রব যা অপছন্দ করেন আর বান্দার যাতে ভালো, দুটো একই দিকে ইশারা করে।"
+          },
+          {
+            "en": "Another general narration says how near this is to Him. Al-Bukhari (5223) relates from Abu Hurayrah (RA) that the Prophet ﷺ said: \"Allah has a sense of Ghira, and Allah's sense of Ghira is provoked when a believer does something which Allah has prohibited.\" Ghira is the protective jealousy a person feels over what is dear; of Allah we say it as it came, without likening it to our own. We might have expected that the sins of one small servant would pass unnoticed. The hadith speaks of a believer, and says that it matters.",
+            "bn": "বিষয়টা তাঁর কাছে কত গুরুত্বের, আরেকটি সাধারণ বর্ণনা তা জানায়। বুখারী (৫২২৩), আবু হুরায়রা (রাঃ) থেকে: নবী ﷺ বলেছেন, \"নিশ্চয়ই আল্লাহ গায়রত বোধ করেন। আর আল্লাহর গায়রত হলো এই যে, মুমিন এমন কাজ করবে যা আল্লাহ হারাম করেছেন।\" (আমাদের অনুবাদ) প্রিয় কিছুকে আগলে রাখতে গিয়ে মনে যে তীব্র অনুভূতি জাগে, তাকেই বলে গায়রত। আল্লাহর বেলায় শব্দটি যেভাবে এসেছে আমরা সেভাবেই বলি, নিজেদের অনুভূতির সঙ্গে মেলাই না। মনে হতে পারত, ছোট্ট এক বান্দার গুনাহ কারও নজরেই পড়বে না। হাদীসটি একজন মুমিনের কথা বলে, আর জানায়, তাঁর কাছে এর গুরুত্ব আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lending My Dislike to His",
+          "bn": "তাঁর অপছন্দই হোক আমার অপছন্দ"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. On the reading printed here, the verse says its evil: it detests what is bad in deeds and names no person. It gives no licence to call a living man or woman, or any community, hated by Allah, and no licence to go through a neighbour's life with this list in hand. At-Tabari hears the address as O Muhammad, and the lesson he draws is a warning to keep away from such acts. The one whose deeds I can check against it is myself.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। এখানে যে কিরাআত ছাপা আছে, তাতে আয়াত বলছে 'তার মন্দটুকু': ঘৃণা কাজের মন্দের প্রতি, কোনো মানুষের নাম এখানে নেই। কোনো জীবিত নারী-পুরুষকে বা কোনো সম্প্রদায়কে আল্লাহর ঘৃণিত বলার অনুমতি এ আয়াত দেয় না। এ তালিকা হাতে নিয়ে প্রতিবেশীর জীবন ঘেঁটে দেখার অনুমতিও দেয় না। তাবারী সম্বোধনটা শোনেন 'হে মুহাম্মদ' বলে, আর শিক্ষা টানেন এমন কাজ থেকে দূরে থাকার সতর্কবাণী হিসেবে। এ তালিকা দিয়ে যার কাজ আমি মিলিয়ে দেখতে পারি, সে আমি নিজে।"
+          },
+          {
+            "en": "And the heart can learn. In 49:7 Allah reminds the believers that He made faith dear to them and made disbelief, defiance and disobedience hateful to them, using a verb from the same root as makruh. So a servant may ask for that: O Allah, let what You detest become heavy to me. Then take one line from the list tonight, the sharp word, the unpaid promise, the guess repeated as news. Do not ask how bad people think it is. Ask how it stands with your Lord, and put it down.",
+            "bn": "মনকেও শেখানো যায়। ৪৯:৭ আয়াতে আল্লাহ মুমিনদের মনে করিয়ে দেন, তিনি ঈমানকে তাদের কাছে প্রিয় করেছেন, আর কুফর, ফাসেকি ও নাফরমানিকে করেছেন অপছন্দের। সেখানকার ক্রিয়াটিও মাকরূহ শব্দের একই ধাতুর। তাই বান্দা চাইতে পারে: হে আল্লাহ, আপনি যা ঘৃণা করেন, আমার কাছেও তা ভারী করে দিন। তারপর আজ রাতে তালিকা থেকে একটা জিনিস হাতে নিন: সেই কড়া কথাটা, না-রাখা ওয়াদাটা, খবর বলে চালিয়ে দেওয়া আন্দাজটা। মানুষ একে কতটা খারাপ ভাবে, সে প্রশ্ন নয়। আপনার রবের কাছে এটা কেমন, সেটাই জিজ্ঞেস করুন, আর নামিয়ে রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "17:39": {
     "sections": [
       {
