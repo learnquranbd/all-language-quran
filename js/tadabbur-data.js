@@ -72863,6 +72863,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never stand between a person and the truth; whoever bars others from good while staying away from it ruins only himself, often without feeling it.",
     "lessonBn": "কোনো মানুষ আর সত্যের মাঝখানে কখনো দাঁড়াবেন না। যে নিজে ভালো থেকে দূরে থাকে আর অন্যকেও আটকায়, সে শুধু নিজেকেই ধ্বংস করে, অনেক সময় টেরও পায় না।"
+  },
+  "3:120": {
+    "reflectionEn": "Some good news makes a face fall. A promotion, a healed quarrel, a child who does well, and someone nearby is quietly pained; then a loss comes, and the same person brightens. This verse knows that feeling and names it without panic. It does not send the believers to spy, to answer plot with plot, or to hide every blessing. It hands them two things they can actually do: be patient, and stay mindful of Allah. Hurt may still touch them, and the verse says so itself. But the scheming will not have the final say, because Allah surrounds all of it. Then the verse becomes a mirror. When someone I dislike stumbles, what does my own heart do in that first second?",
+    "reflectionBn": "কিছু সুখবরে কারও কারও মুখ কালো হয়ে যায়। চাকরিতে উন্নতি হলো, পুরোনো ঝগড়া মিটল, সন্তান ভালো করল, আর পাশেই কেউ চুপচাপ কষ্ট পেল। তারপর একদিন ক্ষতি এল, আর সেই মানুষটিরই মুখ উজ্জ্বল হয়ে উঠল। এ আয়াত সেই অনুভূতি চেনে, কোনো আতঙ্ক না ছড়িয়েই তার কথা বলে। মু'মিনদের সে গোয়েন্দাগিরি করতে পাঠায় না, চক্রান্তের জবাবে চক্রান্ত করতে বলে না, সব নিয়ামত লুকিয়ে রাখতেও বলে না। হাতে তুলে দেয় এমন দুটি কাজ যা সত্যিই করা যায়: সবর করা, আর আল্লাহকে ভয় করে চলা। কষ্ট তবু ছুঁতে পারে, আয়াত নিজেই তা বলে। কিন্তু শেষ কথা চক্রান্তের হবে না, কারণ তার সবটাই আল্লাহর ঘেরের মধ্যে। এরপর আয়াতটি আয়না হয়ে যায়। যাকে আমার ভালো লাগে না, সে হোঁচট খেলে প্রথম মুহূর্তে আমার নিজের মনে কী হয়?",
+    "pointsEn": [
+      "Whose success did I find hard to hear about this month, and what did I do with that feeling?",
+      "When someone is glad at my loss, do I spend my strength on answering them, or on patience and on what Allah has asked of me?",
+      "Which quarrel in my family or community is already a harm to us, whether or not anyone outside enjoys it?",
+      "Have I ever told a hurting person that their pain must mean they were not patient enough?",
+      "What would change tonight if I truly believed that Allah already surrounds what is being planned against me?"
+    ],
+    "pointsBn": [
+      "এ মাসে কার সাফল্যের খবর শুনতে আমার কষ্ট হয়েছে? সেই অনুভূতি নিয়ে আমি কী করেছি?",
+      "আমার ক্ষতিতে কেউ খুশি হলে আমার শক্তি কোথায় যায়: তাকে জবাব দিতে, নাকি সবরে আর আল্লাহ আমার কাছে যা চেয়েছেন তাতে?",
+      "আমার পরিবারে বা সমাজে কোন ঝগড়াটা এখনই আমাদের ক্ষতি করছে, বাইরের কেউ তাতে মজা পাক বা না পাক?",
+      "কষ্টে থাকা কাউকে আমি কি কখনো বলেছি যে তার সবরে নিশ্চয়ই ঘাটতি ছিল, তাই এই কষ্ট?",
+      "আমার বিরুদ্ধে যা আঁটা হচ্ছে তা আগে থেকেই আল্লাহর ঘেরের মধ্যে, এ কথা সত্যিই বিশ্বাস করলে আজ রাতে কী বদলে যেত?"
+    ],
+    "lessonEn": "When others are pained by your good or glad at your hurt, answer with patience and taqwa, leave their scheming to Allah who surrounds it, and keep your own heart from enjoying anyone's fall.",
+    "lessonBn": "আপনার ভালোতে কেউ কষ্ট পেলে বা আপনার কষ্টে কেউ খুশি হলে জবাব দিন সবর আর তাকওয়া দিয়ে। তাদের চক্রান্ত আল্লাহর হাতে ছেড়ে দিন, তিনি তা ঘিরে আছেন। আর কারও পতনে নিজের মনকে খুশি হতে দেবেন না।"
   }
 };
 

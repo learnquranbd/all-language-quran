@@ -9287,6 +9287,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:120": {
+    "sections": [
+      {
+        "h": {
+          "en": "Pained by Your Good",
+          "bn": "আপনাদের ভালোতে যাদের কষ্ট"
+        },
+        "p": [
+          {
+            "en": "In tamsaskum hasanatun tasu'hum: if good touches you, it distresses them. This is the third verse in a row about the same people. 3:118 warned the believers against making them a bitana, the intimate who is let into everything, and 3:119 showed what they do once they are alone. Now comes a sign that needs no listening at doors: what your good news does to them, and what your bad news does. Then the verse leaves them, turns to the believers, and says what to do about it.",
+            "bn": "ইন তামসাসকুম হাসানাতুন তাসূ'হুম: তোমাদের কোনো ভালো ছুঁলে তা ওদের কষ্ট দেয়। একই লোকদের নিয়ে এটি পরপর তৃতীয় আয়াত। ৩:১১৮ সাবধান করেছিল, ওদের বিতানা বানিয়ো না, অর্থাৎ এমন অন্তরঙ্গ যার কাছে কিছুই গোপন থাকে না। ৩:১১৯ দেখিয়েছে একা হলে ওরা কী করে। এবার এমন এক আলামত, যা জানতে কারও দরজায় কান পাততে হয় না: আপনাদের সুখবরে ওদের কী হয়, আর দুঃসংবাদে কী হয়। তারপর আয়াত ওদের ছেড়ে মু'মিনদের দিকে ফেরে, আর বলে দেয় এখন করণীয় কী।"
+          },
+          {
+            "en": "Ibn Kathir says this state shows how severe the enmity was. The Muyassar counts it as part of that enmity: when something good comes to the believers, gloom and grief show on these people. As for who they were, the difference that runs through 3:118 and 3:119 continues here. At-Tabari relays from ar-Rabi' that they are the hypocrites, and Ibn Kathir reads it so too. At-Tabari himself keeps to the Jewish allies he had identified at 3:118. The reflections on those two verses set out both sides.",
+            "bn": "ইবন কাসীর বলেন, এ অবস্থা থেকেই বোঝা যায় শত্রুতা কত তীব্র ছিল। মুয়াসসার একে সেই শত্রুতারই অংশ ধরে: মু'মিনদের ভালো কিছু হলে এদের চেহারায় মলিনতা আর দুঃখ ফুটে উঠত। এরা কারা, তা নিয়ে ৩:১১৮ ও ৩:১১৯ আয়াতের মতভেদটা এখানেও চলে। তাবারী রাবী' থেকে বর্ণনা করেন, এরা মুনাফিক; ইবন কাসীরও তা-ই বোঝেন। তাবারী নিজে থাকেন তাঁর আগের মতে, ৩:১১৮-এ যে ইহুদি মিত্রদের কথা তিনি বলেছিলেন। দুই পক্ষের কথা ওই দুই আয়াতের আলোচনায় সাজানো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A List of Examples, Not Rivals",
+          "bn": "সবই উদাহরণ, মতভেদ নয়"
+        },
+        "p": [
+          {
+            "en": "What counts as the good here? At-Tabari answers: joy at gaining the upper hand over your enemy, people entering your religion in succession, belief in your Prophet and help against those who oppose you. Al-Baghawi adds spoils and plenty in your livelihood. Ibn Kathir puts plenty first, then victory and support, then growing numbers and strong helpers. As-Sa'di names victory, conquest and gains. Each is something a hostile watcher would notice.",
+            "bn": "এখানে ভালো বলতে কী বোঝায়? তাবারীর জবাব: শত্রুর উপর বিজয়ের আনন্দ, দলে দলে মানুষের দ্বীনে আসা, নবীর উপর ঈমান আনা আর বিরোধীদের মোকাবিলায় সাহায্য পাওয়া। বাগাভী যোগ করেন গনীমত আর রুজি-রোজগারে প্রাচুর্য। ইবন কাসীর প্রাচুর্যকেই আগে রাখেন, তারপর বিজয় ও সাহায্য, তারপর সংখ্যা বাড়া আর সাহায্যকারীদের শক্তিশালী হওয়া। সা'দী বলেন বিজয়, এলাকা জয় আর গনীমতের কথা। প্রতিটিই এমন কিছু, যা বিদ্বেষ নিয়ে তাকিয়ে থাকা মানুষের চোখে পড়বেই।"
+          },
+          {
+            "en": "The harm is described the same way. At-Tabari lists an expedition of yours coming back empty, a loss at an enemy's hands, or disagreement within your own community. Al-Baghawi adds drought and any calamity. Ibn Kathir speaks of a dry year, or of enemies being given a turn over the Muslims, for a wisdom Allah has in it, as happened on the day of Uhud. The Muyassar has defeat, or loss of wealth, lives and fruits, words that bring 2:155 to mind.",
+            "bn": "মন্দের বর্ণনাও একই ধাঁচের। তাবারীর তালিকায় আছে অভিযান থেকে খালি হাতে ফেরা, শত্রুর হাতে ক্ষয়ক্ষতি, কিংবা নিজেদের জামাআতের ভেতরে মতবিরোধ। বাগাভী যোগ করেন অনাবৃষ্টি আর যেকোনো বিপদ। ইবন কাসীর বলেন খরার বছরের কথা, অথবা আল্লাহর কোনো হিকমতে শত্রুদের একবার পাল্লা ভারী হওয়ার কথা, যেমন হয়েছিল উহুদের দিন। মুয়াসসারে আছে পরাজয়, কিংবা সম্পদ, জীবন ও ফলফসলের ক্ষতি। কথাগুলো ২:১৫৫ আয়াতকে মনে করিয়ে দেয়।"
+          },
+          {
+            "en": "Al-Qurtubi declines to turn these lists into a debate. The wording, he says, is general, covering everything that pleases and everything that hurts; what the commentators mention, fertility and drought, union and division, are examples and not a disagreement. The two verbs invite a similar caution. Arabic says the good touches and the harm strikes, but the commentaries read here build nothing on the change. Al-Baghawi explains the first verb by the second, and at-Tabari explains both with a single verb, to reach.",
+            "bn": "এসব তালিকা নিয়ে তর্ক জুড়তে কুরতুবী রাজি নন। তিনি বলেন, শব্দটি ব্যাপক; যা কিছু ভালো লাগে আর যা কিছু কষ্ট দেয়, সবই এর মধ্যে পড়ে। মুফাসসিররা যে প্রাচুর্য ও খরা, মিল ও ভাঙনের কথা বলেন, সেগুলো উদাহরণ, মতভেদ নয়। দুটি ক্রিয়া নিয়েও এমন সাবধানতা দরকার। আরবিতে ভালো 'ছোঁয়', আর মন্দ 'এসে পড়ে'। তবে এখানে পড়া তাফসীরগুলো এই পার্থক্যের উপর কিছু দাঁড় করায় না। বাগাভী প্রথম ক্রিয়ার ব্যাখ্যা দেন দ্বিতীয়টি দিয়ে। তাবারী দুটিকেই বোঝান একই ক্রিয়ায়: পাওয়া বা পৌঁছানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Glad When You Fall Out",
+          "bn": "আপনাদের ভাঙনে যাদের আনন্দ"
+        },
+        "p": [
+          {
+            "en": "One item in those lists keeps coming back. At-Tabari relays Qatada: when they saw closeness and unity among the people of Islam, and the upper hand over their enemy, it enraged and grieved them; when they saw division and disagreement, or some flank of the Muslims was struck, it pleased and delighted them. Ar-Rabi' says nearly the same. Ibn Jurayj leaves the battlefield out altogether. In his telling, unity and closeness were what pained them, and division and disagreement were what made them glad.",
+            "bn": "এসব তালিকায় একটা জিনিস বারবার ফিরে আসে। তাবারী কাতাদার কথা আনেন: মুসলিমদের মধ্যে মিল-মহব্বত আর ঐক্য দেখলে, শত্রুর উপর তাদের বিজয় দেখলে ওরা রাগে জ্বলত, কষ্ট পেত। আর বিভেদ ও মতবিরোধ দেখলে, কিংবা মুসলিমদের কোনো এক অংশ আঘাত পেলে ওরা খুশি হতো, উল্লাস করত। রাবী'ও প্রায় একই কথা বলেন। ইবন জুরাইজ যুদ্ধের ময়দানের কথা একেবারেই তোলেন না। তাঁর বর্ণনায় ওদের কষ্ট দিত ঐক্য আর মিল-মহব্বত, আর খুশি করত বিভেদ ও মতবিরোধ।"
+          },
+          {
+            "en": "So a quarrel among believers stands in the same list as a lost battle. The surah has already prepared for this: 3:103 recalled how Allah joined the hearts of people who had been enemies, and 3:105 warned against splitting after clear proofs had come. When relatives stop speaking, or a mosque divides into camps, a harm has already arrived, whether or not anyone outside enjoys it. Nor does the verse say an outsider caused it. Blaming a hidden hand only delays the apology.",
+            "bn": "তাহলে মু'মিনদের নিজেদের ঝগড়া আর হেরে যাওয়া যুদ্ধ একই তালিকায় জায়গা পেল। সূরাটি আগেই এর জমি তৈরি করে রেখেছে। ৩:১০৩ মনে করিয়ে দিয়েছে, একসময় যারা পরস্পরের শত্রু ছিল, তাদের অন্তর আল্লাহ কীভাবে জুড়ে দিয়েছিলেন। ৩:১০৫ সাবধান করেছে, স্পষ্ট প্রমাণ আসার পর যেন কেউ দলে দলে ভাগ না হয়। আত্মীয়রা কথা বন্ধ করলে, বা একটা মসজিদ দুই শিবিরে ভাগ হলে ক্ষতিটা হয়েই গেছে, বাইরের কেউ তাতে মজা পাক বা না পাক। বাইরের কেউ এটা ঘটিয়েছে, এমন কথাও আয়াত বলে না। অদৃশ্য কোনো হাতকে দোষ দিলে শুধু মাফ চাওয়াটাই পিছিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Enmity That Envy Feeds",
+          "bn": "হিংসা থেকে যে শত্রুতা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ties all this back to the warning of 3:118. The meaning, he says, is that someone marked by fierce enmity, rancour and delight when hardships come down on the believers is not fit to be taken as an intimate, above all in a matter as weighty as jihad. Then he praises a line of verse, without naming its poet: \"Every enmity may be hoped to heal, except the enmity of one who opposes you out of envy.\" (our translation) What disqualifies here is a trait, not a people.",
+            "bn": "কুরতুবী পুরো কথাটাকে ৩:১১৮ আয়াতের সতর্কতার সঙ্গে বেঁধে দেন। তাঁর মতে অর্থ এই: যার মধ্যে আছে তীব্র শত্রুতা আর আক্রোশ, মু'মিনদের উপর বিপদ নামলে যে খুশি হয়, সে অন্তরঙ্গ হওয়ার যোগ্য নয়; জিহাদের মতো গুরুতর বিষয়ে তো আরও নয়। এরপর তিনি একটি কবিতার চরণের প্রশংসা করেন, কবির নাম বলেন না: \"সব শত্রুতাই সেরে যাবে বলে আশা করা যায়, কেবল তার শত্রুতা নয়, যে হিংসা থেকে আপনার শত্রু হয়েছে।\" (আমাদের অনুবাদ) এখানে অযোগ্যতার কারণ একটা স্বভাব, কোনো জাতি বা সম্প্রদায় নয়।"
+          },
+          {
+            "en": "A poet may close that door; the Qur'an leaves one open. In 60:7 it says that perhaps Allah will put affection between the believers and those among them whom they had held as enemies. Nor is the portrait found only here. 9:50 draws it again, of people who are distressed when good reaches the Prophet ﷺ and who turn away rejoicing when disaster strikes him. There the reply is addressed to them, as the reflections on 9:51 and 9:52 show. Here it is addressed to the believers.",
+            "bn": "কবি দরজাটা বন্ধ করে দিতে পারেন, কুরআন একটা দরজা খোলা রাখে। ৬০:৭ আয়াত বলে, মু'মিনরা যাদের শত্রু ভেবে এসেছে, হয়তো আল্লাহ তাদের সঙ্গেই মহব্বত তৈরি করে দেবেন। এই চেহারা শুধু এখানেই আঁকা হয়নি। ৯:৫০ আয়াতেও আছে এমন লোকদের কথা, নবী ﷺ-এর ভালো হলে যারা কষ্ট পায়, আর তাঁর উপর বিপদ এলে খুশিমনে ফিরে যায়। সেখানে জবাবটা তাদেরই দেওয়া হয়েছে, যেমন আছে ৯:৫১ ও ৯:৫২ আয়াতের আলোচনায়। আর এখানে কথা বলা হচ্ছে মু'মিনদের সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patient Over What, Exactly?",
+          "bn": "সবরটা ঠিক কীসের উপর"
+        },
+        "p": [
+          {
+            "en": "Wa-in tasbiru wa-tattaqu: and if you are patient and mindful of Allah. Two ifs described what may happen to the believers; the third describes what they may do. Patient over what? Al-Baghawi says over the hurt these people cause. The Muyassar says over whatever has struck you. At-Tabari points elsewhere: patience in obeying Allah, in following what He commanded and keeping from what He forbade, including the intimacy just prohibited. Al-Qurtubi joins the two, patience with their hurt and patience in obedience, and adds loyalty to the believers.",
+            "bn": "ওয়া ইন তাসবিরূ ওয়া তাত্তাকূ: আর যদি তোমরা সবর করো ও তাকওয়া অবলম্বন করো। আগের দুটি 'যদি' বলেছে মু'মিনদের কী হতে পারে। তৃতীয়টি বলছে তারা কী করতে পারে। সবর কীসের উপর? বাগাভী বলেন, ওদের দেওয়া কষ্টের উপর। মুয়াসসার বলে, তোমাদের উপর যা এসে পড়েছে তার উপর। তাবারীর নজর অন্য দিকে: আল্লাহর আনুগত্যে সবর, তাঁর আদেশ মেনে চলায় আর নিষেধ থেকে দূরে থাকায়, সদ্য নিষেধ করা সেই অন্তরঙ্গতাও যার মধ্যে পড়ে। কুরতুবী দুটোকেই এক করেন, ওদের কষ্টে সবর আর আনুগত্যে সবর; সঙ্গে যোগ করেন মু'মিনদের সঙ্গে বন্ধুত্ব।"
+          },
+          {
+            "en": "Taqwa gets its own gloss. At-Tabari explains it as fearing your Lord, and so dreading to push ahead of Him in what He has made binding of His right and His Messenger's. The Muyassar ties it to His commands and prohibitions. Ibn Kathir says Allah is guiding the believers to safety from the harm of wicked people through patience, taqwa and reliance on Him. None of these commentators tells them to answer a plot with a plot. Ordinary care remains: 3:118 itself is a precaution, and 3:121 opens with positions being assigned.",
+            "bn": "তাকওয়ার ব্যাখ্যাও আলাদা করে আছে। তাবারীর কথায় তাকওয়া হলো রবকে ভয় করা, আর তিনি নিজের ও তাঁর রাসূলের যে হক আবশ্যক করেছেন, সে ব্যাপারে তাঁর আগে বেড়ে যেতে ভয় পাওয়া। মুয়াসসার একে যুক্ত করে তাঁর আদেশ-নিষেধের সঙ্গে। ইবন কাসীর বলেন, দুষ্ট লোকের অনিষ্ট থেকে বাঁচার পথ আল্লাহ মু'মিনদের দেখিয়ে দিচ্ছেন: সবর, তাকওয়া আর তাঁর উপর তাওয়াক্কুল। চক্রান্তের জবাবে চক্রান্ত করতে এঁদের কেউ বলেননি। তবে স্বাভাবিক সাবধানতা থাকছেই। ৩:১১৮ নিজেই এক সাবধানতা, আর ৩:১২১ শুরু হয় যুদ্ধের জায়গা ভাগ করে দেওয়া দিয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an calls the pair a simple and effective prescription, and follows it through the Book: the promise of help in 3:125, the words of Yusuf (AS) in 12:90, and the close of this surah in 3:200. It also relays from Ahmad a narration of Abu Dharr (RA) about a verse on taqwa; it gives no grading, so the narration is only mentioned here.",
+            "bn": "মাআরিফুল কুরআন এই জোড়াকে বলে সহজ ও কার্যকর ব্যবস্থাপত্র, আর পুরো কুরআনে এর খোঁজ করে: ৩:১২৫ আয়াতে সাহায্যের ওয়াদা, ১২:৯০ আয়াতে ইউসুফ (আঃ)-এর কথা, আর এই সূরার শেষে ৩:২০০। তাকওয়ার একটি আয়াত নিয়ে আবু যর (রাঃ)-এর একটি বর্ণনাও সে আহমাদ থেকে আনে। সেখানে কোনো মান দেওয়া নেই, তাই এখানে কেবল উল্লেখ করা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Assurance, Recited Two Ways",
+          "bn": "এক আশ্বাস, দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "La yadurrukum kayduhum shay'an: their plot will not harm you at all. Al-Baghawi records two recitations. Ibn Kathir the reciter, Nafi' and the reciters of Basra read la yadirkum, from dara, yadiru; the rest read la yadurrukum, from darra, yadurru. Al-Qurtubi gives both too, and sets beside the first a phrase from elsewhere, la dayra, no harm. Pharaoh's magicians say it in 26:50, after he threatens to maim them. Both verbs speak of harm, and neither commentator draws a different meaning from them.",
+            "bn": "লা ইয়াদুররুকুম কাইদুহুম শাইআ: ওদের চক্রান্ত তোমাদের কোনো ক্ষতিই করতে পারবে না। বাগাভী দুটি কিরাআত লিখে রাখেন। কারী ইবন কাসীর, নাফি' ও বসরার কারীরা পড়েন লা ইয়াদিরকুম, দারা-ইয়াদীরু থেকে। বাকিরা পড়েন লা ইয়াদুররুকুম, দাররা-ইয়াদুররু থেকে। কুরতুবীও দুটিই আনেন, আর প্রথমটির পাশে রাখেন অন্য জায়গার একটি কথা: লা দাইরা, কোনো ক্ষতি নেই। ২৬:৫০ আয়াতে কথাটা বলেছিল ফিরআউনের জাদুকররা, সে হাত-পা কেটে ফেলার হুমকি দেওয়ার পর। দুই ক্রিয়াই ক্ষতির কথা বলে, আর দুই মুফাসসিরের কেউই এ থেকে আলাদা অর্থ টানেন না।"
+          },
+          {
+            "en": "At-Tabari then asks why the verb ends in u when it answers a condition. Either its last vowel simply follows the one before it, or a linking fa is understood and la has the force of laysa, so that it reads: then their plot does not harm you at all. Al-Baghawi gives the same pair, and glosses the verb as it will not diminish you. Kayd, for at-Tabari, is the mischief they seek for the Muslims and their scheming to turn them away from guidance and the path of truth.",
+            "bn": "এরপর তাবারী একটা প্রশ্ন তোলেন: ক্রিয়াটি শর্তের জবাব, তাহলে শেষে পেশ কেন? হয় শেষ হরকতটি কেবল আগের হরকতের অনুসরণ করেছে। নয়তো একটি সংযোজক ফা উহ্য আছে, আর লা এসেছে লাইসা-র অর্থে। তখন কথাটা দাঁড়ায়: তাহলে ওদের চক্রান্ত তোমাদের কোনো ক্ষতিই করে না। বাগাভীও এই দুটি ব্যাখ্যাই দেন, আর ক্রিয়াটির অর্থ করেন: তোমাদের কিছুই কমাতে পারবে না। তাবারীর কাছে কাইদ হলো মুসলিমদের জন্য ওদের খোঁজা অনিষ্ট, আর হিদায়াত ও সত্যের পথ থেকে তাদের সরিয়ে দেওয়ার ফন্দি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Never Promised",
+          "bn": "যে ওয়াদা করা হয়নি"
+        },
+        "p": [
+          {
+            "en": "The verse does not say that patient people will never be hurt. Its own second clause has just said that harm may strike them, and Ibn Kathir's example is Uhud, where believers were wounded and killed. 3:111 left the same opening: they will not harm you, except with hurt. What is denied here is that their plot will succeed in harming. Read with at-Tabari's account of what the plot was after, this suggests that a wound can be real while the thing most worth guarding, a person's guidance, stays whole.",
+            "bn": "সবর করলে কখনো কষ্ট আসবে না, আয়াত এ কথা বলে না। তার নিজের দ্বিতীয় বাক্যই একটু আগে বলেছে, মু'মিনদের উপর মন্দ এসে পড়তে পারে। ইবন কাসীরের উদাহরণ উহুদ, যেখানে মু'মিনরা আহত হয়েছেন, শহীদও হয়েছেন। ৩:১১১ আয়াতও একই ফাঁক রেখেছিল: ওরা তোমাদের ক্ষতি করতে পারবে না, কিছু কষ্ট দেওয়া ছাড়া। এখানে যা নাকচ করা হচ্ছে তা হলো চক্রান্তের সফল হওয়া। তাবারী চক্রান্তের যে লক্ষ্যের কথা বলেন, তার সঙ্গে মিলিয়ে পড়লে মনে হয়, জখম সত্যি হতে পারে, তবু সবচেয়ে দামি যে জিনিস, মানুষের হিদায়াত, তা অক্ষত থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi notes that Allah made patience and taqwa the condition for warding off their harm, and then says what the sentence was for: it consoled the believers and strengthened their hearts. It should be used that way. Nobody may turn it on a person who has been betrayed, injured or bereaved, and tell them that their pain proves they lacked patience. Nor does patience mean staying silent under wrong. Someone who is being harmed can seek safety, help and justice, and still be among the patient.",
+            "bn": "কুরতুবী বলেন, ওদের ক্ষতি দূর হওয়ার শর্ত হিসেবে আল্লাহ রেখেছেন সবর আর তাকওয়া। তারপর জানান কথাটা কীসের জন্য: এতে মু'মিনরা সান্ত্বনা পেল, তাদের মনও শক্ত হলো। ব্যবহারও সেভাবেই হওয়া উচিত। যে মানুষ ধোঁকা খেয়েছে, আঘাত পেয়েছে বা আপনজন হারিয়েছে, তার দিকে আয়াতটি তাক করে বলা চলে না যে তার কষ্টই প্রমাণ, সে সবর করেনি। সবর মানে অন্যায়ের নিচে চুপ করে থাকাও নয়। যার ক্ষতি করা হচ্ছে, সে নিরাপত্তা, সাহায্য আর ন্যায়বিচার চাইতে পারে, চেয়েও সবরকারীদের একজন থাকতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Their Every Move Already Surrounded",
+          "bn": "সবই আগে থেকে ঘেরা"
+        },
+        "p": [
+          {
+            "en": "Inna llaha bima ya'maluna muhit: Allah encompasses what they do. Al-Baghawi says simply: He knows. At-Tabari says He encompasses all of it and keeps it, with nothing slipping from Him, until He repays them for it. As-Sa'di puts power beside knowledge: both surround them, so they have no way out and nothing of theirs is hidden, and He turns their scheming back upon them. Ibn Kathir widens the thought: what Allah wills is, what He does not will is not, and whoever relies on Him, He is enough for them.",
+            "bn": "ইন্নাল্লাহা বিমা ইয়া'মালূনা মুহীত: ওরা যা করে, আল্লাহ তা ঘিরে আছেন। বাগাভী এক শব্দে বলেন: তিনি জানেন। তাবারী বলেন, তিনি সবটা ঘিরে আছেন, সংরক্ষণও করছেন; কিছুই তাঁর নজর এড়ায় না, শেষে তিনি এর প্রতিদান দেবেন। সা'দী জ্ঞানের পাশে রাখেন ক্ষমতা। দুটোই ওদের ঘিরে আছে, তাই বেরোনোর পথ নেই, লুকোনোরও কিছু নেই; ওদের ফন্দি তিনি ওদের দিকেই ফিরিয়ে দেন। ইবন কাসীর কথাটাকে আরও বড় করেন: আল্লাহ যা চান তা-ই হয়, যা চান না তা হয় না, আর যে তাঁর উপর ভরসা করে, তার জন্য তিনিই যথেষ্ট।"
+          },
+          {
+            "en": "This changes what is left for the believer to carry. A person who learns that someone is pleased by their failure can lose whole nights to it, rehearsing replies and guessing at the next move. The verse lifts that work off them. What others are doing is already surrounded, and the reckoning, as the Muyassar says, belongs to Allah. Two tasks remain on our side of the line, patience and taqwa, and neither of them depends on finding out what is being said in another room.",
+            "bn": "এতে মু'মিনের কাঁধের বোঝাটাই বদলে যায়। আমার ব্যর্থতায় কেউ খুশি, এ কথা জানলে মানুষের রাতের পর রাত চলে যায় মনে মনে জবাব সাজাতে আর পরের চালটা আন্দাজ করতে। আয়াত সেই কাজটা কাঁধ থেকে নামিয়ে দেয়। ওরা যা করছে তা আগে থেকেই ঘেরা, আর তার হিসাব, মুয়াসসার যেমন বলে, আল্লাহর হাতে। আমাদের দিকে থাকে দুটি কাজ, সবর আর তাকওয়া। অন্য ঘরে কী বলা হচ্ছে তা জানার উপর এর কোনোটাই নির্ভর করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "My Heart at Another's Stumble",
+          "bn": "অন্যের হোঁচটে আমার মন"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse describes a hostile group around the believers of Madina in the Prophet's ﷺ time. It licenses nothing against any living person or community, and it turns no Jew, Christian or neighbour of any faith into an enemy who is secretly pleased by your losses. 3:113 to 3:115 have just said of the People of the Book that they are not all alike, and praised the upright among them.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নবী ﷺ-এর যুগে মদীনার মু'মিনদের আশপাশে থাকা এক শত্রুভাবাপন্ন দলের বর্ণনা দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কোনো ইহুদি, খ্রিস্টান বা অন্য যেকোনো ধর্মের প্রতিবেশীকে এ আয়াত এমন শত্রু বানায় না, যে গোপনে আপনার ক্ষতিতে খুশি। একটু আগেই ৩:১১৩ থেকে ৩:১১৫ আহলে কিতাব সম্পর্কে বলেছে, তারা সবাই এক রকম নয়, আর তাদের সৎ মানুষদের প্রশংসাও করেছে।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. One general narration, not tied to it, shows that the pain it describes is real. Al-Bukhari (6616) records from Abu Hurayrah (RA) that the Prophet ﷺ said: \"Take refuge with Allah from the difficulties of severe calamities, from having an evil end and a bad fate and from the malicious joy of your enemies.\" In a parallel report (6347) the narrator Sufyan says he added one item and does not know which. An-Nasa'i (5475) has the same request in another supplication, without a grading.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এই আয়াতের সঙ্গে কোনো সহীহ হাদীস জোড়েনি। একটি সাধারণ হাদীস আছে, আয়াতের সঙ্গে বাঁধা নয়, তবে তাতে বোঝা যায় এ কষ্ট কত সত্যি। বুখারী (৬৬১৬) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"তোমরা আল্লাহর কাছে আশ্রয় চাও কঠিন বিপদের কষ্ট থেকে, দুর্ভাগ্যে পড়া থেকে, মন্দ তাকদীর থেকে আর তোমাদের বিপদে শত্রুদের উল্লাস থেকে।\" একই হাদীসের আরেক বর্ণনায় (৬৩৪৭) বর্ণনাকারী সুফিয়ান নিজেই স্বীকার করেন, এর একটি কথা তিনি যোগ করেছেন, কোনটি তা তাঁর জানা নেই। নাসাঈ (৫৪৭৫) আরেকটি দোয়ায় একই আশ্রয় চাওয়ার কথা এনেছেন, কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "So the believer may ask to be spared that joy, and the same prayer should make me afraid of carrying it. The first second after hearing of a rival's failure is hard to command. The next one can be used: to swallow the remark, to make a short du'a for them, to ask whether they need anything. And when I am the one who has stumbled and someone is smiling, this verse has already told me where my work lies, and who surrounds the rest.",
+            "bn": "তাহলে মু'মিন সেই উল্লাস থেকে বাঁচার দোয়া করতে পারে। আবার সেই দোয়াই আমাকে ভয় দেখাক, উল্লাসটা যেন আমার নিজের মনে বাসা না বাঁধে। প্রতিদ্বন্দ্বীর ব্যর্থতার খবর শোনার প্রথম মুহূর্তটা বশে রাখা কঠিন। পরের মুহূর্তটা কাজে লাগানো যায়: মন্তব্যটা গিলে ফেলা, তার জন্য ছোট্ট একটা দোয়া করা, কিছু লাগবে কি না জিজ্ঞেস করা। আর যেদিন আমিই হোঁচট খাব, আর কেউ মুচকি হাসবে, সেদিন আমার কাজ কোথায় তা এ আয়াত আগেই বলে রেখেছে। বাকিটা কে ঘিরে আছেন, তা-ও।"
+          }
+        ]
+      }
+    ]
+  },
   "3:121": {
     "sections": [
       {
