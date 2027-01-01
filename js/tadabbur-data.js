@@ -72523,6 +72523,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Give those who cannot check on you exactly what is theirs, as good as it was, and never let it drift into your own, for Allah sees the exchange.",
     "lessonBn": "যে আপনার হিসাব মিলিয়ে দেখতে পারে না, তার জিনিস যেমন ছিল তেমনই তাকে দিন। নিজের সম্পদের সঙ্গে তা মিশে যেতে দেবেন না, কারণ অদলবদলটা আল্লাহ দেখেন।"
+  },
+  "4:141": {
+    "reflectionEn": "A battle ends, and some people already have a sentence ready. If the believers won: were we not with you? If the other side won, they go across and say: did we not keep you safe from them? The verse describes certain people of that time, and it gives me no leave to put their name on anyone else. What I can check is a habit of my own: waiting to see how things turn out before I say where I stood. Both sentences get one answer: Allah will judge between you on the Day of Resurrection. A speech prepared for each side is no use there. So where do I stand now, while the result is still unknown? And would I say the same thing in both rooms?",
+    "reflectionBn": "লড়াই শেষ। কিছু লোকের মুখে কথা আগে থেকেই তৈরি। মুমিনরা জিতলে বলবে: আমরা কি তোমাদের সঙ্গে ছিলাম না? আর অন্য পক্ষ জিতলে ওপারে গিয়ে বলবে: ওদের হাত থেকে আমরাই কি তোমাদের বাঁচাইনি? আয়াতটি সেই সময়ের কিছু মানুষের বর্ণনা দেয়। তাদের নাম আর কারও গায়ে সেঁটে দেওয়ার অনুমতি আমাকে দেয় না। আমি যা দেখতে পারি, তা নিজের একটা অভ্যাস: ফল কী হয় দেখে নিয়ে তারপর বলা যে আমি কোন দিকে ছিলাম। দুই পক্ষকে বলা দুই কথার জবাব আসে একটাই: কিয়ামতের দিন আল্লাহ তোমাদের মধ্যে বিচার করবেন। আলাদা আলাদা পক্ষের জন্য সাজিয়ে রাখা কথা সেদিন কাজে আসবে না। তাহলে এখন, ফল যখন কারও জানা নেই, আমি কোথায় দাঁড়িয়ে আছি? দুই ঘরে গিয়ে আমি কি একই কথা বলব?",
+    "pointsEn": [
+      "Is there something I am waiting to see the end of before I admit where I stand on it?",
+      "When did I last say 'we' about a success I had quietly doubted, or 'they' about a failure I was part of?",
+      "If two people who disagree compared what I told each of them, would my words match?",
+      "When good people around me have a hard day, do I move closer to them or a little further away?",
+      "Reading this verse, does a face come to my mind, and can I put it down and look at my own words instead?"
+    ],
+    "pointsBn": [
+      "এমন কোনো বিষয় কি আছে, যার শেষটা দেখে তবেই নিজের অবস্থান জানাব বলে বসে আছি?",
+      "মনে মনে সন্দেহ ছিল, অথচ সফল হওয়ার পর 'আমরা' বলেছি, কিংবা নিজের অংশ ছিল এমন ব্যর্থতায় 'ওরা' বলেছি, শেষ কবে এমন করেছি?",
+      "যে দুজনের মতে মিল নেই, তাঁরা আমার বলা কথা মিলিয়ে দেখলে কি একই কথা পাবেন?",
+      "আশপাশের ভালো মানুষদের কঠিন দিনে আমি কি তাঁদের আরও কাছে যাই, নাকি একটু সরে দাঁড়াই?",
+      "এ আয়াত পড়তে গিয়ে কি কারও মুখ মনে ভেসে ওঠে? সেটা সরিয়ে রেখে আমি কি নিজের কথাবার্তার দিকে তাকাতে পারি?"
+    ],
+    "lessonEn": "Take your stand before the result is known, say the same words to both sides, and leave the judging of other hearts to Allah.",
+    "lessonBn": "ফল জানার আগেই নিজের অবস্থান ঠিক করুন, দুই পক্ষকে একই কথা বলুন, আর অন্যের মনের বিচার আল্লাহর হাতে ছেড়ে দিন।"
   }
 };
 

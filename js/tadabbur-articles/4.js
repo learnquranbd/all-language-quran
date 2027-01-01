@@ -13327,6 +13327,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:141": {
+    "sections": [
+      {
+        "h": {
+          "en": "Eyes Fixed on the Outcome",
+          "bn": "ফলাফলের দিকে তাকিয়ে থাকা"
+        },
+        "p": [
+          {
+            "en": "Alladhina yatarabbasuna bikum: those who wait and watch you. The verse keeps describing the people of 4:140, whose closing words gather the hypocrites and the disbelievers together in Hell. At-Tabari explains the verb simply as waiting, and has it spoken to the believers: those who wait, O believers, with regard to you. Al-Baghawi and al-Qurtubi say what is awaited: turns of fortune against you. Ibn Kathir spells those out. They wait for the believers' ascendancy to pass away, for disbelief to gain the upper hand over them, and for their religion to be gone.",
+            "bn": "আল্লাযীনা ইয়াতারাব্বাসূনা বিকুম: যারা তোমাদের ব্যাপারে অপেক্ষায় বসে থাকে। ৪:১৪০ আয়াতের শেষে মুনাফিক আর কাফিরদের জাহান্নামে একত্র করার কথা আছে। এ আয়াত সেই লোকদেরই বর্ণনা এগিয়ে নেয়। তাবারী ক্রিয়াটির সোজা অর্থ করেন অপেক্ষা করা, আর কথাটা বলা হচ্ছে মুমিনদের: হে মুমিনগণ, তোমাদের নিয়ে যারা অপেক্ষায় আছে। কিসের অপেক্ষা? বাগাভী ও কুরতুবী বলেন, তোমাদের উপর দুর্দিন নেমে আসার। ইবন কাসীর তা খুলে বলেন: মুমিনদের প্রতিপত্তি শেষ হয়ে যাক, কুফর তাদের উপর জয়ী হোক, তাদের দ্বীন মুছে যাক, এই আশায় তারা বসে থাকে।"
+          },
+          {
+            "en": "As-Sa'di describes something cooler. In his account they wait to see what state the believers will come to, good or bad, and they have prepared an answer for each state, in keeping with their hypocrisy. In one explanation the watchers hope for a fall, in the other they are ready for either result. The rest of the verse then quotes the two prepared answers, one for each outcome. Both are questions that expect a yes.",
+            "bn": "সা'দীর বর্ণনাটা আরও ঠান্ডা মাথার। তিনি বলেন, মুমিনদের পরিণতি কী দাঁড়ায়, ভালো না মন্দ, তারা সেটাই দেখার অপেক্ষায় থাকে। প্রতিটি অবস্থার জন্য নিজেদের মুনাফিকি অনুযায়ী একটা করে জবাবও তারা বানিয়ে রেখেছে। একটি ব্যাখ্যায় তারা পতনের আশায় আছে, অন্যটিতে যেকোনো ফলের জন্যই প্রস্তুত। আয়াতের পরের অংশ সেই দুই তৈরি জবাব শুনিয়ে দেয়, দুই ফলের জন্য দুটি। দুটিই প্রশ্নের আকারে বলা, আর দুটিতেই আশা করা হচ্ছে শ্রোতা বলবে: হ্যাঁ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Victory, and Only a Share",
+          "bn": "কারও বিজয়, কারও শুধু ভাগ"
+        },
+        "p": [
+          {
+            "en": "The two outcomes are not given the same name. Fa-in kana lakum fathun mina Allah: if a victory from Allah is yours. At-Tabari explains it as Allah granting victory over the enemy and giving the believers spoils; Ibn Kathir lists help, support, triumph and booty. Wa in kana li-l-kafirina nasib: and if the disbelievers have a share. At-Tabari glosses this as a portion gained by striking you. Ibn Kathir says it is the upper hand they have at some times, as happened on the day of Uhud, for the messengers are tested, and then the final outcome is theirs.",
+            "bn": "দুই ফলের নাম কিন্তু এক নয়। ফাইন কানা লাকুম ফাতহুম মিনাল্লাহ: আল্লাহর পক্ষ থেকে যদি তোমাদের বিজয় আসে। তাবারীর ব্যাখ্যায়, আল্লাহ শত্রুর উপর বিজয় দিলেন আর গনীমতের সম্পদ হাতে এনে দিলেন। ইবন কাসীর বলেন সাহায্য, সমর্থন, জয় আর গনীমতের কথা। এরপর ওয়াইন কানা লিলকাফিরীনা নাসীব: আর যদি কাফিরদের কোনো ভাগ জোটে। তাবারীর মতে এ হলো তোমাদের আঘাত করে পাওয়া একটা অংশ। ইবন কাসীর বলেন, কোনো কোনো সময় তারা মুমিনদের উপর প্রাধান্য পায়, যেমন হয়েছিল উহুদের দিনে। কারণ রসূলদের পরীক্ষা করা হয়, তারপর শেষ পরিণতি তাঁদেরই হয়।"
+          },
+          {
+            "en": "As-Sa'di stops at the difference. The verse did not call the second outcome a victory, he says, because the disbelievers do not attain one that could be the start of lasting triumph. The most that happens is a share that does not settle, by a wisdom of Allah. A reader can see something more on the page: the victory is described as from Allah, while the share stands without those words. That does not place it outside His decree. It lets a believer call a good day a gift, and call a bad day something smaller than the end.",
+            "bn": "সা'দী শব্দের এই তফাতে এসে থামেন। তাঁর কথায়, দ্বিতীয় ফলটিকে আয়াত বিজয় বলেনি, কারণ কাফিরদের এমন কোনো বিজয় হয় না, যা তাদের স্থায়ী সাফল্যের শুরু হতে পারে। বড়জোর একটা ভাগ জোটে, যা টেকে না, আর তাতে আল্লাহর হিকমত থাকে। পাঠক আরও একটা জিনিস চোখের সামনেই পান। বিজয়ের সঙ্গে বলা আছে 'আল্লাহর পক্ষ থেকে', ভাগের সঙ্গে সে কথা নেই। এর মানে এই নয় যে তা তাঁর ফয়সালার বাইরে। তবে মুমিন এখান থেকে শেখেন, ভালো দিনকে দান বলে চিনতে, আর খারাপ দিনকে সবকিছুর শেষ বলে না ভাবতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Told the Winners",
+          "bn": "বিজয়ী মুমিনদের যা বলত"
+        },
+        "p": [
+          {
+            "en": "Qalu a-lam nakun ma'akum: they say, were we not with you? At-Tabari completes the speech: we strove against your enemy and went out against them with you, so give us a share of the spoils, for we were present at the fighting. Ibn Jurayj, al-Qurtubi and al-Baghawi hear the same demand, and al-Baghawi has them claim to be on the believers' religion too. Ibn Kathir hears the tone: they are courting the believers' affection. As-Sa'di gives their aims: to be safe from blame, to share in the spoils, and to gain support through them.",
+            "bn": "কালূ আলাম নাকুম মাআকুম: তারা বলে, আমরা কি তোমাদের সঙ্গে ছিলাম না? তাবারী তাদের কথাটা পুরো করে দেন: আমরা তোমাদের সঙ্গে মিলে তোমাদের শত্রুর বিরুদ্ধে জিহাদ করেছি, অভিযানে গেছি, তাই গনীমতের একটা অংশ দাও, লড়াইয়ে তো আমরাও হাজির ছিলাম। ইবন জুরাইজ, কুরতুবী ও বাগাভীও এখানে এই দাবিই শোনেন। বাগাভীর বর্ণনায় তারা মুমিনদের দ্বীনের উপর থাকার দাবিও করে। ইবন কাসীর শোনেন কথার সুর: মুমিনদের মন পাওয়ার চেষ্টা। সা'দী তাদের উদ্দেশ্য বলেন: নিন্দা থেকে বাঁচা, গনীমতে ভাগ বসানো, আর মুমিনদের দিয়ে নিজেদের শক্তি বাড়ানো।"
+          },
+          {
+            "en": "Al-Qurtubi draws two conclusions from the question. The hypocrites used to go out on campaigns with the Muslims, since they could say they were with them; and they were not being given the spoils, since they had to ask. He then allows another sense, a reminder of a favour: we used to bring you their news and we were your helpers. A similar claim, we were with you, is made in 29:10 when help comes from the Lord, and the reflection on that verse follows it there.",
+            "bn": "এই প্রশ্ন থেকে কুরতুবী দুটি কথা বের করেন। মুনাফিকরা মুসলিমদের সঙ্গে অভিযানে বের হতো, নইলে সঙ্গে থাকার কথা বলতে পারত না। আবার তাদের গনীমত দেওয়া হতো না, নইলে চাইতে হতো না। এরপর তিনি আরেকটি অর্থের সুযোগ রাখেন: হয়তো তারা মুসলিমদের উপর অনুগ্রহের কথা মনে করিয়ে দিচ্ছিল, অর্থাৎ ওদের খবর তো আমরাই তোমাদের এনে দিতাম, আমরা তো তোমাদের সাহায্যকারী ছিলাম। কাছাকাছি একটি দাবি, আমরা তোমাদের সঙ্গেই ছিলাম, শোনা যায় ২৯:১০ আয়াতে, রবের সাহায্য আসার পর। সে আলোচনা আছে ওই আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Told the Other Camp",
+          "bn": "অন্য শিবিরে গিয়ে যা বলত"
+        },
+        "p": [
+          {
+            "en": "The second question is carried across to the disbelievers. A-lam nastahwidh 'alaykum: did we not gain mastery over you? The root sense among the Arabs, as it reached at-Tabari, is overcoming, and he cites 58:19, where Satan has overcome certain people. As-Suddi reads it that way here. Ibn Jurayj reads it as: did we not make clear to you that we are with you in what you hold? At-Tabari records the difference, then calls the two close in meaning. Those who said make clear meant, if Allah wills, overcoming them by that very assurance.",
+            "bn": "দ্বিতীয় প্রশ্নটি নিয়ে তারা যায় কাফিরদের কাছে। আলাম নাসতাহউইয আলাইকুম: আমরা কি তোমাদের উপর প্রবল ছিলাম না? তাবারীর কাছে যেমন পৌঁছেছে, আরবদের ভাষায় শব্দটির মূল অর্থ জয়ী হওয়া, কাবু করা। প্রমাণ হিসেবে তিনি আনেন ৫৮:১৯, যেখানে শয়তান কিছু লোককে কাবু করে ফেলেছে। সুদ্দীও এখানে এই অর্থ নেন। ইবন জুরাইজ অর্থ করেন: আমরা কি তোমাদের পরিষ্কার জানাইনি যে তোমরা যার উপর আছ, তাতে আমরা তোমাদের সঙ্গেই আছি? তাবারী মতভেদটি তুলে ধরে বলেন, অর্থ দুটি কাছাকাছি। যাঁরা জানানোর কথা বলেছেন, ইনশাআল্লাহ তাঁরা বুঝিয়েছেন এই আশ্বাস দিয়েই কাবু করা।"
+          },
+          {
+            "en": "Why would flatterers boast of mastery over the people they flatter? The commentators fill in the sentence differently. At-Tabari adds: until you subdued the believers. Al-Qurtubi adds: until the Muslims stood in fear of you, and we made them fail against you; he also passes on that the root means to encompass. Al-Mubarrad, in al-Baghawi, reads: did we not prevail over your own opinion? Al-Baghawi has them claim to have passed on the secrets and weak points of Muhammad ﷺ and his Companions. Ibn Kathir has them say: we helped you in secret.",
+            "bn": "যাদের তোষামোদ করছে, তাদেরই উপর প্রবল হওয়ার কথা তারা তুলবে কেন? তাফসীরকারেরা বাক্যটি নানাভাবে পুরো করেন। তাবারী যোগ করেন: শেষ পর্যন্ত তোমরা মুমিনদের পরাস্ত করলে। কুরতুবী যোগ করেন: শেষে মুসলিমরা তোমাদের ভয় পেল, আর আমরা তাদের মনোবল ভেঙে দিলাম। মূল শব্দের অর্থ ঘিরে রাখা, এমন মতও তিনি জানান। বাগাভীর আনা মুবাররাদের ব্যাখ্যা: আমরা কি তোমাদের নিজেদের মতের উপর জয়ী হইনি? বাগাভী তাদের মুখে এ কথাও দেন যে মুহাম্মাদ ﷺ ও তাঁর সাহাবীদের দুর্বল জায়গা তারা চিনিয়ে দিয়েছে, গোপন কথা জানিয়েছে। ইবন কাসীরের ভাষায়: আমরা গোপনে তোমাদের সাহায্য করেছি।"
+          },
+          {
+            "en": "Wa namna'kum mina al-mu'minin: and did we not keep you from the believers? For at-Tabari and al-Qurtubi they did it by discouraging the believers, until they held off and turned back. Al-Mubarrad reads: we turned you away from joining them. As-Sa'di lists their methods, among them belittling the believers and making them lose heart for fighting. Al-Baghawi says the purpose was to put the disbelievers in their debt. Ibn Kathir sees one policy behind both speeches: they humoured these and those, to win favour and be safe from harm, out of weak faith and little certainty.",
+            "bn": "ওয়া নামনা'কুম মিনাল মু'মিনীন: আর আমরা কি মুমিনদের হাত থেকে তোমাদের বাঁচাইনি? তাবারী ও কুরতুবীর মতে তারা কাজটা করেছিল মুমিনদের মনোবল ভেঙে, ফলে তারা হাত গুটিয়ে ফিরে গেছে। মুবাররাদের ব্যাখ্যায় অর্থ আলাদা: আমরা তোমাদের মুমিনদের দলে ভিড়তে দিইনি। সা'দী তাদের কৌশলগুলো বলেন, তার মধ্যে আছে মুমিনদের খাটো করা আর লড়াইয়ে তাদের অনাগ্রহী করে তোলা। বাগাভী বলেন, উদ্দেশ্য ছিল কাফিরদের উপর অনুগ্রহের দাবি জমা রাখা। দুই কথার পেছনে ইবন কাসীর দেখেন একটাই নীতি: দুই দিকেরই মন জুগিয়ে চলা, যাতে কদর মেলে আর ক্ষতি থেকে বাঁচা যায়। এর মূলে দুর্বল ঈমান আর ইয়াকীনের অভাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Case Goes to Another Court",
+          "bn": "মামলা ওঠে আরেক আদালতে"
+        },
+        "p": [
+          {
+            "en": "Fa-Allahu yahkumu baynakum yawma al-qiyamah: so Allah will judge between you on the Day of Resurrection. At-Tabari and al-Baghawi take between you as between the believers and the hypocrites, and at-Tabari calls it the decisive judgement, which brings the people of faith into His Garden and the people of hypocrisy, with their allies, into His Fire. Ibn Kathir turns it toward the hypocrites. Allah judges by what He knows of their inner selves, so they should not be deceived when the outward rulings of the Shari'ah run in their favour in this life. On that Day outward appearances will not help them.",
+            "bn": "ফাল্লাহু ইয়াহকুমু বাইনাকুম ইয়াওমাল কিয়ামাহ: সুতরাং কিয়ামতের দিন আল্লাহ তোমাদের মধ্যে বিচার করবেন। তাবারী ও বাগাভীর মতে 'তোমাদের মধ্যে' মানে মুমিন আর মুনাফিকদের মধ্যে। তাবারী একে বলেন চূড়ান্ত ফয়সালা, যাতে ঈমানদাররা যাবে তাঁর জান্নাতে, আর মুনাফিকরা তাদের মিত্রদের সঙ্গে তাঁর আগুনে। ইবন কাসীর কথাটা ঘোরান মুনাফিকদের দিকে। আল্লাহ বিচার করবেন তাদের ভেতরের যা তিনি জানেন তা দিয়ে। তাই দুনিয়ায় শরীয়তের বাহ্যিক হুকুম তাদের পক্ষে চলছে দেখে তারা যেন ধোঁকায় না পড়ে। সেদিন বাইরের চেহারা তাদের কোনো কাজে আসবে না।"
+          },
+          {
+            "en": "The Qur'an lets their first sentence be heard once more. In 57:14, after a wall has been set between them and the believers, the hypocrites call out: a-lam nakun ma'akum, were we not with you? The words are the same as here, and this time they are answered: yes, but you led yourselves into trial, and you waited, and you doubted. You waited, tarabbastum, is the verb that opened our verse. No commentary read here sets the two verses side by side; the link is ours, from the shared words alone.",
+            "bn": "তাদের প্রথম কথাটা কুরআন আরও একবার শোনায়। ৫৭:১৪ আয়াতে, মুমিনদের সঙ্গে তাদের মাঝে প্রাচীর দাঁড়িয়ে যাওয়ার পর, মুনাফিকরা ডেকে বলে: আলাম নাকুম মাআকুম, আমরা কি তোমাদের সঙ্গে ছিলাম না? হুবহু এখানকার শব্দ। তবে এবার জবাব আসে: হ্যাঁ ছিলে, কিন্তু তোমরা নিজেরাই নিজেদের ফিতনায় ফেলেছ, অপেক্ষায় থেকেছ, সন্দেহ করেছ। 'অপেক্ষায় থেকেছ' কথাটির আরবি তারাব্বাসতুম, যে ক্রিয়া দিয়ে আমাদের আয়াতের শুরু। এখানে পড়া কোনো তাফসীর আয়াত দুটিকে পাশাপাশি রাখেনি। যোগসূত্রটা আমাদের, আর তার ভিত্তি শুধু শব্দের মিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Man Brings 'Ali His Doubt",
+          "bn": "আলী (রাঃ)-এর কাছে এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Wa lan yaj'ala Allahu li-l-kafirina 'ala al-mu'minina sabila: and Allah will never give the disbelievers a way over the believers. At-Tabari relates from Yusay' al-Hadrami that he was with 'Ali ibn Abi Talib (RA) when a man asked how this could be, when they fight us, and prevail, and kill. 'Ali twice told him to come near. Then he recited the sentence with what precedes it, Allah will judge between you on the Day of Resurrection, and placed the promise on that Day. Al-Qurtubi and Ibn Kathir carry the report too.",
+            "bn": "ওয়া লান ইয়াজআলাল্লাহু লিলকাফিরীনা আলাল মু'মিনীনা সাবীলা: আর আল্লাহ কখনো মুমিনদের উপর কাফিরদের কোনো পথ দেবেন না। তাবারী ইউসাই হাদরামী থেকে বর্ণনা করেন, তিনি আলী ইবন আবী তালিব (রাঃ)-এর কাছে ছিলেন। এক লোক জানতে চাইল, এ কেমন করে হয়, তারা তো আমাদের সঙ্গে লড়ছে, জিতছে, হত্যাও করছে? আলী (রাঃ) তাকে দুবার বললেন কাছে আসতে। তারপর আগের বাক্যের সঙ্গে মিলিয়ে পড়ে শোনালেন, কিয়ামতের দিন আল্লাহ তোমাদের মধ্যে বিচার করবেন, আর জানালেন প্রতিশ্রুতিটি সেই দিনের। কুরতুবী ও ইবন কাসীরও বর্ণনাটি এনেছেন।"
+          },
+          {
+            "en": "At-Tabari brings the same from Ibn 'Abbas (RA) and Abu Malik, and says there is no disagreement that the promise concerns that Day. As for the way, as-Suddi said it means an argument, and al-Baghawi gives that from Ibn 'Abbas through 'Ikrimah. At-Tabari joins the two and lets us hear the argument. If believers were sent where the hypocrites go, the disbelievers could say: you were our enemies and the hypocrites our friends, yet here you all are in the Fire, so where is the One for whose sake you fought us? That way, he says, is promised never to open.",
+            "bn": "একই কথা তাবারী আনেন ইবন আব্বাস (রাঃ) ও আবু মালিক থেকেও, আর বলেন, প্রতিশ্রুতিটি যে সেই দিনের, তাতে কোনো দ্বিমত নেই। আর 'পথ' মানে কী? সুদ্দী বলেন, দলিল বা যুক্তি। বাগাভী এ অর্থ আনেন ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে। তাবারী দুটি কথা মিলিয়ে সেই যুক্তিটাও শোনান। মুমিনদের যদি মুনাফিকদের জায়গায় পাঠানো হতো, কাফিররা বলতে পারত: তোমরা ছিলে আমাদের শত্রু, মুনাফিকরা ছিল বন্ধু, অথচ আগুনে তো সবাই একসঙ্গে। যাঁর জন্য আমাদের সঙ্গে লড়তে, তিনি কোথায়? তাবারী বলেন, এই পথটাই কখনো না খোলার ওয়াদা আল্লাহ দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If It Speaks of This Life",
+          "bn": "কথাটি যদি দুনিয়ার হয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi lists five readings of the sentence. On the first, 'Ali's, he reports two verdicts: Ibn 'Atiyyah said all the interpreters held it, while Ibn al-'Arabi called it weak, since it would only repeat the sentence before. The second reading is that they will get no way to wipe out the believers' rule and every trace of them. For it he cites Thawban's (RA) narration in Sahih Muslim (2889): no outside enemy will be empowered to root out this ummah, though its people may destroy each other. The reflection on 7:137 tells more.",
+            "bn": "কুরতুবী বাক্যটির পাঁচটি ব্যাখ্যা দেন। প্রথমটি আলী (রাঃ)-এর। সেটি নিয়ে তিনি দুটি মত জানান: ইবন আতিয়্যা বলেছেন সব ব্যাখ্যাকারই এ মতের, আর ইবনুল আরাবী একে দুর্বল বলেছেন, কারণ আগের বাক্যেই সেই দিনের কথা আছে, তাহলে এ বাক্য হয়ে যায় শুধু পুনরুক্তি। দ্বিতীয় ব্যাখ্যা: মুমিনদের শাসন ও সব চিহ্ন মুছে দেওয়ার কোনো পথ তারা পাবে না। এর পক্ষে তিনি আনেন সহীহ মুসলিমে (২৮৮৯) সাওবান (রাঃ)-এর বর্ণনা: বাইরের কোনো শত্রুকে এ উম্মত সমূলে শেষ করার ক্ষমতা দেওয়া হবে না, যদিও উম্মতের লোকেরা একে অন্যকে ধ্বংস করতে পারে। ৭:১৩৭ আয়াতের লেখায় এর আরও কথা আছে।"
+          },
+          {
+            "en": "Ibn Kathir, after giving the early reports, allows a reading close to the second. The sentence may speak of this world: no complete, uprooting mastery, even if the disbelievers win at times over some people, for the outcome belongs to the God-conscious here and hereafter. He cites 40:51, and says that, so read, it answers the hypocrites' hope of seeing the believers' rule fall; he sets 5:52 beside it. As-Sa'di reads the way as domination, and says a group of believers will always stand upon the truth, helped. The Muyassar reads it as a road to prevailing over Allah's righteous servants.",
+            "bn": "প্রথম যুগের বর্ণনাগুলো দেওয়ার পর ইবন কাসীর দ্বিতীয় ব্যাখ্যার কাছাকাছি একটি অর্থের সুযোগ রাখেন। কথাটা দুনিয়ারও হতে পারে: কাফিররা কখনো কখনো কিছু মানুষের উপর জিতলেও মুমিনদের সমূলে শেষ করার মতো পূর্ণ দখল পাবে না, কারণ দুনিয়া ও আখিরাতে শেষ ফল মুত্তাকীদের। তিনি ৪০:৫১ আনেন। বলেন, এভাবে পড়লে মুমিনদের শাসন ভেঙে পড়ার যে আশায় মুনাফিকরা ছিল, বাক্যটি তার জবাব। পাশে রাখেন ৫:৫২। সা'দীর কাছে পথ মানে আধিপত্য। তিনি বলেন, মুমিনদের একটি দল সবসময় সাহায্যপ্রাপ্ত হয়ে হকের উপর থাকবে। মুয়াসসারের অর্থ: আল্লাহর নেক বান্দাদের উপর জয়ী হওয়ার রাস্তা।"
+          },
+          {
+            "en": "The third reading has a condition: no way, unless believers urge each other to falsehood, stop forbidding wrong and put off repentance, so that the enemy's hold comes from their own side. It cites 42:30, and Ibn al-'Arabi called it very precious. That is for self-examination, not for blaming people who suffer. The fourth: no way by Allah's law, and any that exists is against it. The fifth: no argument, from reason or revelation, that Allah does not refute. We choose none of the five here, leave out the rulings jurists drew, and apply the sentence to no present-day event.",
+            "bn": "তৃতীয় ব্যাখ্যায় শর্ত আছে: পথ পাবে না, যদি না মুমিনরা একে অন্যকে বাতিলের দিকে ডাকে, অন্যায়ে বাধা দেওয়া ছাড়ে আর তওবায় গড়িমসি করে। তখন শত্রুর দখল আসে নিজেদের দিক থেকেই। এর দলিল ৪২:৩০, আর ইবনুল আরাবী একে খুবই মূল্যবান বলেছেন। এ কথা নিজেকে যাচাই করার জন্য, কষ্টে থাকা মানুষকে দোষ দেওয়ার জন্য নয়। চতুর্থ: আল্লাহর শরীয়তে এমন কোনো পথ নেই, থাকলে তা শরীয়তের বিরুদ্ধে। পঞ্চম: আকল বা ওহী থেকে তাদের এমন কোনো যুক্তি নেই, যা আল্লাহ খণ্ডন করেন না। পাঁচটির কোনোটি আমরা বেছে নিচ্ছি না, ফকীহদের বের করা হুকুমও আনছি না, আজকের কোনো ঘটনার উপরও বাক্যটি বসাচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said the Same in Both Rooms",
+          "bn": "দুই ঘরে একই কথা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the hypocrites it describes, people who moved among the believers in the Prophet's ﷺ time, and it licenses nothing against any living person or community. It hands no reader a tool for calling someone a hypocrite. What made these people what they were lay hidden, and the verse itself leaves the judging of it to Allah, on a Day it names. By Ibn Kathir's account even they were treated in this life by what showed outwardly. Someone who changes their mind, stays quiet or keeps peace with two sides has not been described here.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যে মুনাফিকদের বর্ণনা দেয়, তারা নবী ﷺ-এর যুগে মুমিনদের মাঝে চলাফেরা করত। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কাউকে মুনাফিক বলার হাতিয়ারও এ আয়াত কোনো পাঠকের হাতে তুলে দেয় না। তাদের আসল পরিচয় ছিল লুকানো, আর তার বিচার আয়াত নিজেই রেখে দেয় আল্লাহর কাছে, নির্দিষ্ট এক দিনের জন্য। ইবন কাসীরের কথা থেকে বোঝা যায়, দুনিয়ায় তাদের সঙ্গেও আচরণ হতো বাইরে যা দেখা যায় তা ধরে। কেউ মত বদলাল, চুপ থাকল বা দুই পক্ষের সঙ্গেই শান্তি রাখল, এ আয়াতে তার কথা বলা হয়নি।"
+          },
+          {
+            "en": "What can be read inward is the habit as-Sa'di described, an answer made ready for every state. A project succeeds and I say we; it fails and I say I had my doubts. Two relatives quarrel, and each hears from me that I was on their side. These are small things, and they are not the hypocrisy of this verse. Still, they look first for the result and only then for a position. The remedy is small too: to say where I stand while it can still cost me, and in the same words to everyone.",
+            "bn": "নিজের দিকে ফিরিয়ে পড়া যায় সা'দীর বলা সেই অভ্যাসটা, সব অবস্থার জন্য জবাব তৈরি রাখা। কোনো কাজ সফল হলে বলি 'আমরা', আর ভেস্তে গেলে বলি আমার তো আগেই সন্দেহ ছিল। দুই আত্মীয়ের ঝগড়ায় দুজনেই আমার মুখে শোনেন, আমি তাঁর পক্ষেই ছিলাম। এগুলো ছোট ব্যাপার, এ আয়াতের মুনাফিকিও নয়। তবু এখানে আগে খোঁজা হয় ফল, তারপর অবস্থান। প্রতিকারটাও ছোট: অবস্থান জানানোর যখন কিছু দাম দিতে হতে পারে, তখনই তা জানানো, আর সবাইকে একই ভাষায় জানানো।"
+          },
+          {
+            "en": "No commentary read here gives an occasion for the verse, and the only hadith brought to it is the one al-Qurtubi cites for his second reading. Two speeches were prepared for two audiences, and neither audience was the One who would judge. He knew where each of them stood before any result came in, and He knows it of me. So a short prayer fits here: O Allah, let what I say in company be what You find in my heart.",
+            "bn": "এখানে পড়া কোনো তাফসীর আয়াতটি নাযিলের কোনো উপলক্ষ দেয় না। এর আলোচনায় হাদীসও এসেছে মাত্র একটি, কুরতুবী তাঁর দ্বিতীয় ব্যাখ্যার পক্ষে যেটি এনেছেন। দুই দল শ্রোতার জন্য দুটি কথা তৈরি ছিল, অথচ বিচার যিনি করবেন, তিনি সেই শ্রোতাদের কেউ নন। ফল আসার আগেই তিনি জানতেন কে কোথায় দাঁড়িয়ে, আমারটাও জানেন। তাই এ আয়াত থেকে ছোট্ট একটা দোয়া নিয়ে ফেরা যায়: হে আল্লাহ, মানুষের সামনে যা বলি, আমার অন্তরেও আপনি যেন তা-ই পান।"
+          }
+        ]
+      }
+    ]
+  },
   "4:142-143": {
     "sections": [
       {
