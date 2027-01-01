@@ -72563,6 +72563,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be eager for the duty of caring for others, settle rival claims fairly, and speak of what you did not see only from a source you can trust.",
     "lessonBn": "অন্যের যত্ন নেওয়ার দায়িত্ব আগ্রহ নিয়ে চান, পাল্টাপাল্টি দাবি ন্যায্যভাবে মেটান, আর যা নিজে দেখেননি তা বলুন কেবল ভরসা করার মতো সূত্র থেকে।"
+  },
+  "3:199": {
+    "reflectionEn": "One verse before this surah ends, Allah stops to speak well of people many listeners might have left out. Among those given the earlier Books, He says, are some who believe in Him, in what came to you and in what came to them. They are humble before Him, and they do not sell His signs for a small price. Nobody asked for this to be said. He said it, and added that their reward is with Him. I notice how quickly I speak of whole groups as if I had met every one of them. And I notice what is praised here: no name and no rank, only belief, humility and a truth kept off the market. Those are open to me too. Would anyone find them in me?",
+    "reflectionBn": "সূরাটি শেষ হতে আর এক আয়াত বাকি। ঠিক তখনই আল্লাহ থেমে এমন কিছু মানুষের প্রশংসা করলেন, যাদের কথা অনেক শ্রোতা হয়তো ভাবেইনি। আগের কিতাব যাদের দেওয়া হয়েছিল, তাদের মধ্যেও কিছু মানুষ আছে যারা আল্লাহকে মানে, তোমাদের কাছে যা এসেছে তা মানে, নিজেদের কাছে যা এসেছিল তা-ও মানে। তারা তাঁর সামনে বিনীত, সামান্য দামে তাঁর আয়াত বেচে না। কেউ তাঁকে এ কথা বলতে বলেনি। তিনি নিজেই বললেন, আর জানিয়ে দিলেন, তাদের প্রতিদান তাঁরই কাছে। আমি খেয়াল করি, কত সহজে আমি একেকটা গোটা দল নিয়ে কথা বলি, যেন তাদের প্রত্যেককে চিনি। আরও খেয়াল করি, এখানে প্রশংসা কীসের। নাম নয়, মর্যাদাও নয়। শুধু ঈমান, বিনয় আর এমন এক সত্য, যা বিক্রির জন্য নয়। এসব তো আমার জন্যও খোলা। আমার মধ্যে কেউ কি তা খুঁজে পাবে?",
+    "pointsEn": [
+      "Which group of people do I describe with one sentence, as though none of them could be different?",
+      "When did I last say something good about a person my own circle does not expect me to praise?",
+      "Does what I believe make me humbler before Allah, or only surer of myself?",
+      "What small gain, a little money, approval or an easy evening, could tempt me to bend something I know is true?",
+      "Can I do one good thing this week and leave its reward with Allah, without needing anyone to notice?"
+    ],
+    "pointsBn": [
+      "কোন দলের মানুষকে আমি এক বাক্যে বিচার করে ফেলি, যেন তাদের কেউই আলাদা হতে পারে না?",
+      "আমার কাছের লোকেরা যার প্রশংসা আমার মুখে আশা করে না, এমন কারও ভালো দিকটা শেষ কবে বলেছি?",
+      "আমার ঈমান কি আমাকে আল্লাহর সামনে আরও বিনীত করছে, নাকি শুধু নিজের ব্যাপারে আরও নিশ্চিত করছে?",
+      "কোন ছোট লাভের টানে, কিছু টাকা, একটু বাহবা বা ঝামেলাহীন এক সন্ধ্যার জন্য, আমি জানা সত্যকে একটু বাঁকিয়ে ফেলতে পারি?",
+      "এ সপ্তাহে কি একটা ভালো কাজ করে তার প্রতিদান আল্লাহর কাছেই রেখে দিতে পারি, কারও নজরে পড়ার অপেক্ষা না করে?"
+    ],
+    "lessonEn": "Speak fairly of people whose background is not yours, and work on what this verse praises: sincere belief, humility before Allah, and a truth you will not sell.",
+    "lessonBn": "যাদের পরিচয় আপনার মতো নয়, তাদের ব্যাপারেও ইনসাফের সঙ্গে কথা বলুন। আর এ আয়াত যার প্রশংসা করে তা নিজের মধ্যে গড়ুন: খাঁটি ঈমান, আল্লাহর সামনে বিনয়, আর এমন সত্য যা আপনি বেচবেন না।"
   }
 };
 

@@ -17367,6 +17367,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:199": {
+    "sections": [
+      {
+        "h": {
+          "en": "Good Word Before the Close",
+          "bn": "শেষের আগে একটি ভালো কথা"
+        },
+        "p": [
+          {
+            "en": "Al Imran is one verse from its end. 3:196 and 3:197 have told the listener not to be deceived by the easy movement of those who disbelieve, and 3:198 has promised gardens to those who fear their Lord. The final command, to persevere and hold firm, is still to come in 3:200. Between the promise and the command stands this verse: wa-inna min ahli l-kitabi la-man yu'minu billah, and indeed, among the People of the Scripture are those who believe in Allah. The surah spends one of its last two verses on them.",
+            "bn": "সূরা আলে ইমরান শেষ হতে আর এক আয়াত বাকি। ৩:১৯৬ ও ৩:১৯৭ শ্রোতাকে বলেছে, কাফিরদের অবাধ চলাফেরা যেন তাকে ধোঁকায় না ফেলে। ৩:১৯৮ রবকে যারা ভয় করে তাদের জান্নাতের ওয়াদা দিয়েছে। ধৈর্য ধরার আর অটল থাকার শেষ হুকুমটি আসবে ৩:২০০ আয়াতে। ওয়াদা আর হুকুমের মাঝখানে এই আয়াত: ওয়া ইন্না মিন আহলিল কিতাবি লামাই ইউ'মিনু বিল্লাহ, আহলে কিতাবের মধ্যে এমন মানুষ অবশ্যই আছে যারা আল্লাহর প্রতি ঈমান রাখে। সূরার শেষ দুটি আয়াতের একটি তাদের জন্যই বরাদ্দ।"
+          },
+          {
+            "en": "Ibn Kathir opens by saying that Allah is telling of a group among the People of the Book who believe in Him as He should be believed in. They are the best and the choicest of them, he writes, whether they were Jews or Christians. As-Sa'di calls them a party granted success in good. Ibn Kathir then gathers other passages that speak the same way, among them 3:113 and 28:52 to 28:54. Those have their own reflections in this collection, so this one stays with the thirty words in front of it and asks what each part says.",
+            "bn": "ইবন কাসীর শুরু করেন এভাবে: আল্লাহ এখানে আহলে কিতাবের একদল মানুষের খবর দিচ্ছেন, যারা তাঁর প্রতি ঈমান আনার মতোই ঈমান আনে। তিনি লেখেন, ইহুদি হোক বা খ্রিষ্টান, এরাই তাদের সেরা ও বাছাই করা মানুষ। সা'দী এদের বলেন কল্যাণের তাওফীক পাওয়া এক দল। এরপর ইবন কাসীর একই সুরের আরও আয়াত জড়ো করেন, তার মধ্যে আছে ৩:১১৩, আছে ২৮:৫২ থেকে ২৮:৫৪। সেগুলোর আলাদা আলোচনা এই সংকলনেই আছে। এ লেখা তাই সামনের ত্রিশটি শব্দেই থাকছে, দেখছে কোন অংশ কী বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A King, a Scholar, or All",
+          "bn": "বাদশাহ, আলেম, নাকি সবাই"
+        },
+        "p": [
+          {
+            "en": "Who are they? At-Tabari says plainly that the interpreters differed. Some said the verse means Ashama, an-Najashi, the king of Abyssinia. He brings this from Jabir ibn Abdullah (RA), from Qatada, who includes companions of the king who believed in the Prophet ﷺ, and from Ibn Jurayj. Al-Qurtubi lists Jabir, Anas and Ibn Abbas (RA) for it, with Qatada and al-Hasan. A second group said it means Abdullah ibn Salam (RA) and those with him. At-Tabari has that from Ibn Jurayj as well, and places beside it Ibn Zayd's short comment that these are Jews.",
+            "bn": "এরা কারা? তাবারী সোজাসুজি বলেন, তাফসীরকারেরা এ নিয়ে একমত হননি। একদলের মতে আয়াতটি হাবশার বাদশাহ আসহামা নাজাশীকে নিয়ে। তাবারী এ মত এনেছেন জাবির ইবন আবদুল্লাহ (রাঃ), কাতাদা ও ইবন জুরাইজ থেকে। কাতাদা সঙ্গে যোগ করেন বাদশাহর সেই সঙ্গীদেরও, যারা নবী ﷺ-এর প্রতি ঈমান এনেছিল। কুরতুবী এ মতের পক্ষে নাম দেন জাবির, আনাস ও ইবন আব্বাস (রাঃ)-এর, সঙ্গে কাতাদা ও হাসানের। আরেক দলের মতে এখানে উদ্দেশ্য আবদুল্লাহ ইবন সালাম (রাঃ) ও তাঁর সঙ্গীরা। তাবারী এ মতও পান ইবন জুরাইজ থেকে, আর পাশে রাখেন ইবন যায়দের ছোট্ট মন্তব্য: এরা ইহুদি।"
+          },
+          {
+            "en": "The third answer is Mujahid's: Jews and Christians alike, those of the People of the Book who became Muslims. Al-Baghawi records all three and adds a fourth from 'Ata', about forty men of Najran, thirty-two from the land of Abyssinia and eight from the Rum, who had followed the religion of 'Isa (AS). Some early names appear on more than one side. Ibn Jurayj is cited for the king, for Ibn Salam and, by al-Qurtubi, for the general sense. Al-Hasan is listed for the king, yet in Ibn Kathir's report he answers a direct question in general terms.",
+            "bn": "তৃতীয় উত্তর মুজাহিদের: ইহুদি ও খ্রিষ্টান দুই দলেরই মানুষ, আহলে কিতাবের যারা মুসলিম হয়েছে। বাগাভী তিনটি মতই আনেন, আর আতা থেকে যোগ করেন চতুর্থ একটি: নাজরানের চল্লিশজন মানুষ, বত্রিশজন হাবশা থেকে আর আটজন রোম থেকে, যারা ছিল ঈসা (আঃ)-এর দ্বীনের অনুসারী। প্রথম যুগের কয়েকটি নাম একাধিক পক্ষে দেখা যায়। ইবন জুরাইজের নাম আসে বাদশাহর পক্ষে, ইবন সালামের পক্ষেও, আর কুরতুবীর কাছে ব্যাপক অর্থের পক্ষে। হাসানের নাম আছে বাদশাহর পক্ষে, অথচ ইবন কাসীরের আনা বর্ণনায় সরাসরি প্রশ্নের জবাব তিনি দেন ব্যাপক ভাষায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Occasion, Many Who Fit",
+          "bn": "উপলক্ষ একটি, মানুষ অনেক"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes a side, and it is Mujahid's. His argument rests on the wording. Allah said min ahli l-kitab, from the People of the Book, and made it general. He did not single out the Christians apart from the Jews, or the Jews apart from the Christians. He only informed us that among the People of the Book are some who believe in Allah, and both groups are People of the Book. To narrow the phrase to one man or one community would be to add a limit that the verse itself does not state.",
+            "bn": "তাবারী এক পক্ষ বেছে নেন, আর সেটা মুজাহিদের পক্ষ। তাঁর যুক্তি দাঁড়িয়ে আছে আয়াতের শব্দের উপর। আল্লাহ বলেছেন মিন আহলিল কিতাব, আহলে কিতাবের মধ্য থেকে, আর কথাটা রেখেছেন ব্যাপক। ইহুদিদের বাদ দিয়ে শুধু খ্রিষ্টানদের কথা বলেননি, খ্রিষ্টানদের বাদ দিয়ে শুধু ইহুদিদের কথাও নয়। তিনি কেবল জানিয়েছেন, আহলে কিতাবের মধ্যে আল্লাহর প্রতি ঈমান রাখে এমন মানুষ আছে, আর দুই দলই আহলে কিতাব। কথাটাকে একজন মানুষ বা একটি সম্প্রদায়ে আটকে দিলে এমন এক সীমা বসানো হয়, যা আয়াতে নেই।"
+          },
+          {
+            "en": "Then he raises the objection himself: what of the report that it came down about the king? Even if it were sound beyond doubt, he replies, it would not contradict him. A verse may come down about one matter and then take in everyone who shares its meaning. What Allah judged for an-Najashi He made a judgment for all His servants who are like him in following the Messenger ﷺ after following Allah's command in the two earlier Books. Al-Qurtubi, after giving the general view, says the same in a few words: this is general, and an-Najashi is one of them.",
+            "bn": "এরপর আপত্তিটা তিনি নিজেই তোলেন: তাহলে বাদশাহকে নিয়ে নাযিল হওয়ার বর্ণনাটির কী হবে? তাঁর জবাব, বর্ণনাটি নিঃসন্দেহে সহীহ হলেও তাঁর কথার সঙ্গে বিরোধ হতো না। একটি আয়াত কোনো এক বিষয়ে নাযিল হতে পারে, তারপর সেই অর্থের সবাইকে শামিল করতে পারে। নাজাশীর জন্য আল্লাহ যে ফয়সালা দিয়েছেন, তা তাঁর সেই সব বান্দার জন্যও, যারা নাজাশীর মতো আগের দুই কিতাবে আল্লাহর হুকুম মেনেছে, পরে রাসূল ﷺ-এর অনুসরণ করেছে। কুরতুবী ব্যাপক মতটি উল্লেখ করে অল্প কথায় একই কথা বলেন: এটি ব্যাপক, আর নাজাশী তাদেরই একজন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rows for an Absent Brother",
+          "bn": "দূরের এক ভাইয়ের জন্য কাতার"
+        },
+        "p": [
+          {
+            "en": "Two things are often told as one story, and they do not stand on the same footing. The first is the prayer itself, which is in both Sahihs. Sahih Muslim 952 gives three versions from Jabir (RA). Two of them name Ashama. The third, in the published English, reads: \"Jabir b. 'Abdullah reported Allah's Messenger (ﷺ) as saying: A brother of yours has died, so stand up and offer prayer over him. So we stood up and drew ourselves up into two rows.\" A version in al-Bukhari is given in the reflection on 2:115, and the story is told at 5:82 and 5:83.",
+            "bn": "দুটি কথা প্রায়ই এক গল্প হিসেবে বলা হয়, অথচ দুটির ভিত্তি সমান নয়। প্রথমটি জানাযার নামাজ, যা দুই সহীহ গ্রন্থেই আছে। সহীহ মুসলিম ৯৫২ নম্বরে জাবির (রাঃ) থেকে তিনটি ভাষ্য আছে। দুটিতে আসহামার নাম আছে। তৃতীয়টি এরকম: \"জাবির ইবন আবদুল্লাহ বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: তোমাদের এক ভাই মারা গেছে, তোমরা দাঁড়াও, তার জানাযার নামাজ পড়ো। তখন আমরা দাঁড়ালাম আর দুই কাতারে সারি বাঁধলাম।\" বুখারীর একটি ভাষ্য আছে ২:১১৫ আয়াতের আলোচনায়, আর ঘটনাটি বলা আছে ৫:৮২ ও ৫:৮৩ আয়াতে।"
+          },
+          {
+            "en": "The second is the claim that some hypocrites objected to that prayer and this verse came down in reply. At-Tabari carries it from Jabir, and then says of that report that its chain needs looking into. Ibn Kathir brings a similar account from Anas (RA) through Ibn Abi Hatim and Ibn Mardawayh, and gives it no grading. Muslim's versions say nothing about this verse. So the prayer is established, and its link to 3:199 is a reported one. As for the rulings on praying over someone absent, al-Qurtubi says he has dealt with them under al-Baqarah and does not repeat them here.",
+            "bn": "দ্বিতীয়টি হলো এই দাবি যে, কিছু মুনাফিক সেই জানাযা নিয়ে আপত্তি তুলেছিল, আর তার জবাবে এ আয়াত নাযিল হয়। তাবারী এটি আনেন জাবির (রাঃ) থেকে, তারপর নিজেই বলেন, এ বর্ণনার সনদ খতিয়ে দেখার দরকার আছে। ইবন কাসীর ইবন আবী হাতিম ও ইবন মারদাওয়াইহ হয়ে আনাস (রাঃ) থেকে কাছাকাছি একটি বর্ণনা আনেন, কোনো মান বলেন না। মুসলিমের ভাষ্যগুলোতে এ আয়াতের কোনো কথা নেই। কাজেই জানাযাটি প্রমাণিত, আর ৩:১৯৯-এর সঙ্গে তার যোগসূত্রটি একটি বর্ণনা মাত্র। অনুপস্থিত মানুষের জানাযার বিধান নিয়ে কুরতুবী বলেন, সূরা বাকারায় তা আলোচনা করেছেন, এখানে আর করছেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yours and Theirs, Both Believed",
+          "bn": "তোমাদেরটি, তাদেরটিও"
+        },
+        "p": [
+          {
+            "en": "The description starts with belief, and belief is given three objects. They believe in Allah, which at-Tabari explains as affirming His oneness. They believe in wa-ma unzila ilaykum, what was sent down to you: you believers, he says, meaning Allah's Book and revelation on the tongue of His Messenger Muhammad ﷺ. And they believe in wa-ma unzila ilayhim, what was sent down to them. Ad-Dahhak, in al-Qurtubi, names the Torah and the Gospel for this. At-Tabari names these two and adds the Zabur. Your Book is mentioned before their own.",
+            "bn": "বর্ণনা শুরু হয় ঈমান দিয়ে, আর সে ঈমানের বিষয় তিনটি। তারা আল্লাহর প্রতি ঈমান রাখে, তাবারীর ব্যাখ্যায় যার মানে তাঁকে এক বলে স্বীকার করা। তারা ঈমান রাখে ওয়ামা উনযিলা ইলাইকুম, তোমাদের কাছে যা নাযিল হয়েছে তাতে। তিনি বলেন, তোমরা মানে মুমিনরা, আর যা নাযিল হয়েছে তা হলো রাসূল মুহাম্মাদ ﷺ-এর জবানে আল্লাহর কিতাব ও ওহী। তারা ঈমান রাখে ওয়ামা উনযিলা ইলাইহিম, তাদের কাছে যা নাযিল হয়েছে তাতেও। কুরতুবীর কাছে দাহহাকের ব্যাখ্যায় এটি তাওরাত ও ইঞ্জিল। তাবারী এ দুটির সঙ্গে যাবুরও যোগ করেন। নিজেদের কিতাবের আগে এসেছে তোমাদের কিতাবের কথা।"
+          },
+          {
+            "en": "As-Sa'di stops at the breadth of it. This is the faith that benefits, he writes, unlike that of someone who believes in some of the messengers and Books and rejects others. Because their belief was general and real, it became useful to them. His sentence reaches past the people it describes. A person can hold to the parts of revelation that suit him and quietly step around the rest, and never notice that he is choosing. The people praised here let what came later be true without calling what came earlier false.",
+            "bn": "সা'দী থামেন এই ঈমানের বিস্তারে। তিনি লেখেন, এটাই সেই ঈমান যা উপকার দেয়। যে কিছু রাসূল ও কিতাব মানে আর কিছু অস্বীকার করে, তার ঈমান এমন নয়। তাদের ঈমান ছিল ব্যাপক ও সত্যিকারের, তাই তা তাদের কাজে লেগেছে। কথাটা যাদের নিয়ে বলা, তাদের ছাড়িয়েও পৌঁছায়। একজন মানুষ ওহীর যে অংশ নিজের সঙ্গে মেলে সেটুকু আঁকড়ে ধরতে পারে, বাকিটা চুপচাপ পাশ কাটিয়ে যেতে পারে, আর টেরও পায় না যে সে বাছাই করছে। এখানে যাদের প্রশংসা, তারা পরে আসা সত্যকে সত্য মেনেছে, আগেরটাকেও মিথ্যা বলেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Belief That Bows Low",
+          "bn": "যে ঈমান মাথা নোয়ায়"
+        },
+        "p": [
+          {
+            "en": "Khashi'ina lillah, humble before Allah. At-Tabari explains it as submitting to Allah in obedience, yielding and lowering themselves before Him by it, and he quotes Ibn Zayd: the khashi' is someone who humbles himself to Allah and fears Him. Ibn Kathir puts obedience first too, then submission, then lowliness between His hands. Al-Baghawi says submissive and modest before Allah. We often keep this word for stillness in prayer. In these explanations it describes how a person stands before Allah's commands, whether or not he is praying at that moment.",
+            "bn": "খাশি'ঈনা লিল্লাহ, আল্লাহর সামনে বিনীত। তাবারীর ব্যাখ্যায় এর মানে আনুগত্যের মাধ্যমে আল্লাহর কাছে নত হওয়া, নিজেকে তাঁর সামনে ছোট করে সঁপে দেওয়া। তিনি ইবন যায়দের কথাও আনেন: খাশি' সে-ই, যে আল্লাহর সামনে নিজেকে নত করে আর তাঁকে ভয় করে। ইবন কাসীরও আগে বলেন আনুগত্য, তারপর নতি, তারপর তাঁর সামনে দীনতা। বাগাভী বলেন, আল্লাহর সামনে অনুগত ও বিনম্র। শব্দটা আমরা প্রায়ই নামাজের স্থিরতার জন্যই তুলে রাখি। এসব ব্যাখ্যায় তা বলে, আল্লাহর হুকুমের সামনে মানুষ কীভাবে দাঁড়ায়, সে মুহূর্তে সে নামাজে থাকুক বা না থাকুক।"
+          },
+          {
+            "en": "As-Sa'di shows how this grows out of what came before. Because their faith was real, he says, it produced in them awe of Allah and submission to His majesty, and that led them to follow His commands and prohibitions and to stop at His limits. Such people, he adds, are the People of the Book and of knowledge in truth, and he cites 35:28: only those of His servants who have knowledge fear Allah. In that reading the order of the verse is also an order of growth. Belief comes first, and humility is what it does to whoever holds it.",
+            "bn": "আগের কথা থেকে এটি কীভাবে জন্মায়, সা'দী তা দেখান। তাদের ঈমান ছিল সত্যিকারের, তাই তা তাদের মধ্যে জাগিয়েছে আল্লাহর ভয় আর তাঁর মহিমার সামনে নতি। সেখান থেকে এসেছে তাঁর আদেশ-নিষেধ মানা, তাঁর সীমায় এসে থেমে যাওয়া। তিনি যোগ করেন, এরাই আসলে কিতাব ও ইলমের প্রকৃত ধারক, আর ৩৫:২৮ আয়াত আনেন: আল্লাহর বান্দাদের মধ্যে যারা জ্ঞানী, তারাই তাঁকে ভয় করে। এভাবে পড়লে আয়াতের ক্রমটা বেড়ে ওঠারও ক্রম। আগে ঈমান, তারপর বিনয়, যা ঈমান মানুষের ভেতরে গড়ে তোলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Signs Kept Off the Market",
+          "bn": "যে আয়াত হাটে ওঠে না"
+        },
+        "p": [
+          {
+            "en": "La yashtaruna bi-ayati llahi thamanan qalila: they do not exchange Allah's signs for a small price. At-Tabari says they do not distort what their Books hold about Muhammad ﷺ, or Allah's other rulings and proofs in them, for some paltry thing of this world or to gain leadership over the ignorant. They yield to the truth and put Allah's command ahead of their own desires. Al-Baghawi names the same temptations, rank and a livelihood. What was traded, when this phrase is used as blame, is told in the reflections on 2:41 and 3:187.",
+            "bn": "লা ইয়াশতারূনা বিআয়াতিল্লাহি সামানান কালীলা: তারা আল্লাহর আয়াতের বদলে সামান্য মূল্য নেয় না। তাবারী বলেন, তাদের কিতাবে মুহাম্মাদ ﷺ সম্পর্কে যা আছে, কিংবা আল্লাহর অন্য যেসব বিধান ও প্রমাণ আছে, তা তারা দুনিয়ার তুচ্ছ কিছুর জন্য বা মূর্খদের উপর নেতৃত্ব পাওয়ার জন্য বিকৃত করে না। তারা সত্যের কাছে নত হয়, নিজের খেয়ালখুশির আগে রাখে আল্লাহর হুকুম। বাগাভীও একই দুটি লোভের নাম নেন, পদ আর রুটিরুজি। এই কথাটি যেখানে দোষ হিসেবে এসেছে, সেখানে কী বেচা হয়েছিল, তা আছে ২:৪১ ও ৩:১৮৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Here the phrase is praise, and two commentators say what such people do with the truth instead of selling it. Ibn Kathir writes that they do not hide the knowledge they have; they give it away for nothing. As-Sa'di writes that they knew one of the greatest losses is to be content with what is lower in place of religion, so they preferred the truth, made it clear, called to it and warned against falsehood. Refusing the price was only half of it. The other half was letting people have what they knew.",
+            "bn": "এখানে কথাটা প্রশংসা। সত্য না বেচে এরা তা দিয়ে কী করে, দুজন তাফসীরকার সেটাও বলেন। ইবন কাসীর লেখেন, হাতে থাকা ইলম তারা লুকায় না, বিনা মূল্যে বিলিয়ে দেয়। সা'দী লেখেন, তারা বুঝেছিল সবচেয়ে বড় ক্ষতিগুলোর একটি হলো দ্বীনের বদলে নিচু কিছু নিয়ে খুশি থাকা। তাই তারা সত্যকেই বেছে নিয়েছে, তা স্পষ্ট করেছে, তার দিকে ডেকেছে, আর বাতিল থেকে সাবধান করেছে। দাম ফিরিয়ে দেওয়া ছিল কাজের অর্ধেক। বাকি অর্ধেক ছিল, যা জানে তা মানুষের হাতে পৌঁছে দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stored With Him, Never Slow",
+          "bn": "তাঁর কাছে জমা, দেরি নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir joins the next words to that giving: they spend their knowledge freely, and for this reason Allah said ula'ika lahum ajruhum 'inda rabbihim, those will have their reward with their Lord. At-Tabari explains with their Lord as stored up for them in His keeping until they come to Him at the Resurrection and He pays it in full. The Muyassar adds that nothing will be taken off it. This verse does not say how much. That some are given their reward twice belongs to 28:54, where the hadith on it is quoted.",
+            "bn": "পরের কথাটিকে ইবন কাসীর ওই বিলিয়ে দেওয়ার সঙ্গেই জোড়েন। তারা ইলম বিনা মূল্যে দেয়, এ কারণেই আল্লাহ বলেছেন উলাইকা লাহুম আজরুহুম ইনদা রাব্বিহিম, তাদের প্রতিদান আছে তাদের রবের কাছে। রবের কাছে মানে কী? তাবারী বলেন, তা তাঁর কাছে তাদের জন্য জমা থাকে, কিয়ামতে তারা তাঁর কাছে পৌঁছালে তিনি পুরোটা বুঝিয়ে দেবেন। মুয়াসসার যোগ করে, তা থেকে কিছুই কমানো হবে না। পরিমাণ কত, এ আয়াত তা বলে না। কাউকে কাউকে দুবার প্রতিদান দেওয়ার কথা আছে ২৮:৫৪ আয়াতে, এ বিষয়ের হাদীসটিও সেখানে উদ্ধৃত।"
+          },
+          {
+            "en": "Then the close: inna llaha sari'u l-hisab, Allah is swift in account. Elsewhere such words can sound like a warning. Here they follow a promise. Mujahid explains swift as swift in counting. At-Tabari says nothing of their deeds is hidden from Him, before they do them or after, so He has no need to tally them, and no tally can cause a delay. As-Sa'di hears comfort: Allah told them this so that they would not think His promise slow, for what is certain to come is near. The phrase is treated more fully at 40:17.",
+            "bn": "তারপর সমাপ্তি: ইন্নাল্লাহা সারী'উল হিসাব, আল্লাহ দ্রুত হিসাব গ্রহণকারী। অন্য জায়গায় এমন কথা সতর্কবার্তার মতো শোনাতে পারে। এখানে তা এসেছে ওয়াদার পরে। মুজাহিদের কাছে দ্রুত মানে গণনায় দ্রুত। তাবারী বলেন, তাদের কোনো আমলই তাঁর কাছে গোপন নয়, করার আগেও নয়, পরেও নয়। তাই তাঁর গুনে দেখার দরকার হয় না, গুনতে গিয়ে দেরিও হয় না। সা'দী এতে শোনেন সান্ত্বনা: আল্লাহ এ কথা জানিয়েছেন যেন তারা তাঁর ওয়াদাকে দেরি মনে না করে, কারণ যা আসবেই তা কাছেই। কথাটির বিস্তারিত আলোচনা আছে ৪০:১৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praise Without Running Anyone Down",
+          "bn": "কাউকে ছোট না করে প্রশংসা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse praises certain people for what they believed and how they lived. It licenses nothing against any living person or community, and it is no tool for ranking the followers of different faiths against each other. At-Tabari refused to narrow it to Jews or to Christians, and a reader can learn from that care. Anyone who knows a neighbour, a colleague or a relative from another background can begin where the verse begins, with the words among them are, and leave the weighing of hearts to Him whose account is swift.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি কিছু মানুষের প্রশংসা করে তাদের ঈমান আর জীবনযাপনের জন্য। আজ বেঁচে থাকা কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না, এক ধর্মের মানুষকে আরেক ধর্মের মানুষের সঙ্গে তুলনা করে উঁচু-নিচু করার হাতিয়ারও এটি নয়। তাবারী একে শুধু ইহুদি বা শুধু খ্রিষ্টানে আটকে দিতে রাজি হননি। এই সতর্কতা পাঠকেরও শেখার মতো। ভিন্ন পরিচয়ের প্রতিবেশী, সহকর্মী বা আত্মীয় যার আছে, সে শুরু করতে পারে আয়াতের শুরু থেকেই: তাদের মধ্যে এমন মানুষ আছে। অন্তর মাপার ভার থাকুক তাঁর হাতে, যাঁর হিসাব দ্রুত।"
+          },
+          {
+            "en": "The same three marks can be turned on ourselves. Do I accept all of what Allah sent, or only what suits me? Has my belief made me quicker to obey, or only quicker to argue? Is there something true that I keep quiet because saying it would cost me rank, money or someone's good opinion? The next verse, 3:200, will ask the believers to persevere. Before it does, this one shows them people who kept faith with what they knew, and says where their reward is waiting.",
+            "bn": "একই তিনটি চিহ্ন নিজের দিকেও ফেরানো যায়। আল্লাহ যা পাঠিয়েছেন তার সবটাই কি আমি মানি, নাকি যেটুকু আমার পছন্দ শুধু সেটুকু? ঈমান কি আমাকে দ্রুত মানতে শিখিয়েছে, নাকি শুধু দ্রুত তর্ক করতে? এমন কোনো সত্য কি আছে যা আমি চেপে যাই, কারণ বললে পদ, টাকা বা কারও সুনজর হারাতে হবে? পরের আয়াত ৩:২০০ মুমিনদের ধৈর্য ধরতে বলবে। তার আগে এ আয়াত তাদের দেখায় এমন মানুষ, যারা জানা সত্যের সঙ্গে বিশ্বস্ত থেকেছে, আর বলে দেয় তাদের প্রতিদান কোথায় অপেক্ষা করছে।"
+          }
+        ]
+      }
+    ]
+  },
   "3:200": {
     "sections": [
       {
