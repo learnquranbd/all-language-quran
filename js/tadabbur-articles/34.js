@@ -915,6 +915,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Soft Iron Receives an Order",
+          "bn": "নরম লোহা, এবার কাজের হুকুম"
+        },
+        "p": [
+          {
+            "en": "34:10 ended with iron made soft for Dawud (AS). This verse opens with what the soft iron is for. At-Tabari supplies the link between them: and We charged him, make sabighat. As-Sa'di reads one favour unfolding in steps: Allah softened the iron so that he could make full coats of mail, and taught him how the work is done. Ma'arif al-Qur'an says the same of the softening, that it was there to make the work easy, and it counts the words about measuring as the last stage of his training in the craft.",
+            "bn": "৩৪:১০ শেষ হয়েছিল দাঊদ (আঃ)-এর জন্য লোহা নরম করে দেওয়ার কথায়। সেই নরম লোহা কোন কাজে লাগবে, এ আয়াত শুরু হয় তা দিয়ে। দুই আয়াতের মাঝের কথাটা তাবারী জুড়ে দেন: আর আমি তাঁকে দায়িত্ব দিলাম, সাবিগাত বানাও। সা'দী দেখেন একই অনুগ্রহ ধাপে ধাপে খুলছে। আল্লাহ লোহা নরম করলেন, যাতে তিনি পূর্ণ মাপের বর্ম বানাতে পারেন, আবার কাজটা কীভাবে করতে হয় তা-ও শেখালেন। মাআরিফুল কুরআনও বলে, লোহা নরম করা হয়েছিল কাজ সহজ করার জন্য। মাপের কথাটাকে এ তাফসীর ধরে তাঁর কারিগরি শিক্ষার শেষ ধাপ হিসেবে।"
+          },
+          {
+            "en": "What follows is our own observation, not a commentator's. The verse holds three commands and one statement. The first two speak to a single craftsman: make, and measure. The third is plural and takes in others: work righteousness, all of you. Then comes the statement that stands behind all three: I see what you do. A reader arriving from the singing mountains of 34:10 might expect more marvels. What he meets is a workbench, with instructions about size and fit. The gift came first, and the work began at once.",
+            "bn": "এবারের কথাটা আমাদের নিজেদের লক্ষ করা, কোনো তাফসীরকারের নয়। আয়াতে আছে তিনটি আদেশ আর একটি ঘোষণা। প্রথম দুটি আদেশ একজন কারিগরকে: বানাও, আর মাপ ঠিক রাখো। তৃতীয়টি বহুবচনে, তাতে অন্যরাও শামিল: তোমরা সবাই নেক আমল করো। তারপর সেই ঘোষণা, যা তিন আদেশেরই পেছনে দাঁড়িয়ে আছে: তোমরা যা করো আমি তা দেখি। ৩৪:১০ আয়াতে পাহাড়ের তাসবীহ শুনে এসে পাঠক হয়তো আরও বিস্ময়ের অপেক্ষায় থাকেন। সামনে পান কাজের টেবিল, সঙ্গে মাপজোখের নির্দেশ। আগে এসেছে দান, আর কাজ শুরু হয়েছে সঙ্গে সঙ্গেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Full Enough to Cover",
+          "bn": "গা ঢাকার মতো পূর্ণ"
+        },
+        "p": [
+          {
+            "en": "Sabighat is a description standing by itself: full ones. The verse does not name the object, and the commentators supply it: coats of mail. At-Tabari explains the word as coats that are complete and whole, and brings Ibn Zayd's gloss, coats of iron mail. Al-Qurtubi goes to usage: a coat of mail or a garment is said to be sabigh when it covers everything it is worn over and some of it is left over. Al-Baghawi pictures them as full, wide and so long that they trail on the ground. Al-Muyassar says complete and wide.",
+            "bn": "সাবিগাত আসলে একটা গুণের নাম, একা দাঁড়িয়ে আছে: পূর্ণ মাপের জিনিস। কোন জিনিস, আয়াত তা বলে না। তাফসীরকারেরা বলে দেন: বর্ম। তাবারীর ব্যাখ্যায় এগুলো পুরোপুরি সম্পূর্ণ বর্ম। ইবন যায়দের কথাও তিনি আনেন: লোহার বর্ম। কুরতুবী যান শব্দের ব্যবহারে। বর্ম বা কাপড় যার গায়ে ওঠে তার সবটা ঢেকে দিয়েও যখন কিছু বাড়তি থাকে, তখন তাকে সাবিগ বলা হয়। বাগাভীর ছবিতে বর্মগুলো পূর্ণ, চওড়া আর এত লম্বা যে মাটিতে ঘষা খায়। মুয়াসসার বলে, সম্পূর্ণ ও প্রশস্ত।"
+          },
+          {
+            "en": "The Qur'an uses the same root for Allah's own giving. In 31:20 He has asbagha, made full, His favours upon you, seen and unseen; the reflection on 31:20 takes up that verb. Setting the two side by side is our observation, not something the commentaries read here say. Yet it gives the order a certain warmth. The craftsman is asked to give other people a fullness like the fullness he has been given. And the first thing asked of his work concerns the person who will stand inside it: let nothing of them be left uncovered.",
+            "bn": "আল্লাহর নিজের দানের বেলায়ও কুরআন এই একই ধাতুর শব্দ এনেছে। ৩১:২০ আয়াতে তিনি তোমাদের উপর তাঁর দেখা ও না-দেখা নিয়ামত আসবাগা করেছেন, মানে পূর্ণ করে দিয়েছেন। ক্রিয়াটির আলোচনা আছে ৩১:২০ আয়াতের পাতায়। দুই আয়াতকে পাশাপাশি রাখাটা আমাদের কাজ, এখানে পড়া তাফসীরগুলো তা বলেনি। তবু এতে হুকুমটার মধ্যে একটা উষ্ণতা টের পাওয়া যায়। কারিগর নিজে যেমন ভরপুর পেয়েছেন, অন্যকেও তেমনি ভরপুর দিতে বলা হচ্ছে। তাঁর কাজের কাছে প্রথম দাবিটাই সেই মানুষকে নিয়ে, যে এর ভেতরে দাঁড়াবে: তার কিছুই যেন খোলা না থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rivet, Ring or Weave",
+          "bn": "পিন, কড়া, নাকি বুনন"
+        },
+        "p": [
+          {
+            "en": "Then wa-qaddir fi as-sard: and measure in the sard. At-Tabari says the interpreters differed over this last word. Some said it is the rivet that closes the rings, and he cites Qatada: the sard is the pins in the rings. Others said it is the rings themselves, and he cites Ibn Zayd: measure those rings. From Ibn 'Abbas (RA) he brings a third explanation, the holes of the mail, where its rivets are made firm. Ibn Kathir carries a different report from Ibn 'Abbas (RA), in which the sard is the rings of iron.",
+            "bn": "এরপর ওয়া কাদ্দির ফিস সারদ: আর সারদে মাপ ঠিক রাখো। তাবারী বলেন, শেষ শব্দটা নিয়ে ব্যাখ্যাকারেরা একমত নন। একদল বলেন, কড়ার মুখ যে পিন দিয়ে আটকানো হয় সেটাই সারদ। এ মতে তিনি কাতাদার কথা আনেন: সারদ হলো কড়ার ভেতরের পিন। আরেক দল বলেন, সারদ মানে কড়াগুলোই। এখানে তিনি আনেন ইবন যায়দের কথা: ওই কড়াগুলোর মাপ ঠিক করো। ইবন আব্বাস (রাঃ) থেকে তিনি তৃতীয় একটি ব্যাখ্যাও আনেন: বর্মের ছিদ্র, যেখানে পিন শক্ত হয়ে বসে। ইবন কাসীর আবার ইবন আব্বাস (রাঃ) থেকে ভিন্ন একটি বর্ণনা আনেন, সেখানে সারদ মানে লোহার কড়া।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi take sard as the weaving of mail, and note that its maker is called a sarrad or a zarrad. Al-Baghawi also records the rivet, under it is said. Al-Qurtubi adds that the verb is used for stitching, and that in mail it means making it firm and setting its rings in even order. As-Sa'di describes the steps: shape it into rings, then pass one into another. None of them argues against the other readings. Pin, hole, ring and weave, we may add, all belong to one joint, and a fault in any of them is a fault in the coat.",
+            "bn": "কুরতুবী ও বাগাভী সারদকে ধরেন বর্ম বোনা অর্থে। তাঁরা জানান, এর কারিগরকে সাররাদ বা যাররাদ বলা হয়। বাগাভী 'বলা হয়' দিয়ে পিনের অর্থটাও রাখেন। কুরতুবী আরও বলেন, সেলাইয়ের বেলায়ও এ ক্রিয়া চলে। বর্মের ক্ষেত্রে এর মানে তাকে মজবুত করা, আর কড়াগুলো একটার পর একটা সমান সারিতে বসানো। সা'দী কাজের ধাপ বলেন: আগে কড়া বানাও, তারপর একটার ভেতর আরেকটা ঢোকাও। অন্য মতগুলোকে কেউ খণ্ডন করেন না। আমাদের কথাটা এই: পিন, ছিদ্র, কড়া আর বুনন সবই এক জোড়ের অংশ, এর যেকোনোটায় খুঁত থাকলে খুঁত থাকে গোটা বর্মে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Measure Between Two Faults",
+          "bn": "দুই খুঁতের মাঝখানে মাপ"
+        },
+        "p": [
+          {
+            "en": "What exactly was to be measured? Most of the early answers look at the pin. At-Tabari explains: do not make the pin thick and the ring narrow, so that the ring breaks, nor the ring wide and the pin thin, so that it slips about inside. He brings Mujahid and al-Hakam to the same effect, and al-Qurtubi gives it from Ibn 'Abbas (RA). Ibn Zayd, in al-Qurtubi, looks at the ring: not so small that the mail is too weak to defend, nor so large that its wearer suffers for it. Al-Muyassar follows him, and says the large ring weighs the wearer down.",
+            "bn": "ঠিক কোন জিনিসের মাপ নিতে বলা হলো? আগের যুগের বেশির ভাগ উত্তর পিনের দিকে তাকায়। তাবারী বোঝান: পিন মোটা আর কড়া সরু কোরো না, তাতে কড়া ভেঙে যাবে। আবার কড়া চওড়া আর পিন চিকন কোরো না, তাতে পিন ভেতরে নড়বড় করবে। একই কথা তিনি মুজাহিদ ও হাকাম থেকে আনেন, আর কুরতুবী আনেন ইবন আব্বাস (রাঃ) থেকে। কুরতুবীর বর্ণনায় ইবন যায়দ তাকান কড়ার দিকে। কড়া এত ছোট নয় যে বর্ম দুর্বল হয়ে আঘাত ঠেকাতে পারবে না, এত বড়ও নয় যে যে পরবে তারই কষ্ট হবে। মুয়াসসারও এ পথে হাঁটে, আর বলে বড় কড়া পরিধানকারীর গায়ে ভারী হয়ে চাপে।"
+          },
+          {
+            "en": "Qatada, in al-Qurtubi, looks at the whole coat. Armour before Dawud (AS) was made of plates and was heavy, so he was told to measure out both lightness and strength. Al-Qurtubi spells it out: do not chase strength until the coat is heavy, nor lightness until the protection is gone. Al-Baghawi says to keep to the middle and to what is needed. Ma'arif al-Qur'an speaks of links that match, so that the coat is strong and good to look at, and concludes that beauty in made things is desirable. In all these accounts, we may add, there are two ways to fail, with the craft between them.",
+            "bn": "কুরতুবীর আনা কাতাদার কথায় চোখ যায় গোটা বর্মের দিকে। দাঊদ (আঃ)-এর আগে বর্ম হতো পাতের, আর তা ছিল ভারী। তাই তাঁকে বলা হলো হালকা আর মজবুত, দুটোরই মাপ রাখতে। কুরতুবী খুলে বলেন: মজবুত করতে গিয়ে ভারী কোরো না, হালকা করতে গিয়ে সুরক্ষাটাই হারিয়ো না। বাগাভী বলেন, মাঝামাঝি থাকো, যতটুকু দরকার ততটুকু। মাআরিফুল কুরআন বলে সমান মাপের কড়ার কথা, যাতে বর্ম মজবুত হয়, দেখতেও ভালো লাগে। এ থেকে তাদের সিদ্ধান্ত, বানানো জিনিসের সৌন্দর্যের দিকেও নজর রাখা ভালো। আমরা এটুকু যোগ করি: প্রতিটি ব্যাখ্যাতেই ভুল করার পথ দুটি, আর কারিগরি বেঁচে থাকে সেই দুইয়ের মাঝখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ring After Ring, Word After Word",
+          "bn": "কড়ার পর কড়া, কথার পর কথা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi then follows sard out of the workshop. People use it of speech and of fasting, he says, when the parts are brought one straight after another in a single row. He recalls what 'A'isha (RA) said of the Prophet's ﷺ way of talking. Sahih al-Bukhari (3567) has it from her: \"The Prophet (ﷺ) used to talk so clearly that if somebody wanted to count the number of his words, he could do so.\" Al-Qurtubi brings the hadith to explain a word. It is not about this verse, and no commentary read here attaches a hadith to the verse's meaning.",
+            "bn": "কুরতুবী এরপর সারদ শব্দটাকে কারখানার বাইরে নিয়ে যান। কথা আর রোজার বেলায়ও মানুষ শব্দটা বলে, যখন একটার ঠিক পরে আরেকটা এক সারিতে আসতে থাকে। নবী ﷺ কীভাবে কথা বলতেন, সে বিষয়ে আয়েশা (রাঃ)-এর কথা তিনি স্মরণ করান। সহীহ বুখারীতে (৩৫৬৭) তাঁর বর্ণনা এসেছে: \"নবী ﷺ এমনভাবে কথা বলতেন যে কেউ তাঁর কথা গুনতে চাইলে গুনে ফেলতে পারত।\" (আমাদের অনুবাদ) কুরতুবী হাদীসটি এনেছেন একটা শব্দ বোঝাতে। এটি এ আয়াত সম্পর্কে নয়। এখানে পড়া কোনো তাফসীরই আয়াতের অর্থের সঙ্গে কোনো হাদীস জুড়ে দেয়নি।"
+          },
+          {
+            "en": "In a second narration under the same number, 'A'isha (RA) says that the Prophet ﷺ did not run his talk together as others did, and her verb is yasrud, from the same root as the sard of our verse. The contrast that follows is ours. In a coat of mail, unbroken succession is the virtue: where ring fails to follow ring, a blade gets in. In speech that is meant to teach, the small gap is the virtue, because it lets the listener keep what was said. It is one word, and its right measure changes with the work in hand.",
+            "bn": "একই নম্বরের দ্বিতীয় বর্ণনায় আয়েশা (রাঃ) বলেন, অন্যরা যেমন একটানা কথা বলে যায়, নবী ﷺ তেমন বলতেন না। সেখানে তাঁর ক্রিয়াটি ইয়াসরুদ, আমাদের আয়াতের সারদ যে ধাতুর, সেই একই ধাতুর। এরপরের তুলনাটা আমাদের। বর্মে ফাঁক না রেখে একটার পর একটা বসানোই গুণ, কারণ কড়ার পর কড়া না এলে সেই ফাঁকে ফলা ঢুকে পড়ে। কিন্তু যে কথা শেখানোর জন্য বলা, তাতে অল্প একটু ফাঁকই গুণ, কারণ শ্রোতা তখন কথাটা ধরে রাখতে পারে। শব্দ একটাই, অথচ কাজ বদলালে তার ঠিক মাপও বদলায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Hour Left for Worship",
+          "bn": "ইবাদতের জন্য রাখা সময়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an records one more sense of measure, which it takes from Ruh al-Ma'ani and credits to some early commentators without naming them. On this view the thing to be measured is time. The craft was to have a fixed share of the day, so that it would not swallow most of it and disturb Dawud's (AS) worship and his duties of state. From this the author draws a counsel for people in industry and labour: keep some time for worship and for your own growth, and keep your hours in order. The other commentaries read here all measure the metal.",
+            "bn": "মাপের আরও একটা অর্থ মাআরিফুল কুরআনে আছে। রূহুল মাআনী থেকে নিয়ে এ তাফসীর তা আগের যুগের কয়েকজন ব্যাখ্যাকারের মত বলে জানায়, নাম বলে না। এ মতে মাপতে বলা হয়েছে সময়। বর্মের কাজ দিনের একটা নির্দিষ্ট অংশ নেবে। তা যেন দিনের বেশির ভাগ গিলে না ফেলে, আর দাঊদ (আঃ)-এর ইবাদত ও রাষ্ট্রের দায়িত্বে ব্যাঘাত না ঘটায়। এ থেকে লেখক শিল্প ও শ্রমের মানুষদের একটা পরামর্শ দেন: ইবাদত আর নিজের উন্নতির জন্য কিছু সময় রাখুন, কাজের সময়টা গুছিয়ে নিন। এখানে পড়া বাকি তাফসীরগুলো সবাই মাপে ধাতুকে।"
+          },
+          {
+            "en": "Less common as it is, the reading sits well beside the next words, we may say, since the verse moves straight from the links to righteous work. How prayer was kept alive in that household is told in the reflection on 34:13. For us the question is plain enough. Work rarely announces that it has taken too much. It borrows the half hour before sunset, then the evening, then the talk we owed a child. A pin too thick splits the ring that holds it, and a job that has outgrown its place can do the same to a life.",
+            "bn": "মতটা কম প্রচলিত। তবু আমাদের মনে হয়, পরের কথাটার পাশে তা বেশ মানায়, কারণ কড়ার কথা বলেই আয়াত চলে যায় নেক আমলে। ওই পরিবারে নামাজ কীভাবে জারি থাকত, তা আছে ৩৪:১৩ আয়াতের আলোচনায়। আমাদের জন্য প্রশ্নটা সোজা। কাজ যে বেশি জায়গা নিয়ে ফেলেছে, সে কথা কাজ নিজে কখনো জানান দেয় না। প্রথমে সে ধার নেয় মাগরিবের আগের আধা ঘণ্টা, তারপর গোটা সন্ধ্যা, তারপর সন্তানের সঙ্গে গল্প করার সময়টুকু। পিন বেশি মোটা হলে যে কড়া তাকে ধরে রাখে সেটাই ফেটে যায়। নিজের সীমা ছাড়ানো কাজও জীবনের সঙ্গে তা-ই করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Command Turns Plural",
+          "bn": "এবার ডাক সবাইকে"
+        },
+        "p": [
+          {
+            "en": "Wa-'malu salihan: and work righteousness. The verb is now plural. At-Tabari explains it as, work, O Dawud, you and your family, in obedience to Allah. Al-Qurtubi, al-Baghawi and al-Muyassar also hear Dawud (AS) and his household addressed, and al-Qurtubi compares 34:13, where the family of Dawud is told to work in thanks. Ibn Kathir ties the command to the gift: work righteously in the blessings Allah has given you. As-Sa'di likewise hears a call to thanks, since the favours on him and his family have just been told.",
+            "bn": "ওয়ামালূ সালিহা: আর তোমরা নেক আমল করো। ক্রিয়াটি এবার বহুবচনে। তাবারী অর্থ করেন: হে দাঊদ, তুমি ও তোমার পরিবার আল্লাহর আনুগত্যে কাজ করো। কুরতুবী, বাগাভী ও মুয়াসসারও বলেন, কথাটা দাঊদ (আঃ) ও তাঁর পরিবারকে বলা। কুরতুবী তুলনা টানেন ৩৪:১৩ আয়াতের সঙ্গে, যেখানে দাঊদের পরিবারকে শোকরের সঙ্গে কাজ করতে বলা হয়েছে। ইবন কাসীর আদেশটাকে জুড়ে দেন দানের সঙ্গে: আল্লাহ তোমাদের যে নিয়ামত দিয়েছেন, তাতে নেক আমল করো। সা'দীও এখানে শোনেন শোকরের ডাক, কারণ এইমাত্র বলা হলো তাঁর ও তাঁর পরিবারের উপর অনুগ্রহের কথা।"
+          },
+          {
+            "en": "As-Sa'di adds how such work is done: be mindful of Allah in it, by making it sound and by guarding it from whatever would spoil it. We notice how well those words would suit a coat of mail. The verse itself invites the comparison, for it uses one verb for both, i'mal for the armour and i'malu for righteousness. A good deed, too, can be left loose, done without thought and soon shaken out. It can be forced, driven so hard that it cracks the one who carries it. It asks for the same patient fitting.",
+            "bn": "এমন আমল কীভাবে করতে হয়, সা'দী তা-ও বলেন। কাজের মধ্যে আল্লাহকে খেয়ালে রাখো, কাজটাকে ঠিকঠাক করে তোলো, আর যা তাকে নষ্ট করে তা থেকে বাঁচাও। আমরা লক্ষ করি, কথাগুলো একটা বর্মের বেলায়ও কী সুন্দর খাটে। তুলনাটা আয়াত নিজেই মনে করিয়ে দেয়, কারণ দুই জায়গায় ক্রিয়া একই: বর্মের জন্য ইমাল, নেক আমলের জন্য ইমালূ। নেক আমলও ঢিলা থেকে যেতে পারে। বেখেয়ালে করা হয়, তারপর অল্পতেই খসে পড়ে। আবার জোর করে এত চাপানো হতে পারে যে, যে মানুষ তা বইছে সে-ই ভেঙে পড়ে। কড়া আর পিনের মতো এখানেও দরকার ধৈর্য ধরে মাপে মাপে বসানো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Coat That Fed Others",
+          "bn": "যে বর্মে অন্যের রুটি জুটত"
+        },
+        "p": [
+          {
+            "en": "The object in this verse is made to guard a body. Ibn Zayd and al-Muyassar judge the ring by whether the mail can defend, and as-Sa'di quotes 21:80 here, where the craft is taught to protect you. That the Prophet ﷺ himself wore mail is noted in the reflection on 16:81. The verse tells of a prophet taught to make protective clothing. It does not praise war, and it gives no licence for aggression against any living person or community. Ma'arif al-Qur'an takes from it the honour of useful making, and says that looking down on labourers is a sin.",
+            "bn": "এ আয়াতের জিনিসটা বানানো হয় শরীর বাঁচাতে। ইবন যায়দ ও মুয়াসসার কড়ার মাপ বিচার করেন এ দিয়ে যে বর্মটা আঘাত ঠেকাতে পারবে কি না। সা'দী এখানে ২১:৮০ আয়াত আনেন, যেখানে এ কারিগরি শেখানো হয়েছে তোমাদের বাঁচাতে। নবী ﷺ নিজেও যে বর্ম পরেছেন, সে কথা আছে ১৬:৮১ আয়াতের আলোচনায়। আয়াতটি বলছে একজন নবীকে সুরক্ষার পোশাক বানানো শেখানোর কথা। যুদ্ধের প্রশংসা এতে নেই, আজকের কোনো মানুষ বা গোষ্ঠীর উপর আগ্রাসনের অনুমতিও নেই। মাআরিফুল কুরআন এখান থেকে তুলে আনে দরকারি জিনিস বানানোর মর্যাদা, আর বলে শ্রমিককে ছোট করে দেখা গুনাহ।"
+          },
+          {
+            "en": "Ibn Kathir carries two early reports about the coats. Ibn Shawdhab said Dawud (AS) finished one each day and sold it for six thousand dirhams, two thousand for himself and his family and four thousand to feed the Children of Israel fine bread. Wahb ibn Munabbih said he gave away a third, lived with his family on a third, and kept a third to give day by day. These are not words of the Prophet ﷺ, and they do not match in detail. What is sound, that Dawud (AS) ate from the work of his hands, is quoted in the reflection on 34:10.",
+            "bn": "বর্মগুলোর দাম কোথায় যেত, সে বিষয়ে ইবন কাসীর আগের যুগের দুটি বর্ণনা আনেন। ইবন শাওযাব বলেন, দাঊদ (আঃ) প্রতিদিন একটা বর্ম শেষ করে ৬ হাজার দিরহামে বিক্রি করতেন। ২ হাজার রাখতেন নিজের ও পরিবারের জন্য, আর ৪ হাজার দিয়ে বনী ইসরাঈলকে ভালো রুটি খাওয়াতেন। ওয়াহব ইবন মুনাব্বিহ বলেন, দামের এক-তৃতীয়াংশ তিনি সদকা করতেন, এক-তৃতীয়াংশে নিজে ও পরিবার চলতেন, আর বাকি এক-তৃতীয়াংশ রেখে দিতেন দিনে দিনে দান করার জন্য। এগুলো নবী ﷺ-এর কথা নয়, খুঁটিনাটিও মেলে না। যা সহীহ সূত্রে এসেছে তা হলো, দাঊদ (আঃ) নিজ হাতের উপার্জন খেতেন। হাদীসটি আছে ৩৪:১০ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen Down to the Rivet",
+          "bn": "ছোট্ট পিনটাও তাঁর চোখে"
+        },
+        "p": [
+          {
+            "en": "Inni bima ta'maluna basir: I, of what you do, am Seeing. At-Tabari explains: I have sight of what you and your followers do, none of it is hidden from Me, and I will repay you and them for all of it. Ibn Kathir says, watching over you, seeing your deeds and your words. As-Sa'di and al-Muyassar also say that nothing of it is hidden from Him. One small turn is worth noticing, and this is our remark. In 34:10 the gifts come in the plural of majesty, We gave and We made soft. Here, where the work is seen, the verse says I.",
+            "bn": "ইন্নী বিমা তা'মালূনা বাসীর: তোমরা যা করো, আমি তা দেখি। তাবারী বোঝান: তুমি ও তোমার অনুসারীরা যা করো তা আমার দৃষ্টিতে আছে, তার কিছুই আমার কাছে গোপন নয়, আর সবকিছুর প্রতিদান আমি তোমাকে ও তাদের দেব। ইবন কাসীর বলেন, তিনি তোমাদের উপর নজর রাখছেন, তোমাদের কাজ ও কথা দেখছেন। সা'দী ও মুয়াসসারও বলেন, এর কিছুই তাঁর কাছে গোপন থাকে না। ছোট্ট একটা বাঁক চোখে পড়ার মতো, আর এ কথা আমাদের। ৩৪:১০ আয়াতের আরবিতে দানের কথা এসেছে মর্যাদাসূচক বহুবচনে: আমরা দিয়েছি, আমরা নরম করেছি। এখানে, কাজ দেখার বেলায়, আরবিতে আছে একবচন: আমি।"
+          },
+          {
+            "en": "So the verse ends where the craftsman might feel most alone, bent over a pin that no buyer will ever inspect. The closing thought is ours. Most honest work has such places: the dose a nurse counts twice, the sum a clerk checks again, the wire behind the wall. People will trust it without knowing it was there. Allah knows. That need not frighten anyone who is trying, since the One who sees is the One who softened the iron to begin with. Before the day closes, choose one hidden part of your work and make it right, not loose and not forced, for Him.",
+            "bn": "আয়াত তাই শেষ হয় এমন জায়গায়, যেখানে কারিগর হয়তো সবচেয়ে একা। ঝুঁকে আছেন একটা পিনের উপর, যা কোনো ক্রেতা কখনো পরখ করবে না। শেষ ভাবনাটা আমাদের। সৎ কাজের প্রায় সবটাতেই এমন জায়গা থাকে। নার্স যে ওষুধের মাত্রা দুবার গোনেন, হিসাবরক্ষক যে যোগফল আবার মেলান, দেয়ালের আড়ালের যে তার। মানুষ তার উপর ভরসা করবে, অথচ জানবেও না সেটা ছিল। আল্লাহ জানেন। যে চেষ্টা করছে তার এতে ভয় পাওয়ার কিছু নেই, কারণ যিনি দেখছেন তিনিই তো শুরুতে লোহা নরম করে দিয়েছিলেন। আজ দিন ফুরানোর আগে নিজের কাজের একটা আড়ালের অংশ বেছে নিন। সেটা ঠিক করুন তাঁর জন্য, ঢিলাও নয়, জোর করেও নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "34:12": {
     "sections": [
       {

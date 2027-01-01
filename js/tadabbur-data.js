@@ -75303,6 +75303,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not mistake distance or delay for escape. Turn to Allah while fear can still change what you do, for when He seizes, no one slips past.",
     "lessonBn": "দূরত্ব বা দেরিকে রেহাই ভেবে ভুল করবেন না। ভয় যতক্ষণ আপনার কাজ বদলাতে পারে, ততক্ষণে আল্লাহর দিকে ফিরুন। তিনি যখন ধরেন, কেউ পাশ কাটিয়ে যেতে পারে না।"
+  },
+  "34:11": {
+    "reflectionEn": "Iron has just gone soft in a prophet's hands, and what comes next is not applause. It is a job with a measurement in it. Make the coats full. Get the links right: a pin too thin will shake, a pin too thick will split the ring. Then the address widens to his whole household: work righteousness, all of you, for I see what you do. I notice how close these stand, the small metal pin and the righteous deed, under one gaze. My own work is full of pins nobody checks. Some I leave loose because I am tired; some I force because I am in a hurry. Can I do the next one as if the One who sees it is the One who taught me?",
+    "reflectionBn": "একজন নবীর হাতে লোহা এইমাত্র নরম হয়েছে। এরপর কিন্তু বাহবা আসে না, আসে একটা কাজ, আর সে কাজে মাপ আছে। বর্ম বানাও পুরো মাপের। কড়াগুলো ঠিকঠাক জোড়ো: পিন বেশি সরু হলে নড়বে, বেশি মোটা হলে কড়া ফেটে যাবে। তারপর ডাকটা ছড়িয়ে পড়ে তাঁর গোটা পরিবারের দিকে: তোমরা সবাই নেক আমল করো, তোমরা যা করো আমি তা দেখি। দুটো জিনিস কত কাছাকাছি, খেয়াল করি। ধাতুর ছোট্ট একটা পিন আর একটা নেক আমল, দুটোই এক দৃষ্টির সামনে। আমার নিজের কাজেও এমন অনেক পিন আছে, যা কেউ পরখ করে না। ক্লান্ত থাকলে কোনোটা ঢিলা রেখে দিই, তাড়া থাকলে কোনোটা জোর করে ঠেসে দিই। পরেরটা কি এমনভাবে করতে পারি, যেন যিনি দেখছেন তিনিই আমাকে শিখিয়েছেন?",
+    "pointsEn": [
+      "Which part of my work do I leave loose because I know nobody will look there?",
+      "Where am I pressing too hard, on a task or on a person, so that something may break?",
+      "Who is wearing what I make, and would I trust it if I were the one inside?",
+      "Has my work been given a fixed measure of my day, or has it quietly taken the hours that belonged to prayer and family?",
+      "What good deed could my household do together this week, and not only I alone?"
+    ],
+    "pointsBn": [
+      "কেউ দেখবে না জেনে আমার কাজের কোন অংশটা আমি ঢিলা রেখে দিই?",
+      "কোন কাজে বা কোন মানুষের উপর আমি এত চাপ দিচ্ছি যে কিছু একটা ভেঙে যেতে পারে?",
+      "আমি যা বানাই, তা কার গায়ে ওঠে? ভেতরের মানুষটা আমি হলে কি তার উপর ভরসা করতাম?",
+      "আমার কাজ কি দিনের একটা নির্দিষ্ট অংশ নেয়, নাকি চুপচাপ নামাজ আর পরিবারের সময়টুকুও নিয়ে নিয়েছে?",
+      "এ সপ্তাহে আমি একা নই, ঘরের সবাই মিলে কোন নেক কাজটা করতে পারি?"
+    ],
+    "lessonEn": "Do your work in full and in right measure, neither careless nor forced, and let it be righteous work, because Allah sees every part of it, even the parts no one checks.",
+    "lessonBn": "কাজ করুন পুরোপুরি আর ঠিক মাপে, হেলাফেলাও নয়, জোরাজুরিও নয়। সে কাজ যেন নেক কাজ হয়, কারণ আল্লাহ তার প্রতিটি অংশ দেখেন, কেউ যা পরখ করে না তা-ও।"
   }
 };
 
