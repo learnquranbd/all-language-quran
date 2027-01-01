@@ -284,8 +284,8 @@ Object.assign(TADABBUR_ARTICLES, {
             "bn": "মাআরিফুল কুরআন এমন একটি সীমারেখা টানে, যা এ আয়াত বুঝতে দরকার। মানুষের হাতে যা আছে, যেমন খরচ আর রাত্রিযাপন, তাতে সমতা রাখা জরুরি, মনের টানে নয়। আবু দাউদ বর্ণনা করেন, আবু দাউদ ২১৩৩, আবু হুরায়রা (রাঃ) থেকে, নবী ﷺ বলেছেন: “কারও দুইজন স্ত্রী থাকলে সে যদি তাদের একজনের দিকে ঝুঁকে পড়ে, তবে কিয়ামতের দিন সে আসবে এমন অবস্থায় যে তার শরীরের এক পাশ ঝুলে আছে।” আবু দাউদ এর কোনো মান উল্লেখ করেননি।"
           },
           {
-            "en": "Abu Dawud also records, Abu Dawud 2134, from 'A'isha (RA): “The Messenger of Allah (ﷺ) used to divide his time equally and said: O Allah, this is my division concerning what I control, so do not blame me concerning what You control and I do not.” Abu Dawud explains that he meant the heart, and gives no grading.",
-            "bn": "আবু দাউদ আরও বর্ণনা করেন, আবু দাউদ ২১৩৪, আয়েশা (রাঃ) থেকে: “আল্লাহর রাসূল ﷺ স্ত্রীদের মধ্যে সমানভাবে সময় ভাগ করতেন আর বলতেন: হে আল্লাহ, যা আমার হাতে, তাতে এই আমার ভাগ। যা আপনার হাতে, আমার হাতে নয়, তাতে আমাকে দোষ দেবেন না।” আবু দাউদ ব্যাখ্যা করেন, এর দ্বারা অন্তর বোঝানো হয়েছে। তিনি কোনো মান উল্লেখ করেননি।"
+            "en": "Abu Dawud also records (2134), from 'A'isha (RA), that the Prophet ﷺ shared his time justly and asked not to be blamed for what Allah controls and he does not. Abu Dawud explains that the heart is meant, and gives no grading. The reflection on 4:129 gives the wording. Ma'arif al-Qur'an brings this prayer under 4:3 too, then adds from 4:129 that even the heart's leaning is not left unchecked: a man may not tilt the whole way and neglect the other wife.",
+            "bn": "আবু দাউদ (২১৩৪) আয়েশা (রাঃ) থেকে আরও বর্ণনা করেন, নবী ﷺ স্ত্রীদের মধ্যে ইনসাফের সঙ্গে সময় ভাগ করতেন, আর দোয়া করতেন, যা আল্লাহর হাতে, তাঁর নিজের হাতে নয়, তার জন্য যেন তাঁকে দোষ দেওয়া না হয়। আবু দাউদ ব্যাখ্যা করেন, এর দ্বারা অন্তর বোঝানো হয়েছে। তিনি কোনো মান উল্লেখ করেননি। দোয়াটির ভাষ্য আছে ৪:১২৯ আয়াতের তাদাব্বুরে। মাআরিফুল কুরআন ৪:৩ আয়াতের আলোচনাতেও এ দোয়া আনে। তারপর ৪:১২৯ থেকে যোগ করে, মনের টানও পুরোপুরি লাগামছাড়া নয়: একদিকে পুরোটা ঝুঁকে পড়ে অন্য স্ত্রীকে অবহেলা করা চলে না।"
           }
         ]
       },
