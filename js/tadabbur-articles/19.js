@@ -7943,6 +7943,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:77": {
+    "sections": [
+      {
+        "h": {
+          "en": "Look at This One",
+          "bn": "এই লোকটির দিকে তাকাও"
+        },
+        "p": [
+          {
+            "en": "A-fa-ra'ayta-lladhi kafara bi-ayatina wa-qala la-utayanna malan wa-walada: have you then seen the one who disbelieved in Our signs and said, I will surely be given wealth and children? The verse has eight Arabic words. Until now the passage has spoken of groups: the two parties compared in 19:73, whoever is in error in 19:75, those who are guided in 19:76. Here one person steps forward, and we hear him in his own voice. The questions that answer him begin in the next verse.",
+            "bn": "আফারাআইতাল্লাযী কাফারা বিআয়াতিনা ওয়া কালা লাউতাইয়ান্না মালাও ওয়া ওয়ালাদা: তুমি কি তাকে দেখেছ, যে আমার নিদর্শনগুলো অস্বীকার করেছে আর বলেছে, আমাকে সম্পদ আর সন্তান দেওয়া হবেই? আরবিতে আয়াতটিতে আটটি শব্দ। এতক্ষণ কথা চলছিল দল নিয়ে: ১৯:৭৩ আয়াতে দুই পক্ষের তুলনা, ১৯:৭৫ আয়াতে যারা গুমরাহিতে আছে, ১৯:৭৬ আয়াতে যারা সৎপথে চলে। এবার সামনে আসে একজন মাত্র মানুষ, আর তার কথা শুনি তার নিজের মুখে। তাকে জবাব দেওয়া প্রশ্নগুলো শুরু হয় পরের আয়াতে।"
+          },
+          {
+            "en": "Who is being asked? At-Tabari supplies the name: have you seen, O Muhammad ﷺ. Al-Muyassar also addresses the Messenger, and lets the verb carry surprise: did you come to know of this disbeliever and his like, and did you marvel? As-Sa'di hears the same note and puts it to whoever is listening: do you not wonder at the state of this man? On these readings the seeing is more than eyesight. The listener is asked to stop over something strange and take it in.",
+            "bn": "প্রশ্নটা কাকে? তাবারী নাম ধরে বলে দেন: হে মুহাম্মাদ ﷺ, আপনি কি দেখেছেন? মুয়াসসারও রাসূল ﷺ-কেই সম্বোধন করে, আর ক্রিয়াটির ভেতরে শোনে বিস্ময়: এই কাফির আর তার মতো লোকদের কথা কি জেনেছেন, জেনে কি অবাক হয়েছেন? সা'দীর কানেও একই সুর বাজে। যে শুনছে তাকেই তিনি বলেন: এ লোকের অবস্থা দেখে কি আশ্চর্য হও না? এসব ব্যাখ্যায় দেখা মানে শুধু চোখে পড়া নয়। অদ্ভুত একটা ব্যাপারের সামনে শ্রোতাকে থামতে বলা হচ্ছে, তা মনে নিতে বলা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denying, Yet Expecting",
+          "bn": "মানে না, তবু পাওয়ার আশা"
+        },
+        "p": [
+          {
+            "en": "What makes it strange is that two things stand side by side: he disbelieved, and he said. At-Tabari explains the signs as Allah's proofs. The man did not accept them as true, and he denied the warning that came with them. Then at-Tabari adds a clause to the second verb: he said this while he was a disbeliever in Allah and in His Messenger. The denial was not an earlier stage that he had since left. It was where he stood when he announced what he would receive.",
+            "bn": "অদ্ভুত লাগে দুটি জিনিস পাশাপাশি দেখে: সে অস্বীকার করেছে, আর সে বলেছে। তাবারীর ব্যাখ্যায় নিদর্শন মানে আল্লাহর প্রমাণগুলো। লোকটি সেগুলোকে সত্য বলে মানেনি, সঙ্গে আসা সতর্কবাণীকেও অস্বীকার করেছে। এরপর দ্বিতীয় ক্রিয়াটির সঙ্গে তাবারী একটি কথা জুড়ে দেন: এ কথা সে বলেছে আল্লাহ ও তাঁর রাসূলকে অস্বীকার করা অবস্থাতেই। মানে অস্বীকারটা পেছনে ফেলে আসা কোনো পর্যায় নয়। কী পাবে তা ঘোষণা করার সময়ও সে ঠিক সেখানেই দাঁড়িয়ে।"
+          },
+          {
+            "en": "As-Sa'di names the joining itself as the cause for wonder. The man combined his disbelief in Allah's signs with a large claim, that he would be given wealth and children in the Hereafter, which means that he would be one of the people of Paradise. This, as-Sa'di says, is among the most astonishing of things. He adds a comparison: had he been a believer in Allah and made this claim, the matter would have been easier. He says easier, and does not say that a believer may promise himself the Garden.",
+            "bn": "সা'দী বলেন, অবাক হওয়ার কারণ এই দুটোর একসঙ্গে থাকা। লোকটি আল্লাহর নিদর্শন অস্বীকার করেছে, আবার বিরাট এক দাবিও তুলেছে: আখিরাতে তাকে সম্পদ আর সন্তান দেওয়া হবে, মানে সে জান্নাতিদের একজন হবে। সা'দীর ভাষায়, এ সবচেয়ে আশ্চর্য ব্যাপারগুলোর একটি। তারপর তিনি একটা তুলনা টানেন: সে যদি আল্লাহর উপর ঈমান রেখে এমন দাবি করত, তাহলে ব্যাপারটা হালকা হতো। তিনি হালকা বলেছেন, এ কথা বলেননি যে মুমিন নিজেকে জান্নাতের নিশ্চয়তা দিয়ে বসতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Smith Asks for His Pay",
+          "bn": "মজুরি চাইতে গেলেন কামার"
+        },
+        "p": [
+          {
+            "en": "The occasion is firmly reported. Khabbab (RA), a blacksmith, went to al-'As ibn Wa'il to collect what he was owed. The man made payment depend on his disbelieving in Muhammad ﷺ. Khabbab (RA) refused, until the man should die and be raised again. Then I will have wealth and children there, came the answer, and I will settle with you; and this verse was revealed. Al-Bukhari and Muslim both carry it, and at-Tirmidhi calls it hasan sahih. One of al-Bukhari's wordings is quoted in the reflection on 19:78.",
+            "bn": "নাযিলের ঘটনাটি মজবুত সূত্রে এসেছে। খাব্বাব (রাঃ) ছিলেন কামার। আস ইবন ওয়াইলের কাছে তিনি নিজের পাওনা চাইতে গেলেন। লোকটি শর্ত দিল, আগে মুহাম্মাদ ﷺ-কে অস্বীকার করতে হবে। খাব্বাব (রাঃ) রাজি হলেন না, লোকটি মরে আবার জীবিত না হওয়া পর্যন্ত নয়। জবাব এল, তাহলে সেখানে তো আমার সম্পদ আর সন্তান থাকবে, তখনই তোমার পাওনা মেটাব। এরপর এ আয়াত নাযিল হলো। বুখারী ও মুসলিম দুজনেই ঘটনাটি এনেছেন, আর তিরমিযী একে বলেছেন হাসান সহীহ। বুখারীর একটি পাঠ পুরো তুলে দেওয়া আছে ১৯:৭৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The wordings differ over what was owed. In al-Bukhari it is once the price of a sword, once pay that had built up for work done, once a sum of dirhams, and elsewhere simply a debt or a due. Al-Qurtubi also relays from al-Kalbi and Muqatil, without a chain, that it was jewellery Khabbab (RA) had fashioned. Ma'arif al-Qur'an speaks of money lent. The versions that describe the work agree on what matters here: a craftsman had finished his part, and the other man had not done his.",
+            "bn": "পাওনাটা কিসের ছিল, তা নিয়ে পাঠগুলোতে তফাত আছে। বুখারীর এক পাঠে তলোয়ারের দাম, এক পাঠে কাজ করে জমা হওয়া মজুরি, এক পাঠে কিছু দিরহাম, আর অন্যগুলোতে শুধু ঋণ বা হক। কুরতুবী কালবী ও মুকাতিল থেকে, কোনো সনদ ছাড়া, আরও আনেন যে খাব্বাব (রাঃ) তাকে গয়না গড়ে দিয়েছিলেন। মাআরিফুল কুরআন বলে ধার দেওয়া টাকার কথা। যেসব পাঠে কাজের উল্লেখ আছে, সেগুলো আসল জায়গায় একমত: কারিগর তাঁর কাজ শেষ করেছেন, অন্যজন তার দায় মেটায়নি।"
+          },
+          {
+            "en": "At-Tabari sets two other accounts beside this one. In a report from Ibn 'Abbas (RA), several Companions came to al-'As to collect a debt. He asked whether they did not claim that Paradise held gold, silver, silk and every fruit, and when they said yes, he told them to meet him in the Hereafter. Qatada tells it of some Companions and a man of the idolaters, whom he leaves unnamed. At-Tabari does not choose between one creditor and several.",
+            "bn": "এর পাশে তাবারী আরও দুটি বর্ণনা রাখেন। ইবন আব্বাস (রাঃ) থেকে আসা বর্ণনায় কয়েকজন সাহাবি আসের কাছে ঋণ চাইতে গিয়েছিলেন। সে জিজ্ঞেস করল, তোমরা কি বলো না যে জান্নাতে সোনা, রুপা, রেশম আর সব রকম ফল আছে? তাঁরা হ্যাঁ বললে সে জানাল, তবে দেখা হবে আখিরাতে। কাতাদার বর্ণনাতেও পাওনাদার কয়েকজন সাহাবি, আর দেনাদার মুশরিকদের এক লোক, যার নাম তিনি বলেননি। পাওনাদার একজন ছিলেন নাকি কয়েকজন, তাবারী তা বেছে দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Borrowing a Belief He Lacked",
+          "bn": "যা মানে না, তা-ই ধার করা"
+        },
+        "p": [
+          {
+            "en": "The answer Khabbab (RA) gave is easy to misread. Until you die and are raised can sound like a date after which he would give way. Ma'arif al-Qur'an paraphrases it the other way: he replied that he would never do that, not until al-'As was dead and rose to life again. In three of al-Bukhari's wordings he swears by Allah as he refuses. We read the condition as a way of saying never, and it names the very event the other man did not believe would come.",
+            "bn": "খাব্বাব (রাঃ)-এর জবাবটা ভুল বোঝা সহজ। তুমি মরে আবার জীবিত না হওয়া পর্যন্ত, শুনলে মনে হতে পারে তারপর তিনি বুঝি রাজি হয়ে যাবেন। মাআরিফুল কুরআন কথাটা উল্টো দিক থেকে খুলে বলে: তিনি জানিয়ে দিলেন, এ কাজ কখনোই করবেন না, আস মরে আবার জীবিত না হওয়া পর্যন্ত নয়। বুখারীর তিনটি পাঠে তিনি আল্লাহর কসম খেয়ে অস্বীকৃতি জানান। আমাদের পাঠে শর্তটি আসলে কখনো না বলারই এক ধরন। আর তাতে ঠিক সেই ঘটনার নাম আছে, যা ঘটবে বলে অন্য লোকটি বিশ্বাসই করত না।"
+          },
+          {
+            "en": "Al-'As took hold of it. In several wordings he first asks whether he really will be raised after dying, and in two of al-Bukhari's Khabbab (RA) says yes. In the version at-Tabari relays, the man adds a telling phrase: when I have died and been raised, as you say. He does not accept the resurrection; he borrows it from Khabbab (RA) for one sentence, long enough to postpone a payment. What a believer holds as the day of account becomes, in his mouth, a convenient date for settling a bill.",
+            "bn": "আস কথাটা লুফে নিল। কয়েকটি পাঠে সে আগে জিজ্ঞেস করে, মরার পর সত্যিই কি তাকে আবার ওঠানো হবে? বুখারীর দুটি পাঠে খাব্বাব (রাঃ) বলেন, হ্যাঁ। তাবারী যে পাঠ এনেছেন, তাতে লোকটি ছোট্ট একটা কথা জুড়ে দেয়: আমি যখন মরব আর আমাকে ওঠানো হবে, যেমনটা তুমি বলছ। পুনরুত্থান সে মানে না। খাব্বাব (রাঃ)-এর কাছ থেকে কথাটা সে এক বাক্যের জন্য ধার নেয়, যাতে পাওনাটা পেছানো যায়। মুমিনের কাছে যা হিসাবের দিন, তার মুখে সেটাই হয়ে গেল বিল মেটানোর সুবিধামতো তারিখ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Given Here, or Given There?",
+          "bn": "দুনিয়ায়, নাকি আখিরাতে?"
+        },
+        "p": [
+          {
+            "en": "Where did he expect this wealth? Al-Qurtubi takes two views from al-Mawardi. The first is al-Kalbi's: he meant in Paradise, mocking what Allah has promised for obedience and worship. The second is that he meant in this world, and al-Mawardi calls this the view of the majority. It can be understood in two ways: if I hold to the religion of my fathers and the worship of my gods, I shall be given wealth and children; or, had I been upon falsehood, I would not have been given them.",
+            "bn": "সম্পদটা সে কোথায় পাবে ভেবেছিল? কুরতুবী মাওয়ারদী থেকে দুটি মত আনেন। প্রথমটি কালবীর: সে জান্নাতের কথা বলেছিল, আনুগত্য আর ইবাদতের জন্য আল্লাহ যে ওয়াদা দিয়েছেন তা নিয়ে ঠাট্টা করে। দ্বিতীয় মতে সে দুনিয়ার কথাই বলেছিল, আর মাওয়ারদী একে বলেন অধিকাংশের মত। এ মতের অর্থ দুভাবে হতে পারে। এক, বাপ-দাদার ধর্ম আর আমার দেবতাদের পূজা আঁকড়ে থাকলে আমি সম্পদ আর সন্তান পাব। দুই, আমি বাতিলের উপর থাকলে তো এসব আমাকে দেওয়াই হতো না।"
+          },
+          {
+            "en": "Al-Qurtubi then speaks for himself. Al-Kalbi's view, he says, is closer to the plain sense of the hadiths; indeed their text points to it, and he cites the wording in which the man says he will have wealth and children there. At-Tabari writes in the Hereafter straight into his paraphrase, and al-Muyassar and as-Sa'di do the same. So the commentaries read here mostly look to the next life, while al-Mawardi reports a majority for this world. We leave the difference as it stands.",
+            "bn": "এরপর কুরতুবী নিজের কথা বলেন। তাঁর মতে কালবীর কথাই হাদীসগুলোর সরল অর্থের বেশি কাছাকাছি, বরং হাদীসের ভাষাই সেদিকে ইশারা করে। প্রমাণ হিসেবে তিনি সেই পাঠটি আনেন, যেখানে লোকটি বলে, সেখানে আমার সম্পদ আর সন্তান থাকবে। তাবারী নিজের ব্যাখ্যার ভেতরেই লিখে দেন, আখিরাতে। মুয়াসসার আর সা'দীও তা-ই করেন। তাই এখানে দেখা তাফসীরগুলোর বেশির ভাগ তাকায় পরকালের দিকে, আর মাওয়ারদী জানান দুনিয়ার পক্ষে অধিকাংশের মত। আমরা পার্থক্যটা যেমন আছে তেমনই রাখছি।"
+          },
+          {
+            "en": "Each view has a companion elsewhere in the Qur'an; the pairing is ours. In 34:35 people say that they have more wealth and children and will not be punished, which is close to reading present comfort as proof of being right. In 18:36 and 41:50 a man doubts that the Hour will come, yet is sure that if he is returned to his Lord he will find something better. That is close to the other view. Whichever way the man of 19:77 meant it, he had mistaken having for deserving.",
+            "bn": "কুরআনের অন্য জায়গায় দুই মতেরই সঙ্গী পাওয়া যায়। মিলিয়ে দেখাটা আমাদের। ৩৪:৩৫ আয়াতে একদল লোক বলে, তাদের সম্পদ আর সন্তান বেশি, তাদের শাস্তি হবে না। এটা আজকের আরামকে সঠিক পথে থাকার প্রমাণ ভাবার কাছাকাছি। ১৮:৩৬ আর ৪১:৫০ আয়াতে মানুষ কিয়ামত হবে কি না তা নিয়ে সন্দেহ করে, অথচ নিশ্চিত থাকে যে রবের কাছে ফেরানো হলে আরও ভালো কিছুই পাবে। এটা অন্য মতটির কাছাকাছি। ১৯:৭৭ আয়াতের লোকটি যা-ই বুঝিয়ে থাকুক, হাতে থাকা আর হকদার হওয়াকে সে এক করে ফেলেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Joke That Was Answered",
+          "bn": "যে ঠাট্টারও জবাব এল"
+        },
+        "p": [
+          {
+            "en": "Was he serious? Several voices hear mockery. Al-Kalbi does, as al-Mawardi reports him, and in the story from al-Kalbi and Muqatil the man says, in mockery, give me time and I will pay you in Paradise. Qatada describes the same tone: he would not believe in the Book they had brought, he said, and Qatada calls this ridicule of the Book of Allah. Heard this way, the sentence is a taunt thrown at people who believed in a Garden and had come for their money.",
+            "bn": "সে কি সত্যিই বলছিল, নাকি মজা করছিল? কয়েকজন এতে ঠাট্টা শোনেন। মাওয়ারদীর বর্ণনায় কালবী তাঁদের একজন। কালবী ও মুকাতিলের কাহিনিতেও লোকটি উপহাস করে বলে, আমাকে সময় দাও, জান্নাতে গিয়ে তোমার পাওনা দেব। কাতাদাও সেই সুরের কথা বলেন। লোকটি জানিয়ে দিয়েছিল, তাদের আনা কিতাবে সে ঈমান আনবে না, আর কাতাদা একে বলেন আল্লাহর কিতাব নিয়ে বিদ্রূপ। এভাবে শুনলে বাক্যটা একটা খোঁচা, যা ছোড়া হয়েছিল জান্নাতে বিশ্বাসী কিছু মানুষের দিকে, যারা নিজেদের টাকা চাইতে এসেছিল।"
+          },
+          {
+            "en": "As-Sa'di does not mention mockery; he weighs the words as a claim, and calls it large. The reports leave room for both. In the same story from al-Kalbi and Muqatil the man goes on to swear that if what Khabbab (RA) says is true, then Khabbab (RA) and his companions will have no better right to Paradise than he. A person can joke about a thing and still assume that, if it is real, he will do well there. The verse quotes the sentence without naming its tone, and 19:79 says that what he says will be written down.",
+            "bn": "সা'দী ঠাট্টার কথা তোলেন না। তিনি কথাটাকে দাবি হিসেবেই মাপেন, আর সে দাবি বিরাট। বর্ণনাগুলোতে দুটোরই জায়গা আছে। কালবী ও মুকাতিলের ওই কাহিনিতেই লোকটি এরপর কসম খেয়ে বলে, খাব্বাব (রাঃ)-এর কথা যদি সত্যি হয়, তবে জান্নাতে তাঁর ও তাঁর সঙ্গীদের হক তার চেয়ে বেশি হবে না। মানুষ কোনো জিনিস নিয়ে মজা করতে পারে, আবার মনে মনে ধরেও নিতে পারে যে তা সত্যি হলে সেখানে সে ভালোই থাকবে। আয়াত বাক্যটা তুলে দিয়েছে, সুরটা বলেনি। আর ১৯:৭৯ জানায়, সে যা বলে তা লিখে রাখা হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Walad or Wuld",
+          "bn": "ওয়ালাদ, নাকি উল্‌দ"
+        },
+        "p": [
+          {
+            "en": "The last word is recited in two ways. Al-Qurtubi says that Hamza and al-Kisa'i read wuldan, with a damma on the waw, and the rest read waladan, with a fatha. At-Tabari describes the same split by cities: the readers of Madinah and Basra and some of Kufa with the fatha, and most Kufan readers, apart from 'Asim, with the damma from this verse to the end of the surah. He notes that they also read it so in az-Zukhruf and in Nuh, and the word in Nuh is discussed at 71:21.",
+            "bn": "শেষ শব্দটি পড়ার দুটি ধরন আছে। কুরতুবী জানান, হামযা ও কিসাঈ ওয়াও হরফে পেশ দিয়ে পড়েন উলদান, বাকিরা যবর দিয়ে ওয়ালাদান। তাবারী একই ভাগটা দেখান শহর ধরে। মদিনা ও বসরার কারিরা আর কুফার কেউ কেউ যবর দিয়ে পড়েন। আসিম ছাড়া কুফার অধিকাংশ কারি এ আয়াত থেকে সূরার শেষ পর্যন্ত পড়েন পেশ দিয়ে। তিনি জানান, সূরা যুখরুফ আর সূরা নূহেও তাঁরা এভাবেই পড়েন। সূরা নূহের শব্দটির আলোচনা আছে ৭১:২১ আয়াতে।"
+          },
+          {
+            "en": "Does the vowel change the meaning? Some said no: they are two forms of one word, and the commentators quote old verses of poetry, al-Harith ibn Hilliza's among them, where wuld stands beside wealth just as it does here. Others said that the tribe of Qays used wuld for the plural and walad for the single child. At-Tabari judges that the two mean the same and that whoever recites with either is right, though he prefers the fatha as the better known. Either way, the man's boast is the same: wealth, and offspring with it.",
+            "bn": "হরকত বদলালে কি অর্থ বদলায়? একদল বলেন, না, এ একই শব্দের দুই রূপ। তাফসীরকারেরা পুরোনো কবিতার পঙ্‌ক্তি তুলে দেন, তার মধ্যে হারিস ইবন হিল্লিযার পঙ্‌ক্তিও আছে, যেখানে উল্‌দ শব্দটি এখানকার মতোই সম্পদের পাশে বসেছে। অন্যরা বলেন, কায়স গোত্রে উল্‌দ ছিল বহুবচন আর ওয়ালাদ একবচন। তাবারীর রায়, দুটোর অর্থ এক, আর যে যেভাবেই পড়ুক, ঠিকই পড়ে। তবে যবরের পাঠ বেশি পরিচিত বলে সেটিই তাঁর বেশি পছন্দ। যেভাবেই পড়া হোক, লোকটির বড়াই একই থাকে: সম্পদ, আর সঙ্গে সন্তান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man, and How Far Beyond",
+          "bn": "কথা একজনের, পরিধি কতটুকু"
+        },
+        "p": [
+          {
+            "en": "Most name al-'As ibn Wa'il: Mujahid, al-Muyassar, and Ibn Kathir, who adds Qatada and others. Al-Hasan said instead that the verses came down about al-Walid ibn al-Mughira. Al-Qurtubi reports this and judges the first more correct, because it is recorded in the collections of sound hadith. As-Sa'di then widens the lesson. Though it came down about a particular disbeliever, he writes, it takes in every disbeliever who claims that he is upon the truth and that he is one of the people of Paradise.",
+            "bn": "বেশির ভাগের মতে লোকটি আস ইবন ওয়াইল। মুজাহিদ আর মুয়াসসার এ নামই বলেন, ইবন কাসীরও, আর তিনি সঙ্গে কাতাদা ও অন্যদের নাম জোড়েন। হাসান বলেছেন ভিন্ন কথা: আয়াতগুলো নাযিল হয়েছে ওয়ালীদ ইবনুল মুগীরাকে নিয়ে। কুরতুবী মতটি এনে বলেন, প্রথমটিই বেশি সঠিক, কারণ তা সহীহ হাদীসের কিতাবে লেখা আছে। এরপর সা'দী শিক্ষাটা ছড়িয়ে দেন। তিনি লেখেন, আয়াতটি নির্দিষ্ট এক কাফিরকে নিয়ে নাযিল হলেও এর আওতায় আসে এমন প্রত্যেক কাফির, যে দাবি করে সে হকের উপর আছে আর সে জান্নাতিদের একজন।"
+          },
+          {
+            "en": "This has to be said plainly. The verse describes what it describes: a denial, a boast and, in the reports, a debt held back. It licenses nothing against any living person or community, and it gives no one the right to rule on where another will end. Nor does blame pass down a family. At-Tabari identifies al-'As as the father of 'Amr ibn al-'As (RA), who is honoured among the Companions. A father's words in Makkah did not decide what his son would become, and wealth and children, which the man boasted of, are not themselves the fault.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত ততটুকুই বলে যতটুকু এতে আছে: একটা অস্বীকার, একটা বড়াই, আর বর্ণনাগুলোতে আটকে রাখা এক পাওনা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। অন্য কারও শেষ ঠিকানা কোথায়, সে রায় দেওয়ার অধিকারও কাউকে দেয় না। দোষ বংশ ধরেও নামে না। তাবারী জানান, আস ছিল আমর ইবনুল আস (রাঃ)-এর বাবা, আর আমর (রাঃ) সম্মানিত সাহাবিদের একজন। মক্কায় বাবার বলা কথা ছেলের পরিণতি ঠিক করে দেয়নি। আর যে সম্পদ ও সন্তান নিয়ে লোকটির বড়াই, সেগুলো নিজেরা কোনো দোষ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Debts I Push Into Tomorrow",
+          "bn": "যে পাওনা কালকের জন্য ঠেলে রাখি"
+        },
+        "p": [
+          {
+            "en": "Before any question of creed, there was a worker at a door asking for his pay. None of the commentaries read here attaches a further hadith on wages to this verse, but two general ones in al-Bukhari belong beside it. In narration 2227 Allah declares Himself the opponent, on the Day of Resurrection, of three people, one of whom took a labourer's full work and kept back his wage. In 2400 the Prophet ﷺ calls it injustice when someone with means puts off repaying a debt. The day this man joked about is the day such accounts are opened.",
+            "bn": "আকিদার প্রশ্ন ওঠার আগে সেখানে ছিলেন একজন শ্রমিক, যিনি দরজায় এসে মজুরি চাইছেন। এখানে দেখা তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে মজুরি নিয়ে আলাদা কোনো হাদীস জোড়েনি। তবে বুখারীর দুটি সাধারণ হাদীস এর পাশে রাখার মতো। ২২২৭ নম্বর বর্ণনায় আল্লাহ জানান, কিয়ামতের দিন তিনজন লোকের বিপক্ষে তিনি নিজে দাঁড়াবেন। তাদের একজন শ্রমিককে দিয়ে পুরো কাজ করিয়ে নিয়ে মজুরি আটকে রেখেছে। ২৪০০ নম্বরে নবী ﷺ সামর্থ্য থাকা মানুষের ঋণ শোধে গড়িমসিকে জুলুম বলেছেন। যে দিন নিয়ে লোকটি মজা করছিল, এসব হিসাব খোলা হবে সেই দিনেই।"
+          },
+          {
+            "en": "Khabbab (RA) needed the money and would not pay for it with his faith. My own tests are usually quieter: a small silence to keep a client, a prayer dropped so as not to seem awkward. And on the other side of the counter, I may be the one who says later to a person who has already done the work. The verse lets me look at both men. I can ask which of them I resembled this week, and send what I owe before the day is out.",
+            "bn": "খাব্বাব (রাঃ)-এর টাকাটা দরকার ছিল, কিন্তু তার দাম হিসেবে তিনি ঈমান দিতে রাজি হননি। আমার পরীক্ষাগুলো সাধারণত আরও নিঃশব্দে আসে। খদ্দের ধরে রাখতে একটু চুপ থাকা, লোকে কী ভাববে ভেবে একটা নামাজ ছেড়ে দেওয়া। আবার টেবিলের অন্য পাশে আমিই হয়তো সেই লোক, কাজ শেষ করে দেওয়া মানুষটাকে যে বলে, পরে এসো। আয়াতটি আমাকে দুজনের দিকেই তাকাতে দেয়। এ সপ্তাহে আমি কার মতো ছিলাম, নিজেকে সে প্রশ্ন করতে পারি। আর যা দেনা আছে, দিন ফুরানোর আগেই তা পাঠিয়ে দিতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "19:78": {
     "sections": [
       {

@@ -76021,6 +76021,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Wish for good, but ask Allah for well-being and for patience along with it, and when the day you spoke about arrives, stand by what you said.",
     "lessonBn": "ভালো কিছুর আশা রাখুন, তবে সঙ্গে আল্লাহর কাছে নিরাপত্তা আর সবরও চান। আর যে দিনের কথা বলেছিলেন, সে দিন এলে নিজের কথায় অটল থাকুন।"
+  },
+  "19:77": {
+    "reflectionEn": "Have you seen him? The question turns my head towards one man and asks me to be amazed. He has turned down Allah's signs, and in the same breath he is certain of his share: wealth and children will surely be given to him. He rejects the Giver and still counts on the gift. He names what he expects, and says nothing of what he will bring. It is easy to shake my head and walk on. But the verse may be asking me to look longer. Where do I speak about my future as if it were already signed? What have I been putting off, and to whom, with a promise I do not really mean? And when I expect good from Allah, do I also answer Him?",
+    "reflectionBn": "তাকে কি দেখেছ? প্রশ্নটা একজন মানুষের দিকে আমার মুখ ঘুরিয়ে দেয়, আর অবাক হতে বলে। সে আল্লাহর নিদর্শন ফিরিয়ে দিয়েছে, অথচ একই নিঃশ্বাসে নিজের পাওনা নিয়ে সে নিশ্চিত: সম্পদ আর সন্তান তাকে দেওয়া হবেই। যিনি দেন তাঁকে মানে না, কিন্তু দানের আশা ছাড়ে না। কী পাবে তা সে গুনে বলে, কী নিয়ে যাবে তা নিয়ে একটি কথাও নেই। তাকে দেখে মাথা নেড়ে এগিয়ে যাওয়া সহজ। আয়াত হয়তো চায় আমি আরেকটু তাকিয়ে থাকি। নিজের ভবিষ্যৎ নিয়ে কোথায় আমি এমনভাবে কথা বলি, যেন সব পাকা হয়ে গেছে? মন থেকে না দেওয়া কোন ওয়াদা দিয়ে কাকে আমি ঘোরাচ্ছি? আর আল্লাহর কাছে যখন ভালো কিছু আশা করি, তাঁর ডাকে সাড়াও কি দিই?",
+    "pointsEn": [
+      "What good do I speak of as certain to come to me, and what am I resting that certainty on?",
+      "Is there someone waiting for money, work or an answer that I owe them, while I keep naming a later day?",
+      "Have I ever made a joke out of something sacred because a serious answer would have cost me something?",
+      "If someone made my livelihood depend on giving up a part of my faith, what would I say?",
+      "Which command of Allah am I leaving unanswered while I still expect His gifts?"
+    ],
+    "pointsBn": [
+      "কোন ভালো জিনিসটা আমি পাবই বলে ধরে রেখেছি? এই নিশ্চয়তার ভিত্তি কী?",
+      "আমার কাছে টাকা, কাজ বা একটা জবাব পাওনা, এমন কেউ কি অপেক্ষায় আছে, আর আমি কেবল পরের তারিখ দিয়ে যাচ্ছি?",
+      "সোজা জবাব দিলে কিছু ছাড়তে হতো বলে কি কখনো পবিত্র কোনো বিষয়কে ঠাট্টা বানিয়েছি?",
+      "ঈমানের কোনো অংশ ছাড়লে তবেই রোজগার মিলবে, কেউ এমন শর্ত দিলে আমি কী বলতাম?",
+      "আল্লাহর দান পাওয়ার আশা রাখি, অথচ তাঁর কোন হুকুমে এখনো সাড়া দিইনি?"
+    ],
+    "lessonEn": "Do not count on Allah's gifts while turning from His signs; answer Him first, pay what you owe today, and keep your hopes humble.",
+    "lessonBn": "আল্লাহর নিদর্শন থেকে মুখ ফিরিয়ে তাঁর দানের হিসাব কষবেন না। আগে তাঁর ডাকে সাড়া দিন, যার যা পাওনা আজই মিটিয়ে দিন, আর আশা রাখুন বিনয়ের সঙ্গে।"
   }
 };
 
