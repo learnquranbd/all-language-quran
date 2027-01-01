@@ -16339,6 +16339,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:171": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Account's Last Picture",
+          "bn": "দীর্ঘ কাহিনির শেষ ছবি"
+        },
+        "p": [
+          {
+            "en": "Wa-idh nataqna al-jabala fawqahum: and when We raised the mountain above them. At-Tabari hears this as spoken to the Prophet ﷺ: remember, O Muhammad, when We tore the mountain loose and raised it over the Children of Israel. In 2:63 the same event is told to them directly, over you; here it is told about them, over them. Tantawi's al-Wasit keeps both audiences in view: remember it, and remind the Children of Israel of your own time of the day it was raised above their forefathers, in the age of Musa (AS).",
+            "bn": "ওয়া ইয নাতাকনাল জাবালা ফাওকাহুম: আর যখন আমি তাদের উপরে পাহাড় তুলে ধরলাম। তাবারীর মতে কথাটা নবী ﷺ-কে বলা: হে মুহাম্মদ, স্মরণ করুন, যখন আমি পাহাড়টি উপড়ে বনী ইসরাঈলের উপরে তুলে ধরেছিলাম। ২:৬৩ আয়াতে একই ঘটনা সরাসরি তাদেরই শোনানো হয়েছে, সেখানে শব্দটা 'তোমাদের উপরে'। এখানে কথা হচ্ছে তাদের সম্পর্কে, তাই 'তাদের উপরে'। তানতাবীর আল-ওয়াসীত দুই শ্রোতাকেই সামনে রাখে: আপনি স্মরণ করুন, আর আপনার যুগের বনী ইসরাঈলকেও মনে করিয়ে দিন সেই দিনের কথা, যেদিন মূসা (আঃ)-এর যুগে তাদের পূর্বপুরুষদের মাথার উপর তা তোলা হয়েছিল।"
+          },
+          {
+            "en": "The placing matters. 7:170 has just praised those who hold fast to the Book and establish prayer, with nothing hanging over them. This verse goes back to a day when the Book was first being put into their hands. Al-Wasit treats it as the close of the surah's long account of the Children of Israel, and 7:172 then widens to a testimony taken from all the children of Adam. So the last picture in that account is a people beneath a mountain, being told to take a Book and to remember what it says.",
+            "bn": "আয়াতটির জায়গাটাও খেয়াল করার মতো। ঠিক আগে ৭:১৭০ আয়াতে প্রশংসা এসেছে তাদের, যারা কিতাব আঁকড়ে ধরে আর নামাজ কায়েম করে। তাদের মাথার উপর কিছু ঝুলছিল না। এ আয়াত ফিরে যায় সেই দিনে, যখন কিতাব প্রথম তাদের হাতে তুলে দেওয়া হচ্ছিল। আল-ওয়াসীতের মতে বনী ইসরাঈলকে নিয়ে এ সূরার লম্বা আলোচনা এখানেই শেষ। এরপর ৭:১৭২ আয়াতে কথা ছড়িয়ে যায় গোটা আদম সন্তানের সাক্ষ্যের দিকে। তাই সেই আলোচনার শেষ ছবিটা এমন: পাহাড়ের নিচে একদল মানুষ, আর তাদের বলা হচ্ছে কিতাব ধরো, তাতে যা আছে মনে রাখো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nataqna, Found Only Here",
+          "bn": "যে ক্রিয়া শুধু এখানেই"
+        },
+        "p": [
+          {
+            "en": "Of this same event the Qur'an elsewhere says rafa'na, We raised: in 2:63, 2:93 and 4:154. Here the verb is nataqna, from a root that appears nowhere else in the Qur'an. Ibn 'Abbas (RA), through 'Ali ibn Abi Talha, explains it by its sister verse: it is His saying, and We raised over them the mount, in 4:154. Al-Qurtubi says simply that it means We raised. Al-Baghawi puts a different gloss first, falaqna, We split the mountain, and records We raised it after that, as something also said.",
+            "bn": "এই একই ঘটনার কথায় কুরআন অন্য জায়গায় বলেছে রাফা'না, আমি তুলে ধরলাম: ২:৬৩, ২:৯৩ ও ৪:১৫৪ আয়াতে। এখানে ক্রিয়াটি নাতাকনা। এর ধাতু কুরআনে আর কোথাও আসেনি। আলী ইবন আবী তালহার সূত্রে ইবন আব্বাস (রাঃ) একে বোঝান আরেক আয়াত দিয়ে: এ হলো ৪:১৫৪ আয়াতের সেই কথা, 'আমি তাদের উপরে তূর তুলে ধরেছিলাম'। কুরতুবী এক কথায় সারেন, এর মানে তুলে ধরলাম। বাগাভী আগে দেন অন্য অর্থ, ফালাকনা, আমি পাহাড়টি বিদীর্ণ করলাম। তারপর জানান, 'তুলে ধরলাম' অর্থটিও বলা হয়েছে।"
+          },
+          {
+            "en": "At-Tabari reports that the scholars of Arabic differed. Some Basrans said raised, citing a line by al-'Ajjaj about a camel heaving the saddle gear off its back; from the same source comes another view, that the root means pulling a thing from its place and flinging it. Some Kufans said We hung the mountain over them and raised it, and recalled the verb being used of shaking out a bag. Mujahid compared it to the way butter is pulled loose. At-Tabari names no winner, but his own paraphrase holds two of the senses together: We uprooted the mountain, then raised it.",
+            "bn": "তাবারী জানান, আরবি ভাষার পণ্ডিতেরা এ নিয়ে একমত নন। বসরার কেউ কেউ বলেছেন, মানে তুলে ধরা। তাঁরা আজ্জাজের একটি পঙ্‌ক্তি আনেন, যেখানে উট পিঠের হাওদার সরঞ্জাম ঝাঁকি দিয়ে উপরে তুলে দেয়। একই সূত্রে আরেকটি মত আছে: ধাতুটির মূল অর্থ কোনো কিছুকে তার জায়গা থেকে টেনে তুলে ছুঁড়ে ফেলা। কুফার কেউ কেউ বলেছেন, আমি পাহাড়টি তাদের উপরে ঝুলিয়ে তুলে ধরলাম। থলে ঝেড়ে ভেতরের জিনিস বের করতেও এ ক্রিয়ার ব্যবহার তাঁরা শুনেছেন। মুজাহিদ তুলনা দেন মাখন ছাড়িয়ে আনার সঙ্গে। তাবারী কাউকে জয়ী ঘোষণা করেন না, তবে তাঁর নিজের ব্যাখ্যায় দুটি অর্থ একসঙ্গে আছে: পাহাড়টি উপড়ালাম, তারপর তুলে ধরলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shade With a Mountain's Weight",
+          "bn": "ছায়া, তবে পাহাড়ের ভারসহ"
+        },
+        "p": [
+          {
+            "en": "Ka-annahu zulla: as though it were a canopy. Al-Baghawi defines zulla as anything that shades you, and gives 'Ata''s word for it, a roofed shelter. At-Tabari says a canopy of cloud, and al-Qurtubi that the mountain was so high it was like a cloud giving shade. Al-Muyassar also says cloud; Ma'arif al-Qur'an says a sunshade or canopy. The particle ka-anna, as though, keeps the likeness a likeness. What hung over them had the look of shade and the weight of a mountain.",
+            "bn": "কাআন্নাহু যুল্লাহ: যেন তা এক চাঁদোয়া। বাগাভীর সংজ্ঞায় যা কিছু আপনাকে ছায়া দেয়, তা-ই যুল্লাহ। আতা থেকে তিনি আনেন আরেকটি শব্দ, ছাউনি। তাবারী বলেন মেঘের চাঁদোয়া। কুরতুবীর কথায়, পাহাড়টা এত উঁচুতে ছিল যে ছায়া দেওয়া মেঘের মতো লাগছিল। মুয়াসসারও বলে মেঘ, আর মাআরিফুল কুরআন বলে ছাতা বা শামিয়ানা। 'কাআন্না', মানে 'যেন', তুলনাকে তুলনাই রাখে। মাথার উপরে যা ঝুলছিল, দেখতে তা ছায়ার মতো, ওজনে পাহাড়।"
+          },
+          {
+            "en": "This surah has already put real shade over the same people. In 7:160, eleven verses earlier, We shaded them with clouds stands among the favours they were given, beside the springs, the manna and the quails. The two words come from one root. None of the commentaries read here draws the comparison, so take it only as a reader's remark: those who were now shaded by a warning had first been shaded by a kindness, and both came from the same Lord. 31:32 uses the plural, zulal, for waves that rise over people at sea.",
+            "bn": "এই মানুষদের মাথার উপর সত্যিকারের ছায়ার কথা এ সূরায় আগেই এসেছে। ১১ আয়াত আগে, ৭:১৬০ আয়াতে, 'আমি তাদের উপর মেঘের ছায়া দিলাম' কথাটা আছে তাদের পাওয়া নেয়ামতের তালিকায়, ঝরনা, মান্না আর সালওয়ার পাশে। দুই জায়গার শব্দ একই ধাতুর। এখানে পড়া তাফসীরগুলোর কোনোটিই এ তুলনা টানেনি, তাই একে শুধু একজন পাঠকের লক্ষ করা কথা হিসেবে নিন: আজ যাদের উপর সতর্কবাণীর ছায়া, তাদের উপর আগে পড়েছিল দয়ার ছায়া, আর দুটোই এসেছে একই রবের কাছ থেকে। ৩১:৩২ আয়াতে এর বহুবচন যুলাল এসেছে সমুদ্রে মানুষের মাথার উপর উঠে আসা ঢেউয়ের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did They Suppose or Know?",
+          "bn": "অনুমান, নাকি নিশ্চিত জানা?"
+        },
+        "p": [
+          {
+            "en": "Wa-zannu annahu waqi'un bihim: and they zannu that it would fall on them. Did they suppose it, or know it? Al-Baghawi glosses the verb as they knew. Al-Muyassar says they were certain it would fall on them if they did not accept the rulings of the Torah. Al-Wasit puts it as something that settled in their souls, and quotes al-Jamal: the word keeps its ordinary sense here, and it has also been said to mean certainty. At-Tabari passes over the word at this verse without a gloss.",
+            "bn": "ওয়া যান্নূ আন্নাহু ওয়াকিউম বিহিম: আর তাদের 'যন' হলো, তা তাদের উপর পড়বে। এটা কি অনুমান ছিল, নাকি নিশ্চিত জানা? বাগাভী ক্রিয়াটির অর্থ করেন, তারা জানল। মুয়াসসার বলে, তাওরাতের বিধান মেনে না নিলে পাহাড় যে তাদের উপর পড়বে, এ ব্যাপারে তারা নিশ্চিত ছিল। আল-ওয়াসীতের ভাষায় কথাটা তাদের মনে গেঁথে গিয়েছিল। সেখানে জামালের উদ্ধৃতিও আছে: শব্দটি এখানে নিজের সাধারণ অর্থেই আছে, আর নিশ্চিত জানার অর্থেও বলা হয়েছে। তাবারী এ আয়াতে শব্দটির আলাদা কোনো ব্যাখ্যা দেননি।"
+          },
+          {
+            "en": "He discusses it on 2:46 instead, where the humble are described with the same verb. The Arabs, he says, call certainty zann and call doubt zann, and he reports Mujahid saying that every zann in the Qur'an is certainty. Al-Qurtubi, also on 2:46, says its base is doubt that leans to one side; it can stand for certainty, but only about what has not yet come before the senses. Both cite 18:53, where the guilty see the Fire and know they will fall into it. By that measure the word suits this scene: the mountain could be seen, its fall could not.",
+            "bn": "শব্দটি নিয়ে তিনি কথা বলেছেন ২:৪৬ আয়াতে, যেখানে বিনয়ীদের পরিচয় দেওয়া হয়েছে এই একই ক্রিয়ায়। তিনি বলেন, আরবরা নিশ্চিত বিশ্বাসকেও যন বলে, সন্দেহকেও যন বলে। মুজাহিদের একটি কথাও আনেন: কুরআনে প্রতিটি যন মানে ইয়াকীন। একই আয়াতে কুরতুবী বলেন, শব্দটির মূলে আছে এমন সন্দেহ, যা এক দিকে ঝুঁকে থাকে। ইয়াকীনের জায়গায়ও তা বসে, তবে শুধু সেই জিনিসের বেলায়, যা এখনো ইন্দ্রিয়ের সামনে আসেনি। দুজনেই ১৮:৫৩ আয়াত আনেন, যেখানে অপরাধীরা আগুন দেখে বুঝে ফেলে যে তাতে পড়তেই হবে। সে মাপে শব্দটি এ দৃশ্যে মানিয়ে যায়: পাহাড়টা দেখা যাচ্ছিল, তার পতন তখনো নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Read Us the Terms First",
+          "bn": "আগে শর্তগুলো শোনাও"
+        },
+        "p": [
+          {
+            "en": "Why was the mountain raised? As-Sa'di: they held back from accepting what was in the Torah, and Allah bound them to act on it. Ibn Kathir gives a report of Ibn 'Abbas (RA), through Sa'id ibn Jubayr, which he says an-Nasa'i recorded at length. Musa (AS) took up the tablets once his anger had gone quiet, and passed on the duties he had been told to convey; his people found them heavy and refused to go near them, until the angels raised the mountain over their heads. The words are given as Ibn 'Abbas's, not as a saying of the Prophet ﷺ.",
+            "bn": "পাহাড় তোলা হলো কেন? সা'দী বলেন, তাওরাতে যা আছে তা মেনে নিতে তারা রাজি হচ্ছিল না, তাই আল্লাহ তাদের উপর আমল বাধ্যতামূলক করে দিলেন। ইবন কাসীর সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন, আর বলেন নাসাঈ তা পুরোটা বর্ণনা করেছেন। রাগ থামলে মূসা (আঃ) ফলকগুলো তুলে নিলেন, যে দায়িত্ব পৌঁছে দিতে বলা হয়েছিল তা কওমকে জানালেন। তাদের কাছে তা ভারী লাগল, তারা কাছেই ঘেঁষতে চাইল না। শেষে ফেরেশতারা তাদের মাথার উপর পাহাড় তুলে ধরলেন। কথাগুলো ইবন আব্বাসের নামে এসেছে, নবী ﷺ-এর বাণী হিসেবে নয়।"
+          },
+          {
+            "en": "At-Tabari has a fuller scene from Abu Bakr ibn 'Abdullah, who names no earlier authority for it. Will you accept it with what is in it, they are asked. Spread it out for us, they answer; if its duties are easy and its penalties light, we will accept it. Accept it with what is in it. No, not until we know what is in it. They go back to Musa (AS) again and again, until the mountain is torn up and rises. A report like this settles no details. Its bargain is familiar, though: obedience promised only after the terms have been checked for comfort.",
+            "bn": "তাবারীতে আরও ভরাট একটা দৃশ্য আছে আবু বকর ইবন আব্দুল্লাহ থেকে। তিনি এর জন্য আগের কারও নাম নেননি। তাদের জিজ্ঞেস করা হলো, এতে যা আছে তা-সহ কি তোমরা এটি কবুল করবে? তারা বলল, আগে আমাদের সামনে খুলে ধরো। ফরযগুলো সহজ আর শাস্তির বিধান হালকা হলে কবুল করব। বলা হলো, যা আছে তা-সহ কবুল করো। তারা বলল, না, কী আছে না জানা পর্যন্ত নয়। বারবার তারা মূসা (আঃ)-এর কাছে ফিরে এল, শেষে পাহাড় উপড়ে উপরে উঠে গেল। এমন বর্ণনা দিয়ে খুঁটিনাটি কিছু চূড়ান্ত হয় না। তবে দরকষাকষিটা চেনা: মানব ঠিকই, কিন্তু আগে দেখে নিই শর্তগুলো আরামের কি না।"
+          },
+          {
+            "en": "Al-Wasit quotes some scholars for a gentler purpose. The mountain was lifted to guide them, by a sign from Allah, and to strengthen their faith that the Torah was sent down by Him, because strong faith moves a person to act. Ma'arif al-Qur'an raises the question of 2:256, no compulsion in religion. It says that no disbeliever was ever forced to accept faith and that no one is allowed to use force for that; these people had already believed and entered the covenant. The reflection on 2:63 sets that answer beside another one.",
+            "bn": "আল-ওয়াসীত কিছু আলেমের কথায় আরও কোমল এক উদ্দেশ্য তুলে ধরে। পাহাড় তোলা হয়েছিল আল্লাহর একটি নিদর্শন দেখিয়ে তাদের পথ ধরিয়ে দিতে, আর তাওরাত যে আল্লাহরই নাযিল করা, এ ঈমান মজবুত করতে। কারণ মজবুত ঈমান মানুষকে আমলের দিকে ঠেলে দেয়। মাআরিফুল কুরআন ২:২৫৬ আয়াতের প্রশ্নটি তোলে: দ্বীনের ব্যাপারে তো জবরদস্তি নেই। জবাবে বলে, কোনো অবিশ্বাসীকে কখনো ঈমান আনতে বাধ্য করা হয়নি, সে জন্য জোর খাটানোর অনুমতিও কারও নেই। এই মানুষগুলো আগেই ঈমান এনে অঙ্গীকারে ঢুকেছিল। ২:৬৩ আয়াতের আলোচনায় এ জবাবের পাশে আরেকটি জবাবও আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Prostrate, Still Looking Up",
+          "bn": "সিজদায়, তবু চোখ উপরে"
+        },
+        "p": [
+          {
+            "en": "The verse does not say what they did next; the reports do. Al-Hasan, in at-Tabari and al-Baghawi, says that when they looked at the mountain every man fell prostrate on his left brow, watching it with his right eye for fear it would drop on him. Ibn 'Abbas (RA), through 'Amir, gives the scene a kinder ending: it was a prostration Allah was pleased with, and so they took it up as a practice. Some of these reports go on to describe how Jews of later times bow. That belongs to the narrators, and nothing is built on it here.",
+            "bn": "এরপর তারা কী করল, আয়াত তা বলে না, বর্ণনাগুলো বলে। তাবারী ও বাগাভীতে হাসানের কথা আছে: পাহাড়ের দিকে তাকিয়ে প্রত্যেকে বাঁ ভ্রুর উপর সিজদায় পড়ে গেল, আর ডান চোখে পাহাড়ের দিকে চেয়ে রইল, পাছে তা গায়ে এসে পড়ে। আমিরের সূত্রে ইবন আব্বাস (রাঃ) দৃশ্যটির শেষটা আরও কোমল করে বলেন: এ ছিল এমন এক সিজদা, যাতে আল্লাহ সন্তুষ্ট হয়েছিলেন, তাই তারা একে রীতি বানিয়ে নেয়। কিছু বর্ণনা এরপর পরের যুগের ইহুদিদের সিজদার ধরনও বলতে থাকে। সে কথা বর্ণনাকারীদের, এখানে তার উপর কিছুই দাঁড় করানো হচ্ছে না।"
+          },
+          {
+            "en": "This has to be said plainly. The verse describes one generation of the Children of Israel, in the time of Musa (AS), at one moment. It licenses nothing against any Jewish person or community living now: no contempt, no suspicion, no threat dressed up as religion. The mountain was raised by Allah, and no human being may put himself in its place. The same surah, in 7:159, says that among the people of Musa is a community that guides by the truth and does justice by it. Whoever reads this verse fairly will carry that one beside it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি মূসা (আঃ)-এর যুগের বনী ইসরাঈলের একটি প্রজন্মের একটি মুহূর্তের কথা বলে। আজকের কোনো ইহুদি মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ কোনো কিছুর অনুমতি দেয় না: ঘৃণা নয়, সন্দেহ নয়, দ্বীনের নামে হুমকিও নয়। পাহাড়টি তুলেছিলেন আল্লাহ। কোনো মানুষ নিজেকে তার জায়গায় বসাতে পারে না। এ সূরারই ৭:১৫৯ আয়াত বলে, মূসার কওমের মধ্যে এমন এক দল আছে, যারা সত্য দিয়ে পথ দেখায় আর তা দিয়েই ইনসাফ করে। যে ইনসাফের সঙ্গে এ আয়াত পড়বে, সে ওই আয়াতটিও পাশে রাখবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strength to Hold, Memory to Keep",
+          "bn": "ধরার জোর, মনে রাখার যত্ন"
+        },
+        "p": [
+          {
+            "en": "Khudhu ma ataynakum bi-quwwa: take what We have given you with strength. Al-Baghawi and al-Wasit note that the words and We said to them are understood before it. The commentaries read here take strength as resolve, not muscle. At-Tabari: accept it, and work hard at carrying it out, without falling short and without slackening. Qatada says earnestness; as-Sa'di and al-Baghawi, earnestness and effort. Al-Wasit adds energy and a good readiness to receive, with no wavering. The same order was given to Musa (AS) alone in 7:145, and it is treated there.",
+            "bn": "খুযূ মা আতাইনাকুম বিকুওয়াহ: আমি তোমাদের যা দিয়েছি, তা শক্ত করে ধরো। বাগাভী ও আল-ওয়াসীত জানায়, এর আগে 'আর আমি তাদের বললাম' কথাটা উহ্য আছে। এখানে পড়া তাফসীরগুলোতে এ শক্তি গায়ের জোর নয়, সংকল্প। তাবারী বলেন, তা কবুল করো, আর ত্রুটি ও ঢিলেমি ছাড়া তা আদায়ে খাটো। কাতাদা বলেন আন্তরিকতা। সা'দী ও বাগাভী বলেন আন্তরিকতা ও চেষ্টা। আল-ওয়াসীত যোগ করে উদ্যম আর দ্বিধাহীনভাবে গ্রহণ করার সুন্দর প্রস্তুতি। ৭:১৪৫ আয়াতে একই আদেশ এসেছিল শুধু মূসা (আঃ)-এর জন্য, তার আলোচনা সেখানেই আছে।"
+          },
+          {
+            "en": "Wa-dhkuru ma fihi: and remember what is in it. Here the commentaries part a little. At-Tabari and al-Muyassar take it as the covenants and pledges in the Book that bound them to act on it. As-Sa'di: by studying it, discussing it together, and taking on its character in practice. Al-Baghawi: act on it. In 2:93 the same scene has the word listen in this place. La'allakum tattaqun gives the purpose, and at-Tabari ties it to memory: once you remember the pledges taken from you, you will fear His punishment for leaving them undone.",
+            "bn": "ওয়াযকুরূ মা ফীহি: আর তাতে যা আছে, তা মনে রাখো। এখানে এসে তাফসীরকারেরা একটু আলাদা হয়ে যান। তাবারী ও মুয়াসসারের কাছে এ হলো কিতাবের সেই সব অঙ্গীকার ও প্রতিশ্রুতি, যা তাদের আমল করতে বেঁধে রেখেছিল। সা'দী বলেন, তা পড়ো, একসঙ্গে আলোচনা করো, আর কাজে তার গুণ ধারণ করো। বাগাভী বলেন, তার উপর আমল করো। ২:৯৩ আয়াতে একই দৃশ্যে এ জায়গায় এসেছে 'শোনো' শব্দটি। লা'আল্লাকুম তাত্তাকূন জানায় উদ্দেশ্য। তাবারী একে মনে রাখার সঙ্গে জুড়ে দেন: তোমাদের কাছ থেকে নেওয়া অঙ্গীকার মনে পড়লে তা ছেড়ে দেওয়ার শাস্তিকে তোমরা ভয় করবে।"
+          },
+          {
+            "en": "None of the commentaries read here rests this verse on a hadith it grades as sound. Al-Wasit repeats, through al-Qurtubi, an-Nasa'i's narration about a man who reads the Book and is not held back by it; the reflection on 2:63 has its wording. A general narration, which none of them ties to this verse, speaks to the remembering. In Sahih al-Bukhari (5033), from Abu Musa (RA), the Prophet ﷺ said: \"Commit yourself to the Qur'an, for by Him in whose Hand is my soul, it is surely more prone to break away than a camel in its bind.\"",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে এমন হাদিস জোড়েনি, যাকে সে সহীহ বলেছে। আল-ওয়াসীত কুরতুবীর সূত্রে নাসাঈর একটি বর্ণনা আবার আনে, সেই লোকের কথা, যে কিতাব পড়ে অথচ তাতে থামে না। তার পুরো কথা ২:৬৩ আয়াতের আলোচনায় আছে। মনে রাখার বিষয়ে একটি সাধারণ হাদিস আছে, যা তাঁদের কেউ এ আয়াতের সঙ্গে যুক্ত করেননি। সহীহ বুখারীতে (৫০৩৩) আবু মূসা (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন: \"তোমরা কুরআনের নিয়মিত যত্ন নাও। যাঁর হাতে আমার প্রাণ, তাঁর কসম, দড়িতে বাঁধা উট যেমন ছুটে পালায়, কুরআন তার চেয়েও বেশি ছুটে যায়।\""
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Nothing Hangs Overhead",
+          "bn": "মাথার উপর যখন কিছু নেই"
+        },
+        "p": [
+          {
+            "en": "In another of at-Tabari's reports from Ibn 'Abbas (RA), the people answer Musa (AS): rather, we take what Allah has given us with strength. The report then adds: afterwards they broke it. 2:64 tells the same turn in the Qur'an's own words, then you turned away after that, and goes straight on to Allah's favour and mercy. Nor does the pattern belong to a single people. 31:32 speaks of people at sea: waves like canopies, sincere prayer, then dry land, and a word about the treacherous and ungrateful.",
+            "bn": "তাবারীতে ইবন আব্বাস (রাঃ)-এর আরেকটি বর্ণনায় লোকেরা মূসা (আঃ)-কে জবাব দেয়: বরং আল্লাহ আমাদের যা দিয়েছেন, আমরা তা শক্ত করেই ধরব। তারপর বর্ণনাটি যোগ করে: এরপর তারা তা ভেঙে ফেলল। ২:৬৪ আয়াত এই ফিরে যাওয়ার কথা কুরআনের নিজের ভাষায় বলে, 'এরপর তোমরা মুখ ফিরিয়ে নিলে', আর সঙ্গে সঙ্গেই চলে যায় আল্লাহর অনুগ্রহ ও রহমতের কথায়। এমনটা শুধু এক জাতির বেলায় ঘটে, তা-ও নয়। ৩১:৩২ আয়াত সমুদ্রে থাকা মানুষের কথা বলে: চাঁদোয়ার মতো ঢেউ, খাঁটি মনে ডাকা, তারপর ডাঙা, আর শেষে বিশ্বাসঘাতক অকৃতজ্ঞের কথা।"
+          },
+          {
+            "en": "Most of us have stood under something: a test result not yet back, a car sliding on a wet road, a night in a hospital corridor. Promises come easily there. The verse asks for the part that comes later, when the sky is clear and the Book is still in the hand. That part can be small and regular. Take up one duty you have been putting off. Read a page and ask what it wants from you. Write down a pledge you once made in fear, and keep it on a day when nothing frightens you.",
+            "bn": "আমাদের প্রায় সবাই কোনো না কোনো কিছুর নিচে দাঁড়িয়েছি: রিপোর্ট এখনো আসেনি, ভেজা রাস্তায় গাড়ি পিছলে যাচ্ছে, কিংবা হাসপাতালের বারান্দায় একটা রাত। সেখানে কথা দেওয়া সহজ। আয়াতটি চায় তার পরের অংশটুকু, যখন আকাশ পরিষ্কার, অথচ কিতাব তখনো হাতে। সে অংশ ছোট হতে পারে, তবে নিয়মিত। যে একটা দায়িত্ব পিছিয়ে রাখছেন, সেটা ধরুন। একটা পৃষ্ঠা পড়ে নিজেকে জিজ্ঞেস করুন, এটি আমার কাছে কী চায়। ভয়ের মধ্যে একদিন যে কথা দিয়েছিলেন তা লিখে রাখুন, আর এমন দিনে তা পালন করুন, যেদিন কোনো ভয় নেই।"
+          },
+          {
+            "en": "The verse is a command and not a supplication, but its words can be turned into asking. This is a prayer in our own words, not taken from any narration: O Allah, let me take what You have given me with strength, and help me remember what is in it. Do not leave my obedience waiting for a mountain. Make me someone who fears You on the quiet days, when nothing hangs over my head.",
+            "bn": "আয়াতটি আদেশ, দু'আ নয়। তবু এর শব্দগুলো দিয়ে চাওয়া যায়। এ দু'আ আমাদের নিজেদের ভাষায়, কোনো বর্ণনা থেকে নেওয়া নয়: হে আল্লাহ, আপনি যা দিয়েছেন তা আমাকে শক্ত করে ধরতে দিন, তাতে যা আছে তা মনে রাখতে সাহায্য করুন। আমার আনুগত্যকে কোনো পাহাড়ের অপেক্ষায় ফেলে রাখবেন না। শান্ত দিনগুলোতেও, মাথার উপর যখন কিছুই ঝুলছে না, আমাকে আপনার ভয়ে চলা মানুষ বানিয়ে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "7:172": {
     "sections": [
       {

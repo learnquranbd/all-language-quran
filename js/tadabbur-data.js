@@ -74223,6 +74223,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A delay is not a pardon. While the days are still ordinary, own what you have done and turn back to Allah, because His promise does not prove false.",
     "lessonBn": "দেরি মানে মাফ নয়। দিনগুলো স্বাভাবিক থাকতেই নিজের দোষ স্বীকার করুন, আল্লাহর দিকে ফিরে আসুন। তাঁর ওয়াদা কখনো মিথ্যা হয় না।"
+  },
+  "7:171": {
+    "reflectionEn": "Picture a people looking up. The mountain is over their heads like a canopy, and they are sure it is about to come down. In that moment they are told to take what they were given with strength, and to remember what is in it. This happened to one generation long ago, and it is no weapon against anyone living now. Still, I know the feeling. I have made my firmest promises under something heavy: an illness, a debt, a bad night. Then the sky cleared, and the promise grew light and was mislaid. The verse asks for a hold that does not depend on fear overhead. What did I say I would do, back then? And what would it take to begin it today, when nothing is forcing me?",
+    "reflectionBn": "একদল মানুষের কথা ভাবুন, সবাই উপরে তাকিয়ে আছে। মাথার উপর পাহাড়, যেন এক চাঁদোয়া, আর তারা নিশ্চিত যে এখনই তা নেমে আসবে। ঠিক সেই মুহূর্তে তাদের বলা হলো, যা পেয়েছ তা শক্ত করে ধরো, আর তাতে যা আছে তা মনে রাখো। ঘটনাটা বহু আগের এক প্রজন্মের। আজকের কারও বিরুদ্ধে এ কোনো অস্ত্র নয়। তবু অনুভূতিটা আমার চেনা। আমার সবচেয়ে পাকা কথাগুলো আমিও দিয়েছি ভারী কিছুর নিচে দাঁড়িয়ে: অসুখ, ঋণ, কিংবা একটা খারাপ রাত। তারপর আকাশ পরিষ্কার হয়েছে, কথাটাও হালকা হতে হতে কোথায় হারিয়ে গেছে। আয়াতটি এমন করে ধরতে বলে, যা মাথার উপরের ভয়ের ভরসায় টিকে থাকে না। তখন আমি কী করব বলেছিলাম? আজ যখন কেউ বাধ্য করছে না, তখন সেটা শুরু করতে আমার কী লাগবে?",
+    "pointsEn": [
+      "Which promise did I make to Allah when I was frightened, and where does it stand now that the fear has passed?",
+      "Is there a command I keep studying and asking about because I am hoping it will turn out to be easier?",
+      "What would taking the Qur'an with strength look like in an ordinary week of mine, on a day when I feel nothing special?",
+      "How much of what I have read do I still remember well enough to act on?",
+      "When I hear of the failings of people long gone, do I look for myself in the story or for someone to look down on?"
+    ],
+    "pointsBn": [
+      "ভয়ের সময় আল্লাহকে কোন কথা দিয়েছিলাম? ভয় কেটে যাওয়ার পর সেই কথা এখন কোথায় দাঁড়িয়ে আছে?",
+      "এমন কোনো আদেশ কি আছে, যা নিয়ে আমি শুধু পড়েই যাচ্ছি আর জিজ্ঞেস করেই যাচ্ছি, এই আশায় যে শেষমেশ সেটা আরও সহজ বেরোবে?",
+      "আমার সাধারণ একটা সপ্তাহে, মনে বিশেষ কোনো আবেগ নেই এমন দিনে, কুরআনকে শক্ত করে ধরা মানে কী দাঁড়ায়?",
+      "যা পড়েছি, তার কতটুকু আমার এমনভাবে মনে আছে যে তা মেনে চলতে পারি?",
+      "বহু আগের মানুষের ত্রুটির কথা শুনলে আমি কি কাহিনিতে নিজেকে খুঁজি, নাকি ছোট করে দেখার মতো কাউকে খুঁজি?"
+    ],
+    "lessonEn": "Hold what Allah has given you with steady effort and keep its contents in mind, so that a promise made in fear is still being kept when the fear is gone.",
+    "lessonBn": "আল্লাহ যা দিয়েছেন তা লেগে থাকা চেষ্টায় ধরে রাখুন, তাতে কী আছে তা মনে রাখুন, যেন ভয়ের সময় দেওয়া কথা ভয় কেটে যাওয়ার পরেও পালন হতে থাকে।"
   }
 };
 
