@@ -76181,6 +76181,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Honour the angels and the prophets with all your heart, and give worship to Allah alone, for that is the only place they ever called anyone to.",
     "lessonBn": "ফেরেশতা ও নবীদের মন ভরে সম্মান করুন, আর ইবাদত করুন শুধু আল্লাহর। তাঁরা মানুষকে এই এক দিকেই ডেকেছেন।"
+  },
+  "17:111": {
+    "reflectionEn": "The surah ends by putting words in my mouth: say, praise be to Allah. Then it tells me what He does not have. No son, no partner in His dominion, no protector taken because He was weak. I read the list and see my own life in reverse. I want children to carry what I cannot finish. I want partners because my hands are few. I look for strong friends because I am afraid of being brought low. None of this is shameful in me; I was made needy. But it tells me whom to ask. The One who needs nobody is the One everybody can lean on. So I say Allahu akbar, and then I check whether my fears agree with my tongue.",
+    "reflectionBn": "সূরা শেষ হচ্ছে আমার মুখে কথা তুলে দিয়ে: বলো, সব প্রশংসা আল্লাহর। তারপর জানিয়ে দিচ্ছে তাঁর কী নেই। সন্তান নেই, রাজত্বে শরীক নেই, দুর্বল বলে ধরা কোনো অভিভাবকও নেই। তালিকাটা পড়ি আর দেখি, আমার জীবন ঠিক এর উল্টো। যা শেষ করতে পারব না, তা এগিয়ে নিতে আমি সন্তান চাই। দুই হাতে কুলায় না বলে সঙ্গী চাই। ছোট হয়ে যাওয়ার ভয়ে শক্তিশালী বন্ধু খুঁজি। এতে আমার লজ্জার কিছু নেই, আমাকে তো অভাবী করেই বানানো হয়েছে। তবে চাইতে হবে কার কাছে, সেটা এখান থেকেই বুঝি। যাঁর কাউকে লাগে না, সবাই ভর দিতে পারে তাঁরই উপর। তাই বলি আল্লাহু আকবার। তারপর মিলিয়ে দেখি, আমার ভয়গুলো আমার মুখের কথার সঙ্গে মেলে কি না।",
+    "pointsEn": [
+      "Whose support do I chase mainly because I am afraid of looking small without it?",
+      "When I say Allahu akbar, what in my day am I still treating as greater?",
+      "Do I praise Allah only for what He gives me, or also for who He is?",
+      "If Allah befriends people out of kindness and not need, how does that change the way I ask Him?",
+      "Can I speak about Allah's oneness clearly and still speak kindly to those who believe otherwise?"
+    ],
+    "pointsBn": [
+      "কার সমর্থনের পেছনে আমি ছুটি মূলত এই ভয়ে যে, সেটা না থাকলে আমাকে ছোট দেখাবে?",
+      "মুখে আল্লাহু আকবার বলি, অথচ সারা দিনে কোন জিনিসটাকে এখনো তার চেয়ে বড় করে দেখছি?",
+      "আমি কি শুধু পাওয়া জিনিসের জন্য আল্লাহর প্রশংসা করি, নাকি তিনি যেমন, সে জন্যও করি?",
+      "আল্লাহ যদি প্রয়োজনে নয়, দয়া করেই মানুষকে বন্ধু বানান, তবে তাঁর কাছে আমার চাওয়ার ধরন কতটা বদলানো উচিত?",
+      "আল্লাহর একত্বের কথা স্পষ্ট করে বলেও কি আমি ভিন্ন বিশ্বাসের মানুষের সঙ্গে নরম করে কথা বলতে পারি?"
+    ],
+    "lessonEn": "Praise Allah for needing no one, and bring Him your own needs. When you say He is greater, let your fears and your choices that day agree with it.",
+    "lessonBn": "আল্লাহর কাউকে প্রয়োজন নেই, এ জন্য তাঁর প্রশংসা করুন, আর নিজের প্রয়োজনগুলো তাঁর কাছেই নিয়ে যান। মুখে যখন বলেন তিনি সবচেয়ে বড়, সেদিনের ভয় আর সিদ্ধান্তও যেন সে কথার সঙ্গে মেলে।"
   }
 };
 

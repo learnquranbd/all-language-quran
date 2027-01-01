@@ -11802,5 +11802,157 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "17:111": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Surah That Ends in Hamd",
+          "bn": "যে সূরা শেষ হয় হামদে"
+        },
+        "p": [
+          {
+            "en": "Wa-quli l-hamdu li-llah: and say, praise be to Allah. Surah al-Isra closes with an order to speak. In Arabic the verse is twenty-one words, and after the praise comes its reason: He who has not taken a son, who has no partner in the dominion, and who has no protector out of humiliation. Then a second order: and magnify Him with a full magnifying. The surah opened in 17:1 with subhan, the word of glorification. It ends with hamd and takbir, praise and greatness.",
+            "bn": "ওয়া কুলিল হামদু লিল্লাহ: আর বলো, সব প্রশংসা আল্লাহর। সূরা ইসরা শেষ হচ্ছে মুখ খোলার এক হুকুম দিয়ে। আরবিতে আয়াতটিতে শব্দ একুশটি। প্রশংসার পরেই আসে তার কারণ: তিনি সন্তান নেননি, রাজত্বে তাঁর কোনো শরীক নেই, হীনতার কারণে তাঁর কোনো অভিভাবকও নেই। তারপর দ্বিতীয় হুকুম: আর তাঁর বড়ত্ব ঘোষণা করো পুরোপুরি। সূরাটি ১৭:১ আয়াতে শুরু হয়েছিল সুবহান দিয়ে, পবিত্রতা ঘোষণার শব্দে। শেষ হচ্ছে হামদ আর তাকবীরে, প্রশংসায় আর বড়ত্বে।"
+          },
+          {
+            "en": "Ibn Kathir explains why this comes straight after 17:110. There Allah affirmed the most beautiful names for Himself; here He declares Himself free of every defect. Ibn Kathir fills out the first two denials with the words of Surah al-Ikhlas: He is Allah, the One, as-Samad, who did not beget and was not begotten, and who has no equal. The article on 112:1 to 112:4 stays with those words.",
+            "bn": "১৭:১১০ আয়াতের ঠিক পরেই এ আয়াত কেন, ইবন কাসীর তা বুঝিয়ে দেন। সেখানে আল্লাহ নিজের জন্য সবচেয়ে সুন্দর নামগুলো সাব্যস্ত করেছেন, আর এখানে ঘোষণা করছেন, কোনো ত্রুটি তাঁকে ছুঁতে পারে না। প্রথম দুটি অস্বীকৃতিকে ইবন কাসীর খুলে ধরেন সূরা ইখলাসের কথা দিয়ে: তিনিই আল্লাহ, এক, আস-সামাদ, যিনি জন্ম দেননি, জন্ম নেনওনি, যাঁর সমকক্ষ কেউ নেই। ১১২:১ থেকে ১১২:৪ নিয়ে লেখাটিতে একই কথার বিস্তারিত আছে।"
+          },
+          {
+            "en": "What kind of praise is this? Al-Baghawi says Allah commands His Prophet ﷺ to praise Him for His oneness, and defines hamd as praising Him for what He is worthy of. He also quotes al-Husayn ibn al-Fadl, who hears a thank-you inside it: praise be to Allah, who let me know that He has not taken a son. As-Sa'di widens the word: perfection, praise and glory are His from every side, and He is clear of every flaw.",
+            "bn": "এ কেমন প্রশংসা? বাগাভী বলেন, আল্লাহ তাঁর নবী ﷺ-কে হুকুম দিচ্ছেন তাঁর একত্বের জন্য তাঁর প্রশংসা করতে। আর হামদ মানে, তিনি যার যোগ্য তা দিয়ে তাঁর গুণগান করা। তিনি হুসাইন ইবনুল ফাদলের একটি কথাও আনেন, যিনি এর ভেতরে শোকরের সুর শোনেন: প্রশংসা সেই আল্লাহর, যিনি আমাকে জানিয়েছেন যে তিনি সন্তান নেননি। সা'দী শব্দটির পরিধি আরও বাড়ান: পূর্ণতা, প্রশংসা ও মর্যাদা সব দিক থেকেই তাঁর, আর সব দোষ থেকে তিনি মুক্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Denial Gives Its Reason",
+          "bn": "প্রতিটি ‘না’-র পেছনে যুক্তি"
+        },
+        "p": [
+          {
+            "en": "The three denials share one frame. Each begins with lam, did not: lam yattakhidh, lam yakun lahu, and again lam yakun lahu. At-Tabari treats each as an argument and says what would follow if it were untrue. Had He taken a son, He would be one who has a lord over him, not the Lord, for it does not befit the Lord of lords to have a child. Had He a partner in the dominion, He would be unable and weak, in need of another's help.",
+            "bn": "তিনটি অস্বীকৃতির ছাঁচ একই। প্রতিটির শুরুতে লাম, অর্থাৎ হয়নি বা ছিল না: লাম ইয়াত্তাখিয, লাম ইয়াকুন লাহু, আবার লাম ইয়াকুন লাহু। তাবারী প্রতিটিকে ধরেন একেকটি যুক্তি হিসেবে, আর বলে দেন, কথাটা সত্য না হলে কী দাঁড়াত। তিনি সন্তান নিলে রব হতেন না, হতেন এমন কেউ যার উপরে আরেক রব আছে। কারণ সব রবের যিনি রব, সন্তান থাকা তাঁকে মানায় না। রাজত্বে তাঁর শরীক থাকলে তিনি হতেন অক্ষম ও দুর্বল, অন্যের সাহায্যের মুখাপেক্ষী।"
+          },
+          {
+            "en": "He carries the second point further: one who needs a helper in what he attempts, and does not hold dominion and authority alone, is no god. The third follows the same path. Whoever needs another's aid is low and abased, and one who is low and needs a helper cannot be a god who is obeyed. As-Sa'di puts the middle clause positively: the whole dominion belongs to Allah, the One, the Subduer; the upper world and the lower are all owned by Him, and nobody else has any share in it.",
+            "bn": "দ্বিতীয় কথাটা তিনি আরও এগিয়ে নেন: যা করতে চায় তাতে যার সাহায্যকারী লাগে, রাজত্ব আর কর্তৃত্ব যার একার নয়, সে ইলাহ হতে পারে না। তৃতীয়টিও চলে একই পথে। যার অন্যের সাহায্য দরকার, সে হীন ও তুচ্ছ। আর যে হীন, যার সাহায্যকারী লাগে, সে এমন ইলাহ হতে পারে না যার আনুগত্য করা হয়। মাঝের অংশটা সা'দী বলেন ইতিবাচক করে: পুরো রাজত্ব আল্লাহর, যিনি এক, পরাক্রমশালী। ঊর্ধ্বজগৎ আর নিম্নজগৎ সবই তাঁর মালিকানায়, এ রাজত্বে অন্য কারও কোনো অংশ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Claims Behind the Three Clauses",
+          "bn": "তিন বাক্যের পেছনের দাবি"
+        },
+        "p": [
+          {
+            "en": "Whose words is the verse answering? At-Tabari and Ibn Kathir carry a report from al-Qurazi that gives each clause its own claim. Jews and Christians, he said, spoke of Allah taking a son. The Arabs said in their pilgrim call that He has no partner except one who is His. The Sabians and the Magians said that, were it not for the allies of Allah, He would be brought low. Then, in his account, Allah sent down this verse. It is a Successor's statement, and he names no Companion as his source.",
+            "bn": "আয়াতটি কাদের কথার জবাব দিচ্ছে? তাবারী ও ইবন কাসীর কুরাযীর একটি বর্ণনা এনেছেন, যাতে প্রতিটি অংশের বিপরীতে আলাদা একটি দাবি আছে। তিনি বলেন, ইহুদি ও খ্রিস্টানরা আল্লাহর সন্তান নেওয়ার কথা বলেছিল। আরবরা হজের তালবিয়ায় বলত, তাঁর কোনো শরীক নেই, কেবল সেই শরীক ছাড়া যে তাঁরই। আর সাবিঈ ও অগ্নিপূজকরা বলেছিল, আল্লাহর বন্ধুরা না থাকলে তিনি হীন হয়ে পড়তেন। তাঁর বর্ণনায়, এরপর আল্লাহ এ আয়াত নাযিল করেন। কথাটা একজন তাবেয়ির, সূত্র হিসেবে তিনি কোনো সাহাবির নাম বলেননি।"
+          },
+          {
+            "en": "Al-Qurtubi reads the first clause as a reply to Jews, Christians and Arabs, each with a separate saying, that 'Uzayr, 'Isa (AS) or the angels were offspring of Allah. Under the third clause he relays al-Kalbi, who ties it to the claim quoted in 5:18. These sayings have their own articles: 9:30 on who said what about 'Uzayr, 5:18 on children and beloved ones, 30:28 on the pilgrim call. This surah had already questioned the Arab claim about the angels in 17:40, and the idea of other gods in 17:42.",
+            "bn": "কুরতুবীর মতে প্রথম অংশটি ইহুদি, খ্রিস্টান ও আরবদের জবাব। তাদের প্রত্যেকের কথা ছিল আলাদা: উযাইর, ঈসা (আঃ) বা ফেরেশতারা আল্লাহর সন্তান। তৃতীয় অংশের নিচে তিনি কালবীর মত আনেন, যিনি একে ৫:১৮ আয়াতে উদ্ধৃত দাবির সঙ্গে জোড়েন। এসব কথা নিয়ে আলাদা লেখা আছে: উযাইর সম্পর্কে কে কী বলেছিল তা ৯:৩০-এ, সন্তান ও প্রিয়জন হওয়ার দাবি ৫:১৮-এ, হজের তালবিয়া ৩০:২৮-এ। ফেরেশতা নিয়ে আরবদের দাবিকে এ সূরা আগেই প্রশ্ন করেছে ১৭:৪০ আয়াতে, আর অন্য ইলাহের ধারণাকে ১৭:৪২ আয়াতে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse answers statements about Allah, and the commentators name who, in their knowledge, had made them. It describes what it describes and licenses nothing against any living person or community: no insult, no harm, no contempt for a neighbour of another faith. Its command is addressed to the believer's own tongue, and what it asks of that tongue is praise. A Muslim can hold every clause of it firmly and still be courteous and fair to people who do not.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি আল্লাহ সম্পর্কে বলা কিছু কথার জবাব দেয়, আর তাফসীরকারেরা তাঁদের জানামতে কারা তা বলেছিল তাদের নাম করেন। আয়াতটি যা বর্ণনা করে তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই: গালি নয়, ক্ষতি নয়, ভিন্ন ধর্মের প্রতিবেশীকে তুচ্ছ করাও নয়। এর হুকুম মুমিনের নিজের জিহ্বার প্রতি, আর সে জিহ্বার কাছে চাওয়া হয়েছে প্রশংসা। এর প্রতিটি কথা শক্ত করে ধরেও একজন মুসলিম ভিন্ন বিশ্বাসের মানুষের সঙ্গে ভদ্র ও ন্যায়বান থাকতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Min adh-Dhull Rules Out",
+          "bn": "মিনায যুল কী নাকচ করে"
+        },
+        "p": [
+          {
+            "en": "The third clause carries two extra words, min adh-dhull, out of lowliness. At-Tabari explains wali here as halif, an ally bound by a pact: He has no ally with whom He made a pact because of any lowliness in Him. The commentators pass on Mujahid's gloss in two wordings. In at-Tabari, Ibn Kathir and al-Qurtubi it is that He made no alliance with anyone and sought no one's help. In al-Baghawi it is that He was never brought low, so as to need a wali from whom to draw strength.",
+            "bn": "তৃতীয় অংশে বাড়তি দুটি শব্দ আছে: মিনায যুল, হীনতার কারণে। তাবারীর মতে এখানে ওয়ালী মানে হালীফ, চুক্তিতে বাঁধা মিত্র। অর্থাৎ তাঁর মধ্যে কোনো হীনতা আছে বলে কারও সঙ্গে তিনি মৈত্রীর চুক্তি করেছেন, এমন কোনো মিত্র তাঁর নেই। মুজাহিদের ব্যাখ্যা তাফসীরকারেরা এনেছেন দুই রকম শব্দে। তাবারী, ইবন কাসীর ও কুরতুবীতে আছে, তিনি কারও সঙ্গে মৈত্রী করেননি, কারও সাহায্যও চাননি। বাগাভীতে আছে, তিনি কখনো হীন হননি যে শক্তি পাওয়ার জন্য তাঁর কোনো ওয়ালী লাগবে।"
+          },
+          {
+            "en": "Al-Qurtubi unfolds Mujahid's words: He has no helper to shelter Him from being abased and to defend Him. He adds al-Hasan ibn al-Fadl: He was never brought low, to need a protector or a helper, because of His might and grandeur. Ibn Kathir pictures a court: He is not lowly, that He should need a protector, a minister or an adviser. He alone created all things, and He alone measures and directs them by His will.",
+            "bn": "কুরতুবী মুজাহিদের কথা খুলে বলেন: এমন কোনো সাহায্যকারী তাঁর নেই, যে তাঁকে হীনতা থেকে আশ্রয় দেবে, তাঁর হয়ে লড়বে। সঙ্গে আনেন হাসান ইবনুল ফাদলের কথা: তাঁর পরাক্রম ও মহিমার কারণে তিনি কখনো হীন হননি যে অভিভাবক বা সাহায্যকারী লাগবে। ইবন কাসীর যেন এক রাজদরবারের ছবি আঁকেন: তিনি হীন নন যে তাঁর অভিভাবক, উজির বা পরামর্শদাতা দরকার হবে। সবকিছু তিনি একাই সৃষ্টি করেছেন, নিজ ইচ্ছায় একাই সব নির্ধারণ ও পরিচালনা করেন।"
+          },
+          {
+            "en": "The same noun has appeared once before in this surah. In 17:24 a grown child is told to lower to his parents the wing of dhull, out of mercy; the article on 17:23 and 17:24 gives the commentators' reading of it as tenderness. Setting the two verses side by side is this article's own observation. What is beautiful in a son or daughter before ageing parents is denied outright of Allah. Lowliness can be an honour for a servant who chooses it in the right place.",
+            "bn": "এ সূরায় শব্দটি আগেও একবার এসেছে। ১৭:২৪ আয়াতে বড় হয়ে যাওয়া সন্তানকে বলা হয়েছে, দয়া থেকে মা-বাবার জন্য যুল-এর ডানা নামিয়ে দাও। তাফসীরকারেরা সেখানে একে কোমলতা বলে বুঝেছেন, ১৭:২৩ ও ১৭:২৪ নিয়ে লেখাটিতে তা আছে। দুই আয়াতকে পাশাপাশি রাখাটা এ প্রবন্ধের নিজের কথা। বৃদ্ধ মা-বাবার সামনে সন্তানের মধ্যে যা সুন্দর, আল্লাহর বেলায় তা একেবারেই নাকচ। ঠিক জায়গায় নিজে থেকে নত হলে বান্দার জন্য তা সম্মান হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Friends He Takes From Kindness",
+          "bn": "দয়া করে যাদের বন্ধু বানান"
+        },
+        "p": [
+          {
+            "en": "Does the verse mean that Allah has no friends at all? As-Sa'di answers by weighing the two extra words. Allah does not take any of His creatures as wali in order to gain strength or help through them, for He is the Self-Sufficient, the Praised, who needs no creature on earth or in the heavens. But He does take friends, as a kindness from Him to them and a mercy upon them. As-Sa'di then quotes 2:257: Allah is the wali of those who believe; He brings them out of the darknesses into the light.",
+            "bn": "তাহলে কি আল্লাহর কোনো বন্ধুই নেই? সা'দী এর জবাব দেন বাড়তি ওই শব্দ দুটির ওজন বুঝিয়ে। সৃষ্টির কাউকে আল্লাহ এ জন্য ওয়ালী বানান না যে তাকে দিয়ে তাঁর শক্তি বাড়বে বা সাহায্য মিলবে। তিনি অভাবমুক্ত, প্রশংসিত। জমিনে বা আসমানে কোনো সৃষ্টির প্রয়োজন তাঁর নেই। তবে বন্ধু তিনি বানান, তাদের প্রতি নিজের অনুগ্রহ হিসেবে, তাদের উপর দয়া করে। এরপর সা'দী ২:২৫৭ আয়াতটি আনেন: আল্লাহ ঈমানদারদের ওয়ালী, তিনি তাদের অন্ধকার থেকে আলোতে বের করে আনেন।"
+          },
+          {
+            "en": "Al-Muyassar keeps the contrast in a single line: He has no wali from among His creatures, for He is the Rich, the Strong, and they are the poor who need Him. Among people, an alliance usually gives something to both sides. Here every benefit runs one way. To be counted among His friends is therefore never a favour done to Him. Who those friends are, and what is promised to them, belongs to 10:62 to 10:64, and what the wali does for the believer belongs to 2:257.",
+            "bn": "মুয়াসসার পার্থক্যটা ধরে রাখে একটি বাক্যে: সৃষ্টির মধ্যে তাঁর কোনো ওয়ালী নেই, কারণ তিনি অভাবমুক্ত, শক্তিমান, আর তারা অভাবী, তাঁরই মুখাপেক্ষী। মানুষে মানুষে বন্ধুত্ব হলে সাধারণত দুই পক্ষই কিছু পায়। এখানে সব উপকার যায় এক দিকেই। কাজেই তাঁর বন্ধুদের মধ্যে গণ্য হওয়া কখনোই তাঁর উপর কারও এহসান নয়। সে বন্ধু কারা, তাদের জন্য কী ওয়াদা আছে, তা ১০:৬২ থেকে ১০:৬৪ আয়াতের বিষয়। আর ওয়ালী মুমিনের জন্য কী করেন, তা আছে ২:২৫৭-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Kabbirhu, in Word and Deed",
+          "bn": "কাব্বিরহু: কথায় আর কাজে"
+        },
+        "p": [
+          {
+            "en": "The last clause is wa-kabbirhu takbira: magnify Him, and the noun takbir repeats the verb to give it weight. The commentators differ in where they let it rest. Al-Qurazi's report ties it to the claims just answered: magnify Him, O Muhammad, above what they say. Ibn Kathir says the same of what wrongdoers say, in words that echo 17:43. Al-Baghawi makes it: above having a partner or a protector. Al-Qurtubi hears it without any limit: magnify Him with a complete greatness.",
+            "bn": "শেষ অংশ ওয়া কাব্বিরহু তাকবীরা: তাঁর বড়ত্ব ঘোষণা করো। ক্রিয়ার পরে তাকবীর শব্দটি আবার এসে কথাটাকে ভারী করে। এর লক্ষ্য কোন দিকে, তা নিয়ে তাফসীরকারদের কথা এক নয়। কুরাযীর বর্ণনা একে জোড়ে এইমাত্র জবাব দেওয়া দাবিগুলোর সঙ্গে: হে মুহাম্মাদ, তারা যা বলে তার ঊর্ধ্বে তাঁর বড়ত্ব ঘোষণা করুন। ইবন কাসীরও যালিমদের কথার বেলায় তা-ই বলেন, এমন শব্দে যাতে ১৭:৪৩-এর প্রতিধ্বনি আছে। বাগাভী বলেন, শরীক বা অভিভাবক থাকার ঊর্ধ্বে। কুরতুবী কোনো সীমা টানেন না: তাঁকে বড় বলে মানো পরিপূর্ণভাবে।"
+          },
+          {
+            "en": "How is it done? At-Tabari: magnify your Lord with the speech and the action He commanded you to magnify Him with, and obey Him in what He ordered and forbade. As-Sa'di lists the ways: telling of His great attributes, praising Him by His most beautiful names, glorifying Him for His holy acts, and worshipping Him alone, with the whole religion kept sincerely for Him. In both, magnifying begins on the tongue and does not stay there. A person who says the words and ignores the command has done half of it.",
+            "bn": "কাজটা হবে কীভাবে? তাবারী বলেন, যে কথা ও কাজ দিয়ে তাঁর বড়ত্ব প্রকাশ করতে তিনি হুকুম করেছেন, তা দিয়েই তা করো, আর তাঁর আদেশ-নিষেধ মেনে চলো। সা'দী উপায়গুলো এক এক করে বলেন: তাঁর মহান গুণগুলোর কথা জানানো, সবচেয়ে সুন্দর নামে তাঁর প্রশংসা করা, তাঁর পবিত্র কাজগুলোর জন্য তাঁর মহিমা বলা, আর শুধু তাঁরই ইবাদত করা, গোটা দ্বীনকে তাঁর জন্য খাঁটি রেখে। দুজনের কাছেই বড়ত্ব ঘোষণা শুরু হয় মুখে, কিন্তু মুখে আটকে থাকে না। যে কথাটা বলে অথচ হুকুম মানে না, সে কাজটা করেছে অর্ধেক।"
+          },
+          {
+            "en": "Al-Qurtubi also gives the words. It is said, he writes, that the most eloquent phrase the Arabs have for magnifying is Allahu akbar, that is, describe Him as greater than everything. He recalls that the Prophet ﷺ said Allahu akbar on entering the prayer, and he quotes 'Umar ibn al-Khattab (RA), without a chain, that a servant's saying Allahu akbar is better than the world and what is in it. How the command to magnify became that formula is followed in the article on 74:3.",
+            "bn": "মুখে কী বলতে হবে, কুরতুবী সেটাও জানান। তিনি লেখেন, বলা হয়, বড়ত্ব বোঝাতে আরবদের সবচেয়ে জোরালো কথা হলো আল্লাহু আকবার, অর্থাৎ বলো যে তিনি সবকিছুর চেয়ে বড়। তিনি মনে করিয়ে দেন, নবী ﷺ নামাজে ঢোকার সময় আল্লাহু আকবার বলতেন। উমর ইবনুল খাত্তাব (রাঃ)-এর একটি কথাও তিনি আনেন, সনদ ছাড়া: বান্দার আল্লাহু আকবার বলা দুনিয়া ও তার ভেতরের সবকিছুর চেয়ে উত্তম। বড়ত্ব ঘোষণার হুকুম কীভাবে এই বাক্যটিতে এসে দাঁড়াল, ৭৪:৩ নিয়ে লেখাটিতে তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reports About Reciting It",
+          "bn": "এ আয়াত পড়া নিয়ে বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Several reports gather around this verse, and they need care. At-Tabari and Ibn Kathir have Qatada say, it was mentioned to us, that the Prophet ﷺ taught it to his household, young and old; no Companion is named. Al-Qurtubi through 'Amr ibn Shu'ayb, and Ma'arif al-Qur'an from Anas (RA), relay something similar about children. Ibn Kathir mentions a hadith that calls it the verse of al-'izz, honour, and al-Qurtubi links that name to Mu'adh ibn Jabal (RA). No grading is given for any of these in the commentaries read here.",
+            "bn": "এ আয়াত ঘিরে কয়েকটি বর্ণনা আছে, সেগুলো সাবধানে নেওয়া দরকার। তাবারী ও ইবন কাসীর কাতাদার কথা আনেন, যিনি ‘আমাদের কাছে উল্লেখ করা হয়েছে’ বলে জানান, নবী ﷺ পরিবারের ছোট-বড় সবাইকে আয়াতটি শেখাতেন। কোনো সাহাবির নাম সেখানে নেই। কুরতুবী আমর ইবন শুআইবের সূত্রে, আর মাআরিফুল কুরআন আনাস (রাঃ) থেকে শিশুদের নিয়ে কাছাকাছি কথা এনেছে। ইবন কাসীর এমন এক হাদীসের উল্লেখ করেন যেখানে একে আল-ইয্‌য, অর্থাৎ সম্মানের আয়াত বলা হয়েছে। কুরতুবী নামটিকে মুআয ইবন জাবাল (রাঃ)-এর সঙ্গে জোড়েন। এখানে পড়া তাফসীরগুলোতে এসবের কোনোটির মান বলা নেই।"
+          },
+          {
+            "en": "Other reports promise relief from illness or debt, or a great reward. The one on illness Ibn Kathir takes from Abu Ya'la, and he himself says its chain is weak and its text objectionable; Ma'arif al-Qur'an relays a version of it without that remark. They are only mentioned here, and nothing in this article rests on them. None of the commentaries read here ties a hadith they grade as sound to this verse. Its own words are reason enough to learn it by heart and to teach it to a child.",
+            "bn": "আরও কিছু বর্ণনায় অসুখ বা ঋণ থেকে মুক্তির কথা আছে, কিংবা বড় সওয়াবের কথা। অসুখের বর্ণনাটি ইবন কাসীর নিয়েছেন আবু ইয়ালা থেকে। তিনি নিজেই বলেন, এর সনদ দুর্বল আর কথাগুলোও আপত্তিকর। মাআরিফুল কুরআন এর একটি রূপ এনেছে, তবে সে মন্তব্য ছাড়া। এখানে এগুলোর শুধু উল্লেখ করা হলো, এ প্রবন্ধের কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই। এখানে পড়া কোনো তাফসীরই সহীহ বলে মান জানিয়ে কোনো হাদীস এ আয়াতের সঙ্গে জোড়েনি। আয়াতটি মুখস্থ করতে আর শিশুকে শেখাতে এর নিজের কথাগুলোই যথেষ্ট কারণ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Saying Both Orders Aloud",
+          "bn": "দুই হুকুম একসঙ্গে মুখে"
+        },
+        "p": [
+          {
+            "en": "Praise and takbir also meet in narrations of a general kind. Al-Baghawi ends his comment with Samura ibn Jundub's (RA) narration of the four phrases dearest to Allah, which Muslim records (2137); the article on 40:65 gives its gist. Muslim (601) also has this from Ibn 'Umar (RA), which no commentary read here attaches to the verse:",
+            "bn": "প্রশংসা আর তাকবীর একসঙ্গে এসেছে কিছু সাধারণ বর্ণনাতেও। বাগাভী তাঁর আলোচনা শেষ করেন সামুরা ইবন জুনদুব (রাঃ)-এর বর্ণনা দিয়ে: আল্লাহর কাছে সবচেয়ে প্রিয় চারটি বাক্য। মুসলিম তা এনেছেন (২১৩৭), ৪০:৬৫ নিয়ে লেখাটিতে তার সারকথা আছে। মুসলিমে (৬০১) ইবন উমর (রাঃ) থেকে আরেকটি বর্ণনা আছে, এখানে পড়া কোনো তাফসীর যাকে এ আয়াতের সঙ্গে জোড়েনি:"
+          },
+          {
+            "en": "\"While we were praying with the Messenger of Allah ﷺ, a man among the people said: Allah is the greatest, truly great; praise be to Allah, abundantly; and glory be to Allah, morning and evening. The Messenger of Allah ﷺ said: Who was it that said such and such words? A man among the people said: I did, O Messenger of Allah. He said: I marvelled at them; the gates of heaven were opened for them. Ibn 'Umar said: I have not left them since I heard the Messenger of Allah ﷺ say that\" (our translation).",
+            "bn": "\"আমরা রাসূলুল্লাহ ﷺ-এর সঙ্গে নামাজ পড়ছিলাম। এমন সময় লোকদের মধ্য থেকে একজন বলল: আল্লাহ সবচেয়ে বড়, অনেক বড়; আল্লাহর জন্য অঢেল প্রশংসা; আর সকালে ও সন্ধ্যায় আল্লাহর পবিত্রতা ঘোষণা করি। রাসূলুল্লাহ ﷺ বললেন: এই এই কথা কে বলল? লোকদের একজন বলল: আমি, ইয়া রাসূলাল্লাহ। তিনি বললেন: কথাগুলোতে আমি বিস্মিত হয়েছি, এগুলোর জন্য আসমানের দরজা খুলে দেওয়া হয়েছে। ইবন উমর বলেন: রাসূলুল্লাহ ﷺ-কে এ কথা বলতে শোনার পর থেকে আমি এগুলো আর ছাড়িনি।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Said honestly, the three denials turn back on the speaker. It is I who want children to carry my name, partners to share my load, and protectors because I fear being brought low. There is no shame in that; al-Muyassar calls creatures the poor who need Him. The mistake would be to imagine Him needy as I am, or to treat as greatest whatever protects me. So say the verse, as it asks. Then, when the next worry comes, take it first to Him who has never needed anyone.",
+            "bn": "মন থেকে বললে তিনটি ‘না’ ফিরে আসে যে বলছে তার নিজের দিকে। নাম ধরে রাখতে সন্তান চাই আমি, বোঝা ভাগ করতে সঙ্গী চাই আমি, ছোট হওয়ার ভয়ে অভিভাবক খুঁজি আমি। এতে লজ্জা নেই, মুয়াসসার তো সৃষ্টিকে বলেছে অভাবী, তাঁরই মুখাপেক্ষী। ভুল হবে তাঁকেও আমার মতো অভাবী ভাবলে, কিংবা যা আমাকে আগলে রাখে তাকেই সবচেয়ে বড় ধরে নিলে। তাই আয়াতটি যেমন চায়, কথাগুলো মুখে বলুন। তারপর নতুন কোনো দুশ্চিন্তা এলে সবার আগে তা নিয়ে যান তাঁর কাছে, যাঁর কখনো কাউকে দরকার হয়নি।"
+          }
+        ]
+      }
+    ]
   }
 });
