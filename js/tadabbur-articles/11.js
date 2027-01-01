@@ -11127,6 +11127,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:102": {
+    "sections": [
+      {
+        "h": {
+          "en": "Thus: A Word That Gathers",
+          "bn": "'এমনই': যে শব্দে সব কাহিনি জড়ো"
+        },
+        "p": [
+          {
+            "en": "Surah Hud has told its stories of the towns. 11:100 called them news, and 11:101 said that Allah did not wrong their people. Our verse now draws the line under them: wa kadhalika akhdhu rabbika, and thus is the seizing of your Lord, when He seizes the towns while they are doing wrong; His seizing is painful, severe. In Arabic it is twelve words. No town is named in it and no prophet. What had been a row of separate endings becomes one sentence about how Allah acts.",
+            "bn": "জনপদগুলোর কাহিনি সূরা হুদ বলে ফেলেছে। ১১:১০০ আয়াত এগুলোকে বলেছে খবর, আর ১১:১০১ জানিয়েছে, আল্লাহ তাদের উপর জুলুম করেননি। এবার এ আয়াত তার নিচে দাগ টানে: ওয়া কাযালিকা আখযু রাব্বিক, আপনার রবের পাকড়াও এমনই, যখন তিনি জনপদগুলোকে পাকড়াও করেন আর তারা তখন জুলুমে লিপ্ত; তাঁর পাকড়াও যন্ত্রণাদায়ক, কঠিন। আরবিতে শব্দ বারোটি। এতে কোনো জনপদের নাম নেই, কোনো নবীর নামও নেই। এতক্ষণ যা ছিল আলাদা আলাদা পরিণতি, তা একটি বাক্যে হয়ে গেল আল্লাহর কাজের রীতি।"
+          },
+          {
+            "en": "The first word, kadhalika, thus, points back. At-Tabari unfolds the comparison: as I seized the people of these towns, whose news I have told you, for going against My command, denying My messengers and rejecting My signs, so is My seizing of towns and their people when I seize them with My punishment. Al-Qurtubi names some of those meant: the towns of Nuh (AS), of 'Ad and of Thamud. Al-Baghawi spends one word on it, hakadha, like this. None of the commentaries read here reports an occasion on which the verse was revealed.",
+            "bn": "প্রথম শব্দ কাযালিকা, এমনই, পেছনের দিকে ইশারা করে। তুলনাটা তাবারী খুলে বলেন: যে জনপদগুলোর খবর আপনাকে শোনালাম, তাদের বাসিন্দারা আমার হুকুমের বিরুদ্ধে গিয়েছিল, আমার রাসূলদের মিথ্যাবাদী বলেছিল, আমার নিদর্শন অস্বীকার করেছিল। তাদের যেভাবে পাকড়াও করেছি, অন্য জনপদ ও তার বাসিন্দাদের যখন শাস্তি দিয়ে ধরি, সেই পাকড়াও-ও তেমনই। কুরতুবী কয়েকটির নাম নেন: নূহ (আঃ), আদ আর সামূদের জনপদ। বাগাভী একটি শব্দেই সারেন, হাকাযা, এভাবেই। এখানে পড়া কোনো তাফসীর আয়াতটির শানে নুযূল জানায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seizing, Said Three Times",
+          "bn": "বারো শব্দে তিনবার পাকড়াও"
+        },
+        "p": [
+          {
+            "en": "Three of the twelve words come from one root, hamza-kh-dh, to take or seize: akhdhu, the seizing; akhadha, He seizes; akhdhahu, His seizing. The act is named, then shown happening, then named again so that it can be described. And each time it belongs to Him. Searched across the Qur'an's text, the phrase the seizing of your Lord is found only here. Its nearest companion is 85:12, where another noun takes the same place: the assault of your Lord is severe.",
+            "bn": "বারোটি শব্দের তিনটিই এসেছে এক ধাতু থেকে, হামযা-খ-য, অর্থাৎ নেওয়া বা পাকড়াও করা: আখযু, পাকড়াও; আখাযা, তিনি পাকড়াও করেন; আখযাহূ, তাঁর পাকড়াও। প্রথমে কাজটির নাম, তারপর কাজটি ঘটছে, তারপর আবার নাম, যাতে বলা যায় তা কেমন। আর তিনবারই কাজটি তাঁর। পুরো কুরআনে খুঁজলে 'আপনার রবের পাকড়াও' কথাটি পাওয়া যায় শুধু এখানেই। সবচেয়ে কাছের সঙ্গী ৮৫:১২ আয়াত, সেখানে একই জায়গায় বসেছে অন্য এক শব্দ, বাতশ, প্রবল আঘাতে ধরা: আপনার রবের বাতশ বড় কঠিন।"
+          },
+          {
+            "en": "The root has been at work all through this surah, and the thread drawn here is this article's own. Hud (AS) says at 11:56 that there is no creature but his Lord holds it by its forelock. Salih (AS) warns at 11:64 that a near punishment will seize whoever harms the she-camel. At 11:67 and again at 11:94 it is the cry that seized those who had wronged. In those two verses the cry does the seizing. Here the instrument drops out of sight, and the sentence names only Him whose seizing it was.",
+            "bn": "ধাতুটি গোটা সূরা জুড়েই কাজ করছে, আর এই সুতোটা এ লেখার নিজের টানা। ১১:৫৬ আয়াতে হূদ (আঃ) বলেন, এমন কোনো প্রাণী নেই যার কপালের চুল তাঁর রবের মুঠোয় নয়। ১১:৬৪ আয়াতে সালিহ (আঃ) সাবধান করেন, উটনীর ক্ষতি করলে নিকটবর্তী এক শাস্তি পাকড়াও করবে। ১১:৬৭ আর ১১:৯৪ আয়াতে জালিমদের পাকড়াও করেছে এক বিকট আওয়াজ। ওই দুই জায়গায় পাকড়াওয়ের কাজটা আওয়াজের। এখানে মাধ্যমটা চোখের আড়ালে চলে যায়। বাক্যে থাকেন শুধু তিনি, পাকড়াও আসলে যাঁর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whenever, Not Only Back Then",
+          "bn": "যখনই, শুধু তখনই নয়"
+        },
+        "p": [
+          {
+            "en": "Is this a report about the past or a rule? Al-Qurtubi answers from the grammar. Akhdh here is a verbal noun, he says, and the sense is: thus is your Lord's seizing of whomever He wills to destroy, whenever He seizes him. He adds that idh is for what has passed and idha for what is to come, and the verse has idha. So the sentence does not shut behind Nuh's people, 'Ad and Thamud. In al-Qurtubi's words, as He seized those towns, He seizes all the towns that do wrong.",
+            "bn": "এ কি অতীতের খবর, নাকি একটা নিয়ম? কুরতুবী জবাব দেন ব্যাকরণ থেকে। তিনি বলেন, আখয এখানে ক্রিয়ামূল, আর অর্থ দাঁড়ায়: আপনার রব যাকে ধ্বংস করতে চান, যখনই তাকে পাকড়াও করেন, তাঁর পাকড়াও এমনই। তিনি যোগ করেন, 'ইয' বসে যা পেরিয়ে গেছে তার জন্য, আর 'ইযা' যা সামনে আসবে তার জন্য। আয়াতে আছে 'ইযা'। তাই নূহের কওম, আদ আর সামূদকে পেছনে রেখে বাক্যটি বন্ধ হয়ে যায় না। কুরতুবীর কথায়, ওই জনপদগুলোকে তিনি যেমন পাকড়াও করেছেন, তেমনি পাকড়াও করেন জুলুমে লিপ্ত সব জনপদকে।"
+          },
+          {
+            "en": "Ibn Kathir reaches the same place without grammar. As We destroyed those generations that did wrong and denied Our messengers, he writes, so We do with their counterparts, those who resemble them and those who are like them. He uses three words for likeness, one after another. Al-Muyassar speaks of others from among the people of the towns, whom Allah seizes if they wrong themselves. None of them turns the rule into a list. They say what kind of people it concerns, and they name nobody in their own day.",
+            "bn": "ইবন কাসীর ব্যাকরণ ছাড়াই একই জায়গায় পৌঁছান। তিনি লেখেন, যে প্রজন্মগুলো জুলুম করেছে আর আমার রাসূলদের মিথ্যাবাদী বলেছে, তাদের যেমন ধ্বংস করেছি, তাদের সমকক্ষ, তাদের সদৃশ আর তাদের মতো যারা, তাদের সঙ্গেও তেমনই করি। মিল বোঝাতে তিনি পরপর তিনটি শব্দ বসান। মুয়াসসার বলে জনপদের অন্য বাসিন্দাদের কথা, নিজেদের উপর জুলুম করলে আল্লাহ যাদের পাকড়াও করেন। নিয়মটাকে তাঁরা কেউ নামের তালিকা বানান না। কেমন মানুষের কথা হচ্ছে, সেটুকু বলেন। নিজেদের যুগের কারও নাম তাঁরা নেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Wrong Still Ran",
+          "bn": "জুলুম যখন চলছেই"
+        },
+        "p": [
+          {
+            "en": "Wa hiya zalimah, while it is doing wrong. The Arabic says it of the towns, and a town cannot sin. Al-Qurtubi explains: its people are wrongdoers, and the word people has been left out, as in 12:82, ask the town. At-Tabari writes the missing word into his paraphrase, the towns and their people. The wrong belongs to the ones who lived there, not to the ground or the walls. A reader may add that no soil stores up guilt for those who come to live on it later.",
+            "bn": "ওয়া হিয়া যালিমাহ, যখন তা জুলুমে লিপ্ত। আরবিতে কথাটা বলা হয়েছে জনপদ সম্পর্কে, অথচ জনপদ তো গুনাহ করতে পারে না। কুরতুবী বুঝিয়ে দেন: জালিম তার বাসিন্দারা, 'বাসিন্দা' শব্দটি উহ্য আছে, যেমন ১২:৮২ আয়াতে, জনপদকে জিজ্ঞেস করুন। তাবারী উহ্য শব্দটি নিজের ব্যাখ্যায় লিখেই দেন: জনপদ ও তার বাসিন্দারা। জুলুম তাদের, যারা সেখানে থাকত। মাটির নয়, দেয়ালেরও নয়। পাঠক এর সঙ্গে যোগ করতে পারেন: পরে যারা সেখানে এসে ঘর বাঁধে, মাটি তাদের জন্য কোনো দোষ জমিয়ে রাখে না।"
+          },
+          {
+            "en": "What was the wrong? At-Tabari says they were wrongdoers to themselves, by disbelieving in Allah, by giving Him partners and by denying His messengers. Al-Muyassar keeps the same frame, wronging themselves, and lists disbelief, disobedience and the denial of His messengers. Al-Qurtubi, glossing the verse's last words, speaks of Allah's penalty for the people of shirk. Their words are about refusing Allah and His messengers, not about the slip of someone who believes and is sorry. And the refusal was still going on when the seizing came. At-Tabari will all the same turn the verse towards believers, as a warning.",
+            "bn": "জুলুমটা কী ছিল? তাবারী বলেন, তারা নিজেদের উপরই জুলুম করছিল: আল্লাহকে অস্বীকার করে, তাঁর সঙ্গে শরিক করে, তাঁর রাসূলদের মিথ্যাবাদী বলে। মুয়াসসারও একই ছাঁচে বলে, নিজেদের উপর জুলুম, আর গোনে কুফর, নাফরমানি ও রাসূলদের মিথ্যাবাদী বলা। কুরতুবী আয়াতের শেষ কথাগুলোর ব্যাখ্যায় বলেন, এ হলো শিরককারীদের জন্য আল্লাহর শাস্তি। তাঁদের কথা আল্লাহ ও তাঁর রাসূলদের অস্বীকার করা নিয়ে। ঈমানদার কারও পা পিছলে যাওয়া আর তারপর লজ্জিত হওয়া নিয়ে নয়। আর পাকড়াও আসার সময়ও সেই অস্বীকার চলছিল। তবু তাবারী সামনে গিয়ে আয়াতটিকে ঈমানদারদের দিকেও ফেরাবেন, সতর্কবাণী হিসেবে।"
+          },
+          {
+            "en": "The same phrase, wa hiya zalimah, stands in two other verses, 22:45 and 22:48. In the first, towns are destroyed while doing wrong; in the second, a town is given time while doing wrong, and then seized. Later in our own surah comes the other side: your Lord would not destroy the towns unjustly while their people were putting things right (11:117). Read together, as this article reads them, the verses set two whiles against each other, while doing wrong and while putting right. The reflection on 28:59 follows the justice in this further.",
+            "bn": "ওয়া হিয়া যালিমাহ, এই একই কথা আছে আরও দুটি আয়াতে, ২২:৪৫ আর ২২:৪৮। প্রথমটিতে জনপদ ধ্বংস হয় জুলুমরত অবস্থায়। দ্বিতীয়টিতে জুলুমরত জনপদকে আগে সময় দেওয়া হয়, তারপর পাকড়াও। আর এই সূরারই সামনে আছে উল্টো পিঠ: আপনার রব এমন নন যে অন্যায়ভাবে জনপদ ধ্বংস করবেন, যখন তার বাসিন্দারা সংশোধনে লেগে আছে (১১:১১৭)। এ লেখা আয়াতগুলো পাশাপাশি রেখে পড়ে। তাতে দুটি অবস্থা মুখোমুখি দাঁড়ায়: জুলুম করতে থাকা, আর শুধরে নিতে থাকা। এর ভেতরের ইনসাফের কথা আরও আছে ২৮:৫৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Painful First, Then Severe",
+          "bn": "আগে যন্ত্রণা, তারপর কঠোরতা"
+        },
+        "p": [
+          {
+            "en": "Inna akhdhahu alimun shadid: His seizing is painful, severe. At-Tabari glosses alim as causing pain, and then attaches the second word to the first: severe in the pain it causes. Al-Qurtubi keeps two separate qualities, painful and harsh, and al-Muyassar says painful, hurting, severe. Both words are common in the Qur'an, yet set side by side like this, alim shadid, they are found only here. Elsewhere it is the seizing of the Mighty, the Able (54:42), or a surpassing grip (69:10), or a heavy grip (73:16).",
+            "bn": "ইন্না আখযাহূ আলীমুন শাদীদ: তাঁর পাকড়াও যন্ত্রণাদায়ক, কঠিন। তাবারী আলীমের অর্থ করেন যা ব্যথা দেয়, তারপর দ্বিতীয় শব্দটিকে জুড়ে দেন প্রথমটির সঙ্গে: ব্যথা দেওয়ায় কঠিন। কুরতুবী দুটিকে আলাদা গুণ হিসেবেই রাখেন, যন্ত্রণাদায়ক আর কঠোর। মুয়াসসার বলে যন্ত্রণাদায়ক, ব্যথাভরা, কঠিন। শব্দ দুটি কুরআনে বহুবার এসেছে, কিন্তু এভাবে পাশাপাশি, আলীমুন শাদীদ, শুধু এখানেই। অন্য জায়গায় সে পাকড়াও পরাক্রান্ত ক্ষমতাবানের (৫৪:৪২), কোথাও সীমা ছাড়ানো (৬৯:১০), কোথাও ভারী (৭৩:১৬)।"
+          },
+          {
+            "en": "As-Sa'di has only one line here. He says Allah shatters them with the punishment and wipes them out, and what they used to call on besides Allah is of no use to them. His second half reaches back to 11:101, where the gods of the towns kept nothing away. So on his reading the severity is also a matter of being alone with it: the grip closes, and nothing they had leaned on can loosen it. The verse says this without describing any scene, and this page adds none.",
+            "bn": "সা'দীর কথা এখানে মাত্র একটি লাইন। তিনি বলেন, আল্লাহ শাস্তি দিয়ে তাদের চুরমার করেন, নিশ্চিহ্ন করেন, আর আল্লাহকে বাদ দিয়ে যাদের তারা ডাকত, তারা কোনো কাজে আসে না। কথাটির শেষ অংশ ফিরে যায় ১১:১০১ আয়াতে, যেখানে জনপদের উপাস্যরা কিছুই ঠেকাতে পারেনি। তাঁর পড়ায় কঠোরতার আরেকটা দিক তাই নিঃসঙ্গতা: মুঠি বন্ধ হয়ে আসে, আর যা কিছুর উপর ভর দেওয়া ছিল, তার কোনোটাই সে মুঠি আলগা করতে পারে না। আয়াত কোনো দৃশ্য না এঁকেই কথাটা বলে, এ পাতাও কোনো দৃশ্য যোগ করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Prophet ﷺ Recited It",
+          "bn": "নবী ﷺ যখন আয়াতটি পড়লেন"
+        },
+        "p": [
+          {
+            "en": "This verse comes with a sound hadith in which the Prophet ﷺ himself recites it. Ibn Kathir, al-Qurtubi, al-Baghawi and at-Tabari all bring it here, from Abu Musa al-Ash'ari (RA). It is in Sahih al-Bukhari (4686) and Sahih Muslim (2583). In brief, he said that a wrongdoer is allowed time, and that when Allah does seize him there is no getting loose; then he recited our verse. The full wording is in the reflection on 11:20. Neither collector adds a grading beyond including it in his Sahih.",
+            "bn": "এ আয়াতের সঙ্গে আছে একটি সহীহ হাদীস, যেখানে নবী ﷺ নিজে আয়াতটি তিলাওয়াত করছেন। ইবন কাসীর, কুরতুবী, বাগাভী ও তাবারী সবাই এখানে হাদীসটি আনেন, আবু মূসা আশআরী (রাঃ) থেকে। এটি আছে সহীহ বুখারীতে (৪৬৮৬) আর সহীহ মুসলিমে (২৫৮৩)। সংক্ষেপে, তিনি বলেছেন, জালিম সময় পায়, কিন্তু আল্লাহ যখন তাকে ধরেন, তখন আর ছাড়া পাওয়ার উপায় থাকে না। এরপর তিনি এ আয়াত পড়েন। পুরো কথাটি আছে ১১:২০ আয়াতের আলোচনায়। নিজের সহীহ গ্রন্থে রাখার বাইরে দুই সংকলকের কেউ আলাদা মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "Two things stand out when the hadith is laid beside the verse, and both are this article's own observations. The verse speaks of towns, and the hadith speaks of az-zalim, the wrongdoer, one person. So its warning is not only for peoples and cities; it comes down to a single man with a single wrong. And the hadith says aloud what the verse leaves unsaid, that there was time first. At-Tabari's version even pauses over the verb: yumli, or perhaps he said yumhil. Both speak of granting time. The reflection on 22:48 gathers the glosses on the first.",
+            "bn": "হাদীসটিকে আয়াতের পাশে রাখলে দুটি জিনিস চোখে পড়ে, আর দুটিই এ লেখার নিজের পর্যবেক্ষণ। আয়াতে কথা জনপদ নিয়ে, হাদীসে আয-যালিম, জালিম, একজন মানুষ। সতর্কবাণীটা তাই শুধু জাতি আর শহরের জন্য নয়, তা নেমে আসে একটি জুলুম হাতে একজন মানুষ পর্যন্ত। আর আয়াত যা মুখে বলেনি, হাদীস তা বলে দেয়: আগে সময় দেওয়া হয়েছিল। তাবারীর বর্ণনায় ক্রিয়াটি নিয়ে একটু দ্বিধাও আছে: ইউমলী, কিংবা হয়তো বলেছেন ইউমহিলু। দুটিই সময় দেওয়ার কথা। প্রথমটির ব্যাখ্যাগুলো জড়ো করা আছে ২২:৪৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Caution to This Ummah",
+          "bn": "এই উম্মতকেই সাবধান করা"
+        },
+        "p": [
+          {
+            "en": "Whom is the verse warning? The towns in it are past all warning. At-Tabari says it is a caution from Allah to this Ummah, that they should not walk, in disobeying Him, the road of the wicked nations before them, so that what came down on those nations comes down on them. He then carries a saying of Ibn Zayd: Allah warned this Ummah of His assault by this verse, and Ibn Zayd recites it to the end. The first people asked to be afraid are the ones who believe the verse.",
+            "bn": "আয়াতটি সাবধান করছে কাকে? যে জনপদগুলোর কথা এতে আছে, তারা তো সাবধান হওয়ার সময় পেরিয়ে গেছে। তাবারী বলেন, এ হলো আল্লাহর পক্ষ থেকে এই উম্মতকে সাবধান করা: তাঁর নাফরমানিতে তারা যেন আগের পাপাচারী জাতিগুলোর পথে না হাঁটে, তাহলে ওদের উপর যা নেমেছিল এদের উপরও তা নামবে। এরপর তিনি ইবন যায়দের একটি কথা আনেন: এ আয়াত দিয়ে আল্লাহ এই উম্মতকে তাঁর প্রবল পাকড়াও সম্পর্কে সাবধান করেছেন। ইবন যায়দ আয়াতটি শেষ পর্যন্ত পড়েন। ভয় পেতে সবার আগে তাদেরই বলা হচ্ছে, যারা আয়াতটিতে ঈমান রাখে।"
+          },
+          {
+            "en": "A small turn in at-Tabari's wording fits this, though he does not comment on it. The verse says rabbika, your Lord, to one listener. When he explains the last clause, he writes rabbikum, the Lord of you all. He had already opened his paraphrase with O people. The address to one has become an address to everyone within hearing. 11:103 will narrow it again and say who takes a sign from all this: whoever fears the punishment of the Hereafter. The reflection there takes that up.",
+            "bn": "তাবারীর শব্দে ছোট একটা মোড় এর সঙ্গে মিলে যায়, যদিও তিনি নিজে তা নিয়ে কিছু বলেননি। আয়াতে আছে রাব্বিকা, আপনার রব, কথাটা একজন শ্রোতাকে। শেষ অংশ বোঝাতে গিয়ে তিনি লেখেন রাব্বিকুম, তোমাদের সবার রব। ব্যাখ্যার শুরুতেই তিনি ডেকেছিলেন, হে মানুষ। একজনকে বলা কথা হয়ে গেল শুনতে পাওয়া সবার জন্য। ১১:১০৩ আয়াত পরিধিটা আবার ছোট করবে। এসব থেকে নিদর্শন নেয় কে, তা বলবে: যে আখিরাতের শাস্তিকে ভয় করে। সে কথা আছে ওই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rule, Not a Headline",
+          "bn": "নিয়ম, খবরের শিরোনাম নয়"
+        },
+        "p": [
+          {
+            "en": "Because the verse is worded as a rule, it is easy to misuse. Someone hears of an earthquake, a flood, an epidemic or a war, and says: thus is the seizing of your Lord. The verse gives nobody that sentence to pronounce. It tells us how Allah seizes towns that do wrong. It does not tell us that a given disaster is such a seizing. About the towns in this surah we know, because He told us. About any disaster in our own time He has told us nothing of the kind, and to claim it is to speak for Him without knowledge.",
+            "bn": "আয়াতটি নিয়মের ভাষায় বলা, তাই এর অপব্যবহারও সহজ। কেউ ভূমিকম্প, বন্যা, মহামারি বা যুদ্ধের খবর শুনে বলে বসে: আপনার রবের পাকড়াও এমনই। এ রায় শোনানোর অধিকার আয়াত কাউকে দেয়নি। জুলুমে লিপ্ত জনপদকে আল্লাহ কীভাবে পাকড়াও করেন, আয়াত তা জানায়। অমুক দুর্যোগটাই সেই পাকড়াও, এ কথা জানায় না। এই সূরার জনপদগুলোর কথা আমরা জানি, কারণ তিনি জানিয়েছেন। আমাদের সময়ের কোনো দুর্যোগ নিয়ে তিনি এমন কিছু জানাননি। তা দাবি করা মানে না জেনে তাঁর নামে কথা বলা।"
+          },
+          {
+            "en": "So it must be said plainly. The verse describes the towns whose stories the surah has told, and how Allah deals with those who wrong as they did. It licenses nothing against any living person or community: no blame, no gloating and no harm. The seizing is His act and is never handed to a human being. People who have lost homes and children are owed shelter, food, prayer and silence about causes we do not know. In the reflection on 11:94, al-Qurtubi passes on a distinction that helps here, between a punishment a prophet had threatened and a general affliction.",
+            "bn": "তাই কথাটা সোজাসুজি বলা দরকার। সূরা যে জনপদগুলোর কাহিনি বলেছে, আয়াতটি তাদের কথা বলে, আর বলে তাদের মতো যারা জুলুম করে, আল্লাহ তাদের সঙ্গে কী করেন। জীবিত কোনো মানুষ বা সমাজের বিরুদ্ধে এতে কোনো অনুমতি নেই: দোষ চাপানোর নয়, খুশি হওয়ার নয়, ক্ষতি করারও নয়। পাকড়াও তাঁর কাজ, কোনো মানুষের হাতে তা তুলে দেওয়া হয়নি। যারা ঘর আর সন্তান হারিয়েছে, তাদের পাওনা আশ্রয়, খাবার, দোয়া, আর যে কারণ আমরা জানি না তা নিয়ে চুপ থাকা। ১১:৯৪ আয়াতের আলোচনায় কুরতুবীর পৌঁছে দেওয়া একটা পার্থক্য এখানে কাজে লাগে: নবীর সতর্ক করা শাস্তি এক জিনিস, সবার উপর আসা সাধারণ বিপদ আরেক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Putting It Down in Time",
+          "bn": "সময় থাকতে হাত গুটানো"
+        },
+        "p": [
+          {
+            "en": "What can a reader do with a verse like this? Work on the while. A wrong that is over and repented of is one thing; a wrong still running is another. A wage held back for another month, a brother's share kept because he has stopped asking, a lie that has to be fed each week to stay alive: each of these is a present tense. Nothing may have happened yet, and the hadith explains why that proves so little. Time is what a wrongdoer is given. It can be used to give things back.",
+            "bn": "এমন আয়াত নিয়ে পাঠক কী করতে পারেন? কাজ শুরু হোক ওই 'চলছে' জায়গাটায়। যে জুলুম থেমে গেছে, যার তওবা হয়েছে, তা একটা ব্যাপার। যে জুলুম এখনো চলছে, তা আরেকটা। আরও এক মাস আটকে রাখা মজুরি, চাওয়া ছেড়ে দিয়েছে বলে রেখে দেওয়া ভাইয়ের ভাগ, বাঁচিয়ে রাখতে প্রতি সপ্তাহে নতুন মিথ্যা জোগাতে হয় এমন এক মিথ্যা: এর প্রতিটিই এখনকার ঘটনা। হয়তো এখনো কিছুই হয়নি। তাতে যে কত কম প্রমাণ হয়, হাদীসটিই তা বুঝিয়ে দেয়। সময় তো জালিমকেই দেওয়া হয়। সেই সময়টা পাওনা ফিরিয়ে দিতে কাজে লাগানো যায়।"
+          },
+          {
+            "en": "A prayer in our own words, not a transmitted du'a: O Allah, do not let Your seizing find us in the middle of a wrong. Show us what we are still doing that we have stopped noticing, give us the courage to return what is not ours, and make the time You have given us a way back to You. Then two questions. If everything stopped tonight, which wrong would be found still running? And who would be the first to gain if I ended it tomorrow morning?",
+            "bn": "নিজেদের ভাষায় একটি দোয়া, হাদীসে বর্ণিত দোয়া নয়: হে আল্লাহ, আপনার পাকড়াও যেন আমাদের কোনো জুলুমের মাঝখানে না পায়। যা করে চলেছি অথচ আর খেয়ালও করি না, তা আমাদের দেখিয়ে দিন। যা আমাদের নয়, তা ফিরিয়ে দেওয়ার সাহস দিন। যে সময় দিয়েছেন, তাকে আপনার কাছে ফেরার পথ বানিয়ে দিন। এরপর দুটি প্রশ্ন। আজ রাতেই সব থেমে গেলে আমার কোন জুলুমটা তখনো চলতে দেখা যাবে? আর কাল সকালে সেটা বন্ধ করলে সবার আগে স্বস্তি পাবে কে?"
+          }
+        ]
+      }
+    ]
+  },
   "11:103": {
     "sections": [
       {

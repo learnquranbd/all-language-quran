@@ -78161,6 +78161,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count a meal and a safe night as gifts from Allah, thank Him by worshipping Him alone, and help someone near you to have both.",
     "lessonBn": "এক বেলার খাবার আর একটি নিরাপদ রাতকে আল্লাহর দান বলে জানুন। শুধু তাঁরই ইবাদত করে শোকর আদায় করুন, আর কাছের কেউ যেন দুটোই পায়, সে চেষ্টা করুন।"
+  },
+  "11:102": {
+    "reflectionEn": "The stories of the towns are over, and one sentence gathers them up: thus is the seizing of your Lord, when He seizes the towns while they are doing wrong. The word I keep returning to is while. The wrong had not ended, and nobody had put it down, when the grip came. I like to think of my own wrongs as things I will deal with later, as if later belonged to me. This verse does not tell me which of today's griefs is a punishment, and I have no right to guess. It tells me something closer to home. A quiet year is not a pardon. What am I in the middle of right now that I would not want to be found doing?",
+    "reflectionBn": "জনপদগুলোর কাহিনি শেষ। এবার একটি বাক্য সবগুলোকে গুটিয়ে আনে: আপনার রবের পাকড়াও এমনই, যখন তিনি জনপদগুলোকে পাকড়াও করেন আর তারা তখন জুলুমে লিপ্ত। আমি বারবার ফিরে আসি ওই 'তখন'-এর কাছে। পাকড়াও যখন এল, জুলুম তখনো থামেনি, কেউ তা ছেড়ে দেয়নি। নিজের অন্যায়গুলো নিয়ে আমি ভাবি, পরে দেখা যাবে, যেন সেই 'পরে' আমার হাতে। আজকের কোন কষ্টটা শাস্তি, এ আয়াত তা আমাকে বলে না, অনুমান করার হকও আমার নেই। সে বলে আরও কাছের কথা। একটা বছর নির্ঝঞ্ঝাট কাটা মানে মাফ পেয়ে যাওয়া নয়। এই মুহূর্তে আমি কিসের মাঝখানে আছি, যে অবস্থায় ধরা পড়তে চাই না?",
+    "pointsEn": [
+      "Which wrong in my life is still going on today, rather than finished and repented of?",
+      "Have I been reading a quiet stretch as proof that what I did was acceptable?",
+      "Who is waiting for something I took, a wage, a share or an apology, and what stops me from returning it this week?",
+      "When others are struck by a disaster, do I reach for help and prayer, or for an explanation I was never given?",
+      "If I heard this warning as addressed to me and not to someone I dislike, what would I change first?"
+    ],
+    "pointsBn": [
+      "আমার জীবনের কোন অন্যায়টা আজও চলছে, শেষ হয়নি, তওবাও করা হয়নি?",
+      "কিছুদিন শান্তিতে কেটেছে বলে কি ধরে নিয়েছি, যা করেছি তা ঠিকই ছিল?",
+      "কারও মজুরি, কারও ভাগ বা কারও কাছে মাফ চাওয়া, আমার কাছে কার কী পাওনা পড়ে আছে? এ সপ্তাহেই তা ফিরিয়ে দিতে বাধা কোথায়?",
+      "অন্যের উপর দুর্যোগ এলে আমি কি সাহায্য আর দোয়ার হাত বাড়াই, নাকি এমন ব্যাখ্যা দিতে বসি যা আমাকে জানানোই হয়নি?",
+      "এই সতর্কবাণী আমার অপছন্দের কারও জন্য নয়, আমারই জন্য, এভাবে শুনলে আমি সবার আগে কী বদলাতাম?"
+    ],
+    "lessonEn": "Stop a wrong while you still have time, and give back what you owe. Take this warning for yourself, and never call another people's disaster their punishment.",
+    "lessonBn": "সময় থাকতেই অন্যায় থামান, যার যা পাওনা ফিরিয়ে দিন। সতর্কবাণীটি নিজের জন্য নিন, অন্যের দুর্যোগকে কখনো তাদের শাস্তি বলে দেবেন না।"
   }
 };
 
