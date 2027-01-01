@@ -78681,6 +78681,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Fear your Lord by doing what He made obligatory and leaving what He forbade, and rest your hope on His promise, because He never fails in it.",
     "lessonBn": "আল্লাহ যা ফরজ করেছেন তা পালন করে আর যা নিষেধ করেছেন তা ছেড়ে দিয়ে রবকে ভয় করুন, আর আশা রাখুন তাঁর ওয়াদার উপর, কারণ তিনি কখনো তার খেলাফ করেন না।"
+  },
+  "16:71": {
+    "reflectionEn": "Allah has given some of us more than others. The verse says so plainly, and then asks those who have more to look at their own behaviour. They would never hand over what they own until the people beneath them stood level with them. Yet they took beings that Allah made, and that Allah owns, and placed them level with Him. What they refused for themselves, they offered for Him. Then comes the question: is it Allah's favour they deny? I may never bow to an idol, but I can still speak of my salary, my skill or my family name as if the giving began there. Everything I hold was handed to me first. The question reaches me too.",
+    "reflectionBn": "আল্লাহ আমাদের কাউকে বেশি দিয়েছেন, কাউকে কম। আয়াতটি সোজাসুজি তা বলে, তারপর যাদের বেশি আছে তাদের নিজেদের আচরণের দিকেই তাকাতে বলে। নিজের সম্পদ এমনভাবে তারা কখনো ছেড়ে দেবে না, যাতে অধীনস্থরা তাদের সমান হয়ে যায়। অথচ যাদের আল্লাহ বানিয়েছেন, যাদের মালিক আল্লাহ, তাদেরই তারা আল্লাহর সমান করে বসাল। নিজের জন্য যা মানতে পারেনি, তা-ই মেনে নিল তাঁর বেলায়। এরপর আসে প্রশ্ন: তবে কি তারা আল্লাহর নিয়ামতই অস্বীকার করছে? আমি হয়তো কোনোদিন মূর্তির সামনে মাথা নোয়াব না। তবু নিজের বেতন, দক্ষতা বা বংশের কথা এমনভাবে বলতে পারি, যেন দেওয়াটা সেখান থেকেই শুরু। আমার হাতে যা আছে, সবই আগে আমাকে দেওয়া হয়েছে। প্রশ্নটা তাই আমার কাছেও আসে।",
+    "pointsEn": [
+      "When I explain how I came to have what I have, where does my story begin, and is Allah in it?",
+      "Is there something I would never accept for myself but quietly accept when it concerns Allah, such as leftover time or divided loyalty?",
+      "Who works for me, serves me or depends on me, and do they eat, dress and rest in a way I would call fair?",
+      "When I see someone with more than I have, do I question the One who gave it, or ask what I owe from my own share?",
+      "Which favour did I use today without once naming its Giver?"
+    ],
+    "pointsBn": [
+      "আমার যা আছে তা কীভাবে পেলাম, এ গল্প বলতে গেলে আমি কোথা থেকে শুরু করি? সে গল্পে আল্লাহ আছেন তো?",
+      "এমন কিছু কি আছে যা নিজের জন্য কখনো মানতাম না, অথচ আল্লাহর বেলায় চুপচাপ মেনে নিই? যেমন বেঁচে যাওয়া সময়টুকু, কিংবা ভাগ হয়ে যাওয়া মন?",
+      "কে আমার কাজ করে, আমার সেবা করে বা আমার উপর নির্ভর করে? তাদের খাওয়া, পরা আর বিশ্রামকে কি আমি ন্যায্য বলতে পারি?",
+      "কারও হাতে আমার চেয়ে বেশি দেখলে আমি কি দাতাকে প্রশ্ন করি, নাকি ভাবি আমার নিজের ভাগ থেকে কার কী পাওনা?",
+      "আজ কোন নিয়ামতটা ব্যবহার করলাম, অথচ যিনি দিয়েছেন তাঁর নাম একবারও নিলাম না?"
+    ],
+    "lessonEn": "Whatever you have more of was given to you. Thank Allah alone for it, set no one level with Him, and be fair and kind to those who depend on you.",
+    "lessonBn": "আপনার যা কিছু বেশি আছে, তা আপনাকে দেওয়া হয়েছে। এর জন্য কেবল আল্লাহর শোকর করুন, কাউকে তাঁর সমান করবেন না, আর যারা আপনার উপর নির্ভর করে তাদের সঙ্গে ন্যায় ও দয়ার আচরণ করুন।"
   }
 };
 

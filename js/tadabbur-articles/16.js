@@ -7367,6 +7367,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:71": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Lifespans to Livelihoods",
+          "bn": "আয়ুর পর এবার রিযিকের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu faddala ba'dakum 'ala ba'din fi-r-rizq: and Allah has favoured some of you over others in provision. The verse before it, 16:70, spoke of lives that run to different lengths. This one speaks of livelihoods that come in different sizes. At-Tabari hears an address to everyone, O people, and explains the provision as what Allah gave them in this world. Al-Baghawi describes the difference with four short verbs: He spread it wide for one, narrowed it for another, made it little and made it much.",
+            "bn": "ওয়াল্লাহু ফাদ্দালা বা'দাকুম আলা বা'দিন ফির রিযক: রিযিকে আল্লাহ তোমাদের কাউকে কারও উপর বাড়িয়ে দিয়েছেন। আগের আয়াত ১৬:৭০ বলেছিল আয়ুর কথা, যা সবার সমান নয়। এ আয়াত বলছে রিযিকের কথা, সেটাও সবার সমান নয়। তাবারীর কাছে ডাকটা সবার জন্য: হে মানুষ। আর রিযিক বলতে তিনি বোঝেন দুনিয়ায় আল্লাহ তাদের যা দিয়েছেন। বাগাভী পার্থক্যটা চারটি ছোট ক্রিয়ায় আঁকেন: একজনের জন্য ছড়িয়ে দিয়েছেন, আরেকজনের জন্য সংকীর্ণ করেছেন, কমিয়েছেন, বাড়িয়েছেন।"
+          },
+          {
+            "en": "Who stands on each side? Al-Qurtubi answers: He made among you the rich, the free and the slave. The Muyassar names two pairs, rich and poor, owner and owned. As-Sa'di starts a step earlier, with what nobody lacks. You all share, he says, in being created and in being provided for; only then does he come to the difference between you. On his reading those with more and those with less are alike before they are unlike. Both of them receive. Allah alone gives.",
+            "bn": "দুই পাশে কারা? কুরতুবীর জবাব: তিনি তোমাদের মধ্যে ধনী, স্বাধীন ও দাস বানিয়েছেন। মুয়াসসার দুটি জোড়ার নাম করে: ধনী ও গরিব, মালিক ও মালিকানাধীন। সা'দী শুরু করেন আরও এক ধাপ আগে, যেখানে কারও কমতি নেই। তিনি বলেন, তোমাদের সবাইকে সৃষ্টি করা হয়েছে, সবাইকে রিযিক দেওয়া হয়েছে, এতে তোমরা সবাই শরিক। পার্থক্যের কথা আসে তার পরে। তাঁর ব্যাখ্যায় যার বেশি আর যার কম, তারা আলাদা হওয়ার আগে একরকম। দুজনই গ্রহীতা। দাতা কেবল আল্লাহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Hands It Over",
+          "bn": "নিজের ভাগ কেউ ছাড়ে না"
+        },
+        "p": [
+          {
+            "en": "Fa-ma-lladhina fuddilu bi-raddi rizqihim 'ala ma malakat aymanuhum: those who were given more do not hand their provision over to those their right hands possess. At-Tabari explains the handing over as making their slaves partners in what Allah provided them. Al-Qurtubi keeps closer to the verb: the master does not pass to his slave anything of what he was given, to the point where owned and owner become level in wealth. The clause reports a habit that its hearers already knew from their own houses.",
+            "bn": "ফামাল্লাযীনা ফুদ্দিলূ বিরাদ্দী রিযকিহিম আলা মা মালাকাত আইমানুহুম: যাদের বেশি দেওয়া হয়েছে, তারা নিজেদের রিযিক তাদের মালিকানাধীনদের হাতে তুলে দেয় না। তাবারীর মতে তুলে দেওয়া মানে আল্লাহ তাদের যা দিয়েছেন, তাতে দাসদের শরিক করে নেওয়া। কুরতুবী ক্রিয়াটির আরও কাছে থাকেন: মনিব যা পেয়েছে তা থেকে দাসকে এমনভাবে দিয়ে দেয় না, যাতে সম্পদে মালিক আর মালিকানাধীন সমান হয়ে যায়। শ্রোতারা এ অভ্যাস নিজেদের ঘরেই দেখে আসছিল।"
+          },
+          {
+            "en": "Then three words: fa-hum fihi sawa', so that they are equal in it. Who are they? At-Tabari spells it out: until they themselves and their slaves come level in that. Al-Baghawi says the same. And in what? Here the commentators name different things. Al-Qurtubi and the Muyassar say wealth. At-Tabari says wealth and spouses, and his report from Ibn 'Abbas (RA) has the same pair: they would not make their slaves partners in their wealth and their women. Qatada, in another report, speaks of a man favoured in wealth and children who does not share his wealth or his wife with his slave.",
+            "bn": "এরপর তিনটি শব্দ: ফাহুম ফীহি সাওয়া, যাতে তারা এতে সমান হয়ে যায়। এই 'তারা' কারা? তাবারী খুলে বলেন: যতক্ষণ না তারা নিজেরা আর তাদের দাসেরা এতে বরাবর হয়। বাগাভীও তা-ই বলেন। কিন্তু সমান কিসে? এখানে তাফসীরকারেরা ভিন্ন ভিন্ন জিনিসের নাম করেন। কুরতুবী ও মুয়াসসার বলেন সম্পদে। তাবারী বলেন সম্পদে ও জীবনসঙ্গীতে। ইবন আব্বাস (রাঃ) থেকে তাঁর বর্ণনাতেও এই জোড়া: তারা তাদের সম্পদে ও স্ত্রীদের মধ্যে দাসদের শরিক করত না। কাতাদার এক বর্ণনায় আছে এমন মানুষের কথা, যাকে সম্পদ ও সন্তানে বাড়িয়ে দেওয়া হয়েছে, অথচ সে নিজের সম্পদে বা স্ত্রীতে দাসকে শরিক করে না।"
+          },
+          {
+            "en": "Why would households come into a verse about provision? The examples go to what a person guards most closely. Qatada asks his hearers directly: is there any one of you who has shared his wife and his bed with the one he owns? The question expects only one answer. As-Sa'di says the masters regard such levelling as something out of the question. He is describing how they see it. The argument needs only that, because it holds them to a line they drew for themselves.",
+            "bn": "রিযিকের আয়াতে ঘরসংসারের কথা কেন? উদাহরণগুলো হাত দেয় ঠিক সেখানে, যা মানুষ সবচেয়ে বেশি আগলে রাখে। কাতাদা শ্রোতাদের সরাসরি জিজ্ঞেস করেন: তোমাদের মধ্যে এমন কেউ আছে কি, যে নিজের স্ত্রী ও শয্যায় নিজের দাসকে শরিক করেছে? এ প্রশ্নের উত্তর একটাই। সা'দী বলেন, মনিবেরা এমন সমতাকে অসম্ভব ব্যাপার বলেই মনে করে। তিনি বলছেন তাদের চোখে বিষয়টা কেমন। যুক্তির জন্য এটুকুই যথেষ্ট। যে সীমা তারা নিজেরাই টেনেছে, যুক্তিটা তাদের ধরে সেখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Comparison Is For",
+          "bn": "তুলনাটা কীসের জন্য"
+        },
+        "p": [
+          {
+            "en": "Is this verse about money, then? The early voices at-Tabari gathers say it is a likeness. Qatada calls it a parable that Allah struck, and tells the listener: if you are not pleased with this for yourself, Allah has more right to be held above it. Mujahid says it is a likeness of the false gods set beside Allah. In at-Tabari's report from Ibn 'Abbas (RA), the sense is given in Allah's voice: they would not share their wealth with their slaves, so how do they make My slaves partners with Me in My authority?",
+            "bn": "তাহলে কি আয়াতটি টাকাপয়সা নিয়ে? তাবারী প্রথম যুগের যাদের কথা জড়ো করেছেন, তাঁরা বলেন এটি দৃষ্টান্ত। কাতাদার কথায় এ উপমা আল্লাহ নিজে দিয়েছেন। শ্রোতাকে তিনি বলেন, নিজের জন্য যদি এতে রাজি না হও, তবে আল্লাহ এ থেকে পবিত্র থাকার আরও বেশি হকদার। মুজাহিদ বলেন, এ হলো আল্লাহর পাশে বসানো মিথ্যা উপাস্যদের উপমা। ইবন আব্বাস (রাঃ) থেকে তাবারীর বর্ণনায় অর্থটা আসে আল্লাহর জবানিতে: তারা নিজেদের সম্পদে দাসদের শরিক করত না, তবে আমার কর্তৃত্বে আমার বান্দাদের কীভাবে আমার শরিক বানায়?"
+          },
+          {
+            "en": "The commentators after them read it the same way. Al-Baghawi says it fixes the argument upon the idolaters. As-Sa'di opens his note by counting the verse among the proofs of Allah's oneness and of the ugliness of setting partners beside Him. He presses on what those partners own: they are slaves who do not hold an atom's weight of dominion. Ma'arif al-Qur'an says the earlier verses gave the proof from nature, and here the same subject returns through an example taken from people's dealings with each other.",
+            "bn": "পরের তাফসীরকারেরাও একইভাবে পড়েন। বাগাভী বলেন, এতে মুশরিকদের উপর যুক্তি অকাট্য হয়ে যায়। সা'দী আলোচনা শুরুই করেন এ কথা বলে যে, আয়াতটি আল্লাহর একত্বের এবং শিরক কত কুৎসিত তার অন্যতম প্রমাণ। তিনি জোর দেন সেই শরিকদের মালিকানার উপর: তারা বান্দা, অণু পরিমাণ রাজত্বও তাদের হাতে নেই। মাআরিফুল কুরআন বলে, আগের আয়াতগুলো প্রমাণ দিয়েছিল প্রকৃতি থেকে। এখানে সেই একই বিষয় ফিরে আসে মানুষের পারস্পরিক লেনদেনের উদাহরণে।"
+          },
+          {
+            "en": "Ibn Kathir, al-Qurtubi and Ma'arif all set 30:28 beside this verse, where the same comparison is put as a question: have you partners in what We provided, from among those you own? The reflection on 30:28 follows that question closely, along with the idolaters' own words on pilgrimage, which Ibn Kathir recalls here too. 16:71 begins with Allah's giving, so that before the masters refuse to share, the listener has already been told whose gift they are holding.",
+            "bn": "ইবন কাসীর, কুরতুবী ও মাআরিফ তিনজনই এ আয়াতের পাশে ৩০:২৮ রাখেন। সেখানে একই তুলনা এসেছে প্রশ্ন হয়ে: আমি যা দিয়েছি, তাতে তোমাদের মালিকানাধীন কেউ কি তোমাদের শরিক? ৩০:২৮ আয়াতের আলোচনায় সে প্রশ্ন ধরে ধরে দেখা হয়েছে। হজ্জে মুশরিকদের নিজেদের মুখের যে কথা ইবন কাসীর এখানেও মনে করিয়ে দেন, সেটাও আছে সেখানে। ১৬:৭১ শুরু হয় আল্লাহর দান দিয়ে। মনিবেরা ভাগ দিতে রাজি না হওয়ার আগেই শ্রোতা জেনে যায়, তাদের হাতে আসলে কার দেওয়া জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom It First Addressed",
+          "bn": "প্রথমে কাদের বলা হয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Most of the commentators see idolaters here; al-Qurtubi says the likeness was struck for those who worship idols. At-Tabari adds another view under the words it was said: that it meant those Christians who said the Messiah is the son of Allah. He gives a report through Ibn Jurayj in which Ibn 'Abbas (RA) says the verse concerns 'Isa son of Maryam (AS), who is a servant of Allah. Al-Qurtubi also relates from Ibn 'Abbas that it came down about the Christians of Najran. Neither commentator grades these reports, and both give the idolaters first.",
+            "bn": "বেশির ভাগ তাফসীরকার এখানে মুশরিকদের কথা দেখেন। কুরতুবী বলেন, দৃষ্টান্তটি মূর্তিপূজারীদের জন্য। তাবারী 'বলা হয়েছে' কথাটি দিয়ে আরেকটি মত যোগ করেন: উদ্দেশ্য সেই খ্রিষ্টানরা, যারা মসীহকে আল্লাহর পুত্র বলেছিল। ইবন জুরাইজের সূত্রে তিনি একটি বর্ণনা আনেন, যেখানে ইবন আব্বাস (রাঃ) বলেন আয়াতটি মারইয়ামের পুত্র ঈসা (আঃ) প্রসঙ্গে, যিনি আল্লাহর একজন বান্দা। কুরতুবীও ইবন আব্বাস থেকে বর্ণনা করেন যে এটি নাজরানের খ্রিষ্টানদের ব্যাপারে নাযিল হয়। দুজনের কেউই এসব বর্ণনার মান বলেননি, আর দুজনই মুশরিকদের কথা আগে এনেছেন।"
+          },
+          {
+            "en": "On either account the reasoning stays the same: what is Allah's servant is not set level with Him. Al-Qurtubi counts angels and prophets among those whom people have worshipped, and calls them Allah's servants and His creation, which takes nothing from their honour. The fault lies with the claim made about them. The verse describes that claim and answers it with an argument. It licenses nothing against any living person or community, Christian or any other, and it hands the reader no list of people to accuse.",
+            "bn": "দুই বর্ণনার যেটিই ধরা হোক, যুক্তি একই থাকে: যে আল্লাহর বান্দা, তাকে আল্লাহর সমান করা যায় না। মানুষ যাদের ইবাদত করেছে, কুরতুবী তাদের মধ্যে ফেরেশতা ও নবীদের কথাও বলেন, আর তাঁদের বলেন আল্লাহর বান্দা ও সৃষ্টি। এতে তাঁদের সম্মান একটুও কমে না। দোষ তাঁদের নামে করা দাবিটার। আয়াত সেই দাবির বর্ণনা দেয় আর যুক্তি দিয়ে তার জবাব দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে, খ্রিষ্টান হোক বা অন্য কেউ, এ আয়াত কোনো অনুমতি দেয় না। কাকে দোষী করতে হবে, এমন তালিকাও পাঠকের হাতে তুলে দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Law of Equal Shares",
+          "bn": "সমান ভাগের আইন কি না"
+        },
+        "p": [
+          {
+            "en": "Some readers have taken the verse differently. Maududi, in Tafhim al-Qur'an, reports that certain modern commentators, whom he does not name, built an economic theory on it: those given more must share equally with their servants, and otherwise they deny Allah's favour. He rejects this reading. The passage before and after, he argues, refutes shirk and establishes Allah's oneness, and a law of economics would have no place in the middle of it. The verse, on his account, states a fact in order to prove a point about worship, and he too turns to 30:28 for support.",
+            "bn": "কেউ কেউ আয়াতটি অন্যভাবে পড়েছেন। মওদূদী তাফহীমুল কুরআনে জানান, আধুনিক যুগের কিছু তাফসীরকার, যাদের নাম তিনি বলেন না, এর উপর এক অর্থনৈতিক তত্ত্ব দাঁড় করিয়েছেন। তাদের কথা হলো, যাদের বেশি দেওয়া হয়েছে তাদের উচিত সেবকদের সঙ্গে সমান ভাগ করা, নইলে তারা আল্লাহর নিয়ামত অস্বীকার করছে। মওদূদী এ ব্যাখ্যা মানেন না। তাঁর যুক্তি, আগে-পরের পুরো অংশটা শিরক খণ্ডন করছে আর তাওহীদ প্রমাণ করছে, মাঝখানে অর্থনীতির আইনের জায়গা নেই। তাঁর মতে আয়াতটি একটি বাস্তব কথা বলে ইবাদতের প্রশ্নে প্রমাণ দাঁড় করায়। সমর্থনে তিনিও ৩০:২৮ আনেন।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an takes the opening clause as a statement about how the world is arranged. Differing degrees of means are no accident, it says; they follow Allah's wisdom and serve human good, since people differ in intelligence, strength and ability. Yet it does not leave the matter there. It quotes 59:7, so that wealth does not keep circling among the rich, and 70:24, which speaks of a known right in people's wealth. Paying that right, it says, is no favour done to the poor. It is the fulfilment of a duty.",
+            "bn": "মাআরিফুল কুরআন আয়াতের প্রথম অংশে দেখে দুনিয়ার ব্যবস্থাপনার কথা। সামর্থ্যের এই কমবেশি হঠাৎ ঘটে যাওয়া কিছু নয়, এতে আছে আল্লাহর হিকমত আর মানুষের কল্যাণ। কারণ বুদ্ধি, শক্তি ও যোগ্যতায় মানুষ একরকম নয়। তবে কথাটা সেখানেই শেষ হয় না। তাফসীরটি ৫৯:৭ উদ্ধৃত করে, যাতে সম্পদ শুধু ধনীদের মধ্যেই ঘুরতে না থাকে। উদ্ধৃত করে ৭০:২৪, যেখানে মানুষের সম্পদে নির্ধারিত হকের কথা আছে। সে হক আদায় করা গরিবের উপর দয়া নয়, দায়িত্ব পালন।"
+          },
+          {
+            "en": "So the same sentence can be misused from two sides. One would make it a command to level all property, which Maududi answers from its context. The other would make it a comfort for those who hold much and owe nothing, which Ma'arif closes off with its two verses. What 16:71 itself says is narrower than either: Allah gave, He gave unequally, and those with more guard what they have. How far a rank in provision says anything about a person's worth is taken up in the reflection on 43:32.",
+            "bn": "একই বাক্য তাই দুই দিক থেকে ভুল কাজে লাগানো যায়। কেউ একে বানাতে পারে সব সম্পদ সমান করে দেওয়ার হুকুম। মওদূদী প্রসঙ্গ ধরে তার জবাব দিয়েছেন। আবার যাদের হাতে অনেক আছে, তারা ভাবতে পারে তাদের কোনো দায় নেই। মাআরিফ দুটি আয়াত এনে সে পথ বন্ধ করে। ১৬:৭১ নিজে যা বলে, তা দুটির চেয়েই সীমিত: আল্লাহ দিয়েছেন, সমান দেননি, আর যাদের বেশি আছে তারা নিজেদেরটা আগলে রাখে। রিযিকের কমবেশি দিয়ে মানুষের মূল্য মাপা যায় কি না, সে কথা আছে ৪৩:৩২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "People Under Another's Hand",
+          "bn": "অন্যের হাতে থাকা মানুষগুলো"
+        },
+        "p": [
+          {
+            "en": "The phrase ma malakat aymanuhum, what their right hands possess, means slaves; al-Baghawi says so in a word. Slavery was part of the world in which these words were first heard. The commentators use it here for one purpose, to hold the listener to his own refusal. The verse reports that masters would not make their slaves equals. It does not praise them for it, and it says nothing about the worth of the people they held. As-Sa'di's opening stands over them as well: created and provided for, like everyone else.",
+            "bn": "মা মালাকাত আইমানুহুম, 'তাদের ডান হাত যাদের মালিক', মানে দাস। বাগাভী এক শব্দেই তা বলে দেন। যে দুনিয়ায় এ কথাগুলো প্রথম শোনা গিয়েছিল, দাসপ্রথা সেখানকার জীবনের অংশ ছিল। তাফসীরকারেরা এখানে প্রসঙ্গটা আনেন একটাই কাজে: শ্রোতাকে তার নিজের অস্বীকৃতির সামনে দাঁড় করাতে। আয়াত জানায় মনিবেরা দাসদের সমান করে নিত না। এ জন্য তাদের প্রশংসা করে না, আর যাদের তারা মালিক ছিল তাদের মূল্য নিয়েও কিছু বলে না। সা'দীর প্রথম কথাটা তাদের বেলাতেও খাটে: সবার মতো তাদেরও সৃষ্টি করা হয়েছে, রিযিক দেওয়া হয়েছে।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse. A general narration, not tied to it, shows what he required of those who held others. Sahih Muslim (1662) records from Abu Hurayra (RA) that the Messenger of Allah ﷺ said: \"It is essential to feed the slave, clothe him (properly) and not burden him with work which is beyond his power.\" The Arabic opens with what belongs to the slave: li-l-mamluki ta'amuhu wa kiswatuhu.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি। তবে একটি সাধারণ হাদীস আছে, এ আয়াতের সঙ্গে যার সরাসরি সম্পর্ক নেই। যাদের হাতে অন্য মানুষ ছিল, তাদের কাছে তিনি কী চেয়েছেন, তা এতে বোঝা যায়। সহীহ মুসলিমে (১৬৬২) আবু হুরায়রা (রাঃ) থেকে বর্ণিত, রাসূলুল্লাহ ﷺ বলেছেন: \"দাসের প্রাপ্য তার খাবার ও তার পোশাক। আর তার উপর এমন কাজই চাপানো যাবে, যা সে করতে পারে\" (আমাদের অনুবাদ)। আরবি বাক্যটি শুরুই হয় দাসের পাওনা দিয়ে: লিল মামলূকি তআমুহু ওয়া কিসওয়াতুহু।"
+          },
+          {
+            "en": "Two other narrations go further, and each has its wording elsewhere in these reflections. Under 4:36, from Abu Dharr (RA), the Prophet ﷺ calls such people brothers, to be fed from what their holder eats and clothed from what he wears. Under 4:8, a servant who has cooked the meal is to be given some of it. Neither speaks about 16:71. Placed beside it, they keep a reader from leaving this verse with the idea that refusing to share is a model to follow.",
+            "bn": "আরও দুটি হাদীস এর চেয়ে এগিয়ে যায়। সেগুলোর পুরো কথা আছে অন্য দুই আয়াতের আলোচনায়। ৪:৩৬ আয়াতের আলোচনায় আবু যর (রাঃ)-এর বর্ণনায় নবী ﷺ এমন মানুষদের ভাই বলেছেন। মনিব যা খায় তা থেকে তাদের খাওয়াতে হবে, যা পরে তা থেকে পরাতে হবে। ৪:৮ আয়াতের আলোচনায় আছে, যে সেবক রান্না করে খাবার আনে, তাকেও সে খাবার থেকে দিতে হবে। দুটির কোনোটিই ১৬:৭১ নিয়ে নয়। তবু পাশে রাখলে পাঠক এ ভুল ধারণা নিয়ে উঠবে না যে ভাগ না দেওয়াটাই অনুসরণের আদর্শ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Favour They Will Not Own",
+          "bn": "যে নিয়ামত তারা মানতে চায় না"
+        },
+        "p": [
+          {
+            "en": "A-fa-bi-ni'mati llahi yajhadun: is it then the favour of Allah that they deny? At-Tabari identifies the favour as the provision Allah gave these idolaters in the world, and the denial as their making others partners in His authority and dominion. Ibn Kathir points to a practice: out of the crops and cattle Allah had created they assigned Him a share, and so denied His favour and set others beside Him. Al-Baghawi notes two readings. A reciter he calls Abu Bakr read the verb with ta', you deny, matching some of you; the others read ya', they deny.",
+            "bn": "আফাবিনি'মাতিল্লাহি ইয়াজহাদূন: তবে কি তারা আল্লাহর নিয়ামতই অস্বীকার করছে? তাবারীর মতে নিয়ামত হলো দুনিয়ায় এই মুশরিকদের দেওয়া আল্লাহর রিযিক। আর অস্বীকার হলো তাঁর কর্তৃত্ব ও রাজত্বে অন্যদের শরিক করা। ইবন কাসীর একটি প্রথার কথা বলেন: আল্লাহরই সৃষ্টি করা ফসল ও গবাদি পশু থেকে তারা তাঁর জন্য একটা ভাগ ঠিক করত। এভাবে তারা তাঁর নিয়ামত অস্বীকার করেছে, তাঁর সঙ্গে অন্যকে শরিক করেছে। বাগাভী দুটি কিরাআতের কথা জানান। আবু বকর নামের এক কারী পড়েছেন তা দিয়ে, 'তোমরা অস্বীকার কর', যা 'তোমাদের কাউকে' কথার সঙ্গে মেলে। অন্যরা পড়েছেন ইয়া দিয়ে, 'তারা অস্বীকার করে'।"
+          },
+          {
+            "en": "How does worshipping another deny a favour? As-Sa'di supplies the missing step. Had they acknowledged the favour and ascribed it to the One who bestowed it, he says, they would not have set anyone beside Him. Ma'arif reasons along the same line: whoever admits that these blessings came from Allah without anyone's intervention cannot then equate other things with Him. So the verse ends where it began, with the giving. The next verse, 16:72, closes on a question of the same kind, after naming the gifts found inside a home.",
+            "bn": "অন্যের ইবাদত করলে নিয়ামত অস্বীকার করা হয় কীভাবে? মাঝের ধাপটা সা'দী ধরিয়ে দেন। তারা যদি নিয়ামতটা স্বীকার করত আর যিনি দিয়েছেন তাঁরই বলে মানত, তবে তাঁর সঙ্গে কাউকে শরিক করত না। মাআরিফের যুক্তিও এ পথেই: যে মানে এসব নিয়ামত কারও মধ্যস্থতা ছাড়াই আল্লাহর কাছ থেকে এসেছে, সে অন্য কিছুকে তাঁর সমান ভাবতে পারে না। আয়াতটি তাই শেষ হয় যেখানে শুরু হয়েছিল, দানের কথায়। পরের আয়াত ১৬:৭২ ঘরের ভেতরের নিয়ামতগুলোর নাম করে একই ধরনের প্রশ্নে থামে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Umar Writes to Abu Musa",
+          "bn": "আবু মূসাকে উমরের চিঠি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes with a letter. Al-Hasan al-Basri said that 'Umar ibn al-Khattab (RA) wrote to Abu Musa al-Ash'ari (RA): be content with your provision in this world, for the Most Merciful has favoured some of His servants over others in provision, as a trial by which He tests each of them. The one given plenty is tested in how he thanks Allah, and in how he pays the due that was made binding on him in what he was given. Ibn Kathir names Ibn Abi Hatim as its source and gives no grading.",
+            "bn": "ইবন কাসীর শেষ করেন একটি চিঠি দিয়ে। হাসান বসরী বলেন, উমর ইবনুল খাত্তাব (রাঃ) আবু মূসা আশআরী (রাঃ)-কে লিখেছিলেন: দুনিয়ায় তোমার রিযিকে সন্তুষ্ট থাকো। কারণ দয়াময় আল্লাহ রিযিকে তাঁর কোনো বান্দাকে কারও উপর বাড়িয়ে দিয়েছেন। এ দিয়ে তিনি প্রত্যেককেই পরীক্ষা করেন। যাকে অঢেল দিয়েছেন, তার পরীক্ষা হলো সে আল্লাহর শোকর কীভাবে করে, আর যা পেয়েছে তাতে যে হক তার উপর ফরয, তা কীভাবে আদায় করে। ইবন কাসীর এর উৎস হিসেবে ইবন আবী হাতিমের নাম নেন, মান সম্পর্কে কিছু বলেন না।"
+          },
+          {
+            "en": "The letter turns the verse toward a believer's ordinary day. If my share is small, it is not a sign that I was forgotten, and looking at someone else's share will not enlarge mine. If my share is large, two questions come with it: have I thanked Him for it, and have I paid what is due from it? Then there is the question the verse itself leaves open. Before I call anything mine today, I can say whose it was first, and keep my thanks undivided.",
+            "bn": "চিঠিটি আয়াতকে মুমিনের রোজকার জীবনের দিকে ফিরিয়ে দেয়। আমার ভাগ ছোট হলে তার মানে এ নয় যে আমাকে ভুলে যাওয়া হয়েছে। অন্যের ভাগের দিকে তাকিয়ে থাকলে আমারটা বাড়বেও না। আর আমার ভাগ বড় হলে সঙ্গে আসে দুটি প্রশ্ন: যিনি দিয়েছেন তাঁর শোকর করেছি তো? এ থেকে যার যা পাওনা, তা দিয়েছি তো? এরপর থাকে আয়াতের নিজের রেখে যাওয়া প্রশ্ন। আজ কোনো কিছুকে 'আমার' বলার আগে বলতে পারি, এটা আগে কার ছিল। আর শোকরটা রাখতে পারি কেবল তাঁরই জন্য, কোনো ভাগ ছাড়া।"
+          }
+        ]
+      }
+    ]
+  },
   "16:72": {
     "sections": [
       {
