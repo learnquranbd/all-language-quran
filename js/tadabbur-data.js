@@ -77961,6 +77961,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let praise of Allah and peace upon His servants come before your arguments, and let your own days answer the question of who is better.",
     "lessonBn": "তর্কের আগে আসুক আল্লাহর প্রশংসা আর তাঁর বান্দাদের প্রতি সালাম। আর কে ভালো, সে প্রশ্নের উত্তর দিক আপনার নিজের দিনগুলো।"
+  },
+  "92:6": {
+    "reflectionEn": "The verse before this one showed a hand: he gives. This one shows what stands behind the hand. He holds something to be true, and the Arabic calls it only the best. Those who explained it heard several things in that word: that Allah will make good what he gave, that there is no god but Him, that the Garden is real, that His promise stands. He can see none of them while he lets go of something he can see. That is where I falter. I count what leaves me, because it can be counted. What is promised I only nod at. How would I give today if the promise were as real to me as the money?",
+    "reflectionBn": "আগের আয়াতে দেখা গেল একটা হাত: সে দেয়। এই আয়াতে দেখা যায় হাতের পেছনে কী আছে। সে একটা কিছুকে সত্য বলে মানে, আর আরবিতে তার নাম শুধু এটুকু: সবচেয়ে উত্তম। যাঁরা ব্যাখ্যা করেছেন, তাঁরা এই এক শব্দে কয়েকটি কথা শুনেছেন। আল্লাহ তার দানের বদলা দেবেন, তিনি ছাড়া কোনো ইলাহ নেই, জান্নাত সত্য, তাঁর ওয়াদা অটল। চোখে দেখা জিনিস হাতছাড়া করার সময় এর কোনোটাই সে দেখতে পায় না। আমি আটকে যাই ঠিক এখানে। যা চলে যায় তা গুনি, কারণ তা গোনা যায়। আর যার ওয়াদা আছে, তাতে শুধু মাথা নাড়ি। ওয়াদাটা যদি আমার কাছে টাকার মতোই সত্যি হতো, আজ আমি কীভাবে দিতাম?",
+    "pointsEn": [
+      "When I give, what am I actually sure of at that moment, and what am I only hoping nobody asks me about?",
+      "Which promise of Allah do I agree with in words but leave out when I plan my money or my time?",
+      "What small good deed could I do today for no other reason than that Allah has promised to repay it?",
+      "After giving something away, how long do I go on counting it, and what would help me let it go?",
+      "If nothing came back to me in this life, would I still be glad that I gave?"
+    ],
+    "pointsBn": [
+      "দেওয়ার মুহূর্তে আমি আসলে কোন কথাটায় নিশ্চিত থাকি? আর কোন কথাটা নিয়ে মনে মনে চাই, কেউ যেন জিজ্ঞেস না করে?",
+      "আল্লাহর কোন ওয়াদা আমি মুখে মানি, অথচ টাকা বা সময়ের হিসাব করতে বসলে বাদ দিয়ে দিই?",
+      "আজ কোন ছোট নেক কাজটা করতে পারি শুধু এ কারণে যে আল্লাহ তার প্রতিদানের ওয়াদা করেছেন?",
+      "কিছু দিয়ে দেওয়ার পর কতদিন ধরে আমি সেটার হিসাব কষতে থাকি? মন থেকে ছেড়ে দিতে কী আমাকে সাহায্য করবে?",
+      "এই জীবনে যদি কিছুই ফিরে না আসে, তবু কি দিয়েছি বলে আমি খুশি থাকব?"
+    ],
+    "lessonEn": "Give as someone who holds Allah's promise to be true; what you are sure of in your heart is part of the gift, even though no one else can see it.",
+    "lessonBn": "আল্লাহর ওয়াদাকে সত্য জেনে দিন। মনে যে বিশ্বাস নিয়ে দিচ্ছেন, সেটাও দানের অংশ, যদিও আর কেউ তা দেখতে পায় না।"
   }
 };
 

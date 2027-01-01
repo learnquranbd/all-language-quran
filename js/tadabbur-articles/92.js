@@ -467,6 +467,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "92:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Giver Holds True",
+          "bn": "দাতা যা সত্য বলে মানে"
+        },
+        "p": [
+          {
+            "en": "Wa-saddaqa bil-husna: and holds the best to be true. Two Arabic words finish the portrait begun in 92:5. There the man gave and guarded himself, and the reflection on that verse follows both deeds. Here we are told what he is sure of. After this comes the promise of 92:7, that he will be eased toward ease. An open hand, then watchfulness, then a conviction: all three are named before the promise arrives.",
+            "bn": "ওয়া সাদ্দাকা বিল-হুসনা: আর যা সবচেয়ে উত্তম, তাকে সত্য বলে মানে। ৯২:৫ আয়াতে যে মানুষটির ছবি আঁকা শুরু হয়েছিল, আরবি দুটি শব্দে তা শেষ হলো। সেখানে সে দান করেছে আর নিজেকে বাঁচিয়ে চলেছে। সেই দুই কাজের কথা আছে ওই আয়াতের আলোচনায়। এখানে জানা গেল, তার মনে কোন কথাটা পাকা। এরপর ৯২:৭ আয়াতের ওয়াদা: তার জন্য সহজ পথ সহজ করে দেওয়া হবে। প্রথমে খোলা হাত, তারপর সাবধানতা, এখন বিশ্বাস। তিনটির নাম নেওয়া শেষ হলে তবেই ওয়াদাটা আসে।"
+          },
+          {
+            "en": "The word al-husna, the best, stands alone. No noun beside it says the best of what. Elsewhere in the Qur'an it is often explained as Paradise, and the reflections on 10:26 and 13:18 follow it there. In this verse the early commentators gave different answers. At-Tabari opens his note by saying that the people of interpretation differed over its meaning, and he sets out four views with the reports behind each. Al-Qurtubi and al-Baghawi pass on the same four, and some commentaries add others.",
+            "bn": "আল-হুসনা, সবচেয়ে উত্তম, শব্দটি একাই দাঁড়িয়ে আছে। কিসের মধ্যে উত্তম, পাশে এমন কোনো শব্দ নেই যা তা বলে দেয়। কুরআনের অন্য জায়গায় প্রায়ই এর ব্যাখ্যা করা হয় জান্নাত বলে, ১০:২৬ ও ১৩:১৮ আয়াতের আলোচনায় তা এসেছে। এই আয়াতে প্রথম যুগের তাফসীরকারেরা এক জবাব দেননি। তাবারী শুরুতেই বলেন, এর অর্থ নিয়ে ব্যাখ্যাকারদের মতভেদ আছে। এরপর তিনি চারটি মত সাজান, প্রতিটির সঙ্গে তার বর্ণনাগুলো। কুরতুবী ও বাগাভীও সেই চারটি মত এনেছেন, আর কোনো কোনো তাফসীরে আরও কিছু মত যোগ হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Certain It Will Be Replaced",
+          "bn": "বদলা আসবেই, এই ভরসা"
+        },
+        "p": [
+          {
+            "en": "The first view is al-khalaf, the replacement. The man holds it true, at-Tabari explains, that Allah will give him something in place of the wealth he gave where Allah commanded him to give. Most of the reports under this heading go back to Ibn 'Abbas (RA), several of them through 'Ikrima. In one, through Abu Salih, the verb itself changes: ayqana bil-khalaf, he was certain of the replacement. 'Ikrima's own wording in one report is plainer still: that Allah will replace it for him.",
+            "bn": "প্রথম মত হলো আল-খালাফ, মানে বদলা, যা দেওয়া হলো তার জায়গায় অন্য কিছু। তাবারী বুঝিয়ে বলেন, আল্লাহ যেখানে দিতে বলেছেন সেখানে সে সম্পদ দিয়েছে, আর সত্য বলে মেনেছে যে আল্লাহ এর বদলে তাকে কিছু দেবেন। এই শিরোনামের বেশির ভাগ বর্ণনা পৌঁছায় ইবন আব্বাস (রাঃ) পর্যন্ত, কয়েকটি ইকরিমার সূত্রে। আবু সালিহের সূত্রে আসা একটি বর্ণনায় ক্রিয়াটাই বদলে যায়: আইকানা বিল-খালাফ, বদলা যে আসবে তাতে সে নিশ্চিত ছিল। এক বর্ণনায় ইকরিমার নিজের কথা আরও সোজা: আল্লাহ তাকে এর বদলা দেবেন।"
+          },
+          {
+            "en": "Others are named beside him. At-Tabari has one report of it from Mujahid, al-Qurtubi relays it from al-Hasan, and Ibn Kathir's list includes Abu Salih and Zayd ibn Aslam. Al-Baghawi, bringing it under the words it is said, spells out the state of mind: he was certain that Allah would replace it for him. None of these glosses says what form the replacement takes, or when it comes. That question belongs to 34:39, where the Qur'an states the promise openly, and the reflection there sets out the answers.",
+            "bn": "তাঁর পাশে আরও কয়েকজনের নাম আছে। তাবারী মুজাহিদ থেকে এমন একটি বর্ণনা এনেছেন, কুরতুবী এনেছেন আল-হাসান থেকে। ইবন কাসীরের তালিকায় আছেন আবু সালিহ ও যায়দ ইবন আসলামও। বাগাভী মতটি আনেন 'বলা হয়' কথাটি দিয়ে, আর মনের অবস্থাটা খুলে বলেন: সে নিশ্চিত ছিল যে আল্লাহ তাকে এর বদলা দেবেন। বদলাটা কী রূপে আসবে, কখন আসবে, এসব ব্যাখ্যার কোনোটিই তা বলে না। সে প্রশ্ন ৩৪:৩৯ আয়াতের, যেখানে কুরআন ওয়াদাটা স্পষ্ট করে বলেছে। জবাবগুলো সেখানকার আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Testimony Inside the Word",
+          "bn": "শব্দটির ভেতরে কালিমা"
+        },
+        "p": [
+          {
+            "en": "The second view hears the testimony of faith. Abu 'Abd ar-Rahman as-Sulami and ad-Dahhak both say he held true la ilaha illa Allah, there is no god but Allah. At-Tabari heads their reports with the words that Allah is One and has no partner, and he carries the same from Ibn 'Abbas (RA) by another chain. Ma'arif al-Qur'an takes this view, calling al-husna the best word and naming Ibn 'Abbas and ad-Dahhak for it.",
+            "bn": "দ্বিতীয় মতে শব্দটি ঈমানের সাক্ষ্য। আবু আবদুর রহমান আস-সুলামী ও দাহহাক দুজনেই বলেন, সে সত্য বলে মেনেছে লা ইলাহা ইল্লাল্লাহ, আল্লাহ ছাড়া কোনো ইলাহ নেই। তাবারী তাঁদের বর্ণনার শিরোনাম দেন এভাবে: আল্লাহ এক, তাঁর কোনো শরিক নেই। একই কথা তিনি আরেক সনদে ইবন আব্বাস (রাঃ) থেকেও এনেছেন। মাআরিফুল কুরআন এই মতটিই নেয়। সেখানে আল-হুসনা মানে উত্তম কালিমা, আর নাম নেওয়া হয় ইবন আব্বাস ও দাহহাকের।"
+          },
+          {
+            "en": "As-Sa'di and al-Muyassar choose it as well, and both let the testimony open outward. The man affirms la ilaha illa Allah, what it points to, and the recompense that follows from it. As-Sa'di describes what it points to as all the beliefs of the religion, and he places the recompense in the Hereafter. So in these two notes the creed and its reward are named together. Whoever reads the word as the testimony has not thereby left the reward out of it.",
+            "bn": "সা'দী ও মুয়াসসারও এই মতটি বেছে নেন, আর দুজনেই কালিমার অর্থকে আরও মেলে ধরেন। লোকটি সত্য বলে মানে লা ইলাহা ইল্লাল্লাহকে, এ কালিমা যা কিছুর দিকে নিয়ে যায় তাকে, আর এর ফলে যে প্রতিদান আসে তাকেও। কালিমা কিসের দিকে নিয়ে যায়? সা'দীর ভাষায়, দ্বীনের সব আকীদার দিকে। আর প্রতিদানকে তিনি রাখেন আখিরাতে। এই দুই ব্যাখ্যায় আকীদা আর তার পুরস্কার এসেছে পাশাপাশি। তাই শব্দটিকে কালিমা বলে পড়লেও পুরস্কারের কথা বাদ পড়ে যায় না।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an adds that faith belongs to the heart: it is there that a person accepts and confirms Allah and His Messenger ﷺ, and the testimony is then spoken. That throws light on the verb. People may see a gift being handed over, and they may notice a man keeping away from what is forbidden. Saddaqa, he held it true, names the part that no onlooker can see. The reflection on 92:5 gives Ma'arif's thoughts on why it is mentioned last.",
+            "bn": "মাআরিফুল কুরআন আরও বলে, ঈমান অন্তরের বিষয়। মানুষ সেখানেই আল্লাহ ও তাঁর রাসূল ﷺ-কে গ্রহণ করে, সত্য বলে মেনে নেয়, তারপর মুখে সাক্ষ্য দেয়। এতে ক্রিয়াটির উপর আলো পড়ে। দান হাতবদল হতে লোকে দেখতে পারে। কেউ হারাম থেকে দূরে থাকছে, সেটাও হয়তো চোখে পড়ে। কিন্তু সাদ্দাকা, সে সত্য বলে মেনেছে, এই অংশটা বাইরে থেকে কারও দেখার উপায় নেই। কেন এটি সবার শেষে এল, তা নিয়ে মাআরিফের ভাবনা আছে ৯২:৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mujahid's Garden, Qatada's Promise",
+          "bn": "মুজাহিদের জান্নাত, কাতাদার ওয়াদা"
+        },
+        "p": [
+          {
+            "en": "The third view is the Garden. At-Tabari relates it from Mujahid by three chains, and al-Qurtubi and al-Baghawi give the proof that goes with it, 10:26: for those who did good is al-husna, and more. Al-Baghawi says outright that al-husna in that verse means the Garden. On this view the man in 92:6 holds true, while he is still giving, the very thing that the people of 10:26 are promised for their good.",
+            "bn": "তৃতীয় মত জান্নাত। তাবারী তিনটি সনদে এটি মুজাহিদ থেকে এনেছেন। এর সঙ্গে যে দলিল চলে, কুরতুবী ও বাগাভী তা উল্লেখ করেন: ১০:২৬ আয়াত, যারা ভালো কাজ করেছে তাদের জন্য আছে আল-হুসনা, আর তারও বেশি। বাগাভী সোজাসুজি বলেন, ওই আয়াতে আল-হুসনা মানে জান্নাত। এই মতে ১০:২৬ আয়াতের মানুষদের ভালো কাজের জন্য যে জিনিসের ওয়াদা, ৯২:৬ আয়াতের মানুষটি দান করতে করতেই তাকে সত্য বলে মানে।"
+          },
+          {
+            "en": "The fourth is Qatada's. He says the man held true what Allah has promised, maw'ud Allah, and at-Tabari has him adding that he acted on that promise. In a second report he says the believer held true Allah's good promise. Al-Qurtubi and al-Baghawi word it as Allah's promise to reward him, and al-Baghawi names Muqatil and al-Kalbi beside Qatada. Ibn Kathir gives Qatada's view as the recompense for that giving, and has Khusayf say it in a single word, the reward.",
+            "bn": "চতুর্থ মত কাতাদার। তিনি বলেন, লোকটি সত্য বলে মেনেছে মাওঊদুল্লাহকে, মানে আল্লাহ যা ওয়াদা করেছেন তাকে। তাবারীর বর্ণনায় তিনি আরও বলেন, সেই ওয়াদা ধরে সে কাজও করেছে। দ্বিতীয় এক বর্ণনায় তাঁর কথা: মুমিন আল্লাহর সুন্দর ওয়াদাকে সত্য বলে মেনেছে। কুরতুবী ও বাগাভীর ভাষায় এটি তাকে সওয়াব দেওয়ার ওয়াদা, আর বাগাভী কাতাদার পাশে মুকাতিল ও কালবীর নামও নেন। ইবন কাসীর কাতাদার মতটি আনেন ওই দানের প্রতিদান হিসেবে। খুসাইফের মুখে তা এক শব্দে: সওয়াব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Names on More Than One Side",
+          "bn": "এক নাম, একাধিক মত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir keeps some further readings. In another report 'Ikrima says the man held true what Allah had blessed him with. Zayd ibn Aslam says the prayer, the zakat and the fast, and once he added the charity of al-fitr. These move the word away from a reward still to come. In the first, al-husna is a favour the man has already been given. In the second it is worship laid upon him, which he accepts as true.",
+            "bn": "ইবন কাসীর আরও কয়েকটি মত ধরে রেখেছেন। আরেক বর্ণনায় ইকরিমা বলেন, আল্লাহ তাকে যে নিয়ামত দিয়েছেন, সে তাকেই সত্য বলে মেনেছে। যায়দ ইবন আসলাম বলেন নামায, যাকাত ও রোজার কথা, আর একবার তিনি সদকাতুল ফিতরও যোগ করেন। এসব মতে শব্দটি আর সামনে আসবে এমন পুরস্কারের কথা বলে না। প্রথমটিতে আল-হুসনা এমন নিয়ামত, যা লোকটি আগেই পেয়ে গেছে। দ্বিতীয়টিতে তা সেই ইবাদত, যার দায়িত্ব তার উপর দেওয়া হয়েছে আর সে সত্য বলে মেনে নিয়েছে।"
+          },
+          {
+            "en": "Notice how often a name comes back. Ibn 'Abbas (RA) is reported for the replacement and for the testimony. Mujahid is reported for the replacement and for the Garden, and al-Qurtubi, on 92:9, has la ilaha illa Allah from him too. 'Ikrima and Zayd ibn Aslam stand in two places each. Our own thought about this, and not a commentator's, is that these answers need not shut one another out, since a wide word can be explained by a single sense at a time.",
+            "bn": "খেয়াল করুন, একই নাম কতবার ফিরে আসে। ইবন আব্বাস (রাঃ)-এর নামে বদলার মত যেমন আছে, কালিমার মতও আছে। মুজাহিদের নামে আছে বদলা আর জান্নাত, আবার ৯২:৯ আয়াতে কুরতুবী তাঁর থেকে লা ইলাহা ইল্লাল্লাহও এনেছেন। ইকরিমা ও যায়দ ইবন আসলামের নামও দুই জায়গায়। এ নিয়ে আমাদের নিজেদের একটা ভাবনা আছে, কোনো তাফসীরকারের কথা নয়: একটা জবাব ঠিক হলে অন্যটা বাতিল, এমন হওয়া জরুরি নয়। যে শব্দের অর্থ চওড়া, তাকে একেকবার একেকটা দিক ধরে বোঝানো যায়।"
+          },
+          {
+            "en": "Ibn Kathir also relays, from Ibn Abi Hatim, a report in which Ubayy ibn Ka'b (RA) asks the Prophet ﷺ about this very word. One link in its chain has no name, only the description of someone who heard it from the man before him, and Ibn Kathir adds no grading. For that reason its answer is not quoted here, and nothing in this reflection is built on it. The views above stand on the other reports the commentators give.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিমের সূত্রে আরেকটি বর্ণনা এনেছেন, যেখানে উবাই ইবন কা'ব (রাঃ) নবী ﷺ-কে ঠিক এই শব্দটি নিয়েই জিজ্ঞেস করেন। সনদের এক জায়গায় কোনো নাম নেই, শুধু বলা আছে এমন একজন যিনি তাঁর আগের জনের কাছে শুনেছেন। ইবন কাসীর বর্ণনাটির কোনো মানও জানাননি। তাই জবাবটি এখানে তুলে দেওয়া হলো না, আর এই লেখার কোনো কথা এর উপর দাঁড়িয়েও নেই। উপরের মতগুলোর ভিত্তি তাফসীরকারদের আনা অন্য বর্ণনাগুলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why At-Tabari Chose One",
+          "bn": "তাবারী কেন একটিকে বাছলেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does weigh the views, and he prefers the first. What is closest to the apparent sense of the revelation, he says, and most correct in his view, is that the man held true that Allah would replace what he spent. His reason is the passage itself. Just before this, Allah mentioned someone who spends, seeking by his spending a replacement for it. The most fitting thing to follow is news of that man's trust in Allah's promise to replace it, since he spent in the way Allah is pleased with.",
+            "bn": "তাবারী মতগুলো ওজন করে দেখেন, আর তাঁর পছন্দ প্রথমটি। তিনি বলেন, আয়াতের প্রকাশ্য অর্থের সবচেয়ে কাছে আর তাঁর কাছে সবচেয়ে সঠিক কথা হলো, লোকটি সত্য বলে মেনেছে যে আল্লাহ তার খরচের বদলা দেবেন। কারণটা তিনি খুঁজে পান এই কথার ধারাতেই। ঠিক আগে আল্লাহ এমন একজনের কথা বলেছেন, যে খরচ করে আর সেই খরচের বিনিময়ে বদলা চায়। তাই এর পরে সবচেয়ে মানানসই হলো এই খবর যে, বদলা দেওয়ার যে ওয়াদা আল্লাহ করেছেন, সে তা সত্য বলে মেনেছে। কেননা সে খরচ করেছে আল্লাহ যেভাবে খুশি হন সেভাবে।"
+          },
+          {
+            "en": "He adds that a report from the Prophet ﷺ has come in line with this, and he brings one from Abu ad-Darda' (RA) about two angels who call out, which ties these verses to it. He gives it no grading, so it is only mentioned here. A narration on a similar subject, which al-Bukhari and Muslim both record and which does not mention this passage, is in the reflections on 34:39 and 36:47.",
+            "bn": "তিনি আরও বলেন, নবী ﷺ থেকেও এর সঙ্গে মেলে এমন বর্ণনা এসেছে। এরপর তিনি আবুদ দারদা (রাঃ) থেকে একটি বর্ণনা আনেন, যাতে দুজন ফেরেশতার ডেকে বলার কথা আছে আর এই আয়াতগুলোকে তার সঙ্গে জোড়া হয়েছে। তিনি এর কোনো মান জানাননি, তাই এখানে শুধু উল্লেখটুকুই থাকল। কাছাকাছি বিষয়ে আরেকটি হাদীস বুখারী ও মুসলিম দুজনেই এনেছেন, তাতে এই আয়াতগুলোর উল্লেখ নেই। সেটি আছে ৩৪:৩৯ ও ৩৬:৪৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi takes another road. He lists the views, notes at-Tabari's choice, and then says that all of them are close in meaning, because all of them go back to the reward, which is the Garden. At-Tabari asks which sense suits a giver best; al-Qurtubi looks for the place where the senses meet. These are two different judgements, and both are kept here as they stand.",
+            "bn": "কুরতুবী অন্য পথে হাঁটেন। তিনি মতগুলো একে একে বলেন, তাবারী কোনটি বেছেছেন তা জানান, তারপর বলেন, সবগুলোর অর্থ কাছাকাছি। কারণ সবই গিয়ে মেলে সওয়াবে, আর সেই সওয়াব হলো জান্নাত। তাবারীর প্রশ্ন, দাতার সঙ্গে কোন অর্থটি সবচেয়ে মানায়? কুরতুবী খোঁজেন অর্থগুলো কোথায় গিয়ে মেলে। দুটি আলাদা সিদ্ধান্ত, আর দুটিই এখানে যেমন আছে তেমনই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forty Deeds and a Goat",
+          "bn": "চল্লিশ আমল আর একটি ছাগল"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings the following narration to this verse; it is a general one. Al-Bukhari records in his Sahih (2631), from 'Abdullah ibn 'Amr (RA), that the Messenger of Allah ﷺ said: \"There are forty deeds, the highest of them the loan of a she-goat for her milk. No one does any one of them, hoping for its reward and holding true what is promised for it, but Allah brings him into the Garden by it.\" (our translation)",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই পরের হাদীসটি এই আয়াতের সঙ্গে আনেনি, এটি সাধারণ এক হাদীস। বুখারী তাঁর সহীহ গ্রন্থে (২৬৩১) আবদুল্লাহ ইবন আমর (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"চল্লিশটি আমল আছে, তার মধ্যে সবচেয়ে উঁচু হলো দুধ খাওয়ার জন্য কাউকে ছাগী ধার দেওয়া। যে কেউ এর যেকোনো একটি আমল করবে সওয়াবের আশায় এবং এর জন্য যা ওয়াদা করা হয়েছে তাকে সত্য জেনে, আল্লাহ তাকে এর বিনিময়ে জান্নাতে প্রবেশ করাবেন।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Two of its Arabic words meet this verse and its commentary. Tasdiq, holding true, belongs with the verb saddaqa in 92:6, and maw'ud, what is promised, is the word Qatada used to explain al-husna. The link is ours and not a commentator's. In the narration the deed may be small, and what stands behind it is named along with it: the person hopes, and he holds the promise true. The verse has the same two sides in its own order, the giving first and then the conviction.",
+            "bn": "হাদীসের দুটি আরবি শব্দ এই আয়াত আর তার তাফসীরের সঙ্গে মিলে যায়। তাসদীক, সত্য বলে মানা, ৯২:৬ আয়াতের সাদ্দাকা ক্রিয়ারই আপন শব্দ। আর মাওঊদ, যা ওয়াদা করা হয়েছে, এ শব্দ দিয়েই কাতাদা আল-হুসনার ব্যাখ্যা করেছিলেন। মিলটা আমাদের চোখে পড়া, কোনো তাফসীরকারের কথা নয়। হাদীসে আমলটা ছোট হতে পারে, কিন্তু তার পেছনে কী আছে তাও সঙ্গে সঙ্গে বলা হয়েছে: মানুষটি আশা রাখে, আর ওয়াদাকে সত্য বলে মানে। আয়াতেও এই দুই দিক আছে, তার নিজের ক্রমে: আগে দান, তারপর বিশ্বাস।"
+          },
+          {
+            "en": "Hassan, one of its narrators, says that they tried to count the deeds below the loan of the goat. They named returning a greeting, praying for someone who sneezes, clearing harm from the road and the like, and they could not reach fifteen. He does not say what the rest were. That leaves a reader free to look for such deeds in ordinary places, and to do the next one with the promise in mind and not only out of habit.",
+            "bn": "হাদীসটির একজন বর্ণনাকারী হাসসান জানান, ছাগী ধার দেওয়ার নিচে আর কী কী আমল আছে, তাঁরা তা গুনতে চেষ্টা করেছিলেন। সালামের জবাব দেওয়া, কেউ হাঁচি দিলে তার জন্য দোয়া করা, পথ থেকে কষ্টের জিনিস সরানো, এমন কিছু নাম এল, কিন্তু পনেরো পর্যন্তও পৌঁছানো গেল না। বাকিগুলো কী, তিনি বলেননি। পাঠকের জন্য তাই সুযোগ থেকে গেল: রোজকার জীবনেই এমন আমল খুঁজে দেখা, আর পরেরটা শুধু অভ্যাসে নয়, ওয়াদার কথা মনে রেখে করা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Word, Denied",
+          "bn": "একই শব্দ, এবার অস্বীকার"
+        },
+        "p": [
+          {
+            "en": "The word comes back in 92:9 with the opposite verb: and he denies the best. At-Tabari says the commentators differed there much as they differed here, and he keeps to his choice: that man denied the replacement. Ibn Kathir explains it as the recompense in the Hereafter, and as-Sa'di as the good beliefs that Allah obliged His servants to hold true. So the two men of this passage differ in what their hands do and also in what each was sure of. The man who withholds has his own reflection at 92:8.",
+            "bn": "৯২:৯ আয়াতে শব্দটি ফিরে আসে উল্টো ক্রিয়ার সঙ্গে: আর সে সবচেয়ে উত্তমকে মিথ্যা বলে। তাবারী বলেন, এখানে যেমন মতভেদ, সেখানেও প্রায় তেমনই। নিজের পছন্দে তিনি অটল থাকেন: সেই লোক বদলাকে মিথ্যা বলেছে। ইবন কাসীরের ব্যাখ্যায় তা আখিরাতের প্রতিদান। সা'দীর ব্যাখ্যায় সেই সুন্দর আকীদাগুলো, আল্লাহ বান্দাদের উপর যা সত্য বলে মানা আবশ্যক করেছেন। তাহলে এই দুই মানুষের তফাত শুধু হাতের কাজে নয়, কে কোন কথায় নিশ্চিত ছিল তাতেও। যে কৃপণতা করে, তার কথা আছে ৯২:৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tabari also mentions that the passage was said to have come down about Abu Bakr (RA), and he gives a report of Abu Bakr's answer when his father questioned his freeing of weak slaves. It is told in the reflection on 92:7, and at-Tabari puts no grading on it. The wording of the verse stays open to whoever gives. It passes no verdict on any person's end, and it licenses nothing against anyone living, least of all a judgement on what another heart holds true.",
+            "bn": "তাবারী এ কথাও উল্লেখ করেন যে, আয়াতগুলো আবু বকর (রাঃ)-কে নিয়ে নাযিল হয়েছে বলে বলা হয়। দুর্বল দাসদের মুক্ত করা নিয়ে তাঁর বাবা প্রশ্ন তুললে তিনি কী জবাব দিয়েছিলেন, সেই বর্ণনাও তিনি আনেন। সেটি আছে ৯২:৭ আয়াতের আলোচনায়, আর তাবারী তার কোনো মান জানাননি। আয়াতের ভাষা খোলা থাকে যে কোনো দাতার জন্য। কারও শেষ পরিণাম নিয়ে এ আয়াত কোনো রায় দেয় না। জীবিত কারও বিরুদ্ধে কোনো কিছুর অনুমতিও দেয় না, অন্যের মন কী বিশ্বাস করে তার বিচার করার তো নয়ই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before the Hand Opens",
+          "bn": "হাত খোলার আগে"
+        },
+        "p": [
+          {
+            "en": "Each view can be taken home as a question. If it is the replacement: do I give like someone who has lost a thing, or like someone who trusts Allah to make it good? If it is the testimony: does my la ilaha illa Allah reach as far as my money? If it is the Garden or the promise: when did I last do something only because Allah said He would reward it? Al-Qurtubi's remark that the views lie close together lets a reader ask all of these without choosing first.",
+            "bn": "প্রতিটি মতই একটা প্রশ্ন হয়ে সঙ্গে যেতে পারে। যদি তা বদলা হয়: আমি কি এমনভাবে দিই যেন কিছু খোয়া গেল, নাকি এই ভরসায় দিই যে আল্লাহ তা পুষিয়ে দেবেন? যদি কালিমা হয়: আমার লা ইলাহা ইল্লাল্লাহ কি আমার টাকাপয়সা পর্যন্ত পৌঁছায়? যদি জান্নাত বা ওয়াদা হয়: শুধু আল্লাহ সওয়াব দেবেন বলেছেন বলেই শেষ কবে কিছু করেছি? কুরতুবী বলেছেন মতগুলো কাছাকাছি। তাই আগে একটা বেছে না নিয়েও সবগুলো প্রশ্ন নিজেকে করা যায়।"
+          },
+          {
+            "en": "Two cautions go with them. Holding the replacement true is not a bargain for a quick return. On 34:39 al-Qurtubi allows that what is given may be stored up for the Hereafter, so a giver who stays poor has not been shown to lack faith. The narration of the forty deeds asks for hope and for holding the promise true. Both can be practised today on something small: a greeting, a cleared path, a coin let go and not counted again.",
+            "bn": "সঙ্গে দুটি সাবধানতাও থাক। বদলাকে সত্য বলে মানা মানে তাড়াতাড়ি ফেরত পাওয়ার কোনো সওদা নয়। ৩৪:৩৯ আয়াতে কুরতুবী বলেন, যা দেওয়া হলো তা আখিরাতের জন্য জমা থাকতেও পারে। তাই দান করেও কেউ গরিব থেকে গেলে তার ঈমানে ঘাটতি আছে, এমন কিছু প্রমাণ হয় না। চল্লিশ আমলের হাদীস চায় আশা, আর চায় ওয়াদাকে সত্য বলে মানা। দুটোরই চর্চা আজ ছোট কিছু দিয়ে করা যায়: একটা সালাম, পথ থেকে সরানো একটা কাঁটা, এমন একটা টাকা যা দিয়ে দেওয়ার পর আর গোনা হয় না।"
+          }
+        ]
+      }
+    ]
+  },
   "92:7": {
     "sections": [
       {
