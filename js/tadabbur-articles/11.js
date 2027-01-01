@@ -5375,6 +5375,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:48": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Order to Leave the Ship",
+          "bn": "নৌকা ছাড়ার হুকুম"
+        },
+        "p": [
+          {
+            "en": "The ship came to rest in 11:44, and in 11:47 Nuh (AS) asked for forgiveness and mercy. This verse is what he hears next. In 18 Arabic words it gives one command, ihbit, go down; two gifts, peace and blessings; and two groups of nations, one inside the blessing and one outside it. None of the commentaries read here reports an occasion of revelation. The reflections on 11:44, 11:47 and 11:49 tell what stands on either side.",
+            "bn": "১১:৪৪ আয়াতে নৌকা থেমেছে, আর ১১:৪৭ আয়াতে নূহ (আঃ) ক্ষমা ও রহমত চেয়েছেন। এর পরেই তিনি যা শুনলেন, তা এই আয়াত। ১৮টি আরবি শব্দে আছে একটি হুকুম, ইহবিত, নেমে যাও। আছে দুটি উপহার, শান্তি ও বরকত। আর আছে দুই দল জাতি, এক দল বরকতের ভেতরে, আরেক দল বাইরে। এখানে পড়া কোনো তাফসীরে শানে নুযূলের উল্লেখ নেই। আগে-পরের কথা আছে ১১:৪৪, ১১:৪৭ ও ১১:৪৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Qila, it was said: the verb does not name the speaker. Al-Qurtubi allows two possibilities, that the angels said it to him or that Allah said it to him. Al-Muyassar takes the second: Allah said, O Nuh, go down. Al-Qurtubi also leaves two pictures of the descent, from the ship to the earth or from the mountain to the earth, now that the ground had swallowed the water and dried. Whoever carried the words to him, the peace in them is minna, from Us.",
+            "bn": "কীলা, বলা হলো। কে বললেন, ক্রিয়াটি তা জানায় না। কুরতুবী দুটি সম্ভাবনাই রাখেন: ফেরেশতারা তাঁকে বলেছিলেন, অথবা আল্লাহ নিজে বলেছিলেন। মুয়াসসার দ্বিতীয়টি নেয়: আল্লাহ বললেন, হে নূহ, নেমে যাও। নামার ছবিও কুরতুবী দুভাবে আঁকেন। নৌকা থেকে মাটিতে, অথবা পাহাড় থেকে মাটিতে, কারণ জমিন ততক্ষণে পানি গিলে শুকিয়ে গেছে। কথাটা যিনিই পৌঁছে দিন, এর ভেতরের শান্তি এসেছে মিন্না, আমাদের পক্ষ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Salam, Safety or Greeting",
+          "bn": "সালাম: নিরাপত্তা, না সম্ভাষণ"
+        },
+        "p": [
+          {
+            "en": "Bi-salamin minna. At-Tabari reads the word as security and says from what: security from Us, for you and those with you, from Our destroying you. Al-Baghawi and al-Muyassar say security and safety. Ma'arif al-Qur'an explains that there was nothing to worry about, for Allah's blessings would keep him secure from calamities and hardships. The water that drowned a people has gone, and the One who sent it says it is safe to step out.",
+            "bn": "বিসালামিম মিন্না। তাবারী শব্দটিকে নিরাপত্তা অর্থে নেন, আর কিসের থেকে নিরাপত্তা তাও বলে দেন: আমাদের পক্ষ থেকে নিরাপত্তা, তোমার ও তোমার সঙ্গীদের জন্য, আমাদের হাতে ধ্বংস হওয়া থেকে। বাগাভী ও মুয়াসসার বলেন নিরাপত্তা ও নিরাপদ থাকা। মাআরিফুল কুরআন বোঝায়, চিন্তার কিছু নেই, আল্লাহর বরকত তাঁকে বিপদ ও কষ্ট থেকে নিরাপদ রাখবে। যে পানি একটা জাতিকে ডুবিয়েছে তা সরে গেছে, আর যিনি পাঠিয়েছিলেন তিনিই বলছেন, এবার নির্ভয়ে নামো।"
+          },
+          {
+            "en": "Al-Qurtubi gives safety and security first, then adds a second view with qila, it is said: the peace is a tahiyya, a greeting. Ibn Kathir's wording leans that way, since he speaks of the salam given to Nuh (AS), to the believers with him, and to every believer among his offspring until the Day of Resurrection. None of them calls either sense wrong, and the two are close: to greet someone with peace is to tell them they are safe.",
+            "bn": "কুরতুবী আগে আনেন নিরাপত্তার অর্থ। তারপর 'বলা হয়' কথাটি জুড়ে দ্বিতীয় একটি মত যোগ করেন: এ সালাম হলো তাহিয়্যা, অর্থাৎ সম্ভাষণ। ইবন কাসীরের ভাষা সেদিকেই ঝোঁকে। তিনি বলেন সেই সালামের কথা, যা দেওয়া হয়েছে নূহ (আঃ)-কে, তাঁর সঙ্গী মুমিনদের, আর কিয়ামত পর্যন্ত তাঁর বংশের প্রত্যেক মুমিনকে। কোনো তাফসীর একটিকেও ভুল বলে না, আর দুটি অর্থ কাছাকাছিও। কাউকে সালাম দেওয়া মানেই তাকে জানানো যে সে নিরাপদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blessings That Do Not Drift",
+          "bn": "যে বরকত ভেসে যায় না"
+        },
+        "p": [
+          {
+            "en": "Wa barakatin 'alayka, and blessings upon you. Al-Qurtubi explains barakat as favours that stay, and takes the word from the kneeling of a camel, its settling and remaining in one place. From the same root, he says, comes birka, a pool, because the water stays in it. Al-Baghawi defines baraka as the staying of good and points to the same kneeling camel. Everything around Nuh (AS) had been moving: the waves, the ship, the water draining away. What he is promised on the ground is good that settles and remains.",
+            "bn": "ওয়া বারাকাতিন আলাইকা, আর তোমার উপর বরকত। কুরতুবীর ব্যাখ্যায় বারাকাত হলো টিকে থাকা নিয়ামত। শব্দটি তিনি নেন উটের হাঁটু গেড়ে বসা থেকে, যেখানে উট এক জায়গায় স্থির হয়ে থেকে যায়। একই ধাতু থেকে এসেছে বিরকা, মানে জলাশয়, কারণ পানি সেখানে জমে থাকে। বাগাভীর সংজ্ঞায় বারাকা মানে কল্যাণের টিকে থাকা, তিনিও দেখান ওই বসে পড়া উটকে। নূহ (আঃ)-এর চারপাশে এতদিন সবই নড়ছিল: ঢেউ, নৌকা, নেমে যাওয়া পানি। মাটিতে পা রাখার সময় তাঁকে দেওয়া হলো এমন কল্যাণের কথা, যা থিতু হয়, থেকে যায়।"
+          },
+          {
+            "en": "What was that good? Al-Baghawi records one view that the blessing here is Allah's making his offspring the ones who remained until the Day of Resurrection, which echoes 37:77. Ma'arif al-Qur'an says he would prosper in peace, wealth and children. As-Sa'di looks wider than people. He reads those with you as the humans and also the pairs of other creatures carried on board, and says that Allah blessed them all, until they filled the regions of the earth and its sides.",
+            "bn": "সেই কল্যাণটা কী? বাগাভী একটি মত আনেন: এখানে বরকত মানে আল্লাহ তাঁর বংশধরদেরই কিয়ামত পর্যন্ত টিকিয়ে রেখেছেন। কথাটিতে ৩৭:৭৭ আয়াতের সুর আছে। মাআরিফুল কুরআন বলে, শান্তি, সম্পদ ও সন্তানে তিনি সমৃদ্ধ হবেন। সা'দীর দৃষ্টি মানুষ ছাড়িয়ে আরও দূরে যায়। তোমার সঙ্গে যারা আছে, এ কথায় তিনি মানুষের পাশাপাশি নৌকায় তোলা অন্য প্রাণীর জোড়াগুলোকেও ধরেন। তিনি বলেন, আল্লাহ সবার মধ্যেই বরকত দিলেন, শেষে তারা পৃথিবীর সব প্রান্ত ভরে ফেলল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nations Inside a Few People",
+          "bn": "অল্প কজনের ভেতরে বহু জাতি"
+        },
+        "p": [
+          {
+            "en": "Then the blessing widens: wa 'ala umamin mimman ma'ak, and upon nations from those with you. Yet 11:40 says that only a few believed with him. How can a few people be nations? At-Tabari answers that these are generations who would come from the offspring of those with him, from his own children. Ibn Jurayj and ad-Dahhak, in reports he carries, say it in a phrase: those not yet born. Al-Baghawi and al-Qurtubi supply the word offspring before nations. Ma'arif al-Qur'an says the people on board are called nations because nations would spring from them.",
+            "bn": "এরপর বরকতের পরিধি বাড়ে: ওয়া আলা উমামিম মিম্মাম মাআক, আর তোমার সঙ্গীদের থেকে আসা জাতিগুলোর উপর। অথচ ১১:৪০ আয়াত বলছে, তাঁর সঙ্গে ঈমান এনেছিল অল্প কজন। অল্প কজন মানুষ জাতি হয় কী করে? তাবারীর জবাব: এরা সেই প্রজন্ম, যারা আসবে তাঁর সঙ্গীদের বংশ থেকে, তাঁরই সন্তানদের থেকে। তাবারীর আনা বর্ণনায় ইবন জুরাইজ ও দাহহাক কথাটা ছোট করে বলেন: যারা তখনো জন্মায়নি। বাগাভী ও কুরতুবী জাতি শব্দের আগে বংশধর কথাটি বসিয়ে অর্থ পূর্ণ করেন। মাআরিফুল কুরআন বলে, নৌকার মানুষদের জাতি বলা হয়েছে, কারণ তাদের থেকেই জাতির পর জাতি বেরিয়ে আসবে।"
+          },
+          {
+            "en": "Who exactly stood behind him is a separate question. Al-Qurtubi relays from Qatada and others that no man or woman was aboard except from his offspring, while Ma'arif al-Qur'an says they were mostly his family, with a few other believers. The reflections on 11:40 and 37:77 set out the reports, and nothing is settled here. Al-Qurtubi also cites, without a chain, a saying of Ibn 'Abbas (RA) that Nuh is the lesser Adam.",
+            "bn": "তাঁর পেছনে ঠিক কারা দাঁড়িয়ে ছিলেন, সে প্রশ্ন আলাদা। কুরতুবী কাতাদা ও অন্যদের থেকে আনেন, নৌকায় তাঁর বংশধর ছাড়া কোনো পুরুষ বা নারী ছিল না। মাআরিফুল কুরআন বলে, বেশির ভাগই ছিলেন তাঁর পরিবারের, সঙ্গে আরও অল্প কজন মুমিন। বর্ণনাগুলো সাজানো আছে ১১:৪০ ও ৩৭:৭৭ আয়াতের আলোচনায়, এখানে কোনো মীমাংসা করা হচ্ছে না। কুরতুবী সনদ ছাড়া ইবন আব্বাস (রাঃ)-এর একটি কথাও আনেন: নূহ হলেন ছোট আদম।"
+          },
+          {
+            "en": "Muhammad ibn Ka'b al-Qurazi, reported by at-Tabari and cited by Ibn Kathir, al-Qurtubi and al-Baghawi, carries the phrase further still: every believing man and woman until the Day of Resurrection entered into that peace. At-Tabari writes that Allah had blessed these believers before He created them in their mothers' wombs and their fathers' loins. On this reading, a believer who recites the verse is hearing something said about them too.",
+            "bn": "মুহাম্মাদ ইবন কা'ব আল-কুরাযী কথাটাকে আরও দূরে নিয়ে যান। তাবারী তাঁর বর্ণনা এনেছেন, আর ইবন কাসীর, কুরতুবী ও বাগাভী তা উল্লেখ করেছেন: কিয়ামত পর্যন্ত প্রত্যেক মুমিন পুরুষ ও নারী সেই সালামের ভেতরে ঢুকে গেছে। তাবারী লেখেন, এই মুমিনদের আল্লাহ বরকত দিয়েছেন তাদের সৃষ্টি করারও আগে, মায়ের গর্ভে আর বাবার পিঠে আসার আগেই। এই পাঠে কোনো মুমিন যখন আয়াতটি পড়েন, তিনি নিজেকে নিয়ে বলা কথাও শোনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Second Umam Stands Apart",
+          "bn": "দ্বিতীয় 'উমাম' আলাদা দাঁড়ায়"
+        },
+        "p": [
+          {
+            "en": "The second group of nations is not placed under the blessing, and the grammar shows it. The first umam is governed by 'ala, upon. The second is umamun, in the nominative. Al-Baghawi says simply that this is a new beginning. Al-Qurtubi reads it as and there will be nations, and quotes al-Akhfash for a plain example: I spoke to Zayd, and 'Amr was sitting. 'Amr is in the scene, but he is not the one spoken to. In the same way these nations are announced, but the blessing is not pronounced over them.",
+            "bn": "দ্বিতীয় দলটিকে বরকতের নিচে রাখা হয়নি, বাক্যের গড়নেই তা ধরা পড়ে। প্রথম উমাম এসেছে আলা, অর্থাৎ উপর, শব্দের অধীনে। দ্বিতীয়টি উমামুন, কর্তার রূপে। বাগাভী সোজা বলে দেন, এখান থেকে নতুন কথা শুরু। কুরতুবী অর্থ করেন, আর কিছু জাতি হবে। সহজ একটা উদাহরণ তিনি আনেন আখফাশ থেকে: আমি যায়দের সঙ্গে কথা বললাম, আর আমর বসে ছিল। আমর দৃশ্যে আছে, কিন্তু কথাটা তার সঙ্গে হয়নি। এই জাতিগুলোর কথাও তেমনি ঘোষণায় আছে, কিন্তু বরকতের কথাটা তাদের উপর উচ্চারিত হয়নি।"
+          },
+          {
+            "en": "Sanumatti'uhum, We will give them enjoyment. At-Tabari explains: We will provide them in this life with what they enjoy until they reach their terms. Then a painful punishment from Us will touch them, which he places when they come to Allah, and al-Muyassar on the Day of Resurrection. As-Sa'di draws the link with the rescue: this saving does not prevent Us from bringing punishment on whoever disbelieves after it. Minna, from Us, stands twice in the verse, once with the peace and once with the punishment.",
+            "bn": "সানুমাত্তিউহুম, আমরা তাদের ভোগ করতে দেব। তাবারীর ব্যাখ্যা: মেয়াদ ফুরানো পর্যন্ত দুনিয়ায় তাদের ভোগের সামগ্রী দেব। তারপর আমাদের পক্ষ থেকে যন্ত্রণার আযাব তাদের ছোঁবে। তাবারীর মতে তা ঘটবে তারা আল্লাহর কাছে পৌঁছালে, মুয়াসসারের মতে কিয়ামতের দিন। উদ্ধারের সঙ্গে এর যোগটা দেখান সা'দী: এই বাঁচিয়ে দেওয়া আমাদের বাধা দেয় না, এরপর যে কুফরী করবে তার উপর শাস্তি নামাতে। মিন্না, আমাদের পক্ষ থেকে, আয়াতে এসেছে দুবার। একবার শান্তির সঙ্গে, একবার আযাবের সঙ্গে।"
+          },
+          {
+            "en": "Do those nations share in the blessing at all? Here the commentaries differ. For at-Tabari the blessed nations are the believers among the offspring, and the others are told of separately. Ma'arif al-Qur'an takes nations from those with you as the whole human race to come. Peace and blessing in this world are then like a feast open to friend and foe alike, and the last clause is needed to say that the salvation of the Hereafter is for believers only. On either reading, enjoying good things is no proof that Allah is pleased.",
+            "bn": "ওই জাতিগুলো কি বরকতের কোনো ভাগই পায় না? এখানে তাফসীরগুলোর কথা আলাদা। তাবারীর কাছে বরকত পাওয়া জাতি হলো বংশধরদের মধ্যকার মুমিনরা, অন্যদের কথা বলা হয়েছে আলাদা করে। মাআরিফুল কুরআন 'তোমার সঙ্গীদের থেকে আসা জাতি' বলতে ভবিষ্যতের গোটা মানবজাতিকেই বোঝে। দুনিয়ার শান্তি ও বরকত তখন এক খোলা দাওয়াতের মতো, যেখানে বন্ধু ও শত্রু সবাই বসে। তাই শেষ অংশটুকু দরকার হলো, এটা জানাতে যে আখিরাতের নাজাত শুধু মুমিনদের। যেভাবেই পড়ুন, ভালো জিনিস ভোগ করতে পারা আল্লাহর সন্তুষ্টির প্রমাণ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Hasan Recites On Through Hud",
+          "bn": "হাসান পড়ে চলেন সূরা হূদ"
+        },
+        "p": [
+          {
+            "en": "Which nations were these? The verse gives no names. At-Tabari carries two reports from al-Hasan that hear the rest of the surah in it. In one, whenever al-Hasan recited Surah Hud and finished this verse, he would say that Allah saved Nuh (AS) and those who believed, and the ones given enjoyment perished; then he said the same for the other prophets. In the second he says this was when Allah sent Hud (AS) to 'Ad: some believed, some denied, and the believers were saved. Then came Salih (AS) and Thamud, and so on.",
+            "bn": "কোন জাতি এরা? আয়াতে নাম নেই। তাবারী হাসান থেকে দুটি বর্ণনা আনেন, যেখানে সূরার বাকি অংশটাই যেন এর ভেতরে শোনা যায়। একটিতে আছে, সূরা হূদ পড়তে পড়তে হাসান যখনই আয়াতটি শেষ করতেন, বলতেন, আল্লাহ নূহ (আঃ) ও মুমিনদের বাঁচালেন, আর ভোগে মত্তরা ধ্বংস হলো। তারপর অন্য নবীদের বেলায়ও একই কথা বলতেন। দ্বিতীয়টিতে তিনি বলেন, এটা ঘটেছে যখন আল্লাহ আদ জাতির কাছে হূদ (আঃ)-কে পাঠালেন। কেউ ঈমান আনল, কেউ অস্বীকার করল, আর মুমিনরা রক্ষা পেল। এরপর সালিহ (আঃ) ও সামূদ, এভাবে একে একে নবীদের কথা।"
+          },
+          {
+            "en": "Heard this way, the verse is a hinge. 11:50 opens with 'Ad and 11:61 with Thamud, and in 11:65 Salih (AS) tells his people to enjoy themselves in their homes for three days, with a verb from the same root as sanumatti'uhum. Muhammad ibn Ka'b reads the clause more widely, as every disbeliever until the Day of Resurrection. Ibn Zayd describes the fork itself: they came down while Allah was pleased with them, and then He brought nations out of them, some shown mercy and some punished.",
+            "bn": "এভাবে শুনলে আয়াতটি দুই অংশের মাঝের কবজা। ১১:৫০ শুরু হয় আদকে দিয়ে, ১১:৬১ সামূদকে দিয়ে। আর ১১:৬৫ আয়াতে সালিহ (আঃ) তাঁর জাতিকে বলেন, নিজেদের ঘরে তিনটি দিন ভোগ করে নাও; সেখানকার ক্রিয়াটি সানুমাত্তিউহুমের একই ধাতুর। মুহাম্মাদ ইবন কা'ব অংশটিকে আরও ব্যাপক ধরেন: কিয়ামত পর্যন্ত প্রত্যেক কাফির। পথ যেখানে দুভাগ হলো, সে জায়গাটা দেখান ইবন যায়দ: তারা নামল, আল্লাহ তখন তাদের উপর সন্তুষ্ট। তারপর তাদের থেকে তিনি বহু জাতি বের করলেন, কেউ রহমত পেল, কেউ শাস্তি।"
+          },
+          {
+            "en": "This must be said plainly. The verse describes what the text describes: nations known to Allah, and an end that He alone brings. It licenses nothing against any living person or community. It names nobody, so no reader can point at a people or a neighbour and call them the second group. Nor does guilt pass down by blood. Ibn Jurayj, in at-Tabari, says the children who died when Nuh's people drowned did not perish for their fathers' sin; their term came with the drowning. That is his own explanation; 6:164 says that no soul bears another's burden.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করছে, তা-ই বর্ণনা করছে: এমন কিছু জাতি যাদের আল্লাহ জানেন, আর এমন পরিণতি যা কেবল তিনিই আনেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এখানে কারও নাম নেই, তাই কোনো জাতি বা প্রতিবেশীকে দেখিয়ে কেউ বলতে পারে না, এরাই সেই দ্বিতীয় দল। অপরাধ রক্তের সূত্রেও নামে না। তাবারীর আনা বর্ণনায় ইবন জুরাইজ বলেন, নূহের জাতির ডুবে যাওয়ার দিন যে শিশুরা মারা যায়, তারা বাবাদের গুনাহের কারণে ধ্বংস হয়নি; ডুবে যাওয়ার সঙ্গেই তাদের মেয়াদ এসে গিয়েছিল। এটি তাঁর নিজের ব্যাখ্যা। আর ৬:১৬৪ আয়াত বলে, কেউ অন্যের বোঝা বইবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ihbit, Heard Before by Adam",
+          "bn": "যে 'নেমে যাও' আদমও শুনেছিলেন"
+        },
+        "p": [
+          {
+            "en": "In 2:36 Adam (AS) and those with him are told ihbitu, go down, with a place to settle on the earth and mata', enjoyment for a time. In 2:38 it comes again with a promise: whoever follows My guidance, no fear will be on them, nor will they grieve. Nuh (AS) hears the same verb at a second beginning, with peace and blessings beside it, and again those who come after divide in two. The comparison is drawn here from the wording, though the saying about the lesser Adam sits close to it.",
+            "bn": "এ হুকুম আগেও একবার শোনা গেছে। ২:৩৬ আয়াতে আদম (আঃ) ও তাঁর সঙ্গে যারা ছিল তাদের বলা হলো ইহবিতূ, তোমরা নেমে যাও। সঙ্গে আছে পৃথিবীতে থাকার জায়গা, আর মাতা, কিছু সময়ের ভোগ। ২:৩৮ আয়াতে হুকুমটি আবার আসে একটি ওয়াদা নিয়ে: যে আমার হিদায়াত মেনে চলবে, তার কোনো ভয় নেই, সে দুঃখও পাবে না। নূহ (আঃ) একই ক্রিয়া শোনেন দ্বিতীয় এক শুরুর মুহূর্তে, পাশে শান্তি আর বরকত। পরে যারা আসবে তারা এবারও দুই ভাগ। তুলনাটা শব্দ মিলিয়ে এখানে টানা হলো, তবে ছোট আদমের কথাটি তার খুব কাছেই থাকে।"
+          },
+          {
+            "en": "The same division returns with Ibrahim (AS). When he asked for fruits for the believers of his city, the reply in 2:126 was that whoever disbelieves would be given enjoyment for a little, then forced to the punishment of the Fire. 57:26 says of the descendants of Nuh and Ibrahim together that some are guided and many are defiantly disobedient. A blessed ancestor is a gift; the answer to guidance is still each person's own.",
+            "bn": "একই ভাগ ফিরে আসে ইবরাহীম (আঃ)-এর বেলায়। নিজের শহরের মুমিনদের জন্য তিনি ফলমূল চেয়েছিলেন। ২:১২৬ আয়াতে জবাব এল, যে কুফরী করবে তাকেও অল্প কিছু ভোগ করতে দেওয়া হবে, তারপর ঠেলে দেওয়া হবে আগুনের শাস্তিতে। ৫৭:২৬ আয়াত নূহ ও ইবরাহীমের বংশধরদের একসঙ্গে ধরে বলে, কেউ হিদায়াত পেয়েছে, আর অনেকেই অবাধ্য। পূর্বপুরুষের বরকত একটা উপহার, কিন্তু হিদায়াতের ডাকে সাড়া দিতে হয় প্রত্যেককে নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Calendar Nobody Can Confirm",
+          "bn": "যে দিনপঞ্জি যাচাই করা যায় না"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir fills the days before this command from Muhammad ibn Ishaq: a wind that stilled the water, a window opened, a raven that did not return, a dove that came back with an olive leaf, and a date for the words go down. Ibn Ishaq himself gives the date of the ship's resting as a claim of the people of the Torah. The Qur'an gives none of these details, and they are not attributed there to the Prophet ﷺ. It stays a report, and no date is stated as fact.",
+            "bn": "এই হুকুমের আগের দিনগুলোর কথা ইবন কাসীর আনেন মুহাম্মাদ ইবন ইসহাক থেকে: একটা বাতাস পানিকে শান্ত করল, একটা জানালা খোলা হলো, একটা কাক আর ফিরল না, একটা কবুতর ফিরল জলপাইয়ের পাতা নিয়ে। আর নেমে যাওয়ার হুকুমের একটা তারিখও আছে। নৌকা থামার তারিখটা ইবন ইসহাক নিজেই তাওরাতের অনুসারীদের দাবি বলে জানান। এসব খুঁটিনাটি কুরআনে নেই, সেখানে নবী ﷺ-এর কথা বলেও উল্লেখ নেই। তাই এখানে এটি কেবল একটি বর্ণনা, কোনো তারিখকে সত্য বলে ধরা হচ্ছে না।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith to this verse. One general report, not tied to it, speaks of a greeting from Allah. In Sahih al-Bukhari (3820), from Abu Hurayra (RA), Gabriel tells the Prophet ﷺ to give Khadija (RA) a greeting from her Lord, with good news of a home in Paradise free of noise and toil. Al-Bukhari adds no grading, and the reflection on 35:35 gives the wording. The Arabic there is as-salam min rabbiha, peace from her Lord; our verse has salamin minna, peace from Us.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস জুড়ে দেয় না। আল্লাহর পক্ষ থেকে সালামের কথা আছে একটি সাধারণ বর্ণনায়, যা আয়াতটির সঙ্গে যুক্ত নয়। সহীহ বুখারীতে (৩৮২০) আবু হুরায়রা (রাঃ) থেকে এসেছে, জিবরীল নবী ﷺ-কে বলেন খাদীজা (রাঃ)-কে তাঁর রবের সালাম পৌঁছে দিতে, সঙ্গে জান্নাতে এমন এক ঘরের সুসংবাদ, যেখানে শোরগোল বা খাটুনি নেই। বুখারী আলাদা কোনো মান উল্লেখ করেননি, আর পুরো ভাষাটি আছে ৩৫:৩৫ আয়াতের আলোচনায়। সেখানকার আরবি আস-সালাম মির রাব্বিহা, তাঁর রবের পক্ষ থেকে সালাম। আমাদের আয়াতে সালামিম মিন্না, আমাদের পক্ষ থেকে সালাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Your First Steps Ashore",
+          "bn": "ডাঙায় আপনার প্রথম পা"
+        },
+        "p": [
+          {
+            "en": "The order of the passage is worth keeping. A prophet asks to be forgiven and shown mercy, and the next words he hears carry his name, peace and blessings. His honour is in that reply. Many people stand at a door like that after an illness, a bereavement or a long quarrel. The danger has passed, yet stepping out still frightens them. Ask Allah for safety first, and then for good that stays.",
+            "bn": "কথাগুলোর ক্রমটা মনে রাখার মতো। একজন নবী ক্ষমা আর রহমত চাইলেন, আর পরের কথাতেই শুনলেন নিজের নাম, শান্তি আর বরকত। তাঁর সম্মান ওই জবাবের মধ্যেই। অসুখ, প্রিয়জনের মৃত্যু বা লম্বা বিবাদের পর অনেকেই এমন এক দরজায় এসে দাঁড়ান। বিপদ কেটে গেছে, তবু বাইরে পা রাখতে ভয় করে। আয়াতের ক্রমটাই ধরুন। আগে আল্লাহর কাছে নিরাপত্তা চান, তারপর চান এমন কল্যাণ যা টিকে থাকে।"
+          },
+          {
+            "en": "The second half sits in the same sentence, so that relief does not turn into carelessness. Comfort after hardship can be a blessing, or only enjoyment for a term. What did your last rescue change in you? What are you passing on to those not yet born, beyond a name and a house? And when someone greets you with peace tomorrow, will you hear in it a little of what was said to Nuh (AS) before he came down?",
+            "bn": "দ্বিতীয় অংশটি এসেছে একই বাক্যে, স্বস্তি যেন গাফিলতিতে গড়িয়ে না যায়। কষ্টের পরের আরাম বরকত হতে পারে, আবার হতে পারে কেবল কিছুদিনের ভোগ। শেষবার বেঁচে ফিরে আপনার ভেতরে কী বদলেছে? যারা এখনো জন্মায়নি, নাম আর একটা বাড়ি ছাড়া তাদের জন্য কী রেখে যাচ্ছেন? আর কাল কেউ যখন আপনাকে সালাম দেবে, নামার আগে নূহ (আঃ)-কে যা বলা হয়েছিল, তার একটুখানি কি আপনি তাতে শুনতে পাবেন?"
+          }
+        ]
+      }
+    ]
+  },
   "11:49": {
     "sections": [
       {

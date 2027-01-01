@@ -74883,6 +74883,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let every departure remind you of the return to your Lord: say it as you set out, put right what you can, and carry good deeds for the longer road.",
     "lessonBn": "প্রতিটি যাত্রা আপনাকে রবের কাছে ফেরার কথা মনে করিয়ে দিক। রওনা হওয়ার সময় কথাটা বলুন, যা শুধরে নেওয়া যায় শুধরে নিন, আর লম্বা পথটার জন্য নেক আমল সঙ্গে নিন।"
+  },
+  "11:48": {
+    "reflectionEn": "The water has drained away and a prophet stands at the door of a ship. He has just asked to be forgiven and shown mercy. What he hears back is his own name, an order to go down, and two gifts to take with him: peace and blessings. They are for him and for nations nobody has met yet, who will come from the few people standing behind him. Then, in the same breath, comes another group: nations who will enjoy life for a while and then be touched by a painful punishment. None of them is named, so the verse gives me nobody to point at. It asks about me. I too live on ground someone was carried to. Is what I enjoy here a blessing, or only enjoyment?",
+    "reflectionBn": "পানি নেমে গেছে, নৌকার দরজায় দাঁড়িয়ে আছেন একজন নবী। একটু আগেই তিনি ক্ষমা আর রহমত চেয়েছেন। জবাবে শুনলেন নিজের নাম, নেমে যাওয়ার হুকুম, আর সঙ্গে নেওয়ার মতো দুটি উপহার: শান্তি ও বরকত। এ উপহার তাঁর জন্য, আবার এমন সব জাতির জন্যও যাদের কেউ তখনো দেখেনি, যারা আসবে তাঁর পেছনে দাঁড়ানো অল্প কজন মানুষ থেকে। সেই একই কথার ভেতরে এল আরেক দল: কিছু জাতি কিছুদিন জীবন ভোগ করবে, তারপর যন্ত্রণার আযাব তাদের ছুঁয়ে ফেলবে। তাদের কারও নাম বলা হয়নি, তাই আঙুল তোলার মতো কাউকে এ আয়াত আমার হাতে দেয় না। প্রশ্নটা আমাকেই। আমিও তো এমন মাটিতে বাস করি, যেখানে একদিন কাউকে বয়ে আনা হয়েছিল। এখানে যা ভোগ করছি, তা কি বরকত, নাকি শুধুই ভোগ?",
+    "pointsEn": [
+      "What was the last danger Allah brought me through, and what did I do with the first quiet day after it?",
+      "Which of the good things in my life has stayed and grown into more good, and which has only kept me entertained?",
+      "What am I handing on to people not yet born, apart from a name and some belongings?",
+      "Do I lean on the faith of my parents or my family as if it could stand in for my own?",
+      "When I greet someone with peace, do I mean that they are safe from me?"
+    ],
+    "pointsBn": [
+      "শেষ কোন বিপদ থেকে আল্লাহ আমাকে পার করে এনেছেন? তার পরের প্রথম শান্ত দিনটা আমি কীভাবে কাটিয়েছি?",
+      "আমার জীবনের কোন নিয়ামত টিকে থেকে আরও ভালোর জন্ম দিয়েছে, আর কোনটা শুধু আমাকে মাতিয়ে রেখেছে?",
+      "যারা এখনো জন্মায়নি, নাম আর কিছু সম্পত্তি ছাড়া তাদের জন্য আমি কী রেখে যাচ্ছি?",
+      "বাবা-মা বা পরিবারের ঈমানের উপর আমি কি এমনভাবে ভরসা করে আছি, যেন তা আমার নিজের ঈমানের জায়গা নিতে পারে?",
+      "কাউকে সালাম দেওয়ার সময় আমি কি সত্যিই বোঝাই যে আমার দিক থেকে সে নিরাপদ?"
+    ],
+    "lessonEn": "Being rescued is a beginning, not a guarantee. Step into the safety Allah gives you with gratitude and faith, and do not mistake a season of enjoyment for His blessing.",
+    "lessonBn": "বেঁচে ফেরা মানে নতুন শুরু, চিরদিনের নিশ্চয়তা নয়। আল্লাহর দেওয়া নিরাপত্তায় পা রাখুন শোকর আর ঈমান নিয়ে, আর কিছুদিনের ভোগকে তাঁর বরকত ভেবে ভুল করবেন না।"
   }
 };
 
