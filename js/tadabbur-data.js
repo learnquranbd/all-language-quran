@@ -76461,6 +76461,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When someone else's fall reaches you as a warning, do not say you are different; ask what you are preparing for yourself, and change it while you can.",
     "lessonBn": "অন্যের পতন যখন আপনার কাছে সতর্কবার্তা হয়ে আসে, তখন বলবেন না যে আপনি আলাদা। ভেবে দেখুন নিজের জন্য কী তৈরি করছেন, আর সময় থাকতে তা বদলে নিন।"
+  },
+  "60:13": {
+    "reflectionEn": "The surah began with a letter sent in secret to people who had driven the believers out. It ends by asking me once more whom I lean on. Do not give your loyalty to those whose way has earned Allah's anger, people who have stopped hoping for anything beyond this life. Then comes the picture of a grave, and someone who expects nothing from it ever again. I am not handed a name to hate; kindness to peaceful people was praised a few verses ago. I am handed a question about hope. Whose approval steers me? And do I live like someone waiting for a meeting after death, or like someone who believes that the earth closes over everything?",
+    "reflectionBn": "সূরাটি শুরু হয়েছিল গোপনে পাঠানো এক চিঠি দিয়ে। সে চিঠি গিয়েছিল তাদের কাছে, যারা মুমিনদের ঘরছাড়া করেছিল। শেষে এসে সূরা আমাকে আবার জিজ্ঞেস করছে, আমি কার উপর ভর দিই। যাদের পথ আল্লাহর গজব ডেকে এনেছে, এ জীবনের পরে যাদের আর কোনো আশা নেই, তাদের হাতে নিজের আনুগত্য তুলে দিয়ো না। তারপর সামনে আসে একটা কবর, আর এমন কেউ, যে সেখান থেকে আর কোনোদিন কিছুই আশা করে না। ঘৃণা করার জন্য কোনো নাম আমার হাতে দেওয়া হয়নি। শান্তিতে থাকা মানুষের সঙ্গে সদাচরণের প্রশংসা তো কয়েক আয়াত আগেই এসেছে। আমাকে দেওয়া হয়েছে আশা নিয়ে একটা প্রশ্ন। কার সন্তুষ্টি আমাকে চালায়? আমি কি এমন মানুষের মতো বাঁচি, যে মৃত্যুর পরে এক সাক্ষাতের অপেক্ষায় আছে? নাকি এমন কারও মতো, যে ভাবে মাটি চাপা পড়লেই সব শেষ?",
+    "pointsEn": [
+      "Whose approval do I protect most carefully, and what has it cost me before Allah?",
+      "If someone watched my week, would they guess that I expect to meet Allah?",
+      "When I stand at a grave, do I think of an ending or of a meeting still to come?",
+      "Have I ever used a verse about Allah's anger to look down on a person instead of examining myself?",
+      "Which good deed have I dropped because its reward is not visible in this life?"
+    ],
+    "pointsBn": [
+      "কার সন্তুষ্টি আমি সবচেয়ে যত্নে আগলে রাখি? আল্লাহর কাছে তার কী দাম আমাকে দিতে হয়েছে?",
+      "কেউ যদি আমার একটা সপ্তাহ দেখত, সে কি বুঝত যে আমি আল্লাহর সঙ্গে দেখা হওয়ার আশা রাখি?",
+      "কবরের পাশে দাঁড়ালে আমার মনে কী আসে, সব শেষ হয়ে যাওয়া, নাকি সামনে থাকা এক সাক্ষাৎ?",
+      "আল্লাহর গজবের কোনো আয়াত দিয়ে আমি কি কখনো নিজেকে যাচাই না করে অন্য কাউকে ছোট করেছি?",
+      "দুনিয়ায় ফল চোখে পড়ে না বলে কোন নেক আমলটা আমি ছেড়ে দিয়েছি?"
+    ],
+    "lessonEn": "Give your deepest loyalty only where hope in Allah and the Hereafter is alive, and live as someone who expects to meet Him.",
+    "lessonBn": "মনের গভীরতম আনুগত্য সেখানেই রাখুন, যেখানে আল্লাহ ও আখিরাতের আশা বেঁচে আছে, আর এমনভাবে বাঁচুন যেন তাঁর সঙ্গে দেখা হবেই।"
   }
 };
 

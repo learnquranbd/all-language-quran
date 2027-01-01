@@ -1350,5 +1350,161 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "60:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Closing Where It Opened",
+          "bn": "যেখানে শুরু, সেখানেই শেষ"
+        },
+        "p": [
+          {
+            "en": "Ya ayyuha alladhina amanu la tatawallaw qawman ghadiba Allahu 'alayhim: O you who have believed, do not take as allies a people with whom Allah is angry. This is the last verse of al-Mumtahanah, and Ibn Kathir hears the first verse in it. Allah forbids alliance with the disbelievers at the end of this surah, he says, just as He forbade it at the beginning. Al-Qurtubi passes on the same remark under 'it is said': Allah sealed the surah with what He opened it with.",
+            "bn": "ইয়া আইয়ুহাল্লাযীনা আমানূ লা তাতাওয়াল্লাও কাওমান গাদিবাল্লাহু আলাইহিম: হে মুমিনগণ, এমন সম্প্রদায়কে মিত্র বানিয়ো না, যাদের উপর আল্লাহর গজব পড়েছে। সূরা মুমতাহিনার এটিই শেষ আয়াত, আর ইবন কাসীর এর ভেতরে প্রথম আয়াতের সুর শোনেন। তিনি বলেন, কাফিরদের সঙ্গে মৈত্রী আল্লাহ সূরার শুরুতে যেমন নিষেধ করেছেন, শেষেও তেমনি করলেন। কুরতুবী 'বলা হয়েছে' বলে একই কথা আনেন: আল্লাহ যা দিয়ে সূরা শুরু করেছিলেন, তা দিয়েই শেষ করেছেন।"
+          },
+          {
+            "en": "On that account the closing words still look towards Hatib ibn Abi Balta'ah (RA), whose letter is told in the reflection on 60:1. Al-Qurtubi calls the verse an address to him and to others, and quotes Ibn 'Abbas (RA), without a chain: do not ally yourselves with them and do not give them your counsel. Between the two prohibitions the surah has placed the example of Ibrahim (AS), a hope of affection, a rule for emigrant women and a pledge.",
+            "bn": "এ কথা ধরলে শেষ বাক্যটিরও চোখ হাতিব ইবন আবি বালতাআ (রাঃ)-এর দিকে, যাঁর চিঠির ঘটনা ৬০:১ আয়াতের ভাবনায় বলা আছে। কুরতুবী বলেন, সম্বোধনটি তাঁকে এবং অন্যদেরও। সনদ ছাড়াই তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: তাদের সঙ্গে মৈত্রী করো না, তাদের হিতাকাঙ্ক্ষী পরামর্শদাতাও হয়ো না। দুই নিষেধের মাঝখানে সূরায় এসেছে ইবরাহীম (আঃ)-এর আদর্শ, ভালোবাসা ফিরে আসার আশা, হিজরত করে আসা নারীদের বিধান আর এক বাই'আত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A People Left Unnamed",
+          "bn": "যে সম্প্রদায়ের নাম বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "The verse says qawman, a people, and gives no name. The commentators supply several. At-Tabari says they were from among the Jews, and al-Baghawi also takes them to be the Jews; al-Qurtubi gives that first and traces it to Ibn Zayd. He then adds 'it is said' that they are the hypocrites, and from al-Hasan that they are the Jews and the Christians. In the words he quotes from Ibn 'Abbas (RA), the ones who despaired are the disbelievers of Quraysh.",
+            "bn": "আয়াতে আছে কাওমান, এক সম্প্রদায়। নাম বলা নেই। তাফসীরকারেরা কয়েকটি নাম দেন। তাবারী বলেন, তারা ইহুদিদের মধ্য থেকে। বাগাভীও ইহুদিদের কথাই বলেন। কুরতুবী এ মতটি আগে আনেন, আর তা ইবন যায়দের বলে জানান। তারপর 'বলা হয়েছে' বলে আনেন যে এরা মুনাফিক, আর হাসান থেকে আনেন যে এরা ইহুদি ও খ্রিস্টান। ইবন আব্বাস (রাঃ)-এর যে কথা তিনি উদ্ধৃত করেন, তাতে নিরাশ লোকগুলো কুরাইশের কাফির।"
+          },
+          {
+            "en": "Others widen it. Ibn Kathir reads the Jews, the Christians and the rest of the disbelievers with whom Allah is angry, and as-Sa'di says the phrase takes in every kind of disbeliever. The Muyassar names no community at all. Where a reason is given, it is what they did. Allah was angry with them only because of their disbelief, as-Sa'di writes, and the Muyassar says the same in a single word. At-Tabari speaks of people who rejected the Messenger ﷺ while knowing that he was a prophet. None of them makes a birth or a bloodline the cause.",
+            "bn": "অন্যরা পরিধি বাড়ান। ইবন কাসীরের পাঠে এরা ইহুদি, খ্রিস্টান এবং বাকি সব কাফির, যাদের উপর আল্লাহর গজব। সা'দী বলেন, কথাটা সব ধরনের কাফিরকে ধরে। মুয়াসসার কোনো সম্প্রদায়ের নামই নেয় না। যেখানে কারণ বলা আছে, সেখানে কারণ তাদের কাজ। সা'দী লেখেন, আল্লাহর গজব কেবল তাদের কুফরের কারণে। মুয়াসসারও এক শব্দে তা-ই বলে। তাবারী এমন লোকদের কথা বলেন, যারা রাসূল ﷺ-কে নবী জেনেও অস্বীকার করেছিল। জন্ম বা বংশকে কারণ বলেননি তাঁদের কেউই।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi also give a setting: some poor Muslims used to carry news of the believers to the Jews, keeping up ties with them and getting some of their fruit in return, and they were forbidden. Neither gives a chain or a source for it, so it is reported here as their explanation and not as an established occasion. The fault they describe is not friendliness. It is passing on a community's affairs for a small gain, as need can tempt anyone to do.",
+            "bn": "বাগাভী ও কুরতুবী একটা প্রেক্ষাপটও দেন। কিছু গরিব মুসলিম মুমিনদের খবর ইহুদিদের কাছে পৌঁছে দিতেন, তাদের সঙ্গে যোগাযোগ রাখতেন, বদলে তাদের কিছু ফলমূল পেতেন। তাই তাঁদের নিষেধ করা হয়। দুজনের কেউই এর সনদ বা উৎস দেননি। কথাটা তাই এখানে তাঁদের ব্যাখ্যা হিসেবে বলা হলো, প্রমাণিত শানে নুযূল হিসেবে নয়। যে দোষের কথা তাঁরা বলেন, তা মেলামেশা নয়। তা হলো সামান্য লাভের জন্য নিজেদের ভেতরের খবর পাচার করা, অভাবে পড়লে যে লোভ যে কারও হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Alliance, Not Ordinary Kindness",
+          "bn": "মৈত্রী মানা, সদাচার নয়"
+        },
+        "p": [
+          {
+            "en": "La tatawallaw is a prohibition of alliance, and the commentators gloss it by closeness of a particular kind. The Muyassar says: do not take them as friends and intimates, and Ibn Kathir asks how you could make them allies, friends and close companions when this is their state. As-Sa'di explains the danger: be wary of allying with them, for you would then go along with them in their wrong and their disbelief, and be deprived of the good of the Hereafter as they were.",
+            "bn": "লা তাতাওয়াল্লাও মানে মৈত্রী গড়ো না। তাফসীরকারেরা এর ব্যাখ্যা করেন বিশেষ এক ধরনের ঘনিষ্ঠতা দিয়ে। মুয়াসসার বলে, তাদের বন্ধু ও অন্তরঙ্গ সঙ্গী বানিয়ো না। ইবন কাসীর প্রশ্ন করেন, যাদের এই অবস্থা, তাদের তোমরা মিত্র, বন্ধু আর অন্তরঙ্গ বানাও কীভাবে? বিপদটা কোথায়, সা'দী তা খুলে বলেন। তাদের সঙ্গে মৈত্রী থেকে সাবধান থাকো, নইলে তাদের মন্দ কাজ ও কুফরে তোমরাও সায় দিয়ে বসবে, আর তাদের মতোই আখিরাতের কল্যাণ থেকে বঞ্চিত হবে।"
+          },
+          {
+            "en": "The same words occur in 58:14, which speaks of those who took as allies a people with whom Allah is angry, belonging neither to the one side nor to the other. There it is a portrait; here it is a command to believers not to become that portrait. The limit has already been drawn inside this surah. 60:8 says Allah does not forbid kindness and justice towards those who did not fight you over religion or drive you from your homes, and 60:9 ties the ban on alliance to those who did. The reflection on 60:8 sets out both.",
+            "bn": "একই কথা আছে ৫৮:১৪ আয়াতে। সেখানে এমন লোকদের কথা, যারা আল্লাহর গজবে পড়া এক সম্প্রদায়কে মিত্র বানিয়েছিল, অথচ তারা না ছিল এ দলের, না ও দলের। সেখানে তা একটা ছবি, এখানে মুমিনদের প্রতি আদেশ: তোমরা ওই ছবির মানুষ হয়ো না। সীমাটা এ সূরার ভেতরেই আগে টানা হয়ে গেছে। ৬০:৮ বলে, যারা দ্বীন নিয়ে তোমাদের সঙ্গে লড়েনি, ঘর থেকেও বের করেনি, তাদের প্রতি সদাচার ও ইনসাফ আল্লাহ নিষেধ করেন না। আর ৬০:৯ মৈত্রীর নিষেধকে বাঁধে তাদের সঙ্গে, যারা তা করেছিল। ৬০:৮ আয়াতের ভাবনায় দুটোই আলোচনা করা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Giving Up Looked Like",
+          "bn": "আশা ছাড়ার চেহারা কেমন"
+        },
+        "p": [
+          {
+            "en": "Qad ya'isu mina l-akhirah: they have despaired of the Hereafter. Despaired of what in it? At-Tabari's own wording is the reward and honour Allah gives there, and Ibn Kathir says its reward and its bliss, in Allah's judgement. Qatadah, in at-Tabari, says something starker: they despaired of being raised at all. As-Sa'di keeps both. They have been deprived of its good and have no share in it; or the sense may be that they denied it, and then it is no surprise that they go boldly into what angers Allah.",
+            "bn": "কাদ ইয়াইসূ মিনাল আখিরাহ: আখিরাত থেকে তারা নিরাশ হয়ে গেছে। আখিরাতের কোন জিনিস থেকে? তাবারীর নিজের কথায়, সেখানে আল্লাহ যে সওয়াব ও সম্মান দেন, তা থেকে। ইবন কাসীর বলেন, আল্লাহর ফয়সালায় তারা এর সওয়াব ও নিয়ামত থেকে নিরাশ। তাবারীর বর্ণনায় কাতাদার কথা আরও কঠিন: আবার জীবিত হওয়ার আশাই তারা ছেড়ে দিয়েছে। সা'দী দুটো অর্থই রাখেন। এক, আখিরাতের কল্যাণ থেকে তারা বঞ্চিত, সেখানে তাদের কোনো অংশ নেই। দুই, তারা আখিরাতকেই অস্বীকার করেছে। আর তা করলে আল্লাহকে অসন্তুষ্ট করার কাজে তাদের দুঃসাহস দেখে অবাক হওয়ার কিছু থাকে না।"
+          },
+          {
+            "en": "Al-Qurtubi preserves, from Ibn Mas'ud (RA) and again without a chain, a reading that turns despair into a habit: they gave up working for the Hereafter and preferred this world. Nothing has to be said aloud for that to be true. A person can affirm the next life in words and plan every day as though it were not coming. The verse is describing disbelievers, and that line should not be blurred. Yet as-Sa'di draws his warning for the believers who are being addressed: ally yourselves with people who lack that hope, and their loss may become yours.",
+            "bn": "কুরতুবী ইবন মাসউদ (রাঃ) থেকে একটা ব্যাখ্যা ধরে রেখেছেন, এটিও সনদ ছাড়া। তাতে নিরাশা একটা অভ্যাসের চেহারা পায়: তারা আখিরাতের জন্য আমল ছেড়ে দিয়েছে, দুনিয়াকেই বেছে নিয়েছে। এটা সত্য হতে মুখে কিছু বলা লাগে না। মানুষ মুখে পরকাল মানতে পারে, অথচ প্রতিটা দিন এমনভাবে সাজাতে পারে যেন তা আসবেই না। আয়াত কাফিরদের কথাই বলছে, সেই সীমারেখা মুছে ফেলা ঠিক নয়। তবু সা'দী সতর্কবাণীটা টানেন সম্বোধিত মুমিনদের জন্যই: যাদের এ আশা নেই তাদের সঙ্গে মৈত্রী গড়লে তাদের ক্ষতি তোমাদেরও হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Living Beside the Grave",
+          "bn": "কবরের পাশে জীবিত মানুষ"
+        },
+        "p": [
+          {
+            "en": "Then the comparison: kama ya'isa l-kuffaru min ashabi l-qubur, as the disbelievers have despaired of the people of the graves. Ibn Kathir says there are two views. In the first, the disbelievers are alive and the graves hold their relatives. They have lost hope of ever being together with them again, because they believe in no raising. At-Tabari relays this direction from Ibn 'Abbas (RA), Qatadah and ad-Dahhak: the living have despaired that the dead will return to them. Ibn 'Abbas and ad-Dahhak add: or that Allah will raise them. Al-Hasan puts it briefly: the living disbelievers have despaired of the dead.",
+            "bn": "এরপর উপমা: কামা ইয়াইসাল কুফফারু মিন আসহাবিল কুবূর, যেমন কাফিররা কবরবাসীদের ব্যাপারে নিরাশ হয়েছে। ইবন কাসীর বলেন, এতে দুটি মত। প্রথম মতে কাফিররা জীবিত, আর কবরে শুয়ে আছে তাদের আত্মীয়রা। তাদের সঙ্গে আবার কখনো একত্র হওয়ার আশা এরা হারিয়েছে, কারণ পুনরুত্থানে এদের বিশ্বাস নেই। তাবারী এ দিকের ব্যাখ্যা আনেন ইবন আব্বাস (রাঃ), কাতাদা ও দাহহাক থেকে: মৃতরা তাদের কাছে ফিরে আসবে, জীবিতরা সে আশা ছেড়ে দিয়েছে। ইবন আব্বাস (রাঃ) ও দাহহাকের কথায় আরও আছে: আল্লাহ তাদের আবার জীবিত করবেন, সে আশাও নেই। হাসান বলেন সংক্ষেপে: জীবিত কাফিররা মৃতদের ব্যাপারে নিরাশ।"
+          },
+          {
+            "en": "A second report from Qatadah in at-Tabari adds a detail: the disbeliever hopes neither to meet his dead nor for any reward in losing him. Al-Qurtubi, still on this reading, cites Ibn 'Arafah, who identifies these as the people who said that nothing destroys us but time, the saying discussed in the reflection on 45:24. So the grave here is a closed door. The verse says that those it describes look at the whole Hereafter in the way a mourner without hope looks at the ground.",
+            "bn": "তাবারীতে কাতাদার আরেকটি বর্ণনা একটু বাড়তি কথা জোড়ে: কাফির তার মৃতের সঙ্গে দেখা হওয়ার আশা করে না, তাকে হারানোর জন্য কোনো সওয়াবের আশাও করে না। এ পাঠেই কুরতুবী ইবন আরাফার কথা আনেন। তাঁর মতে এরা সেই লোক, যারা বলেছিল, সময় ছাড়া আর কিছুই আমাদের ধ্বংস করে না। ৪৫:২৪ আয়াতের ভাবনায় কথাটির আলোচনা আছে। কবর তাই এখানে বন্ধ দরজা। এমন আশাহীন শোকার্ত মানুষ মাটির দিকে যেভাবে তাকায়, আয়াতে বর্ণিত লোকেরা গোটা আখিরাতের দিকে সেভাবেই তাকায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Buried Who Now Know",
+          "bn": "কবরে গিয়ে যারা জেনেছে"
+        },
+        "p": [
+          {
+            "en": "In the second view nobody is standing outside. The disbelievers are themselves the people of the graves, and they are the ones who have despaired. Ibn Kathir quotes Ibn Mas'ud (RA): as this disbeliever despairs when he dies, sees his recompense with his own eyes and comes to know it. He lists Mujahid, 'Ikrimah, Muqatil, Ibn Zayd, al-Kalbi and Mansur on this side. At-Tabari gives Mujahid's words: they despaired of the reward of the Hereafter once their deeds had become clear to them and they had seen the Fire.",
+            "bn": "দ্বিতীয় মতে বাইরে কেউ দাঁড়িয়ে নেই। কাফিররা নিজেরাই কবরবাসী, আর নিরাশ হয়েছে তারাই। ইবন কাসীর ইবন মাসউদ (রাঃ)-এর কথা আনেন: এই কাফির যেমন নিরাশ হয়, যখন সে মারা যায়, নিজের প্রতিদান চোখে দেখে আর তা জেনে ফেলে। এ পক্ষে তিনি নাম নেন মুজাহিদ, ইকরিমা, মুকাতিল, ইবন যায়দ, কালবী ও মানসূরের। তাবারী মুজাহিদের কথাটি দেন: নিজেদের আমল যখন তাদের সামনে স্পষ্ট হয়ে গেল আর তারা আগুন দেখল, তখন আখিরাতের সওয়াব থেকে তারা নিরাশ হলো।"
+          },
+          {
+            "en": "The object of that despair shifts a little from voice to voice. For Mansur it is any good, after seeing punishment and humiliation; for al-Kalbi it is Paradise, when they saw their seat in the Fire. Al-Baghawi relays from Mujahid that on entering their graves they despaired of Allah's mercy, while al-Qurtubi has Mujahid say that they despaired of returning to the world. The Muyassar places this reading first, calling it certain knowledge that they have no share in that mercy, and then allows the other with a plain 'or'.",
+            "bn": "কী থেকে নিরাশ, তা একেকজনের কথায় একটু একটু বদলায়। মানসূরের মতে যেকোনো কল্যাণ থেকে, আযাব ও লাঞ্ছনা দেখার পর। কালবীর মতে জান্নাত থেকে, যখন তারা আগুনে নিজেদের আসন দেখল। বাগাভী মুজাহিদ থেকে আনেন, কবরে ঢুকেই তারা আল্লাহর রহমত থেকে নিরাশ হলো। আর কুরতুবীর বর্ণনায় মুজাহিদ বলেন, তারা দুনিয়ায় ফেরার আশা ছেড়ে দিল। মুয়াসসার এ পাঠটিকেই আগে রাখে: তারা নিশ্চিতভাবে জেনে গেছে যে সে রহমতে তাদের কোনো অংশ নেই। তারপর সোজা একটা 'অথবা' দিয়ে অন্য পাঠটিরও জায়গা রাখে।"
+          },
+          {
+            "en": "Al-Kalbi's seat in the Fire recalls a sound hadith, though none of the commentaries read here attaches it, or any other, to this verse. Al-Bukhari records from 'Abdullah ibn 'Umar (RA), number 1379, that whoever dies is shown his place morning and evening, in Paradise or in the Fire, and told that it is his until the Resurrection. The reflection on 40:46 gives the wording. It is a general narration. Beside this verse it shows two kinds of certainty in the grave, and only one of them is despair.",
+            "bn": "কালবীর বলা 'আগুনে আসন' একটা সহীহ হাদীস মনে করিয়ে দেয়। তবে এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে সেটি বা অন্য কোনো হাদীস জোড়েনি। বুখারী আবদুল্লাহ ইবন উমর (রাঃ) থেকে আনেন, নম্বর ১৩৭৯: যে মারা যায়, তাকে সকাল-সন্ধ্যায় তার জায়গা দেখানো হয়, জান্নাতে বা আগুনে, আর বলা হয় কিয়ামত পর্যন্ত এটাই তার। পুরো কথাটি আছে ৪০:৪৬ আয়াতের ভাবনায়। এটি সাধারণ বর্ণনা। এ আয়াতের পাশে রাখলে দেখা যায়, কবরে নিশ্চিত জানা দুই রকমের, আর তার মধ্যে নিরাশা কেবল একটি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Single Out the Disbelievers?",
+          "bn": "শুধু কাফিরদের কথা কেন?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari chooses the second view and explains why. The dead will not come back to this world or be raised before the Hour, and about that everyone has given up hope, believers and disbelievers alike. Why, then, would the verse single out the disbelievers for it, when the believers share it? For him the comparison must name something that belongs to the disbelievers only, and that is having lost hope of Allah's reward and honour.",
+            "bn": "তাবারী দ্বিতীয় মতটি বেছে নেন, কারণও বলেন। মৃতরা এ দুনিয়ায় ফিরবে না, কিয়ামতের আগে তাদের আবার জীবিতও করা হবে না। এ ব্যাপারে সবাই আশা ছেড়েছে, মুমিনও, কাফিরও। তাহলে মুমিনরাও যখন এতে শরিক, আয়াত কেন শুধু কাফিরদের কথা বলবে? তাঁর যুক্তিতে উপমায় এমন কিছু থাকতে হবে, যা কেবল কাফিরদেরই। আর তা হলো আল্লাহর সওয়াব ও সম্মানের আশা হারানো।"
+          },
+          {
+            "en": "Ibn Kathir reports that choice and does not say which view he himself prefers. His wording of the first view also differs from the form at-Tabari answers: he speaks of being joined with the dead afterwards, and gives unbelief in the raising as the reason for the despair. Put that way, a believer does not share it, since he expects that meeting. Al-Qurtubi and the Muyassar likewise leave both readings on the page.",
+            "bn": "ইবন কাসীর এ পছন্দের কথা জানান, কিন্তু নিজে কোনটিকে এগিয়ে রাখেন তা বলেন না। প্রথম মতটি তিনি যেভাবে বলেন, তাবারী যে কথার জবাব দিয়েছেন তার সঙ্গে সেটা পুরো মেলেও না। তিনি বলেন মৃতদের সঙ্গে পরে একত্র হওয়ার কথা, আর নিরাশার কারণ হিসেবে দেখান পুনরুত্থানে অবিশ্বাস। এভাবে বললে মুমিন এতে শরিক নয়, কারণ সে তো ওই সাক্ষাতের আশায় আছে। কুরতুবী ও মুয়াসসারও দুটি পাঠই রেখে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What He Said at al-Baqi'",
+          "bn": "আল-বাকী'তে তিনি যা বলতেন"
+        },
+        "p": [
+          {
+            "en": "How does someone who hopes speak to the people of the graves? Muslim records from 'A'ishah (RA), number 974, that the Messenger of Allah ﷺ would go out towards the end of the night to al-Baqi' and say: \"Peace be upon you, abode of a people who are believers. What you were promised would come to you tomorrow, you receiving it after some delay; and God willing we shall join you. O Allah, grant forgiveness to the inhabitants of Baqi' al-Gharqad.\" This too is a general narration, not reported about this verse.",
+            "bn": "যার আশা আছে, সে কবরবাসীদের সঙ্গে কীভাবে কথা বলে? মুসলিম আয়েশা (রাঃ) থেকে আনেন, নম্বর ৯৭৪: আল্লাহর রাসূল ﷺ রাতের শেষ দিকে আল-বাকী'তে যেতেন আর বলতেন: \"তোমাদের উপর শান্তি বর্ষিত হোক, হে মুমিনদের আবাস। তোমাদের যা ওয়াদা করা হয়েছিল, আগামীকাল তা তোমাদের কাছে আসবে, কিছুটা দেরির পর তোমরা তা পাবে। আর আল্লাহ চাইলে আমরাও তোমাদের সঙ্গে মিলিত হব। হে আল্লাহ, বাকী'উল গারকাদের বাসিন্দাদের ক্ষমা করুন।\" (আমাদের অনুবাদ) এটিও সাধারণ বর্ণনা, এ আয়াত সম্পর্কে বলা নয়।"
+          },
+          {
+            "en": "Every phrase of it stands opposite the despair in 60:13. The dead are greeted, they have a promise still to receive, the living expect to join them, and there is something left to ask on their behalf. Qatadah said the disbeliever hopes for no reward in his loss; al-Bukhari 6424, told in the reflection on 6:137, promises Paradise to the believer who bears such a loss patiently. None of this forbids tears. A grieving person is not the one this verse describes, and Ya'qub (AS), who wept, told his sons in 12:87 not to despair.",
+            "bn": "এর প্রতিটি কথা ৬০:১৩ আয়াতের নিরাশার উল্টো দিকে দাঁড়িয়ে। মৃতদের সালাম দেওয়া হচ্ছে, তাদের একটা ওয়াদা পাওয়া বাকি, জীবিতরা তাদের সঙ্গে মিলিত হওয়ার আশায় আছে, আর তাদের জন্য এখনো কিছু চাওয়ার আছে। কাতাদা বলেছিলেন, কাফির প্রিয়জন হারিয়ে কোনো সওয়াবের আশা করে না। আর বুখারীর ৬৪২৪ নম্বর হাদীসে, যা ৬:১৩৭ আয়াতের ভাবনায় আছে, এমন শোকে ধৈর্য ধরা মুমিনের জন্য জান্নাতের ওয়াদা। এর কোনোটিই কান্না নিষেধ করে না। শোকে ভেঙে পড়া মানুষের কথা এ আয়াতে নেই। ইয়াকুব (আঃ) কেঁদেছিলেন, আর তিনিই ১২:৮৭ আয়াতে ছেলেদের নিরাশ হতে মানা করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nobody Alive Is Named",
+          "bn": "জীবিত কারও নাম নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes, and it licenses nothing against any living person or community. The verse itself names nobody, and no reader may pin Allah's anger on a neighbour, a colleague or a people today. Who dies without hope is known to Allah. The surah that ends here has already commended fairness towards those who live in peace with us, and it opened a hope, in 60:7, that former enemies might become dear.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি এতে নেই। আয়াত নিজে কারও নাম নেয়নি। তাই আজকের কোনো প্রতিবেশী, সহকর্মী বা জাতির গায়ে আল্লাহর গজবের ছাপ মেরে দেওয়ার অধিকার কোনো পাঠকের নেই। কে আশা ছাড়া মারা যায়, তা আল্লাহই জানেন। যে সূরা এখানে শেষ হচ্ছে, সে তো শান্তিতে থাকা মানুষের প্রতি ইনসাফের প্রশংসা আগেই করেছে। ৬০:৭ আয়াতে এ আশাও দেখিয়েছে যে একদিনের শত্রু আপন হয়ে যেতে পারে।"
+          },
+          {
+            "en": "What is left is a question for the one addressed, you who have believed. Whose good opinion would I buy with something entrusted to me? Hatib (RA) feared for his family, and the poor men in the commentators' account wanted fruit; the pressures are ordinary ones. Ibn Mas'ud's (RA) gloss asks the harder thing: has my work for the Hereafter quietly stopped? A small deed done today for a reward I cannot yet see, or a prayer for someone already buried, is an answer. Both belong to a person who still expects the meeting.",
+            "bn": "এরপর যা থাকে, তা সম্বোধিত মানুষটির জন্যই একটা প্রশ্ন, হে মুমিনগণ বলে যাকে ডাকা হলো। আমার কাছে রাখা কোনো আমানতের দামে আমি কার সুনজর কিনতে চাইব? হাতিব (রাঃ) পরিবারের জন্য ভয় পেয়েছিলেন, আর তাফসীরকারদের বর্ণনার গরিব মানুষগুলো চেয়েছিলেন কিছু ফল। চাপগুলো খুবই চেনা। ইবন মাসউদ (রাঃ)-এর ব্যাখ্যা আরও কঠিন কথাটা জিজ্ঞেস করে: আখিরাতের জন্য আমার আমল কি চুপচাপ থেমে গেছে? যে সওয়াব এখনো চোখে দেখি না, তার জন্য আজ ছোট একটা নেক কাজ, কিংবা কবরে শুয়ে থাকা কারও জন্য একটা দোয়া, এটাই জবাব। দুটোই সেই মানুষের কাজ, যে এখনো সাক্ষাতের আশা রাখে।"
+          }
+        ]
+      }
+    ]
   }
 });
