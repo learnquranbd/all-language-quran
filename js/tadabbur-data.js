@@ -73683,6 +73683,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When people turn away from the good you bring, do not turn bitter and do not stop. Say that Allah is enough for you, rely on Him, and carry on.",
     "lessonBn": "আপনার আনা ভালো থেকে মানুষ মুখ ফিরিয়ে নিলে মন তেতো করবেন না, থেমেও যাবেন না। বলুন, আল্লাহই আমার জন্য যথেষ্ট; তাঁর উপর ভরসা করে এগিয়ে চলুন।"
+  },
+  "3:101": {
+    "reflectionEn": "A warning has just been given, and now comes a question: how could you disbelieve? It is put to people who believe. Then it points to what they have close at hand. The verses of Allah are being recited to them, and His Messenger ﷺ is among them. I was not there to see him. Yet the same verses are still recited, and what he taught is still with us. So the question reaches me too, and I can hear care in it: look at what you have been given before you let go of it. Then the verse says where firmness comes from. Whoever holds on to Allah has been guided to a straight path. My own strength was never the thing I was told to hold.",
+    "reflectionBn": "একটু আগে একটা সতর্কবাণী এসেছে, এবার এল প্রশ্ন: তোমরা কুফরি করবে কী করে? প্রশ্নটা করা হচ্ছে তাদের, যারা ঈমান এনেছে। এরপর দেখিয়ে দেওয়া হচ্ছে তাদের হাতের কাছেই কী আছে। আল্লাহর আয়াত তাদের পড়ে শোনানো হচ্ছে, আর তাঁর রাসূল ﷺ আছেন তাদেরই মাঝে। তাঁকে দেখার সৌভাগ্য আমার হয়নি। তবু সেই আয়াত আজও পড়া হয়, তাঁর শেখানো পথও আমাদের কাছে আছে। তাই প্রশ্নটা আমার কাছেও পৌঁছায়, আর তাতে আমি মমতার সুর শুনি: ছেড়ে দেওয়ার আগে একবার দেখো, তোমাকে কী দেওয়া হয়েছে। এরপর আয়াত বলে দেয় দৃঢ়তা আসে কোথা থেকে। যে আল্লাহকে আঁকড়ে ধরে, সে সরল পথের দিশা পেয়ে গেছে। নিজের শক্তিকে আঁকড়ে ধরতে আমাকে কখনো বলা হয়নি।",
+    "pointsEn": [
+      "When did I last listen to the Qur'an as something being recited to me, and not as a sound in the background?",
+      "Which teaching of the Prophet ﷺ do I know well but keep at a distance from my daily life?",
+      "When my faith feels weak, what do I reach for first, and does it bring me nearer to Allah?",
+      "Is there someone with honest doubts whom I have judged, when I could have sat with them and listened?",
+      "What is one small, regular way I can hold on to Allah this week, even on a tired day?"
+    ],
+    "pointsBn": [
+      "কুরআন আমাকেই শোনানো হচ্ছে, এই অনুভূতি নিয়ে শেষ কবে শুনেছি? নাকি তা শুধু পেছনে বাজতে থাকা আওয়াজ হয়ে আছে?",
+      "নবী ﷺ-এর কোন শিক্ষাটা আমি ভালো করেই জানি, অথচ রোজকার জীবন থেকে দূরে সরিয়ে রেখেছি?",
+      "ঈমান দুর্বল লাগলে আমি সবার আগে কীসের দিকে হাত বাড়াই? তা কি আমাকে আল্লাহর কাছে নিয়ে যায়?",
+      "কারও মনে সত্যিকারের সংশয় আছে জেনে আমি কি তাকে বিচার করে বসেছি, যখন পাশে বসে তার কথা শুনতে পারতাম?",
+      "এ সপ্তাহে ক্লান্ত দিনেও আল্লাহকে আঁকড়ে থাকার কোন ছোট আমলটা আমি নিয়মিত করতে পারি?"
+    ],
+    "lessonEn": "When your faith feels shaken, go back to what Allah has left within reach, His Book and the way of His Messenger ﷺ, and hold on to Him, not to your own strength.",
+    "lessonBn": "ঈমান নড়বড়ে লাগলে আল্লাহ যা হাতের নাগালে রেখেছেন, তাঁর কিতাব আর তাঁর রাসূল ﷺ-এর পথ, সেখানেই ফিরে যান; আর নিজের শক্তিকে নয়, আঁকড়ে ধরুন আল্লাহকে।"
   }
 };
 

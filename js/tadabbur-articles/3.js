@@ -8115,6 +8115,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:101": {
+    "sections": [
+      {
+        "h": {
+          "en": "A How for Those Who Believe",
+          "bn": "ঈমানদারদেরই এ প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Wa-kayfa takfuruna wa-antum tutla 'alaykum ayatu Allahi wa-fikum rasuluh: and how could you disbelieve, while the verses of Allah are recited to you and His Messenger is among you? The warning of 3:100 was a condition: obey that party, and they will turn you back. This verse asks how such a thing could come about at all. At-Tabari fills in who is being spoken to: O believers, how could you disbelieve after your faith in Allah and His Messenger, and turn back on your heels?",
+            "bn": "ওয়া কাইফা তাকফুরূনা ওয়া আনতুম তুতলা আলাইকুম আয়াতুল্লাহি ওয়া ফীকুম রাসূলুহ: তোমরা কী করে কুফরি করবে, যখন আল্লাহর আয়াত তোমাদের পড়ে শোনানো হচ্ছে আর তাঁর রাসূল আছেন তোমাদেরই মাঝে? ৩:১০০ আয়াতের সতর্কবাণী ছিল শর্তের আকারে: ওই দলের কথা মানলে তারা তোমাদের ফিরিয়ে দেবে। এ আয়াত জিজ্ঞেস করছে, এমনটা আদৌ ঘটবে কী করে? কাদের বলা হচ্ছে, তাবারী তা খুলে বলেন: হে মুমিনরা, আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান আনার পর তোমরা কীভাবে কুফরি করবে, কীভাবে উল্টো পায়ে ফিরে যাবে?"
+          },
+          {
+            "en": "The opening has been heard before in the Qur'an. In 2:28 the words are kayfa takfuruna bi-Llah, and the argument there is life itself: you were lifeless, and He gave you life. The reflection on that verse follows it. Here the argument is different. The believers are told to look at what is happening around them, a recitation they can hear and a Messenger ﷺ they can see. The question rests on what has already reached them.",
+            "bn": "এমন শুরু কুরআনে আগেও শোনা গেছে। ২:২৮ আয়াতে আছে কাইফা তাকফুরূনা বিল্লাহ। সেখানে যুক্তি হলো জীবন নিজেই: তোমরা প্রাণহীন ছিলে, তিনি তোমাদের প্রাণ দিলেন। ওই আয়াতের আলোচনায় সে কথা আছে। এখানে যুক্তিটা অন্য। মুমিনদের বলা হচ্ছে নিজেদের চারপাশে তাকাতে। সেখানে এক তিলাওয়াত, যা তারা কানে শুনছে, আর একজন রাসূল ﷺ, যাঁকে তারা চোখে দেখছে। যা তাদের কাছে পৌঁছে গেছে, তার উপরেই প্রশ্নটা দাঁড়িয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Far From You, or No Excuse",
+          "bn": "বহু দূরের কথা, নাকি ওজরহীন?"
+        },
+        "p": [
+          {
+            "en": "What tone does this how carry? Al-Qurtubi says it is spoken by way of wonder. Al-Baghawi rewords it as why: and why would you disbelieve? Ibn Kathir hears confidence in the believers: disbelief is far from you, and may you be kept clear of it, since the verses of Allah come down on His Messenger night and day, and he recites them and conveys them to you. As-Sa'di is close to him. The verse, he says, names the greatest cause of the believers' firmness, and shows that their being shaken is among the most unlikely of things.",
+            "bn": "এই 'কী করে' কোন সুরে বলা? কুরতুবী বলেন, এখানে বিস্ময় প্রকাশ করা হয়েছে। বাগাভী কথাটাকে 'কেন' দিয়ে বোঝান: তোমরা কেনই বা কুফরি করবে? ইবন কাসীর শোনেন মুমিনদের প্রতি আস্থা। কুফর তোমাদের থেকে দূরে, তোমরা তা থেকে মুক্ত থাকো। কারণ রাতদিন আল্লাহর আয়াত তাঁর রাসূলের উপর নাযিল হচ্ছে, আর তিনি তা তোমাদের পড়ে শোনাচ্ছেন, পৌঁছে দিচ্ছেন। সা'দীর কথাও এর কাছাকাছি। তাঁর মতে মুমিনদের ঈমানে অটল থাকার সবচেয়ে বড় কারণটি আয়াতে বলা হয়েছে, আর তাদের টলে যাওয়া সবচেয়ে অসম্ভব ব্যাপারগুলোর একটি।"
+          },
+          {
+            "en": "At-Tabari hears something sterner. What excuse would you have before your Lord, he paraphrases, for denying your Prophet ﷺ and going back to the ways of your Jahiliyyah, if you were to do it, with these clear proofs in front of you? He keeps the if: nobody is said to have done it. Ibn Kathir sets 57:8 beside this verse, where both things meet in a question: why do you not believe in Allah, while the Messenger calls you to believe in your Lord? Reassurance and warning can both be heard.",
+            "bn": "তাবারী শোনেন আরও কড়া সুর। তাঁর ভাষায় কথাটা এমন: এত স্পষ্ট প্রমাণ সামনে থাকার পরও যদি তোমরা তোমাদের নবী ﷺ-কে অস্বীকার কর, জাহিলিয়াতের রীতিতে ফিরে যাও, তবে রবের সামনে কী ওজর দেখাবে? 'যদি' কথাটা তিনি ধরে রাখেন। কেউ এমন করে ফেলেছে, তা বলা হচ্ছে না। ইবন কাসীর এ আয়াতের পাশে রাখেন ৫৭:৮ আয়াত। সেখানেও একটা প্রশ্নের ভেতর দুটো কথাই মিলেছে: তোমরা আল্লাহর প্রতি ঈমান আন না কেন, অথচ রাসূল তোমাদের ডাকছেন তোমাদের রবের প্রতি ঈমান আনতে? আশ্বাস ও সতর্কতা দুটোই শোনা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Proof Recited, a Proof Present",
+          "bn": "এক প্রমাণ কানে, এক প্রমাণ সামনে"
+        },
+        "p": [
+          {
+            "en": "Two things are named as keeping faith in place. The first is ayatu Allah. Al-Qurtubi and al-Baghawi say simply: the Qur'an. At-Tabari explains the phrase as the proofs of Allah, which He sent down in His Book to His Prophet Muhammad ﷺ. As-Sa'di adds how they work on a person: they are clear verses, which call for certainty about what they say and leave no room for doubt in what they point to.",
+            "bn": "ঈমানকে জায়গায় ধরে রাখে এমন দুটি জিনিসের নাম এসেছে। প্রথমটি আয়াতুল্লাহ। কুরতুবী ও বাগাভী সোজা বলেন: কুরআন। তাবারী এর ব্যাখ্যা করেন আল্লাহর প্রমাণ বলে, যা তিনি নিজের কিতাবে তাঁর নবী মুহাম্মাদ ﷺ-এর উপর নাযিল করেছেন। মানুষের মনে এগুলো কীভাবে কাজ করে, সা'দী সে কথা যোগ করেন। এগুলো এমন সুস্পষ্ট আয়াত, যা নিজের বক্তব্যে নিশ্চিত বিশ্বাস দাবি করে, আর যা দেখায় তাতে সন্দেহের জায়গা রাখে না।"
+          },
+          {
+            "en": "The second is wa-fikum rasuluh, and His Messenger is among you. At-Tabari calls him another proof from Allah, alongside the verses of His Book; together they call you to the truth, let you see guidance, and forbid you error. As-Sa'di dwells on the one who explains the verses: the best of creation, the most knowing, the most eloquent, the most sincere in counsel and the most tender towards the believers, eager to guide people by every way he could. Nearly the same words open 49:7, where the reflection on that verse shows what his presence asked of those around him.",
+            "bn": "দ্বিতীয়টি ওয়া ফীকুম রাসূলুহ, আর তাঁর রাসূল আছেন তোমাদের মাঝে। তাবারী তাঁকে বলেন আল্লাহর কিতাবের আয়াতের পাশাপাশি আল্লাহর আরেকটি প্রমাণ। দুটো মিলে তোমাদের সত্যের দিকে ডাকে, হেদায়েত চিনিয়ে দেয়, ভ্রান্তি থেকে বারণ করে। আয়াতগুলো যিনি বুঝিয়ে দেন, সা'দী তাঁর কথায় একটু থামেন। তিনি সৃষ্টির সেরা, সবচেয়ে জ্ঞানী, সবচেয়ে স্পষ্টভাষী, সবচেয়ে বড় কল্যাণকামী, মুমিনদের প্রতি সবচেয়ে স্নেহশীল। সাধ্যের সব পথে মানুষকে হেদায়েত দিতে তিনি ছিলেন ব্যাকুল। প্রায় একই শব্দে শুরু হয়েছে ৪৯:৭ আয়াত। তাঁর উপস্থিতি আশপাশের মানুষের কাছে কী চাইত, তা আছে সেই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Verse Enters the Quarrel",
+          "bn": "ঝগড়ার কোনখানে এ আয়াত"
+        },
+        "p": [
+          {
+            "en": "It has been mentioned, at-Tabari says, that what came down about the clash of the Aws and the Khazraj began with this verse. He gives a report from Ibn 'Abbas (RA). The two clans had been at war in the Jahiliyyah. One day, as they sat together, they spoke of what had been between them until they grew angry, and some stood up against others with weapons. Then this verse came down. Al-Qurtubi's version adds that the Prophet ﷺ was told and went to them, and that the revelation ran on as far as 3:103. Neither grades the report, so it stays here only a report.",
+            "bn": "তাবারী জানান, এমন কথা বলা হয়েছে যে আওস ও খাযরাজের সংঘর্ষ নিয়ে যা নাযিল হয়, তার শুরু এ আয়াত থেকেই। এরপর তিনি ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন। জাহিলিয়াতের যুগে এ দুই গোত্রের মধ্যে যুদ্ধ চলত। একদিন একসঙ্গে বসে তারা পুরনো সেই ঘটনার কথা তুলল। কথায় কথায় রাগ চড়ে গেল, কিছু লোক অস্ত্র হাতে অন্যদের বিরুদ্ধে দাঁড়িয়ে গেল। তখন এ আয়াত নাযিল হলো। কুরতুবীর বর্ণনায় আরও আছে, নবী ﷺ-কে খবর দেওয়া হলে তিনি তাদের কাছে যান, আর নাযিল হওয়া অংশটি ৩:১০৩ পর্যন্ত চলে। দুজনের কেউই বর্ণনাটির মান বলেননি, তাই এখানেও তা নিছক বর্ণনা হিসেবেই তুলে ধরা হলো।"
+          },
+          {
+            "en": "In this telling nobody from outside stirs the quarrel; the men bring up their own past. Other reports do name someone who provoked them, and the reflections on 3:99 and 3:100 carry those. Even there the provocation is one man's act, and 3:113 says of the People of the Scripture that they are not all alike. So the verse licenses nothing against any Jewish or Christian person or community. Nor does its word disbelieve hand anyone a verdict on a Muslim who quarrels or doubts. At-Tabari has it addressed to believers, and it asks them to stay so.",
+            "bn": "এ বর্ণনায় বাইরের কেউ ঝগড়া উসকে দেয়নি, পুরনো কথা তুলেছিল তারা নিজেরাই। অন্য কিছু বর্ণনায় একজন উসকানিদাতার কথা আছে। সেগুলো পাবেন ৩:৯৯ ও ৩:১০০ আয়াতের আলোচনায়। সেখানেও উসকানিটা একজন মানুষের কাজ, আর ৩:১১৩ আয়াত আহলে কিতাব সম্পর্কে বলে, তারা সবাই এক রকম নয়। তাই এ আয়াত কোনো ইহুদি বা খ্রিস্টান ব্যক্তি কিংবা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। যে মুসলিম ঝগড়া করে বা সংশয়ে ভোগে, 'কুফরি' শব্দটি দেখিয়ে তার উপর রায় দেওয়ার সুযোগও এখানে নেই। তাবারীর ব্যাখ্যায় কথাটা মুমিনদের বলা, আর তাদের কাছে চাওয়া হচ্ছে তারা যেন মুমিনই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada Counts Two Landmarks",
+          "bn": "কাতাদার গোনা দুই নিশানা"
+        },
+        "p": [
+          {
+            "en": "Three of the commentaries read here carry the same words from Qatada. In this verse, he said, are two clear landmarks: the Prophet of Allah and the Book of Allah. As for the Prophet ﷺ, he has passed on. As for the Book, Allah has left it among you as a mercy and a favour from Him; and in at-Tabari and al-Qurtubi he adds that in it are what He made lawful and unlawful, and what it is to obey and to disobey Him. He was speaking after the Prophet ﷺ had gone, and he told his listeners what they still had.",
+            "bn": "এখানে পড়া তাফসীরগুলোর তিনটিতে কাতাদার একই কথা এসেছে। তিনি বলেন, এ আয়াতে দুটি স্পষ্ট নিশানা আছে: আল্লাহর নবী আর আল্লাহর কিতাব। নবী ﷺ বিদায় নিয়েছেন। আর কিতাবকে আল্লাহ নিজের রহমত ও অনুগ্রহ হিসেবে তোমাদের মাঝে রেখে দিয়েছেন। তাবারী ও কুরতুবীর বর্ণনায় তিনি আরও বলেন, এতে আছে তাঁর হালাল ও হারাম, তাঁর আনুগত্য ও নাফরমানির কথা। কথাটা তিনি বলছিলেন নবী ﷺ বিদায় নেওয়ার পরে। শ্রোতাদের হাতে তখনো কী আছে, তিনি সেটাই জানিয়ে দিলেন।"
+          },
+          {
+            "en": "Right after Qatada's words al-Baghawi relates, with his own chain, a sermon that Muslim records (2408) from Zayd ibn Arqam (RA). The Prophet ﷺ said: \"Now then, O people, I am only a human being. The messenger of my Lord is about to come, and I will answer. I am leaving among you two weighty things. The first of them is the Book of Allah; in it are guidance and light, so take the Book of Allah and hold fast to it\" (our translation). He urged them towards it, and then reminded them of Allah concerning the people of his household, saying it three times in Muslim's text.",
+            "bn": "কাতাদার কথার ঠিক পরেই বাগাভী নিজের সনদে একটি খুতবা বর্ণনা করেন। মুসলিমও তা যায়দ ইবন আরকাম (রাঃ) থেকে এনেছেন (২৪০৮)। নবী ﷺ বলেন: \"শোনো হে মানুষ, আমি তো একজন মানুষই। শিগগিরই আমার রবের দূত আসবেন, আর আমি সাড়া দেব। আমি তোমাদের মাঝে দুটি ভারী জিনিস রেখে যাচ্ছি। প্রথমটি আল্লাহর কিতাব। তাতে আছে হেদায়েত ও নূর। তাই আল্লাহর কিতাবকে গ্রহণ করো এবং তা শক্ত করে আঁকড়ে ধরো\" (আমাদের অনুবাদ)। তিনি কিতাবের প্রতি উৎসাহ দিলেন। এরপর নিজের পরিবারের ব্যাপারে তাদের আল্লাহর কথা স্মরণ করিয়ে দিলেন। মুসলিমের বর্ণনায় কথাটি তিনি তিনবার বলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Never Saw Him",
+          "bn": "যারা তাঁকে দেখেনি"
+        },
+        "p": [
+          {
+            "en": "Who, then, is the you in among you? Al-Qurtubi quotes az-Zajjaj, who allows two answers. It may be the Companions alone, since the Messenger ﷺ was among them and they saw him. Or it may be the whole community, because the traces he left, his signs and the Qur'an he was given stand among us in his place, though we have not seen him. Al-Qurtubi himself includes those who came later: what they have of his sunnah takes the place of seeing him. Al-Muyassar's paraphrase also pairs the two, the Qur'an and the Sunnah.",
+            "bn": "তাহলে 'তোমাদের মাঝে' বলতে কারা? কুরতুবী যাজ্জাজের কথা উদ্ধৃত করেন, যিনি দুটি উত্তরেরই সুযোগ রাখেন। হতে পারে শুধু সাহাবীদের বলা হচ্ছে, কারণ রাসূল ﷺ তাঁদের মাঝেই ছিলেন আর তাঁরা তাঁকে দেখতেন। আবার হতে পারে গোটা উম্মতকেই বলা হচ্ছে। কারণ আমরা তাঁকে না দেখলেও তাঁর রেখে যাওয়া চিহ্ন, তাঁর নিদর্শন আর তাঁকে দেওয়া কুরআন আমাদের মাঝে তাঁর জায়গায় আছে। কুরতুবী নিজে পরের যুগের মানুষকেও এ আয়াতে ধরেন: তাদের কাছে তাঁর যে সুন্নাহ আছে, তা তাঁকে দেখার জায়গা নেয়। মুয়াসসারের ব্যাখ্যাতেও কুরআন ও সুন্নাহ পাশাপাশি এসেছে।"
+          },
+          {
+            "en": "Ibn Kathir adds a narration about the faith of people who would come afterwards. He names no collection for it here and says he discussed its chain elsewhere, so it is only mentioned. A general narration in Sahih Muslim (2832), which none of these commentaries brings under this verse, looks towards the same people. From Abu Hurayrah (RA), the Messenger of Allah ﷺ said: \"Among those of my community with the strongest love for me are people who will come after me; one of them would wish to have seen me, at the cost of his family and his wealth\" (our translation).",
+            "bn": "পরে যারা আসবে, তাদের ঈমান নিয়ে ইবন কাসীর একটি বর্ণনা আনেন। এখানে তিনি কোনো হাদীসগ্রন্থের নাম বলেননি, শুধু জানান যে এর সনদ নিয়ে অন্যত্র আলোচনা করেছেন। তাই এখানে কেবল উল্লেখটুকু করা হলো। সহীহ মুসলিমের একটি সাধারণ বর্ণনাও (২৮৩২) এই মানুষদের কথাই বলে, যদিও এ তাফসীরগুলোর কোনোটি তা এ আয়াতের নিচে আনেনি। আবু হুরায়রা (রাঃ) থেকে বর্ণিত, রাসূলুল্লাহ ﷺ বলেন: \"আমার উম্মতের মধ্যে আমাকে যারা সবচেয়ে বেশি ভালোবাসে, তাদের মধ্যে আছে এমন কিছু মানুষ, যারা আমার পরে আসবে। তাদের একেকজন চাইবে, নিজের পরিবার ও সম্পদের বিনিময়ে হলেও যদি আমাকে দেখতে পেত\" (আমাদের অনুবাদ)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bread, Rope and a Frightened Sailor",
+          "bn": "রুটি, রশি আর ভীত মাঝি"
+        },
+        "p": [
+          {
+            "en": "Wa-man ya'tasim bi-Llah: and whoever holds fast to Allah. At-Tabari traces the verb to 'asm, which means keeping something away or back. Whatever protects a thing is its 'asim, and whoever shelters by it is mu'tasim. For this reason, he says, a rope is called 'isam, and so is the means by which a man reaches what he needs. He quotes a line of al-A'sha in which the plural, 'usum, stands for pledges of protection and safety taken from one clan after another along a night journey.",
+            "bn": "ওয়া মাই ইয়া'তাসিম বিল্লাহ: আর যে আল্লাহকে আঁকড়ে ধরে। তাবারী ক্রিয়াটির মূল দেখান 'আসম' শব্দে, যার অর্থ আটকানো বা ঠেকিয়ে রাখা। যা কোনো কিছুকে রক্ষা করে তা তার 'আসিম', আর যে তার আশ্রয়ে নিজেকে বাঁচায় সে 'মু'তাসিম'। তিনি বলেন, এ কারণেই রশিকে বলা হয় 'ইসাম'। মানুষ যে উপায় ধরে নিজের প্রয়োজনে পৌঁছায়, তাকেও তাই বলা হয়। তিনি আ'শার একটি পঙ্ক্তি উদ্ধৃত করেন। সেখানে শব্দটির বহুবচন 'উসুম' মানে রাতের সফরে এক গোত্রের পর আরেক গোত্রের কাছ থেকে নেওয়া নিরাপত্তার অঙ্গীকার।"
+          },
+          {
+            "en": "Al-Qurtubi collects homelier uses. The Arabs say that food 'asama a man when it keeps hunger from him, so they nicknamed sawiq, a food of ground grain, Abu 'Asim; and bread itself was called 'asim. He also quotes an-Nabigha's picture of a sailor who in his fear stays mu'tasim, clinging on after exhaustion and distress. Each picture has someone in need and something that stands between him and harm. Held against the verse, as our own reading, they say that one who holds fast is not showing strength. He knows that he could fall.",
+            "bn": "কুরতুবী আনেন আরও ঘরোয়া ব্যবহার। খাবার যখন কারও ক্ষুধা ঠেকায়, আরবেরা বলে খাবার তাকে 'আসামা' করেছে। তাই সাবীক, অর্থাৎ ছাতুর ডাকনাম তারা দিয়েছিল আবু আসিম। রুটিকেও বলা হতো আসিম। তিনি নাবিগার আঁকা এক মাঝির ছবিও তুলে ধরেন। ক্লান্তি ও কষ্টের পরও ভয়ে সে 'মু'তাসিম', অর্থাৎ আঁকড়ে ধরেই আছে। প্রতিটি ছবিতে একজন অসহায় মানুষ আছে, আর আছে এমন কিছু যা তাকে ক্ষতি থেকে আড়াল করে। আয়াতের পাশে রাখলে, এটা আমাদের নিজের ভাবনা, মনে হয় যে আঁকড়ে ধরে সে শক্তি দেখাচ্ছে না। সে জানে, যেকোনো সময় পড়ে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Holding Consists Of",
+          "bn": "আঁকড়ে ধরা মানে কী কী"
+        },
+        "p": [
+          {
+            "en": "How does a person hold fast to Allah? At-Tabari: by taking hold of the means He has given and keeping to His religion and obedience. Ibn Jurayj, in at-Tabari, al-Qurtubi and al-Baghawi, says it briefly: he believes in Allah. Al-Qurtubi adds, as something said, that it is holding to the rope of Allah, the Qur'an; the reflection on 3:103 takes up that rope. As-Sa'di describes the heart: he relies on Allah, shelters in His power and mercy from every evil, and asks His help towards every good.",
+            "bn": "মানুষ আল্লাহকে আঁকড়ে ধরে কীভাবে? তাবারীর উত্তর: আল্লাহর দেওয়া উপায়গুলো ধরে, তাঁর দ্বীন ও আনুগত্যে লেগে থেকে। তাবারী, কুরতুবী ও বাগাভীর বর্ণনায় ইবন জুরাইজ সংক্ষেপে বলেন: সে আল্লাহর প্রতি ঈমান আনে। কুরতুবী 'বলা হয়েছে' বলে আরেকটি মত যোগ করেন: এর মানে আল্লাহর রশি, অর্থাৎ কুরআন ধরে থাকা। সেই রশির কথা আছে ৩:১০৩ আয়াতের আলোচনায়। সা'দী বলেন অন্তরের কথা। সে আল্লাহর উপর ভরসা করে, সব অকল্যাণ থেকে তাঁর শক্তি ও রহমতের আশ্রয় নেয়, আর সব কল্যাণে তাঁর সাহায্য চায়।"
+          },
+          {
+            "en": "The result is stated as already given: fa-qad hudiya ila siratin mustaqim, he has been guided to a straight path. At-Tabari: he has been granted success towards a clear road that is not crooked, and it carries him to Allah's pleasure, to rescue from His punishment and to His Garden. As-Sa'di explains why: such a person has joined two things, following the Messenger ﷺ and holding fast to Allah. Ibn Kathir says that, with all that came before, holding to Allah and relying on Him is what guidance rests on, and the provision for keeping far from error.",
+            "bn": "ফলটা বলা হয়েছে এমনভাবে, যেন তা দেওয়া হয়েই গেছে: ফাকাদ হুদিয়া ইলা সিরাতিম মুসতাকীম, সে সরল পথের দিশা পেয়ে গেছে। তাবারী বলেন, তাকে তাওফীক দেওয়া হয়েছে এমন এক স্পষ্ট পথের, যাতে কোনো বাঁক নেই। সে পথ তাকে নিয়ে যায় আল্লাহর সন্তুষ্টিতে, তাঁর শাস্তি থেকে মুক্তিতে, তাঁর জান্নাতে। কেন, তা বুঝিয়ে দেন সা'দী: এমন মানুষ দুটি জিনিস একত্র করেছে, রাসূল ﷺ-এর অনুসরণ আর আল্লাহকে আঁকড়ে ধরা। ইবন কাসীর বলেন, আগের সবকিছুর সঙ্গে আল্লাহকে আঁকড়ে ধরা ও তাঁর উপর ভরসা করাই হেদায়েতের মূল ভিত্তি, আর ভ্রান্তি থেকে দূরে থাকার পাথেয়।"
+          },
+          {
+            "en": "The surah gives that straight path a background. Two verses earlier, 3:99 asked why some people wanted Allah's way to look crooked; here the one who holds on to Him is on a road without a bend. The link is ours, though at-Tabari's words, not crooked, invite it. The same pair, holding fast and a straight path, returns in 4:175. There the believers who hold fast to Allah are promised His mercy and bounty, and guidance to Himself on a straight path.",
+            "bn": "এই সরল পথের একটা পটভূমি সূরার ভেতরেই আছে। দুই আয়াত আগে ৩:৯৯ আয়াতে প্রশ্ন ছিল, কিছু লোক আল্লাহর পথকে বাঁকা দেখাতে চায় কেন। আর এখানে যে তাঁকে আঁকড়ে ধরে, সে আছে এমন পথে যাতে বাঁক নেই। যোগসূত্রটা আমাদের টানা, তবে 'বাঁকা নয়', তাবারীর এ কথাই সেদিকে ইশারা করে। আঁকড়ে ধরা আর সরল পথ, এ জোড়া আবার ফিরে আসে ৪:১৭৫ আয়াতে। সেখানে যে মুমিনরা আল্লাহকে আঁকড়ে ধরে, তাদের ওয়াদা দেওয়া হয়েছে তাঁর রহমত ও অনুগ্রহের, আর সরল পথে তাঁর নিজের দিকে পৌঁছে দেওয়ার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When My Footing Feels Loose",
+          "bn": "পায়ের নিচের মাটি নরম হলে"
+        },
+        "p": [
+          {
+            "en": "There are weeks when faith feels thin, and the first instinct is to measure it, or to be ashamed of it. This verse turns the eyes elsewhere. It asks what is being recited to me, and what of the Messenger ﷺ is near me. I can sit with one page and listen to it as if it were being read to me. I can take one thing he taught, in prayer or in how I speak at home, and keep it for a week.",
+            "bn": "কোনো কোনো সপ্তাহে ঈমান বড় হালকা লাগে। তখন প্রথমেই মন চায় তা মাপতে, নয়তো লজ্জায় গুটিয়ে যেতে। এ আয়াত চোখ ঘুরিয়ে দেয় অন্যদিকে। সে জিজ্ঞেস করে, আমাকে কী পড়ে শোনানো হচ্ছে, আর রাসূল ﷺ-এর কী আমার কাছে আছে। একটা পৃষ্ঠা নিয়ে বসতে পারি, আর এমনভাবে শুনতে পারি যেন আমাকেই পড়ে শোনানো হচ্ছে। তাঁর শেখানো একটা জিনিস বেছে নিতে পারি, নামাজে হোক বা ঘরের কথাবার্তায়, আর এক সপ্তাহ তা ধরে রাখতে পারি।"
+          },
+          {
+            "en": "It also shapes how I meet someone else whose faith is unsteady. In al-Qurtubi's account the Prophet ﷺ heard that his people were standing against one another, and he went to them. Going, sitting, listening and reading a verse together will often do more than a hard word. And the last clause keeps me from trusting my own grip too much. The sailor and the hungry man do not save themselves by being strong; they have something to hold, or something to eat. So I ask Allah to keep me holding on to Him, today and at the end.",
+            "bn": "যার ঈমান টলমল করছে, তার সামনে আমি কীভাবে দাঁড়াব, আয়াতটি তা-ও শেখায়। কুরতুবীর বর্ণনায় নবী ﷺ শুনলেন তাঁর লোকেরা একে অপরের বিরুদ্ধে দাঁড়িয়ে গেছে, আর তিনি নিজেই তাদের কাছে গেলেন। কাছে যাওয়া, পাশে বসা, কথা শোনা, একসঙ্গে একটা আয়াত পড়া অনেক সময় কড়া কথার চেয়ে বেশি কাজ করে। আর শেষ বাক্যটা আমাকে নিজের মুঠোর উপর বেশি ভরসা করতে দেয় না। ওই মাঝি আর ওই ক্ষুধার্ত মানুষ নিজের জোরে বাঁচে না। একজনের হাতে ধরার মতো কিছু আছে, আরেকজনের সামনে খাবার। তাই আল্লাহর কাছে চাই, তিনি যেন আজ এবং শেষ মুহূর্তেও আমাকে তাঁকে আঁকড়ে থাকতে দেন।"
+          }
+        ]
+      }
+    ]
+  },
   "3:102-103": {
     "sections": [
       {
