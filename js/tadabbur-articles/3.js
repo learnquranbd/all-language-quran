@@ -6911,6 +6911,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:86": {
+    "sections": [
+      {
+        "h": {
+          "en": "A How That Means No",
+          "bn": "যে 'কীভাবে' আসলে 'না'"
+        },
+        "p": [
+          {
+            "en": "Kayfa yahdi Allahu qawman kafaru ba'da imanihim wa-shahidu anna ar-rasula haqqun wa-ja'ahumu al-bayyinat: how would Allah guide a people who disbelieved after their belief, and had borne witness that the Messenger is true, and clear proofs had come to them? Then a short answer: and Allah does not guide the wrongdoing people. The verse has eighteen Arabic words. Just before it, 3:85 spoke of whoever seeks a religion other than Islam. Here the passage turns to people who had once believed.",
+            "bn": "কাইফা ইয়াহদিল্লাহু কাওমান কাফারূ বা'দা ঈমানিহিম ওয়া শাহিদূ আন্নার রাসূলা হাক্কুন ওয়া জাআহুমুল বায়্যিনাত: আল্লাহ কীভাবে এমন কওমকে পথ দেখাবেন, যারা ঈমান আনার পর কুফরী করেছে, অথচ সাক্ষ্য দিয়েছিল যে রাসূল সত্য, আর তাদের কাছে স্পষ্ট প্রমাণও এসেছিল? তারপর ছোট্ট জবাব: আল্লাহ জালিম কওমকে পথ দেখান না। আরবিতে আয়াতটি ১৮ শব্দের। ঠিক আগে ৩:৮৫ বলেছে তার কথা, যে ইসলাম ছাড়া অন্য দ্বীন খোঁজে। এখানে কথা ঘুরে যায় তাদের দিকে, যারা একদিন ঈমান এনেছিল।"
+          },
+          {
+            "en": "What kind of question is this? Al-Baghawi answers in a line: its wording is a question and its meaning is denial, that is, Allah does not guide them. Al-Qurtubi relays the same view and sets 9:7 beside it, how can the idolaters have a treaty with Allah, meaning that they have none. He adds a poet's line in which a man asks how he could sleep on his bed before a wide raid has swept over the people. Al-Qurtubi explains it in three words: no sleep for me.",
+            "bn": "এ কেমন প্রশ্ন? বাগাভী এক লাইনে জবাব দেন: শব্দে প্রশ্ন, অর্থে অস্বীকার। মানে, আল্লাহ তাদের পথ দেখান না। কুরতুবীও এ মতটি আনেন আর পাশে রাখেন ৯:৭ আয়াত: মুশরিকদের জন্য আল্লাহর কাছে চুক্তি থাকে কীভাবে? অর্থাৎ থাকে না। সঙ্গে দেন এক কবির পঙ্‌ক্তি। সেখানে একজন বলছে, বিস্তৃত এক হামলা কওমকে ঘিরে ফেলার আগে আমি বিছানায় ঘুমাই কীভাবে? কুরতুবী আরবিতে মাত্র তিনটি শব্দে মানে বলে দেন: আমার ঘুম নেই।"
+          },
+          {
+            "en": "As-Sa'di hears a slightly different note. He calls it istib'ad, holding a thing to be remote: it is a far-off matter that Allah should guide people who chose disbelief and error after they had believed. So two of the commentators hear a plain no, and one hears how far away the thing has become. The difference is worth keeping in the ear, because much in this verse turns on how long that no is meant to last.",
+            "bn": "সা'দীর কানে সুরটা একটু আলাদা। তিনি একে বলেন ইসতিবআদ, মানে কোনো কিছুকে বহু দূরের ব্যাপার মনে করা। ঈমান আনার পর যারা কুফরী আর গোমরাহি বেছে নিল, আল্লাহ তাদের পথ দেখাবেন, এ অনেক দূরের কথা। দুজন তাফসীরকার তাহলে সোজা 'না' শুনছেন। একজন শুনছেন, ব্যাপারটা কত দূরে সরে গেছে। তফাতটা কানে রাখা ভালো, কারণ এ 'না' কতদিনের, তার উপর এ আয়াতের অনেক কিছু নির্ভর করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Already Had",
+          "bn": "তাদের যা আগে থেকেই ছিল"
+        },
+        "p": [
+          {
+            "en": "The verse names one thing these people did, they disbelieved, and surrounds it with three things they had. At-Tabari explains each in turn. Their belief was that they had held Muhammad ﷺ to be truthful and had affirmed what he brought them from his Lord. Their witness was that they had acknowledged him as truly the Messenger of Allah to His creation. And the bayyinat were the arguments that had come to them from Allah, and the evidence that all of this was sound.",
+            "bn": "এ লোকেরা কী করেছিল, আয়াত তা একটাই বলে: তারা কুফরী করেছে। আর তার চারপাশে রাখে তিনটি জিনিস, যা তাদের ছিল। তাবারী একে একে খুলে বলেন। তাদের ঈমান মানে, তারা মুহাম্মাদ ﷺ-কে সত্যবাদী মেনেছিল, আর রবের কাছ থেকে তিনি যা এনেছেন তা স্বীকার করেছিল। তাদের সাক্ষ্য মানে, তারা মেনে নিয়েছিল যে তিনি সত্যিই সৃষ্টির কাছে আল্লাহর রাসূল। আর বায়্যিনাত হলো আল্লাহর পক্ষ থেকে আসা যুক্তি আর এসবের সত্যতার দলিল।"
+          },
+          {
+            "en": "The Muyassar gives the witness two objects: that Muhammad ﷺ is true, and that what he came with is the truth. Ibn Kathir dwells on the proofs. Arguments and demonstrations stood before them for the truth of what the Messenger brought, and the matter became clear to them, and then they went back into the darkness of shirk. As-Sa'di ties the two together: they bore witness that the Messenger is true through the clear signs and decisive proofs he brought.",
+            "bn": "মুয়াসসারে সাক্ষ্যের বিষয় দুটি: মুহাম্মাদ ﷺ সত্য, আর তিনি যা নিয়ে এসেছেন তা-ও সত্য। ইবন কাসীর থামেন প্রমাণের উপর। রাসূল যা এনেছেন, তার সত্যতার যুক্তি আর দলিল তাদের সামনে দাঁড়িয়ে গিয়েছিল, ব্যাপারটা তাদের কাছে পরিষ্কারও হয়েছিল। তারপর তারা ফিরে গেল শিরকের অন্ধকারে। সা'দী দুটোকে এক সুতায় গাঁথেন: রাসূল যে স্পষ্ট নিদর্শন আর অকাট্য প্রমাণ এনেছিলেন, তা দেখেই তারা সাক্ষ্য দিয়েছিল যে তিনি সত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Asked, Who Was Meant",
+          "bn": "কে জানতে চেয়েছিল, কারা উদ্দেশ্য"
+        },
+        "p": [
+          {
+            "en": "The commentators differ over whom the verse came down about, and the reflection on 3:87 sets out both sides. One is the report of Ibn 'Abbas (RA), which an-Nasa'i records (4068) without a grading of his own: a man of the Ansar left Islam, regretted it, and had his people ask whether any repentance was open to him. The passage came down, and he returned. Its wording is given under 3:87. Mujahid and as-Suddi, in at-Tabari, name the man as al-Harith ibn Suwayd.",
+            "bn": "আয়াতটি কাদের নিয়ে নাযিল হয়েছে, তা নিয়ে তাফসীরকারদের মতভেদ আছে। ৩:৮৭ আয়াতের আলোচনায় দুই পক্ষের কথাই আছে। এক পক্ষের ভিত্তি ইবন আব্বাস (রাঃ)-এর বর্ণনা, যা নাসাঈ এনেছেন (৪০৬৮), নিজে কোনো মান বলেননি। আনসারদের একজন ইসলাম ছেড়ে দিয়ে পরে অনুতপ্ত হন। নিজের লোকদের দিয়ে জানতে চান, তাঁর জন্য তওবার কোনো পথ আছে কি না। তখন এ অংশ নাযিল হয়, আর তিনি ফিরে আসেন। পুরো বর্ণনা আছে ৩:৮৭-এর আলোচনায়। তাবারীতে মুজাহিদ ও সুদ্দী লোকটির নাম বলেন আল-হারিস ইবন সুওয়াইদ।"
+          },
+          {
+            "en": "At-Tabari keeps other lines from Mujahid that give no name. In one he says only that it was a man of Banu 'Amr ibn 'Awf who disbelieved after his belief. In another, through Ibn Jurayj, the man goes as far as the land of the Romans and becomes a Christian, then writes home: send and ask, is there any repentance for me? The details shift from one telling to the next. What stays is a man far from home, asking whether he can come back.",
+            "bn": "মুজাহিদ থেকে তাবারী আরও কিছু বর্ণনা রেখেছেন, যেখানে কোনো নাম নেই। একটিতে তিনি শুধু বলেন, লোকটি ছিল বনু আমর ইবন আওফের, ঈমানের পর সে কুফরী করেছিল। ইবন জুরাইজের সূত্রে আরেকটিতে লোকটি চলে যায় রোমানদের দেশে, খ্রিষ্টান হয়। তারপর নিজের লোকদের চিঠি লেখে: কাউকে পাঠিয়ে জেনে নাও, আমার জন্য কি তওবা আছে? এক বর্ণনা থেকে আরেক বর্ণনায় খুঁটিনাটি বদলায়। যা বদলায় না তা হলো, ঘর থেকে দূরে একজন মানুষ জানতে চাইছে, সে ফিরতে পারবে কি না।"
+          },
+          {
+            "en": "The other side says the verse means the People of the Book of that time, who had recognised the Prophet ﷺ before he was sent and denied him afterwards. At-Tabari relates this from Ibn 'Abbas (RA) by another chain and from al-Hasan. He then allows that the verse may gather both groups, and the reflection on 3:87 follows his reasoning. These are reports about people of that age. Nothing in them, or in the verse, can be turned against a Jew, a Christian, or anyone who has left Islam today, and no legal ruling is drawn here.",
+            "bn": "অন্য পক্ষের মতে, উদ্দেশ্য সে সময়ের আহলে কিতাব। নবী ﷺ আসার আগে তারা তাঁকে চিনত, আসার পর অস্বীকার করল। তাবারী এ কথা আনেন ইবন আব্বাস (রাঃ) থেকে ভিন্ন এক সনদে, আর হাসান থেকে। এরপর তিনি বলেন, আয়াতটি দুই দলকেই একসঙ্গে ধরতে পারে। তাঁর যুক্তি আছে ৩:৮৭-এর আলোচনায়। এসব সে যুগের মানুষের খবর। এ বর্ণনা বা এ আয়াতকে আজকের কোনো ইহুদি, খ্রিষ্টান বা ইসলাম ছেড়ে যাওয়া কোনো মানুষের বিরুদ্ধে দাঁড় করানো যায় না। এখান থেকে কোনো আইনি বিধানও টানা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "But People Do Return",
+          "bn": "কিন্তু মানুষ তো ফেরে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi lets an objector speak. On its face, the verse says that Allah will not guide whoever disbelieves after Islam, nor whoever is a wrongdoer. Yet we have seen many who left Islam and then accepted it again, and Allah guided them, and many wrongdoers who repented of their wrong. In the very report told about this passage, the man who asked came back.",
+            "bn": "কুরতুবী এক আপত্তিকারীকে কথা বলতে দেন। আয়াতের বাইরের অর্থ বলে, ইসলামের পর যে কুফরী করে আল্লাহ তাকে পথ দেখান না, আর যে জালিম তাকেও না। অথচ আমরা তো দেখেছি, ইসলাম ছেড়ে যাওয়া অনেকে আবার ইসলাম গ্রহণ করেছে, আল্লাহ তাদের পথ দেখিয়েছেন। অনেক জালিমও জুলুম থেকে তওবা করেছে। এ অংশ নিয়ে যে বর্ণনা, তাতেই তো প্রশ্ন করা লোকটি ফিরে এসেছিল।"
+          },
+          {
+            "en": "His answer puts a time limit on the no. The meaning is that Allah does not guide them as long as they stay settled in their disbelief and their wrongdoing and do not turn towards Islam. When they accept Islam and repent, he says, then Allah has granted them that success. So on his reading the one who comes back is no exception that slipped past the verse. His coming back is itself the guidance of Allah.",
+            "bn": "তাঁর জবাব এ 'না'-কে একটা সময়ের ভেতরে বেঁধে দেয়। অর্থ হলো, যতদিন তারা কুফরী আর জুলুমে অটল থাকে, ইসলামের দিকে মুখ ফেরায় না, ততদিন আল্লাহ তাদের পথ দেখান না। আর যখন তারা ইসলাম গ্রহণ করে, তওবা করে, তখন আল্লাহই তাদের সে তাওফীক দিয়েছেন। কুরতুবীর কাছে তাই ফিরে আসা মানুষটি আয়াতের ফাঁক গলে বেরিয়ে যাওয়া কেউ নয়। তার ফেরাটাই আল্লাহর হেদায়েত।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on 3:86 to 3:91 together, answers from the way people talk. A criminal punished by a ruler boasts that he was given special treatment by the ruler's own hands. Someone replies: why would we give special treatment to such a criminal? The reply means that nothing of the kind is called for here. It does not mean that the man could never deserve it if he behaved well. The how of this verse is heard in the same way, and 3:89 soon says aloud what it leaves open.",
+            "bn": "মাআরিফুল কুরআন ৩:৮৬ থেকে ৩:৯১ আয়াতের আলোচনা একসঙ্গে করে, আর জবাব দেয় মানুষের কথা বলার ধরন থেকে। শাসকের হাতে সাজা পাওয়া এক অপরাধী বড়াই করে বলে, শাসক নিজ হাতে আমাকে বিশেষ খাতির করেছেন। উত্তরে বলা হয়: এমন অপরাধীকে আমরা বিশেষ খাতির করতে যাব কেন? মানে, এখানে খাতিরের কোনো কারণ নেই। ভালো হয়ে গেলেও সে কোনোদিন তার যোগ্য হবে না, এমন কথা বলা হয়নি। আয়াতের 'কীভাবে'-ও সেভাবেই শুনতে হয়। সে যা খোলা রাখে, একটু পরে ৩:৮৯ তা মুখ ফুটে বলে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shown, Enabled, Brought Home",
+          "bn": "দেখানো, তাওফীক, পৌঁছে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "What exactly is withheld? If guiding meant showing the way, the verse would be odd, since it has just said that clear proofs had come to these people. At-Tabari's paraphrase removes the difficulty. How would Allah direct them to what is right and grant them success in believing, he writes, and he explains the closing words the same way: Allah does not grant the wrongdoing group success in reaching truth and what is right. The Muyassar uses that verb in both places too. They were shown. What they are not given is the enabling.",
+            "bn": "ঠিক কোন জিনিসটা দেওয়া হচ্ছে না? পথ দেখানো মানে যদি শুধু রাস্তা চিনিয়ে দেওয়া হয়, তাহলে কথাটা বেখাপ্পা লাগে, কারণ এইমাত্র বলা হলো, স্পষ্ট প্রমাণ তাদের কাছে এসেছিল। তাবারীর ব্যাখ্যায় জটটা খুলে যায়। তিনি লেখেন, আল্লাহ কীভাবে তাদের সঠিকের দিকে চালাবেন আর ঈমানের তাওফীক দেবেন? শেষ কথাটাও একইভাবে বোঝান: জালিম দলকে আল্লাহ সত্য ও সঠিকে পৌঁছানোর তাওফীক দেন না। মুয়াসসারও দুই জায়গাতেই এ ক্রিয়াটি ব্যবহার করে। তাদের দেখানো হয়েছিল। যা দেওয়া হচ্ছে না, তা হলো তাওফীক।"
+          },
+          {
+            "en": "Al-Baghawi mentions another possibility, without naming who held it: how would Allah guide them, in the Hereafter, to the Garden and the reward? Three things can thus be called guidance around this one verse: being shown, being enabled, and being brought home. The first had already been given to them. The commentators place the no on the second, or on the third. The reflection on 1:6 follows the same word inside the prayer every Muslim repeats.",
+            "bn": "বাগাভী আরেকটা সম্ভাবনার কথা বলেন, কার মত তা বলেন না: আখিরাতে আল্লাহ তাদের কীভাবে জান্নাত আর সওয়াবের পথে নেবেন? এই একটি আয়াত ঘিরে তাহলে তিনটি জিনিসকে হেদায়েত বলা যায়: দেখিয়ে দেওয়া, তাওফীক দেওয়া, আর পৌঁছে দেওয়া। প্রথমটা তারা পেয়েই গিয়েছিল। তাফসীরকারেরা 'না'-কে বসান দ্বিতীয়টার উপর, কিংবা তৃতীয়টার উপর। প্রত্যেক মুসলিম যে দোয়া বারবার পড়ে, তার ভেতরে এই শব্দটিই এসেছে। সে আলোচনা আছে ১:৬-এ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Verses, One Closing Line",
+          "bn": "দশ আয়াতে একই শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Allah does not guide the wrongdoing people: the Qur'an says this in ten verses, and here it says it of people who knew. At-Tabari describes them as those who exchanged the truth for falsehood and chose disbelief over faith. He recalls that zulm means putting a thing in a place that is not its own. The Muyassar says they turned aside from truth to falsehood. In this verse, then, the wrong is a choice made between two things whose worth had already been seen.",
+            "bn": "আল্লাহ জালিম কওমকে পথ দেখান না: কুরআন এ কথা বলেছে দশটি আয়াতে। এখানে বলছে এমন লোকদের নিয়ে, যারা জানত। তাবারীর বর্ণনায় এরা সত্যকে বাতিলের সঙ্গে বদলে নিয়েছে, ঈমানের বদলে কুফরীকে বেছে নিয়েছে। তিনি মনে করিয়ে দেন, জুলুম মানে কোনো জিনিসকে এমন জায়গায় রাখা, যা তার জায়গা নয়। মুয়াসসার বলে, তারা সত্য থেকে সরে বাতিলের দিকে গেছে। এ আয়াতে জুলুম তাহলে এক বাছাই, এমন দুই জিনিসের মধ্যে, যাদের দাম আগেই দেখা হয়ে গেছে।"
+          },
+          {
+            "en": "As-Sa'di goes into the motive. They wronged, he says, and left the truth after they had known it, and followed falsehood while knowing that it was false, out of injustice, aggression and following their desires. At 2:258, where the same sentence closes the story of the king who argued with Ibrahim (AS), he adds the other half: had their aim been truth and guidance, Allah would have guided them to it and made its means easy for them. In his reading the heart's aim comes first.",
+            "bn": "সা'দী যান উদ্দেশ্যের ভেতরে। তিনি বলেন, এরা জুলুম করেছে। সত্য চেনার পর তা ছেড়েছে, বাতিলকে বাতিল জেনেও তার পেছনে গেছে। কারণ ছিল জুলুম, সীমালঙ্ঘন আর নিজের খেয়ালখুশির অনুসরণ। যে বাদশাহ ইবরাহীম (আঃ)-এর সঙ্গে তর্ক করেছিল, তার কাহিনিও শেষ হয় এই একই কথায়। সেখানে, ২:২৫৮ আয়াতে, তিনি বাকি অর্ধেকটা বলেন: তাদের লক্ষ্য যদি সত্য আর হেদায়েত হতো, আল্লাহ তাদের সেদিকে পথ দেখাতেন, তার উপায়ও সহজ করে দিতেন। তাঁর ব্যাখ্যায় সবার আগে আসে মনের লক্ষ্য।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: people who believed, testified, saw the proofs, and chose against them. It licenses nothing against any living person or community. Who knew and refused, and who was confused, hurt, or never properly told, is hidden from us, and a reader has no way into another person's heart to find out. So the word wrongdoing here is not ours to hand to a relative who has stopped praying or a friend who says he no longer believes.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি তা-ই বর্ণনা করে, যা তার শব্দে আছে: কিছু মানুষ ঈমান এনেছিল, সাক্ষ্য দিয়েছিল, প্রমাণ দেখেছিল, তারপর উল্টোটা বেছে নিয়েছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কে জেনেশুনে ফিরিয়ে দিয়েছে, আর কে বিভ্রান্ত, আহত, কিংবা ঠিকমতো শোনেইনি, তা আমাদের কাছে গোপন। অন্যের মনে ঢুকে তা জানার উপায় পাঠকের নেই। তাই যে আত্মীয় নামাজ ছেড়েছে, বা যে বন্ধু বলে সে আর বিশ্বাস করে না, তার গায়ে এখানকার 'জালিম' শব্দটা লাগিয়ে দেওয়া আমাদের কাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hope for the One Searching",
+          "bn": "যে খুঁজছে, আশা তাকে ঘিরে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di closes his comment on someone else. The one for whom guidance is hoped, he writes, is the person who has not known the truth and is eager to seek it. It is fitting that Allah should ease the means of guidance for such a person and guard him from the means of error. In 42:13 the Qur'an says that Allah guides to Himself whoever turns back to Him, and there as-Sa'di calls this turning the cause that comes from the servant's side.",
+            "bn": "সা'দী কথা শেষ করেন অন্য একজনকে নিয়ে। তিনি লেখেন, হেদায়েতের আশা যার জন্য করা যায়, সে এমন মানুষ যে সত্যকে এখনো চেনেনি, কিন্তু তা খুঁজতে ব্যাকুল। এমন মানুষের বেলায় এটাই মানানসই যে আল্লাহ তার জন্য হেদায়েতের উপায় সহজ করে দেবেন, গোমরাহির উপায় থেকে তাকে বাঁচাবেন। ৪২:১৩ আয়াতে কুরআন বলছে, যে আল্লাহর দিকে ফেরে তিনি তাকে নিজের দিকে পথ দেখান। সেখানে সা'দী এ ফেরাকে বলেন বান্দার দিক থেকে আসা কারণ।"
+          },
+          {
+            "en": "The surah asks a second how not long after. In 3:101 it turns to the believers: and how could you disbelieve, while the verses of Allah are recited to you and His Messenger is among you? Al-Qurtubi hears wonder in this how, and Ibn Kathir explains that disbelief is far from you. And where 3:86 ends on people who are not guided, 3:101 ends on someone who has been: whoever holds fast to Allah has been guided to a straight path.",
+            "bn": "কিছু পরেই এ সূরা আরেকবার 'কীভাবে' জিজ্ঞেস করে। ৩:১০১ আয়াতে মুখ ফেরায় মুমিনদের দিকে: তোমরা কীভাবে কুফরী করবে, অথচ তোমাদের সামনে আল্লাহর আয়াত তিলাওয়াত করা হচ্ছে, আর তোমাদের মাঝে আছেন তাঁর রাসূল? এই 'কীভাবে'-তে কুরতুবী শোনেন বিস্ময়। ইবন কাসীর বোঝান, কুফরী তোমাদের থেকে অনেক দূরে। ৩:৮৬ শেষ হয় তাদের নিয়ে, যারা পথ পায় না। ৩:১০১ শেষ হয় তাকে নিয়ে, যে পেয়েছে: যে আল্লাহকে আঁকড়ে ধরে, সে সরল পথের দিশা পেয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Still Asking to Be Guided",
+          "bn": "এখনো পথ চেয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "None of the commentators read here brings a saying of the Prophet ﷺ to explain this verse. A general narration, not tied to it, describes the heart at its other end. In Sahih al-Bukhari (21), from Anas (RA), one of three signs of having found the sweetness of faith is to hate going back to disbelief after Allah has brought a person out of it. The reflection on 29:10 gives the wording. Such a person has come to love where he is.",
+            "bn": "এখানে পড়া তাফসীরকারদের কেউ এ আয়াতের ব্যাখ্যায় নবী ﷺ-এর কোনো বাণী আনেননি। এক সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে বাঁধা নয়। তাতে দেখা যায় ঠিক উল্টো দিকের মনটাকে। সহীহ বুখারীতে (২১) আনাস (রাঃ)-এর বর্ণনায় ঈমানের মিষ্টতা পাওয়ার তিনটি চিহ্নের একটি হলো, আল্লাহ কাউকে কুফরী থেকে বের করে আনার পর সে আবার তাতে ফেরাকে ঘৃণা করে। পুরো কথাটি আছে ২৯:১০-এর আলোচনায়। এমন মানুষ যেখানে আছে, সে জায়গাটাকে ভালোবেসে ফেলেছে।"
+          },
+          {
+            "en": "Early in this surah, the prayer of 3:8 asks our Lord not to let our hearts swerve after He has guided us. Whoever says it is not treating guidance as settled property. I can ask the same way, in the next prayer, as someone who needs the answer. And I can take one thing I already know to be right and have been avoiding, and do it before the day ends, so that what I know does not lie about unused until it means nothing to me.",
+            "bn": "এ সূরার শুরুর দিকে ৩:৮-এর দোয়ায় রবের কাছে চাওয়া হয়, হেদায়েত দেওয়ার পর তিনি যেন আমাদের মন বাঁকা হতে না দেন। এ দোয়া যে করে, সে হেদায়েতকে পাকা সম্পত্তি ভাবে না। পরের নামাজে আমিও সেভাবে চাইতে পারি, উত্তরটা যার সত্যিই দরকার এমন একজনের মতো। যে একটা কাজ ঠিক বলে জানি অথচ এড়িয়ে চলছি, দিন ফুরোনোর আগে সেটা করতে পারি। তাহলে জানা কথাটা অব্যবহৃত পড়ে থেকে আমার কাছে অর্থহীন হয়ে যাবে না।"
+          },
+          {
+            "en": "And there is the person I know who has drifted. This verse is not a line to send him. In one report told about it, a man far away wanted to know if he could return, and there were people at home he could still send word to, who carried his question and brought him the answer. I can be someone like that: reachable, not keeping score, ready to say that the next verses have an except in them. Whether he is guided belongs to Allah. Whether he can still reach me is up to me.",
+            "bn": "আর আছে আমার চেনা সেই মানুষটি, যে দূরে সরে গেছে। এ আয়াত তাকে লিখে পাঠানোর জিনিস নয়। এ নিয়ে এক বর্ণনায় দূরে থাকা একজন জানতে চেয়েছিল, সে ফিরতে পারবে কি না। ঘরে তখনো এমন মানুষ ছিল যাদের কাছে সে খবর পাঠাতে পারত। তারাই তার প্রশ্ন বয়ে নিয়ে গেছে, জবাব এনে দিয়েছে। আমি তেমন একজন হতে পারি: যার কাছে পৌঁছানো যায়, যে হিসাব কষে রাখে না, যে বলতে পারে সামনের আয়াতে একটা 'তবে' আছে। সে হেদায়েত পাবে কি না, তা আল্লাহর হাতে। সে এখনো আমার কাছে পৌঁছাতে পারে কি না, তা আমার হাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "3:87": {
     "sections": [
       {

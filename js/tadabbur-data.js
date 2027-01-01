@@ -74423,6 +74423,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the sound of your own voice remind you: what Allah has promised is as certain as the fact that you are speaking, so plan, worry and hope accordingly.",
     "lessonBn": "নিজের কণ্ঠস্বরই আপনাকে মনে করিয়ে দিক: আপনি যে কথা বলছেন তা যতটা নিশ্চিত, আল্লাহর ওয়াদাও ততটাই নিশ্চিত। আপনার পরিকল্পনা, চিন্তা আর আশা সেই বিশ্বাসের উপর দাঁড়াক।"
+  },
+  "3:86": {
+    "reflectionEn": "How would Allah guide them? The question is not asking for a method. It looks at people who had believed, who had said with their own mouths that the Messenger is true, who had clear proofs in front of them, and who then turned away. Nobody had hidden anything from them. They let go of something already in their hands. The sentence sounds final, yet three verses later comes an except, for those who repent and set things right. So I do not read it over anyone else's head. I read it beside my own prayer, where I ask to be guided many times a day. Do I still mean that request, or have I begun to treat guidance as something I own?",
+    "reflectionBn": "আল্লাহ তাদের কীভাবে পথ দেখাবেন? প্রশ্নটা কোনো উপায় জানতে চাইছে না। চোখ রাখছে এমন কিছু মানুষের দিকে, যারা ঈমান এনেছিল, নিজের মুখে বলেছিল রাসূল সত্য, স্পষ্ট প্রমাণও পেয়েছিল, তারপর মুখ ফিরিয়ে নিয়েছে। তাদের কাছে কেউ কিছু লুকায়নি। যা হাতে ছিল, সেটাই তারা ছেড়ে দিয়েছে। কথাটা শেষ রায়ের মতো শোনায়। অথচ তিন আয়াত পরেই আসে 'তবে': যারা তওবা করে আর নিজেদের শুধরে নেয়, তাদের জন্য। তাই এ আয়াত আমি অন্য কারও মাথার উপর পড়ি না। পড়ি নিজের নামাজের পাশে রেখে, যেখানে দিনে বহুবার হেদায়েত চাই। সেই চাওয়াটা কি এখনো মন থেকে আসে, নাকি হেদায়েতকে আমি নিজের সম্পত্তি ভাবতে শুরু করেছি?",
+    "pointsEn": [
+      "When I ask for guidance in prayer, do I ask as someone who needs it today, or as someone who believes he already has it?",
+      "What did I once understand so clearly that I said it aloud, and what has happened to it since?",
+      "When something I know to be right becomes inconvenient, do I look for a doubt I did not have before?",
+      "Is there someone I have quietly decided will never be guided, and who gave me that decision to make?",
+      "What one habit keeps my faith awake, and when did I last neglect it?"
+    ],
+    "pointsBn": [
+      "নামাজে যখন হেদায়েত চাই, তখন কি আজকের দিনের জন্য সত্যিই তা দরকার ভেবে চাই, নাকি মনে মনে ধরে রাখি যে ওটা তো আছেই?",
+      "কোন কথাটা একদিন এত পরিষ্কার বুঝেছিলাম যে মুখেও বলেছিলাম? তারপর সেটার কী হলো?",
+      "যা ঠিক বলে জানি, তা মানতে যখন অসুবিধা হয়, তখন কি আমি এমন সন্দেহ খুঁজতে থাকি যা আগে ছিল না?",
+      "কারও ব্যাপারে কি চুপচাপ ধরে নিয়েছি যে সে আর কখনো হেদায়েত পাবে না? এ সিদ্ধান্ত নেওয়ার ভার আমাকে কে দিল?",
+      "কোন একটা অভ্যাস আমার ঈমানকে জাগিয়ে রাখে? শেষ কবে সেটায় অবহেলা করেছি?"
+    ],
+    "lessonEn": "Do not walk away from a truth you have known and affirmed; keep asking Allah for guidance as one who needs it, and never declare another person beyond His guidance.",
+    "lessonBn": "যে সত্য জেনেছেন আর স্বীকার করেছেন, তা থেকে সরে যাবেন না। অভাবীর মতো আল্লাহর কাছে হেদায়েত চাইতে থাকুন, আর কাউকে তাঁর হেদায়েতের বাইরে বলে ঘোষণা করবেন না।"
   }
 };
 
