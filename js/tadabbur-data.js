@@ -76961,6 +76961,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The revelation was carried by one sound and firm in every strand; tighten what has come loose in your own word, judgement and worship, and pass on whole whatever you are trusted with.",
     "lessonBn": "ওয়াহী এসেছে এমন একজনের হাতে, যিনি সব দিক থেকে সুদৃঢ়। নিজের কথা, বিচারবুদ্ধি আর ইবাদতে যা ঢিলে হয়ে গেছে তা শক্ত করুন, আর যে আমানত পেয়েছেন তা অক্ষত পৌঁছে দিন।"
+  },
+  "68:16": {
+    "reflectionEn": "Three Arabic words close the portrait of a man who swore, slandered, held back good and waved revelation away as old tales: We will brand him on the snout. Some hear a wound in this life, some a disgrace that never leaves him, some a sign on his face on the Last Day. On each reading, what he was does not stay hidden. The verse answers his deeds, not anyone's looks, and it is Allah who speaks it; no iron is put in our hands. So I leave other people's faces alone and turn to my own. The face that pride holds high is the one I can lower to the ground today, willingly. What is my life writing on it?",
+    "reflectionBn": "এক লোক কথায় কথায় কসম খেত, মানুষের নামে নিন্দা করত, ভালো কাজ আটকে দিত, আর ওহিকে পুরোনো কিসসা বলে উড়িয়ে দিত। তার বর্ণনা শেষ হয় আরবি তিনটি শব্দে: আমি তার নাকে দাগ দিয়ে দেব। কেউ এতে শোনেন দুনিয়ার একটা জখমের কথা, কেউ এমন অপমানের কথা যা তাকে কখনো ছাড়ে না, কেউ শেষ দিনে তার চেহারার এক আলামতের কথা। যেভাবেই পড়া হোক, সে কেমন ছিল তা আর গোপন থাকে না। আয়াতটি জবাব দেয় তার কাজের, কারও চেহারার নয়। কথাটা বলছেন আল্লাহ, আমাদের হাতে কোনো গরম লোহা তুলে দেওয়া হয়নি। তাই অন্যের মুখ ছেড়ে আমি নিজের মুখের দিকে তাকাই। অহংকার যে মুখ উঁচু করে রাখে, সে মুখই আমি আজ নিজের ইচ্ছায় মাটিতে নামাতে পারি। আমার জীবন এ মুখে কী লিখে চলেছে?",
+    "pointsEn": [
+      "If what I do in private were as plain as a mark on my face, which habit would I end today?",
+      "Have I ever joked about someone's nose, skin or scar, and do I owe that person an apology?",
+      "What am I slowly becoming known for among the people who see me every day?",
+      "When my forehead touches the ground in prayer, does my pride go down with it?",
+      "Do I enjoy it when someone's faults are exposed, or does it send me back to my own?"
+    ],
+    "pointsBn": [
+      "আড়ালে যা করি তা যদি মুখের দাগের মতো স্পষ্ট দেখা যেত, কোন অভ্যাসটা আজই ছেড়ে দিতাম?",
+      "কারও নাক, গায়ের রং বা কাটা দাগ নিয়ে কি কখনো ঠাট্টা করেছি? তার কাছে কি আমার মাফ চাওয়া বাকি আছে?",
+      "যারা আমাকে রোজ দেখে, তাদের কাছে আমি ধীরে ধীরে কোন স্বভাবের জন্য চেনা হয়ে উঠছি?",
+      "নামাজে কপাল যখন মাটি ছোঁয়, আমার অহংকারও কি তখন সঙ্গে নামে?",
+      "অন্যের দোষ ফাঁস হলে আমার কি ভালো লাগে, নাকি নিজের দোষগুলোর কথা মনে পড়ে?"
+    ],
+    "lessonEn": "Live so that you would not fear your deeds being seen, never mock or mark anyone's face, and lower your own before Allah while the choice is still yours.",
+    "lessonBn": "এমনভাবে চলুন যেন নিজের আমল প্রকাশ পাওয়ার ভয় না থাকে। কারও চেহারা নিয়ে বিদ্রূপ করবেন না, আর সুযোগ থাকতেই নিজের মুখ আল্লাহর সামনে নামিয়ে দিন।"
   }
 };
 

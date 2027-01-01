@@ -1519,6 +1519,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "68:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the List, a Promise",
+          "bn": "তালিকার শেষে এক হুঁশিয়ারি"
+        },
+        "p": [
+          {
+            "en": "Sanasimuhu 'ala al-khurtum: We will brand him on the snout. The verse is three Arabic words long. From 68:10 onward the surah has told the Prophet ﷺ whom not to obey, and it has listed the man's habits: swearing, backbiting, carrying talk, hindering good, harshness. 68:14 named his wealth and sons, and 68:15 gave his answer to the recitation, legends of the former peoples. Each of those verses has its own reflection. Here the description ends, and for the first time something is promised to him.",
+            "bn": "সানাসিমুহূ আলাল খুরতূম: আমি তার নাকে দাগ দিয়ে দেব। আয়াতটি আরবিতে মাত্র তিনটি শব্দের। ৬৮:১০ থেকে সূরাটি নবী ﷺ-কে জানিয়ে আসছে কার কথা মানা যাবে না, আর একে একে বলেছে লোকটির অভ্যাস: কসম খাওয়া, পেছনে নিন্দা করা, কথা লাগিয়ে বেড়ানো, ভালো কাজে বাধা দেওয়া, রুক্ষতা। ৬৮:১৪ বলেছে তার সম্পদ আর পুত্রদের কথা। ৬৮:১৫ শুনিয়েছে তিলাওয়াতের জবাবে তার কথা: আগের লোকদের কিসসা। ওই আয়াতগুলোর প্রতিটির আলাদা আলোচনা আছে। এখানে এসে বর্ণনা থামে, আর এই প্রথম তাকে জানানো হয় তার জন্য কী অপেক্ষা করছে।"
+          },
+          {
+            "en": "Al-Baghawi opens his comment with thumma aw'adahu, then He threatened him. As-Sa'di begins in the same way: then Allah threatened the one from whom the things He described had come. For both, the verse is a reply to conduct. The man had passed judgement on what 68:15 calls Our verses, and now the same We speaks about him. Ma'arif al-Qur'an makes a similar link, in the plural: since the disbelievers, out of pride, rejected the divine message in this world, Allah will disgrace them on the Day of Resurrection.",
+            "bn": "বাগাভী তাঁর ব্যাখ্যা শুরু করেন সুম্মা আওআদাহূ দিয়ে, মানে এরপর আল্লাহ তাকে হুঁশিয়ারি দিলেন। সা'দীর শুরুটাও একই রকম: আল্লাহ যেসব স্বভাবের বর্ণনা দিলেন, সেগুলো যার মধ্যে ছিল, এবার তাকে তিনি হুঁশিয়ারি দিলেন। দুজনের কাছেই আয়াতটি আচরণের জবাব। ৬৮:১৫ যাকে বলে আমার আয়াত, লোকটি তার উপর রায় দিয়েছিল। এবার সেই আমি-ই কথা বলছেন তাকে নিয়ে। মাআরিফুল কুরআনও কাছাকাছি একটা যোগসূত্র দেখায়, তবে বহুবচনে: কাফেররা দুনিয়ায় অহংকারে আল্লাহর বাণী প্রত্যাখ্যান করেছিল, তাই কিয়ামতের দিন আল্লাহ তাদের অপমানিত করবেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Iron and a Snout",
+          "bn": "গরম লোহা আর খুরতূম"
+        },
+        "p": [
+          {
+            "en": "The verb comes from wasm, branding. At-Tabari glosses sanasimuhu as sanakwihi, We will sear him, and al-Qurtubi explains that one says wasamtuhu after leaving a mark on something by searing it. At-Tabari also quotes a line of poetry and explains a word in it: a disease of camels, for which they are seared on the nose. The root occurs in only one other verse of the Qur'an, 15:75, where it describes people who read signs; the reflection there follows the word back to the brand on an animal's hide.",
+            "bn": "ক্রিয়াটি এসেছে ওয়াসম থেকে, মানে ছ্যাঁকা দিয়ে দাগ বসানো। তাবারী সানাসিমুহূ শব্দের অর্থ করেন সানাকউইহি, আমি তাকে ছ্যাঁকা দেব। কুরতুবী বোঝান, ছ্যাঁকা দিয়ে কোনো কিছুর গায়ে চিহ্ন রেখে দিলে আরবরা বলে ওয়াসামতুহূ। তাবারী কবিতার একটি চরণও আনেন আর তার একটি শব্দ বুঝিয়ে দেন: উটের এক রোগ, যা হলে উটের নাকে ছ্যাঁকা দেওয়া হয়। এ ধাতু কুরআনে আর মাত্র এক জায়গায় আছে, ১৫:৭৫ আয়াতে। সেখানে কথা হচ্ছে তাদের নিয়ে, যারা আলামত দেখে বুঝতে পারে। পশুর চামড়ায় বসানো দাগ পর্যন্ত শব্দটির সূত্র সেখানকার আলোচনায় আছে।"
+          },
+          {
+            "en": "Al-khurtum occurs nowhere else in the Qur'an. Al-Baghawi says simply: the nose. Al-Qurtubi says it is the nose in a human being and the place of the lip in beasts of prey, and that the kharatim of a people are its chiefs. Ma'arif al-Qur'an hears a rebuke in the choice of word: his nose is called a khurtum by way of reproach, since the word refers to the long nose of a pig or the trunk of an elephant. So one commentary lists a human meaning, and the other finds the reproach in the word itself.",
+            "bn": "খুরতূম শব্দটি কুরআনে আর কোথাও নেই। বাগাভী এক কথায় বলেন: নাক। কুরতুবী বলেন, মানুষের বেলায় এটা নাক, হিংস্র পশুর বেলায় ঠোঁটের জায়গা, আর কোনো গোত্রের খারাতীম মানে তাদের নেতারা। মাআরিফুল কুরআন শব্দ বাছাইয়ের মধ্যেই তিরস্কার শোনে: লোকটির নাককে খুরতূম বলা হয়েছে নিন্দা করে, কারণ শব্দটি বোঝায় শূকরের লম্বা নাক বা হাতির শুঁড়। একটি তাফসীর তাহলে শব্দটির মানবদেহের অর্থও দেখায়, অন্যটি তিরস্কার খুঁজে পায় শব্দটির ভেতরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Blow Remembered From Badr",
+          "bn": "বদরের এক আঘাতের কথা"
+        },
+        "p": [
+          {
+            "en": "When will this happen? At-Tabari begins with those who place it in this world: We will strike him across the nose with the sword, and make that a lasting sign on him for as long as he lives. The report he cites comes from Ibn 'Abbas (RA), and says that the man fought on the day of Badr and was struck across the nose with a sword in the fighting. Ibn Kathir gives the same report and names al-'Awfi as the one who passed it on.",
+            "bn": "এটা ঘটবে কখন? তাবারী শুরু করেন তাদের দিয়ে, যারা একে দুনিয়ার ঘটনা মনে করেন: আমি তলোয়ার দিয়ে তার নাকে আঘাত করব, আর সেটাকে তার গায়ে এক স্থায়ী চিহ্ন বানিয়ে দেব, যতদিন সে বাঁচে। তিনি যে বর্ণনা আনেন, তা ইবন আব্বাস (রাঃ) থেকে। তাতে আছে, লোকটি বদরের দিন লড়াই করেছিল আর লড়াইয়ের মধ্যে তার নাকে তলোয়ারের আঘাত লেগেছিল। ইবন কাসীর একই বর্ণনা আনেন, আর বর্ণনাকারী হিসেবে আওফীর নাম বলেন।"
+          },
+          {
+            "en": "Al-Qurtubi's version, also from Ibn 'Abbas (RA), adds that the man about whom the verse came down carried the mark until he died. Al-Baghawi has it briefly: that was done on the day of Badr. In none of these versions is the man named. On this reading the brand is no figure of speech, and the threat was carried out within the lifetime of those who first heard it.",
+            "bn": "কুরতুবীর ভাষ্যও ইবন আব্বাস (রাঃ) থেকে। তাতে বাড়তি আছে, আয়াতটি যার ব্যাপারে নাযিল হয়েছিল, মৃত্যু পর্যন্ত সে ওই দাগ বয়ে বেড়িয়েছে। বাগাভী সংক্ষেপে বলেন: বদরের দিন তা করা হয়েছে। এসব ভাষ্যের কোনোটিতে লোকটির নাম নেই। এভাবে পড়লে দাগটা কোনো উপমা নয়। আয়াতটি প্রথম যারা শুনেছিল, তাদের জীবদ্দশাতেই হুঁশিয়ারিটি সত্য হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shame That Does Not Wash",
+          "bn": "যে অপমান মোছে না"
+        },
+        "p": [
+          {
+            "en": "A second group hears disgrace. At-Tabari relays from Qatada, through Sa'id, the words shaynun la yufariquhu, a disgrace that does not part from him, and through Ma'mar, a brand on his nose. Ibn Kathir has both and says as-Suddi spoke likewise. In al-Qurtubi, Qatada is quoted as saying that the mark is set on his nose on the Day of Resurrection and that he will be recognised by it. One early voice is thus heard in more than one way, as a ruined name and as a sign on the face.",
+            "bn": "আরেক দল এতে শোনেন অপমানের কথা। তাবারী কাতাদা থেকে সাঈদের সূত্রে আনেন শাইনুন লা ইউফারিকুহূ, এমন কলঙ্ক যা তাকে ছেড়ে যায় না। মা'মারের সূত্রে আনেন, তার নাকের উপর দাগ। ইবন কাসীর দুটোই উল্লেখ করেন আর বলেন, সুদ্দীর কথাও একই রকম। কুরতুবীতে কাতাদার কথা এসেছে এভাবে: কিয়ামতের দিন তার নাকে একটা চিহ্ন বসানো হবে, তা দিয়েই তাকে চেনা যাবে। পূর্বসূরি একজনের কথাই তাহলে একাধিকভাবে পৌঁছেছে, কোথাও নষ্ট হওয়া সুনাম হিসেবে, কোথাও চেহারার আলামত হিসেবে।"
+          },
+          {
+            "en": "At-Tabari then says which view he finds most correct: We will make his matter so plain that they will know him, and he will not be hidden from them, just as a brand on the snout is not hidden. The point of the image, for him, is that it can be seen. He leaves room for the first reading as well. It is possible, he says, that the man was also struck with the sword, so that the exposing of his faults to people and the blow came together.",
+            "bn": "এরপর তাবারী জানান কোন মতটি তাঁর কাছে সবচেয়ে সঠিক: আমি তার ব্যাপারটা এত স্পষ্ট করে দেব যে লোকে তাকে চিনে ফেলবে, সে তাদের কাছে আড়াল থাকবে না, যেমন নাকের উপরের দাগ আড়াল থাকে না। তাঁর কাছে উপমাটির আসল কথা হলো, জিনিসটা চোখে পড়ে। প্রথম মতের জন্যও তিনি জায়গা রাখেন। তিনি বলেন, হতে পারে লোকটিকে তলোয়ারের আঘাতও করা হয়েছিল। তাহলে মানুষের সামনে তার দোষ প্রকাশ আর সেই আঘাত, দুটোই একসঙ্গে তার ভাগ্যে জুটেছে।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi quote al-Qutabi on an Arab idiom. Of a man who has been given an ugly and lasting insult they say, he has been branded with an evil iron: shame has stuck to him, and like a brand its trace is not rubbed out. By the faults He mentioned, al-Baghawi's text continues, Allah fastened to this man a shame that leaves him neither in this world nor in the Hereafter. If so, part of the brand may be the passage itself. He called the recitation old tales, and the recitation still tells what he did.",
+            "bn": "কুরতুবী আর বাগাভী কুতাবীর মুখে আরবদের একটি বাগধারা শোনান। কাউকে কুৎসিত আর স্থায়ী কোনো অপবাদ দেওয়া হলে তারা বলে, তাকে মন্দ লোহা দিয়ে দাগানো হয়েছে। মানে তার গায়ে লজ্জা সেঁটে গেছে, আর দাগের মতোই তার চিহ্ন মোছে না। বাগাভীর লেখায় এরপর আছে, আল্লাহ তার যেসব দোষ উল্লেখ করেছেন, তা দিয়ে তিনি তার গায়ে এমন লজ্জা লাগিয়ে দিয়েছেন যা দুনিয়া বা আখিরাত কোথাও তাকে ছাড়ে না। তা-ই যদি হয়, তবে এ আয়াতগুলোই হয়তো সেই দাগের একটা অংশ। সে তিলাওয়াতকে বলেছিল পুরোনো কিসসা, আর সেই তিলাওয়াত আজও বলে চলেছে সে কী করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recognised When Faces Change",
+          "bn": "যেদিন চেহারাই চিনিয়ে দেবে"
+        },
+        "p": [
+          {
+            "en": "A third group looks to the Hereafter. Al-Baghawi relays from Abu al-'Aliya and Mujahid: We will blacken his face and give him a sign in the Hereafter by which he is known. Why, then, does the verse speak of the nose? Al-Farra', quoted by both al-Baghawi and al-Qurtubi, answers that the snout has been singled out for the brand but carries the sense of the face, because part of a thing can express the whole. The darkened face here is a sign of disgrace on that Day. It says nothing about the colour of anyone's skin.",
+            "bn": "তৃতীয় দলের চোখ আখিরাতের দিকে। বাগাভী আবুল আলিয়া ও মুজাহিদ থেকে আনেন: আমি তার মুখ কালো করে দেব আর আখিরাতে তাকে এমন এক আলামত দেব যা দিয়ে তাকে চেনা যাবে। তাহলে আয়াতে নাকের কথা কেন? বাগাভী ও কুরতুবী দুজনেই ফাররার উত্তর আনেন: দাগের জন্য আলাদা করে খুরতূমের নাম নেওয়া হয়েছে, তবে এর অর্থ পুরো মুখ, কারণ কোনো জিনিসের অংশ দিয়ে গোটাটাই বোঝানো যায়। এখানে মুখ কালো হওয়া সেদিনের অপমানের আলামত। কারও গায়ের রং নিয়ে এতে কোনো কথা নেই।"
+          },
+          {
+            "en": "Al-Qurtubi sets the verse in a series. In 3:106 faces turn white and faces turn black, and that is one open sign. In 20:102 the criminals are gathered zurqan, blue-eyed in the published English, and that is another. This verse, he says, adds a third: a brand on the nose with fire. He compares 55:41, where the criminals are known by their marks, and credits the explanation to al-Kalbi and others. Each of those verses has its own reflection.",
+            "bn": "কুরতুবী আয়াতটিকে একটা ধারায় বসান। ৩:১০৬ আয়াতে কিছু মুখ উজ্জ্বল হয়, কিছু মুখ কালো হয়, এটা এক প্রকাশ্য আলামত। ২০:১০২ আয়াতে অপরাধীদের জড়ো করা হয় যুরকান অবস্থায়, প্রকাশিত ইংরেজি অনুবাদে যার অর্থ নীল চোখ, এটা আরেক আলামত। তিনি বলেন, এ আয়াত যোগ করে তৃতীয়টি: নাকের উপর আগুনের দাগ। তিনি ৫৫:৪১ আয়াতের সঙ্গে মিল দেখান, যেখানে অপরাধীদের চেনা যায় তাদের আলামত দিয়ে। ব্যাখ্যাটির সূত্র হিসেবে তিনি কালবী ও অন্যদের নাম নেন। আয়াতগুলোর প্রতিটির নিজস্ব আলোচনা আছে।"
+          },
+          {
+            "en": "As-Sa'di reads the brand as part of an open punishment, a mark set on what is hardest for the man to bear it on, his face. Ma'arif al-Qur'an says the disgrace will be seen on that Day by the earlier and the later generations. The Muyassar names no time: Allah will put on his nose a mark that never leaves him, as a punishment, so that he stands exposed by it before people. Al-Baghawi closes with ad-Dahhak and al-Kisa'i, who say only, We will sear him on his face.",
+            "bn": "সা'দী দাগটিকে দেখেন প্রকাশ্য এক আযাবের অংশ হিসেবে। চিহ্নটা বসে এমন জায়গায়, যেখানে তা সহ্য করা লোকটির পক্ষে সবচেয়ে কঠিন, মানে তার মুখে। মাআরিফুল কুরআন বলে, সেদিন আগের ও পরের সব প্রজন্ম এ অপমান দেখতে পাবে। মুয়াসসার কোনো সময়ের কথা বলে না: আল্লাহ শাস্তি হিসেবে তার নাকে এমন এক চিহ্ন দেবেন যা তাকে ছাড়বে না, যাতে মানুষের সামনে সে লাঞ্ছিত হয়। বাগাভী শেষ করেন দাহহাক ও কিসাঈর কথা দিয়ে, তাঁরা শুধু বলেন: আমি তার মুখে ছ্যাঁকা দেব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "This World, the Next, Either",
+          "bn": "দাগ পড়বে এখানে, না ওখানে"
+        },
+        "p": [
+          {
+            "en": "So the commentators do not agree on the time. The Badr report places the brand here; Abu al-'Aliya, Mujahid and Ma'arif al-Qur'an place it there. Al-Qurtubi also relays from Ibn Bahr that it is the harm and humiliation with which Allah tried the man in this world, in his person, his wealth and his family. Ibn Kathir reports that at-Tabari inclined to seeing no obstacle to all of it being joined upon him, in this world and the Hereafter, and he calls that view muttajih, a reasonable view.",
+            "bn": "সময় নিয়ে তাফসীরকারেরা তাহলে একমত নন। বদরের বর্ণনা দাগটিকে রাখে এখানে। আবুল আলিয়া, মুজাহিদ আর মাআরিফুল কুরআন রাখে ওখানে। কুরতুবী ইবন বাহরের একটি মতও আনেন: আল্লাহ দুনিয়াতেই লোকটিকে তার শরীর, সম্পদ আর পরিবারে যে দুর্দশা ও লাঞ্ছনা দিয়ে পরীক্ষা করেছেন, দাগ মানে সেটাই। ইবন কাসীর জানান, তাবারীর ঝোঁক এই দিকে যে দুনিয়া ও আখিরাত মিলিয়ে সবগুলোই তার উপর একত্র হতে কোনো বাধা নেই। মতটিকে তিনি বলেন মুত্তাজিহ, মানে যুক্তিসঙ্গত।"
+          },
+          {
+            "en": "One more reading stands apart. Al-Qurtubi relays from an-Nadr ibn Shumayl that khurtum here is a name for wine, and that the verse speaks of a penalty for drinking it. The other commentaries read here do not mention this. Ibn Kathir also relays, through Ibn Abi Hatim, a report raised to the Prophet ﷺ that touches on such a mark. He gives it no grading, so it is only mentioned. None of these commentaries brings a sound hadith that explains what the brand is.",
+            "bn": "আরেকটি ব্যাখ্যা সবার থেকে আলাদা। কুরতুবী নাদর ইবন শুমাইল থেকে আনেন, খুরতূম এখানে মদের একটি নাম, আর আয়াতে বলা হচ্ছে মদপানের শাস্তির কথা। এখানে পড়া অন্য তাফসীরগুলোতে এ কথা নেই। ইবন কাসীর ইবন আবী হাতিমের সূত্রে নবী ﷺ-এর নামে বর্ণিত একটি রেওয়ায়েতও আনেন, যাতে এমন চিহ্নের প্রসঙ্গ আছে। তিনি তার কোনো মান বলেননি, তাই এখানে শুধু উল্লেখটুকু থাকল। দাগটা আসলে কী, তা বুঝিয়ে দেয় এমন কোনো সহীহ হাদীস এসব তাফসীরে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man, and No Successor",
+          "bn": "একজন লোক, কোনো উত্তরসূরি নয়"
+        },
+        "p": [
+          {
+            "en": "Who was he? Al-Qurtubi, still quoting al-Qutabi, says that all of this came down about al-Walid ibn al-Mughira. As-Sa'di names no one at this verse and speaks only of the one in whom these traits were found. The reflection on 68:11 sets out the other name the sources give, and this page does not choose between them. Ibn Kathir places 74:11 to 74:30 beside these verses, where a man given wealth and sons turns away from the same recitation; 74:26 has its own reflection.",
+            "bn": "লোকটি কে ছিল? কুরতুবী কুতাবীর কথার সূত্র ধরেই বলেন, এর সবটাই নাযিল হয়েছিল ওয়ালীদ ইবনুল মুগীরার ব্যাপারে। সা'দী এ আয়াতে কারও নাম নেন না, শুধু বলেন তার কথা, যার মধ্যে এসব স্বভাব ছিল। উৎসগুলোতে আরেকটি যে নাম আছে, তা ৬৮:১১ আয়াতের আলোচনায় পাবেন। এ লেখা দুটির কোনোটিকে বেছে নেয় না। ইবন কাসীর এ আয়াতগুলোর পাশে রাখেন ৭৪:১১ থেকে ৭৪:৩০। সেখানেও সম্পদ আর পুত্র পাওয়া এক লোক একই তিলাওয়াত থেকে মুখ ফিরিয়ে নেয়। ৭৪:২৬ আয়াতের আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: a man of that time who met the Qur'an with contempt, and what Allah promised him. It licenses nothing against any living person or community. The speaker is We, and the promise is Allah's alone to keep. Nobody is told to shame a neighbour in its name, to give anyone this man's title, or to announce whose face will be dark on that Day. How another person's life will end is known to Allah, and not to us.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: সে সময়ের এক লোক, যে কুরআনের জবাব দিয়েছিল তাচ্ছিল্য দিয়ে, আর আল্লাহ তাকে যা জানিয়ে দিয়েছিলেন। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এখানে বক্তা আল্লাহ নিজে, আর এ হুঁশিয়ারি পূরণ করাও একমাত্র তাঁরই কাজ। এ আয়াতের নামে প্রতিবেশীকে লজ্জা দিতে, কাউকে এই লোকের উপাধি দিতে, বা সেদিন কার মুখ কালো হবে তা ঘোষণা করতে কাউকে বলা হয়নি। কার জীবন কীভাবে শেষ হবে, তা আল্লাহ জানেন, আমরা জানি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Face Is Ours to Mark",
+          "bn": "কারও মুখে দাগ দেওয়ার অধিকার নেই"
+        },
+        "p": [
+          {
+            "en": "Nor does the verse blame a body. The passage condemns oaths, backbiting, hindering good and contempt for revelation, all of them things a man does. A nose, a skin, a scar or a birthmark is none of these, and no one may borrow the word snout to laugh at a face. The Qur'an forbids that in 49:11, where people are told not to ridicule others or call them by offensive names. To mock someone's features with this verse would be to take up the scorn it answers.",
+            "bn": "আয়াতটি কারও শরীরকেও দোষ দেয় না। এ অংশ নিন্দা করে কসমবাজি, পেছনে নিন্দা, ভালো কাজে বাধা আর ওহির প্রতি তাচ্ছিল্যকে। এর সবই মানুষের করা কাজ। নাক, গায়ের রং, কাটা দাগ বা জন্মদাগ এর কোনোটিই নয়। শুঁড় শব্দটি ধার করে কারও চেহারা নিয়ে হাসার অধিকার কারও নেই। কুরআন ৪৯:১১ আয়াতে তা নিষেধ করেছে। সেখানে বলা হয়েছে, মানুষ যেন একে অন্যকে বিদ্রূপ না করে, মন্দ নামে না ডাকে। এ আয়াত দিয়ে যে কারও চেহারাকে বিদ্রূপ করে, সে সেই তাচ্ছিল্যই হাতে তুলে নেয়, আয়াতটি যার জবাব।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, stands close to its wording. In Sahih Muslim (2116), Jabir (RA) says: \"The Messenger of Allah ﷺ forbade striking on the face and branding on the face.\" (our translation) The word for branding is al-wasm, from the same root as the verb of 68:16. The published English understands the report to be about animals. If even an animal's face is to be spared, a human face has the stronger claim. What Allah announced for one man was never handed to people to carry out.",
+            "bn": "একটি সাধারণ বর্ণনা এ আয়াতের শব্দের খুব কাছাকাছি, যদিও তা এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ মুসলিমে (২১১৬) জাবির (রাঃ) বলেন: \"রাসূলুল্লাহ ﷺ মুখে আঘাত করতে এবং মুখে দাগ দিতে নিষেধ করেছেন।\" (আমাদের অনুবাদ) দাগ দেওয়ার শব্দটি এখানে আল-ওয়াসম, ৬৮:১৬-এর ক্রিয়াটিও একই ধাতুর। প্রকাশিত ইংরেজি অনুবাদ বর্ণনাটিকে পশুর ব্যাপারে ধরে। পশুর মুখকেই যদি রেহাই দিতে হয়, মানুষের মুখের হক তো আরও বেশি। আল্লাহ একজন লোকের ব্যাপারে যা জানিয়েছেন, তা কার্যকর করার ভার মানুষের হাতে কখনো দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Another Mark, Freely Chosen",
+          "bn": "আরেকটি চিহ্ন, নিজের ইচ্ছায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi ends with a thought from Ibn al-'Arabi: the greatest humiliation is that of the face, yet to lower it in obedience to Allah brings lasting good and keeps it from the Fire. For this he points to the Sahih. In al-Bukhari (806), in a long narration from Abu Hurayra (RA), the angels bring out of the Fire people who worshipped Allah alone, knowing them by the traces of prostration, \"for Allah has forbidden the (Hell) fire to eat away those traces.\" Other parts of that narration are told at 45:28 and 78:38.",
+            "bn": "কুরতুবী শেষ করেন ইবনুল আরাবীর একটি ভাবনা দিয়ে। সবচেয়ে বড় লাঞ্ছনা মুখের লাঞ্ছনা। অথচ আল্লাহর আনুগত্যে সেই মুখ নিচু করলে তা আনে চিরকালের কল্যাণ, আর জাহান্নামের আগুন থেকে তাকে বাঁচায়। এর প্রমাণে তিনি সহীহ হাদীসের দিকে ইশারা করেন। বুখারীতে (৮০৬) আবু হুরায়রা (রাঃ)-এর দীর্ঘ এক বর্ণনায় আছে, যারা একমাত্র আল্লাহর ইবাদত করত, ফেরেশতারা তাদের জাহান্নাম থেকে বের করে আনবেন সিজদার চিহ্ন দেখে চিনে, \"কারণ আল্লাহ আগুনের জন্য সিজদার চিহ্ন খেয়ে ফেলা হারাম করে দিয়েছেন।\" (আমাদের অনুবাদ) বর্ণনাটির অন্য অংশ আছে ৪৫:২৮ ও ৭৮:৩৮ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So the same face can carry two kinds of mark. One is fastened on a man who would not bow to what was recited to him. The other is left by bowing, and 48:29 speaks of it; the reflection there shows that the commentators did not reduce it to a spot on the forehead. The first is imposed, the second is chosen, and it is chosen while there is time. What do I do so often that it is becoming visible? Would I be content to be known by it when nothing is hidden?",
+            "bn": "একই মুখ তাহলে দুই রকম চিহ্ন বইতে পারে। একটা সেঁটে দেওয়া হয় এমন লোকের গায়ে, তিলাওয়াত শুনেও যে মাথা নোয়ায়নি। অন্যটা রেখে যায় সিজদা, যার কথা আছে ৪৮:২৯ আয়াতে। সেখানকার আলোচনায় দেখবেন, তাফসীরকারেরা সেটাকে কপালের একটা দাগে সীমাবদ্ধ করেননি। প্রথম চিহ্নটা চাপিয়ে দেওয়া হয়, দ্বিতীয়টা মানুষ নিজে বেছে নেয়, আর বেছে নিতে হয় সময় থাকতেই। কোন কাজটা আমি এত বেশি করি যে তা এখন চোখে পড়তে শুরু করেছে? যেদিন কিছুই গোপন থাকবে না, সেদিন কি ওটা দিয়ে পরিচিত হতে আমি রাজি?"
+          }
+        ]
+      }
+    ]
+  },
   "68:17": {
     "sections": [
       {
