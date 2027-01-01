@@ -75083,6 +75083,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let Allah's words be heard in your home, stay with them until you understand and act on them, and then pass on to someone else what you have learned.",
     "lessonBn": "আপনার ঘরে আল্লাহর কালাম শোনা যাক। বোঝা ও আমল করা পর্যন্ত তার সঙ্গে লেগে থাকুন, তারপর যা শিখলেন তা আরেকজনের কাছে পৌঁছে দিন।"
+  },
+  "19:6": {
+    "reflectionEn": "An old man with no child is finishing his prayer. He has told his Lord what he fears and what stands in the way. Now he says what he hopes for: someone who will inherit from him, and from the house of Ya'qub before him. Then comes one more wish, and it is not about what the child will receive. Make him, my Lord, pleasing. He could have asked for a strong son, or a famous one. He asked for one his Lord would be pleased with. I pray for the people I love too, for their health, their work, their safety. How often do I ask for this? Whatever they carry on after me, or do not, this is what they will need most.",
+    "reflectionBn": "এক বৃদ্ধ, সন্তান নেই, দোয়া শেষ করছেন। কীসের ভয়, বাধা কোথায়, রবকে সব বলা হয়ে গেছে। এবার বলছেন আশার কথা: এমন কেউ আসুক, যে তাঁর উত্তরাধিকারী হবে, আর উত্তরাধিকারী হবে তাঁরও আগের ইয়াকুব-পরিবারের। এরপর আরও একটা চাওয়া, সন্তান কী পাবে তা নিয়ে নয়। হে আমার রব, তাকে পছন্দনীয় বানান। শক্তিমান ছেলে চাইতে পারতেন, নামকরা ছেলেও চাইতে পারতেন। চাইলেন এমন একজন, যার উপর তাঁর রব সন্তুষ্ট থাকবেন। প্রিয় মানুষদের জন্য আমিও দোয়া করি, তাদের সুস্থতা, কাজকর্ম আর নিরাপত্তার জন্য। কিন্তু এই জিনিসটা চাই কতবার? আমার পরে তারা আমার কিছু ধরে রাখুক বা না রাখুক, সবচেয়ে বেশি দরকার হবে এটাই।",
+    "pointsEn": [
+      "When I pray for my family, do I ask that Allah be pleased with them, or only that life go well for them?",
+      "What have I received from those who taught me faith, and what condition is it in now?",
+      "If someone were to inherit my habits rather than my belongings, what would they be getting?",
+      "Do I work harder at being liked by people or at being pleasing to my Lord?",
+      "Whom can I name in my prayer tonight with the words of this verse?"
+    ],
+    "pointsBn": [
+      "পরিবারের জন্য দোয়া করার সময় আমি কি চাই আল্লাহ তাদের উপর সন্তুষ্ট থাকুন, নাকি শুধু চাই তাদের দিনকাল ভালো কাটুক?",
+      "যাঁরা আমাকে দ্বীন শিখিয়েছেন, তাঁদের কাছ থেকে আমি কী পেয়েছি? সেটা এখন কী অবস্থায় আছে?",
+      "কেউ যদি আমার জিনিসপত্রের বদলে আমার অভ্যাসগুলোর ওয়ারিস হয়, তার ভাগে কী পড়বে?",
+      "আমি কীসের জন্য বেশি খাটি, মানুষের ভালো লাগার জন্য, নাকি আমার রবের সন্তুষ্টির জন্য?",
+      "আজ রাতের দোয়ায় এই আয়াতের ভাষায় আমি কার নাম নিতে পারি?"
+    ],
+    "lessonEn": "When you pray for those who will come after you, ask above all that your Lord be pleased with them; everything else they inherit matters less.",
+    "lessonBn": "আপনার পরে যারা আসবে, তাদের জন্য দোয়া করলে সবার আগে চান আপনার রব যেন তাদের উপর সন্তুষ্ট থাকেন। উত্তরাধিকারে আর যা-ই পাক, এর চেয়ে বড় কিছু নেই।"
   }
 };
 

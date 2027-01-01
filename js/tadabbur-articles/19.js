@@ -615,6 +615,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Heir Described Twice",
+          "bn": "এক উত্তরাধিকারী, দুই পরিচয়"
+        },
+        "p": [
+          {
+            "en": "Yarithuni wa yarithu min ali Ya'qub: who will inherit me, and inherit from the family of Ya'qub. Wa-j'alhu rabbi radiyya: and make him, my Lord, pleasing. These are the last words of the prayer Zakariyya (AS) began in 19:4. In 19:5 he named his fear, his wife's barrenness, and his request for a waliyy from Allah's own presence. Here he says what that waliyy is for, and what he hopes he will be like. The next voice, in 19:7, brings the answer.",
+            "bn": "ইয়ারিসুনী ওয়া ইয়ারিসু মিন আলি ইয়াকূব: যে আমার উত্তরাধিকারী হবে, আর উত্তরাধিকারী হবে ইয়াকুব-পরিবারের। ওয়াজআলহু রাব্বি রাদিয়্যা: হে আমার রব, তাকে পছন্দনীয় বানান। যাকারিয়া (আঃ)-এর যে দোয়া ১৯:৪ আয়াতে শুরু হয়েছিল, এখানে তার শেষ কথাগুলো। ১৯:৫ আয়াতে তিনি নিজের ভয়ের কথা বলেছেন, স্ত্রীর বন্ধ্যাত্বের কথা বলেছেন, আর আল্লাহর কাছ থেকে একজন ওয়ালী চেয়েছেন। সেই ওয়ালী কী করবে, কেমন মানুষ হবে, সে আশার কথা এই আয়াতে। এরপর ১৯:৭ আয়াতে জবাব আসে।"
+          },
+          {
+            "en": "The verse is eight words long in Arabic, and one verb comes twice in it. The heir is to inherit from a man, and then from a whole house. What he will inherit is never said, and there the commentators part: some hear property in the first half, others hear knowledge or prophethood in both. After the two verbs comes a plea of another kind, which asks nothing about what the child will receive and everything about what he will be. The fear behind the prayer belongs to 19:5 and is told there.",
+            "bn": "আরবিতে এই আয়াতে শব্দ আছে আটটি, তার মধ্যে একই ক্রিয়া এসেছে দুবার। উত্তরাধিকার আসবে প্রথমে একজন মানুষের কাছ থেকে, তারপর গোটা একটি পরিবার থেকে। কিন্তু কীসের উত্তরাধিকার, আয়াত তা বলেনি। তাফসীরকারেরা এখানেই আলাদা হয়ে যান। কেউ প্রথম অংশে সম্পদ বোঝেন, কেউ দুই অংশেই বোঝেন ইলম বা নবুওয়াত। দুই ক্রিয়ার পরে যে আরজি, তার ধরন ভিন্ন। সন্তান কী পাবে, সে কথা সেখানে নেই, আছে সে কেমন হবে। দোয়ার পেছনের ভয়টার আলোচনা ১৯:৫ আয়াতে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Description or a Result",
+          "bn": "গুণের বর্ণনা, নাকি ফল"
+        },
+        "p": [
+          {
+            "en": "The two verbs are recited in two ways. Al-Baghawi says Abu 'Amr and al-Kisa'i read both with a silent final letter, yarithni wa yarith, while the others read yarithuni wa yarithu. Al-Qurtubi names 'Asim and Hamza, with the readers of Makkah and Madinah, in the second group. With the full vowel, at-Tabari explains, the verbs describe the waliyy: grant me the one who will inherit me. With the silent letter they state a result: grant me a waliyy, for he will inherit me once You have granted him.",
+            "bn": "ক্রিয়া দুটি পড়া হয় দুভাবে। বাগাভী জানান, আবূ আমর ও কিসাঈ দুটিরই শেষ অক্ষরে সাকিন দিয়ে পড়েন: ইয়ারিসনী ওয়া ইয়ারিস। বাকিরা পড়েন ইয়ারিসুনী ওয়া ইয়ারিসু। এই দ্বিতীয় দলে কুরতুবী মক্কা-মদিনার কারীদের সঙ্গে আসিম ও হামযার নাম নেন। তাবারী দুই পাঠের অর্থ বুঝিয়ে দেন। পেশ দিয়ে পড়লে ক্রিয়া দুটি ওয়ালীর পরিচয় দেয়: এমন একজনকে দিন, যে আমার উত্তরাধিকারী হবে। সাকিন দিয়ে পড়লে তা হয় ফলের কথা: আমাকে ওয়ালী দিন, আপনি দিলে সে আমার উত্তরাধিকারী হবে।"
+          },
+          {
+            "en": "At-Tabari prefers the first. Zakariyya (AS), he says, asked for a waliyy who would have this quality. He did not ask for one and then announce what he would be like, for that would be stepping into the unseen, which Allah has veiled from His creation. Abu 'Ubayd, in al-Qurtubi, prefers it too, since not every waliyy inherits. An-Nahhas calls his case a thorough one and gives the grammar behind it: 'obey Allah, He will admit you to the Garden' means 'if you obey Him, He will admit you'.",
+            "bn": "তাবারী প্রথম পাঠটিকে এগিয়ে রাখেন। তাঁর কথা, যাকারিয়া (আঃ) এমন ওয়ালীই চেয়েছেন, যার মধ্যে এই গুণ থাকবে। ব্যাপারটা এমন নয় যে তিনি একজন ওয়ালী চাইলেন, তারপর জানিয়ে দিলেন সে কেমন হবে। তাহলে তো গায়েবের খবরে ঢোকা হতো, যা আল্লাহ সৃষ্টির কাছ থেকে আড়াল করে রেখেছেন। কুরতুবীর বর্ণনায় আবূ উবাইদও এই পাঠ পছন্দ করেন, কারণ সব ওয়ালী উত্তরাধিকারী হয় না। নাহহাস তাঁর যুক্তিকে পূর্ণাঙ্গ বলেন, আর পেছনের ব্যাকরণটাও দেখান: 'আল্লাহর আনুগত্য করো, তিনি তোমাকে জান্নাতে নেবেন' মানে 'আনুগত্য করলে তিনি তোমাকে জান্নাতে নেবেন'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Property in the First Half",
+          "bn": "প্রথম অংশে সম্পদের কথা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari divides the sentence. Yarithuni means: he will inherit my property after my death. Wa yarithu min ali Ya'qub means: and he will inherit prophethood from the family of Ya'qub, because Zakariyya (AS) was one of Ya'qub's descendants. He brings this from Abu Salih by several chains, in nearly the same words each time. Ibn Kathir, who argues against it, still records it from Abu Salih and notes that it is Ibn Jarir at-Tabari's choice. Al-Baghawi gives a like division from al-Hasan: property from Zakariyya, and prophethood and the scholar's office, hubura, from the family of Ya'qub.",
+            "bn": "তাবারী বাক্যটিকে দুই ভাগে বোঝেন। ইয়ারিসুনী মানে, আমার মৃত্যুর পরে সে আমার সম্পদের ওয়ারিস হবে। আর ওয়া ইয়ারিসু মিন আলি ইয়াকূব মানে, ইয়াকুব-পরিবার থেকে সে পাবে নবুওয়াত, কারণ যাকারিয়া (আঃ) ছিলেন ইয়াকুব (আঃ)-এর বংশধর। এ কথা তিনি আবূ সালিহ থেকে কয়েকটি সনদে আনেন, প্রতিবার প্রায় একই শব্দে। ইবন কাসীর এ মতের বিপক্ষে। তবু আবূ সালিহের কথাটা তিনি উল্লেখ করেন, আর জানান যে ইবন জারীর তাবারী এটিই বেছে নিয়েছেন। বাগাভী হাসান থেকে কাছাকাছি একটি ভাগ আনেন: যাকারিয়া (আঃ) থেকে সম্পদ, আর ইয়াকুব-পরিবার থেকে নবুওয়াত ও হুবূরা, অর্থাৎ ধর্মীয় আলেমের পদ।"
+          },
+          {
+            "en": "Nothing unworthy is being said of a prophet on this reading. An-Nahhas, whom al-Qurtubi quotes at length, says that inheritance of property is not ruled out here, though some have rejected it. This reflection would add only that a father's wish to leave what he has to his own child is an ordinary and lawful wish, and that the second half of the sentence already lifts the request far above property. Whichever side a reader finds stronger, the honour of Zakariyya (AS) stays whole.",
+            "bn": "এই ব্যাখ্যায় একজন নবীর শানে বেমানান কিছু বলা হয় না। কুরতুবী নাহহাসের দীর্ঘ আলোচনা তুলে ধরেন। নাহহাস বলেন, এখানে সম্পদের উত্তরাধিকার অসম্ভব নয়, যদিও একদল তা মানেননি। এর সঙ্গে আমরা শুধু এটুকু যোগ করি: নিজের যা আছে তা নিজের সন্তানের হাতে যাক, বাবার এমন চাওয়া স্বাভাবিক, হালালও। তা ছাড়া বাক্যের দ্বিতীয় অংশ আরজিটাকে সম্পদের অনেক উপরে তুলে নেয়। পাঠকের কাছে যে পক্ষই জোরালো মনে হোক, যাকারিয়া (আঃ)-এর মর্যাদা অটুট থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowledge in Both Halves",
+          "bn": "দুই অংশেই ইলমের কথা"
+        },
+        "p": [
+          {
+            "en": "The other side hears no property at all. Mujahid, in at-Tabari and Ibn Kathir, says: his inheritance was knowledge. Qatada reports from al-Hasan: his prophethood and his knowledge. As-Suddi says: he will inherit my prophethood and the prophethood of the family of Ya'qub, and the Muyassar says the same. Az-Zajjaj, in al-Baghawi, finds it better to understand something other than wealth, since a prophet would hardly be anxious about his cousins inheriting his money. Al-Baghawi matches this with what 'Ata' relates from Ibn 'Abbas (RA). Ibn Kathir's own reasons are set out at 19:5.",
+            "bn": "অন্য পক্ষ এখানে সম্পদের কথা একেবারেই দেখেন না। তাবারী ও ইবন কাসীরে মুজাহিদের কথা আছে: তার উত্তরাধিকার ছিল ইলম। কাতাদা হাসান থেকে বর্ণনা করেন: তাঁর নবুওয়াত ও তাঁর ইলম। সুদ্দী বলেন, সে পাবে আমার নবুওয়াত আর ইয়াকুব-পরিবারের নবুওয়াত। মুয়াসসারও তা-ই বলে। বাগাভীর বর্ণনায় যাজ্জাজ সম্পদ ছাড়া অন্য কিছু বোঝাকেই ভালো মনে করেন, কারণ চাচাতো ভাইয়েরা টাকাপয়সার ওয়ারিস হবে, এ নিয়ে একজন নবীর দুশ্চিন্তা হওয়ার কথা নয়। বাগাভী বলেন, ইবন আব্বাস (রাঃ) থেকে আতার বর্ণনার অর্থও এটাই। ইবন কাসীরের নিজের যুক্তিগুলো আছে ১৯:৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an argues from the verse's own second half. Yahya (AS) could not have received the property of Ya'qub's family, it says, because distant relations inherit nothing while closer ones are present; so a material inheritance is not what is meant. It adds that the scholars are all agreed on this. At-Tabari's words, given above, show that the first half has also been read as property, so the difference is recorded here as a difference, and this reflection gives no verdict between the two.",
+            "bn": "মাআরিফুল কুরআন যুক্তি টানে আয়াতের দ্বিতীয় অংশ থেকেই। ইয়াকুব-পরিবারের সম্পদ ইয়াহইয়া (আঃ)-এর পাওয়ার কথা নয়, কারণ কাছের আত্মীয় থাকতে দূরের আত্মীয় মিরাস পায় না। তাই এখানে সম্পদের উত্তরাধিকার বোঝানো হয়নি। মাআরিফ আরও বলে, এ ব্যাপারে আলেমরা সবাই একমত। তবে উপরে তাবারীর কথা থেকে দেখা যায়, প্রথম অংশকে সম্পদ অর্থেও পড়া হয়েছে। তাই মতভেদটা এখানে মতভেদ হিসেবেই থাকল, দুইয়ের মধ্যে কোনো রায় দেওয়া হলো না।"
+          },
+          {
+            "en": "Two early authorities are reported on both sides. Al-Hasan is cited for property by al-Baghawi, and for prophethood and knowledge by at-Tabari. Abu Salih is cited for property, and also for a line that leaves it out: he will be a prophet as his fathers were prophets. An-Nahhas lists three answers, prophethood, wisdom and property. He calls the first impossible, because prophethood is not inherited; otherwise people could claim it through Nuh (AS), to whom they trace their descent. Inheriting knowledge and wisdom he calls a good view.",
+            "bn": "প্রথম যুগের দুজনের নাম আবার দুই পক্ষেই আসে। বাগাভী হাসান থেকে সম্পদের কথা আনেন, তাবারী তাঁর থেকেই আনেন নবুওয়াত ও ইলমের কথা। আবূ সালিহ থেকে সম্পদের কথা আছে, আবার এমন কথাও আছে যাতে সম্পদের উল্লেখ নেই: সে নবী হবে, যেমন তার পূর্বপুরুষেরা নবী ছিলেন। নাহহাস তিনটি উত্তর গোনেন: নবুওয়াত, হিকমত আর সম্পদ। প্রথমটিকে তিনি অসম্ভব বলেন, কারণ নবুওয়াত মিরাস হিসেবে আসে না। এলে মানুষ নূহ (আঃ)-এর সূত্রে তা দাবি করতে পারত, কারণ তারা নিজেদের বংশ তাঁর সঙ্গে মেলায়। ইলম ও হিকমতের উত্তরাধিকারকে তিনি বলেন সুন্দর মত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Prophets Leave Behind",
+          "bn": "নবীরা যা রেখে যান"
+        },
+        "p": [
+          {
+            "en": "Those who set property aside lean on a sound hadith. Al-Bukhari (6727) and Muslim (1759) carry it in their Sahihs by way of 'A'isha (RA): the Prophet ﷺ, speaking in the plural, says that his property is not inherited and that what is left is charity. Its wording is quoted at 19:5 and 27:16. In those narrations it is not spoken about this verse; the commentators bring it here as evidence. Ibn Kathir holds that it limits yarithuni to the inheritance of prophethood. Ma'arif al-Qur'an cites it beside the saying on scholars as heirs of the prophets, treated at 27:15.",
+            "bn": "যাঁরা সম্পদের অর্থ নেন না, তাঁদের বড় দলিল একটি সহীহ হাদীস। বুখারী (৬৭২৭) ও মুসলিম (১৭৫৯) নিজ নিজ সহীহ গ্রন্থে আয়েশা (রাঃ)-এর সূত্রে তা এনেছেন। নবী ﷺ সেখানে বহুবচনে বলেন, তাঁর সম্পদের উত্তরাধিকার হয় না, যা থেকে যায় তা সদকা। হাদীসের ভাষা ১৯:৫ ও ২৭:১৬ আয়াতের আলোচনায় দেওয়া আছে। ওই বর্ণনাগুলোতে কথাটা এই আয়াত প্রসঙ্গে বলা হয়নি, তাফসীরকারেরা দলিল হিসেবে এখানে আনেন। ইবন কাসীরের মতে এ হাদীস ইয়ারিসুনীর অর্থকে নবুওয়াতের উত্তরাধিকারে সীমিত করে দেয়। মাআরিফুল কুরআন এর পাশে আনে আলেমরা নবীদের ওয়ারিস, এই হাদীসটি। তার আলোচনা আছে ২৭:১৫ আয়াতে।"
+          },
+          {
+            "en": "An-Nahhas does not find it decisive. One person, he says, may speak of himself in the plural, so the words need not cover every prophet. Some narrations do name the prophets as a body, and the passage in al-Qurtubi replies that this wording too is open to both readings. It then reports from Abu 'Umar that scholars understood the hadith in two ways. Most hold that the Prophet ﷺ is not inherited from and what he left is charity. Some in Basra, Ibn 'Ulayya among them, held that Allah singled him out by making all his property charity, as an added honour.",
+            "bn": "নাহহাসের কাছে দলিলটি চূড়ান্ত নয়। তিনি বলেন, একজন মানুষ নিজের কথাও বহুবচনে বলতে পারেন, তাই কথাটা সব নবীকে ঘিরে না-ও হতে পারে। কোনো কোনো বর্ণনায় অবশ্য নবীদের গোটা দলের কথাই বলা আছে। কুরতুবীর আলোচনায় এর জবাব হলো, ওই শব্দেও দুই রকম ব্যাখ্যাই চলে। তারপর তিনি আবূ উমর থেকে জানান, হাদীসটি বোঝার ব্যাপারে আলেমদের দুটি মত আছে। অধিকাংশের মতে নবী ﷺ-এর সম্পদের উত্তরাধিকার হয় না, তিনি যা রেখে গেছেন তা সদকা। বসরার কেউ কেউ, তাঁদের মধ্যে ইবন উলাইয়্যাও আছেন, বলেন আল্লাহ তাঁর সব সম্পদ সদকা বানিয়ে তাঁকে বিশেষভাবে আলাদা করেছেন, বাড়তি মর্যাদা হিসেবে।"
+          },
+          {
+            "en": "At-Tabari and Ibn Kathir also carry reports, through al-Hasan and through Qatada, in which the Prophet ﷺ speaks of Zakariyya (AS) and his heirs. No Companion is named in them, so their words are not given here and nothing rests on them. Ibn Kathir describes them as mursal, reports with that link missing, and says they do not stand against the sound ones. Apart from these, the commentaries read here bring no hadith of the Prophet ﷺ spoken about this verse itself.",
+            "bn": "তাবারী ও ইবন কাসীর হাসান ও কাতাদার সূত্রে আরও কিছু বর্ণনা আনেন, যেখানে নবী ﷺ যাকারিয়া (আঃ) ও তাঁর ওয়ারিসদের প্রসঙ্গে কথা বলেন। সেগুলোতে কোনো সাহাবীর নাম নেই। তাই কথাগুলো এখানে দেওয়া হলো না, এর উপর কোনো সিদ্ধান্তও দাঁড় করানো হলো না। ইবন কাসীর এগুলোকে মুরসাল বলেন, অর্থাৎ সনদের ওই জায়গাটা ফাঁকা। তাঁর মতে এগুলো সহীহ হাদীসের বিপরীতে দাঁড়াতে পারে না। এর বাইরে, যে তাফসীরগুলো এখানে দেখা হয়েছে, তাতে এই আয়াত প্রসঙ্গে নবী ﷺ-এর আর কোনো হাদীস নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Ya'qub, Which Family",
+          "bn": "কোন ইয়াকুব, কোন পরিবার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi asks who this Ya'qub is. The first answer he records is the prophet Ya'qub (AS). Zakariyya (AS), he explains, came from the children of Harun (AS), the brother of Musa (AS), and those two came from Lawi, a son of Ya'qub. Maryam's descent, through Sulayman (AS), also went back to him. Prophethood, he adds, was in the line of Ya'qub son of Ishaq. At-Tabari says the same in brief, in his own words and from Mujahid: Zakariyya was of Ya'qub's offspring.",
+            "bn": "এই ইয়াকুব কে, কুরতুবী সে প্রশ্ন তোলেন। প্রথম যে উত্তর তিনি আনেন, ইনি নবী ইয়াকুব (আঃ)। তিনি বুঝিয়ে বলেন, যাকারিয়া (আঃ) ছিলেন মূসা (আঃ)-এর ভাই হারূন (আঃ)-এর বংশধর, আর তাঁরা দুজন ইয়াকুব (আঃ)-এর ছেলে লাবীর বংশের। মারইয়ামের বংশধারাও সুলাইমান (আঃ) হয়ে তাঁর কাছেই পৌঁছায়। কুরতুবী আরও বলেন, নবুওয়াত ছিল ইসহাক (আঃ)-এর ছেলে ইয়াকুব (আঃ)-এর বংশে। তাবারী সংক্ষেপে একই কথা বলেন, নিজের ভাষায় আর মুজাহিদের বরাতে: যাকারিয়া (আঃ) ছিলেন ইয়াকুব (আঃ)-এর বংশধর।"
+          },
+          {
+            "en": "The second answer, from Muqatil and others, is a later man: Ya'qub ibn Mathan, a brother of Maryam's father 'Imran, from a family who were leaders among the Children of Isra'il. Al-Kalbi says they were Zakariyya's maternal uncles and that kingship was among them. At-Tabari gives only the first answer. If it is the prophet who is meant, this reflection would add, the request reaches back across generations: an old man with no child asks that a trust far older than himself should not stop at his door.",
+            "bn": "দ্বিতীয় উত্তর মুকাতিল ও অন্যদের: ইনি অনেক পরের একজন, ইয়াকুব ইবন মাসান। তিনি মারইয়ামের বাবা ইমরানের ভাই, আর তাঁদের পরিবার ছিল বনী ইসরাঈলের নেতৃস্থানীয়। কালবী বলেন, এঁরা ছিলেন যাকারিয়া (আঃ)-এর মামার বংশ, রাজত্বও ছিল এঁদের মধ্যে। তাবারী শুধু প্রথম উত্তরটিই দেন। এখানে নবী ইয়াকুব (আঃ)-ই উদ্দেশ্য হলে, আমাদের মনে হয়, আরজিটা বহু প্রজন্ম পেছনে পৌঁছে যায়। নিঃসন্তান এক বৃদ্ধ চাইছেন, তাঁর চেয়ে অনেক পুরোনো এক আমানত যেন তাঁর দরজায় এসে থেমে না যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Radiyy, the Last Wish",
+          "bn": "শেষ চাওয়া: রাদিয়্য"
+        },
+        "p": [
+          {
+            "en": "Radiyya is the last word of the prayer. At-Tabari explains it as mardiyy, one who is found pleasing: You are pleased with him and Your servants are pleased with him, in religion, in character and in bodily form. Ibn Kathir names the same two, You and Your creation, and reads it as a request that Allah love him and make him loved by people for his religion and his character. The Muyassar also has both. Al-Baghawi explains it as dutiful, God-fearing and pleasing.",
+            "bn": "দোয়ার শেষ শব্দ রাদিয়্যা। তাবারী এর অর্থ করেন মারদিয়্য, এমন একজন যার উপর সন্তুষ্ট থাকা হয়: আপনি তার উপর সন্তুষ্ট থাকবেন, আপনার বান্দারাও থাকবে, তার দ্বীন, চরিত্র আর দৈহিক গড়ন নিয়ে। ইবন কাসীরও দুই দিকের কথাই বলেন, আপনার কাছে আর আপনার সৃষ্টির কাছে। তাঁর ব্যাখ্যায় এ হলো এই চাওয়া: আল্লাহ তাকে ভালোবাসুন, আর তার দ্বীন ও চরিত্রের কারণে মানুষের কাছেও তাকে প্রিয় করে দিন। মুয়াসসারেও দুটোই আছে। বাগাভীর অর্থ: নেককার, মুত্তাকী, পছন্দনীয়।"
+          },
+          {
+            "en": "Al-Qurtubi lists more: pleasing in his character and actions; or content with Your decree; or a righteous man You are pleased with; or, from Abu Salih, a prophet as You made his father a prophet. The second turns the word around, from being accepted by Allah to accepting what Allah sends. Two links here are this reflection's own. The Qur'an sets both senses side by side in radiyatan mardiyya, pleased and pleasing (89:28), and later in this surah Isma'il (AS) is called mardiyy with his Lord (19:55).",
+            "bn": "কুরতুবী আরও কয়েকটি অর্থ দেন। চরিত্রে ও কাজে পছন্দনীয়। অথবা আপনার ফয়সালায় সন্তুষ্ট। অথবা এমন নেককার মানুষ, যার উপর আপনি সন্তুষ্ট। আর আবূ সালিহ থেকে: নবী, যেমন তার বাবাকে আপনি নবী বানিয়েছেন। দ্বিতীয় অর্থে শব্দটার দিক ঘুরে যায়। তখন কথাটা আল্লাহর কাছে পছন্দ হওয়ার নয়, আল্লাহ যা পাঠান তা মেনে নেওয়ার। এখানে দুটি যোগসূত্র আমাদের নিজেদের। ৮৯:২৮ আয়াতে দুই অর্থ পাশাপাশি এসেছে, রাদিয়াতাম মারদিয়্যাহ: সন্তুষ্ট ও সন্তোষভাজন। আর এই সূরাতেই পরে ইসমাঈল (আঃ)-কে তাঁর রবের কাছে মারদিয়্য বলা হয়েছে (১৯:৫৫)।"
+          },
+          {
+            "en": "As-Sa'di's gloss has an order worth noticing: a righteous servant You are pleased with, and whom You make beloved to Your servants. Allah's pleasure is named first, and people's affection follows as His gift. A sound hadith describes the same order, Allah's love first and people's love after it; it is general and not attached to this verse, and it is given at 3:31 and discussed at 19:96. So, as this reflection reads it, he is not asking for a popular child, but for one whose standing with people would come from his standing with his Lord.",
+            "bn": "সা'দীর ব্যাখ্যায় একটা ক্রম খেয়াল করার মতো: এমন নেক বান্দা, যার উপর আপনি সন্তুষ্ট, আর যাকে আপনি আপনার বান্দাদের কাছে প্রিয় করে দেবেন। আল্লাহর সন্তুষ্টি আগে, মানুষের ভালোবাসা আসে তার পরে, তাঁরই দান হয়ে। একটি সহীহ হাদীসেও এই ক্রম পাওয়া যায়, আগে আল্লাহর ভালোবাসা, পরে মানুষের। হাদীসটি সাধারণ, এই আয়াতের সঙ্গে যুক্ত নয়। তা দেওয়া আছে ৩:৩১ আয়াতে, আলোচনা আছে ১৯:৯৬ আয়াতেও। আমাদের পাঠে তাই তিনি জনপ্রিয় সন্তান চাইছেন না। চাইছেন এমন সন্তান, রবের কাছে যার মর্যাদা থেকেই মানুষের কাছে মর্যাদা আসবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Heir Who Was Given",
+          "bn": "যে উত্তরাধিকারী এলেন"
+        },
+        "p": [
+          {
+            "en": "What did the heir receive? The surah's own account of Yahya (AS) names the Scripture, to be held with strength, and judgement in boyhood (19:12), then tenderness, purity and God-consciousness (19:13), and devotion to his parents (19:14). It mentions no property, but that silence settles nothing between the two sides, since leaving a thing unmentioned is not denying it. What the surah does let us see is the last wish being granted. As-Sa'di ends there: his Lord had mercy on him and answered his call.",
+            "bn": "উত্তরাধিকারী শেষ পর্যন্ত কী পেলেন? ইয়াহইয়া (আঃ) সম্পর্কে এই সূরা নিজেই জানায়: শক্ত হাতে ধরার জন্য কিতাব, শৈশবেই হুকুম বা প্রজ্ঞা (১৯:১২), তারপর কোমলতা, পবিত্রতা ও তাকওয়া (১৯:১৩), আর মা-বাবার প্রতি সদাচার (১৯:১৪)। সম্পদের কোনো উল্লেখ নেই। তবে এই নীরবতা দুই পক্ষের মীমাংসা করে দেয় না, কারণ কোনো কিছু না বলা মানে তা অস্বীকার করা নয়। সূরা আমাদের যা দেখতে দেয়, তা হলো শেষ চাওয়াটার পূরণ হওয়া। সা'দীও এখানেই শেষ করেন: তাঁর রব তাঁর উপর রহম করলেন, তাঁর ডাকে সাড়া দিলেন।"
+          },
+          {
+            "en": "One caution belongs here. Az-Zajjaj's view, as al-Baghawi gives it, is that Zakariyya (AS) feared his cousins would let Allah's religion be lost. That concerns particular people in one prophet's time, and it licenses nothing against any family or community living today. The fair use of it is to turn the question on ourselves: what did I inherit from those who taught me faith, what state is it in, and would anyone want to inherit it from me?",
+            "bn": "এখানে একটা সতর্কতা দরকার। বাগাভীর বর্ণনায় যাজ্জাজের মত হলো, যাকারিয়া (আঃ) ভয় করেছিলেন তাঁর চাচাতো ভাইয়েরা আল্লাহর দ্বীনকে নষ্ট হতে দেবে। কথাটা এক নবীর যুগের নির্দিষ্ট কিছু মানুষকে নিয়ে। আজকের কোনো পরিবার বা সম্প্রদায়ের বিরুদ্ধে এ থেকে কিছুই বৈধ হয় না। এর ন্যায্য ব্যবহার হলো প্রশ্নটা নিজের দিকে ফেরানো। যাঁরা আমাকে দ্বীন শিখিয়েছেন, তাঁদের কাছ থেকে আমি কী পেয়েছি? তা এখন কী অবস্থায় আছে? কেউ কি আমার কাছ থেকে তা পেতে চাইবে?"
+          },
+          {
+            "en": "As-Sa'di calls a child like this the best of children, and counts it a mercy from Allah when a servant is given one who gathers noble traits. Parents and teachers can borrow the order of the prayer. Ask for what you hope they will carry on; then ask for what matters even if they carry on nothing of yours, that Allah be pleased with them. The verse promises no one that such a prayer will bring a child, and it is no measure of those who have none.",
+            "bn": "সা'দী এমন সন্তানকে বলেন সন্তানদের মধ্যে সবচেয়ে উত্তম। সুন্দর গুণগুলো যার মধ্যে একত্র হয়েছে, এমন একটি সন্তান পাওয়াকে তিনি বান্দার উপর আল্লাহর রহমত হিসেবে দেখেন। মা-বাবা আর শিক্ষকেরা এই দোয়ার ক্রমটা নিজেদের দোয়ায় নিতে পারেন। আগে চান, তারা যেন আপনার ভালো কাজটা ধরে রাখে। তারপর চান সেই জিনিস, যা আপনার কিছুই না ধরলেও তাদের লাগবে: আল্লাহ যেন তাদের উপর সন্তুষ্ট থাকেন। এমন দোয়া করলেই সন্তান আসবে, আয়াতটি কাউকে এ প্রতিশ্রুতি দেয় না। যাঁদের সন্তান নেই, তাঁদের মাপার মাপকাঠিও এটি নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "19:7": {
     "sections": [
       {
