@@ -783,6 +783,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Called Back to a Pledge",
+          "bn": "পুরোনো এক অঙ্গীকারের কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-idh akhadhna mina n-nabiyyina mithaqahum: and when We took from the prophets their covenant. The verse begins with and when, and al-Muyassar supplies the verb it leans on: and remember, O Prophet. At-Tabari ties it to the last words of 33:6, that was inscribed in the Book. This too was written there, he says, when Allah wrote everything that was to be. Al-Qurtubi makes the same link, and under it is said he adds another: the Prophet's ﷺ claim upon the believers, stated in 33:6, was itself written, and the prophets' covenants were taken on it.",
+            "bn": "ওয়া ইয আখাযনা মিনান নাবিয়্যীনা মীসাকাহুম: আর যখন আমি নবীদের কাছ থেকে তাঁদের অঙ্গীকার নিলাম। আয়াত শুরু হয়েছে 'আর যখন' দিয়ে। কোন ক্রিয়ার উপর এর ভর, মুয়াসসার তা বলে দেয়: হে নবী, স্মরণ করুন। তাবারী একে জোড়েন ৩৩:৬ আয়াতের শেষ কথার সঙ্গে: তা কিতাবে লেখা ছিল। তিনি বলেন, যা কিছু হবে আল্লাহ যখন সব লিখলেন, তখন এটিও সেখানে লেখা হয়েছিল। কুরতুবীও এই যোগসূত্র দেন, আর 'বলা হয়' বলে আরেকটি যোগ করেন: মুমিনদের উপর নবী ﷺ-এর যে হকের কথা ৩৩:৬ আয়াতে আছে, সেটিই লেখা ছিল, আর নবীদের অঙ্গীকার নেওয়া হয়েছিল তার উপর।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, which treats 33:7 to 33:9 together, looks further back. In 33:2 the Prophet ﷺ was told to follow what is revealed to him, and in 33:6 the believers were bound to him. This verse and the next, it says, confirm those two things again: whoever receives revelation must follow it, and those who do not receive it must follow him. In Arabic the verse is seventeen words long. The commentaries read here give no occasion for its revelation, so what follows rests on its words.",
+            "bn": "মাআরিফুল কুরআন ৩৩:৭ থেকে ৩৩:৯ একসঙ্গে আলোচনা করে, আর তাকায় আরও পেছনে। ৩৩:২ আয়াতে নবী ﷺ-কে বলা হয়েছিল তাঁর কাছে যে ওহী আসে তা মেনে চলতে। ৩৩:৬ আয়াতে মুমিনদের বাঁধা হয়েছিল তাঁর সঙ্গে। মাআরিফের মতে এই আয়াত ও পরেরটি সেই দুটি কথাই আবার পাকা করে: যিনি ওহী পান তিনি তা মানবেন, আর যারা ওহী পায় না তারা তাঁকে মানবে। আরবিতে আয়াতটি সতেরো শব্দের। এখানে পড়া তাফসীরগুলো এর নাযিলের কোনো ঘটনা বলে না, তাই সামনের আলোচনা দাঁড়িয়ে আছে এর শব্দের উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Were Bound To",
+          "bn": "কিসের উপর নেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "Mithaq means 'ahd, a covenant, says at-Tabari. The verse does not spell out the terms here; the commentators do. Al-Baghawi and al-Qurtubi list three: to fulfil what they were charged with, to confirm each other, and to give good news of each other. Al-Muyassar names conveying the message, discharging the trust and confirming each other. Ibn Kathir says they were bound to establish Allah's religion and convey His message, and to help, support and agree with each other. As-Sa'di puts it as upholding the religion of Allah and striving in His path.",
+            "bn": "তাবারী বলেন, মীসাক মানে আহদ, অর্থাৎ অঙ্গীকার। তার শর্ত কী ছিল, আয়াত এখানে খুলে বলে না, বলেন তাফসীরকারেরা। বাগাভী ও কুরতুবীর তালিকায় তিনটি কথা: যে দায়িত্ব দেওয়া হয়েছে তা পূরণ করা, একে অপরকে সত্য বলে মানা, আর একে অপরের সুসংবাদ দেওয়া। মুয়াসসার বলে রিসালাত পৌঁছানো, আমানত আদায় করা আর একে অপরকে সত্য বলে মানার কথা। ইবন কাসীরের মতে তাঁরা অঙ্গীকার করেছিলেন আল্লাহর দীন কায়েম করবেন, তাঁর বার্তা পৌঁছাবেন, আর পরস্পরকে সাহায্য করে এক থাকবেন। সা'দীর ভাষায়: আল্লাহর দীন নিয়ে দাঁড়ানো এবং তাঁর পথে জিহাদ করা।"
+          },
+          {
+            "en": "Muqatil, quoted by al-Baghawi, gives a list with an order to it: that they worship Allah, call others to His worship, confirm one another, and be sincere in wishing their people well. The first term falls on the prophet himself, before he has said a word to anyone. The last looks at the people he is sent to, and asks for more than delivery. None of these commentators sets his list against another's. Each names a part of one promise: to Allah first, then to fellow prophets, then to those who would hear them.",
+            "bn": "বাগাভী মুকাতিলের যে তালিকা এনেছেন, তাতে একটা ধারা আছে: তাঁরা আল্লাহর ইবাদত করবেন, তাঁর ইবাদতের দিকে ডাকবেন, একে অপরকে সত্য বলে মানবেন, আর নিজ নিজ কওমের আন্তরিক কল্যাণ চাইবেন। প্রথম শর্তটি পড়ে নবীর নিজের উপর, কাউকে একটি কথা বলারও আগে। শেষ শর্তের চোখ সেই মানুষগুলোর দিকে, যাদের কাছে তিনি প্রেরিত। সেখানে শুধু পৌঁছে দেওয়াই যথেষ্ট নয়। এই তাফসীরকারদের কেউ নিজের তালিকা অন্যের বিপক্ষে দাঁড় করাননি। একই প্রতিশ্রুতির একেকটি অংশ বলেছেন একেকজন: আগে আল্লাহর কাছে, তারপর অন্য নবীদের প্রতি, তারপর শ্রোতাদের প্রতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Duty Every Prophet Owed",
+          "bn": "প্রত্যেক নবীর উপর যা হক ছিল"
+        },
+        "p": [
+          {
+            "en": "One narration describes the same duty. It is general, and none of the commentaries read here brings it to this verse. In Sahih Muslim (1844), 'Abdullah ibn 'Amr ibn al-'As (RA) tells how, during a journey, the people were called together and the Messenger of Allah ﷺ opened with these words: \"It was the duty of every Prophet that has gone before me to guide his followers to what he knew was good for them and warn them against what he knew was bad for them\". The hadith then goes on at length about trials to come; another sentence of it is quoted in the reflection on 3:185.",
+            "bn": "একটি হাদীসে ঠিক এই দায়িত্বের কথাই আছে। হাদীসটি সাধারণ, এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। সহীহ মুসলিমে (১৮৪৪) আবদুল্লাহ ইবন আমর ইবনুল আস (রাঃ) বলেন, এক সফরে যাত্রাবিরতির সময় সবাইকে ডেকে জড়ো করা হলো, আর রাসূলুল্লাহ ﷺ কথা শুরু করলেন এভাবে: \"আমার আগে এমন কোনো নবী ছিলেন না, যাঁর উপর এই হক ছিল না যে তিনি উম্মতের জন্য যা ভালো বলে জানেন তার পথ তাদের দেখাবেন, আর তাদের জন্য যা মন্দ বলে জানেন তা থেকে তাদের সতর্ক করবেন\" (আমাদের অনুবাদ)। এরপর হাদীসটি সামনের ফিতনা নিয়ে দীর্ঘ আলোচনায় যায়। এর আরেকটি বাক্য ৩:১৮৫ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "The Arabic for duty there is haqqan 'alayhi, something rightly owed by him. So guiding people to good and warning them of harm was no favour a prophet might grant or hold back. He owed it. Set beside Muqatil's last term, sincerity towards their people, the sentence gives that term a shape: he does not keep to himself a good he knows, and he does not leave a danger unmentioned because the warning is unwelcome. Putting the two side by side is our own step, not the commentators'.",
+            "bn": "হাদীসে দায়িত্ব বোঝাতে আরবি শব্দ এসেছে হাক্কান আলাইহি, অর্থাৎ তাঁর উপর পাওনা। মানুষকে ভালোর পথ দেখানো আর ক্ষতি থেকে সাবধান করা তাই নবীর এমন কোনো অনুগ্রহ ছিল না, যা চাইলে করবেন, না চাইলে করবেন না। এ ছিল তাঁর উপর হক। মুকাতিলের শেষ শর্ত ছিল কওমের আন্তরিক কল্যাণ চাওয়া। তার পাশে রাখলে এ বাক্য সেই শর্তকে স্পষ্ট করে: যে ভালো তিনি জানেন তা নিজের কাছে আটকে রাখেন না, আর শুনতে কারও খারাপ লাগবে বলে বিপদের কথা চেপে যান না। দুটিকে পাশাপাশি রাখা আমাদের নিজেদের কাজ, তাফসীরকারদের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Each Confirming the Others",
+          "bn": "একজন আরেকজনের সত্যতার সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "One term comes back in nearly every list: that they confirm one another. At-Tabari makes it the very content of the solemn covenant, and the report he brings from Qatada adds that they follow one another. Ibn Kathir recites 3:81 beside our verse, and al-Qurtubi calls that verse its parallel; the reflection on 3:81 and 3:82 tells of that scene. Al-Qurtubi explains the pledge there in two directions. The prophets were to proclaim that Muhammad ﷺ is the Messenger of Allah, and he was to proclaim that no prophet comes after him, which 33:40 takes up.",
+            "bn": "একটি শর্ত প্রায় সব তালিকাতেই ফিরে আসে: তাঁরা একে অপরকে সত্য বলে মানবেন। তাবারীর মতে দৃঢ় অঙ্গীকারের মূল কথাই এটি। কাতাদা থেকে তিনি যে বর্ণনা এনেছেন, তাতে আরও আছে যে তাঁরা একে অপরের অনুসরণ করবেন। ইবন কাসীর এ আয়াতের পাশে ৩:৮১ পড়েন, কুরতুবীও সেটিকে এর অনুরূপ আয়াত বলেন। সেই দৃশ্যের কথা আছে ৩:৮১ ও ৩:৮২ আয়াতের আলোচনায়। সেখানকার অঙ্গীকারকে কুরতুবী দুই দিক থেকে বোঝান: নবীরা ঘোষণা দেবেন যে মুহাম্মাদ ﷺ আল্লাহর রাসূল, আর তিনি ঘোষণা দেবেন যে তাঁর পরে আর কোনো নবী নেই। এই দ্বিতীয় কথাটি ৩৩:৪০ আয়াতের বিষয়।"
+          },
+          {
+            "en": "A promise like this leaves no room for rivals. Each prophet carried a message that also spoke for those before him and those after him. Al-Bukhari (3443) records the Prophet's ﷺ likening of the prophets to brothers whose religion is one; the reflection on 42:13 gives its words. A reader can draw something simple from the clause, and the inference is ours. To raise one prophet by speaking lightly of another goes against the very thing they pledged. Whoever loves one of them has been given a reason to honour them all.",
+            "bn": "এমন প্রতিশ্রুতিতে রেষারেষির জায়গা থাকে না। প্রত্যেক নবীর আনা বার্তা তাঁর আগের আর পরের নবীদের পক্ষেও কথা বলেছে। বুখারীর এক হাদীসে (৩৪৪৩) নবী ﷺ নবীদের তুলনা করেছেন এমন ভাইদের সঙ্গে, যাঁদের দীন এক। তার শব্দগুলো আছে ৪২:১৩ আয়াতের আলোচনায়। এ শর্ত থেকে পাঠক সহজ একটা কথা বুঝে নিতে পারেন, তবে বোঝাটা আমাদের নিজের। এক নবীকে বড় করতে গিয়ে আরেকজনকে হালকা করে কথা বললে তাঁদের সেই অঙ্গীকারেরই উল্টো পথে হাঁটা হয়। তাঁদের একজনকে যে ভালোবাসে, সবাইকে সম্মান করার কারণ সে পেয়ে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Birth, or After Sending",
+          "bn": "জন্মের আগে, না নবুওয়াতের পরে"
+        },
+        "p": [
+          {
+            "en": "When was it taken? The commentators give two answers. Ibn Kathir says it was after the prophets had been sent, and that the covenant of 3:81 was the same. Mujahid, in at-Tabari and al-Qurtubi, says it was in the back of Adam (AS), before any of them had been born. Ibn Kathir records this second answer too, with the words it has been said: it was when they were brought out of Adam's loins in the form of tiny particles.",
+            "bn": "অঙ্গীকারটা নেওয়া হয়েছিল কখন? তাফসীরকারেরা দুটি জবাব দেন। ইবন কাসীর বলেন, নবীদের পাঠানোর পরে, আর ৩:৮১ আয়াতের অঙ্গীকারও তেমনই। তাবারী ও কুরতুবীতে মুজাহিদের কথা হলো, তা নেওয়া হয়েছিল আদম (আঃ)-এর পিঠে থাকতেই, তাঁদের কারও জন্মের আগে। ইবন কাসীর এই দ্বিতীয় জবাবও এনেছেন, 'বলা হয়েছে' কথাটি জুড়ে: আদম (আঃ)-এর ঔরস থেকে যখন তাঁদের ক্ষুদ্র কণার আকারে বের করা হয়েছিল, তখন।"
+          },
+          {
+            "en": "For that answer Ibn Kathir brings a long saying of Ubayy ibn Ka'b (RA), in which the prophets, among all of Adam's offspring, are singled out for one more covenant, that of messengership and prophethood. Ma'arif al-Qur'an holds the same view: this pledge came in addition to the one taken from everyone, and at the same time, when it was asked, am I not your Lord? The reflection on 7:172 is about that question. Our verse names no time. It says only akhadhna, We took, so on either answer the covenant begins with Allah and not with the one who gives it.",
+            "bn": "এ জবাবের পক্ষে ইবন কাসীর উবাই ইবন কা'ব (রাঃ)-এর একটি দীর্ঘ উক্তি আনেন। সেখানে আদম (আঃ)-এর সব সন্তানের মধ্যে নবীদের আলাদা করা হয়েছে আরও একটি অঙ্গীকারের জন্য, রিসালাত ও নবুওয়াতের অঙ্গীকার। মাআরিফুল কুরআনের মতও এটিই: সবার কাছ থেকে যে অঙ্গীকার নেওয়া হয়েছিল, এটি তার অতিরিক্ত, আর নেওয়া হয়েছিল একই সময়ে, যখন প্রশ্ন করা হয়েছিল, আমি কি তোমাদের রব নই? সেই প্রশ্নের আলোচনা আছে ৭:১৭২ আয়াতে। আমাদের আয়াত কোনো সময় বলে না। বলে শুধু আখাযনা, আমি নিলাম। তাই যে জবাবই ধরা হোক, অঙ্গীকারের শুরু আল্লাহর দিক থেকে, যে তা দেয় তার দিক থেকে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Out of Them All",
+          "bn": "সবার মধ্য থেকে পাঁচজন"
+        },
+        "p": [
+          {
+            "en": "The first phrase, from the prophets, already takes in all of them. Then five are mentioned again: the Prophet ﷺ, Nuh, Ibrahim, Musa and 'Isa (AS). Ibn Kathir calls this joining the particular to the general. Al-Qurtubi says they are singled out to honour them, and under it is said he adds that they had law-codes and books, were the messengers of firm resolve, and were leaders of nations. Al-Baghawi gives the books, the law-codes and the resolve as his reason. Al-Muyassar calls the five the messengers of firm resolve according to the well-known view; the reflection on 46:35 sets out the other lists.",
+            "bn": "আয়াতের প্রথম কথা 'নবীদের কাছ থেকে'। এতেই তাঁরা সবাই এসে গেছেন। তারপর পাঁচজনের উল্লেখ এসেছে আবার: নবী ﷺ, নূহ, ইবরাহীম, মূসা ও ঈসা (আঃ)। ইবন কাসীর বলেন, এ হলো সাধারণের সঙ্গে বিশেষকে জুড়ে বলা। কুরতুবীর মতে তাঁরা নবীদের দলে থাকা সত্ত্বেও আলাদা করে এসেছেন মর্যাদার জন্য। 'বলা হয়' বলে তিনি আরও যোগ করেন: তাঁদের শরীয়ত ও কিতাব ছিল, তাঁরা উলুল আযম, অর্থাৎ দৃঢ়সংকল্প রাসূল, আর তাঁরা জাতিসমূহের ইমাম। বাগাভী কারণ হিসেবে বলেন কিতাব, শরীয়ত ও দৃঢ়সংকল্পের কথা। মুয়াসসার এই পাঁচজনকে উলুল আযম বলে প্রসিদ্ধ মত অনুযায়ী। অন্য তালিকাগুলো আছে ৪৬:৩৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "The order of the verse also protects the others. Nobody can say that the covenant belonged to five men, because the whole company was bound before any name was spoken. Most of them are not named here, and the verse gives no hint that their pledge was lighter. This is our observation, and it carries a quiet comfort. Being named is not the same as being bound. A great many people keep faith with Allah whose names appear in no list, and He from whom the covenant came knows each of them.",
+            "bn": "আয়াতের এই ক্রম বাকিদের কথাও মাথায় রাখে। অঙ্গীকারটা শুধু পাঁচজনের ছিল, এমন বলার উপায় নেই, কারণ কোনো নাম আসার আগেই পুরো দলটি বাঁধা পড়েছে। তাঁদের বেশির ভাগের নাম এখানে নেই, কিন্তু তাঁদের অঙ্গীকার হালকা ছিল, এমন কোনো ইশারাও আয়াতে নেই। এ আমাদের নিজেদের পর্যবেক্ষণ, আর এতে নীরব এক সান্ত্বনা আছে। নাম আসা আর অঙ্গীকারে বাঁধা থাকা এক কথা নয়। কত মানুষ আল্লাহর সঙ্গে কথা রেখে চলেছেন, কোনো তালিকায় যাঁদের নাম নেই। অঙ্গীকার যিনি নিয়েছেন, তিনি তাঁদের প্রত্যেককে চেনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From You, Named First",
+          "bn": "সবার আগে 'তোমার কাছ থেকে'"
+        },
+        "p": [
+          {
+            "en": "Wa-minka, and from you. The Prophet ﷺ was sent last of the five, yet he comes first here. Ibn Kathir explains that the verse begins with the seal of the prophets because of his honour, and then arranges the others in the order in which they lived. Al-Baghawi and al-Qurtubi give a different reason, a narration from Abu Hurayra (RA) about the Prophet's ﷺ place in creation and in being sent. At-Tabari has it from Qatada, with no Companion named.",
+            "bn": "ওয়া মিনকা, আর তোমার কাছ থেকেও। পাঁচজনের মধ্যে নবী ﷺ প্রেরিত হয়েছেন সবার শেষে, অথচ এখানে তিনি সবার আগে। ইবন কাসীর বলেন, আয়াত শুরু হয়েছে নবীদের শেষজনকে দিয়ে, তাঁর মর্যাদার কারণে। তারপর অন্যদের সাজানো হয়েছে তাঁদের সময়ের ক্রমে। বাগাভী ও কুরতুবী আরেকটি কারণ দেন: আবু হুরায়রা (রাঃ) থেকে একটি বর্ণনা, যার বিষয় সৃষ্টিতে ও প্রেরণে নবী ﷺ-এর স্থান। তাবারী সেটি এনেছেন কাতাদা থেকে, কোনো সাহাবীর নাম ছাড়া।"
+          },
+          {
+            "en": "Ibn Kathir, who relays that narration from Ibn Abi Hatim, says there is weakness in a narrator of its chain, Sa'id ibn Bashir. He finds it likelier that Qatada passed it on without naming a Companion, and notes that some give it as Qatada's own words. So it is only mentioned here, and nothing is built on it. As for rank, as-Sa'di calls Muhammad ﷺ the master and the best of the prophets, and the reflection on 17:55 takes up what has been said about rank and how to speak of it. This article goes no further than that.",
+            "bn": "ইবন কাসীর বর্ণনাটি এনেছেন ইবন আবী হাতিম থেকে। তিনি বলেন, এর এক বর্ণনাকারী সাঈদ ইবন বাশীরের মধ্যে দুর্বলতা আছে। তাঁর কাছে বেশি সম্ভাব্য হলো, কাতাদা এটি কোনো সাহাবীর নাম না নিয়েই বর্ণনা করেছেন। কেউ কেউ একে কাতাদার নিজের কথা হিসেবেও এনেছেন, তিনি তা-ও জানান। তাই এখানে বর্ণনাটির শুধু উল্লেখ থাকল, এর উপর কিছু দাঁড় করানো হলো না। মর্যাদার প্রসঙ্গে সা'দী মুহাম্মাদ ﷺ-কে বলেন নবীদের সরদার ও তাঁদের মধ্যে শ্রেষ্ঠ। মর্যাদা নিয়ে কী বলা হয়েছে আর কীভাবে বলা উচিত, সে আলোচনা ১৭:৫৫ আয়াতে। এ লেখা তার বেশি এগোয় না।"
+          },
+          {
+            "en": "What the words themselves show is plain enough. He is not told about a covenant that other people made. He is told that it was taken from him. The phrase that puts him at the head of the list also puts him at the head of those who are bound, so the honour and the obligation reach him in a single word. This too is our reading. It fits a surah that opened by telling him to fear Allah, to follow what is revealed to him and to rely on Allah.",
+            "bn": "শব্দগুলো নিজেরা যা দেখায়, তা যথেষ্ট স্পষ্ট। তাঁকে অন্যদের করা কোনো অঙ্গীকারের গল্প শোনানো হচ্ছে না। বলা হচ্ছে, তা নেওয়া হয়েছে তাঁর কাছ থেকেও। যে কথা তাঁকে তালিকার শুরুতে রাখে, সেই কথাই তাঁকে রাখে অঙ্গীকারে বাঁধা মানুষদের সবার সামনে। সম্মান আর দায়িত্ব তাঁর কাছে পৌঁছায় একটিমাত্র শব্দে। এটিও আমাদের নিজেদের পাঠ। যে সূরা শুরু হয়েছে তাঁকে আল্লাহকে ভয় করতে, ওহী মেনে চলতে আর আল্লাহর উপর ভরসা করতে বলে, তার সঙ্গে এ পাঠ মিলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Solemn, and Why Twice",
+          "bn": "কেন দৃঢ়, কেন দুবার"
+        },
+        "p": [
+          {
+            "en": "Wa-akhadhna minhum mithaqan ghaliza: and We took from them a solemn covenant. The taking has been stated once, and the verse states it again with a weight added. At-Tabari explains it as an emphasised covenant, and reports Ibn 'Abbas (RA) saying that the solemn covenant is the 'ahd. Al-Baghawi calls it severe. Al-Qurtubi calls it firm and tremendous, and says a mithaq is an oath by Allah, so the second mention strengthens the first with an oath. Under it is said he gives another view: the first is the acknowledgement of Allah, and the second concerns prophethood.",
+            "bn": "ওয়া আখাযনা মিনহুম মীসাকান গালীযা: আর আমি তাঁদের কাছ থেকে নিলাম দৃঢ় অঙ্গীকার। নেওয়ার কথা একবার বলা হয়ে গেছে, আয়াত তা আবার বলে, এবার ভার বাড়িয়ে। তাবারী একে বলেন জোর দিয়ে পাকা করা অঙ্গীকার, আর ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন যে দৃঢ় মীসাক হলো আহদ। বাগাভী বলেন কঠিন অঙ্গীকার। কুরতুবীর ভাষায় তা মজবুত ও বিরাট। তিনি বলেন, মীসাক হলো আল্লাহর নামে শপথ, তাই দ্বিতীয়বারের উল্লেখ শপথ দিয়ে প্রথমটিকে আরও জোরালো করে। 'বলা হয়' বলে আরেকটি মত দেন: প্রথমটি আল্লাহকে স্বীকার করার, আর দ্বিতীয়টি নবুওয়াতের বিষয়ে।"
+          },
+          {
+            "en": "The same two words, mithaqan ghaliza, stand together in two other verses. In 4:21 it is the covenant that wives have taken from their husbands. In 4:154 it is the covenant Allah took from the Children of Israel. Here it is the covenant of the prophets. A home, a community and the messengers of Allah are very different in scale, and the Qur'an uses one phrase for the weight of the promise in each. That comparison is ours. It suggests that a promise made at home should not be treated as a small thing because no one outside is watching it.",
+            "bn": "মীসাকান গালীযা, এই শব্দ দুটি একসঙ্গে এসেছে আরও দুটি আয়াতে। ৪:২১ আয়াতে তা সেই অঙ্গীকার, যা স্ত্রীরা স্বামীদের কাছ থেকে নিয়েছে। ৪:১৫৪ আয়াতে তা বনী ইসরাঈলের কাছ থেকে আল্লাহর নেওয়া অঙ্গীকার। আর এখানে তা নবীদের অঙ্গীকার। একটি ঘর, একটি জাতি আর আল্লাহর রাসূলগণ, পরিসরে এদের মধ্যে অনেক ফারাক। তবু প্রতিটি ক্ষেত্রে প্রতিশ্রুতির ভার বোঝাতে কুরআন একই কথা ব্যবহার করেছে। এ তুলনা আমাদের। এ থেকে মনে হয়, বাইরের কেউ দেখছে না বলে ঘরে দেওয়া কথাকে ছোট ভাবা চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Road Left Open",
+          "bn": "যে পথ এখনো খোলা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his comment by turning to everyone else. This, he says, is a road the earlier prophets walked until they were sealed by Muhammad ﷺ, and Allah commanded people to follow them. Prophethood is not ours to share, and neither is this covenant in its full form. But the road can be walked. Worship Allah before speaking of Him. Pass on what is true without trimming it. Want good for the people who hear you. Be glad when someone else carries the same truth.",
+            "bn": "সা'দী তাঁর আলোচনা শেষ করেন বাকি সবার দিকে ফিরে। তিনি বলেন, এ এমন এক পথ, যে পথে আগের নবীরা হেঁটেছেন, শেষে মুহাম্মাদ ﷺ-কে দিয়ে তাঁদের ধারা পূর্ণ হয়েছে। আর আল্লাহ মানুষকে আদেশ দিয়েছেন তাঁদের অনুসরণ করতে। নবুওয়াতে আমাদের কোনো ভাগ নেই, পূর্ণ রূপে এই অঙ্গীকারেও নেই। তবে পথটা ধরে হাঁটা যায়। আল্লাহর কথা বলার আগে তাঁর ইবাদত করুন। যা সত্য, কাটছাঁট না করে পৌঁছে দিন। যারা আপনার কথা শোনে, তাদের ভালো চান। একই সত্য অন্য কেউ বয়ে আনলে খুশি হোন।"
+          },
+          {
+            "en": "The next verse, 33:8, says what the covenant was for: that the truthful may be asked about their truth. So a promise to Allah is not left behind once it has been spoken; it waits ahead of us as well. The Prophet ﷺ taught a prayer in which a servant tells his Lord that he keeps to His covenant as far as he is able, and the reflection on 2:40 gives its words. As far as I am able is an honest measure. It claims no perfection, and it does not let go of the rope.",
+            "bn": "অঙ্গীকার কেন নেওয়া হলো, পরের আয়াত ৩৩:৮ তা বলে দেয়: যাতে সত্যবাদীদের তাঁদের সত্যবাদিতা সম্পর্কে জিজ্ঞেস করা হয়। আল্লাহকে দেওয়া কথা তাই মুখ থেকে বেরিয়েই পেছনে পড়ে যায় না, সামনেও তা আমাদের অপেক্ষায় থাকে। নবী ﷺ একটি দোয়া শিখিয়েছেন, যেখানে বান্দা তার রবকে বলে, সাধ্যমতো সে তাঁর অঙ্গীকারের উপর আছে। দোয়াটির শব্দ আছে ২:৪০ আয়াতের আলোচনায়। 'সাধ্যমতো' কথাটা সৎ এক মাপ। এতে নিখুঁত হওয়ার দাবি নেই, আবার হাল ছেড়ে দেওয়াও নেই।"
+          }
+        ]
+      }
+    ]
+  },
   "33:8": {
     "sections": [
       {

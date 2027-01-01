@@ -77301,6 +77301,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A warning that has not yet come true is time, not proof that it was empty. Use the time to turn back to Allah, and ask your questions in order to follow the answer.",
     "lessonBn": "সতর্কবাণী এখনো ফলেনি মানে তা মিথ্যা নয়, মানে হাতে সময় আছে। সেই সময়ে আল্লাহর দিকে ফিরুন, আর প্রশ্ন করুন জবাব মেনে চলার জন্য।"
+  },
+  "33:7": {
+    "reflectionEn": "Before the four names in this verse comes one small phrase: from you. The Prophet ﷺ hears that the covenant was taken from him too, along with Nuh, Ibrahim, Musa and Isa, peace be upon them. I might have looked for an honour here and a duty somewhere else. The verse gives both in one breath: the one named first is bound first. They were also bound together, each standing for the truth the others carried. Nothing I carry is like their trust. But I have said yes to Allah as well, and I say it again in every prayer. Have I let that yes grow light? And when someone else does good work for Him, do I stand beside it, or do I quietly compete?",
+    "reflectionBn": "এ আয়াতে চারটি নামের আগে ছোট্ট একটি কথা এসেছে: তোমার কাছ থেকেও। নবী ﷺ শুনছেন, অঙ্গীকার নেওয়া হয়েছিল তাঁর কাছ থেকেও, নূহ, ইবরাহীম, মূসা ও ঈসা (আঃ)-এর সঙ্গে। আমি হয়তো এখানে শুধু সম্মান খুঁজতাম, আর দায়িত্ব খুঁজতাম অন্য কোথাও। আয়াত দুটোই দেয় এক নিঃশ্বাসে: যাঁর উল্লেখ সবার আগে, বাঁধনটাও তাঁর উপর সবার আগে। তাঁরা বাঁধা ছিলেন একসঙ্গে, একজন দাঁড়িয়েছেন আরেকজনের আনা সত্যের পক্ষে। তাঁদের আমানতের সঙ্গে আমার কিছুর তুলনা হয় না। তবু আল্লাহকে আমিও হ্যাঁ বলেছি, প্রতি নামাজে আবার বলি। সেই হ্যাঁ কি আমার কাছে হালকা হয়ে গেছে? আর অন্য কেউ যখন তাঁর জন্য ভালো কাজ করে, আমি কি তার পাশে দাঁড়াই, নাকি চুপচাপ পাল্লা দিই?",
+    "pointsEn": [
+      "What have I promised Allah that I now treat as if it were only a wish?",
+      "Where have I been given more than others, and have I let it make me more careful or only more proud?",
+      "Who is carrying the same truth as me, and when did I last say a word in their support?",
+      "What good do I know that someone near me needs to hear, and what has kept me from telling them kindly?",
+      "If one promise of mine were renewed tonight, word for word, which one would I be ashamed to hear again?"
+    ],
+    "pointsBn": [
+      "আল্লাহকে দেওয়া কোন কথাটাকে আমি এখন নিছক ইচ্ছার মতো করে দেখি?",
+      "কোথায় আমি অন্যদের চেয়ে বেশি পেয়েছি? তা কি আমাকে আরও সাবধান করেছে, নাকি শুধু অহংকার বাড়িয়েছে?",
+      "আমার মতো একই সত্য কে বয়ে চলেছে? শেষ কবে তার পক্ষে একটা কথা বলেছি?",
+      "এমন কোন ভালো কথা আমি জানি, যা কাছের কারও শোনা দরকার? নরম করে তাকে তা বলতে আমাকে কী আটকে রেখেছে?",
+      "আমার দেওয়া একটি ওয়াদা আজ রাতে হুবহু আবার পড়ে শোনানো হলে কোনটি শুনতে আমার লজ্জা লাগবে?"
+    ],
+    "lessonEn": "Hold what you have promised Allah as a firm bond: the more you are given, the more you are bound, so keep your word and support whoever carries the same truth.",
+    "lessonBn": "আল্লাহকে দেওয়া কথাকে মজবুত বাঁধন মনে করে ধরে রাখুন। যে যত বেশি পায়, তার দায়ও তত বেশি। তাই কথা রাখুন, আর একই সত্য যে বয়ে চলে তার পাশে দাঁড়ান।"
   }
 };
 
