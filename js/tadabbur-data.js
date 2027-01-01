@@ -75961,6 +75961,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "In the Garden the foremost choose whatever fruit they like; give thanks for the choices you have today, and use them on what leads there.",
     "lessonBn": "জান্নাতে অগ্রগামীরা যে ফল ভালো লাগে তা-ই বেছে নেবেন। আজ আপনার হাতে যতটুকু বেছে নেওয়ার সুযোগ আছে, তার শুকরিয়া করুন, আর তা খরচ করুন সেখানে পৌঁছানোর কাজে।"
+  },
+  "21:63": {
+    "reflectionEn": "The whole crowd is watching when they ask him: did you do this to our gods? He points to the one idol still standing. This big one did it; ask them, if they can speak. He does not shout, and he does not beg for his life. He hands them a question small enough for a child to answer, and everything they have built leans on the answer. They know the stone will stay silent. He knows it too. What he wants is for them to hear that silence for themselves and say aloud what it means. I think of the things I lean on without ever putting a plain question to them. If I asked today, which of them would answer me?",
+    "reflectionBn": "গোটা ভিড় তাকিয়ে আছে। তারা জিজ্ঞেস করে: আমাদের দেবতাদের এ অবস্থা কি তুমিই করেছ? তিনি আঙুল তোলেন একমাত্র দাঁড়িয়ে থাকা মূর্তিটার দিকে। এই বড়টাই করেছে, ওদেরই জিজ্ঞেস করো, যদি ওরা কথা বলতে পারে। তিনি চিৎকার করেন না, প্রাণভিক্ষাও চান না। শুধু এমন একটা প্রশ্ন হাতে ধরিয়ে দেন, যার উত্তর একটা শিশুও জানে। অথচ তাদের গড়ে তোলা সবকিছু হেলান দিয়ে আছে ওই উত্তরের গায়ে। পাথর যে চুপ থাকবে, তা তারা জানে, তিনিও জানেন। তিনি চান, সেই নীরবতা তারা নিজের কানে শুনুক আর তার মানেটা নিজের মুখে বলুক। আমিও তো কত কিছুর উপর ভর দিয়ে আছি, কখনো একটা সোজা প্রশ্নও করিনি। আজ যদি জিজ্ঞেস করি, কে আমাকে জবাব দেবে?",
+    "pointsEn": [
+      "What do I rely on every day that I have never once tested with a plain, honest question?",
+      "When I want someone to see a mistake, do I give them room to reach the answer themselves, or do I hurry to announce it?",
+      "Is there a silence in my life that I keep explaining away because I do not want to hear what it means?",
+      "If many people were watching and much was at stake, could I keep my words calm and aimed at the truth?",
+      "Do I ever borrow a prophet's story to excuse something in my own speech that I know was simply untrue?"
+    ],
+    "pointsBn": [
+      "প্রতিদিন আমি কিসের উপর ভর দিই, যাকে একবারও সোজাসাপ্টা একটা সৎ প্রশ্ন করে যাচাই করিনি?",
+      "কাউকে তার ভুলটা দেখাতে চাইলে আমি কি তাকে নিজে উত্তরে পৌঁছানোর জায়গা দিই, নাকি তাড়াহুড়ো করে রায় শুনিয়ে দিই?",
+      "আমার জীবনে কি এমন কোনো নীরবতা আছে, যার মানে শুনতে চাই না বলে বারবার অজুহাত দিয়ে ঢেকে রাখি?",
+      "অনেক মানুষ তাকিয়ে থাকলে আর বড় কিছু হারানোর ভয় থাকলে আমি কি শান্ত গলায় সত্যের দিকে কথা ধরে রাখতে পারতাম?",
+      "যে কথা আমি জানি নিছক অসত্য ছিল, তার অজুহাত হিসেবে কি কখনো কোনো নবীর কাহিনি টেনে এনেছি?"
+    ],
+    "lessonEn": "Put a plain question to whatever you depend on. If it cannot answer you or even help itself, let its silence turn you back to Allah, who hears.",
+    "lessonBn": "যার উপর ভরসা করে আছেন, তাকে একটা সোজা প্রশ্ন করে দেখুন। সে যদি জবাব দিতে না পারে, নিজেকেও বাঁচাতে না পারে, তবে তার নীরবতাই আপনাকে ফিরিয়ে নিক সেই আল্লাহর দিকে, যিনি শোনেন।"
   }
 };
 

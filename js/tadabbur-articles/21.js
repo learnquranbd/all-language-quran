@@ -5443,6 +5443,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "He Answers, Then He Asks",
+          "bn": "জবাবও দিলেন, প্রশ্নও করলেন"
+        },
+        "p": [
+          {
+            "en": "Ibrahim (AS) has just been asked before the people whether he did this to their gods (21:62). His reply is nine Arabic words: qala bal fa'alahu kabiruhum hadha, fas'aluhum in kanu yantiqun. He said: rather, this, the biggest of them, did it, so ask them, if they can speak. At-Tabari paraphrases it closely: this biggest and greatest of them did it, so ask the gods who did that to them and broke them, if they can speak or express what is in them.",
+            "bn": "লোকজনের সামনে এইমাত্র ইবরাহীম (আঃ)-কে জিজ্ঞেস করা হয়েছে, দেবতাদের এ দশা তিনিই করেছেন কি না (২১:৬২)। তাঁর জবাব নয়টি আরবি শব্দে: কালা বাল ফাআলাহু কাবীরুহুম হাযা, ফাসআলূহুম ইন কানূ ইয়ানতিকূন। তিনি বললেন: বরং এদের এই বড়টাই তা করেছে, কাজেই ওদের জিজ্ঞেস করো, যদি ওরা কথা বলতে পারে। তাবারী প্রায় এ ভাষাতেই বুঝিয়ে দেন: এদের সবচেয়ে বড় আর সবচেয়ে সম্মানিতটাই এ কাজ করেছে। তাই দেবতাদেরই জিজ্ঞেস করো কে তাদের ভেঙেছে, যদি তারা কথা বলতে বা নিজেদের কথা জানাতে পারে।"
+          },
+          {
+            "en": "As-Sa'di reminds us that he said this while the people were witnessing. The abridged Ibn Kathir explains which idol he meant: the one he had left alone and had not broken. Qatada, in at-Tabari's report, calls these words the very stratagem he used against them. That reaches back to his oath in 21:57, I will surely plan against your idols. On Qatada's view, then, the plan did not end when the stones fell. It was completed here, in a sentence, with everyone listening.",
+            "bn": "সা'দী মনে করিয়ে দেন, কথাটা বলা হচ্ছিল মানুষের চোখের সামনে। কোন মূর্তির কথা তিনি বলছিলেন, ইবন কাসীরের সংক্ষিপ্ত ইংরেজি সংস্করণ তা জানিয়ে দেয়: যেটাকে তিনি না ভেঙে রেখে দিয়েছিলেন। তাবারীর আনা বর্ণনায় কাতাদা বলেন, এ কথাটাই সেই কৌশল, যা তিনি তাদের বিরুদ্ধে খাটিয়েছিলেন। মনে পড়ে ২১:৫৭ আয়াতের কসম: আমি তোমাদের মূর্তিগুলোর বিরুদ্ধে অবশ্যই একটা কৌশল খাটাব। কাতাদার কথা ধরলে পাথর ভেঙে পড়ার সঙ্গে সঙ্গে কৌশল ফুরিয়ে যায়নি। তা পূর্ণ হলো এখানে, একটি বাক্যে, সবার কানের সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Motive for the Stone",
+          "bn": "পাথরের মুখে একটা কারণ"
+        },
+        "p": [
+          {
+            "en": "Why would the big idol break the others? Several commentators fill in the thought. Ibn Ishaq, in at-Tabari, puts it like this: it was angry that you worship these small ones along with it, when it is bigger than they are, so it broke them. Al-Baghawi has nearly the same words. Al-Qurtubi adds jealousy to the anger. As-Sa'di completes it: it wanted your worship to be for your big idol alone. None of them says this happened. It is the story the sentence invites the crowd to try out.",
+            "bn": "বড়টা অন্যগুলোকে ভাঙতে যাবে কেন? কয়েকজন তাফসীরকার ভাবনাটা পূর্ণ করে দেন। তাবারীর কিতাবে ইবন ইসহাকের ভাষ্য এমন: তোমরা তার সঙ্গে এই ছোটগুলোরও পূজা করো, অথচ সে এদের চেয়ে বড়, তাই রেগে গিয়ে সে এদের ভেঙে ফেলেছে। বাগাভীর কথাও প্রায় হুবহু এক। কুরতুবী রাগের সঙ্গে ঈর্ষার কথাও আনেন। সা'দী ভাবনাটা শেষ করেন এভাবে: সে চেয়েছিল, তোমাদের পূজা হোক শুধু তোমাদের বড় মূর্তিটার জন্য। এমন কিছু সত্যিই ঘটেছিল, তা কেউ বলছেন না। বাক্যটা ভিড়কে এই গল্পটাই একবার ভেবে দেখতে ডাকে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an shows where the thought leads. If people could imagine the big idol unwilling to share worship with smaller idols, a door to the oneness of Allah would open: how could the Creator of all agree to share with anyone? They might also wonder how gods so powerful were broken by anyone at all. And if the big one could do such a thing, surely it could also talk about it. The tool said to have been left with that idol is discussed in the reflection on 21:59.",
+            "bn": "ভাবনাটা কোথায় গিয়ে পৌঁছায়, মাআরিফুল কুরআন তা দেখায়। বড় মূর্তিটা ছোটদের সঙ্গে পূজা ভাগ করতে রাজি নয়, মানুষ যদি এটুকু কল্পনা করতে পারে, তবে আল্লাহর একত্বের দিকে একটা দরজা খুলে যায়: সবকিছুর স্রষ্টা তাহলে কারও সঙ্গে ভাগ করতে রাজি হবেন কীভাবে? তাদের মনে এ প্রশ্নও জাগতে পারে, এত শক্তিমান দেবতাদের কেউ ভাঙল কী করে? আর বড়টা যদি এমন কাজ করতেই পারে, তবে সে কথা মুখে বলতেও তার পারা উচিত। ওই মূর্তির সঙ্গে যে হাতিয়ার রেখে দেওয়ার কথা বলা হয়, তার আলোচনা আছে ২১:৫৯ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everything Hangs on If",
+          "bn": "সব ঝুলে আছে 'যদি'-তে"
+        },
+        "p": [
+          {
+            "en": "One line of explanation joins the two halves of the sentence. Al-Baghawi gives it from al-Qutaybi: their big one did it if they can speak, said as a condition. Speech is made the condition for the deed. If they are able to speak, they are able to act. In this way, al-Qutaybi says, Ibrahim (AS) showed them that the idols were incapable of speech, and folded inside the words is another meaning: I did it. On this reading the sentence claims nothing about the idol that the if does not take back.",
+            "bn": "একটি ব্যাখ্যা বাক্যের দুই অংশকে একসঙ্গে বাঁধে। বাগাভী এটি এনেছেন কুতাইবীর নামে: ওরা যদি কথা বলতে পারে, তবে ওদের বড়টাই এ কাজ করেছে, অর্থাৎ কথাটা শর্ত দিয়ে বলা। কাজের শর্ত হলো কথা বলতে পারা। কথা বলার ক্ষমতা থাকলে কাজ করার ক্ষমতাও থাকবে। কুতাইবী বলেন, এভাবেই ইবরাহীম (আঃ) দেখিয়ে দিলেন যে ওরা কথা বলতে অক্ষম। আর কথাটার ভেতরে ভাঁজ করা আছে আরেকটা অর্থ: কাজটা আমিই করেছি। এ ব্যাখ্যায় মূর্তি সম্পর্কে বাক্যটা যা বলে, 'যদি' শব্দটাই তা ফিরিয়ে নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi explains it in a similar way. Ibrahim (AS) tied the act of the big idol to the speech of the others, to alert them to how unsound their belief was, as if to say: he is the doer, if these can talk. If they do not talk, he is not the doer. Al-Qurtubi counts this among ma'arid, indirect speech. He too finds in it an acknowledgement that Ibrahim himself had done it, and he calls that the sound view. So for these two the reply hides nothing from a listener willing to think it through.",
+            "bn": "কুরতুবীর ব্যাখ্যাও কাছাকাছি। ইবরাহীম (আঃ) বড়টার কাজকে বেঁধে দিয়েছেন অন্যগুলোর কথা বলার সঙ্গে, যাতে তারা টের পায় তাদের বিশ্বাস কতটা নড়বড়ে। যেন বলছেন: এরা যদি কথা বলে, তবে সে-ই করেছে। আর কথা না বললে সে করেনি। কুরতুবী একে গোনেন মাআরীদের মধ্যে, অর্থাৎ ইঙ্গিতে বলা কথা। কাজটা যে ইবরাহীম নিজেই করেছেন, তার স্বীকৃতিও তিনি এর ভেতরে পান, আর এটাকেই সঠিক মত বলেন। এ দুজনের চোখে তাই ভেবে দেখতে রাজি এমন শ্রোতার কাছে জবাবটা কিছুই লুকায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where al-Kisa'i Paused",
+          "bn": "কিসাঈ যেখানে থামতেন"
+        },
+        "p": [
+          {
+            "en": "Another explanation depends on a breath. It is reported from al-Kisa'i in two forms. In al-Baghawi he used to stop after bal, rather, and say that the meaning is: whoever did it, did it. In al-Qurtubi the stop comes one word later, after bal fa'alahu, rather, he did it, with the same meaning; then the reciter begins afresh, kabiruhum hadha, this is their big one. Either way, a pause separates the deed from the idol, and Ibrahim (AS) has simply declined to name the one who did it.",
+            "bn": "আরেকটি ব্যাখ্যা দাঁড়িয়ে আছে একটুখানি দম নেওয়ার উপর। কিসাঈর নামে এটি এসেছে দুই রূপে। বাগাভীর বর্ণনায় তিনি 'বাল' অর্থাৎ 'বরং' বলে থামতেন, আর বলতেন এর অর্থ: যে করেছে, সে করেছে। কুরতুবীর বর্ণনায় থামাটা আসে এক শব্দ পরে, 'বাল ফাআলাহু' অর্থাৎ 'বরং সে তা করেছে' বলার পর। অর্থ সেই একই। এরপর নতুন করে শুরু হয়, কাবীরুহুম হাযা: এই যে ওদের বড়টা। দুভাবেই একটা বিরতি কাজটাকে মূর্তি থেকে আলাদা করে দেয়। ইবরাহীম (আঃ) তখন কাজটা কে করেছে, শুধু সে নামটুকু বলেননি।"
+          },
+          {
+            "en": "Al-Baghawi does not prefer this. He says the first explanation, in which Ibrahim (AS) attributes the act to the idol in order to establish the proof against them, is sounder, because of the narration from Abu Hurayrah (RA) that we come to below. Al-Qurtubi lists one more, under the words it was said: the sentence binds the crowd to its own creed. Whoever believes these things deserve worship must grant that they can act. So the sense is: their big one did it, going by what you are bound to hold.",
+            "bn": "বাগাভী এ মতকে এগিয়ে রাখেন না। প্রথম ব্যাখ্যায় ইবরাহীম (আঃ) কাজটা মূর্তির দিকে চাপিয়েছেন তাদের বিরুদ্ধে প্রমাণ দাঁড় করাতে। বাগাভীর কাছে এটাই বেশি সঠিক, আর তার কারণ আবু হুরায়রা (রাঃ)-এর একটি বর্ণনা, যা একটু পরেই আসছে। কুরতুবী 'বলা হয়েছে' কথা দিয়ে আরেকটি মত আনেন: বাক্যটা ভিড়কে তাদের নিজেদের বিশ্বাসের সঙ্গেই বেঁধে ফেলে। যে মনে করে এগুলো পূজার যোগ্য, তাকে মানতেই হবে এগুলো কাজও করতে পারে। অর্থ তাহলে দাঁড়ায়: তোমাদের যা মানতে হয়, সেই হিসেবে ওদের বড়টাই এ কাজ করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Keeps to the Report",
+          "bn": "তাবারী বর্ণনাটিই আঁকড়ে থাকেন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari knows the reading that hangs the deed on the idols' speech, and he turns it down. He attributes it to some people who do not accept such reports unless they are very widely transmitted, and he names no one. His objection is that it goes against what has come from the Messenger of Allah ﷺ about Ibrahim (AS) and three sayings, of which this is one. At-Tabari keeps to the plain wording of the report and will not explain it away. Al-Qurtubi accepts the same report and still reads the words as indirect. The disagreement between them is real.",
+            "bn": "কাজটাকে মূর্তির কথা বলার সঙ্গে ঝুলিয়ে দেওয়ার ব্যাখ্যা তাবারীর জানা, আর তিনি তা ফিরিয়ে দেন। তিনি বলেন, এ মত এমন কিছু লোকের, যারা খুব ব্যাপকভাবে ছড়িয়ে না পড়লে এ ধরনের বর্ণনা মানে না। কারও নাম তিনি নেন না। তাঁর আপত্তি, ইবরাহীম (আঃ)-এর তিনটি কথা সম্পর্কে রাসূলুল্লাহ ﷺ থেকে যা এসেছে, এ ব্যাখ্যা তার উল্টো দিকে যায়, আর এ কথাটা সেই তিনটিরই একটি। তাবারী বর্ণনার সোজা ভাষাটাই ধরে রাখেন, ব্যাখ্যা দিয়ে তাকে সরিয়ে দিতে রাজি নন। কুরতুবী একই বর্ণনা মেনে নিয়েও কথাটাকে ইঙ্গিতের কথা হিসেবে পড়েন। দুজনের মতভেদটা সত্যিকারের।"
+          },
+          {
+            "en": "What, then, does at-Tabari say of the words? It is not impossible, he writes, that Allah gave His close friend permission for this, so that he might rebuke his people with it, argue against them, and show them where they had gone wrong. He compares the caller of Yusuf (AS), who told the brothers that they were thieves though they had stolen nothing (12:70). Al-Baghawi offers the same possibility and the same comparison. Both put it as something that may be so, and the reflection on 12:70 gives the explanations of that call.",
+            "bn": "তাহলে কথাটা নিয়ে তাবারী কী বলেন? তিনি লেখেন, আল্লাহ তাঁর খলীলকে এর অনুমতি দিয়েছিলেন, এমন হওয়া অসম্ভব নয়। উদ্দেশ্য, তিনি যেন এ দিয়ে নিজের কওমকে তিরস্কার করেন, তাদের বিরুদ্ধে যুক্তি দাঁড় করান আর তাদের ভুলের জায়গাটা চিনিয়ে দেন। তুলনায় তিনি আনেন ইউসুফ (আঃ)-এর ঘোষককে, যে ভাইদের চোর বলেছিল, অথচ তারা কিছুই চুরি করেনি (১২:৭০)। বাগাভীও একই সম্ভাবনার কথা বলেন, একই তুলনা টানেন। দুজনেই কথাটা রাখেন 'হতে পারে' হিসেবে। সেই ঘোষণার ব্যাখ্যাগুলো আছে ১২:৭০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Narration and Its Hard Word",
+          "bn": "হাদীসের সেই কঠিন শব্দটি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi quotes the report here in at-Tirmidhi's wording. Jami' at-Tirmidhi (3166) has it from Abu Hurayrah (RA), that the Messenger of Allah ﷺ said: \"Ibrahim, peace be upon him, did not lie about anything at all - except for three: 'Verily I am sick (37:89)' while he was not sick. And his saying about Sarah: 'She is my sister' and his saying: 'Nay, this one, the biggest of them did it (21:63).'\" At-Tirmidhi grades it hasan sahih. The first saying has its own reflection at 37:89, and the land where the words about Sarah were spoken comes up in the reflection on 29:26.",
+            "bn": "কুরতুবী এখানে বর্ণনাটি এনেছেন তিরমিযীর ভাষায়। জামে আত-তিরমিযীতে (৩১৬৬) আবু হুরায়রা (রাঃ) থেকে একটি হাদীস আছে, রাসূলুল্লাহ ﷺ বলেছেন: \"ইবরাহীম (আঃ) কখনো কোনো বিষয়ে মিথ্যা বলেননি, তিনটি ছাড়া: তাঁর কথা 'আমি অসুস্থ (৩৭:৮৯)', অথচ তিনি অসুস্থ ছিলেন না; সারাহ সম্পর্কে তাঁর কথা 'আমার বোন'; আর তাঁর কথা 'বরং এদের এই বড়টাই তা করেছে (২১:৬৩)'।\" (আমাদের অনুবাদ)। তিরমিযী একে হাসান সহীহ বলেছেন। প্রথম কথাটির আলোচনা আছে ৩৭:৮৯ আয়াতের লেখায়। আর সারাহ সম্পর্কে কথাটি যে দেশে বলা হয়েছিল, তার কথা আসে ২৯:২৬ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The longer versions in Sahih al-Bukhari (3358) and Sahih Muslim (2371) say that two of the three, this one and I am ill, were for the sake of Allah; Muslim's wording is in the reflection on 37:88. Al-Qurtubi relays a comment on that from Abu Bakr ibn al-'Arabi: with these two, Ibrahim (AS) was defending the religion of Allah. As for the hard word, al-Qurtubi finds it most apparent that what Ibrahim said was indirect speech, argument and guidance for people. He was given a permission, and he accepted it. Prophets, he adds, are anxious over things that do not trouble others, out of reverence for Allah.",
+            "bn": "সহীহ বুখারী (৩৩৫৮) ও সহীহ মুসলিমের (২৩৭১) দীর্ঘ বর্ণনায় আছে, তিনটির দুটি, অর্থাৎ এ কথাটি আর 'আমি অসুস্থ', ছিল আল্লাহর জন্য। মুসলিমের ভাষ্যটি আছে ৩৭:৮৮ আয়াতের লেখায়। এ নিয়ে কুরতুবী আবু বকর ইবনুল আরাবীর মন্তব্য আনেন: এ দুটি কথা দিয়ে ইবরাহীম (আঃ) আল্লাহর দ্বীনের পক্ষে লড়ছিলেন। আর কঠিন শব্দটি? কুরতুবীর কাছে সবচেয়ে স্পষ্ট কথা হলো, ইবরাহীম যা বলেছিলেন তা ছিল ইঙ্গিতের ভাষা, যুক্তি আর মানুষের জন্য পথের নিশানা। তাঁকে একটা ছাড় দেওয়া হয়েছিল, তিনি তা নিয়েছিলেন। তিনি আরও বলেন, অন্যরা যা নিয়ে ভাবেও না, নবীরা তা নিয়েও শঙ্কিত থাকেন, আল্লাহর প্রতি গভীর শ্রদ্ধায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an prefers to call the words a figurative attribution. People say that spring rain raised the crops, though it is Allah who makes them grow, and nobody calls that a lie. So too, it says, the deed is ascribed to the idol whose honoured place among the people had moved Ibrahim (AS) to act. Ma'arif then sets a rule of respect: outside of quoting the Qur'an or this hadith, no one may say that Ibrahim told a lie. The Qur'an's own title for him, in 19:41, is a man of truth, a prophet.",
+            "bn": "মাআরিফুল কুরআন কথাটাকে রূপক অর্থে কাজের সম্পর্ক জুড়ে দেওয়া হিসেবে দেখতে পছন্দ করে। মানুষ বলে, বসন্তের বৃষ্টি ফসল ফলিয়েছে। ফলান তো আল্লাহই, তবু কেউ একে মিথ্যা বলে না। তেমনি কাজটা এখানে জুড়ে দেওয়া হয়েছে সেই মূর্তির সঙ্গে, মানুষের কাছে যার সম্মান দেখেই ইবরাহীম (আঃ) এ কাজে নেমেছিলেন। এরপর মাআরিফ আদবের একটা সীমা টেনে দেয়: কুরআন বা এই হাদীস উদ্ধৃত করা ছাড়া ইবরাহীম মিথ্যা বলেছেন, এমন কথা বলা কারও জন্য বৈধ নয়। ১৯:৪১ আয়াতে কুরআন তাঁকে যে পরিচয় দেয়, তা হলো সত্যনিষ্ঠ, একজন নবী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Broken and the Unbroken",
+          "bn": "যেগুলো ভাঙা, যেটা আস্ত"
+        },
+        "p": [
+          {
+            "en": "Ask them, he says, and the word is plural. As-Sa'di takes it to cover every idol in the room. Ask the broken ones why they were broken. Ask the one that was not broken why it broke the others. If they have any speech, they will answer you. Then as-Sa'di lets Ibrahim (AS) stand on common ground with his listeners: I, and you, and everyone knows that they do not speak, do not benefit or harm, and do not even help themselves against someone who means them harm.",
+            "bn": "তিনি বলেন, ওদের জিজ্ঞেস করো, আর শব্দটা বহুবচন। সা'দীর মতে এর মধ্যে ঘরের সব মূর্তিই পড়ে। ভাঙাগুলোকে জিজ্ঞেস করো, কেন তাদের ভাঙা হলো। যেটা ভাঙা হয়নি তাকে জিজ্ঞেস করো, কেন সে ওগুলোকে ভাঙল। মুখে কথা থাকলে ওরা তোমাদের জবাব দেবে। এরপর সা'দী ইবরাহীম (আঃ)-কে দাঁড় করান শ্রোতাদের সঙ্গে একই জমিনে: আমি, তোমরা, সবাই জানে যে ওরা কথা বলে না, উপকার বা ক্ষতি করে না, কেউ ওদের ক্ষতি করতে চাইলে নিজেদেরও সাহায্য করতে পারে না।"
+          },
+          {
+            "en": "Ibn Kathir states the aim: he wanted them to come forward on their own and admit that the idols do not speak. Al-Qurtubi recalls an earlier question, put to his father, about worshipping what neither hears nor sees (19:42), and says he now wanted the people to supply the answer, so that the proof against them would come from them. This is why, he says, one may suppose a falsehood for an opponent's sake until he returns to the truth by himself. What the crowd then said is told in the reflections on 21:64 and 21:65.",
+            "bn": "উদ্দেশ্যটা বলে দেন ইবন কাসীর: তিনি চেয়েছিলেন, তারা নিজে থেকেই এগিয়ে এসে মেনে নিক যে মূর্তি কথা বলে না। কুরতুবী মনে করিয়ে দেন পিতাকে করা তাঁর সেই আগের প্রশ্ন, যা শোনে না, দেখে না, তার পূজা কেন করেন (১৯:৪২)। এবার তিনি চাইলেন উত্তরটা লোকেরাই দিক, যাতে তাদের বিরুদ্ধে প্রমাণটা আসে তাদেরই মুখ থেকে। কুরতুবী বলেন, এ কারণেই প্রতিপক্ষের সামনে একটা ভুল কথা ধরে নেওয়া চলে, যতক্ষণ না সে নিজে থেকে সত্যে ফেরে। এরপর ভিড় কী বলেছিল, তা আছে ২১:৬৪ ও ২১:৬৫ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What We May Not Borrow",
+          "bn": "যা আমরা ধার নিতে পারি না"
+        },
+        "p": [
+          {
+            "en": "Two limits need stating plainly. This verse is no permission to lie. The commentators explain one prophet's words on one day, tied to his mission; at-Tabari speaks of a permission from Allah, and no reader can claim that for himself. When indirect speech is allowed is a question for scholars of law, and no ruling is given here. Nor is the verse a permission to damage what other people hold sacred. It describes Ibrahim's (AS) own people in their own time, and it licenses nothing against any living person or community.",
+            "bn": "দুটি সীমা সোজাসুজি বলে রাখা দরকার। এ আয়াত মিথ্যা বলার অনুমতি নয়। তাফসীরকারেরা বোঝাচ্ছেন একজন নবীর একদিনের কথা, যা তাঁর দায়িত্বের সঙ্গে বাঁধা। তাবারী বলেন আল্লাহর দেওয়া অনুমতির কথা, আর কোনো পাঠক নিজের জন্য তা দাবি করতে পারে না। ইঙ্গিতের ভাষা কখন চলে, সে প্রশ্ন ফকীহদের, এখানে কোনো ফতোয়া দেওয়া হচ্ছে না। অন্যের কাছে যা পবিত্র, তার ক্ষতি করার অনুমতিও এ আয়াত নয়। আয়াতটি বর্ণনা করে ইবরাহীম (আঃ)-এর নিজের কওমের কথা, তাদের সময়ে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার ছাড়পত্র এতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking What Cannot Answer",
+          "bn": "যে জবাব দিতে পারে না"
+        },
+        "p": [
+          {
+            "en": "What can be borrowed is the manner. Ibrahim (AS) stood accused before a hostile gathering, and he gave them something to think about. He trusted that even angry people could follow a simple question to its end, and for a moment they did. A parent, a teacher or a friend can learn from that. A truth announced to people is easily refused. A truth they have found in their own mouths is harder to put down, and the one who helped them find it has no need to win.",
+            "bn": "ধার নেওয়া যায় তাঁর ধরনটা। রাগী এক জমায়েতের সামনে আসামি হয়ে দাঁড়িয়ে ইবরাহীম (আঃ) তাদের হাতে ভাবার মতো কিছু তুলে দিলেন। তিনি ভরসা রেখেছিলেন, রেগে থাকা মানুষও একটা সহজ প্রশ্নের পিছু পিছু শেষ পর্যন্ত যেতে পারে। এক মুহূর্তের জন্য তারা গিয়েছিলও। মা-বাবা, শিক্ষক বা বন্ধু, সবাই এখান থেকে শিখতে পারেন। সত্য শুনিয়ে দিলে মানুষ সহজেই ফিরিয়ে দেয়। কিন্তু যে সত্য সে নিজের মুখে খুঁজে পায়, তা নামিয়ে রাখা কঠিন। আর যিনি খুঁজে পেতে সাহায্য করলেন, তাঁর জেতার দরকার পড়ে না।"
+          },
+          {
+            "en": "The question also works in an empty room. I can put it to whatever I have been counting on to keep me safe: money, a reputation, the good opinion of someone important. Ask it, if it can speak. Does it know that I am afraid? Did it ever hear me at night? Ibrahim (AS) called elsewhere on a Lord of whom he said, my Lord is truly the Hearer of prayer (14:39). After a day of leaning on things that stay silent, that is a good sentence to come back to.",
+            "bn": "প্রশ্নটা একা ঘরেও কাজ করে। আমাকে নিরাপদ রাখবে বলে যার উপর ভরসা করে আছি, তাকেই করা যায়: টাকা, সুনাম, বড় কোনো মানুষের সুনজর। ওকে জিজ্ঞেস করো, যদি কথা বলতে পারে। আমি যে ভয়ে আছি, সে কি তা জানে? রাতে সে কি কখনো আমার কথা শুনেছে? ইবরাহীম (আঃ) অন্য জায়গায় যে রবকে ডেকেছেন, তাঁর সম্পর্কে বলেছেন: আমার রব অবশ্যই দোয়া শোনেন (১৪:৩৯)। চুপ থাকা জিনিসে সারাদিন ভর দিয়ে থাকার পর ফিরে আসার জন্য এ এক সুন্দর বাক্য।"
+          }
+        ]
+      }
+    ]
+  },
   "21:64": {
     "sections": [
       {
