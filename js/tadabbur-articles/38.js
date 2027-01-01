@@ -1639,6 +1639,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Prayer With No Asking",
+          "bn": "দোয়ার ভাষা, চাওয়া নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-qalu rabbana 'ajjil lana qittana qabla yawmi l-hisab: and they said, our Lord, hasten for us our qitt before the Day of Account. At-Tabari names the speakers as the idolaters of Quraysh. The verse before, 38:15, warns of a single cry, and the verse after, 38:17, tells the Prophet ﷺ to be patient over what they say; each has its own reflection. Between the warning and the command stands this one sentence of eight Arabic words, spoken by the people who had been warned.",
+            "bn": "ওয়া কালূ রাব্বানা আজ্জিল লানা কিত্তানা কাবলা ইয়াওমিল হিসাব: আর তারা বলল, হে আমাদের রব, হিসাবের দিনের আগেই আমাদের 'কিত্ত' আমাদের তাড়াতাড়ি দিয়ে দিন। তাবারী জানান, কথাটা কুরাইশের মুশরিকদের। আগের আয়াত ৩৮:১৫ সতর্ক করে একটিমাত্র আওয়াজের কথা বলে। পরের আয়াত ৩৮:১৭ নবী ﷺ-কে বলে ওদের কথায় সবর করতে। দুটিরই আলাদা আলোচনা আছে। সতর্কবাণী আর সবরের হুকুমের মাঝখানে ৮টি শব্দের এই একটি বাক্য, আর তা বলছে তারাই, যাদের সতর্ক করা হয়েছিল।"
+          },
+          {
+            "en": "It sounds like a prayer. It opens with rabbana, our Lord, as many prayers of the believers do, and it makes a request. But Ibn Kathir calls the verse a rebuke to the idolaters for praying against themselves. Al-Qurtubi closes his comment by saying that all of this was mockery on their part, and the Muyassar says the same. The form is devotion; the tone is a taunt.",
+            "bn": "শুনতে দোয়ার মতোই লাগে। শুরু রাব্বানা দিয়ে, হে আমাদের রব, মুমিনদের বহু দোয়া যেভাবে শুরু হয়। তারপর একটা চাওয়া। কিন্তু ইবন কাসীর বলেন, মুশরিকরা নিজেদের বিরুদ্ধেই দোয়া করছিল, আর আয়াতটি সে জন্য তাদের প্রতি আল্লাহর তিরস্কার। কুরতুবী আলোচনা শেষ করেন এই বলে যে এর সবটাই ছিল তাদের বিদ্রূপ। মুয়াসসারও তা-ই বলে। চেহারাটা ইবাদতের, সুরটা খোঁচার।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sheet That Promised Gifts",
+          "bn": "পুরস্কার লেখা এক কাগজ"
+        },
+        "p": [
+          {
+            "en": "What were they asking for? Everything hangs on qitt, a word that comes nowhere else in the Qur'an. At-Tabari says that in the speech of the Arabs it is a written sheet, and he brings a line of al-A'sha in which King an-Nu'man gives out qutut, the plural, which he explains as written orders for prizes. Abu 'Ubayda and al-Kisa'i, quoted by both al-Baghawi and al-Qurtubi, define the word in the same way: the document that carries a gift.",
+            "bn": "তারা আসলে কী চাইছিল? সবটা ঝুলে আছে 'কিত্ত' শব্দের উপর, আর এ শব্দ কুরআনে আর কোথাও আসেনি। তাবারী বলেন, আরবদের ভাষায় এর মানে লেখা কাগজ। প্রমাণ হিসেবে তিনি কবি আ'শার একটি পঙ্‌ক্তি আনেন, যেখানে রাজা নুমান 'কুতূত' বিলি করছেন। এটি কিত্তের বহুবচন, আর তাবারীর ব্যাখ্যায় এর মানে পুরস্কারের লিখিত ফরমান। আবু উবাইদা ও কিসাঈর কথা বাগাভী ও কুরতুবী দুজনেই এনেছেন। তাঁদের সংজ্ঞাও একই: যে দলিলে পুরস্কার লেখা থাকে।"
+          },
+          {
+            "en": "Al-Qurtubi goes down to the root. Qatt is cutting, as when a reed pen is trimmed, and a qitt is a piece cut off from something. So the word was used for a share, for a written sheet and for provision, since each is cut off from the rest. Al-Farra', in his report, takes share as the meaning. Al-Qurtubi himself says that the written sheet is the more frequent use and the stronger claim to the literal sense. Ma'arif al-Qur'an has the document come first and the share grow out of it.",
+            "bn": "কুরতুবী নামেন শব্দের গোড়ায়। 'কাত্ত' মানে কাটা, যেমন কলমের মাথা কাটা হয়। আর কিত্ত হলো কোনো কিছু থেকে কেটে নেওয়া টুকরা। ভাগ, লেখা কাগজ আর রিজিক, তিনটিই বাকি অংশ থেকে আলাদা করে কাটা, তাই তিনটির জন্যই শব্দটি চলে। তাঁর আনা বর্ণনায় ফাররা অর্থ করেন ভাগ বা অংশ। কুরতুবী নিজে বলেন, লেখা কাগজ অর্থেই শব্দটির ব্যবহার বেশি, আর আসল অর্থ হওয়ার দাবিও তারই জোরালো। মাআরিফুল কুরআনের মতে আগে ছিল দলিল, সেখান থেকে এসেছে ভাগের অর্থ।"
+          },
+          {
+            "en": "That gives the sentence an edge, though the remark is ours and not the commentators'. If a qitt is first of all the sheet a man carries away from a king to collect his gift, then these people stood before a warning and answered it in the language of a reward. They had been told of an account to be faced, and they spoke of it as something to be cashed.",
+            "bn": "এতে বাক্যটায় একটা ধার আসে। কথাটা অবশ্য আমাদের, তাফসীরকারদের নয়। কিত্ত যদি গোড়াতে সেই কাগজ হয়, যা হাতে নিয়ে মানুষ রাজার কাছ থেকে পুরস্কার তুলতে যায়, তাহলে এরা সতর্কবাণীর জবাব দিয়েছে পুরস্কারের ভাষায়। তাদের বলা হয়েছিল হিসাবের মুখোমুখি হওয়ার কথা। তারা এমনভাবে বলল যেন এটা কোনো পাওনা, ভাঙিয়ে নিলেই হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling for Their Own Punishment",
+          "bn": "নিজেদের শাস্তিই ডেকে আনা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out several answers, and the first is the darkest: they asked for their share of the punishment to be brought into this world. He relates it from Ibn 'Abbas (RA) by two chains, from Mujahid, who says simply 'our punishment', and from Qatada, 'our portion, our share of the punishment'. Ibn Kathir lists Ibn 'Abbas, Mujahid, ad-Dahhak, al-Hasan and others for it. As-Sa'di and the Muyassar read the verse in this sense alone, as-Sa'di wording it as what has been allotted to us of punishment, now.",
+            "bn": "তাবারী কয়েকটি উত্তর সাজান। প্রথমটাই সবচেয়ে অন্ধকার: তারা চেয়েছিল আযাবে তাদের যে ভাগ, তা দুনিয়াতেই চলে আসুক। তিনি এটি আনেন ইবন আব্বাস (রাঃ) থেকে দুই সনদে। মুজাহিদ থেকে আনেন শুধু এটুকু, 'আমাদের আযাব'। কাতাদা থেকে আনেন, 'আযাবে আমাদের অংশ, আমাদের ভাগ'। ইবন কাসীর এ মতে নাম নেন ইবন আব্বাস, মুজাহিদ, দাহহাক, হাসান ও আরও অনেকের। সা'দী ও মুয়াসসার আয়াতটিকে কেবল এই অর্থেই পড়েন। সা'দীর ভাষায়, আযাব থেকে আমাদের জন্য যা বরাদ্দ, তা এখনই দিন।"
+          },
+          {
+            "en": "On this reading the sentence has a twin. Qatada, in at-Tabari, says that Abu Jahl had said this, and he recites the prayer of 8:32 for stones from the sky. 'Ata', in al-Baghawi, says the speaker here was an-Nadr ibn al-Harith, and points to the same verse. Two names, then, for one voice, while the verb in our verse is plural: they said. The commentaries read here leave both names standing, and the reflection on 8:32 sets out the same disagreement at length.",
+            "bn": "এভাবে পড়লে বাক্যটির একটি জোড়া মেলে। তাবারীর বর্ণনায় কাতাদা বলেন, কথাটা আবু জাহল বলেছিল, আর তিনি পড়েন ৮:৩২ আয়াতের সেই দোয়া, যেখানে আকাশ থেকে পাথর চাওয়া হয়েছে। বাগাভীর বর্ণনায় আতা বলেন, এখানে বক্তা নাযর ইবনুল হারিস। তিনিও দেখান সেই একই আয়াত। এক কণ্ঠের জন্য দুটি নাম, অথচ আমাদের আয়াতে ক্রিয়াটি বহুবচন: তারা বলল। এখানে পড়া তাফসীরগুলো দুটি নামই রেখে দেয়। এ মতভেদ বিস্তারিত আছে ৮:৩২ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Show Us the Garden First",
+          "bn": "আগে জান্নাতটা দেখান"
+        },
+        "p": [
+          {
+            "en": "Others heard a different request. As-Suddi, in at-Tabari, has them say: show us our dwellings in the Garden, so that we may follow you. At-Tabari explains this group's view: they wanted to see, so as to know the truth of what Muhammad ﷺ was promising them, and then they would believe. Sa'id ibn Jubayr says our share of the Garden, and al-Baghawi's wording of him keeps the sting: the Garden that you speak of. Al-Qurtubi has al-Hasan add the purpose, to enjoy it in this world.",
+            "bn": "অন্যরা শুনেছেন আলাদা এক চাওয়া। তাবারীর বর্ণনায় সুদ্দী বলেন, তাদের কথাটা ছিল: জান্নাতে আমাদের ঘরগুলো দেখান, তাহলে আপনার অনুসরণ করব। তাবারী এই দলের মত খুলে বলেন: মুহাম্মাদ ﷺ তাদের যে ওয়াদা শোনাচ্ছেন, চোখে দেখে তার সত্যতা জানবে, তারপর ঈমান আনবে। সাঈদ ইবন জুবায়র বলেন, জান্নাতে আমাদের ভাগ। বাগাভীর আনা ভাষায় খোঁচাটাও থেকে যায়: যে জান্নাতের কথা আপনি বলেন। কুরতুবীর বর্ণনায় হাসান উদ্দেশ্যটা জুড়ে দেন: দুনিয়াতেই তা ভোগ করব।"
+          },
+          {
+            "en": "Isma'il ibn Abi Khalid takes qittana as our provision, and al-Qurtubi records, under 'it is said', yet another sense, what is enough for us. Ibn Kathir, passing on the view about the Garden, adds 'if it exists', and says their words came from thinking it far-fetched and denying it. Even at its mildest, the request sets terms. As we read as-Suddi's version, belief is offered only after nothing is left unseen, and by then it would no longer be trust in a messenger's word.",
+            "bn": "ইসমাঈল ইবন আবী খালিদের মতে কিত্তানা মানে আমাদের রিজিক। কুরতুবী 'বলা হয়' দিয়ে আরও একটি অর্থ লেখেন: আমাদের জন্য যতটুকু যথেষ্ট। জান্নাতের মতটি জানাতে গিয়ে ইবন কাসীর জোড়েন, 'যদি তা থেকে থাকে'। বলেন, ব্যাপারটাকে অসম্ভব আর মিথ্যা ভেবেই তারা এমন বলেছিল। মানে সবচেয়ে নরম অর্থেও এ চাওয়ায় শর্ত আছে। সুদ্দীর বর্ণনা আমরা যেভাবে বুঝি, সবকিছু চোখে দেখার পরেই কেবল তারা ঈমান আনতে রাজি। কিন্তু তখন সেটা আর রাসূলের কথায় আস্থা থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Right Hand or Left, Today",
+          "bn": "ডান হাত না বাম, আজই"
+        },
+        "p": [
+          {
+            "en": "The last view at-Tabari reports stays closest to paper and ink. They had heard the Qur'an speak of a person given his book in his right hand and another given it in his left, the words of 69:19 and 69:25, and they asked for those books now, to see which hand it would be, and whether they were people of the Garden or of the Fire. This group calls it mockery of the Qur'an and of Allah's promise. Al-Qurtubi has the same view under 'it is said', quoting the wording of 84:7 and 84:10.",
+            "bn": "তাবারীর আনা শেষ মতটি কাগজ-কালির সবচেয়ে কাছে। তারা কুরআনে শুনেছিল, কাউকে আমলনামা দেওয়া হবে ডান হাতে, কাউকে বাম হাতে। কথাগুলো আছে ৬৯:১৯ ও ৬৯:২৫ আয়াতে। তারা সেই আমলনামা এখনই চাইল। দেখতে চাইল কোন হাতে আসে, তারা জান্নাতের লোক না জাহান্নামের। এ দলের মতে এটা ছিল কুরআন আর আল্লাহর ওয়াদা নিয়ে বিদ্রূপ। কুরতুবীও 'বলা হয়' দিয়ে মতটি আনেন, তবে তিনি উদ্ধৃত করেন ৮৪:৭ ও ৮৪:১০ আয়াতের শব্দ।"
+          },
+          {
+            "en": "Al-Baghawi begins here. From Sa'id ibn Jubayr, from Ibn 'Abbas (RA), he gives 'our book', and explains the qitt as the sheet that has counted everything. He adds from al-Kalbi, with no chain, that when those verses of Surah al-Haqqa came down they said in mockery: hasten our book for us in this world. That occasion rests on al-Kalbi's word alone in the commentaries read here. As we see it, the request defeats itself: they ask for a record that they are still writing.",
+            "bn": "বাগাভী শুরুই করেন এখান থেকে। সাঈদ ইবন জুবায়রের সূত্রে ইবন আব্বাস (রাঃ) থেকে তিনি আনেন, 'আমাদের কিতাব'। কিত্তের ব্যাখ্যা দেন: যে কাগজে সবকিছু গুনে রাখা হয়েছে। এরপর কালবী থেকে সনদ ছাড়াই জানান, সূরা হাক্কার ওই আয়াতগুলো নাযিল হলে তারা বিদ্রূপ করে বলেছিল, আমাদের কিতাব দুনিয়াতেই তাড়াতাড়ি দিয়ে দিন। এখানে পড়া তাফসীরগুলোতে এ প্রেক্ষাপট শুধু কালবীর কথার উপরই দাঁড়িয়ে। আমাদের চোখে চাওয়াটা নিজেকেই নিজে কেটে দেয়। আগেভাগে যে আমলনামা চাওয়া হচ্ছে, তার মালিক তো এখনো তা লিখেই চলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Teacher on Two Sides",
+          "bn": "একই শিক্ষক দুই পক্ষে"
+        },
+        "p": [
+          {
+            "en": "Anyone who compares the commentaries will find the same names in different places. Al-Hasan stands with the punishment in al-Baghawi and Ibn Kathir, and with the Garden in al-Qurtubi. As-Suddi stands with the punishment in al-Baghawi, but at-Tabari, with a chain, and al-Qurtubi give him the request to see the Garden. Ibn 'Abbas (RA) says punishment in at-Tabari and our book in al-Baghawi. Mujahid is reported with our punishment, and in al-Baghawi also with our reckoning, since a book of reckoning is called a qitt.",
+            "bn": "তাফসীরগুলো পাশাপাশি রাখলে দেখা যায়, একই নাম একেক জায়গায় একেক দিকে। বাগাভী ও ইবন কাসীরে হাসান আছেন আযাবের পক্ষে, কুরতুবীতে জান্নাতের পক্ষে। বাগাভীতে সুদ্দীও আযাবের পক্ষে। অথচ তাবারী সনদসহ, আর কুরতুবীও, তাঁর নামে আনেন জান্নাত দেখতে চাওয়ার কথা। ইবন আব্বাস (রাঃ) তাবারীতে বলেন আযাব, বাগাভীতে বলেন আমাদের কিতাব। মুজাহিদের নামে আছে আমাদের আযাব। বাগাভীতে তাঁর নামে আমাদের হিসাবও আছে, কারণ হিসাবের খাতাকেও কিত্ত বলা হয়।"
+          },
+          {
+            "en": "Some of this can sit together. A sheet that lists what a person is owed, and the punishment written on it, may be one thing seen from two ends; that suggestion is ours. But punishment and Garden cannot both be what al-Hasan meant in one sentence, and the commentators do not say how the reports about him, or about as-Suddi, are to be joined. So the names are left here where each book puts them.",
+            "bn": "এর কিছু কথা একসঙ্গে মেলে। যে কাগজে মানুষের পাওনা লেখা, আর তাতে লেখা যে আযাব, দুটো হয়তো একই জিনিসের দুই মাথা। এ প্রস্তাব আমাদের। কিন্তু এক বাক্যে হাসান আযাব আর জান্নাত দুটোই বোঝাতে পারেন না। তাঁর আর সুদ্দীর নামে আসা বর্ণনাগুলো কীভাবে মিলবে, তাফসীরকারেরা তা বলেননি। তাই যে কিতাব যাঁর নাম যেখানে রেখেছে, এখানেও তা সেখানেই রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Share, They Never Said",
+          "bn": "কোন ভাগ, তারা বলেনি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's own verdict is to leave the word as wide as he found it. They asked, he says, for the sheets bearing their shares of the good or the evil that Allah has promised His servants in the Hereafter, to be given in this world, in mockery of His threat. His reason is the language: a qitt is a written order for prizes and shares, and the sentence does not show which kind they wanted, so there is no ground for narrowing it to the good or to the evil.",
+            "bn": "তাবারীর নিজের রায় হলো, শব্দটা যত চওড়া পাওয়া গেছে, তত চওড়াই থাকুক। তিনি বলেন, আখিরাতে বান্দাদের যে ভালো বা মন্দ দেওয়ার ওয়াদা আল্লাহ করেছেন, তারা নিজেদের সেই ভাগের লেখা কাগজ দুনিয়াতেই চেয়েছিল, আল্লাহর হুঁশিয়ারি নিয়ে বিদ্রূপ করে। তাঁর যুক্তি ভাষা থেকে। কিত্ত মানে পুরস্কার ও ভাগের লিখিত ফরমান, আর কোন ধরনের কিত্ত তারা চায়, বাক্যে তা বলা নেই। তাই একে শুধু ভালো বা শুধু মন্দের দিকে টেনে আনার ভিত্তি নেই।"
+          },
+          {
+            "en": "Ibn Kathir reports this view and calls it good, adding that what ad-Dahhak and Isma'il ibn Abi Khalid said turns on it. Ma'arif al-Qur'an also takes the verse this way: whatever share is coming to us of the reward and punishment of the Hereafter, let us have it here. On this reading the speakers do not even care which it is. Good or bad, they say, bring it, as people do who expect neither.",
+            "bn": "ইবন কাসীর এ মত উল্লেখ করে একে ভালো বলেন। যোগ করেন, দাহহাক ও ইসমাঈল ইবন আবী খালিদের কথাও একে ঘিরেই ঘোরে। মাআরিফুল কুরআনও আয়াতটিকে এভাবে নেয়: আখিরাতের সওয়াব ও শাস্তি থেকে আমাদের ভাগে যা আসছে, তা এখানেই দিয়ে দিন। এভাবে পড়লে কোনটা আসবে, বক্তাদের তাতেও মাথাব্যথা নেই। ভালো হোক মন্দ হোক, আনুন। কোনোটাই আসবে না ধরে নিলে মানুষ এভাবেই বলে।"
+          },
+          {
+            "en": "How does at-Tabari know it was mockery? From what comes next. Allah follows their words with the command to His Prophet ﷺ to be patient over what they say. Had the request not been made in mockery, he argues, it would not be the kind of thing that is followed by a command to bear it. But it was, and it hurt the Messenger of Allah ﷺ, so Allah told him to bear it until His decree about them came. The jibe is not answered; the Prophet ﷺ, at whom it was aimed, is looked after.",
+            "bn": "এটা যে বিদ্রূপ ছিল, তাবারী তা জানলেন কীভাবে? পরের কথা থেকে। তাদের কথার পরপরই আল্লাহ তাঁর নবী ﷺ-কে হুকুম দেন, ওরা যা বলে তাতে সবর করুন। তাবারীর যুক্তি, চাওয়াটা বিদ্রূপ না হলে তার পরে সবরের হুকুম আসার কথা নয়। কিন্তু তা বিদ্রূপই ছিল, আর তাতে আল্লাহর রাসূল ﷺ কষ্ট পেয়েছিলেন। তাই আল্লাহ তাঁকে বললেন সবর করতে, যতক্ষণ না ওদের ব্যাপারে তাঁর ফয়সালা আসে। খোঁচার জবাব দেওয়া হলো না, যাঁর দিকে ছোড়া হয়েছিল, খেয়াল রাখা হলো তাঁর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Delay Taken for a Denial",
+          "bn": "দেরিকে মিথ্যা ভেবে নেওয়া"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di looks at the reasoning beneath the joke. They spoke, he says, out of ignorance and stubborn resistance to the truth, and they kept at it, claiming that if Muhammad ﷺ was truthful, the sign of it would be that he brought them the punishment. Al-Qurtubi hears the same if: in this world, if the matter is as Muhammad says. In 29:53 the Qur'an speaks of people who ask for the punishment to be hastened, and says that it would have come to them but for an appointed term.",
+            "bn": "ঠাট্টার নিচে যে যুক্তি, সা'দীর চোখ সেখানে। তিনি বলেন, কথাটা এসেছিল অজ্ঞতা থেকে, আর জেদ করে সত্যের বিরোধিতা থেকে। তারা এতেই গোঁ ধরে থাকল। তাদের দাবি, মুহাম্মাদ ﷺ সত্যবাদী হলে তার প্রমাণ হবে এই যে তিনি তাদের উপর আযাব এনে দেবেন। কুরতুবীও সেই 'যদি' শুনতে পান: দুনিয়াতেই দিন, যদি ব্যাপারটা মুহাম্মাদ যেমন বলেন তেমনই হয়। ২৯:৫৩ আয়াতে কুরআন এমন লোকদের কথা বলে, যারা তাড়াতাড়ি আযাব চায়। জানায়, নির্ধারিত একটা মেয়াদ না থাকলে তা এসেই পড়ত।"
+          },
+          {
+            "en": "These were particular people of Makkah, answering the Messenger ﷺ who stood among them. The verse describes what it describes and licenses nothing against any living person or community, and it does not invite us to announce whose punishment is due. Nor, as we read it, is it aimed at someone who asks about the Hereafter because they want to understand. What the commentators fault here is ridicule and obstinacy. A sincere question deserves a patient answer.",
+            "bn": "এরা ছিল মক্কার নির্দিষ্ট কিছু লোক, জবাব দিচ্ছিল তাদের মাঝে দাঁড়ানো রাসূল ﷺ-কে। আয়াত যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কার শাস্তি পাওনা হয়েছে, তা ঘোষণা করতেও আয়াতটি আমাদের ডাকে না। আমরা যেমন বুঝি, যে মানুষ বোঝার জন্য আখিরাত নিয়ে প্রশ্ন করে, আয়াতের নিশানা সে-ও নয়। তাফসীরকারেরা এখানে দোষ ধরেন বিদ্রূপ আর জেদের। আন্তরিক প্রশ্নের প্রাপ্য ধৈর্যের সঙ্গে দেওয়া জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Better Than Our Due",
+          "bn": "পাওনার চেয়ে ভালো কিছু"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. Two general narrations in Sahih Muslim, not tied to it, show what a believer does with the same wish. In one (2688), from Anas (RA), a Muslim worn thin by illness had been asking in earnest for what Quraysh asked in jest, that his punishment in the Hereafter be brought forward into this life. The Prophet ﷺ told him he could not bear it, and taught him to ask for good in both worlds instead. The reflection on 2:201 gives the wording.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো হাদীস যুক্ত করেনি। সহীহ মুসলিমের দুটি সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে বাঁধা নয়, তবে একই ইচ্ছা নিয়ে মুমিন কী করে তা দেখায়। একটি (২৬৮৮) আনাস (রাঃ) থেকে। অসুখে শুকিয়ে যাওয়া এক মুসলিম মন থেকেই তা চাইতেন, কুরাইশ যা চেয়েছিল ঠাট্টায়: আখিরাতের শাস্তিটা যেন দুনিয়াতেই এসে যায়। নবী ﷺ তাঁকে বললেন, এ তিনি সইতে পারবেন না। শেখালেন তার বদলে দুই জাহানের কল্যাণ চাইতে। পুরো ভাষা আছে ২:২০১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "In the other (2663), from 'Abdullah ibn Mas'ud (RA), Umm Habiba (RA) prays for long enjoyment of her husband, her father and her brother. The Prophet ﷺ tells her that lifespans and provisions are already fixed and that Allah brings nothing forward before its time, and that it would be better to ask for refuge from the Fire and the grave. The reflection on 30:55 has the words. Shares are set and will arrive when they are due; what is worth asking for is safety when they do.",
+            "bn": "অন্যটি (২৬৬৩) আবদুল্লাহ ইবন মাসউদ (রাঃ) থেকে। উম্মু হাবীবা (রাঃ) দোয়া করছিলেন, স্বামী, বাবা আর ভাইকে যেন দীর্ঘদিন কাছে পান। নবী ﷺ তাঁকে জানালেন, আয়ু আর রিজিক আগেই ঠিক করা, আল্লাহ কোনো কিছুই সময়ের আগে আনেন না। এর চেয়ে ভালো হতো জাহান্নাম আর কবরের আযাব থেকে আশ্রয় চাওয়া। কথাগুলো আছে ৩০:৫৫ আয়াতের আলোচনায়। ভাগ ঠিক করাই আছে, সময় হলে পৌঁছাবে। চাওয়ার মতো জিনিস হলো সেই সময়ের নিরাপত্তা।"
+          },
+          {
+            "en": "So the verse leaves a small discipline for the tongue. Let the Fire, the grave and the Account stay out of our jokes. When anger wants to say 'then let it come', stop before the sentence is finished. And when a prayer begins with our Lord, let there be a real request behind it: pardon for what is already on the sheet, and help with what is still to be written. The Day of Account has not come yet, and that is time given to us.",
+            "bn": "আয়াতটি তাই জিভের জন্য ছোট্ট একটা অভ্যাস রেখে যায়। জাহান্নাম, কবর আর হিসাব আমাদের রসিকতার বাইরে থাকুক। রাগের মাথায় 'হোক তাহলে' বলতে ইচ্ছে হলে বাক্য শেষ হওয়ার আগেই থামি। আর দোয়া যখন 'হে আমাদের রব' দিয়ে শুরু হয়, তার পেছনে সত্যিকারের একটা চাওয়া থাকুক: কাগজে যা লেখা হয়ে গেছে তার জন্য ক্ষমা, যা লেখা বাকি তার জন্য সাহায্য। হিসাবের দিন এখনো আসেনি। এ সময়টুকু আমাদের দেওয়া হয়েছে।"
+          }
+        ]
+      }
+    ]
+  },
   "38:17": {
     "sections": [
       {

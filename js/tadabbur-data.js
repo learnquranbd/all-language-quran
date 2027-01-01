@@ -77421,6 +77421,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A wrong you build goes on living in your heart. Take it down and turn back to Allah with real remorse while you still can, and leave other people's hearts to Him.",
     "lessonBn": "অন্যায় দিয়ে যা গড়বেন, তা আপনার অন্তরেই বাসা বেঁধে থাকবে। সময় থাকতে তা নামিয়ে ফেলুন, সত্যিকার অনুতাপ নিয়ে আল্লাহর দিকে ফিরুন, আর অন্যের অন্তরের হিসাব তাঁর হাতেই ছেড়ে দিন।"
+  },
+  "38:16": {
+    "reflectionEn": "They had been warned of a Day when every account is settled, and they turned the warning into a joke: our Lord, give us our share now, before that Day. The words have the shape of a prayer, with His name at the front, but nobody in them is really asking. It is easy to shake our heads. Yet my own tongue can grow light without my denying anything: a quip about the Fire to get a laugh, a 'then let it happen to me' thrown out in an argument, a private condition that Allah must meet by tonight. The Day is not late because I see no sign of it. While there is time, I can ask for something better than my due. I can ask for mercy.",
+    "reflectionBn": "তাদের সতর্ক করা হয়েছিল এমন এক দিনের কথা বলে, যেদিন সব হিসাব চুকে যাবে। সেই সতর্কবাণীকেই তারা ঠাট্টা বানাল: হে আমাদের রব, সেদিনের আগে এখনই আমাদের পাওনাটা দিয়ে দিন। কথাটা দেখতে দোয়ার মতো, শুরুতেই রবের ডাক। অথচ আসলে কেউ কিছু চাইছে না। ওদের কথা শুনে মাথা নাড়া সহজ। কিন্তু কিছু অস্বীকার না করেও আমার জিভ হালকা হয়ে যেতে পারে। লোক হাসাতে জাহান্নাম নিয়ে একটা রসিকতা। তর্কের মাথায় ছুড়ে দেওয়া 'হলে আমারই হোক'। কিংবা মনে মনে আল্লাহকে দেওয়া শর্ত, আজ রাতের মধ্যেই এটা হতে হবে। কোনো আলামত দেখছি না বলে সেই দিন পিছিয়ে যায়নি। সময় থাকতে আমি পাওনার চেয়ে ভালো কিছু চাইতে পারি। চাইতে পারি রহমত।",
+    "pointsEn": [
+      "What have I said about the Fire, the grave or the Last Day lately just to make someone laugh?",
+      "When I call on my Lord, how often is my tongue praying while my heart is asking for nothing?",
+      "Is there a sign I am waiting for before I obey Him in something I already know to be true?",
+      "If my record were handed to me today, unfinished as it is, which page would I most want time to change?",
+      "When someone mocks what I hold dear, what would patience look like in my very next sentence?"
+    ],
+    "pointsBn": [
+      "জাহান্নাম, কবর বা শেষ দিন নিয়ে কাউকে হাসানোর জন্য ইদানীং আমি কী বলেছি?",
+      "রবকে যখন ডাকি, কতবার এমন হয় যে জিভ দোয়া করছে অথচ অন্তর কিছুই চাইছে না?",
+      "যা সত্য বলে জানিই, তা মানার আগে আমি কি কোনো নিদর্শনের অপেক্ষায় বসে আছি?",
+      "আমার আমলনামা আজই, এই অসমাপ্ত অবস্থায় হাতে দেওয়া হলে কোন পাতাটা বদলানোর সময় সবচেয়ে বেশি চাইতাম?",
+      "আমার প্রিয় বিশ্বাস নিয়ে কেউ ঠাট্টা করলে ঠিক পরের কথাটায় সবর কেমন দেখাবে?"
+    ],
+    "lessonEn": "Never make a joke of the Day of Account or ask for your due in haste; use the time before it to ask Allah for pardon and for good in both worlds.",
+    "lessonBn": "হিসাবের দিন নিয়ে কখনো ঠাট্টা করবেন না, তাড়াহুড়া করে নিজের পাওনাও চাইবেন না। সেদিনের আগের সময়টুকু কাজে লাগান আল্লাহর কাছে ক্ষমা আর দুই জাহানের কল্যাণ চাইতে।"
   }
 };
 
