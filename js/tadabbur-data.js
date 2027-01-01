@@ -74063,6 +74063,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The revelation was received from close by, not from hearsay; so come near to the Qur'an yourself, and do not repeat about it what you have only caught from a distance.",
     "lessonBn": "ওয়াহী গ্রহণ করা হয়েছে একেবারে কাছ থেকে, লোকমুখে শুনে নয়। তাই আপনি নিজেও কুরআনের কাছে আসুন, আর দূর থেকে আধো শোনা কথা তার নামে বলে বেড়াবেন না।"
+  },
+  "4:104": {
+    "reflectionEn": "They have prayed with their weapons beside them, and now they are told to go on while their wounds still hurt. Allah does not tell them the pain is small. He names it, and says that the other side hurts just as they do. What differs is what each side is waiting for: you hope from Allah for what they do not hope for. This was said to a community at war in its own day, and it sends no one out to fight. But pain still comes to everyone, and it still asks the same question. When I am worn out, do I count only what hurts, or do I also remember what I hope for, and from Whom? He knows how tired I am, and He is wise.",
+    "reflectionBn": "অস্ত্র পাশে রেখে তাঁরা নামাজ পড়েছেন। এবার বলা হচ্ছে এগিয়ে যেতে, অথচ জখমের ব্যথা তখনো যায়নি। ব্যথাটা সামান্য, এমন কথা আল্লাহ বলেননি। তিনি ব্যথার কথা নিজেই তুলেছেন, আর জানিয়েছেন ওপক্ষও ঠিক তাঁদের মতোই কষ্ট পাচ্ছে। তফাত শুধু কে কিসের অপেক্ষায় আছে: আল্লাহর কাছে তোমাদের এমন আশা আছে, যা ওদের নেই। কথাটা বলা হয়েছিল নিজের সময়ে যুদ্ধের মধ্যে থাকা এক সমাজকে, আজ কাউকে লড়তে পাঠানোর জন্য নয়। তবে ব্যথা সবার জীবনেই আসে, আর সেই একই প্রশ্ন করে। ক্লান্ত হয়ে পড়লে আমি কি শুধু ব্যথাগুলোই গুনি, নাকি মনে রাখি কী আশা করছি, আর কার কাছে? আমি কতটা ক্লান্ত তা তিনি জানেন, আর তিনি প্রজ্ঞাময়।",
+    "pointsEn": [
+      "What is hurting me now, and have I said so honestly to Allah, or only to people?",
+      "When I want to give up on something good, is it my body that is tired, or has my heart let go first?",
+      "What exactly am I hoping for from Allah in this difficulty, and could I put it into words?",
+      "Do I remember that the person I am at odds with may be hurting just as I am?",
+      "Which good thing have I left half done because it became painful, and what is one small step back to it?"
+    ],
+    "pointsBn": [
+      "এখন আমাকে কী কষ্ট দিচ্ছে? কথাটা কি আল্লাহকে খোলাখুলি বলেছি, নাকি শুধু মানুষকে?",
+      "কোনো ভালো কাজ ছেড়ে দিতে ইচ্ছে হলে কি আমার শরীর ক্লান্ত, নাকি মনটাই আগে হাল ছেড়েছে?",
+      "এই কষ্টের মধ্যে আল্লাহর কাছে আমি ঠিক কী আশা করছি? মুখে কি তা বলতে পারব?",
+      "যার সঙ্গে আমার বনিবনা নেই, সে-ও হয়তো আমার মতোই কষ্টে আছে, এ কথা কি আমার মনে থাকে?",
+      "কষ্ট লাগছিল বলে কোন ভালো কাজ মাঝপথে ফেলে এসেছি? সেখানে ফেরার ছোট একটা পদক্ষেপ কী হতে পারে?"
+    ],
+    "lessonEn": "When doing right hurts, do not let your heart give way: others hurt too, and you have a hope in Allah that gives your pain somewhere to go.",
+    "lessonBn": "ভালো কাজে কষ্ট হলে মনকে ভেঙে পড়তে দেবেন না। কষ্ট অন্যদেরও হয়, কিন্তু আল্লাহর কাছে আপনার যে আশা আছে, তা আপনার কষ্টকে বৃথা যেতে দেয় না।"
   }
 };
 

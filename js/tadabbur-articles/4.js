@@ -10339,6 +10339,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:104": {
+    "sections": [
+      {
+        "h": {
+          "en": "Prayer Finished, Pursuit Resumed",
+          "bn": "নামাজ শেষ, আবার পথে"
+        },
+        "p": [
+          {
+            "en": "Wa-la tahinu fi btigha'i l-qawm: and do not weaken in pursuit of the people. 4:102 taught the believers to pray with an enemy in sight, and 4:103 ended on the fixed hours of prayer. Now, in twenty-two Arabic words, the passage turns back to the road. It forbids one thing, weakness, and gives a reason: if you are in pain, they are in pain as you are, and you hope from Allah for what they do not hope for. It closes on two names, Knowing and Wise.",
+            "bn": "ওয়ালা তাহিনূ ফিবতিগাইল কাওম: আর ওই দলের পিছু নিতে দুর্বল হয়ো না। শত্রু সামনে থাকলে কীভাবে নামাজ পড়তে হয়, মুমিনদের তা শিখিয়েছে ৪:১০২ আয়াত। ৪:১০৩ শেষ হয়েছে নামাজের বাঁধা সময়ের কথায়। এবার বাইশটি আরবি শব্দে কথা ফিরে আসে পথে। নিষেধ একটাই, দুর্বলতা। কারণও বলা আছে: তোমরা কষ্ট পেলে ওরাও তোমাদের মতোই কষ্ট পায়, আর আল্লাহর কাছে তোমরা এমন কিছুর আশা রাখো, যার আশা ওরা রাখে না। শেষে আসে দুটি নাম, মহাজ্ঞানী ও প্রজ্ঞাময়।"
+          },
+          {
+            "en": "At-Tabari explains the verb from everyday speech: a man is said to have wahn in a matter when he grows weak in it. He carries the same gloss, do not grow weak, from Mujahid, Qatada and ar-Rabi', and al-Qurtubi and al-Baghawi give it too. As-Sa'di adds, do not be lazy, and says where the trouble begins. Weakness of the heart calls in weakness of the body, and that leaves a person unable to resist. What follows in the verse, he says, is there to strengthen hearts, and it is two things.",
+            "bn": "তাবারী ক্রিয়াটি বোঝান আরবদের রোজকার কথা দিয়ে: কেউ কোনো কাজে দুর্বল হয়ে পড়লে বলা হয়, তার মধ্যে ওয়াহন এসেছে। দুর্বল হয়ো না, এই একই অর্থ তিনি বর্ণনা করেন মুজাহিদ, কাতাদা ও রবী থেকে। কুরতুবী আর বাগাভীও তা-ই বলেন। সা'দী যোগ করেন, অলসও হয়ো না। গোলমালের শুরু কোথায়, সেটাও তিনি দেখান। মনের দুর্বলতা শরীরের দুর্বলতা ডেকে আনে, তখন মানুষ আর রুখে দাঁড়াতে পারে না। তাঁর মতে আয়াতের পরের কথাগুলো এসেছে মন শক্ত করতে, আর সেখানে আছে দুটি জিনিস।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Tracks They Followed",
+          "bn": "কাদের পিছু নেওয়ার কথা"
+        },
+        "p": [
+          {
+            "en": "Who are the people being pursued? At-Tabari answers in general terms: enemies of Allah and of the believers, from among the idolaters. Al-Baghawi is specific, and states an occasion. When Abu Sufyan and his companions went back on the day of Uhud, the Messenger of Allah ﷺ sent a group in their tracks. They complained of the pain of their wounds, and Allah said: do not weaken. For him the people are Abu Sufyan and those with him. Abu Sufyan later entered Islam, as the reflection on 3:140 mentions.",
+            "bn": "কাদের পিছু নেওয়ার কথা হচ্ছে? তাবারীর উত্তরটা সাধারণ: মুশরিকদের মধ্যে যারা আল্লাহর ও মুমিনদের শত্রু। বাগাভী নির্দিষ্ট করে বলেন, একটি উপলক্ষও উল্লেখ করেন। উহুদের দিন আবু সুফিয়ান ও তাঁর সঙ্গীরা ফিরে গেলে রাসূলুল্লাহ ﷺ তাঁদের পেছনে একটি দল পাঠান। দলের লোকেরা জখমের ব্যথার কথা জানান। তখন আল্লাহ বলেন, দুর্বল হয়ো না। বাগাভীর কাছে তাই এই দল মানে আবু সুফিয়ান ও তাঁর সঙ্গীরা। আবু সুফিয়ান পরে ইসলাম গ্রহণ করেন, ৩:১৪০ আয়াতের আলোচনায় সে কথা আছে।"
+          },
+          {
+            "en": "Al-Qurtubi gives two views, each opened with it is said. One ties the verse to Uhud, when the Prophet ﷺ ordered a march after the idolaters while the Muslims were wounded, and let no one go with him except those who had been in the battle. The other says it concerns every jihad. At-Tabari carries a report through 'Ikrimah from Ibn 'Abbas (RA) about Uhud and the wounded asleep that night, and 'Ikrimah adds that this verse came down about them. None of the three gives a grading. The march itself is told at 3:172.",
+            "bn": "কুরতুবী দুটি মত আনেন, দুটিই 'বলা হয়' দিয়ে। এক মতে আয়াতটি উহুদের সঙ্গে জড়িত। নবী ﷺ তখন মুশরিকদের পেছনে বের হওয়ার আদেশ দেন, মুসলিমদের গায়ে তখন জখম। যুদ্ধে যাঁরা ছিলেন, শুধু তাঁদেরই তিনি সঙ্গে যেতে দেন। অন্য মতে কথাটা প্রতিটি জিহাদ নিয়ে। তাবারী ইকরিমার সূত্রে ইবন আব্বাস (রাঃ) থেকে একটি বর্ণনা আনেন, তাতে আছে উহুদের কথা আর সে রাতে জখম নিয়ে ঘুমিয়ে পড়া মুসলিমদের কথা। ইকরিমা যোগ করেন, এ আয়াত তাঁদের ব্যাপারেই নাযিল হয়েছে। তিনজনের কেউই কোনো মান উল্লেখ করেন না। অভিযানটির বিবরণ আছে ৩:১৭২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "On the Uhud reports, then, these words reached wounded people whose attackers had only just left, and who set out at the command of the Messenger ﷺ himself. The verse describes what the text describes, and it licenses nothing against any living person or community. It is not a call to fight anyone today, and nobody may take the word pursuit out of it and aim it at a neighbour, a nation or a faith. What a reader can carry away is the way people in pain are spoken to here, and what they are told to look at.",
+            "bn": "উহুদের বর্ণনাগুলো ধরলে কথাটা পৌঁছেছিল আহত মানুষদের কাছে। হামলাকারীরা তখন সবে ফিরে গেছে, আর তাঁরা চলছিলেন স্বয়ং রাসূল ﷺ-এর নির্দেশে। আয়াতটি যা বর্ণনা করে, তা-ই বর্ণনা করে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এ কারও সঙ্গে লড়াইয়ের ডাকও নয়। 'পিছু নেওয়া' কথাটা আয়াত থেকে তুলে নিয়ে কোনো প্রতিবেশী, জাতি বা ধর্মের দিকে তাক করার অধিকার কারও নেই। পাঠক সঙ্গে নিতে পারেন অন্য জিনিস: কষ্টে থাকা মানুষের সঙ্গে এখানে কীভাবে কথা বলা হয়েছে, আর তাঁদের চোখ ফেরানো হয়েছে কোন দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hurt, or Dreading the Hurt",
+          "bn": "ব্যথা, নাকি ব্যথার আশঙ্কা"
+        },
+        "p": [
+          {
+            "en": "In takunu ta'lamun: if you are in pain. Which pain? Most of the voices here answer, wounds. At-Tabari explains it as the pain of the injuries the believers received from the other side in this world. As-Suddi names the wounds outright, Ibn Jurayj speaks of whatever strikes you from them, and al-Baghawi and al-Qurtubi also say wounds. From Ibn 'Abbas (RA) at-Tabari has the plain gloss that you ache. As-Sa'di makes the list longer: pain, tiredness, wounds and the like.",
+            "bn": "ইন তাকূনূ তা'লামূন: তোমরা যদি কষ্ট পাও। কোন কষ্ট? এখানকার বেশির ভাগ তাফসীরকারের উত্তর: জখমের। তাবারীর ব্যাখ্যায় এ হলো দুনিয়ায় ওপক্ষের হাতে মুমিনরা যে আঘাত পেয়েছেন, তার ব্যথা। সুদ্দী সোজাসুজি জখমের নাম নেন। ইবন জুরাইজ বলেন, ওদের দিক থেকে তোমাদের উপর যা কিছু আসে। বাগাভী ও কুরতুবীও জখমই বলেন। ইবন আব্বাস (রাঃ) থেকে তাবারী আনেন সাদামাটা অর্থ: তোমরা ব্যথা পাও। সা'দীর তালিকা আরেকটু লম্বা: ব্যথা, ক্লান্তি, জখম আর এ ধরনের সব।"
+          },
+          {
+            "en": "Ibn Zayd hears something else. In at-Tabari's report he says this was before any wounds had struck them, and the thing that pained them was the fighting: if you dislike fighting and find it painful, they find it painful as you do. So the first reading places the ache in the body after the blow, and the second in the heart before it. At-Tabari explains the verse the first way and transmits the second without objecting. 2:216 says openly that fighting was something the believers disliked.",
+            "bn": "ইবন যায়দ শোনেন অন্য কথা। তাবারীর বর্ণনায় তিনি বলেন, এ তখনকার কথা, যখন গায়ে কোনো জখম লাগেনি। কষ্ট দিচ্ছিল লড়াইটাই: লড়াই যদি তোমাদের অপছন্দ হয় আর তাতে কষ্ট লাগে, তবে ওদেরও তোমাদের মতোই কষ্ট লাগে। প্রথম ব্যাখ্যায় তাই ব্যথাটা শরীরে, আঘাতের পরে। দ্বিতীয়টিতে ব্যথাটা মনে, আঘাতের আগে। তাবারী আয়াতটি বোঝান প্রথম অর্থে, আর দ্বিতীয়টি বর্ণনা করেন কোনো আপত্তি না তুলে। লড়াই যে মুমিনদের অপছন্দের জিনিস ছিল, ২:২১৬ আয়াত তা খোলাখুলিই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Ache, Said Three Times",
+          "bn": "এক ব্যথার কথা তিনবার"
+        },
+        "p": [
+          {
+            "en": "The verb for feeling pain comes three times in a row: ta'lamuna, you; ya'lamuna, they; ta'lamuna, you again. The Qur'an uses this verb nowhere else. Elsewhere the same root gives alim, painful, a word the Qur'an often joins to punishment. Here the pain belongs to people on both sides of one field, and it is described with a single word for both. The verse does not tell the believers that the others feel nothing. It tells them that the others feel what they feel.",
+            "bn": "ব্যথা পাওয়ার ক্রিয়াটি এখানে পরপর তিনবার: তা'লামূনা, তোমরা। ইয়া'লামূনা, ওরা। আবার তা'লামূনা, তোমরা। কুরআনে এ ক্রিয়া আর কোথাও নেই। অন্য জায়গায় একই ধাতু থেকে আসে আলীম, অর্থাৎ যন্ত্রণাদায়ক। শব্দটি প্রায়ই বসে আযাবের সঙ্গে। এখানে ব্যথাটা একই ময়দানের দুই পাশের মানুষের, আর দুই পক্ষের জন্যই শব্দ একটাই। ওপক্ষের কোনো অনুভূতি নেই, আয়াত মুমিনদের এমন কথা বলে না। বলে, তোমাদের যেমন লাগে, ওদেরও তেমনই লাগে।"
+          },
+          {
+            "en": "Ibn Kathir takes the likeness at full strength: you and they are equal in the wounds and pains that reach you both. He and al-Qurtubi place 3:140 beside it, where a wound like theirs has touched the other people; that comparison has its own reflection there. Al-Muyassar says the enemy feel the severest pain from the fighting, and even so do not stop. At-Tabari draws the conclusion: people who are certain of Allah's reward for what strikes them have more cause to be patient than people who deny it.",
+            "bn": "ইবন কাসীর এই মিলকে পুরোপুরি নেন: যে জখম আর ব্যথা দুই পক্ষের উপর আসে, তাতে তোমরা আর ওরা সমান। তিনি ও কুরতুবী এর পাশে রাখেন ৩:১৪০ আয়াত, যেখানে বলা হয়েছে তেমনি আঘাত ওই দলকেও লেগেছে। সেই তুলনার আলাদা আলোচনা আছে সেখানেই। মুয়াসসার বলে, লড়াইয়ে শত্রুরাও ভীষণ ব্যথা পায়, তবু তারা থামে না। তাবারী টানেন উপসংহার: নিজের কষ্টের জন্য আল্লাহর সওয়াবে যাদের দৃঢ় বিশ্বাস আছে, ধৈর্য ধরার কারণ তাদের বেশি, যারা তা অস্বীকার করে তাদের চেয়ে।"
+          },
+          {
+            "en": "As-Sa'di argues from how people usually behave. Someone gives way, he says, when pains keep coming and the enemy wins every time. It is different for a person who has the upper hand today and loses it tomorrow. Since both sides stood level in what could weaken them, he finds it unworthy of human honour and of a Muslim's gallantry to be the weaker of the two. His first strengthener of hearts is therefore simple: you have not been singled out.",
+            "bn": "সা'দী যুক্তি দেন মানুষের সাধারণ স্বভাব থেকে। তিনি বলেন, মানুষ ভেঙে পড়ে তখন, যখন ব্যথার পর ব্যথা আসে আর শত্রু প্রতিবারই জেতে। যার একদিন জয়, আরেক দিন হার, তার কথা আলাদা। দুর্বল করার মতো কারণ দুই পক্ষেরই সমান। তাই মুমিনরাই বেশি দুর্বল হয়ে পড়বে, এটা তাঁর চোখে মানুষের আত্মমর্যাদার সঙ্গেও যায় না, মুসলিমের সাহসিকতার সঙ্গেও না। মন শক্ত করার প্রথম কথাটা তাঁর কাছে তাই সোজা: বেছে বেছে শুধু তোমাদের উপরই কষ্ট আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Likeness Stops",
+          "bn": "মিল যেখানে ফুরায়"
+        },
+        "p": [
+          {
+            "en": "Wa-tarjuna mina llahi ma la yarjun: and you hope from Allah for what they do not hope for. Here the likeness ends. What is hoped for? Qatada and at-Tabari say reward for what they suffer. Al-Baghawi says reward in the Hereafter and help in this world. Ibn Kathir has recompense, victory and support, and al-Muyassar much the same. Al-Qurtubi calls it an advantage the believers have, and explains why the others lack it: whoever does not believe in Allah hopes for nothing from Him.",
+            "bn": "ওয়া তারজূনা মিনাল্লাহি মা লা ইয়ারজূন: আর আল্লাহর কাছে তোমরা এমন কিছুর আশা রাখো, যার আশা ওরা রাখে না। মিল এখানেই শেষ। কিসের আশা? কাতাদা ও তাবারী বলেন, যে কষ্ট তাঁরা পান তার সওয়াব। বাগাভী বলেন, আখিরাতে সওয়াব আর দুনিয়ায় সাহায্য। ইবন কাসীরের কথায় প্রতিদান, বিজয় ও সমর্থন। মুয়াসসারও প্রায় তা-ই বলে। কুরতুবী একে মুমিনদের বাড়তি পাওনা বলেন। ওপক্ষের তা নেই কেন, সেটাও বোঝান: আল্লাহর উপর যার ঈমান নেই, সে তাঁর কাছে কিছুর আশাও রাখে না।"
+          },
+          {
+            "en": "As-Sa'di names two hopes, to win Allah's reward and to be safe from His punishment. Then he goes further. The best among the believers, he says, hope for more than their own safety: among their aims are that the religion be helped and that those who are lost be guided. He compares two people who both struggle and endure. One does it for worldly honour, if he ever gets it. The other does it for happiness in this life and the next, and for Allah's pleasure and His garden.",
+            "bn": "সা'দী দুটি আশার নাম নেন: আল্লাহর সওয়াব পাওয়া, আর তাঁর শাস্তি থেকে বাঁচা। তারপর আরও এগিয়ে যান। তিনি বলেন, মুমিনদের মধ্যে যাঁরা বাছাই করা, তাঁদের আশা শুধু নিজের বাঁচা নিয়ে নয়। তাঁরা চান দ্বীনের সাহায্য হোক, পথহারা মানুষ হিদায়াত পাক। এরপর তিনি পাশাপাশি রাখেন দুজনকে, দুজনই লড়ছে আর সহ্য করছে। একজনের লক্ষ্য দুনিয়ার সম্মান, তা-ও যদি জোটে। অন্যজন চায় দুনিয়া ও আখিরাতের সুখ, আল্লাহর সন্তুষ্টি ও তাঁর জান্নাত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Could Hope Here Mean Fear?",
+          "bn": "এখানে আশা মানে কি ভয়?"
+        },
+        "p": [
+          {
+            "en": "Some commentators read the last clause another way. Al-Baghawi reports from some of them that hope here means fear, because everyone who hopes is also afraid of not reaching what he hopes for. The sense would be: you fear from Allah's punishment what they do not fear. Al-Qurtubi records the same view, introduced with it is said, and gives the same reason. At-Tabari mentions it too, from someone he does not name, who leaned on 45:14 and took its words, those who do not hope for the days of Allah, to mean that they do not fear them.",
+            "bn": "শেষ কথাটিকে কেউ কেউ পড়েন অন্যভাবে। বাগাভী কয়েকজন মুফাসসির থেকে জানান, এখানে আশা মানে ভয়। কারণ যে আশা করে, আশার জিনিসটা না পাওয়ার ভয়ও তার থাকে। অর্থ তখন দাঁড়ায়: আল্লাহর শাস্তির যে ভয় তোমাদের আছে, ওদের তা নেই। কুরতুবীও 'বলা হয়' দিয়ে একই মত আনেন, কারণও দেন একই। তাবারীও মতটি উল্লেখ করেন, তবে কার মত তা বলেন না। সেই ব্যক্তি ভরসা করেছিলেন ৪৫:১৪ আয়াতের উপর। সেখানকার 'যারা আল্লাহর দিনগুলোর আশা রাখে না' কথাটিকে তিনি নিয়েছেন 'ভয় করে না' অর্থে।"
+          },
+          {
+            "en": "The objection comes from language. Al-Farra', in al-Baghawi and al-Qurtubi, and az-Zajjaj, in al-Qurtubi, say that hope carries the sense of fear only with a negative, as in 71:13, where not hoping for Allah's majesty means not fearing it. At-Tabari says the same: without a negative before it, Arabic speech does not know this use. He quotes Abu Dhu'ayb of Hudhayl on a man who, when the bees sting him, does not fear their sting, and says that, as it has reached him, this is a usage of the people of the Hijaz.",
+            "bn": "আপত্তিটা আসে ভাষার দিক থেকে। বাগাভী ও কুরতুবীর উদ্ধৃতিতে ফাররা, আর কুরতুবীর উদ্ধৃতিতে যাজ্জাজ বলেন, না-বোধক কথার সঙ্গে এলেই কেবল আশা শব্দটি ভয় বোঝায়। যেমন ৭১:১৩ আয়াতে: তোমাদের কী হলো যে তোমরা আল্লাহর মহিমার আশা রাখো না, মানে ভয় করো না। তাবারীও বলেন, এর বাইরে আরবদের কথায় এমন ব্যবহার জানা নেই। তিনি হুযাইল গোত্রের কবি আবু যুআইবের একটি পঙ্‌ক্তি আনেন। সেখানে মৌমাছি হুল ফোটালেও লোকটি সেই হুলকে ভয় করে না। তাবারীর কাছে পৌঁছানো খবরে, এটি হিজাযের লোকদের ব্যবহার।"
+          },
+          {
+            "en": "Al-Qurtubi then lets al-Qushayri answer: it is not far-fetched for the word to mention fear with no negative in the sentence, though those two claimed that it is found only with one. He ends with, and Allah knows best. So the question stays open between them, and this article does not close it. In their own explanations at-Tabari, Ibn Kathir and as-Sa'di keep to hope. As-Sa'di's second hope, to be saved from Allah's punishment, shows how near the two feelings can live in one heart.",
+            "bn": "কুরতুবী এরপর কুশাইরীর জবাব আনেন: বাক্যে না-বোধক কিছু না থাকলেও শব্দটি ভয় বোঝাতে পারে, এটা অসম্ভব কিছু নয়। তবে ওই দুজনের দাবি, না-বোধক ছাড়া এমন ব্যবহার পাওয়া যায়নি। কুরতুবী শেষ করেন 'আল্লাহই ভালো জানেন' বলে। প্রশ্নটা তাই তাঁদের মধ্যে খোলাই থাকে, এ লেখাও তার ফয়সালা করছে না। নিজেদের ব্যাখ্যায় তাবারী, ইবন কাসীর ও সা'দী আশার অর্থেই থাকেন। সা'দীর দ্বিতীয় আশাটি ছিল আল্লাহর শাস্তি থেকে বাঁচা। একই মনে আশা আর ভয় কত কাছাকাছি থাকে, তাতে সেটা বোঝা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Just a Finger That Bled",
+          "bn": "শুধু একটি রক্তাক্ত আঙুল"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches to this verse a hadith from the graded collections. A general narration, not tied to the verse, sits close to its theme. Al-Bukhari records in his Sahih (2802) from Jundub ibn Sufyan (RA): \"In one of the holy Battles a finger of Allah's Messenger (ﷺ) (got wounded and) bled. He said, \"You are just a finger that bled, and what you got is in Allah's Cause.\"\" Muslim has it as well (1796).",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে হাদীসের মূল সংকলনগুলোর কোনো হাদীস জুড়ে দেয়নি। তবে একটি সাধারণ বর্ণনা আছে, যা আয়াতটির সঙ্গে যুক্ত নয়, কিন্তু বিষয়ে কাছাকাছি। বুখারী তাঁর সহীহ গ্রন্থে (২৮০২) জুনদুব ইবন সুফিয়ান (রাঃ) থেকে বর্ণনা করেন: \"রাসূলুল্লাহ ﷺ কোনো এক যুদ্ধে ছিলেন, আর তাঁর একটি আঙুল থেকে রক্ত ঝরছিল। তিনি বললেন, 'তুমি তো কেবল একটি আঙুল, যা থেকে রক্ত ঝরেছে। আর যা কিছু তোমার উপর এসেছে, তা আল্লাহর পথেই।'\" (আমাদের অনুবাদ)। মুসলিমেও এটি আছে (১৭৯৬)।"
+          },
+          {
+            "en": "Set beside the verse, and this link is ours and no commentator's, the short saying moves in two steps that resemble it. First the hurt is named as it is: a finger, and it bled. Nothing is denied and nothing is made larger. Then the eye is turned to where the hurt was met, in Allah's way. The verse too says, you are in pain, and then, you hope from Allah. Neither asks anyone to enjoy an injury. Both give it a direction.",
+            "bn": "আয়াতের পাশে রাখলে ছোট এই কথাটির দুটি ধাপ আয়াতের সঙ্গে মিলে যায়। মিলটা আমাদের চোখে পড়া, কোনো তাফসীরকারের বলা নয়। প্রথমে আঘাতের নাম নেওয়া হয় যেমন আছে তেমনই: একটা আঙুল, তা থেকে রক্ত ঝরেছে। কিছু লুকানো হয়নি, বাড়িয়েও বলা হয়নি। তারপর চোখ ফেরানো হয় আঘাতটা কোথায় লেগেছে সেদিকে, আল্লাহর পথে। আয়াতও আগে বলে, তোমরা কষ্ট পাচ্ছ। তারপর বলে, আল্লাহর কাছে তোমাদের আশা আছে। কোনোটাই কাউকে আঘাত উপভোগ করতে বলে না। দুটোই কষ্টকে একটা দিক দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Knows What Helps You",
+          "bn": "কিসে উপকার, তিনি জানেন"
+        },
+        "p": [
+          {
+            "en": "Wa-kana llahu 'aliman hakima: and Allah is ever Knowing, Wise. At-Tabari reads the two names back into the passage. From His knowledge of what is good for His creatures, He taught the believers how to perform the prayer while facing their enemy and still be safe. From His wisdom, He showed them what would support them. The last words thus reach back to 4:102. Ibn Kathir opens them wider: He knows best and is wisest in all that He decrees and carries out, and He is praised in every state. Al-Muyassar stays with the listener: He knows all your conditions. For someone in pain, that may be the nearest.",
+            "bn": "ওয়া কানাল্লাহু আলীমান হাকীমা: আর আল্লাহ মহাজ্ঞানী, প্রজ্ঞাময়। তাবারী নাম দুটিকে মিলিয়ে পড়েন আগের কথাগুলোর সঙ্গে। সৃষ্টির ভালো কিসে, আল্লাহ তা জানেন। সেই জ্ঞান থেকেই তিনি মুমিনদের শিখিয়েছেন, শত্রুর মুখোমুখি দাঁড়িয়েও কীভাবে নামাজ আদায় করে নিরাপদ থাকা যায়। আর নিজের প্রজ্ঞা থেকে দেখিয়েছেন কিসে তাঁদের শক্তি বাড়বে। শেষ কথাটা তাই গিয়ে ছোঁয় ৪:১০২ আয়াতকে। ইবন কাসীর পরিধি আরও বাড়ান: আল্লাহ যা কিছু নির্ধারণ করেন আর কার্যকর করেন, সবকিছুতে তিনিই সবচেয়ে বেশি জানেন, সবচেয়ে প্রজ্ঞাময়। সব অবস্থায় প্রশংসা তাঁরই। মুয়াসসার থাকে শ্রোতার কাছে: তোমাদের সব অবস্থা তিনি জানেন। যে কষ্টে আছে, তার সবচেয়ে কাছের কথা হয়তো এটিই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Anyone Worn Thin",
+          "bn": "যে মানুষ ক্লান্তিতে নুয়ে পড়েছে"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection, and not the commentators' explanation. Most readers will meet this verse far from any battlefield: in a long illness, in years of caring for a parent, in honest work that brings little thanks. The verse does not scold them for hurting. It says the word pain three times before it says hope. So a tired person may begin there as well, by telling Allah plainly what hurts, and resting when the body needs rest. What it asks is that the heart not let go of the good it was doing.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের ভাবনা, তাফসীরকারদের ব্যাখ্যা নয়। বেশির ভাগ পাঠকের সঙ্গে এ আয়াতের দেখা হবে যুদ্ধের ময়দান থেকে অনেক দূরে: লম্বা অসুখে, বছরের পর বছর মা-বাবার সেবায়, কিংবা এমন সৎ কাজে যার জন্য কেউ তেমন ধন্যবাদ দেয় না। ব্যথা লাগছে বলে আয়াত তাঁদের বকে না। আশার কথা বলার আগে ব্যথার কথাই বলে তিনবার। ক্লান্ত মানুষও তাই সেখান থেকেই শুরু করতে পারেন। কী কষ্ট দিচ্ছে আল্লাহকে খুলে বলুন, শরীর বিশ্রাম চাইলে বিশ্রাম নিন। আয়াতের চাওয়া এটুকু: যে ভালো কাজ চলছিল, মন যেন তা ছেড়ে না দেয়।"
+          },
+          {
+            "en": "The comparison needs gentle hands. Others suffer too is a comfort when Allah says it to the wounded, but it can be a cruel thing to say to someone weeping, so let each of us keep it for ourselves. Then comes the part no one else can supply: what am I hoping for from Allah in this? It may be reward, relief, or pardon. Saying it aloud, after a prayer, turns a bare ache into something carried towards Him, who knows how heavy it is.",
+            "bn": "তুলনাটা ব্যবহার করতে হয় নরম হাতে। 'কষ্ট অন্যদেরও হয়', আহত মানুষকে আল্লাহ যখন এ কথা বলেন, তখন তা সান্ত্বনা। কিন্তু যে কাঁদছে, তার মুখের উপর কথাটা নিষ্ঠুর হয়ে উঠতে পারে। তাই এ কথা আমরা যার যার নিজের জন্যই রাখি। এরপর আসে সেই অংশ, যা অন্য কেউ পূরণ করে দিতে পারে না: এ কষ্টে আল্লাহর কাছে আমি কী আশা করছি? হতে পারে সওয়াব, স্বস্তি কিংবা মাফ। নামাজের পর কথাটা মুখে বলুন। শুধু ব্যথা হয়ে যা পড়ে ছিল, তা তখন তাঁর দিকে বয়ে নেওয়া একটা কিছু হয়ে ওঠে। আর তার ভার কতটা, তিনি জানেন।"
+          }
+        ]
+      }
+    ]
+  },
   "4:105-107": {
     "sections": [
       {
