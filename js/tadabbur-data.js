@@ -76301,6 +76301,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not nurse a doubt in silence. Take it to people who know and tell the truth, and once the truth is clear, stop standing among those who waver.",
     "lessonBn": "সন্দেহ চুপচাপ পুষে রাখবেন না। যারা জানে আর সত্য বলে, তাদের কাছে নিয়ে যান। সত্য পরিষ্কার হয়ে গেলে দোদুল্যমানদের দলে আর দাঁড়িয়ে থাকবেন না।"
+  },
+  "66:11": {
+    "reflectionEn": "Her address was a palace, and her prayer was for another house. The wife of Pharaoh does not ask for his throne or for his ruin. She asks first for a place near her Lord, and then to be saved: from Pharaoh, from what he does, from the people who do wrong with him. Allah holds her up as an example for everyone who believes, men and women alike. His disbelief did not become hers. I think of rooms I did not choose and people whose choices I cannot change. None of them can decide what I believe. And asking to be safe is no weakness of faith; it stands inside the very prayer Allah preserved. When I am afraid, what do I ask for first?",
+    "reflectionBn": "থাকতেন রাজপ্রাসাদে, অথচ দোয়ায় চাইলেন অন্য এক ঘর। ফেরাউনের স্ত্রী তার সিংহাসন চাননি, তার ধ্বংসও চাননি। সবার আগে চেয়েছেন নিজের রবের কাছে একটু জায়গা। তারপর চেয়েছেন মুক্তি: ফেরাউন থেকে, তার কাজ থেকে, তার সঙ্গে মিলে যারা জুলুম করে তাদের থেকে। আল্লাহ তাঁকে দৃষ্টান্ত বানিয়েছেন সব ঈমানদারের জন্য, নারী-পুরুষ সবার জন্য। স্বামীর কুফর তাঁর কুফর হয়ে যায়নি। আমার মনে পড়ে সেই সব পরিবেশের কথা, যা আমি বেছে নিইনি। মনে পড়ে সেই মানুষদের কথা, যাদের সিদ্ধান্ত বদলানো আমার হাতে নেই। আমি কী বিশ্বাস করব, তা তারা ঠিক করে দিতে পারে না। আর নিরাপত্তা চাওয়া ঈমানের দুর্বলতা নয়। আল্লাহ যে দোয়াটি সংরক্ষণ করেছেন, তার ভেতরেই এই চাওয়া আছে। ভয় পেলে আমি সবার আগে কী চাই?",
+    "pointsEn": [
+      "When I am under pressure, is nearness to Allah on my list of requests at all, and how high does it stand?",
+      "Whose wrong have I been carrying as if it were my own, when Allah will not ask me about it?",
+      "What habit of the people around me am I slowly picking up, and have I asked Allah to keep me from it?",
+      "Is there someone near me who is being harmed at home and needs me to listen, believe them and help them reach safety?",
+      "If my whole prayer tonight had to fit in one sentence, what would I put first?"
+    ],
+    "pointsBn": [
+      "চাপে পড়লে আমার চাওয়ার তালিকায় আল্লাহর নৈকট্য কি আদৌ থাকে? থাকলে কত নম্বরে?",
+      "কার অন্যায় আমি নিজের বোঝা মনে করে বয়ে বেড়াচ্ছি, যার হিসাব আল্লাহ আমার কাছে চাইবেন না?",
+      "চারপাশের মানুষের কোন অভ্যাস ধীরে ধীরে আমার মধ্যে ঢুকে পড়ছে? তা থেকে বাঁচতে কি আল্লাহর কাছে চেয়েছি?",
+      "আমার কাছের কেউ কি নিজের ঘরেই কষ্ট পাচ্ছে? আমি কি তার কথা শুনছি, বিশ্বাস করছি, নিরাপদ জায়গায় পৌঁছাতে সাহায্য করছি?",
+      "আজ রাতের সব দোয়া যদি এক বাক্যে সারতে হয়, শুরুতে কোন কথাটা রাখব?"
+    ],
+    "lessonEn": "Nobody else's wrong can decide what you believe; ask Allah first for nearness to Him, and ask Him without shame to bring you out of harm.",
+    "lessonBn": "অন্যের অন্যায় আপনার ঈমান ঠিক করে দিতে পারে না। আল্লাহর কাছে আগে তাঁর নৈকট্য চান, আর ক্ষতি থেকে মুক্তি চাইতে লজ্জা পাবেন না।"
   }
 };
 

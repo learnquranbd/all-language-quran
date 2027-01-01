@@ -1035,6 +1035,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "66:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Example on the Other Side",
+          "bn": "উল্টো দিকের দৃষ্টান্ত"
+        },
+        "p": [
+          {
+            "en": "Wa daraba Allahu mathalan lil-ladhina amanu: and Allah has struck an example for those who believed. The verse before, 66:10, opened the same way for those who disbelieved, and its example was the wives of two prophets. Here the positions are reversed. The husband is Pharaoh, and the believer is his wife. At-Tabari introduces her as the woman who believed in Allah, declared Him one and affirmed His messenger Musa (AS), while she was married to a disbeliever, one of the enemies of Allah.",
+            "bn": "ওয়া দারাবাল্লাহু মাসালাল লিল্লাযীনা আমানূ: যারা ঈমান এনেছে, তাদের জন্য আল্লাহ একটি দৃষ্টান্ত পেশ করেছেন। আগের আয়াত ৬৬:১০ একইভাবে শুরু হয়েছিল, তবে কাফিরদের জন্য, আর সেখানে দৃষ্টান্ত ছিল দুই নবীর স্ত্রী। এখানে ছবিটা উল্টে গেছে। স্বামী ফেরাউন, আর ঈমানদার তার স্ত্রী। তাবারী তাঁর পরিচয় দেন এভাবে: তিনি আল্লাহর উপর ঈমান এনেছেন, তাঁকে এক বলে মেনেছেন, তাঁর রাসূল মূসা (আঃ)-কে সত্য বলে গ্রহণ করেছেন। অথচ তাঁর বিয়ে হয়েছিল এক কাফিরের সঙ্গে, যে ছিল আল্লাহর দুশমনদের একজন।"
+          },
+          {
+            "en": "Whom was the example meant to strengthen? Al-Qurtubi relays two answers. Yahya ibn Sallam ties it to the household of the Prophet ﷺ: after the caution he hears in 66:10, the wife of Pharaoh and Maryam (AS) are set before 'A'isha (RA) and Hafsa (RA) to encourage them to hold to obedience and stand firm in religion. A second view, given without a name, says it urges believers to patience in hardship: do not be weaker than she was when she bore Pharaoh's harm.",
+            "bn": "দৃষ্টান্তটি কার মন শক্ত করার জন্য? কুরতুবী দুটি উত্তর আনেন। ইয়াহইয়া ইবন সাল্লাম একে নবী ﷺ-এর ঘরের সঙ্গে মেলান। ৬৬:১০ আয়াতে তিনি একটি সতর্কবার্তা শোনেন। তারপর আয়েশা (রাঃ) ও হাফসা (রাঃ)-এর সামনে ফেরাউনের স্ত্রী আর মারইয়াম (আঃ)-এর উদাহরণ রাখা হলো, যেন তাঁরা আনুগত্য আঁকড়ে ধরতে আর দ্বীনে অটল থাকতে উৎসাহ পান। দ্বিতীয় মতটি কার, তা বলা নেই। সে মতে এখানে মুমিনদের কষ্টে সবরের প্রেরণা দেওয়া হচ্ছে: ফেরাউনের দেওয়া কষ্ট তিনি যেভাবে সয়েছেন, তোমরা তাঁর চেয়ে দুর্বল হয়ো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Disbelief Was Not Hers",
+          "bn": "স্বামীর কুফর তাঁর নয়"
+        },
+        "p": [
+          {
+            "en": "Qatada, in at-Tabari, makes the point with an oath. Pharaoh was the most insolent of the earth's people towards Allah and the furthest from Him; yet, by Allah, her husband's disbelief did not harm his wife when she obeyed her Lord. The lesson, he says, is that Allah is a just judge, who takes His servant to account only for his own sin. At-Tabari grounds it in what Allah has decreed for His creation: that no bearer of burdens bears the burden of another, as 6:164 says, and that every soul has what it earned.",
+            "bn": "তাবারীর কিতাবে কাতাদা কথাটা বলেন কসম খেয়ে। পৃথিবীর মানুষের মধ্যে আল্লাহর সামনে সবচেয়ে উদ্ধত ছিল ফেরাউন, তাঁর থেকে সবচেয়ে দূরেও সে। তবু আল্লাহর কসম, স্ত্রী যখন নিজের রবের কথা মেনেছেন, স্বামীর কুফর তাঁর কোনো ক্ষতি করেনি। এখান থেকে কী শিখতে হবে, তা-ও কাতাদা বলে দেন: আল্লাহ ন্যায়বিচারক, বান্দাকে তিনি ধরেন শুধু তার নিজের গুনাহের জন্য। তাবারী এর ভিত্তি দেখান সৃষ্টির জন্য আল্লাহর ঠিক করা নিয়মে: কোনো বোঝা বহনকারী অন্যের বোঝা বইবে না, যেমন ৬:১৬৪ আয়াতে আছে, আর প্রত্যেকে তা-ই পাবে যা সে কামাই করেছে।"
+          },
+          {
+            "en": "Others draw a practical line from this. The example shows, Ibn Kathir says, that mixing with disbelievers does not harm believers when they have need of them; he cites 3:28, whose limits are set out in the reflection on that verse. The Muyassar says the same of everyday dealings. Al-Baghawi turns it inward: another person's disobedience does not harm someone who is obedient. None of this praises the company she was in; a believer's standing with Allah is not settled by who else lives under the roof.",
+            "bn": "অন্যরা এখান থেকে ব্যবহারিক একটা কথা বের করেন। ইবন কাসীর বলেন, দৃষ্টান্তটি দেখায় যে প্রয়োজন হলে কাফিরদের সঙ্গে মেলামেশা মুমিনদের ক্ষতি করে না। তিনি ৩:২৮ আয়াত উদ্ধৃত করেন, যার সীমারেখা ওই আয়াতের আলোচনায় বলা আছে। মুয়াসসার একই কথা বলে রোজকার লেনদেন নিয়ে। বাগাভী কথাটা ঘুরিয়ে দেন নিজের দিকে: যে নিজে অনুগত, অন্যের নাফরমানি তার ক্ষতি করে না। এর কোনোটিই তাঁর চারপাশের সঙ্গের প্রশংসা নয়। এক ছাদের নিচে আর কে থাকে, তা দিয়ে আল্লাহর কাছে মুমিনের মর্যাদা ঠিক হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Her Name and Her Turning",
+          "bn": "তাঁর নাম, তাঁর ঈমান আনা"
+        },
+        "p": [
+          {
+            "en": "The verse does not name her. It says imra'ata Fir'awn, the wife of Pharaoh, and so introduces her through the very man she asks to be saved from. The name comes from elsewhere. Ibn Kathir, al-Qurtubi, al-Baghawi, as-Sa'di and Ma'arif al-Qur'an all call her Asiya bint Muzahim, and Ibn Kathir and as-Sa'di add, may Allah be pleased with her. Her part in the story begins earlier in the Qur'an, in 28:9, where Pharaoh's wife pleads for the life of an infant.",
+            "bn": "আয়াত তাঁর নাম বলে না। বলে ইমরাআতা ফিরআউন, ফেরাউনের স্ত্রী। যে মানুষটির হাত থেকে তিনি বাঁচতে চান, পরিচয়টা আসে তাকে দিয়েই। নাম পাওয়া যায় অন্য জায়গায়। ইবন কাসীর, কুরতুবী, বাগাভী, সা'দী ও মাআরিফুল কুরআন সবাই তাঁকে বলেন আসিয়া বিনতে মুযাহিম। ইবন কাসীর ও সা'দী সঙ্গে দোয়া করেন, আল্লাহ তাঁর উপর সন্তুষ্ট হোন। কুরআনে তাঁর কথা এসেছে এ ঘটনারও আগের এক দৃশ্যে। ২৮:৯ আয়াতে ফেরাউনের স্ত্রী এক শিশুর প্রাণভিক্ষা চান।"
+          },
+          {
+            "en": "She is also named in a hadith. Al-Bukhari (3411) and Muslim (2431) both record from Abu Musa (RA) the Prophet's ﷺ words on those who reached perfection, and among women it names two, Asiya, the wife of Pharaoh, and Maryam (AS). Its full wording is in the reflection on 66:12. As-Sa'di ties that hadith to this verse: it was because of her faith and firmness, he says, that the Prophet ﷺ said it.",
+            "bn": "একটি হাদীসেও তাঁর নাম আছে। যাঁরা পূর্ণতায় পৌঁছেছেন, তাঁদের নিয়ে নবী ﷺ-এর কথা আবূ মূসা (রাঃ) থেকে বুখারী (৩৪১১) ও মুসলিম (২৪৩১) দুজনেই লিপিবদ্ধ করেছেন। নারীদের মধ্যে সেখানে দুজনের নাম আসে: ফেরাউনের স্ত্রী আসিয়া আর মারইয়াম (আঃ)। হাদীসের পুরো কথাটা ৬৬:১২ আয়াতের আলোচনায় আছে, তাই এখানে শুধু সারটুকু। সা'দী হাদীসটিকে এ আয়াতের সঙ্গে জুড়ে দেন। তাঁর কথায়, আসিয়ার ঈমান আর দৃঢ়তার কারণেই নবী ﷺ তা বলেছেন।"
+          },
+          {
+            "en": "When did she come to believe? Al-Baghawi cites the commentators: it was when Musa (AS) overcame the magicians. Ma'arif al-Qur'an says so too. Al-Qasim ibn Abi Bazza, in at-Tabari, pictures her asking who had won; told that Musa (AS) and Harun (AS) had, she would say that she believed in their Lord. Abu al-'Aliya, in Ibn Kathir, has her believe through another woman, the wife of Pharaoh's treasurer. The verse rests on none of these.",
+            "bn": "তিনি ঈমান আনলেন কখন? বাগাভী তাফসীরকারদের কথা আনেন: মূসা (আঃ) যখন জাদুকরদের হারিয়ে দিলেন, তখন। মাআরিফুল কুরআনও তা-ই বলে। তাবারীর কিতাবে কাসিম ইবন আবী বাযযার বর্ণনায় তিনি জানতে চাইতেন, কে জিতল? বলা হতো, মূসা (আঃ) ও হারূন (আঃ)। তখন তিনি বলতেন, তাঁদের রবের উপর তিনি ঈমান আনলেন। ইবন কাসীরের আনা আবুল আলিয়ার বর্ণনায় তাঁর ঈমান আসে আরেক নারীর মাধ্যমে, ফেরাউনের কোষাধ্যক্ষের স্ত্রী। আয়াতটি এর কোনোটির উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Near You, Then a House",
+          "bn": "আগে আপনার কাছে, পরে ঘর"
+        },
+        "p": [
+          {
+            "en": "Rabbi-bni li 'indaka baytan fi l-janna: my Lord, build for me, near You, a house in Paradise. In the Arabic, 'indaka, near You, comes before baytan, a house. Ibn Kathir passes on what the scholars said of her words: she chose the neighbour before the house. He adds that something of this has come in a narration raised to the Prophet ﷺ, but he neither quotes it nor grades it.",
+            "bn": "রাব্বিবনি লী ইনদাকা বাইতান ফিল জান্নাহ: হে আমার রব, আমার জন্য আপনার কাছে জান্নাতে একটি ঘর বানিয়ে দিন। আরবিতে 'ইনদাকা', অর্থাৎ আপনার কাছে, এসেছে 'বাইতান' অর্থাৎ ঘর শব্দটির আগে। তাঁর এ কথা নিয়ে আলিমরা যা বলেছেন, ইবন কাসীর তা পৌঁছে দেন: তিনি ঘরের আগে প্রতিবেশী বেছে নিয়েছেন। ইবন কাসীর আরও জানান, এ রকম কিছু কথা নবী ﷺ পর্যন্ত পৌঁছানো এক বর্ণনাতেও এসেছে। তবে তিনি তা উদ্ধৃত করেননি, মানও বলেননি।"
+          },
+          {
+            "en": "As-Sa'di looks at what she asked for. Allah described her, he writes, with faith, with humble pleading to her Lord, and with asking Him for the greatest of requests: to enter Paradise and to be a neighbour of the generous Lord. She describes nothing about the house, and only says where it should stand. At-Tabari states plainly that she was given it: Allah answered her and built her a house in Paradise.",
+            "bn": "তিনি কী চেয়েছেন, সা'দীর নজর সেদিকে। তিনি লেখেন, আল্লাহ তাঁর ঈমানের কথা বলেছেন, রবের কাছে তাঁর কাকুতির কথা বলেছেন, আর বলেছেন সবচেয়ে বড় চাওয়াটির কথা: জান্নাতে ঢোকা আর দয়াময় রবের প্রতিবেশী হওয়া। ঘরটি কেমন হবে, তা নিয়ে তিনি কিছুই বলেননি। বলেছেন শুধু ঘরটা কোথায় হবে। তিনি যে তা পেয়েছেন, তাবারী সোজাসুজি জানিয়ে দেন: আল্লাহ তাঁর ডাকে সাড়া দিয়েছেন আর জান্নাতে তাঁর জন্য ঘর বানিয়েছেন।"
+          },
+          {
+            "en": "The order of the whole prayer is worth sitting with, though this is our own observation and not a commentator's. The reports place her in grave danger, yet rescue is not the first thing she asks for. First comes the address, my Lord; then the house near Him; and only then najjini, save me, which she says twice. What she wants most is settled before she speaks of what she fears.",
+            "bn": "পুরো দোয়ার ক্রমটা একটু থেমে দেখার মতো। এ আমাদের নিজেদের পর্যবেক্ষণ, কোনো তাফসীরকারের কথা নয়। বর্ণনাগুলোতে দেখা যায় তিনি ভীষণ বিপদে, অথচ উদ্ধারের কথা তিনি সবার আগে তোলেননি। প্রথমে ডাক, হে আমার রব। তারপর তাঁর কাছে একটি ঘর। তারও পরে নাজ্জিনী, আমাকে বাঁচান, যা তিনি দুবার বলেছেন। কীসের ভয়, সে কথা তোলার আগেই তিনি বলে নিয়েছেন সবচেয়ে বেশি কী চান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Pharaoh's Work?",
+          "bn": "ফেরাউনের আমল মানে কী"
+        },
+        "p": [
+          {
+            "en": "Wa najjini min Fir'awna wa 'amalih: and save me from Pharaoh and his work. She names the man and then, separately, what he does. At-Tabari hears two requests here: rescue me from Pharaoh's punishment, and rescue me from doing his work, which is his disbelief in Allah. On this reading pain is not all she fears; she also fears becoming like him. Al-Baghawi cites Muqatil for a similar sense, that his work means shirk, and al-Qurtubi's first explanation of it is disbelief.",
+            "bn": "ওয়া নাজ্জিনী মিন ফিরআউনা ওয়া আমালিহ: আর আমাকে ফেরাউন ও তার কাজ থেকে বাঁচান। মানুষটির কথা তিনি বললেন, তারপর আলাদা করে বললেন সে যা করে তার কথা। তাবারী এখানে দুটি চাওয়া শোনেন: ফেরাউনের শাস্তি থেকে আমাকে উদ্ধার করুন, আর তার মতো কাজ করা থেকেও আমাকে বাঁচান। সেই কাজ হলো আল্লাহর সঙ্গে তার কুফর। এভাবে পড়লে তাঁর ভয় শুধু যন্ত্রণার নয়, ভয় ফেরাউনের মতো হয়ে যাওয়ারও। বাগাভী কাছাকাছি অর্থ আনেন মুকাতিলের নামে: তার কাজ মানে শিরক। কুরতুবীর প্রথম ব্যাখ্যাও কুফর।"
+          },
+          {
+            "en": "A second reading takes the work as something done to others, and to her. Al-Qurtubi gives it as a view without a name: his work is his punishment, his wrongdoing and his gloating. The Muyassar asks for rescue from Pharaoh's power and his fitna, the trial he put people through, and from the evil that came from him. Ibn Kathir hears a disavowal in it: free me from him, for I declare before You that I have no part in his work.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় এই কাজ হলো সে অন্যদের সঙ্গে, আর তাঁর সঙ্গে, যা করত। কুরতুবী নাম না নিয়ে মতটি আনেন: তার কাজ মানে তার শাস্তি, তার জুলুম আর অন্যের কষ্টে তার উল্লাস। মুয়াসসারের ভাষায় চাওয়াটি হলো ফেরাউনের ক্ষমতা ও ফিতনা থেকে মুক্তি, অর্থাৎ মানুষকে সে যে পরীক্ষায় ফেলত তা থেকে, আর তার হাত দিয়ে আসা সব মন্দ থেকে। ইবন কাসীর এতে শোনেন সম্পর্ক ছিন্ন করার ঘোষণা: আমাকে তার হাত থেকে মুক্ত করুন, আপনার সামনে জানিয়ে দিচ্ছি, তার কাজের সঙ্গে আমার কোনো সম্পর্ক নেই।"
+          },
+          {
+            "en": "A third gloss is attributed to Ibn 'Abbas (RA), through Abu Salih in al-Baghawi and without a chain in al-Qurtubi: that the work meant here is marital intimacy with him. Neither commentator grades the report, and at-Tabari does not bring it on this verse. If this reading is taken, her plea reached into the most private part of her life. Neither commentator chooses between the readings.",
+            "bn": "তৃতীয় একটি অর্থ বলা হয় ইবন আব্বাস (রাঃ)-এর নামে। বাগাভীর কিতাবে তা এসেছে আবূ সালিহের সূত্রে, কুরতুবীর কিতাবে কোনো সনদ ছাড়া। সে মতে এখানে কাজ মানে তার সঙ্গে দাম্পত্য মিলন। দুই তাফসীরকারের কেউই বর্ণনাটির মান বলেননি, আর তাবারী এ আয়াতে তা আনেননি। এ অর্থ নিলে বোঝা যায়, তাঁর ফরিয়াদ পৌঁছেছিল জীবনের সবচেয়ে একান্ত জায়গাটিতেও। ব্যাখ্যাগুলোর মধ্যে দুজনের কেউই একটিকে বেছে নেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wrong Named, No Nation Named",
+          "bn": "জুলুমের নাম আছে, জাতির নয়"
+        },
+        "p": [
+          {
+            "en": "Wa najjini mina l-qawmi z-zalimin: and save me from the wrongdoing people. The verb comes a second time, and the circle widens from one man to those around him. At-Tabari explains: rescue me from doing what the people who disbelieve in You do, and from their punishment. Al-Baghawi says simply, the disbelievers. For the Muyassar they are those who followed Pharaoh in wrong and misguidance, and as-Sa'di extends it to the trial of every wrongdoer. Al-Qurtubi relays two early voices who identify them with the people of the Egypt of that time.",
+            "bn": "ওয়া নাজ্জিনী মিনাল কাওমিয যালিমীন: আর আমাকে জালিম কওমের হাত থেকে বাঁচান। ক্রিয়াটি দ্বিতীয়বার এল। এবার কথাটা একজন মানুষ ছাড়িয়ে তার চারপাশের লোকদের পর্যন্ত গেল। তাবারীর ব্যাখ্যা: যারা আপনাকে অস্বীকার করে, তাদের মতো কাজ করা থেকে আর তাদের শাস্তি থেকে আমাকে উদ্ধার করুন। বাগাভী এক শব্দে বলেন, কাফিররা। মুয়াসসারের মতে তারা ফেরাউনের সেই অনুসারী, যারা জুলুম আর গোমরাহিতে তার পিছু নিয়েছিল। সা'দী কথাটা ছড়িয়ে দেন প্রত্যেক জালিমের ফিতনা পর্যন্ত। কুরতুবী আগের যুগের দুজনের মত আনেন, যাঁদের মতে এরা সেই সময়ের মিসরের লোক।"
+          },
+          {
+            "en": "The same request is on another tongue in the Qur'an. In 28:21 Musa (AS), leaving the city in fear, says rabbi najjini mina l-qawmi z-zalimin, my Lord, save me from the wrongdoing people. The child whose life Pharaoh's wife pleaded for and the woman who pleaded for him are given the same plea, in the same words. The commentaries read here do not draw this link.",
+            "bn": "কুরআনে একই চাওয়া আরেকজনের মুখেও আছে। ২৮:২১ আয়াতে মূসা (আঃ) ভয়ে ভয়ে শহর ছাড়ার সময় বলেন, রাব্বি নাজ্জিনী মিনাল কাওমিয যালিমীন, হে আমার রব, জালিম কওমের হাত থেকে আমাকে বাঁচান। ফেরাউনের স্ত্রী যে শিশুর প্রাণ বাঁচাতে কথা বলেছিলেন, সেই শিশু আর তিনি, দুজনের মুখে একই ফরিয়াদ, একই শব্দে। এখানে পড়া তাফসীরগুলো এই মিলের কথা তোলে না।"
+          },
+          {
+            "en": "One thing should be said plainly. The verse describes one ruler, those who joined him in wrong, and a woman who asked to be kept from them. It licenses nothing against any living person or community: nothing against Egypt or its people, nothing against families whose members differ in faith, and no right to call anybody's husband or leader a Pharaoh. She named their wrong and no nation. A reader who borrows her prayer is asking for protection from wrong, including the wrong that may be growing in the one who prays.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। আয়াতটি বলছে এক শাসকের কথা, জুলুমে তার সঙ্গীদের কথা, আর এক নারীর কথা যিনি তাদের হাত থেকে বাঁচতে চেয়েছেন। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। মিসর বা তার মানুষের বিরুদ্ধে নয়, যে পরিবারে একেকজনের বিশ্বাস একেক রকম তার বিরুদ্ধেও নয়। কারও স্বামী বা নেতাকে ফেরাউন ডাকার অধিকারও দেয় না। লোকগুলোর পরিচয় তিনি দিয়েছেন তাদের জুলুম দিয়ে, কোনো জাতির নাম নেননি। তাঁর দোয়া যে নিজের মুখে নেয়, সে জুলুম থেকে আশ্রয় চায়, নিজের ভেতরে বেড়ে ওঠা জুলুম থেকেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Accounts of Her Rescue",
+          "bn": "তাঁর মুক্তির তিন বিবরণ"
+        },
+        "p": [
+          {
+            "en": "How was she saved? The verse gives her prayer and stops there. The commentaries add reports of what she suffered. Salman (RA), in at-Tabari, says that she was tormented in the sun, that angels shaded her when she was left alone, and that she could see her house in Paradise. Others speak of stakes and of a great rock. These are the words of a Companion and of later figures; they are not raised to the Prophet ﷺ, and the commentaries read here do not grade them. The reflection on 89:9 weighs the reports about the stakes.",
+            "bn": "তিনি মুক্তি পেলেন কীভাবে? আয়াত তাঁর দোয়াটুকু শুনিয়ে থেমে যায়। তাফসীরগুলো যোগ করে তাঁর কষ্টের নানা বর্ণনা। তাবারীর কিতাবে সালমান (রাঃ) বলেন, তাঁকে রোদে ফেলে শাস্তি দেওয়া হতো, একা হলে ফেরেশতারা তাঁকে ছায়া দিতেন, আর জান্নাতে নিজের ঘরটি তিনি দেখতে পেতেন। অন্যরা বলেন খুঁটির কথা, বিরাট এক পাথরের কথা। এসব একজন সাহাবী ও পরের যুগের লোকদের কথা। নবী ﷺ পর্যন্ত এগুলো পৌঁছায় না, আর এখানে পড়া তাফসীরগুলো এসবের মান বলে না। খুঁটির বর্ণনাগুলো ৮৯:৯ আয়াতের আলোচনায় যাচাই করা হয়েছে।"
+          },
+          {
+            "en": "On her end the accounts part. In the report of al-Qasim ibn Abi Bazza, which at-Tabari and Ibn Kathir carry, she looked up, saw her house, and held to her word; her soul was taken, and the rock fell on a body with no spirit in it. Al-Hasan and Ibn Kaysan, in al-Baghawi and al-Qurtubi, say something else: Allah raised her to Paradise, where she eats and drinks. Neither commentator settles which account is right.",
+            "bn": "তাঁর শেষটা নিয়ে বিবরণ দুই রকম। তাবারী ও ইবন কাসীরের আনা কাসিম ইবন আবী বাযযার বর্ণনায় তিনি উপরে তাকালেন, নিজের ঘরটি দেখলেন, নিজের কথায় অটল রইলেন। তাঁর রূহ তুলে নেওয়া হলো, পাথরটা পড়ল প্রাণহীন এক দেহের উপর। বাগাভী ও কুরতুবীর কিতাবে হাসান ও ইবন কাইসান বলেন অন্য কথা: আল্লাহ তাঁকে জান্নাতে তুলে নিয়েছেন, সেখানে তিনি খান, পান করেন। কোন বিবরণ ঠিক, দুজনের কেউই তার ফয়সালা করেননি।"
+          },
+          {
+            "en": "As-Sa'di looks for the answer elsewhere. He tells no story of stakes or stone. Allah answered her, he says, and so she lived in complete faith, full firmness and safety from trials. On this account the answer came within her life, before any question about its end. Pharaoh's work never became her work. The verse itself shows a woman in Pharaoh's household still calling on her Lord.",
+            "bn": "সা'দী উত্তর খোঁজেন অন্য জায়গায়। খুঁটি বা পাথরের কোনো কাহিনি তিনি বলেন না। তাঁর কথায়, আল্লাহ তাঁর ডাকে সাড়া দিয়েছেন, তাই তিনি বেঁচেছেন পূর্ণ ঈমান নিয়ে, পুরোপুরি অটল থেকে, ফিতনা থেকে নিরাপদে। এ বিবরণে সাড়া এসেছে তাঁর জীবনের ভেতরেই, শেষটা কেমন ছিল সে প্রশ্নের আগে। ফেরাউনের কাজ কখনো তাঁর কাজ হয়ে ওঠেনি। আয়াতেই দেখা যায়, ফেরাউনের ঘরের এক নারী তখনো নিজের রবকে ডাকছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asking for Safety Is Worship",
+          "bn": "নিরাপত্তা চাওয়াও ইবাদত"
+        },
+        "p": [
+          {
+            "en": "Because she is praised for patience, a careful word is needed. Nothing in this verse, or in the commentaries read for it, tells a person who is being harmed at home to stay and bear it. What the Qur'an preserves is a wife asking Allah to save her from her husband and from what he does. Seeking safety is part of her prayer, not a failure of her faith. This is no ruling on anyone's marriage; such questions belong with scholars who know the case, and present danger belongs with people who can help at once.",
+            "bn": "সবরের জন্য তাঁর প্রশংসা করা হয়, তাই এখানে একটু সাবধানে কথা বলা দরকার। নিজের ঘরেই যে মানুষ নির্যাতিত হচ্ছে, তাকে সেখানে পড়ে থেকে সয়ে যেতে বলে না এ আয়াত, বলে না এখানে পড়া কোনো তাফসীরও। কুরআন যা ধরে রেখেছে তা হলো এক স্ত্রীর দোয়া, যিনি স্বামী আর স্বামীর কাজের হাত থেকে আল্লাহর কাছে মুক্তি চাইছেন। নিরাপত্তা চাওয়া তাঁর দোয়ারই অংশ, ঈমানের ঘাটতি নয়। কারও বিয়ে নিয়ে এখানে কোনো ফতোয়া দেওয়া হচ্ছে না। সে প্রশ্ন নিয়ে যেতে হবে এমন আলিমের কাছে, যিনি ঘটনাটা জানেন। আর বিপদ সামনে থাকলে যেতে হবে তাদের কাছে, যারা তখনই সাহায্য করতে পারে।"
+          },
+          {
+            "en": "A general narration, which no commentary read here attaches to this verse, uses her words: build, a house, in Paradise. Muslim (728) records that Umm Habiba (RA), the wife of the Prophet ﷺ, reported him as saying: \"If any Muslim servant (of Allah) prays for the sake of Allah twelve rak'ahs (of Sunan) every day, over and above the obligatory ones, Allah will build for him a house in Paradise, or a house will be built for him in Paradise; and I have not abandoned observing them after (hearing it from the Messenger of Allah).\" The last clause is her own.",
+            "bn": "একটি সাধারণ হাদীসে তাঁর শব্দগুলোই আছে: বানানো, ঘর, জান্নাতে। এখানে পড়া কোনো তাফসীর হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি। মুসলিম (৭২৮) নবী ﷺ-এর স্ত্রী উম্মে হাবীবা (রাঃ) থেকে লিপিবদ্ধ করেছেন, নবী ﷺ বলেছেন: \"কোনো মুসলিম বান্দা যদি আল্লাহর জন্য প্রতিদিন ফরযের বাইরে ১২ রাকাত নফল নামায পড়ে, তবে আল্লাহ তার জন্য জান্নাতে একটি ঘর বানাবেন, অথবা জান্নাতে তার জন্য একটি ঘর বানানো হবে। এরপর থেকে আমি এই নামায আর ছাড়িনি।\" (আমাদের অনুবাদ) শেষ বাক্যটি উম্মে হাবীবা (রাঃ)-এর নিজের কথা।"
+          },
+          {
+            "en": "Pharaoh's wife is given one sentence in this surah, and it is a request. What would mine be? Have I told Him plainly which person, which habit and which company I need to be kept from, as she did? And have I asked to be kept from doing wrong as earnestly as from suffering it? The next verse, 66:12, sets Maryam (AS) beside her, and the surah closes with the two of them.",
+            "bn": "এই সূরায় ফেরাউনের স্ত্রীর মুখে একটিই বাক্য, আর সেটি একটি চাওয়া। আমার বাক্যটি কী হতো? কোন মানুষ, কোন অভ্যাস, কোন সঙ্গ থেকে আমার বাঁচা দরকার, তাঁর মতো স্পষ্ট করে কি আল্লাহকে বলেছি? অন্যায় সহ্য করা থেকে যতটা বাঁচতে চাই, অন্যায় করা থেকেও কি ততটাই বাঁচতে চেয়েছি? পরের আয়াত ৬৬:১২ তাঁর পাশে রাখে মারইয়াম (আঃ)-কে। এই দুজনকে দিয়েই সূরাটি শেষ হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "66:12": {
     "sections": [
       {
