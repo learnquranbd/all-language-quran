@@ -1671,6 +1671,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "If You Could Have Seen",
+          "bn": "যদি দেখতে পেতেন"
+        },
+        "p": [
+          {
+            "en": "Wa-tara sh-shamsa: and you would see the sun. In 18:16 the youths were told to take shelter in the cave and expect their Lord's mercy there. This verse does not describe them walking in or lying down. It shows the cave with the sun passing it, morning and evening. Al-Muyassar supplies the step between: when they had done that, Allah cast sleep over them and guarded them. The sleep itself was told earlier, at 18:11. Here the subject is what was kept away from them while it lasted.",
+            "bn": "ওয়া তারাশ শামসা: আর তুমি দেখতে সূর্যকে। ১৮:১৬ আয়াতে যুবকদের বলা হয়েছিল গুহায় আশ্রয় নিতে, আর সেখানে রবের রহমতের আশা রাখতে। তারা কীভাবে ঢুকল, কীভাবে শুয়ে পড়ল, এ আয়াত তা বলে না। দেখায় শুধু গুহাটা, আর সকাল-সন্ধ্যা তার পাশ দিয়ে সূর্যের চলে যাওয়া। মাঝের ধাপটা জুড়ে দেয় মুয়াসসার: তারা তা করলে আল্লাহ তাদের উপর ঘুম ঢেলে দিলেন আর তাদের হেফাজত করলেন। ঘুমের কথাটা আগেই এসেছে, ১৮:১১ আয়াতে। এখানকার বিষয় হলো, সেই ঘুমের সময় তাদের কাছ থেকে কী দূরে রাখা হয়েছিল।"
+          },
+          {
+            "en": "Who is being told to look? At-Tabari takes the word as addressed to the Prophet ﷺ: you would see, O Muhammad. Al-Qurtubi reads it as any person addressed, and al-Muyassar as whoever might have watched them. Al-Qurtubi adds a caution. The sense is that if you had seen them, this is how you would have seen them, not that the one addressed really did see them. So the reader is shown, in Allah's words, what the sleepers themselves could not see.",
+            "bn": "কাকে দেখতে বলা হচ্ছে? তাবারীর মতে সম্বোধন নবী ﷺ-কে: হে মুহাম্মাদ, আপনি দেখতেন। কুরতুবী ধরেন, যাকেই বলা হোক সে-ই এখানে উদ্দেশ্য। মুয়াসসারের মতে, যে-কেউ তাদের দেখত, কথাটা তাকে। কুরতুবী একটা সতর্কতাও জুড়ে দেন। অর্থটা হলো, তাদের দেখলে তুমি এমনই দেখতে। যাকে বলা হচ্ছে সে সত্যিই তাদের দেখেছিল, তা নয়। ঘুমন্তরা নিজেরা যা দেখতে পায়নি, আল্লাহর কথায় পাঠক তা-ই দেখছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sun That Leans",
+          "bn": "হেলে যাওয়া সূর্য"
+        },
+        "p": [
+          {
+            "en": "Idha tala'at tazawaru 'an kahfihim: when it rose, it leaned away from their cave. At-Tabari explains tazawaru as turning aside and inclining, from zawar, which is crookedness and leaning. A land with a bend in it has zawar, he says, and a man who turns away from another shows izwirar. Al-Qurtubi adds that the azwar is a person whose eye looks off to the side. Ibn 'Abbas, Sa'id ibn Jubayr and Qatadah, in at-Tabari's reports, all give the plain word: it inclines.",
+            "bn": "ইযা তালা'আত তাযাওয়ারু 'আন কাহফিহিম: যখন উঠত, তাদের গুহা থেকে হেলে যেত। তাবারী বলেন, তাযাওয়ারু মানে সরে যাওয়া, ঝুঁকে পড়া। শব্দটি এসেছে যাওয়ার থেকে, যার অর্থ বাঁকা হওয়া, হেলে থাকা। জমিতে বাঁক থাকলে বলা হয় তাতে যাওয়ার আছে, আর কেউ কারও দিক থেকে মুখ ফেরালে সেটা ইযওয়িরার। কুরতুবী যোগ করেন, যার চোখ একপাশে তাকিয়ে থাকে তাকে বলে আযওয়ার। তাবারীর বর্ণনায় ইবন আব্বাস, সাঈদ ইবন জুবাইর ও কাতাদাহ সবাই সোজা শব্দটাই দেন: হেলে যায়।"
+          },
+          {
+            "en": "The word is recited in three ways. In al-Qurtubi's account, the readers of Makkah and Madinah and Abu 'Amr say tazzawaru, with the z doubled; 'Asim, Hamza and al-Kisa'i say tazawaru, with it light; and Ibn 'Amir says tazwarru. He and al-Baghawi both close the matter in the same few words, that all of them mean the same. The family of the word reaches beyond this cave: how al-Qurtubi links it with zur, false speech that leans from the truth, is told at 22:30.",
+            "bn": "শব্দটির তিনটি পাঠ আছে। কুরতুবীর বর্ণনায় মক্কা ও মদীনার কারীরা আর আবু আমর পড়েন তায্যাওয়ারু, য-এর দ্বিত্ব দিয়ে। আসিম, হামযা ও কিসাঈ পড়েন তাযাওয়ারু, হালকা য দিয়ে। ইবন আমির পড়েন তাযওয়াররু। কুরতুবী ও বাগাভী দুজনেই অল্প কথায় প্রসঙ্গটা শেষ করেন: সবগুলোর অর্থ একই। শব্দটির আত্মীয়তা এ গুহার বাইরেও ছড়িয়ে আছে। যূর, অর্থাৎ সত্য থেকে হেলে পড়া মিথ্যা কথা, তার সঙ্গে কুরতুবী একে কীভাবে মেলান, তা আছে ২২:৩০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cut Past, or Left Behind",
+          "bn": "কেটে যাওয়া, না ছেড়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "For the evening the verb changes: wa-idha gharabat taqriduhum, and when it set, it passed them by. The root sense of qard, say at-Tabari and al-Baghawi, is cutting. At-Tabari points to the cutting of cloth, to scissors, miqrad, and to a mouse gnawing a garment. Yet the early authorities he reports gloss the verb as leaving: Ibn 'Abbas, Mujahid, Sa'id ibn Jubayr and Qatadah all say that it leaves them. An-Nahhas, in al-Qurtubi, calls that use well known in the language.",
+            "bn": "সন্ধ্যার বেলায় ক্রিয়া বদলে যায়: ওয়া ইযা গারাবাত তাকরিদুহুম, আর যখন ডুবত, তাদের পাশ কাটিয়ে যেত। তাবারী ও বাগাভী বলেন, কার্দ শব্দের মূল অর্থ কাটা। তাবারী উদাহরণ দেন কাপড় কাটার, কাঁচির, যার আরবি নাম মিকরাদ, আর ইঁদুরের কাপড় কুটকুট করে কাটার। অথচ যে পূর্বসূরিদের কথা তিনি আনেন, তাঁরা ক্রিয়াটির অর্থ করেন ছেড়ে যাওয়া। ইবন আব্বাস, মুজাহিদ, সাঈদ ইবন জুবাইর ও কাতাদাহ সবাই বলেন, সূর্য তাদের ছেড়ে যায়। কুরতুবীর উদ্ধৃতিতে নাহহাস বলেন, ভাষায় এ ব্যবহার সুপরিচিত।"
+          },
+          {
+            "en": "How does cutting become leaving? At-Tabari gives the link through travel: the Arabs say qaradtu of a place they have cut across and gone beyond, and he says some scholars of Arabic from Basra explained it so. The Kufans, he reports, took it differently, as being level with a thing and running alongside it, to its right or left, before or behind. On the first picture the sun crosses and is gone. On the second it keeps pace at their side. On neither does at-Tabari say it strikes them.",
+            "bn": "কাটা থেকে ছেড়ে যাওয়া অর্থটা এল কীভাবে? তাবারী যোগসূত্রটা দেখান পথ চলার ভাষায়। কোনো জায়গা কেটে পার হয়ে সামনে চলে গেলে বলা হয় কারাদতু। তিনি জানান, বসরার কয়েকজন আরবি ভাষাবিদও এভাবেই বুঝিয়েছেন। কুফার ভাষাবিদদের মত তিনি আলাদা করে বলেন। তাঁদের কাছে এর অর্থ কোনো কিছুর বরাবর থাকা, তার ডানে বা বাঁয়ে, সামনে বা পেছনে পাশাপাশি চলা। প্রথম ছবিতে সূর্য পেরিয়ে চলে যায়। দ্বিতীয় ছবিতে সে পাশে পাশে চলে। কোনোটিতেই তাবারী বলেন না যে সূর্য তাদের গায়ে লাগে।"
+          },
+          {
+            "en": "Al-Qurtubi also records another view, introduced with it was said: a little of the sun did reach them, the verb being taken from qurada, the clippings of gold and silver. Those who held it said that its touch in the evening did their bodies good. The same root gives the Qur'an its word for a loan, in the goodly loan lent to Allah at 2:245. Setting the two verses side by side is this article's own step, not the commentators'.",
+            "bn": "'বলা হয়েছে' দিয়ে কুরতুবী আরেকটি মতও তুলে রাখেন: অল্প একটু রোদ তাদের গায়ে লাগত। এ মতে ক্রিয়াটি এসেছে কুরাদা থেকে, মানে সোনা-রুপার কাটা কুচি। যাঁরা এ কথা বলেন, তাঁদের মতে সন্ধ্যার ওই ছোঁয়াটুকু তাদের শরীরের উপকার করত। একই ধাতু থেকে কুরআনে এসেছে ঋণের শব্দটিও, ২:২৪৫ আয়াতে আল্লাহকে দেওয়া উত্তম ঋণের কথায়। আয়াত দুটিকে পাশাপাশি রাখছে এ লেখা, তাফসীরকারেরা নন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Right, Whose Left",
+          "bn": "কার ডান, কার বাম"
+        },
+        "p": [
+          {
+            "en": "Dhata l-yamin, dhata sh-shimal: to the right, to the left. Right and left of what? Al-Qurtubi says the right of the cave and the left of the cave, so that the sun did not strike them at the start of the day or at its end. At-Tabari says that as it rose it turned aside and came upon the cave from the right, so as not to fall on the youths, and as it set it left them on their left side. Had it risen facing them, he says, it would have burned them and their clothes, or changed their colour.",
+            "bn": "যাতাল ইয়ামীন, যাতাশ শিমাল: ডান দিকে, বাম দিকে। কিসের ডান, কিসের বাম? কুরতুবী বলেন, গুহার ডান আর গুহার বাম। ফলে দিনের শুরুতেও রোদ তাদের গায়ে লাগত না, শেষেও না। তাবারী বলেন, ওঠার সময় সূর্য সরে গিয়ে গুহার উপর আসত ডান দিক থেকে, যাতে যুবকদের গায়ে না পড়ে। আর ডোবার সময় তাদের ছেড়ে যেত তাদের বাম পাশে রেখে। তিনি বলেন, সূর্য যদি তাদের মুখোমুখি উঠত, তবে তাদের আর তাদের কাপড় পুড়িয়ে দিত, কিংবা গায়ের রং বদলে দিত।"
+          },
+          {
+            "en": "Ibn Kathir works from the same words to the door of the cave, which he holds faced north. He tests the other sides in turn. With a door to the east, no sun would have entered at its setting; towards the qibla, none at rising or setting; to the west, none at its rising, only after midday. This, he says, is clear to whoever thinks it over and knows the courses of the sun, the moon and the stars. Where the cave is, he adds, Allah did not tell us; 18:11 says why that is enough.",
+            "bn": "এই শব্দগুলো ধরেই ইবন কাসীর পৌঁছান গুহার দরজায়। তাঁর মতে দরজাটি ছিল উত্তরমুখী। অন্য দিকগুলো তিনি একে একে যাচাই করেন। দরজা পূর্বে হলে ডোবার সময় রোদ একটুও ঢুকত না। কিবলার দিকে হলে ওঠার সময়ও না, ডোবার সময়ও না। পশ্চিমে হলে ওঠার সময় ঢুকত না, ঢুকত কেবল দুপুরের পর। তিনি বলেন, যে ভেবে দেখে আর সূর্য, চাঁদ ও তারার চলার পথ জানে, তার কাছে এটা পরিষ্কার। গুহাটা কোথায়, তিনি যোগ করেন, আল্লাহ তা আমাদের জানাননি। না জানলেও কেন চলে, তা আছে ১৮:১১ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Doorway or the Decree",
+          "bn": "গুহার মুখ, না আল্লাহর হুকুম"
+        },
+        "p": [
+          {
+            "en": "What kept the sun off them? One explanation looks to the cave itself. Al-Baghawi gives it from Ibn Qutayba: the cave faced Banat Na'sh, a group of stars, so that the sun did not fall into it at rising, at setting or in between. Allah had chosen for them a resting place out of the sun's reach. Ibn Kathir's reasoning about a north-facing door runs the same way, and as-Sa'di says Allah made easy for them a cave from which the sun leaned away at both ends of the day.",
+            "bn": "রোদ তাদের গায়ে লাগল না কেন? একটি ব্যাখ্যা তাকায় গুহাটার দিকেই। বাগাভী তা আনেন ইবন কুতাইবা থেকে: গুহাটি ছিল বানাতু না'শ নামের তারাগুচ্ছের দিকে মুখ করা। তাই ওঠার সময়, ডোবার সময় বা মাঝের সময়, কখনোই রোদ ভেতরে পড়ত না। আল্লাহ তাদের জন্য বেছে দিয়েছিলেন রোদের নাগালের বাইরের এক শোয়ার জায়গা। উত্তরমুখী দরজা নিয়ে ইবন কাসীরের যুক্তিও একই পথে চলে। আর সা'দী বলেন, আল্লাহ তাদের জন্য এমন এক গুহা সহজ করে দিয়েছিলেন, যেখান থেকে সূর্য দিনের দুই প্রান্তেই হেলে যেত।"
+          },
+          {
+            "en": "The other explanation looks past the cave. Az-Zajjaj, in al-Qurtubi, held that what the sun did was a sign from Allah, without the door having faced any direction that would bring it about. Al-Baghawi reports some who called the first view a mistake: Allah turned the sun away by His power and came between it and them. Their proof is the verse's own next words, that is from the signs of Allah. When al-Qurtubi reaches those words, he says that they strengthen the view of az-Zajjaj.",
+            "bn": "অন্য ব্যাখ্যাটি গুহা ছাড়িয়ে আরও দূরে তাকায়। কুরতুবীর উদ্ধৃতিতে যাজ্জাজের মত হলো, সূর্যের এ আচরণ ছিল আল্লাহর এক নিদর্শন। গুহার দরজা এমন কোনো দিকে ছিল না, যার কারণে এটা আপনাআপনি ঘটত। বাগাভী এমন কয়েকজনের কথা জানান, যাঁরা প্রথম মতটিকে ভুল বলেছেন। তাঁদের কথা, আল্লাহ নিজের কুদরতে সূর্যকে সরিয়ে দিয়েছেন, তাকে তাদের পর্যন্ত পৌঁছাতে দেননি। তাঁদের দলিল আয়াতেরই পরের কথা: এ আল্লাহর নিদর্শনগুলোর একটি। কুরতুবীও ওই কথায় পৌঁছে বলেন, এটি যাজ্জাজের মতকে জোরালো করে।"
+          },
+          {
+            "en": "Yet al-Qurtubi also leaves room for a shading cloud or some other cause, and says the aim is to show how they were kept from harm. Ma'arif al-Qur'an lists the same possibilities, the position of the cave, a cloud, or rays moved away in an extraordinary manner, and concludes: \"There is no need to insist upon fixing any of these as the absolute reality.\" This article leaves both explanations standing. Both name the same Protector; they differ over the means He used.",
+            "bn": "তবে কুরতুবী মেঘের ছায়া বা অন্য কোনো কারণের সম্ভাবনাও খোলা রাখেন। তিনি বলেন, আসল উদ্দেশ্য এটা দেখানো যে তাদের ক্ষতি থেকে বাঁচিয়ে রাখা হয়েছিল। মাআরিফুল কুরআনও একই সম্ভাবনাগুলো গোনে: গুহার অবস্থান, মেঘ, কিংবা অস্বাভাবিকভাবে রোদ সরিয়ে দেওয়া। তারপর সিদ্ধান্ত টানে: এগুলোর কোনোটিকেই চূড়ান্ত সত্য বলে নির্দিষ্ট করার জন্য জোর করার দরকার নেই। এ লেখাও দুটি ব্যাখ্যাকেই জায়গা দিচ্ছে। দুটোতেই রক্ষাকারী একজনই। মতভেদ শুধু তিনি কোন উপায়ে রক্ষা করেছেন, তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room for the Breeze",
+          "bn": "হাওয়া চলার মতো জায়গা"
+        },
+        "p": [
+          {
+            "en": "Wa-hum fi fajwatin minhu: while they were in an open space of it. At-Tabari, al-Qurtubi and al-Baghawi explain fajwa as a wide place, and Qatadah calls it an open expanse of the cave. Sa'id ibn Jubayr says the inner place, and Mujahid the place that goes further in. Width and depth are both heard in the word. In the whole Qur'an it is used only here. The youths were not wedged into a crack.",
+            "bn": "ওয়া হুম ফী ফাজওয়াতিম মিনহু: আর তারা ছিল গুহার এক খোলা জায়গায়। তাবারী, কুরতুবী ও বাগাভী ফাজওয়ার অর্থ করেন প্রশস্ত জায়গা। কাতাদাহ বলেন, গুহার ভেতরের ফাঁকা চত্বর। সাঈদ ইবন জুবাইর বলেন, ভেতরের জায়গা। মুজাহিদ বলেন, যে জায়গা আরও ভেতরে চলে গেছে। শব্দটিতে তাই চওড়া আর গভীর, দুটো ভাবই শোনা যায়। গোটা কুরআনে শব্দটি এসেছে শুধু এখানেই। যুবকেরা কোনো সরু ফাটলে আটকে ছিল না।"
+          },
+          {
+            "en": "As-Sa'di says what the space was for: that air and breeze should reach them, and that the foulness and discomfort of a cramped place should be lifted, above all in so long a stay. Al-Baghawi passes on the same thought. About light they differ. In Ibn Qutayba's words the sun did not come in to them at all. Ibn Kathir has both sun and wind enter, so that their bodies would last, but without the sun touching them, and he credits that reason to Ibn 'Abbas: it would have burned them.",
+            "bn": "জায়গাটা কেন খোলা ছিল, সা'দী তা বলেন: যাতে তাদের কাছে হাওয়া-বাতাস পৌঁছায়, আর সরু জায়গার গুমোট ভাব ও কষ্ট দূর হয়, বিশেষ করে এত লম্বা সময়ের জন্য। বাগাভীও একই কথা আনেন। আলো নিয়ে তাঁদের কথা আলাদা। ইবন কুতাইবার ভাষায়, রোদ তাদের কাছে একেবারেই ঢুকত না। ইবন কাসীরের মতে রোদ আর বাতাস দুটোই ঢুকত, যাতে তাদের শরীর টিকে থাকে, তবে রোদ তাদের ছুঁত না। কারণটা তিনি ইবন আব্বাসের নামে বলেন: ছুঁলে তা তাদের পুড়িয়ে দিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Counted Among His Signs",
+          "bn": "তাঁর নিদর্শনের একটি"
+        },
+        "p": [
+          {
+            "en": "Dhalika min ayati llah: that is from the signs of Allah. At-Tabari gathers everything before it into the word that: the sun leaning from their beds as it rose and leaving them as it set, while they lay in a wide place, so that it did not burn them and their clothes did not rot on them through the long sleep. All of this, he says, is among Allah's proofs to His creation, by which people of understanding are led to the greatness of His power, and to knowing that nothing He wills is beyond Him.",
+            "bn": "যালিকা মিন আয়াতিল্লাহ: এ আল্লাহর নিদর্শনগুলোর একটি। 'এ' শব্দটির মধ্যে তাবারী আগের সবকিছু জড়ো করেন। ওঠার সময় সূর্য তাদের শোয়ার জায়গা থেকে হেলে যেত, ডোবার সময় তাদের ছেড়ে যেত, আর তারা ছিল প্রশস্ত জায়গায়। ফলে রোদ তাদের পোড়ায়নি, লম্বা ঘুমে তাদের কাপড়ও গায়ে পচে যায়নি। তিনি বলেন, এ সবই সৃষ্টির সামনে আল্লাহর প্রমাণ। বুদ্ধিমান মানুষ এ থেকে তাঁর কুদরতের বিশালতা বুঝতে পারে, আর বোঝে যে তিনি কিছু চাইলে তা তাঁর সাধ্যের বাইরে থাকে না।"
+          },
+          {
+            "en": "Others hear tenderness in it. Al-Qurtubi's comment is two words long, lutfun bihim, a kindness to them. As-Sa'di finds in the sign Allah's power and His mercy to them, the answer to their prayer, and their being guided even in matters like these. Ibn Kathir places the sign in Allah's directing them to this cave, where He kept them alive. Seen that way, guidance has already entered the verse before the word is spoken. They had asked for right guidance in their affair at 18:10, and it reached as far as where they lay.",
+            "bn": "অন্যরা এতে শোনেন মমতার সুর। কুরতুবীর মন্তব্য মাত্র দুই শব্দের, লুতফুম বিহিম: তাদের প্রতি কোমল দয়া। সা'দী এ নিদর্শনে দেখেন আল্লাহর কুদরত, তাদের প্রতি তাঁর রহমত, তাদের দোয়ার জবাব, আর এমন ছোটখাটো ব্যাপারেও তাদের পথ দেখানো। ইবন কাসীরের কাছে নিদর্শনটি হলো, আল্লাহ তাদের এই গুহার পথ দেখিয়েছেন আর সেখানে তাদের বাঁচিয়ে রেখেছেন। এভাবে দেখলে, হিদায়াত শব্দটা উচ্চারিত হওয়ার আগেই আয়াতে হিদায়াত ঢুকে পড়েছে। ১৮:১০ আয়াতে তারা নিজেদের ব্যাপারে সঠিক পথ চেয়েছিল। সেই পথ দেখানো পৌঁছে গেছে তাদের শোয়ার জায়গা পর্যন্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guided Only by Him",
+          "bn": "পথ দেখান কেবল তিনিই"
+        },
+        "p": [
+          {
+            "en": "Man yahdi llahu fa-huwa l-muhtad: whoever Allah guides, he is the rightly guided. At-Tabari explains: whoever Allah grants success in being led by His signs to the truth has found its way. Ibn Kathir turns it back to the youths, whom Allah guided from among their people. As-Sa'di draws the rule that there is no way to guidance except from Allah. The sentence has close kin at 7:178 and 17:97, and how guidance as a gift stands beside straying as a recompense is told at 17:97.",
+            "bn": "মাই ইয়াহদিল্লাহু ফাহুওয়াল মুহতাদ: আল্লাহ যাকে পথ দেখান, সে-ই সঠিক পথ পায়। তাবারী বোঝান: আল্লাহ যাকে তাঁর নিদর্শন ধরে সত্যে পৌঁছানোর তাওফীক দেন, সে সত্যের পথ পেয়ে গেছে। ইবন কাসীর কথাটা ফিরিয়ে আনেন যুবকদের দিকে, যাদের আল্লাহ তাদের জাতির মধ্য থেকে পথ দেখিয়েছিলেন। সা'দী এ থেকে নিয়ম টানেন: আল্লাহর কাছ থেকে ছাড়া হিদায়াত পাওয়ার কোনো পথ নেই। এর খুব কাছাকাছি বাক্য আছে ৭:১৭৮ ও ১৭:৯৭ আয়াতে। হিদায়াত দান, আর পথহারা হওয়া প্রতিফল, এ দুটি কথা কীভাবে পাশাপাশি থাকে, তা আছে ১৭:৯৭ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Wa-man yudlil fa-lan tajida lahu waliyyan murshida: and whoever He sends astray, you will never find for him a protector who guides. Al-Baghawi glosses wali as a helper; as-Sa'di, as someone to take charge of him and direct him to what is good for him. At-Tabari hears comfort for the Prophet ﷺ in it: do not grieve over those of your people who turn away and deny you, for guidance is in Allah's hand. Murshid, one who guides aright, shares its root with the rashad the youths prayed for at 18:10.",
+            "bn": "ওয়া মাই ইউদলিল ফালান তাজিদা লাহূ ওয়ালিয়্যাম মুরশিদা: আর যাকে তিনি পথহারা করেন, তার জন্য তুমি কখনোই পথ দেখানোর মতো কোনো অভিভাবক পাবে না। বাগাভীর কাছে ওয়ালী মানে সাহায্যকারী। সা'দীর কাছে এমন কেউ, যে তার ভার নেবে আর তাকে কল্যাণের দিকে চালাবে। তাবারী এতে শোনেন নবী ﷺ-এর জন্য সান্ত্বনা: আপনার জাতির যারা মুখ ফিরিয়ে নেয় আর আপনাকে মিথ্যাবাদী বলে, তাদের জন্য দুঃখ করবেন না, কারণ হিদায়াত আল্লাহর হাতে। মুরশিদ মানে যে সঠিক পথ দেখায়। ১৮:১০ আয়াতে যুবকেরা যে রাশাদ চেয়েছিল, শব্দটি সেই একই ধাতুর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Sleepers Never Knew",
+          "bn": "ঘুমন্তরা যা জানতেই পারেনি"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches a sound hadith to this verse. Ibn Kathir brings one saying of the Prophet ﷺ, on his having taught whatever brings people near to Paradise, but names no collection and gives no grading, so it is only mentioned. A general narration, not attached to the verse, is near its ending: in Sahih Muslim (868), from Ibn 'Abbas, the Prophet ﷺ opens his words to Dimad by praising Allah and saying that no one can misguide those He guides. The story is told at 23:70.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। ইবন কাসীর নবী ﷺ-এর একটি কথা আনেন, জান্নাতের কাছে নেওয়ার মতো সবকিছু শিখিয়ে দেওয়া প্রসঙ্গে। তবে তিনি কোনো কিতাবের নাম বা মান জানাননি, তাই এখানে শুধু উল্লেখটুকুই রইল। একটি সাধারণ হাদীস, যা এ আয়াতের সঙ্গে যুক্ত নয়, আয়াতের শেষটুকুর কাছাকাছি। সহীহ মুসলিমে (৮৬৮) ইবন আব্বাসের বর্ণনায় নবী ﷺ দিমাদের সঙ্গে কথা শুরু করেন আল্লাহর প্রশংসা দিয়ে, আর বলেন, আল্লাহ যাকে পথ দেখান তাকে কেউ পথহারা করতে পারে না। ঘটনাটি আছে ২৩:৭০ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The ending names no one as astray. It describes whose hand guidance is in, and it licenses nothing against any living person or community: no verdict on a neighbour's heart, no giving up on anyone. What it leaves the reader is closer to home. The sun passed those youths every day, and they slept through every mercy in it. Thank Allah for the harm that went by without your knowing. Then ask Him for guidance, in the large turnings and in the small arrangements, since no one else can give it.",
+            "bn": "আয়াতের শেষটুকু কারও নাম ধরে তাকে পথহারা বলেনি। হিদায়াত কার হাতে, শুধু সেটাই জানিয়েছে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না: প্রতিবেশীর অন্তর নিয়ে রায় দেওয়ার না, কারও ব্যাপারে হাল ছেড়ে দেওয়ারও না। পাঠকের জন্য যা রেখে যায়, তা আরও কাছের। সূর্য রোজ ওই যুবকদের পাশ দিয়ে গেছে, আর তার ভেতরের প্রতিটি রহমত তারা ঘুমিয়েই পার করেছে। যে বিপদ আপনার অজান্তে চলে গেছে, তার জন্য আল্লাহর শোকর করুন। তারপর তাঁর কাছে হিদায়াত চান, জীবনের বড় মোড়েও, ছোটখাটো ব্যবস্থাতেও। এ জিনিস আর কেউ দিতে পারে না।"
+          }
+        ]
+      }
+    ]
+  },
   "18:18": {
     "sections": [
       {

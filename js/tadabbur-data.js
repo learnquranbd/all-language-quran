@@ -73143,6 +73143,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let this warning reach you before anyone else: answer Allah's verses while you can still answer, guard yourself with small good deeds, and leave every other person's end to Him.",
     "lessonBn": "এ সতর্কবাণী আগে নিজের জন্য শুনুন: সাড়া দেওয়ার সময় থাকতেই আল্লাহর আয়াতে সাড়া দিন, ছোট ছোট নেক আমলে নিজেকে বাঁচান, আর অন্যের পরিণতি আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "18:17": {
+    "reflectionEn": "Every morning the sun came up and every evening it went down, and each time it passed a cave full of sleepers without harming them. It leaned to the right as it rose and slipped by on the left as it set, while they lay in an open space inside. They arranged none of this. They were asleep. Allah calls it one of His signs, and then speaks at once of guidance: whoever He guides is rightly guided, and whoever He sends astray will find no protector to show the way. The care around their bodies and the guidance in their hearts came from the same Lord. How much has passed me by without touching me, while I knew nothing of it?",
+    "reflectionBn": "রোজ সকালে সূর্য উঠেছে, রোজ সন্ধ্যায় ডুবেছে। প্রতিবারই সে পেরিয়ে গেছে ঘুমন্ত মানুষে ভরা এক গুহা, অথচ তাদের কোনো ক্ষতি হয়নি। ওঠার সময় হেলে গেছে ডানে, ডোবার সময় পাশ কাটিয়ে গেছে বাঁয়ে। আর তারা শুয়ে ছিল ভেতরের খোলা জায়গায়। এর কিছুই তারা নিজেরা সাজায়নি, তারা তো ঘুমিয়ে ছিল। আল্লাহ একে বলছেন তাঁর এক নিদর্শন। তার পরপরই আসে হিদায়াতের কথা: তিনি যাকে পথ দেখান সে-ই সঠিক পথ পায়, আর যাকে পথহারা করেন, পথ দেখানোর মতো কোনো অভিভাবক সে পায় না। তাদের শরীর ঘিরে যে যত্ন, আর অন্তরে যে হিদায়াত, দুটোই এসেছে একই রবের কাছ থেকে। কত বিপদ আমাকে না ছুঁয়ে পাশ দিয়ে চলে গেছে, আর আমি টেরও পাইনি?",
+    "pointsEn": [
+      "What harm has passed close to me without touching me, and have I ever thanked Allah for it?",
+      "Which ordinary thing that I see every day, like the sun's rising, have I stopped seeing as a sign?",
+      "When I find a place or a friendship that keeps my faith safe, whom do I credit for finding it?",
+      "Do I ask Allah for guidance only in the large decisions, or also in the small arrangements of my day?",
+      "When someone I love turns away from good, do I keep praying for them and leave their heart with Allah?"
+    ],
+    "pointsBn": [
+      "কোন বিপদ আমার খুব কাছ দিয়ে গেছে অথচ আমাকে ছোঁয়নি? সেজন্য কি কখনো আল্লাহর শোকর আদায় করেছি?",
+      "সূর্য ওঠার মতো রোজ দেখা কোন সাধারণ জিনিসটাকে আমি আর নিদর্শন বলে দেখি না?",
+      "এমন কোনো জায়গা বা বন্ধুত্ব পেলে, যা আমার ঈমানকে নিরাপদ রাখে, সেটা খুঁজে পাওয়ার কৃতিত্ব আমি কাকে দিই?",
+      "আমি কি শুধু বড় সিদ্ধান্তের বেলায় আল্লাহর কাছে হিদায়াত চাই, নাকি দিনের ছোটখাটো ব্যবস্থাতেও চাই?",
+      "প্রিয় কেউ ভালো পথ থেকে মুখ ফিরিয়ে নিলে আমি কি তার জন্য দোয়া করে যাই, আর তার অন্তরটা আল্লাহর হাতে ছেড়ে দিই?"
+    ],
+    "lessonEn": "Thank Allah for the harm that passed you by without your knowing, and ask Him to guide you in everything, for only the one He guides is rightly guided.",
+    "lessonBn": "যে বিপদ আপনার অজান্তেই পাশ কাটিয়ে গেছে, তার জন্য আল্লাহর শোকর করুন। আর সব ব্যাপারে তাঁর কাছেই হিদায়াত চান, কারণ তিনি যাকে পথ দেখান সে-ই সঠিক পথ পায়।"
   }
 };
 
