@@ -6515,6 +6515,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:53": {
+    "sections": [
+      {
+        "h": {
+          "en": "Now the Believers Ask",
+          "bn": "এবার প্রশ্ন মু'মিনদের"
+        },
+        "p": [
+          {
+            "en": "Wa-yaqulu alladhina amanu: and those who believe will say. In 5:52 it was the frightened people who spoke: we are afraid a turn may strike us. Now the other side speaks, and all it says is a question. A-ha'ula'i alladhina aqsamu bi-llahi jahda aymanihim innahum la-ma'akum: are these the ones who swore by Allah their strongest oaths that they were with you? Two short statements then close the verse, on their deeds and on their loss. Fifteen Arabic words hold an oath, the amazement it left behind, and what it turned out to be worth.",
+            "bn": "ওয়া ইয়াকূলুল্লাযীনা আমানূ: আর যারা ঈমান এনেছে তারা বলবে। ৫:৫২ আয়াতে কথা বলেছিল ভয় পাওয়া লোকেরা: আমাদের ভয় হয়, কোনো পালাবদল আমাদের ধরে ফেলবে। এবার মুখ খুলছে অন্য পক্ষ, আর তাদের পুরো কথাটাই একটা প্রশ্ন। আ-হাউলাইল্লাযীনা আকসামূ বিল্লাহি জাহদা আইমানিহিম ইন্নাহুম লামা'আকুম: এরাই কি তারা, যারা আল্লাহর নামে সবচেয়ে শক্ত কসম খেয়ে বলেছিল যে তারা তোমাদের সঙ্গে আছে? এরপর ছোট দুটি বাক্যে আয়াত শেষ, একটি তাদের আমল নিয়ে, অন্যটি তাদের লোকসান নিয়ে। পনেরোটি আরবি শব্দে ধরা আছে একটা কসম, তা থেকে জন্ম নেওয়া বিস্ময়, আর শেষ পর্যন্ত সে কসমের দাম।"
+          },
+          {
+            "en": "When will they say it? At-Tabari ties it to the verse before: when Allah brings the fath, or a command from Him, the hypocrites will be sorry and the believers will speak. Mujahid's comment, which he carries, adds one word: then. Al-Baghawi says it is the time when Allah brings the hypocrisy of the hypocrites into the open, and the Muyassar, when their affair is uncovered. What the fath was is told in the article on 5:52, and the reports about the occasion in the article on 5:51.",
+            "bn": "কথাটা তারা বলবে কখন? তাবারী একে জোড়েন আগের আয়াতের সঙ্গে: আল্লাহ যখন ফাতহ বা তাঁর পক্ষ থেকে কোনো ফয়সালা আনবেন, তখন মুনাফিকরা অনুতপ্ত হবে, আর মু'মিনরা কথা বলবে। তাবারী মুজাহিদের যে মন্তব্য আনেন, তাতে বাড়তি শব্দ একটাই: তখন। বাগাভী বলেন, এ সেই সময়, যখন আল্লাহ মুনাফিকদের নিফাক প্রকাশ করে দেবেন। মুয়াসসার বলে, যখন তাদের ব্যাপারটা ফাঁস হবে। ফাতহ বলতে কী বোঝায়, তা আছে ৫:৫২ আয়াতের লেখায়। আর এই আয়াতগুলো কোন উপলক্ষে নাযিল, সে বর্ণনাগুলো আছে ৫:৫১ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Small Waw, Three Recitations",
+          "bn": "একটি ওয়াও, তিন কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The opening word is recited in three ways, and the commentators say by whom. The people of Madinah recited yaqulu, without the waw, and at-Tabari notes that it stands so in their mushafs; al-Qurtubi adds the people of ash-Sham. The Kufans recited wa-yaqulu, with the waw and a final u. Abu 'Amr and Ibn Abi Ishaq, in al-Qurtubi, recited wa-yaqula, with the waw and a final a; al-Baghawi gives this to the people of Basra, and at-Tabari to some of them. At-Tabari's own recitation is wa-yaqulu, because that is how the mushafs of the people of the east have it.",
+            "bn": "প্রথম শব্দটির পাঠ তিনটি, আর কে কীভাবে পড়েছেন তাফসীরকারেরা তা জানিয়ে দেন। মদীনাবাসী পড়েছেন ইয়াকূলু, শুরুতে ওয়াও ছাড়া। তাবারী বলেন, তাঁদের মুসহাফেও এভাবেই আছে। কুরতুবী এঁদের সঙ্গে শামের অধিবাসীদেরও ধরেন। কুফাবাসী পড়েছেন ওয়া ইয়াকূলু, ওয়াও আছে, শেষে উ-ধ্বনি। কুরতুবীর বর্ণনায় আবু আমর ও ইবন আবী ইসহাক পড়েছেন ওয়া ইয়াকূলা, ওয়াও আছে, শেষে আ-ধ্বনি। বাগাভী এটিকে বলেন বসরাবাসীর পাঠ, তাবারী বলেন তাঁদের কারও কারও। তাবারী নিজে পড়েন ওয়া ইয়াকূলু, কারণ পূর্বাঞ্চলের মুসহাফে এভাবেই লেখা।"
+          },
+          {
+            "en": "What shifts between them is how the sentence joins the one before it. With the final a, it leans on the perhaps of 5:52: perhaps Allah will bring the fath, and perhaps the believers will then say. At-Tabari reports how its reciter defended it, with an everyday phrase: I ate bread and milk. With the final u, a new sentence begins: and the believers will say. Without the waw, al-Baghawi explains, no joining letter is needed, because the verse is already bound up with what precedes it. In all three the believers' own words stay exactly the same.",
+            "bn": "তিন পাঠে বদলায় আগের কথার সঙ্গে এ বাক্যের জোড়টা। শেষে আ-ধ্বনি হলে বাক্যটি ভর দেয় ৫:৫২ আয়াতের 'হয়তো'র উপর: হয়তো আল্লাহ ফাতহ আনবেন, আর হয়তো মু'মিনরা তখন বলবে। যিনি এভাবে পড়তেন, তিনি নিজের পক্ষে একটা আটপৌরে কথা টানতেন। তাবারী সেটি শোনান: আমি রুটি আর দুধ খেলাম। শেষে উ-ধ্বনি হলে নতুন বাক্য শুরু হয়: আর মু'মিনরা বলবে। আর ওয়াও না থাকলে? বাগাভীর ব্যাখ্যা, আয়াতটি আগের কথার সঙ্গে এমনিতেই জড়িয়ে আছে, জোড়া দেওয়ার হরফ লাগে না। তিনটি পাঠেই মু'মিনদের নিজেদের কথাটা হুবহু এক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "With You: Which You?",
+          "bn": "'তোমাদের সঙ্গে': কাদের সঙ্গে?"
+        },
+        "p": [
+          {
+            "en": "Who is being asked? Al-Qurtubi gives two answers. In the first, the believers turn to the Jews of that time and say it as a rebuke: are these the ones who swore to you by Allah that they would help you against Muhammad ﷺ? In the second, which he introduces as possible, the believers say it among themselves: these are the people who used to swear that they were believers, and today Allah has torn away their cover. He does not choose between them. The Muyassar gives only the second: some of the believers say it to others, amazed at the state of the hypocrites.",
+            "bn": "প্রশ্নটা করা হচ্ছে কাকে? কুরতুবী দুটি উত্তর দেন। প্রথমটিতে মু'মিনরা সে সময়ের ইয়াহূদিদের দিকে ফিরে তিরস্কারের সুরে বলে: এরাই কি তারা, যারা তোমাদের কাছে আল্লাহর নামে কসম খেয়েছিল যে মুহাম্মাদ ﷺ-এর বিরুদ্ধে তোমাদের সাহায্য করবে? দ্বিতীয়টিকে তিনি আনেন সম্ভাবনা হিসেবে। সেখানে মু'মিনরা কথাটা বলে নিজেদের মধ্যে: এরাই তো কসম খেয়ে বলত তারা মু'মিন, আজ আল্লাহ তাদের পর্দা ছিঁড়ে দিয়েছেন। দুটির মধ্যে তিনি কোনোটি বেছে নেন না। মুয়াসসার দেয় শুধু দ্বিতীয়টি: মুনাফিকদের অবস্থা দেখে অবাক হয়ে মু'মিনরা একে অন্যকে এ কথা বলে।"
+          },
+          {
+            "en": "The others also hear an oath sworn to the believers. At-Tabari words it: they swore to us by Allah that they were with us. Al-Baghawi explains with you as meaning that they were believers. As-Sa'di opens it wider: with you in faith, and in what faith requires of help, love and loyalty. Set these beside al-Qurtubi's first answer and a picture appears that none of them draws outright: one group of people, and a promise of company given in two directions. The article on 2:14 to 2:16 follows people who did exactly that.",
+            "bn": "অন্যরাও এখানে মু'মিনদের কাছে খাওয়া কসমের কথাই শোনেন। তাবারীর ভাষায়: তারা আমাদের কাছে আল্লাহর নামে কসম খেয়েছিল যে তারা আমাদের সঙ্গে আছে। বাগাভী 'তোমাদের সঙ্গে' কথাটির মানে করেন, তারা মু'মিন। সা'দী অর্থটা আরও খুলে দেন: তোমাদের সঙ্গে ঈমানে, আর ঈমান যে সাহায্য, ভালোবাসা ও আনুগত্য দাবি করে তাতেও। এগুলো কুরতুবীর প্রথম উত্তরের পাশে রাখলে একটা ছবি ভেসে ওঠে, যা তাঁরা কেউ সরাসরি আঁকেননি: একই দল, আর সঙ্গে থাকার কথা দেওয়া হয়েছে দুই দিকেই। ঠিক এমন লোকদের কথা আছে ২:১৪ থেকে ২:১৬ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Everything Put Into the Oath",
+          "bn": "কসমে ঢেলে দেওয়া সবটুকু জোর"
+        },
+        "p": [
+          {
+            "en": "Jahda aymanihim describes the force of the swearing. Al-Baghawi: they swore with the heaviest of oaths. Al-Qurtubi: they swore, and strove hard in their oaths. As-Sa'di: they swore, confirmed their swearing, and hardened it with every kind of emphasis. The phrase comes in five verses of the Qur'an. In 6:109 and 35:42 people swear that they will believe if a sign or a warner comes. In 16:38 they swear that Allah will not raise the dead. In 24:53 they swear that they will march if ordered. Here what they swear to is belonging. Each of the other four has its own article.",
+            "bn": "জাহদা আইমানিহিম বলে দেয় কসমটা কত জোরালো ছিল। বাগাভী: তারা সবচেয়ে ভারী কসম খেয়েছিল। কুরতুবী: তারা কসম খেয়েছিল, আর কসমে সাধ্যমতো জোর দিয়েছিল। সা'দী: তারা কসম খেয়েছে, সেটা পাকা করেছে, নানাভাবে জোর দিয়ে আরও কড়া করেছে। কুরআনের পাঁচটি আয়াতে এ কথাটি আছে। ৬:১০৯ আর ৩৫:৪২ আয়াতে মানুষ কসম খায়, কোনো নিদর্শন বা সতর্ককারী এলে তারা ঈমান আনবে। ১৬:৩৮ আয়াতে কসম খায়, আল্লাহ মৃতদের ওঠাবেন না। ২৪:৫৩ আয়াতে কসম খায়, হুকুম পেলেই তারা বেরিয়ে পড়বে। আর এখানে কসম আপন হওয়ার দাবিতে। বাকি চারটির প্রতিটিরই আলাদা লেখা আছে।"
+          },
+          {
+            "en": "Read side by side, the five share something, and this is a reader's observation: in none of them does the strength of the oath settle whether the thing sworn is true. The answer always comes from elsewhere. At-Tabari points to what made this oath so grave. The believers, he says, were amazed at the hypocrites' lying and at their daring toward Allah in swearing falsely by Him. People were misled by the oath, but it was Allah's name that had been made to carry it.",
+            "bn": "পাঁচটি আয়াত পাশাপাশি পড়লে একটা মিল চোখে পড়ে। এটি পাঠকের নিজের লক্ষ করা কথা: কসম যত জোরালোই হোক, কথাটা সত্য কি না, তার ফয়সালা কোথাও কসমের জোরে হয়নি। জবাব এসেছে অন্য জায়গা থেকে। এ কসম কেন এত গুরুতর, তাবারী তা ধরিয়ে দেন। তিনি বলেন, মু'মিনরা অবাক হয়েছিল মুনাফিকদের মিথ্যায়, আর আল্লাহর নামে মিথ্যা কসম খেয়ে আল্লাহর সামনে তাদের এই দুঃসাহসে। কসমে ঠকেছিল মানুষ, কিন্তু মিথ্যাটা বয়ে নিতে ব্যবহার করা হয়েছিল আল্লাহর নাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Amazement, Not a Boast",
+          "bn": "বিস্ময়, বড়াই নয়"
+        },
+        "p": [
+          {
+            "en": "What tone should the question be read in? Here most of the commentaries agree. At-Tabari says the believers speak in amazement at these people. Al-Baghawi says they are amazed at their lying and their swearing to what was false. As-Sa'di and the Muyassar use the same word, and Ma'arif al-Qur'an says Muslims would wonder if these were the people who used to assure them with sworn claims of friendship. Only al-Qurtubi's first answer hears a rebuke, and there it is addressed to those who had been promised help. None of them describes the believers as celebrating.",
+            "bn": "প্রশ্নটা কোন সুরে পড়তে হবে? এখানে বেশির ভাগ তাফসীর একমত। তাবারী বলেন, এ লোকদের দেখে মু'মিনরা কথাটা বলে বিস্ময়ে। বাগাভী বলেন, তারা অবাক হয় এদের মিথ্যায় আর বাতিল কথার উপর কসম খাওয়ায়। সা'দী ও মুয়াসসারও বিস্ময়ের কথাই বলেন। মাআরিফুল কুরআন বলে, মুসলমানরা অবাক হয়ে ভাববে, এরাই কি কসম খেয়ে খেয়ে বন্ধুত্বের আশ্বাস দিত? শুধু কুরতুবীর প্রথম উত্তরে তিরস্কারের সুর আছে। সেখানেও কথাটা বলা হয় তাদের, যাদের সাহায্যের কথা দেওয়া হয়েছিল। মু'মিনরা উল্লাস করছে, এমন কথা এঁরা কেউ বলেননি।"
+          },
+          {
+            "en": "Amazement tells us something about the believers too, though this is our own reflection. Nobody is amazed by what he has been expecting all along. They had been given an oath by Allah's name, and what lay under it was not theirs to see. It did not come out because they went looking. In al-Baghawi it is Allah who brings the hypocrisy into the open, and in al-Qurtubi's second answer it is Allah who has torn the cover. The believers in this verse do not search anyone's heart.",
+            "bn": "এই বিস্ময় মু'মিনদের সম্পর্কেও কিছু বলে, যদিও কথাটা আমাদের নিজেদের ভাবনা। যা ঘটবে বলে মানুষ আগে থেকেই ধরে রেখেছে, তা দেখে সে অবাক হয় না। তাদের সামনে আল্লাহর নামে কসম খাওয়া হয়েছিল, আর তার নিচে কী ছিল তা দেখার সাধ্য তাদের ছিল না। তারা খুঁজতে বেরিয়েছিল বলে সেটা বেরিয়ে আসেনি। বাগাভীর ব্যাখ্যায় নিফাক প্রকাশ করেন আল্লাহ, কুরতুবীর দ্বিতীয় উত্তরেও পর্দা ছিঁড়ে দেন আল্লাহ। এ আয়াতের মু'মিনরা কারও অন্তর ঘেঁটে দেখে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Work Done to Be Left Alone",
+          "bn": "গা বাঁচানোর জন্য করা আমল"
+        },
+        "p": [
+          {
+            "en": "Habitat a'maluhum: their deeds have come to nothing. At-Tabari and al-Baghawi both mark a change of speaker here: these are Allah's words about the hypocrites. Al-Baghawi says every good they had done was void, and al-Qurtubi that it was void through their hypocrisy. At-Tabari gives the reason in full. They did those deeds without certainty that they were a duty owed to Allah, and without sound faith in Allah and His Messenger; they did them only to keep the believers away from themselves, their property and their families. So Allah voided the reward, since the work had not been for Him.",
+            "bn": "হাবিতাত আ'মালুহুম: তাদের আমল নিষ্ফল হয়ে গেছে। তাবারী ও বাগাভী দুজনেই ধরিয়ে দেন, এখানে বক্তা বদলে গেছে: মুনাফিকদের সম্পর্কে এ কথা আল্লাহর। বাগাভী বলেন, তাদের করা সব ভালো কাজ বাতিল হয়েছে। কুরতুবী বলেন, বাতিল হয়েছে তাদের নিফাকের কারণে। কারণটা পুরো খুলে বলেন তাবারী। এসব আমল যে আল্লাহর জন্য তাদের উপর ফরজ, সে বিশ্বাস তাদের ছিল না। আল্লাহ ও তাঁর রাসূলের প্রতি খাঁটি ঈমানও ছিল না। তারা আমল করত শুধু মু'মিনদের হাত থেকে নিজেদের জান, মাল আর পরিবার বাঁচাতে। কাজগুলো আল্লাহর জন্য ছিল না, তাই আল্লাহ তার সওয়াব বাতিল করে দিলেন।"
+          },
+          {
+            "en": "As-Sa'di adds a second ruin: their scheming, and what they had assumed about Islam and its people, also came to nothing. The word habitat itself is studied in the articles on 2:217 and 9:17. A word for the worried reader, and it is ours: what at-Tabari describes is work done as a cover, so that people would leave the doer alone. Someone who prays for Allah's sake, and grieves that the prayer was distracted or weak, is not doing that. This verse should not be used to frighten him.",
+            "bn": "সা'দী আরেকটা ধ্বংসের কথাও বলেন: তাদের চক্রান্ত, আর ইসলাম ও মুসলমানদের নিয়ে তারা যা ধরে নিয়েছিল, সেটাও বাতিল হয়ে গেছে। হাবিতাত শব্দটির আলোচনা আছে ২:২১৭ ও ৯:১৭ আয়াতের লেখায়। যে পাঠক নিজেকে নিয়ে দুশ্চিন্তায় পড়েন, তাঁর জন্য আরেকটা কথা, আর কথাটা আমাদের। তাবারী বলছেন এমন আমলের কথা, যা ছিল আড়াল, যাতে মানুষ আমলকারীকে না ঘাঁটায়। কেউ আল্লাহর জন্য নামাজ পড়ে, আর মন ছুটে গেল বা নামাজ দুর্বল হলো বলে কষ্ট পায়। সে তো এ কাজ করছে না। এ আয়াত দিয়ে তাকে ভয় দেখানো ঠিক নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First Regret, Then Loss",
+          "bn": "আগে অনুতাপ, তারপর লোকসান"
+        },
+        "p": [
+          {
+            "en": "Fa-asbahu khasirin: and they have become losers. At-Tabari hears the marketplace in it. When Allah's command came and gave the believers the upper hand, these people had been short-changed in buying this world with the Hereafter; their bargain failed, and they perished. Al-Baghawi counts a loss on each side: this world, through their disgrace, and the next, through punishment and the reward they missed. As-Sa'di says that what they were after slipped away from them. Al-Qurtubi says they lost the reward, and adds, as something said, that they lost in the alliance itself, which bore them no fruit.",
+            "bn": "ফাআসবাহূ খাসিরীন: আর তারা ক্ষতিগ্রস্ত হয়েছে। এ কথায় তাবারী শোনেন বাজারের ভাষা। আল্লাহর ফয়সালা এসে যখন মু'মিনদের হাত উপরে তুলে দিল, তখন দেখা গেল আখিরাত দিয়ে দুনিয়া কিনতে গিয়ে এরা ঠকেছে। সওদা ব্যর্থ হলো, তারা ধ্বংস হলো। বাগাভী দুই দিকের লোকসান গোনেন: দুনিয়া গেল অপদস্থ হয়ে, আখিরাত গেল আযাবে আর সওয়াব হারিয়ে। সা'দী বলেন, যা তারা চেয়েছিল তা হাতছাড়া হয়ে গেল। কুরতুবী বলেন, তারা সওয়াব হারাল। 'বলা হয়' বলে তিনি আরেকটি মতও আনেন: লোকসানটা ওই মৈত্রীতেই, যা থেকে তারা কোনো ফল পায়নি।"
+          },
+          {
+            "en": "The verse before closed on nadimin, regretful; this one closes on khasirin, losers. The surah has set those two words near each other before. The son of Adam who killed his brother became among the losers in 5:30 and among the regretful in 5:31. There the loss is named first; here, the regret. No commentary read here draws the comparison, so take it as a reader's note. In both places the regret arrives when the thing is already done.",
+            "bn": "আগের আয়াত শেষ হয়েছিল নাদিমীন দিয়ে, অনুতপ্ত। এটি শেষ হলো খাসিরীন দিয়ে, ক্ষতিগ্রস্ত। এ সূরা এর আগেও শব্দ দুটিকে কাছাকাছি রেখেছে। আদমের যে ছেলে ভাইকে হত্যা করেছিল, ৫:৩০ আয়াতে সে ক্ষতিগ্রস্তদের একজন, আর ৫:৩১ আয়াতে অনুতপ্তদের একজন। সেখানে আগে এসেছে লোকসান, এখানে অনুতাপ। এখানে পড়া কোনো তাফসীর এ তুলনা করেনি, তাই এটিকে পাঠকের একটা নোট হিসেবেই নিন। দুই জায়গাতেই অনুতাপ এসেছে কাজটা হয়ে যাওয়ার পর।"
+          },
+          {
+            "en": "Regret that comes in time is another matter, and the Qur'an offers it to hypocrites by name. After the severe warning of 4:145 it says: \"Except for those who repent, correct themselves, hold fast to Allāh, and are sincere in their religion for Allāh, for those will be with the believers.\" (4:146) We are with you was sworn here, and it was false. There, being with the believers is what Allah gives to whoever turns back and mends. What a strong oath could not make true, repentance can. The comparison is ours.",
+            "bn": "সময় থাকতে যে অনুতাপ আসে, তার কথা আলাদা। কুরআন সে সুযোগ মুনাফিকদের নাম ধরেই দিয়েছে। ৪:১৪৫ আয়াতের কঠিন সতর্কবাণীর পর বলা হয়েছে, তারা এর মধ্যে পড়ে না, যারা তওবা করে, নিজেদের শুধরে নেয়, আল্লাহকে মজবুত করে ধরে আর নিজেদের দ্বীনকে আল্লাহর জন্য খাঁটি করে। তারা থাকবে মু'মিনদের সঙ্গে (৪:১৪৬)। এখানে কসম খেয়ে বলা হয়েছিল 'আমরা তোমাদের সঙ্গে', আর তা ছিল মিথ্যা। ওখানে মু'মিনদের সঙ্গে থাকাটা আল্লাহর দান, যে ফিরে আসে আর নিজেকে শুধরে নেয় তার জন্য। শক্ত কসম যা সত্য করতে পারেনি, তওবা তা পারে। তুলনাটা আমাদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Listener Was Told",
+          "bn": "যে শুনল, সে কী বুঝল"
+        },
+        "p": [
+          {
+            "en": "No commentary read here attaches to this verse a saying of the Prophet ﷺ about oaths. The reports Ibn Kathir gathers under it concern the occasion of the whole passage, which belongs to 5:51. A general narration in Sahih Muslim (1653), from Abu Hurayrah (RA), speaks to what an oath owes the person who hears it: \"Your oath should be about something regarding which your companion will believe you.\" It is set here only because it looks at an oath from the listener's side.",
+            "bn": "কসম নিয়ে নবী ﷺ-এর কোনো বাণী এ আয়াতের সঙ্গে জুড়ে দিয়েছে, এখানে পড়া তাফসীরগুলোর মধ্যে এমন একটিও নেই। ইবন কাসীর এর অধীনে যেসব বর্ণনা জড়ো করেন, সেগুলো পুরো অংশটার উপলক্ষ নিয়ে, আর সে আলোচনা ৫:৫১ আয়াতের। তবে কসম যে শোনে তার কী পাওনা, তা নিয়ে সহীহ মুসলিমে (১৬৫৩) আবু হুরায়রা (রাঃ) থেকে একটি সাধারণ হাদীস আছে: \"তোমার কসম হবে এমন কথার উপর, যে কথায় তোমার সঙ্গী তোমাকে বিশ্বাস করবে।\" (আমাদের অনুবাদ) এখানে আনার কারণ একটাই: এতে কসমকে দেখা হয়েছে শ্রোতার দিক থেকে।"
+          },
+          {
+            "en": "How jurists apply that narration is their subject and is not entered here. For an ordinary reader it asks a plain question: what did the other person understand me to be saying? We are with you is a sentence that can be bent. With you in what? As-Sa'di's gloss shows what a believer would naturally have heard in it: faith, help, love, loyalty. A speaker who means less than that, and knows that more is being heard, has already begun to mislead, even if every word could be defended afterwards.",
+            "bn": "ফকীহরা হাদীসটি কোথায় কীভাবে প্রয়োগ করেন, সেটা তাঁদের বিষয়, এখানে সে আলোচনায় যাওয়া হচ্ছে না। সাধারণ পাঠকের সামনে এটি একটা সোজা প্রশ্ন রাখে: আমার কথা শুনে অন্যজন কী বুঝল? 'আমরা তোমাদের সঙ্গে আছি' এমন কথা, যাকে বাঁকানো যায়। কিসে সঙ্গে? সা'দীর ব্যাখ্যা দেখিয়ে দেয়, একজন মু'মিন এ কথায় স্বাভাবিকভাবে কী শুনত: ঈমান, সাহায্য, ভালোবাসা, আনুগত্য। যে বলছে সে যদি এর চেয়ে কম কিছু বোঝায়, আবার জানে যে শ্রোতা বেশিটাই বুঝছে, তাহলে ধোঁকা শুরু হয়ে গেছে। পরে প্রতিটি শব্দের পক্ষে সাফাই দেওয়া গেলেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question to Ask Myself",
+          "bn": "প্রশ্নটা এবার নিজেকে"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes: certain hypocrites in the Prophet's ﷺ time, whose state Allah Himself disclosed. It licenses nothing against any living person or community. It gives nobody the right to call a Muslim a hypocrite over a broken promise, or to announce that someone's deeds are void; that sentence in the verse is Allah's. Nor does it give any ground for ill will toward Jews, Christians or anyone else today. The kindness and justice of 60:8 toward those who live in peace stay as they were, as the article on 5:51 explains.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত যা বর্ণনা করে তা এই: নবী ﷺ-এর সময়ের কিছু মুনাফিক, যাদের অবস্থা আল্লাহ নিজে প্রকাশ করেছিলেন। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কথা দিয়ে কথা রাখেনি বলে কোনো মুসলিমকে মুনাফিক ডাকার অধিকার কারও নেই। কারও আমল বাতিল হয়ে গেছে, এমন ঘোষণা দেওয়ার অধিকারও নেই, আয়াতের ওই বাক্যটা আল্লাহর। আজকের ইয়াহূদি, খ্রিস্টান বা অন্য কারও প্রতি বিদ্বেষের কোনো ভিত্তিও এতে নেই। যারা শান্তিতে থাকে তাদের প্রতি ৬০:৮ আয়াতের সদাচার আর ইনসাফ আগের মতোই বহাল, ৫:৫১ আয়াতের লেখায় তা বলা আছে।"
+          },
+          {
+            "en": "What is left is a question I can put to myself. I have told people that I am with them: a husband or wife, a friend in trouble, parents growing old, the row beside me in prayer. If everything I did meanwhile were laid open, would they say, is this the one who promised? The repair does not need a louder promise. It may need a smaller one, actually kept, or an admission that I said more than I meant. And it needs some good done where nobody will ever learn of it, so that I find out whom I have been doing it for.",
+            "bn": "বাকি থাকে একটা প্রশ্ন, যা আমি নিজেকে করতে পারি। আমিও মানুষকে বলেছি, আমি তোমার সঙ্গে আছি: স্বামী বা স্ত্রীকে, বিপদে পড়া বন্ধুকে, বুড়ো হতে থাকা মা-বাবাকে, নামাজের কাতারে পাশের মানুষটিকে। সে সময়ে আমি যা যা করেছি সব যদি খুলে দেওয়া হতো, তারা কি বলত, এ-ই কি সে, যে কথা দিয়েছিল? শুধরে নিতে আরও জোর গলায় কথা দিতে হয় না। হয়তো দরকার ছোট একটা কথা, যা সত্যিই রাখা হবে। কিংবা মেনে নেওয়া যে মনে যা ছিল, মুখে তার চেয়ে বেশি বলে ফেলেছি। আর দরকার এমন কিছু ভালো কাজ, যার কথা কেউ কোনোদিন জানবে না। তাহলেই টের পাব, এতদিন কাজগুলো করছিলাম কার জন্য।"
+          }
+        ]
+      }
+    ]
+  },
   "5:54": {
     "sections": [
       {

@@ -74263,6 +74263,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Thank Allah for the plain grain you eat every day, for the husk that feeds His other creatures, and for every sweet scent He did not have to give.",
     "lessonBn": "রোজকার সাদামাটা শস্যের জন্য আল্লাহর শুকরিয়া আদায় করুন। শুকরিয়া আদায় করুন সেই খোসার জন্য যা তাঁর অন্য সৃষ্টির খাবার, আর প্রতিটি সুঘ্রাণের জন্য, যা না দিলেও তিনি পারতেন।"
+  },
+  "5:53": {
+    "reflectionEn": "They had sworn by Allah, as strongly as a person can swear: we are with you. Nobody could see what stood behind the words. Then Allah brought the hidden part into the open, and the believers were left with a question: are these the same people? There is no triumph in it, only amazement. The verse gives me no right to turn that question on anyone around me; the One who uncovered those hearts was Allah. But I can turn it on myself. I have said \"I am with you\" to people too: at home, in a friendship, in a row of prayer. If they could see everything I was doing at the time, would they be surprised? Or would they only nod?",
+    "reflectionBn": "আল্লাহর নামে তারা কসম খেয়েছিল, মানুষ যতটা শক্ত করে খেতে পারে ততটাই: আমরা তোমাদের সঙ্গে আছি। কথাটার পেছনে কী আছে, কেউ দেখতে পায়নি। তারপর আল্লাহ লুকানো দিকটা সামনে এনে দিলেন। মু'মিনদের মুখে রইল একটাই প্রশ্ন: এরা কি সেই মানুষগুলোই? প্রশ্নটায় জেতার উল্লাস নেই, আছে শুধু বিস্ময়। আশপাশের কারও দিকে এ প্রশ্ন ছুড়ে দেওয়ার অধিকার আয়াতটি আমাকে দেয় না। ওই অন্তরগুলোর পর্দা সরিয়েছিলেন আল্লাহ। তবে নিজেকে প্রশ্নটা করতে পারি। 'আমি তোমার সঙ্গে আছি', এ কথা আমিও তো মানুষকে বলেছি: ঘরে, বন্ধুত্বে, নামাজের কাতারে। তখন আমি আর কী কী করছিলাম, সব যদি তারা দেখতে পেত, তারা কি চমকে উঠত? নাকি শুধু মাথা নাড়ত?",
+    "pointsEn": [
+      "To whom have I said \"I am with you\", and what have I done since that shows it?",
+      "When I swear or promise strongly, am I making a truth clear, or covering something I would rather not be asked about?",
+      "Is there a promise I have worded so that it is true for me but misleading for the person who heard it?",
+      "Which of my good deeds would I still do if no one could think better of me for it?",
+      "When someone lets me down, can I be surprised and hurt without passing a verdict on their heart?"
+    ],
+    "pointsBn": [
+      "'আমি তোমার সঙ্গে আছি', এ কথা কাকে কাকে বলেছি? তারপর এমন কী করেছি, যাতে সেটা বোঝা যায়?",
+      "জোর দিয়ে কসম খেলে বা কথা দিলে আমি কি একটা সত্য পরিষ্কার করি, নাকি এমন কিছু ঢাকি যা নিয়ে প্রশ্ন উঠুক তা চাই না?",
+      "এমন কোনো কথা কি দিয়েছি, যা আমার হিসাবে ঠিক, অথচ যে শুনেছে সে ভুল বুঝেছে?",
+      "কেউ আমাকে একটুও ভালো না ভাবলেও আমার কোন নেক আমলটা আমি চালিয়ে যেতাম?",
+      "কেউ আমাকে হতাশ করলে তার অন্তর নিয়ে রায় না দিয়ে কি আমি শুধু অবাক হতে আর কষ্ট পেতে পারি?"
+    ],
+    "lessonEn": "Let your loyalty be as true as your words: do not swear to what you do not mean, do your good deeds for Allah, and leave other people's hearts to Him.",
+    "lessonBn": "মুখের কথা যতটা জোরালো, আনুগত্যও ততটাই খাঁটি হোক। মনে যা নেই তার উপর কসম খাবেন না, নেক আমল করুন আল্লাহর জন্য, আর অন্যের অন্তর ছেড়ে দিন তাঁর হাতে।"
   }
 };
 
