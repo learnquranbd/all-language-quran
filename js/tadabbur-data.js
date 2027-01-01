@@ -78961,6 +78961,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When people will not listen, take the hurt to your Lord first: tell Him plainly what happened, leave the outcome to Him, and keep hoping while He still gives them time.",
     "lessonBn": "মানুষ কথা না শুনলে কষ্টটা আগে রবের কাছে নিয়ে যান। যা ঘটেছে সোজাসুজি তাঁকে বলুন, ফল তাঁর হাতে ছেড়ে দিন, আর যতদিন তিনি তাদের সময় দিচ্ছেন ততদিন আশা রাখুন।"
+  },
+  "34:17": {
+    "reflectionEn": "The flood has passed and the gardens are gone. Now the verse turns back and says why: that is how We repaid them, because they disbelieved. Then it asks a question and leaves it with me: do We repay any but the ungrateful? I would like to answer quickly and move on, as if the word belonged to someone else. But ingratitude rarely starts with a loud refusal. It starts when a gift arrives and I do not look up. The question also carries hope. Exact repayment is what the ungrateful meet; from my Lord I am still asking for more than I have earned, and for less than I deserve. So what have I eaten today without thanking Him?",
+    "reflectionBn": "বন্যা চলে গেছে, বাগানও আর নেই। এবার আয়াত পেছন ফিরে কারণটা বলে: তাদের কুফরির কারণে আমি তাদের এই প্রতিফল দিলাম। তারপর একটা প্রশ্ন আমার সামনে রেখে দেয়: অকৃতজ্ঞ ছাড়া আর কাকে আমি এমন প্রতিফল দিই? ইচ্ছে করে চট করে উত্তর দিয়ে সরে পড়ি, যেন শব্দটা অন্য কারও জন্য। কিন্তু অকৃতজ্ঞতা সাধারণত জোর গলায় অস্বীকার দিয়ে শুরু হয় না। শুরু হয় তখন, যখন নিয়ামত হাতে আসে আর আমি মুখ তুলে তাকাই না। প্রশ্নটার ভেতরে আশাও আছে। কড়ায়-গণ্ডায় প্রতিফল পায় অকৃতজ্ঞ। আর আমি তো এখনো রবের কাছে চাইছি পাওনার চেয়ে বেশি পুরস্কার, প্রাপ্যের চেয়ে কম শাস্তি। তাহলে আজ কোন খাবারটা খেলাম তাঁর শোকর না করেই?",
+    "pointsEn": [
+      "Which gift have I had for so long that I no longer think of it as given?",
+      "If my thanks were judged by how I used today's blessings, and not by my words, what would it show?",
+      "Do I hear the word ungrateful and think first of someone else?",
+      "When something good is taken from me, do I ask forgiveness, or only ask why?",
+      "Have I ever explained another person's loss as a punishment, when nobody told me that it was?"
+    ],
+    "pointsBn": [
+      "কোন নিয়ামত এত দিন ধরে আমার কাছে আছে যে সেটা কারও দেওয়া, এ কথা আর মনেই পড়ে না?",
+      "মুখের কথা দিয়ে নয়, আজকের নিয়ামতগুলো কীভাবে ব্যবহার করেছি তা দিয়ে যদি আমার শোকর মাপা হয়, কী দেখা যাবে?",
+      "অকৃতজ্ঞ শব্দটা শুনলে কি আমার আগে অন্য কারও কথা মনে পড়ে?",
+      "ভালো কিছু হাত থেকে চলে গেলে আমি কি ক্ষমা চাই, নাকি শুধু জানতে চাই কেন গেল?",
+      "কেউ আমাকে জানায়নি, তবু কি আমি কখনো অন্যের ক্ষতিকে তার শাস্তি বলে ব্যাখ্যা করেছি?"
+    ],
+    "lessonEn": "Meet every gift with thanks and every sin with repentance, hoping for Allah's generosity rather than exact repayment; and never call another person's loss a punishment.",
+    "lessonBn": "প্রতিটি নিয়ামতের জবাব দিন শোকর দিয়ে, প্রতিটি গুনাহের জবাব তওবা দিয়ে। হুবহু প্রতিফল নয়, আল্লাহর অনুগ্রহের আশা রাখুন। আর অন্যের ক্ষতিকে কখনো শাস্তি বলে দেবেন না।"
   }
 };
 

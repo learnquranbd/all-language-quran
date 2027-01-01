@@ -1779,6 +1779,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "34:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Cause, Named Afterwards",
+          "bn": "কারণটা বলা হলো পরে"
+        },
+        "p": [
+          {
+            "en": "Dhalika jazaynahum bima kafaru: that is how We repaid them, because they disbelieved. The reflection on 34:16 tells of the flood and the bitter gardens. This verse looks back at them and gives the cause. At-Tabari unfolds the pointing word: this which We did to these people of Saba', sending the flood upon them until their wealth perished and their gardens lay in ruins, was a requital from Us for their disbelief in Us and their denial of Our messengers.",
+            "bn": "যালিকা জাযাইনাহুম বিমা কাফারূ: তাদের কুফরির কারণে আমি তাদের এই প্রতিফল দিলাম। বন্যা আর তেতো ফলের বাগানের কথা আছে ৩৪:১৬ আয়াতের আলোচনায়। এ আয়াত সেদিকে ফিরে তাকায় আর কারণটা জানিয়ে দেয়। 'এই' বলতে কী বোঝানো হলো, তাবারী তা খুলে বলেন: সাবার এই লোকদের সঙ্গে আমি যা করলাম, তাদের উপর বন্যা পাঠালাম, শেষে তাদের সম্পদ ধ্বংস হলো আর বাগান উজাড় হলো, এ সবই আমার পক্ষ থেকে প্রতিফল। তারা আমাকে অস্বীকার করেছে, আমার রাসূলদের মিথ্যাবাদী বলেছে।"
+          },
+          {
+            "en": "The word order carries part of the sense. At-Tabari and al-Qurtubi both explain that dhalika, that, is the object of the verb, placed ahead of it: We repaid them that, for their disbelief. Al-Qurtubi takes the word to mean the exchange of the gardens, and so does the Muyassar, which calls it an exchange from good to bad. As-Sa'di sees a symmetry. They had exchanged fair thanks for ugly ingratitude, he writes, and so that blessing was exchanged for what the passage describes.",
+            "bn": "বাক্যের গড়নও কিছু বলে। তাবারী ও কুরতুবী দুজনেই বোঝান, 'যালিকা' বা 'এই' শব্দটা আসলে ক্রিয়ার কর্ম, আগে এনে বসানো হয়েছে। সোজা করে বললে দাঁড়ায়: কুফরির কারণে আমি তাদের দিলাম এই প্রতিফল। কুরতুবীর কাছে 'এই' মানে বাগান বদলে যাওয়া। মুয়াসসারও তা-ই বলে, ভালো থেকে মন্দে বদলে যাওয়া। সা'দী এখানে একটা মিল খুঁজে পান। তিনি লেখেন, তারা সুন্দর শোকর বদলে নিয়েছিল কুৎসিত অকৃতজ্ঞতা দিয়ে, তাই তাদের সেই নিয়ামতও বদলে গেল আয়াতে বলা জিনিসগুলোতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ungrateful and Unbelieving at Once",
+          "bn": "অকৃতজ্ঞতা আর অবিশ্বাস একসঙ্গে"
+        },
+        "p": [
+          {
+            "en": "What does kafaru say they did? Ma'arif al-Qur'an notes that kufr has two meanings, ungratefulness and denial of the true faith, and holds that both apply here because Saba' did both: they were ungrateful, and they rejected the prophets sent to them. The Muyassar joins the same two, their disbelief and their failure to thank Allah for His favours. In 34:15 they had been told to eat from their Lord's provision and be grateful to Him. They let go of thanks and faith together.",
+            "bn": "'কাফারূ' শব্দটা তাদের কোন কাজের কথা বলে? মাআরিফুল কুরআন জানায়, কুফর শব্দের দুটি অর্থ: অকৃতজ্ঞতা, আর সত্য দ্বীনকে অস্বীকার করা। এখানে দুটিই খাটে, কারণ সাবা দুটিই করেছিল। তারা নিয়ামতের শোকর করেনি, আবার তাদের কাছে পাঠানো নবীদেরও ফিরিয়ে দিয়েছে। মুয়াসসারও দুটোকে পাশাপাশি রাখে: তাদের কুফরি, আর আল্লাহর নিয়ামতের শোকর না করা। ৩৪:১৫ আয়াতে তাদের বলা হয়েছিল রবের রিযক খেতে আর তাঁর শোকর আদায় করতে। শোকর আর ঈমান, দুটোই তারা একসঙ্গে ছেড়ে দিয়েছিল।"
+          },
+          {
+            "en": "Ma'arif then stops at a difficulty. It has told of thirteen prophets sent to Saba', yet it has also placed the flood in the gap between 'Isa (AS) and Muhammad ﷺ, when, according to the majority of Muslim scholars, no prophet was sent. How can both stand? Its answer comes from Ruh al-Ma'ani. A flood during the gap does not mean that the prophets came during it too; they may have come earlier, while the people's defiance grew worse later, and then the punishment arrived. It ends with: Allah knows best. The count of thirteen is itself a matter of report, as the reflection on 34:16 shows.",
+            "bn": "এরপর মাআরিফ একটা জটিলতার সামনে থামে। সে বলেছে, সাবার কাছে তেরোজন নবী পাঠানো হয়েছিল। আবার বলেছে, বন্যাটা হয়েছিল ঈসা (আঃ) ও মুহাম্মাদ ﷺ-এর মাঝের বিরতির সময়ে। অথচ অধিকাংশ মুসলিম আলেমের মতে সে সময়ে কোনো নবী পাঠানো হয়নি। দুটো কথা একসঙ্গে টেকে কীভাবে? উত্তর সে নেয় রূহুল মাআনী থেকে। বন্যা ওই বিরতির সময়ে হয়েছে বলে নবীরাও তখনই এসেছিলেন, এমন কোনো কথা নেই। তাঁরা হয়তো আগেই এসেছিলেন, আর লোকদের অবাধ্যতা চরমে ওঠে পরে, তখনই আসে শাস্তি। শেষে সে বলে: আল্লাহই ভালো জানেন। তেরো সংখ্যাটাও বর্ণনার ব্যাপার, ৩৪:১৬ আয়াতের আলোচনায় তা দেখানো হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is the Kafur?",
+          "bn": "কাফূর বলতে কে"
+        },
+        "p": [
+          {
+            "en": "The second half is a question: wa hal nujazi illa al-kafur, and do We repay any but the kafur? The commentators explain the word by what is being denied. At-Tabari, and Muqatil in al-Baghawi, say: the one ungrateful for Allah's favours. As-Sa'di says: whoever disbelieved in Allah and was insolent with the blessing. The Muyassar says: the denier who goes to extremes in disbelief. Ma'arif al-Qur'an explains the form: kafur is the emphatic of kafir, someone very ungrateful or an absolute disbeliever.",
+            "bn": "আয়াতের দ্বিতীয় অংশ একটা প্রশ্ন: ওয়া হাল নুজাযী ইল্লাল কাফূর, কাফূর ছাড়া আর কাকে আমি এমন প্রতিফল দিই? কী অস্বীকার করা হচ্ছে, তা দিয়েই তাফসীরকারেরা শব্দটা বোঝান। তাবারী বলেন, আল্লাহর নিয়ামতের প্রতি যে অকৃতজ্ঞ। বাগাভীর উদ্ধৃতিতে মুকাতিলও একই কথা বলেন। সা'দী বলেন, যে আল্লাহকে অস্বীকার করেছে আর নিয়ামত পেয়ে উদ্ধত হয়েছে। মুয়াসসার বলে, যে অস্বীকারকারী কুফরিতে সীমা ছাড়িয়ে যায়। শব্দের গড়নটা বোঝায় মাআরিফুল কুরআন: কাফূর হলো কাফির শব্দের জোরালো রূপ, অর্থাৎ ভীষণ অকৃতজ্ঞ কিংবা পুরোপুরি অবিশ্বাসী।"
+          },
+          {
+            "en": "Within the surah the word has an opposite. In 34:13 the family of Dawud (AS) are told to work in gratitude, and the verse adds that few of My servants are shakur, deeply grateful. In 34:19 the story of Saba' closes with signs for everyone patient and shakur. Kafur stands between the two, built on the same pattern. This is our own observation, not a commentator's. The house of Dawud and the people of Saba' were both given much; what differs is which word came to fit.",
+            "bn": "এই সূরার ভেতরেই শব্দটার বিপরীত আছে। ৩৪:১৩ আয়াতে দাঊদ (আঃ)-এর পরিবারকে বলা হয়েছে শোকরের সঙ্গে কাজ করতে, তারপর জানানো হয়েছে, আমার বান্দাদের মধ্যে অল্পই শাকূর, অর্থাৎ গভীরভাবে কৃতজ্ঞ। ৩৪:১৯ আয়াতে সাবার কাহিনি শেষ হয় এই বলে যে, এতে নিদর্শন আছে প্রত্যেক ধৈর্যশীল ও শাকূর মানুষের জন্য। এ দুইয়ের মাঝখানে বসে আছে কাফূর, একই ছাঁচে গড়া শব্দ। কথাটা আমাদের নিজেদের পর্যবেক্ষণ, কোনো তাফসীরকারের নয়। দাঊদের পরিবার আর সাবার লোক, অনেক পেয়েছিল দুপক্ষই। তফাত শুধু এই যে কার গায়ে কোন শব্দটা বসল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Repay, or Is Repaid",
+          "bn": "প্রতিফল দিই, নাকি দেওয়া হয়"
+        },
+        "p": [
+          {
+            "en": "The verb is recited in two ways. Al-Qurtubi and al-Baghawi list Hamza, al-Kisa'i, Hafs and Ya'qub for nujazi with al-kafura: do We repay any but the ungrateful? The others recite yujaza with al-kafuru: is any but the ungrateful repaid? Abu 'Ubayd and Abu Hatim chose the first, because the words before it are We repaid them, not they were repaid. At-Tabari says both are well known among the reciters of the great cities and close in meaning, and whoever recites either is correct.",
+            "bn": "ক্রিয়াটি দুভাবে পড়া হয়। কুরতুবী ও বাগাভীর তালিকায় হামযা, কিসাঈ, হাফস ও ইয়াকুব পড়েন 'নুজাযী', সঙ্গে 'আল-কাফূরা': অকৃতজ্ঞ ছাড়া আর কাকে আমি প্রতিফল দিই? বাকিরা পড়েন 'ইউজাযা', সঙ্গে 'আল-কাফূরু': অকৃতজ্ঞ ছাড়া আর কাকে প্রতিফল দেওয়া হয়? আবু উবাইদ ও আবু হাতিম প্রথমটি বেছে নেন। কারণ এর আগের কথাটা হলো 'আমি তাদের প্রতিফল দিলাম', 'তাদের প্রতিফল দেওয়া হলো' নয়। তাবারী বলেন, বড় শহরগুলোর কারীদের কাছে দুটি কিরাআতই সুপরিচিত, অর্থও কাছাকাছি। যে যেটাই পড়ুক, সে ঠিক পড়ে।"
+          },
+          {
+            "en": "An-Nahhas, in al-Qurtubi, finds the matter wide and the meaning plain, and gives an example. If one person says that Allah created Adam (AS) from clay, and another says that Adam was created from clay, the meaning is one. What neither reading removes is a harder question, about who is repaid. The verse says: none but the ungrateful. Yet 4:123 says that whoever does a wrong will be repaid for it. How do the two fit together?",
+            "bn": "কুরতুবীর উদ্ধৃতিতে নাহহাস বলেন, ব্যাপারটায় যথেষ্ট অবকাশ আছে, অর্থও পরিষ্কার। তিনি উদাহরণ দেন। একজন বলল, আল্লাহ আদম (আঃ)-কে মাটি থেকে সৃষ্টি করেছেন। আরেকজন বলল, আদমকে মাটি থেকে সৃষ্টি করা হয়েছে। অর্থ তো একই। তবে এর চেয়ে কঠিন একটা প্রশ্ন দুই কিরাআতের কোনোটাতেই মেটে না: প্রতিফল পায় কে? এ আয়াত বলছে, অকৃতজ্ঞ ছাড়া কেউ নয়। অথচ ৪:১২৩ বলছে, যে মন্দ কাজ করবে সে তার প্রতিফল পাবে। দুটো কথা মেলে কীভাবে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Qurtubi's Hardest Question Here",
+          "bn": "কুরতুবীর চোখে সবচেয়ে কঠিন প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi says this verse holds a question, and no question in the surah is harder: why did Allah single out the kafur for repayment and not mention people who commit sins? Then he records what the scholars said. One group answered that this particular repayment, being uprooted and destroyed, comes only to those who disbelieved. Al-Baghawi words it the same way: is anyone repaid with the like of this but the kafur? Ma'arif, from Ruh al-Ma'ani, agrees: what is meant is not punishment in every sense, but a mass punishment like the one sent upon Saba'.",
+            "bn": "কুরতুবী বলেন, এ আয়াতে এমন একটা প্রশ্ন আছে, গোটা সূরায় যার চেয়ে কঠিন প্রশ্ন আর নেই: আল্লাহ প্রতিফলের কথায় শুধু কাফূরকে আলাদা করলেন কেন, গুনাহগারদের কথা বললেন না কেন? তারপর তিনি আলেমদের জবাবগুলো তুলে ধরেন। একদল বলেন, বিশেষ এই প্রতিফল, অর্থাৎ সমূলে উপড়ে ফেলা আর ধ্বংস করা, শুধু তাদেরই জোটে যারা কুফরি করেছে। বাগাভীর কথাও একই: এমন প্রতিফল কাফূর ছাড়া আর কেউ কি পায়? রূহুল মাআনী থেকে মাআরিফও এতে একমত। এখানে সব ধরনের শাস্তির কথা বলা হয়নি, বলা হয়েছে সাবার উপর যেমন এসেছিল তেমন সামষ্টিক শাস্তির কথা।"
+          },
+          {
+            "en": "Not everyone kept the verse to disbelievers. Qutrub, al-Qurtubi notes, said the opposite: he applied it to people of sin who are not disbelievers, and took it to mean whoever is ungrateful for blessings and commits major sins. At-Tabari, whose own answer comes next, also sets the people of major sins beside disbelief when he names who is repaid like for like. Their difference stands as they left it.",
+            "bn": "তবে সবাই আয়াতটিকে কাফিরদের মধ্যে আটকে রাখেননি। কুরতুবী জানান, কুতরুবের মত এর উল্টো। তিনি আয়াতটি নিয়ে গেছেন সেই গুনাহগারদের দিকে, যারা কাফির নয়। তাঁর মতে এখানে বলা হচ্ছে সেই মানুষের কথা, যে নিয়ামতের প্রতি অকৃতজ্ঞ আর কবীরা গুনাহ করে। তাবারীর নিজের জবাব আসছে পরের অংশে। সেখানে সমান সমান প্রতিফল কারা পায়, তা বলতে গিয়ে তিনিও কুফরির পাশে কবীরা গুনাহকারীদের রাখেন। তাঁদের মতভেদ যেমন ছিল, এখানে তেমনই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like for Like, or Generosity",
+          "bn": "সমান সমান, নাকি অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "Another answer rests on the verb itself. Mujahid, in at-Tabari, explains nujazi as We punish. Al-Baghawi notes the usage: yujazi is said of punishment, yajzi of reward. Al-Farra' says that the believer is yujza and not yujaza, rewarded for his deeds and not paid back for his evil ones. Al-Qurtubi gives the reason: Allah wipes away the believer's evil deeds, while the disbeliever is repaid for every evil he did. He also grants that the longer verb can stand figuratively for the shorter, and this verse itself uses the shorter, jazaynahum, of a punishment.",
+            "bn": "আরেকটা জবাব দাঁড়িয়ে আছে ক্রিয়াটির উপরেই। তাবারীর বর্ণনায় মুজাহিদ 'নুজাযী' শব্দের অর্থ করেন: আমি শাস্তি দিই। বাগাভী ব্যবহারটা ধরিয়ে দেন: শাস্তির বেলায় বলা হয় 'ইউজাযী', সওয়াবের বেলায় 'ইয়াজযী'। ফাররা বলেন, মুমিনের বেলায় 'ইউজযা' হয়, 'ইউজাযা' নয়। মানে সে আমলের সওয়াব পায়, মন্দ কাজের পাল্টা শোধ তাকে দেওয়া হয় না। কারণটা বলেন কুরতুবী: আল্লাহ মুমিনের গুনাহ মুছে দেন, আর কাফির তার প্রতিটি মন্দ কাজের প্রতিফল পায়। তিনি এ-ও মানেন যে রূপক অর্থে লম্বা ক্রিয়াটি ছোটটির জায়গায় বসতে পারে। আর এই আয়াত নিজেই শাস্তির বেলায় ছোট ক্রিয়াটি এনেছে: জাযাইনাহুম।"
+          },
+          {
+            "en": "At-Tabari raises the objection himself. Does Allah not reward the people of faith for their righteous deeds? Then how can repayment belong to the kafur alone? He answers that repayment here means mukafa'a, the return of equal for equal. Allah promised believers bounty: for one good deed ten like it, and beyond that a multiplying without end. He promised the wrongdoer that one evil deed would bring its like. So the believer's reward comes with generosity added, while the kafur receives the equivalent of his deed, and none of his sins is forgiven him.",
+            "bn": "আপত্তিটা তাবারী নিজেই তোলেন। আল্লাহ কি ঈমানদারদের নেক আমলের প্রতিদান দেন না? তাহলে প্রতিফল শুধু কাফূরের হয় কীভাবে? তাঁর জবাব: এখানে প্রতিফল মানে মুকাফাআ, সমানের বদলে সমান ফেরত দেওয়া। মুমিনদের আল্লাহ কথা দিয়েছেন অনুগ্রহের। এক নেকির বদলে তার মতো দশটি, তারপর এমন বৃদ্ধি যার শেষ নেই। আর অপরাধীকে কথা দিয়েছেন, এক গুনাহের বদলে তার সমান একটিই। তাই মুমিনের প্রতিদানের সঙ্গে জুড়ে থাকে বাড়তি অনুগ্রহ। আর কাফূর পায় ঠিক তার কাজের সমান, তার কোনো গুনাহই মাফ করা হয় না।"
+          },
+          {
+            "en": "Al-Hasan al-Basri says it most briefly. In Ibn Kathir his words are that Allah has spoken the truth, and that none is punished with the like of his deed except the kafur. In al-Qurtubi they are shorter still: like for like. Ma'arif explains that a believer is granted some concession even in his sins. Heard this way, the warning has good news folded inside it: a believer's whole hope is to be met with something other than exactness.",
+            "bn": "সবচেয়ে ছোট করে বলেন হাসান বসরী। ইবন কাসীরের বর্ণনায় তাঁর কথা: আল্লাহ সত্য বলেছেন, কাফূর ছাড়া আর কাউকে তার কাজের হুবহু সমান শাস্তি দেওয়া হয় না। কুরতুবীর উদ্ধৃতিতে কথাটা আরও ছোট: সমানের বদলে সমান। মাআরিফ বুঝিয়ে বলে, মুমিন তার গুনাহের ব্যাপারেও কিছু ছাড় পায়। এভাবে শুনলে সতর্কবাণীর ভাঁজেই সুসংবাদ লুকানো। মুমিনের সব আশা তো এই যে তার সঙ্গে হুবহু হিসাবের আচরণ করা হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Reckoning Gone Through Closely",
+          "bn": "যে হিসাবে খুঁটিনাটি ধরা হয়"
+        },
+        "p": [
+          {
+            "en": "Tawus placed the difference on the Day of Reckoning. In Ibn Kathir he says that none is closely questioned except the kafur; al-Qurtubi adds his other half, that the believer is not closely questioned. An-Nahhas, in al-Qurtubi, holds that the best thing said on the verse is al-Hasan's like for like, together with a narration of 'A'isha (RA). Hearing the Prophet ﷺ warn about being reckoned, she asked about the easy reckoning of 84:8, and he told a mere presentation apart from a reckoning gone through closely. Al-Bukhari records it (4939), and the reflection on 84:6 quotes it in full. The narration does not mention this verse.",
+            "bn": "তাউস তফাতটা দেখেন হিসাবের দিনে। ইবন কাসীরের বর্ণনায় তিনি বলেন, কাফূর ছাড়া আর কাউকে খুঁটিয়ে জেরা করা হবে না। কুরতুবী তাঁর কথার অন্য অর্ধেকও আনেন: মুমিনের হিসাব খুঁটিয়ে ধরা হবে না। কুরতুবীর উদ্ধৃতিতে নাহহাসের মত, এ আয়াত নিয়ে সবচেয়ে ভালো কথা হাসানের 'সমানের বদলে সমান', আর তার সঙ্গে আয়েশা (রাঃ)-এর একটি বর্ণনা। হিসাব নেওয়া নিয়ে নবী ﷺ-এর সতর্কবাণী শুনে তিনি ৮৪:৮ আয়াতের সহজ হিসাবের কথা জিজ্ঞেস করেন। তিনি ﷺ তখন নিছক পেশ করা আর খুঁটিয়ে নেওয়া হিসাবকে আলাদা করে দেন। বুখারী এটি বর্ণনা করেছেন (৪৯৩৯), পুরো পাঠ আছে ৮৪:৬ আয়াতের আলোচনায়। বর্ণনাটিতে এ আয়াতের উল্লেখ নেই।"
+          },
+          {
+            "en": "At-Tabari closes with Qatada, who says that when Allah wants to honour a servant, He accepts his good deeds. Qatada then mentions a report, as something told to us and with no Companion named, about a man hurt on a road in Madinah who came to the Prophet ﷺ; its subject is when the punishment for a sin arrives. At-Tirmidhi has a narration on that subject from Anas (RA) (2396) and grades it hasan gharib. Both are only mentioned here; nothing rests on them.",
+            "bn": "তাবারী শেষ করেন কাতাদার কথায়। কাতাদা বলেন, আল্লাহ যখন কোনো বান্দাকে সম্মান দিতে চান, তার নেক আমল কবুল করেন। এরপর তিনি একটি বর্ণনার কথা তোলেন, 'আমাদের কাছে বলা হয়েছে' বলে, কোনো সাহাবীর নাম ছাড়াই। মদীনার এক পথে আঘাত পাওয়া এক লোক নবী ﷺ-এর কাছে এসেছিল। বর্ণনাটির বিষয়, গুনাহের শাস্তি কখন আসে। একই বিষয়ে তিরমিযীতে আনাস (রাঃ) থেকে একটি বর্ণনা আছে (২৩৯৬), তিরমিযী সেটিকে হাসান গরীব বলেছেন। দুটিরই এখানে শুধু উল্লেখ রইল, এ আলোচনার কোনো কথা এগুলোর উপর দাঁড়িয়ে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sin Still Costs a Believer",
+          "bn": "মুমিনের গুনাহেরও দাম আছে"
+        },
+        "p": [
+          {
+            "en": "None of this tells a believer that sin is free. Ma'arif warns that if the verse denied every punishment for Muslims, it would run against all the verses and sound hadiths which show that sinful Muslims too will be punished in Hell to the measure of their deeds, then brought out because of their faith and admitted to Paradise. It adds an explanation from Ruh al-Ma'ani: for such a person the pain is a cleansing, as gold is heated in a furnace to drive out what does not belong. The purpose differs. The fire is still to be feared.",
+            "bn": "এসব কথার মানে এই নয় যে মুমিনের গুনাহ করলে কিছু আসে-যায় না। মাআরিফ সতর্ক করে দেয়, আয়াতটি যদি মুসলিমদের সব শাস্তিই নাকচ করত, তবে তা সেই সব আয়াত আর সহীহ হাদীসের বিরুদ্ধে যেত, যেগুলো দেখায় যে গুনাহগার মুসলিমও আমলের মাপে জাহান্নামের শাস্তি পাবে, তারপর ঈমানের কারণে সেখান থেকে বের হয়ে জান্নাতে যাবে। রূহুল মাআনী থেকে একটা ব্যাখ্যাও সে আনে: এমন মানুষের জন্য কষ্টটা আসলে পরিশুদ্ধি, যেমন সোনা চুল্লিতে তাতিয়ে খাদ বের করা হয়। উদ্দেশ্য আলাদা। কিন্তু আগুনকে ভয় করতে হবে ঠিকই।"
+          },
+          {
+            "en": "Ibn Kathir brings a saying nearer to daily life, relayed by Ibn Abi Hatim from Ibn Khayra, one of the companions of 'Ali (RA). The recompense of sin, he said, is weakness in worship, tightness in livelihood and difficulty in pleasure. Asked about the last, he said that a man meets no lawful pleasure but something comes to spoil it for him. This is not a hadith, and Ibn Kathir gives it no grading. Ma'arif reads it as showing the kind of punishment that Muslims who sin are given. It is a mirror for oneself, not a scale for a neighbour's hardship.",
+            "bn": "ইবন কাসীর এমন একটি কথা আনেন যা রোজকার জীবনের আরও কাছে। ইবন আবী হাতিমের সূত্রে এটি ইবন খায়রার কথা, যিনি আলী (রাঃ)-এর সঙ্গীদের একজন। তিনি বলেন, গুনাহের প্রতিফল হলো ইবাদতে দুর্বলতা, জীবিকায় টানাটানি আর আনন্দে বাধা। শেষেরটা কী, জিজ্ঞেস করা হলে বলেন, হালাল কোনো আনন্দ সামনে এলেই কিছু একটা এসে তা মাটি করে দেয়। এটি হাদীস নয়, ইবন কাসীর এর কোনো মানও বলেননি। মাআরিফ এতে দেখে, গুনাহগার মুসলিমকে কী ধরনের শাস্তি দেওয়া হয়। কথাটা নিজেকে দেখার আয়না, প্রতিবেশীর কষ্ট মাপার দাঁড়িপাল্লা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Disaster Is Ours to Label",
+          "bn": "দুর্যোগের গায়ে নাম লেখা নয়"
+        },
+        "p": [
+          {
+            "en": "In this verse Allah Himself tells us why He repaid. Only for that reason can anyone say it of Saba'. No such word has come down about any flood, drought, earthquake or epidemic of our own time, so none of us may call such a thing a punishment on the people it struck. The verse describes a people of the past, and it licenses nothing against any living person or community. Nor does kafur hand us a name to pin on anyone. The word is Allah's, and He knows what each heart did with His gifts.",
+            "bn": "এ আয়াতে আল্লাহ নিজেই জানাচ্ছেন, কেন তিনি প্রতিফল দিয়েছেন। সাবার ব্যাপারে কথাটা বলা যায় শুধু এ কারণেই। আমাদের সময়ের কোনো বন্যা, খরা, ভূমিকম্প বা মহামারি নিয়ে এমন কোনো ওহী আসেনি। তাই যাদের উপর তা আসে, তাদের জন্য সেটা শাস্তি, এ কথা বলার অধিকার আমাদের কারও নেই। আয়াতটি অতীতের এক জাতির বর্ণনা দেয়, কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি দেয় না। কাফূর শব্দটাও কারও গায়ে সেঁটে দেওয়ার জন্য আমাদের হাতে দেওয়া হয়নি। শব্দটা আল্লাহর, আর কোন অন্তর তাঁর নিয়ামত নিয়ে কী করেছে তা তিনিই জানেন।"
+          },
+          {
+            "en": "A general narration, not attached to this verse, shows how little an onlooker can tell. 'A'isha (RA) asked the Prophet ﷺ about plague, and in al-Bukhari (5734) he answered: \"Plague was a punishment which Allah used to send on whom He wished, but Allah made it a blessing for the believers. None (among the believers) remains patient in a land in which plague has broken out and considers that nothing will befall him except what Allah has ordained for him, but that Allah will grant him a reward similar to that of a martyr.\" The reflection on 7:134 draws the same caution.",
+            "bn": "বাইরে থেকে দেখে কত কম বোঝা যায়, একটি সাধারণ হাদীস তা দেখিয়ে দেয়। হাদীসটি এ আয়াতের সঙ্গে যুক্ত নয়। আয়েশা (রাঃ) নবী ﷺ-কে প্লেগ নিয়ে জিজ্ঞেস করেছিলেন। বুখারীতে (৫৭৩৪) তাঁর জবাব: \"এটা ছিল এক আযাব, আল্লাহ যার উপর চাইতেন পাঠাতেন। পরে আল্লাহ একে মুমিনদের জন্য রহমত বানিয়ে দেন। প্লেগ ছড়িয়ে পড়লে যে বান্দা নিজের এলাকায় ধৈর্য ধরে থেকে যায়, আর জানে যে আল্লাহ তার জন্য যা লিখে রেখেছেন তা ছাড়া কিছুই তাকে স্পর্শ করবে না, তার জন্য আছে শহীদের সওয়াবের মতো সওয়াব।\" (আমাদের অনুবাদ) ৭:১৩৪ আয়াতের আলোচনাতেও একই সতর্কতা আছে।"
+          },
+          {
+            "en": "What remains is a question for the one reading. Saba' were not repaid for owning gardens; they had been told to eat from them. So the answer to this verse is small and daily. Name one gift before the day ends, and the One who gave it. Use it in a way He loves. When an ease is taken away, ask forgiveness before asking why. And ask Him for what the kafur does not get: a deed accepted, and a sin let go.",
+            "bn": "শেষে যে প্রশ্নটা থাকে, তা পাঠকের নিজের জন্য। বাগান ছিল বলে সাবা এই প্রতিফল পায়নি, বাগানের ফল খেতে তো তাদের বলাই হয়েছিল। তাই এ আয়াতের জবাবটাও ছোট আর রোজকার। দিন ফুরানোর আগে একটা নিয়ামতের নাম নিন, আর মনে করুন কে দিয়েছেন। তিনি যেভাবে পছন্দ করেন, সেভাবে তা ব্যবহার করুন। কোনো আরাম হাতছাড়া হলে 'কেন' জিজ্ঞেস করার আগে মাফ চান। আর তাঁর কাছে চান সেটাই, যা কাফূর পায় না: আমল কবুল হোক, গুনাহ মাফ হোক।"
+          }
+        ]
+      }
+    ]
+  },
   "34:18": {
     "sections": [
       {
