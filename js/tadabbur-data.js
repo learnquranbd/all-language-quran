@@ -73583,6 +73583,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let your own hurt stand between two people and the good they have lawfully agreed on; step aside, and trust that Allah knows what you cannot see.",
     "lessonBn": "দুজন মানুষ হালাল পথে যে কল্যাণে একমত হয়েছে, নিজের কষ্টকে তার মাঝখানে দাঁড়াতে দেবেন না। সরে দাঁড়ান, আর ভরসা রাখুন, আপনি যা দেখেন না আল্লাহ তা জানেন।"
+  },
+  "2:237": {
+    "reflectionEn": "The dowry was agreed, the contract was made, and then it ended before the two had lived together. The verse states what is due: half of what was fixed. She does not have to plead for it, and no one may deny it. Then it looks above the figure. A right can also be let go, and letting go is nearer to taqwa. And it says something few people expect to hear at a divorce: do not forget grace between you. The marriage is over, yet something between them is worth guarding. Fairness asks what I owe. Grace asks what I could give that nobody can demand. When I part from someone, which of the two do I remember, and would I do the same if only Allah saw it?",
+    "reflectionBn": "মহর ঠিক হয়েছিল, আকদও হয়েছিল। তারপর সংসার শুরুর আগেই সব শেষ। আয়াত প্রথমে পাওনাটা বলে দেয়: যা ধার্য হয়েছিল তার অর্ধেক। এর জন্য মেয়েটিকে অনুনয় করতে হবে না, কেউ তা অস্বীকারও করতে পারবে না। এরপর আয়াত অঙ্কের উপরে তাকাতে বলে। হক ছেড়েও দেওয়া যায়, আর ছেড়ে দেওয়া তাকওয়ার বেশি কাছে। তারপর আসে এমন এক কথা, তালাকের সময় যা শোনার আশা খুব কম মানুষই করে: নিজেদের মধ্যে অনুগ্রহ ভুলে যেয়ো না। বিয়ে শেষ, তবু দুজনের মাঝে আগলে রাখার মতো কিছু রয়ে গেছে। ইনসাফ জিজ্ঞেস করে, আমার কাছে কী পাওনা। অনুগ্রহ জিজ্ঞেস করে, কেউ দাবি করতে পারে না এমন কী আমি দিতে পারি। কারও কাছ থেকে বিদায় নেওয়ার সময় আমার কোনটা মনে থাকে? আল্লাহ ছাড়া আর কেউ না দেখলেও কি আমি তা-ই করতাম?",
+    "pointsEn": [
+      "When something between me and another person ended, did I pay what was due promptly, or did I make them ask for it?",
+      "Is there a right I could let go of this week, freely and without telling anyone?",
+      "Have I ever pressed someone to be generous with what was theirs, and called it kindness?",
+      "How do I speak about a person I have parted from when they are not in the room?",
+      "Whose past goodness to me have I forgotten because of the way things finished?"
+    ],
+    "pointsBn": [
+      "কারও সঙ্গে কোনো সম্পর্ক বা লেনদেন শেষ হলে আমি কি পাওনাটা সময়মতো দিয়েছি, নাকি তাকে চাইতে বাধ্য করেছি?",
+      "এ সপ্তাহে কি এমন কোনো হক আছে, যা আমি খুশিমনে, কাউকে না জানিয়ে ছেড়ে দিতে পারি?",
+      "অন্যের প্রাপ্য জিনিস ছেড়ে দিতে কি কখনো তাকে চাপ দিয়েছি, আর তার নাম দিয়েছি উদারতা?",
+      "যার কাছ থেকে আলাদা হয়ে গেছি, তার আড়ালে আমি তার সম্পর্কে কীভাবে কথা বলি?",
+      "শেষটা ভালো হয়নি বলে কার আগের ভালো ব্যবহার আমি ভুলে বসে আছি?"
+    ],
+    "lessonEn": "When something ends between you and another person, pay what is due without being asked, then remember grace: give or forgive a little more than anyone could demand.",
+    "lessonBn": "কারও সঙ্গে কিছু শেষ হয়ে গেলে চাওয়ার আগেই তার পাওনা মিটিয়ে দিন। তারপর অনুগ্রহের কথা মনে রাখুন: কেউ যতটুকু দাবি করতে পারে, তার চেয়ে একটু বেশি দিন বা ছেড়ে দিন।"
   }
 };
 

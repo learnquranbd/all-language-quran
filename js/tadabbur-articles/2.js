@@ -26343,6 +26343,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:237": {
+    "sections": [
+      {
+        "h": {
+          "en": "Once a Sum Was Named",
+          "bn": "অঙ্কটা যখন ঠিক হয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Wa-qad faradtum lahunna faridatan: and you had already fixed a dower for them. The verse before, 2:236, speaks of a gift for the wife divorced before the couple came together and before any sum was named; the reflection on 2:236 tells her case. This verse stays at the same moment and changes one fact. A figure had been agreed, so the answer comes as a figure too: fa-nisfu ma faradtum, then half of what you fixed. Al-Baghawi explains the touching here as intercourse, and the fixing as naming a dower.",
+            "bn": "ওয়া কাদ ফারাদতুম লাহুন্না ফারীদাতান: অথচ তোমরা তাদের জন্য মহর ধার্য করে ফেলেছ। আগের আয়াত ২:২৩৬ বলে সেই স্ত্রীকে উপহার দেওয়ার কথা, যাঁর তালাক হয়েছে মিলনের আগে, কোনো অঙ্ক ঠিক হওয়ারও আগে। তাঁর কথা ২:২৩৬-এর আলোচনায় আছে। এ আয়াত একই মুহূর্তে দাঁড়িয়ে শুধু একটি তথ্য বদলে দেয়। এখানে অঙ্ক ঠিক হয়েছিল। তাই উত্তরও আসে অঙ্কে: ফানিসফু মা ফারাদতুম, তবে যা ধার্য করেছ তার অর্ধেক। বাগাভী বোঝান, এখানে স্পর্শ মানে সহবাস, আর ধার্য করা মানে মহরের পরিমাণ ঠিক করা।"
+          },
+          {
+            "en": "At-Tabari explains why the case is spelled out again when the earlier verse had already touched on it: so that no doubt remains, and no listener imagines that this is some other woman. The half itself is not disputed. Ibn Kathir calls it a point on which the scholars are agreed, and al-Qurtubi reports the same consensus: half for the husband and half for the wife. So a marriage that never became a household still left her with a right. Whoever pays it is settling a debt, and is not doing her a favour.",
+            "bn": "আগের আয়াতে প্রসঙ্গটা একবার এসে গেছে, তবু আবার কেন খুলে বলা হলো? তাবারীর উত্তর, যাতে কোনো সন্দেহ না থাকে, আর কোনো শ্রোতা মনে না করে যে এখানে অন্য কোনো নারীর কথা হচ্ছে। অর্ধেক নিয়ে কোনো বিরোধ নেই। ইবন কাসীর বলেন, এ বিষয়ে আলিমরা একমত। কুরতুবীও একই ইজমার কথা জানান: অর্ধেক স্বামীর, অর্ধেক স্ত্রীর। যে বিয়ে কখনো সংসার হয়ে ওঠেনি, তা-ও তাই তাঁর জন্য একটা হক রেখে গেছে। যে এটা পরিশোধ করে, সে ঋণ শোধ করছে, দয়া দেখাচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Half Alone, or a Gift Besides?",
+          "bn": "শুধু অর্ধেক, নাকি সঙ্গে উপহারও?"
+        },
+        "p": [
+          {
+            "en": "Does she also receive the parting gift of 2:236? Ibn Kathir thinks not, and argues from what the verse leaves out: had anything further been due, it would have been stated, above all in a verse placed straight after the gift. Ibn Abbas (RA), in at-Tabari, says she has half her dower and no more than that. Qatada says this verse abrogated what came before it for such a woman, leaving her the half and no gift.",
+            "bn": "২:২৩৬ আয়াতের বিদায়ী উপহারও কি তিনি পাবেন? ইবন কাসীরের মত, না। আয়াত যা বলেনি, সেটাই তাঁর যুক্তি। আরও কিছু পাওনা থাকলে তা বলে দেওয়া হতো, বিশেষ করে যখন এ আয়াত এসেছে উপহারের আয়াতের ঠিক পরেই। তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, তিনি মহরের অর্ধেক পাবেন, এর বেশি নয়। কাতাদা বলেন, এমন নারীর ক্ষেত্রে এ আয়াত আগের বিধানকে রহিত করেছে। তাঁর জন্য রইল অর্ধেক, উপহার নয়।"
+          },
+          {
+            "en": "Al-Qurtubi doubts the word abrogated, since the conditions for it are missing and the two verses can be joined. Malik and others, he says, read this verse as taking her out of the general command to give a gift. Abu Thawr read it differently: the gift belongs to every divorced woman, and this verse only settles her share of the dower, so she has both. Ar-Rabi', in at-Tabari, also gives her the half and the gift. The debate over the gift itself is told at 2:236 and 33:49.",
+            "bn": "রহিত কথাটি নিয়ে কুরতুবীর আপত্তি আছে। তাঁর মতে রহিত হওয়ার শর্ত এখানে নেই, আর দুই আয়াতকে মিলিয়ে নেওয়া সম্ভব। তিনি জানান, মালিক ও অন্যরা মনে করেন, উপহার দেওয়ার সাধারণ আদেশ থেকে এ আয়াত এই নারীকে আলাদা করেছে। আবু সাওর পড়েন অন্যভাবে। উপহার প্রত্যেক তালাকপ্রাপ্তা নারীর, আর এ আয়াত শুধু মহরে তাঁর অংশটা ঠিক করে দেয়, তাই তিনি দুটোই পাবেন। তাবারীর বর্ণনায় রাবী'ও তাঁকে অর্ধেক মহর ও উপহার দুটোই দেন। উপহার নিয়ে মূল মতভেদের আলোচনা আছে ২:২৩৬ ও ৩৩:৪৯ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Closed Door, a Lowered Curtain",
+          "bn": "বন্ধ দরজা, নামানো পর্দা"
+        },
+        "p": [
+          {
+            "en": "What if the two had been alone together, yet nothing had passed between them? Here agreement ends. Al-Qurtubi names the jurists of Kufa and Malik for the full dower and a waiting term, resting on a report from Ibn Mas'ud (RA) about how the rightly guided caliphs judged when a door had been shut or a curtain lowered. Al-Baghawi cites Umar (RA): once the curtains are let down, the dower is due. Ibn Kathir adds that this was ash-Shafi'i's earlier view.",
+            "bn": "দুজন যদি একান্তে সময় কাটিয়ে থাকেন, অথচ তাঁদের মধ্যে কিছু ঘটেনি, তখন কী হবে? এখানে এসে মতভেদ শুরু। কুরতুবীর বর্ণনায় কুফার ফকীহরা ও মালিক বলেন, পুরো মহর দিতে হবে, ইদ্দতও পালন করতে হবে। তাঁদের ভিত্তি ইবন মাসউদ (রাঃ)-এর একটি বর্ণনা। দরজা বন্ধ হলে বা পর্দা নামানো হলে খুলাফায়ে রাশেদীন কী ফয়সালা দিতেন, তাতে সে কথা আছে। বাগাভী উমর (রাঃ)-এর কথা আনেন: পর্দা নামিয়ে দিলেই মহর পাওনা হয়ে যায়। ইবন কাসীর জানান, শাফিঈর আগের মতও এটাই ছিল।"
+          },
+          {
+            "en": "Others stay with the wording: before you have touched them. Ibn Abbas (RA) held that she then has only the half, and ash-Shafi'i, in Ibn Kathir, calls that the stronger view and the plain sense of the Book. Shurayh said he had never heard Allah mention a door or a curtain in His Book. Death is another matter: if either of them dies first, al-Baghawi says, the whole named dower is hers. We report these views and rule on none. A family facing the question should put its details before a qualified scholar.",
+            "bn": "অন্যরা আয়াতের শব্দেই থাকেন: তাদের স্পর্শ করার আগে। ইবন আব্বাস (রাঃ)-এর মতে তখন তিনি শুধু অর্ধেকই পাবেন। ইবন কাসীরের বর্ণনায় শাফিঈ এ মতকে বেশি শক্তিশালী এবং কিতাবের সরাসরি অর্থ বলেন। শুরাইহ বলতেন, আল্লাহ তাঁর কিতাবে দরজা বা পর্দার কথা বলেছেন বলে তিনি শোনেননি। মৃত্যুর হিসাব আলাদা। বাগাভী বলেন, দুজনের কেউ আগে মারা গেলে ধার্য করা পুরো মহরই স্ত্রীর। আমরা মতগুলো শুধু তুলে ধরছি, কোনো ফয়সালা দিচ্ছি না। যে পরিবারের সামনে প্রশ্নটা সত্যিই এসেছে, তারা যেন সব খুঁটিনাটি নিয়ে একজন যোগ্য আলিমের কাছে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Her Share, Her Decision",
+          "bn": "অংশ তাঁর, সিদ্ধান্তও তাঁর"
+        },
+        "p": [
+          {
+            "en": "Illa an ya'funa: unless they forgo it. They are the women. Al-Qurtubi points to the verb: its final nun stays in place after an because it is the pronoun of the women, not a mark of grammatical case. Ibn Kathir quotes Ibn Abi Hatim, who lists Shurayh, Sa'id ibn al-Musayyib, Ikrimah, Mujahid, Qatada and many more for this. He records that Muhammad ibn Ka'b took the words to mean the men, and calls that an isolated view which nobody followed.",
+            "bn": "ইল্লা আন ইয়া'ফূনা: তবে তারা যদি ছেড়ে দেয়। তারা বলতে স্ত্রীরা। কুরতুবী ক্রিয়াটির দিকে তাকাতে বলেন। আন শব্দের পরেও এর শেষের নূন টিকে আছে, কারণ এ নূন স্ত্রীদের বোঝানো সর্বনাম, ব্যাকরণের বিভক্তিচিহ্ন নয়। ইবন কাসীর ইবন আবী হাতিমের কথা আনেন। তিনি এ মতের পক্ষে শুরাইহ, সাঈদ ইবনুল মুসাইয়িব, ইকরিমা, মুজাহিদ, কাতাদা ও আরও অনেকের নাম দেন। মুহাম্মাদ ইবন কা'ব কথাটি দিয়ে পুরুষদের বুঝেছিলেন, এটাও তিনি লিখে রাখেন। তবে তাঁর মতে এটা বিচ্ছিন্ন মত, কেউ তা অনুসরণ করেনি।"
+          },
+          {
+            "en": "Who may forgo it? Every woman in charge of her own affairs, al-Qurtubi says. Allah made the half purely their right, so they may claim it or drop it as they wish. At-Tabari sets the same condition, that they be of age and sound judgement, and relays from Ibn Abbas (RA) that if they wish they pardon, and if they wish they take the half. That matters wherever relatives lean on a woman to be generous. The verse gives her a choice, and a pardon pressed out of her is no longer her choice. 4:4 asks the same of any dower given back: that she gives it gladly.",
+            "bn": "কে ছেড়ে দিতে পারেন? কুরতুবী বলেন, নিজের বিষয়ে সিদ্ধান্ত নেওয়ার অধিকার যাঁর আছে, এমন প্রত্যেক নারী। আল্লাহ এই অর্ধেককে একান্তই তাঁদের হক বানিয়েছেন। তাই তাঁরা চাইলে নেবেন, চাইলে ছাড়বেন। তাবারীও একই শর্ত দেন: প্রাপ্তবয়স্ক ও বিচারবুদ্ধিসম্পন্ন হতে হবে। ইবন আব্বাস (রাঃ) থেকে তিনি বর্ণনা করেন, তাঁরা চাইলে মাফ করবেন, চাইলে অর্ধেক নেবেন। আত্মীয়রা যেখানে উদার হওয়ার জন্য মেয়েটিকে চাপ দেয়, সেখানে কথাটা খুব জরুরি। আয়াত তাঁকে বেছে নেওয়ার সুযোগ দিয়েছে। চাপ দিয়ে আদায় করা মাফ আর তাঁর নিজের বেছে নেওয়া থাকে না। মহর ফিরিয়ে দেওয়ার বেলায় ৪:৪ আয়াতেরও একই শর্ত: তিনি যেন খুশিমনে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Holds the Knot?",
+          "bn": "গিঁটটা কার হাতে?"
+        },
+        "p": [
+          {
+            "en": "Aw ya'fuwa alladhi bi-yadihi 'uqdatu-n-nikah: or he forgoes it in whose hand is the knot of marriage. 2:235 used the same phrase, the knot of marriage, for the contract. Here it belongs to a person the verse leaves unnamed. Many said the husband. At-Tabari relays this from Ali (RA), Jubayr ibn Mut'im (RA), Sa'id ibn al-Musayyib and Sa'id ibn Jubayr; Ibn Kathir adds Abu Hanifah and his companions, ath-Thawri, al-Awza'i and ash-Shafi'i in his later view. The husband's pardon is then to leave her the whole dower and not ask for his half.",
+            "bn": "আও ইয়া'ফুওয়াল্লাযী বিয়াদিহী উকদাতুন নিকাহ: অথবা যার হাতে বিয়ের গিঁট, সে যদি ছেড়ে দেয়। বিয়ের গিঁট কথাটি ২:২৩৫ আয়াতেও এসেছে, সেখানে তা আকদ অর্থে। এখানে গিঁটটা একজন মানুষের হাতে, কিন্তু আয়াত তার পরিচয় বলে না। অনেকে বলেছেন, তিনি স্বামী। তাবারী এ মত বর্ণনা করেন আলী (রাঃ), জুবাইর ইবন মুতইম (রাঃ), সাঈদ ইবনুল মুসাইয়িব ও সাঈদ ইবন জুবাইর থেকে। ইবন কাসীর যোগ করেন আবু হানীফা ও তাঁর সঙ্গীদের, সাওরী, আওযাঈ আর পরবর্তী মতে শাফিঈর নাম। তাহলে স্বামীর ছাড় দেওয়া মানে নিজের অর্ধেক না চেয়ে পুরো মহরই স্ত্রীর কাছে রেখে দেওয়া।"
+          },
+          {
+            "en": "Others said her guardian, who then lets her half go. Ibn Kathir names Alqamah, al-Hasan, Ata, az-Zuhri, Rabi'ah, Zayd ibn Aslam and Ibrahim an-Nakha'i, with Malik and the earlier view of ash-Shafi'i. Al-Qurtubi reports that Malik meant a father and his virgin daughter. Ibn Abbas (RA) is reported on both sides. Shurayh changed his mind: he told Ali (RA) it was the guardian, and Ali answered, no, the husband. Ash-Sha'bi relates that Shurayh once upheld a guardian's waiver in a case before him, and afterwards went back to saying the husband.",
+            "bn": "অন্যরা বলেছেন, তিনি মেয়েটির অভিভাবক। তাহলে তিনিই মেয়েটির অর্ধেক ছেড়ে দেন। ইবন কাসীর এ মতে নাম দেন আলকামা, হাসান, আতা, যুহরী, রাবী'আ, যায়দ ইবন আসলাম ও ইবরাহীম নাখাঈর, সঙ্গে মালিক এবং শাফিঈর আগের মত। কুরতুবী জানান, মালিক এ কথা বলেছেন বাবা ও তাঁর কুমারী মেয়ের বেলায়। ইবন আব্বাস (রাঃ) থেকে দুই রকম বর্ণনাই আছে। শুরাইহ মত বদলেছিলেন। তিনি আলী (রাঃ)-কে বলেছিলেন, ইনি অভিভাবক। আলী (রাঃ) জবাব দেন, না, ইনি স্বামী। শা'বী জানান, এক মামলায় শুরাইহ একবার অভিভাবকের ছাড় বহাল রেখেছিলেন। পরে সে মত ছেড়ে তিনি বলেন, ইনি স্বামী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Each Side Answers",
+          "bn": "দুই পক্ষ কী যুক্তি দেয়"
+        },
+        "p": [
+          {
+            "en": "For the husband, at-Tabari builds on points he says all accept. A guardian who released the husband from the dower before a divorce would have done nothing valid. The dower is her property, and no guardian may give her property away. Cousins and nephews can be guardians too, and no one accepts their waiver. As-Sa'di says it briefly: the guardian is neither owner nor agent here. Sa'id ibn Jubayr put it as a question: if the guardian waived it and the woman refused, would that stand? When Mujahid and Tawus heard it, they left their own view and followed his.",
+            "bn": "স্বামীর পক্ষে তাবারী দাঁড়ান এমন কিছু কথার উপর, যা তাঁর মতে সবাই মানেন। তালাকের আগে অভিভাবক যদি স্বামীকে মহর থেকে রেহাই দিতেন, তা বৈধ হতো না। মহর মেয়েটির সম্পদ, আর তার সম্পদ বিলিয়ে দেওয়ার অধিকার কোনো অভিভাবকের নেই। চাচাতো ভাই আর ভাতিজারাও অভিভাবক হতে পারে, অথচ তাদের ছাড় কেউ মানেন না। সা'দী সংক্ষেপে বলেন, অভিভাবক এখানে মালিকও নন, উকিলও নন। সাঈদ ইবন জুবাইর কথাটা তুলেছিলেন প্রশ্ন করে: অভিভাবক ছেড়ে দিল, আর মেয়েটি রাজি হলো না, তাহলে কি তা টিকবে? মুজাহিদ ও তাউস এ কথা শুনে নিজেদের মত ছেড়ে তাঁর মত মেনে নেন।"
+          },
+          {
+            "en": "For the guardian, al-Qurtubi sets out the other case. The verse speaks to husbands as you, then mentions the women, then brings in a third person, who should not be the husband again. Nor can every woman waive; some are not in charge of their own property, so the verse would cover both kinds. Ibn Kathir gives a further ground: the guardian gained the dower for her. At-Tabari, Ibn Kathir and al-Qurtubi also relay a report raised to the Prophet ﷺ on this question. None of them grades it, so we only mention it. The ruling in a real case belongs with a scholar.",
+            "bn": "অভিভাবকের পক্ষের যুক্তি কুরতুবী তুলে ধরেন। আয়াত স্বামীদের ডাকে তোমরা বলে, তারপর স্ত্রীদের কথা বলে, তারপর আনে তৃতীয় একজনকে। তাই তিনি আবার স্বামী হওয়ার কথা নয়। তাছাড়া সব নারী ছাড় দিতে পারেন না। কারও কারও নিজের সম্পদ দেখাশোনার ভার নিজের হাতে থাকে না, তাই আয়াত দুই ধরনের নারীর কথাই বলেছে। ইবন কাসীর আরেকটি ভিত্তি জানান: অভিভাবকই তাঁকে এই মহর এনে দিয়েছেন। এ প্রশ্নে তাবারী, ইবন কাসীর ও কুরতুবী নবী ﷺ-এর নামে একটি বর্ণনাও আনেন। তাঁদের কেউ এর মান বলেননি, তাই আমরা শুধু উল্লেখ করলাম। বাস্তব কোনো ঘটনায় ফয়সালা আলিমের কাছেই নিতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Pardon Sits Closer",
+          "bn": "ছাড় দেওয়া কেন বেশি কাছের"
+        },
+        "p": [
+          {
+            "en": "Wa an ta'fu aqrabu lit-taqwa: and that you forgo is nearer to taqwa. Whom does this address? Ash-Sha'bi, in at-Tabari, took it as the husband. Ibn Abbas (RA) took it as both, and said that whichever of them pardons is the nearer to taqwa. At-Tabari prefers his reading, and al-Baghawi agrees, since Arabic uses the masculine form when men and women are spoken to together. He paraphrases: for some of you to pardon others is nearer to taqwa.",
+            "bn": "ওয়া আন তা'ফূ আকরাবু লিত তাকওয়া: আর তোমাদের ছেড়ে দেওয়াই তাকওয়ার বেশি কাছে। কথাটা কাকে বলা? তাবারীর বর্ণনায় শা'বী মনে করতেন, স্বামীকে। ইবন আব্বাস (রাঃ) মনে করতেন, দুজনকেই। তিনি বলেন, দুজনের মধ্যে যে মাফ করে, তাকওয়ার বেশি কাছে সে-ই। তাবারী তাঁর মতকেই এগিয়ে রাখেন। বাগাভীও একমত, কারণ নারী-পুরুষ একসঙ্গে থাকলে আরবীতে পুরুষবাচক রূপই ব্যবহার হয়। তিনি অর্থটা বলেন এভাবে: তোমাদের একে অন্যকে মাফ করা তাকওয়ার বেশি কাছে।"
+          },
+          {
+            "en": "How can letting go of money bring a person nearer to taqwa? At-Tabari raises the question himself. Someone who sets aside his own desire for what Allah has only encouraged, seeking His pleasure, will be all the readier for what Allah has made binding, and will keep further from what He has forbidden. That is the nearness. Yet nearer is a comparison, and it does not accuse anyone who takes the half. If neither gives way, at-Tabari says, she has her half and he has his.",
+            "bn": "টাকা ছেড়ে দিলে মানুষ তাকওয়ার কাছে আসে কীভাবে? তাবারী নিজেই প্রশ্নটা তোলেন। আল্লাহ যে কাজে শুধু উৎসাহ দিয়েছেন, তাঁর সন্তুষ্টির আশায় যে তার জন্য নিজের ইচ্ছা সরিয়ে রাখে, আল্লাহ যা ফরয করেছেন তাতে সে আরও বেশি এগিয়ে থাকবে। আর যা নিষেধ করেছেন, তা থেকে থাকবে আরও দূরে। কাছে আসা মানে এটাই। তবে বেশি কাছে কথাটা তুলনা মাত্র। যিনি অর্ধেক নেন, তাঁর উপর এতে কোনো দোষ চাপে না। তাবারী বলেন, কেউ ছাড় না দিলে স্ত্রী পাবেন তাঁর অর্ধেক, স্বামী পাবেন তাঁর অর্ধেক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Then Where Is the Grace?",
+          "bn": "তাহলে অনুগ্রহ কোথায় গেল?"
+        },
+        "p": [
+          {
+            "en": "Wa la tansawu-l-fadla baynakum: and do not forget grace between you. As-Sa'di says people deal with one another on two levels. One is justice, which is binding: take what is due and give what is due. The other is fadl: give what you do not owe, be easy over your rights, and overlook what is in your heart. No one should forget this second level, he says, even if he reaches it only at times, and least of all with someone he has dealt with or lived alongside. Mujahid said the words hold in this matter and in others.",
+            "bn": "ওয়ালা তানসাউল ফাদলা বাইনাকুম: আর নিজেদের মধ্যে অনুগ্রহ ভুলে যেয়ো না। সা'দী বলেন, মানুষ একে অন্যের সঙ্গে চলে দুই স্তরে। একটা ইনসাফ, যা ওয়াজিব: পাওনা নাও, পাওনা দাও। অন্যটা ফাদল: যা দেওয়ার দায় নেই তা-ও দাও, নিজের হক নিয়ে সহজ হও, মনে যা জমে আছে তা উপেক্ষা করো। তিনি বলেন, এই দ্বিতীয় স্তর ভুলে যাওয়া কারও উচিত নয়, মাঝে মাঝে হলেও তা ধরা চাই। আর যার সঙ্গে লেনদেন বা মেলামেশা ছিল, তার বেলায় তো আরও বেশি। মুজাহিদ বলেন, কথাটা এ ব্যাপারেও খাটে, অন্য ব্যাপারেও।"
+          },
+          {
+            "en": "One Companion made the words visible. At-Tabari relates that Jubayr ibn Mut'im (RA) married, divorced his wife before they had lived together, and sent her the dower. He was asked why he had sent it, and he answered with a question: then where is the grace? In al-Qurtubi's report he sent the dower complete and said that he had more right to pardon than she did. Both could have waited for the other to be generous. He read the verse as his own instruction and went first.",
+            "bn": "একজন সাহাবী কথাটাকে চোখে দেখার মতো করে তুলেছিলেন। তাবারী বর্ণনা করেন, জুবাইর ইবন মুতইম (রাঃ) বিয়ে করেছিলেন, সংসার শুরুর আগেই স্ত্রীকে তালাক দেন, তারপর তাঁকে মহর পাঠিয়ে দেন। তাঁকে জিজ্ঞেস করা হলো, পাঠালেন কেন? তিনি জবাব দিলেন প্রশ্ন দিয়েই: তাহলে অনুগ্রহ কোথায় রইল? কুরতুবীর বর্ণনায় আছে, তিনি পুরো মহর পাঠিয়ে বললেন, মাফ করার হক তাঁর চেয়ে আমারই বেশি। দুজনেই অন্যজনের উদারতার অপেক্ষায় বসে থাকতে পারতেন। তিনি আয়াতটিকে নিজের জন্য নির্দেশ ধরে নিলেন, আর আগে এগিয়ে গেলেন।"
+          },
+          {
+            "en": "No commentary read here attaches a sound hadith to this clause. Ibn Kathir relays one report raised to the Prophet ﷺ through Ali (RA) without grading it, so it is only mentioned. A general narration, not tied to the verse, stands close to its spirit. Al-Bukhari (2076) records from Jabir ibn Abdullah (RA): \"May Allah's mercy be on him who is lenient in his buying, selling, and in demanding back his money.\" The last of the three is where this verse finds both husband and wife, each holding a claim that is rightly theirs.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ অংশের সঙ্গে কোনো সহীহ হাদীস যুক্ত করেনি। ইবন কাসীর আলী (রাঃ)-এর সূত্রে নবী ﷺ-এর নামে একটি বর্ণনা আনেন, কিন্তু তার মান বলেন না। তাই সেটি শুধু উল্লেখ করা হলো। আয়াতের সঙ্গে যুক্ত নয়, তবে এর ভাবের খুব কাছের একটি সাধারণ হাদীস আছে। বুখারী (২০৭৬) জাবির ইবন আবদুল্লাহ (রাঃ) থেকে বর্ণনা করেন: \"আল্লাহর রহমত হোক সেই ব্যক্তির উপর, যে কেনার সময়, বেচার সময় আর নিজের পাওনা চাওয়ার সময় সহজ আচরণ করে।\" তিনটির শেষ জায়গাতেই এ আয়াত স্বামী-স্ত্রী দুজনকে পায়। দুজনের হাতেই তখন নিজের ন্যায্য দাবি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Parting Under His Sight",
+          "bn": "তাঁর দৃষ্টির সামনে বিদায়"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha bima ta'maluna basir: Allah sees whatever you do. Al-Qurtubi hears a promise in it for the one who does good and a loss for the one who does not, for neither your pardon nor your demand for what is due is hidden from Him. At-Tabari says He counts it and keeps it until He repays. This is a comfort to anyone who was generous at the end of a marriage and never thanked. The families may remember only the quarrel, while He saw who gave way.",
+            "bn": "ইন্নাল্লাহা বিমা তা'মালূনা বাসীর: তোমরা যা করো, আল্লাহ তা দেখেন। কুরতুবী এতে শোনেন সৎকর্মশীলের জন্য ওয়াদা, আর যে সৎকর্ম করে না তার জন্য বঞ্চনা। তোমাদের ছাড় দেওয়া তাঁর কাছে গোপন নয়, পাওনা আদায় করতে চাওয়াও নয়। তাবারী বলেন, প্রতিদান দেওয়া পর্যন্ত তিনি তা গুনে রাখেন, সংরক্ষণ করেন। বিয়ের শেষবেলায় যে উদার ছিল অথচ একটা ধন্যবাদও পায়নি, তার জন্য এতে সান্ত্বনা আছে। পরিবারের লোকেরা হয়তো শুধু ঝগড়াটাই মনে রাখবে। কে ছাড় দিয়েছিল, তা তিনি দেখেছেন।"
+          },
+          {
+            "en": "If this is your own story, the verse does not reproach you. It tells people who are parting what is due and what is gracious. It licenses nothing against any woman or man whose marriage ended, and no one may use it to talk a person out of a right. Taking your half is no failure of faith. And where money is not the question, grace still has work to do: a fair word about the other family, a private matter kept private, an old kindness remembered. 2:229 asks for a parting with kindness, and here is one shape it can take.",
+            "bn": "এটা যদি আপনার নিজের জীবনের কথা হয়, আয়াত আপনাকে দোষ দিচ্ছে না। যারা আলাদা হচ্ছে, তাদের আয়াত জানায় কোনটা পাওনা আর কোনটা অনুগ্রহ। যে নারী বা পুরুষের বিয়ে ভেঙেছে, তাঁর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এটা শুনিয়ে কাউকে নিজের হক ছাড়তে রাজি করানোও চলে না। নিজের অর্ধেক নেওয়া ঈমানের কমতি নয়। আর যেখানে টাকার প্রশ্ন নেই, সেখানেও অনুগ্রহের কাজ বাকি থাকে: অন্য পরিবারটি নিয়ে ইনসাফের কথা বলা, গোপন কথা গোপন রাখা, পুরোনো ভালো ব্যবহার মনে রাখা। ২:২২৯ আয়াত সদাচরণের সঙ্গে বিদায় দিতে বলে। তার একটা চেহারা দেখা গেল এখানে।"
+          }
+        ]
+      }
+    ]
+  },
   "2:238": {
     "sections": [
       {
