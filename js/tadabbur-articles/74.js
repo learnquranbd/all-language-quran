@@ -623,6 +623,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "74:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Prohibition Among Commands",
+          "bn": "আদেশের সারিতে এক নিষেধ"
+        },
+        "p": [
+          {
+            "en": "Wa-la tamnun tastakthir: three words in Arabic, and the only prohibition in the run of short orders near the opening of this surah. Before it the Prophet ﷺ is told to arise and warn, to magnify his Lord, to purify his clothing and to forsake the rujz (74:2 to 74:5). After it he is told to be patient for his Lord (74:7). Among those commands stands one thing he is not to do. What that thing is, the commentators explain in several ways.",
+            "bn": "ওয়া লা তামনুন তাসতাকসির। আরবিতে তিনটি শব্দ। সূরার শুরুর দিকে পরপর যে ছোট ছোট আদেশ, তার মধ্যে নিষেধ এই একটিই। এর আগে নবী ﷺ-কে বলা হয়েছে উঠে সতর্ক করতে, রবের বড়ত্ব ঘোষণা করতে, পোশাক পবিত্র রাখতে আর রুজয ছেড়ে দিতে (৭৪:২ থেকে ৭৪:৫)। এর পরে বলা হয়েছে রবের জন্য সবর করতে (৭৪:৭)। এতগুলো করণীয়ের মাঝখানে একটি কাজ বারণ। সেই কাজটা কী, মুফাসসিরগণ তার জবাব দেন কয়েকভাবে।"
+          },
+          {
+            "en": "The variety begins in the words. Al-Qurtubi notes that manantu can simply mean I gave, and that a gift itself may be called a minna. He also allows that mann here may mean counting out favours to the person who received them. Mujahid is reported to have heard weakness in it. The second verb then means either seeking more or counting something as much, depending on the reading. Al-Qurtubi lists 11 interpretations; Ibn Kathir, writing more briefly, brings four and says which seems clearest to him.",
+            "bn": "এত ব্যাখ্যার শুরু শব্দ দুটিতেই। কুরতুবী বলেন, মানানতু মানে হতে পারে সোজাসুজি 'আমি দিলাম', আর দানকেও বলা হয় মিন্না। আবার তাঁর মতে এখানে মান্ন মানে উপকার পাওয়া মানুষকে উপকারের ফিরিস্তি শোনানোও হতে পারে। মুজাহিদ শব্দটিতে দুর্বলতার অর্থ শুনেছেন বলে বর্ণনা আছে। ব্যাখ্যা যেমন, দ্বিতীয় ক্রিয়াটির অর্থও তেমন: বেশি পেতে চাওয়া, অথবা কোনো কিছুকে অনেক মনে করা। কুরতুবী মোট ১১টি ব্যাখ্যা গুনে দেন। ইবন কাসীর সংক্ষেপে চারটি আনেন, তারপর বলেন কোনটি তাঁর কাছে বেশি স্পষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bait in an Open Hand",
+          "bn": "খোলা হাতে লুকানো টোপ"
+        },
+        "p": [
+          {
+            "en": "The reading with the most names behind it concerns gifts. At-Tabari reports from Ibn 'Abbas (RA): do not give a gift by which you seek something better than it. He brings the same sense from 'Ikrima, Ibrahim, ad-Dahhak, Qatada and Tawus, and Ibn Kathir adds 'Ata' and as-Suddi. Al-Baghawi calls it the view of most commentators, and al-Muyassar gives it as the meaning without mentioning another. What is forbidden on this reading is not generosity. It is a gift that leaves the hand already looking for a larger one.",
+            "bn": "সবচেয়ে বেশি নাম যে ব্যাখ্যার পক্ষে, তা উপহার নিয়ে। তাবারী ইবন আব্বাস (রাঃ)-এর কথা আনেন: এমন দান কোরো না, যা দিয়ে তুমি তার চেয়ে ভালো কিছু খুঁজছ। একই অর্থ তিনি আনেন ইকরিমা, ইবরাহীম, দাহহাক, কাতাদা ও তাউসের কাছ থেকে। ইবন কাসীর যোগ করেন আতা ও সুদ্দীর নাম। বাগাভী একে বেশির ভাগ মুফাসসিরের মত বলেন। মুয়াসসার শুধু এ অর্থটিই দেয়, অন্য কোনোটির কথা তোলে না। এ ব্যাখ্যায় উদারতা নিষেধ নয়। নিষেধ সেই উপহার, যা হাত থেকে বেরোনোর সময়ই আরও বড় কিছুর খোঁজে থাকে।"
+          },
+          {
+            "en": "Mujahid, in one of at-Tabari's reports, describes the act: you give wealth by way of musana'a, to win someone over, hoping for a better reward than it in this world. Al-Qurtubi has the same word from al-Qurazi. The gift has become a tool. In al-Baghawi, Qatada says: do not give anything out of greed for a worldly repayment. The explanation that follows turns the sentence the right way up: give for your Lord, and intend Allah by it.",
+            "bn": "তাবারীর এক বর্ণনায় মুজাহিদ কাজটার ছবি আঁকেন: তুমি সম্পদ দিচ্ছ মুসানাআ হিসেবে, মানে কারও মন জোগাতে, আর আশা করছ দুনিয়াতেই তার চেয়ে ভালো প্রতিদান। কুরতুবী একই শব্দ আনেন কুরাযীর কাছ থেকে। উপহার তখন আর উপহার থাকে না, হয়ে যায় কাজ হাসিলের হাতিয়ার। বাগাভীর বর্ণনায় কাতাদা বলেন: দুনিয়ার প্রতিদানের লোভে কিছু দিয়ো না। এর পরের ব্যাখ্যাটুকু কথাটাকে সোজা পথে দাঁড় করায়: দাও তোমার রবের জন্য, আর তা দিয়ে আল্লাহকেই চাও।"
+          },
+          {
+            "en": "Al-Qurtubi shows how the grammar carries this sense. In the recitation of the majority the second verb is tastakthiru, and it describes a state, as one says Zayd came running. So the meaning is: do not give a thing while reckoning on taking more than it in exchange. Heard this way, the two verbs belong to one moment. The hope for more is not a second act that follows the giving. It is the condition the giver is in while his hand is still open.",
+            "bn": "বাক্যের গড়ন কীভাবে এ অর্থ বহন করে, কুরতুবী তা দেখান। অধিকাংশের কিরাআতে দ্বিতীয় ক্রিয়াটি তাসতাকসিরু, আর তা একটা অবস্থা বোঝায়। যেমন বলা হয়, যায়দ এল দৌড়াতে দৌড়াতে। অর্থ তাহলে এই: বদলে আরও বেশি নেবে, এই হিসাব মনে রেখে কিছু দিয়ো না। এভাবে শুনলে দুটি ক্রিয়া একই মুহূর্তের। আগে দান, পরে লোভ, এমন নয়। হাত যখন খোলা, দাতার মনের অবস্থাটা তখনই এই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Bill Presented to Allah",
+          "bn": "আল্লাহর কাছে পাওনা নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Hasan hears the verse turned upward. In at-Tabari's reports he says: do not hold your deeds up as a favour, counting them as much before your Lord. Ar-Rabi' ibn Anas says: do not let your deeds be much in your own eye, for beside what Allah has blessed you with and given you they are little. Al-Qurtubi adds Ibn Kaysan's reason: your deed is itself a favour from Allah to you, since He made for you a way to worship Him. Here the word more is about the size a deed takes on in the mind of its doer.",
+            "bn": "হাসান বসরী আয়াতটিকে শোনেন উপরের দিকে মুখ করে। তাবারীর বর্ণনায় তিনি বলেন: নিজের আমলকে রবের সামনে অনেক ভেবে অনুগ্রহ হিসেবে তুলে ধোরো না। রাবী ইবন আনাস বলেন: তোমার আমল যেন তোমার নিজের চোখে বেশি না ঠেকে। আল্লাহ তোমাকে যে নেয়ামত দিয়েছেন, তার পাশে তা সামান্যই। কুরতুবী ইবন কায়সানের দেওয়া কারণটাও আনেন: তোমার আমলটাই তো তোমার উপর আল্লাহর অনুগ্রহ, কারণ তাঁর ইবাদতের পথ তিনিই তোমাকে করে দিয়েছেন। এখানে 'বেশি' কথাটা সম্পদ নিয়ে নয়। নিজের কাজ নিজের মনে কত বড় হয়ে ওঠে, কথাটা তা নিয়ে।"
+          },
+          {
+            "en": "At-Tabari chooses this reading, and he argues from the setting. In the verses before it, he says, Allah commands His Prophet ﷺ to strive in calling people to Him and to be patient with the harm he meets, so it is more fitting for this verse to be of the same kind. Al-Qurtubi prefers the reading about gifts, yet calls this reading sound: if a child of Adam obeyed Allah all his life without slackening, he would not reach thanks for even part of His blessings. The reflection on 49:17 follows people who did count their Islam as a favour.",
+            "bn": "তাবারী এ ব্যাখ্যাটিই বেছে নেন, আর যুক্তি দেন প্রসঙ্গ থেকে। তিনি বলেন, আগের আয়াতগুলোতে আল্লাহ তাঁর নবী ﷺ-কে আদেশ দিয়েছেন তাঁর দিকে ডাকার কাজে পরিশ্রম করতে আর সে পথে পাওয়া কষ্টে সবর করতে। তাই এ আয়াতও সেই ধরনের কথা হওয়াই বেশি মানানসই। কুরতুবীর পছন্দ উপহারের ব্যাখ্যা, তবু এটিকেও তিনি সঠিক বলেন। আদমসন্তান যদি সারা জীবন একটুও ঢিল না দিয়ে আল্লাহর আনুগত্য করে, তবু তাঁর নেয়ামতের সামান্য শোকরটুকুও আদায় হবে না। নিজেদের ইসলামকে যারা অনুগ্রহ ভেবেছিল, তাদের কথা আছে ৪৯:১৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rope Worn Thin",
+          "bn": "ক্ষয়ে যাওয়া দড়ি"
+        },
+        "p": [
+          {
+            "en": "Another reading reaches us from Mujahid by way of Khusayf, and it turns the verse around. Do not grow weak in seeking more good, he says, and he explains that tamnun in the speech of the Arabs means you grow weak. At-Tabari connects this with their phrase habl manin, said of a rope when it is weak. The same word returns in the reflection on 95:6, where at-Tabari uses it to explain the reward called ghayru mamnun. The books set this beside Mujahid's words about gifts and do not say how he held the two together.",
+            "bn": "মুজাহিদের আরেকটি ব্যাখ্যা আসে খুসাইফের সূত্রে, আর তাতে আয়াতের মুখ ঘুরে যায়। তিনি বলেন: আরও কল্যাণ চাইতে গিয়ে দুর্বল হোয়ো না। বুঝিয়ে দেন, আরবদের ভাষায় তামনুন মানে তুমি দুর্বল হয়ে পড়ো। তাবারী একে মেলান তাদের 'হাবলুন মানীন' কথাটির সঙ্গে, দড়ি দুর্বল হলে যা বলা হয়। একই শব্দ ফিরে আসে ৯৫:৬ আয়াতের আলোচনায়, তাবারী যেখানে তা দিয়ে গাইরু মামনূন পুরস্কারের অর্থ বোঝান। উপহার নিয়ে মুজাহিদের যে কথা, কিতাবগুলো এটিকে তার পাশেই রাখে। দুটিকে তিনি কীভাবে মেলাতেন, তা বলে না।"
+          },
+          {
+            "en": "Set beside the others, this reading praises a wanting that they warn against. There the wish for more is the fault, whether it is more wealth or more credit. Here the wish for more is right, because what is sought is good itself, and the fault is a grip that slackens. One person can live by both. He can want nothing back for what he gave today and still want to give again tomorrow. That pairing is our own reflection; the commentaries list the readings separately and leave them so.",
+            "bn": "অন্য ব্যাখ্যাগুলোর পাশে রাখলে একটা তফাত চোখে পড়ে। সেখানে বেশি চাওয়াটাই দোষ, সে বেশি সম্পদ হোক বা বেশি কৃতিত্ব। এখানে বেশি চাওয়াটাই ঠিক, কারণ যা চাওয়া হচ্ছে তা কল্যাণ। দোষ হলো মুঠি ঢিলে হয়ে যাওয়া। একজন মানুষ দুটিই মেনে চলতে পারেন। আজ যা দিলেন তার বদলে কিছু চান না, অথচ কাল আবার দিতে চান। এভাবে মেলানোটা আমাদের নিজেদের ভাবনা। তাফসীরগুলো ব্যাখ্যাগুলোকে আলাদা আলাদাই রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Charged for the Message",
+          "bn": "বার্তার কোনো দাম ধরা নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Zayd ties the verse to the office of the person it addresses. In at-Tabari's report he says: do not hold over people the prophethood and the Qur'an We sent you with, seeking much from them by it and taking for it a return from this world. On this reading the gift in question is the message itself, and it was to reach people with no price on it. Earlier messengers said so aloud: in 26:109 Nuh (AS) tells his people that he asks them for no payment, and the reflection there takes up his words.",
+            "bn": "ইবন যায়দ আয়াতটিকে জুড়ে দেন যাঁকে বলা হচ্ছে তাঁর দায়িত্বের সঙ্গে। তাবারীর বর্ণনায় তাঁর কথা: যে নবুওয়াত আর যে কুরআন দিয়ে আমি তোমাকে পাঠিয়েছি, তা মানুষের উপর অনুগ্রহ হিসেবে চাপিয়ো না। তা দিয়ে তাদের কাছ থেকে বেশি কিছু চেয়ো না, বদলে দুনিয়ার কোনো বিনিময় নিয়ো না। এ ব্যাখ্যায় দানটা হলো খোদ বার্তা, আর তা মানুষের কাছে পৌঁছাবে কোনো দাম ছাড়াই। আগের রাসূলগণও এ কথা মুখে বলেছেন। ২৬:১০৯ আয়াতে নূহ (আঃ) তাঁর জাতিকে জানান, তিনি তাদের কাছে কোনো পারিশ্রমিক চান না। সেখানকার আলোচনায় কথাটা আছে।"
+          },
+          {
+            "en": "As-Sa'di widens the circle to every kindness. Do not remind people of the favours you have done them, in religion or in worldly things, he says, making much of yourself by it. Do good to people as far as you can, forget your good deed, seek its reward only from Allah Most High, and treat those you helped and those you did not as equals. Al-Qurtubi also allows this sense of mann here and supports it with the words on charity undone by reminders and hurt; the reflection on 2:264 takes up that harm in full.",
+            "bn": "সা'দী কথাটাকে ছড়িয়ে দেন সব রকম উপকারের উপর। তিনি বলেন, দ্বীনের হোক বা দুনিয়ার, মানুষের যে উপকার করেছ তার খোঁটা দিয়ে নিজেকে বড় কোরো না। যতটা পারো মানুষের ভালো করো, তারপর নিজের করা ভালোটুকু ভুলে যাও। তার প্রতিদান চাও কেবল আল্লাহ তাআলার কাছে। আর যাদের উপকার করেছ আর যাদের করোনি, সবাইকে এক চোখে দেখো। কুরতুবীও এখানে মান্ন শব্দের এ অর্থ মেনে নেন। সমর্থনে আনেন সেই আয়াত, যেখানে খোঁটা আর কষ্ট দিয়ে দান নষ্ট করতে মানা করা হয়েছে। সে ক্ষতির পুরো আলোচনা আছে ২:২৬৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "His Alone, or Ours Too?",
+          "bn": "শুধু তাঁর, নাকি আমাদেরও?"
+        },
+        "p": [
+          {
+            "en": "Was the rule about gifts for the Prophet ﷺ only? Ad-Dahhak says so in at-Tabari: it is for the Prophet ﷺ in particular, while people in general are given room. Al-Baghawi reports the restriction from both ad-Dahhak and Mujahid. Al-Qurtubi records the reason ad-Dahhak gave: Allah forbade it to His Messenger ﷺ because he was commanded to the noblest manners and the highest character, and He allowed it to his community. As-Sa'di draws the same consequence: if the verse is about giving in order to be repaid with more, it would be particular to him.",
+            "bn": "উপহারের এ নিয়ম কি শুধু নবী ﷺ-এর জন্য? তাবারীর বর্ণনায় দাহহাক তা-ই বলেন: এটি বিশেষভাবে নবী ﷺ-এর জন্য, আর সাধারণ মানুষের জন্য এতে ছাড় আছে। বাগাভী এ কথা আনেন দাহহাক ও মুজাহিদ দুজনের কাছ থেকেই। দাহহাকের দেওয়া কারণটি আছে কুরতুবীতে: রাসূল ﷺ-কে সবচেয়ে মহৎ আদব আর সবচেয়ে উঁচু চরিত্রের আদেশ দেওয়া হয়েছিল, তাই আল্লাহ তাঁর জন্য এটি হারাম করেছেন, আর তাঁর উম্মতের জন্য বৈধ রেখেছেন। সা'দীও একই সিদ্ধান্ত টানেন: আয়াতটি যদি বেশি ফেরত পাওয়ার আশায় দেওয়া নিয়ে হয়, তবে তা বিশেষভাবে তাঁরই জন্য।"
+          },
+          {
+            "en": "Allowed does not mean admired. Ma'arif al-Qur'an says that another verse seems to permit such giving to common people, yet it calls the practice reprehensible, and for the Prophet ﷺ unlawful. A passage al-Qurtubi opens with Ibn al-'Arabi's name reasons that if he did not give in order to gain more, the wealthy have all the more cause to avoid it, since it is one of the doors to humiliation. The same discussion still counts it lawful for other people. The early opinions on that kind of gift are set out in the reflection on 30:39.",
+            "bn": "তবে বৈধ মানেই প্রশংসার কাজ নয়। মাআরিফুল কুরআন বলে, অন্য একটি আয়াত থেকে মনে হয় সাধারণ মানুষের জন্য এমন দেওয়ার অনুমতি আছে। তবু কাজটাকে সে নিন্দনীয় বলে, আর নবী ﷺ-এর জন্য হারাম। কুরতুবী ইবনুল আরাবীর নাম দিয়ে যে আলোচনা শুরু করেন, সেখানে যুক্তিটা এমন: তিনি যখন বেশি পাওয়ার জন্য দিতেন না, তখন ধনীদের তো এ থেকে আরও বেশি দূরে থাকা উচিত, কারণ এ অপমানের দরজাগুলোর একটি। তবে সেই আলোচনাতেই অন্য মানুষের জন্য একে জায়েয ধরা হয়েছে। এমন উপহার নিয়ে প্রথম যুগের আলেমদের মতগুলো আছে ৩০:৩৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Even for a Sheep's Trotter",
+          "bn": "পায়ার দাওয়াতও কবুল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi pauses to describe how the Prophet ﷺ lived with wealth. He did not gather up this world, he says, and what was left from his family's upkeep was spent on the needs of the Muslims. Charity was forbidden to him and gifts were permitted, so he would accept a gift and give something for it; a report of that habit is quoted at 12:62. The discussion also recalls 20:131, where he is told not to stretch his eyes toward what others have been given to enjoy.",
+            "bn": "সম্পদের সঙ্গে নবী ﷺ-এর সম্পর্ক কেমন ছিল, কুরতুবী একটু থেমে তার ছবি আঁকেন। তিনি দুনিয়া জমাতেন না। পরিবারের খরচের পর যা বাঁচত, তা যেত মুসলমানদের প্রয়োজনে। সাদাকা তাঁর জন্য হারাম ছিল, হাদিয়া ছিল হালাল। তাই তিনি হাদিয়া নিতেন, বদলে কিছু দিতেনও। এ অভ্যাসের একটি বর্ণনা ১২:৬২ আয়াতের আলোচনায় উদ্ধৃত আছে। এ প্রসঙ্গে ২০:১৩১ আয়াতের কথাও আসে, যেখানে তাঁকে বলা হয়েছে অন্যদের ভোগের সামগ্রীর দিকে চোখ না বাড়াতে।"
+          },
+          {
+            "en": "Among these lines al-Qurtubi cites a saying without naming a collection. Al-Bukhari records it in his Sahih (2568) from Abu Hurayra (RA): The Prophet (ﷺ) said, \"I shall accept the invitation even if I were invited to a meal of a sheep's trotter, and I shall accept the gift even if it were an arm or a trotter of a sheep.\" It is a general saying about invitations and gifts, not an explanation of this verse, and the commentaries read here bring no saying of his that explains it. What it shows is someone who did not weigh a gift by its size.",
+            "bn": "এ কথাগুলোর মাঝেই কুরতুবী একটি হাদীস আনেন, কোন সংকলনের তা বলেন না। বুখারী তাঁর সহীহ গ্রন্থে (২৫৬৮) আবু হুরায়রা (রাঃ) থেকে তা বর্ণনা করেছেন। নবী ﷺ বলেছেন: “আমাকে যদি সামনের রান বা পায়ার দাওয়াতও দেওয়া হয়, আমি তাতে সাড়া দেব। আর আমাকে যদি সামনের রান বা পায়া হাদিয়া দেওয়া হয়, আমি তা কবুল করব।” (আমাদের অনুবাদ) এটি দাওয়াত আর হাদিয়া নিয়ে সাধারণ এক হাদীস, এ আয়াতের ব্যাখ্যা নয়। এখানে পড়া তাফসীরগুলোতে এ আয়াতের ব্যাখ্যায় তাঁর কোনো হাদীস আসেনি। হাদীসটিতে আমরা এমন একজনকে দেখি, যিনি উপহারের ওজন তার আকার দিয়ে মাপতেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Each Commentary Settles",
+          "bn": "কোন তাফসীর কোথায় থামে"
+        },
+        "p": [
+          {
+            "en": "The commentaries do not all settle in one place. Ibn Kathir calls the reading about gifts the more apparent, and adds that Allah knows best. Al-Qurtubi says the same, while allowing that all the readings may be intended. At-Tabari prefers the one about deeds held up before Allah. As-Sa'di puts first the one about reminding people of favours, and brings the one about gifts after it with the words it has been said. We leave that difference where it stands and do not choose between them.",
+            "bn": "তাফসীরগুলো সব এক জায়গায় গিয়ে থামে না। ইবন কাসীর উপহারের ব্যাখ্যাটিকে বেশি স্পষ্ট বলেন, সঙ্গে জুড়ে দেন: আল্লাহই ভালো জানেন। কুরতুবীও তা-ই বলেন, যদিও সবগুলো অর্থই উদ্দেশ্য হতে পারে, সে সুযোগ রাখেন। তাবারীর পছন্দ আল্লাহর সামনে আমল বড় করে দেখানোর ব্যাখ্যা। সা'দী সবার আগে আনেন মানুষকে খোঁটা দেওয়ার অর্থটি, আর উপহারের অর্থটি আনেন তার পরে, 'বলা হয়েছে' কথাটি দিয়ে। এ মতভেদ যেমন আছে তেমনই রাখলাম, কোনো একটিকে বেছে নিলাম না।"
+          },
+          {
+            "en": "Al-Qurtubi's longer list carries the warning further into ordinary life. One entry, given without a name, says: do not say, I prayed and was not answered. Another says: do not do good in order to show it to people. Neither is about money. In the first a person has treated prayer as a payment that should have bought something; in the second the return he wants is to be seen. Two more entries from the same list, on giving for your Lord and waiting for His reward, are told in the reflection on 74:7.",
+            "bn": "কুরতুবীর লম্বা তালিকা সতর্কবাণীটিকে আরও নিয়ে আসে রোজকার জীবনে। কারও নাম ছাড়া একটি ব্যাখ্যায় আছে: এ কথা বোলো না যে দোয়া করলাম, কবুল হলো না। আরেকটিতে আছে: মানুষকে দেখানোর জন্য ভালো কাজ কোরো না। কোনোটিই টাকাপয়সা নিয়ে নয়। প্রথমটিতে মানুষ দোয়াকে ভেবেছে দাম, যা দিলে কিছু একটা হাতে আসার কথা। দ্বিতীয়টিতে সে যে বিনিময় চায়, তা হলো লোকে তাকে দেখুক। ওই তালিকার আরও দুটি কথা, রবের জন্য দান করা আর তাঁর প্রতিদানের অপেক্ষায় থাকা, বলা আছে ৭৪:৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Hand Has Closed",
+          "bn": "দিয়ে দেওয়ার পরের সময়টা"
+        },
+        "p": [
+          {
+            "en": "The verse speaks to the one who gives, about his own giving. It licenses nothing against any living person or community. No one may use it to accuse a neighbour of giving with a motive, or to shame someone who was helped and could not repay. Al-Qurtubi's discussion leaves earning and seeking increase lawful for people. Nor does the verse tell a believer to hope for nothing. As-Sa'di keeps the hope of reward and says where to place it: with Allah alone.",
+            "bn": "আয়াতটি কথা বলে দাতার সঙ্গে, তার নিজের দেওয়া নিয়ে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুরই অনুমতি দেয় না। প্রতিবেশী মতলব নিয়ে দিয়েছে, এ আয়াত দেখিয়ে এমন অভিযোগ তোলা যায় না। সাহায্য পেয়ে যে ফেরত দিতে পারেনি, তাকে লজ্জা দেওয়াও যায় না। রোজগার করা আর তাতে বৃদ্ধি চাওয়া কুরতুবীর আলোচনায় মানুষের জন্য জায়েযই থাকে। মুমিনকে কিছুই আশা না করতেও বলা হয়নি। সা'দী প্রতিদানের আশা বহাল রাখেন, শুধু বলে দেন আশাটা কোথায় রাখতে হবে: একমাত্র আল্লাহর কাছে।"
+          },
+          {
+            "en": "The rest is our own reflection. Giving without counting can be practised in small ways. Before a gift: would I still send it if I knew nothing would come back? Afterwards: I can leave it unmentioned and stop watching for thanks. When someone I once helped says no to me, the old favour can stay out of the conversation. And when a month of worship begins to feel like credit, I can remember who gave me the strength for it. Then the next command makes sense: for your Lord, be patient.",
+            "bn": "বাকিটুকু আমাদের নিজেদের ভাবনা। হিসাব না রেখে দেওয়ার অভ্যাস ছোট ছোট কাজেই গড়া যায়। উপহার পাঠানোর আগে: কিছুই ফিরে আসবে না জানলেও কি এটা পাঠাতাম? পাঠানোর পরে: কথাটা আর না তুললেই হয়, ধন্যবাদের পথ চেয়ে বসে না থাকলেই হয়। একদিন যার উপকার করেছি, সে আজ আমাকে না বলে দিলে পুরোনো উপকারের কথা আলাপে না আনলেও চলে। আর এক মাসের ইবাদত যখন জমা টাকার মতো মনে হতে থাকে, তখন মনে করতে পারি শক্তিটা কে দিয়েছিলেন। এরপর পরের আদেশটা সহজেই বোঝা যায়: তোমার রবের জন্য সবর করো।"
+          }
+        ]
+      }
+    ]
+  },
   "74:7": {
     "sections": [
       {

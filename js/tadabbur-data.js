@@ -74643,6 +74643,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Make room for those who come late as if they had always been yours, and do not let new friendships take what belongs to your own relatives.",
     "lessonBn": "যারা দেরিতে আসে তাদের এমনভাবে জায়গা দিন যেন তারা বরাবরই আপনার লোক, আর নতুন বন্ধুত্ব যেন নিজের আত্মীয়ের হক নিয়ে না নেয়।"
+  },
+  "74:6": {
+    "reflectionEn": "Three words sit among the first orders given to the Prophet ﷺ: do not do a favour in order to gain more. He is about to give people more than anyone has given them, and he is told to keep his eyes off the return. A gift can look generous and still be a fishing line. I send something and wait for something larger. I help, and the help becomes a story I bring up later. I pray for a season and begin to feel that I am owed. The verse does not ask me to give less. It asks me to let go of what I gave, so that nobody has to pay me back, not with money, not with praise, not even with a grateful face.",
+    "reflectionBn": "নবী ﷺ-কে দেওয়া একেবারে প্রথম দিকের আদেশগুলোর মাঝখানে বসে আছে তিনটি শব্দ: বেশি পাওয়ার আশায় অনুগ্রহ কোরো না। মানুষকে তিনি এমন কিছু দিতে যাচ্ছেন, যা আর কেউ কখনো দেয়নি। আর তখনই তাঁকে বলা হলো, বিনিময়ের দিকে চোখ রেখো না। বাইরে থেকে উদার দেখায়, অথচ ভেতরে বড়শি গাঁথা, এমন উপহারও হয়। আমি কিছু পাঠাই, আর তার চেয়ে বড় কিছুর অপেক্ষায় থাকি। কাউকে সাহায্য করি, পরে সেই সাহায্যের গল্প বারবার তুলি। কিছুদিন মন দিয়ে ইবাদত করি, তারপর মনে হতে থাকে আমার যেন কিছু পাওনা হয়ে গেছে। আয়াতটি আমাকে কম দিতে বলে না। বলে, যা দিয়েছি তা ছেড়ে দিতে। তাহলে কাউকে আর আমার ঋণ শোধ করতে হয় না, টাকা দিয়ে নয়, প্রশংসা দিয়ে নয়, কৃতজ্ঞ একটা মুখ দেখিয়েও নয়।",
+    "pointsEn": [
+      "What was the last thing I gave while quietly expecting something better in return?",
+      "Which old favour do I still bring up, aloud or in my head, when someone disappoints me?",
+      "Has any act of worship begun to feel to me like something Allah should repay, instead of something He enabled?",
+      "Do I treat the people I have helped differently from those I have not, as though they owed me loyalty?",
+      "What good have I slackened in, and what small step would take it up again this week?"
+    ],
+    "pointsBn": [
+      "শেষ কবে কাউকে কিছু দিয়েছি, আর মনে মনে তার চেয়ে ভালো কিছু ফেরত পাওয়ার আশা রেখেছি?",
+      "কেউ মনে কষ্ট দিলে কোন পুরোনো উপকারের কথা আমি এখনো তুলি, মুখে হোক বা মনে মনে?",
+      "আমার কোনো ইবাদত কি এখন এমন মনে হয়, যেন আল্লাহর কাছে তার দাম পাওনা আছে? অথচ সে ইবাদতের সামর্থ্য তো তিনিই দিয়েছেন।",
+      "যাদের উপকার করেছি আর যাদের করিনি, তাদের সঙ্গে কি আমার আচরণ আলাদা, যেন প্রথম দলের আনুগত্য আমার প্রাপ্য?",
+      "কোন ভালো কাজে আমার ঢিলেমি এসে গেছে? এ সপ্তাহে কোন ছোট পদক্ষেপে সেটা আবার শুরু করা যায়?"
+    ],
+    "lessonEn": "Give, and let go of what you gave: do not fish for a larger return, do not remind people of it, and do not hold your deeds up before Allah as a debt.",
+    "lessonBn": "দিন, আর দেওয়ার পর তা ছেড়ে দিন। বড় কিছু ফেরত পাওয়ার ফন্দি আঁটবেন না, মানুষকে খোঁটা দেবেন না, আর নিজের আমল আল্লাহর সামনে এমনভাবে তুলে ধরবেন না যেন তাঁর কাছে কিছু পাওনা আছে।"
   }
 };
 
