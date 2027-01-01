@@ -2115,6 +2115,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Seven Words, Left Mid-Scene",
+          "bn": "সাত শব্দে থেমে থাকা দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "Wa hal ataka naba'u l-khasmi idh tasawwaru l-mihrab: and has the news of the disputants reached you, when they climbed over into the prayer chamber? Seven Arabic words hold a question, a piece of news, the people it concerns and the way they arrived. The sentence does not finish here. 38:22 carries it on to what happened inside, 38:23 brings the complaint and 38:24 the answer, and each has its own reflection. This one stays with the opening: how the account is announced, who came, and what they climbed.",
+            "bn": "ওয়া হাল আতাকা নাবাউল খাসমি ইয তাসাওওয়ারুল মিহরাব: আর বিবাদীদের খবর কি আপনার কাছে পৌঁছেছে, যখন তারা দেয়াল টপকে ইবাদতের ঘরে এল? আরবিতে মাত্র সাতটি শব্দ। তাতেই আছে একটা প্রশ্ন, একটা খবর, কাদের খবর আর তারা কীভাবে এল। বাক্যটা এখানে শেষ হয় না। ভেতরে কী ঘটল তা বলে ৩৮:২২, অভিযোগ আসে ৩৮:২৩ আয়াতে, জবাব ৩৮:২৪ আয়াতে। প্রতিটির আলাদা আলোচনা আছে। এখানে আমরা থাকব শুরুটা নিয়ে: খবরটা কীভাবে দেওয়া হলো, কারা এল, আর তারা কী টপকাল।"
+          },
+          {
+            "en": "As-Sa'di explains why it comes at this point. Allah had just mentioned that He gave His prophet Dawud (AS) decisive speech in disputes between people, and Dawud was known for it and sought out for it. So He goes on to the news of two disputants who brought their case to him. The join is close. 38:20 names the gift, and the very next words bring people who need it. Whoever is known to settle quarrels will have quarrels carried to him.",
+            "bn": "কথাটা ঠিক এখানে কেন এল, সা'দী তা বুঝিয়ে দেন। আল্লাহ একটু আগেই বলেছেন, মানুষের বিবাদে ফয়সালাকারী কথা তিনি তাঁর নবী দাঊদ (আঃ)-কে দিয়েছেন। এ গুণে তিনি পরিচিত ছিলেন, এর খোঁজেই লোকে তাঁর কাছে আসত। তাই এরপর আসে দুই বিবাদীর খবর, যারা তাদের মামলা নিয়ে তাঁর কাছে এসেছিল। জোড়াটা খুব কাছের। ৩৮:২০ আয়াত দানটির নাম বলে, আর ঠিক পরের কথাতেই হাজির হয় সেই দানের মুখাপেক্ষী মানুষ। যিনি ঝগড়া মেটাতে জানেন, লোকে ঝগড়া নিয়ে তাঁর কাছেই আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "News, Where Others Say Story",
+          "bn": "অন্যত্র কাহিনি, এখানে খবর"
+        },
+        "p": [
+          {
+            "en": "At-Tabari reads the words as Allah's address to His Prophet Muhammad ﷺ: has it reached you, O Muhammad? The Muyassar likewise writes, O Messenger. Tafsir al-Jalalayn says what kind of question this is. The word hal is used here to stir curiosity and a desire to listen to what will follow. The question makes room in the listener before the account begins, and everyone who recites the verse after him is drawn forward in the same way.",
+            "bn": "তাবারী কথাগুলোকে পড়েন নবী মুহাম্মাদ ﷺ-এর প্রতি আল্লাহর সম্বোধন হিসেবে: হে মুহাম্মাদ, খবরটা কি আপনার কাছে পৌঁছেছে? মুয়াসসারও লেখে, হে রাসূল। এ কেমন প্রশ্ন, তা বলে দেয় তাফসীরুল জালালাইন। এখানে 'হাল' শব্দটি এসেছে কৌতূহল জাগাতে, সামনে যা আসছে তা শোনার আগ্রহ তৈরি করতে। খবর শুরুর আগে প্রশ্নটা শ্রোতার মনে জায়গা করে নেয়। তাঁর পরে যে-ই আয়াতটি পড়ে, সে-ও একইভাবে সামনে এগিয়ে যায়।"
+          },
+          {
+            "en": "Five other verses ask hal ataka, has it reached you: 20:9, 51:24, 79:15, 85:17 and 88:1. In all five the next word is hadith, a story or report. Only here is it naba', news. Al-Baghawi glosses naba' with the plain word khabar, a report, and so does the Muyassar, so the difference should not be pressed too hard. As-Sa'di does hear weight in it: fa-innahu naba'un 'ajib, for it is wondrous news. How the commentators understand the phrase hal ataka itself is set out at 51:24 and 88:1.",
+            "bn": "আরও পাঁচটি আয়াতে 'হাল আতাকা', মানে 'আপনার কাছে কি পৌঁছেছে', প্রশ্নটি আছে: ২০:৯, ৫১:২৪, ৭৯:১৫, ৮৫:১৭ ও ৮৮:১। পাঁচটিতেই এরপরের শব্দ 'হাদীস', মানে কাহিনি বা বিবরণ। শুধু এখানে এসেছে 'নাবা', মানে খবর। বাগাভী 'নাবা'-র অর্থ করেন সাদামাটা 'খবর' দিয়ে, মুয়াসসারও তা-ই করে। তাই পার্থক্যটা নিয়ে বেশি টানাটানি করা ঠিক নয়। তবে সা'দী শব্দটিতে ওজন টের পান: ফাইন্নাহু নাবাউন আজীব, কারণ এ এক আশ্চর্য খবর। 'হাল আতাকা' কথাটা তাফসীরকারেরা কীভাবে বোঝেন, তা আছে ৫১:২৪ ও ৮৮:১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Noun for Any Number",
+          "bn": "একজন হোক বা অনেক, শব্দ একটাই"
+        },
+        "p": [
+          {
+            "en": "Al-khasm looks singular, yet the verb that follows is plural: they climbed. At-Tabari explains that the word came in the form of one because it is a verbal noun, like zawr and safr, and is made neither dual nor plural. Al-Qurtubi says the same: khasm is used of one, of two and of a group, since it is a verbal noun at root. Al-Baghawi adds that it serves for male and female alike.",
+            "bn": "'আল-খাসম' দেখতে একবচন, অথচ এরপরের ক্রিয়া বহুবচন: তারা টপকাল। তাবারী বলেন, শব্দটি একবচনের চেহারায় এসেছে কারণ এটি মাসদার, 'যাওর' আর 'সাফর'-এর মতো। এর দ্বিবচন হয় না, বহুবচনও না। কুরতুবীও একই কথা বলেন: মূলে মাসদার বলে 'খাসম' একজন, দুজন আর একদল, সবার বেলাতেই চলে। বাগাভী যোগ করেন, পুরুষ আর নারী দুইয়ের জন্যই শব্দটি এক।"
+          },
+          {
+            "en": "The poets used it that way, and two commentators bring a line each. At-Tabari cites Labid, whose khasm count up old scores like jealous bull camels. Al-Qurtubi quotes a poet he does not name, who pictures an angry khasm shaking their beards the way horses shake their nosebags. In both lines the noun stays single while everything around it is plural. The pictures also show the heat the word carries.",
+            "bn": "কবিরাও শব্দটি এভাবেই ব্যবহার করেছেন। দুজন তাফসীরকার একটি করে পঙ্‌ক্তি আনেন। তাবারী আনেন লাবীদের কথা, যাঁর 'খাসম' পুরোনো শত্রুতার হিসাব কষে ঈর্ষাকাতর মদ্দা উটের মতো। কুরতুবী নাম না করে আরেক কবির ছবি আনেন: রাগে ফুঁসতে থাকা 'খাসম' দাড়ি ঝাঁকাচ্ছে, ঘোড়া যেমন মুখে বাঁধা দানার থলে ঝাঁকায়। দুই পঙ্‌ক্তিতেই শব্দটি একবচন, অথচ আশপাশের সবকিছু বহুবচন। শব্দটার ভেতরে কতটা উত্তাপ, ছবিগুলো থেকে তাও বোঝা যায়।"
+          },
+          {
+            "en": "If only two people came, why does the verb not say two? Al-Baghawi answers that the sense of a plural is present in a pair, because plurality means joining one thing to another, and he compares 66:4, where the hearts of two people are spoken of in the plural. Al-Qurtubi says the verb follows the word khasm, which resembles collective nouns such as rakb, riders, and sahb, companions. The visitors' own way of speaking, as two, raises a further question, and the reflection on 38:22 takes it up.",
+            "bn": "এসেছিল যদি দুজন, তবে ক্রিয়াটি দ্বিবচন নয় কেন? বাগাভীর জবাব: দুজনের মধ্যেও বহুবচনের অর্থ আছে, কারণ বহুবচন মানে একটার সঙ্গে আরেকটা জোড়া দেওয়া। তিনি ৬৬:৪ আয়াতের সঙ্গে মেলান, যেখানে দুজনের হৃদয়ের কথা এসেছে বহুবচনে। কুরতুবী বলেন, ক্রিয়াটি চলেছে 'খাসম' শব্দের পেছনে, যা 'রাকব' মানে আরোহীদল আর 'সাহব' মানে সঙ্গীদলের মতো সমষ্টিবাচক শব্দের কাছাকাছি। আগন্তুকেরা নিজেরা কথা বলেছে দুজন হিসেবে। তা থেকে আরেকটা প্রশ্ন ওঠে, যার আলোচনা আছে ৩৮:২২ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Angels, and a Claimed Agreement",
+          "bn": "ফেরেশতা, আর ঐকমত্যের দাবি"
+        },
+        "p": [
+          {
+            "en": "Who were they? At-Tabari reports, under the words it is said, that two angels are meant by khasm in this place, and he gives no chain or name for the view. Al-Qurtubi quotes an-Nahhas in stronger terms: there is no disagreement among the people of tafsir that two angels are meant here. Al-Baghawi writes in the same way, of two angels in the form of two men, and passes on, again as something said, that they were Jibril and Mika'il (AS).",
+            "bn": "কারা ছিল তারা? তাবারী 'বলা হয়' বলে জানান, এখানে 'খাসম' দিয়ে দুজন ফেরেশতা বোঝানো হয়েছে। এ মতের কোনো সনদ বা কারও নাম তিনি দেন না। কুরতুবী নাহহাসের কথা আনেন আরও জোরালো ভাষায়: এখানে যে দুজন ফেরেশতা উদ্দেশ্য, তা নিয়ে তাফসীরবিদদের মধ্যে কোনো মতভেদ নেই। বাগাভীও একইভাবে লেখেন, দুজন মানুষের রূপে দুজন ফেরেশতা। তিনিও 'বলা হয়' বলে জানান, তাঁরা ছিলেন জিবরীল ও মীকাঈল (আঃ)।"
+          },
+          {
+            "en": "The agreement is less complete than that sentence sounds. Al-Qurtubi himself, on the next verse, records an-Naqqash for two human beings (see 38:22). Ma'arif al-Qur'an describes several explanations that share one premise, that the dispute was real and not staged, and then says that many commentators take the visitors to be angels presenting a simulated case. As-Sa'di and the Muyassar say only that two people in dispute came. The verse itself says khasm and no more, and none of the commentaries read here brings a sound hadith to settle it.",
+            "bn": "বাক্যটা শুনতে যতটা জোরালো, ঐকমত্য ততটা পূর্ণ নয়। কুরতুবী নিজেই পরের আয়াতে নাক্কাশের মত আনেন যে তারা ছিল দুজন মানুষ (দেখুন ৩৮:২২)। মাআরিফুল কুরআন এমন কয়েকটি ব্যাখ্যা আনে, যেগুলোর গোড়ার কথা এক: বিবাদটা ছিল সত্যিকারের, সাজানো নয়। তারপর বলে, অনেক তাফসীরকারের মতে আগন্তুকেরা ছিলেন ফেরেশতা, যাঁরা একটা সাজানো মামলা পেশ করেছিলেন। সা'দী ও মুয়াসসার শুধু বলেন, বিবাদে জড়ানো দুজন এসেছিল। আয়াত নিজে 'খাসম' ছাড়া আর কিছু বলে না। এখানে পড়া কোনো তাফসীর এর মীমাংসায় সহীহ হাদীসও আনে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Up the Wall and Over",
+          "bn": "দেয়াল বেয়ে উপরে"
+        },
+        "p": [
+          {
+            "en": "Tasawwaru, they climbed the wall, is a verb the Qur'an uses nowhere else. Al-Qurtubi explains it as coming to him from the top of its wall: tasawwara al-ha'it is said of a person who scales a wall, and a sur is the wall of a city. Al-Baghawi writes that they went up and rose above it. At-Tabari explains the verb by the way they did not take: they came in to him otherwise than by the door of the mihrab.",
+            "bn": "'তাসাওওয়ারূ' মানে তারা দেয়াল টপকাল। কুরআনে ক্রিয়াটি আর কোথাও নেই। কুরতুবীর ব্যাখ্যায়, তারা তাঁর কাছে এসেছিল দেয়ালের মাথা দিয়ে। কেউ দেয়াল বেয়ে উঠলে আরবিতে বলে 'তাসাওওয়ারাল হায়িত', আর 'সূর' হলো শহরের প্রাচীর। বাগাভী লেখেন, তারা উপরে চড়ল, দেয়াল ছাড়িয়ে উঠল। তাবারী ক্রিয়াটি বোঝান সেই পথের কথা বলে, যে পথে তারা আসেনি: মিহরাবের দরজা ছাড়া অন্য দিক দিয়ে তারা তাঁর কাছে ঢুকেছিল।"
+          },
+          {
+            "en": "Ibn Kathir's Arabic text turns the word another way. Dawud (AS) was aware of nothing until two persons had climbed in upon him, and he adds, ay ihtata bihi, that is, they closed in around him, asking him about their matter. The other glosses watch the climb; his looks at where it ended. The plain verb for going in, dakhalu, they entered, waits for the next verse. Here the climb stands alone, so the listener sees the wall before a word has been spoken.",
+            "bn": "ইবন কাসীরের আরবি পাঠ শব্দটিকে অন্যভাবে ঘোরায়। দাঊদ (আঃ) কিছুই টের পাননি, হঠাৎ দেখেন দুজন দেয়াল টপকে তাঁর কাছে এসে গেছে। ইবন কাসীর এরপর লেখেন, 'আয় ইহতাতা বিহি', মানে তারা তাঁকে ঘিরে ধরল, নিজেদের ব্যাপারে জিজ্ঞেস করতে লাগল। বাকি ব্যাখ্যাগুলো দেখায় দেয়ালে চড়া, তাঁরটা দেখায় তার শেষ। ঢোকার সহজ ক্রিয়া 'দাখালূ', মানে তারা ঢুকল, আসে পরের আয়াতে। এ আয়াতে আছে শুধু টপকানোটা। কেউ মুখ খোলার আগেই শ্রোতা দেয়ালটা দেখে ফেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "City Wall, Surah and Feast",
+          "bn": "প্রাচীর, সূরা আর দাওয়াত"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi lingers over the relatives of this verb. Sur, the wall of a city, is written without a hamza. So is the sur that is the plural of surah, which he explains as each level of a building. From it, he says, comes the surah of the Qur'an, since it is one level after another, each cut off from the next. He also cites a line of an-Nabigha in which surah means honour and rank; the reflection on 24:1 gives that line, where he names Zuhayr as its poet.",
+            "bn": "এ ক্রিয়ার আত্মীয় শব্দগুলো নিয়ে কুরতুবী কিছুক্ষণ থামেন। 'সূর' মানে শহরের প্রাচীর, এতে হামযা নেই। 'সূরাহ' শব্দের বহুবচন যে 'সূর', তাতেও নেই। 'সূরাহ' বলতে তিনি বোঝান দালানের একেকটি স্তর। তাঁর মতে কুরআনের সূরা নামটা এখান থেকেই, কারণ তা এক স্তরের পর আরেক স্তর, একটি অন্যটি থেকে আলাদা। তিনি নাবিগার একটি পঙ্‌ক্তিও আনেন, যেখানে 'সূরাহ' মানে সম্মান আর মর্যাদা। ২৪:১ আয়াতের আলোচনায় পঙ্‌ক্তিটি আছে, সেখানে তিনি কবির নাম বলেন যুহাইর।"
+          },
+          {
+            "en": "He then separates su'r, with a hamza, which is the food left in a vessel, and relays from Ibn al-'Arabi that in Persian it means a banquet. For this he recalls a saying of the Prophet ﷺ. It is cited for the word alone, not to explain the verse. Sahih al-Bukhari (3070) has it: \"Narrated Jabir bin `Abdullah: I said, 'O Allah's Messenger (ﷺ)! We have slaughtered a young sheep of ours and have ground one Sa of barley. So, I invite you along with some persons.' So, the Prophet (ﷺ) said in a loud voice, 'O the people of the Trench! Jabir had prepared Sur so come along.'\"",
+            "bn": "এরপর তিনি হামযাওয়ালা 'সু'র' শব্দটি আলাদা করেন, যার মানে পাত্রে বেঁচে যাওয়া খাবার। ইবনুল আরাবী থেকে জানান, ফারসিতে এর মানে ভোজ। এ প্রসঙ্গে তিনি নবী ﷺ-এর একটি কথা মনে করান। কথাটা এসেছে শুধু শব্দটির জন্য, আয়াতের ব্যাখ্যা হিসেবে নয়। সহীহ বুখারীতে (৩০৭০) আছে: \"জাবির ইবন আবদুল্লাহ (রাঃ) বলেন, আমি বললাম, হে আল্লাহর রাসূল! আমরা আমাদের একটা ছোট ভেড়া জবাই করেছি, আর আমি এক সা যব পিষেছি। তাই আপনি আসুন, সঙ্গে আরও কয়েকজন। তখন নবী ﷺ উঁচু গলায় ডেকে বললেন: হে খন্দকের লোকেরা! জাবির ভোজের আয়োজন করেছে, তোমরা সবাই চলে এসো।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Al-Qurtubi draws no comparison between the two scenes. A reader may still notice how differently people arrive in them. Jabir (RA) had food for a few, and the people of the Trench were called to it in a loud voice, so everyone who came was a guest. The visitors in this verse had been called by nobody, and they came over the wall.",
+            "bn": "কুরতুবী দুটি দৃশ্যের তুলনা করেন না। তবু পাঠকের চোখে পড়তে পারে, দুই জায়গায় মানুষের আসাটা কত আলাদা। জাবির (রাঃ)-এর ঘরে খাবার ছিল কয়েকজনের, অথচ উঁচু গলায় ডাকা হলো খন্দকের সবাইকে। তাই যাঁরা এলেন, সবাই মেহমান। এ আয়াতের আগন্তুকদের কেউ ডাকেনি, তারা এসেছে দেয়াল টপকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Room, Not a Niche",
+          "bn": "দেয়ালের খোপ নয়, আস্ত ঘর"
+        },
+        "p": [
+          {
+            "en": "Someone who prays in a mosque today hears mihrab and pictures the arched niche the imam faces. Ma'arif al-Qur'an clears that picture away. It relays from as-Suyuti, by way of Ruh al-Ma'ani, that the arched mihrabs now in use were not present in the time of the Prophet ﷺ. The word belongs at root to an elevated chamber or the front of a house. Later the front part of a mosque, or of any house of worship, took the name. In the Qur'an, it says, the word is used for a place of worship.",
+            "bn": "আজ মসজিদে নামাজ পড়েন এমন কেউ 'মিহরাব' শুনলে ইমামের সামনের খিলানওয়ালা খোপটার কথাই ভাবেন। মাআরিফুল কুরআন সে ছবি সরিয়ে দেয়। রূহুল মাআনীর সূত্রে সুয়ূতী থেকে জানায়, এখন যে খিলানওয়ালা মিহরাব চালু আছে, নবী ﷺ-এর যুগে তা ছিল না। শব্দটির আসল অর্থ উঁচু কামরা অথবা ঘরের সামনের অংশ। পরে মসজিদ বা যেকোনো ইবাদতখানার সামনের অংশ এ নাম পায়। মাআরিফ বলে, কুরআনে শব্দটি এসেছে ইবাদতের জায়গা অর্থে।"
+          },
+          {
+            "en": "The other glosses furnish the room. At-Tabari: the foremost part of any sitting place or house, and its noblest. Al-Qurtubi: here it is the upper chamber, because they climbed up to him in it, a view he takes from Yahya ibn Sallam; and he adds Abu 'Ubayda, for whom it is the head of a sitting room, from which the mihrab of a mosque is named. Ibn Kathir: the noblest place in his house. As-Sa'di, the Muyassar and al-Jalalayn: the place where he worshipped.",
+            "bn": "বাকি ব্যাখ্যাগুলো ঘরটাকে সাজিয়ে তোলে। তাবারী: যেকোনো মজলিস বা ঘরের সামনের আর সবচেয়ে সম্মানিত অংশ। কুরতুবী: এখানে এর মানে উপরের কামরা, কারণ তারা দেয়াল বেয়ে সেখানেই তাঁর কাছে উঠেছিল। কথাটা তিনি নেন ইয়াহইয়া ইবন সাল্লাম থেকে। সঙ্গে আনেন আবু উবাইদার কথা: এ হলো মজলিসের প্রধান জায়গা, মসজিদের মিহরাবের নামও সেখান থেকে। ইবন কাসীর: তাঁর ঘরের সবচেয়ে সম্মানিত জায়গা। সা'দী, মুয়াসসার ও জালালাইন: তাঁর ইবাদতের জায়গা।"
+          },
+          {
+            "en": "The singular stands in three other verses, and the plural in 34:13. In 3:37 Zakariyya (AS) enters it and finds provision beside Maryam. In 3:39 the angels call to him as he stands praying there. In 19:11 he comes out of it to his people. Here, too, it is a worshipper's room, but what arrives is other people's trouble. The word's origin and its plural are treated at 19:11 and 34:13.",
+            "bn": "একবচনে শব্দটি আছে আরও তিনটি আয়াতে, আর বহুবচনে ৩৪:১৩ আয়াতে। ৩:৩৭ আয়াতে যাকারিয়া (আঃ) মিহরাবে ঢুকে মারইয়ামের কাছে রিযিক দেখতে পান। ৩:৩৯ আয়াতে তিনি সেখানে দাঁড়িয়ে নামাজ পড়ছেন, ফেরেশতারা তাঁকে ডাকেন। ১৯:১১ আয়াতে তিনি সেখান থেকে বেরিয়ে নিজের লোকদের কাছে আসেন। এখানেও ঘরটা ইবাদতকারীর, তবে যা এসে পৌঁছায় তা অন্যের ঝামেলা। শব্দটির উৎস আর বহুবচনের কথা আছে ১৯:১১ ও ৩৪:১৩ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Without Leave, Past the Door",
+          "bn": "অনুমতি নেই, দরজাও নয়"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds a detail to the climb: it was min ghayri idhnin wa la isti'dhan, without leave being given and without leave being asked. Ibn Kathir says Dawud (AS) had ordered that nobody come in to him that day. Al-Jalalayn says they had been kept from the door because he was engaged in worship. So an hour had been set apart, and the visitors' matter did not wait for it to end. How he received them, and what may be said about the rules of permission in his law, belongs to 38:22.",
+            "bn": "টপকানোর কথায় সা'দী একটা খুঁটিনাটি যোগ করেন: মিন গাইরি ইযনিন ওয়ালা ইসতি'যান, মানে অনুমতি দেওয়াও হয়নি, চাওয়াও হয়নি। ইবন কাসীর বলেন, দাঊদ (আঃ) হুকুম দিয়ে রেখেছিলেন, সেদিন কেউ যেন তাঁর কাছে না ঢোকে। জালালাইন বলে, তিনি ইবাদতে ব্যস্ত ছিলেন বলে দরজা দিয়ে তাদের ঢুকতে দেওয়া হয়নি। অর্থাৎ একটা সময় আলাদা করে রাখা ছিল, আর আগন্তুকদের ব্যাপারটা তা শেষ হওয়ার অপেক্ষা করেনি। তিনি তাদের কীভাবে নিলেন, আর তাঁর শরীয়তে অনুমতির বিধান নিয়ে কী বলা যায়, সে কথা ৩৮:২২ আয়াতের।"
+          },
+          {
+            "en": "For this ummah the manners are written down. 24:27 tells believers not to enter houses other than their own until they have sought leave and greeted those inside, and 2:189 tells them to come to houses by their doors; each has its own reflection. None of the commentaries read here draws a ruling from 38:21. The verse reports what these visitors did. It licenses no one to break in on a home or a place of worship, and it licenses nothing against any living person or community, including people who arrive badly because they are in distress.",
+            "bn": "এ উম্মতের জন্য আদবটা লেখাই আছে। ২৪:২৭ আয়াত মুমিনদের বলে, অনুমতি না নিয়ে আর ঘরের লোকদের সালাম না দিয়ে অন্যের ঘরে ঢুকবে না। ২:১৮৯ আয়াত বলে, ঘরে আসবে দরজা দিয়ে। দুটিরই আলাদা আলোচনা আছে। এখানে পড়া কোনো তাফসীর ৩৮:২১ আয়াত থেকে বিধান বের করে না। আয়াতটি শুধু জানায় এই আগন্তুকেরা কী করেছিল। কারও ঘরে বা ইবাদতের জায়গায় জোর করে ঢোকার অনুমতি এতে নেই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও নেই, কষ্টে পড়ে যারা বেঠিকভাবে এসে হাজির হয় তাদের বিরুদ্ধেও না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Hour Kept, and Broken",
+          "bn": "আলাদা রাখা সময়ে হঠাৎ কেউ"
+        },
+        "p": [
+          {
+            "en": "Some books attach a long tale to this verse. Ibn Kathir says most of it comes from the isra'iliyyat and that nothing in it is established from the Prophet ﷺ, and Ma'arif al-Qur'an rejects it as a fabrication, so it is not told here. Ma'arif recalls a saying of the early generations: leave vague what Allah has left vague. What the Qur'an means to convey, it says, is that Dawud (AS) used to turn to Allah in every matter that concerned him. The verse gives enough for that.",
+            "bn": "কোনো কোনো বই এ আয়াতের সঙ্গে লম্বা এক কাহিনি জুড়ে দেয়। ইবন কাসীর বলেন, তার বেশির ভাগই ইসরাঈলিয়্যাত থেকে নেওয়া, আর নবী ﷺ থেকে এর কিছুই প্রমাণিত নয়। মাআরিফুল কুরআন একে বানানো কথা বলে নাকচ করে। তাই এখানে তা বলা হলো না। মাআরিফ পূর্বসূরিদের একটা কথা মনে করিয়ে দেয়: আল্লাহ যা অস্পষ্ট রেখেছেন, তোমরাও তা অস্পষ্ট রাখো। মাআরিফের মতে কুরআন যা জানাতে চায় তা হলো, দাঊদ (আঃ) নিজের প্রতিটি ব্যাপারে আল্লাহর দিকে ফিরতেন। সেটুকুর জন্য আয়াতে যা আছে তা-ই যথেষ্ট।"
+          },
+          {
+            "en": "What remains is a scene most people know from both sides. A parent stands to pray and a child pulls at the sleeve; a phone lights up with someone's crisis in the one quiet hour of the day. On other days we are the ones climbing, sure that our matter cannot wait. The verse stops at the top of the wall, before anyone has spoken, and leaves its question with the listener. Has this news reached you? If it has, let us knock when the need is ours, and look for the need when the knock is missing.",
+            "bn": "যা থাকে তা এমন এক দৃশ্য, যার দুই পাশই বেশির ভাগ মানুষের চেনা। মা বা বাবা নামাজে দাঁড়িয়েছেন, সন্তান জামার হাতা ধরে টানছে। দিনের একমাত্র নিরিবিলি সময়ে ফোনে ভেসে উঠল কারও বিপদের খবর। অন্য দিন আবার দেয়াল টপকাই আমরাই, নিজের কাজটা যে অপেক্ষা করতে পারে না তা নিয়ে কোনো সন্দেহ থাকে না। আয়াতটি থামে দেয়ালের মাথায়, কেউ মুখ খোলার আগে, আর প্রশ্নটা রেখে যায় শ্রোতার কাছে। খবরটা কি পৌঁছেছে? পৌঁছে থাকলে, প্রয়োজন যখন আমাদের, তখন যেন কড়া নাড়ি। আর কেউ কড়া না নেড়ে এসে পড়লে যেন তার প্রয়োজনটা খুঁজি।"
+          }
+        ]
+      }
+    ]
+  },
   "38:22": {
     "sections": [
       {

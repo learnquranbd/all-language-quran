@@ -76701,6 +76701,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When good reaches someone you had ranked below you, do not question the gift; accept the truth whoever holds it, and answer what you have been given with thanks.",
     "lessonBn": "যাকে নিজের নিচে ভাবতেন, ভালো কিছু তার কাছে পৌঁছালে সে দান নিয়ে প্রশ্ন তুলবেন না। সত্য যার হাতেই থাক মেনে নিন, আর নিজে যা পেয়েছেন তার জবাব দিন শোকর দিয়ে।"
+  },
+  "38:21": {
+    "reflectionEn": "The surah has just said that Dawud (AS) was given wisdom and speech that settles a dispute. Then it turns and asks: has the news of the disputants reached you? He was in his place of worship, and they did not come by the door. They went up over the wall. In one short verse somebody's need breaks into an hour kept for Allah, and the sentence stops before telling us what happened next. I know both sides of that wall. I have set an hour aside for prayer and had it broken, and I have pushed in on someone else because my own matter felt urgent. Whose quiet hour did I climb into this week, and did I even think to knock?",
+    "reflectionBn": "সূরাটি একটু আগেই বলেছে, দাঊদ (আঃ)-কে দেওয়া হয়েছিল প্রজ্ঞা আর বিবাদ মিটিয়ে দেওয়ার মতো কথা। তারপরই প্রশ্ন আসে: বিবাদীদের খবর কি আপনার কাছে পৌঁছেছে? তিনি ছিলেন ইবাদতের জায়গায়। তারা দরজা দিয়ে এল না, উঠে এল দেয়াল টপকে। ছোট্ট এক আয়াতে কারও প্রয়োজন ঢুকে পড়ল আল্লাহর জন্য রাখা এক সময়ের ভেতর। এরপর কী হলো, তা বলার আগেই আয়াত থেমে যায়। সেই দেয়ালের দুই পাশই আমার চেনা। নামাজের জন্য সময় আলাদা করে রেখেছি, কেউ এসে তা ভেঙে দিয়েছে। আবার নিজের কাজটা জরুরি মনে হওয়ায় আমিও অন্যের সময়ে ঢুকে পড়েছি। এ সপ্তাহে কার নিরিবিলি সময়ের দেয়াল আমি টপকালাম? কড়া নাড়ার কথা কি একবারও মনে হয়েছিল?",
+    "pointsEn": [
+      "When my need feels urgent, do I still knock, ask and wait, or do I look for a way over the wall?",
+      "Do I have a place and an hour that the people around me know is kept for Allah?",
+      "When someone breaks into that hour with a real need, what do they usually meet in my face?",
+      "What ability has Allah given me that people come looking for, and do I treat their coming as a burden?",
+      "When a story leaves something unsaid, can I be content with what was told, or do I go looking for gossip to fill the gap?"
+    ],
+    "pointsBn": [
+      "নিজের প্রয়োজন জরুরি মনে হলে আমি কি তবু কড়া নাড়ি, অনুমতি চাই, অপেক্ষা করি? নাকি দেয়াল টপকানোর রাস্তা খুঁজি?",
+      "আমার কি এমন কোনো জায়গা আর সময় আছে, যা আল্লাহর জন্য রাখা বলে আশপাশের সবাই জানে?",
+      "সত্যিকারের প্রয়োজন নিয়ে কেউ সেই সময়ে ঢুকে পড়লে সে আমার মুখে সাধারণত কী দেখে?",
+      "আল্লাহ আমাকে কোন যোগ্যতা দিয়েছেন, যার খোঁজে মানুষ আমার কাছে আসে? তাদের আসাটাকে কি আমি বোঝা মনে করি?",
+      "কোনো কাহিনিতে কিছু না-বলা থাকলে যতটুকু বলা হয়েছে তাতে কি আমি খুশি থাকি, নাকি ফাঁক ভরতে গুজব খুঁজি?"
+    ],
+    "lessonEn": "However urgent your matter feels, respect the door of another person's privacy and worship: knock, ask and wait, as you would want your own quiet hour with Allah to be respected.",
+    "lessonBn": "নিজের কাজ যত জরুরিই মনে হোক, অন্যের একান্ত সময় আর ইবাদতের দরজাকে সম্মান করুন। কড়া নাড়ুন, অনুমতি চান, অপেক্ষা করুন, যেমনটা আপনি চান আল্লাহর সঙ্গে আপনার নিরিবিলি সময়ের বেলায়।"
   }
 };
 
