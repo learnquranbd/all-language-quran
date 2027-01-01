@@ -879,6 +879,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "38:7": {
+    "sections": [
+      {
+        "h": {
+          "en": "Ten Words, Two Claims",
+          "bn": "দশটি শব্দে দুটি দাবি"
+        },
+        "p": [
+          {
+            "en": "Ma sami'na bi-hadha fi al-millati al-akhirah, in hadha illa ikhtilaq: we have not heard of this in the last religion; this is nothing but an invention. The verse is ten Arabic words long and makes two claims. The first is a report about the speakers, about what has and has not reached their ears. The second is a verdict on the message: it was made up. The speech is still that of the chiefs who went off in 38:6, and it runs on into the question of 38:8, where Allah's answer begins.",
+            "bn": "মা সামি'না বিহাযা ফিল মিল্লাতিল আখিরাহ, ইন হাযা ইল্লাখতিলাক: শেষ মিল্লাতে আমরা এমন কথা শুনিনি, এ তো বানানো কথা ছাড়া কিছু নয়। আরবিতে আয়াতটির শব্দ দশটি, আর তাতে দাবি দুটি। প্রথমটি বক্তাদের নিজেদের খবর: তাদের কানে কী পৌঁছেছে আর কী পৌঁছায়নি। দ্বিতীয়টি বার্তার উপর রায়: এ মনগড়া। ৩৮:৬-এ যে প্রধানেরা উঠে চলে গিয়েছিল, কথাটা এখনো তাদেরই। তা গড়িয়ে যায় ৩৮:৮-এর প্রশ্ন পর্যন্ত, আর সেখান থেকেই শুরু হয় আল্লাহর জবাব।"
+          },
+          {
+            "en": "What is this? Ibn Kathir and al-Baghawi take it as the tawhid, the oneness of Allah, that Muhammad ﷺ speaks of and calls them to. At-Tabari, setting out one of the readings below, makes it wider: disowning every god except Allah, and this Book that he has brought. As-Sa'di has the saying he said and the religion he called to. In the second sentence the word is heard a little differently. At-Tabari takes it there as the Qur'an itself, while as-Sa'di keeps to what Muhammad ﷺ called them to.",
+            "bn": "‘এমন কথা’ মানে কোন কথা? ইবন কাসীর ও বাগাভীর মতে তা তাওহীদ, মুহাম্মাদ ﷺ যার কথা বলছেন আর যার দিকে ডাকছেন। তাবারী নিচের একটি মত তুলে ধরতে গিয়ে পরিসর আরও বড় করেন: আল্লাহ ছাড়া সব উপাস্যের সঙ্গে সম্পর্ক ছিন্ন করা, আর তাঁর আনা এই কিতাব। সা'দীর ভাষায়, তিনি যে কথা বলেছেন আর যে দীনের দিকে ডেকেছেন। দ্বিতীয় বাক্যের ‘এ’ শব্দটির অর্থ একটু সরে যায়। তাবারী সেখানে একে ধরেন স্বয়ং কুরআন। সা'দী থাকেন আগের জায়গাতেই: মুহাম্মাদ ﷺ যার দিকে তাদের ডেকেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Religion Was the Last?",
+          "bn": "শেষ মিল্লাত কোনটি?"
+        },
+        "p": [
+          {
+            "en": "Al-millah means religion, as Ibn Zayd says in at-Tabari. But which religion is the last one? At-Tabari reports that the interpreters differed. One answer is Christianity. He carries it from Ibn 'Abbas (RA) by two routes, and from as-Suddi. Ibn Kathir adds Muhammad ibn Ka'b, and al-Qurtubi and al-Baghawi add al-Kalbi and Muqatil. Both of them also give the reason for the name: it was the last of the religions, which here would mean the most recent before the Prophet ﷺ was sent.",
+            "bn": "মিল্লাত মানে দীন, তাবারীর কিতাবে কথাটি ইবন যায়দের। কিন্তু শেষ দীন কোনটি? তাবারী জানান, ব্যাখ্যাকারেরা এ নিয়ে একমত নন। একটি উত্তর হলো খ্রিস্টধর্ম। তাবারী মতটি আনেন ইবন আব্বাস (রাঃ) থেকে দুই সূত্রে, আর সুদ্দী থেকেও। ইবন কাসীর যোগ করেন মুহাম্মাদ ইবন কা'বের নাম। কুরতুবী ও বাগাভী যোগ করেন কালবী ও মুকাতিলের নাম। ‘শেষ’ বলার কারণও এই দুজন বলে দেন: ধর্মগুলোর মধ্যে এটিই ছিল শেষ। এখানে তার মানে দাঁড়ায়, নবী ﷺ-এর আগমনের আগে সবচেয়ে সাম্প্রতিক।"
+          },
+          {
+            "en": "One report gives the reasoning. In the route Ibn Kathir names as al-'Awfi's, Ibn 'Abbas (RA) has them say that if this Qur'an were true, the Christians would have told us of it. The chiefs were calling on others as people who would have known. Al-Baghawi explains why they thought this helped them: Christians, he says, did not affirm Allah's oneness but spoke of the third of three, words taken up in 5:73. Al-Qurtubi says they set a god beside Allah. Both are explaining the chiefs' argument. Neither comment is a reason to speak of a Christian neighbour with contempt.",
+            "bn": "তাদের যুক্তিটা আছে একটি বর্ণনায়। ইবন কাসীর যে সূত্রকে আওফীর বলে চেনান, তাতে ইবন আব্বাস (রাঃ)-এর ভাষ্যে তারা বলে, এই কুরআন সত্য হলে খ্রিস্টানরা আমাদের জানাত। অর্থাৎ তারা সাক্ষী মানছে অন্যদের, যাদের এ খবর জানার কথা। এতে তাদের সুবিধা কোথায়, বাগাভী তা বুঝিয়ে দেন। তাঁর কথায়, খ্রিস্টানরা আল্লাহর একত্ব মানত না, বলত তিনজনের তৃতীয় জন। ৫:৭৩ আয়াতে এ কথার আলোচনা আছে। কুরতুবী বলেন, তারা আল্লাহর সঙ্গে আরেক উপাস্য মানে। দুজনেই এখানে প্রধানদের যুক্তিটা ব্যাখ্যা করছেন। এর কোনোটাই খ্রিস্টান প্রতিবেশীকে তাচ্ছিল্য করার কারণ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Faith of Quraysh",
+          "bn": "নাকি কুরাইশের নিজের ধর্ম"
+        },
+        "p": [
+          {
+            "en": "The second answer stays at home. Mujahid, by two routes in at-Tabari, says simply: the religion of Quraysh. Al-Baghawi gives this from Mujahid and Qatada, and fills it out as the religion of Quraysh, the faith they were upon. At-Tabari has Qatada's own phrasing: in this religion of ours, nor in our time, ever. On this reading the chiefs are not appealing to anyone else's scripture or scholars. They hold the call up against what they already practise, and because it is not there, they set it aside.",
+            "bn": "দ্বিতীয় উত্তর ঘরের ভেতরেই থাকে। তাবারীর আনা দুটি সূত্রে মুজাহিদ এক কথায় বলেন: কুরাইশের মিল্লাত। বাগাভী মতটি দেন মুজাহিদ ও কাতাদা থেকে, আর একটু খুলে বলেন: কুরাইশের মিল্লাত, যে ধর্মের উপর তারা ছিল। কাতাদার নিজের কথাটা আছে তাবারীতে: আমাদের এই ধর্মে নয়, আমাদের যুগেও কখনো নয়। এই মতে প্রধানেরা অন্য কারও কিতাব বা আলেমের দোহাই দিচ্ছে না। নিজেরা যা পালন করে, দাওয়াতকে তার পাশে রেখে দেখছে। সেখানে কথাটা নেই, তাই তারা একে সরিয়ে রাখছে।"
+          },
+          {
+            "en": "The names do not divide neatly. In al-Qurtubi's list Qatada stands with those who say Christianity, and then appears again beside Mujahid for Quraysh. Ibn Kathir counts Ibn Zayd with the Quraysh reading; at-Tabari files him there too, yet the words he quotes from him say only the last religion, and name none. At-Tabari sets out both groups and states no preference here. The Muyassar holds the two together: we have not heard of what he calls to in the religion of our fathers of Quraysh, nor in Christianity. The disagreement is left standing.",
+            "bn": "নামগুলো অবশ্য পরিষ্কার দুই ভাগে পড়ে না। কুরতুবীর তালিকায় কাতাদা একবার আছেন খ্রিস্টধর্মের পক্ষে, আবার মুজাহিদের পাশে কুরাইশের পক্ষেও। ইবন কাসীর ইবন যায়দকে কুরাইশের মতটির সঙ্গে গোনেন, তাবারীও তাঁকে সেখানেই রাখেন। অথচ তাবারীর উদ্ধৃত কথায় তিনি শুধু বলেন, শেষ দীন, কোনো দীনের নাম নেন না। তাবারী দুই পক্ষই তুলে ধরেন, এখানে নিজের পছন্দ জানান না। মুয়াসসার দুটিকে একসঙ্গে ধরে: তিনি যার দিকে ডাকছেন তা আমরা কুরাইশের বাপ-দাদার ধর্মে শুনিনি, খ্রিস্টধর্মেও শুনিনি। মতভেদটি তাই যেমন ছিল তেমনই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Time Rather Than Creed",
+          "bn": "ধর্ম নয়, সময়ের কথা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di does not name a religion at all. He explains the phrase as fi al-waqt al-akhir, in the latest time. In his paraphrase they say: we did not find our fathers upon this, nor did our fathers find their fathers upon it, so carry on with what your fathers went upon, for that is the truth. The reach of the claim is now easy to measure. It goes back to the fathers and to their fathers. Within that span nobody had said it, and for the chiefs that settled what the truth was.",
+            "bn": "সা'দী কোনো ধর্মের নামই নেন না। তাঁর ব্যাখ্যায় কথাটির মানে ‘ফিল ওয়াকতিল আখীর’, অর্থাৎ শেষ সময়ে, এই নিকট কালে। তাঁর ভাষ্যে তারা বলছে: আমরা বাপ-দাদাকে এর উপর পাইনি, তাঁরাও তাঁদের বাপ-দাদাকে এর উপর পাননি। কাজেই তোমাদের পূর্বপুরুষেরা যে পথে গেছেন সে পথেই চলো, সেটাই সত্য। দাবিটা কত দূর যায়, এবার তা মাপা সহজ। বাবারা, আর তাঁদের বাবারা, ব্যস। এটুকু সময়ের মধ্যে কেউ কথাটা বলেনি, আর প্রধানদের কাছে সত্য কী তার মীমাংসা ওখানেই হয়ে গেল।"
+          },
+          {
+            "en": "Al-Qurtubi records two more readings. Al-Hasan's is: we have not heard that this would happen at the end of time. The other comes under the words it is said: we have not heard from the People of the Book that Muhammad is a true messenger. In the first, what they had missed is a forecast; in the second, it is testimony about a man. So the one verb, we have not heard, has been completed in several ways by the commentators. In every version, what the chiefs put forward is something that did not reach them.",
+            "bn": "কুরতুবী আরও দুটি মত তুলে রাখেন। হাসানের মত: শেষ যমানায় এমন কিছু হবে, তা আমরা শুনিনি। অন্যটি আসে ‘বলা হয়’ কথাটির সঙ্গে: মুহাম্মাদ যে সত্য রাসূল, তা আমরা আহলে কিতাবের কাছে শুনিনি। প্রথমটিতে তারা শোনেনি একটা আগাম খবর, দ্বিতীয়টিতে একজন মানুষের পক্ষে সাক্ষ্য। ‘আমরা শুনিনি’, এই একটিমাত্র ক্রিয়াকে মুফাসসিরেরা তাই কয়েকভাবে পূর্ণ করেছেন। তবে সব মতেই প্রধানেরা যা সামনে ধরছে, তা এমন কিছু যা তাদের কাছে পৌঁছায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for Making Things Up",
+          "bn": "মনগড়া কথার এক শব্দ"
+        },
+        "p": [
+          {
+            "en": "Ikhtilaq is the last word of the verse, and the glosses on it keep close together. Mujahid says a lie, and Ibn Kathir reports the same from Qatada. From Ibn 'Abbas (RA) at-Tabari has takhris and Ibn Kathir takharrus, both meaning fabrication. As-Suddi fills in whom they were accusing: they meant that Muhammad ﷺ had made it up. Al-Baghawi writes a lie and a contrivance, the Muyassar a lie and a forgery. All of them are explaining a charge, not agreeing with it. At-Tabari introduces the sentence as Allah's report of what these idolaters said about the Qur'an.",
+            "bn": "আয়াতের শেষ শব্দ ইখতিলাক, আর এর ব্যাখ্যাগুলো প্রায় একই জায়গায় থাকে। মুজাহিদ বলেন, মিথ্যা। কাতাদা থেকেও ইবন কাসীর একই কথা আনেন। ইবন আব্বাস (রাঃ) থেকে তাবারী আনেন ‘তাখরীস’, ইবন কাসীর ‘তাখাররুস’, দুটোর মানেই মনগড়া বলা। সুদ্দী বলে দেন অভিযোগটা কার বিরুদ্ধে: তারা বোঝাতে চেয়েছে, মুহাম্মাদ ﷺ নিজে এটা বানিয়েছেন। বাগাভী লেখেন মিথ্যা ও সাজানো কথা, মুয়াসসার লেখে মিথ্যা ও বানোয়াট কথা। এঁরা সবাই একটা অভিযোগের মানে বোঝাচ্ছেন, তাতে সায় দিচ্ছেন না। তাবারী বাক্যটির শুরুতেই বলে দেন, এই মুশরিকেরা কুরআন সম্পর্কে যা বলেছিল, আল্লাহ এখানে তারই খবর দিচ্ছেন।"
+          },
+          {
+            "en": "Al-Qurtubi looks at the root. Khalaqa and ikhtalaqa, he says, are used for originating something, and Allah's creating of creation is from this: He originated them on no earlier pattern. The same letters that name Allah's making are used here to allege a human forgery. The Qur'an says ikhtilaq only in this verse, but it turns the root back on idol worship in 29:17, where Ibrahim (AS) tells his people that they worship idols and takhluquna ifkan, make up a falsehood. Setting the two verses side by side is our own observation; the readings of that phrase are in the reflection on 29:17.",
+            "bn": "কুরতুবী তাকান শব্দমূলের দিকে। তিনি বলেন, খালাকা ও ইখতালাকা বলা হয় নতুন কিছু উদ্ভাবন করা বোঝাতে। আল্লাহর সৃষ্টি করাও এখান থেকেই: আগের কোনো নমুনা ছাড়াই তিনি সৃষ্টিকে অস্তিত্বে এনেছেন। যে মূল দিয়ে আল্লাহর সৃষ্টির কথা বলা হয়, এখানে তা দিয়েই তোলা হচ্ছে মানুষের জালিয়াতির অভিযোগ। ইখতিলাক শব্দটি কুরআনে শুধু এ আয়াতেই আছে। তবে ২৯:১৭-তে একই মূল ফিরে যায় মূর্তিপূজার দিকে। ইবরাহীম (আঃ) সেখানে নিজের কওমকে বলেন, তোমরা মূর্তির ইবাদত করছ আর ‘তাখলুকূনা ইফকা’, মিথ্যা বানাচ্ছ। আয়াত দুটিকে পাশাপাশি রাখা আমাদের নিজেদের পর্যবেক্ষণ। ওই কথার নানা ব্যাখ্যা আছে ২৯:১৭-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Silence Cannot Show",
+          "bn": "না শোনা যা প্রমাণ করে না"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di calls this another shubha, a specious doubt, of the same kind as the earlier doubt in 38:6. They turned the truth away, he says, with something that is no argument for turning away even the least of sayings: that it goes against what their straying fathers were upon. Then he asks: where in this is there anything to show that it is false? The question separates the verse's two claims. That they had not heard it may be perfectly accurate. That it was invented needs evidence of its own, and they bring none.",
+            "bn": "সা'দী একে বলেন আরেকটি শুবহা, দেখতে যুক্তির মতো এক সংশয়, ৩৮:৬-এ বলা আগেরটিরই জাতের। তাঁর কথায়, তারা সত্যকে ফিরিয়ে দিল এমন কিছু দিয়ে, যা দিয়ে সবচেয়ে মামুলি কথাও ফেরানো যায় না। সেটা হলো, কথাটা তাদের পথহারা বাপ-দাদার রীতির সঙ্গে মেলে না। তারপর তিনি জিজ্ঞেস করেন, এতে কথাটা বাতিল হওয়ার প্রমাণ কোথায়? প্রশ্নটা আয়াতের দুই দাবিকে আলাদা করে দেয়। তারা শোনেনি, এটা পুরোপুরি ঠিক হতে পারে। কিন্তু কথাটা বানানো, এর জন্য আলাদা প্রমাণ লাগে। সে প্রমাণ তারা আনেনি।"
+          },
+          {
+            "en": "They were not the first to speak like this. Ma sami'na bi-hadha, we have not heard of this, comes three times in the Qur'an. The leaders of the people of Nuh (AS) say it in 23:24 and Pharaoh's people say it to Musa (AS) in 28:36, and both finish with among our first forefathers. Here the ending changes to the last religion. The earlier peoples appealed to the oldest thing they knew, and the chiefs, on most of the readings above, to the latest. The reflection on 23:24 gives as-Sa'di's answer to the older form: people should not turn what they do not know into a proof.",
+            "bn": "এভাবে কথা বলায় তারাই প্রথম নয়। ‘মা সামি'না বিহাযা’, আমরা এমন কথা শুনিনি, কুরআনে এসেছে তিনবার। ২৩:২৪-এ বলে নূহ (আঃ)-এর কওমের নেতারা, ২৮:৩৬-এ মূসা (আঃ)-কে বলে ফিরআউনের লোকেরা। দুই জায়গাতেই বাক্য শেষ হয় ‘আমাদের প্রথম বাপ-দাদার মধ্যে’ দিয়ে। এখানে শেষটা বদলে হয়েছে ‘শেষ মিল্লাতে’। আগের লোকেরা দোহাই দিয়েছিল তাদের জানা সবচেয়ে পুরোনো জিনিসের। আর উপরের বেশির ভাগ মতে এই প্রধানেরা দোহাই দিচ্ছে সবচেয়ে সাম্প্রতিকের। পুরোনো রূপটির জবাবে সা'দী কী বলেন, তা আছে ২৩:২৪-এর আলোচনায়: মানুষ যা জানে না, তাকে যেন প্রমাণ বানিয়ে না ফেলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Older Than Anyone Remembered",
+          "bn": "স্মৃতির চেয়েও পুরোনো ডাক"
+        },
+        "p": [
+          {
+            "en": "Was the call really new? The Qur'an's own account is that it was not. Every messenger sent before was told that there is no god but Allah (21:25), and 'Isa (AS) is one of those messengers. The Qur'an also uses the chiefs' own noun, millah, for something much older: the Prophet ﷺ is told to follow the millah of Ibrahim (AS), who was not one of those who associate others with Allah (16:123), and 22:78 speaks of the millah of your father Ibrahim. Bringing these verses here is our own link; the commentaries read for this verse do not make it.",
+            "bn": "ডাকটা কি সত্যিই নতুন ছিল? কুরআনের নিজের বিবরণ বলে, না। আগের প্রত্যেক রাসূলকে জানানো হয়েছে, আল্লাহ ছাড়া কোনো ইলাহ নেই (২১:২৫)। ঈসা (আঃ)-ও সেই রাসূলদেরই একজন। প্রধানদের মুখের ‘মিল্লাত’ শব্দটিই কুরআন ব্যবহার করে অনেক পুরোনো কিছুর জন্য। নবী ﷺ-কে বলা হয় ইবরাহীম (আঃ)-এর মিল্লাত অনুসরণ করতে, যিনি মুশরিকদের অন্তর্ভুক্ত ছিলেন না (১৬:১২৩)। আর ২২:৭৮-এ আছে, তোমাদের পিতা ইবরাহীমের মিল্লাত। এই আয়াতগুলো এখানে এনেছি আমরা নিজেরা। এ আয়াতের যে তাফসীরগুলো পড়া হয়েছে, সেগুলোতে এই যোগসূত্র নেই।"
+          },
+          {
+            "en": "Nor was it beyond the reach of someone from Makkah who asked. Two narrations in al-Bukhari are general, and no commentary read here attaches them to this verse. In one (3827), Zayd ibn 'Amr ibn Nufayl travels to ash-Sham, and a Jewish and a Christian scholar each point him to the religion of Ibrahim (AS), who worshipped none but Allah; the reflection on 3:67 tells it. In the other (3), Waraqa ibn Nawfal, who had become a Christian, recognises what has come to the Prophet ﷺ; see 46:30. Neither says that the chiefs knew of these men.",
+            "bn": "মক্কার কেউ খোঁজ করলে কথাটা তার নাগালের বাইরেও ছিল না। বুখারীর দুটি বর্ণনা এখানে মনে পড়ে। দুটিই সাধারণ বর্ণনা, এখানে পড়া কোনো তাফসীর এগুলোকে এ আয়াতের সঙ্গে জোড়েনি। একটিতে (৩৮২৭) যায়দ ইবন আমর ইবন নুফাইল শাম দেশে যান। সেখানে এক ইহুদি আলেম ও এক খ্রিস্টান আলেম দুজনেই তাঁকে ইবরাহীম (আঃ)-এর দীনের পথ দেখান, যিনি আল্লাহ ছাড়া কারও ইবাদত করতেন না। ঘটনাটি আছে ৩:৬৭-এর আলোচনায়। অন্যটিতে (৩) ওয়ারাকা ইবন নাওফাল, যিনি খ্রিস্টান হয়েছিলেন, নবী ﷺ-এর কাছে যা এসেছে তা চিনতে পারেন। এর জন্য দেখুন ৪৬:৩০। প্রধানেরা এঁদের কথা জানত, এমন দাবি কোনো বর্ণনাতেই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verse That Closes the Report",
+          "bn": "যে আয়াতে বর্ণনা শেষ হয়"
+        },
+        "p": [
+          {
+            "en": "The visit to the ailing Abu Talib, and the one word asked of Quraysh there, are told under 38:4 from at-Tirmidhi (3232), who grades the narration of Ibn 'Abbas (RA) hasan sahih. One detail belongs here. In that telling they answer the call on the spot with the words of this verse, and the passage revealed about them runs from 38:1 and closes with this same sentence. In the surah the words follow the chiefs' going off in 38:6. None of the commentaries read here remarks on that difference in setting, so it is only noted.",
+            "bn": "অসুস্থ আবু তালিবকে দেখতে যাওয়া আর সেখানে কুরাইশের কাছে একটি কথা চাওয়ার ঘটনা আছে ৩৮:৪-এর আলোচনায়, তিরমিযীর বর্ণনাসহ (৩২৩২)। বর্ণনাটি ইবন আব্বাস (রাঃ)-এর, তিরমিযী একে হাসান সহীহ বলেছেন। একটি খুঁটিনাটি এ আয়াতের নিজের। সেই বর্ণনায় তারা ডাক শুনে ওখানেই এ আয়াতের কথাগুলো দিয়ে জবাব দেয়। আর তাদের নিয়ে নাযিল হওয়া অংশ ৩৮:১ থেকে শুরু হয়ে এই বাক্যেই শেষ হয়। সূরায় কিন্তু কথাগুলো আসে ৩৮:৬-এ প্রধানদের চলে যাওয়ার পরে। এখানে পড়া কোনো তাফসীর এই তফাত নিয়ে কিছু বলে না, তাই শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "Under this verse at-Tabari also carries a long account of the same gathering from as-Suddi, which ends its quotation at the same word, an invention. No Companion is named as its source and no grading comes with it, so its speeches are not repeated here. The surah returns to the charge at its close. In 38:86 the Prophet ﷺ is told to say that he is not one of those who pretend, and 38:87 says of the Qur'an that it is nothing but a reminder. The reflections on those two verses take up the answer.",
+            "bn": "এ আয়াতের অধীনে তাবারী সুদ্দী থেকে একই মজলিসের একটি লম্বা বিবরণও আনেন। তার উদ্ধৃতিও থামে ওই একই শব্দে, ইখতিলাক। বিবরণটি কোন সাহাবী থেকে এসেছে তা বলা নেই, এর মান নিয়েও কোনো কথা নেই। তাই এর সংলাপগুলো এখানে তুলে দেওয়া হলো না। অভিযোগটির কাছে সূরা আবার ফেরে একেবারে শেষে। ৩৮:৮৬-তে নবী ﷺ-কে বলতে বলা হয়, তিনি ভানকারীদের কেউ নন। ৩৮:৮৭ কুরআন সম্পর্কে বলে, এ তো উপদেশ ছাড়া কিছু নয়। জবাবটির আলোচনা আছে ওই দুই আয়াতের পাতায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Unheard Is Not Untrue",
+          "bn": "অজানা মানেই অসত্য নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse reports what particular chiefs of Quraysh said in the Prophet's ﷺ own time, and it licenses nothing against any living person or community: not their descendants, not Christians, who enter only through the commentators' account of what the chiefs meant, and not anyone who meets Islam today and finds it new. I have never heard this before can be an honest sentence, and it deserves a patient answer. The chiefs did something else. They went from not having heard straight to calling it a lie.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। নবী ﷺ-এর যুগে কুরাইশের নির্দিষ্ট কিছু প্রধান কী বলেছিল, আয়াতটি তারই খবর দেয়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। তাদের বংশধরদের বিরুদ্ধে নয়। খ্রিস্টানদের বিরুদ্ধেও নয়, তাদের কথা এসেছে শুধু প্রধানেরা কী বুঝিয়েছিল তার ব্যাখ্যায়। আজ যে ইসলামের কথা প্রথম শুনে নতুন মনে করছে, তার বিরুদ্ধেও নয়। ‘এ কথা আমি আগে শুনিনি’ সৎ মানুষের কথাও হতে পারে, আর তার পাওনা ধৈর্য ধরে দেওয়া জবাব। প্রধানেরা করেছিল অন্য কিছু। না শোনা থেকে তারা এক লাফে চলে গিয়েছিল মিথ্যা বলায়।"
+          },
+          {
+            "en": "A believer can make the same leap. A sound teaching reaches me that my family never mentioned, and I answer that nobody here does that. Perhaps nobody does. But that sentence measures my hearing, not the teaching. It does not follow that everything unfamiliar is true; a claim about Allah's religion should be checked with those who know its sources. As-Sa'di's question serves in both directions: where in this is the proof? So the next time something new unsettles me, I can stop after the first half of their sentence and add a better second half: let me find out.",
+            "bn": "একজন মুমিনও একই লাফ দিতে পারেন। সহীহ কোনো শিক্ষা আমার কাছে পৌঁছাল, যা আমার পরিবারে কেউ কখনো বলেনি। আমি বলে দিলাম, আমাদের এখানে তো কেউ এমন করে না। হয়তো সত্যিই করে না। কিন্তু এ কথায় মাপা হলো আমার শোনার দৌড়, শিক্ষাটা নয়। তাই বলে অচেনা সব কথাই সত্য, তা-ও নয়। আল্লাহর দীন নিয়ে কোনো দাবি উঠলে যাঁরা দলিল জানেন তাঁদের কাছে যাচাই করা চাই। সা'দীর প্রশ্নটা দুই দিকেই কাজে লাগে: এতে প্রমাণ কোথায়? পরের বার নতুন কোনো কথা আমাকে নাড়া দিলে আমি তাদের বাক্যের প্রথম অর্ধেকে থামতে পারি। তারপর জুড়ে দিতে পারি আরও ভালো একটা শেষ: দেখি, খোঁজ নিই।"
+          }
+        ]
+      }
+    ]
+  },
   "38:8": {
     "sections": [
       {

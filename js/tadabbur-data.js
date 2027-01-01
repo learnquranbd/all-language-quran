@@ -77661,6 +77661,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look at the heavens and the earth, made without weariness, and let them settle your heart about the promise that the dead will live again.",
     "lessonBn": "ক্লান্তি ছাড়াই গড়া এই আসমান ও যমীনের দিকে তাকান, আর মৃতরা আবার জীবিত হবে, এ ওয়াদার ব্যাপারে মনকে নিশ্চিন্ত হতে দিন।"
+  },
+  "38:7": {
+    "reflectionEn": "We have not heard of this, they say, and in the next breath: it is made up. Between the two sentences there should have been a third one, let us find out. They skip it. What had not reached their ears became, in a moment, something that could not be true. Nobody is blamed for not having heard; every one of us meets a truth for the first time. The trouble is in the jump. I know it well. Someone shows me a teaching my family never mentioned, and I feel my face harden before I have asked a single question. How much of what I call false is only unfamiliar? And how much have I kept simply because it was what I heard first?",
+    "reflectionBn": "তারা বলে, এমন কথা তো শুনিনি। পরের নিঃশ্বাসেই বলে, এ বানানো। দুই বাক্যের মাঝখানে আরেকটা বাক্য থাকার কথা ছিল: দেখি তো, খোঁজ নিই। সেটা তারা বাদ দিয়ে যায়। যা তাদের কানে পৌঁছায়নি, এক মুহূর্তে তা হয়ে গেল এমন কিছু যা সত্য হতেই পারে না। না শোনাটা দোষের নয়। সব সত্যই তো কেউ না কেউ জীবনে প্রথমবার শোনে। গোলমালটা ওই লাফে। লাফটা আমার চেনা। কেউ আমাকে দীনের এমন কোনো কথা দেখাল, যা আমার পরিবারে কখনো ওঠেনি। একটা প্রশ্ন করার আগেই টের পাই, আমার মুখ শক্ত হয়ে গেছে। যাকে আমি ভুল বলি, তার কতটা আসলে শুধু অচেনা? আর কতটা আঁকড়ে আছি কেবল এ কারণে যে সেটাই আগে শুনেছিলাম?",
+    "pointsEn": [
+      "When did I last call something wrong when all I really knew was that I had never heard it?",
+      "Which of my religious habits have I checked, and which do I keep only because everyone around me keeps them?",
+      "Whom can I ask, someone who knows the sources, when a teaching sounds new to me?",
+      "When a person tells me that something in Islam is new to them, do I answer with patience or with a raised eyebrow?",
+      "What would change in me if I learned to say, I had not heard this, let me find out?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আমি কোনো কথাকে ভুল বলে দিয়েছি, অথচ আসলে জানতাম শুধু এটুকু যে কথাটা আগে শুনিনি?",
+      "দীনের কোন আমলগুলো আমি যাচাই করে দেখেছি, আর কোনগুলো করি শুধু আশপাশের সবাই করে বলে?",
+      "দীনের কোনো কথা নতুন ঠেকলে কাকে জিজ্ঞেস করতে পারি, যিনি দলিল জানেন?",
+      "কেউ যখন বলে ইসলামের কোনো কথা তার কাছে নতুন, আমি কি ধৈর্য ধরে জবাব দিই, নাকি ভুরু কুঁচকে তাকাই?",
+      "আমি যদি বলতে শিখি, ‘এটা শুনিনি, খোঁজ নিয়ে দেখি’, আমার ভেতরে কী বদলাবে?"
+    ],
+    "lessonEn": "Not having heard something does not make it false. When a teaching is new to you, ask for its proof before judging it, and be patient with others hearing it for the first time.",
+    "lessonBn": "কোনো কথা আগে শোনেননি বলেই তা মিথ্যা হয়ে যায় না। নতুন কিছু শুনলে রায় দেওয়ার আগে দলিল খুঁজুন, আর যারা প্রথমবার শুনছে তাদের প্রতি ধৈর্য ধরুন।"
   }
 };
 
