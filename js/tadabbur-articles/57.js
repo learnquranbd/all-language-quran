@@ -2694,5 +2694,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "57:29": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Reason Behind the Promise",
+          "bn": "প্রতিশ্রুতির পেছনের কারণ"
+        },
+        "p": [
+          {
+            "en": "57:28 promised three things to those who are mindful of Allah and believe in His Messenger: a double share of His mercy, a light to walk by, and forgiveness. The reflection on 57:28 opens each of them. This verse does not add a fourth gift. It begins with a small word of purpose, li, so that, and tells us why the promise was made. Two truths are to be known: that the People of the Book have no power over any of Allah's bounty, and that the bounty is in His hand.",
+            "bn": "যারা আল্লাহকে ভয় করে আর তাঁর রাসূলের প্রতি ঈমান আনে, ৫৭:২৮ তাদের তিনটি জিনিসের প্রতিশ্রুতি দিয়েছিল: তাঁর রহমতের দ্বিগুণ অংশ, পথ চলার আলো, আর মাগফিরাত। প্রতিটির আলোচনা আছে ৫৭:২৮-এর প্রবন্ধে। এ আয়াত চতুর্থ কোনো দান যোগ করে না। এর শুরু উদ্দেশ্য বোঝানো ছোট্ট এক শব্দে, লি, অর্থাৎ যাতে। প্রতিশ্রুতিটি কেন দেওয়া হলো, আয়াত তা-ই জানায়। জানার বিষয় দুটি: আল্লাহর অনুগ্রহের কোনো কিছুর উপর আহলে কিতাবের ক্ষমতা নেই, আর অনুগ্রহ তাঁরই হাতে।"
+          },
+          {
+            "en": "What does the so that hang on? The commentaries supply the link in slightly different ways. At-Tabari: your Lord does this for you so that the People of the Book may know. Al-Muyassar: Allah gave you all of that, so that they may know. As-Sa'di puts the weight on the telling: We have made Our bounty clear to you so that they may have this knowledge. At-Tabari also says whom the verse speaks to: believers in Allah and in Muhammad ﷺ from among the People of the Book. On his reading, some of the very people it names are being honoured.",
+            "bn": "এই 'যাতে' কীসের সঙ্গে জোড়া? তাফসীরগুলো সংযোগটা দেখায় একটু ভিন্ন ভিন্নভাবে। তাবারী বলেন, তোমাদের রব তোমাদের জন্য এটা করছেন, যাতে আহলে কিতাব জানতে পারে। মুয়াসসারের কথা, আল্লাহ তোমাদের এ সবকিছু দিয়েছেন, যাতে তারা জানে। সা'দী জোর দেন জানানোর উপর: আমার অনুগ্রহ তোমাদের কাছে স্পষ্ট করে দিলাম, যাতে তাদের এই জ্ঞান হয়। কথাটা কাদের বলা হচ্ছে, তাবারী তা-ও বলেন: আহলে কিতাবের মধ্যে যারা আল্লাহ ও মুহাম্মাদ ﷺ-এর প্রতি ঈমান এনেছে। তাঁর পাঠে তাই আয়াতে যাদের নাম আছে, তাদেরই একদল এখানে সম্মান পাচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A 'Not' That Strengthens",
+          "bn": "যে 'না' জোর বাড়ায়"
+        },
+        "p": [
+          {
+            "en": "Taken letter by letter, li-alla ya'lama looks like so that they may not know. The commentaries that stop on it here all read the opposite: so that they may know. Al-Qurtubi cites two grammarians. Al-Akhfash calls the la a sila, an added connecting particle that gives emphasis; al-Farra' says it is added in any speech that a denial has entered. Al-Baghawi also calls it a sila. Ma'arif al-Qur'an says the particle is redundant in grammar only, and that its work is to emphasise the expression.",
+            "bn": "অক্ষর ধরে পড়লে লিআল্লা ইয়া'লামা-র মানে দাঁড়ায়, যাতে তারা না জানে। কিন্তু যে তাফসীরগুলো এখানে শব্দটি নিয়ে কথা বলে, সবাই পড়ে উল্টোটা: যাতে তারা জানে। কুরতুবী দুজন ব্যাকরণবিদের কথা আনেন। আখফাশ বলেন, এই 'লা' একটি সিলা, অর্থাৎ বাড়তি এক সংযোগ-শব্দ, যা কথায় জোর আনে। ফাররা বলেন, যে কথায় কোনো অস্বীকৃতি ঢুকেছে, সেখানে এমন 'লা' যোগ হয়। বাগাভীও একে সিলা বলেন। মাআরিফুল কুরআনের কথা, শব্দটি বাড়তি কেবল ব্যাকরণের হিসাবে, এর কাজ হলো বক্তব্যে জোর দেওয়া।"
+          },
+          {
+            "en": "At-Tabari gives the rule behind this. The Arabs use la as a sila in speech that has an unspoken denial at its beginning or its end. He lists 7:12, what kept you from prostrating, where the Arabic has the same extra la, then 6:109 and 21:95. Ibn Kathir repeats the rule and the three verses from him. Two of the three are debated in their own places, and at 21:95 at-Tabari himself prefers to keep the la as a real denial; the reflections on 6:109 and 21:95 set out the sides.",
+            "bn": "এর পেছনের নিয়মটি বলেন তাবারী। যে কথার শুরুতে বা শেষে এমন অস্বীকৃতি থাকে যা মুখে স্পষ্ট করে বলা হয়নি, আরবরা সেখানে 'লা'-কে সিলা হিসেবে ব্যবহার করে। উদাহরণ হিসেবে তিনি আনেন ৭:১২, কীসে তোমাকে সিজদা করতে বাধা দিল, যেখানে আরবিতে একই বাড়তি 'লা' আছে। তারপর ৬:১০৯ আর ২১:৯৫। ইবন কাসীর তাঁর কাছ থেকেই নিয়মটি ও আয়াত তিনটি তুলে দেন। এর দুটি নিয়ে নিজ নিজ জায়গায় মতভেদ আছে। ২১:৯৫-এ তাবারী নিজেই 'লা'-কে সত্যিকারের অস্বীকৃতি ধরাকে প্রাধান্য দেন। পক্ষগুলোর কথা আছে ৬:১০৯ ও ২১:৯৫-এর প্রবন্ধে।"
+          },
+          {
+            "en": "A few words later comes a second la, in alla yaqdiruna, and this one does deny. Al-Qurtubi unfolds it as annahum la yaqdiruna, that they have no power, and compares 20:89, where the calf's worshippers are asked whether they do not see that it returns no word to them. So one short sentence holds two of these particles, the first adding force and the second saying no. Someone who stopped at the letters would walk away with the reverse of what was said.",
+            "bn": "কয়েক শব্দ পরেই আসে দ্বিতীয় 'লা', আল্লা ইয়াকদিরূনা-র ভেতরে, আর এটি সত্যিই 'না' বলে। কুরতুবী একে খুলে বলেন আন্নাহুম লা ইয়াকদিরূনা, অর্থাৎ তাদের কোনো ক্ষমতা নেই। তুলনা টানেন ২০:৮৯-এর সঙ্গে, যেখানে বাছুরপূজারিদের প্রশ্ন করা হয়, তারা কি দেখে না যে সেটা তাদের কোনো কথার জবাব দেয় না? ছোট একটি বাক্যে তাই এমন শব্দ দুটি। প্রথমটি জোর বাড়ায়, দ্বিতীয়টি নাকচ করে। শুধু অক্ষরে থেমে গেলে পাঠক ফিরত ঠিক উল্টো অর্থ নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Those Who Were to Learn This",
+          "bn": "কথাটা যাদের জানার ছিল"
+        },
+        "p": [
+          {
+            "en": "Who are the People of the Book here? At-Tabari describes people who held that Allah had favoured them above all creation, and who envied the believers when 57:28 came down; so Allah let them know that He had given the community of Muhammad ﷺ an honour He had not given them. Al-Muyassar and al-Baghawi narrow the phrase to those among them who did not believe in him. From Ibn 'Abbas (RA), at-Tabari brings a brief gloss by two chains, those who listen in, and leaves it without comment.",
+            "bn": "এখানে আহলে কিতাব বলতে কারা? তাবারী এমন মানুষের কথা বলেন, যারা মনে করত আল্লাহ তাদের গোটা সৃষ্টির উপর মর্যাদা দিয়েছেন, আর ৫৭:২৮ নাযিল হলে যারা মুমিনদের হিংসা করেছিল। তাই আল্লাহ তাদের জানিয়ে দিলেন, মুহাম্মাদ ﷺ-এর উম্মতকে তিনি এমন মর্যাদা দিয়েছেন, যা তাদের দেননি। মুয়াসসার ও বাগাভীর মতে কথাটা আহলে কিতাবের শুধু সেই মানুষদের নিয়ে, যারা নবী ﷺ-এর প্রতি ঈমান আনেনি। ইবন আব্বাস (রাঃ) থেকে তাবারী দুটি সনদে ছোট এক ব্যাখ্যা আনেন, যারা কান পেতে শোনে। এ নিয়ে তিনি আর কিছু বলেন না।"
+          },
+          {
+            "en": "A report from Qatada stands behind this, and it is told in two ways. In at-Tabari and al-Qurtubi, the People of the Book envied the Muslims, and this verse was sent down. In al-Baghawi, those of them who had not believed envied those of them who had. In the first telling envy runs between two communities; in the second it runs inside one. At-Tabari's chains stop at Qatada, who says in one of them only that it reached us, and no commentary read here grades the report. It stands here as explanation, not as an established occasion.",
+            "bn": "এর পেছনে আছে কাতাদার একটি বর্ণনা, যা দুভাবে এসেছে। তাবারী ও কুরতুবীর ভাষ্যে আহলে কিতাব মুসলিমদের হিংসা করেছিল, তখন এ আয়াত নাযিল হয়। বাগাভীর ভাষ্যে আহলে কিতাবের মধ্যে যারা ঈমান আনেনি, তারা হিংসা করেছিল নিজেদেরই মধ্যে যারা ঈমান এনেছে তাদের। প্রথম বর্ণনায় হিংসা দুই সম্প্রদায়ের মাঝে, দ্বিতীয়টিতে একই সম্প্রদায়ের ভেতরে। তাবারীর সনদগুলো কাতাদায় এসে থেমে যায়, আর একটিতে তিনি শুধু বলেন, আমাদের কাছে পৌঁছেছে। এখানে পড়া কোনো তাফসীর বর্ণনাটির মান জানায় না। তাই এটি এখানে এসেছে তাঁদের ব্যাখ্যা হিসেবে, প্রমাণিত শানে নুযূল হিসেবে নয়।"
+          },
+          {
+            "en": "Al-Baghawi and al-Qurtubi add a report from Mujahid, without a chain: Jews of that time were saying that a prophet would soon come from among them, and when he came from the Arabs they did not accept him. In this account the difficulty is not that a prophet came but where he came from. Ma'arif al-Qur'an, for its part, draws another lesson from the verse: faith in 'Isa (AS) is not necessarily faith in Muhammad ﷺ. The sources differ over the people and the motive; they agree on what was to be learned.",
+            "bn": "বাগাভী ও কুরতুবী মুজাহিদের একটি বর্ণনাও যোগ করেন, সনদ ছাড়া। সে সময়ের ইহুদিরা বলত, শিগগিরই তাদের মধ্য থেকে একজন নবী আসবেন। তিনি যখন আরবদের মধ্য থেকে এলেন, তারা তাঁকে মেনে নিল না। এ বর্ণনায় আপত্তি নবী আসা নিয়ে নয়, তিনি কোথা থেকে এলেন তা নিয়ে। মাআরিফুল কুরআন আয়াত থেকে আরেকটি কথা তুলে আনে: ঈসা (আঃ)-এর প্রতি ঈমান থাকলেই মুহাম্মাদ ﷺ-এর প্রতি ঈমান থাকবে, এমন নয়। মানুষগুলো কারা আর কারণ কী, তা নিয়ে সূত্রগুলোর কথা এক নয়। কী জানার ছিল, তাতে সবাই একমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither to Block nor to Bestow",
+          "bn": "আটকানোর নয়, বিলানোরও নয়"
+        },
+        "p": [
+          {
+            "en": "'Ala shay'in min fadli llah: over anything of Allah's bounty. What exactly can they not do? Ibn Kathir names two acts: they cannot turn back what Allah has given, nor give what Allah has withheld. Al-Muyassar names two others: they can neither earn it for themselves nor grant it to anyone else. As-Sa'di says they cannot fence Allah in according to their own wishes, and he quotes the claim in 2:111 that none will enter the Garden except a Jew or a Christian. The reflection on 2:111 examines that claim, and the one rule it applies to every party.",
+            "bn": "আলা শাইইম মিন ফাদলিল্লাহ: আল্লাহর অনুগ্রহের কোনো কিছুর উপর। ঠিক কোন কাজটা তারা পারে না? ইবন কাসীর দুটি কাজের কথা বলেন। আল্লাহ যা দিয়েছেন তা তারা ফেরাতে পারে না, আর তিনি যা দেননি তা দিতেও পারে না। মুয়াসসার বলে অন্য দুটি: নিজেদের জন্য তা অর্জন করতে পারে না, অন্য কাউকে দিতেও পারে না। সা'দী বলেন, নিজেদের খেয়ালখুশি দিয়ে তারা আল্লাহর দানে বেড়া দিতে পারে না। এ প্রসঙ্গে তিনি ২:১১১-এর দাবিটি আনেন, ইহুদি বা খ্রিস্টান ছাড়া কেউ জান্নাতে যাবে না। সেই দাবি, আর সব পক্ষের জন্য তার একই নিয়মের আলোচনা আছে ২:১১১-এর প্রবন্ধে।"
+          },
+          {
+            "en": "Al-Baghawi reads the words another way. Those who did not believe would know that they have no reward and no share in Allah's bounty. So the phrase carries two senses in these sources. In one, nobody among them controls the bounty; in the other, some of them have no portion of it. This article leaves both standing. Neither sense shuts the door on a people. On at-Tabari's reading, the double share in 57:28 is offered to believers from among the People of the Book themselves.",
+            "bn": "বাগাভী কথাটা পড়েন অন্যভাবে। যারা ঈমান আনেনি তারা জানবে, আল্লাহর অনুগ্রহে তাদের কোনো প্রতিদান নেই, কোনো অংশও নেই। এ সূত্রগুলোতে তাই কথাটার দুটি অর্থ পাওয়া যায়। একটিতে অনুগ্রহের নিয়ন্ত্রণ তাদের কারও হাতে নেই। অন্যটিতে তাদের একদলের জন্য তাতে কোনো ভাগ নেই। এ প্রবন্ধ দুটি অর্থই রেখে দিচ্ছে। কোনো অর্থই একটি গোটা জাতির সামনে দরজা বন্ধ করে না। তাবারীর পাঠে ৫৭:২৮-এর দ্বিগুণ অংশ তো আহলে কিতাবেরই ঈমানদারদের সামনে রাখা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Islam, Reward, Provision, Everything",
+          "bn": "ইসলাম, সওয়াব, রিযিক, সবকিছু"
+        },
+        "p": [
+          {
+            "en": "What is the fadl, the bounty, that they have no power over? Al-Qurtubi lists four answers and does not choose between them. It is said to be Islam. It is said to be the reward. Al-Kalbi says it is Allah's provision. And it is said to be the blessings of Allah that cannot be counted. At-Tabari ties the word to the verse before: the bounty that He gave you and singled you out with, which in this passage is the double share, the light and the forgiveness.",
+            "bn": "যে ফাদল বা অনুগ্রহের উপর তাদের ক্ষমতা নেই, সেটা কী? কুরতুবী চারটি উত্তর তুলে ধরেন, কোনোটি বেছে নেন না। বলা হয়, এটি ইসলাম। বলা হয়, এটি সওয়াব। কালবী বলেন, আল্লাহর দেওয়া রিযিক। আবার বলা হয়, আল্লাহর সেইসব নেয়ামত, যা গুনে শেষ করা যায় না। তাবারী শব্দটিকে জোড়েন আগের আয়াতের সঙ্গে: যে অনুগ্রহ তিনি তোমাদের দিয়েছেন আর বিশেষ করে তোমাদেরই দিয়েছেন। এ প্রসঙ্গে তা হলো দ্বিগুণ অংশ, আলো আর মাগফিরাত।"
+          },
+          {
+            "en": "The answers run from the narrowest to the widest. If the bounty is Islam, the verse says that no one holds the keys of guidance. If it is provision, the same sentence reaches the kitchen and the payslip. If it is every blessing beyond counting, nothing in my day stands outside it. A similar list is gathered at 62:4, where the same word closes a passage about the sending of the Messenger ﷺ. Whatever the scope, the grammar does not move: anything of it, however small, is beyond a creature's command.",
+            "bn": "উত্তরগুলো ছোট পরিসর থেকে বড় পরিসরে গেছে। অনুগ্রহ যদি ইসলাম হয়, তাহলে আয়াত বলছে, হিদায়াতের চাবি কারও হাতে নেই। যদি রিযিক হয়, তাহলে এই এক কথাই পৌঁছে যায় রান্নাঘরে আর মাসের বেতনে। যদি হয় অগণিত সব নেয়ামত, তাহলে আমার দিনের কিছুই এর বাইরে থাকে না। এমন একটি তালিকা আছে ৬২:৪-এর প্রবন্ধেও, যেখানে রাসূল ﷺ-কে পাঠানোর প্রসঙ্গ শেষ হয় এই একই শব্দে। পরিসর যা-ই হোক, মূল কথাটা নড়ে না। এর যত সামান্য অংশই হোক, কোনো সৃষ্টির হুকুমে তা চলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Crews, One Day's Work",
+          "bn": "এক দিনের কাজ, তিন দল মজুর"
+        },
+        "p": [
+          {
+            "en": "Two parables of hired workers are set beside this verse. At-Tabari has one through Qatada, without a full chain, so it is only mentioned. Al-Qurtubi and al-Baghawi bring it from al-Bukhari, from Ibn 'Umar (RA); the reflection on 57:28 quotes his narration in full (Sahih al-Bukhari 2268). The earlier workers receive the wage they agreed to and lose nothing of it, the last receive double, and Allah calls the extra His fadl, given to whom He wills. That is the verse's own word, and very nearly its own sentence.",
+            "bn": "এ আয়াতের পাশে মজুরদের দুটি দৃষ্টান্ত আনা হয়। তাবারী একটি আনেন কাতাদার সূত্রে, পূর্ণ সনদ ছাড়া, তাই সেটির এখানে কেবল উল্লেখ। কুরতুবী ও বাগাভী তা আনেন বুখারী থেকে, ইবন উমর (রাঃ)-এর বর্ণনায়। তাঁর বর্ণনাটি ৫৭:২৮-এর প্রবন্ধে পুরোটা উদ্ধৃত আছে (সহীহ বুখারী ২২৬৮)। আগের মজুরেরা ঠিক করা মজুরি পুরোই পায়, কিছুই কমে না। শেষের দল পায় দ্বিগুণ। আর বাড়তিটুকুকে আল্লাহ বলেন তাঁর ফাদল, যাকে চান তাকে দেন। শব্দটি এ আয়াতেরই, বাক্যটিও প্রায় এ আয়াতের।"
+          },
+          {
+            "en": "The other is from Abu Musa (RA), in Sahih al-Bukhari 558: The Prophet (ﷺ) said, \"The example of Muslims, Jews and Christians is like the example of a man who employed laborers to work for him from morning till night. They worked till midday and they said, 'We are not in need of your reward.' So the man employed another batch and said to them, 'Complete the rest of the day and yours will be the wages I had fixed (for the first batch).'",
+            "bn": "অন্যটি আবু মূসা (রাঃ)-এর বর্ণনা, সহীহ বুখারী ৫৫৮। নবী ﷺ বলেছেন: “মুসলিম, ইহুদি ও খ্রিস্টানদের দৃষ্টান্ত সেই লোকের মতো, যে রাত পর্যন্ত কাজ করার জন্য কিছু লোক ভাড়া করল। তারা দুপুর পর্যন্ত কাজ করে বলল, তোমার মজুরি আমাদের দরকার নেই। তখন সে অন্যদের ভাড়া করে বলল, দিনের বাকিটুকু পুরো করো, আমি যা ঠিক করেছি তা তোমরা পাবে।"
+          },
+          {
+            "en": "They worked until the time of the `Asr prayer and said, 'Whatever we have done is for you.' He employed another batch. They worked for the rest of the day till sunset, and they received the wages of the two former batches.\" Al-Baghawi brings a longer wording here, which is Sahih al-Bukhari 2271. In it the employer urges the first two crews to stay, finish the work and take their pay in full.",
+            "bn": "তারা কাজ করল। আসরের নামাযের সময় হলে বলল, আমরা যা করেছি তা তোমারই থাক। এরপর সে আরেক দল লোক ভাড়া করল। তারা সূর্য ডোবা পর্যন্ত দিনের বাকিটুকু কাজ করল, আর আগের দুই দলের মজুরি পুরোটাই পেল।” (আমাদের অনুবাদ) বাগাভী এখানে আরেকটু দীর্ঘ একটি ভাষ্য আনেন, যা সহীহ বুখারী ২২৭১। সেখানে মালিক প্রথম দুই দলকে থেকে যেতে বলে: কাজটা শেষ করো, পুরো মজুরি নাও।"
+          },
+          {
+            "en": "That longer wording ends by calling all this a likeness of them and of the light they accepted, and light was one of the gifts in 57:28. Neither parable names 57:29; the commentators place them here. What they share with it is the Giver. In the first, nobody is wronged in what was agreed, and what is added beyond the wage is Allah's own to add.",
+            "bn": "দীর্ঘ ভাষ্যটির শেষে বলা হয়, এ হলো তাদের দৃষ্টান্ত, আর যে আলো তারা গ্রহণ করেছে তারও দৃষ্টান্ত। ৫৭:২৮-এর দানগুলোর একটিও ছিল আলো। কোনো দৃষ্টান্তেই ৫৭:২৯-এর নাম নেই, তাফসীরকারেরাই এগুলো এখানে এনেছেন। আয়াতের সঙ্গে এদের মিল দাতার পরিচয়ে। প্রথম দৃষ্টান্তে যা ঠিক হয়েছিল তাতে কারও উপর জুলুম হয়নি, আর মজুরির বাইরে যা বাড়তি, তা দেওয়ার মালিক আল্লাহ নিজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Creature Holds the Keys",
+          "bn": "চাবি কোনো সৃষ্টির হাতে নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-anna l-fadla bi-yadi llah: and that the bounty is in Allah's hand. Al-Qurtubi explains: not in their hands, so that they could turn prophethood away from Muhammad ﷺ to someone they preferred; or, it is said, simply that it is His. At-Tabari widens the circle: in Allah's hand, not theirs, and not that of any other creature. He gives it to whom He wills, and that is up to nobody else. As-Sa'di adds that those He wills are those to whom His wisdom requires that it be given.",
+            "bn": "ওয়া আন্নাল ফাদলা বিয়াদিল্লাহ: আর অনুগ্রহ আল্লাহরই হাতে। কুরতুবী বুঝিয়ে বলেন, তা তাদের হাতে নয় যে নবুওয়াতকে মুহাম্মাদ ﷺ থেকে সরিয়ে নিজেদের পছন্দের কারও কাছে নিয়ে যাবে। অথবা, বলা হয়, এর সোজা মানে অনুগ্রহ তাঁরই। তাবারী পরিসরটা বাড়িয়ে দেন: আল্লাহর হাতে, তাদের হাতে নয়, অন্য কোনো সৃষ্টির হাতেও নয়। যাকে চান তাকে দেন, আর তা অন্য কারও এখতিয়ারে নেই। সা'দী যোগ করেন, তিনি যাদের চান তারা সেই মানুষ, যাদের দেওয়া তাঁর হিকমতের দাবি।"
+          },
+          {
+            "en": "This needs saying plainly. The verse speaks of People of the Book at the time it came down, and of a belief some of them held about Allah's favour. It describes what it describes. It licenses nothing against any living person or community, Jewish, Christian or any other: no contempt, no harm, no verdict on anyone's end. Two verses earlier, 57:27 says that those who believed among the followers of 'Isa (AS) were given their reward. And at-Tabari's phrase, any other creature, includes Muslims. Whoever uses this verse to boast has claimed the very thing it denies.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে তার নাযিলের সময়ের আহলে কিতাবের কথা, আর আল্লাহর অনুগ্রহ নিয়ে তাদের কারও কারও এক ধারণার কথা। আয়াত যা বর্ণনা করে, সেটুকুই বর্ণনা করে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না, ইহুদি হোক, খ্রিস্টান হোক বা অন্য কেউ। ঘৃণার নয়, ক্ষতির নয়, কারও পরিণতি নিয়ে রায় দেওয়ারও নয়। দুই আয়াত আগে ৫৭:২৭ বলেছে, ঈসা (আঃ)-এর অনুসারীদের মধ্যে যারা ঈমান এনেছিল, তাদের প্রতিদান দেওয়া হয়েছে। আর তাবারীর 'অন্য কোনো সৃষ্টি' কথাটার মধ্যে মুসলিমরাও আছে। এ আয়াত নিয়ে যে বড়াই করে, সে ঠিক সেই জিনিসই দাবি করে বসে, যা আয়াত নাকচ করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Surah's Closing Word",
+          "bn": "সূরার শেষ কথা"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu dhu l-fadli l-'azim: and Allah is the possessor of great bounty. At-Tabari explains: bounty over His creation, and great is that bounty. Al-Muyassar speaks of giving that is abundant and wide. The surah has said this before. 57:21 calls people to race to forgiveness and to a Garden prepared for those who believed in Allah and His messengers, and it ends with these same words. After it come loss, stinginess, iron and the line of messengers, and then the surah returns to the same sentence and stops there.",
+            "bn": "ওয়াল্লাহু যুল ফাদলিল আযীম: আর আল্লাহ মহা অনুগ্রহের মালিক। তাবারী বলেন, সৃষ্টির উপর অনুগ্রহ তাঁর, আর সে অনুগ্রহ মহান। মুয়াসসার বলে প্রচুর ও প্রশস্ত দানের কথা। এ সূরা কথাটা আগেও বলেছে। ৫৭:২১ মানুষকে ডাকে মাগফিরাতের দিকে দৌড়াতে, আর সেই জান্নাতের দিকে, যা তৈরি রাখা হয়েছে আল্লাহ ও তাঁর রাসূলদের প্রতি ঈমান আনা মানুষের জন্য। সে আয়াতও শেষ হয় এই একই কথায়। তারপর আসে ক্ষতি, কৃপণতা, লোহা আর একের পর এক রাসূলের প্রসঙ্গ। শেষে সূরা ফিরে আসে সেই বাক্যে, আর সেখানেই থামে।"
+          },
+          {
+            "en": "I can hear the verse as news about other people, or I can let it find the small gatekeeper in me. He is the one who is uneasy when a latecomer prays with more tears than he does, or when a family he thought little of is given a gifted child. He keeps a list of who deserves what. The verse takes the list out of his hand. It does not leave him with nothing, though: the One who holds the bounty is the One who can be asked, and what He gives to another has never made His bounty less.",
+            "bn": "আয়াতটিকে আমি অন্য মানুষের খবর হিসেবে শুনতে পারি। আবার একে আমার ভেতরের ছোট্ট দারোয়ানটিকেও খুঁজে বের করতে দিতে পারি। দেরিতে দ্বীনের পথে আসা কেউ যখন তার চেয়ে বেশি কেঁদে নামায পড়ে, সে অস্বস্তিতে ভোগে। যে পরিবারকে সে তেমন দাম দিত না, তাদের ঘরে মেধাবী সন্তান এলেও তার ভালো লাগে না। কে কীসের যোগ্য, তার একটা তালিকা সে রাখে। আয়াত তালিকাটা তার হাত থেকে নিয়ে নেয়। তবে তাকে খালি হাতে ফেরায় না। অনুগ্রহ যাঁর হাতে, চাওয়া যায় তো তাঁরই কাছে। আর অন্যকে দিলে তাঁর অনুগ্রহ কখনো কমে না।"
+          }
+        ]
+      }
+    ]
   }
 });

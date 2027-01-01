@@ -77341,6 +77341,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "If you were wronged and took only your right, carry no guilt for it; and never lay blame on a person for answering a wrong that someone else began.",
     "lessonBn": "জুলুমের শিকার হয়ে শুধু নিজের হকটুকু নিয়ে থাকলে মনে অপরাধবোধ রাখবেন না। আর যে অন্যায় অন্য কেউ শুরু করেছে, তার জবাব দেওয়ার জন্য কাউকে দোষ দেবেন না।"
+  },
+  "57:29": {
+    "reflectionEn": "A surah that opened with everything in the heavens and the earth praising Allah ends on an open hand. Some people had grown used to thinking of His favour as theirs: theirs to hold, theirs to pass on, theirs to keep from others. The verse takes that thought away gently and completely. No one has any power over even a part of Allah's bounty. It is in His hand, and He gives it to whom He wills. The words name the People of the Book, but the truth in them leaves nobody out, and it leaves me no room to look down on anyone. When good reaches someone I did not expect, do I feel robbed, or remember whose gift it was, and that I may ask too?",
+    "reflectionBn": "যে সূরা শুরু হয়েছিল আসমান-যমীনের সবকিছুর তাসবীহ দিয়ে, তা শেষ হচ্ছে দানের কথায়। কিছু মানুষ আল্লাহর অনুগ্রহকে নিজেদের জিনিস ভাবতে অভ্যস্ত হয়ে গিয়েছিল। যেন তা ধরে রাখা, কাউকে দেওয়া বা কারও কাছ থেকে আটকে রাখা তাদেরই হাতে। আয়াত সেই ভাবনা কোমলভাবে, কিন্তু পুরোপুরি সরিয়ে দেয়। আল্লাহর অনুগ্রহের সামান্য অংশের উপরও কারও কোনো ক্ষমতা নেই। তা তাঁরই হাতে, যাকে চান তাকে দেন। কথাটায় আহলে কিতাবের নাম আছে, কিন্তু এর সত্য থেকে কেউ বাদ পড়ে না। কাউকে ছোট করে দেখার সুযোগও আমার থাকে না। যার কাছে ভালো কিছু পৌঁছাবে বলে ভাবিনি, তার কাছে যখন তা পৌঁছায়, আমার কি মনে হয় আমারটা কেড়ে নেওয়া হলো? নাকি মনে পড়ে দানটা কার, আর আমিও তাঁর কাছে চাইতে পারি?",
+    "pointsEn": [
+      "Whose good news this month was hardest for me to be glad about, and what did I think had been taken from me?",
+      "Is there a gift of Allah, such as knowledge, guidance or a good name, that I have begun to treat as belonging to my own circle?",
+      "Have I ever decided in my heart that someone was too late, or too unlikely, to receive His favour?",
+      "If bounty is in His hand alone, what have I been asking of people that I should be asking of Him?",
+      "How do I speak about people of other faiths: as one who was given a gift, or as one who thinks he owns it?"
+    ],
+    "pointsBn": [
+      "এ মাসে কার সুখবরে খুশি হতে আমার সবচেয়ে কষ্ট হয়েছে? আমার কী কেড়ে নেওয়া হলো বলে মনে হয়েছিল?",
+      "ইলম, হিদায়াত বা সুনাম, আল্লাহর এমন কোনো দানকে কি আমি নিজের দলের সম্পত্তি ভাবতে শুরু করেছি?",
+      "মনে মনে কি কখনো ধরে নিয়েছি, অমুকের দেরি হয়ে গেছে, বা তার মতো মানুষ আল্লাহর অনুগ্রহ পাবে না?",
+      "অনুগ্রহ যদি শুধু তাঁরই হাতে থাকে, তাহলে মানুষের কাছে আমি এমন কী চেয়ে বেড়াচ্ছি, যা তাঁর কাছে চাওয়া উচিত ছিল?",
+      "অন্য ধর্মের মানুষের কথা আমি কীভাবে বলি: দান পাওয়া একজনের মতো, নাকি দানের মালিকের মতো?"
+    ],
+    "lessonEn": "Hold every gift as something from Allah's hand: do not envy the one He gives to, do not look down on anyone, and ask Him for your own share.",
+    "lessonBn": "প্রতিটি নেয়ামতকে আল্লাহর হাতের দান বলে জানুন। তিনি যাকে দেন তাকে হিংসা করবেন না, কাউকে ছোট ভাববেন না, আর নিজের অংশটুকু তাঁর কাছেই চান।"
   }
 };
 
