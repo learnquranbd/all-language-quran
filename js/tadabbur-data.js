@@ -78281,6 +78281,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be present when the Qur'an is recited: put down the distraction and the pride that keep its words outside, and let what you hear reach you first.",
     "lessonBn": "কুরআন তেলাওয়াতের সময় মনটাকেও হাজির রাখুন। যে ব্যস্ততা আর অহংকার এর কথাকে বাইরে আটকে রাখে তা নামিয়ে রাখুন, আর যা শুনছেন তা আগে নিজের ভেতরে পৌঁছাতে দিন।"
+  },
+  "22:47": {
+    "reflectionEn": "They had been warned, and they turned the warning into a dare: bring it, then, and bring it now. The verse does not argue with their impatience. It says two quiet things. Allah will never fail in His promise, and a day with your Lord is like a thousand years of your counting. So the wait they took for proof that nothing was coming was no proof at all. I know a smaller version of that mistake. I ask, and when the answer is slow, I begin to doubt the promise. I do wrong, nothing happens, and I begin to doubt the warning. Both times I am holding my own clock up to Allah. What would change if I trusted His word and stopped timing it?",
+    "reflectionBn": "তাদের সাবধান করা হয়েছিল, আর সেই সাবধানবাণীকেই তারা বানিয়ে ফেলল চ্যালেঞ্জ: আনো তাহলে, এখনই আনো। আয়াত তাদের অধৈর্যের সঙ্গে তর্কে নামে না। শান্ত গলায় দুটি কথা বলে। আল্লাহ কখনো তাঁর ওয়াদা ভাঙেন না। আর আপনার রবের কাছে একদিন তোমাদের গণনার হাজার বছরের মতো। কিছু আসছে না দেখে তারা ধরে নিয়েছিল, কিছু আসবেও না। অথচ দেরিটা কোনো প্রমাণই ছিল না। এই ভুলের ছোট একটা রূপ আমারও চেনা। দোয়া করি, সাড়া আসতে দেরি হলে ওয়াদা নিয়েই মনে খটকা লাগে। গুনাহ করি, কিছু হয় না দেখে সাবধানবাণীটাই হালকা লাগে। দুবারই আমি নিজের ঘড়ি দিয়ে আল্লাহর কাজ মাপছি। সময় না গুনে তাঁর কথার উপর ভরসা করলে আমার জীবনে কী বদলাত?",
+    "pointsEn": [
+      "Which promise of Allah have I quietly begun to doubt, only because it has not come on my schedule?",
+      "Is there a wrong I have grown comfortable with because nothing has happened to me yet?",
+      "When someone warns me sincerely, do I listen, or do I dare them to prove it?",
+      "How does a hard day feel longer than an easy one, and what does that teach me about how poorly I measure time?",
+      "What would I do differently this week if I believed that slow to me is near to Allah?"
+    ],
+    "pointsBn": [
+      "আমার হিসাবমতো সময়ে আসেনি বলে আল্লাহর কোন ওয়াদা নিয়ে আমি মনে মনে সন্দেহ করতে শুরু করেছি?",
+      "এখনো কিছু হয়নি বলে কোন গুনাহটা আমার গা-সওয়া হয়ে গেছে?",
+      "কেউ আন্তরিকভাবে সাবধান করলে আমি কি শুনি, নাকি উল্টো তাকে প্রমাণ দেখাতে বলি?",
+      "কষ্টের দিন সুখের দিনের চেয়ে লম্বা লাগে কেন? সময় মাপায় আমি কতটা কাঁচা, এ থেকে তার কী বুঝি?",
+      "আমার কাছে যা দেরি, আল্লাহর কাছে তা কাছেই। এ কথা সত্যি বিশ্বাস করলে এ সপ্তাহে আমি কোন কাজটা অন্যভাবে করতাম?"
+    ],
+    "lessonEn": "Allah's promise does not run on our clock. Do not read His delay as a broken word or as approval; trust what He has said, and use the time He gives.",
+    "lessonBn": "আল্লাহর ওয়াদা আমাদের ঘড়ি ধরে চলে না। দেরি দেখে ভাববেন না তিনি কথা রাখেননি, বা যা চলছে তাতে তিনি রাজি। তাঁর কথায় ভরসা রাখুন, আর যে সময় দিয়েছেন তা কাজে লাগান।"
   }
 };
 

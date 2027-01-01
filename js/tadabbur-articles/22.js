@@ -5127,6 +5127,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:47": {
+    "sections": [
+      {
+        "h": {
+          "en": "Daring the Warning to Arrive",
+          "bn": "পারলে এখনই আনো"
+        },
+        "p": [
+          {
+            "en": "Wa-yasta'jilunaka bi-l-'adhab: and they urge you to hasten the punishment. Five verses earlier the surah consoled the Prophet ﷺ over those who denied him, and 22:46 asked why they had not travelled the land and learned from its ruins. Now it reports what they said instead. Al-Muyassar makes them the disbelievers of Quraysh, asking out of the depth of their ignorance. At-Tabari hears the idolaters of his own people, asking for the very thing he kept warning them of, punishment for their idolatry and for calling him a liar.",
+            "bn": "ওয়া ইয়াসতা'জিলূনাকা বিল আযাব: তারা আপনাকে বলে শাস্তি তাড়াতাড়ি আনতে। পাঁচ আয়াত আগে সূরাটি নবী ﷺ-কে সান্ত্বনা দিয়েছে, কারণ লোকে তাঁকে অস্বীকার করছিল। ২২:৪৬ আয়াত জিজ্ঞেস করেছে, তারা কেন যমীনে ঘুরে ধ্বংসস্তূপ দেখে শেখেনি। এবার জানা গেল, শেখার বদলে তারা কী বলেছিল। মুয়াসসারের মতে এরা কুরাইশের কাফির, চরম মূর্খতার কারণেই এমন কথা বলেছিল। তাবারীর মতে এরা তাঁর নিজের কওমের মুশরিক। শিরক আর তাঁকে মিথ্যা বলার জন্য যে শাস্তির ভয় তিনি দেখাতেন, তারা সেটাই চেয়ে বসেছিল।"
+          },
+          {
+            "en": "Two commentators attach a name. Al-Baghawi says the verse came down about an-Nadr ibn al-Harith, when he said: if this is the truth from You, rain stones on us from the sky. Al-Qurtubi also begins with an-Nadr but gives him other words: bring us what you promise us, if you are truthful. Then, under it is said, he names Abu Jahl and gives him the prayer about the truth. Neither offers a chain here. The same two names stand over 8:32, and the reflection on that verse sets out the reports behind them.",
+            "bn": "দুজন তাফসীরকার নাম বলেন। বাগাভীর মতে আয়াতটি নাদর ইবনুল হারিসকে নিয়ে নাযিল হয়েছে, যখন সে বলেছিল: এটা যদি তোমার পক্ষ থেকে সত্য হয়, তবে আকাশ থেকে আমাদের উপর পাথর বর্ষণ করো। কুরতুবীও শুরু করেন নাদরকে দিয়ে, তবে তার মুখে বসান অন্য কথা: সত্যবাদী হলে আমাদের যার ভয় দেখাচ্ছেন তা নিয়ে আসুন। এরপর 'বলা হয়েছে' বলে তিনি আবু জাহলের নাম আনেন, আর সত্যের সেই দোয়াটি দেন তার মুখে। এখানে কেউ সনদ দেননি। ৮:৩২ আয়াতেও এই দুটি নামই আসে। সেখানকার আলোচনায় বর্ণনাগুলো খুলে বলা আছে।"
+          },
+          {
+            "en": "The sentence al-Qurtubi gives an-Nadr is older than Makka. In the Qur'an the people of Nuh (AS) say exactly this to their prophet in 11:32, and the people of 'Ad say it to theirs in 7:70 and 46:22: bring us what you promise us, if you are truthful. That link is our own observation, not al-Qurtubi's. It suits the passage, though, since 22:42 has just told the Prophet ﷺ that the people of Nuh and 'Ad denied before these did. An old refusal had found new mouths, and it came with its old dare.",
+            "bn": "কুরতুবী নাদরের মুখে যে বাক্য দিয়েছেন, তা মক্কার চেয়েও পুরোনো। কুরআনে নূহ (আঃ)-এর কওম তাঁকে হুবহু এ কথাই বলে ১১:৩২ আয়াতে। আদ জাতি তাদের নবীকে বলে ৭:৭০ ও ৪৬:২২ আয়াতে: সত্যবাদী হলে আমাদের যার ভয় দেখাচ্ছেন তা নিয়ে আসুন। এই মিলটা আমাদের চোখে পড়া, কুরতুবীর কথা নয়। তবে প্রসঙ্গের সঙ্গে তা মানায়। ২২:৪২ আয়াত তো একটু আগেই নবী ﷺ-কে জানিয়েছে, এদের আগে নূহের কওম আর আদও অস্বীকার করেছিল। পুরোনো অস্বীকার নতুন মুখে ফিরেছে, সঙ্গে এনেছে সেই পুরোনো চ্যালেঞ্জ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Promised, and When",
+          "bn": "কোন ওয়াদা, কবে পূরণ"
+        },
+        "p": [
+          {
+            "en": "Wa-lan yukhlifa Allahu wa'dah: and Allah will never fail in His promise. Which promise? At-Tabari answers narrowly. It is the promise made to the Prophet ﷺ about these very people, that punishment would reach them in this world, and Allah kept it: they were killed on the day of Badr. Al-Baghawi says He fulfilled it at Badr, and al-Muyassar that He brought it forward for them in this world on that day. Al-Qurtubi takes the promise to concern the sending down of the punishment, and he too mentions Badr.",
+            "bn": "ওয়া লাই ইউখলিফাল্লাহু ওয়া'দাহ: আল্লাহ কখনো তাঁর ওয়াদা ভঙ্গ করবেন না। কোন ওয়াদা? তাবারীর উত্তর নির্দিষ্ট। এ ওয়াদা নবী ﷺ-কে দেওয়া হয়েছিল ঠিক এই লোকদের ব্যাপারেই, যে দুনিয়াতেই তাদের উপর শাস্তি নামবে। আল্লাহ তা পূরণও করেছেন, বদরের দিন তারা নিহত হয়েছে। বাগাভী বলেন, বদরের দিন তিনি ওয়াদা পূর্ণ করেছেন। মুয়াসসারের ভাষায়, দুনিয়াতে সেদিনই তিনি তাদের জন্য তা এগিয়ে এনেছেন। কুরতুবীর মতে ওয়াদাটি শাস্তি নাযিল করা নিয়ে, আর তিনিও বদরের কথা বলেন।"
+          },
+          {
+            "en": "Ibn Kathir opens the promise wider: the coming of the Hour, retribution on His enemies, and honour for His friends. In his reading the clause that warns one group comforts another. As-Sa'di puts the weight on certainty. What He promised them must happen, and nothing can hold it back from them. Az-Zajjaj, quoted by al-Qurtubi, hears an answer to the hurry itself: they asked for the punishment to be rushed, so Allah let them know that nothing escapes Him. Narrow or wide, the readings agree that a late hour does not loosen a given word.",
+            "bn": "ইবন কাসীর ওয়াদাটিকে আরও বড় করে দেখেন: কিয়ামত কায়েম হওয়া, শত্রুদের থেকে প্রতিশোধ নেওয়া আর বন্ধুদের সম্মান দেওয়া। তাঁর পাঠে একই বাক্য এক দলকে সাবধান করে, আরেক দলকে সান্ত্বনা দেয়। সা'দী জোর দেন নিশ্চয়তার উপর। যে শাস্তির ওয়াদা তাদের দেওয়া হয়েছে তা ঘটবেই, কেউ তা ঠেকাতে পারবে না। কুরতুবীর উদ্ধৃতিতে যাজ্জাজ এখানে তাড়াহুড়ারই জবাব শোনেন: তারা শাস্তি তাড়াতাড়ি চেয়েছিল, তাই আল্লাহ জানিয়ে দিলেন, কিছুই তাঁর হাতছাড়া হয় না। ওয়াদার পরিধি ছোট হোক বা বড়, সবার কথা এক জায়গায় মেলে। দেরি হলেই কথা নড়চড় হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lesson From the Linguists",
+          "bn": "ভাষাবিদের এক আসরে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir's Arabic commentary pauses here for a story from al-Asma'i. He was sitting with Abu 'Amr ibn al-'Ala' when 'Amr ibn 'Ubayd came in and asked: does Allah break an appointment He has made? No, said Abu 'Amr. The visitor then recited a verse of threat. Abu 'Amr answered from the usage of the Arabs, who counted it mean to go back on a promise of good, and generous to go back on a threat. He quoted a poet who says of himself that he leaves his threat undone and carries out his promise.",
+            "bn": "ইবন কাসীরের আরবি তাফসীর এখানে একটু থেমে আসমাঈর একটি ঘটনা শোনায়। আসমাঈ বসে ছিলেন আবু আমর ইবনুল আলার কাছে। এমন সময় আমর ইবন উবাইদ এসে জিজ্ঞেস করলেন: আল্লাহ কি তাঁর দেওয়া কথা ভঙ্গ করেন? আবু আমর বললেন, না। আগন্তুক তখন শাস্তির এক আয়াত শোনালেন। আবু আমর জবাব দিলেন আরবদের ভাষারীতি থেকে। ভালো কিছুর ওয়াদা থেকে সরে আসাকে তারা নীচতা মনে করত, আর শাস্তির হুমকি থেকে সরে আসাকে মনে করত উদারতা। তিনি এক কবির কথাও শোনালেন, যিনি নিজের সম্পর্কে বলেন: হুমকি দিলে তা আর কার্যকর করি না, ওয়াদা করলে পূরণ করি।"
+          },
+          {
+            "en": "The story is about two words, wa'd, a promise, and i'ad, a threat, and about how people were praised for treating them differently. Ibn Kathir relates it without comment, so no doctrine is drawn from it here. Nor does he let it soften this verse. Just before it he has counted retribution among the things promised, and the word in 22:47 is wa'dah, His promise, the kind of word that Abu 'Amr says is not broken. What the story leaves a reader with is modest and useful: keep the good you promised, and be slow to carry out the harm you threatened.",
+            "bn": "ঘটনাটি দুটি শব্দ নিয়ে: ওয়া'দ মানে ওয়াদা, আর ঈআদ মানে শাস্তির হুমকি। দুটির বেলায় দুরকম আচরণ করলে মানুষ কীভাবে প্রশংসা পেত, কথাটা তা নিয়েই। ইবন কাসীর কোনো মন্তব্য ছাড়াই এটি বর্ণনা করেছেন, তাই এখান থেকে আমরাও কোনো আকীদার সিদ্ধান্ত টানছি না। এতে আয়াতের কথাও নরম হয় না। এর ঠিক আগেই তিনি প্রতিশোধকে ওয়াদার মধ্যে গুনেছেন। আর ২২:৪৭ আয়াতের শব্দ হলো ওয়া'দাহু, তাঁর ওয়াদা। আবু আমরের উত্তর অনুযায়ী এমন কথাই ভাঙে না। পাঠকের জন্য থাকে ছোট কিন্তু কাজের একটা শিক্ষা: ভালো কিছুর কথা দিলে রাখুন, আর রাগের মাথায় ক্ষতির হুমকি দিয়ে থাকলে তা কার্যকর করতে দেরি করুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Creation's Days or the Hereafter's",
+          "bn": "সৃষ্টির দিন, না আখিরাতের"
+        },
+        "p": [
+          {
+            "en": "Wa-inna yawman 'inda rabbika ka-alfi sanatin mimma ta'uddun: and a day with your Lord is like a thousand years of what you count. At-Tabari says the interpreters differed over which day this is. Some said it is one of the days in which Allah created the heavens and the earth. He reports that from Ibn 'Abbas (RA), through Simak and 'Ikrima. Al-Baghawi words it as one of the six days of creation, and al-Qurtubi names Mujahid beside Ibn 'Abbas for it. How 10:3 and 32:4 describe those days is told in their own reflections.",
+            "bn": "ওয়া ইন্না ইয়াওমান ইনদা রাব্বিকা কাআলফি সানাতিম মিম্মা তাউদ্দূন: আপনার রবের কাছে একদিন তোমাদের গণনার হাজার বছরের মতো। এটি কোন দিন? তাবারী বলেন, এ নিয়ে মুফাসসিরদের মতভেদ আছে। একদল বলেছেন, আল্লাহ যে দিনগুলোতে আসমান ও যমীন সৃষ্টি করেছেন, এ তারই একটি। সিমাক ও ইকরিমার সূত্রে তাবারী এটি ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন। বাগাভীর ভাষায়, সৃষ্টির ছয়টি দিনের একটি। কুরতুবী এ মতে ইবন আব্বাসের পাশে মুজাহিদের নামও রাখেন। সেই দিনগুলোর কথা ১০:৩ ও ৩২:৪ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Others said it is one of the days of the Hereafter. At-Tabari gives this from Mujahid and from 'Ikrima, and from Ibn 'Abbas (RA) he gives a related wording: the measure of the reckoning on the Day of Resurrection is a thousand years. In one report 'Ikrima then turns to the day in 32:5, calls it the Day of Resurrection, and recites 70:6 and 70:7: they see it as far off, and We see it as near. Al-Muyassar and Ma'arif al-Qur'an also take the day here as the Day of Resurrection.",
+            "bn": "অন্যরা বলেছেন, এটি আখিরাতের দিনগুলোর একটি। তাবারী এ মত আনেন মুজাহিদ ও ইকরিমা থেকে। ইবন আব্বাস (রাঃ) থেকে আনেন কাছাকাছি একটি কথা: কিয়ামতের দিন হিসাবের পরিমাণ হাজার বছর। এক বর্ণনায় ইকরিমা এরপর ৩২:৫ আয়াতের দিনের কথায় আসেন। বলেন, সেটা কিয়ামতের দিন। তারপর পড়েন ৭০:৬ ও ৭০:৭ আয়াত: তারা একে দেখে দূরে, আর আমরা একে দেখি কাছে। মুয়াসসার ও মাআরিফুল কুরআনও এখানকার দিনটিকে কিয়ামতের দিন ধরে।"
+          },
+          {
+            "en": "So the same early names stand on both sides. Ibn 'Abbas (RA) is reported for the days of creation and for the Day of Reckoning, both times through Simak from 'Ikrima. Mujahid is named for both as well. Mujahid also said that this verse is just like the one in Alif Lam Mim Tanzil, the surah of 32:5. The commentators leave these reports standing beside each other, and so does this page. What both answers share is the comparison itself. The verse says ka-alf, like a thousand, and it says 'inda rabbik, with your Lord.",
+            "bn": "প্রথম যুগের একই নাম তাই দুই দিকেই আছে। ইবন আব্বাস (রাঃ) থেকে সৃষ্টির দিনের কথাও এসেছে, হিসাবের দিনের কথাও। দুবারই সিমাকের সূত্রে, ইকরিমা থেকে। মুজাহিদের নামও দুই মতেই আছে। মুজাহিদ আরও বলেছেন, এ আয়াত আলিফ লাম মীম তানযীল, অর্থাৎ ৩২:৫ আয়াতের সূরার কথাটির মতোই। তাফসীরকারেরা বর্ণনাগুলো পাশাপাশি রেখে দিয়েছেন, এখানেও সেভাবেই রইল। দুই উত্তরে একটা জিনিস এক, সেটা তুলনাটুকু। আয়াত বলে কাআলফ, হাজারের মতো। আর বলে ইনদা রাব্বিক, আপনার রবের কাছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Abu Hurayra Counts Half a Day",
+          "bn": "আবু হুরায়রার অর্ধেক দিনের হিসাব"
+        },
+        "p": [
+          {
+            "en": "For the Hereafter reading at-Tabari has a short conversation. Abu Hurayra (RA) said that the poor among the Muslims enter the Garden before the rich by the measure of half a day. And what is half a day? asked Sumayr ibn Nahar. Do you not recite the Qur'an? he replied, and he recited this verse. Here the words are Abu Hurayra's own. At-Tirmidhi records a saying to the same effect from the Prophet ﷺ, quoted in the reflection on 22:48, and al-Baghawi brings a similar one from Abu Sa'id al-Khudri (RA), told at 6:53.",
+            "bn": "আখিরাতের দিনের পক্ষে তাবারী ছোট একটি কথোপকথন আনেন। আবু হুরায়রা (রাঃ) বললেন, গরিব মুসলিমরা ধনীদের চেয়ে অর্ধেক দিন আগে জান্নাতে যাবে। সুমাইর ইবন নাহার জিজ্ঞেস করলেন, অর্ধেক দিন মানে কত? তিনি বললেন, তুমি কি কুরআন পড়ো না? তারপর এ আয়াতটি পড়লেন। এখানে কথাটি আবু হুরায়রার নিজের। তিরমিযী নবী ﷺ থেকেও একই মর্মের হাদীস বর্ণনা করেছেন, ২২:৪৮ আয়াতের আলোচনায় তার উদ্ধৃতি আছে। বাগাভী কাছাকাছি একটি হাদীস আনেন আবু সাঈদ খুদরী (রাঃ) থেকে, সেটি আছে ৬:৫৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn Kathir's commentary on these two verses adds another hadith, which Abu Dawud (4350) records from Sa'd ibn Abi Waqqas (RA), from the Prophet ﷺ: \"I hope my community will not fail to maintain their position in the sight of their Lord if He delays them half a day. Sa'd was asked: How long is half a day? He said: It is five hundred years.\" Abu Dawud gives no grading, and the hadith does not mention this verse. The five hundred years are Sa'd's answer, and they are half of this verse's thousand.",
+            "bn": "এ দুই আয়াতের আলোচনায় ইবন কাসীর আরেকটি হাদীস যোগ করেন। সা'দ ইবন আবী ওয়াক্কাস (রাঃ) থেকে আবু দাউদ (৪৩৫০) তা বর্ণনা করেছেন, নবী ﷺ বলেন: \"আমি আশা করি, আমার উম্মতকে তাদের রব অর্ধেক দিন অবকাশ দিলে তারা তাঁর কাছে অক্ষম হয়ে পড়বে না। সা'দকে জিজ্ঞেস করা হলো: অর্ধেক দিন কত? তিনি বললেন: পাঁচশ বছর।\" (আমাদের অনুবাদ) আবু দাউদ এর কোনো মান বলেননি, আর হাদীসটিতে এ আয়াতের উল্লেখ নেই। পাঁচশ বছরের হিসাবটা সা'দের উত্তর। আর তা এ আয়াতের হাজার বছরের অর্ধেক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hard Days Run Long",
+          "bn": "কষ্টের দিন ফুরোয় না"
+        },
+        "p": [
+          {
+            "en": "Another group of readings weighs the day instead of timing it. Al-Baghawi relays that a day of the punishment they are hurrying is, in heaviness, length and severity, like a thousand years, so how can they ask for it to hurry? People say, he adds, that days of worry are long and days of joy are short. Al-Qurtubi relays the same of fear and hardship, and extends it by analogy to the day of bliss. As-Sa'di names three things together: the Day's length, its severity and its terror.",
+            "bn": "আরেক দল ব্যাখ্যা দিনটিকে ঘড়িতে মাপে না, ওজনে মাপে। বাগাভী একটি মত উদ্ধৃত করেন: যে শাস্তি তারা তাড়াতাড়ি চাইছে, তার একেকটা দিন ভারে, দৈর্ঘ্যে ও কঠোরতায় হাজার বছরের মতো। তাহলে তা তাড়াতাড়ি চায় কীভাবে? তিনি মনে করিয়ে দেন, লোকে বলে, দুশ্চিন্তার দিন লম্বা আর আনন্দের দিন ছোট। ভয় ও কষ্টের দিন নিয়ে কুরতুবীও একই মত আনেন, আর কিয়াস করে নিয়ামতের দিনকেও এর সঙ্গে মেলান। সা'দী একসঙ্গে তিনটি কথা বলেন: সে দিনের দৈর্ঘ্য, কঠোরতা আর ভয়াবহতা।"
+          },
+          {
+            "en": "Al-Farra', in al-Qurtubi, calls the sentence a threat that their punishment in the Hereafter will stretch on, each of its days a thousand years. From 'Ikrima al-Qurtubi keeps a sharp contrast: they asked for the punishment to hurry within short days, and Allah told them He would bring it in long ones. Ma'arif al-Qur'an offers both roads, a Day so severe that it seems a thousand years, or a Day that truly lasts that long, and says many commentators took the first.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে ফাররা বাক্যটিকে বলেন সতর্কবাণী: আখিরাতে তাদের শাস্তি দীর্ঘ হবে, তার একেকটা দিন হাজার বছর। ইকরিমা থেকে কুরতুবী এক তীক্ষ্ণ তুলনাও আনেন। তারা শাস্তি তাড়াতাড়ি চেয়েছিল ছোট ছোট দিনের মধ্যে, আর আল্লাহ জানিয়ে দিলেন, তিনি তা আনবেন লম্বা লম্বা দিনে। মাআরিফুল কুরআন দুটি পথই খোলা রাখে। হয় দিনটা এত কঠিন যে হাজার বছর মনে হবে, নয়তো সত্যিই তত লম্বা হবে। সঙ্গে জানায়, অনেক মুফাসসির প্রথমটিই নিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Slow to Them, Near to Him",
+          "bn": "তাদের কাছে দেরি, তাঁর কাছে কাছেই"
+        },
+        "p": [
+          {
+            "en": "Why answer impatience with the length of a day? At-Tabari lists three links and chooses the second. Allah is telling those in a hurry that He does not rush; He gives time until a term He has set, and what they find slow is near to Him. His proof is the next verse, where a town is given respite while it does wrong. So the sentence, he writes, denies haste of Allah and describes Him with deliberateness and waiting. He still takes the day itself as the Day of Resurrection.",
+            "bn": "অধৈর্যের জবাবে দিনের দৈর্ঘ্যের কথা কেন? তাবারী তিনটি যোগসূত্র দেখান, আর বেছে নেন দ্বিতীয়টি। তাড়াহুড়াকারীদের আল্লাহ জানাচ্ছেন, তিনি তাড়াহুড়া করেন না। তিনি নিজের ঠিক করা মেয়াদ পর্যন্ত সময় দেন। তাদের কাছে যা দেরি, তাঁর কাছে তা কাছেই। তাবারীর প্রমাণ পরের আয়াত, যেখানে জুলুম করতে থাকা জনপদও অবকাশ পায়। তাই তিনি লেখেন, এ বাক্য আল্লাহর ব্যাপারে তাড়াহুড়াকে নাকচ করে, তাঁর ধীরস্থিরতা ও অপেক্ষার কথা বলে। দিনটিকে অবশ্য তিনি কিয়ামতের দিনই ধরেন।"
+          },
+          {
+            "en": "Al-Baghawi records a reading close to it: in granting respite, a day and a thousand years are equal with Him, because He can seize them whenever He wills and delay lets nothing slip away. He says this is the sense of what Ibn 'Abbas (RA) said in the report of 'Ata'. As-Sa'di allows the same as a second possibility and begins it with a name: Allah is Halim, Forbearing. However long they find the wait, He gives long spans of time yet does not neglect, and when He seizes the wrongdoers He does not let them slip.",
+            "bn": "বাগাভী এর কাছাকাছি একটি ব্যাখ্যা আনেন। অবকাশ দেওয়ার বেলায় তাঁর কাছে একদিন আর হাজার বছর সমান। কারণ তিনি যখন ইচ্ছা তাদের ধরতে পারেন, দেরিতে কিছুই হাতছাড়া হয় না। বাগাভী বলেন, আতার বর্ণনায় ইবন আব্বাস (রাঃ)-এর কথার অর্থও এটাই। সা'দী দ্বিতীয় সম্ভাবনা হিসেবে একই কথা বলেন, আর শুরু করেন আল্লাহর একটি গুণ দিয়ে: তিনি হালীম, সহনশীল। অপেক্ষা তাদের কাছে যত লম্বাই লাগুক, তিনি দীর্ঘ সময় দেন, কিন্তু ছেড়ে দেন না। জালিমদের যখন ধরেন, তখন আর ফসকাতে দেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Counting Is It?",
+          "bn": "কার গণনার হিসাব"
+        },
+        "p": [
+          {
+            "en": "The last word is recited two ways. Ibn Kathir the reader, Hamza and al-Kisa'i read ya'uddun, what they count, matching they urge you at the start. The rest read ta'uddun, what you count, and al-Baghawi finds that wider, since it speaks to those in a hurry and to the believers as well. In 32:5, he notes, all agree on you. How these thousand years stand beside the fifty thousand of 70:4 is told in the reflections on those two verses, including Ibn 'Abbas's (RA) refusal to explain what he did not know.",
+            "bn": "শেষ শব্দটি দুভাবে পড়া হয়। কারী ইবন কাসীর, হামযা ও কিসাঈ পড়েন ইয়াউদ্দূন, তারা যা গণনা করে। এতে শুরুর 'তারা তাড়াতাড়ি চায়' কথার সঙ্গে মিল থাকে। বাকিরা পড়েন তাউদ্দূন, তোমরা যা গণনা করো। বাগাভীর মতে এটি বেশি ব্যাপক, কারণ এতে তাড়াহুড়াকারীদের সঙ্গে মুমিনরাও সম্বোধনে আসে। তিনি জানান, ৩২:৫ আয়াতে সবাই 'তোমরা' পড়েছেন। এই হাজার বছর আর ৭০:৪ আয়াতের পঞ্চাশ হাজার বছর পাশাপাশি কীভাবে বোঝা যায়, তা ওই দুই আয়াতের আলোচনায় আছে। ইবন আব্বাস (রাঃ) যে না জেনে কিছু বলতে চাননি, সে কথাও সেখানে আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Waiting Without Keeping Score",
+          "bn": "দিন না গুনে অপেক্ষা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes particular deniers who demanded their own punishment, and the promise about them is Allah's to keep. It licenses nothing against any living person or community, and it gives no one leave to name a date for the Hour or to call someone's misfortune the punishment arriving. As-Sa'di tells even the Prophet ﷺ that hastening it is not in his hands. It is not in ours.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি নির্দিষ্ট কিছু অস্বীকারকারীর কথা বলে, যারা নিজেদের শাস্তি নিজেরাই চেয়েছিল। তাদের ব্যাপারে ওয়াদা আল্লাহর, পূরণও তাঁর হাতে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কিয়ামতের তারিখ বলার অনুমতিও নেই। কারও বিপদ দেখে 'এই তো শাস্তি এল' বলার অনুমতিও নেই। সা'দী তো নবী ﷺ-কেও বলেন, শাস্তি এগিয়ে আনা তাঁর হাতে নয়। আমাদের হাতে তো নয়ই।"
+          },
+          {
+            "en": "If the you in what you count takes in believers, then our calendars are measured here too. We grow restless over a prayer not yet answered, a wrong not yet put right, a repentance we keep postponing because nothing has happened. The verse sets one sentence against all of it: the promise will not fail, and the waiting is long only by our count. What is ours is the day in hand, and what we do with it before it is over.",
+            "bn": "'তোমরা যা গণনা করো' কথায় মুমিনরাও থাকলে আমাদের ক্যালেন্ডারও এখানে মাপা হচ্ছে। কোনো দোয়ার সাড়া আসেনি, কোনো অন্যায়ের বিচার হয়নি, আমরা অস্থির হয়ে উঠি। আবার কিছু হচ্ছে না দেখে তওবাটা পিছিয়ে দিই। সবকিছুর সামনে আয়াত একটা কথাই রাখে: ওয়াদার নড়চড় হবে না, আর অপেক্ষাটা লম্বা শুধু আমাদের হিসাবে। আমাদের হাতে আছে আজকের দিনটা, আর দিন ফুরোনোর আগে তা দিয়ে আমরা কী করি, সেটুকু।"
+          }
+        ]
+      }
+    ]
+  },
   "22:48": {
     "sections": [
       {
