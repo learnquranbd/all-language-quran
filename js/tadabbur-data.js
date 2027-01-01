@@ -75901,6 +75901,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Follow what you already admit about Allah to its end: if He alone made everything and rules it, give Him alone your worship, and stop leaning on what cannot help even itself.",
     "lessonBn": "আল্লাহ সম্পর্কে যা মুখে মানেন, তা শেষ পর্যন্ত মেনে চলুন: সব যদি একা তিনিই বানান ও চালান, তবে ইবাদতও একা তাঁকেই দিন, আর যা নিজেরই উপকার করতে পারে না তার উপর ভর দেওয়া ছাড়ুন।"
+  },
+  "7:18": {
+    "reflectionEn": "He had just announced his plan: every side, every road, most of them ungrateful. The answer takes twelve words. Leave it, blamed and driven away; whoever of them follows you, I will fill Hell with you all. He had called himself the better one, and he goes out small. Then the warning turns towards my own kind, and it rests on a single act: following. It names no people, no family, no face. A person joins that company by steps, and while he still breathes he can step away from it. So the verse hands me no list of others to condemn. It asks whose suggestion I have been obeying lately, and whether I am ready to stop today.",
+    "reflectionBn": "একটু আগেই সে নিজের পরিকল্পনা শুনিয়েছে: সব দিক থেকে আসবে, সব পথে বসবে, আর অধিকাংশকেই অকৃতজ্ঞ পাওয়া যাবে। জবাব এল মাত্র বারো শব্দে। বেরিয়ে যা এখান থেকে, নিন্দিত আর বিতাড়িত হয়ে। তাদের মধ্যে যে তোর পিছু নেবে, তোদের সবাইকে দিয়ে আমি জাহান্নাম ভরব। নিজেকে সে বলেছিল উত্তম, বেরিয়ে গেল ছোট হয়ে। এরপর সতর্কবাণী ঘুরে আসে আমাদের দিকে, আর দাঁড়ায় একটিমাত্র কাজের উপর: পিছু নেওয়া। কোনো জাতি, কোনো পরিবার, কোনো মুখের নাম এখানে নেই। মানুষ ওই দলে ভেড়ে এক পা এক পা করে, আর যতক্ষণ শ্বাস আছে, সরেও আসতে পারে। তাই অন্যকে দোষী বানানোর কোনো তালিকা এ আয়াত আমার হাতে দেয় না। শুধু জানতে চায়, ইদানীং আমি কার কথা শুনে চলছি, আর আজই থামতে রাজি আছি কি না।",
+    "pointsEn": [
+      "Which suggestion have I been going along with lately, without ever asking where it was leading me?",
+      "When I am told that I did wrong, do I argue back or do I admit it?",
+      "Is there something I already know I should leave, and what would leaving it today look like?",
+      "Do I read a warning like this one and think first of other people, or of myself?",
+      "What would it take, this week, to prove the enemy's low guess about me wrong?"
+    ],
+    "pointsBn": [
+      "ইদানীং কোন প্ররোচনার সঙ্গে আমি তাল মিলিয়ে চলছি, অথচ একবারও ভাবিনি তা আমাকে কোথায় নিয়ে যাচ্ছে?",
+      "কেউ আমার ভুল ধরিয়ে দিলে আমি কি পাল্টা তর্ক করি, নাকি মেনে নিই?",
+      "এমন কিছু কি আছে যা ছাড়া দরকার বলে আমি জানি? আজই ছাড়তে হলে আমাকে কী করতে হবে?",
+      "এমন সতর্কবাণী পড়ে আমার মনে আগে কার কথা আসে, অন্যদের, নাকি নিজের?",
+      "আমাকে নিয়ে শত্রুর যে হীন ধারণা, এ সপ্তাহে তা ভুল প্রমাণ করতে আমার কী করা লাগবে?"
+    ],
+    "lessonEn": "The warning falls on those who follow, not on any name or people; so watch whose call you answer, and turn back to Allah while turning back is still open.",
+    "lessonBn": "সতর্কবাণী তাদের জন্য যারা পিছু নেয়, কোনো নাম বা জাতির জন্য নয়। তাই কার ডাকে সাড়া দিচ্ছেন খেয়াল রাখুন, আর ফেরার পথ খোলা থাকতেই আল্লাহর দিকে ফিরে আসুন।"
   }
 };
 

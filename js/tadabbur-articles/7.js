@@ -1675,6 +1675,174 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "Sent Out With an Answer",
+          "bn": "জবাব শুনিয়েই বিদায়"
+        },
+        "p": [
+          {
+            "en": "By this point Iblis has refused a command, been told to go down, asked for time, received it, and announced an ambush from four sides. The reflections on 7:12, 7:13, 7:15, 7:16 and 7:17 follow those steps. 7:18 is the last thing said to him alone in this telling, because the next verse turns from him and opens: And O Adam. It has twelve Arabic words, an order to leave with two words of blame, then an oath about Hell.",
+            "bn": "এ পর্যন্ত আসতে আসতে ইবলীস একটি আদেশ অমান্য করেছে, নেমে যাওয়ার হুকুম শুনেছে, সময় চেয়েছে, পেয়েছে, তারপর চারটি দিক থেকে ওঁৎ পাতার ঘোষণাও দিয়েছে। এই ধাপগুলোর কথা আছে ৭:১২ ও ৭:১৩, ৭:১৫, ৭:১৬ আর ৭:১৭ আয়াতের লেখায়। এ বর্ণনায় শুধু তাকে উদ্দেশ করে বলা শেষ কথা ৭:১৮, কারণ পরের আয়াত তার দিক থেকে মুখ ফিরিয়ে শুরু হয়: আর হে আদম। আরবিতে শব্দ বারোটি। প্রথমে নিন্দার দুটি শব্দসহ বেরিয়ে যাওয়ার হুকুম, তারপর জাহান্নাম নিয়ে এক কসম।"
+          },
+          {
+            "en": "At-Tabari introduces the verse as Allah's report of what He brought down on His enemy: His retribution, His curse, and being driven out of His Garden. He gives the reason in two parts. Iblis disobeyed and went against the command, and he came back with an answer he had no right to give. So the refusal was a wrong, and the arguing was a further wrong. As-Sa'di ties the order to the same speech: Allah said this to Iblis when he had said what he said.",
+            "bn": "তাবারী আয়াতটির পরিচয় দেন এভাবে: আল্লাহ তাঁর শত্রুর উপর কী নামিয়ে আনলেন, এটি তাঁরই দেওয়া সেই খবর। নামল তাঁর শাস্তি, তাঁর লানত, আর তাঁর জান্নাত থেকে বিতাড়ন। কারণ হিসেবে তাবারী দুটি কথা বলেন। ইবলীস নাফরমানি করে আদেশের উল্টো চলেছে, আবার এমন জবাবও দিয়েছে যা দেওয়ার কোনো হক তার ছিল না। অর্থাৎ না মানাটা অন্যায়, আর তার উপর তর্ক করাটা আরও অন্যায়। সা'দীও হুকুমটাকে ওই কথাবার্তার সঙ্গেই জোড়েন: ইবলীস যা বলার বলে ফেলার পর আল্লাহ তাকে এ কথা বললেন।"
+          },
+          {
+            "en": "He had already been told to get out in 7:13. Why again? Ibn Kathir's word is akkada: Allah confirmed upon him the curse, the driving away and the banishment. Ma'arif al-Qur'an, in its note on 7:12 to 7:18, draws on Bayan al-Qur'an and says the first saying is perhaps a proposal and the second its implementation. It says perhaps, and this page leaves it there. A related question, about the later order to descend, is taken up in the reflection on 20:123.",
+            "bn": "৭:১৩ আয়াতেই তো তাকে বেরিয়ে যেতে বলা হয়েছিল। তাহলে আবার কেন? ইবন কাসীরের শব্দটি হলো আক্কাদা: লানত, বিতাড়ন আর নির্বাসন আল্লাহ তার উপর পাকা করে দিলেন। ৭:১২ থেকে ৭:১৮ আয়াতের আলোচনায় মাআরিফুল কুরআন বয়ানুল কুরআনের সূত্রে বলে, প্রথম কথাটা সম্ভবত প্রস্তাব, আর দ্বিতীয়টা তার বাস্তবায়ন। মাআরিফ 'সম্ভবত' বলেই থেমেছে, আমরাও সেখানেই থামছি। পরে নেমে যাওয়ার যে হুকুম আসে, তা নিয়ে কাছাকাছি একটি প্রশ্নের আলোচনা আছে ২০:১২৩ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Out of Which Place?",
+          "bn": "কোন জায়গা থেকে বের হওয়া?"
+        },
+        "p": [
+          {
+            "en": "Minha means from it, and the verse does not name the it. At-Tabari, al-Qurtubi and al-Muyassar all say the Garden. Ibn Kathir speaks of banishment from the place of al-mala' al-a'la, the highest assembly. Ma'arif al-Qur'an says he was commanded to leave the heavens. None of them argues here against another, so the three descriptions are kept as they stand.",
+            "bn": "মিনহা মানে এখান থেকে, কিন্তু সেই জায়গার নাম আয়াতে নেই। তাবারী, কুরতুবী আর মুয়াসসার তিনজনই বলেন, জান্নাত। ইবন কাসীর বলেন আল-মালাউল আলার স্থান থেকে নির্বাসনের কথা, মানে সর্বোচ্চ পরিষদের জায়গা। মাআরিফুল কুরআন বলে, তাকে আসমান ছাড়তে হুকুম দেওয়া হয়েছিল। এখানে কেউ কারও কথা খণ্ডন করেননি, তাই তিনটি বর্ণনাই যেমন আছে তেমন রাখা হলো।"
+          },
+          {
+            "en": "The words of blame reach past the place. Al-Baghawi relays from al-Kalbi: removed from the Garden and from every good. As-Sa'di says he was put far from Allah, from His mercy and from every good. He also describes the manner of it: a going out of smallness and contempt, not a going out of honour. He who had said in 7:12, I am better than him, leaves with nothing of that claim.",
+            "bn": "নিন্দার শব্দ দুটির ব্যাখ্যা জায়গা ছাড়িয়ে আরও দূরে যায়। বাগাভী কালবী থেকে আনেন: জান্নাত থেকে আর সব কল্যাণ থেকে সরিয়ে দেওয়া। সা'দী বলেন, তাকে দূর করা হলো আল্লাহ থেকে, তাঁর রহমত থেকে, সব কল্যাণ থেকে। বেরোনোর ধরনটাও তিনি বলে দেন: এ হলো ছোট আর তুচ্ছ হয়ে বেরোনো, সম্মানের সঙ্গে বেরোনো নয়। ৭:১২ আয়াতে যে বলেছিল, আমি তার চেয়ে উত্তম, যাওয়ার সময় সেই দাবির কিছুই তার সঙ্গে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heavier Than Ordinary Blame",
+          "bn": "সাধারণ নিন্দার চেয়ে ভারী?"
+        },
+        "p": [
+          {
+            "en": "Madh'uman is the first word of blame, and in the whole Qur'an its root, dhal-hamza-mim, is used only here. At-Tabari glosses it as ma'iban, found at fault, from dha'm, which means a fault. The Arabs also drop the hamza, he says, and use dhaym in the same sense. Both words go further in faulting than dhamm, the common word for blame. Ibn Kathir carries this from him, and al-Baghawi calls the two the severest faulting.",
+            "bn": "নিন্দার প্রথম শব্দ মাযঊমান। এর ধাতু যাল-হামযা-মীম গোটা কুরআনে এসেছে শুধু এখানেই। তাবারী এর অর্থ করেন মা'ঈব, মানে যার দোষ ধরা হয়েছে। মূলে আছে যা'ম, অর্থ দোষ। তিনি বলেন, আরবরা হামযা ফেলে দিয়ে একই অর্থে যাইমও বলে। নিন্দার চেনা শব্দ যাম্ম, আর দোষ বোঝাতে এ দুটি শব্দ তার চেয়েও জোরালো। ইবন কাসীর কথাটি তাঁর কাছ থেকেই আনেন। বাগাভী এ দুটিকে বলেন সবচেয়ে কঠিন দোষারোপ।"
+          },
+          {
+            "en": "Ibn Zayd hears no such difference. We know madh'um and madhmum only as one, he says in at-Tabari's report. He compares the way poets clip a name, calling 'Amir ya 'Am and Harith ya Har, and adds that the Qur'an came down in the speech of the Arabs. Al-Qurtubi quotes him and gives the verbs one meaning, and as-Sa'di simply writes madhmum, blamed. So the commentators differ on the weight of the word. That it is blame, all of them agree.",
+            "bn": "ইবন যায়দ এমন কোনো তফাত দেখেন না। তাবারীর বর্ণনায় তিনি বলেন, মাযঊম আর মাযমূমকে আমরা একই শব্দ বলে জানি। তিনি মিলিয়ে দেখান, কবিরা নাম ছোট করে আমিরকে ডাকেন ইয়া আম, হারিসকে ইয়া হার। আর কুরআন তো আরবদের ভাষাতেই নাজিল হয়েছে। কুরতুবী তাঁর কথা উদ্ধৃত করে ক্রিয়াগুলোর একই অর্থ দেন। সা'দী সোজা লিখে দেন মাযমূম, নিন্দিত। শব্দটির ওজন নিয়ে তাই মতভেদ আছে। তবে এটি যে নিন্দা, তাতে সবাই একমত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hated, Banished, Made Small",
+          "bn": "ঘৃণিত, নির্বাসিত, ছোট করা"
+        },
+        "p": [
+          {
+            "en": "The early glosses on the two words are short. From Ibn 'Abbas (RA) at-Tabari has several: hated; small and banished; banished. From Mujahid and as-Suddi he has madh'um as banished and madhur as driven off. Ar-Rabi' also says banished for the first, but belittled for the second. Qatada puts it as cursed and banished. Ibn Kathir's wording differs slightly in places: from as-Suddi he gives hated and driven off, and from Qatada, cursed and hated.",
+            "bn": "শব্দ দুটি নিয়ে প্রথম যুগের ব্যাখ্যাগুলো ছোট ছোট। ইবন আব্বাস (রাঃ) থেকে তাবারী কয়েকটি আনেন: ঘৃণিত; ছোট ও নির্বাসিত; নির্বাসিত। মুজাহিদ ও সুদ্দী থেকে আনেন, মাযঊম মানে নির্বাসিত আর মাদহূর মানে বিতাড়িত। রাবী'ও প্রথমটির অর্থ বলেন নির্বাসিত, তবে দ্বিতীয়টির অর্থ বলেন ছোট করা। কাতাদা বলেন, অভিশপ্ত ও নির্বাসিত। ইবন কাসীরের ভাষা কোথাও কোথাও একটু আলাদা: সুদ্দী থেকে তিনি আনেন ঘৃণিত ও বিতাড়িত, আর কাতাদা থেকে অভিশপ্ত ও ঘৃণিত।"
+          },
+          {
+            "en": "Madhuran, the second word, is the clearer one. At-Tabari glosses it as muqsa, removed far away, and points to the saying idhar 'anka sh-shaytan, drive Shaytan away from you. Al-Qurtubi says its origin is pushing. After quoting Mujahid's banished for the first word, he remarks that the two meanings, blamed and banished, lie close together. Side by side the words give one picture: someone found at fault and not kept near.",
+            "bn": "দ্বিতীয় শব্দ মাদহূরান বেশি স্পষ্ট। তাবারী এর অর্থ করেন মুকসা, মানে বহু দূরে সরিয়ে দেওয়া। সঙ্গে মনে করিয়ে দেন আরবদের কথা, ইদহার আনকাশ শাইতান: শয়তানকে তোমার কাছ থেকে তাড়াও। কুরতুবী বলেন, শব্দটির মূলে আছে ঠেলে দেওয়া। প্রথম শব্দের জন্য মুজাহিদের 'নির্বাসিত' অর্থটি এনে তিনি মন্তব্য করেন, নিন্দিত আর নির্বাসিত, দুই অর্থ কাছাকাছি। পাশাপাশি রাখলে শব্দ দুটি মিলে একটিই ছবি হয়: যার দোষ ধরা পড়েছে আর যাকে কাছে রাখা হয়নি।"
+          },
+          {
+            "en": "The same root comes three more times. In 37:8 and 37:9 the devils who try to listen to the highest assembly are pelted from every side, duhuran, driven off. In 17:18 and 17:39 the word is madhuran again, but the person is human: one who wanted only the hasty world, and one who set up another god beside Allah. The reflection on 17:39 studies it closely. What is said here to Iblis can, at the end, describe someone who went his way.",
+            "bn": "একই ধাতু কুরআনে আরও তিনবার এসেছে। ৩৭:৮ ও ৩৭:৯ আয়াতে যে শয়তানরা সর্বোচ্চ পরিষদের কথা শুনতে চায়, তাদের দিকে চারপাশ থেকে নিক্ষেপ করা হয়, দুহূরান, তাড়িয়ে দিতে। ১৭:১৮ আর ১৭:৩৯ আয়াতে আবার সেই মাদহূরান, কিন্তু এবার কথা মানুষকে নিয়ে। একজন শুধু নগদ দুনিয়া চেয়েছিল, আরেকজন আল্লাহর সঙ্গে অন্য ইলাহ দাঁড় করিয়েছিল। শব্দটির খুঁটিনাটি আছে ১৭:৩৯ আয়াতের লেখায়। এখানে ইবলীসকে যা বলা হলো, শেষ পরিণামে তা এমন মানুষের বেলায়ও খাটতে পারে, যে তার পথে চলেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Lams and an Oath",
+          "bn": "দুটি লাম, একটি কসম"
+        },
+        "p": [
+          {
+            "en": "The second half runs la-man tabi'aka minhum la-amla'anna jahannama. At-Tabari and as-Sa'di both call it an oath from Allah. The small letter lam comes twice, and al-Qurtubi gives two accounts of it. Either the first lam is the lam of an oath and la-amla'anna is its answer, or the first is for emphasis and the second belongs to the oath. The argument for the second account is that in ordinary speech the first lam could be dropped, and the second could not.",
+            "bn": "আয়াতের দ্বিতীয় অংশ: লামান তাবি'আকা মিনহুম লাআমলাআন্না জাহান্নামা। তাবারী ও সা'দী দুজনেই বলেন, এটি আল্লাহর কসম। ছোট্ট লাম অক্ষরটি এসেছে দুবার, আর কুরতুবী এর দুটি ব্যাখ্যা দেন। হয় প্রথম লাম কসমের, আর লাআমলাআন্না তার জবাব। নয়তো প্রথমটি জোর দেওয়ার জন্য, কসমের লাম দ্বিতীয়টি। দ্বিতীয় ব্যাখ্যার পক্ষে যুক্তি হলো, সাধারণ কথাবার্তায় প্রথম লাম বাদ দেওয়া চলে, দ্বিতীয়টি চলে না।"
+          },
+          {
+            "en": "Al-Qurtubi also hears a condition and its recompense in the sentence: whoever follows you, I punish him. So the oath is fastened to a deed. Iblis had spoken in verbs of the same build, la-aq'udanna in 7:16 and la-atiyannahum in 7:17, I will surely sit, I will surely come. His vow is met with an oath. How that oath is worded in Surah Sad is followed in the reflection on 38:85, and its wider form, from jinn and people, in those on 11:119 and 32:13.",
+            "bn": "বাক্যটিতে কুরতুবী শর্ত আর তার প্রতিফলের অর্থও পান: যে তোর পিছু নেবে, আমি তাকে শাস্তি দেব। অর্থাৎ কসমটি বাঁধা একটি কাজের সঙ্গে। ইবলীসও কথা বলেছিল একই ছাঁচের ক্রিয়ায়, ৭:১৬ আয়াতে লাআকউদান্না আর ৭:১৭ আয়াতে লাআতিয়ান্নাহুম: আমি অবশ্যই বসব, আমি অবশ্যই আসব। তার শপথের জবাব এল কসমে। সূরা সাদে এ কসমের ভাষা কেমন, তা আছে ৩৮:৮৫ আয়াতের লেখায়। আর জিন ও মানুষ, দুই জাতির কথা বলা বড় রূপটি আছে ১১:১১৯ ও ৩২:১৩ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Them Becomes You All",
+          "bn": "'তাদের' থেকে 'তোদের সবাই'"
+        },
+        "p": [
+          {
+            "en": "Watch the pronouns. Whoever follows you of them, minhum; I will fill Hell with you all, minkum. The follower starts the sentence among them and ends it inside you. In 38:85 the two parties stand side by side: with you, and with those of them who follow you. Here one pronoun holds both. 17:63, which Ibn Kathir sets beside this verse, does the same: whoever of them follows you, Hell is the recompense of you all.",
+            "bn": "সর্বনামগুলো খেয়াল করুন। তাদের মধ্যে যে তোর পিছু নেবে, মিনহুম। তোদের সবাইকে দিয়ে আমি জাহান্নাম ভরব, মিনকুম। যে পিছু নিল, বাক্যের শুরুতে সে ছিল 'তাদের' একজন, বাক্যের শেষে সে 'তোদের' ভেতরে। ৩৮:৮৫ আয়াতে দুই পক্ষ পাশাপাশি থাকে: তোকে দিয়ে, আর তাদের মধ্যে যারা তোর পিছু নেয় তাদের দিয়ে। এখানে এক সর্বনামেই দুই পক্ষ। ইবন কাসীর এ আয়াতের পাশে রাখেন ১৭:৬৩, সেখানেও একই ব্যাপার: তাদের মধ্যে যে তোর পিছু নেবে, জাহান্নামই তোদের সবার প্রতিফল।"
+          },
+          {
+            "en": "Who is inside that you? Al-Baghawi: Iblis, his offspring, and the disbelievers among Adam's offspring. At-Tabari names these three as well. As-Sa'di says Iblis and his followers from jinn and humankind; al-Muyassar, Iblis and whoever follows him of the children of Adam. Al-Qurtubi explains how Adam's children can be addressed in words spoken to Iblis: they had already been mentioned, in the words We created you, which open 7:11.",
+            "bn": "এই 'তোদের' ভেতরে কারা? বাগাভী বলেন, ইবলীস, তার বংশধর, আর আদমসন্তানদের মধ্যে যারা কাফির। তাবারীও এই তিনটি পক্ষের কথাই বলেন। সা'দী বলেন, ইবলীস আর জিন ও মানুষের মধ্যে তার অনুসারীরা। মুয়াসসার বলে, ইবলীস আর আদমসন্তানদের মধ্যে যে তার পিছু নেয়। কথা হচ্ছে ইবলীসের সঙ্গে, তাহলে আদমসন্তানদের সম্বোধন করা হলো কীভাবে? কুরতুবীর জবাব, তাদের কথা আগেই এসে গেছে, ৭:১১ আয়াতের শুরুতে: আমি তোমাদের সৃষ্টি করেছি।"
+          },
+          {
+            "en": "So all together, ajma'in, gathers a group and leaves mankind as a whole outside it. Whoever follows you is the gate into that group. Ibn Kathir does not stop at 17:63 either. He quotes on to 17:65, where Allah says to the same Iblis: My servants, you have no authority over them. In his citation, then, the threat to those who follow and the shelter for those who serve are read in one breath.",
+            "bn": "কাজেই আজমা'ঈন, সবাই, বলতে একটি দলের সবাই, গোটা মানবজাতি নয়। সেই দলে ঢোকার দরজা হলো 'যে তোর পিছু নেবে'। ইবন কাসীরও ১৭:৬৩ আয়াতে থেমে যান না। তিনি ১৭:৬৫ পর্যন্ত উদ্ধৃত করেন, যেখানে ওই ইবলীসকেই আল্লাহ বলেন: আমার বান্দাদের উপর তোর কোনো ক্ষমতা নেই। তাঁর উদ্ধৃতিতে তাই পিছু নেওয়া লোকদের জন্য হুমকি আর বান্দাদের জন্য আশ্রয়, দুটোই এক নিঃশ্বাসে পড়া হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At-Tabari Stops to Pray",
+          "bn": "ব্যাখ্যার মাঝে তাবারীর দু'আ"
+        },
+        "p": [
+          {
+            "en": "Having explained the oath, at-Tabari breaks into a prayer: \"May Allah have mercy on a person who proved false what Allah's enemy guessed about him, and disappointed his hope and his wish in him\" (our translation). Such a person, he continues, gives the enemy no hold on what he covets, takes him for a deceiver and does not take his advice. That last phrase matters again in 7:21, where Iblis swears that he is a sincere adviser.",
+            "bn": "কসমের ব্যাখ্যা শেষ করেই তাবারী দু'আ করে ওঠেন: \"আল্লাহ সেই মানুষের উপর রহম করুন, যে নিজের ব্যাপারে আল্লাহর শত্রুর ধারণাকে মিথ্যা প্রমাণ করেছে, আর তাকে নিয়ে শত্রুর আশা ও সাধ ব্যর্থ করে দিয়েছে\" (আমাদের অনুবাদ)। তিনি আরও বলেন, এমন মানুষ শত্রুকে তার লোভের জিনিসে হাত দিতে দেয় না, তাকে ধোঁকাবাজ বলেই জানে, তার কাছে উপদেশ চায় না। শেষ কথাটা আবার কাজে লাগে ৭:২১ আয়াতে, যেখানে ইবলীস কসম খেয়ে বলে, সে একজন হিতাকাঙ্ক্ষী উপদেশদাতা।"
+          },
+          {
+            "en": "The guess comes from 7:17, that most people would not be found grateful; the reflection there brings 34:20, where Iblis found his assumption about them true. At-Tabari folds it into his paraphrase of whoever follows you, describing a person who followed Allah's enemy, obeyed him and proved his guess true. The enemy only supposed something about a person, and by following, the person made it so. The prayer asks for the opposite.",
+            "bn": "ধারণাটা ৭:১৭ আয়াতের: অধিকাংশ মানুষকে কৃতজ্ঞ পাওয়া যাবে না। সেখানকার লেখায় ৩৪:২০ আয়াতও আছে, যেখানে ইবলীস তাদের ব্যাপারে নিজের ধারণা সত্য পেল। 'যে তোর পিছু নেবে' কথাটির ব্যাখ্যায় তাবারী এই ধারণাকে জুড়ে দেন: যে আল্লাহর শত্রুর পিছু নিল, তার কথা মানল, আর নিজের ব্যাপারে তার ধারণাকে সত্য করে দিল। শত্রু মানুষটির ব্যাপারে শুধু অনুমান করেছিল, পিছু নিয়ে মানুষটি নিজেই তা সত্য বানিয়ে দিল। তাবারীর দু'আ এর উল্টোটাই চায়।"
+          },
+          {
+            "en": "He then says why these verses were given. Allah was alerting His servants to how old this enmity is, to the envy their father met, and to His own long-standing favours to them and to him, so that they would reflect on His signs, be held back from obeying the enemy, and turn to obeying Him. On this reading even a sentence about filling Hell is spoken for the good of the living.",
+            "bn": "এরপর তিনি বলেন, এ আয়াতগুলো কেন দেওয়া হলো। আল্লাহ তাঁর বান্দাদের সজাগ করছেন: এ শত্রুতা কত পুরনো, তাদের পিতা কেমন হিংসার মুখে পড়েছিলেন, আর তাদের উপর ও তাঁর উপর আল্লাহর অনুগ্রহ কত আগের। উদ্দেশ্য, তারা যেন তাঁর আয়াত নিয়ে ভাবে, শত্রুর আনুগত্য থেকে সরে আসে, আর তাঁর আনুগত্যে ফেরে। এ ব্যাখ্যায় জাহান্নাম ভরার কথাটাও জীবিতদের ভালোর জন্যই বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Verses to an Open Door",
+          "bn": "পাঁচ আয়াত পরেই খোলা দরজা"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the sentence on Iblis and the end of those who follow him, and it licenses nothing against any living person or community. It names no one among humankind. No reader may point at a neighbour, a rival or a people and call them the devil's followers, because who finally followed him is known to Allah alone. Anyone alive who has gone along with him in something can still turn round and leave him.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি ইবলীসের উপর রায় আর তার পিছু নেওয়া লোকদের পরিণামের বর্ণনা দেয়। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না। মানুষের মধ্যে কারও নামও নেয় না। প্রতিবেশী, প্রতিপক্ষ বা কোনো জাতির দিকে আঙুল তুলে তাদের শয়তানের অনুসারী বলার হক কোনো পাঠকের নেই, কারণ শেষ পর্যন্ত কে তার পিছু নিল, তা জানেন শুধু আল্লাহ। যে বেঁচে আছে, কোনো ব্যাপারে তার সঙ্গে চলে থাকলেও এখনো ঘুরে দাঁড়িয়ে তাকে ছেড়ে আসতে পারে।"
+          },
+          {
+            "en": "The surah shows the way out five verses later. In 7:23 Adam and Hawwa' (AS) say: Our Lord, we have wronged ourselves. Iblis, when questioned, had offered a comparison, and afterwards asked only for time. They offered an admission and asked for forgiveness and mercy. The reflection on 7:23 lays the two replies next to each other. So the oath about those who follow is not the last word a human being hears in this surah.",
+            "bn": "বেরোনোর পথ সূরাটি দেখিয়ে দেয় পাঁচ আয়াত পরেই। ৭:২৩ আয়াতে আদম ও হাওয়া (আঃ) বলেন: হে আমাদের রব, আমরা নিজেদের উপর জুলুম করেছি। ইবলীসকে যখন জিজ্ঞেস করা হয়েছিল, সে দিয়েছিল তুলনা, আর পরে চেয়েছিল শুধু সময়। তাঁরা দিলেন স্বীকারোক্তি, চাইলেন ক্ষমা আর রহমত। দুই জবাব পাশাপাশি রাখা আছে ৭:২৩ আয়াতের লেখায়। তাই পিছু নেওয়া লোকদের নিয়ে এই কসমই এ সূরায় মানুষের শোনা শেষ কথা নয়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. One general narration, not tied to it, stands close to its subject. Muslim records in his Sahih (81), from Abu Hurayrah (RA), that Satan withdraws weeping when a son of Adam prostrates at a verse of prostration, and owns that his own refusal has earned him the Fire. The reflection on 7:11 gives the full wording. Each such sajdah is a small step away from the one this verse sends out.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস যুক্ত করেনি। তবে একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে বাঁধা নয়, এর বিষয়ের কাছাকাছি। মুসলিম তাঁর সহীহ গ্রন্থে (৮১) আবু হুরায়রা (রাঃ) থেকে আনেন, আদমসন্তান সিজদার আয়াতে সিজদা করলে শয়তান কাঁদতে কাঁদতে সরে যায়, আর মেনে নেয় যে নিজের অস্বীকারের কারণেই আগুন তার পাওনা হয়েছে। পুরো ভাষ্য আছে ৭:১১ আয়াতের লেখায়। এমন প্রতিটি সিজদা সেই বিতাড়িতের কাছ থেকে এক পা দূরে সরে আসা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Advice Have I Taken?",
+          "bn": "কার উপদেশে চলছি আমি?"
+        },
+        "p": [
+          {
+            "en": "Following rarely feels like following. It feels like a good reason, a small exception, a reply too clever to keep back. At-Tabari's prayer gives two checks that fit into an ordinary evening. Whom did I treat as an adviser today, and where did the advice lead? And which low guess about me did I prove true, that I would not give thanks, would not forgive, would not get up to pray? Each of those can be made false tomorrow morning.",
+            "bn": "পিছু নিচ্ছি, এটা মানুষ কমই টের পায়। মনে হয় ভালো একটা যুক্তি পেয়েছি, ছোট একটা ব্যতিক্রম করছি, কিংবা এমন চোখা জবাব মাথায় এসেছে যা চেপে রাখা যায় না। তাবারীর দু'আ থেকে দুটি প্রশ্ন নেওয়া যায়, যা যেকোনো সাধারণ সন্ধ্যায় নিজেকে করা চলে। আজ কাকে উপদেশদাতা মেনেছি, আর সে উপদেশ কোথায় নিয়ে গেল? আর আমাকে নিয়ে কোন হীন ধারণাটা আমি সত্য করে দিলাম: শোকর করব না, মাফ করব না, নামাজে উঠব না? এর প্রতিটিই কাল সকালে মিথ্যা করে দেওয়া যায়।"
+          },
+          {
+            "en": "The two words of blame leave something too. Iblis was told that he had done wrong, and he argued. When someone shows me my fault this week, the first sentence out of my mouth can be an admission. These words of asking are only drawn from the verse and are not a transmitted supplication: O Allah, do not count me among those who follow Your enemy; let me disappoint his hope in me, and keep me near to Your mercy.",
+            "bn": "নিন্দার শব্দ দুটিও কিছু শিখিয়ে যায়। ইবলীসকে তার অন্যায় ধরিয়ে দেওয়া হয়েছিল, সে তর্ক করেছিল। এ সপ্তাহে কেউ আমার ভুল দেখিয়ে দিলে আমার মুখের প্রথম কথাটা স্বীকারোক্তি হতে পারে। নিচের কথাগুলো আয়াতের ভাব থেকে নেওয়া, কোনো বর্ণিত দু'আ নয়: হে আল্লাহ, আমাকে আপনার শত্রুর অনুসারীদের মধ্যে গণ্য করবেন না। আমাকে নিয়ে তার আশা আমি যেন ব্যর্থ করে দিতে পারি, আর আমাকে আপনার রহমতের কাছে রাখুন।"
+          }
+        ]
+      }
+    ]
+  },
   "7:20": {
     "sections": [
       {
