@@ -9439,6 +9439,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:92": {
+    "sections": [
+      {
+        "h": {
+          "en": "An Order Joined to a Question",
+          "bn": "প্রশ্নের সঙ্গে জোড়া হুকুম"
+        },
+        "p": [
+          {
+            "en": "5:91 ends on a question about wine and gambling: will you not desist? The reflection on 5:90 and 5:91 tells how it was answered. This verse comes next with no new call to those who believe, only an and: wa-ati'u llaha wa-ati'u r-rasula wa-hdharu, and obey Allah, and obey the Messenger, and beware. Al-Qurtubi admires the join. It is well placed, he says, because the words before it already carried the meaning of desist. The question had been an order, so a second order could follow it with a plain and.",
+            "bn": "মদ ও জুয়া নিয়ে ৫:৯১ শেষ হয় এক প্রশ্নে: তোমরা কি তবে থামবে না? সে প্রশ্নের জবাব কীভাবে এসেছিল, তা আছে ৫:৯০ ও ৫:৯১ আয়াতের আলোচনায়। এ আয়াত আসে ঠিক তার পরে। মুমিনদের নতুন করে ডাকা হয় না, শুধু একটি 'আর' দিয়ে কথা এগোয়: ওয়া আতীউল্লাহা ওয়া আতীউর রাসূলা ওয়াহযারূ, আর আল্লাহর আনুগত্য করো, রাসূলের আনুগত্য করো, আর সাবধান থাকো। এই জোড়াটুকু কুরতুবীর চোখে সুন্দর। কারণ আগের কথাতেই 'থামো' অর্থটা ছিল। প্রশ্নটা আসলে হুকুমই ছিল, তাই তার পিঠে আরেকটা হুকুম সহজেই বসে গেছে।"
+          },
+          {
+            "en": "He then lists what the verse does. It confirms the prohibition, makes the threat heavier, and concerns carrying out the command and holding back from what was forbidden. In Arabic it is thirteen words, and wine is not named among them. Someone who opened the surah at this line would hear four things: obey, beware, what follows if you turn away, and how far the Messenger's task goes. The commentators read it beside the ban that came before it, and several of them do not stop there.",
+            "bn": "এ আয়াত কী কাজ করে, কুরতুবী তাও গুনে দেখান। নিষেধকে তা পাকা করে, হুঁশিয়ারিকে আরও কঠিন করে, আর এর বিষয় হলো হুকুম পালন করা ও নিষিদ্ধ জিনিস থেকে হাত গুটিয়ে রাখা। আরবিতে আয়াতটি তেরো শব্দের, তার কোথাও মদের নাম নেই। কেউ যদি সূরাটি ঠিক এখান থেকে খোলে, সে শুনবে চারটি কথা: আনুগত্য করো, সাবধান থাকো, মুখ ফেরালে কী হবে, আর রাসূলের দায়িত্ব কতদূর। তাফসীরকারেরা একে আগের নিষেধের পাশে রেখেই পড়েন। তবে তাঁদের কয়েকজন সেখানে থেমে থাকেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Obedience in Two Commands",
+          "bn": "দুই হুকুমে এক আনুগত্য"
+        },
+        "p": [
+          {
+            "en": "The verb obey could have been said once, as it is in 3:32: obey Allah and the Messenger. Here it is spoken for Allah and then spoken again for the Messenger ﷺ. Al-Qurtubi gives the reason in a word, ta'kid, emphasis. As-Sa'di looks at what the two commands come to. Obedience to Allah and obedience to His Messenger are one, he says: whoever obeys Allah has obeyed the Messenger, and whoever obeys the Messenger has obeyed Allah. The second half of that is close to the Qur'an's own sentence in 4:80.",
+            "bn": "আনুগত্য করো, কথাটা একবার বললেও চলত, যেমন ৩:৩২ আয়াতে আছে: আল্লাহ ও রাসূলের আনুগত্য করো। এখানে আল্লাহর জন্য একবার বলা হলো, রাসূল ﷺ-এর জন্য আবার বলা হলো। কুরতুবী এক শব্দে কারণ জানান: তাকীদ, অর্থাৎ জোর দেওয়া। সা'দী দেখেন দুই হুকুম মিলে কী দাঁড়ায়। তাঁর কথায়, আল্লাহর আনুগত্য আর তাঁর রাসূলের আনুগত্য একই। যে আল্লাহকে মানল সে রাসূলকেও মানল, আর যে রাসূলকে মানল সে আল্লাহকেই মানল। শেষ কথাটি ৪:৮০ আয়াতে কুরআনের নিজের বাক্যেরই কাছাকাছি।"
+          },
+          {
+            "en": "The same pair, with the verb repeated, also stands in 4:59, 24:54, 47:33 and 64:12. In 4:59 a third party is named without a third obey, and the reflection there follows what the commentators make of that. Here nobody else is mentioned. The second obey shuts a gap that a listener might leave open: to honour what is in the Book and treat the Prophet's ﷺ word as advice.",
+            "bn": "ক্রিয়াটি দুবার বলে এই জোড়া আরও এসেছে ৪:৫৯, ২৪:৫৪, ৪৭:৩৩ ও ৬৪:১২ আয়াতে। ৪:৫৯ আয়াতে তৃতীয় এক পক্ষের কথা আছে, কিন্তু তাদের জন্য তৃতীয়বার 'আনুগত্য করো' বলা হয়নি। তাফসীরকারেরা তা থেকে কী বুঝেছেন, সে আলোচনা ওখানেই আছে। এখানে আর কারও নাম নেই। শ্রোতা একটা ফাঁক রেখে দিতে পারত: কিতাবের কথাকে সম্মান করবে, আর নবী ﷺ-এর কথাকে ধরবে পরামর্শ হিসেবে। দ্বিতীয় হুকুমটি সেই ফাঁক বন্ধ করে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Far Wider Than Wine",
+          "bn": "শুধু মদের কথা নয়"
+        },
+        "p": [
+          {
+            "en": "How far does the command reach? At-Tabari begins with the matter in hand: obey Allah and the Messenger by avoiding those things and following His order to hold back from them. Then he widens it to what Allah has made clear in this verse and in others. He also sets a second voice against the first. Go against Satan, he says, when he orders you to disobey Allah in this or in anything else, for he only wants enmity and hatred between you through wine and gambling. Two orders reach the same person, and to obey one is to refuse the other.",
+            "bn": "এই হুকুম কতদূর যায়? তাবারী শুরু করেন হাতের কাছের বিষয় দিয়ে: ওসব জিনিস এড়িয়ে চলে আর তা থেকে বিরত থাকার আদেশ মেনে আল্লাহ ও রাসূলের আনুগত্য করো। তারপর তিনি পরিধি বাড়ান। আল্লাহ এ আয়াতে এবং অন্য আয়াতেও যা স্পষ্ট করেছেন, সবই এর মধ্যে পড়ে। তিনি আরেকটা আওয়াজের কথাও মনে করিয়ে দেন। শয়তান যখন এ ব্যাপারে বা অন্য কিছুতে আল্লাহর নাফরমানির হুকুম দেয়, তার উল্টোটা করো। মদ আর জুয়া দিয়ে সে তো তোমাদের মধ্যে শুধু শত্রুতা আর ঘৃণাই চায়। একই মানুষের কাছে দুটি হুকুম আসে; একটি মানা মানেই অন্যটি ফিরিয়ে দেওয়া।"
+          },
+          {
+            "en": "As-Sa'di calls this the most general of commands, because every order and every prohibition comes under it, outward and inward. He spells it out: deeds and words, those that show and those that do not, the obligatory and the recommended, what is owed to Allah and what is owed to His creatures, and leaving whatever Allah and His Messenger have forbidden in the same way. Al-Muyassar says it in a short phrase: in all that you do and all that you leave.",
+            "bn": "সা'দী একে বলেন সবচেয়ে ব্যাপক হুকুম, কারণ প্রকাশ্য ও গোপন সব আদেশ আর সব নিষেধ এর ভেতরে এসে যায়। তিনি খুলে বলেন: কাজ ও কথা, যা চোখে পড়ে আর যা পড়ে না, ওয়াজিব ও মুস্তাহাব, আল্লাহর হক ও তাঁর সৃষ্টির হক। একইভাবে আল্লাহ ও তাঁর রাসূল যা নিষেধ করেছেন, তা ছেড়ে দেওয়াও এর অংশ। মুয়াসসার অল্প কথায় সারে: তোমরা যা কিছু করো আর যা কিছু ছাড়ো, সবকিছুতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Beware, and Nothing After It",
+          "bn": "সাবধান, কিন্তু কী থেকে"
+        },
+        "p": [
+          {
+            "en": "Wa-hdharu: and beware. The Arabic does not say of what. In 2:235 the same verb has its object, beware of Him, and in 64:14 it is beware of them; here the word stands alone, and the commentators supply the rest. Al-Baghawi: what has been made unlawful and what has been forbidden. As-Sa'di: disobeying Allah and disobeying His Messenger, for in that lie evil and plain loss. At-Tabari and al-Muyassar turn it towards Allah Himself: fear Him and be watchful of Him.",
+            "bn": "ওয়াহযারূ: আর সাবধান থাকো। কী থেকে, আরবিতে তা বলা নেই। ২:২৩৫ আয়াতে এই ক্রিয়ার সঙ্গেই আছে 'তাঁকে', অর্থাৎ আল্লাহকে ভয় করে চলো। ৬৪:১৪ আয়াতে আছে 'তাদের থেকে'। এখানে শব্দটি একা, বাকিটা বলে দেন তাফসীরকারেরা। বাগাভীর মতে, যা হারাম আর যা নিষেধ করা হয়েছে তা থেকে। সা'দীর মতে, আল্লাহর নাফরমানি আর তাঁর রাসূলের নাফরমানি থেকে, কারণ তাতে আছে অনিষ্ট আর স্পষ্ট ক্ষতি। তাবারী ও মুয়াসসার কথাটা নিয়ে যান আল্লাহর দিকেই: তাঁকে ভয় করো, আর তিনি যে দেখছেন তা খেয়ালে রাখো।"
+          },
+          {
+            "en": "At-Tabari then says what that watchfulness guards against, and it has two halves. Beware that He should see you at the things He forbade you, or should miss you at the things He commanded you, and that you should ruin yourselves by it. The first half is the familiar fear of being seen where I ought not to be. The second is thought of less: not being found where I ought to have been. Nothing is hidden from Allah, so the lack is not in His knowing. It is my place that stands empty.",
+            "bn": "এই খেয়াল রাখা কিসের বিরুদ্ধে পাহারা, তাবারী এরপর তা বলেন। তাতে দুটি দিক। যা তিনি নিষেধ করেছেন সেখানে যেন তিনি তোমাদের না দেখেন, আর যা তিনি হুকুম করেছেন সেখানে যেন তোমাদের অনুপস্থিত না পান; তাহলে তোমরা নিজেদেরই ধ্বংস ডেকে আনবে। প্রথম ভয়টা চেনা: যেখানে থাকা উচিত নয়, সেখানে ধরা পড়ার ভয়। দ্বিতীয়টা নিয়ে আমরা কম ভাবি: যেখানে থাকার কথা, সেখানে না থাকা। আল্লাহর কাছে কিছুই গোপন নেই, তাই কমতিটা তাঁর জানায় নয়। ফাঁকা পড়ে থাকে আমারই জায়গাটা।"
+          },
+          {
+            "en": "Most of us check ourselves by the first half only: I stayed away from this, I did not say that. At-Tabari's second half asks about the prayer, the bedside of a sick relative, the debt that fell due last week, the word nobody spoke while a person was being mocked. A day can have nothing shameful in it and still be full of empty places. Two verses on, 5:94 takes up the first half again, with forbidden game put within easy reach to show who fears Allah unseen.",
+            "bn": "আমরা বেশির ভাগ সময় নিজেকে মাপি শুধু প্রথম দিকটা দিয়ে: এটা থেকে দূরে ছিলাম, ওটা বলিনি। তাবারীর দ্বিতীয় দিকটা জানতে চায় নামাযের কথা, অসুস্থ আত্মীয়ের শিয়রের কথা, গত সপ্তাহে যে ধার শোধের কথা ছিল তার কথা, আর কাউকে নিয়ে যখন হাসাহাসি চলছিল তখন যে কথাটা কেউ বলেনি তার কথা। কোনো দিনে লজ্জার কিছু না থাকলেও সেখানে অনেক ফাঁকা জায়গা থেকে যেতে পারে। দুই আয়াত পরে ৫:৯৪ আবার প্রথম দিকটায় ফেরে। সেখানে নিষিদ্ধ শিকার হাতের নাগালে এনে দেওয়া হয়, যাতে প্রকাশ পায় কে না দেখেও আল্লাহকে ভয় করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Away, in Plain Deeds",
+          "bn": "মুখ ফেরানো, কাজের ভাষায়"
+        },
+        "p": [
+          {
+            "en": "Fa-in tawallaytum: but if you turn away. Al-Qurtubi explains it briefly, khalaftum, you went against it. As-Sa'di: from what you were commanded and what you were forbidden. Al-Muyassar: if you turn aside from complying and do what you were told not to do. At-Tabari says it at more length: if you do not act on what We commanded you, do not stop at what We forbade you, and turn your backs on following what your Prophet ﷺ brought you.",
+            "bn": "ফাইন তাওয়াল্লাইতুম: তারপর যদি তোমরা মুখ ফিরিয়ে নাও। কুরতুবী সংক্ষেপে বোঝান, খালাফতুম, অর্থাৎ যদি বিরুদ্ধে যাও। সা'দী বলেন, যা করতে বলা হয়েছে আর যা নিষেধ করা হয়েছে, তা থেকে মুখ ফেরানো। মুয়াসসারে আছে: যদি মানতে না চাও, আর যা নিষেধ তা-ই করো। তাবারী একটু খুলে বলেন: যদি আমাদের হুকুম অনুযায়ী কাজ না করো, আমাদের নিষেধে না থামো, আর তোমাদের নবী ﷺ যা এনেছেন তার অনুসরণ থেকে পিঠ ফেরাও।"
+          },
+          {
+            "en": "Each of the four starts from what is done and what is left undone. So turning away needs no speech and no announcement: an order I understood is still waiting, or a thing I was told to leave is still in my hand. The verse speaks to you, the people it has just told to obey, and it says if. It describes what it describes, and it licenses nothing against any living person or community: no contempt, no pressure, no guess about a neighbour's heart. The if is there for me to hold up to myself.",
+            "bn": "চারজনেরই শুরু এক জায়গায়: কী করা হলো, আর কী করা হলো না। তাই মুখ ফেরাতে কোনো কথা লাগে না, কোনো ঘোষণাও লাগে না। যে হুকুম বুঝেছি তা এখনো পড়ে আছে, কিংবা যা ছাড়তে বলা হয়েছিল তা এখনো হাতেই আছে। আয়াতে কথা হচ্ছে 'তোমাদের' সঙ্গে, যাদের এইমাত্র আনুগত্য করতে বলা হলো, আর বলা হচ্ছে 'যদি'। আয়াত যা বর্ণনা করে, তা-ই বর্ণনা করে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই: অবজ্ঞার নয়, চাপ দেওয়ার নয়, প্রতিবেশীর অন্তর নিয়ে আন্দাজ করারও নয়। ওই 'যদি' আমার নিজের সামনে ধরার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Know Where His Task Ends",
+          "bn": "জেনে রাখো, তাঁর দায়িত্ব কতটুকু"
+        },
+        "p": [
+          {
+            "en": "Fa-'lamu annama 'ala rasulina l-balaghu l-mubin: then know that upon Our Messenger is only the clear delivery. 64:12 is almost the same verse. It too has obey Allah and obey the Messenger, if you turn away, and the clear delivery. Two words of ours are missing there: beware, and know. So 5:92 sets a warning before the turning away and a notice after it. The listener is told to take care, and then told to be sure of something.",
+            "bn": "ফা'লামূ আন্নামা আলা রাসূলিনাল বালাগুল মুবীন: তবে জেনে রাখো, আমাদের রাসূলের উপর দায়িত্ব শুধু স্পষ্টভাবে পৌঁছে দেওয়া। ৬৪:১২ প্রায় হুবহু এ আয়াতই। সেখানেও আছে আল্লাহর আনুগত্য করো, রাসূলের আনুগত্য করো, আছে মুখ ফেরানোর কথা, আছে স্পষ্টভাবে পৌঁছানোর কথা। নেই শুধু এ আয়াতের দুটি শব্দ: সাবধান থাকো, আর জেনে রাখো। তাই ৫:৯২ মুখ ফেরানোর আগে রাখে সতর্কবাণী, পরে রাখে এক ঘোষণা। শ্রোতাকে আগে সাবধান হতে বলা হয়, তারপর একটা বিষয় নিশ্চিত জেনে নিতে বলা হয়।"
+          },
+          {
+            "en": "Sure of what? At-Tabari answers that nothing is upon him who was sent to you with the warning except to bring you his message, explained in a way that makes plain to you the path of truth and the road you were ordered to take. Al-Qurtubi ties it to the occasion: the delivery concerns the ban on what he was ordered to declare forbidden. As-Sa'di adds that it is already done; he has discharged it. What makes a delivery clear is followed in the reflection on 16:35.",
+            "bn": "কী নিশ্চিত জানতে হবে? তাবারীর উত্তর: সতর্ক করতে যাঁকে তোমাদের কাছে পাঠানো হয়েছে, তাঁর উপর আর কোনো ভার নেই। ভার শুধু এটুকু যে, যে বার্তা দিয়ে তাঁকে পাঠানো হয়েছে তা তিনি এমনভাবে বুঝিয়ে পৌঁছে দেবেন, যাতে সত্যের পথ আর যে রাস্তায় চলতে বলা হয়েছে তা তোমাদের কাছে পরিষ্কার হয়ে যায়। কুরতুবী একে জোড়েন সেই সময়ের বিষয়ের সঙ্গে: যা হারাম ঘোষণা করার হুকুম তিনি পেয়েছিলেন, সেই ঘোষণা পৌঁছে দেওয়া। সা'দী বলেন, কাজটা হয়েও গেছে, তিনি তা আদায় করেছেন। পৌঁছানো কখন স্পষ্ট হয়, সে কথা আছে ১৬:৩৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Loses by Refusing",
+          "bn": "না মানলে ক্ষতি কার"
+        },
+        "p": [
+          {
+            "en": "Does the word only make the sentence softer? At-Tabari and al-Qurtubi hear the opposite. Punishing those who turn away is not the messengers' part, at-Tabari says, and he calls the sentence a threat from Allah to whoever turns from His command and His prohibition: expect My punishment, and beware of My displeasure. Al-Qurtubi says that whoever turns away is threatened with the punishment of the Hereafter, and that it is for the Sender to punish or to reward, as He is disobeyed or obeyed. The messenger's part ends at delivery, and the rest is with Allah.",
+            "bn": "'শুধু' শব্দটি কি কথাটাকে নরম করে দেয়? তাবারী ও কুরতুবী শোনেন উল্টোটা। তাবারী বলেন, মুখ ফেরানোর শাস্তি দেওয়া রাসূলদের কাজ নয়। যে আল্লাহর আদেশ ও নিষেধ থেকে মুখ ফেরায়, এ বাক্য তার জন্য আল্লাহর হুঁশিয়ারি: আমার শাস্তির অপেক্ষায় থাকো, আমার অসন্তুষ্টি থেকে সাবধান হও। কুরতুবীও বলেন, যে মুখ ফেরায় তাকে আখিরাতের আযাবের ভয় দেখানো হয়েছে। যিনি পাঠান, শাস্তি বা পুরস্কার দেওয়া তাঁরই কাজ, তাঁকে অমান্য করা হলো না মানা হলো সেই হিসাবে। রাসূলের অংশ পৌঁছে দেওয়াতেই শেষ, বাকিটা আল্লাহর হাতে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an looks at the Prophet ﷺ himself. That Allah is above any gain or loss was obvious, it says, but someone might have thought that a refusal to listen would lessen the Messenger's reward or station. The sentence removes that doubt. Even if none of them obeyed, his station would stand, because he had completed the mission given to him, and the loss falls on whoever refuses. As-Sa'di points the same way: if you are guided it is for yourselves, if you do wrong it is against yourselves, and Allah is the One who calls you to account.",
+            "bn": "মাআরিফুল কুরআন তাকায় নবী ﷺ-এর নিজের দিকে। আল্লাহ যে লাভ-ক্ষতির অনেক ঊর্ধ্বে, তা তো জানা কথা। কিন্তু কেউ ভাবতে পারত, লোকে কথা না শুনলে রাসূলের সওয়াব বা মর্যাদা বুঝি কমে যায়। এ বাক্য সেই সংশয় দূর করে। তাদের একজনও না মানলে তাঁর মর্যাদা যেমন ছিল তেমনই থাকত, কারণ তাঁকে দেওয়া কাজ তিনি সম্পূর্ণ করেছেন। ক্ষতি হয় যে মানে না তার। সা'দীর কথাও সেদিকেই যায়: পথ পেলে তা তোমাদের নিজেদের জন্য, মন্দ করলে তাও নিজেদের বিরুদ্ধে, আর হিসাব নেবেন আল্লাহ।"
+          },
+          {
+            "en": "These readings do not pull against each other. One sentence takes a weight off the Messenger ﷺ and sets it down in front of the listener. 24:54 says both halves aloud: upon him is what he was charged with, and upon you is what you were charged with. It then adds something 5:92 leaves unsaid, that if you obey him you will be guided. And a few verses further on, 5:99 repeats the limit and gives the listener something more to think about: Allah knows what you show and what you hide.",
+            "bn": "এই ব্যাখ্যাগুলোর মধ্যে টানাটানি নেই। একই বাক্য রাসূল ﷺ-এর কাঁধ থেকে একটা ভার নামায়, আর তা রাখে শ্রোতার সামনে। ২৪:৫৪ আয়াতে দুই ভাগই মুখে বলা হয়েছে: তাঁর উপর যে ভার দেওয়া হয়েছে তা তাঁর, আর তোমাদের উপর যে ভার দেওয়া হয়েছে তা তোমাদের। সেখানে এমন একটা কথাও আছে যা ৫:৯২ বলে না: তাঁর আনুগত্য করলে তোমরা পথ পাবে। কয়েক আয়াত পরে ৫:৯৯ সীমাটা আবার মনে করিয়ে দেয়, সঙ্গে ভাবার মতো আরেকটা কথা দেয়: তোমরা যা প্রকাশ করো আর যা লুকাও, আল্লাহ তা জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Alarm Heard by Two Groups",
+          "bn": "এক সতর্কবাণী, দুই দল"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches to this verse a saying of the Prophet ﷺ about obeying or turning away. The three narrations al-Baghawi brings under it are about intoxicants, so they belong with 5:90 and 5:91 and are not repeated here. There is, though, a general narration, not said about this verse, in which its parts can be seen at work: a warning given openly, people who obey it, people who do not, and a loss that falls on those who refused.",
+            "bn": "এখানে যে তাফসীরগুলো দেখা হয়েছে, তার কোনোটিই আনুগত্য বা মুখ ফেরানো নিয়ে নবী ﷺ-এর কোনো হাদীস এ আয়াতের সঙ্গে জুড়ে দেয় না। বাগাভী এখানে যে তিনটি বর্ণনা আনেন, সেগুলো নেশার জিনিস নিয়ে। সেগুলোর জায়গা ৫:৯০ ও ৫:৯১ আয়াতের সঙ্গে, তাই এখানে আর বলা হলো না। তবে একটি সাধারণ হাদীস আছে, যা এ আয়াত প্রসঙ্গে বলা নয়, অথচ আয়াতের অংশগুলো তাতে চোখের সামনে দেখা যায়: খোলাখুলি দেওয়া এক সতর্কবাণী, একদল যারা মানে, একদল যারা মানে না, আর এমন এক ক্ষতি যা পড়ে না-মানা লোকদেরই উপর।"
+          },
+          {
+            "en": "It is a general narration in al-Bukhari (7283). There Abu Musa (RA) reports how the Prophet ﷺ likened himself to a man who has seen an army with his own eyes and warns his people. One group obeys him, leaves by night and is safe; another does not believe him, stays where it is, and the army reaches it in the morning. Then he explains the two: whoever obeys him and follows what he brought, and whoever disobeys him and denies it. A shorter wording is quoted in the reflection on 53:56.",
+            "bn": "এই সাধারণ হাদীসটি আছে বুখারীতে (৭২৮৩)। সেখানে আবু মূসা (রাঃ) বর্ণনা করেন, নবী ﷺ নিজের তুলনা দিয়েছেন এমন এক লোকের সঙ্গে, যে নিজের চোখে শত্রুবাহিনী দেখে এসে তার লোকদের সতর্ক করছে। একদল তার কথা মানল, রাতেই বেরিয়ে গেল, বেঁচে গেল। আরেক দল বিশ্বাস করল না, যেখানে ছিল সেখানেই রইল, সকালে বাহিনী এসে তাদের ধরল। এরপর তিনি দুই দলের মানে বলে দেন: একদল তাঁকে মানে ও তিনি যা এনেছেন তার অনুসরণ করে, আরেক দল তাঁকে অমান্য করে ও তা অস্বীকার করে। এর ছোট একটি পাঠ উদ্ধৃত আছে ৫৩:৫৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Found There, or Missing",
+          "bn": "হাজির ছিলাম, নাকি ছিলাম না"
+        },
+        "p": [
+          {
+            "en": "The message has reached me too, so the verse can be tried on one ordinary day. At-Tabari's two halves make two short lists before sleep: where was I today that I was told not to be, and where was I missing that I was told to be? One thing from the second list is enough for tomorrow morning. And when I am the one passing a reminder to a friend, I can say it clearly and kindly and leave it there. If the Messenger's ﷺ own task was the clear delivery, shaming is not mine to add.",
+            "bn": "বার্তা আমার কাছেও পৌঁছেছে, তাই সাধারণ একটা দিনেই আয়াতটি পরখ করে দেখা যায়। তাবারীর দুই দিক থেকে ঘুমের আগে দুটি ছোট তালিকা হতে পারে: আজ কোথায় ছিলাম, যেখানে থাকতে নিষেধ ছিল? আর কোথায় ছিলাম না, যেখানে থাকার হুকুম ছিল? দ্বিতীয় তালিকা থেকে একটা জিনিস কাল সকালের জন্য যথেষ্ট। আর যখন আমি কোনো বন্ধুকে কিছু মনে করিয়ে দিই, পরিষ্কার করে, নরম গলায় বলে সেখানেই থেমে যেতে পারি। স্বয়ং রাসূল ﷺ-এর দায়িত্বই যখন ছিল স্পষ্টভাবে পৌঁছে দেওয়া, তখন কাউকে লজ্জা দেওয়ার বাড়তি কাজটা আমার নয়।"
+          },
+          {
+            "en": "Which command have I understood for years and still not answered? Whose voice do I obey when two orders reach me in the same minute? A prayer can be made from the verse's own words, offered as that and not as a transmitted text: O Allah, let me obey You and obey Your Messenger ﷺ. Make me careful of what You forbade, and let me be present where You commanded me to be. Your Messenger ﷺ delivered the message clearly; do not let me be one of those who turn away from it.",
+            "bn": "কোন হুকুমটা আমি বহু বছর ধরে বুঝি, অথচ এখনো সাড়া দিইনি? একই মুহূর্তে দুটি হুকুম এলে আমি কার কথা শুনি? আয়াতের নিজের শব্দ থেকেই একটি দোয়া করা যায়, বর্ণিত দোয়া হিসেবে নয়: হে আল্লাহ, আমাকে আপনার আনুগত্য আর আপনার রাসূল ﷺ-এর আনুগত্য করার তাওফীক দিন। আপনি যা নিষেধ করেছেন তা থেকে আমাকে সাবধান রাখুন, আর যেখানে থাকতে হুকুম করেছেন সেখানে আমাকে হাজির রাখুন। আপনার রাসূল ﷺ বার্তা স্পষ্টভাবে পৌঁছে দিয়েছেন; যারা তা থেকে মুখ ফিরিয়ে নেয়, আমাকে তাদের একজন হতে দেবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "5:93": {
     "sections": [
       {

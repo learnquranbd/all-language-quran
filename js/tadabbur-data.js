@@ -72323,6 +72323,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Count among your blessings the harm that never reached you: remember who held it back, stay mindful of Him, do your part, and lean on Him for the rest.",
     "lessonBn": "যে ক্ষতি আপনার কাছে পৌঁছাতেই পারেনি, তাকেও নিয়ামতের হিসাবে রাখুন। কে তা থামিয়েছেন মনে রাখুন, তাঁকে ভয় করুন, নিজের কাজটুকু করুন, বাকিটা তাঁর উপর ছেড়ে দিন।"
+  },
+  "5:92": {
+    "reflectionEn": "Wine and gambling have just been forbidden, and the verse does not name them again. It says obey Allah, and obey the Messenger, and beware. Beware of what? The words do not say, so the warning can follow me anywhere: to what I should have left alone, and to what I should have been there for. Then it tells me whose task is whose. If I turn away, the Messenger ﷺ has lost nothing. His part was to make the message clear, and he did. What is left is my answer, and nobody can give it for me. Have I been waiting for someone to persuade me of a thing I already understood the first time I heard it?",
+    "reflectionBn": "মদ আর জুয়া সবে নিষেধ হয়েছে, অথচ এ আয়াতে সেগুলোর নাম আর আসে না। বলা হয়: আল্লাহর আনুগত্য করো, রাসূলের আনুগত্য করো, আর সাবধান থাকো। কী থেকে সাবধান? আয়াত তা খুলে বলে না। তাই সতর্কবাণীটা আমার সঙ্গে সবখানে যেতে পারে: যা ছেড়ে দেওয়ার কথা ছিল সেখানে, আবার যেখানে হাজির থাকার কথা ছিল সেখানেও। এরপর জানিয়ে দেওয়া হয় কার কাজ কোনটা। আমি মুখ ফিরিয়ে নিলে রাসূল ﷺ-এর কোনো ক্ষতি নেই। তাঁর কাজ ছিল বার্তাটা স্পষ্ট করে পৌঁছে দেওয়া, তিনি তা করেছেন। বাকি আছে আমার জবাব, যা আমার হয়ে আর কেউ দিতে পারবে না। যে কথা প্রথমবার শুনেই বুঝেছিলাম, তা মানার জন্য আমি কি এখনো কারও বোঝানোর অপেক্ষায় আছি?",
+    "pointsEn": [
+      "Where was I expected this week, by Allah's command, and not found?",
+      "Which clear instruction of the Prophet ﷺ have I been treating as advice I may take or leave?",
+      "When I read a prohibition I have never broken, do I feel it was meant for other people?",
+      "Who do I blame when I do not change: the one who reminded me, the way it was said, or myself?",
+      "When I pass on a reminder, can I say it clearly once and leave the rest to Allah?"
+    ],
+    "pointsBn": [
+      "আল্লাহর হুকুমে এ সপ্তাহে কোথায় আমার থাকার কথা ছিল, অথচ আমাকে পাওয়া যায়নি?",
+      "নবী ﷺ-এর কোন স্পষ্ট নির্দেশকে আমি এমন পরামর্শ ভেবে বসে আছি, যা চাইলে মানা যায়, না চাইলে নয়?",
+      "যে নিষেধ আমি কখনো ভাঙিনি, তা পড়ার সময় কি মনে হয় কথাটা অন্যদের জন্য?",
+      "আমি না বদলালে দোষ দিই কাকে? যিনি মনে করিয়ে দিয়েছিলেন তাঁকে, তাঁর বলার ধরনকে, নাকি নিজেকে?",
+      "কাউকে কিছু মনে করিয়ে দিতে গিয়ে আমি কি একবার পরিষ্কার করে বলে বাকিটা আল্লাহর উপর ছেড়ে দিতে পারি?"
+    ],
+    "lessonEn": "Obey Allah and His Messenger, and take care both where you are and where you are missing; the message has been delivered clearly, and the answer is now yours.",
+    "lessonBn": "আল্লাহ ও তাঁর রাসূলের আনুগত্য করুন। কোথায় আছেন আর কোথায় নেই, দুই দিকেই সাবধান থাকুন। বার্তা স্পষ্টভাবে পৌঁছে গেছে, এখন জবাব আপনার।"
   }
 };
 
