@@ -2975,6 +2975,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "Cast Him, Then Cast It",
+          "bn": "আগে সিন্দুকে, তারপর নদীতে"
+        },
+        "p": [
+          {
+            "en": "An iqdhifihi fi t-tabut fa-qdhifihi fi l-yamm: cast him into the chest, then cast it into the river. The verse begins in the middle of a sentence, because 20:38 has just said that Allah inspired Musa's mother. At-Tabari reads straight on: We inspired your mother, cast your son Musa into the chest once you have given birth to him. The same verb of throwing comes twice in the first seven Arabic words, once for the chest and once for the water.",
+            "bn": "আনিকযিফীহি ফিত তাবূতি ফাকযিফীহি ফিল ইয়াম্ম: তাকে সিন্দুকে রাখো, তারপর তা নদীতে ফেলে দাও। আয়াতটি শুরু হয় একটা বাক্যের মাঝখান থেকে। কারণ ২০:৩৮ আয়াতে এইমাত্র বলা হয়েছে, আল্লাহ মূসার মায়ের কাছে ওহী পাঠিয়েছিলেন। তাবারী কথাটা একটানা পড়েন: আমি তোমার মাকে ওহী করলাম, তোমার ছেলে মূসাকে জন্ম দেওয়ার পর সিন্দুকে রেখে দাও। প্রথম সাতটি আরবি শব্দের মধ্যে একই ক্রিয়া এসেছে দুবার, যার মূল অর্থ ছুড়ে দেওয়া। একবার সিন্দুকের বেলায়, একবার পানির বেলায়।"
+          },
+          {
+            "en": "The commentators hear a difference between the two. Al-Baghawi explains the first as put him in the chest, and al-Muyassar says place him in it, then throw it into the Nile. Al-Qurtubi explains the second as throw it. How the words reached her is told in the reflection on 20:38, and the nursing and the fear in the one on 28:7. What belongs to this verse is what came next: a river, an enemy, a love, and an upbringing.",
+            "bn": "দুই জায়গার মধ্যে তাফসীরকারেরা একটা তফাত দেখেন। প্রথমটির অর্থ বাগাভী করেন, তাকে সিন্দুকের ভেতরে দাও। মুয়াসসার বলে, তাকে তাতে রাখো, তারপর সেটা নীলনদে ফেলে দাও। দ্বিতীয়টির জোর কুরতুবী ধরে রাখেন: পানিতে ফেলে দাও। কথাগুলো মায়ের কাছে কীভাবে পৌঁছাল, তা আছে ২০:৩৮ আয়াতের আলোচনায়। দুধ খাওয়ানো আর ভয়ের কথা আছে ২৮:৭ আয়াতের আলোচনায়। এ আয়াতের নিজের কথা তার পরেরটুকু: একটা নদী, এক শত্রু, এক ভালোবাসা, আর এক বেড়ে ওঠা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Small Chest, Sealed With Pitch",
+          "bn": "আলকাতরায় আঁটা ছোট সিন্দুক"
+        },
+        "p": [
+          {
+            "en": "The commentaries fill in the chest itself. Ibn Ishaq, in at-Tabari, says it was small and that she spread bedding in it for him. Al-Baghawi says she put carded cotton inside, laid Musa (AS) in it, and sealed its top and its cracks with pitch; al-Qurtubi relays the same. He says the wood was sycamore, and quotes Muqatil that its maker was the believer from Pharaoh's people, named Hizqil. None of this is traced there to the Prophet ﷺ.",
+            "bn": "সিন্দুকটা কেমন ছিল, তার ছবি দেয় তাফসীরগুলো। তাবারীর কিতাবে ইবন ইসহাক বলেন, সেটা ছিল ছোট, আর মা তাতে শিশুর জন্য বিছানা পেতে দিয়েছিলেন। বাগাভী বলেন, তিনি ভেতরে ধুনা তুলা দিয়ে মূসা (আঃ)-কে তাতে শোয়ান, তারপর উপরের মুখ আর ফাটলগুলো আলকাতরা দিয়ে বন্ধ করেন। কুরতুবীও তা-ই আনেন। তিনি বলেন, কাঠটা ছিল ডুমুরজাতীয় জুম্মাইয গাছের। মুকাতিলের বরাতে জানান, এর কারিগর ফেরাউনের লোকদের মধ্যকার সেই মুমিন, নাম হিযকীল। এর কোনোটাই সেখানে নবী ﷺ পর্যন্ত পৌঁছানো হয়নি।"
+          },
+          {
+            "en": "The verse mentions no cotton and no pitch, so these remain reports. Our own reflection on them is brief. A woman told to cast her child on the water is remembered as filling the cracks first. Her trust did not make her careless. If the reports are right, she did all that hands could do for that small box, and then let it go.",
+            "bn": "আয়াতে তুলার কথা নেই, আলকাতরার কথাও নেই। তাই এগুলো বর্ণনা হিসেবেই থাকুক। তবু এর সামনে একটু থামা যায়। কথাটা আমাদের নিজেদের ভাবনা। যে মাকে বলা হলো সন্তানকে পানিতে ভাসিয়ে দিতে, বর্ণনায় তিনি আগে ফাটলগুলো বন্ধ করছেন। ভরসা তাঁকে বেখেয়াল করেনি। বর্ণনা ঠিক হলে, ওই ছোট্ট বাক্সের জন্য দুই হাতে যা করা যায় সবই তিনি করেছিলেন। তারপর ছেড়ে দিয়েছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Can a River Be Commanded?",
+          "bn": "নদীকে কি হুকুম করা যায়?"
+        },
+        "p": [
+          {
+            "en": "Fa-l-yulqihi l-yammu bi-s-sahil: so let the river cast him on the shore. The form is a command, and the one addressed is water. At-Tabari explains it as a result put in the form of a command, as though the river were the one being ordered: cast him in, and the river will cast him out. He compares 29:12, follow our way, and let us carry your sins. Al-Qurtubi quotes al-Farra' to the same effect, and al-Baghawi says the wording commands while the meaning informs.",
+            "bn": "ফালইউলকিহিল ইয়াম্মু বিস সাহিল: নদী যেন তাকে তীরে ফেলে দেয়। বাক্যের গড়ন হুকুমের, আর হুকুমটা পানির প্রতি। তাবারীর ব্যাখ্যা, এ আসলে ফলাফলের কথা, বলা হয়েছে হুকুমের ভঙ্গিতে, যেন নদীকেই আদেশ করা হচ্ছে: তুমি তাকে নদীতে দাও, নদী তাকে তীরে তুলে দেবে। তিনি পাশে রাখেন ২৯:১২ আয়াত, তোমরা আমাদের পথে চলো, আমরা যেন তোমাদের গুনাহ বহন করি। কুরতুবী ফাররা থেকে একই কথা আনেন। বাগাভী বলেন, শব্দটা হুকুমের, অর্থটা খবরের।"
+          },
+          {
+            "en": "As-Sa'di says it directly: Allah commanded the river to cast him on the shore. Ma'arif al-Qur'an sets out two views. Some scholars say no real command is meant, since a river has no understanding. Others say the command is real, because everything Allah created has some feeling of its own, by which even trees and rocks glorify Him. It adds a limit: only humans, jinn and angels have enough of it to be bound by lawful and unlawful. See the reflection on 17:44.",
+            "bn": "সা'দী সোজাসুজি বলেন: আল্লাহ নদীকে হুকুম করলেন তাকে তীরে তুলে দিতে। মাআরিফুল কুরআন দুই মতই পাশাপাশি রাখে। কিছু আলেম বলেন, এখানে সত্যিকারের হুকুম বোঝানো হয়নি, কারণ নদীর বোধ নেই। অন্যরা বলেন, হুকুমটা সত্যিই হুকুম। আল্লাহর সব সৃষ্টিরই নিজের মতো কিছু অনুভূতি আছে, তা দিয়েই গাছ আর পাথরও তাঁর তাসবীহ করে। সঙ্গে একটা সীমাও টানে: হালাল-হারামের দায় নেওয়ার মতো বোধ আছে শুধু মানুষ, জিন আর ফেরেশতার। এ নিয়ে আরও কথা আছে ১৭:৪৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. A general one may sit beside the question, by our own placing. In Sahih al-Bukhari (4083): \"Narrated Anas: The Prophet (ﷺ) said, 'This is a mountain that loves us and is loved by us.'\" The report after it (4084) names the mountain as Uhud. It says nothing about the Nile and does not settle the grammar above. On either reading of the verse, the water left the child where Allah willed.",
+            "bn": "এখানে পড়া কোনো তাফসীরই এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয় না। প্রশ্নটার পাশে একটা সাধারণ হাদীস রাখা যায়, রাখছি আমরাই। সহীহ বুখারীতে (৪০৮৩) আনাস (রাঃ) থেকে বর্ণিত, নবী ﷺ বলেছেন: \"এ এমন এক পাহাড়, যে আমাদের ভালোবাসে, আমরাও তাকে ভালোবাসি।\" (আমাদের অনুবাদ) ঠিক পরের হাদীসে (৪০৮৪) পাহাড়টার নাম আছে, উহুদ। নীলনদের কথা এতে নেই, উপরের ব্যাকরণের প্রশ্নও এতে মেটে না। আয়াতটি যেভাবেই পড়া হোক, আল্লাহ যেখানে চেয়েছেন, পানি শিশুটিকে সেখানেই রেখে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Shore It Reached",
+          "bn": "যে ঘাটে গিয়ে ভিড়ল"
+        },
+        "p": [
+          {
+            "en": "Which shore was it? At-Tabari says the river cast him up at the watering place of Pharaoh's household. Ibn Ishaq, in at-Tabari's commentary, pictures Pharaoh seated at the edge of the Nile, as he was every morning, with Asiya beside him, when the chest came past and he sent for it. Al-Baghawi and al-Qurtubi tell of a channel from the Nile to Pharaoh's house, and a pool where he sat as it arrived.",
+            "bn": "কোন তীর ছিল সেটা? তাবারী বলেন, নদী তাকে তুলে দিয়েছিল ফেরাউনের পরিবারের পানি নেওয়ার ঘাটে। তাঁর কিতাবে ইবন ইসহাক ছবিটা আঁকেন এভাবে: ফেরাউন রোজ সকালে নীলনদের কিনারে এক আসনে বসত, পাশে ছিলেন আসিয়া। এমন সময় নদী সিন্দুকটা ভাসিয়ে আনে, আর সে লোক পাঠায় তা তুলে আনতে। বাগাভী ও কুরতুবী বলেন এক বড় খালের কথা, যা নীলনদ থেকে ফেরাউনের বাড়ির দিকে গিয়েছিল। বলেন এক জলাশয়ের কথাও, যার ধারে সে বসে ছিল যখন সিন্দুকটা এসে পৌঁছায়।"
+          },
+          {
+            "en": "Al-Qurtubi then holds the story up against the verse. The apparent sense of the Qur'an, he says, is that the water cast the chest on its own shore, and that Pharaoh saw it there and ordered it taken. Perhaps, he adds, it landed where the mouth of Pharaoh's channel was, and the channel brought it to the pool; and Allah knows best. Who lifted him out is discussed in the reflection on 28:8.",
+            "bn": "এরপর কুরতুবী গল্পটাকে আয়াতের সঙ্গে মিলিয়ে দেখেন। তাঁর কথায়, কুরআনের বাহ্যিক অর্থ হলো, পানি সিন্দুকটাকে নিজের তীরেই তুলে দিয়েছিল, আর ফেরাউন সেখানে দেখে তা তুলে আনতে বলেছিল। তারপর যোগ করেন, হতে পারে তীরের যে জায়গায় তা ভিড়েছিল, সেখানেই ছিল ফেরাউনের খালের মুখ, আর খালই তা জলাশয়ে পৌঁছে দেয়। আল্লাহই ভালো জানেন। কে তাকে তুলেছিল, সে আলোচনা আছে ২৮:৮ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Man, Two Enmities",
+          "bn": "এক লোক, দুই শত্রুতা"
+        },
+        "p": [
+          {
+            "en": "Ya'khudhhu 'aduwwun li wa 'aduwwun lah: an enemy to Me and an enemy to him will take him. At-Tabari says plainly that the enemy is Pharaoh, who was hostile to Allah and to Musa (AS), and al-Qurtubi, al-Baghawi and al-Muyassar name him too. As-Sa'di calls him the most hostile of enemies to both. The word enemy is spoken twice. So the mother's instruction carries its own hardest line: the water will not take him to a friend.",
+            "bn": "ইয়া'খুযহু আদুওউল লী ওয়া আদুওউল লাহ: তাকে তুলে নেবে আমার এক শত্রু, তারও শত্রু। তাবারী সোজাসুজি বলেন, শত্রুটি ফেরাউন, সে আল্লাহরও শত্রু ছিল, মূসারও (আঃ)। কুরতুবী, বাগাভী আর মুয়াসসারও তার নাম নেন। সা'দীর ভাষায়, দুজনেরই সে ছিল সবচেয়ে কট্টর শত্রু। শত্রু শব্দটা এসেছে দুবার। মায়ের কাছে আসা নির্দেশের সবচেয়ে কঠিন কথাটা তাই নির্দেশের ভেতরেই ছিল: পানি তাকে কোনো বন্ধুর কাছে নিয়ে যাবে না।"
+          },
+          {
+            "en": "How could he be the enemy of an infant he was raising at his own cost? Ma'arif al-Qur'an asks this. Towards Allah, it says, the enmity lay in his disbelief. Towards Musa (AS), perhaps it was still to come and already known to Allah; or perhaps it was there from the start, and he agreed to keep the child only reluctantly, for Asiya's sake. Ibn Kathir looks at the decree: they were killing boys for fear of Musa, and Allah ruled that he be raised on Pharaoh's own bed.",
+            "bn": "নিজের খরচে যাকে বড় করছে, সেই দুধের শিশুর শত্রু কেউ হয় কীভাবে? প্রশ্নটা তোলে মাআরিফুল কুরআন। তার জবাব, আল্লাহর সঙ্গে শত্রুতা ছিল কুফরির কারণে। আর মূসা (আঃ)-এর সঙ্গে শত্রুতা হয়তো তখনো সামনে, তবে আল্লাহর তা জানা। কিংবা হয়তো শুরু থেকেই ছিল, শুধু আসিয়ার কথা রাখতে অনিচ্ছায় সে শিশুটিকে রাখতে রাজি হয়েছিল। ইবন কাসীর তাকান তাকদীরের দিকে। মূসার ভয়েই তারা ছেলেদের মারছিল, আর আল্লাহ ফয়সালা করলেন, মূসা বড় হবেন ফেরাউনের বিছানাতেই।"
+          },
+          {
+            "en": "These words describe one ruler in one story. They license nothing against the people of Egypt, then or now, nor against any living person or community. The title enemy of Allah is given here by Allah, who knows what hearts hold and what they will become; it is not ours to hang on someone we dislike. This same passage sends Musa (AS) back to that very man with an order to speak gently; see the reflection on 20:44.",
+            "bn": "কথাগুলো একটি কাহিনির একজন শাসককে নিয়ে। সে যুগের বা এ যুগের মিসরের মানুষের বিরুদ্ধে এখানে কোনো অনুমতি নেই, জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধেও নেই। আল্লাহর শত্রু কথাটা এখানে বলছেন আল্লাহ নিজে। কার অন্তরে কী আছে আর পরে কী হবে, তা তিনি জানেন। যাকে আমাদের অপছন্দ, তার গায়ে এ নাম সেঁটে দেওয়ার অধিকার আমাদের নেই। এই বর্ণনাতেই মূসা (আঃ)-কে আবার সেই লোকের কাছে পাঠানো হচ্ছে নরম কথা বলার হুকুম দিয়ে। সে হুকুম নিয়ে আলোচনা আছে ২০:৪৪ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Love Was It?",
+          "bn": "ভালোবাসাটা কার ছিল?"
+        },
+        "p": [
+          {
+            "en": "Wa alqaytu 'alayka mahabbatan minni: and I cast upon you love from Me. At-Tabari reports that the commentators differed over this love. Salamah ibn Kuhayl explained it as I made you beloved to My servants, or in another wording, to My creatures. 'Ikrimah said it means beauty and charm, and at-Tabari sums up that view as I made your form beautiful. The first answer looks at the people who loved him, the second at what they saw.",
+            "bn": "ওয়া আলকাইতু আলাইকা মাহাব্বাতাম মিন্নী: আর আমি তোমার উপর আমার পক্ষ থেকে ভালোবাসা ঢেলে দিলাম। তাবারী জানান, এ ভালোবাসার অর্থ নিয়ে মতভেদ আছে। সালামা ইবন কুহাইল বলেন, আমি তোমাকে আমার বান্দাদের কাছে প্রিয় করলাম। আরেক ভাষ্যে, আমার সৃষ্টির কাছে। ইকরিমা বলেন, এর মানে রূপ ও লাবণ্য। তাবারী সে মতের সারকথা দেন: আমি তোমার গড়ন সুন্দর করলাম। প্রথম জবাবের নজর যারা ভালোবেসেছিল তাদের দিকে, দ্বিতীয়টির নজর তারা কী দেখেছিল সেদিকে।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA), in al-Qurtubi and al-Baghawi, puts two loves in order: Allah loved him, and made him beloved to His creation. Qatadah speaks of a charm in Musa's eyes that won everyone who saw him. As-Sa'di keeps it short: everyone who saw him loved him. Ma'arif al-Qur'an explains love here as being loved, a quality Allah gave him that drew people to him.",
+            "bn": "কুরতুবী ও বাগাভীর কিতাবে ইবন আব্বাস (রাঃ) দুই ভালোবাসাকে পরপর সাজান: আল্লাহ তাঁকে ভালোবাসলেন, তারপর সৃষ্টির কাছে প্রিয় করে দিলেন। কাতাদা বলেন মূসার চোখের এক মায়ার কথা, যে দেখত সে-ই ভালোবেসে ফেলত। সা'দী অল্প কথায় বলেন, যে-ই তাঁকে দেখেছে, ভালোবেসেছে। মাআরিফুল কুরআনের মতে এখানে ভালোবাসা মানে ভালোবাসা পাওয়া। আল্লাহ তাঁকে এমন এক গুণ দিয়েছিলেন, যা মানুষকে তাঁর দিকে টানত।"
+          },
+          {
+            "en": "At-Tabari's own choice stays near the wording. Allah cast His love upon Musa (AS), as He says, and so endeared him to Asiya, who adopted, fed and raised him, and to Pharaoh, who held back his harm. That he was made dear to all who saw him, at-Tabari passes on as something that has been said. Ibn Kathir points to the sharpest case: with your enemy, I made him love you. However the love is explained, the verse says where it came from: minni, from Me.",
+            "bn": "তাবারীর নিজের পছন্দ আয়াতের শব্দের কাছাকাছিই থাকে। আল্লাহ যেমন বলেছেন, তিনি মূসা (আঃ)-এর উপর তাঁর ভালোবাসা ঢেলে দিলেন। তাতে তিনি প্রিয় হলেন আসিয়ার কাছে, যিনি তাঁকে ছেলে করে নিলেন, খাওয়ালেন, বড় করলেন। প্রিয় হলেন ফেরাউনের কাছেও, সে তার অনিষ্ট থেকে হাত গুটিয়ে রাখল। যে দেখেছে তার কাছেই তিনি প্রিয় হয়েছিলেন, এ কথা তাবারী আনেন 'বলা হয়েছে' বলে। ইবন কাসীর সবচেয়ে বিস্ময়ের জায়গাটা দেখান: তোমার শত্রুর কাছেই, আমি তাকে দিয়ে তোমাকে ভালোবাসালাম। ব্যাখ্যা যেটাই হোক, উৎসটা আয়াত বলে দেয়: মিন্নী, আমার পক্ষ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Loved Inside the Enemy's House",
+          "bn": "শত্রুর ঘরে আদর"
+        },
+        "p": [
+          {
+            "en": "In the verse, the love stands between the enemy who takes him and the upbringing that follows. Ibn Zayd, in al-Qurtubi, explains how it joined them: whoever saw you loved you, until Pharaoh himself loved you and you were safe from his evil, and Asiya loved you and took you as her son. What stood between the infant and the knife was that people grew fond of him. Her plea for his life is told in the reflection on 28:9.",
+            "bn": "আয়াতে ভালোবাসার কথাটার আগে আছে যে শত্রু তাকে তুলে নেবে, পরে আছে তার বেড়ে ওঠা। দুটোকে ভালোবাসা কীভাবে জুড়ল, কুরতুবীর কিতাবে ইবন যায়দ তা বলেন: যে তোমাকে দেখেছে সে-ই ভালোবেসেছে, শেষে ফেরাউনও তোমাকে ভালোবাসল, আর তুমি তার অনিষ্ট থেকে বেঁচে গেলে। আসিয়াও তোমাকে ভালোবেসে ছেলে করে নিলেন। শিশু আর ছুরির মাঝখানে দাঁড়িয়ে ছিল মানুষের মায়া। তার প্রাণ বাঁচাতে আসিয়ার আবেদনের কথা আছে ২৮:৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Allah also speaks in 19:96 of an affection He will appoint for those who believe and do good, and the reflection there sets beside it a hadith in Sahih al-Bukhari (3209) on how love for a servant is made known in heaven and then finds acceptance on earth. That hadith is not about Musa (AS). Nor does being liked prove that Allah loves someone, or being disliked that He does not. The child loved in that house was, as a grown man, warned that its chiefs were planning to kill him (28:20).",
+            "bn": "১৯:৯৬ আয়াতেও আল্লাহ এক মমতার কথা বলেন, যা তিনি ঈমানদার নেককারদের জন্য তৈরি করে দেবেন। সেখানকার আলোচনায় সহীহ বুখারীর একটি হাদীস (৩২০৯) আছে: কোনো বান্দার প্রতি ভালোবাসার কথা আসমানে কীভাবে জানানো হয়, তারপর যমীনে সে কীভাবে কবুল হয়। হাদীসটি মূসা (আঃ)-কে নিয়ে নয়। আর মানুষ পছন্দ করলেই প্রমাণ হয় না যে আল্লাহ ভালোবাসেন, অপছন্দ করলেও প্রমাণ হয় না যে তিনি ভালোবাসেন না। ওই ঘরে যে শিশু এত আদর পেয়েছিলেন, বড় হওয়ার পর তাঁকেই সতর্ক করা হয়, সেখানকার নেতারা তাঁকে মেরে ফেলার ফন্দি করছে (২৮:২০)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Brought Up Under My Eye",
+          "bn": "আমার চোখের সামনে গড়ে ওঠা"
+        },
+        "p": [
+          {
+            "en": "Wa li-tusna'a 'ala 'ayni: and that you be brought up under My eye. The verb is from making, and an-Nahhas, in al-Qurtubi, explains its use: one says sana'tu l-faras, I made the horse, when one has tended it well. Ma'arif al-Qur'an says the same. Qatadah says, nourished under My eye; Abu 'Imran al-Jawni, raised under Allah's eye; Ma'mar ibn al-Muthanna, where I see. Ibn Zayd points to the setting: a king's house, comfort, a king's food. That, he says, was the making.",
+            "bn": "ওয়া লিতুসনা'আ আলা আইনী: আর যাতে তুমি আমার চোখের সামনে গড়ে ওঠো। ক্রিয়াটির মূলে আছে তৈরি করা। কুরতুবীর কিতাবে নাহহাস এর ব্যবহার বোঝান: কেউ ঘোড়ার ভালো যত্ন নিলে আরবরা বলে সানা'তুল ফারাস, ঘোড়াটা আমি গড়েছি। মাআরিফুল কুরআনও একই কথা বলে। কাতাদা বলেন, আমার চোখের সামনে খেয়ে-পরে বড় হওয়া। আবু ইমরান জাওনী বলেন, আল্লাহর চোখের সামনে লালিত হওয়া। মা'মার ইবন মুসান্না বলেন, যেখানে আমি দেখি। ইবন যায়দ দেখান পরিবেশটা: রাজার বাড়ি, আরাম, রাজার খাবার। তাঁর কথায়, এটাই সেই গড়ে তোলা।"
+          },
+          {
+            "en": "Others stretch the phrase over the whole journey. Ibn Jurayj, in at-Tabari, says: you were under My eye when your mother put you in the chest, then in the river, and when your sister walked along, which is where 20:40 begins. Al-Qurtubi has something close from Ibn 'Abbas (RA). At-Tabari prefers Qatadah's reading, and explains 'ala 'ayni as within My sight, with love and will: I cast love upon you so that you would be nourished there. As-Sa'di says, under My watching, in My keeping and protection.",
+            "bn": "অন্যরা কথাটাকে পুরো পথের উপর ছড়িয়ে দেন। তাবারীর কিতাবে ইবন জুরাইজ বলেন: তুমি আমার চোখের সামনেই ছিলে যখন তোমার মা তোমাকে সিন্দুকে রাখলেন, তারপর নদীতে দিলেন, আর যখন তোমার বোন হেঁটে যাচ্ছিল। ২০:৪০ আয়াত শুরু হয় সেই বোনের কথা দিয়েই। কুরতুবী ইবন আব্বাস (রাঃ) থেকে কাছাকাছি কথা আনেন। তাবারীর পছন্দ কাতাদার ব্যাখ্যা। আলা আইনী কথাটার অর্থ তিনি করেন, আমার দৃষ্টির মধ্যে, ভালোবাসা ও ইচ্ছার সঙ্গে: আমি তোমার উপর ভালোবাসা ঢেলে দিলাম, যাতে তুমি সেখানে লালিত হও। সা'দী বলেন, আমার দেখাশোনায়, আমার হেফাজতে ও পাহারায়।"
+          },
+          {
+            "en": "Al-Muyassar explains the words as under My eye and in My keeping, then adds a sentence of creed: the verse affirms the attribute of the eye for Allah, as befits His majesty and perfection. The other works read here speak of sight, keeping and care, and do not take the point up. Both are given as they stand, beside 42:11, there is nothing like Him. Similar words are spoken to Nuh (AS) in 11:37 and to the Prophet ﷺ in 52:48, and the reflections there say more.",
+            "bn": "মুয়াসসার অর্থ করে, আমার চোখের সামনে ও আমার হেফাজতে। তারপর আকীদার একটা বাক্য যোগ করে: এ আয়াতে আল্লাহর জন্য চোখের সিফাত সাব্যস্ত হয়, যেমনটা তাঁর মহিমা ও পূর্ণতার সঙ্গে মানায়। এখানে পড়া বাকি কিতাবগুলো দেখা, হেফাজত আর যত্নের কথা বলে, এ প্রসঙ্গ তোলে না। দুটোই যেমন আছে তেমন তুলে দেওয়া হলো, পাশে থাকল ৪২:১১, তাঁর মতো কিছুই নেই। কাছাকাছি কথা নূহ (আঃ)-কে বলা হয়েছে ১১:৩৭ আয়াতে, আর নবী ﷺ-কে ৫২:৪৮ আয়াতে। সেখানকার আলোচনায় আরও কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told to Him as a Man",
+          "bn": "বড় হয়ে শোনা শৈশবের কথা"
+        },
+        "p": [
+          {
+            "en": "Musa (AS) had been an infant then. Ibn Kathir reads the passage as a reminder of earlier favours, and soon after comes the order to go to Pharaoh (20:43). What follows is our own reflection. He is about to walk back into the house where he was once carried in a box, and he is told first who was keeping him there. As-Sa'di writes that he never passed from state to state except as Allah arranged it for his good.",
+            "bn": "মূসা (আঃ) তখন দুধের শিশু। ইবন কাসীর এ বর্ণনাকে দেখেন আগের অনুগ্রহ মনে করিয়ে দেওয়া হিসেবে। আর একটু পরেই তাঁকে পাঠানো হচ্ছে ফেরাউনের কাছে (২০:৪৩)। এর পরের কথাটুকু আমাদের নিজেদের ভাবনা। একদিন যে বাড়িতে তিনি বাক্সে ভেসে এসেছিলেন, সেখানেই এখন হেঁটে ফিরতে হবে। তার আগে তাঁকে জানানো হলো, সেখানে কে তাঁকে আগলে রেখেছিলেন। সা'দী লেখেন, এক অবস্থা থেকে আরেক অবস্থায় তিনি যখনই গেছেন, আল্লাহই তাঁর ভালোর জন্য সে ব্যবস্থা করেছেন।"
+          },
+          {
+            "en": "These words were spoken to one prophet about his own childhood. They do not promise that every child will meet kindness, and they are no reason to leave a child with people who may do harm. If your early years were not safe, the verse does not say that Allah cared for you less. What most of us can do is look back for the hands that fed us before we could ask, thank Allah for them, and be such hands for a child who is near us now.",
+            "bn": "কথাগুলো বলা হয়েছে একজন নবীকে, তাঁর নিজের শৈশব নিয়ে। প্রতিটি শিশু মায়া পাবেই, এমন ওয়াদা এখানে নেই। ক্ষতি করতে পারে এমন মানুষের কাছে শিশুকে ছেড়ে দেওয়ার যুক্তিও এখানে নেই। আপনার ছোটবেলা যদি নিরাপদ না কেটে থাকে, এ আয়াত বলে না যে আল্লাহ আপনার কথা কম ভেবেছেন। আমরা বেশির ভাগ মানুষ যা পারি তা হলো, পেছনে তাকিয়ে সেই হাতগুলো খোঁজা, যারা আমরা চাইতে শেখার আগেই আমাদের খাইয়েছে। তাদের জন্য আল্লাহর শোকর করা। আর আজ পাশে যে শিশুটি আছে, তার জন্য তেমন হাত হয়ে ওঠা।"
+          }
+        ]
+      }
+    ]
+  },
   "20:40": {
     "sections": [
       {

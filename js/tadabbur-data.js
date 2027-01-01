@@ -75023,6 +75023,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not take a price, in money or in favour, for hiding what Allah has made known; what it buys burns, and what it costs is His kind word.",
     "lessonBn": "আল্লাহ যা জানিয়ে দিয়েছেন তা লুকানোর দাম নেবেন না, টাকায়ও না, কারও সুনজরেও না। সে দামে যা কেনা হয় তা আগুন, আর যা হারাতে হয় তা আল্লাহর সদয় কথা।"
+  },
+  "20:39": {
+    "reflectionEn": "A baby is laid in a chest, the chest is put on a river, and the river is told where to leave him. The man who takes him in is an enemy to Allah and an enemy to him. To any onlooker, that is the worst shore he could reach. Yet Allah says, I cast upon you love from Me, and a house that was killing boys makes room for this one. He did nothing to earn it. He was too small even to know it. Only years later is he told whose care it was: that you would be brought up under My eye. Who was kind to me before I could deserve it? And have I thanked the One who placed that kindness in them?",
+    "reflectionBn": "একটা শিশুকে শোয়ানো হলো সিন্দুকে, সিন্দুক ভাসল নদীতে, আর নদীকে বলে দেওয়া হলো তাকে কোথায় রেখে আসতে হবে। যে তাকে তুলে নেবে, সে আল্লাহর শত্রু, শিশুটিরও শত্রু। বাইরে থেকে দেখলে এর চেয়ে ভয়ের ঘাট আর হয় না। অথচ আল্লাহ বলছেন, আমি তোমার উপর আমার পক্ষ থেকে ভালোবাসা ঢেলে দিয়েছিলাম। যে ঘর থেকে ছেলেশিশু হত্যার হুকুম আসত, সেই ঘরেই এই শিশুর জায়গা হয়ে গেল। এর জন্য সে কিছুই করেনি, টের পাওয়ার বয়সও তার ছিল না। বহু বছর পরে তাঁকে জানানো হলো যত্নটা কার ছিল: যাতে তুমি আমার চোখের সামনে গড়ে ওঠো। আমি যোগ্য হওয়ার আগেই কে আমাকে মায়া করেছিল? আর সেই মায়া যিনি তাদের মনে দিয়েছিলেন, তাঁর শোকর কি আমি করেছি?",
+    "pointsEn": [
+      "Who fed, carried or protected me when I was too young to remember, and when did I last thank Allah for them?",
+      "Have I ever been kept safe in a place where I expected only harm?",
+      "When people are fond of me, do I take it as my own achievement or as something given?",
+      "If I have to return to a place that once frightened me, can I remember who looked after me there the first time?",
+      "Is there a child near me who needs steady care, and what part of it can I give this week?"
+    ],
+    "pointsBn": [
+      "যে বয়সের কথা আমার মনে নেই, তখন কে আমাকে খাইয়েছে, কোলে নিয়েছে, আগলে রেখেছে? তাদের জন্য শেষ কবে আল্লাহর শোকর করেছি?",
+      "যেখানে শুধু ক্ষতির ভয় ছিল, এমন কোনো জায়গায় কি আমি কখনো নিরাপদে থেকেছি?",
+      "মানুষ আমাকে পছন্দ করলে আমি কি সেটাকে নিজের অর্জন ভাবি, নাকি পাওয়া এক দান?",
+      "যে জায়গা একদিন আমাকে ভয় দেখিয়েছিল, সেখানে আবার যেতে হলে আমি কি মনে করতে পারি, প্রথমবার সেখানে কে আমাকে দেখে রেখেছিলেন?",
+      "আমার কাছাকাছি কি এমন কোনো শিশু আছে, যার নিয়মিত যত্ন দরকার? এ সপ্তাহে তার কতটুকু আমি দিতে পারি?"
+    ],
+    "lessonEn": "The love that kept you safe before you could earn it was given by Allah; thank Him for it, and trust His care when you must face what you fear.",
+    "lessonBn": "যোগ্য হওয়ার আগেই যে ভালোবাসা আপনাকে আগলে রেখেছে, তা আল্লাহরই দেওয়া। তার জন্য শোকর করুন, আর ভয়ের মুখোমুখি হতে হলে তাঁর যত্নের উপর ভরসা রাখুন।"
   }
 };
 
