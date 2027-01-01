@@ -77461,6 +77461,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let your Lord's approval be the news you work for; people's praise fades, while what He gives with His mercy and approval is a joy that stays.",
     "lessonBn": "রবের সন্তুষ্টির খবরটাকেই আপনার খাটুনির লক্ষ্য বানান। মানুষের প্রশংসা মিলিয়ে যায়, আর তিনি রহমত ও সন্তুষ্টির সঙ্গে যা দেন, সেই আনন্দ থেকে যায়।"
+  },
+  "20:89": {
+    "reflectionEn": "They stood in front of a thing that made a sound, and they called it their god. The reply is not a long argument. It is one question: do they not see? It gives them no word back. It cannot harm them, and it cannot help them. Anyone in that camp could have found this out by speaking to it once and waiting. I am not so different when I hand my peace of mind to something only because it is loud or shines. It takes my time and my hope, and when I am in real need it has nothing to say. Allah hears me. So today I want to look honestly at what I lean on, and take my need to the One who can answer.",
+    "reflectionBn": "সামনে দাঁড়িয়ে আছে একটা জিনিস, তা থেকে আওয়াজ বেরোয়, আর তারা সেটাকেই বলে বসল নিজেদের ইলাহ। জবাবে লম্বা কোনো তর্ক আসেনি, এসেছে একটিমাত্র প্রশ্ন: তারা কি দেখে না? ওটা তাদের একটা কথারও উত্তর দেয় না। ক্ষতি করার সাধ্য নেই, উপকার করারও নেই। একবার কথা বলে একটু অপেক্ষা করলেই শিবিরের যে কেউ তা টের পেত। আমিও খুব আলাদা নই। কোনো কিছু জোরে বাজে বা চকচক করে বলেই কত সময় মনের শান্তিটা তার হাতে তুলে দিই। সে আমার সময় নেয়, আশা নেয়, অথচ সত্যিকারের দরকারের দিনে তার বলার কিছু থাকে না। আর আল্লাহ আমার কথা শোনেন। তাই আজ সৎভাবে দেখতে চাই, কিসের উপর ভর দিয়ে আছি। তারপর নিজের দরকারটা নিয়ে যেতে চাই তাঁর কাছে, যিনি জবাব দিতে পারেন।",
+    "pointsEn": [
+      "What have I been leaning on for peace of mind, and what has it ever said back to me when I was in real need?",
+      "Do I give something my trust because it is true, or because it is loud and everyone around me is looking at it?",
+      "Whose anger do I fear, or whose favour do I chase, as if my harm and my good were really in that person's hands?",
+      "When a prayer of mine seems to meet silence, do I remember that I am speaking to One who hears?",
+      "What could I have seen for myself this week, if I had stopped for a minute and thought?"
+    ],
+    "pointsBn": [
+      "মনের শান্তির জন্য আমি কিসের উপর ভর দিয়ে আছি? সত্যিকারের দরকারে সেটা কি কখনো আমাকে কোনো জবাব দিয়েছে?",
+      "কোনো কিছুকে আমি কি সত্য বলে ভরসা করি, নাকি সেটা জোরে বাজে আর সবাই সেদিকে তাকিয়ে আছে বলে?",
+      "কার রাগকে আমি ভয় পাই, কার খুশির পেছনে ছুটি, যেন আমার ভালো-মন্দ সত্যিই তার হাতে?",
+      "কোনো দোয়ার পর যখন সব চুপচাপ লাগে, তখন কি মনে রাখি যে আমি এমন একজনকে বলছি যিনি শোনেন?",
+      "এক মিনিট থেমে ভাবলে এ সপ্তাহে কোন জিনিসটা আমি নিজেই দেখে ফেলতে পারতাম?"
+    ],
+    "lessonEn": "Before you give your heart to anything, ask whether it can answer you, harm you or help you. Then take your need to Allah, who hears and is able.",
+    "lessonBn": "কোনো কিছুকে মন দিয়ে ফেলার আগে দেখে নিন, সেটা কি জবাব দিতে পারে, ক্ষতি বা উপকার করতে পারে? তারপর নিজের দরকার নিয়ে যান আল্লাহর কাছে, যিনি শোনেন এবং যাঁর সাধ্য আছে।"
   }
 };
 

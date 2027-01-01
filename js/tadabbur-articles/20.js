@@ -8167,6 +8167,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:89": {
+    "sections": [
+      {
+        "h": {
+          "en": "When the Excuses Run Out",
+          "bn": "অজুহাত যেখানে শেষ"
+        },
+        "p": [
+          {
+            "en": "Afala yarawna alla yarji'u ilayhim qawlan wa la yamliku lahum darran wa la naf'an: do they not see that it returns them no word, and holds for them neither harm nor benefit? In 20:87 the people explain themselves, and in 20:88 a calf comes out of the fire and is called their god and the god of Musa (AS). Ma'arif al-Qur'an marks the turn. The excuses put before Musa (AS) end with the previous verse, and in this one Allah reminds them of their folly.",
+            "bn": "আফালা ইয়ারাওনা আল্লা ইয়ারজিউ ইলাইহিম কাওলাওঁ ওয়ালা ইয়ামলিকু লাহুম দাররাওঁ ওয়ালা নাফআ: তারা কি দেখে না, ওটা তাদের কোনো কথার জবাব দেয় না, আর তাদের ক্ষতি বা উপকার কোনোটারই মালিক নয়? ২০:৮৭ আয়াতে লোকেরা নিজেদের সাফাই গায়। ২০:৮৮ আয়াতে আগুন থেকে বেরোয় একটা বাছুর, আর তাকে বলা হয় তাদের ও মূসা (আঃ)-এর ইলাহ। মোড়টা ধরিয়ে দেয় মাআরিফুল কুরআন। মূসা (আঃ)-এর সামনে পেশ করা অজুহাত আগের আয়াতেই শেষ। এই আয়াতে আল্লাহ তাদের নির্বুদ্ধিতা মনে করিয়ে দিচ্ছেন।"
+          },
+          {
+            "en": "Al-Qurtubi introduces the line in the same way: Allah said, arguing against them. At-Tabari says that Allah is rebuking those who worshipped the calf and said that it was their god, finding fault with them for it and showing how foolish their thinking had been. Ibn Kathir, in the abridged English, calls it a refutation. Yet the verse itself carries no threat. It is a single question, 12 words long in Arabic, about two things that anyone standing near the calf could have checked.",
+            "bn": "কুরতুবীও বাক্যটি শুরু করেন একইভাবে: আল্লাহ তাদের বিরুদ্ধে যুক্তি দিয়ে বললেন। তাবারী বলেন, যারা বাছুরের পূজা করেছে আর তাকে নিজেদের ইলাহ বলেছে, আল্লাহ এখানে তাদের তিরস্কার করছেন। এ কাজের জন্য তাদের দোষ ধরছেন, তাদের চিন্তা কতটা বোকামির ছিল তা দেখিয়ে দিচ্ছেন। ইবন কাসীরের সংক্ষেপিত ইংরেজি সংস্করণে একে বলা হয়েছে খণ্ডন। তবু আয়াতের ভেতরে কোনো হুমকি নেই। আছে একটিমাত্র প্রশ্ন, আরবিতে ১২ শব্দের। প্রশ্নটা এমন দুটি বিষয় নিয়ে, যা বাছুরের কাছে দাঁড়ানো যে কেউ যাচাই করে নিতে পারত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eyes Open, Thought Asleep",
+          "bn": "চোখ খোলা, চিন্তা ঘুমিয়ে"
+        },
+        "p": [
+          {
+            "en": "Why ask whether they see? They had been looking at the calf all along. Al-Qurtubi explains the verb: do they not take a lesson and reflect? On his reading the failure is not in the eyes. The sight had reached them, and nobody had stopped to draw anything from it. That makes the question gentler and sharper at once. It asks for no hidden knowledge, no book and no teacher, only for a moment's thought about the object in front of them.",
+            "bn": "তারা দেখে কি না, এ প্রশ্ন কেন? বাছুরটার দিকে তো তারা তাকিয়েই ছিল। কুরতুবী ক্রিয়াটির অর্থ খুলে বলেন: তারা কি শিক্ষা নেয় না, চিন্তা করে না? তাঁর ব্যাখ্যায় গোলমালটা চোখে নয়। দৃশ্য চোখে পৌঁছেছিল, কিন্তু তা থেকে কিছু বুঝে নেওয়ার জন্য কেউ থামেনি। এতে প্রশ্নটা একদিকে নরম হয়, আরেক দিকে ধারালো। গোপন কোনো জ্ঞান চাওয়া হচ্ছে না, কিতাব বা শিক্ষকও নয়। চাওয়া হচ্ছে সামনের জিনিসটা নিয়ে এক মুহূর্তের ভাবনা।"
+          },
+          {
+            "en": "His note on the grammar sits well beside this, though he does not draw the link himself. In alla yarji'u, he says, the particle an is a lightened form of anna with its pronoun dropped, as if to say, that it does not return, and this is why the verb keeps its -u ending. He calls this the preferred construction with seeing, knowing and supposing, and he cites lines of poetry for the dropped pronoun. Seeing stands there in the company of knowing. The people are asked about a plain fact, one they were in a position to know.",
+            "bn": "ব্যাকরণ নিয়ে তাঁর মন্তব্যটি এর সঙ্গে ভালো মেলে, যদিও যোগসূত্রটা তিনি নিজে টানেননি। তিনি বলেন, আল্লা ইয়ারজিউ-র ভেতরে যে আন, সেটা আসলে আন্না-র হালকা রূপ, তার সর্বনামটি উহ্য। পুরো কথাটা দাঁড়ায়: যে ওটা জবাব দেয় না। এ কারণেই ক্রিয়ার শেষে উ-ধ্বনি থেকে গেছে। দেখা, জানা ও ধারণা করার বেলায় এ গঠনকেই তিনি পছন্দনীয় বলেন, আর উহ্য সর্বনামের পক্ষে কবিতার পঙ্‌ক্তি আনেন। দেখা এখানে বসেছে জানার পাশে। লোকদের জিজ্ঞেস করা হচ্ছে সাদামাটা একটা সত্য নিয়ে, যা জানার সুযোগ তাদের ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Comes Back",
+          "bn": "ওপাশ থেকে কিছুই ফেরে না"
+        },
+        "p": [
+          {
+            "en": "The first thing to notice is that it returns no word. At-Tabari takes this in two steps: the calf does not speak to them, and if they speak to it, it gives them no reply. The Muyassar has the same pair: it does not begin speech with them, and it does not answer them. Al-Baghawi writes that it does not speak to them or answer when they call on it. Ibn Kathir says it does not answer when they ask it, nor when they address it. As-Sa'di hears a conversation that cannot happen: it does not speak, so there is no going back and forth between them.",
+            "bn": "প্রথম লক্ষ করার বিষয়, ওটা কোনো কথা ফেরত দেয় না। তাবারী এটা দুই ধাপে বোঝান: বাছুরটা তাদের সঙ্গে কথা বলে না, আর তারা কথা বললেও জবাব দেয় না। মুয়াসসারেও সেই দুই ভাগ: সে নিজে থেকে কথা শুরু করে না, উত্তরও দেয় না। বাগাভী লেখেন, ওটা তাদের সঙ্গে কথা বলে না, ডাকলে সাড়াও দেয় না। ইবন কাসীর বলেন, তারা কিছু চাইলে বা জিজ্ঞেস করলে জবাব দেয় না, সম্বোধন করলেও না। সা'দী এখানে দেখেন এমন এক আলাপ যা হওয়ারই নয়: ওটা কথা বলে না, কাজেই দুই পক্ষের মধ্যে কথার আদান-প্রদানও নেই।"
+          },
+          {
+            "en": "At-Tabari also passes on short reports from Mujahid and Qatada whose point is simply to say what the verse is about: the calf. Qatada's version adds, that calf which they took. The note is useful, because the verse never names it. It says only that it returns no word, with the pronoun folded inside the verb. A moment earlier the people had given it the greatest title there is. In the reply it gets no title and no name, only a list of what it cannot do.",
+            "bn": "তাবারী মুজাহিদ ও কাতাদার ছোট ছোট বর্ণনাও আনেন। সেগুলোর কাজ শুধু এটুকু বলে দেওয়া যে কথাটা কাকে নিয়ে: বাছুরকে নিয়ে। কাতাদার বর্ণনায় আরেকটু আছে: সেই বাছুর, যাকে তারা গ্রহণ করেছিল। কথাটা কাজে লাগে, কারণ আয়াত কোথাও তার নাম নেয় না। শুধু বলে, ওটা কোনো কথা ফেরত দেয় না, আর সর্বনামটা ক্রিয়ার ভেতরেই গোটানো। একটু আগেই লোকেরা তাকে দিয়েছিল সবচেয়ে বড় উপাধি। জবাবে তার ভাগে উপাধি জোটে না, নামও জোটে না, জোটে শুধু তার অক্ষমতার তালিকা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or No Second Lowing",
+          "bn": "নাকি হাম্বা রবও আর ফেরেনি"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a second explanation, under the words it is said and without naming anyone: it does not go back to its lowing and its sound. On the first view what fails to come back is an answer; on this one it is the calf's own noise. He puts speech first and passes no verdict, and the other commentaries read here give only speech. On 7:148 he mentions a report that the calf lowed once and never again. Al-Baghawi, on that same verse, records this and also the opposite, that it lowed often. The difference stays open.",
+            "bn": "কুরতুবী দ্বিতীয় একটি ব্যাখ্যাও দেন, 'বলা হয়' কথাটি দিয়ে, কারও নাম না নিয়ে: ওটা নিজের হাম্বা রব ও আওয়াজে আর ফেরে না। প্রথম মতে যা ফেরে না তা হলো জবাব, এই মতে তা বাছুরের নিজেরই আওয়াজ। তিনি কথা না বলার অর্থটি আগে রাখেন, কোনো রায় দেন না। এখানে পড়া অন্য তাফসীরগুলোয় আছে শুধু কথার অর্থটিই। ৭:১৪৮ আয়াতে তিনি একটি বর্ণনার উল্লেখ করেন যে বাছুরটা একবারই ডেকেছিল, আর কখনো নয়। বাগাভী ওই একই আয়াতে এটিও আনেন, উল্টোটাও আনেন যে ওটা বারবার ডাকত। মতভেদটা খোলাই থাকে।"
+          },
+          {
+            "en": "The argument does not depend on settling it. Ma'arif al-Qur'an grants the most that could be claimed: even if the calf had life and made the noises of cattle, would that be reason enough to worship it? How the sound was made, and whether the body lived, are matters discussed under 20:88. Here they shrink in importance. A noise can startle a crowd, and it can even draw people together. But a noise is not a reply. Whoever brought that calf a question went home with the question still in hand.",
+            "bn": "যুক্তিটা এর মীমাংসার উপর দাঁড়িয়ে নেই। সবচেয়ে বেশি যা দাবি করা যায়, মাআরিফুল কুরআন সেটুকু মেনে নিয়েই জিজ্ঞেস করে: বাছুরটার যদি প্রাণও থাকত, গরুর মতো ডাকতও, তা কি তাকে পূজা করার যথেষ্ট কারণ হতো? আওয়াজ কীভাবে হলো, শরীরটা জীবন্ত ছিল কি না, সে আলোচনা ২০:৮৮ আয়াতের। এখানে এসে সেগুলোর ওজন কমে যায়। আওয়াজ ভিড়কে চমকে দিতে পারে, লোক জড়োও করতে পারে। কিন্তু আওয়াজ তো জবাব নয়। যে ওই বাছুরের কাছে কোনো প্রশ্ন নিয়ে গেছে, সে প্রশ্নটা হাতে নিয়েই ঘরে ফিরেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Neither Hurt Nor Help",
+          "bn": "ক্ষতিও নেই, উপকারও নেই"
+        },
+        "p": [
+          {
+            "en": "The second thing to notice is that it holds for them neither harm nor benefit. The Muyassar reads harm as something to be driven away: the calf cannot keep harm off them or bring them any good. At-Tabari leaves the phrase wide, saying it has no ability to harm or to benefit, and Ma'arif al-Qur'an says it had no power to harm them or to benefit them. Ibn Kathir stretches the denial across both lives: neither in their worldly affairs nor in their Hereafter. On all of these readings the calf leaves its worshippers exactly where it found them.",
+            "bn": "দ্বিতীয় লক্ষ করার বিষয়, তাদের ক্ষতি বা উপকার কোনোটাই ওটার হাতে নেই। মুয়াসসার ক্ষতিকে পড়ে এমন কিছু হিসেবে যা ঠেকাতে হয়: বাছুরটা তাদের থেকে ক্ষতি দূর করতে পারে না, কোনো উপকারও এনে দিতে পারে না। তাবারী কথাটা খোলা রাখেন, বলেন ক্ষতি বা উপকারের কোনো সামর্থ্য ওটার নেই। মাআরিফুল কুরআনও বলে, তাদের ক্ষতি বা উপকার করার ক্ষমতা ওটার ছিল না। ইবন কাসীর এই 'না'-কে ছড়িয়ে দেন দুই জীবনের উপর: তাদের দুনিয়াতেও নয়, আখিরাতেও নয়। সব ব্যাখ্যাতেই ফল এক। পূজারিদের বাছুরটা যেখানে পেয়েছিল, সেখানেই রেখে দিল।"
+          },
+          {
+            "en": "Two commentators then put the verse's conclusion as a question of their own. How, asks at-Tabari, could something of this description be a god? Al-Qurtubi asks the same and sets the contrast beside it: the One whom Musa (AS) worships benefits and rewards, gives and withholds. Worship lives on hope and on fear, and his four verbs answer to both. A thing that can do no good gives hope nothing to hold. A thing that can do no harm gives fear no reason. What is left is a shape, and a crowd around it.",
+            "bn": "এরপর দুজন তাফসীরকার আয়াতের সিদ্ধান্তটা নিজেদের ভাষায় প্রশ্ন করে তোলেন। তাবারীর প্রশ্ন, যার অবস্থা এই, সে ইলাহ হয় কীভাবে? কুরতুবীও তা-ই জিজ্ঞেস করেন, তারপর পাশে বসান বিপরীত ছবিটা: মূসা (আঃ) যাঁর ইবাদত করেন, তিনি উপকার করেন, সওয়াব দেন, দান করেন, আবার দান আটকেও রাখেন। ইবাদত বাঁচে আশা আর ভয় নিয়ে, আর তাঁর এই চারটি ক্রিয়া দুটোরই জবাব দেয়। যে উপকার করতে পারে না, তার কাছে আশার ধরার কিছু নেই। যে ক্ষতি করতে পারে না, তাকে ভয় পাওয়ারও কারণ নেই। বাকি থাকে শুধু একটা আকৃতি, আর তাকে ঘিরে একদল মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Less Than Those Who Bowed",
+          "bn": "যারা ঝুঁকল, তাদের চেয়েও কম"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns the verse into a comparison. Whatever lacks perfection, speech and action, he writes, does not deserve to be worshipped, and this calf is more deficient than its own worshippers. They can speak. They can do some things, bringing a benefit here and warding something off there. Then he adds a phrase that keeps the comparison honest: they do so because Allah gives them the ability. He does not lift people up as owners of good and harm. He only observes that the worshippers had been given something, and the calf had not.",
+            "bn": "সা'দী আয়াতটিকে একটা তুলনায় নিয়ে আসেন। তিনি লেখেন, যার পূর্ণতা নেই, কথা নেই, কাজ নেই, সে ইবাদতের যোগ্য নয়। আর এই বাছুর তো নিজের পূজারিদের চেয়েও অপূর্ণ। তারা কথা বলতে পারে। কিছু কিছু কাজও পারে, কোথাও একটু উপকার, কোথাও কিছু ঠেকানো। এরপর তিনি একটি কথা জুড়ে দেন, যা তুলনাটাকে ঠিক জায়গায় রাখে: এটুকুও তারা পারে আল্লাহ সামর্থ্য দিয়েছেন বলে। মানুষকে তিনি ভালো-মন্দের মালিক বানিয়ে দেন না। শুধু দেখান, পূজারিদের কিছু একটা দেওয়া হয়েছিল, বাছুরটাকে তা-ও দেওয়া হয়নি।"
+          },
+          {
+            "en": "So there are three levels in his short comment. Allah gives ability; people have a little of it on loan; the calf has none. A man in that camp could carry water to a thirsty neighbour, or tell a frightened child that all would be well. The thing he bowed to could do neither. To worship it, he had to look down and call it up. The same order is upset whenever a person treats something he made, or something people made together, as though his life depended on it.",
+            "bn": "তাঁর ছোট্ট মন্তব্যে তাই তিনটি ধাপ পাওয়া যায়। সামর্থ্য দেন আল্লাহ। মানুষের কাছে তার সামান্য একটু আছে, সেটাও ধার পাওয়া। বাছুরের কাছে কিছুই নেই। ওই শিবিরের একজন মানুষ তৃষ্ণার্ত প্রতিবেশীকে পানি এনে দিতে পারত, ভয় পাওয়া শিশুকে বলতে পারত, সব ঠিক হয়ে যাবে। যার সামনে সে মাথা নোয়াল, সেটা এর কোনোটাই পারত না। তাকে পূজা করতে হলে নিচের জিনিসকেই উপরের বলে ধরে নিতে হয়। নিজের হাতে গড়া বা সবাই মিলে বানানো কোনো কিছুকে মানুষ যখন এমনভাবে ধরে, যেন জীবনটাই তার উপর নির্ভর করছে, তখনও এই ক্রম উল্টে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Calf, Questioned Twice",
+          "bn": "এক বাছুর, প্রশ্ন দুবার"
+        },
+        "p": [
+          {
+            "en": "The Qur'an puts such a question about this calf in another place too. In 7:148 it asks whether they did not see that it does not speak to them or guide them to a way. Speech is missing in both verses. There the second lack is guidance; here it is harm and benefit. Ibn Kathir, writing on 7:148, sets the two side by side. Together they describe a thing with no word, no road and no power. Ibrahim (AS) asked his father and his people questions of the same kind, in 19:42, in 26:72 and 26:73, and in 21:66.",
+            "bn": "এই বাছুর নিয়ে কুরআন এমন প্রশ্ন আরেক জায়গাতেও তুলেছে। ৭:১৪৮ আয়াতের প্রশ্ন, তারা কি দেখল না যে ওটা তাদের সঙ্গে কথা বলে না, পথও দেখায় না? কথা নেই দুই আয়াতেই। সেখানে দ্বিতীয় ঘাটতি পথ দেখানোর, এখানে ক্ষতি আর উপকারের। ইবন কাসীর ৭:১৪৮ আয়াতের আলোচনায় দুটিকে পাশাপাশি রাখেন। দুটি মিলিয়ে যে ছবি দাঁড়ায়: মুখে কথা নেই, দেখানোর মতো পথ নেই, হাতে ক্ষমতাও নেই। ইবরাহীম (আঃ)-ও নিজের পিতা ও জাতিকে এ ধরনের প্রশ্ন করেছিলেন, ১৯:৪২, ২৬:৭২ ও ২৬:৭৩, আর ২১:৬৬ আয়াতে।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith of the Prophet ﷺ to this verse. One saying of 'Umar (RA) touches its wording, though it is not about the calf. Al-Bukhari (1597) records him telling the Black Stone that he knew it for a stone, without power to benefit or harm, and that he kissed it because he had seen the Prophet ﷺ do so. Its full wording is in the reflection on 22:32. The reports Ibn Kathir repeats here are weighed under 20:88. Al-Baghawi adds, as something said and with no chain, a story of Harun (AS) and the calf's maker; nothing is built on it.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো সহীহ হাদীস জুড়ে দেয়নি। উমর (রাঃ)-এর একটি কথা আয়াতের শব্দগুলোকে ছুঁয়ে যায়, তবে সেটা বাছুর নিয়ে নয়। বুখারী (১৫৯৭) বর্ণনা করেন, তিনি হাজরে আসওয়াদকে বলেছিলেন যে তিনি জানেন ওটা পাথর, উপকার বা ক্ষতির ক্ষমতা ওটার নেই, আর তিনি চুমু দিচ্ছেন নবী ﷺ-কে তা করতে দেখেছেন বলে। পুরো বর্ণনাটি আছে ২২:৩২ আয়াতের আলোচনায়। ইবন কাসীর এখানে যেসব বর্ণনা আবার আনেন, সেগুলোর বিচার হয়েছে ২০:৮৮ আয়াতে। বাগাভী সনদ ছাড়া, 'বলা হয়' কথাটি দিয়ে, হারূন (আঃ) ও বাছুরের কারিগরকে নিয়ে একটি কাহিনি আনেন। তার উপর এখানে কিছু দাঁড় করানো হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Words Passing on the Mountain",
+          "bn": "পাহাড়ে তখন কথা চলছিল"
+        },
+        "p": [
+          {
+            "en": "Go back a few verses and a contrast appears, one the commentaries read here do not draw on this verse but the order of the passage shows. In 20:83 Allah asks Musa (AS) what made him hurry ahead of his people. In 20:84 he answers. In 20:85 he is told what has happened behind him. There is a question, a reply and news. Before that, when he and Harun (AS) were afraid of Pharaoh, they were told: I hear and I see (20:46). This is the Lord whose place the people gave to a thing that could not return a word.",
+            "bn": "কয়েক আয়াত পেছনে গেলে একটা বৈপরীত্য চোখে পড়ে। এখানে পড়া তাফসীরগুলো এ আয়াতের আলোচনায় তা টানেনি, তবে আয়াতের ক্রমই সেটা দেখায়। ২০:৮৩ আয়াতে আল্লাহ মূসা (আঃ)-কে জিজ্ঞেস করেন, কেন তিনি নিজের লোকদের পেছনে ফেলে তাড়াতাড়ি চলে এলেন। ২০:৮৪ আয়াতে তিনি উত্তর দেন। ২০:৮৫ আয়াতে তাঁকে জানানো হয় পেছনে কী ঘটে গেছে। প্রশ্ন আছে, উত্তর আছে, খবরও আছে। তারও আগে তিনি ও হারূন (আঃ) যখন ফিরআউনকে ভয় পাচ্ছিলেন, তাঁদের বলা হয়েছিল: আমি শুনি আর দেখি (২০:৪৬)। এই রবের জায়গাটাই লোকেরা দিয়ে দিল এমন কিছুকে, যা একটা কথাও ফেরত দিতে পারে না।"
+          },
+          {
+            "en": "Some readers may feel a sting here: I have prayed, and I too heard nothing back. That is a different silence. The verse speaks of a thing that had no answer in it and never would. It does not speak of a servant waiting on the Lord who hears. In 2:186 Allah says that He is near and answers the caller when he calls, and the reflection on that verse takes up the prayer that seems unanswered. Waiting for a reply from Allah is still a conversation. In front of the calf there was none to wait for.",
+            "bn": "কোনো কোনো পাঠকের বুকে এখানে একটু বিঁধতে পারে: আমিও তো দোয়া করেছি, আমিও কিছু শুনিনি। সে নীরবতা আলাদা। আয়াত বলছে এমন এক জিনিসের কথা, যার ভেতরে জবাব ছিলই না, কোনোদিন আসতও না। যিনি শোনেন, তাঁর অপেক্ষায় থাকা বান্দার কথা এখানে নেই। ২:১৮৬ আয়াতে আল্লাহ বলেন, তিনি কাছেই আছেন, কেউ ডাকলে সেই ডাকে সাড়া দেন। যে দোয়ার জবাব মেলেনি বলে মনে হয়, তার আলোচনা ওই আয়াতেই আছে। আল্লাহর জবাবের অপেক্ষায় থাকা মানে তাঁর সঙ্গে কথা চালু আছে। বাছুরের সামনে অপেক্ষা করার মতো কিছুই ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Blame Handed Down",
+          "bn": "এ দোষ কারও উত্তরাধিকার নয়"
+        },
+        "p": [
+          {
+            "en": "This must be said clearly. The verse describes the people who took the calf, at that time, and what they failed to see. It licenses nothing against Jewish people today: no contempt, no suspicion and no blame for what others did long ago. It licenses nothing against any other community either. The Qur'an itself does not paint all the people of Musa (AS) alike. In the very next verse Harun (AS) has already warned them (20:90). In 2:52 Allah says that He pardoned them after it, and 7:159 speaks of a community among them who guide by the truth and do justice by it.",
+            "bn": "কথাটা পরিষ্কার করে বলা দরকার। আয়াতটি বর্ণনা করছে সেই সময়ের সেই লোকদের, যারা বাছুরকে গ্রহণ করেছিল, আর তারা কী দেখতে পায়নি সেটা। আজকের ইহুদিদের বিরুদ্ধে এ আয়াত কোনো কিছুরই অনুমতি দেয় না। অবজ্ঞা নয়, সন্দেহ নয়, বহুকাল আগে অন্যরা যা করেছে তার দোষ চাপানোও নয়। অন্য কোনো সম্প্রদায়ের বিরুদ্ধেও নয়। কুরআন নিজেও মূসা (আঃ)-এর জাতির সবাইকে এক রঙে আঁকে না। ঠিক পরের আয়াতেই আছে, হারূন (আঃ) তাদের আগেই সতর্ক করেছিলেন (২০:৯০)। ২:৫২ আয়াতে আল্লাহ বলেন, এরপরও তিনি তাদের ক্ষমা করেছেন। আর ৭:১৫৯ আয়াতে আছে তাদেরই এক দলের কথা, যারা সত্য দিয়ে পথ দেখায় এবং সত্য দিয়েই ইনসাফ করে।"
+          },
+          {
+            "en": "What remains is a pair of checks that I can use on whatever I lean on. When I bring it my real questions, does anything true come back? Can it, by its own power, keep harm from me or bring me good? A job, a skill, a strong friend and a full account are all means, and I can use them with thanks. They cannot carry my deepest hope or my deepest fear. So let me do today what those who took the calf did not do: stop, look and think. Then let me ask Allah for one thing I need, in my own words.",
+            "bn": "বাকি থাকে দুটি পরীক্ষা, যা আমি আমার যেকোনো ভরসার জিনিসের উপর চালাতে পারি। আমার আসল প্রশ্নগুলো নিয়ে গেলে সেখান থেকে সত্য কিছু ফিরে আসে কি? নিজের ক্ষমতায় সেটা কি আমার ক্ষতি ঠেকাতে পারে, ভালো কিছু এনে দিতে পারে? চাকরি, দক্ষতা, শক্তিশালী বন্ধু, ভরা অ্যাকাউন্ট, সবই মাধ্যম। শোকরের সঙ্গে সেগুলো কাজে লাগাই। কিন্তু আমার সবচেয়ে গভীর আশা বা ভয়ের ভার এরা বইতে পারে না। তাই বাছুরকে যারা গ্রহণ করেছিল তারা যা করেনি, আজ আমি তা-ই করি: থামি, দেখি, ভাবি। তারপর নিজের ভাষায় আল্লাহর কাছে চাই এমন একটা জিনিস, যা আমার দরকার।"
+          }
+        ]
+      }
+    ]
+  },
   "20:90": {
     "sections": [
       {
