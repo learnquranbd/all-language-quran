@@ -78141,6 +78141,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "No group will hide what each person chose. Look at what your own circle helps you do, and give up any stubbornness toward the Most Merciful while you can.",
     "lessonBn": "কে কী বেছে নিয়েছিল, কোনো দল তা আড়াল করতে পারবে না। আপনার সঙ্গীরা আপনাকে কোন কাজে সাহায্য করছে তা দেখুন, আর সময় থাকতে দয়াময়ের সামনে সব জেদ ছেড়ে দিন।"
+  },
+  "106:4": {
+    "reflectionEn": "Seven Arabic words close this short surah, and they come down to a plate of food and a night's sleep. He fed them after hunger. He made them safe after fear. Nothing grand is listed, only the two things a person misses first when they are gone. I rarely notice either. The bread is on the table, the lock turns, the street is quiet, and I call that normal. The verse calls it a gift and names the One who gave it. It also turns my eyes to those who have neither tonight. Their hunger does not mean Allah has turned from them, and my full plate does not make me better. Can something of what reached me reach one of them?",
+    "reflectionBn": "আরবিতে সাতটি শব্দে ছোট্ট সূরাটি শেষ হয়। সেই সাত শব্দে আছে এক থালা খাবার আর এক রাতের শান্ত ঘুম। ক্ষুধার পর তিনি তাদের খাইয়েছেন। ভয়ের পর তিনি তাদের নিরাপদ করেছেন। বড় কোনো জিনিসের তালিকা নেই। আছে শুধু সেই দুটি জিনিস, যা হারালে মানুষ সবার আগে টের পায়। অথচ আমার চোখে দুটোর একটিও তেমন পড়ে না। থালায় ভাত আছে, দরজায় খিল পড়ে, রাস্তা শান্ত, আর আমি ভাবি এটাই তো স্বাভাবিক। আয়াতটি একে বলে দান, আর চিনিয়ে দেয় দাতাকে। যাদের আজ রাতে খাবারও নেই, নিরাপত্তাও নেই, তাদের কথাও মনে করিয়ে দেয়। তাদের ক্ষুধার মানে এ নয় যে আল্লাহ তাদের থেকে মুখ ফিরিয়েছেন। আমার ভরা থালাও আমাকে তাদের চেয়ে ভালো বানায় না। আমার কাছে যা পৌঁছেছে, তার কিছুটা কি তাদের একজনের কাছেও পৌঁছাতে পারে?",
+    "pointsEn": [
+      "When did I last thank Allah for an ordinary meal, before the first bite and not only after a feast?",
+      "Which fear did I once carry every night that I no longer carry, and have I thanked Him for its going?",
+      "Who near me is short of food this week, and what could leave my kitchen for theirs?",
+      "Is there anyone who feels less safe because of my temper, my words or my silence?",
+      "When I see people hungry or in danger, do I reach for a reason to blame them, or for a way to help?"
+    ],
+    "pointsBn": [
+      "ভোজের পরে নয়, রোজকার সাদামাটা খাবারের প্রথম লোকমার আগে শেষ কবে আল্লাহর শোকর করেছি?",
+      "এক সময় কোন ভয় নিয়ে রোজ রাতে শুতে যেতাম, যা এখন আর নেই? তা কেটে যাওয়ার জন্য কি তাঁর শোকর করেছি?",
+      "এ সপ্তাহে আমার কাছের কার ঘরে খাবারের টান? আমার রান্নাঘর থেকে কী যেতে পারে তার ঘরে?",
+      "আমার রাগ, আমার কথা বা আমার চুপ থাকার কারণে কেউ কি নিজেকে কম নিরাপদ মনে করে?",
+      "মানুষকে ক্ষুধার্ত বা বিপদে দেখলে আমি কি তাদের দোষ খুঁজি, নাকি সাহায্যের পথ খুঁজি?"
+    ],
+    "lessonEn": "Count a meal and a safe night as gifts from Allah, thank Him by worshipping Him alone, and help someone near you to have both.",
+    "lessonBn": "এক বেলার খাবার আর একটি নিরাপদ রাতকে আল্লাহর দান বলে জানুন। শুধু তাঁরই ইবাদত করে শোকর আদায় করুন, আর কাছের কেউ যেন দুটোই পায়, সে চেষ্টা করুন।"
   }
 };
 

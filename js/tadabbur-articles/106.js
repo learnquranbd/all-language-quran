@@ -470,5 +470,161 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "106:4": {
+    "sections": [
+      {
+        "h": {
+          "en": "Bread and a Quiet Night",
+          "bn": "রুটি আর নিশ্চিন্ত রাত"
+        },
+        "p": [
+          {
+            "en": "Alladhi at'amahum min ju'in wa-amanahum min khawf: who fed them after hunger and made them safe after fear. Seven Arabic words end the surah, and they do not begin a new sentence. Alladhi, who, leans back on the Lord of this House in 106:3. Ibn Kathir reads the two verses as one description: He is the Lord of the House, and He is the One who fed them and made them safe. The command to worship was given there. Here the listener hears who is to be worshipped, told through what He has already done.",
+            "bn": "আল্লাযী আত'আমাহুম মিন জূ'ইন ওয়া আমানাহুম মিন খাওফ: যিনি ক্ষুধার পর তাদের খাইয়েছেন, আর ভয়ের পর তাদের নিরাপদ করেছেন। সাতটি আরবি শব্দে সূরাটি শেষ হয়, তবে এখানে নতুন কোনো বাক্য শুরু হয় না। 'আল্লাযী', অর্থাৎ যিনি, ফিরে তাকায় ১০৬:৩ আয়াতের 'এই ঘরের রব' কথাটির দিকে। ইবন কাসীর দুই আয়াতকে একই পরিচয় হিসেবে পড়েন: তিনিই ঘরের রব, আর তিনিই তাদের খাইয়েছেন ও নিরাপদ করেছেন। ইবাদতের আদেশ আগের আয়াতেই এসেছে। কার ইবাদত, এখানে তা চেনানো হচ্ছে তাঁর করা কাজ দিয়ে।"
+          },
+          {
+            "en": "The two halves are built alike. Each has something He did, the people He did it for, and the trouble they had known: fed them, hunger; made them safe, fear. Neither half says how. The ilaf and the roads are told in the reflections on 106:1 and 106:2, the House and the command in the one on 106:3. What is left for this verse is what the commentators asked of it. Which hunger was this, which fear, and by what means did food and safety come?",
+            "bn": "আয়াতের দুই অংশের গড়ন একই রকম। দুটিতেই আছে তিনি কী করলেন, কাদের জন্য করলেন, আর তারা কোন কষ্ট চিনত। খাওয়ালেন, সামনে ছিল ক্ষুধা। নিরাপদ করলেন, সামনে ছিল ভয়। কীভাবে, তা কোনো অংশই বলে না। ঈলাফ আর সফরের পথের কথা আছে ১০৬:১ ও ১০৬:২ আয়াতের লেখায়, ঘর আর আদেশের কথা ১০৬:৩ আয়াতের লেখায়। এ আয়াতের জন্য থাকে তাফসীরকারদের প্রশ্নগুলো। এ কোন ক্ষুধা, কোন ভয়? খাবার আর নিরাপত্তা এলই বা কোন পথে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Small Word for After",
+          "bn": "ছোট্ট শব্দে 'পরে'"
+        },
+        "p": [
+          {
+            "en": "The word between each gift and each trouble is min. Al-Qurtubi opens it with a short phrase: min ju', that is, after hunger. Al-Baghawi says the same and adds the means, by the carrying of provisions to Makkah. Ma'arif al-Qur'an, in its English, puts against: food against hunger, security against fear. The first wording remembers a time when they had gone hungry. The second sets the food in front of the hunger, as something that holds it off. Both keep the trouble in view beside the gift.",
+            "bn": "প্রতিটি দান আর প্রতিটি কষ্টের মাঝখানে বসে আছে 'মিন'। কুরতুবী অল্প কথায় এর অর্থ খোলেন: মিন জূ', অর্থাৎ ক্ষুধার পরে। বাগাভীও তা-ই বলেন, সঙ্গে জানান কীভাবে: মক্কায় রসদ বয়ে আনার মাধ্যমে। মাআরিফুল কুরআনের ইংরেজিতে কথাটা দাঁড়ায় ক্ষুধার বিপরীতে খাবার, ভয়ের বিপরীতে নিরাপত্তা। প্রথম অর্থে মনে পড়ে সেই দিনের কথা, যখন তারা না খেয়ে থেকেছে। দ্বিতীয় অর্থে খাবার দাঁড়ায় ক্ষুধার সামনে, তাকে ঠেকিয়ে রাখে। দুই অর্থেই দানের পাশে কষ্টটা চোখে থাকে।"
+          },
+          {
+            "en": "The Muyassar measures the trouble: He fed them from a severe hunger, it says, and made them safe from a great terror and fear. The verse itself says only hunger and fear, and leaves their size unstated. On the Muyassar's reading this was no second helping for people already full. Al-Baghawi passes on, through 'Ata' from Ibn 'Abbas (RA), that they had been in hardship and famine until Hashim brought them together on the two journeys. That story, and how the gains were shared out, is in the reflection on 106:2.",
+            "bn": "মুয়াসসার কষ্টের মাপটাও বলে দেয়: তিনি তাদের খাইয়েছেন কঠিন ক্ষুধা থেকে, আর নিরাপদ করেছেন বিরাট আতঙ্ক ও ভয় থেকে। আয়াতে আছে শুধু ক্ষুধা আর ভয়, কত বড় তা বলা নেই। মুয়াসসারের অর্থে এ কোনো ভরা পেটের উপর বাড়তি খাবার নয়। বাগাভী আতার সূত্রে ইবন আব্বাস (রাঃ) থেকে জানান, তারা কষ্ট আর অনাহারে ছিল, যতদিন না হাশিম তাদের দুই সফরে একজোট করলেন। সেই কাহিনি, আর লাভ কীভাবে ভাগ হতো, তা আছে ১০৬:২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Asked For Before They Were Born",
+          "bn": "জন্মের আগেই চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Which act of feeding is meant? The first answer at-Tabari gives goes back to a prayer. With his chain to Ibn 'Abbas (RA), he explains that the ones fed are Quraysh, the people of Makkah, and that it came by the supplication of Ibrahim (AS), where he said: and provide them with fruits. For the safety he gives the same source, where Ibrahim (AS) said: my Lord, make this city secure. Those are words of 14:37 and 14:35. Al-Qurtubi has the same answer from Ibn 'Abbas, and there the wording is that of 2:126, which asks for safety and fruits together.",
+            "bn": "কোন খাওয়ানোর কথা বলা হচ্ছে? তাবারীর আনা প্রথম উত্তরটি পৌঁছায় এক দোয়ায়। ইবন আব্বাস (রাঃ) পর্যন্ত নিজের সনদে তিনি জানান, যাদের খাওয়ানো হয়েছে তারা কুরাইশ, মক্কার লোক। আর তা এসেছে ইবরাহীম (আঃ)-এর দোয়ায়, যেখানে তিনি বলেছিলেন: আর তাদের ফলমূল থেকে রিজিক দিন। নিরাপত্তার উৎসও একই, যেখানে ইবরাহীম (আঃ) বলেছিলেন: হে আমার রব, এই শহরকে নিরাপদ করুন। কথাগুলো ১৪:৩৭ ও ১৪:৩৫ আয়াতের। কুরতুবীও ইবন আব্বাস থেকে একই উত্তর আনেন, তবে সেখানে দোয়ার শব্দ ২:১২৬ আয়াতের, যেখানে নিরাপত্তা আর ফলমূল একসঙ্গে চাওয়া হয়েছে।"
+          },
+          {
+            "en": "In 2:126 safety is asked for first and fruits second. In 106:4 the answer is told the other way round, food and then safety. The commentaries read here do not remark on the order, so it is only noted. What the reading of Ibn 'Abbas (RA) does say is that a meal in Makkah had a history. Someone had asked for it long before, for descendants he would never meet. The reflections on 14:35 and 14:37 tell of him and of the valley without crops. Here his prayer is seen from its far end, by the people eating from it.",
+            "bn": "২:১২৬ আয়াতে আগে চাওয়া হয়েছে নিরাপত্তা, পরে ফলমূল। ১০৬:৪ আয়াতে জবাবটা আসে উল্টো ক্রমে, আগে খাবার, পরে নিরাপত্তা। এখানে পড়া তাফসীরগুলো এই ক্রম নিয়ে কিছু বলে না, তাই কথাটা শুধু জানিয়ে রাখা হলো। তবে ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা থেকে বোঝা যায়, মক্কার এক বেলা খাবারেরও একটা ইতিহাস আছে। বহু আগে একজন তা চেয়ে রেখেছিলেন এমন বংশধরদের জন্য, যাদের সঙ্গে তাঁর কোনোদিন দেখা হবে না। তাঁর কথা আর ফসলহীন উপত্যকার কথা আছে ১৪:৩৫ ও ১৪:৩৭ আয়াতের লেখায়। এখানে সেই দোয়াকে দেখা যায় অন্য প্রান্ত থেকে, যারা তার ফল খাচ্ছে তাদের দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ships Mistaken for War",
+          "bn": "জাহাজ দেখে যুদ্ধের ভয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi adds a story under the words it was said, with no name attached. Travelling in winter and summer became hard on Quraysh. So Allah put it into the hearts of the Abyssinians to carry food to them in ships. Quraysh were afraid of them, thinking they had come to fight, and went out to them on their guard. What they found was food: the Abyssinians had brought it and came to their relief with provisions. After that the people of Makkah would go out to Jeddah with camels and donkeys, two nights' distance, and buy food.",
+            "bn": "কুরতুবী 'বলা হয়েছে' কথাটি দিয়ে একটি কাহিনি আনেন, কারও নাম দেন না। শীত আর গ্রীষ্মের সফর কুরাইশের জন্য কষ্টের হয়ে উঠেছিল। আল্লাহ তখন হাবশার লোকদের মনে জাগিয়ে দিলেন, তারা যেন জাহাজে করে ওদের কাছে খাবার নিয়ে যায়। কুরাইশ তাদের ভয় পেল, ভাবল ওরা যুদ্ধ করতে এসেছে। তাই সাবধান হয়ে এগিয়ে গেল। গিয়ে দেখে, ওরা এনেছে খাবার, রসদ দিয়ে তাদের কষ্ট দূর করতে এসেছে। এরপর মক্কার লোকেরা উট আর গাধা নিয়ে জেদ্দায় যেত, দুই রাতের পথ, আর সেখান থেকে খাবার কিনত।"
+          },
+          {
+            "en": "Al-Qurtubi does not choose this account. Yet it holds both halves of the verse in one scene: people in need, people in fear, and one discovery that eases both. Al-A'mash, whom al-Qurtubi cites further on, took the fear of this verse to be fear of the Abyssinians with the elephant; the reflection on 105:5 tells how that ended. In this story bread comes from the same people. No nation is fixed for ever in the part that some of its men once played.",
+            "bn": "কুরতুবী এ বর্ণনাকে বেছে নেন না। তবু আয়াতের দুই অংশই এখানে এক দৃশ্যে ধরা পড়ে: অভাবী মানুষ, ভীত মানুষ, আর এমন এক আবিষ্কার যা দুটোকেই হালকা করে দেয়। কুরতুবী একটু পরে আমাশের কথা আনেন, যাঁর মতে এ আয়াতের ভয় হলো হাতি নিয়ে আসা হাবশার বাহিনীর ভয়। তার পরিণতি আছে ১০৫:৫ আয়াতের লেখায়। আর এ কাহিনিতে সেই একই জাতির হাত থেকে আসে খাবার। কোনো জাতির কিছু লোক একদিন যা করেছে, গোটা জাতি চিরকাল তাতেই আটকে থাকে না।"
+          },
+          {
+            "en": "Another account, also under it was said, belongs to the Prophet's ﷺ own time: a drought struck Quraysh after they denied him, they asked him to pray for them, and when he did, Tabala and Jurash in Yemen grew green and food was carried to Makkah. Al-Qurtubi names no collector for this telling. The famine itself is in al-Bukhari, and the reflections on 16:112 and 44:13 give it from there.",
+            "bn": "আরেকটি বর্ণনাও আসে 'বলা হয়েছে' দিয়ে, আর তা নবী ﷺ-এর নিজের সময়ের। কুরাইশ তাঁকে অস্বীকার করার পর তাদের উপর খরা নেমে আসে। তারা তাঁর কাছে দোয়া চায়। তিনি দোয়া করলে ইয়েমেনের তাবালা ও জুরাশ সবুজ হয়ে ওঠে, আর মক্কায় খাবার আসে। এ বর্ণনা কোন হাদীসগ্রন্থের, কুরতুবী তা বলেন না। দুর্ভিক্ষের কথাটি বুখারীতে আছে, ১৬:১১২ ও ৪৪:১৩ আয়াতের লেখায় তা সেখান থেকেই দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word Set Him Free",
+          "bn": "এক শব্দে ছাড়া পাওয়া"
+        },
+        "p": [
+          {
+            "en": "On the fear, at-Tabari says, the interpreters differed. Some took it as what anyone outside the sanctuary had to fear: raids, wars, fighting, and the things the Arabs feared from each other. Mujahid says He made them safe from every enemy in their sanctuary. Ibn Zayd says the Arabs used to raid each other and take captives, and Quraysh were safe from that because of the Haram. He then recited 28:57, where a secure sanctuary and the fruits of every thing stand side by side.",
+            "bn": "ভয়টা কিসের, তা নিয়ে তাবারীর কথায় মুফাসসিরদের মতভেদ আছে। কারও কারও মতে, হারামের বাইরের মানুষকে যা কিছুর ভয়ে থাকতে হতো, এ সেই ভয়: হামলা, যুদ্ধ, লড়াই, আর আরবরা একে অন্যের কাছ থেকে যা যা আশঙ্কা করত। মুজাহিদ বলেন, নিজেদের হারামে তিনি তাদের সব শত্রু থেকে নিরাপদ করেছেন। ইবন যায়দ বলেন, আরবরা একে অন্যের উপর হামলা করত, বন্দী করে নিয়ে যেত, আর হারামের কারণে কুরাইশ তা থেকে নিরাপদ ছিল। এরপর তিনি পড়েন ২৮:৫৭। সেখানে নিরাপদ হারাম আর সব কিছুর ফলমূল পাশাপাশি আছে।"
+          },
+          {
+            "en": "Qatada follows the safety out onto the road. The people of Makkah traded in winter and summer, safe among the Arabs, while others could not do so for fear. If any of their men was caught among some Arab tribe and it was said that he was hirmi, a man of the Haram, he and his property were let go, out of reverence for the place. The reflection on 29:67 tells of those who had no such word to say.",
+            "bn": "কাতাদা এই নিরাপত্তাকে দেখেন পথের উপরেও। মক্কার লোকেরা শীতে আর গ্রীষ্মে ব্যবসা করত, আরবদের মধ্যে নিরাপদে চলত। অন্যরা ভয়ে তা পারত না। তাদের কেউ কোনো আরব গোত্রের হাতে পড়লে যদি বলা হতো, লোকটি 'হিরমী', অর্থাৎ হারামের মানুষ, তবে সেই জায়গার সম্মানে তাকে আর তার মাল ছেড়ে দেওয়া হতো। বলার মতো এমন কোনো শব্দ যাদের ছিল না, তাদের কথা আছে ২৯:৬৭ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Fear Is Illness",
+          "bn": "ভয় যখন রোগের"
+        },
+        "p": [
+          {
+            "en": "Others gave the fear a different name: judham, the disease usually rendered as leprosy. At-Tabari has this from ad-Dahhak, from Waki', and through another chain from Ibn 'Abbas (RA), whose name therefore stands beside both answers. From Sufyan he has a wider form, leprosy and other things. Al-Baghawi names ad-Dahhak, ar-Rabi' and Sufyan for it, and al-Qurtubi adds Sharik. In both of them the sense is that this disease would not strike Quraysh in their own town.",
+            "bn": "অন্যরা ভয়টির আরেক নাম দিয়েছেন: জুযাম, সাধারণত যার অনুবাদ করা হয় কুষ্ঠরোগ। তাবারী এ কথা আনেন দাহহাক থেকে, ওয়াকী থেকে, আর ভিন্ন এক সনদে ইবন আব্বাস (রাঃ) থেকে। তাই দুই উত্তরের পাশেই ইবন আব্বাসের নাম আছে। সুফিয়ান থেকে তিনি আনেন আরও খোলা একটি কথা: কুষ্ঠরোগ এবং অন্য কিছুও। বাগাভী এ মতের জন্য নাম নেন দাহহাক, রাবী ও সুফিয়ানের, কুরতুবী যোগ করেন শারীকের নাম। দুজনের কাছেই অর্থটা এই: নিজেদের শহরে কুরাইশকে এ রোগ ধরত না।"
+          },
+          {
+            "en": "This is a report about what one people were spared in one time. It is no medical statement about any city, and it says nothing against a person who is ill. Nobody should read a disease as proof that Allah is displeased with the one who carries it. What these early voices do show is that the dread of illness was counted among the real fears. Someone waiting for a test result, or worn down by a long sickness, is not far from this verse, and is owed company rather than distance.",
+            "bn": "একটি জাতি এক সময়ে কী থেকে রেহাই পেয়েছিল, এ তারই বর্ণনা। কোনো শহর সম্পর্কে এ কোনো চিকিৎসার কথা নয়, আর অসুস্থ মানুষের বিরুদ্ধেও এতে কিছু নেই। কারও রোগ দেখে আল্লাহ তার উপর নারাজ, এমন সিদ্ধান্তে যাওয়া কারও উচিত নয়। তবে প্রথম যুগের এই কথাগুলো একটা জিনিস দেখায়: রোগের ভয়কেও তাঁরা সত্যিকারের ভয় বলে গুনেছেন। যে মানুষ পরীক্ষার রিপোর্টের অপেক্ষায় আছে, কিংবা দীর্ঘ অসুখে ক্লান্ত, সে এ আয়াত থেকে দূরে নয়। তার প্রাপ্য সঙ্গ, দূরত্ব নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safe From Both Fears",
+          "bn": "দুই ভয় থেকেই নিরাপদ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari settles the matter by refusing to narrow the word. Allah has told us that He made them safe from fear. An enemy is feared, and leprosy is feared. He did not single out safety from the enemy without the disease, nor from the disease without the enemy; He made the statement general. So the right course, at-Tabari says, is to leave it general as He did, and to say that He made them safe from both. Al-Qurtubi lists further views, one of them that they were spared having to take pacts from kings, and ends in the same place: Allah knows best, and the wording is general.",
+            "bn": "তাবারী বিষয়টির মীমাংসা করেন শব্দটিকে ছোট করতে রাজি না হয়ে। আল্লাহ জানিয়েছেন, তিনি তাদের ভয় থেকে নিরাপদ করেছেন। শত্রুকে মানুষ ভয় পায়, কুষ্ঠরোগকেও ভয় পায়। তিনি রোগ বাদ দিয়ে শুধু শত্রুর কথা বলেননি, শত্রু বাদ দিয়ে শুধু রোগের কথাও বলেননি। কথাটা রেখেছেন ব্যাপক। তাবারীর মতে তাই সঠিক হলো একে তেমনই ব্যাপক রাখা, আর বলা যে তিনি দুটো থেকেই তাদের নিরাপদ করেছেন। কুরতুবী আরও কয়েকটি মত আনেন। তার একটি হলো, রাজাদের কাছ থেকে চুক্তি নেওয়ার ঝামেলা থেকে তারা রেহাই পেয়েছিল। শেষে তিনিও একই জায়গায় থামেন: আল্লাহই ভালো জানেন, আর শব্দটি ব্যাপক।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an hears the same breadth. The verse, it says, gathers all that Quraysh needed to live happily and at peace: fruit and food of every kind through the year, and security from enemies and robbers. It then carries the second gift further, to security from punishment in the Hereafter, for those who met the conditions of faith. It also relates that some later scholars recited this surah in times of fear and found it of help. It gives this as their experience, cites no hadith for it, and so it is no promise.",
+            "bn": "মাআরিফুল কুরআনও আয়াতে এই ব্যাপকতা দেখে। তার কথায়, সুখে-শান্তিতে বাঁচতে কুরাইশের যা যা দরকার ছিল, আয়াতটি তার সবই এক জায়গায় এনেছে: সারা বছর সব রকম ফল আর খাবার, সঙ্গে শত্রু আর ডাকাতের হাত থেকে নিরাপত্তা। দ্বিতীয় দানটিকে সে আরও দূরে নিয়ে যায়, আখিরাতের শাস্তি থেকে নিরাপত্তা পর্যন্ত, যারা ঈমানের শর্ত পূরণ করেছে তাদের জন্য। পরের যুগের কয়েকজন আলেম ভয়ের সময় এ সূরা পড়ে উপকার পেয়েছেন, এ কথাও সেখানে আছে। কথাটা এসেছে তাঁদের অভিজ্ঞতা হিসেবে, কোনো হাদীস দেওয়া হয়নি। তাই একে প্রতিশ্রুতি বলে ধরা যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Lord of Every Other House",
+          "bn": "বাকি সব ঘরেরও রব"
+        },
+        "p": [
+          {
+            "en": "What do the two gifts ask for? As-Sa'di answers simply. Plentiful provision and safety from what is feared are among the greatest of worldly favours, and they call for thanks to Allah. Then his commentary itself turns into thanks: to You, O Allah, belong praise and gratitude for Your favours, the outward and the inward. His last remark looks back to 106:3. Allah tied His lordship to the House because of its merit and honour, he says; otherwise He is the Lord of every thing. A reader far from Makkah, at another table and behind another door, has the same Lord to thank.",
+            "bn": "এ দুটি দান কী চায়? সা'দীর উত্তর সহজ। প্রচুর রিজিক আর ভয়ের জিনিস থেকে নিরাপত্তা দুনিয়ার সবচেয়ে বড় নিয়ামতগুলোর মধ্যে পড়ে, আর তার জন্য আল্লাহর শোকর করতে হয়। এরপর তাঁর তাফসীর নিজেই শোকর হয়ে ওঠে: হে আল্লাহ, আপনার প্রকাশ্য ও গোপন সব নিয়ামতের জন্য প্রশংসা আর শোকর আপনারই। শেষ কথায় তিনি ফিরে তাকান ১০৬:৩ আয়াতের দিকে। আল্লাহ বিশেষ করে এই ঘরের রব বলে নিজের পরিচয় দিয়েছেন ঘরটির মর্যাদা আর সম্মানের কারণে। নইলে তিনি তো সব কিছুরই রব। মক্কা থেকে বহু দূরে, অন্য এক থালার সামনে, অন্য এক দরজার ভেতরে যে পাঠক বসে আছেন, শোকর করার জন্য তাঁরও সেই একই রব।"
+          },
+          {
+            "en": "Ibn Kathir reads the gifts as the reason behind the command. He favoured them with safety and with ease of living, so let them give their worship to Him alone, with no partner, and worship no idol or rival besides Him. Ibn Kathir then cites 16:112 on a town that lost both gifts; the reflections on 106:3 and 16:112 treat that passage.",
+            "bn": "ইবন কাসীর দান দুটিকে পড়েন আদেশের কারণ হিসেবে। তিনি তাদের নিরাপত্তা দিয়েছেন, জীবিকা সহজ করেছেন। তাই তারা যেন শুধু তাঁরই ইবাদত করে, কাউকে শরীক না করে, তাঁকে ছেড়ে কোনো মূর্তি বা প্রতিপক্ষের পূজা না করে। এরপর ইবন কাসীর আনেন ১৬:১১২, এমন এক জনপদের কথা যা দুটি দানই হারিয়েছিল। সেই আয়াতের কথা আছে ১০৬:৩ ও ১৬:১১২ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Whoever Has Neither Tonight",
+          "bn": "আজ রাতে যার দুটোই নেই"
+        },
+        "p": [
+          {
+            "en": "Many people tonight have no food, or no safe place to sleep. This verse passes no sentence on them. It tells what Allah gave one people, and it licenses nothing against any living person or community and calls no one's hunger a punishment. In 2:155 Allah tells the believers that He will test them with something of fear and hunger, the two words of this verse, and then gives good news to the patient. Whoever is hungry or afraid can turn this verse into a prayer: You fed them and made them safe; feed us, and make us safe.",
+            "bn": "আজ রাতে বহু মানুষের খাবার নেই, কিংবা নিরাপদে ঘুমানোর জায়গা নেই। এ আয়াত তাদের বিরুদ্ধে কোনো রায় দেয় না। আল্লাহ একটি জাতিকে কী দিয়েছিলেন, আয়াতটি তা-ই জানায়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এর জোরে কারও ক্ষুধাকে শাস্তি বলা যায় না। ২:১৫৫ আয়াতে আল্লাহ মুমিনদেরই বলেন, তিনি তাদের কিছুটা ভয় আর ক্ষুধা দিয়ে পরীক্ষা করবেন। এ আয়াতের সেই দুটি শব্দই সেখানে আছে। তারপর আসে ধৈর্যশীলদের জন্য সুসংবাদ। যে ক্ষুধার্ত বা ভীত, সে এ আয়াতকেই দোয়া বানিয়ে নিতে পারে: আপনি তাদের খাইয়েছেন, নিরাপদ করেছেন; আমাদেরও খাওয়ান, আমাদেরও নিরাপদ করুন।"
+          },
+          {
+            "en": "Whoever has both has something to pass on. The next surah speaks of one who does not urge the feeding of the poor (107:3). Two reports on the surah in Ibn Kathir carry no grading, so they are only mentioned here. Two general narrations, not tied to it, sit close to its gifts. On food, al-Bukhari (5392) has from Abu Hurayra (RA): \"The food for two persons is sufficient for three, and the food of three persons is sufficient for four persons.\"",
+            "bn": "যার দুটোই আছে, তার কাছে অন্যকে দেওয়ার মতো কিছু আছে। পরের সূরা এমন একজনের কথা বলে, যে মিসকীনকে খাওয়াতে উৎসাহ দেয় না (১০৭:৩)। ইবন কাসীর সূরাটি নিয়ে দুটি বর্ণনা আনেন, তবে সেগুলোর মান বলেন না, তাই এখানে শুধু উল্লেখ করা হলো। আয়াতের সঙ্গে জোড়া নয় এমন দুটি সাধারণ বর্ণনা এর দুই দানের খুব কাছের। খাবার নিয়ে বুখারীতে (৫৩৯২) আবু হুরায়রা (রাঃ) থেকে আছে: \"দুজনের খাবার তিনজনের জন্য যথেষ্ট, আর তিনজনের খাবার চারজনের জন্য যথেষ্ট।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "On fear, Abu Dawud (5004) records, without giving a grading: \"The Companions of the Prophet ﷺ told us that they were travelling with the Prophet ﷺ. A man of them slept, and one of them went to the rope which he had with him. He took it, by which he was frightened. The Prophet ﷺ said: It is not lawful for a Muslim that he frightens a Muslim.\" The narration names a Muslim. The verse speaks of people who were fed and kept safe and then called to worship. To leave any neighbour fed and unafraid is one way of thanking Him.",
+            "bn": "ভয় নিয়ে আবু দাউদ (৫০০৪) একটি বর্ণনা এনেছেন, কোনো মান উল্লেখ করেননি: \"নবী ﷺ-এর সাহাবীরা আমাদের জানিয়েছেন, তাঁরা নবী ﷺ-এর সঙ্গে সফরে ছিলেন। তাঁদের একজন ঘুমিয়ে পড়লেন। আরেকজন গিয়ে তাঁর সঙ্গে থাকা একটি দড়ি নিলেন, এতে তিনি চমকে ভয় পেলেন। তখন নবী ﷺ বললেন: কোনো মুসলিমের জন্য অন্য মুসলিমকে ভয় দেখানো বৈধ নয়।\" (আমাদের অনুবাদ) বর্ণনায় মুসলিমের কথা আছে। আর আয়াতটি বলে এমন মানুষের কথা, যাদের খাওয়ানো হয়েছে, নিরাপদ রাখা হয়েছে, তারপর ইবাদতের দিকে ডাকা হয়েছে। যেকোনো প্রতিবেশীর পেটে খাবার আর মনে স্বস্তি পৌঁছে দেওয়াও তাঁর শোকর করার এক পথ।"
+          }
+        ]
+      }
+    ]
   }
 });
