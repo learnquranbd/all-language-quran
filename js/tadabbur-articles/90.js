@@ -903,6 +903,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "90:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Not a Word for Walking",
+          "bn": "এ ক্রিয়া হাঁটার নয়"
+        },
+        "p": [
+          {
+            "en": "Fa-la qtahama al-'aqabah: yet he has not broken through the steep pass. The verse is three Arabic words, and its verb comes from the root q-h-m. Al-Qurtubi defines iqtiham as throwing oneself into a thing without stopping to deliberate. The words he lists beside it are all rough ones. A horse does this to its rider when it throws him on his face. Al-quhmah is a place of ruin, or a year of severe drought. Al-quham are the hard stretches of a road.",
+            "bn": "ফালাক তাহামাল আকাবাহ: অথচ সে দুর্গম গিরিপথে ঝাঁপ দিয়ে তা পার হলো না। আরবিতে আয়াতটি তিনটি শব্দের, আর এর ক্রিয়ার ধাতু ক-হ-ম। কুরতুবীর সংজ্ঞায় ইকতিহাম মানে আগপাছ না ভেবে নিজেকে কোনো কিছুর মধ্যে ছুড়ে দেওয়া। পাশাপাশি তিনি এ ধাতুর আরও যেসব শব্দ আনেন, সবগুলোতেই রুক্ষতা আছে। ঘোড়া যখন সওয়ারিকে মুখ থুবড়ে ফেলে দেয়, তখনো এই ধাতু। কুহমাহ মানে ধ্বংসের জায়গা, আবার ভয়াবহ খরার বছরও। আর কুহাম হলো রাস্তার কঠিন অংশগুলো।"
+          },
+          {
+            "en": "Other commentators keep the force and change the picture. Al-Baghawi says iqtiham is entering into a severe matter. Tantawi, in al-Tafsir al-Wasit, says it is entering with intensity, and gives an example: soldiers are said to do it when they enter enemy land with strength and speed, paying no heed to the risks. Ibn Kathir's gloss is a single word, entered. At-Tabari follows the movement to its end: he did not mount the pass, so as to cross it and gain it.",
+            "bn": "অন্য তাফসীরকারেরা জোরটা ঠিক রাখেন, ছবিটা বদলান। বাগাভী বলেন, ইকতিহাম মানে কঠিন কোনো ব্যাপারে ঢুকে পড়া। তানতাবী তাঁর আত-তাফসীরুল ওয়াসীতে বলেন, তীব্রতার সঙ্গে ঢোকা। উদাহরণও দেন: সৈন্যরা যখন বিপদের পরোয়া না করে শক্তি আর গতি নিয়ে শত্রুর জমিনে ঢোকে, তখন এই শব্দ বলা হয়। ইবন কাসীর অর্থ করেন এক শব্দে: প্রবেশ করল। তাবারী চলাটাকে শেষ পর্যন্ত নিয়ে যান: সে গিরিপথে চড়ল না, যাতে তা পাড়ি দিয়ে জয় করে নিতে পারে।"
+          },
+          {
+            "en": "A reader's remark follows. The man's failure is not described as ignorance or as a wrong turn. He is not said to have climbed and slipped. He never went in. The verb asks for a moment when weighing stops and the body moves, and that moment did not come. This is no praise of recklessness, since the deeds named from 90:13 onward are exact and sensible. It is a word about the hesitation that outlives every good reason for it.",
+            "bn": "এবার পাঠক হিসেবে একটা কথা। লোকটির ব্যর্থতাকে অজ্ঞতা বলা হয়নি, ভুল মোড় নেওয়াও বলা হয়নি। সে উঠতে গিয়ে পা পিছলে পড়েছে, এমনও নয়। সে ঢোকেইনি। ক্রিয়াটি এমন এক মুহূর্ত চায়, যখন হিসাব কষা থামে আর শরীর নড়ে ওঠে। সেই মুহূর্ত তার জীবনে এল না। এতে বেপরোয়া হওয়ার প্রশংসা নেই, কারণ ৯০:১৩ থেকে যে কাজগুলোর নাম আসে সেগুলো সুনির্দিষ্ট আর বিবেচনার কাজ। কথাটা সেই দ্বিধা নিয়ে, যার পেছনে আর কোনো যুক্তি বাকি নেই, তবু দ্বিধাটা থেকে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Climb and a Shelter",
+          "bn": "চড়াইও বটে, আশ্রয়ও বটে"
+        },
+        "p": [
+          {
+            "en": "What is an 'aqabah? Tantawi says that at its origin the word means a rugged road in a mountain. Ma'arif al-Qur'an gives it a wider range: a hill, a high place or a steep road, and also the low ground between two mountains, a valley. It then describes a use for such ground. A man pursued by an enemy saves himself by climbing to the summit, or escapes by going down into the valley. In the same way, it says, righteous deeds save a person from the punishment of the Hereafter.",
+            "bn": "আকাবাহ আসলে কী? তানতাবী বলেন, মূলে শব্দটির অর্থ পাহাড়ের বন্ধুর পথ। মাআরিফুল কুরআন অর্থটা আরও ছড়িয়ে দেয়: টিলা, উঁচু জায়গা বা খাড়া পথ, আবার দুই পাহাড়ের মাঝের নিচু জমি, অর্থাৎ উপত্যকাও। তারপর এমন জায়গা কী কাজে লাগে তা বলে। শত্রু যাকে তাড়া করছে, সে চূড়ায় উঠে নিজেকে বাঁচায়, কিংবা উপত্যকায় নেমে পালায়। মাআরিফ বলে, নেক আমলও তেমনি মানুষকে আখিরাতের শাস্তি থেকে বাঁচায়।"
+          },
+          {
+            "en": "Set side by side, the two explanations show two faces of one mountain. Seen from below it is rugged, and the word warns of the cost. Seen by someone being chased it is the safest place in sight. The Muyassar puts cost and safety into one short sentence: why then did he not get past the hardship of the Hereafter by spending his wealth, and so be safe? Al-Qurtubi's opening line ends on the same word, fa-ya'man, so that he would be safe. The climb was also the way out.",
+            "bn": "দুটি ব্যাখ্যা পাশাপাশি রাখলে একই পাহাড়ের দুই চেহারা দেখা যায়। নিচ থেকে তাকালে তা বন্ধুর, শব্দটা তখন কষ্টের কথা জানিয়ে দেয়। আর যাকে কেউ তাড়া করছে, তার চোখে সেটাই সবচেয়ে নিরাপদ জায়গা। মুয়াসসার কষ্ট আর নিরাপত্তা দুটোকেই এক ছোট বাক্যে আনে: তবে কেন সে নিজের সম্পদ খরচ করে আখিরাতের কষ্ট পার হলো না, তাহলে তো নিরাপদ হয়ে যেত? কুরতুবীর প্রথম বাক্যও শেষ হয় একই শব্দে, ফা-ইয়া'মান, অর্থাৎ যাতে সে নিরাপদ হয়। এই চড়াই ছিল বাঁচার রাস্তাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "So Why Not, After All This",
+          "bn": "এত কিছু পেয়েও কেন নয়"
+        },
+        "p": [
+          {
+            "en": "The verse opens with fa, a single letter that ties it to what came before. Tantawi says the letter builds this sentence on the ones preceding it, and he spells out the joined meaning: We gave the man two eyes, a tongue and two lips, and showed him the two ways, so why, after all these blessings, did he not do what pleases Us? The aim of the verse, in his words, is to urge people to do good in place of evil. The gifts of 90:8 to 90:10 thus become the first half of a question.",
+            "bn": "আয়াতের শুরুতে ফা, মাত্র একটি হরফ, যা একে আগের কথার সঙ্গে বেঁধে দেয়। তানতাবী বলেন, এই হরফ বাক্যটিকে দাঁড় করায় আগের বাক্যগুলোর উপর। জোড়া লাগানো অর্থটাও তিনি খুলে বলেন: আমি মানুষকে দুটি চোখ, জিহ্বা আর দুটি ঠোঁট দিলাম, দুটি পথও দেখালাম। এত নিয়ামতের পরও সে কেন এমন কাজ করল না, যাতে আমি সন্তুষ্ট হই? তাঁর কথায়, আয়াতের উদ্দেশ্য মন্দের বদলে ভালো কাজে উৎসাহ দেওয়া। ৯০:৮ থেকে ৯০:১০ আয়াতের দানগুলো এভাবে হয়ে যায় একটা প্রশ্নের প্রথম অর্ধেক।"
+          },
+          {
+            "en": "He then quotes az-Zamakhshari, the author of al-Kashshaf, who hears a statement where others hear a question, and yet makes the same link: he did not give thanks for those favours through righteous deeds. On this account the steep pass is what gratitude looks like once it leaves the tongue. The reflection on 90:8 carries as-Sa'di's similar remark about what such gifts demand, and the one on 90:10 follows the two high roads. What 90:11 adds is the verdict. The eyes saw, the roads were plain, and the feet stayed where they were.",
+            "bn": "এরপর তিনি কাশশাফের লেখক যামাখশারীর কথা আনেন। অন্যরা যেখানে প্রশ্ন শোনেন, তিনি সেখানে শোনেন বিবৃতি, তবু যোগসূত্রটা একই রাখেন: নেক আমল দিয়ে সে ওইসব নিয়ামতের শোকর আদায় করল না। এভাবে দেখলে শোকর যখন মুখ ছেড়ে কাজে নামে, তখন তার চেহারাই হলো এই দুর্গম গিরিপথ। এমন দান মানুষের কাছে কী দাবি করে, সে বিষয়ে সা'দীর কাছাকাছি একটি কথা আছে ৯০:৮ আয়াতের আলোচনায়। আর দুই উঁচু পথের কথা আছে ৯০:১০-এর আলোচনায়। ৯০:১১ যোগ করে রায়টুকু। চোখ দেখেছে, পথও স্পষ্ট ছিল, কিন্তু পা দুটো নড়েনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Denied, Asked, or Wished",
+          "bn": "অস্বীকার, প্রশ্ন, না বদদোয়া"
+        },
+        "p": [
+          {
+            "en": "How should fa-la be heard? At-Tabari's own paraphrase and as-Sa'di's are plain denials: he did not. Ibn Zayd heard a question, and at-Tabari preserves his words: did he not take the road from which come rescue and good? Al-Baghawi ascribes that reading to Ibn Zayd and a group, and the Muyassar follows it. Al-Qurtubi adds a third, with it is said and no name: the words run like a prayer against someone, may he not be saved. The reflection on 90:12 gives the grammar and the witnesses for each.",
+            "bn": "ফালা শব্দটা কীভাবে শুনব? তাবারীর নিজের ব্যাখ্যা আর সা'দীর ব্যাখ্যা সোজাসুজি অস্বীকৃতি: সে করেনি। ইবন যায়দ শুনেছেন প্রশ্ন, তাবারী তাঁর কথা ধরে রেখেছেন: সে কি সেই পথ ধরল না, যে পথে আছে মুক্তি আর কল্যাণ? বাগাভী এই পাঠকে ইবন যায়দ ও একদল আলেমের বলে জানান, মুয়াসসারও এ পথেই চলে। কুরতুবী তৃতীয় একটি মত আনেন 'বলা হয়' বলে, কারও নাম না নিয়ে: কথাটা কারও বিরুদ্ধে দোয়ার মতো, সে যেন রক্ষা না পায়। প্রতিটির ব্যাকরণ আর সাক্ষ্য আছে ৯০:১২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Those who hear a denial must explain why la comes only once, since Arabic usually repeats it in such a place. What they supply differs. At-Tabari fills the gap with the deeds that follow: he did not do this, nor this, nor this. Az-Zamakhshari, as Tantawi quotes him, does likewise: he neither freed a neck nor fed a needy person. Al-Farra' and az-Zajjaj, in al-Qurtubi, allow the gap to be filled from 90:17: he did not break through the pass, nor did he believe. One answer looks at the man's hands, the other at his heart.",
+            "bn": "যাঁরা অস্বীকৃতি শোনেন, তাঁদের একটা কথার জবাব দিতে হয়: লা এখানে একবারই কেন এল, আরবিতে তো এমন জায়গায় সাধারণত তা আবার আসে। ফাঁকটা তাঁরা ভরেন আলাদা আলাদা কথা দিয়ে। তাবারী ভরেন পরের কাজগুলো দিয়ে: সে এটাও করেনি, ওটাও না, সেটাও না। তানতাবীর উদ্ধৃতিতে যামাখশারীও তা-ই বলেন: সে দাসও মুক্ত করেনি, মিসকীনকেও খাওয়ায়নি। কুরতুবীর বর্ণনায় ফাররা ও যাজ্জাজ বলেন, ফাঁকটা ৯০:১৭ থেকে ভরা চলে: সে গিরিপথ পার হয়নি, ঈমানও আনেনি। এক উত্তরের চোখ লোকটির হাতের দিকে, অন্যটির চোখ তার অন্তরের দিকে।"
+          },
+          {
+            "en": "Tantawi lets two of the readings stand. He begins with la in the sense of halla, why not, a word that urges, and then says it is also sound to leave la in its true meaning, which is negation. The difference can be felt. A denial closes an account, while a why not is spoken to someone who could still move, even when the man it describes did not. This article takes no side between them.",
+            "bn": "তানতাবী দুটি পাঠকেই জায়গা দেন। শুরু করেন লা-কে হাল্লা অর্থে নিয়ে, অর্থাৎ কেন নয়, যে শব্দে তাগাদা থাকে। তারপর বলেন, লা-কে তার আসল অর্থে, মানে না-সূচক অর্থে রাখাও সঠিক। তফাতটা টের পাওয়া যায়। অস্বীকৃতি হিসাবের খাতা বন্ধ করে দেয়। আর 'কেন নয়' বলা হয় এমন কাউকে, যে এখনো নড়তে পারে, যদিও যার কথা বলা হচ্ছে সে নড়েনি। দুয়ের মধ্যে কোনো পক্ষ এ লেখা নিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ahead of Him, or Around Him",
+          "bn": "সামনে, নাকি চারপাশেই"
+        },
+        "p": [
+          {
+            "en": "Where does the pass stand? Many early answers put it in the next world. At-Tabari relays a mountain in Hell from Ibn 'Umar (RA), a pass in Hell from al-Hasan, and a pass before the Bridge from Qatada. Al-Baghawi and al-Qurtubi relay from Mujahid, ad-Dahhak and al-Kalbi that it is the Bridge itself, laid over Hell. The reflection on 90:12 lists these views in full. None of the commentaries read here raises any of them to the Prophet ﷺ.",
+            "bn": "গিরিপথটা কোথায়? প্রথম যুগের অনেকেই একে রাখেন পরকালে। তাবারী ইবন উমর (রাঃ) থেকে আনেন জাহান্নামের এক পাহাড়ের কথা, হাসান থেকে জাহান্নামের এক গিরিপথের কথা, আর কাতাদা থেকে পুলের আগের এক গিরিপথের কথা। বাগাভী ও কুরতুবী মুজাহিদ, দাহহাক ও কালবী থেকে জানান, এ হলো খোদ সেই পুল, যা জাহান্নামের উপর পাতা হবে। মতগুলো পুরোপুরি সাজানো আছে ৯০:১২ আয়াতের আলোচনায়। এখানে পড়া কোনো তাফসীর এর একটিকেও নবী ﷺ পর্যন্ত পৌঁছায়নি।"
+          },
+          {
+            "en": "Al-Baghawi keeps one vivid part of that last view: some people cross like a flash of lightning, some like a storm wind, some like a rider, some running, some walking, and some crawling. A crossing at such different speeds also appears in a long hadith of Abu Sa'id al-Khudri (RA) in al-Bukhari (7439). That hadith concerns the Bridge. It does not mention this verse, and it does not call the Bridge an 'aqabah, so it cannot settle which view is right.",
+            "bn": "শেষ মতটির একটা জীবন্ত অংশ বাগাভী ধরে রেখেছেন। কেউ পার হবে বিদ্যুৎচমকের মতো, কেউ ঝড়ো বাতাসের মতো, কেউ ঘোড়সওয়ারের মতো, কেউ দৌড়ে, কেউ হেঁটে, কেউ হামাগুড়ি দিয়ে। এমন ভিন্ন ভিন্ন গতিতে পার হওয়ার কথা বুখারীতে আবু সাঈদ খুদরী (রাঃ)-এর একটি দীর্ঘ হাদীসেও আছে (৭৪৩৯)। তবে সে হাদীস পুলের কথা বলে। তাতে এ আয়াতের উল্লেখ নেই, পুলকে আকাবাহও বলা হয়নি। তাই কোন মত ঠিক, তা দিয়ে সে ফয়সালা হয় না।"
+          },
+          {
+            "en": "Others find the pass in this life. Al-Baghawi calls it a parable Allah struck for struggling against the self, desire and Satan in works of goodness, and al-Qurtubi quotes al-Hasan to the same effect. Yet the two placings meet in one line. Al-Baghawi and al-Qurtubi report from al-Hasan and Qatada that it is a severe pass in the Fire, so break through it by obeying Allah. On their saying the pass lies there, and the crossing is done here.",
+            "bn": "অন্যরা গিরিপথটা খুঁজে পান এই জীবনেই। বাগাভী একে বলেন আল্লাহর দেওয়া উপমা: নেক কাজে নফস, খেয়ালখুশি আর শয়তানের বিরুদ্ধে লড়াইয়ের উপমা। কুরতুবী হাসানের মুখে একই মর্মের কথা আনেন। তবু দুই মত এসে মেলে এক বাক্যে। বাগাভী ও কুরতুবী হাসান আর কাতাদা থেকে জানান: এ আগুনের ভেতরের এক কঠিন গিরিপথ, তাই আল্লাহর আনুগত্য দিয়ে তা পার হও। তাঁদের কথা ধরলে গিরিপথ ওখানে, কিন্তু পার হওয়ার কাজটা এখানে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wealth on the Wrong Road",
+          "bn": "সম্পদ গেল ভুল পথে"
+        },
+        "p": [
+          {
+            "en": "In 90:6 the man boasted of the wealth he had gone through. Al-Qurtubi opens his comment on 90:11 by turning that boast around: why did he not spend his wealth, which he claims to have spent in enmity to Muhammad ﷺ, on breaking through the pass, and so be safe? Al-Baghawi gives the same as the view of Ibn Zayd and a group, and adds the comparison: that would have been better for him than spending it in enmity to Muhammad ﷺ.",
+            "bn": "৯০:৬ আয়াতে লোকটি বড়াই করেছিল কত সম্পদ সে উড়িয়েছে তা নিয়ে। ৯০:১১-এর আলোচনা কুরতুবী শুরুই করেন সেই বড়াইকে উল্টে দিয়ে: যে সম্পদ সে মুহাম্মাদ ﷺ-এর শত্রুতায় খরচ করেছে বলে দাবি করে, তা গিরিপথ পার হতে খরচ করল না কেন? তাহলে তো নিরাপদ হয়ে যেত। বাগাভী একই কথা আনেন ইবন যায়দ ও একদল আলেমের মত হিসেবে, সঙ্গে তুলনাটাও জুড়ে দেন: মুহাম্মাদ ﷺ-এর শত্রুতায় খরচ করার চেয়ে সেটাই তার জন্য ভালো হতো।"
+          },
+          {
+            "en": "Al-Qurtubi also records a view that takes the breaking through as a figure of speech: did he shoulder weighty matters by spending his wealth in obedience to his Lord, and by believing in Him? The means were never missing. By his own account he had plenty and had let it go. The reproach is about direction, for the same money that went down could have gone up. The deeds the Qur'an has in mind are treated in the reflections on 90:13, 90:15 and 90:16.",
+            "bn": "কুরতুবী আরেকটি মতও উল্লেখ করেন, যাতে গিরিপথ পার হওয়া কথাটা রূপক: সে কি তার রবের আনুগত্যে সম্পদ খরচ করে আর তাঁর উপর ঈমান এনে ভারী কোনো দায়িত্ব কাঁধে নিয়েছে? সামর্থ্যের অভাব কখনোই ছিল না। তার নিজের কথাতেই তার ছিল প্রচুর, আর তা সে হাতছাড়াও করেছে। তিরস্কারটা খরচের দিক নিয়ে। যে টাকা নিচের দিকে নেমে গেল, সেই টাকাই উপরে উঠতে পারত। কুরআন ঠিক কোন কাজগুলোর কথা বলছে, ৯০:১৩, ৯০:১৫ ও ৯০:১৬ আয়াতের আলোচনায় তা এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Weight That Kept Him Down",
+          "bn": "যে টানে সে নিচেই রইল"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives a cause in half a line: he did not break through it and cross over it, because he follows his desires. Al-Baghawi describes the same man from the other side: he did not load hardship upon himself by freeing a slave or giving food. Tantawi explains why the image suits. The pass stands for struggling with the self and forcing it against its whim and appetite, because these deeds are hard on the self, and the one who does them is like a man labouring along a rugged road.",
+            "bn": "সা'দী কারণটা বলেন আধখানা বাক্যে: সে গিরিপথে ঝাঁপ দেয়নি, পারও হয়নি, কারণ সে নিজের খেয়ালখুশির পেছনে চলে। বাগাভী একই মানুষকে দেখান অন্য দিক থেকে: দাস মুক্ত করে বা খাবার দিয়ে সে নিজের উপর কষ্টের ভার নেয়নি। ছবিটা কেন মানায়, তা বোঝান তানতাবী। গিরিপথ মানে এখানে নফসের সঙ্গে লড়াই, তাকে তার ইচ্ছা আর লালসার উল্টো দিকে জোর করে চালানো। কারণ এসব কাজ নফসের কাছে কঠিন, আর যে তা করে সে যেন বন্ধুর পথে কষ্ট করে এগোনো মানুষ।"
+          },
+          {
+            "en": "A well-known hadith draws the same map. Muslim (2822) records from Anas ibn Malik (RA) that the Prophet ﷺ spoke of Paradise as ringed by things people find hard, and of the Fire as ringed by what they crave. The reflection on 3:142 gives the wording. It is a general narration, and no commentary read here attaches it to this verse. Still, it sits well beside as-Sa'di's remark: a man who goes only where desire leads will never find himself on a steep road, since desire does not lead there.",
+            "bn": "সুপরিচিত একটি হাদীসেও একই মানচিত্র আঁকা আছে। মুসলিম (২৮২২) আনাস ইবন মালিক (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ জানিয়েছেন যে জান্নাতের চারপাশ ঘিরে আছে মানুষের কাছে কঠিন লাগা সব জিনিস, আর জাহান্নামের চারপাশে আছে তাদের লোভের জিনিস। পুরো কথাটা আছে ৩:১৪২ আয়াতের আলোচনায়। বর্ণনাটি সাধারণ, এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। তবু সা'দীর কথার পাশে এটি বেশ মানায়। যে শুধু খেয়ালখুশির টানে চলে, খাড়া পথে সে কোনোদিন পৌঁছাবে না, কারণ খেয়ালখুশি ওদিকে নিয়েই যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Other Place This Root Appears",
+          "bn": "এই ধাতু আর যেখানে আছে"
+        },
+        "p": [
+          {
+            "en": "The root of this verb occurs in only one other verse of the Qur'an. In 38:59 a crowd is muqtahim, plunging in, and what it plunges into is the Fire; the reflection on that verse tells the scene. The hadith of the moths, in al-Bukhari (6483) from Abu Hurayrah (RA), uses the verb as well. Its Arabic has the insects, and then people, plunging into a fire while the Prophet ﷺ holds them back. Its wording is quoted in the reflection on 26:3. The commentaries read here do not draw this link; it is our own observation.",
+            "bn": "এ ক্রিয়ার ধাতু কুরআনের আর একটিমাত্র আয়াতে আছে। ৩৮:৫৯ আয়াতে একটা দল মুকতাহিম, অর্থাৎ ঝাঁপিয়ে ঢুকছে, আর ঢুকছে আগুনে। সেই দৃশ্যের কথা আছে ওই আয়াতের আলোচনায়। বুখারীতে আবু হুরাইরা (রাঃ) থেকে বর্ণিত পতঙ্গের হাদীসেও (৬৪৮৩) এই ক্রিয়া আছে। তার আরবিতে প্রথমে পোকামাকড়, তারপর মানুষ আগুনে ঝাঁপ দেয়, আর নবী ﷺ তাদের টেনে ধরে রাখেন। কথাগুলো উদ্ধৃত আছে ২৬:৩ আয়াতের আলোচনায়। এখানে পড়া তাফসীরগুলো এই যোগসূত্র টানেনি, এ আমাদের নিজেদের পর্যবেক্ষণ।"
+          },
+          {
+            "en": "Placed together, the three texts say something uncomfortable about courage. People do not lack the power to throw themselves into things. They do it downhill every day, without deliberation, exactly as al-Qurtubi defines the word. What 90:11 misses in this man is the same leap in the other direction. His energy went to what was easy to want, and the verse asks why none of it was turned toward the slope.",
+            "bn": "তিনটি কথা পাশাপাশি রাখলে সাহস নিয়ে একটা অস্বস্তিকর সত্য বেরিয়ে আসে। নিজেকে কোনো কিছুর মধ্যে ছুড়ে দেওয়ার শক্তি মানুষের কম নেই। নিচের দিকে সে রোজই ঝাঁপ দেয়, আগপাছ না ভেবে, কুরতুবী শব্দটির সংজ্ঞা যেভাবে দিয়েছেন ঠিক সেভাবে। ৯০:১১ এই মানুষটির মধ্যে খুঁজে পায় না উল্টো দিকের সেই একই ঝাঁপ। তার শক্তি খরচ হয়ে গেছে এমন সব জিনিসে, যা চাইতে কষ্ট হয় না। আয়াত জানতে চায়, তার একটুও কেন কোনোদিন চড়াইয়ের দিকে ফিরল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Qatada Answers in the Imperative",
+          "bn": "কাতাদার জবাব আদেশের সুরে"
+        },
+        "p": [
+          {
+            "en": "The verse speaks about a man in the third person, and he is given no reply. Qatada supplied one. In at-Tabari's report he says of the pass: it is a severe plunge, so plunge into it by obeying Allah. He takes the verb the man failed to do and hands it, as a command, to everyone listening. That is a sound way to hear a reproach aimed at someone else: obey it oneself.",
+            "bn": "আয়াতটি কথা বলে একজন মানুষকে নিয়ে, তার হয়ে কোনো জবাব সেখানে নেই। জবাবটা জোগান কাতাদা। তাবারীর বর্ণনায় গিরিপথ নিয়ে তিনি বলেন: এ এক কঠিন ঝাঁপ, তাই আল্লাহর আনুগত্য দিয়ে এতে ঝাঁপ দাও। লোকটি যে কাজ করেনি, সেই ক্রিয়াটাই তিনি আদেশ বানিয়ে তুলে দেন সব শ্রোতার হাতে। অন্য কাউকে করা তিরস্কার শোনার এ এক ভালো উপায়: নিজে তা মেনে চলা।"
+          },
+          {
+            "en": "The commentaries read here give no occasion of revelation for 90:11 and attach no sound hadith that says what the pass is; the narrations al-Qurtubi places here, on freeing a slave, belong to 90:13. The verse describes the boaster of this passage and licenses nothing against any living person or community. Nobody can see from outside which slopes another person has climbed. Each reader can know only his own: the slope he has walked around for years, and the day he finally goes in.",
+            "bn": "এখানে পড়া তাফসীরগুলো ৯০:১১ নাযিলের কোনো বিশেষ প্রেক্ষাপট জানায় না। গিরিপথ কী, তা বলে দেয় এমন কোনো সহীহ হাদীসও আয়াতটির সঙ্গে জোড়ে না। দাস মুক্তি নিয়ে কুরতুবী এখানে যে বর্ণনাগুলো এনেছেন, সেগুলো ৯০:১৩ আয়াতের বিষয়। আয়াতটি এই অংশের বড়াই করা লোকটির বর্ণনা দেয়। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতি এতে নেই। কে কোন চড়াই পেরিয়েছে, বাইরে থেকে তা কেউ দেখতে পায় না। প্রত্যেকে জানে শুধু নিজেরটা: বছরের পর বছর যার চারপাশে ঘোরা হলো, আর যেদিন শেষমেশ তাতে নামা হলো।"
+          }
+        ]
+      }
+    ]
+  },
   "90:12": {
     "sections": [
       {

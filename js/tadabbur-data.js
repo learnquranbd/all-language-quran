@@ -77361,6 +77361,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hold every gift as something from Allah's hand: do not envy the one He gives to, do not look down on anyone, and ask Him for your own share.",
     "lessonBn": "প্রতিটি নেয়ামতকে আল্লাহর হাতের দান বলে জানুন। তিনি যাকে দেন তাকে হিংসা করবেন না, কাউকে ছোট ভাববেন না, আর নিজের অংশটুকু তাঁর কাছেই চান।"
+  },
+  "90:11": {
+    "reflectionEn": "Three words, and a whole life is summed up by what it did not do. He had eyes, a tongue, lips, and two roads laid out before him. He had money, and he liked to say how much of it was gone. Yet he never threw himself at the steep pass. The verb is not a word for strolling or for meaning to go one day. It is the word for plunging in, with the whole body, before fear has finished its speech. I know how to plunge. I do it when I am angry, when I want something, when a bargain is about to end. What I rarely do is plunge upward. So where has my courage been going, and what good have I only ever circled?",
+    "reflectionBn": "মাত্র তিনটি শব্দ, আর তাতেই একটা গোটা জীবনের হিসাব: কী করা হয়নি। তার চোখ ছিল, জিহ্বা ছিল, ঠোঁট ছিল, সামনে খোলা ছিল দুটি পথ। টাকাও ছিল, কত টাকা উড়িয়েছে তা বলতেও সে ভালোবাসত। তবু দুর্গম গিরিপথে সে কোনোদিন ঝাঁপ দিল না। আয়াতের ক্রিয়াটি ধীরেসুস্থে হাঁটার নয়, একদিন যাব বলে ভেবে রাখারও নয়। এ হলো সমস্ত শরীর নিয়ে ঝাঁপিয়ে পড়া, ভয় তার কথা শেষ করার আগেই। ঝাঁপ দিতে আমিও জানি। রাগের মাথায় দিই, কিছু পেতে ইচ্ছা করলে দিই, সস্তায় কেনার সুযোগ ফুরিয়ে আসছে দেখলে দিই। শুধু উপরের দিকে ঝাঁপ দেওয়া হয় কদাচিৎ। তাহলে আমার সাহস এতদিন কোথায় খরচ হলো? কোন ভালো কাজের চারপাশে আমি শুধু ঘুরেই গেলাম?",
+    "pointsEn": [
+      "What good deed have I been walking around for months, always near it and never in it?",
+      "Where do I act at once without thinking twice, and is that place above me or below me?",
+      "If my eyes, my speech and my knowledge of right and wrong were given for a climb, what have they climbed so far?",
+      "Which desire do I obey so quickly that I no longer notice it is the one holding me back?",
+      "What could the money or time I boast about have done if I had sent it up the harder road?"
+    ],
+    "pointsBn": [
+      "কোন ভালো কাজটার আশপাশে আমি মাসের পর মাস ঘুরছি, সব সময় কাছাকাছি, অথচ কখনো ভেতরে নয়?",
+      "কোথায় আমি দ্বিতীয়বার না ভেবেই ঝাঁপিয়ে পড়ি? জায়গাটা কি আমার উপরে, নাকি নিচে?",
+      "আমার চোখ, আমার কথা, ভালো-মন্দ চেনার ক্ষমতা যদি উপরে ওঠার জন্যই দেওয়া হয়ে থাকে, তবে এ পর্যন্ত তারা কতটুকু উঠল?",
+      "কোন ইচ্ছার ডাকে আমি এত তাড়াতাড়ি সাড়া দিই যে খেয়ালই থাকে না, সে-ই আমাকে আটকে রেখেছে?",
+      "যে টাকা বা সময় নিয়ে আমি গর্ব করি, কঠিন পথটায় পাঠালে তা দিয়ে কী কী হতে পারত?"
+    ],
+    "lessonEn": "Good that costs you something has to be entered, not admired from a distance; stop circling the hard deed you already know, and throw yourself into it.",
+    "lessonBn": "যে ভালো কাজে কষ্ট আছে, দূর থেকে তার তারিফ করলে চলে না, তাতে নামতে হয়। যে কঠিন কাজটা আপনি আগে থেকেই চেনেন, তার চারপাশে আর না ঘুরে ঝাঁপিয়ে পড়ুন।"
   }
 };
 
