@@ -72583,6 +72583,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Speak fairly of people whose background is not yours, and work on what this verse praises: sincere belief, humility before Allah, and a truth you will not sell.",
     "lessonBn": "যাদের পরিচয় আপনার মতো নয়, তাদের ব্যাপারেও ইনসাফের সঙ্গে কথা বলুন। আর এ আয়াত যার প্রশংসা করে তা নিজের মধ্যে গড়ুন: খাঁটি ঈমান, আল্লাহর সামনে বিনয়, আর এমন সত্য যা আপনি বেচবেন না।"
+  },
+  "28:28": {
+    "reflectionEn": "A stranger who owns nothing is offered work, a home and a marriage. He could have said yes to everything in a rush of relief. Instead he repeats the terms: that is between me and you. He says where his duty ends: whichever of the two terms I complete, no one may wrong me by asking for more. And the agreement closes with Allah as witness over what was said. There is no suspicion in this, and no flattery. It is how honest people make a promise, clear enough for both to hold. I think of things I have agreed to with a vague nod, and of favours I have come to expect as if they were owed. Allah heard those words too.",
+    "reflectionBn": "অচেনা এক মানুষ, হাতে কিছুই নেই। তাঁর সামনে এল কাজ, আশ্রয় আর বিয়ের প্রস্তাব। হাঁফ ছেড়ে বেঁচে তিনি সবকিছুতেই হ্যাঁ বলে দিতে পারতেন। তা না করে শর্তটা নিজের মুখে আবার বললেন: এ কথা রইল আমার আর আপনার মধ্যে। নিজের দায় কোথায় শেষ, সেটাও জানিয়ে দিলেন: দুই মেয়াদের যেটাই পূর্ণ করি, বেশি দাবি করে কেউ আমার উপর অন্যায় করবে না। আর চুক্তি শেষ হলো এ কথায় যে, যা বলা হলো তার সাক্ষী আল্লাহ। এতে সন্দেহ নেই, তোষামোদও নেই। সৎ মানুষ এভাবেই কথা দেয়, এত পরিষ্কার করে যে দুজনেই তা ধরে রাখতে পারে। মনে পড়ে, কত কিছুতে আমি অস্পষ্ট মাথা নেড়ে রাজি হয়েছি। কত অনুগ্রহকে পাওনা ভেবে বসে আছি। সেসব কথাও আল্লাহ শুনেছেন।",
+    "pointsEn": [
+      "Which agreement in my life is still vague because I felt awkward asking for the terms to be said out loud?",
+      "Whose extra kindness have I begun to treat as something they owe me?",
+      "When I am in need, can I still say politely what I can promise and what I cannot?",
+      "Do I stop asking once someone has given me what was agreed, or do I press for a little more?",
+      "If I remembered that Allah is witness over my words, which promise would I go back and keep this week?"
+    ],
+    "pointsBn": [
+      "শর্তগুলো মুখ ফুটে বলতে সংকোচ লেগেছে বলে আমার জীবনের কোন চুক্তিটা এখনো ঝাপসা রয়ে গেছে?",
+      "কে আমার জন্য বাড়তি কিছু করত, আর আমি এখন সেটাকে পাওনা বলে ধরে নিয়েছি?",
+      "নিজে যখন অভাবে থাকি, তখনো কি ভদ্রভাবে বলতে পারি কতটুকু কথা দিতে পারব আর কতটুকু পারব না?",
+      "যা ঠিক হয়েছিল তা পেয়ে গেলে আমি কি থামি, নাকি আরেকটু আদায়ের জন্য চাপ দিই?",
+      "আমার কথার সাক্ষী আল্লাহ, এটা মনে রাখলে এ সপ্তাহে কোন প্রতিশ্রুতিটা আমি ফিরে গিয়ে পূরণ করতাম?"
+    ],
+    "lessonEn": "Make your agreements clear, ask for no more than what was agreed, and keep your word knowing that Allah is witness over it.",
+    "lessonBn": "চুক্তি পরিষ্কার করে করুন, যা ঠিক হয়েছে তার বেশি দাবি করবেন না, আর আল্লাহ সাক্ষী আছেন জেনে নিজের কথা রাখুন।"
   }
 };
 

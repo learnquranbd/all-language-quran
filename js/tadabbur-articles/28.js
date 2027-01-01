@@ -2827,6 +2827,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "28:28": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Answer to an Offer",
+          "bn": "প্রস্তাবের জবাবে তিনি"
+        },
+        "p": [
+          {
+            "en": "In 28:27 the father of two daughters in Madyan puts an offer to Musa (AS): marriage to one of them, on condition of eight years of work, with ten left to his own goodness. That verse is one man's speech from start to finish. This one gives the reply, and it opens with qala, he said. As-Sa'di describes it as Musa answering what had been asked of him. The commentators read here all give the opening words to Musa (AS), and at-Tabari adds that he is addressing the father of the two women.",
+            "bn": "২৮:২৭ আয়াতে মাদইয়ানের দুই কন্যার পিতা মূসা (আঃ)-কে প্রস্তাব দেন। এক কন্যার সঙ্গে বিয়ে, শর্ত ৮ বছরের কাজ, আর ১০ বছর পূর্ণ করা তাঁর নিজের সদিচ্ছা। সে আয়াতের পুরোটাই একজনের কথা। এই আয়াতে এল জবাব, শুরু কালা দিয়ে: তিনি বললেন। সা'দী বলেন, মূসা (আঃ)-এর কাছে যা চাওয়া হয়েছিল, এ তারই উত্তর। এখানে দেখা সব তাফসীরেই শুরুর কথাগুলো মূসা (আঃ)-এর। তাবারী যোগ করেন, তিনি কথা বলছেন দুই নারীর পিতার সঙ্গে।"
+          },
+          {
+            "en": "The reply has three parts. First he confirms the agreement: dhalika bayni wa baynak, that is between me and you. Then he settles what it will mean for him: ayyama al-ajalayni qadaytu fa-la 'udwana 'alayya, whichever of the two terms I complete, no wrong is to be done to me. Then comes the seal: wallahu 'ala ma naqulu wakil, and Allah is witness over what we say. In 28:24 he had sat in the shade, telling his Lord how much he needed any good sent down to him. Here the same man speaks as a party to a contract, careful and plain.",
+            "bn": "জবাবে তিনটি অংশ। প্রথমে চুক্তিটা পাকা করা: যালিকা বাইনী ওয়া বাইনাক, এ কথা রইল আমার আর আপনার মধ্যে। তারপর নিজের দিকটা পরিষ্কার করা: আইয়ামাল আজালাইনি কাদাইতু ফালা উদওয়ানা আলাইয়্যা, দুই মেয়াদের যেটাই পূর্ণ করি, আমার উপর কোনো বাড়াবাড়ি চলবে না। শেষে সিলমোহর: ওয়াল্লাহু আলা মা নাকূলু ওয়াকীল, আমরা যা বলছি তার সাক্ষী আল্লাহ। ২৮:২৪ আয়াতে তিনি ছায়ায় বসে রবকে জানিয়েছিলেন, তাঁর দিক থেকে আসা যেকোনো কল্যাণের তিনি কত মুখাপেক্ষী। সেই মানুষটিই এখানে চুক্তির এক পক্ষ হয়ে কথা বলছেন, হিসাব করে, সোজাসুজি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Binding on Each of Us",
+          "bn": "দায় দুজনেরই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari fills out the word dhalika, that. It is what the father has just said: that he will marry one of his daughters to Musa (AS) in return for eight years of hired work. This is binding between me and you, at-Tabari has him say, and each of us must keep faith with the other in what he has taken upon himself. So the phrase does not lay all the weight on the worker. Al-Baghawi divides the shares in a line: what you stipulated from me is yours, what you stipulated of marriage is mine, and the matter stands between us.",
+            "bn": "যালিকা, অর্থাৎ 'সেটা' বলতে কী বোঝানো হলো, তাবারী তা খুলে বলেন। পিতা এইমাত্র যা বললেন, সেটাই: ৮ বছর কাজের বিনিময়ে তিনি কন্যাদের একজনকে মূসা (আঃ)-এর সঙ্গে বিয়ে দেবেন। তাবারীর ব্যাখ্যায় কথাটা দাঁড়ায়, এ আমার ও আপনার মধ্যে অবশ্যপালনীয়। নিজের উপর যে যা নিয়েছে, অপরজনের কাছে তা পূরণ করা তার কর্তব্য। সব ভার তাই শুধু শ্রমিকের কাঁধে পড়ে না। বাগাভী এক লাইনে ভাগটা দেখান: আমার উপর যে শর্ত দিলেন তা আপনার প্রাপ্য, বিয়ের যে শর্ত দিলেন তা আমার প্রাপ্য, আর বিষয়টা রইল আমাদের মধ্যে।"
+          },
+          {
+            "en": "As-Sa'di hears consent and completion together: this condition you mentioned, I am content with it, and it is now concluded between me and you. Al-Qurtubi hears care as well. When the father had finished speaking, he says, Musa (AS) affirmed the terms and repeated their meaning to make it firm that the condition covered eight years only. Saying an agreement back to the other person need not be distrust. It lets both of them hear that they have understood the same thing. The father had called the ten years a favour, and the reply shows that he was heard.",
+            "bn": "সা'দী এখানে একসঙ্গে শোনেন সম্মতি আর চূড়ান্ত হওয়ার কথা: আপনি যে শর্তের কথা বললেন আমি তাতে রাজি, আমাদের মধ্যে তা সম্পন্ন হলো। কুরতুবী শোনেন সতর্কতাও। তাঁর ভাষ্যে, পিতার কথা শেষ হলে মূসা (আঃ) শর্তটা স্বীকার করে তার অর্থ আবার বললেন, যাতে পাকা থাকে যে শর্ত কেবল ৮ বছরের। চুক্তির কথা অপরজনকে ফিরিয়ে শোনানো মানেই অবিশ্বাস নয়। এতে দুজনেই টের পান, তাঁরা একই জিনিস বুঝেছেন। পিতা ১০ বছরকে বলেছিলেন অনুগ্রহ, আর জবাব থেকেই বোঝা যায় কথাটা ঠিকমতো শোনা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eight or Ten, Left Open",
+          "bn": "আট না দশ, খোলা রইল"
+        },
+        "p": [
+          {
+            "en": "Ayyama al-ajalayn: whichever of the two terms. As-Suddi, in at-Tabari, spells out the choice: either eight or ten. At-Tabari and al-Baghawi call the ma joined to ayy a connecting particle. Al-Qurtubi says it adds emphasis, that the phrase carries the sense of a condition, and that the words about no wrong are its answer. So whether he completes this term or that one, the same result follows. Qadaytu, in both at-Tabari and al-Baghawi, means that I have finished it; at-Tabari adds, and have paid it to you in full by tending your flocks.",
+            "bn": "আইয়ামাল আজালাইন: দুই মেয়াদের যেটাই হোক। তাবারীর বর্ণনায় সুদ্দী বাছাইটা খুলে বলেন: হয় ৮ বছর, নয় ১০ বছর। আইয়ু শব্দের সঙ্গে জুড়ে থাকা মা-কে তাবারী ও বাগাভী বলেন সংযোজক শব্দ। কুরতুবী বলেন, এটি জোর বাড়ায়, বাক্যাংশে শর্তের অর্থ আছে, আর 'বাড়াবাড়ি নেই' কথাটা সেই শর্তের জবাব। অর্থাৎ এই মেয়াদ পূর্ণ হোক বা ওই মেয়াদ, ফল একই। কাদাইতু মানে তাবারী ও বাগাভী দুজনের কাছেই, আমি তা শেষ করেছি। তাবারী যোগ করেন, আর আপনার পশু চরিয়ে তা পুরোপুরি শোধ করেছি।"
+          },
+          {
+            "en": "He accepts the offer whole, yet he does not announce that he will give the ten. As-Sa'di sets the two cases side by side: whether I complete the required eight, or volunteer what is beyond them. At-Tabari also relays that a man asked al-Qasim ibn Muhammad about these words, and he replied that he did not mind which of the two it was, for it was only a promise and its fulfilment. At-Tabari leaves that reply without comment. It turns attention away from the number and towards the promise being kept.",
+            "bn": "প্রস্তাব তিনি পুরোটাই মেনে নেন, কিন্তু ১০ বছরই দেবেন, এমন ঘোষণা করেন না। সা'দী দুটো অবস্থা পাশাপাশি রাখেন: বাধ্যতামূলক ৮ বছর পূর্ণ করি, কিংবা নিজের ইচ্ছায় তার বেশি দিই। তাবারী আরও বর্ণনা করেন, এক লোক কাসিম ইবন মুহাম্মাদকে এ কথাগুলো নিয়ে প্রশ্ন করেছিল। তিনি বলেন, দুটির কোনটি ছিল তা নিয়ে তাঁর মাথাব্যথা নেই, এ তো ছিল প্রতিশ্রুতি আর তা পূরণ করা। তাবারী এ জবাবের উপর কোনো মন্তব্য করেননি। জবাবটি সংখ্যা থেকে নজর সরিয়ে নেয় কথা রাখার দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Claim Past the Term",
+          "bn": "মেয়াদের পরে দাবি নেই"
+        },
+        "p": [
+          {
+            "en": "'Udwan is a strong word. Al-Qurtubi defines it as overstepping into what is not owed, and gives the sense here as: no liability on me, and no demand for more. At-Tabari says it to the father's face: it is not for you to transgress against me and demand of me more than that. Al-Baghawi explains it as no injustice to me by my being asked for more. Al-Muyassar keeps it simple: I will have paid you in full, so I am not to be asked for anything beyond it.",
+            "bn": "উদওয়ান শব্দটা কড়া। কুরতুবীর সংজ্ঞায় এর মানে, যা পাওনা নয় সেদিকে সীমা ছাড়িয়ে যাওয়া। এখানে তাঁর ব্যাখ্যা: আমার উপর কোনো দায় থাকবে না, বাড়তি দাবিও নয়। তাবারী কথাটা সরাসরি পিতাকে শোনান: আমার উপর সীমালঙ্ঘন করে এর চেয়ে বেশি চাওয়ার অধিকার আপনার নেই। বাগাভী বলেন, বেশি দাবি করে আমার উপর যেন জুলুম না হয়। মুয়াসসারের কথা সহজ: আমি আপনার পাওনা মিটিয়ে দিয়েছি, কাজেই এর অতিরিক্ত কিছু আমার কাছে চাওয়া হবে না।"
+          },
+          {
+            "en": "Ibn Kathir's gloss leans another way. For him the words mean that there is no blame on me: once I have done the shorter of the two, I am clear of the undertaking and have come out of the condition. The others look at what the father may not demand; Ibn Kathir looks at what Musa (AS) no longer owes. The two fit together. Someone who has completed the agreed time has paid what was due, and whoever presses for more after that is not asking for a right. A gift that can be demanded is no longer a gift.",
+            "bn": "ইবন কাসীরের ব্যাখ্যা একটু অন্যদিকে ঝোঁকে। তাঁর কাছে অর্থ হলো, আমার কোনো দোষ নেই: দুটির ছোটটি পূর্ণ করলেই আমি অঙ্গীকার থেকে দায়মুক্ত, শর্ত থেকে বেরিয়ে এলাম। অন্যরা দেখেন পিতা কী দাবি করতে পারেন না। ইবন কাসীর দেখেন মূসা (আঃ)-এর উপর আর কী পাওনা থাকে না। দুটো কথা মিলে যায়। যে ঠিক করা সময় পূর্ণ করেছে, সে তার দেনা শোধ করেছে। এরপরও যে চাপ দেয়, সে নিজের হক চাইছে না। যে উপহার দাবি করে আদায় করা যায়, তা আর উপহার থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blameless Is Not Yet Best",
+          "bn": "দোষ নেই মানেই সেরা নয়"
+        },
+        "p": [
+          {
+            "en": "If the extra years were a kindness, why say there is no wrong in either term? Who would fault a man for giving more? Al-Baghawi lets the phrase cover both: no injustice by my being asked for more than the two of them, so even the ten has a ceiling. As-Sa'di puts the eight and the ten on one level under the same words. Ibn Kathir faces the point directly. The fuller term, he says, is permitted, yet it is better from another side, and what shows that is evidence from outside the sentence.",
+            "bn": "বাড়তি বছরগুলো যদি অনুগ্রহই হয়, তাহলে দুই মেয়াদের বেলাতেই 'বাড়াবাড়ি নেই' বলা কেন? বেশি দিলে কে কাকে দোষ দেয়? বাগাভীর ব্যাখ্যায় কথাটা দুটিকেই ঢেকে রাখে: দুটির চেয়ে বেশি চেয়ে আমার উপর জুলুম হবে না। অর্থাৎ ১০ বছরেরও একটা সীমা আছে। সা'দী ৮ আর ১০ বছরকে একই কথার নিচে সমান করে রাখেন। ইবন কাসীর প্রশ্নটা সরাসরি ধরেন। তাঁর মতে পূর্ণতর মেয়াদটিও বৈধ, তবে অন্য দিক থেকে তা উত্তম। আর সেটা জানা যায় এ বাক্যের বাইরের দলীল থেকে।"
+          },
+          {
+            "en": "His first parallel is 2:203, where the pilgrim who hastens away after two days has no sin on him, and the one who stays has no sin on him. His second is a hadith, brought as a likeness and not as an explanation of this verse: Hamza ibn 'Amr al-Aslami (RA) asked the Prophet ﷺ about fasting on a journey and was left free to do either. Al-Bukhari (1943) records it, and the reflection on 2:185 gives the wording. Ibn Kathir adds that other evidence makes the fast weightier, in his own judgement. Being free of blame is one question; what is best is another.",
+            "bn": "তাঁর প্রথম নজির ২:২০৩ আয়াত। সেখানে যে হাজী দুই দিনেই তাড়াতাড়ি চলে যায় তার গুনাহ নেই, যে থেকে যায় তারও গুনাহ নেই। দ্বিতীয় নজির একটি হাদীস, যা তিনি এনেছেন মিল দেখাতে, এ আয়াতের ব্যাখ্যা হিসেবে নয়। হামযা ইবন আমর আল-আসলামী (রাঃ) নবী ﷺ-কে সফরে রোজা রাখার কথা জিজ্ঞেস করেছিলেন, আর তাঁকে দুটোরই স্বাধীনতা দেওয়া হয়েছিল। বুখারী (১৯৪৩) তা বর্ণনা করেন, ২:১৮৫ আয়াতের আলোচনায় পুরো কথাটা আছে। ইবন কাসীর যোগ করেন, অন্য দলীলে রোজা রাখাই বেশি ওজনদার। এ তাঁর নিজের বিচার। দোষমুক্ত থাকা এক প্রশ্ন, কোনটা সেরা তা আরেক প্রশ্ন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Voice at the Close?",
+          "bn": "শেষ কথাটা কার মুখের?"
+        },
+        "p": [
+          {
+            "en": "The last clause has been heard in two mouths. At-Tabari reports that Ibn Ishaq took it to be the words of the women's father. In that telling Musa (AS) speaks as far as no wrong on me; the father answers, Yes, and Allah is witness over what we say; then he gives his daughter in marriage, and Musa (AS) stays on, working for him and tending his flock. Al-Qurtubi records both views, each with the words it has been said: that the clause belongs to Musa (AS), and that it belongs to the father. He does not choose between them.",
+            "bn": "শেষ বাক্যটি দুজনের মুখে শোনা হয়েছে। তাবারী জানান, ইবন ইসহাকের মতে এটি দুই নারীর পিতার কথা। সে বর্ণনায় মূসা (আঃ) 'আমার উপর বাড়াবাড়ি নেই' পর্যন্ত বলেন। পিতা জবাব দেন, হ্যাঁ, আর আমরা যা বলছি তার সাক্ষী আল্লাহ। তারপর তিনি বিয়ে দেন, আর মূসা (আঃ) থেকে গিয়ে তাঁর কাজ করেন, পশু চরান। কুরতুবী দুটো মতই লিখে রাখেন, দুটিরই আগে 'বলা হয়েছে' কথাটি দিয়ে: একটিতে বাক্যটি মূসা (আঃ)-এর, অন্যটিতে পিতার। কোনোটিকে তিনি বেছে নেন না।"
+          },
+          {
+            "en": "Al-Muyassar runs the clause straight on inside Musa's own speech. Mujahid, in at-Tabari, says what it covers: a witness over the words of Musa (AS) and of his father-in-law. The verb fits that, for it is naqul, what we say, and not what I say. So whoever voiced it, voiced it for two. Neither man asks Allah to keep an eye on the other alone. Each puts his own words under the same witness, the one who has promised a daughter in marriage and the one who has promised years of his life.",
+            "bn": "মুয়াসসার বাক্যটিকে মূসা (আঃ)-এর কথার ভেতরেই টানা পড়ে যায়। তাবারীর বর্ণনায় মুজাহিদ বলেন এর আওতা কতটুকু: মূসা (আঃ) ও তাঁর শ্বশুর, দুজনের কথার উপরই সাক্ষী। ক্রিয়াটিও তা-ই বলে: নাকূলু, 'আমরা যা বলছি', 'আমি যা বলছি' নয়। কথাটা যিনিই বলে থাকুন, বলেছেন দুজনের হয়ে। কেউই আল্লাহকে শুধু অপরজনের উপর নজর রাখতে ডাকেননি। একজন কন্যার বিয়ের কথা দিয়েছেন, অন্যজন দিয়েছেন জীবনের কয়েকটা বছর। দুজনেই নিজের কথাকে রেখেছেন একই সাক্ষীর সামনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Keeper Over Spoken Words",
+          "bn": "মুখের কথার হেফাজতকারী"
+        },
+        "p": [
+          {
+            "en": "What does wakil mean here? Al-Baghawi gives it from Ibn 'Abbas (RA) and Muqatil as a witness between me and you, and adds that it has also been explained as hafiz, a keeper. At-Tabari joins the two: Allah is witness and keeper over what each of us has made binding on himself by these words. As-Sa'di and al-Muyassar share nearly one sentence: a keeper who watches over us and knows what we have contracted. In this verse, then, the name is turned towards speech: what was promised, and by whom.",
+            "bn": "এখানে ওয়াকীল মানে কী? বাগাভী ইবন আব্বাস (রাঃ) ও মুকাতিল থেকে অর্থ আনেন: আমার ও আপনার মধ্যে সাক্ষী। সঙ্গে জানান, এর অর্থ হাফীয, অর্থাৎ হেফাজতকারীও বলা হয়েছে। তাবারী দুটি অর্থ মেলান: এ কথার মাধ্যমে আমরা প্রত্যেকে নিজের উপর যা আবশ্যক করেছি, আল্লাহ তার সাক্ষী ও হেফাজতকারী। সা'দী ও মুয়াসসারের বাক্য প্রায় একই: তিনি হেফাজতকারী, আমাদের উপর নজর রাখেন, আমরা কী চুক্তি করলাম তা জানেন। এ আয়াতে নামটির মুখ তাই মানুষের কথার দিকে: কী প্রতিশ্রুতি দেওয়া হলো, আর কে দিল।"
+          },
+          {
+            "en": "Al-Qurtubi draws out what that meant at the time: the two righteous men were content to have Allah as witness over them and called on no one from creation. Whether a marriage contract needs human witnesses is a question on which he reports that scholars differ. He then recalls the loan in al-Bukhari for which Allah was witness and surety; the reflection on 2:282 tells it. Ya'qub (AS) says almost the same words in 12:66, once his sons have given their pledge. Yet 2:282 also tells believers to write their debts down and call witnesses, so trust in Allah's witness is no excuse for carelessness.",
+            "bn": "সে মুহূর্তে এর মানে কী ছিল, কুরতুবী তা দেখান: দুই নেককার মানুষ আল্লাহকে সাক্ষী পেয়েই সন্তুষ্ট ছিলেন, সৃষ্টির কাউকে সাক্ষী ডাকেননি। বিয়ের চুক্তিতে মানুষ সাক্ষী লাগবে কি না, তাতে আলেমদের মতভেদ আছে বলে তিনি জানান। এরপর তিনি স্মরণ করেন বুখারীর সেই ঋণের ঘটনা, যার সাক্ষী ও জামিন ছিলেন আল্লাহ। ২:২৮২ আয়াতের আলোচনায় তা বলা আছে। ছেলেরা অঙ্গীকার দেওয়ার পর ইয়াকুব (আঃ)-ও ১২:৬৬ আয়াতে প্রায় একই কথা বলেন। তবে ২:২৮২ আয়াত মুমিনদের ঋণ লিখে রাখতে ও সাক্ষী ডাকতেও বলে। আল্লাহ সাক্ষী আছেন, এ ভরসা তাই গাফিলতির অজুহাত নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Settled by These Words",
+          "bn": "এ আয়াত যা জানায় না"
+        },
+        "p": [
+          {
+            "en": "Which term did he complete? This verse does not say, and 28:29 opens with the term done, still without a number. Ibn Kathir and al-Baghawi both bring here the answer of Ibn 'Abbas (RA) in al-Bukhari (2684): the longer and better of the two, since a messenger of Allah does what he says. The reflection on 28:27 gives the wording, and that on 28:29 weighs the other views. Both commentators also relay reports raising the question to the Prophet ﷺ; they are not confirmed here, and nothing rests on them. On Ibn 'Abbas's answer, Musa (AS) kept his right to stop at eight and did not use it.",
+            "bn": "তিনি কোন মেয়াদ পূর্ণ করেছিলেন? এ আয়াত তা বলে না। ২৮:২৯ আয়াতও শুরু হয় মেয়াদ শেষ হওয়ার কথা দিয়ে, সংখ্যা ছাড়াই। ইবন কাসীর ও বাগাভী দুজনেই এখানে বুখারী (২৬৮৪) থেকে ইবন আব্বাস (রাঃ)-এর জবাব আনেন: দুটির মধ্যে দীর্ঘতর ও উত্তমটি, কারণ আল্লাহর রাসূল যা বলেন তা করেন। ২৮:২৭ আয়াতের আলোচনায় পুরো বর্ণনা আছে, আর ২৮:২৯ আয়াতের আলোচনায় আছে অন্য মতগুলোর বিচার। প্রশ্নটিকে নবী ﷺ পর্যন্ত পৌঁছে দেওয়া কিছু বর্ণনাও দুই তাফসীরকার আনেন। সেগুলো এখানে যাচাই করা যায়নি, তাই কিছুই সেগুলোর উপর দাঁড় করানো হয়নি। ইবন আব্বাস (রাঃ)-এর জবাব ধরলে, ৮ বছরে থামার অধিকার মূসা (আঃ) হাতে রেখেছিলেন, কিন্তু কাজে লাগাননি।"
+          },
+          {
+            "en": "Nor does the verse name the man he is speaking to. Al-Qurtubi and al-Baghawi call him Shu'ayb (AS) here. As-Sa'di argues at this verse that he was not: no evidence points to it; Shu'ayb's town was Madyan and this happened in Madyan, but the one does not prove the other; and it is not known that Musa (AS) lived in his time. The reflection on 28:27 sets out the positions. At-Tabari and al-Baghawi also carry stories here about the staff Musa (AS) was given. They do not agree on where it came from, and the verse mentions no staff.",
+            "bn": "কার সঙ্গে কথা হচ্ছে, তাঁর নামও আয়াতে নেই। কুরতুবী ও বাগাভী এখানে তাঁকে শুআইব (আঃ) বলেন। সা'দী এ আয়াতেই যুক্তি দেন যে তিনি শুআইব (আঃ) নন। তাঁর কথা, এর পক্ষে কোনো দলীল নেই। শুআইব (আঃ)-এর শহর ছিল মাদইয়ান, ঘটনাও মাদইয়ানের, কিন্তু একটি দিয়ে অন্যটি প্রমাণ হয় না। মূসা (আঃ) তাঁর যুগ পেয়েছিলেন কি না, সেটাও জানা নেই। ২৮:২৭ আয়াতের আলোচনায় মতগুলো সাজানো আছে। মূসা (আঃ)-কে দেওয়া লাঠি নিয়েও তাবারী ও বাগাভী এখানে কিছু কাহিনি আনেন। লাঠিটা কোথা থেকে এল, সে বিষয়ে কাহিনিগুলো একমত নয়, আর আয়াতে কোনো লাঠির উল্লেখ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before I Say I Agree",
+          "bn": "রাজি বলার আগে"
+        },
+        "p": [
+          {
+            "en": "The order of the verse is useful in ordinary life. He repeats the terms. He says what he is bound to and where that ends. Allah is named as witness. Many quarrels over wages, rent, loans and family promises begin where one of these was skipped: a condition left vague to avoid awkwardness, a kindness later counted as a debt, a loose yes that each side heard in its own way. Saying things clearly at the start is not coldness. It can protect the relationship as much as the money.",
+            "bn": "আয়াতের এই ক্রম রোজকার জীবনে কাজে লাগে। তিনি শর্তটা আবার বলেন। কিসে তিনি বাঁধা আর সে বাঁধন কোথায় শেষ, তা জানান। সাক্ষী হিসেবে আসে আল্লাহর নাম। মজুরি, ভাড়া, ঋণ বা পরিবারের কথা দেওয়া-নেওয়া নিয়ে কত ঝগড়ার শুরু এর কোনো একটা বাদ পড়ায়। সংকোচে কোনো শর্ত ঝাপসা রাখা হয়েছে। কারও অনুগ্রহ পরে পাওনা হিসেবে গোনা হয়েছে। আলগা একটা 'হ্যাঁ' দুই পক্ষ দুভাবে শুনেছে। শুরুতেই পরিষ্কার করে বলা মানে শীতলতা নয়। তাতে টাকা যেমন বাঁচে, সম্পর্কও বাঁচতে পারে।"
+          },
+          {
+            "en": "It speaks as well to whoever holds the stronger hand. Musa (AS) had come to Madyan a stranger in need, and still there was a line the other side was not to cross. An employer who expects unpaid hours because someone once gave them freely, or a relative who turns a gift into a yearly duty, can ask whether that line has been crossed. And whoever is giving can learn from the other half of the story: owe the eight, give the ten if you are able, and let the deed speak for itself. Allah has already heard what was said.",
+            "bn": "যার হাতে জোর বেশি, আয়াতটি তার সঙ্গেও কথা বলে। মূসা (আঃ) মাদইয়ানে এসেছিলেন অচেনা ও অভাবী হয়ে, তবু এমন এক সীমা ছিল যা অপর পক্ষ পেরোবে না। কেউ একবার খুশিমনে বাড়তি সময় দিয়েছিল বলে যে মালিক বিনা মজুরিতে তা আশা করেন, কিংবা যে আত্মীয় উপহারকে বানিয়ে ফেলেন প্রতি বছরের দায়, তাঁরা নিজেকে জিজ্ঞেস করতে পারেন সীমাটা পেরোনো হলো কি না। আর যিনি দিচ্ছেন, তিনি শিখতে পারেন গল্পের বাকি অর্ধেক থেকে: ৮ বছর দায়, সাধ্য থাকলে ১০ বছরই দিন, আর কাজটাকেই কথা বলতে দিন। যা বলা হয়েছে, আল্লাহ তা শুনেই রেখেছেন।"
+          }
+        ]
+      }
+    ]
+  },
   "28:29": {
     "sections": [
       {
