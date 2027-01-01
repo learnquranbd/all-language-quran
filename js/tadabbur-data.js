@@ -78741,6 +78741,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Allah turns His gifts about among people so that they remember Him: thank Him when the rain reaches you, turn back to Him when it does not, and credit no one else.",
     "lessonBn": "আল্লাহ মানুষের মাঝে তাঁর দান ঘুরিয়ে ঘুরিয়ে দেন, যাতে তারা তাঁকে মনে করে। বৃষ্টি এলে তাঁর শুকরিয়া করুন, না এলে তাঁর দিকেই ফিরুন, আর দানের কৃতিত্ব কখনো অন্য কিছুকে দেবেন না।"
+  },
+  "75:16": {
+    "reflectionEn": "Someone you love is speaking, and you are so afraid of losing a word that your lips begin to move along with theirs. This verse meets the Prophet ﷺ in that very moment. The words of Allah are reaching him, and his tongue is already moving to hold them. He is told that he need not hurry. Nothing in the verse blames his love; it takes a strain away from him, and the next verse gives the reason: the keeping is Allah's. I often rush through the Qur'an for a smaller reason, only to reach the end of the page. What would I hear if my tongue rested for a moment, and the words were allowed to arrive before I tried to own them?",
+    "reflectionBn": "প্রিয় কেউ কথা বলছেন। একটা শব্দও যেন ছুটে না যায়, এই ভয়ে আপনার ঠোঁটও তাঁর সঙ্গে নড়তে শুরু করেছে। ঠিক এমন এক মুহূর্তে আয়াতটি এসে দাঁড়ায় নবী ﷺ-এর সামনে। আল্লাহর কথা তাঁর কাছে পৌঁছাচ্ছে, আর তা ধরে রাখতে তাঁর জিভ এরই মধ্যে নড়ছে। তাঁকে জানানো হলো, তাড়াহুড়োর দরকার নেই। তাঁর ভালোবাসার কোনো দোষ এ আয়াত ধরে না, বরং একটা কষ্ট তাঁর উপর থেকে সরিয়ে নেয়। কারণটা পরের আয়াতেই আছে: সংরক্ষণের ভার আল্লাহর। আমি কুরআন তাড়াহুড়ো করে পড়ি অনেক ছোট কারণে, শুধু পাতাটা শেষ করার জন্য। জিভটা একটু থামিয়ে শব্দগুলোকে আগে পৌঁছাতে দিলে আমি কী শুনতে পেতাম?",
+    "pointsEn": [
+      "When I recite, am I trying to meet the words, or only to get to the end of them?",
+      "Which good thing do I love so much that I have begun to hurry it?",
+      "When someone teaches me, do I let the words reach me before I start repeating them?",
+      "If I were asked today to slow down in something good, would I hear it as blame or as kindness?",
+      "What would one unhurried page of the Qur'an look like in my day?"
+    ],
+    "pointsBn": [
+      "তিলাওয়াতের সময় আমি কি শব্দগুলোর সঙ্গে দেখা করতে চাই, নাকি শুধু শেষে পৌঁছাতে চাই?",
+      "কোন ভালো কাজটাকে এত ভালোবাসি যে তাতেই তাড়াহুড়ো ঢুকে পড়েছে?",
+      "কেউ কিছু শেখালে আমি কি কথাগুলো আগে কানে পৌঁছাতে দিই, নাকি সঙ্গে সঙ্গেই আওড়াতে শুরু করি?",
+      "আজ কেউ যদি কোনো ভালো কাজে আমাকে একটু ধীর হতে বলে, আমি কি তা দোষ ধরা ভাবব, নাকি মমতা?",
+      "আমার দিনের ভেতর তাড়াহুড়ো ছাড়া কুরআনের একটি পাতা পড়ার সময়টা কেমন হতে পারে?"
+    ],
+    "lessonEn": "Love for the Qur'an does not need hurry: let its words reach you first, and trust Allah with what is His to keep.",
+    "lessonBn": "কুরআনকে ভালোবাসতে তাড়াহুড়ো লাগে না: আগে শব্দগুলোকে আপনার কাছে পৌঁছাতে দিন, আর যা রক্ষা করার ভার আল্লাহর, তা তাঁর উপরেই ছেড়ে দিন।"
   }
 };
 

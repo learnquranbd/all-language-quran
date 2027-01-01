@@ -1031,6 +1031,142 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "75:16": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Pronoun Everyone Understood",
+          "bn": "যে সর্বনাম সবাই বুঝেছে"
+        },
+        "p": [
+          {
+            "en": "La tuharrik bihi lisanaka li-ta'jala bihi: do not move your tongue with it, to hasten with it. The verse is six Arabic words, and twice in those six it says bihi, with it, without naming what it is. Ibn Kathir supplies the noun: with the Qur'an. Ibn 'Atiyya says the pronoun goes back to the Book of Allah, which has not been mentioned, yet the context makes it clear. He compares 38:32, and 75:26 in this same surah, where the thing that reaches the collarbones is left unnamed and means the soul.",
+            "bn": "লা তুহাররিক বিহী লিসানাকা লিতাজালা বিহ: তাড়াতাড়ি আয়ত্ত করতে আপনি এর সঙ্গে জিভ নাড়াবেন না। আরবীতে আয়াতটিতে শব্দ ছয়টি। তার মধ্যে দুবার এসেছে 'বিহী', এর সঙ্গে, অথচ জিনিসটা কী তা বলা নেই। ইবন কাসীর নামটা বসিয়ে দেন: কুরআনের সঙ্গে। ইবন আতিয়্যা বলেন, সর্বনামটি ফিরেছে আল্লাহর কিতাবের দিকে। কিতাবের উল্লেখ আগে হয়নি, তবু প্রসঙ্গ থেকেই তা পরিষ্কার। তিনি তুলনা দেন ৩৮:৩২ আয়াতের, আর এই সূরারই ৭৫:২৬ আয়াতের। সেখানেও কণ্ঠার হাড় পর্যন্ত কী এসে পৌঁছায় তার নাম নেই, বোঝানো হয়েছে প্রাণ।"
+          },
+          {
+            "en": "Ar-Razi explains the silence in the same way. The Qur'an may be meant without being mentioned because the situation itself points to it, just as 97:1 says We sent it down on the Night of Decree without naming what was sent down. Then comes the purpose, li-ta'jala bihi. Ibn 'Abbas (RA), in one of at-Tabari's reports through Sa'id ibn Jubayr, explains it as: to hasten to take hold of it. So the verse does not stop a tongue from reciting. It stops one movement, made at one moment, for one reason.",
+            "bn": "রাযীও এই না-বলার ব্যাখ্যা দেন একইভাবে। পরিস্থিতিই যখন দেখিয়ে দেয়, তখন নাম না নিয়েও কুরআন বোঝানো চলে। ৯৭:১ আয়াতেও আছে, আমি একে কদরের রাতে নাযিল করেছি, অথচ কী নাযিল হলো তার নাম নেই। এরপর আসে উদ্দেশ্য, লিতাজালা বিহ। তাবারীর এক বর্ণনায় সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) এর অর্থ করেন: তাড়াতাড়ি তা আয়ত্তে নেওয়ার জন্য। তাই আয়াতটি জিভকে তিলাওয়াত থেকে থামায় না। থামায় কেবল এক বিশেষ মুহূর্তের, এক বিশেষ কারণের নড়াচড়াকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tongue, Lips, or Both",
+          "bn": "জিভ, ঠোঁট, নাকি দুটোই"
+        },
+        "p": [
+          {
+            "en": "The occasion is well attested. Al-Bukhari and Muslim both record, through Sa'id ibn Jubayr from Ibn 'Abbas (RA), that receiving the revelation was hard on the Prophet ﷺ, that he used to move his mouth along with it, and that this verse came down about it. The reflection on 75:17 gives al-Bukhari's wording (number 5) whole, so only its details are set out here. At-Tirmidhi has a shorter version, number 3329, and grades it hasan sahih. In it the reason is stated in a phrase: he wanted to memorise it.",
+            "bn": "আয়াতটি নাযিলের উপলক্ষ মজবুত সূত্রে জানা। বুখারী ও মুসলিম দুজনেই সাঈদ ইবন জুবাইরের সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেছেন: ওহী গ্রহণ করা নবী ﷺ-এর জন্য কষ্টকর ছিল, তিনি ওহীর সঙ্গে সঙ্গে মুখ নাড়াতেন, আর সে প্রসঙ্গেই এ আয়াত নামে। বুখারীর পুরো ভাষ্য (৫ নম্বর) আছে ৭৫:১৭ আয়াতের আলোচনায়, তাই এখানে শুধু খুঁটিনাটিগুলো দেখা যাক। তিরমিযীর বর্ণনাটি ছোট, নম্বর ৩৩২৯, আর তিনি একে হাসান সহীহ বলেছেন। কারণটা সেখানে এক কথায় বলা: তিনি তা মুখস্থ করতে চাইতেন।"
+          },
+          {
+            "en": "The verse says tongue. The narrations say sometimes lips, as in al-Bukhari 5, sometimes tongue, as in his number 4927, and sometimes both, as in his number 4929 and in the version al-Baghawi chose for this verse. That last one adds a small human detail: the strain could be recognised in him. Those near him could see that revelation was coming by what it cost him. In at-Tirmidhi's version the narrator Sufyan moved his own lips to show how it had looked, so the report was passed on by sight as well as by sound.",
+            "bn": "আয়াতে আছে জিভের কথা। বর্ণনাগুলোতে কোথাও ঠোঁট, যেমন বুখারীর ৫ নম্বরে। কোথাও জিভ, যেমন তাঁর ৪৯২৭ নম্বরে। কোথাও দুটোই, যেমন তাঁর ৪৯২৯ নম্বরে, আর বাগাভী এ আয়াতের জন্য যে বর্ণনাটি বেছে নিয়েছেন সেটিতে। শেষেরটিতে মনে দাগ কাটার মতো ছোট্ট একটা কথাও আছে: কষ্টটা তাঁকে দেখেই বোঝা যেত। কাছের মানুষেরা তাঁর কষ্ট দেখে টের পেতেন, ওহী আসছে। তিরমিযীর বর্ণনায় বর্ণনাকারী সুফিয়ান নিজের ঠোঁট নেড়ে দেখিয়েছিলেন ব্যাপারটা কেমন ছিল। কথাটা তাই শুধু কানে শুনে নয়, চোখে দেখেও পরের জনের কাছে পৌঁছেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Moved Him to Hurry",
+          "bn": "তাড়াটা এসেছিল কোথা থেকে"
+        },
+        "p": [
+          {
+            "en": "Why did he hurry? Al-Mawardi sets down two answers side by side. From Ibn 'Abbas (RA): he moved his tongue to keep the words in mind, for fear of forgetting them, and it was hard on him. From ash-Sha'bi: he was quick to speak them out of love, because they were sweet on his tongue. As-Sa'di uses one word, hirs, keen eagerness. The Muyassar says he feared the words would slip away. The reflection on 75:17 lays out how at-Tabari sorted such reports into two camps and which one he judged nearer to the text.",
+            "bn": "তিনি তাড়াহুড়ো করতেন কেন? মাওয়ার্দী দুটো উত্তর পাশাপাশি রাখেন। ইবন আব্বাস (রাঃ) থেকে: ভুলে যাওয়ার ভয়ে, কথাগুলো মনে রাখতে তিনি জিভ নাড়াতেন, আর তাতে তাঁর কষ্ট হতো। শাবী থেকে: ভালোবাসার টানে তিনি তাড়াতাড়ি উচ্চারণ করতেন, কারণ কথাগুলো তাঁর জিভে মিষ্টি লাগত। সা'দী বলেন একটি শব্দে, হিরস, মানে প্রবল আগ্রহ। মুয়াসসার বলে, কথাগুলো ছুটে যাবে বলে তিনি ভয় পেতেন। এসব বর্ণনাকে তাবারী কীভাবে দুই দলে ভাগ করেছেন আর কোনটিকে আয়াতের বেশি কাছের মনে করেছেন, তা আছে ৭৫:১৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ibn 'Atiyya hands down ash-Sha'bi's view in different words, and they add a third motive: it was from his eagerness to deliver the message, and his striving for the sake of Allah, that he sometimes wished to utter part of what was revealed before the revelation was complete. Abu Hayyan carries nearly the same sentence. Love of the words, fear of losing them, and the duty to deliver them: these are the motives the commentators name. Every one of them is a form of care.",
+            "bn": "ইবন আতিয়্যা শাবীর মতটি এনেছেন অন্য ভাষায়, আর তাতে তৃতীয় একটি কারণ যোগ হয়। রিসালাত পৌঁছে দেওয়ার আগ্রহে আর আল্লাহর জন্য প্রাণপণ চেষ্টায় তিনি কখনো কখনো ওহী পুরো হওয়ার আগেই তার কিছু অংশ উচ্চারণ করতে চাইতেন। আবু হাইয়ানও প্রায় একই বাক্য এনেছেন। কথাগুলোর প্রতি ভালোবাসা, হারানোর ভয়, আর সেগুলো পৌঁছে দেওয়ার দায়িত্ব: তাফসীরকারেরা এই কারণগুলোই বলেন। এর প্রতিটিই যত্নের একেকটা রূপ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forbidden Out of Tenderness",
+          "bn": "মমতা থেকে আসা নিষেধ"
+        },
+        "p": [
+          {
+            "en": "Do not is a hard phrase to hear, and the commentators are careful about its tone. Ibn 'Ashur calls it a prohibition of mercy and compassion, because of the hardship the Prophet ﷺ was meeting in it: once Allah had undertaken to preserve the Qur'an, He told him not to burden himself with moving his tongue. Ibn Kathir opens his comment by calling the passage a teaching from Allah to His Messenger on how to receive the revelation from the angel. Ma'arif al-Qur'an says he was advised not to exert himself so strenuously.",
+            "bn": "'করবেন না' কথাটা শুনতে কঠিন লাগে, তাই এর সুর নিয়ে তাফসীরকারেরা সতর্ক। ইবন আশূর একে বলেন রহমত ও মমতার নিষেধ, কারণ এ কাজে নবী ﷺ-এর কষ্ট হচ্ছিল। আল্লাহ যখন কুরআন সংরক্ষণের ভার নিলেন, তখন তাঁকে বললেন জিভ নাড়ানোর বোঝা নিজের উপর না চাপাতে। ইবন কাসীর আলোচনা শুরুই করেন এই বলে যে এটি আল্লাহর পক্ষ থেকে তাঁর রাসূলের জন্য শিক্ষা, ফেরেশতার কাছ থেকে ওহী কীভাবে নিতে হবে। মাআরিফুল কুরআন বলে, তাঁকে এত কঠোর পরিশ্রম না করার পরামর্শ দেওয়া হয়েছে।"
+          },
+          {
+            "en": "Ar-Razi answers anyone who would read a fault into the verse. Perhaps, he says, that hurrying was permitted up to the time it was forbidden; a thing may well be allowed at one time and then disallowed at another. On that answer the verse does not look back to reproach. It opens a new way of receiving from that moment on. Ibn 'Ashur also offers a guess about the timing: while the surahs were few he had no such fear, and when they had grown to about thirty he began to be anxious that some verses might slip from him.",
+            "bn": "এ আয়াতে কেউ দোষের ইঙ্গিত খুঁজলে রাযী তার জবাব দেন। তিনি বলেন, নিষেধ আসার আগ পর্যন্ত হয়তো ওই তাড়াহুড়োর অনুমতিই ছিল। একটা জিনিস এক সময়ে অনুমোদিত থেকে আরেক সময়ে নিষিদ্ধ হতেই পারে। এ জবাব মেনে নিলে আয়াতটি পেছনে ফিরে তিরস্কার করে না, বরং সেই মুহূর্ত থেকে ওহী গ্রহণের নতুন এক নিয়ম খুলে দেয়। সময়টা নিয়ে ইবন আশূরের একটা অনুমানও আছে: সূরা যখন অল্প ছিল তখন তাঁর এমন ভয় ছিল না, সংখ্যা তিরিশের কাছাকাছি পৌঁছালে কোনো আয়াত ছুটে যাওয়ার দুশ্চিন্তা শুরু হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Qaffal Hears Another Scene",
+          "bn": "কাফফাল শুনলেন অন্য দৃশ্য"
+        },
+        "p": [
+          {
+            "en": "One scholar proposed a different listener. Ar-Razi reports al-Qaffal's view that these words are not addressed to the Messenger ﷺ at all but to the human being of 75:13, who is informed that Day of what he sent ahead and kept back. His record is laid before him and he is told, as in 17:14, read your record. He begins, and his tongue stumbles from intense fear and rapid reading. Then it is said to him: do not move your tongue with it to hasten it; it is for Us to gather your deeds and read them to you.",
+            "bn": "একজন আলেম প্রস্তাব করেছেন, শ্রোতা আসলে অন্য কেউ। রাযী কাফফালের মত জানান: কথাগুলো রাসূল ﷺ-কে বলা নয়, বলা হচ্ছে ৭৫:১৩ আয়াতের সেই মানুষকে, যাকে সেদিন জানানো হবে সে কী আগে পাঠিয়েছে আর কী পেছনে রেখে এসেছে। তার আমলনামা তার সামনে রাখা হয়, আর ১৭:১৪ আয়াতের মতো বলা হয়, তোমার কিতাব পড়ো। সে পড়তে শুরু করে, কিন্তু প্রচণ্ড ভয়ে আর দ্রুত পড়ার চাপে জিভ জড়িয়ে যায়। তখন তাকে বলা হয়: তাড়াতাড়ি শেষ করতে জিভ নাড়িও না, তোমার আমল একত্র করা আর তা তোমাকে পড়ে শোনানো আমার কাজ।"
+          },
+          {
+            "en": "Al-Qaffal, as ar-Razi quotes him, called this a good reading that nothing in reason repels, though the transmitted reports do not carry it. Later scholars answered it. Abu Hayyan says that what is apparent, and what is soundly stated about the occasion, is that the address is to the Messenger ﷺ. Ibn 'Ashur replies that even if reason does not repel it, Arabic style and the meanings of the words shy away from it. The view is recorded here as its author left it, with his own caution attached. It describes a scene of that Day and lets nobody pronounce on a living person's record.",
+            "bn": "রাযীর উদ্ধৃতিতে কাফফাল নিজেই বলেন, এটি সুন্দর একটি ব্যাখ্যা, যুক্তিতে একে ঠেকানোর কিছু নেই, তবে বর্ণনাগুলোতে এর উল্লেখ আসেনি। পরের আলেমেরা এর জবাব দিয়েছেন। আবু হাইয়ান বলেন, যা স্পষ্ট আর নাযিলের উপলক্ষ হিসেবে যা সহীহভাবে বলা আছে, তা হলো সম্বোধনটি রাসূল ﷺ-এর প্রতি। ইবন আশূরের জবাব: যুক্তি না ঠেকালেও আরবী বাচনভঙ্গি আর শব্দগুলোর অর্থ এ ব্যাখ্যার সঙ্গে খাপ খায় না। মতটি এখানে রাখা হলো এর প্রবক্তা যেমন রেখে গেছেন, তাঁর নিজের সতর্কতাসহ। এতে সেই দিনের একটি দৃশ্য আঁকা হয়েছে, জীবিত কারও আমলনামা নিয়ে রায় দেওয়ার অধিকার কাউকে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Teacher Pauses the Lesson",
+          "bn": "পাঠ থামিয়ে শিক্ষকের একটি কথা"
+        },
+        "p": [
+          {
+            "en": "Just before this verse, man is offering excuses on the Day. Just after the four verses, the surah is speaking again of people who love the immediate. Why does this instruction stand in between? Ar-Razi takes up the question at length, answering people who said that the verse has no link with what comes before it. His first answer is that the hurrying may have happened while these very verses were being sent down, and so it was addressed there and then, in the middle of them.",
+            "bn": "এ আয়াতের ঠিক আগে কিয়ামতের দিনে মানুষ অজুহাত দিচ্ছে। চারটি আয়াত পরেই সূরা আবার বলছে তাদের কথা, যারা নগদ দুনিয়াকে ভালোবাসে। মাঝখানে এ নির্দেশ কেন? রাযী প্রশ্নটা নিয়ে লম্বা আলোচনা করেছেন। যারা বলত আগের কথার সঙ্গে এ আয়াতের কোনো যোগ নেই, তিনি তাদের জবাব দিচ্ছেন। তাঁর প্রথম উত্তর: তাড়াহুড়োটা হয়তো ঘটেছিল ঠিক এই আয়াতগুলো নাযিল হওয়ার সময়েই। তাই কথাটাও বলা হয়েছে তখনই, আয়াতগুলোর মাঝখানে।"
+          },
+          {
+            "en": "He gives a picture from the classroom. A teacher is explaining something, and the student begins to look right and left. In the middle of the lesson the teacher says, do not look right and left, and then goes back to the lesson. If someone later passes on the lesson with that sentence still inside it, a listener who does not know what happened will think the sentence out of place. Whoever knows the event will see that the order is good. The pause, on this view, is a trace of a living moment.",
+            "bn": "এরপর তিনি পড়ার ঘরের একটা ছবি আঁকেন। শিক্ষক কিছু বোঝাচ্ছেন, আর ছাত্র এদিক-ওদিক তাকাতে শুরু করেছে। পাঠের মাঝখানেই শিক্ষক বললেন, এদিক-ওদিক তাকিও না। তারপর ফিরে গেলেন পাঠে। পরে কেউ যদি ওই বাক্যসহ পুরো পাঠটা অন্যকে শোনায়, যে ঘটনা জানে না তার কাছে বাক্যটা বেখাপ্পা লাগবে। আর যে ঘটনা জানে, সে বুঝবে সাজানোটা সুন্দর। এ মতে এই বিরতি আসলে এক জীবন্ত মুহূর্তের চিহ্ন।"
+          },
+          {
+            "en": "Ibn 'Ashur reaches a similar place by another road. He calls the passage a parenthesis: it came down while the surah was coming down, for its own purpose, and since it was not a separate surah it stayed between the verses where it descended. That it came down during this surah, he says, is a point without disagreement among the scholars of hadith and the leading commentators. He compares 19:64, where the angels' words stand inside Surah Maryam, and 2:238, where the command to guard the prayers stands among the rulings on spouses.",
+            "bn": "ইবন আশূর অন্য পথে প্রায় একই জায়গায় পৌঁছান। তিনি অংশটিকে বলেন কথার মাঝখানে বসা আলাদা একটি কথা। সূরাটি নাযিল হওয়ার সময়েই এটি নেমেছে নিজস্ব উদ্দেশ্যে। আলাদা সূরা নয় বলে যে আয়াতগুলোর মাঝে নেমেছিল, সেখানেই রয়ে গেছে। তিনি বলেন, এ সূরা নাযিলের সময়েই যে এটি নেমেছে, তা নিয়ে হাদীসবিদ ও বড় তাফসীরকারদের মধ্যে দ্বিমত নেই। তিনি তুলনা দেন ১৯:৬৪ আয়াতের, যেখানে সূরা মারইয়ামের ভেতরে ফেরেশতাদের কথা এসেছে। আরেকটি তুলনা ২:২৩৮, যেখানে স্বামী-স্ত্রীর বিধানের মাঝখানে এসেছে নামায রক্ষার হুকুম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Haste on Either Side",
+          "bn": "দুই পাশেই তাড়াহুড়ো"
+        },
+        "p": [
+          {
+            "en": "There may also be a thread in the meaning. Ar-Razi's second answer is haste itself. Before this verse, in 75:5, man wants to go on sinning ahead of him; after it, 75:20 says you love al-'ajila, the thing that comes quickly. Between the two, he says, haste is shown to be disapproved of. The root of li-ta'jala here and of al-'ajila there is the same. The two hastes are still worlds apart, and ar-Razi's own answer about permission, given above, should be kept in mind: one runs after what will pass, and the other was love for the words of Allah.",
+            "bn": "যোগসূত্র থাকতে পারে অর্থের ভেতরেও। রাযীর দ্বিতীয় উত্তর হলো তাড়াহুড়ো নিজেই। এ আয়াতের আগে ৭৫:৫ আয়াতে মানুষ চায় সামনের দিনগুলোতেও গুনাহ করে যেতে। পরে ৭৫:২০ আয়াত বলে, তোমরা ভালোবাসো আল-আজিলা, যা চটজলদি হাতে আসে। তিনি বলেন, এ দুয়ের মাঝখানে জানানো হলো, তাড়াহুড়ো পছন্দনীয় নয়। এখানকার লিতাজালা আর ওখানকার আল-আজিলা একই মূল থেকে এসেছে। তবু দুই তাড়াহুড়োর মধ্যে আকাশ-পাতাল তফাত, আর অনুমতি নিয়ে রাযীর আগের জবাবটাও মনে রাখা দরকার: একটি ছোটে ফুরিয়ে যাওয়া জিনিসের পেছনে, অন্যটি ছিল আল্লাহর কথার প্রতি ভালোবাসা।"
+          },
+          {
+            "en": "Al-Biqa'i, whose commentary is devoted to how verses fit together, speaks of this haste in quite different terms. The Prophet ﷺ moved his tongue, he says, out of reverence for this Qur'an, for its majesty and for the treasures of happiness and knowledge in it. He then finds something more in the instruction: a notice that the Prophet ﷺ had no share in producing this Qur'an beyond receiving it well, which sets it far from human speech. A speaker composes his own words. Here the one addressed is told to be still until the words have reached him.",
+            "bn": "আয়াতের সঙ্গে আয়াতের মিল খোঁজাই বিকাঈর তাফসীরের মূল কাজ। এ তাড়াহুড়োর কথা তিনি বলেন একেবারে অন্য সুরে। তাঁর কথায়, নবী ﷺ জিভ নাড়াতেন এই কুরআনের প্রতি সম্মান থেকে, এর মহিমার জন্য, এর ভেতরের সৌভাগ্য ও জ্ঞানের ভান্ডারের জন্য। এরপর নির্দেশটির মধ্যে তিনি আরও একটি কথা পান: সুন্দরভাবে গ্রহণ করা ছাড়া এ কুরআনে নবী ﷺ-এর নিজের কোনো হাত নেই, আর তাতেই এটি মানুষের কথা থেকে বহু দূরে সরে যায়। বক্তা নিজের কথা নিজে সাজায়। এখানে যাঁকে বলা হচ্ছে, তাঁকে বলা হলো শব্দগুলো পৌঁছানো পর্যন্ত স্থির থাকতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Unhurried Tongue Today",
+          "bn": "আজকের দিনে ধীর জিভ"
+        },
+        "p": [
+          {
+            "en": "This instruction was given to the Prophet ﷺ about revelation, and no reader stands where he stood. Nor does it tell anyone to stop repeating the Qur'an in order to learn it. Az-Zamakhshari describes what was asked of him as an order in time: to give the recitation his heart and his hearing until it was complete, and then to follow it with study until it was firmly settled in him. Ibn Kathir and al-Qurtubi set beside it 20:114, which forbids the same haste and teaches a prayer in its place: my Lord, increase me in knowledge.",
+            "bn": "এ নির্দেশ নবী ﷺ-কে দেওয়া হয়েছিল ওহী গ্রহণের বিষয়ে। তিনি যেখানে দাঁড়িয়ে ছিলেন, কোনো পাঠক সেখানে দাঁড়ায় না। শেখার জন্য কুরআন বারবার পড়তেও এ আয়াত কাউকে মানা করে না। যামাখশারীর বর্ণনায় তাঁর কাছে যা চাওয়া হয়েছিল, তা আগে-পরের একটা ক্রম: পাঠ শেষ না হওয়া পর্যন্ত মন আর কান দিয়ে শোনা, তারপর তা চর্চা করা, যতক্ষণ না ভেতরে গেঁথে যায়। ইবন কাসীর ও কুরতুবী এর পাশে রাখেন ২০:১১৪ আয়াত। সেখানেও একই তাড়াহুড়োর নিষেধ আছে, আর তার জায়গায় শেখানো হয়েছে একটি দোয়া: হে আমার রব, আমার জ্ঞান বাড়িয়ে দিন।"
+          },
+          {
+            "en": "So a few questions stay with the reader. He hurried because he loved the words; why do I hurry? If it is only to finish a page or a portion, the next recitation could begin with one slow verse, heard to its last word before the tongue moves on. And where a good work has become a strain, in learning, teaching or serving, it may help to remember how this strain was met. He was not told to love it less. He was told that the keeping of it belonged to Allah.",
+            "bn": "পাঠকের জন্য তাই কয়েকটা প্রশ্ন থেকে যায়। তিনি তাড়াহুড়ো করতেন কথাগুলোকে ভালোবেসে, আমি করি কেন? কারণটা যদি হয় শুধু একটা পাতা বা নির্ধারিত অংশ শেষ করা, তবে পরের তিলাওয়াত শুরু হতে পারে একটি ধীর আয়াত দিয়ে, যার শেষ শব্দটা পর্যন্ত শোনার পরই জিভ সামনে এগোবে। শেখা, শেখানো বা খেদমতের মতো কোনো ভালো কাজ যখন বোঝা হয়ে ওঠে, তখন মনে করা যায় তাঁর কষ্টের জবাব কীভাবে এসেছিল। তাঁকে কম ভালোবাসতে বলা হয়নি। বলা হয়েছিল, এর সংরক্ষণের ভার আল্লাহর।"
+          }
+        ]
+      }
+    ]
+  },
   "75:17": {
     "sections": [
       {
