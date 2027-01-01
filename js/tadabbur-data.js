@@ -73763,6 +73763,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask for your share in a good deed, grieve if it is beyond your means, and then do what is still in reach. Allah sees the longing that had nothing to spend.",
     "lessonBn": "ভালো কাজে নিজের ভাগটা চেয়ে নিন, সামর্থ্যে না কুলালে দুঃখ করুন, তারপর যতটুকু নাগালে আছে ততটুকু করুন। যে আকাঙ্ক্ষার হাতে খরচ করার কিছু ছিল না, আল্লাহ তা-ও দেখেন।"
+  },
+  "36:39": {
+    "reflectionEn": "Last week it filled the window. Tonight I have to search for it, a thin bent line low in the sky, and the verse hands me something from a farmyard to compare it with: an old date stalk, dried out and curved. The same moon. Nothing went wrong on the way down. Its fullness was measured out, and so was its thinness, night by night, by the One who set its stations. I like being seen at my fullest, and I hide the weeks when I have little to give. Yet this verse does not skip the last nights. It describes them most closely. Can I accept the small part of my own month as measured too, and keep moving through it until He brings the light again?",
+    "reflectionBn": "গত সপ্তাহেও তার আলোয় জানালা ভরে ছিল। আজ তাকে খুঁজে বের করতে হয়, আকাশের নিচের দিকে সরু বাঁকা এক দাগ। আয়াতটি তুলনার জন্য আমার হাতে তুলে দেয় খেজুরবাগানের এক সাধারণ জিনিস: কাঁদির পুরোনো ডাঁটা, শুকিয়ে বেঁকে যাওয়া। চাঁদ কিন্তু সেই একটাই। কমতে কমতে তার কোথাও কোনো গোলমাল হয়নি। যিনি তার মনযিলগুলো ঠিক করেছেন, তার ভরা রূপ তাঁরই মাপা, রাতের পর রাত সরু হয়ে আসাটাও তাঁরই মাপা। আমি চাই লোকে আমাকে ভরা অবস্থাতেই দেখুক। যে সপ্তাহগুলোতে দেওয়ার মতো তেমন কিছু থাকে না, সেগুলো লুকিয়ে রাখি। অথচ আয়াতটি শেষের রাতগুলো এড়িয়ে যায় না, বরং সেগুলোর ছবিই আঁকে সবচেয়ে কাছ থেকে। নিজের মাসের এই ছোট অংশটুকুও মাপা বলে আমি কি মেনে নিতে পারি? তিনি আবার আলো আনা পর্যন্ত কি চলতে থাকতে পারি?",
+    "pointsEn": [
+      "When did I last go outside only to see what shape the moon was in?",
+      "Which season of my life feels like the last thin nights of the month, and have I told Allah so?",
+      "Do I value people less when they are old, tired or able to give little, and who has felt that from me?",
+      "What small act of worship can I keep even on the days when I have almost no strength?",
+      "Do I know today's date in the lunar month, and what would change if I followed it?"
+    ],
+    "pointsBn": [
+      "চাঁদটা আজ কেমন আকারে আছে, শুধু এটুকু দেখতে আমি শেষ কবে ঘরের বাইরে গিয়েছি?",
+      "জীবনের কোন সময়টা আমার কাছে মাসের শেষের সরু রাতগুলোর মতো লাগে? সে কথা কি আল্লাহকে বলেছি?",
+      "মানুষ বুড়ো হলে, ক্লান্ত হলে বা তেমন কিছু দিতে না পারলে আমার চোখে কি তার দাম কমে যায়? আমার আচরণে কে তা টের পেয়েছে?",
+      "যেদিন গায়ে প্রায় কোনো জোর থাকে না, সেদিনও কোন ছোট আমলটা আমি ধরে রাখতে পারি?",
+      "আজ চাঁদের মাসের কত তারিখ, আমি কি জানি? এই হিসাব মেনে চললে আমার জীবনে কী বদলাত?"
+    ],
+    "lessonEn": "The One who measured the moon's fullness also measured its thinnest night. Do not despair in your own small seasons; keep moving, and trust Him to bring the light again.",
+    "lessonBn": "চাঁদের ভরা রূপ যিনি মেপে দিয়েছেন, তার সবচেয়ে সরু রাতটিও তাঁরই মাপা। নিজের ছোট হয়ে আসা সময়ে নিরাশ হবেন না; চলতে থাকুন, আর ভরসা রাখুন তিনি আবার আলো আনবেন।"
   }
 };
 

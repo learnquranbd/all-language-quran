@@ -2931,6 +2931,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "36:39": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Sun to the Moon",
+          "bn": "সূর্যের পর চাঁদের পালা"
+        },
+        "p": [
+          {
+            "en": "Wal-qamara qaddarnahu manazila hatta 'ada ka-l-'urjuni l-qadim: and the moon, We have measured it in stations, until it returned like the old date stalk. The Arabic is seven words long. The night was made a sign in 36:37, the sun was set running in 36:38, and now the third light of the passage gets a sentence of its own. At-Tabari puts its sense this way: a sign for them is Our measuring the moon in stations, for its decrease after it had reached its limit, its completeness and its evenness.",
+            "bn": "ওয়াল কামারা কাদ্দারনাহু মানাযিলা হাত্তা 'আদা কাল 'উরজূনিল কাদীম: আর চাঁদ, আমি তাকে মনযিলে মনযিলে মেপে দিয়েছি, শেষে সে ফিরে আসে পুরোনো খেজুর-ডাঁটার মতো হয়ে। আরবিতে শব্দ মাত্র ৭টি। ৩৬:৩৭ আয়াতে রাত ছিল নিদর্শন, ৩৬:৩৮ আয়াতে সূর্যের ছুটে চলা। এবার চাঁদ পেল নিজের একটি বাক্য। তাবারী অর্থটা বলেন এভাবে: তাদের জন্য এক নিদর্শন হলো, আমি চাঁদকে মনযিলে মনযিলে মেপে দিয়েছি, যাতে শেষ সীমায়, পূর্ণতায় ও সমতায় পৌঁছানোর পর সে আবার কমতে থাকে।"
+          },
+          {
+            "en": "Ibn Kathir explains what the moon adds to the sun. Allah made it travel on another course, he says, by which the passing of the months is known, just as night and day are known by the sun. He sets three verses beside this one: 2:189, 10:5 and 17:12. The sun, in his description, rises and sets each day with a single light, while the moon changes from night to night. What the count of months is for, in worship and in dealings, is told in the reflections on 2:189 and 10:5.",
+            "bn": "সূর্যের পাশে চাঁদ বাড়তি কী দেয়, ইবন কাসীর তা খুলে বলেন। আল্লাহ চাঁদকে চালিয়েছেন অন্য এক চলনে, যা দেখে মাস পার হওয়া বোঝা যায়, যেমন সূর্য দিয়ে বোঝা যায় রাত আর দিন। এ আয়াতের পাশে তিনি তিনটি আয়াত রাখেন: ২:১৮৯, ১০:৫ ও ১৭:১২। তাঁর বর্ণনায় সূর্য রোজ একই আলো নিয়ে ওঠে আর ডোবে, চাঁদ বদলায় রাতে রাতে। ইবাদত ও লেনদেনে মাসের হিসাব কী কাজে লাগে, সে কথা আছে ২:১৮৯ ও ১০:৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Qamara or Al-Qamaru",
+          "bn": "আল-কামারা, না আল-কামারু"
+        },
+        "p": [
+          {
+            "en": "The first word is recited in two ways. Al-Baghawi names the reciters: Ibn Kathir the reciter, Nafi' and the people of Basra read al-qamaru, with the nominative, joined to the words a sign for them is the night; the others read al-qamara, with the accusative, because of the verb qaddarnahu. The first gives: and a sign for them is the moon. The second gives: and We measured the moon. At-Tabari calls both well known and sound in meaning, and says that whichever of them a reciter recites, he is right.",
+            "bn": "প্রথম শব্দটি দুভাবে পড়া হয়। কারা কীভাবে পড়েন, বাগাভী তা জানান। কারী ইবন কাসীর, নাফি' ও বসরার কারীরা পড়েন আল-কামারু, পেশ দিয়ে। তাঁরা একে জোড়েন 'তাদের জন্য এক নিদর্শন রাত' কথাটির সঙ্গে। বাকিরা পড়েন আল-কামারা, যবর দিয়ে, কাদ্দারনাহু ক্রিয়ার কারণে। প্রথমটির অর্থ: তাদের জন্য আরেক নিদর্শন চাঁদ। দ্বিতীয়টির অর্থ: আর চাঁদকে আমি মেপে দিয়েছি। তাবারী বলেন, দুটি কিরাআতই সুপরিচিত, দুটির অর্থই সঠিক, যে যেটিই পড়ুক সে ঠিক পড়েছে।"
+          },
+          {
+            "en": "The grammarians were less even-handed. Al-Qurtubi reports that Abu 'Ubayd chose the accusative, because a verb stands before the word, naslakhu, and another after it, qaddarnahu. An-Nahhas answered that all the scholars of Arabic, as far as he knew, held otherwise, among them al-Farra', who said the nominative pleased him more; and nearer to the moon than naslakhu stands tajri, runs, with the sun before it in the nominative. Abu Hatim also preferred it. The debate is over which is smoother, and the sign is the same in both.",
+            "bn": "ব্যাকরণবিদেরা অবশ্য একটিকে এগিয়ে রেখেছেন। কুরতুবী জানান, আবু উবাইদ বেছে নিয়েছিলেন যবরের পাঠ। তাঁর যুক্তি, শব্দটির আগে একটি ক্রিয়া আছে, নাসলাখু, পরেও একটি আছে, কাদ্দারনাহু। নাহহাস জবাবে বলেন, তাঁর জানামতে আরবি ভাষার সব পণ্ডিতের মত এর উল্টো। তাঁদের একজন ফাররা, যিনি বলেছেন পেশের পাঠই তাঁর বেশি পছন্দ। তা ছাড়া নাসলাখুর চেয়ে কাছে আছে তাজরী, অর্থাৎ ছুটে চলে, আর তার আগে সূর্য শব্দটিতে পেশই আছে। আবু হাতিমও পেশকে এগিয়ে রাখেন। তর্কটা কোনটি বেশি মানানসই তা নিয়ে, নিদর্শন দুই পাঠেই এক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How a Moon Is Stations",
+          "bn": "চাঁদ কীভাবে মনযিল হয়"
+        },
+        "p": [
+          {
+            "en": "Manazil is the plural of manzil, which Ma'arif al-Qur'an explains as a place one arrives at. The Qur'an uses this plural twice, here and in 10:5, both times of this measuring. But the wording is compressed, and al-Qurtubi raises the question it invites: the moon is not the stations, so how can it be said, We measured it stations? He gives two answers. Either the sense is, We measured it as a thing possessing stations, as 12:82 says ask the town; or it is, We measured stations for it, with the small word for left out.",
+            "bn": "মানাযিল হলো মানযিলের বহুবচন। মাআরিফুল কুরআনের ব্যাখ্যায় মানযিল মানে পৌঁছানোর জায়গা। এই বহুবচন কুরআনে এসেছে দুবার, এখানে আর ১০:৫ আয়াতে, দুবারই এই মাপার কথায়। তবে বাক্যটি খুব আঁটসাঁট। তাই কুরতুবী একটি প্রশ্ন তোলেন: চাঁদ তো নিজে মনযিল নয়, তাহলে 'তাকে মনযিল করে মেপেছি' বলা হলো কীভাবে? জবাব দেন দুটি। এক, অর্থ হলো তাকে মনযিলওয়ালা করে মেপেছি, যেমন ১২:৮২ আয়াতে আছে 'জনপদকে জিজ্ঞেস করুন'। দুই, অর্থ হলো তার জন্য মনযিল মেপেছি, 'জন্য' বোঝানো ছোট্ট হরফটি বাদ গেছে।"
+          },
+          {
+            "en": "How many are they? Al-Qurtubi counts twenty-eight, one for each night, after which the moon is hidden and then rises as a crescent. As-Sa'di also gives it one station a night, without a total. Ma'arif says a month would make it twenty-nine or thirty, but since the moon disappears for at least a day, the number is generally taken as twenty-eight. The verse gives no figure. Ma'arif remarks that the Qur'an is far above the technical names, and means only the distances the moon crosses on particular days. Those names belong to the reflection on 10:5.",
+            "bn": "মনযিল কয়টি? কুরতুবী গোনেন ২৮টি, প্রতি রাতে একটি করে। তারপর চাঁদ আড়ালে যায়, আবার ওঠে নতুন চাঁদ হয়ে। সা'দীও বলেন প্রতি রাতে এক মনযিল, তবে মোট সংখ্যা দেন না। মাআরিফ বলে, মাসের হিসাবে ২৯ বা ৩০টি হওয়ার কথা। কিন্তু চাঁদ অন্তত এক দিন দেখা যায় না, তাই সাধারণত ২৮টি ধরা হয়। আয়াতে কোনো সংখ্যা নেই। মাআরিফের মন্তব্য, এসব পারিভাষিক নামের অনেক ঊর্ধ্বে কুরআন; নির্দিষ্ট দিনগুলোতে চাঁদ যে পথ পেরোয়, শুধু সেটুকুই বোঝানো উদ্দেশ্য। নামগুলোর কথা ১০:৫ আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ten Names for Thirty Nights",
+          "bn": "ত্রিশ রাতের দশ নাম"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir follows the moon through its month. On the first night it rises slight, with little light; on the second its light grows and it climbs a station; the higher it goes the brighter it becomes, until its light is complete on the fourteenth night. Then it begins to lessen until the month's end, when it becomes like the old date stalk. The Muyassar tells it in one sentence: it begins as a slight crescent, fills into a round moon, then goes back to being slight. The word measured covers the whole curve, the rise as well as the decline.",
+            "bn": "ইবন কাসীর মাসজুড়ে চাঁদের পিছু নেন। প্রথম রাতে সে ওঠে ক্ষীণ হয়ে, আলো সামান্য। দ্বিতীয় রাতে আলো বাড়ে, এক মনযিল উপরে ওঠে। যত ওঠে তত উজ্জ্বল হয়, চৌদ্দতম রাতে আলো পূর্ণ হয়। এরপর কমতে শুরু করে মাসের শেষ পর্যন্ত, তখন সে হয়ে যায় পুরোনো খেজুর-ডাঁটার মতো। মুয়াসসার একটি বাক্যে বলে: শুরুতে ক্ষীণ নতুন চাঁদ, তারপর ভরে গোল, তারপর আবার ক্ষীণ। 'মেপে দিয়েছি' কথাটি পুরো পথটুকুকেই ধরে, বাড়াটাও, কমাটাও।"
+          },
+          {
+            "en": "The Arabs, he adds, had a name for every three nights. First came ghurar, then nufal; then tusa', because the last of them is the ninth, and 'ushar, because the first of them is the tenth. Next were al-bid, the white nights, lit by the moon to their end, and dura', whose beginnings are dark because the moon is late, like a sheep with a black head. After these came zulam, hanadis, da'adi and mihaq, when the moon is effaced. Abu 'Ubayd, he notes, did not accept the names for the ninth and the tenth.",
+            "bn": "তিনি আরও জানান, আরবরা প্রতি তিনটি রাতের আলাদা নাম রেখেছিল। প্রথমে গুরার, তারপর নুফাল। তারপর তুসা', কারণ এর শেষ রাতটি নবম। তারপর 'উশার, কারণ এর প্রথম রাতটি দশম। এরপর আল-বীদ, সাদা রাত, যেগুলো শেষ পর্যন্ত চাঁদের আলোয় ভরা। তারপর দুরা', যার শুরুটা অন্ধকার, কারণ চাঁদ ওঠে দেরিতে; কালো মাথার ভেড়ার সঙ্গে এর মিল। শেষে যুলাম, হানাদিস, দাআদী আর মিহাক, যখন চাঁদ মিলিয়ে যায়। তিনি উল্লেখ করেন, নবম ও দশমের নাম দুটি আবু উবাইদ মানতেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What an 'Urjun Is",
+          "bn": "'উরজূন জিনিসটা কী"
+        },
+        "p": [
+          {
+            "en": "'Urjun occurs in the Qur'an only here. At-Tabari describes it as the part of the date bunch from where it grows on the palm to where the fruit-bearing strands begin; al-Baghawi calls it the stem that carries those strands. Tha'lab, in al-Qurtubi, means by it what is left on the palm once the bunch has been cut, and al-Jawhari says much the same: the base of the bunch, which curves and stays on the tree, dry, after the strands are cut from it. So some picture the whole stalk, and others the stump of a harvest already taken.",
+            "bn": "'উরজূন শব্দটি কুরআনে এসেছে শুধু এখানেই। তাবারীর বর্ণনায় এ হলো খেজুরের কাঁদির সেই অংশ, যা গাছে গজানোর জায়গা থেকে ফল ধরার ছড়াগুলো শুরু হওয়া পর্যন্ত। বাগাভী বলেন, যে ডাঁটা ছড়াগুলো বয়ে রাখে। কুরতুবীর উদ্ধৃতিতে সা'লাব বোঝান কাঁদি কেটে নেওয়ার পর গাছে যা থেকে যায়। জাওহারীর কথাও কাছাকাছি: কাঁদির গোড়া, যা বেঁকে যায়, ছড়াগুলো কেটে নিলে শুকনো অবস্থায় গাছেই থেকে যায়। কারও চোখে তাই পুরো ডাঁটা, কারও চোখে তুলে নেওয়া ফসলের পড়ে থাকা গোড়াটুকু।"
+          },
+          {
+            "en": "The word's root is disputed too. Az-Zajjaj, as al-Qurtubi reports, derived it from in'iraj, bending, which makes the final n an addition and puts the curve inside the name itself. Al-Khalil listed it among words of four root letters, and al-Qurtubi concludes that for him and those with him the n is original. The early voices in at-Tabari are brief. Ibn 'Abbas: the base of the aged bunch, and by another chain, the dry bunch. Mujahid: the dry bunch. Al-Hasan: like the palm's bunch when it grows old and bends. 'Ikrima alone has the old palm.",
+            "bn": "শব্দটির মূল নিয়েও মতভেদ আছে। কুরতুবীর বর্ণনায় যাজ্জাজ একে এনেছেন ইন'ইরাজ থেকে, যার অর্থ বেঁকে যাওয়া। তাহলে শেষের নূন বাড়তি, আর বাঁকটা নামের ভেতরেই আছে। খালীল শব্দটি রাখেন চারটি মূল হরফের শব্দের তালিকায়। কুরতুবী বলেন, তাঁর ও তাঁর সঙ্গীদের মতে নূনটি মূলেরই। তাবারীতে প্রথম যুগের কথাগুলো ছোট ছোট। ইবন আব্বাস: পুরোনো কাঁদির গোড়া, আরেক সনদে শুকনো কাঁদি। মুজাহিদ: শুকনো কাঁদি। হাসান: খেজুরের কাঁদির মতো, যখন তা পুরোনো হয়ে বেঁকে যায়। কেবল ইকরিমার কথায় আছে পুরোনো খেজুরগাছ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fine, Bent and Yellowed",
+          "bn": "সরু, বাঁকা আর হলদেটে"
+        },
+        "p": [
+          {
+            "en": "Where does the likeness lie? At-Tabari answers with the shape. A date stalk that has aged and dried is hardly ever found except arched and bent; it is hardly ever met with straight and even, like the branches of other trees. So too the moon at the end of the month, before it hides, becomes in its bending and arching the match of that stalk. He explains qadim, old, as dry. In his account a plain fact about the palm carries the image, and anyone who had walked among palms could check it.",
+            "bn": "মিলটা কোথায়? তাবারীর জবাব, আকারে। খেজুরের ডাঁটা পুরোনো হয়ে শুকিয়ে গেলে তাকে বাঁকানো আর নোয়ানো ছাড়া প্রায় পাওয়াই যায় না। অন্য গাছের ডালের মতো সোজা, সমান অবস্থায় তার দেখা মেলে না বললেই চলে। মাসের শেষে আড়ালে যাওয়ার আগে চাঁদও বেঁকে ধনুকের মতো হয়ে সেই ডাঁটার জুড়ি হয়ে ওঠে। কাদীম, অর্থাৎ পুরোনো, কথাটির অর্থ তিনি করেন শুকনো। তাঁর ব্যাখ্যায় উপমাটি দাঁড়িয়ে আছে খেজুরগাছের এক সাদামাটা সত্যের উপর। গাছের নিচে যে হেঁটেছে, সে-ই তা মিলিয়ে দেখতে পারত।"
+          },
+          {
+            "en": "Others count the likenesses. Al-Baghawi has two, the fineness and the yellowness of the moon in its last stations. Az-Zamakhshari, quoted by al-Qurtubi, has three: when the stalk ages it grows thin, bends and turns yellow, and the moon resembles it in all three. Qadim, for him, is what a year has passed over; for Tha'lab it is what has worn out. Ma'arif adds that the comparison suits the Arab surroundings. The listeners had already been shown gardens of palms in 36:34; five verses later, a stalk from such a palm explains the sky.",
+            "bn": "অন্যরা মিলগুলো গুনে দেখান। বাগাভী বলেন দুটি: শেষ মনযিলগুলোতে চাঁদের সরু হওয়া আর হলদে হওয়া। কুরতুবীর উদ্ধৃতিতে যামাখশারী বলেন তিনটি: পুরোনো হলে ডাঁটা সরু হয়, বেঁকে যায়, হলুদ হয়; চাঁদ তিন দিক থেকেই তার মতো। তাঁর কাছে কাদীম মানে যার উপর দিয়ে এক বছর গেছে, সা'লাবের কাছে যা জীর্ণ হয়ে গেছে। মাআরিফ যোগ করে, উপমাটি আরবের পরিবেশের সঙ্গে মানানসই। ৩৬:৩৪ আয়াতে শ্রোতাদের খেজুরের বাগান দেখানো হয়েছে। পাঁচ আয়াত পরে তেমনই এক গাছের ডাঁটা আকাশের কথা বুঝিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verse Stops at the Thinnest",
+          "bn": "সবচেয়ে সরু রাতে এসে থামা"
+        },
+        "p": [
+          {
+            "en": "Hatta 'ada: until it returned. The sentence ends at the lowest point of the month and says nothing more, but two commentators carry on from there. Ibn Kathir writes that after this Allah brings it out new at the start of the next month. As-Sa'di says it becomes very small and goes back to being like the stalk, which age has dried, shrunk and bent; then it keeps increasing, little by little, until its light is complete. Both read the thin moon as one station in a round that is about to begin again.",
+            "bn": "হাত্তা 'আদা: শেষে সে ফিরে এল। বাক্যটি থামে মাসের সবচেয়ে নিচু জায়গায়, তার পরের কথা আর বলে না। দুজন তাফসীরকার সেখান থেকে এগিয়ে যান। ইবন কাসীর লেখেন, এরপর আল্লাহ পরের মাসের শুরুতে তাকে নতুন করে প্রকাশ করেন। সা'দী বলেন, চাঁদ খুব ছোট হয়ে সেই ডাঁটার মতো হয়ে ফেরে, বয়স যাকে শুকিয়ে, ছোট করে, বাঁকিয়ে দিয়েছে। তারপর সে একটু একটু করে বাড়তেই থাকে, যতক্ষণ না আলো পূর্ণ হয়। দুজনের চোখেই সরু চাঁদ এক আবর্তনের একটি মনযিল, যে আবর্তন আবার শুরু হতে যাচ্ছে।"
+          },
+          {
+            "en": "Some explanations go further into how the light comes and goes. Al-Qurtubi relays a long account of it under it was said, naming no speaker, and Ibn Kathir remarks in passing that the moon's brightness is taken from the sun. Neither presents his remark as the meaning of this verse, and nothing here is built on them; the reflection on 10:5 takes up the question of borrowed light. What the verse puts before its listeners is what any eye can follow in a month, and it asks them to see in it Him who measured it.",
+            "bn": "আলো কীভাবে আসে যায়, কোনো কোনো ব্যাখ্যা সে কথায় আরও দূর যায়। কুরতুবী 'বলা হয়েছে' বলে এ নিয়ে লম্বা এক বিবরণ আনেন, কার কথা তা বলেন না। ইবন কাসীর কথার ফাঁকে উল্লেখ করেন, চাঁদের উজ্জ্বলতা সূর্য থেকে নেওয়া। দুজনের কেউই একে এ আয়াতের অর্থ বলে দাবি করেন না, এ লেখাতেও এর উপর কিছু দাঁড় করানো হয়নি। ধার করা আলোর প্রশ্নটি আছে ১০:৫ আয়াতের আলোচনায়। আয়াত শ্রোতার সামনে রাখে এমন কিছু, যা এক মাস তাকালে যে কেউ দেখতে পায়। সে চায়, মানুষ তার ভেতরে সেই সত্তাকে চিনুক যিনি তা মেপে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Month of Twenty-Nine Nights",
+          "bn": "ঊনত্রিশ রাতের মাস"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration shows the same moon at work in worship. In Sahih al-Bukhari (1907), 'Abdullah ibn 'Umar (RA) narrates that Allah's Messenger ﷺ said: \"The month (can be) 29 nights (i.e. days), and do not fast till you see the moon, and if the sky is overcast, then complete Sha'ban as thirty days.\" It was not said about 36:39. But it lets the thin returning crescent, seen by ordinary eyes, open the month of fasting; a related wording is given in the reflection on 77:23.",
+            "bn": "এখানে যেসব তাফসীর পড়া হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়ে না। তবে একটি সাধারণ বর্ণনায় দেখা যায়, ইবাদতে এই চাঁদই কাজে লাগে। সহীহ বুখারীতে (১৯০৭) আবদুল্লাহ ইবন উমর (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"মাস ২৯ রাতের হয়। তাই চাঁদ না দেখা পর্যন্ত রোযা রেখো না। আর যদি তা তোমাদের কাছে মেঘে ঢাকা থাকে, তবে ত্রিশের গণনা পূর্ণ করো।\" (আমাদের অনুবাদ) কথাটি ৩৬:৩৯ নিয়ে বলা হয়নি। তবু এতে দেখা যায়, সাধারণ চোখে দেখা সেই সরু, ফিরে আসা চাঁদই রোযার মাস খুলে দেয়। কাছাকাছি আরেকটি বর্ণনা আছে ৭৭:২৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "At-Tirmidhi also relays a supplication for the sight of a new crescent (3451). He grades it hasan gharib, so it is only mentioned here. How a month is confirmed when sightings differ, or when calculation is used, is a matter for the scholars of fiqh, and this article takes no side in it. What can be said from the verse is simpler: the stations are measured by Allah and not by us, and someone who watches for the crescent is waiting for something that no impatience of ours can bring forward by a night.",
+            "bn": "নতুন চাঁদ দেখার সময়কার এক দোয়া তিরমিযীও বর্ণনা করেন (৩৪৫১)। তিনি একে হাসান গরীব বলেছেন, তাই এখানে শুধু উল্লেখ করা হলো। চাঁদ দেখা নিয়ে মতভেদ হলে বা হিসাব কাজে লাগালে মাস কীভাবে সাব্যস্ত হবে, তা ফিকহের আলেমদের বিষয়; এ লেখা কোনো পক্ষ নেয় না। আয়াত থেকে যা বলা যায় তা আরও সহজ। মনযিলগুলো মেপেছেন আল্লাহ, আমরা নই। নতুন চাঁদের জন্য যে তাকিয়ে থাকে, সে এমন কিছুর অপেক্ষায় আছে, যা আমাদের কোনো অধৈর্য এক রাতও এগিয়ে আনতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Small, and Still on Course",
+          "bn": "ছোট হয়েও পথেই আছে"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection, not something the commentators say of this verse. The moon is as much under His measure on its thinnest night as on its fullest. People have such nights too: illness, grief, a faith that feels faint, the slow weakening of age. Later in this surah Allah says, \"And he to whom We grant long life We reverse in creation\" (36:68), and 30:54 tells of weakness, then strength, then weakness again. Growing small is part of what was measured. It is no sign that He has let go of us.",
+            "bn": "এরপরের কথাটুকু আমাদের নিজেদের ভাবনা, তাফসীরকারেরা এ আয়াতে তা বলেননি। সবচেয়ে ভরা রাতে চাঁদ যেমন তাঁর মাপের ভেতরে, সবচেয়ে সরু রাতেও তেমনি। মানুষেরও এমন রাত আসে: অসুখ, শোক, ঈমান নিভু নিভু লাগা, বয়সের সঙ্গে ধীরে ধীরে দুর্বল হওয়া। এ সূরাতেই পরে আল্লাহ বলেন, যাকে তিনি দীর্ঘ জীবন দেন, সৃষ্টিতে তাকে তিনি উল্টো দিকে ফেরান (৩৬:৬৮)। ৩০:৫৪ আয়াতে আছে দুর্বলতা, তারপর শক্তি, তারপর আবার দুর্বলতার কথা। ছোট হয়ে আসাও সেই মাপেরই অংশ। তিনি আমাদের ছেড়ে দিয়েছেন, এ তার লক্ষণ নয়।"
+          },
+          {
+            "en": "The likeness is for the moon, and it gives no one leave to speak of old or weak people as dried and finished. If anything it teaches the opposite: the stalk once held up the whole weight of the fruit. Nor does every loss in this life come round again as the moon does, and the verse does not promise that. It shows One who measures the lessening as carefully as the growing. So do the small deed that is still within your strength, visit someone whose light seems low, and leave the next station to Him.",
+            "bn": "উপমাটি চাঁদের জন্য। বুড়ো বা দুর্বল মানুষকে শুকিয়ে যাওয়া, ফুরিয়ে যাওয়া বলার অনুমতি এতে কারও নেই। বরং শিক্ষাটা উল্টো: ওই ডাঁটাই তো একদিন ফলের পুরো ভার ধরে রেখেছিল। আবার এ জীবনের সব হারানো জিনিস চাঁদের মতো ঘুরে আসে না, আয়াত সে প্রতিশ্রুতিও দেয় না। আয়াত দেখায় এমন একজনকে, যিনি কমাটাও মাপেন বাড়ার মতোই যত্নে। তাই যে ছোট আমলটুকু এখনো সাধ্যে আছে, সেটুকু করুন। যার আলো কমে এসেছে মনে হয়, তাকে দেখতে যান। পরের মনযিলটা তাঁর হাতে ছেড়ে দিন।"
+          }
+        ]
+      }
+    ]
+  },
   "36:40": {
     "sections": [
       {
