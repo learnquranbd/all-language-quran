@@ -9779,6 +9779,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:92": {
+    "sections": [
+      {
+        "h": {
+          "en": "Set Beside the Book of Musa",
+          "bn": "মূসা (আঃ)-এর কিতাবের পাশে"
+        },
+        "p": [
+          {
+            "en": "Wa-hadha kitabun anzalnahu: and this is a Book We have sent down. The verse before it, 6:91, met the claim that Allah has sent nothing down to any human being by asking who sent down the Book that Musa (AS) brought, as light and guidance for people, and it gave the answer: Allah. Now the surah sets a second Book beside the first. Ibn Kathir, al-Baghawi, al-Qurtubi and the Muyassar all say that this Book is the Qur'an. At-Tabari adds that kitab is one of the Qur'an's names, and that its sense is something written.",
+            "bn": "ওয়া হাযা কিতাবুন আনযালনাহু: আর এ এক কিতাব, যা আমি নাযিল করেছি। আগের আয়াতে (৬:৯১) একটা দাবির কথা এসেছে: আল্লাহ কোনো মানুষের কাছে কিছুই নাযিল করেননি। জবাবে প্রশ্ন করা হয়েছে, মূসা (আঃ) মানুষের জন্য আলো ও হেদায়াত হিসেবে যে কিতাব এনেছিলেন, তা কে নাযিল করেছিলেন? উত্তরও সেখানেই আছে: আল্লাহ। এবার সেই কিতাবের পাশে রাখা হলো আরেক কিতাব। ইবন কাসীর, বাগাভী, কুরতুবী ও মুয়াসসার সবাই বলেন, এ কিতাব কুরআন। তাবারী যোগ করেন, কিতাব কুরআনেরই এক নাম, আর এর অর্থ যা লেখা হয়েছে।"
+          },
+          {
+            "en": "At-Tabari notices that the sentence makes a fresh start instead of being tied to the one before. It can do so, he explains, because what came earlier already points to it, and he spells out the sense: in the same way I have sent down to you this Book of Mine, blessed, like the Torah I sent down to Musa (AS) as guidance and light. Ma'arif al-Qur'an hears an argument in the pairing. Just as they themselves accept that Allah sent down the Torah, it says, so has He sent down this Qur'an too.",
+            "bn": "তাবারী খেয়াল করেন, বাক্যটা আগের কথার সঙ্গে জোড়া না লাগিয়ে নতুন করে শুরু হয়েছে। তাঁর ব্যাখ্যা, আগের কথাতেই এর ইশারা আছে বলে এভাবে শুরু করা গেছে। তারপর তিনি অর্থটা খুলে বলেন: মূসা (আঃ)-এর কাছে যেমন হেদায়াত ও আলো হিসেবে তাওরাত নাযিল করেছি, তেমনি আপনার কাছে নাযিল করেছি আমার এই বরকতময় কিতাব। মাআরিফুল কুরআন দুই কিতাবকে পাশাপাশি রাখার মধ্যে একটা যুক্তি দেখে। তারা নিজেরাও তো মানে যে তাওরাত আল্লাহর নাযিল করা। ঠিক সেভাবে এ কুরআনও তিনিই নাযিল করেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Blessing That Means Increase",
+          "bn": "যে বরকত মানে বাড়তে থাকা"
+        },
+        "p": [
+          {
+            "en": "Mubarak: blessed. At-Tabari notes only how the word is built, on the pattern mufa'al, from barakah. Al-Qurtubi says what barakah is: increase. A Book called mubarak is a Book in which blessing has been placed, and blessing, on his definition, is something that grows. He takes the word as describing the Book itself, so the growth is to be looked for in what was sent down.",
+            "bn": "মুবারাক: বরকতময়। তাবারী শুধু শব্দের গড়নটা দেখান: মুফাআল ছাঁচে, বারাকাহ থেকে তৈরি। বারাকাহ জিনিসটা কী, কুরতুবী তা বলে দেন: বৃদ্ধি। মুবারাক কিতাব মানে এমন কিতাব, যাতে বরকত রাখা হয়েছে। আর তাঁর সংজ্ঞায় বরকত এমন কিছু, যা বাড়ে। তিনি শব্দটাকে কিতাবেরই গুণ ধরেন। তাই এ বৃদ্ধি খুঁজতে হবে যা নাযিল হয়েছে তার ভেতরেই।"
+          },
+          {
+            "en": "As-Sa'di says that blessing is the Book's very description, because its good things are so many and its benefits so wide. The Muyassar says: of immense benefit. Al-Qurtubi comes back to the word when he sums up why the Book was sent: We sent it down for blessing and for warning. People often hear those as opposites. In his sentence they stand together as the purpose. How the blessing is drawn out by pondering is told in the reflection on 38:29, and 6:155 repeats this verse's opening words and then adds: so follow it.",
+            "bn": "সা'দীর কথায়, বরকতই এ কিতাবের পরিচয়, কারণ এর কল্যাণ অনেক, এর উপকার বহুদূর ছড়ানো। মুয়াসসার বলে: বিরাট উপকারী। কিতাব কেন এল, তা গুছিয়ে বলতে গিয়ে কুরতুবী আবার এ শব্দে ফেরেন: আমি তা নাযিল করেছি বরকতের জন্য আর সতর্ক করার জন্য। আমরা প্রায়ই এগুলোকে উল্টো জিনিস ভাবি। তাঁর বাক্যে দুটো মিলেই উদ্দেশ্য। চিন্তাভাবনার মধ্য দিয়ে এ বরকত কীভাবে মেলে, সে কথা আছে ৩৮:২৯ আয়াতের আলোচনায়। আর ৬:১৫৫ আয়াত এ আয়াতের শুরুর কথাগুলোই আবার বলে, তারপর যোগ করে: কাজেই এর অনুসরণ করো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Witness for the Books Before It",
+          "bn": "আগের কিতাবগুলোর পক্ষে সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "Musaddiqu alladhi bayna yadayhi: confirming what was before it. At-Tabari explains that this Book affirms the Books Allah sent down to His prophets before the Prophet ﷺ and did not go against them, and he names the Books of Musa and 'Isa (AS) among them. The Muyassar puts it as testimony: the Qur'an bears witness that the earlier revealed Books were true and that they came from Allah. As-Sa'di gives both halves together. It agrees with the earlier Books, and it is a witness to their truthfulness.",
+            "bn": "মুসাদ্দিকুল্লাযী বাইনা ইয়াদাইহি: যা তার আগে এসেছে তার সত্যায়নকারী। তাবারীর ব্যাখ্যা, নবী ﷺ-এর আগে আল্লাহ তাঁর নবীদের কাছে যেসব কিতাব নাযিল করেছেন, এ কিতাব সেগুলোকে সত্য বলে মেনেছে, সেগুলোর বিরোধিতা করেনি। সেসবের মধ্যে তিনি মূসা (আঃ) ও ঈসা (আঃ)-এর কিতাবের নাম নেন। মুয়াসসার কথাটা বলে সাক্ষ্যের ভাষায়: কুরআন সাক্ষ্য দেয়, আগের নাযিল হওয়া কিতাবগুলো সত্য ছিল আর তা আল্লাহর কাছ থেকেই এসেছিল। সা'দী দুটো দিকই একসঙ্গে বলেন। কুরআন আগের কিতাবগুলোর সঙ্গে একমত, আবার সেগুলোর সত্যতার সাক্ষীও।"
+          },
+          {
+            "en": "In what does it agree with them? Al-Qurtubi answers precisely: in denying shirk and affirming tawhid. So for him the confirmation stands at the centre of every revelation, the oneness of Allah. Ma'arif al-Qur'an turns the same word into evidence, saying that the Qur'an's confirming what was revealed in the Torah and the Injil is sufficient proof that it is true. A small point of manners follows, and it is this article's own: a reader of a Book that speaks for the earlier scriptures should speak of them, and of the prophets who brought them, with respect.",
+            "bn": "মিলটা কোন জায়গায়? কুরতুবীর উত্তর নির্দিষ্ট: শিরক অস্বীকার করা আর তাওহীদ সাব্যস্ত করার জায়গায়। তাঁর কাছে সত্যায়নের ভিত্তি তাই সব ওহির মূল কথা, আল্লাহর একত্ব। মাআরিফুল কুরআন এ শব্দকেই প্রমাণ হিসেবে দেখে: তাওরাত ও ইনজীলে যা নাযিল হয়েছিল, কুরআন তার সত্যায়ন করে, আর কুরআন যে সত্য তার জন্য এ প্রমাণই যথেষ্ট। এখান থেকে আদবের একটা ছোট কথা আসে, কথাটা এ লেখার নিজের। যে কিতাব আগের কিতাবগুলোর পক্ষে কথা বলে, তার পাঠকেরও উচিত সেসব কিতাব আর তা নিয়ে আসা নবীদের কথা সম্মানের সঙ্গে বলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Makkah Is Called Mother",
+          "bn": "মক্কাকে কেন মা বলা হলো"
+        },
+        "p": [
+          {
+            "en": "Wa-li-tundhira umma al-qura: and that you may warn the Mother of Towns. Every commentary read here says this is Makkah. At-Tabari carries it from Ibn 'Abbas (RA) by two chains, and from Qatada and as-Suddi. Al-Qurtubi points out that a town is named but its people are meant, a word having been left unsaid, and al-Baghawi and the Muyassar also say the people of Makkah. Streets and walls cannot be warned; those who live among them can.",
+            "bn": "ওয়া লিতুনযিরা উম্মাল কুরা: আর যাতে আপনি জনপদগুলোর মাকে সতর্ক করেন। এখানে দেখা সব তাফসীরই বলে, এ হলো মক্কা। তাবারী কথাটা ইবন আব্বাস (রাঃ) থেকে দুই সূত্রে আনেন, আবার কাতাদা ও সুদ্দী থেকেও। কুরতুবী ধরিয়ে দেন, নাম নেওয়া হয়েছে শহরের, কিন্তু উদ্দেশ্য তার মানুষ, মাঝের একটা শব্দ উহ্য আছে। বাগাভী ও মুয়াসসারও বলেন মক্কার অধিবাসীদের কথা। পথঘাট বা দেয়ালকে তো সতর্ক করা যায় না, সতর্ক করা যায় সেখানে যারা থাকে তাদের।"
+          },
+          {
+            "en": "Why a mother? As-Suddi says it was given the name because the first House set down was there, which recalls 3:96. Al-Baghawi says the earth was spread out from beneath it, so that it is the origin of the whole earth as a mother is the origin of her offspring. At-Tabari has Qatada pass on the same idea about the spreading of the earth. Ma'arif al-Qur'an explains the title as the root and foundation of all towns, mentions historical narratives in which land first appeared there, and adds that Makkah is the Qiblah for the whole world's worship.",
+            "bn": "মা কেন? সুদ্দী বলেন, প্রথম ঘর সেখানেই স্থাপিত হয়েছিল, তাই এ নাম। কথাটা ৩:৯৬ আয়াতের কথা মনে করিয়ে দেয়। বাগাভীর মতে, পৃথিবীকে এর নিচ থেকে বিছিয়ে দেওয়া হয়েছিল। মা যেমন সন্তানদের মূল, মক্কাও তেমনি গোটা পৃথিবীর মূল। পৃথিবী বিছানোর এ কথাটা তাবারী কাতাদা থেকেও আনেন। মাআরিফুল কুরআন উপাধিটির অর্থ করে সব জনপদের গোড়া ও ভিত্তি। সেখানে কিছু ঐতিহাসিক বর্ণনার কথা আছে, যাতে স্থলভাগ প্রথম দেখা দিয়েছিল এখানেই। সঙ্গে আছে আরেকটা কারণ: মক্কা কিবলা, সারা দুনিয়ার ইবাদত এর দিকেই মুখ করে।"
+          },
+          {
+            "en": "These reasons should be held at their own weight. None of the texts read here traces them to the Prophet ﷺ. Qatada says only that it had reached him, or that they used to be told, and names no one. So the report about the earth is passed on here as theirs, and nothing about geography is built on it. At-Tabari gives no reason at this verse, saying he has explained the name earlier. The reflection on 42:7, where the phrase returns, adds Makkah's honour above other lands. What the answers share is the picture of a beginning, a place others come from or turn to.",
+            "bn": "কারণগুলোর ওজন যতটুকু, ততটুকুই ধরা দরকার। এখানে দেখা কোনো তাফসীর এগুলোকে নবী ﷺ পর্যন্ত পৌঁছায় না। কাতাদা শুধু বলেন, কথাটা তাঁর কাছে পৌঁছেছে, কিংবা তাঁদের এমন বলা হতো। কে বলেছে, সে নাম তিনি নেন না। তাই পৃথিবী বিছানোর কথাটা এখানে তাঁদের কথা হিসেবেই এল, এর উপর ভূগোলের কোনো দাবি দাঁড় করানো হলো না। তাবারী এ আয়াতে কারণ বলেন না, জানান যে নামটা আগেই ব্যাখ্যা করেছেন। একই কথা ৪২:৭ আয়াতেও আছে, সেখানকার আলোচনায় যোগ হয়েছে অন্য সব ভূমির উপর মক্কার মর্যাদা। সব উত্তরে মিল একটাই, একটা শুরুর ছবি: যেখান থেকে অন্যরা আসে, বা যার দিকে ফেরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Around It, Without an Edge",
+          "bn": "চারপাশ, যার কোনো সীমানা নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-man hawlaha: and those around it. At-Tabari gives two reports from Ibn 'Abbas (RA). In one, the words mean the towns as far as the east and the west; in the other, the whole earth. His own gloss is east and west, and he describes those warned as people who set up equals to their Lord, who deny His messengers, and other disbelievers. Al-Baghawi says the people of the whole earth, east and west, and al-Qurtubi says all the horizons. The Muyassar: the people of all the regions of the earth.",
+            "bn": "ওয়া মান হাওলাহা: আর তার চারপাশে যারা আছে। তাবারী ইবন আব্বাস (রাঃ) থেকে দুটি বর্ণনা আনেন। একটিতে এর অর্থ পূর্ব ও পশ্চিম পর্যন্ত সব জনপদ, অন্যটিতে গোটা পৃথিবী। তাঁর নিজের ব্যাখ্যাও পূর্ব ও পশ্চিম। যাদের সতর্ক করা হচ্ছে তাদের পরিচয়ও তিনি দেন: যারা রবের সমকক্ষ দাঁড় করায়, যারা তাঁর রাসূলদের অস্বীকার করে, আর অন্যান্য কাফির। বাগাভী বলেন পূর্ব-পশ্চিমের সারা পৃথিবীর মানুষ, কুরতুবী বলেন সব দিগন্ত। মুয়াসসারের ভাষায়, পৃথিবীর সব অঞ্চলের অধিবাসী।"
+          },
+          {
+            "en": "Two commentators begin closer in and then step outward. Ibn Kathir names the clans of the Arabs, and then all the other groups of Adam's children, Arab and non-Arab. As-Sa'di names the lands of the Arabs, and then widens the phrase at once: rather, all other lands too. Ma'arif al-Qur'an speaks of Makkah's surroundings and says they include the whole world, east, west, north and south. So whether the circle is drawn wide at once or by stages, no commentary read here lets it stop at Arabia.",
+            "bn": "দুজন তাফসীরকার শুরু করেন কাছ থেকে, তারপর বাইরের দিকে পা বাড়ান। ইবন কাসীর আগে বলেন আরব গোত্রগুলোর কথা, তারপর আদম-সন্তানের বাকি সব দলের কথা, আরব হোক বা অনারব। সা'দী আগে বলেন আরব ভূখণ্ড, তারপর নিজেই কথাটা বড় করে দেন: বরং অন্য সব দেশও। মাআরিফুল কুরআন মক্কার আশপাশের কথা বলে, আর জানায়, পূর্ব, পশ্চিম, উত্তর, দক্ষিণ মিলিয়ে গোটা দুনিয়াই তার ভেতরে পড়ে। বৃত্তটা শুরুতেই বড় করে আঁকা হোক বা ধাপে ধাপে, এখানে দেখা কোনো তাফসীরই তাকে আরবে এসে থামতে দেয় না।"
+          },
+          {
+            "en": "Ibn Kathir supports this from the Qur'an, with 7:158, I am the Messenger of Allah to you all; 6:19, that I may warn you by it and whomever it reaches; and 25:1, a warner to the worlds. Then he brings the one hadith any of these commentaries attaches to the verse, from the two Sahihs. In al-Bukhari (335) it comes from Jabir ibn 'Abdullah (RA): among five things given to the Prophet ﷺ and to no one before him is that he was sent to all people, while earlier prophets were sent to their own. The reflection on 12:2 has the full wording.",
+            "bn": "এর পক্ষে ইবন কাসীর কুরআন থেকেই দলিল আনেন। ৭:১৫৮: আমি তোমাদের সবার কাছে আল্লাহর রাসূল। ৬:১৯: যাতে এ দিয়ে আমি তোমাদের সতর্ক করি, আর যার কাছে এ পৌঁছে তাকেও। ২৫:১: বিশ্বজগতের জন্য সতর্ককারী। এরপর তিনি দুই সহীহ গ্রন্থ থেকে একটি হাদীস আনেন। এ তাফসীরগুলোর মধ্যে এ আয়াতের সঙ্গে যুক্ত করা হাদীস এই একটিই। বুখারীতে (৩৩৫) তা এসেছে জাবির ইবন আব্দুল্লাহ (রাঃ) থেকে। নবী ﷺ-কে এমন পাঁচটি জিনিস দেওয়া হয়েছে, যা আগে কাউকে দেওয়া হয়নি। তার একটি হলো, আগের নবীরা প্রেরিত হতেন নিজ নিজ কওমের কাছে, আর তিনি প্রেরিত হয়েছেন সব মানুষের কাছে। পুরো ভাষ্য আছে ১২:২ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Who does the warning? Li-tundhira, that you may warn, speaks to the Prophet ﷺ. Al-Baghawi records that Abu Bakr, transmitting from 'Asim, read it with ya, li-yundhira, so that the Book itself may warn. At-Tabari's comment holds both thoughts: the Prophet ﷺ warns by the Book of Allah's punishment, and the Book is a warner to whomever it reaches. As-Sa'di describes what the warning contains: Allah's punishment, His seizing of nations, and the things that bring it about.",
+            "bn": "সতর্ক করবে কে? লিতুনযিরা, অর্থাৎ যাতে আপনি সতর্ক করেন, কথাটা নবী ﷺ-কে বলা। বাগাভী জানান, আসিম থেকে বর্ণনাকারী আবু বকর শব্দটা ইয়া দিয়ে পড়েছেন: লিইয়ুনযিরা, যাতে কিতাব নিজেই সতর্ক করে। তাবারীর ব্যাখ্যায় দুটো ভাবই পাওয়া যায়। নবী ﷺ এ কিতাব দিয়ে আল্লাহর শাস্তির ব্যাপারে সতর্ক করেন, আবার যার কাছেই কিতাবটা পৌঁছে, তার জন্য কিতাব নিজেই সতর্ককারী। সতর্কবার্তায় কী আছে, সা'দী তা বলেন: আল্লাহর শাস্তি, জাতিগুলোকে তাঁর পাকড়াও, আর যেসব কাজ তা ডেকে আনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Belief Leads to Another",
+          "bn": "এক বিশ্বাস থেকে আরেক বিশ্বাস"
+        },
+        "p": [
+          {
+            "en": "Wa-lladhina yu'minuna bi-l-akhirati yu'minuna bihi: those who believe in the Hereafter believe in it. The same verb comes twice, and the first belief carries the second. At-Tabari explains it through hope and fear. Whoever affirms the return to Allah, with its reward and its punishment, affirms this Book and admits that Allah sent it down. The one who rejects it is the one who denies that return, because he hopes for no reward from Allah if he acts on it and fears no punishment if he does not avoid what it tells him to avoid.",
+            "bn": "ওয়াল্লাযীনা ইউ'মিনূনা বিল আখিরাতি ইউ'মিনূনা বিহি: যারা আখিরাতে বিশ্বাস করে, তারা এতে বিশ্বাস করে। একই ক্রিয়া দুবার এসেছে, আর প্রথম বিশ্বাসই দ্বিতীয়টার দিকে নিয়ে যায়। তাবারী ব্যাপারটা বোঝান আশা আর ভয় দিয়ে। যে মানে আল্লাহর কাছে ফিরতে হবে, সেখানে সওয়াবও আছে শাস্তিও আছে, সে এ কিতাবকেও সত্য মানে আর স্বীকার করে যে আল্লাহই তা নাযিল করেছেন। কিতাবটা অস্বীকার করে সে, যে ওই ফেরাকেই অস্বীকার করে। কারণ এর উপর আমল করলে আল্লাহর কাছে সওয়াব মিলবে, এমন আশা তার নেই। আর এর নিষেধ না মানলে শাস্তি হবে, এমন ভয়ও নেই।"
+          },
+          {
+            "en": "As-Sa'di puts the same link inside the heart: when fear is there, the heart's pillars are built up and it yields to what pleases Allah. Ma'arif al-Qur'an follows the thought into daily life. Belief in a Day of Judgment moves a person to think a matter through and to step past the hold of inherited custom once the truth is clear. After a mistake such a believer feels a pinch in the heart and, sooner or later, repents. Lack of concern for the Hereafter, it says, is the mother of all spiritual diseases.",
+            "bn": "এ সম্পর্কটাই সা'দী দেখান অন্তরের ভেতরে। অন্তরে ভয় থাকলে তার স্তম্ভগুলো মজবুত হয়ে গড়ে ওঠে, আর আল্লাহ যাতে খুশি, অন্তর তাতে নুয়ে পড়ে। মাআরিফুল কুরআন কথাটাকে রোজকার জীবনে নিয়ে আসে। বিচারের দিনে বিশ্বাস মানুষকে ভেবে দেখতে বাধ্য করে। সত্য স্পষ্ট হয়ে গেলে সে বাপ-দাদার রেওয়াজের বাঁধনও পেরিয়ে যায়। এমন মুমিন ভুল করে ফেললেও অন্তরে একটা খোঁচা টের পায়, আর আগে হোক পরে হোক তওবা করে। আখিরাতের চিন্তা না থাকা, এ তাফসীরের ভাষায়, সব আত্মিক রোগের মা।"
+          },
+          {
+            "en": "Who are these believers? At-Tabari and Ibn Kathir leave the words general: whoever believes in the Last Day believes in this Book. Al-Qurtubi takes them to mean the followers of Muhammad ﷺ, and finds his evidence in the next clause, about prayer. Either way, the verse is describing what belief does, and where refusal of this Book comes from. It gives no reader the right to announce what is in another person's heart, and it licenses nothing against any living person or community. Its use is as a question about my own belief.",
+            "bn": "এ বিশ্বাসীরা কারা? তাবারী ও ইবন কাসীর কথাটাকে সাধারণ রাখেন: শেষ দিনে যে-ই বিশ্বাস করে, সে এ কিতাবে বিশ্বাস করে। কুরতুবীর মতে উদ্দেশ্য মুহাম্মাদ ﷺ-এর অনুসারীরা, আর তার দলিল তিনি পান নামায নিয়ে পরের কথাটিতে। যেভাবেই পড়া হোক, আয়াতটি বলছে বিশ্বাস মানুষকে কোথায় নেয়, আর এ কিতাব অস্বীকারের গোড়া কোথায়। অন্যের অন্তরে কী আছে তা ঘোষণা করার অধিকার এ আয়াত কোনো পাঠককে দেয় না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। একে কাজে লাগাতে হয় নিজের বিশ্বাসকে প্রশ্ন করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Verse Ends in Prayer",
+          "bn": "আয়াতের শেষে নামায কেন"
+        },
+        "p": [
+          {
+            "en": "Wa-hum 'ala salatihim yuhafizun: and they guard their prayer. At-Tabari: they keep up the prescribed prayers Allah commanded them to establish. Al-Baghawi: the five prayers, and they persist in them. Ibn Kathir: they carry out what was made obligatory on them, performing the prayers in their times. As-Sa'di: they are constant in it and preserve its pillars, limits, conditions and manners, and what makes it complete; then he adds a short prayer, may Allah make us among them. 2:238 gives the same guarding as a command, and 70:34 closes its list of praised qualities with it.",
+            "bn": "ওয়া হুম আলা সালাতিহিম ইউহাফিযূন: আর তারা নিজেদের নামাযের হেফাজত করে। তাবারী: আল্লাহ যে ফরয নামাযগুলো কায়েম করতে বলেছেন, তারা সেগুলো ধরে রাখে। বাগাভী: পাঁচ ওয়াক্ত নামায, আর তারা তাতে লেগে থাকে। ইবন কাসীর: তাদের উপর যা ফরয তারা তা পালন করে, নামায পড়ে ওয়াক্তমতো। সা'দী: তারা নামাযে অবিচল থাকে, এর রুকন, সীমা, শর্ত ও আদব রক্ষা করে, আর যা নামাযকে পূর্ণ করে তাও। এরপর তিনি ছোট্ট একটা দোয়া জুড়ে দেন: আল্লাহ আমাদের তাদের মধ্যে রাখুন। ২:২৩৮ আয়াতে এ হেফাজতই এসেছে আদেশ হয়ে, আর ৭০:৩৪ আয়াতে প্রশংসিত গুণের তালিকা শেষ হয়েছে এ দিয়ে।"
+          },
+          {
+            "en": "Why prayer, out of everything a believer does? No commentary read here asks the question in so many words, but two come near it. Al-Qurtubi treats the guarding as evidence: it shows which believers are meant. At-Tabari sets it in a single chain, where the person who expects reward and punishment affirms the Book and keeps the prayers. Our own reading follows theirs. Belief in the Hereafter cannot be seen, and a claim to it is easily made. Prayer brings it into the open several times a day, whenever its hour comes and something else must be put down.",
+            "bn": "মুমিনের এত আমল থাকতে নামাযের কথাই কেন? এখানে দেখা কোনো তাফসীর সরাসরি এ প্রশ্ন তোলে না, তবে দুটি কাছাকাছি আসে। কুরতুবীর কাছে নামাযের হেফাজত হলো দলিল, তা দেখিয়ে দেয় কোন বিশ্বাসীদের কথা হচ্ছে। তাবারী একে রাখেন এক শিকলে: যে সওয়াব ও শাস্তির অপেক্ষায় আছে, সে কিতাবকে সত্য মানে আর নামায ধরে রাখে। আমাদের নিজেদের পাঠ তাঁদের কথা ধরেই। আখিরাতের প্রতি বিশ্বাস চোখে দেখা যায় না, মুখে দাবি করাও সহজ। নামায তাকে দিনে কয়েকবার সামনে এনে দেয়। সময় হলে হাতের কাজটা নামিয়ে রাখতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When It Reaches My Address",
+          "bn": "যখন তা আমার ঠিকানায় পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "On the widest reading, those around it includes the street I live on. The Book that began with one city has come this far, and it came as both things al-Qurtubi named, a blessing and a warning. I can enjoy its sound and pass quickly over what it asks. The verse suggests a better order: remember the return, believe what the Book says about it, and let the next prayer be kept in its time.",
+            "bn": "সবচেয়ে প্রশস্ত অর্থটা ধরলে 'চারপাশ' কথাটার ভেতরে আমার গলিও পড়ে। এক শহর দিয়ে যে কিতাবের শুরু, তা এত দূর এসেছে। এসেছে কুরতুবীর বলা দুটো জিনিসই নিয়ে: বরকত আর সতর্কতা। আমি চাইলে সুরটুকু উপভোগ করে, যা করতে বলা হচ্ছে তা তাড়াতাড়ি পেরিয়ে যেতে পারি। আয়াতে ভালো একটা ক্রম আছে। আগে ফিরে যাওয়ার কথা মনে করা, তারপর সে বিষয়ে কিতাব যা বলে তা বিশ্বাস করা, আর সামনের নামাযটা সময়মতো রক্ষা করা।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an ends its comment on this verse with a supplication, given there as the commentary's own closing words and not as a hadith. It asks Allah to make all our concerns into a single concern, the concern for the Hereafter. That is a fitting thing to ask after 6:92, where a warning is heard, a Book believed and a prayer guarded by people who hold that concern.",
+            "bn": "মাআরিফুল কুরআন এ আয়াতের আলোচনা শেষ করে একটা দোয়া দিয়ে। দোয়াটা সেখানে এসেছে তাফসীরের নিজের সমাপ্তি হিসেবে, হাদীস হিসেবে নয়। তাতে আল্লাহর কাছে চাওয়া হয়েছে, আমাদের সব চিন্তা যেন একটাই চিন্তা হয়ে যায়: আখিরাতের চিন্তা। ৬:৯২ পড়ার পর এ চাওয়াটাই মানায়। এ আয়াতে সতর্কবার্তা শোনে, কিতাবে বিশ্বাস করে আর নামাযের হেফাজত করে তারাই, যাদের মনে এ চিন্তা আছে।"
+          }
+        ]
+      }
+    ]
+  },
   "6:93": {
     "sections": [
       {

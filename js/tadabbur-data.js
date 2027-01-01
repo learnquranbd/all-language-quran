@@ -77601,6 +77601,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not wait for a private sign; open the Qur'an as speech Allah has already sent you, and carry any message entrusted to you without adding to it.",
     "lessonBn": "নিজের জন্য আলাদা কোনো ইশারার অপেক্ষায় বসে থাকবেন না। কুরআন খুলুন আপনার কাছে আল্লাহর পাঠানো কথা হিসেবে, আর কারও বার্তা বহন করলে তাতে নিজের কিছু জুড়বেন না।"
+  },
+  "6:92": {
+    "reflectionEn": "A Book is placed in front of me and described in a few words: sent down by Allah, full of blessing, a witness that the earlier Books were true. Its warning begins in one town and then moves outward until it has no edge, and somewhere in that wide circle is the place where I live. So this is not someone else's letter. Then the verse tells me who opens it. Those who believe in the life to come believe in this Book, and they guard their prayer. The three belong together. When I forget that I will return, the pages go quiet and the prayer slips late. When I remember, I read as someone who needs to know, and I stand to pray as someone who expects a meeting.",
+    "reflectionBn": "আমার সামনে একখানা কিতাব, আর তার পরিচয় দেওয়া হলো অল্প কয়টা কথায়। আল্লাহ তা নাযিল করেছেন, তা বরকতে ভরা, আর আগের কিতাবগুলো যে সত্য ছিল তার সাক্ষী। এর সতর্কবার্তা শুরু হয় এক শহর থেকে। তারপর তা ছড়াতে থাকে, কোথাও গিয়ে থামে না। সেই বিশাল পরিধির কোনো এক জায়গায় আমার ঘরও আছে। তাই এ চিঠি অন্য কারও নামে আসেনি। এরপর আয়াত জানিয়ে দেয়, কিতাবটা আসলে কারা খোলে। যারা আখিরাতে বিশ্বাস করে তারাই এ কিতাবে বিশ্বাস করে, আর তারা নিজেদের নামাযের হেফাজত করে। তিনটা জিনিস একসঙ্গে চলে। ফিরে যেতে হবে, এ কথা ভুলে গেলে কুরআনের পাতা আমার কাছে নীরব হয়ে যায়, নামাযও পিছিয়ে যেতে থাকে। মনে থাকলে আমি পড়ি এমন মানুষের মতো, যার জানাটা জরুরি। আর নামাযে দাঁড়াই এমন মানুষের মতো, যার সামনে এক সাক্ষাৎ অপেক্ষা করছে।",
+    "pointsEn": [
+      "Do I open the Qur'an as a message that was meant to reach me, or as a holy object that belongs to other people and other times?",
+      "What good has this Book added to my life in the past month, and what would I have to change for it to add more?",
+      "When the Qur'an feels distant, have I asked whether it is the Hereafter that I have stopped thinking about?",
+      "Which of my daily prayers is the least guarded, and what usually takes its place?",
+      "Who near me has only ever met this Book through my behaviour, and what have they read there?"
+    ],
+    "pointsBn": [
+      "কুরআন খোলার সময় আমি কি ভাবি, এ বার্তা আমার কাছেই পৌঁছানোর কথা ছিল? নাকি একে অন্য মানুষের, অন্য যুগের এক পবিত্র জিনিস মনে করে দূরে রাখি?",
+      "গত এক মাসে এ কিতাব আমার জীবনে কোন ভালোটুকু যোগ করেছে? আরও পেতে হলে আমাকে কী বদলাতে হবে?",
+      "কুরআন যখন দূরের মনে হয়, তখন কি নিজেকে জিজ্ঞেস করেছি, আমি আখিরাতের কথা ভাবাই ছেড়ে দিয়েছি কি না?",
+      "দিনের কোন নামাযের হেফাজত আমি সবচেয়ে কম করি? সে সময়টা সাধারণত কিসে চলে যায়?",
+      "আমার কাছের কে এ কিতাবকে চিনেছে শুধু আমার আচরণ দেখে? সেখানে সে কী পড়েছে?"
+    ],
+    "lessonEn": "Take the Qur'an as a warning and a blessing that was sent as far as your own door, and let belief in the Hereafter show in how you guard your next prayer.",
+    "lessonBn": "কুরআনকে এমন সতর্কবার্তা ও বরকত হিসেবে নিন, যা আপনার দরজা পর্যন্ত পাঠানো হয়েছে। আর আখিরাতের প্রতি বিশ্বাস যেন ধরা পড়ে সামনের নামাযের হেফাজতে।"
   }
 };
 
