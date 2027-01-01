@@ -631,6 +631,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Sunrises to Stars",
+          "bn": "উদয়স্থল থেকে তারকার দিকে"
+        },
+        "p": [
+          {
+            "en": "Inna zayyanna as-sama'a ad-dunya bi-zinatin al-kawakib: We have adorned the nearest heaven with an adornment, the stars. These six Arabic words follow straight on from 37:4 and 37:5, which spoke of Allah as your one God, the Lord of the heavens, the earth and the sunrises. Now He speaks as We. The Lord just described now names something He has done, in the part of creation that hangs over every listener's head.",
+            "bn": "ইন্না যাইয়ান্নাস সামাআদ দুনইয়া বিযীনাতিনিল কাওয়াকিব: আমি নিকটতম আসমানকে সাজিয়েছি এক সাজে, তারকারাজি দিয়ে। আরবিতে ছয়টি শব্দ। ঠিক আগে ৩৭:৪ ও ৩৭:৫ আয়াতে আল্লাহর পরিচয় এসেছে: তিনি তোমাদের একমাত্র ইলাহ, আসমান, জমিন ও উদয়স্থলগুলোর রব। এবার তিনি নিজেই বলছেন, আমি। যাঁর পরিচয় এইমাত্র এল, তিনি এবার নিজের একটি কাজের কথা বলছেন। সে কাজ সৃষ্টির এমন এক অংশে, যা প্রত্যেক শ্রোতার মাথার ওপরেই আছে।"
+          },
+          {
+            "en": "As-Sa'di finds a bridge between the verses in the word mashariq, the risings. Allah singled the risings out, he says, either because they point to the settings, or because they are the risings of the stars that He is about to mention, and for this He said: We have adorned the nearest heaven. On that second view the stars were already present in 37:5, and 37:6 brings them into the open. The reflection on 37:5 stays with the sunrises.",
+            "bn": "সা'দী দুই আয়াতের মাঝখানে একটি সেতু দেখতে পান, আর তা মাশারিক শব্দটি, অর্থাৎ উদয়স্থলগুলো। তিনি বলেন, আল্লাহ বিশেষভাবে উদয়স্থলের কথা বলেছেন হয় এজন্য যে তা অস্তস্থলের দিকেও ইশারা করে, নয়তো এজন্য যে এগুলো সেই তারকাদের উদয়স্থল, যাদের কথা তিনি এখনই বলবেন। সেজন্যই এরপর বলেছেন, আমি নিকটতম আসমানকে সাজিয়েছি। দ্বিতীয় ব্যাখ্যাটি ধরলে তারকারা ৩৭:৫ আয়াতেই ছিল, ৩৭:৬ তাদের প্রকাশ্যে নিয়ে এল। ৩৭:৫ আয়াতের আলোচনা সূর্যোদয় নিয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearest, and Nearest to Whom",
+          "bn": "কার কাছে সবচেয়ে কাছের"
+        },
+        "p": [
+          {
+            "en": "Ad-dunya describes this heaven as near. Near to whom? At-Tabari answers by turning to his reader: the heaven that is next to you, people, and closest to you. Ma'arif al-Qur'an likewise says the closest sky, closest to the world. Neither of them stops here to say how high it is or what it is made of. The word measures from the place where the listener is standing, so the sky of this verse is the sky we actually see.",
+            "bn": "আদ-দুনইয়া শব্দটি এ আসমানকে কাছের আসমান বলে চেনায়। কার কাছে? তাবারী জবাব দেন সরাসরি পাঠকের দিকে ফিরে: হে মানুষ, যে আসমান তোমাদের লাগোয়া, তোমাদের সবচেয়ে কাছে। মাআরিফুল কুরআনও বলে, এর অর্থ সবচেয়ে কাছের আকাশ, যা পৃথিবীর নিকটতম। তা কত উঁচুতে বা কী দিয়ে তৈরি, সে আলোচনায় দুজনের কেউই এখানে যান না। শব্দটি দূরত্ব মাপে শ্রোতা যেখানে দাঁড়িয়ে আছে সেখান থেকে। তাই এ আয়াতের আকাশ সেই আকাশ, যা আমরা সত্যিই চোখে দেখি।"
+          },
+          {
+            "en": "Ibn Kathir names the audience. Allah adorned the lowest heaven, he says, for those of the people of the earth who look at it, and he quotes 15:16, where the sky is adorned for the beholders. He adds a picture of how the light arrives: the moving stars and the fixed ones shine through the transparent body of the sky and give light to the people of the earth. That picture is the commentator's own description. It is not the wording of the verse, and no claim about astronomy is built on it here.",
+            "bn": "কাদের জন্য এ সাজ, ইবন কাসীর তা বলে দেন। জমিনের যেসব মানুষ আকাশের দিকে তাকায়, আল্লাহ তাদের জন্যই নিকটতম আসমানকে সাজিয়েছেন। এখানে তিনি ১৫:১৬ আয়াত আনেন, যেখানে আকাশকে সাজানো হয়েছে দর্শকদের জন্য। আলো কীভাবে পৌঁছায়, তার একটা ছবিও তিনি আঁকেন: চলমান আর স্থির তারকার আলো আকাশের স্বচ্ছ দেহ ভেদ করে আসে, আর জমিনের মানুষকে আলো দেয়। এ ছবি তাফসীরকারের নিজের বর্ণনা, আয়াতের শব্দ নয়। তাই জ্যোতির্বিজ্ঞানের কোনো দাবি এখানে এর ওপর দাঁড় করানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Phrase, Three Recitations",
+          "bn": "এক বাক্যাংশ, তিন কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The words bi-zinatin al-kawakib are recited in three ways. The first is printed here: bi-zinatin with tanwin, then al-kawakibi in the genitive. Al-Baghawi gives it to Hamza and Hafs; al-Qurtubi names Masruq, al-A'mash, an-Nakha'i, 'Asim and Hamza. Both explain the second word as a badal, standing in for the word before it: an adornment, that is, the stars. Al-Qurtubi's reason is brief: because the adornment is the stars themselves.",
+            "bn": "বিযীনাতিনিল কাওয়াকিব কথাটির তিনটি পাঠ আছে। প্রথমটি এখানে ছাপা পাঠ: বিযীনাতিন তানবীনসহ, আর তারপর কাওয়াকিবি যের দিয়ে। বাগাভী এটি হামযা ও হাফসের কিরাআত বলে জানান। কুরতুবী নাম নেন মাসরূক, আ'মাশ, নাখঈ, আসিম ও হামযার। দুজনের ব্যাখ্যাই এক: দ্বিতীয় শব্দটি বদল, অর্থাৎ আগের শব্দের জায়গায় দাঁড়িয়ে তারই পরিচয় দেয়। এক সাজ, মানে তারকারাজি। কুরতুবী কারণটা বলেন ছোট করে: কারণ সাজটা তো তারকারাই।"
+          },
+          {
+            "en": "The second keeps the tanwin but reads al-kawakiba in the accusative. It is 'Asim's reading as Abu Bakr transmits it, a reciter and not the Companion of that name. Here zina is a verbal noun, an act of adorning, and the stars receive it. Al-Baghawi glosses it: by Our adorning the stars. The third drops the tanwin and joins the two words, bi-zinati al-kawakib, with the adornment of the stars. Al-Baghawi and al-Qurtubi both give this one to the remaining reciters.",
+            "bn": "দ্বিতীয় পাঠে তানবীন থাকে, কিন্তু কাওয়াকিবা পড়া হয় যবর দিয়ে। এটি আসিমের কিরাআত, আবু বকরের বর্ণনায়। ইনি একজন কারী, একই নামের সাহাবী নন। এখানে যীনাত মানে সাজানোর কাজ, আর সে কাজ হচ্ছে তারকাদের ওপর। বাগাভী অর্থ করেন: আমি তারকাদের সাজিয়েছি, তার মাধ্যমে। তৃতীয় পাঠে তানবীন নেই, দুটি শব্দ জুড়ে যায়: বিযীনাতিল কাওয়াকিব, তারকারাজির সাজ দিয়ে। বাগাভী ও কুরতুবী দুজনেই বলেন, বাকি কারীরা এভাবে পড়েছেন।"
+          },
+          {
+            "en": "At-Tabari sorts the readings by city. The joined form belongs to most reciters of Madina and Basra and some of Kufa, the first form to a group of Kufans. He likes the joined form best, for its sense, its Arabic and the number of its reciters, and calls the first correct as well. The accusative he reports from a Kufan reciter; he grants that its meaning is sound but does not permit reciting it. Al-Baghawi and al-Qurtubi record that reading without objection. The difference is left as it stands.",
+            "bn": "তাবারী কিরাআতগুলো সাজান শহর ধরে। জোড়া পাঠটি মদীনা ও বসরার বেশিরভাগ কারীর, কুফারও কারও কারও। প্রথম পাঠটি কুফার একদল কারীর। তাঁর সবচেয়ে পছন্দ জোড়া পাঠ, কারণ এর অর্থ ও আরবি ঠিক, আর পাঠকও বেশি। প্রথমটিকেও তিনি সঠিক বলেন। যবরের পাঠ তিনি বর্ণনা করেন কুফার এক কারী থেকে। এর অর্থ যে শুদ্ধ তা মানেন, তবে এভাবে তিলাওয়াতের অনুমতি দেন না। বাগাভী ও কুরতুবী সে পাঠ আপত্তি ছাড়াই উল্লেখ করেছেন। মতভেদটা যেমন আছে তেমনই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ornaments That Are Themselves Adorned",
+          "bn": "সাজ নিজেও যখন সাজানো"
+        },
+        "p": [
+          {
+            "en": "How much hangs on the choice? Ibn Kathir mentions the joined form and the badal, and says both carry one meaning. Al-Muyassar gives that meaning in a line: an adornment which is the stars. At-Tabari explains the first reading the same way, as if Allah had said, We adorned it with the stars. Al-Qurtubi allows that the joined form may be the first reading over again, with the tanwin dropped only to make it lighter on the tongue.",
+            "bn": "কোন পাঠ নেওয়া হলো, তাতে কতটা তফাত হয়? ইবন কাসীর জোড়া পাঠ আর বদলের পাঠ, দুটির কথা বলে জানান, দুয়ের অর্থ একই। মুয়াসসার এক লাইনে সে অর্থ বলে: এমন সাজ, যা হলো তারকারাজি। তাবারীও প্রথম পাঠের ব্যাখ্যা এভাবেই দেন, যেন আল্লাহ বলেছেন, আমি তাকে তারকা দিয়ে সাজিয়েছি। কুরতুবীর মতে জোড়া পাঠটি আসলে প্রথম পাঠই হতে পারে, শুধু উচ্চারণ হালকা করতে তানবীন বাদ পড়েছে।"
+          },
+          {
+            "en": "Yet the joined form can carry another shade. At-Tabari reports a Basran grammarian who said that, read this way, the phrase does not mean some of the stars; their adornment is their beauty. Others took it to mean that the stars are what adorns the heaven. Al-Qurtubi also explains the joined form through beauty: by the beauty of the stars. And al-Baghawi closes his comment with a gloss from Ibn 'Abbas (RA) that names what the eye receives: by the light of the stars.",
+            "bn": "তবু জোড়া পাঠে অর্থের আরেকটা আভা থাকতে পারে। তাবারী বসরার এক ব্যাকরণবিদের কথা আনেন: এভাবে পড়লে কিছু তারকা বোঝানো হয় না, বরং তারকার সাজ মানে তার সৌন্দর্য। অন্যরা অর্থ করেছেন, তারকারাই আসমানের সাজ। কুরতুবীও জোড়া পাঠের ব্যাখ্যায় সৌন্দর্যের কথা আনেন: তারকারাজির সৌন্দর্য দিয়ে। আর বাগাভী তাঁর আলোচনা শেষ করেন ইবন আব্বাস (রাঃ)-এর একটি ব্যাখ্যা দিয়ে, যা চোখে এসে পড়া জিনিসটারই নাম নেয়: তারকারাজির আলো দিয়ে।"
+          },
+          {
+            "en": "Set side by side, the readings look at one sky from three angles. In one, the stars are the jewel. In another, the jewel is the beauty that belongs to them. In the accusative, the stars are themselves adorned. The arrangement is this article's own, not a commentator's. But it shows what the three share: in each, Allah is the One who adorns, and no star is said to have its beauty from itself.",
+            "bn": "পাশাপাশি রাখলে মনে হয়, তিনটি পাঠ একই আকাশকে তিন দিক থেকে দেখছে। একটিতে তারকারাই অলংকার। আরেকটিতে অলংকার হলো তাদের সৌন্দর্য। যবরের পাঠে তারকাদের নিজেদেরও সাজানো হয়েছে। এভাবে মিলিয়ে দেখাটা এ লেখার নিজের, কোনো তাফসীরকারের নয়। তবে এতে তিন পাঠের মিলটা ধরা পড়ে। তিনটিতেই যিনি সাজান তিনি আল্লাহ, আর কোনো তারকা নিজের সৌন্দর্য নিজে থেকে পেয়েছে, এমন কথা কোথাও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sky That Testifies",
+          "bn": "আকাশ যখন সাক্ষ্য দেয়"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an says what the verse is there to prove. This star-filled sky is open evidence that it did not come into existence on its own, but was created by its Creator. Then it asks: why would a Being who can bring such enormous things into existence need any partner or sharer in His creation? The question ties 37:6 to 37:4, your God is One. On this account the stars are not scenery between two arguments; they are part of the argument.",
+            "bn": "আয়াতটি কী প্রমাণ করতে এসেছে, মাআরিফুল কুরআন তা বলে দেয়। তারাভরা এ আকাশ খোলা প্রমাণ যে তা আপনাআপনি অস্তিত্বে আসেনি, তার স্রষ্টাই তাকে সৃষ্টি করেছেন। এরপর প্রশ্ন: এত বিশাল জিনিস যিনি অস্তিত্বে আনতে পারেন, সৃষ্টির কাজে তাঁর কোনো শরিক বা অংশীদার লাগবে কেন? এ প্রশ্ন ৩৭:৬ আয়াতকে জুড়ে দেয় ৩৭:৪ আয়াতের সঙ্গে: তোমাদের ইলাহ একজনই। তাহলে তারকার কথা দুই যুক্তির ফাঁকে একটু দৃশ্য দেখানো নয়। এ ব্যাখ্যায় তা যুক্তিরই অংশ।"
+          },
+          {
+            "en": "It adds a second step. Even the disbelievers held it as settled that Allah is the creator of all the heavenly bodies. Would it not be an injustice, then, to take anyone or anything else as the object of worship, when He is the Creator and Master? The reflection on 37:5 hears as-Sa'di reason in the same way from lordship to worship. What 37:6 adds is something to look at, out over the listener's own roof every clear night.",
+            "bn": "এরপর দ্বিতীয় ধাপ। আসমানের সব জ্যোতিষ্কের স্রষ্টা যে আল্লাহ, কাফিররাও তা মীমাংসিত কথা বলেই মানত। তাহলে স্রষ্টা ও মালিক তিনি হওয়ার পরও অন্য কাউকে বা অন্য কিছুকে ইবাদতের লক্ষ্য বানানো কি জুলুম নয়? রব হওয়া থেকে ইবাদতের হকে পৌঁছানোর এ যুক্তি সা'দীর মুখেও আছে, ৩৭:৫ আয়াতের আলোচনায়। ৩৭:৬ সেখানে যোগ করে চোখে দেখার মতো কিছু, যা প্রতিটি মেঘমুক্ত রাতে শ্রোতার নিজের ছাদের ওপরেই ফুটে ওঠে।"
+          },
+          {
+            "en": "Ma'arif also guards the verse against being made to say too much. It is not necessary, it says, that the stars be located within the sky itself; even if they are detached from it, to someone looking from the earth they appear to be on it and keep lending it their glow. So the verse tells us that the nearest heaven is adorned with stars. It does not tell us how far away they are, and no modern finding is offered here as its meaning.",
+            "bn": "আয়াতের মুখে বাড়তি কথা বসানো থেকেও মাআরিফ সাবধান করে। তারকাগুলো ঠিক আকাশের ভেতরেই থাকতে হবে, এমন জরুরি নয়। আকাশ থেকে আলাদা হলেও জমিন থেকে যে তাকায়, তার চোখে মনে হয় সেগুলো আকাশের গায়েই আছে, আর আকাশকে দীপ্তি দিয়ে যাচ্ছে। তাহলে আয়াত আমাদের জানায়, নিকটতম আসমান তারকায় সাজানো। সেগুলো কত দূরে, তা জানায় না। আধুনিক কোনো আবিষ্কারকেও এখানে আয়াতের অর্থ বলে দাবি করা হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Adorned First, Then Guarded",
+          "bn": "আগে সাজ, তারপর পাহারা"
+        },
+        "p": [
+          {
+            "en": "The sentence runs on into 37:7: and as a protection against every rebellious devil. As-Sa'di counts adornment and guarding as the two great benefits of the stars, and the reflection on 37:8 sets out his words. Al-Qurtubi, commenting on 37:7, notices the order. Once Allah had told that the angels bring the revelation down from heaven, he says, He made clear that He guarded the heaven against stolen listening, after He had adorned it with the stars. What is beautiful is also protected.",
+            "bn": "বাক্যটি ৩৭:৭ আয়াতে গিয়ে চলতে থাকে: আর প্রত্যেক বিদ্রোহী শয়তান থেকে সুরক্ষার জন্য। সা'দী সাজ আর পাহারাকে তারকার দুটি বড় উপকার বলে গোনেন, তাঁর কথা ৩৭:৮ আয়াতের আলোচনায় আছে। কুরতুবী ৩৭:৭ আয়াতের ব্যাখ্যায় ক্রমটা লক্ষ করেন। আল্লাহ জানিয়েছেন যে ফেরেশতারা আসমান থেকে ওহী নিয়ে নামেন। এরপর তিনি স্পষ্ট করলেন, আসমানকে তারকা দিয়ে সাজানোর পর চুরি করে শোনা থেকেও তাকে পাহারা দিয়েছেন। যে জায়গাটি সুন্দর, সেটি সুরক্ষিতও।"
+          },
+          {
+            "en": "At-Tabari, on this verse, binds the two more tightly: as a protection for it from every insolent, wicked devil We adorned it. Read so, the beauty and the guard are one act. How the grammarians explained the word protection is told in the reflection on 41:12. Al-Qurtubi opens his own comment here with Qatada: the stars were created as three things, missiles for the devils, a light to be guided by, and an adornment for the nearest heaven. A longer form of that saying is in the reflection on 67:5.",
+            "bn": "তাবারী এ আয়াতের আলোচনায় দুটিকে আরও শক্ত করে বাঁধেন: প্রত্যেক উদ্ধত, দুষ্ট শয়তান থেকে সুরক্ষার জন্যই আমি তাকে সাজিয়েছি। এভাবে পড়লে সৌন্দর্য আর পাহারা একই কাজ। সুরক্ষা শব্দটি ব্যাকরণবিদেরা কীভাবে বুঝেছেন, তা আছে ৪১:১২ আয়াতের আলোচনায়। কুরতুবী এখানে নিজের আলোচনা শুরু করেন কাতাদার কথা দিয়ে: তারকা সৃষ্টি হয়েছে তিনটি কাজে, শয়তানদের দিকে ছোড়ার জন্য, পথ দেখানোর আলো হিসেবে, আর নিকটতম আসমানের সাজ হিসেবে। এ কথার দীর্ঘ রূপ আছে ৬৭:৫ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What the devils were after and how they are pursued is told in the reflections on 37:8 and 37:10. At-Tabari does place several narrations under this verse, but they come in with the words about listening, not with the adornment. None of the commentaries consulted here attaches a hadith to the words of 37:6 itself, and none gives an occasion for its revelation.",
+            "bn": "শয়তানরা কী চাইত আর কীভাবে তাদের পিছু নেওয়া হয়, তা বলা হয়েছে ৩৭:৮ ও ৩৭:১০ আয়াতের আলোচনায়। তাবারী এ আয়াতের নিচে কয়েকটি বর্ণনা রাখেন বটে, তবে সেগুলো এসেছে চুরি করে শোনার প্রসঙ্গে, সাজের প্রসঙ্গে নয়। এখানে দেখা কোনো তাফসীর ৩৭:৬ আয়াতের নিজের কথাগুলোর সঙ্গে কোনো হাদীস যুক্ত করেনি, নাযিলের কোনো উপলক্ষও জানায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Verses, One Dressed Sky",
+          "bn": "পাঁচ আয়াতে এক সাজানো আকাশ"
+        },
+        "p": [
+          {
+            "en": "The Qur'an says in five places that Allah adorned the sky: 15:16, 37:6, 41:12, 50:6 and 67:5. Ibn Kathir brings two of them, 67:5 and 15:16, to explain this verse. Each has its own setting. In 15:16 the sky is adorned for the beholders. In 41:12 it follows the making of seven heavens. In 67:5 the stars are lamps, and also missiles. In 50:6 the deniers are asked whether they have not looked. And 37:6 alone doubles the word: adorned, with an adornment.",
+            "bn": "আল্লাহ আকাশকে সাজিয়েছেন, এ কথা কুরআনে এসেছে পাঁচ জায়গায়: ১৫:১৬, ৩৭:৬, ৪১:১২, ৫০:৬ ও ৬৭:৫। এ আয়াতের ব্যাখ্যায় ইবন কাসীর তার মধ্যে দুটি আনেন, ৬৭:৫ ও ১৫:১৬। প্রতিটির প্রসঙ্গ আলাদা। ১৫:১৬ আয়াতে আকাশ সাজানো দর্শকদের জন্য। ৪১:১২ আয়াতে সে কথা আসে সাতটি আসমান বানানোর পরে। ৬৭:৫ আয়াতে তারকা যেমন প্রদীপ, তেমনি নিক্ষেপের বস্তু। ৫০:৬ আয়াতে অস্বীকারকারীদের জিজ্ঞেস করা হয়, তারা কি তাকিয়ে দেখেনি? আর শুধু ৩৭:৬ আয়াতেই শব্দটি দুবার আসে: সাজিয়েছি, এক সাজে।"
+          },
+          {
+            "en": "On 50:6 as-Sa'di remarks that such looking needs no effort and no saddling up for a journey; it is as easy as can be. Al-Qurtubi says there that the look meant is one of taking lesson and reflecting, and that the One able to bring the sky into being is able to bring back the dead. Surah as-Saffat moves the same way. Five verses after the stars, 37:11 asks the deniers whether they are harder to create than what Allah has already created.",
+            "bn": "৫০:৬ আয়াতের ব্যাখ্যায় সা'দী বলেন, এভাবে তাকাতে কোনো কষ্ট লাগে না, সফরের জন্য বাহনও সাজাতে হয় না। কাজটা একেবারেই সহজ। কুরতুবী সেখানে বলেন, এ তাকানো মানে শিক্ষা নেওয়া ও চিন্তা করার তাকানো। আর যিনি আকাশকে অস্তিত্বে আনতে পারেন, তিনি মৃতকেও ফিরিয়ে আনতে পারেন। সূরা আস-সাফফাতও একই পথে এগোয়। তারকার কথার পাঁচ আয়াত পরে ৩৭:১১ অস্বীকারকারীদের প্রশ্ন করে: তাদের সৃষ্টি করা কি বেশি কঠিন, নাকি আল্লাহ আগেই যা সৃষ্টি করেছেন তা?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ornament Overhead, Ornament Underfoot",
+          "bn": "মাথার ওপরের সাজ, পায়ের নিচের সাজ"
+        },
+        "p": [
+          {
+            "en": "The Qur'an uses the same noun, zina, for things below. In 18:7 whatever is on the earth is made an adornment for it, to test which people are best in deed. In 18:46 wealth and children are the adornment of the life of this world. The comparison with 37:6 is this article's own. The ornament underfoot can be gathered, priced and fought over. The one overhead cannot be bought, and the poorest person alive is given the same share of it as the richest.",
+            "bn": "নিচের জিনিসের জন্যও কুরআন একই শব্দ ব্যবহার করে, যীনাত। ১৮:৭ আয়াতে জমিনের ওপর যা কিছু আছে তাকে জমিনের সাজ বানানো হয়েছে, কে আমলে সবচেয়ে ভালো তা পরখ করতে। ১৮:৪৬ আয়াতে ধনসম্পদ আর সন্তান দুনিয়ার জীবনের সাজ। ৩৭:৬ আয়াতের সঙ্গে এ তুলনা এ লেখার নিজের। পায়ের নিচের সাজ জমানো যায়, তার দাম ধরা যায়, তা নিয়ে লড়াইও বাধে। মাথার ওপরের সাজ কেনা যায় না। দুনিয়ার সবচেয়ে গরিব মানুষটিও তার ততটাই ভাগ পায়, যতটা পায় সবচেয়ে ধনী।"
+          },
+          {
+            "en": "Neither lasts. 18:8 says the earth will be laid bare, and 82:2, the only other verse with the plural kawakib, shows these stars scattered. A general narration, not attached to this verse, says something near to it. In Sahih Muslim 2531 the Prophet ﷺ raised his head to the sky and spoke of the stars as its safeguard until what it has been promised arrives. The wording is in the reflection on 43:41.",
+            "bn": "কোনোটিই টিকে থাকবে না। ১৮:৮ বলে, জমিনকে একদিন খালি করে দেওয়া হবে। আর ৮২:২, যে আয়াতে বহুবচনে কাওয়াকিব শব্দটি আরেকবার এসেছে, দেখায় এ তারকারা ছড়িয়ে পড়ছে। এ আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ বর্ণনায় কাছাকাছি কথা আছে। সহীহ মুসলিমের ২৫৩১ নম্বর হাদীসে নবী ﷺ আকাশের দিকে মাথা তুলে তারকাকে আকাশের নিরাপত্তা বলেছেন, যতদিন না তার প্রতিশ্রুত বিষয় এসে পড়ে। পুরো কথাটি আছে ৪৩:৪১ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When You Step Outside Tonight",
+          "bn": "আজ রাতে বাইরে বেরোলে"
+        },
+        "p": [
+          {
+            "en": "Another general narration shows where such a look can lead. In Sahih al-Bukhari 4569 Ibn 'Abbas (RA) tells of a night when the Prophet ﷺ rose in its last third, looked towards the sky and recited 3:190, then made ablution and prayed. The full wording is in the reflection on 3:190. It is not tied to 37:6. But the order is worth keeping: from the sky to the Book, and from the Book to prayer.",
+            "bn": "এমন তাকানো মানুষকে কোথায় নিয়ে যেতে পারে, তা দেখায় আরেকটি সাধারণ বর্ণনা। সহীহ বুখারীর ৪৫৬৯ নম্বর হাদীসে ইবন আব্বাস (রাঃ) এক রাতের কথা বলেন। রাতের শেষ তৃতীয়াংশে নবী ﷺ উঠলেন, আকাশের দিকে তাকালেন, ৩:১৯০ আয়াত পড়লেন, তারপর অজু করে নামাযে দাঁড়ালেন। পুরো বর্ণনা আছে ৩:১৯০ আয়াতের আলোচনায়। হাদীসটি ৩৭:৬ আয়াতের সঙ্গে যুক্ত নয়। তবে ক্রমটা মনে রাখার মতো: আকাশ থেকে কিতাবে, আর কিতাব থেকে নামাযে।"
+          },
+          {
+            "en": "So try it on a clear night this week. Step outside, or stand at a window. If the lights of a city leave you only a handful of stars, a handful is enough. The verse begins with We have adorned and ends with the stars, so begin there too: name Allah before you say how lovely it is. Then follow the reasoning of as-Sa'di and Ma'arif and ask yourself: if this is His work alone, who else has a claim on my worship?",
+            "bn": "এ সপ্তাহে মেঘমুক্ত কোনো এক রাতে চেষ্টা করে দেখুন। বাইরে বেরোন, না হয় জানালায় দাঁড়ান। শহরের আলোয় যদি হাতে গোনা কয়েকটা তারাই দেখা যায়, তা-ই যথেষ্ট। আয়াতটি শুরু হয় 'আমি সাজিয়েছি' দিয়ে, শেষ হয় তারকায়। আপনিও সেভাবেই শুরু করুন। কী সুন্দর, এ কথা বলার আগে আল্লাহর নাম নিন, সাজিয়েছেন তিনিই। তারপর সা'দী আর মাআরিফের যুক্তি ধরে নিজেকে প্রশ্ন করুন: এ কাজ যদি একা তাঁরই হয়, তাহলে আমার ইবাদতে আর কার দাবি থাকে?"
+          }
+        ]
+      }
+    ]
+  },
   "37:8": {
     "sections": [
       {

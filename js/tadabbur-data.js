@@ -74603,6 +74603,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not be the one people must get past to reach what is good; whatever strength Allah has given you, use it to clear the way, not to guard it against others.",
     "lessonBn": "ভালোর পথে মানুষকে যেন আপনাকে ডিঙিয়ে যেতে না হয়। আল্লাহ যে শক্তি দিয়েছেন, তা দিয়ে পথ আটকাবেন না, পথ পরিষ্কার করুন।"
+  },
+  "37:6": {
+    "reflectionEn": "A sky could have done its work in plain darkness. This one was dressed. Allah says that He adorned the heaven nearest to us, and that the ornament is the stars. Nobody has to travel to see it or pay to enter. It hangs over the prison and the palace alike, and it comes back every clear night whether or not anyone looks. The sentence does not begin with the stars, though. It begins with We. Before the beauty comes the One who made it beautiful, the same One the surah has just called your only God. I have often said how lovely the night is and stopped there. What would change if my eyes went one step further, from the ornament to the One who placed it?",
+    "reflectionBn": "আকাশ নিছক অন্ধকার থেকেও নিজের কাজ করে যেতে পারত। কিন্তু এ আকাশকে সাজানো হয়েছে। আল্লাহ বলছেন, আমাদের সবচেয়ে কাছের আসমানকে তিনিই সাজিয়েছেন, আর সেই সাজ হলো তারকারাজি। তা দেখতে দূরে যেতে হয় না, টিকিটও কাটতে হয় না। জেলখানা আর রাজপ্রাসাদ, দুয়ের মাথার ওপরেই তা সমান। কেউ তাকাক বা না তাকাক, মেঘমুক্ত প্রতিটি রাতে তা ফিরে আসে। তবে বাক্যটি তারকা দিয়ে শুরু হয়নি, শুরু হয়েছে 'আমি' দিয়ে। সৌন্দর্যের আগে এসেছে তাঁর কথা, যিনি সুন্দর করেছেন। একটু আগেই সূরাটি জানিয়েছে, তিনিই তোমাদের একমাত্র ইলাহ। কতবার বলেছি রাতটা কী সুন্দর, তারপর ওখানেই থেমে গেছি। চোখ যদি আরেক ধাপ এগিয়ে সাজ থেকে সাজানেওয়ালার দিকে যেত, তাহলে আমার ভেতরে কী বদলাত?",
+    "pointsEn": [
+      "When did I last look at the night sky on purpose, and what was the first thing I said or thought?",
+      "Which beautiful thing in my life do I enjoy every day without once naming the One who gave it?",
+      "If I already accept that Allah made all this, what am I still giving to others that belongs to Him alone?",
+      "Do I spend more of my longing on ornaments I have to buy than on the one spread over me for free?",
+      "What would I notice tonight if I stood under the sky for five minutes with my phone away?"
+    ],
+    "pointsBn": [
+      "শেষ কবে ইচ্ছে করে রাতের আকাশের দিকে তাকিয়েছি, আর তখন প্রথম কী বলেছি বা ভেবেছি?",
+      "জীবনের কোন সুন্দর জিনিসটা রোজ উপভোগ করি, অথচ যিনি দিয়েছেন তাঁর নাম একবারও নিই না?",
+      "এসব আল্লাহই বানিয়েছেন, এ কথা যদি মেনেই নিয়ে থাকি, তাহলে একমাত্র তাঁর প্রাপ্য কোন জিনিসটা এখনো অন্যকে দিচ্ছি?",
+      "মাথার ওপর বিনামূল্যে ছড়ানো সাজের চেয়ে কিনে আনা সাজের জন্যই কি আমার মন বেশি পোড়ে?",
+      "আজ রাতে ফোনটা সরিয়ে রেখে পাঁচ মিনিট আকাশের নিচে দাঁড়ালে আমার চোখে কী পড়ত?"
+    ],
+    "lessonEn": "The beauty above you has a Maker who says He placed it there. Let every look at the stars carry you past them to the One God who adorned the sky.",
+    "lessonBn": "মাথার ওপরের এই সৌন্দর্যের একজন স্রষ্টা আছেন, আর তিনি নিজেই বলছেন এ সাজ তাঁর দেওয়া। তারকার দিকে প্রতিটি দৃষ্টি যেন তারকা পেরিয়ে সেই এক আল্লাহর কাছে পৌঁছায়, যিনি আকাশকে সাজিয়েছেন।"
   }
 };
 
