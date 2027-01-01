@@ -78061,6 +78061,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Recite your Lord's Book and walk behind what it says. His words will not change, and no shelter you find apart from Him will last.",
     "lessonBn": "রবের কিতাব তিলাওয়াত করুন, আর তা যা বলে তার পেছনে চলুন। তাঁর কথা বদলাবে না, আর তাঁকে ছেড়ে যে আশ্রয়ই খুঁজুন, তা টিকবে না।"
+  },
+  "27:17": {
+    "reflectionEn": "Jinn, people and birds stand in one army, and each could easily go its own way. The verse does not stop to count them or describe their banners. It gives the gathering, and then one quiet detail: they were kept in order, so that the front did not run off and leave the back behind. Strength is easy to admire when it is large. Here the thing worth noticing is that it was held together. Most of us lead something small: a home, a class, a team, or only our own temper. Someone is always ahead, and someone is always slow. Do I know who is at the back? And who, or what, holds me back when I start to run past my place?",
+    "reflectionBn": "এক বাহিনীতে দাঁড়িয়ে আছে জিন, মানুষ আর পাখি। চাইলে প্রত্যেকেই নিজের পথে চলে যেতে পারত। আয়াত তাদের গুনতে বসে না, পতাকার বর্ণনাও দেয় না। শুধু বলে তারা জড়ো হলো, তারপর ছোট্ট একটি কথা: তাদের শৃঙ্খলায় রাখা হলো, যাতে সামনের দল পেছনের দলকে ফেলে ছুটে না যায়। শক্তি বড় হলে মুগ্ধ হওয়া সহজ। এখানে খেয়াল করার বিষয় হলো, সেই শক্তি এক সুতোয় বাঁধা ছিল। আমরা বেশির ভাগ মানুষ ছোট কিছুই সামলাই: একটা ঘর, একটা ক্লাস, একটা দল, কিংবা শুধু নিজের মেজাজ। কেউ সব সময় এগিয়ে থাকে, কেউ পিছিয়ে পড়ে। পেছনে কে আছে, আমি কি জানি? আর আমি যখন নিজের সীমা ছাড়িয়ে ছুটতে থাকি, তখন আমাকে থামায় কে, বা কী?",
+    "pointsEn": [
+      "Who in my family or team is falling behind while I hurry ahead, and when did I last slow down for them?",
+      "What holds me back when my anger or my wishes begin to run: the remembrance of Allah, a wise friend, or nothing at all?",
+      "When someone asks me to wait or keep my place, do I hear care in it, or only an insult?",
+      "If I have been given charge of others, do they feel looked after by me, or only controlled?",
+      "Which of my strengths has grown large without growing orderly?"
+    ],
+    "pointsBn": [
+      "আমি যখন তাড়াহুড়ো করে এগিয়ে যাচ্ছি, তখন পরিবারে বা দলে কে পিছিয়ে পড়ছে? তার জন্য শেষ কবে একটু ধীর হয়েছি?",
+      "রাগ বা ইচ্ছা যখন লাগাম ছাড়াতে চায়, তখন আমাকে কী থামায়: আল্লাহর স্মরণ, কোনো বিবেচক বন্ধু, নাকি কিছুই না?",
+      "কেউ আমাকে অপেক্ষা করতে বা নিজের জায়গায় থাকতে বললে আমি কি তাতে যত্ন টের পাই, নাকি শুধু অপমান?",
+      "অন্যদের দায়িত্ব যদি আমার হাতে থাকে, তারা কি আমার কাছে যত্ন পায়, নাকি শুধু শাসন?",
+      "আমার কোন শক্তিটা অনেক বড় হয়েছে, অথচ গুছিয়ে ওঠেনি?"
+    ],
+    "lessonEn": "Whatever strength Allah places in your hands, keep it in order: restrain yourself first, and do not let those in front forget those behind.",
+    "lessonBn": "আল্লাহ আপনার হাতে যে শক্তিই দিন, তা গুছিয়ে রাখুন। আগে নিজেকে সামলান, আর যারা সামনে আছে তারা যেন পেছনের মানুষদের ভুলে না যায়।"
   }
 };
 

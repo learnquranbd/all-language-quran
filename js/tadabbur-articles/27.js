@@ -1643,6 +1643,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Mustered From Three Kinds",
+          "bn": "তিন জাতের এক সমাবেশ"
+        },
+        "p": [
+          {
+            "en": "Wa-hushira li-Sulaymana junuduhu mina al-jinni wa-l-insi wa-t-tayri fa-hum yuza'un: and gathered for Sulayman were his soldiers, of the jinn and men and birds, and they were kept in order. In 27:16 Sulayman (AS) told the people that he had been given from everything, and called it an evident bounty. This verse shows some of that bounty. It is nine Arabic words long. The first seven bring the army together, and the last two say how it was held.",
+            "bn": "ওয়া হুশিরা লি-সুলাইমানা জুনূদুহূ মিনাল জিন্নি ওয়াল ইনসি ওয়াত তাইরি ফাহুম ইউযা‘ঊন: আর সুলাইমানের জন্য তাঁর সৈন্যদের জড়ো করা হলো, জিন, মানুষ ও পাখিদের মধ্য থেকে, আর তাদের শৃঙ্খলায় রাখা হলো। ২৭:১৬ আয়াতে সুলাইমান (আঃ) মানুষকে জানিয়েছিলেন, তাঁকে সব কিছু থেকে দেওয়া হয়েছে, আর এ এক সুস্পষ্ট অনুগ্রহ। সেই অনুগ্রহের কিছুটা এবার চোখে পড়ে। আরবিতে আয়াতটি ৯ শব্দের। প্রথম সাতটি বাহিনীকে একত্র করে, শেষ দুটি জানায় কীভাবে তাদের ধরে রাখা হয়েছিল।"
+          },
+          {
+            "en": "Hushira, al-Qurtubi says, means gathered, and he brings 18:47 as a witness, where Allah says of the Last Day that He gathered them and left not one of them behind. At-Tabari adds a setting: they were gathered for a march of theirs. As-Sa'di likewise has Sulayman set out with them on one of his journeys. The verb is passive, so the verse does not name who did the gathering. It says only for whom they came, and the name it gives is that of a prophet who had just credited everything to his Lord.",
+            "bn": "কুরতুবী বলেন, হুশিরা মানে জড়ো করা হলো। সাক্ষ্য হিসেবে তিনি আনেন ১৮:৪৭, যেখানে আল্লাহ শেষ দিনের কথায় বলেন, তিনি তাদের সবাইকে জড়ো করলেন, একজনকেও বাদ রাখলেন না। তাবারী এর সঙ্গে প্রেক্ষাপট জুড়ে দেন: জড়ো করা হয়েছিল তাদের এক যাত্রার জন্য। সা'দীও বলেন, সুলাইমান (আঃ) এদের নিয়ে তাঁর কোনো এক সফরে বেরিয়েছিলেন। ক্রিয়াটি কর্মবাচ্যে, তাই কে জড়ো করল আয়াত তা বলে না। বলে শুধু কার জন্য। আর যাঁর নাম আসে তিনি এমন এক নবী, যিনি একটু আগেই সব কিছুর কৃতিত্ব তাঁর রবকে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ranks Below, Wings Above",
+          "bn": "নিচে সারি, উপরে ডানা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir fills in the scene. Sulayman (AS) rode among them in great splendour. The humans were the ones next to him, the jinn came after them in rank, and the birds had their station above his head; if it was hot, they shaded him with their wings. The verse itself lists the jinn first, then humankind, then birds, so its order of naming is not Ibn Kathir's order of standing. He does not explain the difference, and the verse does not say who stood where.",
+            "bn": "দৃশ্যটা ভরাট করেন ইবন কাসীর। সুলাইমান (আঃ) তাদের মাঝে বিরাট জাঁকজমকে সওয়ার হয়ে চলতেন। সবচেয়ে কাছে থাকত মানুষ, মর্যাদার ক্রমে তাদের পরে জিন, আর পাখিদের জায়গা ছিল তাঁর মাথার উপরে। গরম পড়লে তারা ডানা মেলে তাঁকে ছায়া দিত। আয়াতে অবশ্য আগে জিন, তারপর মানুষ, তারপর পাখি। অর্থাৎ আয়াতে নাম নেওয়ার ক্রম আর ইবন কাসীরের দাঁড়ানোর ক্রম এক নয়। পার্থক্যটা তিনি ব্যাখ্যা করেননি, আর কে কোথায় দাঁড়াত, আয়াত সে কথা বলেনি।"
+          },
+          {
+            "en": "As-Sa'di describes the same soldiers by their number and their obedience. They were many, immense and varied, he says: from the children of Adam, from the jinn and the devils, and from the birds. All of them acted on Sulayman's command and were unable to disobey or rebel. He connects this with 38:39, this is Our gift, so give or withhold. On his reading, the army's obedience is itself part of the gift.",
+            "bn": "সা'দী একই সৈন্যদের কথা বলেন সংখ্যা আর আনুগত্যের দিক থেকে। তাঁর বর্ণনায় তারা ছিল অনেক, বিপুল ও নানা রকমের: আদমসন্তান, জিন ও শয়তান, আর পাখি। সবাই সুলাইমান (আঃ)-এর হুকুমে চলত, অবাধ্য হওয়ার বা বিদ্রোহ করার সাধ্য তাদের ছিল না। এ কথার সঙ্গে তিনি জোড়েন ৩৮:৩৯: এ আমার দান, তাই তুমি দাও অথবা রেখে দাও। অর্থাৎ তাঁর পাঠে বাহিনীর এই আনুগত্যও দানেরই অংশ।"
+          },
+          {
+            "en": "That matters most for the jinn. 34:12 says that those who worked before him did so by his Lord's leave, and the reflection on that verse follows the point through. What was arranged for Sulayman (AS) was arranged by Allah, for him. Nothing in this verse invites a reader to seek out the jinn, to ask for their help, or to believe anyone who claims to command them. It turns our eyes to the Giver, and to how the gift was kept.",
+            "bn": "জিনদের বেলায় কথাটা সবচেয়ে জরুরি। ৩৪:১২ জানায়, যারা তাঁর সামনে কাজ করত, তারা করত তাঁর রবের অনুমতিতে। ওই আয়াতের আলোচনায় বিষয়টা বিস্তারিত আছে। সুলাইমান (আঃ)-এর জন্য এ ব্যবস্থা করেছিলেন আল্লাহ, আর করেছিলেন তাঁরই জন্য। জিনের খোঁজে যাওয়া, তাদের কাছে সাহায্য চাওয়া, কিংবা জিন বশে আছে বলে যে দাবি করে তাকে বিশ্বাস করা, এসবের কোনো ডাক এ আয়াতে নেই। আয়াত আমাদের চোখ ফেরায় দাতার দিকে, আর দানটা কীভাবে সামলে রাখা হলো সেদিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Stopped, Driven, or Stepping Forward",
+          "bn": "থামানো, হাঁকানো, নাকি এগোনো"
+        },
+        "p": [
+          {
+            "en": "The last word is where the commentators part. At-Tabari sets out three readings of yuza'un. The first is that the front of the army was held for the rear until they came together. He reports from Ibn 'Abbas (RA) that over each kind were placed those who turned its first back towards its last, so that they would not push ahead on the march, as kings do. Qatada says it in fewer words: their first is turned back to their last. Ibn Kathir gives a near twin of the longer report from Mujahid.",
+            "bn": "মতের ভিন্নতা শেষ শব্দটিতে। ইউযা‘ঊন-এর তিনটি ব্যাখ্যা সাজিয়ে দেন তাবারী। প্রথমটি হলো, পেছনের দলের জন্য সামনের দলকে আটকে রাখা হতো, যতক্ষণ না সবাই এক হয়। ইবন আব্বাস (রাঃ) থেকে তিনি বর্ণনা করেন, প্রতিটি জাতের উপর এমন লোক রাখা হয়েছিল যারা সামনের অংশকে পেছনের দিকে ফিরিয়ে দিত, যাতে চলার পথে তারা আগে বেড়ে না যায়, রাজারা যেমন করে থাকেন। কাতাদা বলেন আরও সংক্ষেপে: তাদের প্রথম জনকে শেষ জনের দিকে ফেরানো হতো। লম্বা বর্ণনাটির প্রায় হুবহু কথা ইবন কাসীর আনেন মুজাহিদ থেকে।"
+          },
+          {
+            "en": "The second reading is Ibn Zayd's: yusaqun, they are driven along. Al-Baghawi reports the same word from Muqatil. The third, in at-Tabari, is from al-Hasan: yataqaddamun, they go forward. Al-Baghawi adds two more. As-Suddi said they are made to halt, and others, whom he does not name, said they are gathered. So one verb is heard as stopping, as driving and as advancing, all said of the same column.",
+            "bn": "দ্বিতীয় ব্যাখ্যা ইবন যায়দের: ইউসাকূন, তাদের হাঁকিয়ে নেওয়া হতো। একই শব্দ বাগাভী বর্ণনা করেন মুকাতিল থেকে। তৃতীয়টি তাবারীতে এসেছে আল-হাসান থেকে: ইয়াতাকাদ্দামূন, তারা সামনে এগিয়ে চলে। বাগাভী আরও দুটি যোগ করেন। সুদ্দী বলেছেন, তাদের থামানো হতো। আর নাম না বলা কেউ কেউ বলেছেন, তাদের জড়ো করা হতো। একই বাহিনী নিয়ে একই ক্রিয়ায় কেউ শোনেন থামা, কেউ হাঁকানো, কেউ এগিয়ে চলা।"
+          },
+          {
+            "en": "Al-Qurtubi keeps the first sense as his own gloss, then relays another under it is said: the word comes from tawzi', distributing, and a people who are awza' are a people in separate groups. On that view the verse would picture the army divided into companies. As-Sa'di draws several strands together. They were managed, he writes, their first turned back to their last, and they were organised to the utmost in marching and alighting, in halting and in travelling.",
+            "bn": "কুরতুবী নিজে প্রথম অর্থটিই রাখেন। তারপর 'বলা হয়' কথাটি দিয়ে আরেকটি মত আনেন: শব্দটি এসেছে তাওযী‘ থেকে, যার মানে ভাগ করে দেওয়া, আর কোনো জনগোষ্ঠীকে আওযা‘ বললে বোঝায় তারা আলাদা আলাদা দলে আছে। এ মতে আয়াতটি দলে দলে ভাগ করা এক বাহিনীর ছবি আঁকে। কয়েকটি সূত্র একসঙ্গে গাঁথেন সা'দী। তিনি লেখেন, তাদের পরিচালনা করা হতো, সামনের দলকে পেছনের দিকে ফেরানো হতো, আর চলা ও নামা, থামা ও রওনা হওয়া, সব অবস্থাতেই তাদের চূড়ান্ত রকম গুছিয়ে রাখা হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Poet Scolded by Grey Hair",
+          "bn": "পাকা চুলের বকুনি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does choose. The soundest of these, he says, is that their first is turned back to their last, and his ground is the usage of the Arabs: among them the wazi' is al-kaff, the one who restrains. They say that a man waza'a another from injustice when he held him back from it. He adds that those who keep people back from governors and commanders are called waza'a for the same reason. Al-Baghawi agrees on the root: its origin is holding back and preventing.",
+            "bn": "তাবারী কিন্তু একটি মত বেছে নেন। তাঁর কাছে সবচেয়ে সঠিক কথা হলো, তাদের প্রথম জনকে শেষ জনের দিকে ফেরানো হতো। ভিত্তি আরবদের ভাষা: তাদের কাছে ওয়াযি‘ মানে আল-কাফ্‌ফ, যে বিরত রাখে। কেউ কাউকে জুলুম থেকে ফিরিয়ে রাখলে তারা এ ক্রিয়াটিই ব্যবহার করে। তিনি আরও বলেন, শাসক ও আমীরদের কাছ থেকে যারা মানুষকে সরিয়ে রাখে, তাদেরও একই কারণে ওয়াযা‘আ বলা হয়। মূল অর্থে বাগাভীও একমত: শব্দটির গোড়ায় আছে আটকানো ও বাধা দেওয়া।"
+          },
+          {
+            "en": "Both at-Tabari and al-Qurtubi quote a line of poetry, which al-Qurtubi gives to an-Nabigha. The poet reproaches himself over youthful longing and asks whether he has not yet come to his senses, when grey hair is a wazi', a restrainer. Al-Qurtubi has another line, with no name attached: none among people holds the stubborn self back from desire except one whose reason is ample and complete. The word that keeps an army in its ranks is also, in Arabic, what keeps a person from running after every wish.",
+            "bn": "তাবারী ও কুরতুবী দুজনেই একটি কবিতার চরণ আনেন, কুরতুবীর মতে তা নাবিগার। যৌবনের টান নিয়ে কবি নিজেকেই বকছেন: এখনো কি আমার হুঁশ হলো না, যখন পাকা চুলই এক ওয়াযি‘, থামিয়ে দেওয়ার লোক? কুরতুবী আরেকটি চরণ আনেন, কবির নাম ছাড়া। তাতে বলা হয়, একগুঁয়ে নফসকে খেয়ালখুশি থেকে ফেরাতে পারে কেবল সেই মানুষ, যার বিবেচনা ভরপুর ও পরিণত। যে শব্দ বাহিনীকে সারিতে রাখে, আরবিতে সেই শব্দই মানুষকে প্রতিটি ইচ্ছার পেছনে ছোটা থেকে আটকায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Man Going Back and Forth",
+          "bn": "একজন আসছে আর যাচ্ছে"
+        },
+        "p": [
+          {
+            "en": "In war, al-Qurtubi explains, the wazi' is the man put in charge of the rows, who holds back whoever steps ahead of them. He illustrates it with a story from the day Makkah was opened, which he relays through Ibn Ishaq from Asma' bint Abi Bakr (RA). Her grandfather Abu Quhafa, who had lost his sight by then, asked his daughter to take him up the hill of Abu Qubays and tell him what she saw. A dark mass gathered together, she said. Those, he told her, are the horses.",
+            "bn": "কুরতুবী বোঝান, যুদ্ধে ওয়াযি‘ হলো সারির দায়িত্বে থাকা লোক। কেউ সারি ছেড়ে এগিয়ে গেলে সে তাকে আটকায়। উদাহরণ হিসেবে তিনি মক্কা বিজয়ের দিনের একটি ঘটনা আনেন, ইবন ইসহাকের সূত্রে, আসমা বিনতে আবু বকর (রাঃ) থেকে। আসমার দাদা আবু কুহাফা তত দিনে দৃষ্টিশক্তি হারিয়েছেন। তিনি নিজের মেয়েকে বললেন, আমাকে আবু কুবাইস পাহাড়ে তোলো, আর বলো কী দেখছ। মেয়ে বললেন, জমাট বাঁধা কালো একটা দল দেখছি। তিনি বললেন, ওগুলো ঘোড়া।"
+          },
+          {
+            "en": "Then she saw one man of that mass coming and going. That, he said, is the wazi', keeping them from spreading out. Al-Qurtubi gives no grading for the story, and it is told here only for the word. He also points to a report in the Muwatta' about the angels at Badr that uses this verb. It comes without a grading too, so it is only mentioned. None of the commentaries read here brings a hadith about this verse itself.",
+            "bn": "এরপর মেয়ে দেখলেন, সেই দলের একজন লোক একবার সামনে আসছে, একবার পেছনে যাচ্ছে। আবু কুহাফা বললেন, ও-ই ওয়াযি‘, ঘোড়াগুলোকে ছড়িয়ে পড়তে দিচ্ছে না। কুরতুবী ঘটনাটির কোনো মান জানাননি, এখানে তা আনা হলো শুধু শব্দটি বোঝার জন্য। বদরের ফেরেশতাদের নিয়ে মুয়াত্তার একটি বর্ণনার দিকেও তিনি ইঙ্গিত করেন, যেখানে এই ক্রিয়াটিই আছে। সেটিরও মান বলা নেই, তাই শুধু উল্লেখ করা হলো। এখানে পড়া তাফসীরগুলোর কোনোটিই খোদ এ আয়াত নিয়ে কোনো হাদীস আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Camp Measured in Parasangs",
+          "bn": "ফারসাখে মাপা শিবির"
+        },
+        "p": [
+          {
+            "en": "How big was the army? Al-Baghawi passes on a figure from Muhammad ibn Ka'b al-Qurazi: the camp stretched a hundred parasangs, a quarter for humans, a quarter for jinn, a quarter for wild beasts and a quarter for birds. Al-Qurtubi has much the same, introduced only as it is said, and a hundred by a hundred. Neither raises it to the Prophet ﷺ. The verse names three kinds and gives no measure at all; the beasts and the parasangs belong to the report.",
+            "bn": "বাহিনী কত বড় ছিল? বাগাভী একটি হিসাব আনেন মুহাম্মাদ ইবন কা'ব আল-কুরাযী থেকে: শিবির ছিল ১০০ ফারসাখ জুড়ে। চার ভাগের এক ভাগ মানুষের, এক ভাগ জিনের, এক ভাগ বন্য পশুর, এক ভাগ পাখির। কুরতুবীতেও প্রায় একই কথা, তবে শুধু 'বলা হয়' দিয়ে শুরু, আর মাপটা ১০০ বাই ১০০। দুজনের কেউই কথাটিকে নবী ﷺ পর্যন্ত পৌঁছাননি। আয়াত তিনটি জাতের নাম নেয়, কোনো মাপ দেয় না। পশু আর ফারসাখ এসেছে বর্ণনা থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi himself then quotes Ibn 'Atiyya, who says that people have differed very sharply over the camp and the size of the army. What is sound, in his view, is that Sulayman's kingdom was vast, that it filled the earth and that the inhabited world submitted to him. That breadth is Ibn 'Atiyya's own summary. A few verses on, 27:23 finds a queen still ruling her people in Sheba. The Muyassar is content with one phrase, for all their great number, and moves straight to how they were kept.",
+            "bn": "এরপর কুরতুবী নিজেই ইবন আতিয়্যার কথা আনেন। তিনি বলেন, শিবির আর সৈন্যসংখ্যা নিয়ে মানুষের মতভেদ অত্যন্ত তীব্র। তাঁর মতে সঠিক কথা এটুকু: সুলাইমান (আঃ)-এর রাজ্য ছিল বিশাল, তা পৃথিবী ভরে ফেলেছিল, আর জনবসতির সবটাই তাঁর অনুগত হয়েছিল। এই বিস্তার ইবন আতিয়্যার নিজের সারকথা। কয়েক আয়াত পরেই ২৭:২৩ জানায়, সাবায় তখনো এক রানি তাঁর জাতির উপর রাজত্ব করছেন। মুয়াসসার একটি কথাতেই থামে, তারা সংখ্যায় অনেক ছিল, তারপর সোজা চলে যায় তাদের কীভাবে রাখা হতো সে প্রসঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Those in Charge Restrain",
+          "bn": "দায়িত্ব যাদের, লাগামও তাদের"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws a lesson in public life from the verse. It is evidence, he says, for a leader and judges appointing people who hold others back from encroaching on one another, since they cannot do it all in person. Al-Hasan, sitting in his court and seeing how people behaved, swore that nothing would set them right but waza'a. A general narration, not tied to this verse, shows such a helper near the Prophet ﷺ. In Sahih al-Bukhari (7155), Anas (RA) says: \"Qais bin Sa`d was to the Prophet (ﷺ) like a chief police officer to an Amir (chief).\"",
+            "bn": "আয়াত থেকে কুরতুবী সমাজ চালানোর একটি শিক্ষা নেন। তাঁর মতে এতে দলিল আছে যে শাসক ও বিচারকেরা এমন লোক নিয়োগ করবেন, যারা মানুষকে একে অন্যের উপর বাড়াবাড়ি থেকে ফেরাবে, কারণ সব কাজ নিজেরা করা তাঁদের পক্ষে সম্ভব নয়। আল-হাসান একদিন বিচারের আসনে বসে মানুষের কাণ্ড দেখে কসম করে বলেছিলেন, ওয়াযা‘আ ছাড়া এদের ঠিক করা যাবে না। নবী ﷺ-এর কাছেও এমন একজন সহায়ক ছিলেন, জানায় একটি সাধারণ বর্ণনা, যা এ আয়াতের সঙ্গে যুক্ত নয়। সহীহ বুখারীতে (৭১৫৫) আনাস (রাঃ) বলেন: \"নবী ﷺ-এর কাছে কায়স ইবন সা'দের অবস্থান ছিল আমীরের কাছে পুলিশপ্রধানের মতো।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "He also relays, through Malik, that 'Uthman (RA) used to say a leader restrains more people than the Qur'an restrains. Ibn al-'Arabi objects to how some understood this, as though a ruler's power deterred better than the limits Allah set. That, he says, is ignorance of Allah and His wisdom. Those limits are exactly what people need. What failed was the unjust, who applied them without sincerity; had they judged with justice and a pure intention, affairs would have come right. So the restraint must reach the one who restrains.",
+            "bn": "মালিকের সূত্রে তিনি উসমান (রাঃ)-এর একটি কথাও আনেন: কুরআন যত মানুষকে ফেরায়, শাসক ফেরান তার চেয়ে বেশি। কেউ কেউ এর মানে করেছিলেন, আল্লাহর দেওয়া সীমার চেয়ে শাসকের ক্ষমতাই মানুষকে বেশি থামায়। ইবনুল আরাবী এতে আপত্তি করেন। তাঁর ভাষায় এ হলো আল্লাহ ও তাঁর হিকমত সম্পর্কে অজ্ঞতা। মানুষের যতটুকু দরকার, সেই সীমা ঠিক ততটুকুই। গলদ ছিল জালিমদের, যারা আন্তরিকতা ছাড়া তা প্রয়োগ করেছে। ইনসাফ আর খাঁটি নিয়তে বিচার করলে সব ঠিক হয়ে যেত। তাই লাগাম আগে তার নিজের দরকার, যে অন্যকে থামায়।"
+          },
+          {
+            "en": "None of this hands a private reader authority over anyone. The verse describes how a prophet's army was kept on a march. It gives no licence to take up force, to police neighbours or relatives, or to silence people in the name of order. Al-Qurtubi's own wording sets the purpose: the waza'a exist to stop people from wronging each other. Order used to wrong them has lost that purpose.",
+            "bn": "এর কোনো কথাই সাধারণ পাঠকের হাতে কারও উপর কর্তৃত্ব তুলে দেয় না। আয়াতটি বলছে, একজন নবীর বাহিনীকে চলার পথে কীভাবে রাখা হয়েছিল। জোর খাটানো, পাড়া-পড়শি বা আত্মীয়ের উপর পাহারাদারি করা, কিংবা শৃঙ্খলার নামে মানুষের মুখ বন্ধ করা, কোনোটারই অনুমতি এতে নেই। উদ্দেশ্য কী, কুরতুবীর নিজের কথাতেই তা আছে: মানুষ যাতে একে অন্যের উপর জুলুম না করে, সে জন্যই ওয়াযা‘আ। শৃঙ্খলা নিজেই যখন জুলুমের হাতিয়ার হয়, তখন সেই উদ্দেশ্য আর থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Gatherings, One Clause",
+          "bn": "তিন সমাবেশ, একই বাক্য"
+        },
+        "p": [
+          {
+            "en": "The closing clause, fa-hum yuza'un, comes three times in the Qur'an, and each time a gathering stands before it. Later in this surah, 27:83 speaks of the Day when a company is gathered from every nation, of those who denied Allah's signs. In 41:19 the enemies of Allah are gathered to the Fire; the reflection on 41:20 takes up that scene. Those verses describe people as Allah will judge them, and they license nothing against any living person or community.",
+            "bn": "শেষ বাক্যাংশ ফাহুম ইউযা‘ঊন কুরআনে এসেছে তিনবার, আর প্রতিবারই তার আগে আছে এক সমাবেশ। এই সূরাতেই সামনে ২৭:৮৩ সেই দিনের কথা বলে, যেদিন প্রত্যেক উম্মত থেকে একটি দলকে জড়ো করা হবে, যারা আল্লাহর নিদর্শন অস্বীকার করত। ৪১:১৯ আয়াতে আল্লাহর দুশমনদের আগুনের দিকে জড়ো করা হয়। সেই দৃশ্যের কথা আছে ৪১:২০ আয়াতের আলোচনায়। ওই আয়াতগুলো মানুষের কথা বলে আল্লাহর বিচারে তারা যেমন হবে সেভাবে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি তাতে নেই।"
+          },
+          {
+            "en": "Here the same words describe an honour. These ranks are gathered for a prophet, in this world, as part of a favour. Two verses later Sulayman (AS) uses the root himself, in rabbi awzi'ni (27:19), and Ma'arif al-Qur'an joins the two: the armies were restrained to save them from confusion because of their number, and he asks to be held to gratitude and never part from it. The reflection on 27:19 stays with that prayer. The king whose soldiers are kept in line asks his Lord to keep him.",
+            "bn": "এখানে সেই একই শব্দে আছে সম্মান। এ সারিগুলো জড়ো হয়েছে এক নবীর জন্য, এই দুনিয়াতেই, এক অনুগ্রহের অংশ হিসেবে। দুই আয়াত পরে সুলাইমান (আঃ) নিজেই এ ধাতু মুখে আনেন: রাব্বি আওযি‘নী (২৭:১৯)। মাআরিফুল কুরআন দুটিকে মেলায়। সংখ্যায় বেশি বলে বাহিনীতে যেন বিশৃঙ্খলা না হয়, তাই তাদের আটকে রাখা হতো। আর তিনি চাইছেন, তাঁকে যেন কৃতজ্ঞতায় ধরে রাখা হয়, তা থেকে তিনি যেন কখনো সরে না যান। ২৭:১৯ আয়াতের আলোচনা সেই দোয়া নিয়ে। যে বাদশাহর সৈন্যরা সারিতে বাঁধা, তিনি নিজেকে ধরে রাখতে বলছেন তাঁর রবকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Many, Yet Not Neglected",
+          "bn": "অনেক, তবু কেউ অবহেলায় নয়"
+        },
+        "p": [
+          {
+            "en": "The Muyassar puts the clause in a sentence worth keeping: for all their number they were not left neglected; over each kind was someone who turned the first back to the last, so that all would stand in order. Heard that way, the restraint is also a form of care. Turning the front back means the rear is not abandoned. The reflection on 15:65 tells how the Prophet ﷺ himself would stay at the back on journeys, helping the weak along and praying for the travellers.",
+            "bn": "মুয়াসসার বাক্যাংশটি যেভাবে বলে, তা মনে রাখার মতো: সংখ্যায় অনেক হলেও তাদের অবহেলায় ফেলে রাখা হয়নি। প্রতিটি জাতের উপর একজন থাকত, যে সামনের দলকে পেছনের দিকে ফেরাত, যাতে সবাই গুছিয়ে দাঁড়ায়। এভাবে শুনলে আটকে রাখাটাও এক ধরনের যত্ন। সামনের দলকে ফেরানো মানে পেছনের দলকে একা ফেলে না যাওয়া। ১৫:৬৫ আয়াতের আলোচনায় আছে, নবী ﷺ নিজে সফরে পেছনে থাকতেন, দুর্বলদের এগিয়ে দিতেন, আর সঙ্গীদের জন্য দোয়া করতেন।"
+          },
+          {
+            "en": "Order is not only for armies. In Sunan Abu Dawud (2608), Abu Sa'id al-Khudri (RA) reports that the Prophet ﷺ said: \"When three are on a journey, they should appoint one of them as their commander.\" Abu Dawud gives no grading, and the narration is general. Between that small party and Sulayman's ranks lies most of ordinary life: a household, a class, a group of friends on the road. The verse leaves each of us two questions. Who is behind me that I should wait for? And what in me needs a wazi'?",
+            "bn": "শৃঙ্খলা শুধু সেনাবাহিনীর জন্য নয়। সুনানে আবু দাউদে (২৬০৮) আবু সাঈদ খুদরী (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"তিনজন যখন সফরে বের হয়, তারা যেন নিজেদের একজনকে আমীর বানিয়ে নেয়।\" (আমাদের অনুবাদ) আবু দাউদ এর কোনো মান জানাননি, আর বর্ণনাটি সাধারণ। সেই ছোট দল আর সুলাইমান (আঃ)-এর সারির মাঝখানে পড়ে আমাদের জীবনের প্রায় সবটাই: একটা সংসার, একটা ক্লাস, পথে বেরোনো কয়েকজন বন্ধু। আয়াত আমাদের প্রত্যেকের কাছে দুটি প্রশ্ন রেখে যায়। আমার পেছনে কে আছে, যার জন্য আমার থামা উচিত? আর আমার ভেতরে কোন জিনিসটার একজন ওয়াযি‘ দরকার?"
+          }
+        ]
+      }
+    ]
+  },
   "27:18": {
     "sections": [
       {
