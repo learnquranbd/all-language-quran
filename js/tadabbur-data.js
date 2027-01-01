@@ -73043,6 +73043,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Trust the revelation that came through a heart which never misreported what it was shown, and teach your own heart to tell you the truth about what you have plainly seen.",
     "lessonBn": "যে অন্তর দেখা জিনিস নিয়ে কখনো ভুল খবর দেয়নি, তার মাধ্যমে আসা ওয়াহীর উপর ভরসা রাখুন। আর নিজের অন্তরকে শেখান, পরিষ্কার দেখা সত্যটা যেন আপনাকে সত্য করেই বলে।"
+  },
+  "83:6": {
+    "reflectionEn": "The passage began at a shop scale, with a little kept back from someone else's share. It ends here, with all of mankind on its feet before the Lord of the worlds. Nobody in the verse is sitting, and nobody is watching from the side. I will be there, and so will whoever I have dealt with today. Most of my days I stand for smaller things: in a queue, in an office, in front of people whose opinion I fear. This verse puts one standing above all of those. It does not tell me how long it will last. It asks whether I live like someone who expects it, and whether my prayer, where I already stand before Him, has begun to prepare me.",
+    "reflectionBn": "কথা শুরু হয়েছিল দোকানের দাঁড়িপাল্লা থেকে, অন্যের ভাগ থেকে সরিয়ে রাখা সামান্য একটু দিয়ে। শেষ হলো এখানে এসে: গোটা মানবজাতি বিশ্বজগতের রবের সামনে দাঁড়িয়ে আছে। এ আয়াতে কেউ বসে নেই, পাশ থেকে কেউ তাকিয়েও দেখছে না। সেখানে আমি থাকব, আজ যার যার সঙ্গে লেনদেন করেছি তারাও থাকবে। জীবনের বেশির ভাগ দিন আমি ছোট ছোট জিনিসের জন্য দাঁড়াই: লাইনে, অফিসে, এমন মানুষের সামনে যাদের মতামতকে ভয় পাই। এ আয়াত সেসবের উপরে একটা দাঁড়ানোকে রাখে। কতক্ষণের, তা বলে না। শুধু জানতে চায়, আমি কি সেই দাঁড়ানোর অপেক্ষায় থাকা মানুষের মতো বাঁচি? আর যে নামাজে এখনই তাঁর সামনে দাঁড়াই, তা কি আমাকে তৈরি করতে শুরু করেছে?",
+    "pointsEn": [
+      "Whom did I deal with today that I would not want to meet on the Day when everyone stands?",
+      "Whose opinion makes me straighten up faster than the thought of standing before Allah does?",
+      "In my last prayer, was I aware of standing before the Lord of the worlds, or only of finishing?",
+      "What do I owe someone, in money, time or an apology, that I could settle before this week ends?",
+      "When I hear this verse, do I think first of other people's wrongs or of my own?"
+    ],
+    "pointsBn": [
+      "যেদিন সবাই দাঁড়াবে, আজকের লেনদেনের কোন মানুষটির মুখোমুখি সেদিন হতে চাইব না?",
+      "কার মতামতের কথা ভেবে আমি যত তাড়াতাড়ি সোজা হয়ে যাই, আল্লাহর সামনে দাঁড়ানোর কথা ভেবে তত তাড়াতাড়ি হই না?",
+      "শেষ নামাজটায় কি টের পেয়েছিলাম যে বিশ্বজগতের রবের সামনে দাঁড়িয়ে আছি, নাকি মাথায় ছিল শুধু শেষ করার তাড়া?",
+      "টাকা, সময় কিংবা ক্ষমা চাওয়া, কার কোন পাওনা এ সপ্তাহ ফুরানোর আগেই মিটিয়ে ফেলতে পারি?",
+      "এ আয়াত শুনলে আগে কার দোষ মনে পড়ে, অন্যের নাকি নিজের?"
+    ],
+    "lessonEn": "All of mankind will stand before the Lord of the worlds. Let each prayer rehearse that standing, and settle what you owe people before it comes.",
+    "lessonBn": "সব মানুষ একদিন বিশ্বজগতের রবের সামনে দাঁড়াবে। প্রতিটি নামাজ হোক সেই দাঁড়ানোর মহড়া, আর সেদিন আসার আগেই মিটিয়ে দিন মানুষের পাওনা।"
   }
 };
 

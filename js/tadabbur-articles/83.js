@@ -455,6 +455,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "83:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Day Told by Its Verb",
+          "bn": "ক্রিয়াপদ দিয়ে চেনানো দিন"
+        },
+        "p": [
+          {
+            "en": "Yawma yaqumu an-nasu li-rabbi al-'alamin: the Day when mankind will stand before the Lord of the worlds. In Arabic the verse is five words. 83:4 asked whether those who give short measure do not think they will be raised, and 83:5 said what for: a tremendous Day, left without a name. This verse tells the Day by what people do in it. There is one verb, yaqumu, stand, and the rest of the sentence hangs on it: who stands, and for whom.",
+            "bn": "ইয়াওমা ইয়াকূমুন নাসু লি রাব্বিল আলামীন: যেদিন মানুষ দাঁড়াবে বিশ্বজগতের রবের সামনে। আরবিতে আয়াতটি পাঁচ শব্দের। ৮৩:৪ আয়াতের প্রশ্ন ছিল, যারা মাপে কম দেয় তারা কি ভাবে না যে তাদের ওঠানো হবে? কীসের জন্য, তা বলেছে ৮৩:৫: এক মহা দিবসের জন্য। তবে দিনটির নাম সেখানে নেই। এ আয়াত দিনটিকে চেনায় সেদিন মানুষ কী করবে তা দিয়ে। ক্রিয়াপদ একটাই, ইয়াকূমু, দাঁড়াবে। বাকি কথাটুকু ঝুলে আছে তারই গায়ে: কে দাঁড়াবে, আর কার জন্য।"
+          },
+          {
+            "en": "The commentators ask how this day is tied to the one just mentioned. At-Tabari says it explains the day of 83:5. Since the small li-, for, is not repeated in front of it, it goes back to the word raised, as if to say: do they not think they will be raised on the day mankind stands? He also allows that it simply restates the first day. Al-Qurtubi supplies an unspoken verb, they are raised, and allows the restatement too. Either way the raising and the standing belong to one scene.",
+            "bn": "একটু আগে বলা দিনটির সঙ্গে এ দিনের যোগ কোথায়, তাফসীরকারেরা সে প্রশ্ন তোলেন। তাবারী বলেন, এটি ৮৩:৫ আয়াতের দিনেরই ব্যাখ্যা। ছোট্ট লি, অর্থাৎ জন্য, এখানে আর ফিরে আসেনি। তাই কথাটা গিয়ে জোড়া লাগে ওঠানো শব্দের সঙ্গে: তারা কি ভাবে না যে মানুষ যেদিন দাঁড়াবে সেদিন তাদের ওঠানো হবে? তিনি এটাও মানেন যে এখানে হয়তো আগের দিনটিই আরেকবার বলা হলো। কুরতুবী একটা উহ্য ক্রিয়া ধরে নেন, তাদের ওঠানো হবে। আগের দিনটিই আবার বলা হয়েছে, এ সম্ভাবনাও তিনি রাখেন। যেভাবেই পড়া হোক, ওঠা আর দাঁড়ানো একই দৃশ্যের অংশ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Are Standing For",
+          "bn": "এই দাঁড়ানো কীসের জন্য"
+        },
+        "p": [
+          {
+            "en": "The little li- appears once more, now on the front of rabb: they stand for the Lord of the worlds. Al-Baghawi opens it into three: for His command, for His recompense and for His reckoning. Al-Muyassar pictures the place. Mankind stands before Allah, He reckons with them over the little and the much, and they are humbled before Him. So the standing is not an end in itself. In al-Baghawi's three words something is commanded, something is counted and something is repaid.",
+            "bn": "ছোট্ট লি আবার এসেছে, এবার রব শব্দের গোড়ায়: তারা দাঁড়াবে বিশ্বজগতের রবের জন্য। বাগাভী একে তিনটি কথায় খুলে দেন: তাঁর আদেশের জন্য, তাঁর প্রতিদানের জন্য আর তাঁর হিসাবের জন্য। মুয়াসসার জায়গাটার ছবি আঁকে। মানুষ দাঁড়িয়ে আছে আল্লাহর সামনে, তিনি তাদের অল্প-বেশি সবকিছুর হিসাব নিচ্ছেন, আর তারা তাঁর কাছে বিনয়ে নত। কাজেই দাঁড়ানোতেই ব্যাপারটা শেষ নয়। বাগাভীর তিন কথায় আছে একটা আদেশ, একটা হিসাব আর একটা প্রতিদান।"
+          },
+          {
+            "en": "Al-Qurtubi passes on three answers and chooses none. In the first, the verse means the day people stand up out of their graves. In the second, they stand in the Hereafter over the rights of His servants in this world. The third he names: Yazid ar-Rishk said that they stand before Him for judgement. The second answer sits close to the surah's opening, where other people's rights were shaved off at the scale. That link is this article's remark and not al-Qurtubi's.",
+            "bn": "কুরতুবী তিনটি উত্তর জানান, কোনোটিকে বেছে নেন না। প্রথম উত্তরে আয়াতের অর্থ সেই দিন, যেদিন মানুষ কবর থেকে উঠে দাঁড়াবে। দ্বিতীয় উত্তরে তারা আখিরাতে দাঁড়াবে দুনিয়ায় আল্লাহর বান্দাদের যে হক ছিল, তা নিয়ে। তৃতীয়টির মালিকের নাম তিনি বলেন: ইয়াযীদ আর-রিশক বলেছেন, তারা তাঁর সামনে দাঁড়াবে বিচারের জন্য। দ্বিতীয় উত্তরটি সূরার শুরুর খুব কাছাকাছি, যেখানে দাঁড়িপাল্লায় মানুষের হক থেকে একটু একটু করে কেটে রাখা হচ্ছিল। এই যোগটা অবশ্য এ লেখার নিজের কথা, কুরতুবীর নয়।"
+          },
+          {
+            "en": "Readers of other verses come back to it. Where 55:46 promises two gardens to whoever feared the standing of his Lord, at-Tabari reports Ibn Zayd reciting 83:6 to explain which standing is meant; the reflection on that verse gives the report. The reflection on 4:87 shows al-Qurtubi and al-Baghawi tracing the very name Yawm al-Qiyamah to the verb yaqumu, to stand, and citing this verse for it. The Day that 83:5 left unnamed is described here with the verb its best-known name comes from.",
+            "bn": "অন্য আয়াত পড়তে গিয়েও পাঠকেরা এ আয়াতে ফিরে আসেন। ৫৫:৪৬ আয়াতে দুটি বাগানের ওয়াদা আছে তার জন্য, যে তার রবের সামনে দাঁড়ানোকে ভয় করেছে। কোন দাঁড়ানো, তা বোঝাতে ইবন যায়দ ৮৩:৬ তিলাওয়াত করেছিলেন, তাবারী সে কথা জানান। বর্ণনাটি আছে সেই আয়াতের আলোচনায়। আর ৪:৮৭ আয়াতের আলোচনায় দেখা যায়, কুরতুবী ও বাগাভী ইয়াওমুল কিয়ামাহ নামটিকেই এনেছেন ইয়াকূমু, অর্থাৎ দাঁড়ানো, ক্রিয়া থেকে, আর প্রমাণ হিসেবে এনেছেন এ আয়াত। ৮৩:৫ যে দিনের নাম বলেনি, এখানে তার পরিচয় এলো সেই ক্রিয়া দিয়ে, যা থেকে তার সবচেয়ে চেনা নামটি এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Wide Is Mankind Here",
+          "bn": "মানুষ বলতে এখানে কতজন"
+        },
+        "p": [
+          {
+            "en": "An-nas, mankind, looks like the plainest word in the verse, yet al-Qurtubi records an unusual reading of it. Under the words it is said, he reports from Ibn Jubayr that it means Jibril (AS), who stands for the Lord of the worlds. Al-Qurtubi then answers it himself: this is far-fetched, because of the narrations he has just cited, in which it is people who stand, deep in their own sweat. None of the other commentaries read here mentions the reading.",
+            "bn": "নাস, অর্থাৎ মানুষ, আয়াতের সবচেয়ে সহজ শব্দ বলেই মনে হয়। অথচ কুরতুবী এর এক বিরল ব্যাখ্যা তুলে ধরেন। 'বলা হয়' কথাটি দিয়ে তিনি ইবন জুবায়র থেকে জানান, এখানে উদ্দেশ্য জিবরীল (আঃ), তিনিই বিশ্বজগতের রবের জন্য দাঁড়াবেন। এরপর কুরতুবী নিজেই জবাব দেন: ব্যাখ্যাটি দূরবর্তী। কারণ একটু আগেই তিনি যেসব বর্ণনা এনেছেন, সেখানে দাঁড়িয়ে আছে মানুষই, নিজেদের ঘামে ডুবে। এখানে পড়া অন্য কোনো তাফসীরে এ ব্যাখ্যার উল্লেখ নেই।"
+          },
+          {
+            "en": "Read as mankind, the word leaves nobody out. The question was asked about one group, those who give short measure, and its last words bring everyone to their feet. In at-Tabari, Ibn Mas'ud (RA) says that the sweat will bridle every person there, righteous and wicked alike. Ibn Kathir adds that the station is hard, tight and narrow for the wrongdoer. The ground is shared, then, and the ease is not. How people will look as they stand, barefoot and unclothed, is told in the reflection on 83:5.",
+            "bn": "মানুষ অর্থেই পড়লে শব্দটি কাউকে বাদ দেয় না। প্রশ্ন উঠেছিল একটি দলকে নিয়ে, যারা মাপে কম দেয়। অথচ তার শেষ কথাগুলো দাঁড় করিয়ে দিল সবাইকে। তাবারীর বর্ণনায় ইবন মাসউদ (রাঃ) বলেন, সেদিন ঘাম লাগামের মতো প্রত্যেকের মুখ পর্যন্ত পৌঁছাবে, সে নেককার হোক বা গুনাহগার। ইবন কাসীর যোগ করেন, অপরাধীর জন্য সেই দাঁড়ানোর জায়গা হবে কঠিন, আঁটসাঁট আর সংকীর্ণ। মাটি তাহলে সবার এক, স্বস্তিটা এক নয়। খালি পায়ে, বস্ত্রহীন অবস্থায় মানুষ কীভাবে দাঁড়াবে, সে কথা আছে ৮৩:৫ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Yes, If Allah Wills",
+          "bn": "হ্যাঁ, ইনশাআল্লাহ"
+        },
+        "p": [
+          {
+            "en": "One hadith belongs to the words of this verse. Ibn 'Umar (RA) reports that the Prophet ﷺ recited them and spoke of a person standing in sweat that reaches the middle of the ears. Al-Bukhari records it twice, at 4938 and 6531, and Muslim at 2862; Ibn Kathir, al-Baghawi and al-Qurtubi all bring it here. Its wording is quoted in the reflection on 83:5, along with the gist of al-Miqdad's (RA) report that the sweat will follow each person's deeds, so neither is repeated.",
+            "bn": "একটি হাদীস এ আয়াতের কথাগুলোর সঙ্গেই বাঁধা। ইবন উমার (রাঃ) জানান, নবী ﷺ আয়াতটি তিলাওয়াত করে এমন মানুষের কথা বলেছেন, যে নিজের ঘামে দাঁড়িয়ে থাকবে কানের মাঝ বরাবর। বুখারী এটি দুবার এনেছেন, ৪৯৩৮ ও ৬৫৩১ নম্বরে, আর মুসলিম এনেছেন ২৮৬২ নম্বরে। ইবন কাসীর, বাগাভী ও কুরতুবী তিনজনই এখানে হাদীসটি আনেন। এর পুরো ভাষ্য আছে ৮৩:৫ আয়াতের আলোচনায়। যার যেমন আমল তার তেমন ঘাম, মিকদাদ (রাঃ)-এর সেই বর্ণনার সারকথাও সেখানে আছে। তাই এখানে আর বলা হলো না।"
+          },
+          {
+            "en": "At-Tabari gives most of his page to this one narration, chain after chain, nearly all through Nafi'. In most of them the words are raised to the Prophet ﷺ; in a few they stop at Ibn 'Umar. One chain keeps a small exchange. Isma'il asked Ibn 'Awn whether the Prophet ﷺ was mentioned in this hadith, and he answered: yes, if Allah wills. In al-Baghawi, a narrator of al-Miqdad's report admits he does not know which sense of the word mile was meant. They measured out even their certainty honestly.",
+            "bn": "তাবারী তাঁর আলোচনার বেশির ভাগ জায়গা দেন এই একটি বর্ণনাকে। একের পর এক সনদ, প্রায় সবই নাফি হয়ে। বেশির ভাগ সনদে কথাটি পৌঁছেছে নবী ﷺ পর্যন্ত, কয়েকটিতে থেমেছে ইবন উমারে এসে। একটি সনদে ছোট্ট এক আলাপ টিকে আছে। ইসমাঈল ইবন আওনকে জিজ্ঞেস করলেন, এ হাদীসে কি নবী ﷺ-এর উল্লেখ আছে? তিনি বললেন: হ্যাঁ, ইনশাআল্লাহ। বাগাভীর তাফসীরে মিকদাদের বর্ণনার এক রাবী স্বীকার করেন, মাইল শব্দটি কোন অর্থে বলা হয়েছে তা তিনি জানেন না। নিজেদের নিশ্চয়তাটুকুও তাঁরা মেপেছেন সততার সঙ্গে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forty, a Hundred, Three Hundred",
+          "bn": "চল্লিশ, একশ, নাকি তিনশ"
+        },
+        "p": [
+          {
+            "en": "How long will they stand? At-Tabari opens with the disagreement: some say 300 years, and some say 40. He then gives the names. From Ibn Mas'ud (RA) comes 40 years, with eyes raised to the sky and no one speaking to them. From Ibn 'Umar (RA) comes 100 years. From Ka'b, through Qatada, comes 300. All of these stand in his pages as the speakers' own words, not as sayings of the Prophet ﷺ, and at-Tabari does not choose between them.",
+            "bn": "কতক্ষণ দাঁড়িয়ে থাকবে মানুষ? তাবারী মতভেদ দিয়েই শুরু করেন: কেউ বলেন ৩০০ বছর, কেউ বলেন ৪০। এরপর নাম ধরে ধরে বলেন। ইবন মাসউদ (রাঃ) থেকে এসেছে ৪০ বছর, চোখ থাকবে আকাশের দিকে, কেউ তাদের সঙ্গে কথা বলবে না। ইবন উমার (রাঃ) থেকে এসেছে ১০০ বছর। কাতাদার সূত্রে কা'ব থেকে এসেছে ৩০০। তাবারীর পাতায় এগুলো সবই বক্তাদের নিজেদের কথা, নবী ﷺ-এর বাণী হিসেবে নয়। তাবারী কোনোটিকে বেছেও নেন না।"
+          },
+          {
+            "en": "The list is longer in the other commentaries. Al-Qurtubi relays 300 years from Ibn 'Abbas (RA) as well. Ibn Kathir passes on two figures under the words it is said, 300 years and 40,000. Some reports here do raise a length of time to the Prophet ﷺ, among them one addressed to a man called Bashir al-Ghifari, which at-Tabari narrates and Ibn Kathir also gives from Ibn Abi Hatim. No grading comes with them in these pages, so they are only mentioned and nothing is built on them.",
+            "bn": "অন্য তাফসীরগুলোতে তালিকা আরও লম্বা। কুরতুবী ইবন আব্বাস (রাঃ) থেকেও ৩০০ বছরের কথা জানান। ইবন কাসীর 'বলা হয়' বলে দুটি সংখ্যা আনেন, ৩০০ বছর আর ৪০,০০০ বছর। কিছু বর্ণনা অবশ্য সময়ের হিসাবকে নবী ﷺ পর্যন্ত পৌঁছায়। তার একটি বাশীর আল-গিফারী নামের একজনকে বলা কথা। সেটি তাবারী বর্ণনা করেন, ইবন কাসীরও আনেন ইবন আবী হাতিম থেকে। এসব পাতায় বর্ণনাগুলোর মান সম্পর্কে কিছু বলা নেই। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "One number has firmer ground under it. Ibn Kathir ends his list by citing Sahih Muslim, from Abu Hurayra (RA): a day whose measure is fifty thousand years. In Muslim (987) the phrase belongs to a warning about wealth whose due was never paid, and the reflection on 9:35 gives the gist of it. The Qur'an has the same number in 70:4, and the reflection there sets out how the commentators read it. The verse in front of us gives no length at all. It says that they will stand, and for whom.",
+            "bn": "একটি সংখ্যার ভিত অবশ্য বেশি মজবুত। ইবন কাসীর তালিকার শেষে আবূ হুরায়রা (রাঃ)-এর সূত্রে সহীহ মুসলিমের কথা আনেন: এমন এক দিন, যার পরিমাণ পঞ্চাশ হাজার বছর। মুসলিমে (৯৮৭) কথাটি এসেছে সেই সম্পদ নিয়ে এক সতর্কবাণীর ভেতরে, যার হক আদায় করা হয়নি। তার সারকথা আছে ৯:৩৫ আয়াতের আলোচনায়। একই সংখ্যা কুরআনে আছে ৭০:৪ আয়াতে, তাফসীরকারেরা তা কীভাবে পড়েছেন সেখানে তা বলা হয়েছে। আমাদের সামনের আয়াতটি কোনো সময়ের কথাই বলে না। বলে শুধু এটুকু যে তারা দাঁড়াবে, আর কার জন্য দাঁড়াবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Light as a Single Prayer",
+          "bn": "এক ওয়াক্ত নামাজের মতো হালকা"
+        },
+        "p": [
+          {
+            "en": "Several voices say that the length will not weigh the same on everyone. At-Tabari, through Qatada, gives the words of al-'Ala' ibn Ziyad al-'Adawi: it had reached him that the Day is shortened for the believer until it is like one of his obligatory prayers. Al-Qurtubi has much the same from Ibn 'Abbas (RA). He also repeats here a report on this theme from Abu Sa'id (RA), raised to the Prophet ﷺ; the reflection on 70:4 tells how Ibn Kathir weighed it, so nothing is rested on it here.",
+            "bn": "দীর্ঘ সময়টা সবার উপর সমান ভারী হবে না, এমন কথা একাধিক জন বলেছেন। কাতাদার সূত্রে তাবারী আলা ইবন যিয়াদ আল-আদাওয়ীর কথা আনেন: তাঁর কাছে এ খবর পৌঁছেছে যে মুমিনের জন্য দিনটি ছোট করে দেওয়া হবে, এমনকি তা হবে তার এক ওয়াক্ত ফরজ নামাজের মতো। কুরতুবী ইবন আব্বাস (রাঃ) থেকে প্রায় একই কথা আনেন। এ বিষয়ে আবূ সাঈদ (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো একটি বর্ণনাও তিনি এখানে আবার উল্লেখ করেন। ইবন কাসীর সেটিকে কীভাবে যাচাই করেছেন, তা আছে ৭০:৪ আয়াতের আলোচনায়। তাই এখানে তার উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "Al-Qurtubi then looks for support in the Qur'an itself, and finds it in 10:62: the allies of Allah will have no fear upon them, nor will they grieve. The next verse, 10:63, says who they are, those who believed and were mindful of Him. At that point he stops explaining and starts asking: may Allah make us among them, by His grace, His generosity and His bounty. Amin. He does not count himself in. The hope is real, and he holds it in the form of a prayer.",
+            "bn": "এরপর কুরতুবী সমর্থন খোঁজেন কুরআনের ভেতরেই, আর পান ১০:৬২ আয়াতে: আল্লাহর বন্ধুদের কোনো ভয় নেই, তারা দুঃখও পাবে না। তারা কারা, পরের আয়াত ১০:৬৩ তা বলে দেয়: যারা ঈমান এনেছে আর তাকওয়া অবলম্বন করেছে। এখানে এসে তিনি ব্যাখ্যা থামিয়ে চাইতে শুরু করেন: আল্লাহ তাঁর অনুগ্রহ, দয়া আর দানে আমাদের তাদের মধ্যে রাখুন। আমীন। নিজেকে তিনি সেই দলে ধরে নেন না। আশাটা সত্যিই আছে, তবে তিনি তা ধরে রাখেন দোয়ার আকারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Ibn 'Umar Stopped Reciting",
+          "bn": "ইবন উমার যেখানে থেমে গেলেন"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi tells, without giving a chain, how Ibn 'Umar (RA) once recited this surah from its opening words. When he reached this verse he wept until he fell, and he could not bring himself to recite what comes after it. Then he told what he had heard from the Prophet ﷺ about that Day. This is the same Companion through whom the hadith of the sweat has come down. He had passed the verse on to others, and it still stopped him when he met it in his own recitation.",
+            "bn": "কুরতুবী সনদ উল্লেখ না করে জানান, ইবন উমার (রাঃ) একবার সূরাটি শুরু থেকে তিলাওয়াত করছিলেন। এ আয়াতে পৌঁছে তিনি এত কাঁদলেন যে পড়ে গেলেন, এর পরের অংশ আর তিলাওয়াত করতে পারলেন না। তারপর সেই দিন সম্পর্কে নবী ﷺ-এর কাছে যা শুনেছিলেন তা বললেন। ঘামের হাদীসটি আমাদের কাছে এসেছে এই সাহাবীর হাত ধরেই। আয়াতটি তিনি অন্যদের কাছে পৌঁছে দিয়েছেন। তবু নিজের তিলাওয়াতে সামনে এলে সেটিই তাঁকে থামিয়ে দিয়েছে।"
+          },
+          {
+            "en": "A second report in al-Qurtubi, again with no chain, is about a ruler. A bedouin said to him: you have heard what Allah said about those who give short measure. Al-Qurtubi spells out the point. If so great a threat falls on them, what do you suppose about yourself, when you take the Muslims' wealth with no measure and no weight at all? The report settles nothing about the man addressed. It shows a listener who understood that the verse does not stay in the market.",
+            "bn": "কুরতুবীর আরেকটি বর্ণনা, এটিও সনদ ছাড়া, এক শাসককে নিয়ে। এক বেদুইন তাঁকে বলেছিল: মাপে যারা কম দেয় তাদের নিয়ে আল্লাহ কী বলেছেন, তা তো আপনি শুনেছেন। কথাটার মর্ম কুরতুবী খুলে বলেন। তাদের উপর যদি এত বড় হুঁশিয়ারি নেমে আসে, তবে নিজের ব্যাপারে আপনার কী ধারণা, আপনি যে মুসলমানদের সম্পদ নেন কোনো মাপ বা ওজন ছাড়াই? যাঁকে বলা হলো, তাঁর সম্পর্কে এ বর্ণনা কোনো রায় দেয় না। এটি দেখায় এমন এক শ্রোতাকে, যে বুঝেছিল আয়াতটি বাজারেই আটকে থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Refuge From a Narrow Standing",
+          "bn": "সংকীর্ণ সেই দাঁড়ানো থেকে আশ্রয়"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment with the Prophet's ﷺ night prayer. In Sunan an-Nasa'i (1617), 'Asim ibn Humayd asks 'A'ishah (RA) how he began it, and she says: \"The Messenger of Allah (ﷺ) used to say the takbir ten times, the tahmid ten times, the tasbih ten times, and the tahlil ten times, and pray for forgiveness ten times, and say: Allahummaghfirli, wahdini, warzuqni wa 'afini. A'udhu billahi min diqil-maqami yawmal-qiyamah (O Allah, forgive me, guide me, grant me provision and good health. I seek refuge with Allah from the difficulty of standing on the Day of Resurrection.)\"",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন নবী ﷺ-এর রাতের নামাজ দিয়ে। সুনান নাসাঈতে (১৬১৭) আসিম ইবন হুমায়দ আয়িশা (রাঃ)-কে জিজ্ঞেস করেন, তিনি কী দিয়ে তা শুরু করতেন। আয়িশা (রাঃ) বলেন: \"রাসূলুল্লাহ ﷺ ১০ বার তাকবীর, ১০ বার তাহমীদ, ১০ বার তাসবীহ ও ১০ বার তাহলীল বলতেন, ১০ বার ক্ষমা চাইতেন, আর বলতেন: হে আল্লাহ, আমাকে ক্ষমা করুন, আমাকে পথ দেখান, আমাকে রিযিক দিন, আমাকে সুস্থ ও নিরাপদ রাখুন। কিয়ামতের দিন দাঁড়ানোর সংকীর্ণতা থেকে আমি আল্লাহর কাছে আশ্রয় চাই।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "An-Nasa'i gives no grading with it; the reflection on 83:5 summarises Abu Dawud's version. It describes a regular practice and was not spoken as an explanation of this verse. Diq al-maqam is literally the narrowness of the standing, close to the words tight and narrow that Ibn Kathir used for the wrongdoer's place there. One thing in the scene is worth a pause, as this article's own thought: these words were said by someone already on his feet at night. Standing before Allah now, he asked to be spared the hardship of standing before Him then.",
+            "bn": "নাসাঈ এর সঙ্গে কোনো মান উল্লেখ করেননি। আবু দাউদের বর্ণনার সারকথা আছে ৮৩:৫ আয়াতের আলোচনায়। এটি তাঁর নিয়মিত আমলের বর্ণনা, এ আয়াতের ব্যাখ্যা হিসেবে বলা কথা নয়। দীকুল মাকাম মানে আক্ষরিকভাবে দাঁড়ানোর জায়গার সংকীর্ণতা। অপরাধীর দাঁড়ানোর জায়গা নিয়ে ইবন কাসীরের আঁটসাঁট আর সংকীর্ণ কথা দুটির সঙ্গে এর মিল আছে। দৃশ্যটির একটা দিক একটু থেমে ভাবার মতো, আর এ ভাবনা এ লেখার নিজের: কথাগুলো যিনি বলছেন, তিনি রাতের বেলা আগে থেকেই দাঁড়িয়ে আছেন। আজ আল্লাহর সামনে দাঁড়িয়েই তিনি সেদিনের দাঁড়ানোর কষ্ট থেকে রেহাই চাইছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Standing Up for Fairness Now",
+          "bn": "ইনসাফের জন্য আজই দাঁড়ানো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi counts what the passage has gathered: rebuke, wonder, the word suppose, a Day called tremendous, people standing in it humbled, and Allah naming Himself Lord of the worlds. All of it, he says, shows how grave short measure is, and with it every unfairness in taking and giving, indeed in every word and deed. His phrase for upholding fairness, al-qiyam bi-l-qist, has the verse's own verb inside it. He does not point that out. It is our observation: whoever will stand then is asked to stand up for fairness now.",
+            "bn": "এ অংশে কী কী জড়ো হয়েছে, কুরতুবী তা গুনে দেখান: ভর্ৎসনা, বিস্ময়, ধারণা শব্দটি, মহা বলে ডাকা এক দিন, সেদিন বিনয়ে নত হয়ে মানুষের দাঁড়িয়ে থাকা, আর আল্লাহর নিজেকে বিশ্বজগতের রব বলে পরিচয় দেওয়া। তাঁর মতে, এসবই বুঝিয়ে দেয় মাপে কম দেওয়া কত গুরুতর। সেই সঙ্গে গুরুতর নেওয়া-দেওয়ার যেকোনো বেইনসাফি, এমনকি প্রতিটি কথা ও কাজের বেইনসাফিও। ইনসাফ কায়েম করা বোঝাতে তিনি বলেন আল-কিয়াম বিল কিস্ত, যার ভেতরে আছে আয়াতের ক্রিয়াটিই। তিনি নিজে তা ধরিয়ে দেননি, এটি আমাদের লক্ষ করা কথা: সেদিন যে দাঁড়াবে, তাকে আজই ইনসাফের পক্ষে দাঁড়াতে বলা হচ্ছে।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes all of mankind standing, in a passage about people who cheated in measure, and it licenses nothing against any living person, trade or community. Nobody can read from it how hard another's standing will be. What it leaves is a question for the reader alone: what do I owe that I would rather hand over today than carry to that Day? Al-Qurtubi adds a line to keep us humble: even standing for the Lord of the worlds is slight beside His greatness and His right.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যারা মাপে ঠকাত তাদের প্রসঙ্গে আয়াতটি গোটা মানবজাতির দাঁড়ানোর বর্ণনা দেয়। জীবিত কোনো মানুষ, পেশা বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি দেয় না। কার দাঁড়ানো কত কঠিন হবে, এখান থেকে কেউ তা পড়ে নিতে পারে না। পাঠকের জন্য থাকে শুধু নিজেকে করার একটা প্রশ্ন: আমার কাছে কার কোন পাওনা আছে, যা সেদিন পর্যন্ত বয়ে নেওয়ার চেয়ে আজই দিয়ে দেওয়া ভালো? আমাদের বিনয়ী রাখতে কুরতুবী একটা কথা যোগ করেন: বিশ্বজগতের রবের জন্য দাঁড়ানোও তাঁর মহিমা আর তাঁর হকের তুলনায় সামান্য।"
+          }
+        ]
+      }
+    ]
+  },
   "83:7": {
     "sections": [
       {
