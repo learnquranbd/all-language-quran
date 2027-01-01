@@ -9035,6 +9035,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "10:94": {
+    "sections": [
+      {
+        "h": {
+          "en": "From Their Dispute to You",
+          "bn": "তাদের মতভেদ থেকে আপনার দিকে"
+        },
+        "p": [
+          {
+            "en": "The surah has been telling the story of Musa (AS), Pharaoh and the sea, and 10:93 closes it with a people who did not differ until knowledge came to them. Now the speech turns to a single listener. Fa-in kunta fi shakkin mimma anzalna ilayka: so if you are in doubt about what We sent down to you, ask those who read the Book before you. The truth has come to you from your Lord, so never be among the doubters.",
+            "bn": "সূরাটি এতক্ষণ মূসা (আঃ), ফিরআউন আর সাগরের কাহিনি বলছিল। ১০:৯৩ তা শেষ করেছে এমন এক জাতির কথায়, জ্ঞান আসার আগে যাদের মধ্যে মতভেদ ছিল না। এবার কথা ঘুরে যায় একজন শ্রোতার দিকে। ফাইন কুনতা ফী শাক্কিম মিম্মা আনযালনা ইলাইক: আমি তোমার কাছে যা নাযিল করেছি তা নিয়ে যদি তুমি সন্দেহে থাকো, তবে তোমার আগে থেকে যারা কিতাব পড়ে তাদের জিজ্ঞেস করো। তোমার রবের কাছ থেকে তোমার কাছে সত্য এসেছে, কাজেই কিছুতেই সন্দেহকারীদের দলে থেকো না।"
+          },
+          {
+            "en": "Twenty-two Arabic words make four moves: seven for the condition, six for the instruction to ask, five to announce that the truth has come, four for the prohibition. At-Tabari ties the first move to the verse before it. What was sent down, in his reading, is the report just given: that the Children of Israel did not differ over the Prophet ﷺ before he was sent, because they found him written of and described in the Torah and the Gospel.",
+            "bn": "বাইশটি আরবি শব্দে চারটি ধাপ। শর্তে সাতটি, জিজ্ঞেস করার নির্দেশে ছয়টি, সত্য এসে গেছে এই ঘোষণায় পাঁচটি, আর নিষেধে চারটি। প্রথম ধাপটিকে তাবারী আগের আয়াতের সঙ্গে জুড়ে দেন। তাঁর পাঠে, যা নাযিল হয়েছে বলতে সদ্য দেওয়া খবরটাই বোঝানো হচ্ছে। নবী ﷺ-কে পাঠানোর আগে তাঁর ব্যাপারে বনী ইসরাঈলের মধ্যে মতভেদ ছিল না, কারণ তাওরাত ও ইনজীলে তারা তাঁর কথা আর তাঁর বর্ণনা লেখা পেত।"
+          },
+          {
+            "en": "Others read the phrase more widely. Al-Baghawi says it means the Qur'an. As-Sa'di puts the supposed doubt into words: is it sound or is it not? The Muyassar speaks of the reality of what We have told you. The difference matters for the next clause. If the subject is one report about earlier scripture, the readers of that scripture are its natural witnesses; if it is the whole Qur'an, they are being asked whether it agrees with what they already hold.",
+            "bn": "অন্যরা কথাটিকে আরও বড় করে দেখেন। বাগাভী বলেন, এর মানে কুরআন। সম্ভাব্য সন্দেহটাকে সা'দী ভাষা দেন এভাবে: এটা কি ঠিক, নাকি ঠিক নয়? মুয়াসসার বলে, আমি তোমাকে যা জানিয়েছি তার সত্যতা। পরের অংশ বুঝতে এই তফাতটা কাজে লাগে। প্রসঙ্গ যদি আগের কিতাব সম্পর্কে একটি খবর হয়, তবে সেই কিতাবের পাঠকেরাই তার স্বাভাবিক সাক্ষী। আর প্রসঙ্গ যদি পুরো কুরআন হয়, তবে তাদের কাছে জানতে চাওয়া হচ্ছে, তাদের হাতে যা আছে তার সঙ্গে এটি মেলে কি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reply Is a Plain No",
+          "bn": "জবাব সোজাসুজি: না"
+        },
+        "p": [
+          {
+            "en": "Was the Messenger ﷺ, then, in doubt? At-Tabari asks it outright and answers no; he was not in doubt about the reality and soundness of Allah's report, and Allah knew that of him. Ma'arif al-Qur'an says there is no probability of his doubting the revelation. The sayings of Sa'id ibn Jubayr and al-Hasan that he neither doubted nor asked, and the Arab father who tells his son 'if you are my son', are set out in the reflection on 10:95.",
+            "bn": "তাহলে রাসূল ﷺ কি সন্দেহে ছিলেন? তাবারী প্রশ্নটা খোলাখুলি তোলেন, জবাব দেন: না। আল্লাহর দেওয়া খবরের সত্যতা নিয়ে তাঁর কোনো সন্দেহ ছিল না, আর আল্লাহ তা জানতেন। মাআরিফুল কুরআনও বলে, ওহী নিয়ে তাঁর সন্দেহ করার কোনো সম্ভাবনাই নেই। সাঈদ ইবন জুবাইর ও হাসান বলেছেন, তিনি সন্দেহও করেননি, জিজ্ঞেসও করেননি। আবার আরব বাবা ছেলেকে বলে 'তুমি যদি আমার ছেলে হও'। এসব কথা ১০:৯৫ আয়াতের আলোচনায় বিস্তারিত আছে।"
+          },
+          {
+            "en": "A saying on this point is also raised to the Prophet ﷺ himself. At-Tabari has it by two chains from Qatadah, who says only that it was mentioned to them or that it reached them. Ibn Kathir repeats it from Qatadah in the same form, and al-Qurtubi relays another wording without a chain. None of them grades it, so it is mentioned here and not quoted. The answer does not hang on it: the commentators reach the same no from the language of the verse.",
+            "bn": "এ বিষয়ে একটি কথা স্বয়ং নবী ﷺ-এর নামেও বর্ণিত হয়েছে। তাবারী তা আনেন কাতাদা থেকে দুটি সনদে। কাতাদা শুধু বলেন, কথাটা আমাদের কাছে উল্লেখ করা হয়েছে, বা আমাদের কাছে পৌঁছেছে। ইবন কাসীরও কাতাদা থেকে এভাবেই আনেন, আর কুরতুবী সনদ ছাড়া অন্য শব্দে আনেন। তাঁদের কেউই এর মান বলেননি, তাই এখানে শুধু উল্লেখ রইল, উদ্ধৃতি নয়। জবাবটা এর উপর ঝুলেও নেই। আয়াতের ভাষা থেকেই তাফসীরকারেরা একই 'না'-তে পৌঁছান।"
+          },
+          {
+            "en": "One reading removes the condition altogether. Explaining 14:46, at-Tabari carries a report from al-Hasan that lists places where the particle in means ma, not, and one version of it adds this verse: you were not in doubt about what We sent down to you. Al-Qurtubi, also on 14:46, counts 10:94 among five such places. Yet on 10:94 itself neither of them brings this reading up. There both treat the words as an 'if', and ask whom the 'if' is for.",
+            "bn": "একটি পাঠে শর্তটাই আর থাকে না। ১৪:৪৬ আয়াতের ব্যাখ্যায় তাবারী হাসান থেকে একটি বর্ণনা আনেন, যাতে এমন কিছু জায়গার তালিকা আছে যেখানে 'ইন' শব্দের অর্থ 'মা', মানে 'না'। তার একটি রূপে এই আয়াতও যোগ হয়েছে: আমি তোমার কাছে যা নাযিল করেছি তা নিয়ে তুমি সন্দেহে ছিলে না। কুরতুবীও ১৪:৪৬ আয়াতে এমন পাঁচটি জায়গার মধ্যে ১০:৯৪ গোনেন। তবে ১০:৯৪ আয়াতের নিজের আলোচনায় দুজনের কেউই এ পাঠ তোলেন না। সেখানে দুজনেই একে 'যদি' ধরেন, আর খোঁজেন এই 'যদি' কার জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Doubt Is Being Answered",
+          "bn": "জবাবটা কার সন্দেহের"
+        },
+        "p": [
+          {
+            "en": "Here the commentators part. Al-Qurtubi opens with the view that the Prophet ﷺ is addressed and someone else is meant. He then relays from Tha'lab and al-Mubarrad, through Abu 'Umar az-Zahid, that an unspoken 'say' stands before the words: say, O Muhammad, to the disbeliever, if you are in doubt. Al-Qutabi narrows the hearer further. In his view the speech is for a person who would not commit himself either to calling Muhammad ﷺ a liar or to believing him, but stood in doubt.",
+            "bn": "এখানে তাফসীরকারদের পথ আলাদা হয়ে যায়। কুরতুবী শুরু করেন এই মত দিয়ে যে সম্বোধন নবী ﷺ-কে, উদ্দেশ্য অন্য কেউ। তারপর আবু উমর আয-যাহিদের সূত্রে সা'লাব ও মুবাররাদ থেকে জানান, কথাটার আগে একটি 'বলুন' উহ্য আছে: হে মুহাম্মাদ, অবিশ্বাসীকে বলুন, তুমি যদি সন্দেহে থাকো। কুতাবী শ্রোতাকে আরও নির্দিষ্ট করেন। তাঁর মতে কথাটা এমন মানুষের জন্য, যে মুহাম্মাদ ﷺ-কে নিশ্চিত করে মিথ্যাবাদীও বলত না, আবার সত্যবাদী বলেও মেনে নিত না, সন্দেহেই থেকে যেত।"
+          },
+          {
+            "en": "Al-Baghawi relays a view that fits this: people in the Prophet's time were divided between those who believed, those who denied and those who doubted, and it is the doubters who are being spoken to. At-Tabari says that if someone took the verse as meant for a person who had professed faith with his tongue while his insight was not yet sound, that view could not be dismissed. Ma'arif al-Qur'an allows that it may address human beings at large.",
+            "bn": "বাগাভী এমন একটি মত আনেন যা এর সঙ্গে মেলে। নবী ﷺ-এর সময়ে মানুষ নানা ভাগে ছিল: কেউ বিশ্বাসী, কেউ অস্বীকারকারী, কেউ সন্দেহে। কথা বলা হচ্ছে সন্দেহে থাকা মানুষদের সঙ্গে। তাবারী বলেন, কেউ যদি মনে করে আয়াতের উদ্দেশ্য এমন লোক, যে মুখে ঈমানের কথা বলেছে অথচ যার অন্তর্দৃষ্টি তখনো পাকা হয়নি, তবে সে মতও উড়িয়ে দেওয়ার মতো নয়। মাআরিফুল কুরআনের মতে, সম্বোধনটা গোটা মানবজাতির প্রতিও হতে পারে।"
+          },
+          {
+            "en": "Another view, which al-Qurtubi gives without a name, keeps the address on the Prophet ﷺ and no one else, but as a supposition: were doubt ever to reach you about what We told you, and were you then to ask the People of the Book, they would remove it from you. Even here nothing is said to have happened. The views differ over who is meant. But none of these commentators says that the Prophet ﷺ himself doubted.",
+            "bn": "কুরতুবী নাম না নিয়ে আরেকটি মত আনেন। তাতে সম্বোধন শুধু নবী ﷺ-কেই, অন্য কাউকে নয়, তবে নিছক ধরে নেওয়া কথা হিসেবে: আমি তোমাকে যা জানিয়েছি তা নিয়ে যদি কখনো তোমার মনে সন্দেহ আসতও, আর তুমি আহলে কিতাবকে জিজ্ঞেস করতে, তারা তোমার সে সন্দেহ দূর করে দিত। এখানেও কেউ বলছে না যে এমন কিছু ঘটেছিল। কাকে উদ্দেশ করা হয়েছে তা নিয়ে মত ভিন্ন। কিন্তু নবী ﷺ নিজে সন্দেহ করেছিলেন, এ কথা এই তাফসীরকারদের কেউই বলেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Chest Drawn Tight",
+          "bn": "কুঁচকে আসা বুক"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also records a reading that changes the word itself. Shakk, on this view, is tightness of the chest. The root, he explains, begins in narrowness: a garment is said to be shakka when it is pinned together until it becomes like a container, and a travelling food-cloth has cords that are pulled until it closes up. Doubt does the same to the chest, gripping it and drawing it in until there is no room left inside.",
+            "bn": "কুরতুবী আরেকটি পাঠ আনেন, যাতে শব্দটার অর্থই বদলে যায়। এ মতে শাক্ক মানে বুকের সংকোচন। তিনি বোঝান, শব্দটির মূলে আছে চেপে আসা। কাপড়কে কাঁটা দিয়ে এঁটে থলের মতো করে ফেললে আরবরা শাক্ক শব্দটিই বলে। সফরের দস্তরখানের রশি টানলে সেটাও তেমনি গুটিয়ে আসে। সন্দেহও বুকের সঙ্গে তা-ই করে। বুককে চেপে ধরে, গুটিয়ে আনে, শেষে ভেতরে আর জায়গা থাকে না।"
+          },
+          {
+            "en": "Read so, the sentence comforts: if your chest is tight because of these people's disbelief, be patient, and ask those who read the Book before you; they will tell you how the prophets before you bore the harm of their peoples, and how their affair ended. The asking is then for company in hardship, not for proof. It suits a surah that has just told of Nuh (AS) and Musa (AS), though al-Qurtubi passes it on only as something that is said.",
+            "bn": "এভাবে পড়লে বাক্যটি সান্ত্বনা হয়ে ওঠে। এদের অবিশ্বাসে যদি তোমার বুক চেপে আসে, তবে সবর করো, আর তোমার আগে থেকে যারা কিতাব পড়ে তাদের জিজ্ঞেস করো। তারা তোমাকে জানাবে, আগের নবীরা নিজেদের কওমের দেওয়া কষ্ট কীভাবে সয়েছেন, আর শেষ পর্যন্ত কী হয়েছে। জিজ্ঞাসাটা তখন প্রমাণের জন্য নয়, কষ্টের সময় সঙ্গ পাওয়ার জন্য। যে সূরা এইমাত্র নূহ (আঃ) ও মূসা (আঃ)-এর কথা বলে এল, তার সঙ্গে এ পাঠ মানিয়ে যায়। তবে কুরতুবী একে আনেন শুধু 'বলা হয়' বলে।"
+          },
+          {
+            "en": "As-Sa'di, without mentioning that view, ends his comment on 10:94 with a verse about the chest. He sets beside it 7:2: a Book sent down to you, so let there be no haraj in your breast because of it. The reflection on 7:2 shows that haraj too has been read both ways, by some as doubt and by others as constriction. The two words lean towards each other, and anyone who has lain awake with a question will know why.",
+            "bn": "সা'দী এ মতের কথা তোলেন না, কিন্তু ১০:৯৪ আয়াতের আলোচনা শেষ করেন বুক নিয়েই একটি আয়াত দিয়ে। তিনি পাশে রাখেন ৭:২: এ কিতাব তোমার কাছে নাযিল হয়েছে, কাজেই এ নিয়ে তোমার বুকে যেন কোনো হারাজ না থাকে। ৭:২ আয়াতের আলোচনায় দেখা যায়, হারাজ শব্দটিও দুইভাবে পড়া হয়েছে: কেউ বলেছেন সন্দেহ, কেউ সংকোচন। শব্দ দুটি একে অন্যের দিকে ঝুঁকে আছে। প্রশ্ন নিয়ে যে রাত জেগেছে, সে জানে কেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ask Whom, by Name",
+          "bn": "কাদের জিজ্ঞেস, নাম ধরে"
+        },
+        "p": [
+          {
+            "en": "Who are those who read the Book before you? In at-Tabari, Ibn 'Abbas (RA) says the Torah and the Gospel, those of the People of the Book who lived to meet Muhammad ﷺ and believed in him. Ibn Zayd names one man, 'Abdullah ibn Salam (RA). Ad-Dahhak says the people of piety and faith among them. Mujahid says only: the People of the Book. Al-Baghawi lists Mujahid with those who meant the believers among them; at-Tabari's report from him is shorter.",
+            "bn": "তোমার আগে থেকে কিতাব পড়ে, এরা কারা? তাবারীতে ইবন আব্বাস (রাঃ) বলেন: তাওরাত ও ইনজীল, আহলে কিতাবের যারা মুহাম্মাদ ﷺ-কে পেয়েছে আর তাঁর উপর ঈমান এনেছে। ইবন যায়দ একজনেরই নাম নেন, আবদুল্লাহ ইবন সালাম (রাঃ)। দাহহাক বলেন, তাদের মধ্যে যারা তাকওয়া ও ঈমানের মানুষ। মুজাহিদ বলেন শুধু এটুকু: তারা আহলে কিতাব। বাগাভী মুজাহিদকেও তাঁদের সঙ্গে গোনেন, যাঁরা ঈমান আনা আহলে কিতাব বুঝেছেন। তাবারীতে তাঁর বর্ণনাটি এর চেয়ে ছোট।"
+          },
+          {
+            "en": "Why send an idol-worshipper to them? Al-Qurtubi's answer, from the same Tha'lab and al-Mubarrad, is that the worshippers of idols used to concede that the Jews knew more than they did, being people of a Book. So they were called to ask those whose knowledge they already granted: does Allah send a messenger after Musa (AS)? The Muyassar states the aim in the same spirit, to establish the proof against the idolaters by the testimony of the People of the Book and leave them no excuse.",
+            "bn": "মূর্তিপূজককে তাঁদের কাছে পাঠানো কেন? সেই সা'লাব ও মুবাররাদ থেকেই কুরতুবী জবাব আনেন। মূর্তিপূজকেরা মেনে নিত যে ইহুদিরা তাদের চেয়ে বেশি জানে, কারণ তাদের কাছে কিতাব আছে। তাই যাদের জ্ঞান তারা আগে থেকেই স্বীকার করে, তাদেরই জিজ্ঞেস করতে ডাকা হলো: মূসা (আঃ)-এর পর আল্লাহ কি কোনো রাসূল পাঠান? মুয়াসসারও উদ্দেশ্যটা এ সুরেই বলে: আহলে কিতাবের সাক্ষ্য দিয়ে মুশরিকদের উপর প্রমাণ দাঁড় করানো, যাতে তাদের আর অজুহাত না থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Objection Sa'di Takes Up",
+          "bn": "যে আপত্তি সা'দী নিজেই তোলেন"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di raises a fair objection. Many of the People of the Book, perhaps most, did not accept the Messenger ﷺ; how can their testimony be a proof for him? His first reply is about what testimony is. When it is credited to a group, a school or a town, it means the upright and truthful among them, because testimony rests on uprightness and truthfulness, however many the others may be. And that testimony was given, he says, by many of their devout scholars, 'Abdullah ibn Salam (RA) and his companions among them.",
+            "bn": "সা'দী একটি ন্যায্য আপত্তি তোলেন। আহলে কিতাবের অনেকে, হয়তো বেশির ভাগই, রাসূল ﷺ-কে মেনে নেয়নি। তাহলে তাদের সাক্ষ্য তাঁর পক্ষে প্রমাণ হয় কী করে? তাঁর প্রথম জবাব সাক্ষ্য জিনিসটা নিয়েই। কোনো দল, মাযহাব বা শহরের নামে সাক্ষ্যের কথা বললে বোঝায় তাদের ন্যায়পরায়ণ ও সত্যবাদী লোকদের, বাকিরা সংখ্যায় যতই হোক। কারণ সাক্ষ্য দাঁড়ায় ন্যায়পরায়ণতা আর সত্যবাদিতার উপর। তিনি বলেন, সে সাক্ষ্য তাঁদের অনেক আল্লাহভীরু আলেম দিয়েওছেন, আবদুল্লাহ ইবন সালাম (রাঃ) ও তাঁর সঙ্গীরা তাঁদেরই মধ্যে।"
+          },
+          {
+            "en": "His second reply is that the testimony rests on their Book and not on their opinion, so if the Torah agrees with the Qur'an, denial by everyone would not harm it. His third looks at the public setting. The Prophet ﷺ was told openly to call on them as witnesses, and many of them were keen to refute him. Had they held anything that answered the claim, they would have brought it out. An opponent's silence and a believer's assent together, he argues, are strong evidence. He adds a fourth reply, drawn from later history.",
+            "bn": "দ্বিতীয় জবাব: সাক্ষ্যটা দাঁড়িয়ে আছে তাদের কিতাবের উপর, তাদের মতামতের উপর নয়। তাওরাতে যদি কুরআনের সঙ্গে মেলে এমন কথা থাকে, তবে সবাই মিলে অস্বীকার করলেও তার কিছু যায় আসে না। তৃতীয় জবাবে তিনি দেখেন, ব্যাপারটা ঘটেছে সবার সামনে। নবী ﷺ-কে প্রকাশ্যেই বলা হলো তাদের সাক্ষী মানতে, আর তাদের অনেকেই তাঁকে ভুল প্রমাণ করতে খুবই আগ্রহী ছিল। দাবিটা কাটার মতো কিছু হাতে থাকলে তারা তা বের করে আনত। সা'দীর যুক্তি, বিরোধীর চুপ থাকা আর বিশ্বাসীর স্বীকৃতি মিলে জোরালো প্রমাণ। পরের যুগের ইতিহাস থেকে তিনি চতুর্থ একটি জবাবও যোগ করেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "It Has Already Reached You",
+          "bn": "সত্য তো এসেই গেছে"
+        },
+        "p": [
+          {
+            "en": "Then, before anyone has gone and asked, comes laqad ja'aka l-haqqu min rabbika: the truth has come to you from your Lord. At-Tabari treats this as a fresh statement with the force of an oath: I swear, the certain truth has come to you, that you are Allah's messenger. As-Sa'di calls it truth in which there is no doubt from any side. The asking was for the sake of whoever wavers; the truth itself was never waiting on the reply.",
+            "bn": "এরপর, কেউ গিয়ে জিজ্ঞেস করার আগেই, আসে লাকাদ জাআকাল হাক্কু মির রাব্বিক: তোমার রবের কাছ থেকে তোমার কাছে সত্য এসে গেছে। তাবারী একে ধরেন নতুন এক ঘোষণা হিসেবে, যাতে কসমের জোর আছে: কসম, তোমার কাছে নিশ্চিত সত্য এসেছে যে তুমি আল্লাহর রাসূল। সা'দী বলেন, এ এমন সত্য যাতে কোনো দিক থেকেই সন্দেহ নেই। জিজ্ঞেস করার কথাটা ছিল যে দুলছে তার জন্য। সত্য নিজে কখনো ওই জবাবের অপেক্ষায় ছিল না।"
+          },
+          {
+            "en": "The closing word, al-mumtarin, is a different one from shakk. Al-Qurtubi glosses it with two words, those who doubt and those who are suspicious. On 2:147, which ends in the same way, at-Tabari derives it from mirya and says that mirya is doubt. 6:114 closes on the same prohibition, and there too the truth from your Lord is named just before it. The order is worth noticing: first the truth is given, and only then is wavering forbidden.",
+            "bn": "শেষ শব্দ আল-মুমতারীন কিন্তু শাক্ক থেকে আলাদা শব্দ। কুরতুবী দুটি শব্দে এর অর্থ করেন: যারা সন্দেহ করে, যারা সংশয়ে ভোগে। ২:১৪৭ আয়াতও একইভাবে শেষ হয়। সেখানে তাবারী শব্দটি আনেন মিরইয়া থেকে, আর বলেন মিরইয়া মানেই সন্দেহ। ৬:১১৪ আয়াতও শেষ হয় এই নিষেধে, আর সেখানেও ঠিক আগে আছে তোমার রবের কাছ থেকে আসা সত্যের কথা। ক্রমটা খেয়াল করার মতো। আগে সত্য দেওয়া হয়, তারপরই কেবল দোদুল্যমান থাকতে নিষেধ করা হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Witnesses, Not Targets",
+          "bn": "তাঁরা সাক্ষী, নিশানা নন"
+        },
+        "p": [
+          {
+            "en": "In this verse the People of the Book are people worth asking. It describes a question of that time, and it licenses nothing against any living person or community, Jewish, Christian or other; nor may anyone use it to call a questioner faithless. It is no general sending of Muslims to other scriptures either. Ibn 'Abbas (RA), in a saying al-Bukhari records (7363), reminded Muslims that their own Book is enough for what they need to know; the reflection on 38:41 takes it up.",
+            "bn": "এ আয়াতে আহলে কিতাব এমন মানুষ, যাঁদের জিজ্ঞেস করা যায়। আয়াতটি সেই সময়ের একটি প্রশ্নের কথা বলে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে, ইহুদি, খ্রিস্টান বা অন্য যে-ই হোক, এটি কিছুরই অনুমতি দেয় না। প্রশ্ন করলেই কাউকে বেঈমান বলার সুযোগও এতে নেই। আবার মুসলিমদের ঢালাওভাবে অন্য কিতাবের কাছে পাঠানোও এর কাজ নয়। বুখারীর এক বর্ণনায় (৭৩৬৩) ইবন আব্বাস (রাঃ) মুসলিমদের মনে করিয়ে দেন, যা জানা দরকার তার জন্য তাদের নিজেদের কিতাবই যথেষ্ট। ৩৮:৪১ আয়াতের আলোচনায় কথাটি আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carrying a Question to Someone",
+          "bn": "প্রশ্নটা কারও কাছে নিয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an, citing Tafsir Mazhari, draws a duty from the verse: whoever doubts something in religion should have it removed by asking scholars known for learning and honesty, and should not go on nursing it. The commentaries read here attach no graded hadith to the verse. But Abu Dawud (5110) tells of a man who took such a thought to Ibn 'Abbas (RA), who laughed, recited from this verse and gave him words to say. They are in the reflection on 57:3.",
+            "bn": "মাআরিফুল কুরআন তাফসীরে মাযহারীর বরাতে আয়াতটি থেকে একটি দায়িত্ব বের করে। দ্বীনের কোনো বিষয়ে যার সন্দেহ আছে, সে যেন জ্ঞান ও সততায় পরিচিত আলেমদের জিজ্ঞেস করে তা দূর করে নেয়, পুষে না রাখে। এখানে দেখা তাফসীরগুলো আয়াতটির সঙ্গে মান উল্লেখ করা কোনো হাদীস জোড়েনি। তবে আবু দাউদে (৫১১০) আছে, এক ব্যক্তি এমন এক চিন্তা নিয়ে গিয়েছিলেন ইবন আব্বাস (রাঃ)-এর কাছে। তিনি হাসলেন, এ আয়াত থেকে পড়লেন, আর বলার মতো কিছু কথা শিখিয়ে দিলেন। কথাগুলো আছে ৫৭:৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So write the question down tonight, in one plain sentence. Choose a person who knows and who will not shame you, and ask this week. If you are the one being asked, listen to the end before you answer, and say 'I do not know' when that is the truth. My Lord, You sent the truth before I knew how to ask for it. Widen my chest for it, lead me to people who tell it honestly, and do not leave me among those who waver.",
+            "bn": "তাই আজ রাতেই প্রশ্নটা লিখে ফেলুন, সোজা এক বাক্যে। এমন একজনকে বেছে নিন যিনি জানেন, আর আপনাকে লজ্জা দেবেন না। এ সপ্তাহেই জিজ্ঞেস করুন। প্রশ্নটা যদি আপনার কাছে আসে, জবাব দেওয়ার আগে শেষ পর্যন্ত শুনুন, আর না জানলে বলুন 'আমি জানি না'। হে আমার রব, চাইতে শেখার আগেই আপনি সত্য পাঠিয়েছেন। তার জন্য আমার বুক প্রশস্ত করে দিন, যারা সৎভাবে সত্য বলে তাদের কাছে আমাকে পৌঁছে দিন, আর দোদুল্যমানদের মধ্যে আমাকে ফেলে রাখবেন না।"
+          }
+        ]
+      }
+    ]
+  },
   "10:95": {
     "sections": [
       {

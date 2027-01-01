@@ -76281,6 +76281,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not trust a deed just because it looks good to you, and do not let grief over those who refuse guidance wear you away: convey, pray, and leave guiding to Allah.",
     "lessonBn": "চোখে ভালো লাগলেই কোনো কাজকে ভালো ধরে নেবেন না। আর যারা হেদায়েত নেয় না, তাদের দুঃখে নিজেকে ক্ষয় করবেন না: পৌঁছে দিন, দোয়া করুন, হেদায়েতের ভার আল্লাহর হাতে ছেড়ে দিন।"
+  },
+  "10:94": {
+    "reflectionEn": "If you are in doubt, ask. The words are spoken to the one person who was not in doubt, and so the rest of us can hear them without shame. Nobody is scolded here for having a question. Nobody is told to hide it either. The verse gives the question somewhere to go: to people who have read, who know, and who will tell the truth. Then it says something steadier than any answer: the truth has already come to you from your Lord. I think of the doubts I have fed in private, late at night, with whatever a screen threw at me, and never once carried to someone who could help. Which of them would have survived one honest conversation?",
+    "reflectionBn": "সন্দেহ থাকলে জিজ্ঞেস করো। কথাটা বলা হচ্ছে এমন একজনকে, যাঁর মনে কোনো সন্দেহই ছিল না। তাই আমরা বাকিরা লজ্জা না পেয়েই তা শুনতে পারি। প্রশ্ন আছে বলে এখানে কাউকে বকা দেওয়া হয়নি, প্রশ্ন লুকিয়ে রাখতেও বলা হয়নি। আয়াত প্রশ্নটাকে যাওয়ার জায়গা দেখিয়ে দেয়: যারা পড়েছে, জানে, আর সত্যটা বলবে, তাদের কাছে। তারপর এমন কথা বলে যা যেকোনো জবাবের চেয়ে মজবুত: তোমার রবের কাছ থেকে সত্য তো এসেই গেছে। মনে পড়ে সেই সব সন্দেহের কথা, যেগুলো আমি একা একা পুষেছি, গভীর রাতে পর্দায় যা পেয়েছি তা-ই খাইয়ে বড় করেছি। অথচ সাহায্য করতে পারে এমন কারও কাছে একবারও নিয়ে যাইনি। মন খুলে একবার কথা বললে তার কয়টা টিকত?",
+    "pointsEn": [
+      "Which question about my faith have I been carrying alone, and who could I honestly ask this week?",
+      "When a doubt visits me, do I look for someone who knows, or for more voices that share the doubt?",
+      "How do I react when a child or a friend brings me a hard question: with patience, or with alarm?",
+      "When I am asked about something I do not know, am I willing to say so and send the person to someone better?",
+      "What has already become clear to me that I still treat as if it were undecided?"
+    ],
+    "pointsBn": [
+      "দ্বীন নিয়ে কোন প্রশ্নটা আমি একা বয়ে বেড়াচ্ছি? এ সপ্তাহে কাকে তা খোলাখুলি জিজ্ঞেস করতে পারি?",
+      "মনে সন্দেহ এলে আমি কি জানে এমন কাউকে খুঁজি, নাকি একই সন্দেহে ভোগা আরও কিছু কণ্ঠ খুঁজি?",
+      "সন্তান বা বন্ধু কঠিন কোনো প্রশ্ন নিয়ে এলে আমি কী করি: ধৈর্য ধরে শুনি, নাকি আঁতকে উঠি?",
+      "যা জানি না তা নিয়ে কেউ জিজ্ঞেস করলে আমি কি সেটা স্বীকার করে তাকে আরও যোগ্য কারও কাছে পাঠাতে রাজি?",
+      "কোন কথাটা আমার কাছে অনেক আগেই পরিষ্কার হয়ে গেছে, অথচ এখনো এমন ভাব করি যেন কিছুই ঠিক হয়নি?"
+    ],
+    "lessonEn": "Do not nurse a doubt in silence. Take it to people who know and tell the truth, and once the truth is clear, stop standing among those who waver.",
+    "lessonBn": "সন্দেহ চুপচাপ পুষে রাখবেন না। যারা জানে আর সত্য বলে, তাদের কাছে নিয়ে যান। সত্য পরিষ্কার হয়ে গেলে দোদুল্যমানদের দলে আর দাঁড়িয়ে থাকবেন না।"
   }
 };
 
