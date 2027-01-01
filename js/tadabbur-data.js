@@ -75761,6 +75761,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Never let the faults of many hide the good of some; and let the truth you teach others also decide what you owe them.",
     "lessonBn": "অনেকের দোষে কিছু মানুষের ভালো যেন চাপা না পড়ে। আর যে সত্য অন্যকে শেখান, অন্যের হক কতটুকু তা-ও ঠিক হোক সেই সত্য দিয়েই।"
+  },
+  "83:17": {
+    "reflectionEn": "They are already in the Fire when a voice reaches them: this is what you used to deny. The verse does not tell us who speaks, and it names nothing. It only points. Every warning they had waved away is now the thing around them, and the sentence adds no new pain except the truth about themselves. I notice the words used to. They describe a habit, something repeated on ordinary days until it became a life. My own habits are also turning into a past that could be read back to me. Today I can still choose which of them ends. What would I want that sentence to find already given up, long before anyone had to say it to me?",
+    "reflectionBn": "তারা তখন আগুনের ভেতরে, এমন সময় একটা কথা কানে আসে: এটাই তো তোমরা অস্বীকার করতে। কে বলছে, আয়াত তা জানায় না। কোনো জিনিসের নামও নেয় না, শুধু দেখিয়ে দেয়। যত সাবধানবাণী তারা উড়িয়ে দিয়েছিল, আজ সেটাই তাদের ঘিরে আছে। কথাটা নতুন কোনো আঘাত করে না, শুধু তাদের নিজেদের সত্যটা শুনিয়ে দেয়। আমার চোখ আটকে যায় 'করতে' কথাটায়। এ এক অভ্যাসের কথা, সাধারণ সব দিনে বারবার করতে করতে যা গোটা জীবন হয়ে গেছে। আমার অভ্যাসগুলোও তো রোজ অতীত হচ্ছে, একদিন তা আমাকে পড়ে শোনানো হতে পারে। কোনটা আজ থামবে, তা বেছে নেওয়ার সুযোগ এখনো আছে। কেউ মনে করিয়ে দেওয়ার অনেক আগেই আমি কোন জিনিসটা ছেড়ে দিতে চাই?",
+    "pointsEn": [
+      "If my ordinary week were read back to me in one sentence beginning with you used to, how would that sentence end?",
+      "Which warning have I heard so often that I no longer treat it as news about me?",
+      "When someone reminds me of the Day, do I listen to the message, or look for a reason to discount the person bringing it?",
+      "Where do I say I believe in the reckoning but deal with people as though it were not coming?",
+      "Which habit could become something I used to do, starting today?"
+    ],
+    "pointsBn": [
+      "আমার সাধারণ একটা সপ্তাহ যদি এক বাক্যে শোনানো হয়, 'তুমি তো এমন করতে' বলে, সে বাক্যে কী থাকবে?",
+      "কোন সাবধানবাণী এতবার শুনেছি যে এখন আর মনেই হয় না কথাটা আমাকে নিয়ে?",
+      "কেউ আখিরাতের কথা মনে করিয়ে দিলে আমি কি কথাটা শুনি, নাকি যে বলছে তার খুঁত খুঁজে কথাটা এড়িয়ে যাই?",
+      "কোন জায়গায় আমি মুখে হিসাবের দিন মানি, অথচ মানুষের সঙ্গে লেনদেন করি এমনভাবে, যেন দিনটা আসবেই না?",
+      "কোন অভ্যাসটা আজ থেকেই 'একসময় করতাম' হয়ে যেতে পারে?"
+    ],
+    "lessonEn": "What was denied will one day simply be pointed at. Take the warning while it is still only words, and give up today what you would dread to be reminded of then.",
+    "lessonBn": "যা অস্বীকার করা হয়েছিল, একদিন আঙুল তুলে সেটাই দেখিয়ে দেওয়া হবে। সাবধানবাণী যতদিন শুধু কথা, ততদিনেই তা কানে নিন। সেদিন যা মনে করিয়ে দিলে লজ্জায় পড়বেন, তা আজই ছেড়ে দিন।"
   }
 };
 

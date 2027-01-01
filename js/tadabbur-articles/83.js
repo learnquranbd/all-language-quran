@@ -1199,6 +1199,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "83:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Told After the Burning",
+          "bn": "আগুনে ঢোকার পরের কথা"
+        },
+        "p": [
+          {
+            "en": "Thumma yuqalu hadha alladhi kuntum bihi tukadhdhibun: then it will be said, this is what you used to deny. Seven Arabic words close the passage on the deniers that opened with the woe of 83:10. By now it has said what they deny (83:11), what has covered their hearts (83:14), that they will be veiled from their Lord (83:15) and that they will burn in Hellfire (83:16). This last verse adds no further act. It adds a sentence spoken to them, and then 83:18 turns to the record of the righteous.",
+            "bn": "সুম্মা ইউকালু হাযাল্লাযী কুনতুম বিহী তুকাযযিবূন: তারপর বলা হবে, এটাই তো তোমরা অস্বীকার করতে। ৮৩:১০ আয়াতের দুর্ভোগের ঘোষণা দিয়ে অস্বীকারকারীদের যে প্রসঙ্গ শুরু হয়েছিল, আরবি সাতটি শব্দে তা এখানে শেষ হয়। এর মধ্যে বলা হয়ে গেছে তারা কী অস্বীকার করে (৮৩:১১), কী তাদের অন্তর ঢেকে ফেলেছে (৮৩:১৪), তারা রবের কাছ থেকে আড়ালে থাকবে (৮৩:১৫), আর জাহান্নামে পুড়বে (৮৩:১৬)। শেষ আয়াতে নতুন কোনো কাজের কথা নেই, আছে তাদের শোনানো একটি বাক্য। এরপর ৮৩:১৮ চলে যায় সৎলোকদের আমলনামার কথায়।"
+          },
+          {
+            "en": "Ar-Razi sets the steps in order. They are kept back in the open ground of the Resurrection, then they are ordered to the Fire, and once they have entered it they are rebuked for denying the raising and the recompense. He completes the rebuke himself: now you have seen it with your own eyes, so taste it. At-Tabari ends his paraphrase in nearly the same place: so taste it now, for you have burned in it. On both readings the words come after the entry, when nothing is left to warn about.",
+            "bn": "রাযী ধাপগুলো পরপর সাজিয়ে দেন। প্রথমে কিয়ামতের ময়দানে তারা আড়ালে পড়ে যায়, তারপর তাদের আগুনে নেওয়ার হুকুম হয়। আগুনে ঢোকার পর পুনরুত্থান আর প্রতিদান অস্বীকার করার জন্য তাদের ধমক দেওয়া হয়। ধমকের বাকিটুকু তিনি নিজেই পুরো করেন: এখন তো নিজের চোখে দেখলে, অতএব এর স্বাদ নাও। তাবারীর ব্যাখ্যাও প্রায় একই জায়গায় গিয়ে থামে: এখন এর স্বাদ নাও, তোমরা তো এতে পুড়েছ। দুজনের কাছেই কথাটা আসে আগুনে ঢোকার পরে, যখন সাবধান করার মতো আর কিছু বাকি নেই।"
+          },
+          {
+            "en": "The wording also turns to face them. From 83:11 to 83:16 the deniers are spoken about: they deny, their hearts, they will be veiled. Inside the quoted sentence they are spoken to, kuntum, you used to. This is an observation on the text, not a point the commentators make. How the present habit of 83:11 becomes a past habit here is already noted in the reflection on that verse.",
+            "bn": "কথার মুখও এখানে তাদের দিকে ঘুরে যায়। ৮৩:১১ থেকে ৮৩:১৬ পর্যন্ত কথা চলেছে তাদের সম্পর্কে: তারা অস্বীকার করে, তাদের অন্তর, তারা আড়ালে থাকবে। আর উদ্ধৃত বাক্যটির ভেতরে কথা বলা হচ্ছে সরাসরি তাদের সঙ্গে: কুনতুম, তোমরা করতে। এটি আয়াতের ভাষা দেখে বলা, তাফসীরকারেরা কথাটা তোলেননি। ৮৩:১১ আয়াতের বর্তমান অভ্যাস কীভাবে এখানে এসে অতীত হয়ে যায়, তা ওই আয়াতের আলোচনাতেই বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Speaker Left Unnamed",
+          "bn": "বক্তার নাম বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "Who says it? Yuqalu is passive, it will be said, and the verse gives no name. Most of the commentators who supply a name agree. Al-Qurtubi, al-Baghawi, Ibn al-Jawzi, Abu Hayyan and Tantawi all say that the keepers of Hell speak these words. Al-Alusi leaves two possibilities open: the keepers, or the people of Paradise. At-Tabari, Ibn Kathir, as-Sa'di and al-Muyassar keep the passive and write only that it is said to them.",
+            "bn": "কথাটা কে বলবে? ইউকালু মানে বলা হবে, বক্তার নাম আয়াতে নেই। যাঁরা নাম জুড়েছেন, তাঁদের বেশির ভাগ একমত। কুরতুবী, বাগাভী, ইবনুল জাওযী, আবু হাইয়ান ও তানতাবী সবাই বলেন, কথাটা বলবে জাহান্নামের রক্ষীরা। আলূসী দুটি সম্ভাবনা খোলা রাখেন: হয় রক্ষীরা, নয়তো জান্নাতবাসীরা। তাবারী, ইবন কাসীর, সা'দী ও মুয়াসসার শব্দটিকে যেমন আছে তেমনই রাখেন। তাঁরা শুধু লেখেন, তাদের বলা হবে।"
+          },
+          {
+            "en": "Ibn 'Ashur asks why the name is missing, and answers that knowing the speaker is not the purpose; the thing said is. He then offers another possibility. The sentence may point to the reply of Malik, the keeper of Hell, in 43:77 and 43:78. There they beg him to let their Lord put an end to them, and hear that they will remain, and that the truth was brought to them but most of them disliked it. On this reading their plea is folded away here and only the answer is kept. The reflection on 43:78 discusses whose words those are.",
+            "bn": "নামটা নেই কেন, ইবন আশূর সে প্রশ্ন তোলেন। তাঁর জবাব: বক্তাকে চেনানো এখানে উদ্দেশ্য নয়, উদ্দেশ্য হলো যা বলা হচ্ছে। এরপর তিনি আরেকটি সম্ভাবনার কথা বলেন। বাক্যটি হয়তো ইশারা করছে জাহান্নামের রক্ষী মালিকের জবাবের দিকে, যা আছে ৪৩:৭৭ ও ৪৩:৭৮ আয়াতে। সেখানে তারা মিনতি করে, রব যেন তাদের শেষ করে দেন। জবাবে শোনে, তারা এখানেই থাকবে; সত্য তাদের কাছে আনা হয়েছিল, কিন্তু তাদের বেশির ভাগ তা অপছন্দ করত। এ ব্যাখ্যায় তাদের মিনতিটুকু এখানে উহ্য, রাখা হয়েছে শুধু জবাব। ওই কথাগুলো কার, সে আলোচনা আছে ৪৩:৭৮ আয়াতের পাতায়।"
+          },
+          {
+            "en": "The same freedom shows when the commentators reach similar sentences elsewhere. At 32:20 al-Qurtubi allows that the keepers say it, or that Allah does. At 34:42 he allows Allah or the angels. At 37:21 Ibn Kathir has the angels and the believers say it together. None of them turns the question into a quarrel. What every reading keeps is the sentence itself, and the people who have to listen to it.",
+            "bn": "কুরআনের অন্য জায়গায় এমন বাক্য এলেও তাফসীরকারেরা একই রকম উদার থাকেন। ৩২:২০ আয়াতে কুরতুবীর মতে কথাটা রক্ষীরা বলতে পারে, আল্লাহও বলতে পারেন। ৩৪:৪২ আয়াতে তিনি বলেন, আল্লাহ অথবা ফেরেশতারা। ৩৭:২১ আয়াতে ইবন কাসীরের ব্যাখ্যায় ফেরেশতা ও মুমিনরা মিলে কথাটা বলেন। এ নিয়ে তাঁরা কেউ বিবাদে যাননি। সব ব্যাখ্যাতেই অটুট থাকে খোদ বাক্যটি, আর সেই মানুষগুলো, যাদের তা শুনতে হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Hadha Points At",
+          "bn": "হাযা বলে কী দেখানো হলো"
+        },
+        "p": [
+          {
+            "en": "Hadha means this, and the verse does not say this what. At-Tabari fills it in with care: this punishment you are in today is the punishment you were told, in the world, that you would taste, and you called it false and disowned it. Al-Baghawi and the Jalalayn also say the punishment. Ibn 'Atiyya says the word points to their being punished and to their being in Hellfire. Al-Muyassar chooses a broader noun, this recompense. Abu Hayyan is the widest: the punishment, the burning in the Fire, and this Day.",
+            "bn": "হাযা মানে এটা। কিন্তু কোনটা, আয়াত তা বলে দেয় না। তাবারী যত্ন করে ফাঁকটা ভরেন: আজ তোমরা যে আযাবে আছ, এ সেই আযাব, দুনিয়ায় তোমাদের জানানো হতো যে তোমরা এর স্বাদ পাবে, আর তোমরা তা মিথ্যা বলে উড়িয়ে দিতে। বাগাভী ও জালালাইনও বলেন, আযাব। ইবন আতিয়্যা বলেন, শব্দটি দেখাচ্ছে তাদের শাস্তি পাওয়া আর জাহান্নামের ভেতরে থাকাকে। মুয়াসসার বেছে নেয় আরেকটু চওড়া শব্দ: এই প্রতিদান। সবচেয়ে বিস্তৃত আবু হাইয়ানের ব্যাখ্যা: আযাব, আগুনে পোড়া, আর এই দিনটিও।"
+          },
+          {
+            "en": "Set beside its sister verses, the openness is striking. In 52:14 the noun is spoken: this is the Fire. In 37:21 it is the Day of Decision. In 32:20 and 34:42 the people are told to taste the punishment of the Fire. Of these five, 83:17 alone names nothing. What the passage itself has said they deny is the Day of Recompense (83:11), and ar-Razi has them rebuked for denying the raising and the recompense. So this can hold the Fire they feel and the Day they refused to expect.",
+            "bn": "কাছাকাছি আয়াতগুলোর পাশে রাখলে এই খোলা ভাবটা চোখে পড়ে। ৫২:১৪ আয়াতে নামটা বলেই দেওয়া হয়েছে: এটাই সেই আগুন। ৩৭:২১ আয়াতে বলা হয়েছে ফয়সালার দিন। ৩২:২০ ও ৩৪:৪২ আয়াতে তাদের বলা হয় আগুনের আযাবের স্বাদ নিতে। এই পাঁচটির মধ্যে শুধু ৮৩:১৭ কোনো নাম নেয় না। এ প্রসঙ্গে তারা যা অস্বীকার করে বলে জানানো হয়েছে, তা হলো প্রতিদান দিবস (৮৩:১১)। রাযীও বলেন, তাদের ধমকানো হয় পুনরুত্থান আর প্রতিদান অস্বীকারের জন্য। তাই 'এটা' কথাটায় ধরে যায় গায়ে লাগা আগুন, আবার সেই দিনটিও, যার অপেক্ষা তারা করেনি।"
+          },
+          {
+            "en": "Ibn 'Ashur draws two things out of the small word. First, pointing at the punishment shows that they have come to it; it is no longer ahead of them. Second, describing it as what they used to deny shows that it is the very punishment with which they were threatened again and again while they went on denying it. And that threatened punishment, he says, is to abide there. For him the sentence therefore tells them two things at once: that the warning has come true, and that it will not pass.",
+            "bn": "ইবন আশূর ছোট্ট শব্দটি থেকে দুটি কথা বের করেন। প্রথমত, আযাবকে দেখিয়ে দেওয়ার মানে তারা সেখানে পৌঁছে গেছে, জিনিসটা আর সামনের কোনো ব্যাপার নয়। দ্বিতীয়ত, একে বলা হচ্ছে 'যা তোমরা অস্বীকার করতে'। অর্থাৎ এ হুবহু সেই আযাব, যার ভয় তাদের বারবার দেখানো হয়েছিল, আর তারা প্রতিবারই অস্বীকার করে গেছে। তাঁর মতে সেই প্রতিশ্রুত আযাব হলো সেখানে চিরকাল থাকা। বাক্যটি তাই তাদের একসঙ্গে দুটি খবর দেয়: সাবধানবাণী সত্য হয়েছে, আর এ অবস্থা কেটে যাওয়ার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Hurts, Weighed Differently",
+          "bn": "তিন শাস্তি, ওজনে মতভেদ"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di pauses at this verse to count. Allah has mentioned three kinds of punishment for them, he says: the punishment of Hellfire, the punishment of rebuke and blame, and the punishment of being veiled from the Lord of the worlds, which carries His displeasure and anger with them. Ibn 'Ashur also counts three across 83:15 to 83:17, and names them by their effect: humiliation in the veil, torment in the Fire, and here a rebuke that takes away hope of release from the punishment.",
+            "bn": "এ আয়াতে এসে সা'দী একটু থেমে হিসাব করেন। তাঁর কথায়, আল্লাহ তাদের জন্য তিন রকম আযাবের কথা বলেছেন: জাহান্নামের আযাব, ধমক ও তিরস্কারের আযাব, আর রব্বুল আলামীনের কাছ থেকে আড়ালে থাকার আযাব, যার ভেতরে আছে তাদের উপর তাঁর অসন্তোষ ও ক্রোধ। ইবন আশূরও ৮৩:১৫ থেকে ৮৩:১৭ আয়াতে তিনটিই গোনেন, তবে নাম দেন ফল দেখে। আড়ালে রাখায় আছে অপমান, আগুনে আছে যন্ত্রণা, আর এখানে আছে এমন ধমক, যা আযাব থেকে ছাড়া পাওয়ার আশাটুকুও কেড়ে নেয়।"
+          },
+          {
+            "en": "They part over the weight. Ibn 'Ashur reads thumma, then, in both 83:16 and 83:17 as a mark of rising degree: burning is more severe than the disgrace of being kept away, and this sentence, because it tells them the punishment abides, stands a degree further. Ash-Shawkani says the same of the thumma in 83:16. As-Sa'di puts the gravest first: being veiled from their Lord is harder on them than the punishment of the Fire. Each gives his own view without answering the other, and both are left standing here.",
+            "bn": "কোনটা বেশি ভারী, সেখানে এসে তাঁদের মত আলাদা হয়ে যায়। ৮৩:১৬ ও ৮৩:১৭ দুই আয়াতেই সুম্মা বা 'তারপর' শব্দটিকে ইবন আশূর পড়েন ধাপে ধাপে কঠিন হওয়ার চিহ্ন হিসেবে। দূরে রাখার অপমানের চেয়ে আগুনে পোড়া কঠিন। আর এ বাক্য জানিয়ে দেয় আযাব স্থায়ী, তাই এটি আরও এক ধাপ উপরে। ৮৩:১৬ আয়াতের সুম্মা নিয়ে শাওকানীও একই কথা বলেন। সা'দীর কাছে সবচেয়ে ভারীটা এসেছে সবার আগে: রবের কাছ থেকে আড়ালে থাকা তাদের জন্য আগুনের আযাবের চেয়েও কঠিন। কেউ কারও কথার জবাব দেননি, তাই দুটি মতই এখানে যেমন আছে তেমন রইল।"
+          },
+          {
+            "en": "As-Sa'di and Ibn 'Ashur both count the words themselves as part of what these people suffer. Ibn Kathir describes them with four terms, rebuke, reproach, belittling and contempt, the same four he uses at 55:43. Ibn 'Atiyya speaks of reproach and rebuke. Tantawi calls these verses a gathering of the harshest kinds of humiliation: veiled from their Lord, suffering the heat, and hearing from the keepers nothing but despair of ever leaving and reproach. A sentence that strikes no blow is listed beside the Fire.",
+            "bn": "তবে সা'দী ও ইবন আশূর দুজনেই কথাগুলোকে তাদের ভোগান্তির অংশ বলে গোনেন। ইবন কাসীর চারটি শব্দে এর পরিচয় দেন: ধমক, ভর্ৎসনা, ছোট করা আর তুচ্ছ করা। ৫৫:৪৩ আয়াতেও তিনি এই চারটি শব্দই এনেছেন। ইবন আতিয়্যা বলেন ভর্ৎসনা ও ধমকের কথা। তানতাবীর কথায়, এ আয়াতগুলোতে জড়ো হয়েছে অপমানের কঠিনতম সব রূপ। তারা রবের কাছ থেকে আড়ালে, জাহান্নামের তাপে কাতর, আর রক্ষীদের মুখে শোনে শুধু বের হতে না পারার হতাশা আর তিরস্কার। যে বাক্য গায়ে কোনো আঘাত করে না, তা-ও জায়গা পেল আগুনের পাশে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom the Denial Struck",
+          "bn": "অস্বীকারের আঘাত কার গায়ে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi completes the sentence with words the verse leaves out: this is that over which you used to call the messengers of Allah liars, in the world. The denial had a subject, the punishment or the Day, but it also had people on the receiving end. At-Tabari's paraphrase makes room for them too, since he says they used to be told that they would taste it. Somebody stood in front of them and told them, and was not believed.",
+            "bn": "আয়াতে যা উহ্য, কুরতুবী তা জুড়ে বাক্যটি পুরো করেন: এ তো সেই জিনিস, যা নিয়ে দুনিয়ায় তোমরা আল্লাহর রাসূলদের মিথ্যাবাদী বলতে। অস্বীকারের একটা বিষয় ছিল, আযাব কিংবা সেই দিন। কিন্তু সে অস্বীকার গিয়ে লেগেছিল কিছু মানুষের গায়েও। তাবারীর ব্যাখ্যাতেও তাঁদের জায়গা আছে, কারণ তিনি বলেন, তাদের জানানো হতো যে তারা এর স্বাদ পাবে। অর্থাৎ কেউ একজন সামনে দাঁড়িয়ে তাদের জানিয়েছিলেন, আর তারা তাঁকে বিশ্বাস করেনি।"
+          },
+          {
+            "en": "Ibn 'Ashur finds the same thing in the grammar. The verb kadhdhaba takes a person directly, but it takes a report through the letter ba, as in bihi here. Perhaps, he says, that ba was at root causal, with the person left unsaid: because of this, you called the one who told you a liar. That is why some commentators supply the messengers of Allah. He adds that bihi is placed before its verb to give weight to what it refers to, while also keeping the rhyme of the verses.",
+            "bn": "ইবন আশূর একই কথা পান ব্যাকরণের ভেতরে। কাযযাবা ক্রিয়াটি মানুষের বেলায় সরাসরি বসে, আর খবরের বেলায় বসে 'বা' হরফ নিয়ে, যেমন এখানে বিহী। তাঁর ধারণা, এই 'বা' মূলে হয়তো কারণ বোঝাত, আর মানুষটির কথা উহ্য থাকত: এর কারণে তোমরা খবরদাতাকে মিথ্যাবাদী বলেছ। এ জন্যই কোনো কোনো তাফসীরকার এখানে আল্লাহর রাসূলদের কথা জুড়ে দেন। তিনি আরও বলেন, বিহী শব্দটি ক্রিয়ার আগে এসেছে যে জিনিসের কথা বলা হচ্ছে তাকে গুরুত্ব দিতে, আর তাতে আয়াতের অন্ত্যমিলও বজায় থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Had Asked for a Date",
+          "bn": "তারা তারিখ জানতে চেয়েছিল"
+        },
+        "p": [
+          {
+            "en": "Tantawi hears an old question behind the rebuke. This is the punishment you used to deny in the world, he writes, while you said to whoever warned you of it: when is this promise, if you should be truthful? The Qur'an records those words more than once, in 10:48, 36:48 and 67:25 among other places. As he sets them here, they are part of the denial. The question asks for a date and, in the same breath, doubts the honesty of the person asked.",
+            "bn": "এই ধমকের পেছনে তানতাবী পুরোনো একটা প্রশ্ন শুনতে পান। তিনি লেখেন, এ সেই আযাব, যা তোমরা দুনিয়ায় অস্বীকার করতে। আর যে তোমাদের সাবধান করত, তাকে বলতে: এই ওয়াদা কবে আসবে, যদি তোমরা সত্যবাদী হও? কথাটা কুরআনে একাধিকবার এসেছে, যেমন ১০:৪৮, ৩৬:৪৮ ও ৬৭:২৫ আয়াতে। তানতাবী যেভাবে এনেছেন, তাতে প্রশ্নটা অস্বীকারেরই অংশ। এতে তারিখ চাওয়া হয়, আবার একই নিঃশ্বাসে যাঁকে জিজ্ঞেস করা হচ্ছে তাঁর সততা নিয়েও সন্দেহ ছুড়ে দেওয়া হয়।"
+          },
+          {
+            "en": "Read that way, 83:17 is the late reply. They asked when, and no date is given to them even now; the thing itself is shown, and the answer is this. The reflection on 55:43 follows the change from a report that could be refused to a sight that cannot, so it need not be repeated here. What this verse adds is how short the answer is. Years of clever questions meet one pointing word. That is a reader's observation, built on Tantawi's pairing.",
+            "bn": "এভাবে পড়লে ৮৩:১৭ যেন দেরিতে পাওয়া সেই জবাব। তারা জানতে চেয়েছিল কবে। এখনো তাদের কোনো তারিখ বলা হয় না, খোদ জিনিসটাই দেখিয়ে দেওয়া হয়। জবাব শুধু: এটাই। যে খবর ফিরিয়ে দেওয়া যেত, তা কীভাবে এমন দৃশ্য হয়ে যায় যা আর ফেরানো যায় না, সে কথা ৫৫:৪৩ আয়াতের আলোচনায় আছে, এখানে আর বলা হলো না। এ আয়াত যোগ করে জবাবের সংক্ষেপটুকু। বছরের পর বছরের চতুর প্রশ্ন, আর তার উত্তরে একটিমাত্র শব্দ। এটি পাঠকের চোখে দেখা কথা, তানতাবী যে দুটি কথা পাশাপাশি রেখেছেন, তার উপর ভর করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Sentence for Our Mouths",
+          "bn": "এ কথা আমাদের বলার নয়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, and none gives it an occasion of its own, so neither is offered. This too needs saying plainly. The verse describes what it describes: deniers of the Day of Recompense, addressed after they have entered the Fire. It licenses nothing against any living person or community. Nobody alive has been shown to us in that place, and how any neighbour's life will end is known to Allah alone.",
+            "bn": "এখানে যেসব তাফসীর দেখা হয়েছে, তার কোনোটিই এ আয়াতের সঙ্গে কোনো হাদিস জোড়ে না, নাযিলের আলাদা কোনো প্রেক্ষাপটও দেয় না। তাই এখানেও সেসব আনা হলো না। আরেকটা কথা সোজাসুজি বলা দরকার। আয়াতটি যাদের কথা বলে, শুধু তাদেরই কথা বলে: প্রতিদান দিবসের অস্বীকারকারী, যাদের আগুনে ঢোকার পর কথাটা শোনানো হচ্ছে। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। জীবিত কাউকে আমাদের ওই জায়গায় দেখানো হয়নি, আর কোন প্রতিবেশীর জীবন কীভাবে শেষ হবে, তা জানেন শুধু আল্লাহ।"
+          },
+          {
+            "en": "Nor is the sentence ours to borrow. Those who speak it in the commentaries are the keepers of Hell or others in the next life, and they speak it there. To throw it at someone in an argument is to use a line from that Day for contempt today. The surah itself soon turns to people who laughed at believers and winked as they passed (83:29 and 83:30), and it does not admire them.",
+            "bn": "বাক্যটি ধার করে বলার অধিকারও আমাদের নেই। তাফসীরে এ কথা যাদের মুখে, তারা জাহান্নামের রক্ষী কিংবা আখিরাতের অন্য কেউ, আর কথাটা তারা বলে সেখানেই। তর্কের মধ্যে কারও দিকে তা ছুড়ে মারা মানে সেদিনের একটা কথা টেনে এনে আজ কাউকে তুচ্ছ করা। একটু পরেই সূরাটি এমন লোকদের কথা বলে, যারা মুমিনদের নিয়ে হাসত, পাশ দিয়ে গেলে চোখ টিপত (৮৩:২৯ ও ৮৩:৩০)। সে আচরণের কোনো প্রশংসা সেখানে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Making It Used To",
+          "bn": "'করতাম' বলার সুযোগ এখনই"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends his comment on this verse with a warning about sins. They cover the heart little by little, he says, until its light is put out and its insight dies, and then truth looks false to it and falsehood looks true. On his account the denial named in this verse need not begin as a theory; it can grow out of what a person keeps doing. The reflection on 83:14 treats that covering, and the way to polish it, in full.",
+            "bn": "এ আয়াতের আলোচনা সা'দী শেষ করেন গুনাহ নিয়ে এক সাবধানবাণী দিয়ে। গুনাহ একটু একটু করে অন্তর ঢেকে ফেলে। একসময় অন্তরের আলো নিভে যায়, দেখার শক্তি মরে যায়। তখন সত্যকে মনে হয় মিথ্যা, মিথ্যাকে মনে হয় সত্য। তাঁর এ কথা ধরলে, আয়াতের অস্বীকার যে কোনো মতবাদ দিয়েই শুরু হবে, এমন নয়। মানুষ যা করতেই থাকে, তা থেকেও তা জন্মাতে পারে। সেই আবরণ আর তা ঘষে পরিষ্কার করার উপায় নিয়ে বিস্তারিত আছে ৮৩:১৪ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "That brings the verse closer to home than its scene suggests. The surah began with people who take full measure and give less, and 83:4 asked whether they do not think they will be raised. Someone may affirm the Day with the tongue and still close a sale, sign a paper or break a promise as if no one would ever ask about it. Such a person is not the denier of this verse, and the verse should not be turned on him. He may still ask himself what his dealings say.",
+            "bn": "এভাবে দেখলে আয়াতটি আমাদের অনেক কাছে চলে আসে। সূরা শুরু হয়েছিল সেই লোকদের দিয়ে, যারা নেওয়ার সময় পুরো মাপে নেয়, দেওয়ার সময় কম দেয়। ৮৩:৪ আয়াতে প্রশ্ন ছিল, তারা কি ভাবে না যে তাদের আবার ওঠানো হবে? কেউ মুখে আখিরাত মেনেও এমনভাবে বেচাকেনা করতে পারে, কাগজে সই দিতে পারে, কথা ভাঙতে পারে, যেন এ নিয়ে কেউ কোনোদিন প্রশ্নই করবে না। সে এ আয়াতের অস্বীকারকারী নয়, আয়াত টেনে তাকে তা বলাও ঠিক নয়। তবে নিজেকে সে জিজ্ঞেস করতে পারে, তার লেনদেন কী সাক্ষ্য দিচ্ছে।"
+          },
+          {
+            "en": "There is a small mercy hidden in the word kuntum, you used to. On that Day it closes a life that can no longer be changed. Said by a living person about himself, it can mean the opposite: I used to cheat, I used to mock, I used to put the reckoning out of my mind, and I stopped. Repentance turns a present habit into a past one while there is still a present to live in. The verse lets us hear the sentence early, so that we need not hear it there.",
+            "bn": "কুনতুম বা 'তোমরা করতে' কথাটার ভেতরে ছোট্ট এক রহমতও খুঁজে পাওয়া যায়। সেদিন এ কথা এমন এক জীবনের উপর দাঁড়ি টেনে দেয়, যা আর বদলানো যাবে না। কিন্তু জীবিত কেউ যখন নিজের সম্পর্কে এমন কথা বলে, মানেটা উল্টে যেতে পারে: একসময় ঠকাতাম, একসময় উপহাস করতাম, হিসাবের কথা মন থেকে সরিয়ে রাখতাম, তারপর থেমেছি। তওবা আজকের অভ্যাসকে অতীত বানিয়ে দেয়, যতক্ষণ হাতে একটা আজ আছে। আয়াতটি আমাদের বাক্যটা আগেভাগে শুনিয়ে দেয়, যাতে সেখানে গিয়ে আর শুনতে না হয়।"
+          }
+        ]
+      }
+    ]
+  },
   "83:18": {
     "sections": [
       {
