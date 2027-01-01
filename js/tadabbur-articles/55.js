@@ -619,6 +619,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "After the Reckoning, a Bowing",
+          "bn": "হিসাবের পরে সিজদা"
+        },
+        "p": [
+          {
+            "en": "Wa-n-najmu wa-sh-shajaru yasjudan: and the najm and the trees prostrate. The verse is three Arabic words, and it follows three others, about the sun and the moon, that have no verb at all (55:5). Here there is a verb, and it comes last. The listener hears first who is meant and only then what they do. To whom they prostrate is left unsaid, and at-Tabari, as-Sa'di and the Muyassar all supply it: to Allah, their Lord.",
+            "bn": "ওয়ান-নাজমু ওয়াশ-শাজারু ইয়াসজুদান: আর নাজম ও গাছপালা সিজদা করে। আরবিতে আয়াতটি তিন শব্দের। ঠিক আগের আয়াতেও তিন শব্দ, সূর্য ও চাঁদ নিয়ে, তবে সেখানে কোনো ক্রিয়াই নেই (৫৫:৫)। এখানে ক্রিয়া আছে, আর তা এসেছে সবার শেষে। শ্রোতা আগে শোনেন কাদের কথা হচ্ছে, তারপর শোনেন তারা কী করে। কাকে সিজদা করে, আয়াতে তা বলা নেই। তাবারী, সা'দী ও মুয়াসসার তিনজনই তা জানিয়ে দেন: আল্লাহকে, তাদের রবকে।"
+          },
+          {
+            "en": "The surah is still counting what comes from the Most Merciful, and in the next verse it will raise the sky and set down the balance (55:7). Two questions meet a reader here. What is the najm? And how does such a thing, or a tree, prostrate? The commentators differ over both. This page gives their answers under the names of those who held them, and it adds no choice of its own.",
+            "bn": "সূরাটি তখনো পরম দয়াময়ের দান গুনে চলেছে। পরের আয়াতেই আসবে উঁচু করা আকাশ আর স্থাপন করা মানদণ্ডের কথা (৫৫:৭)। এখানে পাঠকের সামনে দুটি প্রশ্ন দাঁড়ায়। নাজম কী? আর এমন কিছু, কিংবা একটা গাছ, সিজদা করে কীভাবে? দুই প্রশ্নেই তাফসীরকারদের মত আলাদা। যাঁর যে জবাব, এ পাতায় তা তাঁর নামেই থাকল। নিজের তরফ থেকে কোনো বাছাই এখানে যোগ করা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Plant Without a Stem",
+          "bn": "যে উদ্ভিদের কাণ্ড নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins with what is agreed: shajar is whatever stands on a stem. The dispute is over najm. Some took it as a plant, whatever comes up from the earth and spreads over it without a stem, such as herbs. He brings Ibn 'Abbas (RA), what is spread over the earth; Sa'id, everything that goes along the ground as a covering; as-Suddi, the plants of the earth; and Sufyan, that which has no stem. Ibn Kathir has the same list with fuller names, Sa'id ibn Jubayr and Sufyan ath-Thawri.",
+            "bn": "তাবারী শুরু করেন যেখানে সবাই একমত সেখান থেকে: যা কাণ্ডের ওপর দাঁড়ায় তা-ই শাজার। মতভেদ নাজম নিয়ে। একদল একে উদ্ভিদ ধরেছেন, যা মাটি ফুঁড়ে ওঠে আর কাণ্ড ছাড়াই মাটির ওপর ছড়িয়ে যায়, যেমন শাকপাতা। তিনি ইবন আব্বাস (রাঃ)-এর কথা আনেন: যা মাটির ওপর বিছানো থাকে। সাঈদ বলেন, যা কিছু বিছানার মতো মাটির সঙ্গে চলে। সুদ্দী বলেন, জমিনের উদ্ভিদ। সুফিয়ান বলেন, যার কাণ্ড নেই। ইবন কাসীরের তালিকাও এটাই, নামগুলো শুধু আরও পুরো: সাঈদ ইবন জুবাইর ও সুফিয়ান সাওরী।"
+          },
+          {
+            "en": "Al-Qurtubi reports the same from Ibn 'Abbas (RA) and others, and derives the word from najama, yanjumu: a thing appeared and came up. He supports the plant with poetry. Ibn 'Abbas, he says, recited a line of Safwan ibn Asad at-Tamimi in which a kindred verb is used of a wide plain and its thorn trees. Then comes Zuhayr, describing water \"crowned with the roots of the najm\" (our translation) and woven by the south wind. A star has no roots, so in that line the word can only be something growing.",
+            "bn": "কুরতুবীও ইবন আব্বাস (রাঃ) ও অন্যদের থেকে একই অর্থ আনেন। শব্দটির মূল তিনি দেখান নাজামা, ইয়ানজুমু ক্রিয়ায়: কোনো কিছু প্রকাশ পেল, উঠে এল। উদ্ভিদ অর্থের পক্ষে তিনি কবিতাও আনেন। তাঁর বর্ণনায় ইবন আব্বাস সাফওয়ান ইবন আসাদ তামীমীর একটি চরণ আবৃত্তি করেছিলেন, যেখানে একই মূলের এক ক্রিয়া এসেছে বিস্তীর্ণ এক প্রান্তর আর তার কাঁটাগাছ নিয়ে। এরপর আসেন যুহাইর। তিনি এমন পানির কথা বলেন যা \"নাজমের শিকড়ে মুকুট পরা\" (আমাদের অনুবাদ), যাকে বুনে দেয় দখিনা বাতাস। তারার তো শিকড় থাকে না। কাজেই ওই চরণে শব্দটির মানে মাটিতে জন্মানো কিছুই হতে পারে।"
+          },
+          {
+            "en": "Al-Baghawi gives this meaning first: najm is a plant that has no stem, and shajar is what has a stem and remains through the winter. Ma'arif al-Qur'an mentions only this meaning. For it, najm is plants having no stem, and shajar is any tree with a trunk, twigs and branches. Read so, the verse looks down and then up a little: from what lies flat on the soil to what rises above it, with the whole green earth between the two words.",
+            "bn": "বাগাভী এ অর্থটিই আগে দেন: নাজম হলো কাণ্ডহীন উদ্ভিদ, আর শাজার হলো যার কাণ্ড আছে এবং যা শীতেও টিকে থাকে। মাআরিফুল কুরআন শুধু এ অর্থটিরই উল্লেখ করে। তার কাছে নাজম মানে কাণ্ড ছাড়া উদ্ভিদ, আর শাজার মানে গুঁড়ি ও ডালপালাওয়ালা যেকোনো গাছ। এভাবে পড়লে আয়াতের দৃষ্টি প্রথমে নিচে, তারপর একটু ওপরে। মাটিতে লেপটে থাকা লতা থেকে মাথা তোলা গাছ, দুই শব্দের মাঝে জমিনের সবটুকু সবুজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Star Overhead",
+          "bn": "নাকি মাথার ওপরের তারা"
+        },
+        "p": [
+          {
+            "en": "The second group looked up. At-Tabari gives Mujahid, through Ibn Abi Najih: the star of the sky. He gives the same from Qatada, and from al-Hasan through Qatada. Al-Qurtubi names al-Hasan and Mujahid for it, and al-Baghawi quotes Mujahid: the najm is the kawkab, the heavenly body. As-Sa'di mentions no other meaning. He writes simply, the stars of the sky and the trees of the earth, so that in his gloss the two words stand for the two places.",
+            "bn": "দ্বিতীয় দলের চোখ আকাশে। তাবারী ইবন আবী নাজীহের সূত্রে মুজাহিদের কথা আনেন: আকাশের তারা। কাতাদা থেকেও তিনি এটাই আনেন, আর কাতাদার সূত্রে হাসান থেকেও। কুরতুবী এ মতে হাসান ও মুজাহিদের নাম নেন। বাগাভী মুজাহিদকে উদ্ধৃত করেন: নাজম হলো কাওকাব, মানে নক্ষত্র। সা'দী অন্য কোনো অর্থের কথা তোলেনই না। তিনি সোজা লেখেন, আকাশের তারাগুলো আর জমিনের গাছপালা। তাঁর ব্যাখ্যায় দুটি শব্দ তাই দুটি জায়গার হয়ে দাঁড়ায়।"
+          },
+          {
+            "en": "The noun is singular, yet as-Sa'di and the Muyassar both write stars. Al-Qurtubi closes his note with a line of verse, quoted from Muhammad ibn Yazid, in which one najm stands for many. The reflection on 53:1 tells of a line about a night of counting stars, and explains how the same root, coming up, gave the star its name. So the word alone does not decide the matter. A shoot comes up, and a star comes up, and Arabic calls each of them najm.",
+            "bn": "শব্দটি একবচন, অথচ সা'দী ও মুয়াসসার দুজনেই লেখেন তারাগুলো। কুরতুবী তাঁর আলোচনা শেষ করেন মুহাম্মাদ ইবন ইয়াযীদের আবৃত্তি করা এক চরণ দিয়ে, যেখানে এক নাজম মানে অনেক তারা। রাতভর তারা গোনার এক চরণের কথা আছে ৫৩:১ আয়াতের আলোচনায়। একই মূল, মানে উঠে আসা, কীভাবে তারার নাম হলো তা-ও সেখানে বলা আছে। তাই শুধু শব্দ দেখে ফয়সালা হয় না। অঙ্কুর উঠে আসে, তারাও উঠে আসে, আর আরবি দুটিকেই বলে নাজম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Listens Near, One Far",
+          "bn": "কেউ শোনেন কাছে, কেউ দূরে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari chooses the plant, and his reason is the word standing next to it. The trees are joined to the najm, so the likelier sense is that what stands on a stem and what does not stand on a stem both prostrate to Allah. He then says what this amounts to: all things, in their different forms, prostrate to Him from among His creation. That, he judges, is closer to the meaning of the sentence than anything else.",
+            "bn": "তাবারী বেছে নেন উদ্ভিদকে। তাঁর যুক্তি পাশের শব্দটি। নাজমের সঙ্গে জুড়ে দেওয়া হয়েছে গাছকে। কাজেই বেশি মানানসই অর্থ হলো, যা কাণ্ডে ভর দিয়ে দাঁড়ায় আর যা দাঁড়ায় না, দুটিই আল্লাহকে সিজদা করে। এতে কী দাঁড়াল, তা-ও তিনি বলে দেন: আল্লাহর সৃষ্টির সব জিনিস, যার গড়ন যেমনই হোক, তাঁকে সিজদা করে। তাঁর বিচারে বাক্যটির অর্থের সঙ্গে এটাই সবচেয়ে বেশি মেলে।"
+          },
+          {
+            "en": "Ibn Kathir reports that choice, asks Allah's mercy on the one who made it, and then leans the other way. The star, he says, is the more evident sense, and Allah knows best. His witness is another verse, 22:18, where the stars and the trees are both named among those that prostrate. One scholar listens to the neighbouring word, the other to a parallel passage. The Muyassar keeps both doors open: the stars in the sky, or the stemless plant that comes up from the earth.",
+            "bn": "ইবন কাসীর এ পছন্দের কথা জানান, যিনি বেছেছেন তাঁর জন্য রহমতের দোয়া করেন, তারপর নিজে ঝোঁকেন অন্য দিকে। তাঁর কথায়, তারার অর্থটিই বেশি স্পষ্ট, আর আল্লাহই ভালো জানেন। তাঁর সাক্ষী আরেকটি আয়াত, ২২:১৮, যেখানে সিজদাকারীদের মধ্যে তারা ও গাছ দুয়েরই নাম আছে। একজন কান পাতেন পাশের শব্দে, অন্যজন একই রকম আরেক আয়াতে। মুয়াসসার দুটি দরজাই খোলা রাখে: আকাশের তারা, অথবা মাটি থেকে ওঠা কাণ্ডহীন উদ্ভিদ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Shade That Turns With Them",
+          "bn": "সঙ্গে সঙ্গে ঘোরে যে ছায়া"
+        },
+        "p": [
+          {
+            "en": "How, then, do they prostrate? At-Tabari answers that the prostration of their shadows is meant, and cites 13:15, where shadows bow in the mornings and the late afternoons. He brings Abu Razin and Sa'id, who both said that their shadow is their prostration. Al-Qurtubi gives this from ad-Dahhak, and az-Zajjaj in nearly the same terms: it is the turning of the shade along with them. Al-Baghawi agrees. He and az-Zajjaj both point to 16:48, on shadows that incline.",
+            "bn": "তাহলে সিজদাটা হয় কীভাবে? তাবারীর জবাব, এখানে তাদের ছায়ার সিজদা বোঝানো হয়েছে। তিনি ১৩:১৫ আয়াত আনেন, যেখানে সকালে ও বিকেলে ছায়ারা নত হয়। সঙ্গে আনেন আবু রাযীন ও সাঈদের কথা। দুজনেই বলেছেন, তাদের ছায়াই তাদের সিজদা। কুরতুবী এ কথা আনেন দাহহাক থেকে, আর যাজ্জাজ থেকে প্রায় একই ভাষায়: সিজদা হলো তাদের সঙ্গে ছায়ার ঘুরে যাওয়া। বাগাভীও একমত। তিনি ও যাজ্জাজ দুজনেই ইশারা করেন ১৬:৪৮ আয়াতের দিকে, যেখানে ছায়ার হেলে পড়ার কথা আছে।"
+          },
+          {
+            "en": "Al-Farra' puts the movement in the plants themselves. Their prostration, in al-Qurtubi's report, is that they face the sun when it rises and then lean with it until the shade breaks. Whether the shadow bows or the thing that casts it is an old question, and the reflections on 16:48 and 13:15 set out who said what. On this verse the two answers stand together in one passage of al-Qurtubi, and he does not rank them.",
+            "bn": "ফাররা নড়াচড়াটা দেখেন খোদ উদ্ভিদের মধ্যে। কুরতুবীর বর্ণনায় তাঁর কথা হলো, তাদের সিজদা মানে সূর্য উঠলে গাছগুলো তার দিকে মুখ করে, তারপর তার সঙ্গে হেলতে থাকে, যতক্ষণ না ছায়া ভেঙে আসে। সিজদা করে ছায়া, নাকি ছায়া যার সে, প্রশ্নটা পুরোনো। কে কী বলেছেন, তা আছে ১৬:৪৮ ও ১৩:১৫ আয়াতের আলোচনায়। এ আয়াতে কুরতুবী দুটি জবাবই একই জায়গায় পাশাপাশি রাখেন, কোনোটিকে আগে-পিছে করেন না।"
+          },
+          {
+            "en": "Mujahid's answer has come down in three forms. In at-Tabari he says that they prostrate morning and evening. In al-Qurtubi the star's prostration is the turning of its shadow, and al-Mahdawi is cited there for the statement that at-Tabari chose this. In al-Baghawi it is the star's rising. At-Tabari's own pages do choose the shadow, though for him the najm is a plant. None of the commentaries read here tries to fit the three together, and they are left here as they were handed down.",
+            "bn": "মুজাহিদের জবাব পৌঁছেছে তিন রকমে। তাবারীতে তিনি বলেন, দুটিই সকালে ও সন্ধ্যায় সিজদা করে। কুরতুবীতে তারার সিজদা হলো তার ছায়ার ঘোরা, আর সেখানে মাহদাভীর বরাতে বলা আছে যে তাবারীর পছন্দও এটি। বাগাভীতে সিজদা মানে তারার উদয়। তাবারীর নিজের কিতাবে ছায়ার কথাই বেছে নেওয়া আছে, তবে তাঁর কাছে নাজম হলো উদ্ভিদ। এখানে পড়া কোনো তাফসীর তিনটি কথা মেলানোর চেষ্টা করেনি। যেভাবে এসেছে, সেভাবেই এখানে রাখা হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Surrender Is the Root Sense",
+          "bn": "সিজদার গোড়ায় আত্মসমর্পণ"
+        },
+        "p": [
+          {
+            "en": "Other answers do not look for a movement. An-Nahhas, in al-Qurtubi, goes back to the language: sujud at its root is surrender and yielding to Allah. From everything lifeless it is surrender to His command; from living creatures it is that too, and it can also be the prostration of prayer. Al-Qurtubi relays from al-Qushayri that sujud is humility, and that what is meant here is the marks of having been brought into being. To be made, on that view, is already to be bowed.",
+            "bn": "অন্য কিছু জবাব কোনো নড়াচড়া খোঁজে না। কুরতুবীর বর্ণনায় নাহহাস ফিরে যান ভাষার কাছে। সিজদার মূল অর্থ আল্লাহর কাছে আত্মসমর্পণ, তাঁকে মেনে নেওয়া। প্রাণহীন সবকিছুর সিজদা হলো তাঁর হুকুমের কাছে নিজেকে সঁপে দেওয়া। প্রাণীর বেলায়ও তা-ই, তবে তাদের ক্ষেত্রে নামাযের সিজদাও হতে পারে। কুশাইরী থেকে কুরতুবী আনেন, সিজদা মানে বিনয়, আর এখানে বোঝানো হয়েছে সৃষ্ট হওয়ার চিহ্নগুলো। এ মতে, যাকে সৃষ্টি করা হয়েছে সে তো নত হয়েই আছে।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar use warmer verbs. Stars and trees know their Lord, they write, and prostrate to Him, and yield to the work He has given them for the good and the benefit of His servants. Ma'arif al-Qur'an describes that work: every tree, plant and creeper, with its leaves and fruits, has an assigned task for mankind and does not stray from it. It calls this an obedience without choice, unlike that of humans and jinn. The reflection on 22:18 sets out those two kinds.",
+            "bn": "সা'দী ও মুয়াসসারের ভাষায় উষ্ণতা বেশি। তাঁরা লেখেন, তারা ও গাছপালা তাদের রবকে চেনে, তাঁকে সিজদা করে, আর তাঁর বান্দাদের কল্যাণ ও উপকারের জন্য যে কাজে তিনি তাদের লাগিয়েছেন তা মেনে নেয়। কাজটা কী, মাআরিফুল কুরআন তা বলে। প্রতিটি গাছ, চারা ও লতা, পাতা আর ফলসহ, মানুষের উপকারে একটি নির্দিষ্ট দায়িত্ব পেয়েছে, আর তা থেকে একটুও সরে না। মাআরিফ একে বলে এমন আনুগত্য যাতে বেছে নেওয়ার সুযোগ নেই। মানুষ ও জিনের আনুগত্য আলাদা। এই দুই রকমের কথা ২২:১৮ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "A further pair of answers comes through al-Mawardi, in al-Qurtubi, with no name attached: the star prostrates by setting, and the tree in that its fruit can be picked. Here the two bow in two different ways, and the tree's way is something people can taste. It sits well in a surah that is counting favours and will soon name fruit and date palms (55:11). That link is this page's own remark; al-Qurtubi only hands on the saying.",
+            "bn": "আরেক জোড়া জবাব কুরতুবী আনেন মাওয়ার্দীর সূত্রে, কারও নাম ছাড়াই: তারার সিজদা তার অস্ত যাওয়া, আর গাছের সিজদা হলো, তার ফল পেড়ে নেওয়া যায়। এখানে দুজনের নত হওয়ার ধরন দুই রকম, আর গাছেরটা মানুষ মুখে দিয়ে স্বাদ নিতে পারে। যে সূরা নিয়ামত গুনছে আর একটু পরেই ফল ও খেজুরগাছের নাম নেবে (৫৫:১১), তার সঙ্গে কথাটা ভালোই মানায়। এ যোগসূত্র অবশ্য এ পাতার নিজের মন্তব্য। কুরতুবী শুধু উক্তিটি পৌঁছে দিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Bows Cannot Be Worshipped",
+          "bn": "যে নিজেই নত, সে উপাস্য নয়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a saying that draws a conclusion from the verse: all of this is subjected to Allah, so do not worship the star, as some people worshipped stars and many worshipped trees. What is itself prostrating cannot be the one prostrated to. The warning is about an act, and it is addressed to whoever hears it. The verse names no people, and it licenses no contempt or harm towards any living person or community.",
+            "bn": "কুরতুবী একটি উক্তি এনেছেন, যা আয়াতটি থেকে একটি সিদ্ধান্ত টানে: এ সবই আল্লাহর অধীন, কাজেই তারার উপাসনা কোরো না, যেমন কিছু লোক তারার উপাসনা করেছে আর অনেকে করেছে গাছের। যে নিজেই সিজদায়, তাকে সিজদা করা চলে না। সতর্কবাণীটি একটি কাজ নিয়ে, আর যে শোনে তাকেই বলা। আয়াতে কোনো জাতির নাম নেই। জীবিত কোনো মানুষ বা সম্প্রদায়কে তুচ্ছ করার বা ক্ষতি করার কোনো অনুমতিও আয়াতটি দেয় না।"
+          },
+          {
+            "en": "Qatada widens the point, in at-Tabari's report on this verse: whatever Allah has sent down from the sky of His creation, He has made it serve Him, willingly or unwillingly. At-Tabari gives the same from al-Hasan. Both men took the najm to be the star, yet the sentence reaches past any single star. Whichever meaning of the word a reader holds, the thing named is a servant, and looking at it with wonder should lead on to the One it serves.",
+            "bn": "এ আয়াতে তাবারীর আনা বর্ণনায় কাতাদা কথাটা আরও বড় করেন: আল্লাহ তাঁর সৃষ্টির যা কিছু আকাশ থেকে নামিয়েছেন, তাকেই তাঁর বান্দা বানিয়েছেন, সে খুশিতে হোক বা অনিচ্ছায়। হাসান থেকেও তাবারী একই কথা আনেন। দুজনেই নাজম বলতে তারা বুঝেছেন, তবু কথাটা কোনো একটি তারায় আটকে থাকে না। পাঠক শব্দটির যে অর্থই নিন, যার নাম নেওয়া হলো সে একজন বান্দা। তাকে দেখে মুগ্ধ হলে সেই মুগ্ধতার পৌঁছানোর কথা তাঁর কাছে, যাঁর সে বান্দা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Dual Verb for Two Crowds",
+          "bn": "দুই দলের জন্য দ্বিবচন"
+        },
+        "p": [
+          {
+            "en": "Yasjudan is dual: the two of them prostrate. At-Tabari passes on a note about this, since each noun stands for a whole crowd. Al-Farra' said that when the Arabs join two groups that are not people, such as lote trees and palms, they give them one singular verb, and that this is most of their speech, while the dual is allowed. The verse uses the dual. A little later the surah will turn to two listeners and ask them, in the dual, which favour they deny (55:13).",
+            "bn": "ইয়াসজুদান দ্বিবচন: তারা দুজন সিজদা করে। অথচ দুটি শব্দের প্রতিটিই পুরো একটি দলকে বোঝায়। তাবারী তাই এ নিয়ে একটি কথা পৌঁছে দেন। ফাররা বলেছেন, মানুষ নয় এমন দুটি দলকে আরবরা যখন একসঙ্গে জোড়ে, যেমন কুলগাছ ও খেজুরগাছ, তখন দুটির জন্য একবচনের একটি ক্রিয়াই আনে। তাদের বেশির ভাগ কথা এ রকমই, তবে দ্বিবচনও চলে। আয়াতে এসেছে দ্বিবচন। একটু পরেই সূরাটি দুই শ্রোতার দিকে ফিরবে, আর দ্বিবচনেই জিজ্ঞেস করবে, কোন নিয়ামত তারা অস্বীকার করে (৫৫:১৩)।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Trees That Answer a Pilgrim",
+          "bn": "হাজীর ডাকে গাছের সাড়া"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse. A general narration, not spoken about it, also sets trees beside a worshipper. On the pilgrim's call of labbayk, Ibn Majah (2921) records from Sahl ibn Sa'd (RA) that the Messenger of Allah ﷺ said: \"There is no (pilgrim) who recites the Talbiyah but that which is to his right and left also recites it, rocks and trees and hills, to the farthest ends of the earth in each direction, from here and from there.\" Ibn Majah gives no grading with it.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। একটি সাধারণ বর্ণনা আছে, এ আয়াত নিয়ে বলা নয়, তবে সেখানেও ইবাদতকারীর পাশে গাছের কথা আসে। হাজীদের লাব্বাইক ডাক নিয়ে ইবন মাজাহ (২৯২১) সাহল ইবন সা'দ (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"যে কেউ তালবিয়া পাঠ করে, তার ডানে ও বাঁয়ে যত পাথর, গাছ ও মাটির ঢেলা আছে সবই তালবিয়া পাঠ করে, এদিকে ও ওদিকে জমিনের শেষ সীমা পর্যন্ত।\" (আমাদের অনুবাদ) ইবন মাজাহ এর সঙ্গে কোনো মান উল্লেখ করেননি।"
+          },
+          {
+            "en": "Plants and trees, as Ma'arif al-Qur'an puts it, obey without a choice. A human being has been given that choice, and can use it today. At the next prayer, stay in sujud a little longer than habit allows, and remember that the forehead on the ground has company. The reflection on 96:19 carries the narration on how near a servant is in that posture. Then, on the way home, let the first tree you pass turn your tongue to praising the Lord you both serve.",
+            "bn": "মাআরিফুল কুরআনের ভাষায়, গাছপালার আনুগত্যে বেছে নেওয়ার সুযোগ নেই। মানুষকে সে সুযোগ দেওয়া হয়েছে, আর তা আজই কাজে লাগানো যায়। পরের নামাযে সিজদায় অভ্যাসের চেয়ে একটু বেশি সময় থাকুন। মনে রাখুন, মাটিতে রাখা কপালটি একা নয়। ওই অবস্থায় বান্দা তার রবের কত কাছে থাকে, সে বর্ণনা আছে ৯৬:১৯ আয়াতের আলোচনায়। তারপর ঘরে ফেরার পথে প্রথম যে গাছটি চোখে পড়ে, তাকে দেখে জিহ্বায় আনুন সেই রবের প্রশংসা, যাঁর বান্দা আপনারা দুজনেই।"
+          }
+        ]
+      }
+    ]
+  },
   "55:7": {
     "sections": [
       {

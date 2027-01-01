@@ -78821,6 +78821,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A scale grows light one ignored sign at a time; take what Allah shows you today seriously, and put something in the pan while it is still open.",
     "lessonBn": "একেকটা নিদর্শন উপেক্ষা করতে করতেই পাল্লা হালকা হয়। আল্লাহ আজ যা দেখাচ্ছেন তা গুরুত্ব দিয়ে নিন, আর পাল্লা খোলা থাকতেই তাতে কিছু রাখুন।"
+  },
+  "55:6": {
+    "reflectionEn": "After the sun and the moon, and before the raised sky, the surah names a word with two homes: najm, a plant that spreads close to the ground, or a star. Beside it stand the trees. Then a single verb covers them both: they prostrate. I walk past grass and trees every day and have hardly ever thought of them as worshippers. The verse does not explain to me how they do it. It tells me that they do, and it says so among the gifts of the Most Merciful. I have been given a forehead, a choice, and a call to prayer five times a day. When I put my head down tonight, I will not be starting something new. I will be joining what was already bowing.",
+    "reflectionBn": "সূর্য আর চাঁদের পরে, উঁচু আকাশের আগে, সূরাটি এমন এক শব্দ আনে যার দুটি ঠিকানা। নাজম মানে মাটি ঘেঁষে ছড়িয়ে থাকা লতাগুল্ম, আবার নাজম মানে তারা। তার পাশে আছে গাছপালা। তারপর একটিমাত্র ক্রিয়া দুটিকেই জড়িয়ে নেয়: সিজদা করে। ঘাস আর গাছের পাশ দিয়ে আমি রোজ হেঁটে যাই, অথচ তাদের ইবাদতকারী বলে প্রায় কখনোই ভাবিনি। কীভাবে এরা সিজদা করে, আয়াতটি আমাকে তা বুঝিয়ে বলে না। শুধু জানায় যে করে, আর জানায় পরম দয়াময়ের দেওয়া নিয়ামতগুলোর মাঝখানে। আমাকে দেওয়া হয়েছে একটা কপাল, বেছে নেওয়ার ক্ষমতা, আর দিনে পাঁচবার নামাযের ডাক। আজ রাতে যখন মাথা নামাব, নতুন কিছু শুরু করব না। যারা আগে থেকেই নত, তাদের সঙ্গে গিয়ে যোগ দেব।",
+    "pointsEn": [
+      "Which tree or patch of green do I pass every day without once remembering the One it bows to?",
+      "If plants and trees submit without being asked twice, what am I still arguing about with my Lord?",
+      "Is my forehead on the ground in prayer while my heart is standing somewhere else?",
+      "When I do not understand how something in the Qur'an happens, can I believe it and leave the how to Allah?",
+      "What in creation do I admire so much that I forget it is a servant, as I am?"
+    ],
+    "pointsBn": [
+      "কোন গাছ বা কোন সবুজের পাশ দিয়ে আমি রোজ যাই, অথচ একবারও মনে করি না সে কার সামনে নত?",
+      "গাছপালা যদি দ্বিতীয়বার বলার অপেক্ষা না করেই মেনে নেয়, তবে আমার রবের সঙ্গে আমি এখনো কী নিয়ে তর্ক করছি?",
+      "নামাযে কপাল যখন মাটিতে, আমার মন কি তখন অন্য কোথাও দাঁড়িয়ে থাকে?",
+      "কুরআনের কোনো কথা কীভাবে ঘটে তা না বুঝলে আমি কি কথাটা বিশ্বাস করে 'কীভাবে'টা আল্লাহর ওপর ছেড়ে দিতে পারি?",
+      "সৃষ্টির কোন জিনিসে আমি এত মুগ্ধ যে ভুলে যাই, সেও আমার মতোই এক বান্দা?"
+    ],
+    "lessonEn": "Let the plants and trees you pass remind you that creation already bows to Allah, and take your own place among those who prostrate, willingly and with your heart present.",
+    "lessonBn": "চলার পথের গাছপালা আপনাকে মনে করিয়ে দিক, সৃষ্টিজগৎ আগে থেকেই আল্লাহর সামনে নত। সিজদাকারীদের মাঝে আপনিও নিজের জায়গাটি নিন, খুশি মনে, অন্তর হাজির রেখে।"
   }
 };
 
