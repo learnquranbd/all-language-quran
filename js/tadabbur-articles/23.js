@@ -5591,6 +5591,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "23:67": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words, One Portrait",
+          "bn": "চার শব্দে একটা ছবি"
+        },
+        "p": [
+          {
+            "en": "This verse does not begin a new sentence. In 23:66 the deniers were told that the verses had been recited to them and that they kept turning back on their heels. Now four words show what they were like as they did it: mustakbirina bihi samiran tahjurun, in arrogance regarding it, conversing by night, speaking evil. Al-Qurtubi notes that mustakbirina is a hal, a word for the state someone is in while acting. The reflection on 23:66 tells of the retreat itself; here we stay with the portrait.",
+            "bn": "এ আয়াতে নতুন কোনো বাক্য শুরু হয়নি। ২৩:৬৬ আয়াতে অস্বীকারকারীদের বলা হয়েছিল, আয়াত তাদের পড়ে শোনানো হতো আর তারা গোড়ালির ভরে পিছু হটত। তখন তাদের হাল কেমন ছিল, এবার চারটি শব্দে তা দেখা যায়: মুসতাকবিরীনা বিহি সামিরান তাহজুরূন, তা নিয়ে অহংকার করে, রাত জেগে গল্প করে, মন্দ কথা বলে। কুরতুবী বলেন, মুসতাকবিরীনা এখানে হাল, মানে কাজ করার সময় কে কোন অবস্থায় আছে তা জানানোর শব্দ। পিছু হটার কথা আছে ২৩:৬৬ আয়াতের আলোচনায়। এখানে আমরা থাকব ছবিটা নিয়ে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an reads the verse as an explanation. It names the causes of their aversion to Allah's verses, and there are three: pride in being the neighbours and caretakers of the sanctuary, a preoccupation with story-telling that left little interest in the divine message, and foolish, unseemly talk about the Prophet ﷺ. None of the three is an argument against the Qur'an. One is a feeling about themselves, one is a way of filling the evening, and one is a habit of the tongue. A plain message can go unheard for reasons as ordinary as these.",
+            "bn": "মাআরিফুল কুরআনের মতে আয়াতটি কারণ জানাচ্ছে: আল্লাহর আয়াতের প্রতি তাদের এত অনীহা কেন। কারণ তিনটি। হারামের প্রতিবেশী ও দেখভালকারী হওয়ার গর্ব। গল্পগুজবে এমন ডুবে থাকা যে আল্লাহর বাণীতে আর আগ্রহ থাকে না। আর নবী ﷺ সম্পর্কে বাজে, অশোভন কথা। খেয়াল করুন, তিনটির একটিও কুরআনের বিরুদ্ধে যুক্তি নয়। একটা হলো নিজেদের নিয়ে এক অনুভূতি, একটা সন্ধ্যা কাটানোর ধরন, আরেকটা জিহ্বার অভ্যাস। এমন মামুলি কারণেও পরিষ্কার একটা বাণী না-শোনা থেকে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An \"It\" Left Unnamed",
+          "bn": "'তা' বলতে কী, বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "They were arrogant bihi, regarding it or because of it. The verse does not say what it is, so the commentators ask. At-Tabari gives one answer: Allah's sanctuary, the Haram. They were saying, no one will prevail over us in it, because we are the people of the Haram. He brings this reading from Ibn 'Abbas (RA), al-Hasan, Sa'id ibn Jubayr, Qatadah and ad-Dahhak, while Mujahid says Makkah, the town. As-Sa'di reports it as what the commentators have said, the House or the Haram, and the Muyassar goes the same way.",
+            "bn": "তারা অহংকার করত বিহি, মানে তা নিয়ে বা তার কারণে। সেই 'তা' কী, আয়াত খুলে বলেনি। তাই তাফসীরকারেরা প্রশ্নটা তোলেন। তাবারীর উত্তর একটাই: আল্লাহর হারাম। তারা বলত, এখানে কেউ আমাদের উপর জয়ী হতে পারবে না, কারণ আমরা হারামের লোক। এ ব্যাখ্যা তিনি এনেছেন ইবন আব্বাস (রাঃ), হাসান, সাঈদ ইবন জুবাইর, কাতাদা ও দাহহাক থেকে। মুজাহিদ বলেন, মক্কা শহর। সা'দী একে মুফাসসিরদের কথা হিসেবেই তুলে ধরেন: কা'বাঘর অথবা হারাম। মুয়াসসারও এ পথেই গেছে।"
+          },
+          {
+            "en": "How can a pronoun point to something never mentioned? Al-Baghawi calls it an allusion to a thing not named, and still holds this the most evident of the views. Al-Qurtubi ascribes it to the majority and gives the reason: the place was so well known that it needed no introduction. Ma'arif al-Qur'an says the bond of Quraysh with the Haram was so close, and their pride in it so great, that naming it was unnecessary. One small word was enough for them to recognise themselves.",
+            "bn": "যার নামই আসেনি, সর্বনাম তার দিকে ইশারা করে কীভাবে? বাগাভী মেনে নেন যে জিনিসটা আগে উল্লেখ করা হয়নি, তবু তাঁর কাছে এ মতটাই সবচেয়ে স্পষ্ট। কুরতুবী একে অধিকাংশের মত বলেন এবং কারণও জানান: জায়গাটা এত পরিচিত যে আলাদা করে চিনিয়ে দিতে হয় না। মাআরিফুল কুরআনের কথায়, হারামের সঙ্গে কুরাইশের সম্পর্ক এত ঘনিষ্ঠ আর তা নিয়ে গর্ব এত বেশি ছিল যে নাম নেওয়ার দরকার পড়েনি। নিজেদের চিনে নিতে ছোট্ট একটা শব্দই তাদের জন্য যথেষ্ট ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Was It the Recitation?",
+          "bn": "নাকি তিলাওয়াতের কথাই বলা?"
+        },
+        "p": [
+          {
+            "en": "Others look back to the line before, where verses are being recited. Al-Qurtubi reports that a group took it to be the Qur'an, in this sense: hearing My verses stirs up pride and insolence in you, so you do not believe in it. He quotes Ibn 'Atiyyah calling this a good view, and then an-Nahhas, who holds the first view more fitting. Al-Baghawi mentions the Qur'an too, and repeats that the first is more evident.",
+            "bn": "অন্যরা তাকান আগের আয়াতের দিকে, যেখানে আয়াত পড়ে শোনানোর কথা আছে। কুরতুবী জানান, একদল 'তা' বলতে কুরআন বুঝেছেন। তখন অর্থ দাঁড়ায়: আমার আয়াত শুনলে তোমাদের মধ্যে অহংকার আর সীমালঙ্ঘন জেগে ওঠে, তাই তোমরা তাতে ঈমান আনো না। তিনি ইবন আতিয়্যার কথা আনেন, যিনি একে ভালো মত বলেছেন। এরপর আনেন নাহহাসের কথা, যাঁর কাছে প্রথম মতটাই বেশি মানানসই। বাগাভীও কুরআনের কথা উল্লেখ করেন, তবে আবার বলেন, প্রথমটা বেশি স্পষ্ট।"
+          },
+          {
+            "en": "Ibn Kathir lays the answers out most fully. If arrogance describes them as they drew back from the truth, scorning it and its people, then it may be the Haram in Makkah, or the Qur'an, or Muhammad ﷺ. In their night talk they called the Qur'an sorcery, poetry or soothsaying, and called him a poet, a soothsayer, a sorcerer, a liar or a madman. All of that is false, Ibn Kathir says; he is the servant of Allah and His Messenger. A further view takes it as the House: they boasted of it and believed themselves its guardians, and they were not.",
+            "bn": "উত্তরগুলো সবচেয়ে গুছিয়ে সাজান ইবন কাসীর। সত্যকে আর সত্যের মানুষকে তুচ্ছ করে পিছু হটার সময় তারা যে অহংকারে ছিল, কথাটা যদি তারই বর্ণনা হয়, তবে 'তা' হতে পারে মক্কার হারাম, কুরআন, অথবা মুহাম্মাদ ﷺ। রাতের আড্ডায় তারা কুরআনকে বলত জাদু, কবিতা, গণকের কথা। আর তাঁকে বলত কবি, গণক, জাদুকর, মিথ্যাবাদী, পাগল। ইবন কাসীর বলেন, এর সবই মিথ্যা; তিনি আল্লাহর বান্দা ও তাঁর রসূল। আরেকটি মতে 'তা' মানে কা'বাঘর। তারা এ ঘর নিয়ে গর্ব করত আর নিজেদের এর অভিভাবক ভাবত, অথচ তারা তা ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Safety Mistaken for Rank",
+          "bn": "নিরাপত্তাকে মর্যাদা ভেবে বসা"
+        },
+        "p": [
+          {
+            "en": "Listen to what they said. We are the people of Allah's Haram and the neighbours of His House, al-Baghawi reports, so no one will prevail over us and we fear no one. He adds what made it sound true: they were safe there while the rest of the people lived in fear. In 29:67 the Qur'an names that safety as Allah's own doing: He made a safe sanctuary while people were being snatched away all around them. What had been given to them as a favour, they were now reciting as a rank.",
+            "bn": "তাদের কথাটা শুনুন। বাগাভীর বর্ণনায় তারা বলত: আমরা আল্লাহর হারামের লোক, তাঁর ঘরের প্রতিবেশী। কেউ আমাদের উপর জয়ী হবে না, আমরা কাউকে ভয়ও করি না। কথাটা কেন সত্যি মনে হতো, সেটাও তিনি বলেন: বাকি মানুষ যখন ভয়ে দিন কাটাত, তারা সেখানে নিরাপদে থাকত। ২৯:৬৭ আয়াতে কুরআন জানায়, এই নিরাপত্তা আল্লাহরই দেওয়া। তিনি এক নিরাপদ হারাম বানিয়েছেন, অথচ চারপাশ থেকে মানুষকে ছিনিয়ে নেওয়া হচ্ছে। যা ছিল অনুগ্রহ, তাকেই তারা নিজেদের মর্যাদা বলে আওড়াচ্ছিল।"
+          },
+          {
+            "en": "As-Sa'di shows where such pride lands: on other people. They held themselves above others because of the House, saying, we are the people of the Haram, so we are better than the rest and higher. The Muyassar too says they were arrogant towards people, without right. Yet 8:34 says they were not its guardians, and that its guardians are only the God-fearing. Nearness to a holy place had turned into a height to look down from.",
+            "bn": "এমন অহংকার গিয়ে পড়ে কার উপর? সা'দী দেখান, অন্য মানুষের উপর। কা'বাঘরের কারণে তারা নিজেদের সবার উপরে রাখত, বলত: আমরা হারামের লোক, তাই আমরা অন্যদের চেয়ে ভালো, অন্যদের চেয়ে উঁচু। মুয়াসসারও বলে, তারা মানুষের সঙ্গে অন্যায়ভাবে অহংকার করত। অথচ ৮:৩৪ আয়াত বলছে, তারা এর অভিভাবক নয়; এর অভিভাবক কেবল মুত্তাকীরাই। পবিত্র জায়গার কাছে থাকাটা হয়ে গিয়েছিল অন্যদের নিচু চোখে দেখার উঁচু আসন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Talk Named After Moonlight",
+          "bn": "চাঁদের আলো থেকে যে আড্ডার নাম"
+        },
+        "p": [
+          {
+            "en": "Samir comes from samar, and al-Qurtubi traces samar to moonlight, the light of the moon as it falls on the trees. People used to talk around the Ka'bah in that light, and so the talk itself took the name. He adds a pleasant detail: the Arabs would sit out in the desert for their night talk, where they could see which stars were rising and which were setting, and this is how they came to know the stars. So the word carries no blame by itself.",
+            "bn": "সামির এসেছে সামার থেকে। কুরতুবীর মতে সামারের গোড়ায় আছে চাঁদের আলো, গাছের উপর যে জোছনা এসে পড়ে। সেই আলোতে লোকে কা'বার চারপাশে বসে গল্প করত, তাই গল্প করাটারই নাম হয়ে গেল সামার। সুন্দর একটা তথ্যও দেন তিনি। আরবরা রাতের আড্ডায় বসত খোলা মরুভূমিতে। কোন তারা উঠছে, কোনটা ডুবছে, সেখান থেকে দেখা যেত। এভাবেই তারা তারাদের চিনেছিল। শব্দটার মধ্যে তাই আপনা থেকে কোনো দোষ নেই।"
+          },
+          {
+            "en": "Why is the word singular when many are meant? At-Tabari answers that it stands in the place of the time, as if to say: you talk so by night. Some of the scholars of Basra, he notes, took it as a singular with a plural meaning, like tifl, child, used for children, and al-Baghawi cites 22:5 for that use. As for the gatherings, Ibn 'Abbas (RA) says they talked around the House, and Ibn Zayd says they played and talked of poetry, soothsaying and things they did not know.",
+            "bn": "মানুষ অনেক, অথচ শব্দটা একবচন কেন? তাবারীর উত্তর: শব্দটা এখানে সময়ের জায়গায় বসেছে, যেন বলা হচ্ছে, তোমরা রাতের বেলায় এমন কথা বলো। তিনি জানান, বসরার কেউ কেউ একে একবচন ধরেও বহুবচনের অর্থ নিয়েছেন, যেমন তিফল, শিশু, শব্দটা শিশুদের বোঝাতেও আসে। বাগাভী এর নজির দেন ২২:৫ আয়াত থেকে। আর আসরগুলো কেমন ছিল? ইবন আব্বাস (রাঃ) বলেন, তারা কা'বাঘরের চারপাশে গল্প করত। ইবন যায়েদ বলেন, তারা খেলাধুলা করত আর কথা বলত কবিতা, গণকের কথা ও এমন সব বিষয় নিয়ে, যা তারা জানত না।"
+          },
+          {
+            "en": "Qatadah hears the boast even in this word. Samir, he says, is a night-talker from the people of the Haram, safe and unafraid, for they used to say: we are the people of the Haram, we have no fear. Al-Qurtubi writes that Quraysh held their night sittings around the Ka'bah in their falsehoods and their unbelief, and that Allah faulted them for that. The blame, then, does not fall on the hour or on the company. It falls on what they brought into the circle.",
+            "bn": "কাতাদা এই শব্দেও সেই বড়াই শুনতে পান। তাঁর মতে সামির হলো হারামের সেই লোক, যে রাত জেগে গল্প করে নিরাপদে, নির্ভয়ে। কারণ তারা বলত: আমরা হারামের লোক, আমাদের ভয় নেই। কুরতুবী লেখেন, কুরাইশ কা'বার চারপাশে রাতের আসর বসাত তাদের বাতিল কথা আর কুফর নিয়ে, আর আল্লাহ সে কারণেই তাদের দোষ ধরেছেন। দোষটা তাহলে রাতের নয়, সঙ্গীদেরও নয়। দোষ হলো সেই জিনিসের, যা তারা আসরে নিয়ে বসত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "To Leave, or to Rave",
+          "bn": "ছেড়ে যাওয়া, নাকি প্রলাপ বকা"
+        },
+        "p": [
+          {
+            "en": "The last word, tahjurun, opens two roads in the reading most reciters follow, and at-Tabari sets them out. One is abandoning: they turned away from the Qur'an, or the House, or the Messenger ﷺ, and cast it off. Ibn 'Abbas (RA) is reported to say that they abandoned the remembrance of Allah and the truth. The other is to speak as a man does when he raves in his sleep: they said things about the Qur'an that have no meaning, falsehood that does it no harm.",
+            "bn": "শেষ শব্দ তাহজুরূন। অধিকাংশ কারীর পাঠে এর দুটি অর্থ হতে পারে, তাবারী দুটোই খুলে বলেন। একটি হলো ছেড়ে যাওয়া: তারা কুরআন, বা কা'বাঘর, বা রসূল ﷺ থেকে মুখ ফিরিয়ে তা পরিত্যাগ করেছিল। ইবন আব্বাস (রাঃ) থেকে বর্ণিত, তারা আল্লাহর যিকির আর সত্যকে ছেড়ে দিয়েছিল। অন্যটি হলো ঘুমের ঘোরে মানুষ যেভাবে প্রলাপ বকে, সেভাবে কথা বলা: কুরআন নিয়ে তারা এমন সব কথা বলত যার কোনো অর্থ নেই, এমন বাতিল কথা যা কুরআনের কোনো ক্ষতি করে না।"
+          },
+          {
+            "en": "Those who hear speech in the word describe it in their own ways. Mujahid: evil talk about the Qur'an. Sa'id ibn Jubayr: they would talk by night, plunging into falsehood. Ibn Zayd: raving, like a sick man who speaks without knowing what he says. At-Tabari notes that explanations have come down with both meanings, leaving and raving, and he lists the voices for each without choosing. The two can easily share an evening. Whoever walks away from the Qur'an still has the hours to fill, and something will fill them.",
+            "bn": "যাঁরা শব্দটায় কথা বলার অর্থ শোনেন, তাঁরা একেকজন একেকভাবে তা বোঝান। মুজাহিদ: কুরআন নিয়ে মন্দ কথা। সাঈদ ইবন জুবাইর: তারা রাত জেগে গল্প করত আর বাতিলে ডুবে থাকত। ইবন যায়েদ: প্রলাপ, যেমন অসুস্থ মানুষ না বুঝে কথা বলে যায়। তাবারী জানান, ছেড়ে যাওয়া আর প্রলাপ বকা, দুই অর্থেই ব্যাখ্যা এসেছে। কার কোন মত তা তিনি সাজিয়ে দেন, কিন্তু কোনোটা বেছে নেন না। একই সন্ধ্যায় দুটোরই জায়গা হতে পারে। কুরআন ছেড়ে যে উঠে যায়, তার হাতে সময়টা তো থেকেই যায়, আর কিছু না কিছু দিয়ে তা ভরে ওঠে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nafi' and the Reading Tuhjirun",
+          "bn": "নাফে'র পাঠ: তুহজিরূন"
+        },
+        "p": [
+          {
+            "en": "There is a second recited form. At-Tabari and al-Baghawi both name Nafi' as reading tuhjirun, with a damma on the ta and a kasra under the jim. It comes from ahjara, to be foul in speech, and at-Tabari explains it so: they talk indecently and say obscene things. He mentions that they used to revile the Messenger of Allah ﷺ, and al-Baghawi adds his Companions. At-Tabari himself prefers tahjurun, since the authorities among the reciters agree on it. Al-Qurtubi sets the two forms side by side and ranks neither.",
+            "bn": "শব্দটির আরেকটি পাঠও আছে। তাবারী ও বাগাভী দুজনেই নাফে'র নাম করে বলেন, তিনি পড়তেন তুহজিরূন, তা-তে পেশ আর জীমে যের দিয়ে। এটি এসেছে আহজারা থেকে, মানে অশ্লীল কথা বলা। তাবারী অর্থ করেন: তারা কথায় অশ্লীলতা করে, নোংরা কথা বলে। তিনি উল্লেখ করেন, তারা আল্লাহর রসূল ﷺ-কে গালি দিত। বাগাভী সঙ্গে তাঁর সাহাবীদের কথাও বলেন। তাবারীর নিজের পছন্দ তাহজুরূন, কারণ নির্ভরযোগ্য কারীরা এতে একমত। কুরতুবী দুটো পাঠ পাশাপাশি রাখেন, কোনোটাকে এগিয়ে দেন না।"
+          },
+          {
+            "en": "Who was the target? At-Tabari brings two short comments from al-Hasan under this form: in one it is My Messenger, in the other the Book of Allah and His Messenger. Al-Qurtubi, from Ibn 'Abbas (RA) and others, joins the two as well: they spoke foolishly and wickedly about the Prophet ﷺ and about the Qur'an. As-Sa'di adds that the deniers urged one another to turn from it, and cites 41:26, where they say: do not listen to this Qur'an, and talk noisily over it. The reflection on 41:26 follows that plan.",
+            "bn": "কথাগুলো ছিল কার বিরুদ্ধে? এই পাঠের আলোচনায় তাবারী হাসানের দুটি ছোট মন্তব্য আনেন। একটিতে আছে: আমার রসূল। অন্যটিতে: আল্লাহর কিতাব ও তাঁর রসূল। কুরতুবীও ইবন আব্বাস (রাঃ) ও অন্যদের সূত্রে দুটোকে এক জায়গায় আনেন: তারা নবী ﷺ আর কুরআন নিয়ে আবোলতাবোল ও মন্দ কথা বলত। সা'দী যোগ করেন, অস্বীকারকারীরা একে অন্যকে কুরআন থেকে মুখ ফেরাতে বলত। তিনি আনেন ৪১:২৬ আয়াত, যেখানে তারা বলে: এ কুরআন শুনো না, এর মধ্যে শোরগোল করো। সেই ফন্দির কথা আছে ৪১:২৬ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the 'Isha Prayer",
+          "bn": "এশার নামাজের পরের সময়টা"
+        },
+        "p": [
+          {
+            "en": "A saying of Ibn 'Abbas (RA), retold in the reflection on 23:66, links the dislike of night talk to the coming down of this verse. Al-Qurtubi explains it: Allah blamed people who talk at night in something other than obedience to Him, either raving or causing harm. He then brings a hadith that concerns prayer times and is not a comment on this verse. Al-Bukhari (568) has it from Abu Barza (RA): \"Allah's Messenger (ﷺ) disliked to sleep before the `Isha' prayer and to talk after it.\"",
+            "bn": "ইবন আব্বাস (রাঃ)-এর একটি কথা ২৩:৬৬ আয়াতের আলোচনায় এসেছে: এ আয়াত নাযিল হওয়ার সঙ্গে রাতের গল্প অপছন্দ হওয়ার সম্পর্ক আছে। কুরতুবী এর অর্থ বুঝিয়ে দেন: আল্লাহ এমন লোকদের নিন্দা করেছেন, যারা রাত জেগে তাঁর আনুগত্যের বাইরের কথা বলে, হয় প্রলাপ বকে, নয় কাউকে কষ্ট দেয়। এরপর তিনি একটি হাদিস আনেন, যা নামাজের সময় নিয়ে, এ আয়াতের ব্যাখ্যা নয়। বুখারী (৫৬৮) তা বর্ণনা করেন আবু বারযা (রাঃ) থেকে: \"রসূলুল্লাহ ﷺ এশার আগে ঘুমানো আর এশার পরে কথাবার্তা বলা অপছন্দ করতেন\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Al-Qurtubi passes on the reasons scholars gave. The prayer has wiped away a person's sins, so he may sleep in safety, and the recording angels have closed the page with worship; idle talk would write another ending. Long talk also risks sleeping through the last part of the night, and sometimes through the dawn prayer. 'Umar (RA), he relays as something reported, would ask people whether they meant to talk through the first of the night and sleep through its end, and tell them to give their recording angels a rest.",
+            "bn": "আলিমরা এর যেসব কারণ বলেছেন, কুরতুবী সেগুলো তুলে ধরেন। নামাজ মানুষের গুনাহ মুছে দিয়েছে, এখন সে নিরাপদে ঘুমাতে পারে। আমল-লেখক ফেরেশতারা তার পাতাটা শেষ করেছেন ইবাদত দিয়ে; বাজে কথা বললে শেষটা হবে অন্য রকম। তাছাড়া বেশি রাত জাগলে রাতের শেষ ভাগের নামাজ ছুটে যাওয়ার ভয় থাকে, কখনো ফজরও। বর্ণিত আছে বলে তিনি উমর (রাঃ)-এর কথাও আনেন। তিনি লোকদের জিজ্ঞেস করতেন, রাতের শুরুতে গল্প আর শেষে ঘুম, এ-ই কি তোমাদের ইচ্ছা? বলতেন, তোমাদের লেখক ফেরেশতাদের একটু বিশ্রাম দাও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Deserves a Late Hour",
+          "bn": "যে কথায় রাত জাগা সাজে"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi does not stop at dislike. It does not cover talk that draws a person near to Allah, he says: remembrance, teaching, talk with the family about knowledge, and what is of benefit. Reports show such talk to be allowed, even encouraged, and he points to al-Bukhari's chapter on night talk about learning and good. At-Tirmidhi (169) records from 'Umar (RA), and grades hasan: \"Allah's Messenger would talk during the night with Abu Bakr about matters concerning the Muslims while I was with them.\" This too is general, not a report about our verse.",
+            "bn": "কুরতুবী শুধু অপছন্দের কথা বলেই থামেন না। তিনি বলেন, যে কথা আল্লাহর কাছে নিয়ে যায় তা এর মধ্যে পড়ে না: যিকির, ইলম শেখানো, পরিবারের সঙ্গে ইলমের আলাপ, মানুষের উপকারের কথা। এমন আলাপ যে জায়েয, এমনকি ভালো, বর্ণনা থেকে তা জানা যায়। বুখারীতে এশার পর ইলম ও কল্যাণের আলাপ নিয়ে যে অধ্যায় আছে, তিনি সেটিও দেখান। তিরমিযী (১৬৯) উমর (রাঃ) থেকে বর্ণনা করেন এবং একে হাসান বলেন: \"রসূলুল্লাহ ﷺ মুসলিমদের কোনো বিষয় নিয়ে আবু বকরের সঙ্গে রাতে আলাপ করতেন, আর আমি তাঁদের সঙ্গে থাকতাম\" (আমাদের অনুবাদ)। এটিও সাধারণ বর্ণনা, এ আয়াত সম্পর্কে নয়।"
+          },
+          {
+            "en": "The people described here are the deniers of Quraysh, in their own time, around one sanctuary. The verse records their pride, their gatherings and their words, and it licenses nothing against any living person or community: not against those who live beside a holy place or serve it, and not against friends who sit up late together. Nor do the commentaries read here attach to it a sound hadith of the Prophet ﷺ that explains its words. What it leaves in the reader's hand is a mirror, small enough to hold up to a single evening.",
+            "bn": "এখানে যাদের কথা বলা হয়েছে, তারা কুরাইশের অস্বীকারকারীরা, তাদের নিজেদের সময়ে, একটি হারামের চারপাশে। আয়াত তাদের অহংকার, তাদের আসর আর তাদের কথার বর্ণনা দেয়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। পবিত্র জায়গার পাশে যাঁরা থাকেন বা তার খেদমত করেন, তাঁদের বিরুদ্ধেও না, রাত জেগে গল্প করা বন্ধুদের বিরুদ্ধেও না। এখানে দেখা তাফসীরগুলো আয়াতের শব্দের ব্যাখ্যায় নবী ﷺ-এর কোনো সহীহ হাদিসও আনেনি। পাঠকের হাতে আয়াত রেখে যায় একটা আয়না, এত ছোট যে একটা সন্ধ্যার সামনেই ধরা যায়।"
+          },
+          {
+            "en": "So hold it up. What do I lean on as proof that I am already safe: a family name, a mosque I help to run, years of practice? What is my talk made of when the day's work is done and nobody is checking? And when a verse touches me, do I stay with it, or find something to say over it? Behind their pride, their gatherings and their words stood three gifts: a House, a quiet hour and the power of speech. Each of them can still be used for what it was given for.",
+            "bn": "আয়নাটা তাহলে সামনে ধরি। আমি নিরাপদ, এর প্রমাণ হিসেবে কিসের উপর ভর করে আছি: বংশের নাম, যে মসজিদ চালাতে সাহায্য করি, নাকি বহু বছরের আমল? দিনের কাজ শেষ, কেউ আর দেখছে না, তখন আমার কথাবার্তা কী দিয়ে তৈরি? কোনো আয়াত যখন আমার গায়ে লাগে, আমি কি তার কাছে বসে থাকি, নাকি তার উপর দিয়ে অন্য কথা বলতে শুরু করি? তাদের অহংকার, আসর আর কথার পেছনে ছিল তিনটি নেয়ামত: আল্লাহর ঘর, নিরিবিলি সময়, কথা বলার শক্তি। যে জন্য এগুলো দেওয়া হয়েছে, সে কাজে আজও এগুলো লাগানো যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "23:68": {
     "sections": [
       {

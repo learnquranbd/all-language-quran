@@ -73003,6 +73003,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Wait for the permission before you take the thing; and when you find that you were spared, let it move you to thanks and care, not to ease.",
     "lessonBn": "কিছু নেওয়ার আগে অনুমতির অপেক্ষা করুন। আর যখন বুঝবেন আপনাকে রেহাই দেওয়া হয়েছে, তখন গা ছেড়ে না দিয়ে শোকর করুন, সাবধান হোন।"
+  },
+  "23:67": {
+    "reflectionEn": "Picture a still night beside the House. The moon is up, friends sit in a circle, and nobody there is afraid. Everything in the scene is a gift: the place, the safety, the company, the quiet hour. And yet this is the scene the verse condemns, because of what filled it. They leaned on the House as proof that they were above others, and they spent the night on talk that mocked what had been recited to them by day. I do not need to live near a holy place to do the same. I can lean on my background, my service, my years of practice, and stop listening. So I look at my own late hours. What do I boast of there, and what does my tongue leave behind?",
+    "reflectionBn": "আল্লাহর ঘরের পাশে এক শান্ত রাতের কথা ভাবুন। চাঁদ উঠেছে, বন্ধুরা গোল হয়ে বসেছে, কারও মনে কোনো ভয় নেই। দৃশ্যটার সবকিছুই নেয়ামত: জায়গাটা, নিরাপত্তা, সঙ্গ, নিরিবিলি সময়। অথচ আয়াত নিন্দা করছে এই দৃশ্যেরই, কারণ তা ভরে উঠেছিল অন্য কিছুতে। ঘরটাকে তারা বানিয়েছিল অন্যদের চেয়ে বড় হওয়ার প্রমাণ। আর দিনে যা তাদের পড়ে শোনানো হতো, রাত কাটত তা নিয়ে বাজে কথা বলে। এমনটা করতে আমার পবিত্র কোনো জায়গার পাশে থাকা লাগে না। আমিও নিজের বংশ, খেদমত বা বহু বছরের আমলের উপর ভর করে শোনা বন্ধ করে দিতে পারি। তাই নিজের রাতগুলোর দিকে তাকাই। সেখানে আমি কী নিয়ে বড়াই করি? আর আমার জিহ্বা পেছনে কী রেখে যায়?",
+    "pointsEn": [
+      "What do I quietly treat as proof that I am already safe with Allah: my family, my mosque, my knowledge, my past?",
+      "Has something sacred that I am close to made me gentler with people, or has it made me look down on them?",
+      "If my last conversation tonight were the closing line of my day's record, would I be content with it?",
+      "When a verse touches a fault of mine, do I stay and listen, or do I joke, change the subject, or find something else to do?",
+      "Which late-night habit of mine could I turn into an hour that helps someone or teaches me something?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কাছে আমি নিরাপদ, মনে মনে এর প্রমাণ হিসেবে আমি কী ধরে বসে আছি: পরিবার, মসজিদ, ইলম, নাকি অতীতের আমল?",
+      "যে পবিত্র জিনিসের আমি কাছাকাছি আছি, তা কি আমাকে মানুষের প্রতি নরম করেছে, নাকি তাদের ছোট চোখে দেখতে শিখিয়েছে?",
+      "আজ রাতের শেষ আলাপটাই যদি আমার সারা দিনের আমলনামার শেষ লাইন হয়, আমি কি তাতে খুশি থাকব?",
+      "কোনো আয়াত আমার দোষে হাত দিলে আমি কি বসে শুনি, নাকি ঠাট্টা করি, কথা ঘোরাই, অন্য কাজ খুঁজে নিই?",
+      "রাত জাগার কোন অভ্যাসটাকে আমি এমন সময়ে বদলে নিতে পারি, যাতে কারও উপকার হয় বা আমি কিছু শিখি?"
+    ],
+    "lessonEn": "Being close to something holy is a trust, not a rank; let it humble you before its message, and let your late hours hold words you would be glad to find written.",
+    "lessonBn": "পবিত্র কিছুর কাছে থাকা একটা আমানত, বড়াইয়ের পদ নয়। তা যেন আপনাকে তার বাণীর সামনে বিনয়ী করে, আর রাতের আলাপে থাকুক এমন কথা যা আমলনামায় দেখে আপনি খুশি হবেন।"
   }
 };
 
