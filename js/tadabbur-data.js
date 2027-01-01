@@ -77221,6 +77221,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Hearing a reminder is only the start. Keep one thing from Allah's Book until it changes what you do, then pass it on just as you heard it.",
     "lessonBn": "উপদেশ কানে আসা শুধু শুরু। আল্লাহর কিতাব থেকে একটি কথা ততদিন ধরে রাখুন, যতদিন না তা আপনার আমল বদলে দেয়। তারপর যেমন শুনেছেন, তেমনি অন্যের কাছে পৌঁছে দিন।"
+  },
+  "25:12": {
+    "reflectionEn": "The verse has two verbs. The Fire sees, and people hear. They have not reached it yet, and it has not reached them; a long way still lies between. But the distance that once made it easy to deny the Hour gives no shelter now. I stand on this side of that scene. I have not seen the Fire, and I have not heard it. I have only been told. Being told is a mercy, because a warning that comes early still leaves room to turn. This is no verse for guessing at anyone else's end. It asks me something closer to home: can I be moved by a true word now, before the sound it speaks of, and what would I change today if I were?",
+    "reflectionBn": "আয়াতে ক্রিয়া দুটি। আগুন দেখে, আর মানুষ শোনে। তারা এখনো আগুনের কাছে পৌঁছেনি, আগুনও তাদের কাছে আসেনি। মাঝখানে অনেকটা পথ বাকি। কিন্তু যে দূরত্বের ভরসায় একদিন কিয়ামতকে অস্বীকার করা সহজ ছিল, আজ সেই দূরত্ব কোনো আড়াল দেয় না। আমি দাঁড়িয়ে আছি সেই দৃশ্যের এপারে। আগুন আমি দেখিনি, তার শব্দও শুনিনি। আমাকে শুধু জানানো হয়েছে। এই জানানোটাই রহমত, কারণ আগেভাগে আসা সতর্কবার্তা ফিরে আসার সময় রেখে দেয়। অন্য কারও পরিণতি আন্দাজ করার আয়াত এটা নয়। প্রশ্নটা আমার নিজের কাছে: সেই শব্দ কানে আসার আগে, আজই কি একটা সত্য কথা আমাকে নাড়া দিতে পারে? আর নাড়া দিলে আজ আমি কী বদলাতাম?",
+    "pointsEn": [
+      "What do I treat as far away, so that I never have to get ready for it?",
+      "When did a warning last change something I actually did, and not only how I felt for an evening?",
+      "Do I ask Allah for safety from the Fire in my own words, or only when a set prayer brings me to it?",
+      "When I speak of the Fire to others, do they hear care in my voice, or a verdict?",
+      "Which one habit would I drop this week if I took this verse as news and not as a picture?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসকে আমি বহু দূরের ভেবে রেখেছি, যাতে তার জন্য তৈরি হতে না হয়?",
+      "কোনো সতর্কবার্তা শেষ কবে আমার কাজে বদল এনেছে, শুধু এক সন্ধ্যার মন খারাপে থেমে যায়নি?",
+      "আগুন থেকে বাঁচার দোয়া কি আমি নিজের ভাষায় করি, নাকি শুধু মুখস্থ দোয়ায় কথাটা এলে তবেই?",
+      "অন্যকে যখন আগুনের কথা বলি, তারা কি আমার গলায় দরদ শোনে, নাকি রায়?",
+      "এ আয়াতকে নিছক ছবি না ভেবে খবর হিসেবে নিলে এ সপ্তাহে কোন অভ্যাসটা আমি ছেড়ে দিতাম?"
+    ],
+    "lessonEn": "Distance is no shelter from what Allah has told us is coming. Let His warning move you now, while hearing it still leaves you room to turn back.",
+    "lessonBn": "আল্লাহ যা আসবে বলে জানিয়েছেন, দূরত্ব তা থেকে কোনো আড়াল নয়। শুনে ফিরে আসার সময় যতক্ষণ আছে, তাঁর সতর্কবার্তায় এখনই সাড়া দিন।"
   }
 };
 

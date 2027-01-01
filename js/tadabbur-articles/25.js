@@ -1195,6 +1195,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "25:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "Before Either Reaches the Other",
+          "bn": "কেউ কারও কাছে পৌঁছানোর আগে"
+        },
+        "p": [
+          {
+            "en": "Idha ra'at-hum min makanin ba'idin sami'u laha taghayyuzan wa zafira: when it sees them from a far place, they hear from it rage and a roaring. The line is nine Arabic words long, and it stands between two others. In 25:11 a Blaze has been made ready for whoever denies the Hour. In 25:13 they are thrown into a narrow part of it. Our verse holds the stretch in between, when the Fire and the people are in sight of each other and have not yet met.",
+            "bn": "ইযা রাআতহুম মিম মাকানিম বাঈদিন সামিঊ লাহা তাগাইয়ুযাওঁ ওয়া যাফীরা: আগুন যখন দূরের জায়গা থেকে তাদের দেখবে, তারা শুনবে তার ক্রোধ আর গর্জন। আরবিতে মাত্র নয়টি শব্দ, দাঁড়িয়ে আছে দুটি আয়াতের মাঝখানে। ২৫:১১ আয়াতে কিয়ামত অস্বীকারকারীর জন্য জ্বলন্ত আগুন তৈরি রাখার কথা এসেছে। ২৫:১৩ আয়াতে তাদের ছুড়ে ফেলা হচ্ছে তার এক সংকীর্ণ জায়গায়। আমাদের আয়াত ধরে রেখেছে মাঝের সময়টুকু। আগুন আর মানুষ তখন পরস্পরের নজরের সীমায়, কিন্তু দেখা হয়নি।"
+          },
+          {
+            "en": "As-Sa'di marks that moment exactly: before they arrive at it, and before it arrives at them. At-Tabari ties the unnamed it back to the verse before. When this Fire, which We prepared for these deniers, sees their forms from a far place, he writes, it rages at them. So nothing new enters the scene here. The same Fire that was prepared is now shown facing the same people, and the verse gives each side one verb. It sees. They hear.",
+            "bn": "সা'দী মুহূর্তটা ঠিক ঠিক চিনিয়ে দেন: তারা আগুনের কাছে পৌঁছানোর আগে, আর আগুনও তাদের কাছে পৌঁছানোর আগে। আয়াতে কর্তার নাম নেই, তাবারী সেটাকে আগের আয়াতের সঙ্গে জুড়ে দেন। তিনি লেখেন, এই অস্বীকারকারীদের জন্য আমি যে আগুন তৈরি রেখেছি, তা যখন দূর থেকে তাদের অবয়ব দেখবে, তখন তাদের উপর ক্রুদ্ধ হবে। দৃশ্যে তাই নতুন কেউ আসেনি। যে আগুন তৈরি ছিল, সেটাই এখন ওই মানুষগুলোর মুখোমুখি। দুই পক্ষের ভাগে একটি করে ক্রিয়া। আগুন দেখে। তারা শোনে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fire Does the Looking",
+          "bn": "দেখার কাজটা আগুনের"
+        },
+        "p": [
+          {
+            "en": "Who sees? At-Tabari, Ibn Kathir and the Muyassar all name the Fire itself and go straight on, without stopping to explain. Al-Qurtubi and al-Baghawi each record one other view, and neither says whose it is. In al-Qurtubi it is the keepers of Jahannam who see the people coming. In al-Baghawi it is its zabaniya, a name the Qur'an uses in 96:18. Al-Qurtubi weighs the two and calls the first sounder. That judgement has already been met in the reflections on 25:11 and 50:30.",
+            "bn": "কে দেখে? তাবারী, ইবন কাসীর আর মুয়াসসার তিনজনই সোজাসুজি আগুনের নাম করেন, ব্যাখ্যার জন্য থামেন না। কুরতুবী আর বাগাভী একটি করে ভিন্ন মতও লিখে রাখেন, তবে মতটা কার তা কেউ বলেন না। কুরতুবীর বর্ণনায় মানুষগুলোকে আসতে দেখে জাহান্নামের প্রহরীরা। বাগাভীর বর্ণনায় দেখে তার যাবানিয়া, যে নামটি কুরআনে আছে ৯৬:১৮ আয়াতে। কুরতুবী দুটি মত ওজন করে প্রথমটিকে বেশি সঠিক বলেন। ২৫:১১ আর ৫০:৩০ আয়াতের আলোচনায় তাঁর এই সিদ্ধান্তের কথা আগেই এসেছে।"
+          },
+          {
+            "en": "Two reports stand near this reading, and both are only mentioned here. One is relayed by all four of the longer Arabic commentaries, and at-Tabari's chain ends with a Companion he does not name. Its subject is the sin of putting false words in the Prophet's mouth ﷺ, and it cites this verse. Al-Baghawi calls it established, but in this form it was not confirmed here in a canonical collection. The plain warning against that sin stands in Sahih al-Bukhari (110), and it is met at 10:87. The other is at-Tirmidhi 2574, on the Fire's sight, which he grades hasan gharib sahih.",
+            "bn": "এই ব্যাখ্যার কাছাকাছি দুটি বর্ণনা আছে, দুটিরই এখানে শুধু উল্লেখ করা হলো। একটি এনেছে চারটি বড় আরবি তাফসীরই। তাবারীর সনদ শেষ হয় এক সাহাবীতে, যাঁর নাম তিনি বলেননি। বিষয় হলো নবী ﷺ-এর নামে মিথ্যা কথা চালানোর গুনাহ, আর তাতে এ আয়াতের উদ্ধৃতি আছে। বাগাভী একে প্রমাণিত বলেন, তবে এই রূপে বর্ণনাটি হাদীসের মূল কোনো সংকলনে এখানে নিশ্চিত করা যায়নি। ওই গুনাহের ব্যাপারে মূল সতর্কবাণীটি অবশ্য সহীহ বুখারীতে আছে (১১০), ১০:৮৭ আয়াতের আলোচনায় তা এসেছে। অন্যটি তিরমিযীর ২৫৭৪ নম্বর হাদীস, আগুনের দেখা নিয়ে। তিনি একে হাসান গরীব সহীহ বলেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Far, by Several Reckonings",
+          "bn": "কত দূর, হিসাব কয়েক রকম"
+        },
+        "p": [
+          {
+            "en": "How far is far? The commentaries pass on several figures. Al-Baghawi has al-Kalbi and as-Suddi say a journey of one year, then adds that a hundred years is said, and five hundred. Ibn Kathir also quotes as-Suddi, but for a hundred years. Al-Qurtubi writes five hundred years and names no one for it. So the same early authority is given two different numbers in two books, and none of the figures comes with a chain or is raised to the Prophet ﷺ.",
+            "bn": "দূর মানে কত দূর? তাফসীরগুলোতে কয়েকটি হিসাব পাওয়া যায়। বাগাভীর বর্ণনায় কালবী আর সুদ্দী বলেন এক বছরের পথ। এরপর তিনি জানান, একশ বছরও বলা হয়েছে, পাঁচশ বছরও। ইবন কাসীরও সুদ্দীর কথা আনেন, কিন্তু সেখানে একশ বছর। কুরতুবী লেখেন পাঁচশ বছর, কার কথা তা বলেন না। একই পূর্বসূরির নামে তাই দুই বইয়ে দুই সংখ্যা। কোনো হিসাবের সঙ্গেই সনদ নেই, কোনোটিকে নবী ﷺ-এর কথা বলেও দাবি করা হয়নি।"
+          },
+          {
+            "en": "Ibn Kathir adds something more useful than a number: a place. Far means from where they stand at the Gathering. That puts the verse inside the Day itself, while people are still assembled. The verse says only makanin ba'id, a far place, and we can leave it at that. What the word does in the sentence is clear without a figure. Distance usually softens a sound and blurs a face. Here it does neither. They are seen, and they hear.",
+            "bn": "সংখ্যার চেয়ে কাজের একটা কথা যোগ করেন ইবন কাসীর: জায়গার কথা। দূর মানে হাশরের ময়দানে তারা যেখানে দাঁড়িয়ে আছে, সেখান থেকে। আয়াতটি তাহলে সেই দিনের ভেতরেই ঘটছে, মানুষ যখন সমবেত। আয়াত শুধু বলেছে মাকানিম বাঈদ, দূরের এক জায়গা। আমরাও সেখানেই থামতে পারি। সংখ্যা ছাড়াই বোঝা যায়, বাক্যে শব্দটা কী কাজ করছে। দূরে গেলে সাধারণত আওয়াজ ক্ষীণ হয়, চেহারা ঝাপসা হয়। এখানে দুটোর কোনোটাই হয় না। তাদের দেখা যায়, আর তারা শুনতেও পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Can Anyone Hear Anger?",
+          "bn": "রাগ কি কানে শোনা যায়?"
+        },
+        "p": [
+          {
+            "en": "The wording raises a puzzle, and at-Tabari puts it as a question someone might ask. How can it be said that they hear taghayyuz, when rage is not a thing that is heard? His answer is that they hear the sound of the rage, coming from the blazing and the burning. The feeling has a noise, and the noise is what reaches them. Al-Baghawi lists this answer too, in nearly the same words, and the Muyassar follows the same line: they hear the sound of its boiling and its roar.",
+            "bn": "কথাটায় একটা ধাঁধা আছে। তাবারী সেটা তোলেন কারও সম্ভাব্য প্রশ্ন হিসেবে: ক্রোধ তো শোনার জিনিস নয়, তাহলে তারা তাগাইয়ুয শোনে, এ কথা বলা হলো কীভাবে? তাঁর জবাব, তারা শোনে ক্রোধের আওয়াজ, যা ওঠে আগুনের লেলিহান শিখা আর দাউদাউ জ্বলা থেকে। রাগের একটা শব্দ আছে, সেটাই তাদের কানে আসে। প্রায় একই ভাষায় বাগাভীও এই জবাবটি রাখেন। মুয়াসসারও এ পথেই হাঁটে: তারা শুনবে আগুনের টগবগ করে ফোটার আওয়াজ আর তার গর্জন।"
+          },
+          {
+            "en": "The other answer divides the two words between two senses. Qutrub, in al-Qurtubi, says rage is not heard but seen, so the meaning is that they saw its rage and heard its roar. A nearby view has them know the rage and hear the roar. Al-Baghawi joins the two: they saw and knew that it was enraged, and they heard it roar. Both he and al-Qurtubi support this with a line of poetry about a man girded with a sword and a spear, which is met again in the reflection on 55:22. The line speaks a single verb and leaves the other to be understood.",
+            "bn": "অন্য জবাবটি দুই শব্দকে দুই ইন্দ্রিয়ের মধ্যে ভাগ করে দেয়। কুরতুবীর বর্ণনায় কুতরুব বলেন, ক্রোধ শোনা যায় না, দেখা যায়। অর্থ তাহলে এই: তারা তার ক্রোধ দেখল আর গর্জন শুনল। কাছাকাছি আরেকটি মতে তারা ক্রোধ টের পেল আর গর্জন শুনল। বাগাভী দুটোকে মিলিয়ে দেন: তারা দেখল ও জানল যে আগুন ক্রুদ্ধ, আর শুনল তার গর্জন। তিনি ও কুরতুবী দুজনেই প্রমাণ আনেন কবিতার এক চরণ থেকে, যেখানে এক লোকের কোমরে তলোয়ার ও বর্শা বাঁধা। ৫৫:২২ আয়াতের আলোচনায়ও চরণটি এসেছে। সেখানে মুখে বলা হয় একটিমাত্র ক্রিয়া, অন্যটি বুঝে নিতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like a Chest Coming to Boil",
+          "bn": "রাগে ফুটতে থাকা বুকের মতো"
+        },
+        "p": [
+          {
+            "en": "For taghayyuz the commentators turn to something everyone has seen. At-Tabari says the Fire's rage is that it boils and surges, and he explains the word from ordinary speech: a man is said to rage at another when he is angry with him, his chest boils with that anger, and it shows in his words. Al-Baghawi has the same picture in one clause, a boiling, like an angry man whose chest boils with anger. Al-Kalbi, in al-Qurtubi, likens the rage to the rage of human beings.",
+            "bn": "তাগাইয়ুয বোঝাতে তাফসীরকারেরা এমন কিছুর কাছে যান, যা সবাই দেখেছে। তাবারী বলেন, আগুনের ক্রোধ মানে তার টগবগ করা আর উথলে ওঠা। শব্দটা তিনি বোঝান রোজকার ভাষা দিয়ে: কেউ কারও উপর রেগে গেলে, সেই রাগে তার বুক ফুটতে থাকলে আর কথায় তা প্রকাশ পেলে বলা হয়, লোকটা ওর উপর ক্রুদ্ধ। একই ছবি বাগাভী আঁকেন এক কথায়: ফুটতে থাকা, রাগে বুক ফুটছে এমন মানুষের মতো। কুরতুবীর বর্ণনায় কালবী এই ক্রোধকে তুলনা করেন আদমসন্তানের ক্রোধের সঙ্গে।"
+          },
+          {
+            "en": "Zafir gets a plainer gloss. At-Tabari says it is the Fire's sound, and al-Baghawi says simply, a sound. Why the rage at all? Ibn Kathir calls it fury against them and sets 67:7 and 67:8 beside it, where the Fire almost bursts; the reflection on 67:8 follows that image. As-Sa'di gives a reason that looks upward: it is angry with them because its Creator is angry, and its blaze has grown as their disbelief and evil grew. On his reading the rage is not wild. It answers to its Lord.",
+            "bn": "যাফীরের ব্যাখ্যা আরও সরল। তাবারী বলেন এটা আগুনের আওয়াজ, আর বাগাভী শুধু বলেন, আওয়াজ। কিন্তু এত ক্রোধ কেন? ইবন কাসীর বলেন, তাদের উপর প্রচণ্ড আক্রোশে। পাশে তিনি রাখেন ৬৭:৭ আর ৬৭:৮, যেখানে আগুন প্রায় ফেটে পড়ে। ৬৭:৮ আয়াতের আলোচনায় সেই ছবির কথা আছে। সা'দীর দেওয়া কারণ আমাদের চোখ উপরে তোলে: আগুন তাদের উপর রাগ করেছে তার স্রষ্টা রাগ করেছেন বলে, আর তাদের কুফর ও মন্দ যত বেড়েছে, শিখাও তত বেড়েছে। তাঁর ব্যাখ্যায় এ রাগ লাগামছাড়া নয়। এ রাগ তার রবের অনুগত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From It, or Inside It?",
+          "bn": "আগুনের শব্দ, না ভেতরের মানুষের?"
+        },
+        "p": [
+          {
+            "en": "One small word leaves room for another reading. Laha, in sami'u laha, is usually taken as from it or belonging to it, so the sound is the Fire's own. Al-Qurtubi records, without a name, that laha may mean fiha, in it. The two particles come close to each other, he notes, as when one says, I do this in Allah and for Allah. Then what is heard is the rage and the groaning of those being punished there, and he cites words found in 11:106: for them in it is zafir and shahiq.",
+            "bn": "ছোট্ট একটা শব্দে আরেক ব্যাখ্যার জায়গা আছে। সামিঊ লাহা কথাটার লাহা সাধারণত ধরা হয় আগুনের বা আগুন থেকে অর্থে, অর্থাৎ শব্দটা আগুনের নিজের। কুরতুবী কারও নাম না করে জানান, লাহা এখানে ফীহা অর্থেও হতে পারে, মানে তার ভেতরে। তাঁর কথায়, এ দুটি অব্যয় অর্থে কাছাকাছি আসে, যেমন বলা হয়, আমি এ কাজ করি আল্লাহর পথে, আল্লাহর জন্য। তখন যা শোনা যায়, তা ভেতরে শাস্তি পেতে থাকা মানুষের ক্রোধ আর গোঙানি। প্রমাণ হিসেবে তিনি আনেন সেই কথা, যা আছে ১১:১০৬ আয়াতে: সেখানে তাদের জন্য আছে যাফীর ও শাহীক।"
+          },
+          {
+            "en": "The two readings place the listener differently. In the first, the newcomers hear the Fire's anger at them. In the second, they hear those who are already inside. Al-Qurtubi lists the second among the sayings and does not rule on it, while at-Tabari, al-Baghawi, as-Sa'di and the Muyassar speak only of the Fire's own sound. We leave it where al-Qurtubi left it. In either case the people in the verse have not yet been touched by anything. What has reached them so far is news, arriving through the ear.",
+            "bn": "দুই ব্যাখ্যায় শ্রোতার অবস্থা দুই রকম। প্রথমটিতে নতুন আসা মানুষগুলো শোনে তাদের উপর আগুনের রাগ। দ্বিতীয়টিতে তারা শোনে আগে থেকেই ভেতরে থাকা মানুষদের। কুরতুবী দ্বিতীয় মতটি অন্য মতগুলোর সঙ্গে লিখে রাখেন, কোনো রায় দেন না। তাবারী, বাগাভী, সা'দী আর মুয়াসসার বলেন শুধু আগুনের নিজের শব্দের কথা। কুরতুবী যেখানে রেখেছেন, আমরাও কথাটা সেখানেই রাখি। যেটাই হোক, আয়াতের মানুষগুলোকে তখনো কিছুই ছোঁয়নি। এ পর্যন্ত তাদের কাছে পৌঁছেছে শুধু খবর, কানের পথ ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Mas'ud Beside a Smith's Fire",
+          "bn": "কামারের আগুনের পাশে ইবন মাসউদ"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir takes a memory from Ibn Abi Hatim, told by Abu Wa'il. They were out walking with 'Abdullah ibn Mas'ud (RA), and ar-Rabi' ibn Khuthaym was with them. They passed a blacksmith, and Ibn Mas'ud stood looking at iron in the fire. Ar-Rabi' looked too, and swayed as if he would fall. Then they came to a furnace on the bank of the Euphrates. Ibn Mas'ud saw the flames leaping inside it and recited this verse. Ar-Rabi' fainted. They carried him home, and Ibn Mas'ud stayed beside him until noon, but he did not come round.",
+            "bn": "ইবন আবী হাতিমের সূত্রে ইবন কাসীর একটি স্মৃতি আনেন, বলেছেন আবু ওয়াইল। তাঁরা আবদুল্লাহ ইবন মাসউদ (রাঃ)-এর সঙ্গে বেরিয়েছিলেন, সঙ্গে ছিলেন রাবী ইবন খুসাইম। পথে পড়ল এক কামার। ইবন মাসউদ দাঁড়িয়ে আগুনে রাখা লোহা দেখতে লাগলেন। রাবীও তাকালেন, আর এমন টলে উঠলেন যেন পড়ে যাবেন। এরপর তাঁরা এলেন ফোরাতের তীরে এক চুল্লির কাছে। ভেতরে দাউদাউ আগুন দেখে ইবন মাসউদ এ আয়াতটি পড়লেন। রাবী বেহুঁশ হয়ে গেলেন। সবাই তাঁকে ধরাধরি করে বাড়ি পৌঁছে দিলেন, আর ইবন মাসউদ দুপুর পর্যন্ত তাঁর পাশে রইলেন, কিন্তু তখনো হুঁশ ফেরেনি।"
+          },
+          {
+            "en": "Ibn Kathir gives no grading for it, and nobody is being asked to faint. What the story shows is how near the verse was to them. A workman's fire was enough to bring it to mind. At-Tabari and Ibn Kathir also carry two early sayings on the Fire's roar. In one, from 'Ubayd ibn 'Umayr, even angels and prophets fall trembling at it. The other, from Ibn 'Abbas (RA), is longer and touches on refuge and hope in Allah's mercy. Both are only mentioned here, since neither is traced to the Prophet ﷺ.",
+            "bn": "ইবন কাসীর ঘটনাটির কোনো মান বলেননি, আর কাউকে বেহুঁশ হতেও বলা হচ্ছে না। ঘটনাটি দেখায়, আয়াতটি তাঁদের কত কাছের ছিল। এক কারিগরের আগুনই তা মনে করিয়ে দেওয়ার জন্য যথেষ্ট। আগুনের গর্জন নিয়ে তাবারী ও ইবন কাসীর প্রথম যুগের আরও দুটি কথা এনেছেন। একটি উবাইদ ইবন উমাইরের, যাতে সেই শব্দে ফেরেশতা ও নবীরাও কাঁপতে কাঁপতে লুটিয়ে পড়েন। অন্যটি ইবন আব্বাস (রাঃ)-এর, আরও লম্বা, তাতে আশ্রয় চাওয়া আর আল্লাহর রহমতের আশার প্রসঙ্গ আছে। দুটিরই এখানে শুধু উল্লেখ করা হলো, কারণ কোনোটিই নবী ﷺ পর্যন্ত পৌঁছায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Running From a Fire Unseen",
+          "bn": "না দেখা আগুন থেকে পালানো"
+        },
+        "p": [
+          {
+            "en": "In this verse the Fire sees. A hadith in Sahih al-Bukhari (6408), from Abu Hurayrah (RA), speaks of people who have not seen it and still run from it. None of the commentaries read here attaches it to this verse; it is set here for the contrast. It tells of angels who seek out those who remember Allah. Their Lord, who knows better than they do, asks what His servants say, whether they have seen Him, and what they ask Him for. Then He asks about their fear.",
+            "bn": "এ আয়াতে আগুন দেখে। সহীহ বুখারীর একটি হাদীসে (৬৪০৮) আবু হুরায়রা (রাঃ) এমন মানুষদের কথা শোনান, যারা আগুন দেখেনি, তবু তা থেকে পালায়। এখানে পড়া কোনো তাফসীরই হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি। দুটি ছবির বৈপরীত্য দেখাতেই তা এখানে আনা হলো। হাদীসে একদল ফেরেশতার কথা আছে, যাঁরা আল্লাহর জিকিরকারীদের খুঁজে বেড়ান। তাঁদের রব সবই তাঁদের চেয়ে ভালো জানেন। তবু তিনি জিজ্ঞেস করেন, আমার বান্দারা কী বলে, তারা কি আমাকে দেখেছে, তারা কী চায়। এরপর আসে তাদের ভয়ের কথা।"
+          },
+          {
+            "en": "This is that part of the narration: \"Allah says, 'From what do they seek refuge?' The angels reply, 'They seek refuge from the (Hell) Fire.' Allah says, 'Did they see it?' The angels say, 'No By Allah, O Lord! They did not see it.' Allah says, 'How it would have been if they saw it?' The angels say, 'If they saw it they would flee from it with the extreme fleeing and would have extreme fear from it.' Then Allah says, 'I make you witnesses that I have forgiven them.'\"",
+            "bn": "হাদীসের সেই অংশটুকু এই: \"আল্লাহ বলেন, 'তারা কী থেকে আশ্রয় চায়?' ফেরেশতারা বলেন, 'আগুন থেকে।' আল্লাহ বলেন, 'তারা কি তা দেখেছে?' ফেরেশতারা বলেন, 'না, আল্লাহর কসম, তারা তা দেখেনি।' আল্লাহ বলেন, 'দেখলে তাদের অবস্থা কেমন হতো?' ফেরেশতারা বলেন, 'দেখলে তারা তা থেকে আরও জোরে পালাত, আরও বেশি ভয় করত।' তখন আল্লাহ বলেন, 'আমি তোমাদের সাক্ষী রাখছি, আমি তাদের মাফ করে দিলাম।'\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Set the two scenes side by side. In 25:12 the people hear the Fire after a life spent denying the Day it belongs to. In the hadith nobody has seen or heard anything. They have only been told, they believed it, and they ask to be kept safe. The angels say that the sight of it would only make them run harder. Allah does not wait for that. He forgives them while it is still unseen.",
+            "bn": "দুটি দৃশ্য পাশাপাশি রাখুন। ২৫:১২ আয়াতে মানুষগুলো আগুনের শব্দ শোনে এমন এক জীবনের শেষে, যা কেটেছে সেই দিনটাকেই অস্বীকার করে। হাদীসের মানুষগুলো কিছু দেখেওনি, শোনেওনি। তাদের শুধু জানানো হয়েছে, তারা বিশ্বাস করেছে, আর নিরাপত্তা চাইছে। ফেরেশতারা বলেন, চোখে দেখলে তারা শুধু আরও জোরে পালাত। আল্লাহ সেই দেখার অপেক্ষা করেন না। আগুন না-দেখা থাকতেই তিনি তাদের মাফ করে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While It Is Still Only Words",
+          "bn": "যতক্ষণ এ শুধুই কথা"
+        },
+        "p": [
+          {
+            "en": "It has to be said plainly. This verse describes what its text describes: those who denied the Hour, on the Day they meet what they denied. It licenses nothing against any living person or community. It gives no one the right to name a neighbour, a relative or a people as those the Fire is looking for, or to use its rage as a voice for our own anger. Who ends where is known to Allah alone, and the door of return stays open to the living.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াত তা-ই বর্ণনা করে, যা এর ভাষায় আছে: কিয়ামতকে যারা অস্বীকার করেছিল, অস্বীকার করা সেই দিনের মুখোমুখি হওয়ার সময় তাদের অবস্থা। জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। কোনো প্রতিবেশী, আত্মীয় বা জাতির দিকে আঙুল তুলে আগুন এদেরই খুঁজছে বলার অধিকার কাউকে দেয় না। নিজের রাগ ঝাড়তে আগুনের রাগকে ভাষা বানানোর অধিকারও দেয় না। কার শেষ কোথায়, তা শুধু আল্লাহ জানেন। আর যে বেঁচে আছে, তার ফেরার দরজা খোলা।"
+          },
+          {
+            "en": "As-Sa'di says of that sound that hearts are shaken by it and split, and that a person might almost die of fear. We are spared the sound and given the sentence. That is the kinder way to learn of it, and it asks for an answer while an answer still counts. So let the next flame you see, on a stove or in a workshop, do what the smith's fire did for Ibn Mas'ud (RA). Say one honest line, O Allah, keep me from the Fire, and then put right one thing today.",
+            "bn": "সেই শব্দ নিয়ে সা'দী বলেন, তাতে অন্তর অস্থির হয়ে ওঠে, কলিজা ফেটে যায়, ভয়ে মানুষ প্রায় মরেই যায়। আমাদের সেই শব্দ শুনতে হয়নি, আমরা পেয়েছি বাক্যটা। জানার এটাই কোমলতর পথ। আর সাড়াও দিতে হবে এখনই, সাড়ার দাম থাকতে থাকতে। তাই এরপর যে আগুন চোখে পড়বে, চুলায় হোক বা কারখানায়, সেটা আপনার জন্য সেই কাজটুকু করুক, যা কামারের আগুন করেছিল ইবন মাসউদ (রাঃ)-এর জন্য। মন থেকে একটি কথা বলুন, হে আল্লাহ, আমাকে আগুন থেকে বাঁচান। তারপর আজই একটা ভুল শুধরে নিন।"
+          }
+        ]
+      }
+    ]
+  },
   "25:13": {
     "sections": [
       {
