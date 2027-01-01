@@ -3571,6 +3571,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "55:44": {
+    "sections": [
+      {
+        "h": {
+          "en": "Five Words, Nowhere to Stop",
+          "bn": "পাঁচ শব্দ, থামার জায়গা নেই"
+        },
+        "p": [
+          {
+            "en": "Yatufuna baynaha wa bayna hamimin an: they go round between it and scalding water, heated to its limit. The verse has five Arabic words. The word it points back to 55:43, where Hell was named and shown, and the reflection on that verse deals with the naming and with the old denial. This verse adds what happens next. It gives one verb, two places and one short adjective, and the commentators spend nearly all their effort on the verb and the adjective.",
+            "bn": "ইয়াতূফূনা বাইনাহা ওয়া বাইনা হামীমিন আন: তারা ঘুরতে থাকবে এর আর চূড়ান্ত গরম ফুটন্ত পানির মাঝখানে। আয়াতে আরবি শব্দ পাঁচটি। 'এর' বলতে ৫৫:৪৩ আয়াতের জাহান্নাম, যাকে সেখানে নাম ধরে দেখানো হয়েছে। সেই নাম আর পুরোনো অস্বীকারের কথা আছে ওই আয়াতের আলোচনায়। এ আয়াত বলে তার পরের কথা। এখানে আছে একটি ক্রিয়া, দুটি জায়গা আর ছোট্ট একটি বিশেষণ। তাফসীরকারদের প্রায় সব কথা ওই ক্রিয়া আর বিশেষণ নিয়েই।"
+          },
+          {
+            "en": "At-Tabari first says who they are: these criminals, whose description Allah has just given. Then he opens up the two places. They go round in Jahannam, between its layers, and between water that has been heated and boiled until its heat reached its end. As-Sa'di also reads baynaha as between the layers of the Hellfire and its flames. So for both of them the first half of the verse is already a movement inside the Fire, from level to level, before the water is mentioned at all.",
+            "bn": "তাবারী প্রথমে বলেন তারা কারা: সেই অপরাধীরা, যাদের বিবরণ আল্লাহ এইমাত্র দিয়েছেন। তারপর তিনি জায়গা দুটি খুলে দেখান। তারা ঘুরবে জাহান্নামে, তার স্তরগুলোর মাঝখানে, আর এমন পানির মাঝখানে যা গরম করতে করতে, ফোটাতে ফোটাতে তাপের শেষ সীমায় পৌঁছেছে। সা'দীও বাইনাহা কথাটির অর্থ করেন জাহান্নামের স্তর আর তার শিখার মাঝখানে। তাই দুজনের ব্যাখ্যাতেই আয়াতের প্রথম অংশে আগুনের ভেতরেই এক স্তর থেকে আরেক স্তরে চলাচল আছে। পানির কথা আসে তার পরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb of Coming Back",
+          "bn": "যে ক্রিয়ায় বারবার ফেরা"
+        },
+        "p": [
+          {
+            "en": "What kind of going round is this? Tantawi defines it in al-Wasit: tawaf here means going back and forth often, and returning to it time after time. Al-Baghawi chooses a quicker verb, yas'awna, they hurry between the Hellfire and the scalding water. Al-Qurtubi gives Qatada's words: they go round, once between the water and once between the Jahim, and the Jahim is the fire, and the hamim is the drink. In all three the movement repeats, and none of them gives it an end.",
+            "bn": "এ কেমন ঘোরা? তানতাবী আল-ওয়াসীতে সংজ্ঞা দেন: এখানে তাওয়াফ মানে বারবার যাওয়া-আসা করা, সময়ে সময়ে তার কাছে ফিরে আসা। বাগাভী আরও দ্রুত একটি ক্রিয়া বেছে নেন, ইয়াসআউনা: তারা জাহান্নাম আর ফুটন্ত পানির মাঝখানে ছোটাছুটি করবে। কুরতুবী আনেন কাতাদার কথা: তারা ঘুরবে, একবার হামীমের মাঝে, একবার জাহীমের মাঝে। জাহীম হলো আগুন, আর হামীম হলো পানীয়। তিনজনের কথাতেই চলাটা বারবার ঘটে, আর কেউই এর কোনো শেষ উল্লেখ করেন না।"
+          },
+          {
+            "en": "Ibn Kathir explains the circuit by what is done to them at each end of it: at times they are punished in the Hellfire, and at times they are given the hamim to drink. The Muyassar says the same, almost in his words. Read this way, going round is less a walk than an alternation. Al-Baghawi has them hurry and Ibn Kathir has them punished and given drink. The verse's own verb leaves room for both, and neither commentator argues against the other.",
+            "bn": "ইবন কাসীর ঘোরাটাকে বোঝান দুই প্রান্তে তাদের সঙ্গে যা করা হবে তা দিয়ে: কখনো তাদের আগুনে শাস্তি দেওয়া হবে, কখনো হামীম পান করানো হবে। মুয়াসসারের কথাও প্রায় হুবহু তা-ই। এভাবে পড়লে ঘোরা মানে হাঁটার চেয়ে বেশি পালাবদল। বাগাভীর বর্ণনায় তারা নিজেরা ছোটে, ইবন কাসীরের বর্ণনায় তাদের শাস্তি দেওয়া হয়, পান করানো হয়। আয়াতের ক্রিয়ায় দুটোরই জায়গা আছে, আর দুজনের কেউ অন্যজনের কথা খণ্ডন করেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Verses Set Beside It",
+          "bn": "এর পাশে রাখা আয়াতগুলো"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir supports his reading with 40:71 and 40:72, where collars and chains are on their necks and they are dragged in the boiling water, then burned in the Fire. The same two places appear there, and the same passing from one to the other. Whether the water lies inside Hell or at some distance from it is a question the commentators take up under other verses. The reflections on 37:68 and 40:72 set out the answers, with this verse among the evidence, and they need not be repeated here.",
+            "bn": "ইবন কাসীর তাঁর ব্যাখ্যার পক্ষে আনেন ৪০:৭১ ও ৪০:৭২। সেখানে গলায় বেড়ি আর শিকল নিয়ে তাদের টেনে নেওয়া হয় ফুটন্ত পানিতে, তারপর আগুনে পোড়ানো হয়। সেখানেও সেই দুই জায়গা, একটি থেকে অন্যটিতে সেই একই যাওয়া। পানিটা জাহান্নামের ভেতরে, নাকি তার থেকে কিছু দূরে, সে প্রশ্ন তাফসীরকারেরা তুলেছেন অন্য আয়াতের নিচে। ৩৭:৬৮ আর ৪০:৭২-এর আলোচনায় উত্তরগুলো আছে, আর এ আয়াত সেখানে প্রমাণ হিসেবে এসেছে। এখানে তা আবার বলার দরকার নেই।"
+          },
+          {
+            "en": "As-Sa'di adds something that no other commentary read here has under this verse. After the very hot water whose heat has reached its end, he names a zamharir whose cold and chill have grown severe. The verse itself mentions only heat, and he does not say where he takes the cold from. His addition is best kept as his own explanation. It widens the circuit from two kinds of heat to heat and cold together, so that a turn toward coolness would not help either.",
+            "bn": "সা'দী এখানে একটি কথা যোগ করেন, যা এ আয়াতের নিচে এখানে পড়া আর কোনো তাফসীরে নেই। চূড়ান্ত তাপে পৌঁছানো খুব গরম পানির পরে তিনি বলেন যামহারীরের কথা, যার ঠান্ডা আর কনকনে ভাব তীব্র হয়ে উঠেছে। আয়াতে নিজে কেবল তাপের কথা আছে। ঠান্ডার কথা তিনি কোথা থেকে নিলেন, তা বলেন না। তাই কথাটিকে তাঁর নিজের ব্যাখ্যা হিসেবে রাখাই ভালো। এতে ঘোরার পরিধি বাড়ে: শুধু দুই রকম তাপ নয়, তাপের সঙ্গে ঠান্ডাও। ফলে শীতলতার দিকে ফিরেও লাভ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An: Arrived at Its Limit",
+          "bn": "আন: শেষ সীমায় পৌঁছে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "The last word, an, describes the water. At-Tabari explains it by a rule of the language: everything that has come to its point and reached it has ana. His proof from the Qur'an is 33:53, ghayra nazirina inahu, where guests are told not to wait about for a meal to be ready, and where inahu means its coming to its point. So a word used there for food that is done is used here for water whose heat has nowhere further to go.",
+            "bn": "শেষ শব্দ আন পানির বিবরণ দেয়। তাবারী একে বোঝান ভাষার একটি নিয়ম দিয়ে: যা কিছু নিজের সময়ে পৌঁছেছে, পূর্ণতা পেয়েছে, তার বেলায় বলা হয় আনা। কুরআন থেকে তাঁর প্রমাণ ৩৩:৫৩, গাইরা নাযিরীনা ইনাহু। সেখানে মেহমানদের বলা হয়েছে খাবার তৈরি হওয়ার অপেক্ষায় বসে না থাকতে, আর ইনাহু মানে তার পূর্ণতায় পৌঁছানো। রান্না হয়ে যাওয়া খাবারের জন্য যে শব্দ, এখানে তা এসেছে এমন পানির জন্য, যার তাপ আর বাড়ার জায়গা নেই।"
+          },
+          {
+            "en": "Other commentators come to the same root. Al-Baghawi quotes az-Zajjaj: ana, ya'ni, and the thing is an, when it has reached the end of its cooking. Tantawi says it of the water directly, that its heat has gone to its furthest extent, and he too cites 33:53. At-Tabari and al-Qurtubi also bring a line of an-Nabigha of Dhubyan, where the word describes deep red blood, and at-Tabari glosses it there as mudrik, having come to its full. In none of these uses is the thing still on its way.",
+            "bn": "অন্য তাফসীরকারেরাও একই মূলে পৌঁছান। বাগাভী যাজ্জাজের কথা আনেন: আনা, ইয়া'নী, আর জিনিসটি আন, যখন তার রান্না শেষ পর্যায়ে পৌঁছায়। তানতাবী কথাটা সরাসরি পানির বেলায় বলেন: তার তাপ শেষ সীমা পর্যন্ত গেছে। তিনিও ৩৩:৫৩ আনেন। তাবারী আর কুরতুবী যুবইয়ান গোত্রের কবি নাবিগার একটি পঙক্তিও আনেন, যেখানে শব্দটি এসেছে গাঢ় লাল রক্তের বিবরণে। তাবারী সেখানে এর অর্থ করেন মুদরিক, পূর্ণতায় পৌঁছানো। এর কোনো ব্যবহারেই জিনিসটি এখনো পথে নেই, পৌঁছে গেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Boiling Since the First Day",
+          "bn": "প্রথম দিন থেকেই ফুটছে"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then lists those who read it so. From Ibn 'Abbas (RA) he has three wordings: its heat has reached its end; it boiled until its boiling reached its end; and, through 'Ikrima, that whose boiling and cooking are intense. Mujahid says it has reached its point. Sa'id and Sufyan speak of its heat, ad-Dahhak of its boiling, and al-Hasan of the furthest limit of its heat. Ibn Kathir names nearly the same people and adds as-Suddi. The words vary a little, and the meaning stays where it was.",
+            "bn": "এরপর তাবারী তাঁদের কথা আনেন, যাঁরা এভাবেই বুঝেছেন। ইবন আব্বাস (রাঃ) থেকে তিনি আনেন তিনটি বাক্য: এর তাপ শেষ সীমায় পৌঁছেছে; এটি ফুটেছে, যতক্ষণ না ফোটা চূড়ান্তে পৌঁছেছে; আর ইকরিমার সূত্রে, যার ফোটা আর রান্না তীব্র হয়েছে। মুজাহিদ বলেন, তা নিজের পূর্ণতায় পৌঁছেছে। সাঈদ আর সুফিয়ান বলেন তাপের কথা, দাহহাক ফোটার কথা, হাসান তাপের শেষ সীমার কথা। ইবন কাসীর প্রায় একই নামগুলো আনেন, সঙ্গে যোগ করেন সুদ্দীকে। শব্দ একটু বদলায়, অর্থ একই থাকে।"
+          },
+          {
+            "en": "Qatada puts a length of time on it. At-Tabari has it from him by two routes, and Ibn Kathir and al-Qurtubi repeat it: its cooking has been going on since Allah created the heavens and the earth. These are the words of a scholar among the Successors, and none of the three raises them to the Prophet ﷺ. Al-Qurtubi also gives Mujahid's view in a fuller form, that the time for drinking it has come and it has reached its utmost. The reflection on 88:4 meets similar sayings about the boiling spring of 88:5.",
+            "bn": "কাতাদা এর সঙ্গে সময়ের হিসাব জুড়ে দেন। তাবারী দুটি সূত্রে তাঁর কথা আনেন, ইবন কাসীর আর কুরতুবীও তা বলেন: আল্লাহ আসমান ও জমিন সৃষ্টি করার সময় থেকেই এর রান্না চলছে। এ একজন তাবিঈ আলেমের কথা। তিনজনের কেউই একে নবী ﷺ পর্যন্ত পৌঁছান না। কুরতুবী মুজাহিদের মতটিও আরেকটু বিস্তারে আনেন: এটি পান করার সময় এসে গেছে, আর এটি চূড়ান্তে পৌঁছেছে। ৮৮:৫ আয়াতের ফুটন্ত ঝরনা নিয়ে এমন কথা আছে ৮৮:৪-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hot, or Already at Hand",
+          "bn": "গরম, নাকি হাতের কাছেই হাজির"
+        },
+        "p": [
+          {
+            "en": "A second meaning stands beside the first. At-Tabari introduces it with some of them said, and gives one name: Ibn Zayd, for whom an means hadir, present. They go round between it and a scalding water that is there, ready. Ibn Kathir reports the same from Muhammad ibn Ka'b al-Qurazi, in one of two reports from him, and then from Ibn Zayd. Al-Qurtubi gives it to Ka'b, without saying more about who he is. At-Tabari has already given his own reading, heat at its end, and he leaves this one after it without a reply.",
+            "bn": "প্রথম অর্থের পাশে আছে দ্বিতীয় একটি অর্থ। তাবারী একে আনেন 'তাঁদের কেউ কেউ বলেছেন' বলে, আর নাম দেন একজনের: ইবন যায়দ। তাঁর কাছে আন মানে হাদির, উপস্থিত। অর্থাৎ তারা ঘুরবে জাহান্নাম আর এমন ফুটন্ত পানির মাঝখানে, যা সেখানে হাজির, তৈরি। ইবন কাসীর একই কথা আনেন মুহাম্মাদ ইবন কা'ব আল-কুরাযী থেকে, তাঁর দুটি বর্ণনার একটিতে, তারপর ইবন যায়দ থেকে। কুরতুবী একে দেন কা'ব নামে একজনকে, তাঁর পরিচয় আর খুলে বলেন না। তাবারী নিজের মত, অর্থাৎ শেষ সীমার তাপ, আগেই বলে এসেছেন। এ মতটি তিনি তার পরে রেখে দেন, কোনো জবাব দেন না।"
+          },
+          {
+            "en": "Ibn Kathir does answer, and his answer is that the two do not clash. That the water is present, he says, does not rule out what was first related from al-Qurazi, that it is hot. He sets two verses beside it: 88:5, a spring that is aniya, which he explains as hot with a heat no one can bear, and 33:53, where the word is about food being cooked through. His conclusion returns to heat: hamim an is hamim that is very hot. Water kept ready can be at its hottest as well.",
+            "bn": "ইবন কাসীর জবাব দেন, আর তাঁর জবাব হলো দুটি অর্থে বিরোধ নেই। তিনি বলেন, পানি উপস্থিত হওয়া আল-কুরাযী থেকে প্রথমে বর্ণিত কথাটিকে, অর্থাৎ পানি গরম হওয়াকে, বাতিল করে না। পাশে তিনি দুটি আয়াত রাখেন। ৮৮:৫, আনিয়া এক ঝরনা, যার ব্যাখ্যা তিনি দেন এমন তীব্র গরম, যা সহ্য করা যায় না। আর ৩৩:৫৩, যেখানে শব্দটি খাবার ভালোভাবে রান্না হওয়া নিয়ে। শেষে তিনি তাপের কথাতেই ফেরেন: হামীমিন আন মানে খুব গরম হামীম। তৈরি রাখা পানি তো একই সঙ্গে সবচেয়ে গরমও হতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Valley Called An",
+          "bn": "আন নামের এক উপত্যকা"
+        },
+        "p": [
+          {
+            "en": "A third explanation makes the word a name. Al-Baghawi reports from Ka'b al-Ahbar, and al-Qurtubi from Ka'b, that An is one of the valleys of Jahannam. The report goes on to tell what happens there, and ends by quoting this verse. Neither commentator gives a chain for it here, and neither raises it to the Prophet ﷺ. It is mentioned so that the reader knows it exists, and its details are left out. So are those of al-Qurazi's longer report in Ibn Kathir, about a servant seized by the forelock in that water.",
+            "bn": "তৃতীয় একটি ব্যাখ্যায় শব্দটি একটি নাম। বাগাভী কা'ব আল-আহবার থেকে, আর কুরতুবী কা'ব থেকে আনেন, আন হলো জাহান্নামের উপত্যকাগুলোর একটি। সেখানে কী ঘটে, বর্ণনাটি তা-ও বলে, আর শেষ হয় এ আয়াত দিয়ে। দুজনের কেউ এখানে এর কোনো সনদ দেন না, নবী ﷺ পর্যন্তও পৌঁছান না। বর্ণনাটি যে আছে, পাঠক যেন তা জানেন, সে জন্যই এর উল্লেখ। বিস্তারিত বাদ রাখা হলো। ইবন কাসীরে আল-কুরাযীর লম্বা বর্ণনাটির বিস্তারিতও বাদ রইল, যেখানে এক বান্দাকে কপালের চুল ধরে ওই পানিতে রাখার কথা আছে।"
+          },
+          {
+            "en": "Al-Qurtubi says that the word carries three senses, and he numbers only the first, the water whose heat has ended. The sayings that follow give the valley and the thing that is present. He does not choose among them. At-Tabari records no valley under this verse, and neither do Ibn Kathir, as-Sa'di or the Muyassar. So the reading most widely shared is the plain sense, water at the end of its heat, and the other two are kept with the names of those who held them.",
+            "bn": "কুরতুবী বলেন, শব্দটির তিনটি অর্থ আছে। তবে নম্বর দেন কেবল প্রথম অর্থটির: যে পানির তাপ শেষ সীমায় পৌঁছেছে। এর পরের উক্তিগুলোতে আসে উপত্যকা আর উপস্থিত থাকার অর্থ। এর মধ্যে কোনোটি তিনি বেছে নেন না। এ আয়াতের নিচে তাবারী কোনো উপত্যকার কথা লেখেন না, ইবন কাসীর, সা'দী বা মুয়াসসারও না। তাই সবচেয়ে বেশি মুফাসসিরের কথায় যে অর্থ পাওয়া যায়, তা সোজা অর্থটাই: শেষ সীমার গরম পানি। অন্য দুটি মত রইল যাঁদের মত, তাঁদের নামেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Crying for Relief, Finding Heat",
+          "bn": "স্বস্তি চেয়ে মেলে তাপ"
+        },
+        "p": [
+          {
+            "en": "Why would anyone go toward such water? Al-Baghawi answers: when they cry for relief from the heat of the Fire, their punishment is made the hamim that is an, which has become like al-muhl. He then quotes 18:29, where those who cry for relief are given water like al-muhl, a word whose meanings are set out in the reflection on that verse. Al-Qurtubi has the same thought after Qatada's saying: when they seek relief from the Fire, that is made their relief.",
+            "bn": "এমন পানির দিকে কেউ যাবে কেন? বাগাভী জবাব দেন: আগুনের তাপ থেকে বাঁচতে তারা যখন ফরিয়াদ করবে, তখন তাদের শাস্তি করা হবে সেই হামীম, যা চূড়ান্ত গরম, যা আল-মুহলের মতো হয়ে গেছে। এরপর তিনি আনেন ১৮:২৯, যেখানে ফরিয়াদকারীদের দেওয়া হয় আল-মুহলের মতো পানি। শব্দটির অর্থগুলো আছে ওই আয়াতের আলোচনায়। কাতাদার উক্তির পরে কুরতুবীতেও একই কথা: আগুন থেকে বাঁচতে তারা যখন সাহায্য চাইবে, তখন সেটাকেই করা হবে তাদের সাহায্য।"
+          },
+          {
+            "en": "This explains the verb better than any picture could. They go from the Fire because it burns, and what they reach burns too, so they go back. Ibn Kathir and the Muyassar add only that the drink cuts what is inside them, and we need not go further than that. In the Gardens the same verb is used the other way: in 52:24 and 56:17 it is the youths who go round, bringing cups, while the people of the Garden rest. That comparison is a reader's own. None of the commentaries read here makes it under this verse.",
+            "bn": "কোনো ছবির চেয়ে এ কথাটাই ক্রিয়াটিকে ভালো বোঝায়। আগুন পোড়ায় বলে তারা সেখান থেকে সরে, যেখানে পৌঁছায় সেটাও পোড়ায়, তাই আবার ফেরে। ইবন কাসীর আর মুয়াসসার শুধু এটুকু যোগ করেন যে সেই পানীয় ভেতরটা কেটে দেয়। এর বেশি বলার দরকার নেই। জান্নাতে একই ক্রিয়া আসে উল্টো দিক থেকে। ৫২:২৪ আর ৫৬:১৭ আয়াতে ঘোরে কিশোরেরা, পানপাত্র নিয়ে, আর জান্নাতবাসীরা থাকেন বিশ্রামে। এ তুলনা একজন পাঠকের নিজের। এখানে পড়া কোনো তাফসীর এ আয়াতের নিচে তা করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told Before the First Round",
+          "bn": "প্রথম চক্করের আগেই জানানো"
+        },
+        "p": [
+          {
+            "en": "Then 55:45 asks again which of your Lord's favours you two will deny. What favour is there here? Al-Qurtubi answers under this verse: the favour, in describing the terror of the Resurrection and the punishment of the criminals, is that it restrains from sins and encourages acts of obedience. Tantawi, on 55:45, says that punishing wrongdoers and rewarding the obedient shows the perfection of His justice, and His grace to whoever feared standing before his Lord. Ibn Kathir's similar remark is given in the reflection on 55:37.",
+            "bn": "এরপর ৫৫:৪৫ আবার প্রশ্ন করে: তোমরা দুজন তোমাদের রবের কোন নিয়ামত অস্বীকার করবে? এখানে নিয়ামত কোথায়? কুরতুবী এ আয়াতের নিচেই জবাব দেন: কিয়ামতের ভয়াবহতা আর অপরাধীদের শাস্তির এই বর্ণনায় নিয়ামত হলো, তা গুনাহ থেকে ফেরায় আর আনুগত্যে উৎসাহ দেয়। ৫৫:৪৫-এর নিচে তানতাবী বলেন, গুনাহগারদের শাস্তি আর অনুগতদের প্রতিদান আল্লাহর পূর্ণ ন্যায়বিচার দেখায়। আর যে তার রবের সামনে দাঁড়ানোকে ভয় করেছে, তার উপর আল্লাহর অনুগ্রহও দেখায়। ইবন কাসীরের কাছাকাছি একটি মন্তব্য আছে ৫৫:৩৭-এর আলোচনায়।"
+          },
+          {
+            "en": "No commentary read here attaches a graded hadith to this verse. Al-Qurtubi relays, with no chain or collector, a report about the Prophet ﷺ and a young man reciting 55:37 at night; it is only mentioned here. One thing needs saying plainly. The verse describes the criminals of that Day, and it licenses nothing against any living person or community. Who will be among them is known to Allah alone. No reader may place a neighbour, a relative or someone who has died in that circle.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে মান উল্লেখ করা কোনো হাদীস আনে না। কুরতুবী সনদ বা সংকলকের নাম ছাড়াই একটি বর্ণনা আনেন, নবী ﷺ আর রাতে ৫৫:৩৭ তিলাওয়াত করা এক যুবককে নিয়ে। এখানে শুধু তার উল্লেখ রইল। একটি কথা সোজাসুজি বলা দরকার। আয়াতটি সেই দিনের অপরাধীদের বিবরণ দেয়। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। তাদের মধ্যে কে থাকবে, তা কেবল আল্লাহ জানেন। কোনো প্রতিবেশী, আত্মীয় বা মৃত মানুষকে সেই দলে বসানোর অধিকার কোনো পাঠকের নেই।"
+          },
+          {
+            "en": "What a reader can do is take the warning personally, while it is still only words. In this life turning still works. A person who leaves a wrong today and asks Allah's forgiveness has not gone round to another fire. Two verses on, 55:46 speaks of the one who feared standing before his Lord, and promises him two gardens. The surah places that promise directly after this circle and its question, so whoever hears the one is already being shown the way to the other.",
+            "bn": "পাঠক যা করতে পারেন তা হলো, কথাটা এখনো শুধু কথা থাকতেই সতর্কবাণীটা নিজের জন্য নেওয়া। এই জীবনে ফিরলে এখনো কাজ হয়। আজ যে একটি গুনাহ ছেড়ে আল্লাহর কাছে মাফ চায়, সে ঘুরে আরেক আগুনে গিয়ে পড়েনি। দুই আয়াত পরেই, ৫৫:৪৬ আয়াতে, আসে সেই মানুষের কথা যে তার রবের সামনে দাঁড়ানোকে ভয় করেছে, আর তার জন্য দুটি বাগানের প্রতিশ্রুতি। সূরাটি সেই প্রতিশ্রুতি রেখেছে এই চক্কর আর তার প্রশ্নের ঠিক পরেই। তাই যে এটি শোনে, তাকে ওই পথটাও দেখিয়ে দেওয়া হচ্ছে।"
+          }
+        ]
+      }
+    ]
+  },
   "55:46-47": {
     "sections": [
       {

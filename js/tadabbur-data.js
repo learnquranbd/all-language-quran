@@ -78361,6 +78361,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Judge a wrong by how it stands with your Lord, not by how small it feels or who noticed it; leave it because He detests it.",
     "lessonBn": "কোনো অন্যায় কত ছোট মনে হলো বা কে দেখল, তা দিয়ে তাকে মাপবেন না; আপনার রবের কাছে তা কেমন, সেটা দেখুন, আর তিনি ঘৃণা করেন বলেই তা ছেড়ে দিন।"
+  },
+  "55:44": {
+    "reflectionEn": "They go round. That is all the verse says they do. On one side is the Fire they had called a lie, on the other is water heated to its very limit, and the path between the two leads only back again. In this life, when one thing hurts I turn to another, and very often the turning helps: shade after sun, water after thirst. Here the turning itself has become part of the punishment. I am not told this so that I can picture other people there. I am told it while I can still walk another way. Which circles am I going round in now, leaving one wrong only to rest in another? And what would it take to step out of the circle today, toward Allah?",
+    "reflectionBn": "তারা ঘুরছে। আয়াত তাদের আর কোনো কাজের কথা বলে না। একদিকে সেই আগুন, যাকে তারা মিথ্যা বলেছিল। অন্যদিকে পানি, যার তাপ শেষ সীমায় পৌঁছে গেছে। মাঝখানের পথটা কেবল আগের জায়গাতেই ফিরিয়ে আনে। এই জীবনে এক জিনিসে কষ্ট পেলে আমি আরেক দিকে ফিরি, আর অনেক সময় তাতে আরামও মেলে: রোদের পরে ছায়া, তৃষ্ণার পরে পানি। সেখানে এই ফেরাটাই শাস্তির অংশ। অন্য কাউকে সেখানে কল্পনা করার জন্য কথাটা আমাকে শোনানো হয়নি। শোনানো হয়েছে এমন সময়ে, যখন আমি এখনো অন্য পথে হাঁটতে পারি। আজ আমি কোন কোন চক্করে ঘুরছি, এক গুনাহ ছেড়ে আরেক গুনাহে গিয়ে জিরিয়ে নিচ্ছি? আজই সেই চক্কর থেকে বেরিয়ে আল্লাহর দিকে পা বাড়াতে আমার কী লাগবে?",
+    "pointsEn": [
+      "Is there a wrong I keep leaving and coming back to, as if the next round will end differently?",
+      "When I am in distress, where do I run first for relief, and does that place bring me nearer to Allah or only back to where I was?",
+      "How do I listen to verses of warning: as news about other people, or as words sent to me while I still have time?",
+      "Can I thank Allah for a warning as sincerely as I thank Him for a gift?",
+      "What is one step out of an old circle that I can take before today ends?"
+    ],
+    "pointsBn": [
+      "এমন কোনো গুনাহ কি আছে, যা আমি বারবার ছাড়ি আর বারবার তাতে ফিরি, যেন পরের বার ফল অন্যরকম হবে?",
+      "কষ্টে পড়লে স্বস্তির খোঁজে আমি সবার আগে কোথায় ছুটি? সে জায়গা কি আমাকে আল্লাহর কাছে নেয়, নাকি আগের জায়গাতেই ফিরিয়ে আনে?",
+      "সতর্কবাণীর আয়াত আমি কীভাবে শুনি? অন্য মানুষের খবর হিসেবে, নাকি সময় থাকতে আমার কাছে পাঠানো কথা হিসেবে?",
+      "নিয়ামতের জন্য যেমন মন থেকে শুকরিয়া জানাই, একটি সতর্কবাণীর জন্যও কি আল্লাহকে তেমন শুকরিয়া জানাতে পারি?",
+      "পুরোনো কোনো চক্কর থেকে বেরোতে আজ দিন ফুরানোর আগে আমি কোন একটি পদক্ষেপ নিতে পারি?"
+    ],
+    "lessonEn": "Take this warning as a kindness that reached you in time: leave the wrong you keep circling back to, and turn to Allah while turning still brings relief.",
+    "lessonBn": "এই সতর্কবাণীকে সময়মতো পৌঁছানো এক দয়া হিসেবে নিন। যে গুনাহে ঘুরেফিরে ফিরে আসেন তা ছাড়ুন, আর ফিরলে যখন এখনো স্বস্তি মেলে, তখনই আল্লাহর দিকে ফিরুন।"
   }
 };
 
