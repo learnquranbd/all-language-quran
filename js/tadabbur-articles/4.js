@@ -11727,6 +11727,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:113": {
+    "sections": [
+      {
+        "h": {
+          "en": "Were It Not for His Favour",
+          "bn": "তাঁর অনুগ্রহ না থাকলে"
+        },
+        "p": [
+          {
+            "en": "Wa-lawla fadlu llahi 'alayka wa-rahmatuhu la-hammat ta'ifatun minhum an yudilluk: were it not for Allah's favour upon you and His mercy, a party of them would have resolved to mislead you. The three verses before this one each open with whoever and speak to anyone at all. Now the talk returns to one man, the Prophet ﷺ, as it did in 4:105, and it stays with him to the end. In thirty-three Arabic words he learns what was attempted, what it came to, and what he was given.",
+            "bn": "ওয়া লাওলা ফাদলুল্লাহি আলাইকা ওয়া রাহমাতুহু লাহাম্মাত তাইফাতুম মিনহুম আই ইউদিল্লূক: তোমার উপর আল্লাহর অনুগ্রহ আর তাঁর রহমত না থাকলে তাদের একদল তোমাকে পথচ্যুত করার সংকল্প করে ফেলত। ঠিক আগের তিনটি আয়াতের প্রতিটি শুরু হয়েছে 'যে কেউ' দিয়ে, কথাটা সেখানে সবার জন্য। এবার কথা ফিরে এল একজনের কাছে, নবী ﷺ-এর কাছে, যেমন ছিল ৪:১০৫-এ, আর শেষ পর্যন্ত তাঁর সঙ্গেই রইল। তেত্রিশটি আরবি শব্দে তাঁকে জানানো হলো কী চেষ্টা হয়েছিল, তার পরিণতি কী হলো, আর তাঁকে কী দেওয়া হয়েছে।"
+          },
+          {
+            "en": "What was this favour? Al-Qurtubi, who notes that the word after lawla is a subject whose predicate is left unspoken, fills in the sense: His favour and mercy in alerting you to the truth. He adds another answer under it is said: prophethood and protection. Al-Muyassar joins both, the blessing of prophethood, and protection through what was revealed to him. At-Tabari keeps close to the case: Allah protected you by granting you success and by making the traitor's affair clear to you, so you held back from arguing for him.",
+            "bn": "কী ছিল সেই অনুগ্রহ? কুরতুবী জানান, লাওলার পরের শব্দটি বাক্যের উদ্দেশ্য, আর তার বিধেয় উহ্য থাকে। তারপর অর্থটা তিনি পূর্ণ করেন এভাবে: সত্যের ব্যাপারে তোমাকে সজাগ করে দেওয়াই সেই অনুগ্রহ ও রহমত। 'বলা হয়' বলে তিনি আরেকটি উত্তরও দেন: নবুওয়াত ও হেফাজত। মুয়াসসার দুটোকে মিলিয়ে দেয়: নবুওয়াতের নিয়ামত, আর তাঁর কাছে যে ওহী এসেছে তার মাধ্যমে হেফাজত। তাবারী থাকেন ঘটনার কাছাকাছি: আল্লাহ তোমাকে তাওফীক দিয়ে আর ওই খিয়ানতকারীর ব্যাপারটা স্পষ্ট করে দিয়ে রক্ষা করেছেন, তাই তুমি তার পক্ষে তর্ক করা থেকে বিরত থেকেছ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Party, and What It Wanted",
+          "bn": "একটি দল, আর তাদের চাওয়া"
+        },
+        "p": [
+          {
+            "en": "Who are they? At-Tabari says a group of those who betray themselves, the people of 4:107, and al-Muyassar says the same. Al-Baghawi says the people of Tu'mah, the man they were defending. Ibn Kathir, through Ibn Abi Hatim, relays from Qatadah ibn an-Nu'man (RA), without grading the report, that it was one man and his companions. He explains: they had praised the Banu Ubayriq and blamed Qatadah for suspecting them. The theft behind all this is told in the reflections on 4:105 and 4:110, and the blame thrown on an innocent in the one on 4:112.",
+            "bn": "এরা কারা? তাবারী বলেন, যারা নিজেদের সঙ্গে খিয়ানত করে তাদেরই একটি দল, অর্থাৎ ৪:১০৭-এর লোকেরা। মুয়াসসারের কথাও তাই। বাগাভী বলেন, তু'মার লোকেরা, যার পক্ষ তারা নিচ্ছিল। ইবন কাসীর ইবন আবী হাতিমের সূত্রে কাতাদা ইবনুন নু'মান (রাঃ) থেকে আনেন যে, দলটি ছিল একজন লোক আর তার সঙ্গীরা। বর্ণনাটির কোনো মান তিনি বলেননি। ব্যাখ্যায় বলেন, তারা বনু উবাইরিকের প্রশংসা করেছিল, আর তাদের সন্দেহ করায় দোষ দিয়েছিল কাতাদাকেই। এর পেছনের চুরির ঘটনা আছে ৪:১০৫ ও ৪:১১০-এর আলোচনায়, আর নির্দোষের ঘাড়ে দোষ চাপানোর কথা ৪:১১২-এর আলোচনায়।"
+          },
+          {
+            "en": "What did they want? At-Tabari lists three things: they clouded the traitor's affair, they testified that he was innocent of the charge, and they asked the Prophet ﷺ to excuse him before his Companions. Al-Qurtubi: they asked him to clear Ibn Ubayriq and attach the charge to the Jewish man. Al-Baghawi: they meant to confuse the matter until he would defend Tu'mah. Allah then sent down, in Ibn Kathir's words, the decision of the case and its clarification for His Messenger ﷺ.",
+            "bn": "তারা কী চেয়েছিল? তাবারী তিনটি কাজের কথা বলেন: খিয়ানতকারীর ব্যাপারটা তারা ঘোলাটে করেছে, সে অভিযোগ থেকে মুক্ত বলে সাক্ষ্য দিয়েছে, আর নবী ﷺ-কে অনুরোধ করেছে সাহাবীদের সামনে তার পক্ষে ওজর পেশ করতে। কুরতুবীর ভাষায়, তারা চেয়েছিল ইবন উবাইরিককে নির্দোষ ঘোষণা করে দোষটা ইহুদি লোকটির উপর দেওয়া হোক। বাগাভী বলেন, উদ্দেশ্য ছিল ব্যাপারটা গুলিয়ে দেওয়া, যাতে তিনি তু'মার পক্ষ নেন। তখন আল্লাহ, ইবন কাসীরের কথায়, তাঁর রাসূল ﷺ-এর জন্য মামলার ফয়সালা নাযিল করলেন, সব পরিষ্কার করে দিলেন।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes some people in one case in Madinah long ago, and in al-Qurtubi's telling the man it protects from a false charge was a Jew. It licenses nothing against any living person or community: not against Muslims or Jews, and not against any clan or family that shares a name with those in the reports. It names a deed, and the deed is what each of us checks for in himself.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি বলছে অনেক আগের মদিনার একটি ঘটনার কিছু লোকের কথা। আর কুরতুবীর বর্ণনায়, মিথ্যা অভিযোগ থেকে যাকে এখানে বাঁচানো হলো, তিনি ছিলেন ইহুদি। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। মুসলিমদের বিরুদ্ধে না, ইহুদিদের বিরুদ্ধে না, বর্ণনার কারও সঙ্গে নাম মেলে এমন কোনো গোত্র বা পরিবারের বিরুদ্ধেও না। আয়াত একটি কাজের কথা বলেছে, আর সে কাজটা আছে কি না, আমরা প্রত্যেকে খুঁজব নিজের ভেতরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Would Have, or Did?",
+          "bn": "করতে চাইত, নাকি চেয়েছিল?"
+        },
+        "p": [
+          {
+            "en": "The verb hammat, they set their minds to it, is read in two ways. Al-Muyassar takes it as something that the favour prevented: a group would have resolved to make you slip from the path of truth. Al-Baghawi takes it as something that happened: la-hammat means they had indeed intended it, that is, they kept it hidden within. At-Tabari keeps the verse's own wording in his gloss, yet a few lines on he speaks of these who set out to mislead you. The two readings agree that the attempt reached nothing.",
+            "bn": "হাম্মাত মানে মনে মনে ঠিক করা, সংকল্প করা। ক্রিয়াটি দুভাবে পড়া হয়েছে। মুয়াসসারের পাঠে, অনুগ্রহ এই সংকল্পটাকেই ঠেকিয়ে দিয়েছে: তা না হলে একদল তোমাকে হকের পথ থেকে সরানোর সংকল্প করে ফেলত। বাগাভীর পাঠে, সংকল্পটা সত্যিই হয়েছিল: লাহাম্মাত মানে তারা অবশ্যই চেয়েছিল, অর্থাৎ মনে লুকিয়ে রেখেছিল। তাবারী শব্দের ব্যাখ্যায় আয়াতের ভাষাটাই রাখেন, কিন্তু কয়েক লাইন পরে তাদের কথা বলেন এভাবে, যারা তোমাকে পথচ্যুত করতে চেয়েছিল। চেষ্টাটা যে কোথাও পৌঁছায়নি, এ নিয়ে দুই পাঠে অমিল নেই।"
+          },
+          {
+            "en": "And what would misleading mean here? At-Tabari glosses it as making him slip from the path of truth in this ruling. As-Sa'di explains that going astray is of two kinds: in knowledge, which is not knowing the truth, and in action, which is doing other than what one must. To argue for someone in the wrong belongs to straying, he says, and Allah guarded His Messenger ﷺ from this kind just as He guarded him from straying in deeds. The verse speaks of what others intended, and of a guard that stood.",
+            "bn": "এখানে পথচ্যুত করা মানে কী? তাবারীর ব্যাখ্যায়, এই বিচারে তাঁকে হকের পথ থেকে সরিয়ে দেওয়া। সা'দী বলেন, পথ হারানো দুই রকম। একটা জ্ঞানে, মানে সত্যটা না জানা। আরেকটা কাজে, মানে যা করা উচিত তার উল্টো করা। তাঁর মতে, অন্যায়কারীর পক্ষে তর্ক করাও পথ হারানোর মধ্যে পড়ে। আল্লাহ তাঁর রাসূল ﷺ-কে এ থেকে রক্ষা করেছেন, যেমন রক্ষা করেছেন আমলে পথ হারানো থেকে। আয়াত বলছে অন্যদের মতলবের কথা, আর এমন এক পাহারার কথা যা অটুট ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Trap Closed on Its Makers",
+          "bn": "ফাঁদে পড়ল ফাঁদ পাতা লোকেরাই"
+        },
+        "p": [
+          {
+            "en": "Wa-ma yudilluna illa anfusahum: and they mislead none but themselves. At-Tabari stops to ask how people can mislead themselves, and answers from the case. Allah had already forbidden them to help each other in sin and aggression, and commanded them to help each other in what is right. So their duty was to stand with whoever had been wronged. They spent their effort on the traitors instead, and so took themselves down a road Allah had not allowed.",
+            "bn": "ওয়া মা ইউদিল্লূনা ইল্লা আনফুসাহুম: আর তারা নিজেদের ছাড়া আর কাউকে পথচ্যুত করে না। তাবারী এখানে থেমে প্রশ্ন তোলেন, মানুষ নিজেকে পথচ্যুত করে কীভাবে? উত্তরটা দেন ঘটনা থেকেই। গুনাহ আর সীমালঙ্ঘনে একে অন্যকে সাহায্য করতে আল্লাহ আগেই নিষেধ করেছিলেন, আদেশ দিয়েছিলেন হকের কাজে সাহায্য করতে। তাই তাদের কর্তব্য ছিল মজলুমের পাশে দাঁড়ানো। তা না করে তারা খাটল খিয়ানতকারীদের জন্য। এভাবে নিজেদের তারা এমন রাস্তায় নামাল, যার অনুমতি আল্লাহ দেননি।"
+          },
+          {
+            "en": "Others look at where the damage lands. Al-Qurtubi: they are doing the work of those who stray, so its evil result returns to them. Al-Baghawi says the same of the result. As-Sa'di widens it to every schemer: the plot did not bring them what they were after, and all they gained was disappointment, deprivation, sin and loss. 4:111 has just said that whoever earns a sin earns it only against himself. Here, we may add, that rule is at work in a whole group at once.",
+            "bn": "অন্যরা দেখেন ক্ষতিটা গিয়ে পড়ে কোথায়। কুরতুবী বলেন, তারা পথহারাদের কাজই করছে, তাই তার মন্দ ফল ফিরে আসে তাদেরই উপর। বাগাভীও ফলের ব্যাপারে একই কথা বলেন। সা'দী কথাটা ছড়িয়ে দেন সব চক্রান্তকারীর উপর: যা চেয়েছিল চক্রান্ত করে তা পায়নি। জুটেছে কেবল ব্যর্থতা, বঞ্চনা, গুনাহ আর লোকসান। একটু আগেই ৪:১১১ বলেছে, গুনাহ যে কামায় সে কামায় নিজেরই বিরুদ্ধে। আমরা যোগ করতে পারি, সেই নিয়মটাই এখানে একসঙ্গে গোটা একটা দলের বেলায় খাটতে দেখা যাচ্ছে।"
+          },
+          {
+            "en": "A general narration, which the commentaries do not attach here, fits. Abu Dawud (3597), without grading it, records from Abdullah ibn Umar (RA) that the Messenger of Allah ﷺ said: \"If anyone's intercession intervenes as an obstacle to one of the punishments prescribed by Allah, he has opposed Allah; if anyone disputes knowingly about something which is false, he remains in the displeasure of Allah till he desists, and if anyone makes an untruthful accusation against a Muslim, he will be made by Allah to dwell in the corrupt fluid flowing from the inhabitants of Hell till he retracts his statement.\" The Arabic has mu'min, believer, not Muslim.",
+            "bn": "এর পাশে একটি সাধারণ হাদীস মানিয়ে যায়, যদিও এখানে পড়া তাফসীরগুলোর কোনোটি একে এ আয়াতের সঙ্গে জোড়েনি। আবূ দাউদ (৩৫৯৭) কোনো মান উল্লেখ না করে আব্দুল্লাহ ইবন উমর (রাঃ) থেকে বর্ণনা করেন, আল্লাহর রাসূল ﷺ বলেছেন: \"যার সুপারিশ আল্লাহর নির্ধারিত কোনো দণ্ডের পথে বাধা হয়ে দাঁড়াল, সে আল্লাহর বিরোধিতা করল। যে জেনেশুনে বাতিলের পক্ষে বিবাদ করে, তা না ছাড়া পর্যন্ত সে আল্লাহর অসন্তুষ্টির মধ্যেই থাকে। আর যে কোনো মুমিন সম্পর্কে এমন কথা বলে যা তার মধ্যে নেই, সে নিজের কথা থেকে সরে না আসা পর্যন্ত আল্লাহ তাকে জাহান্নামীদের দেহনিঃসৃত পুঁজের মধ্যে রাখবেন।\" (আমাদের অনুবাদ) প্রকাশিত ইংরেজি অনুবাদে মুমিনের জায়গায় আছে মুসলিম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing They Could Touch",
+          "bn": "কোনো ক্ষতিই নাগাল পায়নি"
+        },
+        "p": [
+          {
+            "en": "Wa-ma yadurrunaka min shay': and they do not harm you in anything. Al-Qurtubi gives the reason in two words of Arabic: because you are protected. At-Tabari says Allah makes you firm, sets you right in your affairs, and shows you plainly the matter of those who tried to turn you from the truth, exposing the traitor and them with him. Ma'arif al-Qur'an hears comfort in it: you are not alone, for Allah's grace and mercy is with you.",
+            "bn": "ওয়া মা ইয়াদুররূনাকা মিন শাই: আর তারা তোমার কোনো ক্ষতিই করতে পারে না। কুরতুবী কারণটা বলেন আরবি দুই শব্দে: কারণ তুমি সুরক্ষিত। তাবারী বলেন, আল্লাহ তোমাকে অবিচল রাখেন, তোমার কাজে সঠিক পথে রাখেন। যারা তোমাকে হক থেকে সরাতে চেয়েছিল, তাদের ব্যাপারটাও তিনি তোমার সামনে খুলে দেন। তাতে ওই খিয়ানতকারী ধরা পড়ে, সঙ্গে তারাও। মাআরিফুল কুরআন এতে সান্ত্বনা শোনে: তুমি একা নও, আল্লাহর অনুগ্রহ ও রহমত তোমার সঙ্গে আছে।"
+          },
+          {
+            "en": "The next words are: and Allah has sent down to you the Book and the wisdom. Al-Qurtubi offers two ways of joining them on. They may begin a new sentence, or the and may describe the circumstances, as when someone says, I came to you with the sun rising. Then it is all one statement: they do not harm you in anything, while Allah has sent the Qur'an down upon you. Read like that, the protection came as revelation.",
+            "bn": "এর পরের কথা: আর আল্লাহ তোমার উপর নাযিল করেছেন কিতাব ও হিকমত। আগের কথার সঙ্গে এর যোগ কুরতুবী দুই ভাবে দেখান। হতে পারে এখান থেকে নতুন বাক্য শুরু। আবার হতে পারে এই 'ওয়া' তখনকার অবস্থা বোঝাচ্ছে, যেমন কেউ বলে, আমি তোমার কাছে এলাম আর তখন সূর্য উঠছে। তখন পুরোটা মিলে একটাই কথা: তারা তোমার কোনো ক্ষতি করতে পারে না, যখন আল্লাহ তোমার উপর কুরআন নাযিল করেছেন। এভাবে পড়লে হেফাজতটা এসেছিল ওহী হয়েই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wisdom in a Judge's Hands",
+          "bn": "বিচারকের হাতে হিকমত"
+        },
+        "p": [
+          {
+            "en": "The Book is the Qur'an, say al-Baghawi, Ibn Kathir and at-Tabari. The wisdom is read in several ways. Ibn Kathir says it is the Sunnah, and al-Muyassar the Sunnah that makes the Qur'an clear. Al-Qurtubi and al-Baghawi give a meaning that fits the scene, a judge with a case before him: judging by revelation. At-Tabari says it is what the Book mentions in brief: its lawful and unlawful, its commands and prohibitions, its rulings, its promise and its threat. What the word gathers elsewhere is set out in the reflections on 2:129 and 2:269.",
+            "bn": "কিতাব মানে কুরআন, বলেন বাগাভী, ইবন কাসীর ও তাবারী। হিকমত শব্দটি পড়া হয়েছে কয়েকভাবে। ইবন কাসীর বলেন, তা সুন্নাহ। মুয়াসসার বলে, সেই সুন্নাহ যা কুরআনকে স্পষ্ট করে। কুরতুবী ও বাগাভী যে অর্থ দেন, তা এই দৃশ্যের সঙ্গে খাপ খায়, যেখানে বিচারকের সামনে একটা মামলা: ওহী দিয়ে বিচার করা। তাবারী বলেন, কিতাবে যা সংক্ষেপে বলা আছে তা-ই হিকমত: তার হালাল ও হারাম, আদেশ ও নিষেধ, বিধান, ওয়াদা আর সতর্কবাণী। অন্য জায়গায় শব্দটি কী কী অর্থ ধরে, তা আছে ২:১২৯ ও ২:২৬৯-এর আলোচনায়।"
+          },
+          {
+            "en": "As-Sa'di leaves two doors open. Either it is the Sunnah, which, he notes, some of the early Muslims said comes down to him as the Qur'an does. Or it is knowing the inner reasons of the law beyond its rulings, and putting each thing in its place. Ma'arif al-Qur'an takes the first and explains the pairing: both were sent down by Allah. The Qur'an's words and meanings are His; in the Sunnah the meanings are from Him and the words are the Messenger's ﷺ. So both, it says, are to be acted upon.",
+            "bn": "সা'দী দুই দরজা খোলা রাখেন। হয় হিকমত মানে সুন্নাহ, যার ব্যাপারে তিনি জানান, সালাফের কেউ কেউ বলেছেন যে কুরআন যেমন নাযিল হয়, সুন্নাহও তাঁর উপর তেমনি নাযিল হয়। নয়তো এর মানে বিধান জানার উপরে শরীয়তের ভেতরের রহস্য জানা, আর প্রতিটি জিনিসকে তার ঠিক জায়গায় রাখা। মাআরিফুল কুরআন প্রথমটি নেয় আর দুটো একসঙ্গে আসার কারণ বোঝায়: দুটোই আল্লাহর নাযিল করা। কুরআনের শব্দ ও অর্থ দুটোই তাঁর। সুন্নাহর অর্থ তাঁর কাছ থেকে, শব্দ রাসূল ﷺ-এর। তাই দুটোর উপরই আমল করতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taught What He Had Not Known",
+          "bn": "যা জানতেন না, তা শেখানো হলো"
+        },
+        "p": [
+          {
+            "en": "Wa-'allamaka ma lam takun ta'lam: and He taught you what you did not know. What was it? Al-Qurtubi: the laws and rulings. Al-Baghawi: rulings, and, it is said, some knowledge of the unseen. At-Tabari: news of the first people and the last, what was and what will be. As-Sa'di does not divide it: it covers everything Allah taught him. Ibn Kathir explains the time rather than the content: before this was sent down to you. For that he cites 42:52 and 28:86, whose reflections take up what he knew and hoped for before revelation.",
+            "bn": "ওয়া আল্লামাকা মা লাম তাকুন তা'লাম: আর তিনি তোমাকে শিখিয়েছেন যা তুমি জানতে না। কী সেই শিক্ষা? কুরতুবী বলেন, শরীয়তের বিধিবিধান। বাগাভী বলেন, বিধান, আর 'বলা হয়' যে তা গায়েবের কিছু জ্ঞান। তাবারী বলেন, আগের ও পরের মানুষদের খবর, যা হয়ে গেছে আর যা হবে। সা'দী ভাগ করেন না: আল্লাহ তাঁকে যা কিছু শিখিয়েছেন, সবই এর মধ্যে। ইবন কাসীর বিষয় নয়, সময়টা বুঝিয়ে দেন: তোমার উপর এসব নাযিল হওয়ার আগে। এর জন্য তিনি আনেন ৪২:৫২ ও ২৮:৮৬। ওহীর আগে তিনি কী জানতেন আর কী আশা করতেন, সে কথা ওই দুই আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "As-Sa'di follows the sentence forward. Allah kept revealing to him, teaching him and perfecting him, until he rose to a station of knowledge beyond the reach of the first and the last, and was the most knowing of all creation. Ma'arif al-Qur'an sets the boundary on the other side: his knowledge was the measure Allah gave him, and was not equal to Allah's own knowledge of everything, though it was more than that of all created beings together. Both honour him ﷺ, and both trace what he knew to Allah, who taught him.",
+            "bn": "সা'দী কথাটাকে সামনে এগিয়ে নেন। আল্লাহ তাঁর কাছে ওহী পাঠাতেই থাকলেন, শেখাতে থাকলেন, পূর্ণ করতে থাকলেন। শেষে তিনি জ্ঞানের এমন স্তরে উঠলেন, যেখানে আগের বা পরের কেউ পৌঁছাতে পারে না। গোটা সৃষ্টির মধ্যে তিনিই সবচেয়ে বেশি জানেন। মাআরিফুল কুরআন অন্য দিকের সীমাটা টেনে দেয়: তাঁর জ্ঞান ততটুকু, যতটুকু আল্লাহ দিয়েছেন। সব কিছু জুড়ে আল্লাহর যে জ্ঞান, তা তার সমান নয়, যদিও সব সৃষ্টির জ্ঞান এক করলেও তাঁর জ্ঞান তার চেয়ে বেশি। দুজনেই তাঁকে ﷺ সম্মান করেন, আর দুজনেই দেখান, এ জ্ঞান এসেছে আল্লাহর কাছ থেকে, তিনিই শিখিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Favour at Both Ends",
+          "bn": "শুরুতে অনুগ্রহ, শেষেও অনুগ্রহ"
+        },
+        "p": [
+          {
+            "en": "Wa-kana fadlu llahi 'alayka 'azima: and Allah's favour upon you has been great. The phrase that opened the verse, Allah's favour upon you, also closes it, and everything else stands in between. As-Sa'di sorts what lies there into two gifts: one in action, being enabled to do what is due and kept from what is forbidden, and one in knowledge, the Book and the wisdom. The favour on him, he says, is greater than the favour on any other creature, and its kinds cannot be counted.",
+            "bn": "ওয়া কানা ফাদলুল্লাহি আলাইকা আযীমা: আর তোমার উপর আল্লাহর অনুগ্রহ বিশাল। যে কথা দিয়ে আয়াত শুরু, তোমার উপর আল্লাহর অনুগ্রহ, শেষও সেই কথায়। বাকি সব এ দুইয়ের মাঝখানে। মাঝখানের জিনিসগুলো সা'দী দুই নিয়ামতে সাজান। একটা আমলে: যা করা উচিত তা করার তাওফীক, আর হারাম থেকে হেফাজত। আরেকটা জ্ঞানে: কিতাব ও হিকমত। তিনি বলেন, তাঁর উপর আল্লাহর অনুগ্রহ অন্য যে কোনো সৃষ্টির উপর অনুগ্রহের চেয়ে বড়। তার রকমগুলো গুনে শেষ করা যায় না।"
+          },
+          {
+            "en": "At-Tabari turns the closing words into a reason for thanks. All of this is from Allah's favour upon you, he writes, ever since He created you; so thank Him for it. And he says how: by holding to His obedience, hurrying to what pleases Him, acting on what was sent down in His Book and His wisdom, and going against anyone who tries to turn you from His path. For it is Allah who takes charge of you by His favour and is enough for you against whoever means you harm, as He was in this case.",
+            "bn": "শেষের কথাগুলোকে তাবারী শোকরের কারণ বানিয়ে দেন। তিনি লেখেন, তোমাকে সৃষ্টি করার পর থেকে এ সবই তোমার উপর আল্লাহর অনুগ্রহ, তাই এর জন্য তাঁর শোকর করো। কীভাবে, তা-ও বলেন: তাঁর আনুগত্য আঁকড়ে ধরে, তাঁর সন্তুষ্টির দিকে দ্রুত এগিয়ে, তাঁর কিতাব ও হিকমতে যা নাযিল হয়েছে তার উপর আমল করে, আর যে তাঁর পথ থেকে সরাতে চায় তার বিপরীতে চলে। কারণ আল্লাহই নিজ অনুগ্রহে তোমার দেখাশোনা করেন। কেউ তোমার মন্দ চাইলে তার মোকাবিলায় তিনিই যথেষ্ট, যেমন ছিলেন এ ঘটনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Everyone Tells It Alike",
+          "bn": "সবাই যখন একই কথা বলে"
+        },
+        "p": [
+          {
+            "en": "The protection in this verse belongs to the Prophet ﷺ, and no reader can claim it. What we can take is the pattern. A family agrees on what to say before the mediator comes. Colleagues settle on one account of a loss, and it leaves out a name. A group chat is certain about a neighbour by the evening. Each voice makes the next one easier, and agreement starts to feel like proof. At-Tabari's point gives the useful question: who was wronged, and is anyone standing with them?",
+            "bn": "এ আয়াতে যে হেফাজতের কথা, তা নবী ﷺ-এর জন্য, কোনো পাঠক তা নিজের বলে দাবি করতে পারেন না। আমরা নিতে পারি ঘটনার ধরনটা। সালিশকারী আসার আগে পরিবারের সবাই ঠিক করে নেয় কী বলা হবে। লোকসানের হিসাবে সহকর্মীরা একই বিবরণ দেয়, শুধু একটা নাম বাদ থাকে। সন্ধ্যা হতে না হতেই গ্রুপ চ্যাটে সবাই নিশ্চিত, পাশের বাড়ির লোকটাই দোষী। একজনের কথায় আরেকজনের বলা সহজ হয়ে যায়, আর সবার একমত হওয়াটাকেই প্রমাণ মনে হতে থাকে। তাবারীর কথা থেকে কাজের প্রশ্নটা পাওয়া যায়: জুলুম হয়েছে কার উপর, আর তার পাশে কেউ আছে কি?"
+          },
+          {
+            "en": "If I have already joined such a story, the narration above leaves a way out: till he desists, till he retracts. I can go back to the people who heard me and say that I did not really know. And if I was stopped in time, by a fact that surfaced or a friend who told me the truth, the verse gives me the right word for it. That was not my cleverness. It was favour, and the answer to favour is thanks, and more care over what I vouch for next.",
+            "bn": "এমন কোনো গল্পে আমি যদি আগেই গলা মিলিয়ে থাকি, উপরের হাদীস ফেরার রাস্তা খোলা রাখে: তা না ছাড়া পর্যন্ত, কথা থেকে সরে না আসা পর্যন্ত। যারা আমার কথা শুনেছিল, তাদের কাছে ফিরে গিয়ে বলতে পারি, আসলে আমি নিশ্চিত জানতাম না। আর যদি সময়মতো থেমে গিয়ে থাকি, হয়তো কোনো তথ্য সামনে এসেছিল বা কোনো বন্ধু সত্যটা বলেছিল, তবে তার সঠিক নামটা আয়াতই শিখিয়ে দেয়। ওটা আমার বুদ্ধির জোর ছিল না, ছিল অনুগ্রহ। এর জবাব শোকর, আর পরের বার কারও হয়ে কথা বলার আগে আরও সাবধান হওয়া।"
+          }
+        ]
+      }
+    ]
+  },
   "4:114": {
     "sections": [
       {

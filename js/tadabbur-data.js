@@ -76081,6 +76081,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be grateful for everyone who prays for you, but go to Allah yourself, and never decide that another person is beyond His forgiveness.",
     "lessonBn": "যাঁরা আপনার জন্য দোয়া করেন তাঁদের প্রতি কৃতজ্ঞ থাকুন, তবে আল্লাহর কাছে নিজেও যান। আর কাউকে কখনো তাঁর ক্ষমার বাইরে ধরে নেবেন না।"
+  },
+  "4:113": {
+    "reflectionEn": "A group has agreed on a story. They come together, they sound certain, and they vouch for one of their own. What they want is a judgement that leans their way. This verse tells the Prophet ﷺ why it did not work: Allah's favour and mercy stood over him, and the truth was shown to him. Then it turns to the group and says something they had not reckoned with: the only people they led astray were themselves. That guarded place is his alone; no one else has been promised it. But I can thank Allah for the times I saw the truth before I signed my name, and ask an uncomfortable question: when everyone around me agrees on a version, do I check it, or do I join in?",
+    "reflectionBn": "কয়েকজন মিলে একটা গল্প ঠিক করে ফেলেছে। তারা একসঙ্গে আসে, জোর দিয়ে বলে, নিজেদের লোকের হয়ে সাক্ষ্য দেয়। চায়, রায়টা যেন তাদের দিকে হেলে পড়ে। সে চেষ্টা কেন সফল হলো না, এ আয়াত নবী ﷺ-কে তা জানিয়ে দেয়: তাঁর উপর ছিল আল্লাহর অনুগ্রহ আর রহমত, সত্যটা তাঁকে দেখিয়ে দেওয়া হয়েছিল। তারপর আয়াত ওই দলটির এমন এক হিসাব শোনায়, যা তারা কষেনি: পথ হারিয়েছে শুধু তারা নিজেরাই। ওই হেফাজতের জায়গাটা একমাত্র তাঁর, আর কাউকে এ কথা দেওয়া হয়নি। তবে নিজের নাম সই করার আগে যতবার সত্যটা আমার সামনে এসে গেছে, তার জন্য আমি আল্লাহর শোকর করতে পারি। আর একটা অস্বস্তিকর প্রশ্নও করতে পারি: চারপাশের সবাই যখন একই কথা বলে, আমি কি যাচাই করি, নাকি গলা মেলাই?",
+    "pointsEn": [
+      "When did I last back someone's account because we belong together, and not because I knew it was true?",
+      "Which wrong turn did I almost take, until something I learned in time stopped me, and have I thanked Allah for it?",
+      "If people I love asked me tonight to confirm a story I doubt, what would I say to them?",
+      "Is there a plan I am proud of that is quietly harming me more than the person it was aimed at?",
+      "What do I know today about my religion that I once did not, and who do I credit for it?"
+    ],
+    "pointsBn": [
+      "শেষ কবে আমি কারও কথায় সায় দিয়েছি শুধু সে আপন বলে, কথাটা সত্য জেনে নয়?",
+      "কোন ভুল পথে আমি প্রায় পা দিয়েই ফেলেছিলাম, সময়মতো কিছু একটা জেনে থেমে গেছি? সে জন্য কি আল্লাহর শোকর করেছি?",
+      "যে কথায় আমার সন্দেহ আছে, প্রিয় মানুষেরা আজ রাতেই যদি তাতে আমার সমর্থন চায়, আমি তাদের কী বলব?",
+      "এমন কোনো ফন্দি কি আমার আছে যা নিয়ে আমি মনে মনে খুশি, অথচ যার বিরুদ্ধে তা করা, তার চেয়ে আমারই ক্ষতি করছে বেশি?",
+      "দ্বীনের কোন কথাটা আজ জানি, যা একসময় জানতাম না? এর কৃতিত্ব আমি কাকে দিই?"
+    ],
+    "lessonEn": "Do not back a story just because your own people agree on it; whoever sets out to mislead others loses the way himself, and seeing the truth in time is Allah's favour.",
+    "lessonBn": "নিজের লোকেরা একমত বলেই কোনো কথায় গলা মেলাবেন না। অন্যকে যে ভুল পথে নিতে চায়, পথ হারায় সে নিজেই। আর সময়মতো সত্যটা দেখতে পাওয়া আল্লাহর অনুগ্রহ।"
   }
 };
 
