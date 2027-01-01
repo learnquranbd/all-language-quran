@@ -16467,6 +16467,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:224": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Crowd Comes Into View",
+          "bn": "আগে চোখে পড়ে ভিড়টা"
+        },
+        "p": [
+          {
+            "en": "Wa-sh-shu'ara'u yattabi'uhumu l-ghawun: and the poets, the deviators follow them. The verse is three words in Arabic. It opens the Qur'an's short portrait of the poets, and it does not begin with their verses, their skill or their subjects. Those come next, in 26:225 and 26:226. It begins with the people walking behind them. Before we are told what these poets say, we are told who is listening.",
+            "bn": "ওয়াশ শুআরাউ ইয়াত্তাবিউহুমুল গাউন: আর কবিরা, বিভ্রান্তরাই তাদের অনুসরণ করে। আরবিতে আয়াতটিতে তিনটি শব্দ। কবিদের নিয়ে কুরআনের ছোট্ট বর্ণনাটি এখান থেকেই শুরু। অথচ শুরুতে তাদের কবিতা, দক্ষতা বা বিষয়ের কথা নেই। সেসব আসে পরে, ২৬:২২৫ ও ২৬:২২৬ আয়াতে। এখানে আগে দেখানো হয় তাদের পেছনে হাঁটা মানুষগুলোকে। এই কবিরা কী বলে তা জানার আগেই আমরা জেনে যাই, কারা তাদের কথা শুনছে।"
+          },
+          {
+            "en": "The weight falls on the last word. At-Tabari explains al-ghawun as the people of ghayy, of straying, and not the people of right direction and guidance. As-Sa'di describes them as turned away from the path of guidance and heading down the path of error and ruin. Al-Qurtubi has a shorter gloss, given without a name: those who veer from the truth. He also notes that Nafi' read the verb in a lighter form, yatba'uhum, while others read yattabi'uhum. He draws no difference in meaning from it.",
+            "bn": "আয়াতের ভার গিয়ে পড়ে শেষ শব্দটিতে। তাবারী আল-গাউন শব্দের ব্যাখ্যা করেন গাই বা বিভ্রান্তির লোক বলে, যারা সঠিক পথ ও হেদায়েতের লোক নয়। সাদী বলেন, এরা হেদায়েতের পথ থেকে মুখ ফিরিয়ে ভ্রান্তি আর ধ্বংসের পথে এগিয়ে চলা মানুষ। কুরতুবী কারও নাম না নিয়ে আরও ছোট একটি অর্থ আনেন: যারা সত্য থেকে সরে গেছে। তিনি এটাও জানান যে নাফি ক্রিয়াটি হালকা করে ইয়াতবাউহুম পড়েছেন, অন্যরা পড়েছেন ইয়াত্তাবিউহুম। এতে অর্থের কোনো ফারাক তিনি দেখাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Second Charge Answered",
+          "bn": "দ্বিতীয় অপবাদের জবাব"
+        },
+        "p": [
+          {
+            "en": "Why do poets appear here at all? As-Sa'di ties the verse to the lines just before it. Allah had cleared His Messenger ﷺ of the claim that devils come down on him; now He clears him of poetry too. As-Sa'di even carries the earlier question forward: shall I inform you also of the state of the poets, and of their settled description? Ibn Kathir gives the same purpose. The Messenger to whom this Qur'an came down was neither a soothsayer nor a poet. The reflections on 26:222 and 36:69 follow each of those charges further.",
+            "bn": "এখানে হঠাৎ কবিদের কথা কেন? সাদী আয়াতটিকে ঠিক আগের আয়াতগুলোর সঙ্গে জুড়ে দেন। রাসূল ﷺ-এর উপর শয়তান নামে, এই দাবি থেকে আল্লাহ তাঁকে মুক্ত করেছেন। এবার মুক্ত করলেন কবিতার অপবাদ থেকেও। আগের প্রশ্নটিও সাদী এখানে টেনে আনেন: কবিদের অবস্থা আর তাদের স্থায়ী পরিচয়ও কি তোমাদের জানাব? ইবন কাসীরও একই উদ্দেশ্যের কথা বলেন। যাঁর উপর এই কুরআন নেমেছে, সেই রাসূল গণকও নন, কবিও নন। এই দুই অপবাদের কথা আরও বিস্তারে আছে ২৬:২২২ ও ৩৬:৬৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What did the Makkans mean by the word? Ma'arif al-Qur'an reports two views. Some commentators say they used it in its technical sense, for a maker of measured, rhyming verse. Others say that people so skilled in Arabic could not have mistaken the Qur'an for verse, so they meant the older, literal sense: a man of imaginings, and therefore a liar. In this verse, however, Ma'arif holds that the word carries its ordinary meaning, the composer of verse. So whatever the accusers intended, the answer speaks about actual poets and their actual following.",
+            "bn": "মক্কার লোকেরা কবি বলে কী বোঝাত? মাআরিফুল কুরআন দুটি মত জানায়। কিছু তাফসীরকারের মতে তারা শব্দটি পারিভাষিক অর্থেই বলত, অর্থাৎ যে ছন্দ ও অন্ত্যমিল মেনে কবিতা বাঁধে। অন্যদের মতে, আরবি ভাষায় এত দক্ষ মানুষ কুরআনকে কবিতা ভেবে ভুল করতে পারে না। তারা বোঝাত শব্দটির মূল আভিধানিক অর্থ: কল্পনার কথা বলা লোক, আর সেই সূত্রে মিথ্যাবাদী। তবে এই আয়াতে শব্দটি চেনা অর্থেই এসেছে বলে মাআরিফের মত, মানে যে কবিতা রচনা করে। অভিযোগকারীরা যা-ই বোঝাক, জবাবটি তাই সত্যিকারের কবি আর তাদের সত্যিকারের অনুসারীদের নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reciters, Devils, or the Foolish?",
+          "bn": "রাবী, শয়তান, নাকি নির্বোধ?"
+        },
+        "p": [
+          {
+            "en": "Who are the ones who follow? At-Tabari says plainly that the early authorities differed, and he sets out their answers in turn. The first is the reciters, those who carry a poet's lines from place to place. He gives it from Ibn Abbas (RA) through 'Ikrima. The second is the devils, from Mujahid, and from Qatada through Ma'mar. Close beside it he places 'Ikrima's own answer, through Salama ibn Kuhayl: the disobedient among the jinn. In these two the followers are not human at all.",
+            "bn": "অনুসরণ করে কারা? তাবারী সোজাসুজি জানান, আদি তাফসীরকারেরা এতে একমত হননি। তারপর তিনি একে একে তাঁদের উত্তরগুলো সাজান। প্রথম উত্তর: কবিতার রাবী, যারা কবির পঙ্‌ক্তি এক জায়গা থেকে আরেক জায়গায় বয়ে নিয়ে যায়। এটি তিনি আনেন ইবন আব্বাস (রাঃ) থেকে, ইকরিমার সূত্রে। দ্বিতীয় উত্তর: শয়তানেরা। এটি মুজাহিদের কথা, আর মা'মারের সূত্রে কাতাদারও। এর গায়ে গায়ে তিনি রাখেন সালামা ইবন কুহাইলের সূত্রে ইকরিমার নিজের উত্তর: জিনদের মধ্যকার অবাধ্যরা। এই দুই উত্তরে অনুসারীরা মানুষই নয়।"
+          },
+          {
+            "en": "The next answer is the foolish, as-sufaha'. At-Tabari gives it from Ibn Abbas through a family chain, and from ad-Dahhak, both speaking of two men who traded satire each with straying men of his own people behind him. The last is the misguided of jinn and mankind together, from Ibn Abbas through 'Ali ibn Abi Talha, with Ibn Zayd saying that the ghawun are the idolaters. So three different answers reach us under the name of Ibn Abbas, by three different roads.",
+            "bn": "এর পরের উত্তর: নির্বোধেরা, আস-সুফাহা। তাবারী এটি আনেন ইবন আব্বাস থেকে এক পারিবারিক সনদে, আর দাহহাক থেকে। দুজনেই বলেন এমন দুই ব্যক্তির কথা, যারা একে অন্যকে কবিতায় বিদ্রূপ করত আর প্রত্যেকের পেছনে ছিল নিজ গোত্রের বিভ্রান্ত লোকেরা। শেষ উত্তর: জিন ও মানুষ উভয়ের পথভ্রষ্টরা। এটি আলী ইবন আবি তালহার সূত্রে ইবন আব্বাসের কথা, আর ইবন যায়দ বলেন, গাউন হলো মুশরিকরা। ফলে একা ইবন আব্বাসের নামেই তিনটি আলাদা পথে তিনটি আলাদা উত্তর আমাদের কাছে পৌঁছেছে।"
+          },
+          {
+            "en": "At-Tabari then states his own preference. Allah spoke generally and singled out no one group of the straying over another, so the verse takes in every kind that its words cover: misguided people, rebellious devils and disobedient jinn. Al-Qurtubi and al-Baghawi pass on several of the answers without ruling between them. Ibn Kathir leads with the misguided of mankind and the jinn, and says Mujahid held that view as well. The names are set down here so that each answer keeps its owner. This page does not choose among them.",
+            "bn": "এরপর তাবারী নিজের পছন্দের মতটি জানান। আল্লাহ কথাটি সাধারণভাবে বলেছেন, বিভ্রান্তদের কোনো একটি দলকে আলাদা করেননি। তাই শব্দের আওতায় যারা পড়ে, সবাই এর অন্তর্ভুক্ত: পথভ্রষ্ট মানুষ, বিদ্রোহী শয়তান আর অবাধ্য জিন। কুরতুবী ও বাগাভী কয়েকটি উত্তর তুলে ধরেন, কিন্তু কোনোটির পক্ষে রায় দেন না। ইবন কাসীর শুরু করেন মানুষ ও জিনের পথভ্রষ্টদের দিয়ে, আর বলেন মুজাহিদেরও এই মত ছিল। কোন উত্তর কার, তা যেন হারিয়ে না যায়, সে জন্যই এখানে নামগুলো রাখা হলো। এই আলোচনা এগুলোর কোনোটিকে বেছে নেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Audience for the Insults",
+          "bn": "বিদ্রূপ শোনার আসর"
+        },
+        "p": [
+          {
+            "en": "Which poets does the verse have in view? At-Tabari says the poets of the idolaters. Al-Baghawi reports it from the people of tafsir as a body: the poets of the disbelievers who used to satirise the Messenger of Allah ﷺ. He then passes on Muqatil's account. These men spoke lies and falsehood, and said, we can say the like of what Muhammad says. They composed verse, and the straying among their people gathered round to hear them mock the Prophet ﷺ and his Companions, and then repeated what they had heard.",
+            "bn": "আয়াতটি কোন কবিদের কথা বলছে? তাবারীর উত্তর: মুশরিকদের কবিরা। বাগাভী কথাটি আনেন সব তাফসীরকারের বরাতে: কাফিরদের সেই কবিরা, যারা রাসূলুল্লাহ ﷺ-কে নিয়ে বিদ্রূপের কবিতা বাঁধত। তারপর তিনি মুকাতিলের বিবরণ শোনান। এরা মিথ্যা আর বাতিল কথা বলত, আর দাবি করত, মুহাম্মদ যা বলে আমরাও তেমন বলতে পারি। তারা কবিতা বাঁধত, আর তাদের গোত্রের বিভ্রান্ত লোকেরা জড়ো হয়ে শুনত নবী ﷺ ও তাঁর সাহাবীদের নিয়ে সেই বিদ্রূপ। তারপর যা শুনত, তা-ই মুখে মুখে ছড়াত।"
+          },
+          {
+            "en": "Muqatil names five of these men. The list is his report, and it is not repeated here as a verdict on anyone, because a name on such a list is not the end of a life. One of them is 'Abdullah ibn az-Zab'ari. In this same passage Ibn Kathir recalls that he became Muslim and said in verse that his tongue would mend what it had torn; the reflection on 26:227 tells it. What Muqatil's account does show is how satire worked. It needed a poet, a circle of listeners, and people willing to carry it home.",
+            "bn": "মুকাতিল এদের পাঁচজনের নাম বলেন। তালিকাটি তাঁর বর্ণনা। এখানে কারও উপর রায় হিসেবে তা তোলা হচ্ছে না, কারণ এমন তালিকায় নাম থাকা মানেই জীবনের শেষ কথা নয়। তাঁদের একজন আবদুল্লাহ ইবনুয যিবা'রা। এই আলোচনাতেই ইবন কাসীর মনে করিয়ে দেন, তিনি পরে মুসলিম হন আর কবিতায় বলেন, তাঁর জিহ্বা যা ছিঁড়েছিল তা এবার জোড়া দেবে। ২৬:২২৭ আয়াতের আলোচনায় সে কথা আছে। মুকাতিলের বিবরণ থেকে বোঝা যায় বিদ্রূপের কবিতা কীভাবে কাজ করত। লাগত একজন কবি, শোনার একটি আসর, আর কথাটা ঘরে বয়ে নেওয়ার মতো কিছু লোক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Followers Say About a Leader",
+          "bn": "অনুসারী দেখে নেতাকে চেনা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi draws an inference from the followers back to the followed. The verse shows that these poets are straying too, he says, for had they not been, their followers would not have been so. As-Sa'di agrees: they are themselves astray, and you find their followers to be every straying, corrupt person. The Muyassar names the bond between the two. Their poetry rests on falsehood and lies, and the misguided who resemble them go along with it. Like has found like, and the poem is the meeting place.",
+            "bn": "কুরতুবী অনুসারীদের দেখে অনুসৃতদের অবস্থা বোঝেন। তাঁর কথায়, আয়াতটি দেখিয়ে দেয় এই কবিরাও বিভ্রান্ত, কারণ তা না হলে তাদের অনুসারীরা এমন হতো না। সাদীও একমত: তারা নিজেরাই পথহারা, আর তাদের অনুসারী হিসেবে পাবেন প্রত্যেক বিভ্রান্ত ও নষ্ট লোককে। দুই পক্ষের বাঁধনটা কোথায়, তা বলে দেয় মুয়াসসার। তাদের কবিতা দাঁড়িয়ে আছে বাতিল আর মিথ্যার উপর, আর তাদেরই মতো পথভ্রষ্টরা তাতে তাল মেলায়। যে যেমন, সে তেমন সঙ্গী খুঁজে নিয়েছে, আর কবিতা হয়েছে তাদের মিলনের জায়গা।"
+          },
+          {
+            "en": "Is it fair, though, to blame a person for those who follow? Ma'arif al-Qur'an raises the question itself. It answers that the wrongs of followers are normally a sign of wrongs in the one they follow, and then gives a limit from Ashraf 'Ali Thanawi: the rule holds only where the leader has a hand in the wrong. If lying and backbiting go unchecked in his gatherings and his company picks up the habit, their sin reflects his. If someone follows a scholar in belief but not in conduct, that person's failings are no charge against the scholar.",
+            "bn": "কিন্তু অনুসারীর দোষে কি কাউকে দায়ী করা ন্যায্য? প্রশ্নটি মাআরিফুল কুরআন নিজেই তোলে। জবাবে বলে, অনুসারীর অন্যায় সাধারণত অনুসৃতের অন্যায়েরই লক্ষণ। তারপর আশরাফ আলী থানভীর বরাতে একটি সীমা টেনে দেয়: অন্যায়ে নেতার হাত থাকলে তবেই এ নিয়ম খাটে। তাঁর মজলিসে যদি মিথ্যা আর গীবত অবাধে চলে এবং সঙ্গীরা সেখান থেকে অভ্যাসটা শেখে, তবে তাদের গুনাহ তাঁর গুনাহেরই ছায়া। কিন্তু কেউ যদি আকীদায় কোনো আলেমকে মানে অথচ আমলে না মানে, তবে তার ত্রুটির দায় সেই আলেমের নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Hundred Couplets on One Ride",
+          "bn": "এক সফরে একশ পঙ্‌ক্তি"
+        },
+        "p": [
+          {
+            "en": "None of this is a ruling against verse. Under this very verse al-Qurtubi brings a narration that Muslim records (Sahih Muslim 2255). 'Amr ibn ash-Sharid reported his father as saying: \"One day when I rode behind Allah's Messenger (ﷺ), he said (to me): Do you remember any poetry of Umayya b. Abu Salt. I said: Yes. He said: Then go on. I recited a couplet, and he said: Go on. Then I again recited a couplet and he said: Go on. I recited one hundred couplets (of his poetry).\"",
+            "bn": "এসবের কোনোটিই কবিতার বিরুদ্ধে রায় নয়। এই আয়াতের আলোচনাতেই কুরতুবী একটি হাদীস আনেন, যা মুসলিম বর্ণনা করেছেন (সহীহ মুসলিম ২২৫৫)। আমর ইবন আশ-শারীদ তাঁর পিতা থেকে বর্ণনা করেন: \"একদিন আমি রাসূলুল্লাহ ﷺ-এর পেছনে সওয়ার ছিলাম। তিনি বললেন, উমাইয়া ইবন আবিস সালতের কোনো কবিতা কি তোমার মনে আছে? আমি বললাম, হ্যাঁ। তিনি বললেন, শোনাও। আমি একটি পঙ্‌ক্তি শোনালাম। তিনি বললেন, আরও শোনাও। আমি আরেকটি পঙ্‌ক্তি শোনালাম। তিনি বললেন, আরও শোনাও। এভাবে আমি তাঁকে একশ পঙ্‌ক্তি শোনালাম।\""
+          },
+          {
+            "en": "Umayya is also one of the five names on Muqatil's list. The two reports stand side by side, and no verdict on the man is drawn from them here. What al-Qurtubi draws is about poems: the narration is evidence for memorising verse and caring for it when it holds wisdom and meanings that are good in the eyes of the law and of sound nature. The Prophet ﷺ asked for so much of Umayya's, he says, because he was a wise man, hakim. Another line of verse that the Prophet ﷺ praised, by Labid, is quoted in the reflection on 28:88.",
+            "bn": "মুকাতিলের তালিকার পাঁচটি নামের একটি এই উমাইয়াও। দুটি বর্ণনাই পাশাপাশি থাকল, মানুষটি সম্পর্কে এখানে কোনো রায় টানা হচ্ছে না। কুরতুবী সিদ্ধান্ত টানেন কবিতা নিয়ে। কবিতায় যদি প্রজ্ঞা থাকে, আর থাকে এমন অর্থ যা শরীয়ত ও সুস্থ স্বভাব দুয়ের কাছেই ভালো, তবে তা মুখস্থ করা ও যত্নে রাখার দলিল এই হাদীস। তাঁর মতে, নবী ﷺ উমাইয়ার কবিতা এত বেশি শুনতে চেয়েছিলেন কারণ লোকটি ছিলেন হাকীম, প্রজ্ঞাবান। লাবীদের একটি পঙ্‌ক্তিরও প্রশংসা করেছিলেন নবী ﷺ, সেটি উদ্ধৃত আছে ২৮:৮৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Reciter Met at al-'Arj",
+          "bn": "আল-আরজে দেখা হওয়া কবি"
+        },
+        "p": [
+          {
+            "en": "A sterner narration stands beside it. Ibn Kathir cites it under this verse through Imam Ahmad, and Muslim records it (Sahih Muslim 2259). Abu Sa'id al-Khudri (RA) reported: \"We were going with Allah's Messenger (ﷺ). As we reached the place (known as) `Arj there met (us) a poet who had been reciting poetry. Thereupon Allah's Messenger (ﷺ) said: Catch the satan or detain the satan, for filling the belly of a man with pus is better than stuffing his brain with poetry.\"",
+            "bn": "এর পাশেই আছে আরও কঠোর একটি হাদীস। ইবন কাসীর এই আয়াতের নিচে ইমাম আহমাদের সূত্রে তা আনেন, আর মুসলিমও বর্ণনা করেছেন (সহীহ মুসলিম ২২৫৯)। আবু সাঈদ আল-খুদরী (রাঃ) বলেন: \"আমরা রাসূলুল্লাহ ﷺ-এর সঙ্গে চলছিলাম। আল-আরজ নামের জায়গায় পৌঁছালে এক কবি সামনে পড়ল, সে কবিতা আবৃত্তি করছিল। তখন রাসূলুল্লাহ ﷺ বললেন, শয়তানটাকে ধরো, অথবা বললেন, শয়তানটাকে থামাও। কারও পেট কবিতায় ভরে যাওয়ার চেয়ে পুঁজে ভরে যাওয়া তার জন্য ভালো।\""
+          },
+          {
+            "en": "How do the two fit together? Al-Qurtubi answers from the scholars he follows: the Prophet ﷺ did this with this poet because of what he knew of his state. Perhaps, they say, he was known for living off his verse, praising without limit when he was paid and reviling when he was refused, and so harming people in their wealth and their honour. As for the filled belly, an image the reflection on 26:225 also meets, the best explanation in al-Qurtubi's view is a person whom poetry has overcome, whose chest holds it and no other knowledge and no remembrance.",
+            "bn": "দুটি হাদীস একসঙ্গে মেলে কীভাবে? কুরতুবী তাঁর অনুসৃত আলেমদের জবাব শোনান: নবী ﷺ এই কবির সঙ্গে এমন করেছিলেন তার অবস্থা জানতেন বলে। তাঁরা বলেন, হয়তো সে কবিতা বেচে খাওয়ার জন্য পরিচিত ছিল। টাকা পেলে সীমা ছাড়িয়ে প্রশংসা করত, না পেলে নিন্দা করত, আর এভাবে মানুষের সম্পদ ও সম্মানের ক্ষতি করত। পেট ভরে যাওয়ার ছবিটি ২৬:২২৫ আয়াতের আলোচনাতেও আছে। কুরতুবীর মতে এর সেরা ব্যাখ্যা এমন মানুষ, কবিতা যাকে পুরোপুরি পেয়ে বসেছে। তার বুকে কবিতা ছাড়া আর কোনো ইলম নেই, জিকিরও নেই।"
+          },
+          {
+            "en": "He then sets down a rule from ash-Shafi'i: poetry is a kind of speech; what is good in it is like good speech, and what is ugly in it is like ugly speech. Al-Qurtubi explains that poetry is not disliked for itself, only for what it contains. He also passes on from Abu 'Umar that no one of knowledge or good sense rejects good verse. The measure, then, is the same for a couplet, a speech or a letter.",
+            "bn": "এরপর তিনি শাফিঈর একটি মূলনীতি তুলে ধরেন: কবিতা কথারই একটি ধরন। তার ভালোটা ভালো কথার মতো, আর মন্দটা মন্দ কথার মতো। কুরতুবী বুঝিয়ে বলেন, কবিতা নিজে অপছন্দের জিনিস নয়, অপছন্দের হয় কেবল ভেতরের কথার কারণে। আবু উমরের বরাতে তিনি এটাও জানান, কোনো আলেম বা বুদ্ধিমান মানুষ ভালো কবিতাকে অস্বীকার করেন না। মাপকাঠি তাহলে একটাই, কবিতার পঙ্‌ক্তি হোক, ভাষণ হোক কিংবা চিঠি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Label for a Living Writer",
+          "bn": "জীবিত কোনো লেখকের তকমা নয়"
+        },
+        "p": [
+          {
+            "en": "A well-known report says that Hassan ibn Thabit, 'Abdullah ibn Rawaha and Ka'b ibn Malik came weeping to the Prophet ﷺ when this verse came down, and that he recited the exception to them. Ibn Kathir names its source, Ibn Ishaq, recorded by Ibn Abi Hatim and at-Tabari. He also gives his own judgement: the surah is Makkan, and the reports about this are all mursal and cannot be relied on. So it is mentioned here and nothing is built on it. The reflection on 26:227 says more.",
+            "bn": "একটি পরিচিত বর্ণনায় আছে, এই আয়াত নাযিল হলে হাসসান ইবন সাবিত, আবদুল্লাহ ইবন রাওয়াহা ও কা'ব ইবন মালিক কাঁদতে কাঁদতে নবী ﷺ-এর কাছে আসেন, আর তিনি তাঁদের ব্যতিক্রমের আয়াতটি পড়ে শোনান। ইবন কাসীর এর উৎস জানান: ইবন ইসহাক, আর তাঁর সূত্রে ইবন আবি হাতিম ও তাবারী। সঙ্গে নিজের মূল্যায়নও দেন: সূরাটি মক্কী, আর এ বিষয়ের বর্ণনাগুলো সবই মুরসাল, এগুলোর উপর নির্ভর করা যায় না। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না। বাকি কথা আছে ২৬:২২৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What needs no weak report is the surah's own text. In 26:227 it lifts out those who believe, do righteous deeds and remember Allah often. This verse therefore describes what the text describes, the poets who turned their verse to falsehood against the message and the crowd that gathered to them. It licenses nothing against any living person or community. It is not a label for a poet, a singer or a writer we dislike, and it does not make their readers a straying people.",
+            "bn": "দুর্বল বর্ণনা ছাড়াই যা প্রমাণিত, তা সূরার নিজের কথা। যারা ঈমান আনে, সৎ আমল করে আর আল্লাহকে বেশি স্মরণ করে, ২৬:২২৭ আয়াত তাদের আলাদা করে নেয়। আয়াতটি তাই কেবল তাদেরই কথা বলে, যাদের বর্ণনা এখানে আছে: যে কবিরা বার্তার বিরুদ্ধে কবিতাকে মিথ্যার কাজে লাগিয়েছিল, আর যে ভিড় তাদের ঘিরে জমেছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। অপছন্দের কোনো কবি, গায়ক বা লেখকের গায়ে সেঁটে দেওয়ার তকমা এটি নয়। তাঁদের পাঠকেরাও এতে বিভ্রান্ত সাব্যস্ত হন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Voice Am I Behind?",
+          "bn": "আমি কার কণ্ঠের পেছনে?"
+        },
+        "p": [
+          {
+            "en": "The verse leaves two questions, one for each side of the word follow. The first is for the listener. Muqatil's crowd composed nothing; they gathered, they listened and they repeated. Much of our own following is like that now: a clip watched, a cutting line passed on, a laugh at someone's expense. Before joining a circle, it is worth asking where it has taken the people already in it, and whether what draws me is its truth or only its sparkle.",
+            "bn": "অনুসরণ শব্দের দুই পাশে আয়াতটি দুটি প্রশ্ন রেখে যায়। প্রথম প্রশ্ন শ্রোতার জন্য। মুকাতিলের বিবরণের ভিড়টা নিজে কিছু রচনা করেনি। তারা জড়ো হয়েছে, শুনেছে আর ছড়িয়েছে। আমাদের আজকের অনুসরণও অনেকটা তেমন: একটা ভিডিও দেখা, খোঁচা দেওয়া একটা কথা এগিয়ে দেওয়া, কাউকে নিয়ে একটু হাসাহাসি। কোনো আসরে বসার আগে দেখে নেওয়া ভালো, আগে থেকে যারা আছে তাদের সেটা কোথায় নিয়ে গেছে। আর আমাকে যা টানছে তা কি তার সত্য, নাকি শুধু তার চমক?"
+          },
+          {
+            "en": "The second is for anyone who speaks, and that is all of us. Thanawi's example is close to home: what goes unchecked in a person's company becomes the habit of that company. Children pick up a parent's jokes, and friends pick up each other's scorn. None of us answers for every fault in those around us, but each of us can ask what our own words make easier. A gift with language is a trust. Used for what is true, it gives the people behind us somewhere good to arrive.",
+            "bn": "দ্বিতীয় প্রশ্ন যে কথা বলে তার জন্য, মানে আমাদের সবার জন্য। থানভীর উদাহরণটি আমাদের ঘরেরই কথা: কারও মজলিসে যা বিনা বাধায় চলে, একসময় তা-ই সেই মজলিসের অভ্যাস হয়ে যায়। সন্তান শেখে মা-বাবার রসিকতা, বন্ধু শেখে বন্ধুর তাচ্ছিল্য। আশপাশের মানুষের প্রতিটি দোষের দায় আমাদের নয়। তবু প্রত্যেকে জিজ্ঞেস করতে পারি, আমার কথা কোন কাজটা মানুষের জন্য সহজ করে দিচ্ছে? ভাষার গুণ এক আমানত। সত্যের কাজে লাগলে পেছনের মানুষগুলো পৌঁছানোর মতো ভালো একটা জায়গা পায়।"
+          }
+        ]
+      }
+    ]
+  },
   "26:225": {
     "sections": [
       {

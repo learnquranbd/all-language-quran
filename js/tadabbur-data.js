@@ -72483,6 +72483,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Receive the Qur'an's stories as Allah told them, true and meant for you. Not knowing is no shame; it is where being taught begins.",
     "lessonBn": "কুরআনের কাহিনি গ্রহণ করুন আল্লাহ যেভাবে শুনিয়েছেন সেভাবেই: সত্য, আর আপনারই জন্য। না জানায় লজ্জা নেই, শেখার শুরু তো সেখান থেকেই।"
+  },
+  "26:224": {
+    "reflectionEn": "And the poets, those who stray follow them. Three words, and they point first at the crowd behind the voice. The Messenger of Allah had been called a poet, and the passage sets him apart from the poets whose verse was turned to falsehood. This is no sentence on poetry: three verses later the believers among the poets are spared. What stays with me is the line of people walking behind a voice. Some are drawn by truth, and some because it says what they already wanted to hear. I follow many voices each day without calling it following. Where are they taking me? And if someone walks behind my words, even one child or friend, what do they find at the end of the road?",
+    "reflectionBn": "আর কবিরা, বিভ্রান্তরাই তাদের পিছু নেয়। আরবিতে মাত্র তিনটি শব্দ, আর সেগুলো আগে দেখায় কণ্ঠের পেছনের ভিড়টাকে। আল্লাহর রাসূল ﷺ-কে কবি বলা হয়েছিল। যে কবিদের কবিতা মিথ্যার কাজে লেগেছিল, এই আলোচনা তাঁকে তাদের থেকে আলাদা করে দেয়। কবিতার উপর এ কোনো রায় নয়, তিন আয়াত পরেই কবিদের মধ্যকার মুমিনেরা রেহাই পেয়েছেন। আমার মনে গেঁথে থাকে কণ্ঠের পেছনে হেঁটে চলা মানুষের সারিটা। কেউ আসে সত্যের টানে, কেউ আসে যা শুনতে চেয়েছিল তা-ই শুনতে পায় বলে। প্রতিদিন কত কণ্ঠের পেছনে আমি চলি, অথচ তাকে অনুসরণ বলে মানি না। তারা আমাকে কোথায় নিয়ে যাচ্ছে? আর আমার কথার পেছনেও যদি কেউ হাঁটে, হোক সে একটি শিশু বা একজন বন্ধু, পথের শেষে সে কী পাবে?",
+    "pointsEn": [
+      "Which voice did I spend the most time with this week, and has it left me closer to what is right or further from it?",
+      "Do I follow some people because they are truthful, or because they say well what I already wanted to hear?",
+      "When I pass on a clever line that hurts someone, what part of the harm is now mine?",
+      "Who takes their tone, their jokes or their opinions from me, and what have I been teaching them?",
+      "What gift of speech or writing do I have that could be put to work for something true?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে কোন কণ্ঠের সঙ্গে আমার সবচেয়ে বেশি সময় কেটেছে? তা কি আমাকে সঠিক পথের কাছে এনেছে, নাকি দূরে সরিয়েছে?",
+      "কিছু মানুষকে আমি অনুসরণ করি কি তাঁরা সত্যবাদী বলে, নাকি আমি যা শুনতে চাই তা-ই তাঁরা সুন্দর করে বলেন বলে?",
+      "কাউকে কষ্ট দেয় এমন কোনো চটকদার কথা যখন আমি ছড়াই, সেই ক্ষতির কতটুকু তখন আমার হয়ে যায়?",
+      "কে আমার কাছ থেকে কথার সুর, রসিকতা বা মতামত শেখে? এতদিন আমি তাকে কী শিখিয়েছি?",
+      "বলা বা লেখার কোন গুণ আমার আছে, যা কোনো সত্য কাজে লাগানো যায়?"
+    ],
+    "lessonEn": "A voice can be beautiful and still lead nowhere good. Look at where it takes the people who follow it before you join them, and take care where your own words lead.",
+    "lessonBn": "কণ্ঠ সুন্দর হলেই পথ ভালো হয় না। কারও পেছনে চলার আগে দেখুন সে তার অনুসারীদের কোথায় নিয়ে যাচ্ছে, আর খেয়াল রাখুন আপনার নিজের কথা মানুষকে কোন দিকে নেয়।"
   }
 };
 
