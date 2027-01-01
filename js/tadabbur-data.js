@@ -73643,6 +73643,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Guard your chastity and choose company that helps you keep it; if you have slipped, turn back to Allah, and never use this verse to name or shame anyone else.",
     "lessonBn": "নিজের পবিত্রতা আগলে রাখুন, এমন সঙ্গ বেছে নিন যা তাতে সাহায্য করে। পা পিছলে গেলে আল্লাহর দিকে ফিরে আসুন, আর এ আয়াত দিয়ে কখনো কাউকে দাগাবেন না, লজ্জাও দেবেন না।"
+  },
+  "2:154": {
+    "reflectionEn": "Someone is gone, and the word comes to the tongue by itself: dead. For those killed in the way of Allah, this verse stops it there. They are alive, it says, and you do not perceive it. It does not describe that life, and it does not ask me to. It tells me that my eyes are not the measure of what is real. Nor does it hand me the right to say who these people are, for only Allah knows who was killed in His way. I have stood at graves and spoken as though the earth had the last word. Can I let what Allah says weigh more than what I see, and carry my grief with patience?",
+    "reflectionBn": "কেউ চলে গেলে শব্দটা মুখে আপনিই এসে যায়: মৃত। আল্লাহর পথে যাঁরা নিহত হয়েছেন, তাঁদের বেলায় এ আয়াত শব্দটাকে ঠোঁটেই থামিয়ে দেয়। বলে, তাঁরা জীবিত, তোমরা টের পাও না। সে জীবন কেমন, আয়াত তা বলে না, আমাকে কল্পনা করতেও বলে না। শুধু জানিয়ে দেয়, আমার চোখ যতটুকু দেখে, সত্য ততটুকুতেই শেষ নয়। এই মানুষগুলো কারা, তা ঘোষণা করার অধিকারও আমার হাতে আসেনি। কে তাঁর পথে নিহত হলো, তা কেবল আল্লাহই জানেন। কত কবরের পাশে দাঁড়িয়ে আমি এমনভাবে কথা বলেছি, যেন মাটিই শেষ কথা। চোখের দেখার চেয়ে আল্লাহর কথাকে কি আমি বেশি ভারী মানতে পারি? আর শোকটা বইতে পারি সবরের সঙ্গে?",
+    "pointsEn": [
+      "When I speak of someone who has died, do my words leave any room for what Allah has told us about the life after death?",
+      "What else has Allah told me that I treat as less real because I cannot see or feel it?",
+      "Do I hand out high titles to the dead, or harsh verdicts, when that knowledge belongs to Allah alone?",
+      "If nobody ever praised me for the good I do, which parts of it would I still keep doing?",
+      "Who around me is carrying a loss, and how can I sit with them this week without explaining their grief away?"
+    ],
+    "pointsBn": [
+      "মারা যাওয়া কাউকে নিয়ে যখন কথা বলি, মৃত্যুর পরের জীবন সম্পর্কে আল্লাহ যা জানিয়েছেন, আমার কথায় কি তার কোনো জায়গা থাকে?",
+      "আল্লাহর জানানো আর কোন কথাকে আমি কম সত্য ভাবি, শুধু চোখে দেখি না বা টের পাই না বলে?",
+      "মৃত মানুষকে আমি কি নিজে থেকে বড় উপাধি দিই, কিংবা কঠিন রায় শোনাই, অথচ সে জ্ঞান কেবল আল্লাহর?",
+      "আমার ভালো কাজের জন্য কেউ কোনোদিন প্রশংসা না করলে, তার কোনগুলো আমি তবু চালিয়ে যেতাম?",
+      "আমার চারপাশে কে আপনজন হারানোর কষ্ট বইছে? শোকের ব্যাখ্যা না শুনিয়ে এ সপ্তাহে আমি কীভাবে তার পাশে বসতে পারি?"
+    ],
+    "lessonEn": "Let what Allah has told you about the unseen outweigh what your eyes report, leave the naming of martyrs to Him, and meet loss with patience and hope.",
+    "lessonBn": "চোখ যা দেখায় তার চেয়ে গায়েব সম্পর্কে আল্লাহর জানানো কথাকে বড় জানুন, কে শহীদ সে রায় তাঁর হাতে ছেড়ে দিন, আর বিচ্ছেদের কষ্ট বহন করুন সবর ও আশা নিয়ে।"
   }
 };
 

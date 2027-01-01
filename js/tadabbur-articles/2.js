@@ -16119,6 +16119,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:154": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sentence Not to Be Said",
+          "bn": "যে বাক্য মুখে আনা মানা"
+        },
+        "p": [
+          {
+            "en": "Wa la taqulu li-man yuqtalu fi sabili Allahi amwat: and do not say of those killed in the way of Allah, dead. Bal ahya': rather, alive. Wa lakin la tash'urun: but you do not perceive. The verse corrects a word on the tongue, puts the true word in its place, and says why the wrong one came so easily. At-Tabari reads it as one address with the verse before it: seek help through patience in obeying Me, and do not say of someone killed in Allah's way that he is dead.",
+            "bn": "ওয়া লা তাকূলূ লিমাইঁ ইউকতালু ফী সাবীলিল্লাহি আমওয়াত: আল্লাহর পথে যারা নিহত হয়, তাদের মৃত বলো না। বাল আহইয়া: বরং তারা জীবিত। ওয়ালাকিল লা তাশউরূন: কিন্তু তোমরা টের পাও না। আয়াতটি জিহ্বার একটা শব্দ শুধরে দেয়, তার জায়গায় সঠিক শব্দটা বসায়, তারপর জানায় ভুলটা এত সহজে মুখে আসে কেন। তাবারী একে আগের আয়াতের সঙ্গে একই সম্বোধন হিসেবে পড়েন: আমার আনুগত্যে সবরের সাহায্য নাও, আর আল্লাহর পথে নিহত কাউকে বলো না যে সে মৃত।"
+          },
+          {
+            "en": "As-Sa'di explains the order. Having commanded that help be sought through patience in every matter, Allah gives an example of what needs it: striving in His way, hard in itself and harder because it can end in death. People cling to life, he says, and a sensible person gives up something loved only for something loved more. The reflection on 2:153 treats patience itself; the losses are listed in 2:155.",
+            "bn": "এ ধারাবাহিকতার ব্যাখ্যা দেন সা'দী। সব কাজে সবরের সাহায্য নিতে বলার পর আল্লাহ এমন এক কাজের নমুনা দিলেন, যাতে সবর লাগে: তাঁর পথে জিহাদ। কাজটা নিজেই কঠিন, আর মৃত্যু ডেকে আনতে পারে বলে আরও কঠিন। সা'দী বলেন, মানুষ জীবনকে ভালোবাসে, আর বুদ্ধিমান লোক প্রিয় জিনিস ছাড়ে শুধু তার চেয়ে প্রিয় কিছুর জন্য। সবরের আলোচনা আছে ২:১৫৩ আয়াতের ভাবনায়, আর ক্ষতির তালিকা আসে ২:১৫৫ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fourteen Who Fell at Badr",
+          "bn": "বদরে নিহত চৌদ্দজন"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi says the verse came down about the Muslims killed at Badr. There were 14 of them, 6 from the Emigrants and 8 from the Ansar. People used to say of a man killed in Allah's way: so-and-so has died, and the comfort and pleasure of this world have gone from him. Then Allah sent this verse. He gives no chain here, and at-Tabari, al-Qurtubi and Ibn Kathir name no occasion under this verse, so it stands as his account and no more.",
+            "bn": "বাগাভী বলেন, আয়াতটি নাযিল হয়েছে বদরে নিহত মুসলমানদের সম্পর্কে। তাঁরা ছিলেন ১৪ জন, ৬ জন মুহাজির আর ৮ জন আনসার। আল্লাহর পথে কেউ নিহত হলে লোকে বলত: অমুক মারা গেছে, দুনিয়ার আরাম আর স্বাদ তার হাতছাড়া হয়ে গেল। তখন আল্লাহ এই আয়াত নাযিল করেন। বর্ণনাটির কোনো সনদ বাগাভী এখানে দেননি। তাবারী, কুরতুবী ও ইবন কাসীর এই আয়াতের আলোচনায় কোনো প্রেক্ষাপটের কথা বলেননি। তাই একে তাঁর বর্ণনা হিসেবেই নিতে হয়, এর বেশি নয়।"
+          },
+          {
+            "en": "He adds that the same was said of the martyrs of Uhud in 3:169, the verse which says they are alive with their Lord, provided for. At-Tabari also sets the two side by side, but in another order: he writes as though 3:169 had already told the believers about that provision when this verse came. The commentaries read here do not discuss which of the two verses was heard first. Both correct a remark anyone might make: how much he has missed.",
+            "bn": "তিনি আরও বলেন, উহুদের শহীদদের সম্পর্কেও একই কথা এসেছে ৩:১৬৯ আয়াতে, যেখানে বলা হয়েছে তাঁরা রবের কাছে জীবিত, রিযক পাচ্ছেন। তাবারীও দুই আয়াত পাশাপাশি রাখেন, তবে ক্রমটা তাঁর কাছে আলাদা। তাঁর লেখায় মনে হয়, এ আয়াত আসার আগেই ৩:১৬৯ মুমিনদের সেই রিযকের খবর দিয়ে রেখেছিল। কোন আয়াত আগে শোনা গিয়েছিল, এখানে পড়া তাফসীরগুলো সে আলোচনায় যায় না। দুই জায়গাতেই শুধরে দেওয়া হচ্ছে এমন এক কথা, যা যে কেউ বলে ফেলতে পারে: আহা, কত কিছু সে হারাল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Word Dead Claims",
+          "bn": "মৃত বললে কী বলা হয়"
+        },
+        "p": [
+          {
+            "en": "Why should one word matter so much? At-Tabari answers by defining it. The dead among My creation, he has Allah say, is one whose life I have taken away and whose senses I have brought to nothing, so that he enjoys no pleasure and reaches no comfort. Those killed in My way are not like that. They are alive with Me, in life and bliss, a pleasant living and a splendid provision, rejoicing in what I have given them. To call them dead, on this definition, is to say something untrue about them.",
+            "bn": "একটা শব্দ নিয়ে এত কথা কেন? তাবারী জবাব দেন শব্দটির সংজ্ঞা দিয়ে। তাঁর ভাষ্যে আল্লাহ বলছেন: আমার সৃষ্টির মধ্যে মৃত সে, যার জীবন আমি তুলে নিয়েছি, যার অনুভূতি মিটিয়ে দিয়েছি। সে কোনো স্বাদ পায় না, কোনো সুখের নাগালও পায় না। আমার পথে নিহতরা তেমন নয়। তারা আমার কাছে জীবিত, আছে প্রাণ ও নিয়ামতের ভেতরে, আনন্দের জীবনে, উত্তম রিযকে, আর আমি যা দিয়েছি তা নিয়ে খুশি। এই সংজ্ঞা ধরলে তাদের মৃত বলা মানে তাদের সম্পর্কে একটা ভুল কথা বলা।"
+          },
+          {
+            "en": "The grammar carries the same point. At-Tabari and al-Qurtubi both explain that amwatun and ahya'un stand in the nominative because a pronoun is understood before each: they are dead, they are alive. So what is forbidden is a complete statement about people, and another complete statement is given to replace it, with bal, rather, between them.",
+            "bn": "ব্যাকরণও একই কথা বলে। তাবারী ও কুরতুবী দুজনেই বোঝান, আমওয়াতুন আর আহইয়াউন শব্দ দুটির শেষে পেশ এসেছে, কারণ প্রতিটির আগে একটি সর্বনাম উহ্য আছে: 'তারা' মৃত, 'তারা' জীবিত। তাহলে নিষেধ করা হচ্ছে মানুষ সম্পর্কে একটা পুরো বাক্য। তার জায়গায় যা আসছে, সেটাও পুরো বাক্য। দুইয়ের মাঝখানে দাঁড়িয়ে আছে 'বাল', অর্থাৎ বরং।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an guards against taking this too far. It says that it is correct, and allowed, to speak of a martyr as having died; what is forbidden is to regard that death as like other deaths. In worldly matters the martyrs are treated as the dead are: what they owned is divided among their heirs, and their widows may marry again. So the verse does not ask a family to pretend that nobody has left. It asks them not to think that this leaving was the end.",
+            "bn": "কথাটা যেন বেশি দূর টানা না হয়, সেদিকে খেয়াল রাখে মাআরিফুল কুরআন। সেখানে আছে, শহীদ মারা গেছেন বলা সঠিক, তার অনুমতিও আছে। মানা হলো তাঁর মৃত্যুকে আর দশটা মৃত্যুর মতো ভাবা। দুনিয়ার হিসাবে শহীদদের সঙ্গে মৃতদের মতোই আচরণ করা হয়: তাঁদের সম্পদ ওয়ারিসদের মধ্যে ভাগ হয়, তাঁদের বিধবারা আবার বিয়ে করতে পারেন। আয়াত তাই কোনো পরিবারকে এমন ভান করতে বলে না যে কেউ চলে যায়নি। বলে, চলে যাওয়াতেই মানুষটা শেষ হয়ে গেল, এমন ভেবো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Alive Now, Not Later",
+          "bn": "এখনই জীবিত, পরে নয়"
+        },
+        "p": [
+          {
+            "en": "Could alive mean only that they will be raised some day? Al-Qurtubi says no, and argues from the verse itself. If that were the meaning, nothing would separate the martyrs from anyone else, since everyone will be brought back to life. The closing words settle it for him: you do not perceive. The believers were well aware that the martyrs would be raised, so what they did not perceive must be something else: a life already going on while people stood talking about death.",
+            "bn": "জীবিত মানে কি শুধু এটুকু যে একদিন তাঁদের ওঠানো হবে? কুরতুবী বলেন, না, আর প্রমাণ দেন আয়াত থেকেই। অর্থ যদি তা-ই হতো, তবে শহীদ আর অন্যদের মধ্যে কোনো তফাত থাকত না, কারণ জীবিত তো সবাইকেই করা হবে। তাঁর কাছে মীমাংসা করে দেয় শেষ কথাটা: তোমরা টের পাও না। শহীদদের যে আবার ওঠানো হবে, মুমিনরা তা ভালো করেই জানতেন। তাহলে যা তাঁরা টের পাননি তা অন্য কিছু। সে এমন এক জীবন, যা তখনই চলছে, যখন লোকে দাঁড়িয়ে মৃত্যুর কথা বলছে।"
+          },
+          {
+            "en": "Al-Hasan, quoted by al-Baghawi, describes what that life receives: the martyrs are alive with Allah, their provision is presented to their souls, and ease and joy reach them, just as the Fire is presented to the souls of Pharaoh's people morning and evening, and pain reaches them. The comparison is with 40:46. Al-Muyassar finds in the verse evidence for bliss in the grave, and as-Sa'di for both the bliss and the punishment of the barzakh, the state between death and resurrection.",
+            "bn": "সে জীবনে কী পৌঁছায়, বাগাভীর উদ্ধৃতিতে হাসান তা বলেন: শহীদরা আল্লাহর কাছে জীবিত, তাঁদের রিযক তাঁদের রূহের সামনে আনা হয়, আর তাঁদের কাছে পৌঁছায় আরাম ও আনন্দ। ঠিক যেমন ফিরআউনের লোকদের রূহের সামনে সকাল-সন্ধ্যা আগুন আনা হয়, আর তাদের কাছে পৌঁছায় যন্ত্রণা। তুলনাটা ৪০:৪৬ আয়াতের সঙ্গে। মুয়াসসার এ আয়াতে পায় কবরের নিয়ামতের প্রমাণ। সা'দী পান বারযাখের নিয়ামত ও শাস্তি দুটোরই প্রমাণ। বারযাখ মানে মৃত্যু আর পুনরুত্থানের মাঝের অবস্থা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Everyone Lives in Barzakh",
+          "bn": "বারযাখে তো সবাই জীবিত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari then raises the hardest question himself. Many reports from the Messenger of Allah ﷺ describe what believers and disbelievers meet after death, he says, the first in bliss and the second in torment. If all of them are alive in the barzakh, what is special about those killed in Allah's way? His answer is food. The martyrs are provided for from what is eaten in Paradise, before they are raised, and Allah gives that to nobody else in the barzakh before the resurrection.",
+            "bn": "সবচেয়ে কঠিন প্রশ্নটা এবার তাবারী নিজেই তোলেন। তিনি বলেন, মৃত্যুর পর মুমিন ও কাফেরের কী অবস্থা হয়, রাসূলুল্লাহ ﷺ থেকে আসা বহু বর্ণনায় তা আছে: এক দল থাকে নিয়ামতে, আরেক দল শাস্তিতে। বারযাখে সবাই যদি জীবিতই থাকে, তবে আল্লাহর পথে নিহতদের বিশেষত্ব কোথায়? তাঁর জবাব: খাবারে। পুনরুত্থানের আগেই শহীদরা জান্নাতের খাবার থেকে রিযক পান। বারযাখে থাকতে, ওঠানোর আগে, আল্লাহ তা আর কাউকে দেন না।"
+          },
+          {
+            "en": "Ibn Kathir leans another way. He brings a narration of Ka'b ibn Malik (RA) from Ahmad, and Ibn Majah (4271) records it too, giving no grading: the believer's soul is a bird that eats from the trees of Paradise until it is returned to the body on the Day of Resurrection. The English edition of an-Nasa'i (2073), with the same route, labels it weak, so only the gist is given here. Ibn Kathir says this points to believers in general as well, and that the Qur'an singles out the martyrs by name to honour them, dignify them and exalt them.",
+            "bn": "ইবন কাসীরের ঝোঁক অন্য দিকে। তিনি আহমাদ থেকে কা'ব ইবন মালিক (রাঃ)-এর একটি বর্ণনা আনেন। ইবন মাজাহও (৪২৭১) সেটি বর্ণনা করেছেন, কোনো মান উল্লেখ করেননি: মুমিনের রূহ একটি পাখি, পুনরুত্থানের দিন দেহে ফিরিয়ে দেওয়া পর্যন্ত তা জান্নাতের গাছ থেকে খায়। নাসাঈতেও (২০৭৩) একই সূত্রে এটি আছে, আর তার ইংরেজি সংস্করণে একে দুর্বল বলা হয়েছে। তাই এখানে শুধু মূল কথাটুকু দেওয়া হলো। ইবন কাসীর বলেন, এতে সাধারণ মুমিনদের কথাও বোঝা যায়। কুরআন আলাদা করে শহীদদের নাম নিয়েছে তাঁদের সম্মান দিতে, মর্যাদা বাড়াতে, বড় করে তুলে ধরতে।"
+          },
+          {
+            "en": "At-Tabari, then, keeps that food for the martyrs until the resurrection, while Ibn Kathir's narration has the believer's soul eat there too. Both stand, and this reflection does not choose. At-Tabari answers a further objection: this verse never mentions provision. True, he replies, but that had been told in 3:169. Here the purpose was to forbid calling the martyrs dead, so what was already explained is not repeated.",
+            "bn": "তাবারী তাহলে পুনরুত্থান পর্যন্ত ওই খাবার শহীদদের জন্যই রাখেন। ইবন কাসীরের আনা বর্ণনায় মুমিনের রূহও সেখানে খায়। দুটি মতই থাকল, এ লেখা কোনোটিকে বেছে নেয় না। তাবারী আরেকটা আপত্তিরও জবাব দেন: এ আয়াতে তো রিযকের কোনো কথাই নেই। তিনি বলেন, ঠিক, কিন্তু সে খবর ৩:১৬৯ আয়াতে দেওয়া হয়েছে। এখানে উদ্দেশ্য ছিল শহীদদের মৃত বলতে মানা করা, তাই আগে বোঝানো কথা আর ফিরিয়ে আনা হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "White Birds, Green Birds",
+          "bn": "সাদা পাখি, সবুজ পাখি"
+        },
+        "p": [
+          {
+            "en": "On how the martyrs live, the early voices in at-Tabari do not match in every detail. Mujahid says they are provided for from the fruit of Paradise and find its fragrance, though they are not in it. Qatada says: we used to be told that their souls come to know each other in white birds that eat the fruit of Paradise, and that they dwell at the Lote Tree of the Utmost Boundary. Ar-Rabi' speaks of the forms of green birds, flying in Paradise wherever they wish, and 'Ikrima of green birds in Paradise.",
+            "bn": "শহীদদের জীবন কেমন, এ নিয়ে তাবারীর আনা প্রথম যুগের কথাগুলো সব খুঁটিনাটিতে মেলে না। মুজাহিদ বলেন, জান্নাতের ফল থেকে তাঁরা রিযক পান, তার সুবাসও পান, তবে তাঁরা জান্নাতের ভেতরে নন। কাতাদা বলেন: আমাদের বলা হতো, শহীদদের রূহ সাদা পাখির ভেতরে একে অন্যকে চেনে, সে পাখিরা জান্নাতের ফল খায়, আর তাঁদের থাকার জায়গা সিদরাতুল মুনতাহা। রাবী' বলেন সবুজ পাখির আকৃতির কথা, যারা জান্নাতে যেখানে খুশি উড়ে বেড়ায়। ইকরিমাও বলেন জান্নাতের সবুজ পাখির কথা।"
+          },
+          {
+            "en": "These are the words of early teachers. In a hadith, at-Tirmidhi (1641) records from Ka'b ibn Malik (RA) that the Messenger of Allah ﷺ said: \"The souls of the martyrs are in green birds that eat from the fruit of Paradise, or the trees of Paradise.\" (our translation) He grades it hasan sahih. Ibn Kathir explains this verse with the longer narration in Muslim (1887), where their Lord asks the martyrs what they desire; its wording is given in the reflection on 3:169. None of the commentaries read here attaches at-Tirmidhi's wording to this verse.",
+            "bn": "এগুলো প্রথম যুগের শিক্ষকদের কথা। হাদীসে এসেছে, তিরমিযী (১৬৪১) কা'ব ইবন মালিক (রাঃ) থেকে বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"শহীদদের রূহ থাকে সবুজ পাখির ভেতরে, যারা জান্নাতের ফল, অথবা জান্নাতের গাছ থেকে খায়।\" (আমাদের অনুবাদ) তিরমিযী একে হাসান সহীহ বলেছেন। ইবন কাসীর এ আয়াতের ব্যাখ্যায় আনেন মুসলিমের (১৮৮৭) দীর্ঘতর বর্ণনা, যেখানে রব শহীদদের জিজ্ঞেস করেন তাঁরা কী চান। তার ভাষ্য দেওয়া আছে ৩:১৬৯ আয়াতের ভাবনায়। তিরমিযীর এই ভাষ্যটিকে এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে জোড়েনি।"
+          },
+          {
+            "en": "At-Tabari also relays, through Ibn 'Abbas (RA), a report raised to the Prophet ﷺ about where the martyrs' provision comes to them. He gives no grading with it, so it is only mentioned here. What the texts give is enough to believe and too little to draw. Green birds, fruit, provision, joy: a believer can repeat these words as they came, and stop where they stop.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ)-এর সূত্রে আরেকটি বর্ণনাও আনেন, যা নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। বিষয়: শহীদদের রিযক তাঁদের কাছে কোথায় আসে। সঙ্গে তিনি কোনো মান বলেননি, তাই এখানে শুধু উল্লেখটুকু থাকল। বর্ণনাগুলো যা দেয়, বিশ্বাস করার জন্য তা যথেষ্ট, ছবি আঁকার জন্য নয়। সবুজ পাখি, ফল, রিযক, আনন্দ: শব্দগুলো যেভাবে এসেছে মুমিন সেভাবেই বলতে পারে, আর যেখানে থেমেছে সেখানেই থামতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Only by Being Told",
+          "bn": "জানা যায় শুধু খবর পেয়ে"
+        },
+        "p": [
+          {
+            "en": "Wa lakin la tash'urun: but you do not perceive. At-Tabari paraphrases: you do not see them, so as to know that they are alive; you know it only because I have told you. Al-Muyassar says this is a life particular to them in their graves, that none but Allah knows how it is, and that you do not sense it. Ma'arif al-Qur'an says it lies beyond all sense perception. Each leaves the living with a report from Allah and nothing to examine.",
+            "bn": "ওয়ালাকিল লা তাশউরূন: কিন্তু তোমরা টের পাও না। তাবারী নিজের ভাষায় বলেন: তোমরা তাদের দেখো না যে বুঝবে তারা জীবিত, জানো শুধু এ কারণে যে আমি তোমাদের জানিয়েছি। মুয়াসসার বলে, এ জীবন কবরে তাঁদের জন্য বিশেষ এক জীবন, তা কেমন আল্লাহ ছাড়া কেউ জানে না, আর তোমরা তা অনুভব করো না। মাআরিফুল কুরআনের কথা, এ জীবন সব ইন্দ্রিয়ের নাগালের বাইরে। তিনটি ব্যাখ্যাতেই জীবিতদের হাতে থাকে আল্লাহর দেওয়া একটা খবর, পরখ করে দেখার মতো কিছু নয়।"
+          },
+          {
+            "en": "As-Sa'di puts the failure to perceive on the side of measure. Whoever is killed in Allah's way has not missed the life he loved, he says; he has reached a life greater and more complete than you suppose. Much of faith is lived like this: we are told, we do not see, and we decide how much weight to give Him who told us.",
+            "bn": "সা'দীর চোখে টের না পাওয়া মানে মাপে ভুল করা। তিনি বলেন, আল্লাহর পথে যে নিহত হয়, প্রিয় জীবনটা তার হাতছাড়া হয়নি। সে পেয়েছে তোমাদের ধারণার চেয়ে বড়, আরও পূর্ণ এক জীবন। ঈমানের অনেকখানিই এ অবস্থায় কাটে। আমাদের জানানো হয়, আমরা দেখি না, আর ঠিক করতে হয় যিনি জানিয়েছেন তাঁর কথাকে কতটা ভারী মানব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Title We Award",
+          "bn": "এ উপাধি আমরা দিই না"
+        },
+        "p": [
+          {
+            "en": "Everything in the verse hangs on fi sabili Allah, in the way of Allah. As-Sa'di defines it: a man who fought so that Allah's word be highest, and not for any other purpose. Al-Bukhari (2810) records the Prophet ﷺ giving that same measure when asked about men who fight for spoils, for fame or for show; the wording is in the reflection on 8:39.",
+            "bn": "আয়াতের সবকিছু দাঁড়িয়ে আছে একটা শর্তের উপর: ফী সাবীলিল্লাহ, আল্লাহর পথে। সা'দী এর সংজ্ঞা দেন: যে লড়েছে আল্লাহর কথা যেন সবার উপরে থাকে সেজন্য, অন্য কোনো উদ্দেশ্যে নয়। বুখারীতে (২৮১০) আছে, কেউ লড়ে গনিমতের জন্য, কেউ নামের জন্য, কেউ লোক দেখাতে, এদের সম্পর্কে প্রশ্ন করা হলে নবী ﷺ এই মাপকাঠিই দিয়েছিলেন। ভাষ্যটি আছে ৮:৩৯ আয়াতের ভাবনায়।"
+          },
+          {
+            "en": "Intention is hidden, so the title is not ours to give. When Umm al-'Ala' (RA) testified that Allah had honoured an emigrant who died in her home, the Prophet ﷺ asked how she knew, and hoped for good for him. Al-Bukhari records it (1243), and the reflection on 15:99 gives the words. It is a general narration, not attached to this verse. It teaches us to hope for the dead, pray for them, and leave the verdict with Allah.",
+            "bn": "নিয়ত চোখে দেখা যায় না, তাই উপাধিটা দেওয়ার মালিকও আমরা নই। উম্মুল আলা (রাঃ)-এর ঘরে এক মুহাজির মারা গেলে তিনি সাক্ষ্য দিলেন, আল্লাহ তাঁকে সম্মানিত করেছেন। নবী ﷺ জিজ্ঞেস করলেন, তিনি কীভাবে জানলেন, আর মৃত মানুষটির জন্য কল্যাণের আশা করলেন। বুখারী এটি বর্ণনা করেছেন (১২৪৩), ভাষ্য আছে ১৫:৯৯ আয়াতের ভাবনায়। বর্ণনাটি সাধারণ, এ আয়াতের সঙ্গে জোড়া নয়। মৃতদের নিয়ে কথা বলার আদব এতে শেখা যায়: আশা রাখুন, দু'আ করুন, রায় ছেড়ে দিন আল্লাহর হাতে।"
+          },
+          {
+            "en": "As-Sa'di also hears in the verse a strong urging to strive in Allah's way. What it does not do needs saying plainly. It speaks of people already killed, and al-Baghawi's account places them beside the Messenger ﷺ at Badr. It is no call to seek death, it lets nobody urge another person to die for a cause or declare someone a martyr to serve one, and it licenses nothing against any living person or community. 4:29 says, do not kill yourselves, and each life is a trust to be guarded.",
+            "bn": "সা'দী এ আয়াতে আল্লাহর পথে জিহাদের জোরালো উৎসাহও শোনেন। তবে আয়াতটি কী করে না, তা সোজাসুজি বলা দরকার। এখানে কথা হচ্ছে যাঁরা নিহত হয়ে গেছেন তাঁদের নিয়ে, আর বাগাভীর বর্ণনায় তাঁরা ছিলেন বদরে, রাসূল ﷺ-এর পাশে। এ আয়াত মৃত্যু খোঁজার ডাক নয়। কোনো উদ্দেশ্যে কাউকে মরতে উসকে দেওয়ার, বা উদ্দেশ্য হাসিলের জন্য কাউকে শহীদ ঘোষণা করার সুযোগ এতে নেই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও নেই। ৪:২৯ আয়াতে আছে, তোমরা নিজেদের হত্যা কোরো না। আমাদের প্রত্যেকের জীবন একটা আমানত, তা আগলে রাখতে হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Those Still Grieving",
+          "bn": "যাঁরা এখনো শোকে আছেন"
+        },
+        "p": [
+          {
+            "en": "A mother lost her son at Badr to an arrow from an unknown hand. Al-Bukhari (2809) records that she came to the Prophet ﷺ and asked about him: if he was in Paradise she would be patient, and if not she would weep hard for him. He told her where her son was. The reflection on 23:11 tells her story; no commentary read here ties her to this verse. Still, she shows what such news can do. Her patience did not need him back; it needed to know he was well.",
+            "bn": "বদরে এক মা তাঁর ছেলেকে হারান, কার ছোড়া তীরে তা জানা যায়নি। বুখারী (২৮০৯) বর্ণনা করেন, তিনি নবী ﷺ-এর কাছে এসে ছেলের কথা জানতে চাইলেন। ছেলে জান্নাতে থাকলে তিনি সবর করবেন, না হলে তার জন্য খুব কাঁদবেন। নবী ﷺ জানিয়ে দিলেন তাঁর ছেলে কোথায় আছে। তাঁর কাহিনি আছে ২৩:১১ আয়াতের ভাবনায়। এখানে পড়া কোনো তাফসীর তাঁকে এ আয়াতের সঙ্গে জোড়েনি। তবু এ খবর কী করতে পারে, তাঁকে দেখলে বোঝা যায়। সবরের জন্য ছেলেকে ফিরে পাওয়া তাঁর লাগেনি, লেগেছিল সে ভালো আছে এটুকু জানা।"
+          },
+          {
+            "en": "Most of us bury people who died in beds and hospitals, and nobody came to tell us where they are. For them there is the narration Ibn Kathir set beside this verse, which speaks of the believer's soul and not only the martyr's. It gives no certainty about a named person, and its standing is noted above, yet it leaves room to hope. So weep, pray for them, and watch the sentence that says it is all over. What we perceive of them has ended, and what we perceive was never the whole.",
+            "bn": "আমাদের বেশির ভাগ আপনজন মারা যান বিছানায়, হাসপাতালে। তাঁরা কোথায় আছেন, কেউ এসে আমাদের বলে যায় না। তাঁদের জন্য আছে সেই বর্ণনা, যা ইবন কাসীর এ আয়াতের পাশে রেখেছেন। সেখানে কথা মুমিনের রূহ নিয়ে, শুধু শহীদের নয়। নাম ধরে কারও সম্পর্কে তাতে নিশ্চয়তা মেলে না, আর বর্ণনাটির মানের কথা উপরে বলা হয়েছে। তবু আশা করার জায়গা থাকে। তাই কাঁদুন, তাঁদের জন্য দু'আ করুন, আর 'সব শেষ হয়ে গেল' কথাটা বলার আগে একটু থামুন। শেষ হয়েছে আমাদের টের পাওয়াটুকু, আর আমাদের টের পাওয়াই কোনোদিন সবটা ছিল না।"
+          }
+        ]
+      }
+    ]
+  },
   "2:155-157": {
     "sections": [
       {
