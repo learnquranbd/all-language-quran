@@ -74923,6 +74923,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nothing can be hidden from Allah on that Day, so tell Him the truth about yourself now, and obey His Messenger ﷺ in what you already know.",
     "lessonBn": "সেদিন আল্লাহর কাছে কিছুই গোপন রাখা যাবে না। তাই নিজের সত্যটা তাঁকে এখনই বলুন, আর রাসূল ﷺ-এর যে নির্দেশ জানা আছে তা মেনে চলুন।"
+  },
+  "2:13": {
+    "reflectionEn": "Someone says to them: believe as the people have believed. They could have asked what those people believe, or why. Instead they look at who is believing, and reply: should we believe as the foolish have believed? A whole invitation is turned away with one insulting word. Then Allah answers, and the word goes back to those who spoke it: it is they who are the foolish, but they do not know. That last part stops me. A person can feel clever at the very moment he is losing what he needs most. So before I smile at someone's simple, steady faith, let me ask what they have understood that I have not. Their prayer may look plain. It may also be the wisest thing in the room.",
+    "reflectionBn": "তাদের বলা হলো: মানুষ যেভাবে ঈমান এনেছে, তোমরাও সেভাবে ঈমান আনো। তারা জানতে চাইতে পারত, ওই মানুষগুলো কীসে বিশ্বাস করে, কেন করে। তা না করে তারা দেখল, ঈমান এনেছে কারা। তারপর জবাব দিল: নির্বোধেরা যেভাবে ঈমান এনেছে, আমরাও কি সেভাবে আনব? গোটা একটা দাওয়াত ফিরিয়ে দেওয়া হলো একটা অপমানের শব্দে। এবার জবাব দিলেন আল্লাহ, আর শব্দটা ফিরে গেল তাদেরই কাছে: নির্বোধ আসলে তারাই, কিন্তু তারা জানে না। শেষ কথাটায় এসে আমি থমকে যাই। যে মুহূর্তে মানুষ নিজেকে খুব চালাক ভাবছে, ঠিক তখনই হয়তো সে হারাচ্ছে তার সবচেয়ে দরকারি জিনিসটা। তাই কারও সরল, অটল ঈমান দেখে মুচকি হাসার আগে নিজেকে জিজ্ঞেস করি, সে এমন কী বুঝেছে যা আমি বুঝিনি। তার নামাজ হয়তো খুব সাদামাটা। হয়তো এ ঘরে সেটাই সবচেয়ে বুদ্ধিমানের কাজ।",
+    "pointsEn": [
+      "When I last turned down good advice, was I weighing the advice or the person who gave it?",
+      "Whose simple faith have I quietly looked down on, and what might that person know that I do not?",
+      "Is there an act of worship I hide or skip because someone might think me simple for it?",
+      "What do I call clever in my life that may be costing me what I need most?",
+      "When someone mocks my faith, can I stay with it calmly without throwing an insult back?"
+    ],
+    "pointsBn": [
+      "শেষবার যখন কোনো ভালো পরামর্শ ফিরিয়ে দিয়েছি, আমি কি পরামর্শটা যাচাই করেছিলাম, নাকি যিনি দিয়েছেন তাঁকে?",
+      "কার সরল ঈমানকে আমি মনে মনে ছোট করে দেখেছি? তিনি হয়তো এমন কী জানেন, যা আমি জানি না?",
+      "লোকে বোকা ভাববে বলে কোনো ইবাদত কি আমি লুকিয়ে করি, কিংবা ছেড়েই দিই?",
+      "জীবনে কোন জিনিসটাকে আমি বুদ্ধিমানের কাজ বলছি, অথচ তার দাম দিচ্ছি সবচেয়ে দরকারি কিছু হারিয়ে?",
+      "কেউ আমার ঈমান নিয়ে ঠাট্টা করলে পাল্টা অপমান না করে আমি কি শান্তভাবে নিজের জায়গায় থাকতে পারি?"
+    ],
+    "lessonEn": "Judge a call to faith by its truth, not by who has answered it, and never let the fear of looking simple keep you from what is good for you.",
+    "lessonBn": "ঈমানের ডাক কারা শুনেছে তা নয়, ডাকটা সত্য কি না তা-ই দেখুন। লোকে বোকা ভাববে, এই ভয়ে নিজের ভালোটা কখনো ছেড়ে দেবেন না।"
   }
 };
 

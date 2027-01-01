@@ -1411,6 +1411,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:13": {
+    "sections": [
+      {
+        "h": {
+          "en": "Called to Believe Like Others",
+          "bn": "অন্যদের মতো ঈমান আনার ডাক"
+        },
+        "p": [
+          {
+            "en": "Wa-idha qila lahum aminu kama amana n-nas: and when it is said to them, believe as the people have believed. In 2:11 something was also said to these people, and their answer was recorded. There they were told to stop causing corruption, and they claimed to be reformers. Here they are invited to faith, and they answer with a question that carries an insult: should we believe as the foolish have believed? Allah then replies, as He did in 2:12: unquestionably, it is they who are the foolish, but they do not know.",
+            "bn": "ওয়া ইযা কীলা লাহুম আমিনূ কামা আমানান নাস: আর যখন তাদের বলা হয়, মানুষ যেভাবে ঈমান এনেছে তোমরাও সেভাবে ঈমান আনো। ২:১১ আয়াতেও এদের কিছু বলা হয়েছিল, আর তাদের জবাব তুলে ধরা হয়েছিল। সেখানে ফাসাদ থামাতে বলা হলে তারা দাবি করেছিল, আমরা সংশোধনকারী। এখানে ডাকটা ঈমানের। জবাবে তারা করে বসে এক প্রশ্ন, যার ভেতরে অপমান ভরা: নির্বোধেরা যেভাবে ঈমান এনেছে, আমরাও কি সেভাবে আনব? ২:১২ আয়াতের মতো এবারও উত্তর দেন আল্লাহ: জেনে রাখো, তারাই নির্বোধ, কিন্তু তারা জানে না।"
+          },
+          {
+            "en": "What were they being asked to accept? At-Tabari says: to affirm Muhammad ﷺ and what he brought from Allah, as the people had affirmed it. From Ibn 'Abbas (RA), through ad-Dahhak, he reports the call spelled out: say that he is a prophet and a messenger, that what was sent down to him is true, and affirm the Hereafter and that you will be raised after death. Ibn Kathir lists Allah, His angels, His books, His messengers, the rising after death, the Garden and the Fire, and adds obedience in what is commanded and what is forbidden.",
+            "bn": "তাদের আসলে কী মেনে নিতে বলা হচ্ছিল? তাবারী বলেন, মুহাম্মাদ ﷺ-কে এবং আল্লাহর কাছ থেকে তিনি যা এনেছেন তাকে সত্য বলে মানতে, যেমন মানুষ মেনেছে। দাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে তিনি ডাকটা ভেঙে বলেন: বলো, তিনি নবী ও রাসূল, তাঁর উপর যা নাজিল হয়েছে তা সত্য; আর আখিরাতকে সত্য বলে মানো, মানো যে মৃত্যুর পর তোমাদের আবার ওঠানো হবে। ইবন কাসীর গুনে গুনে বলেন আল্লাহ, তাঁর ফেরেশতা, কিতাব ও রাসূলগণ, মৃত্যুর পর পুনরুত্থান, জান্নাত ও জাহান্নামের কথা। সঙ্গে যোগ করেন আদেশ-নিষেধে আনুগত্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Some People, Called the People",
+          "bn": "কিছু মানুষ, অথচ বলা হলো মানুষ"
+        },
+        "p": [
+          {
+            "en": "An-nas, the people, is a wide word. At-Tabari asks why it carries the definite article here, when only some people had believed and not all. His answer is that those addressed knew exactly which people were meant. The sense is: believe as those people believed whom you know for their certainty and for their faith in Allah, in Muhammad ﷺ and in the Last Day. He compares 3:173, where an-nas likewise points to people known to those who were spoken to. So the call came with living examples, near enough to be seen.",
+            "bn": "আন-নাস, মানুষ, শব্দটা বেশ চওড়া। ঈমান তো এনেছিল কিছু মানুষ, সবাই নয়। তাহলে শব্দের আগে নির্দিষ্ট করার আলিফ-লাম কেন? প্রশ্নটা তোলেন তাবারী, জবাবও দেন: যাদের বলা হচ্ছিল, তারা ভালো করেই জানত কাদের কথা হচ্ছে। অর্থটা তাই এমন: যে মানুষদের তোমরা চেনো, আল্লাহ, মুহাম্মাদ ﷺ ও শেষ দিনের উপর যাঁদের দৃঢ় বিশ্বাসের কথা তোমাদের জানা, তাঁদের মতো ঈমান আনো। তিনি ৩:১৭৩ আয়াতের তুলনা টানেন, সেখানেও আন-নাস বলতে বোঝানো হয়েছে শ্রোতাদের চেনা কিছু মানুষকে। অর্থাৎ ডাকটা এসেছিল জীবন্ত উদাহরণ সঙ্গে নিয়ে, চোখের সামনের উদাহরণ।"
+          },
+          {
+            "en": "Who were they? Al-Qurtubi names the Emigrants and those of Yathrib whose faith was true. Al-Baghawi first names 'Abdullah ibn Salam (RA) and other believers from the People of the Book, then adds, with the words it is said, the Emigrants and the Helpers. Ma'arif al-Qur'an speaks of a consensus that they are the Companions. Most of these commentaries take the ones addressed to be the hypocrites. Al-Qurtubi also passes on al-Kalbi's report, traced to Ibn 'Abbas (RA), that the verse concerned Jews who were called to believe as Ibn Salam (RA) and his companions had.",
+            "bn": "কারা ছিলেন তাঁরা? কুরতুবী বলেন মুহাজিরদের কথা, আর ইয়াসরিবের সেই মানুষদের কথা যাঁদের ঈমান ছিল খাঁটি। বাগাভী প্রথমে নাম নেন আবদুল্লাহ ইবন সালাম (রাঃ) ও আহলে কিতাবের অন্য মুমিনদের, তারপর 'বলা হয়' কথাটি দিয়ে যোগ করেন মুহাজির ও আনসারদের। মাআরিফুল কুরআন বলে, এঁরা সাহাবী, এ নিয়ে মুফাসসিররা একমত। আর ডাকটা কাদের দেওয়া হয়েছিল? এসব তাফসীরের বেশির ভাগ বলে, মুনাফিকদের। কুরতুবী আরও তুলে দেন কালবীর একটি বর্ণনা, যার সূত্র ইবন আব্বাস (রাঃ) পর্যন্ত টানা হয়েছে: আয়াতটি সেই ইহুদিদের নিয়ে, যাদের ইবন সালাম (রাঃ) ও তাঁর সঙ্গীদের মতো ঈমান আনতে বলা হয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Measure Inside One Letter",
+          "bn": "এক হরফের ভেতরে মাপকাঠি"
+        },
+        "p": [
+          {
+            "en": "The small kaf in kama, as, carries weight. Al-Qurtubi explains that it describes a noun left unsaid: believe with a faith like the faith of the people. So the verse asks for faith and also shows what kind. As-Sa'di describes the Companions' faith as faith of the heart and the tongue, and the Muyassar adds the limbs. That speaks directly to those who, in 2:8, say we believe while they are not believers: the tongue had already done its part. Ma'arif al-Qur'an calls the faith of the Companions a touchstone for testing the faith of other Muslims.",
+            "bn": "কামা, অর্থাৎ যেভাবে, শব্দটির ছোট্ট কাফ হরফের ওজন অনেক। কুরতুবী বলেন, এটি এমন এক বিশেষ্যের গুণ বলছে যা মুখে আনা হয়নি: ঈমান আনো, মানুষের ঈমানের মতো ঈমান। আয়াত তাই শুধু ঈমান চায়নি, কেমন ঈমান তা-ও দেখিয়ে দিয়েছে। সা'দীর কথায়, সাহাবীদের ঈমান ছিল অন্তর ও মুখের ঈমান। মুয়াসসার যোগ করে অঙ্গপ্রত্যঙ্গের কথাও। ২:৮ আয়াতে যারা বলে আমরা ঈমান এনেছি, অথচ তারা মুমিন নয়, কথাটা সোজা তাদের গায়ে লাগে। মুখের কাজ তো তাদের আগেই সারা। মাআরিফুল কুরআনের ভাষায়, সাহাবীদের ঈমান হলো কষ্টিপাথর, অন্য মুসলিমদের ঈমান তাতে ঘষে দেখা হয়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse. A general narration, not tied to it, shows where that first generation stands. Muslim (2536) records from 'A'isha (RA): \"'A'isha reported that a person asked Allah's Apostle (ﷺ) as to who amongst the people were the best. He said: Of the generation to which I belong, then of the second generation (generation adjacent to my generation), then of the third generation (generation adjacent to the second generation).\" The Arabic question uses the same word as our verse, an-nas. Those dismissed as foolish belonged to the generation this hadith places first.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে হাদীস জোড়েনি। তবে একটি সাধারণ হাদীস দেখিয়ে দেয় প্রথম সেই প্রজন্মের জায়গা কোথায়, যদিও তা এ আয়াতের সঙ্গে বাঁধা নয়। আয়েশা (রাঃ) থেকে মুসলিম (২৫৩৬) বর্ণনা করেন: \"এক ব্যক্তি নবী ﷺ-কে জিজ্ঞেস করল, মানুষের মধ্যে সবচেয়ে ভালো কারা? তিনি বললেন, আমি যে প্রজন্মে আছি তারা, তারপর দ্বিতীয়, তারপর তৃতীয়।\" (আমাদের অনুবাদ) আরবিতে প্রশ্নটির শব্দও আমাদের আয়াতের শব্দ, আন-নাস। যাঁদের নির্বোধ বলে উড়িয়ে দেওয়া হলো, তাঁরা সেই প্রজন্মেরই মানুষ, এ হাদীস যাকে সবার আগে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Insult Aimed at the Companions",
+          "bn": "অপমানের তীর সাহাবীদের দিকে"
+        },
+        "p": [
+          {
+            "en": "Whom did they call foolish? At-Tabari reports one answer by several routes: the Companions of Muhammad ﷺ. He has it from Ibn 'Abbas (RA), from as-Suddi's chain to Ibn 'Abbas (RA), Ibn Mas'ud (RA) and others among the Companions, from ar-Rabi' ibn Anas and from Ibn Zayd. Al-Qurtubi also gives it from Ibn 'Abbas (RA), then records a second saying from him, that the believers among the People of the Book were meant. In one of at-Tabari's reports a motive is named: the Companions had gone against their religion.",
+            "bn": "নির্বোধ তারা বলল কাকে? তাবারী কয়েকটি সূত্রে একই উত্তর আনেন: মুহাম্মাদ ﷺ-এর সাহাবীদের। উত্তরটি তিনি পেয়েছেন ইবন আব্বাস (রাঃ) থেকে, সুদ্দীর সূত্রে ইবন আব্বাস (রাঃ), ইবন মাসউদ (রাঃ) ও আরও কয়েকজন সাহাবী থেকে, আর রাবী ইবন আনাস ও ইবন যায়েদ থেকে। কুরতুবীও ইবন আব্বাস (রাঃ) থেকে কথাটি আনেন। তারপর তাঁর আরেকটি মত তুলে দেন: বোঝানো হয়েছে আহলে কিতাবের মুমিনদের। তাবারীর একটি বর্ণনায় অপমানের কারণটাও বলা আছে: সাহাবীরা তাদের ধর্মের বিপক্ষে গিয়েছিলেন।"
+          },
+          {
+            "en": "As-Sa'di explains what looked like folly to them. In their claim, it was foolishness that had made the Companions believe, leave their homelands and stand against the disbelievers, while good sense called for the opposite. Folded inside the insult, he says, was the suggestion that they themselves were the people of intelligence. Ibn Kathir hears a complaint about rank: are we and these to share the same level and the same path, when they are foolish? Nothing in the reply asks whether the message is true. It weighs only the people who accepted it.",
+            "bn": "কোন জিনিসটা তাদের চোখে বোকামি ঠেকেছিল, সা'দী তা খুলে বলেন। তাদের দাবি ছিল, সাহাবীরা ঈমান এনেছেন, ঘরবাড়ি ছেড়েছেন, কাফিরদের বিপক্ষে দাঁড়িয়েছেন নির্বুদ্ধিতার কারণে; বুদ্ধি থাকলে উল্টোটাই করার কথা। সা'দী বলেন, এই অপমানের ভাঁজে লুকিয়ে ছিল আরেকটা কথা: বুদ্ধিমান আসলে আমরা। ইবন কাসীর এতে শোনেন মর্যাদা নিয়ে আপত্তি: আমরা আর এরা কি এক কাতারে, এক পথে দাঁড়াব, অথচ এরা নির্বোধ? বাণীটা সত্য কি না, সে প্রশ্ন তাদের জবাবে কোথাও নেই। তারা মেপেছে শুধু সেই মানুষদের, যাঁরা বাণীটা মেনে নিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said Openly, or Behind Doors?",
+          "bn": "প্রকাশ্যে বলা, নাকি আড়ালে?"
+        },
+        "p": [
+          {
+            "en": "A difficulty follows. People who hide their disbelief do not usually announce it, and in 2:14 these same people tell the believers, we believe. How then could they say this? Al-Baghawi raises the question himself. They used to voice it among themselves, he answers, not in front of the believers, and Allah informed His Prophet ﷺ and the believers of it. Al-Qurtubi says much the same: the hypocrites said this in secrecy and in mockery, and Allah disclosed it to His Prophet ﷺ and to the believers.",
+            "bn": "এখানে একটা খটকা লাগে। যারা কুফর লুকিয়ে রাখে, তারা তো সাধারণত তা ঘোষণা করে বেড়ায় না। ২:১৪ আয়াতে এরাই মুমিনদের বলে, আমরা ঈমান এনেছি। তাহলে এমন কথা তারা বলল কীভাবে? প্রশ্নটা বাগাভী নিজেই তোলেন। তাঁর জবাব: কথাটা তারা বলত নিজেদের মধ্যে, মুমিনদের সামনে নয়। আল্লাহ তা জানিয়ে দিয়েছেন তাঁর নবী ﷺ-কে ও মুমিনদের। কুরতুবীর কথাও প্রায় একই: মুনাফিকরা এটা বলত গোপনে, ঠাট্টার ছলে, আর আল্লাহ তা ফাঁস করে দিয়েছেন নবী ﷺ ও মুমিনদের কাছে।"
+          },
+          {
+            "en": "At-Tabari does not raise the difficulty. He writes that they said it in answer to whoever had spoken to them, and the Muyassar says that they argued. Read that way, the words were a reply to the person inviting them. The verse leaves the speaker of the call unnamed and does not say who heard the answer, so the two descriptions are left side by side here. Either way, the sentence did not stay where it was spoken. It is still recited today, with Allah's reply attached to it.",
+            "bn": "তাবারী এ খটকার কথা তোলেননি। তিনি লেখেন, যে তাদের ডাক দিয়েছিল তার জবাবেই তারা কথাটা বলেছিল। মুয়াসসারও বলে, তারা তর্ক করেছিল। এভাবে পড়লে কথাটা দাঁড়ায় দাওয়াতদাতার মুখের উপর দেওয়া উত্তর। ডাকটা কে দিয়েছিল, আয়াত তার নাম বলে না; জবাবটা কার কানে গিয়েছিল, তা-ও বলে না। দুটি বর্ণনাই তাই এখানে পাশাপাশি থাকল। যেটাই ধরা হোক, কথাটা বলার জায়গায় আটকে থাকেনি। আজও তা তিলাওয়াত হয়, আর তার গায়ে লেগে আছে আল্লাহর জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Makes a Person Safih",
+          "bn": "মানুষ সাফীহ হয় কীসে"
+        },
+        "p": [
+          {
+            "en": "Sufaha' is the plural of safih. At-Tabari defines him as ignorant, weak in judgement and knowing little of where benefit and harm lie, and Ibn Kathir's definition is almost the same. Both point to 4:5, which forbids handing wealth to the sufaha'; the article on that verse discusses who is meant there. Al-Qurtubi goes to the root and finds lightness and thinness. Arabs call a garment safih when its weave is poor and light, or when it is worn and threadbare, and al-Baghawi cites the same phrase for a mind that is light.",
+            "bn": "সুফাহা হলো সাফীহ শব্দের বহুবচন। তাবারীর সংজ্ঞায় সাফীহ সে, যে অজ্ঞ, যার বিচারবুদ্ধি দুর্বল, কোথায় লাভ আর কোথায় ক্ষতি সে খবর যার কম। ইবন কাসীরের সংজ্ঞাও প্রায় হুবহু এক। দুজনেই ৪:৫ আয়াতের কথা আনেন, যেখানে সুফাহাদের হাতে সম্পদ তুলে দিতে মানা করা হয়েছে। সেখানে কারা উদ্দেশ্য, সে আলোচনা আছে সেই আয়াতের প্রবন্ধে। কুরতুবী যান শব্দের গোড়ায়, পান হালকা আর পাতলা হওয়ার অর্থ। বুনন বাজে ও হালকা হলে, কিংবা পুরোনো হয়ে জীর্ণ ও পাতলা হয়ে গেলে আরবরা কাপড়কে বলে সাফীহ। হালকা বুদ্ধির মানুষ বোঝাতে বাগাভীও একই কথা আনেন।"
+          },
+          {
+            "en": "Other senses are recorded too. Al-Qurtubi makes safah the opposite of hilm, forbearance, and adds, with the words it is said, that it is when a man drinks a great deal of water and is never quenched. Al-Baghawi passes on a saying that the safih is a liar who deliberately says what goes against what he knows. None of these definitions mentions schooling, wealth or standing. The reciters differ over how to pronounce the two hamzas that meet in as-sufaha'u ala, as both commentators explain, but the word and its meaning stay the same.",
+            "bn": "আরও কিছু অর্থের কথাও পাওয়া যায়। কুরতুবীর মতে সাফাহ হলো হিলম বা সহনশীলতার উল্টো। 'বলা হয়' কথাটি দিয়ে তিনি যোগ করেন, কেউ প্রচুর পানি খেয়েও তৃষ্ণা না মিটলে তাকেও সাফাহ বলে। বাগাভী একটি মত তুলে দেন: সাফীহ সেই মিথ্যাবাদী, যে জেনেশুনে নিজের জানা কথার উল্টোটা বলে। কোনো সংজ্ঞাতেই পড়ালেখা, টাকাপয়সা বা সামাজিক অবস্থানের কথা নেই। আস-সুফাহাউ আলা পড়তে গিয়ে দুটি হামযা মুখোমুখি হয়। তার উচ্চারণ নিয়ে কারীদের মধ্যে পার্থক্য আছে, দুই মুফাসসিরই তা বুঝিয়ে দেন। তবে শব্দ আর অর্থ একই থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Word Returned to Its Senders",
+          "bn": "যাদের কথা, তাদের কাছেই ফেরত"
+        },
+        "p": [
+          {
+            "en": "Ala innahum humu s-sufaha': unquestionably, it is they who are the foolish. The sentence is built like 2:12, and the article there explains the work of ala and hum. Ibn Kathir notes that Allah Himself took charge of answering them in all these places, and that the wording both stresses the foolishness and confines it to them. At-Tabari draws the boundary: they, and not the believers who affirm Allah, His Book, His Messenger ﷺ, His reward and His punishment. The mocked are not told here to find an insult of their own. The answer comes from Allah.",
+            "bn": "আলা ইন্নাহুম হুমুস সুফাহা: জেনে রাখো, তারাই নির্বোধ। বাক্যটির গড়ন ২:১২ আয়াতের মতো। আলা আর হুম শব্দ দুটি কী কাজ করে, তা সেখানকার প্রবন্ধে আছে। ইবন কাসীর লক্ষ করান, এই সব জায়গায় আল্লাহ নিজেই তাদের জবাব দেওয়ার ভার নিয়েছেন। বাক্যটি নির্বুদ্ধিতার কথা জোর দিয়ে বলে, আবার তাকে তাদের মধ্যেই আটকে দেয়। সীমারেখা টানেন তাবারী: নির্বোধ এরা, সেই মুমিনরা নন যাঁরা আল্লাহ, তাঁর কিতাব, তাঁর রাসূল ﷺ, তাঁর পুরস্কার ও শাস্তিকে সত্য বলে মানেন। যাঁদের নিয়ে ঠাট্টা হলো, এখানে তাঁদের পাল্টা গালি খুঁজতে বলা হয়নি। জবাব এসেছে আল্লাহর কাছ থেকে।"
+          },
+          {
+            "en": "Is this only a trade of hard words? As-Sa'di shows that it rests on a definition. The reality of foolishness, he says, is a person's ignorance of his own interests and his striving for what harms him, and that fits them. Intelligence is knowing where a person's own good lies, striving for what benefits and repelling what harms, and that fits the believers. What counts is qualities and proof, he concludes, not bare claims and empty words. At-Tabari says they wronged themselves by choosing doubt about Allah, His Messenger ﷺ and the rising after death, while reckoning that they were doing themselves good.",
+            "bn": "এ কি শুধু এক কড়া কথার বদলে আরেক কড়া কথা? সা'দী দেখান, কথাটা দাঁড়িয়ে আছে সংজ্ঞার উপর। তাঁর মতে, নির্বুদ্ধিতার আসল রূপ হলো নিজের ভালো কীসে তা না জানা, আর যা ক্ষতি করে তার পেছনেই ছোটা। এ বর্ণনা তাদের সঙ্গে মেলে। বুদ্ধি মানে নিজের ভালোটা চেনা, উপকারের জন্য চেষ্টা করা, ক্ষতি ঠেকানো। এ বর্ণনা মেলে মুমিনদের সঙ্গে। তাঁর শেষ কথা: ধর্তব্য হলো গুণ আর প্রমাণ, খালি দাবি আর ফাঁপা বুলি নয়। তাবারী বলেন, আল্লাহ, তাঁর রাসূল ﷺ ও পুনরুত্থান নিয়ে সন্দেহ বেছে নিয়ে তারা নিজেদেরই ক্ষতি করেছে, অথচ ভেবেছে নিজেদের উপকার করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Not Sensing to Not Knowing",
+          "bn": "টের না পাওয়া থেকে না জানা"
+        },
+        "p": [
+          {
+            "en": "2:12 ended with la yash'urun, they do not perceive; this verse ends with la ya'lamun, they do not know. Al-Qurtubi treats the two endings as alike, and gives the rust upon their hearts as the reason they do not know. He then defines knowledge as recognising a thing as it really is. At-Tabari reports the gloss of Ibn 'Abbas (RA): they do not understand. None of the commentaries read here explains why the verb changes from one verse to the next, so no reason is offered here on their behalf.",
+            "bn": "২:১২ আয়াতের শেষে ছিল লা ইয়াশউরূন, তারা টের পায় না। এ আয়াতের শেষে আছে লা ইয়ালামূন, তারা জানে না। কুরতুবীর কাছে দুটি সমাপ্তি একই রকম। তারা কেন জানে না, তার কারণ হিসেবে তিনি বলেন তাদের অন্তরে পড়া মরিচার কথা। এরপর জ্ঞানের সংজ্ঞা দেন: কোনো জিনিস আসলে যেমন, তাকে ঠিক তেমনই চেনা। তাবারী আনেন ইবন আব্বাস (রাঃ)-এর ব্যাখ্যা: তারা বোঝে না। এক আয়াত থেকে আরেক আয়াতে ক্রিয়াটা কেন বদলাল, এখানে পড়া কোনো তাফসীর তা বলে না। তাই তাঁদের হয়ে কোনো কারণ এখানে দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "What is it that they do not know? Al-Baghawi answers briefly: that they are so. The Muyassar says: that what they are in is misguidance and loss. Ibn Kathir explains why this makes matters worse. It is part of the completeness of their ignorance that they do not know their own state, and this is more ruinous for them, deeper in blindness and farther from guidance. Someone who knows he is lost may stop and ask the way. Someone certain that only others are lost sees no reason to ask.",
+            "bn": "কোন কথাটা তারা জানে না? বাগাভীর উত্তর ছোট: তারা যে এমন, সেটাই। মুয়াসসার বলে, তারা জানে না যে তারা যার মধ্যে আছে তা গোমরাহি আর লোকসান। এতে অবস্থা আরও খারাপ হয় কেন, ইবন কাসীর তা বুঝিয়ে দেন। নিজের হাল না জানা তাদের অজ্ঞতারই চূড়ান্ত রূপ। এটা তাদের জন্য বেশি সর্বনাশা, এতে অন্ধত্ব আরও গভীর হয়, হিদায়াত আরও দূরে সরে যায়। যে জানে সে পথ হারিয়েছে, সে হয়তো থেমে কাউকে পথ জিজ্ঞেস করবে। যে নিশ্চিত যে পথ হারিয়েছে শুধু অন্যরা, সে জিজ্ঞেস করতে যাবে কেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Simple Faith Is Laughed At",
+          "bn": "সরল ঈমান নিয়ে যখন হাসাহাসি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: hypocrites whose hidden state Allah knew and made known, and, in one report above, some Jews who were invited in that setting. It licenses nothing against any living person or community. No one may use it to call a living Muslim a hypocrite, or to brand any group as the foolish. That verdict was Allah's. Nor does it scold an honest question. Asking what faith means and what it rests on is different from waving the call away because of who has answered it.",
+            "bn": "কথাটা পরিষ্কার করে বলা দরকার। আয়াত যাদের কথা বলে, কেবল তাদের কথাই বলে: সেই মুনাফিকরা, যাদের ভেতরের অবস্থা আল্লাহ জানতেন ও জানিয়ে দিয়েছেন, আর উপরের একটি বর্ণনায় সেই পরিবেশের কিছু ইহুদি, যাদের ডাকা হয়েছিল। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। এর জোরে জীবিত কোনো মুসলিমকে মুনাফিক বলা যাবে না, কোনো দলকে নির্বোধ বলে দাগানোও যাবে না। রায়টা ছিল আল্লাহর। আন্তরিক প্রশ্নকেও আয়াত বকা দেয় না। ঈমান মানে কী, তার ভিত্তি কোথায়, এ প্রশ্ন করা এক জিনিস। আর কারা সাড়া দিয়েছে তা দেখে ডাকটাই উড়িয়ে দেওয়া আরেক জিনিস।"
+          },
+          {
+            "en": "What follows is our own reflection, not a commentator's. A grandmother who prays but cannot argue for prayer, a worker who turns down dishonest money, a student who leaves a gathering to pray: any of them may be smiled at as simple. The article on 26:111 quotes a hadith of two passers-by that upsets how people rank one another. Before I smile, I can ask what they know about their own good that I have let slip. And when the smile is aimed at me, I need not answer insult with insult. I can go on believing.",
+            "bn": "এবারের কথাগুলো আমাদের নিজেদের ভাবনা, কোনো মুফাসসিরের নয়। এক দাদি নামাজ পড়েন, কিন্তু নামাজের পক্ষে যুক্তি সাজাতে পারেন না। এক কর্মী হারাম টাকা ফিরিয়ে দেন। এক ছাত্র আড্ডা ছেড়ে নামাজে উঠে যায়। সরল ভেবে এঁদের যে কাউকে দেখে লোকে মুচকি হাসতে পারে। পথ দিয়ে হেঁটে যাওয়া দুজন মানুষের একটি হাদীস আছে ২৬:১১১ আয়াতের প্রবন্ধে, মানুষ মাপার আমাদের হিসাব তা উল্টে দেয়। হাসার আগে ভাবতে পারি, নিজের ভালো নিয়ে তাঁরা এমন কী জানেন যা আমি হাতছাড়া করেছি। আর হাসিটা আমার দিকে এলে অপমানের জবাবে অপমান করতে হবে না। আমি ঈমান নিয়েই থাকতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "2:14-16": {
     "sections": [
       {
