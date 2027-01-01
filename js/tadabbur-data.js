@@ -72603,6 +72603,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Make your agreements clear, ask for no more than what was agreed, and keep your word knowing that Allah is witness over it.",
     "lessonBn": "চুক্তি পরিষ্কার করে করুন, যা ঠিক হয়েছে তার বেশি দাবি করবেন না, আর আল্লাহ সাক্ষী আছেন জেনে নিজের কথা রাখুন।"
+  },
+  "19:24": {
+    "reflectionEn": "Maryam (AS) has just spoken out of the hardest hour of her life, with no one beside her. What reaches her is not a scolding. Nobody asks her to explain herself, and nobody tells her she is weak. A voice from close by says: do not grieve; your Lord has placed a stream beneath you. Before anything is asked of her, she is shown something already given. I tend to look for Allah's help far away, on the day when everything is solved, and I miss the water near my feet. And when someone I love is hurting, I often reach for advice before kindness. This verse teaches me another order: speak gently first, then point to a mercy that can be seen, and say whose gift it is.",
+    "reflectionBn": "জীবনের সবচেয়ে কঠিন সময়ে মারইয়াম (আঃ) মনের কষ্ট মুখে এনেছেন, পাশে কেউ নেই। জবাবে যা এলো, তা বকুনি নয়। কেউ তাঁর কাছে কৈফিয়ত চাইল না, কেউ বলল না তিনি দুর্বল। খুব কাছ থেকে এক কণ্ঠ বলল: দুঃখ কোরো না, তোমার রব তোমার নিচে এক ঝরনা রেখেছেন। তাঁকে কিছু করতে বলার আগেই দেখানো হলো, কী দেওয়া হয়ে গেছে। আমি আল্লাহর সাহায্য খুঁজি অনেক দূরে, যেদিন সব মিটে যাবে সেই দিনে। পায়ের কাছের পানিটুকু চোখে পড়ে না। আবার প্রিয় কেউ কষ্টে থাকলে মমতার আগে আমার মুখে উপদেশ চলে আসে। এ আয়াত আমাকে অন্য এক নিয়ম শেখায়: আগে নরম কথা, তারপর চোখে দেখা যায় এমন কোনো রহমতের দিকে ইশারা, আর বলে দেওয়া, দানটা কার।",
+    "pointsEn": [
+      "What has my Lord already placed near me this week that my worry has kept me from noticing?",
+      "When someone tells me they are in pain, are my first words comfort, or a correction?",
+      "Who around me may be grieving without a witness, and how could I reach them today?",
+      "If my own heart grows too heavy, which trusted person will I tell, instead of carrying it alone?",
+      "When help comes to me through a person or a thing, do I remember to name the One who sent it?"
+    ],
+    "pointsBn": [
+      "এ সপ্তাহে আমার রব আমার কাছেই কী রেখে দিয়েছেন, যা দুশ্চিন্তার কারণে আমার চোখে পড়েনি?",
+      "কেউ যখন নিজের কষ্টের কথা বলে, আমার প্রথম কথাটা কি সান্ত্বনা হয়, নাকি ভুল ধরিয়ে দেওয়া?",
+      "আমার আশেপাশে কে হয়তো একা একা দুঃখ বইছে, কেউ জানে না? আজ আমি তার কাছে কীভাবে পৌঁছাতে পারি?",
+      "আমার নিজের মন যদি খুব ভারী হয়ে যায়, একা না বয়ে কোন বিশ্বস্ত মানুষকে তা বলব?",
+      "কোনো মানুষ বা জিনিসের হাত ধরে সাহায্য এলে, যিনি তা পাঠালেন তাঁর নাম নিতে কি আমার মনে থাকে?"
+    ],
+    "lessonEn": "When grief closes in, look for the mercy your Lord has already placed near you; and when someone else is grieving, bring gentle words before advice.",
+    "lessonBn": "দুঃখ যখন চেপে ধরে, খুঁজে দেখুন আপনার রব কাছেই কোন রহমত রেখে দিয়েছেন। আর অন্য কেউ দুঃখে থাকলে উপদেশের আগে নরম কথা নিয়ে যান।"
   }
 };
 

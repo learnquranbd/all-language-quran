@@ -2271,6 +2271,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "Heard in Her Hardest Hour",
+          "bn": "কঠিন সময়ে এলো সাড়া"
+        },
+        "p": [
+          {
+            "en": "Fa-nadaha min tahtiha: so he called to her from beneath her. The opening fa ties this verse to the verse before it, where labour had brought Maryam (AS) to the trunk of a palm and she had spoken out of deep distress (19:23). The reply follows at once, and the whole verse is only ten words long. It holds a call, a request not to grieve, and news of a gift. It does not name the caller, and the commentators have weighed that question with care.",
+            "bn": "ফানাদাহা মিন তাহতিহা: তখন সে তাকে তার নিচ থেকে ডাকল। শুরুর 'ফা' আয়াতটিকে আগের আয়াতের সঙ্গে বেঁধে দেয়। সেখানে প্রসববেদনা মারইয়াম (আঃ)-কে খেজুর গাছের কাণ্ডের কাছে এনেছিল, আর গভীর কষ্টে তিনি মুখ খুলেছিলেন (১৯:২৩)। সাড়া আসে সঙ্গে সঙ্গেই, আর গোটা আয়াত মাত্র দশটি শব্দের। এতে আছে এক ডাক, দুঃখ না করার অনুরোধ আর এক দানের খবর। কে ডাকল, আয়াত তার নাম বলে না। তাফসীরকারেরা প্রশ্নটি যত্ন নিয়ে ভেবে দেখেছেন।"
+          },
+          {
+            "en": "Two of them describe the moment from her side. Al-Baghawi writes, giving the view that the caller was Jibril (AS), that he called when he heard her words and knew her distress. As-Sa'di says that it was then that the angel calmed her alarm, steadied her heart and called to her. We may add what both accounts share: she was alone as far as people were concerned, yet she was heard. The comfort did not wait for her to recover first. It came while the hour was still hard.",
+            "bn": "দুজন তাফসীরকার মুহূর্তটি তাঁর দিক থেকে দেখান। ডাক দিয়েছিলেন জিবরীল (আঃ), এই মত তুলে ধরে বাগাভী লেখেন, তিনি মারইয়ামের কথা শুনে আর তাঁর অস্থিরতা বুঝে ডাক দিয়েছিলেন। সা'দী বলেন, ঠিক তখনই ফেরেশতা তাঁর ভয় শান্ত করলেন, মন শক্ত করলেন আর তাঁকে ডাকলেন। দুই বর্ণনার মিলটুকু আমরা যোগ করতে পারি: মানুষের হিসাবে তিনি একা ছিলেন, তবু তাঁর কথা শোনা হয়েছে। আগে সামলে ওঠো, তারপর সান্ত্বনা, এমন হয়নি। কঠিন সময়টা চলতে চলতেই সান্ত্বনা এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Min or Man, Recited Both Ways",
+          "bn": "যের না যবর, দুই কিরাআত"
+        },
+        "p": [
+          {
+            "en": "The phrase is recited in two ways, and al-Baghawi names the reciters. Abu Ja'far, Nafi', Hamza, al-Kisa'i and Hafs read min tahtiha, with kasra on the mim and the ta: he called to her from beneath her. The others read man tahtaha, with fatha on both: he who was beneath her called to her. Ibn Kathir explains the difference in a line. In the first reading the word is a preposition, from, and in the second it means who.",
+            "bn": "অংশটি দুইভাবে পড়া হয়, আর কারা কীভাবে পড়েন বাগাভী তা নাম ধরে জানান। আবু জাফর, নাফি, হামযা, কিসাঈ আর হাফস পড়েন মিন তাহতিহা, মীম আর তা দুটোতেই যের দিয়ে: সে তাকে তার নিচ থেকে ডাকল। বাকিরা পড়েন মান তাহতাহা, দুটোতেই যবর দিয়ে: তার নিচে যে ছিল, সে তাকে ডাকল। ইবন কাসীর পার্থক্যটা এক কথায় বুঝিয়ে দেন। প্রথম পাঠে শব্দটি অব্যয়, মানে 'থেকে'; দ্বিতীয় পাঠে এর মানে 'যে'।"
+          },
+          {
+            "en": "At-Tabari sorts them by region: most reciters of the Hijaz and Iraq read min, and some in Kufa and Basra read man. In the second reading he takes the caller beneath her to be 'Isa (AS). Al-Baghawi says that Jibril (AS) is meant there too, calling from the foot of the mountain. So the vowel does not settle who spoke. At-Tabari calls both readings correct, since the meaning he prefers can be carried by either of them.",
+            "bn": "তাবারী পাঠ দুটিকে ভাগ করেন অঞ্চল ধরে: হিজায ও ইরাকের সাধারণ কারীরা পড়েন মিন, আর কুফা ও বসরার কেউ কেউ পড়েন মান। দ্বিতীয় পাঠে নিচে যিনি ছিলেন, তাবারীর মতে তিনি ঈসা (আঃ)। বাগাভী বলেন, সেখানেও জিবরীল (আঃ)-ই উদ্দেশ্য, পাহাড়ের পাদদেশ থেকে তিনি ডেকেছিলেন। কাজেই যের-যবর দিয়ে ঠিক হয় না কে কথা বলেছিলেন। তাবারী দুই পাঠকেই সঠিক বলেন, কারণ যে অর্থ তাঁর পছন্দ, দুটো পাঠই তা বহন করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Jibril, From Lower Ground",
+          "bn": "নিচু জমি থেকে জিবরীল"
+        },
+        "p": [
+          {
+            "en": "Many early voices hear Jibril (AS). At-Tabari relates from Ibn 'Abbas (RA) that Jibril called to her, and that 'Isa (AS) did not speak until she came to her people. He brings the same view, naming Jibril or simply the angel, from ad-Dahhak, as-Suddi, 'Amr ibn Maymun and Qatada. Al-Qurtubi adds 'Alqama, and Ibn Kathir adds Sa'id ibn Jubayr, from whom both views are reported. Al-Qurtubi finds this answer the more apparent of the two, and as-Sa'di speaks only of the angel.",
+            "bn": "আগের যুগের অনেকের মতে ডাক দিয়েছিলেন জিবরীল (আঃ)। তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, জিবরীলই তাঁকে ডেকেছিলেন, আর নিজের সম্প্রদায়ের কাছে আসার আগে ঈসা (আঃ) কথা বলেননি। একই মত তিনি আনেন দাহহাক, সুদ্দী, আমর ইবন মাইমুন আর কাতাদা থেকে; কেউ জিবরীলের নাম নেন, কেউ শুধু ফেরেশতা বলেন। কুরতুবী যোগ করেন আলকামার নাম। ইবন কাসীর যোগ করেন সাঈদ ইবন জুবাইরের নাম, যাঁর থেকে দুটো মতই বর্ণিত। কুরতুবীর কাছে দুইয়ের মধ্যে এটিই বেশি স্পষ্ট, আর সা'দী শুধু ফেরেশতার কথাই বলেন।"
+          },
+          {
+            "en": "What, then, does beneath her mean? Ad-Dahhak says Jibril was lower down than she was. Al-Baghawi places her on a hillock with the angel behind it and below her. Ibn Kathir says the call came from the bottom of the valley, and as-Sa'di says only that perhaps he stood on lower ground. For al-Qurtubi, the call held a sign for Maryam (AS): what was happening to her was one of those events beyond the ordinary in which Allah has a great purpose.",
+            "bn": "তাহলে 'তার নিচ থেকে' কথাটার মানে কী? দাহহাক বলেন, জিবরীল ছিলেন তাঁর চেয়ে নিচু জায়গায়। বাগাভীর বর্ণনায় মারইয়াম (আঃ) এক টিলার উপর, আর ফেরেশতা টিলার ওপাশে, তাঁর নিচে। ইবন কাসীর বলেন, ডাক এসেছিল উপত্যকার নিচ থেকে। সা'দী শুধু বলেন, হয়তো তিনি নিচু কোনো জায়গায় ছিলেন। কুরতুবীর মতে এই ডাকের মধ্যে মারইয়াম (আঃ)-এর জন্য এক নিদর্শন ছিল: তাঁর সঙ্গে যা ঘটছে তা সাধারণ নিয়মের বাইরের সেই ঘটনাগুলোর একটি, যার পেছনে আল্লাহর মহৎ উদ্দেশ্য থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Her Newborn Son, Say Others",
+          "bn": "অন্যদের মতে ডাকলেন সদ্যোজাত ঈসা"
+        },
+        "p": [
+          {
+            "en": "Others hear her son. Mujahid, al-Hasan, Wahb ibn Munabbih and Ibn Zayd say the caller was 'Isa (AS). Sa'id ibn Jubayr, in one of the two reports from him, argued from a later verse: have you not heard Allah say, then she pointed to him (19:29)? Al-Baghawi gives this view after the first, that 'Isa called to her once he was born. Al-Qurtubi says that on this view the call was a miracle, a sign, and a calming of her heart.",
+            "bn": "অন্যরা বলেন, ডাক দিয়েছিলেন তাঁর সন্তান। মুজাহিদ, হাসান, ওয়াহব ইবন মুনাব্বিহ আর ইবন যায়দের মতে তিনি ঈসা (আঃ)। সাঈদ ইবন জুবাইর থেকে আসা দুই বর্ণনার একটিতে তিনি পরের এক আয়াত দিয়ে যুক্তি দেন: তুমি কি শোনোনি আল্লাহ বলছেন, তখন সে তার দিকে ইশারা করল (১৯:২৯)? বাগাভী প্রথম মতের পরে এটি আনেন: জন্মের পর ঈসাই মাকে ডেকেছিলেন। কুরতুবী বলেন, এ মত ধরলে ডাকটা ছিল মুজিযা, নিদর্শন আর মায়ের মনের প্রশান্তি।"
+          },
+          {
+            "en": "At-Tabari prefers this view and gives two reasons. The first is the pronoun. The nearest person mentioned is the child, for she conceived him and withdrew with him (19:22), so he called is better referred to him than to Jibril (AS), who was mentioned further back. The second is that she later pointed to him. She would not have done that, he reasons, unless she already knew that he could speak, and had learned it from his speaking to her here.",
+            "bn": "তাবারী এই মতটিই বেছে নেন আর দুটি কারণ দেখান। প্রথম কারণ সর্বনাম। সবচেয়ে কাছে যাঁর কথা এসেছে তিনি সন্তান: মারইয়াম (আঃ) তাঁকে গর্ভে ধারণ করলেন, তাঁকে নিয়ে দূরে সরে গেলেন (১৯:২২)। তাই 'সে ডাকল' কথাটা তাঁর দিকে ফেরানোই বেশি মানানসই, জিবরীল (আঃ)-এর কথা এসেছে আরও আগে। দ্বিতীয় কারণ, পরে তিনি সন্তানের দিকে ইশারা করেছিলেন। তাবারীর যুক্তি, শিশুটি কথা বলতে পারে এটা আগে থেকে না জানলে তিনি তা করতেন না, আর সেটা জেনেছিলেন এখানে তাঁর কথা শুনেই।"
+          },
+          {
+            "en": "So the two sides stand, each with a reason. Al-Qurtubi leans to the angel and at-Tabari to the son. Ibn Kathir sets out both groups and notes at-Tabari's choice, and the Muyassar simply writes Jibril or 'Isa. This reflection takes no side. What the verse makes certain is the message, and the message turns her at once towards Allah: whoever carried it, the stream is spoken of as the gift of your Lord, not of the caller.",
+            "bn": "দুই পক্ষই তাই থাকল, প্রত্যেকের হাতে যুক্তি আছে। কুরতুবী ঝোঁকেন ফেরেশতার দিকে, তাবারী সন্তানের দিকে। ইবন কাসীর দুই দলের কথাই তুলে ধরেন আর তাবারীর পছন্দটা জানিয়ে দেন। মুয়াসসার সোজা লেখে, জিবরীল অথবা ঈসা। এই আলোচনা কোনো পক্ষ নেয় না। আয়াতে যা নিশ্চিত তা হলো বার্তাটা, আর সে বার্তা তাঁকে সঙ্গে সঙ্গে আল্লাহর দিকে ফেরায়। কথাটা যে-ই পৌঁছে দিক, ঝরনাটি 'তোমার রবের' দান, যে ডাকল তার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Comfort, Not Reproach",
+          "bn": "বকুনি নয়, সান্ত্বনা"
+        },
+        "p": [
+          {
+            "en": "Alla tahzani: do not grieve. Al-Qurtubi says these words explain the call itself, with an in the sense of that is, and he fills out the meaning: do not grieve over having given birth. As-Sa'di puts it as do not be distressed and do not be anxious. Ibn Zayd, who hears 'Isa (AS) speaking, relates that she asked how she could not grieve when she had no explanation that people would accept, and that her son told her he would take care of the speaking.",
+            "bn": "আল্লা তাহযানী: দুঃখ কোরো না। কুরতুবী বলেন, ডাকটা কী ছিল, এ কথাই তা খুলে বলে; 'আন' এখানে 'অর্থাৎ' অর্থে। মর্মটাও তিনি বলে দেন: সন্তান জন্ম দিয়েছ বলে দুঃখ কোরো না। সা'দীর ভাষায়, অস্থির হোয়ো না, দুশ্চিন্তা কোরো না। ইবন যায়দের মতে কথাটা ঈসা (আঃ)-এর। তিনি বর্ণনা করেন, মারইয়াম (আঃ) জানতে চেয়েছিলেন, মানুষ মেনে নেবে এমন কোনো জবাব যখন নেই, তখন দুঃখ না করে পারি কীভাবে? সন্তান বলেছিলেন, কথা বলার ভার আমার।"
+          },
+          {
+            "en": "Her own words just before this are treated, with the guidance of the Prophet ﷺ, in the reflection on 19:23. They record her pain, and no one should take them as approval of such a wish. What this verse adds is how that pain was met: with a kind word and with help brought close. If your own heart has ever become that heavy, please do not carry it alone. Tell someone you trust today, and let them help you find care.",
+            "bn": "এর ঠিক আগে তিনি নিজে যা বলেছিলেন, নবী ﷺ-এর নির্দেশনাসহ তার আলোচনা আছে ১৯:২৩ আয়াতের লেখায়। সে কথা তাঁর কষ্টের বিবরণ। কেউ যেন তাকে অমন কামনার অনুমোদন মনে না করেন। এ আয়াত দেখায়, সেই কষ্টের জবাব কীভাবে এলো: মমতার একটা কথায়, আর হাতের কাছে এনে দেওয়া সাহায্যে। আপনার মনও যদি কখনো এতটা ভারী হয়ে যায়, দয়া করে একা বইবেন না। আজই বিশ্বস্ত কাউকে বলুন, যত্ন আর সাহায্য পেতে তাঁকে পাশে নিন।"
+          },
+          {
+            "en": "Tahzani, said to one woman, stands in only two verses. The other is 28:7, where the mother of Musa (AS) is told not to fear and not to grieve, because her child will be returned to her. Each mother is given a reason along with the request. Nor is sorrow itself a fault. In al-Bukhari (1303) the Prophet ﷺ wept as his son Ibrahim was dying, and spoke of a grieving heart that says only what pleases its Lord. No commentary read here ties that to this verse; its wording is at 12:84.",
+            "bn": "একজন নারীকে বলা 'তাহযানী' শব্দটি কুরআনে আছে মাত্র দুই আয়াতে। অন্যটি ২৮:৭, যেখানে মূসা (আঃ)-এর মাকে বলা হয় ভয় কোরো না, দুঃখ কোরো না, কারণ সন্তান তাঁর কাছে ফিরে আসবে। দুই মাকেই অনুরোধের সঙ্গে কারণও দেওয়া হয়েছে। দুঃখ পাওয়াটাও দোষ নয়। বুখারীতে (১৩০৩) আছে, ছেলে ইবরাহীমের মৃত্যুর সময় নবী ﷺ কেঁদেছিলেন, আর বলেছিলেন এমন ব্যথিত হৃদয়ের কথা, যে কেবল তা-ই বলে যাতে রব খুশি হন। এখানে পড়া কোনো তাফসীর হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি। এর পুরো ভাষ্য আছে ১২:৮৪ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Brook Called Sariyy",
+          "bn": "সারিয়্য নামের ছোট নদী"
+        },
+        "p": [
+          {
+            "en": "Then comes the reason: qad ja'ala rabbuki tahtaki sariyya, your Lord has placed beneath you a sariyy. Al-Bara' ibn 'Azib (RA) explained the word as a brook, and Ibn 'Abbas (RA) as a river. 'Amr ibn Maymun called it a river to drink from, and Ibrahim an-Nakha'i a small river. Mujahid, Sa'id ibn Jubayr, ad-Dahhak, Qatada and as-Suddi are reported with the same sense. Al-Qurtubi calls it the view of the majority, and the Muyassar and as-Sa'di give it alone.",
+            "bn": "এরপর আসে কারণ: কাদ জাআলা রাব্বুকি তাহতাকি সারিয়্যা, তোমার রব তোমার নিচে এক 'সারিয়্য' রেখেছেন। বারা ইবন আযিব (রাঃ) শব্দটির অর্থ করেন ছোট জলধারা, ইবন আব্বাস (রাঃ) বলেন নদী। আমর ইবন মাইমুন বলেন, পানি পান করার নদী। ইবরাহীম নাখাঈ বলেন, ছোট নদী। মুজাহিদ, সাঈদ ইবন জুবাইর, দাহহাক, কাতাদা আর সুদ্দী থেকেও একই অর্থ বর্ণিত। কুরতুবী একে অধিকাংশের মত বলেন, আর মুয়াসসার ও সা'দী কেবল এটিই উল্লেখ করেন।"
+          },
+          {
+            "en": "The early scholars also asked where the word was at home. Mujahid and ad-Dahhak called it Syriac, Sa'id ibn Jubayr called it Nabataean, and Qatada said it is what the people of the Hijaz call a brook. At-Tabari answers that it is well known in the speech of the Arabs, and he and al-Qurtubi both cite a line of the poet Labid. Al-Qurtubi adds why a river has this name: the water travels along it, yasri. In the Qur'an the word comes only here.",
+            "bn": "শব্দটি কোন ভাষার, আগের আলেমরা সে প্রশ্নও করেছেন। মুজাহিদ আর দাহহাক বলেন সুরিয়ানি, সাঈদ ইবন জুবাইর বলেন নাবাতি। কাতাদা বলেন, হিজাযের লোকেরা ছোট জলধারাকে এ নামেই ডাকে। তাবারীর কথায়, আরবদের ভাষায় শব্দটি সুপরিচিত; তিনি আর কুরতুবী দুজনেই কবি লাবীদের একটি পঙ্‌ক্তি আনেন। নদীর এমন নাম কেন, কুরতুবী তা-ও বলেন: পানি এর ভেতর দিয়ে বয়ে চলে, আরবিতে ইয়াসরী। কুরআনে শব্দটি এসেছে শুধু এখানেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or a Man of Honour",
+          "bn": "নাকি এক সম্মানিত মানুষ"
+        },
+        "p": [
+          {
+            "en": "A second group takes sariyy to be 'Isa (AS) himself. Ibn Kathir names al-Hasan, ar-Rabi' ibn Anas, Muhammad ibn 'Abbad ibn Ja'far and Ibn Zayd, with one of two reports from Qatada. Among men, al-Qurtubi explains, a sariyy is a leader of great qualities. Al-Baghawi quotes al-Hasan swearing by Allah that he was a sariyy servant, meaning one of high standing. On this reading the comfort is the child: your Lord has given you a noble son. And al-Hasan's word is servant, the word 'Isa uses of himself in 19:30.",
+            "bn": "আরেক দলের মতে সারিয়্য হলেন ঈসা (আঃ) নিজেই। ইবন কাসীর নাম নেন হাসান, রবী ইবন আনাস, মুহাম্মাদ ইবন আব্বাদ ইবন জাফর আর ইবন যায়দের, সঙ্গে কাতাদার দুই বর্ণনার একটি। কুরতুবী বোঝান, মানুষের বেলায় সারিয়্য মানে মহৎ গুণের অধিকারী নেতা। বাগাভী হাসানের কথা আনেন; আল্লাহর কসম করে তিনি বলেন, ঈসা ছিলেন এক সারিয়্য বান্দা, অর্থাৎ উঁচু মর্যাদার। এ অর্থে সান্ত্বনা হলো সন্তানটিই: তোমার রব তোমাকে এক মহৎ ছেলে দিয়েছেন। হাসানের শব্দটা 'বান্দা', ১৯:৩০ আয়াতে ঈসা নিজের পরিচয়ে যে শব্দ বলেন।"
+          },
+          {
+            "en": "At-Tabari records that when al-Hasan explained it so, Humayd ibn 'Abd ar-Rahman told him that the sariyy is the brook. Ibn Zayd argued the other way: a river would be beside her, not beneath her. At-Tabari prefers the brook, because she is being told of the water Allah gave her, and is then told to eat and to drink (19:26). Ibn Kathir also finds it the more apparent, pointing to what follows. How beneath can mean before someone is taken up in the reflection on 10:9.",
+            "bn": "তাবারী জানান, হাসান যখন এমন ব্যাখ্যা করলেন, হুমাইদ ইবন আবদুর রহমান তাঁকে বললেন, সারিয়্য হলো ছোট জলধারা। ইবন যায়দ যুক্তি দেন উল্টো দিকে: নদী হলে তা পাশে থাকত, নিচে নয়। তাবারী জলধারার অর্থটিই বেছে নেন। কারণ আল্লাহ যে পানি দিয়েছেন এখানে তার খবর দেওয়া হচ্ছে, তারপর বলা হচ্ছে খাও আর পান করো (১৯:২৬)। ইবন কাসীরের কাছেও এটি বেশি স্পষ্ট, পরের কথার দিকে তাকিয়ে। 'নিচে' বলতে কীভাবে 'সামনে' বোঝায়, তা আছে ১০:৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How the Water Came",
+          "bn": "পানি এলো কীভাবে"
+        },
+        "p": [
+          {
+            "en": "The commentaries also relay how the water appeared. Al-Baghawi cites Ibn 'Abbas (RA) that Jibril (AS) struck the ground with his foot, or, as is also said, 'Isa (AS) did, and a spring of sweet water came up and flowed. Al-Qurtubi cites Ibn 'Abbas for another picture: a river whose water had stopped, which Allah made run for Maryam (AS). Ma'arif al-Qur'an, on 19:24 and 19:25 together, says the stream came by Allah's direct command or through Jibril, with reports for both.",
+            "bn": "পানি কীভাবে দেখা দিল, তাফসীরগুলো সে বর্ণনাও আনে। বাগাভী ইবন আব্বাস (রাঃ)-এর কথা আনেন: জিবরীল (আঃ) পা দিয়ে মাটিতে আঘাত করলেন, কারও কারও মতে ঈসা (আঃ) করলেন, আর মিষ্টি পানির এক ঝরনা উঠে বইতে লাগল। কুরতুবী ইবন আব্বাস থেকেই আনেন অন্য ছবি: এক নদীর পানি বন্ধ হয়ে গিয়েছিল, মারইয়াম (আঃ)-এর জন্য আল্লাহ তা আবার বইয়ে দিলেন। মাআরিফুল কুরআন ১৯:২৪ ও ১৯:২৫ একসঙ্গে আলোচনা করে বলে, ধারাটি এসেছিল আল্লাহর সরাসরি আদেশে অথবা জিবরীলের মাধ্যমে; দুটোর পক্ষেই বর্ণনা আছে।"
+          },
+          {
+            "en": "Al-Baghawi has one more reading, under it is said: beneath you means under your command, so that the stream would run or stop as she told it. Ibn Kathir mentions a report in at-Tabarani, raised to the Prophet ﷺ through Ibn 'Umar (RA), on the meaning of sariyy. He treats it as weak, so it is only named here and nothing rests on it. No commentary read here attaches a sound hadith to this verse. The verse itself tells us who gave the water, and leaves the manner unsaid.",
+            "bn": "বাগাভী 'বলা হয়' বলে আরেকটি অর্থও আনেন: 'তোমার নিচে' মানে তোমার হুকুমের অধীনে, তিনি বললে ধারাটি বইবে, বললে থামবে। সারিয়্য শব্দের অর্থ নিয়ে ইবন কাসীর তাবারানীর একটি বর্ণনার কথা বলেন, যা ইবন উমর (রাঃ)-এর সূত্রে নবী ﷺ পর্যন্ত পৌঁছানো হয়েছে। তিনি একে দুর্বল হিসেবেই দেখান। তাই এখানে শুধু উল্লেখ রইল, এর উপর কোনো কথা দাঁড় করানো হলো না। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে সহীহ হাদীস জুড়ে দেয়নি। পানি কে দিলেন, আয়াত তা বলে; কীভাবে এলো, তা বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Within Her Reach",
+          "bn": "রহমত ছিল হাতের কাছেই"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an notices the order of the consolation: water is mentioned first, and food after it. The palm and its dates belong to the reflection on 19:25, and the rest and the silence to 19:26. We may also notice the word rabbuki, your Lord. She had met it already, when the messenger said who had sent him (19:19) and when he told her what her Lord had said (19:21). He whose decree had brought her to this lonely place is He who had put water in it.",
+            "bn": "মাআরিফুল কুরআন সান্ত্বনার ক্রমটা খেয়াল করে: আগে পানির কথা, তারপর খাবারের। খেজুর গাছ আর তার ফলের কথা আছে ১৯:২৫ আয়াতের আলোচনায়, বিশ্রাম আর নীরবতার কথা ১৯:২৬ আয়াতে। 'রাব্বুকি', তোমার রব, এই শব্দটিও লক্ষ করার মতো। মারইয়াম (আঃ) তা আগেও শুনেছেন: দূত যখন জানালেন কে তাঁকে পাঠিয়েছেন (১৯:১৯), আর যখন শোনালেন তাঁর রব কী বলেছেন (১৯:২১)। যাঁর ফয়সালা তাঁকে এই নির্জন জায়গায় এনেছে, সেখানে পানি রেখেছেন তিনিই।"
+          },
+          {
+            "en": "Her honour is untouched throughout: she is addressed with tenderness, and nothing in the verse blames her. There is a manner here for us to learn. When someone is overwhelmed, begin with a kind word, then bring something they can use, a drink, a meal, an hour of company, and let them know they have not been forgotten. And when the grief is your own, look nearer than you have been looking. The stream did not remove her trial that day. It told her that her Lord had not left her alone in it.",
+            "bn": "পুরো আয়াতে তাঁর মর্যাদা অটুট: তাঁকে ডাকা হয়েছে মমতা দিয়ে, কোথাও দোষ দেওয়া হয়নি। এখানে আমাদের শেখার মতো এক আদব আছে। কেউ যখন ভেঙে পড়ে, শুরু করুন নরম কথা দিয়ে। তারপর কাজে লাগে এমন কিছু এগিয়ে দিন: একটু পানি, এক বেলা খাবার, এক ঘণ্টা পাশে বসে থাকা। তাকে বুঝতে দিন, কেউ তাকে ভুলে যায়নি। আর দুঃখটা নিজের হলে, এতদিন যেখানে খুঁজেছেন তার চেয়ে কাছে তাকান। ঝরনাটি সেদিন তাঁর পরীক্ষা তুলে নেয়নি। জানিয়ে দিয়েছে, পরীক্ষার ভেতরে রব তাঁকে একা ছেড়ে দেননি।"
+          }
+        ]
+      }
+    ]
+  },
   "19:25": {
     "sections": [
       {
