@@ -5175,6 +5175,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "19:54": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Son Not Yet Mentioned",
+          "bn": "যে পুত্রের কথা তখনো আসেনি"
+        },
+        "p": [
+          {
+            "en": "Wa-dhkur fi l-kitabi Isma'il, innahu kana sadiqa l-wa'di wa-kana rasulan nabiyya: and mention Isma'il in the Book; he was true to his promise, and he was a messenger and a prophet. At-Tabari reads the command as spoken to the Prophet ﷺ: mention him, and tell his story. A listener may have been waiting for this name. In 19:49 Ibrahim (AS) was given Ishaq and Ya'qub (AS), and Isma'il was not mentioned. Three verses about Musa (AS) followed. Only now does Isma'il (AS) come forward.",
+            "bn": "ওয়াযকুর ফিল কিতাবি ইসমাঈল, ইন্নাহু কানা সাদিকাল ওয়া'দি ওয়া কানা রাসূলান নাবিয়্যা: কিতাবে ইসমাঈলের কথা স্মরণ করুন; তিনি ছিলেন ওয়াদায় সত্যবাদী, আর ছিলেন রাসূল ও নবী। তাবারীর মতে আদেশটি নবী ﷺ-এর প্রতি: তাঁর কথা উল্লেখ করুন, তাঁর খবর শোনান। শ্রোতা হয়তো এই নামের অপেক্ষাতেই ছিলেন। ১৯:৪৯ আয়াতে ইবরাহীম (আঃ)-কে ইসহাক ও ইয়াকুব (আঃ) দান করার কথা এসেছে, ইসমাঈলের কথা সেখানে নেই। এরপর তিনটি আয়াত জুড়ে মূসা (আঃ)। ইসমাঈল (আঃ) সামনে এলেন এতক্ষণে।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an suggests a reason. Mentioning him apart from his father and brother may have been meant to give him prominence. It adds that the surah does not follow the order in which the prophets were sent, since Idris (AS), named last, was the earliest of them. Ibn Kathir calls the verse Allah's praise of the son of Ibrahim al-Khalil (AS), and the father of all the Arabs of the Hijaz. Al-Baghawi calls him the forefather of the Prophet ﷺ, and as-Sa'di simply says: this great prophet.",
+            "bn": "মাআরিফুল কুরআন এর একটা সম্ভাব্য কারণ বলে। বাবা ও ভাইয়ের সঙ্গে না এনে আলাদা করে তাঁর কথা বলার উদ্দেশ্য হয়তো তাঁকে বিশেষ মর্যাদায় তুলে ধরা। আরও বলে, নবীরা যে ক্রমে প্রেরিত হয়েছেন সূরাটি সে ক্রম মেনে চলেনি; সবার শেষে যাঁর নাম, সেই ইদরীস (আঃ)-ই ছিলেন সবার আগের। ইবন কাসীরের কথায় আয়াতটি ইবরাহীম খলীল (আঃ)-এর পুত্রের প্রতি আল্লাহর প্রশংসা, যিনি হিজাযের সব আরবের পিতা। বাগাভী তাঁকে বলেন নবী ﷺ-এর পূর্বপুরুষ। আর সা'দী শুধু বলেন: এই মহান নবী।"
+          },
+          {
+            "en": "Al-Qurtubi alone, among the commentaries read here, records another view: that this is a different Isma'il, a son of Hizqil, whose people treated him with great cruelty. Allah let him choose their punishment, and he left both pardon and punishment to Him. Al-Qurtubi names no one for this view, and sets against it the position of the majority, that he is the son of Ibrahim (AS). Which son was to be sacrificed is a separate question, and the reflection on 37:102 sets out both sides of it.",
+            "bn": "এখানে পড়া তাফসীরগুলোর মধ্যে কেবল কুরতুবী আরেকটি মত এনেছেন: ইনি অন্য এক ইসমাঈল, হিযকীলের পুত্র, যাঁর জাতি তাঁর উপর ভীষণ নির্যাতন করেছিল। তাদের কী শাস্তি হবে, আল্লাহ তাঁকে তা বেছে নিতে দিয়েছিলেন; তিনি ক্ষমা আর শাস্তি দুটোই আল্লাহর হাতে ছেড়ে দেন। মতটি কার, কুরতুবী তা বলেননি। এর বিপরীতে তিনি রাখেন অধিকাংশের মত: ইনি ইবরাহীম (আঃ)-এর পুত্র। কোন পুত্রকে কুরবানি করার কথা ছিল, সে আলাদা প্রশ্ন; ৩৭:১০২ আয়াতের আলোচনায় দুই পক্ষের কথাই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Promised to Whom?",
+          "bn": "কার কাছে দেওয়া কথা"
+        },
+        "p": [
+          {
+            "en": "The verse praises him for al-wa'd, the promise, and does not say who received it. At-Tabari fills in both sides. Isma'il (AS) did not lie in his promise or break it; when he promised his Lord, or any of his Lord's servants, he fulfilled it. As-Sa'di says the same: the phrase covers the promise a person makes with Allah and the promise made with people. Al-Baghawi quotes Mujahid, who says he promised nothing without fulfilling it, and al-Muyassar's gloss is almost the same.",
+            "bn": "আয়াতে প্রশংসা এসেছে আল-ওয়া'দ, অর্থাৎ ওয়াদার জন্য; কাকে দেওয়া ওয়াদা, তা বলা হয়নি। তাবারী দুই দিকই ভরে দেন। ইসমাঈল (আঃ) ওয়াদায় মিথ্যা বলতেন না, ভাঙতেনও না; নিজের রবকে কথা দিলে বা রবের কোনো বান্দাকে দিলে তা পূরণ করতেন। সা'দীও তা-ই বলেন: আল্লাহর সঙ্গে করা ওয়াদা আর মানুষের সঙ্গে করা ওয়াদা, দুটোই এর ভেতরে পড়ে। বাগাভী মুজাহিদের কথা আনেন: তিনি এমন কোনো ওয়াদা করেননি যা পূরণ করেননি। মুয়াসসারের ব্যাখ্যাও প্রায় একই।"
+          },
+          {
+            "en": "Ibn Jurayj words it more narrowly: he never made his Lord a promise without carrying it out. At-Tabari relays this right after his own wider gloss. Ibn Kathir explains it through vows: Isma'il (AS) never bound himself by a vow to an act of worship without performing it and giving it its full due. Al-Qurtubi goes through the stories told about one particular promise, then turns to the view that he promised nothing without fulfilling it. That view is sound, he says, and it is what the plain sense of the verse requires.",
+            "bn": "ইবন জুরাইজের কথাটা আরেকটু সীমিত: তিনি নিজের রবকে এমন কোনো কথা দেননি যা পূরণ করেননি। তাবারী নিজের ব্যাপক ব্যাখ্যার ঠিক পরেই এটি এনেছেন। ইবন কাসীর একে বোঝান মানত দিয়ে: ইসমাঈল (আঃ) মানত করে কোনো ইবাদত নিজের উপর নিলে তা অবশ্যই আদায় করতেন, তার পুরো হকসহ। কুরতুবী আগে একটি বিশেষ ওয়াদা নিয়ে বলা কাহিনিগুলো আনেন, তারপর আসেন এই মতে যে তিনি যা-ই ওয়াদা করেছেন তা পূরণ করেছেন। তাঁর কথায় এ মত সহীহ, আর আয়াতের বাহ্যিক অর্থও এটাই দাবি করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Long He Waited",
+          "bn": "কত দিন দাঁড়িয়ে ছিলেন"
+        },
+        "p": [
+          {
+            "en": "Several reports tie the phrase to one event: he had agreed to meet a man at a certain place, the man did not come, and he stayed. At-Tabari and Ibn Kathir carry it from Sahl ibn 'Aqil, with a wait until the next day. Elsewhere the wait grows. Muqatil, in al-Baghawi, says three days, and Yazid ar-Raqashi, in al-Qurtubi, twenty-two. Al-Kalbi, in al-Baghawi, makes it a year, and so does Sufyan ath-Thawri, in Ibn Kathir, who says only that this is what reached him.",
+            "bn": "কয়েকটি বর্ণনা কথাটিকে একটি ঘটনার সঙ্গে জুড়ে দেয়: এক লোকের সঙ্গে এক জায়গায় দেখা করার কথা ছিল, লোকটি আসেনি, আর তিনি সেখানেই থেকে যান। তাবারী ও ইবন কাসীর এটি আনেন সাহল ইবন আকীল থেকে; তাতে অপেক্ষা পরের দিন পর্যন্ত। অন্য বর্ণনায় সময়টা বাড়তে থাকে। বাগাভীতে মুকাতিল বলেন তিনটি দিন, কুরতুবীতে ইয়াযীদ আর-রাকাশী বলেন বাইশ দিন। বাগাভীতে কালবীর কথায় এক বছর। ইবন কাসীরে সুফিয়ান সাওরীও এক বছর বলেন, তবে জানান যে কথাটা তাঁর কাছে এভাবে পৌঁছেছে মাত্র।"
+          },
+          {
+            "en": "None of these commentaries traces the story to the Prophet ﷺ or gives it a grading. Al-Qurtubi dismisses one version, carried by al-Qushayri, as far-fetched and not sound. So the reports are only mentioned here. A similar wait is told of the Prophet ﷺ himself before his mission, through 'Abdullah ibn Abi al-Hamsa' (RA). Abu Dawud records it (4996) without grading it, and adds remarks on a name in its chain. That too is left at a mention. The verse's praise does not depend on the number of days.",
+            "bn": "এ কাহিনিকে কোনো তাফসীরই নবী ﷺ পর্যন্ত পৌঁছায়নি, এর মানও বলেনি। কুশাইরীর আনা একটি রূপকে কুরতুবী সুদূরপরাহত ও অশুদ্ধ বলে বাতিল করেছেন। তাই এখানে বর্ণনাগুলোর শুধু উল্লেখ রইল। নবুওয়াতের আগে নবী ﷺ-এর নিজের এমন এক অপেক্ষার কথাও বলা হয়, আবদুল্লাহ ইবন আবিল হামসা (রাঃ)-এর সূত্রে। আবু দাউদ তা এনেছেন (৪৯৯৬), মান বলেননি, সনদের একটি নাম নিয়ে কিছু মন্তব্য জুড়েছেন। সেটিও উল্লেখেই থাক। কত দিনের অপেক্ষা, আয়াতের প্রশংসা তার উপর নির্ভর করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Patience Pledged in Advance",
+          "bn": "আগাম দেওয়া সবরের কথা"
+        },
+        "p": [
+          {
+            "en": "Another explanation looks for the promise inside the Qur'an. In 37:102 a son says to his father: you will find me, if Allah wills, among the patient. Ibn Kathir relays from some that Isma'il (AS) was called true to his promise because he said this and then proved true in it. Ma'arif al-Qur'an says he had promised Allah to offer himself, and stood by it when the time came. Al-Qurtubi has the same explanation, and notes that it belongs to those who hold that he was the son to be sacrificed.",
+            "bn": "আরেকটি ব্যাখ্যা ওয়াদাটি খোঁজে কুরআনের ভেতরেই। ৩৭:১০২ আয়াতে পুত্র বাবাকে বলেন: ইনশাআল্লাহ আপনি আমাকে সবরকারীদের মধ্যে পাবেন। ইবন কাসীর কারও কারও মত আনেন যে এ কথা বলে তা সত্য করে দেখিয়েছিলেন বলেই ইসমাঈল (আঃ)-কে ওয়াদায় সত্যবাদী বলা হয়েছে। মাআরিফুল কুরআন বলে, তিনি নিজেকে পেশ করার কথা আল্লাহকে দিয়েছিলেন, আর সময় এলে তাতে অটল ছিলেন। কুরতুবীও এ ব্যাখ্যা এনেছেন; সঙ্গে জানান, এটি তাঁদেরই কথা যাঁরা মনে করেন কুরবানির পুত্র ছিলেন তিনি।"
+          },
+          {
+            "en": "As-Sa'di uses it as an example, not as the whole meaning. The phrase covers every promise, he says, and that is why, when Isma'il (AS) promised patience, he kept it and let his father go ahead, in what as-Sa'di calls the greatest trial that can strike a person. On this reading the two verses answer each other: one holds the words, the other the verdict on them. That command was given to a prophet by revelation and ended in a ransom. As the reflection on 37:102 says, it licenses no one to harm anybody.",
+            "bn": "সা'দী একে আনেন উদাহরণ হিসেবে, পুরো অর্থ হিসেবে নয়। তাঁর কথায়, বাক্যটি সব ওয়াদাকেই ধরে; আর সেজন্যই ইসমাঈল (আঃ) যখন সবরের কথা দিলেন, তা রাখলেন এবং বাবাকে এগোতে দিলেন। সা'দীর ভাষায় মানুষের উপর এর চেয়ে বড় মুসিবত আর আসে না। এভাবে পড়লে দুই আয়াত একে অন্যের জবাব: একটিতে মুখের কথা, অন্যটিতে সে কথার রায়। ওই আদেশ এসেছিল একজন নবীর কাছে ওহী হয়ে, আর শেষ হয়েছিল মুক্তিপণে। ৩৭:১০২ আয়াতের আলোচনায় যেমন বলা আছে, কারও ক্ষতি করার অনুমতি এতে কারও জন্যই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Single Him Out",
+          "bn": "তাঁকেই কেন আলাদা করে"
+        },
+        "p": [
+          {
+            "en": "Did other prophets not keep their word? All of them did, al-Qurtubi answers. He gives two reasons for naming the quality here. It is an honour, like the titles the forbearing, the tender-hearted and the truthful given to others; and it was the best known of his traits. Ma'arif al-Qur'an reasons in the same way from 19:51, where Musa (AS) is called chosen. Every prophet was chosen. A quality mentioned for one of them marks where he stands out, and does not take it away from the rest.",
+            "bn": "অন্য নবীরা কি তবে কথা রাখতেন না? কুরতুবীর জবাব: সবাই রাখতেন। গুণটি এখানে আলাদা করে বলার দুটি কারণ তিনি দেন। এক, এটি সম্মান, যেমন অন্যদের দেওয়া হয়েছে সহনশীল, কোমলহৃদয় ও সত্যনিষ্ঠ উপাধি। দুই, তাঁর গুণগুলোর মধ্যে এটিই ছিল সবচেয়ে পরিচিত। ১৯:৫১ আয়াতে মূসা (আঃ)-কে মনোনীত বলা হয়েছে; মাআরিফুল কুরআন সেখান থেকে একই যুক্তি দেয়। মনোনীত ছিলেন সব নবীই। একজনের বেলায় কোনো গুণের উল্লেখ জানায় তিনি কোথায় বিশেষ, বাকিদের থেকে গুণটি কেড়ে নেয় না।"
+          },
+          {
+            "en": "The phrase sadiq al-wa'd is used of no one else in the Qur'an. It is also worth noticing which word carries the praise. It is sadiq, truthful, a word we normally use of speech. At-Tabari's gloss begins there: he did not lie in his promise. Seen this way, a promise is a statement whose truth has not been decided yet, and the one who made it decides it by what he does next. Al-Qurtubi makes a related point under 61:2, where he calls a good deed claimed but not done a lie if it is past, and a broken promise if it is future.",
+            "bn": "সাদিকুল ওয়া'দ কথাটি কুরআনে আর কারও জন্য আসেনি। প্রশংসাটা কোন শব্দে এসেছে, সেটাও দেখার মতো। শব্দটি সাদিক, সত্যবাদী, যা আমরা সাধারণত মুখের কথার বেলায় বলি। তাবারীর ব্যাখ্যার শুরু সেখানেই: তিনি ওয়াদায় মিথ্যা বলতেন না। এভাবে দেখলে ওয়াদা এমন এক কথা, যার সত্য-মিথ্যা এখনো ঠিক হয়নি; যে কথা দিয়েছে, পরের কাজ দিয়ে সে-ই তা ঠিক করে। ৬১:২ আয়াতে কুরতুবী কাছাকাছি একটি কথা বলেন: যে ভালো কাজের কথা বলা হলো অথচ করা হলো না, তা অতীতের হলে মিথ্যা, ভবিষ্যতের হলে ওয়াদাভঙ্গ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Last Messenger's Word",
+          "bn": "শেষ রাসূলের দেওয়া কথা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sets the quality beside its opposite. He recites 61:2 and 61:3, on words without deeds, and then the hadith in which the Prophet ﷺ counts breaking a promise among three signs of a hypocrite (al-Bukhari 33, from Abu Hurayrah (RA); the wording is in the reflection on 63:1). If that is how hypocrites behave, he says, the opposite is how believers behave, and for this Allah praised Isma'il (AS). The signs are for checking oneself. They are not a label to fix on a living person.",
+            "bn": "ইবন কাসীর গুণটিকে রাখেন তার উল্টোটার পাশে। তিনি পড়েন ৬১:২ ও ৬১:৩, যা করি না তা বলা নিয়ে। তারপর আনেন সেই হাদীস, যেখানে নবী ﷺ মুনাফিকের তিনটি আলামতের মধ্যে ওয়াদাভঙ্গকে গুনেছেন (বুখারী ৩৩, আবু হুরায়রা (রাঃ) থেকে; পুরো কথাটি ৬৩:১ আয়াতের আলোচনায় আছে)। তিনি বলেন, মুনাফিকের স্বভাব যদি এই হয়, তবে এর উল্টোটা মুমিনের স্বভাব; আর এজন্যই আল্লাহ ইসমাঈল (আঃ)-এর প্রশংসা করেছেন। আলামতগুলো নিজেকে যাচাই করার জন্য, জীবিত কারও গায়ে সেঁটে দেওয়ার জন্য নয়।"
+          },
+          {
+            "en": "The Messenger of Allah ﷺ was the same, Ibn Kathir continues: he promised no one anything without fulfilling it. He also praised it in others. Of his son-in-law Abu al-'As ibn ar-Rabi' (RA) he said that he spoke to him truthfully and kept what he promised (al-Bukhari 3729). Ibn Kathir then recalls Jabir (RA), who had been promised a gift from the wealth of Bahrain. After the Prophet ﷺ died, Abu Bakr (RA) paid it: five hundred, and twice that again (al-Bukhari 2296). The reflection on 17:28 quotes another wording of it.",
+            "bn": "ইবন কাসীর বলে চলেন, আল্লাহর রাসূল ﷺ-ও এমনই ছিলেন; কাউকে কিছুর ওয়াদা করলে তা পূরণ করতেন। অন্যের মধ্যে গুণটি দেখলে তার প্রশংসাও করতেন। জামাতা আবুল আস ইবনুর রাবী (রাঃ) সম্পর্কে তিনি বলেছেন, সে তাঁর সঙ্গে সত্য বলেছে আর যা ওয়াদা করেছে তা রেখেছে (বুখারী ৩৭২৯)। এরপর ইবন কাসীর আনেন জাবির (রাঃ)-এর কথা, যাঁকে বাহরাইনের সম্পদ থেকে দেওয়ার ওয়াদা ছিল। নবী ﷺ-এর ইন্তেকালের পর আবু বকর (রাঃ) তা শোধ করেন: পাঁচশ, তারপর আরও তার দ্বিগুণ (বুখারী ২২৯৬)। এর আরেকটি ভাষ্য ১৭:২৮ আয়াতের আলোচনায় উদ্ধৃত আছে।"
+          },
+          {
+            "en": "One more narration is general; no commentary read here attaches it to this verse. Al-Bukhari records it (2681): \"Narrated `Abdullah bin `Abbas: Abu Sufyan told me that Heraclius said to him, \"When I inquired you what he (i.e. Muhammad) ordered you, you replied that he ordered you to establish the prayer, to speak the truth, to be chaste, to keep promises and to pay back trusts.\" Then Heraclius added, \"These are really the qualities of a prophet.\"\" The judgement is the emperor's own. Still, one of the qualities he names is the one our verse praises first.",
+            "bn": "আরেকটি বর্ণনা সাধারণ; এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জোড়েনি। বুখারী এনেছেন (২৬৮১), আবদুল্লাহ ইবন আব্বাস (রাঃ) বলেন, আবু সুফিয়ান তাঁকে জানিয়েছেন যে হিরাক্লিয়াস তাঁকে বলেছিলেন: \"আমি তোমাকে জিজ্ঞেস করেছিলাম তিনি তোমাদের কী আদেশ দেন। তুমি বললে, তিনি তোমাদের আদেশ দেন নামাজের, সত্য বলার, পবিত্র থাকার, ওয়াদা পূরণের ও আমানত ফিরিয়ে দেওয়ার।\" তারপর তিনি বললেন: \"এ তো একজন নবীরই গুণ।\" (আমাদের অনুবাদ) রায়টি সম্রাটের নিজের। তবু তাঁর বলা গুণগুলোর একটি সেটিই, আমাদের আয়াত যার প্রশংসা করে সবার আগে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When No Judge Enforces It",
+          "bn": "আদালত যা আদায় করায় না"
+        },
+        "p": [
+          {
+            "en": "Is a promise legally binding? Al-Qurtubi opens that question here. Malik did not think a bare promise of a gift is binding, though if he agreed before witnesses to pay another's debt, it is fitting that he be held to it. Abu Hanifa, al-Awza'i and ash-Shafi'i held that a promise creates no enforceable claim. Yet al-Qurtubi also points to al-Bukhari, who mentions this very verse, and the judge Ibn Ashwa', who did rule by a promise, and this is related from Samura ibn Jundub (RA).",
+            "bn": "ওয়াদা কি আইনত বাধ্যতামূলক? কুরতুবী প্রশ্নটি এখানে তোলেন। মালিকের মতে, উপহার দেওয়ার নিছক ওয়াদা ওয়াদাকারীর উপর বাধ্যতামূলক হয় না; তবে সাক্ষীদের সামনে কেউ অন্যের ঋণ শোধ করতে রাজি হলে তাকে সে কথায় ধরাই সঙ্গত। আবু হানীফা, আওযাঈ ও শাফিঈর মতে ওয়াদা থেকে আদায়যোগ্য কোনো দাবি জন্মায় না। আবার কুরতুবী বুখারীর দিকেও ইশারা করেন। বুখারী এই আয়াতটিরই উল্লেখ করেছেন, আর বিচারক ইবন আশওয়ার, যিনি ওয়াদার ভিত্তিতে রায় দিয়েছিলেন; কথাটি সামুরা ইবন জুনদুব (রাঃ) থেকেও বর্ণিত।"
+          },
+          {
+            "en": "What a court can enforce and what a person owes are not the same. Al-Qurtubi calls keeping the promise good and part of honourable character, and says there is no dispute that whoever keeps it deserves praise and whoever breaks it blame. Ma'arif al-Qur'an is firmer: to break a promise without a valid excuse is a sin, even though no remedy can be sought in court. The reflection on 61:2 has more of this discussion. Anyone with a real case should take it to a qualified scholar.",
+            "bn": "আদালত কী আদায় করাতে পারে তা এক কথা, আর মানুষের দায় কতটুকু তা আরেক কথা। কুরতুবী বলেন, ওয়াদা রাখা উত্তম কাজ, ভদ্রতার অংশ; আর যে রাখে সে প্রশংসার যোগ্য, যে ভাঙে সে নিন্দার, এ নিয়ে কোনো মতভেদ নেই। মাআরিফুল কুরআন আরও দৃঢ়: গ্রহণযোগ্য ওজর ছাড়া ওয়াদা ভাঙা গুনাহ, যদিও আদালতে এর প্রতিকার চাওয়া যায় না। ৬১:২ আয়াতের আলোচনায় এ বিষয়ে আরও কথা আছে। বাস্তব কোনো সমস্যা থাকলে তা যোগ্য আলেমের কাছে নিয়ে যাওয়া উচিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Titles, Two Brothers",
+          "bn": "দুই উপাধি, দুই ভাই"
+        },
+        "p": [
+          {
+            "en": "The verse ends with two titles together, rasulan nabiyya. In the Qur'an this exact pair is used of only two people, Musa (AS) in 19:51 and Isma'il (AS) here. Al-Baghawi explains them one by one: a messenger to Jurhum, and a prophet who informs people from Allah. Al-Qurtubi also mentions Jurhum, with the words it is said. As-Sa'di calls messengership and prophethood the greatest of Allah's favours to a servant. How the two words differ is discussed in the reflection on 22:52.",
+            "bn": "আয়াত শেষ হয় দুটি উপাধি একসঙ্গে দিয়ে: রাসূলান নাবিয়্যা। কুরআনে হুবহু এই জোড়া এসেছে মাত্র দুজনের জন্য, ১৯:৫১ আয়াতে মূসা (আঃ) আর এখানে ইসমাঈল (আঃ)। বাগাভী একটি একটি করে বোঝান: জুরহুমের প্রতি রাসূল, আর নবী, যিনি আল্লাহর পক্ষ থেকে খবর দেন। কুরতুবীও জুরহুমের কথা আনেন, 'বলা হয়' বলে। সা'দীর কথায় রিসালাত ও নবুওয়াত বান্দার প্রতি আল্লাহর সবচেয়ে বড় অনুগ্রহ। শব্দ দুটির পার্থক্য নিয়ে আলোচনা আছে ২২:৫২ আয়াতে।"
+          },
+          {
+            "en": "Ibn Kathir finds here a sign of Isma'il's honour above his brother Ishaq (AS), who is described as a prophet only. He supports it with a hadith that Allah chose Isma'il from the children of Ibrahim, and ascribes it to Muslim. The entry read in Muslim (2276) begins a step later, with Kinana; its wording is in the reflection on 6:124. The opening he quotes is in at-Tirmidhi (3605), who grades it hasan sahih. Honouring one brother lowers neither: 2:136 names both, and has the believers say that they make no distinction between any of them.",
+            "bn": "ইবন কাসীর এখানে ভাই ইসহাক (আঃ)-এর উপর ইসমাঈল (আঃ)-এর মর্যাদার দলিল দেখেন, কারণ ইসহাকের পরিচয় এসেছে শুধু নবী হিসেবে। সমর্থনে তিনি আনেন একটি হাদীস, আল্লাহ ইবরাহীমের সন্তানদের মধ্য থেকে ইসমাঈলকে বেছে নিয়েছেন, আর বলেন এটি মুসলিমে আছে। মুসলিমের যে বর্ণনা এখানে পড়া হয়েছে (২২৭৬), তা শুরু এক ধাপ পরে, কিনানা থেকে; তার ভাষ্য আছে ৬:১২৪ আয়াতের আলোচনায়। তাঁর উদ্ধৃত শুরুটা আছে তিরমিযীতে (৩৬০৫), তিনি একে হাসান সহীহ বলেছেন। এক ভাইকে সম্মান দিলে অন্যজন ছোট হন না: ২:১৩৬ দুজনেরই নাম নেয়, আর মুমিনদের বলতে শেখায় যে তারা তাঁদের কারও মধ্যে পার্থক্য করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before Saying I Will",
+          "bn": "করব বলার আগে"
+        },
+        "p": [
+          {
+            "en": "Messengership is closed to us. The first description is not. Al-Qurtubi remarks that the Arabs praised people for keeping their word and blamed them for breaking it, and that other nations did the same, so nobody needs a scholar to tell them what a broken promise feels like. Most of ours are small: a call, a visit, a sum to be returned, a story promised to a child at bedtime. They are easily forgotten by the one who said them, and seldom by the one who is waiting.",
+            "bn": "রিসালাতের দরজা আমাদের জন্য বন্ধ, প্রথম গুণটির দরজা বন্ধ নয়। কুরতুবী বলেন, আরবরা কথা রাখার প্রশংসা করত, কথা ভাঙার নিন্দা করত, অন্য জাতিরাও তা-ই করে এসেছে। ভাঙা ওয়াদা কেমন লাগে, তা বুঝতে তাই কাউকে আলেমের কাছে যেতে হয় না। আমাদের বেশির ভাগ ওয়াদাই ছোট: একটা ফোন, একবার দেখা করতে যাওয়া, ফেরত দেওয়ার কিছু টাকা, ঘুমানোর আগে বাচ্চাকে গল্প শোনানোর কথা। যে বলে সে সহজে ভুলে যায়, যে অপেক্ষায় থাকে সে ভোলে কম।"
+          },
+          {
+            "en": "So try the verse on one day. Before saying I will, stop long enough to mean it, and say if Allah wills as a prayer and not as a polite way out. Write down what was promised. If it has become impossible, tell the person before they have to ask. Then look at the promises no one else heard, the ones made to Allah in fear or in illness, and take up one of them again tonight. The next verse, 19:55, carries the same man's faithfulness into his home.",
+            "bn": "একটা দিন তাই আয়াতটি নিয়ে চলে দেখুন। 'করব' বলার আগে একটু থামুন, যাতে কথাটা মন থেকে আসে। ইনশাআল্লাহ বলুন দু'আ হিসেবে, ভদ্রভাবে এড়িয়ে যাওয়ার জন্য নয়। কী কথা দিলেন, লিখে রাখুন। রাখা অসম্ভব হয়ে গেলে মানুষটি জিজ্ঞেস করার আগেই জানিয়ে দিন। তারপর তাকান সেই ওয়াদাগুলোর দিকে যা আর কেউ শোনেনি, ভয়ে বা অসুখে পড়ে আল্লাহকে যা দিয়েছিলেন, আর আজ রাতেই তার একটি আবার ধরুন। পরের আয়াত, ১৯:৫৫, এই মানুষটিরই বিশ্বস্ততাকে নিয়ে যায় তাঁর ঘরের ভেতরে।"
+          }
+        ]
+      }
+    ]
+  },
   "19:55": {
     "sections": [
       {

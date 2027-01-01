@@ -75663,6 +75663,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Live by Allah's promise before you can see it: work for Him in the short time you have, keep your own word, and let praise be your first response to every good.",
     "lessonBn": "চোখে দেখার আগেই আল্লাহর ওয়াদার উপর ভরসা করে চলুন: হাতে থাকা অল্প সময়টুকু তাঁর জন্য কাজে লাগান, নিজের দেওয়া কথা রাখুন, আর যেকোনো ভালো পেলে সবার আগে তাঁর প্রশংসা করুন।"
+  },
+  "19:54": {
+    "reflectionEn": "A whole life is opened with one short description: he was true to his promise. His being a messenger and a prophet comes after it. The verse does not say what he promised, or to whom, so the praise covers every time he gave his word. I give mine easily. I will call you. I will pay on Friday. I will pray properly from tomorrow. Each of these is a sentence whose truth is still waiting for me to act, and someone may be standing where I told them to stand. What would people who deal with me say about my word? This verse invites me to promise less, mean it more, and go back to the one I have kept waiting.",
+    "reflectionBn": "একটা গোটা জীবনের পরিচয় শুরু হলো ছোট্ট এক কথায়: তিনি ছিলেন ওয়াদায় সত্যবাদী। তিনি যে রাসূল ও নবী, সে কথা এসেছে এর পরে। কী ওয়াদা, কার কাছে, আয়াত তা বলেনি। তাই যতবার তিনি কথা দিয়েছেন, প্রশংসাটা ততবারের জন্যই। আমি কথা দিয়ে ফেলি খুব সহজে। আপনাকে ফোন করব। শুক্রবারে টাকাটা দিয়ে দেব। কাল থেকে ঠিকমতো নামাজ পড়ব। প্রতিটি কথা সত্য হবে কি না, তা ঝুলে আছে আমার কাজের উপর। হয়তো কাউকে যেখানে দাঁড়াতে বলেছিলাম, তিনি এখনো সেখানেই দাঁড়িয়ে। যাঁদের সঙ্গে আমার লেনদেন, আমার কথার দাম নিয়ে তাঁরা কী বলবেন? আয়াতটি আমাকে ডাকে কম কথা দিতে, দিলে মন থেকে দিতে, আর যাঁকে অপেক্ষায় রেখেছি তাঁর কাছে ফিরে যেতে।",
+    "pointsEn": [
+      "Who is waiting right now on something I said I would do?",
+      "If the people closest to me described me in one phrase, would it have anything to do with my word?",
+      "What have I promised Allah in a hard moment and quietly let go of once the moment passed?",
+      "Do I ever say yes only to end a conversation, knowing I will probably not do it?",
+      "When I cannot keep my word, do I tell the person early, or leave them to find out?"
+    ],
+    "pointsBn": [
+      "আমার দেওয়া কোনো কথার ভরসায় এই মুহূর্তে কে অপেক্ষা করে আছেন?",
+      "সবচেয়ে কাছের মানুষেরা যদি এক কথায় আমার পরিচয় দেন, তাতে কি আমার কথা রাখার কোনো উল্লেখ থাকবে?",
+      "কঠিন সময়ে আল্লাহকে কী কথা দিয়েছিলাম, যা সময়টা কেটে যেতেই চুপচাপ ছেড়ে দিয়েছি?",
+      "শুধু আলাপটা শেষ করার জন্য আমি কি কখনো হ্যাঁ বলি, অথচ জানি কাজটা সম্ভবত করব না?",
+      "কথা রাখতে না পারলে আমি কি আগেভাগে মানুষটিকে জানাই, নাকি তাঁকে নিজে থেকে টের পেতে দিই?"
+    ],
+    "lessonEn": "Treat every promise, to Allah or to people, as a statement you still have to make true. Promise less, and keep what you promise.",
+    "lessonBn": "আল্লাহকে দেওয়া হোক বা মানুষকে, প্রতিটি ওয়াদাকে এমন কথা ভাবুন যা সত্য করে দেখানো এখনো বাকি। কথা কম দিন, আর যা দেন তা রাখুন।"
   }
 };
 
