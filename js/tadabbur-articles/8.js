@@ -6535,6 +6535,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "What Made Them a Support",
+          "bn": "কীসে তাঁরা সহায় হলেন"
+        },
+        "p": [
+          {
+            "en": "Wa-allafa bayna qulubihim: and He joined their hearts. The sentence opens with and, and it leans on the verse before it. In 8:62 the Prophet ﷺ was told that Allah had strengthened him with His help and with the believers; the reflection on 8:62 looks at those words. This verse goes behind them. People can stand in the same place and still be no support to anyone. What made these believers a support, the verse says, was something done to their hearts, and it was Allah who did it.",
+            "bn": "ওয়া আল্লাফা বাইনা কুলূবিহিম: আর তিনি তাদের অন্তর জুড়ে দিয়েছেন। বাক্যের শুরুতেই 'আর', অর্থাৎ কথাটা আগের আয়াতের গায়ে লেগে আছে। ৮:৬২ আয়াতে নবী ﷺ-কে বলা হয়েছিল, আল্লাহ তাঁকে শক্তি জুগিয়েছেন নিজের সাহায্য দিয়ে আর মু'মিনদের দিয়ে। ওই শব্দগুলোর আলোচনা আছে ৮:৬২-এর লেখায়। এ আয়াত যায় তার পেছনের কথায়। এক জায়গায় দাঁড়ালেই মানুষ কারও সহায় হয়ে যায় না। এই মু'মিনদের যা সহায় বানিয়েছে, তা ঘটেছে তাঁদের অন্তরে। আর যিনি তা ঘটিয়েছেন, তিনি আল্লাহ।"
+          },
+          {
+            "en": "At-Tabari draws the connection out. The One who did this for you, he explains, until they became your helpers and supporters and a single hand against whoever wished you harm, is the One who will suffice you against an enemy's plot; so trust Him, go forward with His command and rely on Him. Ma'arif al-Qur'an adds a general point. Help can come from a community only when its members are united, and its strength rises and falls with the strength of the ties between them.",
+            "bn": "সম্পর্কটা তাবারী খুলে বলেন। যিনি তোমার জন্য এ কাজ করেছেন, যার ফলে তারা তোমার সাহায্যকারী ও সহযোগী হয়েছে, তোমার ক্ষতি যে চায় তার বিরুদ্ধে এক হাত হয়ে দাঁড়িয়েছে, শত্রুর চক্রান্তের মোকাবিলায় তিনিই তোমার জন্য যথেষ্ট হবেন। তাই তাঁর উপর আস্থা রাখো, তাঁর আদেশ নিয়ে এগিয়ে যাও, তাঁরই উপর ভরসা করো। মাআরিফুল কুরআন এর সঙ্গে একটা সাধারণ কথা যোগ করে। কোনো সমাজের কাছ থেকে সাহায্য তখনই আসে, যখন তার মানুষেরা এক থাকে। নিজেদের বন্ধন যত মজবুত, সমাজের জোরও তত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Joined, You Could Not",
+          "bn": "তিনি জুড়েছেন, তুমি পারতে না"
+        },
+        "p": [
+          {
+            "en": "The verse has twenty Arabic words, and one verb, allafa, is heard in it three times. He joined their hearts. You could not have joined their hearts. But Allah joined them. The first and the last belong to Allah; the middle one, addressed to the Prophet ﷺ, is denied. At-Tabari explains the verb as gathering. Allah gathered the believers' hearts upon His true religion after separation and scattering, and made them one when they had been apart, and brothers when they had been enemies. Al-Qurtubi gives the same gloss: He gathered.",
+            "bn": "আয়াতে আরবি শব্দ বিশটি, আর তার মধ্যে 'আল্লাফা' ক্রিয়াটি শোনা যায় তিনবার। তিনি তাদের অন্তর জুড়েছেন। তুমি তাদের অন্তর জুড়তে পারতে না। কিন্তু আল্লাহ তাদের জুড়েছেন। প্রথম আর শেষ কাজটি আল্লাহর। মাঝেরটি নবী ﷺ-কে সম্বোধন করে বলা, আর সেটি না-বাচক। তাবারী ক্রিয়াটির অর্থ করেন একত্র করা। বিচ্ছেদ আর ছড়িয়ে পড়ার পর আল্লাহ মু'মিনদের অন্তর তাঁর সত্য দ্বীনের উপর একত্র করেছেন। তারা ছিল আলাদা আলাদা, তিনি তাদের এক করেছেন; ছিল শত্রু, বানিয়েছেন ভাই। কুরতুবীও একই অর্থ দেন: একত্র করেছেন।"
+          },
+          {
+            "en": "A small change is worth noticing, though the remark is this article's own and not a commentator's. Twice the verse says between their hearts, bayna qulubihim. The last time it says only between them, baynahum. Hearts were joined, and so people were. As-Sa'di describes that result when he explains the opening words: they came together in harmony, and their strength grew because they had come together. This did not happen, he says, by anyone's effort, nor by any power other than the power of Allah.",
+            "bn": "ছোট একটা বদল খেয়াল করার মতো, তবে কথাটা এ লেখার নিজের, কোনো তাফসীরকারের নয়। দুবার বলা হয়েছে 'বাইনা কুলূবিহিম', তাদের অন্তরগুলোর মাঝে। শেষবার শুধু 'বাইনাহুম', তাদের মাঝে। আগে অন্তর জুড়ল, তাতেই মানুষগুলোও জুড়ে গেল। শুরুর শব্দগুলোর ব্যাখ্যায় সা'দী সেই ফলটার কথা বলেন: তাঁরা একত্র হলেন, মিলেমিশে গেলেন, আর এই এক হওয়ার কারণেই তাঁদের শক্তি বেড়ে গেল। তিনি বলেন, এটা কারও চেষ্টায় হয়নি, আল্লাহর শক্তি ছাড়া অন্য কোনো শক্তিতেও হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Feuds Older Than Their Faith",
+          "bn": "ঈমানের চেয়ে পুরোনো শত্রুতা"
+        },
+        "p": [
+          {
+            "en": "Who had been so far apart? Most of the commentaries read here name two tribes of Madinah, the Aws and the Khazraj. Al-Baghawi says that grudges and blood feuds lay between them before Islam, and that Allah made them brothers after they had been enemies. Ibn Kathir speaks of many wars, and of matters that drew evil after evil, until Allah cut all of it off with the light of faith. He sets 3:103 beside this verse, where believers are told to remember that very favour; the reflection on 3:102 and 3:103 tells more.",
+            "bn": "এত দূরে দূরে ছিল কারা? এখানে পড়া বেশির ভাগ তাফসীর মদীনার দুটি গোত্রের নাম নেয়: আওস ও খাযরাজ। বাগাভী বলেন, ইসলামের আগে তাদের মধ্যে জমে ছিল বিদ্বেষ আর রক্তের বদলার দাবি। সেই শত্রুদেরই আল্লাহ ভাই বানিয়ে দিলেন। ইবন কাসীর বলেন বহু যুদ্ধের কথা, আর এমন সব ব্যাপারের কথা, যা এক অনিষ্ট থেকে আরেক অনিষ্ট টেনে আনত। শেষে আল্লাহ ঈমানের আলো দিয়ে সেসব কেটে দিলেন। এ আয়াতের পাশে তিনি ৩:১০৩ রাখেন, যেখানে মু'মিনদের ঠিক এই অনুগ্রহটাই মনে রাখতে বলা হয়েছে। বাকি কথা আছে ৩:১০২ ও ৩:১০৩-এর লেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi explains why this amazed people. Clan loyalty among the Arabs of that age was so fierce, he says, that a man would be slapped once and would fight over it until he had taken his due. So he counts the joining of these hearts among the signs and miracles of the Prophet ﷺ. All this describes particular tribes before Islam, and it is told to show a favour. It gives no one leave to look down on any people living today, or to call any community quarrelsome by nature.",
+            "bn": "ব্যাপারটা কেন এত বিস্ময়ের, কুরতুবী তা বুঝিয়ে বলেন। সে যুগের আরবদের গোত্রপ্রীতি ছিল ভীষণ কড়া। একটা চড় খেলেও মানুষ লড়তে নেমে যেত, বদলা না নিয়ে থামত না। তাই এই অন্তরগুলোর জুড়ে যাওয়াকে তিনি নবী ﷺ-এর নিদর্শন ও মুজিযার মধ্যে গোনেন। এসব ইসলামের আগের নির্দিষ্ট কয়েকটি গোত্রের কথা, আর বলা হয়েছে একটা অনুগ্রহ দেখানোর জন্য। আজকের কোনো জাতিকে ছোট করে দেখার, কিংবা কোনো সমাজকে স্বভাবে ঝগড়াটে বলার অনুমতি এতে কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Hearts Are Meant?",
+          "bn": "কাদের অন্তরের কথা?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari takes the words to be about the Aws and the Khazraj, and reports the like from others: from as-Suddi, that these are the Ansar, whose hearts He joined after war; from Bashir ibn Thabit, that the Ansar are meant; and from Ibn Ishaq, who names the two tribes. Al-Qurtubi gives this reading first. Then, under the words it is said, he records another: the joining was between the Muhajirun and the Ansar. His own verdict is that the two are close in meaning. The Muyassar's wording takes in both groups.",
+            "bn": "তাবারীর মতে কথাটা আওস ও খাযরাজকে নিয়ে, আর অন্যদের কাছ থেকেও তিনি একই রকম বর্ণনা আনেন। সুদ্দী বলেন, এঁরা আনসার, যুদ্ধের পর আল্লাহ তাঁদের অন্তর জুড়ে দিয়েছেন। বাশীর ইবন সাবিতও বলেন, উদ্দেশ্য আনসার। ইবন ইসহাক দুই গোত্রেরই নাম নেন। কুরতুবী এই মতটি আগে আনেন। তারপর 'বলা হয়' বলে আরেকটি মত তোলেন: মিলটা ঘটানো হয়েছিল মুহাজির ও আনসারদের মধ্যে। তাঁর নিজের রায়, দুটির অর্থ কাছাকাছি। মুয়াসসারের ভাষায় দুই দলই এসে যায়।"
+          },
+          {
+            "en": "A third account looks wider. At-Tabari reports, through Abu al-Ahwas, that 'Abdullah said this verse came down about those who love each other for the sake of Allah. Ibn Kathir gives him his full name, 'Abdullah ibn Mas'ud (RA), and brings a second wording as well: they are those who love each other for Allah. So some name the people in whom the joining was first seen, and he names a kind of love that later believers can also share. This article keeps the accounts side by side and prefers none.",
+            "bn": "তৃতীয় বর্ণনাটির দৃষ্টি আরও দূরে। তাবারী আবুল আহওয়াসের সূত্রে আনেন, আবদুল্লাহ বলেছেন, আয়াতটি নাযিল হয়েছে তাঁদের ব্যাপারে, যাঁরা আল্লাহর জন্য একে অপরকে ভালোবাসেন। ইবন কাসীর পুরো নামটা দেন, আবদুল্লাহ ইবন মাসউদ (রাঃ), আর কথাটার আরেকটি রূপও আনেন: এঁরা তাঁরাই, যাঁরা আল্লাহর জন্য পরস্পরকে ভালোবাসেন। তাহলে কেউ নাম নিচ্ছেন সেই মানুষদের, যাঁদের মধ্যে এই মিল প্রথম দেখা গেছে। আর তিনি বলছেন এমন এক ভালোবাসার কথা, যাতে পরের যুগের মু'মিনরাও শরিক হতে পারেন। এ লেখা মতগুলো পাশাপাশি রাখছে, কোনোটিকে এগিয়ে দিচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "All the Gold on Earth",
+          "bn": "পৃথিবীর সব সোনা দিয়েও"
+        },
+        "p": [
+          {
+            "en": "Law anfaqta ma fi al-ardi jami'an: if you had spent all that is in the earth. At-Tabari fills in the list, gold, silver and goods, and says that even with all of it you would not have gathered their hearts by your own power. As-Sa'di gives the reason briefly: none is able to turn hearts except Allah. Ma'arif al-Qur'an puts it in everyday terms. To take people who hate each other and fill them with love is beyond human control, even for someone who spends the wealth of the whole world on it.",
+            "bn": "লাও আনফাকতা মা ফিল আরদি জামী'আন: পৃথিবীতে যা কিছু আছে, সবটুকুও যদি তুমি খরচ করতে। তাবারী তালিকাটা ভরে দেন: সোনা, রুপা, মালপত্র। এর সব ঢেলেও তুমি নিজের শক্তিতে তাদের অন্তর এক করতে পারতে না। কারণটা সা'দী এক বাক্যে বলেন: অন্তর ঘোরানোর ক্ষমতা আল্লাহ ছাড়া কারও নেই। মাআরিফুল কুরআন কথাটা আনে রোজকার ভাষায়। যারা একে অপরকে ঘৃণা করে, তাদের মনে ভালোবাসা ভরে দেওয়া মানুষের সাধ্যের বাইরে, সারা দুনিয়ার সম্পদ খরচ করলেও।"
+          },
+          {
+            "en": "This takes no honour away from the Prophet ﷺ. Under this verse Ibn Kathir cites his address to the Ansar after Hunayn, when the spoils had gone to others. He reminded them that they had been divided, and that Allah had brought them together through him. The narration is in al-Bukhari (4330) and Muslim (1061), and its wording is given in the reflection on 8:62. Allah did the joining, and His Messenger ﷺ was the means. The setting fits the verse too: others would go home with sheep and camels, and the Ansar with him.",
+            "bn": "এতে নবী ﷺ-এর মর্যাদা একটুও কমে না। এ আয়াতের আলোচনায় ইবন কাসীর হুনাইনের পর আনসারদের উদ্দেশে তাঁর ভাষণের কথা আনেন। গনীমত তখন গেছে অন্যদের হাতে। তিনি আনসারদের মনে করিয়ে দেন, তাঁরা ছিলেন বিভক্ত, আর আল্লাহ তাঁর মাধ্যমে তাঁদের এক করেছেন। বর্ণনাটি আছে বুখারী (৪৩৩০) ও মুসলিমে (১০৬১), আর কথাগুলো দেওয়া আছে ৮:৬২-এর লেখায়। জুড়েছেন আল্লাহ, আর মাধ্যম ছিলেন তাঁর রাসূল ﷺ। প্রেক্ষাপটটাও আয়াতের সঙ্গে মিলে যায়: অন্যরা ঘরে ফিরবে ভেড়া আর উট নিয়ে, আর আনসাররা ফিরবেন তাঁকে সঙ্গে নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Handshake Mujahid Defended",
+          "bn": "একটি মুসাফাহা নিয়ে মুজাহিদ"
+        },
+        "p": [
+          {
+            "en": "At-Tabari and Ibn Kathir both carry a small scene. Mujahid took 'Abdah ibn Abi Lubabah by the hand and told him that when two people who love each other for Allah meet, and one takes the other's hand and smiles at him, their sins fall away as leaves fall from a tree. 'Abdah said: but that is so easy! Do not say that, Mujahid replied, for Allah says: if you had spent all that is in the earth, you could not have joined their hearts. 'Abdah said: then I knew he had more understanding than I did.",
+            "bn": "তাবারী ও ইবন কাসীর দুজনেই ছোট একটি দৃশ্য আনেন। মুজাহিদ আবদাহ ইবন আবী লুবাবার হাত ধরে বললেন, আল্লাহর জন্য যারা একে অপরকে ভালোবাসে, তাদের দুজনের যখন দেখা হয়, আর একজন অন্যজনের হাত ধরে হাসিমুখে তাকায়, তখন তাদের গুনাহ ঝরে পড়ে, যেমন গাছের পাতা ঝরে। আবদাহ বললেন: এ তো খুব সহজ কাজ! মুজাহিদ বললেন, এমন কথা বলো না। আল্লাহ তো বলেন: পৃথিবীর সবকিছু খরচ করলেও তুমি তাদের অন্তর জুড়তে পারতে না। আবদাহ বলেন: তখন বুঝলাম, তিনি আমার চেয়ে বেশি বোঝেন।"
+          },
+          {
+            "en": "These are Mujahid's words, not a hadith of the Prophet ﷺ. Ibn Kathir also relays a report on the same theme that at-Tabarani carries from Salman al-Farisi (RA) as the Prophet's ﷺ words; he gives no grading, so it is only mentioned here. A separate narration, which no commentary read here attaches to this verse, is in Sunan Abi Dawud (5212), from al-Bara' ibn 'Azib (RA): \"No two Muslims meet and shake hands but they are forgiven before they part\" (our translation). Abu Dawud adds no grading there. The hand's part is easy; the joined heart behind it is what no wealth could buy.",
+            "bn": "এগুলো মুজাহিদের কথা, নবী ﷺ-এর হাদীস নয়। একই বিষয়ে সালমান ফারসী (রাঃ)-এর সূত্রে নবী ﷺ-এর কথা হিসেবে তাবারানীর একটি বর্ণনাও ইবন কাসীর আনেন। তার মান তিনি বলেননি, তাই এখানে শুধু উল্লেখটুকু থাকল। আলাদা একটি বর্ণনা আছে সুনান আবূ দাঊদে (৫২১২), বারা ইবন আযিব (রাঃ) থেকে। এখানে পড়া কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে জোড়েনি: \"দুজন মুসলিম যখনই দেখা করে মুসাফাহা করে, আলাদা হওয়ার আগেই তাদের ক্ষমা করে দেওয়া হয়\" (আমাদের অনুবাদ)। আবূ দাঊদ সেখানে মান নিয়ে কিছু বলেননি। হাতের কাজটুকু সহজ। তার পেছনে যে জোড়া লাগা অন্তর, সেটাই কোনো সম্পদে কেনা যেত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Souls Like Gathered Troops",
+          "bn": "রূহ যেন সমবেত বাহিনী"
+        },
+        "p": [
+          {
+            "en": "Another narration speaks of how hearts find each other, though again no commentary read here ties it to this verse. In Sahih al-Bukhari (3336), 'A'ishah (RA) heard the Prophet ﷺ say: \"Souls are like recruited troops: Those who are like qualities are inclined to each other, but those who have dissimilar qualities, differ.\" Al-Bukhari cites it from al-Layth without naming his own link to him, and Muslim (2638) has it from Abu Hurayrah (RA). Behind the English inclined to each other stands the Arabic i'talafa, from the same root as the verse's allafa. Closeness between people has causes that we neither see nor arrange.",
+            "bn": "মন কীভাবে মনকে খুঁজে পায়, তা নিয়ে আরেকটি বর্ণনা আছে। এটিকেও এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে জোড়েনি। সহীহ বুখারীতে (৩৩৩৬) আয়েশা (রাঃ) নবী ﷺ-কে বলতে শুনেছেন: \"রূহগুলো যেন সমবেত বাহিনী। যাদের মধ্যে চেনাজানা হয়, তারা মিলে যায়; আর যাদের মধ্যে অচেনা ভাব থাকে, তারা আলাদা হয়ে যায়।\" বুখারী এটি আল-লাইসের সূত্রে এনেছেন, তবে তাঁর পর্যন্ত নিজের সূত্রটি বলেননি। আর মুসলিমে (২৬৩৮) এটি এসেছে আবূ হুরাইরা (রাঃ) থেকে। 'মিলে যায়' কথাটির আরবি 'ই'তালাফা', আয়াতের 'আল্লাফা' যে মূল থেকে, এটিও সেই মূলের। মানুষের কাছে আসার এমন কারণও আছে, যা আমরা দেখি না, সাজিয়েও দিই না।"
+          },
+          {
+            "en": "Two early sayings look at the bond from opposite ends. Ibn Kathir brings from 'Abd ar-Razzaq the words of Ibn 'Abbas (RA): ties of kinship are cut and favours are denied, but when Allah brings hearts close, nothing can shift them. Then he recited this verse. At-Tabari reports from 'Umayr ibn Ishaq: we used to be told that the first thing to be lifted from people is harmony, al-ulfa. One says how firm the gift is, the other that it can be withdrawn. Neither is raised to the Prophet ﷺ, and 'Umayr does not say who told him.",
+            "bn": "আগের যুগের দুটি কথা এই বন্ধনকে দেখে দুই দিক থেকে। ইবন কাসীর আবদুর রাযযাকের সূত্রে ইবন আব্বাস (রাঃ)-এর কথা আনেন: আত্মীয়তার বন্ধন ছিন্ন হয়, অনুগ্রহও অস্বীকার করা হয়, কিন্তু আল্লাহ যখন অন্তরগুলোকে কাছে আনেন, কিছুই তা সরাতে পারে না। এরপর তিনি এ আয়াত পড়েন। তাবারী আনেন উমাইর ইবন ইসহাকের কথা: আমাদের বলা হতো, মানুষের মধ্য থেকে প্রথম যা তুলে নেওয়া হবে, তা হলো 'উলফা', মনের মিল। একজন বলছেন দানটা কত মজবুত, অন্যজন বলছেন দানটা তুলেও নেওয়া হতে পারে। দুটির কোনোটিই নবী ﷺ-এর কথা হিসেবে বর্ণিত নয়, আর কে তাঁকে বলেছিল, উমাইর তা জানাননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mighty, and Wise in Joining",
+          "bn": "পরাক্রমশালী, আবার প্রজ্ঞাময়"
+        },
+        "p": [
+          {
+            "en": "Innahu 'azizun hakim: He is Mighty, Wise. At-Tabari explains the first name as Him whom nothing overpowers and whose decree none can turn back, and the second as wise in managing His creation; so rely on Him, he says, and trust Him. Ibn Kathir hears hope in the first: He does not disappoint whoever relies on Him. As-Sa'di finds the might inside the event itself, for it was part of His might that He joined their hearts after division. The Muyassar has: mighty in His dominion, wise in His command and His planning.",
+            "bn": "ইন্নাহু আযীযুন হাকীম: তিনি পরাক্রমশালী, প্রজ্ঞাময়। তাবারীর ব্যাখ্যায় প্রথম নামের অর্থ, কোনো কিছুই তাঁকে পরাস্ত করতে পারে না, তাঁর ফয়সালা কেউ ফেরাতে পারে না। দ্বিতীয়টির অর্থ, সৃষ্টির পরিচালনায় তিনি প্রজ্ঞাময়। তাই তাঁর উপর ভরসা করো, তাঁকেই বিশ্বাস করো। ইবন কাসীর প্রথম নামটিতে আশার কথা শোনেন: যে তাঁর উপর ভরসা করে, তাকে তিনি নিরাশ করেন না। সা'দী পরাক্রম দেখেন ঘটনাটার ভেতরেই। বিভেদের পর তাদের অন্তর জুড়ে দেওয়া তাঁর পরাক্রমেরই অংশ। মুয়াসসার বলে: রাজত্বে পরাক্রমশালী, আদেশে ও পরিচালনায় প্রজ্ঞাময়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an draws a lesson about unity from this. Lasting unity is not something clever planning can manufacture; it is a gift, to be sought by obeying Allah, and it points to 3:103, hold to the rope of Allah together, and to 19:96, on the love He places for those who believe and do good. It adds an honest remark: everyone calls for unity, but what many mean is that all will be united once all agree with me. Sincere, sensible people will differ, and a difference kept within its limits need not become a quarrel.",
+            "bn": "এখান থেকে মাআরিফুল কুরআন ঐক্য নিয়ে একটা শিক্ষা টানে। টেকসই ঐক্য চতুর পরিকল্পনায় বানানো যায় না। এটা দান, চাইতে হয় আল্লাহর আনুগত্যের পথে। সেখানে মনে করানো হয় ৩:১০৩, সবাই মিলে আল্লাহর রজ্জু ধরো, আর ১৯:৯৬, যেখানে ঈমানদার নেককারদের জন্য তাঁর দেওয়া ভালোবাসার কথা আছে। সঙ্গে আছে একটা খোলামেলা কথা: ঐক্যের ডাক সবাই দেয়, কিন্তু অনেকে বোঝায়, সবাই আমার কথা মানলেই ঐক্য হবে। সৎ ও বুদ্ধিমান মানুষের মধ্যেও মতভেদ হবে। সীমার ভেতরে থাকলে তা ঝগড়ায় গড়ায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When a Heart Stays Closed",
+          "bn": "যে মন এখনো খোলেনি"
+        },
+        "p": [
+          {
+            "en": "Many readers will bring a particular face to this verse: a brother who stopped calling, a parent, a friend lost over one sentence. It should be said gently that the verse does not promise that this heart will open. It tells what Allah did for one people, and who alone can do it. If you have apologised, given and waited, and nothing has moved, the verse does not say that you gave too little. Nor does it let anyone judge, from a broken family, how near to Allah its members are.",
+            "bn": "এ আয়াত পড়তে গিয়ে অনেকের চোখে ভেসে উঠবে চেনা কোনো মুখ: যে ভাই আর ফোন করে না, মা বা বাবা, কিংবা একটা কথার জন্য হারিয়ে যাওয়া বন্ধু। নরম করেই বলা দরকার, ওই মনটা খুলবেই, এমন প্রতিশ্রুতি এখানে নেই। আল্লাহ একদল মানুষের জন্য কী করেছিলেন, আর তা একা কে পারেন, আয়াত সেটুকু জানায়। আপনি ক্ষমা চেয়েছেন, দিয়েছেন, অপেক্ষা করেছেন, তবু কিছু নড়েনি? আয়াত বলছে না যে আপনার দেওয়া কম ছিল। ভাঙা সংসার দেখে তার মানুষেরা আল্লাহর কতটা কাছে, সে বিচারের অধিকারও কাউকে দেয় না।"
+          },
+          {
+            "en": "Nor does the verse excuse us from trying. It says that spending cannot buy a heart; it does not say to stop giving, greeting or apologising, and 49:10 tells believers to make peace between their brothers. Do the part that lies in your hands: a greeting, a debt repaid, a story you decline to pass on. Then ask Allah for what only He can do. And if someone has harmed you and contact is not safe, nothing here orders you back to them. You can keep your distance and still ask Allah to clear your own heart.",
+            "bn": "আবার চেষ্টা ছেড়ে দেওয়ার ছুটিও আয়াত দেয় না। খরচ করে মন কেনা যায় না, এটুকুই বলা হয়েছে। দেওয়া, সালাম দেওয়া বা ক্ষমা চাওয়া বন্ধ করতে বলা হয়নি। ৪৯:১০ তো মু'মিনদের ভাইদের মধ্যে মীমাংসা করে দিতে বলে। যেটুকু আপনার হাতে, সেটুকু করুন: একটা সালাম, একটা পাওনা শোধ, কানে আসা একটা কথা আর না ছড়ানো। তারপর যা শুধু আল্লাহই পারেন, তা তাঁর কাছে চান। আর কেউ যদি আপনার ক্ষতি করে থাকে, যোগাযোগ রাখা যদি নিরাপদ না হয়, তার কাছে ফিরে যাওয়ার কোনো হুকুম এখানে নেই। দূরে থেকেও নিজের মনটা পরিষ্কার করে দেওয়ার দু'আ আল্লাহর কাছে করা যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "8:64": {
     "sections": [
       {

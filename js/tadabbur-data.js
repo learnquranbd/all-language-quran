@@ -73443,6 +73443,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask Allah for more, but do not wait for it: give from what you hold today, be good with what you have, and promise Him only what you have already begun.",
     "lessonBn": "আল্লাহর কাছে বেশি চান, তবে তার অপেক্ষায় বসে থাকবেন না। আজ হাতে যা আছে তা থেকেই দিন, যা আছে তা নিয়েই ভালো হোন, আর তাঁকে সেই কথাই দিন যা আপনি এরই মধ্যে শুরু করেছেন।"
+  },
+  "8:63": {
+    "reflectionEn": "Some of these people had been enemies for longer than they had been believers. Then their hearts were joined, and the verse tells the Prophet ﷺ who did it: had you spent everything on earth, you could not have done this, but Allah did. I think of the love I live inside without noticing it: the friend who still calls, the home where voices stay soft. I did not buy any of it. I think too of the heart I cannot reach, whatever I offer. The verse gives no promise about that heart. It tells me whose hands it is in. So I can do my small part, ask Him for the rest, and stop treating every closed door as proof that I did not pay enough.",
+    "reflectionBn": "এই মানুষদের কারও কারও ঈমানের বয়সের চেয়ে শত্রুতার বয়স ছিল বেশি। তারপর তাদের অন্তর জুড়ে গেল। কে জুড়লেন, আয়াত তা নবী ﷺ-কে জানিয়ে দেয়: দুনিয়ার সবকিছু খরচ করলেও তুমি এটা পারতে না, কিন্তু আল্লাহ করেছেন। যে ভালোবাসার ভেতরে আমি রোজ থাকি অথচ খেয়াল করি না, তার কথা মনে পড়ে: যে বন্ধু এখনো খোঁজ নেয়, যে ঘরে গলার স্বর নরম থাকে। এর কোনোটাই আমি কিনে আনিনি। আবার সেই মনের কথাও ভাবি, যা-ই দিই না কেন যার নাগাল পাই না। ওই মন নিয়ে আয়াতে কোনো প্রতিশ্রুতি নেই। শুধু জানানো হয়েছে, মনটা কার হাতে। তাই আমি আমার ছোট কাজটুকু করি, বাকিটা তাঁর কাছে চাই। বন্ধ দরজা দেখলেই আর ধরে নিই না যে আমার দেওয়াটা কম পড়েছিল।",
+    "pointsEn": [
+      "Which bond in my life do I treat as my own achievement, and have I ever thanked Allah for it?",
+      "Is there someone whose heart I am trying to win with gifts or favours, when I have not yet asked Allah?",
+      "What small step towards an estranged person is in my hands this week, whether or not it is answered?",
+      "When I call for unity at home or at the mosque, do I mean that everyone should agree with me?",
+      "What do I say or pass on that loosens a tie Allah has joined?"
+    ],
+    "pointsBn": [
+      "জীবনের কোন সম্পর্কটাকে আমি নিজের কৃতিত্ব মনে করি? তার জন্য কি কখনো আল্লাহর শোকর করেছি?",
+      "উপহার বা উপকার দিয়ে কারও মন জয়ের চেষ্টা করছি, অথচ আল্লাহর কাছে এখনো চাইনি, এমন কেউ কি আছে?",
+      "দূরে সরে যাওয়া মানুষটির দিকে এ সপ্তাহে কোন ছোট পা-টা আমি বাড়াতে পারি, সাড়া আসুক বা না আসুক?",
+      "ঘরে বা মসজিদে যখন ঐক্যের কথা বলি, তখন কি আসলে চাই যে সবাই আমার কথায় সায় দিক?",
+      "আল্লাহ যে বন্ধন জুড়ে দিয়েছেন, আমার কোন কথা বা কোন রটনা তা আলগা করে দেয়?"
+    ],
+    "lessonEn": "Joined hearts are a gift no wealth can buy: thank Allah for the love you already have, do your part where it is broken, and ask Him for what only He can do.",
+    "lessonBn": "মনের মিল এমন দান, যা কোনো সম্পদে কেনা যায় না। যে ভালোবাসা পেয়েছেন তার শোকর করুন, যেখানে ভেঙেছে সেখানে নিজের কাজটুকু করুন, আর যা শুধু আল্লাহই পারেন তা তাঁর কাছেই চান।"
   }
 };
 
