@@ -76201,6 +76201,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Praise Allah for needing no one, and bring Him your own needs. When you say He is greater, let your fears and your choices that day agree with it.",
     "lessonBn": "আল্লাহর কাউকে প্রয়োজন নেই, এ জন্য তাঁর প্রশংসা করুন, আর নিজের প্রয়োজনগুলো তাঁর কাছেই নিয়ে যান। মুখে যখন বলেন তিনি সবচেয়ে বড়, সেদিনের ভয় আর সিদ্ধান্তও যেন সে কথার সঙ্গে মেলে।"
+  },
+  "105:5": {
+    "reflectionEn": "The surah ends with three words and a picture from a field. The crop has been eaten, and what is left is dry, light and in pieces. This is what became of an army that had marched on the House. The verse does not stay to look at the bodies, and it does not mention anyone in Makkah who fought. It says only that He made them so. I know how solid things can look while they are coming towards me: a plan, a threat, a person everyone is afraid of. I also know how solid my own plans look to me. Which of them has grain inside, and which is only husk? I would rather ask that now than learn it from the wind.",
+    "reflectionBn": "সূরাটি শেষ হয় তিনটি শব্দে, আর মাঠের একটি ছবিতে। ফসল খাওয়া হয়ে গেছে। যা পড়ে আছে তা শুকনো, হালকা, টুকরো টুকরো। আল্লাহর ঘরের দিকে যে বাহিনী এগিয়ে এসেছিল, তাদের এই দশাই হয়েছিল। আয়াত তাদের দেহের দিকে তাকিয়ে থাকে না, মক্কার কেউ লড়েছিল এমন কথাও বলে না। শুধু বলে, তিনিই তাদের এমন করে দিলেন। কোনো কিছু যখন আমার দিকে ধেয়ে আসে, তখন তা কত মজবুত দেখায়, আমি জানি। হতে পারে কারও ফন্দি, কোনো হুমকি, কিংবা এমন কেউ যাকে সবাই ভয় পায়। আমার নিজের পরিকল্পনাও আমার চোখে কম মজবুত লাগে না। এর কোনটার ভেতরে দানা আছে, আর কোনটা শুধুই খোসা? বাতাস এসে জানিয়ে দেওয়ার আগে প্রশ্নটা আমি নিজেই করতে চাই।",
+    "pointsEn": [
+      "What looks too large to be stopped in my life right now, and have I spoken to Allah about it?",
+      "Which of my plans would I be ashamed to see asked about, as this surah asks about theirs?",
+      "When someone who wronged me falls, do I gloat, or do I grow more careful about myself?",
+      "What am I gathering that has weight, and what would blow away?",
+      "When I am protected without having done anything, whom do I thank, and how?"
+    ],
+    "pointsBn": [
+      "এই মুহূর্তে আমার জীবনে কোন জিনিসটা এত বড় মনে হচ্ছে যে তাকে আর থামানো যাবে না? তা নিয়ে আমি কি আল্লাহর সঙ্গে কথা বলেছি?",
+      "এ সূরা যেমন তাদের ফন্দির কথা তুলেছে, আমার কোন পরিকল্পনার কথা সেভাবে উঠলে আমি লজ্জা পাব?",
+      "যে আমার উপর অন্যায় করেছে, তার পতন দেখলে আমি কি খুশিতে মেতে উঠি, নাকি নিজের ব্যাপারে আরও সাবধান হই?",
+      "আমি যা জমাচ্ছি, তার মধ্যে কোনটার ওজন আছে, আর কোনটা বাতাসে উড়ে যাবে?",
+      "নিজে কিছু না করেও যখন রক্ষা পাই, তখন কাকে শুকরিয়া জানাই, আর কীভাবে?"
+    ],
+    "lessonEn": "An army that looked unstoppable ended as light as eaten straw; do not fear what only looks solid, and do not build your own life out of husk.",
+    "lessonBn": "যে বাহিনীকে থামানো অসম্ভব মনে হচ্ছিল, তার শেষ হলো খেয়ে ফেলা খড়ের মতো। যা শুধু দেখতে মজবুত, তাকে ভয় পাবেন না, নিজের জীবনও খোসা দিয়ে গড়বেন না।"
   }
 };
 

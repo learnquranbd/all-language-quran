@@ -470,5 +470,153 @@ Object.assign(TADABBUR_ARTICLES, {
         ]
       }
     ]
+  },
+  "105:5": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words to End It",
+          "bn": "তিন শব্দে কাহিনির শেষ"
+        },
+        "p": [
+          {
+            "en": "Fa-ja'alahum ka-'asfin ma'kul: so He made them like eaten 'asf. Three Arabic words close the surah. The throwing is over, and the verse looks at what was left. Fa-ja'alahum, so He made them; ka-'asfin, like 'asf, the leaf, straw or husk of a crop; ma'kul, eaten. The birds belong to 105:3 and the stones to 105:4, where the reports of illness and of Abraha's death are also given with their narrators' names. This reflection keeps to the likeness: what 'asf is, what being eaten adds to it, and who did this.",
+            "bn": "ফাজাআলাহুম কাআসফিম মাকূল: অতঃপর তিনি তাদের করে দিলেন খেয়ে ফেলা আসফের মতো। তিনটি আরবি শব্দে সূরা শেষ। পাথর ছোড়া থেমে গেছে, আয়াত এবার দেখায় কী পড়ে রইল। ফাজাআলাহুম, অতঃপর তিনি তাদের করে দিলেন; কাআসফিন, আসফের মতো, অর্থাৎ ফসলের পাতা, খড় বা খোসার মতো; মাকূল, যা খাওয়া হয়ে গেছে। পাখির কথা ১০৫:৩-এ, পাথরের কথা ১০৫:৪-এ। রোগের বর্ণনা আর আবরাহার মৃত্যুর বর্ণনাও বর্ণনাকারীদের নামসহ সেখানেই আছে। এখানে কথা শুধু উপমাটি নিয়ে: আসফ কী, খাওয়া হয়ে যাওয়া তাতে কী যোগ করে, আর কাজটি কার।"
+          },
+          {
+            "en": "One verb frames the ending. 105:2 asked alam yaj'al, did He not make their plot go astray, and 105:5 uses that verb again: fa-ja'alahum, so He made them. First something was made of the plan, then of the planners. At-Tabari names the subject: Allah made the companions of the elephant so. As-Sa'di repeats the verse's words and adds that Allah was enough against their evil and turned their plot back on them. Nobody from Makkah appears in the verse. It names no defender and no battle.",
+            "bn": "একই ক্রিয়া দিয়ে শেষটা বাঁধা। ১০৫:২ জিজ্ঞেস করেছিল, আলাম ইয়াজআল, তিনি কি তাদের চক্রান্ত ব্যর্থ করে দেননি? ১০৫:৫-এ সেই ক্রিয়াই ফিরে আসে: ফাজাআলাহুম, অতঃপর তিনি তাদের করে দিলেন। আগে চক্রান্তের একটা পরিণতি হলো, তারপর চক্রান্তকারীদের। তাবারী কর্তার নাম স্পষ্ট করেন: আল্লাহই হাতিওয়ালাদের এমন করে দিলেন। সা'দী আয়াতের শব্দগুলো আবার বলে যোগ করেন, তাদের অনিষ্টের মোকাবিলায় আল্লাহই যথেষ্ট হলেন, তাদের চক্রান্ত তাদের দিকেই ফিরিয়ে দিলেন। মক্কার কেউ এ আয়াতে নেই। কোনো রক্ষাকারীর নাম নেই, কোনো যুদ্ধের কথাও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Part of the Crop?",
+          "bn": "আসফ ফসলের কোন অংশ?"
+        },
+        "p": [
+          {
+            "en": "The commentators hear three things in 'asf. The first is the leaf. Mujahid, in at-Tabari, says the leaf of wheat; Ibn Zayd says the leaf of crops and of vegetables. Al-Qurtubi also takes it as the leaf of the crop, and cites a line of the poet 'Alqama in which the related word 'asifa appears. The second is straw, tibn, which at-Tabari reports from Qatada. Ibn Kathir has Sa'id ibn Jubayr on both sides: in one report the word means straw, and in another the leaf of wheat.",
+            "bn": "আসফ শব্দে মুফাসসিরেরা তিনটি জিনিস শোনেন। প্রথমটি পাতা। তাবারীতে মুজাহিদ বলেন, গমের পাতা; ইবন যায়দ বলেন, ফসলের পাতা আর শাকসবজির পাতা। কুরতুবীও একে ফসলের পাতা ধরেন। প্রমাণ হিসেবে আনেন কবি আলকামার একটি চরণ, যেখানে এরই কাছের শব্দ 'আসীফা' আছে। দ্বিতীয়টি খড়, আরবিতে তিবন। তাবারী তা বর্ণনা করেন কাতাদা থেকে। ইবন কাসীরের কিতাবে সাঈদ ইবন জুবাইর আছেন দুই দিকেই: এক বর্ণনায় শব্দটির অর্থ খড়, আরেক বর্ণনায় গমের পাতা।"
+          },
+          {
+            "en": "The third is the husk. Ibn 'Abbas (RA), in at-Tabari, says the wheat is eaten and the wind tosses away its 'asf, the covering over the grain. Al-Baghawi and Ibn Kathir carry the same sense from him: an outer skin on the grain, like a sheath. Ma'arif al-Qur'an sets chaff, straw, husk and bran side by side. The word also stands in 55:12, among the gifts of the earth, and the reflection there lays out its meanings more fully. There it is part of a growing field; here it is what remains when the eating is done.",
+            "bn": "তৃতীয়টি খোসা। তাবারীতে ইবন আব্বাস (রাঃ) বলেন, গম খাওয়া হয়, আর তার আসফ বাতাস উড়িয়ে ফেলে দেয়। আসফ মানে দানার উপরের আবরণ। বাগাভী ও ইবন কাসীর তাঁর থেকে একই অর্থ আনেন: দানার গায়ে বাইরের খোসা, খাপের মতো। মাআরিফুল কুরআন তুষ, খড়, খোসা আর ভুসি পাশাপাশি রাখে। শব্দটি ৫৫:১২ আয়াতেও আছে, জমিনের নিয়ামতগুলোর মাঝখানে। এর অর্থগুলো সেখানকার আলোচনায় আরও বিস্তারিত আছে। সেখানে আসফ বেড়ে ওঠা ফসলের অংশ। আর এখানে তা খাওয়া শেষ হওয়ার পর যা পড়ে থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What 'Eaten' Adds",
+          "bn": "'খাওয়া' কথাটি কী যোগ করে"
+        },
+        "p": [
+          {
+            "en": "Why eaten? At-Tabari reads the phrase as a crop that animals have eaten and passed, which then dried and fell into pieces. Al-Baghawi says nearly the same of crop and straw, and al-Qurtubi speaks of the leaf of the crop once animals have eaten it and dropped it. Ibn Zayd, in at-Tabari, describes the same end. The Muyassar words it most gently: He left them shattered, like the dry leaves of a crop that beasts ate and then threw away. On this reading nothing of the plant's first shape survives.",
+            "bn": "খাওয়া হয়ে গেছে, এ কথা বলা কেন? তাবারী এর অর্থ করেন এমন ফসল, যা পশু খেয়ে মল হিসেবে ত্যাগ করেছে, তারপর তা শুকিয়ে টুকরো টুকরো হয়ে গেছে। বাগাভী ফসল আর খড়ের বেলায় প্রায় একই কথা বলেন। কুরতুবী বলেন ফসলের পাতার কথা, যা পশু খেয়ে ত্যাগ করেছে। তাবারীতে ইবন যায়দের বর্ণনাতেও পরিণতি একই। মুয়াসসারের ভাষা সবচেয়ে কোমল: তিনি তাদের চূর্ণবিচূর্ণ করে দিলেন, ফসলের শুকনো পাতার মতো, যা পশুরা খেয়ে তারপর ফেলে দিয়েছে। এ অর্থে গাছটির আগের চেহারার কিছুই আর টেকে না।"
+          },
+          {
+            "en": "Others hear the word differently. Al-Qurtubi also explains ma'kul as 'its grain eaten', just as people call a man handsome and mean that his face is handsome. The husk is still there, with nothing in it. 'Ikrima, in al-Baghawi, is close to this: like grain that has been eaten and become hollow. Sa'id ibn Jubayr, in Ibn Kathir, thinks of green crop cut for animals, and Ibn Kathir says al-Hasan al-Basri held the same. Habib ibn Abi Thabit, in at-Tabari, says simply: like food that has been eaten.",
+            "bn": "অন্যরা শব্দটি ভিন্নভাবে শোনেন। কুরতুবী মাকূলের আরেকটি ব্যাখ্যা দেন: যার দানা খাওয়া হয়ে গেছে। মানুষ যেমন কাউকে সুন্দর বলে, আর বোঝায় তার চেহারা সুন্দর। খোসাটা তখনও আছে, ভেতরে কিছু নেই। বাগাভীতে ইকরিমার কথা এর কাছাকাছি: এমন দানার মতো, যা খাওয়া হয়ে ফাঁপা হয়ে গেছে। ইবন কাসীরে সাঈদ ইবন জুবাইর ভাবেন পশুর জন্য কাটা সবুজ ফসলের কথা, আর ইবন কাসীর বলেন, হাসান বসরীর মতও তা-ই। তাবারীতে হাবীব ইবন আবী সাবিত সোজা কথায় বলেন: খেয়ে ফেলা খাবারের মতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Scattered, or Emptied Out",
+          "bn": "ছড়িয়ে পড়া, নাকি ফাঁপা হয়ে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Two pictures follow. In the first, the likeness lies in scattering. At-Tabari says Allah compared the breaking up of their limbs under the punishment to the way the remains of an eaten crop come apart. Al-Baghawi and al-Qurtubi say the same, and al-Qurtubi adds that its sense is reported from Ibn Zayd and others. Ma'arif al-Qur'an keeps the idea and leaves out the detail: 'asf is usually scattered, and once animals devour it, it does not remain in the same state. This, it says, is what happened to Abraha and his army.",
+            "bn": "এখান থেকে দুটি ছবি পাওয়া যায়। প্রথমটিতে মিল ছড়িয়ে পড়ায়। তাবারী বলেন, শাস্তিতে তাদের অঙ্গপ্রত্যঙ্গ যেভাবে বিচ্ছিন্ন হয়েছিল, আল্লাহ তার তুলনা দিয়েছেন খেয়ে ফেলা ফসলের অবশেষ আলগা হয়ে ছড়িয়ে পড়ার সঙ্গে। বাগাভী ও কুরতুবীর কথাও একই। কুরতুবী যোগ করেন, এই অর্থ ইবন যায়দ ও অন্যদের থেকে বর্ণিত। মাআরিফুল কুরআন ভাবটা রাখে, খুঁটিনাটিতে যায় না: আসফ সাধারণত ছড়িয়েই থাকে, আর পশু তা খেয়ে ফেললে আগের অবস্থাটাও থাকে না। তাদের ভাষায়, আবরাহা ও তার বাহিনীর ঠিক এটাই হয়েছিল।"
+          },
+          {
+            "en": "In the second, the likeness lies in emptiness. Al-Qurtubi relays, with only 'it is narrated' before it, that a stone would fall on a man and bring out what was inside him, so that he was left like a husk of wheat when the grain has come out. No narrator is named, and it is passed on here as that and no more. The Qur'an itself gives three words and stops. It does not linger over the bodies, and a reader has no need to. What it leaves in the mind is how little remained of something that had looked so solid.",
+            "bn": "দ্বিতীয় ছবিতে মিল শূন্যতায়। কুরতুবী শুধু 'বর্ণনা করা হয়' বলে একটি কথা আনেন: কারও উপর পাথর পড়লে তার ভেতরের সব বেরিয়ে যেত, আর সে পড়ে থাকত গমের খোসার মতো, যার দানা বেরিয়ে গেছে। কার বর্ণনা, তা তিনি বলেননি। তাই কথাটি এখানে সেভাবেই রাখা হলো, এর বেশি নয়। কুরআন নিজে তিনটি শব্দ বলে থেমে যায়। দেহগুলোর উপর চোখ আটকে রাখে না, পাঠকেরও তার দরকার নেই। মনে যা থেকে যায় তা এই: যা এত মজবুত দেখাচ্ছিল, তার কত সামান্যই অবশিষ্ট রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Poet Borrows the Surah",
+          "bn": "কবির মুখে সূরার শব্দ"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi quotes a few lines of Ru'ba ibn al-'Ajjaj that are almost woven out of this surah. What touched the companions of the elephant has touched some other people; stones of sijjil pelt them, birds in flocks make sport of them, and then comes the close: \"and they were turned into the like of eaten 'asf\" (our translation). The poet wants to say how completely those people were undone, and he finds no stronger way to say it than to walk through the surah itself, from the elephant to the straw.",
+            "bn": "কুরতুবী রু'বা ইবনুল আজ্জাজের কয়েকটি চরণ আনেন, যা যেন এই সূরার সুতা দিয়েই বোনা। হাতিওয়ালাদের যা ছুঁয়েছিল, অন্য কিছু লোককেও তা ছুঁয়েছে। সিজ্জীলের পাথর তাদের উপর পড়ছে, ঝাঁকে ঝাঁকে পাখি তাদের নিয়ে খেলছে। তারপর শেষ চরণ: \"আর তাদের করে দেওয়া হলো খেয়ে ফেলা আসফের অনুরূপ\" (আমাদের অনুবাদ)। কবি বলতে চান, সেই লোকেরা কতটা নিঃশেষ হয়েছিল। এর চেয়ে জোরালো ভাষা তিনি পাননি, তাই সূরাটির ভেতর দিয়েই হেঁটে গেছেন, হাতি থেকে শুরু করে খড় পর্যন্ত।"
+          },
+          {
+            "en": "That last line says mithla ka-'asf, with two words of likeness in a row. Al-Qurtubi explains that the kaf was brought in for comparison along with mithl, and sets beside it 42:11, laysa ka-mithlihi shay', there is nothing like Him, where the two also meet. In our verse the kaf stands alone: the army is compared to eaten straw. Al-Qurtubi notes too that 'asf is a plural, and gives its singular as 'asfa, 'usafa or 'asifa. The word already holds many small pieces before the verse says what became of them.",
+            "bn": "শেষ চরণে আছে মিসলা কাআসফ, অর্থাৎ তুলনার দুটি শব্দ পরপর। কুরতুবী বুঝিয়ে দেন, মিসল শব্দের সঙ্গে কাফ অক্ষরটিও আনা হয়েছে তুলনার জন্য। পাশে তিনি রাখেন ৪২:১১, লাইসা কামিসলিহী শাই, তাঁর মতো কিছুই নেই। সেখানেও দুটি একসঙ্গে এসেছে। আমাদের আয়াতে কাফ একাই আছে: বাহিনীটির তুলনা দেওয়া হলো খেয়ে ফেলা খড়ের সঙ্গে। কুরতুবী আরও জানান, আসফ বহুবচন। এর একবচন হিসেবে তিনি দেন আসফা, উসাফা আর আসীফা। তাদের কী দশা হলো তা বলার আগেই শব্দটির ভেতরে অনেক ছোট ছোট টুকরো জমা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Did Anyone Walk Away?",
+          "bn": "কেউ কি বেঁচে ফিরেছিল?"
+        },
+        "p": [
+          {
+            "en": "On survivors the reports do not agree. Al-Qurtubi gives from Ibn Mas'ud (RA) that only one man, from Kinda, escaped, and quotes verses of his. He then says it is also narrated that the stones did not reach them all, only those Allah willed, and that the commander went back with a small band, who told what they had seen and then perished. He ends: and Allah knows best. Ibn Kathir says Allah destroyed most of them, and that those who returned came back wounded. The verse itself gives no number.",
+            "bn": "কে বেঁচেছিল, তা নিয়ে বর্ণনাগুলো মেলে না। কুরতুবী ইবন মাসউদ (রাঃ) থেকে আনেন, কিন্দা গোত্রের একজন ছাড়া কেউ রেহাই পায়নি। সেই লোকের কিছু কবিতাও তিনি উদ্ধৃত করেন। তারপর বলেন, এমনও বর্ণনা আছে যে পাথর সবার গায়ে লাগেনি, আল্লাহ যাদের চেয়েছেন শুধু তাদেরই লেগেছে। আর তাদের সেনাপতি ছোট একটি দল নিয়ে ফিরেছিল। যা দেখেছে তা জানানোর পর তারাও মারা যায়। শেষে তিনি বলেন, আল্লাহই ভালো জানেন। ইবন কাসীর বলেন, আল্লাহ তাদের বেশির ভাগকে ধ্বংস করেছেন, আর যারা ফিরেছে তারা ফিরেছে আহত হয়ে। আয়াত নিজে কোনো সংখ্যা বলে না।"
+          },
+          {
+            "en": "One report stays close to the ground. Ibn Kathir gives, through Ibn Ishaq and his chain to 'A'isha (RA), that she saw the elephant's leader and its keeper in Makkah, both blind and unable to walk, asking for food. From Asma' bint Abi Bakr (RA), through al-Waqidi, he adds that the two sat begging near the idols Isaf and Na'ila. He gives no grading. It is a sad picture, and not one to mock. Men who had brought the elephant now depended on the people of the town. Blindness and need, in anyone we meet, are no proof of guilt.",
+            "bn": "একটি বর্ণনা একেবারে মাটির কাছাকাছি। ইবন কাসীর ইবন ইসহাকের সনদে আয়েশা (রাঃ) থেকে আনেন, তিনি মক্কায় সেই হাতির চালক আর তার দেখাশোনাকারীকে দেখেছেন। দুজনেই অন্ধ, হাঁটতে পারে না, মানুষের কাছে খাবার চাইছে। ওয়াকিদীর সূত্রে আসমা বিনত আবী বকর (রাঃ) থেকে তিনি যোগ করেন, দুজন বসে ভিক্ষা করত ইসাফ আর নায়েলা মূর্তির কাছে। তিনি এর কোনো মান বলেননি। ছবিটা কষ্টের, হাসাহাসির নয়। যারা হাতি নিয়ে এসেছিল, তারাই এখন শহরের মানুষের দয়ার মুখাপেক্ষী। তবে আমাদের চারপাশে কারও অন্ধত্ব বা অভাব দেখে তাকে দোষী ভাবার কোনো সুযোগ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Held Back from Makkah",
+          "bn": "মক্কা থেকে আটকে দেওয়া হাতি"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes the surah with two narrations about the elephant; neither explains 'asf. One, from al-Hudaybiya, is quoted in the reflection on 48:2. The other is from the day Makkah was opened. In Sahih Muslim (1355), Abu Hurayra (RA) reports that the Messenger of Allah ﷺ praised Allah and said: \"Verily Allah held back the elephants from Mecca and gave the domination of it to His Messenger and believers, and it (this territory) was not violable to anyone before me and it was made violable to me for an hour of a day, and it shall not be violable to anyone after me.\"",
+            "bn": "ইবন কাসীর সূরাটি শেষ করেন হাতির কথা আছে এমন দুটি হাদীস দিয়ে। কোনোটিই আসফ শব্দের ব্যাখ্যা নয়। একটি হুদায়বিয়ার, ৪৮:২-এর আলোচনায় তা উদ্ধৃত আছে। অন্যটি মক্কা বিজয়ের দিনের। সহীহ মুসলিমে (১৩৫৫) আবু হুরায়রা (রাঃ) জানান, আল্লাহর রাসূল ﷺ আল্লাহর প্রশংসা করে বললেন: \"আল্লাহ মক্কা থেকে হাতিকে আটকে দিয়েছেন, আর এর উপর কর্তৃত্ব দিয়েছেন তাঁর রাসূল ও মুমিনদের। আমার আগে কারও জন্য এ শহর হালাল ছিল না। আমার জন্য তা হালাল করা হয়েছে দিনের একটি মুহূর্তের জন্য। আমার পরে আর কারও জন্য তা হালাল হবে না।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The Arabic says al-fil, the elephant, where the published English has several. The rest of that address, on the city's game, thorns and lost property, is described in the reflection on 20:52, and the hour of that day in the one on 90:2. Two things matter here. The Prophet ﷺ does not say that Quraysh stopped the elephant; he says Allah held it back. And he recalls it on a day of his own victory, in the same breath as telling people that this permission was for an hour and would not come again.",
+            "bn": "আরবিতে আছে আল-ফীল, একটি হাতি। ইংরেজি অনুবাদে তা বহুবচন হয়ে গেছে। ভাষণের বাকি অংশে আছে শহরের শিকার, কাঁটাগাছ আর হারানো জিনিসের কথা। তার বিবরণ আছে ২০:৫২-এর আলোচনায়, আর সেই দিনের ওই মুহূর্তের কথা ৯০:২-এ। এখানে দুটি বিষয় খেয়াল করার মতো। নবী ﷺ বলেননি যে কুরাইশ হাতিকে থামিয়েছিল। তিনি বলেছেন, আল্লাহ আটকে দিয়েছেন। আর কথাটা তিনি মনে করিয়ে দিলেন নিজের বিজয়ের দিনে। সেই সঙ্গেই জানিয়ে দিলেন, এ অনুমতি ছিল এক মুহূর্তের, আর তা কখনো ফিরে আসবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "From Straw to Quraysh",
+          "bn": "খড়ের পরেই কুরাইশের নাম"
+        },
+        "p": [
+          {
+            "en": "The next surah opens with li-ilafi Quraysh, for the ilaf of Quraysh, and some tied that 'for' to this very verse. At-Tabari, on 106:1, reports a Basran grammarian who made it depend on fa-ja'alahum ka-'asfin ma'kul, and al-Baghawi gives az-Zajjaj's sense: He made them like eaten 'asf for the ilaf of Quraysh. In at-Tabari's report from Ibn Zayd, Allah did this so as not to break up their attachment and unity. At-Tabari himself prefers another reading, and the reflection on 106:3 gives his argument that each surah is complete in itself.",
+            "bn": "পরের সূরা শুরু হয় লিঈলাফি কুরাইশ দিয়ে, কুরাইশের ঈলাফের জন্য। এই 'জন্য' কথাটিকে কেউ কেউ জুড়েছেন ঠিক এই আয়াতের সঙ্গে। ১০৬:১-এ তাবারী বসরার এক ব্যাকরণবিদের কথা আনেন, যিনি একে যুক্ত করেছেন ফাজাআলাহুম কাআসফিম মাকূলের সঙ্গে। বাগাভী যাজ্জাজের দেওয়া অর্থটি আনেন: কুরাইশের ঈলাফের জন্যই তিনি তাদের খেয়ে ফেলা আসফের মতো করে দিলেন। তাবারীতে ইবন যায়দের বর্ণনায় আল্লাহ এটা করেছেন, যাতে কুরাইশের পারস্পরিক টান আর ঐক্য ভেঙে না যায়। তাবারী নিজে অন্য অর্থ পছন্দ করেন। দুটি সূরার প্রতিটিই যে নিজে নিজে পূর্ণ, তাঁর সেই যুক্তি আছে ১০৬:৩-এর আলোচনায়।"
+          },
+          {
+            "en": "Al-Qurtubi ends with Ibn Ishaq. When Allah turned the Abyssinians back from Makkah, the Arabs honoured Quraysh and called them the people of Allah: He fought for them and spared them the burden of their enemy. That was a favour from Allah upon them, he says. Ma'arif al-Qur'an follows the favour onto the roads, where Quraysh could travel untouched while other caravans feared robbers, and on to the next surah, which asks them to thank Allah and worship Him alone. They had won no battle. The safety was given to them, and it came with a request.",
+            "bn": "কুরতুবী শেষ করেন ইবন ইসহাকের কথা দিয়ে। আল্লাহ হাবশিদের মক্কা থেকে ফিরিয়ে দিলে আরবেরা কুরাইশকে সম্মান করতে লাগল। বলল, এরা আল্লাহর লোক। আল্লাহ এদের হয়ে লড়েছেন, শত্রুর ঝামেলা থেকে এদের বাঁচিয়েছেন। ইবন ইসহাকের ভাষায়, এটা ছিল তাদের উপর আল্লাহর নিয়ামত। মাআরিফুল কুরআন সেই নিয়ামতের পিছু পিছু পথে নামে। অন্য কাফেলা ডাকাতের ভয়ে থাকত, আর কুরাইশ চলত নিরাপদে। সেখান থেকে তা যায় পরের সূরায়, যা তাদের ডাকে আল্লাহর শুকরিয়া আদায় করতে আর একমাত্র তাঁরই ইবাদত করতে। তারা কোনো যুদ্ধ জেতেনি। নিরাপত্তাটা তাদের দেওয়া হয়েছিল, আর তার সঙ্গে এসেছিল একটি দাবিও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only One Doer in the Verse",
+          "bn": "এ আয়াতে কাজটি একজনেরই"
+        },
+        "p": [
+          {
+            "en": "This has to be said plainly. The verse describes what became of one army, Abraha's as the reports name it, which marched to destroy one House. It licenses nothing against any living person or community, not against Abyssinians or Ethiopians and not against Christians. It gives nobody leave to call others straw, to wish this end on them, or to read it into someone's illness or loss. Nor does it appoint avengers for the House. In a poem Ibn Kathir quotes, 'Abdullah ibn az-Zib'ara (RA) says of Makkah that Allah, above His servants, upholds it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি জানায় একটি বাহিনীর পরিণতি। বর্ণনা অনুযায়ী সেটি আবরাহার বাহিনী, যা একটি ঘর ধ্বংস করতে এসেছিল। আজকের কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। হাবশি বা ইথিওপীয়দের বিরুদ্ধে নয়, খ্রিস্টানদের বিরুদ্ধেও নয়। কাউকে খড়কুটো বলার, কারও এমন পরিণতি চাওয়ার, কিংবা কারও অসুখ বা ক্ষতির মধ্যে এই শাস্তি খোঁজার অধিকার এ আয়াত কাউকে দেয় না। আল্লাহর ঘরের হয়ে প্রতিশোধ নেওয়ার দায়িত্বও কাউকে দেয় না। ইবন কাসীরের আনা এক কবিতায় আবদুল্লাহ ইবনুয যিবা'রা (রাঃ) মক্কা সম্পর্কে বলেন, বান্দাদের উপর থেকে আল্লাহই একে টিকিয়ে রাখেন।"
+          },
+          {
+            "en": "What stays with a reader is a field after the harvest. The grain has gone, and what is light is left to the wind. Power can look like grain and turn out to be husk: an elephant, a plan, a name that frightens people. The surah began by asking about what your Lord did, and here the answer ends. Someone small, facing something large, may find comfort in it. It can also be turned round as a question to oneself: of all that I am gathering, how much would be left if the wind came?",
+            "bn": "পাঠকের মনে থেকে যায় ফসল তোলার পরের একটা মাঠ। দানা চলে গেছে, যা হালকা তা পড়ে আছে বাতাসের হাতে। ক্ষমতাকে অনেক সময় দানার মতো দেখায়, পরে বোঝা যায় সে ছিল খোসা। হতে পারে তা একটা হাতি, একটা ফন্দি, কিংবা এমন কোনো নাম যা শুনে মানুষ ভয় পায়। সূরাটি শুরু হয়েছিল এই প্রশ্নে যে তোমার রব কী করেছিলেন, আর উত্তর শেষ হলো এখানে। বিশাল কিছুর সামনে দাঁড়ানো ছোট মানুষ এতে সান্ত্বনা পেতে পারে। আবার প্রশ্নটা নিজের দিকেও ফেরানো যায়: আমি যা কিছু জমাচ্ছি, বাতাস এলে তার কতটুকু টিকবে?"
+          }
+        ]
+      }
+    ]
   }
 });
