@@ -8695,6 +8695,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "21:90": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Verbs of Reply",
+          "bn": "সাড়ার তিনটি ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-stajabna lahu wa-wahabna lahu Yahya wa-aslahna lahu zawjah: so We answered him, gave him Yahya, and set his wife right for him. The call itself is in 21:89, and the reflection there follows it phrase by phrase. This one stays with the reply, and with the portrait that comes after it. Three verbs carry the reply, We answered, We gave, We set right, and each is followed by the same small word, lahu, to him or for him. One old man's call is met three times over.",
+            "bn": "ফাসতাজাবনা লাহু ওয়া ওয়াহাবনা লাহু ইয়াহইয়া ওয়া আসলাহনা লাহু যাওজাহ: তখন আমি তার ডাকে সাড়া দিলাম, তাকে ইয়াহইয়া দান করলাম, আর তার জন্য তার স্ত্রীকে ঠিক করে দিলাম। ডাকটা আছে ২১:৮৯ আয়াতে, সেখানকার আলোচনায় তার প্রতিটি অংশ ধরে ধরে কথা হয়েছে। এখানে আমরা থাকব সাড়া নিয়ে, আর তার পরে আঁকা মানুষগুলোর ছবি নিয়ে। সাড়ায় ক্রিয়া তিনটি: সাড়া দিলাম, দান করলাম, ঠিক করে দিলাম। প্রতিটির পরে একই ছোট্ট শব্দ, লাহু, তাকে বা তার জন্য। এক বৃদ্ধের একটি ডাক, জবাব এল তিনবার।"
+          },
+          {
+            "en": "The commentators fill in the gift briefly. At-Tabari says Allah answered the supplication of Zakariyya (AS) and gave him Yahya (AS) as a child and as an heir to inherit from him. The Muyassar adds that this came in old age. As-Sa'di pauses over the son: the noble prophet for whom Allah had made no sami before. That word comes from 19:7, and the reflection on that verse weighs its meaning, someone of the same name or someone like him.",
+            "bn": "দানটির কথা মুফাসসিররা অল্প কথায় বলেন। তাবারী বলেন, আল্লাহ যাকারিয়্যা (আঃ)-এর দোয়া কবুল করলেন এবং তাঁকে ইয়াহইয়া (আঃ)-কে দিলেন সন্তান হিসেবে, আর এমন ওয়ারিস হিসেবে যিনি তাঁর উত্তরাধিকারী হবেন। মুয়াসসার যোগ করে, এ দান এসেছিল বার্ধক্যে। সা'দী একটু থামেন ছেলেটির কথায়: সেই সম্মানিত নবী, যাঁর আগে আল্লাহ কাউকে তাঁর সামিয়্য করেননি। শব্দটা ১৯:৭ আয়াতের। এর মানে একই নামের কেউ, নাকি তাঁর মতো কেউ, সে আলোচনা আছে ওই আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ibn Abbas on Both Sides",
+          "bn": "দুই মতেই ইবন আব্বাস"
+        },
+        "p": [
+          {
+            "en": "What was set right? The reflection on 21:89 lays out the two answers: she had been barren and was made able to bear, or it was her character that Allah made beautiful. Worth adding is how the names fall. Ibn 'Abbas (RA) appears on both sides. Ibn Kathir reports from him, Mujahid and Sa'id ibn Jubayr that she did not bear children and then she did. Al-Qurtubi gives him, together with 'Ata', the reading about character. At-Tabari, through Ibn Jurayj, has another wording from him: We gave him her child.",
+            "bn": "কী ঠিক করে দেওয়া হলো? ২১:৮৯ আয়াতের আলোচনায় দুটি উত্তর এসেছে: তিনি বন্ধ্যা ছিলেন, পরে সন্তান ধারণের সামর্থ্য পেলেন; অথবা আল্লাহ তাঁর স্বভাবকে সুন্দর করে দিলেন। এখানে দেখার মতো বিষয় হলো, কোন মত কার নামে এসেছে। ইবন আব্বাস (রাঃ)-এর নাম পাওয়া যায় দুদিকেই। ইবন কাসীর তাঁর থেকে, মুজাহিদ ও সাঈদ ইবন জুবাইর থেকে বর্ণনা করেন যে তাঁর সন্তান হতো না, পরে হলো। কুরতুবী আতার সঙ্গে তাঁরই নামে দেন স্বভাবের মতটি। আর তাবারী ইবন জুরাইজের সূত্রে তাঁর আরেকটি কথা আনেন: আমি তাকে সেই স্ত্রীর সন্তান দান করলাম।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both say that most commentators took the first reading, and Ibn Kathir finds it the more apparent from the context. At-Tabari declines to narrow the phrase, and his reason is a rule of reading. Allah did not single out one meaning in His Book, nor on the tongue of His Messenger, nor did He set up a sign pointing to one; so the words stay general until something comes that must be accepted. Where the text is wide, he leaves it wide. His sentence also concedes that nothing from the Prophet ﷺ settles the detail.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই বলেন, অধিকাংশ মুফাসসির প্রথম মতটি নিয়েছেন। ইবন কাসীরের কাছেও আগে-পরের কথা থেকে সেটিই বেশি স্পষ্ট। তাবারী কথাটাকে ছোট করে আনতে রাজি নন, আর তাঁর কারণটা আসলে তাফসীরের এক নিয়ম। আল্লাহ তাঁর কিতাবে কোনো একটি অর্থকে আলাদা করে দেননি, তাঁর রাসূলের মুখেও নয়, কোনো একটির দিকে ইশারা করে এমন দলিলও রাখেননি। তাই মেনে নেওয়া জরুরি এমন কিছু না আসা পর্যন্ত কথাটা ব্যাপকই থাকবে। আয়াত যেখানে প্রশস্ত, তিনি সেখানে প্রশস্তই রাখেন। এ থেকে এটাও বোঝা যায়, খুঁটিনাটি ঠিক করে দেয় এমন কিছু নবী ﷺ থেকে আসেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Her Place in the Praise",
+          "bn": "প্রশংসায় তাঁরও জায়গা"
+        },
+        "p": [
+          {
+            "en": "Innahum kanu: indeed they used to. Who are they? At-Tabari answers: those We have named, meaning Zakariyya (AS), his wife and Yahya (AS). Al-Baghawi says the prophets named in this surah. Al-Qurtubi puts that view first and records the household as a second one. As-Sa'di also reads it widely: after mentioning these prophets and messengers one by one, Allah praised them all together. On one reading the sentence closes a family's story; on the other it gathers up a long roll of prophets. Both readings stand.",
+            "bn": "ইন্নাহুম কানূ: নিশ্চয়ই তারা ছিল। এই তারা কারা? তাবারীর জবাব: যাদের নাম আমি নিলাম, অর্থাৎ যাকারিয়্যা (আঃ), তাঁর স্ত্রী ও ইয়াহইয়া (আঃ)। বাগাভী বলেন, এ সূরায় যে নবীদের নাম এসেছে, তাঁরা। কুরতুবী এই মতটি আগে রাখেন, পরিবারের মতটি আনেন দ্বিতীয় হিসেবে। সা'দীও ব্যাপক অর্থ নেন: এই নবী-রাসূলদের কথা একে একে বলার পর আল্লাহ সবার প্রশংসা করলেন একসঙ্গে। এক পাঠে বাক্যটি একটি পরিবারের কাহিনির শেষ কথা, অন্য পাঠে নবীদের দীর্ঘ তালিকার সারকথা। দুটি মতই বহাল থাকে।"
+          },
+          {
+            "en": "An early voice speaks for the household. Ibn Kathir relays from Ibn Abi Hatim, with its chain, a sermon of Abu Bakr (RA): \"I counsel you to fear Allah, to praise Him as He deserves, to mix longing with dread, and to join insistence to asking, for Allah, Mighty and Majestic, praised Zakariyya and the people of his household\" (our translation). The sermon then quotes this verse from innahum to its end. These are a Companion's words, not a hadith of the Prophet ﷺ, and Ibn Kathir passes no judgement on the chain.",
+            "bn": "পরিবারের মতটির পক্ষে পুরোনো একটি কণ্ঠও আছে। ইবন কাসীর ইবন আবী হাতিম থেকে সনদসহ আবু বকর (রাঃ)-এর এক খুতবা আনেন: \"আমি তোমাদের উপদেশ দিচ্ছি, আল্লাহকে ভয় করো, তিনি যেমন প্রশংসার হকদার তেমন প্রশংসা করো, আশার সঙ্গে ভয় মেশাও, আর চাওয়ার সঙ্গে যোগ করো নাছোড় মিনতি। কারণ আল্লাহ আযযা ওয়া জাল্লা যাকারিয়্যা ও তাঁর ঘরের মানুষদের প্রশংসা করেছেন\" (আমাদের অনুবাদ)। এরপর খুতবায় এ আয়াতের ইন্নাহুম থেকে শেষ পর্যন্ত আসে। কথাগুলো একজন সাহাবীর, নবী ﷺ-এর হাদীস নয়। সনদ নিয়ে ইবন কাসীর কোনো মন্তব্য করেননি।"
+          },
+          {
+            "en": "On that reading, the woman mentioned in the first half of the verse is praised in the second. She too hastened to good, called on Allah and was humble before Him. That ought to shape how she is spoken of. The verse names no fault of hers, and the view about her character is a reported opinion, not a charge to repeat. Nor does the verse license anyone to blame a wife for a childless marriage, or to treat a woman as something to be mended. What it records is a kindness Allah did to both of them.",
+            "bn": "এ পাঠ নিলে আয়াতের প্রথম অংশে যে নারীর কথা, দ্বিতীয় অংশে তাঁরও প্রশংসা। তিনিও ভালো কাজে ছুটতেন, আল্লাহকে ডাকতেন, তাঁর সামনে বিনীত থাকতেন। তাঁর কথা বলার সময় এটা মনে রাখা দরকার। আয়াত তাঁর কোনো দোষের নাম নেয় না। স্বভাবের মতটি বর্ণিত একটি অভিমত, বলে বেড়ানোর মতো অভিযোগ নয়। সংসারে সন্তান না এলে স্ত্রীকে দোষ দেওয়ার অনুমতিও এ আয়াত কাউকে দেয় না, কোনো নারীকে মেরামতের জিনিস ভাবারও নয়। আয়াতে আছে দুজনেরই প্রতি আল্লাহর এক অনুগ্রহের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Early, and Also Whole",
+          "bn": "আগে আগে, আবার পুরোপুরি"
+        },
+        "p": [
+          {
+            "en": "The first thing said of them is yusari'una fi al-khayrat, they used to hasten in good deeds. Ibn Kathir explains it as works that bring one near to Allah and acts of obedience; at-Tabari, as hastening in obedience to Us and in doing what brings them close to Us. The Muyassar has them prompt toward every good. The same words praise believers in 3:114 and 23:61, while the reflection on 5:62 shows the same verb turned toward sin. What is praised here is the direction they run in.",
+            "bn": "তাদের সম্পর্কে প্রথম কথা, ইউসারিঊনা ফিল খাইরাত: তারা ভালো কাজে দ্রুত ছুটত। ইবন কাসীরের ব্যাখ্যায় এ হলো আল্লাহর নৈকট্য আনে এমন আমল আর আনুগত্যের কাজ। তাবারীর ভাষায়, আমার আনুগত্যে এবং যা তাদের আমার কাছে আনে তা করায় তারা দ্রুত ছিল। মুয়াসসার বলে, প্রতিটি কল্যাণের দিকেই তারা এগিয়ে যেত। একই শব্দে মুমিনদের প্রশংসা আছে ৩:১১৪ ও ২৩:৬১ আয়াতে। আর ৫:৬২ আয়াতের আলোচনায় দেখা যায়, একই ক্রিয়া গুনাহের দিকেও ছোটে। এখানে প্রশংসা ছোটার দিকটার।"
+          },
+          {
+            "en": "As-Sa'di draws the fullest picture. They go to good deeds promptly, he says, and do them in their most excellent times; they complete them in the manner that is fitting; and they leave no virtue they are able to do without seizing the chance for it. So this haste is not carelessness. The deed is early, and it is also whole. His words about ability matter too: the race is run with the strength a person actually has, which leaves room in it for the old, the ill and the tired. The reflection on 2:148 takes the theme of racing further.",
+            "bn": "সবচেয়ে ভরা ছবিটা আঁকেন সা'দী। তিনি বলেন, তারা ভালো কাজে দেরি করে না, সবচেয়ে উত্তম সময়ে তা করে, যেভাবে করা উচিত সেভাবেই পূর্ণ করে, আর সাধ্যে আছে এমন কোনো ফযীলতের সুযোগ এলে তা হাতছাড়া করে না। এই দ্রুততা তাই তাড়াহুড়ো নয়। কাজটা আগে আগে হয়, আবার পুরোপুরিও হয়। সাধ্যের কথাটাও খেয়াল করার মতো। যার যতটুকু শক্তি, ততটুকু নিয়েই এ দৌড়। বৃদ্ধ, অসুস্থ আর ক্লান্ত মানুষেরও এখানে জায়গা আছে। ভালো কাজে প্রতিযোগিতার কথা আরও আছে ২:১৪৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Raghab Beside Rahab",
+          "bn": "রাগাবের পাশেই রাহাব"
+        },
+        "p": [
+          {
+            "en": "Wa-yad'unana raghaban wa-rahaban: and they call on Us in longing and in dread. The roots of these two words meet in no other verse of the Qur'an. Al-Baghawi glosses them plainly, longing for Allah's mercy and fear of His punishment. Sufyan ath-Thawri, in Ibn Kathir, says: longing for what is with Us, and dread of what is with Us. Both feelings, in his wording, face the same way. Ibn Zayd's remark that neither should part from the other is told under 21:89, and 17:57 and 32:16 have their own reflections on hope and fear held together.",
+            "bn": "ওয়া ইয়াদঊনানা রাগাবান ওয়া রাহাবান: আর তারা আমাকে ডাকত আশা নিয়ে, ভয় নিয়ে। এই দুই শব্দের ধাতু কুরআনের আর কোনো আয়াতে একসঙ্গে আসেনি। বাগাভী সহজ করে বলেন, আল্লাহর রহমতের আশা আর তাঁর আযাবের ভয়। ইবন কাসীর সুফিয়ান সাওরীর কথা আনেন: আমার কাছে যা আছে তার আশা, আর আমার কাছে যা আছে তার ভয়। তাঁর কথায় দুই অনুভূতিরই মুখ একই দিকে। একটি যেন অন্যটিকে ছেড়ে না যায়, ইবন যায়দের এ কথা এসেছে ২১:৮৯ আয়াতে। আশা আর ভয়কে একসঙ্গে ধরে রাখার আলোচনা আছে ১৭:৫৭ ও ৩২:১৬ আয়াতেও।"
+          },
+          {
+            "en": "What kind of calling is it? At-Tabari takes it as worship, and supports this with the words of Ibrahim (AS) in 19:48, where he leaves what his people call on besides Allah and says he will call on his Lord. As-Sa'di keeps it as asking: they ask Us for the things longed for, the good of this world and the next, and seek refuge with Us from the things dreaded, the harms of both. They do so, he adds, longing and dreading, not heedless, not distracted, and not presuming on their standing.",
+            "bn": "এ ডাক কেমন ডাক? তাবারী একে ধরেন ইবাদত অর্থে। দলিল দেন ১৯:৪৮ আয়াতে ইবরাহীম (আঃ)-এর কথা থেকে, যেখানে তিনি কওমের লোকেরা আল্লাহ ছাড়া যাদের ডাকে তাদের ছেড়ে যাচ্ছেন আর বলছেন, তিনি তাঁর রবকেই ডাকবেন। সা'দী একে চাওয়া অর্থেই রাখেন: দুনিয়া ও আখিরাতের যে কল্যাণ কাম্য, তারা আমার কাছে তা চায়; আর দুই জগতের যে ক্ষতি ভয়ের, তা থেকে আমার কাছে আশ্রয় নেয়। তিনি যোগ করেন, তারা তা করে আশা আর ভয় নিয়ে। তারা গাফেল নয়, আনমনা নয়, নিজেদের মর্যাদার ভরসায় নিশ্চিন্তও নয়।"
+          },
+          {
+            "en": "There is also the question of when. Al-Qurtubi first explains that they turn to Us and call on Us in times of ease and in times of hardship. Then he gives a second view: in their worship they are in both states at once, since longing and dread cling to each other. Ma'arif al-Qur'an offers the same two, and words the second as hoping that Allah will forgive their sins while fearing that their lapses may bring His displeasure. The first view stretches across a lifetime, and the second fits inside a single prayer.",
+            "bn": "কখন ডাকত, সে প্রশ্নও আছে। কুরতুবী প্রথমে বলেন, তারা সুখের সময়েও আমার দিকে ফিরে আমাকে ডাকে, কষ্টের সময়েও। এরপর দ্বিতীয় মত দেন: ইবাদতের সময় তাদের মনে দুটো অবস্থাই একসঙ্গে থাকে, কারণ আশা আর ভয় একে অন্যের সঙ্গে লেগে থাকে। মাআরিফুল কুরআনেও এই দুটি ব্যাখ্যা। দ্বিতীয়টি সেখানে এভাবে এসেছে: আশা যে আল্লাহ গুনাহ মাফ করবেন, আর ভয় যে নিজের ভুলত্রুটি তাঁর অসন্তুষ্টি ডেকে আনতে পারে। প্রথম মতটি ছড়িয়ে আছে গোটা জীবনে, দ্বিতীয়টি এঁটে যায় একটিমাত্র নামাজের ভেতরেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Open Palms Say",
+          "bn": "খোলা হাতের ভাষা"
+        },
+        "p": [
+          {
+            "en": "One early reading places the two words in the hands. Al-Qurtubi reports from Khusayf that raghab is raising the palms toward the sky, and rahab is raising the backs of the hands. He then quotes Ibn 'Atiyya, who explains why. Everyone who calls for help uses his hands. Longing is a request, so it suits it to turn the palm toward the One asked, for the palm is where a gift is placed. Dread is the pushing away of harm, so it suits it to cast that off and shake the hand, as though the thing were being sent away.",
+            "bn": "পুরোনো একটি ব্যাখ্যা শব্দ দুটিকে দেখে হাতের ভঙ্গিতে। কুরতুবী খুসাইফ থেকে বর্ণনা করেন, রাগাব হলো হাতের তালু আকাশের দিকে তোলা, আর রাহাব হলো হাতের পিঠ তোলা। এরপর ইবন আতিয়্যার কথা দিয়ে কারণটা বোঝান। যে মানুষই কাউকে ডাকে, সে হাতের সাহায্য নেয়। আশা মানে চাওয়া, তাই যাঁর কাছে চাওয়া তাঁর দিকে তালু মেলে ধরাই মানায়, কারণ দান তো তালুতেই রাখা হয়। ভয় মানে ক্ষতি ঠেকানো, তাই সেখানে মানায় হাত ঝেড়ে ফেলা, যেন জিনিসটাকে দূরে সরিয়ে দেওয়া হচ্ছে।"
+          },
+          {
+            "en": "Al-Qurtubi goes on to record that people differed over how the hands are held in du'a. He cites at-Tabari's conclusion that the reports do not contradict one another, because the states of supplication differ, and a saying of Ibn 'Abbas (RA) that sorts them: pointing with one finger is sincerity, raising the hands level with the chest is supplication, and raising them above the head with their backs toward the face is earnest entreaty.",
+            "bn": "কুরতুবী এরপর জানান, দোয়ায় হাত কীভাবে রাখা হবে তা নিয়ে মানুষের মত ভিন্ন। তিনি তাবারীর সিদ্ধান্ত আনেন: বর্ণনাগুলো পরস্পরবিরোধী নয়, কারণ দোয়ার অবস্থাই নানা রকম। ইবন আব্বাস (রাঃ)-এর একটি কথায় সেগুলো ভাগ হয়ে যায়: এক আঙুলে ইশারা করা ইখলাস, বুক বরাবর হাত তোলা দোয়া, আর হাতের পিঠ মুখের দিকে রেখে মাথার উপরে তোলা হলো কাকুতি-মিনতি।"
+          },
+          {
+            "en": "A sound report shows that the hands were not always held one way. In Sahih Muslim (895b), from Anas (RA): \"Anas b. Malik reported that the Messenger of Allah (ﷺ) prayed for rain pointing the back of his hands to the sky.\" It concerns the prayer for rain, and neither Muslim nor al-Qurtubi ties it to this verse; it is set here only beside Khusayf's remark. How to hold the hands is a question for the jurists. What the verse itself praises is the longing and the dread, and a person who cannot lift a hand can still bring both.",
+            "bn": "হাত যে সব সময় একভাবে রাখা হতো না, একটি সহীহ বর্ণনায় তা দেখা যায়। সহীহ মুসলিমে (৮৯৫খ) আনাস ইবন মালিক (রাঃ) থেকে এসেছে: \"নবী ﷺ বৃষ্টির জন্য দোয়া করলেন, তখন তিনি তাঁর দুই হাতের পিঠ দিয়ে আকাশের দিকে ইশারা করলেন\" (আমাদের অনুবাদ)। কথাটা বৃষ্টির দোয়ার। মুসলিম বা কুরতুবী কেউই একে এ আয়াতের সঙ্গে জোড়েননি, এখানে তা রাখা হলো শুধু খুসাইফের কথার পাশে। হাত কীভাবে রাখতে হবে, সে প্রশ্ন ফকীহদের। আয়াত প্রশংসা করে আশা আর ভয়ের। যিনি হাত তুলতে পারেন না, তিনিও এ দুটো নিয়ে আসতে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Khashi'in in Many Mouths",
+          "bn": "নানা মুখে খাশিঈন"
+        },
+        "p": [
+          {
+            "en": "The portrait ends with wa-kanu lana khashi'in, and they were humble before Us. Ibn Kathir gathers the early glosses. Ibn 'Abbas (RA): believing in what Allah sent down. Mujahid: truly believers; and from him also, humble. Abu al-'Aliya: fearing. Abu Sinan: khushu' is the fear that clings to the heart and never leaves it. Al-Hasan, Qatada and ad-Dahhak: lowly before Allah. All of these, Ibn Kathir concludes, are near in meaning. Al-Baghawi gives the saying about the clinging fear to Mujahid instead, and from Qatada he has: submissive to Allah's command.",
+            "bn": "ছবিটা শেষ হয় ওয়া কানূ লানা খাশিঈন দিয়ে: আর তারা ছিল আমার সামনে বিনীত। ইবন কাসীর আগের যুগের ব্যাখ্যাগুলো একত্র করেন। ইবন আব্বাস (রাঃ): আল্লাহ যা নাযিল করেছেন তাতে বিশ্বাসী। মুজাহিদ: সত্যিকারের মুমিন; তাঁর থেকে আরেকটি কথা, বিনয়ী। আবুল আলিয়া: ভীত। আবু সিনান: খুশূ হলো অন্তরে লেগে থাকা সেই ভয়, যা কখনো তাকে ছেড়ে যায় না। হাসান, কাতাদা ও দাহহাক: আল্লাহর সামনে নত। ইবন কাসীর শেষে বলেন, সব কথাই কাছাকাছি। বাগাভী অন্তরে লেগে থাকা ভয়ের কথাটি দেন মুজাহিদের নামে, আর কাতাদা থেকে আনেন: আল্লাহর হুকুমের অনুগত।"
+          },
+          {
+            "en": "As-Sa'di says where this humility comes from. They were submissive, lowly and pleading, he writes, and that was because of how completely they knew their Lord. On his account khushu' is less a mood to be worked up than what follows when someone knows whom he is standing before. It also guards the two qualities before it. People who are quick to good can grow proud of their pace, and people who pray much can grow proud of their prayers. The verse closes with neither speed nor words, but with hearts bowed low.",
+            "bn": "এই বিনয় কোথা থেকে আসে, সা'দী তা বলেন। তারা ছিল অনুগত, নত, কাতর, আর এর কারণ তারা নিজেদের রবকে পূর্ণভাবে চিনত। তাঁর কথা ধরলে খুশূ জোর করে আনা কোনো আবেগ নয়। কার সামনে দাঁড়িয়ে আছি, তা জানলে এ ভাব আপনিই আসে। আগের দুটি গুণকেও এটি পাহারা দেয়। যে ভালো কাজে দ্রুত, নিজের গতি নিয়ে তার অহংকার আসতে পারে। যে অনেক দোয়া করে, দোয়া নিয়েও তার অহংকার আসতে পারে। আয়াতের শেষ কথা তাই গতিও নয়, মুখের কথাও নয়, নত হয়ে থাকা অন্তর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Homes Still Waiting",
+          "bn": "যে ঘর এখনো অপেক্ষায়"
+        },
+        "p": [
+          {
+            "en": "If you have longed for a child and none has come, this verse may be hard to read, so it should be said plainly. It tells what Allah gave one prophet and his wife. It does not promise a child to everyone who asks, and it does not say that those without one prayed badly or did too little good. The Qur'an says in 42:50 that Allah makes childless whom He wills, and the reflection there shows that no one's rank follows from it. Asking Allah and seeing a doctor can go together, and so can hope and tears.",
+            "bn": "আপনি যদি সন্তান চেয়ে থাকেন আর তা এখনো না এসে থাকে, এ আয়াত পড়া কঠিন লাগতে পারে। তাই কথাটা সোজাসুজি বলা দরকার। আল্লাহ একজন নবী ও তাঁর স্ত্রীকে কী দিয়েছিলেন, আয়াত তা-ই জানায়। যে চাইবে সে-ই সন্তান পাবে, এমন কথা এখানে নেই। যাঁদের সন্তান নেই তাঁদের দোয়ায় ত্রুটি ছিল বা নেক কাজ কম ছিল, এ কথাও নেই। ৪২:৫০ আয়াতে কুরআন বলে, আল্লাহ যাকে ইচ্ছা নিঃসন্তান রাখেন, আর সেখানকার আলোচনা দেখায়, এতে কারও মর্যাদা বাড়ে-কমে না। আল্লাহর কাছে চাওয়া আর ডাক্তারের কাছে যাওয়া একসঙ্গেই চলে, যেমন চলে আশা আর চোখের পানি।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this story or gives an occasion for the verse. What it leaves is a way of living that waits on no particular gift. Pick one good deed you are able to do today and do it at its best time. In your next du'a, name one thing you long for and one thing you dread, and give Him both. Then stay a moment longer with your head low. And if a couple near you is waiting, let them find you gentle, and not full of questions.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটি এ কাহিনির সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি, আয়াতটির কোনো শানে নুযূলও দেয়নি। যা থেকে যায় তা হলো এমন এক জীবনযাপন, যা বিশেষ কোনো দান পাওয়ার জন্য থেমে থাকে না। আজ সাধ্যে আছে এমন একটা ভালো কাজ বেছে নিন, সবচেয়ে ভালো সময়টায় করুন। পরের দোয়ায় একটা চাওয়া আর একটা ভয়ের কথা নাম ধরে বলুন, দুটোই তাঁর হাতে দিন। তারপর মাথা নত রেখে আর একটু থাকুন। আর কাছের কোনো দম্পতি যদি অপেক্ষায় থাকেন, তাঁরা যেন আপনার কাছে কোমলতা পান, একগাদা প্রশ্ন নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "21:91": {
     "sections": [
       {

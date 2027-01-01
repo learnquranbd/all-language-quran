@@ -76101,6 +76101,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not back a story just because your own people agree on it; whoever sets out to mislead others loses the way himself, and seeing the truth in time is Allah's favour.",
     "lessonBn": "নিজের লোকেরা একমত বলেই কোনো কথায় গলা মেলাবেন না। অন্যকে যে ভুল পথে নিতে চায়, পথ হারায় সে নিজেই। আর সময়মতো সত্যটা দেখতে পাওয়া আল্লাহর অনুগ্রহ।"
+  },
+  "21:90": {
+    "reflectionEn": "The answer comes in three short strokes: We answered him, We gave him Yahya, We set his wife right for him. Then the verse turns from the gift to the people. They used to hasten to good deeds. They used to call on Us in longing and in dread. They were humble before Us. None of these three needs a child, youth or an easy life. I may be living with a request that has not been granted, and this verse makes me no promise about it and lays no blame on me for it. It shows me how people who belonged to Allah spent their days: quick when good was within reach, honest about both hope and fear, and low before Him alone.",
+    "reflectionBn": "সাড়া আসে ছোট ছোট তিনটি কথায়: আমি তার ডাকে সাড়া দিলাম, তাকে ইয়াহইয়া দিলাম, তার জন্য তার স্ত্রীকে ঠিক করে দিলাম। এরপর আয়াত দান থেকে চোখ ফেরায় মানুষগুলোর দিকে। তারা ভালো কাজে দ্রুত ছুটত। তারা আশা আর ভয় নিয়ে আমাকে ডাকত। তারা আমার সামনে বিনীত ছিল। এই তিনটির কোনোটির জন্যই সন্তান, যৌবন বা নির্ঝঞ্ঝাট জীবন লাগে না। আমার কোনো চাওয়া হয়তো এখনো পূরণ হয়নি। এ আয়াত সে বিষয়ে আমাকে কোনো কথা দেয় না, আবার আমার উপর কোনো দোষও চাপায় না। শুধু দেখায়, আল্লাহর আপন মানুষগুলোর দিন কেমন কাটত: ভালো কাজ নাগালে এলে দেরি নেই, আশা আর ভয় কোনোটাই লুকানো নেই, আর মাথা নত কেবল তাঁরই সামনে।",
+    "pointsEn": [
+      "Which good deed is within my reach today that I keep moving to a better week?",
+      "When I make du'a, do I bring Allah both what I long for and what I dread, or only one of them?",
+      "Do I call on Allah in easy days with the same need I show in hard ones?",
+      "Have my questions or advice ever made a couple without children feel judged, and what could I say or leave unsaid next time?",
+      "When I am quick to do good, does it leave me humbler, or pleased with my own speed?"
+    ],
+    "pointsBn": [
+      "আজই নাগালে আছে এমন কোন ভালো কাজটা আমি বারবার সুবিধামতো কোনো সপ্তাহের জন্য তুলে রাখছি?",
+      "দোয়ায় কি আমি আল্লাহর কাছে আমার চাওয়া আর আমার ভয়, দুটোই নিয়ে যাই, নাকি শুধু একটা?",
+      "কঠিন দিনে যতটা কাতর হয়ে আল্লাহকে ডাকি, সহজ দিনেও কি ততটা ডাকি?",
+      "আমার কোনো প্রশ্ন বা পরামর্শে নিঃসন্তান কোনো দম্পতির কি মনে হয়েছে তাঁদের বিচার করা হচ্ছে? পরের বার কী বলব, আর কী না বলাই ভালো?",
+      "ভালো কাজে এগিয়ে গেলে আমি কি আরও বিনীত হই, নাকি নিজের গতি দেখে নিজেই খুশি হই?"
+    ],
+    "lessonEn": "Whatever you are still waiting for, be quick to the good within your reach, bring Allah both your hope and your fear, and stay humble before Him.",
+    "lessonBn": "যা-ই পাওয়ার অপেক্ষায় থাকুন, নাগালের ভালো কাজে দেরি করবেন না, আশা আর ভয় দুটোই আল্লাহর কাছে নিয়ে যান, আর তাঁর সামনে বিনীত থাকুন।"
   }
 };
 
