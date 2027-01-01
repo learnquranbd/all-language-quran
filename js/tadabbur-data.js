@@ -74583,6 +74583,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do the next right thing Allah has placed in your hands, even while you are afraid, and leave with Him the outcome that no hand of yours can hold.",
     "lessonBn": "ভয় থাকলেও আল্লাহ আপনার হাতে যে পরের ঠিক কাজটা দিয়েছেন, সেটা করুন। আর যে ফলাফল আপনার হাতে ধরে রাখার নয়, তা তাঁর কাছে ছেড়ে দিন।"
+  },
+  "7:86": {
+    "reflectionEn": "Some harm is done by people who never leave their seats. In Madyan they sat where others had to pass: threatening them, turning believers back, and hoping the straight way could be made to look crooked. Shu'ayb (AS) tells them to get up. Then he asks two things of them: remember that you were few and Allah made you many, and look at how the corrupters ended. Their numbers were a gift, and they were spending the gift on blocking others. I may never have stopped a traveller, yet people do pass me on their way to something good: a prayer, a lesson, a fresh start. What do they meet when they reach me: a hand, a shrug, or a reason to turn back?",
+    "reflectionBn": "কিছু মানুষ জায়গা থেকে না নড়েই অন্যের ক্ষতি করে। মাদইয়ানে তারা বসত ঠিক সেখানে, যেখান দিয়ে অন্যদের যেতেই হতো। তারা ভয় দেখাত, ঈমানদারদের ফিরিয়ে দিত, আর চাইত সোজা পথটা যেন বাঁকা দেখায়। শু'আয়ব (আঃ) তাদের সেখানে বসতে মানা করলেন। তারপর দুটি কাজ করতে বললেন: মনে করো, তোমরা অল্প ছিলে, আল্লাহ তোমাদের অনেক করেছেন। আর দেখো, বিপর্যয় সৃষ্টিকারীদের শেষটা কেমন হয়েছিল। সংখ্যাটা ছিল আল্লাহর দান, অথচ সেই দান তারা খরচ করছিল অন্যের পথ আটকাতে। আমি হয়তো কোনো পথিককে কখনো থামাইনি। তবু ভালো কিছুর দিকে যেতে যেতে মানুষ আমার পাশ দিয়ে যায়: কেউ নামাযে, কেউ কিছু শিখতে, কেউ নতুন করে শুরু করতে। আমার কাছে এসে তারা কী পায়? বাড়ানো হাত, উদাসীনতা, নাকি ফিরে যাওয়ার অজুহাত?",
+    "pointsEn": [
+      "Who has to pass through me to reach something good, and do I make that passage easier or harder?",
+      "Have I ever warned someone away from a good step because it unsettled me, and called it advice?",
+      "When I describe a believer's effort to others, do I describe it straight, or do I add the bend myself?",
+      "What do I have plenty of now that I once had little of, and whom does it serve?",
+      "Is there a place, a shared space or a conversation that people avoid because of how I behave there?"
+    ],
+    "pointsBn": [
+      "ভালো কিছুতে পৌঁছাতে কাকে আমার হাত হয়ে যেতে হয়? আমি কি তার যাওয়াটা সহজ করি, নাকি কঠিন?",
+      "নিজের অস্বস্তির কারণে কাউকে কি কখনো ভালো পদক্ষেপ থেকে ফিরিয়েছি, আর তার নাম দিয়েছি পরামর্শ?",
+      "কোনো ঈমানদারের চেষ্টার কথা অন্যকে বলার সময় আমি কি সোজা করে বলি, নাকি বাঁকটা নিজেই জুড়ে দিই?",
+      "একসময় যা আমার অল্প ছিল, এখন তার কোনটা অনেক হয়েছে? তা কার কাজে লাগছে?",
+      "এমন কোনো জায়গা, আড্ডা বা আলাপ কি আছে, যা মানুষ আমার আচরণের কারণেই এড়িয়ে চলে?"
+    ],
+    "lessonEn": "Do not be the one people must get past to reach what is good; whatever strength Allah has given you, use it to clear the way, not to guard it against others.",
+    "lessonBn": "ভালোর পথে মানুষকে যেন আপনাকে ডিঙিয়ে যেতে না হয়। আল্লাহ যে শক্তি দিয়েছেন, তা দিয়ে পথ আটকাবেন না, পথ পরিষ্কার করুন।"
   }
 };
 

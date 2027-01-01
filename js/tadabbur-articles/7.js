@@ -8535,6 +8535,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:86": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Scales to the Streets",
+          "bn": "দাঁড়িপাল্লা থেকে রাস্তায়"
+        },
+        "p": [
+          {
+            "en": "Shu'ayb (AS) is still speaking to Madyan. In 7:85 he called them to worship Allah alone and to stop shorting people in the market; the reflection on that verse follows him there. Now he leaves the scales and turns to the roads. The verse has twenty-four Arabic words and a simple build: one prohibition, do not sit, with three verbs describing what the sitting was for, threatening, turning away and seeking crookedness. Then come two commands that work on the mind: remember, and look.",
+            "bn": "শু'আয়ব (আঃ) এখনো মাদইয়ানবাসীর সঙ্গেই কথা বলছেন। ৭:৮৫ আয়াতে তিনি তাদের এক আল্লাহর ইবাদতে ডেকেছেন আর বাজারে মানুষকে ঠকাতে মানা করেছেন, সে আলোচনা ওই আয়াতের লেখায় আছে। এবার তিনি দাঁড়িপাল্লা ছেড়ে রাস্তার কথায় এলেন। আয়াতে চব্বিশটি আরবি শব্দ, গড়নটা সহজ। নিষেধ একটি: বসো না। কেন তারা বসত, তা জানায় তিনটি ক্রিয়া: ভয় দেখানো, ফিরিয়ে দেওয়া আর বক্রতা খোঁজা। এরপর আসে মনকে নাড়া দেওয়া দুটি আদেশ: মনে করো, আর দেখো।"
+          },
+          {
+            "en": "Wa-la taq'udu bi-kulli sirat: and do not sit on every path. At-Tabari gives plain synonyms: do not sit down on any road, for sirat is a road. He adds a note on the small word bi. Arabic would also allow fi, in every path, because a road is not one fixed spot; people say he sat for him at a place, on a place, or in a place. As-Sa'di narrows the picture to the roads that many people travel. They had chosen the spots where others could not help but pass.",
+            "bn": "ওয়ালা তাক'উদূ বিকুল্লি সিরাত: আর প্রতিটি পথে বসো না। তাবারী সহজ প্রতিশব্দ দেন: কোনো রাস্তায় বসে থেকো না, কারণ সিরাত মানে রাস্তা। ছোট্ট 'বি' অব্যয়টি নিয়েও তিনি কথা বলেন। আরবিতে এখানে 'ফী' বললেও চলত, কারণ রাস্তা কোনো একটা নির্দিষ্ট জায়গা নয়। আরবরা কারও অপেক্ষায় বসার কথা বলতে তিন রকম অব্যয়ই ব্যবহার করে। সা'দী ছবিটা আরেকটু নির্দিষ্ট করেন: যেসব রাস্তায় মানুষের চলাচল বেশি। অর্থাৎ তারা বেছে নিয়েছিল এমন জায়গা, যেখান দিয়ে না গিয়ে উপায় ছিল না।"
+          },
+          {
+            "en": "The same surah has already used this verb beside this noun. In 7:16 Iblis vows to sit on Allah's straight path to waylay human beings, and the reflection on that verse explains his vow. None of the commentaries read here joins the two verses, so the comparison is our own. Still, there is an echo: what the enemy of mankind promised to do, people can be found doing to one another.",
+            "bn": "এই সূরাতেই এর আগে একই ক্রিয়া আর একই বিশেষ্য পাশাপাশি এসেছে। ৭:১৬ আয়াতে ইবলিস শপথ করে, মানুষকে ধরতে সে আল্লাহর সরল পথে বসে থাকবে। সেই শপথের ব্যাখ্যা ওই আয়াতের আলোচনায় আছে। এখানে পড়া তাফসীরগুলোর কোনোটি এ দুই আয়াতকে মেলায়নি, তাই তুলনাটা আমাদের নিজেদের। তবু একটা প্রতিধ্বনি শোনা যায়। মানুষের শত্রু যা করবে বলে কথা দিয়েছিল, মানুষই তা মানুষের সঙ্গে করছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Answers About the Sitting",
+          "bn": "কেন বসত, তিনটি উত্তর"
+        },
+        "p": [
+          {
+            "en": "The first answer is that they sat there to stop people reaching the prophet. At-Tabari explains that they threatened believers with killing, and that they waited, as has been reported, on the road of anyone who set out to Shu'ayb (AS) to believe in him. He relates this sense from Ibn 'Abbas (RA), Qatada and as-Suddi. Another report from Ibn 'Abbas (RA) gives their words to passers-by: Shu'ayb is a liar, so do not let him turn you from your religion. Al-Qurtubi compares it to what Quraysh did with the Prophet ﷺ.",
+            "bn": "প্রথম উত্তর: নবীর কাছে মানুষের যাওয়া ঠেকাতেই তারা বসত। তাবারী বলেন, তারা ঈমানদারদের হত্যার ভয় দেখাত। বর্ণনা অনুযায়ী, কেউ ঈমান আনার ইচ্ছায় শু'আয়ব (আঃ)-এর দিকে রওনা হলে তার রাস্তায় তারা বসে থাকত। এই অর্থ তিনি ইবন আব্বাস (রাঃ), কাতাদা ও সুদ্দী থেকে বর্ণনা করেন। ইবন আব্বাস (রাঃ)-এর আরেক বর্ণনায় পথচারীদের বলা তাদের কথাটাও আছে: শু'আয়ব মিথ্যাবাদী, সে যেন তোমাদের দ্বীন থেকে তোমাদের সরিয়ে না দেয়। কুরতুবী এর তুলনা দেন নবী ﷺ-এর সঙ্গে কুরাইশের আচরণের।"
+          },
+          {
+            "en": "The second answer is robbery. Al-Qurtubi gives it from Abu Hurayrah (RA): the verse forbids cutting the road and seizing people's goods, and that was something they used to do. Ibn Kathir explains the threat in the same direction, that they threatened to kill people who would not hand over their wealth, and al-Muyassar words it almost identically. On this answer the victim need not be a believer; anyone with something worth taking could be stopped.",
+            "bn": "দ্বিতীয় উত্তর: ডাকাতি। কুরতুবী এটি আবু হুরায়রা (রাঃ) থেকে আনেন। আয়াতটি পথ কাটা আর মানুষের মাল ছিনিয়ে নেওয়া নিষেধ করছে, আর এ কাজ তারা করত। ইবন কাসীরও হুমকির ব্যাখ্যা দেন এদিকেই: সম্পদ না দিলে তারা মানুষকে মেরে ফেলার ভয় দেখাত। মুয়াসসারের ভাষা প্রায় হুবহু এক। এই উত্তরে ভুক্তভোগীকে ঈমানদার হতেই হবে, এমন নয়। যার কাছে নেওয়ার মতো কিছু আছে, তাকেই থামানো হতে পারত।"
+          },
+          {
+            "en": "The third answer is a toll. As-Suddi, in a second report from him, says they were 'ashsharun, men who took a cut from those who passed, and at-Tabari, al-Baghawi, Ibn Kathir and al-Qurtubi all carry it. Al-Qurtubi finds support for it nearby: the speech has just forbidden cheating over measures, weights and people's goods, so money is already the subject. He likens them to people of his own day who took by force payments the Shari'ah did not require, and he counts that among the gravest sins.",
+            "bn": "তৃতীয় উত্তর: জোর করে আদায় করা মাশুল। সুদ্দী থেকে আসা আরেক বর্ণনায় তিনি বলেন, তারা ছিল আশশারূন, অর্থাৎ পথচারীর কাছ থেকে ভাগ আদায়কারী। তাবারী, বাগাভী, ইবন কাসীর ও কুরতুবী সবাই কথাটা এনেছেন। কুরতুবী কাছেই এর সমর্থন খুঁজে পান। একটু আগেই মাপ, ওজন আর মানুষের জিনিসে ঠকানো নিষেধ করা হয়েছে, তাই কথা চলছিল মালসম্পদ নিয়েই। তিনি এদের তুলনা করেন নিজের যুগের সেসব লোকের সঙ্গে, যারা শরীয়ত যা আবশ্যক করেনি তা জোর করে আদায় করত। এ কাজকে তিনি সবচেয়ে বড় গুনাহগুলোর মধ্যে গোনেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Scholars, Two Plain Senses",
+          "bn": "দুই আলেম, দুই স্পষ্ট অর্থ"
+        },
+        "p": [
+          {
+            "en": "Here the commentators part ways openly. Al-Qurtubi says of the first answer, blocking the road to the prophet, that it is zahir al-ayah, the plain sense of the verse. Ibn Kathir says of robbery that it is azhar, plainer. His reason lies in the wording: on every path means the roads themselves, and turning believers away is stated separately in the next clause, so the first clause should be saying something else. Both men appeal to what is plain, and they arrive at different places.",
+            "bn": "এখানে তাফসীরকারেরা খোলাখুলি ভিন্ন দিকে যান। প্রথম উত্তর, অর্থাৎ নবীর পথ আটকানো, সম্পর্কে কুরতুবী বলেন, এটাই যাহিরুল আয়াহ, আয়াতের স্পষ্ট অর্থ। আর ডাকাতির অর্থ সম্পর্কে ইবন কাসীর বলেন, এটি আযহার, বেশি স্পষ্ট। তাঁর যুক্তি আয়াতের শব্দেই। 'প্রতিটি পথে' মানে সত্যিকারের রাস্তা। আর ঈমানদারদের ফিরিয়ে দেওয়ার কথা পরের অংশে আলাদা করে বলা আছে, কাজেই প্রথম অংশে অন্য কিছু বোঝানোর কথা। দুজনেই স্পষ্ট অর্থের কথা বলেন, কিন্তু পৌঁছান দুই জায়গায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, in its comment on the two verses together, lays out the same fork. Some said both clauses carry one sense: they stopped and threatened those who came to Shu'ayb (AS). Others said these were two separate crimes, looting on the thoroughfares and keeping people from faith, and Ma'arif notes that al-Bahr al-Muhit relies on this second view. The difference is left standing here. On either reading, people who had a right to pass were made afraid to.",
+            "bn": "মাআরিফুল কুরআন দুই আয়াতের একত্র আলোচনায় এই একই দুই মত তুলে ধরে। কেউ বলেছেন, দুই অংশের অর্থ একটাই: যারা শু'আয়ব (আঃ)-এর কাছে আসত, তাদের তারা থামাত আর ভয় দেখাত। অন্যরা বলেছেন, অপরাধ ছিল আলাদা দুটি: চলাচলের রাস্তায় লুটপাট, আর মানুষকে ঈমান থেকে ফিরিয়ে রাখা। মাআরিফ জানায়, আল-বাহরুল মুহীত দ্বিতীয় মতের উপর নির্ভর করেছে। মতভেদটা এখানে যেমন আছে তেমনই থাকল। যে মতই ধরা হোক, যাদের চলার হক ছিল, তাদের চলতে ভয় পাইয়ে দেওয়া হতো।"
+          },
+          {
+            "en": "Beside the robbery reading, at-Tabari and al-Qurtubi both set a report, raised to the Prophet ﷺ, about something seen on the Night Journey. In at-Tabari's chain a narrator is unsure whether it came from Abu Hurayrah (RA) or from someone else, and al-Qurtubi introduces it only with it is related. Neither grades it here, so this page mentions it and builds nothing on it. None of the commentaries read here gives an occasion of revelation; they read the verse as part of Shu'ayb's (AS) speech.",
+            "bn": "ডাকাতির অর্থের পাশে তাবারী ও কুরতুবী দুজনেই নবী ﷺ-এর নামে বর্ণিত একটি রেওয়ায়েত রাখেন, যার বিষয় ইসরার রাতে দেখা কিছু। তাবারীর সনদে একজন বর্ণনাকারী নিশ্চিত নন, কথাটি আবু হুরায়রা (রাঃ) থেকে এসেছে, নাকি অন্য কারও থেকে। কুরতুবী শুধু 'বর্ণিত আছে' বলে তা আনেন। দুজনের কেউই এখানে এর মান বলেননি। তাই এ লেখায় শুধু উল্লেখটুকু থাকল, এর উপর কিছু দাঁড় করানো হলো না। এখানে পড়া কোনো তাফসীর নাযিলের বিশেষ প্রেক্ষাপটও দেয় না। তারা আয়াতটি শু'আয়ব (আঃ)-এর ভাষণের অংশ হিসেবেই পড়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Threat Left Unfinished",
+          "bn": "যে হুমকি খুলে বলা হয়নি"
+        },
+        "p": [
+          {
+            "en": "The verb is tu'iduna, and at-Tabari stops to explain why it is not ta'iduna. When Arabs leave a threat vague, he says, they use the form aw'ada. Once they spell out what is coming, they use wa'ada, for good and for bad alike, and he cites 22:72, where the Fire is what Allah has promised, wa'adaha, to those who disbelieve. So the verse says that they threatened without saying with what. It is the commentators who name it, and the word they give is killing.",
+            "bn": "ক্রিয়াটি হলো তূ'ইদূনা। তা'ইদূনা কেন বলা হলো না, তাবারী থেমে তা বুঝিয়ে দেন। তিনি বলেন, আরবরা যখন হুমকিটা অস্পষ্ট রাখে, তখন আও'আদা রূপটি ব্যবহার করে। কী ঘটবে তা খুলে বললে ব্যবহার করে ওয়া'আদা, ভালো-মন্দ দুই ক্ষেত্রেই। প্রমাণ হিসেবে তিনি ২২:৭২ আনেন, যেখানে আগুনের ওয়াদা আল্লাহ কাফিরদের দিয়েছেন, আর শব্দটি ওয়া'আদাহা। তাহলে আয়াত জানাচ্ছে যে তারা হুমকি দিত, কিসের হুমকি তা বলছে না। সেটার নাম দেন তাফসীরকারেরা: হত্যা।"
+          },
+          {
+            "en": "The threat did not work alone. In the reports a slander travelled with it: he is a liar. Fear was aimed at the body and doubt at the mind, so a traveller who was not frightened might still be unsettled. As-Sa'di describes both hands at work. They warned people off the roads and threatened whoever took them, and they also spoke ill of those who walked Allah's way.",
+            "bn": "শুধু হুমকিতেই কাজ চলত না। বর্ণনাগুলোতে তার সঙ্গে একটা অপবাদও ঘোরে: সে মিথ্যাবাদী। ভয়ের নিশানা ছিল শরীর, সন্দেহের নিশানা মন। যে পথিক ভয় পেত না, তার মনেও খটকা ঢুকিয়ে দেওয়া যেত। সা'দী দুই হাতের কাজই দেখান। তারা মানুষকে রাস্তাগুলো থেকে সাবধান করত, যে চলত তাকে হুমকি দিত, আবার আল্লাহর পথে চলা মানুষের বদনামও করত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning People, Bending the Way",
+          "bn": "মানুষ ফেরানো, পথ বাঁকানো"
+        },
+        "p": [
+          {
+            "en": "The second verb is tasudduna, you turn away, and its object is man amana bihi, whoever believes in him, or in Him, or in it. Al-Qurtubi allows the pronoun three destinations: Allah, Shu'ayb (AS) for those who read the sitting as a blockade, or the way itself. At-Tabari takes it as whoever affirms Allah and His oneness. He explains the turning as pushing people back from faith in Allah and from acting in obedience to Him, so a believer's deeds were under attack along with his belief.",
+            "bn": "দ্বিতীয় ক্রিয়া তাসুদ্দূনা, তোমরা ফিরিয়ে দাও। কাকে? মান আমানা বিহী, যে তাতে বা তাঁর প্রতি ঈমান এনেছে। সর্বনামটি কার দিকে ফেরে, কুরতুবী তার তিনটি সম্ভাবনা দেখান: আল্লাহর দিকে, শু'আয়ব (আঃ)-এর দিকে, যদি বসাটাকে পথ আটকানো ধরা হয়, অথবা পথটার দিকেই। তাবারীর মতে অর্থ হলো, যে আল্লাহকে সত্য বলে মেনেছে আর এক বলে স্বীকার করেছে। ফিরিয়ে দেওয়ার ব্যাখ্যায় তিনি বলেন, আল্লাহর প্রতি ঈমান আর তাঁর আনুগত্যের আমল থেকে মানুষকে হটিয়ে দেওয়া। আঘাতটা তাই শুধু বিশ্বাসে নয়, আমলেও পড়ত।"
+          },
+          {
+            "en": "Then tabghunaha 'iwajan: you seek crookedness for it. The phrase also stands in 3:99 and 14:3, and the reflections there explore it. On this verse, Mujahid hears them seeking a swerve for the path, as-Suddi hears ruin, and Ibn Kathir says they would love Allah's way to be crooked. Al-Muyassar and as-Sa'di say they tilted it to follow their own desires. Ma'arif al-Qur'an pictures people always on the lookout for something in the religion to twist, so that doubts can be handed to others.",
+            "bn": "এরপর তাবগূনাহা ইওয়াজা: তোমরা তার জন্য বক্রতা খোঁজ। কথাটা ৩:৯৯ ও ১৪:৩ আয়াতেও আছে, সেখানকার আলোচনায় এর বিস্তার পাওয়া যাবে। এই আয়াতে মুজাহিদ বোঝেন, তারা পথটার জন্য বিচ্যুতি খুঁজত। সুদ্দী বোঝেন ধ্বংস। ইবন কাসীর বলেন, আল্লাহর পথ বাঁকা হোক, এটাই তারা চাইত। মুয়াসসার ও সা'দী বলেন, নিজেদের খেয়ালখুশি মেনে তারা পথটাকে হেলিয়ে দিত। মাআরিফুল কুরআন এমন মানুষের ছবি আঁকে, যারা দ্বীনের মধ্যে মোচড়ানোর মতো কিছু পাওয়ার অপেক্ষায় থাকে, যাতে অন্যের হাতে সন্দেহ তুলে দেওয়া যায়।"
+          },
+          {
+            "en": "As-Sa'di says what they owed the way instead. It was set up by Allah for His servants to walk to His pleasure, a great mercy to them, and it deserved respect, support, invitation and defence. You should not be, he writes, qutta' tariqiha, its highway robbers. He is speaking of the path of faith, yet he borrows the robber's name for it. To our ear, the two readings of the sitting come close in his phrase: whoever keeps a person from Allah's way has robbed a traveller.",
+            "bn": "পথটির প্রতি তাদের করণীয় কী ছিল, সা'দী সেটাও বলেন। আল্লাহ পথটি বানিয়েছেন বান্দাদের জন্য, যেন তারা এ পথে তাঁর সন্তুষ্টিতে পৌঁছায়। এ তাদের প্রতি বিরাট রহমত। এর পাওনা ছিল সম্মান, সাহায্য, দাওয়াত আর পক্ষ নিয়ে দাঁড়ানো। তিনি লেখেন, তোমাদের তো কুত্তাউ তারীকিহা, মানে এ পথের ডাকাত, হওয়ার কথা নয়। তিনি বলছেন ঈমানের পথের কথা, অথচ নামটা ধার নিয়েছেন ডাকাতের। আমাদের কানে তাঁর এই কথায় বসার দুই অর্থ কাছাকাছি চলে আসে: আল্লাহর পথ থেকে যে মানুষকে আটকায়, সে এক পথিককেই লুট করে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When You Were Few",
+          "bn": "যখন তোমরা অল্প ছিলে"
+        },
+        "p": [
+          {
+            "en": "After the prohibition comes a memory: idh kuntum qalilan fa-kaththarakum, when you were few and He made you many. At-Tabari reads numbers, and a lifting from lowliness. Ibn Kathir says they had been weak because they were few, then became mighty through their numbers. Al-Qurtubi gives that sense and another, that Allah enriched them after poverty, and Ma'arif al-Qur'an records both. As-Sa'di counts what growth is made of: spouses, children and health, no plague, no enemy sweeping them away, no scattering, and provision that kept flowing.",
+            "bn": "নিষেধের পরে আসে স্মৃতি: ইয কুনতুম কালীলান ফাকাসসারাকুম, যখন তোমরা অল্প ছিলে, আর তিনি তোমাদের অনেক করলেন। তাবারী বোঝেন সংখ্যা, সঙ্গে হীন অবস্থা থেকে উপরে ওঠা। ইবন কাসীর বলেন, অল্প ছিল বলে তারা দুর্বল ছিল, পরে সংখ্যার জোরে শক্তিশালী হলো। কুরতুবী এ অর্থের পাশে আরেকটি দেন: আল্লাহ অভাবের পর তাদের সচ্ছল করেছেন। মাআরিফুল কুরআনও দুটিই আনে। বেড়ে ওঠা কী কী দিয়ে হয়, সা'দী তা গুনে দেখান: জীবনসঙ্গী, সন্তান, সুস্থতা; মহামারি নেই, উজাড় করে দেওয়া শত্রু নেই, ছড়িয়ে-ছিটিয়ে পড়া নেই, আর রিযিক আসছেই।"
+          },
+          {
+            "en": "At-Tabari tells us what the memory is for: so thank Allah who gave you this, worship Him sincerely, and guard against His punishment by obeying Him. Placed here, it also shows the blockade for what it was, though this step is our own. It takes numbers and strength to hold every road. What they used to frighten travellers was the very thing they had been given. In 8:26 the believers too are told to remember when they were few, and that verse names the purpose as gratitude.",
+            "bn": "এই স্মরণ কিসের জন্য, তাবারী তা বলে দেন: যে আল্লাহ এ নিয়ামত দিয়েছেন তাঁর শোকর করো, খাঁটি মনে তাঁর ইবাদত করো, আর আনুগত্য দিয়ে তাঁর শাস্তি থেকে বাঁচো। কথাটা এখানে বসায় পথ আটকানোর আসল চেহারাও ধরা পড়ে, যদিও এটুকু আমাদের নিজেদের ভাবনা। প্রতিটি রাস্তা দখলে রাখতে লোকবল লাগে, শক্তি লাগে। পথিককে ভয় দেখাতে তারা যা কাজে লাগাত, সেটাই ছিল তাদের পাওয়া দান। ৮:২৬ আয়াতে ঈমানদারদেরও বলা হয়েছে সেই সময়ের কথা মনে করতে, যখন তারা অল্প ছিল। সেখানে উদ্দেশ্যটাও বলা আছে: শোকর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Now Look at the Others",
+          "bn": "এবার অন্যদের দিকে তাকাও"
+        },
+        "p": [
+          {
+            "en": "The last command turns their eyes outward: look at how the corrupters ended. At-Tabari points to earlier nations, some drowned in the flood, some stoned, some taken by the Shout, and says corruption here means disobeying Allah. Al-Baghawi names only the people of Lut (AS). Ma'arif al-Qur'an lists the peoples of Nuh (AS), 'Ad, Thamud and Lut (AS), and notices the method: first encouragement through a blessing remembered, then warning. As-Sa'di describes what is left of such people: scattered gatherings, desolate homes, and no good name behind them.",
+            "bn": "শেষ আদেশ তাদের চোখ ঘুরিয়ে দেয় বাইরের দিকে: দেখো, বিপর্যয় সৃষ্টিকারীদের শেষ কেমন হয়েছিল। তাবারী আগের জাতিগুলোর কথা বলেন। কেউ ডুবেছে প্লাবনে, কারও উপর পড়েছে পাথর, কাউকে ধরেছে বিকট আওয়াজ। তাঁর মতে এখানে বিপর্যয় মানে আল্লাহর নাফরমানি। বাগাভী শুধু লূত (আঃ)-এর জাতির কথা বলেন। মাআরিফুল কুরআন নূহ (আঃ)-এর জাতি, আদ, সামূদ ও লূত (আঃ)-এর জাতির কথা বলে, আর পদ্ধতিটাও খেয়াল করে: আগে নিয়ামত মনে করিয়ে উৎসাহ, তারপর সতর্কতা। এমন মানুষের কী বাকি থাকে, সা'দী তা বলেন: ছত্রভঙ্গ দল, জনশূন্য ভিটা, আর পেছনে কোনো সুনাম নেই।"
+          },
+          {
+            "en": "This needs saying plainly. The verse reports what a prophet said to one people about what they were doing, and it describes what it describes. It licenses nothing against any living person or community, and no group today may be named Madyan on its strength. Al-Qurtubi's comparison with collectors of his own day is his judgement about wrongful seizure; this page draws no ruling from it about present taxes or officials. A warning to look at how others ended was meant to make its hearers examine themselves.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। একটি জাতি যা করছিল, তা নিয়ে একজন নবী তাদের কী বলেছিলেন, আয়াতটি সেটাই জানায়। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। এ আয়াত দেখিয়ে আজকের কোনো দলকে মাদইয়ান নাম দেওয়াও চলে না। কুরতুবী নিজের যুগের আদায়কারীদের সঙ্গে যে তুলনা দেন, তা অন্যায়ভাবে মাল কেড়ে নেওয়া নিয়ে তাঁর বিচার। আজকের কর বা কর্মকর্তাদের ব্যাপারে এ লেখা সেখান থেকে কোনো বিধান টানে না। অন্যের পরিণতি দেখতে বলা হয়েছিল যেন শ্রোতারা নিজেদের দিকে তাকায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving the Way Open",
+          "bn": "অন্যের জন্য পথ ছেড়ে দেওয়া"
+        },
+        "p": [
+          {
+            "en": "No hadith from al-Bukhari or Muslim is attached to the verse in these commentaries, but a general one shows the opposite of that sitting. In Sahih Muslim (2618): \"Abu Barza reported: I said: Allah's Messenger, teach me something so that I may derive benefit from it. He said: Remove the troublesome thing from the paths of the Muslims.\" Abu Barza (RA) had asked for something that would do him good, and he was given a service to whoever came down the road next. The right of the road, for people who do sit beside it, is in the reflection on 24:30.",
+            "bn": "এই তাফসীরগুলো আয়াতটির সঙ্গে বুখারী বা মুসলিমের কোনো হাদীস জোড়ে না। তবে সাধারণ একটি হাদীসে সেই বসে থাকার উল্টো ছবিটা মেলে। সহীহ মুসলিমে (২৬১৮) আছে: \"আবু বারযা বলেন, আমি বললাম: হে আল্লাহর নবী, আমাকে এমন কিছু শিখিয়ে দিন, যা থেকে আমি উপকার পাব। তিনি বললেন: মুসলিমদের রাস্তা থেকে কষ্টদায়ক জিনিস সরিয়ে দাও।\" (আমাদের অনুবাদ) আবু বারযা (রাঃ) চেয়েছিলেন নিজের উপকার, আর পেলেন এমন এক কাজ, যা রাস্তার পরের পথিকের সেবা। যারা রাস্তার ধারে বসে, তাদের জন্য রাস্তার হকের কথা আছে ২৪:৩০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "What follows is our own reflection, not the commentators'. Some of today's sitting is still on real roads: the group at the corner that makes a girl change her route to school, the man who demands money before a cart may pass. Some of it is at the door of worship: a worker mocked for asking for a few minutes to pray, a newcomer stared at until he does not return. In each case someone with a right to pass has been made to dread it.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের ভাবনা, তাফসীরকারদের নয়। এমন বসে থাকা আজও কখনো সত্যিকারের রাস্তাতেই হয়। মোড়ের আড্ডার ভয়ে একটি মেয়ে স্কুলে যাওয়ার পথ বদলায়। টাকা না দিলে কেউ একজন ভ্যান যেতে দেয় না। কখনো তা হয় ইবাদতের দরজায়। নামাযের জন্য কয়েক মিনিট চাইলে কর্মচারীকে নিয়ে হাসাহাসি হয়। নতুন আসা মানুষটির দিকে এমন করে তাকানো হয় যে সে আর ফেরে না। প্রতিবারই যার চলার হক আছে, তার মনে চলার ভয় ঢুকিয়ে দেওয়া হয়।"
+          },
+          {
+            "en": "The quieter form is the bend. A son begins to pray and his family keeps asking what has gone wrong with him. A friend describes a teacher only by his worst sentence. Nobody is threatened, and someone still turns back. So the verse can be read at my own door: who has to get past me on the way to Allah, and do they arrive lighter or heavier for it? Getting up from that seat may be today's obedience, and clearing the road a good next step.",
+            "bn": "আরও নীরব রূপটা হলো বাঁকিয়ে দেখানো। ছেলে নামায ধরেছে, আর বাড়ির লোক বারবার জিজ্ঞেস করছে, তোর হলোটা কী। কোনো শিক্ষকের কথা উঠলে বন্ধু শুধু তাঁর সবচেয়ে খারাপ কথাটাই শোনায়। কেউ হুমকি দেয়নি, তবু একজন ফিরে গেল। তাই আয়াতটি নিজের দরজায় দাঁড়িয়েও পড়া যায়। আল্লাহর দিকে যেতে কাকে আমাকে পার হয়ে যেতে হয়? পার হওয়ার পর তার মন হালকা হয়, নাকি ভারী? ওই জায়গা ছেড়ে উঠে দাঁড়ানোই হয়তো আজকের আনুগত্য। তারপর রাস্তাটা পরিষ্কার করা হতে পারে পরের ভালো কাজ।"
+          }
+        ]
+      }
+    ]
+  },
   "7:87": {
     "sections": [
       {
