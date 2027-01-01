@@ -17191,6 +17191,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:166": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Front Row Steps Back",
+          "bn": "সামনের সারি সরে দাঁড়ায়"
+        },
+        "p": [
+          {
+            "en": "Idh tabarra'a lladhina ttubi'u mina lladhina ttaba'u: when those who were followed disown those who followed. The sentence does not begin on its own. 2:165 ended by saying that Allah is severe in punishment, and at-Tabari runs straight on from there: severe in punishment when the followed disown, and when the ties are cut. Ma'arif al-Qur'an, which treats this verse together with 2:167, makes the same join. The last verse said that the punishment is severe; how severe it will be is the subject of this one.",
+            "bn": "ইয তাবাররাআল্লাযীনাত তুবিঊ মিনাল্লাযীনাত তাবাঊ: যাদের অনুসরণ করা হতো, তারা যখন অনুসারীদের সঙ্গে সম্পর্ক অস্বীকার করবে। বাক্যটা একা একা শুরু হয়নি। ২:১৬৫ আয়াত শেষ হয়েছিল এ কথায় যে আল্লাহ শাস্তি দানে কঠোর। তাবারী সেখান থেকেই টেনে পড়েন: শাস্তি দানে কঠোর, যখন নেতারা সম্পর্ক অস্বীকার করবে আর যখন সব বাঁধন ছিঁড়ে যাবে। মাআরিফুল কুরআন এ আয়াত আর ২:১৬৭ আয়াতের আলোচনা একসঙ্গে করে, আর একই সূত্র ধরে। আগের আয়াত বলেছিল আযাব কঠিন। কতটা কঠিন, এ আয়াতের বিষয় সেটাই।"
+          },
+          {
+            "en": "Two parties share the scene, and the Arabic names them with the same letters. Ittubi'u, they were followed; ittaba'u, they followed. Only the vowels tell the one in front from the one behind. That is this article's own observation. The Muyassar fixes the moment: on seeing the punishment of the Hereafter with their own eyes, the chiefs who were followed disown those who followed them in shirk. The followers say nothing yet; their answer comes in 2:167, which has its own reflection.",
+            "bn": "দৃশ্যে দুটি দল, আর আরবিতে দুই দলের নাম একই হরফে লেখা। ইত্তুবিঊ, যাদের অনুসরণ করা হতো। ইত্তাবাঊ, যারা অনুসরণ করত। কে সামনে আর কে পেছনে, তা বোঝা যায় শুধু হরকত দেখে। এটুকু এ লেখার নিজের লক্ষ করা। সময়টা ঠিক করে দেয় মুয়াসসার: আখিরাতের আযাব নিজ চোখে দেখার সময় নেতারা তাদের অস্বীকার করবে, যারা শিরকে তাদের পেছনে চলত। অনুসারীরা এখনো চুপ। তাদের জবাব আসে ২:১৬৭ আয়াতে, সে আয়াতের আলাদা লেখা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Chiefs, Devils, or Both?",
+          "bn": "নেতা, শয়তান, নাকি দুটোই?"
+        },
+        "p": [
+          {
+            "en": "Who was followed? The interpreters differed, at-Tabari reports. Qatada says they are the tyrants, leaders and heads in shirk, and that those who followed are the weak who went after them. Ar-Rabi' and 'Ata' also say it is the leaders, and ar-Rabi' names the Day of Resurrection. Al-Baghawi sets the scene on that Day, when Allah gathers leaders and followers and they disown each other, and calls this the view of most commentators.",
+            "bn": "কাদের অনুসরণ করা হতো? তাবারী জানান, মুফাসসিরদের এখানে মতভেদ আছে। কাতাদা বলেন, এরা শিরকের পথের স্বৈরাচারী, নেতা আর সর্দার, আর অনুসারীরা হলো তাদের পেছনে চলা দুর্বল মানুষ। রাবী' আর আতাও বলেন, এরা নেতারাই। সময়টা যে কিয়ামতের দিন, রাবী' তা বলে দেন। বাগাভী দৃশ্যটা রাখেন সেই দিনে, যখন আল্লাহ নেতা ও অনুসারীদের একত্র করবেন আর তারা একে অন্যকে অস্বীকার করবে। তাঁর কথায়, বেশির ভাগ মুফাসসিরের মত এটাই।"
+          },
+          {
+            "en": "As-Suddi says otherwise: they are the devils, who disown human beings. Al-Qurtubi names Qatada beside him for this view, so in his account Qatada stands on both sides, and he adds a third view under it is said: the words are general, for everyone who is followed. Ibn Kathir looks at those who were worshipped. The angels disown the people who claimed to worship them, he says, and the jinn disown their worshippers too. He sets 28:63, 34:41 and 46:5 to 46:6 beside the verse. On his reading the angels are no guilty leaders; they are denying a worship that was never theirs.",
+            "bn": "সুদ্দীর কথা আলাদা: এরা শয়তান, মানুষের সঙ্গে সম্পর্ক অস্বীকার করবে। কুরতুবী এ মতে সুদ্দীর পাশে কাতাদার নামও নেন। ফলে তাঁর বর্ণনায় কাতাদার নাম দুই দিকেই আছে। 'বলা হয়' বলে তিনি তৃতীয় আরেকটি মত যোগ করেন: কথাটা ব্যাপক, যার যার অনুসরণ করা হয় সবার বেলায় খাটে। ইবন কাসীর তাকান তাদের দিকে, যাদের ইবাদত করা হতো। তিনি বলেন, যারা ফেরেশতাদের ইবাদত করার দাবি করত, ফেরেশতারা তাদের অস্বীকার করবেন। জিনেরাও অস্বীকার করবে তাদের পূজারিদের। আয়াতটির পাশে তিনি রাখেন ২৮:৬৩, ৩৪:৪১ আর ৪৬:৫ ও ৪৬:৬। তাঁর ব্যাখ্যায় ফেরেশতারা কোনো অপরাধী নেতা নন। যে ইবাদত কখনো তাঁদের ছিলই না, তাঁরা সেটাই অস্বীকার করছেন।"
+          },
+          {
+            "en": "At-Tabari first refuses to narrow the words. Allah spoke of those followed in shirk and singled out none of them, so everyone followed in disbelief and misguidance is included. Then he asks whom the passage is talking about. It is talking about people who took rivals to Allah, so the ones who disown are those rivals. This, he says, supports what as-Suddi said on 2:165, that the rivals are men who are obeyed, and it spoils the view that the followed here are devils. Both opinions are as-Suddi's; at-Tabari keeps one and sets the other aside.",
+            "bn": "তাবারী শুরুতে কথাটাকে সংকীর্ণ করতে রাজি হন না। শিরকে যাদের অনুসরণ করা হতো, আল্লাহ তাদের কথা বলেছেন, কাউকে আলাদা করেননি। তাই কুফর আর গোমরাহিতে যারই অনুসরণ করা হতো, সে এর ভেতরে পড়ে। এরপর তিনি দেখেন, প্রসঙ্গটা কাদের নিয়ে। প্রসঙ্গ সেই লোকদের, যারা আল্লাহর সমকক্ষ বানিয়েছিল। কাজেই অস্বীকার করছে ওই সমকক্ষরাই। তাঁর মতে, এতে ২:১৬৫ আয়াতে সুদ্দীর কথাটা জোর পায় যে সমকক্ষ বলতে এমন মানুষ বোঝানো হয়েছে যাদের কথা মানা হতো। আর এখানে শয়তান বোঝানো হয়েছে, এ মত টেকে না। দুটি মতই সুদ্দীর। তাবারী একটি রাখেন, অন্যটি সরিয়ে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Do They See It?",
+          "bn": "আযাব চোখে পড়বে কখন?"
+        },
+        "p": [
+          {
+            "en": "Wa ra'awu l-'adhab: and they saw the punishment. Al-Qurtubi says that they means both the followers and the followed, and Ma'arif al-Qur'an too has the leaders and the led both witness it. When? Al-Qurtubi gives two answers under it is said: in this world, when they become certain of it on seeing it for themselves; or in the Hereafter, when they are brought forward and questioned. Then he gives his own: both take place. At death they see the humiliation they are heading for, and in the Hereafter they taste the painful punishment itself.",
+            "bn": "ওয়া রাআউল আযাব: আর তারা আযাব দেখবে। কুরতুবী বলেন, 'তারা' মানে অনুসারী আর নেতা দুই পক্ষই। মাআরিফুল কুরআনেও নেতা ও অনুসারী দুই দলই আযাব দেখে। কখন? 'বলা হয়' বলে কুরতুবী দুটি উত্তর দেন। এক, দুনিয়াতেই, যখন নিজ চোখে দেখে তারা নিশ্চিত হয়ে যাবে। দুই, আখিরাতে, যখন তাদের হাজির করে জিজ্ঞাসাবাদ করা হবে। এরপর তিনি নিজের কথা বলেন: দুটোই ঘটবে। মৃত্যুর সময় তারা দেখবে কী লাঞ্ছনার দিকে যাচ্ছে, আর আখিরাতে স্বাদ নেবে সেই যন্ত্রণার আযাবের।"
+          },
+          {
+            "en": "At-Tabari speaks here of the Hereafter. Everyone followed in misguidance, he says, disowns his followers when they see Allah's punishment with their own eyes. Ibn Kathir describes what the sight does: they beheld the punishment and found no way around the Fire and no turning from it. What follows is this article's own remark. The leaders have learned nothing new about their followers. What is different now is the cost of being found beside them.",
+            "bn": "তাবারী এখানে বলছেন আখিরাতের কথা। তাঁর কথায়, গোমরাহিতে যার যার অনুসরণ করা হতো, আল্লাহর আযাব নিজ চোখে দেখে তারা সবাই অনুসারীদের অস্বীকার করবে। সে দেখার ফল কী, ইবন কাসীর তা বলেন: তারা আযাব দেখল, আর আগুন এড়ানোর বা তা থেকে ফেরার কোনো পথ পেল না। এরপরের কথাটুকু এ লেখার নিজের। অনুসারীদের সম্পর্কে নেতারা নতুন কিছু জানেনি। এখন বদলেছে শুধু ওদের পাশে ধরা পড়ার দাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Rope, and Its Uses",
+          "bn": "সাবাব মানে রশি"
+        },
+        "p": [
+          {
+            "en": "Wa taqatta'at bihimu l-asbab: and the asbab were cut. The singular is sabab, and al-Qurtubi begins from the object itself. A sabab is at root a rope, tied to a thing to pull it; then whatever draws something else along came to be called a sabab. At-Tabari begins from the use. A sabab is anything a person takes hold of to reach what he seeks and needs. A rope is one, because some needs are reached only by holding on to it.",
+            "bn": "ওয়া তাকাত্তাআত বিহিমুল আসবাব: আর আসবাব ছিঁড়ে যাবে। এর একবচন সাবাব। কুরতুবী শুরু করেন জিনিসটা থেকেই। সাবাব মূলে একটা রশি, কোনো কিছুতে বেঁধে সেটাকে টেনে আনা হয়। পরে যা কিছু অন্য কিছুকে টেনে আনে, তারই নাম হয়ে গেল সাবাব। তাবারী শুরু করেন ব্যবহার থেকে। মানুষ নিজের চাওয়া আর দরকার পর্যন্ত পৌঁছাতে যা আঁকড়ে ধরে, তা-ই সাবাব। রশিকে সাবাব বলে, কারণ কিছু দরকার আছে যেখানে রশি না ধরলে পৌঁছানোই যায় না।"
+          },
+          {
+            "en": "His examples widen from there. A road is a sabab, since by travelling it one reaches what cannot be had without crossing it. Relation by marriage is a sabab, because it brings a bond that must be respected. Al-Baghawi's list is much the same: a means, kinship or affection, whatever brings a person to a thing. He also explains the small word bihim as 'anhum, from them: the cords came away from them. The reflections on 18:84 and 40:36 follow the word into other scenes.",
+            "bn": "এখান থেকে তাঁর উদাহরণ ছড়াতে থাকে। পথও সাবাব, কারণ তা পাড়ি না দিলে যা পাওয়া যায় না, পথে চলেই তার কাছে পৌঁছাতে হয়। বিয়ের সূত্রে আত্মীয়তাও সাবাব, কারণ তা এমন সম্পর্ক গড়ে যার মর্যাদা রাখতে হয়। বাগাভীর তালিকা প্রায় একই: মাধ্যম, আত্মীয়তা বা ভালোবাসা, যা কিছু দিয়ে কোনো কিছুর কাছে যাওয়া যায়। ছোট শব্দ বিহিম-এর অর্থ তিনি করেন আনহুম, তাদের থেকে: রশিগুলো তাদের হাত থেকে ছুটে গেল। ১৮:৮৪ আর ৪০:৩৬ আয়াতের লেখায় শব্দটিকে দেখা যাবে অন্য দৃশ্যে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Four Answers About the Cords",
+          "bn": "কোন রশি, চারটি উত্তর"
+        },
+        "p": [
+          {
+            "en": "Which cords are meant? At-Tabari groups the answers under four heads. The first is the bonds between these people in this world. Mujahid says so, and in another report he says affection, the word 'Ata' also relays from Ibn 'Abbas (RA) and Ibn Kathir repeats. Qatada tells what becomes of such bonds. By them people kept together and loved each other, and on the Day of Resurrection they turn into enmity. His report goes on to 43:67, where close friends become enemies to each other except the God-fearing, a verse with its own reflection.",
+            "bn": "কোন রশির কথা বলা হচ্ছে? উত্তরগুলোকে তাবারী চারটি ভাগে সাজান। প্রথমটি দুনিয়ায় এদের পরস্পরের সম্পর্ক। মুজাহিদ এ কথাই বলেন, আরেক বর্ণনায় বলেন ভালোবাসা। ভালোবাসা কথাটা আতা বর্ণনা করেন ইবন আব্বাস (রাঃ) থেকেও, আর ইবন কাসীরও তা আনেন। এসব সম্পর্কের পরিণতি কী, কাতাদা তা জানান। এগুলো দিয়ে মানুষ একে অন্যের কাছে থাকত, একে অন্যকে ভালোবাসত। কিয়ামতের দিন এগুলোই শত্রুতা হয়ে দাঁড়াবে। তাঁর বর্ণনা এরপর যায় ৪৩:৬৭ আয়াতে, যেখানে মুত্তাকীরা ছাড়া অন্তরঙ্গ বন্ধুরা একে অন্যের শত্রু হয়ে যায়। সে আয়াতের আলাদা লেখা আছে।"
+          },
+          {
+            "en": "The second answer is al-manazil, the positions they held among the people of this world; it is reported from Ibn 'Abbas and from ar-Rabi' ibn Anas. The third is al-arham, the ties of the womb. Ibn Jurayj relays it from Ibn 'Abbas in at-Tabari, while al-Baghawi gives it as Ibn Jurayj's own word and joins it to 23:101: no relationship will there be among them that Day. At-Tabari also carries from ar-Rabi' the answer remorse, which Qatada mentions beside the bonds of this world.",
+            "bn": "দ্বিতীয় উত্তর আল-মানাযিল, দুনিয়ার মানুষের কাছে তাদের যে অবস্থান ছিল। এ কথা বর্ণিত হয়েছে ইবন আব্বাস আর রাবী' ইবন আনাস থেকে। তৃতীয় উত্তর আল-আরহাম, রক্তের সম্পর্ক। তাবারীর কিতাবে ইবন জুরাইজ কথাটা বর্ণনা করেন ইবন আব্বাস থেকে। বাগাভী এটিকে আনেন ইবন জুরাইজের নিজের কথা হিসেবে, সঙ্গে জুড়ে দেন ২৩:১০১: সেদিন তাদের মাঝে আত্মীয়তার কোনো বন্ধন থাকবে না। রাবী' থেকে তাবারী এক শব্দের আরেকটি উত্তরও আনেন: অনুতাপ। কাতাদাও দুনিয়ার সম্পর্কের পাশাপাশি অনুতাপের রশির কথা বলেন।"
+          },
+          {
+            "en": "The fourth answer is their deeds. As-Suddi says so, and al-Baghawi has him recite 25:23, where such deeds are made into scattered dust. Ibn Zayd keeps the rope in view. The people of taqwa, he says, are given the cords of their deeds firmly fastened, so they take hold of them and are saved. The others are given the cords of their foul deeds, and these break with them and they go into the Fire. Ibn Kathir explains the cords as means of rescue: every device and every way of escape was cut off from them.",
+            "bn": "চতুর্থ উত্তর তাদের আমল। সুদ্দী এ কথা বলেন, আর বাগাভীর বর্ণনায় তিনি সঙ্গে পড়েন ২৫:২৩, যেখানে এমন আমলকে ছড়ানো ধুলা বানিয়ে দেওয়া হয়। ইবন যায়দের কথায় রশির ছবিটা থেকে যায়। তিনি বলেন, তাকওয়ার মানুষদের হাতে দেওয়া হবে তাদের আমলের রশি, শক্ত করে বাঁধা। তারা তা ধরে বেঁচে যাবে। অন্যদের হাতে দেওয়া হবে তাদের মন্দ আমলের রশি। সেগুলো তাদের নিয়ে ছিঁড়ে যাবে, আর তারা আগুনে গিয়ে পড়বে। ইবন কাসীরের ব্যাখ্যায় রশি মানে বাঁচার উপায়: সব কৌশল আর রেহাইয়ের সব পথ তাদের হাতছাড়া হয়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Every Cord, Not Just One",
+          "bn": "একটা নয়, সব কটা রশি"
+        },
+        "p": [
+          {
+            "en": "At-Tabari will not pick one of the four. Each of these, he says, is a means people use in this world to get what they seek, and in the Hereafter Allah has cut its benefit off from those who disbelieved in Him, because it ran against obedience to Him and His pleasure. Their friendships do not help them when they come to their Lord, nor does the worship they gave their rivals, nor their obedience to their devils. No kin defend them, and their deeds become regrets. All their cords are cut, he concludes, not some of them.",
+            "bn": "চারটির মধ্যে একটা বেছে নিতে তাবারী রাজি নন। তিনি বলেন, এর প্রতিটিই দুনিয়ায় মানুষের কোনো কিছু পাওয়ার উপায়। যারা আল্লাহকে অস্বীকার করেছে, আখিরাতে আল্লাহ তাদের জন্য এগুলোর উপকার কেটে দিয়েছেন, কারণ এগুলো চলেছিল তাঁর আনুগত্য আর সন্তুষ্টির উল্টো দিকে। রবের সামনে হাজির হলে তাদের বন্ধুত্ব কাজে আসে না। কাজে আসে না সমকক্ষদের ইবাদত, শয়তানদের আনুগত্যও না। কোনো আত্মীয় তাদের হয়ে দাঁড়ায় না, আর আমল হয়ে যায় আক্ষেপ। তাঁর শেষ কথা: তাদের সব রশিই ছিন্ন, কিছু ছিঁড়ল আর কিছু রইল, এমন নয়।"
+          },
+          {
+            "en": "He then challenges anyone who limits the word to one tie to prove it from a source nobody disputes, since an opponent can claim as much for another. Verses support his wide reading: Satan's refusal in 14:22, the friends of 43:67, the question of 37:25, where none helps another. For kinship he cites 9:114, on Ibrahim (AS) and his father: such a man is not helped by his relative, even one who is a friend of Allah. The Muyassar is as wide: every tie of this world, kinship, following, religion and others.",
+            "bn": "কেউ যদি বলে শব্দটা শুধু এক ধরনের বাঁধনের জন্য, তাকে তাবারী চ্যালেঞ্জ করেন: এমন দলিল আনুন যা নিয়ে কারও বিরোধ নেই। কারণ প্রতিপক্ষও অন্য বাঁধনের পক্ষে একই দাবি তুলতে পারে। নিজের ব্যাপক অর্থের পক্ষে তিনি আয়াত আনেন: ১৪:২২ আয়াতে শয়তানের হাত গুটিয়ে নেওয়া, ৪৩:৬৭ আয়াতের বন্ধুরা, ৩৭:২৫ আয়াতের প্রশ্ন, যেখানে কেউ কারও সাহায্যে আসে না। আত্মীয়তার বেলায় আনেন ৯:১১৪, ইবরাহীম (আঃ) ও তাঁর পিতার কথা। এমন মানুষের কাজে তার আত্মীয় আসে না, সে আত্মীয় আল্লাহর বন্ধু হলেও। মুয়াসসারের কথাও এতটাই খোলা: দুনিয়ার সব সম্পর্ক, আত্মীয়তা, অনুসরণ, ধর্ম আর অন্য সব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Load Each Side Keeps",
+          "bn": "যার বোঝা তার কাঁধেই"
+        },
+        "p": [
+          {
+            "en": "When the leaders walk away, who carries the blame? Ibn Kathir sets two other scenes beside this verse. In 34:31 to 34:33 the arrogant deny that they kept anyone from guidance, the weak answer that it was plotting by night and day, and the passage ends by asking whether they are repaid for anything but what they used to do. In 14:22 Satan says he had no authority over them: he called, and they answered. Each scene has its own reflection. In neither is either party cleared by the guilt of the other.",
+            "bn": "নেতারা সরে গেলে দোষটা কার ঘাড়ে থাকে? ইবন কাসীর এ আয়াতের পাশে আরও দুটি দৃশ্য রাখেন। ৩৪:৩১ থেকে ৩৪:৩৩ আয়াতে অহংকারীরা অস্বীকার করে যে তারা কাউকে হেদায়েত থেকে ফিরিয়ে রেখেছিল। দুর্বলরা জবাব দেয়, এ তো ছিল রাত-দিনের চক্রান্ত। শেষে প্রশ্ন আসে, তারা যা করত তা ছাড়া আর কিসের প্রতিফল কি তারা পাচ্ছে? ১৪:২২ আয়াতে শয়তান বলে, তাদের ওপর তার কোনো ক্ষমতা ছিল না। সে ডেকেছে, তারা সাড়া দিয়েছে। দুটি দৃশ্যেরই আলাদা লেখা আছে। কোথাও এক পক্ষের দোষে অন্য পক্ষের দোষ মুছে যায় না।"
+          },
+          {
+            "en": "No commentary read here attaches a hadith of the Prophet ﷺ to this verse itself. A general narration, not tied to it, weighs both sides. Muslim records in his Sahih (2674), from Abu Hurayra (RA), that whoever calls people to error carries a sin like that of those who follow him, and nothing is taken off theirs; calling to guidance brings reward in the same way. The reflection on 16:88 quotes it whole. So disowning his followers does not lighten a leader's load, and a follower cannot hand over his own.",
+            "bn": "এখানে পড়া কোনো তাফসীর ঠিক এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদিস জুড়ে দেয়নি। একটি সাধারণ হাদিস আছে, এ আয়াতের সঙ্গে বাঁধা নয়, তবে দুই পক্ষের হিসাবই তাতে আছে। মুসলিম তাঁর সহীহ গ্রন্থে (২৬৭৪) আবু হুরাইরা (রাঃ) থেকে বর্ণনা করেন: যে মানুষকে গোমরাহির দিকে ডাকে, তার ঘাড়ে চাপে অনুসারীদের গুনাহের মতোই গুনাহ, আর তাদের গুনাহ থেকেও কিছু কমে না। হেদায়েতের দিকে ডাকলে সওয়াবও মেলে একইভাবে। পুরো হাদিসটি আছে ১৬:৮৮ আয়াতের লেখায়। তাই অনুসারীদের অস্বীকার করলেই নেতার বোঝা নামে না। আর অনুসারীও নিজের বোঝা অন্যকে ধরিয়ে দিতে পারে না।"
+          },
+          {
+            "en": "None of this should be turned on people who were deceived; that is this article's own caution. The verse shows people who followed in shirk and were still following when the punishment came into view. Someone misled by a trusted teacher, employer or relative, who left on finding out, has done in time what these followers wish for too late. Qatada called the followers weak. Weakness did not cancel their choice, but it is a reason to meet anyone leaving such a hold with help, and not with shame.",
+            "bn": "যারা প্রতারিত হয়েছে, এসব কথা তাদের দিকে ছুড়ে দেওয়ার জন্য নয়। এরপরের কথাগুলো এ লেখার নিজের। আয়াতে যাদের দেখা যায়, তারা শিরকে অন্যের পেছনে চলেছে, আর আযাব চোখে পড়ার সময়ও চলছিল। কেউ হয়তো শিক্ষক, মালিক বা আত্মীয়কে বিশ্বাস করে ভুল পথে গিয়েছিলেন, পরে বুঝতে পেরে সরে এসেছেন। এ অনুসারীরা বড় দেরিতে যা চায়, তিনি তা সময় থাকতেই করেছেন। কাতাদা অনুসারীদের দুর্বল বলেছেন। দুর্বলতায় তাদের সিদ্ধান্তের দায় মুছে যায়নি। তবু এমন কবজা থেকে কেউ বেরিয়ে এলে তাঁকে লজ্জা না দিয়ে সাহায্য করার একটা কারণ এখানেই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Ours to Cut",
+          "bn": "ছেঁড়ার দায়িত্ব আমাদের নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes: people followed in disbelief, and those who followed them, on a Day when the punishment is before their eyes. It licenses nothing against any living person or community. It gives nobody leave to point at a scholar, a party or a family and call them the followed of this verse, or to break with relatives in its name. The cords in it are cut on that Day, and how any living person's life will end is known to Allah alone.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতে যা আছে, আয়াত শুধু তারই বর্ণনা দেয়: কুফরে যাদের অনুসরণ করা হতো আর যারা অনুসরণ করত, এমন এক দিনে যখন আযাব তাদের চোখের সামনে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। কোনো আলেম, দল বা পরিবারের দিকে আঙুল তুলে বলা যাবে না যে এরাই এ আয়াতের সেই নেতা। এ আয়াতের নামে আত্মীয়তা ছিন্ন করার অনুমতিও কারও নেই। আয়াতের রশিগুলো ছিঁড়বে সেই দিনে। আর কোন জীবিত মানুষের শেষটা কেমন হবে, তা শুধু আল্লাহ জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fastened to What Lasts",
+          "bn": "যা টেকে তার সঙ্গে বাঁধা"
+        },
+        "p": [
+          {
+            "en": "Following is not condemned in itself. As-Sa'di says why these bonds came apart: they were for other than Allah, against His command, and tied to falsehood, which has no reality. Against them he sets whoever ties himself to Allah, the True King, and makes his deeds sincere for Him: he finds his reward with his Lord, not cut off. As-Sa'di closes with 47:1 to 47:3, where the verb of this verse returns twice: those who disbelieve followed falsehood, and those who believe followed the truth from their Lord.",
+            "bn": "কারও পেছনে চলাটাই দোষ, এমন নয়। এ সম্পর্কগুলো কেন ছিঁড়ল, সা'দী তা বলেন: এগুলো ছিল আল্লাহ ছাড়া অন্যের জন্য, তাঁর হুকুমের বিপরীতে, আর বাঁধা ছিল বাতিলের সঙ্গে, যার কোনো বাস্তবতা নেই। উল্টো দিকে তিনি রাখেন তাকে, যে নিজেকে বাঁধে সত্য বাদশাহ আল্লাহর সঙ্গে আর আমল করে খাঁটিভাবে তাঁরই জন্য। সে রবের কাছে তার প্রতিদান পায়, যা ছিন্ন হওয়ার নয়। সা'দী শেষ করেন ৪৭:১ থেকে ৪৭:৩ আয়াত দিয়ে। এ আয়াতের ক্রিয়াটি সেখানে দুবার ফিরে আসে: যারা কুফরি করেছে তারা অনুসরণ করেছে বাতিলের, আর যারা ঈমান এনেছে তারা অনুসরণ করেছে তাদের রবের পক্ষ থেকে আসা সত্যের।"
+          },
+          {
+            "en": "So a cord can be tested early, while it still feels sound. Take one tie you lean on: a friendship, a family name, a group whose approval matters, a piece of work you are proud of. Ask what the far end is fastened to. If it draws you towards what Allah loves, look after it. If it holds only as long as both of you stay quiet about a wrong, it is thinner than it looks. Finding that out today may cost no more than an honest sentence to a friend.",
+            "bn": "রশি তাই আগেভাগেই টেনে দেখা যায়, যখন তা মজবুত মনে হচ্ছে। যে বাঁধনে আপনি ভর দিয়ে আছেন, তার একটা ধরুন: কোনো বন্ধুত্ব, বংশের নাম, এমন কোনো দল যার বাহবা আপনার কাছে দামি, কিংবা এমন কোনো কাজ যা নিয়ে আপনার গর্ব। দেখুন, রশির ওই মাথাটা কিসে বাঁধা। আল্লাহ যা ভালোবাসেন, তা যদি আপনাকে সেদিকে টানে, তবে তার যত্ন নিন। আর যদি তা টেকে শুধু ততদিন, যতদিন দুজনেই একটা অন্যায় নিয়ে চুপ থাকেন, তবে দেখতে যতটা মোটা, আসলে ততটা নয়। আজ সেটা জেনে নিতে হয়তো বন্ধুকে বলা একটা সৎ কথাই যথেষ্ট।"
+          }
+        ]
+      }
+    ]
+  },
   "2:167": {
     "sections": [
       {

@@ -73223,6 +73223,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When Allah and His Messenger ﷺ have settled a matter, let your own wish give way; and never dress your own wish up as their command to others.",
     "lessonBn": "আল্লাহ ও তাঁর রসূল ﷺ কোনো বিষয়ে ফয়সালা দিলে নিজের ইচ্ছাকে সরে দাঁড়াতে দিন, আর নিজের ইচ্ছাকে কখনো তাঁদের আদেশ বলে অন্যের ওপর চাপাবেন না।"
+  },
+  "2:166": {
+    "reflectionEn": "There are people I would follow almost anywhere. In this verse, people like that stand with those who followed them, and the ones in front step away first. They have seen the punishment, and they let go. Then every cord that held the two sides together is cut. Affection, blood, standing, shared work: none of it will bear any weight. It makes me look at my own ties while they still feel strong. Some were tied for Allah's sake. Some hold only because we want the same thing, or keep the same secret. Following someone is not the fault here; where these people were led is. So whom do I walk behind today, and what is the cord between us fastened to?",
+    "reflectionBn": "কিছু মানুষ আছে, যাদের পেছনে আমি প্রায় যেকোনো জায়গায় চলে যেতে পারি। এ আয়াতে তেমন মানুষেরা দাঁড়িয়ে আছে তাদের অনুসারীদের সঙ্গে। আর সামনে যারা ছিল, তারাই আগে সরে যায়। আযাব চোখে পড়েছে, তাই হাত ছেড়ে দিয়েছে। তারপর দুই পক্ষকে বেঁধে রাখা সব রশি ছিঁড়ে যায়। ভালোবাসা, রক্তের টান, মান-মর্যাদা, একসঙ্গে করা কাজ, কোনোটাই আর ভার নিতে পারে না। নিজের বাঁধনগুলোর দিকে তাই এখনই তাকাই, যখন সেগুলো মজবুত মনে হয়। কিছু বাঁধন আল্লাহর জন্য। কিছু টিকে আছে শুধু এজন্য যে আমরা একই জিনিস চাই, কিংবা একই গোপন কথা চেপে রাখি। কারও পেছনে চলাটা এখানে দোষ নয়, দোষ হলো এরা যেদিকে গেছে সেদিকে যাওয়া। তাহলে আজ আমি কার পেছনে হাঁটছি? আর আমাদের মাঝের রশিটা কিসের সঙ্গে বাঁধা?",
+    "pointsEn": [
+      "Which of my friendships would still stand if the thing we both want were taken away?",
+      "Who would I find hard to refuse, even if they asked me for something wrong?",
+      "Have I ever stepped away from someone who trusted my lead, just when it began to cost me?",
+      "What am I quietly counting on to save me: a name, a group, a relative, my own past good?",
+      "Is there someone coming out of a bad influence whom I have judged when I could have helped?"
+    ],
+    "pointsBn": [
+      "আমরা দুজনেই যা চাই, সেটা সরিয়ে নিলে আমার কোন কোন বন্ধুত্ব টিকে থাকবে?",
+      "অন্যায় কিছু চাইলেও কাকে না বলতে আমার কষ্ট হবে?",
+      "কেউ আমার ওপর ভরসা করে পেছনে চলছিল, আর আমার ক্ষতি শুরু হতেই আমি সরে গেছি, এমন কি কখনো হয়েছে?",
+      "মনে মনে কিসের ভরসায় বসে আছি যে সেটাই আমাকে বাঁচাবে: নাম, দল, কোনো আত্মীয়, নাকি আগে করা কোনো নেকি?",
+      "খারাপ প্রভাব থেকে বেরিয়ে আসছে, এমন কাউকে কি আমি সাহায্য না করে বিচার করেছি?"
+    ],
+    "lessonEn": "Look at what each of your ties is fastened to, and hold on to the ones made for Allah, because every other cord will be cut.",
+    "lessonBn": "আপনার প্রতিটি বাঁধন কিসের সঙ্গে বাঁধা, দেখে নিন। আল্লাহর জন্য যে বাঁধন, সেটাই ধরে রাখুন। বাকি সব রশি একদিন ছিঁড়ে যাবে।"
   }
 };
 
