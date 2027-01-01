@@ -75723,6 +75723,24 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "If you broke your word to Allah and are still standing, that is His favour and not your merit; use the time He has given you to come back.",
     "lessonBn": "আল্লাহকে দেওয়া কথা ভেঙেও যদি আপনি টিকে থাকেন, তা আপনার যোগ্যতা নয়, তাঁর অনুগ্রহ। যে সময় তিনি দিয়েছেন, তা ফিরে আসার কাজে লাগান।"
+  },
+  "81:17": {
+    "reflectionEn": "Allah swears by the night, and uses a verb that can face either way. Some early readers heard the dark closing in at evening. Others heard it turning to leave just before dawn. One word holds both ends of the night, and careful readers have argued for each. I know both hours. There is the evening when a worry grows larger as the light goes, and there is the last stretch before morning when the dark is already thinning, though I cannot yet see it. In the middle I often forget that the night has a far edge at all. The One who swears by it brings it and takes it away. When the dark settles on me tonight, will I remember whose night it is?",
+    "reflectionBn": "আল্লাহ রাতের শপথ করছেন এমন এক শব্দে, যার মুখ দুদিকেই ফেরানো যায়। আগের যুগের কেউ এতে শুনেছেন সন্ধ্যার অন্ধকার ঘনিয়ে আসা। কেউ শুনেছেন ভোরের ঠিক আগে অন্ধকারের বিদায় নেওয়া। এক শব্দেই ধরা আছে রাতের দুই প্রান্ত, আর দুই মতের পক্ষেই যত্নশীল পাঠকেরা যুক্তি দিয়েছেন। দুটো সময়ই আমার চেনা। সন্ধ্যায় আলো কমে, আর মনের দুশ্চিন্তা বাড়ে। আবার ভোরের আগের শেষ প্রহরে অন্ধকার পাতলা হতে শুরু করে, শুধু আমার চোখে তখনো ধরা পড়ে না। মাঝরাতে প্রায়ই ভুলে যাই, এ রাতেরও একটা ওপার আছে। যিনি রাতের শপথ করছেন, তিনিই রাত আনেন, তিনিই সরিয়ে নেন। আজ রাতে অন্ধকার নেমে এলে আমার কি মনে থাকবে, রাতটা কার?",
+    "pointsEn": [
+      "What worry of mine grows larger every evening, and have I ever handed it to Allah before I sleep?",
+      "When I am in the middle of a hard stretch, what helps me remember that it has an end?",
+      "What do I usually do in the last part of the night, and what would I like to be found doing then?",
+      "When a word of the Qur'an can be read in two sound ways, do I enjoy learning both, or rush to keep only one?"
+    ],
+    "pointsBn": [
+      "আমার কোন দুশ্চিন্তাটা প্রতি সন্ধ্যায় বড় হয়ে ওঠে? ঘুমানোর আগে কখনো কি তা আল্লাহর হাতে তুলে দিয়েছি?",
+      "কঠিন সময়ের মাঝখানে দাঁড়িয়ে কোন জিনিসটা আমাকে মনে করিয়ে দেয় যে এরও শেষ আছে?",
+      "রাতের শেষ ভাগে আমি সাধারণত কী করি? আর তখন নিজেকে কোন অবস্থায় দেখতে পেলে আমার ভালো লাগত?",
+      "কুরআনের কোনো শব্দের যখন দুটি গ্রহণযোগ্য অর্থ থাকে, আমি কি দুটিই আনন্দ নিয়ে শিখি, নাকি তাড়াহুড়া করে একটিই রেখে দিই?"
+    ],
+    "lessonEn": "Whether the dark is closing in or about to lift, it moves by Allah's command. Meet the start of the night and its end with His remembrance.",
+    "lessonBn": "অন্ধকার ঘনিয়ে আসুক বা সরে যাওয়ার মুখে থাকুক, তা চলে আল্লাহরই হুকুমে। রাতের শুরু আর শেষ, দুই সময়কেই বরণ করুন তাঁর জিকিরে।"
   }
 };
 

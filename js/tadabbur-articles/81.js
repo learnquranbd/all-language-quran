@@ -1611,6 +1611,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "81:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Verb Found Only Here",
+          "bn": "যে ক্রিয়া আর কোথাও নেই"
+        },
+        "p": [
+          {
+            "en": "Wa-l-layli idha 'as'asa: and by the night when it does what this verb says. The sentence is three words long in Arabic, and the whole discussion turns on the last of them. 'As'asa occurs nowhere else in the Qur'an, so no second verse can be laid beside it to fix its sense. The commentators read here record two meanings, and the two are opposites: the night comes on with its darkness, or the night turns its back and goes. Both have early authorities behind them, and the later scholars who chose between them did not choose alike.",
+            "bn": "ওয়াল-লাইলি ইযা আসআসা: শপথ রাতের, যখন সে তা-ই করে, যা এই ক্রিয়াটি বলে। আরবিতে বাক্যটিতে শব্দ তিনটি, আর সব আলোচনা ঘোরে শেষ শব্দটিকে ঘিরে। আসআসা কুরআনে আর কোথাও আসেনি। তাই অন্য কোনো আয়াত পাশে রেখে এর অর্থ স্থির করার উপায় নেই। এখানে দেখা তাফসীরগুলোতে দুটি অর্থ পাওয়া যায়, আর দুটি পরস্পরের উল্টো। হয় রাত তার অন্ধকার নিয়ে আসছে, নয়তো রাত পিঠ ফিরিয়ে চলে যাচ্ছে। দুই মতের পক্ষেই আগের যুগের আলেমরা আছেন। পরের যুগে যাঁরা বাছাই করেছেন, তাঁদের বাছাইও এক হয়নি।"
+          },
+          {
+            "en": "The oath itself is not in doubt. At-Tabari restates it, our Lord swore by the night when it 'as'asa, and leaves the verb as it stands before he opens the dispute. The stars of 81:15 and 81:16 came first and have their own article; the dawn follows in 81:18; what all of them were sworn for is stated in 81:19, also treated separately. This page stays with the night. Which end of the darkness is meant may sound like a small question, but the answers show how careful readers work when a word will bear two senses.",
+            "bn": "শপথটি নিয়ে কোনো সংশয় নেই। তাবারী কথাটি আবার বলেন: আমাদের রব শপথ করেছেন রাতের, যখন তা আসআসা। মতভেদের আলোচনায় ঢোকার আগে ক্রিয়াটিকে তিনি যেমন আছে তেমনই রেখে দেন। আগে এসেছে ৮১:১৫ ও ৮১:১৬ আয়াতের তারা, তাদের আলাদা প্রবন্ধ আছে। ভোর আসে এর পরে, ৮১:১৮ আয়াতে। এত শপথ কীসের জন্য, তা বলা হয়েছে ৮১:১৯ আয়াতে, সেটির আলোচনাও আলাদা। এই লেখা থাকবে শুধু রাতকে নিয়ে। অন্ধকারের কোন প্রান্ত বোঝানো হচ্ছে, প্রশ্নটা ছোট মনে হতে পারে। কিন্তু একটি শব্দ যখন দুই অর্থ বহন করে, তখন যত্নশীল পাঠক কীভাবে এগোন, উত্তরগুলো তা দেখিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Night Seen Leaving",
+          "bn": "বিদায়ের পথে রাত"
+        },
+        "p": [
+          {
+            "en": "At-Tabari lists first those who said the night is departing. He has it from Ibn 'Abbas (RA) by two routes, one through 'Ali ibn Abi Talha and one that Ibn Kathir names as al-'Awfi's, and both give the same gloss: when it turns its back. Qatada says the same, again by two routes, and so does ad-Dahhak. Ibn Zayd says that 'as'asa means it turned away, and then speaks of the dawn breathing from over here, pointing to the east. Ibn Kathir names Ibn Zayd's father, Zayd ibn Aslam, beside him: it went, and turned away.",
+            "bn": "রাত বিদায় নিচ্ছে, এ কথা যাঁরা বলেছেন, তাবারী তাঁদের আগে এনেছেন। ইবন আব্বাস (রাঃ) থেকে মতটি তিনি আনেন দুই সূত্রে। একটি আলী ইবন আবী তালহার, অন্যটিকে ইবন কাসীর আওফীর সূত্র বলে উল্লেখ করেন। দুই সূত্রেই ব্যাখ্যা এক: যখন তা পিঠ ফিরিয়ে চলে যায়। কাতাদাও তা-ই বলেন, সেটিও দুই সূত্রে। দাহহাকের কথাও একই। ইবন যায়দ বলেন, আসআসা মানে তা মুখ ফিরিয়ে চলে গেল। এরপর তিনি পূর্ব দিকে ইশারা করে বলেন, ভোর নিঃশ্বাস ফেলে এদিক থেকে। ইবন কাসীর তাঁর পাশে তাঁর বাবা যায়দ ইবন আসলামের নামও আনেন: রাত গেল, মুখ ফিরিয়ে নিল।"
+          },
+          {
+            "en": "Some put the claim more strongly. Al-Qurtubi opens with a sentence of al-Farra', which he has through al-Jawhari: the commentators are agreed that 'as'asa means it turned back. Al-Baghawi gives one name, al-Hasan, for the arriving night, and assigns the departing night to the others. As-Sa'di's note is a few words long: it turned back, and it is said, it came on. So the leaving night holds first place in several books. Yet the agreement al-Farra' spoke of does not last to the end of al-Qurtubi's own paragraph, where the other reading appears with names attached.",
+            "bn": "কেউ কেউ দাবিটি আরও জোর দিয়ে করেছেন। কুরতুবী শুরু করেন ফাররার একটি কথা দিয়ে, যা তিনি পেয়েছেন জাওহারীর মাধ্যমে: আসআসা মানে বিদায় নেওয়া, এ বিষয়ে তাফসীরকারেরা একমত। বাগাভী আগমনের পক্ষে নাম নেন একজনেরই, হাসানের। বিদায়ের মতটি তিনি দেন বাকিদের। সা'দীর মন্তব্য মাত্র কয়েক শব্দের: বিদায় নিল, আর বলা হয়েছে, এগিয়ে এল। এভাবে কয়েকটি কিতাবে বিদায়ী রাতই প্রথম জায়গা পেয়েছে। তবে ফাররা যে ঐকমত্যের কথা বলেছেন, কুরতুবীর নিজের আলোচনাতেই তা শেষ পর্যন্ত টেকে না। সেখানে একটু পরেই অন্য মতটি আসে, নামধাম সহ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Night Seen Arriving",
+          "bn": "ঘনিয়ে আসা রাত"
+        },
+        "p": [
+          {
+            "en": "The second group heard the night coming on. At-Tabari heads their reports with the words: when it comes on with its darkness. Al-Hasan said it is when the night covers people. 'Atiyya gave no definition at all; he pointed with his hand toward the place of sunset. Ibn Kathir reports Sa'id ibn Jubayr's gloss, when it begins, and Mujahid's, it grew dark. The Muyassar takes this side without mentioning the other, and in its single sentence on these verses the night is the night when it comes on with its darkness.",
+            "bn": "দ্বিতীয় দল শুনেছেন রাতের এগিয়ে আসা। তাঁদের বর্ণনার শিরোনামে তাবারী লেখেন: যখন তা নিজের অন্ধকার নিয়ে আসে। হাসান বলেন, যখন রাত মানুষকে ঢেকে ফেলে। আতিয়্যা কোনো সংজ্ঞাই দেননি, হাত দিয়ে শুধু সূর্য ডোবার দিকটা দেখিয়ে দিয়েছেন। ইবন কাসীর সাঈদ ইবন জুবাইরের ব্যাখ্যা আনেন, যখন তা শুরু হয়। মুজাহিদের ব্যাখ্যাও আনেন, অন্ধকার হলো। মুয়াসসার অন্য মতের উল্লেখ না করেই এই পক্ষ নেয়। এই আয়াতগুলো নিয়ে তার একটিমাত্র বাক্যে রাত মানে সেই রাত, যা অন্ধকার নিয়ে এগিয়ে আসে।"
+          },
+          {
+            "en": "Some names stand on both sides. In at-Tabari, Mujahid's gloss is its coming on, followed by the words: and it is said, its turning back. Ibn Kathir lists Mujahid under each meaning. Al-Qurtubi, citing al-Mahdawi, gives the departing night from Ibn 'Abbas (RA), Mujahid and others, then says the arriving night is narrated from those two as well, and from al-Hasan and others. At-Tabari has only the departing night from Ibn 'Abbas (RA) here. Counting names will not settle the matter, then, because the same man may be counted twice.",
+            "bn": "কয়েকটি নাম আছে দুই পক্ষেই। তাবারীর কিতাবে মুজাহিদের ব্যাখ্যা হলো রাতের আগমন, তার ঠিক পরেই আছে: আর বলা হয়, তার বিদায়। ইবন কাসীর দুই অর্থের নিচেই মুজাহিদের নাম লেখেন। কুরতুবী মাহদাবীর বরাতে বিদায়ের মতটি আনেন ইবন আব্বাস (রাঃ), মুজাহিদ ও অন্যদের থেকে। তারপর বলেন, আগমনের মতটিও এই দুজন থেকে বর্ণিত, সেই সঙ্গে হাসান ও অন্যদের থেকেও। তাবারীর কাছে এ আয়াতে ইবন আব্বাস (রাঃ) থেকে আছে শুধু বিদায়ের মতটি। তাই নাম গুনে মীমাংসা হবে না, একই মানুষ যে দুবার গোনা পড়তে পারেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Ali at the Market Gate",
+          "bn": "বাজারের ফটকে আলী (রাঃ)"
+        },
+        "p": [
+          {
+            "en": "One report gives the verse a scene. At-Tabari narrates from Abu 'Abd ar-Rahman that 'Ali (RA) came out by the gate of the market when the morning, or the dawn, had risen, and recited this verse and the next. He asked where the man was who had asked about the witr prayer, and said that this was the hour for it. In another version he comes out after the call to the morning prayer. In a third, through a man the chain leaves unnamed, Abu Zabyan is walking behind 'Ali (RA) toward the east when 'Ali (RA) faces the dawn and recites this verse.",
+            "bn": "একটি বর্ণনায় আয়াতটির সঙ্গে একটি দৃশ্য পাওয়া যায়। তাবারী আবু আবদুর রহমান থেকে আনেন, সকাল বা ফজর হয়ে গেছে, এমন সময় আলী (রাঃ) বাজারের ফটকের দিক দিয়ে বেরিয়ে এলেন। তিনি এই আয়াত ও পরের আয়াতটি পড়লেন। তারপর জানতে চাইলেন, বিতর নামাজ নিয়ে যে প্রশ্ন করেছিল, সে কোথায়। বললেন, এটাই তার সময়। আরেক বর্ণনায় তিনি বেরিয়েছেন ফজরের আজানের পরে। তৃতীয় একটি বর্ণনা এসেছে এমন একজনের মাধ্যমে, সনদে যাঁর নাম নেই। সেখানে আবু যাবইয়ান আলী (রাঃ)-এর পেছনে পূর্ব দিকে হাঁটছেন, আর আলী (রাঃ) ভোরের দিকে মুখ করে এ আয়াত পড়ছেন।"
+          },
+          {
+            "en": "At-Tabari places all three under the departing night and adds no comment. The hour suggests why: whoever recites this verse with the dawn in front of him is watching a night on its way out. Ibn Kathir brings the same scene from Abu Dawud at-Tayalisi, and there 'Ali (RA) himself uses the word adbara, it has turned back. These are reports of a Companion's words, not of the Prophet's ﷺ. How late the witr may be prayed is a question for the jurists, and nothing is ruled on here. The report matters for the moment at which the verse was recited.",
+            "bn": "তিনটি বর্ণনাই তাবারী রেখেছেন বিদায়ী রাতের মতের নিচে, নিজে কোনো মন্তব্য করেননি। কারণটা সময় থেকেই আন্দাজ করা যায়। ভোরকে সামনে রেখে যিনি এ আয়াত পড়ছেন, তিনি তো রাতের চলে যাওয়াই দেখছেন। একই দৃশ্য ইবন কাসীর আনেন আবু দাউদ তায়ালিসী থেকে। সেখানে আলী (রাঃ) নিজেই আদবারা শব্দটি বলেন, অর্থাৎ তা বিদায় নিয়েছে। এগুলো একজন সাহাবির কথার বর্ণনা, নবী ﷺ-এর কথার নয়। বিতর কত দেরি করে পড়া যায়, সে প্রশ্ন ফকিহদের, এখানে তার কোনো ফয়সালা দেওয়া হচ্ছে না। এ বর্ণনার গুরুত্ব অন্য জায়গায়: আয়াতটি ঠিক কোন মুহূর্তে পড়া হয়েছিল, তা এতে ধরা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Dawn as Evidence",
+          "bn": "ভোর যখন দলিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari gives his verdict and his reason together. The reading nearest to being right, in his view, is that the night turns back, because of what comes next: and by the dawn when it breathes. That, he says, shows that the oath is by the night departing and by the day arriving. He explains the breathing in 81:18 as the light of the day when it comes on and becomes clear. On his reading, then, the two verses describe one moment from its two sides: as one withdraws the other enters, and the oaths meet at daybreak.",
+            "bn": "তাবারী তাঁর রায় আর তার কারণ একসঙ্গেই দেন। তাঁর কাছে বেশি সঠিক মত হলো, রাত বিদায় নিচ্ছে। কারণ ঠিক পরের কথাটি: শপথ ভোরের, যখন তা নিঃশ্বাস ফেলে। তিনি বলেন, এতে বোঝা যায় শপথটি বিদায়ী রাতের আর আগমনী দিনের। ৮১:১৮ আয়াতের নিঃশ্বাসকে তিনি ব্যাখ্যা করেন দিনের আলো হিসেবে, যখন তা আসে আর স্পষ্ট হয়ে ওঠে। তাঁর পাঠে তাই দুই আয়াতে একই মুহূর্তের দুই দিক দেখা যায়। একজন সরে যাচ্ছে, অন্যজন ঢুকছে, আর দুই শপথ এসে মিলছে দিন ফোটার ক্ষণে।"
+          },
+          {
+            "en": "Then he turns to usage. The Arabs, he writes, say 'as'asa and sa'sa'a of the night when it turns back and only a little of it remains; al-Baghawi repeats this, and al-Qurtubi gives it from al-Farra'. For the first form at-Tabari cites 'Alqama ibn Qurt: \"until, when the dawn breathed for her, and its night cleared away from her and departed\" (our translation). The poet puts side by side the same two verbs that the surah does, in the opposite order, and at-Tabari adds the gloss: he means that it turned back.",
+            "bn": "এরপর তিনি যান আরবদের মুখের ভাষায়। তিনি লেখেন, রাত যখন বিদায় নেয় আর সামান্যই বাকি থাকে, আরবরা তখন বলে আসআসা, আবার বলে সা'সাআ। বাগাভীও কথাটি বলেন, আর কুরতুবী তা আনেন ফাররা থেকে। প্রথম শব্দটির পক্ষে তাবারী আলকামা ইবন কুরতের কবিতা আনেন: \"অবশেষে ভোর যখন তার জন্য নিঃশ্বাস ফেলল, আর তার উপর থেকে রাত সরে গেল ও বিদায় নিল\" (আমাদের অনুবাদ)। সূরাটিতে যে দুটি ক্রিয়া পাশাপাশি, কবির লাইনেও সেই দুটিই পাশাপাশি, শুধু ক্রমটা উল্টো। তাবারী সঙ্গে বলে দেন, কবি বোঝাচ্ছেন রাতের চলে যাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dark Set Against Light",
+          "bn": "আলোর মুখোমুখি অন্ধকার"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir knows at-Tabari's choice, reports his reason and his line of verse, and decides the other way. In his view the night is coming on. He grants that the word may properly be used of departing, but finds arriving more fitting here: it is as though Allah swore by the night and its darkness when it comes, and by the dawn and its light when it shines out. So the next verse, which at-Tabari used as proof, serves him too. He sees two arrivals, one of darkness and one of light, each sworn by at its own appearing.",
+            "bn": "তাবারী কোনটি বেছেছেন, ইবন কাসীর তা জানেন। তাঁর যুক্তি আর কবিতার লাইনটিও তিনি উল্লেখ করেন, তারপর সিদ্ধান্ত নেন উল্টো দিকে। তাঁর মতে রাত এখানে আসছে। শব্দটি বিদায় অর্থেও ঠিক, এ কথা তিনি মানেন। তবে এখানে আগমনই তাঁর কাছে বেশি মানানসই। যেন আল্লাহ শপথ করছেন রাত ও তার অন্ধকারের, যখন তা আসে, আর ভোর ও তার আলোর, যখন তা ঝলমল করে ওঠে। যে পরের আয়াতটি তাবারীর দলিল, সেটি তাই তাঁরও কাজে লাগে। তিনি দেখেন দুটি আগমন, একটি অন্ধকারের, একটি আলোর। শপথ হচ্ছে প্রতিটির দেখা দেওয়ার মুহূর্তের।"
+          },
+          {
+            "en": "His support comes from other verses. He cites 92:1 and 92:2, the night as it covers and the day as it shows itself; 93:1 and 93:2, the forenoon and the night when it falls still; and 6:96, where Allah splits the daybreak and has made the night for rest. In each of them dark and light are named side by side. Then he reports a further view, from many of the scholars of the principles of law: 'as'asa is shared between coming and going, and on that basis each of the two may rightly be meant. He closes the point with: and Allah knows best.",
+            "bn": "তাঁর সমর্থন আসে অন্য আয়াত থেকে। তিনি আনেন ৯২:১ ও ৯২:২, রাত যখন ঢেকে ফেলে আর দিন যখন প্রকাশ পায়। আনেন ৯৩:১ ও ৯৩:২, পূর্বাহ্ন আর রাত, যখন তা নিঝুম হয়। আনেন ৬:৯৬, যেখানে আল্লাহ ভোর ফুটিয়ে তোলেন আর রাতকে করেছেন বিশ্রামের। প্রতিটিতেই অন্ধকার আর আলোর কথা পাশাপাশি। এরপর তিনি আরেকটি মত জানান, উসূলশাস্ত্রের বহু আলেমের: আসআসা শব্দটিতে আগমন ও বিদায় দুটিরই ভাগ আছে, তাই দুটির প্রতিটিই উদ্দেশ্য হওয়া ঠিক। আলোচনা তিনি শেষ করেন এই বলে: আল্লাহই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Darkness at Both Ends",
+          "bn": "দুই প্রান্তেই আঁধার"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi also gathers those who would not divide the word. Al-Khalil and others said that the night 'as'asa when it comes on or when it turns back. Al-Mubarrad counts the verb among the addad, words that carry opposite senses, and then brings the opposites together. Both meanings, he says, go back to one thing: the beginning of the darkness at its start, and its turning back at its end. On that account the verb belongs to the edges of the night, and the night has an edge at either end.",
+            "bn": "শব্দটিকে যাঁরা ভাগ করতে চাননি, কুরতুবী তাঁদের কথাও জড়ো করেন। খলীল ও অন্যরা বলেছেন, রাত এলেও আসআসা, গেলেও আসআসা। মুবাররাদ ক্রিয়াটিকে ধরেন আযদাদের মধ্যে, অর্থাৎ সেই সব শব্দের মধ্যে, যা পরস্পরবিরোধী দুই অর্থ বহন করে। এরপর তিনি দুই বিপরীতকে এক জায়গায় আনেন। তাঁর কথায়, দুই অর্থই ফিরে যায় একটি জিনিসের দিকে: শুরুতে অন্ধকারের সূচনা, আর শেষে তার বিদায়। এভাবে দেখলে ক্রিয়াটি রাতের কিনারার শব্দ, আর রাতের কিনারা তো দুই দিকেই।"
+          },
+          {
+            "en": "Al-Mawardi, as al-Qurtubi quotes him, looks for the root. Its origin, he says, is fullness, which is why a large cup is called 'uss, for being full of what it holds. The word was used of the night's coming because its filling has begun, and of its going because its filling is complete. Al-Qurtubi also lists creatures named from it: the wolf is called 'as'as because it prowls and hunts by night, and hedgehogs are 'asa'is because they come and go so often in the dark. None of this decides the verse, but it shows how much of the night the word can hold.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে মাওয়ার্দী খোঁজেন শব্দটির মূল। তিনি বলেন, এর গোড়ার অর্থ ভরে ওঠা। বড় পেয়ালাকে এ জন্যই উস বলা হয়, ভেতরের জিনিসে তা ভরা থাকে। রাতের আগমনে শব্দটি খাটে, কারণ তার ভরে ওঠা শুরু হয়েছে। বিদায়েও খাটে, কারণ সেই ভরে ওঠা তখন পূর্ণ। এই শব্দ থেকে নাম পাওয়া প্রাণীর কথাও কুরতুবী লেখেন। নেকড়েকে বলা হয় আসআস, কারণ সে রাতে ঘুরে ঘুরে শিকার খোঁজে। কাঁটাচুয়াদের বলা হয় আসাইস, কারণ রাতে তাদের আনাগোনা খুব বেশি। এতে আয়াতের অর্থের ফয়সালা হয় না, তবে বোঝা যায় শব্দটির ভেতরে রাতের কতখানি ধরে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Nights, Same Question",
+          "bn": "অন্য রাতেও একই প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "This is not the only oath by night that left early readers asking which way it was moving. On the night of 93:2 at-Tabari records from Ibn 'Abbas (RA) both when it comes and when it goes, through the same two routes that agree with each other on this verse; at-Tabari himself prefers stillness there. For 89:4 he says that the night travels on and goes, and the reflection on 89:1 shows Ibn Kathir weighing both directions. The Qur'an swears by the night several times, and each time the verb has had to be listened to afresh.",
+            "bn": "রাতের শপথ নিয়ে এমন প্রশ্ন শুধু এখানেই ওঠেনি। রাত কোন দিকে চলেছে, আগের যুগের পাঠকেরা অন্য আয়াতেও তা জানতে চেয়েছেন। ৯৩:২ আয়াতের রাত নিয়ে তাবারী ইবন আব্বাস (রাঃ) থেকে দুটি কথাই আনেন, যখন তা আসে আর যখন তা যায়। এসেছে সেই দুই সূত্রেই, এ আয়াতে যাদের কথা এক। তাবারী নিজে সেখানে বেছে নেন রাতের নিঝুম হওয়া। ৮৯:৪ আয়াতে তিনি বলেন, রাত পথ চলে বিদায় নেয়। ইবন কাসীর সেখানে দুই দিকই ওজন করে দেখেন, ৮৯:১ আয়াতের আলোচনায় তা আছে। কুরআন কয়েকবার রাতের শপথ করেছে, আর প্রতিবারই ক্রিয়াটিকে নতুন করে কান পেতে শুনতে হয়েছে।"
+          },
+          {
+            "en": "Two other verses use plainer verbs. In 92:1 the night covers, and at-Tabari explains that it covers the day with its darkness; the reflection on 91:4 compares that verb. In 74:33 the night turns back, adbara, the very word at-Tabari's first group uses to explain 'as'asa. Even there he has a report from Ibn 'Abbas (RA) that its turning back is its growing dark, and the reflection on 74:34 treats the two recitations of that verse. Beside these two, 'as'asa says less about direction, and the commentators have had to argue it from the verses around it.",
+            "bn": "আরও দুটি আয়াতে ক্রিয়া অনেক সোজা। ৯২:১ আয়াতে রাত ঢেকে ফেলে। তাবারী বুঝিয়ে দেন, অন্ধকার দিয়ে সে দিনকে ঢাকে। ৯১:৪ আয়াতের আলোচনায় সেই ক্রিয়ার তুলনা আছে। ৭৪:৩৩ আয়াতে রাত বিদায় নেয়, আদবারা। তাবারীর প্রথম দল ঠিক এই শব্দ দিয়েই আসআসার ব্যাখ্যা করেন। অথচ সেখানেও তাঁর কাছে ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আছে, যাতে এই বিদায় মানে রাতের অন্ধকার হওয়া। সে আয়াতের দুই কিরাতের কথা আছে ৭৪:৩৪ আয়াতের আলোচনায়। এ দুটির পাশে আসআসা দিক নিয়ে কম কথা বলে। তাফসীরকারদের তাই আশপাশের আয়াত থেকে যুক্তি টানতে হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Between Dusk and Daybreak",
+          "bn": "সন্ধ্যা থেকে ভোরের মাঝে"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here brings a word from the Prophet ﷺ explaining the verb. Ibn Kathir does cite, for this passage, the report in Sahih Muslim (456) that 'Amr ibn Hurayth (RA) heard him recite this oath in the dawn prayer; the article on 81:19 gives it. It tells us when he recited the verse and leaves the meaning open. Sahih al-Bukhari (1954) has a general narration, not attached to this verse and quoted in the article on 36:37, which names the night's coming, the day's going and the sunset together as the sign for ending a fast.",
+            "bn": "এখানে দেখা কোনো তাফসীরে এই ক্রিয়ার ব্যাখ্যায় নবী ﷺ-এর কোনো কথা আসেনি। এই আয়াতগুলোর আলোচনায় ইবন কাসীর সহীহ মুসলিমের (৪৫৬) একটি বর্ণনা আনেন: আমর ইবন হুরাইস (রাঃ) ফজরের নামাজে নবী ﷺ-কে এই শপথ তিলাওয়াত করতে শুনেছিলেন। বর্ণনাটি আছে ৮১:১৯ আয়াতের প্রবন্ধে। তিনি কখন আয়াতটি পড়েছিলেন, এতে তা জানা যায়, অর্থের প্রশ্ন খোলাই থাকে। সহীহ বুখারীতে (১৯৫৪) একটি সাধারণ বর্ণনা আছে, এ আয়াতের সঙ্গে তা যুক্ত নয়। সেটি উদ্ধৃত হয়েছে ৩৬:৩৭ আয়াতের প্রবন্ধে। সেখানে রাতের আসা, দিনের যাওয়া আর সূর্য ডোবা, তিনটি একসঙ্গে রোজা ভাঙার আলামত।"
+          },
+          {
+            "en": "For the listener the two readings need not compete. Every night that comes is a night that will go, and whoever is inside it stands somewhere between its edges. As-Sa'di, on 81:18, calls the signs sworn by in these verses great signs. At dusk this oath can be heard as the dark closing in by Allah's command; in the last hour before Fajr it can be heard as the dark beginning to thin. Both hours have their prayers and their remembrance, and the very next oath is by the breath of morning.",
+            "bn": "শ্রোতার জন্য দুই পাঠের মধ্যে প্রতিযোগিতা লাগার দরকার নেই। যে রাত আসে, সে রাত যায়ও। রাতের ভেতরে যে আছে, সে আছে দুই কিনারার মাঝে কোথাও। ৮১:১৮ আয়াতের আলোচনায় সা'দী এই শপথের নিদর্শনগুলোকে বলেন মহান নিদর্শন। সন্ধ্যায় আয়াতটি শোনা যায় আল্লাহর হুকুমে অন্ধকার ঘনিয়ে আসার কথা হিসেবে। ফজরের আগের শেষ প্রহরে শোনা যায় অন্ধকার পাতলা হতে শুরু করার কথা হিসেবে। দুই সময়েরই নামাজ আছে, জিকির আছে। আর ঠিক পরের শপথটিই ভোরের নিঃশ্বাসের।"
+          }
+        ]
+      }
+    ]
+  },
   "81:19": {
     "sections": [
       {
