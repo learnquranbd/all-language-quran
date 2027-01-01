@@ -73783,6 +73783,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The One who measured the moon's fullness also measured its thinnest night. Do not despair in your own small seasons; keep moving, and trust Him to bring the light again.",
     "lessonBn": "চাঁদের ভরা রূপ যিনি মেপে দিয়েছেন, তার সবচেয়ে সরু রাতটিও তাঁরই মাপা। নিজের ছোট হয়ে আসা সময়ে নিরাশ হবেন না; চলতে থাকুন, আর ভরসা রাখুন তিনি আবার আলো আনবেন।"
+  },
+  "17:12": {
+    "reflectionEn": "It is late, the lamp is off, and the mind still wants one more hour of light. This verse says the dimness outside was arranged. Allah made the night and the day two signs, rubbed out the sign of the night, and left the sign of the day bright enough to see by. The day is for seeking what He gives. The pair together is for counting: years, dues, seasons of worship. Had every hour been equally bright, I would not know when to stop, or how much had passed. So the dark at my window is also something given to me. What did I seek today, and from whom? And if I can number my years this exactly, can I say what most of them were spent on?",
+    "reflectionBn": "রাত হয়েছে, বাতি নেভানো, তবু মন চায় আরও এক ঘণ্টা আলো। এ আয়াত বলছে, বাইরের এই আঁধার এমনি এমনি আসেনি, এর ব্যবস্থা করা হয়েছে। আল্লাহ রাত আর দিনকে দুটি নিদর্শন বানিয়েছেন। রাতের নিদর্শনটি মুছে দিয়েছেন, আর দিনেরটি রেখেছেন উজ্জ্বল, যাতে চোখে দেখা যায়। দিন হলো তাঁর অনুগ্রহ খোঁজার সময়। আর দুটো মিলে দেয় হিসাব: বছরের, দেনা-পাওনার, ইবাদতের মৌসুমের। সব ঘণ্টা সমান উজ্জ্বল হলে আমি বুঝতাম না কখন থামতে হবে, কতটা সময় চলে গেছে। তাই জানালার ওপাশের অন্ধকারটুকুও আমাকে দেওয়া এক নেয়ামত। আজ আমি কী খুঁজেছি, আর কার কাছে? বয়সের হিসাব তো এত নিখুঁতভাবে দিতে পারি, কিন্তু সেই বছরগুলোর বেশির ভাগ কিসে গেল, তা কি বলতে পারব?",
+    "pointsEn": [
+      "When did I last thank Allah for the dark, and not only for the morning?",
+      "What did I go looking for in today's daylight, and did I remember whose bounty it was?",
+      "Is there a debt, a promise or a missed fast whose due date I know but keep letting pass?",
+      "How many years have I counted so far, and which of them would I be glad to be asked about?",
+      "What keeps me awake into the hours that were made for rest, and is it worth what it takes from me?"
+    ],
+    "pointsBn": [
+      "শুধু সকালের জন্য নয়, রাতের অন্ধকারের জন্য শেষ কবে আল্লাহর শুকরিয়া আদায় করেছি?",
+      "আজ দিনের আলোয় আমি কী খুঁজতে বেরিয়েছিলাম? তা যে কার অনুগ্রহ, সে কথা কি মনে ছিল?",
+      "এমন কোনো ঋণ, ওয়াদা বা কাজা রোজা কি আছে, যার সময় আমি জানি, অথচ বারবার পার হতে দিচ্ছি?",
+      "এ পর্যন্ত কত বছর গুনেছি? তার মধ্যে কোন বছরগুলো নিয়ে প্রশ্ন করা হলে আমি খুশি হব?",
+      "বিশ্রামের জন্য বানানো সময়টাতে কী আমাকে জাগিয়ে রাখে? আমার কাছ থেকে সে যা নিয়ে যায়, তার দাম কি ততটা?"
+    ],
+    "lessonEn": "Take the night's dark and the day's light as two gifts: rest in one, seek Allah's bounty in the other, and keep honest count of the years passing between them.",
+    "lessonBn": "রাতের আঁধার আর দিনের আলো, দুটোকেই নেয়ামত হিসেবে নিন। একটিতে বিশ্রাম নিন, অন্যটিতে আল্লাহর অনুগ্রহ খুঁজুন, আর মাঝখানে যে বছরগুলো চলে যাচ্ছে তার সৎ হিসাব রাখুন।"
   }
 };
 

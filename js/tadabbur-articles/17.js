@@ -1367,6 +1367,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "17:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "After Haste, Measured Time",
+          "bn": "তাড়াহুড়ার পরে মাপা সময়"
+        },
+        "p": [
+          {
+            "en": "17:11 ended on man, who is ever hasty. The next verse speaks of something that is never rushed. Wa ja'alna al-layla wa an-nahara ayatayn: and We made the night and the day two signs. In twenty-three Arabic words Allah says what He did with each sign, gives two reasons, that you may seek bounty from your Lord and that you may know the number of years and the reckoning, and closes: and everything We have set out in detail.",
+            "bn": "১৭:১১ শেষ হয়েছিল মানুষের কথা দিয়ে, যে বড়ই তাড়াহুড়াপ্রবণ। পরের আয়াতে আসে এমন কিছু, যার কোনো তাড়া নেই। ওয়া জা'আলনাল লাইলা ওয়ান নাহারা আয়াতাইন: আর আমি রাত ও দিনকে দুটি নিদর্শন বানিয়েছি। আরবিতে তেইশটি শব্দ। তার মধ্যে আল্লাহ জানান কোন নিদর্শনকে তিনি কী করেছেন। তারপর দেন দুটি কারণ: যাতে তোমরা রবের অনুগ্রহ খুঁজতে পারো, আর যাতে বছরের সংখ্যা ও হিসাব জানতে পারো। শেষে বলেন, সবকিছু আমি বিশদভাবে বর্ণনা করেছি।"
+          },
+          {
+            "en": "At-Tabari hears kindness in the opening: it is part of His favour to you, people, that He made the mark of the night differ from the mark of the day, darkening one and lighting the other. Al-Qurtubi and al-Baghawi call the two marks proofs of Allah's existence, oneness and power. As-Sa'di puts mercy beside power: they show how complete His power is and how wide His mercy, and that worship is due to no one but Him.",
+            "bn": "শুরুর কথাটিতে তাবারী শোনেন দয়ার সুর। হে মানুষ, এ তোমাদের উপর আল্লাহর এক নেয়ামত যে, তিনি রাতের চিহ্ন আর দিনের চিহ্নকে আলাদা করেছেন, একটিকে করেছেন অন্ধকার আর অন্যটিকে আলোকিত। কুরতুবী ও বাগাভীর কাছে এ দুটি চিহ্ন আল্লাহর অস্তিত্ব, একত্ব ও কুদরতের প্রমাণ। সা'দী কুদরতের পাশে রহমতকেও রাখেন। তাঁর কথায়, এ দুটি দেখিয়ে দেয় আল্লাহর কুদরত কত পূর্ণ, তাঁর রহমত কত প্রশস্ত, আর তিনি ছাড়া কেউ ইবাদতের হকদার নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Signs, or Signs of Two",
+          "bn": "নিদর্শন রাত-দিন, নাকি চাঁদ-সূর্য"
+        },
+        "p": [
+          {
+            "en": "What exactly are the two signs? One answer is the plainest: the night and the day themselves. At-Tabari reports it from Mujahid, who said, night and day, thus Allah made them. Al-Qurtubi describes what there is to notice in them. Each arrives from where no one knows and leaves to where no one knows. One shrinks as the other grows, and then the reverse. The brightness of the one and the darkness of the other are signs as well.",
+            "bn": "নিদর্শন দুটি আসলে কী? সবচেয়ে সোজা উত্তর: রাত আর দিন নিজেরাই। তাবারী কথাটি আনেন মুজাহিদের কাছ থেকে। তিনি বলেছেন, রাত আর দিন, আল্লাহ এভাবেই এদের বানিয়েছেন। এদের মধ্যে খেয়াল করার মতো কী আছে, কুরতুবী তা বলে দেন। প্রতিটি আসে এমন জায়গা থেকে যা কেউ জানে না, আবার চলে যায় এমন জায়গায় যা কেউ জানে না। একটি কমলে অন্যটি বাড়ে, তারপর আবার উল্টোটা। দিনের আলো আর রাতের আঁধারও নিদর্শন।"
+          },
+          {
+            "en": "The other answer looks up. Mujahid again, in another report in at-Tabari: the sun is the sign of the day and the moon is the sign of the night. Ibn 'Abbas (RA) is reported to have said the same, and al-Muyassar follows it. Al-Qurtubi finds support in the wording. Allah did not say We erased the night; He said We erased the sign of the night. Since the sign is attached to the night, he argues, the two signs belong to night and day and are not night and day themselves.",
+            "bn": "আরেকটি উত্তর তাকায় আকাশের দিকে। তাবারীর আরেক বর্ণনায় মুজাহিদই বলেন, সূর্য দিনের নিদর্শন, আর চাঁদ রাতের নিদর্শন। ইবন আব্বাস (রাঃ) থেকেও একই কথা বর্ণিত, আর মুয়াসসার এই মতটিই নেয়। কুরতুবী এর পক্ষে যুক্তি পান আয়াতের শব্দে। আল্লাহ বলেননি, আমি রাতকে মুছে দিয়েছি। বলেছেন, রাতের নিদর্শনকে মুছে দিয়েছি। নিদর্শনকে যখন রাতের সঙ্গে জুড়ে দেওয়া হলো, তখন বোঝা গেল নিদর্শন দুটি রাত ও দিনের, তারা নিজেরা রাত ও দিন নয়।"
+          },
+          {
+            "en": "Ibn Kathir leaves room for both. Allah gave the night a sign, he says, a mark it is known by, which is the darkness and the appearing of the moon in it; and He gave the day a mark, which is the light and the appearing of the shining sun in it. He made the two lights unequal so that one could be told from the other. Here he quotes 10:5, where the sun is a radiance and the moon a light; the reflection on that verse weighs those two words.",
+            "bn": "ইবন কাসীর দুটোর জন্যই জায়গা রাখেন। তিনি বলেন, আল্লাহ রাতকে একটি নিদর্শন দিয়েছেন, অর্থাৎ চেনার একটি চিহ্ন: অন্ধকার, আর তার মধ্যে চাঁদের দেখা দেওয়া। দিনকেও দিয়েছেন চিহ্ন: আলো, আর তার মধ্যে উজ্জ্বল সূর্যের দেখা দেওয়া। দুই আলোকে তিনি সমান করেননি, যাতে একটিকে অন্যটি থেকে চেনা যায়। এখানে তিনি ১০:৫ আয়াত আনেন, যেখানে সূর্যকে বলা হয়েছে দীপ্তি আর চাঁদকে নূর। শব্দ দুটির পার্থক্য নিয়ে কথা আছে সেই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was Wiped Away",
+          "bn": "কী মুছে দেওয়া হলো"
+        },
+        "p": [
+          {
+            "en": "Fa-mahawna ayata al-layl: then We erased the sign of the night. Al-Qurtubi glosses the verb as tamasna, We effaced. Those who take the sign to be the moon point to something anyone can see. 'Ali (RA), Mujahid and Qatada say the erasing is the dark patch on the moon's face, and one report from Ibn 'Abbas (RA) says so too. Al-Qurtubi, giving the view of 'Ali and Qatada, adds the purpose: that the moon's light should be less than the sun's, so that night can be told from day.",
+            "bn": "ফামাহাওনা আয়াতাল লাইল: তারপর আমি রাতের নিদর্শনকে মুছে দিয়েছি। কুরতুবী ক্রিয়াটির অর্থ করেন তামাসনা, আমি নিষ্প্রভ করে দিয়েছি। যাঁরা নিদর্শন বলতে চাঁদ বোঝেন, তাঁরা এমন কিছু দেখান যা সবার চোখেই পড়ে। আলী (রাঃ), মুজাহিদ ও কাতাদা বলেন, মুছে দেওয়া মানে চাঁদের গায়ের কালো দাগ। ইবন আব্বাস (রাঃ)-এর একটি বর্ণনাতেও তা-ই আছে। আলী ও কাতাদার মতটি জানিয়ে কুরতুবী উদ্দেশ্যটাও বলে দেন: চাঁদের আলো যেন সূর্যের আলোর চেয়ে কম হয়, যাতে রাতকে দিন থেকে আলাদা করা যায়।"
+          },
+          {
+            "en": "Others need no moon to explain the word. As-Sa'di says simply that Allah made the night dark, for stillness and rest in it. 'Abdullah ibn Kathir, an early voice in at-Tabari, reads the two clauses as the darkness of the night and the sudfa of the day, which the English abridgement of Ibn Kathir renders as twilight. Another report from Ibn 'Abbas (RA) speaks only of the blackness in the night. On this side the erasing is the dark that falls on everything, and it was meant for the sleeper lying under it.",
+            "bn": "অন্যদের কাছে কথাটা বুঝতে চাঁদের দরকার পড়ে না। সা'দী সহজ করে বলেন, আল্লাহ রাতকে অন্ধকার করেছেন, যাতে তাতে স্থির হওয়া যায়, বিশ্রাম নেওয়া যায়। তাবারীর বর্ণনায় প্রাচীন মুফাসসির আবদুল্লাহ ইবন কাসীর বাক্য দুটির অর্থ করেন রাতের অন্ধকার আর দিনের সুদফা। ইবন কাসীরের তাফসীরের ইংরেজি সংক্ষেপে সুদফার অনুবাদ করা হয়েছে গোধূলির আলো। ইবন আব্বাস (রাঃ)-এর আরেক বর্ণনায় আছে শুধু রাতের কালোর কথা। এই মতে মুছে দেওয়া মানে সেই আঁধার, যা সবকিছুর উপর নেমে আসে। আর তার নিচে যে ঘুমায়, আঁধারটা তারই জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Question Put to 'Ali",
+          "bn": "চাঁদের দাগ নিয়ে এক প্রশ্ন"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets down five reports in which 'Ali (RA) is asked about the dark mark in the moon. In four the man asking is Ibn al-Kawwa'; in the fifth he is unnamed. In one, 'Ali answers with surprise: do you not read the Qur'an? Then he recites, We erased the sign of the night, and says, this is its erasing. In the others the reply is shorter, a few words or only the verse itself. These are a Companion's explanation, and none of them is raised to the Prophet ﷺ.",
+            "bn": "তাবারী পাঁচটি বর্ণনা আনেন, যেখানে আলী (রাঃ)-কে চাঁদের কালো দাগ নিয়ে জিজ্ঞেস করা হয়। চারটিতে প্রশ্নকারী ইবনুল কাওয়া, পঞ্চমটিতে তার নাম নেই। একটি বর্ণনায় আলী (রাঃ) অবাক হয়ে বলেন, তুমি কি কুরআন পড়ো না? তারপর তিলাওয়াত করেন, 'আমি রাতের নিদর্শনকে মুছে দিয়েছি', আর বলেন, এটাই সেই মুছে দেওয়া। অন্যগুলোতে জবাব আরও ছোট, কোথাও দু-চারটি শব্দ, কোথাও শুধু আয়াতটুকু। এগুলো একজন সাহাবীর ব্যাখ্যা। কোনোটিই নবী ﷺ-এর কথা হিসেবে বর্ণিত নয়।"
+          },
+          {
+            "en": "One of the five has an edge to it. 'Ali (RA) had invited people to ask whatever they wished, and when this question came he rebuked the man sharply: why had he not asked about his religion and his Hereafter? Then he answered him all the same. Both halves are worth keeping. Curiosity about the sky was not turned away; it was given a verse. But it was also told its place. A person can study a mark on the moon for years and never ask what his own nights are for.",
+            "bn": "পাঁচটির একটিতে সুর কড়া। আলী (রাঃ) লোকদের বলেছিলেন, যা খুশি জিজ্ঞেস করো। এই প্রশ্নটি আসতেই তিনি লোকটিকে কঠিন ভাষায় ধমক দিলেন: নিজের দীন আর আখিরাত নিয়ে জিজ্ঞেস করলে না কেন? তারপর উত্তরটাও দিলেন। দুটো দিকই মনে রাখার মতো। আকাশ নিয়ে কৌতূহলকে তিনি ফিরিয়ে দেননি, জবাবে একটি আয়াত শুনিয়েছেন। আবার সেই কৌতূহলের জায়গাটাও চিনিয়ে দিয়েছেন। চাঁদের দাগ নিয়ে মানুষ বছরের পর বছর ভাবতে পারে, অথচ নিজের রাতগুলো কিসের জন্য, সে প্রশ্ন একবারও না করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had the Moon Once Blazed?",
+          "bn": "চাঁদ কি একসময় সূর্যের মতো ছিল"
+        },
+        "p": [
+          {
+            "en": "Was the moon ever brighter? The early sayings do not speak alike. Through Ibn Jurayj, at-Tabari relates from Ibn 'Abbas (RA) that the moon used to shine as the sun shines, and that the erasing is the blackness now in it. Mujahid also calls it the blackness in the moon, but adds, and thus Allah created it, which sounds like a description of how it was made and not of a change that came later. At-Tabari records both and does not choose.",
+            "bn": "চাঁদ কি কখনো এর চেয়ে উজ্জ্বল ছিল? প্রাচীনদের কথা এখানে এক রকম নয়। ইবন জুরাইজের সূত্রে তাবারী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, চাঁদ একসময় সূর্যের মতোই আলো দিত, আর মুছে দেওয়া মানে এখন তাতে যে কালো দেখা যায়। মুজাহিদও একে চাঁদের কালো দাগ বলেন, তবে সঙ্গে জুড়ে দেন, 'আল্লাহ একে এভাবেই সৃষ্টি করেছেন'। শুনে মনে হয়, চাঁদ গোড়া থেকেই এমন, পরে ঘটা কোনো পরিবর্তনের কথা তিনি বলছেন না। তাবারী দুটোই লিখে রাখেন, কোনোটি বেছে নেন না।"
+          },
+          {
+            "en": "Later books carry more. Al-Baghawi and al-Qurtubi quote Ibn 'Abbas (RA), without a chain, for a division of light into seventy parts, nearly all of the moon's share passing to the sun. Both also relate a story of how the dimming was done, and al-Qurtubi closes with a long version of it raised to the Prophet ﷺ, again with no chain or grading, so its contents are left aside here. None of this is a lesson in astronomy, and nothing in the verse depends on it. The verse asks us to notice what the dimmer light gives us.",
+            "bn": "পরের কিতাবগুলোতে কথা আরও বেড়েছে। বাগাভী ও কুরতুবী সনদ ছাড়াই ইবন আব্বাস (রাঃ)-এর একটি কথা আনেন, যেখানে আলোকে সত্তর ভাগ করা হয়েছে, আর চাঁদের ভাগের প্রায় সবটাই চলে গেছে সূর্যের কাছে। আলো কীভাবে কমানো হলো, তা নিয়ে একটি কাহিনিও দুজনেই আনেন। কুরতুবী শেষে এর একটি লম্বা রূপ আনেন নবী ﷺ-এর নামে। সেখানেও সনদ বা মান কিছুই বলা নেই, তাই তার বিষয়বস্তু এখানে তোলা হলো না। এসব জ্যোতির্বিজ্ঞানের পাঠ নয়, আর আয়াতের কোনো কথা এর উপর দাঁড়িয়েও নেই। আয়াত চায় আমরা খেয়াল করি, কম আলোটুকু আমাদের কী দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Day Described as Seeing",
+          "bn": "যে দিন নিজেই যেন দেখে"
+        },
+        "p": [
+          {
+            "en": "Wa ja'alna ayata an-nahari mubsiratan: and We made the sign of the day mubsira, a word that on its face means seeing. Days have no eyes, so the commentators explain it. Qatada says it means giving light. Abu 'Amr ibn al-'Ala', in al-Qurtubi, says it is that by which people see. Al-Kisa'i, in al-Baghawi and al-Qurtubi, recalls how the Arabs spoke: they said the day absara when it grew bright enough for people to see by it.",
+            "bn": "ওয়া জা'আলনা আয়াতান নাহারি মুবসিরাহ: আর দিনের নিদর্শনকে আমি করেছি মুবসিরা। শব্দটির সরাসরি অর্থ, যে দেখে। দিনের তো চোখ নেই, তাই তাফসীরকারেরা কথাটি খুলে বলেন। কাতাদা বলেন, এর অর্থ আলোকময়। কুরতুবীর বর্ণনায় আবু আমর ইবনুল আলা বলেন, যার সাহায্যে দেখা যায়। বাগাভী ও কুরতুবী দুজনেই কিসাঈর কথা আনেন। তিনি মনে করিয়ে দেন আরবদের বলার ধরন: দিন যখন এতটা আলোকিত হয় যে মানুষ দেখতে পায়, তখন তারা বলত, দিন 'আবসারা'।"
+          },
+          {
+            "en": "At-Tabari lays out the disagreement among the grammarians. Some of the Kufans say the word means shining, and that the day is called seeing because its light lets people see. Others say a day is mubsir when the people in it can see, just as Arabs call a man mujbin when his family and companions are cowards. On that view the word describes us more than the sky. The surah will use it again at 17:59, for the she-camel given to Thamud, and the reflection on that verse takes it up there.",
+            "bn": "ব্যাকরণবিদদের মতভেদটা তাবারী সাজিয়ে দেন। কুফার কয়েকজন বলেন, শব্দটির অর্থ উজ্জ্বল। দিনের আলো মানুষকে দেখতে দেয় বলেই দিনকে এ নামে ডাকা হয়। অন্যরা বলেন, দিনের মানুষজন দেখতে পেলেই দিনকে মুবসির বলা হয়। যেমন কোনো লোকের পরিবার ও সঙ্গীরা ভীরু হলে আরবরা তাকে বলে মুজবিন। এ মতে শব্দটি আকাশের চেয়ে আমাদের অবস্থাই বেশি জানায়। এ সূরাতেই ১৭:৫৯ আয়াতে সামূদ জাতিকে দেওয়া উটনীর জন্য শব্দটি আবার আসবে। সেখানকার কথা আছে ওই আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Bounty Named, Rest Left Unsaid",
+          "bn": "অনুগ্রহের কথা আছে, বিশ্রাম উহ্য"
+        },
+        "p": [
+          {
+            "en": "Li-tabtaghu fadlan min rabbikum: that you may seek bounty from your Lord. At-Tabari explains it as going about in search of the provision Allah has decreed for you by His bounty. As-Sa'di lists where people look for it: livelihoods, crafts, trade and travel. Qatada answers with the words of 73:7, a long stretch of coming and going. The seeking is ours, and the verse says so. What is found is still called a bounty, and it is still from your Lord.",
+            "bn": "লিতাবতাগূ ফাদলাম মির রাব্বিকুম: যাতে তোমরা তোমাদের রবের অনুগ্রহ খুঁজতে পারো। তাবারীর ব্যাখ্যায়, আল্লাহ নিজ অনুগ্রহে তোমাদের জন্য যে রিযিক ঠিক করে রেখেছেন, তার খোঁজে চলাফেরা করা। মানুষ কোথায় তা খোঁজে, সা'দী তার তালিকা দেন: জীবিকা, কারিগরি, ব্যবসা আর সফর। কাতাদা জবাব দেন ৭৩:৭ আয়াতের শব্দে: দীর্ঘ কর্মব্যস্ততা। খোঁজার কাজটা আমাদের, আয়াতই তা বলছে। কিন্তু যা মেলে তার নাম তবু অনুগ্রহ, আর তা আসে রবের কাছ থেকেই।"
+          },
+          {
+            "en": "Something is missing, and the commentators notice. The verse gives the day's purpose and says nothing about sleep. Al-Qurtubi says the mention of the day was enough to imply it, and points to 10:67, where the night is made for you to rest in and the day to see by. Ma'arif al-Qur'an likewise sends the reader to other verses for the night's wisdom, and remarks that people sleep at one time in harmony with their night; if each slept at a different hour, the noise of those at work would spoil the rest of the others.",
+            "bn": "একটা কথা এখানে বলা হয়নি, আর তাফসীরকারেরা তা খেয়াল করেছেন। আয়াতটি দিনের উদ্দেশ্য জানায়, অথচ ঘুমের কথা কিছুই বলে না। কুরতুবী বলেন, দিনের কথা বলাতেই রাতেরটা বোঝা হয়ে গেছে। তিনি দেখান ১০:৬৭ আয়াত, যেখানে রাত বানানো হয়েছে বিশ্রামের জন্য আর দিন দেখার জন্য। রাতের হিকমতের জন্য মাআরিফুল কুরআনও পাঠককে অন্য আয়াতের দিকে পাঠায়। সেখানে আরও বলা হয়েছে, মানুষ নিজেদের রাতের সঙ্গে মিলিয়ে একই সময়ে ঘুমায়। একেকজন একেক সময়ে ঘুমালে কাজে ব্যস্ত লোকদের আওয়াজে অন্যদের ঘুম নষ্ট হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "If Every Hour Looked Alike",
+          "bn": "সব প্রহর যদি এক রকম হতো"
+        },
+        "p": [
+          {
+            "en": "Wa li-ta'lamu 'adada as-sinina wal-hisab: and that you may know the number of years and the reckoning. At-Tabari spells it out: when years begin and run out, and the hours and times of the day and the night. Ibn Kathir imagines the loss. Were all time one unbroken pattern, none of this would be known: not days, weeks, months or years, nor when a debt falls due, a lease ends or an act of worship arrives. He quotes 28:71 to 28:73, on a night or a day that never ended.",
+            "bn": "ওয়া লিতা'লামূ আদাদাস সিনীনা ওয়াল হিসাব: আর যাতে তোমরা বছরের সংখ্যা ও হিসাব জানতে পারো। তাবারী খুলে বলেন: কখন বছর শুরু হয় আর কখন ফুরায়, আর দিন ও রাতের ঘণ্টা ও সময়ের হিসাব। এসব না থাকলে কী হারাত, ইবন কাসীর তা কল্পনা করেন। সব সময় যদি একটানা একই রকম হতো, তবে কিছুই জানা যেত না। জানা যেত না দিন, সপ্তাহ, মাস বা বছর, জানা যেত না কবে ঋণ শোধের তারিখ, কবে ইজারার মেয়াদ শেষ, কবে কোন ইবাদতের সময়। তিনি আনেন ২৮:৭১ থেকে ২৮:৭৩ আয়াত, যেখানে এমন রাত আর এমন দিনের কথা আছে যা আর শেষ হয় না।"
+          },
+          {
+            "en": "Al-Baghawi brings it down to single people. Had Allah left the sun and the moon as He first made them, he says, a fasting person would not know when to eat, and no one would know the time of Hajj, the day a term falls due, or the hour to rest. Ma'arif al-Qur'an adds the hired worker, whose wage could hardly be fixed. Al-Muyassar draws the count from the succession of night and day, and as-Sa'di joins to it the changing of the moon.",
+            "bn": "বাগাভী কথাটা নামিয়ে আনেন একেকজন মানুষের জীবনে। তিনি বলেন, আল্লাহ সূর্য ও চাঁদকে প্রথমে যেমন বানিয়েছিলেন তেমনই রেখে দিলে রোজাদার জানত না কখন ইফতার করবে। কেউ জানত না হজের সময় কখন, মেয়াদ কবে পুরো হবে, কখন বিশ্রাম নিতে হবে। মাআরিফুল কুরআন যোগ করে মজুরের কথা, যার মজুরি ঠিক করাই কঠিন হতো। মুয়াসসারের মতে হিসাবটা আসে রাত ও দিনের একের পর এক আসা থেকে। সা'দী এর সঙ্গে যোগ করেন চাঁদের বদলে যাওয়াকেও।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a sound hadith to this verse. One report on counting, not tied to it, shows the reckoning at work. In Sahih al-Bukhari (1907), 'Abdullah ibn 'Umar (RA) relates from Allah's Messenger ﷺ that a month can be 29 nights, that fasting waits until the moon is seen, and that under an overcast sky the count is completed as thirty; the wording is given in the reflection on 36:39. An act of worship waits on a light in the night sky, and when cloud hides it, the counted nights are enough.",
+            "bn": "এখানে দেখা তাফসীরগুলোর কোনোটি এ আয়াতের সঙ্গে কোনো সহীহ হাদীস জুড়ে দেয়নি। তবে গণনা নিয়ে একটি হাদীস আছে, যা এ আয়াত প্রসঙ্গে আসেনি, কিন্তু হিসাবটা কীভাবে কাজে লাগে তা দেখায়। সহীহ বুখারীতে (১৯০৭) আবদুল্লাহ ইবন উমর (রাঃ) রাসূলুল্লাহ ﷺ থেকে বর্ণনা করেন: মাস ২৯ রাতেরও হতে পারে, রোজা শুরু হবে চাঁদ দেখে, আর আকাশ মেঘে ঢাকা থাকলে গণনা ত্রিশ পূর্ণ করতে হবে। পুরো ভাষ্য আছে ৩৬:৩৯ আয়াতের ভাবনায়। একটি ইবাদত অপেক্ষা করে রাতের আকাশের এক আলোর জন্য। আর মেঘ তা ঢেকে দিলে গোনা রাতগুলোই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Set Out in Full Detail",
+          "bn": "সবকিছু খুলে বলা"
+        },
+        "p": [
+          {
+            "en": "Wa kulla shay'in fassalnahu tafsila: and everything We have set out in detail. How wide is everything? Al-Qurtubi takes it as the rulings people are charged with, and compares 16:89 and 6:38. At-Tabari keeps it open: Allah has made everything plain to you, so that you may thank Him for His favours and worship Him alone. As-Sa'di says the signs are made clear so that things can be told apart and truth stand out from falsehood. His gloss suits a verse in which two lights were made unlike each other.",
+            "bn": "ওয়া কুল্লা শাইইন ফাসসালনাহু তাফসীলা: আর সবকিছু আমি বিশদভাবে বর্ণনা করেছি। এই 'সবকিছু' কতটা প্রশস্ত? কুরতুবীর মতে এ হলো মানুষের উপর অর্পিত বিধানগুলো। তিনি মিলিয়ে দেখেন ১৬:৮৯ ও ৬:৩৮ আয়াতের সঙ্গে। তাবারী কথাটাকে খোলা রাখেন: আল্লাহ তোমাদের জন্য সবকিছু স্পষ্ট করে দিয়েছেন, যাতে তোমরা তাঁর নেয়ামতের শুকরিয়া করো আর শুধু তাঁরই ইবাদত করো। সা'দী বলেন, নিদর্শনগুলো স্পষ্ট করা হয়েছে যাতে এক জিনিস থেকে আরেক জিনিস আলাদা করা যায়, আর বাতিল থেকে হক ফুটে ওঠে। যে আয়াতে দুটি আলোকে দুই রকম করা হয়েছে, তার সঙ্গে এ ব্যাখ্যা ভালোই মেলে।"
+          },
+          {
+            "en": "The next verses turn from the count of years to the count of deeds: a record in 17:13, and in 17:14 each soul its own accountant. So the reckoning we learn from night and day is worth practising before then. When the light goes this evening, two small questions are enough. What did I seek today, and did I thank Him who gave it? Then let the dark do what it was made for. It was dimmed for us, and lying down in it can be a way of accepting a gift.",
+            "bn": "পরের আয়াতগুলোতে বছরের হিসাব থেকে কথা চলে যায় আমলের হিসাবে। ১৭:১৩ আয়াতে আসে আমলনামা, আর ১৭:১৪ আয়াতে প্রত্যেকে নিজেই নিজের হিসাবকারী। তাই রাত-দিন আমাদের যে হিসাব শেখায়, সেদিনের আগেই তার চর্চা করা ভালো। আজ সন্ধ্যায় আলো নিভে এলে ছোট দুটি প্রশ্নই যথেষ্ট। আজ আমি কী খুঁজেছি? আর যিনি দিলেন, তাঁর শুকরিয়া কি আদায় করেছি? তারপর আঁধারকে তার কাজ করতে দিন। এ আলো কমানো হয়েছে আমাদেরই জন্য। সেই আঁধারে শুয়ে পড়াও হতে পারে নেয়ামত কবুল করার এক রূপ।"
+          }
+        ]
+      }
+    ]
+  },
   "17:13": {
     "sections": [
       {
