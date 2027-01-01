@@ -4315,6 +4315,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:33": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Room to His Lord",
+          "bn": "ঘরভরা মানুষ থেকে রবের দিকে"
+        },
+        "p": [
+          {
+            "en": "Qala rabbi: he said, my Lord. In 12:32 the wife of the 'Aziz had just spoken before her guests: if he would not do as she ordered, he would be imprisoned and humbled. In 12:33 Yusuf (AS) answers, and the answer is not addressed to her, or to them. The verse has seventeen Arabic words, and after he said, all of them go to Allah. First comes a preference, prison over what they invite him to. Then comes a condition, unless You turn their plan away from me, with two consequences: I would lean toward them, and I would be among the ignorant.",
+            "bn": "কালা রাব্বি: তিনি বললেন, হে আমার রব। ১২:৩২ আয়াতে আযীযের স্ত্রী এইমাত্র অতিথিদের সামনে জানিয়ে দিয়েছে, তার হুকুম না মানলে তাঁকে জেলে যেতে হবে, অপমানিত হতে হবে। ১২:৩৩ আয়াতে ইউসুফ (আঃ) জবাব দেন। তবে জবাবটা তাকে নয়, অতিথিদেরও নয়। আয়াতে সতেরোটি আরবি শব্দ, 'তিনি বললেন' কথাটির পর তার সবটুকু আল্লাহর উদ্দেশে। প্রথমে আছে একটি পছন্দ: ওরা যেদিকে ডাকছে তার চেয়ে জেল ভালো। এরপর একটি শর্ত, আপনি যদি ওদের কৌশল আমার কাছ থেকে সরিয়ে না দেন। তার পরিণতি দুটি: আমি ওদের দিকে ঝুঁকে পড়ব, আর জাহিলদের একজন হয়ে যাব।"
+          },
+          {
+            "en": "At-Tabari reads the history out of the sentence. These words, he says, show that the wife of the 'Aziz had gone back to soliciting Yusuf (AS) and had threatened him with confinement if he did not do what she called him to. Had she not, it would be impossible for him to say that prison was dearer to him than what they invite him to, when he was being invited to nothing and frightened with no prison. From Ibn Ishaq he adds that Yusuf was calling on his Lord for help against what had come upon him.",
+            "bn": "এই একটি বাক্য থেকেই তাবারী আগের ঘটনা পড়ে নেন। তিনি বলেন, কথাগুলো প্রমাণ করে আযীযের স্ত্রী আবারও ইউসুফ (আঃ)-কে ফুসলাতে শুরু করেছিল, আর তার ডাকে সাড়া না দিলে বন্দি করার ভয় দেখিয়েছিল। তা না হলে এমন কথা তাঁর মুখে আসাই অসম্ভব হতো। কেউ তাঁকে কোনো কিছুর দিকে ডাকছে না, জেলের ভয়ও দেখাচ্ছে না, অথচ তিনি বলছেন ওদের ডাকের চেয়ে জেল বেশি প্রিয়, এ তো হয় না। ইবন ইসহাকের সূত্রে তিনি আরও জানান, যে বিপদ নেমে এসেছিল তাতে ইউসুফ (আঃ) রবের কাছে সাহায্য চাইছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Building or a Confinement?",
+          "bn": "দালান, নাকি বন্দিদশা?"
+        },
+        "p": [
+          {
+            "en": "What exactly is dearer: a building, or being shut inside it? At-Tabari says as-sijn, with a kasra, is the house of confinement, and that here the place stands for the act. The Arabs do this, he explains, with nouns of place drawn from verbs. They say the sun rose a matla' and set a maghrib, using the word for where it rises or sets in place of the rising and the setting. So he paraphrases: my Lord, confinement in the prison is dearer to me.",
+            "bn": "প্রিয় আসলে কোনটা: একটা দালান, নাকি তার ভেতরে আটকে থাকা? তাবারী বলেন, সীন অক্ষরে যের দিয়ে সিজন মানে বন্দিশালা, আর এখানে জায়গার নাম বসেছে কাজের জায়গায়। ক্রিয়া থেকে তৈরি স্থানবাচক শব্দ আরবরা এভাবে ব্যবহার করে। তারা বলে, সূর্য উদিত হলো 'মাতলা', অস্ত গেল 'মাগরিব'। উদয় আর অস্তের কথা বলতে তারা উদয় আর অস্তের জায়গার নাম নেয়। তাই তাবারীর ভাষায় কথাটা দাঁড়ায়: হে আমার রব, জেলে বন্দি থাকা আমার কাছে বেশি প্রিয়।"
+          },
+          {
+            "en": "Al-Qurtubi reaches the same sense by another road. He supplies an unspoken word, entering: entering the prison is dearer to me. He credits this to az-Zajjaj and an-Nahhas. Al-Baghawi notes a difference of recitation. Ya'qub alone, he says, read as-sajn, with a fatha, while the general reading has the kasra. With the fatha, at-Tabari and al-Qurtubi explain, the word is a plain verbal noun, the act of imprisoning. On every account, then, what Yusuf (AS) weighs is the experience of being locked away.",
+            "bn": "কুরতুবী একই অর্থে পৌঁছান আরেক পথে। তিনি একটি উহ্য শব্দ ধরে নেন, 'প্রবেশ': জেলে প্রবেশ করা আমার কাছে বেশি প্রিয়। এ ব্যাখ্যা তিনি যাজ্জাজ ও নাহহাসের বলে জানান। বাগাভী কিরাআতের একটি পার্থক্যও উল্লেখ করেন। তাঁর বর্ণনায় একা ইয়াকুব সীনে যবর দিয়ে 'সাজন' পড়েছেন, আর সাধারণ পাঠে আছে যের। তাবারী ও কুরতুবী বুঝিয়ে বলেন, যবর দিলে শব্দটি সরাসরি কাজের নাম, অর্থাৎ বন্দি করা। যেভাবেই পড়া হোক, ইউসুফ (আঃ) এখানে মেপে দেখছেন বন্দি হয়ে থাকার কষ্টটাকেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Dearer Without Being Loved",
+          "bn": "প্রিয়তর, তবু পছন্দের নয়"
+        },
+        "p": [
+          {
+            "en": "Ahabbu ilayya, dearer to me, could sound as if he liked the thought of prison. Al-Qurtubi closes that door. The phrase means easier for me and lighter than falling into disobedience; it does not mean that entering prison is something truly loved. Ma'arif al-Qur'an says the same: the words show no wish to be detained, only that he would find this worldly hardship easier to face than falling into sin. It is a comparison between two things he would rather not meet, and one of them he cannot accept at all.",
+            "bn": "আহাব্বু ইলাইয়্যা, আমার কাছে বেশি প্রিয়। শুনে মনে হতে পারে জেলে যাওয়ার ভাবনাটা বুঝি তাঁর ভালো লাগছে। কুরতুবী সেই ভুলের সুযোগ রাখেন না। তাঁর ব্যাখ্যায় এর মানে, নাফরমানিতে পড়ার চেয়ে এটা আমার কাছে সহজ, হালকা। জেলে ঢোকা সত্যিই ভালোবাসার জিনিস, কথাটার মানে তা নয়। মাআরিফুল কুরআনও তা-ই বলে: বন্দি হওয়ার কোনো ইচ্ছা এখানে প্রকাশ পায়নি, শুধু এটুকু যে গুনাহে পড়ার চেয়ে দুনিয়ার এই কষ্ট সওয়া তাঁর কাছে সহজ। দুটির কোনোটিই তিনি চান না, তবে একটি তিনি কিছুতেই মেনে নিতে পারেন না।"
+          },
+          {
+            "en": "The other side of the scale is named with restraint. The verse says only what they invite me to. At-Tabari fills it in as disobedience to You and the indecency they seek from me, and Ibn Ishaq, in his report, puts it from Allah's side: prison is dearer to me than that I should do what You dislike. As-Sa'di weighs by duration. Yusuf (AS) preferred prison and a worldly pain to a present pleasure that brings on severe punishment. The pleasure was near and the pain was near; he looked past both to what follows them.",
+            "bn": "দাঁড়িপাল্লার অন্য দিকটার কথা আয়াত বলে সংযত ভাষায়। শুধু এটুকু: ওরা আমাকে যেদিকে ডাকছে। তাবারী কথাটা খুলে দেন: আপনার নাফরমানি, আর যে অশ্লীল কাজ ওরা আমার কাছে চায়। তাঁর আনা বর্ণনায় ইবন ইসহাক বলেন আল্লাহর দিক থেকে: আপনি যা অপছন্দ করেন তা করার চেয়ে জেল আমার কাছে বেশি প্রিয়। সা'দী মাপেন পরিণতি দিয়ে। যে হাতের কাছের স্বাদ কঠিন আযাব ডেকে আনে, তার চেয়ে ইউসুফ (আঃ) জেল আর দুনিয়ার কষ্টকেই বেছে নিলেন। স্বাদটাও কাছে ছিল, কষ্টটাও কাছে ছিল। তিনি তাকালেন দুটোরই ওপারে, এরপর কী আসে সেদিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Should He Have Named a Prison?",
+          "bn": "জেলের নাম না নিলেই কি হতো?"
+        },
+        "p": [
+          {
+            "en": "Some commentators pause over the wording. Al-Baghawi, under the words it is said, records the view that had he not said prison is dearer to me, he would not have been tried with prison, and that it is better for a person to ask Allah for well-being, al-'afiya. Al-Qurtubi and Ma'arif al-Qur'an also relay a report of words revealed to Yusuf (AS) about this sentence. Al-Qurtubi introduces it only with it has been related, and Ma'arif with some narrations. Neither gives a chain or a grading, so its content is not repeated here.",
+            "bn": "বাক্যটির শব্দচয়ন নিয়ে কোনো কোনো তাফসীরকার একটু থামেন। বাগাভী 'বলা হয়েছে' বলে একটি মত তুলে ধরেন: জেল আমার কাছে বেশি প্রিয়, এ কথা না বললে তাঁকে জেলের পরীক্ষায় পড়তে হতো না, আর মানুষের জন্য ভালো হলো আল্লাহর কাছে আফিয়াত চাওয়া, মানে নিরাপদ ও সুস্থ থাকা। এই বাক্য নিয়ে ইউসুফ (আঃ)-এর কাছে ওহী আসার একটি বর্ণনাও কুরতুবী ও মাআরিফুল কুরআন উল্লেখ করে। কুরতুবী শুধু বলেন 'বর্ণিত হয়েছে', আর মাআরিফ বলে 'কিছু বর্ণনায়'। কেউই সনদ বা মান জানায়নি, তাই বর্ণনাটির কথা এখানে তোলা হলো না।"
+          },
+          {
+            "en": "Others read the same words with nothing but praise. Ibn Kathir, in his comment on 12:30 to 12:34, says he preferred prison to her unlawful call and calls this the best and most perfect grade, for he was young and handsome, she was wealthy and of high rank, and he feared Allah and hoped for His reward. At-Tabari and as-Sa'di explain his choice and raise no question about it. This article reports the two approaches and takes no side. It finds no fault with Yusuf (AS), and it keeps the advice about well-being as advice for us.",
+            "bn": "অন্যেরা একই কথায় প্রশংসা ছাড়া কিছু দেখেন না। ১২:৩০ থেকে ১২:৩৪ নিয়ে আলোচনায় ইবন কাসীর বলেন, ওই মহিলার অবৈধ ডাকের চেয়ে তিনি জেলকেই বেছে নিলেন, আর এ হলো সবচেয়ে উঁচু, সবচেয়ে পূর্ণ স্তর। কারণ তিনি ছিলেন তরুণ ও সুদর্শন, মহিলা ছিল ধনী ও উঁচু মর্যাদার, তবু তিনি আল্লাহকে ভয় করেছেন, তাঁর পুরস্কারের আশা করেছেন। তাবারী ও সা'দী তাঁর বেছে নেওয়াটা ব্যাখ্যা করেন, কোনো প্রশ্ন তোলেন না। এই লেখা দুটি ধারাই জানাচ্ছে, কোনো পক্ষ নিচ্ছে না। ইউসুফ (আঃ)-এর কোনো দোষ এখানে ধরা হচ্ছে না। আফিয়াত চাওয়ার পরামর্শটা আমাদের নিজেদের জন্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Teach Me What to Ask",
+          "bn": "কী চাইব, শিখিয়ে দিন"
+        },
+        "p": [
+          {
+            "en": "Ma'arif al-Qur'an supports that advice with two narrations. Both are general; neither mentions Yusuf (AS), and no other commentary read here brings them here. At-Tirmidhi records one (3514) and grades it sahih. Al-'Abbas ibn 'Abd al-Muttalib (RA) said: \"I said: O Messenger of Allah, teach me something that I may ask of Allah, Mighty and Majestic. He said: Ask Allah for well-being. I stayed some days, then I came and said: O Messenger of Allah, teach me something that I may ask of Allah. He said to me: O 'Abbas, O uncle of the Messenger of Allah, ask Allah for well-being in this world and the Hereafter.\" (our translation)",
+            "bn": "এই পরামর্শের পক্ষে মাআরিফুল কুরআন দুটি হাদীস আনে। দুটিই সাধারণ, কোনোটিতে ইউসুফ (আঃ)-এর কথা নেই, আর এখানে দেখা অন্য কোনো তাফসীর এ আয়াতে সেগুলো আনেনি। একটি আছে তিরমিযীতে (৩৫১৪), তিনি একে সহীহ বলেছেন। আব্বাস ইবন আবদুল মুত্তালিব (রাঃ) বলেন: \"আমি বললাম, হে আল্লাহর রাসূল, আমাকে এমন কিছু শিখিয়ে দিন যা আমি মহান ও পরাক্রমশালী আল্লাহর কাছে চাইব। তিনি বললেন, আল্লাহর কাছে আফিয়াত চান। আমি কয়েক দিন কাটালাম, তারপর এসে বললাম, হে আল্লাহর রাসূল, আমাকে এমন কিছু শিখিয়ে দিন যা আমি আল্লাহর কাছে চাইব। তিনি আমাকে বললেন, হে আব্বাস, হে আল্লাহর রাসূলের চাচা, আল্লাহর কাছে দুনিয়া ও আখিরাতে আফিয়াত চান।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The other is also in at-Tirmidhi (3527), from Mu'adh ibn Jabal (RA), and he grades it hasan. In part of it the Prophet ﷺ heard a man ask Allah for patience, told him that he had asked for trial, and directed him to ask for well-being instead. Ma'arif draws the lesson for our own prayers: when a hardship threatens, do not offer Allah a lesser hardship in place of a greater; ask Him to keep you well. Patience is for when the trial has come, and nobody needs to invite it.",
+            "bn": "অন্যটিও তিরমিযীতে (৩৫২৭), মুআয ইবন জাবাল (রাঃ) থেকে, আর তিনি একে হাসান বলেছেন। তার এক অংশে আছে, নবী ﷺ এক ব্যক্তিকে আল্লাহর কাছে ধৈর্য চাইতে শুনলেন। তাকে জানালেন, সে আসলে পরীক্ষা চেয়ে বসেছে, আর বলে দিলেন তার বদলে আফিয়াত চাইতে। মাআরিফ এখান থেকে আমাদের দোয়ার শিক্ষা নেয়। বিপদের আশঙ্কা দেখা দিলে বড় কষ্টের বদলে ছোট কষ্ট চেয়ে নেবেন না, আল্লাহর কাছে নিরাপদ থাকার দোয়াই করুন। ধৈর্য লাগে পরীক্ষা এসে গেলে, তাকে ডেকে আনার দরকার নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Was Doing the Inviting?",
+          "bn": "ডাকছিল কে বা কারা?"
+        },
+        "p": [
+          {
+            "en": "One woman had threatened him, yet he says yad'unani, they invite me. Al-Baghawi gives two answers, both as it is said. In the first, the invitation came from her alone, and he ascribed it to the group so as to hint and not to name. In the second, all of them had invited him to themselves. Al-Qurtubi, on their plan, records a third: the women who had seen him urged him to give in to her, telling him that she was the wronged one. He also suggests that a plural for one woman may reflect her standing.",
+            "bn": "হুমকি দিয়েছিল একজন, অথচ তিনি বলছেন ইয়াদঊনানী, তারা আমাকে ডাকছে। বাগাভী দুটি উত্তর দেন, দুটিই 'বলা হয়েছে' বলে। প্রথমটিতে ডাক এসেছিল শুধু তার কাছ থেকেই। ইউসুফ (আঃ) কথাটা সবার দিকে ফিরিয়েছেন, যাতে সরাসরি না বলে ইশারায় বলা হয়। দ্বিতীয়টিতে তারা সবাই তাঁকে নিজেদের দিকে ডেকেছিল। তাদের কৌশলের আলোচনায় কুরতুবী আরেকটি মত আনেন: যে নারীরা তাঁকে দেখেছিল তারা তাঁকে ওই মহিলার কথা মেনে নিতে বলছিল, আর বোঝাচ্ছিল যে সে-ই মজলুম। একজনের জন্য বহুবচন তার মর্যাদার কারণেও হতে পারে, এ কথাও তিনি বলেন।"
+          },
+          {
+            "en": "As-Sa'di takes the plural as evidence. The wording shows, he says, that the women began advising Yusuf (AS) to obey his mistress and schemed against him in it. Ma'arif al-Qur'an likewise points to the two plurals, they invite me and their guile, as support for the report that the guests backed her, so that he saw no visible way left to stay safe and turned to Allah. The commentators do not settle on one answer, and nor does this article. The reflection on 12:34 sets out the same question for the plan that was turned away.",
+            "bn": "সা'দীর কাছে এই বহুবচনটাই প্রমাণ। তিনি বলেন, শব্দটি থেকে বোঝা যায় ওই নারীরা ইউসুফ (আঃ)-কে তাঁর মনিবের স্ত্রীর কথা মানতে পরামর্শ দিচ্ছিল, আর এ নিয়ে তাঁর বিরুদ্ধে কৌশলও করছিল। মাআরিফুল কুরআনও দুটি বহুবচনের দিকে আঙুল তোলে, 'তারা ডাকছে' আর 'তাদের কৌশল'। অতিথিরা যে ওই মহিলার পক্ষ নিয়েছিল, এতে সেই বর্ণনার সমর্থন মেলে। বাঁচার কোনো দৃশ্যমান পথ আর না দেখে তিনি আল্লাহর দিকে ফিরলেন। তাফসীরকারেরা এক উত্তরে মেলেননি, এই লেখাও কোনোটি বেছে নিচ্ছে না। যে কৌশল সরিয়ে দেওয়া হলো, তা নিয়ে একই প্রশ্ন ১২:৩৪ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "Whichever answer is right, the plural covers particular people in one house, in one story. The verse describes what they pressed him toward and how he answered. It says nothing about women as such, and it licenses nothing against any living person or community: no suspicion, no insult, no blame by likeness. What it holds up as wrong is a deed that anyone, man or woman, can commit, which is pressing another person toward what Allah has forbidden and making a refusal costly.",
+            "bn": "উত্তর যেটাই হোক, এই বহুবচনে আছে একটি কাহিনির, একটি বাড়ির নির্দিষ্ট কয়েকজন মানুষ। তারা তাঁকে কোন দিকে ঠেলছিল আর তিনি কী জবাব দিলেন, আয়াত তারই বর্ণনা। নারীজাতি নিয়ে এখানে কোনো কথা নেই। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুর অনুমতিও এ আয়াত দেয় না: সন্দেহ নয়, অপমান নয়, কারও সঙ্গে মিল দেখে দোষ চাপানোও নয়। যা অন্যায় বলে সামনে আসে তা একটি কাজ, নারী-পুরুষ যে কেউ তা করতে পারে। সেটি হলো আল্লাহ যা নিষেধ করেছেন সেদিকে কাউকে চাপ দেওয়া, আর 'না' বলাটাকে তার জন্য কঠিন করে তোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Asbu Admits",
+          "bn": "'আসবু' শব্দে যে স্বীকারোক্তি"
+        },
+        "p": [
+          {
+            "en": "Wa-illa tasrif 'anni kaydahunna asbu ilayhinna: and unless You turn their plan away from me, I would lean toward them. At-Tabari glosses asbu as I would incline to them and follow them in what they want of me, and he relays Qatada's shorter gloss, I would follow them. Al-Qurtubi and al-Baghawi trace it to saba, yasbu, said of someone who inclines and longs. At-Tabari and al-Qurtubi both cite a poet whose heart leaned, saba, toward Hind. So the word holds the heart's tilt and, in at-Tabari's gloss, the following that comes after it.",
+            "bn": "ওয়া ইল্লা তাসরিফ আন্নী কাইদাহুন্না আসবু ইলাইহিন্না: আপনি ওদের কৌশল আমার কাছ থেকে সরিয়ে না দিলে আমি ওদের দিকে ঝুঁকে পড়ব। তাবারী আসবু শব্দের অর্থ করেন, আমি ওদের দিকে ঝুঁকব, ওরা আমার কাছে যা চায় তাতে ওদের অনুসরণ করব। কাতাদার ছোট ব্যাখ্যাটিও তিনি আনেন: আমি ওদের অনুসরণ করব। কুরতুবী ও বাগাভীর মতে শব্দটি এসেছে সাবা, ইয়াসবু থেকে, যা বলা হয় কেউ ঝুঁকে পড়লে, আকুল হলে। তাবারী ও কুরতুবী দুজনেই এক কবির কথা আনেন, যার মন হিন্দের দিকে ঝুঁকেছিল, 'সাবা'। শব্দটিতে তাই আছে মনের হেলে পড়া, আর তাবারীর ব্যাখ্যায় তার পরের অনুসরণটুকুও।"
+          },
+          {
+            "en": "The sentence is a condition, not a report that he had leaned. Ibn Zayd, in at-Tabari, hears its meaning as: if help and protection do not come from You, they will not come from me, nor are they found with me. Ibn Kathir hears: if You leave me to myself, I have no power of my own. Ma'arif al-Qur'an adds that this does not contradict a prophet's protection from sin, for that protection is itself Allah's keeping; he had it, and still prayed out of awe. Al-Qurtubi takes a rule from it: no one holds back from disobeying Allah except by Allah's help.",
+            "bn": "বাক্যটি একটি শর্ত। তিনি ঝুঁকে পড়েছিলেন, এমন খবর এটি দেয় না। তাবারীর আনা বর্ণনায় ইবন যায়দ এর অর্থ বোঝেন এভাবে: সাহায্য আর রক্ষা যদি আপনার কাছ থেকে না আসে, তবে তা আমার কাছ থেকে আসবে না, আমার কাছে তা নেইও। ইবন কাসীর বোঝেন: আপনি আমাকে আমার হাতে ছেড়ে দিলে আমার নিজের কোনো শক্তি নেই। মাআরিফুল কুরআন যোগ করে, নবীদের গুনাহ থেকে সুরক্ষিত থাকার সঙ্গে এ কথার কোনো বিরোধ নেই। সেই সুরক্ষাটাই তো আল্লাহর দেওয়া। তা পেয়েও তিনি দোয়া করেছেন, কারণ তাঁর অন্তরে ছিল আল্লাহর গভীর ভয় ও সম্ভ্রম। কুরতুবী এখান থেকে একটি মূলনীতি নেন: আল্লাহর সাহায্য ছাড়া কেউ তাঁর নাফরমানি থেকে বিরত থাকতে পারে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Ignorance That Knows Better",
+          "bn": "জেনেও যে অজ্ঞতা"
+        },
+        "p": [
+          {
+            "en": "Wa-akun mina al-jahilin: and I would be among the ignorant. Yusuf (AS) plainly knew that the act was wrong, so what ignorance is this? At-Tabari answers: by leaning toward them I would be one of those who were ignorant of Your right and went against Your command and prohibition. Al-Qurtubi offers two senses, one who commits sin and deserves blame, or one who acts as the ignorant act. Al-Baghawi finds here evidence that when a believer commits a sin, he does it out of ignorance. The reflection on 4:17 follows that idea further.",
+            "bn": "ওয়া আকুন মিনাল জাহিলীন: আর আমি জাহিলদের একজন হয়ে যাব। কাজটা যে অন্যায়, ইউসুফ (আঃ) তা স্পষ্টই জানতেন। তাহলে এ কোন অজ্ঞতা? তাবারীর উত্তর: ওদের দিকে ঝুঁকলে আমি তাদের একজন হব, যারা আপনার হক চেনেনি, আপনার আদেশ আর নিষেধের উল্টো চলেছে। কুরতুবী দুটি অর্থ দেন: যে গুনাহ করে নিন্দার যোগ্য হয়, অথবা যে জাহিলদের মতো কাজ করে। বাগাভী এতে প্রমাণ দেখেন যে মুমিন যখন গুনাহ করে, অজ্ঞতা থেকেই করে। ৪:১৭ আয়াতের আলোচনায় এ কথা আরও বিস্তারে আছে।"
+          },
+          {
+            "en": "As-Sa'di explains it as a bad exchange. Whoever leans has preferred a small pleasure, and a spoiled one, to pleasures without break in the gardens of bliss, and who is more ignorant than someone who makes that choice? Knowledge and reason, he says, call a person to put the greater good and the greater delight first, and to prefer what ends well. Read this way, ignorance is a failure of weighing, not of information. The verse opened with a man weighing correctly, and it closes by naming what the wrong weighing would have been.",
+            "bn": "সা'দী একে দেখেন লোকসানের বেচাকেনা হিসেবে। যে ঝুঁকে পড়ল, সে সামান্য এক স্বাদ বেছে নিল, তাও তেতো মেশানো। ছেড়ে দিল জান্নাতুন নাঈমের একের পর এক আসতে থাকা স্বাদ। এর চেয়ে বড় জাহিল আর কে? তিনি বলেন, জ্ঞান আর বিবেক মানুষকে ডাকে বড় কল্যাণ আর বড় আনন্দকে আগে রাখতে, যার শেষ ভালো তাকে বেছে নিতে। এভাবে পড়লে অজ্ঞতা মানে খবর না জানা নয়, ওজনে ভুল করা। আয়াতের শুরুতে একজন মানুষ ঠিকমতো মেপেছেন। আর শেষে বলে দেওয়া হলো, ভুল মাপটা কী হতো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Choosing Which Loss to Carry",
+          "bn": "কোন ক্ষতিটা বইব"
+        },
+        "p": [
+          {
+            "en": "Most of us will never be offered a cell. We are offered smaller prisons: the job lost because we would not sign, the evening alone because we left the gathering, the friend who stops calling. This verse gives words for that hour. Say which loss you can carry and which you cannot. Say it to Allah, who can change the situation, before spending all your strength on people who will not. And do not go looking for the loss; ask to be kept well, and leave the shape of the answer to Him.",
+            "bn": "আমাদের বেশির ভাগের সামনে কখনো জেলের প্রস্তাব আসবে না। আসে ছোট ছোট জেল। সই করিনি বলে চাকরিটা গেল, আসর ছেড়ে এসেছি বলে সন্ধ্যাটা একা কাটল, যে বন্ধু রোজ ফোন করত সে আর করে না। সেই মুহূর্তে বলার ভাষা এ আয়াতে আছে। কোন ক্ষতি বইতে পারবেন আর কোনটা পারবেন না, বলে ফেলুন। যারা শুনবে না তাদের পেছনে সব শক্তি খরচ করার আগে আল্লাহকে বলুন, অবস্থা বদলানোর মালিক তিনি। ক্ষতি খুঁজে বেড়াবেন না। ভালো থাকার দোয়া করুন, উত্তর কেমন হবে তা তাঁর হাতে ছেড়ে দিন।"
+          },
+          {
+            "en": "Here is a short prayer in the passage's own words, offered as ours and not as a narration. My Lord, make what You dislike heavier to me than any loss I fear. Turn away from me every plan that pulls me toward it, for if You leave me to myself I will lean. Do not let me be among the ignorant who know the price and still choose badly. And grant me well-being, in my faith and in my days, in this world and the next.",
+            "bn": "এ আয়াতের শব্দ থেকেই একটি ছোট দোয়া, হাদীস হিসেবে নয়, আমাদের নিজের কথায়। হে আমার রব, যে ক্ষতিকে আমি ভয় পাই, আপনার অপছন্দের কাজ যেন আমার কাছে তার চেয়েও ভারী হয়। যে কৌশল আমাকে সেদিকে টানে, তা আমার কাছ থেকে সরিয়ে দিন। আপনি আমাকে আমার হাতে ছেড়ে দিলে আমি ঝুঁকে পড়ব। দাম জেনেও যারা ভুলটা বেছে নেয়, আমাকে সেই জাহিলদের দলে রাখবেন না। আর আমাকে আফিয়াত দিন, আমার দীনে, আমার দিনগুলোতে, দুনিয়ায় ও আখিরাতে।"
+          }
+        ]
+      }
+    ]
+  },
   "12:34": {
     "sections": [
       {

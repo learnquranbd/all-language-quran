@@ -77681,6 +77681,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Not having heard something does not make it false. When a teaching is new to you, ask for its proof before judging it, and be patient with others hearing it for the first time.",
     "lessonBn": "কোনো কথা আগে শোনেননি বলেই তা মিথ্যা হয়ে যায় না। নতুন কিছু শুনলে রায় দেওয়ার আগে দলিল খুঁজুন, আর যারা প্রথমবার শুনছে তাদের প্রতি ধৈর্য ধরুন।"
+  },
+  "12:33": {
+    "reflectionEn": "A whole room is pressing him, and prison is the price of saying no. Yusuf (AS) does not argue with them. He turns and speaks to his Lord: prison is dearer to me than what they call me to. He is not asking for a cell because he likes it; he is saying which loss he can bear and which he cannot. Then comes the part I find hardest to copy. After refusing so firmly, he takes no credit for it. Unless You turn their plan away from me, he says, I would lean toward them. The stronger his refusal, the plainer his need. When I am proud of a sin I have avoided, do I remember who kept me from it?",
+    "reflectionBn": "গোটা ঘরের চাপ তাঁর উপর, আর 'না' বলার দাম হলো জেল। ইউসুফ (আঃ) তাদের সঙ্গে তর্কে গেলেন না। মুখ ফিরিয়ে কথা বললেন নিজের রবের সঙ্গে: ওরা আমাকে যেদিকে ডাকছে, তার চেয়ে জেলখানা আমার কাছে বেশি প্রিয়। জেল তাঁর ভালো লাগে বলে নয়। কোন ক্ষতি তিনি সইতে পারবেন আর কোনটা পারবেন না, সে কথাই জানিয়ে দিলেন। এর পরের অংশটুকু নিজের জীবনে আনা আমার কাছে সবচেয়ে কঠিন লাগে। এত শক্ত করে ফিরিয়ে দেওয়ার পরও কৃতিত্বটা তিনি নিজে নিলেন না। বললেন, আপনি ওদের কৌশল সরিয়ে না দিলে আমি ওদের দিকে ঝুঁকে পড়ব। প্রত্যাখ্যান যত দৃঢ়, নিজের অভাবের কথা তত খোলা। কোনো গুনাহ থেকে বেঁচে গিয়ে যখন মনে মনে গর্ব হয়, তখন কি মনে থাকে কে আমাকে বাঁচিয়েছেন?",
+    "pointsEn": [
+      "What comfort would I honestly give up before I gave in to the wrong thing that keeps calling me?",
+      "When people press me, do I spend all my words on them, or do I turn and tell my Lord what is happening?",
+      "Which sin do I feel safe from, and have I ever thanked Allah for that safety or asked Him to keep it?",
+      "Have I ever added my voice to a group that was pushing someone toward what they did not want to do?",
+      "Do I ask Allah for well-being in ordinary days, or do I only remember to ask once trouble has come?"
+    ],
+    "pointsBn": [
+      "যে মন্দ জিনিস আমাকে বারবার ডাকে, তাতে সাড়া দেওয়ার আগে সত্যি সত্যি কোন আরামটা আমি ছেড়ে দিতে রাজি?",
+      "মানুষ যখন চাপ দেয়, আমার সব কথা কি তাদের পেছনেই খরচ হয়, নাকি ফিরে গিয়ে রবকেও জানাই কী ঘটছে?",
+      "কোন গুনাহ থেকে নিজেকে নিরাপদ ভাবি? সেই নিরাপত্তার জন্য কি কখনো আল্লাহর শোকর করেছি, বা তা ধরে রাখার দোয়া করেছি?",
+      "কাউকে তার অনিচ্ছার কাজে ঠেলে দিচ্ছে এমন দলের সঙ্গে আমিও কি কখনো গলা মিলিয়েছি?",
+      "সাধারণ দিনগুলোতেও কি আল্লাহর কাছে আফিয়াত চাই, নাকি বিপদ এসে পড়লে তবেই চাওয়ার কথা মনে পড়ে?"
+    ],
+    "lessonEn": "When every way out costs something, choose the loss that keeps you clear of sin, and tell Allah plainly that you cannot stay clear of it without Him.",
+    "lessonBn": "সব পথেই যখন কিছু না কিছু হারাতে হয়, তখন সেই ক্ষতিটা বেছে নিন যা গুনাহ থেকে দূরে রাখে। আর আল্লাহকে খুলে বলুন, তাঁকে ছাড়া আপনি দূরে থাকতে পারবেন না।"
   }
 };
 
