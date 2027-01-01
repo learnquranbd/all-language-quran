@@ -3371,6 +3371,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "8:35": {
+    "sections": [
+      {
+        "h": {
+          "en": "Inside the Gate They Guarded",
+          "bn": "আগলে রাখা দরজার ভেতরে"
+        },
+        "p": [
+          {
+            "en": "Wa ma kana salatuhum 'inda al-bayti illa muka'an wa tasdiya: and their prayer at the House was nothing but whistling and clapping. At-Tabari reads it as the question of 8:34 still running. Why should Allah not punish these idolaters, he paraphrases, when they bar from the Sacred Mosque those who pray to Allah there and worship Him, while they themselves do not pray there? The reflection on 8:34 tells of that barring and of the guardianship they claimed. This verse follows the claimants inside and looks at what they did beside the House.",
+            "bn": "ওয়া মা কানা সালাতুহুম ইনদাল বাইতি ইল্লা মুকাআন ওয়া তাসদিয়াহ: বাইতুল্লাহর কাছে তাদের নামায শিস আর হাততালি ছাড়া কিছুই ছিল না। তাবারী একে পড়েন ৮:৩৪-এর প্রশ্নেরই বাকি অংশ হিসেবে। তাঁর ব্যাখ্যায় কথাটা দাঁড়ায় এমন: আল্লাহ এই মুশরিকদের শাস্তি দেবেন না কেন? যারা মাসজিদুল হারামে আল্লাহর জন্য নামায পড়ে, তাঁর ইবাদত করে, তাদেরই এরা আটকায়, অথচ নিজেরা সেখানে নামায পড়ে না। সেই বাধা আর অভিভাবকত্বের দাবির কথা ৮:৩৪-এর আলোচনায় আছে। এ আয়াত দাবিদারদের পিছু পিছু ভেতরে ঢোকে, আর দেখে বাইতুল্লাহর পাশে তারা করত কী।"
+          },
+          {
+            "en": "The sentence names a prayer and then finds only two noises in it. Ma'arif al-Qur'an counts this as a further charge against them, on top of their disbelief, and remarks that no reasonable person would call what they did worship or prayer. Why, then, is the word prayer used at all? Ibn al-Anbari, quoted by al-Baghawi, answers: they had been commanded to pray in the mosque, and they made this their prayer. On his account the name belongs to the duty they were given, and the noise is what they put in its place.",
+            "bn": "বাক্যটি নামাযের নাম নেয়, তারপর তার ভেতরে পায় শুধু দুটি আওয়াজ। মাআরিফুল কুরআন একে কুফরের উপরে তাদের আরও একটি অপরাধ হিসেবে গোনে, আর বলে, সুস্থ বুদ্ধির কেউ তাদের ওই কাজকে ইবাদত বা নামায বলবে না। তাহলে নামায শব্দটি এখানে এল কেন? বাগাভী এর জবাব আনেন ইবনুল আম্বারীর কাছ থেকে: মসজিদে তাদের নামায পড়তে বলা হয়েছিল, আর তারা এটাকেই বানিয়ে নিল নিজেদের নামায। তাঁর ব্যাখ্যায় নামটা সেই দায়িত্বের, যা তাদের দেওয়া হয়েছিল। আর আওয়াজটা হলো, তার জায়গায় তারা যা বসিয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A White Bird of the Hijaz",
+          "bn": "হিজাযের এক সাদা পাখি"
+        },
+        "p": [
+          {
+            "en": "Muka' is whistling. At-Tabari gives its verb, maka yamku, and al-Baghawi and al-Qurtubi gloss the noun the same way. Ibn Kathir lists many who held it, among them Ibn 'Umar, Ibn 'Abbas (RA), Mujahid, 'Ikrima, Sa'id ibn Jubayr and Qatada. As-Suddi adds a picture: it was whistling in the manner of a white bird called the mukka', found in the land of the Hijaz. Al-Baghawi mentions the same bird, and hears the verse as if it had said: nothing but the sound of a mukka'.",
+            "bn": "মুকা মানে শিস। তাবারী এর ক্রিয়ারূপ দেন, মাকা ইয়ামকূ। বাগাভী ও কুরতুবীও শব্দটির একই অর্থ করেন। এ মত যাঁদের, ইবন কাসীর তাঁদের লম্বা তালিকা দেন। তাতে আছেন ইবন উমর, ইবন আব্বাস (রাঃ), মুজাহিদ, ইকরিমা, সাঈদ ইবন জুবাইর ও কাতাদা। সুদ্দী একটা ছবি জুড়ে দেন: হিজায অঞ্চলে মুক্কা নামে এক সাদা পাখি আছে, এ শিস ছিল তারই ডাকের মতো। বাগাভীও পাখিটির কথা বলেন। তাঁর কানে আয়াতটি যেন বলছে: মুক্কা পাখির আওয়াজ ছাড়া কিছুই নয়।"
+          },
+          {
+            "en": "The same verb turns up far from any place of worship. At-Tabari quotes two lines of old poetry, by 'Antara and at-Tirimmah, in which a battle wound is said to whistle, and explains the word there as making a sound. A bird's call, air passing through a wound: these are sounds with no words in them. That may be the sharpest thing about the choice of word here. Whatever else a prayer is, it is something said to Allah. What the verse heard beside His House had nothing in it that could be understood as speech.",
+            "bn": "একই ক্রিয়া পাওয়া যায় ইবাদতের জায়গা থেকে অনেক দূরেও। তাবারী পুরোনো কবিতার দুটি পঙ্‌ক্তি আনেন, একটি আনতারার, অন্যটি তিরিম্মাহর। সেখানে যুদ্ধের জখম থেকে শিসের মতো শব্দ ওঠে, আর তাবারী বুঝিয়ে দেন, শব্দটির অর্থ সেখানে আওয়াজ করা। পাখির ডাক, ক্ষতের ভেতর দিয়ে বাতাসের শব্দ: আওয়াজ আছে, কথা নেই। এখানে শব্দটি বেছে নেওয়ার ধার হয়তো এখানেই। নামায আর যা-ই হোক, তা আল্লাহকে কিছু বলা। অথচ তাঁর ঘরের পাশে যা শোনা গেল, তাতে কথা বলে বোঝার মতো কিছুই ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Clapping, or Closing the Way",
+          "bn": "হাততালি, নাকি পথ আটকানো"
+        },
+        "p": [
+          {
+            "en": "On tasdiya the commentators part. At-Tabari's own gloss is clapping, and he treats saddaytu and saffaqtu as verbs of one meaning. The chains he gives for it run through Ibn 'Abbas, Ibn 'Umar (RA), Mujahid, ad-Dahhak, as-Suddi and others. Al-Qurtubi quotes a line of 'Amr ibn al-Itnaba that sets muka' and tasdiya side by side at the House, and explains it as clapping. Al-Baghawi gives clapping first, then also records the sense of whistling, and links the word to sada, the echo that a caller hears in the mountains.",
+            "bn": "তাসদিয়া শব্দে এসে মুফাসসিররা আলাদা হয়ে যান। তাবারীর নিজের অর্থ হাততালি, আর সাদ্দাইতু ও সাফফাকতু তাঁর কাছে একই অর্থের দুই ক্রিয়া। এ মতের সনদ তিনি আনেন ইবন আব্বাস, ইবন উমর (রাঃ), মুজাহিদ, দাহহাক, সুদ্দী ও আরও কয়েকজন থেকে। কুরতুবী আমর ইবনুল ইতনাবার একটি পঙ্‌ক্তি তোলেন, যেখানে বাইতুল্লাহর কাছে মুকা আর তাসদিয়া পাশাপাশি এসেছে, এবং এর অর্থ করেন হাততালি। বাগাভী প্রথমে হাততালিই বলেন, পরে শিসের অর্থটিও আনেন। শব্দটিকে তিনি মেলান সাদা-র সঙ্গে, অর্থাৎ পাহাড়ে ডাক দিলে যে প্রতিধ্বনি ফিরে আসে।"
+          },
+          {
+            "en": "A second reading hears a different act altogether. Sa'id ibn Jubayr, in two of at-Tabari's chains, says tasdiya was their blocking people from the Sacred House. Ibn Zayd says it was blocking from the path of Allah, from the prayer and from Allah's religion. Ibn Kathir carries this from both men. Al-Qurtubi and al-Baghawi explain how the word could bear it: its original form would be tasdida, from the verb for turning someone away, with one of the two d's changed into a y.",
+            "bn": "দ্বিতীয় মতটি এখানে একেবারে ভিন্ন এক কাজের কথা শোনে। তাবারীর দুটি সনদে সাঈদ ইবন জুবাইর বলেন, তাসদিয়া হলো মানুষকে বাইতুল্লাহ থেকে আটকে দেওয়া। ইবন যায়দ বলেন, এ হলো আল্লাহর পথ থেকে, নামায থেকে আর আল্লাহর দ্বীন থেকে আটকানো। ইবন কাসীর দুজনের কাছ থেকেই এ মত আনেন। শব্দটি থেকে এ অর্থ কীভাবে আসে, কুরতুবী ও বাগাভী তা বুঝিয়ে দেন। মূল রূপ ছিল তাসদিদা, কাউকে ফিরিয়ে দেওয়ার ক্রিয়া থেকে। পরে দুটি দালের একটি বদলে ইয়া হয়ে গেছে।"
+          },
+          {
+            "en": "At-Tabari, who records these chains, objects to the reading. Blocking, he says, would give a different verbal noun, so the saying has no basis, unless its holder means exactly that change of letter, which Arabic knows from other words; then it is a way the word could be taken. Ibn Kathir sets the two readings down one after the other and does not judge. On the first, a second noise joins the whistling. On the other, the barring named in 8:34 is counted inside their very prayer. Both are left here with their names.",
+            "bn": "এসব সনদ তাবারীই এনেছেন, তবে এ মতে তিনি আপত্তি তোলেন। তাঁর কথা, আটকানো অর্থে ক্রিয়ামূলটি হতো অন্য রকম, তাই এ মতের ভিত্তি নেই। তবে বক্তা যদি ঠিক ওই হরফ বদলের কথাই বুঝিয়ে থাকেন, তাহলে শব্দটিকে এভাবে নেওয়ার একটা পথ থাকে, কারণ আরবির অন্য শব্দেও এমন বদল ঘটে। ইবন কাসীর দুটি মত পরপর লিখে যান, রায় দেন না। প্রথম মতে শিসের সঙ্গে যোগ হলো আরেকটা আওয়াজ। অন্য মতে ৮:৩৪-এর সেই বাধা দেওয়াটাই গোনা হলো তাদের নামাযের ভেতরে। দুটি মতই এখানে নামসহ রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shown With Cheek and Palms",
+          "bn": "গাল কাত করে, হাত মিলিয়ে দেখানো"
+        },
+        "p": [
+          {
+            "en": "The reports do not agree on which word is which. In one of at-Tabari's chains Qatada relays that muka' was clapping with the hands and tasdiya a shouting raised against the Qur'an; in another he gives the usual whistling and clapping. One chain from Ibn 'Umar swaps the two words, while others from him do not. Al-Qurtubi has from Mujahid that tasdiya was the whistling and muka' the putting of fingers into mouths; at-Tabari's chains from him keep tasdiya as clapping. Al-Qurtubi then quotes an-Nahhas: what is known in the language is what is related from Ibn 'Umar, whom al-Qurtubi lists for whistling and clapping, in that order.",
+            "bn": "কোন শব্দের অর্থ কোনটি, তা নিয়েও বর্ণনাগুলো একমত নয়। তাবারীর একটি সনদে কাতাদা বলেন, মুকা হলো হাততালি, আর তাসদিয়া হলো কুরআনের বিরুদ্ধে তোলা চিৎকার। আরেক সনদে তিনি চেনা ক্রমেই বলেন, শিস আর হাততালি। ইবন উমরের এক সনদে শব্দ দুটির অর্থ উল্টে গেছে, তাঁর অন্য সনদগুলোতে তা হয়নি। কুরতুবী মুজাহিদ থেকে আনেন, তাসদিয়াই ছিল শিস, আর মুকা হলো মুখে আঙুল ঢোকানো। অথচ মুজাহিদ থেকে তাবারীর সনদগুলোতে তাসদিয়া হাততালিই থাকে। এরপর কুরতুবী নাহহাসের কথা আনেন: ভাষায় যা পরিচিত, তা হলো ইবন উমর থেকে বর্ণিত অর্থটি। আর ইবন উমরের নাম কুরতুবী রেখেছেন চেনা ক্রমের পক্ষে, মুকা শিস আর তাসদিয়া হাততালি।"
+          },
+          {
+            "en": "Several who explained the verse did not stop at a definition; they acted it out. 'Atiyya showed his student Qurra what Ibn 'Umar had done: he whistled, tilted his cheek and clapped his hands. Abu Salama ibn 'Abd ar-Rahman's answer came down as a gesture, two palms cupped together and blown into. Sa'id ibn Jubayr pointed out to Talha ibn 'Amr the very spot, towards Abu Qubays, where they used to whistle. Ibn Kathir also relays from Ibn 'Umar that they would lay their cheeks on the ground while clapping and whistling.",
+            "bn": "আয়াতটি যাঁরা বুঝিয়েছেন, তাঁদের কয়েকজন শুধু সংজ্ঞা দিয়ে থামেননি, করে দেখিয়েছেন। ইবন উমর কী করেছিলেন, আতিয়্যা তা ছাত্র কুররাকে দেখান: তিনি শিস দিলেন, গাল কাত করলেন, দুই হাতে তালি দিলেন। আবু সালামা ইবন আবদুর রহমানের জবাব পৌঁছেছে একটি ভঙ্গি হয়ে: দুই হাতের তালু এক করে তাতে ফুঁ দেওয়া। তারা কোথায় দাঁড়িয়ে শিস দিত, আবু কুবাইসের দিকের সেই জায়গাটাই সাঈদ ইবন জুবাইর তালহা ইবন আমরকে দেখিয়ে দেন। ইবন কাসীর ইবন উমর থেকে আরও আনেন, তারা মাটিতে গাল রেখে হাততালি আর শিস দিত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Devotion, or Drowning Him Out",
+          "bn": "ভক্তি, নাকি তাঁর নামায ঢাকা দেওয়া"
+        },
+        "p": [
+          {
+            "en": "Why did they do it? One answer is that they took it for worship. Al-Qurtubi gives Ibn 'Abbas's report that Quraysh used to circle the House naked, clapping and whistling. His text runs straight on: that was worship in their own reckoning. It does not mark whether those words are still Ibn 'Abbas's or al-Qurtubi's own. Ibn Ishaq, in at-Tabari, speaks of the prayer by which, they claimed, they were being protected. The reflection on 7:32 takes up the naked circling and the order to wear clothes. On this answer they were not joking. They meant it, and it was still empty.",
+            "bn": "কেন তারা এমন করত? একটি জবাব হলো, তারা একে ইবাদতই মনে করত। কুরতুবী ইবন আব্বাস (রাঃ)-এর বর্ণনা আনেন: কুরাইশ উলঙ্গ হয়ে বাইতুল্লাহর তাওয়াফ করত, হাততালি দিত, শিস বাজাত। এর ঠিক পরেই তাঁর তাফসীরে আছে: তাদের ধারণায় এটা ছিল ইবাদত। কথাটা তখনও ইবন আব্বাসের, নাকি কুরতুবীর নিজের, তা সেখানে আলাদা করে বলা নেই। তাবারীতে ইবন ইসহাক বলেন সেই নামাযের কথা, যা নাকি তাদের রক্ষা করছে, এমনই ছিল তাদের দাবি। উলঙ্গ তাওয়াফ আর পোশাক পরার নির্দেশের কথা ৭:৩২-এর আলোচনায় আছে। এ জবাব মানলে তারা ঠাট্টা করছিল না। মন থেকেই করছিল, তবু তা ছিল ফাঁপা।"
+          },
+          {
+            "en": "The other answer is that the noise had a target. Mujahid, in at-Tabari, says they were muddling the Prophet's ﷺ prayer for him by it. Muqatil, in al-Baghawi, describes the placing: when he prayed in the mosque, two men would stand on his right and whistle, and two on his left and clap. Az-Zuhri, in Ibn Kathir, says they were mocking the believers. Sa'id ibn Jubayr, in at-Tabari, says Quraysh would confront the Prophet ﷺ in his tawaf, mocking him with whistles and claps, and so the verse came down. His report stops with him, and at-Tabari does not grade it.",
+            "bn": "অন্য জবাব হলো, এ আওয়াজের একটা নিশানা ছিল। তাবারীতে মুজাহিদ বলেন, এ দিয়ে তারা নবী ﷺ-এর নামাযে গোলমাল পাকাত। বাগাভীতে মুকাতিল দাঁড়ানোর জায়গাও বলে দেন: তিনি মসজিদে নামায পড়লে দুজন তাঁর ডানে দাঁড়িয়ে শিস দিত, আর দুজন বামে দাঁড়িয়ে হাততালি দিত। ইবন কাসীরে যুহরী বলেন, তারা মুমিনদের নিয়ে ঠাট্টা করত। তাবারীতে সাঈদ ইবন জুবাইর বলেন, তাওয়াফের সময় কুরাইশ নবী ﷺ-এর সামনে এসে শিস আর হাততালি দিয়ে বিদ্রূপ করত, আর তাতেই আয়াতটি নাযিল হয়। বর্ণনাটি সাঈদ পর্যন্ত গিয়েই থামে, তাবারী এর মান বলেননি।"
+          },
+          {
+            "en": "Between them the commentaries read here carry both answers without choosing, and none of them attaches to the verse a saying of the Prophet ﷺ. A general report in al-Bukhari (1199), not tied to this verse, tells how he stopped returning greetings while praying, because prayer has an occupation of its own; the reflection on 2:238 gives it. Al-Qurtubi's wording from Mujahid can be read next to that: they wanted to busy Muhammad ﷺ away from the prayer. If so, one side knew that prayer fills a person, and the other tried to fill it with noise.",
+            "bn": "এখানে পড়া তাফসীরগুলোতে সব মিলিয়ে দুটি জবাবই আছে, কোনোটি বেছে নেওয়া হয়নি। আর নবী ﷺ-এর কোনো হাদীস এদের কেউ এ আয়াতের সঙ্গে যুক্ত করেনি। বুখারীর একটি সাধারণ বর্ণনা (১১৯৯) আছে, এ আয়াতের সঙ্গে বাঁধা নয়। নামাযরত অবস্থায় তিনি সালামের জবাব দেওয়া বন্ধ করেছিলেন, কারণ নামাযের নিজেরই একটা ব্যস্ততা আছে। ২:২৩৮-এর আলোচনায় বর্ণনাটি এসেছে। এর পাশে রাখা যায় মুজাহিদ থেকে কুরতুবীর আনা কথাটি: তারা চাইত মুহাম্মাদ ﷺ-কে অন্য দিকে ব্যস্ত করে নামায থেকে সরিয়ে দিতে। তা-ই যদি হয়, তবে এক পক্ষ জানত, নামায মানুষকে ভরে রাখে। অন্য পক্ষ সেই নামাযকেই শোরগোলে ভরে দিতে চেয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Tasted, Though Not by Mouth",
+          "bn": "যে স্বাদ মুখে লাগে না"
+        },
+        "p": [
+          {
+            "en": "Fa-dhuqu al-'adhaba bima kuntum takfurun: so taste the punishment for what you used to disbelieve. At-Tabari explains the verb: this is no tasting with the mouth but a tasting by feeling, where hearts find the flavour of pain. He hears in it a reply to the people of 8:32, who had asked for stones from the sky; what they tried to hurry had now reached them. And what had they disbelieved? That Allah would punish them, he says, for rejecting the oneness of their Lord and the message of their Prophet ﷺ.",
+            "bn": "ফাযূকুল আযাবা বিমা কুনতুম তাকফুরূন: অতএব শাস্তির স্বাদ নাও, কারণ তোমরা কুফরী করতে। তাবারী ক্রিয়াটি বুঝিয়ে দেন: এ স্বাদ মুখে নেওয়ার নয়, অনুভবে নেওয়ার, যেখানে অন্তর ব্যথার স্বাদ টের পায়। তাঁর মতে এ হলো ৮:৩২-এর সেই লোকদের প্রতি জবাব, যারা আকাশ থেকে পাথর চেয়েছিল। যার জন্য তারা তাড়াহুড়া করছিল, তা এবার এসে গেছে। তারা কী অস্বীকার করত? তাবারী বলেন, রবের একত্ব আর নবী ﷺ-এর রিসালাত না মানার কারণে আল্লাহ যে তাদের শাস্তি দেবেন, সেটাই তারা মানত না।"
+          },
+          {
+            "en": "Several of the commentaries give this punishment a date. At-Tabari says it is the sword promised to them on the day of Badr, and reports the same from Ibn Ishaq, Ibn Jurayj and ad-Dahhak, who speaks of killing and capture. Ibn Kathir notes that at-Tabari chose this and reported nothing else. Al-Muyassar also names Badr. Ma'arif al-Qur'an leaves the word wider: it may mean the punishment of the Hereafter, as well as the one in this world that came upon them in that battle.",
+            "bn": "কয়েকটি তাফসীর এ শাস্তির দিনক্ষণও বলে দেয়। তাবারীর মতে এ হলো বদরের দিনের তলোয়ার, যার ওয়াদা তাদের দেওয়া হয়েছিল। একই কথা তিনি আনেন ইবন ইসহাক, ইবন জুরাইজ ও দাহহাক থেকে। দাহহাক বলেন নিহত হওয়া আর বন্দী হওয়ার কথা। ইবন কাসীর লক্ষ করেন, তাবারী এ মতই বেছে নিয়েছেন, অন্য কোনো মত আনেননি। মুয়াসসারও বদরের নাম নেয়। মাআরিফুল কুরআন শব্দটিকে আরও খোলা রাখে: এর অর্থ আখিরাতের শাস্তি হতে পারে, আবার দুনিয়ার সেই শাস্তিও, যা ওই যুদ্ধে তাদের উপর এসেছিল।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the idolaters of Quraysh did at the House in their own time, and the punishment several commentators see here fell at Badr, in a battle that is over. It licenses nothing against any living person or community: no harm, no mockery of how others worship, no borrowing of its words as a label for anyone. \"Taste\" is spoken by Allah to people whose hearts He knew. It was not handed to the reader to say to somebody else.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। কুরাইশের মুশরিকরা নিজেদের সময়ে বাইতুল্লাহর পাশে কী করত, আয়াতটি তারই বর্ণনা। আর কয়েকজন মুফাসসির এখানে যে শাস্তি দেখেন, তা নেমেছিল বদরে, সে যুদ্ধ শেষ হয়ে গেছে। আজকের কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কারও ক্ষতি করার নয়, কারও ইবাদত নিয়ে ঠাট্টা করার নয়, এর শব্দ তুলে নিয়ে কারও গায়ে সেঁটে দেওয়ারও নয়। 'স্বাদ নাও' কথাটি আল্লাহ বলেছেন এমন লোকদের, যাদের অন্তর তিনি জানতেন। অন্য কাউকে শোনানোর জন্য কথাটা পাঠকের হাতে দেওয়া হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the House Was For",
+          "bn": "ঘরটি যে কাজের জন্য"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di begins with purpose. Allah made His Sacred House, he says, only so that His religion would be upheld in it and worship there be purely His. Prayer is the greatest of the kinds of worship, and theirs in that place was a whistle and a clap. He traces the noise to what was missing inside them: no reverence for their Lord in their hearts, no knowledge of His rights, no respect for the best and noblest of places. If this was their prayer there, he asks, what of the rest of their worship?",
+            "bn": "সা'দী শুরু করেন উদ্দেশ্য দিয়ে। তিনি বলেন, আল্লাহ তাঁর পবিত্র ঘর বানিয়েছেন কেবল এ জন্য যে সেখানে তাঁর দ্বীন কায়েম হবে, আর ইবাদত হবে খাঁটিভাবে তাঁরই। ইবাদতের মধ্যে সবচেয়ে বড় হলো নামায, আর সেই জায়গায় তাদের নামায ছিল শিস আর হাততালি। এ আওয়াজের উৎস তিনি খোঁজেন তাদের ভেতরের শূন্যতায়: অন্তরে রবের প্রতি কোনো ভক্তি নেই, তাঁর হক সম্পর্কে জ্ঞান নেই, সবচেয়ে উত্তম ও সম্মানিত জায়গাটির প্রতি কোনো শ্রদ্ধা নেই। তিনি প্রশ্ন করেন, সেখানে তাদের নামাযই যদি এমন হয়, তাহলে বাকি ইবাদতের কী অবস্থা?"
+          },
+          {
+            "en": "Then he sets the believers beside them: those who are humble in their prayer and who turn away from idle talk, the words of 23:2 and 23:3. To such people, he says, Allah gave His House. Ibn Ishaq puts the measure most briefly. What they did was not what Allah is pleased with or loves, nor what He had made obligatory on them, nor what He had commanded. Sincere or mocking, their noise failed the same test. A reader can carry that measure home and hold it against one prayer only, his own: is this what my Lord asked of me?",
+            "bn": "এরপর তিনি তাদের পাশে দাঁড় করান মুমিনদের, যারা নামাযে বিনীত আর অনর্থক কথা থেকে মুখ ফিরিয়ে রাখে। কথাগুলো ২৩:২ ও ২৩:৩ আয়াতের। তিনি বলেন, এমন লোকদের হাতেই আল্লাহ তাঁর ঘর তুলে দিয়েছেন। মাপকাঠিটা সবচেয়ে ছোট করে বলেন ইবন ইসহাক। তারা যা করত, আল্লাহ তাতে সন্তুষ্ট নন, তা ভালোও বাসেন না। তিনি তা তাদের উপর ফরয করেননি, আদেশও দেননি। মন থেকে হোক বা ঠাট্টা করে, তাদের আওয়াজ এই এক পরীক্ষাতেই টেকে না। পাঠক এ মাপকাঠি ঘরে নিয়ে যেতে পারেন, আর ধরতে পারেন শুধু একটি নামাযের পাশে, নিজেরটির: আমার রব কি আমার কাছে এটাই চেয়েছেন?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Listening to My Own Prayer",
+          "bn": "নিজের নামাযে কান পাতা"
+        },
+        "p": [
+          {
+            "en": "A believer will not whistle beside the Ka'ba, and this verse is not about him. Yet the shape it shows, a name kept whole over an empty inside, can be looked for closer to home. The reflection on 107:4 speaks of people who do pray and are heedless of it. That is a different case with a warning of its own, and it too is meant to be read inward. The honest use of 8:35 is to listen to our own prayer, not to the prayer of the person in the next row.",
+            "bn": "মুমিন কাবার পাশে দাঁড়িয়ে শিস দেবেন না, এ আয়াত তাঁকে নিয়েও নয়। তবু আয়াত যে ছবি দেখায়, নামটা আস্ত অথচ ভেতরটা খালি, তা নিজের ঘরের কাছেও খুঁজে দেখা যায়। যারা নামায পড়ে কিন্তু নামায সম্পর্কে উদাসীন, তাদের কথা আছে ১০৭:৪-এর আলোচনায়। সে এক আলাদা বিষয়, তার সতর্কবাণীও আলাদা। তবে সেটিও পড়তে হয় নিজের দিকে তাকিয়ে। ৮:৩৫-এর সৎ ব্যবহার হলো নিজের নামাযে কান পাতা, পাশের কাতারের মানুষটির নামাযে নয়।"
+          },
+          {
+            "en": "So, some questions to carry. What did I say to Allah in the last prayer I prayed, and did I know I was saying it? What noise do I let in, from a screen, a worry or a quarrel, that busies me away from it? When I come to a mosque, does anything in me change at the door? Has someone near me lost the thread of a prayer because of me? 14:40 keeps a request of Ibrahim (AS) that fits here: that his Lord make him one who establishes prayer, and some of his offspring too.",
+            "bn": "তাহলে কয়েকটি প্রশ্ন সঙ্গে থাকুক। শেষ যে নামায পড়েছি, তাতে আল্লাহকে কী বলেছি? বলার সময় কি জানতাম যে বলছি? কোন আওয়াজকে আমি ঢুকতে দিই, হোক তা পর্দার, দুশ্চিন্তার বা কোনো ঝগড়ার, যা আমাকে নামায থেকে সরিয়ে ব্যস্ত রাখে? মসজিদের দরজায় পৌঁছে আমার ভেতরে কি কিছু বদলায়? আমার কারণে কি পাশের কারও নামাযের মনোযোগ কেটে গেছে? ১৪:৪০ আয়াতে ইবরাহীম (আঃ)-এর একটি দোয়া আছে, এখানে তা মানিয়ে যায়: তাঁর রব যেন তাঁকে নামায কায়েমকারী বানান, আর তাঁর বংশধরদের থেকেও।"
+          }
+        ]
+      }
+    ]
+  },
   "8:36": {
     "sections": [
       {

@@ -72383,6 +72383,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask what you are seeking, and give Allah what He asks of you, in money, comfort or honest words; your life is His trust to guard, and He is kind to His servants.",
     "lessonBn": "নিজেকে জিজ্ঞেস করুন আপনি কী চাইছেন, আর আল্লাহ যা চান তা তাঁকে দিন: টাকা, আরাম কিংবা সৎ কথা। জীবনটা তাঁর আমানত, একে আগলে রাখুন; তিনি বান্দাদের প্রতি মমতাময়।"
+  },
+  "8:35": {
+    "reflectionEn": "Two sounds are all this verse finds when it looks inside their prayer at the House: a whistle and a clap. The place was the Ka'ba itself. They came to it, they stood beside it, and what they did there went by the name of prayer. The verse lists nothing else inside: no praise, no plea, no stillness. The name was whole and the thing was hollow. I will never whistle beside the Ka'ba, so it is easy to read this as a story about other people. Yet a prayer can lose its inside quietly too, with every movement still in place. If the prayer I prayed today were opened and its contents listed, what would be found there besides the movements?",
+    "reflectionBn": "বাইতুল্লাহর পাশে তাদের নামাযের ভেতরটা খুলে এ আয়াত পায় মাত্র দুটি আওয়াজ: শিস আর হাততালি। জায়গাটা ছিল স্বয়ং কাবা। তারা সেখানে আসত, তার পাশে দাঁড়াত, আর যা করত তার নাম ছিল নামায। ভেতরে আর কিছুর কথা আয়াত বলে না। প্রশংসা নেই, মিনতি নেই, স্থিরতাও নেই। নামটা আস্ত রয়ে গেছে, ভেতরটা ফাঁপা। আমি তো কোনোদিন কাবার পাশে দাঁড়িয়ে শিস দেব না, তাই একে অন্যদের কাহিনি ভেবে পড়ে ফেলা সহজ। অথচ নামাযের ভেতরটা নিঃশব্দেও খালি হয়ে যেতে পারে, রুকু-সিজদা সব ঠিকঠাক থাকা সত্ত্বেও। আজ যে নামায পড়েছি, তা খুলে যদি ভেতরের জিনিসের তালিকা করা হতো, ওঠা-বসা ছাড়া আর কী পাওয়া যেত?",
+    "pointsEn": [
+      "Which part of my prayer today do I actually remember saying to Allah?",
+      "What sound or screen do I let into the time of prayer, and could I shut it out before I say the first takbir?",
+      "Is there an act of worship I keep up mostly because of its name, or because people expect it of me?",
+      "Have I ever made it harder for someone near me to pray with attention, by noise, by jokes or by impatience?",
+      "When I enter a mosque, what in my manner shows that I know whose house it is?"
+    ],
+    "pointsBn": [
+      "আজকের নামাযের কোন অংশটুকু আমার সত্যিই মনে আছে, যা আমি আল্লাহকে বলেছি?",
+      "কোন আওয়াজ বা কোন পর্দাকে আমি নামাযের সময়ে ঢুকতে দিই? প্রথম তাকবীরের আগেই কি সেটা বন্ধ করতে পারি?",
+      "এমন কোনো ইবাদত কি আছে, যা আমি ধরে রেখেছি কেবল নামের জন্য, কিংবা লোকে আশা করে বলে?",
+      "শোরগোল, ঠাট্টা বা অধৈর্য দিয়ে আমি কি কখনো পাশের কারও মন দিয়ে নামায পড়া কঠিন করে তুলেছি?",
+      "মসজিদে ঢোকার সময় আমার চালচলনে কী দেখে বোঝা যায় যে আমি জানি এটা কার ঘর?"
+    ],
+    "lessonEn": "Look inside the name of your worship: a holy place and the word prayer do not fill what the heart has left empty, so bring Allah what He asked for.",
+    "lessonBn": "ইবাদতের নামটুকু নয়, ভেতরটা দেখুন। অন্তর যা খালি রেখেছে, পবিত্র জায়গা বা নামায শব্দটি তা ভরে দেয় না। তাই আল্লাহ যা চেয়েছেন, তাঁর কাছে তা-ই নিয়ে আসুন।"
   }
 };
 
