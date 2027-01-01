@@ -935,6 +935,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "16:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "From the Saddle to the Soul",
+          "bn": "পশুর পিঠ থেকে অন্তরের পথে"
+        },
+        "p": [
+          {
+            "en": "Wa 'ala Allahi qasdu s-sabil: and upon Allah is the straight course of the way. The ten Arabic words of this verse arrive between animals and rain. Ibn Kathir explains the turn. Allah had mentioned the creatures on which the roads of the senses are travelled, the ones that carry loads to far places on hard journeys, and now He draws attention to the roads of meaning and religion, the ones people take towards Him. The article on 16:8 stays with the mounts; here we follow the road.",
+            "bn": "ওয়া আলাল্লাহি কাসদুস সাবীল: আর সরল পথ আল্লাহরই উপর। দশটি আরবি শব্দের এ আয়াত এসেছে পশু আর বৃষ্টির কথার মাঝখানে। মোড়টা কেন, ইবন কাসীর তা বুঝিয়ে দেন। যেসব প্রাণীর পিঠে চোখে দেখা পথ পাড়ি দেওয়া যায়, কঠিন সফরে যারা দূরের জায়গায় বোঝা পৌঁছে দেয়, আল্লাহ তাদের কথা বলেছেন। এবার তিনি নজর ফেরালেন অর্থের পথে, দ্বীনের পথে, যে পথে মানুষ তাঁর দিকে চলে। বাহনগুলোর কথা আছে ১৬:৮ আয়াতের আলোচনায়। এখানে আমরা চলব পথটা ধরে।"
+          },
+          {
+            "en": "He calls this crossing, from things touched to things that profit the soul, frequent in the Qur'an, and gives two examples. In 2:197 pilgrims are told to take provisions, and then that the best provision is taqwa. In 7:26 clothing is sent down to cover the body, and then the clothing of taqwa is called better. Ma'arif al-Qur'an sees the placement from another side. The blessings are proofs of Allah's oneness, the list continues after this verse, and this verse stands in between as a parenthesis: Allah makes the straight path clear, yet people still choose crooked ways despite such open signs.",
+            "bn": "ছোঁয়া যায় এমন জিনিস থেকে অন্তরের উপকারী জিনিসে এভাবে চলে যাওয়া কুরআনে প্রায়ই ঘটে, বলেন ইবন কাসীর। তিনি দুটি উদাহরণ দেন। ২:১৯৭ আয়াতে হজযাত্রীদের পাথেয় নিতে বলা হয়, তারপরই আসে, সেরা পাথেয় তাকওয়া। ৭:২৬ আয়াতে শরীর ঢাকার পোশাকের কথা আসে, তারপর তাকওয়ার পোশাককে বলা হয় আরও ভালো। মাআরিফুল কুরআন জায়গাটা দেখে অন্য দিক থেকে। নেয়ামতগুলো আল্লাহর একত্বের প্রমাণ, আর এ আয়াতের পরেও সেই তালিকা চলতে থাকে। মাঝখানে এ আয়াত এসেছে সতর্ক করতে: আল্লাহ সরল পথ স্পষ্ট করে দেন, তবু এত খোলা নিদর্শন দেখেও মানুষ বাঁকা পথ বেছে নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Road That Does Not Bend",
+          "bn": "যে রাস্তায় বাঁক নেই"
+        },
+        "p": [
+          {
+            "en": "Sabil is a road, at-Tabari says, and the qasd of a road is the straight part with no crookedness in it. He quotes a rajaz poet who speaks of nahj at-tariq al-qasid, the open course of the straight road. Al-Qurtubi adds what such a road does: people call a road qasid when it brings you to what you are seeking. As-Sa'di joins the two ideas. This is the straight path, the nearest of roads and the shortest, and it arrives at Allah.",
+            "bn": "সাবীল মানে রাস্তা, বলেন তাবারী। আর রাস্তার কাসদ হলো তার সোজা অংশ, যেখানে কোনো বাঁক নেই। তিনি এক কবির রাজায ছন্দের পঙ্‌ক্তি আনেন, যেখানে আছে নাহজুত তারীকিল কাসিদ, সোজা রাস্তার খোলা ধারা। এমন রাস্তা কী করে, কুরতুবী সেটা যোগ করেন: যে রাস্তা আপনাকে লক্ষ্যে পৌঁছে দেয়, লোকে তাকেই কাসিদ বলে। সা'দী দুটি ভাবকে এক করেন। এ হলো সিরাতুল মুস্তাকীম, সব রাস্তার মধ্যে সবচেয়ে কাছের আর সবচেয়ে ছোট, আর তা গিয়ে পৌঁছায় আল্লাহর কাছে।"
+          },
+          {
+            "en": "The opposite word is ja'ir, and the commentators circle it with near synonyms: crooked and turned from straightness in at-Tabari and al-Baghawi, swerving, leaning and slanting from the truth in Ibn Kathir, leaning in the Muyassar. Al-Qurtubi says it turns aside from the truth, so no one is guided by it, and he calls two old poets as witnesses. One of them, Tarafa, describes a ship: yajuru biha al-mallahu tawran wa yahtadi, at times the sailor veers with her, and at times he finds his way.",
+            "bn": "উল্টো শব্দটি হলো জা-ইর। তাফসীরকারেরা কাছাকাছি কয়েকটি শব্দে তা বোঝান। তাবারী আর বাগাভী বলেন বাঁকা, সোজা পথ থেকে সরে যাওয়া। ইবন কাসীর বলেন সত্য থেকে সরে যাওয়া, হেলে পড়া, কাত হয়ে যাওয়া। মুয়াসসারও বলে হেলে পড়া। কুরতুবী বলেন, তা সত্য থেকে এমনভাবে সরে গেছে যে তা ধরে কেউ হেদায়েত পায় না। সাক্ষী হিসেবে তিনি পুরোনো দুই কবিকে আনেন। তাঁদের একজন তারাফা এক জাহাজের কথা বলেন: ইয়াজূরু বিহাল মাল্লাহু তাওরান ওয়া ইয়াহতাদী, মাঝি কখনো তাকে নিয়ে বিপথে যায়, কখনো পথ খুঁজে পায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Took On the Explaining",
+          "bn": "বুঝিয়ে দেওয়ার ভার তাঁর"
+        },
+        "p": [
+          {
+            "en": "What does it mean that this road is upon Allah? Several early voices answer with one word, bayan, making clear. At-Tabari reads it so himself: upon Allah, O people, is the explaining of the road of truth to you, so whoever is guided gains for himself, and whoever strays does so only against himself. Ibn 'Abbas (RA), by two of his chains, says the same: it is upon Allah to make clear guidance and misguidance. Qatada spells out what that covers, the lawful and the forbidden, obedience and disobedience.",
+            "bn": "এ পথ আল্লাহর উপর, এ কথার মানে কী? প্রথম যুগের কয়েকজন এক শব্দে জবাব দেন: বায়ান, স্পষ্ট করে দেওয়া। তাবারী নিজেও এভাবেই পড়েন: হে মানুষ, তোমাদের কাছে সত্যের পথ বুঝিয়ে দেওয়া আল্লাহর উপর। এরপর যে হেদায়েত পায়, লাভ তার নিজের। আর যে পথ হারায়, ক্ষতিও তার নিজের। তাবারীর দুটি সনদে ইবন আব্বাস (রাঃ)-ও একই কথা বলেন: হেদায়েত আর গোমরাহি স্পষ্ট করে দেওয়া আল্লাহর উপর। এর মধ্যে কী কী পড়ে, কাতাদা তা খুলে বলেন: হালাল ও হারাম, আনুগত্য ও নাফরমানি।"
+          },
+          {
+            "en": "Ad-Dahhak is reported in two forms. In one he says what Ibn 'Abbas (RA) says; in the other he has a single word, inaratuha, lighting it up. Al-Qurtubi supplies the grammar: a noun has been left out, so the phrase means the explaining of the straight way, and Allah explains it through messengers, arguments and proofs. Al-Baghawi carries from Jabir ibn 'Abdullah (RA) that it is the setting out of laws and obligations. Ma'arif al-Qur'an calls it a promise: Allah has taken it upon Himself to make the path clear.",
+            "bn": "দাহহাকের কথা এসেছে দুইভাবে। এক বর্ণনায় তিনি ইবন আব্বাস (রাঃ)-এর কথাটাই বলেন। অন্যটিতে আছে শুধু একটি শব্দ, ইনারাতুহা: পথটা আলোকিত করা। ব্যাকরণের দিকটা দেন কুরতুবী। এখানে একটি শব্দ উহ্য আছে, তাই অর্থ দাঁড়ায় সরল পথের বর্ণনা। আর আল্লাহ সে বর্ণনা দেন রাসূল, দলিল ও প্রমাণ দিয়ে। বাগাভী জাবির ইবন আবদুল্লাহ (রাঃ) থেকে আনেন, এর অর্থ শরীয়তের বিধান আর ফরজগুলো জানিয়ে দেওয়া। মাআরিফুল কুরআন একে বলে প্রতিশ্রুতি: পথ স্পষ্ট করার ভার আল্লাহ নিজেই নিয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or the Road That Arrives",
+          "bn": "নাকি যে পথ পৌঁছে দেয়"
+        },
+        "p": [
+          {
+            "en": "Mujahid's words lean another way: tariq al-haqq 'ala Allah, the road of truth is upon Allah. Ibn Kathir takes this to be about where the road goes, and he says it is stronger here because of the context. Allah has told us that there are roads people take towards Him, and none of them reaches Him except the road of truth, which He laid down and was pleased with. The rest are blocked, and deeds done on them are turned back. He sets 15:41 beside it, this is a path, straight, upon Me.",
+            "bn": "মুজাহিদের কথা একটু অন্য দিকে যায়: তারীকুল হাক্কি আলাল্লাহ, সত্যের পথ আল্লাহর উপর। ইবন কাসীর এটাকে বোঝেন পথের গন্তব্য হিসেবে। তাঁর মতে প্রসঙ্গের বিচারে এখানে এ কথাই বেশি জোরালো। আল্লাহ জানিয়েছেন, মানুষ নানা পথে তাঁর দিকে চলে। কিন্তু সত্যের পথ ছাড়া আর কোনোটাই তাঁর কাছে পৌঁছায় না। এ পথ তিনিই ঠিক করে দিয়েছেন, এতেই তিনি সন্তুষ্ট। বাকি সব পথ বন্ধ, সেসব পথের আমলও ফিরিয়ে দেওয়া হয়। পাশে তিনি রাখেন ১৫:৪১ আয়াত: এ এক সরল পথ, যা আমার উপর।"
+          },
+          {
+            "en": "So there are two readings with names on both sides. At-Tabari, Ibn 'Abbas (RA), Qatada and al-Qurtubi hear a promise to explain; Ibn Kathir, building on Mujahid, hears a statement about arrival. At-Tabari lists Mujahid's words among the reports that support his own reading, so even that short sentence has been heard both ways. Al-Qurtubi also records, without a name, that the phrase means your journeying and your return. The same pair of meanings, showing and arriving, comes up at 92:12, and the article on 92:14 sets it out.",
+            "bn": "তাহলে মত দুটি, আর দুদিকেই নাম আছে। তাবারী, ইবন আব্বাস (রাঃ), কাতাদা আর কুরতুবী এখানে শোনেন বুঝিয়ে দেওয়ার প্রতিশ্রুতি। ইবন কাসীর মুজাহিদের কথার উপর দাঁড়িয়ে শোনেন পৌঁছানোর কথা। আবার তাবারী মুজাহিদের কথাটি এনেছেন নিজের মতের পক্ষের বর্ণনাগুলোর সঙ্গে। অর্থাৎ ওই ছোট বাক্যটিও দুইভাবে শোনা হয়েছে। কুরতুবী কারও নাম না নিয়ে আরও একটি অর্থ আনেন: তোমাদের চলা আর তোমাদের ফিরে আসা। দেখানো আর পৌঁছানো, এ দুই অর্থ ৯২:১২ আয়াতেও ওঠে। ৯২:১৪ আয়াতের আলোচনায় তা খুলে বলা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Noun, a Feminine Pronoun",
+          "bn": "এক শব্দ, স্ত্রীলিঙ্গ সর্বনাম"
+        },
+        "p": [
+          {
+            "en": "Wa minha ja'ir: and of it, some leans. The pronoun ha goes back to sabil, yet the sentence has just praised the way as straight, so how can part of it lean? At-Tabari gives two answers about the word. Sabil may be treated as masculine or feminine, and here it is feminine; and some said that it is singular in form but plural in sense. Al-Qurtubi joins them: the word is one with the meaning of many, and it is feminine in the speech of the people of the Hijaz.",
+            "bn": "ওয়া মিনহা জা-ইর: আর তার মধ্যে কিছু বাঁকা। 'হা' সর্বনামটি ফেরে সাবীল শব্দের দিকে। কিন্তু এইমাত্র পথকে সরল বলা হলো, তাহলে তার কিছু অংশ বাঁকা হয় কী করে? শব্দটি নিয়ে তাবারী দুটি জবাব দেন। সাবীল পুংলিঙ্গও হতে পারে, স্ত্রীলিঙ্গও, আর এখানে তা স্ত্রীলিঙ্গ। আবার কেউ কেউ বলেছেন, শব্দটি দেখতে একবচন হলেও অর্থে বহুবচন। কুরতুবী দুটিকে মেলান: শব্দ একটি, অর্থ অনেক, আর হিজাযের লোকদের ভাষায় তা স্ত্রীলিঙ্গ।"
+          },
+          {
+            "en": "So the plain sense is: among roads in general, some lean. Al-Qurtubi also passes on two other ways of hearing the phrase, each under it is said. In one, the pronoun stands for people: among them are some who turn aside from the way of truth and are not guided to it. In the other, min does the work of 'an, from, so the sense becomes, and there is one who turns away from it, from the road. Both move the leaning from the road to the walker.",
+            "bn": "তাহলে সোজা অর্থ হলো, পথ তো অনেক, তার মধ্যে কিছু বাঁকা। কুরতুবী 'বলা হয়' কথাটি দিয়ে আরও দুটি পাঠ জানান। একটিতে সর্বনামটি মানুষকে বোঝায়: তাদের মধ্যে কেউ কেউ সত্যের পথ থেকে সরে যায়, সেদিকে আর পথ পায় না। অন্যটিতে 'মিন' শব্দটি 'আন' অর্থাৎ 'থেকে'-র কাজ করে। তখন অর্থ হয়, কেউ সেই পথ থেকে সরে যায়। এ দুই পাঠে বাঁকটা আর রাস্তার থাকে না, চলে আসে পথিকের পায়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Leaning Roads Are",
+          "bn": "বাঁকা পথ বলতে কী"
+        },
+        "p": [
+          {
+            "en": "The early reports in at-Tabari stay broad. Ibn 'Abbas (RA) says the scattered roads, and by another chain, differing desires. Ad-Dahhak and Ibn Jurayj say the roads that have split off from His road, Qatada the roads of Satan, and Ibn Zayd recites 6:153, do not follow the paths. Al-Baghawi carries a narrower pair from 'Abdullah ibn al-Mubarak and Sahl ibn 'Abdullah: the straight way is the Sunnah, and the leaning ones are desires and innovations. As-Sa'di defines by contrast, whatever departs from the straight path in belief or in deeds.",
+            "bn": "তাবারীর আনা প্রথম যুগের বর্ণনাগুলো ব্যাপক অর্থেই থাকে। ইবন আব্বাস (রাঃ) বলেন ছড়িয়ে পড়া নানা পথ, আর অন্য সনদে, নানা রকম খেয়ালখুশি। দাহহাক আর ইবন জুরাইজ বলেন সেই সব পথ, যা তাঁর পথ থেকে আলাদা হয়ে গেছে। কাতাদা বলেন শয়তানের পথ। ইবন যায়দ পড়েন ৬:১৫৩ আয়াত: অন্য পথগুলোর পিছু নিয়ো না। বাগাভী আবদুল্লাহ ইবনুল মুবারক আর সাহল ইবন আবদুল্লাহ থেকে আরও নির্দিষ্ট অর্থ আনেন: সরল পথ হলো সুন্নাহ, আর বাঁকাগুলো খেয়ালখুশি ও বিদআত। সা'দী বলেন উল্টো দিক থেকে: বিশ্বাসে বা আমলে যা কিছু সরল পথের বাইরে।"
+          },
+          {
+            "en": "At-Tabari and al-Baghawi identify the straight road as Islam and the leaning ones as other religions, and they give Judaism and Christianity as examples; al-Qurtubi reports this as one of two opinions, and Ibn Kathir's list is similar. The verse itself names nobody. It describes roads, and it licenses nothing against any living person or community: no insult, no suspicion, no harm to a Jewish, Christian or any other neighbour. Nor does it hand a Muslim a word to throw at another Muslim. Its first use is for checking one's own feet.",
+            "bn": "তাবারী আর বাগাভীর কাছে সরল পথ হলো ইসলাম, আর বাঁকাগুলো অন্য ধর্ম। উদাহরণ হিসেবে তাঁরা ইহুদি ও খ্রিস্টধর্মের নাম নেন। কুরতুবী এটাকে দুটি মতের একটি হিসেবে জানান, ইবন কাসীরের তালিকাও কাছাকাছি। আয়াত নিজে কারও নাম নেয়নি। আয়াতটি পথের বর্ণনা দেয়, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। ইহুদি, খ্রিস্টান বা অন্য কোনো প্রতিবেশীকে অপমান, সন্দেহ বা ক্ষতি করার অনুমতি এখানে নেই। এক মুসলিম আরেক মুসলিমের দিকে ছুড়ে মারবে, এমন কোনো শব্দও আয়াতটি হাতে তুলে দেয় না। এর প্রথম কাজ নিজের পা মিলিয়ে দেখা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Had He Willed, Every One",
+          "bn": "চাইলে তিনি সবাইকেই"
+        },
+        "p": [
+          {
+            "en": "Wa law sha'a la-hadakum ajma'in: and had He willed, He would have guided you all. At-Tabari explains it as kindness and enabling: had Allah willed, He would have been gracious to all of you with His tawfiq, so that you were guided and kept to the straight course. Ibn Zayd recites 10:99 and 32:13 beside it, and both have articles of their own. Ibn Kathir says the verse tells us that all of this comes about by His power and His will. Al-Qurtubi says it makes plain that the willing belongs to Allah.",
+            "bn": "ওয়া লাও শাআ লাহাদাকুম আজমাঈন: তিনি চাইলে তোমাদের সবাইকেই হেদায়েত দিতেন। তাবারী এটাকে বোঝান অনুগ্রহ আর তাওফীক দিয়ে: আল্লাহ চাইলে তোমাদের সবার প্রতি তাওফীকের মেহেরবানি করতেন, তখন তোমরা হেদায়েত পেতে আর সরল পথেই লেগে থাকতে। ইবন যায়দ এর পাশে পড়েন ১০:৯৯ আর ৩২:১৩ আয়াত। দুটিরই আলাদা আলোচনা আছে। ইবন কাসীর বলেন, আয়াতটি জানিয়ে দেয় যে এ সবকিছুই ঘটে তাঁর ক্ষমতায় আর তাঁর ইচ্ছায়। কুরতুবী বলেন, এতে স্পষ্ট হয় যে ইচ্ছা আল্লাহরই।"
+          },
+          {
+            "en": "Two commentaries say more about why He did not. For as-Sa'di, those who were guided walked the straight path by their Lord's leave; He guided some out of generosity and favour, and others He did not guide, out of wisdom and justice. Ma'arif al-Qur'an puts its weight elsewhere: it was within His power to have everyone on the right path by compulsion, but His wisdom required that there be none, so both roads lie open and people have been given the power to choose. One speaks of His favour, the other of our choosing, and both speak of His wisdom.",
+            "bn": "কেন তিনি তা করেননি, দুটি তাফসীর এ নিয়ে আরও কিছু বলে। সা'দীর কথায়, যারা হেদায়েত পেয়েছে তারা রবের অনুমতিতেই সরল পথে চলেছে। কাউকে তিনি হেদায়েত দিয়েছেন দয়া আর অনুগ্রহ করে, আর কাউকে দেননি তাঁর হিকমত ও ইনসাফের কারণে। মাআরিফুল কুরআন জোর দেয় অন্য জায়গায়। সবাইকে বাধ্য করে সঠিক পথে রাখা তাঁর ক্ষমতার মধ্যেই ছিল, কিন্তু তাঁর হিকমত চেয়েছে যেন কোনো জবরদস্তি না থাকে। তাই দুটি পথই খোলা, আর মানুষকে দেওয়া হয়েছে বেছে নেওয়ার ক্ষমতা। একজন বলেন তাঁর অনুগ্রহের কথা, অন্যজন আমাদের বেছে নেওয়ার কথা, আর দুজনেই বলেন তাঁর হিকমতের কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Hudhayfah Speaks to the Reciters",
+          "bn": "কারীদের প্রতি হুযাইফার কথা"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse or gives an occasion for it. A saying of a Companion in Sahih al-Bukhari (7282), not tied to the verse, has the same picture of a straight course with a drift to either side. Hammam reports that Hudhayfah (RA) said: \"O company of reciters, keep straight, for others have gone far ahead of you; but if you take to the right and the left, you will have strayed far astray\" (our translation). These are his own words, not words raised to the Prophet ﷺ.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও বলেনি। তবে সহীহ বুখারীতে (৭২৮২) এক সাহাবীর একটি কথা আছে। আয়াতের সঙ্গে তা যুক্ত নয়, কিন্তু ছবিটা একই: মাঝে সোজা পথ, দুপাশে সরে যাওয়া। হাম্মাম বর্ণনা করেন, হুযাইফা (রাঃ) বলেছেন: \"হে কারীগণ, সোজা থাকো, কেননা অন্যেরা তোমাদের চেয়ে অনেক দূর এগিয়ে গেছে। আর যদি ডানে-বাঁয়ে চলে যাও, তাহলে তোমরা পথ হারিয়ে বহু দূরে সরে যাবে\" (আমাদের অনুবাদ)। কথাটি তাঁর নিজের, নবী ﷺ-এর কথা হিসেবে বর্ণিত নয়।"
+          },
+          {
+            "en": "Notice whom he warned. He was speaking to people of the Qur'an, the ones who recited it, and he did not assume that reciting kept them safe from drifting. Two narrations told elsewhere belong to the same theme. The report of a line the Prophet ﷺ drew is in the article on 6:153. The prayer he taught 'Ali (RA), to ask for guidance while picturing a traveller's road, is quoted in the article on 26:78. That prayer makes the same crossing Ibn Kathir saw here, from a road underfoot to a road of the heart.",
+            "bn": "খেয়াল করুন, তিনি কাদের সতর্ক করলেন। যাঁরা কুরআন পড়েন, সেই কুরআনের মানুষদেরই। পড়েন বলেই তাঁরা আর সরে যাবেন না, এমনটা তিনি ধরে নেননি। একই ভাবের দুটি বর্ণনা অন্য জায়গায় বলা আছে। নবী ﷺ-এর রেখা আঁকার বর্ণনাটি আছে ৬:১৫৩ আয়াতের আলোচনায়। আলী (রাঃ)-কে তিনি যে দোয়া শিখিয়েছিলেন, হেদায়েত চাওয়ার সময় মুসাফিরের রাস্তার কথা মনে রাখতে, তা উদ্ধৃত আছে ২৬:৭৮ আয়াতের আলোচনায়। ইবন কাসীর এখানে যে পার হওয়া দেখেছেন, পায়ের নিচের রাস্তা থেকে অন্তরের রাস্তায়, সে দোয়াতেও তা-ই ঘটে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Checking the Lean in My Steps",
+          "bn": "নিজের পা কোন দিকে হেলছে"
+        },
+        "p": [
+          {
+            "en": "A traveller who is a little off course feels nothing at first. The ground is firm, the company is pleasant, and only the distance shows what the angle was doing. So the verse asks for small, regular checks. Is what I am doing among the things Allah has made clear, or have I only grown used to it? Where would this habit take me if I kept to it for years? Since the explaining is upon Him, my part is to go back to what He explained and read it as someone who needs directions.",
+            "bn": "যে মুসাফির সামান্য একটু ভুল দিকে চলছে, শুরুতে সে কিছুই টের পায় না। পায়ের নিচে মাটি শক্ত, সঙ্গীরাও ভালো। ওইটুকু বাঁক কী করছিল, তা ধরা পড়ে অনেক দূর যাওয়ার পর। তাই আয়াতটি চায়, আমরা যেন অল্প অল্প করে নিয়মিত মিলিয়ে দেখি। আমি যা করছি, তা কি আল্লাহর স্পষ্ট করে দেওয়া জিনিসের মধ্যে পড়ে, নাকি শুধু অভ্যাস হয়ে গেছে? এ অভ্যাস বছরের পর বছর ধরে রাখলে আমাকে কোথায় নিয়ে যাবে? বুঝিয়ে দেওয়ার ভার যখন তাঁর, আমার কাজ হলো তাঁর বোঝানো কথার কাছে ফিরে যাওয়া, আর তা পড়া এমন একজনের মতো, যার পথের হদিস দরকার।"
+          },
+          {
+            "en": "The last clause keeps that effort humble. If He could have guided everyone, then whatever guidance I have is a gift, and a gift is no reason to look down on a person who is still searching. It is a reason to ask, for them and for me. A few verses on, 16:15 gives roads across the earth so that people find their way. Anyone who has ever been lost and then shown a turning knows the relief of it. This verse points to the road where that relief matters most.",
+            "bn": "শেষ বাক্যটি এ চেষ্টাকে বিনয়ী রাখে। তিনি যদি সবাইকেই হেদায়েত দিতে পারতেন, তাহলে আমি যেটুকু পেয়েছি তা দান। যে এখনো খুঁজছে, তাকে ছোট করে দেখার কারণ দান হতে পারে না। দান পেলে বরং চাইতে হয়, তার জন্যও, নিজের জন্যও। কয়েক আয়াত পরে ১৬:১৫ জানায় পৃথিবীর বুকে রাস্তার কথা, যাতে মানুষ পথ খুঁজে পায়। যে কখনো পথ হারিয়েছে, তারপর কেউ মোড়টা দেখিয়ে দিয়েছে, সে জানে তখন কেমন স্বস্তি লাগে। এ আয়াত সেই পথের কথা বলে, যেখানে ওই স্বস্তির দরকার সবচেয়ে বেশি।"
+          }
+        ]
+      }
+    ]
+  },
   "16:10": {
     "sections": [
       {

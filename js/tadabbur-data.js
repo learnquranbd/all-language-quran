@@ -75921,6 +75921,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "The warning falls on those who follow, not on any name or people; so watch whose call you answer, and turn back to Allah while turning back is still open.",
     "lessonBn": "সতর্কবাণী তাদের জন্য যারা পিছু নেয়, কোনো নাম বা জাতির জন্য নয়। তাই কার ডাকে সাড়া দিচ্ছেন খেয়াল রাখুন, আর ফেরার পথ খোলা থাকতেই আল্লাহর দিকে ফিরে আসুন।"
+  },
+  "16:9": {
+    "reflectionEn": "A few verses ago the talk was of cattle, horses and heavy loads, of bodies carried to towns they could hardly have reached alone. Now the road itself changes. This one leads to Allah, and He has taken it upon Himself to make it clear. Beside it run other ways that lean, and a leaning road rarely announces itself. It may look busy, pleasant, even sensible, and only the end shows where it was going. So I need more than energy or good company on the journey. I need the right direction, and it is His to give. The verse closes with His will: He could have guided everyone. That leaves me no room to boast that I found the way, and every reason to ask for it again today.",
+    "reflectionBn": "একটু আগেও কথা হচ্ছিল গবাদিপশু, ঘোড়া আর ভারী বোঝা নিয়ে। একা যেসব শহরে পৌঁছানোই কঠিন, পশুর পিঠে মানুষ সেখানে পৌঁছে যায়। এবার রাস্তাটাই বদলে গেল। এ রাস্তা আল্লাহর দিকে, আর তা স্পষ্ট করে দেওয়ার ভার তিনি নিজেই নিয়েছেন। পাশ দিয়ে আরও কিছু পথ গেছে, সেগুলো বাঁকা। বাঁকা পথ সাধারণত নিজের পরিচয় দেয় না। সেখানে ভিড় থাকতে পারে, চলতে ভালো লাগতে পারে, যুক্তিসংগতও মনে হতে পারে। কোথায় যাচ্ছিল, তা ধরা পড়ে শেষে গিয়ে। তাই এ সফরে শুধু উদ্যম বা ভালো সঙ্গী হলেই আমার চলে না। চাই সঠিক দিক, আর তা দেওয়ার মালিক তিনি। আয়াতের শেষে আসে তাঁর ইচ্ছার কথা: চাইলে তিনি সবাইকেই হেদায়েত দিতেন। তাই পথ পেয়েছি বলে আমার বড়াই করার কিছু নেই। বরং আজও আবার সে পথ চেয়ে নেওয়ার সব কারণই আছে।",
+    "pointsEn": [
+      "I plan carefully for the journeys my body makes. How much thought have I given to where my days are taking me?",
+      "Which habit or opinion of mine began as a slight lean, and how far has it carried me by now?",
+      "When did I last check my direction against what Allah has made clear, instead of against the people walking beside me?",
+      "Do I treat guidance as something I achieved, or as something I was given and could lose?",
+      "When I meet someone on a different road, do I ask Allah to guide us both, or do I only feel superior?"
+    ],
+    "pointsBn": [
+      "শরীরের সফরের জন্য আমি কত যত্ন করে পরিকল্পনা করি। আমার দিনগুলো আমাকে কোথায় নিয়ে যাচ্ছে, তা নিয়ে কতটুকু ভেবেছি?",
+      "আমার কোন অভ্যাস বা মত শুরুতে ছিল সামান্য একটু হেলে পড়া, আর এতদিনে তা আমাকে কত দূর সরিয়ে এনেছে?",
+      "আল্লাহ যা স্পষ্ট করে দিয়েছেন, তার সঙ্গে নিজের দিক শেষ কবে মিলিয়ে দেখেছি? নাকি শুধু পাশের পথিকদের দেখেই এগোচ্ছি?",
+      "হেদায়েতকে আমি কি নিজের অর্জন ভাবি, নাকি এমন এক দান, যা আমাকে দেওয়া হয়েছে আর যা হারিয়েও যেতে পারে?",
+      "অন্য পথের কাউকে দেখলে আমি কি আল্লাহর কাছে দুজনের জন্যই হেদায়েত চাই, নাকি শুধু নিজেকে বড় ভাবি?"
+    ],
+    "lessonEn": "Allah has made the straight road clear. Ask Him to keep you on it, and look for the lean in your own steps before you look for it in anyone else's.",
+    "lessonBn": "সরল পথ আল্লাহ স্পষ্ট করে দিয়েছেন। তাঁর কাছে চান যেন সে পথেই থাকতে পারেন, আর অন্যের পায়ে বাঁক খোঁজার আগে নিজের পা কোন দিকে হেলছে দেখে নিন।"
   }
 };
 
