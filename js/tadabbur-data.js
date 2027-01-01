@@ -77081,6 +77081,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A deed's size is what people see; its weight is with Allah. Believe in His signs, work as someone who will meet Him, and leave the weighing of others to Him.",
     "lessonBn": "আমল কত বড়, তা মানুষ দেখে; কত ভারী, তা আল্লাহ জানেন। তাঁর নিদর্শনে ঈমান রাখুন, তাঁর সঙ্গে দেখা হবে জেনে কাজ করুন, আর অন্যদের ওজন করার ভার তাঁর উপর ছেড়ে দিন।"
+  },
+  "6:9": {
+    "reflectionEn": "They wanted an angel. The verse grants the wish for a moment and shows where it leads. An angel sent to people would have to come as a man, so that they could look at him, listen and ask. Then they would be standing in front of a man again, with the same doubt they started with. The obstacle was never the messenger. It was the knot they had tied for themselves and would not untie. I do this too. I tell myself I would listen if the reminder came from someone wiser, kinder or more impressive, and while I weigh the speaker, the words go by. What if the help I keep asking for has already come, looking ordinary?",
+    "reflectionBn": "তারা ফেরেশতা চেয়েছিল। আয়াতটি এক মুহূর্তের জন্য সেই চাওয়া মেনে নিয়ে দেখায়, তাতে কী হতো। মানুষের কাছে ফেরেশতা এলে তাকে মানুষ হয়েই আসতে হতো, যাতে লোকে তার দিকে তাকাতে পারে, কথা শুনতে পারে, প্রশ্ন করতে পারে। তখন তাদের সামনে আবার সেই একজন মানুষই থাকতেন, আর মনে থাকত সেই পুরোনো সন্দেহ। বাধা কখনো রাসূলের মধ্যে ছিল না। গিঁটটা তারা নিজেরাই বেঁধেছিল, খুলতে চায়নি। আমিও এমন করি। মনকে বোঝাই, আরও জ্ঞানী, আরও নরম বা আরও নামকরা কেউ বললে ঠিকই শুনতাম। বক্তাকে মাপতে মাপতে কথাটাই পার হয়ে যায়। যে সাহায্য বারবার চাইছি, তা যদি খুব সাধারণ চেহারায় আগেই এসে গিয়ে থাকে?",
+    "pointsEn": [
+      "Whose good advice have I set aside lately because of who said it, and was the advice itself true?",
+      "What kind of messenger do I keep telling myself I would finally listen to?",
+      "Is there a confusion about my faith that I keep alive because clearing it up would ask something of me?",
+      "Have I ever passed my own doubt on to someone who knew less than I did, and what could I do about it now?",
+      "What has the Prophet's ﷺ being human made possible for me to copy this week?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কার ভালো পরামর্শ আমি শুধু সে বলেছে বলেই সরিয়ে রেখেছি? পরামর্শটা কি আসলে সত্য ছিল?",
+      "কেমন মানুষ এসে বললে আমি অবশেষে শুনব বলে নিজেকে বুঝিয়ে রাখি?",
+      "দ্বীন নিয়ে এমন কোনো ধোঁয়াশা কি আমি জিইয়ে রেখেছি, যা কেটে গেলে আমাকে কিছু একটা করতে হবে?",
+      "আমার চেয়ে কম জানে এমন কারও মনে কি কখনো নিজের সন্দেহ ঢুকিয়ে দিয়েছি? এখন তার জন্য কী করতে পারি?",
+      "নবী ﷺ মানুষ ছিলেন বলেই তাঁর কোন কাজটা এ সপ্তাহে আমার পক্ষে অনুসরণ করা সম্ভব?"
+    ],
+    "lessonEn": "Weigh what is said before you weigh who says it, because a heart set on doubting would find a reason to doubt even an angel.",
+    "lessonBn": "কে বলছে তা মাপার আগে কী বলা হচ্ছে তা মাপুন। যে মন সন্দেহ করবে বলেই ঠিক করেছে, সে ফেরেশতাকেও সন্দেহ করার অজুহাত খুঁজে পাবে।"
   }
 };
 

@@ -859,6 +859,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:9": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Demand, a Second Answer",
+          "bn": "এক দাবির দ্বিতীয় জবাব"
+        },
+        "p": [
+          {
+            "en": "In 6:8 the deniers of Makkah ask why no angel was sent down to the Prophet ﷺ, and a first answer comes at once: had an angel come, the matter would have been decided. The reflection on 6:8 follows that answer. This verse gives another, in nine Arabic words. Wa-law ja'alnahu malakan: and had We made him an angel. La-ja'alnahu rajulan: We would have made him a man. Wa-la-labasna 'alayhim ma yalbisun: and We would have confused for them what they confuse. Ma'arif al-Qur'an calls it the second answer, given in a different manner.",
+            "bn": "৬:৮-এ মক্কার অস্বীকারকারীরা জানতে চায়, নবী ﷺ-এর কাছে ফেরেশতা নামানো হলো না কেন। প্রথম জবাব আসে সঙ্গে সঙ্গেই: ফেরেশতা এলে তো ফায়সালাই হয়ে যেত। সে জবাবের কথা আছে ৬:৮-এর আলোচনায়। এ আয়াত দেয় আরেকটি জবাব, আরবিতে মাত্র নয়টি শব্দে। ওয়া লাও জা'আলনাহু মালাকান: আমি যদি তাকে ফেরেশতা বানাতাম। লাজা'আলনাহু রাজুলান: তবে তাকে মানুষই বানাতাম। ওয়া লালাবাসনা 'আলাইহিম মা ইয়ালবিসূন: আর তারা যা গুলিয়ে ফেলে, আমি তাদের জন্য তা গুলিয়ে দিতাম। মাআরিফুল কুরআন একে বলে দ্বিতীয় জবাব, যা এসেছে ভিন্ন ভঙ্গিতে।"
+          },
+          {
+            "en": "The first answer ends with time running out. This one ends with nothing having changed. Suppose the request were granted and the people were still there to look: they would see a man, and they would be as unsure as before. Ma'arif puts it plainly. The questioner would have the same objection against this angel as he has against you, because he would take him to be nothing but human. Two things in the verse need explaining, then: why the angel would have to be a man, and what the confusion is and whose.",
+            "bn": "প্রথম জবাবের শেষে সময় ফুরিয়ে যায়। এ জবাবের শেষে দেখা যায়, কিছুই বদলায়নি। ধরা যাক দাবি মেনে নেওয়া হলো, আর দেখার জন্য তারা তখনো রইল। তারা দেখত একজন মানুষ, আর মনের দ্বিধা থাকত আগের মতোই। মাআরিফ কথাটা সোজা করে বলে: আপনার বিরুদ্ধে প্রশ্নকারীর যে আপত্তি, এই ফেরেশতার বিরুদ্ধেও তার সেই একই আপত্তি থাকত, কারণ সে তাকে মানুষ ছাড়া আর কিছু ভাবত না। তাই আয়াতের দুটি জায়গা বোঝা দরকার। ফেরেশতাকে মানুষ হয়ে আসতে হতো কেন? আর এই গোলমাল কিসের, কার তৈরি?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Him: Witness or Messenger",
+          "bn": "'তাকে' বলতে কাকে"
+        },
+        "p": [
+          {
+            "en": "Had We made him an angel: who is him? At-Tabari takes it as the messenger sent to these people who set up equals to Allah and ask why no angel came down to confirm Muhammad. In his paraphrase he would be an angel descending to them from the sky, testifying that Muhammad ﷺ is truthful and ordering them to follow him. On this reading the angel stands beside the Prophet ﷺ as his witness.",
+            "bn": "আমি যদি তাকে ফেরেশতা বানাতাম: এই 'তাকে' কে? তাবারীর মতে, যারা আল্লাহর সমকক্ষ দাঁড় করায় আর বলে মুহাম্মাদকে সত্য বলে জানাতে ফেরেশতা নামল না কেন, তাদের কাছে পাঠানো রাসূল। তাঁর ব্যাখ্যায় তিনি হতেন আসমান থেকে নেমে আসা এক ফেরেশতা, যিনি মুহাম্মাদ ﷺ-এর সত্যতার সাক্ষ্য দিতেন আর তাদের আদেশ করতেন তাঁকে মেনে চলতে। এভাবে পড়লে ফেরেশতা দাঁড়ান নবী ﷺ-এর পাশে, তাঁর সাক্ষী হয়ে।"
+          },
+          {
+            "en": "Al-Muyassar reads it of the office itself: had We made the messenger sent to them an angel, since they were not content with Muhammad ﷺ. Al-Qurtubi likewise speaks of Allah making the messenger to humankind an angel. Ibn Kathir has both pictures side by side, an angel sent down with the human messenger and an angelic messenger sent to human beings. The difference decides which post the angel would fill. It does not touch the result, for on all these readings he arrives in the form of a man.",
+            "bn": "মুয়াসসার পড়ে রিসালাতের পদটির কথা হিসেবেই: মুহাম্মাদ ﷺ-কে নিয়ে তারা যখন সন্তুষ্ট হলো না, তখন তাদের কাছে পাঠানো রাসূলকেই যদি আমি ফেরেশতা বানাতাম। কুরতুবীও বলেন মানুষের কাছে পাঠানো রাসূলকে ফেরেশতা বানানোর কথা। ইবন কাসীরের লেখায় দুটি ছবিই পাশাপাশি আছে: মানুষ রাসূলের সঙ্গে নামানো ফেরেশতা, আর মানুষের কাছে পাঠানো ফেরেশতা রাসূল। এ পার্থক্যে ঠিক হয় ফেরেশতা কোন দায়িত্বে থাকতেন। ফল কিন্তু বদলায় না। এর যেটাই ধরা হোক, তিনি আসতেন মানুষের রূপে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Reasons for a Human Shape",
+          "bn": "মানুষের রূপ কেন লাগত"
+        },
+        "p": [
+          {
+            "en": "The oldest reason given is sight. At-Tabari relays from Ibn 'Abbas (RA), through ad-Dahhak, that an angel would have come to them only in the form of a man, because they are not able to look at angels. Ibn Kathir's version of the same report adds: from the light. At-Tabari says it in his own voice too, and al-Baghawi follows him. Mujahid's gloss is in the form of a man, in the build of a man. Ibn Zayd turns it round: We would not have sent him in the form of the angels.",
+            "bn": "সবচেয়ে পুরোনো যে কারণটি পাওয়া যায়, তা চোখের সীমা। তাবারী যাহহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, ফেরেশতা তাদের কাছে মানুষের রূপ ছাড়া আসত না, কারণ ফেরেশতার দিকে তাকানোর ক্ষমতা তাদের নেই। একই বর্ণনা ইবন কাসীরের কাছে আরেকটু লম্বা: নূরের কারণে। তাবারী নিজের ভাষাতেও এ কথা বলেন, বাগাভীও তা-ই বলেন। মুজাহিদের ব্যাখ্যা: মানুষের রূপে, মানুষের গড়নে। ইবন যায়দ কথাটা উল্টো দিক থেকে বলেন: আমি তাকে ফেরেশতাদের রূপে পাঠাতাম না।"
+          },
+          {
+            "en": "A second reason is use. Ibn Kathir says the angel would be in a man's form so that his address could be understood and people could benefit by learning from him; al-Muyassar, so that they could listen to him and speak with him. Al-Qurtubi thinks of the dread that would stop them asking anything, a passage the reflection on 17:95 sets out. As-Sa'di gives one line: wisdom requires nothing other than that. These reasons do not compete. A messenger must be seen, heard and questioned, and for people that means a human being.",
+            "bn": "দ্বিতীয় কারণ উপকার পাওয়া। ইবন কাসীর বলেন, ফেরেশতা মানুষের রূপে আসতেন যাতে তাঁর কথা বোঝা যায়, আর তাঁর কাছ থেকে শিখে লোকে উপকৃত হয়। মুয়াসসার বলে, যাতে তারা তাঁর কথা শুনতে পারে, তাঁর সঙ্গে কথা বলতে পারে। কুরতুবী ভাবেন সেই ভয়ের কথা, যা তাদের কোনো প্রশ্নই করতে দিত না। ১৭:৯৫-এর আলোচনায় তা বিস্তারিত আছে। সা'দী এক লাইনে থামেন: হিকমতের দাবি এ ছাড়া আর কিছু নয়। কারণগুলোর মধ্যে বিরোধ নেই। রাসূলকে দেখা যেতে হবে, শোনা যেতে হবে, প্রশ্ন করা যেতে হবে। মানুষের বেলায় তার মানে একজন মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Umm Salama Sees Dihya",
+          "bn": "উম্মু সালামা দেখলেন দিহইয়াকে"
+        },
+        "p": [
+          {
+            "en": "Had angels ever come in a man's form? Al-Qurtubi answers that they used to come to the prophets so, and names Ibrahim (AS) and Lut (AS). He and al-Baghawi both say that Jibril (AS) came to the Prophet ﷺ in the form of Dihya al-Kalbi (RA), and al-Baghawi adds the two who came to Dawud (AS) as two men, a scene told at 38:21. Neither quotes a narration for it here. There is a narration in al-Bukhari's Sahih (4980), which no commentary read here attaches to this verse. It is quoted whole in the next paragraph.",
+            "bn": "ফেরেশতা কি কখনো মানুষের রূপে এসেছেন? কুরতুবী বলেন, নবীদের কাছে তাঁরা এভাবেই আসতেন, আর নাম নেন ইবরাহীম (আঃ) ও লূত (আঃ)-এর। তিনি ও বাগাভী দুজনেই বলেন, জিবরীল (আঃ) নবী ﷺ-এর কাছে আসতেন দিহইয়া আল-কালবী (রাঃ)-এর রূপে। বাগাভী যোগ করেন দাঊদ (আঃ)-এর কাছে দুই পুরুষের রূপে আসা দুজনের কথা, যে দৃশ্য আছে ৩৮:২১-এ। তবে এখানে দুজনের কেউই কোনো হাদীস উদ্ধৃত করেননি। বুখারীর সহীহ গ্রন্থে (৪৯৮০) এমন একটি বর্ণনা আছে। এখানে পড়া কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে জোড়েনি। পরের অনুচ্ছেদে তা পুরোটা দেওয়া হলো।"
+          },
+          {
+            "en": "Narrated Abu `Uthman: I was informed that Gabriel came to the Prophet (ﷺ) while Um Salama was with him. Gabriel started talking (to the Prophet). Then the Prophet (ﷺ) asked Um Salama, \"Who is this?\" She replied, \"He is Dihya (al-Kalbi).\" When Gabriel had left, Um Salama said, \"By Allah, I did not take him for anybody other than him (i.e. Dihya) till I heard the sermon of the Prophet (ﷺ) wherein he informed about the news of Gabriel.\" The subnarrator asked Abu `Uthman: From whom have you heard that? Abu `Uthman said: From Usama bin Zaid.",
+            "bn": "আবূ উসমান বর্ণনা করেন: আমাকে জানানো হয়েছে, জিবরীল নবী ﷺ-এর কাছে এলেন, তখন উম্মু সালামা তাঁর কাছে ছিলেন। জিবরীল কথা বলতে লাগলেন। তারপর নবী ﷺ উম্মু সালামাকে জিজ্ঞেস করলেন, 'ইনি কে?' তিনি বললেন, 'ইনি দিহইয়া।' জিবরীল চলে যাওয়ার পর উম্মু সালামা বললেন, 'আল্লাহর কসম, আমি তাঁকে দিহইয়া ছাড়া আর কেউ মনে করিনি, যতক্ষণ না নবী ﷺ-এর খুতবা শুনলাম, যেখানে তিনি জিবরীলের খবর জানাচ্ছিলেন।' অধস্তন বর্ণনাকারী আবূ উসমানকে জিজ্ঞেস করলেন: এটা আপনি কার কাছে শুনেছেন? আবূ উসমান বললেন: উসামা ইবন যায়দের কাছে। (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Umm Salama (RA) was no denier. She was a believer, present with the Prophet ﷺ, and she saw a man she knew. Nothing was wrong with her eyes or her faith; that is simply how an angel in a man's form looks. She learned who he was by hearing it from the Prophet ﷺ. Those who refused his word would have been left with only what they saw: a man.",
+            "bn": "উম্মু সালামা (রাঃ) অস্বীকারকারী ছিলেন না। তিনি মুমিন, ছিলেন নবী ﷺ-এর কাছেই, আর দেখলেন চেনা একজন মানুষকে। তাঁর চোখেও ভুল ছিল না, ঈমানেও না। মানুষের রূপে ফেরেশতাকে দেখতে এমনই লাগে। তিনি কে, উম্মু সালামা তা জেনেছেন নবী ﷺ-এর মুখে শুনে। যারা তাঁর কথাই মানত না, তাদের হাতে থাকত শুধু চোখের দেখাটুকু: একজন মানুষ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Labs, Like a Garment",
+          "bn": "লাবস, যেন কাপড়ে ঢাকা"
+        },
+        "p": [
+          {
+            "en": "Both verbs of the last clause, labasna and yalbisun, share one root. At-Tabari sets two uses of it side by side: labastu 'alayhim al-amr, I mixed the matter up for them, and labistu ath-thawb, I wore the garment. Al-Qurtubi defines labs as mixing and traces it to covering oneself with a garment or the like. So the word holds a picture: a thing is there, but something has been drawn over it. Ibn 'Abbas (RA), in at-Tabari's report through 'Ali ibn Abi Talha, explains labasna as We would have made it look alike to them.",
+            "bn": "শেষ অংশের দুটি ক্রিয়া, লাবাসনা আর ইয়ালবিসূন, একই ধাতুর। তাবারী এর দুটি ব্যবহার পাশাপাশি রাখেন: লাবাসতু 'আলাইহিমুল আমর, আমি ব্যাপারটা তাদের কাছে গুলিয়ে দিলাম, আর লাবিসতুস সাওব, আমি কাপড় পরলাম। কুরতুবী লাবসের অর্থ করেন মিশিয়ে ফেলা, আর এর মূল খুঁজে পান কাপড় বা তেমন কিছু দিয়ে নিজেকে ঢাকার মধ্যে। শব্দটায় তাই একটা ছবি আছে: জিনিসটা আছে ঠিকই, তবে তার উপর কিছু একটা টেনে দেওয়া হয়েছে। আলী ইবন আবী তালহার সূত্রে তাবারীর বর্ণনায় ইবন আব্বাস (রাঃ) লাবাসনার অর্থ করেন: আমি তা তাদের কাছে একই রকম দেখতে করে দিতাম।"
+          },
+          {
+            "en": "The surah returns to this root three more times. In 6:65 Allah is able to mix people into rival parties. In 6:137 the killing of children is made to look fair to many of the idolaters so that their religion may be confused for them. And 6:82 gives the other side: those who believe and do not mix their belief with injustice, for them is security, and they are guided. Read together, the verses treat confusion as something laid over what was clear, and safety as keeping faith free of what does not belong to it.",
+            "bn": "সূরাটিতে এ ধাতু ফিরে আসে আরও তিনবার। ৬:৬৫-এ আল্লাহ মানুষকে নানা দলে জড়িয়ে ফেলতে সক্ষম। ৬:১৩৭-এ বহু মুশরিকের চোখে সন্তান হত্যাকে সুন্দর করে দেখানো হয়, যাতে তাদের দ্বীন তাদের কাছে গুলিয়ে যায়। আর উল্টো দিকটা আছে ৬:৮২-এ: যারা ঈমান এনেছে আর ঈমানের সঙ্গে জুলুম মেশায়নি, নিরাপত্তা তাদেরই, তারাই হিদায়াতপ্রাপ্ত। একসঙ্গে পড়লে বোঝা যায়, গোলমাল হলো স্পষ্ট জিনিসের উপর চাপানো এক আবরণ। আর নিরাপত্তা হলো, ঈমানের সঙ্গে বাইরের কিছু মিশতে না দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Would Have Confused",
+          "bn": "গোলমালটা কী নিয়ে হতো"
+        },
+        "p": [
+          {
+            "en": "The leading sense is doubt about the angel himself. At-Tabari: they would not have known whether he was an angel or a human, would not have been certain of him or believed him, and would have said, this is no angel. Al-Baghawi stops at the first of these. Al-Qurtubi has them say, this is a sorcerer like you. Al-Muyassar and Ibn Kathir name the likeness the verse draws: the matter would be unclear to them just as the matter of Muhammad ﷺ already was, as they confused themselves over accepting a message from a human being.",
+            "bn": "প্রধান মতে সন্দেহটা হতো ফেরেশতাকে নিয়েই। তাবারী বলেন: তিনি ফেরেশতা না মানুষ, তারা বুঝতে পারত না, নিশ্চিত হতো না, তাঁকে বিশ্বাসও করত না, বলত, এ তো ফেরেশতা নয়। বাগাভী থামেন এর প্রথমটিতেই। কুরতুবীর বর্ণনায় তারা বলত, এ তো তোমার মতোই এক যাদুকর। আয়াত যে মিল টানে, মুয়াসসার আর ইবন কাসীর তা ধরিয়ে দেন: মুহাম্মাদ ﷺ-এর ব্যাপারটা তাদের কাছে যেমন ঘোলাটে হয়ে ছিল, এটাও তেমনই হতো। মানুষের আনা বার্তা মেনে নেওয়া নিয়ে তারা নিজেদেরই এভাবে গোলমালে ফেলেছিল।"
+          },
+          {
+            "en": "A second sense looks at what the leaders did to others. Al-Qurtubi relays it from az-Zajjaj: We would have confused their chiefs as they confuse the weak among them. The chiefs used to say that Muhammad is only human, with no difference between him and you, and so made people doubt. Allah tells them that even with an angel in a man's form they would have found a way to confusion, as they do now. Al-Baghawi records a view close to this, introduced with it is said: they confused their weak ones, so they were confused.",
+            "bn": "দ্বিতীয় মতের নজর নেতাদের দিকে, তারা অন্যদের সঙ্গে কী করত। কুরতুবী যাজ্জাজ থেকে তা বর্ণনা করেন: তারা যেমন দুর্বলদের বিভ্রান্ত করে, আমিও তাদের নেতাদের তেমনই বিভ্রান্ত করতাম। নেতারা বলত, মুহাম্মাদ তো মানুষ বৈ কিছু নয়, তাঁর আর তোমাদের মধ্যে কোনো তফাত নেই। এভাবে তারা লোকের মনে সন্দেহ ঢোকাত। আল্লাহ জানিয়ে দেন, মানুষের রূপে ফেরেশতা নামলেও তারা গোলমাল পাকানোর পথ খুঁজে নিত, এখন যেমন নেয়। বাগাভী কাছাকাছি একটি মত আনেন 'বলা হয়' বলে: তারা তাদের দুর্বলদের বিভ্রান্ত করেছিল, তাই তাদেরও বিভ্রান্ত করা হলো।"
+          },
+          {
+            "en": "At-Tabari also reports another view from Ibn 'Abbas (RA), and the like from ad-Dahhak: that the clause speaks of People of the Book who split their religion and altered words from their places. Al-Baghawi gives it from Ibn 'Abbas as well. At-Tabari does not adopt it. These verses from the opening of the surah, he says, are more fittingly about the idolaters, the worshippers of idols, than about the Jews and Christians.",
+            "bn": "তাবারী ইবন আব্বাস (রাঃ) থেকে আরেকটি মতও বর্ণনা করেন, যাহহাক থেকেও তেমনই: এ অংশে বলা হচ্ছে আহলে কিতাবের সেই লোকদের কথা, যারা নিজেদের দ্বীনকে ভাগ করেছে আর কথাকে তার জায়গা থেকে সরিয়ে দিয়েছে। বাগাভীও এটি আনেন ইবন আব্বাস থেকে। তাবারী এ মত নেন না। তাঁর কথায়, সূরার শুরুর এ আয়াতগুলো ইহুদি-খ্রিস্টানদের চেয়ে মূর্তিপূজারী মুশরিকদের ব্যাপারে হওয়াই বেশি মানানসই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Confuse, They Confuse",
+          "bn": "গোলমাল কার হাতে"
+        },
+        "p": [
+          {
+            "en": "The clause has two doers. We would have confused, Allah says; what they confuse, He says of them. Al-Qurtubi explains the pair: Allah ascribes it to Himself in the sense of creating it, and to them in the sense of earning it. At-Tabari relays from Qatada that no people have confused themselves except that Allah confuses them, and that the confusion comes only from the people. As-Suddi puts it in the same order: We made unclear to them what they make unclear to themselves.",
+            "bn": "এ অংশে কাজটির কর্তা দুজন। আল্লাহ বলেন, আমি গুলিয়ে দিতাম। আবার তাদের সম্পর্কে বলেন, তারা যা গুলিয়ে ফেলে। কুরতুবী জোড়াটা ব্যাখ্যা করেন: সৃষ্টি করার অর্থে আল্লাহ কাজটি নিজের দিকে সম্বন্ধ করেছেন, আর অর্জনের অর্থে তাদের দিকে। তাবারী কাতাদা থেকে বর্ণনা করেন, যে জাতিই নিজেদের গোলমালে ফেলেছে, আল্লাহ তাদের গোলমালে ফেলেছেন, আর গোলমালটা আসে মানুষের দিক থেকেই। সুদ্দীও একই ক্রমে বলেন: তারা নিজেদের কাছে যা ঘোলাটে করে, আমি তা তাদের কাছে ঘোলাটে করে দিলাম।"
+          },
+          {
+            "en": "As-Sa'di dwells on the people's own act. The matter would be mixed up for them, he says, because of what they had mixed up for themselves: they built their affair on a foundation with confusion in it, where the truth is not made plain. So when the truth reached them by its sound paths, it was no guidance for them, though others were guided by it. The fault, he concludes, is theirs, for they shut the door of guidance on themselves and opened the doors of misguidance.",
+            "bn": "সা'দী জোর দেন মানুষের নিজের কাজটির উপরেই। তাঁর কথায়, ব্যাপারটা তাদের কাছে গুলিয়ে যেত, কারণ তারা নিজেরাই তা গুলিয়ে রেখেছিল। তারা নিজেদের ব্যাপার দাঁড় করিয়েছিল এমন এক ভিত্তির উপর, যার মধ্যেই গোলমাল, যেখানে সত্য স্পষ্ট হয় না। তাই সঠিক পথ ধরে সত্য যখন তাদের কাছে এলো, তা তাদের হিদায়াত হলো না, অথচ অন্যরা তাতেই হিদায়াত পেল। শেষে তিনি বলেন, দোষ তাদেরই। হিদায়াতের দরজা তারা নিজেদের উপর বন্ধ করেছে, আর খুলে দিয়েছে গোমরাহির দরজা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Proof Stands Either Way",
+          "bn": "প্রমাণ দুই অবস্থাতেই অটল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari draws the conclusion in Allah's voice. Since an angel sent to them would be sent in human form, it is all the same whether an angel or a human comes, and My proofs against them are established in both cases: that you are truthful, and that what you brought them is true. The human messenger is therefore no lesser version of what they asked for. Ibn Kathir goes further and calls it mercy that each kind of creature is sent messengers of its own kind; the reflections on 6:10 and 17:95 follow that thought.",
+            "bn": "তাবারী সিদ্ধান্তটা টানেন আল্লাহর জবানিতে। ফেরেশতা পাঠালেও যখন মানুষের রূপেই পাঠানো হতো, তখন ফেরেশতা এলেন না মানুষ এলেন, তাতে তফাত নেই। দুই অবস্থাতেই তাদের বিরুদ্ধে আমার প্রমাণ প্রতিষ্ঠিত: আপনি সত্যবাদী, আর আপনি তাদের কাছে যা এনেছেন তা সত্য। মানুষ রাসূল তাই তাদের চাওয়া জিনিসের কোনো কমতি সংস্করণ নন। ইবন কাসীর আরও এগিয়ে একে রহমত বলেন, কারণ প্রত্যেক শ্রেণির সৃষ্টির কাছে তাদের নিজেদের মধ্য থেকেই রাসূল পাঠানো হয়। সে কথা আছে ৬:১০ আর ১৭:৯৫-এর আলোচনায়।"
+          },
+          {
+            "en": "The verse describes what it describes: people in Makkah who made an angel their condition for believing. It licenses nothing against any living person or community. No reader can say of someone who doubts that Allah has confused him, or treat a sincere question as this demand. Nor does the view at-Tabari recorded but did not prefer give any such leave against followers of an earlier scripture. What Allah does with a heart is known to Allah. What is left to us is to make the message clear, and to answer questions kindly.",
+            "bn": "আয়াত যাদের কথা বলে, তাদের কথাই বলে: মক্কার কিছু লোক, যারা ঈমান আনার শর্ত হিসেবে ফেরেশতা চেয়েছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কেউ সন্দেহে আছে বলে কোনো পাঠক বলতে পারে না যে আল্লাহ তাকে গোলমালে ফেলেছেন। আন্তরিক প্রশ্নকেও এই দাবির সঙ্গে মেলানো যায় না। তাবারী যে মতটি উল্লেখ করেও নেননি, তা-ও আগের কোনো কিতাবের অনুসারীদের বিরুদ্ধে এমন অনুমতি দেয় না। কোনো অন্তরের সঙ্গে আল্লাহ কী করেন, তা আল্লাহই জানেন। আমাদের কাজ বার্তাটা পরিষ্কার করে পৌঁছানো, আর প্রশ্নের জবাব দেওয়া মমতা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Ordinary Face, a True Word",
+          "bn": "সাধারণ মুখে সত্য কথা"
+        },
+        "p": [
+          {
+            "en": "The people of 6:8 looked at the man who spoke and missed what he said. That habit does not need an angel to show itself. A reminder about prayer comes from a younger brother, and we hear only his age. A colleague points out something unfair in how we dealt with a customer, and we think only of their faults. We tell ourselves that a better teacher would reach us. The verse suggests that the better teacher would be met with the next objection. The useful question is short: is what I have just been told true?",
+            "bn": "৬:৮-এর লোকেরা বক্তার দিকে তাকিয়ে রইল, কথাটা ধরতে পারল না। এ অভ্যাস ধরা পড়তে ফেরেশতা লাগে না। ছোট ভাই নামাজের কথা মনে করিয়ে দিলে আমরা শুধু তার বয়সটাই শুনি। সহকর্মী যখন দেখান যে এক ক্রেতার সঙ্গে অন্যায় করেছি, তখন মাথায় ঘোরে তাঁর নিজের দোষ। মনকে বলি, আরও ভালো কোনো শিক্ষক পেলে ঠিকই বদলে যেতাম। আয়াতটি ইঙ্গিত দেয়, সেই ভালো শিক্ষকের সামনেও আরেকটা আপত্তি এসে দাঁড়াত। কাজের প্রশ্নটা ছোট: এইমাত্র আমাকে যা বলা হলো, তা কি সত্য?"
+          },
+          {
+            "en": "The sense al-Qurtubi relayed from az-Zajjaj asks something of anyone others listen to: a parent, an older sibling, a person with followers. The chiefs took a true fact, that he is human, and used it to unsettle people who knew less. A doubt of my own can be carried to someone with knowledge and asked about honestly. Handed to a person who cannot weigh it, it only spreads the covering.",
+            "bn": "কুরতুবী যাজ্জাজ থেকে যে অর্থটি এনেছেন, তা প্রশ্ন রাখে এমন সবার কাছে যার কথা অন্যেরা শোনে: মা-বাবা, বড় ভাইবোন, যার অনুসারী আছে এমন মানুষ। নেতারা একটা সত্য তথ্য নিয়েছিল, তিনি মানুষ। তারপর তা দিয়েই কম জানা লোকদের মন টলিয়ে দিয়েছিল। নিজের মনে সন্দেহ এলে জানেন এমন কারও কাছে গিয়ে সৎভাবে জিজ্ঞেস করা যায়। কিন্তু যে তা যাচাই করতে পারবে না, তার হাতে তুলে দিলে আবরণটাই শুধু ছড়ায়।"
+          }
+        ]
+      }
+    ]
+  },
   "6:10": {
     "sections": [
       {
