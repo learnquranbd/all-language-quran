@@ -12559,6 +12559,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:113": {
+    "sections": [
+      {
+        "h": {
+          "en": "Where the Gilded Words Land",
+          "bn": "সাজানো কথা কোথায় গিয়ে পড়ে"
+        },
+        "p": [
+          {
+            "en": "6:112 showed gilded speech passing between devils of mankind and jinn, and its own reflection tells that part. This verse follows the words to where they land. In twelve Arabic words it names three things that happen next: the hearts of those who do not believe in the Hereafter lean towards the speech, they are pleased with it, and they go on to earn what they are earning. Al-Baghawi settles what the pronoun in ilayhi, to it, refers to: the adorned speech itself. As-Sa'di says the same.",
+            "bn": "৬:১১২ আয়াতে মানুষ ও জিন শয়তানদের মধ্যে সাজানো কথার লেনদেন দেখা গেছে, সে আলোচনা ওই আয়াতের পাতায় আছে। এ আয়াত দেখায় কথাগুলো কোথায় গিয়ে পড়ে। বারোটি আরবি শব্দে তিনটি ঘটনার নাম আসে। যারা আখিরাতে ঈমান আনে না তাদের অন্তর ওই কথার দিকে হেলে পড়ে, তারা তাতে খুশি হয়, তারপর যা কামাই করার তা কামাই করে চলে। ইলাইহি, অর্থাৎ 'তার দিকে' বলতে কী বোঝায়, বাগাভী তা পরিষ্কার করে দেন: ওই সাজানো কথাই। সা'দীও একই কথা বলেন।"
+          },
+          {
+            "en": "At-Tabari keeps two audiences apart. The devils, he says, pass decorated falsehood among themselves to deceive the believers who follow the prophets and tempt them from their religion. Yet the hearts this verse describes as leaning are the hearts of those who do not believe in the Hereafter. On his telling, the words are aimed at believers, and the verse reports how others receive them. It does not say that gilded speech wins everyone it is aimed at.",
+            "bn": "তাবারী এখানে দুই দল শ্রোতাকে আলাদা রাখেন। তাঁর কথায়, শয়তানেরা মিথ্যাকে সাজিয়ে একে অন্যের কাছে পৌঁছায় নবীদের অনুসারী মুমিনদের ধোঁকা দিতে, তাদের দ্বীন থেকে সরিয়ে ফিতনায় ফেলতে। অথচ এ আয়াতে যাদের অন্তর হেলে পড়ার কথা আছে, তারা আখিরাতে অবিশ্বাসী। তাঁর বর্ণনা মেনে নিলে দাঁড়ায়, কথার নিশানা মুমিনেরা, আর আয়াত জানাচ্ছে অন্যরা তা কীভাবে গ্রহণ করে। সাজানো কথা যাকে নিশানা করে তাকেই জিতে নেয়, এমন দাবি আয়াতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Jar Tipped to One Side",
+          "bn": "এক পাশে কাত করা পাত্র"
+        },
+        "p": [
+          {
+            "en": "Tasgha is a word about tilting. At-Tabari collects its everyday uses. Saghwi ma'ak, an Arab says, when his liking and leaning are with you. Asghaytu al-ina' means I tipped the vessel so that what is in it would gather, and the moon is said to do the same when it leans towards setting. Al-Qurtubi repeats the vessel, says it of the stars as they go down, and gives the root idea: to lean towards a thing for the sake of some aim.",
+            "bn": "তাসগা শব্দটি কাত হওয়ার। তাবারী এর রোজকার ব্যবহারগুলো জড়ো করেন। কারও টান আর ঝোঁক আপনার দিকে থাকলে আরব বলে সাগউই মাআক। আসগাইতুল ইনা মানে পাত্রটা কাত করলাম, যাতে ভেতরে যা আছে এক জায়গায় জমে। চাঁদ ডোবার দিকে হেলে পড়লেও এই শব্দ চলে। কুরতুবীও পাত্রের উদাহরণ দেন, অস্তগামী তারার বেলায় শব্দটি বলেন, আর মূল ভাবটা ধরিয়ে দেন: কোনো একটা উদ্দেশ্য নিয়ে কিছুর দিকে ঝোঁকা।"
+          },
+          {
+            "en": "Two of al-Qurtubi's examples make the movement easy to see. A she-camel does it when she tilts her head towards a man while the saddle is being strapped on, as though she were listening to something. And he recalls the report in which a vessel was tipped for a cat; in Sunan Abi Dawud (75) it is Abu Qatadah (RA) who tilts his ablution water so that she can drink. The reflection on 24:58 tells that story. The same verb serves a kindness there and a ruin here.",
+            "bn": "কুরতুবীর দুটি উদাহরণে নড়াচড়াটা চোখে দেখা যায়। পিঠে হাওদা বাঁধার সময় উটনী মানুষের দিকে মাথা কাত করে, যেন কিছু শুনছে। তখন এই ক্রিয়া বলা হয়। বিড়ালের জন্য পাত্র কাত করার বর্ণনাটিও তিনি মনে করিয়ে দেন। সুনান আবু দাউদে (৭৫) আছে, আবু কাতাদা (রাঃ) নিজের ওজুর পানির পাত্র কাত করে ধরেছিলেন, যাতে বিড়ালটি পান করতে পারে। ঘটনাটি ২৪:৫৮ আয়াতের আলোচনায় আছে। সেখানে এই ক্রিয়া মমতার কাজে লাগে, আর এখানে সর্বনাশের।"
+          },
+          {
+            "en": "The root appears in only one other verse of the Qur'an, 66:4, which al-Qurtubi cites here, and there too it is hearts that lean. That verse is spoken to two noble wives of the Prophet ﷺ and opens with an invitation to repent; its own page explains it with the respect it is owed. The word is shared and the people are not. What the pair of verses does show is that leaning is something hearts do, and that a leaning can be turned back.",
+            "bn": "কুরআনে এই ধাতু আর একটিমাত্র আয়াতে আছে, ৬৬:৪ আয়াতে। কুরতুবী এখানে সেটি উল্লেখ করেন, আর সেখানেও হেলে পড়ার কথা অন্তরের বেলায়। ওই আয়াত নবী ﷺ-এর দুজন সম্মানিতা স্ত্রীকে বলা, শুরুই হয়েছে তওবার আহ্বান দিয়ে। যথাযথ সম্মান রেখে তার ব্যাখ্যা ওই আয়াতের পাতায় আছে। শব্দটা এক, মানুষ এক নন। দুই আয়াত পাশাপাশি রাখলে এটুকু বোঝা যায়: অন্তর হেলে পড়ে, আর হেলে পড়া অন্তরকে ফেরানোও যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Inclined, Swerved, or Smitten",
+          "bn": "ঝোঁকা, বেঁকে যাওয়া, নাকি প্রেমে পড়া"
+        },
+        "p": [
+          {
+            "en": "At-Tabari's reports do not all choose the same word. From Ibn 'Abbas (RA) he has two: through Ibn Jurayj, that the hearts incline, and through 'Ali ibn Abi Talhah, that they swerve, tazigh. As-Suddi says the hearts of the disbelievers incline to it, love it and are pleased with it. Ibn Zayd goes furthest into feeling: they desire it. A man says saghaytu ilayha of a woman, he explains, when he has fallen for her. At-Tabari presents all of these as support for his own gloss, to incline.",
+            "bn": "তাবারীর আনা বর্ণনাগুলো সব একই শব্দ বেছে নেয়নি। ইবন আব্বাস (রাঃ) থেকে তিনি দুটি আনেন। ইবন জুরাইজের সূত্রে: অন্তর ঝুঁকে পড়ে। আলী ইবন আবী তালহার সূত্রে: অন্তর বেঁকে যায়, তাযীগ। সুদ্দী বলেন, কাফিরদের অন্তর তার দিকে ঝোঁকে, তাকে ভালোবাসে, তাতে খুশি হয়। অনুভূতির সবচেয়ে গভীরে যান ইবন যায়দ: তারা তা কামনা করে। তিনি বোঝান, পুরুষ কোনো নারীর প্রেমে পড়লে বলে সাগাইতু ইলাইহা। তাবারী সবগুলোকেই আনেন নিজের অর্থ 'ঝোঁকা'-র সমর্থনে।"
+          },
+          {
+            "en": "The glosses sit together easily, because whatever leans towards one thing leans away from another. A line of verse quoted by both at-Tabari and al-Qurtubi says exactly this of a foolish man: from every firm saying he swerves, and towards what merely resembles it he leans. At-Tabari does not name the poet. The line uses zaygh, the swerve of Ibn 'Abbas's (RA) second gloss, and isgha', from the verse's own root: one heart, seen from either side.",
+            "bn": "অর্থগুলোর মধ্যে বিরোধ নেই। এক দিকে যা হেলে, অন্য দিক থেকে তা সরেই যায়। তাবারী ও কুরতুবী দুজনেই একটি কবিতার চরণ এনেছেন, সেখানে এক নির্বোধ মানুষ সম্পর্কে ঠিক এ কথাই আছে: মজবুত প্রতিটি কথা থেকে সে বেঁকে যায়, আর যা কেবল তার মতো দেখতে, সেদিকে হেলে পড়ে। কবির নাম তাবারী বলেননি। চরণে আছে যাইগ, ইবন আব্বাস (রাঃ)-এর দ্বিতীয় অর্থের সেই বেঁকে যাওয়া। আর আছে ইসগা, যা আয়াতের নিজের ধাতু থেকেই আসা। অন্তর একটাই, দেখা হচ্ছে দুই দিক থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Lams, One Aim",
+          "bn": "তিনটি লাম, একটি লক্ষ্য"
+        },
+        "p": [
+          {
+            "en": "Each of the three verbs opens with the same small letter: wa-li-tasgha, wa-li-yardawhu, wa-li-yaqtarifu. Al-Qurtubi calls it the lam of purpose, meaning so that, and says it hangs on the verb yuhi in the verse before. He spells the sentence out: they whisper to one another in order to delude them, and so that hearts may lean. Some claimed it is the lam of command, let them lean. He calls that a mistake, since a command would have dropped the long vowel at the end of tasgha.",
+            "bn": "তিনটি ক্রিয়াই শুরু হয়েছে একই ছোট্ট হরফ দিয়ে: ওয়ালিতাসগা, ওয়ালিইয়ারদাওহু, ওয়ালিইয়াকতারিফূ। কুরতুবী একে বলেন উদ্দেশ্যের লাম, অর্থাৎ 'যাতে'। তাঁর মতে এটি আগের আয়াতের ইউহী ক্রিয়ার সঙ্গে বাঁধা। পুরো বাক্যটা তিনি খুলে বলেন: তারা একে অন্যের কানে কথা দেয় ধোঁকা দিতে, আর যাতে অন্তরগুলো হেলে পড়ে। কেউ কেউ দাবি করেছেন এটি আদেশের লাম, মানে 'হেলে পড়ুক'। কুরতুবী একে ভুল বলেন, কারণ আদেশ হলে তাসগার শেষের দীর্ঘ স্বরটি পড়ে যেত।"
+          },
+          {
+            "en": "The grammar decides whose aim is being described. If the three verbs hang on yuhi, then the leaning, the liking and the earning are what the whisperers are after. At-Tabari ties the verse back in the same way, repeating the words of 6:112 before he explains this one. So the verse lays bare a method: get the heart to tilt, then to be content, then let it act by itself. By the third step nobody needs to whisper.",
+            "bn": "কার লক্ষ্যের কথা বলা হচ্ছে, তা ঠিক হয় এই ব্যাকরণে। তিনটি ক্রিয়া ইউহীর সঙ্গে বাঁধা হলে হেলে পড়া, খুশি হওয়া আর কামাই করা, তিনটিই কুমন্ত্রণাদাতাদের চাওয়া। তাবারীও আয়াতটিকে এভাবেই পেছনে জোড়েন, এর ব্যাখ্যার আগে ৬:১১২ আয়াতের কথাগুলো আবার বলে নেন। ফলে একটা কৌশল ধাপে ধাপে ধরা পড়ে যায়। প্রথমে অন্তরকে কাত করো, তারপর তাকে সন্তুষ্ট করো, তারপর ছেড়ে দাও, সে নিজেই করবে। তৃতীয় ধাপে পৌঁছালে কানে কানে বলারও আর দরকার পড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why the Hereafter Is Mentioned",
+          "bn": "আখিরাতের কথা কেন এল"
+        },
+        "p": [
+          {
+            "en": "The verse could have said the hearts of the deniers, or of the proud. It says: those who do not believe in the Hereafter. As-Sa'di treats that as the cause. Their lack of belief in the Last Day, along with the lack of a reason that benefits them, is what carries them to it. Al-Muyassar adds the practical side: they do not hold the life to come to be true, and they do not work for it. Ibn Kathir says only someone who does not believe in the Hereafter answers such a call.",
+            "bn": "আয়াতে বলা যেত অস্বীকারকারীদের অন্তর, কিংবা অহংকারীদের। বলা হয়েছে: যারা আখিরাতে ঈমান আনে না। সা'দী একেই কারণ হিসেবে দেখেন। শেষ দিনে বিশ্বাস নেই, উপকারে আসে এমন বিবেচনাও নেই, এ দুটোই তাদের সেদিকে টেনে নেয়। মুয়াসসার আমলের দিকটা জুড়ে দেয়: তারা পরকালের জীবনকে সত্য মানে না, তার জন্য কাজও করে না। ইবন কাসীর বলেন, আখিরাতে যার ঈমান নেই, কেবল সে-ই এমন ডাকে সাড়া দেয়।"
+          },
+          {
+            "en": "He sets two passages beside it. In 37:161 to 37:163 those who worship others are told that they can tempt no one away except the one who is to burn in the Fire. In 51:8 and 51:9 people are in conflicting talk, and turned away from it is whoever is turned away. Those verses have reflections of their own, at 37:163 and 51:9. Ibn Kathir brings them here for a single point: who it is that answers such a call, and who does not.",
+            "bn": "এর পাশে তিনি দুটি জায়গা রাখেন। ৩৭:১৬১ থেকে ৩৭:১৬৩ আয়াতে যারা অন্যের ইবাদত করে তাদের বলা হয়েছে, জাহান্নামে যে জ্বলবে তাকে ছাড়া আর কাউকে তারা ফিতনায় ফেলতে পারে না। ৫১:৮ ও ৫১:৯ আয়াতে আছে পরস্পরবিরোধী কথার উল্লেখ, আর তা থেকে মুখ ফেরানো হয় তারই, যার মুখ ফেরানো। ৩৭:১৬৩ ও ৫১:৯ আয়াতের নিজস্ব আলোচনা আছে। ইবন কাসীর এখানে এগুলো আনেন একটিমাত্র কথা বোঝাতে: এমন ডাকে কে সাড়া দেয়, আর কে দেয় না।"
+          },
+          {
+            "en": "The word for hearts here is af'idah, and Ibn Kathir opens it wide: their hearts, their minds and their hearing. The same word stood three verses earlier, in 6:110, where hearts and eyes are turned about. It stands also in the prayer of Ibrahim (AS) in 14:37, where he asks Allah to make hearts from among the people yearn towards his family. These verses are joined here by wording alone. Hearts lean; what matters is towards what.",
+            "bn": "অন্তর বোঝাতে এখানে শব্দ আফইদাহ। ইবন কাসীর এর অর্থ বিস্তৃত করেন: তাদের অন্তর, তাদের বিবেক, তাদের শ্রবণ। তিনটি আয়াত আগে ৬:১১০ আয়াতেও শব্দটি ছিল, সেখানে অন্তর ও চোখ উল্টে দেওয়ার কথা। ১৪:৩৭ আয়াতে ইবরাহীম (আঃ)-এর দু'আতেও শব্দটি আছে। তিনি আল্লাহর কাছে চান, কিছু মানুষের অন্তর যেন তাঁর পরিবারের দিকে অনুরাগী হয়। আয়াতগুলো এখানে শুধু শব্দের মিলে পাশাপাশি রাখা হলো। অন্তর ঝোঁকে। আসল কথা হলো, কোন দিকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "First the Ear, Then the Creed",
+          "bn": "আগে কান, পরে বিশ্বাস"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di reads the three verbs as a sequence and slows it down. They lend it their ear first. Once they have leaned towards it and seen those attractive phrases, they are pleased with it. It is made to look beautiful in their hearts, and it becomes a firmly rooted creed and a fixed quality in them. Out of that come the deeds and the words, the lying in speech and in act that such beliefs bring with them.",
+            "bn": "সা'দী তিনটি ক্রিয়াকে একটা ধারা হিসেবে পড়েন, আর ধারাটা ধীরে ধীরে দেখান। প্রথমে তারা কান দেয়। সেদিকে ঝুঁকে পড়ার পর চমৎকার সব বাক্য চোখে পড়ে, তখন তারা তাতে খুশি হয়। তাদের অন্তরে তা সুন্দর হয়ে ওঠে, গেঁথে যায় পাকা বিশ্বাস হয়ে, স্থায়ী স্বভাব হয়ে। সেখান থেকেই বেরিয়ে আসে কাজ আর কথা, মুখের ও আচরণের মিথ্যা, যা এমন বিশ্বাসের সঙ্গে আসেই।"
+          },
+          {
+            "en": "The middle step is the easiest to overlook. Ibn Kathir explains li-yardawhu as loving it and wanting it, and al-Muyassar as their own selves loving it. So this is more than failing to object. A person can hear something false and stay uneasy about it, and the unease is a mercy, because the heart has not yet settled there. Being pleased is the point where the unease stops. It comes before the deed, which means there is still a moment, after the listening and before the earning, in which to notice.",
+            "bn": "মাঝের ধাপটাই সবচেয়ে সহজে চোখ এড়ায়। লিইয়ারদাওহু কথাটির অর্থ ইবন কাসীর করেন ভালোবাসা ও চাওয়া, আর মুয়াসসার বলে তাদের মন নিজেই তা ভালোবাসে। তাই এ শুধু আপত্তি না করার চেয়ে বেশি কিছু। মিথ্যা শুনেও কারও মনে খচখচানি থাকতে পারে। সেই খচখচানি রহমত, কারণ অন্তর তখনো সেখানে থিতু হয়নি। খুশি হয়ে গেলেই অস্বস্তিটা থেমে যায়। এ ধাপ আসে কাজের আগে। অর্থাৎ শোনার পরে আর কামাইয়ের আগে টের পাওয়ার মতো একটু সময় তখনো থাকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Iqtiraf Brings Home",
+          "bn": "ইকতিরাফ ঘরে কী আনে"
+        },
+        "p": [
+          {
+            "en": "Wa-li-yaqtarifu ma hum muqtarifun: and that they may earn what they are earning. Ibn 'Abbas (RA), in at-Tabari and Ibn Kathir, says earn; as-Suddi and Ibn Zayd say do what they are doing. At-Tabari has it from the Arabs that a man goes out yaqtarifu for his family, meaning to earn for them. Al-Baghawi notes the verb can take something good, as in 42:23, whoever earns a good deed. Here he relays from az-Zajjaj that what they do is sins, and al-Muyassar too says evil deeds.",
+            "bn": "ওয়ালিইয়াকতারিফূ মা হুম মুকতারিফূন: আর যাতে তারা যা কামাই করছে তা কামাই করে। তাবারী ও ইবন কাসীরের বর্ণনায় ইবন আব্বাস (রাঃ) বলেন, উপার্জন করা। সুদ্দী ও ইবন যায়দ বলেন, যা করছে তা করা। তাবারী আরবদের মুখের কথা আনেন: লোকটা পরিবারের জন্য ইয়াকতারিফু করতে বেরিয়েছে, মানে তাদের জন্য রোজগার করতে। বাগাভী দেখান, ভালো জিনিসের সঙ্গেও ক্রিয়াটি বসে, যেমন ৪২:২৩ আয়াতে যে নেক কাজ কামাই করে। এখানে যাজ্জাজ থেকে তিনি আনেন যে তাদের কাজগুলো গুনাহ। মুয়াসসারও বলে মন্দ আমল।"
+          },
+          {
+            "en": "Older senses stand behind the word. At-Tabari mentions that some took it to mean suspicion and false claim, as when a man says qaraftani, you accused me. Al-Qurtubi traces the root to cutting a piece off something, and mentions peeling the crust from a sore. He keeps earning as the meaning in this verse, and so does at-Tabari. The verse itself never lists what was earned. It says only what they are earning, and leaves that account with Allah, who knows it.",
+            "bn": "শব্দটির পেছনে আরও পুরোনো অর্থ আছে। তাবারী জানান, কেউ কেউ এর অর্থ করেছেন অপবাদ ও মিথ্যা দাবি, যেমন কেউ বলে কারাফতানী, তুমি আমাকে দোষ দিলে। কুরতুবী মূলে যান: কোনো কিছু থেকে টুকরো কেটে নেওয়া। ঘায়ের উপরের শুকনো আস্তর তুলে ফেলার কথাও তিনি বলেন। তবে এ আয়াতে দুজনেই 'উপার্জন' অর্থটিই রাখেন। কী কামাই হলো, আয়াত তার তালিকা দেয় না। শুধু বলে, যা তারা কামাই করছে। সে হিসাব আল্লাহর কাছে, তিনি তা জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning, Never a Permission",
+          "bn": "সতর্কবাণী, অনুমতি নয়"
+        },
+        "p": [
+          {
+            "en": "Is the last clause a plain statement or a threat? At-Tabari, Ibn Kathir and al-Baghawi explain its words and say nothing of a threat. Al-Muyassar does: in this, it says, is a tremendous threat to them. Al-Qurtubi, who reads purpose in the lam, hears a threat in the command of 6:112, so leave them. Ma'arif al-Qur'an takes 6:112 and 6:113 together as comfort for the Prophet ﷺ: earlier prophets had such enemies too, so let him not grieve. On none of these readings is the earning approved.",
+            "bn": "শেষ কথাটা কি সাধারণ বিবরণ, নাকি হুমকি? তাবারী, ইবন কাসীর ও বাগাভী শব্দগুলোর অর্থ বলেন, হুমকির কথা তোলেন না। মুয়াসসার তোলে: এতে তাদের জন্য বিরাট হুমকি আছে। কুরতুবী লামকে উদ্দেশ্যের অর্থে পড়েন, আর ৬:১১২ আয়াতের 'তাদের ছেড়ে দিন' আদেশে হুমকির সুর শোনেন। মাআরিফুল কুরআন ৬:১১২ ও ৬:১১৩ একসঙ্গে ধরে নবী ﷺ-এর জন্য সান্ত্বনা হিসেবে: আগের নবীদেরও এমন শত্রু ছিল, তাই তিনি যেন দুঃখ না পান। কোনো ব্যাখ্যাতেই এই কামাইয়ের অনুমোদন নেই।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes, hearts that took to speech made to deceive, and it licenses nothing against any living person or community. It names nobody. It does not allow anyone to call a neighbour, a speaker or a people devils, or to announce what lies in another's heart because of what they enjoy hearing. Who leans, and how far, is known to Allah. The only heart a reader can check with this verse is the one doing the reading.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতে যা আছে, আয়াত তারই বর্ণনা: ধোঁকা দিতে বানানো কথায় মজে যাওয়া অন্তর। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কোনো কিছুরই অনুমতি এ আয়াত দেয় না। এখানে কারও নাম নেই। প্রতিবেশী, বক্তা বা কোনো জাতিকে শয়তান বলার সুযোগও এতে নেই। কে কী শুনতে ভালোবাসে তা দেখে তার অন্তরের খবর ঘোষণা করার সুযোগও নেই। কে হেলেছে, কতটা হেলেছে, আল্লাহ জানেন। এ আয়াত দিয়ে পাঠক একটিমাত্র অন্তর যাচাই করতে পারেন, নিজেরটা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Falsehood Dressed in Silk",
+          "bn": "রেশমে মোড়া মিথ্যা"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di then turns to the other kind of listener, the people who believe in the Hereafter. Those phrases do not delude them, because their concern is to know what is real, so they look at the meaning a speaker is calling to. If it is true they accept it, even if it comes in poor wording that falls short. If it is false they return it to whoever said it, whoever that may be, even if it is dressed in phrases finer than silk.",
+            "bn": "সা'দী এরপর আরেক ধরনের শ্রোতার দিকে ফেরেন, যারা আখিরাতে ঈমান রাখে। ওসব বাক্যে তারা ভোলে না। তাদের চিন্তা আসল সত্যটা জানা, তাই বক্তা কোন অর্থের দিকে ডাকছে, তারা সেটাই দেখে। সত্য হলে মেনে নেয়, কথা যত দুর্বল আর অসম্পূর্ণ ভাষাতেই আসুক। মিথ্যা হলে ফিরিয়ে দেয়, যে-ই বলুক না কেন, রেশমের চেয়ে মিহি বাক্যে সাজানো হলেও।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to what this verse says. A general narration, not connected to it, speaks of the force of words. In Sahih al-Bukhari (5767), 'Abdullah ibn 'Umar (RA) reports that two men came from the east and addressed the people, who marvelled at how they spoke, and the Messenger of Allah ﷺ said: \"Some eloquent speech is as effective as magic.\" The report does not say that the two men spoke falsely. It says what fine speech can do to those who hear it.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের বক্তব্যের সঙ্গে কোনো হাদীস জোড়েনি। আয়াতের সঙ্গে যুক্ত নয় এমন একটি সাধারণ বর্ণনায় কথার শক্তির কথা আছে। সহীহ বুখারীতে (৫৭৬৭) আবদুল্লাহ ইবন উমর (রাঃ) জানান, পূর্ব দিক থেকে দুজন লোক এসে মানুষের সামনে ভাষণ দিল। তাদের বলার ধরনে সবাই মুগ্ধ হলো। তখন আল্লাহর রাসূল ﷺ বললেন: \"নিশ্চয়ই কোনো কোনো বাগ্মিতায় জাদু আছে।\" (আমাদের অনুবাদ) লোক দুজন মিথ্যা বলেছিল, বর্ণনায় এমন কথা নেই। সুন্দর কথা শ্রোতাকে কী করতে পারে, এখানে সেটুকুই বলা।"
+          },
+          {
+            "en": "So the practice this verse leaves is small and daily. When something you hear pleases you, say it again to yourself in the plainest words you have, and see whether it still stands. Ask what it would be worth on the Day when it has to be answered for. And when the truth reaches you stammering, or from someone you find hard to like, take it anyway. May Allah keep our hearts leaning towards what He loves, and turn them back when they tip the other way.",
+            "bn": "এ আয়াত থেকে যে অভ্যাসটা নেওয়ার, তা ছোট আর প্রতিদিনের। কোনো কথা শুনে ভালো লাগলে নিজের সবচেয়ে সাদামাটা ভাষায় মনে মনে তা আরেকবার বলুন, দেখুন তখনো টেকে কি না। যেদিন এর জবাব দিতে হবে, সেদিন এর দাম কত থাকবে, জিজ্ঞেস করুন। আর সত্য যদি আসে তোতলাতে তোতলাতে, কিংবা এমন কারও মুখে যাকে ভালো লাগে না, তবু তা নিয়ে নিন। আল্লাহ আমাদের অন্তরকে তাঁর পছন্দের দিকেই ঝুঁকিয়ে রাখুন, আর অন্য দিকে কাত হলে ফিরিয়ে আনুন।"
+          }
+        ]
+      }
+    ]
+  },
   "6:114": {
     "sections": [
       {

@@ -78081,6 +78081,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Whatever strength Allah places in your hands, keep it in order: restrain yourself first, and do not let those in front forget those behind.",
     "lessonBn": "আল্লাহ আপনার হাতে যে শক্তিই দিন, তা গুছিয়ে রাখুন। আগে নিজেকে সামলান, আর যারা সামনে আছে তারা যেন পেছনের মানুষদের ভুলে না যায়।"
+  },
+  "6:113": {
+    "reflectionEn": "Nobody is pushed in this verse. Gilded words go out, and hearts lean towards them, the way a jar is tilted until everything in it runs to one side. Then the leaning becomes liking, and the liking becomes a life: let them earn what they are earning. The verse names what is missing in such hearts: they do not believe in the Hereafter, so nothing is there to ask what these words will cost in the end. I would rather not point this at anyone else. I know how I tilt when a sentence is clever, or flatters me, or excuses what I already wanted. Allah shows me the slope while I am still near the top. What am I listening to today, and which way is it tipping me?",
+    "reflectionBn": "এ আয়াতে কেউ কাউকে ধাক্কা দেয় না। সাজানো কথা ছড়িয়ে পড়ে, আর অন্তর তার দিকে হেলে যায়, যেমন পাত্র কাত করলে ভেতরের সবকিছু এক পাশে গড়িয়ে আসে। হেলে পড়া থেকে আসে ভালো লাগা, আর ভালো লাগা একসময় হয়ে যায় জীবনযাপন: তারা যা কামাই করছে, তা-ই করুক। এমন অন্তরে কী নেই, আয়াত সেটাও বলে দেয়। আখিরাতে বিশ্বাস নেই, তাই এসব কথার শেষ দাম কত পড়বে, সে প্রশ্ন তোলার কেউ ভেতরে থাকে না। আঙুলটা আমি অন্য কারও দিকে তুলতে চাই না। কথা চটকদার হলে, আমার প্রশংসা করলে, কিংবা আগে থেকেই যা চাইছিলাম তার অজুহাত জুগিয়ে দিলে আমি কীভাবে হেলে পড়ি, তা আমার জানা। ঢালের শুরুতে থাকতেই আল্লাহ আমাকে ঢালটা দেখিয়ে দিচ্ছেন। আজ আমি কী শুনছি, আর তা আমাকে কোন দিকে কাত করছে?",
+    "pointsEn": [
+      "Which voice do I keep returning to because of how well it speaks, though I have never checked what it says?",
+      "When did something I once only listened to become something I now defend?",
+      "If I remembered the Day I will stand before Allah, which of my favourite arguments would lose its shine?",
+      "Have I ever turned away a true word because it came clumsily, or from someone I did not like?",
+      "What am I earning, day by day, from the things I give my ear to?"
+    ],
+    "pointsBn": [
+      "কোন কণ্ঠের কাছে আমি বারবার ফিরে যাই শুধু সুন্দর করে বলে বলে, অথচ কী বলছে তা কখনো যাচাই করিনি?",
+      "একসময় যা শুধু শুনতাম, কবে থেকে আমি তার পক্ষে তর্ক করতে শুরু করলাম?",
+      "আল্লাহর সামনে দাঁড়ানোর দিনটা মনে থাকলে আমার কোন প্রিয় যুক্তিটার চাকচিক্য ফিকে হয়ে যেত?",
+      "কথাটা এলোমেলো ছিল বলে, কিংবা মানুষটাকে পছন্দ করি না বলে, আমি কি কখনো সত্য কথা ফিরিয়ে দিয়েছি?",
+      "যেসব কথায় আমি কান দিই, সেগুলো থেকে দিনে দিনে আমার কী কামাই হচ্ছে?"
+    ],
+    "lessonEn": "Watch what your heart leans towards, because listening grows into liking and liking into deeds; keep the Hereafter in view and weigh what is said, not how well it is said.",
+    "lessonBn": "অন্তর কোন দিকে হেলছে, খেয়াল রাখুন। শোনা থেকে ভালো লাগা আসে, আর ভালো লাগা থেকে আমল। আখিরাত সামনে রেখে কথার সাজ নয়, কথাটা ওজন করুন।"
   }
 };
 
