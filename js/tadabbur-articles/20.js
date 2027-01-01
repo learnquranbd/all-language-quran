@@ -5491,6 +5491,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "20:63": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Whisper, Written Out",
+          "bn": "ফিসফিসানির ভাষা যখন প্রকাশ্য"
+        },
+        "p": [
+          {
+            "en": "Qalu in hadhani la-sahirani yuridani an yukhrijakum min ardikum bi-sihrihima wa-yadhhaba bi-tariqatikumu l-muthla: they said, these two are sorcerers who want to drive you out of your land by their sorcery and do away with your finest way. In 20:62 the sorcerers quarrelled and then lowered their voices, and the reflection on that verse follows the quarrel. Here the secret is opened. As-Sa'di joins the two verses directly: the private talk they concealed is explained by this saying.",
+            "bn": "কালূ ইন হাযানি লাসাহিরানি ইউরীদানি আন ইউখরিজাকুম মিন আরদিকুম বিসিহরিহিমা ওয়া ইয়াযহাবা বিতারীকাতিকুমুল মুসলা: তারা বলল, এ দুজন যাদুকর, যাদুর জোরে তোমাদের দেশ থেকে তোমাদের বের করে দিতে চায়, আর তোমাদের সবচেয়ে উত্তম পথটিও শেষ করে দিতে চায়। ২০:৬২ আয়াতে যাদুকরেরা বিবাদ করেছিল, তারপর গলা নামিয়েছিল। সেই বিবাদের কথা আছে ওই আয়াতের আলোচনায়। এখানে গোপন কথাটা খুলে যায়। সা'দী দুই আয়াতকে সরাসরি জুড়ে দেন: যে আলাপ তারা লুকিয়েছিল, এই উক্তিই তার ব্যাখ্যা।"
+          },
+          {
+            "en": "Whose words are they? Ibn Kathir has the sorcerers say them among themselves, and by 'these two' they mean Musa and Harun (AS). Al-Qurtubi, on reaching 'they want to drive you out', says that this comes from what Pharaoh said to the sorcerers. As-Sa'di notices how closely the line matches Pharaoh's earlier one and offers two explanations. Either king and sorcerers arrived at the same statement without intending to, or he had taught them his own, the one he had settled on and made public.",
+            "bn": "কথাগুলো কার? ইবন কাসীরের বর্ণনায় যাদুকরেরাই নিজেদের মধ্যে এ কথা বলে, আর 'এ দুজন' বলতে তারা বোঝায় মূসা ও হারূন (আঃ)-কে। কুরতুবী 'তোমাদের বের করে দিতে চায়' অংশে এসে বলেন, এটা যাদুকরদের উদ্দেশে ফেরাউনের বলা কথা। ফেরাউনের আগের উক্তির সঙ্গে বাক্যটির মিল সা'দীর চোখে পড়ে। তিনি দুটি ব্যাখ্যা দেন। হয় রাজা আর যাদুকরেরা কোনো পরিকল্পনা ছাড়াই একই কথায় এসে মিলেছিল, নয়তো ফেরাউন নিজের কথাটাই তাদের শিখিয়ে দিয়েছিল, যে কথা সে স্থির করে নিয়ে লোকজনের সামনে বলে বেড়িয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Ways of Reciting It",
+          "bn": "তিলাওয়াতের তিনটি ধারা"
+        },
+        "p": [
+          {
+            "en": "The opening words are recited in more than one way, each belonging to named imams of recitation. Al-Baghawi lists them. Hafs and Ibn Kathir (the reciter, not the commentator) read in with a light nun, and hadhani: these two are nothing but sorcerers. He compares 26:186, where a light in works the same way. This Ibn Kathir also doubles the nun of hadhani. Abu 'Amr read inna hadhayni, with a doubled nun and a ya. The others read inna hadhani, with a doubled nun and an alif; al-Qurtubi describes them as the reciters of Madinah and Kufah.",
+            "bn": "আয়াতের শুরুর শব্দগুলো একাধিকভাবে তিলাওয়াত করা হয়, আর প্রতিটি ধারার পেছনে আছেন কিরাআতের পরিচিত ইমামেরা। বাগাভী সেগুলো গুছিয়ে দেন। হাফস ও ইবন কাসীর (ইনি কারী, তাফসীরকার নন) পড়েন হালকা নূনে ইন, তারপর হাযানি। অর্থ দাঁড়ায়: এ দুজন যাদুকর ছাড়া আর কিছু নয়। তুলনা হিসেবে বাগাভী আনেন ২৬:১৮৬ আয়াত, যেখানে হালকা ইন একইভাবে কাজ করে। কারী ইবন কাসীর হাযানির নূনেও তাশদীদ দেন। আবূ আমর পড়েন ইন্না হাযাইনি, তাশদীদওয়ালা নূন আর ইয়া দিয়ে। বাকিরা পড়েন ইন্না হাযানি, তাশদীদওয়ালা নূন আর আলিফ দিয়ে। কুরতুবীর ভাষায় এঁরা মদীনা ও কুফার কারী।"
+          },
+          {
+            "en": "Al-Qurtubi cites al-Nahhas that these three were transmitted from the imams by the body of reciters. Ibn Kathir the commentator says that hadhani follows the speech of some Arabs, while hadhayni is the well-known form. At-Tabari's own preference is given in the reflection on 20:64. The question that busied the grammarians was narrower: after inna, the familiar rule gives hadhayni, so why does hadhani keep its alif? Al-Qurtubi records that the point was disputed and sets out six answers. A question about grammar is not a verdict on a recitation handed down by its imams.",
+            "bn": "কুরতুবী নাহহাসের কথা উদ্ধৃত করেন: এ তিনটি পাঠ কারীদের জামাআত ইমামদের কাছ থেকে বর্ণনা করেছেন। তাফসীরকার ইবন কাসীর বলেন, হাযানি এসেছে আরবদের একাংশের ভাষারীতি অনুযায়ী, আর হাযাইনি সুপরিচিত রূপ। তাবারীর নিজের পছন্দ কোনটি, তা আছে ২০:৬৪ আয়াতের আলোচনায়। ব্যাকরণবিদদের প্রশ্নটা ছিল আরও ছোট জায়গায়। ইন্না-র পরে চেনা নিয়মে আসে হাযাইনি, তাহলে হাযানি তার আলিফ ধরে রাখল কেন? কুরতুবী জানান, এ নিয়ে মতভেদ হয়েছে, তারপর তিনি ছয়টি জবাব সাজিয়ে দেন। ব্যাকরণের প্রশ্ন মানে ইমামদের হাত ধরে আসা কোনো তিলাওয়াতের বিরুদ্ধে রায় নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Judge Who Smiled",
+          "bn": "যে জবাবে কাজী মুচকি হাসলেন"
+        },
+        "p": [
+          {
+            "en": "The first answer is dialect. Some tribes kept the alif of the dual in every position: al-Zaydani, the two Zayds, whether they came, were seen or were passed by. Al-Baghawi names al-Harith ibn Ka'b, Khath'am and Kinanah. At-Tabari relays an everyday sentence of theirs from a grammarian of Kufah: this is the handwriting of my brother's two hands, I know it, with an alif where others would put a ya. Al-Nahhas, in al-Qurtubi, counts this among the best explanations of the verse, since the dialect is known and was reported by people trusted for knowledge and honesty.",
+            "bn": "প্রথম জবাব হলো আঞ্চলিক ভাষারীতি। কিছু গোত্র দ্বিবচনের আলিফ সব অবস্থায় রেখে দিত: যাইদানি, মানে দুই যাইদ, তারা এল বা তাদের দেখা হলো বা তাদের পাশ দিয়ে যাওয়া হলো, শব্দের রূপ একই। বাগাভী নাম বলেন হারিস ইবন কা'ব, খাস'আম আর কিনানার। তাবারী কুফার এক ব্যাকরণবিদের সূত্রে তাদের মুখের একটা সাধারণ বাক্য শোনান: এ আমার ভাইয়ের দুই হাতের লেখা, আমি চিনি। অন্যরা যেখানে ইয়া বসাত, সেখানে তারা বলেছে আলিফ দিয়ে। কুরতুবীর বর্ণনায় নাহহাস একে আয়াতটির সেরা ব্যাখ্যাগুলোর মধ্যে ধরেন। কারণ এ ভাষারীতি সুপরিচিত, আর তা বর্ণনা করেছেন এমন লোকেরা, যাঁদের জ্ঞান ও আমানতদারির উপর ভরসা করা হয়।"
+          },
+          {
+            "en": "A second answer takes inna to mean 'yes': yes, these two are sorcerers. Al-Qurtubi says Muhammad ibn Yazid and the judge Isma'il ibn Ishaq held it. Al-Baghawi quotes a poet whose critics tell him that white hair has risen over him and he has grown old; he answers, innah, yes. Al-Nahhas calls the view good but has one reservation, that the lam of la-sahirani hardly ever comes in such a place.",
+            "bn": "দ্বিতীয় জবাবে ইন্না মানে 'হ্যাঁ': হ্যাঁ, এ দুজন যাদুকর। কুরতুবী বলেন, মুহাম্মাদ ইবন ইয়াযীদ ও কাজী ইসমাঈল ইবন ইসহাক এ মত রাখতেন। বাগাভী এক কবির কথা আনেন। নিন্দুকেরা কবিকে বলে, তোমার মাথায় পাকা চুল উঠেছে, তুমি বুড়ো হয়ে গেছ। কবি জবাব দেন, ইন্নাহ, হ্যাঁ। নাহহাস মতটিকে ভালো বলেন, তবে একটা আপত্তি রাখেন: লাসাহিরানি শব্দের লাম এমন জায়গায় প্রায় আসেই না।"
+          },
+          {
+            "en": "Others supply a hidden pronoun, innahu, so that hadhani begins a fresh clause. Ibn Kaysan had his own answer: hadha, 'this', never changes its form, so its dual was left unchanged too. He told al-Nahhas how he once gave it to the judge Isma'il, who said: how fine this would be, if someone had said it before you, so that one could feel at ease with it. Then let the judge say it, Ibn Kaysan replied, so that one may feel at ease with it. The judge smiled.",
+            "bn": "অন্যরা একটা উহ্য সর্বনাম ধরেন, ইন্নাহু, তাতে হাযানি থেকে নতুন বাক্যাংশ শুরু হয়। ইবন কাইসানের জবাব ছিল নিজস্ব: হাযা, অর্থাৎ 'এই', কখনো রূপ বদলায় না, তাই তার দ্বিবচনকেও অপরিবর্তিত রাখা হয়েছে। নাহহাসকে তিনি শোনান, একবার কথাটা তিনি কাজী ইসমাঈলকে বলেছিলেন। কাজী বলেন, কী চমৎকার হতো, যদি আপনার আগে কেউ এটা বলে যেত, তাহলে মনে ভরসা পাওয়া যেত! ইবন কাইসান জবাব দেন, তাহলে কাজী সাহেবই বলুন, যাতে মনে ভরসা পাওয়া যায়। কাজী মুচকি হাসলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Our Land Becomes Your Land",
+          "bn": "'আমাদের দেশ' হলো 'তোমাদের দেশ'"
+        },
+        "p": [
+          {
+            "en": "In 20:57 Pharaoh had asked Musa (AS): have you come to us to drive us out of our land with your magic? The same charge returns here almost word for word, with two small changes. 'Our land' has become 'your land', so the king's fear is now handed to the listeners as theirs. And 'your magic', said to Musa alone, has become the magic of two, so that Harun (AS) stands inside the accusation as well. These observations rest on the wording of the verses.",
+            "bn": "২০:৫৭ আয়াতে ফেরাউন মূসা (আঃ)-কে জিজ্ঞেস করেছিল: তুমি কি তোমার যাদু দিয়ে আমাদের দেশ থেকে আমাদের বের করে দিতে এসেছ? সেই অভিযোগ প্রায় হুবহু এখানে ফিরে আসে, শুধু দুটি ছোট বদল নিয়ে। 'আমাদের দেশ' হয়ে গেছে 'তোমাদের দেশ', ফলে রাজার ভয় এখন শ্রোতাদের নিজেদের ভয়। আর যে যাদুর কথা একা মূসাকে বলা হয়েছিল, তা হয়ে গেছে দুজনের যাদু, ফলে হারূন (আঃ)-ও অভিযোগের ভেতরে এসে পড়লেন। এ পর্যবেক্ষণগুলো আয়াতের শব্দ থেকে নেওয়া।"
+          },
+          {
+            "en": "The land is Egypt, says al-Baghawi. Ibn Kathir spells out the rest as the sorcerers' own reasoning: you know that this man and his brother are experts in the craft; today they want to defeat you and your people and take hold of the crowd; the common folk will follow them; they will fight Pharaoh and his troops, prevail over him, and expel you from your land. Each step leans on the last, and every step after the contest is a forecast.",
+            "bn": "বাগাভী বলেন, দেশটা মিসর। বাকিটা ইবন কাসীর খুলে বলেন যাদুকরদের নিজেদের যুক্তি হিসেবে: তোমরা জানো, এই লোক আর তার ভাই যাদুবিদ্যায় ওস্তাদ। আজ তারা তোমাদের ও তোমাদের জাতিকে হারিয়ে মানুষকে নিজেদের দখলে নিতে চায়। সাধারণ লোক তাদের পিছু নেবে। তারা ফেরাউন ও তার বাহিনীর সঙ্গে লড়বে, জিতবে, তারপর তোমাদের দেশ থেকে তোমাদের তাড়িয়ে দেবে। প্রতিটি ধাপ দাঁড়িয়ে আছে আগের ধাপের উপর, আর প্রতিযোগিতার পরের সব ধাপই নিছক অনুমান।"
+          },
+          {
+            "en": "Set beside it what the brothers had been told to say. In 20:47 the message is: send with us the Children of Israel and do not torment them. The reflection on that verse describes the forced labour behind those words. They were asking that an oppressed people be allowed to go with them. The accusation turns this around, and a request that some people be free to leave becomes a plan to throw everyone else out.",
+            "bn": "এবার পাশে রাখুন দুই ভাইকে কী বলতে বলা হয়েছিল। ২০:৪৭ আয়াতে বার্তাটা এই: বনী ইসরাঈলকে আমাদের সঙ্গে যেতে দাও, তাদের কষ্ট দিয়ো না। কথাগুলোর পেছনে যে বেগার খাটুনি ছিল, তার বিবরণ আছে ওই আয়াতের আলোচনায়। তাঁরা চেয়েছিলেন নিপীড়িত একটা জাতিকে তাঁদের সঙ্গে যেতে দেওয়া হোক। অভিযোগটা কথাটাকে উল্টে দেয়। কিছু মানুষের চলে যাওয়ার স্বাধীনতার দাবি হয়ে যায় বাকি সবাইকে তাড়ানোর চক্রান্ত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Finest People, or Finest Path",
+          "bn": "সেরা মানুষ, নাকি সেরা পথ"
+        },
+        "p": [
+          {
+            "en": "The second half of the charge has divided the commentators. Al-muthla is the feminine of al-amthal, the best. Tariqah is a way, but Arabs also used it for people: at-Tabari says a man is called the tariqah of his people when he is their chief, the one they look to, and that the word serves for one or for many. So he explains: they will prevail over your chiefs and nobles. Al-Baghawi gives this sense from Ibn 'Abbas (RA), and at-Tabari relays from Mujahid that it means people of intellect, honour and lineage.",
+            "bn": "অভিযোগের দ্বিতীয় অংশে এসে তাফসীরকারদের মত ভাগ হয়ে যায়। মুসলা হলো আমসাল শব্দের স্ত্রীলিঙ্গ, অর্থ সবচেয়ে উত্তম। তারীকা মানে পথ, তবে আরবরা শব্দটা মানুষের জন্যও ব্যবহার করত। তাবারী বলেন, কাউকে তার জাতির তারীকা বলা হয় যখন সে তাদের নেতা, যার দিকে সবাই তাকিয়ে থাকে। একজনের জন্যও শব্দটা চলে, অনেকের জন্যও। তাই তাঁর ব্যাখ্যা: তারা তোমাদের নেতা ও অভিজাতদের উপর জয়ী হয়ে যাবে। বাগাভী এ অর্থ আনেন ইবন আব্বাস (রাঃ) থেকে। তাবারী মুজাহিদ থেকে বর্ণনা করেন, এরা হলো বুদ্ধি, সম্মান ও বংশমর্যাদার অধিকারী লোক।"
+          },
+          {
+            "en": "Qatada hears something else. In at-Tabari, Ibn Kathir and al-Baghawi he says that their finest way at that time was the Children of Israel, who were greatest in number and wealth, and that the enemy of Allah said: these two only want to take them for themselves. Al-Qurtubi records the view and adds a reason: they were the finest, even though they were your servants, because of their descent from prophets. If this is the sense, a people worked as servants are called the best of the land at the moment they might be lost.",
+            "bn": "কাতাদা শোনেন অন্য কিছু। তাবারী, ইবন কাসীর ও বাগাভীর বর্ণনায় তিনি বলেন, সে সময় তাদের সবচেয়ে উত্তম তারীকা ছিল বনী ইসরাঈল, সংখ্যায় ও সম্পদে তারাই ছিল সবচেয়ে বেশি। আর আল্লাহর দুশমন বলেছিল: এ দুজন আসলে তাদের নিজেদের জন্য নিয়ে যেতে চায়। কুরতুবী মতটি উল্লেখ করে একটা কারণ যোগ করেন: তারা তোমাদের সেবক হলেও উত্তম, কারণ তাদের বংশধারা নবীদের সঙ্গে যুক্ত। এ অর্থ ধরলে দাঁড়ায়, যাদের সেবক বানিয়ে খাটানো হচ্ছিল, হারানোর আশঙ্কা দেখা দিতেই তারা হয়ে গেল দেশের সেরা মানুষ।"
+          },
+          {
+            "en": "A third group takes the word as an actual way. Ibn Zayd says: they will take away what you are upon and change it, and he recites Pharaoh's words in 40:26, I fear that he will change your religion. Al-Qurtubi puts this explanation first, the ruin of the religion you follow, and Ma'arif al-Qur'an says that the religion regarded Pharaoh as a god. At-Tabari grants that the words can bear Ibn Zayd's view, yet does not allow himself to hold it, because the interpreters say otherwise. Both positions are left standing here.",
+            "bn": "তৃতীয় দল শব্দটাকে সত্যিকার পথ অর্থেই নেন। ইবন যায়দ বলেন, তোমরা যে রীতির উপর আছ, তারা তা সরিয়ে দেবে, বদলে দেবে। সঙ্গে তিনি ৪০:২৬ আয়াতে ফেরাউনের কথা পড়েন: আমার ভয় হয়, সে তোমাদের দীন বদলে দেবে। কুরতুবী এ ব্যাখ্যাকেই প্রথমে রাখেন: তোমরা যে দীন মেনে চলো, তা নষ্ট করা। মাআরিফুল কুরআনের বর্ণনায় সে ধর্মে ফেরাউনকে উপাস্য মানা হতো। তাবারী মানেন, শব্দে ইবন যায়দের মতের অবকাশ আছে। তবু তিনি নিজে তা গ্রহণ করেন না, কারণ ব্যাখ্যাকারদের কথা এর বিপরীত। এখানে দুটি অবস্থানই বহাল থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Craft That Fed Them",
+          "bn": "যে বিদ্যায় তাদের রুজি চলত"
+        },
+        "p": [
+          {
+            "en": "For Ibn Kathir, the way is sorcery itself: they were honoured for it and drew wealth and livelihood from it, and if these two won, the craft and its leadership would be theirs alone. The Muyassar agrees that the great way is that of magic. As-Sa'di has them say that Musa envied them their craft and wanted the pride and fame of it, and that they would lose what they used to eat by it. It was, he writes, the sorcerers urging each other to strive to defeat him.",
+            "bn": "ইবন কাসীরের মতে এ পথ হলো খোদ যাদু। যাদুর কারণেই লোকে তাদের সম্মান করত, এ থেকেই আসত ধনসম্পদ আর রুজি। এ দুজন জিতে গেলে সেই বিদ্যা আর তার নেতৃত্ব একা তাদের হাতে চলে যাবে। মুয়াসসারও বলে, এ মহান পথ মানে যাদুর পথ। সা'দীর ভাষায় তাদের কথাটা ছিল এ রকম: মূসা তোমাদের বিদ্যাকে হিংসা করে, গৌরব আর খ্যাতি নিজে চায়, আর এ দিয়ে তোমরা যা খেতে তা-ও চলে যাবে। তিনি লেখেন, এভাবে তারা একে অপরকে উসকে দিচ্ছিল মূসাকে হারানোর চেষ্টায়।"
+          },
+          {
+            "en": "The reports from Ibn 'Abbas (RA) do not agree with one another. Al-Baghawi has him say the chiefs and nobles; at-Tabari, the best of you, who are the Children of Israel; Ibn Kathir, the kingdom they enjoyed and their livelihood. From 'Ali (RA) the three books relay a different point: the two would turn people's faces towards themselves. What the explanations share is the shape of the threat. Something the listeners prize, whether leaders, servants, faith, income or attention, is said to be about to go.",
+            "bn": "ইবন আব্বাস (রাঃ) থেকে আসা বর্ণনাগুলো একে অপরের সঙ্গে মেলে না। বাগাভীর বর্ণনায় তিনি বলেন নেতা ও অভিজাতদের কথা। তাবারীর বর্ণনায়: তোমাদের সেরা লোকেরা, আর তারা বনী ইসরাঈল। ইবন কাসীরের বর্ণনায়: যে রাজত্ব তারা ভোগ করছিল, আর তাদের জীবিকা। আলী (রাঃ) থেকে তিনটি কিতাবেই আসে ভিন্ন কথা: এ দুজন মানুষের মুখ নিজেদের দিকে ঘুরিয়ে নেবে। ব্যাখ্যাগুলোর মিল আছে হুমকির ধরনে। নেতা, সেবক, ধর্ম, আয় কিংবা মানুষের মনোযোগ, শ্রোতার দামি কিছু একটা নাকি হাতছাড়া হতে চলেছে।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi both note that Arabs say a man is on al-tariqah al-muthla when they mean that he is on straight guidance. The phrase is high praise, and here it is the speakers who award it to themselves. The surah pairs the two words once more, in 20:104, where on the Last Day amthaluhum tariqatan, the best of them in way, says that they stayed only a single day. The pairing is an observation from the wording, not from the commentators. Calling a way the finest does not yet show where it leads.",
+            "bn": "কুরতুবী ও বাগাভী দুজনেই জানান, আরবরা যখন বলে অমুক তারীকায়ে মুসলার উপর আছে, তখন বোঝায় সে সোজা হিদায়াতের উপর আছে। বড় প্রশংসার কথা, আর এখানে বক্তারা প্রশংসাটা দিচ্ছে নিজেদেরই। সূরাটিতে শব্দ দুটি আরেকবার পাশাপাশি আসে, ২০:১০৪ আয়াতে। সেখানে শেষ দিনে আমসালুহুম তারীকাতান, অর্থাৎ পথের বিচারে তাদের সেরা জন, বলবে তারা মাত্র এক দিন ছিল। এ মিলটা আয়াতের শব্দ থেকে দেখা, তাফসীরকারদের কথা নয়। কোনো পথকে সেরা বললেই জানা হয়ে যায় না, পথটা কোথায় নিয়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Charge Comes Back Around",
+          "bn": "অভিযোগ ফিরল অভিযোগকারীর দিকে"
+        },
+        "p": [
+          {
+            "en": "The accusation did not stay where the sorcerers aimed it. Once they had believed, Pharaoh turned to them and said, in 7:123: this is a conspiracy which you conspired in the city to expel therefrom its people. The reflection on 7:122 and 7:123 tells that scene. The charge they had repeated against Musa and Harun (AS) was now laid on them. A fear that needs no evidence can be pointed at anyone, including the people who once helped to spread it.",
+            "bn": "যাদুকরেরা অভিযোগটা যেদিকে ছুড়েছিল, তা সেখানে থেমে থাকেনি। তারা ঈমান আনতেই ফেরাউন তাদের দিকে ফিরে বলল, ৭:১২৩ আয়াতে: এটা এক চক্রান্ত, যা তোমরা শহরে বসে করেছ, শহরের লোকদের সেখান থেকে বের করে দেওয়ার জন্য। সে দৃশ্যের কথা আছে ৭:১২২ ও ৭:১২৩ আয়াতের আলোচনায়। মূসা ও হারূন (আঃ)-এর বিরুদ্ধে যে অভিযোগ তারা আওড়েছিল, এবার তা চাপল তাদেরই ঘাড়ে। যে ভয়ের কোনো প্রমাণ লাগে না, তা যে কারও দিকে তাক করা যায়, এমনকি একদিন যারা তা ছড়িয়েছিল তাদের দিকেও।"
+          },
+          {
+            "en": "This needs saying plainly. The verse describes what the text describes, the words of certain men in this story before they believed, and it licenses nothing against any living person or community. It is no verdict on the people of Egypt, and no permission to call an opponent a sorcerer or a Pharaoh. Nor may it be used to wave away those who fear for their homes. Many have truly been driven from their land, and they are owed a hearing and justice. None of the commentaries read here offers a hadith that explains the verse or an occasion of revelation for it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। পাঠে যা আছে, আয়াতটি কেবল তা-ই বর্ণনা করে: এই কাহিনির কিছু লোকের কথা, ঈমান আনার আগের কথা। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। এটা মিসরের মানুষের বিরুদ্ধে রায় নয়, বিরোধী কাউকে যাদুকর বা ফেরাউন ডাকার ছাড়পত্রও নয়। যারা নিজেদের ঘর হারানোর ভয়ে আছে, তাদের কথা উড়িয়ে দিতেও আয়াতটি টেনে আনা চলে না। বহু মানুষ সত্যিই নিজের দেশ থেকে বিতাড়িত হয়েছে, তাদের কথা শোনা আর তাদের প্রতি ইনসাফ করা আমাদের দায়িত্ব। এখানে পড়া কোনো তাফসীর এ আয়াতের ব্যাখ্যায় কোনো হাদিস বা নাযিলের কোনো উপলক্ষ আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When Fear Does the Arguing",
+          "bn": "ভয় যখন যুক্তির জায়গা নেয়"
+        },
+        "p": [
+          {
+            "en": "Look at what the sentence does. It gives the two men a name, guesses at their motive, and tells the listener what he is about to lose. It never asks whether their message is true. Many of us have heard sentences built this way, about a new colleague, a neighbour, a relative who questions an old habit, and some of us have spoken them. They travel quickly because they speak to real loves. Home and livelihood matter, and wanting to protect them is no fault. The fault is in letting the alarm stand in for the facts.",
+            "bn": "বাক্যটা কী করছে দেখুন। দুজন মানুষের গায়ে একটা নাম সেঁটে দেয়, তাঁদের উদ্দেশ্য আন্দাজ করে নেয়, আর শ্রোতাকে জানিয়ে দেয় সে কী হারাতে চলেছে। তাঁদের বার্তা সত্য কি না, সে প্রশ্ন একবারও তোলে না। এমন ছাঁচের কথা আমরা অনেকেই শুনেছি, নতুন সহকর্মীকে নিয়ে, প্রতিবেশীকে নিয়ে, পুরোনো অভ্যাস নিয়ে প্রশ্ন তোলা কোনো আত্মীয়কে নিয়ে। কেউ কেউ নিজেরাও বলেছি। এসব কথা দ্রুত ছড়ায়, কারণ তা সত্যিকার ভালোবাসায় টোকা দেয়। ঘর আর রুজির দাম আছে, এগুলো আগলে রাখতে চাওয়া দোষের নয়। দোষ হয় তখন, যখন আতঙ্ক এসে তথ্যের জায়গা দখল করে।"
+          },
+          {
+            "en": "So the verse can be read as a small discipline. Before I accept that someone is coming to take what is mine, I can ask what they said, in their own words, and what they asked for. I can ask who first gave me the sentence I am about to repeat, and what that person stands to keep. And I can put the harder question to myself: is the way I call finest good because it is true, or because it feeds me? These men had that question in front of them, and the surah goes on to show that they answered it (20:70).",
+            "bn": "আয়াতটিকে তাই ছোট্ট একটা অভ্যাস গড়ার শিক্ষা হিসেবে পড়া যায়। কেউ আমার জিনিস কেড়ে নিতে আসছে, এ কথা মেনে নেওয়ার আগে জিজ্ঞেস করতে পারি, সে নিজের মুখে কী বলেছে, কী চেয়েছে। জিজ্ঞেস করতে পারি, যে কথাটা আমি এখন ছড়াতে যাচ্ছি, তা প্রথম কে আমাকে দিয়েছে, আর কথাটা টিকে থাকলে তার কী বাঁচে। নিজেকে আরও কঠিন প্রশ্নটাও করতে পারি: যে পথকে আমি সেরা বলি, তা কি সত্য বলে ভালো, নাকি তাতে আমার পেট চলে বলে? এই লোকগুলোর সামনেও প্রশ্নটা ছিল, আর সূরাটি এগিয়ে গিয়ে দেখায়, তারা এর জবাব দিয়েছিল (২০:৭০)।"
+          }
+        ]
+      }
+    ]
+  },
   "20:64": {
     "sections": [
       {

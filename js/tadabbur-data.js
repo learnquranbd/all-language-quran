@@ -74083,6 +74083,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When doing right hurts, do not let your heart give way: others hurt too, and you have a hope in Allah that gives your pain somewhere to go.",
     "lessonBn": "ভালো কাজে কষ্ট হলে মনকে ভেঙে পড়তে দেবেন না। কষ্ট অন্যদেরও হয়, কিন্তু আল্লাহর কাছে আপনার যে আশা আছে, তা আপনার কষ্টকে বৃথা যেতে দেয় না।"
+  },
+  "20:63": {
+    "reflectionEn": "A group of skilled men needs a reason to stand against two brothers who have come with a warning. The reason they settle on is fear. These two want your land. They want to take away the fine way you live. The verse reports no word about what the brothers actually asked for. The sentence works because it touches what people love: home, livelihood, standing, old custom. Those loves are not wrong, and fear for them is sometimes justified. So such a sentence should be checked before it is passed on. When someone tells me that a person is coming to take what is mine, do I ask what that person really said? And what do I call the best way, only because it is mine?",
+    "reflectionBn": "দুই ভাই এসেছেন সতর্ক করতে। তাঁদের বিরুদ্ধে দাঁড়াতে একদল দক্ষ লোকের একটা কারণ চাই। শেষে তারা যে কারণটা বেছে নিল, তার নাম ভয়। এ দুজন তোমাদের দেশ কেড়ে নিতে চায়। তোমাদের এত সুন্দর জীবনধারাও মুছে দিতে চায়। অথচ দুই ভাই আসলে কী চেয়েছিলেন, তাদের কথায় তার কোনো উল্লেখ নেই। কথাটা কাজ করে, কারণ তা মানুষের ভালোবাসার জায়গায় হাত দেয়: ঘর, রুজি, মর্যাদা, পুরোনো রীতি। এসব ভালোবাসা দোষের নয়, এগুলো হারানোর ভয়ও কখনো কখনো সত্যি হয়। তাই এমন কথা ছড়ানোর আগে যাচাই করা দরকার। কেউ যখন আমাকে বলে, অমুক তোমার জিনিস কেড়ে নিতে আসছে, আমি কি খোঁজ নিই সেই মানুষটা আসলে কী বলেছে? আর কোন পথকে আমি সবচেয়ে ভালো বলি শুধু সেটা আমার বলে?",
+    "pointsEn": [
+      "What is the last frightening thing I repeated about someone, and did I check it with their own words first?",
+      "Which fear moves me fastest: losing my home, my income, my position, or my habits?",
+      "When someone's request makes me uneasy, can I state it fairly before I answer it?",
+      "Is there a custom I defend as the best way mainly because I benefit from it?",
+      "Whose sentences am I repeating as if I had thought of them myself?"
+    ],
+    "pointsBn": [
+      "কারও সম্পর্কে শেষ কোন ভয়ের কথাটা আমি অন্যকে বলেছি? বলার আগে কি তার নিজের কথার সঙ্গে মিলিয়ে দেখেছিলাম?",
+      "কোন ভয় আমাকে সবচেয়ে দ্রুত নাড়িয়ে দেয়: ঘর হারানোর, আয় হারানোর, পদ হারানোর, নাকি অভ্যাস হারানোর?",
+      "কারও দাবি আমাকে অস্বস্তিতে ফেললে জবাব দেওয়ার আগে আমি কি দাবিটা ন্যায্যভাবে বলতে পারি?",
+      "এমন কোনো রীতি কি আছে, যাকে আমি সেরা বলে আগলে রাখি মূলত তাতে আমার লাভ আছে বলে?",
+      "কার শেখানো কথা আমি এমনভাবে বলে চলেছি, যেন কথাগুলো আমার নিজের ভাবনা?"
+    ],
+    "lessonEn": "When someone stirs your fear for your home or way of life, find out what the accused person truly said and asked for before you believe the charge or repeat it.",
+    "lessonBn": "কেউ যখন আপনার ঘর বা জীবনধারা হারানোর ভয় জাগিয়ে তোলে, অভিযোগটা বিশ্বাস করা বা ছড়ানোর আগে জেনে নিন, যাঁর বিরুদ্ধে অভিযোগ তিনি আসলে কী বলেছেন আর কী চেয়েছেন।"
   }
 };
 
