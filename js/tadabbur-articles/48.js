@@ -1975,6 +1975,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "48:24": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Verb, Two Sides Held",
+          "bn": "এক ক্রিয়া, দুই পক্ষের হাত"
+        },
+        "p": [
+          {
+            "en": "Wa huwa lladhi kaffa aydiyahum 'ankum wa aydiyakum 'anhum: and it is He who held back their hands from you, and your hands from them. One verb covers both sides, and both have the same doer. The sentence credits neither your patience nor their fear. It opens with huwa, He, and places each party's hands under His restraint. 48:22 had just said that a fight would have ended with the other side in flight. This verse recalls that no such fight came, and names who prevented it.",
+            "bn": "ওয়া হুওয়াল্লাযী কাফফা আইদিয়াহুম 'আনকুম ওয়া আইদিয়াকুম 'আনহুম: তিনিই তাদের হাত তোমাদের থেকে আর তোমাদের হাত তাদের থেকে ফিরিয়ে রেখেছেন। একটিই ক্রিয়া, দুই পক্ষের জন্য, আর দুই জায়গাতেই কাজটি করেছেন একজন। আয়াত বলেনি তোমরা ধৈর্য ধরেছিলে, বলেনি তারা সাহস হারিয়েছিল। শুরুই হয়েছে হুওয়া, অর্থাৎ 'তিনি' দিয়ে, আর দুই দলের হাতই রাখা হয়েছে তাঁর নিয়ন্ত্রণে। ঠিক আগে ৪৮:২২ বলেছে, লড়াই হলে অন্য পক্ষ পালাত। এ আয়াত মনে করিয়ে দেয় সে লড়াই হয়ইনি, আর কে তা ঠেকিয়েছেন তা-ও বলে দেয়।"
+          },
+          {
+            "en": "At-Tabari takes the words as spoken to the Messenger ﷺ and to those who gave the Pledge of Ridwan, the pledge of 48:18. Ibn Kathir hears a reminder of favour: no harm reached the believers, they did not fight near al-Masjid al-Haram, and Allah protected each of the two parties. As-Sa'di counts two gifts, safety from the disbelievers' harm and safety from fighting them.",
+            "bn": "তাবারীর মতে কথাগুলো বলা হয়েছে রাসূল ﷺ-কে এবং যাঁরা বাইআতে রিদওয়ান করেছিলেন তাঁদের, অর্থাৎ ৪৮:১৮ আয়াতের সেই বাইআতকারীদের। ইবন কাসীর এখানে অনুগ্রহের স্মরণ দেখেন: মুশরিকদের কোনো ক্ষতি মু'মিনদের কাছে পৌঁছায়নি, মু'মিনরাও মসজিদুল হারামের কাছে তাদের সঙ্গে লড়েননি, আর আল্লাহ দুই দলকেই রক্ষা করেছেন। সা'দী এতে দুটি নিয়ামত গোনেন: কাফিরদের অনিষ্ট থেকে নিরাপত্তা, আর তাদের সঙ্গে লড়াইয়ে জড়ানো থেকে নিরাপত্তা।"
+          },
+          {
+            "en": "The Quran uses this verb of restrained hands elsewhere too. 5:11 tells the believers to remember Allah's favour when a people meant to stretch out their hands against them and He held those hands back. 48:20 says He held people's hands from them. In both places only the other side is named. Here a second half is added: and your hands from them. A believer is asked to count as a favour the blow that never landed on him, and the blow he never gave.",
+            "bn": "হাত ফিরিয়ে রাখার এই ক্রিয়া কুরআনে অন্য জায়গাতেও আছে। ৫:১১ মু'মিনদের আল্লাহর অনুগ্রহ স্মরণ করতে বলে, যখন একদল লোক তাদের দিকে হাত বাড়াতে চেয়েছিল আর তিনি সে হাত ফিরিয়ে দেন। ৪৮:২০ বলে, তিনি মানুষের হাত তোমাদের থেকে ফিরিয়ে রেখেছেন। দুই জায়গাতেই কেবল অন্য পক্ষের হাতের কথা। এখানে যোগ হয়েছে আরেক অংশ: আর তোমাদের হাত তাদের থেকে। যে আঘাত মু'মিনের গায়ে লাগেনি, আর যে আঘাত সে নিজে করেনি, দুটোকেই অনুগ্রহ বলে গুনতে শেখায় এ আয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Captured, Then Let Go",
+          "bn": "ধরা পড়ল, ছাড়াও পেল"
+        },
+        "p": [
+          {
+            "en": "Most of the commentaries tie the verse to one event at al-Hudaybiya. Anas ibn Malik (RA) reports it in Sahih Muslim (1808), quoted in full in the reflection on 48:22: eighty armed Makkans came down from the mountain of at-Tan'im hoping to catch the Prophet ﷺ and his Companions off guard; he captured and spared them, and this verse came down. At-Tirmidhi (3264) also has it from Anas, sets it at the dawn prayer, and grades it hasan sahih. Abu Dawud (2688) names the same hour and says the men were set free.",
+            "bn": "বেশির ভাগ তাফসীর আয়াতটিকে হুদাইবিয়ার এক ঘটনার সঙ্গে জোড়ে। আনাস ইবন মালিক (রাঃ) তা বর্ণনা করেছেন সহীহ মুসলিমে (১৮০৮), যার পুরো পাঠ ৪৮:২২ আয়াতের আলোচনায় আছে: মক্কার আশিজন সশস্ত্র লোক তানঈম পাহাড় থেকে নেমে এসেছিল নবী ﷺ ও সাহাবীদের অসতর্ক অবস্থায় ধরবে বলে। তিনি তাদের বন্দি করেন, কিন্তু প্রাণে মারেননি, আর এ আয়াত নাযিল হয়। তিরমিযীও (৩২৬৪) আনাস থেকেই এটি এনেছেন, সময় বলেছেন ফজরের সালাত, আর একে হাসান সহীহ বলেছেন। আবু দাউদও (২৬৮৮) একই সময়ের কথা বলেন, আর জানান যে লোকগুলোকে মুক্ত করে দেওয়া হয়েছিল।"
+          },
+          {
+            "en": "Salama ibn al-Akwa' (RA) was there, and his long account is also in Sahih Muslim (1807). Peace had been agreed and the two sides were mingling when a voice cried that Ibn Zunaym had been killed. Salama seized the weapons of four Makkans who were resting nearby and drove the men to the Prophet ﷺ. His uncle 'Amir arrived leading a man named Mikraz, with seventy of the idolaters. Then comes the passage that leads to this verse.",
+            "bn": "সালামা ইবনুল আকওয়া' (রাঃ) সেখানে উপস্থিত ছিলেন। তাঁর দীর্ঘ বর্ণনাটিও সহীহ মুসলিমে (১৮০৭) আছে। সন্ধি হয়ে গেছে, দুই পক্ষের লোক মেলামেশা করছে, এমন সময় কেউ চিৎকার করে জানাল, ইবন যুনাইমকে হত্যা করা হয়েছে। কাছেই মক্কার চারজন লোক বিশ্রাম নিচ্ছিল। সালামা তাদের অস্ত্র কেড়ে নিয়ে তাদের হাঁকিয়ে নবী ﷺ-এর কাছে আনলেন। তাঁর চাচা আমির নিয়ে এলেন মিকরায নামের একজনকে, সঙ্গে সত্তরজন মুশরিক। এরপরের অংশই এ আয়াতে এসে পৌঁছায়।"
+          },
+          {
+            "en": "\"The Messenger of Allah (ﷺ) cast a glance at them and said: Let them go (so that) they may prove guilty of breach of trust more than once (before we take action against them). So the Messenger of Allah (ﷺ) forgave them.\" The narration then says that Allah sent down this verse. The bracketed words belong to the published English. The Arabic of the command is shorter: leave them; the beginning of the wrong and its repetition will be theirs (our translation). The guilt of starting it stayed with those who started it, and they went free.",
+            "bn": "\"রাসূলুল্লাহ ﷺ তাদের দিকে তাকালেন, তারপর বললেন: এদের ছেড়ে দাও; অন্যায়ের শুরু আর তার পুনরাবৃত্তি, দুটোই থাকবে এদের ঘাড়ে। এরপর রাসূলুল্লাহ ﷺ তাদের মাফ করে দিলেন।\" (আমাদের অনুবাদ) বর্ণনায় এর পরেই আছে, আল্লাহ এ আয়াত নাযিল করেন। প্রকাশিত ইংরেজি অনুবাদে বন্ধনীর ভেতরে কিছু বাড়তি কথা আছে, আরবি বাক্যটি তার চেয়ে ছোট। অন্যায় যারা শুরু করেছিল, শুরু করার দায় তাদেরই রইল, আর তারা ছাড়া পেয়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Twelve, Thirty, Forty, Eighty",
+          "bn": "বারো, ত্রিশ, চল্লিশ, আশি"
+        },
+        "p": [
+          {
+            "en": "Other reports draw the scene with other numbers. 'Abdullah ibn Mughaffal al-Muzani (RA), cited by at-Tabari, al-Qurtubi, al-Baghawi and Ibn Kathir, was with the Prophet ﷺ at the foot of the tree. In the fuller versions the treaty is being written at that very moment. Thirty armed young men rushed out at them, were seized, and were let go, and he says the verse came down then. None of these commentators grades the report, so only its outline is given here.",
+            "bn": "অন্য বর্ণনাগুলোতে দৃশ্যটা আসে অন্য সংখ্যা নিয়ে। 'আবদুল্লাহ ইবন মুগাফফাল আল-মুযানী (রাঃ) গাছটির গোড়ায় নবী ﷺ-এর সঙ্গে ছিলেন। তাবারী, কুরতুবী, বাগাভী ও ইবন কাসীর তাঁর বর্ণনা এনেছেন। বিস্তারিত পাঠগুলোতে দেখা যায়, ঠিক তখনই সন্ধিপত্র লেখা হচ্ছিল। ত্রিশজন সশস্ত্র তরুণ হঠাৎ তাঁদের দিকে ছুটে আসে, ধরা পড়ে, আবার ছাড়াও পায়। তিনি বলেন, আয়াতটি তখনই নাযিল হয়। এই মুফাসসিরদের কেউ বর্ণনাটির মান বলেননি, তাই এখানে কেবল রূপরেখাটুকু বলা হলো।"
+          },
+          {
+            "en": "Ibn Ishaq, through a man he leaves unnamed, carries from 'Ikrima that Quraysh sent forty or fifty men to circle the camp and catch one of the Companions. They threw stones and shot arrows into it, were captured, and were pardoned. Qatada tells of a Companion, Zunaym in al-Qurtubi and Ibn Zunaym in Ibn Kathir, who climbed the pass at al-Hudaybiya and was killed by an arrow from the idolaters. Twelve horsemen of theirs were then brought in, and they too were sent away free.",
+            "bn": "ইবন ইসহাক একজনের সূত্রে, যাঁর নাম তিনি বলেননি, 'ইকরিমা থেকে বর্ণনা করেন: কুরাইশ চল্লিশ বা পঞ্চাশজন লোক পাঠিয়েছিল শিবিরের চারপাশে ঘুরে সাহাবীদের কাউকে ধরে আনতে। তারা শিবিরে পাথর ও তির ছোড়ে, ধরা পড়ে, আর ক্ষমা পায়। কাতাদা বলেন এক সাহাবীর কথা, কুরতুবীতে তাঁর নাম যুনাইম, ইবন কাসীরে ইবন যুনাইম। তিনি হুদাইবিয়ার গিরিপথে উঠলে মুশরিকদের তিরে নিহত হন। পরে তাদের ১২ জন অশ্বারোহীকে ধরে আনা হয়, তাদেরও ছেড়ে দেওয়া হয়।"
+          },
+          {
+            "en": "The counts do not agree. As-Sa'di and al-Muyassar speak of about eighty; at-Tabari sets the reports side by side under a single explanation. What stays the same is the ending: men of the other side fall into the believers' hands, and in every one of these reports they are released. In Salama's account and in Qatada's, that mercy came after one of the believers' own side had been killed.",
+            "bn": "সংখ্যাগুলো মেলে না। সা'দী ও মুয়াসসার বলেন প্রায় আশিজন। তাবারী একটি ব্যাখ্যার নিচে বর্ণনাগুলো পাশাপাশি সাজিয়ে দেন। যা বদলায় না, তা হলো শেষটা: অন্য পক্ষের লোক মু'মিনদের হাতে ধরা পড়ে, আর এসব বর্ণনার প্রতিটিতেই তারা ছাড়া পায়। সালামা ও কাতাদার বর্ণনায় এই দয়া এসেছে মুসলিমদের পক্ষের একজন নিহত হওয়ার পর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Other Occasions Put Forward",
+          "bn": "আরও যেসব উপলক্ষ বলা হয়েছে"
+        },
+        "p": [
+          {
+            "en": "Not everyone pictures an ambush. Mujahid, in at-Tabari and al-Qurtubi, says the Prophet ﷺ was coming for 'umra when his Companions took some people of the Haram who were off their guard, and he released them. Al-Qurtubi also gives Ibn Abza and al-Kalbi a wider reading: the people meant are those of al-Hudaybiya, who had come out all together against the Muslims, and Allah held back both sides' hands until the peace was made.",
+            "bn": "সবাই অতর্কিত হামলার ছবি আঁকেন না। তাবারী ও কুরতুবীতে মুজাহিদের কথা আছে: নবী ﷺ উমরার উদ্দেশ্যে আসছিলেন, তখন তাঁর সাহাবীরা হারামের কিছু অসতর্ক লোককে ধরে ফেলেন, আর তিনি তাদের ছেড়ে দেন। কুরতুবী ইবন আবযা ও কালবীর নামে আরও বিস্তৃত একটি ব্যাখ্যাও আনেন। তাঁদের মতে এখানে হুদাইবিয়ার সেই লোকদের কথাই বলা হয়েছে, যারা সবাই মিলে মুসলিমদের বিরুদ্ধে বেরিয়েছিল। সন্ধি হওয়া পর্যন্ত আল্লাহ তাদের হাত আটকে রাখেন, মুসলিমদের হাতও তাদের থেকে আটকে রাখেন।"
+          },
+          {
+            "en": "A later moment is named as well. The long account of the treaty in Sahih al-Bukhari (2731) tells how Abu Basir, and others of Quraysh who accepted Islam, gathered by the sea and attacked Quraysh's caravans, until Quraysh themselves asked the Prophet ﷺ to send for them. He did so, and the narration places 48:24 to 48:26 there. Al-Qurtubi has a similar explanation under qila, it is said, and links it to the treaty's clause on returning those who came from Makkah.",
+            "bn": "পরের এক সময়ের কথাও এসেছে। সহীহ বুখারীর দীর্ঘ সন্ধি-বর্ণনায় (২৭৩১) আছে, আবু বাসীর এবং কুরাইশের ইসলাম গ্রহণকারী আরও কিছু লোক সমুদ্রের তীরে জড়ো হয়ে কুরাইশের কাফেলায় হামলা করতে থাকেন। শেষে কুরাইশ নিজেরাই নবী ﷺ-কে অনুরোধ করে তাঁদের ডেকে নিতে। তিনি তা-ই করেন, আর বর্ণনাটি ৪৮:২৪ থেকে ৪৮:২৬ আয়াতকে রাখে সেখানেই। কুরতুবীও 'বলা হয়' কথাটি দিয়ে প্রায় এমন ব্যাখ্যা আনেন, আর তা জুড়ে দেন সন্ধির সেই শর্তের সঙ্গে, যাতে মক্কা থেকে আসা লোকদের ফেরত দেওয়ার কথা ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Was Khalid in That Ride?",
+          "bn": "খালিদ কি সেই অভিযানে ছিলেন?"
+        },
+        "p": [
+          {
+            "en": "At-Tabari closes his reports with one from Ibn Abza that he sets apart under \"others said\". In it 'Ikrima ibn Abi Jahl rides out with five hundred men; the Prophet ﷺ sends Khalid ibn al-Walid, who drives them back three times, as far as the walls of Makkah. Then Allah held the Prophet ﷺ back from them, after giving him the upper hand, for the sake of Muslims still inside the city whom the horses might have trampled unknowingly. 48:25 speaks of those hidden believers.",
+            "bn": "তাবারী শেষে ইবন আবযার একটি বর্ণনা আনেন, আর 'অন্যরা বলেছেন' কথাটি দিয়ে সেটিকে আলাদা করে রাখেন। তাতে 'ইকরিমা ইবন আবী জাহল পাঁচশ লোক নিয়ে বেরিয়ে আসে। নবী ﷺ খালিদ ইবনুল ওয়ালীদকে পাঠান, আর তিনি তিনবার তাদের তাড়িয়ে মক্কার দেয়াল পর্যন্ত নিয়ে যান। এরপর, প্রবল করে দেওয়ার পরও, আল্লাহ নবী ﷺ-কে তাদের থেকে ফিরিয়ে রাখেন। কারণ শহরের ভেতরে তখনো কিছু মুসলিম ছিলেন, না জেনে ঘোড়াগুলো তাঁদের মাড়িয়ে দিতে পারত। সেই আড়ালে থাকা মু'মিনদের কথা বলে ৪৮:২৫।"
+          },
+          {
+            "en": "Ibn Kathir relays this and then tests it. It cannot be the year of al-Hudaybiya, he says, because Khalid had not yet accepted Islam and was in the idolaters' vanguard. It cannot be the 'umra of the following year, when no one fought, nor the conquest, when no offering was driven. He finds a flaw in the account, and says Allah knows best. Al-Bukhari's narration (2731) likewise has Khalid at the head of Quraysh's cavalry.",
+            "bn": "ইবন কাসীর বর্ণনাটি আনেন, তারপর যাচাই করেন। তিনি বলেন, এটা হুদাইবিয়ার বছর হতে পারে না। খালিদ তখনো ইসলাম গ্রহণ করেননি, বরং মুশরিকদের অগ্রবর্তী দলেই ছিলেন। পরের বছরের উমরাও হতে পারে না, কারণ তখন কেউ লড়েনি। মক্কা বিজয়ও নয়, কারণ সে বছর কুরবানীর পশু নেওয়া হয়নি। তাঁর মতে বর্ণনাটিতে গোলমাল আছে, আর শেষে বলেন, আল্লাহই ভালো জানেন। বুখারীর বর্ণনাতেও (২৭৩১) খালিদ কুরাইশের অশ্বারোহী দলের নেতৃত্বে।"
+          },
+          {
+            "en": "Al-Qurtubi's pages lean the other way. He notes the report that Khalid was among the idolaters' horsemen, then quotes al-Qushayri: that is one report, and the sound view is that he was with the Prophet ﷺ at that time. After retelling the chase to Makkah's walls, the text adds that this report is sounder. The disagreement stands. The verse itself names no rider, and its meaning does not wait on the answer.",
+            "bn": "কুরতুবীর পাতায় ঝোঁকটা উল্টো দিকে। খালিদ মুশরিকদের ঘোড়সওয়ারদের মধ্যে ছিলেন, এ বর্ণনা তিনি উল্লেখ করেন। তারপর কুশাইরীর কথা আনেন: এটি একটি বর্ণনা মাত্র, সঠিক হলো খালিদ সে সময় নবী ﷺ-এর সঙ্গেই ছিলেন। মক্কার দেয়াল পর্যন্ত তাড়ানোর কাহিনি বলার পর সেখানে আছে, এই বর্ণনাই বেশি সহীহ। মতভেদটি তাই রয়েই গেছে। আয়াত নিজে কোনো অশ্বারোহীর নাম নেয়নি, আর এর অর্থও সে উত্তরের অপেক্ষায় থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Is Makkah's Belly?",
+          "bn": "মক্কার 'পেট' কোন জায়গা?"
+        },
+        "p": [
+          {
+            "en": "Bi-batni Makkah: in the valley, or the hollow, of Makkah. Ma'arif al-Qur'an explains that batn literally means belly, and of a city its centre; here it is used for al-Hudaybiya, which lies so close to Makkah. Qatada, in at-Tabari, says the same: batn Makkah is al-Hudaybiya. Al-Qurtubi opens his comment with that identification, then records two views: Makkah itself is meant, or al-Hudaybiya, since part of it is attached to the Haram.",
+            "bn": "বি-বাতনি মাক্কাহ: মক্কার উপত্যকায়, মক্কার ভেতরভাগে। মাআরিফুল কুরআন বোঝায়, 'বাতন' শব্দের আসল অর্থ পেট, আর শহরের বেলায় তার মাঝখান। তবে এখানে শব্দটি হুদাইবিয়ার জন্য এসেছে, কারণ জায়গাটি মক্কার খুব কাছে। তাবারীতে কাতাদাও সংক্ষেপে তা-ই বলেন: বাতনে মক্কা হলো হুদাইবিয়া। কুরতুবী এই পরিচয় দিয়েই আলোচনা শুরু করেন, তারপর জানান এখানে দুটি মত আছে। এক মতে খোদ মক্কাই উদ্দেশ্য। আরেক মতে হুদাইবিয়া, কারণ তার কিছু অংশ হারামের সঙ্গে যুক্ত।"
+          },
+          {
+            "en": "Whether al-Hudaybiya lies inside the sacred boundary is itself disputed. Ma'arif says this wording supports the legal view that some of it does, while the reflection on 48:25 records Ibn Zayd placing it outside. On either reading the phrase tells a reader something: the hands were held back within reach of the city that had shut the believers out, near the House they had come to visit.",
+            "bn": "হুদাইবিয়া হারামের সীমানার ভেতরে কি না, তা নিয়েও মতভেদ আছে। মাআরিফ বলে, এর কিছু অংশ ভেতরে পড়ে বলে যে ফিকহী মত, আয়াতের এই শব্দ তাকে সমর্থন করে। আবার ৪৮:২৫ আয়াতের আলোচনায় আছে, ইবন যায়দ একে হারামের বাইরে বলেছেন। যে মতই নেওয়া হোক, কথাটি পাঠককে কিছু জানায়। হাত আটকে রাখা হয়েছিল সেই শহরের নাগালে, যে শহর মু'মিনদের ঢুকতে দেয়নি, সেই ঘরের কাছে, যা তাঁরা দেখতে এসেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Upper Hand Was",
+          "bn": "কেমন ছিল সেই প্রাধান্য"
+        },
+        "p": [
+          {
+            "en": "Min ba'di an azfarakum 'alayhim: after He had given you the upper hand over them. Al-Muyassar explains the clause as: after you had them in your power and they had come under your authority. As-Sa'di agrees and adds a telling detail: they were under your control with no contract and no covenant. Mujahid says of the release he describes: that is the izfar, the giving of the upper hand, in the valley of Makkah.",
+            "bn": "মিম বা'দি আন আযফারাকুম 'আলাইহিম: তিনি তোমাদের তাদের উপর প্রবল করে দেওয়ার পর। মুয়াসসার ব্যাখ্যা করে: তোমরা তাদের কাবু করার পর, যখন তারা তোমাদের কর্তৃত্বে এসে গেছে। সা'দীও তা-ই বলেন, আর একটি কথা যোগ করেন যা বিষয়টিকে আরও ধারালো করে: তারা তোমাদের হাতে এসেছিল কোনো চুক্তি বা অঙ্গীকার ছাড়াই। আর মুজাহিদ যে মুক্তির কথা বলেন, তা নিয়ে তাঁর মন্তব্য: এটাই মক্কার উপত্যকায় সেই ইযফার, প্রবল করে দেওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi quotes al-Mawardi for another sense: the upper hand is the conquest of Makkah, so the verse would have come down after it, and would show that the city was taken by treaty. Al-Qurtubi answers that the sound view is that it came down at al-Hudaybiya, before the conquest, as the Companions and Successors he has cited explain it. On how Makkah was later taken, he holds that the reports point to force. That is an old question among jurists, and it is left with them here.",
+            "bn": "কুরতুবী মাওয়ার্দীর নামে আরেকটি অর্থ আনেন: এই প্রাধান্য হলো মক্কা বিজয়। সে হিসেবে আয়াতটি নাযিল হয়েছে বিজয়ের পরে, আর তা প্রমাণ করে শহরটি সন্ধির মাধ্যমে জয় হয়েছিল। কুরতুবী জবাবে বলেন, সঠিক হলো এটি হুদাইবিয়ায়, মক্কা বিজয়ের আগেই নাযিল হয়েছে, যেমনটি তাঁর উদ্ধৃত সাহাবী ও তাবেয়ীরা ব্যাখ্যা করেছেন। আর মক্কা পরে কীভাবে জয় হয়, সে বিষয়ে তাঁর মত, বর্ণনাগুলো শক্তি প্রয়োগের দিকেই ইঙ্গিত করে। এ ফকীহদের পুরোনো আলোচনা, আর এখানে তা তাঁদের হাতেই ছেড়ে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seen, Whichever Way It's Read",
+          "bn": "যে কিরাআতেই পড়ুন, তিনি দেখেন"
+        },
+        "p": [
+          {
+            "en": "Wa kana llahu bima ta'maluna basira: and Allah sees all that you do. Al-Baghawi notes two readings of the verb. Abu 'Amr read it with ya', what they do; the other readers read it with ta', what you do. One turns the gaze towards those who came down armed, the other towards those who had them in their power. At-Tabari's explanation takes in both at once: Allah sees your deeds and their deeds, and nothing of them is hidden from Him.",
+            "bn": "ওয়া কানাল্লাহু বিমা তা'মালূনা বাসীরা: তোমরা যা কিছু কর, আল্লাহ তা দেখেন। বাগাভী ক্রিয়াটির দুটি কিরাআতের কথা বলেন। আবু 'আমর পড়েছেন ইয়া দিয়ে, 'তারা যা করে'। অন্য কারীরা পড়েছেন তা দিয়ে, 'তোমরা যা কর'। একটি পাঠে দৃষ্টি পড়ে সেই লোকদের উপর যারা অস্ত্র নিয়ে নেমে এসেছিল, অন্যটিতে তাঁদের উপর যাঁদের হাতে তারা ধরা পড়েছিল। তাবারীর ব্যাখ্যায় দুটোই এসে যায়: আল্লাহ তোমাদের কাজও দেখেন, তাদের কাজও, এর কিছুই তাঁর কাছে গোপন নয়।"
+          },
+          {
+            "en": "As-Sa'di draws out what follows from being seen: Allah will repay everyone who acts for what they did, and He directs you, O believers, with His good management. He also calls the sparing of those captives a mercy from Allah to the believers. The captives kept their lives, yet as-Sa'di finds the mercy on the side of those who did not kill. Being kept from a deed can be a gift to the person whose hand was raised.",
+            "bn": "আল্লাহ দেখছেন, এর ফল কী, সা'দী তা খুলে বলেন: প্রত্যেক আমলকারীকে তিনি তার আমলের বদলা দেবেন, আর হে মু'মিনগণ, তিনি তাঁর সুন্দর ব্যবস্থাপনায় তোমাদের বিষয়গুলো পরিচালনা করেন। বন্দিদের হত্যা না করাকেও তিনি বলেন মু'মিনদের প্রতি আল্লাহর রহমত। প্রাণ বাঁচল বন্দিদের, অথচ সা'দী রহমত দেখেন তাঁদের দিকে, যাঁরা হত্যা করেননি। কোনো কাজ থেকে ফিরিয়ে রাখাটাও উপহার হতে পারে তারই জন্য, যার হাত উঠেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Blow You Never Gave",
+          "bn": "যে আঘাত আপনি করেননি"
+        },
+        "p": [
+          {
+            "en": "This verse describes what its text describes: armed men of that day, and believers at al-Hudaybiya who had them in their power and let them go. It licenses nothing against any living person or community, and it is no template for a present-day conflict. What it recalls as a favour is a hand held back. Most of us will never hold a captive, but we do hold other advantages: a secret, a screenshot, a debt owed to us.",
+            "bn": "আয়াতটি যা বলছে, তা-ই বলছে: সেদিনের কিছু সশস্ত্র লোক, আর হুদাইবিয়ার সেই মু'মিনরা, যাঁরা তাদের হাতে পেয়েও ছেড়ে দিয়েছিলেন। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। আজকের কোনো সংঘাতের ছকও এটি নয়। অনুগ্রহ হিসেবে এখানে মনে করিয়ে দেওয়া হয়েছে একটি থামিয়ে রাখা হাতের কথা। আমাদের বেশির ভাগের হাতে কখনো বন্দি আসবে না, কিন্তু অন্য সুযোগ আসে: কারও গোপন কথা, একটা স্ক্রিনশট, পাওনা টাকা।"
+          },
+          {
+            "en": "A supplication in the verse's own words, not a narrated one: O Allah, hold back from me the hands that mean me harm, and hold back my hand from harming others, most of all when You have given me the upper hand; You see all that we do. Then a question to carry: when I last had someone in my power, was it my own patience that stopped me, or did Allah hold my hand, and have I thanked Him for it?",
+            "bn": "আয়াতের নিজের শব্দে একটি দু'আ, কোনো বর্ণিত দু'আ নয়: হে আল্লাহ, যে হাত আমার ক্ষতি চায়, তাকে আমার থেকে ফিরিয়ে রাখুন। আমার হাতকেও অন্যের ক্ষতি করা থেকে ফিরিয়ে রাখুন, বিশেষ করে যখন আপনি আমাকে প্রবল করে দেন। আমরা যা কিছু করি, আপনি সবই দেখেন। তারপর মনে রাখার মতো একটি প্রশ্ন: শেষ যেবার কেউ আমার হাতের মুঠোয় ছিল, আমাকে কি আমার ধৈর্যই থামিয়েছিল, নাকি আল্লাহ আমার হাত ধরে রেখেছিলেন? সেজন্য কি তাঁর শোকর করেছি?"
+          }
+        ]
+      }
+    ]
+  },
   "48:25": {
     "sections": [
       {

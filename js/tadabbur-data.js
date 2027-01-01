@@ -72663,6 +72663,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "People may agree to abandon someone, but Allah does not lose sight of them. Hold on to Him in the dark place, and never be one of those who agree to a wrong.",
     "lessonBn": "মানুষ একমত হয়ে কাউকে ছেড়ে দিতে পারে, কিন্তু সে আল্লাহর নজরের বাইরে যায় না। অন্ধকারে তাঁকেই আঁকড়ে থাকুন, আর অন্যায়ে একমত হওয়া দলের একজন কখনো হবেন না।"
+  },
+  "48:24": {
+    "reflectionEn": "Two sides stood close enough to harm each other, and neither did. The verse does not credit the calm of one or the fear of the other. It says: He is the One who held their hands back from you, and your hands back from them. The first half is easy to be grateful for; I often thank Allah for the harm that missed me. The second half asks for something rarer. It came after He had given them the upper hand, when they were the ones who could strike. Have I ever thanked Him for the blow I did not land, the message I did not send, the advantage I let go? And then the verse closes: Allah sees all that we do.",
+    "reflectionBn": "দুই পক্ষ এত কাছে ছিল যে একে অন্যের ক্ষতি করতে পারত, তবু কেউ করেনি। আয়াতটি এর কৃতিত্ব এক পক্ষের ধৈর্যকে দেয় না, অন্য পক্ষের ভয়কেও না। বলে, তিনিই তাদের হাত তোমাদের থেকে আর তোমাদের হাত তাদের থেকে ফিরিয়ে রেখেছেন। প্রথম অংশের জন্য শোকর করা সহজ। যে ক্ষতি আমাকে ছুঁতে পারেনি, তার জন্য আল্লাহকে তো প্রায়ই ধন্যবাদ জানাই। দ্বিতীয় অংশ চায় আরও দুর্লভ কিছু। এ ঘটেছিল তিনি তাঁদের প্রবল করে দেওয়ার পর, যখন আঘাত করার ক্ষমতা ছিল তাঁদেরই হাতে। যে আঘাত আমি করিনি, যে বার্তা পাঠাইনি, যে সুযোগ ছেড়ে দিয়েছি, তার জন্য কি কখনো তাঁর শোকর করেছি? আয়াতের শেষ কথা: আমরা যা কিছু করি, আল্লাহ সবই দেখেন।",
+    "pointsEn": [
+      "What harm was near me this year and never reached me, and have I thanked Allah for it by name?",
+      "When did I last have the upper hand over someone who had wronged me, and what did I do with it?",
+      "Is there a blow, in words or in action, that I am now glad I never struck?",
+      "When I hold myself back, do I praise my own patience, or the One who held my hand?",
+      "If Allah sees what I do when I am the stronger one, what would I want Him to see?"
+    ],
+    "pointsBn": [
+      "এ বছর কোন ক্ষতি আমার খুব কাছে এসেও আমাকে ছোঁয়নি? সেটার কথা আলাদা করে মনে করে কি আল্লাহর শোকর করেছি?",
+      "যে আমার উপর অন্যায় করেছিল, শেষ কবে তার উপর আমার জোর খাটানোর সুযোগ এসেছিল? তখন আমি কী করেছি?",
+      "কথায় বা কাজে এমন কোনো আঘাত কি আছে, যা করিনি বলে আজ আমি খুশি?",
+      "নিজেকে সামলে নিলে আমি কি নিজের ধৈর্যের প্রশংসা করি, নাকি তাঁর, যিনি আমার হাত ধরে রেখেছেন?",
+      "আমি যখন শক্তিশালী পক্ষ, তখনকার আচরণও আল্লাহ দেখেন। আমি চাই তিনি আমার কী দেখুন?"
+    ],
+    "lessonEn": "Thank Allah for the harm He kept from you and for the harm He kept you from doing; the upper hand is also a test of when to let go.",
+    "lessonBn": "যে ক্ষতি আল্লাহ আপনার কাছে আসতে দেননি তার জন্য শোকর করুন, যে ক্ষতি আপনাকে করতে দেননি তার জন্যও। হাতে ক্ষমতা আসাটাও এক পরীক্ষা: কখন ছেড়ে দিতে হয়, তা জানার পরীক্ষা।"
   }
 };
 
