@@ -10067,6 +10067,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "26:137": {
+    "sections": [
+      {
+        "h": {
+          "en": "Custom Enters the Reply",
+          "bn": "জবাবে এল পুরোনো রীতি"
+        },
+        "p": [
+          {
+            "en": "In hadha illa khuluqu l-awwalin: this is nothing but the khuluq of the ancients. In 26:136 'Ad had told Hud (AS) that his advice and his silence were the same to them. That was a refusal without a reason. Here, in five Arabic words, something like a reason arrives. The sentence is built to shut a door: in, not, and illa, except, leave one possibility standing and deny all the others. Whatever this is, they say, it is that and no more.",
+            "bn": "ইন হাযা ইল্লা খুলুকুল আওয়ালীন: এ তো আগের লোকদের খুলুক ছাড়া আর কিছু নয়। ২৬:১৩৬ আয়াতে ‘আদ জাতি হূদ (আঃ)-কে বলেছিল, তাঁর নসীহত করা আর চুপ থাকা তাদের কাছে সমান। সেই প্রত্যাখ্যানে কোনো কারণ ছিল না। এবার আরবি পাঁচটি শব্দে কারণের মতো একটা কিছু এল। বাক্যের গড়নটাই যেন দরজা বন্ধ করার। ইন মানে 'নয়', ইল্লা মানে 'ছাড়া'। দুয়ে মিলে একটি সম্ভাবনা রেখে বাকি সব নাকচ করে দেয়। ব্যাপারটা যা-ই হোক, তাদের কথায় সেটা ওইটুকুই, তার বেশি নয়।"
+          },
+          {
+            "en": "Two words in it are open, and the commentators spend their effort there. One is khuluq, which the reciters read in two ways with two meanings. The other is hadha, this, which may point at what Hud brought or at what his people were doing. The two questions are tied together, so one short sentence can be heard as an accusation against a prophet or as a defence of a way of life. The line that completes their reply, we are not to be punished, has its own reflection at 26:138.",
+            "bn": "বাক্যের দুটি শব্দের অর্থ খোলা, আর তাফসীরকারদের মনোযোগও সেখানে। একটি খুলুক। কারীরা শব্দটি দুভাবে পড়েছেন, অর্থও দাঁড়িয়েছে দুটি। অন্যটি হাযা, মানে 'এ'। হূদ (আঃ) যা এনেছেন তার দিকে এর ইশারা হতে পারে, আবার তাঁর জাতি যা করছিল তার দিকেও। প্রশ্ন দুটি একে অন্যের সঙ্গে বাঁধা। তাই ছোট্ট এই বাক্য একবার শোনায় নবীর বিরুদ্ধে অভিযোগের মতো, আরেকবার নিজেদের জীবনধারার সাফাইয়ের মতো। জবাবের শেষ কথা, আমাদের শাস্তি দেওয়া হবে না, তার আলোচনা আছে ২৬:১৩৮ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Letters, Other Vowels",
+          "bn": "একই অক্ষর, আলাদা হরকত"
+        },
+        "p": [
+          {
+            "en": "The two readings share the same three letters, kh-l-q, and differ only in their vowels. Khuluq, with a u on the first two letters, is the reading written above. Khalq has an a on the kha' and no vowel on the lam. At-Tabari gives khuluq from most of the reciters of Madinah apart from Abu Ja'far, and from most of the later reciters of Kufa. He gives khalq from Abu Ja'far and from Abu 'Amr ibn al-'Ala'.",
+            "bn": "দুই পাঠেই মূল অক্ষর তিনটি, খ-ল-ক। তফাত শুধু হরকতে। প্রথম দুই অক্ষরে পেশ দিয়ে খুলুক, উপরে এ পাঠই লেখা আছে। আর খালক পাঠে খা অক্ষরে যবর, লাম অক্ষরে সাকিন। তাবারী জানান, খুলুক পড়েছেন আবু জা'ফর বাদে মদীনার অধিকাংশ কারী, আর কুফার পরবর্তী যুগের অধিকাংশ কারী। খালক পাঠ তিনি উল্লেখ করেন আবু জা'ফর ও আবু আমর ইবনুল আলা থেকে।"
+          },
+          {
+            "en": "Al-Qurtubi names Ibn Kathir, Abu 'Amr and al-Kisa'i for khalq and leaves khuluq to the rest. Al-Baghawi's list for khalq is the longest: Ibn Kathir, Abu Ja'far, Abu 'Amr, al-Kisa'i and Ya'qub. The Ibn Kathir in these lists is a reciter, not the commentator quoted elsewhere in this reflection. The three lists are not identical, and each is reported here as its author gives it. What they share is the fact that both readings were recited, and that a change of vowels changes what 'Ad are heard to say.",
+            "bn": "কুরতুবী খালক পাঠের জন্য নাম নেন ইবন কাসীর, আবু আমর ও কিসাঈর, বাকিদের জন্য রাখেন খুলুক। খালক পাঠের সবচেয়ে লম্বা তালিকা বাগাভীর: ইবন কাসীর, আবু জা'ফর, আবু আমর, কিসাঈ ও ইয়াকুব। এসব তালিকার ইবন কাসীর একজন কারী। এ লেখার অন্য জায়গায় যে মুফাসসিরের কথা এসেছে, তিনি আলাদা মানুষ। তিনটি তালিকা হুবহু এক নয়, তাই যাঁর তালিকা যেমন, এখানে তেমনই রাখা হলো। তবে একটা জায়গায় তাঁরা এক: দুটি পাঠই পড়া হয়েছে, আর হরকত বদলালে ‘আদ জাতির কথার অর্থও বদলে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard as an Accusation",
+          "bn": "যখন তা অভিযোগ"
+        },
+        "p": [
+          {
+            "en": "Take khalq first. At-Tabari explains it as: what is this that you have brought us but the lying of the ancients and their tales? Al-Baghawi says the same, the invention and lying of the ancients, and brings a proof from 29:17, where the verb takhluquna, from the same root, is used of making up a falsehood. Al-Harawi, in al-Qurtubi, adds how Arabs spoke: so-and-so told us tales of khalq, meaning fables and made-up stories. The word for creating could also be used for fabricating.",
+            "bn": "আগে খালক পাঠ ধরা যাক। তাবারী এর অর্থ বলেন: তুমি আমাদের কাছে যা এনেছ, তা আগের লোকদের মিথ্যা আর তাদের গল্প ছাড়া আর কী? বাগাভীও বলেন, পূর্ববর্তীদের মনগড়া কথা ও মিথ্যা। প্রমাণ হিসেবে তিনি আনেন ২৯:১৭ আয়াত, যেখানে একই ধাতুর ক্রিয়া তাখলুকূনা এসেছে মিথ্যা বানানোর অর্থে। কুরতুবীর তাফসীরে হারাবী আরবদের মুখের ভাষা থেকে উদাহরণ দেন। তারা বলত, অমুক আমাদের খালকের গল্প শুনিয়েছে, মানে আজগুবি আর বানানো গল্প। যে শব্দে সৃষ্টি করা বোঝায়, মনগড়া কথা বানানোও তা দিয়ে বোঝানো যেত।"
+          },
+          {
+            "en": "Early voices stand behind this sense. At-Tabari relays from Ibn Mas'ud (RA), through 'Alqama, that they meant the fabrication of the ancients, and he gives the same from 'Alqama himself. Mujahid says: their lying. One of the two chains at-Tabari brings from Ibn 'Abbas (RA) has: the tales of the ancients. Ibn Zayd says they meant the affair of the ancients and their tales, and finishes his sentence with the words of 25:5, which he has had written down, so that they are dictated to him morning and evening.",
+            "bn": "এ অর্থের পেছনে আছে প্রথম যুগের কয়েকজনের কথা। তাবারী আলকামার সূত্রে ইবন মাসঊদ (রাঃ) থেকে আনেন, তারা বুঝিয়েছিল আগের লোকদের মনগড়া কথা। আলকামার নিজের কথা হিসেবেও তিনি এটাই উল্লেখ করেন। মুজাহিদ বলেন, তাদের মিথ্যা। ইবন আব্বাস (রাঃ) থেকে তাবারী যে দুটি সনদ আনেন, তার একটিতে আছে: পূর্ববর্তীদের গল্পকাহিনি। ইবন যায়দ বলেন, তারা বুঝিয়েছিল আগের লোকদের ব্যাপার আর তাদের গল্পকাহিনি। কথাটা তিনি শেষ করেন ২৫:৫ আয়াতের শব্দ দিয়ে: যা সে লিখিয়ে নিয়েছে, আর সকাল-সন্ধ্যা তা তার কাছে পড়ে শোনানো হয়।"
+          },
+          {
+            "en": "Ibn Kathir hears Quraysh in it. He sets beside 'Ad's sentence what the idolaters of Makkah said of the Qur'an, tales of the ancients, citing 25:4 and 25:5 and then 16:24. That phrase, asatir al-awwalin, comes nine times in the Qur'an. 'Ad's sentence is not one of the nine, yet it ends on the same word, al-awwalin. What the Makkan charge implied is followed in the reflection on 16:24. Heard this way, two peoples far apart in time met two messengers with almost one sentence, and put a date on the message in place of an answer.",
+            "bn": "ইবন কাসীর এতে শুনতে পান কুরাইশের গলা। মক্কার মুশরিকরা কুরআনকে বলেছিল আগের লোকদের গল্পকাহিনি। ‘আদের কথার পাশে তিনি সেটাই রাখেন, আর উদ্ধৃত করেন ২৫:৪ ও ২৫:৫, তারপর ১৬:২৪। আসাতীরুল আওয়ালীন, এই কথাটি কুরআনে এসেছে নয়বার। ‘আদের বাক্য সেই নয়টির মধ্যে নেই, তবু শেষ হয় একই শব্দে: আল-আওয়ালীন। মক্কাবাসীর অভিযোগের ভেতরে কী ছিল, তা আছে ১৬:২৪ আয়াতের লেখায়। এভাবে শুনলে দেখা যায়, বহু যুগের ব্যবধানে দুটি জাতি দুজন রাসূলকে প্রায় একই কথা বলেছে। জবাব না দিয়ে তারা শুধু বলেছে, কথাটা কত পুরোনো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard as a Defence",
+          "bn": "যখন তা আত্মপক্ষ সমর্থন"
+        },
+        "p": [
+          {
+            "en": "With khuluq the sentence turns. At-Tabari reports from Ibn 'Abbas (RA), through 'Ali ibn Abi Talha: the religion of the ancients. So both senses reach at-Tabari's page under the name of Ibn 'Abbas (RA), through different chains. Al-Farra', in al-Qurtubi, says: the custom of the ancients. The Muyassar joins the two: what we are on is only the religion of the ancients and their customs. Al-Baghawi describes that custom as a whole span: they live as long as they live, then die, with no raising and no reckoning.",
+            "bn": "খুলুক পাঠে বাক্যটা ঘুরে যায়। আলী ইবন আবী তালহার সূত্রে তাবারী ইবন আব্বাস (রাঃ) থেকে আনেন: পূর্ববর্তীদের দ্বীন। অর্থাৎ তাবারীর পাতায় দুটি অর্থই এসেছে ইবন আব্বাস (রাঃ)-এর নামে, তবে আলাদা সনদে। কুরতুবীর তাফসীরে ফাররার কথা: আগের লোকদের রীতি। মুয়াসসার দুটোকে মিলিয়ে দেয়: আমরা যে পথে আছি তা পূর্ববর্তীদের দ্বীন আর তাদের রীতিনীতি মাত্র। বাগাভী সেই রীতিকে দেখান গোটা জীবনের মাপে: যত দিন বাঁচার তারা বাঁচে, তারপর মরে যায়। এরপর আর পুনরুত্থান নেই, হিসাবও নেই।"
+          },
+          {
+            "en": "How can one word mean both religion and custom? Al-Qurtubi gathers the answers. Ibn al-A'rabi said khuluq is religion, khuluq is nature, and khuluq is muru'a, a person's sense of honour. An-Nahhas relays from Muhammad ibn Yazid that the khuluq of the ancients is their way and what their affairs ran upon, and he judges this close to al-Farra's custom. In the Qur'an the word khuluq appears only here and in 68:4, where Allah tells the Prophet ﷺ that he is upon a great khuluq. The reflection on 68:4 shows early commentators reading religion there too.",
+            "bn": "একই শব্দে দ্বীনও বোঝায়, রীতিও বোঝায়, এ কেমন করে হয়? জবাবগুলো এক জায়গায় করেছেন কুরতুবী। ইবনুল আ'রাবী বলেছেন, খুলুক মানে দ্বীন, খুলুক মানে স্বভাব, আবার খুলুক মানে মুরুওয়াত, অর্থাৎ মানুষের আত্মমর্যাদাবোধ। নাহহাস বর্ণনা করেন মুহাম্মাদ ইবন ইয়াযীদ থেকে: পূর্ববর্তীদের খুলুক মানে তাদের পথ, যে ধারায় তাদের সব কাজ চলত। নাহহাসের মতে এটি ফাররার 'রীতি' অর্থের কাছাকাছি। কুরআনে খুলুক শব্দটি আছে শুধু এখানে আর ৬৮:৪ আয়াতে। সেখানে আল্লাহ নবী ﷺ-কে বলেন, আপনি মহান খুলুকের উপর আছেন। ৬৮:৪ আয়াতের লেখায় দেখা যাবে, প্রথম যুগের মুফাসসিরেরা সেখানেও শব্দটির অর্থ করেছেন দ্বীন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Small Word Hadha",
+          "bn": "ছোট্ট শব্দ হাযা"
+        },
+        "p": [
+          {
+            "en": "With each reading the finger points somewhere else. Under khalq, this is what Hud (AS) brought. Under khuluq, it is what his people do. At-Tabari has them say: this that we do is nothing but the khuluq of the ancients. Al-Qurtubi, under the words it is said, spells it out: what you have condemned in us, the building and the violent seizing, is only the custom of those before us, and we follow their example. The same small word leaves the prophet's message and comes to rest on their own hands.",
+            "bn": "পাঠ বদলালে আঙুলের নিশানাও বদলায়। খালক পাঠে 'এ' মানে হূদ (আঃ) যা এনেছেন। খুলুক পাঠে 'এ' মানে তাঁর জাতি যা করে। তাবারী তাদের মুখে বলান: আমরা এই যা করছি, তা আগের লোকদের খুলুক ছাড়া আর কিছু নয়। 'বলা হয়' কথাটি জুড়ে কুরতুবী আরও খুলে বলেন: দালান তোলা আর কঠোর হাতে পাকড়াও করা, আমাদের যেসব কাজকে তুমি মন্দ বলছ, সেগুলো আগের লোকদেরই রীতি, আমরা তাদের দেখেই চলি। ছোট্ট শব্দটি নবীর বার্তা থেকে সরে এসে থামে তাদের নিজেদের হাতের কাজে।"
+          },
+          {
+            "en": "As-Sa'di points it at a third thing: their circumstances and blessings. Being now rich and now poor was, they said, the custom of the ancients, mere turns of time, neither trials nor gifts from Allah. What follows from that view is taken up at 26:138. Set side by side, the three explanations cover the message, the deeds and the fortunes of 'Ad. Hud had tied each of them to Allah: he was sent by Him (26:125), they must fear Him (26:131), and He had supplied them (26:132). These links are our observation, not a commentator's.",
+            "bn": "সা'দীর ব্যাখ্যায় ইশারা যায় তৃতীয় দিকে: তাদের অবস্থা আর নিয়ামতের দিকে। তাদের কথা ছিল, কখনো ধনী হওয়া, কখনো গরিব হওয়া, এ তো আগের লোকদেরও রীতি। এ শুধু কালের পালাবদল, আল্লাহর পরীক্ষাও নয়, দানও নয়। এ ভাবনা কোথায় নিয়ে যায়, তা আছে ২৬:১৩৮ আয়াতের লেখায়। তিনটি ব্যাখ্যা পাশাপাশি রাখলে তাতে ‘আদের কাছে আসা বার্তা, তাদের কাজ আর তাদের ভাগ্য, সবই এসে যায়। হূদ (আঃ) প্রতিটিকে জুড়েছিলেন আল্লাহর সঙ্গে: তিনি আল্লাহর পাঠানো রাসূল (২৬:১২৫), ভয় করতে হবে আল্লাহকে (২৬:১৩১), আর সব দিয়েছেন আল্লাহই (২৬:১৩২)। এই যোগসূত্রগুলো আমাদের চোখে পড়া, কোনো তাফসীরকারের কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Cases for Custom",
+          "bn": "রীতি অর্থের পক্ষে দুই যুক্তি"
+        },
+        "p": [
+          {
+            "en": "Two scholars say why they lean to khuluq, and their reasons differ. At-Tabari calls it the nearer of the two to being correct and argues from the scene. 'Ad had been reproached for the buildings they raised, for seizing people as tyrants do, and for thanking their Lord so little. People reproached for what they do answer about what they do: they were copying the way of the nations before them and following in their tracks. He finds further support in the next verse, and the reflection on 26:138 follows that argument.",
+            "bn": "খুলুক পাঠের দিকে কেন ঝুঁকেছেন, দুজন আলিম তা বলেছেন, আর দুজনের যুক্তি দুরকম। তাবারীর মতে দুই পাঠের মধ্যে এটিই সঠিক হওয়ার বেশি কাছাকাছি, আর তাঁর যুক্তি আসে ঘটনার দৃশ্য থেকে। ‘আদকে তিরস্কার করা হয়েছিল তাদের তোলা দালানের জন্য, জালিমের মতো মানুষকে পাকড়াও করার জন্য, আর রবের প্রতি এত কম শুকরিয়ার জন্য। কাজের জন্য যাদের তিরস্কার করা হয়, তারা জবাবও দেয় কাজ নিয়েই: আমরা তো আগের জাতিগুলোর পথ অনুকরণ করছি, তাদের পায়ের ছাপ ধরে চলছি। পরের আয়াতেও তিনি এর সমর্থন পান। সেই যুক্তির আলোচনা আছে ২৬:১৩৮ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Muhammad ibn Yazid, as an-Nahhas reports in al-Qurtubi, argued from a habit of speech. He knew the sense of falsehood for khalq, but inclined to the other reading because it contains praise of their fathers. Most of what the Qur'an describes of such people, he said, is their praising of their fathers, and their saying: we found our fathers upon a way. Those words stand in 43:22, and the reflection there weighs them. One scholar listened to the charge that came before the sentence, the other to how people like these usually talk.",
+            "bn": "কুরতুবীর তাফসীরে নাহহাস জানান, মুহাম্মাদ ইবন ইয়াযীদ যুক্তি দিয়েছেন কথার অভ্যাস থেকে। খালক পাঠে মিথ্যার অর্থ তাঁর জানা ছিল, তবু তিনি ঝুঁকেছেন অন্য পাঠের দিকে। কারণ তাতে তাদের বাপ-দাদার প্রশংসা আছে। তাঁর কথা, কুরআন এমন লোকদের যে বর্ণনা দেয়, তার বেশির ভাগ জুড়ে আছে বাপ-দাদার প্রশংসা আর তাদের এই উক্তি: আমরা আমাদের বাপ-দাদাকে এক পথের উপর পেয়েছি। কথাটি আছে ৪৩:২২ আয়াতে, সেখানকার লেখায় তা যাচাই করে দেখা হয়েছে। একজন কান দিয়েছেন আগের অভিযোগের দিকে, অন্যজন এমন লোকেরা সাধারণত কীভাবে কথা বলে তার দিকে।"
+          },
+          {
+            "en": "A preference is not a dismissal. Al-Qurtubi and al-Baghawi give both readings with their reciters and declare for neither, and Ibn Kathir explains each in turn on this verse. This reflection takes no side between them. What can be said is that the two fit one scene. A people corrected by a prophet could say that his words were an old invention, and could say that their deeds were an old custom. Either way, age was made to do the work that an argument should have done.",
+            "bn": "একটিকে এগিয়ে রাখা মানে অন্যটিকে ফেলে দেওয়া নয়। কুরতুবী ও বাগাভী দুটি পাঠই কারীদের নামসহ উল্লেখ করেন, কোনোটির পক্ষে রায় দেন না। এ আয়াতে ইবন কাসীরও একে একে দুটিরই ব্যাখ্যা করেন। এ লেখাও কোনো পক্ষ নিচ্ছে না। এটুকু বলা যায়, দুটি অর্থই একই দৃশ্যে খাপ খায়। নবীর সংশোধনের মুখে একটা জাতি বলতে পারে, তোমার কথা পুরোনো দিনের বানানো। আবার বলতে পারে, আমাদের কাজ পুরোনো দিনের রীতি। যেভাবেই বলুক, যুক্তির যা করার কথা ছিল, সেই কাজ তারা চাপিয়ে দিল পুরোনো হওয়ার উপর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Old Were the Ancients",
+          "bn": "আগের লোক বলতে কারা"
+        },
+        "p": [
+          {
+            "en": "Who were these ancients? No commentary read here names a people or a generation. At-Tabari says the nations before them. Ibn Kathir says the first ones, their fathers and grandfathers, and has 'Ad add: we follow them and walk behind them. Al-Baghawi says only: those before us. The word gathers a crowd and gives it no faces. That suited the speakers, since a crowd without names cannot be asked what it knew, or whether it was right. That last point is a reflection of ours, not theirs.",
+            "bn": "এই আগের লোকেরা কারা? এখানে পড়া কোনো তাফসীরেই নির্দিষ্ট জাতি বা প্রজন্মের নাম নেই। তাবারী বলেন, তাদের আগের জাতিগুলো। ইবন কাসীর বলেন, প্রথম যুগের মানুষ, তাদের বাপ-দাদারা। ‘আদের মুখে তিনি আরও যোগ করেন: আমরা তাদের অনুসারী, তাদের পেছন পেছন চলি। বাগাভী শুধু বলেন, আমাদের আগের লোকেরা। শব্দটা একদল মানুষকে জড়ো করে, কিন্তু কারও মুখ দেখায় না। বক্তাদের তাতে সুবিধাই হলো। নামহীন ভিড়কে তো জিজ্ঞেস করা যায় না, তারা কী জানত, ঠিক পথে ছিল কি না। শেষ কথাটা আমাদের নিজেদের ভাবনা, তাফসীরকারদের নয়।"
+          },
+          {
+            "en": "The Qur'an says more about the past behind 'Ad than they did. In 7:69 Hud (AS) tells them to remember when Allah made them successors after the people of Nuh (AS), and 46:21 says that warners had passed before Hud and after him. So the past they called as a witness held a prophet's warning as well as old customs. Near its end this same surah says of the revelation that it is in the scriptures of the ancients, zubur al-awwalin (26:196). Antiquity was never theirs alone.",
+            "bn": "‘আদের পেছনের অতীত নিয়ে কুরআন তাদের চেয়ে বেশি কিছু বলে। ৭:৬৯ আয়াতে হূদ (আঃ) তাদের মনে করিয়ে দেন, নূহ (আঃ)-এর জাতির পর আল্লাহ তাদের স্থলাভিষিক্ত করেছিলেন। ৪৬:২১ আয়াত জানায়, হূদ (আঃ)-এর আগেও সতর্ককারীরা এসেছেন, পরেও এসেছেন। তাহলে যে অতীতকে তারা সাক্ষী মানল, তাতে শুধু পুরোনো রীতি ছিল না, এক নবীর সতর্কবাণীও ছিল। এই সূরারই শেষ দিকে ওহী সম্পর্কে বলা হয়েছে, তা আছে পূর্ববর্তীদের কিতাবে, যুবুরুল আওয়ালীন (২৬:১৯৬)। প্রাচীনতা কখনোই শুধু তাদের একার ছিল না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Same Word, Praised",
+          "bn": "একই শব্দ যখন প্রশংসায়"
+        },
+        "p": [
+          {
+            "en": "To show what khuluq means, an-Nahhas brings a saying of the Prophet ﷺ: its gist is that faith is most complete in the believer whose khuluq is best. At-Tirmidhi records it from Abu Hurayrah (RA) as the opening of a longer report (1162) and grades it hasan sahih; its wording is given in the reflection on 2:228. It explains a word and is not about 'Ad. No commentary read here ties a hadith or an occasion of revelation to this verse itself.",
+            "bn": "খুলুক শব্দের অর্থ বোঝাতে নাহহাস নবী ﷺ-এর একটি হাদীস আনেন। তার সারকথা, যে মুমিনের খুলুক সবচেয়ে সুন্দর, ঈমানও তারই সবচেয়ে পূর্ণ। তিরমিযী এটি আবু হুরায়রা (রাঃ) থেকে একটি দীর্ঘতর বর্ণনার শুরুতে এনেছেন (১১৬২), আর একে হাসান সহীহ বলেছেন। হাদীসের ভাষ্য আছে ২:২২৮ আয়াতের লেখায়। হাদীসটি একটি শব্দের অর্থ খুলে দেয়, ‘আদ জাতির প্রসঙ্গে বলা নয়। আর এ আয়াতের সঙ্গে সরাসরি কোনো হাদীস বা নাযিলের কোনো ঘটনা এখানে পড়া কোনো তাফসীর জোড়েনি।"
+          },
+          {
+            "en": "An-Nahhas explains best in khuluq as best in way and custom, and in what a person's affairs run upon in obedience to Allah. He adds that someone of pleasing khuluq who is a wrongdoer (fajir) is not made more complete in faith by it than an ill-tempered person who is not. So khuluq here is more than charm. Beside 'Ad's sentence, read as custom, this is striking: they named a way of life so as to place it beyond question, while in the hadith a believer's way of life is the very thing being measured.",
+            "bn": "নাহহাসের ব্যাখ্যায় সুন্দরতম খুলুক মানে সুন্দরতম পথ ও রীতি, আর আল্লাহর আনুগত্যে মানুষের সব কাজ যে ধারায় চলে তার সৌন্দর্য। তিনি আরও বলেন, কারও ব্যবহার সুন্দর অথচ সে পাপাচারী (ফাজির), আর কারও মেজাজ কড়া কিন্তু সে পাপাচারী নয়। শুধু ব্যবহারের জোরে প্রথমজনের ঈমান দ্বিতীয়জনের চেয়ে পূর্ণ হয়ে যায় না। তাই খুলুক এখানে মিষ্টি ব্যবহারের চেয়ে বড় কিছু। রীতি অর্থে নেওয়া ‘আদের কথার পাশে রাখলে তফাতটা চোখে পড়ে। তারা জীবনধারার নাম নিয়েছিল তাকে প্রশ্নের বাইরে রাখতে। আর হাদীসে মুমিনের জীবনধারাটাই মাপা হচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Old Is Not an Answer",
+          "bn": "পুরোনো হওয়াটা জবাব নয়"
+        },
+        "p": [
+          {
+            "en": "This must be said plainly. The verse reports what 'Ad said to Hud (AS). It licenses nothing against any living person or community, and it is no verdict on anyone's ancestors or on people who love old ways. Nor does it call a custom wrong because it is old. The reflection on 5:104 shows when following forefathers is praised, and that on 2:170 shows what the Qur'an asks of any inheritance: understanding and guidance. Age alone proves a practice neither true nor false.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। হূদ (আঃ)-কে ‘আদ জাতি কী বলেছিল, আয়াতটি তা-ই জানায়। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। কারও পূর্বপুরুষ নিয়ে, কিংবা যারা পুরোনো রীতি ভালোবাসে তাদের নিয়েও এটি কোনো রায় নয়। পুরোনো বলেই কোনো রীতি ভুল, আয়াত এমন কথাও বলে না। বাপ-দাদার অনুসরণ কখন প্রশংসার, তা আছে ৫:১০৪ আয়াতের লেখায়। আর উত্তরাধিকারের কাছে কুরআন কী চায়, তা আছে ২:১৭০ আয়াতের লেখায়: বুঝ আর হিদায়াত। শুধু বয়স দিয়ে কোনো রীতি সত্যও হয় না, মিথ্যাও হয় না।"
+          },
+          {
+            "en": "The reader may know both replies at close range. A friend mentions a sharp tongue, an unpaid debt, a boast, and the first answer that comes is that everyone does it, or that this is the usual sermon. Both may be true, and neither touches what was said. Hud's people were asked about their building, their violence and their thanks, and they answered about the calendar. The next time a fault is named, try leaving age and numbers out of the reply, and see what remains to be said.",
+            "bn": "দুই রকম জবাবই হয়তো পাঠকের খুব কাছ থেকে চেনা। বন্ধু বলল কড়া কথার কথা, শোধ না করা ঋণের কথা, কিংবা একটু বড়াইয়ের কথা। সঙ্গে সঙ্গে মুখে আসে, এ তো সবাই করে। নয়তো, সেই পুরোনো ওয়াজ আবার শুরু হলো। দুটোই সত্যি হতে পারে, কিন্তু যে কথাটা বলা হলো, কোনোটাই তা ছোঁয় না। হূদ (আঃ)-এর জাতিকে বলা হয়েছিল তাদের দালান, জুলুম আর শুকরিয়া নিয়ে। তারা জবাব দিল কত কালের পুরোনো, তা নিয়ে। এরপর কেউ দোষ ধরিয়ে দিলে জবাব থেকে 'পুরোনো' আর 'সবাই' কথা দুটি বাদ দিয়ে দেখুন। তারপর বলার মতো কী বাকি থাকে?"
+          }
+        ]
+      }
+    ]
+  },
   "26:138": {
     "sections": [
       {

@@ -78841,6 +78841,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Let the plants and trees you pass remind you that creation already bows to Allah, and take your own place among those who prostrate, willingly and with your heart present.",
     "lessonBn": "চলার পথের গাছপালা আপনাকে মনে করিয়ে দিক, সৃষ্টিজগৎ আগে থেকেই আল্লাহর সামনে নত। সিজদাকারীদের মাঝে আপনিও নিজের জায়গাটি নিন, খুশি মনে, অন্তর হাজির রেখে।"
+  },
+  "26:137": {
+    "reflectionEn": "Hud (AS) had named what his people did: they built to be admired, they struck like tyrants, they gave little thanks for their blessings. Their answer came in five words: this is nothing but the khuluq of the ancients. In one recitation it is a defence: we only do what people before us did. In the other it is an accusation: your warning is only an old invention. Both replies leave the same gap. Neither stops to ask whether Hud might be right. I know that gap from the inside. When someone names a fault of mine, I reach for how common it is, or how often I have heard such talk. The label comes quickly, and it spares me the question. What if I stayed with the question first?",
+    "reflectionBn": "হূদ (আঃ) তাঁর জাতির কাজগুলোর নাম ধরে বলেছিলেন: লোক দেখানোর জন্য দালান তোলা, জালিমের মতো আঘাত করা, আর এত কিছু পেয়েও অল্প শুকরিয়া করা। জবাব এল পাঁচ শব্দে: এ তো আগের লোকদের খুলুক ছাড়া আর কিছু নয়। এক কিরাআতে কথাটা আত্মপক্ষ সমর্থন: আগের লোকেরা যা করত, আমরাও তা-ই করি। অন্য কিরাআতে তা উল্টো অভিযোগ: তোমার সতর্কবাণী পুরোনো দিনের বানানো কথা। দুই জবাবেই একটা ফাঁক থেকে যায়। হূদ (আঃ) ঠিক বলছেন কি না, সেই প্রশ্নের সামনে কোনো জবাবই থামে না। এই ফাঁক আমার নিজেরও চেনা। কেউ আমার দোষ ধরিয়ে দিলে আমি বলি, এ তো সবাই করে। কিংবা ভাবি, এমন কথা কত শুনেছি। একটা নাম লাগিয়ে দিলেই প্রশ্নটা থেকে বাঁচা যায়। আগে যদি প্রশ্নটার সামনেই একটু দাঁড়াতাম?",
+    "pointsEn": [
+      "Which of my habits do I defend mainly by saying that people have always done it?",
+      "When someone last pointed out a fault of mine, did I answer what they said, or only describe the kind of talk it was?",
+      "Is there advice I call old-fashioned because I do not want to find out whether it is true?",
+      "Which custom handed down to me have I looked at closely and found good, and have I thanked Allah for it?",
+      "What habit of mine would I be sorry to see the next generation inherit?"
+    ],
+    "pointsBn": [
+      "আমার কোন অভ্যাসের পক্ষে মূল যুক্তি শুধু এটুকুই যে মানুষ বরাবর এমন করে এসেছে?",
+      "শেষবার কেউ যখন আমার দোষ ধরিয়ে দিল, আমি কি তার কথার জবাব দিয়েছিলাম, নাকি শুধু বলেছিলাম এ কোন ধরনের কথা?",
+      "এমন কোনো উপদেশ কি আছে, যা সত্য কি না জানতে চাই না বলেই আমি তাকে সেকেলে বলে সরিয়ে রাখি?",
+      "উত্তরাধিকারে পাওয়া কোন রীতি আমি ভালো করে যাচাই করে সুন্দর পেয়েছি? তার জন্য কি আল্লাহর শুকরিয়া আদায় করেছি?",
+      "আমার কোন অভ্যাস পরের প্রজন্মের হাতে পৌঁছালে আমার খারাপ লাগবে?"
+    ],
+    "lessonEn": "Calling a thing old settles nothing. When someone names what you do, answer whether it is right before you answer how long people have done it.",
+    "lessonBn": "কোনো কিছুকে পুরোনো বললেই তার মীমাংসা হয় না। কেউ আপনার কাজ নিয়ে কথা তুললে মানুষ কত দিন ধরে তা করছে সে কথা পরে, আগে দেখুন কাজটা ঠিক কি না।"
   }
 };
 
