@@ -9595,6 +9595,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:90": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Group Came, Another Sat",
+          "bn": "একদল এল, আরেক দল বসে রইল"
+        },
+        "p": [
+          {
+            "en": "Two verbs carry this verse. Wa ja'a: and there came. Wa qa'ada: and there sat. The verses before it spoke of men of wealth who asked to be left behind, in 9:86, and then of the Messenger ﷺ and the believers who gave their wealth and their lives, in 9:88. Now the passage turns to the a'rab, the people of the desert. Ibn Kathir describes those who came as clans of the Arabs from around Madinah, who explained to the Messenger ﷺ how weak they were and how unable to go out.",
+            "bn": "দুটি ক্রিয়ার উপর এ আয়াত দাঁড়িয়ে আছে। ওয়া জাআ: আর এল। ওয়া কাআদা: আর বসে রইল। এর আগে ৯:৮৬ আয়াতে ছিল সেই সচ্ছল লোকদের কথা, যারা পেছনে থাকার অনুমতি চেয়েছিল। ৯:৮৮ আয়াতে ছিল রাসূল ﷺ ও মুমিনদের কথা, যাঁরা নিজেদের মাল ও জান দিয়েছিলেন। এবার কথা ঘুরল আ'রাব, অর্থাৎ মরুবাসীদের দিকে। ইবন কাসীরের বর্ণনায়, যারা এসেছিল তারা মদীনার আশপাশের আরব গোত্রের লোক। তারা রাসূল ﷺ-এর কাছে নিজেদের দুর্বলতা আর বের হতে না পারার কথা খুলে বলেছিল।"
+          },
+          {
+            "en": "They came li-yu'dhana lahum, so that they would be given leave, and at-Tabari completes the thought: leave to stay behind. The second group stayed away. At-Tabari says they sat back from coming to the Messenger ﷺ and from striving with him. Ma'arif al-Qur'an finds here two kinds of people among the bedouins: those who visited and asked to be excused, and those who did not even take the trouble. Yet the verse gives the first group a name that kept the commentators busy, because it can be heard in two opposite ways.",
+            "bn": "তারা এসেছিল লিইউ'যানা লাহুম, যেন তাদের অনুমতি দেওয়া হয়। তাবারী কথাটা পুরো করে দেন: পেছনে থেকে যাওয়ার অনুমতি। দ্বিতীয় দলটি এলই না। তাবারী বলেন, তারা রাসূল ﷺ-এর কাছে আসা থেকেও বসে রইল, তাঁর সঙ্গে জিহাদে যাওয়া থেকেও। মাআরিফুল কুরআন এখানে বেদুইনদের মধ্যে দুই রকম মানুষ দেখতে পায়। একদল এসে ছাড় চেয়েছিল, আরেক দল সেই কষ্টটুকুও করেনি। তবে প্রথম দলকে আয়াত যে নামে ডেকেছে, তা নিয়ে তাফসীরকারেরা অনেক আলোচনা করেছেন। কারণ শব্দটি দুই বিপরীত অর্থে শোনা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Dhal, Doubled or Light",
+          "bn": "যাল হরফে তাশদীদ আছে কি নেই"
+        },
+        "p": [
+          {
+            "en": "The name is al-mu'adhdhirun, with the letter dhal doubled. Al-Baghawi reports that Ya'qub and Mujahid read it without the doubling, al-mu'dhirun, and that the other readers doubled it. Al-Qurtubi gives the lighter reading from al-A'raj, ad-Dahhak and Ibn 'Abbas (RA) too. Both commentators explain it through an Arab proverb, qad a'dhara man andhara: whoever warned you beforehand has gone to the full length of an excuse. On this reading, al-Baghawi says, the people who came did their utmost in presenting an excuse.",
+            "bn": "নামটি হলো আল-মুআযযিরূন, যাল হরফে তাশদীদসহ। বাগাভী জানান, ইয়াকুব ও মুজাহিদ তাশদীদ ছাড়া পড়েছেন, আল-মু'যিরূন, আর বাকি কারীরা পড়েছেন তাশদীদ দিয়ে। কুরতুবী হালকা পাঠটি আ'রাজ, দাহহাক ও ইবন আব্বাস (রাঃ) থেকেও উল্লেখ করেন। দুই তাফসীরকারই আরবদের এক প্রবাদ দিয়ে শব্দটি বোঝান, কাদ আ'যারা মান আনযারা: যে আগে থেকে সাবধান করে দিয়েছে, ওজরের দিক থেকে সে কোনো ফাঁক রাখেনি। বাগাভীর কথায়, এ পাঠে যারা এসেছিল তারা ওজর পেশ করতে সাধ্যের সবটুকু করেছিল।"
+          },
+          {
+            "en": "The doubled form is harder. At-Tabari lets a questioner raise the problem: in Arabic a mu'adhdhir is someone who goes slack in a matter and does not do it thoroughly, while these people, the questioner says, tried hard to find a way to go and could not. At-Tabari answers that the word is really al-mu'tadhirun, those who offer excuses. The ta' stood beside the dhal and merged into it, just as yatadhakkarun becomes yadhdhakkarun. Al-Farra', quoted by al-Baghawi, explains the form in the same way.",
+            "bn": "তাশদীদসহ শব্দটি একটু কঠিন। তাবারী এক প্রশ্নকারীর মুখে সমস্যাটা তুলে ধরেন। আরবীতে মুআযযির বলে তাকে, যে কোনো কাজে ঢিলেমি করে, পুরোপুরি করে না। অথচ প্রশ্নকারীর মতে এরা যাওয়ার উপায় খুঁজতে খুব চেষ্টা করেছিল, পায়নি। তাবারীর জবাব হলো, শব্দটি আসলে আল-মু'তাযিরূন, মানে যারা ওজর পেশ করে। তা হরফটি যালের পাশে ছিল বলে তার সঙ্গে মিশে গেছে, যেমন ইয়াতাযাক্কারূন থেকে হয় ইয়াযযাক্কারূন। বাগাভীর উদ্ধৃতিতে ফাররাও শব্দরূপটির একই ব্যাখ্যা দেন।"
+          },
+          {
+            "en": "Not every grammarian agreed. Al-Qurtubi relays, through an-Nahhas, the view of Abu al-'Abbas Muhammad ibn Yazid that the original cannot be al-mu'tadhirun, and that the merging is not allowed because it would leave the word ambiguous. So the doubled form keeps two meanings open, and al-Qurtubi sets out both. The mu'adhdhir may be a person in the right, who truly has an excuse. Or he may be a person in the wrong, who offers an excuse when he has none.",
+            "bn": "সব ব্যাকরণবিদ এতে একমত হননি। কুরতুবী নাহহাসের সূত্রে আবুল আব্বাস মুহাম্মাদ ইবন ইয়াযীদের মত তুলে ধরেন: মূল শব্দ আল-মু'তাযিরূন হতে পারে না, আর হরফ মেলানোও এখানে চলে না, কারণ তাতে অর্থ ঘোলাটে হয়ে যায়। ফলে তাশদীদের পাঠে দুটি অর্থই খোলা থাকে, কুরতুবী দুটিই সাজিয়ে দেন। মুআযযির হতে পারে সত্যপক্ষের মানুষ, যার সত্যিই ওজর আছে। আবার হতে পারে এমন কেউ, যার ওজর নেই, তবু ওজর দেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard as Honest People",
+          "bn": "যাঁরা তাদের সত্যবাদী ধরেছেন"
+        },
+        "p": [
+          {
+            "en": "Ibn 'Abbas (RA), in ad-Dahhak's report, read the lighter form and said: they are ahl al-'udhr, the people of excuse. At-Tabari gives this with its chain, and gives the same reading and the same words from Mujahid, through Humayd. In al-Baghawi and al-Qurtubi, Ibn 'Abbas (RA) says a little more: they are the ones who stayed behind for an excuse, with the leave of the Prophet ﷺ. The Muyassar follows this line: they came explaining that they were weak and had no power to go out on the campaign.",
+            "bn": "দাহহাকের বর্ণনায় ইবন আব্বাস (রাঃ) হালকা পাঠটি পড়তেন আর বলতেন: তারা আহলুল উযর, ওজরওয়ালা মানুষ। তাবারী সনদসহ এটি এনেছেন। হুমাইদের সূত্রে মুজাহিদ থেকেও তিনি একই পাঠ ও একই কথা এনেছেন। বাগাভী ও কুরতুবীর তাফসীরে ইবন আব্বাস (রাঃ)-এর কথা আরেকটু খোলাসা: তারা সেই লোক, যারা ওজরের কারণে নবী ﷺ-এর অনুমতি নিয়ে পেছনে থেকে গিয়েছিল। মুয়াসসারও এ পথেই চলে: তারা এসে জানিয়েছিল যে তারা দুর্বল, অভিযানে বের হওয়ার সামর্থ্য তাদের নেই।"
+          },
+          {
+            "en": "Ibn Kathir calls this the clearer meaning, and he argues from the words that come next. After the first group the verse says: and those who lied to Allah and His Messenger sat. That means, he says, that others among the bedouins sat back from coming to offer an excuse. The lying is pinned on those who stayed away. He also reports the opposite view, with the names of those who held it, and then says again that the first is clearer, and Allah knows best.",
+            "bn": "ইবন কাসীরের মতে এ অর্থই বেশি স্পষ্ট। তাঁর যুক্তি আয়াতের পরের কথাটুকু। প্রথম দলের পর আয়াত বলছে: আর যারা আল্লাহ ও তাঁর রাসূলের কাছে মিথ্যা বলেছিল, তারা বসে রইল। তিনি বলেন, এর মানে বেদুইনদের অন্য একদল ওজর জানাতে আসা থেকেও বসে ছিল। মিথ্যার দায় তাহলে পড়ছে যারা আসেনি তাদের উপর। উল্টো মতটিও তিনি নামসহ উল্লেখ করেন। তারপর আবার বলেন, প্রথমটিই বেশি স্পষ্ট, আর আল্লাহই ভালো জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Heard as Hollow Excuses",
+          "bn": "যাঁরা ওজরকে ফাঁপা ধরেছেন"
+        },
+        "p": [
+          {
+            "en": "Others heard blame in the word. At-Tabari reports from Qatada: they excused themselves with lies. From Mujahid, this time through Ibn Jurayj, he reports that they were some men of Banu Ghifar who came and offered excuses, and Allah did not excuse them. So Mujahid's name stands on both sides, by two different routes. Ibn Kathir adds al-Hasan to this second view. He also lists Ibn Ishaq under it, although he has just quoted a report of Ibn Ishaq's in support of the first.",
+            "bn": "অন্যরা শব্দটিতে নিন্দা শুনেছেন। তাবারী কাতাদা থেকে আনেন: তারা মিথ্যা বলে ওজর দেখিয়েছিল। মুজাহিদ থেকে, এবার ইবন জুরাইজের সূত্রে, তিনি আনেন যে এরা বনু গিফারের কিছু লোক, যারা এসে ওজর পেশ করেছিল, কিন্তু আল্লাহ তাদের ওজর মানেননি। মুজাহিদের নাম তাই দুই পক্ষেই আছে, দুই আলাদা সূত্রে। ইবন কাসীর এই দ্বিতীয় মতে হাসানের নামও যোগ করেন। ইবন ইসহাককেও তিনি এখানে রাখেন, অথচ একটু আগেই প্রথম মতের পক্ষে তাঁর এক বর্ণনা এনেছেন।"
+          },
+          {
+            "en": "Al-Qurtubi preserves an argument for this side from Isma'il ibn Ishaq. The flow of the passage shows that they are blamed and have no excuse, he said, because they came to be given leave; had they been weak, or sick, or without anything to spend, they would not have needed to ask. Those are the very people 9:91 clears. Abu 'Amr ibn al-'Ala', in al-Baghawi, holds that both groups did wrong: one laboured to produce a false excuse, and the other did not trouble to produce any, and sat back in boldness against Allah.",
+            "bn": "এ পক্ষের একটি যুক্তি কুরতুবী ইসমাঈল ইবন ইসহাকের নামে সংরক্ষণ করেছেন। তাঁর কথা হলো, আলোচনার ধারাই বলে দেয় তারা নিন্দিত, তাদের কোনো ওজর নেই। কারণ তারা এসেছিল অনুমতি নিতে। দুর্বল, অসুস্থ বা খরচের সামর্থ্যহীন হলে তাদের অনুমতি চাওয়ার দরকারই হতো না। ৯:৯১ আয়াত ঠিক এই মানুষদেরই দায়মুক্ত করে। বাগাভীর তাফসীরে আবূ আমর ইবনুল আলা বলেন, দুই দলই অন্যায় করেছিল। একদল কষ্ট করে মিথ্যা ওজর বানিয়েছিল। আরেক দল সেই কষ্টেও যায়নি, আল্লাহর সামনে দুঃসাহস দেখিয়ে বসে ছিল।"
+          },
+          {
+            "en": "As-Sa'di allows both. He first takes the word to mean people who were careless and fell short about going out: rough in manner and without shame, and yet they did come, because of the weak faith they had. Then he gives the other possibility: they had a real excuse and came so that the Prophet ﷺ would excuse them, as was his habit with anyone who truly had an excuse. Even the harsher of his two readings leaves them something: what faith they had brought them to the door.",
+            "bn": "সা'দী দুটি অর্থেরই জায়গা রাখেন। প্রথমে তিনি শব্দটির অর্থ ধরেন এমন লোক, যারা বের হওয়ার ব্যাপারে গাফিলতি করেছিল, কমতি রেখেছিল। তারা ছিল রুক্ষ, লজ্জাহীন, তবু এসেছিল, কারণ তাদের মধ্যে দুর্বল হলেও ঈমান ছিল। এরপর তিনি অন্য সম্ভাবনাটি বলেন: তাদের সত্যিই ওজর ছিল, তারা এসেছিল যেন নবী ﷺ তাদের ছাড় দেন। আর যার ওজর আছে তাকে ছাড় দেওয়াই ছিল তাঁর অভ্যাস। সা'দীর কঠিন ব্যাখ্যাটিতেও তাদের পক্ষে কিছু থেকে যায়। যেটুকু ঈমান ছিল, সেটুকুই তাদের দরজা পর্যন্ত এনেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ghifar, Named and Prayed For",
+          "bn": "গিফার গোত্র, আর নবীজির দোয়া"
+        },
+        "p": [
+          {
+            "en": "Who were they? The reports differ, and none comes with a grading. Ibn Ishaq says, as something that reached him, that they were some men of Banu Ghifar, among them Khufaf ibn Ima' (RA). Ad-Dahhak, in al-Baghawi, says they were the clan of 'Amir ibn at-Tufayl, who feared that the bedouins of Tayyi' would raid their wives, children and animals if they left. In al-Qurtubi's version the Prophet ﷺ excuses them. Ma'arif al-Qur'an brings a report from Jabir (RA) that links the verse to the time when al-Jadd ibn Qays was given leave; the reflection on 9:49 speaks of him.",
+            "bn": "তারা কারা ছিল? বর্ণনাগুলো এক নয়, কোনোটির সঙ্গে মান উল্লেখও নেই। ইবন ইসহাক বলেন, তাঁর কাছে পৌঁছেছে যে এরা বনু গিফারের কিছু লোক, তাঁদের একজন খুফাফ ইবন ঈমা (রাঃ)। বাগাভীর তাফসীরে দাহহাক বলেন, এরা আমির ইবন তুফাইলের গোষ্ঠী। তাদের ভয় ছিল, তারা বেরিয়ে গেলে তাঈ গোত্রের বেদুইনরা তাদের স্ত্রী, সন্তান আর পশুর উপর হামলা করবে। কুরতুবীর বর্ণনায় নবী ﷺ তাদের ওজর মেনে নেন। মাআরিফুল কুরআন জাবির (রাঃ)-এর এক বর্ণনা আনে, যা আয়াতটিকে জাদ্দ ইবন কাইসের ছাড় পাওয়ার সময়ের সঙ্গে মেলায়। তার কথা আছে ৯:৪৯ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ghifar's name must not turn into a reproach. Sahih al-Bukhari (3514) has a general narration, which none of the commentaries read here attaches to this verse. From Abu Hurayrah (RA): The Prophet (ﷺ) said, \"May Allah save the tribe of Aslam, and may Allah forgive the tribe of Ghifar!\" In Arabic the prayer echoes the name: Ghifar, ghafara. If the harsher reading is right, some men of the tribe once came with a poor excuse. The tribe itself is remembered with the Prophet's ﷺ prayer that Allah forgive it.",
+            "bn": "গিফারের নাম যেন খোঁটা হয়ে না দাঁড়ায়। সহীহ বুখারীতে (৩৫১৪) একটি সাধারণ হাদীস আছে, এখানে পড়া কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে জোড়েনি। আবূ হুরাইরা (রাঃ) বর্ণনা করেন, নবী ﷺ বলেছেন: \"আসলাম গোত্রকে আল্লাহ নিরাপদ রাখুন, আর গিফার গোত্রকে আল্লাহ ক্ষমা করুন!\" (আমাদের অনুবাদ)। আরবীতে দোয়াটি গোত্রের নামের সঙ্গেই মিলে যায়: গিফার, গাফারা। কঠিন ব্যাখ্যাটি ঠিক হলে, এ গোত্রের কিছু লোক একবার দুর্বল ওজর নিয়ে এসেছিল। কিন্তু গোটা গোত্রের স্মৃতির সঙ্গে জড়িয়ে আছে নবী ﷺ-এর এই মাগফিরাতের দোয়া।"
+          },
+          {
+            "en": "Khufaf (RA) has his own place in al-Bukhari (4160). A young widow with small children and nothing to cook stopped 'Umar ibn al-Khattab (RA) on the way to the market. She said she was the daughter of Khufaf ibn Ima' al-Ghifari, and that her father had been at al-Hudaybiyah with the Prophet ﷺ. 'Umar (RA) welcomed her as near kin, loaded a strong camel with food, money and clothes, and put its rope in her hand. When a man said it was too much, he answered that he had seen her father and brother besiege a fort until they took it.",
+            "bn": "খুফাফ (রাঃ)-এর কথা বুখারীতেও আছে (৪১৬০)। ছোট ছোট সন্তান নিয়ে এক তরুণী বিধবা, ঘরে রান্না করার মতো কিছু নেই। বাজারের পথে তিনি উমর ইবনুল খাত্তাব (রাঃ)-কে থামালেন। বললেন, তিনি খুফাফ ইবন ঈমা আল-গিফারীর মেয়ে, তাঁর বাবা নবী ﷺ-এর সঙ্গে হুদাইবিয়ায় ছিলেন। উমর (রাঃ) তাঁকে কাছের আত্মীয়ের মতো স্বাগত জানালেন। একটি শক্ত উটে খাবার, টাকা আর কাপড় চাপিয়ে তার রশি তাঁর হাতে তুলে দিলেন। একজন বলল, বেশি দিয়ে ফেললেন। উমর জবাব দিলেন, এ মেয়ের বাবা আর ভাইকে তিনি একটি দুর্গ ঘেরাও করে জয় করতে দেখেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Lie Older Than the Campaign",
+          "bn": "যে মিথ্যা অভিযানেরও আগের"
+        },
+        "p": [
+          {
+            "en": "Wa qa'ada lladhina kadhabu llaha wa rasulah: and those who lied to Allah and His Messenger sat. If they stayed at home and said nothing, where was the lie? Al-Qurtubi answers that it was their saying, we are believers. As-Sa'di says they lied in claiming faith, since faith called for going out and they did not act on it. On this reading the lie was told before the army was ever called. The day of the call only showed what stood behind the claim.",
+            "bn": "ওয়া কাআদাল্লাযীনা কাযাবুল্লাহা ওয়া রাসূলাহ: আর যারা আল্লাহ ও তাঁর রাসূলের কাছে মিথ্যা বলেছিল তারা বসে রইল। ঘরে বসে থেকে যারা কিছুই বলেনি, তাদের মিথ্যাটা কোথায়? কুরতুবীর জবাব, মিথ্যা ছিল তাদের এই কথা: আমরা মুমিন। সা'দী বলেন, তারা ঈমানের দাবিতেই মিথ্যা বলেছিল। কারণ সে ঈমান বের হওয়ার দাবি রাখে, আর তারা সে অনুযায়ী কাজ করেনি। এ ব্যাখ্যায় মিথ্যাটা বলা হয়েছিল বাহিনীর ডাক আসারও আগে। ডাকের দিন শুধু বোঝা গেল, দাবির পেছনে কী ছিল।"
+          },
+          {
+            "en": "At-Tabari words it differently: they spoke falsehood and offered false excuses. In Ibn Kathir they did not come to excuse themselves at all, and the Muyassar says they sat without giving any excuse, out of boldness towards the Messenger ﷺ. Al-Baghawi calls them the hypocrites. One thing in the wording deserves a pause, and this is our own reflection: Allah is named first among those who were lied to. Words about faith are spoken to people, but they are heard by Him, and no silence afterwards takes them back.",
+            "bn": "তাবারীর কথাটা একটু আলাদা: তারা মিথ্যা বলেছিল, মিথ্যা ওজরও দেখিয়েছিল। ইবন কাসীরের তাফসীরে তারা ওজর জানাতেই আসেনি। মুয়াসসার বলে, তারা কোনো ওজর না দেখিয়েই বসে ছিল, রাসূল ﷺ-এর সামনে দুঃসাহস করে। বাগাভী তাদের মুনাফিক বলেন। শব্দের বিন্যাসে একটা জিনিস থেমে দেখার মতো, এটা আমাদের নিজেদের ভাবনা। যাঁদের কাছে মিথ্যা বলা হয়েছিল, তাঁদের মধ্যে আল্লাহর নাম আগে। ঈমানের কথা আমরা মানুষের সামনে বলি, কিন্তু শোনেন তিনি। পরে চুপ করে থাকলেও সে কথা ফিরিয়ে নেওয়া যায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Only Those Among Them",
+          "bn": "শুধু তাদের মধ্যে যারা"
+        },
+        "p": [
+          {
+            "en": "Sa-yusibu lladhina kafaru minhum 'adhabun alim: a painful punishment will strike those among them who disbelieved. The small word minhum, among them, narrows the warning. Ma'arif al-Qur'an hears a hint in it that some of them offered their excuse out of natural laziness and not out of disbelief or hypocrisy, and that the punishment of the disbelievers was not for them. At-Tabari says whom it does reach: those of them who denied the oneness of Allah and the prophethood of Muhammad ﷺ. As-Sa'di places it in this world and the Hereafter.",
+            "bn": "সাইউসীবুল্লাযীনা কাফারূ মিনহুম আযাবুন আলীম: তাদের মধ্যে যারা কুফরী করেছে, কষ্টদায়ক শাস্তি তাদের ধরবে। ছোট্ট শব্দ মিনহুম, 'তাদের মধ্যে', সতর্কবাণীর সীমা টেনে দেয়। মাআরিফুল কুরআন এতে একটা ইশারা পায়: কারও কারও ওজরের পেছনে ছিল স্বভাবের আলসেমি, কুফর বা নিফাক নয়, তাই কাফিরদের সেই শাস্তি তাদের জন্য নয়। কাদের জন্য, তাবারী তা বলেন: তাদের মধ্যে যারা আল্লাহর একত্ব আর মুহাম্মাদ ﷺ-এর নবুওয়াত অস্বীকার করেছে। সা'দী এ শাস্তিকে দুনিয়া ও আখিরাত দুই জায়গাতেই রাখেন।"
+          },
+          {
+            "en": "So even in its warning the verse separates one person from another, and the sorting is done by Allah. The verses around it keep doing the same. 9:91 and 9:92 clear the weak, the sick, the poor and those who wept for want of a mount. 9:99 speaks of desert people who believe in Allah and the Last Day and give in order to draw near to Him. The word a'rab in this verse tells us where these men lived. It is not a charge against them; see the reflection on 9:97.",
+            "bn": "সতর্ক করার মুহূর্তেও আয়াত তাই মানুষে মানুষে তফাত করে, আর সেই বাছাই করেন আল্লাহ। আশপাশের আয়াতগুলোও একই কাজ করে চলে। ৯:৯১ ও ৯:৯২ আয়াত দায়মুক্ত করে দুর্বল, অসুস্থ ও গরিবদের, আর তাদের, যারা বাহন না পেয়ে কেঁদেছিল। ৯:৯৯ বলে এমন মরুবাসীদের কথা, যারা আল্লাহ ও শেষ দিনে ঈমান রাখে এবং তাঁর নৈকট্য পেতে দান করে। এ আয়াতে আ'রাব শব্দটি জানায় মানুষগুলো কোথায় থাকত। এটা তাদের বিরুদ্ধে কোনো অভিযোগ নয়। ৯:৯৭ আয়াতের আলোচনা দেখুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Cannot, or Would Rather Not",
+          "bn": "পারছি না, নাকি চাইছি না"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of certain desert people in the Prophet's ﷺ time. It licenses nothing against any living person or community, bedouin and rural people included, and it lets no one call another a liar or a hypocrite. It is not a call to fight. Nor is it aimed at people with real excuses today. Someone who is ill, poor, worn out or caring for a relative owes us no proof. 9:91 has already spoken for them, and the commentators themselves did not agree that the people who came here were lying.",
+            "bn": "এ আয়াত নবী ﷺ-এর সময়ের কিছু মরুবাসীর কথা বলে। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না, বেদুইন বা গ্রামের মানুষের বিরুদ্ধেও নয়। কাউকে মিথ্যাবাদী বা মুনাফিক ডাকার সুযোগও দেয় না। এটি লড়াইয়ের ডাক নয়। আজ যাদের সত্যিকার ওজর আছে, এ আয়াত তাদের দিকে তাক করা নয়। যিনি অসুস্থ, অভাবী, ক্লান্ত বা আপনজনের সেবায় আটকা, আমাদের কাছে তাঁর কোনো প্রমাণ দেওয়ার দায় নেই। ৯:৯১ আগেই তাঁদের হয়ে কথা বলে দিয়েছে। আর এখানে যারা এসেছিল তারা যে মিথ্যা বলছিল, তাফসীরকারেরাও তাতে একমত নন।"
+          },
+          {
+            "en": "That disagreement teaches something, and here the reflection is ours. From outside, a true excuse and a hollow one can look alike: the same journey, the same request, the same words. If careful scholars with the verse before them left the question open, I can leave my neighbour's excuse open too. As-Sa'di said it was the Prophet's ﷺ habit to excuse whoever had an excuse, and the reflection on 9:95 tells how he accepted what people showed him and left what they hid to Allah.",
+            "bn": "এই মতভেদ থেকেও শেখার আছে, আর এ ভাবনাটুকু আমাদের নিজেদের। বাইরে থেকে খাঁটি ওজর আর ফাঁপা ওজর দেখতে একই রকম: একই পথ পাড়ি দেওয়া, একই আবদার, একই কথা। আয়াত সামনে রেখেও সতর্ক আলেমরা যদি প্রশ্নটা খোলা রাখেন, তাহলে প্রতিবেশীর ওজরের বেলায় আমিও তা খোলা রাখতে পারি। সা'দী বলেছেন, যার ওজর আছে তাকে ছাড় দেওয়া ছিল নবী ﷺ-এর অভ্যাস। ৯:৯৫ আয়াতের আলোচনায় আছে, মানুষ যা দেখাত তিনি তা গ্রহণ করতেন, আর যা লুকাত তা আল্লাহর উপর ছেড়ে দিতেন।"
+          },
+          {
+            "en": "My own excuse is different, because I can look inside it. 75:14 and 75:15 say that a person is a witness against himself, even if he puts forward his excuses. So before I ask to be let off a promise, a visit to a parent or a good deed I keep delaying, I can ask which it is: I cannot, or I would rather not. If I cannot, I can say so without shame. If I would rather not, I can admit that too, to Allah first. What I should fear is the chair of the second group, who neither went nor came.",
+            "bn": "নিজের ওজরের ব্যাপারটা আলাদা, কারণ তার ভেতরটা আমি দেখতে পাই। ৭৫:১৪ ও ৭৫:১৫ বলে, মানুষ নিজেই নিজের সাক্ষী, যতই সে ওজর পেশ করুক। তাই কোনো ওয়াদা, মা-বাবাকে দেখতে যাওয়া বা বারবার পিছিয়ে দেওয়া কোনো নেক কাজ থেকে ছাড় চাওয়ার আগে নিজেকে জিজ্ঞেস করতে পারি: পারছি না, নাকি চাইছি না? না পারলে লজ্জা ছাড়াই বলা যায়। না চাইলে সেটাও স্বীকার করা যায়, সবার আগে আল্লাহর কাছে। ভয় পাওয়ার মতো হলো দ্বিতীয় দলের সেই বসে থাকা, যারা যায়ওনি, আসেওনি।"
+          }
+        ]
+      }
+    ]
+  },
   "9:91": {
     "sections": [
       {

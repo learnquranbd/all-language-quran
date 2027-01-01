@@ -74723,6 +74723,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Being spared is not the same as getting away; take the time you have been given as a chance to turn back, not as proof that the matter is closed.",
     "lessonBn": "রেহাই পাওয়া আর পার পেয়ে যাওয়া এক কথা নয়। হাতে যে সময় পেয়েছেন, তাকে ফিরে আসার সুযোগ ভাবুন, হিসাব চুকে যাওয়ার প্রমাণ ভাববেন না।"
+  },
+  "9:90": {
+    "reflectionEn": "When the call came, some desert people made the journey to ask if they could stay behind. Others did not come at all. They had said they believed, and now they simply sat at home. Those who came may have had a good reason or a poor one; I cannot see into them, nor do I need to. But I can see into myself. I know the difference between I cannot and I do not want to, even when I use the same words for both. And I know the third way, the quiet one, where I say nothing and hope no one notices that I am missing. Allah was told too, when I said I believed. What would it cost me to come forward today with the plain truth?",
+    "reflectionBn": "ডাক এল। মরুভূমির কিছু মানুষ পথ পাড়ি দিয়ে এসে জানতে চাইল, তারা থেকে যেতে পারে কি না। আরেক দল এলই না। মুখে বলেছিল ঈমান এনেছি, অথচ সময় এলে চুপচাপ ঘরে বসে রইল। যারা এসেছিল তাদের কারণ খাঁটি ছিল, নাকি দুর্বল, তা আমি দেখতে পাই না, দেখার দরকারও নেই। কিন্তু নিজের ভেতরটা তো দেখতে পাই। 'পারছি না' আর 'ইচ্ছে করছে না', এ দুইয়ের তফাত আমি জানি, মুখে একই কথা বললেও জানি। তৃতীয় পথটাও চিনি, নীরব পথ: কিছুই বলি না, শুধু আশা করি আমার না থাকাটা কারও চোখে পড়বে না। ঈমানের কথা যখন বলেছিলাম, তখন তো আল্লাহকেও বলেছিলাম। আজ সোজা সত্যটা নিয়ে সামনে আসতে আমার কতটুকুই বা লাগবে?",
+    "pointsEn": [
+      "Which duty have I been asking to be let off, and is my honest reason that I cannot, or that I would rather not?",
+      "Where have I gone quiet, neither doing what I promised nor telling anyone that I will not?",
+      "What have I claimed about my faith that an ordinary week of mine would not support?",
+      "When someone gives me a reason that sounds thin, can I accept it kindly and leave the rest to Allah?",
+      "If I do have a real limit, what keeps me from saying so openly and without shame?"
+    ],
+    "pointsBn": [
+      "কোন দায়িত্ব থেকে আমি ছাড় চেয়ে আসছি? আসল কারণ কি এই যে আমি পারি না, নাকি করতে মন চায় না?",
+      "কোথায় আমি চুপ মেরে গেছি, কথা রাখিনি, আবার রাখব না সেটাও কাউকে জানাইনি?",
+      "নিজের ঈমান নিয়ে এমন কী দাবি করেছি, আমার সাধারণ একটা সপ্তাহ যার সাক্ষ্য দেবে না?",
+      "কারও দেওয়া কারণ দুর্বল শোনালে আমি কি নরম মনে তা মেনে নিয়ে বাকিটা আল্লাহর উপর ছেড়ে দিতে পারি?",
+      "সত্যিই যদি আমার কোনো অপারগতা থাকে, লজ্জা না করে খোলাখুলি বলতে বাধা কোথায়?"
+    ],
+    "lessonEn": "If you cannot do what is asked, come and say so truthfully; if you only do not want to, admit it. Do not hide in silence, and leave other people's excuses to Allah.",
+    "lessonBn": "যা চাওয়া হয়েছে তা না পারলে এসে সত্যিটা বলুন, আর শুধু ইচ্ছে না থাকলে সেটাও স্বীকার করুন। নীরবতার আড়ালে লুকাবেন না, আর অন্যের ওজর আল্লাহর উপর ছেড়ে দিন।"
   }
 };
 
