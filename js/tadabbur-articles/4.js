@@ -12355,6 +12355,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:117": {
+    "sections": [
+      {
+        "h": {
+          "en": "Two Denials, One Breath",
+          "bn": "এক নিঃশ্বাসে দুই অস্বীকৃতি"
+        },
+        "p": [
+          {
+            "en": "In yad'una min dunihi illa inathan, wa in yad'una illa shaytanan marida: they call, besides Him, on none but females, and they call on none but a rebellious devil. The Arabic builds twice on one frame. Al-Qurtubi explains that in here is a negative with the sense of ma, not. So each half says: nothing, except this. Read quickly, the two halves seem to clash, since each claims to name the only thing called upon. The commentators read them as two layers: what the worshippers faced, and whom they served by facing it.",
+            "bn": "ইন ইয়াদঊনা মিন দূনিহী ইল্লা ইনাসা, ওয়া ইন ইয়াদঊনা ইল্লা শাইতানাম মারীদা: তাঁকে ছেড়ে তারা ডাকে কেবল কিছু নারীকে, আর ডাকে কেবল এক অবাধ্য শয়তানকে। আরবিতে একই ছাঁচ দুবার গড়া। কুরতুবী বুঝিয়ে দেন, এখানকার ইন শব্দটি না-বাচক, অর্থ মা, অর্থাৎ 'না'। তাই দুই অংশেরই কথা হলো: আর কিছু নয়, শুধু এটাই। তাড়াহুড়ো করে পড়লে দুটিতে বিরোধ লাগে, কারণ দুটিই বলছে ডাকা হয় একমাত্র একে। তাফসীরকারেরা একে পড়েন দুই স্তরে: উপাসকেরা কার দিকে মুখ করেছিল, আর তা করে আসলে কার গোলামি করছিল।"
+          },
+          {
+            "en": "The verse follows 4:116, the warning against associating partners with Allah, which has its own reflection. Al-Qurtubi and al-Baghawi say that 4:117 came down about the people of Makkah, who worshipped idols. At-Tabari ties it further back, to 4:115: those who oppose the Messenger and follow a way other than the believers' call on nothing but this. Ma'arif al-Qur'an, commenting on 4:116 to 4:122 together, sees the surah turning here from other opponents to the pagans and what they believed.",
+            "bn": "আয়াতটি এসেছে ৪:১১৬-এর পরেই, যেখানে আল্লাহর সঙ্গে শরিক করার ব্যাপারে সতর্ক করা হয়েছে। সে আয়াতের আলাদা আলোচনা আছে। কুরতুবী ও বাগাভী বলেন, ৪:১১৭ নাযিল হয়েছে মক্কার লোকদের ব্যাপারে, যারা মূর্তিপূজা করত। তাবারী একে জোড়েন আরও পেছনে, ৪:১১৫-এর সঙ্গে: যারা রাসূলের বিরোধিতা করে আর মুমিনদের পথ ছেড়ে অন্য পথে চলে, তারা এ ছাড়া আর কিছুকে ডাকে না। মাআরিফুল কুরআন ৪:১১৬ থেকে ৪:১২২ একসঙ্গে আলোচনা করে। তার মতে সূরাটি এখানে অন্য বিরোধীদের কথা শেষ করে মুশরিক ও তাদের বিশ্বাসের দিকে ফিরেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Calling, and Who Deserves It",
+          "bn": "ডাকা, আর ডাকের হকদার"
+        },
+        "p": [
+          {
+            "en": "The verb repeated in both halves is yad'una, they call. Al-Baghawi glosses it as they worship, and brings his proof from 40:60. There Allah says, call upon Me, and the same verse goes on to speak of those too proud for My worship. What began as calling is named worship before the sentence ends. Al-Muyassar also writes: the associators worship nothing besides Allah except idols that neither benefit nor harm. At-Tabari keeps the word call and adds what the call contained, for they called these things gods and lords.",
+            "bn": "দুই অংশেই ক্রিয়া একটাই: ইয়াদঊনা, তারা ডাকে। বাগাভী এর অর্থ করেন 'তারা ইবাদত করে', আর দলিল আনেন ৪০:৬০ থেকে। সেখানে আল্লাহ বলেন, আমাকে ডাকো। তারপর একই আয়াতে বলেন তাদের কথা, যারা অহংকারে তাঁর ইবাদত থেকে মুখ ফেরায়। শুরুতে যা ছিল ডাকা, কথা শেষ হওয়ার আগেই তার নাম হলো ইবাদত। মুয়াসসারও লেখে, মুশরিকেরা আল্লাহকে ছেড়ে এমন কিছু মূর্তিরই ইবাদত করে যা উপকারও করে না, ক্ষতিও করে না। তাবারী 'ডাকা' শব্দটিই রাখেন, সঙ্গে জানান সেই ডাকে কী ছিল: এগুলোকে তারা ডাকত উপাস্য ও রব বলে।"
+          },
+          {
+            "en": "This is why the verse is not about every use of the voice. A child calls its mother and a patient calls a doctor, and nobody has worshipped anyone. The calling meant here is the kind that treats its object as a god. The reflections on 7:194 and 16:20 follow the same verb through other passages. What 4:117 adds is a question of its own: it has the caller look at what is standing there, and then at what is standing behind it.",
+            "bn": "তাই মুখের সব ডাক এ আয়াতের বিষয় নয়। শিশু মাকে ডাকে, রোগী ডাকে ডাক্তারকে, তাতে কারও ইবাদত হয় না। এখানে সেই ডাকের কথা, যা সামনের জিনিসটাকে উপাস্য বানিয়ে ফেলে। ৭:১৯৪ ও ১৬:২০-এর আলোচনায় এই একই ক্রিয়া অন্য জায়গাগুলোতে অনুসরণ করা হয়েছে। ৪:১১৭ যোগ করে নিজের একটা প্রশ্ন। যে ডাকছে তাকে সে দেখতে বলে সামনে কী দাঁড়িয়ে আছে, তারপর তার পেছনে কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Five Answers About One Noun",
+          "bn": "এক শব্দের পাঁচ জবাব"
+        },
+        "p": [
+          {
+            "en": "Inathan is the plural of untha, a female. Who or what are they? At-Tabari lists five answers, grouped here in our own order. The first: al-Lat, al-'Uzza and Manat, called females because the associators gave them female names. He has this from Abu Malik, who says all of them are feminine, from as-Suddi, and from Ibn Zayd, who adds Yasaf and Na'ila. A second answer, close to it, comes from al-Hasan. Every tribe of the Arabs had an idol that it called the female of Banu so-and-so, and the verse used their own word.",
+            "bn": "ইনাস শব্দটি উনসা-র বহুবচন, উনসা মানে নারী। এরা কারা, বা কী? তাবারী পাঁচটি জবাব দেন, এখানে সেগুলো সাজানো হলো আমাদের মতো করে। প্রথমটি: লাত, উযযা ও মানাত। মুশরিকেরা মেয়েদের নামে এদের নাম রেখেছিল বলেই এদের নারী বলা হলো। কথাটি তিনি আনেন আবু মালিক থেকে, যিনি বলেন এর সবগুলোই স্ত্রীবাচক। আরও আনেন সুদ্দী থেকে, আর ইবন যায়দ থেকে, যিনি ইয়াসাফ ও নাইলার নামও যোগ করেন। এর কাছাকাছি আরেকটি জবাব হাসানের। আরবের প্রতিটি গোত্রের একটা করে মূর্তি ছিল, তারা তাকে বলত 'অমুক গোত্রের নারী'। আয়াতটি তাদের মুখের শব্দটাই তুলে নিয়েছে।"
+          },
+          {
+            "en": "The third answer is that females means lifeless things. At-Tabari carries it from Ibn 'Abbas (RA), who said dead, from Qatada, who said dead, with no spirit in it, and from al-Hasan again: anything dead without a spirit, a dry piece of wood or a dry stone. Al-Qurtubi explains how the language allows this. Arabic speaks of stones with the same feminine verb it uses for a woman: the stones please me, the woman pleases me. Ibn Kathir passes on al-Hasan's words as well, and calls the report strange.",
+            "bn": "তৃতীয় জবাব, নারী বলতে এখানে নিষ্প্রাণ জিনিস। তাবারী এটি আনেন ইবন আব্বাস (রাঃ) থেকে, যিনি বলেন 'মৃত'। কাতাদা বলেন, মৃত, যার ভেতরে রূহ নেই। হাসান থেকেও এ কথা আছে: রূহহীন প্রতিটি মৃত জিনিস, শুকনো কাঠ বা শুকনো পাথর। ভাষায় এটা কীভাবে চলে, কুরতুবী তা দেখান। আরবিতে পাথরের জন্য যে স্ত্রীবাচক ক্রিয়া আসে, নারীর জন্যও সেটাই আসে: পাথরগুলো আমার ভালো লাগে, মহিলাটিকে আমার ভালো লাগে। হাসানের কথাটি ইবন কাসীরও উল্লেখ করেন, তবে বর্ণনাটিকে বলেন গরীব, অর্থাৎ অপরিচিত ধরনের।"
+          },
+          {
+            "en": "The fourth answer is the angels. Ad-Dahhak says the associators claimed that the angels were Allah's daughters. In Ibn Kathir's fuller version they said: we worship them only so that they bring us nearer to Allah. Then they made images in the shape of girls and said that these resembled the daughters of Allah whom they worshipped. The fifth answer is simply idols. At-Tabari has it from Mujahid, and Ibn Kathir has it from 'A'isha (RA), then names Abu Salamah, 'Urwah, Mujahid, as-Suddi and others as saying something similar.",
+            "bn": "চতুর্থ জবাব, ফেরেশতারা। দাহহাক বলেন, মুশরিকদের দাবি ছিল ফেরেশতারা আল্লাহর কন্যা। ইবন কাসীরের লম্বা বর্ণনায় তারা বলত, আমরা এদের ইবাদত করি শুধু এজন্য যে এরা আমাদের আল্লাহর কাছে পৌঁছে দেবে। তারপর তারা মেয়েদের আকারে মূর্তি গড়ল আর বলল, এগুলো আল্লাহর সেই কন্যাদের মতো, যাদের আমরা ইবাদত করি। পঞ্চম জবাব সোজাসুজি: মূর্তি। তাবারী এটি আনেন মুজাহিদ থেকে, আর ইবন কাসীর আনেন আয়েশা (রাঃ) থেকে। এরপর তিনি জানান, আবু সালামা, উরওয়া, মুজাহিদ, সুদ্দী ও আরও কয়েকজন থেকেও এমন কথা এসেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Taking Females at Face Value",
+          "bn": "সবচেয়ে চেনা অর্থটাই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari does not leave the list unweighed. He first fixes the word itself: inathan, the plural of untha, as it stands in the copies of the Qur'an that Muslims hold and as the authorities agree in reciting it. Then he prefers the reading that the verse means the gods which the Arab associators worshipped and called by female names, such as al-Lat, al-'Uzza, Na'ila and Manat. His reason is plain: in Arabic the most evident sense of females is what is known as feminine, and a word should be taken in its best-known sense.",
+            "bn": "তাবারী তালিকা দিয়েই থেমে যান না, ওজনও করেন। আগে শব্দটি স্থির করেন: ইনাস, উনসা-র বহুবচন। মুসলমানদের মুসহাফে এভাবেই আছে, আর নির্ভরযোগ্য ক্বারীরা একমত হয়ে এভাবেই পড়েন। তারপর তিনি যে মতটিকে এগিয়ে রাখেন তা হলো, আয়াতে সেই উপাস্যদের কথা বলা হয়েছে, আরবের মুশরিকেরা যাদের ইবাদত করত আর মেয়েদের নামে ডাকত। যেমন লাত, উযযা, নাইলা ও মানাত। কারণটা সহজ। আরবি ভাষায় নারী বলতে সবচেয়ে স্পষ্টভাবে বোঝায় যা স্ত্রীবাচক বলে পরিচিত, আর শব্দকে তার সবচেয়ে চেনা অর্থেই নেওয়া উচিত।"
+          },
+          {
+            "en": "Al-Baghawi says that idols, called by female names, is the view of most commentators, and then records the other two: lifeless things, and angels. Ibn Kathir remarks that ad-Dahhak's explanation resembles other verses, and he quotes 53:19 to 53:23 and 43:19, where the associators make the angels female. The answers can stand close together, since one carved figure could have a woman's name, no life, and a story about angels attached to it. That last remark is our own.",
+            "bn": "বাগাভী বলেন, মেয়েলি নামের মূর্তি, এটাই অধিকাংশ তাফসীরকারের মত। এরপর তিনি বাকি দুটিও লিখে রাখেন: নিষ্প্রাণ জিনিস, আর ফেরেশতা। ইবন কাসীর লক্ষ করেন, দাহহাকের ব্যাখ্যাটি অন্য কিছু আয়াতের সঙ্গে মেলে। তিনি ৫৩:১৯ থেকে ৫৩:২৩ আর ৪৩:১৯ উদ্ধৃত করেন, যেখানে মুশরিকেরা ফেরেশতাদের নারী বানিয়েছে। জবাবগুলো পাশাপাশি থাকতেও পারে। একই খোদাই করা মূর্তির মেয়েলি নাম থাকতে পারে, প্রাণ না থাকতে পারে, আবার ফেরেশতা নিয়ে একটা গল্পও জুড়ে থাকতে পারে। শেষ কথাটি আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Here Against Women",
+          "bn": "নারীর বিরুদ্ধে কিছুই নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly: the verse says nothing low about women. It reports what some people called on, and the word females belongs to the naming they themselves had done. At-Tabari, al-Qurtubi and al-Baghawi do add, while explaining the rebuke, a remark that ranks the female beneath the male. It is their explanation and not the wording of the verse, and at-Tabari presses it against the idolaters as something they themselves believed: they bowed to what they held to be low.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার: এ আয়াতে নারীকে ছোট করে কিছুই বলা হয়নি। কিছু লোক কাকে ডাকত, আয়াত সেই খবর দেয়। 'নারী' শব্দটা এসেছে তাদের নিজেদের রাখা নাম থেকে। তবে তিরস্কারটি বোঝাতে গিয়ে তাবারী, কুরতুবী ও বাগাভী এমন একটি মন্তব্য যোগ করেছেন, যাতে নারীকে পুরুষের নিচে রাখা হয়। এটি তাঁদের ব্যাখ্যা, আয়াতের শব্দ নয়। তাবারী একে মূর্তিপূজারিদের বিরুদ্ধে দাঁড় করান তাদেরই বিশ্বাস হিসেবে: যাকে তারা নিজেরাই তুচ্ছ ভাবত, তার সামনেই মাথা নোয়াত।"
+          },
+          {
+            "en": "The Qur'an's own word on women stands a few verses away. In 4:124, whoever does righteous deeds, male or female, while being a believer, enters the Garden and is not wronged by so much as the speck on a date-stone. And 16:58 describes the man whose face darkens at the news of a daughter; the reflection on that verse shows where the blame falls. So whoever uses 4:117 to belittle a girl, a wife or a mother has taken up the idolaters' contempt and laid it at the Qur'an's door.",
+            "bn": "নারী সম্পর্কে কুরআনের নিজের কথা আছে কয়েক আয়াত পরেই। ৪:১২৪-এ বলা হয়েছে, পুরুষ হোক বা নারী, ঈমানদার অবস্থায় যে নেক আমল করবে সে জান্নাতে যাবে, খেজুরের আঁটির বিন্দুটুকু পরিমাণও তার উপর জুলুম হবে না। আর ১৬:৫৮ আঁকে সেই লোকের ছবি, মেয়ে হওয়ার খবরে যার মুখ কালো হয়ে যায়। দোষটা কার, সে আয়াতের আলোচনায় তা দেখানো হয়েছে। কাজেই ৪:১১৭ দেখিয়ে কেউ যদি কোনো মেয়ে, স্ত্রী বা মাকে হেয় করে, সে আসলে মূর্তিপূজারিদের অবজ্ঞাটাই তুলে নিয়ে কুরআনের নামে চালাচ্ছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Names Could Not Give",
+          "bn": "নাম যা দিতে পারেনি"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di turns from the names to the things that wore them. Allah has told us in various places of His Book, he writes, that they do not create or provide, and do not ward off harm from their worshippers or even from themselves. They cannot help themselves against anyone who means them ill, and they have no hearing, no sight and no hearts. He then asks how something of that description can be worshipped, while sincere devotion is withheld from Him who has the most beautiful names and the highest attributes.",
+            "bn": "সা'দী নাম থেকে চোখ সরিয়ে তাকান সেই জিনিসগুলোর দিকে, যাদের গায়ে নামগুলো বসানো। তিনি লেখেন, আল্লাহ তাঁর কিতাবের নানা জায়গায় জানিয়েছেন, এরা সৃষ্টি করে না, রিযিক দেয় না, উপাসকদের কাছ থেকে কোনো ক্ষতি ঠেকাতে পারে না, এমনকি নিজেদের থেকেও না। কেউ এদের অনিষ্ট করতে চাইলে এরা নিজেদের সাহায্য করতে পারে না। এদের কান নেই, চোখ নেই, হৃদয়ও নেই। তারপর তাঁর প্রশ্ন, এমন জিনিসের ইবাদত হয় কীভাবে, আর যাঁর আছে সবচেয়ে সুন্দর নাম ও সর্বোচ্চ গুণাবলি, তাঁর জন্য ইখলাস বাদ পড়ে কীভাবে?"
+          },
+          {
+            "en": "There are names on both sides of his question. On one side people chose a name and hung it on a stone, and the stone stayed what it was. The reflection on 53:23 takes up that verse's own phrase for this, names that you and your fathers have named. On the other side are names that nobody had to invent, because what they describe is true: as-Sa'di goes on to mercy, kindness, generosity, creating and governing alone.",
+            "bn": "তাঁর প্রশ্নের দুই দিকেই নাম আছে। একদিকে মানুষ একটা নাম বেছে পাথরের গায়ে ঝুলিয়ে দিয়েছে, পাথর যা ছিল তা-ই থেকে গেছে। ৫৩:২৩ এদের বলে এমন নাম, যা তোমরা আর তোমাদের বাপ-দাদারা রেখেছ। সে আয়াতের আলোচনায় কথাটি ধরা হয়েছে। অন্যদিকে এমন সব নাম, যা কাউকে বানাতে হয়নি, কারণ নামে যা আছে তা সত্য। সা'দী একে একে বলেন রহমত, দয়া ও অনুগ্রহের কথা, আর একাই সৃষ্টি ও পরিচালনা করার কথা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Stood Behind the Statue",
+          "bn": "মূর্তির আড়ালে কে ছিল"
+        },
+        "p": [
+          {
+            "en": "Now the second half: and they call on none but a rebellious devil. Some early reports place a devil at the idol itself. Ibn Kathir carries from Ubayy ibn Ka'b (RA), through Ibn Abi Hatim, the saying that with every idol there is a female jinn. Al-Baghawi and al-Qurtubi say that each had a devil who would appear to its keepers and soothsayers and speak to them. These are sayings about the unseen, not traced in these books to the Prophet ﷺ, so they are mentioned here and nothing is built on them.",
+            "bn": "এবার দ্বিতীয় অংশ: আর তারা ডাকে কেবল এক অবাধ্য শয়তানকে। শুরুর যুগের কিছু বর্ণনায় শয়তানকে দেখানো হয়েছে একেবারে মূর্তির সঙ্গেই। ইবন কাসীর ইবন আবী হাতিমের সূত্রে উবাই ইবন কা'ব (রাঃ)-এর কথা আনেন, প্রতিটি মূর্তির সঙ্গে একটি নারী জিন থাকে। বাগাভী ও কুরতুবী বলেন, প্রতিটির সঙ্গে এক শয়তান ছিল, যে তার সেবায়েত ও গণকদের সামনে দেখা দিত আর কথা বলত। এসব গায়েবের বিষয়ে বলা কথা, আর এই কিতাবগুলোতে তা নবী ﷺ পর্যন্ত পৌঁছানো হয়নি। তাই এখানে শুধু উল্লেখ করা হলো, এর উপর কিছু দাঁড় করানো হলো না।"
+          },
+          {
+            "en": "The explanation that the commentators share needs no apparition. Ibn Kathir says that the devil ordered them to do this and made it look good and attractive, so in reality it was Iblis they were worshipping. Al-Qurtubi says that when they obeyed him in what he enticed them to, they had worshipped him, and al-Baghawi gives the same reason. As-Sa'di writes that their worship was only in its outward form for the idols. Ibn Kathir quotes 36:60, do not worship the devil; the reflection there explains how obedience can become worship.",
+            "bn": "যে ব্যাখ্যায় তাফসীরকারেরা এক জায়গায় মেলেন, তাতে কারও দেখা দেওয়ার দরকার পড়ে না। ইবন কাসীর বলেন, শয়তানই তাদের এ কাজের হুকুম দিয়েছে, কাজটিকে তাদের চোখে সুন্দর ও আকর্ষণীয় করেছে। তাই আসলে তারা ইবাদত করছিল ইবলীসেরই। কুরতুবীর কথায়, সে যা ফুসলিয়েছে তাতে তার কথা মানা মানেই তার ইবাদত করা। বাগাভীও একই কারণ দেখান। সা'দী লেখেন, মূর্তির জন্য তাদের ইবাদত ছিল কেবল বাইরের চেহারায়। ইবন কাসীর ৩৬:৬০ উদ্ধৃত করেন, তোমরা শয়তানের ইবাদত করো না। আনুগত্য কীভাবে ইবাদত হয়ে যায়, তা সেখানকার আলোচনায় আছে।"
+          },
+          {
+            "en": "He then adds a scene from the Day of Resurrection. In 34:40 the angels are asked whether these people used to worship them, and in 34:41 they answer: glory be to You, You are our Protector, not they; rather, they used to worship the jinn, and most of them believed in them. Set beside ad-Dahhak's reading, the answer is striking. People said that they were honouring the angels, and the angels themselves decline the honour and say where it really went. The name on the worship and its true address were never the same.",
+            "bn": "এরপর তিনি কিয়ামতের দিনের একটি দৃশ্য জুড়ে দেন। ৩৪:৪০-এ ফেরেশতাদের জিজ্ঞেস করা হয়, এরা কি তোমাদেরই ইবাদত করত? ৩৪:৪১-এ তাঁরা জবাব দেন: আপনি পবিত্র, আমাদের অভিভাবক আপনিই, তারা নয়। তারা বরং জিনদের ইবাদত করত, তাদের অধিকাংশ জিনদের উপরই বিশ্বাস রাখত। দাহহাকের ব্যাখ্যার পাশে রাখলে জবাবটা নাড়া দেয়। লোকেরা বলত, তারা ফেরেশতাদের সম্মান করছে। অথচ ফেরেশতারা নিজেরাই সে সম্মান ফিরিয়ে দিচ্ছেন, আর জানিয়ে দিচ্ছেন তা আসলে গেছে কোথায়। ইবাদতের গায়ে লেখা ছিল এক নাম, পৌঁছেছে অন্য ঠিকানায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Marid, a Branch Without Leaves",
+          "bn": "মারীদ: পাতাঝরা ডালের মতো"
+        },
+        "p": [
+          {
+            "en": "The devil is given one adjective, marid. At-Tabari explains it as rebellious against Allah in what He commanded and what He forbade, and cites Qatada to the same effect. Al-Azhari, quoted by al-Qurtubi, says it is one who has left obedience. Ibn 'Arafah, also there, hears something visible in it: one whose evil has come into the open. People call a tree marda', he says, when its leaves have dropped and its branches show. The same adjective returns in 22:3, of the one who argues about Allah without knowledge and follows every rebellious devil.",
+            "bn": "শয়তানের জন্য এসেছে একটিমাত্র বিশেষণ, মারীদ। তাবারীর ব্যাখ্যায় এর মানে, আল্লাহ যা আদেশ করেছেন আর যা নিষেধ করেছেন, দুটোতেই যে তাঁর বিরুদ্ধে বিদ্রোহ করে। কাতাদা থেকেও তিনি এমন কথা আনেন। কুরতুবীর উদ্ধৃতিতে আযহারী বলেন, যে আনুগত্য থেকে বেরিয়ে গেছে। সেখানেই ইবন আরাফা শব্দটির ভেতরে চোখে দেখার মতো কিছু পান: যার অনিষ্ট প্রকাশ হয়ে পড়েছে। তিনি বলেন, পাতা ঝরে গিয়ে ডালপালা বেরিয়ে পড়লে গাছকে বলা হয় মারদা। একই বিশেষণ ফিরে আসে ২২:৩-এ, সেই লোকের কথায়, যে না জেনে আল্লাহকে নিয়ে তর্ক করে আর প্রতিটি অবাধ্য শয়তানের পিছু নেয়।"
+          },
+          {
+            "en": "Al-Qurtubi and al-Baghawi say that Iblis is meant. As-Sa'di adds what he wants: he is an enemy who seeks their ruin with all that he can manage. Allah put him far from His mercy, so he works to put people far from it too. As-Sa'di closes with the words of 35:6, that he only calls his party to be among the people of the Blaze. The curse upon him and the share he vowed to take come next, and the reflection on 4:118 to 4:120 follows them.",
+            "bn": "কুরতুবী ও বাগাভী বলেন, এখানে উদ্দেশ্য ইবলীস। সে কী চায়, সা'দী তা যোগ করেন। সে তাদের শত্রু, সাধ্যে যা কুলায় সব দিয়ে তাদের ধ্বংস চায়। আল্লাহ তাকে নিজের রহমত থেকে দূরে সরিয়ে দিয়েছেন, তাই মানুষকেও সে সেই রহমত থেকে দূরে সরাতে খাটে। সা'দী শেষ করেন ৩৫:৬-এর কথা দিয়ে: সে তার দলকে ডাকে শুধু এজন্য যে তারা জ্বলন্ত আগুনের বাসিন্দা হোক। তার উপর লা'নত, আর যে ভাগ নেওয়ার কসম সে খেয়েছিল, তা এসেছে এর পরেই। ৪:১১৮ থেকে ৪:১২০-এর আলোচনায় সেসব আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where My Own Call Lands",
+          "bn": "আমার ডাক কোথায় পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith of the Prophet ﷺ to this verse. A general narration about the old names, what to say when an oath by al-Lat and al-'Uzza slips out, is worded in the reflection on 53:19. The verse itself describes idol-worshippers of that time and the devil they obeyed. It licenses nothing against any living person or community, and it gives nobody the right to call a neighbour a worshipper of the devil. What lies in a heart, and how it will be judged, is with Allah.",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস জোড়েনি। পুরোনো নামগুলো নিয়ে একটি সাধারণ বর্ণনা আছে, লাত ও উযযার নামে কসম মুখ ফসকে বেরিয়ে গেলে কী বলতে হবে। তার শব্দগুলো ৫৩:১৯-এর আলোচনায় পাবেন। আয়াতটি বর্ণনা দেয় সে যুগের মূর্তিপূজারিদের, আর যে শয়তানের কথা তারা শুনত তার। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীকে শয়তানের পূজারি বলার অধিকারও কাউকে দেয় না। কার অন্তরে কী আছে, তার বিচার কী হবে, সে আল্লাহর হাতে।"
+          },
+          {
+            "en": "For myself, the verse leaves a habit worth learning: to look twice. When I lean on something, the first look asks what it is, and whether it can hear me or give me anything. The second asks whose advice brought me to it. A horoscope, a lucky number, or a shortcut I know to be wrong may look harmless on the first look and not on the second. Then the repair is short. I can turn round where I stand and call on Allah by a name that is truly His.",
+            "bn": "নিজের জন্য এ আয়াত থেকে একটা অভ্যাস নেওয়া যায়: দুবার তাকানো। কোনো কিছুর উপর ভর দেওয়ার সময় প্রথমবার দেখি জিনিসটা কী, সে কি আমার কথা শুনতে পায়, আমাকে কিছু দিতে পারে? দ্বিতীয়বার দেখি, কার পরামর্শে এখানে এলাম। একটা রাশিফল, একটা 'শুভ' সংখ্যা, কিংবা ভুল জেনেও বেছে নেওয়া কোনো সহজ রাস্তা প্রথম দেখায় নিরীহ লাগতে পারে, দ্বিতীয় দেখায় আর লাগে না। তখন শুধরে নিতে বেশি সময় লাগে না। যেখানে আছি সেখানেই ঘুরে দাঁড়িয়ে আল্লাহকে ডাকতে পারি এমন নামে, যা সত্যিই তাঁর।"
+          }
+        ]
+      }
+    ]
+  },
   "4:118-120": {
     "sections": [
       {

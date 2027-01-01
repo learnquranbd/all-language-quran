@@ -77041,6 +77041,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Answer the truth when it first reaches you, and keep asking Allah to hold your heart firm, for the heart that feels it today is in His hand, not yours.",
     "lessonBn": "সত্য প্রথম যখন আপনার কাছে পৌঁছায়, তখনই সাড়া দিন। আর আল্লাহর কাছে চাইতে থাকুন, তিনি যেন অন্তরকে অটল রাখেন। আজ যে অন্তর সাড়া দিচ্ছে, সেটি তাঁর হাতে, আপনার হাতে নয়।"
+  },
+  "4:117": {
+    "reflectionEn": "They carved a shape, gave it a girl's name, and called on it. The verse looks at that scene twice. First it says what they were calling: things with female names and no life in them. Then it says who was being served all along: a rebellious devil, who needed no statue, because their obedience was enough. Nothing here lowers women; the fault lies with those who gave the names and bowed to them. So I ask myself about the second look. I have no idol on a shelf. But when I am frightened, or want something badly, whose advice do I follow? A call goes somewhere. Let mine go to the One who hears it, and who has no need of a name that I made up.",
+    "reflectionBn": "নিজের হাতে একটা মূর্তি গড়ল, মেয়েদের একটা নাম দিল, তারপর তাকেই ডাকতে লাগল। আয়াতটি এই দৃশ্যের দিকে দুবার তাকায়। প্রথমবার জানায়, তারা কাকে ডাকছিল: মেয়েলি নামের কিছু জিনিস, যার ভেতরে প্রাণ নেই। দ্বিতীয়বার জানায়, আসলে এতদিন কার কথা শোনা হচ্ছিল: এক অবাধ্য শয়তানের। তার কোনো মূর্তির দরকার পড়েনি, তাদের আনুগত্যটুকুই তার জন্য যথেষ্ট ছিল। এখানে নারীকে ছোট করার কিছু নেই। দোষ তাদের, যারা নামগুলো বানিয়েছে আর সেগুলোর সামনে মাথা নুইয়েছে। তাই দ্বিতীয় কথাটা আমি নিজেকে জিজ্ঞেস করি। আমার ঘরের তাকে কোনো মূর্তি নেই। কিন্তু ভয় পেলে, কিংবা কিছু খুব করে চাইলে, আমি কার পরামর্শে চলি? ডাক তো কোথাও না কোথাও পৌঁছায়। আমার ডাক যেন তাঁর কাছেই যায়, যিনি শোনেন, আমার বানানো কোনো নামের যাঁর দরকার নেই।",
+    "pointsEn": [
+      "When fear or need catches me off guard, what do I reach for before I have even thought of Allah?",
+      "Whose suggestion have I been obeying lately while telling myself that it was my own idea?",
+      "Is there something I rely on mainly because of its name, and have never asked what it can really do?",
+      "Do I speak of girls and women in a way that would sit well with the One who created them?",
+      "What is one call, one plain du'a, that I have been putting off and could make tonight?"
+    ],
+    "pointsBn": [
+      "ভয় বা অভাব হঠাৎ চেপে ধরলে আল্লাহর কথা মনে আসার আগেই আমি কীসের দিকে হাত বাড়াই?",
+      "ইদানীং কার কুমন্ত্রণা মেনে চলছি, অথচ নিজেকে বোঝাচ্ছি যে বুদ্ধিটা আমারই?",
+      "এমন কিছু কি আছে যার উপর ভরসা করি শুধু নামের জোরে, সে আসলে কী করতে পারে তা কখনো ভেবে দেখিনি?",
+      "মেয়েদের নিয়ে আমি যেভাবে কথা বলি, তা কি তাঁদের স্রষ্টার সামনে বলার মতো?",
+      "কোন সহজ দু'আটা অনেক দিন ধরে ফেলে রেখেছি, যা আজ রাতেই করা যায়?"
+    ],
+    "lessonEn": "Call on the One who hears and creates: a name people invented can give you nothing, and whoever turns you away from Allah is the one you end up serving.",
+    "lessonBn": "ডাকুন তাঁকেই, যিনি শোনেন ও সৃষ্টি করেন। মানুষের বানানো নাম কিছুই দিতে পারে না, আর যে আপনাকে আল্লাহর দিক থেকে ফেরায়, শেষে গোলামি করা হয় তারই।"
   }
 };
 
