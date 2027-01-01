@@ -10807,6 +10807,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "9:104": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Question Lifts Their Eyes",
+          "bn": "এক প্রশ্নে দৃষ্টি উঠল উপরে"
+        },
+        "p": [
+          {
+            "en": "Alam ya'lamu anna Allaha huwa yaqbalu t-tawbata 'an 'ibadihi: do they not know that it is Allah who accepts repentance from His servants? In 9:102 some people owned their sins. In 9:103 the Messenger ﷺ was told to take a charity from their wealth and to pray over them. Someone watching might have thought the matter was settled there, between them and the Prophet ﷺ. Then comes this verse, sixteen Arabic words that begin with a question, and attention moves to Him who accepts.",
+            "bn": "আলাম ইয়া'লামূ আন্নাল্লাহা হুওয়া ইয়াকবালুত তাওবাতা আন ইবাদিহি: তারা কি জানে না যে আল্লাহই তাঁর বান্দাদের তওবা কবুল করেন? ৯:১০২ আয়াতে কিছু মানুষ নিজেদের গুনাহ মেনে নিয়েছিলেন। ৯:১০৩ আয়াতে রাসূল ﷺ-কে বলা হলো তাঁদের সম্পদ থেকে সদকা নিতে, তাঁদের জন্য দোয়া করতে। যে দেখছিল তার মনে হতে পারত, ব্যাপারটা ওখানেই মিটে গেল, ওই মানুষগুলো আর নবী ﷺ-এর মধ্যে। তারপর এল এ আয়াত। ষোলোটি আরবি শব্দ, শুরুটা প্রশ্ন দিয়ে। নজর এবার ঘুরে গেল তাঁর দিকে, যিনি কবুল করেন।"
+          },
+          {
+            "en": "One verb joins the two. 9:103 opened with khudh, take, said to the Prophet ﷺ. Here the same verb is said of Allah: wa ya'khudhu s-sadaqat, and He takes the charities. Ibn Kathir hears a stirring towards repentance and charity, since each of them, he says, brings sins down and wipes them out. As-Sa'di hears a reminder: have they not known how wide Allah's mercy is, and how His generosity reaches all? On both readings the question is an invitation to come forward.",
+            "bn": "দুটিকে জুড়ে দিয়েছে একটি ক্রিয়া। ৯:১০৩ শুরু হয়েছিল 'খুয' দিয়ে, মানে নিন, কথাটা নবী ﷺ-কে বলা। এখানে সেই ক্রিয়াই এসেছে আল্লাহর ব্যাপারে: ওয়া ইয়া'খুযুস সাদাকাত, আর তিনি সদকা গ্রহণ করেন। ইবন কাসীরের কাছে এ প্রশ্ন তওবা আর সদকার দিকে জাগিয়ে তোলার ডাক। কারণ তাঁর কথায়, দুটির প্রতিটিই গুনাহ ঝরায়, মুছে দেয়। সা'দী শোনেন মনে করিয়ে দেওয়ার সুর: আল্লাহর রহমত কত প্রশস্ত, তাঁর দয়া কত ব্যাপক, তা কি তারা জানেনি? দুজনের কথাতেই প্রশ্নটি আসলে এগিয়ে আসার দাওয়াত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Ears It Was For",
+          "bn": "কথাটা কাদের কানে বলা"
+        },
+        "p": [
+          {
+            "en": "Who are they, in do they not know? At-Tabari answers: the men who had stayed behind from the campaign, tied themselves to the pillars, said they would not be untied until the Messenger of Allah ﷺ untied them, and then asked him to take the charity of their wealth. He also relays another account, from Ibn Zayd. Those who had not repented said of those who had: yesterday they were with us, no one spoke to them or sat with them, so what has happened to them? Allah's answer was this verse.",
+            "bn": "'তারা কি জানে না', এই তারা কারা? তাবারীর জবাব: যাঁরা অভিযানে না গিয়ে থেকে গিয়েছিলেন, নিজেদের খুঁটির সঙ্গে বেঁধেছিলেন, বলেছিলেন রাসূলুল্লাহ ﷺ নিজে না খোলা পর্যন্ত বাঁধন খুলবেন না, তারপর তাঁকে অনুরোধ করেছিলেন তাঁদের সম্পদের সদকা নিতে। ইবন যায়দের কাছ থেকে তিনি আরেক বিবরণও আনেন। যারা তওবা করেনি, তারা তওবাকারীদের নিয়ে বলল: কালও তো এরা আমাদের সঙ্গে ছিল, কেউ এদের সঙ্গে কথা বলত না, বসতও না। এখন এদের কী হলো? আল্লাহর জবাব ছিল এ আয়াত।"
+          },
+          {
+            "en": "Al-Qurtubi puts the second account first and adds its sting: what is this special treatment, given to them and not to us? Then he allows that the pronoun may go back to those who repented. Al-Muyassar includes those who stayed behind and others besides; as-Sa'di names nobody. No grading is given for the account, and we prefer no side. Each gives a listener something. A person who has repented is told whom to look to; a person who resents someone else's pardon is told whose decision it was.",
+            "bn": "কুরতুবী দ্বিতীয় বিবরণটিই আগে আনেন, সঙ্গে তার খোঁচাটুকুও: আমাদের বাদ দিয়ে ওদের জন্য এ কেমন বিশেষ খাতির? তারপর তিনি বলেন, সর্বনামটি তওবাকারীদের দিকেও ফিরতে পারে। মুয়াসসারের কথায় এতে আছে যারা থেকে গিয়েছিল তারা, আরও আছে অন্যরাও। সা'দী কারও কথা নির্দিষ্ট করেন না। বিবরণটির কোনো মান জানানো হয়নি, আমরাও কোনো পক্ষ বেছে নিচ্ছি না। তবে দুই দিক থেকেই শ্রোতার কিছু পাওয়ার আছে। একটিতে তওবাকারী জানতে পারে কার দিকে তাকাতে হবে। অন্যটিতে, অন্যের মাফ পাওয়া যার ভালো লাগে না, সে জানতে পারে ফয়সালাটা কার ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Prophet and No Angel",
+          "bn": "কোনো নবী নন, ফেরেশতাও নন"
+        },
+        "p": [
+          {
+            "en": "The short word huwa, He, carries much of the verse. Al-Qurtubi says it stresses that Allah is alone in these matters. Had the verse said only that Allah accepts repentance, he explains, it might have meant that His Messenger's acceptance counts as acceptance from Him. So the verse makes clear that this is something no prophet and no angel reaches. The word is heard twice: once before He accepts, and again before the two names at the end.",
+            "bn": "ছোট্ট শব্দ 'হুওয়া', মানে তিনিই। আয়াতের অনেকখানি ভার এর উপর। কুরতুবী বলেন, শব্দটি জোর দিয়ে জানায়, এসব ব্যাপারে আল্লাহ একক। আয়াতে যদি শুধু থাকত আল্লাহ তওবা কবুল করেন, তাহলে এমন অর্থও হতে পারত যে তাঁর রাসূলের কবুল করাই তাঁর পক্ষ থেকে কবুল। তাই আয়াত পরিষ্কার করে দিল, এ জায়গায় কোনো নবীও পৌঁছান না, কোনো ফেরেশতাও না। শব্দটি শোনা যায় দুবার: একবার 'কবুল করেন' কথাটির আগে, আরেকবার শেষের দুই নামের আগে।"
+          },
+          {
+            "en": "At-Tabari reads the events the same way. The Prophet ﷺ had not untied the men, and had not taken their charity, until he was given leave, because the matter was Allah's. Whatever he left, released or took, he did by Allah's command. At-Tabari then says what they were meant to learn: to direct their repentance and their charity to Allah, seeking His face alone. The Messenger ﷺ is honoured here: he waits for his Lord's word before he moves.",
+            "bn": "ঘটনাগুলোকেও তাবারী এভাবেই পড়েন। অনুমতি না আসা পর্যন্ত নবী ﷺ তাঁদের বাঁধন খোলেননি, তাঁদের সদকাও নেননি। কারণ ব্যাপারটি তাঁর হাতে ছিল না, ছিল আল্লাহর হাতে। তিনি যা ছেড়েছেন, যাকে মুক্ত করেছেন, যা নিয়েছেন, সবই আল্লাহর আদেশে। তাঁদের কী শেখার ছিল, তাবারী তা-ও বলেন: তওবা আর সদকা দুটোই যেন তাঁরা আল্লাহর দিকে ফেরান, চান শুধু তাঁরই সন্তুষ্টি। এখানে রাসূল ﷺ-এর সম্মানই ফুটে ওঠে। রবের কথা না আসা পর্যন্ত তিনি পা বাড়ান না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Returns in One Breath",
+          "bn": "এক নিঃশ্বাসে তওবা ও সদকা"
+        },
+        "p": [
+          {
+            "en": "Why are repentance and charity named together? In at-Tabari's telling the men had brought both: they repented, and then asked for their charity to be taken. Ibn Kathir's reason was noted above, that each wears sins away. To that we add only a contrast. One is a turning of the heart, which nobody else can see; the other leaves the hand and reaches someone in need. What charity adds once a repentance has been accepted is taken up at 9:103.",
+            "bn": "তওবা আর সদকার নাম একসঙ্গে কেন? তাবারীর বিবরণে মানুষগুলো দুটিই এনেছিলেন। তওবা করেছিলেন, তারপর চেয়েছিলেন তাঁদের সদকা নেওয়া হোক। ইবন কাসীরের দেওয়া কারণ উপরে এসেছে: দুটিই গুনাহ ক্ষয় করে। এর সঙ্গে আমরা শুধু একটা তুলনা যোগ করি। একটি হলো মনের ফেরা, অন্য কেউ তা দেখতে পায় না। অন্যটি হাত থেকে বেরিয়ে অভাবী কারও কাছে পৌঁছায়। তওবা কবুল হওয়ার পর সদকা বাড়তি কী করে, সে কথা আছে ৯:১০৩-এর আলোচনায়।"
+          },
+          {
+            "en": "How far does His servants reach? As-Sa'di says: those who repent, from whatever sin it was. He adds that Allah rejoices at His servant's repentance with the greatest joy there could be; the hadith about that joy is given in full at 42:25. At-Tabari keeps a sober note: it is Allah who accepts a repentance or turns it back. So acceptance is something to ask for with hope, and not something a person announces about himself.",
+            "bn": "'তাঁর বান্দাদের' কথাটি কত দূর যায়? সা'দী বলেন, যারা তওবা করে তারা সবাই, গুনাহ যা-ই হোক না কেন। তিনি আরও বলেন, বান্দার তওবায় আল্লাহ এত খুশি হন যে তার চেয়ে বড় খুশি ভাবা যায় না। সেই খুশির হাদীসটি পুরো আছে ৪২:২৫-এর আলোচনায়। তাবারী একটু সতর্কও করেন। তওবা কবুল করেন আল্লাহ, ফিরিয়েও দেন তিনি। তাই কবুল হওয়াটা আশা নিয়ে চাওয়ার জিনিস, নিজের ব্যাপারে ঘোষণা করার জিনিস নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Bite as Large as Uhud",
+          "bn": "এক লোকমা, উহুদের সমান"
+        },
+        "p": [
+          {
+            "en": "Wa ya'khudhu s-sadaqat: and He takes the charities. Al-Baghawi explains the verb with a single word, yaqbaluha, He accepts them. Al-Muyassar adds that He rewards them. Al-Qurtubi calls this a plain text that Allah Himself takes them and repays them, and that the right in them is His. The Prophet ﷺ was the means between, and after his death whoever collects in his place; but Allah is living and does not die.",
+            "bn": "ওয়া ইয়া'খুযুস সাদাকাত: আর তিনি সদকা গ্রহণ করেন। বাগাভী ক্রিয়াটি এক শব্দে বোঝান, ইয়াকবালুহা, তিনি তা কবুল করেন। মুয়াসসার যোগ করে, তিনি এর সওয়াবও দেন। কুরতুবীর মতে এ এক স্পষ্ট বাণী: সদকা নেন আল্লাহ, প্রতিদানও দেন আল্লাহ, এর হকও তাঁরই। নবী ﷺ ছিলেন মাঝের মাধ্যম। তাঁর ইন্তিকালের পর মাধ্যম হন তাঁর জায়গায় যিনি সদকা সংগ্রহ করেন। কিন্তু আল্লাহ চিরঞ্জীব, তাঁর মৃত্যু নেই।"
+          },
+          {
+            "en": "Al-Qurtubi then brings a hadith from at-Tirmidhi (662), which at-Tabari and Ibn Kathir carry here as well. Abu Hurayrah (RA) narrates that the Messenger of Allah ﷺ said: \"Indeed Allah accepts charity, and He accepts it with His Right (Hand) to nurture it for one of you, just like one of you would nurture his foal, until the bite (of food) becomes as large as Uhud.\" The narration goes on to cite the words of this verse, and of 2:276, as its confirmation in the Book of Allah. At-Tirmidhi grades it hasan sahih.",
+            "bn": "এরপর কুরতুবী তিরমিযী (৬৬২) থেকে একটি হাদীস আনেন। তাবারী ও ইবন কাসীরও এ আয়াতে তা এনেছেন। আবু হুরায়রা (রাঃ) বর্ণনা করেন, রাসূলুল্লাহ ﷺ বলেছেন: \"আল্লাহ সদকা কবুল করেন, তা গ্রহণ করেন তাঁর ডান হাতে। তারপর তোমাদের একজনের জন্য তা লালন করেন, যেমন তোমাদের কেউ নিজের ঘোড়ার বাচ্চাকে লালন করে। শেষে এক লোকমা খাবারও উহুদের মতো হয়ে যায়।\" বর্ণনাটি এরপর আল্লাহর কিতাব থেকে এর সমর্থন হিসেবে এ আয়াতের কথা আর ২:২৭৬-এর কথা উল্লেখ করে। তিরমিযী একে হাসান সহীহ বলেছেন।"
+          },
+          {
+            "en": "Al-Bukhari's wording of this teaching is quoted under 2:276 and Muslim's under 30:39; both speak of a date from wholesome earnings. Al-Baghawi brings another narration, through ash-Shafi'i, without grading it, so it is only named here. As-Sa'di draws the conclusion: if one date becomes like a great mountain, what of something larger and more? A mouthful is about the least a person can share, and the hadith chose that to speak about growth.",
+            "bn": "একই শিক্ষার বুখারীর ভাষ্য উদ্ধৃত আছে ২:২৭৬-এ, মুসলিমের ভাষ্য ৩০:৩৯-এ। দুই জায়গাতেই কথাটা হালাল উপার্জনের খেজুর নিয়ে। বাগাভী শাফিঈর সূত্রে আরেকটি বর্ণনা আনেন, মান জানান না, তাই এখানে শুধু তার উল্লেখ থাকল। সা'দী হিসাবটা টানেন এভাবে: একটি খেজুর যদি বিরাট পাহাড়ের মতো হয়, তাহলে তার চেয়ে বড় আর বেশি কিছুর কী হবে? এক লোকমার চেয়ে কম আর কী-ই বা ভাগ করা যায়! বেড়ে ওঠার কথা বলতে হাদীস সেটাকেই বেছে নিয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Before It Reaches the Asker",
+          "bn": "যে চাইল তার হাতে পৌঁছার আগে"
+        },
+        "p": [
+          {
+            "en": "'Abdullah ibn Mas'ud (RA) used this verse to teach how charity travels. At-Tabari records his words: \"No man gives a charity but it falls into the hand of Allah before it falls into the hand of the asker, and He places it in the hand of the asker\" (our translation). Then he recited: do they not know that it is Allah who accepts repentance from His servants and takes the charities? Ibn Kathir carries the saying too, in a shorter form. In both books it is the Companion's own statement.",
+            "bn": "সদকা কোন পথে যায়, আবদুল্লাহ ইবন মাসউদ (রাঃ) তা শিখিয়েছেন এ আয়াত দিয়েই। তাবারী তাঁর কথাটি এনেছেন: \"কেউ কোনো সদকা দিলে তা প্রার্থীর হাতে পড়ার আগে আল্লাহর হাতে পড়ে, আর তিনিই তা প্রার্থীর হাতে রাখেন\" (আমাদের অনুবাদ)। এরপর তিনি তিলাওয়াত করলেন: তারা কি জানে না যে আল্লাহই তাঁর বান্দাদের তওবা কবুল করেন আর সদকা গ্রহণ করেন? ইবন কাসীরও কথাটি এনেছেন, আরেকটু সংক্ষেপে। দুই কিতাবেই এটি সাহাবির নিজের কথা।"
+          },
+          {
+            "en": "These texts speak of Allah's hand, and the wording is kept here as it came. Al-Qurtubi relays from scholars he calls ours that such narrations are a way of speaking about acceptance and reward, and that Allah is far above having a limb. He then gives what is reported from Malik, ath-Thawri and Ibn al-Mubarak: pass these on, without asking how. At-Tirmidhi, after his hadith, reports the same path from several people of knowledge: the narrations are affirmed and believed in, and how is not asked. We add no picture of our own.",
+            "bn": "এসব বর্ণনায় আল্লাহর হাতের কথা আছে। কথাগুলো যেভাবে এসেছে, এখানে সেভাবেই রাখা হলো। কুরতুবী যাঁদের 'আমাদের আলেম' বলেন, তাঁদের কথা আনেন: এমন বর্ণনায় কবুল করা আর প্রতিদান দেওয়ার কথাই বোঝানো হয়েছে, আর আল্লাহ অঙ্গপ্রত্যঙ্গ থেকে বহু ঊর্ধ্বে। এরপর আনেন মালিক, সাওরী ও ইবনুল মুবারকের কথা: এগুলো যেমন আছে তেমনই বর্ণনা করো, কেমন করে সে প্রশ্ন ছাড়া। তিরমিযীও তাঁর হাদীসের পর কয়েকজন আলেম থেকে এ পথের কথাই জানান: বর্ণনাগুলো সাব্যস্ত, এগুলোতে ঈমান রাখতে হবে, কেমন তা বলা যাবে না। আমরা নিজের থেকে কোনো ছবি যোগ করছি না।"
+          },
+          {
+            "en": "Kept in mind, the saying changes the moment of giving. This is our own reflection on it. If Allah receives the gift first, the person in front of me is not someone beneath me. It becomes hard to toss a coin, to speak sharply, or to stand waiting for thanks. It also steadies a giver who wonders later whether the need was real. Give with care, yes; but what was given for Allah's sake did not hang on a stranger's story.",
+            "bn": "কথাটি মনে থাকলে দেওয়ার মুহূর্তটাই বদলে যায়। এ ভাবনা আমাদের নিজেদের। দান যদি আগে আল্লাহই গ্রহণ করেন, তাহলে সামনের মানুষটা আমার চেয়ে নিচু কেউ নয়। তখন পয়সা ছুড়ে দেওয়া কঠিন হয়, কড়া কথা বলা কঠিন হয়, ধন্যবাদের জন্য দাঁড়িয়ে থাকাও কঠিন হয়। পরে যার মনে খচখচ করে, লোকটার অভাব সত্যি ছিল তো, সে-ও স্বস্তি পায়। দেখেশুনে দেওয়াই উচিত। তবে আল্লাহর জন্য যা দিয়েছি, তা ওই অচেনা মানুষের গল্পের উপর ঝুলে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Eighty Dinars, Owners Unknown",
+          "bn": "আশি দীনার, মালিকদের খোঁজ নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir ends his comment with a story from Ibn 'Asakir's history, and gives no grading for it. In the time of Mu'awiyah (RA) a Muslim on campaign secretly took a hundred Roman dinars from the spoils. When the army came home he was sorry, and brought them to the commander. The commander refused: the people have scattered, and I will not take it from you, until you bring it to Allah on the Day of Resurrection. The man asked the Companions and heard the same. In Damascus Mu'awiyah refused it too.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন ইবন আসাকিরের ইতিহাসগ্রন্থের একটি ঘটনা দিয়ে। এর মান তিনি জানান না। মুআবিয়া (রাঃ)-এর আমলে এক অভিযানে একজন মুসলিম গনিমতের মাল থেকে গোপনে একশো রোমান দীনার সরিয়ে নেয়। বাহিনী ফিরে এলে সে অনুতপ্ত হলো, দীনারগুলো নিয়ে গেল সেনাপতির কাছে। সেনাপতি নিলেন না। বললেন, লোকজন ছড়িয়ে পড়েছে, আমি তোমার কাছ থেকে এ নেব না, কিয়ামতের দিন এ নিয়ে তুমি আল্লাহর কাছে হাজির হবে। লোকটি একে একে সাহাবিদের কাছে গেল, শুনল একই কথা। দামেশকে মুআবিয়া (রাঃ)-ও নিলেন না।"
+          },
+          {
+            "en": "He left weeping, and passed 'Abdullah ibn ash-Sha'ir as-Saksaki, a jurist, who asked him why and then told him what to do. Go to Mu'awiyah and give him his fifth, twenty dinars. Then give the other eighty in charity on behalf of that army, for Allah accepts repentance from His servants, and He knows best their names and where they are. The man did so. Mu'awiyah (RA) said that to have given that answer himself would have been dearer to him than everything he owned.",
+            "bn": "সে কাঁদতে কাঁদতে বেরিয়ে এল। পথে দেখা আবদুল্লাহ ইবনুশ শাইর সাকসাকীর সঙ্গে, তিনি ছিলেন ফকীহ। কাঁদছ কেন, জিজ্ঞেস করলেন তিনি। সব শুনে পথ বলে দিলেন: মুআবিয়ার কাছে গিয়ে তাঁর এক-পঞ্চমাংশ, বিশ দীনার, দিয়ে দাও। বাকি আশি দীনার ওই বাহিনীর পক্ষ থেকে সদকা করে দাও। আল্লাহ তো তাঁর বান্দাদের তওবা কবুল করেন, আর তাদের নাম-ঠিকানা তিনিই সবচেয়ে ভালো জানেন। লোকটি তা-ই করল। মুআবিয়া (রাঃ) বললেন, এ ফতোয়াটি আমি নিজে দিতে পারলে তা আমার কাছে আমার সব সম্পদের চেয়ে প্রিয় হতো।"
+          },
+          {
+            "en": "We tell it as a story, not a ruling. What is owed to a known person goes back to them; what to do when owners cannot be found is a question for a scholar. What stays with the reader is the jurist's use of the verse. Every door the man tried was closed, for a reason anyone could follow: the owners had scattered. The jurist remembered that Allah had not lost sight of them. Repentance and charity, side by side in this verse, became a sorry man's way back.",
+            "bn": "এটি আমরা ঘটনা হিসেবে বলছি, ফতোয়া হিসেবে নয়। পাওনাদার জানা থাকলে পাওনা তার কাছেই ফেরত যায়। মালিক খুঁজে না পেলে কী করতে হবে, সে প্রশ্ন আলেমের কাছে নেওয়ার। পাঠকের মনে থেকে যায় ওই ফকীহর আয়াতটি কাজে লাগানোর ধরন। লোকটি যত দরজায় গেছে, সব বন্ধ পেয়েছে। কারণটাও বোঝা যায়: মালিকেরা ছড়িয়ে পড়েছে। ফকীহর মনে ছিল, আল্লাহর কাছ থেকে তারা হারায়নি। এ আয়াত যে দুটি জিনিস পাশাপাশি রেখেছে, সেই তওবা আর সদকাই এক অনুতপ্ত মানুষের ফেরার পথ হয়ে গেল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turning Again, However Often",
+          "bn": "যতবার পিছলাই, ততবার ফেরা"
+        },
+        "p": [
+          {
+            "en": "Wa anna Allaha huwa t-Tawwabu r-Rahim: and that it is Allah who is the Accepting of Repentance, the Merciful. At-Tabari explains the first name as the One who brings His servants back to His pardon when they come back to obeying Him, and the second as His mercy to them when they turn from His punishment to what pleases Him. From Ibn 'Abbas (RA) he relays a short condition on the two names: if they stay upright. So the names invite, and they still ask for a real change of direction.",
+            "bn": "ওয়া আন্নাল্লাহা হুওয়াত তাওয়াবুর রাহীম: আর আল্লাহই তওবা কবুলকারী, পরম দয়ালু। তাবারী প্রথম নামটি বোঝান এভাবে: বান্দারা যখন তাঁর আনুগত্যে ফিরে আসে, তিনি তাদের ফিরিয়ে নেন তাঁর ক্ষমার দিকে। দ্বিতীয় নামটির মানে, তারা যখন তাঁর শাস্তি থেকে তাঁর সন্তুষ্টির দিকে ফেরে, তিনি তাদের প্রতি দয়ালু। ইবন আব্বাস (রাঃ) থেকে তিনি এ দুই নামের সঙ্গে ছোট একটি শর্তও আনেন: যদি তারা সোজা পথে থাকে। নাম দুটি ডাকে, তবে সত্যিকারের দিক বদলানোটাও চায়।"
+          },
+          {
+            "en": "And someone who changed direction and then slipped? As-Sa'di takes at-Tawwab to mean that He turns to the repentant again and again: whoever turns to Him, He turns to him, even if the sin is repeated many times. Allah does not weary of accepting His servants, he writes, until they weary, and insist on running from His door. The danger he sees is in no longer coming back. Whoever is ashamed to repent of the same sin again can begin with this name.",
+            "bn": "কিন্তু যে দিক বদলাল, তারপর আবার পিছলে গেল? সা'দীর কাছে 'তাওয়াব' মানে তিনি তওবাকারীদের দিকে বারবার ফেরেন। যে তাঁর দিকে ফেরে, তিনি তার দিকে ফেরেন, গুনাহ বহুবার হলেও। তিনি লেখেন, বান্দারা নিজেরা ক্লান্ত হয়ে তাঁর দরজা থেকে পালানোর জেদ না ধরা পর্যন্ত আল্লাহ তাদের তওবা কবুল করতে ক্লান্ত হন না। তিনি বিপদ দেখেন আর না ফেরার মধ্যে। একই গুনাহ থেকে আবার তওবা করতে যার লজ্জা লাগে, সে এ নামটি দিয়েই শুরু করতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Straight to the One Who Receives",
+          "bn": "যিনি গ্রহণ করেন, সোজা তাঁর কাছে"
+        },
+        "p": [
+          {
+            "en": "The people spoken of here lived in the Prophet's ﷺ time. The verse licenses nothing against any living person or community, and it lets no one declare whose repentance was accepted and whose was turned back. It also frees the person who wants to return. I do not need someone's permission before I repent, and nobody's coldness can cancel it. If I have wronged people, I still owe them their due; but the pardon I am asking for is with Him.",
+            "bn": "এখানে যাঁদের কথা, তাঁরা নবী ﷺ-এর যুগের মানুষ। জীবিত কোনো মানুষ বা সমাজের বিরুদ্ধে কিছু করার বা বলার অনুমতি এ আয়াত দেয় না। কার তওবা কবুল হলো আর কারটা ফেরত গেল, তা ঘোষণা করার সুযোগও কাউকে দেয় না। যে ফিরতে চায়, আয়াত তাকেও মুক্ত করে। তওবার আগে কারও অনুমতি আমার লাগে না, কারও শীতল মুখ তা বাতিলও করতে পারে না। মানুষের হক নষ্ট করে থাকলে সেই হক আমাকে ফেরত দিতেই হবে। তবে যে ক্ষমা চাইছি, তা তাঁরই কাছে।"
+          },
+          {
+            "en": "So the verse can be kept in two small acts today. One is to name a sin to Allah, in private, and ask Him to accept my turning from it. The other is to give something from clean earnings, even a mouthful, for His sake, and then to let it go. The next verse, 9:105, adds: work. A prayer composed for this page, not a transmitted one: O Allah, it is You who accepts and You who takes; accept my return, and take from me what I give for Your sake.",
+            "bn": "তাই আজই দুটি ছোট কাজে আয়াতটি ধরে রাখা যায়। এক, একান্তে আল্লাহর কাছে একটি গুনাহের নাম ধরে বলা, আর তা থেকে আমার ফেরাটা কবুল করতে চাওয়া। দুই, হালাল উপার্জন থেকে কিছু দেওয়া, এক লোকমা হলেও, শুধু তাঁর জন্য, তারপর তা ভুলে যাওয়া। পরের আয়াত ৯:১০৫ যোগ করে: আমল করো। একটি দোয়া, এ লেখার জন্যই সাজানো, কোনো বর্ণনা থেকে নেওয়া নয়: হে আল্লাহ, কবুল করেন আপনি, গ্রহণও করেন আপনি। আমার ফিরে আসা কবুল করুন, আর আপনার জন্য যা দিই তা আমার কাছ থেকে গ্রহণ করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "9:105": {
     "sections": [
       {

@@ -73543,6 +73543,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Take your hurt to Allah, who already knows it, and never refuse a truth you recognise because of pride or because of who brought it.",
     "lessonBn": "মনের কষ্ট আল্লাহর কাছে নিয়ে যান, তিনি তা আগে থেকেই জানেন। আর যে সত্য চিনতে পেরেছেন, অহংকারে বা কে এনেছে তা দেখে সেটা ফিরিয়ে দেবেন না।"
+  },
+  "9:104": {
+    "reflectionEn": "Some people did wrong and admitted it, and a charity was taken from their wealth. The hand that received it was the Messenger's ﷺ, and eyes could have stopped there. Then a question lifts them higher: do they not know who it is that accepts repentance and takes charity? I know that habit of stopping at people. I want a person to tell me that I am forgiven, or to notice what I gave. But the One I disobeyed is the One who accepts me, and what I place in a poor person's palm is received by Him. So I can turn back to Him now, before anyone approves. And I can give something small without needing to be thanked, because it has not gone to waste.",
+    "reflectionBn": "কিছু মানুষ ভুল করেছিলেন, ভুল মেনেও নিয়েছিলেন। তাঁদের সম্পদ থেকে সদকা নেওয়া হলো। তা গ্রহণ করলেন রাসূল ﷺ, চোখ সেখানেই থেমে যেতে পারত। তখন এক প্রশ্ন এসে সেই চোখ আরও উপরে তুলে দেয়: তারা কি জানে না, তওবা কবুল করেন কে, আর সদকা গ্রহণ করেন কে? মানুষের কাছে এসে থেমে যাওয়ার এই অভ্যাস আমারও চেনা। আমি চাই কেউ এসে বলুক আমি মাফ পেয়েছি, কিংবা কেউ দেখুক আমি কী দিলাম। অথচ যাঁর নাফরমানি করেছি, কবুল করেন তিনিই। গরিবের হাতে যা রাখি, তা-ও গ্রহণ করেন তিনি। তাই কারও অনুমোদনের আগেই, এখনই আমি তাঁর দিকে ফিরতে পারি। আর ধন্যবাদের আশা না রেখে ছোট কিছু দিতে পারি, কারণ তা বৃথা যায়নি।",
+    "pointsEn": [
+      "Is there a sin I have admitted to myself but not yet brought to Allah, because I am waiting to feel worthy first?",
+      "When I give, whose eyes am I hoping will see it, and what changes if I remember who receives it?",
+      "Have I ever been annoyed that someone with a bad past was welcomed back so easily?",
+      "What small gift, from money I know is clean, have I held back because it seemed too little to count?",
+      "If I have returned to the same sin again, have I stopped returning to Allah as well?"
+    ],
+    "pointsBn": [
+      "এমন কোনো গুনাহ কি আছে, যা নিজের কাছে মেনে নিয়েছি, কিন্তু আগে যোগ্য হয়ে নিই ভেবে এখনো আল্লাহর কাছে নিয়ে যাইনি?",
+      "দান করার সময় আমি কার চোখে পড়তে চাই? কে তা গ্রহণ করছেন মনে রাখলে কী বদলে যায়?",
+      "খারাপ অতীতের কাউকে সহজে আপন করে নেওয়া হলো দেখে আমি কি কখনো বিরক্ত হয়েছি?",
+      "হালাল উপার্জনের কোন ছোট দানটা আমি আটকে রেখেছি, এত সামান্য দিয়ে কী হবে ভেবে?",
+      "একই গুনাহে আবার ফিরে গিয়ে থাকলে, আমি কি আল্লাহর দিকে ফেরাও বন্ধ করে দিয়েছি?"
+    ],
+    "lessonEn": "Take your repentance and your charity straight to Allah: He alone accepts the one and receives the other, so do not wait for people's approval, and never think a small gift is lost.",
+    "lessonBn": "তওবা আর সদকা সোজা আল্লাহর কাছে নিয়ে যান। কবুল করেন একমাত্র তিনিই, তাই মানুষের অনুমোদনের অপেক্ষায় থাকবেন না, আর ছোট দানকে কখনো বৃথা ভাববেন না।"
   }
 };
 
