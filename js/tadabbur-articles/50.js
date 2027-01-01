@@ -1523,6 +1523,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Moment of That Nearness",
+          "bn": "সেই নৈকট্যের মুহূর্ত"
+        },
+        "p": [
+          {
+            "en": "Idh yatalaqqa l-mutalaqqiyani 'ani l-yamini wa 'ani sh-shimali qa'id: when the two receivers receive, seated on the right and on the left. There are eight Arabic words, and the first, idh, when, leans on what came before. At-Tabari reads straight on from 50:16: We are nearer to man than the vein of his throat when the two angels receive, and they are the two receivers. Al-Qurtubi joins the verses in the same way. So this is not a new subject. It names the moment at which that nearness is being spoken of.",
+            "bn": "ইয ইয়াতালাক্কাল মুতালাক্কিয়ানি আনিল ইয়ামীনি ওয়া আনিশ শিমালি কাঈদ: যখন দুই গ্রহণকারী গ্রহণ করে, ডানে ও বাঁয়ে বসে। আরবিতে আটটি শব্দ। প্রথম শব্দ ইয, মানে যখন, ভর দিয়ে আছে আগের কথার উপর। তাবারী ৫০:১৬ থেকে একটানা পড়েন: আমি মানুষের গলার শিরার চেয়েও তার কাছে, যখন দুই ফেরেশতা গ্রহণ করেন, আর তাঁরাই সেই দুই গ্রহণকারী। কুরতুবীও আয়াত দুটিকে এভাবেই জোড়েন। তাই এখানে নতুন প্রসঙ্গ শুরু হয়নি। যে নৈকট্যের কথা চলছিল, তারই মুহূর্তটি বলে দেওয়া হলো।"
+          },
+          {
+            "en": "How that nearness is understood, by knowledge and power or through the angels, is set out in the reflection on 50:16. How much is written, every word or only the weighty ones, belongs to 50:18. Between them this verse does something smaller. It says that there are two, that they receive, that there is one on each side, and that they are qa'id. It does not itself call them angels, say what they take, or mention writing. The commentators supply those points, and it helps to notice which words are the verse's and which are theirs.",
+            "bn": "সেই নৈকট্য জ্ঞান ও কুদরতের, নাকি ফেরেশতাদের মাধ্যমে, সে আলোচনা আছে ৫০:১৬ আয়াতের লেখায়। কতটুকু লেখা হয়, সব কথা নাকি শুধু ভারী কথা, তা ৫০:১৮ আয়াতের বিষয়। মাঝখানে এ আয়াতের কাজ ছোট। সে জানায়, তাঁরা দুজন, তাঁরা গ্রহণ করেন, প্রতি পাশে একজন, আর তাঁরা কাঈদ। তাঁরা যে ফেরেশতা, কী গ্রহণ করেন, বা লেখার কথা, এসব আয়াতের নিজের শব্দে নেই। তাফসীরকারেরা সেগুলো যোগ করেন। কোনটা আয়াতের শব্দ আর কোনটা তাঁদের ব্যাখ্যা, খেয়াল রাখলে বোঝা সহজ হয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Receiving What a Person Sends",
+          "bn": "মানুষ যা পাঠায়, তাঁরা তা নেন"
+        },
+        "p": [
+          {
+            "en": "The verse could have said that they write, or watch. It says that they receive, and it says so twice, once as a verb and once as their name. Ma'arif al-Qur'an explains talaqqi as taking, accepting, receiving or learning, and points to 2:37, where Adam (AS) received some words from his Lord. Al-Baghawi sets a plainer verb beside it, ya'khudhu, he takes: the two angels put in charge of a person receive and take his deeds and his speech, and they keep them and write them down.",
+            "bn": "আয়াত বলতে পারত, তাঁরা লেখেন, বা পাহারা দেন। বলেছে, তাঁরা গ্রহণ করেন। কথাটা এসেছে দুবার, একবার ক্রিয়া হয়ে, একবার তাঁদের নাম হয়ে। মাআরিফুল কুরআনের ব্যাখ্যায় তালাক্কী মানে নেওয়া, কবুল করা, গ্রহণ করা বা শেখা। উদাহরণ ২:৩৭, যেখানে আদম (আঃ) তাঁর রবের কাছ থেকে কিছু কথা পেয়েছিলেন। বাগাভী পাশে বসান আরও সহজ একটি ক্রিয়া, ইয়া'খুযু, নিয়ে নেন। মানুষের দায়িত্বে থাকা দুই ফেরেশতা তার আমল ও কথা গ্রহণ করেন, নিয়ে নেন, তারপর তা সংরক্ষণ করেন ও লিখে রাখেন।"
+          },
+          {
+            "en": "On who they are, the commentaries read here do not differ. At-Tabari calls them the two angels, and al-Qurtubi carries the same from al-Hasan, Mujahid and Qatada: two angels who receive your deeds. As-Sa'di says they receive from the servant all of his deeds, and his small word from is worth keeping. In his wording the deed sets out from the person and the angels take in what arrives. Read that way, the verse leaves the first move with us. What they take in is what we have sent.",
+            "bn": "তাঁরা কারা, এ নিয়ে এখানে পড়া তাফসীরগুলোতে কোনো মতভেদ নেই। তাবারী বলেন, দুই ফেরেশতা। কুরতুবী একই কথা আনেন হাসান, মুজাহিদ ও কাতাদা থেকে: দুই ফেরেশতা, যাঁরা তোমার আমল গ্রহণ করেন। সা'দী বলেন, তাঁরা বান্দার কাছ থেকে তার সব আমল গ্রহণ করেন। 'কাছ থেকে' কথাটুকু মনে রাখার মতো। তাঁর ভাষায় আমল রওনা হয় মানুষের দিক থেকে, আর যা এসে পৌঁছায় ফেরেশতারা তা-ই নেন। এভাবে পড়লে প্রথম পদক্ষেপটা আমাদের হাতে। আমরা যা পাঠাই, তাঁরা তা-ই তুলে নেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Writers, If He Knows",
+          "bn": "তিনি তো জানেনই, তবু লেখক কেন"
+        },
+        "p": [
+          {
+            "en": "The verse before has just said that Allah knows what a person's own soul whispers. Why, then, appoint anyone to record him? Al-Qurtubi answers in the voice of the verse: We know his states best, so We need no angel to bring Us news, but the two were put in charge of him ilzaman li-l-hujjah, to make the proof binding, and to confirm the matter upon him. He then brings Mujahid saying the same: Allah, for all His knowledge of a person's states, set angels over him to keep his deeds, so that the proof is binding.",
+            "bn": "আগের আয়াতেই বলা হলো, মানুষের মন তাকে কী ফিসফিস করে বলে, আল্লাহ তা জানেন। তাহলে তার আমল লিখতে কাউকে নিয়োগ কেন? কুরতুবী জবাব দেন আয়াতের সুরেই: তার অবস্থা আমিই সবচেয়ে ভালো জানি, খবর এনে দেওয়ার জন্য কোনো ফেরেশতা আমার দরকার নেই। তবু দুজনকে তার দায়িত্বে রাখা হয়েছে ইলযামান লিল হুজ্জাহ, যাতে প্রমাণ অকাট্য হয় আর বিষয়টি তার উপর পাকা হয়ে যায়। এরপর মুজাহিদ থেকেও একই কথা আনেন: মানুষের সব অবস্থা জানা সত্ত্বেও আল্লাহ তার আমল সংরক্ষণে ফেরেশতা রেখেছেন, যাতে প্রমাণ অকাট্য থাকে।"
+          },
+          {
+            "en": "So the record fills no gap in what Allah knows. Whom does it serve? Al-Qurtubi goes on to al-Hasan, who says that when you die the page of your deeds is folded, and on the Day of Resurrection you are told to read your own book, in the words of 17:14. Al-Hasan calls that justice, since you are made the reckoner of yourself. His fuller address is told in the reflection on 50:18. On this account whoever filled the page is also its reader, and he will not have to take anybody else's word for what it says.",
+            "bn": "কাজেই আল্লাহর জানায় কোনো ফাঁক আছে আর এই লেখা তা পূরণ করে, এমন নয়। তাহলে লেখাটা কার কাজে লাগে? কুরতুবী এরপর হাসানের কথা আনেন। তুমি মারা গেলে তোমার আমলের পাতা ভাঁজ করা হয়, আর কিয়ামতের দিন তোমাকে বলা হয় নিজের কিতাব নিজে পড়তে, ১৭:১৪ আয়াতের ভাষায়। হাসান একে বলেন ইনসাফ, কারণ তোমার হিসাব নেওয়ার ভার তোমাকেই দেওয়া হলো। তাঁর পুরো ভাষণ আছে ৫০:১৮ আয়াতের লেখায়। এ ব্যাখ্যায় পাতা যে ভরেছে, পড়বেও সে-ই। সেখানে কী লেখা, তা নিয়ে অন্য কারও মুখের কথা তাকে মেনে নিতে হবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good on One Side, Wrong Opposite",
+          "bn": "এক পাশে নেকি, অন্য পাশে গুনাহ"
+        },
+        "p": [
+          {
+            "en": "The verse names two sides and does not say what each is for. That comes from the early commentators. Al-Hasan, Mujahid and Qatada, in al-Qurtubi, say that the one on your right writes your good deeds and the one on your left your bad deeds. Al-Baghawi, as-Sa'di, the Muyassar and Ma'arif al-Qur'an all give the same division, and none of the commentaries read here reports another. Mujahid adds a count: two angels by night and two by day. The wider counts, with guards before and behind, are in the reflections on 13:11 and 6:61.",
+            "bn": "আয়াত দুটি পাশের নাম নেয়, কিন্তু কোন পাশে কী কাজ, তা বলে না। সে কথা আসে প্রথম যুগের তাফসীরকারদের কাছ থেকে। কুরতুবীর বর্ণনায় হাসান, মুজাহিদ ও কাতাদা বলেন, ডানের জন তোমার নেকি লেখেন, বাঁয়ের জন লেখেন গুনাহ। বাগাভী, সা'দী, মুয়াসসার ও মাআরিফুল কুরআনেও একই ভাগ, আর এখানে পড়া কোনো তাফসীরে ভিন্ন কিছু নেই। মুজাহিদ সংখ্যাও বলেন: রাতে দুজন, দিনে দুজন। সামনে ও পেছনের পাহারাদারসহ আরও বড় হিসাব আছে ১৩:১১ ও ৬:৬১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "The two sides are not described as equals. Sufyan, in al-Qurtubi, says it reached him that the writer of good deeds is a trustee over the writer of bad ones, and asks him not to hurry when a person sins. That pause is told more fully in the reflection on 50:18. Al-Qurtubi adds that its sense is also narrated from Abu Umama (RA) as the words of the Prophet ﷺ. He gives that narration no chain and no grading, so it is only mentioned here. What Sufyan passes on is an early saying, and he does not name its source.",
+            "bn": "দুই পাশের দুজনকে সমান করে দেখানো হয়নি। কুরতুবীর বর্ণনায় সুফিয়ান বলেন, তাঁর কাছে এ কথা পৌঁছেছে যে নেকির লেখক গুনাহের লেখকের উপর আমানতদার, আর বান্দা গুনাহ করলে তিনি অন্যজনকে তাড়াহুড়ো করতে মানা করেন। এই অপেক্ষার কথা বিস্তারিত আছে ৫০:১৮ আয়াতের লেখায়। কুরতুবী জানান, এ অর্থের একটি বর্ণনা আবু উমামা (রাঃ) থেকে নবী ﷺ-এর কথা হিসেবেও এসেছে। তিনি তার সনদ দেননি, মানও বলেননি, তাই এখানে শুধু উল্লেখটুকু থাকল। আর সুফিয়ান যা শোনান তা আগের যুগের একটি উক্তি, কার কাছ থেকে পেয়েছেন সে নাম তিনি বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Angels, One Singular Word",
+          "bn": "ফেরেশতা দুজন, শব্দটি একবচন"
+        },
+        "p": [
+          {
+            "en": "The receivers are two, yet the last word is singular: qa'id, seated, where a listener might expect qa'idan. One answer is that a word has been left out. The sense is, on the right one seated and on the left one seated, and one mention was enough for both. Al-Baghawi gives this to the people of Basra, at-Tabari to some of the Basran grammarians, and al-Qurtubi to Sibawayh. Al-Mubarrad, in al-Qurtubi, agrees that something is dropped but turns the order round: the word we recite belongs to the first side and was moved to the end.",
+            "bn": "গ্রহণকারী দুজন, অথচ শেষ শব্দটি একবচন: কাঈদ, উপবিষ্ট। শ্রোতা হয়তো আশা করতেন কাঈদান, অর্থাৎ দুজন উপবিষ্ট। এক জবাব হলো, এখানে একটি শব্দ উহ্য আছে। অর্থ দাঁড়ায়, ডানে একজন বসা, বাঁয়ে একজন বসা, আর একবার বলাতেই দুজনের কথা বোঝা গেছে। বাগাভী এ মত দেন বসরাবাসীদের নামে, তাবারী বসরার কোনো কোনো ব্যাকরণবিদের নামে, কুরতুবী সীবাওয়াইহর নামে। কুরতুবীর বর্ণনায় মুবাররাদও মানেন যে কিছু উহ্য আছে, তবে ক্রমটা উল্টে দেন: যে শব্দটি আমরা পড়ি তা আসলে প্রথম পাশের, সেটিকে শেষে আনা হয়েছে।"
+          },
+          {
+            "en": "The other answer is that nothing is missing. The Kufans, in at-Tabari and al-Baghawi, take qa'id as a form that serves for two or for many, as rasul, messenger, does in 26:16, where Musa and Harun (AS) together say, we are the messenger of the Lord of the worlds. Al-Qurtubi gives this view to al-Akhfash and al-Farra', and quotes al-Jawhari, who adds 66:4, where the angels are called a helper, in the singular. At-Tabari sets out both answers and does not choose. He also uses this verse to explain a singular in 20:117. Either way, two are seated.",
+            "bn": "অন্য জবাব হলো, কিছুই উহ্য নেই। তাবারী ও বাগাভীর বর্ণনায় কুফাবাসীদের মতে কাঈদ এমন শব্দ, যা দুজন বা অনেকের বেলাতেও চলে। যেমন ২৬:১৬ আয়াতে মূসা ও হারুন (আঃ) দুজনে মিলে বলেন, আমরা রাব্বুল আলামীনের রাসূল, আর সেখানে রাসূল শব্দটি একবচন। কুরতুবী এ মত দেন আখফাশ ও ফাররার নামে। তিনি জাওহারীর কথাও আনেন, যিনি ৬৬:৪ যোগ করেন, সেখানে ফেরেশতাদের বলা হয়েছে সাহায্যকারী, একবচনে। তাবারী দুটি জবাবই তুলে ধরেন, কোনোটি বেছে নেন না। ২০:১১৭ আয়াতের একবচন বোঝাতেও তিনি এ আয়াতটি আনেন। যেভাবেই পড়ি, বসে আছেন দুজন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seated, or Always at Hand",
+          "bn": "বসে আছেন, নাকি সঙ্গ ছাড়েন না"
+        },
+        "p": [
+          {
+            "en": "What does qa'id say about them? The first answer is the plain one: al-Baghawi glosses it as qa'id with a long a, one who sits. At-Tabari reports from Mujahid a single word, rasad, a watcher in waiting, and Ibn Kathir and the Muyassar use words from the same root. As-Sa'di puts two thoughts side by side: each of the two is ready for the work he was prepared for, and each keeps close to the person. On these readings the sitting is not rest. It is the posture of someone who has a task and has settled down to it.",
+            "bn": "কাঈদ শব্দটি তাঁদের সম্পর্কে কী বলে? প্রথম জবাবটা সোজা। বাগাভী অর্থ করেন কা'ইদ, যে বসে আছে। তাবারী মুজাহিদ থেকে একটিমাত্র শব্দ আনেন, রাসাদ, যে নজর রেখে অপেক্ষায় থাকে। ইবন কাসীর ও মুয়াসসারের শব্দও একই ধাতুর। সা'দী দুটি কথা পাশাপাশি রাখেন: দুজনের প্রত্যেকে সেই কাজের জন্য প্রস্তুত, যার জন্য তাঁকে তৈরি রাখা হয়েছে, আর প্রত্যেকে মানুষটির সঙ্গে লেগে থাকেন। এভাবে বুঝলে এ বসা বিশ্রামের বসা নয়। যাঁর হাতে দায়িত্ব আছে আর যিনি তাতে মন দিয়ে বসেছেন, এ তাঁর বসা।"
+          },
+          {
+            "en": "The second answer sets the chair aside. Al-Qurtubi says that what is meant here is the one who stays and is constant, not the opposite of standing, and al-Baghawi records the same under it is said: one who does not leave. Ma'arif al-Qur'an explains that the word is used for someone who accompanies another whether he sits, stands or moves, and so it suits angels who are with a person awake and asleep. It excepts moments of bodily privacy. The narrations on that exception, with what was said of their chains, are in the reflection on 82:11.",
+            "bn": "দ্বিতীয় জবাবে বসার ভঙ্গিটা আর মুখ্য থাকে না। কুরতুবী বলেন, এখানে উদ্দেশ্য সেই জন, যে লেগে থাকে ও অটল থাকে, দাঁড়ানোর বিপরীত অর্থে বসা নয়। বাগাভীও 'বলা হয়' কথাটি দিয়ে একই মত আনেন: যে ছেড়ে যায় না। মাআরিফুল কুরআন বোঝায়, কেউ বসে থাকুক, দাঁড়াক বা চলুক, যে তার সঙ্গে থাকে তার জন্যই শব্দটি চলে। তাই জাগরণে ও ঘুমে সঙ্গে থাকা ফেরেশতাদের বেলায় তা মানায়। শরীরের একান্ত গোপনীয়তার মুহূর্তগুলো এ তাফসীর বাদ রাখে। সেই ব্যতিক্রমের বর্ণনা আর তার সনদ নিয়ে কী বলা হয়েছে, তা আছে ৮২:১১ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Seat the Verse Leaves Open",
+          "bn": "বসার জায়গা আয়াত খোলা রাখে"
+        },
+        "p": [
+          {
+            "en": "Some early Muslims wondered where exactly the two sit. Al-Qurtubi relays from ad-Dahhak that their seat is beneath the teeth, and says that 'Awf passed on the same from al-Hasan, who liked to keep the small tuft of hair beneath his lower lip clean. He also mentions a report from 'Ali (RA), raised to the Prophet ﷺ, on where the angels sit. He introduces it only with it is narrated and gives no chain and no grading, so its words are not repeated here and nothing is built on it.",
+            "bn": "দুজন ঠিক কোথায় বসেন, আগের যুগের কেউ কেউ তা নিয়ে ভেবেছেন। কুরতুবী দাহহাক থেকে আনেন, তাঁদের বসার জায়গা দাঁতের নিচে। তিনি বলেন, আওফ একই কথা হাসান থেকে বর্ণনা করেছেন, আর হাসান নিচের ঠোঁটের নিচের ছোট দাড়িটুকু পরিষ্কার রাখতে পছন্দ করতেন। ফেরেশতারা কোথায় বসেন, সে বিষয়ে আলী (রাঃ) থেকে নবী ﷺ-এর নামে একটি বর্ণনার কথাও কুরতুবী বলেন। তিনি তা শুরু করেন শুধু 'বর্ণিত হয়েছে' বলে। সনদ দেননি, মানও বলেননি। তাই এর কথাগুলো এখানে আনা হলো না, এর উপর কিছু দাঁড় করানোও হলো না।"
+          },
+          {
+            "en": "What the verse gives is a direction, right and left, and no more. The angels belong to the unseen, and so does their writing. Ma'arif al-Qur'an says of the record itself that it is not made of ordinary paper, and that its true nature is known only to Allah. The same restraint suits the seat. Al-Hasan's habit still has something to teach, wherever that seat may be: he did not turn the thought of the two into dread. He let it make him a little more careful of the company he was in.",
+            "bn": "আয়াত দেয় শুধু দিক, ডান আর বাঁ, এর বেশি নয়। ফেরেশতারা গায়েবের জগতের, তাঁদের লেখাও তাই। আমলনামা সম্পর্কে মাআরিফুল কুরআন বলে, তা সাধারণ কাগজে তৈরি নয়, তার আসল রূপ জানেন শুধু আল্লাহ। বসার জায়গা নিয়েও এই সংযমটুকু মানায়। জায়গাটা যেখানেই হোক, হাসানের অভ্যাস থেকে তবু শেখার আছে। দুজনের কথা ভেবে তিনি আতঙ্কে কুঁকড়ে যাননি। কাদের সঙ্গে আছেন, সে কথা মনে রেখে আরেকটু যত্নবান হয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Angels Spoke Up",
+          "bn": "ফেরেশতারা যখন আরজ করলেন"
+        },
+        "p": [
+          {
+            "en": "No commentary read here brings a hadith on this verse together with a collector's grading. A general narration, not attached to 50:17, shows angels at work of this kind. In Sahih Muslim (129) Abu Hurayrah (RA) passes on several sayings of the Messenger of Allah ﷺ, and one of them reads: \"The angels said: Lord, that servant of Yours wants to do an evil deed (and He sees him better). He said: Watch him. If he does it, write it for him as one like it; and if he leaves it, write it for him as a good deed, for he left it only for My sake\" (our translation).",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতে এমন হাদীস আনে না, যার সঙ্গে সংকলকের দেওয়া মান আছে। তবে একটি সাধারণ বর্ণনায় ফেরেশতাদের এমন কাজেই দেখা যায়। সেটি ৫০:১৭ আয়াতের সঙ্গে যুক্ত নয়। সহীহ মুসলিমে (১২৯) আবু হুরায়রা (রাঃ) রাসূলুল্লাহ ﷺ-এর কয়েকটি কথা শোনান, তার একটি: \"ফেরেশতারা বললেন, হে রব, আপনার ওই বান্দা একটি মন্দ কাজ করতে চায় (অথচ তিনি তাকে আরও ভালো দেখেন)। তিনি বললেন, তাকে নজরে রাখো। সে যদি কাজটি করে, তবে তার জন্য ঠিক ততটুকুই লেখো। আর যদি ছেড়ে দেয়, তবে তার জন্য একটি নেকি লেখো, কারণ সে তা ছেড়েছে কেবল আমারই জন্য\" (আমাদের অনুবাদ)।"
+          },
+          {
+            "en": "Two things in it meet what al-Qurtubi said above. The angels bring their report, and the hadith at once adds that Allah sees the servant better, so the report is not for His information. Then comes the order, and it leans towards mercy: a wrong is entered as one and no more, while a wrong given up for His sake is entered as a good deed. Nobody else may have known that the person was tempted or that he turned back. Yet the angels were told to write it. The reflection on 12:24 touches the same narration.",
+            "bn": "এর দুটি কথা কুরতুবীর উপরের ব্যাখ্যার সঙ্গে মিলে যায়। ফেরেশতারা খবর পেশ করেন, আর হাদীস সঙ্গে সঙ্গেই জানায়, আল্লাহ বান্দাকে আরও ভালো দেখেন। অর্থাৎ খবরটা তাঁকে জানানোর জন্য নয়। তারপর আসে হুকুম, আর তা ঝুঁকে আছে রহমতের দিকে। গুনাহ লেখা হয় একটিই, তার বেশি নয়। আর তাঁর জন্য ছেড়ে দেওয়া গুনাহ লেখা হয় নেকি হিসেবে। মানুষটির মনে লোভ জেগেছিল, সে আবার ফিরেও এসেছে, এ কথা হয়তো আর কেউ জানে না। তবু ফেরেশতাদের তা লিখতে বলা হয়েছে। একই বর্ণনার কথা আছে ১২:২৪ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Something Good to Hand Over",
+          "bn": "তুলে দেওয়ার মতো ভালো কিছু"
+        },
+        "p": [
+          {
+            "en": "It is easy to hear this verse only as a warning. Its own words are calmer than that: two receive, and they stay. A person who lives alone, or works a night shift, or looks after someone who can no longer say thank you, is not unaccompanied, and the patience no one praised has been received. The verse also gives no one the post of watching other people. That work has been assigned, and not to us. What is left to us is the sending: one kind act before sleep, one wrong put down for Allah's sake, one honest request for forgiveness.",
+            "bn": "এ আয়াতকে শুধু সতর্কবার্তা হিসেবে শোনা সহজ। অথচ তার নিজের শব্দগুলো শান্ত: দুজন গ্রহণ করেন, আর তাঁরা থাকেন। যে একা থাকে, যে রাতের পালায় কাজ করে, যে এমন কারও সেবা করে যিনি আর ধন্যবাদটুকুও বলতে পারেন না, সে সঙ্গীহীন নয়। যে ধৈর্যের প্রশংসা কেউ করেনি, তা-ও গ্রহণ করা হয়েছে। অন্যের উপর নজরদারির দায়িত্বও এ আয়াত কাউকে দেয় না। সে কাজের দায়িত্ব অন্যদের দেওয়া আছে, আমাদের নয়। আমাদের হাতে আছে শুধু পাঠানোটুকু: ঘুমের আগে একটি ভালো কাজ, আল্লাহর জন্য ছেড়ে দেওয়া একটি গুনাহ, মন থেকে একবার ইস্তিগফার।"
+          }
+        ]
+      }
+    ]
+  },
   "50:18": {
     "sections": [
       {

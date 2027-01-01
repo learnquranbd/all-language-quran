@@ -77901,6 +77901,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Keep remembering Allah even when you feel nothing, because His mercy and the angels' prayers are already at work, bringing you further into the light.",
     "lessonBn": "কিছু অনুভব না করলেও আল্লাহর জিকির ধরে রাখুন। তাঁর রহমত আর ফেরেশতাদের দোয়া আপনাকে আরও আলোর দিকে নিয়ে চলেছে।"
+  },
+  "50:17": {
+    "reflectionEn": "The verse before this one spoke of a nearness closer than a person's own vein. This one adds company: two who receive, one on the right and one on the left, seated. They are not there because He needs to be told. He knew before they wrote. They are there so that one day I can read my own life and find it fair. I seldom think of myself as accompanied. I wait for the room to empty, and then I call it being alone. But nothing in these eight words is meant to make me afraid of my own shadow. One of the two is there for the good. So what can I hand him today, quietly, that no one else will ever notice?",
+    "reflectionBn": "আগের আয়াতে ছিল এমন এক নৈকট্যের কথা, যা মানুষের নিজের শিরার চেয়েও কাছের। এ আয়াতে এল সঙ্গীর কথা: দুজন গ্রহণকারী, একজন ডানে, একজন বাঁয়ে, বসে আছেন। আল্লাহকে খবর দিতে হবে বলে তাঁরা আছেন, তা নয়। তাঁরা লেখার আগেই তিনি জানেন। তাঁরা আছেন যেন একদিন নিজের জীবনটা আমি নিজেই পড়তে পারি, আর দেখি হিসাবে কোনো অন্যায় নেই। আমার সঙ্গে কেউ আছে, এ কথা আমার কমই মনে পড়ে। ঘর খালি হলেই ভাবি, এবার আমি একা। তবে নিজের ছায়াকে ভয় পেতে হবে, এই আট শব্দে এমন কথা নেই। দুজনের একজন তো আছেন ভালোটুকুর জন্যই। আজ চুপচাপ তাঁর হাতে কী তুলে দিতে পারি, যা আর কেউ কোনোদিন টের পাবে না?",
+    "pointsEn": [
+      "When the room empties and I think I am alone, what changes in how I behave?",
+      "What small good could I do today that only Allah and the two who write would know about?",
+      "If I read today's page myself, which line would I call fair but wish were different?",
+      "Is there a wrong I am planning that I could still leave, purely for Allah's sake?",
+      "Does remembering these two make me anxious, or does it make me more careful and more hopeful?"
+    ],
+    "pointsBn": [
+      "ঘর খালি হয়ে গেলে যখন ভাবি আমি একা, তখন আমার আচরণে কী বদলায়?",
+      "আজ এমন কোন ছোট ভালো কাজ করতে পারি, যা জানবেন শুধু আল্লাহ আর লেখক দুজন?",
+      "আজকের পাতাটা নিজে পড়লে কোন লাইনটা ন্যায্য মনে হবে, তবু ভাবব অন্যরকম হলে ভালো হতো?",
+      "কোনো অন্যায়ের কথা কি ভাবছি, যা এখনো শুধু আল্লাহর জন্য ছেড়ে দিতে পারি?",
+      "এ দুজনের কথা মনে পড়লে কি শুধু অস্থির লাগে, নাকি আরও সাবধানী আর আশাবাদী হই?"
+    ],
+    "lessonEn": "You are never as alone as you feel; let the two who sit beside you receive something good from you today, even if no one else sees it.",
+    "lessonBn": "যতটা একা মনে হয়, আপনি ততটা একা নন। পাশে বসা দুজন আজ আপনার কাছ থেকে ভালো কিছু পাক, আর কেউ না দেখলেও।"
   }
 };
 
