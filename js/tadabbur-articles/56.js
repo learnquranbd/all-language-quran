@@ -2675,6 +2675,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "56:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Gift Between Trees and Water",
+          "bn": "গাছ আর পানির মাঝের দান"
+        },
+        "p": [
+          {
+            "en": "Wa-zillin mamdud: and shade extended. Two Arabic words, and the third gift named in answer to the question of 56:27. Thornless lote trees came first, at 56:28, then the laden talh at 56:29; water poured out follows at 56:31. The small word fi, in, stands once at the head of the list, at 56:28, and the ending of zillin shows that it still governs here. So the shade is not something the companions of the right look at from a distance. They are in it.",
+            "bn": "ওয়া যিল্লিম মামদূদ: আর বিস্তৃত ছায়া। আরবিতে মাত্র দুটি শব্দ। ৫৬:২৭ আয়াতে যে প্রশ্ন উঠেছিল, তার উত্তরে এটি তৃতীয় দান। প্রথমে ৫৬:২৮ আয়াতে এসেছে কাঁটাহীন কুলগাছ, তারপর ৫৬:২৯ আয়াতে ফলে ভরা তালহ। এর পরেই ৫৬:৩১ আয়াতে ঢেলে দেওয়া পানি। তালিকার শুরুতে, ৫৬:২৮ আয়াতে, একবারই এসেছে ছোট্ট শব্দ ফী, মানে ‘মধ্যে’। যিল্লিন শব্দের শেষের চিহ্ন বলে দেয়, সেই ‘মধ্যে’ এখানেও চলছে। ডান দিকের মানুষেরা তাই দূর থেকে ছায়াটা দেখছে না, তারা আছে ছায়ার ভেতরেই।"
+          },
+          {
+            "en": "Shade after two kinds of tree sounds natural, and the commentators spend little time on the noun. Their attention goes to the second word. What does it mean to call a shade mamdud, stretched or extended? Is it long in time, or wide in space? And what is casting it? The trees, the water and the fruit have their own reflections, at 56:28, 56:29, 56:31 and 56:33. Here we stay with the shade.",
+            "bn": "দুই রকম গাছের পরে ছায়ার কথা আসবে, এ তো খুবই স্বাভাবিক। তাফসীরকারেরাও তাই ‘ছায়া’ শব্দটি নিয়ে বেশি সময় দেননি। তাঁদের নজর দ্বিতীয় শব্দে। ছায়াকে মামদূদ, মানে টেনে ছড়িয়ে দেওয়া, বলার অর্থ কী? তা কি সময়ের দিক থেকে লম্বা, নাকি জায়গার দিক থেকে চওড়া? আর ছায়াটা পড়ছেই বা কীসের? গাছ, পানি আর ফলের আলোচনা আছে তাদের নিজ নিজ আয়াতে: ৫৬:২৮, ৫৬:২৯, ৫৬:৩১ ও ৫৬:৩৩। এখানে কথা শুধু ছায়া নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Word for the Unbroken",
+          "bn": "যা ছেদ জানে না"
+        },
+        "p": [
+          {
+            "en": "At-Tabari answers the first question in one sentence: they are in a lasting shade, which the sun does not displace and so take away. Then he gives the usage behind it: everything that has no breaking off is mamdud. Al-Baghawi takes the same two steps, lasting and not displaced by the sun, and adds that the Arabs say mamdud of a thing that is not cut off. Al-Muyassar keeps only the result: a lasting shade that does not pass.",
+            "bn": "প্রথম প্রশ্নের জবাব তাবারী এক বাক্যেই দেন: তারা আছে স্থায়ী ছায়ায়, সূর্য এসে যাকে হটিয়ে মুছে দেয় না। এর পেছনে ভাষার যে ব্যবহার, সেটিও তিনি জানিয়ে দেন: যা কিছুর কোনো ছেদ নেই, তা-ই মামদূদ। বাগাভীও একই দুই ধাপে এগোন। ছায়াটা স্থায়ী, সূর্য তাকে সরায় না। তারপর যোগ করেন, যে জিনিস থেমে যায় না আরবরা তাকে মামদূদ বলে। মুয়াসসার শুধু ফলটুকু রাখে: স্থায়ী ছায়া, যা মিলিয়ে যায় না।"
+          },
+          {
+            "en": "Al-Qurtubi takes the usage from Abu 'Ubayda: the Arabs call a long age, a long life and anything that does not break off mamdud. He and at-Tabari then quote the same line of the poet Labid. In al-Qurtubi's text it runs: ghalaba l-'aza'a wa-kuntu ghayra mughallabin, dahrun tawilun da'imun mamdud, it overcame my patience, though I was not one to be overcome: an age long, lasting, extended (our translation). At-Tabari's text has al-baqa', staying on, in place of al-'aza', patience in loss. Both want the last word.",
+            "bn": "কুরতুবী এই ব্যবহারটি নিয়েছেন আবু উবায়দা থেকে: লম্বা যুগ, লম্বা আয়ু আর যা কিছু থামে না, আরবরা তাকে মামদূদ বলে। এরপর তিনি আর তাবারী দুজনেই কবি লাবীদের একই পঙ্‌ক্তি আনেন। কুরতুবীর পাঠে তা এমন: গালাবাল আযাআ ওয়া কুনতু গাইরা মুগাল্লাবিন, দাহরুন তাওয়ীলুন দাইমুন মামদূদ। অর্থাৎ আমার ধৈর্যকে সে হারিয়ে দিল, অথচ আমি হার মানার লোক ছিলাম না: এক যুগ, যা দীর্ঘ, স্থায়ী, একটানা (আমাদের অনুবাদ)। তাবারীর পাঠে আল-আযা, মানে শোকে ধৈর্য, এর জায়গায় আছে আল-বাকা, মানে টিকে থাকা। তবে দুজনেরই দরকার শেষ শব্দটি।"
+          },
+          {
+            "en": "There is a quiet turn in that witness. Labid uses the word for the long years that wear a person down. The verse uses it for a comfort. The quality is the same, and what it is joined to makes all the difference. Endlessness is what frightens us in hardship, and it is what we would ask for in relief. This is a reflection on the line, not something the two commentators say.",
+            "bn": "এই সাক্ষ্যের ভেতরে একটা নীরব মোড় আছে। লাবীদ শব্দটি বলেছেন সেই লম্বা বছরগুলোর কথা বোঝাতে, যা মানুষকে ক্ষয় করে দেয়। আয়াত শব্দটি বলেছে আরামের কথায়। গুণ একই। কিন্তু কীসের সঙ্গে তা জুড়েছে, তাতেই সব বদলে যায়। কষ্টের বেলায় শেষ না হওয়াটাই আমাদের ভয় দেখায়, আর স্বস্তির বেলায় ঠিক সেটাই আমরা চাই। কথাটি পঙ্‌ক্তিটি নিয়ে আমাদের ভাবনা, দুই তাফসীরকারের কেউ এটি বলেননি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Stillness This World Lacks",
+          "bn": "যে স্থিরতা দুনিয়ায় নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi sets another verse beside this one, 25:45: have you not seen how your Lord stretched the shade, and had He willed, He would have made it still? The verb there, madda, and the word here, mamdud, come from one root. The shade meant in that verse, he adds, is the morning shade, between the brightening of dawn and the rising of the sun. Its own reflection is at 25:45. What matters here is its end: the sun comes up, and it goes.",
+            "bn": "কুরতুবী এ আয়াতের পাশে আরেকটি আয়াত রাখেন, ২৫:৪৫: আপনি কি দেখেননি আপনার রব কীভাবে ছায়াকে ছড়িয়ে দিয়েছেন? তিনি চাইলে তো তাকে স্থির করে রাখতে পারতেন। সেখানকার ক্রিয়া মাদ্দা আর এখানকার মামদূদ একই মূল থেকে এসেছে। তিনি জানান, ওই আয়াতের ছায়া হলো সকালের ছায়া, ভোর ফর্সা হওয়া থেকে সূর্য ওঠা পর্যন্ত। তার আলোচনা আছে ২৫:৪৫ আয়াতের প্রবন্ধে। এখানে দেখার বিষয়, সেই ছায়ার পরিণতি কী হয়: সূর্য ওঠে, আর ছায়াটা চলে যায়।"
+          },
+          {
+            "en": "At-Tabari's comments on the two verses can be read together. At 25:45 he explains made it still as made it lasting, never passing, stretched out, neither taken away nor reduced by the sun. At 56:30 he explains shade extended in nearly the same words. He does not draw the connection himself, yet it is there in his wording. The fixed shade that Allah could have given this world, and did not, is like the shade He promises to the companions of the right. Here shade has to move. There it can stay.",
+            "bn": "দুই আয়াত নিয়ে তাবারীর কথা পাশাপাশি পড়া যায়। ২৫:৪৫ আয়াতে ‘স্থির করে রাখা’র ব্যাখ্যায় তিনি বলেন: স্থায়ী করা, যা মিলিয়ে যায় না, ছড়িয়ে থাকে, সূর্য যাকে মুছেও দেয় না, কমায়ও না। ৫৬:৩০ আয়াতে বিস্তৃত ছায়ার ব্যাখ্যাও তিনি দেন প্রায় একই শব্দে। যোগসূত্রটা তিনি নিজে টানেননি, তবে তাঁর শব্দেই তা আছে। যে স্থির ছায়া আল্লাহ এই দুনিয়াকে দিতে পারতেন অথচ দেননি, ডান দিকের মানুষদের জন্য তাঁর ওয়াদা করা ছায়া তেমনই। এখানে ছায়াকে সরতেই হয়। সেখানে সে থেকে যেতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Like the Hour Before Sunrise",
+          "bn": "সূর্য ওঠার আগের প্রহরের মতো"
+        },
+        "p": [
+          {
+            "en": "Why does this shade never shift? Because nothing is there to shift it. The whole Garden is shade with no sun alongside it, al-Qurtubi writes. At-Tabari gives the same reason at 13:35, where the Garden's shade is called lasting: there is no sun in it. Ibn Kathir reports from ad-Dahhak, as-Suddi and Abu Hazra, on the words of this verse, that it is not cut off, with no sun there and no heat, like the time before the break of dawn.",
+            "bn": "এ ছায়া কখনো সরে না কেন? কারণ তাকে সরানোর মতো কিছুই সেখানে নেই। কুরতুবী লেখেন, জান্নাতের পুরোটাই ছায়া, তার সঙ্গে কোনো সূর্য নেই। ১৩:৩৫ আয়াতে জান্নাতের ছায়াকে স্থায়ী বলা হয়েছে, আর সেখানে তাবারীও একই কারণ দেখান: তাতে কোনো সূর্য নেই। এ আয়াতের কথাগুলো নিয়ে ইবন কাসীর দাহহাক, সুদ্দী ও আবু হাযরা থেকে বর্ণনা করেন: ছায়াটা থামে না, সেখানে সূর্যও নেই, গরমও নেই। সময়টা যেন ভোরের আলো ফোটার আগের মতো।"
+          },
+          {
+            "en": "He then gives a word of Ibn Mas'ud (RA): the Garden is sajsaj, like what lies between the break of dawn and the rising of the sun. Al-Qurtubi, commenting on 76:13, explains sajsaj as extended shade, like that same hour. The two likenesses differ, since one points to the time before dawn and the other to the time after it. Both are hours everyone has known, before the heat of the day begins. These are sayings of early authorities, not of the Prophet ﷺ.",
+            "bn": "এরপর তিনি ইবন মাসউদ (রাঃ)-এর একটি কথা আনেন: জান্নাত হলো সাজসাজ, ভোর ফোটা আর সূর্য ওঠার মাঝের সময়টার মতো। ৭৬:১৩ আয়াতের আলোচনায় কুরতুবী সাজসাজ শব্দের অর্থ দেন ছড়িয়ে থাকা ছায়া, ওই একই প্রহরের মতো। দুটি উপমা হুবহু এক নয়। একটি দেখায় ভোরের আগের সময়, অন্যটি ভোরের ঠিক পরের। মিল এখানে যে দুটিই এমন এক প্রহর, যা সবার চেনা, যখন দিনের তাপ তখনো শুরু হয়নি। কথাগুলো প্রথম যুগের আলিমদের, নবী ﷺ-এর বাণী নয়।"
+          },
+          {
+            "en": "Ibn Kathir closes his note with three other verses: 4:57, where the believers are admitted to deep shade; 13:35, its fruit is lasting, and its shade; and 77:41, among shades and springs. At-Tabari makes the link from the other side. At 4:57 he explains the deep shade as sheltering and cites the words of 56:30 as its like. Each has its own reflection. Together they show that the Qur'an returns to shade when it speaks of the Garden.",
+            "bn": "ইবন কাসীর তাঁর আলোচনা শেষ করেন আরও তিনটি আয়াত দিয়ে। ৪:৫৭ আয়াতে মুমিনদের দাখিল করা হবে ঘন ছায়ায়। ১৩:৩৫ আয়াতে জান্নাতের ফল স্থায়ী, ছায়াও। ৭৭:৪১ আয়াতে মুত্তাকীরা থাকবে ছায়া আর ঝরনার মাঝে। তাবারী যোগসূত্রটা টানেন উল্টো দিক থেকে। ৪:৫৭ আয়াতের ঘন ছায়াকে তিনি বলেন আগলে রাখা ছায়া, আর তার নজির হিসেবে আনেন ৫৬:৩০ আয়াতের শব্দগুলো। ওই আয়াতগুলোর প্রতিটির আলাদা আলোচনা আছে। একসঙ্গে দেখলে বোঝা যায়, জান্নাতের কথা বলতে গিয়ে কুরআন বারবার ছায়ার কাছে ফিরে আসে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Casts the Shade?",
+          "bn": "ছায়াটা পড়ছে কীসের?"
+        },
+        "p": [
+          {
+            "en": "If there is no sun, what is the shade a shade of? The commentators record more than one answer. Al-Qurtubi quotes ar-Rabi' ibn Anas: it means the shade of the Throne. Al-Baghawi and Ibn Kathir report from Ibn 'Abbas (RA) that the extended shade is a tree in the Garden. In al-Baghawi's text it stands on the trunk of the Throne. In Ibn Kathir's it stands on a trunk, with no mention of the Throne, and its shade is as far as a rider would travel through its sides in a hundred years.",
+            "bn": "সূর্যই যদি না থাকে, তবে ছায়াটা কীসের? তাফসীরকারেরা একাধিক জবাব লিখে রেখেছেন। কুরতুবী রাবী' ইবন আনাসের কথা আনেন: এর অর্থ আরশের ছায়া। বাগাভী ও ইবন কাসীর ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, বিস্তৃত ছায়া হলো জান্নাতের একটি গাছ। বাগাভীর পাঠে গাছটি দাঁড়িয়ে আছে আরশের কাণ্ডের উপর। ইবন কাসীরের পাঠে তা একটি কাণ্ডের উপর, আরশের কোনো উল্লেখ নেই। আর তার ছায়া এত দূর ছড়ানো, যত দূর একজন আরোহী একশো বছর ধরে তার চারপাশে চলতে পারে।"
+          },
+          {
+            "en": "Ibn Kathir has a further report from Ibn 'Abbas, through 'Ikrima: in the Garden are trees that bear no fruit and are used for their shade. After the laden branches of the verses before, here is a tree whose whole purpose is that someone may sit beneath it. The commentators who carry these answers do not rank them, and this article does not either. How a shade falls where no sun shines belongs to the unseen. The texts do not explain it, so it is left there.",
+            "bn": "ইকরিমার সূত্রে ইবন আব্বাস থেকে ইবন কাসীর আরও একটি বর্ণনা আনেন: জান্নাতে এমন গাছ আছে যাতে ফল ধরে না, যার ছায়াটুকুই কাজে লাগানো হয়। আগের আয়াতের ফলে নুয়ে পড়া ডালের পরে এ এমন এক গাছ, যার একমাত্র কাজ কেউ এসে তার নিচে বসবে। যাঁরা এসব জবাব বর্ণনা করেছেন, তাঁরা কোনোটিকে অন্যটির উপরে রাখেননি, আমরাও রাখছি না। যেখানে সূর্য নেই সেখানে ছায়া কীভাবে পড়ে, তা গায়েবের বিষয়। বর্ণনাগুলো এর ব্যাখ্যা দেয় না, তাই কথাটি সেখানেই থাকুক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Century in the Saddle",
+          "bn": "শত বছরের সওয়ারি"
+        },
+        "p": [
+          {
+            "en": "A narration is tied to 56:30 by its own words. Al-Bukhari (3252) records from Abu Hurayra (RA) that the Prophet ﷺ said: \"There is a tree in Paradise (which is so big and huge that) a rider could travel in its shade for a hundred years. And if you wish, you can recite:--'In shade long extended..' (56. 30) and a place in Paradise equal to an arrow bow of one of you, is better than (the whole earth) on which the sun rises and sets.\"",
+            "bn": "একটি হাদীস নিজের শব্দেই ৫৬:৩০ আয়াতের সঙ্গে বাঁধা। বুখারী (৩২৫২) আবু হুরায়রা (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলেছেন: \"জান্নাতে এমন একটি গাছ আছে, যার ছায়ায় একজন আরোহী একশো বছর চলতে পারে। তোমরা চাইলে পড়ো: 'আর বিস্তৃত ছায়া।' (৫৬. ৩০) আর জান্নাতে তোমাদের কারও একটি ধনুক পরিমাণ জায়গা সেই সবকিছুর চেয়ে উত্তম, যার উপর সূর্য ওঠে কিংবা ডোবে।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "Another route from Abu Hurayra in al-Bukhari (4881), quoted in the reflection on 56:27, adds that the rider does not get past it, and Muslim (2826) records the narration from him too. Anas (RA) also narrates it; his wording in al-Bukhari (3251) is given with 36:56. In at-Tirmidhi's version from Anas (3293), which at-Tirmidhi grades hasan sahih, the listener is invited to recite on into the next verse, and water poured out. At-Tabari and Ibn Kathir both set out route after route of the narration under this verse.",
+            "bn": "বুখারীতে আবু হুরায়রা (রাঃ) থেকেই আরেকটি সূত্র আছে (৪৮৮১), যা ৫৬:২৭ আয়াতের আলোচনায় উদ্ধৃত হয়েছে। তাতে বাড়তি আছে, আরোহী তা পেরোতে পারে না। মুসলিমও (২৮২৬) তাঁর থেকে হাদীসটি এনেছেন। আনাস (রাঃ)-ও এটি বর্ণনা করেন; বুখারীতে তাঁর বর্ণনার শব্দ (৩২৫১) আছে ৩৬:৫৬ আয়াতের আলোচনায়। আনাস থেকে তিরমিযীর বর্ণনায় (৩২৯৩) শ্রোতাকে পরের আয়াত পর্যন্ত পড়ে যেতে বলা হয়েছে, আর ঢেলে দেওয়া পানি। তিরমিযী একে হাসান সহীহ বলেছেন। এ আয়াতের নিচে তাবারী ও ইবন কাসীর দুজনেই হাদীসটির সূত্রের পর সূত্র সাজিয়েছেন।"
+          },
+          {
+            "en": "Read al-Bukhari's wording slowly. It says nothing of how the tree looks or what it bears. It puts a rider under it, not a walker, and lets a hundred years go by in its shade. Then it turns from the vast to the small: the space of one bow in the Garden is better than everything the sun rises and sets on. A bow's length of that place already outweighs this world.",
+            "bn": "বুখারীর শব্দগুলো ধীরে পড়ুন। গাছটা দেখতে কেমন, তাতে কী ফল ধরে, কিছুই বলা হয়নি। গাছের নিচে রাখা হয়েছে একজন আরোহীকে, পায়ে হাঁটা মানুষকে নয়, আর তার ছায়াতেই কেটে যাচ্ছে একশো বছর। তারপর কথাটা বিশাল থেকে নেমে আসে ছোট্ট পরিমাপে। সূর্য যা কিছুর উপর ওঠে আর ডোবে, জান্নাতের এক ধনুক জায়গা তার সবটার চেয়ে উত্তম। সেই জায়গার এক ধনুক পরিমাণই এই দুনিয়ার চেয়ে ভারী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Long in Time, Wide in Space",
+          "bn": "সময়ে দীর্ঘ, জায়গায় প্রশস্ত"
+        },
+        "p": [
+          {
+            "en": "So the two words are opened in two directions. The gloss is about time: lasting, not cut off. The narration is about distance: a ride of a hundred years. At-Tabari does not treat these as rivals. He gives lasting as the meaning, says the reports have come with the like of what he said, and then fills his page with the reports of the rider. Al-Qurtubi and al-Baghawi likewise give the gloss first and the narration after it. A shade can be both at once.",
+            "bn": "শব্দ দুটি তাহলে দুই দিকে খোলে। অর্থের ব্যাখ্যাটা সময় নিয়ে: স্থায়ী, থামে না। হাদীসটা দূরত্ব নিয়ে: একশো বছরের পথ। তাবারী এ দুটিকে পরস্পরের বিরোধী মনে করেন না। অর্থ হিসেবে তিনি বলেন স্থায়ী, তারপর জানান যে তাঁর কথার অনুরূপ বর্ণনা এসেছে, আর এরপর পাতা ভরে দেন সেই আরোহীর বর্ণনায়। কুরতুবী আর বাগাভীও আগে অর্থ দেন, পরে হাদীস। একই ছায়া একসঙ্গে দুটোই হতে পারে।"
+          },
+          {
+            "en": "Other figures appear as well. At-Tabari reports from 'Amr ibn Maymun a journey of seventy thousand years and, by another chain, five hundred thousand years; Ibn Kathir repeats both, al-Qurtubi only the seventy thousand. Some routes from Abu Hurayra have seventy years, or seventy or a hundred, while the wording in al-Bukhari and Muslim is a hundred. 'Amr's figures are his own words, not a saying of the Prophet ﷺ, and the commentators do not say where they came from. Nothing is built on them here.",
+            "bn": "আরও কিছু সংখ্যাও পাওয়া যায়। তাবারী আমর ইবন মাইমূন থেকে এক সূত্রে বর্ণনা করেন সত্তর হাজার বছরের পথ, আরেক সূত্রে পাঁচ লক্ষ বছর। ইবন কাসীর দুটোই এনেছেন, কুরতুবী শুধু সত্তর হাজার। আবু হুরায়রা (রাঃ) থেকে কোনো কোনো সূত্রে আছে সত্তর বছর, কোথাও সত্তর অথবা একশো। তবে বুখারী ও মুসলিমের শব্দ একশো। আমরের সংখ্যাগুলো তাঁর নিজের কথা, নবী ﷺ-এর বাণী নয়। এগুলো কোথা থেকে এল, তাফসীরকারেরা তা বলেননি। এখানে তাই শুধু জানিয়ে রাখা হলো, এর উপর কিছু দাঁড় করানো হচ্ছে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Talking Beneath the Branches",
+          "bn": "ডালের ছায়ায় কথাবার্তা"
+        },
+        "p": [
+          {
+            "en": "The report of Ibn 'Abbas goes on to say what happens there. The people of the Garden come out to the tree, in Ibn Kathir's text those of the high chambers and others, and they talk in its shade. Some of them long for the amusements they knew in this world, so Allah sends a wind from the Garden, and it stirs that tree with every amusement there was in the world. Al-Baghawi has the same with small differences. It is a Companion's saying, and neither text raises it to the Prophet ﷺ.",
+            "bn": "সেখানে কী হয়, ইবন আব্বাস (রাঃ)-এর বর্ণনা তা-ও বলে। জান্নাতের মানুষেরা বেরিয়ে গাছটির কাছে আসে। ইবন কাসীরের পাঠে আছে, উঁচু কক্ষের বাসিন্দারা আর অন্যরাও। তারা তার ছায়ায় বসে কথাবার্তা বলে। কারও কারও মনে পড়ে দুনিয়ার আমোদের কথা, সাধ জাগে। তখন আল্লাহ জান্নাত থেকে এক বাতাস পাঠান, আর দুনিয়ায় যত আমোদ ছিল তার সব নিয়ে গাছটি দুলে ওঠে। সামান্য ফারাক ছাড়া বাগাভীর পাঠও একই। এটি একজন সাহাবীর কথা। কোনো পাঠেই একে নবী ﷺ-এর বাণী বলা হয়নি।"
+          },
+          {
+            "en": "In this telling the shade is a meeting place, and people come out of their rooms to talk. Anyone who has sat with family under a tree on a hot afternoon, with nothing pressing and nobody leaving, has tasted something small of the kind. Anyone who has lost such an afternoon may hear the word mamdud with a particular longing. Here company ends with the daylight. The shade of this verse does not draw in.",
+            "bn": "এ বর্ণনায় ছায়াটা দেখা-সাক্ষাতের জায়গা। মানুষ ঘর থেকে বেরিয়ে আসে কথা বলতে। গরমের দুপুরে যিনি আপনজনদের নিয়ে গাছতলায় বসেছেন, কোনো তাড়া নেই, কেউ উঠেও যাচ্ছে না, তিনি এর অতি সামান্য একটু স্বাদ পেয়েছেন। আবার এমন দুপুর যিনি হারিয়েছেন, মামদূদ শব্দটা তাঁর কানে হয়তো আলাদা এক আকুলতা নিয়ে বাজবে। এখানে আলো ফুরালে আসরও ভাঙে। এ আয়াতের ছায়া গুটিয়ে আসে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Tree We Ride Away From",
+          "bn": "যে গাছ ছেড়ে যেতে হয়"
+        },
+        "p": [
+          {
+            "en": "There is another rider and another tree. At-Tirmidhi records (2377), and grades hasan sahih, that the Prophet ﷺ rose from a mat that had marked his side, and when something softer was offered he likened himself in this world to a rider who takes shade under a tree, then goes on and leaves it. The reflection on 93:3 to 93:5 tells it. No commentary read here ties it to 56:30; the pairing is this article's. The first rider leaves his shade behind. The other rides a hundred years and is still in his.",
+            "bn": "আরও এক আরোহী আছে, আরও এক গাছ। তিরমিযী বর্ণনা করেন (২৩৭৭), আর একে হাসান সহীহ বলেন, নবী ﷺ চাটাই থেকে উঠলেন, তাঁর পাশে চাটাইয়ের দাগ বসে গেছে। নরম কিছু বিছিয়ে দেওয়ার কথা উঠলে তিনি দুনিয়ায় নিজের অবস্থার তুলনা দিলেন এমন আরোহীর সঙ্গে, যে গাছের ছায়ায় একটু জিরিয়ে নেয়, তারপর গাছটা ছেড়ে চলে যায়। ৯৩:৩ ও ৯৩:৫ আয়াতের আলোচনায় ঘটনাটি আছে। এখানে দেখা কোনো তাফসীর একে ৫৬:৩০ আয়াতের সঙ্গে জোড়েনি, পাশাপাশি রাখাটা আমাদের। এক আরোহী ছায়া পেছনে ফেলে যায়। আরেকজন একশো বছর চলেও ছায়ার ভেতরেই থাকে।"
+          },
+          {
+            "en": "That gives us a way to hold the shelters of this life. A roof, a parent, a good friend, a year of health: each is real shade, and each one moves. The verse does not ask us to despise them. Thank Allah for them while they are over you, and be one for somebody else, with water for the labourer at noon or a kind word for a person who has stood in the heat too long. And when the light creeps up to your feet and you have to shift your chair, let it remind you of zill mamdud.",
+            "bn": "এ থেকে শেখা যায়, দুনিয়ার আশ্রয়গুলোকে কীভাবে ধরে রাখতে হয়। মাথার উপর ছাদ, মা-বাবা, ভালো বন্ধু, সুস্থতার একটা বছর: প্রতিটিই সত্যিকার ছায়া, আর প্রতিটিই সরে যায়। আয়াত এগুলোকে তুচ্ছ করতে বলে না। যতদিন মাথার উপর আছে, আল্লাহর শোকর করুন। অন্য কারও জন্য নিজেও ছায়া হোন। দুপুরের রোদে খাটা শ্রমিককে পানি দিন, অনেকক্ষণ তাপে দাঁড়িয়ে থাকা মানুষটিকে একটা নরম কথা বলুন। আর রোদ যখন পায়ের কাছে এসে পড়বে, চেয়ারটা একটু সরাতে হবে, তখন যিল্লিম মামদূদের কথা মনে করুন।"
+          }
+        ]
+      }
+    ]
+  },
   "56:31": {
     "sections": [
       {

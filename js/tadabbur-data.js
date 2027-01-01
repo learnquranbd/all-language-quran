@@ -73183,6 +73183,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Open time is for turning back, not for getting away, since no road leads out of Allah's reach; and when you give others notice, let it begin when they hear it.",
     "lessonBn": "হাতে পাওয়া সময় ফিরে আসার জন্য, পালানোর জন্য নয়, কারণ আল্লাহর নাগালের বাইরে কোনো রাস্তা যায় না। আর কাউকে নোটিশ দিলে তার মেয়াদ গুনুন সে শোনার দিন থেকে।"
+  },
+  "56:30": {
+    "reflectionEn": "Shade is the first thing we look for when the sun is hard, and one of the first things to leave us. You sit down under a tree, and within the hour the edge of the light has reached your feet. You get up and move. The people of the right are promised, in two words, a shade that stretches on, with nothing to push it back and no need to move again. I think of everyone who works without cover today, and of how a wall, a tree or a parent once kept the heat off me. Did I notice while it lasted? I can thank Allah for each passing shelter, and keep walking towards the one that stays.",
+    "reflectionBn": "রোদ চড়া হলে আমরা সবার আগে ছায়া খুঁজি। আবার আমাদের ছেড়ে সবার আগে যা সরে যায়, ছায়া তারই একটা। গাছের নিচে বসলেন, ঘণ্টা না পেরোতেই রোদ এসে পায়ে ঠেকল। উঠে আবার সরে বসতে হয়। ডান দিকের মানুষদের জন্য দুটি মাত্র শব্দে ওয়াদা এসেছে এমন ছায়ার, যা ছড়িয়েই থাকে। কিছুই তাকে হটিয়ে দেয় না, বারবার জায়গা বদলাতেও হয় না। আজ যারা মাথার উপর কোনো আড়াল ছাড়াই খাটছে, তাদের কথা মনে পড়ে। মনে পড়ে, একদিন কোনো দেয়াল, কোনো গাছ কিংবা মা-বাবা আমার গা থেকে তাপটুকু আড়াল করে রেখেছিলেন। যতদিন ছিল, আমি কি টের পেয়েছিলাম? সরে যাওয়া প্রতিটি আশ্রয়ের জন্য আমি আল্লাহর শোকর করতে পারি, আর হেঁটে যেতে পারি সেই ছায়ার দিকে, যা থেকে যায়।",
+    "pointsEn": [
+      "Whose shade am I sitting in these days, and have I thanked Allah, and them, for it?",
+      "Which comfort do I treat as permanent, though I can already see it moving?",
+      "Who near me is standing in the heat, at work, in debt or in grief, and what cover could I offer this week?",
+      "If a shade without end is promised to the people of the right, which of my daily deeds leads in that direction?",
+      "When a shelter I loved was taken from me, did I only mourn it, or did it also teach me to want what lasts?"
+    ],
+    "pointsBn": [
+      "আজকাল আমি কার ছায়ায় বসে আছি? সে জন্য আল্লাহর শোকর করেছি কি, আর সেই মানুষটিকে ধন্যবাদ দিয়েছি কি?",
+      "কোন আরামকে আমি চিরদিনের ধরে নিয়েছি, অথচ চোখের সামনেই দেখছি তা সরে যাচ্ছে?",
+      "আমার কাছের কে এখন রোদে দাঁড়িয়ে আছে, কাজের চাপে, ঋণে কিংবা শোকে? এ সপ্তাহে আমি তাকে কোন আড়ালটুকু দিতে পারি?",
+      "ডান দিকের মানুষদের জন্য যদি অশেষ ছায়ার ওয়াদা থাকে, আমার রোজকার কোন আমলটা সেদিকে এগোচ্ছে?",
+      "প্রিয় কোনো আশ্রয় যখন হারিয়েছি, তখন কি শুধু কেঁদেছি, নাকি যা টিকে থাকে তা চাইতেও শিখেছি?"
+    ],
+    "lessonEn": "Every shade in this world moves on; thank Allah for the shelter you have, be shelter for someone else, and work for the shade that never draws back.",
+    "lessonBn": "দুনিয়ার সব ছায়াই একসময় সরে যায়। যে আশ্রয় পেয়েছেন তার জন্য আল্লাহর শোকর করুন, অন্যের জন্য ছায়া হোন, আর আমল করুন সেই ছায়ার আশায় যা কখনো গুটিয়ে যায় না।"
   }
 };
 
