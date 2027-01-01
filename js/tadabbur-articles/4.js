@@ -2887,6 +2887,182 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "4:26": {
+    "sections": [
+      {
+        "h": {
+          "en": "Reasons After the Rules",
+          "bn": "বিধানের পরে তার উদ্দেশ্য"
+        },
+        "p": [
+          {
+            "en": "Yuridu Allahu li-yubayyina lakum wa-yahdiyakum sunana alladhina min qablikum wa-yatuba 'alaykum, wallahu 'alimun hakim: Allah wants to make clear to you, to guide you to the ways of those before you, and to turn towards you, and Allah is Knowing, Wise. The verse follows the rulings on marriage in 4:22 to 4:25. Nothing about those rulings is decided here. This verse says what their Giver wants by them.",
+            "bn": "ইউরীদুল্লাহু লিইউবাইয়িনা লাকুম ওয়া ইয়াহদিয়াকুম সুনানাল্লাযীনা মিন কাবলিকুম ওয়া ইয়াতূবা আলাইকুম, ওয়াল্লাহু আলীমুন হাকীম: আল্লাহ চান তোমাদের কাছে স্পষ্ট করে দিতে, তোমাদের আগের লোকদের পথ দেখাতে, আর তোমাদের দিকে ফিরে তাকাতে। আল্লাহ সর্বজ্ঞ, প্রজ্ঞাময়। ৪:২২ থেকে ৪:২৫ আয়াতে বিয়ের বিধান এসেছে, তার ঠিক পরেই এ আয়াত। সেসব বিধানের কোনো ফয়সালা এখানে করা হচ্ছে না। বিধান যিনি দিলেন, এসব দিয়ে তিনি কী চান, এ আয়াত সে কথাই বলে।"
+          },
+          {
+            "en": "A single verb, yuridu, He wants, governs three things: making clear, guiding and turning. 4:27 and 4:28, each with its own reflection, go on to say what else He wants. The Muyassar ties our verse to what came before: by these laws, Allah wants to explain to you the landmarks of His religion. As-Sa'di hears in it Allah's great favour, how well He raises His believing servants, and the ease of His religion.",
+            "bn": "ইউরীদু, তিনি চান: এই এক ক্রিয়ার অধীনে তিনটি কাজ। স্পষ্ট করা, পথ দেখানো, ফিরে তাকানো। তিনি আর কী চান, তা বলে ৪:২৭ ও ৪:২৮, দুটিরই আলাদা আলোচনা আছে। মুয়াসসার আয়াতটিকে আগের কথার সঙ্গে বেঁধে দেয়: এসব বিধান দিয়ে আল্লাহ তোমাদের সামনে তাঁর দ্বীনের নিশানাগুলো খুলে ধরতে চান। সা'দী এখানে শোনেন আল্লাহর বিরাট অনুগ্রহের কথা, মুমিন বান্দাদের তিনি কত সুন্দর করে গড়ে তোলেন সে কথা, আর তাঁর দ্বীন যে সহজ সে কথা।"
+          },
+          {
+            "en": "At-Tabari, under 4:31, relays that Ibn 'Abbas (RA) counted eight verses of this surah as better for this community than all that the sun has risen and set upon. This verse is the first on his list. None of the commentaries read here gives an occasion of revelation for it, and none attaches a hadith to it.",
+            "bn": "৪:৩১ আয়াতের আলোচনায় তাবারী বর্ণনা করেন, ইবন আব্বাস (রাঃ) এ সূরার আটটি আয়াত গুনে বলেছেন, সূর্য যা কিছুর উপর উদিত হয়েছে আর অস্ত গেছে, এ উম্মতের জন্য এগুলো তার চেয়ে উত্তম। সেই তালিকার প্রথম আয়াত এটি। এখানে পড়া তাফসীরগুলোর কোনোটিই আয়াতটি নাযিলের কোনো উপলক্ষ জানায় না, এর সঙ্গে কোনো হাদীসও জোড়ে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Letter, Two Explanations",
+          "bn": "এক হরফ, দুই ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "The grammarians stopped at the letter lam. Al-Qurtubi points out that this verse says li-yubayyina, while 4:28 says an yukhaffifa, with an. At-Tabari records two explanations. The first takes the lam as giving a purpose: Allah wants this for the sake of making things clear to you. Those who say so compare 42:15, where the Prophet ﷺ is told to say that he was commanded li-a'dila, to be just.",
+            "bn": "ব্যাকরণবিদেরা থেমেছেন লাম হরফটিতে। কুরতুবী দেখান, এ আয়াতে আছে লিইউবাইয়িনা। অথচ ৪:২৮ আয়াতে আছে আন ইউখাফফিফা, আন দিয়ে। তাবারী দুটি ব্যাখ্যা আনেন। প্রথমটিতে লাম উদ্দেশ্য বোঝায়: আল্লাহ এটা চান তোমাদের কাছে স্পষ্ট করে দেওয়ার জন্য। এ মতের লোকেরা মিলিয়ে দেখান ৪২:১৫, যেখানে নবী ﷺ-কে বলতে বলা হয়েছে যে তাঁকে আদেশ করা হয়েছে লিআ'দিলা, ন্যায়বিচার করার জন্য।"
+          },
+          {
+            "en": "The second says the lam does the work of an, that: Allah wants that He make clear to you. The Arabs exchange the two after verbs of wanting and commanding, they say, because both look to what has not yet happened. In 61:8 people want li-yutfi'u, to put out the light of Allah; in 9:32 the same want is worded an yutfi'u. At-Tabari prefers this explanation, and al-Baghawi gives no other.",
+            "bn": "দ্বিতীয় ব্যাখ্যায় লাম এখানে আন-এর কাজ করে, অর্থাৎ 'যে': আল্লাহ চান যে তিনি তোমাদের কাছে স্পষ্ট করে দেবেন। তাঁরা বলেন, চাওয়া আর আদেশ করার ক্রিয়ার পরে আরবরা এ দুটিকে অদলবদল করে, কারণ দুই ক্রিয়াই তাকিয়ে থাকে এমন কিছুর দিকে যা এখনো ঘটেনি। ৬১:৮ আয়াতে লোকেরা আল্লাহর নূর নেভাতে চায় লিইউতফিঊ শব্দে, ৯:৩২ আয়াতে একই চাওয়া এসেছে আন ইউতফিঊ শব্দে। তাবারী এ ব্যাখ্যাকেই অগ্রাধিকার দেন, আর বাগাভী শুধু এটিই বলেন।"
+          },
+          {
+            "en": "Al-Qurtubi gives the second view from al-Farra', with a line of poetry: \"I want to forget her memory, yet it is as though Layla appears to me on every road\" (our translation). Then he reports, through an-Nahhas, that az-Zajjaj called it a mistake. If the lam meant an, he argued, a second lam could be put before it, as can be done with kay. On either account, what Allah wants for you is clarity.",
+            "bn": "কুরতুবী দ্বিতীয় মতটি আনেন ফাররা থেকে, সঙ্গে কবিতার একটি চরণ: \"আমি তার স্মৃতি ভুলতে চাই, অথচ মনে হয় লায়লা যেন প্রতিটি পথে আমার সামনে এসে দাঁড়ায়\" (আমাদের অনুবাদ)। তারপর নাহহাসের সূত্রে জানান, যাজ্জাজ এ মতকে ভুল বলেছেন। তাঁর যুক্তি, লামের অর্থ আন হলে তার আগে আরেকটি লাম বসানো যেত, যেমন কাই শব্দের আগে বসে। যে ব্যাখ্যাই নিন, আল্লাহ আপনার জন্য যা চান তা হলো স্পষ্টতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Made Clear, but What?",
+          "bn": "কী স্পষ্ট করা হলো?"
+        },
+        "p": [
+          {
+            "en": "The verb yubayyina has no object here. Allah wants to make clear to you, and the verse does not say what. At-Tabari says: what He has made lawful and unlawful. Ibn Kathir says the same, and adds where it is found, in what this surah has already mentioned and elsewhere. Al-Qurtubi is wider: the matter of your religion, what is good for your affairs, and what is lawful and unlawful for you.",
+            "bn": "ইউবাইয়িনা ক্রিয়াটির পরে এখানে কোনো কর্ম নেই। আল্লাহ তোমাদের কাছে স্পষ্ট করতে চান, কিন্তু কী স্পষ্ট করতে চান, আয়াত তা বলেনি। তাবারী বলেন: তিনি যা হালাল করেছেন আর যা হারাম করেছেন। ইবন কাসীরও তা-ই বলেন, আর জানিয়ে দেন তা কোথায় পাওয়া যাবে: এ সূরায় আগে যা বলা হয়েছে সেখানে, আর অন্য জায়গাতেও। কুরতুবীর কথা আরও চওড়া: তোমাদের দ্বীনের বিষয়, তোমাদের কাজকর্মের কল্যাণ, আর তোমাদের জন্য কী হালাল ও কী হারাম।"
+          },
+          {
+            "en": "Al-Baghawi brings two early voices. 'Ata' says: He makes clear to you what brings you near to Him. Al-Kalbi stays with the verse just before, and hears its counsel of patience being explained; the reflection on 4:25 gives the setting. As-Sa'di takes the widest view of all: everything you need explained to you, of truth and falsehood, of lawful and unlawful.",
+            "bn": "বাগাভী পুরোনো দিনের দুজনের কথা আনেন। আতা বলেন: যা তোমাদের তাঁর কাছে নিয়ে যায়, তিনি তা স্পষ্ট করে দেন। কালবী থাকেন ঠিক আগের আয়াতে, সেখানে সবর করার যে পরামর্শ আছে তারই ব্যাখ্যা শোনেন এখানে। সেই পরামর্শের প্রেক্ষাপট আছে ৪:২৫ আয়াতের আলোচনায়। সবচেয়ে চওড়া কথাটি সা'দীর: তোমাদের যা কিছু বুঝিয়ে দেওয়া দরকার তার সবই, হক ও বাতিল, হালাল ও হারাম।"
+          },
+          {
+            "en": "Al-Qurtubi also draws a principle from the clause. It shows, he says, that no event can be empty of a ruling from Allah, and he sets beside it the words of 6:38, We have neglected nothing in the Book; the reflection on that verse gives its readings. There is a quieter point in the small word lakum, to you. What Allah explains is explained to the people who must live by it.",
+            "bn": "এ বাক্য থেকে কুরতুবী একটি মূলনীতিও বের করেন। তাঁর মতে এতে বোঝা যায়, কোনো ঘটনাই আল্লাহর বিধানের বাইরে থাকতে পারে না। পাশে তিনি রাখেন ৬:৩৮ আয়াতের কথা, কিতাবে আমি কোনো কিছুই বাদ দিইনি। কথাটি কীভাবে পড়া হয়েছে, তা আছে ওই আয়াতের আলোচনায়। লাকুম, তোমাদের কাছে, এই ছোট শব্দটিতে আরেকটি নীরব কথা আছে। আল্লাহ যা বুঝিয়ে দেন, তা বুঝিয়ে দেন তাদেরই, যাদের তা মেনে চলতে হবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whose Roads, Exactly?",
+          "bn": "কাদের হাঁটা পথ?"
+        },
+        "p": [
+          {
+            "en": "Sunan is the plural of sunna. At-Tabari explains it here as roads and methods, al-Baghawi as laws. Who, then, are those before you? At-Tabari says: the people of faith in Allah, and His prophets. Ibn Kathir describes the roads instead: their praiseworthy ways, and following the laws of Allah that He loves and is pleased with. The Muyassar says the prophets and the righteous, and Ma'arif al-Qur'an says nearly the same.",
+            "bn": "সুনান হলো সুন্নাহ শব্দের বহুবচন। এখানে তাবারী এর অর্থ করেন পথ ও পদ্ধতি, বাগাভী করেন শরিয়ত। তাহলে তোমাদের আগের লোক কারা? তাবারী বলেন: আল্লাহর উপর ঈমান আনা মানুষেরা, আর তাঁর নবীরা। ইবন কাসীর লোকের বদলে পথের বর্ণনা দেন: তাঁদের প্রশংসনীয় রীতি, আর আল্লাহর যেসব বিধান তিনি ভালোবাসেন ও যাতে সন্তুষ্ট হন, তার অনুসরণ। মুয়াসসার বলে নবী ও নেককারদের কথা, মাআরিফুল কুরআনের কথাও প্রায় একই।"
+          },
+          {
+            "en": "As-Sa'di calls them those whom Allah has blessed, the prophets and their followers, in their praiseworthy conduct, sound deeds and complete character. His phrase recalls 1:7, the path of those whom You have blessed, which a worshipper asks for in every prayer. Al-Baghawi adds a view that names one road: He guides you to the hanifiyya, the religion of Ibrahim (AS).",
+            "bn": "সা'দীর ভাষায় তাঁরা সেসব মানুষ, যাঁদের আল্লাহ নেয়ামত দিয়েছেন: নবীরা আর তাঁদের অনুসারীরা, তাঁদের প্রশংসনীয় জীবনচলন, সঠিক কাজ আর পূর্ণ চরিত্রে। কথাটি মনে করিয়ে দেয় ১:৭, যাঁদের আপনি নেয়ামত দিয়েছেন তাঁদের পথ, যা নামাযী প্রতি নামাযে চায়। বাগাভী আরেকটি মত আনেন, যেখানে পথ একটিই: তিনি তোমাদের দেখান হানীফ মিল্লাত, ইবরাহীম (আঃ)-এর দ্বীন।"
+          },
+          {
+            "en": "Al-Qurtubi first says: those before you, from the people of truth. Then he reports a view in which yahdiyakum means He makes clear to you, and the roads are those of the people of truth and the people of falsehood alike. Another unnamed view hears a contrast: Allah tells you how those before were punished when they left His command, while to you He turns. So the past is a model, or a model and a warning together. No choice is made here.",
+            "bn": "কুরতুবী প্রথমে বলেন: তোমাদের আগের সত্যপন্থীরা। তারপর একটি মত আনেন, যেখানে ইয়াহদিয়াকুম মানে তিনি তোমাদের কাছে স্পষ্ট করেন, আর পথগুলো হকপন্থী ও বাতিলপন্থী দুই দলেরই। নাম ছাড়া আরেকটি মতে আছে দুই অবস্থার তফাত: আল্লাহ জানিয়ে দেন, আগের লোকেরা তাঁর আদেশ ছেড়ে দিলে তাদের কেমন শাস্তি হয়েছিল, আর তোমাদের দিকে তিনি ফিরে তাকান। অতীত তাহলে হয় আদর্শ, নয়তো একসঙ্গে আদর্শ ও সতর্কবার্তা। কোনো একটি মত এখানে বেছে নেওয়া হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Were They Told the Same?",
+          "bn": "তাদেরও কি একই কথা বলা হয়েছিল?"
+        },
+        "p": [
+          {
+            "en": "If Allah guides this community to the ways of those before it, were the same things forbidden to them? On the closest family al-Baghawi says yes: mothers, daughters and sisters were forbidden to those before you as well. At-Tabari explains the roads in the same way, as the methods of earlier believers and prophets in what is forbidden to you here. Ma'arif al-Qur'an tells its reader not to think that these details were laid on him alone.",
+            "bn": "আল্লাহ যদি এ উম্মতকে আগের লোকদের পথ দেখান, তবে তাদের উপরও কি একই জিনিস হারাম ছিল? সবচেয়ে কাছের আত্মীয়দের বেলায় বাগাভীর উত্তর হ্যাঁ: মা, মেয়ে ও বোন তোমাদের আগের লোকদের জন্যও হারাম ছিল। তাবারীও পথগুলোর ব্যাখ্যা করেন এভাবে: এখানে তোমাদের উপর যা হারাম হয়েছে, সে ব্যাপারে আগের মুমিন ও নবীদের নিয়ম। মাআরিফুল কুরআন পাঠককে বলে, এসব খুঁটিনাটি শুধু তোমাদের উপরই এসেছে, এমন ভেবো না।"
+          },
+          {
+            "en": "Al-Qurtubi reports that certain people of reasoning went further: whatever had been forbidden to us before this verse was forbidden to those before us too. An-Nahhas called that a mistake. The sense may be that Allah explains to you the affair of those before you who kept away from what they were forbidden. Or it may be that He makes things clear to you as He did to the prophets before you. Neither, he says, points to that claim.",
+            "bn": "কুরতুবী জানান, কিছু চিন্তাবিদ আরও এগিয়ে বলেছেন: এ আয়াতের আগে আমাদের উপর যা কিছু হারাম হয়েছিল, আগের লোকদের উপরও তার সবই হারাম ছিল। নাহহাস একে ভুল বলেছেন। অর্থ হতে পারে, তোমাদের আগে যারা নিষিদ্ধ জিনিস থেকে দূরে থাকত, আল্লাহ তাদের কথা তোমাদের জানাচ্ছেন। আবার হতে পারে, তোমাদের আগের নবীদের কাছে যেমন স্পষ্ট করেছিলেন, তোমাদের কাছেও তেমনি করছেন। তাঁর কথায়, এর কোনোটিই ওই দাবির দিকে ইশারা করে না।"
+          },
+          {
+            "en": "The wider question, how far the laws of earlier prophets bind us, divided the scholars, and the reflection on 6:90 sets out both sides. 42:13 speaks of one religion enjoined on Nuh, Ibrahim, Musa and 'Isa (AS), and 5:48 says that to each was given a law and a way. What our verse gives a believer, on most of its readings, is company: others were shown a limit before you, and they kept it.",
+            "bn": "আগের নবীদের শরিয়ত আমাদের উপর কতটুকু খাটে, এই বড় প্রশ্নে আলেমদের মতভেদ আছে। দুই পক্ষের কথাই আছে ৬:৯০ আয়াতের আলোচনায়। ৪২:১৩ বলে এক দ্বীনের কথা, যার আদেশ পেয়েছিলেন নূহ, ইবরাহীম, মূসা ও ঈসা (আঃ)। আর ৫:৪৮ বলে, প্রত্যেককে দেওয়া হয়েছিল একটি শরিয়ত ও একটি পথ। বেশির ভাগ ব্যাখ্যা অনুযায়ী এ আয়াত মুমিনকে দেয় সঙ্গ: আপনার আগেও অন্যদের সীমা দেখানো হয়েছিল, আর তাঁরা তা মেনে চলেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Old Roads, Good and Bad",
+          "bn": "পুরোনো পথ, ভালো ও মন্দ"
+        },
+        "p": [
+          {
+            "en": "Elsewhere the word can carry a warning. 3:137 says that ways, sunan, have passed before you, and sends its hearers to see how the deniers ended. In our verse, most of these commentators hear a gift. An old road is not good because it is old. What matters is who walked it, and where it led.",
+            "bn": "অন্য জায়গায় শব্দটিতে সতর্কবার্তাও থাকে। ৩:১৩৭ বলে, তোমাদের আগে অনেক সুনান পার হয়ে গেছে, আর শ্রোতাদের পাঠায় অস্বীকারকারীদের পরিণতি দেখতে। এ আয়াতে কিন্তু এখানে পড়া বেশির ভাগ তাফসীরকার শোনেন উপহারের কথা। পথ পুরোনো হলেই ভালো হয় না। আসল কথা, সে পথে কে হেঁটেছেন আর তা কোথায় নিয়ে গেছে।"
+          },
+          {
+            "en": "A general narration, not attached to our verse by these commentaries, uses a close relative of the word. In Sahih al-Bukhari (7320), from Abu Sa'id al-Khudri (RA), the Prophet ﷺ warns his community that it will copy the ways of those before it, even where there is nothing in it for them. The reflection on 9:69 gives the wording, as a warning to the one who copies. Our verse points to another kind of following, in what Allah loves.",
+            "bn": "একটি সাধারণ হাদীসে এ শব্দেরই কাছের এক শব্দ আছে। এখানে পড়া তাফসীরগুলো হাদীসটিকে এ আয়াতের সঙ্গে জোড়েনি। সহীহ বুখারীতে (৭৩২০) আবু সাঈদ খুদরী (রাঃ)-এর বর্ণনায় নবী ﷺ নিজের উম্মতকে সতর্ক করেন: তারা আগের লোকদের চালচলন নকল করবে, এমনকি সেখানেও, যেখানে তাদের পাওয়ার কিছু নেই। পুরো কথাটি আছে ৯:৬৯ আয়াতের আলোচনায়, যে নকল করে তার জন্য সতর্কবার্তা হিসেবে। আমাদের আয়াত দেখায় অন্য রকম অনুসরণ, আল্লাহ যা ভালোবাসেন তাতে।"
+          },
+          {
+            "en": "Where a commentator mentions people of falsehood, or people who were punished, he is explaining a word about the past. The verse licenses nothing against any living person or community, and gives nobody a reason to look down on a neighbour of another faith. Its question is put to the reader: of all the roads behind me, which am I walking?",
+            "bn": "কোনো তাফসীরকার যখন বাতিলপন্থীদের কথা বা শাস্তি পাওয়া লোকদের কথা বলেন, তিনি অতীত নিয়ে একটি শব্দের ব্যাখ্যা করেন। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এ আয়াত দেয় না। অন্য ধর্মের প্রতিবেশীকে ছোট করে দেখার কোনো কারণও কাউকে দেয় না। আয়াতের প্রশ্নটা পাঠকের নিজের কাছে: আমার পেছনে এত পথ পড়ে আছে, আমি হাঁটছি কোনটিতে?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Turned To in Three Ways",
+          "bn": "ফিরে তাকানোর তিন অর্থ"
+        },
+        "p": [
+          {
+            "en": "Yatuba 'alaykum, that He turn towards you, is the third want. 4:27 repeats it, and the reflection there follows the word. On our verse al-Baghawi lists three readings. He passes over what you fell into before He made things clear. Or He brings you back from disobedience to obeying Him. Or He grants you the success to repent. At-Tabari joins the first two: Allah wants to return you to obedience in what you used to do before Islam, and, as you turn back, to pardon what is past.",
+            "bn": "ইয়াতূবা আলাইকুম, তোমাদের দিকে ফিরে তাকাবেন, এটি তৃতীয় চাওয়া। ৪:২৭ কথাটি আবার বলে, শব্দটির আলোচনা আছে সেখানে। আমাদের আয়াতে বাগাভী তিনটি অর্থ আনেন। স্পষ্ট করে দেওয়ার আগে তোমরা যা করে ফেলেছ, তিনি তা মাফ করে দেন। অথবা নাফরমানি থেকে তোমাদের তাঁর আনুগত্যে ফিরিয়ে আনেন। অথবা তোমাদের তওবার তাওফীক দেন। তাবারী প্রথম দুটিকে জুড়ে দেন: ইসলামের আগে তোমরা যা করতে, সে ব্যাপারে আল্লাহ তোমাদের আনুগত্যে ফেরাতে চান, আর তোমরা ফিরে এলে পেছনের গুনাহ মাফ করতে চান।"
+          },
+          {
+            "en": "As-Sa'di finds two kindnesses in it. One comes before the sin: Allah is gentle with you in your circumstances and in what He legislates, so that you can stop at His limits and your sins grow fewer. This too, he says, is part of His turning. The other comes after: when they sin, He opens the doors of mercy, puts it into their hearts to return, and then accepts what He helped them to do.",
+            "bn": "সা'দী এতে দুটি দয়া দেখেন। একটি গুনাহের আগে: তোমাদের অবস্থায় আর তাঁর দেওয়া বিধানে আল্লাহ তোমাদের সঙ্গে কোমল আচরণ করেন, যাতে তোমরা তাঁর সীমায় থামতে পারো আর গুনাহ কমে আসে। তাঁর মতে এটিও আল্লাহর ফিরে তাকানোর অংশ। অন্যটি গুনাহের পরে: বান্দা গুনাহ করলে তিনি রহমতের দরজা খুলে দেন, অন্তরে ফিরে আসার টান জাগান, তারপর যে কাজের তাওফীক নিজেই দিয়েছেন তা কবুল করেন।"
+          },
+          {
+            "en": "Notice the order: the explanation, then the road, then the turning. 9:115 says likewise that Allah would not let a people go astray after guiding them until He had made clear to them what to guard against. Nor is the turning a cover for someone who means to carry on. At-Tabari ties the pardon to your own returning and repenting, and al-Qurtubi ends his comment with Allah knowing those who repent.",
+            "bn": "ক্রমটা খেয়াল করুন: আগে বুঝিয়ে দেওয়া, তারপর পথ, তারপর ফিরে তাকানো। ৯:১১৫ আয়াতেও আছে, কোনো জাতিকে হেদায়েত দেওয়ার পর আল্লাহ তাদের পথহারা করেন না, যতক্ষণ না কী থেকে বাঁচতে হবে তা তাদের কাছে স্পষ্ট করে দেন। আবার যে গুনাহ চালিয়েই যেতে চায়, এ ফিরে তাকানো তার জন্য আড়াল নয়। তাবারী মাফ পাওয়াকে বাঁধেন আপনার নিজের ফিরে আসা ও তওবার সঙ্গে। আর কুরতুবী কথা শেষ করেন এই বলে যে, কারা তওবা করে আল্লাহ তা জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He Knows What Mends You",
+          "bn": "কিসে আপনার ভালো, তিনি জানেন"
+        },
+        "p": [
+          {
+            "en": "The verse ends with two names, 'Alim and Hakim, as 4:24 did. At-Tabari explains the first: Allah knows what sets His servants right in their religion and their worldly life, knows what they do and what they leave of the lawful and the unlawful. The second is His wisdom in how He manages them. The Muyassar places the wisdom in the law itself: He is wise in what He has legislated for you.",
+            "bn": "আয়াতের শেষে দুটি নাম, আলীম ও হাকীম, যেমন ছিল ৪:২৪ আয়াতের শেষে। তাবারী প্রথমটির ব্যাখ্যা করেন: দ্বীন ও দুনিয়ায় কিসে বান্দাদের ভালো হয় আল্লাহ তা জানেন, হালাল ও হারামের মধ্যে তারা কী করে আর কী ছাড়ে তা-ও জানেন। দ্বিতীয়টি হলো তাদের পরিচালনায় তাঁর হিকমত। মুয়াসসার সেই হিকমতকে রাখে খোদ বিধানের ভেতরে: তোমাদের জন্য তিনি যে বিধান দিয়েছেন, তাতে তিনি প্রজ্ঞাময়।"
+          },
+          {
+            "en": "As-Sa'di says it is from His knowledge that He taught you what you did not know, these limits among them, and from His wisdom that He turns to those for whom His wisdom and mercy call for it. Ma'arif al-Qur'an speaks to the reader who cannot see the reason behind a rule: these injunctions are for your own good, even though you may not understand in detail how.",
+            "bn": "সা'দী বলেন, তোমরা যা জানতে না তা যে তিনি শিখিয়েছেন, এসব সীমাও যার মধ্যে পড়ে, তা তাঁর ইলম থেকেই। আর তাঁর হিকমত ও রহমত যার জন্য দাবি করে, তার দিকে যে তিনি ফিরে তাকান, তা তাঁর হিকমত থেকে। যে পাঠক কোনো বিধানের কারণ খুঁজে পান না, মাআরিফুল কুরআন তাঁর সঙ্গে কথা বলে: এসব বিধান আপনার নিজের ভালোর জন্যই, কীভাবে তা খুঁটিয়ে বুঝতে না পারলেও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When You Pass On a Rule",
+          "bn": "নিয়ম শেখাবেন যেভাবে"
+        },
+        "p": [
+          {
+            "en": "There is a manner here for anyone who teaches, raises children or leads. Allah, who answers to no one, says that He wants to explain. A parent can learn from that: say clearly what the rule is, say who else has lived by it, and leave a way back when it is broken. A rule that arrives with all three is easier to carry.",
+            "bn": "যিনি পড়ান, সন্তান মানুষ করেন বা কাউকে পরিচালনা করেন, তাঁর জন্য এখানে একটি আদব আছে। আল্লাহ কারও কাছে জবাবদিহি করেন না, তবু তিনি বলেন যে তিনি বুঝিয়ে দিতে চান। মা-বাবা এখান থেকে শিখতে পারেন: নিয়মটা কী তা পরিষ্কার করে বলুন, আগে কারা তা মেনে চলেছেন সে কথা বলুন, আর নিয়ম ভেঙে ফেললে ফেরার পথ খোলা রাখুন। এ তিনটি সঙ্গে নিয়ে যে নিয়ম আসে, তা বয়ে চলা সহজ।"
+          },
+          {
+            "en": "Then take one command that feels heavy and ask three things. Have I understood it, or do I need to ask someone with knowledge? Who kept it before me, which prophet, perhaps which grandmother? And if I have already broken it, what keeps me from going back today? A short supplication in the verse's own words, not a narration: O Allah, You want to make things clear to us, so let us understand; guide us to the ways of the righteous before us; and turn towards us, for You are the Knowing, the Wise.",
+            "bn": "এবার ভারী লাগে এমন একটি আদেশ নিন, আর তিনটি প্রশ্ন করুন। আমি কি এটা বুঝেছি, নাকি কোনো জ্ঞানী মানুষকে জিজ্ঞেস করা দরকার? আমার আগে কে এটা মেনে চলেছেন, কোন নবী, হয়তো কোন দাদি বা নানি? আর যদি ভেঙেই ফেলে থাকি, আজই ফিরতে আমাকে আটকাচ্ছে কী? আয়াতের শব্দ ধরেই ছোট একটি দোয়া, এটি কোনো বর্ণনা নয়: হে আল্লাহ, আপনি আমাদের কাছে স্পষ্ট করতে চান, তাই আমাদের বুঝ দিন। আমাদের আগের নেককারদের পথ দেখান। আর আমাদের দিকে ফিরে তাকান, আপনিই তো সর্বজ্ঞ, প্রজ্ঞাময়।"
+          }
+        ]
+      }
+    ]
+  },
   "4:27": {
     "sections": [
       {

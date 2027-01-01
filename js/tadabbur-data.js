@@ -75483,6 +75483,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Promise to guard only what you truly intend to guard. Give children room to play, and never turn someone's love into a tool for getting what you want.",
     "lessonBn": "যা সত্যিই আগলে রাখার ইচ্ছা আছে, শুধু তারই দায়িত্ব নেওয়ার কথা দিন। শিশুদের খেলার জায়গা দিন, আর নিজের উদ্দেশ্য হাসিল করতে কারও ভালোবাসাকে কখনো হাতিয়ার বানাবেন না।"
+  },
+  "4:26": {
+    "reflectionEn": "Rules can feel like a wall: do not, except, not this one. After a long page of them, the surah stops to say what the One who gave them wants. He wants to make things clear to me, so that I am not left guessing. He wants to guide me to the ways of those before me, so that I do not feel I am the first to be asked. And He wants to turn towards me, though He knows I have already slipped. I often think about what I want from Allah. This verse tells me what He wants for me. Which command have I been carrying as a bare burden, when it came with an explanation, a road and a way back?",
+    "reflectionBn": "নিয়মকে অনেক সময় দেয়াল মনে হয়: এটা নয়, ওটাও নয়, এটুকু ছাড়া। লম্বা এক পাতা বিধানের পর সূরাটি একটু থামে, আর জানিয়ে দেয় বিধানদাতা কী চান। তিনি আমাকে স্পষ্ট করে বোঝাতে চান, যাতে আন্দাজে চলতে না হয়। আমার আগের লোকদের পথ দেখাতে চান, যাতে মনে না হয় আমাকেই প্রথম বলা হচ্ছে। আর আমার দিকে ফিরে তাকাতে চান, যদিও তিনি জানেন আমার পা আগেই পিছলেছে। আল্লাহর কাছে আমি কী চাই, সে কথা প্রায়ই ভাবি। এ আয়াত বলে, আমার জন্য তিনি কী চান। কোন আদেশটাকে আমি এতদিন শুধু বোঝা ভেবে বয়ে চলেছি, অথচ তার সঙ্গে এসেছিল ব্যাখ্যা, চেনা পথ আর ফেরার রাস্তা?",
+    "pointsEn": [
+      "Which command of Allah do I keep without ever having tried to understand it, and whom could I ask this week?",
+      "Whose way am I really following in how I treat my family: people Allah loved, or simply what I grew up seeing?",
+      "When I find a limit heavy, does it help me to remember that others were asked to keep limits long before me?",
+      "Is there a past mistake, made before I knew better, that I have still not brought back to Allah?",
+      "When I give a rule at home or at work, do I explain it and leave a way back, or only announce it?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কোন আদেশটা আমি মেনে চলি, অথচ কখনো বোঝার চেষ্টা করিনি? এ সপ্তাহে কাকে জিজ্ঞেস করতে পারি?",
+      "পরিবারের সঙ্গে আমার আচরণে আমি আসলে কার পথে চলছি: আল্লাহ যাঁদের ভালোবেসেছেন তাঁদের, নাকি ছোটবেলা থেকে যা দেখে এসেছি তার?",
+      "কোনো সীমা যখন ভারী লাগে, আমার বহু আগেও অন্যদের সীমা মেনে চলতে বলা হয়েছিল, এ কথা মনে করলে কি মনটা হালকা হয়?",
+      "না জেনে করা পুরোনো এমন কোনো ভুল কি আছে, যা নিয়ে আমি আজও আল্লাহর কাছে ফিরিনি?",
+      "ঘরে বা কাজের জায়গায় নিয়ম দেওয়ার সময় আমি কি তা বুঝিয়ে বলি আর ফেরার পথ রাখি, নাকি শুধু ঘোষণা করে দিই?"
+    ],
+    "lessonEn": "Allah's commands come with His wish to explain, to guide and to turn towards you; seek to understand them, walk the road of the righteous before you, and come back when you slip.",
+    "lessonBn": "আল্লাহর আদেশের সঙ্গে আছে তাঁর বুঝিয়ে দেওয়ার, পথ দেখানোর ও আপনার দিকে ফিরে তাকানোর ইচ্ছা। তাই আদেশগুলো বুঝতে চেষ্টা করুন, আগের নেককারদের পথে চলুন, আর পা পিছলালে ফিরে আসুন।"
   }
 };
 
