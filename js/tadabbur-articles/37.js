@@ -10443,6 +10443,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "37:143": {
+    "sections": [
+      {
+        "h": {
+          "en": "Half a Sentence, Held Open",
+          "bn": "অর্ধেক বাক্যে থেমে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "Fa-lawla annahu kana mina-l-musabbihin: had he not been among those who glorify. The verse is five Arabic words long, and it ends before its sentence does. What would have followed is told in 37:144, which has its own reflection, along with the belly as a grave and the length of the stay. Here only the condition is stated. Read by itself, the verse describes Yunus (AS) by the company he belonged to. The hearer learns who he was before hearing what he was spared.",
+            "bn": "ফালাওলা আন্নাহু কানা মিনাল মুসাব্বিহীন: তিনি যদি তাসবীহকারীদের একজন না হতেন। আরবিতে পাঁচটি শব্দ, আর বাক্য শেষ হওয়ার আগেই আয়াত শেষ। তাহলে কী হতো, সে কথা আছে ৩৭:১৪৪ আয়াতে। মাছের পেট কবর হয়ে যাওয়া আর সেখানে থাকার মেয়াদ নিয়ে আলোচনাও সেখানে। এখানে আছে শুধু শর্তটুকু। আলাদা করে পড়লে আয়াতটি ইউনুস (আঃ)-এর পরিচয় দেয় তাঁর সঙ্গীদের দিয়ে। কী থেকে তিনি বাঁচলেন, তা শোনার আগেই শ্রোতা জেনে যায় তিনি কেমন মানুষ ছিলেন।"
+          },
+          {
+            "en": "Al-Qurtubi opens with a point of grammar that shows how tightly the two verses are joined. Al-Kisa'i said that anna is not given a kasra here on account of the lam, because the lam does not belong to it. An-Nahhas agreed, and named the owner: the lam comes in the answer to lawla. That lam stands at the head of 37:144, in lalabitha, he would have stayed. To explain a vowel in this verse, the grammarian has to reach into the next one.",
+            "bn": "কুরতুবী শুরু করেন ব্যাকরণের একটা কথা দিয়ে, যা দেখায় দুই আয়াত কত শক্ত করে বাঁধা। কিসাঈ বলেছেন, লামের কারণে এখানে আন্না-র হামযায় কাসরা দেওয়া হয়নি, কারণ লামটি আন্না-র নয়। নাহহাস একমত হয়ে জানিয়েছেন লামটি কার: এটি এসেছে লাওলা-র জবাবে। সেই লাম বসে আছে ৩৭:১৪৪ আয়াতের শুরুতে, লালাবিসা শব্দে, অর্থাৎ তিনি থেকে যেতেন। এই আয়াতের একটা স্বরচিহ্ন বোঝাতে গিয়েও ব্যাকরণবিদকে হাত বাড়াতে হয় পরের আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Company He Kept",
+          "bn": "কাদের একজন ছিলেন তিনি"
+        },
+        "p": [
+          {
+            "en": "The verse does not say only that he glorified. It says mina-l-musabbihin, one of those who glorify. The small word min, from among, has already placed Yunus (AS) twice in this passage: among the messengers in 37:139, and among those who lost the draw in 37:141. This is the third placing. None of the commentaries read here remarks on the repetition, but a reader can hear it. Losing the draw was one moment on one ship. Glorifying is the company his Lord counts him in.",
+            "bn": "আয়াতটি শুধু বলে না যে তিনি তাসবীহ পড়েছিলেন। বলে, মিনাল মুসাব্বিহীন, তাসবীহকারীদের একজন। মিন, মানে 'মধ্য থেকে', এই ছোট শব্দটি এ অংশে ইউনুস (আঃ)-কে এর আগে আরও দুবার কোনো না কোনো দলে রেখেছে: ৩৭:১৩৯ আয়াতে রাসূলদের মধ্যে, আর ৩৭:১৪১ আয়াতে লটারিতে হেরে যাওয়াদের মধ্যে। এবার তৃতীয়বার। এখানে পড়া কোনো তাফসীর এই পুনরাবৃত্তি নিয়ে কিছু বলেনি, তবে পাঠকের কানে তা বাজে। লটারিতে হারা ছিল এক জাহাজে এক মুহূর্তের ঘটনা। আর তাসবীহকারীদের দলটা হলো সেই দল, যেখানে তাঁর রব তাঁকে গুনেছেন।"
+          },
+          {
+            "en": "That company has other members in the same surah. In 37:166 a speech that Ibn Kathir and others take as the angels' ends with the words: and we, we are the ones who glorify, al-musabbihun. It is the same noun, with only its ending changed by its place in the sentence. No commentary read for this verse joins the two, so the link is offered as an observation from the text. One surah uses one name for the angels in their rows and for a human servant of Allah. The angels' own words are treated at 37:166.",
+            "bn": "এই দলের অন্য সদস্যরাও আছেন একই সূরায়। ৩৭:১৬৬ আয়াতে একটি কথা শেষ হয়, যাকে ইবন কাসীর ও অন্যরা ফেরেশতাদের কথা বলে ধরেছেন: আর আমরাই তো তাসবীহকারী, আল-মুসাব্বিহূন। শব্দটি একই, বাক্যে জায়গা আলাদা বলে শুধু শেষটুকু বদলেছে। এ আয়াতের জন্য পড়া কোনো তাফসীর দুটিকে জোড়া দেয়নি, তাই এ মিল আয়াতের শব্দ দেখে করা একটি পর্যবেক্ষণ মাত্র। সারিবদ্ধ ফেরেশতা আর আল্লাহর এক মানুষ-বান্দা, দুইয়ের জন্য একই সূরা একই নাম ব্যবহার করেছে। ফেরেশতাদের কথার আলোচনা আছে ৩৭:১৬৬ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Praying, Remembering, Worshipping",
+          "bn": "নামাজ, জিকির, ইবাদত"
+        },
+        "p": [
+          {
+            "en": "What does glorifying mean here? Most of the names gathered on this verse say prayer. At-Tabari's gloss is a single line: Yunus was one of those who pray to Allah, before the trial he was tested with. Ibn Kathir lists seven names for that meaning: Ibn Abbas, Sa'id ibn Jubayr, ad-Dahhak, Ata' ibn as-Sa'ib, as-Suddi, al-Hasan and Qatada. Al-Baghawi and al-Qurtubi also bring it from Ibn Abbas, and al-Qurtubi opens with it himself. He adds Muqatil, who joins obedience to it: those who pray and obey.",
+            "bn": "এখানে তাসবীহ মানে কী? এ আয়াতে যাঁদের নাম পাওয়া যায়, তাঁদের বেশির ভাগ বলেন নামাজ। তাবারীর ব্যাখ্যা এক লাইনের: যে বিপদে তাঁর পরীক্ষা হয়েছিল, তার আগে ইউনুস ছিলেন আল্লাহর জন্য নামাজ আদায়কারীদের একজন। ইবন কাসীর এ অর্থের পক্ষে সাতটি নাম দেন: ইবন আব্বাস, সাঈদ ইবন জুবাইর, দাহহাক, আতা ইবনুস সাইব, সুদ্দী, হাসান ও কাতাদা। বাগাভী আর কুরতুবীও ইবন আব্বাস থেকে এটি আনেন, কুরতুবী নিজেও এ অর্থ দিয়েই শুরু করেন। তিনি মুকাতিলের কথাও যোগ করেন, যিনি এর সঙ্গে আনুগত্য জুড়ে দেন: যাঁরা নামাজ পড়েন ও আনুগত্য করেন।"
+          },
+          {
+            "en": "Al-Baghawi leads with a different word. For him the phrase means those who remember Allah, before that time, and he adds that Yunus (AS) remembered Him often. From Wahb, both he and al-Qurtubi carry a third word, al-'abidin, the worshippers. As-Sa'di spreads the meaning wider: his abundant worship of his Lord in the time that had passed, his glorifying and his praising, and also what he said in the belly of the fish. Al-Muyassar likewise speaks of much worship and righteous work beforehand, and then of the glorifying inside.",
+            "bn": "বাগাভী শুরু করেন অন্য শব্দ দিয়ে। তাঁর কাছে এর অর্থ আল্লাহর জিকিরকারী, আর তা ওই ঘটনার আগে থেকেই। তিনি যোগ করেন, ইউনুস (আঃ) অনেক জিকির করতেন। ওয়াহব থেকে বাগাভী ও কুরতুবী দুজনেই তৃতীয় একটি শব্দ আনেন: আল-আবিদীন, ইবাদতকারী। সা'দী অর্থটাকে আরও ছড়িয়ে দেন: আগের সময়ে রবের প্রচুর ইবাদত, তাঁর তাসবীহ ও হামদ, আর সেই সঙ্গে মাছের পেটে বলা কথাগুলোও। মুয়াসসারও আগের বহু ইবাদত ও নেক আমলের কথা বলে, তারপর বলে ভেতরের তাসবীহের কথা।"
+          },
+          {
+            "en": "These glosses overlap more than they compete. Prayer contains glorifying, glorifying is a form of remembrance, and all of it is worship. What differs is how wide each commentator opens the word: from one act, the prayer, to a whole way of living with Allah. One further reading, from Sa'id ibn Jubayr, ties the word to a single sentence Yunus (AS) said inside the fish. With it comes the question on which the early teachers truly parted: not what the glorifying was, but when.",
+            "bn": "এসব ব্যাখ্যা যতটা আলাদা, তার চেয়ে বেশি একে অন্যের ভেতরে ঢুকে আছে। নামাজে তাসবীহ আছে, তাসবীহ জিকিরেরই এক রূপ, আর সবটাই ইবাদত। তফাত শুধু এখানে যে কে শব্দটাকে কতখানি খুলেছেন: কারও কাছে একটি আমল, নামাজ, আবার কারও কাছে আল্লাহর সঙ্গে গোটা জীবন কাটানো। আরেকটি ব্যাখ্যা সাঈদ ইবন জুবাইরের। তিনি শব্দটিকে বাঁধেন মাছের ভেতরে ইউনুস (আঃ)-এর বলা একটিমাত্র বাক্যের সঙ্গে। এখান থেকেই ওঠে সেই প্রশ্ন, যেখানে প্রথম যুগের শিক্ষকেরা সত্যিই আলাদা হয়েছেন: তাসবীহটা কী, তা নয়, বরং কখন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Small Verb Kana",
+          "bn": "কানা, ছোট এক ক্রিয়া"
+        },
+        "p": [
+          {
+            "en": "That question touches one small verb, kana, he was. Those who place the glorifying earlier read the verse as looking back. At-Tabari says before the trial; al-Baghawi says before that; and al-Qurtubi quotes ar-Rabi' ibn Anas: had he not had righteous work before that. In al-Qurtubi's wording Qatada says he used to pray before that, and so Allah saved him. The reflection on 37:144 sets out the names and reports on each side in full. What matters here is the word itself: on this view kana keeps its past, and the verse speaks of a settled habit.",
+            "bn": "প্রশ্নটা গিয়ে ঠেকে ছোট একটি ক্রিয়ায়: কানা, তিনি ছিলেন। যাঁরা তাসবীহকে আগের সময়ে রাখেন, তাঁদের কাছে আয়াতটি পেছন ফিরে তাকায়। তাবারী বলেন, বিপদের আগে। বাগাভী বলেন, তার আগে। কুরতুবী রবী ইবন আনাসের কথা আনেন: এর আগে যদি তাঁর নেক আমল না থাকত। কুরতুবীর ভাষ্যে কাতাদা বলেন, তিনি এর আগে নামাজ পড়তেন, তাই আল্লাহ তাঁকে বাঁচালেন। দুই পক্ষের নাম ও বর্ণনা পুরোটা আছে ৩৭:১৪৪ আয়াতের আলোচনায়। এখানে দেখার বিষয় শব্দটাই: এ মতে কানা তার অতীত ধরে রাখে, আর আয়াতটি বলে পাকা এক অভ্যাসের কথা।"
+          },
+          {
+            "en": "Al-Qurtubi is the one who spells out what the other view asks of the verb. If the glorifying is what Yunus (AS) did in the belly of the fish, he says, then kana is za'ida, an extra word, and the phrase means: were it not that he is one of those who glorify. So the grammar follows the timing. Kana either carries years of worship behind it, or it steps back and leaves the glorifying of that one dark place standing alone. Neither reading leaves the verse without glorifying in it.",
+            "bn": "অন্য মতটি নিলে ক্রিয়াটির কী হয়, তা খুলে বলেন কুরতুবী। তাসবীহ যদি মাছের পেটের ভেতরের হয়, তাঁর মতে কানা তখন যায়েদা, মানে অতিরিক্ত শব্দ। তখন কথাটা দাঁড়ায়: তিনি যদি তাসবীহকারীদের একজন না হন। অর্থাৎ সময়ের হিসাব বদলালে ব্যাকরণও বদলায়। কানা হয় নিজের পেছনে বহু বছরের ইবাদত বয়ে আনে, নয়তো সরে দাঁড়ায়, আর সামনে থাকে শুধু ওই অন্ধকার জায়গার তাসবীহ। যেভাবেই পড়া হোক, আয়াতটি তাসবীহ ছাড়া থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Al-Hasan, Reported Both Ways",
+          "bn": "হাসানের নামে দুই রকম কথা"
+        },
+        "p": [
+          {
+            "en": "On this question one early teacher is reported on both sides. In at-Tabari's entry on 37:144, Imran al-Qattan hears al-Hasan say that the verse means a prayer Yunus (AS) began in the belly of the fish. But al-Baghawi and al-Qurtubi, on this verse, have al-Hasan saying that he had no prayer in the belly of the fish; rather, he had sent righteous work ahead. One report puts the prayer inside the fish. The other says there was none there.",
+            "bn": "এই প্রশ্নে প্রথম যুগের একজন শিক্ষকের নাম পাওয়া যায় দুই পক্ষেই। ৩৭:১৪৪ আয়াতের তাফসীরে তাবারীর বর্ণনায় ইমরান আল-কাত্তান শোনেন, হাসান বলছেন, এর মানে এমন এক নামাজ, যা ইউনুস (আঃ) মাছের পেটে শুরু করেছিলেন। অথচ এ আয়াতে বাগাভী ও কুরতুবী হাসানের যে কথা আনেন, তাতে মাছের পেটে তাঁর কোনো নামাজ ছিল না, বরং তিনি আগেই নেক আমল পাঠিয়ে রেখেছিলেন। এক বর্ণনা নামাজটাকে রাখে মাছের ভেতরে, অন্যটি বলে সেখানে কোনো নামাজই ছিল না।"
+          },
+          {
+            "en": "Al-Qurtubi gives the second report in a longer form: he sent righteous work ahead in a time of ease, so Allah remembered him for it in a time of trial; righteous work lifts its doer, and if he stumbles he finds something to lean on. At-Tabari carries a word from al-Hasan on 21:87 that leans the same way, that Yunus (AS) had a past of worship and glorifying through which Allah reached him. Neither al-Baghawi nor al-Qurtubi mentions the report that says otherwise. Both stand here as they were handed down.",
+            "bn": "কুরতুবী দ্বিতীয় বর্ণনাটি আনেন আরেকটু লম্বা করে: সুখের সময়ে তিনি নেক আমল আগে পাঠিয়ে রেখেছিলেন, তাই বিপদের সময়ে আল্লাহ সেই আমলের জন্য তাঁকে স্মরণ করলেন। নেক আমল তার মালিককে উপরে তোলে, আর সে হোঁচট খেলে ভর দেওয়ার মতো কিছু পায়। ২১:৮৭ আয়াতে তাবারী হাসানের যে কথা আনেন, তার ঝোঁকও এদিকে: ইউনুস (আঃ)-এর অতীতে ইবাদত ও তাসবীহ ছিল, আর তা দিয়েই আল্লাহ তাঁর কাছে পৌঁছালেন। উল্টো কথার বর্ণনাটি বাগাভী বা কুরতুবী কেউ উল্লেখ করেননি। দুটোই এখানে থাকল, যেভাবে এসেছে সেভাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Tongue Matching the Heart",
+          "bn": "জিহ্বা আর অন্তরের মিল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi gives his own preference with the words I say. What is more evident, he holds, is that this is the glorifying of the tongue that agrees with the heart, tasbih al-lisan al-muwafiq lil-janan. He rests it on a report at-Tabari carries from Abu Hurayra (RA), for which he states no grading. Yet he does not stop there. A few lines later he sums up: Yunus (AS) was, before that, one who prayed and glorified, and in the belly of the fish he was the same.",
+            "bn": "কুরতুবী নিজের পছন্দের মতটি জানান 'আমি বলি' কথাটি দিয়ে। তাঁর মতে বেশি স্পষ্ট অর্থ হলো জিহ্বার সেই তাসবীহ, যা অন্তরের সঙ্গে মেলে: তাসবীহুল লিসান আল-মুওয়াফিক লিল-জানান। এর ভিত্তি হিসেবে তিনি আনেন আবু হুরায়রা (রাঃ) থেকে তাবারীর একটি বর্ণনা, যার মান তিনি উল্লেখ করেননি। তবে তিনি সেখানেই থামেন না। কয়েক লাইন পরে সারকথা টানেন: ইউনুস (আঃ) এর আগেও নামাজি ও তাসবীহকারী ছিলেন, মাছের পেটেও তা-ই ছিলেন।"
+          },
+          {
+            "en": "That last line gathers both sides without striking either out, and al-Muyassar and as-Sa'di do the same in their own words. As these three tell it, the man inside the fish is not a stranger who has just discovered his Lord. The tongue that spoke in the dark had been speaking in daylight. Others, as we have seen, choose between the two. But al-Qurtubi's phrase serves every reading, because a tongue that runs without the heart would be a poor habit in ease and a thin voice in trouble.",
+            "bn": "শেষ কথাটি দুই পক্ষকে এক জায়গায় আনে, কাউকে বাদ না দিয়ে। মুয়াসসার আর সা'দীও নিজেদের ভাষায় তা-ই করেন। এই তিনজনের বর্ণনায় মাছের ভেতরের মানুষটি এমন কেউ নন, যিনি এইমাত্র নিজের রবকে চিনলেন। অন্ধকারে যে জিহ্বা কথা বলল, দিনের আলোতেও সে এই কথাই বলে এসেছে। অন্যরা, যেমন দেখলাম, দুটির মধ্য থেকে বেছে নেন। তবু কুরতুবীর কথাটা সব ব্যাখ্যাতেই কাজে লাগে। অন্তর ছাড়া শুধু জিহ্বা চললে সুখের দিনে তা দুর্বল অভ্যাস, আর বিপদের দিনে ক্ষীণ আওয়াজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Old Obedience, Thanked",
+          "bn": "পুরোনো আনুগত্যের কদর"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi brings one short line from ad-Dahhak that changes how the rescue looks: shakara Allahu ta'ala lahu ta'atahu al-qadima, Allah thanked him for his old obedience. The word is thanks. In ad-Dahhak's telling, Allah honours a servant's past worship at the hour he needs it. Those earlier prayers had not vanished when the days that held them were over. They were known all along to the One for whom they had been offered.",
+            "bn": "বাগাভী দাহহাকের ছোট একটি কথা আনেন, যাতে উদ্ধারের ছবিটাই বদলে যায়: শাকারাল্লাহু তা'আলা লাহু তা'আতাহুল কাদীমা, আল্লাহ তাঁর পুরোনো আনুগত্যের কদর করলেন। শব্দটি শোকর, অর্থাৎ কৃতজ্ঞতা বা কদরের। দাহহাকের কথায়, বান্দার যখন দরকার, ঠিক তখনই আল্লাহ তার আগের ইবাদতের মর্যাদা দেন। যে দিনগুলোতে সেসব নামাজ পড়া হয়েছিল, সেই দিন ফুরালেও নামাজগুলো হারিয়ে যায়নি। যাঁর জন্য পড়া, তিনি সব সময়ই তা জানতেন।"
+          },
+          {
+            "en": "Al-Qurtubi turns this into advice. He mentions a report about having a hidden good deed, which he raises to the Prophet ﷺ, but he names no collection and no grading, so only its topic is noted here. The counsel after it is in his own voice: let the servant strive, and hold to one trait among his good deeds, sincere in it between himself and his Lord. Let him store it for the day of his need and cover it from people. Its benefit will reach him when he needs it most.",
+            "bn": "কুরতুবী এ থেকে উপদেশ বের করেন। গোপন নেক আমল রাখা নিয়ে তিনি একটি বর্ণনা নবী ﷺ-এর নামে উল্লেখ করেন, কিন্তু কোনো হাদীসগ্রন্থের নাম বা মান দেন না, তাই এখানে শুধু বিষয়টুকু বলা হলো। এর পরের উপদেশ তাঁর নিজের ভাষায়: বান্দা চেষ্টা করুক, নেক আমলের মধ্য থেকে একটি অভ্যাস আঁকড়ে ধরুক, যাতে সে নিজের আর রবের মাঝে খাঁটি থাকে। অভাবের দিনের জন্য তা জমা রাখুক, মানুষের চোখ থেকে ঢেকে রাখুক। যখন তার সবচেয়ে বেশি দরকার, তখনই এর উপকার তার কাছে পৌঁছাবে।"
+          },
+          {
+            "en": "He then points to the three men in the cave, a hadith that al-Bukhari (2215) and Muslim (2743) both record from Ibn Umar (RA). In gist: rain drives three travellers into a cave and a rock seals its mouth. Each calls on Allah by something he did for His sake: serving aged parents, walking away from a sin, keeping and growing a worker's wage. The rock shifts each time until they are free. Al-Qurtubi gives only its opening, since its fame spares him the rest. He offers it for the idea, not as part of Yunus's story.",
+            "bn": "এরপর তিনি ইশারা করেন গুহার তিনজনের হাদীসের দিকে, যা বুখারী (২২১৫) ও মুসলিম (২৭৪৩) দুজনেই ইবন উমর (রাঃ) থেকে বর্ণনা করেছেন। সারকথা: বৃষ্টিতে তিনজন পথিক গুহায় আশ্রয় নেন, আর একটা পাথর এসে মুখ বন্ধ করে দেয়। প্রত্যেকে এমন একটি কাজের উসিলায় আল্লাহকে ডাকেন, যা শুধু তাঁর জন্যই করেছিলেন: বৃদ্ধ মা-বাবার সেবা, গুনাহ থেকে সরে আসা, মজুরের পাওনা রেখে বাড়িয়ে তোলা। প্রতিবার পাথর একটু সরে, শেষে তাঁরা মুক্ত হন। কুরতুবী শুধু শুরুটুকু আনেন, কারণ হাদীসটি এতই প্রসিদ্ধ যে বাকিটা বলার দরকার পড়ে না। এটি তিনি আনেন ভাবনাটির জন্য, ইউনুস (আঃ)-এর ঘটনার অংশ হিসেবে নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Call That Lists No Deeds",
+          "bn": "যে ডাকে নিজের আমলের কথা নেই"
+        },
+        "p": [
+          {
+            "en": "One difference is worth noticing. The three men named their deeds. The call that 21:87 records from Yunus (AS) names none. It declares that there is no god but Allah, glorifies Him, and then says of himself only that he was among the wrongdoers. It is this verse, in Allah's own speech, that says he was among those who glorify. The servant chose the lowly word for himself, and his Lord gave him the honoured one. That contrast comes from setting the two verses side by side; it is not a report from the commentators.",
+            "bn": "একটা তফাত খেয়াল করার মতো। ওই তিনজন নিজেদের আমলের কথা বলেছিলেন। ২১:৮৭ আয়াতে ইউনুস (আঃ)-এর যে ডাক এসেছে, তাতে একটি আমলেরও নাম নেই। সেখানে আছে আল্লাহ ছাড়া কোনো ইলাহ না থাকার ঘোষণা, তাঁর তাসবীহ, আর নিজের সম্পর্কে শুধু এটুকু যে তিনি জালিমদের একজন ছিলেন। তিনি যে তাসবীহকারীদের একজন, সে কথা বলছে এই আয়াত, আল্লাহর নিজের কালামে। বান্দা নিজের জন্য বেছে নিলেন বিনয়ের শব্দ, আর তাঁর রব তাঁকে দিলেন সম্মানের শব্দ। দুই আয়াত পাশাপাশি রাখলে এ তফাত চোখে পড়ে, এটি তাফসীরকারদের কোনো বর্ণনা নয়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an, commenting on this verse together with the next, hears two acts in that call: tasbih, proclaiming the purity of Allah, and istighfar, seeking His forgiveness. It says the verse teaches that both have a proven effect in removing distress. It and al-Qurtubi also bring the hadith of Sa'd (RA) on a Muslim who supplicates with these words and is answered. At-Tirmidhi records it (3505) and states no grading in the text read here. The reflection on 21:87 quotes its wording and explains the call itself.",
+            "bn": "মাআরিফুল কুরআন এ আয়াত ও পরের আয়াতের আলোচনা একসঙ্গে করে, আর ওই ডাকের ভেতরে দুটি আমল শোনে: তাসবীহ, মানে আল্লাহর পবিত্রতা ঘোষণা, আর ইস্তিগফার, মানে তাঁর কাছে মাফ চাওয়া। তার ভাষ্যে, আয়াতটি শেখায় যে বিপদ দূর করতে দুটোরই পরীক্ষিত প্রভাব আছে। এ কিতাব আর কুরতুবী সা'দ (রাঃ)-এর হাদীসটিও আনেন: কোনো মুসলিম এই কথাগুলো দিয়ে দোয়া করলে তা কবুল হয়। তিরমিযী এটি বর্ণনা করেছেন (৩৫০৫), এখানে পড়া পাঠে কোনো মান উল্লেখ করেননি। হাদীসের ভাষ্য আর ডাকটির ব্যাখ্যা আছে ২১:৮৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Yardstick for Others' Trials",
+          "bn": "অন্যের বিপদ মাপার কাঠি নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse speaks of one prophet, and it speaks of him with honour. It gives no one leave to look at a person whose hardship has not lifted and conclude that they did not glorify Allah enough. Nor does it give leave to speak lightly of Yunus (AS) because he was tested. Surah al-Qalam tells the same rescue from its other end in 68:49, which has its own reflection: had a favour from his Lord not reached him. There the condition is a favour; here it is glorifying. Both are said of one servant.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একজন নবীর কথা বলে, আর বলে সম্মানের সঙ্গে। কারও কষ্ট কাটছে না দেখে কেউ যেন সিদ্ধান্ত না টানে যে সে যথেষ্ট তাসবীহ করেনি। এ আয়াত সেই অনুমতি দেয় না। ইউনুস (আঃ) পরীক্ষায় পড়েছিলেন বলে তাঁকে নিয়ে হালকা কথা বলার অনুমতিও দেয় না। একই উদ্ধারের কথা সূরা আল-কালাম বলে অন্য দিক থেকে, ৬৮:৪৯ আয়াতে, যার আলাদা আলোচনা আছে: তাঁর রবের নিয়ামত যদি তাঁর কাছে না পৌঁছাত। সেখানে শর্তটা নিয়ামতের, এখানে তাসবীহের। দুটোই বলা হয়েছে একই বান্দা সম্পর্কে।"
+          },
+          {
+            "en": "So the verse leaves a question about belonging more than about emergencies. If my name were written after that small word min, from among, which company would truthfully follow it? The commentators differ over the hour of his glorifying, and not over the company the verse puts him in. A few words with the heart behind them, said today and said again tomorrow, some of them where no one hears, are a way of walking towards that company while the sea is still calm.",
+            "bn": "তাই আয়াতটি যে প্রশ্ন রেখে যায়, তা বিপদের চেয়ে বেশি পরিচয়ের। ওই ছোট্ট মিন, 'মধ্য থেকে', শব্দটির পরে যদি আমার নামের দলটা লেখা হতো, সত্যি করে কোন দলের নাম বসত? তাসবীহটা কোন সময়ের, তা নিয়ে তাফসীরকারদের মতভেদ আছে, কিন্তু আয়াত তাঁকে কোন দলে রেখেছে, তা নিয়ে নেই। অন্তর থেকে বলা অল্প কয়েকটি কথা, আজ একবার, কাল আবার, কিছুটা এমন জায়গায় যেখানে কেউ শোনে না: সাগর শান্ত থাকতেই ওই দলের দিকে হাঁটার এ এক পথ।"
+          }
+        ]
+      }
+    ]
+  },
   "37:144": {
     "sections": [
       {

@@ -73343,6 +73343,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Claim no more for your faith than is true, keep obeying Allah and His Messenger ﷺ, and trust that no deed of yours will be lost on the way.",
     "lessonBn": "নিজের ঈমান নিয়ে যতটুকু সত্য ততটুকুই দাবি করুন, আল্লাহ ও তাঁর রসূল ﷺ-এর কথা মেনে চলতে থাকুন, আর ভরসা রাখুন যে এ পথে আপনার কোনো আমল হারাবে না।"
+  },
+  "37:143": {
+    "reflectionEn": "The verse stops in the middle of its sentence. Had he not been among those who glorify: and we wait to hear what would have happened. In that pause we learn one thing about Yunus (AS), and it is the company he belonged to. Some say he had filled his easy days with prayer. Some say he glorified Allah inside the fish. Some hold both. All of them find him among the people who say subhan Allah and mean it. I think of the lists my own name is on: my work, my family, my phone. Would anyone who watched my ordinary week count me among those who glorify? And if nobody was watching, would Allah find a few words there that I had kept for Him alone?",
+    "reflectionBn": "আয়াতটি বাক্যের মাঝখানে থেমে যায়। তিনি যদি তাসবীহকারীদের একজন না হতেন... তারপর কী হতো, তা শোনার জন্য আমরা অপেক্ষা করি। ওই বিরতিতে ইউনুস (আঃ) সম্পর্কে একটা কথাই জানা যায়: তিনি কাদের দলের মানুষ। কেউ বলেন, সুখের দিনগুলো তিনি নামাজে ভরে রেখেছিলেন। কেউ বলেন, মাছের পেটের ভেতরে তিনি তাসবীহ পড়েছিলেন। কেউ দুটোই বলেন। সবাই তাঁকে খুঁজে পান তাদের মাঝে, যারা সুবহানাল্লাহ বলে আর মন থেকে বলে। আমি ভাবি, আমার নাম কোন কোন তালিকায় আছে: কাজের, পরিবারের, ফোনের। আমার সাধারণ একটা সপ্তাহ দেখে কেউ কি আমাকে তাসবীহকারীদের একজন বলবে? আর কেউ না দেখলে, আল্লাহ কি সেখানে এমন কিছু কথা পাবেন, যা আমি শুধু তাঁর জন্যই রেখেছি?",
+    "pointsEn": [
+      "If someone described me by what I do most often, would glorifying Allah be anywhere in the description?",
+      "When I say subhan Allah, is my heart saying it too, or only my tongue?",
+      "Is there one good deed of mine that nobody knows about except Allah, and could I begin one today?",
+      "When I call on Allah in trouble, do I remind Him of what I have done, or do I begin with who He is?",
+      "Have I ever looked at someone's long hardship and quietly decided that they must not have prayed enough?"
+    ],
+    "pointsBn": [
+      "আমি সবচেয়ে বেশি যা করি, তা দিয়ে কেউ আমার পরিচয় দিলে আল্লাহর তাসবীহের কথা কি সেখানে কোথাও থাকবে?",
+      "আমি যখন সুবহানাল্লাহ বলি, আমার অন্তরও কি তা বলে, নাকি শুধু জিহ্বা?",
+      "আমার এমন কোনো নেক আমল কি আছে, যা আল্লাহ ছাড়া আর কেউ জানে না? না থাকলে আজই কি একটা শুরু করতে পারি?",
+      "বিপদে আল্লাহকে ডাকার সময় আমি কি নিজের আমলের কথা তুলি, নাকি শুরু করি তিনি কে, সেই কথা দিয়ে?",
+      "কারও দীর্ঘ কষ্ট দেখে আমি কি কখনো মনে মনে ধরে নিয়েছি যে সে নিশ্চয়ই যথেষ্ট ইবাদত করেনি?"
+    ],
+    "lessonEn": "Be counted among those who glorify Allah, with tongue and heart together, and keep some of that worship between you and Him alone.",
+    "lessonBn": "জিহ্বা আর অন্তর এক করে আল্লাহর তাসবীহকারীদের একজন হোন, আর সেই ইবাদতের কিছুটা রাখুন শুধু আপনার আর তাঁর মাঝে।"
   }
 };
 
