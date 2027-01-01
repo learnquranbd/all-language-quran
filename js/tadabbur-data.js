@@ -76341,6 +76341,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Weigh a sentence before you say it by what it is worth with Allah, then either do what you said or leave it unsaid.",
     "lessonBn": "মুখ খোলার আগে ভাবুন আল্লাহর কাছে কথাটার ওজন কত। তারপর যা বলেছেন তা করুন, নয়তো কথাটা না বলাই থাক।"
+  },
+  "50:21": {
+    "reflectionEn": "Two verses ago it was death that came. Now the same verb returns, and the one who comes is me. Every soul arrives on that Day with two beside it: a driver, so that it cannot hang back, and a witness, who knows what it did. Some hear in the witness an angel, others the deeds themselves, others a person's own hands and feet. On any of these, nothing I did will need to be guessed at. That is a sobering thought, and a comforting one as well. The witness speaks of the good along with the bad, so the kindness nobody noticed has not been lost. I cannot choose whether to make that journey. What I can still choose, today, is what there will be to say about me.",
+    "reflectionBn": "দুই আয়াত আগে এসেছিল মৃত্যু। এবার সেই একই ক্রিয়া ফিরে এল, কিন্তু যে আসছে সে আমি নিজে। সেদিন প্রত্যেক প্রাণ হাজির হবে দুজনকে সঙ্গে নিয়ে। একজন চালক, যাতে পেছনে পড়ে থাকার উপায় না থাকে। আর একজন সাক্ষী, যে জানে সে কী করেছে। সাক্ষী বলতে কেউ বোঝেন ফেরেশতা, কেউ মানুষের আমল, কেউ তার নিজেরই হাত-পা। যেটাই হোক, আমার কোনো কাজ সেদিন আন্দাজ করে নিতে হবে না। ভাবলে বুক কাঁপে, আবার সান্ত্বনাও মেলে। সাক্ষী তো মন্দের সঙ্গে ভালোটাও বলবে। যে ভালো কাজ কারও চোখে পড়েনি, তা-ও হারিয়ে যায়নি। ওই যাত্রায় যাব কি না, সে সিদ্ধান্ত আমার হাতে নেই। আমার সম্পর্কে সেদিন কী বলার থাকবে, তা ঠিক করার সুযোগ আজও আছে।",
+    "pointsEn": [
+      "If today were described by a witness who missed nothing, which hour would I most want to do over?",
+      "What good have I done that nobody saw, and can I be content that Allah had it witnessed?",
+      "Where am I hanging back from something right, as if I could always arrive later?",
+      "If my hands and feet were asked about this week, what would they say first?",
+      "Whom have I been judging, when the only soul I will arrive with is my own?"
+    ],
+    "pointsBn": [
+      "আজকের দিনটার কথা যদি এমন একজন সাক্ষী বলে যার চোখ কিছুই এড়ায়নি, তাহলে কোন সময়টুকু আমি আবার নতুন করে কাটাতে চাইতাম?",
+      "কোন ভালো কাজ করেছি যা কেউ দেখেনি? আল্লাহ তার সাক্ষী রেখেছেন, এটুকুতে কি আমার মন ভরে?",
+      "কোন ভালো কাজে আমি গড়িমসি করছি, যেন দেরি করে পৌঁছালেও সব সময় চলবে?",
+      "আমার হাত-পাকে এ সপ্তাহের কথা জিজ্ঞেস করলে তারা সবার আগে কী বলবে?",
+      "আমি হাজির হব শুধু নিজের প্রাণটা নিয়ে। তাহলে কার বিচার করতে বসে আছি?"
+    ],
+    "lessonEn": "You will be brought before Allah with a witness to all you did, good and bad; live today so that there is something good to be said.",
+    "lessonBn": "আপনাকে আল্লাহর সামনে আনা হবে, সঙ্গে থাকবে আপনার ভালো-মন্দ সব কাজের সাক্ষী। আজকের দিনটা এমনভাবে কাটান, যেন বলার মতো ভালো কিছু থাকে।"
   }
 };
 

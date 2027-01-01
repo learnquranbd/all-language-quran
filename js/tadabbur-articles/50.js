@@ -1971,6 +1971,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "50:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Death Came, Now They Come",
+          "bn": "আগে এল মৃত্যু, এবার মানুষ"
+        },
+        "p": [
+          {
+            "en": "Wa-ja'at kullu nafsin ma'aha sa'iqun wa shahid: and every soul will come, with it a driver and a witness. The verse has six Arabic words. In 50:20 the Horn is blown and the Day of the threat is named; here the people of that Day begin to arrive. At-Tabari sets the coming on the day the Horn is blown, and says to whom: every soul comes to its Lord. The verse before announces a Day. This one shows someone arriving on it, and not arriving unaccompanied.",
+            "bn": "ওয়া জাআত কুল্লু নাফসিম মাআহা সাইকুওঁ ওয়া শাহীদ: প্রত্যেক প্রাণ আসবে, তার সঙ্গে থাকবে একজন চালক ও একজন সাক্ষী। আরবীতে শব্দ ছয়টি। ৫০:২০ আয়াতে শিঙায় ফুঁ দেওয়া হলো, শাস্তির ওয়াদার দিনটির নামও বলা হলো। এখানে সেই দিনের মানুষেরা আসতে শুরু করেছে। তাবারী বলেন, এ আগমন শিঙায় ফুঁ দেওয়ার দিনে, আর প্রত্যেক প্রাণ আসবে তার রবের কাছে। আগের আয়াত একটা দিনের ঘোষণা দিয়েছিল। এ আয়াতে দেখা যায়, সেদিন কেউ একজন এসে পৌঁছাচ্ছে, আর সে সঙ্গীহীন নয়।"
+          },
+          {
+            "en": "The surah has used this verb before. In 50:19 it is death that comes: wa-ja'at sakratu l-mawt, and the stupor of death comes. Two verses later the same wa-ja'at opens the sentence, and the one who comes is the soul itself. None of the commentaries read here draws the two together, so the link is our own. In 50:19 a person is told of what he used to turn away from, and it reached him all the same. In 50:21 nothing more is on its way to him. He is the one on the way.",
+            "bn": "এ ক্রিয়াটি সূরায় আগেও এসেছে। ৫০:১৯ আয়াতে আসে মৃত্যু: ওয়া জাআত সাকরাতুল মাওত, মৃত্যুর ঘোর এসে পড়ল। দুই আয়াত পরে সেই একই ওয়া জাআত দিয়ে কথা শুরু হয়, তবে এবার যে আসে সে মানুষ নিজে। এখানে পড়া কোনো তাফসীর দুটিকে এভাবে পাশাপাশি রাখেনি, মিলটা আমাদের নিজেদের চোখে পড়া। ৫০:১৯ আয়াতে মানুষকে বলা হয় সেই জিনিসের কথা, যা থেকে সে সরে থাকতে চাইত। তবু তা তার কাছে পৌঁছে গেছে। ৫০:২১ আয়াতে তার দিকে আর কিছু এগিয়ে আসছে না। এখন পথে আছে সে নিজেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Who Walks Behind",
+          "bn": "যে চলে পেছন থেকে"
+        },
+        "p": [
+          {
+            "en": "Who is a sa'iq? Ma'arif al-Qur'an explains the word from ordinary life: a driver is whoever stays behind a herd of animals, or behind a group of people, and drives them to a particular place. So the picture is not of a guide in front, whom a traveller may follow slowly or lose sight of. As-Sa'di draws out what this means for whoever is being driven. The driver takes the soul to the standing place of the Resurrection, he says, and it is not possible for it to hang back.",
+            "bn": "সাইক কাকে বলে? মাআরিফুল কুরআন শব্দটি বোঝায় চেনা জীবন থেকে: যে লোক পশুর পাল বা একদল মানুষের পেছনে থেকে তাদের নির্দিষ্ট জায়গার দিকে হাঁকিয়ে নিয়ে যায়, সে-ই সাইক। তাহলে ছবিটা সামনে চলা কোনো পথপ্রদর্শকের নয়, যার পেছনে ধীরে হাঁটা যায়, কিংবা যাকে হারিয়েও ফেলা যায়। যাকে হাঁকানো হচ্ছে তার জন্য এর মানে কী, সা'দী তা খুলে বলেন। চালক তাকে কিয়ামতের দাঁড়ানোর জায়গায় নিয়ে যাবে, সেখান থেকে পিছিয়ে থাকা তার পক্ষে সম্ভব হবে না।"
+          },
+          {
+            "en": "Driven to where? The glosses name the destination in different ways. At-Tabari says to Allah. Mujahid, as at-Tabari relays him, says to the command of Allah. Qatada is reported with two wordings, to its Lord and to its reckoning. Ibn Kathir, al-Baghawi and the Muyassar say to the place of gathering, and Ibn Zayd adds that the angel drives a person until he actually reaches it. As we read them, these do not compete. Some name the place, some what happens there, and some the Lord before whom it happens.",
+            "bn": "হাঁকিয়ে নেবে কোথায়? গন্তব্যের কথা ব্যাখ্যাগুলোতে নানাভাবে এসেছে। তাবারী বলেন, আল্লাহর দিকে। তাবারীর বর্ণনায় মুজাহিদ বলেন, আল্লাহর হুকুমের দিকে। কাতাদা থেকে দুই রকম কথা এসেছে: তার রবের দিকে, আর তার হিসাবের দিকে। ইবন কাসীর, বাগাভী ও মুয়াসসার বলেন, হাশরের মাঠের দিকে। ইবন যায়দ যোগ করেন, মানুষটি সেখানে না পৌঁছানো পর্যন্ত ফেরেশতা তাকে হাঁকিয়ে নিয়ে যাবে। আমাদের পড়ায় এসব কথার মধ্যে বিরোধ নেই। কেউ বলছেন জায়গাটার নাম, কেউ বলছেন সেখানে কী হবে, আর কেউ বলছেন কার সামনে হবে।"
+          },
+          {
+            "en": "The same root drives two crowds in 39:71 and 39:73, one to the Fire and one to the Garden, and the reflections there describe each road. Here the roads have not yet parted, and the driving is for every soul. The root has a gentler use too. In 7:57 and 35:9 Allah drives clouds to a dead land and brings it to life with rain, and both verses then say that the dead are raised in the same way. Setting those verses beside this one is our own step: He who sends the rain where it is needed also brings each person where they must stand.",
+            "bn": "একই ধাতুর ক্রিয়ায় ৩৯:৭১ ও ৩৯:৭৩ আয়াতে দুই দলকে হাঁকিয়ে নেওয়া হয়, এক দল আগুনের দিকে, আরেক দল জান্নাতের দিকে। কোন পথ কেমন, সে কথা ওই দুই আয়াতের আলোচনায় আছে। এখানে পথ এখনো আলাদা হয়নি, হাঁকিয়ে আনা হচ্ছে প্রত্যেককে। এ ধাতুর কোমল ব্যবহারও আছে। ৭:৫৭ ও ৩৫:৯ আয়াতে আল্লাহ মেঘকে হাঁকিয়ে নেন মৃত জমিনের দিকে, বৃষ্টি দিয়ে তাকে জীবিত করেন। তারপর দুই আয়াতই বলে, মৃতদের ওঠানো হবে এভাবেই। আয়াতগুলোকে পাশাপাশি রাখা আমাদের নিজেদের কাজ। যিনি দরকারের জায়গায় বৃষ্টি পৌঁছে দেন, তিনিই প্রত্যেক মানুষকে পৌঁছে দেবেন তার দাঁড়ানোর জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "'Uthman Explains It in a Sermon",
+          "bn": "খুতবায় উসমান (রাঃ)-এর ব্যাখ্যা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari relays by two chains that 'Uthman ibn 'Affan (RA) was heard reciting this verse in a sermon and explaining it. In the first, through Yahya ibn Rafi', he says: \"A driver who drives it to Allah, and a witness who testifies about it to what it did\" (our translation). In the second, through Abu 'Isa, the driving is to the command of Allah. Ibn Kathir repeats the first. Al-Qurtubi places him on the minbar, and in his version the driver is called an angel, a word that neither of at-Tabari's two reports contains.",
+            "bn": "তাবারী দুটি সূত্রে বর্ণনা করেন, উসমান ইবন আফফান (রাঃ)-কে খুতবায় এ আয়াত পড়তে ও ব্যাখ্যা করতে শোনা গেছে। প্রথমটি ইয়াহইয়া ইবন রাফির সূত্রে। সেখানে তিনি বলেন: \"একজন চালক, যে তাকে আল্লাহর দিকে হাঁকিয়ে নেবে, আর একজন সাক্ষী, যে তার কৃতকর্মের সাক্ষ্য দেবে\" (আমাদের অনুবাদ)। দ্বিতীয়টি আবু ঈসার সূত্রে, সেখানে হাঁকিয়ে নেওয়া হয় আল্লাহর হুকুমের দিকে। ইবন কাসীর প্রথমটিই এনেছেন। কুরতুবী বলেন, উসমান (রাঃ) তখন মিম্বরে ছিলেন। তাঁর আনা ভাষ্যে চালককে ফেরেশতা বলা হয়েছে, তাবারীর দুই বর্ণনার কোনোটিতে শব্দটি নেই।"
+          },
+          {
+            "en": "Ibn Kathir adds that Mujahid, Qatada and Ibn Zayd said the same, and at-Tabari has it from al-Hasan and ar-Rabi' ibn Anas as well. Al-Qurtubi calls 'Uthman's explanation the sounder one. He supports it with a long report from Jabir ibn 'Abdullah (RA) about the angels charged with a person, which Abu Nu'aym recorded and himself called gharib, a report known by a single line. It is only mentioned here, and nothing in this reflection rests on it. The other commentaries read here attach no saying of the Prophet ﷺ to this verse.",
+            "bn": "ইবন কাসীর জানান, মুজাহিদ, কাতাদা ও ইবন যায়দও একই কথা বলেছেন। তাবারী একই ব্যাখ্যা আনেন হাসান ও রাবী ইবন আনাস থেকেও। কুরতুবীর মতে উসমান (রাঃ)-এর ব্যাখ্যাটিই বেশি সহীহ। এর পক্ষে তিনি জাবির ইবন আবদুল্লাহ (রাঃ)-এর সূত্রে লম্বা একটি বর্ণনা আনেন, মানুষের দায়িত্বে থাকা ফেরেশতাদের নিয়ে। বর্ণনাটি আবু নুআইমের সংকলনের, আর তিনি নিজেই একে গরীব বলেছেন, অর্থাৎ একক সূত্রের বর্ণনা। তাই এখানে কেবল উল্লেখটুকু থাকল, এর উপর কোনো কথা দাঁড় করানো হয়নি। এখানে পড়া অন্য তাফসীরগুলো এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো হাদীস যুক্ত করেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Is the Witness Beside Me",
+          "bn": "আমার পাশের সাক্ষীটি কে"
+        },
+        "p": [
+          {
+            "en": "'Uthman's (RA) words leave one thing open: who is it that testifies? The first answer is an angel. Ibn Kathir explains the verse as an angel who drives a person to the gathering and an angel who testifies to his deeds. He calls this the apparent sense and reports it as at-Tabari's choice, though at-Tabari's own sentence speaks only of a driver and a witness. The Muyassar says plainly that they are two angels. Al-Qurtubi reports the same from Mujahid, and al-Baghawi from others he does not name.",
+            "bn": "উসমান (রাঃ)-এর কথায় একটা প্রশ্ন খোলা থেকে যায়: সাক্ষ্যটা দেবে কে? প্রথম উত্তর, একজন ফেরেশতা। ইবন কাসীর আয়াতের ব্যাখ্যা করেন এভাবে: এক ফেরেশতা মানুষকে হাশরের দিকে হাঁকিয়ে নেবে, আরেক ফেরেশতা তার আমলের সাক্ষ্য দেবে। তাঁর মতে আয়াতের প্রকাশ্য অর্থ এটাই, আর তিনি জানান তাবারীও এটি বেছে নিয়েছেন। তবে তাবারীর নিজের বাক্যে আছে শুধু চালক ও সাক্ষীর কথা। মুয়াসসার সোজাসুজি বলে, এরা দুজন ফেরেশতা। কুরতুবী একই মত আনেন মুজাহিদ থেকে, আর বাগাভী আনেন অন্যদের থেকে, যাঁদের নাম তিনি বলেননি।"
+          },
+          {
+            "en": "The second answer is the deed. From Abu Hurayra (RA), in both Ibn Kathir and al-Qurtubi, the driver is the angel and the witness is what the person did; Ibn Kathir names ad-Dahhak and as-Suddi beside him. The third answer is the person. At-Tabari relays from Ibn 'Abbas (RA), through al-'Awfi, that the witness over him is from himself. Ibn Kathir understands this as the human being testifying about himself. Al-Qurtubi and al-Baghawi give the same narration as the hands and the feet, and the Jalalayn says the hands, the feet and others.",
+            "bn": "দ্বিতীয় উত্তর, মানুষের আমল। ইবন কাসীর ও কুরতুবী দুজনেই আবু হুরায়রা (রাঃ) থেকে আনেন: চালক হলো ফেরেশতা, আর সাক্ষী হলো মানুষটি যা করেছে তা-ই। ইবন কাসীর তাঁর সঙ্গে দাহহাক ও সুদ্দীর নামও বলেন। তৃতীয় উত্তর, মানুষ নিজে। তাবারী আওফীর সূত্রে ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন, সাক্ষী আসবে তার নিজের ভেতর থেকেই। ইবন কাসীর এর অর্থ করেন, মানুষ নিজের ব্যাপারে নিজেই সাক্ষ্য দেবে। কুরতুবী ও বাগাভী একই বর্ণনা আনেন হাত-পায়ের কথা হিসেবে। জালালাইনে আছে হাত, পা ও অন্যান্য অঙ্গ।"
+          },
+          {
+            "en": "The names do not divide neatly. Ibn Kathir lists ad-Dahhak under the deed and again under the person himself, while at-Tabari has him say that the witness is from themselves, the hands and the feet, and then add: the angels too are witnesses over them. That last clause shows that the answers need not shut each other out, at least as ad-Dahhak saw it. How the limbs speak is told at 36:65 and 24:24, and the self as its own witness at 75:14. This reflection leaves the disagreement where the commentators left it.",
+            "bn": "কে কোন দিকে, তা গুছিয়ে ভাগ করা যায় না। ইবন কাসীর দাহহাকের নাম আনেন আমলের মতের সঙ্গে, আবার মানুষ নিজেই সাক্ষী, এ মতের সঙ্গেও। তাবারীর বর্ণনায় দাহহাক বলেন, সাক্ষী তাদের নিজেদেরই হাত-পা। তারপর যোগ করেন: ফেরেশতারাও তাদের উপর সাক্ষী। শেষ কথাটুকু থেকে বোঝা যায়, অন্তত দাহহাকের চোখে এক উত্তর মানলে আরেকটি বাদ দিতে হয় না। হাত-পা কীভাবে কথা বলবে, তা আছে ৩৬:৬৫ ও ২৪:২৪ আয়াতের আলোচনায়। মানুষ কীভাবে নিজের সাক্ষী, তা আছে ৭৫:১৪ আয়াতে। তাফসীরকারেরা মতভেদ যেখানে রেখেছেন, এখানেও তা সেখানেই থাকল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Known Angels, or Others",
+          "bn": "চেনা ফেরেশতা, নাকি অন্য কেউ"
+        },
+        "p": [
+          {
+            "en": "If both are angels, have we met them already? In 50:17 and 50:18 two receivers sit at a person's right and left, and no word goes unwatched. Ma'arif al-Qur'an mentions the possibility that the driver and the witness are these same scribes, who kept a person company all through life, and the possibility that they are other angels. It does not settle the matter. At-Tabari has a short saying from Mujahid, the two angels, a writer and a witness. He also has Ibn Zayd's: one angel was put in charge of counting a person's deeds, and another drives him to the gathering.",
+            "bn": "দুজনই যদি ফেরেশতা হন, তাহলে তাঁদের কথা কি আমরা আগেই শুনেছি? ৫০:১৭ ও ৫০:১৮ আয়াতে মানুষের ডানে-বাঁয়ে দুজন গ্রহণকারী বসে আছেন, কোনো কথাই নজরের বাইরে যায় না। মাআরিফুল কুরআন একটা সম্ভাবনার কথা বলে: চালক ও সাক্ষী হয়তো সেই দুই লেখকই, যাঁরা সারা জীবন মানুষের সঙ্গে ছিলেন। আবার তাঁরা অন্য ফেরেশতাও হতে পারেন। কোনটি ঠিক, তা সেখানে চূড়ান্ত করা হয়নি। তাবারী মুজাহিদের ছোট একটি কথা আনেন: দুই ফেরেশতা, একজন লেখক ও একজন সাক্ষী। ইবন যায়দের কথাও আনেন: এক ফেরেশতার দায়িত্ব মানুষের আমল গুনে রাখা, আরেকজন তাকে হাশরের মাঠে হাঁকিয়ে নেয়।"
+          },
+          {
+            "en": "About the driver there is far less to discuss. Ma'arif al-Qur'an says the traditions agree that he is an angel. Al-Qurtubi does record one different voice, which he gives under the name Ibn Muslim: the driver is the person's companion from among the devils, called a driver because he follows behind him, even if he does not urge him on. Al-Qurtubi adds no support for it, and it is 'Uthman's (RA) explanation that he calls sounder. The companion who speaks in 50:23, and the one who speaks in 50:27, have reflections of their own.",
+            "bn": "চালককে নিয়ে আলোচনার তেমন কিছু নেই। মাআরিফুল কুরআন বলে, বর্ণনাগুলো এ ব্যাপারে একমত যে তিনি ফেরেশতা। কুরতুবী অবশ্য ভিন্ন একটি কথাও লিখে রাখেন, ইবন মুসলিম নামে একজনের: চালক হলো শয়তানদের মধ্য থেকে মানুষটির সঙ্গী। সে পেছনে পেছনে চলে বলেই তাকে চালক বলা হয়েছে, তাড়া না দিলেও। এর পক্ষে কুরতুবী কোনো দলিল আনেননি, আর যে ব্যাখ্যাকে তিনি বেশি সহীহ বলেন সেটি উসমান (রাঃ)-এর। ৫০:২৩ আয়াতে যে সঙ্গী কথা বলে আর ৫০:২৭ আয়াতে যে সঙ্গী কথা বলে, তাদের আলোচনা আছে ওই দুই জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Question, Three Scholars",
+          "bn": "এক প্রশ্ন, তিন আলেমের কাছে"
+        },
+        "p": [
+          {
+            "en": "Does every soul mean everyone? At-Tabari takes the question together with the verses around it, and relays how Ya'qub ibn 'Abd ar-Rahman az-Zuhri carried it from scholar to scholar. Zayd ibn Aslam told him that the Messenger of Allah ﷺ is meant. Salih ibn Kaysan first wanted to know whom he had already asked, then said it is the disbeliever, and told him to read what comes after. Husayn ibn 'Abdullah heard both answers and differed with both: the righteous and the wicked are meant alike, and the cover is lifted from each of them.",
+            "bn": "প্রত্যেক প্রাণ মানে কি সবাই? তাবারী প্রশ্নটি তোলেন আশপাশের আয়াতগুলোকে একসঙ্গে ধরে। তিনি বর্ণনা করেন, ইয়াকুব ইবন আবদুর রহমান যুহরী এ প্রশ্ন নিয়ে একে একে কয়েকজন আলেমের কাছে গিয়েছিলেন। যায়দ ইবন আসলাম বলেন, এখানে আল্লাহর রাসূল ﷺ-এর কথা বলা হয়েছে। সালিহ ইবন কায়সান আগে জানতে চান, আর কাকে জিজ্ঞেস করা হয়েছে। তারপর বলেন, এ হলো কাফিরের কথা, পরের আয়াতগুলো পড়ে দেখো। হুসাইন ইবন আবদুল্লাহ দুজনের উত্তর শুনে দুজনের সঙ্গেই দ্বিমত করেন। তাঁর মতে নেককার ও পাপী দুজনের কথাই বলা হয়েছে, পর্দা সরে যাবে দুজনেরই।"
+          },
+          {
+            "en": "At-Tabari also has ad-Dahhak saying that the idolaters are meant. His own choice is the widest answer, and his reason lies earlier in the surah. The passage opens in 50:16 with \"We have already created man\", and man there, he says, means all people, with no group singled out from another. What follows must then be about all of them. Al-Qurtubi reports the same division in two lines: the verse is general, for the Muslim and the disbeliever, and that is the view of the majority; or it is about the disbeliever in particular, as ad-Dahhak said.",
+            "bn": "তাবারী দাহহাকের কথাও আনেন, তাঁর মতে এখানে মুশরিকদের কথা বলা হয়েছে। তাবারী নিজে বেছে নেন সবচেয়ে বিস্তৃত উত্তরটি, আর তার কারণ খুঁজে পান সূরার আগের অংশে। ৫০:১৬ আয়াতে প্রসঙ্গটা শুরু হয় 'আমি মানুষকে সৃষ্টি করেছি' বলে। তাঁর মতে সেখানে মানুষ মানে সব মানুষ, কাউকে বাদ দিয়ে কাউকে আলাদা করা হয়নি। কাজেই পরের কথাগুলোও সবাইকে নিয়ে। কুরতুবী একই মতভেদ দুই লাইনে বলেন। এক মতে আয়াতটি মুসলিম ও কাফির সবার জন্য, আর বেশিরভাগ আলেমের মত এটাই। অন্য মতে এটি বিশেষভাবে কাফিরের ব্যাপারে, যেমনটি দাহহাক বলেছেন।"
+          },
+          {
+            "en": "One thing should be said plainly. Even where a commentator reads the verse of the disbeliever, it describes what the text describes, an arrival on that Day before Allah. It licenses nothing against any living person or community, and it gives no one the witness's place over a neighbour. On the reading most hold, there is no one to point at in any case. Every soul includes the one who recites the verse, the one who explains it and the one who is only listening.",
+            "bn": "একটা কথা সোজাসুজি বলা দরকার। কোনো তাফসীরকার যখন আয়াতটিকে কাফিরের ব্যাপারে পড়েন, তখনও আয়াত শুধু তা-ই বলে যা এর কথায় আছে: সেদিন আল্লাহর সামনে হাজির হওয়া। আজ জীবিত কোনো মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। প্রতিবেশীর উপর সাক্ষী সেজে বসার অধিকারও কাউকে দেয় না। আর বেশিরভাগ আলেম যেভাবে পড়েছেন, তাতে আঙুল তোলার মতো আলাদা কেউ থাকেই না। যে আয়াতটি তিলাওয়াত করছে, যে বোঝাচ্ছে আর যে শুধু শুনছে, প্রত্যেক প্রাণের মধ্যে তারা সবাই আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Deeds Are Witnessed Too",
+          "bn": "নেক কাজেরও সাক্ষী থাকে"
+        },
+        "p": [
+          {
+            "en": "It is easy to hear the word witness and think only of an accuser. The commentators do not. At-Tabari says the witness testifies to what the soul did in the world of good or evil; the Muyassar says of good and evil; as-Sa'di says to its deeds, the good of them and the bad. So the same voice that a person may dread will also speak of the debt quietly forgiven, the prayer in an empty room, the sharp reply that was swallowed. Nobody else may have known of these. The witness did.",
+            "bn": "সাক্ষী শব্দটা শুনলে অনেকের মনে শুধু অভিযোগকারীর ছবি আসে। তাফসীরকারেরা কিন্তু তা বলেন না। তাবারী বলেন, দুনিয়াতে মানুষ ভালো বা মন্দ যা করেছে, সাক্ষী তারই সাক্ষ্য দেবে। মুয়াসসারেও আছে ভালো ও মন্দ দুটোর কথা। সা'দী বলেন, তার আমলের সাক্ষ্য দেবে, ভালোটারও, মন্দটারও। তাহলে যে কণ্ঠকে মানুষ ভয় পায়, সেই কণ্ঠই বলবে চুপচাপ মাফ করে দেওয়া পাওনার কথা, ফাঁকা ঘরে পড়া নামাযের কথা, মুখে এসেও গিলে ফেলা কড়া জবাবের কথা। আর কেউ হয়তো এসব জানেনি। সাক্ষী জানে।"
+          },
+          {
+            "en": "Elsewhere the Qur'an says that people come to Allah alone, in 6:94 and 19:95. That does not clash with this verse, as we read it: at-Tabari explains alone in 19:95 as having no helper and no defender, and the two in 50:21 are neither. They escort and they testify. Yet testimony can be in a person's favour. A general narration in Sahih al-Bukhari (609), not attached to this verse and quoted in the reflection on 5:58, says that whoever hears the call to prayer will be a witness for the one who gave it.",
+            "bn": "কুরআন অন্য জায়গায় বলে, মানুষ আল্লাহর কাছে আসবে একা, যেমন ৬:৯৪ ও ১৯:৯৫ আয়াতে। আমাদের পড়ায় এর সঙ্গে এ আয়াতের বিরোধ নেই। ১৯:৯৫ আয়াতে একা মানে কী, তাবারী তা বলেছেন: তার কোনো সাহায্যকারী নেই, পক্ষ নিয়ে লড়ারও কেউ নেই। ৫০:২১ আয়াতের দুজন এর কোনোটিই নয়। তারা পৌঁছে দেয় আর সাক্ষ্য দেয়। তবে সাক্ষ্য মানুষের পক্ষেও যেতে পারে। সহীহ বুখারীর (৬০৯) একটি সাধারণ বর্ণনায় আছে, আযান যে-ই শোনে, সে আযানদাতার পক্ষে সাক্ষী হবে। বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়, পুরো ভাষ্য আছে ৫:৫৮ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Escort That Shows Care",
+          "bn": "এ পাহারায় আছে যত্নও"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di ends somewhere a reader may not expect. The verse, he says, shows Allah's care for His servants, His keeping of their deeds, and His repaying them with justice. Care is his first word, before the record and before the recompense. To be sent for, accompanied and given a witness is the opposite of being forgotten. He then adds that a servant must keep this matter in mind, but most people are heedless. The next verse, 50:22, takes up exactly that heedlessness.",
+            "bn": "সা'দী কথা শেষ করেন এমন জায়গায়, যা পাঠক হয়তো ভাবেননি। তিনি বলেন, এ আয়াত থেকে বোঝা যায় বান্দাদের প্রতি আল্লাহর যত্ন, তাদের আমল সংরক্ষণ করা আর ইনসাফের সঙ্গে তাদের প্রতিদান দেওয়া। আমলনামা আর প্রতিদানের আগে তিনি বলেন যত্নের কথা। যাকে ডেকে আনা হয়, সঙ্গে লোক দেওয়া হয়, যার কাজের সাক্ষী রাখা হয়, তাকে তো কেউ ভুলে যায়নি। এরপর তিনি যোগ করেন, ব্যাপারটা বান্দার মনে রাখা জরুরি, কিন্তু বেশিরভাগ মানুষ গাফেল। ঠিক এই গাফলতির কথাই আসে পরের আয়াতে, ৫০:২২-এ।"
+          },
+          {
+            "en": "Keeping it in mind can be a small habit, and what follows is our suggestion. Before sleep, go over the day as a witness would tell it, without excuses and without leaving out what was good. Thank Allah for the good. For the rest, turn back to Him, and put right what can be put right tomorrow. Further on in this surah the verb of this verse returns once more, in 50:33, for someone who came with a heart that turns back to Allah. The driver and the witness are given to every soul. That heart is something to bring.",
+            "bn": "মনে রাখাটা ছোট একটা অভ্যাস হতে পারে। নিচের কথাটা আমাদের পরামর্শ। ঘুমানোর আগে দিনটাকে একবার দেখে নিন, একজন সাক্ষী যেভাবে বলত সেভাবে। অজুহাত নয়, আবার ভালোটুকু বাদ দেওয়াও নয়। ভালোর জন্য আল্লাহর শোকর করুন। বাকিটার জন্য তওবা করুন, আর যা শুধরে নেওয়া যায় তা কাল শুধরে নিন। এ সূরাতেই এ আয়াতের ক্রিয়াটি আরেকবার ফিরে আসে, ৫০:৩৩ আয়াতে। সেখানে একজন এসেছে আল্লাহর দিকে ফেরা অন্তর নিয়ে। চালক আর সাক্ষী দেওয়া হবে প্রত্যেককেই। সেই অন্তরটা নিয়ে আসতে হয় নিজেকে।"
+          }
+        ]
+      }
+    ]
+  },
   "50:22": {
     "sections": [
       {
