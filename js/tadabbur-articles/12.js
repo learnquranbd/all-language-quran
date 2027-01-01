@@ -1995,6 +1995,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "12:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Statements, One Breath",
+          "bn": "এক নিঃশ্বাসে চারটি কথা"
+        },
+        "p": [
+          {
+            "en": "The brothers have come home at nightfall, weeping; 12:16 and its reflection tell of that arrival. 12:17 is the first speech the Qur'an gives them there. It is eighteen Arabic words long: O our father, we went racing each other, and we left Yusuf by our belongings, and the wolf ate him; and you will not believe us, even if we were truthful. Three of its statements report an event. The fourth turns to the listener and tells him what he is going to think.",
+            "bn": "রাত নামার পর ভাইয়েরা কাঁদতে কাঁদতে ঘরে ফিরেছে। সেই ফেরার কথা আছে ১২:১৬ আয়াতে ও তার আলোচনায়। ঘরে ঢুকে তারা প্রথম যা বলে, কুরআন তা জানায় ১২:১৭ আয়াতে। আরবিতে মোট ১৮টি শব্দ: হে আমাদের পিতা, আমরা পাল্লা দিতে গিয়েছিলাম, ইউসুফকে রেখে গিয়েছিলাম আমাদের জিনিসপত্রের কাছে, তখন নেকড়ে তাকে খেয়ে ফেলেছে। আর আপনি তো আমাদের বিশ্বাস করবেন না, আমরা সত্যবাদী হলেও। এর তিনটি কথায় ঘটনার খবর। চতুর্থ কথাটি শ্রোতার দিকে ফেরে, তিনি কী ভাববেন সেটা আগেই বলে দেয়।"
+          },
+          {
+            "en": "The reader already knows the report is false. 12:15 said where Yusuf (AS) was put, and 12:18 will call the blood on his shirt a lie. What this verse shows is how a false account is put together. As-Sa'di names it at once as 'udhr kadhib, a lying excuse, and Ibn Kathir says they were excusing themselves for what had happened, fima za'amu, as they claimed. None of the commentaries read here gives an occasion of revelation.",
+            "bn": "খবরটা যে মিথ্যা, পাঠক তা আগে থেকেই জানেন। ইউসুফ (আঃ)-কে কোথায় ফেলা হয়েছে, ১২:১৫ আয়াত তা বলে দিয়েছে। আর তাঁর জামার রক্তকে ১২:১৮ আয়াত মিথ্যা বলবে। মিথ্যা বিবরণ কীভাবে গড়ে ওঠে, এ আয়াত সেটাই দেখায়। সা'দী শুরুতেই একে বলেন 'উযর কাযিব', মিথ্যা অজুহাত। ইবন কাসীর বলেন, যা ঘটেছে তার জন্য তারা ওজর দেখাচ্ছিল, 'ফীমা যাআমূ', তাদের দাবি অনুযায়ী। এখানে দেখা কোনো তাফসীর এ আয়াতের আলাদা কোনো শানে নুযূল দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "On Foot, or With Arrows?",
+          "bn": "পায়ের দৌড়, নাকি তীরের পাল্লা?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi derives nastabiq from musabaqah, competing to be first. The verb does not say at what. As-Suddi, in al-Baghawi, hears feet: we were running hard. Al-Qurtubi gives the same view from as-Suddi and Ibn Hibban in a fuller wording: we were running hard to see which of us was fastest. Ibn Kathir hears arrows: natarama, we were shooting in competition. Al-Baghawi's own gloss is the same.",
+            "bn": "কুরতুবীর মতে 'নাসতাবিকু' এসেছে 'মুসাবাকা' থেকে, মানে কে আগে যেতে পারে সেই পাল্লা। কিসের পাল্লা, ক্রিয়াটি তা বলে না। বাগাভীর উদ্ধৃতিতে সুদ্দী এর মানে করেন পায়ের দৌড়: আমরা জোরে ছুটছিলাম। সুদ্দী ও ইবন হিব্বান থেকে কুরতুবী একই মত আনেন আরেকটু খুলে: আমাদের মধ্যে কে বেশি দ্রুত, তা দেখতে আমরা জোরে ছুটছিলাম। ইবন কাসীর এখানে তীরের কথা বোঝেন: 'নাতারামা', আমরা তীর ছোড়ার পাল্লা দিচ্ছিলাম। বাগাভীর নিজের দেওয়া অর্থও এ-ই।"
+          },
+          {
+            "en": "Others leave the sense open. As-Sa'di writes: either on foot, or by shooting. The Muyassar joins them, running and shooting arrows. Al-Qurtubi quotes al-Qushayri, who allows shooting, horseback or foot, and says what racing on foot is for: training oneself to run, which serves for fighting an enemy and for driving the wolf away from the sheep. As the brothers tell it, a race is exactly what gave the wolf its chance.",
+            "bn": "অন্যরা অর্থটা খোলা রাখেন। সা'দী লেখেন: হয় পায়ে দৌড়ে, নয়তো তীর ছুড়ে। মুয়াসসার দুটোকে একসঙ্গে আনে, দৌড় আর তীর ছোড়া। কুরতুবী কুশাইরীর কথা আনেন। তাঁর মতে তীর, ঘোড়া বা পা, যেকোনোটির পাল্লা হতে পারে। পায়ের দৌড়ের উদ্দেশ্যও তিনি বলেন: নিজেকে ছোটায় অভ্যস্ত করা, যা শত্রুর সঙ্গে লড়াইয়ে আর ভেড়ার পাল থেকে নেকড়ে তাড়াতে কাজে লাগে। অথচ ভাইদের বিবরণে এই পাল্লাই নেকড়েকে সুযোগ করে দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nothing Wrong With the Game",
+          "bn": "খেলাটায় দোষের কিছু ছিল না"
+        },
+        "p": [
+          {
+            "en": "Whatever the contest was, racing itself is nothing shameful. Al-Qurtubi quotes Ibn al-'Arabi, who calls it a fine trait and recalls that the Prophet ﷺ raced 'A'ishah (RA) on foot. Sunan Abu Dawud 2578 carries that report: \"Narrated Aisha, Ummul Mu'minin: while she was on a journey along with the Messenger of Allah (ﷺ): I had a race with him (the Prophet) and I outstripped him on my feet. When I became fleshy, (again) I had a race with him (the Prophet) and he outstripped me. He said: This is for that outstripping.\" Abu Dawud gives no grading with it, and it does not mention this verse.",
+            "bn": "পাল্লাটা যেমনই হোক, পাল্লা দেওয়াটা নিজে লজ্জার কিছু নয়। কুরতুবী এখানে ইবনুল আরাবীর কথা আনেন, যিনি একে চমৎকার একটি গুণ বলেন আর মনে করিয়ে দেন, নবী ﷺ আয়েশা (রাঃ)-এর সঙ্গে পায়ে দৌড়ের পাল্লা দিয়েছিলেন। সুনানে আবু দাউদে (২৫৭৮) বর্ণনাটি আছে। আয়েশা (রাঃ) এক সফরে নবী ﷺ-এর সঙ্গে ছিলেন। তিনি বলেন: \"আমি তাঁর সঙ্গে দৌড়ের পাল্লা দিলাম, আর পায়ে দৌড়ে তাঁকে পেছনে ফেললাম। পরে যখন আমার শরীর ভারী হলো, তাঁর সঙ্গে আবার পাল্লা দিলাম, তখন তিনি আমাকে পেছনে ফেললেন। তিনি বললেন: এটা সেবারের এগিয়ে যাওয়ার বদলে।\" (আমাদের অনুবাদ) আবু দাউদ এর সঙ্গে কোনো মান উল্লেখ করেননি, আর বর্ণনাটিতে এ আয়াতের কথা নেই।"
+          },
+          {
+            "en": "Al-Qurtubi and Ma'arif al-Qur'an go on from here to the rules of contests and prizes. That belongs to the books of law, and this page draws no ruling from the brothers' words. A smaller remark, our own, matters for the story. An excuse passes most easily when it is made of ordinary things: an outing already agreed on, a game, baggage set down in one place. The brothers' account is false as a whole, yet several of its pieces would trouble nobody.",
+            "bn": "এখান থেকে কুরতুবী ও মাআরিফুল কুরআন প্রতিযোগিতা আর পুরস্কারের বিধানের দিকে যায়। সে আলোচনার জায়গা ফিকহের কিতাব। ভাইদের কথা থেকে এখানে কোনো বিধান বের করা হচ্ছে না। কাহিনির জন্য জরুরি কথাটা আরও ছোট, আর তা আমাদের নিজেদের পর্যবেক্ষণ। অজুহাত সবচেয়ে সহজে পার পেয়ে যায় যখন তা রোজকার জিনিস দিয়ে বানানো: আগে থেকে ঠিক করা বেড়ানো, একটা খেলা, এক জায়গায় নামিয়ে রাখা মালপত্র। পুরো বিবরণটা মিথ্যা, অথচ তার কয়েকটা টুকরো শুনে কারও মনে খটকা লাগার কথা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guarded, or Left on Guard?",
+          "bn": "যাকে পাহারা দেওয়ার কথা, সে-ই পাহারাদার?"
+        },
+        "p": [
+          {
+            "en": "Wa-tarakna Yusufa 'inda mata'ina: and we left Yusuf by our belongings. Al-Baghawi and al-Qurtubi gloss the belongings as clothes and fabrics, Ibn Kathir as clothes and baggage, the Muyassar as provisions and clothes. Why was he left there? Al-Qurtubi adds harisan laha, guarding them, and Ibn Kathir's English abridgement says the same. As-Sa'di hears consideration: it was to spare him and let him rest. The Muyassar has the brothers protest that they did not fall short in looking after him: they left him in their place of safety, and parted from him only for a short while.",
+            "bn": "'ওয়া তারাকনা ইউসুফা ইনদা মাতাইনা': আর ইউসুফকে আমরা আমাদের জিনিসপত্রের কাছে রেখে গিয়েছিলাম। বাগাভী ও কুরতুবীর মতে জিনিসপত্র মানে জামা ও কাপড়চোপড়, ইবন কাসীরের মতে জামা ও মালসামান, মুয়াসসারের মতে খাবারদাবার ও জামা। তাঁকে সেখানে রাখা হলো কেন? কুরতুবী যোগ করেন 'হারিসান লাহা', সেগুলোর পাহারায়। ইবন কাসীরের ইংরেজি সংক্ষেপেও একই কথা। সা'দী এখানে যত্নের সুর পান: তাঁর কষ্ট বাঁচাতে আর তাঁকে বিশ্রাম দিতে। মুয়াসসারের ভাষ্যে ভাইয়েরা সাফাই দেয়: তাঁর দেখাশোনায় আমরা ত্রুটি করিনি, নিরাপদ জায়গাতেই রেখেছিলাম, আর তাঁকে ছেড়ে ছিলাম অল্প একটু সময়।"
+          },
+          {
+            "en": "Set al-Qurtubi's word beside the promise. In 12:12 the brothers said wa-inna lahu la-hafizun, and indeed we will be his guardians. In the account they bring home, on his reading, the boy who was to be guarded is the one left on guard, over their clothes. On the readings of as-Sa'di and the Muyassar they are still claiming to have cared for him. Either way the sentence concedes something its speakers may not have weighed: by their own telling, when the danger came, not one of his guardians was there.",
+            "bn": "কুরতুবীর শব্দটা প্রতিশ্রুতির পাশে রাখুন। ১২:১২ আয়াতে ভাইয়েরা বলেছিল, 'ওয়া ইন্না লাহূ লাহাফিযূন', আমরা অবশ্যই তার হেফাজত করব। এখন যে বিবরণ তারা ঘরে আনল, কুরতুবীর পাঠে সেখানে যাকে পাহারা দেওয়ার কথা, তাকেই বসিয়ে রাখা হয়েছে তাদের জামাকাপড়ের পাহারায়। সা'দী ও মুয়াসসারের পাঠে তারা তখনো দাবি করছে, তাঁর যত্নই নিয়েছিল। যেভাবেই পড়া হোক, বাক্যটায় একটা কথা মেনে নেওয়া হয়ে যায়, বলার সময় তারা হয়তো তা খেয়াল করেনি। তাদের নিজেদের কথামতোই, বিপদ যখন এল, পাহারাদারদের কেউ সেখানে ছিল না।"
+          },
+          {
+            "en": "The same two words return much later. In 12:79 Yusuf (AS), by then a man of authority in Egypt, says he will take only the one mata'ana 'indahu, with whom we found our goods. The brothers had said they left him 'inda mata'ina, by our goods. The two sentences mean different things, and no commentary read here links them. A listener who knows the surah may still hear the echo: the boy they said they had left beside the baggage now speaks to them about baggage, and they do not know who he is.",
+            "bn": "একই দুটি শব্দ অনেক পরে আবার ফিরে আসে। ১২:৭৯ আয়াতে ইউসুফ (আঃ) বলেন, তিনি কেবল তাকেই রাখবেন 'মাতাআনা ইনদাহূ', যার কাছে আমরা আমাদের জিনিস পেয়েছি। তখন তিনি মিসরে ক্ষমতার আসনে। ভাইয়েরা বলেছিল, তাঁকে তারা রেখে এসেছে 'ইনদা মাতাইনা', আমাদের জিনিসপত্রের কাছে। দুই বাক্যের অর্থ আলাদা, আর এখানে দেখা কোনো তাফসীর এ দুটিকে মেলায়নি। তবু সূরাটি যাঁর জানা, তাঁর কানে প্রতিধ্বনিটা বাজতে পারে। যাকে মালপত্রের কাছে রেখে আসার কথা তারা বলেছিল, তিনিই আজ মালপত্র নিয়ে তাদের সঙ্গে কথা বলছেন, আর তারা জানে না তিনি কে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Fear Handed Back",
+          "bn": "বাবার ভয়টাই ফিরে এল"
+        },
+        "p": [
+          {
+            "en": "Fa-akalahu dh-dhi'b: and the wolf ate him. The wolf comes from the words of Ya'qub (AS) himself in 12:13, and the reflection there tells how his worry was taken up. Al-Qurtubi returns to it here: when they heard their father say that he feared the wolf would eat him, they took that from his mouth and sheltered behind it, because it was the most evident of his fears for the boy. Ibn Kathir says simply that the wolf was what he had been anxious about and had warned of.",
+            "bn": "'ফাআকালাহুয যি'ব': তখন নেকড়ে তাকে খেয়ে ফেলেছে। নেকড়ের কথাটা এসেছে ১২:১৩ আয়াতে ইয়াকুব (আঃ)-এর নিজের মুখ থেকে। তাঁর দুশ্চিন্তাকে কীভাবে কাজে লাগানো হলো, সেখানকার আলোচনায় তা আছে। কুরতুবী এ আয়াতে এসে কথাটা আবার তোলেন: বাবাকে তারা বলতে শুনেছিল, নেকড়ে তাকে খেয়ে ফেলবে বলে তাঁর ভয় হয়। কথাটা তারা তাঁর মুখ থেকেই তুলে নিল আর তার আড়ালে আশ্রয় নিল, কারণ ছেলেকে নিয়ে তাঁর ভয়গুলোর মধ্যে এটাই ছিল সবচেয়ে স্পষ্ট। ইবন কাসীর শুধু বলেন, এই নেকড়ে নিয়েই তিনি উদ্বিগ্ন ছিলেন, এরই ব্যাপারে সাবধান করেছিলেন।"
+          },
+          {
+            "en": "His fear had a second half, and their account grants that too. He had said, while you are heedless of him. As-Sa'di fills out their sentence in just that direction: the wolf ate him while we were away from him, at our race. So the father is told that both things he named have come true, the wolf and the inattention. What this does to their boast of being a strong band is weighed in the reflection on 12:14.",
+            "bn": "তাঁর ভয়ের আরেকটা অংশ ছিল, ভাইদের বিবরণ সেটাও মেনে নেয়। তিনি বলেছিলেন, তোমরা যখন তার ব্যাপারে বেখেয়াল থাকবে। সা'দী তাদের বাক্যটা ঠিক সেদিকেই খুলে দেন: আমরা পাল্লা দিতে গিয়ে তার কাছে ছিলাম না, সেই ফাঁকে নেকড়ে তাকে খেয়ে ফেলেছে। ফলে বাবাকে শোনানো হলো, যে দুটি জিনিসের কথা তিনি বলেছিলেন, দুটোই ফলেছে: নেকড়েও, বেখেয়ালও। নিজেদের শক্ত দল বলে তারা যে গর্ব করেছিল, এতে তার কী দশা হয়, ১২:১৪ আয়াতের আলোচনায় তা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mu'min, Said of a Listener",
+          "bn": "শ্রোতার বেলায় মুমিন শব্দ"
+        },
+        "p": [
+          {
+            "en": "Wa-ma anta bi-mu'minin lana. The word mu'min usually names a person of faith. Here as-Suddi, in at-Tabari, glosses it bi-musaddiqin lana: one who credits us. Al-Baghawi, al-Qurtubi and the Muyassar explain it with the same word. The brothers are not speaking about their father's faith in Allah; they are saying that he will not accept their report. 9:61 has both uses side by side, believing in Allah and crediting the believers, and its own reflection sets out the grammar.",
+            "bn": "'ওয়া মা আনতা বিমু'মিনিল লানা।' মুমিন বলতে সাধারণত ঈমানদার মানুষ বোঝায়। এখানে তাবারীর উদ্ধৃতিতে সুদ্দী এর অর্থ করেন 'বিমুসাদ্দিকিল লানা': যিনি আমাদের কথা সত্য বলে মানেন। বাগাভী, কুরতুবী ও মুয়াসসারও একই শব্দ দিয়ে বোঝায়। আল্লাহর প্রতি পিতার ঈমান নিয়ে ভাইয়েরা কিছু বলছে না। তারা বলছে, তিনি তাদের খবরটা মেনে নেবেন না। ৯:৬১ আয়াতে দুটি ব্যবহারই পাশাপাশি আছে, আল্লাহর প্রতি ঈমান আর মুমিনদের কথায় আস্থা। ব্যাকরণের খুঁটিনাটি সেখানকার আলোচনায় পাবেন।"
+          },
+          {
+            "en": "Then comes wa-law kunna sadiqin, even if we were truthful. Al-Qurtubi gives law here the sense of wa-in, even if, from al-Mubarrad and Ibn Ishaq, and al-Baghawi glosses it the same way. Al-Qurtubi completes the phrase: truthful in what we say. On that reading the line is plain: you will not credit us, even supposing our words are true. Yet it is an odd thing to tell a father, and at-Tabari and al-Baghawi both stop to ask what it could mean.",
+            "bn": "এরপর 'ওয়া লাও কুন্না সাদিকীন', আমরা সত্যবাদী হলেও। এখানকার 'লাও' শব্দটিকে কুরতুবী 'ওয়া ইন', অর্থাৎ 'হলেও', অর্থে নেন, মুবাররাদ ও ইবন ইসহাকের বরাতে। বাগাভীও একই অর্থ দেন। কুরতুবী বাক্যটা পুরো করে দেন: আমরা যা বলছি তাতে সত্যবাদী হলেও। এভাবে পড়লে কথাটা সোজা: আমাদের কথা সত্য হলেও আপনি তা মানবেন না। তবু একজন পিতাকে এমন কথা বলা অদ্ভুতই লাগে। তাবারী ও বাগাভী দুজনেই থেমে প্রশ্ন করেন, ভাইয়েরা এ দিয়ে আসলে কী বোঝাতে চেয়েছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Distrust, Love, or No Proof",
+          "bn": "সন্দেহ, ভালোবাসা, নাকি প্রমাণের অভাব"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets out the difficulty first. If the brothers are saying that they are not truthful, they are calling themselves liars. If they are saying their father would not believe them when they told him the truth, it is known that, had they told him the truth, he would have believed them. He answers that it means neither. The sense is: you would not credit us even if we were people of truth whom no one suspects, because you think ill of us and suspect us.",
+            "bn": "তাবারী আগে জটটা খুলে ধরেন। ভাইয়েরা যদি বলতে চায় তারা সত্যবাদী নয়, তবে তারা নিজেদেরই মিথ্যাবাদী বলছে। আর যদি বলতে চায়, সত্য বললেও পিতা তাদের বিশ্বাস করতেন না, তবে জানা কথা, সত্য বললে তিনি বিশ্বাসই করতেন। তাবারীর জবাব, দুটির কোনোটাই উদ্দেশ্য নয়। অর্থ হলো: আমরা যদি এমন সত্যবাদীও হতাম যাদের কেউ সন্দেহ করে না, তবু আপনি আমাদের কথা মানতেন না। কারণ আমাদের সম্পর্কে আপনার ধারণা খারাপ, আর আপনি আমাদের সন্দেহ করেন।"
+          },
+          {
+            "en": "Al-Qurtubi reports a reading of this kind and names at-Tabari and az-Zajjaj for its meaning, but the cause he gives is the strength of the father's love for Yusuf (AS). The Muyassar names that love too, and as-Sa'di speaks of the grief and deep tenderness in his heart. So two motives are heard in the same line: you distrust us, or you love him too much to hear this. The text of at-Tabari read here names only the distrust. The verse itself states no reason.",
+            "bn": "কুরতুবীও এ ধরনের একটি পাঠ আনেন, আর এর মর্মের জন্য তাবারী ও যাজ্জাজের নাম নেন। তবে কারণ হিসেবে তিনি বলেন ইউসুফ (আঃ)-এর প্রতি পিতার প্রবল ভালোবাসার কথা। মুয়াসসারও সেই ভালোবাসার কথা বলে। সা'দী বলেন তাঁর মনের দুঃখ আর গভীর মমতার কথা। তাই একই বাক্যে দুটি কারণ বসানো হয়েছে: আপনি আমাদের সন্দেহ করেন, অথবা তাকে এত ভালোবাসেন যে এ কথা কানে তুলতে পারছেন না। এখানে দেখা তাবারীর পাঠে শুধু সন্দেহের কথাই আছে। আয়াত নিজে কোনো কারণ বলেনি।"
+          },
+          {
+            "en": "Al-Baghawi puts the question more sharply: how could they tell Ya'qub (AS) that he does not believe the truthful? He records two answers. You suspect us in this matter, because you feared us at the start and suspected us where he is concerned. Or: you do not believe us because we have no proof, even if we are truthful before Allah. The first looks back to the mistrust they had complained of in 12:11. The second may help a reader see why a shirt is brought out next; that link is ours.",
+            "bn": "বাগাভী প্রশ্নটা আরও ধারালো করে তোলেন: ইয়াকুব (আঃ)-কে তারা কীভাবে বলল যে তিনি সত্যবাদীকে বিশ্বাস করেন না? তিনি দুটি জবাব আনেন। এক, এ ব্যাপারে আপনি আমাদের সন্দেহ করছেন, কারণ শুরুতেই আপনি আমাদের নিয়ে ভয় করেছিলেন, তার ব্যাপারে আমাদের সন্দেহ করেছিলেন। দুই, আপনি আমাদের বিশ্বাস করছেন না, কারণ আমাদের হাতে কোনো প্রমাণ নেই, আল্লাহর কাছে আমরা সত্যবাদী হলেও। প্রথম জবাবটি ১২:১১ আয়াতের সেই অনাস্থার দিকে ফেরে, যা নিয়ে তারা অনুযোগ করেছিল। দ্বিতীয়টি থেকে বোঝা যেতে পারে, এরপরই কেন একটা জামা বের করা হয়। এই যোগসূত্র আমাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Courtesy Around a False Report",
+          "bn": "মিথ্যা খবরে ভদ্রতার মোড়ক"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir listens to the tone. He calls the line talattuf 'azim, great delicacy in establishing what they were attempting. He has them say: we know you would not believe us in such a case even if you held us truthful, so how much less when you suspect us in it? You feared that the wolf would eat him, and the wolf ate him. You are excused for disbelieving us, because what happened is so strange and what befell us so astonishing.",
+            "bn": "ইবন কাসীর কান পাতেন কথার সুরে। বাক্যটাকে তিনি বলেন 'তালাত্তুফ আযীম', যা তারা দাঁড় করাতে চাইছিল তার জন্য ভীষণ কোমল এক কৌশল। তাঁর ভাষ্যে তারা বলছে: আমরা জানি, আপনি আমাদের সত্যবাদী ভাবলেও এমন অবস্থায় বিশ্বাস করতেন না। তাহলে যখন আপনি এ নিয়ে আমাদের সন্দেহই করছেন, তখন আর কী করে করবেন? আপনি ভয় করেছিলেন নেকড়ে তাকে খেয়ে ফেলবে, আর নেকড়েই তাকে খেয়েছে। আমাদের অবিশ্বাস করলে আপনাকে দোষ দেওয়া যায় না। ঘটনাটা এতই অদ্ভুত, আমাদের সঙ্গে যা ঘটে গেল তা এতই আশ্চর্যের।"
+          },
+          {
+            "en": "On this reading it is skilful speech. It agrees with the doubter before he has spoken, and it turns the weakest point of the story, its close match with his warning, into a reason to be patient with the tellers. Yet al-Qurtubi says that Ya'qub (AS) did not believe them, because of the strong suspicion they had given him and the many signs against what they said. His reply, and the shirt, belong to 12:18. Courtesy made the report softer to hear. It did not make it true.",
+            "bn": "এভাবে পড়লে কথাটা বেশ কৌশলী। সন্দেহকারী মুখ খোলার আগেই এটি তাঁর সঙ্গে একমত হয়ে যায়। গল্পের সবচেয়ে দুর্বল জায়গা হলো তাঁর সতর্কবাণীর সঙ্গে এত মিল, সেটাকেই এটি বানিয়ে ফেলে ভাইদের প্রতি সহনশীল হওয়ার কারণ। তবু কুরতুবী বলেন, ইয়াকুব (আঃ) তাদের বিশ্বাস করেননি। তাদের আচরণে সন্দেহ জোরালো হয়ে উঠেছিল, আর তাদের কথার বিপরীতে আলামত ছিল অনেক। তাঁর জবাব আর জামার কথা ১২:১৮ আয়াতের বিষয়। ভদ্রতায় খবরটা শুনতে নরম হয়েছে। সত্য হয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What We Owe a Listener",
+          "bn": "যিনি শুনছেন, তাঁর হক"
+        },
+        "p": [
+          {
+            "en": "The verse describes what these brothers told their father that night. It licenses nothing against any living person or community, and it is no test for catching people out. Those who tell the truth also say, you won't believe me, often because they were dismissed before: a child, someone who was harmed, a worker with bad news. They are owed a fair hearing. Nor is there room for contempt towards the brothers. In 12:91 and 12:97 they admit their wrong, and in 12:92 and 12:98 they are answered with mercy.",
+            "bn": "সেই রাতে এই ভাইয়েরা পিতাকে কী বলেছিল, আয়াতটি তারই বর্ণনা। কোনো জীবিত মানুষ বা জনগোষ্ঠীর বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না। মানুষকে মিথ্যাবাদী বলে ধরার মাপকাঠিও এটি নয়। যারা সত্য বলে, তারাও বলে 'আপনি আমাকে বিশ্বাস করবেন না', অনেক সময় আগে তাদের কথা উড়িয়ে দেওয়া হয়েছে বলেই: কোনো শিশু, যার ক্ষতি করা হয়েছে এমন কেউ, খারাপ খবর নিয়ে আসা কোনো কর্মী। ন্যায্যভাবে কথা শোনা তাদের হক। এই ভাইদের তুচ্ছ করারও জায়গা নেই। ১২:৯১ ও ১২:৯৭ আয়াতে তারা দোষ স্বীকার করে, আর ১২:৯২ ও ১২:৯৮ আয়াতে দয়ার সঙ্গেই তার জবাব পায়।"
+          },
+          {
+            "en": "For the one who speaks, the verse is a mirror. Most of us never invent a wolf. We pick something harmless, a delay, a busy hour, a flat battery, and let it stand where the real reason should be. A simple question helps: would I be content if every part of this were checked? And the verb of the brothers' race has a better use. In 2:148 and 5:48 it becomes a command, fastabiqu l-khayrat, race to good things. Reaching someone we have failed with the plain truth is one such race.",
+            "bn": "যিনি কথা বলছেন, তাঁর জন্য আয়াতটি আয়না। আমরা বেশির ভাগ মানুষ কখনো নেকড়ে বানাই না। নিরীহ একটা কিছু বেছে নিই, পথে দেরি, কাজের চাপ, ফোনে চার্জ না থাকা, আর আসল কারণের জায়গায় সেটাকে বসিয়ে দিই। সোজা একটা প্রশ্ন এখানে কাজে আসে: এর প্রতিটি কথা যাচাই করা হলে আমার কি আপত্তি থাকবে? ভাইদের পাল্লার ক্রিয়াটিরও আরও ভালো ব্যবহার আছে। ২:১৪৮ ও ৫:৪৮ আয়াতে তা আদেশ হয়ে আসে, 'ফাসতাবিকুল খাইরাত', ভালো কাজে একে অন্যের আগে যাও। যার প্রতি দায়িত্বে ত্রুটি হয়েছে, সোজা সত্যটা নিয়ে তার কাছে ছুটে যাওয়াও তেমনই এক পাল্লা।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a supplication to this verse, so these words are our own, drawn from its themes. O Allah, make us truthful when the truth costs us something. Keep us from dressing a wrong in harmless details. Let those who trust us with what they love find us awake beside it, and give us the patience to listen when someone fears they will not be believed. Ameen.",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো দোয়া যুক্ত করেনি। তাই নিচের কথাগুলো আমাদের নিজেদের, আয়াতের বিষয় থেকে নেওয়া। হে আল্লাহ, সত্য বলতে গিয়ে যখন মূল্য দিতে হয়, তখনো আমাদের সত্যবাদী রাখুন। নিরীহ কথার পোশাক পরিয়ে অন্যায় ঢাকা থেকে আমাদের বাঁচান। যাঁরা নিজেদের প্রিয় কিছু আমাদের হাতে তুলে দেন, তাঁরা যেন আমাদের তার পাশে সজাগ পান। আর কেউ যখন ভয় পায় যে তার কথা কেউ বিশ্বাস করবে না, তখন তার কথা শোনার ধৈর্য দিন। আমীন।"
+          }
+        ]
+      }
+    ]
+  },
   "12:18": {
     "sections": [
       {

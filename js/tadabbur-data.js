@@ -75243,6 +75243,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "A heart can close one refusal at a time: keep your promises to Allah, take in the truth when it first reaches you, and never call your own unwillingness a covering.",
     "lessonBn": "বারবার ফিরিয়ে দিতে দিতেই হৃদয় বন্ধ হয়ে যেতে পারে। আল্লাহর সঙ্গে করা ওয়াদা রাখুন, সত্য প্রথম যখন কানে আসে তখনই তা গ্রহণ করুন, আর নিজের অনিচ্ছাকে কখনো হৃদয়ের পর্দা বলে চালাবেন না।"
+  },
+  "12:17": {
+    "reflectionEn": "They were only racing, they say. They left Yusuf beside their things, and the wolf came. Most pieces of the story are harmless: a game, some baggage, a short while away. The wolf is the very one their father had feared aloud. Then comes the last line: you will not believe us, even if we were truthful. It sounds humble, and it answers his doubt before he can speak. Yet gentle words do not make a false account true. Honest people also say, 'You won't believe me,' and they deserve a fair hearing. So turn the verse on yourself. When you explain a failing, do you give the real reason, or a harmless one that stands in front of it? Would you be content if every part were checked?",
+    "reflectionBn": "তারা বলে, তারা শুধু পাল্লা দিচ্ছিল। ইউসুফকে রেখে গিয়েছিল জিনিসপত্রের কাছে, আর নেকড়ে এসে গেল। গল্পের বেশির ভাগ টুকরোই নিরীহ: একটা খেলা, কিছু মালপত্র, অল্প সময়ের জন্য দূরে যাওয়া। নেকড়েটা আবার সেই নেকড়েই, যার ভয় বাবা নিজের মুখে বলেছিলেন। তারপর আসে শেষ কথা: আপনি তো আমাদের বিশ্বাস করবেন না, আমরা সত্যবাদী হলেও। শুনতে বিনয়ী লাগে, আর বাবা মুখ খোলার আগেই তাঁর সন্দেহের জবাব দেওয়া হয়ে যায়। কিন্তু নরম কথায় মিথ্যা সত্য হয়ে যায় না। সৎ মানুষও বলে, 'আপনি আমাকে বিশ্বাস করবেন না', আর তার কথা মন দিয়ে শোনা তার হক। তাই আয়াতটি নিজের দিকে ফেরান। নিজের কোনো ত্রুটির কথা বলতে গিয়ে আপনি কি আসল কারণটা বলেন, নাকি তার সামনে নিরীহ একটা কারণ দাঁড় করিয়ে দেন? প্রতিটি কথা যাচাই করা হলে আপনার কি আপত্তি থাকবে?",
+    "pointsEn": [
+      "When did I last give a harmless reason because the real one was harder to say?",
+      "Do I ever say 'you won't believe me' to share a hard truth, or to soften someone before a doubtful story?",
+      "Who or what was left in my care while I was busy with something enjoyable, and what would I honestly say about it?",
+      "When someone tells me they expect not to be believed, do I give them a fair hearing?",
+      "To whom could I race with the truth this week, before a softer version settles in its place?"
+    ],
+    "pointsBn": [
+      "আসল কারণটা বলা কঠিন ছিল বলে শেষ কবে আমি নিরীহ একটা কারণ দেখিয়েছি?",
+      "'আপনি বিশ্বাস করবেন না' কথাটা আমি কি কঠিন কোনো সত্য জানাতে বলি, নাকি সন্দেহজনক কথা বলার আগে মানুষটাকে নরম করতে?",
+      "আনন্দের কিছুতে ব্যস্ত থাকার সময় কে বা কী আমার দায়িত্বে ছিল? সৎভাবে বললে সে ব্যাপারে আমি কী বলব?",
+      "কেউ যখন বলে, তার কথা কেউ বিশ্বাস করবে না বলেই সে ধরে নিয়েছে, আমি কি তার কথা ন্যায্যভাবে শুনি?",
+      "নরম করে সাজানো কোনো কথা জায়গা করে নেওয়ার আগেই এ সপ্তাহে কার কাছে সত্যটা নিয়ে ছুটে যেতে পারি?"
+    ],
+    "lessonEn": "Give the real reason, not a harmless one that hides it. When you have failed someone, tell them plainly and early, and listen fairly to those who fear they won't be believed.",
+    "lessonBn": "আসল কারণটাই বলুন, তাকে আড়াল করা নিরীহ কোনো কারণ নয়। কারও প্রতি দায়িত্বে ত্রুটি হলে দেরি না করে সোজাসুজি জানান। আর যে ভাবে তার কথা কেউ বিশ্বাস করবে না, তার কথা ন্যায্যভাবে শুনুন।"
   }
 };
 
