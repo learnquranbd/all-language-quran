@@ -2531,6 +2531,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "52:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Third Label, With a Plan",
+          "bn": "তৃতীয় তকমা, সঙ্গে একটা ফন্দি"
+        },
+        "p": [
+          {
+            "en": "Am yaquluna sha'irun natarabbasu bihi rayba l-manun: or do they say, a poet, for whom we await the blow of fate? The verse before has just cleared the Prophet ﷺ of two names, soothsayer and madman (52:29). Here is a third, and this one arrives with a plan attached. Of the seven Arabic words, one is the label, sha'ir, and the last four are the plan: we wait for him, for rayb al-manun. Ibn Kathir opens by saying that Allah is rebuking them for what they said about the Messenger.",
+            "bn": "আম ইয়াকূলূনা শাইরুন নাতারাব্বাসু বিহী রাইবাল মানূন: নাকি তারা বলে, সে একজন কবি, আমরা তার উপর কালের আঘাত নেমে আসার অপেক্ষায় আছি? ঠিক আগের আয়াতে নবী ﷺ-কে দুটি নাম থেকে মুক্ত করা হয়েছে, গণক আর পাগল (৫২:২৯)। এখানে এল তৃতীয় নাম, আর তার সঙ্গে বাঁধা একটা ফন্দি। আরবির সাতটি শব্দের মধ্যে তকমা একটি, শাইর। শেষের চারটি জুড়ে ফন্দিটা: আমরা তার জন্য রাইবুল মানূনের অপেক্ষায় আছি। ইবন কাসীর শুরুতেই বলেন, রাসূল সম্পর্কে তারা যা বলেছে, আল্লাহ এখানে তার জন্য তাদের তিরস্কার করছেন।"
+          },
+          {
+            "en": "The opening am is not a real question. Al-Qurtubi quotes Sibawayh, that people were addressed in the way their own speech runs, and then an-Nahhas, who calls this well said but unexplained. What Sibawayh means, an-Nahhas says, is that the Arabs use am to leave one topic for another. In the Book of Allah such a turn serves to make people own what they did and to rebuke them for it, and the grammarians express it with bal, rather. At-Tabari and al-Baghawi gloss it exactly so: rather, they say.",
+            "bn": "শুরুর আম শব্দটি আসলে জানতে চাওয়ার প্রশ্ন নয়। কুরতুবী প্রথমে সিবাওয়াইহর কথা আনেন: মানুষের নিজেদের কথা যেভাবে চলে, তাদের সঙ্গে সেভাবেই কথা বলা হয়েছে। তারপর আনেন নাহহাসকে। তিনি বলেন, কথাটা সুন্দর, তবে খুলে বলা হয়নি। সিবাওয়াইহ বোঝাতে চান, আরবরা একটি প্রসঙ্গ ছেড়ে অন্য প্রসঙ্গে যেতে আম ব্যবহার করে। আল্লাহর কিতাবে এমন মোড় আসে মানুষকে তার কাজ স্বীকার করাতে আর তিরস্কার করতে। ব্যাকরণবিদেরা এর অর্থ বোঝান বাল দিয়ে, মানে বরং। তাবারী আর বাগাভী ঠিক এভাবেই পড়েন: বরং তারা বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Word in Four Surahs",
+          "bn": "চার সূরায় একই শব্দ"
+        },
+        "p": [
+          {
+            "en": "The word sha'ir, a poet, comes four times in the Qur'an. In 21:5, in 37:36 and here it is in the deniers' mouths; in 69:41 Allah denies it outright. As-Sa'di unfolds what they meant: that he speaks poetry, and that what he brought is poetry. He answers with a verse from Ya Sin: We did not teach him poetry, nor is it fitting for him (36:69). The reflections on 36:69 and 69:41 set out why the title never fitted. Al-Baghawi identifies the speakers by what they did: they are the dividers and the guessers, al-muqtasimin al-kharrasin.",
+            "bn": "শাইর, অর্থাৎ কবি, শব্দটি কুরআনে এসেছে চারটি জায়গায়। ২১:৫, ৩৭:৩৬ আর এই আয়াতে শব্দটা অস্বীকারকারীদের মুখে। ৬৯:৪১ আয়াতে আল্লাহ সরাসরি তা নাকচ করেন। তারা কী বোঝাতে চাইত, সা'দী তা খুলে বলেন: তিনি কবিতা বলেন, আর যা নিয়ে এসেছেন তা কবিতা। সা'দী জবাব দেন সূরা ইয়াসীনের আয়াত দিয়ে: আমি তাঁকে কবিতা শেখাইনি, তা তাঁর জন্য শোভনও নয় (৩৬:৬৯)। নামটা কেন কখনোই খাটেনি, ৩৬:৬৯ ও ৬৯:৪১ আয়াতের আলোচনায় তা বলা আছে। বাগাভী বক্তাদের চেনান তাদের কাজ দিয়ে: এরা সেই ভাগাভাগি করা, আন্দাজে কথা বলা লোক, আল-মুকতাসিমীন আল-খাররাসীন।"
+          },
+          {
+            "en": "None of this makes poetry itself a fault. The verse weighs no poem; it reports a name used so that revelation need not be heard. The reflection on 26:227 carries the care that Ma'arif al-Qur'an takes on this point, along with the report of Ubayy ibn Ka'b (RA) that the Prophet ﷺ found wisdom in some poetry, which al-Bukhari records (6145). A good poem can be welcomed as a good poem. The wrong in 52:30 lies elsewhere: in filing the speech of Allah under a human craft, and then treating the filing as an answer.",
+            "bn": "এতে কবিতা নিজে দোষের কিছু হয়ে যায় না। আয়াতটি কোনো কবিতার বিচার করছে না। এটা শুধু এমন এক নামের কথা জানাচ্ছে, যা দেওয়া হয়েছিল যাতে ওহি শুনতে না হয়। এ ব্যাপারে মাআরিফুল কুরআন কতটা সাবধানে কথা বলে, ২৬:২২৭ আয়াতের আলোচনায় তা আছে। সেখানে উবাই ইবন কা'ব (রাঃ)-এর বর্ণনাও আছে যে নবী ﷺ কিছু কবিতায় প্রজ্ঞা দেখেছেন, বুখারী তা এনেছেন (৬১৪৫)। ভালো কবিতাকে ভালো কবিতা হিসেবেই নেওয়া যায়। ৫২:৩০ আয়াতের অন্যায়টা অন্য জায়গায়: আল্লাহর কালামকে মানুষের কারিগরির খাতায় তুলে দেওয়া, তারপর সেটাকেই জবাব ভেবে নেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Rayb Without Its Usual Meaning",
+          "bn": "রাইব, তবে চেনা অর্থে নয়"
+        },
+        "p": [
+          {
+            "en": "A reader who knows la rayba fih, there is no doubt in it (2:2), expects rayb to mean doubt. Here it does not. Al-Qurtubi passes on a saying through as-Suddi, from Abu Malik, from Ibn 'Abbas (RA): rayb in the Qur'an is doubt, except in one place, in at-Tur, rayb al-manun, where it means hawadith al-umur, the things that happen. Al-Qurtubi adds no judgement on that chain. On this account the deniers are not wavering about anything. They are sure of what is coming, and only its hour is unknown to them.",
+            "bn": "লা রাইবা ফীহ, এতে কোনো সন্দেহ নেই (২:২), এ কথা যাঁর জানা, তিনি রাইব শুনলেই সন্দেহ বুঝবেন। এখানে অর্থটা তা নয়। কুরতুবী একটি কথা আনেন সুদ্দীর সূত্রে, তিনি আবু মালিক থেকে, তিনি ইবন আব্বাস (রাঃ) থেকে: কুরআনে রাইব মানে সন্দেহ, শুধু এক জায়গা বাদে। সেটা সূরা তূরে, রাইবুল মানূন। সেখানে এর অর্থ হাওয়াদিসুল উমূর, যা যা ঘটে। সনদটি নিয়ে কুরতুবী কোনো মন্তব্য করেন না। এ হিসেবে অস্বীকারকারীরা এখানে দোটানায় নেই। কী আসছে, তা নিয়ে তারা নিশ্চিত। শুধু কখন আসবে, সেটা জানে না।"
+          },
+          {
+            "en": "The other glosses of rayb stay close to that. At-Tabari has hawadith ad-dahr, the events of time. Al-Baghawi adds a second noun, wa-surufihi, and its turns. Ibn Kathir chooses a harder word, qawari' ad-dahr, the blows with which time strikes. Abu Sinan, in at-Tabari, says rayb ad-dunya, the rayb of this world. Each of them describes something that befalls a person from outside, unasked. What the deniers hoped for, then, was not that they would defeat him. It was that something would happen to him.",
+            "bn": "রাইবের অন্য ব্যাখ্যাগুলোও এর কাছাকাছি। তাবারী বলেন হাওয়াদিসুদ দাহর, কালের ঘটনা। বাগাভী আরেকটি শব্দ জুড়ে দেন, ওয়া সুরূফিহী, আর তার ওলটপালট। ইবন কাসীর বেছে নেন আরও শক্ত শব্দ, কাওয়ারিউদ দাহর, কাল যেসব আঘাত হানে। তাবারীর বর্ণনায় আবু সিনান বলেন রাইবুদ দুনইয়া, এই দুনিয়ার রাইব। প্রতিটি ব্যাখ্যাই এমন কিছুর কথা বলে, যা না চাইতেই বাইরে থেকে মানুষের উপর এসে পড়ে। তাহলে ওদের আশাটা এই ছিল না যে ওরা তাঁকে হারিয়ে দেবে। আশা ছিল, তাঁর একটা কিছু হয়ে যাবে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Manun Got Its Name",
+          "bn": "মানূন নামটা এল কোথা থেকে"
+        },
+        "p": [
+          {
+            "en": "Al-manun appears nowhere else in the Qur'an. Al-Baghawi says it can mean time and it can mean death, and that both were given the name for one reason: they cut off the appointed span. Al-Qurtubi collects more. Al-Asma'i took al-manun as the night and the day, which shrink lifetimes and sever their terms. He is also reported to have linked it to munna, strength, because time carries off the strength of a living creature, and death does the same. Abu 'Ubayda thought of weakening, from the phrase habl manin, a rope gone weak.",
+            "bn": "আল-মানূন শব্দটি কুরআনে আর কোথাও আসেনি। বাগাভী বলেন, এর অর্থ কালও হয়, মৃত্যুও হয়। দুটোর এই নাম একই কারণে: দুটোই নির্ধারিত আয়ু কেটে দেয়। কুরতুবী আরও কিছু কথা জড়ো করেন। আসমাঈর মতে আল-মানূন হলো রাত আর দিন, যারা জীবন কমিয়ে আনে আর মেয়াদ ছিন্ন করে। তাঁর থেকে আরেকটি কথাও বর্ণিত: শব্দটির যোগ মুন্নাহ-র সঙ্গে, যার মানে শক্তি। কাল জীবের শক্তি নিয়ে যায়, মৃত্যুও তা-ই করে। আবু উবায়দা ভেবেছেন দুর্বল করার কথা, হাবলুন মানীন থেকে, মানে দুর্বল হয়ে যাওয়া দড়ি।"
+          },
+          {
+            "en": "So the word may hold a cutting, a draining or a fraying, and in each of them days do the work quietly. The linguists could not even agree whether it is singular or plural: for al-Farra' it is both, for al-Asma'i a singular with no plural, for al-Akhfash a plural with no singular. For the sense of time al-Qurtubi quotes the poet Abu Dhu'ayb: is it over al-manun and its blow that you grieve, when time gives no satisfaction to one who frets? (our translation)",
+            "bn": "শব্দটার ভেতরে তাহলে কাটা, নিংড়ে নেওয়া কিংবা ক্ষয়ে যাওয়ার ছবি থাকতে পারে। তিনটিতেই কাজটা চুপচাপ করে যায় দিনগুলো। শব্দটি একবচন না বহুবচন, তা নিয়েও ভাষাবিদেরা একমত হননি। ফাররার মতে দুটোই। আসমাঈর মতে একবচন, যার বহুবচন নেই। আখফাশের মতে বহুবচন, যার একবচন নেই। কাল অর্থের পক্ষে কুরতুবী কবি আবু যুআইবের একটি চরণ আনেন: মানূন আর তার আঘাত নিয়েই কি তোমার এত ব্যথা? যে অস্থির হয়, কাল তো তার মন রাখে না। (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Time's Turns or Death Itself",
+          "bn": "কালের ওলটপালট, নাকি মৃত্যুই"
+        },
+        "p": [
+          {
+            "en": "What, then, were they waiting for? At-Tabari sets out the answers by name. Mujahid, by two routes, said the events of time. Ibn 'Abbas (RA), also by two routes, said death; so did Qatada and Ibn Zayd. Abu Sinan split the phrase, taking rayb as the rayb of this world and al-manun as death. Al-Qurtubi reports that Mujahid split it another way: rayb al-manun is the events of time, and al-manun is time itself. As-Sa'di and the Muyassar say simply that they were waiting for his death.",
+            "bn": "তাহলে ওরা কিসের অপেক্ষায় ছিল? তাবারী উত্তরগুলো নাম ধরে ধরে সাজান। মুজাহিদ, দুটি সূত্রে, বলেছেন কালের ঘটনা। ইবন আব্বাস (রাঃ), তিনিও দুটি সূত্রে, বলেছেন মৃত্যু। কাতাদা আর ইবন যায়দও তা-ই বলেছেন। আবু সিনান কথাটা ভাগ করে নেন: রাইব হলো এই দুনিয়ার রাইব, আর আল-মানূন মৃত্যু। কুরতুবী জানান, মুজাহিদ ভাগ করেছেন অন্যভাবে: রাইবুল মানূন কালের ঘটনা, আর আল-মানূন খোদ কাল। সা'দী আর মুয়াসসার সোজাসুজি বলেন, ওরা তাঁর মৃত্যুর অপেক্ষায় ছিল।"
+          },
+          {
+            "en": "Ibn 'Abbas (RA) is thus reported on both sides: death in at-Tabari, and the things that happen in the saying al-Qurtubi passes on, though al-Qurtubi also gives him death as the meaning of al-manun alone. At-Tabari does not make a quarrel of it. His own paraphrase has room for both: the events of time, which will spare us him by a death or by some ruinous mishap. Ibn Kathir joins them too, with time's blows for the phrase and death for its second word. The difference is recorded here and not decided.",
+            "bn": "দেখা যাচ্ছে, ইবন আব্বাস (রাঃ) থেকে দুদিকের কথাই এসেছে। তাবারীতে মৃত্যু, আর কুরতুবীর আনা কথাটিতে যা যা ঘটে। অবশ্য শুধু আল-মানূনের অর্থ হিসেবে কুরতুবীও তাঁর থেকে মৃত্যুই আনেন। তাবারী একে ঝগড়া বানান না। তাঁর নিজের ব্যাখ্যায় দুটোরই জায়গা আছে: কালের ঘটনা, যা কোনো মৃত্যু বা সর্বনাশা দুর্ঘটনা দিয়ে আমাদের তার হাত থেকে রেহাই দেবে। ইবন কাসীরও দুটোকে মেলান: গোটা কথাটার অর্থ কালের আঘাত, আর দ্বিতীয় শব্দটির অর্থ মৃত্যু। পার্থক্যটা এখানে শুধু তুলে রাখা হলো, মীমাংসা করা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Couplet, Quoted for Both",
+          "bn": "এক চরণ, দুই মতের সাক্ষী"
+        },
+        "p": [
+          {
+            "en": "An old line shows how near the two senses are. Al-Qurtubi quotes it without naming the poet: wait for rayb al-manun to reach her; perhaps one day she will be divorced, or her husband will die (our translation). He sets it beside the gloss the things that happen. At-Tabari quotes a version of the same line, its second half worded differently, straight after Ibn Zayd's gloss, death. Inside the line itself the man who waits does not mind which it is. A divorce would serve him as well as a funeral. He only needs time to do something.",
+            "bn": "দুটি অর্থ কত কাছাকাছি, পুরোনো একটি চরণে তা ধরা পড়ে। কুরতুবী কবির নাম না বলে চরণটি আনেন: তার উপর রাইবুল মানূন নেমে আসার অপেক্ষা করো। হয়তো একদিন তার তালাক হবে, কিংবা তার স্বামী মারা যাবে। (আমাদের অনুবাদ) তিনি এটি রাখেন যা যা ঘটে, এই ব্যাখ্যার পাশে। তাবারী একই চরণের আরেকটি রূপ আনেন, যার শেষ অর্ধেকের শব্দ আলাদা। তিনি আনেন ইবন যায়দের ব্যাখ্যা মৃত্যু-র ঠিক পরে। চরণের ভেতরে যে লোকটা অপেক্ষায় আছে, তার কাছে কোনটা ঘটল তা বড় কথা নয়। জানাজায় যেমন তার কাজ হবে, তালাকেও তেমনি। তার শুধু দরকার, সময় একটা কিছু ঘটাক।"
+          },
+          {
+            "en": "The deniers' sentence has the same shape. Al-Akhfash, in al-Qurtubi, hears a dropped preposition in it: we wait with him until rayb al-manun, just as one may say qasadtu Zaydan or qasadtu ila Zayd, I made for Zayd. Ibn Kathir fills in the mood: we will give him time and bear with him until death comes to him, and then we will have rest from him and from his affair. The reflection on 9:52 tells what else this verb of waiting can carry, from a man who holds back his grain until the price climbs.",
+            "bn": "অস্বীকারকারীদের বাক্যের গড়নও এ রকম। কুরতুবীর বর্ণনায় আখফাশ এখানে একটা উহ্য অব্যয় দেখতে পান: আমরা তাকে নিয়ে অপেক্ষা করব রাইবুল মানূন পর্যন্ত। যেমন কাসাদতু যায়দান আর কাসাদতু ইলা যায়দ দুভাবেই বলা চলে, মানে আমি যায়দের দিকে গেলাম। ভেতরের মনোভাবটা ইবন কাসীর ফুটিয়ে তোলেন: মৃত্যু না আসা পর্যন্ত আমরা তাকে সময় দেব, সহ্য করব। তারপর তার থেকে আর তার ব্যাপারটা থেকে আমরা নিস্তার পাব। অপেক্ষার এই ক্রিয়াটি আর কী বহন করতে পারে, ৯:৫২ আয়াতের আলোচনায় তা আছে। সেখানে একজন লোক দাম চড়ার আশায় শস্য আটকে রাখে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Poets Who Had Already Died",
+          "bn": "যে কবিরা আগেই মারা গেছেন"
+        },
+        "p": [
+          {
+            "en": "Why poet, for a plan like this? Qatada, in at-Tabari, reports the talk: wait for Muhammad's death, and it will spare you him, as it spared you the poet of this clan and the poet of that. A poet's sting lasted as long as the poet. The report of a council of Quraysh that named two such poets, which at-Tabari also carries through Ibn Ishaq, is given in the reflection on 52:31; 8:30 tells of the plot itself. At-Tabari relays it with its chain and no verdict, and it is not treated here as an established occasion.",
+            "bn": "এমন ফন্দির সঙ্গে কবি নামটাই কেন? তাবারীতে কাতাদা ওদের কথাবার্তা জানান: মুহাম্মাদের মৃত্যুর অপেক্ষা করো, তা-ই তোমাদের রেহাই দেবে, যেমন রেহাই দিয়েছে অমুক গোত্রের কবি আর তমুক গোত্রের কবি থেকে। কবির খোঁচা টিকত ততদিন, যতদিন কবি বাঁচতেন। কুরাইশের এক পরামর্শসভার বর্ণনায় এমন দুজন কবির নাম আছে। ইবন ইসহাকের সূত্রে তাবারীও সেটি আনেন। ৫২:৩১ আয়াতের আলোচনায় তা বলা হয়েছে, আর ষড়যন্ত্রের কথা আছে ৮:৩০ আয়াতে। তাবারী সনদসহ বর্ণনাটি দেন, কিন্তু মান নিয়ে রায় দেন না। তাই এখানে একে প্রতিষ্ঠিত শানে নুযূল ধরা হচ্ছে না।"
+          },
+          {
+            "en": "A second calculation was more personal. Ad-Dahhak, in al-Qurtubi, and al-Baghawi in his own comment both record it: his father died young, so perhaps he will die as his father did. Al-Baghawi adds the rest of the hope, that his companions would then scatter. They had taken a family's loss and made a forecast out of it. The Qur'an speaks of the same early loss in another voice altogether, as a place where his Lord's care was shown: did He not find you an orphan and give you shelter (93:6)?",
+            "bn": "আরেকটা হিসাব ছিল আরও ব্যক্তিগত। কুরতুবীর বর্ণনায় দাহহাক আর নিজের ব্যাখ্যায় বাগাভী, দুজনেই সেটা জানান: তার বাবা অল্প বয়সে মারা গেছেন, সে-ও হয়তো বাবার মতোই মারা যাবে। আশার বাকি অংশটা যোগ করেন বাগাভী: তখন তার সঙ্গীরাও ছড়িয়ে পড়বে। একটি পরিবারের শোককে ওরা বানিয়ে ফেলেছিল ভবিষ্যতের হিসাব। সেই একই অল্প বয়সের শোকের কথা কুরআন বলে একেবারে অন্য সুরে। সেখানে তা তাঁর রবের যত্ন প্রকাশ পাওয়ার জায়গা: তিনি কি আপনাকে এতিম পাননি, তারপর আশ্রয় দেননি (৯৩:৬)?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Calculation Failed",
+          "bn": "হিসাবটা যেখানে ভুল হলো"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di puts their conclusion in two words, fa-sa-yabtulu amruhu: and so his affair will come to nothing. Everything rests on that step. If the Qur'an were his poem, it might fade with him. Al-Qurtubi gives the answer on 21:34, a verse he says came down when they spoke of waiting for rayb al-manun, though he names no chain: prophets died before you, and Allah took charge of His religion with help and protection, and so We shall guard your religion and your law. The reflection on 21:35 takes that up.",
+            "bn": "ওদের সিদ্ধান্তটা সা'দী বলেন আরবির দুটি শব্দে, ফাসাইয়াবতুলু আমরুহূ: তাহলেই তার ব্যাপারটা ভেস্তে যাবে। সবকিছু দাঁড়িয়ে আছে এই এক ধাপের উপর। কুরআন তাঁর লেখা কবিতা হলে তাঁর সঙ্গে তা মুছে যেতেও পারত। জবাবটা কুরতুবী দেন ২১:৩৪ আয়াতে। তিনি বলেন, ওরা রাইবুল মানূনের অপেক্ষার কথা তোলায় আয়াতটি নাযিল হয়, তবে কোনো সনদ দেন না। জবাবটা এই: আপনার আগেও নবীরা মারা গেছেন, আর আল্লাহ সাহায্য ও হেফাজত দিয়ে নিজের দ্বীনের ভার নিয়েছেন। তেমনি আমি আপনার দ্বীন আর আপনার শরিয়ত হেফাজত করব। ২১:৩৫ আয়াতের আলোচনায় এ কথা আরও আছে।"
+          },
+          {
+            "en": "Notice that the Qur'an never disputed the part they were sure of. It told him openly: you will die, and they will die (39:30). The reflection on 3:144 recalls the day in Madinah when that came true, and the verse that steadied those who heard it recited. The death the deniers had counted on arrived, and the recitation went on. His companions did not lose what he had brought them, and the words once called a poem are still read in prayer. The reply given to him at the time, in 52:31, has its own reflection.",
+            "bn": "লক্ষ করুন, যে অংশটা নিয়ে ওরা নিশ্চিত ছিল, কুরআন তা নিয়ে কখনো তর্ক করেনি। তাঁকে সোজাসুজি জানিয়েছে: আপনিও মারা যাবেন, তারাও মারা যাবে (৩৯:৩০)। মদিনায় যেদিন তা সত্যি হলো, ৩:১৪৪ আয়াতের আলোচনায় সে দিনের কথা আছে, আর সেই আয়াতের কথাও, যা শুনে মানুষ সামলে উঠেছিল। অস্বীকারকারীরা যে মৃত্যুর দিন গুনছিল, তা এল। তিলাওয়াত থামল না। তিনি যা এনে দিয়েছিলেন, সঙ্গীরা তা হারাননি। একদিন যাকে কবিতা বলা হয়েছিল, নামাযে আজও তা পড়া হয়। সে সময় তাঁকে যে জবাব শেখানো হয়েছিল, ৫২:৩১ আয়াতে তার আলাদা আলোচনা আছে।"
+          },
+          {
+            "en": "A plain word about limits. The verse describes particular deniers in Makkah and what they said of the Messenger ﷺ. It licenses nothing against any living person or community, and it is no excuse to wish for anyone's death or to take comfort in it. It gives no one a charge to lay against poets either. None of the commentaries read here attaches a hadith to the verse; the narrations in the Ma'arif al-Qur'an passage that covers 52:21 to 52:30 belong to 52:21, so they are left there.",
+            "bn": "সীমার কথাটা সোজাসুজি বলা দরকার। আয়াতটি মক্কার নির্দিষ্ট কিছু অস্বীকারকারীর কথা জানায়, আর রাসূল ﷺ সম্পর্কে তারা কী বলেছিল তা জানায়। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটা কোনো কিছুর অনুমতি দেয় না। কারও মৃত্যু চাওয়ার বা তাতে স্বস্তি খোঁজার অজুহাতও এটা নয়। কবিদের বিরুদ্ধে অভিযোগ তোলার সুযোগও এতে নেই। এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে হাদীস যোগ করে না। মাআরিফুল কুরআনের যে অংশ ৫২:২১ থেকে ৫২:৩০ পর্যন্ত, তার বর্ণনাগুলো ৫২:২১ আয়াতের, তাই সেগুলো সেখানেই রইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Answering Before Time Does",
+          "bn": "সময় ফুরানোর আগেই জবাব"
+        },
+        "p": [
+          {
+            "en": "Turned towards the reader, the verse describes a habit most of us know. A true word is brought to us, and instead of answering it we give its bearer a name: she is emotional, he is old-fashioned, that is just how they talk. Then we wait. Parents grow old, a teacher moves away, a friend stops raising the subject, and the silence feels like a case won. But nothing was answered. The debt is still owed, and the prayer is still missed. Time removed the voice and left the matter where it was.",
+            "bn": "আয়াতটিকে নিজের দিকে ঘোরালে এমন এক অভ্যাস দেখা যায়, যা আমাদের অনেকেরই চেনা। একটা সত্য কথা আমাদের কাছে আসে। জবাব না দিয়ে আমরা বক্তার গায়ে একটা নাম সেঁটে দিই: উনি আবেগী, উনি সেকেলে, ওরা তো ও রকমই বলে। তারপর অপেক্ষা করি। মা-বাবা বুড়ো হন, শিক্ষক দূরে চলে যান, বন্ধু একসময় কথাটা তোলা ছেড়ে দেয়। নীরবতাটাকে মনে হয় মামলা জেতা। অথচ কোনো কথারই জবাব দেওয়া হয়নি। ঋণটা এখনো বাকি, নামাযটা এখনো ছুটছে। সময় শুধু কণ্ঠটা সরিয়েছে, ব্যাপারটা যেখানে ছিল সেখানেই আছে।"
+          },
+          {
+            "en": "There is another side for those who carry something good to others. If a lesson lives only while I am in the room to repeat it, I have tied it to myself. Teach a child why we pray as well as that we pray; point people to the Book more than to your own way of explaining it. And remember whom al-manun is wearing down. In al-Asma'i's picture the night and the day shorten every life, the waiter's as surely as the one he watches. So answer the true word now, while the days still belong to you.",
+            "bn": "যাঁরা অন্যের কাছে ভালো কিছু পৌঁছে দেন, তাঁদের জন্যও এখানে একটা দিক আছে। আমি ঘরে থেকে বারবার না বললে যদি শিক্ষাটা না বাঁচে, তবে সেটাকে আমি নিজের সঙ্গেই বেঁধে ফেলেছি। শিশুকে শুধু নামায শেখাবেন না, কেন পড়ি তা-ও শেখান। মানুষকে নিজের বোঝানোর ঢঙের চেয়ে বেশি করে আল্লাহর কিতাবের দিকে এগিয়ে দিন। আর মনে রাখুন, আল-মানূন কাকে ক্ষয় করছে। আসমাঈর ছবিতে রাত আর দিন সবার জীবনই ছোট করে আনে। যার দিকে তাকিয়ে আছে তার যেমন, যে অপেক্ষায় বসে আছে তারও তেমনি। তাই সত্য কথার জবাব এখনই দিন, দিনগুলো হাতে থাকতে থাকতে।"
+          }
+        ]
+      }
+    ]
+  },
   "52:31": {
     "sections": [
       {

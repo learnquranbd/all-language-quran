@@ -78441,6 +78441,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Trace the warmth you wear and the food you eat back to the One who created their source, thank Him by name, and pass some of that warmth on.",
     "lessonBn": "গায়ের ওম আর পাতের খাবার কোথা থেকে এল, ভাবতে ভাবতে তার স্রষ্টা পর্যন্ত পৌঁছান। তাঁর নাম নিয়ে শুকরিয়া আদায় করুন, আর সেই উষ্ণতার কিছুটা অন্যের হাতেও তুলে দিন।"
+  },
+  "52:30": {
+    "reflectionEn": "They had a name for him, a poet, and with the name came a plan: wait. Time wears everyone down, they reasoned; it had carried off poets before him and it would carry him off too, and then the matter would be closed. Notice what is missing. Nobody in this sentence says the message is false. They only hope to outlast it. I know that hope in a quieter form. A true word reaches me, about a debt, a prayer, a person I have hurt, and I do not argue with it. I let the days pile up until it stops troubling me. But the truth does not age with the one who brought it. What am I waiting out, when I should be answering it?",
+    "reflectionBn": "তাঁর জন্য ওরা একটা নাম ঠিক করেছিল: কবি। নামের সঙ্গে ছিল একটা ফন্দিও: অপেক্ষা। ওদের হিসাবটা সোজা। সময় সবাইকেই ক্ষয় করে। আগের কবিদের তুলে নিয়ে গেছে, এঁকেও নেবে, তারপর ব্যাপারটা চুকে যাবে। এখানে কী নেই, সেটা দেখুন। এই বাক্যে কেউ বলছে না যে কথাগুলো মিথ্যা। ওরা শুধু আশা করছে, কথাগুলো একদিন থেমে যাবে আর ওরা টিকে থাকবে। এই আশা আমারও চেনা, একটু চুপচাপ চেহারায়। একটা সত্য কথা আমার কাছে আসে, কোনো ঋণ নিয়ে, নামায নিয়ে, কিংবা যাকে কষ্ট দিয়েছি তাকে নিয়ে। আমি তর্ক করি না। শুধু দিন গড়াতে দিই, যতক্ষণ না কথাটা আর খোঁচায়। কিন্তু যিনি সত্য পৌঁছে দেন তাঁর বয়স বাড়ে, সত্যের বাড়ে না। কোন কথাটার জবাব না দিয়ে আমি শুধু সময় পার করছি?",
+    "pointsEn": [
+      "Which true word am I hoping will simply fade if I leave it alone long enough?",
+      "When I do not want to hear something, what name do I reach for so that I need not answer it?",
+      "Have I ever counted on someone's absence, illness or old age to settle a matter I should have settled with them?",
+      "If the person who first taught me something good were gone tomorrow, would I still hold to it?",
+      "Time is wearing me down as well; what do I want to have answered before it is done?"
+    ],
+    "pointsBn": [
+      "কোন সত্য কথাটা আমি ফেলে রেখেছি, এই আশায় যে একসময় তা আপনিই মিলিয়ে যাবে?",
+      "কোনো কথা শুনতে ইচ্ছে না হলে আমি বক্তার গায়ে কোন নামটা সেঁটে দিই, যাতে জবাব দিতে না হয়?",
+      "যে বিষয় কারও সঙ্গে বসে মিটিয়ে ফেলা উচিত ছিল, তার জন্য আমি কি কখনো তার অনুপস্থিতি, অসুখ বা বার্ধক্যের ভরসায় থেকেছি?",
+      "যিনি আমাকে প্রথম কোনো ভালো জিনিস শিখিয়েছেন, কাল তিনি না থাকলেও কি আমি সেটা ধরে রাখব?",
+      "সময় তো আমাকেও ক্ষয় করছে। তা ফুরিয়ে যাওয়ার আগে কোন কথাটার জবাব আমি দিয়ে যেতে চাই?"
+    ],
+    "lessonEn": "Do not try to outlast a true word by naming its bearer and waiting; answer it while you have time, because the truth does not die with the one who brought it.",
+    "lessonBn": "বক্তার গায়ে একটা নাম সেঁটে দিয়ে অপেক্ষায় বসে থাকবেন না যে সত্য কথাটা একদিন থেমে যাবে। সময় থাকতে তার জবাব দিন, কারণ যিনি সত্য পৌঁছে দেন তাঁর সঙ্গে সত্য মরে যায় না।"
   }
 };
 
