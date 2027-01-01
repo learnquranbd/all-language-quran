@@ -1043,6 +1043,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "27:11": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Staff and the Hand",
+          "bn": "লাঠি আর হাতের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Musa (AS) has thrown down his staff, seen it move like a snake, and fled. Allah calls him back: do not fear, in My presence the messengers do not fear. The next verse, 27:12, brings the second sign, a hand drawn out white. Between the two stand eleven Arabic words that describe no miracle at all: illa man zalama thumma baddala husnan ba'da su'in fa-inni ghafurun rahim, except whoever did wrong, then exchanged good after evil, for I am Forgiving, Merciful.",
+            "bn": "মূসা (আঃ) লাঠি ফেলেছেন, সাপের মতো নড়তে দেখেছেন, তারপর ছুটে পালিয়েছেন। আল্লাহ তাঁকে ডেকে বলছেন: ভয় পেয়ো না, আমার কাছে রাসূলরা ভয় পায় না। পরের আয়াত ২৭:১২ আনে দ্বিতীয় নিদর্শন, সাদা হয়ে বেরিয়ে আসা হাত। দুইয়ের মাঝখানে আছে ১১টি আরবি শব্দ, যেখানে কোনো মুজিযার কথাই নেই: ইল্লা মান যলামা সুম্মা বাদ্দালা হুসনাম বা'দা সূইন ফাইন্নী গাফূরুর রাহীম। তবে যে যুলুম করেছে, তারপর মন্দের পরে তা বদলে ভালো এনেছে, আমি তো ক্ষমাশীল, দয়ালু।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an asks the natural question: why is an exception set down between two verses about miracles? Its answer depends on how the exception is read, and the commentators read it in different ways. The staff and the flight are told in the reflection on 27:9 and 27:10, and the hand in that on 27:12. This reflection stays with the exception itself: who steps out of the sentence at illa, what he has to fear, and what he finds when the sentence ends.",
+            "bn": "মাআরিফুল কুরআন সেই প্রশ্নটাই তোলে, যা পাঠকের মনে আপনিই আসে: মুজিযার দুই আয়াতের মাঝখানে হঠাৎ ব্যতিক্রমের কথা কেন? জবাব নির্ভর করে ব্যতিক্রমটা কীভাবে পড়া হচ্ছে তার উপর, আর তাফসীরকারেরা তা একভাবে পড়েননি। লাঠি আর পালানোর কথা আছে ২৭:৯ ও ২৭:১০ আয়াতের আলোচনায়, হাতের কথা ২৭:১২ আয়াতের আলোচনায়। এখানে আমরা থাকছি শুধু ব্যতিক্রমটুকু নিয়ে। ইল্লা শব্দে এসে কে আলাদা হয়ে গেল, তার ভয় কীসের, আর কথার শেষে সে কী পেল?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Riddle in One Particle",
+          "bn": "ছোট এক শব্দের ধাঁধা"
+        },
+        "p": [
+          {
+            "en": "In his comment on 27:10, at-Tabari sets out the rule for illa: what comes after it should carry the opposite of what came before. No one stood except Zayd means that Zayd stood. So if the messengers do not fear, whoever comes after illa ought to be afraid. Yet this person is promised forgiveness and mercy in the same breath. A grammarian of Kufa, quoted by at-Tabari, words the puzzle as someone might ask it: how can he be made fearful, when he is forgiven?",
+            "bn": "২৭:১০ আয়াতের আলোচনায় তাবারী ইল্লার নিয়মটা বলে দেন: এর পরে যা আসে, তা আগের কথার উল্টো হওয়ার কথা। যায়দ ছাড়া কেউ দাঁড়ায়নি, এর মানে যায়দ দাঁড়িয়েছে। তাহলে রাসূলরা যদি ভয় না পান, ইল্লার পরে যার কথা এল তার তো ভয় পাওয়ার কথা। অথচ একই নিঃশ্বাসে তাকে ক্ষমা আর দয়ার কথা শোনানো হচ্ছে। তাবারীর উদ্ধৃত কুফার এক ব্যাকরণবিদ ধাঁধাটা প্রশ্নের আকারে তোলেন: যাকে ক্ষমা করা হয়েছে, তাকে আবার ভীত বলা হলো কীভাবে?"
+          },
+          {
+            "en": "One answer is that the exception is cut off from what precedes it, so that illa works like but. Ibn Kathir reads it so, and al-Qurtubi opens his comment the same way. Al-Muyassar writes the verse out with that very word: but whoever crossed the limit with a sin, then repented. Ma'arif al-Qur'an explains that on this reading the messengers have been dealt with, and the verse goes on to mention, in passing, who does have cause to fear: those who sinned, then repented and did good.",
+            "bn": "একটা জবাব হলো, ব্যতিক্রমটা আগের কথা থেকে বিচ্ছিন্ন, ইল্লা এখানে 'কিন্তু'র কাজ করছে। ইবন কাসীর এভাবেই পড়েন, কুরতুবীও আলোচনা শুরু করেন এই মত দিয়ে। মুয়াসসার আয়াতের অর্থ লিখতে গিয়ে ঠিক ওই শব্দটাই বসায়: কিন্তু যে গুনাহ করে সীমা ছাড়িয়েছে, তারপর তওবা করেছে। মাআরিফুল কুরআন বোঝায়, এভাবে পড়লে রাসূলদের কথা আগেই শেষ। এরপর প্রসঙ্গক্রমে বলা হচ্ছে ভয় পাওয়ার কারণ কাদের আছে: যারা গুনাহ করেছে, তারপর তওবা করে ভালো কাজ করেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Unsaid Middle, or And?",
+          "bn": "না-বলা কথা, নাকি 'এবং'?"
+        },
+        "p": [
+          {
+            "en": "Al-Farra', as al-Qurtubi quotes him, supplies an unspoken middle. The messengers do not fear in My presence; those who fear are others, people who did wrong; except someone who did wrong and then exchanged good after evil, for he does not fear. The exception is taken from the part left unsaid, and the penitent comes out safe. An-Nahhas will not have it. An exception from something never mentioned is impossible, he says. If it were allowed, a man could say, I strike the people except Zayd, and mean that he strikes others and not them. That is the opposite of making things clear.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে ফাররা মাঝখানে একটা না-বলা কথা বসান। আমার কাছে রাসূলরা ভয় পায় না, ভয় পায় অন্যরা, যারা যুলুম করেছে; তবে যে যুলুমের পরে মন্দ বদলে ভালো এনেছে সে ছাড়া, কারণ সে ভয় পায় না। ব্যতিক্রমটা তাহলে ওই না-বলা অংশ থেকে, আর তওবাকারী পড়ে নিরাপদ দলে। নাহহাস এটা মানেন না। তাঁর কথা, যা উল্লেখই করা হয়নি তা থেকে ব্যতিক্রম অসম্ভব। তা চললে কেউ বলতে পারত, আমি লোকগুলোকে মারি, যায়দ ছাড়া, আর বোঝাত যে সে এদের নয়, অন্যদের মারে। এ তো কথা পরিষ্কার করার ঠিক উল্টো।"
+          },
+          {
+            "en": "A second proposal makes illa mean and: the messengers do not fear, nor does whoever did wrong and then exchanged it. Al-Farra' reports it from some grammarians, and al-Baghawi sets 2:150 beside it as a parallel. An-Nahhas rejects this as well: illa takes Zayd out of what his brothers entered, so it has no kinship with and. The Kufan grammarian in at-Tabari says he has not found that Arabic can bear such a meaning. The same argument over 2:150 is told in the reflection on 2:150 and 2:151.",
+            "bn": "দ্বিতীয় প্রস্তাবে ইল্লার মানে দাঁড়ায় 'এবং': রাসূলরা ভয় পায় না, আর যে যুলুমের পরে তা বদলে ফেলেছে সে-ও না। ফাররা কথাটা কয়েকজন ব্যাকরণবিদ থেকে জানান, বাগাভী এর পাশে নজির হিসেবে রাখেন ২:১৫০ আয়াত। নাহহাস এটাও নাকচ করেন। ভাইয়েরা যাতে শামিল, ইল্লা যায়দকে তা থেকে বের করে আনে, তাই 'এবং'-এর সঙ্গে এর কোনো আত্মীয়তা নেই। তাবারীর উদ্ধৃত কুফার ব্যাকরণবিদও বলেন, আরবি ভাষায় এমন অর্থের জায়গা তিনি পাননি। ২:১৫০ নিয়ে একই বিতর্কের কথা আছে ২:১৫০ ও ২:১৫১ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Some grammarians of Basra, in at-Tabari, hear an everyday idiom: I complain of nothing but good. Nobody counts good as one of the complaints; the speaker has moved on to say something good of himself. Al-Baghawi also passes on, from some scholars, a reading with an unsaid middle that ends in comfort. Anyone else who did wrong does fear, and if he repents and exchanges good after evil, Allah forgives him and takes the fear away from him.",
+            "bn": "তাবারীর উদ্ধৃত বসরার কয়েকজন ব্যাকরণবিদ এখানে শোনেন আরবদের মুখের চলতি কথা: ভালো ছাড়া আমার কোনো অভিযোগ নেই। 'ভালো'কে কেউ অভিযোগের তালিকায় ধরে না। বক্তা আসলে অভিযোগ ছেড়ে নিজের ভালো থাকার কথায় চলে গেছেন। বাগাভীও কয়েকজন আলেমের একটি মত জানান, তাতেও মাঝখানে না-বলা কথা আছে, আর তার শেষটা সান্ত্বনার। রাসূলদের বাইরে যে যুলুম করেছে সে ভয় পায়। তারপর সে তওবা করে মন্দের পরে ভালো আনলে আল্লাহ তাকে ক্ষমা করেন, তার ভয়ও দূর করে দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "One Verse, Two Sentences",
+          "bn": "এক আয়াতে দুটি বাক্য"
+        },
+        "p": [
+          {
+            "en": "At-Tabari sets all these answers aside. The grammarians, he says, spoke by the rules of Arabic but overlooked the meaning. For him this is a true exception, drawn from the messengers themselves: none of them fears in Allah's presence except someone who did wrong, and he fears His punishment. He credits the view to al-Hasan al-Basri and Ibn Jurayj, and al-Hasan ties it to the man who died in Egypt by the hand of Musa (AS). Their wording is given in the reflection on 27:9 and 27:10.",
+            "bn": "তাবারী এসব জবাবের কোনোটিই নেন না। তাঁর কথায়, ব্যাকরণবিদেরা আরবির নিয়ম মেনেই বলেছেন, কিন্তু অর্থটা তাঁদের নজর এড়িয়ে গেছে। তাঁর মতে এটা খাঁটি ব্যতিক্রম, রাসূলদের ভেতর থেকেই: আল্লাহর কাছে তাঁদের কেউ ভয় পান না, যিনি যুলুম করেছেন তিনি ছাড়া, আর তিনি ভয় পান আল্লাহর শাস্তিকে। মতটা তিনি হাসান বসরী ও ইবন জুরাইজের বলে জানান। হাসান একে জোড়েন মিসরে মূসা (আঃ)-এর হাতে মারা যাওয়া লোকটির ঘটনার সঙ্গে। তাঁদের কথাগুলো আছে ২৭:৯ ও ২৭:১০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Then how can someone who was promised forgiveness be afraid? At-Tabari answers by ending a sentence inside the verse. The report about the messengers closes at illa man zalama. What follows is a fresh statement about messengers and all other people alike: whoever does wrong, then exchanges good after evil, I am to him Forgiving, Merciful. The opening words of that second sentence are left out, he says, because what remains points to them. Al-Baghawi passes on the same division, and supplies the same missing words.",
+            "bn": "তাহলে যাকে ক্ষমার কথা দেওয়া হয়েছে, সে ভয় পায় কেন? তাবারীর জবাব: আয়াতের ভেতরেই একটা বাক্য শেষ হয়ে গেছে। রাসূলদের খবর থেমেছে ইল্লা মান যলামায়। এরপর শুরু নতুন কথা, রাসূল আর বাকি সব মানুষকে নিয়েই: যে যুলুম করে, তারপর মন্দের পরে ভালো আনে, আমি তার প্রতি ক্ষমাশীল, দয়ালু। দ্বিতীয় বাক্যের গোড়ার শব্দগুলো উহ্য আছে, কারণ বাকিটুকুই সেদিকে ইশারা করে। বাগাভীও একই ভাগের কথা জানান, উহ্য শব্দগুলোও একইভাবে বসান।"
+          },
+          {
+            "en": "An-Nahhas, in al-Qurtubi, also prefers the joined reading, but he keeps fear and pardon in one person. Allah knew, in his words, that whoever among them had disobeyed would hide a fear within, and so He made the exception: such a person fears, even though I have forgiven him. Ibn Kathir stays with the cut-off reading, and at-Tabari with the joined one. We leave the disagreement where these books leave it. On every one of these readings, the last words of the verse are the same.",
+            "bn": "কুরতুবীর উদ্ধৃতিতে নাহহাসও সংযুক্ত ব্যতিক্রমের মতটাই বেছে নেন, তবে ভয় আর ক্ষমাকে তিনি রাখেন একই মানুষের মধ্যে। তাঁর ভাষায়, আল্লাহ জানতেন, তাঁদের মধ্যে যিনি অবাধ্য হয়েছেন তিনি মনে মনে ভয় পুষে রাখবেন, তাই তাঁকে আলাদা করে বলেছেন: সে ভয় পায়, যদিও আমি তাকে ক্ষমা করে দিয়েছি। ইবন কাসীর আছেন বিচ্ছিন্ন ব্যতিক্রমের মতে, তাবারী সংযুক্তের মতে। মতভেদটা আমরা এই কিতাবগুলোর মতোই রেখে দিলাম। যেভাবেই পড়ুন, আয়াতের শেষ কথাগুলো বদলায় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Speaking of Musa With Care",
+          "bn": "মূসা (আঃ)-এর কথা সাবধানে"
+        },
+        "p": [
+          {
+            "en": "What the commentators will say of a prophet is measured. Al-Baghawi reports scholars who refuse the joined reading for one reason: wrongdoing cannot be ascribed to the messengers. Al-Qurtubi gives, from ath-Tha'labi, al-Qushayri, al-Mawardi and others, a reading limited to something minor, before prophethood. Ma'arif al-Qur'an goes further. Such slips were never counted as sins, small or great; they only looked like sins, and were errors of judgement. It places the death of the Egyptian among them.",
+            "bn": "নবীর ব্যাপারে কতটুকু বলা যায়, তাফসীরকারেরা তা মেপে বলেন। বাগাভী এমন আলেমদের কথা জানান, যাঁরা সংযুক্ত ব্যতিক্রমের মত নেন না একটি কারণে: রাসূলদের সঙ্গে যুলুমের কথা জোড়া যায় না। কুরতুবী সা'লাবী, কুশাইরী, মাওয়ার্দী ও অন্যদের থেকে যে ব্যাখ্যা আনেন, তা নবুওয়াতের আগের ছোটখাটো কিছুর মধ্যেই সীমিত। মাআরিফুল কুরআন আরও এগিয়ে বলে, এমন ভুলকে গুনাহ ধরাই হয়নি, ছোটও না, বড়ও না। দেখতে গুনাহর মতো হলেও আসলে তা ছিল বিবেচনার ভুল। মিসরীয় লোকটির মৃত্যুকেও তাফসীরটি এর মধ্যেই রাখে।"
+          },
+          {
+            "en": "The Qur'an lets us hear him speak for himself. In 28:16 he says, my Lord, I have wronged myself, so forgive me, and the answer comes at once: so He forgave him. Al-Baghawi quotes that prayer under our verse. The verb in it is the one used here, zalama, and both verses end on the names Forgiving and Merciful; that second echo is our own observation. How a man died by a blow not meant to kill is told at 28:15, and what Musa (AS) promised afterwards at 28:17.",
+            "bn": "কুরআন আমাদের তাঁর নিজের মুখের কথাই শোনায়। ২৮:১৬ আয়াতে তিনি বলেন, হে আমার রব, আমি নিজের উপর যুলুম করেছি, আমাকে ক্ষমা করুন। জবাব আসে সঙ্গে সঙ্গেই: তিনি তাঁকে ক্ষমা করলেন। বাগাভী এ আয়াতের আলোচনায় দোয়াটি এনেছেন। সেখানেও সেই একই ক্রিয়া, যলামা। আবার দুই আয়াতই শেষ হয় ক্ষমাশীল ও দয়ালু নাম দুটি দিয়ে; এই শেষ মিলটা আমাদের নিজেদের লক্ষ করা। মারার ইচ্ছা ছাড়া এক আঘাতে কীভাবে লোকটির মৃত্যু হলো, তা আছে ২৮:১৫ আয়াতের আলোচনায়। এরপর মূসা (আঃ) কী অঙ্গীকার করলেন, তা ২৮:১৭ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "So this article says nothing in its own voice of any fault of his. The verse speaks of a wrong that someone has already left behind for good. It does not excuse a death or make light of harm done to another person, and it permits nothing against anyone living, person or community. Nor is it a label to fix on someone we know. What a messenger said to his Lord about himself was his to say; it is not ours to repeat against him.",
+            "bn": "তাই এই লেখা নিজের জবানিতে তাঁর কোনো দোষের কথা বলে না। আয়াতটি এমন অন্যায়ের কথা বলছে, যা ছেড়ে মানুষ ভালোর দিকে চলে এসেছে। কারও মৃত্যুকে তা হালকা করে না, অন্যের ক্ষতিকে তুচ্ছও করে না। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও এতে নেই। চেনা কারও গায়ে সেঁটে দেওয়ার তকমাও এটা নয়। একজন রাসূল নিজের রবের কাছে নিজের সম্পর্কে যা বলেছেন, তা বলার হক ছিল তাঁরই। সে কথা তাঁর বিরুদ্ধে আওড়ানো আমাদের কাজ নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why Would the Forgiven Fear?",
+          "bn": "ক্ষমার পরেও ভয় কেন?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi lets a questioner ask it: what is the meaning of fear after repentance and forgiveness? This is the way of those who know Allah, he answers. They stay wary of their acts of disobedience, and they do not feel sure that some condition of repentance has not been left undone. Later he adds that what remains is not the fear of punishment but the fear of greatness. Ma'arif al-Qur'an speaks of a trace: the error was pardoned, yet its effect left Musa (AS) with some fear.",
+            "bn": "কুরতুবী প্রশ্নটা একজন প্রশ্নকারীর মুখে বসান: তওবা আর ক্ষমার পরে ভয়ের মানে কী? জবাবে বলেন, যাঁরা আল্লাহকে চেনেন, এটাই তাঁদের পথ। নিজেদের নাফরমানি নিয়ে তাঁরা শঙ্কিত থাকেন। তওবার কোনো শর্ত বাকি রয়ে গেল কি না, সে ব্যাপারেও তাঁরা নিশ্চিন্ত হন না। পরে তিনি যোগ করেন, যে ভয় থেকে যায় তা শাস্তির ভয় নয়, আল্লাহর বড়ত্বের ভয়। মাআরিফুল কুরআন বলে রেশের কথা: ভুলটা মাফ হয়ে গেছে, তবু তার রেশ হিসেবে মূসা (আঃ)-এর মনে কিছুটা ভয় রয়ে গেছে।"
+          },
+          {
+            "en": "A saying in this spirit, not attached to this verse, is in al-Bukhari (6308). 'Abdullah ibn Mas'ud (RA) gave two narrations, one from the Prophet ﷺ and one of his own. His own is: \"A believer sees his sins as if he were sitting under a mountain which, he is afraid, may fall on him; whereas the wicked person considers his sins as flies passing over his nose and he just drives them away like this.\" The other is about Allah's joy at repentance, a theme told at 16:119.",
+            "bn": "এই মেজাজের একটি কথা আছে বুখারীতে (৬৩০৮), তবে তা এ আয়াতের সঙ্গে যুক্ত নয়। আবদুল্লাহ ইবন মাসঊদ (রাঃ) দুটি কথা শুনিয়েছিলেন, একটি নবী ﷺ থেকে, অন্যটি নিজের। তাঁর নিজের কথাটি হলো: 'মুমিন তার গুনাহকে এমন দেখে, যেন সে এক পাহাড়ের নিচে বসে আছে আর ভয় পাচ্ছে, পাহাড়টা তার উপর ভেঙে পড়বে। আর পাপাচারী তার গুনাহকে দেখে নাকের উপর দিয়ে উড়ে যাওয়া মাছির মতো, এভাবে হাত নেড়ে তাড়িয়ে দেয়।' (আমাদের অনুবাদ) অন্যটি বান্দার তওবায় আল্লাহর খুশি নিয়ে, সে প্রসঙ্গ আছে ১৬:১১৯ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good in the Place of Evil",
+          "bn": "মন্দের জায়গায় ভালো"
+        },
+        "p": [
+          {
+            "en": "Thumma baddala husnan ba'da su': then he exchanged good after evil. At-Tabari explains: then he repented of that wrong of his and of the sin he had taken on. Mujahid has it in a few words: then he repented after his wrongdoing. Al-Muyassar gives the exchange its two sides, the beauty of repentance after the ugliness of the sin. As-Sa'di puts it in deeds: he replaced his evil deeds with good ones, and his acts of disobedience with acts of obedience.",
+            "bn": "সুম্মা বাদ্দালা হুসনাম বা'দা সূ': তারপর মন্দের পরে তা বদলে ভালো এনেছে। তাবারী ব্যাখ্যা করেন: তারপর সে তার ওই যুলুম আর কাঁধে নেওয়া গুনাহ থেকে তওবা করেছে। মুজাহিদ অল্প কথায় বলেন: অন্যায়ের পরে সে তওবা করেছে। মুয়াসসার বদলটার দুই দিক দেখায়, গুনাহর কদর্যতার পরে তওবার সৌন্দর্য। সা'দী কথাটা নিয়ে যান আমলে: মন্দ কাজের জায়গায় সে এনেছে নেক কাজ, নাফরমানির জায়গায় আনুগত্য।"
+          },
+          {
+            "en": "Here it is the person who makes the exchange. In 25:70 the same verb has Allah for its subject: for those, Allah replaces their evil deeds with good. Setting the two side by side is our own step, and how scholars understood that second exchange is told at 25:70. The word after matters too. Ba'da su' does not pretend that the evil never was. It gives it a place in time, and the place is behind him.",
+            "bn": "এখানে বদলটা করছে মানুষ নিজে। ২৫:৭০ আয়াতে একই ক্রিয়ার কর্তা আল্লাহ: তাদের মন্দ কাজগুলো আল্লাহ বদলে দেন ভালো দিয়ে। দুই আয়াত পাশাপাশি রাখাটা আমাদের নিজেদের, আর দ্বিতীয় বদলটা আলেমরা কীভাবে বুঝেছেন তা আছে ২৫:৭০ আয়াতের আলোচনায়। 'পরে' শব্দটাও খেয়াল করার মতো। বা'দা সূ' এমন ভান করে না যে মন্দটা কখনো ঘটেইনি। সময়ের ভেতরে তাকে একটা জায়গা দেয়, আর সে জায়গা মানুষটির পেছনে।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a hadith to this exchange. A general narration, not about this verse, is in al-Bukhari (41), where Abu Sa'id al-Khudri (RA) relates that Allah's Messenger ﷺ said: \"If a person embraces Islam sincerely, then Allah shall forgive all his past sins, and after that starts the settlement of accounts, the reward of his good deeds will be ten times to seven hundred times for each good deed and one evil deed will be recorded as it is unless Allah forgives it.\"",
+            "bn": "এখানে পড়া তাফসীরগুলোর কোনোটিই এই বদলের সঙ্গে কোনো হাদীস জোড়েনি। এ আয়াতের সঙ্গে যুক্ত নয়, এমন একটি সাধারণ বর্ণনা আছে বুখারীতে (৪১)। আবু সাঈদ খুদরী (রাঃ) আল্লাহর রাসূল ﷺ-কে বলতে শুনেছেন: 'বান্দা যখন ইসলাম গ্রহণ করে আর তার ইসলাম সুন্দর হয়, আল্লাহ তার আগে করা প্রতিটি মন্দ কাজ মুছে দেন। এরপর চলে হিসাবমতো প্রতিদান: একটি ভালো কাজের বদলে ১০ গুণ থেকে ৭০০ গুণ, আর একটি মন্দ কাজের বদলে তার সমানই, যদি না আল্লাহ তা মাফ করে দেন।' (আমাদের অনুবাদ)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Sentence Comes to Rest",
+          "bn": "কথা যেখানে এসে থামে"
+        },
+        "p": [
+          {
+            "en": "Fa-inni, for I am: Allah says it of Himself, in His own voice. At-Tabari opens the two names that follow. Ghafur: I cover his sin and that wrong of his by pardoning him and leaving off his punishment. Rahim: merciful to him, so that I do not punish him once he has exchanged evil for good. Each name is explained by what will not now happen to whoever turned back.",
+            "bn": "ফাইন্নী, আমি তো: কথাটা আল্লাহ বলছেন নিজের সম্পর্কে, নিজের জবানিতে। এরপরের দুটি নাম তাবারী খুলে বলেন। গাফূর: তাকে মাফ করে আর শাস্তি না দিয়ে আমি তার গুনাহ ও সেই যুলুম ঢেকে দিই। রাহীম: তার প্রতি আমি দয়ালু, তাই মন্দকে ভালো দিয়ে বদলে নেওয়ার পর আমি তাকে শাস্তি দিই না। যে ফিরে এসেছে তার সঙ্গে এখন আর কী ঘটবে না, দুটি নামের ব্যাখ্যাতেই সেই কথা।"
+          },
+          {
+            "en": "Ibn Kathir hears in this verse great good news for humankind: whoever was set on something, then gave it up and turned back, Allah accepts his repentance. He sets 20:82 and 4:110 beside it, and says such verses are very many. Al-Muyassar and as-Sa'di draw the same line from it: let no one despair of Allah's mercy and forgiveness. As-Sa'di then ends on tenderness: He is more merciful to His servants than a mother to her child.",
+            "bn": "ইবন কাসীর এ আয়াতে শোনেন মানুষের জন্য বিরাট সুসংবাদ: যে কোনো কিছুতে লেগে ছিল, তারপর তা ছেড়ে ফিরে এসেছে, আল্লাহ তার তওবা কবুল করেন। পাশে তিনি রাখেন ২০:৮২ ও ৪:১১০ আয়াত, আর বলেন, এমন আয়াত অনেক অনেক। মুয়াসসার আর সা'দী একই কথা টেনে আনেন: আল্লাহর রহমত ও মাগফিরাত থেকে কেউ যেন নিরাশ না হয়। সা'দী শেষ করেন মমতার কথায়: মা তার সন্তানের প্রতি যতটা দয়ালু, আল্লাহ তাঁর বান্দাদের প্রতি তার চেয়েও বেশি।"
+          },
+          {
+            "en": "Another echo is ours to point out, not the commentators'. Here the word is ba'da su', after evil; in the next verse the hand comes out white min ghayri su', with no harm in it. Whoever carries an old wrong may take hope from hearing them together. The exchange itself can begin small and near: return what was taken, make the apology, pray what was skipped. Then walk on, careful and unafraid of turning back to Him.",
+            "bn": "আরেকটা মিলের কথা বলি, এটা তাফসীরকারদের নয়, আমাদের নিজেদের লক্ষ করা। এ আয়াতে আছে বা'দা সূ', মন্দের পরে। পরের আয়াতে হাত সাদা হয়ে বেরোয় মিন গাইরি সূ', কোনো মন্দ ছাড়াই। পুরোনো অন্যায়ের ভার যে বয়ে বেড়ায়, কথা দুটো একসঙ্গে শুনে সে আশা পেতে পারে। বদলটা শুরু হতে পারে ছোট করে, হাতের কাছ থেকেই: যা নিয়েছিলেন ফিরিয়ে দিন, মাফ চেয়ে নিন, ছুটে যাওয়া নামাজটা পড়ে ফেলুন। তারপর পথ চলুন সাবধানে, তাঁর দিকে ফিরতে ভয় না পেয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "27:12": {
     "sections": [
       {

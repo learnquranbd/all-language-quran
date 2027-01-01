@@ -75543,6 +75543,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Those nearest to Allah are not too proud to worship Him; let whatever honour you are given take your forehead lower, and remember that the gain is yours.",
     "lessonBn": "আল্লাহর সবচেয়ে কাছের যারা, তাঁর ইবাদতে তাদের অহংকার নেই। আপনি যে সম্মানই পান, তা যেন আপনার কপালকে আরও নত করে। মনে রাখুন, এর লাভ আপনারই।"
+  },
+  "27:11": {
+    "reflectionEn": "Musa (AS) has just fled from his own staff. He is told not to be afraid, because in that Presence the messengers do not fear. Then the sentence turns to someone else: whoever did wrong, then put good where the evil had been. It does not hide the wrong or call it small. It names it, and then it keeps going: then, good, after, Forgiving, Merciful. I notice how often I stop reading my own past at the first word, as if everything ended at wronged. The verse does not end there. It asks me for an exchange: a gentle word where I was harsh, a duty done today where I let one slip. What will I put in the place of what I did?",
+    "reflectionBn": "মূসা (আঃ) এইমাত্র নিজের লাঠি দেখে ছুটে পালিয়েছেন। তাঁকে বলা হলো, ভয় পেয়ো না, আমার সামনে রাসূলরা ভয় পায় না। তারপর কথাটা ঘুরে যায় আরেকজনের দিকে: যে যুলুম করেছে, তারপর মন্দের জায়গায় ভালো এনেছে। যুলুমটাকে আয়াত আড়াল করে না, ছোট করেও দেখায় না। নাম ধরে বলে, তারপর এগিয়ে যায়: তারপর, ভালো, পরে, ক্ষমাশীল, দয়ালু। নিজের অতীত পড়তে গিয়ে আমি কতবার প্রথম শব্দেই আটকে যাই, যেন যুলুমেই সব শেষ! আয়াত কিন্তু সেখানে শেষ হয়নি। সে আমার কাছে চায় একটা বদল: যেখানে রূঢ় ছিলাম সেখানে নরম কথা, যে দায়িত্ব ফেলে রেখেছিলাম তার জায়গায় আজকের একটা কাজ। আমি যা করেছি, তার জায়গায় এবার কী রাখব?",
+    "pointsEn": [
+      "Which wrong of mine have I regretted for a long time without yet putting any good in its place?",
+      "Is there someone I hurt who is still waiting for the good that should have come after it?",
+      "When I remember an old sin, does the memory make me more careful, or does it only tell me that trying is useless?",
+      "Have I grown so used to some fault that it no longer weighs anything on me?",
+      "When someone I know has truly changed, do I let the good they do now count, or do I keep reading out the old page?"
+    ],
+    "pointsBn": [
+      "আমার কোন অন্যায়টার জন্য বহুদিন ধরে শুধু আফসোসই করছি, অথচ তার জায়গায় এখনো ভালো কিছু আনিনি?",
+      "আমি কষ্ট দিয়েছি, এমন কেউ কি এখনো অপেক্ষায় আছে সেই ভালোটুকুর, যা এর পরে আসার কথা ছিল?",
+      "পুরোনো গুনাহর কথা মনে পড়লে আমি কি আরও সাবধান হই, নাকি মন শুধু বলে, চেষ্টা করে আর লাভ নেই?",
+      "কোনো দোষ কি আমার এতটাই গা-সওয়া হয়ে গেছে যে মনে আর কোনো ভারই লাগে না?",
+      "চেনা কেউ সত্যিই বদলে গেলে আমি কি তার আজকের ভালোটা দেখি, নাকি বারবার পুরোনো পাতাটাই পড়ে শোনাই?"
+    ],
+    "lessonEn": "Do not stop at regret. Put a good deed where the wrong was, stay humble about what you did, and trust that Allah is Forgiving and Merciful to whoever makes that change.",
+    "lessonBn": "শুধু আফসোসে থেমে থাকবেন না। যেখানে অন্যায় ছিল সেখানে ভালো কাজ আনুন, যা করেছেন তা নিয়ে বিনয়ী থাকুন, আর ভরসা রাখুন: যে এভাবে বদলায়, আল্লাহ তার প্রতি ক্ষমাশীল, দয়ালু।"
   }
 };
 
