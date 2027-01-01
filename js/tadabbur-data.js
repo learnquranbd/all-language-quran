@@ -77161,6 +77161,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you must give hard news, tell the whole truth, but choose words that spare the person as much as truth allows, and never ask in play what you are not ready to hear.",
     "lessonBn": "কঠিন খবর দিতে হলে পুরো সত্যটাই বলুন, তবে এমন শব্দে বলুন যাতে মানুষটি যতটা সম্ভব কম আঘাত পায়। আর যে উত্তর শোনার জন্য আপনি তৈরি নন, খেলার ছলে সে প্রশ্ন করবেন না।"
+  },
+  "18:14": {
+    "reflectionEn": "Before they said a word, something had been done for them: their hearts were tied. Only then did a few young people stand and say that their Lord is the Lord of the heavens and the earth, and that they would never call on another. The courage was theirs to use, but it was not theirs to make. I know how a heart comes loose. A frown, a raised voice, the thought of losing a comfortable life, and what I believe goes quiet. The verse does not send me looking for someone to oppose. It tells me where steadiness comes from. So when something true is mine to hold, do I practise sounding brave, or do I ask Allah to bind my heart first?",
+    "reflectionBn": "মুখ খোলার আগেই তাদের জন্য একটা কাজ হয়ে গিয়েছিল: তাদের অন্তর বেঁধে দেওয়া হয়েছিল। তারপরই কয়েকজন তরুণ উঠে দাঁড়িয়ে বলল, আসমান-জমিনের যিনি রব, তিনিই আমাদের রব, তাঁকে ছাড়া আর কাউকে আমরা কখনো ডাকব না। সাহসটা কাজে লাগিয়েছে তারা, কিন্তু সেটা তাদের নিজেদের বানানো নয়। অন্তরের বাঁধন কীভাবে আলগা হয়, আমি জানি। কারও ভ্রুকুটি, একটু চড়া গলা, আরামের জীবনটা হারানোর ভয়, ব্যস, আমার বিশ্বাস চুপ হয়ে যায়। এ আয়াত আমাকে কারও বিরুদ্ধে দাঁড়ানোর জন্য লোক খুঁজতে পাঠায় না। বলে দেয়, দৃঢ়তা আসে কোথা থেকে। তাহলে সত্য কোনো কিছু যখন আমার আঁকড়ে থাকার কথা, আমি কি সাহসী শোনানোর মহড়া দিই, নাকি আগে আল্লাহর কাছে চাই, তিনি যেন আমার অন্তরটা বেঁধে দেন?",
+    "pointsEn": [
+      "What makes my heart come loose fastest: someone's anger, someone's laughter, or the thought of losing my comfort?",
+      "When did I last stay steady in a moment that should have shaken me, and did I thank Allah for it or credit myself?",
+      "Which comfort has become so dear that it decides what I am willing to say and do?",
+      "They said 'our Lord' before they said 'never'. Do my refusals grow out of knowing Allah, or only out of habit?",
+      "Is there someone near me who believes what I believe but thinks they are alone in it?"
+    ],
+    "pointsBn": [
+      "কোন জিনিসে আমার অন্তর সবচেয়ে তাড়াতাড়ি আলগা হয়ে যায়: কারও রাগ, কারও হাসিঠাট্টা, নাকি আরাম হারানোর চিন্তা?",
+      "নড়ে যাওয়ার মতো মুহূর্তে শেষ কবে আমি স্থির ছিলাম? তখন কি আল্লাহর শোকর করেছি, নাকি কৃতিত্বটা নিজেকে দিয়েছি?",
+      "কোন আরামটা আমার এত প্রিয় হয়ে গেছে যে আমি কী বলব আর কী করব, তা সেটাই ঠিক করে দেয়?",
+      "'কখনো না' বলার আগে তারা বলেছিল 'আমাদের রব'। আমার না বলাগুলো কি আল্লাহকে চেনা থেকে আসে, নাকি শুধু অভ্যাস থেকে?",
+      "আমার কাছের এমন কেউ কি আছে, যে আমার মতোই বিশ্বাস করে, অথচ ভাবে সে একা?"
+    ],
+    "lessonEn": "Ask Allah to bind your heart before you need to be brave, and let every 'never' you say to falsehood stand on knowing who your Lord is.",
+    "lessonBn": "সাহসের দরকার পড়ার আগেই আল্লাহর কাছে চান, তিনি যেন আপনার অন্তর বেঁধে দেন। আর বাতিলকে যতবার 'কখনো না' বলবেন, তা যেন দাঁড়ায় আপনার রব কে, সেই চেনার উপর।"
   }
 };
 

@@ -1371,6 +1371,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "18:14": {
+    "sections": [
+      {
+        "h": {
+          "en": "What the Knot Was Made Of",
+          "bn": "বাঁধনটা কী দিয়ে"
+        },
+        "p": [
+          {
+            "en": "Wa-rabatna 'ala qulubihim: and We bound their hearts. The verse begins with what Allah did, and only after that come the two things the youths did: they stood, and they spoke. The commentaries agree that the tying is a strengthening, and name its material a little differently. At-Tabari says Allah inspired them with patience and made their hearts firm with the light of faith. Qatada, whom he cites, says simply: with faith. Al-Baghawi joins the two, patience and steadying, with the light of faith giving them strength.",
+            "bn": "ওয়া রাবাতনা আলা কুলূবিহিম: আর আমি তাদের অন্তর বেঁধে দিলাম। আয়াত শুরু হয় আল্লাহ যা করলেন তা দিয়ে। যুবকদের নিজেদের দুটি কাজ আসে তার পরে: তারা দাঁড়াল, আর কথা বলল। এ বাঁধা মানে যে শক্তি জোগানো, তাতে তাফসীরগুলো একমত। তবে কী দিয়ে বাঁধা হলো, তা বলতে গিয়ে কথায় একটু তফাত হয়। তাবারী বলেন, আল্লাহ তাদের অন্তরে ধৈর্য দিলেন আর ঈমানের নূরে অন্তর মজবুত করলেন। তিনি কাতাদার কথাও আনেন, সেটি এক শব্দের: ঈমান দিয়ে। বাগাভী দুটোকে মিলিয়ে দেন: ধৈর্য আর অবিচলতা, সঙ্গে ঈমানের নূর থেকে পাওয়া শক্তি।"
+          },
+          {
+            "en": "As-Sa'di looks at how it felt from inside. Allah made their hearts tranquil in that alarming situation, he writes, and he counts it as kindness from Him that they were given faith and guidance, patience, firmness and calm. The Muyassar adds resolve: their hearts were strengthened by faith and their determination made tight by it. Al-Qurtubi explains why tying is the right picture for all this, since panic resembles something coming undone; the article on 18:15 sets out his explanation, so it is only pointed to here.",
+            "bn": "ভেতর থেকে ব্যাপারটা কেমন ছিল, সা'দী সেদিকে তাকান। তিনি লেখেন, সেই অস্থির করা অবস্থায় আল্লাহ তাদের অন্তর শান্ত করে দিলেন। ঈমান, হিদায়াত, ধৈর্য, দৃঢ়তা আর প্রশান্তি, সবই তাঁর চোখে তাদের প্রতি আল্লাহর মেহেরবানি। মুয়াসসার যোগ করে সংকল্পের কথা: ঈমান দিয়ে তাদের অন্তরে শক্তি দেওয়া হলো, ঈমান দিয়েই তাদের সংকল্প পোক্ত করা হলো। এত কিছুর জন্য বাঁধার ছবিটাই কেন মানায়, কুরতুবী তা বুঝিয়ে দেন: আতঙ্ক তো বাঁধন খুলে যাওয়ার মতোই। তাঁর সেই ব্যাখ্যা ১৮:১৫ আয়াতের আলোচনায় আছে, তাই এখানে শুধু ইশারা করা হলো।"
+          },
+          {
+            "en": "The Qur'an says this of hearts in two other places. In 28:10 it is the mother of Musa (AS), with her child gone into the river. In 8:11 it is the believers at Badr, on the night of the rain. Set side by side, which is this article's own comparison, the three show very different fears: a mother's for her baby, a small force's before a battle, and a few young people's before the disapproval of everyone they know. In each the heart does not tie itself. The tying is ascribed to Allah.",
+            "bn": "অন্তর বাঁধার কথা কুরআনে আরও দুই জায়গায় আছে। ২৮:১০ আয়াতে মূসা (আঃ)-এর মা, যাঁর সন্তান তখন নদীতে ভেসে গেছে। ৮:১১ আয়াতে বদরের মুমিনরা, বৃষ্টির সেই রাতে। তিনটি জায়গা পাশাপাশি রাখলে, আর এ তুলনা এই প্রবন্ধের নিজের, তিন রকমের ভয় চোখে পড়ে। মায়ের ভয় কোলের শিশুকে নিয়ে। ছোট একটি বাহিনীর ভয় যুদ্ধের আগে। আর কয়েকজন তরুণের ভয়, চেনা সব মানুষ তাদের বিপক্ষে চলে যাবে। কোথাও অন্তর নিজেকে নিজে বাঁধেনি। বাঁধার কাজটা প্রতিবারই আল্লাহর।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Easy Life Let Go",
+          "bn": "আরামের জীবন ছেড়ে আসা"
+        },
+        "p": [
+          {
+            "en": "What did firm hearts make possible? One might expect the commentators to answer with danger, and some do. But at-Tabari's first answer is comfort. Their hearts were strengthened, he says, until their souls turned away from the ease of living they had been in. Al-Baghawi says they were able to bear leaving their people's home and parting from the honour and plenty they had enjoyed, and they fled with their religion to the cave. Ibn Kathir too speaks of patience to oppose their people and their city and to part with a life of comfort, happiness and favour.",
+            "bn": "অন্তর শক্ত হওয়ায় কী সম্ভব হলো? মনে হতে পারে, তাফসীরকারেরা বিপদের কথাই বলবেন। কেউ কেউ তা বলেছেনও। কিন্তু তাবারীর প্রথম জবাব হলো আরাম। তিনি বলেন, তাদের অন্তর এমন মজবুত হলো যে এতদিনের সচ্ছল জীবন থেকে তাদের মন উঠে গেল। বাগাভী বলেন, জাতির ঘরবাড়ি ছাড়া, আর যে সম্মান ও প্রাচুর্যে তারা ছিল তা থেকে আলাদা হওয়া তাদের সয়ে গেল, আর দ্বীন নিয়ে তারা গুহায় পালাল। ইবন কাসীরও একই কথা বলেন: আল্লাহ তাদের ধৈর্য দিলেন নিজেদের জাতি আর শহরের বিপরীতে চলার, সুখ, নিয়ামত আর আয়েশের জীবন ছেড়ে আসার।"
+          },
+          {
+            "en": "These descriptions lean on a report about who the youths were. Ibn Kathir says that more than one of the earlier and later commentators mentioned that they were sons of the kings and nobles of the Rum. The verse itself says nothing of their rank. Still, the commentators' emphasis is worth keeping, because it names a pressure that is easy to overlook. A threat frightens a person once in a while. A comfortable life speaks every day, and what it says is that nothing is worth losing it for.",
+            "bn": "এসব বর্ণনার পেছনে আছে যুবকদের পরিচয় নিয়ে একটি বিবরণ। ইবন কাসীর জানান, আগের ও পরের একাধিক তাফসীরকার বলেছেন, তারা ছিল রূমের রাজা ও অভিজাতদের সন্তান। আয়াত নিজে তাদের মর্যাদা নিয়ে কিছু বলে না। তবু তাফসীরকারেরা যেখানে জোর দিয়েছেন, তা মনে রাখার মতো। এমন এক চাপের কথা তাঁরা বলছেন, যা সহজে চোখ এড়িয়ে যায়। হুমকি মানুষকে ভয় দেখায় মাঝেমধ্যে। আরামের জীবন কথা বলে রোজ, আর তার কথা একটাই: এটা হারানোর মতো দামি কিছু নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Strangers Beneath One Shade",
+          "bn": "এক ছায়ায় কয়েকজন অচেনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir tells how they found one another, as an account passed on by commentators and not as something the verse narrates. Their people held a yearly gathering outside the town, where they worshipped idols and sacrificed to them. The youths went out with their families, looked at what was being done, and understood that such prostration and sacrifice belong only to Allah, who created the heavens and the earth. Each slipped away alone. One sat down in the shade of a tree, another came and sat by him, then another, and none of them knew the others.",
+            "bn": "তারা একে অন্যকে কীভাবে পেল, সে কাহিনি বলেন ইবন কাসীর। এটি তাফসীরকারদের মুখে চলে আসা বিবরণ, আয়াতের নিজের বর্ণনা নয়। তাদের জাতি বছরে একবার শহরের বাইরে জড়ো হতো। সেখানে তারা মূর্তির পূজা করত, মূর্তির নামে পশু জবাই করত। যুবকেরা গেল পরিবারের সঙ্গে। যা হচ্ছে তা দেখে তারা বুঝল, এই সিজদা আর জবাই পাওয়ার হক শুধু আল্লাহর, যিনি আসমান-জমিন সৃষ্টি করেছেন। প্রত্যেকে একা একা সরে পড়ল। একজন গিয়ে বসল এক গাছের ছায়ায়। আরেকজন এসে তার পাশে বসল, তারপর আরেকজন। কেউ কাউকে চিনত না।"
+          },
+          {
+            "en": "He says that the One who had gathered their hearts on faith is the One who gathered them there, and he recalls the Prophet's ﷺ saying about souls and how they recognise one another. That narration is general and does not mention the youths; the article on 8:63 gives its wording and where it is recorded. Each then hid his belief from the rest out of fear, until one of them said that something must have brought them all away from their people, so let each say what it was. Their answers turned out to be the same.",
+            "bn": "ইবন কাসীর বলেন, যিনি তাদের অন্তরগুলো ঈমানের উপর এক করেছিলেন, তিনিই তাদের ওই জায়গায় এক করলেন। এ প্রসঙ্গে তিনি নবী ﷺ-এর একটি হাদীস মনে করিয়ে দেন, রূহেরা কীভাবে একে অন্যকে চেনে তা নিয়ে। হাদীসটি সাধারণ, তাতে এ যুবকদের কথা নেই। তার ভাষা আর কোন কিতাবে আছে, তা পাবেন ৮:৬৩ আয়াতের আলোচনায়। এরপর ভয়ে প্রত্যেকে নিজের বিশ্বাস অন্যদের কাছে লুকিয়ে রাখল। শেষে একজন বলল, কিছু একটা তো আমাদের সবাইকে জাতির কাছ থেকে সরিয়ে এনেছে, যার যা কারণ সে বলুক। দেখা গেল, সবার জবাব এক।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Ways to Stand",
+          "bn": "দাঁড়ানোর তিন রকম অর্থ"
+        },
+        "p": [
+          {
+            "en": "Idh qamu: when they stood. Most of the commentaries read here place them before a ruler. At-Tabari and al-Baghawi say it was when they stood before Daqyanus, who reproached them for giving up the worship of his gods, or of the idol. The Muyassar has the same scene without the name, a disbelieving king who blamed them. In Ibn Kathir and Ma'arif al-Qur'an the king summons and questions them. Ma'arif calls it a matter of life and death, in which the love, awe and grandeur of Allah prevailed over their hearts.",
+            "bn": "ইয কামূ: যখন তারা দাঁড়াল। এখানে পড়া বেশির ভাগ তাফসীর তাদের দেখায় এক শাসকের সামনে। তাবারী ও বাগাভী বলেন, এ সেই সময়, যখন তারা দাকইয়ানূসের সামনে দাঁড়িয়েছিল। সে তাদের তিরস্কার করছিল তার উপাস্যদের, বা মূর্তির, ইবাদত ছাড়ার জন্য। মুয়াসসারেও একই দৃশ্য, শুধু নামটা নেই: এক কাফির রাজা তাদের দোষ দিচ্ছিল। ইবন কাসীর আর মাআরিফুল কুরআনের বর্ণনায় রাজা তাদের ডেকে এনে জিজ্ঞাসাবাদ করে। মাআরিফ একে বলে জীবন-মরণের প্রশ্ন। সে মুহূর্তে আল্লাহর ভালোবাসা, ভয় আর মহিমা তাদের অন্তরে সবকিছুর উপর জয়ী হয়েছিল।"
+          },
+          {
+            "en": "Al-Qurtubi allows three meanings, and the article on 18:15 lists them. The second deserves a closer look, because in it there is no king. The youths have met outside the city without arranging to. The eldest says he finds in himself that his Lord is the Lord of the heavens and the earth; the others say they find the same in themselves; then they all rise and say it together. On the third meaning no one need be standing at all: qama is used of someone who sets about a thing with full resolve, here to flee to Allah.",
+            "bn": "কুরতুবী তিনটি অর্থের সুযোগ রাখেন, ১৮:১৫ আয়াতের আলোচনায় সেগুলো আছে। দ্বিতীয়টি আরেকটু কাছ থেকে দেখার মতো, কারণ সেখানে কোনো রাজা নেই। আগে থেকে ঠিক না করেই যুবকেরা শহরের বাইরে একত্র হয়েছে। সবচেয়ে বয়স্কজন বলল, আমি নিজের ভেতরে টের পাই, আমার রব আসমান-জমিনের রব। অন্যরা বলল, আমরাও নিজেদের ভেতরে তা-ই পাই। তারপর সবাই উঠে দাঁড়িয়ে একসঙ্গে কথাটা বলল। তৃতীয় অর্থে পায়ে দাঁড়ানোরও দরকার নেই। কেউ পুরো সংকল্প নিয়ে কোনো কাজে নামলে আরবিতে 'কামা' বলা হয়, আর এখানে সে কাজ আল্লাহর দিকে পালিয়ে যাওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi prefers none of the three, and the verse names neither a king nor a place. What changes between them is the kind of steadiness that was needed: to face power, to trust friends with a secret, or to begin a hard road. He also notes, through Ibn 'Atiyya, that some people attached a devotional practice of standing to this phrase, and he answers that the link is not sound. These youths, in his description, stood and remembered Allah for guiding them, thanked Him, and then went off devoted to their Lord and in fear of their people.",
+            "bn": "কুরতুবী তিনটির কোনোটিকে এগিয়ে রাখেন না। আয়াতও কোনো রাজা বা জায়গার নাম নেয় না। অর্থ বদলালে যা বদলায়, তা হলো কোন ধরনের দৃঢ়তা দরকার ছিল: ক্ষমতার মুখোমুখি হওয়ার, বন্ধুদের কাছে গোপন কথা খুলে বলার, নাকি কঠিন এক পথে নামার। ইবন আতিয়্যার সূত্রে তিনি এ-ও জানান, কেউ কেউ এ কথার সঙ্গে দাঁড়িয়ে করা একটি ইবাদতি রেওয়াজ জুড়েছেন। তাঁর জবাব, এ যোগসূত্র ঠিক নয়। তাঁর বর্ণনায় যুবকেরা দাঁড়িয়ে হিদায়াতের জন্য আল্লাহকে স্মরণ করল, তাঁর শোকর করল, তারপর নিজেদের রবের হয়ে বেরিয়ে পড়ল, মনে নিজ জাতির ভয় নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Ours, and Lord of All",
+          "bn": "আমাদের রব, সবকিছুরও রব"
+        },
+        "p": [
+          {
+            "en": "Rabbuna rabbu s-samawati wa-l-ard: our Lord is the Lord of the heavens and the earth. The word rabb comes twice, first joined to us, then to everything. At-Tabari, who has them speaking to the king, draws out the argument: our Lord owns the heavens and the earth and whatever is in them, while your gods are themselves owned and ruled, and it is not right for us to leave the worship of the Lord and worship what has a lord over it. The size of the claim is the proof.",
+            "bn": "রাব্বুনা রাব্বুস সামাওয়াতি ওয়াল আরদ: আমাদের রব আসমান-জমিনের রব। 'রব' শব্দটি এসেছে দুবার, প্রথমে আমাদের সঙ্গে, তারপর সবকিছুর সঙ্গে। তাবারীর বর্ণনায় তারা কথা বলছে রাজার সঙ্গে, আর যুক্তিটা তিনি খুলে দেন এভাবে: আমাদের রব আসমান-জমিন আর তার ভেতরের সবকিছুর মালিক। তোমার উপাস্যরা নিজেরাই কারও মালিকানায়, কারও অধীনে। যিনি রব তাঁর ইবাদত ছেড়ে এমন কিছুর ইবাদত করা আমাদের জন্য ঠিক নয়, যার নিজেরই রব আছে। দাবিটা এত বড়, আর সেই বড়ত্বই তার প্রমাণ।"
+          },
+          {
+            "en": "As-Sa'di starts from the first rabb. He who created us, provided for us, managed our affairs and raised us is the Creator of the heavens and the earth, alone in creating them. From His being alone as Lord they reasoned to His being alone in deserving worship, and as-Sa'di takes this as evidence of how complete their knowledge of their Lord was. Ibrahim (AS) uses the same title before his own people in 21:56, though there he says your Lord. The youths say ours. It is a statement of belonging before it is an argument.",
+            "bn": "সা'দী শুরু করেন প্রথম 'রব' থেকে। যিনি আমাদের সৃষ্টি করেছেন, রিযিক দিয়েছেন, আমাদের সব বিষয় দেখাশোনা করেছেন, আমাদের গড়ে তুলেছেন, তিনিই আসমান-জমিনের স্রষ্টা, আর সে সৃষ্টিতে তাঁর কোনো অংশীদার নেই। রব যেহেতু একা তিনিই, ইবাদতও তাই একা তাঁর: এভাবেই তারা যুক্তি টেনেছিল। সা'দীর চোখে এ থেকে বোঝা যায়, নিজেদের রবকে তারা কত পূর্ণভাবে চিনত। ২১:৫৬ আয়াতে ইবরাহীম (আঃ) নিজের জাতির সামনে এ পরিচয়ই দেন, তবে সেখানে তিনি বলেন 'তোমাদের রব'। যুবকেরা বলে 'আমাদের রব'। যুক্তি হওয়ার আগে কথাটা আপন হওয়ার ঘোষণা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Never With Its Reason",
+          "bn": "'কখনো না', কারণসহ"
+        },
+        "p": [
+          {
+            "en": "Lan nad'uwa min dunihi ilaha: never will we call on any god besides Him. Ibn Kathir says lan here negates for good: this will never happen from us. Whether the particle carries that force everywhere is discussed in the article on 7:143. At-Tabari gives the reason behind the refusal: there is no god but He, and everything besides Him is His creation. As-Sa'di fills out ilaha in the same way, as any god from among all created things. Nothing is left over that could be an exception.",
+            "bn": "লান নাদউওয়া মিন দূনিহি ইলাহা: তাঁকে ছাড়া আর কোনো ইলাহকে আমরা কখনো ডাকব না। ইবন কাসীর বলেন, এখানে 'লান' চিরকালের জন্য না করে দেয়: এ কাজ আমাদের দ্বারা কোনোদিন হবে না। শব্দটির এমন জোর সব জায়গায় থাকে কি না, সে আলোচনা আছে ৭:১৪৩ আয়াতে। এই না বলার পেছনের কারণ দেন তাবারী: তিনি ছাড়া কোনো ইলাহ নেই, আর তিনি ছাড়া যা কিছু আছে সব তাঁরই সৃষ্টি। সা'দীও 'ইলাহ' শব্দটিকে এভাবেই ভরাট করেন: সমস্ত সৃষ্টির মধ্যে যে কোনো উপাস্য। ব্যতিক্রম হওয়ার মতো কিছু আর বাকি থাকে না।"
+          },
+          {
+            "en": "The order matters for anyone who has to refuse something. They did not open with no. They said who their Lord is, and the no followed from it. A refusal built on temper, or on wanting to be different, lasts as long as the mood does. Theirs rested on something that would be just as true the next morning, in a cave, with the comfort gone. And the verse has already told us that even the ability to say it had been given to them.",
+            "bn": "যাকে কোনো কিছুতে না বলতে হয়, তার জন্য এই ক্রমটা জরুরি। তারা 'না' দিয়ে শুরু করেনি। আগে বলেছে তাদের রব কে, 'না' এসেছে তার পিছু পিছু। যে 'না'-এর ভিত রাগ, বা আলাদা হওয়ার শখ, তার আয়ু মেজাজটুকু যতক্ষণ থাকে ততক্ষণ। তাদের 'না' দাঁড়িয়ে ছিল এমন সত্যের উপর, যা পরদিন সকালে গুহার ভেতরে, সব আরাম চলে যাওয়ার পরও ঠিক ততটাই সত্য থাকবে। আর আয়াত তো আগেই জানিয়ে দিয়েছে, কথাটা বলতে পারার শক্তিটুকুও ছিল তাদের দেওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Shatat, a Word Gone Too Far",
+          "bn": "শাতাত, সীমা ছাড়ানো কথা"
+        },
+        "p": [
+          {
+            "en": "Laqad qulna idhan shatata: we would then have said something shatat. The early glosses differ in shade. Ibn 'Abbas (RA), cited by al-Baghawi, says injustice. Qatada says a lie. Ibn Zayd says a mistake, error in speech. At-Tabari's own wording takes in several of these: an extreme lie, past all measure in falsehood and excess. Ibn Kathir has falsehood, lying and slander; al-Qurtubi, injustice and absurdity; as-Sa'di, a great leaning away from the truth and a road far from what is right.",
+            "bn": "লাকাদ কুলনা ইযান শাতাতা: তাহলে তো আমরা 'শাতাত' কথা বলে ফেলতাম। আগের যুগের ব্যাখ্যাগুলোয় রঙের একটু তফাত আছে। বাগাভীর উদ্ধৃতিতে ইবন আব্বাস (রাঃ) বলেন, অন্যায় কথা। কাতাদা বলেন, মিথ্যা। ইবন যায়দ বলেন, ভুল, কথার ভুল। তাবারীর নিজের ভাষায় এর কয়েকটি মিলে যায়: চরম মিথ্যা, যা বাতিল আর বাড়াবাড়িতে সব মাপ ছাড়িয়ে গেছে। ইবন কাসীর বলেন বাতিল, মিথ্যা আর অপবাদ। কুরতুবী বলেন অন্যায় আর অসম্ভব কথা। সা'দী বলেন, হক থেকে অনেক দূরে হেলে পড়া, সঠিক থেকে বহু দূরের এক পথ।"
+          },
+          {
+            "en": "Underneath lies one picture. Al-Baghawi says the root sense is passing the measure and going to excess. At-Tabari hears it in the market, where a man who pushes a price too high is said to have gone to shatat, and notes a related verb for a house that stands far away. The root appears in two other verses. In 38:22 two disputants ask Dawud (AS) not to stray from justice. In 72:4 some jinn admit that their foolish one used to say shatat about Allah; at-Tabari takes him to be Iblis.",
+            "bn": "সবগুলোর নিচে ছবি একটাই। বাগাভী বলেন, শব্দটির মূল কথা মাত্রা পেরিয়ে যাওয়া, বাড়াবাড়ি করা। তাবারী একে শোনেন বাজারে: দরদামে কেউ দাম বেশি চড়িয়ে দিলে এ শব্দই বলা হয়। দূরে পড়ে থাকা বাড়ির জন্যও কাছাকাছি একটি ক্রিয়া আছে, তা-ও তিনি জানান। এ মূল থেকে শব্দ এসেছে আরও দুটি আয়াতে। ৩৮:২২ আয়াতে বিবাদের দুই পক্ষ দাঊদ (আঃ)-কে বলে, ইনসাফ থেকে যেন সরে না যান। ৭২:৪ আয়াতে কয়েকজন জিন মেনে নেয়, তাদের নির্বোধটি আল্লাহ সম্পর্কে 'শাতাত' কথা বলত। তাবারীর মতে সে হলো ইবলিস।"
+          },
+          {
+            "en": "Notice whose speech the youths are judging. The sentence is in the first person: if we did this, we would have said it. They set the measure against their own tongues before 18:15 turns to what their people have done. As-Sa'di brings out the weight of it: to call on other gods after we have come to know that He alone may be worshipped. Knowledge had made the line visible to them, and so crossing it would have been a fault of their own, whatever anyone around them was doing.",
+            "bn": "খেয়াল করুন, যুবকেরা কার কথার বিচার করছে। বাক্যটি নিজেদের নিয়ে: আমরা যদি এ কাজ করি, তবে আমরাই এমন কথা বলে ফেলব। জাতি কী করেছে, সে কথা আসে ১৮:১৫ আয়াতে। তার আগে মাপকাঠিটা তারা ধরেছে নিজেদের জবানের উপর। এর ওজনটা সা'দী ধরিয়ে দেন: ইবাদত পাওয়ার হক একমাত্র তাঁর, এ কথা জানার পরও অন্য উপাস্যকে ডাকা। জ্ঞান তাদের সামনে সীমারেখাটা স্পষ্ট করে দিয়েছিল। তাই আশপাশের মানুষ যা-ই করুক, সে রেখা পেরোলে দোষটা হতো তাদের নিজেদের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Steadiness Without a Quarrel",
+          "bn": "ঝগড়া ছাড়াই অবিচল"
+        },
+        "p": [
+          {
+            "en": "The verse describes a few young believers and the people they lived among, long ago. It licenses nothing against any living person or community, and it does not summon anyone to confront rulers, relatives or neighbours. Even on the reading that puts them before a king, Ibn Kathir has them summoned there; they did not go looking for him. The same youths, in 18:19 and 18:20, tell their companion to be careful and let no one know of them, for fear of being stoned or forced back. Firmness and caution lived in the same hearts.",
+            "bn": "আয়াতটি বলছে বহু আগের কয়েকজন মুমিন তরুণ আর তাদের চারপাশের মানুষের কথা। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। শাসক, আত্মীয় বা প্রতিবেশীর মুখোমুখি দাঁড়ানোর ডাকও এটি কাউকে দেয় না। যে ব্যাখ্যায় তারা রাজার সামনে, সেখানেও ইবন কাসীরের বর্ণনায় তাদের ডেকে আনা হয়েছিল। তারা নিজেরা রাজাকে খুঁজতে যায়নি। ১৮:১৯ ও ১৮:২০ আয়াতে এই যুবকেরাই সঙ্গীকে বলে সাবধানে চলতে, কাউকে তাদের কথা জানতে না দিতে। ভয় ছিল, লোকে পাথর মারবে বা জোর করে আগের ধর্মে ফেরাবে। দৃঢ়তা আর সতর্কতা একই অন্তরে বাস করত।"
+          },
+          {
+            "en": "No commentary read here brings a hadith that explains this verse itself. What they offer is a promise in plain words: Ma'arif al-Qur'an says that this is how help comes from Allah to people who firmly resolve to do something for His sake. So the practical step is small and private. Before the conversation you dread, or the habit you must give up, say who your Lord is, quietly, and ask Him to bind your heart. Then say what is true, no louder than it needs to be, and no further than you know.",
+            "bn": "এখানে পড়া কোনো তাফসীর এমন হাদীস আনেনি, যা সরাসরি এ আয়াতের ব্যাখ্যা করে। তাফসীর থেকে যা পাওয়া যায়, তা সোজা কথায় এক আশ্বাস। মাআরিফুল কুরআন বলে, আল্লাহর জন্য কিছু করার পাকা সংকল্প যারা করে, আল্লাহর সাহায্য তাদের কাছে এভাবেই আসে। তাই করার কাজটা ছোট, আর একান্ত নিজের। যে আলাপের কথা ভাবলেই ভয় লাগে, বা যে অভ্যাস এবার ছাড়তেই হবে, তার আগে নিচু গলায় একবার বলুন আপনার রব কে। তাঁর কাছে চান, তিনি যেন আপনার অন্তর বেঁধে দেন। তারপর সত্যটা বলুন, যতটা দরকার তার চেয়ে জোরে নয়, যতটা জানেন তার চেয়ে বেশি নয়।"
+          }
+        ]
+      }
+    ]
+  },
   "18:15": {
     "sections": [
       {
