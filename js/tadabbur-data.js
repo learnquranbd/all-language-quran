@@ -77241,6 +77241,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Distance is no shelter from what Allah has told us is coming. Let His warning move you now, while hearing it still leaves you room to turn back.",
     "lessonBn": "আল্লাহ যা আসবে বলে জানিয়েছেন, দূরত্ব তা থেকে কোনো আড়াল নয়। শুনে ফিরে আসার সময় যতক্ষণ আছে, তাঁর সতর্কবার্তায় এখনই সাড়া দিন।"
+  },
+  "43:77": {
+    "reflectionEn": "They no longer ask to leave, and they do not ask for the pain to be lighter. They call the keeper of the Fire by his name and ask for one thing: let your Lord put an end to us. The answer is two words in Arabic: you will remain. It is a hard exchange to read, and it is told to people who can still act on it. I am reading it on this side, where asking is open and nobody stands between me and my Lord. I can say my Lord, forgive me, tonight, in my own words. So I do not read this to picture anyone there. I read it to ask what I have been putting off, and why I am still waiting to call.",
+    "reflectionBn": "তারা আর বের হতে চায় না, কষ্ট একটু কমুক তা-ও চায় না। জাহান্নামের রক্ষীকে নাম ধরে ডেকে তারা শুধু একটা জিনিস চায়: তোমার রব যেন আমাদের শেষ করে দেন। উত্তর আসে আরবির দুটি শব্দে: তোমরা থাকবে। পড়তে কষ্ট হয় এমন এক কথোপকথন, আর তা শোনানো হচ্ছে এমন মানুষকে, যাদের হাতে এখনো কিছু করার সময় আছে। আমি আয়াতটি পড়ছি এপারে বসে। এখানে চাওয়ার দরজা খোলা, আমার আর আমার রবের মাঝখানে কেউ দাঁড়িয়ে নেই। আজ রাতেই নিজের ভাষায় বলতে পারি, হে আমার রব, আমাকে ক্ষমা করুন। তাই কাউকে সেখানে কল্পনা করার জন্য আমি এটা পড়ি না। পড়ি নিজেকে জিজ্ঞেস করতে: কোন কাজটা ফেলে রেখেছি, আর তাঁকে ডাকতে এখনো দেরি করছি কেন?",
+    "pointsEn": [
+      "What have I been meaning to ask Allah's forgiveness for, and what stops me from asking today?",
+      "When I am in trouble, whom do I call first, and how long does it take me to turn to my Lord?",
+      "Do I hear verses of warning as news about other people, or as words spoken to me while I can still answer?",
+      "Is there someone near me whose pain has made them tired of living, and have I sat with them, listened, and helped them find help?",
+      "If this week were my last chance to put one thing right, which thing would it be?"
+    ],
+    "pointsBn": [
+      "কোন গুনাহের জন্য অনেক দিন ধরে আল্লাহর কাছে মাফ চাইব ভাবছি? আজই চাইতে বাধা কোথায়?",
+      "বিপদে পড়লে আমি সবার আগে কাকে ডাকি? আমার রবের দিকে ফিরতে আমার কতটা সময় লাগে?",
+      "সতর্কবাণীর আয়াত কি আমি অন্য মানুষের খবর হিসেবে শুনি, নাকি আমাকেই বলা কথা হিসেবে, যখন জবাব দেওয়ার সময় এখনো আছে?",
+      "আমার কাছের কেউ কি কষ্টে কষ্টে বেঁচে থাকতেই ক্লান্ত হয়ে পড়েছে? আমি কি তার পাশে বসেছি, তার কথা শুনেছি, সাহায্য খুঁজে পেতে তার হাত ধরেছি?",
+      "একটা জিনিস শুধরে নেওয়ার শেষ সুযোগ যদি এই সপ্তাহটাই হয়, তবে সেটা কোন জিনিস?"
+    ],
+    "lessonEn": "Call on your Lord now, while calling brings forgiveness and no one stands between you and Him; do not leave your asking for a day when the only answer is: you will remain.",
+    "lessonBn": "এখনই আপনার রবকে ডাকুন, যখন ডাকলে ক্ষমা মেলে আর আপনার ও তাঁর মাঝখানে কেউ নেই; চাওয়াটা এমন দিনের জন্য ফেলে রাখবেন না, যেদিন একমাত্র উত্তর হবে: তোমরা থাকবে।"
   }
 };
 

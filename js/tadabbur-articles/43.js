@@ -7267,6 +7267,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "43:77": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Verdict and the Reason",
+          "bn": "রায় আর কারণের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Two verses earlier the criminals of 43:74 are in despair, with no easing of the punishment, and 43:76 adds that Allah did not wrong them. Until now the scene has been described from outside. Here it is given a voice. Wa nadaw: and they call out. Eight Arabic words hold the whole exchange, the call, the request and the reply, and 43:78 then states why the reply is what it is. Each of those neighbouring verses has its own reflection; this page stays with the call.",
+            "bn": "দুই আয়াত আগে জানানো হয়েছে, ৪৩:৭৪ আয়াতের অপরাধীরা হতাশ, তাদের শাস্তি হালকা করা হয় না। ৪৩:৭৬ বলেছে, আল্লাহ তাদের উপর কোনো জুলুম করেননি। এতক্ষণ দৃশ্যটির বর্ণনা চলছিল বাইরে থেকে। এবার ভেতর থেকে আওয়াজ শোনা যায়। ওয়া নাদাও: আর তারা ডেকে বলবে। ডাক, চাওয়া আর জবাব, পুরো কথোপকথন ধরা আছে আটটি আরবি শব্দে। জবাবটা কেন এমন, ৪৩:৭৮ তা জানায়। আশপাশের এসব আয়াতের আলাদা আলোচনা আছে, এ লেখা থাকবে ডাকটুকু নিয়েই।"
+          },
+          {
+            "en": "At-Tabari sets the moment in a single sentence: these criminals called, after Allah had made them enter Jahannam and what befell them there had befallen them. As-Sa'di adds what they hoped for: la'allahum yahsulu lahum istiraha, that perhaps some rest might come to them. Neither writer lingers over the suffering, and nothing here will add to what they say. The verse records speech, and the questions it raises are about that speech: who is called, what is asked, and what the answer means.",
+            "bn": "মুহূর্তটা তাবারী এক বাক্যে ধরেন: আল্লাহ এই অপরাধীদের জাহান্নামে ঢোকানোর পর, সেখানে তাদের যা ভোগ করার তা ভোগ করার পর, তারা ডেকে উঠল। তারা কীসের আশায় ডাকল, সা'দী তা যোগ করেন: লা'আল্লাহুম ইয়াহসুলু লাহুম ইসতিরাহাহ, হয়তো একটু স্বস্তি মিলবে। কষ্টের ছবি নিয়ে দুজনের কেউই পড়ে থাকেননি, এখানেও তাঁদের কথার বাইরে কিছু যোগ করা হবে না। আয়াতটি তুলে ধরেছে কিছু কথা, আর প্রশ্নগুলোও সেই কথা নিয়েই: কাকে ডাকা হলো, কী চাওয়া হলো, জবাবের মানে কী।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Malik, Named in This Verse Alone",
+          "bn": "মালিক: নামটি শুধু এই আয়াতে"
+        },
+        "p": [
+          {
+            "en": "On who Malik is, the commentaries read here speak with one voice. At-Tabari calls him khazin jahannam, the keeper of Jahannam, and relays the same from as-Suddi; Ibn Kathir, al-Qurtubi, al-Baghawi, as-Sa'di and al-Muyassar all say keeper of the Fire or of Hell. The word itself stands in two other verses, 1:4, Sovereign of the Day of Recompense, and 3:26, Owner of Sovereignty, and in both it speaks of Allah. Only here is it the name of the one who keeps the Fire.",
+            "bn": "মালিক কে, এ নিয়ে এখানে পড়া তাফসীরগুলোতে কোনো মতভেদ নেই। তাবারী তাঁকে বলেন খাযিনু জাহান্নাম, জাহান্নামের রক্ষী, আর সুদ্দী থেকেও একই কথা বর্ণনা করেন। ইবন কাসীর, কুরতুবী, বাগাভী, সা'দী ও মুয়াসসার, সবাই বলেন আগুনের বা জাহান্নামের রক্ষী। শব্দটি কুরআনের আরও দুই আয়াতে আছে: ১:৪, বিচার দিনের মালিক, আর ৩:২৬, সার্বভৌম ক্ষমতার মালিক। দুই জায়গাতেই তা আল্লাহর কথা বলে। আগুনের রক্ষীর নাম হিসেবে শব্দটি এসেছে শুধু এখানে।"
+          },
+          {
+            "en": "Two other verses say what kind of keeper this is. In 74:31 the keepers of the Fire are none but angels, and 66:6 describes the angels over it as not disobeying Allah in what He commands them. So the people in this verse appeal to one who carries out a command he did not make. Al-Qurtubi adds a few lines on how Malik was created and how he rules the Fire, but he names no source for them, so they are left where they are. The name and the office are enough for the verse.",
+            "bn": "এই রক্ষী কেমন, তা জানা যায় আরও দুই আয়াতে। ৭৪:৩১ বলে, আগুনের রক্ষীরা ফেরেশতা ছাড়া আর কেউ নয়। ৬৬:৬ বলে, এর দায়িত্বে থাকা ফেরেশতারা আল্লাহর আদেশ অমান্য করেন না। তাহলে এ আয়াতের মানুষগুলো আবেদন করছে এমন একজনের কাছে, যিনি আদেশ পালন করেন, আদেশটা তাঁর নিজের নয়। মালিককে কীভাবে সৃষ্টি করা হয়েছে, আগুন তাঁকে কেমন মানে, এ নিয়ে কুরতুবী কয়েকটি কথা যোগ করেন, কিন্তু কোনো সূত্র দেন না। তাই সেগুলো সেখানেই থাকুক। আয়াতটি বোঝার জন্য নাম আর দায়িত্বটুকুই যথেষ্ট।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "An Ending, and Nothing Else",
+          "bn": "শুধু একটা সমাপ্তি চাই"
+        },
+        "p": [
+          {
+            "en": "Li-yaqdi 'alayna rabbuka: let your Lord put an end to us. Every commentary here hears a request for death. At-Tabari writes li-yumitna rabbuka, let your Lord make us die, and so be done with our dying, and he relays Ibn Zayd's short rule: al-qada' hahuna al-mawt, the decree here is death. Al-Baghawi, as-Sa'di and al-Muyassar add the purpose, so that we may rest. Ibn Kathir puts it as asking Him to take their souls and relieve them of what they are in.",
+            "bn": "লিইয়াকদি আলাইনা রাব্বুকা: তোমার রব যেন আমাদের শেষ করে দেন। এখানে পড়া প্রতিটি তাফসীর এতে মৃত্যুর আবেদনই শোনে। তাবারী লেখেন, লিইউমিতনা রাব্বুকা, তোমার রব আমাদের মৃত্যু দিন, মৃত্যু দিয়ে ব্যাপারটা চুকিয়ে ফেলুন। ইবন যায়দের ছোট্ট সূত্রটিও তিনি আনেন: আল-কাদাউ হাহুনাল মাওত, এখানে ফয়সালা মানে মৃত্যু। বাগাভী, সা'দী ও মুয়াসসার উদ্দেশ্যটা জুড়ে দেন: যেন আমরা একটু স্বস্তি পাই। ইবন কাসীরের ভাষায়, তারা চাইছে আল্লাহ তাদের রূহ কবজ করে এ অবস্থা থেকে রেহাই দিন।"
+          },
+          {
+            "en": "The Qur'an uses this verb with 'ala in other places where the subject is dying. In 34:14, of Sulayman (AS), and in 39:42, of the souls Allah does not send back from sleep, the word death stands beside it in so many letters. Here it is left unsaid, and the commentators supply it. Ibn Kathir then sets the request against 35:36, where the same verb is denied: la yuqda 'alayhim fa-yamutu, it is not decreed for them, so that they might die. He adds 87:11 to 87:13. What they ask for is the very thing those verses say is withheld.",
+            "bn": "মৃত্যুর প্রসঙ্গে 'আলা'সহ এই ক্রিয়া কুরআনের আরও কয়েক জায়গায় আছে। ৩৪:১৪ আয়াতে সুলাইমান (আঃ)-এর বেলায়, আর ৩৯:৪২ আয়াতে ঘুম থেকে যে প্রাণ আল্লাহ আর ফেরত পাঠান না তার বেলায় পাশেই 'মৃত্যু' শব্দটি স্পষ্ট করে বসানো। এখানে শব্দটি নেই, তাফসীরকারেরা তা ধরিয়ে দেন। ইবন কাসীর এরপর আবেদনটির পাশে রাখেন ৩৫:৩৬ আয়াত। সেখানে একই ক্রিয়া এসেছে না-সূচক হয়ে: লা ইউকদা আলাইহিম ফাইয়ামূতূ, তাদের ব্যাপারে এমন ফয়সালা হবে না যে তারা মরে যাবে। ৮৭:১১ থেকে ৮৭:১৩ আয়াতও তিনি আনেন। তারা চাইছে ঠিক সেই জিনিস, যা এসব আয়াত বলছে দেওয়া হবে না।"
+          },
+          {
+            "en": "A kindred wish is heard in 69:27, from the one handed his record in his left hand: I wish it had been the decisive one, al-qadiya, a word from the same root. Al-Baghawi, explaining a different verse, 7:143, sets that sentence beside this one as two places where death is wished for in the Hereafter. And on 69:27 he relays a remark of Qatada: the man wishes for death, though in the world nothing was more hateful to him. What people spend a lifetime avoiding is now what they beg for.",
+            "bn": "কাছাকাছি একটা আকাঙ্ক্ষা শোনা যায় ৬৯:২৭ আয়াতে, যার আমলনামা বাঁ হাতে দেওয়া হয়েছে তার মুখে: হায়, সেটাই যদি শেষ হতো। সেখানকার শব্দ আল-কাদিয়াহ এসেছে একই ধাতু থেকে। অন্য এক আয়াতের, ৭:১৪৩-এর, ব্যাখ্যা করতে গিয়ে বাগাভী দুটি বাক্যকে পাশাপাশি রাখেন: আখিরাতে মৃত্যু কামনার দুই নমুনা হিসেবে। আর ৬৯:২৭ আয়াতে তিনি কাতাদার একটি কথা বর্ণনা করেন: লোকটি মৃত্যু চাইছে, অথচ দুনিয়ায় এর চেয়ে অপছন্দের কিছু তার কাছে ছিল না। সারা জীবন মানুষ যা এড়িয়ে চলে, সেদিন তার জন্যই মিনতি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After the Other Keepers",
+          "bn": "অন্য রক্ষীদের পরে"
+        },
+        "p": [
+          {
+            "en": "In 40:49 the people of the Fire ask its keepers for something smaller: that their Lord lighten one day of the punishment. Al-Qurtubi relays an account that places that request first. Muhammad ibn Ka'b al-Qurazi says it reached him, or was mentioned to him, that they turned to Malik once they had despaired of the keepers. Al-Qurtubi says Ibn al-Mubarak recorded it. It is a report of what reached a later scholar, so the order rests on his word. The two requests differ plainly enough in the verses: there a lighter day, here an end.",
+            "bn": "৪০:৪৯ আয়াতে জাহান্নামের বাসিন্দারা রক্ষীদের কাছে চায় আরও ছোট কিছু: তাদের রব যেন একটা দিনের শাস্তি হালকা করে দেন। কুরতুবী এমন একটি বর্ণনা আনেন, যাতে ওই আবেদনটাই আগে। মুহাম্মদ ইবন কা'ব আল-কুরাযী বলেন, তাঁর কাছে পৌঁছেছে, কিংবা তাঁকে বলা হয়েছে, রক্ষীদের কাছে আশা ফুরিয়ে গেলে তারা মালিকের দিকে ফেরে। কুরতুবী জানান, এটি ইবনুল মুবারক বর্ণনা করেছেন। এ হলো পরবর্তী এক আলেমের কানে পৌঁছানো কথা, তাই এই ক্রম তাঁর কথার উপরেই দাঁড়িয়ে। তবে দুই চাওয়ার তফাত আয়াতেই স্পষ্ট: সেখানে একটা হালকা দিন, এখানে সমাপ্তি।"
+          },
+          {
+            "en": "As-Sa'di notices how the request travels. They asked Malik, he writes, to pray to Allah for them that He put an end to them. So they do not expect the keeper to end anything himself; they say rabbuka, your Lord, and ask him to carry the plea. The reflection on 40:49 looks at the same turn of phrase. At-Tirmidhi (2586) also has a long report from Abu ad-Darda' (RA) with this call in it, and says it is not raised to the Prophet ﷺ; its standing is explained there too.",
+            "bn": "আবেদনটা কোন পথে যাচ্ছে, সা'দী তা লক্ষ করেন। তিনি লেখেন, তারা মালিকের কাছে চেয়েছে তিনি যেন তাদের হয়ে আল্লাহর কাছে দোয়া করেন, আল্লাহ যেন তাদের শেষ করে দেন। তাই রক্ষী নিজে কিছু শেষ করবেন, এমন আশা তাদের নেই। তারা বলে রাব্বুকা, তোমার রব, আর চায় তিনি কথাটা পৌঁছে দিন। ৪০:৪৯ আয়াতের আলোচনায় একই ধরনের কথা নিয়ে লেখা আছে। এই ডাকসহ একটি দীর্ঘ বর্ণনা তিরমিযীতেও আছে (২৫৮৬), আবুদ দারদা (রাঃ) থেকে। তিরমিযী বলেন, তা নবী ﷺ পর্যন্ত পৌঁছানো কথা নয়। এর মান নিয়েও ওই আলোচনায় বলা হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "How Long Before He Spoke",
+          "bn": "জবাব আসতে কত দেরি"
+        },
+        "p": [
+          {
+            "en": "The verse moves from the plea to the reply with one word, qala, he said, and mentions no gap. Early reports speak of one, and they do not agree on its length. At-Tabari says it has been mentioned that Malik does not answer when they call but leaves them a thousand years. He brings that figure from Ibn 'Abbas (RA) and from as-Suddi. Ibn Kathir gives it from Ibn 'Abbas too, as recorded by Ibn Abi Hatim, and al-Baghawi states it in his own words.",
+            "bn": "চাওয়া থেকে জবাবে যেতে আয়াতটি খরচ করে একটিমাত্র শব্দ, কালা, সে বলবে। মাঝখানে কোনো বিরতির কথা নেই। আগের যুগের বর্ণনাগুলো একটা বিরতির কথা বলে, তবে কত লম্বা তা নিয়ে একমত নয়। তাবারী লেখেন, বলা হয়েছে, তারা ডাকামাত্র মালিক জবাব দেন না, হাজার বছর তাদের ওভাবেই রেখে দেন। সংখ্যাটি তিনি আনেন ইবন আব্বাস (রাঃ) ও সুদ্দী থেকে। ইবন কাসীরও ইবন আব্বাস থেকেই তা দেন, ইবন আবী হাতিমের বর্ণনায়। আর বাগাভী কথাটা বলেন নিজের ভাষায়।"
+          },
+          {
+            "en": "Others give less. From Nawf al-Bikali at-Tabari has a hundred years, and al-Qurtubi adds Mujahid's name to that figure. From 'Abdullah ibn 'Amr (RA) at-Tabari and al-Baghawi have forty. In the account of Muhammad ibn Ka'b al-Qurazi it is eighty, with every day of them like a thousand years. So four numbers stand in the books: forty, eighty, a hundred and a thousand. Each is given as the word of a Companion or of a later scholar, and none of the commentaries read here tries to reconcile them.",
+            "bn": "অন্যদের হিসাব এর চেয়ে কম। নাওফ আল-বিকালী থেকে তাবারী আনেন একশ বছর, কুরতুবী এই সংখ্যার সঙ্গে মুজাহিদের নামও জোড়েন। আবদুল্লাহ ইবন আমর (রাঃ) থেকে তাবারী ও বাগাভী আনেন চল্লিশ। মুহাম্মদ ইবন কা'ব আল-কুরাযীর বর্ণনায় আশি বছর, যার একেকটা দিন হাজার বছরের সমান। কিতাবে তাহলে চারটি সংখ্যা পাওয়া যায়: চল্লিশ, আশি, একশ আর এক হাজার। প্রতিটিই কোনো সাহাবীর বা পরবর্তী কোনো আলেমের কথা হিসেবে এসেছে। এখানে পড়া কোনো তাফসীরই এগুলো মেলানোর চেষ্টা করেনি।"
+          },
+          {
+            "en": "It is right to leave them so. The verse gives no figure, these numbers differ, and nothing in the text asks a reader to choose. What the reports share is simpler than any count: the answer did not come at once. People who had ignored a call in the world now wait on a call of their own. That last sentence is a reader's reflection, not something a commentator says here, though 43:78 does go on to speak of the truth that was brought to them and disliked.",
+            "bn": "এগুলো এভাবেই রেখে দেওয়া ভালো। আয়াত কোনো সংখ্যা দেয় না, বর্ণনার সংখ্যাগুলো আলাদা, আর পাঠককে একটা বেছে নিতে হবে এমন কিছু আয়াতে নেই। সব বর্ণনার মিলের জায়গাটা যেকোনো হিসাবের চেয়ে সহজ: জবাব সঙ্গে সঙ্গে আসেনি। দুনিয়ায় যারা একটা ডাক কানে তোলেনি, তারা এখন নিজেদের ডাকের জবাবের অপেক্ষায়। শেষ কথাটি পাঠকের ভাবনা, কোনো তাফসীরকার এখানে তা বলেননি। তবে তাদের কাছে আনা সত্য আর তা অপছন্দ করার কথা ৪৩:৭৮ আয়াতেই আসছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Innakum Makithun, Weighed",
+          "bn": "ইন্নাকুম মাকিসূন: জবাবের ওজন"
+        },
+        "p": [
+          {
+            "en": "The reply is two words, innakum makithun, you will remain, and the commentaries that name its speaker name Malik. Al-Baghawi glosses it muqimun fi l-'adhab, staying on in the punishment. Ibn Kathir unfolds it as no way out of it for you and no escape from it, and al-Muyassar repeats that almost word for word. As-Sa'di goes furthest: residing in it, you will not come out of it, ever. The glosses differ in length, and they point the same way.",
+            "bn": "জবাব মাত্র দুটি শব্দ, ইন্নাকুম মাকিসূন, তোমরা থাকবে। যেসব তাফসীর বক্তার নাম বলে, তারা মালিকের নামই বলে। বাগাভীর ব্যাখ্যা মুকীমূনা ফিল আযাব, শাস্তির মধ্যেই অবস্থান করবে। ইবন কাসীর কথাটা খুলে বলেন এভাবে: এখান থেকে তোমাদের বের হওয়ার পথ নেই, পালানোর জায়গাও নেই। মুয়াসসারের ভাষাও প্রায় হুবহু তা-ই। সা'দী সবচেয়ে এগিয়ে বলেন: এখানেই তোমাদের বাস, কখনো এখান থেকে বের হবে না। ব্যাখ্যাগুলো কোনোটা ছোট, কোনোটা বড়, কিন্তু দিক একটাই।"
+          },
+          {
+            "en": "By itself the root m-k-th only means to stay, and the stay can be brief. The hoopoe in 27:22 stayed not long, and in 20:10 Musa (AS) tells his family to stay where they are while he goes to a fire he has seen. In 18:3 the same participle describes the believers in their good reward, makithina fihi abada, remaining in it forever. There the verse adds forever; here it is as-Sa'di who adds it, and 43:74 has already said abiding. One word serves for both homes.",
+            "bn": "ম-ক-স ধাতুর নিজের অর্থ শুধু থাকা, আর সে থাকা অল্প সময়েরও হতে পারে। ২৭:২২ আয়াতে হুদহুদ বেশিক্ষণ থাকেনি। ২০:১০ আয়াতে মূসা (আঃ) আগুন দেখে সেদিকে যাওয়ার আগে পরিবারকে বলেন, তোমরা এখানে থাকো। ১৮:৩ আয়াতে একই শব্দরূপ এসেছে উত্তম প্রতিদান পাওয়া মুমিনদের জন্য: মাকিসীনা ফীহি আবাদা, তারা তাতে থাকবে চিরকাল। সেখানে 'চিরকাল' আয়াতেই আছে। এখানে তা যোগ করেন সা'দী, আর ৪৩:৭৪ আগেই স্থায়ী বাসের কথা বলে রেখেছে। দুই ঠিকানার জন্য একই শব্দ।"
+          },
+          {
+            "en": "As-Sa'di then weighs the answer against the question. What they were after did not come to them, he writes; rather he answered them bi-naqid qasdihim, with the opposite of what they sought, and added grief to their grief. They asked for an ending and were told of a staying. He says this without any note of triumph, and the verse has none either. The reason follows in 43:78, and whether Malik is still speaking there is a question that reflection takes up.",
+            "bn": "সা'দী এরপর জবাবটাকে চাওয়ার পাশে রেখে মাপেন। তিনি লেখেন, তারা যা চেয়েছিল তা পেল না, বরং মালিক জবাব দিলেন বিনাকীদি কাসদিহিম, তাদের চাওয়ার ঠিক উল্টোটা দিয়ে, আর তাদের দুঃখের উপর দুঃখ বাড়ল। তারা চেয়েছিল শেষ, শুনল থেকে যাওয়ার কথা। সা'দীর লেখায় এ নিয়ে কোনো উল্লাস নেই, আয়াতেও নেই। কারণটা আসে ৪৩:৭৮ আয়াতে। সেখানেও মালিকই কথা বলছেন কি না, সে প্রশ্ন ওই আয়াতের আলোচনায় আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Recited to the Living",
+          "bn": "জীবিতদের সামনে তিলাওয়াত"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir and al-Qurtubi both bring a sound report to this verse. Al-Bukhari records it in his Sahih (4819) from Safwan ibn Ya'la, from his father Ya'la (RA). The published English reads: “I heard the Prophet (ﷺ) reciting when on the pulpit: 'They will cry, \"O Malik (Keeper of Hell) Let your Lord make an end of us.' (43.77)” He has it again at 3230 and 3266, and Muslim has it at 871, with a shorter portion of the verse in each.",
+            "bn": "ইবন কাসীর ও কুরতুবী দুজনেই এ আয়াতের সঙ্গে একটি সহীহ বর্ণনা আনেন। বুখারী তাঁর সহীহ গ্রন্থে (৪৮১৯) এটি বর্ণনা করেছেন সাফওয়ান ইবন ইয়া'লা থেকে, তিনি তাঁর পিতা ইয়া'লা (রাঃ) থেকে: “আমি নবী ﷺ-কে মিম্বারে তিলাওয়াত করতে শুনেছি: আর তারা ডেকে বলবে, হে মালিক, তোমার রব যেন আমাদের শেষ করে দেন। (৪৩.৭৭)” (আমাদের অনুবাদ) বুখারীতে এটি আবার আছে ৩২৩০ ও ৩২৬৬ নম্বরে, মুসলিমে ৮৭১ নম্বরে। ওই জায়গাগুলোতে আয়াতের অংশটুকু আরও ছোট।"
+          },
+          {
+            "en": "The report tells of a recitation, not of an explanation. The sentence Ibn Kathir writes after it, about taking their souls and giving them relief, is his own gloss and not part of what Ya'la heard. Nor does the report say what else was said that day. What it does show is where these words were spoken: from a pulpit, by the Prophet ﷺ, to people who were alive and listening. A cry from the next world was read out to those who still had time to take it to heart.",
+            "bn": "বর্ণনাটিতে আছে তিলাওয়াতের কথা, ব্যাখ্যার কথা নয়। এর পরে ইবন কাসীর যে বাক্য লেখেন, রূহ কবজ করে রেহাই দেওয়ার কথা, তা তাঁর নিজের ব্যাখ্যা, ইয়া'লা (রাঃ) যা শুনেছিলেন তার অংশ নয়। সেদিন আর কী বলা হয়েছিল, বর্ণনা তা-ও জানায় না। তবে কথাগুলো কোথায় উচ্চারিত হয়েছিল, তা জানায়: মিম্বার থেকে, নবী ﷺ-এর মুখে, এমন মানুষদের সামনে যারা বেঁচে আছে, শুনছে। আখিরাতের একটা আর্তনাদ পড়ে শোনানো হলো তাদের, যাদের হাতে তা মনে গেঁথে নেওয়ার সময় তখনো ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not a Verse to Aim",
+          "bn": "কাউকে তাক করার আয়াত নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what it describes, the criminals of 43:74 calling to Malik and being answered. It licenses nothing against any living person or community. It names no one alive, and it gives no one the right to say of a neighbour, an opponent or someone who has died that this cry will be theirs. Nor does it teach hardness towards people in pain. The keeper in the verse is an angel under command; none of us has been given his office.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি যা বর্ণনা করে, শুধু তা-ই বর্ণনা করে: ৪৩:৭৪ আয়াতের অপরাধীরা মালিককে ডাকছে, আর জবাব পাচ্ছে। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো অনুমতি দেয় না। এখানে জীবিত কারও নাম নেই। কোনো প্রতিবেশী, প্রতিপক্ষ বা মৃত মানুষ সম্পর্কে 'এই আর্তনাদ তারই হবে' বলার অধিকারও এ আয়াত কাউকে দেয় না। কষ্টে থাকা মানুষের প্রতি কঠোর হতেও শেখায় না। আয়াতের রক্ষী আদেশপ্রাপ্ত এক ফেরেশতা, তাঁর দায়িত্ব আমাদের কাউকে দেওয়া হয়নি।"
+          },
+          {
+            "en": "Another care is due. Someone worn down by illness or grief may say they wish it were over. This verse is not about them, and should never be quoted at them. For a person in distress the Prophet ﷺ taught something gentler: not to wish for death because of a hardship, but to ask Allah for life while life is better and for death when that is better. The reflection on 12:101 gives the wording, from al-Bukhari. Such a person needs company, patient listening and real help.",
+            "bn": "আরেকটা ব্যাপারে সাবধান থাকা চাই। অসুখে বা শোকে ক্লান্ত কেউ বলে ফেলতে পারে, সব শেষ হয়ে গেলেই বাঁচি। এ আয়াত তাকে নিয়ে নয়, তাকে কখনো এটা শুনিয়ে দেওয়াও চলে না। কষ্টে থাকা মানুষকে নবী ﷺ অনেক কোমল কিছু শিখিয়েছেন: বিপদের কারণে মৃত্যু কামনা না করতে, বরং আল্লাহর কাছে চাইতে, বাঁচা ভালো হলে জীবন, আর মৃত্যু ভালো হলে মৃত্যু। বুখারীর সেই হাদীসের ভাষা আছে ১২:১০১ আয়াতের আলোচনায়। এমন মানুষের দরকার সঙ্গ, ধৈর্য ধরে শোনার কেউ, আর সত্যিকারের সাহায্য।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While I Can Say My Lord",
+          "bn": "যতক্ষণ বলতে পারি, হে আমার রব"
+        },
+        "p": [
+          {
+            "en": "On this side of the verse no keeper has to be asked. In 2:186 Allah says He is near and answers the caller when he calls, and 39:53 tells those who have wronged themselves not to despair of His mercy, since He forgives all sins. The verse after that, 39:54, sets the time: turn back to your Lord before the punishment comes. So the warning in 43:77 is also an invitation. I can still say my Lord instead of your Lord, and ask tonight for the thing I have been putting off.",
+            "bn": "আয়াতের এপারে কোনো রক্ষীকে ধরতে হয় না। ২:১৮৬ আয়াতে আল্লাহ বলেন, তিনি কাছেই আছেন, যে ডাকে তার ডাকে সাড়া দেন। ৩৯:৫৩ আয়াত নিজের উপর জুলুম করা মানুষদের বলে, আল্লাহর রহমত থেকে নিরাশ হয়ো না, তিনি সব গুনাহ মাফ করেন। ঠিক পরের আয়াত, ৩৯:৫৪, সময়টা বেঁধে দেয়: আযাব আসার আগেই তোমাদের রবের দিকে ফিরে এসো। তাই ৪৩:৭৭ আয়াতের সতর্কবাণী একই সঙ্গে দাওয়াতও। 'তোমার রব' নয়, আমি এখনো বলতে পারি 'হে আমার রব'। যে চাওয়াটা এতদিন ফেলে রেখেছি, আজ রাতেই তা চাইতে পারি।"
+          }
+        ]
+      }
+    ]
+  },
   "43:78": {
     "sections": [
       {
