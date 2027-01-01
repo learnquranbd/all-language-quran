@@ -14995,6 +14995,150 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "7:149": {
+    "sections": [
+      {
+        "h": {
+          "en": "Told Early, Felt Later",
+          "bn": "বলা আগে, ঘটা পরে"
+        },
+        "p": [
+          {
+            "en": "By now the camp has a calf in it. 7:148 has told how the people of Musa (AS) took it from their ornaments, and has asked whether they did not see that it could neither speak to them nor guide them. This verse gives what came next: wa lamma suqita fi aydihim, and when regret overcame them. In the order of the surah it stands before 7:150, where Musa (AS) comes back angry and grieved. A reader could easily suppose that they were sorry before he arrived.",
+            "bn": "শিবিরে এখন একটা বাছুর দাঁড়িয়ে। মূসা (আঃ)-এর কওম নিজেদের অলংকার দিয়ে কীভাবে তা বানাল, ৭:১৪৮ আয়াতে তা বলা হয়ে গেছে। প্রশ্নও তোলা হয়েছে: তারা কি দেখল না, এটা কথা বলে না, পথও দেখায় না? তারপর কী হলো, এ আয়াত তা-ই জানায়: ওয়া লাম্মা সুকিতা ফী আইদীহিম, আর যখন আফসোস তাদের পেয়ে বসল। সূরার ক্রমে এর জায়গা ৭:১৫০ আয়াতের আগে, যেখানে মূসা (আঃ) ক্রুদ্ধ ও দুঃখিত হয়ে ফিরে আসেন। তাই সহজেই মনে হতে পারে, তিনি পৌঁছানোর আগেই তারা অনুতপ্ত হয়েছিল।"
+          },
+          {
+            "en": "The commentaries read here that give the regret a time place it otherwise. At-Tabari says they regretted when Musa (AS) returned to them, and the Muyassar says the same. Al-Qurtubi says it was after Musa came back from the appointed meeting. Al-Baghawi ends his comment on the point: this regret and this asking for forgiveness were after Musa's return to them. As-Sa'di tells it as a sequence. Musa came back to his people, found them in that state and told them they had gone astray, and then they regretted it.",
+            "bn": "এখানে পড়া তাফসীরগুলোর মধ্যে যেগুলো সময়ের কথা বলে, সেগুলো কিন্তু অন্য কথা জানায়। তাবারী বলেন, মূসা (আঃ) তাদের কাছে ফেরার সময় তারা অনুতপ্ত হয়েছিল। মুয়াসসারও তা-ই বলে। কুরতুবীর কথায়, মূসা নির্ধারিত সাক্ষাৎ থেকে ফিরে আসার পর। বাগাভী তাঁর আলোচনা শেষই করেন এ কথা দিয়ে: তাদের এই আফসোস আর ক্ষমা চাওয়া ছিল মূসা তাদের কাছে ফিরে আসার পরে। সা'দী ঘটনাটা ধাপে ধাপে বলেন। মূসা কওমের কাছে ফিরলেন, তাদের এই অবস্থায় পেলেন, জানিয়ে দিলেন যে তারা পথ হারিয়েছে। তখন তারা অনুতপ্ত হলো।"
+          },
+          {
+            "en": "Ibn Kathir gives no time on this verse, and none of the commentaries read here argues for the earlier moment. The verse itself carries no date. A line in Surah Ta-Ha sits well with the later one, though the link is our own observation: in 20:91, after Harun (AS) had warned them, they said they would stay devoted to the calf until Musa returned to them. So the surah lets us hear their plea first, and then opens the scene of his return. That scene belongs to the reflection on 7:150.",
+            "bn": "ইবন কাসীর এ আয়াতে কোনো সময়ের কথা বলেননি। আগের সময়টার পক্ষে যুক্তি দিয়েছে, এখানে পড়া তাফসীরগুলোর মধ্যে এমন একটিও নেই। আয়াত নিজেও সময় বলে দেয় না। তবে সূরা ত্বহার একটি কথা পরের সময়টার সঙ্গে ভালো মেলে, যদিও এই যোগসূত্র আমাদের নিজেদের চোখে পড়া। ২০:৯১ আয়াতে, হারূন (আঃ) সতর্ক করার পর তারা বলেছিল, মূসা ফিরে না আসা পর্যন্ত তারা বাছুর নিয়েই পড়ে থাকবে। তাহলে সূরা আমাদের আগে শোনায় তাদের মিনতি, তারপর খুলে ধরে তাঁর ফেরার দৃশ্য। সেই দৃশ্যের কথা আছে ৭:১৫০ আয়াতের ভাবনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Fallen Into Their Hands",
+          "bn": "হাতের ভেতর এসে পড়া"
+        },
+        "p": [
+          {
+            "en": "Word for word, suqita fi aydihim is something like 'it was fallen into their hands'. The verb is passive, and nothing in the sentence says what fell. It is an idiom, and the Qur'an uses it in this verse alone. Al-Baghawi explains it from everyday speech: the Arabs say of anyone who regrets a matter, qad suqita fi yadayhi. He takes it here as regret for worshipping the calf. Ibn Kathir gives the sense in a few words: they regretted what they had done.",
+            "bn": "শব্দ ধরে ধরে বললে সুকিতা ফী আইদীহিম মানে অনেকটা এ রকম: 'তাদের হাতের ভেতর পড়ে গেল'। ক্রিয়াটি কর্মবাচ্যে, আর কী পড়ল, বাক্যে তার নাম নেই। এটি আসলে আরবির বাগধারা, কুরআনে এসেছে শুধু এই আয়াতেই। বাগাভী মানুষের মুখের ভাষা দিয়ে তা বোঝান: কেউ কোনো কাজের জন্য আফসোস করলে আরবরা তার সম্পর্কে বলে, কাদ সুকিতা ফী ইয়াদাইহি। এখানে তিনি এর অর্থ করেন বাছুরপূজার জন্য আফসোস। ইবন কাসীর অল্প কথায় সারেন: যা করেছে তার জন্য তারা অনুতপ্ত হলো।"
+          },
+          {
+            "en": "At-Tabari hears more in it. The Arabs say it, he writes, of everyone who regrets something that has escaped him or gone by, and who is powerless over a thing. He records two forms of the verb, suqita and usqita, and calls both eloquent; al-Qurtubi has the same pair from al-Akhfash. Al-Qurtubi's own description of such a person is al-nadim al-mutahayyir, the one who regrets and is at a loss. On these readings the phrase carries sorrow and helplessness together. They are sorry, and they have no way to undo it.",
+            "bn": "তাবারী এতে আরও কিছু শোনেন। তিনি লেখেন, হাতছাড়া হয়ে যাওয়া বা পেরিয়ে যাওয়া কোনো বিষয়ে যে আফসোস করে, আর যে কিছু করতে অপারগ, আরবরা তার ব্যাপারেই এ কথা বলে। ক্রিয়াটির দুটি রূপ তিনি উল্লেখ করেন, সুকিতা আর উসকিতা, দুটিকেই বলেন বিশুদ্ধ। কুরতুবী একই জোড়া এনেছেন আখফাশের সূত্রে। এমন মানুষকে কুরতুবী নিজে বলেন আন-নাদিমুল মুতাহাইয়ির, যে অনুতপ্ত আবার দিশেহারাও। এভাবে পড়লে কথাটিতে দুঃখ আর অসহায়ত্ব পাশাপাশি থাকে। তারা অনুতপ্ত, কিন্তু যা হয়ে গেছে তা ফেরানোর উপায় তাদের হাতে নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Captive's Posture",
+          "bn": "বন্দি মানুষের ভঙ্গি"
+        },
+        "p": [
+          {
+            "en": "Where does the picture come from? At-Tabari traces it to the taking of captives. One man strikes another or wrestles him down, throws him from his hands to the ground to take him prisoner, and ties him up. The one thrown has then fallen into the hands of the one who felled him. From there, he says, the phrase came to be used of anyone who is powerless over something, humbled by that, and sorry for what he said. Al-Qurtubi reports the same origin too, introducing it with 'it is said'.",
+            "bn": "ছবিটা এল কোথা থেকে? তাবারী এর গোড়া খুঁজে পান মানুষকে বন্দি করার দৃশ্যে। একজন আরেকজনকে আঘাত করে বা কুস্তিতে কাবু করে, বন্দি করার জন্য নিজের হাত থেকে মাটিতে ছুঁড়ে ফেলে, তারপর বেঁধে ফেলে। যাকে ফেলা হলো, সে তখন পড়ে আছে বিজয়ীর হাতে। তাবারী বলেন, সেখান থেকেই কথাটা চালু হয় এমন যে কারও বেলায়, যে কোনো কিছু করতে অপারগ, সেই অপারগতায় নত, আর নিজের বলা কথার জন্য অনুতপ্ত। কুরতুবীও এই উৎসের কথা এনেছেন, তবে 'বলা হয়' বলে।"
+          },
+          {
+            "en": "Al-Qurtubi also asks why the hand is named at all, since regret lives in the heart. His first answer is from ordinary speech. When someone comes to have a thing, people say it has come into his hand, because things are mostly handled with the hand. He cites the words of 22:10, that is for what your hands have sent ahead. His second answer is that regret settles in the heart but its trace shows on the body.",
+            "bn": "কুরতুবী আরেকটি কথাও ভাবেন। আফসোস তো থাকে অন্তরে, তাহলে হাতের কথা কেন? তাঁর প্রথম জবাব মানুষের মুখের ভাষা থেকে নেওয়া। কেউ কিছু পেলে লোকে বলে, জিনিসটা তার হাতে এসেছে, কারণ কাজকর্ম বেশির ভাগ হাত দিয়েই হয়। প্রমাণ হিসেবে তিনি আনেন ২২:১০ আয়াতের কথা: এ তো তোমার দুই হাত যা আগে পাঠিয়েছে তারই জন্য। দ্বিতীয় জবাব হলো, আফসোস অন্তরে বাসা বাঁধলেও তার ছাপ ফুটে ওঠে শরীরে।"
+          },
+          {
+            "en": "The gestures he names all involve the hand: the one who regrets bites his hand, strikes one hand against the other, or rests his chin in his hand. For two of them he points to the Qur'an, to the garden owner turning his palms in 18:42 and the wrongdoer biting his hands in 25:27. The reflections on those verses tell their scenes. One difference can be added here, and it is ours. The man of 25:27 regrets on a Day when nothing can be changed. The people of 7:149 regret while there is still time to ask.",
+            "bn": "যে ভঙ্গিগুলোর কথা তিনি বলেন, তার সবগুলোতেই হাত আছে: অনুতপ্ত মানুষ হাত কামড়ায়, এক হাত দিয়ে আরেক হাতে আঘাত করে, কিংবা থুতনি রাখে হাতের উপর। এর দুটির জন্য তিনি কুরআনের দিকে ইশারা করেন। ১৮:৪২ আয়াতে বাগানের মালিক হাতের তালু উল্টাচ্ছে, আর ২৫:২৭ আয়াতে জালিম নিজের দুই হাত কামড়াচ্ছে। সেই দৃশ্যগুলো আছে ওই দুই আয়াতের ভাবনায়। একটা তফাত এখানে যোগ করা যায়, আর তা আমাদের নিজেদের কথা। ২৫:২৭-এর মানুষটি আফসোস করে এমন এক দিনে, যখন আর কিছুই বদলানো যায় না। ৭:১৪৯-এর লোকেরা আফসোস করছে এমন সময়ে, যখন চাওয়ার সুযোগ এখনো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "At Last They Saw",
+          "bn": "এবার চোখে পড়ল"
+        },
+        "p": [
+          {
+            "en": "Wa ra'aw annahum qad dallu: and they saw that they had gone astray. At-Tabari spells out what they saw: that they had strayed from the straight path, left the religion of Allah and disbelieved in their Lord. The Muyassar keeps the first two of these. Al-Qurtubi says in a few words that they had been turned about by disobeying Allah. None of them softens it. What the people now recognise about themselves is as serious as what the previous verse had said of them: they were wrongdoers.",
+            "bn": "ওয়া রাআও আন্নাহুম কাদ দাল্লু: আর তারা দেখল যে তারা পথ হারিয়েছে। কী দেখল, তাবারী তা খুলে বলেন: তারা সোজা পথ থেকে সরে গেছে, আল্লাহর দীন ছেড়ে গেছে, নিজেদের রবের সঙ্গে কুফরি করেছে। মুয়াসসার এর প্রথম দুটি কথা রাখে। কুরতুবী অল্প কথায় বলেন, আল্লাহর নাফরমানিতে তারা উল্টে গেছে। কথাটা কেউই নরম করেননি। আগের আয়াত তাদের সম্পর্কে বলেছিল, তারা ছিল জালিম। এখন তারা নিজেরা নিজেদের যেভাবে দেখছে, তা সেই কথার চেয়ে হালকা নয়।"
+          },
+          {
+            "en": "The verb deserves another look. The commentaries do not pause on it, so the link with 7:148 is our own observation. In 7:148 the question was alam yaraw, did they not see, and what they failed to see was the calf's silence. Here the same verb returns as ra'aw, they saw, and what they see is themselves. As-Sa'di says how it happened: Musa (AS) told them of their straying. On this telling they did not reach it alone. Then their own sentence leaves out the calf, its maker and whoever had led them. It speaks of 'us' and of 'our Lord'.",
+            "bn": "ক্রিয়াটির দিকে আরেকবার তাকানো যায়। তাফসীরগুলো এখানে থামেনি, তাই ৭:১৪৮-এর সঙ্গে এই যোগসূত্র আমাদের নিজেদের চোখে পড়া। ৭:১৪৮ আয়াতে প্রশ্ন ছিল আলাম ইয়ারাও, তারা কি দেখল না? যা তাদের চোখ এড়িয়ে গিয়েছিল তা হলো বাছুরের নীরবতা। এখানে সেই ক্রিয়াই ফিরে এল রাআও হয়ে: তারা দেখল। এবার দেখল নিজেদের। কীভাবে দেখল, সা'দী তা বলেন: মূসা (আঃ) তাদের জানিয়ে দিলেন যে তারা পথ হারিয়েছে। এ বর্ণনায়, তারা একা একা তা বুঝে ওঠেনি। এরপর তাদের নিজেদের কথায় বাছুর নেই, বাছুরের কারিগর নেই, যে তাদের ভুল পথে নিয়েছিল সে-ও নেই। আছে শুধু 'আমরা' আর 'আমাদের রব'।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "About Him, or to Him",
+          "bn": "তাঁর কথা, নাকি তাঁকে বলা"
+        },
+        "p": [
+          {
+            "en": "Their plea is recited in two ways. In one it speaks of Allah: la-in lam yarhamna rabbuna wa yaghfir lana, if our Lord does not have mercy on us and forgive us. At-Tabari gives this to some reciters of Madinah, Makkah, Kufah and Basrah. In the other it speaks to Him: la-in lam tarhamna rabbana wa taghfir lana, if You do not have mercy on us, our Lord, and forgive us. He gives that to most reciters of Kufah; al-Qurtubi and al-Baghawi name Hamzah and al-Kisa'i.",
+            "bn": "তাদের এই মিনতি দুই ভাবে পড়া হয়। একটি পাঠে কথাটা আল্লাহ সম্পর্কে: লাইন লাম ইয়ারহামনা রাব্বুনা ওয়া ইয়াগফির লানা, আমাদের রব যদি আমাদের উপর দয়া না করেন, আমাদের ক্ষমা না করেন। তাবারী বলেন, মদীনা, মক্কা, কূফা আর বসরার কিছু কারী এভাবে পড়েছেন। অন্য পাঠে কথাটা সরাসরি তাঁকেই বলা: লাইন লাম তারহামনা রাব্বানা ওয়া তাগফির লানা, হে আমাদের রব, আপনি যদি আমাদের উপর দয়া না করেন, আমাদের ক্ষমা না করেন। তাবারীর মতে কূফার বেশির ভাগ কারীর পাঠ এটি। কুরতুবী আর বাগাভী এখানে হামযা ও কিসাঈর নাম নেন।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi differ over which to prefer. The first is more correct to at-Tabari, because nothing before it requires the sentence to turn into an address. Al-Qurtubi holds the second to be worthier. He hears in it a cry for help, humble pleading and earnest asking, and finds it stronger in supplication and lowliness. These are their preferences, and this reflection does not choose between them. A reader can keep what each form lets him hear: people admitting aloud who alone can save them, and people who turn and say it to Him.",
+            "bn": "কোনটি অগ্রগণ্য, তা নিয়ে দুই আলেম দুদিকে। তাবারীর কাছে প্রথমটি বেশি সঠিক, কারণ এর আগে এমন কিছু নেই যার জন্য বাক্যটাকে সম্বোধনে ঘুরে যেতে হয়। কুরতুবীর কাছে দ্বিতীয়টি অগ্রগণ্য। তিনি তাতে শোনেন সাহায্যের আর্তি, কাকুতি আর ব্যাকুল চাওয়া, দোয়া ও বিনয় হিসেবেও সেটিকে বেশি জোরালো মনে করেন। এগুলো তাঁদের নিজ নিজ পছন্দ, এই ভাবনা কোনো পক্ষ নিচ্ছে না। পাঠক দুটি থেকেই কিছু নিতে পারেন। একটিতে মানুষ মুখ ফুটে মেনে নেয়, কে একা তাদের বাঁচাতে পারেন। অন্যটিতে তারা তাঁর দিকে ফিরে কথাটা তাঁকেই বলে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Mercy Asked For First",
+          "bn": "আগে চাইল রহমত"
+        },
+        "p": [
+          {
+            "en": "What were they asking for? At-Tabari: that our Lord turn to us kindly, by His mercy, with repentance, and cover our sins with it. The Muyassar explains the mercy as His accepting our repentance, and al-Baghawi as His turning to us, with forgiveness as His passing over what we did. As-Sa'di reads the mercy more widely: that He guide us to Himself, grant us His worship and give us success in good deeds. Forgiveness, for him, covers the worship of the calf that had come from them.",
+            "bn": "তারা আসলে কী চাইছিল? তাবারীর ব্যাখ্যায়: আমাদের রব যেন নিজ রহমতে আমাদের দিকে তওবা দিয়ে মমতায় ফেরেন, আর তা দিয়ে আমাদের গুনাহ ঢেকে দেন। মুয়াসসার দয়ার অর্থ করে আমাদের তওবা কবুল করা। বাগাভীর কাছে দয়া মানে আমাদের দিকে তাঁর ফিরে তাকানো, আর ক্ষমা মানে আমাদের কৃতকর্ম মাফ করে দেওয়া। সা'দী দয়াকে আরও বড় করে দেখেন: তিনি যেন আমাদের তাঁর পথ দেখান, তাঁর ইবাদত নসিব করেন, নেক আমলের তাওফীক দেন। আর ক্ষমা হলো তাদের হাতে ঘটে যাওয়া বাছুরপূজার জন্য।"
+          },
+          {
+            "en": "Mercy comes first here, and forgiveness after it. In 7:23, 11:47, 7:155 and 23:109, among other places, the order is the other way round. That is our own comparison. The commentaries read here do not explain the order, so nothing is built on it. The ending is shared too: la-nakunanna mina l-khasirin, we will surely be among the losers, are the closing words of Adam (AS) and his wife in 7:23, and of no third verse. How a plea can be made by saying what we would be without Him is told in the reflection on 7:23.",
+            "bn": "এখানে প্রথমে রহমতের কথা, তারপর মাগফিরাতের। ৭:২৩, ১১:৪৭, ৭:১৫৫ আর ২৩:১০৯ আয়াতে, আরও কিছু জায়গাতেও, ক্রমটা উল্টো। এই তুলনা আমাদের নিজেদের। এখানে পড়া তাফসীরগুলো এই ক্রমের কোনো ব্যাখ্যা দেয় না, তাই এর উপর কিছু দাঁড় করানো হচ্ছে না। শেষের কথাটাও মিলে যায়। লানাকূনান্না মিনাল খাসিরীন, আমরা অবশ্যই ক্ষতিগ্রস্তদের দলে পড়ে যাব: ৭:২৩ আয়াতে আদম (আঃ) ও তাঁর স্ত্রীর দোয়াও শেষ হয়েছে ঠিক এই শব্দে, তৃতীয় কোনো আয়াত এভাবে শেষ হয়নি। তাঁকে ছাড়া আমাদের কী দশা হবে, সেটুকু বলাই কীভাবে চাওয়া হয়ে ওঠে, তা আছে ৭:২৩ আয়াতের ভাবনায়।"
+          },
+          {
+            "en": "Who are the losers they feared to join? Ibn Kathir says: those who perish. At-Tabari and the Muyassar say the same and add that their deeds have come to nothing. As-Sa'di describes them as people who have lost this world and the next. So the loss they name is not the gold that went into the calf, nor their standing with Musa (AS). They had come to see what a person is left with when his Lord's mercy is missing, and so they asked for it.",
+            "bn": "কোন ক্ষতিগ্রস্তদের দলে পড়ার ভয় তারা করছিল? ইবন কাসীর বলেন, যারা ধ্বংস হয়ে যায়। তাবারী আর মুয়াসসারও তা-ই বলেন, সঙ্গে যোগ করেন যে তাদের আমল বিফলে গেছে। সা'দীর ভাষায়, তারা দুনিয়াও হারিয়েছে, আখিরাতও হারিয়েছে। কাজেই যে ক্ষতির কথা তারা বলছে, তা বাছুরের পেছনে যাওয়া সোনার ক্ষতি নয়, মূসা (আঃ)-এর চোখে ছোট হওয়ার ক্ষতিও নয়। রবের রহমত না থাকলে মানুষের হাতে আর কী থাকে, এবার তারা তা বুঝেছে। তাই তারা সেই রহমতই চাইল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Regret That Found Words",
+          "bn": "আফসোস যখন ভাষা পেল"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir sums up the sentence: an admission of their sin, and taking refuge with Allah. Al-Qurtubi and the Muyassar say they began to admit that they were His servants and to ask His forgiveness. At-Tabari has them speak as people repenting and turning back to Allah. As-Sa'di adds that they disowned what they had done and humbly pleaded. More was still to come: the command of 2:54, which was for that people alone, the sentence in 7:152 and the open door in 7:153. Those reflections take them up.",
+            "bn": "গোটা বাক্যটাকে ইবন কাসীর দুই কথায় ধরেন: নিজেদের গুনাহের স্বীকারোক্তি, আর আল্লাহর কাছে আশ্রয় নেওয়া। কুরতুবী আর মুয়াসসার বলেন, তারা নিজেদের বান্দা বলে মানতে আর ক্ষমা চাইতে শুরু করল। তাবারীর বর্ণনায় তারা কথা বলছে তওবাকারী হয়ে, আল্লাহর দিকে ফিরতে ফিরতে। সা'দী যোগ করেন, কৃতকর্ম থেকে তারা নিজেদের আলাদা করল, কাকুতি করল। সামনে আরও কিছু বাকি ছিল: ২:৫৪ আয়াতের আদেশ, যা কেবল সেই কওমের জন্যই ছিল, ৭:১৫২ আয়াতের রায়, আর ৭:১৫৩ আয়াতের খোলা দরজা। সেসব কথা আছে ওই আয়াতগুলোর ভাবনায়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse. Two general narrations stand near its subject. Ibn Majah (4252), who gives no grading, records from 'Abdullah (RA) a short saying of the Prophet ﷺ on regret and repentance; its wording is in the reflection on 66:8. Al-Bukhari (834) records the prayer he taught Abu Bakr (RA) for use in salah, which asks for forgiveness and mercy together; the reflection on 33:68 gives it. It is a good prayer to learn for an hour like this one.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবীজি ﷺ-এর কোনো হাদীস জুড়ে দেয়নি। তবে দুটি সাধারণ বর্ণনা এর বিষয়ের কাছাকাছি। আফসোস ও তওবা নিয়ে নবীজি ﷺ-এর ছোট একটি কথা আবদুল্লাহ (রাঃ) থেকে এনেছেন ইবন মাজাহ (৪২৫২)। তিনি এর কোনো মান বলেননি। কথাটা আছে ৬৬:৮ আয়াতের ভাবনায়। আর নামাযে পড়ার জন্য আবু বকর (রাঃ)-কে নবীজি ﷺ যে দোয়া শিখিয়েছিলেন, তা এনেছেন বুখারী (৮৩৪)। তাতে মাগফিরাত আর রহমত একসঙ্গে চাওয়া হয়েছে। দোয়াটি আছে ৩৩:৬৮ আয়াতের ভাবনায়। এমন মুহূর্তের জন্য শিখে রাখার মতো দোয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Quote the Plea Too",
+          "bn": "মিনতিটুকুও বলতে হবে"
+        },
+        "p": [
+          {
+            "en": "The verse describes those of Musa's people who had worshipped the calf, in that camp, at that time. It licenses nothing against any living person or community. And it shows those people sorry, seeing clearly and asking their Lord. Anyone who brings up the calf to shame others, and leaves this sentence out, has told half the story. Nor does the verse let us judge from outside whether a living person's regret is real, or whether Allah has accepted it. That knowledge is His.",
+            "bn": "আয়াতটি বলছে মূসা (আঃ)-এর কওমের সেই লোকদের কথা, যারা সেই শিবিরে, সেই সময়ে বাছুরপূজা করেছিল। আজকের কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কোনো কিছুর অনুমতি দেয় না। আর আয়াত তাদের দেখাচ্ছে অনুতপ্ত অবস্থায়, যখন তারা স্পষ্ট দেখছে আর রবের কাছে চাইছে। কাউকে লজ্জা দিতে যে বাছুরের কথা তোলে অথচ এই মিনতিটুকু বাদ দেয়, সে অর্ধেক কাহিনি বলে। আজকের কোনো মানুষের আফসোস খাঁটি কি না, আল্লাহ তা কবুল করেছেন কি না, বাইরে থেকে সে রায় দেওয়ার সুযোগও এ আয়াত দেয় না। সে খবর তাঁরই কাছে।"
+          },
+          {
+            "en": "For anyone who is sorry tonight, the verse is a kindness. These people had done one of the gravest things a person can do, and the way to their Lord was still open to them. In 4:153 Allah says of the calf: and We pardoned that. So begin where they began. Stop explaining. Say what it was, say that you see it, and ask for mercy and forgiveness in your own words. Then leave the wrong and do the next right thing. What is in your hands now is regret, and it can be carried to Him.",
+            "bn": "আজ রাতে যে অনুতপ্ত, তার জন্য এ আয়াত বড় মমতার। মানুষ যত বড় অন্যায় করতে পারে, এরা তার একটা করে ফেলেছিল। তবু রবের দিকে ফেরার পথ তাদের জন্য খোলা ছিল। ৪:১৫৩ আয়াতে আল্লাহ বাছুরের ঘটনা নিয়ে বলেন: আর আমি তা মাফ করে দিলাম। তাই তারা যেখান থেকে শুরু করেছিল, আপনিও সেখান থেকে শুরু করুন। ব্যাখ্যা দেওয়া থামান। কী করেছেন বলুন, বলুন যে এখন তা দেখতে পাচ্ছেন, আর নিজের ভাষায় রহমত ও মাগফিরাত চান। তারপর ভুলটা ছেড়ে দিন, সামনের ভালো কাজটা ধরুন। আপনার হাতে এখন আছে আফসোস। সেটুকু নিয়েই তাঁর কাছে যাওয়া যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "7:150": {
     "sections": [
       {

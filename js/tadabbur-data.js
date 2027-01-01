@@ -79001,6 +79001,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Ask your Lord for clean hearts and tenderness in your home, be that kind of child to your own parents, and leave what you have lost with the One who gives.",
     "lessonBn": "রবের কাছে নিজের ঘরের জন্য পবিত্র মন আর মমতা চান, মা-বাবার কাছে নিজেও তেমন সন্তান হোন, আর যা হারিয়েছেন তা ছেড়ে দিন সেই রবের হাতে, যিনি দেন।"
+  },
+  "7:149": {
+    "reflectionEn": "The excitement is over, and the people who made the calf finally look at what they have done. The Arabic says it in a strange and physical way: it was fallen into their hands. Regret has landed, and they have nothing to fight it with. Then they see that they have gone astray, and they say so. The sentence they speak holds no excuse, no name of the one who misled them, no promise to make up for it. They say only what they will be if their Lord does not have mercy on them and forgive them. I know that heavy moment in my own life. What do I usually do with it: explain it, hide from it, or carry it to Him?",
+    "reflectionBn": "হইচই থেমে গেছে। যারা বাছুরটা বানিয়েছিল, তারা এতক্ষণে তাকিয়ে দেখছে কী করে ফেলেছে। আরবিতে কথাটা বলা হয়েছে অদ্ভুত এক শরীরী ভাষায়: তাদের হাতের ভেতর এসে পড়ল। আফসোস এসে পড়েছে, ঠেকানোর মতো কিছুই তাদের নেই। এবার তারা দেখল যে পথ হারিয়েছে, আর মুখেও তা মানল। তাদের কথায় কোনো অজুহাত নেই। কে ভুল পথে নিয়েছিল তার নাম নেই, পুষিয়ে দেওয়ার ওয়াদাও নেই। রব দয়া না করলে, ক্ষমা না করলে তাদের কী দশা হবে, শুধু সেটুকুই তারা বলল। এমন ভারী মুহূর্ত আমার জীবনেও আসে। তখন আমি সাধারণত কী করি? ব্যাখ্যা দিই, লুকাই, নাকি তাঁর কাছে নিয়ে যাই?",
+    "pointsEn": [
+      "What have I done that I still explain to myself, when I could simply admit it to my Lord?",
+      "When someone shows me that I am on the wrong road, how long does it take me to say that I see it?",
+      "When regret comes, does it push me towards Allah, or only round and round inside my own head?",
+      "In my last apology to Allah, did I bring in other people's share of the blame?",
+      "Is there someone whose old mistake I keep repeating to others, though they may have been sorry for it long ago?"
+    ],
+    "pointsBn": [
+      "এমন কোন কাজ আছে, রবের কাছে সোজাসুজি মেনে নিলেই হতো, অথচ আজও নিজেকে তার ব্যাখ্যা শুনিয়ে যাচ্ছি?",
+      "কেউ যখন দেখিয়ে দেয় আমি ভুল পথে আছি, 'হ্যাঁ, দেখছি' বলতে আমার কত সময় লাগে?",
+      "আফসোস এলে তা কি আমাকে আল্লাহর দিকে ঠেলে দেয়, নাকি শুধু মাথার ভেতরেই ঘুরপাক খায়?",
+      "শেষবার আল্লাহর কাছে মাফ চাইতে গিয়ে আমি কি অন্যের দোষের ভাগও টেনে এনেছিলাম?",
+      "এমন কেউ কি আছে, যার পুরোনো ভুলের কথা আমি এখনো লোককে বলে বেড়াই, অথচ সে হয়তো কবেই অনুতপ্ত হয়েছে?"
+    ],
+    "lessonEn": "When regret lands on you, do not explain it away or sit alone with it: admit that you went astray and ask your Lord for mercy and forgiveness.",
+    "lessonBn": "আফসোস যখন এসে পড়ে, অজুহাতে তা উড়িয়ে দেবেন না, একা একা বয়েও বেড়াবেন না। পথ হারিয়েছিলেন মেনে নিন, আর রবের কাছে রহমত ও মাগফিরাত চান।"
   }
 };
 
