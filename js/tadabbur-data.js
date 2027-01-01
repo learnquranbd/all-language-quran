@@ -72403,6 +72403,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look inside the name of your worship: a holy place and the word prayer do not fill what the heart has left empty, so bring Allah what He asked for.",
     "lessonBn": "ইবাদতের নামটুকু নয়, ভেতরটা দেখুন। অন্তর যা খালি রেখেছে, পবিত্র জায়গা বা নামায শব্দটি তা ভরে দেয় না। তাই আল্লাহ যা চেয়েছেন, তাঁর কাছে তা-ই নিয়ে আসুন।"
+  },
+  "6:158": {
+    "reflectionEn": "Some people had heard the Book, been shown the proof, and still held back. The verse asks what they are waiting for: the angels who come at death, the Day their Lord comes to judge, or one of His signs? Each of these arrives after the choosing is over. On the day some of those signs come, faith that begins only then will help no one, nor will the good that was always being saved for later. Nothing here tells me whose time has run out, and nothing gives me a date. It tells me that believing freely, and doing good freely, belongs to ordinary days like this one. So the question turns and faces me. What am I waiting for before I begin?",
+    "reflectionBn": "কিছু মানুষ কিতাব শুনেছে, প্রমাণ দেখেছে, তবু পিছিয়ে আছে। আয়াত জানতে চায়, তারা আর কীসের অপেক্ষায়? মৃত্যুর সময় যে ফেরেশতারা আসে, তাদের? যেদিন রব বিচারের জন্য আসবেন, সেই দিনের? নাকি তাঁর কোনো নিদর্শনের? এর প্রতিটিই আসে বেছে নেওয়ার সময় ফুরানোর পর। যেদিন সেই নিদর্শনের কিছু এসে যাবে, সেদিন প্রথম আনা ঈমান কারও কাজে আসবে না। যে নেক কাজ সব সময় পরের জন্য তুলে রাখা হয়েছিল, তা-ও না। কার সময় শেষ, এ আয়াত আমাকে তা বলে না, কোনো তারিখও দেয় না। শুধু বলে, নিজের ইচ্ছায় ঈমান আনা আর নেক কাজ করার জায়গা হলো আজকের মতো সাধারণ দিনগুলো। তাই প্রশ্নটা ঘুরে আমার দিকেই তাকায়। শুরু করার আগে আমি কীসের অপেক্ষা করছি?",
+    "pointsEn": [
+      "What do I already know I should do, and what exactly am I waiting for before I do it?",
+      "If today were the last ordinary day, which unfinished good would I most regret?",
+      "Is there a good deed I can point to this week that shows my faith is alive?",
+      "Does news of strange events make me turn to Allah, or only make me guess about dates?",
+      "Have I ever decided in my heart that someone else is beyond hope, when that was never mine to decide?"
+    ],
+    "pointsBn": [
+      "কোন কাজটা করা উচিত তা আমি আগে থেকেই জানি, অথচ করার আগে ঠিক কীসের অপেক্ষায় আছি?",
+      "আজই যদি শেষ সাধারণ দিন হতো, কোন অসমাপ্ত নেক কাজটার জন্য আমার সবচেয়ে বেশি আফসোস হতো?",
+      "এ সপ্তাহের এমন কোনো নেক কাজ কি আছে, যা দেখে বোঝা যায় আমার ঈমান জীবন্ত?",
+      "অদ্ভুত কোনো ঘটনার খবর কি আমাকে আল্লাহর দিকে ফেরায়, নাকি শুধু দিন-তারিখের আন্দাজে ব্যস্ত রাখে?",
+      "কারও আর কোনো আশা নেই, এমন রায় কি মনে মনে কখনো দিয়েছি, যে রায় দেওয়া আমার কাজই ছিল না?"
+    ],
+    "lessonEn": "Believe and do good while it is still your own free choice, for the day that makes everything plain is too late a day to begin.",
+    "lessonBn": "ঈমান আর নেক কাজ এখনই বেছে নিন, যখন বেছে নেওয়াটা আপনার নিজের হাতে। যেদিন সব কিছু চোখের সামনে স্পষ্ট হয়ে যাবে, সেদিন শুরু করার সময় আর থাকবে না।"
   }
 };
 

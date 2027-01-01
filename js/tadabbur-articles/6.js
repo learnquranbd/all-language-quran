@@ -15543,6 +15543,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "6:158": {
+    "sections": [
+      {
+        "h": {
+          "en": "Nothing Left but the End",
+          "bn": "বাকি আছে শুধু শেষটুকু"
+        },
+        "p": [
+          {
+            "en": "Hal yanzuruna illa: are they waiting for anything except this? The verse before, 6:157, said that clear proof, guidance and mercy had now come, and asked who does greater wrong than someone who denies Allah's signs and turns away. This verse stays with those same people. Al-Qurtubi gives the sense: I set the proof before them and sent the Book down to them, and they did not believe, so what are they waiting for?",
+            "bn": "হাল ইয়ানযুরূনা ইল্লা: তারা কি এ ছাড়া আর কিছুর অপেক্ষায় আছে? আগের আয়াত ৬:১৫৭ জানিয়েছে, স্পষ্ট প্রমাণ, হেদায়েত ও রহমত এসে গেছে। তারপর জিজ্ঞেস করেছে, আল্লাহর আয়াত অস্বীকার করে যে মুখ ফেরায়, তার চেয়ে বড় যালিম কে? এ আয়াত সেই মানুষদের নিয়েই। কুরতুবী অর্থটা এভাবে বলেন: আমি তাদের সামনে প্রমাণ দাঁড় করিয়েছি, কিতাবও নাযিল করেছি, তবু তারা ঈমান আনেনি, তাহলে তারা কীসের অপেক্ষা করছে?"
+          },
+          {
+            "en": "Ma'arif al-Qur'an lists what the people of Makkah already had: signs seen at the Prophet's ﷺ hands, word of what earlier books had foretold about him, and the Qur'an recited by an unlettered man. Believing was all that remained. Ibn Kathir hears a threat in the question. None of this describes a shortage of evidence. It describes a delay, and the verse now goes through the only things left to delay for.",
+            "bn": "মক্কার মানুষের হাতে আগে থেকেই কী কী ছিল, মাআরিফুল কুরআন তা গুনে দেখায়। নবী ﷺ-এর হাতে তারা নিদর্শন দেখেছে। আগের কিতাবে তাঁর সম্পর্কে কী বলা ছিল, তা শুনেছে। আর শুনেছে কুরআন, এমন একজনের মুখে যিনি লেখাপড়া শেখেননি। বাকি ছিল শুধু ঈমান আনা। ইবন কাসীর এ প্রশ্নে হুঁশিয়ারি শোনেন। প্রমাণের কমতির কথা এখানে কেউ বলছেন না। কথাটা দেরি নিয়ে। আর দেরি করার মতো যা যা বাকি আছে, আয়াত এবার একে একে সেগুলোর নাম নেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Arrival Nobody Can Postpone",
+          "bn": "যে আগমন কেউ পেছাতে পারে না"
+        },
+        "p": [
+          {
+            "en": "First, that the angels come to them. In at-Tabari, Mujahid, Qatada and as-Suddi all place this at death, and Ibn Jurayj says the angels then seize the souls. The Muyassar names them: the angel of death and his helpers. Al-Baghawi adds, under the words it is said, that they come with punishment. As-Sa'di draws the consequence at once: when people reach that state, neither faith nor righteous deeds will benefit them. The reflection on 16:33 says more about their coming.",
+            "bn": "প্রথমটি হলো, তাদের কাছে ফেরেশতারা আসবে। তাবারীর বর্ণনায় মুজাহিদ, কাতাদা ও সুদ্দী তিনজনই বলেন, এ মৃত্যুর সময়ের কথা। ইবন জুরাইজ বলেন, ফেরেশতারা তখন প্রাণ নিয়ে নেয়। মুয়াসসার তাদের পরিচয় দেয়: মৃত্যুর ফেরেশতা ও তাঁর সহযোগীরা। বাগাভী 'বলা হয়' কথাটি দিয়ে যোগ করেন, তারা আসবে আযাব নিয়ে। সাদী সঙ্গে সঙ্গে ফলটা জানিয়ে দেন: মানুষ সেই অবস্থায় পৌঁছে গেলে ঈমানও কাজে আসে না, নেক আমলও না। তাদের আসার কথা আরও বিস্তারে আছে ১৬:৩৩ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Ma'arif al-Qur'an sees in each death a small version of the closing this verse describes. The door of repentance shuts for everyone together when that sign comes, and for each person at his own death. It cites 4:18, where repentance is not for those who go on doing evil until death arrives and they say, now I repent. That makes the first arrival the nearest of the three. Another generation may see the great sign. The angels will come in mine.",
+            "bn": "মাআরিফুল কুরআন প্রত্যেক মৃত্যুতে এ আয়াতের সেই দরজা বন্ধ হওয়ারই ছোট এক রূপ দেখে। সেই নিদর্শন এলে তওবার দরজা বন্ধ হবে সবার জন্য একসঙ্গে। আর প্রত্যেক মানুষের জন্য তা বন্ধ হয় তার নিজের মৃত্যুতে। সে ৪:১৮ আয়াত আনে: তওবা তাদের জন্য নয়, যারা মন্দ কাজ করেই যায়, শেষে মৃত্যু এসে হাজির হলে বলে, এখন তওবা করলাম। তাই তিনটি আগমনের মধ্যে প্রথমটিই সবচেয়ে কাছের। বড় নিদর্শন হয়তো অন্য কোনো প্রজন্ম দেখবে। কিন্তু ফেরেশতারা আসবে আমার জীবনেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Your Lord Should Come",
+          "bn": "অথবা আপনার রব আসবেন"
+        },
+        "p": [
+          {
+            "en": "Second, aw ya'tiya rabbuka: or your Lord should come. Mujahid, Qatada and Ibn Jurayj, in at-Tabari, say this is on the Day of Resurrection, and Ibn Kathir says the same. At-Tabari's own wording: your Lord, O Muhammad, comes to them among His creation at the standing of the Resurrection. Al-Baghawi writes bila kayf, without asking how, to give judgement among His creation. As-Sa'di names the purpose too: to decide between the servants and repay the good and the evil.",
+            "bn": "দ্বিতীয়টি, আও ইয়াতিয়া রাব্বুকা: অথবা আপনার রব আসবেন। তাবারীর বর্ণনায় মুজাহিদ, কাতাদা ও ইবন জুরাইজ বলেন, এ কিয়ামতের দিনের কথা। ইবন কাসীরও তা-ই বলেন। তাবারীর নিজের ভাষা এমন: হে মুহাম্মাদ, কিয়ামতের ময়দানে আপনার রব তাঁর সৃষ্টির মাঝে তাদের কাছে আসবেন। বাগাভী লেখেন বিলা কাইফ, অর্থাৎ কেমন করে সে প্রশ্ন ছাড়া, সৃষ্টির মধ্যে ফয়সালা করতে। উদ্দেশ্যের কথা সাদীও বলেন: বান্দাদের মধ্যে ফয়সালা করা, আর নেককার ও গুনাহগারকে যার যার প্রতিদান দেওয়া।"
+          },
+          {
+            "en": "Al-Qurtubi gathers several readings. From Ibn Abbas (RA) and ad-Dahhak he reports: your Lord's command concerning them, by killing or something else, just as ask the town in 12:82 means its people. It is also said, he writes, that this is one of the passages whose meaning Allah alone knows. And it is said that the coming is for judgement on that Day, as in 89:22. His own note is that this coming is not movement or passing from place to place. He adds that most of the leading imams say that He comes, and do not say how, for nothing is like Him.",
+            "bn": "কুরতুবী কয়েকটি ব্যাখ্যা একত্র করেন। ইবন আব্বাস (রাঃ) ও দাহহাক থেকে তিনি আনেন: এর অর্থ তাদের ব্যাপারে আপনার রবের হুকুম, হত্যার মাধ্যমে বা অন্য কোনোভাবে। যেমন ১২:৮২ আয়াতে জনপদকে জিজ্ঞেস করুন বলতে জনপদের মানুষদের বোঝায়। তিনি লেখেন, এ-ও বলা হয় যে এটি সেসব কথার একটি, যার অর্থ শুধু আল্লাহই জানেন। আবার বলা হয়, এই আসা সেদিনের বিচারের জন্য, যেমন ৮৯:২২ আয়াতে আছে। তাঁর নিজের মন্তব্য হলো, এই আসা নড়াচড়া বা এক জায়গা থেকে আরেক জায়গায় যাওয়া নয়। তিনি যোগ করেন, শীর্ষ ইমামদের বেশির ভাগ বলেন তিনি আসেন, কিন্তু কীভাবে তা বলেন না, কারণ তাঁর মতো কিছুই নেই।"
+          },
+          {
+            "en": "As-Sa'di finds here an affirmation of Allah's coming, without likening Him to the attributes of created beings. Ma'arif al-Qur'an says human imagination cannot picture it, so a person believes what the Qur'an has stated and leaves the manner of it to Allah's knowledge. Each view stays here with its owner, and none is chosen; the reflection on 2:210 reports more. For the listener the purpose is enough: the case will be decided, and by then it cannot be prepared.",
+            "bn": "সাদী এ আয়াতে আল্লাহর আসাকে সাব্যস্ত করেন, তাঁকে সৃষ্টির গুণের সঙ্গে তুলনা না করে। মাআরিফুল কুরআন বলে, মানুষের কল্পনা এর ছবি আঁকতে পারে না। তাই কুরআন যা বলেছে মানুষ তা বিশ্বাস করে, আর কেমন করে সে জ্ঞান আল্লাহর কাছে ছেড়ে দেয়। প্রতিটি কথা এখানে যার কথা তাঁর নামেই থাকল, কোনোটিকে বেছে নেওয়া হলো না। তাফসীরকারেরা আরও যা বলেছেন, ২:২১০ আয়াতের আলোচনায় তা আছে। শ্রোতার ভাবার জন্য তাঁদের বলা উদ্দেশ্যটুকুই যথেষ্ট: ফয়সালা হবেই, আর তখন প্রস্তুতি নেওয়ার উপায় থাকবে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Which Sign Shuts the Gate",
+          "bn": "কোন নিদর্শনে দরজা বন্ধ হয়"
+        },
+        "p": [
+          {
+            "en": "Third, some of your Lord's signs. Most commentators, al-Baghawi says, take this as the rising of the sun from the west. At-Tabari has it from Ibn Mas'ud, 'Abdullah ibn 'Amr (RA), Mujahid, ad-Dahhak and others. Al-Bukhari placed a hadith of Abu Hurayra (RA) under this very verse (4635): when people see that sunrise, everyone on earth will believe, and it will be the time when belief that is new helps no soul. The reflection on 36:40 gives its wording.",
+            "bn": "তৃতীয়টি, আপনার রবের কিছু নিদর্শন। বাগাভী বলেন, বেশির ভাগ তাফসীরকারের মতে এর অর্থ পশ্চিম দিক থেকে সূর্য ওঠা। তাবারী কথাটা আনেন ইবন মাসউদ, আবদুল্লাহ ইবন আমর (রাঃ), মুজাহিদ, দাহহাক ও আরও অনেকের কাছ থেকে। বুখারী আবু হুরায়রা (রাঃ)-এর একটি হাদীস এ আয়াতের অধীনেই রেখেছেন (৪৬৩৫)। মানুষ যখন সেই সূর্যোদয় দেখবে, পৃথিবীর সবাই ঈমান আনবে, আর সেটাই সেই সময় যখন নতুন আনা ঈমান কারও কাজে আসবে না। হাদীসটির ভাষা আছে ৩৬:৪০ আয়াতের আলোচনায়।"
+          },
+          {
+            "en": "Others, at-Tabari records, said it is any one of three: that sunrise, the beast, or the release of Gog and Magog. He gives this from 'Abdullah, through al-Qasim. A hadith in Sahih Muslim (158), which al-Qurtubi brings here and the reflection on 27:82 quotes, also counts three, with the Dajjal in place of Gog and Magog. At-Tabari weighs the views and prefers the sunrise, because the reports from the Prophet ﷺ support one another on it.",
+            "bn": "তাবারী লেখেন, অন্যরা বলেছেন এ তিনটির যেকোনো একটি: সেই সূর্যোদয়, জন্তু, অথবা ইয়াজুজ-মাজুজের বের হওয়া। কথাটা তিনি আনেন কাসিমের সূত্রে আবদুল্লাহ থেকে। সহীহ মুসলিমের একটি হাদীসেও (১৫৮) তিনটির কথা আছে, তবে ইয়াজুজ-মাজুজের জায়গায় দাজ্জাল। কুরতুবী সেটি এখানে এনেছেন, আর ২৭:৮২ আয়াতের আলোচনায় তা উদ্ধৃত হয়েছে। তাবারী মতগুলো যাচাই করে সূর্যোদয়কেই বেছে নেন, কারণ এ বিষয়ে নবী ﷺ থেকে আসা বর্ণনাগুলো একে অন্যকে সমর্থন করে।"
+          },
+          {
+            "en": "At-Tirmidhi (3536), in an excerpt from the end of a long report, has Safwan ibn 'Assal (RA) tell Zirr that \"Allah, the Mighty and Sublime, has appointed a gate in the west - its width is the distance of a seventy-year journey - for repentance: it shall not be locked until the sun rises from its direction, and that is the Statement of Allah, Blessed be He and Most High, of the Ayah: The Day some of the signs of your Lord come, no soul shall be benefited by its believing.\" At-Tirmidhi grades it hasan sahih. There the words are Safwan's; al-Baghawi and al-Qurtubi bring them from the Prophet ﷺ.",
+            "bn": "তিরমিযীর (৩৫৩৬) এক দীর্ঘ বর্ণনার শুধু শেষ অংশটুকু এখানে দেওয়া হলো। সাফওয়ান ইবন আসসাল (রাঃ) যিরকে জানান: \"মহান ও পরাক্রমশালী আল্লাহ পশ্চিমে তওবার জন্য একটি দরজা রেখেছেন, যার প্রস্থ সত্তর বছরের পথ। সেদিক থেকে সূর্য না ওঠা পর্যন্ত তা বন্ধ হবে না। আর এটাই বরকতময় ও সুমহান আল্লাহর সেই বাণী: যেদিন আপনার রবের কিছু নিদর্শন আসবে, সেদিন কারও ঈমান তার কাজে আসবে না।\" (আমাদের অনুবাদ) তিরমিযী একে হাসান সহীহ বলেছেন। সেখানে কথাগুলো সাফওয়ানের। বাগাভী ও কুরতুবী তা এনেছেন নবী ﷺ থেকে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Once No One Can Refuse",
+          "bn": "যখন না বলার উপায় থাকে না"
+        },
+        "p": [
+          {
+            "en": "Why should faith be useless on a day when everyone has it? At-Tabari answers that it is a state in which no soul can hold back from acknowledging Allah, because of the terror that has come upon it. What people see removes any need to think, to look for proof, to search or to reflect. Their faith then is judged like faith at the coming of the Hour itself.",
+            "bn": "যেদিন সবাই ঈমান আনবে, সেদিনের ঈমান কেন কাজে আসবে না? তাবারীর জবাব হলো, তখন এমন আতঙ্ক নেমে আসবে যে আল্লাহকে স্বীকার না করে কোনো প্রাণ থাকতেই পারবে না। যা চোখে দেখা যাবে, তার পর আর ভাবার, দলিল খোঁজার, অনুসন্ধান করার বা শিক্ষা নেওয়ার প্রয়োজন থাকবে না। তাই সেই ঈমানের হুকুম কিয়ামত এসে যাওয়ার সময়কার ঈমানের মতোই।"
+          },
+          {
+            "en": "Al-Qurtubi passes on an explanation from the scholars. Such fright will reach the hearts that every desire in them dies down and the strength of the body goes slack. People will be like someone to whom death has come: nothing calls them to sin any more, and repentance then is turned back. Giving up a wrong that has lost its pull is a different act from giving it up while it still pulls.",
+            "bn": "কুরতুবী আলেমদের একটি ব্যাখ্যা তুলে ধরেন। অন্তরে এমন ভয় পৌঁছাবে যে নফসের সব কামনা নিভে যাবে, শরীরের শক্তিও ঢিলে হয়ে পড়বে। সবার অবস্থা হবে মৃত্যু এসে যাওয়া মানুষের মতো। কোনো কিছুই তাদের আর গুনাহের দিকে ডাকবে না, আর তখনকার তওবা ফিরিয়ে দেওয়া হবে। যে গুনাহের টান মরে গেছে তা ছাড়া আর টান থাকতে থাকতে তা ছাড়া, দুটো আলাদা কাজ।"
+          },
+          {
+            "en": "As-Sa'di puts the rule positively. Faith benefits when it is faith in the unseen and when it is the servant's own choice. Once the signs appear the matter is witnessed, and believing then is like the faith of a drowning or burning man, who lets go of what he was upon because he has seen death. He quotes 40:84 and 40:85 for this, and 40:85 has its own reflection. Nothing is wrong with the words people will say that day. What is missing is the freedom to have said something else.",
+            "bn": "সাদী নিয়মটা বলেন ইতিবাচক দিক থেকে। ঈমান তখনই উপকার করে, যখন তা গায়েবের প্রতি ঈমান আর বান্দার নিজের বেছে নেওয়া। নিদর্শন এসে গেলে ব্যাপারটা চোখে দেখা হয়ে যায়। তখনকার ঈমান ডুবন্ত বা আগুনে পোড়া মানুষের ঈমানের মতো, মৃত্যু দেখে যে নিজের আগের পথ ছেড়ে দেয়। এর পক্ষে তিনি ৪০:৮৪ ও ৪০:৮৫ আয়াত আনেন, আর ৪০:৮৫ নিয়ে আলাদা আলোচনা আছে। সেদিন মানুষ মুখে যা বলবে তাতে কোনো ভুল থাকবে না। থাকবে না শুধু অন্য কিছু বলার স্বাধীনতা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Good Earned Inside the Faith",
+          "bn": "ঈমানের ভেতরে অর্জিত নেকি"
+        },
+        "p": [
+          {
+            "en": "The verse speaks of two people. One had not believed before. The other had, but without having aw kasabat fi imaniha khayra, earned some good in that faith. At-Tabari explains the good as righteous work that confirms what a person declared when he believed. Someone who affirmed Allah and His messengers but neglected what Allah made obligatory will gain nothing from deeds he begins only after that sunrise, because of what he let slip before it. As-Suddi says these are people of the qibla.",
+            "bn": "আয়াতে দুজন মানুষের কথা আছে। একজন আগে ঈমান আনেনি। অন্যজন এনেছিল, কিন্তু আও কাসাবাত ফী ঈমানিহা খাইরা, সেই ঈমানে কোনো নেকি অর্জন করেনি। তাবারী বলেন, এই নেকি মানে সেই সৎ আমল, যা ঈমান আনার সময় মুখে বলা কথাকে সত্য প্রমাণ করে। কেউ আল্লাহ ও তাঁর রাসূলদের সত্য বলে মেনেছে, অথচ আল্লাহর ফরযগুলো অবহেলা করেছে। সেই সূর্যোদয়ের পর আমল শুরু করলে তা তার কাজে আসবে না, কারণ আগে সে সুযোগ হাতছাড়া করেছে। সুদ্দী বলেন, এরা আহলে কিবলা, অর্থাৎ কিবলামুখী মানুষ।"
+          },
+          {
+            "en": "Yet what was already there is not lost. As-Suddi and ad-Dahhak both say that whoever was already doing good, with faith, when the sign came will have his later good accepted too. As-Sa'di is the clearest: the believer who fell short cannot increase his good from then on, but the faith he had with him before benefits him, and so does whatever good he had. The verse closes a beginning. It does not wipe out what someone truly carried.",
+            "bn": "তবে আগে যা ছিল তা হারিয়ে যায় না। সুদ্দী ও দাহহাক দুজনই বলেন, নিদর্শন আসার সময় যে ঈমানের সঙ্গে আগে থেকেই নেক কাজ করছিল, তার পরের নেক কাজও কবুল হবে। সবচেয়ে স্পষ্ট করে বলেন সাদী। যে মুমিন পিছিয়ে ছিল, সে তখন আর নেকি বাড়াতে পারবে না। কিন্তু আগে থেকে যে ঈমান তার সঙ্গে ছিল, তা তার উপকারে আসবে, আর যেটুকু নেকি ছিল তা-ও। আয়াত বন্ধ করে নতুন করে শুরু করার সুযোগ। কেউ সত্যিই যা বয়ে এনেছে, তা মুছে দেয় না।"
+          },
+          {
+            "en": "What of a believer who sinned and repents only on that day? Here the reports part. Ibn Kathir says a repentance he first makes then is not accepted, and al-Baghawi says the same of the repentance of a sinner. Al-Qurtubi relays from Ibn Abbas (RA) that it is accepted from him, though not from a disbeliever, unless he was a child at the time. Both are left here as they stand. Neither gives anyone a reason to keep his repentance for that morning. The door is open now.",
+            "bn": "যে মুমিন গুনাহ করেছে আর তওবা করছে কেবল সেই দিনে, তার কী হবে? এখানে বর্ণনাগুলো দুদিকে যায়। ইবন কাসীর বলেন, তখন নতুন করে করা তওবা তার কাছ থেকে কবুল হবে না। গুনাহগারের তওবা নিয়ে বাগাভীর কথাও তা-ই। কুরতুবী ইবন আব্বাস (রাঃ) থেকে বর্ণনা করেন যে তার তওবা কবুল হবে, তবে কাফিরের হবে না, যদি না সে তখন শিশু হয়ে থাকে। দুটো কথাই এখানে যেমন আছে তেমন রইল। এর কোনোটিই কাউকে সেই সকালের জন্য তওবা জমিয়ে রাখার অজুহাত দেয় না। দরজা এখন খোলা।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Sign Left Without Its Name",
+          "bn": "নাম না বলা এক নিদর্শন"
+        },
+        "p": [
+          {
+            "en": "The verse says some of your Lord's signs, says it again, and names none. Ma'arif al-Qur'an, drawing on al-Bahr al-Muhit, finds a wisdom in that. The open wording keeps heedless people alert, so that they learn from every grave event and hurry to repent. It also suggests, because the phrase is repeated where a pronoun would have done, that the first mention and the second may not mean the same signs.",
+            "bn": "আয়াত বলে আপনার রবের কিছু নিদর্শন, কথাটা আবার বলে, কিন্তু কোনোটির নাম নেয় না। মাআরিফুল কুরআন আল-বাহরুল মুহীতের সূত্রে এর মধ্যে এক হিকমত দেখে। খোলা রাখা এ কথা গাফিল মানুষকে সজাগ রাখে। প্রতিটি গুরুতর ঘটনা থেকে তারা যেন শিক্ষা নেয়, আর তাড়াতাড়ি তওবা করে। সে আরও খেয়াল করে, যেখানে সর্বনামেই চলত সেখানে পুরো কথাটা আবার বলা হয়েছে। তাই তার ধারণা, প্রথমবারের নিদর্শন আর দ্বিতীয়বারের নিদর্শন হয়তো এক নয়।"
+          },
+          {
+            "en": "A calendar would defeat that purpose. The verse gives no date, and the narrations named above give none. Nothing in them points to an eclipse, a war or a strange season of our own time, and no reader may announce that the sign has come. In 7:187 the Prophet ﷺ is told to say that knowledge of the Hour is only with his Lord. The warning is there to make us ready, not to make us first with the news.",
+            "bn": "দিন-তারিখ জানা থাকলে সেই উদ্দেশ্যই নষ্ট হতো। আয়াত কোনো তারিখ দেয় না, উপরে যে হাদীসগুলোর কথা এসেছে সেগুলোও দেয় না। আমাদের সময়ের কোনো গ্রহণ, যুদ্ধ বা অস্বাভাবিক মৌসুমের দিকে এগুলোর কোনোটি ইশারা করে না। আর সেই নিদর্শন এসে গেছে, এমন ঘোষণা দেওয়াও পাঠকের কাজ নয়। ৭:১৮৭ আয়াতে নবী ﷺ-কে বলতে বলা হয়েছে, কিয়ামতের জ্ঞান শুধু তাঁর রবের কাছেই। এ সতর্কবাণী এসেছে আমাদের প্রস্তুত করতে, সবার আগে খবর ছড়ানোর জন্য নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Two Sides, Both Waiting",
+          "bn": "দুই পক্ষই অপেক্ষায়"
+        },
+        "p": [
+          {
+            "en": "Quli ntaziru inna muntazirun: say, wait; we too are waiting. Al-Baghawi hears it addressed to the people of Makkah, with the Prophet ﷺ and his followers waiting for the punishment to reach them. At-Tabari has both sides wait for the same arrivals, until it is known who was truthful, while the believers hope for Allah's reward for worshipping Him alone. As-Sa'di recalls that the deniers were hoping for misfortune to strike the Prophet ﷺ. You will learn, he says, which of us has more right to safety, which is the question of Ibrahim (AS) in 6:81.",
+            "bn": "কুলিনতাযিরূ ইন্না মুনতাযিরূন: বলুন, অপেক্ষা করো, আমরাও অপেক্ষায় আছি। বাগাভীর মতে কথাটা মক্কার মানুষকে বলা, আর নবী ﷺ ও তাঁর অনুসারীরা অপেক্ষা করছেন তাদের উপর আযাব আসার। তাবারীর ব্যাখ্যায় দুই পক্ষই সেই একই আগমনগুলোর অপেক্ষায়, যতক্ষণ না জানা যায় কে সত্যবাদী। মুমিনরা আশায় আছে একমাত্র আল্লাহর ইবাদতের প্রতিদানের। সাদী মনে করিয়ে দেন, অস্বীকারকারীরা নবী ﷺ-এর উপর বিপদ আসার আশায় ছিল। তিনি বলেন, তোমরা জানতে পারবে আমাদের মধ্যে কে নিরাপত্তার বেশি হকদার। ৬:৮১ আয়াতে ইবরাহীম (আঃ) এ প্রশ্নই করেছিলেন।"
+          },
+          {
+            "en": "Ibn Kathir hears a second address inside the first: a severe threat to the disbelievers, and a firm warning to whoever puts off his faith and his repentance until they no longer help. To say it plainly, the verse describes people who met the proof and refused it, and licenses nothing against any living person or community. It lets no one announce that another's time is over. Who believed in time, and what good a heart had earned, is known to Allah.",
+            "bn": "ইবন কাসীর এক কথার ভেতরে দুটি সম্বোধন শোনেন। একটি কাফিরদের প্রতি কঠিন হুমকি। অন্যটি সেই মানুষের প্রতি জোরালো সতর্কবাণী, যে ঈমান ও তওবা পিছিয়ে দেয় এমন সময় পর্যন্ত, যখন তা আর কাজে আসে না। কথাটা সোজাসুজি বলা দরকার। প্রমাণ সামনে পেয়েও যারা ফিরিয়ে দিয়েছে, আয়াত তাদের কথা বলে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতি এতে নেই। কারও সময় শেষ, এমন ঘোষণার অধিকারও কারও নেই। কে সময়মতো ঈমান এনেছে আর কোন অন্তর কী নেকি অর্জন করেছে, তা আল্লাহই জানেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Sun Keeps Its Course",
+          "bn": "সূর্য যতদিন নিজের পথে চলে"
+        },
+        "p": [
+          {
+            "en": "Two narrations al-Baghawi brings show the open side. In Sahih Muslim (2703), from Abu Hurayra (RA), Allah turns to whoever repents before that sunrise; the reflection on 7:5 gives the words. Another (2759), from Abu Musa (RA), speaks of repentance held open night and day until that same sunrise; its wording is under 28:67. The limit is real, and everything on this side of it is still open.",
+            "bn": "সতর্কবাণীর পাশে বাগাভী দুটি বর্ণনা রাখেন, যাতে এর খোলা দিকটা দেখা যায়। সহীহ মুসলিমে (২৭০৩) আবু হুরায়রা (রাঃ) থেকে এসেছে, সেই সূর্যোদয়ের আগে যে তওবা করে আল্লাহ তার তওবা কবুল করেন। ভাষাটা আছে ৭:৫ আয়াতের আলোচনায়। আবু মূসা (রাঃ) থেকে আরেকটি বর্ণনায় (২৭৫৯) আছে, সেই সূর্যোদয় পর্যন্ত তওবার সুযোগ রাতদিন খোলা থাকে। এর ভাষা আছে ২৮:৬৭ আয়াতের আলোচনায়। সীমাটা সত্যি, তবে সীমার এপাশের সবটুকু এখনো খোলা।"
+          },
+          {
+            "en": "So I can ask the verse's question of my own week. The prayer I will guard once exams are over, the money I will return after the next salary, the relative I will ring when it feels less awkward: none of these is waiting for a sign. They are waiting for me. The verse gives its good no size; it only has to be earned in faith, and before that day. I can choose one today, while something in me would still rather not.",
+            "bn": "তাই আয়াতের প্রশ্নটা নিজের সপ্তাহকেই করা যায়। পরীক্ষা শেষ হলে যে নামায ঠিকমতো পড়ব, পরের বেতন পেলে যে টাকা ফেরত দেব, অস্বস্তি একটু কমলে যে আত্মীয়কে ফোন করব: এর কোনোটিই নিদর্শনের অপেক্ষায় নেই। অপেক্ষায় আছে আমার। আয়াত যে নেকির কথা বলে, তার কোনো মাপ বেঁধে দেয়নি। শুধু চাই তা অর্জিত হোক ঈমানের ভেতরে, আর সেই দিনের আগে। আজই একটি বেছে নিতে পারি, যখন মনের একটা অংশ এখনো তা করতে চাইছে না।"
+          }
+        ]
+      }
+    ]
+  },
   "6:159": {
     "sections": [
       {
