@@ -76441,6 +76441,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Do not let fear or a rule of your own making turn Allah's gifts into losses: protect those who depend on you, and accept with thanks what He has made lawful.",
     "lessonBn": "ভয় কিংবা নিজের বানানো নিয়মের কারণে আল্লাহর নিয়ামতকে ক্ষতিতে বদলে ফেলবেন না। যারা আপনার উপর নির্ভর করে তাদের আগলে রাখুন, আর তিনি যা হালাল করেছেন তা শুকরিয়ার সঙ্গে গ্রহণ করুন।"
+  },
+  "3:12": {
+    "reflectionEn": "A warning came to people who had just watched others fall. You too will be overcome, it said, and after that comes a gathering worse than any defeat. The early reports tell of an answer that still sounds familiar: those men were beginners, and we are not like them. Someone else's ruin always seems to have a cause that leaves me out. This verse was spoken to people of its own time, and it hands me no verdict on anyone living. What it does hand me is a question about myself. The resting place at its end is a bed, and some early scholars heard in the word a bed made by one's own hands. So what am I spreading out, day after day, to lie on later?",
+    "reflectionBn": "কিছু মানুষ সবেমাত্র অন্যদের পতন দেখেছে। তাদের কাছেই পৌঁছে দেওয়া হলো এক সতর্কবার্তা: তোমরাও পরাজিত হবে, আর তারপর যে সমাবেশ, তা যেকোনো হারের চেয়ে ভয়াবহ। প্রথম যুগের বর্ণনায় তাদের যে জবাব পাওয়া যায়, তা আজও চেনা লাগে: ওরা ছিল আনাড়ি, আমরা ওদের মতো নই। অন্যের সর্বনাশের পেছনে সব সময় এমন একটা কারণ খুঁজে পাই, যা আমার বেলায় খাটে না। এ আয়াত তার নিজের সময়ের মানুষকে বলা হয়েছিল। আজকের কারও ব্যাপারে রায় দেওয়ার ভার এটি আমাকে দেয় না। দেয় নিজেকে নিয়ে একটা প্রশ্ন। আয়াতের শেষে যে ঠিকানার কথা, তা আসলে বিছানা। প্রথম যুগের কোনো কোনো আলেম শব্দটিতে শুনেছেন নিজের হাতে পাতা বিছানার কথা। তাহলে পরে শোব বলে রোজ আমি কী পেতে চলেছি?",
+    "pointsEn": [
+      "Whose fall have I explained away lately by saying, that would never happen to someone like me?",
+      "When a warning reaches me, do I first weigh what it says, or look for a weakness in the person who brought it?",
+      "What strength of mine, my experience, my savings or my good name, makes me feel that advice is for other people?",
+      "If today's habits were the bed I would one day lie on, which of them would I want to take off it tonight?",
+      "Is there someone I have quietly given up on, for whom I could ask Allah for guidance instead?"
+    ],
+    "pointsBn": [
+      "সম্প্রতি কার পতন দেখে মনে মনে বলেছি, আমার মতো মানুষের এমন কখনো হবে না?",
+      "কেউ সতর্ক করলে আমি কি আগে কথাটা ভেবে দেখি, নাকি যে বলছে তার দুর্বলতা খুঁজতে বসি?",
+      "আমার কোন শক্তি, অভিজ্ঞতা, জমানো টাকা নাকি সুনাম, আমাকে ভাবায় যে উপদেশ শুধু অন্যদের জন্য?",
+      "আজকের অভ্যাসগুলোই যদি একদিন আমার শোবার বিছানা হয়, তবে কোনটা আজ রাতেই সেখান থেকে সরিয়ে ফেলতে চাইব?",
+      "এমন কেউ কি আছে, যার ব্যাপারে আমি চুপচাপ হাল ছেড়ে দিয়েছি, অথচ তার জন্য আল্লাহর কাছে হেদায়েত চাইতে পারতাম?"
+    ],
+    "lessonEn": "When someone else's fall reaches you as a warning, do not say you are different; ask what you are preparing for yourself, and change it while you can.",
+    "lessonBn": "অন্যের পতন যখন আপনার কাছে সতর্কবার্তা হয়ে আসে, তখন বলবেন না যে আপনি আলাদা। ভেবে দেখুন নিজের জন্য কী তৈরি করছেন, আর সময় থাকতে তা বদলে নিন।"
   }
 };
 

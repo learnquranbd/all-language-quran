@@ -911,6 +911,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "3:12": {
+    "sections": [
+      {
+        "h": {
+          "en": "A Sentence to Be Delivered",
+          "bn": "পৌঁছে দেওয়ার মতো একটি কথা"
+        },
+        "p": [
+          {
+            "en": "Until now the passage has spoken about people. 3:10 and 3:11 describe those whom wealth and children will not avail, and compare them to Pharaoh's people; those two verses have their own reflection. In 3:12 the description becomes a message. Qul, say: the Prophet ﷺ is told to turn to those who disbelieve and give them the news himself. The verse is nine Arabic words long, and after the opening command it has three parts: you will be overcome, you will be gathered to Hell, and how wretched that resting place is.",
+            "bn": "এতক্ষণ কথা চলছিল কিছু মানুষকে নিয়ে। ৩:১০ ও ৩:১১ আয়াত বলেছে, সম্পদ আর সন্তান তাদের কাজে আসবে না, আর তাদের তুলনা টেনেছে ফেরাউনের লোকদের সঙ্গে। সে দুটি আয়াতের আলোচনা আলাদা। ৩:১২ আয়াতে এসে বর্ণনা হয়ে গেল বার্তা। কুল, বলুন: নবী ﷺ-কে বলা হচ্ছে কাফিরদের দিকে ফিরে খবরটা নিজেই জানিয়ে দিতে। আরবিতে আয়াতটি মাত্র ৯ শব্দের। শুরুর নির্দেশটুকুর পর এতে আছে তিনটি অংশ: তোমরা পরাজিত হবে, তোমাদের জাহান্নামের দিকে একত্র করা হবে, আর সে ঠিকানা কতই না নিকৃষ্ট।"
+          },
+          {
+            "en": "As-Sa'di hears in it both a hint to the believers of help and victory and a caution to those who disbelieve. The words weigh differently depending on who is listening. The next verse, 3:13, brings forward the day of Badr as a sign already seen, and its own reflection follows what happened there. Here the subject is the warning itself: who was first told it, how it was recited, and what its last word, al-mihad, holds.",
+            "bn": "সা'দী এতে একসঙ্গে শোনেন মুমিনদের জন্য সাহায্য ও বিজয়ের ইশারা, আর কাফিরদের জন্য সাবধানবাণী। কে শুনছে, তার উপর তাই কথাটির ভার বদলে যায়। পরের আয়াত ৩:১৩ বদরের দিনটিকে সামনে আনে এমন এক নিদর্শন হিসেবে, যা আগেই দেখা হয়ে গেছে। সেদিন কী ঘটেছিল, তা ওই আয়াতের আলোচনাতেই আছে। এখানে আমরা থাকব সতর্কবাণীটির সঙ্গে: প্রথমে কাদের বলা হয়েছিল, কীভাবে তিলাওয়াত হয়েছে, আর শেষ শব্দ আল-মিহাদ কী ধরে রেখেছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Madinah, or Makkah?",
+          "bn": "মদীনার লোক, না মক্কার?"
+        },
+        "p": [
+          {
+            "en": "The verse names no one. It says only those who disbelieve, and the commentators fill the space in different ways. At-Tabari understands the Jews of the Children of Israel whom the surah has just been answering, those who pursued the ambiguous verses in search of discord, as 3:7 describes. He rests this on the reports he cites and on 3:13, which he takes as spoken to the same people. Al-Qurtubi also says the Jews are meant, in the first explanation he gives.",
+            "bn": "আয়াত কারও নাম নেয়নি। শুধু বলেছে, যারা কুফরী করে। এই ফাঁকা জায়গাটা তাফসীরকারেরা পূরণ করেছেন ভিন্ন ভিন্নভাবে। তাবারীর মতে এরা বনী ইসরাঈলের সেই ইহুদিরা, যাদের জবাব সূরাটি এইমাত্র দিয়ে এসেছে, যারা ফিতনার খোঁজে অস্পষ্ট আয়াতের পেছনে ছুটত, যেমনটা ৩:৭ আয়াতে বলা আছে। তাঁর ভিত্তি দুটি: তাঁর আনা বর্ণনাগুলো, আর ৩:১৩ আয়াত, যেটিকে তিনি একই লোকদের উদ্দেশে বলা কথা বলে ধরেন। কুরতুবীও তাঁর প্রথম ব্যাখ্যায় বলেন, উদ্দেশ্য ইহুদিরা।"
+          },
+          {
+            "en": "Muqatil, whom al-Baghawi quotes first, looks the other way. The verse means the idolaters of Makkah: say to them that they will be overcome on the day of Badr and gathered to Hell in the Hereafter. Al-Baghawi then gives the Jews as the view of others and does not choose. Ibn Kathir's opening gloss is the widest, say, O Muhammad, to the disbelievers, though the report he goes on to cite concerns the Jews of Madinah. Al-Muyassar joins them: disbelievers among the Jews and others, who made light of the victory at Badr.",
+            "bn": "বাগাভী সবার আগে যাঁর কথা আনেন, সেই মুকাতিল তাকান অন্য দিকে। তাঁর মতে উদ্দেশ্য মক্কার মুশরিকরা: তাদের বলে দিন, বদরের দিন তারা হারবে, আর আখিরাতে তাদের জাহান্নামের দিকে একত্র করা হবে। এরপর বাগাভী অন্যদের মত হিসেবে ইহুদিদের কথা বলেন, কোনোটি বেছে নেন না। ইবন কাসীরের শুরুর ব্যাখ্যাটি সবচেয়ে খোলা: হে মুহাম্মদ, কাফিরদের বলুন। তবে এরপর তিনি যে বর্ণনা আনেন, তা মদীনার ইহুদিদের নিয়ে। মুয়াসসার সবাইকে মিলিয়ে নেয়: ইহুদি ও অন্যদের মধ্যকার সেই কাফিররা, যারা বদরের বিজয়কে তুচ্ছ করেছিল।"
+          },
+          {
+            "en": "The answer also moves the verse in time. On Muqatil's view it came before Badr and foretold it. On the account of Ibn Ishaq it came after Badr, when that battle could be pointed to. A third line, which al-Qurtubi and al-Baghawi trace through Abu Salih to Ibn 'Abbas (RA), places it after the Muslims' losses at Uhud. So one sentence is heard before a victory, after it, and after a defeat. The commentaries read here do not reconcile the three, and neither does this reflection.",
+            "bn": "কাদের বলা হলো, তার উত্তর বদলালে আয়াতের সময়টাও বদলে যায়। মুকাতিলের মতে এটি এসেছে বদরের আগে, বদরেরই আগাম খবর হয়ে। ইবন ইসহাকের বর্ণনায় এসেছে বদরের পরে, যখন সে যুদ্ধকে আঙুল তুলে দেখানো যায়। তৃতীয় ধারাটি কুরতুবী ও বাগাভী আবু সালিহ হয়ে ইবন আব্বাস (রাঃ) পর্যন্ত নিয়ে যান, আর তাতে আয়াতটি আসে উহুদে মুসলিমদের ক্ষতির পরে। একই বাক্য, তোমরা পরাজিত হবে, তাই শোনা যায় এক বিজয়ের আগে, এক বিজয়ের পরে, আবার এক বিপর্যয়েরও পরে। এখানে দেখা তাফসীরগুলো এই তিনটিকে মেলায়নি, আমরাও মেলাচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Warning in the Marketplace",
+          "bn": "বাজারে দাঁড়িয়ে এক সতর্কবাণী"
+        },
+        "p": [
+          {
+            "en": "The best-known occasion comes through Ibn Ishaq, and at-Tabari, al-Baghawi, al-Qurtubi and Ibn Kathir all carry it. Its gist is this. After Badr the Prophet ﷺ returned to Madinah and gathered the Jews in the market of Banu Qaynuqa'. He called them to accept Islam before something like what had struck Quraysh should strike them. They answered that he should not be misled by having killed some men of Quraysh who were raw and knew nothing of fighting; had he fought them, he would have learned who they were. Then the verse came down.",
+            "bn": "সবচেয়ে পরিচিত শানে নুযূলটি আসে ইবন ইসহাকের মাধ্যমে। তাবারী, বাগাভী, কুরতুবী ও ইবন কাসীর সবাই এটি এনেছেন। সারকথা এই। বদরের পর নবী ﷺ মদীনায় ফিরে বনু কাইনুকার বাজারে ইহুদিদের একত্র করলেন। কুরাইশের উপর যা নেমে এসেছে, তেমন কিছু তাদের উপর আসার আগেই তিনি তাদের ইসলাম গ্রহণের ডাক দিলেন। তারা জবাব দিল, কুরাইশের কিছু আনাড়ি লোককে মেরে তিনি যেন ধোঁকায় না পড়েন, ওরা তো লড়াই করতেই জানত না। তাদের সঙ্গে লড়লে তিনি টের পেতেন তারা কারা। এরপর আয়াতটি নাযিল হয়।"
+          },
+          {
+            "en": "How strong is the report? Abu Dawud includes it in his Sunan (3001), from Ibn 'Abbas (RA) through Ibn Ishaq, and gives no grading. At-Tabari has it by the same road, and also from 'Asim ibn 'Umar ibn Qatada, with no Companion named. He adds a shorter report from 'Ikrima, in which one man, Finhas, says that Quraysh do not fight well. None of the commentaries read here grades any of these. Al-Baghawi also relays from al-Kalbi that some of the Jews of Madinah wanted to follow the Prophet ﷺ after Badr, then decided to wait, and doubted after Uhud.",
+            "bn": "বর্ণনাটি কতটা মজবুত? আবু দাউদ তাঁর সুনানে (৩০০১) এটি এনেছেন ইবন ইসহাকের সূত্রে ইবন আব্বাস (রাঃ) থেকে, আর মান সম্পর্কে কিছু বলেননি। তাবারী একই পথে এটি আনেন। আবার আনেন আসিম ইবন উমর ইবন কাতাদা থেকে, যেখানে কোনো সাহাবীর নাম নেই। ইকরিমা থেকে তিনি ছোট আরেকটি বর্ণনাও যোগ করেন। সেখানে ফিনহাস নামের একজন বলে, কুরাইশ ভালো লড়তে জানে না। এখানে দেখা তাফসীরগুলোর কোনোটিই এসব বর্ণনার মান জানায়নি। বাগাভী কালবী থেকে আরও আনেন, মদীনার কিছু ইহুদি বদরের পর নবী ﷺ-কে অনুসরণ করতে চেয়েছিল, পরে অপেক্ষার সিদ্ধান্ত নেয়, আর উহুদের পর সন্দেহে পড়ে যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "You Will, or They Will",
+          "bn": "সামনে বলা, না আড়ালে?"
+        },
+        "p": [
+          {
+            "en": "The reciters differ over two letters here, and both recitations are established. Al-Baghawi says Hamza and al-Kisa'i read with ya', sa-yughlabuna wa-yuhsharuna, they will be overcome and gathered, while the others read with ta', sa-tughlabuna wa-tuhsharuna, you will be. At-Tabari describes the same split by region: the ta' is the reading of most in the Hijaz and Basra and of some Kufans, and the ya' that of a group of the Kufans. One letter decides whether the warned are being faced or spoken about.",
+            "bn": "এখানে দুটি হরফ নিয়ে কারীদের পাঠ আলাদা, আর দুটি কিরাআতই প্রতিষ্ঠিত। বাগাভী বলেন, হামযা ও কিসাঈ পড়েন ইয়া দিয়ে, সাইউগলাবূনা ওয়া ইউহশারূন: তারা পরাজিত হবে, তাদের একত্র করা হবে। বাকিরা পড়েন তা দিয়ে, সাতুগলাবূনা ওয়া তুহশারূন: তোমরা পরাজিত হবে, তোমাদের একত্র করা হবে। তাবারী একই ভাগটা দেখান অঞ্চল ধরে: তা দিয়ে পড়েন হিজায ও বসরার অধিকাংশ কারী আর কিছু কুফাবাসী, আর ইয়া দিয়ে পড়েন কুফার একদল কারী। যাদের সতর্ক করা হচ্ছে, কথাটা তাদের মুখের উপর বলা, নাকি তাদের সম্পর্কে বলা, একটি হরফেই তা ঠিক হয়ে যায়।"
+          },
+          {
+            "en": "At-Tabari explains how both can carry one meaning. Arabic allows, I said to the people, you are overcome, and equally, I told them that they are overcome. But he notes that some who read ya' meant something else: say to the Jews that the idolaters of the Arabs will be overcome. Then two groups are in view, one hearing the news and another whom it concerns. Al-Qurtubi attaches that sense to the Uhud report: some had rejoiced at what befell the Muslims, and were told that Quraysh would be overcome all the same.",
+            "bn": "দুই পাঠে কীভাবে একই অর্থ থাকতে পারে, তাবারী তা বুঝিয়ে দেন। আরবিতে বলা যায়, আমি লোকদের বললাম, তোমরা পরাজিত। আবার এভাবেও বলা যায়, আমি তাদের বললাম যে তারা পরাজিত। তবে তিনি জানান, যাঁরা ইয়া দিয়ে পড়েন তাঁদের কেউ কেউ অন্য অর্থ নিয়েছেন: ইহুদিদের বলুন, আরবের মুশরিকরা পরাজিত হবে। তখন সামনে আসে দুটি দল। একদল খবরটা শুনছে, আরেক দল খবরের বিষয়। কুরতুবী এই অর্থকে জোড়েন উহুদের বর্ণনার সঙ্গে: মুসলিমদের বিপদে কেউ কেউ খুশি হয়েছিল, আর তাদের জানিয়ে দেওয়া হলো, কুরাইশ তবু হারবেই।"
+          },
+          {
+            "en": "At-Tabari himself prefers the ta'. His first reason is the company the word keeps: 3:13 goes straight on with there has been a sign for you, and it is more fitting, he says, to join address to address than to news about someone absent. His second is the set of reports about the market. Preferring one reading is his judgement as a commentator; it does not put the other out of the Qur'an. Whichever is recited, the Prophet's ﷺ part is the same single word, qul.",
+            "bn": "তাবারীর নিজের পছন্দ তা দিয়ে পড়া। প্রথম কারণ, শব্দটির প্রতিবেশী। ৩:১৩ আয়াত সঙ্গে সঙ্গেই বলছে, তোমাদের জন্য নিদর্শন ছিল। তাঁর কথায়, সরাসরি সম্বোধনের পাশে সম্বোধনই বেশি মানায়, অনুপস্থিত কারও খবর নয়। দ্বিতীয় কারণ বাজারের সেই বর্ণনাগুলো। এক পাঠকে এগিয়ে রাখা তাফসীরকার হিসেবে তাঁর বিবেচনা, তাতে অন্য পাঠটি কুরআনের বাইরে চলে যায় না। যে পাঠেই পড়া হোক, নবী ﷺ-এর দায়িত্ব ওই একটি শব্দেই: কুল, বলুন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Overcome, Then Gathered",
+          "bn": "আগে পরাজয়, তারপর সমাবেশ"
+        },
+        "p": [
+          {
+            "en": "Two verbs carry the warning, and the commentators place them apart. Ibn Kathir: you will be overcome, in this world; you will be gathered, on the Day of Resurrection. Al-Baghawi and al-Qurtubi explain the first as being defeated and place the second in the Hereafter. At-Tabari fills in the second: you will be collected and brought to Hell. Between them al-Muyassar sets a further step, that those addressed would die upon disbelief. The gathering, on that reading, is tied to how a life ends and not to the losing of a battle.",
+            "bn": "সতর্কবাণীটি দাঁড়িয়ে আছে দুটি ক্রিয়ার উপর, আর তাফসীরকারেরা একেকটিকে একেক জগতে রাখেন। ইবন কাসীর বলেন, পরাজিত হবে দুনিয়ায়, একত্র করা হবে কিয়ামতের দিন। বাগাভী ও কুরতুবী প্রথমটির অর্থ করেন হেরে যাওয়া, আর দ্বিতীয়টিকে রাখেন আখিরাতে। দ্বিতীয়টি তাবারী খুলে বলেন: তোমাদের জড়ো করে জাহান্নামের দিকে আনা হবে। মুয়াসসার মাঝখানে আরেকটি ধাপ বসায়, যাদের বলা হচ্ছে তারা কুফরীর উপরেই মারা যাবে। এভাবে পড়লে সেই সমাবেশের সম্পর্ক যুদ্ধে হারার সঙ্গে নয়, জীবন কীভাবে শেষ হলো তার সঙ্গে।"
+          },
+          {
+            "en": "The same two verbs stand together in one other verse, 8:36. There people spend their wealth to turn others from Allah's way, then it becomes a regret to them, then they are overcome, and those who disbelieve are gathered to Hell. Its reflection follows the money. Side by side, the verses share an order: the loss that can be seen comes first, and the one that cannot be seen yet comes after. In both verses the verbs are passive, and neither says who will do the overcoming. 3:13 supplies that: Allah supports with His help whom He wills.",
+            "bn": "এ দুটি ক্রিয়া একসঙ্গে আছে আর একটি আয়াতে, ৮:৩৬। সেখানে কিছু লোক আল্লাহর পথ থেকে মানুষকে ফেরাতে সম্পদ ঢালে, সেই সম্পদ তাদের আফসোস হয়ে দাঁড়ায়, তারপর তারা পরাজিত হয়, আর কাফিরদের জাহান্নামের দিকে একত্র করা হয়। সেই সম্পদের কথা ওই আয়াতের আলোচনায় আছে। পাশাপাশি রাখলে দুই আয়াতে একই ক্রম চোখে পড়ে: যে ক্ষতি দেখা যায় তা আগে, যা এখনো দেখা যায় না তা পরে। কে পরাজিত করবেন, দুই জায়গার কোথাও ক্রিয়াতে তা বলা নেই। ৩:১৩ সেটা জানিয়ে দেয়: আল্লাহ যাকে ইচ্ছা নিজের সাহায্য দিয়ে শক্তি জোগান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What They Smoothed for Themselves",
+          "bn": "যা বিছিয়েছে নিজেদের জন্য"
+        },
+        "p": [
+          {
+            "en": "Wa bi'sa al-mihad, and how wretched is the resting place. At-Tabari says al-mihad is a bed: wretched is the bed of Hell to which you will be gathered. Al-Baghawi and al-Muyassar say bed as well. Then at-Tabari gives Mujahid's explanation, which shifts the weight from the place to the people: wretched is what they spread out for themselves. Al-Qurtubi keeps both. That Hell is meant is the plain sense of the verse, he says, and on Mujahid's view it is as if the meaning were, wretched is the deed that led them there.",
+            "bn": "ওয়া বি'সাল মিহাদ, আর কতই না নিকৃষ্ট সে বিছানা। তাবারীর মতে আল-মিহাদ মানে বিছানা: যে জাহান্নামের দিকে তোমাদের একত্র করা হবে, বিছানা হিসেবে তা কত নিকৃষ্ট। বাগাভী ও মুয়াসসারও বলেন বিছানা। এরপর তাবারী আনেন মুজাহিদের ব্যাখ্যা, যা নজর ফেরায় জায়গা থেকে মানুষের দিকে: নিজেদের জন্য তারা যা পেতেছে, তা কত নিকৃষ্ট। কুরতুবী দুটোই রাখেন। তাঁর কথায়, আয়াতের বাহ্যিক অর্থ জাহান্নামই। আর মুজাহিদের মত নিলে অর্থ যেন দাঁড়ায়, যে কাজ তাদের সেখানে নিয়ে গেছে, সেটাই কত নিকৃষ্ট।"
+          },
+          {
+            "en": "As-Sa'di speaks in the same way: this is what they prepared for themselves, so wretched is their resting place and wretched their recompense. The reflections on 2:206 and 13:18 follow the word further. What Mujahid's phrase opens is its opposite. In 30:44, those who do good are, by the same root, smoothing a place li-anfusihim, for themselves. One root, one phrase, for themselves, and two very different beds. The comparison is this reflection's own, and it gives a reader something to act on tonight.",
+            "bn": "সা'দীও একই সুরে বলেন: এ তো তারা নিজেদের জন্য নিজেরাই তৈরি করেছে, তাই নিকৃষ্ট তাদের বিছানা, নিকৃষ্ট তাদের প্রতিফল। শব্দটির আরও কথা আছে ২:২০৬ ও ১৩:১৮ আয়াতের আলোচনায়। মুজাহিদের কথা আমাদের নিয়ে যায় এর উল্টো ছবিটির কাছেও। ৩০:৪৪ আয়াতে একই ধাতুর ক্রিয়ায় বলা হয়েছে, যারা নেক আমল করে তারা জায়গা বিছিয়ে রাখছে লিআনফুসিহিম, নিজেদেরই জন্য। ধাতু এক, 'নিজেদের জন্য' কথাটাও এক, অথচ বিছানা দুটি একেবারে আলাদা। এই তুলনা আমাদের নিজেদের। পাঠক এতে এমন কিছু পান, যা নিয়ে আজ রাতেই কাজ শুরু করা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Every Disbeliever, Everywhere",
+          "bn": "সব যুগের সবার কথা নয়"
+        },
+        "p": [
+          {
+            "en": "A reader may object that many who disbelieve are never overcome by anyone. Ma'arif al-Qur'an raises this doubt and answers it: the disbelievers meant are the idolaters and Jews of that particular time, and the verse does not speak of disbelievers universally. As-Sa'di's horizon is wider. It happened as Allah had told, he says, and Allah will go on helping His believing servants until the Day of Resurrection. One keeps the warning with the people who first heard it; the other sees in it a pattern of Allah's help.",
+            "bn": "পাঠকের মনে খটকা লাগতে পারে: কুফরী করে এমন অনেকেই তো কারও কাছে কখনো হারে না। মাআরিফুল কুরআন নিজেই এই সন্দেহ তুলে জবাব দেয়: এখানে উদ্দেশ্য সেই বিশেষ সময়ের মুশরিক ও ইহুদিরা, দুনিয়ার সব কাফির নয়। সা'দীর দৃষ্টি আরও দূরে যায়। তিনি বলেন, আল্লাহ যেমন জানিয়েছিলেন তেমনই ঘটেছে, আর কিয়ামত পর্যন্ত আল্লাহ তাঁর মুমিন বান্দাদের সাহায্য করে যাবেন। একজন সতর্কবাণীটিকে রাখেন তার প্রথম শ্রোতাদের কাছে, অন্যজন এতে দেখেন আল্লাহর সাহায্যের এক ধারা।"
+          },
+          {
+            "en": "This must be said plainly. The verse describes what the text describes, a warning the Prophet ﷺ was told to deliver to people of his own day. It licenses nothing against any living person or community, neither Jews nor anyone else of another faith or of none. It is not a threat for us to repeat to a neighbour, nor a verdict on where anyone living will end. The reflection on 7:167 tells how the Prophet ﷺ stood up for a passing funeral, and what he said when told that the dead man was a Jew.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত তা-ই বর্ণনা করে, যা তার পাঠে আছে: এক সতর্কবাণী, যা নবী ﷺ-কে তাঁর নিজের যুগের মানুষের কাছে পৌঁছে দিতে বলা হয়েছিল। আজকের কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে এটি কিছুরই অনুমতি দেয় না, ইহুদি হোক, অন্য ধর্মের কেউ হোক বা কোনো ধর্মই না মানুক। প্রতিবেশীকে শোনানোর হুমকি এটি নয়, জীবিত কারও শেষ ঠিকানার রায়ও নয়। পাশ দিয়ে এক জানাজা যেতে দেখে নবী ﷺ উঠে দাঁড়িয়েছিলেন। মৃত মানুষটি ইহুদি, এ কথা শুনে তিনি কী বলেছিলেন, তা আছে ৭:১৬৭ আয়াতের আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Same Opening, an Open Door",
+          "bn": "একই শুরু, কিন্তু দরজা খোলা"
+        },
+        "p": [
+          {
+            "en": "Qul lilladhina kafaru, say to those who disbelieve: in the whole Qur'an only one other verse contains these words, 8:38, and at-Tabari brings it into his discussion here. There the message is that if they stop, what has already passed will be forgiven them. One message tells where a road leads, and the other says that it can still be left. That verse has its own reflection; what matters here is that the Prophet ﷺ was not told only to warn.",
+            "bn": "কুল লিল্লাযীনা কাফারূ, যারা কুফরী করে তাদের বলুন: গোটা কুরআনে এই কথাগুলো আছে আর একটিমাত্র আয়াতে, ৮:৩৮। তাবারীও এখানকার আলোচনায় আয়াতটি টেনে আনেন। সেখানে বার্তা হলো, তারা থামলে আগে যা হয়ে গেছে তা মাফ করে দেওয়া হবে। এক বার্তা জানায় পথটা কোথায় গিয়ে ঠেকে, অন্য বার্তা জানায় পথটা এখনো ছেড়ে আসা যায়। সে আয়াতের আলোচনা আলাদা। এখানে মনে রাখার কথা এটুকুই, নবী ﷺ-কে শুধু সতর্ক করতে বলা হয়নি।"
+          },
+          {
+            "en": "His own practice shows it. No commentary read here attaches a graded hadith to this verse. A general one, not tied to it, is in Sahih al-Bukhari (2937 and 4392), from Abu Hurayra (RA). Tufayl ibn 'Amr (RA) said that his tribe, Daws, had disobeyed and refused, and asked the Prophet ﷺ to pray against them. He prayed instead that Allah guide them and bring them. The reflection on 6:35 quotes it. Refusal was not, for him, the end of hoping for a people.",
+            "bn": "তাঁর নিজের আচরণেই তা দেখা যায়। এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে মান জানিয়ে কোনো হাদীস আনেনি। সাধারণ একটি হাদীস আছে সহীহ বুখারীতে (২৯৩৭ ও ৪৩৯২), আবু হুরাইরা (রাঃ) থেকে, তবে তা এ আয়াতের সঙ্গে বাঁধা নয়। তুফাইল ইবন আমর (রাঃ) জানালেন, তাঁর গোত্র দাউস নাফরমানি করেছে, মানতে চায়নি। তিনি তাদের বিরুদ্ধে দোয়া করতে বললেন। নবী ﷺ উল্টো দোয়া করলেন, আল্লাহ যেন তাদের হেদায়েত দেন আর নিয়ে আসেন। পুরো কথাটা আছে ৬:৩৫ আয়াতের আলোচনায়। কেউ মুখ ফেরালেই তাদের নিয়ে তাঁর আশা ফুরিয়ে যেত না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "They Were Beginners, We Are Not",
+          "bn": "ওরা আনাড়ি ছিল, আমরা নই"
+        },
+        "p": [
+          {
+            "en": "Go back to the answer in the market, as the report gives it. The warning was, look at what happened to them. The reply was, they did not know how to fight, and we do. It is a very human reply. A colleague is ruined by debt and we say he was careless. A marriage breaks and we say they were never suited. Each time we find the difference that keeps the lesson away from us. Sometimes the difference is real, and still it is not protection.",
+            "bn": "বাজারের সেই জবাবটিতে ফিরে যাই, বর্ণনায় যেমন আছে। সতর্কবাণী ছিল: দেখো, ওদের কী হলো। জবাব এলো: ওরা লড়তে জানত না, আমরা জানি। এ জবাব খুবই মানুষসুলভ। সহকর্মী দেনায় ডুবলে আমরা বলি, সে বেহিসাবি ছিল। কারও সংসার ভাঙলে বলি, ওদের তো কখনো বনতই না। প্রতিবারই এমন একটা তফাত খুঁজে নিই, যাতে শিক্ষাটা আমাদের গায়ে না লাগে। কখনো তফাতটা সত্যিই থাকে। তবু তফাত থাকা মানেই বেঁচে যাওয়া নয়।"
+          },
+          {
+            "en": "So take the verse as a mirror before taking it as news of others. When a warning comes, leave the messenger's manner and the other person's faults aside for a moment, and ask what in it is true of me. Then look at the bed. Pick one thing you are laying down daily, a resentment, a dishonest habit, a prayer put off, and take it away while it can still be taken away. Put one good deed in its place. That place is ours to prepare, and by Allah's mercy we are still preparing it.",
+            "bn": "তাই অন্যের খবর হিসেবে নেওয়ার আগে আয়াতটিকে আয়না হিসেবে নিন। কেউ সতর্ক করলে তার বলার ধরন আর অন্যের দোষ একটু সরিয়ে রাখুন। ভাবুন, কথাটার কতটুকু আমার বেলায় সত্যি। তারপর তাকান বিছানাটার দিকে। রোজ যা পেতে চলেছেন, তার একটা বেছে নিন: পুষে রাখা রাগ, কোনো অসৎ অভ্যাস, পিছিয়ে দেওয়া নামাজ। সরানোর সুযোগ থাকতে থাকতেই সেটা সরিয়ে দিন, আর সেখানে রাখুন একটা নেক আমল। ওই জায়গা তৈরির ভার আমাদেরই। আর আল্লাহর রহমতে সে কাজের সময় এখনো ফুরায়নি।"
+          }
+        ]
+      }
+    ]
+  },
   "3:13": {
     "sections": [
       {
