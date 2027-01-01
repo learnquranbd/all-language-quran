@@ -7699,6 +7699,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "11:77": {
+    "sections": [
+      {
+        "h": {
+          "en": "Same Messengers, Second Host",
+          "bn": "একই দূত, আরেক মেজবান"
+        },
+        "p": [
+          {
+            "en": "At 11:69 the surah said that Our messengers came to Ibrahim with good tidings. Here it says: and when Our messengers came to Lut. The envoys are the same and so is the verb, ja'at rusuluna, but this time no good tidings are named at the door. Between the two arrivals stands Ibrahim's plea over this very people, which belongs to 11:74 and 11:76. Ibn Kathir opens his note at that join: the angels told Ibrahim (AS) of the ruin that was coming, parted from him, and came on to Lut (AS).",
+            "bn": "১১:৬৯ আয়াতে সূরা বলেছিল, আমার দূতেরা সুসংবাদ নিয়ে ইবরাহীমের কাছে এসেছিল। এখানে বলছে, আর যখন আমার দূতেরা লূতের কাছে এল। দূত একই, ক্রিয়াও একই, জাআত রুসুলুনা। তবে এবার দরজায় কোনো সুসংবাদের কথা নেই। দুই আগমনের মাঝখানে আছে এই কওমকে নিয়েই ইবরাহীমের আর্জি, যার আলোচনা ১১:৭৪ ও ১১:৭৬ আয়াতে। ইবন কাসীর ঠিক এই জোড়ের জায়গা থেকেই শুরু করেন: ফেরেশতারা ইবরাহীম (আঃ)-কে আসন্ন ধ্বংসের খবর দিলেন, তাঁর কাছ থেকে বিদায় নিলেন, তারপর এলেন লূত (আঃ)-এর কাছে।"
+          },
+          {
+            "en": "Set the two hosts side by side (the comparison is ours). In 11:70 Ibrahim feels a fear of his visitors, and they settle it at once. In 11:77 Lut is troubled on his visitors' account, and nobody settles it; the relief waits until 11:81. The verse runs to thirteen Arabic words. One clause brings the messengers to him, two tell what happened inside him, and the last lets him speak. None of the commentaries read here gives the verse an occasion of revelation.",
+            "bn": "দুই মেজবানকে পাশাপাশি রাখুন (তুলনাটা আমাদের)। ১১:৭০ আয়াতে ইবরাহীম মেহমানদের দিক থেকেই ভয় পান, আর তাঁরা সঙ্গে সঙ্গে সে ভয় দূর করে দেন। ১১:৭৭ আয়াতে লূত উদ্বিগ্ন হন মেহমানদের কথা ভেবে, কিন্তু সে উদ্বেগ কেউ দূর করে না। স্বস্তি আসে সেই ১১:৮১ আয়াতে। আয়াতটিতে আরবি শব্দ তেরোটি। একটি বাক্যাংশে দূতেরা তাঁর কাছে আসেন, দুটিতে বলা হয় তাঁর ভেতরে কী হলো, আর শেষটিতে তিনি কথা বলেন। এখানে পড়া কোনো তাফসীরই এ আয়াতের নাযিলের কোনো উপলক্ষ দেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Grieved by Their Coming",
+          "bn": "তাঁদের আসায় মন ভারী"
+        },
+        "p": [
+          {
+            "en": "Si'a bihim. At-Tabari explains that their coming grieved him, and that the verb is built on the pattern fu'ila from su', what is bad or painful. Al-Baghawi says Lut was saddened by their arrival, and sets the verb beside its opposite: people say su'tuhu fa-si'a, I grieved him and he was grieved, just as they say sarartuhu fa-surra, I gladdened him and he was glad. As-Sa'di puts it as their coming being hard on him, and al-Muyassar says it troubled and distressed him. The form is passive: the grief is something that came over him.",
+            "bn": "সীআ বিহিম। তাবারী বলেন, তাঁদের আসা তাঁকে কষ্ট দিয়েছিল। ক্রিয়াটি ফুইলা ছাঁচে গড়া, এসেছে সূ' থেকে, যার অর্থ মন্দ বা কষ্টের কিছু। বাগাভীর কথায়, তাঁদের আসায় লূত দুঃখ পেলেন। শব্দটিকে তিনি রাখেন তার বিপরীতের পাশে: লোকে বলে সু'তুহু ফা-সীআ, আমি তাকে কষ্ট দিলাম আর সে কষ্ট পেল, যেমন বলে সারারতুহু ফা-সুররা, আমি তাকে খুশি করলাম আর সে খুশি হলো। সা'দী বলেন, তাঁদের আসা তাঁর জন্য কঠিন হয়ে দাঁড়াল। মুয়াসসার বলে, এতে তিনি কষ্ট পেলেন, দুশ্চিন্তায় পড়লেন। ক্রিয়ার রূপটাই জানায়, কষ্টটা তাঁর উপর এসে পড়েছিল।"
+          },
+          {
+            "en": "A gloss from Ibn Abbas (RA), which at-Tabari cites among his supports, divides the two clauses differently: he thought ill of his people, and was straitened over his guests. Each clause carries the same small word, bihim, by them or over them. At-Tabari's own wording, like al-Qurtubi's, ties both to the visitors' coming; this gloss turns the first towards the townspeople and keeps only the second for the guests. On neither reading does any fault fall on the visitors. The article on 29:33 has similar words from Qatada.",
+            "bn": "ইবন আব্বাস (রাঃ)-এর একটি ব্যাখ্যা তাবারী নিজের কথার সমর্থনে আনেন, তবে তাতে দুই বাক্যাংশের ভাগটা অন্যরকম: নিজের কওম সম্পর্কে তাঁর ধারণা খারাপ হলো, আর মেহমানদের নিয়ে তাঁর মন সংকুচিত হলো। দুই বাক্যাংশেই আছে একই ছোট শব্দ, বিহিম, অর্থাৎ তাদের কারণে বা তাদের নিয়ে। তাবারীর নিজের ভাষায়, কুরতুবীর ভাষাতেও, দুটোই মেহমানদের আসার সঙ্গে যুক্ত। এই ব্যাখ্যা প্রথমটিকে ফেরায় জনপদের লোকদের দিকে, মেহমানদের জন্য রাখে শুধু দ্বিতীয়টি। কোনো পাঠেই মেহমানদের উপর দোষ পড়ে না। ২৯:৩৩ আয়াতের প্রবন্ধে কাতাদার কাছাকাছি কথা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "When the Room Inside Shrinks",
+          "bn": "ভেতরের জায়গা যখন কমে আসে"
+        },
+        "p": [
+          {
+            "en": "Wa daqa bihim dhar'an: word for word, and he was narrow over them in dhar'. What grew narrow? At-Tabari says his self, out of grief at their coming. Al-Baghawi glosses dhar' as the heart. Al-Qurtubi says his chest, and then, with the words it is said, his capacity and strength. He also explains the picture behind that last sense, a loaded camel's shortened stride, which the article on 29:33 tells in full. Chest, heart, self or strength, each answer describes a man with less room inside than the moment demands.",
+            "bn": "ওয়া দাকা বিহিম যার'আন: শব্দ ধরে বললে, তাঁদের নিয়ে তাঁর যার' সংকীর্ণ হয়ে গেল। সংকীর্ণ হলো কী? তাবারী বলেন তাঁর মন, তাঁদের আসার দুশ্চিন্তায়। বাগাভী যার'-এর অর্থ করেন অন্তর। কুরতুবী বলেন তাঁর বুক, তারপর 'বলা হয়' কথাটি জুড়ে আনেন তাঁর সাধ্য ও শক্তি। শেষ অর্থটির পেছনের ছবিও তিনি বুঝিয়ে দেন, বোঝার ভারে উটের কদম ছোট হয়ে আসা। ২৯:৩৩ আয়াতের প্রবন্ধে তা বিস্তারিত আছে। বুক, অন্তর, মন বা শক্তি, যেটাই ধরা হোক, ছবিটা এমন একজন মানুষের, মুহূর্তের দাবির তুলনায় যাঁর ভেতরে জায়গা কম।"
+          },
+          {
+            "en": "Al-Baghawi adds when people use the expression: a man's dhar' is narrow over something when he has fallen into a hateful situation he has no power to get out of. That fits a host who can see what may follow and cannot prevent it. The Qur'an speaks of such tightness elsewhere without blame. In 15:97 Allah tells His Messenger ﷺ that He knows his breast is straitened by what they say, and in 26:13 Musa (AS) says of himself, my breast tightens. To feel hemmed in is part of what messengers carried.",
+            "bn": "কথাটা লোকে কখন বলে, বাগাভী তা-ও জানিয়ে দেন। মানুষ যখন এমন অপছন্দের অবস্থায় পড়ে যা থেকে বেরোনোর সাধ্য তার নেই, তখন বলা হয় তার যার' সংকীর্ণ হয়েছে। যে মেজবান দেখতে পাচ্ছেন কী ঘটতে পারে, অথচ ঠেকাতে পারছেন না, তাঁর সঙ্গে কথাটা মেলে। এমন সংকোচনের কথা কুরআন অন্যত্রও বলে, দোষ না ধরেই। ১৫:৯৭ আয়াতে আল্লাহ তাঁর রাসূল ﷺ-কে বলেন, তাদের কথায় আপনার বুক সংকুচিত হয়, তা তিনি জানেন। ২৬:১৩ আয়াতে মূসা (আঃ) নিজের কথাই বলেন, আমার বুক সংকুচিত হয়ে আসে। দমবন্ধ লাগার এই ভারও রাসূলগণ বয়েছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Afraid for Them, Not of Them",
+          "bn": "ভয় তাঁদের জন্য, তাঁদেরকে নয়"
+        },
+        "p": [
+          {
+            "en": "Why such distress? At-Tabari lays the reasons out in order. When their coming grieved him, Lut did not know that they were messengers of Allah. He knew what his people practised, he feared for the visitors, and he knew he would need to defend his guests. That, at-Tabari says, is why he called the day what he called it. Al-Muyassar gives much the same account in one line. Al-Baghawi's verb is ashfaqa, he was anxious for them, and as-Sa'di says he knew that his people would not leave them alone.",
+            "bn": "এত কষ্ট কেন? তাবারী কারণগুলো পরপর সাজিয়ে দেন। তাঁদের আসায় লূত যখন কষ্ট পেলেন, তখন তিনি জানতেন না যে তাঁরা আল্লাহর দূত। নিজের কওম কী করে বেড়ায়, তা জানতেন। তাই মেহমানদের জন্য ভয় পেলেন, আর বুঝলেন তাঁদের রক্ষায় তাঁকে দাঁড়াতে হবে। তাবারী বলেন, দিনটাকে তিনি যা বলেছেন, তা এ কারণেই। মুয়াসসার প্রায় একই কথা বলে এক বাক্যে। বাগাভীর ক্রিয়াটি আশফাকা, তাঁদের জন্য তিনি শঙ্কিত হলেন। সা'দী বলেন, তিনি জানতেন তাঁর কওম তাঁদের ছেড়ে দেবে না।"
+          },
+          {
+            "en": "At-Tabari also carries Ibn Ishaq, who words the fear as a host's: that his people would disgrace him over his guest. Lut (AS) makes that very plea aloud in 11:78. Put these notes together and one thing stands out. In none of the commentaries read here is the distress explained as fear for his own safety. Even the fear of disgrace is about what might be done to a guest. Worry usually circles around the self; the worry described here has gone out to somebody else.",
+            "bn": "তাবারী ইবন ইসহাকের কথাও আনেন। তাঁর ভাষায় ভয়টা একজন মেজবানের: মেহমানের ব্যাপারে কওম তাঁকে অপমান করবে। ১১:৭৮ আয়াতে লূত (আঃ) মুখ ফুটে ঠিক এ আবেদনই করেন। সব কথা একসঙ্গে রাখলে একটা জিনিস চোখে পড়ে। এখানে পড়া কোনো তাফসীরেই এই কষ্টকে নিজের নিরাপত্তার ভয় বলে ব্যাখ্যা করা হয়নি। অপমানের ভয়টাও আসলে মেহমানের কী হতে পারে, তা নিয়েই। দুশ্চিন্তা সাধারণত নিজেকে ঘিরেই ঘোরে। এখানকার দুশ্চিন্তা বেরিয়ে গেছে অন্যের খোঁজে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Why He Could Not Refuse",
+          "bn": "কেন ফিরিয়ে দিতে পারেননি"
+        },
+        "p": [
+          {
+            "en": "Could he not simply have turned them away? Ibn Kathir says he feared that if he did not take them in, one of his people would, and harm would reach them. Ma'arif al-Qur'an, in its note on 11:74 to 11:77, sees the bind from the other side. To back out of entertaining guests would not befit a prophet, yet if he took them in, he might fail to defend them. A closed door would not have made the strangers safe. It would only have moved the danger out of his sight.",
+            "bn": "তিনি কি তাঁদের সোজা ফিরিয়ে দিতে পারতেন না? ইবন কাসীর বলেন, তাঁর ভয় ছিল, তিনি মেহমান না করলে কওমেরই কেউ তাঁদের নিয়ে যাবে, আর তাঁদের ক্ষতি হবে। মাআরিফুল কুরআন ১১:৭৪ থেকে ১১:৭৭ আয়াতের আলোচনায় সংকটটা দেখে অন্য দিক থেকে। মেহমানদারি থেকে পিছিয়ে যাওয়া একজন নবীর মর্যাদার সঙ্গে মানায় না, আবার ঘরে তুললে হয়তো তাঁদের রক্ষা করতে পারবেন না। দরজা বন্ধ করলে অচেনা মানুষগুলো নিরাপদ হতেন না। বিপদটা শুধু তাঁর চোখের আড়ালে সরে যেত।"
+          },
+          {
+            "en": "Ibn Kathir also passes on a report from Qatada about the walk home. The visitors found Lut on land of his and asked to be his guests. He was shy of them, so he went on ahead, and on the way he spoke of how bad the town was, like a man hinting that they should turn back. At-Tabari has a similar account through Qatada from Hudhayfa (RA). It is a report about the scene, not a saying of the Prophet ﷺ. Taken as told, it shows a host who neither shut them out nor hid the danger.",
+            "bn": "ঘরে ফেরার পথটুকু নিয়ে কাতাদার একটি বর্ণনাও ইবন কাসীর আনেন। মেহমানরা লূতকে পেলেন তাঁর নিজের এক জমিতে, আর তাঁর মেহমান হতে চাইলেন। তাঁদের সামনে তিনি সংকোচ বোধ করলেন, তাই আগে আগে হাঁটলেন। পথে জানালেন জনপদটা কত খারাপ, যেন ইশারায় বলছেন ফিরে যেতে। তাবারীতে কাতাদার সূত্রে হুযাইফা (রাঃ) থেকে কাছাকাছি একটি বিবরণ আছে। এটি ঘটনার বর্ণনা, নবী ﷺ-এর বাণী নয়। যেমন বলা হয়েছে তেমন ধরলে এখানে এমন এক মেজবানকে দেখা যায়, যিনি মেহমানদের ফিরিয়েও দেননি, বিপদের কথা লুকানওনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Day Bound Tight",
+          "bn": "কষে বাঁধা একটা দিন"
+        },
+        "p": [
+          {
+            "en": "Then he speaks: hadha yawmun 'asib, this is a trying day. At-Tabari explains it as a day whose evil is severe and whose trial is great, and he carries the plain gloss severe from Ibn Abbas (RA), Mujahid and Qatada. Ibn Ishaq says a day of trial and hardship; as-Sa'di, severe and constricting. Ibn Kathir reports from Ibn Abbas and others that its trial was severe, and gives the reason: Lut knew he would be defending his guests, and that this would be hard on him.",
+            "bn": "তারপর তিনি কথা বলেন: হাযা ইয়াওমুন আসীব, আজ বড় কঠিন দিন। তাবারী এর ব্যাখ্যা করেন এমন দিন, যার অনিষ্ট তীব্র আর পরীক্ষা বিরাট। সোজা অর্থ 'কঠিন' তিনি আনেন ইবন আব্বাস (রাঃ), মুজাহিদ ও কাতাদা থেকে। ইবন ইসহাক বলেন, বিপদ ও কষ্টের দিন। সা'দী বলেন, কঠিন ও দমবন্ধ করা। ইবন কাসীর ইবন আব্বাস ও অন্যদের থেকে আনেন, দিনটির পরীক্ষা ছিল কঠিন। কারণও বলেন: লূত জানতেন, মেহমানদের রক্ষায় তাঁকে দাঁড়াতে হবে, আর সেটা তাঁর জন্য কষ্টের হবে।"
+          },
+          {
+            "en": "The word has a picture inside it. Al-Baghawi says it is as if evil and trial had been bound around the day, that is, tied fast. Al-Qurtubi describes a hateful day in which evil has gathered, and lists relatives of the word: 'usbah and 'isabah, people united in one word, and a man's 'asabah, those who stand with him by descent. In the Qur'an this root appears five times. Four are 'usbah, a band of people, as in 12:8 and 28:76; 'asib comes only here.",
+            "bn": "শব্দটির ভেতরে একটা ছবি আছে। বাগাভী বলেন, যেন অনিষ্ট আর বিপদ দিনটিকে ঘিরে বেঁধে ফেলা হয়েছে, মানে শক্ত করে কষা। কুরতুবী বলেন অপছন্দের এমন দিনের কথা, যেখানে অনিষ্ট এসে জড়ো হয়েছে। শব্দটির আত্মীয়দেরও তিনি তুলে ধরেন: উসবাহ ও ইসাবাহ, এক কথায় জোট বাঁধা মানুষ, আর কারও আসাবাহ, বংশের সূত্রে যারা তার পাশে থাকে। কুরআনে এ ধাতু এসেছে পাঁচবার। চারটিই উসবাহ, অর্থাৎ একদল মানুষ, যেমন ১২:৮ ও ২৮:৭৬ আয়াতে। আসীব এসেছে শুধু এখানে।"
+          },
+          {
+            "en": "At-Tabari and al-Qurtubi both cite a line of verse for it, by a poet they do not name: \"A hard day that binds the brave, as a strong man binds the tall salam trees\" (our translation). Lut's own sentence is only three words long in Arabic. It names the day and stops there. It does not reproach the visitors for coming, and it does not complain of Allah. What he said to the town, and what he wished for when it would not listen, belong to 11:78 and 11:80.",
+            "bn": "তাবারী ও কুরতুবী দুজনেই এর জন্য কবিতার একটি চরণ আনেন, কবির নাম বলেন না: \"কঠিন এক দিন, যা বীরদেরও বেঁধে ফেলে, যেমন শক্তিমান লোক বাঁধে লম্বা লম্বা সালাম গাছ\" (আমাদের অনুবাদ)। লূতের নিজের কথাটি আরবিতে মাত্র তিনটি শব্দের। তাতে দিনটার নাম আছে, আর কিছু নেই। কেন এলে, এমন অনুযোগ মেহমানদের প্রতি নেই। আল্লাহর বিরুদ্ধে নালিশও নেই। জনপদকে তিনি কী বলেছিলেন, আর তারা না শুনলে কী চেয়েছিলেন, সে আলোচনা ১১:৭৮ ও ১১:৮০ আয়াতের।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Verse Does Not Describe",
+          "bn": "যে বিবরণ আয়াতে নেই"
+        },
+        "p": [
+          {
+            "en": "The verse calls the visitors rusuluna, Our messengers, and says nothing about how they looked. The description comes from the commentators: Ibn Kathir, al-Baghawi, as-Sa'di and Ma'arif al-Qur'an all say that the angels came in the form of handsome young men. Ibn Kathir adds that this was a trial from Allah, to whom belong the wisdom and the conclusive proof. The verse itself keeps to one fact, whose messengers they were, and the reader learns it in the third word, while Lut (AS) still does not know.",
+            "bn": "আয়াত মেহমানদের বলে রুসুলুনা, আমার দূতেরা। তাঁরা দেখতে কেমন ছিলেন, সে কথা বলে না। বিবরণটা তাফসীরকারদের। ইবন কাসীর, বাগাভী, সা'দী ও মাআরিফুল কুরআন সবাই বলেন, ফেরেশতারা এসেছিলেন সুদর্শন যুবকের রূপে। ইবন কাসীর যোগ করেন, এ ছিল আল্লাহর পক্ষ থেকে পরীক্ষা, আর হিকমত ও চূড়ান্ত প্রমাণ তাঁরই। আয়াত নিজে ধরে রাখে একটাই তথ্য, তাঁরা কার দূত। পাঠক তা জেনে যান তৃতীয় শব্দেই, অথচ লূত (আঃ) তখনো জানেন না।"
+          },
+          {
+            "en": "Nor does the verse say where they met. Ibn Kathir records both answers, each as something said: on land of his, or at home. Al-Baghawi adds another, that he was gathering firewood. In as-Suddi's account in at-Tabari, a daughter of Lut drawing water met them first, and told them to wait because she feared for them; al-Qurtubi speaks of two daughters. Some of these reports also mention a testimony awaited from Lut about his town, which is only named here. They differ, and the verse does not depend on any of them.",
+            "bn": "দেখাটা কোথায় হয়েছিল, আয়াত তা-ও বলে না। ইবন কাসীর দুটি উত্তরই আনেন, দুটিই 'বলা হয়' বলে: তাঁর এক জমিতে, অথবা ঘরে। বাগাভী আরেকটি যোগ করেন, তিনি তখন কাঠ কুড়াচ্ছিলেন। তাবারীতে সুদ্দীর বিবরণে আছে, লূতের এক মেয়ে পানি নিতে এসে প্রথম তাঁদের দেখেন, আর তাঁদের জন্য ভয় পেয়ে অপেক্ষা করতে বলেন। কুরতুবী বলেন দুই মেয়ের কথা। কোনো কোনো বর্ণনায় জনপদ সম্পর্কে লূতের এক সাক্ষ্যের অপেক্ষার কথাও আছে, এখানে শুধু তার উল্লেখ রইল। বর্ণনাগুলো এক রকম নয়, আর আয়াতটি এর কোনোটির উপর নির্ভর করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Guarding, Not Condemning",
+          "bn": "আগলে রাখা, দোষী করা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes one day in the life of a prophet and the danger that one past people posed to his guests. It licenses nothing against any living person or community: no insult, no suspicion and no harm. What came to that town was Allah's judgement, told in its own place at 11:82, and no reader is handed a share in it. The figure this verse holds up for imitation is a man at his door, anxious that nobody under his care should be hurt.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি একজন নবীর জীবনের একটা দিনের কথা বলে, আর বলে অতীতের এক কওমের দিক থেকে তাঁর মেহমানদের উপর আসা বিপদের কথা। জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না: অপমান নয়, সন্দেহ নয়, ক্ষতিও নয়। ওই জনপদের উপর যা এসেছিল তা আল্লাহর ফয়সালা, তার আলোচনা ১১:৮২ আয়াতে, আর তাতে কোনো পাঠকের হাতে কোনো ভাগ তুলে দেওয়া হয়নি। অনুসরণের জন্য আয়াত সামনে রাখে দরজায় দাঁড়ানো একজন মানুষকে, যাঁর চিন্তা একটাই, তাঁর জিম্মায় থাকা কারও যেন ক্ষতি না হয়।"
+          },
+          {
+            "en": "None of the commentaries read here attaches a saying of the Prophet ﷺ to this verse. A general one, spoken about Muslims and not about this story, runs in the same direction. Al-Bukhari (2442) records from 'Abdullah ibn 'Umar (RA) that a Muslim does not wrong his brother or abandon him to someone who would; the article on 49:10 quotes it in full. Lut (AS) did not yet know who his visitors were, and he was already unwilling to leave them to those who would wrong them.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে নবী ﷺ-এর কোনো বাণী যুক্ত করেনি। তবে মুসলিমদের সম্পর্কে একটি সাধারণ বাণী আছে, এ কাহিনি নিয়ে নয়, যার সুর একই। বুখারী (২৪৪২) আবদুল্লাহ ইবন উমার (রাঃ) থেকে বর্ণনা করেন, মুসলিম তার ভাইয়ের উপর জুলুম করে না, জুলুম করবে এমন কারও হাতে তাকে ছেড়েও দেয় না। পুরো কথাটি আছে ৪৯:১০ আয়াতের প্রবন্ধে। লূত (আঃ) তখনো জানতেন না তাঁর মেহমান কারা, অথচ যারা জুলুম করবে তাদের হাতে তাঁদের ছেড়ে দিতে তিনি তখনই নারাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Carrying a Hard Day Well",
+          "bn": "কঠিন দিনটা যেভাবে বইব"
+        },
+        "p": [
+          {
+            "en": "Two things stand together in this verse, and we often keep them apart. Lut (AS) was heavy-hearted, and he stayed responsible for the people in front of him. Distress did not make him a lesser servant of Allah, and saying that the day was hard was not a lapse. Many of us know the same pressure in smaller forms: a frightened relative who needs a bed, a colleague being mocked, a child whose trouble is bigger than our means. We may say that it is hard. The person who came to us should not have to feel that they are the hardship.",
+            "bn": "আয়াতে দুটি জিনিস পাশাপাশি আছে, যা আমরা প্রায়ই আলাদা করে ফেলি। লূত (আঃ)-এর মন ভারী ছিল, আবার সামনের মানুষগুলোর দায়ও তিনি ছাড়েননি। কষ্ট পাওয়ায় আল্লাহর বান্দা হিসেবে তিনি খাটো হননি, দিনটাকে কঠিন বলাও কোনো ত্রুটি ছিল না। এ চাপ ছোট আকারে আমাদের অনেকেরই চেনা: ভয় পাওয়া কোনো আত্মীয়ের রাত কাটানোর জায়গা দরকার, কোনো সহকর্মীকে নিয়ে হাসাহাসি হচ্ছে, সন্তানের সমস্যা আমাদের সামর্থ্যের চেয়ে বড়। কঠিন লাগছে, এ কথা আমরা বলতে পারি। কিন্তু যে আমাদের কাছে এল, তার যেন মনে না হয় কষ্টটা সে নিজেই।"
+          },
+          {
+            "en": "For such a day there is a general supplication, not tied to this verse. Al-Bukhari (6369) records from Anas bin Malik (RA) that the Prophet ﷺ used to say: \"O Allah! I seek refuge with You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from being heavily in debt and from being overpowered by (other) men.\" It asks for shelter from the weight within and from the force of people without. Lut's own relief was nearer than he knew; 11:81 tells how his guests answered him.",
+            "bn": "এমন দিনের জন্য একটি সাধারণ দোয়া আছে, এ আয়াতের সঙ্গে যুক্ত নয়। বুখারী (৬৩৬৯) আনাস ইবন মালিক (রাঃ) থেকে বর্ণনা করেন, নবী ﷺ বলতেন: \"হে আল্লাহ! আমি আপনার কাছে আশ্রয় চাই দুশ্চিন্তা ও দুঃখ থেকে, অক্ষমতা ও অলসতা থেকে, কাপুরুষতা ও কৃপণতা থেকে, ঋণের ভার থেকে আর মানুষের দাপট থেকে।\" ভেতরের ভার আর বাইরের মানুষের চাপ, দুটো থেকেই এখানে আশ্রয় চাওয়া হয়। লূতের স্বস্তি ছিল তাঁর জানার চেয়েও কাছে। মেহমানরা তাঁকে কী জবাব দিলেন, তা আছে ১১:৮১ আয়াতে।"
+          }
+        ]
+      }
+    ]
+  },
   "11:78": {
     "sections": [
       {

@@ -74003,6 +74003,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Look closely at the signs Allah has left and take their warning to yourself first; never use a sharp eye to pass sentence on what another person hides.",
     "lessonBn": "আল্লাহর রেখে যাওয়া নিদর্শনগুলো মন দিয়ে দেখুন, সতর্কবার্তাটা আগে নিজের জন্য নিন; তীক্ষ্ণ চোখ দিয়ে কখনো অন্যের গোপন বিষয়ে রায় দেবেন না।"
+  },
+  "11:77": {
+    "reflectionEn": "Strangers reach a man's door, and his heart sinks. Not because he dislikes guests, and not because he is afraid of them. He is afraid for them, because he knows the town they have walked into. The verse lets us see all of it: the grief, the tightness inside, and then one short sentence said aloud, this is a trying day. He blames the day, not the people standing before him. I know days like that, when someone's safety or dignity rests on me and I am not sure I am strong enough. A prophet felt that weight and named it honestly. Feeling it is no failure. What matters is which way my heart turns while it is heavy: towards those who need me, or away from them.",
+    "reflectionBn": "অচেনা কজন মানুষ দরজায় এসে দাঁড়ালেন, আর তাঁর মনটা ভারী হয়ে গেল। মেহমান অপছন্দ বলে নয়, মেহমানদের ভয় পান বলেও নয়। তাঁর ভয় মেহমানদেরই জন্য, কারণ তাঁরা কোন জনপদে পা রেখেছেন, তা তিনি জানেন। আয়াত সবটাই দেখতে দেয়: মনের কষ্ট, ভেতরের দমবন্ধ ভাব, তারপর মুখ ফুটে বলা ছোট্ট একটা কথা, আজ বড় কঠিন দিন। দোষটা তিনি দিনের ঘাড়ে দেন, সামনে দাঁড়ানো মানুষগুলোর ঘাড়ে নয়। এমন দিন আমারও আসে। কারও নিরাপত্তা বা সম্মান আমার উপর এসে পড়ে, অথচ শক্তিতে কুলাবে কি না জানি না। একজন নবীও সে ভার টের পেয়েছেন, আর সোজাসুজি তা বলেছেন। ভার লাগাটা ব্যর্থতা নয়। আসল কথা হলো, মন যখন ভারী, তখন তা কোন দিকে ফেরে: যাদের আমাকে দরকার তাদের দিকে, নাকি তাদের থেকে দূরে?",
+    "pointsEn": [
+      "When someone's need lands on me at a bad moment, do I let them feel like the problem, or do I keep the blame on the day?",
+      "Whose safety or dignity am I more worried about this week: my own, or that of someone who depends on me?",
+      "Can I say honestly that a day is hard, without complaining against Allah and without wounding anyone?",
+      "Is there someone I quietly sent away because helping looked risky, and do I know what happened to them afterwards?",
+      "Would a stranger be safer for having met me, in my home, my workplace or my street?"
+    ],
+    "pointsBn": [
+      "খারাপ সময়ে কারও প্রয়োজন আমার সামনে এসে পড়লে আমি কি তাকে বোঝা মনে করাই, নাকি দোষটা দিনের উপরই রাখি?",
+      "এ সপ্তাহে কার নিরাপত্তা বা সম্মান নিয়ে আমার চিন্তা বেশি: নিজের, নাকি আমার উপর ভরসা করে থাকা কারও?",
+      "আল্লাহর বিরুদ্ধে অভিযোগ না করে, কাউকে কষ্টও না দিয়ে, আমি কি সহজভাবে বলতে পারি যে দিনটা কঠিন যাচ্ছে?",
+      "সাহায্য করা ঝুঁকির মনে হওয়ায় কাউকে কি আমি চুপচাপ ফিরিয়ে দিয়েছি? তারপর তার কী হলো, সে খবর কি রেখেছি?",
+      "আমার ঘরে, কাজের জায়গায় বা পাড়ায় আমার দেখা পেলে একজন অচেনা মানুষ কি আগের চেয়ে নিরাপদ হয়?"
+    ],
+    "lessonEn": "Feeling the weight of a hard day is no failure. Say so honestly, and let your worry go to the people who need your protection, not turn you away from them.",
+    "lessonBn": "কঠিন দিনের ভার টের পাওয়া ব্যর্থতা নয়। সহজভাবে তা বলুন, আর আপনার দুশ্চিন্তা যেন যাদের আগলে রাখা দরকার তাদেরই জন্য হয়, তাদের থেকে মুখ ফেরানোর কারণ না হয়।"
   }
 };
 
