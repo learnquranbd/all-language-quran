@@ -23611,6 +23611,166 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:225": {
+    "sections": [
+      {
+        "h": {
+          "en": "One Verb, Denied Then Affirmed",
+          "bn": "একই ক্রিয়া, না আর হ্যাঁ"
+        },
+        "p": [
+          {
+            "en": "La yu'akhidhukumu-llahu bi-l-laghwi fi aymanikum: Allah does not take you to task for the laghw, the idle part, in your oaths. Wa-lakin yu'akhidhukum bima kasabat qulubukum: but He takes you to task for what your hearts have earned. The same verb stands in both halves, first denied and then affirmed. Between the two runs a line, drawn where nobody else can see it. Then the verse closes with two names: Forgiving, Forbearing.",
+            "bn": "লা ইউআখিযুকুমুল্লাহু বিল্লাগবি ফী আইমানিকুম: তোমাদের কসমের মধ্যে যা লাগব, যা অনর্থক, তার জন্য আল্লাহ তোমাদের পাকড়াও করেন না। ওয়ালাকিন ইউআখিযুকুম বিমা কাসাবাত কুলূবুকুম: তবে পাকড়াও করেন তার জন্য, যা তোমাদের অন্তর কামাই করেছে। দুই অংশেই এক ক্রিয়া, প্রথমে 'না', পরে 'হ্যাঁ'। এ দুয়ের মাঝখানে একটা দাগ টানা আছে, এমন জায়গায়, যা আর কারও চোখে পড়ে না। শেষে আসে দুটি নাম: ক্ষমাশীল, সহনশীল।"
+          },
+          {
+            "en": "The verse before it forbids using Allah's name as an excuse for leaving good undone (2:224). At-Tabari reads the two together: do not make Him your argument for refusing to do good, for He does not take you to task for what your tongues let slip, only for what you resolved on and meant. A sister verse, 5:89, opens with the same words and goes on to say how a broken oath is made good; that belongs to its own reflection. The question here comes earlier. Which oaths count against a person at all?",
+            "bn": "এর আগের আয়াত আল্লাহর নামকে ভালো কাজ না করার অজুহাত বানাতে নিষেধ করে (২:২২৪)। তাবারী আয়াত দুটি মিলিয়ে পড়েন: ভালো কাজে 'না' বলার যুক্তি হিসেবে তাঁকে দাঁড় করিও না। তোমাদের জিভ ফসকে যা বেরোয়, তার জন্য তিনি পাকড়াও করেন না, করেন শুধু তার জন্য, যা তোমরা সংকল্প করে মন থেকে বলেছ। একই কথা দিয়ে শুরু হয় ৫:৮৯, তারপর সেখানে আসে ভাঙা কসম শোধরানোর উপায়। সে আলোচনা ওই আয়াতের লেখায়। এখানকার প্রশ্নটা তারও আগের: কোন কসম আদৌ মানুষের বিপক্ষে গোনা হয়?"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Talk That Carries No Weight",
+          "bn": "যে কথার ওজন নেই"
+        },
+        "p": [
+          {
+            "en": "Al-Baghawi defines laghw as every cast-off piece of speech that is not taken into account. Al-Qurtubi gives three shades: to say what the conversation does not need, or what has no good in it, or that whose sin is cancelled. At-Tabari is sterner. Among the Arabs, he says, it is any speech that is blameworthy and any act that has no meaning and is shunned. He cites 28:55 and 25:72, where believers turn away from laghw or pass it by with dignity.",
+            "bn": "বাগাভীর সংজ্ঞায় লাগব মানে ফেলে দেওয়া যে কোনো কথা, যা হিসাবে ধরা হয় না। কুরতুবী তিনটি অর্থ দেন: আলাপে যার দরকার নেই তা বলা, যাতে কোনো ভালো নেই তা বলা, কিংবা এমন কথা যার গুনাহ বাতিল করে দেওয়া হয়। তাবারীর সুর আরও কড়া। তাঁর মতে আরবদের ভাষায় লাগব হলো নিন্দনীয় যে কোনো কথা, আর এমন যে কোনো কাজ যা অর্থহীন ও বর্জনীয়। তিনি ২৮:৫৫ আর ২৫:৭২ আনেন। সেখানে মুমিনরা লাগব থেকে মুখ ফিরিয়ে নেয়, কিংবা সম্মান বাঁচিয়ে পাশ কাটিয়ে যায়।"
+          },
+          {
+            "en": "So the word is no compliment. The verse does not call a careless oath good. In at-Tabari's summing up, people who swear like this have still said something ugly with their tongues; but their hearts did not aim at sin in it, so nothing is required of them now and no punishment waits later. The word's wider uses are treated at 19:62 and 25:72. But when is an oath laghw? At-Tabari sorts the early answers into eight groups.",
+            "bn": "শব্দটা তাই প্রশংসার নয়। বেখেয়ালে করা কসমকে আয়াতটি ভালো বলছে না। তাবারীর সারকথা হলো, এভাবে যারা কসম করে, তাদের মুখ থেকে একটা মন্দ কথাই বেরিয়েছে। কিন্তু তাতে তাদের অন্তর গুনাহ চায়নি। তাই এখন তাদের উপর কোনো দায় নেই, পরেও কোনো শাস্তি নেই। শব্দটির আরও ব্যাপক ব্যবহার নিয়ে কথা আছে ১৯:৬২ আর ২৫:৭২ আয়াতের লেখায়। কিন্তু কসম কখন লাগব হয়? প্রথম যুগের উত্তরগুলো তাবারী আটটি দলে সাজান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Oaths Said Between Other Words",
+          "bn": "কথার ফাঁকে ফাঁকে কসম"
+        },
+        "p": [
+          {
+            "en": "The first answer is above all 'A'isha's (RA). 'Ata' tells how he went to her with 'Ubayd ibn 'Umayr, who asked her about this verse. It is a man's saying, she answered, no, by Allah, and, yes, by Allah, as long as his heart has not tied itself to it. In another report in at-Tabari she pictures people arguing over some matter and throwing such phrases at each other. Al-Bukhari, too, records from her that the verse came down about these words; the reflection on 5:89 gives his wording.",
+            "bn": "প্রথম উত্তরটি সবার আগে আয়েশা (রাঃ)-এর। আতা বলেন, তিনি উবাইদ ইবন উমাইরের সঙ্গে তাঁর কাছে গিয়েছিলেন, আর উবাইদ এ আয়াতের কথা জিজ্ঞেস করলেন। তিনি বললেন, এ হলো মানুষের মুখের কথা: না, আল্লাহর কসম, আর হ্যাঁ, আল্লাহর কসম, যতক্ষণ তার অন্তর তাতে গিঁট না দেয়। তাবারীর আরেক বর্ণনায় তিনি ছবি আঁকেন একদল মানুষের। কোনো বিষয়ে তর্ক চলছে, আর তারা একে অন্যের দিকে এমন কথা ছুড়ে দিচ্ছে। বুখারীও তাঁর থেকে বর্ণনা করেন যে আয়াতটি এসব কথা নিয়েই নাযিল হয়েছে। সেই বর্ণনার ভাষা আছে ৫:৮৯ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Mujahid hears it in the market. Two men bargain; by Allah, says one, I will not sell it to you for that, and by Allah, says the other, I will not buy it for that. Ash-Sha'bi and 'Ikrima hold this view, and al-Baghawi adds ash-Shafi'i. Abu Dawud (3254) has 'A'isha's answer as a saying of the Prophet ﷺ, and notes that others pass it on as her own words. Al-Qurtubi quotes al-Marwazi: scholars agree that this is laghw, when the speaker neither believes he is swearing nor wants to.",
+            "bn": "মুজাহিদ একে শোনেন বাজারে। দুজন দরদাম করছে। একজন বলে, আল্লাহর কসম, এ দামে তোমার কাছে বেচব না। অন্যজন বলে, আল্লাহর কসম, এ দামে কিনব না। শা'বী আর ইকরিমারও এই মত, বাগাভী এর সঙ্গে শাফিঈর নাম যোগ করেন। আয়েশা (রাঃ)-এর উত্তরটি আবু দাউদ (৩২৫৪) নবী ﷺ-এর কথা হিসেবে এনেছেন, আবার জানিয়েও দিয়েছেন যে অন্যরা একে তাঁর নিজের কথা হিসেবে বর্ণনা করেন। কুরতুবী মারওয়াযীর কথা আনেন: এটা যে লাগব, তাতে আলেমরা একমত, যখন বক্তা একে কসম বলে মনেও করে না, কসম করতেও চায় না।"
+          },
+          {
+            "en": "Ibn Kathir, who explains laghw as an oath the tongue utters out of habit, brings a harder case. Some people had only just entered Islam, and their tongues were still used to swearing by the idol al-Lat. They were told to answer the slip with la ilaha illa Allah, so that utterance would meet utterance. The hadith is in al-Bukhari, and its wording is in the reflection on 53:19. Habit explained the slip, yet the mouth was still given something better to say.",
+            "bn": "ইবন কাসীরের ব্যাখ্যায় লাগব হলো এমন কসম, যা অভ্যাসের বশে জিভে চলে আসে। তিনি এর আরও কঠিন এক উদাহরণ আনেন। কিছু মানুষ সবে ইসলামে এসেছেন, তাঁদের জিভ তখনো লাত মূর্তির নামে কসম করতে অভ্যস্ত। তাঁদের বলা হলো, এমন কথা ফসকে গেলে জবাবে বলো লা ইলাহা ইল্লাল্লাহ, যেন এক উচ্চারণের বদলে আসে আরেক উচ্চারণ। হাদীসটি বুখারীতে আছে, এর ভাষা পাবেন ৫৩:১৯ আয়াতের লেখায়। ভুলটা কেন হলো, অভ্যাস তা বুঝিয়ে দেয়। তবু মুখকে বলার মতো আরও ভালো কিছু দেওয়া হয়েছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sworn in Good Faith, Still Wrong",
+          "bn": "সৎ মনে কসম, তবু ভুল"
+        },
+        "p": [
+          {
+            "en": "The second answer is about belief. Someone swears to a thing, thinking it true, and it turns out otherwise. Abu Hurayra (RA), al-Hasan, Qatada, Ibrahim an-Nakha'i and Makhul are all reported as saying this. Mujahid's examples are homely: this house is so-and-so's, this garment is so-and-so's, and they are not. Qatada calls it a mistake and not a deliberate act, with no sin in it. In al-Qurtubi's quotation from the Muwatta', Malik says this is the best he has heard on the subject; al-Baghawi gives it as Abu Hanifa's view.",
+            "bn": "দ্বিতীয় উত্তরের কেন্দ্রে আছে মানুষের বিশ্বাস। কেউ কোনো কথা সত্য ভেবে কসম করল, পরে দেখা গেল তা নয়। আবু হুরায়রা (রাঃ), হাসান বসরী, কাতাদা, ইবরাহীম নাখাঈ আর মাকহুল থেকে এ কথা বর্ণিত। মুজাহিদের উদাহরণ ঘরোয়া: এই বাড়ি অমুকের, এই কাপড় অমুকের, অথচ আসলে তার নয়। কাতাদার ভাষায় এটা ভুল, ইচ্ছাকৃত নয়, আর এতে গুনাহও নেই। কুরতুবী মুয়াত্তা থেকে মালিকের কথা আনেন: এ বিষয়ে যা শুনেছি, তার মধ্যে এটাই সবচেয়ে ভালো। বাগাভী একে আবু হানীফার মত হিসেবেও উল্লেখ করেন।"
+          },
+          {
+            "en": "These two answers do not always belong to different people. Ibn Kathir reports both from 'A'isha, and names Ibn 'Abbas, Mujahid and 'Ikrima under each. In one report the two meet in a single sentence of hers: it is no, by Allah, and yes, by Allah, said by someone who thinks he is truthful when it is not so. As-Sa'di likewise counts both as laghw. In the first case the speaker meant no oath. In the second he did mean the oath, but he meant no lie.",
+            "bn": "এ দুই উত্তরের পেছনে সব সময় আলাদা মানুষ থাকেন না। ইবন কাসীর আয়েশা (রাঃ) থেকে দুটিই বর্ণনা করেন, আর ইবন আব্বাস (রাঃ), মুজাহিদ ও ইকরিমার নাম রাখেন দুই জায়গাতেই। এক বর্ণনায় আয়েশা (রাঃ)-এর একটি বাক্যেই দুটি মিলে যায়: এ হলো 'না, আল্লাহর কসম' আর 'হ্যাঁ, আল্লাহর কসম', যে বলছে সে নিজেকে সত্যবাদী ভাবছে, অথচ ব্যাপারটা তেমন নয়। সা'দীও দুটিকেই লাগব ধরেন। প্রথম ক্ষেত্রে বক্তা কসমই করতে চায়নি। দ্বিতীয় ক্ষেত্রে কসম করতে চেয়েছে, মিথ্যা বলতে চায়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Sworn in Anger, or Against Oneself",
+          "bn": "রাগের কসম, নিজের বিরুদ্ধে কসম"
+        },
+        "p": [
+          {
+            "en": "A third answer is anger. Ibn 'Abbas is reported as saying that laghw is to swear while you are angry, and al-Baghawi names 'Ali (RA) and Tawus for it. To Ibn 'Abbas's report al-Qurtubi adds, if it is sound from him, and he quotes Ibn al-'Arabi's rejection of the view. Sa'id ibn Jubayr's view, given at 5:89, is the oath to commit a sin, which a man is not blamed for dropping. At-Tabari objects that Sa'id also asks him for an expiation, and whoever owes that has been taken to task. Masruq and ash-Sha'bi held that no expiation is due for such an oath.",
+            "bn": "তৃতীয় উত্তর রাগ নিয়ে। ইবন আব্বাস (রাঃ) থেকে বর্ণিত, লাগব হলো রাগের মধ্যে কসম করা, বাগাভী এ মতে আলী (রাঃ) ও তাউসের নাম আনেন। ইবন আব্বাস (রাঃ)-এর বর্ণনাটির সঙ্গে কুরতুবী যোগ করেন, 'যদি তাঁর থেকে এটা সহীহ হয়', আর মতটি নাকচ করে ইবনুল আরাবী যা বলেছেন তা উদ্ধৃত করেন। সাঈদ ইবন জুবাইরের মত আছে ৫:৮৯ আয়াতের লেখায়: এ হলো গুনাহের কাজ করার কসম, যা ছেড়ে দিলে মানুষটির দোষ হয় না। তাবারীর আপত্তি, সাঈদ তো তার কাছে কাফফারাও চান, আর যার উপর কাফফারা আসে সে তো পাকড়াও হয়েই গেল। মাসরূক ও শা'বীর মতে এমন কসমে কোনো কাফফারা নেই।"
+          },
+          {
+            "en": "Zayd ibn Aslam thought of the curse a man calls down on himself: may Allah blind me if I do not do this, may He strip me of my wealth if I do not come to you tomorrow. If Allah held you to that, he says, He would leave you nothing. Al-Baghawi sets 10:11 and 17:11 beside it, on people who pray for harm as they pray for good. Ibn al-'Arabi is less easy about it. Where expiation is concerned such words are laghw, he says, but the intent behind them is real; they are disliked, and a person may perhaps be held to them.",
+            "bn": "যায়দ ইবন আসলামের মনে এসেছে সেই বদদোয়া, যা মানুষ নিজের উপর ডেকে আনে: এটা না করলে আল্লাহ আমাকে অন্ধ করে দিন, কাল তোমার কাছে না এলে আল্লাহ আমার সব সম্পদ কেড়ে নিন। তিনি বলেন, আল্লাহ এসব ধরলে তোমাদের কিছুই বাকি রাখতেন না। বাগাভী পাশে রাখেন ১০:১১ আর ১৭:১১, যেখানে মানুষ ভালো চাওয়ার মতো করেই মন্দ চেয়ে বসে। ইবনুল আরাবী ব্যাপারটাকে এত হালকা ভাবেন না। তাঁর মতে কাফফারার দিক থেকে এমন কথা লাগব, কিন্তু এর পেছনের ইচ্ছাটা সত্যিই থাকে। কথাটা অপছন্দনীয়, আর এর জন্য মানুষ হয়তো পাকড়াও হতেও পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Forgotten, Forced, or Already Settled",
+          "bn": "ভুলে যাওয়া, বাধ্য হওয়া, চুকে যাওয়া"
+        },
+        "p": [
+          {
+            "en": "More readings remain. Ibrahim an-Nakha'i is also reported as saying that it is the man who swears and then forgets. Al-Qurtubi passes on, from Ibn 'Abd al-Barr, the view that it is the oath of someone under force. Ibn al-'Arabi has no doubt that the forgotten oath is cancelled, since it went against what the man intended, and al-Qurtubi puts the forced oath beside it. Sa'id ibn Jubayr and Makhul are named for another: declaring something lawful to be forbidden to oneself.",
+            "bn": "আরও কয়েকটি মত বাকি আছে। ইবরাহীম নাখাঈ থেকে এ-ও বর্ণিত যে, এ হলো সেই মানুষ, যে কসম করে পরে ভুলে যায়। ইবন আব্দুল বার থেকে কুরতুবী একটি মত আনেন: এ হলো জোর করে আদায় করা কসম। ভুলে যাওয়া কসম যে বাতিল, তাতে ইবনুল আরাবীর কোনো সন্দেহ নেই, কারণ তা মানুষটির ইচ্ছার উল্টো দিকে গেছে। কুরতুবী জোর করে আদায় করা কসমকেও এর পাশে রাখেন। সাঈদ ইবন জুবাইর ও মাকহুলের নামে আছে আরেকটি মত: হালাল কোনো জিনিসকে নিজের জন্য হারাম বলে বসা।"
+          },
+          {
+            "en": "Ibn 'Abbas and ad-Dahhak are also reported as saying that laghw is the oath that has been expiated: once that is done it falls away. Ibn 'Atiyya, in al-Qurtubi, finds this weak, because the verse lifts the blame from laghw without any condition. Among the reports at-Tabari passes on as raised to the Prophet ﷺ, one is about archers and one about swearing in anger. He grades neither, so they are only mentioned here.",
+            "bn": "ইবন আব্বাস (রাঃ) ও দাহহাক থেকে আরও বর্ণিত, লাগব হলো সেই কসম যার কাফফারা দেওয়া হয়ে গেছে। কাফফারা দিলেই তা ঝরে পড়ে। কুরতুবীর উদ্ধৃতিতে ইবন আতিয়্যা একে দুর্বল বলেন, কারণ আয়াতটি কোনো শর্ত ছাড়াই লাগব থেকে দায় তুলে নিয়েছে। তাবারী নবী ﷺ-এর নামে যেসব বর্ণনা আনেন, তার একটি তীরন্দাজদের নিয়ে, আরেকটি রাগের কসম নিয়ে। কোনোটিরই মান তিনি বলেননি, তাই এখানে শুধু উল্লেখ করা হলো।"
+          },
+          {
+            "en": "At-Tabari's own summary takes in the slip of the tongue, the honest mistake, and the rash 'he is an idolater if he does not do it', said with no resolve to disbelieve. This article does not choose between the views. Yet many of them share something. What excuses the speaker is a thing missing inside him: the intention to swear, the knowledge that he was wrong, the memory of his word, or the freedom to refuse.",
+            "bn": "তাবারীর নিজের সারকথায় জায়গা পায় জিভের ফসকানো, সৎ মনের ভুল, আর 'এটা না করলে সে মুশরিক' ধরনের বেপরোয়া কথা, যার পেছনে কুফরের কোনো সংকল্প নেই। এ লেখা মতগুলোর কোনোটা বেছে নেয় না। তবু অনেকগুলোর মধ্যে একটা মিল আছে। বক্তা ছাড় পাচ্ছে তার ভেতরে কিছু একটা নেই বলে: কসমের ইচ্ছা নেই, কথাটা যে ভুল সে জ্ঞান নেই, নিজের কথার স্মৃতি নেই, কিংবা 'না' বলার স্বাধীনতা নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What the Heart Brought In",
+          "bn": "অন্তরের নিজের কামাই"
+        },
+        "p": [
+          {
+            "en": "Bima kasabat qulubukum: what your hearts have earned. All of them agree, at-Tabari says, that this means what the hearts did on purpose, and al-Baghawi calls the heart's earning its tying and its intention. They differ over which oath is meant. For Ibrahim it is swearing to a thing while knowing that you lie; Ibn Kathir has this from Ibn 'Abbas and Mujahid. As-Suddi says the same, and keeps the oath about a future act for 5:89. Zayd ibn Aslam takes it of words like 'he is an idolater': no one is held to them until they come from his heart.",
+            "bn": "বিমা কাসাবাত কুলূবুকুম: তোমাদের অন্তর যা কামাই করেছে। তাবারী বলেন, এর মানে অন্তর যা ইচ্ছা করে করেছে, এতে সবাই একমত। বাগাভীর ভাষায় অন্তরের কামাই হলো তার গিঁট দেওয়া আর নিয়ত। মতভেদ হলো, এখানে কোন কসমের কথা বলা হচ্ছে। ইবরাহীমের মতে, মিথ্যা জেনেও কোনো কথার উপর কসম করা। ইবন কাসীর এ কথা আনেন ইবন আব্বাস (রাঃ) ও মুজাহিদ থেকে। সুদ্দীও তা-ই বলেন, আর ভবিষ্যতের কাজ নিয়ে কসমকে রাখেন ৫:৮৯ আয়াতের জন্য। যায়দ ইবন আসলাম একে নেন 'সে মুশরিক' ধরনের কথার বেলায়: অন্তর থেকে না আসা পর্যন্ত এর জন্য কেউ পাকড়াও হয় না।"
+          },
+          {
+            "en": "At-Tabari himself finds two kinds here. One person swears that he did what he knows he did not do. If he is a believer, his case rests with Allah's will on the Day of Resurrection, to hold him to it or to pardon him out of His bounty. Another resolves on an oath about what lies ahead, and he is not held to it until he breaks it. Malik names motives for the knowing lie: to please someone, to excuse oneself to someone, or to take property by it. The false oath and its name, ghamus, are treated at 4:31.",
+            "bn": "তাবারী নিজে এখানে দুই রকম কসম দেখেন। একজন কসম করে বলে কাজটা সে করেছে, অথচ জানে যে করেনি। সে মুমিন হলে কিয়ামতের দিন তার ব্যাপারটা আল্লাহর ইচ্ছার উপর: চাইলে পাকড়াও করবেন, চাইলে নিজ অনুগ্রহে মাফ করবেন। আরেকজন সামনের কোনো কাজ নিয়ে সংকল্প করে কসম করে। সে কসম না ভাঙা পর্যন্ত তাকে ধরা হয় না। জেনেশুনে মিথ্যা কসমের পেছনে কী থাকে, মালিক তা বলেন: কাউকে খুশি করা, কারও কাছে অজুহাত দেওয়া, কিংবা সম্পদ হাতিয়ে নেওয়া। এমন মিথ্যা কসম আর তার নাম 'গামূস' নিয়ে কথা আছে ৪:৩১ আয়াতের লেখায়।"
+          },
+          {
+            "en": "As-Sa'di draws a principle from the verse: intentions count in what people say, just as they count in what they do. A sentence that sounds like an oath may weigh nothing, because no one stood behind it. And a smooth sentence that everybody believed may weigh a great deal, because the speaker knew. The reflection on 33:5 shows Ibn Kathir setting this verse beside that one, where again a mistake is not blamed and what the heart intended is.",
+            "bn": "সা'দী আয়াতটি থেকে একটা মূলনীতি বের করেন: কাজের বেলায় নিয়ত যেমন ধরা হয়, কথার বেলায়ও তেমনি। শুনতে কসমের মতো একটা বাক্যের কোনো ওজন না-ও থাকতে পারে, কারণ তার পেছনে কেউ দাঁড়িয়ে ছিল না। আবার যে মসৃণ কথাটা সবাই বিশ্বাস করেছে, তার ওজন হতে পারে অনেক, কারণ বক্তা আসল ব্যাপারটা জানত। ৩৩:৫ আয়াতের লেখায় দেখা যায়, ইবন কাসীর সে আয়াতের পাশে এ আয়াতটি রাখেন। সেখানেও ভুলের জন্য দোষ নেই, দোষ আছে অন্তর যা ইচ্ছা করেছে তাতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Pardon for Both Halves",
+          "bn": "দুই অংশের জন্যই মাফ"
+        },
+        "p": [
+          {
+            "en": "Wa-llahu ghafurun halim. At-Tabari spreads the first name over the whole verse. Allah is Forgiving of the laghw in their oaths, which He could have held against them had He willed, and Forgiving of what He does hold them to and they make good in this life, when He could have punished it in the next. He is Forbearing in not hurrying punishment on those who disobey. Al-Qurtubi says the two names suit the lifting of blame, a matter of gentleness and ease.",
+            "bn": "ওয়াল্লাহু গাফূরুন হালীম। তাবারী প্রথম নামটিকে ছড়িয়ে দেন গোটা আয়াতের উপর। কসমের লাগব আল্লাহ মাফ করেন, অথচ চাইলে তার জন্যও ধরতে পারতেন। আবার যে কসমের জন্য তিনি ধরেন আর বান্দা দুনিয়াতেই তা শুধরে নেয়, তা-ও মাফ করেন, অথচ চাইলে আখিরাতে তার শাস্তি দিতে পারতেন। আর তিনি সহনশীল, কারণ যারা নাফরমানি করে তাদের শাস্তি দিতে তিনি তাড়াহুড়া করেন না। কুরতুবী বলেন, একটু আগে যে দায় তুলে নেওয়ার কথা এল, গুণ দুটি তার সঙ্গেই মানায়, কারণ এটা কোমলতা আর প্রশস্ততার জায়গা।"
+          },
+          {
+            "en": "As-Sa'di and the Muyassar turn the names towards whoever did wrong: Forgiving to whoever repents to Him, Forbearing with whoever disobeyed Him, since He did not rush to punish. As-Sa'di adds that Allah covered him and overlooked it, though He had full power over him. So the first emphasis comforts the person whose tongue slipped. The second speaks to the person whose heart did earn something, and who still has time to turn back.",
+            "bn": "সা'দী ও মুয়াসসার নাম দুটিকে ফেরান অপরাধীর দিকে: যে তওবা করে তার জন্য তিনি ক্ষমাশীল, আর যে নাফরমানি করেছে তার বেলায় সহনশীল, কারণ শাস্তি দিতে তিনি তাড়া করেননি। সা'দী যোগ করেন, আল্লাহ তার দোষ ঢেকে রেখেছেন, এড়িয়ে গেছেন, অথচ তার উপর তাঁর পূর্ণ ক্ষমতা ছিল। প্রথম ব্যাখ্যা তাই সান্ত্বনা দেয় তাকে, যার জিভ ফসকে গেছে। দ্বিতীয়টি কথা বলে তার সঙ্গে, যার অন্তর সত্যিই কিছু কামাই করেছে, আর যার ফেরার সময় এখনো আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Cover for a Loose Tongue",
+          "bn": "লাগামহীন মুখের আড়াল নয়"
+        },
+        "p": [
+          {
+            "en": "The verse gives nobody leave to swear freely and call it laghw afterwards, for He who judges the claim knows what was meant. Nor may anyone claim to read another person's heart, and announce that an oath was a lie. And someone harmed by a false oath is not answered by being told that oaths are only talk. Whether a particular oath binds, and what it asks, is a question for a qualified scholar.",
+            "bn": "ইচ্ছেমতো কসম করে পরে তাকে লাগব বলে চালানোর অনুমতি এ আয়াত কাউকে দেয় না। দাবিটা যিনি বিচার করবেন, তিনি জানেন মনে কী ছিল। অন্যের অন্তর পড়ে ফেলার দাবিও কেউ করতে পারে না, ঘোষণা দিতে পারে না যে অমুকের কসম মিথ্যা। আর মিথ্যা কসমে যার ক্ষতি হয়েছে, 'কসম তো মুখের কথা' বললে তার জবাব হয় না। কোন কসম মানতে হবে আর তাতে কী করণীয়, সে প্রশ্ন যোগ্য আলেমের কাছে।"
+          },
+          {
+            "en": "For an ordinary day there is something simpler to do: listen. How many of my sentences lean on Allah's name because I doubt they can stand alone? The people 'A'isha described were arguing, and Mujahid's two were haggling over a price, and most of us know both scenes from the inside. This article hears in the verse a call for a tongue that is slowly brought home to the heart, until what is said and what is meant are the same thing.",
+            "bn": "রোজকার জীবনের জন্য কাজটা আরও সহজ: নিজের কথা কান পেতে শোনা। আমার কতগুলো বাক্য আল্লাহর নামে ভর দিয়ে দাঁড়ায়, কারণ আমার নিজেরই সন্দেহ সেগুলো একা দাঁড়াতে পারবে কি না? আয়েশা (রাঃ) যাদের কথা বলেছেন তারা তর্ক করছিল, মুজাহিদের দুজন দাম নিয়ে টানাটানি করছিল। দুটি দৃশ্যই আমাদের বেশির ভাগের নিজের জীবন থেকে চেনা। এ লেখার কাছে আয়াতটির ডাক এমন: জিভটা ধীরে ধীরে অন্তরের কাছে ফিরে আসুক, যতদিন না মুখের কথা আর মনের কথা এক হয়ে যায়।"
+          }
+        ]
+      }
+    ]
+  },
   "2:226": {
     "sections": [
       {

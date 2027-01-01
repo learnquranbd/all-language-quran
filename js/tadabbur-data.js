@@ -72183,6 +72183,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Length of life alone moves no one away from Allah's punishment; when you ask for more time, ask for it in order to turn back to Him and do good.",
     "lessonBn": "শুধু লম্বা আয়ু কাউকে আল্লাহর শাস্তি থেকে সরায় না। তাই সময় চাইলে চান তাঁর দিকে ফিরে আসার জন্য, আর ভালো কাজ করার জন্য।"
+  },
+  "2:225": {
+    "reflectionEn": "I swear it, I say, about the price of a shirt or the time a friend arrived, and a moment later I cannot remember having said it. Allah's name went past my lips as if it were a comma. This verse tells me He does not take me to task for the idle part of my oaths. It is a relief, and then the sentence turns: He does take me to task for what my heart has earned. So the line is not drawn where other people can hear it. It runs inside me, between what slipped out and what I meant. He is Forgiving, and He is in no hurry to punish. What have I said lately, knowing it was untrue, with His name beside it?",
+    "reflectionBn": "একটা জামার দাম নিয়ে, কিংবা বন্ধু কখন এসেছিল তা নিয়ে বলে ফেলি, আল্লাহর কসম। একটু পরে মনেও থাকে না যে বলেছি। তাঁর নাম মুখ দিয়ে এমনভাবে বেরিয়ে গেল, যেন কথার মাঝখানের একটা কমা। এ আয়াত জানায়, কসমের অনর্থক অংশের জন্য তিনি আমাকে পাকড়াও করেন না। শুনে স্বস্তি লাগে। তারপরই বাক্যটা ঘুরে যায়: অন্তর যা কামাই করেছে, তার জন্য তিনি পাকড়াও করেন। দাগটা তাহলে এমন জায়গায় টানা হয়নি, যেখানে অন্য কেউ শুনতে পায়। দাগটা আমার ভেতরে, যা ফসকে গেছে আর যা মন থেকে বলেছি, এ দুয়ের মাঝখানে। তিনি ক্ষমাশীল, শাস্তি দিতে তাঁর তাড়া নেই। ইদানীং কোন কথাটা মিথ্যা জেনেও তাঁর নাম পাশে রেখে বলেছি?",
+    "pointsEn": [
+      "If someone counted how often I say by Allah in one day, what number would surprise me?",
+      "When did I last swear to something I was sure of and turn out to be wrong, and did I go back and say so?",
+      "Is there something I said with His name beside it, knowing it was not true, that I still have to put right?",
+      "What have I wished on myself or my family in a heated moment that I would dread to see answered?",
+      "When someone else's tongue slips, do I give them the room this verse gives me?"
+    ],
+    "pointsBn": [
+      "দিনে কতবার 'আল্লাহর কসম' বলি, কেউ গুনে দিলে সংখ্যাটা শুনে কি চমকে উঠব?",
+      "শেষবার কবে পুরো নিশ্চিত হয়ে কসম করে পরে দেখেছি কথাটা ভুল? ফিরে গিয়ে কি তা বলেছি?",
+      "মিথ্যা জেনেও আল্লাহর নাম পাশে রেখে বলেছি, এমন কোন কথা এখনো শুধরে নেওয়া বাকি?",
+      "রাগের মাথায় নিজের বা পরিবারের জন্য এমন কী চেয়ে বসেছি, যা কবুল হয়ে গেলে ভয়ে কেঁপে উঠতাম?",
+      "অন্যের মুখ ফসকে কিছু বেরিয়ে গেলে, এ আয়াত আমাকে যে ছাড় দেয়, আমি কি তাকে সেটুকু দিই?"
+    ],
+    "lessonEn": "Allah does not hold a slip of the tongue against you, but He does weigh what your heart meant: so mean what you swear, and swear little.",
+    "lessonBn": "মুখ ফসকে বেরিয়ে যাওয়া কসমের জন্য আল্লাহ পাকড়াও করেন না, তবে অন্তর যা চেয়েছে তার হিসাব নেন। তাই কসম কম করুন, আর করলে মন থেকে করুন।"
   }
 };
 
