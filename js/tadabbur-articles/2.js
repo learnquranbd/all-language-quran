@@ -1695,6 +1695,170 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "2:18": {
+    "sections": [
+      {
+        "h": {
+          "en": "Three Words Between Two Scenes",
+          "bn": "দুই দৃশ্যের মাঝে তিনটি শব্দ"
+        },
+        "p": [
+          {
+            "en": "Summun bukmun 'umyun fa-hum la yarji'un: deaf, mute, blind, so they do not return. Six Arabic words stand between two pictures. Behind them is the fire that went out in 2:17; ahead is the rainstorm of 2:19. No pronoun opens the line. Al-Qurtubi supplies it, they are deaf, and takes the opening word as the predicate of a subject left unsaid. The three descriptions follow each other with no and between them, and only then comes fa, so.",
+            "bn": "সুম্মুন বুকমুন উমইউন ফাহুম লা ইয়ারজিঊন: বধির, মূক, অন্ধ, তাই তারা ফেরে না। আরবিতে মাত্র ছয়টি শব্দ, দাঁড়িয়ে আছে দুটি ছবির মাঝখানে। পেছনে ২:১৭ আয়াতের নিভে যাওয়া আগুন, সামনে ২:১৯ আয়াতের ঝড়বৃষ্টি। বাক্যের শুরুতে কোনো সর্বনাম নেই। কুরতুবী তা বসিয়ে দেন: তারা বধির। তাঁর মতে প্রথম শব্দটি এমন এক উদ্দেশ্যের বিধেয়, যা মুখে বলা হয়নি। তিনটি বর্ণনা আসে পরপর, মাঝে কোনো 'আর' নেই। তারপর ফা, অর্থাৎ 'তাই' দিয়ে বাক্যটি এগোয়।"
+          },
+          {
+            "en": "Where do the words belong? At-Tabari says they are placed later and meant earlier. He reads the darkness of 2:17 as the hypocrites' state in the Hereafter, so he joins our verse to 2:16: those who bought error at the price of guidance are deaf, mute and blind and do not return, and their likeness is that of the man with the fire, or of a downpour from the sky. Placed there, the words describe the buyers and not the man in the picture.",
+            "bn": "কথাগুলো আসলে কোন জায়গার? তাবারী বলেন, এগুলো বসেছে পরে, কিন্তু অর্থের দিক থেকে আগের। ২:১৭ আয়াতের অন্ধকারকে তিনি পড়েছেন আখেরাতে মুনাফিকদের সঙ্গে আল্লাহ যা করবেন তার খবর হিসেবে। তাই এ আয়াতকে তিনি জুড়ে দেন ২:১৬ আয়াতের সঙ্গে: হিদায়াতের দামে যারা গোমরাহি কিনেছে, তারাই বধির, মূক, অন্ধ, তারা ফেরে না। আর তাদের উদাহরণ সেই আগুন জ্বালানো লোক, অথবা আকাশ থেকে নামা প্রবল বৃষ্টি। এভাবে পড়লে বর্ণনাটা ওই ক্রেতাদের, ছবির লোকটির নয়।"
+          },
+          {
+            "en": "The abridged Ibn Kathir, which comments on 2:17 and 2:18 together, lets the words touch the picture too. The man whose fire went out could not hear or speak either, and was so blind that light would not have helped him, so he could not go back to the state he had been in. Such, it says, are the hypocrites. The two readings put the same words on different people: the buyers alone, or the man in the dark as well.",
+            "bn": "ইবন কাসীরের সংক্ষিপ্ত সংস্করণে ২:১৭ ও ২:১৮ আয়াতের আলোচনা একসঙ্গে। সেখানে কথাগুলো ছবির লোকটিকেও ছুঁয়ে যায়। যার আগুন নিভে গেল, সে শুনতেও পায় না, বলতেও পারে না। দৃষ্টি তার এতটাই গেছে যে আলো থাকলেও কাজে আসত না, তাই আগের অবস্থায় সে আর ফিরতে পারে না। মুনাফিকদের অবস্থাও তা-ই, বলা হয়েছে সেখানে। একই শব্দ তাই দুই পাঠে আলাদা মানুষের গায়ে বসে: শুধু ওই ক্রেতাদের, অথবা অন্ধকারে দাঁড়ানো লোকটিরও।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Solid Pipe, Stoppered Bottle",
+          "bn": "নিরেট নল, ছিপি আঁটা বোতল"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi goes through the words in turn. Samam, deafness, is in Arabic speech a blockage. A pipe is called samma' when it is not hollow, and the same root is used for stopping up a bottle. The asamm, then, is someone the openings of whose hearing are closed. Blindness, 'ama, is the loss of sight, but its root stretches further. Ta'ama is said of a man who makes a show of not seeing, and a matter is said to be blind to someone when it is unclear to him, as in 28:66.",
+            "bn": "কুরতুবী শব্দগুলো একে একে ধরেন। আরবদের কথায় সামাম, অর্থাৎ বধিরতা, মানে বন্ধ হয়ে যাওয়া। যে নলের ভেতরটা ফাঁপা নয়, তাকে বলে সাম্মা। বোতলের মুখ আটকে দেওয়ার বেলায়ও একই ধাতু চলে। তাই আসাম্ম হলো সে, যার শোনার পথগুলো বন্ধ। আমা, অর্থাৎ অন্ধত্ব, মানে দৃষ্টি চলে যাওয়া। তবে ধাতুটির ব্যবহার আরও ছড়ানো। যে না দেখার ভান করে, তার বেলায় বলে তাআমা। আর কোনো বিষয় কারও কাছে অস্পষ্ট হয়ে গেলে বলা হয়, বিষয়টা তার কাছে অন্ধ হয়ে গেছে, যেমন ২৮:৬৬ আয়াতে।"
+          },
+          {
+            "en": "Bukm is the plural of abkam, at-Tabari says, and means people without speech. The report he brings through as-Suddi, from Ibn Abbas, Ibn Mas'ud (RA) and other Companions, says just that. Al-Qurtubi records a finer distinction, that the abkam neither speaks nor understands while the akhras understands, and then the view that the two are the same. That is a note on old Arabic usage. It does not describe people who live without speech, whose understanding is not in question here.",
+            "bn": "তাবারী বলেন, বুকম হলো আবকামের বহুবচন, অর্থ যাদের মুখে কথা নেই। সুদ্দীর সূত্রে তিনি ইবন আব্বাস, ইবন মাসউদ (রাঃ) ও আরও কয়েকজন সাহাবীর যে বর্ণনা আনেন, তাতেও ঠিক এ কথাই আছে। কুরতুবী একটু সূক্ষ্ম পার্থক্যের কথা জানান: আবকাম কথাও বলে না, বোঝেও না, আর যে বোঝে সে আখরাস। এরপর তিনি এ মতও দেন যে দুটো শব্দ একই। এ হলো পুরোনো আরবিতে দুটি শব্দের ব্যবহারের কথা। যাঁরা কথা না বলে জীবন কাটান, এটি তাঁদের বর্ণনা নয়। তাঁদের বোধবুদ্ধি নিয়ে এখানে কোনো প্রশ্নই নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Deaf, Though He Hears Well",
+          "bn": "কানে ভালোই শোনে, তবু বধির"
+        },
+        "p": [
+          {
+            "en": "Did their ears and eyes work? Al-Qurtubi answers directly. The purpose of what has been said, he writes, is not to deny that their senses perceived at all; it is to deny it in one respect. Then he gives an everyday usage: so-and-so is deaf to indecent talk. That man hears perfectly well, and he does not let such talk in. Deafness in this sense is deafness to something, in a person who could have heard it.",
+            "bn": "তাদের কান আর চোখ কি কাজ করত? কুরতুবী সরাসরি জবাব দেন। তিনি লেখেন, তাদের ইন্দ্রিয় কিছুই টের পেত না, এ কথা বলা এখানে উদ্দেশ্য নয়। উদ্দেশ্য হলো একটা নির্দিষ্ট দিক থেকে তা না থাকার কথা বলা। তারপর রোজকার কথার একটা নমুনা দেন: অমুক অশ্লীল কথার বেলায় বধির। লোকটি কানে দিব্যি শোনে, শুধু ওই ধরনের কথা ভেতরে ঢুকতে দেয় না। এ অর্থে মানুষটি শুনতে পারত, তবু একটা বিশেষ জিনিসের বেলায় সে বধির।"
+          },
+          {
+            "en": "He follows it with lines of verse. One poet calls a man deaf to what would displease him, though he hears well. Another was deaf to an ugly word he could have heard had he wished. Ad-Darimi is blind when the woman next door steps out, until the wall hides her. And someone advises a man who often visited kings: go in blind, and come out mute. Here a closed ear or eye is good manners. The hypocrites closed theirs to the truth.",
+            "bn": "এরপর তিনি কয়েকটি কবিতার চরণ আনেন। এক কবি একজনের কথা বলেন, যা তার খারাপ লাগে তার বেলায় সে বধির, অথচ কানে সে ভালোই শোনে। আরেকজন একটা কুৎসিত কথা নিয়ে বলেন, আমি তার প্রতি বধির ছিলাম, চাইলে শুনতে পারতাম। দারিমী অন্ধ হয়ে যান, যখন পাশের বাড়ির মহিলা বাইরে বেরোন, যতক্ষণ না দেয়াল তাঁকে আড়াল করে। আর যে লোক প্রায়ই রাজাদের দরবারে যেত, তাকে একজন উপদেশ দেন: ঢুকবে অন্ধ হয়ে, বেরোবে বোবা হয়ে। এসব চরণে কান বা চোখ বন্ধ রাখা ভদ্রতা। এ আয়াতের মুনাফিকরা তা বন্ধ করেছিল সত্যের বেলায়।"
+          },
+          {
+            "en": "No commentary read here brings a hadith as an explanation of this verse. Al-Qurtubi does hear the same usage in one. Where Jibril (AS) questions the Prophet ﷺ, Muslim's version from Abu Hurayra (RA), number 10, counts among the signs of the Hour that the barefoot, the naked, the deaf and the mute become rulers of the earth. Al-Qurtubi takes those words in the sense Qatada gave: deaf to the truth, mute in speaking it. Al-Bukhari's telling from the same Companion (4777) does not have the two words.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের ব্যাখ্যা হিসেবে কোনো হাদিস আনে না। তবে কুরতুবী একটি হাদিসে একই ব্যবহার খুঁজে পান। যে দীর্ঘ বর্ণনায় জিবরীল (আঃ) নবী ﷺ-কে প্রশ্ন করেন, মুসলিমে আবু হুরায়রা (রাঃ)-এর সূত্রে তার ভাষ্যে (১০) কিয়ামতের আলামতের মধ্যে আছে: খালি পায়ের, বস্ত্রহীন, বধির ও মূক লোকেরা পৃথিবীর শাসক হবে। কুরতুবী শব্দগুলো নেন কাতাদার দেওয়া অর্থে: সত্য শোনার বেলায় বধির, সত্য বলার বেলায় মূক। একই সাহাবীর সূত্রে বুখারীর ভাষ্যে (৪৭৭৭) এ দুটি শব্দ নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Closed to One Thing",
+          "bn": "কোন জিনিসের বেলায় বন্ধ"
+        },
+        "p": [
+          {
+            "en": "Deaf to what, then? The answers stand close together. Ibn Abbas (RA), through Ibn Ishaq's chain, says: to what is good. Through Ali ibn Abi Talha's: they do not hear guidance, do not see it and do not grasp it. Qatada takes the three words in turn: deaf to the truth, so they do not hear it; blind to it, so they do not see it; mute, so they do not speak it. Al-Muyassar qualifies the hearing: what they lack is a hearing that reflects.",
+            "bn": "তাহলে কিসের বেলায় বধির? জবাবগুলো কাছাকাছি। ইবন ইসহাকের সূত্রে ইবন আব্বাস (রাঃ) বলেন: কল্যাণের বেলায়। আলী ইবন আবী তালহার সূত্রে তাঁর কথা: তারা হিদায়াত শোনে না, দেখে না, বোঝেও না। কাতাদা তিনটি শব্দ আলাদা করে ধরেন: সত্যের প্রতি বধির, তাই তা শোনে না; সত্যের প্রতি অন্ধ, তাই তা দেখে না; মূক, তাই তা মুখে আনে না। মুয়াসসার শোনার সঙ্গে একটা কথা জুড়ে দেয়: তাদের নেই সেই শোনা, যার সঙ্গে চিন্তা থাকে।"
+          },
+          {
+            "en": "Ibn Kathir explains mute by benefit: they do not say what would be of use to them. For blind he speaks of error and of blindness of insight, and quotes 22:46, where it is hearts within breasts that go blind, not eyes. Al-Baghawi reasons from acceptance. Since they did not accept the truth, it was as if they had not heard. On mute he offers a second thought: they hid the opposite of what they showed, so it was as if they had never spoken the truth.",
+            "bn": "মূক শব্দটি ইবন কাসীর বোঝান উপকার দিয়ে: যে কথায় তাদের লাভ হতো, তা তারা বলে না। অন্ধ শব্দে তিনি বলেন গোমরাহি আর অন্তর্দৃষ্টি হারানোর কথা, সঙ্গে আনেন ২২:৪৬ আয়াত: সেখানে অন্ধ হয় বুকের ভেতরের অন্তর, চোখ নয়। বাগাভী দেখেন কবুল করার দিক থেকে। তারা সত্য কবুল করেনি, আর কবুল যখন করেনি, তখন যেন শোনেইনি। মূক নিয়ে তিনি আরেকটা কথাও দেন: বাইরে যা দেখাত, ভেতরে তার উল্টোটা লুকিয়ে রাখত, তাই সত্য কথা যেন তারা কখনো মুখেই আনেনি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Remark on Anyone's Body",
+          "bn": "কারও শরীর নিয়ে কথা নয়"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse is no remark about people who are deaf, who do not speak or who are blind. The people it describes could hear, talk and see. If you live without one of these, nothing here is about you. No one may quote it at you, joke with it, or treat your condition as a sign of something in your faith. Nor are its words insults for someone who disagrees with us. Used that way, they wound people the verse never mentioned.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। যাঁরা কানে শোনেন না, কথা বলেন না বা চোখে দেখেন না, এ আয়াত তাঁদের নিয়ে কোনো মন্তব্য নয়। আয়াত যাদের বর্ণনা দেয়, তারা শুনতে পেত, বলতে পারত, দেখতেও পেত। আপনার জীবনে যদি এর কোনো একটি না থাকে, এখানকার কোনো কথাই আপনাকে নিয়ে নয়। এ আয়াত আপনাকে শোনানোর, এ নিয়ে ঠাট্টা করার, কিংবা আপনার অবস্থাকে ঈমানের কোনো ত্রুটির চিহ্ন ভাবার অধিকার কারও নেই। মতের অমিল হলে কাউকে গালি দেওয়ার শব্দও এগুলো নয়। সেভাবে বললে আঘাত লাগে এমন মানুষের গায়ে, যাঁদের কথা আয়াত বলেইনি।"
+          },
+          {
+            "en": "In a narration not attached to this verse, al-Bukhari (5653) records that Anas ibn Malik (RA) heard the Messenger of Allah ﷺ say: \"Allah said, 'If I deprive my slave of his two beloved things (i.e., his eyes) and he remains patient, I will let him enter Paradise in compensation for them.'\" And Ibn Umm Maktum (RA), who was blind, gave the call that told people dawn had come; the reflection on 80:10 tells of him.",
+            "bn": "এ আয়াতের সঙ্গে যুক্ত নয়, এমন এক বর্ণনায় বুখারী (৫৬৫৩) আনাস ইবন মালিক (রাঃ) থেকে আনেন, তিনি আল্লাহর রাসূল ﷺ-কে বলতে শুনেছেন: \"আল্লাহ বলেছেন: আমি যখন আমার বান্দাকে তার দুটি প্রিয় জিনিস (অর্থাৎ তার দুই চোখ) থেকে বঞ্চিত করি, আর সে সবর করে, তখন এ দুটির বদলে আমি তাকে জান্নাতে প্রবেশ করাব।\" আর ইবন উম্মে মাকতূম (রাঃ) চোখে দেখতেন না, অথচ তাঁর আযান শুনেই মানুষ জানত ভোর হয়েছে। তাঁর কথা আছে ৮০:১০ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Back to What They Sold",
+          "bn": "যা বেচে দিয়েছিল, তার কাছে"
+        },
+        "p": [
+          {
+            "en": "Fa-hum la yarji'un: so they do not return. Return to what? Ibn Kathir: to the guidance they had been on, which they sold for error. As-Suddi's report: to Islam. Ibn Abbas (RA), and ar-Rabi' ibn Anas with him: to guidance. Qatada: they do not repent, nor do they take heed. At-Tabari: they do not come back to giving up their error, nor to repenting of their hypocrisy. Al-Qurtubi: to the truth. Al-Muyassar: to the faith they left and exchanged for error. Al-Baghawi names both ends: from error to the truth.",
+            "bn": "ফাহুম লা ইয়ারজিঊন: তাই তারা ফেরে না। ফেরে না কিসের কাছে? ইবন কাসীর: যে হিদায়াতে তারা ছিল, গোমরাহির বিনিময়ে যা বেচে দিয়েছে, তার কাছে। সুদ্দীর বর্ণনা: ইসলামের কাছে। ইবন আব্বাস (রাঃ), আর তাঁর সঙ্গে রাবী ইবন আনাস: হিদায়াতের কাছে। কাতাদা: তারা তওবা করে না, উপদেশও নেয় না। তাবারী: গোমরাহি ছাড়ার দিকে তারা আসে না, নিফাক থেকে তওবার দিকেও না। কুরতুবী: সত্যের কাছে। মুয়াসসার: যে ঈমান ছেড়ে তার বদলে গোমরাহি নিয়েছে, তার কাছে। বাগাভী পথের দুই মাথার কথাই বলেন, গোমরাহি থেকে সত্যের দিকে।"
+          },
+          {
+            "en": "Some of these answers suppose a place where they had once stood: guidance they were on, a faith they left. Whether these people had ever truly believed is a question on which at-Tabari and Ibn Kathir part, and the reflection on 2:17 gives both sides. Al-Qurtubi adds a note on the verb. Raja'a can mean to go back oneself or to send something back, and he points to 34:31, where wrongdoers send words back and forth, blaming one another.",
+            "bn": "এর কয়েকটি জবাবে ধরে নেওয়া হয়, তারা একদিন কোথাও দাঁড়িয়ে ছিল: যে হিদায়াতে তারা ছিল, যে ঈমান তারা ছেড়েছে। এখানে একটা বড় প্রশ্ন এসে পড়ে: এরা কি কখনো সত্যিই ঈমান এনেছিল? এ নিয়ে তাবারী ও ইবন কাসীরের মত আলাদা, ২:১৭ আয়াতের লেখায় দুই পক্ষের কথাই আছে। ক্রিয়াটি নিয়ে কুরতুবী একটা কথা যোগ করেন। রাজাআ মানে নিজে ফেরা, আবার কোনো কিছু ফেরত পাঠানোও। উদাহরণ দেন ৩৪:৩১ আয়াত থেকে, যেখানে জালিমরা একে অন্যের দিকে কথা ফেরত পাঠায়, দোষ চাপায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "For Now, or Without Limit",
+          "bn": "আপাতত, নাকি সময়ের সীমা ছাড়া"
+        },
+        "p": [
+          {
+            "en": "Does this hold for good, or for as long as they stay as they are? Here there is a real disagreement. At-Tabari relays through Ibn Ishaq's chain a report from Ibn Abbas (RA): they do not return to guidance or to any good, so they do not reach safety as long as they remain on what they are on. At-Tabari hears a time limit in that, and with it a way left open for them to turn back.",
+            "bn": "কথাটা কি চিরদিনের জন্য, নাকি যতদিন তারা এ অবস্থায় থাকে ততদিনের? এখানে সত্যিকারের মতভেদ আছে। ইবন ইসহাকের সূত্রে তাবারী ইবন আব্বাস (রাঃ)-এর একটি বর্ণনা আনেন: তারা হিদায়াতের দিকেও ফেরে না, কোনো কল্যাণের দিকেও না, তাই যতদিন তারা যেমন আছে তেমনই থাকবে, ততদিন নাজাত পাবে না। তাবারী এ কথার ভেতরে একটা সময়ের সীমা দেখতে পান। আর সীমা থাকলে তাদের ফিরে আসার পথও খোলা থাকে।"
+          },
+          {
+            "en": "He does not accept it. The plain sense of the recitation goes against it, he says, because Allah reported that they do not return without tying it to any particular time or state. To limit it needs proof, from the wording or from a report strong enough to settle the matter, and he finds neither. Allah, he says, took from the believers any hope that these people would listen and repent, as He had with the people of 2:7. Al-Qurtubi gives as the reason what Allah already knew about them.",
+            "bn": "তাবারী এটা মানেন না। তিনি বলেন, তিলাওয়াতের স্পষ্ট অর্থ এর উল্টো। আল্লাহ জানিয়েছেন তারা ফেরে না, অথচ কথাটাকে কোনো বিশেষ সময় বা বিশেষ অবস্থার সঙ্গে বাঁধেননি। সীমা টানতে হলে প্রমাণ চাই, হয় আয়াতের শব্দ থেকে, নয়তো এমন বর্ণনা থেকে যা বিষয়টা মিটিয়ে দেয়। তিনি কোনোটাই পান না। তাঁর পাঠে এরা শুনবে, তওবা করবে, মুমিনদের এ আশা আল্লাহ শেষ করে দিয়েছেন, যেমন করেছিলেন ২:৭ আয়াতের লোকদের বেলায়। কুরতুবী কারণ হিসেবে বলেন, এদের সম্পর্কে আল্লাহ আগে থেকেই জানতেন।"
+          },
+          {
+            "en": "Ibn Kathir quotes Ibn Abbas (RA) only as far as they do not return to guidance, and leaves the argument alone. Both sides stand here with no choice made between them. Two other places belong beside them. On 2:20 at-Tabari says Allah warned the hypocrites so that they would hurry to Him in repentance. And 4:146 excepts those who repent from the punishment named in 4:145. How these sit with our verse, the commentaries read here do not say, and this article does not guess.",
+            "bn": "ইবন কাসীর ইবন আব্বাস (রাঃ)-এর কথা আনেন শুধু 'হিদায়াতের দিকে ফেরে না' পর্যন্ত, বিতর্কে যান না। দুই পক্ষের কথাই এখানে রাখা হলো, কোনোটি বেছে নেওয়া হলো না। পাশে আরও দুটি জায়গা মনে রাখা দরকার। ২:২০ আয়াতে তাবারী বলেন, আল্লাহ মুনাফিকদের সতর্ক করেছেন যাতে তারা তওবা নিয়ে তাঁর দিকে ছুটে আসে। আর ৪:১৪৫ আয়াতে যে শাস্তির কথা আছে, ৪:১৪৬ আয়াত তওবাকারীদের তা থেকে বাদ রাখে। এখানকার কথার সঙ্গে এগুলো কীভাবে মেলে, এ আয়াতের তাফসীরগুলো তা বলে না। এ লেখাও অনুমান করে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Nearer Than the One Who Knew",
+          "bn": "যে জানত, তার চেয়েও কাছে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di gives the reason there is no return. They left the truth after they had come to know it, so they do not go back to it. Then he sets another person beside them, who left the truth out of ignorance and error. That person does not grasp it, and is nearer to returning than they are. The order may surprise us. We might expect whoever knows most to be closest to home.",
+            "bn": "ফেরা কেন নেই, সা'দী তার কারণ বলেন। তারা সত্য চিনেছিল, চেনার পর ছেড়েছে, তাই আর সেদিকে ফেরে না। এরপর পাশে দাঁড় করান আরেকজনকে, যে সত্য ছেড়েছে না জেনে, পথ হারিয়ে। সে ব্যাপারটা বোঝেই না, অথচ ফেরার দিক থেকে সে-ই এদের চেয়ে কাছে। হিসাবটা আমাদের একটু অবাক করতে পারে। আমরা তো ভাবি, যে বেশি জানে, ঘরে ফেরার পথও তার বেশি কাছে।"
+          },
+          {
+            "en": "At-Tabari puts the cause in other terms. Allah's withholding of help had overcome them, and He had set a seal on their hearts because of their hypocrisy, so they are not guided. So the hypocrisy brought the seal; how the seal is just is told at 2:7. Ma'arif al-Qur'an, which treats 2:17 to 2:20 together, sees two kinds of hypocrite there. The man of the fire pictures those with little inclination towards Islam, who pretended to be Muslims for worldly motives.",
+            "bn": "তাবারী কারণটা বলেন অন্যভাবে। আল্লাহ তাদের সাহায্য না করে ছেড়ে দিয়েছিলেন, সেটাই তাদের উপর প্রবল হয়েছিল। আর নিফাকের কারণে আল্লাহ তাদের অন্তরে মোহর মেরে দিয়েছেন, তাই তারা পথ পায় না। অর্থাৎ নিফাকই মোহর ডেকে এনেছে। সে মোহর কীভাবে ন্যায়সংগত, তার আলোচনা আছে ২:৭ আয়াতের লেখায়। মাআরিফুল কুরআন ২:১৭ থেকে ২:২০ পর্যন্ত আয়াতগুলো একসঙ্গে ধরে, আর সেখানে দুই ধরনের মুনাফিক দেখে। আগুনের লোকটি তাদের ছবি, ইসলামের দিকে যাদের তেমন টান ছিল না, দুনিয়ার স্বার্থে যারা মুসলিম সাজত।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While It Still Reaches Me",
+          "bn": "যতক্ষণ ডাক পৌঁছায়"
+        },
+        "p": [
+          {
+            "en": "Whom does the verse describe? Hypocrites of the Prophet's time ﷺ, whose hearts Allah knew and we do not. It licenses nothing against any living person or community. Nobody may use it to call a neighbour, a relative or a follower of another faith deaf to the truth, or a hypocrite, or to announce that someone will never come back. What another person knew when he turned away is known to Allah.",
+            "bn": "আয়াতটি কাদের বর্ণনা দেয়? নবী ﷺ-এর যুগের মুনাফিকদের, যাদের অন্তরের খবর আল্লাহ জানতেন, আমরা জানি না। জীবিত কোনো মানুষ বা কোনো সম্প্রদায়ের বিরুদ্ধে এটি কোনো অনুমতি দেয় না। প্রতিবেশী, আত্মীয় বা অন্য ধর্মের কাউকে সত্যের প্রতি বধির বা মুনাফিক বলতে এ আয়াত টেনে আনা যায় না। অমুক আর কখনো ফিরবে না, এমন ঘোষণাও দেওয়া যায় না। মুখ ফেরানোর সময় কে কতটুকু জানত, তা আল্লাহই জানেন।"
+          },
+          {
+            "en": "What follows is this article's own application. Coming back asks for three things: the call has to reach me, I have to say where I have been, and I have to see which way to go. The three words of the verse name the loss of each. So practise them in order. Let one reminder in without arguing. Admit one fault to Allah in plain words. Then look for the next right step, and take only that one.",
+            "bn": "এরপরের কথাগুলো এ লেখার নিজের প্রয়োগ। ফিরে আসতে তিনটি জিনিস লাগে: ডাকটা আমার কাছে পৌঁছাতে হবে, কোথায় ছিলাম তা স্বীকার করতে হবে, আর কোন দিকে যাব তা দেখতে হবে। আয়াতের তিনটি শব্দ এ তিনটিরই হারিয়ে যাওয়ার কথা বলে। তাই এগুলোর চর্চা হোক একে একে। একটি উপদেশ তর্ক না করে ভেতরে আসতে দিন। একটি গুনাহ আল্লাহর কাছে সোজা কথায় স্বীকার করুন। তারপর সামনের একটি সঠিক পা খুঁজে নিন, আপাতত শুধু সেটুকুই ফেলুন।"
+          },
+          {
+            "en": "Many of us can name something we once knew well and quietly left: a prayer at its time, a debt, an apology, a page of Qur'an each day. The verse is not a verdict on someone who slipped and is sorry, so nobody need despair. Yet knowing a thing does not by itself keep us near it. If a reminder has reached you today, by ear, by eye or by fingertip, turn round today.",
+            "bn": "একদিন ভালো করে জানতাম, তারপর চুপচাপ ছেড়ে দিয়েছি, এমন কিছুর নাম আমাদের অনেকেই বলতে পারব: সময়মতো নামাজ, কারও পাওনা, একটা ক্ষমা চাওয়া, রোজ এক পাতা কুরআন। যে পা পিছলে পড়ে অনুতপ্ত, এ আয়াত তার বিরুদ্ধে রায় নয়, তাই হতাশ হওয়ার কিছু নেই। তবে শুধু জানা থাকলেই মানুষ সত্যের কাছে থাকে না। আজ যদি কোনো উপদেশ আপনার কাছে পৌঁছে থাকে, কানে শুনে, চোখে পড়ে বা আঙুলে ছুঁয়ে, তবে আজই ফিরে আসুন।"
+          }
+        ]
+      }
+    ]
+  },
   "2:19": {
     "sections": [
       {

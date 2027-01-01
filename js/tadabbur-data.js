@@ -72923,6 +72923,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Grieve, and take every sensible care, but do not let 'if only he had stayed' become a belief: life and death are in Allah's hand alone.",
     "lessonBn": "শোক করুন, সাধ্যমতো সাবধানও হোন, কিন্তু 'আমাদের কাছে থাকলে বাঁচত' কথাটাকে বিশ্বাস বানাবেন না: জীবন আর মৃত্যু কেবল আল্লাহর হাতে।"
+  },
+  "2:18": {
+    "reflectionEn": "They had ears, voices and eyes, and all three worked. They had stood close enough to the light to know what it was. So when the verse says deaf, mute, blind, it is telling what they did with the truth: it was not let in, not spoken, not looked at. Then come the last words: they do not return. The verse is not about anyone whose ears, voice or eyes do not work, and it gives me no name to throw at them or at anybody else. What stays with me is that word, return. Somewhere behind me there may be a truth I once knew well and quietly left. If it still reaches me, I can still turn round. What am I waiting for?",
+    "reflectionBn": "তাদের কান ছিল, কণ্ঠ ছিল, চোখ ছিল। তিনটিই ঠিকঠাক কাজ করত। আলোর এত কাছে তারা দাঁড়িয়েছিল যে আলো কী, তা জানত। তাই আয়াত যখন বলে বধির, মূক, অন্ধ, তখন বলে সত্যের সঙ্গে তারা কী করেছিল: ভেতরে ঢুকতে দেয়নি, মুখে আনেনি, চোখ তুলে দেখেনি। তারপর শেষ কথাটা: তারা ফেরে না। যাঁর কান, কণ্ঠ বা চোখ কাজ করে না, আয়াতটি তাঁকে নিয়ে নয়। তাঁর দিকে বা অন্য কারও দিকে ছুড়ে দেওয়ার মতো কোনো নামও এখান থেকে আমি পাই না। আমার সঙ্গে থেকে যায় ওই একটি শব্দ, ফেরা। পেছনে হয়তো এমন কোনো সত্য পড়ে আছে, যা একদিন ভালো করেই জানতাম, তারপর চুপচাপ ছেড়ে এসেছি। সে সত্য যদি এখনো আমার কাছে পৌঁছায়, আমি এখনো ঘুরে দাঁড়াতে পারি। তাহলে অপেক্ষা কিসের?",
+    "pointsEn": [
+      "Which truth did I once know clearly and live by, and when did I begin to walk away from it?",
+      "What do I change the subject to when a certain reminder comes up, and what am I keeping out?",
+      "Is there something right that I know and have not said, because saying it would cost me?",
+      "Have I ever decided that someone will never change, and who gave me that knowledge?",
+      "If I turned back today, what would the first small step look like?"
+    ],
+    "pointsBn": [
+      "কোন সত্যটা একদিন আমার কাছে পরিষ্কার ছিল, তা মেনেও চলতাম? কবে থেকে তা ছেড়ে দূরে সরতে শুরু করলাম?",
+      "কোন উপদেশের কথা উঠলেই আমি প্রসঙ্গ বদলে ফেলি? আসলে কোন কথাটা ভেতরে ঢুকতে দিচ্ছি না?",
+      "এমন কোনো হক কথা কি আছে, যা জানি অথচ বলিনি, কারণ বললে আমার ক্ষতি হতো?",
+      "আমি কি কখনো ধরে নিয়েছি যে অমুক মানুষটা আর বদলাবে না? এ খবর আমাকে কে দিল?",
+      "আজই যদি ফিরি, প্রথম ছোট পা-টা কেমন হবে?"
+    ],
+    "lessonEn": "When a truth you once knew reaches you again, let it in and turn back at once, and never say of anyone else that they will not return.",
+    "lessonBn": "একদিন যে সত্য জানতেন, তা আবার আপনার কাছে পৌঁছালে ভেতরে আসতে দিন, দেরি না করে ফিরে আসুন। আর কারও ব্যাপারে কখনো বলবেন না যে সে ফিরবে না।"
   }
 };
 
