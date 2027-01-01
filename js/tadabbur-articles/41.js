@@ -1775,6 +1775,154 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "41:21": {
+    "sections": [
+      {
+        "h": {
+          "en": "Turning on Their Own Skin",
+          "bn": "নিজের চামড়াকেই জেরা"
+        },
+        "p": [
+          {
+            "en": "Wa qalu li-juludihim lima shahidtum 'alayna: and they say to their skins, why did you testify against us? The verse has eighteen Arabic words, a question and a reply. The question is only three words long. The reply runs on: qalu antaqana-llahu-lladhi antaqa kulla shay', Allah made us speak, He who made everything speak; wa huwa khalaqakum awwala marratin wa ilayhi turja'un, and He created you the first time, and to Him you are returned. The testimony itself belongs to 41:20. This verse is the exchange that follows it.",
+            "bn": "ওয়া কালূ লিজুলূদিহিম লিমা শাহিদতুম আলাইনা: আর তারা তাদের চামড়াকে বলবে, আমাদের বিরুদ্ধে সাক্ষ্য দিলে কেন? আঠারোটি আরবি শব্দের এ আয়াতে আছে প্রশ্ন আর তার জবাব। প্রশ্নটা মাত্র তিনটি শব্দের। জবাবটা লম্বা: কালূ আনতাকানাল্লাহুল্লাযী আনতাকা কুল্লা শাইয়িন, আল্লাহ আমাদের কথা বলিয়েছেন, যিনি সবকিছুকে কথা বলিয়েছেন। ওয়া হুয়া খালাকাকুম আউয়ালা মাররাতিন ওয়া ইলাইহি তুরজাঊন, প্রথমবার তিনিই তোমাদের সৃষ্টি করেছেন, আর তাঁর কাছেই তোমাদের ফিরিয়ে নেওয়া হবে। সাক্ষ্যের কথা আছে ৪১:২০ আয়াতে। তার পরের কথোপকথনটুকু নিয়েই এই আয়াত।"
+          },
+          {
+            "en": "At-Tabari says who is asking: those of Allah's enemies who are gathered to the Fire, once their skins have testified to what they used to do in the world. The Muyassar adds the tone, mu'atibin, in reproach. The name comes from 41:19, and it is the Qur'an's own for people in a scene of the Last Day. The verse describes that scene and licenses nothing against any living person or community. Nobody may pick out a neighbour or a group and place them in it.",
+            "bn": "প্রশ্ন করছে কারা, তাবারী তা বলে দেন: আল্লাহর সেই দুশমনেরা, যাদের জাহান্নামের দিকে জড়ো করা হচ্ছে। দুনিয়ায় তারা যা করত, চামড়া ততক্ষণে তার সাক্ষ্য দিয়ে ফেলেছে। মুয়াসসার কথার সুরটাও জানায়: মুআতিবীন, অনুযোগের সুরে। 'দুশমন' নামটি এসেছে ৪১:১৯ থেকে। শেষ দিনের এক দৃশ্যের মানুষদের কুরআন নিজে এ নাম দিয়েছে। আয়াত সেই দৃশ্যের বর্ণনা দেয়, জীবিত কোনো মানুষ বা সম্প্রদায়ের বিরুদ্ধে কিছুরই অনুমতি দেয় না। কোনো প্রতিবেশী বা দলকে বেছে নিয়ে এ দৃশ্যে বসিয়ে দেওয়ার অধিকার কারও নেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Three Testified, One Is Asked",
+          "bn": "সাক্ষী তিন, প্রশ্ন একজনকে"
+        },
+        "p": [
+          {
+            "en": "In 41:20 three witnesses speak: hearing, eyes and skins. Here the question goes to the skins alone. As-Sa'di does not take that as a narrowing. He reads the words as evidence that the testimony comes from every limb. Ibn Kathir is just as broad: they blamed their limbs and their skins when these testified against them, and at that the limbs answered. On both readings the skins are addressed while the whole body stands behind them. Whether skins means the skin itself or is a modest word for the private parts is an older dispute, set out in the reflection on 41:20.",
+            "bn": "৪১:২০ আয়াতে সাক্ষ্য দেয় তিনজন: কান, চোখ আর চামড়া। এখানে প্রশ্নটা করা হচ্ছে শুধু চামড়াকে। সা'দী একে সাক্ষীর সংখ্যা কমে যাওয়া ভাবেন না। তাঁর কাছে কথাটা বরং এরই দলিল যে সাক্ষ্য আসে প্রতিটি অঙ্গ থেকে। ইবন কাসীরও একই রকম ব্যাপক অর্থ নেন: অঙ্গ আর চামড়া বিপক্ষে সাক্ষ্য দিলে তারা সেগুলোকে দোষারোপ করল, তখন অঙ্গগুলো জবাব দিল। দুজনের ব্যাখ্যাতেই ডাকা হচ্ছে চামড়াকে, আর তার পেছনে দাঁড়িয়ে আছে গোটা শরীর। চামড়া মানে কি চামড়াই, নাকি লজ্জাস্থানের শালীন নাম, সে পুরোনো মতভেদ ৪১:২০ আয়াতের আলোচনায় আছে।"
+          },
+          {
+            "en": "One thing is missing from the question, and noticing it is our own observation, not a commentator's. They do not say, you lied. They do not say, that never happened. They ask only why. A person who still had a defence would attack the evidence; these people attack the witness for having spoken at all. In that sense the question already concedes the case. It is a familiar move in smaller matters too, when someone confronted with a true report wants to know first of all who told.",
+            "bn": "প্রশ্নটিতে একটা জিনিস নেই। এটি আমাদের নিজেদের লক্ষ করা কথা, কোনো তাফসীরকারের নয়। তারা বলে না, তোমরা মিথ্যা বলেছ। বলে না, এমন কিছু ঘটেইনি। জানতে চায় শুধু, কেন। যার হাতে তখনো কোনো যুক্তি থাকে, সে সাক্ষ্যটাকে খণ্ডন করে। এরা ধরেছে সাক্ষীকে, সে মুখ খুলল কেন। সেদিক থেকে প্রশ্নের ভেতরেই দোষ মেনে নেওয়া হয়ে গেছে। ছোটখাটো ব্যাপারেও এ আচরণ আমাদের চেনা। সত্য কথা সামনে এলে মানুষ সবার আগে জানতে চায়, কথাটা কে বলে দিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "We Were Pleading for You",
+          "bn": "তোমাদের হয়েই তো লড়ছিলাম"
+        },
+        "p": [
+          {
+            "en": "Why does it sting so much? Al-Qurtubi completes the complaint: when we were only arguing on your behalf. As-Sa'di does the same: while we were defending you. Their words stand close to a narration from Anas (RA) that al-Qurtubi quotes here from Sahih Muslim (2969), about a servant who will accept no witness but himself. Its wording is in the reflection on 36:65 and its gist in the one on 41:20. At-Tabari relays that the limbs testify when Allah calls on them, if their owners deny.",
+            "bn": "কথাটা এত বেঁধে কেন? কুরতুবী অনুযোগটা পুরো করে দেন: আমরা তো তোমাদের হয়েই তর্ক করছিলাম। সা'দীও তা-ই বলেন: অথচ আমরা তোমাদেরই রক্ষা করছিলাম। এ কথার খুব কাছাকাছি আছে আনাস (রাঃ)-এর একটি বর্ণনা, কুরতুবী সহীহ মুসলিম (২৯৬৯) থেকে তা এখানে এনেছেন। সেখানে এক বান্দা নিজেকে ছাড়া আর কোনো সাক্ষী মানতে রাজি নয়। পুরো ভাষ্য আছে ৩৬:৬৫ আয়াতের আলোচনায়, সারকথা ৪১:২০ আয়াতে। তাবারী জানান, মালিকেরা অস্বীকার করলে আল্লাহ যখন অঙ্গগুলোর কাছে সাক্ষ্য চান, তখন তারা সাক্ষ্য দেয়।"
+          },
+          {
+            "en": "Ibn Kathir also relays, through Ibn Abi Hatim and without a grading, words of Ibn 'Abbas (RA) to a man who had questioned him. That Day has a time when people do not speak, he said, and a time when they are given leave and dispute. The denier denies and swears. Then witnesses are raised from his own self, skin, eyes, hands and feet, and his mouth is sealed. Then the mouths are opened, the dispute is with the limbs, and they answer in the words of this verse. After that, he said, the tongues admit what they had denied.",
+            "bn": "ইবন কাসীর ইবন আবী হাতিমের সূত্রে ইবন আব্বাস (রাঃ)-এর একটি কথাও আনেন, মান উল্লেখ না করে। এক প্রশ্নকারীকে তিনি কথাটা বলেছিলেন। সেদিন একটা সময় মানুষ কথা বলবে না, আরেকটা সময় অনুমতি পেয়ে তারা তর্ক করবে। যে অস্বীকার করার সে অস্বীকার করবে, কসমও খাবে। তখন তার নিজের ভেতর থেকেই সাক্ষী দাঁড় করানো হবে: চামড়া, চোখ, হাত আর পা। তার মুখে মোহর পড়বে। এরপর মুখ খুলে দেওয়া হবে, বিবাদ বাধবে অঙ্গগুলোর সঙ্গে, আর তারা জবাব দেবে এ আয়াতের কথাতেই। তাঁর ভাষায়, এরপর জিহ্বাও মেনে নেবে যা সে অস্বীকার করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Skin Addressed Like a Person",
+          "bn": "চামড়ার সঙ্গে মানুষের মতো কথা"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi stops at the language. When the skins spoke and were spoken to, he says, they were treated like beings who reason. He does not list the words he has in mind, but two are easy to see: shahidtum, you testified, and qalu, they said, are forms used for people. The surah has done this before. In 41:11 heaven and earth are commanded and reply, and their reply too takes a form used for beings who reason; the explanations for it are in that verse's reflection. Skin, like sky and soil, answers once its Lord gives it an answer.",
+            "bn": "কুরতুবী থামেন ভাষার কাছে। তিনি বলেন, চামড়া যখন কথা বলল আর তার সঙ্গে কথা বলা হলো, তখন তাকে ধরা হলো বুদ্ধিমান সত্তার মতো। কোন শব্দগুলোর কথা ভাবছেন, তা তিনি আলাদা করে বলেননি। তবে দুটি সহজেই চোখে পড়ে: শাহিদতুম, তোমরা সাক্ষ্য দিলে, আর কালূ, তারা বলল। দুটিই মানুষের জন্য ব্যবহৃত রূপ। সূরাটিতে এমন আগেও হয়েছে। ৪১:১১ আয়াতে আকাশ ও পৃথিবী হুকুম পায়, জবাবও দেয়, আর সে জবাবের শব্দেও আছে বুদ্ধিমান সত্তার রূপ। তার ব্যাখ্যাগুলো ওই আয়াতের আলোচনায় আছে। আকাশ আর মাটির মতো চামড়াও জবাব দেয়, যখন তার রব তাকে জবাব দেওয়ার শক্তি দেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Silence Was Not Theirs to Keep",
+          "bn": "চুপ থাকা হাতে ছিল না"
+        },
+        "p": [
+          {
+            "en": "The answer begins with its cause: antaqana-llah, Allah made us speak. At-Tabari finishes the thought with one word, fa-nataqna, and so we spoke. As-Sa'di draws out what the skins are saying: it was not in our power to hold back from testifying once He made us speak, He whose will nobody can resist. Ibn Kathir puts the same point shortly: He is not opposed and not held off. So the skins neither apologise nor accuse. Asked for a motive, they name the One who gave the order, and the complaint has nowhere further to go.",
+            "bn": "জবাব শুরু হয় কারণটা দিয়ে: আনতাকানাল্লাহ, আল্লাহ আমাদের কথা বলিয়েছেন। তাবারী এক শব্দে কথাটা শেষ করেন: ফানাতাকনা, তাই আমরা বলেছি। চামড়া আসলে কী বলছে, সা'দী তা খুলে দেন: তিনি যখন আমাদের কথা বলালেন, তখন সাক্ষ্য না দিয়ে থাকা আমাদের সাধ্যে ছিল না, কারণ তাঁর ইচ্ছার সামনে কেউ বাধা হতে পারে না। ইবন কাসীর একই কথা বলেন সংক্ষেপে: তাঁর বিরোধিতা চলে না, তাঁকে ঠেকানোও যায় না। চামড়া তাই ক্ষমাও চায় না, দোষও দেয় না। উদ্দেশ্য জানতে চাওয়া হলে সে নাম নেয় হুকুমদাতার। এরপর অনুযোগের আর কোথাও যাওয়ার জায়গা থাকে না।"
+          },
+          {
+            "en": "Then the skins set their own case inside a larger one: alladhi antaqa kulla shay', He who made everything speak. The same verb serves for both. How wide is everything? The Jalalayn, in the published English, takes it as all things which He wished to be able to speak. At-Tabari and the Muyassar repeat the phrase without limiting it. Elsewhere the Qur'an has the earth itself tell its news on that Day, in 99:4, which has its own reflection.",
+            "bn": "এরপর চামড়া নিজের ব্যাপারটাকে বসিয়ে দেয় আরও বড় এক ছবির ভেতরে: আল্লাযী আনতাকা কুল্লা শাইয়িন, যিনি সবকিছুকে কথা বলিয়েছেন। দুই জায়গাতেই ক্রিয়া একটাই। 'সবকিছু' কতটা ব্যাপক? জালালাইনের প্রকাশিত ইংরেজি অনুবাদে এর অর্থ, যা কিছুকে তিনি কথা বলাতে চেয়েছেন তার সব। তাবারী ও মুয়াসসার কথাটা কোনো সীমা না টেনেই রেখে দেন। অন্য জায়গায়, ৯৯:৪ আয়াতে, সেদিন খোদ পৃথিবী তার খবর জানিয়ে দেয়। সে আয়াতের আলাদা আলোচনা আছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Does Their Reply End?",
+          "bn": "চামড়ার জবাব কোথায় শেষ?"
+        },
+        "p": [
+          {
+            "en": "Who says and He created you the first time? Al-Baghawi draws a line before it. The speech is complete at everything, he writes; then Allah says, He created you the first time, and this is not part of the skins' answer. Al-Qurtubi explains the clause first and then reports, under it is said, that it is a fresh beginning of speech from Allah. The Jalalayn carries both: it is said that the skins speak these words, and it is said that they are Allah's, like what comes after them.",
+            "bn": "'প্রথমবার তিনিই তোমাদের সৃষ্টি করেছেন', কথাটা কার? বাগাভী এর ঠিক আগে দাগ টেনে দেন। তিনি লেখেন, 'সবকিছু' পর্যন্ত এসে কথা শেষ। এরপর আল্লাহ বলছেন, প্রথমবার তিনিই তোমাদের সৃষ্টি করেছেন, আর এটি চামড়ার জবাবের অংশ নয়। কুরতুবী আগে বাক্যটির ব্যাখ্যা দেন, তারপর 'বলা হয়' কথাটি দিয়ে জানান যে এখান থেকে আল্লাহর নতুন কথা শুরু। জালালাইন দুটি মতই আনেন: বলা হয়, এ কথা চামড়ার। আবার বলা হয়, এ কথা আল্লাহর, যেমন তাঁরই কথা এর পরের অংশটুকুও।"
+          },
+          {
+            "en": "Ibn Kathir goes the other way. He quotes the sentence whole as what the limbs answered, and in the words he relays from Ibn 'Abbas (RA) the limbs recite it to the end, as far as to Him you are returned. The Muyassar also runs straight on after their skins answered them. So there are two readings, and both are kept here. On one, a witness reminds its owner who made them both. On the other, the Creator Himself takes up the matter where the skins left it.",
+            "bn": "ইবন কাসীর হাঁটেন অন্য পথে। পুরো বাক্যটাই তিনি আনেন অঙ্গগুলোর জবাব হিসেবে। ইবন আব্বাস (রাঃ) থেকে যে কথা তিনি এনেছেন, সেখানেও অঙ্গগুলো 'তাঁর কাছেই তোমাদের ফিরিয়ে নেওয়া হবে' পর্যন্ত বলে যায়। মুয়াসসারও 'তাদের চামড়া জবাব দিল' বলার পর কোথাও না থেমে এগিয়ে যায়। মত তাহলে দুটি, আর এখানে দুটিই রাখা হলো। একটি মতে সাক্ষী তার মালিককে মনে করিয়ে দিচ্ছে, দুজনকেই কে বানিয়েছেন। অন্য মতে চামড়া যেখানে থেমেছে, সেখান থেকে স্রষ্টা নিজেই কথাটা তুলে নিচ্ছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The First Making as Proof",
+          "bn": "প্রথম সৃষ্টিই প্রমাণ"
+        },
+        "p": [
+          {
+            "en": "Why mention the first creation here at all? At-Tabari glosses it plainly: Allah made you at the beginning, when you were nothing. Al-Qurtubi shows what it is doing in the argument. He set life in you after you had been drops, and whoever is able to do that is able to make skins and other limbs speak. The Jalalayn reasons the same way: the One who brought you into being without precedent, and restores you to life after death, has the power to make your skins and limbs speak. The clause answers a doubt nobody in the scene has voiced, how skin could talk.",
+            "bn": "এখানে প্রথম সৃষ্টির কথা আসে কেন? তাবারীর ব্যাখ্যা সোজাসাপটা: আল্লাহ তোমাদের শুরুতে বানিয়েছেন, যখন তোমরা কিছুই ছিলে না। যুক্তিতে কথাটার কাজ কী, তা দেখান কুরতুবী। তোমরা ছিলে বীর্যবিন্দু, তিনি তোমাদের মধ্যে প্রাণ বসিয়েছেন। যিনি তা পারেন, তিনি চামড়া আর অন্য অঙ্গকেও কথা বলাতে পারেন। জালালাইনের যুক্তিও একই: যিনি কোনো নমুনা ছাড়াই তোমাদের অস্তিত্ব দিয়েছেন আর মৃত্যুর পর আবার জীবন দেন, তোমাদের চামড়া ও অঙ্গকে কথা বলানোর ক্ষমতাও তাঁর আছে। চামড়া আবার কথা বলে কীভাবে, এ সন্দেহ দৃশ্যের কেউ মুখে আনেনি। জবাবটা তবু দেওয়া হয়ে গেল।"
+          },
+          {
+            "en": "As-Sa'di takes it one step further. Just as He created your selves and your bodies, he writes, He also created your attributes, and being given speech is one of them. Follow that through and the surprise shrinks. A tongue is flesh as well. We are used to its speaking, so we forget that it, too, speaks only because it was given speech. This last step is ours, built on his sentence.",
+            "bn": "সা'দী আরও এক ধাপ এগোন। তিনি লেখেন, আল্লাহ যেমন তোমাদের সত্তা আর দেহ সৃষ্টি করেছেন, তেমনি সৃষ্টি করেছেন তোমাদের গুণগুলোও, কথা বলার শক্তি তারই একটি। কথাটা ধরে এগোলে বিস্ময় কমে আসে। জিহ্বাও তো মাংস। তাকে কথা বলতে দেখে আমরা অভ্যস্ত, তাই ভুলে যাই যে সে-ও কথা বলে শক্তিটা তাকে দেওয়া হয়েছে বলেই। শেষের এই ধাপটুকু আমাদের, তাঁর বাক্যের উপর দাঁড়িয়ে।"
+          },
+          {
+            "en": "The verse ends wa ilayhi turja'un, and to Him you are returned. At-Tabari takes this as the destination after death, and the Muyassar adds its purpose, for reckoning and recompense. As-Sa'di offers two senses. It may be the return in the Hereafter, where He repays you for what you did; or the two clauses together may be a proof of the resurrection drawn from the first creation, which he calls the Qur'an's own way. That proof has its fullest treatment in the reflection on 30:27.",
+            "bn": "আয়াতের শেষ কথা: ওয়া ইলাইহি তুরজাঊন, আর তাঁর কাছেই তোমাদের ফিরিয়ে নেওয়া হবে। তাবারী এর অর্থ নেন মৃত্যুর পরের গন্তব্য। মুয়াসসার উদ্দেশ্যটাও যোগ করে: হিসাব আর প্রতিদানের জন্য। সা'দী দুটি অর্থের কথা বলেন। হতে পারে এটি আখিরাতের প্রত্যাবর্তন, যেখানে তিনি তোমাদের কাজের প্রতিদান দেবেন। আবার হতে পারে দুটি অংশ মিলে পুনরুত্থানের প্রমাণ, প্রথম সৃষ্টি থেকে টানা। তাঁর ভাষায় এটাই কুরআনের নিজস্ব পদ্ধতি। এ প্রমাণের বিস্তারিত আলোচনা আছে ৩০:২৭ আয়াতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Report Ibn Kathir Adds",
+          "bn": "ইবন কাসীরের আনা একটি বর্ণনা"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir closes his comment on this verse with a report carried from Jabir (RA), and he calls it gharib, a solitary report, by the route he cites. Ibn Majah also records it in his Sunan (4010) and gives no grading. It is mentioned here only so that a reader who meets it knows where it stands.",
+            "bn": "এ আয়াতের আলোচনা ইবন কাসীর শেষ করেন জাবির (রাঃ) থেকে আসা একটি বর্ণনা দিয়ে। নিজের আনা সূত্রে তিনি একে বলেছেন গরীব, অর্থাৎ একক সূত্রের বর্ণনা। ইবন মাজাহও তাঁর সুনানে এটি এনেছেন (৪০১০), কোনো মান উল্লেখ করেননি। এখানে এর উল্লেখ শুধু এজন্য যে, কোনো পাঠক বর্ণনাটি পেলে যেন জানেন তার অবস্থান কী।"
+          },
+          {
+            "en": "Emigrants back from Abyssinia tell of an old woman whom a youth pushed to the ground, breaking her water vessel, and who spoke to him of the Day when hands and feet will tell what they did. Nothing in this article rests on it. That limbs will speak is settled by the verses themselves, here and in 36:65. Nor does the story license anything against the people of that land.",
+            "bn": "হাবশা থেকে ফেরা মুহাজিরেরা এক বৃদ্ধার কথা বলেন। এক যুবক তাঁকে ধাক্কা দিয়ে ফেলে দেয়, তাঁর পানির পাত্র ভেঙে যায়। তিনি তাকে সেই দিনের কথা বলেন, যেদিন হাত-পা বলে দেবে তারা কী করেছিল। এ লেখার কোনো কথা এই বর্ণনার উপর দাঁড়িয়ে নেই। অঙ্গপ্রত্যঙ্গ যে কথা বলবে, তা আয়াত থেকেই প্রমাণিত, এখানেও, ৩৬:৬৫ আয়াতেও। ঘটনাটি সে দেশের মানুষের বিরুদ্ধেও কিছুর অনুমতি দেয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "While the Tongue Still Chooses",
+          "bn": "জিহ্বার ইচ্ছা থাকতে থাকতে"
+        },
+        "p": [
+          {
+            "en": "What follows is our own reflection. The people of this verse learn two things late: that their bodies were never on their side against the truth, and that speech had always been a gift. A living reader has both facts early. The tongue can still say, I did this, I was wrong, before any other part of the body is asked. In the account from Ibn 'Abbas (RA), the tongues do confess in the end, but only after every denial has failed. The same admission, made tonight in private to the One who already knows, is repentance.",
+            "bn": "এরপরের কথাগুলো আমাদের নিজেদের ভাবনা। এ আয়াতের মানুষগুলো দুটি জিনিস জানতে পারে দেরিতে। সত্যের বিরুদ্ধে তাদের শরীর কখনোই তাদের পক্ষে ছিল না। আর কথা বলার শক্তি আগাগোড়াই ছিল আল্লাহর দান। জীবিত পাঠক দুটোই জেনে যান সময় থাকতে। শরীরের আর কোনো অঙ্গকে জিজ্ঞেস করার আগেই জিহ্বা বলতে পারে, আমি এটা করেছি, আমার ভুল হয়েছে। ইবন আব্বাস (রাঃ)-এর বর্ণনায় জিহ্বা শেষ পর্যন্ত স্বীকার করে, তবে সব অস্বীকার ব্যর্থ হওয়ার পরে। সেই একই স্বীকারোক্তি আজ রাতে একান্তে তাঁর কাছে করা যায়, যিনি আগে থেকেই সব জানেন। তার নাম তওবা।"
+          },
+          {
+            "en": "A witness can also speak in a person's favour. A general narration in Sahih al-Bukhari (609), not attached to this verse and quoted in the reflection on 5:58, says that whatever hears the call to prayer will testify for the one who gave it. So the skin need not be feared as an enemy. It will report what it was part of, and today that is still being decided: the hand that helped someone up as well as the hand that pushed someone down. Allah will make it speak. What it has to say is being written now.",
+            "bn": "সাক্ষী তো মানুষের পক্ষেও কথা বলতে পারে। সহীহ বুখারীর (৬০৯) একটি সাধারণ বর্ণনায় আছে, আযানের আওয়াজ যা কিছুর কানে পৌঁছায়, সবই মুয়াযযিনের পক্ষে সাক্ষ্য দেবে। বর্ণনাটি এ আয়াতের সঙ্গে যুক্ত নয়, পুরো ভাষ্য আছে ৫:৫৮ আয়াতের আলোচনায়। চামড়াকে তাই শত্রু ভেবে ভয় পাওয়ার কিছু নেই। সে যার অংশ ছিল, তা-ই জানাবে, আর সেটা কী হবে তা আজও ঠিক হয়ে যায়নি। যে হাত কাউকে ধাক্কা দিয়ে ফেলে সে যেমন বলবে, তেমনি বলবে সেই হাতও, যে কাউকে ধরে তোলে। আল্লাহ তাকে কথা বলাবেন। সে কী বলবে, তা লেখা হচ্ছে এখন।"
+          }
+        ]
+      }
+    ]
+  },
   "41:22": {
     "sections": [
       {

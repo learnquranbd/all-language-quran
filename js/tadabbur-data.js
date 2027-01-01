@@ -74783,6 +74783,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When you are brought safely out of something, call it mercy from Allah before you call it your own doing, and stay with those who believe while it is still hard.",
     "lessonBn": "কোনো বিপদ থেকে নিরাপদে বেরিয়ে এলে নিজের কৃতিত্ব বলার আগে তাকে আল্লাহর রহমত বলুন, আর কঠিন সময়েই ঈমানদারদের সঙ্গে থাকুন।"
+  },
+  "41:21": {
+    "reflectionEn": "The evidence has been given, and it came from their own skin. So they turn on it: why did you testify against us? They do not say that the witness lied. They only ask why it spoke. The skin does not apologise. Allah made us speak, it says, He who made everything speak. Then the answer widens: He created you the first time, and to Him you are returned. I speak of my body as mine, as if it will always take my side. But it belonged to its Maker before it was ever lent to me, and it goes back to Him with everything it has lived through. Would I treat my hands, my eyes and my tongue differently today if I remembered whose they are?",
+    "reflectionBn": "সাক্ষ্য দেওয়া হয়ে গেছে, আর তা এসেছে তাদের নিজেদের চামড়া থেকে। তাই তারা চামড়ার দিকেই ফিরে বলে, আমাদের বিরুদ্ধে সাক্ষ্য দিলে কেন? সাক্ষী মিথ্যা বলেছে, এ কথা তারা বলে না। শুধু জানতে চায়, সে মুখ খুলল কেন। চামড়া ক্ষমা চায় না। বলে, আল্লাহ আমাদের কথা বলিয়েছেন, যিনি সবকিছুকে কথা বলিয়েছেন। তারপর জবাব আরও বড় হয়: প্রথমবার তোমাদের সৃষ্টি করেছেন তিনিই, আর তাঁর কাছেই তোমাদের ফেরা। আমি বলি 'আমার শরীর', যেন সে সব সময় আমার পক্ষেই থাকবে। অথচ আমার হাতে আসার আগেই সে ছিল তার স্রষ্টার, আর যা কিছুর ভেতর দিয়ে গেছে সব নিয়ে তাঁর কাছেই ফিরবে। এগুলো কার, সে কথা মনে থাকলে আজ কি আমার হাত, চোখ আর জিহ্বার সঙ্গে আমার আচরণ অন্য রকম হতো?",
+    "pointsEn": [
+      "If my skin were asked about this past week, which hour would I most want it to leave out?",
+      "When the truth about me comes out, do I ask whether it is true, or only why someone told it?",
+      "What have I been defending in myself that I could simply admit to Allah tonight?",
+      "My tongue can still choose its words today. What does it need to say while the choice is mine?",
+      "Is there someone weaker than me whose hurt nobody else saw, and how can I put it right?"
+    ],
+    "pointsBn": [
+      "গত এক সপ্তাহ নিয়ে আমার চামড়াকে জিজ্ঞেস করা হলে কোন সময়টুকু সে বাদ দিক বলে আমি সবচেয়ে বেশি চাইতাম?",
+      "আমার সম্পর্কে সত্য কথা বেরিয়ে এলে আমি কি দেখি কথাটা সত্য কি না, নাকি শুধু জানতে চাই কে বলল আর কেন বলল?",
+      "নিজের কোন দোষের পক্ষে আমি এতদিন সাফাই গেয়ে আসছি, যা আজ রাতেই আল্লাহর কাছে সোজাসুজি স্বীকার করে নেওয়া যায়?",
+      "আজও আমার জিহ্বা নিজের কথা নিজে বেছে নিতে পারে। এই সুযোগ থাকতে থাকতে তার কোন কথাটা বলে ফেলা দরকার?",
+      "আমার চেয়ে দুর্বল এমন কেউ কি আছে, যার কষ্ট আর কেউ দেখেনি? আমি কীভাবে তা শুধরে দিতে পারি?"
+    ],
+    "lessonEn": "The body you use belongs to Allah, who can make any part of it speak; own your faults before Him now, while your tongue is still free to choose its words.",
+    "lessonBn": "যে শরীর আপনি ব্যবহার করছেন তা আল্লাহর, এর যেকোনো অংশকে তিনি কথা বলাতে পারেন। তাই জিহ্বা যতক্ষণ নিজের কথা নিজে বেছে নিতে পারছে, ততক্ষণেই তাঁর কাছে নিজের দোষ স্বীকার করুন।"
   }
 };
 
