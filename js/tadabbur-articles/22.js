@@ -1527,6 +1527,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "22:17": {
+    "sections": [
+      {
+        "h": {
+          "en": "Six Names, One Sentence",
+          "bn": "ছয় নাম, এক বাক্য"
+        },
+        "p": [
+          {
+            "en": "Inna alladhina amanu wa-lladhina hadu wa-s-sabi'ina wa-n-nasara wa-l-majusa wa-lladhina ashraku: those who believed, those who became Jews, the Sabians, the Christians, the Magians, and those who associated partners with Allah. Six names come in a row with only 'and' between them. As-Sa'di calls them the groups of the people of the earth. Then the sentence arrives at what it has to say about them all: Allah will judge between them on the Day of Resurrection.",
+            "bn": "ইন্নাল্লাযীনা আমানূ ওয়াল্লাযীনা হাদূ ওয়াস সাবিঈনা ওয়ান নাসারা ওয়াল মাজূসা ওয়াল্লাযীনা আশরাকূ: যারা ঈমান এনেছে, যারা ইয়াহুদি হয়েছে, সাবিয়ী, খ্রিস্টান, অগ্নিপূজক, আর যারা আল্লাহর সঙ্গে শরিক করেছে। একের পর এক ছয়টি নাম, মাঝখানে শুধু 'আর'। সা'দী এদের বলেন পৃথিবীবাসীর নানা দল। এরপর বাক্যটি সবার সম্পর্কে তার আসল কথায় পৌঁছায়: কিয়ামতের দিন আল্লাহ তাদের মধ্যে ফয়সালা করবেন।"
+          },
+          {
+            "en": "Most of the names get a short gloss. For al-Qurtubi the believers are those who believed in Allah and in Muhammad ﷺ; the Jews are those who trace themselves to the religion of Musa (AS), the Christians to that of Isa (AS); and those who associated are the Arabs who worshipped idols. Ibn Kathir words the last more widely: they worshipped others along with Allah. As-Sa'di arranges the list. Believers, Jews, Christians and Sabians he puts together as people given the Book, then come the Magians, then the idolaters.",
+            "bn": "বেশির ভাগ নামের ব্যাখ্যা তাফসীরকারেরা অল্প কথায় সেরেছেন। কুরতুবীর কাছে মুমিন তারা, যারা আল্লাহ ও মুহাম্মাদ ﷺ-এর উপর ঈমান এনেছে। ইয়াহুদিরা নিজেদের মূসা (আঃ)-এর ধর্মের সঙ্গে যুক্ত করে, খ্রিস্টানরা ঈসা (আঃ)-এর ধর্মের সঙ্গে। আর যারা শরিক করেছে, তারা মূর্তিপূজারি আরব। শেষ দলটিকে ইবন কাসীর আরও বড় করে দেখেন: তারা আল্লাহর সঙ্গে অন্যেরও ইবাদত করেছে। সা'দী তালিকাটা সাজিয়ে নেন। মুমিন, ইয়াহুদি, খ্রিস্টান ও সাবিয়ীদের তিনি একসঙ্গে রাখেন কিতাবপ্রাপ্ত হিসেবে, তারপর অগ্নিপূজক, তারপর মুশরিক।"
+          },
+          {
+            "en": "Two other verses open almost the same way, 2:62 and 5:69. Each names four groups, then sets out a condition, belief in Allah and the Last Day with righteous work, and a promise for whoever meets it. Here two more names are added, and neither the condition nor the promise is spoken. Only the Judge and the Day are named. What the words for Jews and Christians first meant is told in the reflection on 2:62, and the condition itself is weighed in the one on 5:69.",
+            "bn": "আরও দুটি আয়াত প্রায় একই কথায় শুরু হয়, ২:৬২ ও ৫:৬৯। দুটিতেই চারটি দলের নাম। তারপর আসে একটা শর্ত: আল্লাহ ও শেষ দিনের উপর ঈমান, সঙ্গে নেক আমল। যে তা পূরণ করে, তার জন্য থাকে প্রতিশ্রুতি। এখানে নাম দুটি বেশি, কিন্তু শর্তের কথা নেই, প্রতিশ্রুতির কথাও নেই। বলা হয়েছে শুধু বিচারকের কথা, আর সেই দিনের কথা। ইয়াহুদি ও খ্রিস্টান শব্দ দুটির গোড়ার অর্থ আছে ২:৬২-এর আলোচনায়, আর শর্তটির বিশ্লেষণ ৫:৬৯-এর আলোচনায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Name Nobody Could Settle",
+          "bn": "যে নামের মীমাংসা হয়নি"
+        },
+        "p": [
+          {
+            "en": "About the Sabians the commentators on this verse do not agree. At-Tabari relays from Qatadah that they worship the angels, pray toward the qiblah and read the Zabur. Al-Qurtubi says they are a people who worship the stars. The Muyassar says they remained on their natural disposition, with no settled religion to follow. Al-Jalalayn counts them as a sect of the Jews. Ibn Kathir only reminds the reader that he has introduced them in Surah al-Baqarah, along with how people differed over them.",
+            "bn": "সাবিয়ীদের ব্যাপারে এ আয়াতের তাফসীরকারেরা একমত নন। তাবারী কাতাদার কথা আনেন: তারা ফেরেশতাদের ইবাদত করে, কিবলার দিকে সালাত পড়ে, যাবূর তিলাওয়াত করে। কুরতুবী বলেন, তারা নক্ষত্রপূজারি এক জাতি। মুয়াসসারের মতে তারা নিজেদের ফিতরাতের উপরই রয়ে গেছে, মেনে চলার মতো কোনো স্থির ধর্ম তাদের নেই। জালালাইন তাদের ধরে ইয়াহুদিদের একটি দল হিসেবে। ইবন কাসীর শুধু মনে করিয়ে দেন, সূরা বাকারায় তিনি তাদের পরিচয় দিয়ে এসেছেন, আর তাদের নিয়ে মানুষের মতভেদও সেখানে বলেছেন।"
+          },
+          {
+            "en": "Their comments on 2:62 widen the gap. As-Sa'di holds there that the Sabians were among the groups of the Christians. Al-Baghawi relays from 'Umar and Ibn 'Abbas (RA) that they were a people from the People of the Book, and from Mujahid that they were a tribe toward Sham, between the Jews and the Magians. Still more reports stand in the reflection on 5:69. No answer is chosen here. A name that such scholars could not fix on one people is not one for a reader to fix on anybody now.",
+            "bn": "২:৬২ আয়াতে তাঁদের মন্তব্য দেখলে দূরত্বটা আরও বাড়ে। সা'দী সেখানে বলেন, সাবিয়ীরা ছিল খ্রিস্টানদেরই একটি দল। বাগাভী উমর ও ইবন আব্বাস (রাঃ) থেকে আনেন যে তারা আহলে কিতাবের একটি জাতি। আর মুজাহিদ থেকে আনেন, তারা শামের দিকের এক গোত্র, ইয়াহুদি আর অগ্নিপূজকদের মাঝামাঝি। আরও বর্ণনা আছে ৫:৬৯-এর আলোচনায়। এখানে কোনো মত বেছে নেওয়া হলো না। এত বড় আলেমরা যে নাম একটি জাতির উপর স্থির করতে পারেননি, পাঠকও আজ তা কারও গায়ে বসিয়ে দিতে পারেন না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where the Magians Are Named",
+          "bn": "অগ্নিপূজকদের নাম যেখানে"
+        },
+        "p": [
+          {
+            "en": "Al-majus, the Magians, appear nowhere else in the Qur'an. At-Tabari describes them as those who revered fires and served them, and the Muyassar as worshippers of fire. Qatadah, in at-Tabari's report, adds the sun and the moon. Al-Qurtubi adds a belief: they say the world has two origins, light and darkness. These are the commentators' descriptions. The verse itself gives the name and goes on, as it does with the others, and places them with the rest before one Judge.",
+            "bn": "আল-মাজূস, অর্থাৎ অগ্নিপূজকদের নাম কুরআনে আর কোথাও নেই। তাবারীর বর্ণনায় তারা আগুনকে বড় করে দেখত, তার সেবা করত। মুয়াসসারের ভাষায় তারা আগুনের পূজারি। তাবারীর আনা বর্ণনায় কাতাদা সূর্য ও চাঁদের কথাও যোগ করেন। কুরতুবী জানান তাদের একটি বিশ্বাস: জগতের মূল দুটি, আলো আর অন্ধকার। এসব তাফসীরকারদের দেওয়া বিবরণ। আয়াত নিজে শুধু নামটা বলে এগিয়ে যায়, অন্যদের বেলায় যেমন, আর সবার সঙ্গে তাদেরও দাঁড় করায় এক বিচারকের সামনে।"
+          },
+          {
+            "en": "Qatadah also counted. In at-Tabari's report he says the religions are six; in al-Qurtubi's, five. Both keep the same point, that only one of them belongs to the Most Merciful. So naming six groups in one line does not place six beliefs on one level. At-Tabari, Ibn Kathir, al-Qurtubi and the Muyassar all say how the judging ends, the Garden for those who believed and the Fire for those who disbelieved. What the verse withholds is any leave for us to hold that court early.",
+            "bn": "কাতাদা একটা হিসাবও দিয়েছেন। তাবারীর বর্ণনায় তিনি বলেন ধর্ম ছয়টি, কুরতুবীর বর্ণনায় পাঁচটি। দুই বর্ণনাতেই একটা কথা একই থাকে: এগুলোর মধ্যে রহমানের ধর্ম একটিই। কাজেই এক লাইনে ছয় দলের নাম আসা মানে ছয় বিশ্বাসকে এক কাতারে রাখা নয়। ফয়সালার শেষ কোথায়, তা তাবারী, ইবন কাসীর, কুরতুবী ও মুয়াসসার সবাই বলেন: যারা ঈমান এনেছে তাদের জন্য জান্নাত, যারা কুফরি করেছে তাদের জন্য আগুন। তবে সেই আদালত আগেভাগে বসানোর অনুমতি আয়াতটি আমাদের দেয় না।"
+          },
+          {
+            "en": "Three of the six names stand together in a general narration, which none of the commentaries read here attaches to this verse. Al-Bukhari (1385) records it from Abu Hurayrah (RA). Its gist is that every child is born upon the fitra, the natural disposition, and that his parents make him a Jew, a Christian or a Magian; the wording is in the reflection on 7:172. It reminds me how much of what a person is called comes from home. Whoever was raised on faith did not choose the house he was born in.",
+            "bn": "ছয়টি নামের তিনটি একসঙ্গে এসেছে একটি সাধারণ বর্ণনায়। এখানে দেখা কোনো তাফসীর সেটিকে এ আয়াতের সঙ্গে জোড়েনি। বুখারী (১৩৮৫) তা এনেছেন আবু হুরাইরা (রাঃ) থেকে। সারকথা হলো, প্রতিটি শিশু ফিতরাতের উপর জন্মায়, পরে তার বাবা-মা তাকে ইয়াহুদি, খ্রিস্টান বা অগ্নিপূজক বানায়। পুরো কথাটা আছে ৭:১৭২-এর আলোচনায়। মানুষের পরিচয়ের কতটা যে ঘর থেকে আসে, বর্ণনাটি তা মনে করিয়ে দেয়। যে ঈমানের পরিবেশে বড় হয়েছে, জন্মের ঘরটা সে নিজে বেছে নেয়নি।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Party Missing From the List",
+          "bn": "যে দলের নাম তালিকায় নেই"
+        },
+        "p": [
+          {
+            "en": "At-Tabari begins his comment with people the verse does not name. The judging between these hypocrites who worship Allah on an edge, he writes, and the idolaters, the Jews, the Sabians, the Christians and the Magians, and those who believed in Allah and His messengers, belongs to Allah. He has carried the man of 22:11 forward and stood him among the parties to be judged. That placing suggests something uncomfortable: a person may be counted in the first group by everyone who knows him, and his case may still be open.",
+            "bn": "তাবারী ব্যাখ্যা শুরু করেন এমন লোকদের দিয়ে, আয়াতে যাদের নাম নেই। তিনি লেখেন, কিনারায় দাঁড়িয়ে আল্লাহর ইবাদত করা এই মুনাফিকরা, মুশরিক, ইয়াহুদি, সাবিয়ী, খ্রিস্টান ও অগ্নিপূজকরা, আর আল্লাহ ও তাঁর রাসূলদের উপর ঈমান আনা মানুষেরা, এদের সবার মধ্যে ফয়সালার ভার আল্লাহর। ২২:১১ আয়াতের লোকটিকে তিনি এখানে টেনে এনে বিচারের অপেক্ষায় থাকা দলগুলোর মধ্যে দাঁড় করিয়েছেন। এ থেকে একটা অস্বস্তিকর কথা মনে আসে। চেনা সবাই হয়তো একজনকে প্রথম দলেই গোনে, অথচ তার মামলা তখনো খোলা।"
+          },
+          {
+            "en": "The verse also stands inside a passage that keeps its direction. 22:16 closes by saying that Allah guides whom He intends. After the six names, 22:18 turns the listener's eyes to everything in the heavens and the earth that prostrates to Him, and 22:19 comes back to two adversaries who dispute about their Lord. As-Sa'di hears in 22:19 the details of the judging promised here, and the reflection on that verse follows him through it. This verse stops earlier, at the promise.",
+            "bn": "আয়াতটি যে ধারার মধ্যে এসেছে, তার দিকটাও ঠিক থাকে। ২২:১৬ শেষ হয় এ কথায় যে আল্লাহ যাকে চান হেদায়াত দেন। ছয়টি নামের পর ২২:১৮ শ্রোতার চোখ ফেরায় আসমান-জমিনের সেই সবকিছুর দিকে, যা তাঁকে সেজদা করে। তারপর ২২:১৯ আবার ফিরে আসে দুই প্রতিপক্ষের কাছে, যারা তাদের রবকে নিয়ে বিবাদ করে। এখানে যে ফয়সালার কথা দেওয়া হলো, সা'দীর মতে ২২:১৯-এ তারই বিস্তারিত বিবরণ। সে আলোচনা ওই আয়াতের লেখায় আছে। এ আয়াত থামে তার আগেই, প্রতিশ্রুতির জায়গায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Inna, and Then Inna Again",
+          "bn": "ইন্না, তারপর আবার ইন্না"
+        },
+        "p": [
+          {
+            "en": "Inna, indeed, comes three times. The first opens the list, and before its sentence is complete a second inna begins: indeed Allah will judge between them. Al-Qurtubi explains that this whole second statement is the predicate of the first, as one might say, inna Zaydan inna al-khayra 'indahu, indeed Zayd, indeed good is with him. He and at-Tabari both cite a line of poetry built the same way, about a caliph. The first inna points at six groups of people; the second and the third point at Allah.",
+            "bn": "ইন্না, অর্থাৎ নিশ্চয়ই, আয়াতে এসেছে তিনবার। প্রথমটি দিয়ে তালিকা শুরু। সেই বাক্য শেষ হওয়ার আগেই আসে দ্বিতীয়টি: নিশ্চয়ই আল্লাহ তাদের মধ্যে ফয়সালা করবেন। কুরতুবী বোঝান, দ্বিতীয় এই পুরো কথাটাই প্রথমটির খবর। যেমন কেউ বলে, ইন্না যায়দান ইন্নাল খাইরা ইনদাহ: নিশ্চয়ই যায়দ, নিশ্চয়ই কল্যাণ তার কাছে। একই গড়নের একটি কবিতার লাইন তিনি ও তাবারী দুজনেই আনেন, এক খলিফাকে নিয়ে। প্রথম ইন্না ইশারা করে মানুষের ছয়টি দলের দিকে, দ্বিতীয় ও তৃতীয়টি আল্লাহর দিকে।"
+          },
+          {
+            "en": "Why it is allowed is disputed. At-Tabari hears the sense of a condition and its answer, as if it were said: whoever holds to one of these religions, the judging between him and those who oppose him rests with Allah. Al-Farra', in al-Qurtubi, permits the double inna here for that same reason and refuses it in an ordinary sentence about Zayd and his brother. Abu Ishaq rejects the restriction, since inna may enter upon any subject. Al-Qurtubi reports both, and the dispute changes nothing in the meaning.",
+            "bn": "এমন গড়ন কেন চলে, তা নিয়ে মতভেদ আছে। তাবারী এতে শর্ত ও তার জবাবের অর্থ শোনেন। যেন বলা হলো: যে এই ধর্মগুলোর কোনো একটির উপর আছে, তার আর তার বিরোধীদের মধ্যে ফয়সালার ভার আল্লাহর। কুরতুবীর বর্ণনায় ফাররা ঠিক এই কারণেই এখানে দুবার ইন্না মেনে নেন, কিন্তু যায়দ ও তার ভাইকে নিয়ে সাধারণ একটা বাক্যে মানেন না। আবু ইসহাক এই সীমা টানা নাকচ করেন, কারণ যেকোনো উদ্দেশ্যের আগেই ইন্না বসতে পারে। কুরতুবী দুই মতই তুলে দেন। এতে অর্থের কোনো হেরফের হয় না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Told Apart at Last",
+          "bn": "অবশেষে আলাদা হওয়া"
+        },
+        "p": [
+          {
+            "en": "Yafsilu baynahum: He will judge, or separate, between them. Al-Qurtubi gives two verbs for it, He decrees and He rules. At-Tabari says it will be with justice in the decree, and that the separation is itself the outcome, the Fire for all those other parties and the Garden for those who believed in Him and His messengers. Ibn Kathir says He rules between them with justice. Ma'arif al-Qur'an notes that the verse states only that Allah will decide; what the decision is, the Qur'an tells in several other places.",
+            "bn": "ইয়াফসিলু বাইনাহুম: তিনি তাদের মধ্যে ফয়সালা করবেন, তাদের আলাদা করে দেবেন। কুরতুবী এর জন্য দুটি ক্রিয়া দেন: তিনি সিদ্ধান্ত দেবেন, তিনি বিচার করবেন। তাবারী বলেন, তা হবে ইনসাফের রায় দিয়ে। আর পরিণতিটাই সেই আলাদা করা: বাকি সব দলের জন্য আগুন, আর যারা তাঁর ও তাঁর রাসূলদের উপর ঈমান এনেছে তাদের জন্য জান্নাত। ইবন কাসীরও বলেন, তিনি ন্যায়ের সঙ্গে বিচার করবেন। মাআরিফুল কুরআন খেয়াল করায়, আয়াতটি শুধু এটুকু বলে যে ফয়সালা আল্লাহ করবেন। ফয়সালাটা কী, কুরআন তা বলেছে অন্য কয়েক জায়গায়।"
+          },
+          {
+            "en": "Al-Qurtubi adds another view, with no name attached. The separating is that Allah will make them know who was right and who was wrong by a knowledge that cannot be resisted, whereas today the two are told apart by looking and by reasoning. On this view the Day ends the need for argument, and until then truth is reached by study and proof. In 32:25 the same words return with a subject, whatever they used to differ about, and 22:69 says it to the disputants directly.",
+            "bn": "কুরতুবী আরেকটি মতও আনেন, কার মত তা না বলে। ফয়সালা মানে আল্লাহ তাদের জানিয়ে দেবেন কে হকের উপর ছিল আর কে বাতিলের উপর, এমন জ্ঞান দিয়ে যা অস্বীকার করার উপায় থাকবে না। আর আজ দুটিকে আলাদা করতে হয় ভেবেচিন্তে, দলিল দিয়ে। এ মতে সেদিন তর্কের প্রয়োজন ফুরিয়ে যাবে, তার আগে সত্যে পৌঁছানোর পথ হলো জানা আর প্রমাণ খোঁজা। ৩২:২৫ আয়াতে একই কথা ফিরে আসে বিষয়সহ: যা নিয়ে তারা মতভেদ করত। আর ২২:৬৯ কথাটা বিবাদকারীদের সরাসরি শুনিয়ে দেয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Judge Needs No Informant",
+          "bn": "বিচারকের খবরদাতা লাগে না"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha 'ala kulli shay'in shahid: indeed Allah is Witness over everything. At-Tabari applies it to the deeds of these groups and to all else, nothing of it hidden from Him. Al-Qurtubi lists deeds, movements and words. Ibn Kathir goes inward: He witnesses what they do, preserves what they say, and knows their secrets and what their consciences conceal. As-Sa'di joins the ending to the judging. They are repaid for deeds that He preserved, recorded and witnessed, and that, he says, is why the verse closes with this name.",
+            "bn": "ইন্নাল্লাহা আলা কুল্লি শাইইন শাহীদ: নিশ্চয়ই আল্লাহ সবকিছুর সাক্ষী। তাবারীর মতে এর মধ্যে আছে এই দলগুলোর আমল, আর বাকি সবকিছুও। তার কিছুই তাঁর কাছে গোপন নয়। কুরতুবী গুনে দেন কাজ, নড়াচড়া আর কথা। ইবন কাসীর যান আরও ভেতরে: তিনি তাদের কাজের সাক্ষী, কথার সংরক্ষক, আর জানেন তাদের গোপন বিষয় ও মনের ভেতর লুকানো সব। সা'দী শেষাংশটিকে বিচারের সঙ্গে জুড়ে দেন। যে আমলের প্রতিদান তারা পাবে, আল্লাহ তা সংরক্ষণ করেছেন, লিখে রেখেছেন, নিজে দেখেছেন। তাঁর মতে আয়াতের শেষে এ কথা আসার কারণ এটাই।"
+          },
+          {
+            "en": "A human judge was not there. He depends on witnesses, and they forget, take sides or stay silent. In this verse He who judges is He who witnessed, so nothing has to be carried to Him and nothing can be kept from Him. That is a comfort to anyone whose good was never noticed or whose wrong was never believed. It is also a warning to me, because the same sight takes in the distance between what I say of my faith and what I do with it.",
+            "bn": "মানুষ বিচারক ঘটনার সময় সেখানে ছিলেন না। তাঁকে ভরসা করতে হয় সাক্ষীর উপর। সাক্ষী ভুলে যায়, পক্ষ নেয়, কখনো চুপ করে থাকে। এ আয়াতে যিনি বিচার করবেন, তিনিই দেখেছেন। তাঁর কাছে কোনো খবর পৌঁছে দিতে হয় না, কিছু লুকানোও যায় না। যার ভালো কাজ কেউ খেয়াল করেনি, কিংবা যার উপর হওয়া জুলুমের কথা কেউ বিশ্বাস করেনি, তার জন্য এতে সান্ত্বনা আছে। আমার জন্য সতর্কবার্তাও আছে। ঈমান নিয়ে মুখে যা বলি আর কাজে যা করি, দুটির দূরত্বটাও তো তিনি দেখছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Wronged, and Pleaded For",
+          "bn": "নবী ﷺ যার পক্ষে দাঁড়াবেন"
+        },
+        "p": [
+          {
+            "en": "None of the commentaries read here attaches a hadith to this verse, and none gives an occasion for it. A general narration speaks of the same Day. Abu Dawud (3052) records it, without a grading of his own, through sons of the Companions from their fathers. The Messenger of Allah ﷺ said: \"Beware, if anyone wrongs a contracting man, or diminishes his right, or forces him to work beyond his capacity, or takes from him anything without his consent, I shall plead for him on the Day of Judgment.\"",
+            "bn": "এখানে দেখা কোনো তাফসীর এ আয়াতের সঙ্গে কোনো হাদীস জোড়েনি, নাযিলের কোনো উপলক্ষও বলেনি। তবে সেই একই দিনের কথা আছে একটি সাধারণ বর্ণনায়। আবু দাউদ (৩০৫২) তা এনেছেন সাহাবীদের সন্তানদের সূত্রে, তাঁদের পিতাদের থেকে। নিজে কোনো মান বলেননি। আল্লাহর রাসূল ﷺ বলেছেন: \"সাবধান! যে চুক্তিবদ্ধ কারও উপর জুলুম করবে, বা তার হক কমিয়ে দেবে, বা সাধ্যের বাইরে তার উপর বোঝা চাপাবে, বা তার মনের সম্মতি ছাড়া তার কাছ থেকে কিছু নেবে, কিয়ামতের দিন আমি তার পক্ষে দাঁড়াব।\" (আমাদের অনুবাদ)"
+          },
+          {
+            "en": "The contracting man, in Arabic mu'ahad, is someone outside the faith who lives under a covenant with the Muslims. So on the Day when Allah judges between the communities, a wrong done to such a person is not lost under the difference of religion, and whoever did it cannot shelter behind the name believer. Knowing that the last verdict belongs to Allah does not make anyone's rights smaller now. It means each right, whoever holds it, will be asked about in front of the Witness.",
+            "bn": "আরবিতে শব্দটি মুআহাদ: মুসলিমদের সঙ্গে চুক্তির অধীনে থাকা অন্য ধর্মের মানুষ। কাজেই আল্লাহ যেদিন সম্প্রদায়গুলোর মধ্যে ফয়সালা করবেন, সেদিন এমন মানুষের উপর করা জুলুম ধর্মের পার্থক্যের আড়ালে হারিয়ে যাবে না। যে জুলুম করেছে, মুমিন নামটা তাকে আড়াল দেবে না। শেষ ফয়সালা আল্লাহর, এ কথা জানা মানে এখন কারও হক ছোট হয়ে যাওয়া নয়। হক যারই হোক, তার হিসাব হবে সেই সাক্ষীর সামনেই।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Leaving the Bench to Him",
+          "bn": "বিচারের আসন তাঁরই থাক"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse names communities in order to say who will judge between them and when. It describes that, and it licenses nothing against any living person or community: no insult, no harm, no right withheld. It gives no reader the verdict on a neighbour, whose last state Allah alone knows. Nor does it say that the truth cannot be known or that every path ends in one place. A believer may hold his faith with certainty and still leave the judging of people where this verse leaves it.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সম্প্রদায়গুলোর নাম নেয় এটুকু জানাতে যে তাদের মধ্যে ফয়সালা কে করবেন আর কবে। আয়াত এটুকুই বলে। কোনো জীবিত মানুষ বা সম্প্রদায়ের বিরুদ্ধে সে কোনো কিছুর অনুমতি দেয় না: অপমানের নয়, ক্ষতির নয়, কারও হক আটকে রাখারও নয়। প্রতিবেশীর পরিণতির রায়ও পাঠকের হাতে তুলে দেয় না, তার শেষ অবস্থা কেবল আল্লাহই জানেন। আবার এ কথাও বলে না যে সত্য জানার উপায় নেই, বা সব পথ একই জায়গায় পৌঁছায়। মুমিন নিজের ঈমানে নিশ্চিত থেকেও মানুষের বিচার সেখানেই ছেড়ে দিতে পারেন, যেখানে এ আয়াত ছেড়েছে।"
+          },
+          {
+            "en": "What is left to me is the file with my own name on it. I can stop announcing where others will end. I can look for one right I owe to someone who does not share my faith, a wage, a debt, a fair word, and settle it this week. And I can do one good deed that only the Witness will know of. If the names were lifted from all of us tonight, what would He find that shows which of them was truly mine?",
+            "bn": "আমার হাতে থাকে শুধু নিজের নাম লেখা হিসাবটুকু। কার শেষ কোথায়, সে ঘোষণা দেওয়া আমি বন্ধ করতে পারি। আমার ধর্মের নয় এমন কারও কাছে একটা হক বাকি আছে কি না খুঁজে দেখতে পারি: মজুরি, দেনা কিংবা একটা ন্যায্য কথা। এই সপ্তাহেই তা চুকিয়ে দিতে পারি। আর এমন একটা নেক কাজ করতে পারি, যার খবর সেই সাক্ষী ছাড়া আর কেউ জানবে না। আজ রাতে সবার গা থেকে নামগুলো তুলে নিলে, কোন নামটা সত্যিই আমার ছিল, তা বোঝানোর মতো কী পাবেন তিনি?"
+          }
+        ]
+      }
+    ]
+  },
   "22:18": {
     "sections": [
       {

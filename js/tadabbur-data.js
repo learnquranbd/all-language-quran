@@ -77001,6 +77001,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Your effort and your prayers are both counted, and so is what you hoped for in them: ask Allah for good in both worlds, and take account of yourself before He does.",
     "lessonBn": "আপনার খাটুনি আর দোয়া দুটোই গোনা হয়, গোনা হয় তার ভেতরের আশাটাও। তাই আল্লাহর কাছে দুই জগতের কল্যাণ চান, আর তিনি হিসাব নেওয়ার আগে নিজের হিসাব নিজে নিন।"
+  },
+  "22:17": {
+    "reflectionEn": "Six communities are named in one line, believers first and idolaters last, and the sentence ends without telling me who is who. It tells me who will decide, and when. Truth is not left open by this; the Judge knows it fully, and He has sent down guidance for whoever looks. What is closed is my seat on the bench. I have often spoken as if the Day had already been held and I had read out its results: this one is finished, that one is safe, and I of course am on the right side. But the One who judges is also the One who saw. He saw my private hours as clearly as my neighbour's. So what will He find under the name I carry?",
+    "reflectionBn": "এক লাইনে ছয়টি সম্প্রদায়ের নাম, শুরুতে মুমিন আর শেষে মুশরিক। কিন্তু কে কোথায় যাবে, সে তালিকা আয়াতটি আমার হাতে দেয় না। শুধু জানায়, ফয়সালা কে করবেন আর কবে। তার মানে এই নয় যে সত্যটা অজানা। যিনি বিচারক, তিনি তা পুরোপুরি জানেন, আর যে খোঁজে তার জন্য হেদায়াতও নাযিল করেছেন। বন্ধ শুধু বিচারকের আসনে আমার বসা। কতবার এমনভাবে কথা বলেছি, যেন সেই দিন পার হয়ে গেছে আর ফলাফল আমিই পড়ে শোনাচ্ছি: অমুক শেষ, তমুক বেঁচে গেল, আর আমি তো ঠিক দলেই আছি। অথচ যিনি বিচার করবেন, তিনি সব দেখেছেনও। প্রতিবেশীর একান্ত সময় যেমন দেখেছেন, আমারটাও তেমনি। যে নাম আমি বয়ে বেড়াই, তার নিচে তিনি কী পাবেন?",
+    "pointsEn": [
+      "When did I last speak about someone's end with Allah as if the matter had been given to me?",
+      "If the name of my religion were covered over for a day, what in my conduct would still show it?",
+      "Is there a person of another faith whose right I have treated lightly because of what he believes?",
+      "What do I do differently when I remember that the Judge needs no one to report me to Him?",
+      "Was my faith handed to me at home, and what have I done since to hold it for myself?"
+    ],
+    "pointsBn": [
+      "আল্লাহর কাছে কার কী পরিণতি হবে, এ নিয়ে শেষ কবে এমনভাবে কথা বলেছি, যেন ফয়সালার ভার আমার হাতে?",
+      "একদিনের জন্য আমার ধর্মের নামটা ঢেকে রাখলে, আমার আচরণের কোন জিনিসটা তবু তা চিনিয়ে দিত?",
+      "অন্য ধর্মের এমন কেউ কি আছে, যার হককে আমি হালকা করে দেখেছি শুধু তার বিশ্বাসের কারণে?",
+      "বিচারকের কাছে আমার খবর পৌঁছাতে কোনো সাক্ষী লাগে না, এ কথা মনে থাকলে আমি কোন কাজটা অন্যভাবে করি?",
+      "ঈমান কি আমি ঘর থেকেই পেয়েছি? পাওয়ার পর সেটাকে নিজের করে ধরে রাখতে কী করেছি?"
+    ],
+    "lessonEn": "Allah alone will judge between the communities, and He has witnessed everything. Leave the verdict on others with Him, give each person his right, and prepare your own case.",
+    "lessonBn": "সব সম্প্রদায়ের মধ্যে ফয়সালা করবেন একমাত্র আল্লাহ, আর তিনি সবকিছুর সাক্ষী। অন্যের রায় তাঁর হাতে ছেড়ে দিন, প্রত্যেকের হক আদায় করুন, আর নিজের হিসাবের প্রস্তুতি নিন।"
   }
 };
 
