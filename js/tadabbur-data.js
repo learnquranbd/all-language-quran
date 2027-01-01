@@ -76061,6 +76061,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Be truthful in what you say and do, and accept the truth when it reaches you, whoever brings it: Allah calls those who join the two the mindful.",
     "lessonBn": "কথায় ও কাজে সত্যনিষ্ঠ থাকুন, আর সত্য যার মুখেই আসুক, মেনে নিন: যারা এ দুটোকে মেলায়, আল্লাহ তাদেরই মুত্তাকী বলেছেন।"
+  },
+  "63:6": {
+    "reflectionEn": "They were invited to come and have the Messenger of Allah ask forgiveness for them, and they turned their heads. Now the verse says that whether he asks for them or not, it will be the same for them. Nothing is lacking in his prayer. What is missing is on their side: they did not want what it would have brought. The verse speaks of particular people whose hearts Allah knew, and it lets nobody pass that sentence on anyone alive. For me it holds a quieter warning. Others may love me, pray for me and plead for me, and I can be grateful for every word. But have I come myself? Is there something I keep asking others to pray about, which I have never yet brought to Allah?",
+    "reflectionBn": "তাদের ডাকা হয়েছিল, এসো, আল্লাহর রসূল তোমাদের জন্য ক্ষমা চাইবেন। তারা মাথা ঘুরিয়ে নিল। এবার আয়াত বলছে, তিনি তাদের জন্য ক্ষমা চান বা না চান, তাদের বেলায় দুটোই সমান। তাঁর দোয়ায় কোনো কমতি নেই। কমতিটা তাদের দিকে: সেই দোয়া যা এনে দিত, তারা তা চায়ইনি। আয়াতটি নির্দিষ্ট কিছু মানুষের কথা বলে, যাদের অন্তরের খবর আল্লাহ জানতেন। জীবিত কারও উপর এ রায় বসানোর অধিকার কারও নেই। আমার জন্য এখানে আছে নরম গলার একটা সতর্কবাণী। অন্যেরা আমাকে ভালোবাসতে পারে, আমার জন্য দোয়া করতে পারে, কাঁদতেও পারে। তাদের প্রতিটি কথার জন্য আমি কৃতজ্ঞ। কিন্তু আমি নিজে কি এসেছি? এমন কিছু কি আছে, যার জন্য সবার কাছে দোয়া চাই, অথচ নিজে কখনো আল্লাহর সামনে তুলে ধরিনি?",
+    "pointsEn": [
+      "What do I keep asking others to pray about that I have not yet brought to Allah myself?",
+      "When did I last say astaghfirullah and mean one particular thing by it?",
+      "Is there a habit I have repeated for so long that I no longer feel it as wrong?",
+      "Who is praying for me tonight, and what one step could I take to meet that prayer?",
+      "Have I ever decided in my heart that someone is beyond forgiveness, and who gave me that knowledge?"
+    ],
+    "pointsBn": [
+      "কোন ব্যাপারে আমি বারবার অন্যের কাছে দোয়া চাই, অথচ নিজে এখনো আল্লাহর কাছে তুলিনি?",
+      "শেষ কবে নির্দিষ্ট একটা গুনাহের কথা মনে রেখে আস্তাগফিরুল্লাহ বলেছি?",
+      "এমন কোনো অভ্যাস কি আছে, যা এত দিন ধরে করছি যে সেটাকে আর অন্যায় বলেই মনে হয় না?",
+      "আজ রাতে আমার জন্য কে দোয়া করছেন? সেই দোয়ার দিকে আমি কোন একটা পা বাড়াতে পারি?",
+      "কাউকে কি কখনো মনে মনে ক্ষমার বাইরে ধরে নিয়েছি? সে খবর আমাকে কে দিল?"
+    ],
+    "lessonEn": "Be grateful for everyone who prays for you, but go to Allah yourself, and never decide that another person is beyond His forgiveness.",
+    "lessonBn": "যাঁরা আপনার জন্য দোয়া করেন তাঁদের প্রতি কৃতজ্ঞ থাকুন, তবে আল্লাহর কাছে নিজেও যান। আর কাউকে কখনো তাঁর ক্ষমার বাইরে ধরে নেবেন না।"
   }
 };
 

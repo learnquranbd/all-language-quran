@@ -743,6 +743,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "63:6": {
+    "sections": [
+      {
+        "h": {
+          "en": "The Answer to Turned Heads",
+          "bn": "ঘোরানো মাথার জবাব"
+        },
+        "p": [
+          {
+            "en": "Sawa'un 'alayhim astaghfarta lahum am lam tastaghfir lahum: it is the same for them whether you asked forgiveness for them or did not ask forgiveness for them. In 63:5 the hypocrites were told to come, so that the Messenger of Allah might ask forgiveness for them, and they twisted their heads. This verse is the reply. At-Tabari reads them as those very people, the hypocrites to whom it was said, come. Ibn Kathir says that with these words Allah repaid them for what they had done.",
+            "bn": "সাওয়াউন আলাইহিম আসতাগফারতা লাহুম আম লাম তাসতাগফির লাহুম: আপনি তাদের জন্য ক্ষমা চেয়ে থাকুন বা না চেয়ে থাকুন, তাদের বেলায় দুটোই সমান। ৬৩:৫ আয়াতে মুনাফিকদের ডাকা হয়েছিল, এসো, আল্লাহর রসূল তোমাদের জন্য ক্ষমা চাইবেন। তারা মাথা ঘুরিয়ে নিয়েছিল। এই আয়াত তারই জবাব। তাবারীর পাঠে এরা সেই মানুষগুলোই, যে মুনাফিকদের বলা হয়েছিল 'এসো'। ইবন কাসীর বলেন, তারা যা করেছিল, এ কথায় আল্লাহ তাদের তারই প্রতিফল দিলেন।"
+          },
+          {
+            "en": "The verse is 18 words long, and forgiveness runs all through it. The root gh-f-r comes three times: you asked, you did not ask, Allah will not forgive. Lahum, for them, also comes three times. The Muyassar unfolds the first half simply: whether you, O Messenger, sought forgiveness from Allah for them or did not seek it. The words are addressed to the Prophet ﷺ, and the verdict falls on them. How their heads moved, and what was said that day, is told at 63:5 and not repeated here.",
+            "bn": "আয়াতটি ১৮ শব্দের, আর তার আগাগোড়া জুড়ে আছে ক্ষমার কথা। গ-ফ-র ধাতুটি এসেছে তিনবার: আপনি চাইলেন, আপনি চাইলেন না, আল্লাহ ক্ষমা করবেন না। লাহুম, অর্থাৎ তাদের জন্য, এটিও এসেছে তিনবার। প্রথম অংশটা মুয়াসসার সহজ করে খুলে দেয়: হে রসূল, আপনি আল্লাহর কাছে তাদের জন্য মাগফিরাত চেয়ে থাকুন বা না চেয়ে থাকুন। কথাটা বলা হচ্ছে নবী ﷺ-কে, আর রায় পড়ছে তাদের উপর। তাদের মাথা কীভাবে নড়েছিল, সেদিন কী কথা হয়েছিল, তা আছে ৬৩:৫-এর আলোচনায়। এখানে আর তা বলা হলো না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Even on Their Side Alone",
+          "bn": "সমান শুধু তাদের বেলায়"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi explains: all of that is the same; your asking forgiveness will not help in any way, because Allah does not forgive them. He sets two other verses beside it. One is 2:6, where warning and not warning are the same for those who disbelieve. The other is 26:136, where 'Ad tell their own prophet that his counsel and his silence are the same to them. On 2:6 he explains why such a sentence is shaped like a question: the question form is there to put two things on one level.",
+            "bn": "কুরতুবী ব্যাখ্যা করেন: সবটাই সমান, আপনার ক্ষমা চাওয়া কোনো কাজে আসবে না, কারণ আল্লাহ তাদের ক্ষমা করেন না। এর পাশে তিনি আরও দুটি আয়াত রাখেন। একটি ২:৬, যেখানে কাফিরদের সতর্ক করা আর না করা তাদের কাছে সমান। অন্যটি ২৬:১৩৬, যেখানে আদ জাতি নিজেদের নবীকে বলে, তাঁর উপদেশ আর তাঁর চুপ থাকা তাদের কাছে একই। এমন বাক্য প্রশ্নের মতো শোনায় কেন, তা তিনি বলেন ২:৬-এর আলোচনায়: প্রশ্নের ধরনটা আনা হয় দুটি জিনিসকে এক সমতলে রাখতে।"
+          },
+          {
+            "en": "Lay the three verses side by side and one small word moves. This is an observation made here, not one taken from the commentaries. 'Ad say 'alayna, the same to us. Here, as in 2:6, it is 'alayhim, the same for them. The levelness is measured at their end. The verse does not call the prayer of the Messenger ﷺ a light thing. It says that of two outcomes, one with his prayer and one without it, theirs would be alike. That is a measure of how much they had turned down.",
+            "bn": "তিনটি আয়াত পাশাপাশি রাখলে ছোট একটা শব্দের বদল চোখে পড়ে। এ কথাটা এই লেখার নিজের লক্ষ করা, তাফসীর থেকে নেওয়া নয়। আদ বলে আলাইনা, আমাদের কাছে সমান। আর এখানে, ২:৬-এর মতোই, শব্দটি আলাইহিম, তাদের বেলায় সমান। সমান হওয়ার মাপটা তাই নেওয়া হচ্ছে তাদের দিক থেকে। রসূল ﷺ-এর দোয়াকে আয়াত হালকা কিছু বলছে না। বলছে, দুটি পরিণতি ভাবা যায়, একটি তাঁর দোয়াসহ, অন্যটি দোয়া ছাড়া। তাদের বেলায় দুটোই হতো এক। কত বড় জিনিস তারা ফিরিয়ে দিয়েছিল, এতেই তা বোঝা যায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Seventy Named, Then No Number",
+          "bn": "সেখানে সত্তর, এখানে সংখ্যা নেই"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir explains this verse by sending the reader back to Surah Bara'ah, and as-Sa'di quotes the words from it, in 9:80: ask forgiveness for them or do not ask; if you ask forgiveness for them seventy times, Allah will never forgive them. At-Tabari says of that verse that it comes out in the form of a command while its meaning is a statement, and al-Baghawi says the same. Put this next to al-Qurtubi's remark on the question form, and the two verses say one thing in two shapes, an order there and a question here.",
+            "bn": "এই আয়াতের ব্যাখ্যায় ইবন কাসীর পাঠককে ফিরিয়ে নেন সূরা বারাআতে। সা'দী সেখানকার কথাগুলোই উদ্ধৃত করেন, ৯:৮০ থেকে: তাদের জন্য ক্ষমা চান বা না চান, সত্তর বার চাইলেও আল্লাহ কখনো তাদের ক্ষমা করবেন না। তাবারী সেই আয়াত নিয়ে বলেন, কথাটা এসেছে আদেশের রূপে, কিন্তু এর অর্থ একটা খবর। বাগাভীও তা-ই বলেন। প্রশ্নের ধরন নিয়ে কুরতুবীর কথাটা এর পাশে রাখুন। দেখা যাবে, দুই আয়াত একই কথা বলছে দুই রূপে: সেখানে আদেশ, এখানে প্রশ্ন।"
+          },
+          {
+            "en": "Why seventy? On 9:80 Ibn Kathir records two answers. One is that it was mentioned to cut off the asking altogether, since the Arabs use seventy for emphasis, without meaning a limit or that more than seventy would be any different. The other is that the number does carry a meaning. Al-Baghawi takes it as emphasis, to end any hope of forgiveness; as-Sa'di too, adding that nothing is to be inferred from the figure. In 63:6 that question cannot even arise. No number is left to count past, only asking and not asking.",
+            "bn": "সত্তর কেন? ৯:৮০-এর আলোচনায় ইবন কাসীর দুটি জবাব এনেছেন। একটি হলো, ক্ষমা চাওয়ার পথ পুরোপুরি বন্ধ করতেই সংখ্যাটা এসেছে। আরবরা জোর দিতে সত্তর বলে। তাতে কোনো সীমা বোঝায় না, সত্তরের বেশি হলে ফল অন্য রকম হবে, তাও বোঝায় না। অন্য জবাবটি হলো, সংখ্যাটার আলাদা অর্থ আছে। বাগাভী একে নেন জোর দেওয়া হিসেবে, যাতে ক্ষমার আশা আর না থাকে। সা'দীও তা-ই বলেন, আর যোগ করেন যে সংখ্যাটা থেকে বাড়তি কোনো অর্থ বের করা যাবে না। ৬৩:৬ আয়াতে সে প্রশ্ন ওঠারই সুযোগ নেই। পেরিয়ে যাওয়ার মতো কোনো সংখ্যা এখানে নেই, আছে শুধু চাওয়া আর না চাওয়া।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "After Which Verse, Exactly",
+          "bn": "কোন আয়াতের পরে নাযিল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari brings one report on this verse, from Ibn 'Abbas (RA): it came down after the verse of seventy in Surah at-Tawbah. Under 9:80 he gathers others like it, from 'Urwa, Mujahid, Qatada and Ibn 'Abbas (RA) again, and al-Baghawi has one from ad-Dahhak. In all of them 9:80 comes first, then a reply of the Prophet ﷺ about going beyond seventy, then 63:6. Neither commentator grades these reports, so their wording is not given here; only the order they describe is noted.",
+            "bn": "এই আয়াতে তাবারী একটি বর্ণনা আনেন, ইবন আব্বাস (রাঃ) থেকে: আয়াতটি নাযিল হয়েছে সূরা তাওবার সত্তরের আয়াতের পরে। ৯:৮০-এর আলোচনায় তিনি এমন আরও বর্ণনা জড়ো করেন উরওয়া, মুজাহিদ ও কাতাদা থেকে, আর আবারও ইবন আব্বাস (রাঃ) থেকে। বাগাভী একটি আনেন দাহহাক থেকে। সবগুলোতেই আগে আসে ৯:৮০, তারপর সত্তরের বেশি চাওয়া নিয়ে নবী ﷺ-এর একটা জবাব, তারপর ৬৩:৬। দুই তাফসীরকারের কেউই এসব বর্ণনার মান জানাননি। তাই এখানে সেগুলোর ভাষা দেওয়া হলো না, শুধু ক্রমটুকু জানানো হলো।"
+          },
+          {
+            "en": "Sahih al-Bukhari has that reply in another setting. In a report from Ibn 'Umar (RA), at 4672, 'Abdullah ibn Ubayy has died and the Prophet ﷺ is about to pray over him. He speaks of the choice given to him in 9:80, says he will go beyond seventy, and prays; what comes down after that is 9:84. The report does not mention 63:6. The funeral, and 'Umar's (RA) own telling of it in his own words, belong to the reflection on 9:84.",
+            "bn": "সহীহ বুখারীতে সেই জবাব এসেছে অন্য এক মুহূর্তে। ইবন উমর (রাঃ)-এর বর্ণনায় (৪৬৭২) আবদুল্লাহ ইবন উবাই মারা গেছে, নবী ﷺ তার জানাযা পড়তে দাঁড়াচ্ছেন। ৯:৮০ আয়াতে তাঁকে যে বেছে নেওয়ার সুযোগ দেওয়া হয়েছে, তিনি সে কথা বলেন। বলেন, সত্তরের বেশি চাইবেন। তারপর জানাযা পড়েন। এরপর যা নাযিল হয় তা ৯:৮৪। এ বর্ণনায় ৬৩:৬-এর নাম নেই। জানাযার ঘটনা আর উমর (রাঃ)-এর নিজের মুখে তার বিবরণ আছে ৯:৮৪-এর আলোচনায়।"
+          },
+          {
+            "en": "How do the two sequences fit? Al-Qurtubi, on 9:84, offers one link: a group that included al-Hasan, Qatada and 'Urwa read 9:80 as a real choice, and said it was lifted when 63:6 came down. Yet at-Tabari ties this surah to a denial Ibn Ubayy made in his lifetime, while in al-Bukhari the choice is still spoken of at his funeral. Ma'arif al-Qur'an has him die a few days after returning to Madinah. The commentaries read here do not reconcile these points, so each is left as its source gives it.",
+            "bn": "দুই ক্রম মেলে কীভাবে? ৯:৮৪-এর আলোচনায় কুরতুবী একটা যোগসূত্র দেন। হাসান, কাতাদা ও উরওয়াসহ একদল ৯:৮০ আয়াতকে সত্যিকারের বেছে নেওয়ার সুযোগ হিসেবে পড়েন। তাঁরা বলেন, ৬৩:৬ নাযিল হলে সে সুযোগ উঠে যায়। অথচ তাবারী এই সূরাকে জোড়েন ইবন উবাইয়ের জীবদ্দশায় করা এক অস্বীকারের সঙ্গে, আর বুখারীতে তার জানাযার সময়ও সেই সুযোগের কথা বলা হচ্ছে। মাআরিফুল কুরআন বলে, মদীনায় ফেরার অল্প কয়েক দিন পরেই সে মারা যায়। এখানে পড়া তাফসীরগুলো এসব কথা মিলিয়ে দেয়নি। তাই যে উৎস যেমন বলেছে, তেমনই রেখে দেওয়া হলো।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Not Pardoned, and the Reason",
+          "bn": "ক্ষমা নেই, আর তার কারণ"
+        },
+        "p": [
+          {
+            "en": "Lan yaghfira Allahu lahum: Allah will never forgive them. At-Tabari explains that Allah will not pardon them their sins but will punish them for them. The Muyassar adds the word ever, and gives a cause: they persisted in defiance and were firmly rooted in disbelief. As-Sa'di gives his cause in the same direction. They were a defiant people, outside obedience to Allah, who preferred disbelief to faith, and that is why the Messenger's asking would bring them no benefit, were he to ask.",
+            "bn": "লান ইয়াগফিরাল্লাহু লাহুম: আল্লাহ কখনো তাদের ক্ষমা করবেন না। তাবারীর ব্যাখ্যায়, আল্লাহ তাদের গুনাহ মাফ করবেন না, বরং সে জন্য শাস্তি দেবেন। মুয়াসসার যোগ করে 'কোনো দিনও' কথাটি, আর কারণও জানায়: তারা নাফরমানিতে গোঁ ধরে ছিল, কুফরিতে তাদের শিকড় গেড়ে গিয়েছিল। সা'দীর দেওয়া কারণও একই দিকে যায়। তারা ছিল ফাসিক এক দল, আল্লাহর আনুগত্যের বাইরে, ঈমানের চেয়ে কুফরিই যাদের বেশি পছন্দ। রসূল তাদের জন্য চাইলেও সেই চাওয়া তাই তাদের কোনো উপকারে আসত না।"
+          },
+          {
+            "en": "Al-Qurtubi looks at the same people from another side. For him the fasiqin of this verse are those of whom it was already in Allah's knowledge that they would die defiant. As-Sa'di and the Muyassar name what these people chose and held on to; al-Qurtubi names what Allah knew of their end. Both are recorded as theirs, and no side is taken here on how the two meet. The passage itself keeps one fact in view. Nobody in it came asking and was sent away. In 63:5 they were invited, and they refused.",
+            "bn": "কুরতুবী একই মানুষদের দেখেন আরেক দিক থেকে। তাঁর কাছে এ আয়াতের ফাসিক তারা, যাদের ব্যাপারে আল্লাহর জ্ঞানে আগে থেকেই ছিল যে তারা ফাসিক অবস্থায় মারা যাবে। সা'দী আর মুয়াসসার বলেন, এই মানুষগুলো কী বেছে নিয়েছিল আর আঁকড়ে ছিল। কুরতুবী বলেন, তাদের শেষ পরিণতি নিয়ে আল্লাহ কী জানতেন। দুটি কথাই যাঁর যাঁর নামে রইল। দুটো কীভাবে মেলে, তা নিয়ে এখানে কোনো পক্ষ নেওয়া হলো না। তবে একটা সত্য আয়াতগুলো চোখের সামনে রাখে। ক্ষমা চাইতে এসে এখানে কেউ ফিরে যায়নি। ৬৩:৫ আয়াতে তাদের ডাকা হয়েছিল, আর তারাই না করেছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Whom He Does Not Guide",
+          "bn": "যাদের তিনি পথ দেখান না"
+        },
+        "p": [
+          {
+            "en": "Inna Allaha la yahdi al-qawma al-fasiqin: Allah does not guide the defiant people. At-Tabari and the Muyassar both read guiding here as granting success toward faith. At-Tabari describes the fasiqin in three strokes: they lie about Him, they disbelieve in Him, and they have gone out of obedience to Him. Almost the same sentence closes 9:80, and there the reason is stated just before it: because they disbelieved in Allah and His Messenger. It also closes 61:5, after the people of Musa (AS) swerved from the truth.",
+            "bn": "ইন্নাল্লাহা লা ইয়াহদিল কাওমাল ফাসিকীন: আল্লাহ ফাসিক লোকদের হেদায়াত দেন না। তাবারী ও মুয়াসসার দুজনেই এখানে হেদায়াত বলতে বোঝেন ঈমানের তাওফীক দেওয়া। তাবারী ফাসিকদের পরিচয় দেন তিনটি কথায়: তারা আল্লাহর নামে মিথ্যা বলে, তাঁকে অস্বীকার করে, আর তাঁর আনুগত্য থেকে বেরিয়ে গেছে। প্রায় একই বাক্যে শেষ হয় ৯:৮০, আর সেখানে ঠিক আগেই কারণটা বলা আছে: তারা আল্লাহ ও তাঁর রসূলকে অস্বীকার করেছে। ৬১:৫ আয়াতও শেষ হয় এ কথায়, মূসা (আঃ)-এর কওম সত্য থেকে বেঁকে যাওয়ার পরে।"
+          },
+          {
+            "en": "Which came first, the defiance or the withheld guidance? As-Sa'di answers in his comments on those two verses. On 9:80 he describes people for whom defiance had become a settled trait. They choose nothing else; clear truth comes to them and they reject it, and then Allah punishes them by not granting them success toward it. On 61:5 he says that the people there shut the door of guidance on themselves after they had known it, and that this is no injustice from Allah. In his reading the closing words describe where a road ended, not where it began.",
+            "bn": "কোনটা আগে, নাফরমানি, নাকি হেদায়াত না পাওয়া? সা'দী এর জবাব দেন ওই দুই আয়াতের আলোচনায়। ৯:৮০-এ তিনি এমন মানুষের কথা বলেন, নাফরমানি যাদের স্বভাবে বসে গেছে। তারা আর কিছু বেছে নেয় না। পরিষ্কার সত্য সামনে এলে ফিরিয়ে দেয়। তারপর আল্লাহ তাদের শাস্তি দেন, সেই সত্যের তাওফীক আর দেন না। ৬১:৫-এ তিনি বলেন, সেখানকার লোকেরা হেদায়াত চেনার পর নিজেরাই নিজেদের উপর তার দরজা বন্ধ করেছে, তাই এতে আল্লাহর পক্ষ থেকে কোনো জুলুম নেই। তাঁর পাঠে আয়াতের শেষ কথাটা তাই পথের শেষটুকু দেখায়, শুরুটা নয়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Until Death, a Way Out",
+          "bn": "মৃত্যুর আগ পর্যন্ত ফেরার পথ"
+        },
+        "p": [
+          {
+            "en": "Does this verse shut out every hypocrite who ever comes to regret it? The Qur'an answers elsewhere. 4:145 places the hypocrites in the lowest depth of the Fire, and 4:146 at once makes an exception: those who repent, set things right, hold fast to Allah and make their religion sincere for Him. At-Tabari says this separates them from the ones who persist in hypocrisy until death meets them. Ibn Kathir says that whoever of them repents in this world, Allah turns to him and accepts his regret. That verse has its own reflection.",
+            "bn": "কোনো মুনাফিক যদি কোনো দিন অনুতপ্ত হয়, এ আয়াত কি তার পথও বন্ধ করে দেয়? জবাব আছে কুরআনেরই অন্য জায়গায়। ৪:১৪৫ মুনাফিকদের রাখে জাহান্নামের সবচেয়ে নিচের স্তরে। আর ৪:১৪৬ সঙ্গে সঙ্গেই আলাদা করে নেয় তাদের, যারা তওবা করে, নিজেদের শুধরে নেয়, আল্লাহকে আঁকড়ে ধরে আর দ্বীনকে তাঁর জন্য খাঁটি করে। তাবারী বলেন, মৃত্যু আসা পর্যন্ত যারা মুনাফিকিতে গোঁ ধরে থাকে, তাদের থেকে এরা আলাদা। ইবন কাসীর বলেন, তাদের যে কেউ দুনিয়াতে তওবা করে, আল্লাহ তার তওবা কবুল করেন, তার অনুতাপ গ্রহণ করেন। সে আয়াতের নিজের আলোচনা আছে।"
+          },
+          {
+            "en": "As-Sa'di, on 9:80, sets a limit that fits here too: asking forgiveness does not help a disbeliever as long as he remains one. As long as is a small phrase with a door in it. So if you read 63:6 with a knot in your stomach, afraid that it means you, look again at whom it describes. They were called to forgiveness and turned away in pride. Someone who is afraid, and who wants to be forgiven, is not doing what they did. In 39:53 those who have wronged themselves are told not to despair of Allah's mercy.",
+            "bn": "৯:৮০-এর আলোচনায় সা'দী একটা সীমা টানেন, যা এখানেও খাটে: কাফির যতক্ষণ কাফির থাকে, ততক্ষণ ইস্তিগফার তার কাজে আসে না। এই 'যতক্ষণ' ছোট্ট কথা, কিন্তু এর ভেতরেই একটা দরজা আছে। ৬৩:৬ পড়ে যদি আপনার বুক কাঁপে, যদি ভয় হয় কথাটা বুঝি আপনাকেই বলা, তাহলে আরেকবার দেখুন আয়াতটি কাদের কথা বলছে। তাদের ক্ষমার দিকে ডাকা হয়েছিল, আর তারা অহংকারে মুখ ফিরিয়েছিল। যে ভয় পাচ্ছে, যে ক্ষমা পেতে চায়, সে তো তাদের মতো করছে না। যারা নিজেদের উপর জুলুম করেছে, ৩৯:৫৩ আয়াতে তাদের বলা হয়েছে আল্লাহর রহমত থেকে নিরাশ না হতে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Where Asking Does Help",
+          "bn": "যেখানে ক্ষমা চাওয়া কাজে আসে"
+        },
+        "p": [
+          {
+            "en": "It would be a mistake to conclude from this verse that praying for others is empty. In 40:7 the angels who bear the Throne ask forgiveness for those who believe. In 59:10 believers ask it for the brothers who went before them in faith. Sunan Abi Dawud (3221) has the Prophet ﷺ telling people at a new grave to ask forgiveness for their brother; the wording is at 14:27. None of this is narrated about 63:6. The report Ibn Kathir brings here from both Sahihs, through Jabir (RA), belongs to the story told at 63:7, not to the words of this verse.",
+            "bn": "অন্যের জন্য দোয়া করা বৃথা, এ আয়াত থেকে এমন সিদ্ধান্তে যাওয়া ভুল হবে। ৪০:৭ আয়াতে আরশবাহী ফেরেশতারা মুমিনদের জন্য ক্ষমা চান। ৫৯:১০ আয়াতে মুমিনরা ক্ষমা চান সেই ভাইদের জন্য, যাঁরা ঈমানে তাঁদের আগে চলে গেছেন। সুনান আবী দাঊদে (৩২২১) আছে, নতুন কবরের পাশে নবী ﷺ লোকদের বলছেন তাদের ভাইয়ের জন্য ক্ষমা চাইতে। হাদীসটির ভাষা আছে ১৪:২৭-এর আলোচনায়। এগুলোর কোনোটিই ৬৩:৬ নিয়ে বর্ণিত নয়। এখানে ইবন কাসীর দুই সহীহ গ্রন্থ থেকে জাবির (রাঃ)-এর যে হাদীস আনেন, সেটি ৬৩:৭-এর আলোচনায় বলা ঘটনার, এ আয়াতের কথার নয়।"
+          },
+          {
+            "en": "What the verse does take away is one particular hope: that another person's prayer can stand in for my own turning. A mother may pray for her son every night, and her prayer is worship and love. The son still has to turn his own face. In al-Bukhari (6307) the Prophet ﷺ swears that he himself seeks Allah's forgiveness more than seventy times a day; the words are at 40:55. If he asked so often on his own behalf, I have little excuse for leaving all my asking to other people.",
+            "bn": "আয়াতটি কেড়ে নেয় একটা বিশেষ আশা: আমার নিজের ফিরে আসার কাজটা অন্যের দোয়া দিয়ে সারা যাবে। মা প্রতি রাতে ছেলের জন্য দোয়া করতে পারেন। সেই দোয়া ইবাদত, সেই দোয়া ভালোবাসা। তবু মুখটা ছেলেকেই ফেরাতে হবে। বুখারীতে (৬৩০৭) নবী ﷺ কসম করে জানান, তিনি নিজে দিনে সত্তর বারেরও বেশি আল্লাহর কাছে ক্ষমা চান। কথাগুলো আছে ৪০:৫৫-এর আলোচনায়। তিনি যদি নিজের জন্য এতবার চান, তাহলে আমার সব চাওয়া অন্যের হাতে ছেড়ে রাখার অজুহাত আমার থাকে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "No Blank for a Name",
+          "bn": "নাম বসানোর খালি ঘর নেই"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes what its text describes: hypocrites around the Prophet ﷺ in his lifetime, whose hearts and whose end Allah knew. It licenses nothing against any living person or community, whatever their faith. Nobody may use it to call someone a hypocrite, to tell anyone that Allah will not forgive them, or to refuse to pray for a fellow Muslim. Al-Qurtubi's explanation shows why. It rests on how a person will die, as Allah already knows it, and no reader of this verse has been given that knowledge.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াতটি সেটুকুরই বর্ণনা, যা তার শব্দে আছে: নবী ﷺ-এর জীবদ্দশায় তাঁর আশপাশের মুনাফিকরা, যাদের অন্তর আর শেষ পরিণতি আল্লাহর জানা ছিল। জীবিত কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে, তাদের ধর্ম যা-ই হোক, এ আয়াত কোনো কিছুর অনুমতি দেয় না। এটা দেখিয়ে কাউকে মুনাফিক বলা যাবে না। কাউকে বলা যাবে না, আল্লাহ আপনাকে ক্ষমা করবেন না। কোনো মুসলিমের জন্য দোয়া করতে অস্বীকার করাও যাবে না। কারণটা কুরতুবীর ব্যাখ্যাতেই ধরা পড়ে। সে ব্যাখ্যা দাঁড়িয়ে আছে মানুষটি কোন অবস্থায় মারা যাবে তার উপর, আর তা আল্লাহই জানেন। এ আয়াতের কোনো পাঠককে সে খবর দেওয়া হয়নি।"
+          },
+          {
+            "en": "So if someone you love keeps turning away, this verse is no news about them. Nothing has been revealed to you about your brother or your daughter. Keep asking Allah to guide them, and keep the way back easy. Then hold the verse up as a mirror. When was I last called back to Allah, by a friend, by a verse, by my own unease, and did I come? The next verse, 63:7, lets these people speak for themselves, about withholding money from those around the Messenger ﷺ.",
+            "bn": "তাই আপনার প্রিয় কেউ যদি বারবার মুখ ফিরিয়ে নেয়, এ আয়াত তার সম্পর্কে কোনো খবর নয়। আপনার ভাই বা আপনার মেয়েকে নিয়ে আপনার কাছে কোনো ওহি আসেনি। আল্লাহর কাছে তাদের হেদায়াত চাইতে থাকুন, ফেরার পথটা সহজ রাখুন। তারপর আয়াতটি আয়নার মতো নিজের সামনে ধরুন। শেষ কবে আমাকে আল্লাহর দিকে ডাকা হয়েছিল, কোনো বন্ধুর কথায়, কোনো আয়াতে, কিংবা নিজের মনের অস্থিরতায়? আমি কি এসেছিলাম? পরের আয়াত ৬৩:৭ এই মানুষগুলোকে নিজের মুখে কথা বলতে দেয়, রসূল ﷺ-এর আশপাশের লোকদের জন্য খরচ বন্ধ করা নিয়ে।"
+          }
+        ]
+      }
+    ]
+  },
   "63:7": {
     "sections": [
       {
