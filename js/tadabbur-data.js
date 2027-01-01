@@ -72703,6 +72703,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "When doors open for you, thank the One who opened them and go back to any reminder you set aside, and never read another person's comfort as a sign of Allah's anger.",
     "lessonBn": "আপনার জন্য দরজা খুলে গেলে যিনি খুললেন তাঁর শুকরিয়া করুন, সরিয়ে রাখা উপদেশের কাছে ফিরে যান। আর অন্যের সুখকে কখনো আল্লাহর অসন্তুষ্টির চিহ্ন বলে পড়বেন না।"
+  },
+  "5:30": {
+    "reflectionEn": "He had been warned. His brother had told him that he would not raise a hand against him, because he feared Allah. What was left was a conversation inside himself, and the verse lets us hear how it ended: his soul made the killing of his brother easy for him. In the same breath the deed is done, and he is among the losers. The verse names no one and gives no detail. It condemns the act and gives nobody leave to harm anyone. What it shows me is the moment before. A wrong seldom comes to me looking like a wrong. It is made smaller, fairer, closer to hand, until it seems to happen by itself. While it is still only a thought, I can say no.",
+    "reflectionBn": "সাবধান তাকে করা হয়েছিল। ভাই বলে দিয়েছিল, সে তার গায়ে হাত তুলবে না, কারণ সে আল্লাহকে ভয় করে। এরপর বাকি ছিল শুধু নিজের মনের সঙ্গে কথা। সেই কথা কোথায় গিয়ে থামল, আয়াত আমাদের তা জানিয়ে দেয়: তার মন ভাইকে হত্যা করা তার কাছে সহজ করে দিল। এক নিঃশ্বাসেই কাজ শেষ, আর সে ক্ষতিগ্রস্তদের একজন। আয়াত কারও নাম বলে না, খুঁটিনাটিও জানায় না। কাজটার নিন্দা করে, আর কাউকে কারও ক্ষতি করার অনুমতি দেয় না। আমাকে দেখায় ঠিক আগের মুহূর্তটা। অন্যায় আমার কাছে অন্যায়ের চেহারা নিয়ে খুব কমই আসে। তাকে ছোট করে দেখানো হয়, ন্যায্য বানানো হয়, হাতের কাছে এনে রাখা হয়, শেষে মনে হয় যেন আপনা-আপনিই ঘটে গেল। যতক্ষণ তা শুধু ভাবনা, ততক্ষণ আমি না বলতে পারি।",
+    "pointsEn": [
+      "Which wrong has my own soul lately been describing to me as easy, deserved, or not so serious?",
+      "Who warned me last, and what did I tell myself so that I would not have to listen?",
+      "Whom do I envy among the people closest to me, and what is that envy asking me to overlook?",
+      "If my anger got what it wants today, what would I have sold to pay for it?",
+      "What might someone start doing because they saw me do it first?"
+    ],
+    "pointsBn": [
+      "ইদানীং কোন অন্যায়কে আমার মন আমার কাছে সহজ, প্রাপ্য বা তেমন কিছু নয় বলে তুলে ধরছে?",
+      "শেষবার কে আমাকে সাবধান করেছিল? আর কথাটা যাতে শুনতে না হয়, সেজন্য নিজেকে আমি কী বুঝিয়েছিলাম?",
+      "কাছের মানুষদের মধ্যে কাকে দেখে আমার হিংসা হয়? সেই হিংসা আমাকে কী না দেখার ভান করতে বলছে?",
+      "আজ যদি আমার রাগের ইচ্ছাটাই পূরণ হয়, তার দাম দিতে গিয়ে আমি কী বেচে দেব?",
+      "আমাকে প্রথমে করতে দেখে কেউ কোন কাজটা শুরু করে দিতে পারে?"
+    ],
+    "lessonEn": "Answer your own soul while the wrong is still only a thought; what it calls easy today can leave you among the losers.",
+    "lessonBn": "অন্যায় যখন শুধু ভাবনা, তখনই নিজের মনকে জবাব দিন। আজ সে যাকে সহজ বলছে, তা-ই আপনাকে ক্ষতিগ্রস্তদের দলে ফেলে দিতে পারে।"
   }
 };
 

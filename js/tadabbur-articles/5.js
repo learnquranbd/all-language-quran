@@ -3647,6 +3647,162 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "5:30": {
+    "sections": [
+      {
+        "h": {
+          "en": "Between the Warning and the Deed",
+          "bn": "সতর্কবাণী আর খুনের মাঝখানে"
+        },
+        "p": [
+          {
+            "en": "Fa-tawwa'at lahu nafsuhu qatla akhihi fa-qatalahu fa-asbaha mina l-khasirin: so his soul made the killing of his brother easy for him, and he killed him, and he became one of the losers. It is nine Arabic words, and each of its three verbs opens with fa, so or then. A will, a deed and a result stand one behind the other. His brother's last words fill 5:28 and 5:29, and the crow comes in 5:31. This reflection stays with what happened inside one man in between.",
+            "bn": "ফাতাওওয়াআত লাহূ নাফসুহূ কাতলা আখীহি ফাকাতালাহূ ফাআসবাহা মিনাল খাসিরীন: তারপর তার মন ভাইকে হত্যা করা তার কাছে সহজ করে দিল, সে তাকে হত্যা করল, আর ক্ষতিগ্রস্তদের একজন হয়ে গেল। আরবিতে মাত্র ৯টি শব্দ। তিনটি ক্রিয়ার প্রতিটির শুরুতে আছে ফা, মানে তাই বা তারপর। প্রথমে ইচ্ছা, তার পেছনে কাজ, তার পেছনে ফল। ভাইয়ের শেষ কথাগুলো আছে ৫:২৮ ও ৫:২৯ আয়াতে, আর কাক আসে ৫:৩১ আয়াতে। মাঝের সময়টায় একজন মানুষের ভেতরে কী ঘটল, এ লেখা থাকবে সেখানেই।"
+          },
+          {
+            "en": "Ibn Kathir notices where the verse falls. He killed him, he writes, after this admonition and this rebuke. As-Sa'di says much the same: the offender was not deterred and did not hold back. He had heard his brother say that he feared Allah, and he had heard the Fire named. So how does a person go from hearing such words to doing the thing anyway? The verse's first verb is its answer.",
+            "bn": "আয়াতটি ঠিক কোন জায়গায় এসেছে, ইবন কাসীর তা খেয়াল করেন। তিনি লেখেন, সে হত্যা করল এই উপদেশ আর এই ধমকের পরেও। সা'দীর কথাও প্রায় এক: অপরাধী নিবৃত্ত হলো না, থামলও না। ভাইকে সে বলতে শুনেছে, আমি আল্লাহকে ভয় করি। জাহান্নামের নামও সে শুনেছে। তাহলে এমন কথা শোনার পরও মানুষ কাজটা করে ফেলে কীভাবে? আয়াতের প্রথম ক্রিয়াটাই তার জবাব।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "He and His Brother, Unnamed",
+          "bn": "সে আর তার ভাই, নামহীন"
+        },
+        "p": [
+          {
+            "en": "The verse says he and his brother, and nothing more. Al-Qurtubi and al-Baghawi call the killer Qabil and the slain brother Habil. Al-Muyassar names Qabil alone, and in Ibn Kathir's pages on this verse the two names stand inside a report he relays. At-Tabari's own words stay closer to the text: the killer of his brother, from the two sons of Adam. The names, then, belong to the commentators and not to the verse. Who the two were, and what lay behind the offering, is taken up in the reflection on 5:27.",
+            "bn": "আয়াত বলে শুধু সে আর তার ভাই, এর বেশি কিছু নয়। কুরতুবী আর বাগাভী খুনিকে ডাকেন কাবিল, নিহত ভাইকে হাবিল। মুয়াসসার শুধু কাবিলের নাম নেয়। ইবন কাসীরের এ আয়াতের আলোচনায় নাম দুটো আছে তাঁর উদ্ধৃত এক বর্ণনার ভেতরে। তাবারীর নিজের কথা আয়াতের আরও কাছাকাছি থাকে: আদমের দুই পুত্রের মধ্যে যে নিজের ভাইকে হত্যা করেছিল। অর্থাৎ নামগুলো তাফসীরকারদের কাছ থেকে পাওয়া, আয়াত থেকে নয়। এ দুজন কারা ছিল আর কুরবানির পেছনে কী ছিল, সে আলোচনা আছে ৫:২৭ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Nor does the verse say how he killed him, or where. It gives a single word, fa-qatalahu, and he killed him. At-Tabari records that people differed over the manner of it, then writes that Allah has told us the man killed his brother, and that we have no report about the manner that settles the question; that the killing took place is beyond doubt. This reflection leaves those details out, as the verse does.",
+            "bn": "কীভাবে বা কোথায় হত্যা করেছিল, আয়াত তা-ও বলে না। একটাই শব্দ দেয়, ফাকাতালাহূ: তারপর সে তাকে হত্যা করল। তাবারী জানান, হত্যার ধরন নিয়ে মানুষের মতভেদ ছিল। তারপর লেখেন, লোকটি যে ভাইকে হত্যা করেছে, এ খবর আল্লাহ আমাদের দিয়েছেন। কিন্তু ধরনটা নিয়ে এমন কোনো বর্ণনা আমাদের কাছে নেই যা প্রশ্নটার মীমাংসা করে দেয়। হত্যা যে ঘটেছিল, তাতে সন্দেহ নেই। আয়াতের মতো এ লেখাও সেসব খুঁটিনাটি বাদ রাখছে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Verb Made of Yielding",
+          "bn": "যে ক্রিয়ার ভেতরে আছে বশ মানা"
+        },
+        "p": [
+          {
+            "en": "At-Tabari derives tawwa'at from taw', and explains it with an everyday expression: ta'ani hadha l-amr, this matter gave way to me, said when a thing yields to someone. Al-Qurtubi starts from the same place. Ta'a sh-shay', he says, means that a thing became easy and yielded, and tawwa'ahu fulan lahu means that someone made it easy for him. From al-Harawi he adds that tawwa'at and ata'at are one in meaning, and that the phrase is used when something comes to a person willingly.",
+            "bn": "তাবারী তাওওয়াআত শব্দটিকে নিয়ে যান তাওউ থেকে, আর বোঝান চলতি এক কথা দিয়ে: তাআনী হাযাল আমর, কাজটা আমার বশে এল। কোনো কিছু যখন কারও কাছে নতি মানে, তখন এ কথা বলা হয়। কুরতুবীও শুরু করেন একই জায়গা থেকে। তিনি বলেন, তাআশ শাইউ মানে জিনিসটা সহজ হলো, বশ মানল। আর তাওওয়াআহূ ফুলানুন লাহূ মানে অমুক তার জন্য সেটা সহজ করে দিল। হারাবীর সূত্রে তিনি যোগ করেন, তাওওয়াআত আর আতাআত একই অর্থের শব্দ। কোনো কিছু কারও কাছে স্বেচ্ছায় এসে ধরা দিলে এভাবে বলা হয়।"
+          },
+          {
+            "en": "So the word carries yielding inside it, and that is what makes it chilling here. The killing of a brother is a thing that ought to resist. Al-Qurtubi describes what his soul did as a kind of picture-making: it showed him the killing of his brother as something compliant, something easy for him. Al-Baghawi explains the sentence in nearly the same words. Nothing about the deed had changed. What changed was how it looked from where he stood, once his own soul had finished describing it.",
+            "bn": "বশ মানার অর্থটা তাহলে শব্দের ভেতরেই আছে, আর সেজন্যই এখানে শব্দটা গায়ে কাঁটা দেয়। ভাইকে হত্যা করা তো এমন কাজ, যা বাধা দেওয়ার কথা। কুরতুবীর বর্ণনায় মন যেন তার সামনে একটা ছবি এঁকে দিল: ভাইকে হত্যা করা বাধ্য এক কাজ, তার জন্য সহজ। বাগাভীও বাক্যটা বোঝান প্রায় একই কথায়। কাজটা কিন্তু একটুও বদলায়নি। বদলেছে শুধু তার চোখে কাজটার চেহারা, যখন তার মন সেটার বর্ণনা দিয়ে শেষ করল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Who Gave In to Whom?",
+          "bn": "কে কার কাছে হার মানল?"
+        },
+        "p": [
+          {
+            "en": "Who is doing the yielding? The commentaries lean two ways. On the first reading, the deed yields: his soul made the killing easy until it gave way to him. That is al-Qurtubi's first explanation. On the second, the soul itself goes along. Al-Baghawi opens with this: his soul complied with him, sided with him and helped him in killing his brother. Al-Qurtubi records it too, under the words it is said, with the Arabic for in left unspoken before the killing. At-Tabari's short gloss, that his soul agreed with him and helped him to it, seems to stand near this second sense.",
+            "bn": "বশ মানছে আসলে কে? তাফসীরগুলো দুই দিকে ঝোঁকে। প্রথম পাঠে বশ মানে কাজটা: মন হত্যাকে এত সহজ করে দিল যে তা তার হাতে ধরা দিল। কুরতুবীর প্রথম ব্যাখ্যা এটাই। দ্বিতীয় পাঠে মন নিজেই সায় দেয়। বাগাভী শুরু করেন এখান থেকে: ভাইকে হত্যার ব্যাপারে তার মন তার কথা মেনে নিল, তার পক্ষ নিল, তাকে সাহায্য করল। 'বলা হয়' কথাটি দিয়ে কুরতুবীও এ মত উল্লেখ করেন, যেখানে হত্যা শব্দের আগে আরবির 'ব্যাপারে' অর্থের অব্যয়টি উহ্য। তাবারীর ছোট ব্যাখ্যা হলো, মন তার সঙ্গে একমত হলো আর তাকে এ কাজে সাহায্য করল। একে দ্বিতীয় অর্থের কাছাকাছিই মনে হয়।"
+          },
+          {
+            "en": "As-Sa'di describes something with more movement in it. The man kept urging his soul and pressing it to be resolute, until it made the killing of his brother easy for him. Here the push runs in both directions: he works on his soul, and then his soul works on him. Whichever way it is read, the verse keeps the matter within him. The soul is nafsuhu, his own, and the next verb, he killed him, is his own act.",
+            "bn": "সা'দীর বর্ণনায় নড়াচড়া আরও বেশি। লোকটা নিজের মনকে বারবার ঠেলতে থাকল, পাকা সিদ্ধান্তে আসতে চাপ দিতে থাকল, শেষ পর্যন্ত মন ভাইকে হত্যা করা তার কাছে সহজ করে দিল। ঠেলাঠেলি এখানে দুই দিক থেকেই। আগে সে কাজ করে মনের উপর, তারপর মন কাজ করে তার উপর। যেভাবেই পড়া হোক, আয়াত ব্যাপারটাকে তার ভেতরেই রাখে। মনটা নাফসুহূ, তার নিজের। আর পরের ক্রিয়া, সে তাকে হত্যা করল, তা-ও তার নিজেরই কাজ।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Emboldened, or Won Over",
+          "bn": "সাহস জোগাল, নাকি মন ভোলাল"
+        },
+        "p": [
+          {
+            "en": "At-Tabari says the people of interpretation differed over this word, and he sets out two views. Mujahid, in three reports, says shajja'at: his soul emboldened him to kill his brother. Qatadah says zayyanat: his soul made the killing of his brother look attractive to him, so he killed him. At-Tabari gives his own gloss before either and does not say here which of the two he prefers. Al-Muyassar chooses the second wording.",
+            "bn": "তাবারী বলেন, শব্দটির অর্থ নিয়ে তাফসীরবিদদের মধ্যে মতভেদ হয়েছে। তিনি দুটি মত তুলে ধরেন। মুজাহিদ তিনটি বর্ণনায় বলেন শাজ্জাআত: তার মন তাকে ভাইকে হত্যা করার সাহস জোগাল। কাতাদা বলেন যাইয়ানাত: তার মন ভাইকে হত্যা করা তার চোখে সুন্দর করে তুলল, তাই সে তাকে হত্যা করল। তাবারী নিজের ব্যাখ্যা দেন এ দুটির আগেই, আর দুটির মধ্যে কোনটি তাঁর পছন্দ তা এখানে বলেন না। মুয়াসসার নেয় দ্বিতীয় কথাটি।"
+          },
+          {
+            "en": "Others put the shades together. Ibn Kathir writes that his soul made it look good, talked him into it and emboldened him. Al-Qurtubi also has three verbs: talked him into it, made it easy, and emboldened him. The word both use for talking him into it is sawwalat, and readers of Surat Yusuf know it from 12:18. There Ya'qub (AS) says it to his sons, when they bring home a false story about their brother: your souls have talked you into something. The reflection on 12:18 explains the word.",
+            "bn": "অন্যরা কয়েকটা অর্থকে এক জায়গায় আনেন। ইবন কাসীর লেখেন, তার মন কাজটাকে সুন্দর করে দেখাল, ফুসলাল, আর সাহস জোগাল। কুরতুবীর কাছেও ক্রিয়া তিনটি: ফুসলাল, সহজ করে দিল, সাহস জোগাল। ফুসলানো বোঝাতে দুজনেই লিখেছেন সাওওয়ালাত। সূরা ইউসুফের পাঠক শব্দটা চেনেন ১২:১৮ আয়াত থেকে। ভাইকে নিয়ে মিথ্যা গল্প সাজিয়ে ছেলেরা বাড়ি ফিরলে ইয়াকুব (আঃ) তাদের এ কথাই বলেন: তোমাদের মন তোমাদের কিছু একটা করতে ফুসলিয়েছে। শব্দটির ব্যাখ্যা আছে ১২:১৮ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Laid side by side, these glosses describe different kinds of lie; that is our own observation, not theirs. To make a thing attractive is to hide how ugly it is. To make it easy is to hide how much stands against it. To embolden is to take away the fear that would have stopped the hand, and fear of Allah was the very thing his brother had named in 5:28. Any one of them is enough to carry a person over. Ibn Kathir and al-Qurtubi did not choose between them, and one soul may well say all three.",
+            "bn": "ব্যাখ্যাগুলো পাশাপাশি রাখলে দেখা যায়, এগুলো আসলে আলাদা আলাদা রকমের মিথ্যা। কথাটা আমাদের নিজেদের পর্যবেক্ষণ, তাঁদের নয়। সুন্দর করে দেখানো মানে জিনিসটা কত কুৎসিত তা আড়াল করা। সহজ করে দেখানো মানে সামনে কত বাধা আছে তা আড়াল করা। আর সাহস জোগানো মানে সেই ভয়টুকু সরিয়ে নেওয়া, যা হাতটাকে থামাতে পারত। ৫:২৮ আয়াতে ভাই তো ঠিক আল্লাহর ভয়ের কথাই বলেছিল। এর যেকোনো একটাই মানুষকে সীমা পার করিয়ে দিতে যথেষ্ট। ইবন কাসীর ও কুরতুবী এগুলোর মধ্যে বাছাই করেননি। একই মন তিনটি কথাই বলতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Envy Made Him Destroy",
+          "bn": "হিংসার হাতে যা ধ্বংস হলো"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi finds in this verse a statement about the state of the envier. His envy, he says, may even carry him to destroy himself, by killing the person nearest to him in kinship, closest to him by ties of the womb, and most deserving of his tenderness and of having harm kept away from him. Notice who is destroyed in that sentence: himself. The word envy does not stand in the verse. It is the commentators' reading of what came before, when one offering was accepted and the other was not.",
+            "bn": "কুরতুবী এ আয়াতে হিংসুকের অবস্থার একটা বর্ণনা খুঁজে পান। তিনি বলেন, হিংসা মানুষকে এত দূরও নিয়ে যেতে পারে যে সে নিজেকেই ধ্বংস করে বসে। আর তা করে এমন একজনকে হত্যা করে, যে আত্মীয়তায় তার সবচেয়ে কাছের, রক্তের টানে সবচেয়ে ঘনিষ্ঠ, আর যাকে মমতা করা ও বিপদ থেকে আগলে রাখা সবচেয়ে বেশি তারই কর্তব্য ছিল। খেয়াল করুন, এ কথায় ধ্বংস হচ্ছে কে: সে নিজে। হিংসা শব্দটা আয়াতে নেই। আগে যা ঘটেছে, একজনের কুরবানি কবুল হলো আর অন্যজনের হলো না, তা থেকেই তাফসীরকারেরা এভাবে পড়েছেন।"
+          },
+          {
+            "en": "The verse does keep one word in front of us: akhihi, his brother. Before it says that he killed him, it says whose killing his soul had made easy. As-Sa'di hears the weight of that tie. This was the killing of a brother, he writes, whom both the revealed law and human nature require a person to respect. Both were on the brother's side, and the man talked himself past them. What to do with envy long before this point is the lesson of 5:27: look at your own offering.",
+            "bn": "একটা শব্দ কিন্তু আয়াত আমাদের চোখের সামনে রেখে দেয়: আখীহি, তার ভাই। সে তাকে হত্যা করল, এ কথা বলার আগেই আয়াত জানায় মন কাকে হত্যা করা সহজ করে দিয়েছিল। এই সম্পর্কের ওজন সা'দী টের পান। তিনি লেখেন, এ ছিল ভাইকে হত্যা, শরীআত আর মানুষের স্বভাব দুটোই যাকে সম্মান করতে বলে। দুটোই ছিল ভাইয়ের পক্ষে, আর লোকটা নিজেকে বুঝিয়ে দুটোই পার হয়ে গেল। হিংসা এত দূর গড়ানোর অনেক আগেই তাকে নিয়ে কী করতে হয়, সে শিক্ষা আছে ৫:২৭ আয়াতে: নিজের কুরবানির দিকে তাকান।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Losers of What?",
+          "bn": "কী হারিয়েছিল সে?"
+        },
+        "p": [
+          {
+            "en": "Fa-asbaha mina l-khasirin: and he became one of the losers. Losers of what? At-Tabari answers in the language of the market. The killer joined the party of losers, those who sold their Hereafter for their world by preferring this one to that one. They were short-changed in the sale, he says, and cheated in it, and their bargain failed them. Al-Muyassar has the same answer in a single line: the losers who sold their Hereafter for their world. On this reading nobody robbed him; he sold.",
+            "bn": "ফাআসবাহা মিনাল খাসিরীন: আর সে ক্ষতিগ্রস্তদের একজন হয়ে গেল। কী হারাল সে? তাবারী জবাব দেন বাজারের ভাষায়। খুনি গিয়ে ভিড়ল ক্ষতিগ্রস্তদের দলে। তারা আখিরাতের চেয়ে দুনিয়াকে বড় করে দেখে দুনিয়ার বদলে আখিরাত বেচে দিয়েছে। তিনি বলেন, এ বেচাকেনায় তারা দাম কম পেয়েছে, ঠকেছে, আর তাদের সওদা ব্যর্থ হয়েছে। মুয়াসসার একই জবাব দেয় এক লাইনে: সেই ক্ষতিগ্রস্তরা, যারা দুনিয়ার বদলে আখিরাত বেচে দিয়েছে। এভাবে পড়লে কেউ তার কিছু লুট করেনি। সে নিজেই বেচেছে।"
+          },
+          {
+            "en": "Ibn Kathir and as-Sa'di widen the loss to both, this world and the Hereafter, and Ibn Kathir asks what loss could be greater than this one. Al-Qurtubi begins with what was lost: he became one of those who lost their good deeds. Then he brings a report from Mujahid about a punishment laid on the killer, with Ibn 'Atiyyah's caution about it: if it is sound, it is part of the loss this verse speaks of; if not, the loss covers the loss of this world and of the Hereafter. We only mention that report here. The verse names no gain beside the loss.",
+            "bn": "ইবন কাসীর ও সা'দী ক্ষতিটাকে দুই জায়গাতেই ছড়িয়ে দেন, দুনিয়া আর আখিরাত। ইবন কাসীর জিজ্ঞেস করেন, এর চেয়ে বড় ক্ষতি আর কী হতে পারে? কুরতুবী শুরু করেন কী হারাল তা দিয়ে: যারা নিজেদের নেকি হারিয়েছে, সে তাদের একজন হলো। তারপর খুনির এক শাস্তি নিয়ে মুজাহিদের একটি বর্ণনা আনেন, সঙ্গে রাখেন ইবন আতিয়্যার সতর্কতা: বর্ণনাটি সহীহ হলে তা এ আয়াতে বলা ক্ষতিরই অংশ, আর না হলে ক্ষতি বলতে দুনিয়া ও আখিরাত দুটোর ক্ষতিই বোঝায়। বর্ণনাটির কথা আমরা এখানে শুধু উল্লেখ করলাম। ক্ষতির পাশে কোনো লাভের কথা আয়াত বলে না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "The Share That Keeps Returning",
+          "bn": "যে দায়ের ভাগ বারবার ফিরে আসে"
+        },
+        "p": [
+          {
+            "en": "As-Sa'di adds one more consequence: he became the one who set this practice for every killer. Behind that stands a hadith which Ibn Kathir, al-Qurtubi and as-Sa'di all bring to this verse. Al-Bukhari (3335) and Muslim (1677) record it from 'Abdullah ibn Mas'ud (RA). Its gist is that a part of the burden of every wrongful killing comes back to Adam's first son, because he began the practice; the reflection on 5:29 gives the wording. Al-Qurtubi sets beside it the hadith on starting a good or an evil practice, quoted in the reflection on 7:80.",
+            "bn": "সা'দী আরও একটা পরিণতির কথা বলেন: প্রত্যেক খুনির জন্য এ রীতি চালু করে গেল সে-ই। এর পেছনে আছে এক হাদীস, যা ইবন কাসীর, কুরতুবী ও সা'দী তিনজনই এ আয়াতে আনেন। বুখারী (৩৩৩৫) ও মুসলিম (১৬৭৭) তা বর্ণনা করেছেন আবদুল্লাহ ইবন মাসঊদ (রাঃ) থেকে। সারকথা হলো, প্রতিটি অন্যায় হত্যার বোঝার একটা ভাগ আদমের প্রথম পুত্রের কাছে ফিরে আসে, কারণ এ রীতি তার হাতেই শুরু। হাদীসের ভাষা আছে ৫:২৯ আয়াতের লেখায়। ভালো বা মন্দ রীতি চালু করার হাদীসটিও কুরতুবী এর পাশে রাখেন, সেটি উদ্ধৃত আছে ৭:৮০ আয়াতের লেখায়।"
+          },
+          {
+            "en": "Al-Qurtubi then adds a limit that should not be missed: this holds so long as the doer has not repented of that sin. The commentaries here tell what this man did and lost. They do not turn the verse into a shut door for everyone who has done a grave wrong and turned back to Allah. What scholars said about the repentance of someone who has killed is in the reflections on 4:92, 4:93 and 25:70, and the man who had killed many and went looking for a way back is at 39:53. We give no ruling here.",
+            "bn": "এরপর কুরতুবী একটা সীমা টানেন, যা চোখ এড়িয়ে যাওয়া উচিত নয়: এ কথা ততক্ষণই খাটে, যতক্ষণ সে ওই গুনাহ থেকে তওবা করেনি। এ মানুষটি কী করেছিল আর কী হারিয়েছিল, এখানকার তাফসীরগুলো তা-ই বলে। বড় কোনো অন্যায় করে যে আল্লাহর দিকে ফিরে এসেছে, আয়াতটিকে তারা তার জন্য বন্ধ দরজা বানায় না। হত্যাকারীর তওবা নিয়ে আলেমরা কী বলেছেন, তা আছে ৪:৯২ ও ৪:৯৩ আর ২৫:৭০ আয়াতের লেখায়। অনেক মানুষকে হত্যা করেও যে ফেরার পথ খুঁজতে বেরিয়েছিল, তার কথা আছে ৩৯:৫৩ আয়াতে। আমরা এখানে কোনো ফতোয়া দিচ্ছি না।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Room, Until Blood Is Shed",
+          "bn": "রক্ত ঝরার আগ পর্যন্ত প্রশস্ততা"
+        },
+        "p": [
+          {
+            "en": "A general narration, which none of the commentaries read here attaches to this verse, shows the loss from the other side. Al-Bukhari records in his Sahih (6862), from Ibn 'Umar (RA), that the Messenger of Allah ﷺ said: 'The believer will remain in spaciousness in his religion, so long as he does not shed blood that is forbidden' (our translation). The picture is one of room. His soul had told the man in this verse that the killing was easy. The hadith names it as the thing that takes that room away.",
+            "bn": "একটি সাধারণ হাদীস ক্ষতিটাকে দেখায় উল্টো দিক থেকে। এখানে পড়া কোনো তাফসীর একে এ আয়াতের সঙ্গে জুড়ে দেয়নি। বুখারী তাঁর সহীহে (৬৮৬২) ইবন উমার (রাঃ) থেকে বর্ণনা করেছেন, আল্লাহর রাসূল ﷺ বলেছেন: 'মুমিন তার দীনের ব্যাপারে প্রশস্ততার মধ্যেই থাকবে, যতক্ষণ না সে হারাম রক্তপাত করে' (আমাদের অনুবাদ)। ছবিটা খোলা জায়গার। এ আয়াতের লোকটিকে তার মন বলেছিল, হত্যা করা সহজ। হাদীস বলছে, প্রশস্ততা কেড়ে নেয় ঠিক এই কাজটাই।"
+          },
+          {
+            "en": "This needs saying plainly. The verse condemns this killing. It tells of one crime by one man, and it licenses nothing against any living person, family or community. Explaining how a soul talks itself into a wrong does not excuse the wrong; among the losers is the verse's own verdict. If thoughts of harming someone are gathering strength in a person, this verse is a reason to stop, to move away, to ask Allah for help, and to tell someone trustworthy, while it is still only a thought.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। আয়াত এ হত্যার নিন্দা করে। এখানে আছে একজন মানুষের একটি অপরাধের কথা। কোনো জীবিত মানুষ, পরিবার বা সম্প্রদায়ের বিরুদ্ধে এ আয়াত কিছুরই অনুমতি দেয় না। মন কীভাবে নিজেকে অন্যায়ে রাজি করায়, তা বোঝানো মানে অন্যায়কে মাফ করে দেওয়া নয়। সে ক্ষতিগ্রস্তদের একজন, এ রায় আয়াতের নিজের। কারও ক্ষতি করার চিন্তা যদি কারও মনে জোর পেতে থাকে, এ আয়াত তাকে থামতে বলার কারণ। সরে আসুন, আল্লাহর কাছে সাহায্য চান, বিশ্বস্ত কাউকে জানান, যতক্ষণ তা শুধুই চিন্তা।"
+          },
+          {
+            "en": "Most of us will never stand near such a crime, yet the order of events is familiar on a small scale. There is a message I should not send. First I know it is wrong; then it seems only fair; then it is easy; then it is sent. As-Sa'di's picture helps, because a soul that has to be pressed again and again has not yet agreed. On 5:32 he describes the opposite man, whose soul calls him to kill and whom the fear of Allah holds back. So I can ask tonight: what has my soul begun to call easy?",
+            "bn": "এমন অপরাধের ধারেকাছেও আমাদের বেশির ভাগ মানুষ কখনো যাবে না। তবু ছোট মাপে ঘটনার এই ধাপগুলো আমাদের চেনা। ধরুন একটা মেসেজ, যা পাঠানো উচিত নয়। প্রথমে জানি কাজটা অন্যায়। তারপর মনে হয়, এটুকু তো ন্যায্য। তারপর সহজ লাগে। তারপর পাঠিয়ে দিই। সা'দীর ছবিটা এখানে কাজে লাগে: যে মনকে বারবার ঠেলতে হয়, সে তো এখনো রাজি হয়নি। ৫:৩২ আয়াতে তিনি উল্টো এক মানুষের কথা বলেন, যার মন তাকে হত্যার দিকে ডাকে, অথচ আল্লাহর ভয় তাকে আটকে রাখে। তাই আজ রাতেই নিজেকে জিজ্ঞেস করতে পারি: আমার মন কোন জিনিসটাকে সহজ বলতে শুরু করেছে?"
+          }
+        ]
+      }
+    ]
+  },
   "5:31": {
     "sections": [
       {
