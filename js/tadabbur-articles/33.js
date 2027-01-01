@@ -2711,6 +2711,158 @@ Object.assign(TADABBUR_ARTICLES, {
       }
     ]
   },
+  "33:22": {
+    "sections": [
+      {
+        "h": {
+          "en": "Four Words, Two Mouths",
+          "bn": "একই চার শব্দ, দুই মুখে"
+        },
+        "p": [
+          {
+            "en": "Wa lamma ra'a l-mu'minuna l-ahzab: and when the believers saw the confederates. As-Sa'di marks the turn in the passage. Allah had mentioned the state of the hypocrites when fear came, and now He mentions the state of the believers. Ibn Kathir introduces them as Allah's believing servants who held His promise to them to be true, and for whom He made the good outcome, in this world and in the next. The verse before, 33:21, set out the pattern to follow; its own reflection reads it.",
+            "bn": "ওয়া লাম্মা রাআল মুমিনূনাল আহযাব: আর মুমিনরা যখন সম্মিলিত বাহিনীকে দেখলেন। বর্ণনা যে এখানে মোড় নিচ্ছে, সা'দী তা ধরিয়ে দেন। ভয়ের সময় মুনাফিকদের কী অবস্থা হয়েছিল আল্লাহ তা বলেছেন, এবার বলছেন মুমিনদের অবস্থা। ইবন কাসীর তাঁদের পরিচয় দেন এভাবে: আল্লাহর সেই মুমিন বান্দা, যাঁরা তাঁর ওয়াদাকে সত্য বলে মেনেছেন, আর দুনিয়া ও আখিরাতে শুভ পরিণতি তিনি তাঁদেরই দিয়েছেন। আগের আয়াত ৩৩:২১ অনুসরণের আদর্শটি সামনে এনেছিল, তার আলোচনা আছে সেই আয়াতের লেখায়।"
+          },
+          {
+            "en": "Then they speak, and the words are familiar. In 33:12 the hypocrites had said ma wa'adana llahu wa rasuluhu illa ghurura: Allah and His Messenger promised us nothing but delusion. Here the believers say hadha ma wa'adana llahu wa rasuluhu: this is what Allah and His Messenger promised us. The same four words, ma wa'adana llahu wa rasuluhu, stand in both sentences. In the first they deny the promise, and in the second they point to it. Both groups were looking at one army, and both were talking about what they had been told.",
+            "bn": "এবার তাঁরা মুখ খোলেন, আর কথাটা চেনা লাগে। ৩৩:১২ আয়াতে মুনাফিকরা বলেছিল, মা ওয়াআদানাল্লাহু ওয়া রাসূলুহু ইল্লা গুরূরা: আল্লাহ ও তাঁর রাসূল আমাদের ধোঁকা ছাড়া কোনো ওয়াদা দেননি। এখানে মুমিনরা বলছেন, হাযা মা ওয়াআদানাল্লাহু ওয়া রাসূলুহু: এটাই তো সেই জিনিস, আল্লাহ ও তাঁর রাসূল আমাদের যার ওয়াদা দিয়েছিলেন। আরবিতে দুই বাক্যেই আছে হুবহু সেই চারটি শব্দ, মা ওয়াআদানাল্লাহু ওয়া রাসূলুহু। প্রথম বাক্যে তা ওয়াদাকে অস্বীকার করে, দ্বিতীয় বাক্যে ওয়াদার দিকেই আঙুল তোলে। দুই দলের চোখ ছিল একই বাহিনীর দিকে, দুই দলই কথা বলছিল তাদের যা জানানো হয়েছিল তা নিয়ে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Said at the Worst Hour",
+          "bn": "সবচেয়ে কঠিন মুহূর্তের কথা"
+        },
+        "p": [
+          {
+            "en": "What did they see? At-Tabari writes 'ayana: they saw with their own eyes the massed groups of the disbelievers. The Muyassar describes groups that had joined together around Madinah and surrounded it. As-Sa'di places the moment most closely. The confederates had banded together and taken up their positions, and the fear had reached its limit. So this sentence does not come from people looking back in safety. On his reading it is spoken when things are at their most frightening, with the armies already in place.",
+            "bn": "তাঁরা কী দেখেছিলেন? তাবারী লেখেন আয়ানা, অর্থাৎ কাফিরদের দলগুলোকে তাঁরা নিজের চোখে দেখলেন। মুয়াসসারের বর্ণনায় দলগুলো জোট বেঁধে মদীনার চারপাশে জড়ো হয়েছে এবং শহর ঘিরে ফেলেছে। মুহূর্তটা সবচেয়ে স্পষ্ট করে ধরেন সা'দী: সম্মিলিত দলগুলো জোট বেঁধে যার যার জায়গায় অবস্থান নিয়েছে, আর ভয় পৌঁছে গেছে শেষ সীমায়। তাই এ কথা নিরাপদে বসে পেছনে ফিরে তাকানো মানুষের নয়। তাঁর ব্যাখ্যা ধরলে কথাটা উচ্চারিত হয়েছে ভয় যখন সবচেয়ে বেশি, বাহিনী যখন সামনেই দাঁড়িয়ে।"
+          },
+          {
+            "en": "Nor does the verse say that they felt no fear. The account of the siege has already told of hearts that reached the throats, and in 33:11 of believers who were severely shaken; the reflections on 33:10 and 33:11 stay with that. What 33:22 adds is what those same people said. They did not call the army small or the danger imaginary. They said hadha, this, and gave the thing in front of them its name. Faith here does not look away from what is frightening. It recognises it.",
+            "bn": "তাঁরা ভয় পাননি, এমন কথাও আয়াতে নেই। অবরোধের বর্ণনায় আগেই এসেছে গলায় উঠে আসা কলিজার কথা, আর ৩৩:১১ আয়াতে মুমিনদের প্রবলভাবে কেঁপে ওঠার কথা। ৩৩:১০ ও ৩৩:১১ আয়াতের লেখায় তার আলোচনা আছে। ৩৩:২২ জানায়, সেই মানুষগুলোই তখন কী বলেছিলেন। বাহিনী ছোট, বিপদটা মনের ভুল, এমন কিছু তাঁরা বলেননি। তাঁরা বললেন হাযা, 'এটাই', আর সামনের জিনিসটাকে তার নাম ধরে চিনে নিলেন। ভয়ের জিনিস থেকে ঈমান এখানে চোখ সরায় না, বরং তাকে চিনতে পারে।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "A Promise That Included Hardship",
+          "bn": "যে ওয়াদার ভেতরে কষ্টও ছিল"
+        },
+        "p": [
+          {
+            "en": "What had they been promised? Most of the commentaries read here answer with one verse, 2:214: or did you think that you would enter the Garden while there has not yet come to you the like of what came to those who passed on before you? At-Tabari carries this from Ibn 'Abbas (RA) and from Qatada, and Ibn Kathir names the same two. Al-Baghawi and as-Sa'di give it themselves; al-Qurtubi puts it first, from Qatada. The reflection on 2:214 reads that verse in full, and also records the view that it came down at the trench itself. In the reports given here the words come first and the siege after.",
+            "bn": "কী ওয়াদা দেওয়া হয়েছিল তাঁদের? এখানে পড়া বেশিরভাগ তাফসীরের উত্তর একটি আয়াত, ২:২১৪: তোমরা কি ভেবেছ জান্নাতে ঢুকে যাবে, অথচ তোমাদের আগে যারা চলে গেছে তাদের মতো অবস্থা এখনো তোমাদের উপর আসেনি? তাবারী কথাটা বর্ণনা করেন ইবন আব্বাস (রাঃ) ও কাতাদা থেকে, ইবন কাসীরও এ দুজনের নামই নেন। বাগাভী ও সা'দী একে নিজেদের ব্যাখ্যা হিসেবে দেন, আর কুরতুবী কাতাদার সূত্রে এটিই প্রথমে আনেন। ২:২১৪ আয়াতের লেখায় সে আয়াতের পুরো আলোচনা আছে। আয়াতটি পরিখার সময়েই নাযিল হয়েছিল, এমন একটি মতও সেখানে আছে। এখানকার বর্ণনাগুলোতে অবশ্য আগে আয়াত, পরে অবরোধ।"
+          },
+          {
+            "en": "That verse speaks of want, hardship and shaking, and it ends with the nearness of Allah's help. How is such a thing a promise? Ibn Kathir explains: this is what we were promised of trial, testing and examination, which is followed by help that is near. Al-Baghawi says the verse contains the news that a trial like that would reach the believers. In Ibn Ishaq's account from Yazid ibn Ruman, which at-Tabari relays, they held to be true the trial that Allah had promised, by which He would test them.",
+            "bn": "সে আয়াতে আছে অভাব, কষ্ট আর কেঁপে ওঠার কথা, আর তার শেষে আছে আল্লাহর সাহায্য কাছে থাকার খবর। এমন কথা ওয়াদা হয় কীভাবে? ইবন কাসীর বুঝিয়ে দেন: আমাদের ওয়াদা দেওয়া হয়েছিল বিপদ, যাচাই ও পরীক্ষার, যার পরেই আসে কাছের সাহায্য। বাগাভী বলেন, মুমিনদের উপরও যে তেমন বিপদ আসবে, সে খবর ওই আয়াতের মধ্যেই আছে। ইয়াযীদ ইবন রূমান থেকে ইবন ইসহাকের যে বর্ণনা তাবারী এনেছেন, তাতে আছে, আল্লাহ যে বিপদের ওয়াদা দিয়েছিলেন, যা দিয়ে তিনি তাঁদের যাচাই করবেন, তাকে তাঁরা সত্য বলে মেনে নিলেন।"
+          },
+          {
+            "en": "So the army at the trench was not evidence against what they had been told. It was part of it. At-Tabari's report from Ibn 'Abbas (RA) puts it in a single movement: when the trial touched them, as they held the line against the confederates at the trench, the believers understood that verse to be about this, and it only increased them in faith and submission. They had heard words recited, and now they were standing inside them. As-Sa'di gives their thought a voice: we have seen what He informed us of.",
+            "bn": "তাই পরিখার ওপারের বাহিনী তাঁদের শোনা কথার বিরুদ্ধে প্রমাণ ছিল না, ছিল সে কথারই অংশ। ইবন আব্বাস (রাঃ) থেকে তাবারীর বর্ণনায় পুরোটা একসঙ্গে আসে: পরিখায় সম্মিলিত বাহিনীর সামনে অবস্থান নিয়ে থাকা অবস্থায় যখন বিপদ তাঁদের ছুঁল, মুমিনরা বুঝলেন ওই আয়াতের কথা এটাই, আর তাতে তাঁদের ঈমান ও আত্মসমর্পণই শুধু বাড়ল। যে কথা তাঁরা তিলাওয়াতে শুনেছিলেন, এখন দাঁড়িয়ে আছেন তার ভেতরেই। সা'দী তাঁদের মনের কথাটা মুখে এনে দেন: তিনি আমাদের যা জানিয়েছিলেন, আমরা তা দেখে নিলাম।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Or Was It Glad News?",
+          "bn": "নাকি সেটা ছিল সুসংবাদ?"
+        },
+        "p": [
+          {
+            "en": "Al-Qurtubi records a second answer. On this view the promise was not in 2:214 but in a sermon of the Prophet ﷺ in the year of the confederates, whose subject was good news of help to come. He takes it from al-Mawardi, through Kathir ibn 'Abdullah al-Muzani from his father from his grandfather. Al-Qurtubi gives no grading for it, so it is only mentioned here and nothing is built on its wording. Related reports about what was promised at the digging of the trench belong to 33:12.",
+            "bn": "কুরতুবী দ্বিতীয় একটি উত্তরও লিপিবদ্ধ করেছেন। এ মতে ওয়াদাটি ২:২১৪ আয়াতের নয়, বরং সম্মিলিত বাহিনীর বছরে দেওয়া নবী ﷺ-এর এক খুতবার, যার বিষয় ছিল সামনে সাহায্য আসার সুসংবাদ। বর্ণনাটি তিনি নিয়েছেন মাওয়ার্দী থেকে, কাসীর ইবন আবদুল্লাহ মুযানীর সূত্রে, যিনি তাঁর পিতা থেকে, তিনি তাঁর দাদা থেকে বর্ণনা করেন। কুরতুবী এর মান নিয়ে কিছু বলেননি। তাই এখানে শুধু উল্লেখ করা হলো, এর শব্দের উপর কিছু দাঁড় করানো হলো না। পরিখা খোঁড়ার সময় কী ওয়াদা দেওয়া হয়েছিল, সে বিষয়ের অন্য বর্ণনাগুলো ৩৩:১২ আয়াতের প্রসঙ্গ।"
+          },
+          {
+            "en": "The first answer points to a promised trial, the second to promised help. Al-Qurtubi lists them in turn and does not choose. The Muyassar's short paraphrase holds both together: the believers remembered that the time of help had drawn near, and said, this is what Allah and His Messenger promised us, of trial, hardship and help. The words of 2:214 themselves allow that, since the shaking comes in the middle of the verse and the nearness of help at its end. Whoever had taken in the whole verse had heard of both.",
+            "bn": "প্রথম উত্তরে ওয়াদা বিপদের, দ্বিতীয় উত্তরে সাহায্যের। কুরতুবী দুটো পরপর লিখে যান, কোনোটি বেছে নেন না। মুয়াসসারের ছোট ব্যাখ্যায় দুটোই একসঙ্গে জায়গা পায়: মুমিনদের মনে পড়ল সাহায্যের সময় কাছে এসে গেছে, তাই তাঁরা বললেন, আল্লাহ ও তাঁর রাসূল আমাদের এরই ওয়াদা দিয়েছিলেন, বিপদ, কষ্ট ও সাহায্যের। ২:২১৪ আয়াতের কথাগুলোতেও এর জায়গা আছে। কেঁপে ওঠার কথা আসে আয়াতের মাঝখানে, আর সাহায্য কাছে থাকার কথা একেবারে শেষে। পুরো আয়াত যিনি মনে রেখেছেন, দুটোর কথাই তিনি শুনেছেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Truth Affirmed Before the Ending",
+          "bn": "শেষ দেখার আগেই সত্যের স্বীকৃতি"
+        },
+        "p": [
+          {
+            "en": "Wa sadaqa llahu wa rasuluh: and Allah and His Messenger spoke the truth. On as-Sa'di's placing, this is said while the fear is at its limit. The wind and the unseen hosts are told in 33:9, and the confederates' return in their rage in 33:25; the speakers had seen neither yet. At-Tabari says they spoke in submission to Allah's command and in certainty that this was the fulfilment of His promise to them, and that Allah then praised them well for that certainty and that submission.",
+            "bn": "ওয়া সাদাকাল্লাহু ওয়া রাসূলুহ: আর আল্লাহ ও তাঁর রাসূল সত্য বলেছেন। সা'দী মুহূর্তটাকে যেখানে রাখেন, তাতে কথাটা বলা হচ্ছে ভয় যখন শেষ সীমায়। বাতাস আর অদেখা বাহিনীর কথা আছে ৩৩:৯ আয়াতে, রাগ বুকে নিয়ে শত্রুদের ফিরে যাওয়ার কথা ৩৩:২৫ আয়াতে। বক্তারা তখনো এর কোনোটাই দেখেননি। তাবারী বলেন, তাঁরা এ কথা বলেছিলেন আল্লাহর হুকুমের কাছে নিজেদের সঁপে দিয়ে, আর এ ইয়াকীন নিয়ে যে এটাই তাঁর ওয়াদার পূরণ। তাঁদের সেই ইয়াকীন ও আত্মসমর্পণের জন্যই আল্লাহ তাঁদের সুন্দর প্রশংসা করলেন।"
+          },
+          {
+            "en": "The word for truth then travels on through the passage. Here the believers say sadaqa, He spoke the truth, of Allah and His Messenger. In 33:23 the related word sadaqu is said of the believers themselves, men who were true to what they had promised Allah. In 33:24 Allah rewards the truthful for their truth. Read in order, the verses put His truthfulness first and theirs after it. Someone who is sure that Allah keeps His word has a reason to keep their own. The reflection on 33:23 tells how some of them did.",
+            "bn": "সত্য বোঝানোর শব্দটা এরপর গোটা বর্ণনা জুড়ে এগিয়ে চলে। এখানে মুমিনরা আল্লাহ ও তাঁর রাসূল সম্পর্কে বলছেন সাদাকা, সত্য বলেছেন। ৩৩:২৩ আয়াতে কাছাকাছি শব্দ সাদাকূ বলা হলো মুমিনদের নিয়েই, যাঁরা আল্লাহকে দেওয়া কথা সত্য করে দেখিয়েছেন। ৩৩:২৪ আয়াতে আল্লাহ সত্যবাদীদের তাঁদের সত্যবাদিতার প্রতিদান দেন। পরপর পড়লে দেখা যায়, আগে আল্লাহর সত্যতা, তারপর তাঁদের। আল্লাহ কথা রাখেন, এ বিষয়ে যিনি নিশ্চিত, নিজের কথা রাখারও একটা কারণ তাঁর থাকে। তাঁদের কেউ কেউ কীভাবে কথা রেখেছিলেন, তা আছে ৩৩:২৩ আয়াতের লেখায়।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "What Was It That Increased Them?",
+          "bn": "কোন জিনিসটা তাঁদের বাড়িয়ে দিল?"
+        },
+        "p": [
+          {
+            "en": "Wa ma zadahum illa imanan wa taslima: and it increased them only in faith and submission. The verb leaves its subject unnamed, and the commentators supply it. At-Tabari says the gathering of the confederates against them. Al-Farra', in al-Qurtubi, says their looking at the confederates, and the Muyassar agrees. 'Ali ibn Sulayman, also in al-Qurtubi, says the seeing itself. For Ibn Kathir it is that state, with its tightness and severity, and for as-Sa'di simply that matter. They differ over a small point of grammar more than over what happened.",
+            "bn": "ওয়া মা যাদাহুম ইল্লা ঈমানাওঁ ওয়া তাসলীমা: আর তা তাঁদের শুধু ঈমান ও আত্মসমর্পণই বাড়িয়ে দিল। কী বাড়াল, আয়াত তার নাম নেয় না, মুফাসসিররা তা বলে দেন। তাবারীর মতে, তাঁদের বিরুদ্ধে সম্মিলিত বাহিনীর জড়ো হওয়া। কুরতুবীর উদ্ধৃতিতে ফাররা বলেন, বাহিনীর দিকে তাঁদের তাকানো, মুয়াসসারও তা-ই বলে। কুরতুবীরই উদ্ধৃতিতে আলী ইবন সুলায়মান বলেন, দেখাটাই। ইবন কাসীরের কাছে তা হলো সেই অবস্থা, তার সংকট ও কঠোরতা, আর সা'দীর কাছে শুধু 'সেই ব্যাপারটা'। মতভেদ এখানে ব্যাকরণের ছোট একটা জায়গায়, ঘটনা নিয়ে ততটা নয়।"
+          },
+          {
+            "en": "Put any of these answers into the sentence and it stays surprising. An army gathers, and what goes up is faith. The sight that should have drained them is the very thing the verse credits with adding to them. The wording is also narrow: it increased them in nothing except these two. The commentators do not say that hardship does this by itself. In the reports at-Tabari gives, the believers met it with a verse they already knew, and that is how they could tell what they were looking at.",
+            "bn": "এর যেকোনো উত্তর বাক্যে বসান, বিস্ময়টা থেকেই যায়। জড়ো হচ্ছে শত্রুবাহিনী, আর বাড়ছে ঈমান। যে দৃশ্য দেখে তাঁদের ভেঙে পড়ার কথা, আয়াত বলছে সেটাই তাঁদের বাড়িয়ে দিয়েছে। কথাটা আবার খুব মাপা: এ দুই জিনিস ছাড়া আর কিছুই বাড়ায়নি। কষ্ট নিজে থেকেই এমন করে দেয়, মুফাসসিররা তা বলেন না। তাবারীর আনা বর্ণনাগুলোতে দেখা যায়, মুমিনরা কষ্টের মুখোমুখি হয়েছিলেন আগে থেকে জানা একটি আয়াত সঙ্গে নিয়ে। তাই চোখের সামনে কী দেখছেন, তা তাঁরা ধরতে পেরেছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith Within, Submission in the Limbs",
+          "bn": "অন্তরে ঈমান, অঙ্গে আত্মসমর্পণ"
+        },
+        "p": [
+          {
+            "en": "Two things grew, and the commentators give each its own place. As-Sa'di puts faith in their hearts and submission in their limbs, as compliance with Allah's command. Ibn Kathir reads faith as faith in Allah, and taslim as yielding to His commands and obeying His Messenger ﷺ. At-Tabari says submission to His decree and His command, and adds that through it Allah granted them help and victory over the enemy. Al-Baghawi explains the pair as affirming Allah and submitting to His command. In Yazid ibn Ruman's wording faith becomes patience under the trial.",
+            "bn": "বেড়েছিল দুটি জিনিস, আর মুফাসসিররা দুটিকে আলাদা জায়গা দেন। সা'দীর কথায় ঈমান তাঁদের অন্তরে, আর তাসলীম তাঁদের অঙ্গে, আল্লাহর হুকুম মেনে চলায়। ইবন কাসীর ঈমানকে বলেন আল্লাহর প্রতি ঈমান, আর তাসলীমকে তাঁর হুকুমের কাছে নত হওয়া ও তাঁর রাসূল ﷺ-এর আনুগত্য। তাবারী বলেন, আল্লাহর ফয়সালা ও হুকুমের কাছে আত্মসমর্পণ, আর এর বদৌলতে আল্লাহ তাঁদের শত্রুর উপর সাহায্য ও বিজয় দিয়েছেন। বাগাভীর ব্যাখ্যায় জোড়াটি হলো আল্লাহকে সত্য বলে মানা ও তাঁর হুকুমের কাছে নিজেকে সঁপে দেওয়া। ইয়াযীদ ইবন রূমানের ভাষায় ঈমান এখানে হয়ে ওঠে বিপদে সবর।"
+          },
+          {
+            "en": "At-Tabari's two words, decree and command, are worth keeping apart. The decree was the army, which they had not chosen and could not wish away. The command was what Allah and His Messenger ﷺ still asked of them while it stood there. Submitting to the first without the second could become mere resignation. Attending to the second without the first could become panic. As-Sa'di's mention of the limbs guards against the first mistake: the submission that grew at the trench was something their hands and feet took part in.",
+            "bn": "তাবারীর দুটি শব্দ, ফয়সালা আর হুকুম, আলাদা করে মনে রাখার মতো। ফয়সালা ছিল ওই বাহিনী, যা তাঁরা বেছে নেননি, চাইলেই সরিয়েও দিতে পারতেন না। আর হুকুম হলো বাহিনী সামনে থাকা অবস্থাতেও আল্লাহ ও তাঁর রাসূল ﷺ তাঁদের কাছে যা চাইছিলেন। হুকুম বাদ দিয়ে শুধু ফয়সালা মেনে নিলে তা নিছক হাল ছেড়ে দেওয়া হয়ে যেতে পারে। ফয়সালা মেনে না নিয়ে শুধু হুকুমের পেছনে ছুটলে তা অস্থিরতায় গড়াতে পারে। সা'দী যে অঙ্গের কথা বললেন, প্রথম ভুলটা তাতে ঠেকে যায়: পরিখার ধারে যে আত্মসমর্পণ বেড়েছিল, তাতে তাঁদের হাত-পাও শরিক ছিল।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Faith Grows Here Too",
+          "bn": "ঈমান এখানেও বাড়ে"
+        },
+        "p": [
+          {
+            "en": "Ibn Kathir takes the clause as evidence that faith increases and grows strong in relation to people and their states. This is what most of the imams said, he adds: that it increases and decreases. He refers the reader to the opening of his commentary on al-Bukhari for the full case. The reflections on 8:2 and 9:124 follow that discussion, and that on 3:173 gives al-Qurtubi's account of how scholars differ over what exactly increases. In 8:2 and 9:124 faith grows when revelation is heard. Here it grows when what was heard comes to pass.",
+            "bn": "ইবন কাসীর এ বাক্যকে দলিল হিসেবে নেন যে মানুষ ও তার অবস্থাভেদে ঈমান বাড়ে এবং মজবুত হয়। তিনি যোগ করেন, অধিকাংশ ইমামের কথাও এটাই: ঈমান বাড়ে ও কমে। পুরো আলোচনার জন্য তিনি পাঠককে পাঠান তাঁর বুখারীর ব্যাখ্যাগ্রন্থের শুরুতে। ৮:২ ও ৯:১২৪ আয়াতের লেখায় সে আলোচনা আছে। আর ঠিক কী বাড়ে তা নিয়ে আলিমদের মতভেদ কুরতুবী যেভাবে তুলে ধরেছেন, তা আছে ৩:১৭৩ আয়াতের লেখায়। ৮:২ ও ৯:১২৪ আয়াতে ঈমান বাড়ে ওহী শুনে। এখানে বাড়ে, যা শোনা হয়েছিল তা চোখের সামনে ঘটতে দেখে।"
+          },
+          {
+            "en": "No commentary read here attaches a graded hadith to this verse. Al-Qurtubi follows it with a long account, without a chain, of the night Hudhayfah (RA) was sent to bring news of the enemy; the reflection on 33:9 tells that night from Sahih Muslim. What the Prophet ﷺ asked for at the trench is told in the reflection on 33:11: calm sent down, and feet made firm. The believers of our verse were not left to produce steadiness out of themselves. They had him beside them, asking Allah for it.",
+            "bn": "এখানে পড়া কোনো তাফসীর এ আয়াতের সঙ্গে মান উল্লেখ করে কোনো হাদীস জোড়েনি। কুরতুবী এরপর সনদ ছাড়া একটি লম্বা বর্ণনা আনেন, যে রাতে হুযায়ফা (রাঃ)-কে শত্রুর খবর আনতে পাঠানো হয়েছিল। সহীহ মুসলিম থেকে সে রাতের কথা আছে ৩৩:৯ আয়াতের লেখায়। পরিখার ধারে নবী ﷺ আল্লাহর কাছে কী চেয়েছিলেন, তা আছে ৩৩:১১ আয়াতের লেখায়: প্রশান্তি নেমে আসুক, পা অবিচল থাকুক। এ আয়াতের মুমিনদের একা নিজের ভেতর থেকে দৃঢ়তা বের করে আনতে হয়নি। তাঁদের পাশেই ছিলেন তিনি, আল্লাহর কাছে তা চেয়ে নিচ্ছিলেন।"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Knowing It When It Comes",
+          "bn": "এলে যেন চিনতে পারি"
+        },
+        "p": [
+          {
+            "en": "This needs saying plainly. The verse describes the believers of one siege, which others had brought to the edge of Madinah. It calls nobody to fight today, names no living people as the confederates, and licenses nothing against any person or community. Nor is it a stick for someone in pain. A person who is frightened, or who cannot yet say these words, has not been shown to lack faith by this verse, and nobody may tell them so. It praises what those believers said. It hands no one the job of testing others.",
+            "bn": "কথাটা সোজাসুজি বলা দরকার। এ আয়াত একটি অবরোধের সময়কার মুমিনদের কথা বলে, যে অবরোধ অন্যরা মদীনার দোরগোড়ায় নিয়ে এসেছিল। আজ কাউকে লড়াইয়ে ডাকা এর কাজ নয়। জীবিত কোনো মানুষকে এ আয়াত সেই বাহিনী বলে না, কোনো ব্যক্তি বা সম্প্রদায়ের বিরুদ্ধে কিছু করার অনুমতিও দেয় না। কষ্টে থাকা মানুষকে আঘাত করার লাঠিও এটা নয়। যিনি ভয় পাচ্ছেন, কিংবা এখনো এ কথাগুলো বলতে পারছেন না, তাঁর ঈমান নেই এমন প্রমাণ এ আয়াতে নেই, আর তাঁকে তা বলার অধিকারও কারও নেই। সেই মুমিনরা যা বলেছিলেন, আয়াত তার প্রশংসা করে। অন্যকে যাচাই করার ভার কারও হাতে দেয় না।"
+          },
+          {
+            "en": "For myself, I can begin with what they had: words of Allah already in their hearts when the hour came. As Ibn 'Abbas (RA) tells it, the siege showed them where they stood inside 2:214. So one thing to do in an easy week is to learn a passage about hardship and help well enough to know it again later. Then, when the illness or the loss or the long delay arrives, I may be able to say hadha, this was in what I was told, and ask for the help the same verse calls near.",
+            "bn": "নিজের জন্য আমি শুরু করতে পারি তাঁদের হাতে যা ছিল তা দিয়েই: সময়টা আসার আগেই অন্তরে জায়গা করে নেওয়া আল্লাহর কথা। ইবন আব্বাস (রাঃ)-এর বর্ণনা ধরলে, অবরোধ তাঁদের দেখিয়ে দিয়েছিল ২:২১৪ আয়াতের ঠিক কোন জায়গায় তাঁরা দাঁড়িয়ে আছেন। তাই সহজ কোনো সপ্তাহে একটা কাজ করা যায়: কষ্ট আর সাহায্যের কথা আছে এমন কোনো অংশ এতটা ভালো করে শেখা, যাতে পরে দেখলে চিনতে পারি। তারপর যখন অসুখ, হারানোর ব্যথা বা লম্বা অপেক্ষা আসবে, তখন হয়তো বলতে পারব হাযা, আমাকে যা জানানো হয়েছিল এ তো তারই মধ্যে ছিল। আর চাইতে পারব সেই সাহায্য, যাকে ওই আয়াতই কাছে বলেছে।"
+          }
+        ]
+      }
+    ]
+  },
   "33:23": {
     "sections": [
       {

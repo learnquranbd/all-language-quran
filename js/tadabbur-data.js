@@ -77841,6 +77841,26 @@ const TADABBUR_NOTES = {
     ],
     "lessonEn": "Nothing about you is hidden from Allah, and nothing you hold is finally yours. Live openly before Him now, and hold what you have as His.",
     "lessonBn": "আপনার কিছুই আল্লাহর কাছে গোপন নয়, আর আপনার হাতে যা আছে তার কিছুই শেষ পর্যন্ত আপনার নয়। এখনই তাঁর সামনে খোলা মনে চলুন, আর যা পেয়েছেন তা তাঁর জিনিস জেনে ব্যবহার করুন।"
+  },
+  "33:22": {
+    "reflectionEn": "The same armies, seen from the same trench. Some people looked at them and said the promise had been a delusion. The believers looked and said: this is what Allah and His Messenger promised us. They had been told that hardship would come before help, so when hardship stood in front of them they knew it. Nothing outside had improved. The danger was as large as ever, and yet something in them grew. I usually read trouble as a sign that I have been forgotten. This verse offers another way to read it: I was told the road would have this in it. Can I say He spoke the truth while the hard part is still here, and then do the next thing He asks of me?",
+    "reflectionBn": "একই বাহিনী, একই পরিখার ধার থেকে দেখা। কেউ কেউ তাকিয়ে বলেছিল, ওয়াদাটা ছিল ধোঁকা। মুমিনরা তাকিয়ে বললেন, আল্লাহ ও তাঁর রাসূল তো আমাদের এরই ওয়াদা দিয়েছিলেন। সাহায্যের আগে কষ্ট আসবে, এ কথা তাঁদের জানানো হয়েছিল। তাই কষ্ট যখন সামনে এসে দাঁড়াল, তাঁরা তাকে চিনে ফেললেন। বাইরে কিছুই বদলায়নি, বিপদ যত বড় ছিল ততই আছে, অথচ তাঁদের ভেতরে কিছু একটা বেড়ে গেল। বিপদ এলে আমি সাধারণত ভাবি, আমাকে বুঝি ভুলে যাওয়া হয়েছে। এ আয়াত অন্যভাবে ভাবতে শেখায়: পথে যে এমন কিছু থাকবে, তা তো আমাকে আগেই বলা হয়েছিল। কঠিন সময়টা থাকতে থাকতেই কি আমি বলতে পারি, তিনি সত্য বলেছেন? আর তারপর তিনি আমার কাছে যা চান, সেই পরের কাজটুকু করতে পারি?",
+    "pointsEn": [
+      "When trouble arrives, is my first thought that I have been forgotten, or that I was told it would come?",
+      "Which words of the Qur'an do I know well enough to recognise when my own life begins to look like them?",
+      "Can I say that Allah spoke the truth today, before I know how this will end?",
+      "Looking back at a hard season, what did it add to my faith, and have I thanked Allah for that?",
+      "What is the one next act of obedience that is still open to me inside the difficulty I am in?"
+    ],
+    "pointsBn": [
+      "বিপদ এলে আমার প্রথম ভাবনাটা কী হয়: আমাকে ভুলে যাওয়া হয়েছে, নাকি এমন যে হবে তা আমাকে জানানোই ছিল?",
+      "কুরআনের কোন কথাগুলো আমি এতটা ভালো জানি যে নিজের জীবনে তেমন কিছু ঘটলে চিনতে পারব?",
+      "শেষটা কী হবে তা না জেনেও আজ কি আমি বলতে পারি, আল্লাহ সত্য বলেছেন?",
+      "পেছনের কোনো কঠিন সময়ের দিকে তাকালে দেখি, তা আমার ঈমানে কী যোগ করেছে? সেজন্য কি আল্লাহর শোকর আদায় করেছি?",
+      "এখন যে কষ্টের মধ্যে আছি, তার ভেতরেও আনুগত্যের কোন কাজটা আমার জন্য খোলা আছে?"
+    ],
+    "lessonEn": "When hardship comes, remember that Allah told you it would, and that His help follows; say that He spoke the truth before you see the end, and keep obeying Him.",
+    "lessonBn": "কষ্ট এলে মনে রাখুন, আল্লাহ এর কথা আগেই জানিয়েছেন, আর তাঁর সাহায্যও এর পরেই আসে। শেষটা দেখার আগেই বলুন তিনি সত্য বলেছেন, আর তাঁর আনুগত্যে লেগে থাকুন।"
   }
 };
 
